@@ -1,10 +1,16 @@
 {
- "updated": "2026-11-29T07:15:53.539196+09:00",
+ "updated": "2026-11-29T08:08:43.378143+09:00",
  "car": [
   {
    "name": "현대차",
-   "count": 80,
+   "count": 78,
    "items": [
+    {
+     "title": "“中과 원가 격차 30% 줄인다”…현대차, 中에 신차 24종 투입",
+     "link": "https://www.sedaily.com/article/20120183?ref=naver",
+     "t": "2026-11-29T07:33:00+09:00",
+     "by": "sedaily.com"
+    },
     {
      "title": "현대차, 중국 공략할 소형 전기 SUV 공개…'아이오닉 M' 내년 출시",
      "link": "https://www.fetv.co.kr/news/articleView.html?idxno=314447",
@@ -28,19 +34,19 @@
      "link": "https://www.g-enews.com/view.php?ud=2026112905353742772bd56fbc3c_1",
      "t": "2026-11-29T05:42:00+09:00",
      "by": "g-enews.com"
-    },
-    {
-     "title": "현대차, 중국형 전기 SUV ‘아이오닉 M’ 내년 출시",
-     "link": "https://www.kbmaeil.com/article/20261128500098",
-     "t": "2026-11-28T17:12:00+09:00",
-     "by": "kbmaeil.com"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 32,
+   "count": 33,
    "items": [
+    {
+     "title": "볼보자동차코리아, 프리미엄 전기차 시장 '돌풍'..ES90이 견인",
+     "link": "https://www.mt.co.kr/industry/2026/11/29/2026112815430422197",
+     "t": "2026-11-29T08:00:00+09:00",
+     "by": "mt.co.kr"
+    },
     {
      "title": "현대차, 북미 하이브리드 50%·유럽 전기차 42만 대 투트랙 승부수",
      "link": "https://www.g-enews.com/view.php?ud=2026112905353742772bd56fbc3c_1",
@@ -64,12 +70,6 @@
      "link": "https://biz.chosun.com/industry/car/2026/11/28/LTJWOAD54FFHJDTTDIVLR6K3TE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
      "t": "2026-11-28T13:45:00+09:00",
      "by": "biz.chosun.com"
-    },
-    {
-     "title": "기아 가 폴란드서 출시 한 도심형 전기차 EV2, 영하 기온서 달린 실제 성적...",
-     "link": "https://www.g-enews.com/view.php?ud=2026112810125938292bd56fbc3c_1",
-     "t": "2026-11-28T10:16:00+09:00",
-     "by": "g-enews.com"
     }
    ]
   },
@@ -146,42 +146,6 @@
    ]
   },
   {
-   "name": "관세",
-   "count": 21,
-   "items": [
-    {
-     "title": "25% 관세 압박 높인 美…남은 2달, '15% 사수' 관건은 AI 수요·현지 투자",
-     "link": "https://www.news1.kr/economy/trend/6368836",
-     "t": "2026-11-29T07:00:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "일본, 한국산 비스페놀A에 7% 반덤핑 관세 …LG화학 제품 제외",
-     "link": "https://www.kpinews.kr/newsView/1065613881972061",
-     "t": "2026-11-28T20:57:00+09:00",
-     "by": "kpinews.kr"
-    },
-    {
-     "title": "中 대체 생산국 강타한 트럼프 新 관세 …기업들 “이럴 바엔 그냥 中으로...",
-     "link": "https://biz.heraldcorp.com/article/10952028?ref=naver",
-     "t": "2026-11-28T19:01:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "트럼프 관세 에도 美 수입 사상 최대…AI 설비투자가 증가세 주도",
-     "link": "https://www.bloter.net/news/articleView.html?idxno=679933",
-     "t": "2026-11-28T09:00:00+09:00",
-     "by": "bloter.net"
-    },
-    {
-     "title": "美 ' 관세 상한' 셈법…기존 관세 에 얼마나 더 붙나 [15% 방어전①]",
-     "link": "https://www.newsis.com/view/NISX20261127_0003885492",
-     "t": "2026-11-28T06:00:00+09:00",
-     "by": "newsis.com"
-    }
-   ]
-  },
-  {
    "name": "장재훈",
    "count": 20,
    "items": [
@@ -214,6 +178,42 @@
      "link": "https://www.sidae.com/article/2026112717335675699",
      "t": "2026-11-27T17:38:00+09:00",
      "by": "sidae.com"
+    }
+   ]
+  },
+  {
+   "name": "관세",
+   "count": 20,
+   "items": [
+    {
+     "title": "25% 관세 압박 높인 美…남은 2달, '15% 사수' 관건은 AI 수요·현지 투자",
+     "link": "https://www.news1.kr/economy/trend/6368836",
+     "t": "2026-11-29T07:00:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "일본, 한국산 비스페놀A에 7% 반덤핑 관세 …LG화학 제품 제외",
+     "link": "https://www.kpinews.kr/newsView/1065613881972061",
+     "t": "2026-11-28T20:57:00+09:00",
+     "by": "kpinews.kr"
+    },
+    {
+     "title": "中 대체 생산국 강타한 트럼프 新 관세 …기업들 “이럴 바엔 그냥 中으로...",
+     "link": "https://biz.heraldcorp.com/article/10952028?ref=naver",
+     "t": "2026-11-28T19:01:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "트럼프 관세 에도 美 수입 사상 최대…AI 설비투자가 증가세 주도",
+     "link": "https://www.bloter.net/news/articleView.html?idxno=679933",
+     "t": "2026-11-28T09:00:00+09:00",
+     "by": "bloter.net"
+    },
+    {
+     "title": "美 ' 관세 상한' 셈법…기존 관세 에 얼마나 더 붙나 [15% 방어전①]",
+     "link": "https://www.newsis.com/view/NISX20261127_0003885492",
+     "t": "2026-11-28T06:00:00+09:00",
+     "by": "newsis.com"
     }
    ]
   }

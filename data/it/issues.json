@@ -1,10 +1,16 @@
 {
- "updated": "2026-11-29T07:15:53.539196+09:00",
+ "updated": "2026-11-29T08:08:43.378143+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 52,
+   "count": 50,
    "items": [
+    {
+     "title": "순창군립도서관 해킹 으로 개인정보 유출 …관리시스템 일시 중단",
+     "link": "https://www.yna.co.kr/view/AKR20261129008400055?input=1195m",
+     "t": "2026-11-29T07:26:00+09:00",
+     "by": "yna.co.kr"
+    },
     {
      "title": "[단독] 삼프로TV 운영사, 석 달 만에 또 개인정보 유출…무단 접근 보름...",
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=209826",
@@ -28,18 +34,12 @@
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545319",
      "t": "2026-11-28T20:00:00+09:00",
      "by": "obsnews.co.kr"
-    },
-    {
-     "title": "순창 군립도서관 ' 개인정보 ' 유출",
-     "link": "http://www.breaknews.com/1255005",
-     "t": "2026-11-28T18:40:00+09:00",
-     "by": "breaknews.com"
     }
    ]
   },
   {
    "name": "인터넷우체국",
-   "count": 56,
+   "count": 53,
    "items": [
     {
      "title": "인터넷우체국 해킹 …등기우편 고객 정보 11만명 이상 유출",
@@ -78,6 +78,12 @@
    "count": 8,
    "items": [
     {
+     "title": "디지털자산 해킹 피해 12조 원…금융 보안 원 \"선제적 안전장치 마련해야...",
+     "link": "https://www.economytalk.kr/news/articleView.html?idxno=425600",
+     "t": "2026-11-29T07:30:00+09:00",
+     "by": "economytalk.kr"
+    },
+    {
      "title": "미군 공군 핵심 클라우드 해킹 피해…'방공 레이더 지휘 통제 시스템'",
      "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5233412",
      "t": "2026-11-28T11:40:00+09:00",
@@ -100,54 +106,12 @@
      "link": "https://vop.co.kr/A00001697806.html",
      "t": "2026-11-28T10:38:00+09:00",
      "by": "vop.co.kr"
-    },
-    {
-     "title": "인터넷우체국 해킹 피해 확산 우려...하루치 분석에만 11만명 개인정보 ...",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=323564",
-     "t": "2026-11-28T10:35:00+09:00",
-     "by": "ppss.kr"
-    }
-   ]
-  },
-  {
-   "name": "반도체",
-   "count": 15,
-   "items": [
-    {
-     "title": "삼성 반도체 전열 정비에 SK하이닉스도 AI 메모리 조직 강화하나",
-     "link": "https://www.yna.co.kr/view/AKR20261127101700003?input=1195m",
-     "t": "2026-11-29T06:37:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "반도체 관세 리스크 재부상…삼성·SK 내년 셈법 '안갯속'",
-     "link": "https://www.yna.co.kr/view/AKR20261128000200003?input=1195m",
-     "t": "2026-11-29T05:31:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "[김대호 진단] 반도체 겨울이 오고 있다?...트렌드포스 보고서",
-     "link": "https://www.g-enews.com/view.php?ud=202611270834231699906806b77b_1",
-     "t": "2026-11-29T00:00:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "호남 반도체 , 트럼프 벽에 막히나",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2122902",
-     "t": "2026-11-28T10:38:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "韓 반도체 '성과급 잔치'에 들썩일 때…中·日은 칼 갈았다 [강경주의 테...",
-     "link": "https://www.hankyung.com/article/2026112750696",
-     "t": "2026-11-28T09:31:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   },
   {
    "name": "메모리",
-   "count": 15,
+   "count": 14,
    "items": [
     {
      "title": "메모리 호황에 장비·소재주도 들썩…한미반도체·이수페타시스 심텍 눈...",
@@ -183,7 +147,7 @@
   },
   {
    "name": "뚫렸다",
-   "count": 15,
+   "count": 14,
    "items": [
     {
      "title": "인터넷 우체국도 뚫렸다‥하루에 11만 건 유출",
@@ -214,6 +178,42 @@
      "link": "https://www.sidae.com/article/2026112815502782223",
      "t": "2026-11-28T15:56:00+09:00",
      "by": "sidae.com"
+    }
+   ]
+  },
+  {
+   "name": "반도체",
+   "count": 13,
+   "items": [
+    {
+     "title": "삼성·SK 반도체 조직 전면 정비… HBM 장비·소재주에 기회 오나",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509209",
+     "t": "2026-11-29T07:24:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
+    {
+     "title": "삼성 반도체 전열 정비에 SK하이닉스도 AI 메모리 조직 강화하나",
+     "link": "https://www.yna.co.kr/view/AKR20261127101700003?input=1195m",
+     "t": "2026-11-29T06:37:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "반도체 관세 리스크 재부상…삼성·SK 내년 셈법 '안갯속'",
+     "link": "https://www.yna.co.kr/view/AKR20261128000200003?input=1195m",
+     "t": "2026-11-29T05:31:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "[김대호 진단] 반도체 겨울이 오고 있다?...트렌드포스 보고서",
+     "link": "https://www.g-enews.com/view.php?ud=202611270834231699906806b77b_1",
+     "t": "2026-11-29T00:00:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "호남 반도체 , 트럼프 벽에 막히나",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2122902",
+     "t": "2026-11-28T10:38:00+09:00",
+     "by": "4th.kr"
     }
    ]
   }

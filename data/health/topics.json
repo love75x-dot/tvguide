@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T04:08:30.623330+09:00",
+ "updated": "2026-11-29T05:10:59.687124+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -171,6 +171,47 @@
    ]
   },
   {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 15,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "“콜레스테롤 수치 뚝” 한고은이 ‘껍질째 갈아 마신다’는 과일",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112701489.html",
+     "t": "2026-11-29T05:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "“한국인 매일 먹는 ‘이것’, 살 빠지고 콜레스테롤 뚝”…英기자 극찬...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/11/26/20261126500243?wlog_tag3=naver",
+     "t": "2026-11-28T20:42:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "아토피·류마티스관절염 치료제, 복용 초기 콜레스테롤 관리",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=888770",
+     "t": "2026-11-28T11:14:00+09:00",
+     "by": "getnews.co.kr"
+    },
+    {
+     "title": "콜레스테롤 상승, 치료 중단은 '제로'…서울아산병원이 찾은 관리 해법",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065609717187770",
+     "t": "2026-11-27T19:44:00+09:00",
+     "by": "megaeconomy.co.kr"
+    },
+    {
+     "title": "우파다시티닙 복용 초기 콜레스테롤 상승…지질검사 필요",
+     "link": "http://www.bokuennews.com/news/article.html?no=287872",
+     "t": "2026-11-27T15:28:00+09:00",
+     "by": "bokuennews.com"
+    }
+   ]
+  },
+  {
    "name": "단백질",
    "kind": "영양제",
    "count": 14,
@@ -248,47 +289,6 @@
      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017560",
      "t": "2026-11-27T15:06:00+09:00",
      "by": "bosa.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 14,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "“한국인 매일 먹는 ‘이것’, 살 빠지고 콜레스테롤 뚝”…英기자 극찬...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/11/26/20261126500243?wlog_tag3=naver",
-     "t": "2026-11-28T20:42:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "아토피·류마티스관절염 치료제, 복용 초기 콜레스테롤 관리",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=888770",
-     "t": "2026-11-28T11:14:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "콜레스테롤 상승, 치료 중단은 '제로'…서울아산병원이 찾은 관리 해법",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065609717187770",
-     "t": "2026-11-27T19:44:00+09:00",
-     "by": "megaeconomy.co.kr"
-    },
-    {
-     "title": "우파다시티닙 복용 초기 콜레스테롤 상승…지질검사 필요",
-     "link": "http://www.bokuennews.com/news/article.html?no=287872",
-     "t": "2026-11-27T15:28:00+09:00",
-     "by": "bokuennews.com"
-    },
-    {
-     "title": "[고지혈증의 경고 2] 숫자 하나로 판단 말라: 콜레스테롤 수치 읽는 법",
-     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=214863",
-     "t": "2026-11-27T15:08:00+09:00",
-     "by": "100ssd.co.kr"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T02:08:49.734309+09:00",
+ "updated": "2026-11-29T03:10:53.685929+09:00",
  "all": [
   {
    "name": "경기남부광역철도",
@@ -75,14 +75,26 @@
    ]
   },
   {
-   "name": "국민연금 보험료",
-   "count": 14,
+   "name": "국민연금",
+   "count": 20,
    "items": [
+    {
+     "title": "[금융핫이슈] 국민연금 '리밸런싱 유예', 독이었나 약이었나",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=133015",
+     "t": "2026-11-28T22:42:00+09:00",
+     "by": "pennmike.com"
+    },
     {
      "title": "저소득층 국민연금 보험료 지원 내년 98만5천명… 2년 새 5배로",
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=887560",
      "t": "2026-11-28T20:22:00+09:00",
      "by": "gokorea.kr"
+    },
+    {
+     "title": "국민연금 3분기 적립금 1664조원…석 달 새 202조 증발",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611281816489050038",
+     "t": "2026-11-28T18:20:00+09:00",
+     "by": "dnews.co.kr"
     },
     {
      "title": "내년 국민연금 보험료 지원 25만명 더 받는다…소득 기준 80만→100만원",
@@ -95,18 +107,6 @@
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888265",
      "t": "2026-11-28T16:28:00+09:00",
      "by": "hansbiz.co.kr"
-    },
-    {
-     "title": "국민연금 보험료 지원 문턱 낮아진다…누가 얼마나 받을까",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01672806645650312&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-11-28T14:53:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "저소득층 국민연금 보험료 지원 문턱 낮춘다...월 소득 100만원 미만",
-     "link": "https://www.dailian.co.kr/news/view/1720814/?sc=Naver",
-     "t": "2026-11-28T13:38:00+09:00",
-     "by": "dailian.co.kr"
     }
    ]
   },
@@ -220,8 +220,14 @@
   },
   {
    "name": "증시",
-   "count": 16,
+   "count": 17,
    "items": [
+    {
+     "title": "증시 급락 막을 정부의 정책 카드는…증안펀드·자사주 매입·공매도 감...",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000086797",
+     "t": "2026-11-29T03:00:00+09:00",
+     "by": "jnilbo.com"
+    },
     {
      "title": "\" 코스피 1만, 어렵지 않다\"…증시 전문가가 김용범에 주목한 이유",
      "link": "https://www.newsis.com/view/NISX20261127_0003885561",
@@ -245,12 +251,6 @@
      "link": "https://www.sedaily.com/article/20120160?ref=naver",
      "t": "2026-11-28T20:29:00+09:00",
      "by": "sedaily.com"
-    },
-    {
-     "title": "투자자들, '폭락장'에 분노의 촛불…\"증시 정상화 대책 마련하라\"",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=785564",
-     "t": "2026-11-28T20:14:00+09:00",
-     "by": "slist.kr"
     }
    ]
   }

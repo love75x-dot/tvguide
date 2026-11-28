@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29T06:10:51.035777+09:00",
+ "updated": "2026-11-29T07:15:53.539196+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 54,
+   "count": 52,
    "items": [
     {
      "title": "[단독] 삼프로TV 운영사, 석 달 만에 또 개인정보 유출…무단 접근 보름...",
@@ -39,8 +39,14 @@
   },
   {
    "name": "인터넷우체국",
-   "count": 58,
+   "count": 56,
    "items": [
+    {
+     "title": "인터넷우체국 해킹 …등기우편 고객 정보 11만명 이상 유출",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725302&ref=A",
+     "t": "2026-11-29T07:05:00+09:00",
+     "by": "kbs.co.kr"
+    },
     {
      "title": "인터넷우체국 해킹 …등기우편 고객 정보 11만명 이상 유출",
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725198&ref=A",
@@ -64,55 +70,55 @@
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545319",
      "t": "2026-11-28T20:00:00+09:00",
      "by": "obsnews.co.kr"
-    },
-    {
-     "title": "인터넷우체국 해킹 …등기 이용자 11만명 이상 정보 유출",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725155&ref=A",
-     "t": "2026-11-28T16:59:00+09:00",
-     "by": "kbs.co.kr"
     }
    ]
   },
   {
-   "name": "해킹",
-   "count": 60,
+   "name": "해킹 피해",
+   "count": 8,
    "items": [
     {
-     "title": "[단독] 어린이 화상영어 나오나우 해킹 …해커, 수업 예약 무단 취소하고...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209829",
-     "t": "2026-11-29T05:28:00+09:00",
-     "by": "dailysecu.com"
+     "title": "미군 공군 핵심 클라우드 해킹 피해…'방공 레이더 지휘 통제 시스템'",
+     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5233412",
+     "t": "2026-11-28T11:40:00+09:00",
+     "by": "mbn.mk.co.kr"
     },
     {
-     "title": "[단독] 교인 7만 명 규모 평강제일교회 해킹 … 개인정보 ·신앙·건강 민감...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209828",
-     "t": "2026-11-29T05:14:00+09:00",
-     "by": "dailysecu.com"
+     "title": "인터넷우체국도 해킹 피해...11만여명 개인정보 유출 확인",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=921510",
+     "t": "2026-11-28T11:10:00+09:00",
+     "by": "kgnews.co.kr"
     },
     {
-     "title": "[단독] 한국도서관협회 홈페이지 해킹 정황…회원 개인정보 3,283건 유출 ...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209827",
-     "t": "2026-11-29T04:52:00+09:00",
-     "by": "dailysecu.com"
+     "title": "삼성증권 해킹 피해 고객 1만2168명…처음 발표보다 47.7% 많아",
+     "link": "https://www.ddaily.co.kr/page/view/2026112809240959915",
+     "t": "2026-11-28T11:10:00+09:00",
+     "by": "ddaily.co.kr"
     },
     {
-     "title": "[이슈] 행안부, 업무메일 300여 계정 해킹 당해…민원인도 유출 통지 받...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209825",
-     "t": "2026-11-29T04:18:00+09:00",
-     "by": "dailysecu.com"
+     "title": "인터넷우체국도 해킹 피해... 최소 11만3천여명 개인정보 유출",
+     "link": "https://vop.co.kr/A00001697806.html",
+     "t": "2026-11-28T10:38:00+09:00",
+     "by": "vop.co.kr"
     },
     {
-     "title": "용인 다보스병원 홈페이지 해킹 …이용자 개인정보 조회·추출 정황 확인",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209823",
-     "t": "2026-11-29T03:46:00+09:00",
-     "by": "dailysecu.com"
+     "title": "인터넷우체국 해킹 피해 확산 우려...하루치 분석에만 11만명 개인정보 ...",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=323564",
+     "t": "2026-11-28T10:35:00+09:00",
+     "by": "ppss.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 16,
+   "count": 15,
    "items": [
+    {
+     "title": "삼성 반도체 전열 정비에 SK하이닉스도 AI 메모리 조직 강화하나",
+     "link": "https://www.yna.co.kr/view/AKR20261127101700003?input=1195m",
+     "t": "2026-11-29T06:37:00+09:00",
+     "by": "yna.co.kr"
+    },
     {
      "title": "반도체 관세 리스크 재부상…삼성·SK 내년 셈법 '안갯속'",
      "link": "https://www.yna.co.kr/view/AKR20261128000200003?input=1195m",
@@ -132,12 +138,6 @@
      "by": "4th.kr"
     },
     {
-     "title": "삼성전자 출신 임원도 경고…韓 반도체 웃고 있을 때 아니다 [강경주의...",
-     "link": "https://www.hankyung.com/article/2026112750696",
-     "t": "2026-11-28T09:31:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
      "title": "韓 반도체 '성과급 잔치'에 들썩일 때…中·日은 칼 갈았다 [강경주의 테...",
      "link": "https://www.hankyung.com/article/2026112750696",
      "t": "2026-11-28T09:31:00+09:00",
@@ -147,8 +147,26 @@
   },
   {
    "name": "메모리",
-   "count": 13,
+   "count": 15,
    "items": [
+    {
+     "title": "메모리 호황에 장비·소재주도 들썩…한미반도체·이수페타시스 심텍 눈...",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509207",
+     "t": "2026-11-29T07:16:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
+    {
+     "title": "1년새 4배로 불어난 메모리 시장…올해 1조 달러 육박할 듯",
+     "link": "https://www.yna.co.kr/view/AKR20261127140200003?input=1195m",
+     "t": "2026-11-29T07:07:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "삼성 반도체 전열 정비에 SK하이닉스도 AI 메모리 조직 강화하나",
+     "link": "https://www.yna.co.kr/view/AKR20261127101700003?input=1195m",
+     "t": "2026-11-29T06:37:00+09:00",
+     "by": "yna.co.kr"
+    },
     {
      "title": "'메모리 장인' 삼성전자 황상준 'HBM 역전' 겨냥, 차기 HBM·D램 선제 개...",
      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453028",
@@ -160,31 +178,31 @@
      "link": "https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1784382",
      "t": "2026-11-28T12:28:00+09:00",
      "by": "gamemeca.com"
-    },
-    {
-     "title": "마이크론·트렌드포스, D램 업황 전망 엇갈려…메모리 호황 지속 여부 ...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=848727",
-     "t": "2026-11-28T11:06:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "메모리 확보에 '공장 보증' 꺼낸 머스크… 이재용 \"또 뭘 더 해줄 수 있...",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=328795",
-     "t": "2026-11-28T09:26:00+09:00",
-     "by": "thepublic.kr"
-    },
-    {
-     "title": "메모리 입도선매 한창인데..고개드는 '가격 정점론'",
-     "link": "https://news.mtn.co.kr/article/2026112715092755222",
-     "t": "2026-11-28T09:02:00+09:00",
-     "by": "mtn.co.kr"
     }
    ]
   },
   {
-   "name": "클라우드",
-   "count": 10,
+   "name": "뚫렸다",
+   "count": 15,
    "items": [
+    {
+     "title": "인터넷 우체국도 뚫렸다‥하루에 11만 건 유출",
+     "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6869376_37012.html",
+     "t": "2026-11-29T07:02:00+09:00",
+     "by": "imnews.imbc.com"
+    },
+    {
+     "title": "'또 해킹 ' 우체국도 뚫렸다…해외 IP로 11만3천명 정보 유출",
+     "link": "https://news.jtbc.co.kr/article/NB12330298?influxDiv=NAVER",
+     "t": "2026-11-28T20:45:00+09:00",
+     "by": "jtbc.co.kr"
+    },
+    {
+     "title": "인터넷우체국도 뚫렸다‥11만 명 개인정보 유출 '맞춤형 보이스피싱' 우...",
+     "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6869342_37004.html",
+     "t": "2026-11-28T20:02:00+09:00",
+     "by": "imnews.imbc.com"
+    },
     {
      "title": "美 국방 클라우드 보안 망 뚫렸다…구글 등 빅테크 군사 인프라 사업 시...",
      "link": "https://www.jemin.com/news/articleView.html?idxno=848756",
@@ -192,28 +210,10 @@
      "by": "jemin.com"
     },
     {
-     "title": "미 공군 핵심 클라우드 '클라우드 원' 해킹… 연방기관 사고 잇따라",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289237&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "t": "2026-11-28T18:01:00+09:00",
-     "by": "ohmynews.com"
-    },
-    {
-     "title": "안양대, 게임 백엔드· AI 클라우드 인프라 전문기업 에이젠비와 업무협...",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042406",
-     "t": "2026-11-28T16:48:00+09:00",
-     "by": "kihoilbo.co.kr"
-    },
-    {
-     "title": "美 공군 클라우드까지 해킹에 털렸다…군수정보 노출 우려",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01679366645650312&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-11-28T15:20:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "미군 공군 핵심 클라우드 해킹 피해…'방공 레이더 지휘 통제 시스템'",
-     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5233412",
-     "t": "2026-11-28T11:40:00+09:00",
-     "by": "mbn.mk.co.kr"
+     "title": "인터넷우체국 뚫렸다…등기우편 고객 11만명 개인정보 유출",
+     "link": "https://www.sidae.com/article/2026112815502782223",
+     "t": "2026-11-28T15:56:00+09:00",
+     "by": "sidae.com"
     }
    ]
   }

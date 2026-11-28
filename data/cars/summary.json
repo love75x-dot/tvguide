@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:10:59.687124+09:00",
+ "updated": "2026-11-29T06:10:51.035777+09:00",
  "hot": [
   {
    "name": "할리데이비슨",
@@ -40,6 +40,25 @@
    ]
   },
   {
+   "name": "쏘나타",
+   "count": 2,
+   "prev": 1,
+   "rise": -21,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "카니발",
+   "count": 2,
+   "prev": 0,
+   "rise": -32,
+   "moto": false,
+   "why": [
+    "판매 1위",
+    "중고차 시세"
+   ]
+  },
+  {
    "name": "아이오닉 3",
    "count": 2,
    "prev": 1,
@@ -73,22 +92,6 @@
    "count": 1,
    "prev": 0,
    "rise": -35,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "모델 3",
-   "count": 1,
-   "prev": 0,
-   "rise": -21,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "쏘나타",
-   "count": 1,
-   "prev": 1,
-   "rise": -21,
    "moto": false,
    "why": []
   }

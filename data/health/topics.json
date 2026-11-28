@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:10:59.687124+09:00",
+ "updated": "2026-11-29T06:10:51.035777+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -47,12 +47,18 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 23,
+   "count": 24,
    "angles": [
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "주변에 독감 환자 많다 했더니...5주 연속 증가",
+     "link": "https://www.ytn.co.kr/_ln/0103_202611290545078069",
+     "t": "2026-11-29T05:45:00+09:00",
+     "by": "ytn.co.kr"
+    },
     {
      "title": "독감 낫자마자 또 걸렸다…3가지 바이러스 동시에 터진 中 비상",
      "link": "https://www.sedaily.com/article/20120162?ref=naver",
@@ -76,12 +82,6 @@
      "link": "https://www.newsis.com/view/NISX20261127_0003886504",
      "t": "2026-11-28T09:00:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "어린이·청소년 중심으로 독감 확산 중…질병관리청 “ 독감 예방접종 서...",
-     "link": "https://www.wikitree.co.kr/articles/1177008",
-     "t": "2026-11-28T06:30:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -293,6 +293,47 @@
    ]
   },
   {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 10,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "中 텐센트, AI 신약개발 논문 네이처 게재… 비만·당뇨·암 치료 돌파구",
+     "link": "https://www.g-enews.com/view.php?ud=2026112817301052690c8c1c064d_1",
+     "t": "2026-11-29T05:56:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "건강검진 ‘ 혈당 주의’ 떴다면 필독!…당뇨로 직행하는 최악의 야식·...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/11/28/20261128500030?wlog_tag3=naver",
+     "t": "2026-11-28T23:34:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "당뇨 진단 후 '첫 1년'이 평생 좌우…10년 뒤 합병증 위험 커진다",
+     "link": "https://www.newsis.com/view/NISX20261128_0003886985",
+     "t": "2026-11-28T15:04:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "\"운동 순서만 바꿔도 혈당 잡는다\"…당뇨 환자에게 유리한 순서는",
+     "link": "https://zdnet.co.kr/view/?no=20261127172324",
+     "t": "2026-11-28T11:52:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "당뇨, 심혈관 질환에 암까지…‘만병의 근원’ 염증 줄이는 식품",
+     "link": "https://kormedi.com/?p=2914654",
+     "t": "2026-11-28T11:06:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "지방간",
    "kind": "질환·증상",
    "count": 10,
@@ -331,47 +372,6 @@
      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1195026",
      "t": "2026-11-27T04:10:00+09:00",
      "by": "ggilbo.com"
-    }
-   ]
-  },
-  {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "건강검진 ‘ 혈당 주의’ 떴다면 필독!…당뇨로 직행하는 최악의 야식·...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/11/28/20261128500030?wlog_tag3=naver",
-     "t": "2026-11-28T23:34:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "당뇨 진단 후 '첫 1년'이 평생 좌우…10년 뒤 합병증 위험 커진다",
-     "link": "https://www.newsis.com/view/NISX20261128_0003886985",
-     "t": "2026-11-28T15:04:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "\"운동 순서만 바꿔도 혈당 잡는다\"…당뇨 환자에게 유리한 순서는",
-     "link": "https://zdnet.co.kr/view/?no=20261127172324",
-     "t": "2026-11-28T11:52:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "당뇨, 심혈관 질환에 암까지…‘만병의 근원’ 염증 줄이는 식품",
-     "link": "https://kormedi.com/?p=2914654",
-     "t": "2026-11-28T11:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "문경시, 오미자·콩 활용 당뇨 개선 식품 특허기술 독점 확보",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430037",
-     "t": "2026-11-28T08:38:00+09:00",
-     "by": "daily.hankooki.com"
     }
    ]
   },

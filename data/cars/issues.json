@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-28T23:11:51.928468+09:00",
+ "updated": "2026-11-29T00:10:48.455203+09:00",
  "car": [
   {
    "name": "현대차",
-   "count": 88,
+   "count": 87,
    "items": [
     {
      "title": "현대차, 중국형 전기 SUV ‘아이오닉 M’ 내년 출시",
@@ -39,7 +39,7 @@
   },
   {
    "name": "전기차",
-   "count": 35,
+   "count": 34,
    "items": [
     {
      "title": "샤오펑 \"휴머노이드 가격 전기차 수준\"...자동차 기술로 양산·수익화",
@@ -75,8 +75,14 @@
   },
   {
    "name": "자율주행",
-   "count": 18,
+   "count": 19,
    "items": [
+    {
+     "title": "대전시, 자율주행 버스 A5 데이터 6개 대학에 개방…59억 들인 실증 자료...",
+     "link": "https://www.wikitree.co.kr/articles/1178654",
+     "t": "2026-11-29T00:24:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "[르포] 2600만원 車도 도심 자율주행은 기본… ‘더 똑똑한 전기차’ 격...",
      "link": "https://biz.chosun.com/industry/car/2026/11/28/LTJWOAD54FFHJDTTDIVLR6K3TE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
@@ -100,12 +106,6 @@
      "link": "https://www.mt.co.kr/future/2026/11/28/2026112714083969053",
      "t": "2026-11-28T07:00:00+09:00",
      "by": "mt.co.kr"
-    },
-    {
-     "title": "“역세권 아파트 프리미엄도 줄어든다고?”… 자율주행 이 바꿀 서울의 미...",
-     "link": "https://www.sedaily.com/article/20120013?ref=naver",
-     "t": "2026-11-28T07:00:00+09:00",
-     "by": "sedaily.com"
     }
    ]
   },
@@ -257,7 +257,7 @@
   },
   {
    "name": "오토바",
-   "count": 20,
+   "count": 19,
    "items": [
     {
      "title": "'신호 위반' 오토바이 들이받고 인도로 돌진…3명 중경상",

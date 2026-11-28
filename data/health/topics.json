@@ -1,17 +1,23 @@
 {
- "updated": "2026-11-28T23:11:51.928468+09:00",
+ "updated": "2026-11-29T00:10:48.455203+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 27,
+   "count": 28,
    "angles": [
-    "효능",
     "부작용",
+    "효능",
     "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "건강검진 ‘ 혈당 주의’ 떴다면 필독!…당뇨로 직행하는 최악의 야식·...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/11/28/20261128500030?wlog_tag3=naver",
+     "t": "2026-11-28T23:34:00+09:00",
+     "by": "seoul.co.kr"
+    },
     {
      "title": "당뇨병 환자는 감기 관리 법도 다르다… 약 함부로 먹지 말고, 혈당 자주...",
      "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702301.html",
@@ -35,12 +41,6 @@
      "link": "https://kormedi.com/?p=2914226",
      "t": "2026-11-28T16:02:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "혈당 관리, 무조건 덜 먹기보다 식단부터…키위·양배추·낫토 주목",
-     "link": "https://www.segye.com/newsView/20261128504260?OutUrl=naver",
-     "t": "2026-11-28T14:08:00+09:00",
-     "by": "segye.com"
     }
    ]
   },
@@ -130,7 +130,7 @@
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 16,
+   "count": 17,
    "angles": [
     "효능",
     "부작용",
@@ -138,6 +138,12 @@
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "미나, 수영복 입고 뽐낸 가녀린 몸매… 다이어트 비법은",
+     "link": "https://www.newsis.com/view/NISX20261127_0003886633",
+     "t": "2026-11-29T00:15:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "“조금만 먹어도 배 든든하다”… 30kg 감량 미자 추천 ‘다이어트 메뉴...",
      "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702248.html",
@@ -161,12 +167,6 @@
      "link": "https://kormedi.com/?p=2913361",
      "t": "2026-11-28T15:05:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "서인영표 다이어트 떡볶이 레시피 공개…비결은 떡 대신 '이것'",
-     "link": "https://www.newsis.com/view/NISX20261128_0003887065",
-     "t": "2026-11-28T13:41:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
@@ -335,6 +335,47 @@
    ]
   },
   {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "건강검진 ‘ 혈당 주의’ 떴다면 필독!…당뇨로 직행하는 최악의 야식·...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/11/28/20261128500030?wlog_tag3=naver",
+     "t": "2026-11-28T23:34:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "당뇨 진단 후 '첫 1년'이 평생 좌우…10년 뒤 합병증 위험 커진다",
+     "link": "https://www.newsis.com/view/NISX20261128_0003886985",
+     "t": "2026-11-28T15:04:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "\"운동 순서만 바꿔도 혈당 잡는다\"…당뇨 환자에게 유리한 순서는",
+     "link": "https://zdnet.co.kr/view/?no=20261127172324",
+     "t": "2026-11-28T11:52:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "당뇨, 심혈관 질환에 암까지…‘만병의 근원’ 염증 줄이는 식품",
+     "link": "https://kormedi.com/?p=2914654",
+     "t": "2026-11-28T11:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "문경시, 오미자·콩 활용 당뇨 개선 식품 특허기술 독점 확보",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430037",
+     "t": "2026-11-28T08:38:00+09:00",
+     "by": "daily.hankooki.com"
+    }
+   ]
+  },
+  {
    "name": "우유",
    "kind": "식품·제철",
    "count": 9,
@@ -411,47 +452,6 @@
      "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=45889",
      "t": "2026-11-27T09:06:00+09:00",
      "by": "hemophilia.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "당뇨 진단 후 '첫 1년'이 평생 좌우…10년 뒤 합병증 위험 커진다",
-     "link": "https://www.newsis.com/view/NISX20261128_0003886985",
-     "t": "2026-11-28T15:04:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "\"운동 순서만 바꿔도 혈당 잡는다\"…당뇨 환자에게 유리한 순서는",
-     "link": "https://zdnet.co.kr/view/?no=20261127172324",
-     "t": "2026-11-28T11:52:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "당뇨, 심혈관 질환에 암까지…‘만병의 근원’ 염증 줄이는 식품",
-     "link": "https://kormedi.com/?p=2914654",
-     "t": "2026-11-28T11:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "문경시, 오미자·콩 활용 당뇨 개선 식품 특허기술 독점 확보",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430037",
-     "t": "2026-11-28T08:38:00+09:00",
-     "by": "daily.hankooki.com"
-    },
-    {
-     "title": "아침 공복에 먹는 음식 들… 뱃살-당뇨-고지혈증 동시에 생겼다, 뭘 먹었...",
-     "link": "https://kormedi.com/?p=2914174",
-     "t": "2026-11-27T19:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },

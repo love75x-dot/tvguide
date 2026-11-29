@@ -1,10 +1,16 @@
 {
- "updated": "2026-11-29T21:08:41.052694+09:00",
+ "updated": "2026-11-29T22:08:28.474327+09:00",
  "car": [
   {
    "name": "현대차",
    "count": 66,
    "items": [
+    {
+     "title": "45도 사막서 지구 883바퀴 극한 주행 ' 현대차 품질 비결'",
+     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=587892",
+     "t": "2026-11-29T21:43:00+09:00",
+     "by": "ulsanpress.net"
+    },
     {
      "title": "\"지구 883바퀴 돌았다\"… 현대차 그룹, 美 모하비 사막서 3540만㎞ 품질 검...",
      "link": "https://www.gpkorea.com/news/articleView.html?idxno=149141",
@@ -28,19 +34,25 @@
      "link": "http://www.segyebiz.com/newsView/20261129509885?OutUrl=naver",
      "t": "2026-11-29T18:20:00+09:00",
      "by": "segyebiz.com"
-    },
-    {
-     "title": "폰 조립하고, 차 부품 고르고, 세탁기 나르고…삼성·현대차·LG, 로봇의...",
-     "link": "https://www.chosun.com/economy/tech_it/2026/11/29/GFU7OX32OJASTKSUUDV7OADS3U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-11-29T18:01:00+09:00",
-     "by": "chosun.com"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 54,
+   "count": 55,
    "items": [
+    {
+     "title": "국민대, 자율주행 인공지능대회 수상",
+     "link": "https://www.naeil.com/news/read/610438?ref=naver",
+     "t": "2026-11-29T21:54:00+09:00",
+     "by": "naeil.com"
+    },
+    {
+     "title": "광주 송정·평동·첨단에 자율주행 차 현장 실증 실시",
+     "link": "https://www.ikbc.co.kr/article/view/kbc202611290038",
+     "t": "2026-11-29T21:12:00+09:00",
+     "by": "ikbc.co.kr"
+    },
     {
      "title": "경주시, 스마트 모빌리티 구축…AI 교통관리· 자율주행 도입",
      "link": "https://www.nocutnews.co.kr/news/6614233?utm_source=naver&utm_medium=article&utm_campaign=20261129210605",
@@ -58,25 +70,19 @@
      "link": "https://www.newspim.com/news/view/20261129000164",
      "t": "2026-11-29T20:32:00+09:00",
      "by": "newspim.com"
-    },
-    {
-     "title": "광주 자율주행 실증차 1호 30일 도로 투입",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=413400",
-     "t": "2026-11-29T20:20:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "자율주행 차 30일부터 광주 도심 달린다..내년 1월 200대까지 확대",
-     "link": "https://kpenews.com/View.aspx?No=4334619",
-     "t": "2026-11-29T20:18:00+09:00",
-     "by": "kpenews.com"
     }
    ]
   },
   {
    "name": "지구 883바퀴",
-   "count": 30,
+   "count": 31,
    "items": [
+    {
+     "title": "45도 사막서 지구 883바퀴 극한 주행 ' 현대차 품질 비결'",
+     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=587892",
+     "t": "2026-11-29T21:43:00+09:00",
+     "by": "ulsanpress.net"
+    },
     {
      "title": "현대차그룹, 美 사막서 '지구 883바퀴' 시험 주행",
      "link": "http://www.ujeil.com/news/articleView.html?idxno=396069",
@@ -100,12 +106,6 @@
      "link": "https://www.econovill.com/news/articleView.html?idxno=758800",
      "t": "2026-11-29T16:38:00+09:00",
      "by": "econovill.com"
-    },
-    {
-     "title": "45도 사막서 지구 883바퀴 달렸다... 현대차그룹 美 주행 시험장 테스트...",
-     "link": "https://www.sportsworldi.com/newsView/20261129507688",
-     "t": "2026-11-29T15:09:00+09:00",
-     "by": "sportsworldi.com"
     }
    ]
   },
@@ -113,6 +113,12 @@
    "name": "전기차",
    "count": 21,
    "items": [
+    {
+     "title": "\"전기차 국내생산세액공제, 부처 검토결과 보고 판단\"",
+     "link": "https://www.fnnews.com/news/202611292118599394",
+     "t": "2026-11-29T21:20:00+09:00",
+     "by": "fnnews.com"
+    },
     {
      "title": "정부, ‘골든타임’ 사수 총력…전기차 국내생산세액공제 막판 진통",
      "link": "https://www.yeongnam.com/web/view.php?key=20261129027073652",
@@ -136,19 +142,19 @@
      "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1556145",
      "t": "2026-11-29T18:58:00+09:00",
      "by": "knnews.co.kr"
-    },
-    {
-     "title": "李대통령, 전기차 국내생산세액공제 여부 부처 검토 후 판단",
-     "link": "https://www.fnnews.com/news/202611291733301912",
-     "t": "2026-11-29T17:40:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   },
   {
    "name": "전기 SUV",
-   "count": 8,
+   "count": 9,
    "items": [
+    {
+     "title": "현대 차, 광저우서 소형 전기 SUV '머큐리' 공개",
+     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=587853",
+     "t": "2026-11-29T21:42:00+09:00",
+     "by": "ulsanpress.net"
+    },
     {
      "title": "현대 차, 중국서 소형 전기 SUV 공개....2030년까지 24개 차종 투입",
      "link": "http://www.ujeil.com/news/articleView.html?idxno=396108",
@@ -172,12 +178,6 @@
      "link": "https://www.gpkorea.com/news/articleView.html?idxno=149120",
      "t": "2026-11-29T08:32:00+09:00",
      "by": "gpkorea.com"
-    },
-    {
-     "title": "현대차, 중국 공략할 소형 전기 SUV 공개…'아이오닉 M' 내년 출시",
-     "link": "https://www.fetv.co.kr/news/articleView.html?idxno=314447",
-     "t": "2026-11-29T07:00:00+09:00",
-     "by": "fetv.co.kr"
     }
    ]
   },

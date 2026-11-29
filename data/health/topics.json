@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-29T21:08:41.052694+09:00",
+ "updated": "2026-11-29T22:08:28.474327+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 31,
+   "count": 32,
    "angles": [
     "효능",
     "에 좋은",
@@ -12,6 +12,12 @@
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "[2026 국립순천대학교 Startup 창업 이야기] 도담쌀 이용한 혈당 조절 베...",
+     "link": "https://magazine.hankyung.com/job-joy/article/202611297500d",
+     "t": "2026-11-29T21:48:00+09:00",
+     "by": "magazine.hankyung.com"
+    },
     {
      "title": "밥, ‘보온 모드’에 보관 마세요… 혈당 관리 어려워집니다",
      "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702297.html",
@@ -35,12 +41,6 @@
      "link": "https://kormedi.com/?p=2914765",
      "t": "2026-11-29T11:06:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "\"걷지 않고, 뛰지 않아도 혈당 떨어져\"⋯달리기보다 효과 좋은 '이 운동...",
-     "link": "http://www.inews24.com/view/2031162",
-     "t": "2026-11-29T10:01:00+09:00",
-     "by": "inews24.com"
     }
    ]
   },
@@ -252,7 +252,7 @@
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 12,
+   "count": 11,
    "angles": [
     "부작용",
     "에 좋은"
@@ -792,26 +792,6 @@
    ]
   },
   {
-   "name": "김치",
-   "kind": "식품·제철",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "김치 담그다 병원 갈라…김장철 무릎·허리 건강 지키려면",
-     "link": "https://www.segye.com/newsView/20261128503428?OutUrl=naver",
-     "t": "2026-11-28T11:11:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "농수산식품유통공사(aT), 중국 선전 APEC 홍보전·모스크바 김치 페스티...",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=729648",
-     "t": "2026-11-26T21:10:00+09:00",
-     "by": "cstimes.com"
-    }
-   ]
-  },
-  {
    "name": "낫토",
    "kind": "식품·제철",
    "count": 2,
@@ -983,6 +963,26 @@
      "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=214885",
      "t": "2026-11-27T15:08:00+09:00",
      "by": "100ssd.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "폐암",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "“폐암 걸렸을 때 나타나는 증상”… ‘손가락 모양’ 변한다는데",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702093.html",
+     "t": "2026-11-29T16:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "'527억 실탄 장전' 보로노이 … 폐암 신약 임상 키워 FDA 가속승인 도전",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/27/2026112750129.html",
+     "t": "2026-11-27T11:32:00+09:00",
+     "by": "biz.newdaily.co.kr"
     }
    ]
   }

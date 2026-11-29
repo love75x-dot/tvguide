@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:08:32.721506+09:00",
+ "updated": "2026-11-30T06:08:45.215728+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -86,6 +86,46 @@
    ]
   },
   {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 15,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "아빠의 담배, 엄마의 감기 약…첫 중독은 가장 가까운 곳?",
+     "link": "https://www.nocutnews.co.kr/news/6614241?utm_source=naver&utm_medium=article&utm_campaign=20261130060310",
+     "t": "2026-11-30T06:04:00+09:00",
+     "by": "nocutnews.co.kr"
+    },
+    {
+     "title": "[단상지대] 감기는 병원에 가면 일주일, 안 가면 7일",
+     "link": "https://www.yeongnam.com/web/view.php?key=20261128025072363",
+     "t": "2026-11-30T06:02:00+09:00",
+     "by": "yeongnam.com"
+    },
+    {
+     "title": "감기 걸리면 천식 악화되는 이유 규명…핵심 단백질 G-CSF 주목",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628302",
+     "t": "2026-11-29T14:40:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "몇 시간 만에 38도 고열·몸살… 감기와 완전히 다른 독감 의 시작 증상",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766326",
+     "t": "2026-11-29T09:40:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "당뇨병 환자는 감기 관리 법도 다르다… 약 함부로 먹지 말고, 혈당 자주...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702301.html",
+     "t": "2026-11-28T21:01:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "다이어트",
    "kind": "운동·생활",
    "count": 15,
@@ -129,47 +169,6 @@
    ]
   },
   {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 14,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "감기 걸리면 천식 악화되는 이유 규명…핵심 단백질 G-CSF 주목",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628302",
-     "t": "2026-11-29T14:40:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "몇 시간 만에 38도 고열·몸살… 감기와 완전히 다른 독감 의 시작 증상",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766326",
-     "t": "2026-11-29T09:40:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "당뇨병 환자는 감기 관리 법도 다르다… 약 함부로 먹지 말고, 혈당 자주...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702301.html",
-     "t": "2026-11-28T21:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "[건강꿀팁] 감기· 독감 차이와 증상 , 병원에 가야 하는 기준 '위험 신호...",
-     "link": "https://www.wikitree.co.kr/articles/1178611",
-     "t": "2026-11-28T17:12:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "\" 감기 조심하세요\" 한국전력·OK저축은행 선수단 감기 로 '콜록 콜록' [MD...",
-     "link": "https://www.mydaily.co.kr/page/view/2026112814210091078",
-     "t": "2026-11-28T14:23:00+09:00",
-     "by": "mydaily.co.kr"
-    }
-   ]
-  },
-  {
    "name": "단백질",
    "kind": "영양제",
    "count": 13,
@@ -177,6 +176,12 @@
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "[바이오유럽] 킴셀앤진 “빅파마 주목한 염증 유발 단백질 리지스틴…4...",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=335876",
+     "t": "2026-11-30T06:02:00+09:00",
+     "by": "yakup.com"
+    },
     {
      "title": "“단백질 풍부하고 지방은 적어” 11kg 뺀 신봉선이 먹는 ‘소고기 요리...",
      "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112701866.html",
@@ -200,12 +205,6 @@
      "link": "https://www.techm.kr/news/articleView.html?idxno=157892",
      "t": "2026-11-28T11:00:00+09:00",
      "by": "techm.kr"
-    },
-    {
-     "title": "KAIST, 유전자 조절 단백질로 치매 단백질 뭉침 억제 원리 규명",
-     "link": "http://www.brainmedia.co.kr/BrainScience/25760",
-     "t": "2026-11-28T09:24:00+09:00",
-     "by": "brainmedia.co.kr"
     }
    ]
   },
@@ -720,30 +719,28 @@
    ]
   },
   {
-   "name": "유방암",
+   "name": "염증",
    "kind": "질환·증상",
    "count": 3,
-   "angles": [
-    "부작용"
-   ],
+   "angles": [],
    "items": [
     {
-     "title": "“유방암 치료 후 골다공증 위험 증가”… 뼈 건강 지키는 ‘근력·균형...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/26/2026112602977.html",
-     "t": "2026-11-27T09:46:00+09:00",
-     "by": "health.chosun.com"
+     "title": "[바이오유럽] 킴셀앤진 “빅파마 주목한 염증 유발 단백질 리지스틴…4...",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=335876",
+     "t": "2026-11-30T06:02:00+09:00",
+     "by": "yakup.com"
     },
     {
-     "title": "'엔허투가 놓친 암세포 노린다'…지니너스, 58조 유방암 치료제 시장 정...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01230006645649984&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-11-27T07:07:00+09:00",
+     "title": "보습제를 발라도 입술 염증 되풀이된다면…구순염 원인 확인해야",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01157846645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-11-29T08:04:00+09:00",
      "by": "edaily.co.kr"
     },
     {
-     "title": "“의료 AI로 유방암 조기 발견하고 평생 관리…1차 의료기관 역할 넓힌...",
-     "link": "https://magazine.hankyung.com/business/article/202611160534b",
-     "t": "2026-11-27T06:01:00+09:00",
-     "by": "magazine.hankyung.com"
+     "title": "당뇨, 심혈관 질환에 암까지…‘만병의 근원’ 염증 줄이는 식품",
+     "link": "https://kormedi.com/?p=2914654",
+     "t": "2026-11-28T11:06:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },
@@ -773,6 +770,34 @@
      "link": "https://kormedi.com/?p=2911461",
      "t": "2026-11-27T08:03:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "폐암",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "폐암, 조기 발견과 수술 후 재발 예방에 집중해야",
+     "link": "http://www.newsmp.com/news/articleView.html?idxno=259598",
+     "t": "2026-11-30T06:02:00+09:00",
+     "by": "newsmp.com"
+    },
+    {
+     "title": "“폐암 걸렸을 때 나타나는 증상”… ‘손가락 모양’ 변한다는데",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702093.html",
+     "t": "2026-11-29T16:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "'527억 실탄 장전' 보로노이 … 폐암 신약 임상 키워 FDA 가속승인 도전",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/27/2026112750129.html",
+     "t": "2026-11-27T11:32:00+09:00",
+     "by": "biz.newdaily.co.kr"
     }
    ]
   },
@@ -889,22 +914,24 @@
    ]
   },
   {
-   "name": "염증",
+   "name": "유방암",
    "kind": "질환·증상",
    "count": 2,
-   "angles": [],
+   "angles": [
+    "부작용"
+   ],
    "items": [
     {
-     "title": "보습제를 발라도 입술 염증 되풀이된다면…구순염 원인 확인해야",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01157846645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-11-29T08:04:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "“유방암 치료 후 골다공증 위험 증가”… 뼈 건강 지키는 ‘근력·균형...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/26/2026112602977.html",
+     "t": "2026-11-27T09:46:00+09:00",
+     "by": "health.chosun.com"
     },
     {
-     "title": "당뇨, 심혈관 질환에 암까지…‘만병의 근원’ 염증 줄이는 식품",
-     "link": "https://kormedi.com/?p=2914654",
-     "t": "2026-11-28T11:06:00+09:00",
-     "by": "kormedi.com"
+     "title": "'엔허투가 놓친 암세포 노린다'…지니너스, 58조 유방암 치료제 시장 정...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01230006645649984&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-11-27T07:07:00+09:00",
+     "by": "edaily.co.kr"
     }
    ]
   },
@@ -948,26 +975,6 @@
      "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=214885",
      "t": "2026-11-27T15:08:00+09:00",
      "by": "100ssd.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "폐암",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "“폐암 걸렸을 때 나타나는 증상”… ‘손가락 모양’ 변한다는데",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702093.html",
-     "t": "2026-11-29T16:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "'527억 실탄 장전' 보로노이 … 폐암 신약 임상 키워 FDA 가속승인 도전",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/27/2026112750129.html",
-     "t": "2026-11-27T11:32:00+09:00",
-     "by": "biz.newdaily.co.kr"
     }
    ]
   },

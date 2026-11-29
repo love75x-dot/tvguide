@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T12:10:55.836066+09:00",
+ "updated": "2026-11-29T13:08:31.276885+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -47,12 +47,18 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 27,
+   "count": 28,
    "angles": [
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "[속보] “ 독감 유행 심상찮다”…입원환자 1천명 육박·초등생 중심 유...",
+     "link": "https://www.kyeonggi.com/article/20261129580053",
+     "t": "2026-11-29T12:36:00+09:00",
+     "by": "kyeonggi.com"
+    },
     {
      "title": "독감 보다 무서운 합병증 '폐렴'…고령자, 열 없어도 기력 떨어지면 의심",
      "link": "https://www.sisajournal.com/news/articleView.html?idxno=395143",
@@ -76,12 +82,6 @@
      "link": "https://bravo.etoday.co.kr/view/atc_view/20634",
      "t": "2026-11-29T07:00:00+09:00",
      "by": "bravo.etoday.co.kr"
-    },
-    {
-     "title": "주변에 독감 환자 많다 했더니...5주 연속 증가",
-     "link": "https://www.ytn.co.kr/_ln/0103_202611290545078069",
-     "t": "2026-11-29T05:45:00+09:00",
-     "by": "ytn.co.kr"
     }
    ]
   },
@@ -335,9 +335,15 @@
   {
    "name": "오미자",
    "kind": "식품·제철",
-   "count": 8,
+   "count": 9,
    "angles": [],
    "items": [
+    {
+     "title": "문경 오미자, 7년 연구 끝에 기능 성 인정…특허 독점 사업권 확보",
+     "link": "https://www.kbmaeil.com/article/20261129500328",
+     "t": "2026-11-29T13:06:00+09:00",
+     "by": "kbmaeil.com"
+    },
     {
      "title": "문경시, 한국 식품 연구원과 오미자 기술이전 협약",
      "link": "https://www.hidomin.com/news/articleView.html?idxno=731456",
@@ -361,12 +367,6 @@
      "link": "https://www.news2day.co.kr/article/20261128500026",
      "t": "2026-11-28T15:42:00+09:00",
      "by": "news2day.co.kr"
-    },
-    {
-     "title": "문경시, 오미자·콩 활용 당뇨 개선 식품 특허기술 독점 확보",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430037",
-     "t": "2026-11-28T08:38:00+09:00",
-     "by": "daily.hankooki.com"
     }
    ]
   },
@@ -536,7 +536,7 @@
   {
    "name": "수면",
    "kind": "운동·생활",
-   "count": 7,
+   "count": 6,
    "angles": [
     "부작용",
     "먹는 법"
@@ -690,6 +690,41 @@
    ]
   },
   {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 4,
+   "angles": [
+    "효능",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "유한양행 공식몰 버들장터, 블랙프라이데이 할인…10월 '유산균' 관심도...",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=202611291249425730d0a8833aad_23",
+     "t": "2026-11-29T12:54:00+09:00",
+     "by": "thebigdata.co.kr"
+    },
+    {
+     "title": "[체험기] 겨울철 , 미스트를 찾지 않았다...바르는 유산균 hy '아이오셀'",
+     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108346",
+     "t": "2026-11-27T15:00:00+09:00",
+     "by": "womentimes.co.kr"
+    },
+    {
+     "title": "“몸에 좋은 유산균, 효과 사라진다”⋯ 먹을 때 피해야 할 실수 4가지",
+     "link": "https://kormedi.com/?p=2911461",
+     "t": "2026-11-27T08:03:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "전문가가 꼽은 '유산균' 필요하다는 신호 6가지",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=580531&class=27&grp=",
+     "t": "2026-11-26T16:04:00+09:00",
+     "by": "joseilbo.com"
+    }
+   ]
+  },
+  {
    "name": "일본선",
    "kind": "기타",
    "count": 4,
@@ -783,35 +818,6 @@
      "link": "https://magazine.hankyung.com/business/article/202611160534b",
      "t": "2026-11-27T06:01:00+09:00",
      "by": "magazine.hankyung.com"
-    }
-   ]
-  },
-  {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 3,
-   "angles": [
-    "효능",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "[체험기] 겨울철 , 미스트를 찾지 않았다...바르는 유산균 hy '아이오셀'",
-     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108346",
-     "t": "2026-11-27T15:00:00+09:00",
-     "by": "womentimes.co.kr"
-    },
-    {
-     "title": "“몸에 좋은 유산균, 효과 사라진다”⋯ 먹을 때 피해야 할 실수 4가지",
-     "link": "https://kormedi.com/?p=2911461",
-     "t": "2026-11-27T08:03:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "전문가가 꼽은 '유산균' 필요하다는 신호 6가지",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=580531&class=27&grp=",
-     "t": "2026-11-26T16:04:00+09:00",
-     "by": "joseilbo.com"
     }
    ]
   },

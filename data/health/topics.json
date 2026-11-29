@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:40:13.596105+09:00",
+ "updated": "2026-11-30T03:10:52.916172+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -86,6 +86,49 @@
    ]
   },
   {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 15,
+   "angles": [
+    "효능",
+    "부작용",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "심장 건강 챙기고, 다이어트 효과까지… 커피 ‘이렇게’ 마셔라",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702085.html",
+     "t": "2026-11-30T03:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "미나, 수영복 입고 뽐낸 가녀린 몸매… 다이어트 비법은",
+     "link": "https://www.newsis.com/view/NISX20261127_0003886633",
+     "t": "2026-11-29T00:15:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "“조금만 먹어도 배 든든하다”… 30kg 감량 미자 추천 ‘다이어트 메뉴...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702248.html",
+     "t": "2026-11-28T22:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "퀸 와사비, 마운자로ㆍ 다이어트 근황",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288573",
+     "t": "2026-11-28T21:26:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
+     "title": "10kg 감량 후 다이어트 부작용 시달렸다더니…연우, '무쇠소녀단' 멤버...",
+     "link": "https://www.tenasia.co.kr/article/2026112859244",
+     "t": "2026-11-28T18:00:00+09:00",
+     "by": "tenasia.co.kr"
+    }
+   ]
+  },
+  {
    "name": "감기",
    "kind": "질환·증상",
    "count": 14,
@@ -123,49 +166,6 @@
      "link": "https://www.mydaily.co.kr/page/view/2026112814210091078",
      "t": "2026-11-28T14:23:00+09:00",
      "by": "mydaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 14,
-   "angles": [
-    "효능",
-    "부작용",
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "미나, 수영복 입고 뽐낸 가녀린 몸매… 다이어트 비법은",
-     "link": "https://www.newsis.com/view/NISX20261127_0003886633",
-     "t": "2026-11-29T00:15:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "“조금만 먹어도 배 든든하다”… 30kg 감량 미자 추천 ‘다이어트 메뉴...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702248.html",
-     "t": "2026-11-28T22:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "퀸 와사비, 마운자로ㆍ 다이어트 근황",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288573",
-     "t": "2026-11-28T21:26:00+09:00",
-     "by": "topstarnews.net"
-    },
-    {
-     "title": "10kg 감량 후 다이어트 부작용 시달렸다더니…연우, '무쇠소녀단' 멤버...",
-     "link": "https://www.tenasia.co.kr/article/2026112859244",
-     "t": "2026-11-28T18:00:00+09:00",
-     "by": "tenasia.co.kr"
-    },
-    {
-     "title": "“40대 맞아?” 이다희, 늘씬 수영복 자태⋯다이어트 단골 메뉴는 ‘이...",
-     "link": "https://kormedi.com/?p=2913361",
-     "t": "2026-11-28T15:05:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -574,6 +574,48 @@
    ]
   },
   {
+   "name": "커피",
+   "kind": "식품·제철",
+   "count": 5,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "심장 건강 챙기고, 다이어트 효과까지… 커피 ‘이렇게’ 마셔라",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702085.html",
+     "t": "2026-11-30T03:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "하루 커피 1~2잔 마신 혈전 환자, 재발 위험 절반 이상 낮아",
+     "link": "https://www.segye.com/newsView/20261129507484?OutUrl=naver",
+     "t": "2026-11-29T15:00:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "커피 하루 1~2잔 마셨더니…혈전 재발 위험 51% 낮았다",
+     "link": "https://sports.khan.co.kr/article/202611271045003?pt=nv",
+     "t": "2026-11-27T10:46:00+09:00",
+     "by": "sports.khan.co.kr"
+    },
+    {
+     "title": "커피 하루 1~2잔, 혈전 재발 위험 낮춘다",
+     "link": "https://sports.khan.co.kr/article/202611271045003?pt=nv",
+     "t": "2026-11-27T10:46:00+09:00",
+     "by": "sports.khan.co.kr"
+    },
+    {
+     "title": "커피 하루 1~2잔 마셨더니 혈전 재발 위험 51% 감소",
+     "link": "http://www.whosaeng.com/175688",
+     "t": "2026-11-27T10:24:00+09:00",
+     "by": "whosaeng.com"
+    }
+   ]
+  },
+  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 4,
@@ -639,41 +681,6 @@
      "link": "https://www.hidomin.com/news/articleView.html?idxno=731342",
      "t": "2026-11-27T16:08:00+09:00",
      "by": "hidomin.com"
-    }
-   ]
-  },
-  {
-   "name": "커피",
-   "kind": "식품·제철",
-   "count": 4,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "하루 커피 1~2잔 마신 혈전 환자, 재발 위험 절반 이상 낮아",
-     "link": "https://www.segye.com/newsView/20261129507484?OutUrl=naver",
-     "t": "2026-11-29T15:00:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "커피 하루 1~2잔 마셨더니…혈전 재발 위험 51% 낮았다",
-     "link": "https://sports.khan.co.kr/article/202611271045003?pt=nv",
-     "t": "2026-11-27T10:46:00+09:00",
-     "by": "sports.khan.co.kr"
-    },
-    {
-     "title": "커피 하루 1~2잔, 혈전 재발 위험 낮춘다",
-     "link": "https://sports.khan.co.kr/article/202611271045003?pt=nv",
-     "t": "2026-11-27T10:46:00+09:00",
-     "by": "sports.khan.co.kr"
-    },
-    {
-     "title": "커피 하루 1~2잔 마셨더니 혈전 재발 위험 51% 감소",
-     "link": "http://www.whosaeng.com/175688",
-     "t": "2026-11-27T10:24:00+09:00",
-     "by": "whosaeng.com"
     }
    ]
   },

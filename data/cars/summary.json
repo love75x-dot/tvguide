@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:08:42.638672+09:00",
+ "updated": "2026-11-29T16:08:40.467534+09:00",
  "hot": [
   {
    "name": "할리데이비슨",
@@ -13,8 +13,8 @@
   },
   {
    "name": "캐스퍼",
-   "count": 4,
-   "prev": 0,
+   "count": 3,
+   "prev": 1,
    "rise": 7,
    "moto": false,
    "why": [
@@ -23,21 +23,11 @@
   },
   {
    "name": "PV5",
-   "count": 4,
-   "prev": 0,
+   "count": 3,
+   "prev": 1,
    "rise": 4,
    "moto": false,
    "why": []
-  },
-  {
-   "name": "모델 Y",
-   "count": 3,
-   "prev": 1,
-   "rise": 5,
-   "moto": false,
-   "why": [
-    "중고차 시세"
-   ]
   },
   {
    "name": "쏘나타",
@@ -55,6 +45,16 @@
    "moto": false,
    "why": [
     "판매 1위",
+    "중고차 시세"
+   ]
+  },
+  {
+   "name": "모델 Y",
+   "count": 2,
+   "prev": 2,
+   "rise": 5,
+   "moto": false,
+   "why": [
     "중고차 시세"
    ]
   },

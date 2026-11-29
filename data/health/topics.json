@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:08:31.276885+09:00",
+ "updated": "2026-11-29T14:13:59.827252+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -12,6 +12,12 @@
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "혈당 에 좋다고 올리브유 한 숟갈?… “이건 아닙니다” [닥터한방]",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725367&ref=A",
+     "t": "2026-11-29T14:03:00+09:00",
+     "by": "kbs.co.kr"
+    },
     {
      "title": "혈당 관리의 복병…갑자기 혈당 급상승시키는 뜻밖의 원인",
      "link": "https://kormedi.com/?p=2914765",
@@ -35,19 +41,13 @@
      "link": "https://www.mt.co.kr/thebio/2026/11/29/2026112823001976221",
      "t": "2026-11-29T07:00:00+09:00",
      "by": "mt.co.kr"
-    },
-    {
-     "title": "\"달달하네\" 과당에 망가지는 몸...치솟는 혈당 누른 '○○'?",
-     "link": "https://www.mt.co.kr/thebio/2026/11/29/2026112823001976221",
-     "t": "2026-11-29T07:00:00+09:00",
-     "by": "mt.co.kr"
     }
    ]
   },
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 28,
+   "count": 29,
    "angles": [
     "에 좋은",
     "부작용"
@@ -55,6 +55,12 @@
    "items": [
     {
      "title": "[속보] “ 독감 유행 심상찮다”…입원환자 1천명 육박·초등생 중심 유...",
+     "link": "https://www.kyeonggi.com/article/20261129580053",
+     "t": "2026-11-29T12:36:00+09:00",
+     "by": "kyeonggi.com"
+    },
+    {
+     "title": "“ 독감 유행 심상찮다”…입원환자 1천명 육박·초등생 중심 유행",
      "link": "https://www.kyeonggi.com/article/20261129580053",
      "t": "2026-11-29T12:36:00+09:00",
      "by": "kyeonggi.com"
@@ -76,12 +82,6 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766326",
      "t": "2026-11-29T09:40:00+09:00",
      "by": "gukjenews.com"
-    },
-    {
-     "title": "[만화로 보는 시니어 뉴스] ‘40도 고열’ 독감 주의보",
-     "link": "https://bravo.etoday.co.kr/view/atc_view/20634",
-     "t": "2026-11-29T07:00:00+09:00",
-     "by": "bravo.etoday.co.kr"
     }
    ]
   },
@@ -170,6 +170,47 @@
    ]
   },
   {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 15,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "아토피·류마티스 경구 치료제, 투약 초기 콜레스테롤 관리해야",
+     "link": "https://www.segye.com/newsView/20261129506067?OutUrl=naver",
+     "t": "2026-11-29T13:16:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "“콜레스테롤 수치 뚝” 한고은이 ‘껍질째 갈아 마신다’는 과일",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112701489.html",
+     "t": "2026-11-29T05:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "“한국인 매일 먹는 ‘이것’, 살 빠지고 콜레스테롤 뚝”…英기자 극찬...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/11/26/20261126500243?wlog_tag3=naver",
+     "t": "2026-11-28T20:42:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "아토피·류마티스관절염 치료제, 복용 초기 콜레스테롤 관리",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=888770",
+     "t": "2026-11-28T11:14:00+09:00",
+     "by": "getnews.co.kr"
+    },
+    {
+     "title": "콜레스테롤 상승, 치료 중단은 '제로'…서울아산병원이 찾은 관리 해법",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065609717187770",
+     "t": "2026-11-27T19:44:00+09:00",
+     "by": "megaeconomy.co.kr"
+    }
+   ]
+  },
+  {
    "name": "치매",
    "kind": "질환·증상",
    "count": 14,
@@ -207,47 +248,6 @@
      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017560",
      "t": "2026-11-27T15:06:00+09:00",
      "by": "bosa.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 14,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "“콜레스테롤 수치 뚝” 한고은이 ‘껍질째 갈아 마신다’는 과일",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112701489.html",
-     "t": "2026-11-29T05:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "“한국인 매일 먹는 ‘이것’, 살 빠지고 콜레스테롤 뚝”…英기자 극찬...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/11/26/20261126500243?wlog_tag3=naver",
-     "t": "2026-11-28T20:42:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "아토피·류마티스관절염 치료제, 복용 초기 콜레스테롤 관리",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=888770",
-     "t": "2026-11-28T11:14:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "콜레스테롤 상승, 치료 중단은 '제로'…서울아산병원이 찾은 관리 해법",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065609717187770",
-     "t": "2026-11-27T19:44:00+09:00",
-     "by": "megaeconomy.co.kr"
-    },
-    {
-     "title": "우파다시티닙 복용 초기 콜레스테롤 상승…지질검사 필요",
-     "link": "http://www.bokuennews.com/news/article.html?no=287872",
-     "t": "2026-11-27T15:28:00+09:00",
-     "by": "bokuennews.com"
     }
    ]
   },
@@ -371,49 +371,9 @@
    ]
   },
   {
-   "name": "우유",
-   "kind": "식품·제철",
-   "count": 8,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "겨울철 더 중요한 칼슘 섭취…우유로 영양 보충",
-     "link": "https://www.sidae.com/article/2026112714565066420",
-     "t": "2026-11-27T15:05:00+09:00",
-     "by": "sidae.com"
-    },
-    {
-     "title": "칼슘 섭취 부족한 한국인… 겨울철 우유 한 잔이 필요한 이유",
-     "link": "https://www.sportschosun.com/life/2026-11-27/202611270100170860015846",
-     "t": "2026-11-27T11:12:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "한국인 부족 영양소 ‘칼슘’… 겨울철 우유 섭취가 중요한 이유",
-     "link": "https://view.asiae.co.kr/article/2026112710133605686",
-     "t": "2026-11-27T10:15:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "칼슘 섭취 부족한 국민 70.9%···우유 한 잔으로 영양 관리 시작해볼까",
-     "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=56879",
-     "t": "2026-11-27T09:12:00+09:00",
-     "by": "enetnews.co.kr"
-    },
-    {
-     "title": "겨울철 놓치기 쉬운 영양 관리…칼슘 보충엔 우유 한 잔",
-     "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=45889",
-     "t": "2026-11-27T09:06:00+09:00",
-     "by": "hemophilia.co.kr"
-    }
-   ]
-  },
-  {
    "name": "지방간",
    "kind": "질환·증상",
-   "count": 8,
+   "count": 7,
    "angles": [
     "부작용",
     "먹는 법",
@@ -449,87 +409,6 @@
      "link": "https://www.sportschosun.com/life/2026-11-26/202611270100168770015640",
      "t": "2026-11-27T08:10:00+09:00",
      "by": "sportschosun.com"
-    }
-   ]
-  },
-  {
-   "name": "칼슘",
-   "kind": "영양제",
-   "count": 8,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "겨울철 더 중요한 칼슘 섭취…우유로 영양 보충",
-     "link": "https://www.sidae.com/article/2026112714565066420",
-     "t": "2026-11-27T15:05:00+09:00",
-     "by": "sidae.com"
-    },
-    {
-     "title": "칼슘 섭취 부족한 한국인… 겨울철 우유 한 잔이 필요한 이유",
-     "link": "https://www.sportschosun.com/life/2026-11-27/202611270100170860015846",
-     "t": "2026-11-27T11:12:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "한국인 부족 영양소 ‘칼슘’… 겨울철 우유 섭취가 중요한 이유",
-     "link": "https://view.asiae.co.kr/article/2026112710133605686",
-     "t": "2026-11-27T10:15:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "칼슘 섭취 부족한 국민 70.9%···우유 한 잔으로 영양 관리 시작해볼까",
-     "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=56879",
-     "t": "2026-11-27T09:12:00+09:00",
-     "by": "enetnews.co.kr"
-    },
-    {
-     "title": "겨울철 놓치기 쉬운 영양 관리…칼슘 보충엔 우유 한 잔",
-     "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=45889",
-     "t": "2026-11-27T09:06:00+09:00",
-     "by": "hemophilia.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "불면증",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "부작용",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "\"불면증 치료 선택지 넓어진다\"…DORA 등장과 맞춤형 복합치료",
-     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550160",
-     "t": "2026-11-29T10:52:00+09:00",
-     "by": "kpanews.co.kr"
-    },
-    {
-     "title": "불면증에 수면 무호흡증 겹치면 심혈관 질환 위험 3배",
-     "link": "https://www.joongang.co.kr/article/25482695",
-     "t": "2026-11-28T00:35:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "\"잠못드는 2030, 수면부족-불면증 구별 필요\"",
-     "link": "https://dailymedi.com/news/news_view.php?wr_id=943071",
-     "t": "2026-11-27T17:54:00+09:00",
-     "by": "dailymedi.com"
-    },
-    {
-     "title": "성인 틱장애, 불면증·공황장애 동반되면 자율신경실조증 검사·치료 필...",
-     "link": "http://www.bokuennews.com/news/article.html?no=287862",
-     "t": "2026-11-27T14:58:00+09:00",
-     "by": "bokuennews.com"
-    },
-    {
-     "title": "불면증·강박증·불안장애, 증상 간 상호작용 고려한 진단과 치료 중요",
-     "link": "https://edu.donga.com/news/articleView.html?idxno=114122",
-     "t": "2026-11-27T13:08:00+09:00",
-     "by": "edu.donga.com"
     }
    ]
   },
@@ -571,6 +450,86 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=627757",
      "t": "2026-11-26T18:36:00+09:00",
      "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "우유",
+   "kind": "식품·제철",
+   "count": 6,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "겨울철 더 중요한 칼슘 섭취…우유로 영양 보충",
+     "link": "https://www.sidae.com/article/2026112714565066420",
+     "t": "2026-11-27T15:05:00+09:00",
+     "by": "sidae.com"
+    },
+    {
+     "title": "칼슘 섭취 부족한 한국인… 겨울철 우유 한 잔이 필요한 이유",
+     "link": "https://www.sportschosun.com/life/2026-11-27/202611270100170860015846",
+     "t": "2026-11-27T11:12:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "한국인 부족 영양소 ‘칼슘’… 겨울철 우유 섭취가 중요한 이유",
+     "link": "https://view.asiae.co.kr/article/2026112710133605686",
+     "t": "2026-11-27T10:15:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "칼슘 섭취 부족한 국민 70.9%···우유 한 잔으로 영양 관리 시작해볼까",
+     "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=56879",
+     "t": "2026-11-27T09:12:00+09:00",
+     "by": "enetnews.co.kr"
+    },
+    {
+     "title": "겨울철 놓치기 쉬운 영양 관리…칼슘 보충엔 우유 한 잔",
+     "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=45889",
+     "t": "2026-11-27T09:06:00+09:00",
+     "by": "hemophilia.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "칼슘",
+   "kind": "영양제",
+   "count": 6,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "겨울철 더 중요한 칼슘 섭취…우유로 영양 보충",
+     "link": "https://www.sidae.com/article/2026112714565066420",
+     "t": "2026-11-27T15:05:00+09:00",
+     "by": "sidae.com"
+    },
+    {
+     "title": "칼슘 섭취 부족한 한국인… 겨울철 우유 한 잔이 필요한 이유",
+     "link": "https://www.sportschosun.com/life/2026-11-27/202611270100170860015846",
+     "t": "2026-11-27T11:12:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "한국인 부족 영양소 ‘칼슘’… 겨울철 우유 섭취가 중요한 이유",
+     "link": "https://view.asiae.co.kr/article/2026112710133605686",
+     "t": "2026-11-27T10:15:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "칼슘 섭취 부족한 국민 70.9%···우유 한 잔으로 영양 관리 시작해볼까",
+     "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=56879",
+     "t": "2026-11-27T09:12:00+09:00",
+     "by": "enetnews.co.kr"
+    },
+    {
+     "title": "겨울철 놓치기 쉬운 영양 관리…칼슘 보충엔 우유 한 잔",
+     "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=45889",
+     "t": "2026-11-27T09:06:00+09:00",
+     "by": "hemophilia.co.kr"
     }
    ]
   },
@@ -652,6 +611,46 @@
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=887878",
      "t": "2026-11-27T08:30:00+09:00",
      "by": "hansbiz.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "불면증",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "\"불면증 치료 선택지 넓어진다\"…DORA 등장과 맞춤형 복합치료",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550160",
+     "t": "2026-11-29T10:52:00+09:00",
+     "by": "kpanews.co.kr"
+    },
+    {
+     "title": "불면증에 수면 무호흡증 겹치면 심혈관 질환 위험 3배",
+     "link": "https://www.joongang.co.kr/article/25482695",
+     "t": "2026-11-28T00:35:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "\"잠못드는 2030, 수면부족-불면증 구별 필요\"",
+     "link": "https://dailymedi.com/news/news_view.php?wr_id=943071",
+     "t": "2026-11-27T17:54:00+09:00",
+     "by": "dailymedi.com"
+    },
+    {
+     "title": "성인 틱장애, 불면증·공황장애 동반되면 자율신경실조증 검사·치료 필...",
+     "link": "http://www.bokuennews.com/news/article.html?no=287862",
+     "t": "2026-11-27T14:58:00+09:00",
+     "by": "bokuennews.com"
+    },
+    {
+     "title": "불면증·강박증·불안장애, 증상 간 상호작용 고려한 진단과 치료 중요",
+     "link": "https://edu.donga.com/news/articleView.html?idxno=114122",
+     "t": "2026-11-27T13:08:00+09:00",
+     "by": "edu.donga.com"
     }
    ]
   },

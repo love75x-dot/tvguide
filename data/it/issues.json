@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:10:49.586298+09:00",
+ "updated": "2026-11-30T02:11:01.975888+09:00",
  "all": [
   {
    "name": "템빨 오버기어드",
@@ -34,42 +34,6 @@
      "link": "https://www.munhwa.com/article/11634867?ref=naver",
      "t": "2026-11-29T14:26:00+09:00",
      "by": "munhwa.com"
-    }
-   ]
-  },
-  {
-   "name": "개인정보 유출",
-   "count": 19,
-   "items": [
-    {
-     "title": "순창군립도서관 개인정보 유출 추가 피해 방지 총력",
-     "link": "http://www.jjn.co.kr/news/articleView.html?idxno=1058621",
-     "t": "2026-11-29T17:28:00+09:00",
-     "by": "jjn.co.kr"
-    },
-    {
-     "title": "다나와 해킹 으로 회원 개인정보 유출 …서비스 순차 재개",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002089",
-     "t": "2026-11-29T16:50:00+09:00",
-     "by": "it.chosun.com"
-    },
-    {
-     "title": "사흘간 먹통 된 다나와…\" 해킹 에 개인정보 유출 \"",
-     "link": "https://www.mt.co.kr/tech/2026/11/29/2026112915294370210",
-     "t": "2026-11-29T15:32:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "인터넷우체국 해킹 으로 개인정보 유출 …하루치만 11만 명 넘어",
-     "link": "https://www.donga.com/news/Economy/article/all/20261129/135109631/1",
-     "t": "2026-11-29T15:22:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "'우체국 해킹 ' 하루 11만명 개인정보 유출 …\"내일 윤곽\"",
-     "link": "https://www.nocutnews.co.kr/news/6614145?utm_source=naver&utm_medium=article&utm_campaign=20261129151702",
-     "t": "2026-11-29T15:18:00+09:00",
-     "by": "nocutnews.co.kr"
     }
    ]
   },
@@ -111,8 +75,14 @@
   },
   {
    "name": "해킹",
-   "count": 34,
+   "count": 33,
    "items": [
+    {
+     "title": "[Interview] 콜드체인 해킹 사전 경고 클래로티 팀82 아미르 잘츠만 취약...",
+     "link": "https://economychosun.com/site/data/html_dir/2026/11/23/2026112300012.html",
+     "t": "2026-11-30T01:50:00+09:00",
+     "by": "economychosun.com"
+    },
     {
      "title": "인터넷우체국 해킹 공격 받아 고객 11만명 개인 정보 털렸다",
      "link": "https://www.chosun.com/economy/tech_it/2026/11/30/EJLH3YK44FGMTAJGRNGUDQ2SQQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
@@ -136,19 +106,55 @@
      "link": "https://www.koit.co.kr/news/articleView.html?idxno=210142",
      "t": "2026-11-29T19:04:00+09:00",
      "by": "koit.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "개인정보 유출",
+   "count": 17,
+   "items": [
+    {
+     "title": "순창군립도서관 개인정보 유출 추가 피해 방지 총력",
+     "link": "http://www.jjn.co.kr/news/articleView.html?idxno=1058621",
+     "t": "2026-11-29T17:28:00+09:00",
+     "by": "jjn.co.kr"
     },
     {
-     "title": "다나와 해킹 , 일부 회원 이름·아이디·전화번호 유출 확인",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209832",
-     "t": "2026-11-29T18:26:00+09:00",
-     "by": "dailysecu.com"
+     "title": "다나와 해킹 으로 회원 개인정보 유출 …서비스 순차 재개",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002089",
+     "t": "2026-11-29T16:50:00+09:00",
+     "by": "it.chosun.com"
+    },
+    {
+     "title": "사흘간 먹통 된 다나와…\" 해킹 에 개인정보 유출 \"",
+     "link": "https://www.mt.co.kr/tech/2026/11/29/2026112915294370210",
+     "t": "2026-11-29T15:32:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "인터넷우체국 해킹 으로 개인정보 유출 …하루치만 11만 명 넘어",
+     "link": "https://www.donga.com/news/Economy/article/all/20261129/135109631/1",
+     "t": "2026-11-29T15:22:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "'우체국 해킹 ' 하루 11만명 개인정보 유출 …\"내일 윤곽\"",
+     "link": "https://www.nocutnews.co.kr/news/6614145?utm_source=naver&utm_medium=article&utm_campaign=20261129151702",
+     "t": "2026-11-29T15:18:00+09:00",
+     "by": "nocutnews.co.kr"
     }
    ]
   },
   {
    "name": "넥슨",
-   "count": 26,
+   "count": 27,
    "items": [
+    {
+     "title": "갤럭시 스토어 휩쓸었다, 넥슨 '아주르 프로밀리아' 1위",
+     "link": "https://www.gameple.co.kr/news/articleView.html?idxno=217098",
+     "t": "2026-11-30T01:36:00+09:00",
+     "by": "gameple.co.kr"
+    },
     {
      "title": "[게임소식] 넥슨 ‘템빨’ 구글 매출 1위…스마일게이트 E7WC 키스 우승",
      "link": "https://sateconomy.co.kr/news/view/1065604702803704",
@@ -172,19 +178,19 @@
      "link": "https://www.hankyung.com/article/2026112971991",
      "t": "2026-11-29T17:34:00+09:00",
      "by": "hankyung.com"
-    },
-    {
-     "title": "[핫 게임 ] 넥슨·엔씨, 파레이돌리아·아스트라에 오라티오 체험 프로그...",
-     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2391345",
-     "t": "2026-11-29T17:26:00+09:00",
-     "by": "webeconomy.co.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 23,
+   "count": 24,
    "items": [
+    {
+     "title": "[뉴스이슈&비즈] SK, 반도체부터 AI서비스 까지… AI 기업들 모아 '100조 연...",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82115",
+     "t": "2026-11-30T01:30:00+09:00",
+     "by": "issuenbiz.com"
+    },
     {
      "title": "[사설] 반도체 공급 부족도, 車 생산량 감소도 “과잉생산”이라니…",
      "link": "https://www.donga.com/news/Opinion/article/all/20261129/135111732/2",
@@ -208,12 +214,6 @@
      "link": "http://www.cctimes.kr/news/articleView.html?idxno=939693",
      "t": "2026-11-29T20:14:00+09:00",
      "by": "cctimes.kr"
-    },
-    {
-     "title": "[사설] 자신들도 보조금 주며 韓 반도체 정책 비난하는 美",
-     "link": "https://www.fnnews.com/news/202611291839106666",
-     "t": "2026-11-29T18:40:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   }

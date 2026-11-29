@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:08:31.574755+09:00",
+ "updated": "2026-11-29T21:08:41.052694+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -170,47 +170,6 @@
    ]
   },
   {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 13,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "책을 읽으면 스트레스도 줄어든다고?…치매 위험까지 낮춘다는데",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60169",
-     "t": "2026-11-29T17:00:00+09:00",
-     "by": "weekly.chosun.com"
-    },
-    {
-     "title": "\"아침마다 달걀에 들기름 한 숟가락\"…신경과 전문의의 치매 예방법",
-     "link": "https://www.newsis.com/view/NISX20261129_0003887540",
-     "t": "2026-11-29T14:43:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "“숨만 쉬었는데 뇌에 치명적”… 치매 위험 높이는 ‘대기오염’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702099.html",
-     "t": "2026-11-28T14:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "KAIST, 유전자 조절 단백질로 치매 단백질 뭉침 억제 원리 규명",
-     "link": "http://www.brainmedia.co.kr/BrainScience/25760",
-     "t": "2026-11-28T09:24:00+09:00",
-     "by": "brainmedia.co.kr"
-    },
-    {
-     "title": "대덕구의회, 대상포진·치매·자살 예방 등 보건행정 집중 점검",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=516739",
-     "t": "2026-11-27T19:36:00+09:00",
-     "by": "newsworker.co.kr"
-    }
-   ]
-  },
-  {
    "name": "콜레스테롤",
    "kind": "질환·증상",
    "count": 13,
@@ -291,6 +250,88 @@
    ]
   },
   {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 12,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "책을 읽으면 스트레스도 줄어든다고?…치매 위험까지 낮춘다는데",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60169",
+     "t": "2026-11-29T17:00:00+09:00",
+     "by": "weekly.chosun.com"
+    },
+    {
+     "title": "\"아침마다 달걀에 들기름 한 숟가락\"…신경과 전문의의 치매 예방법",
+     "link": "https://www.newsis.com/view/NISX20261129_0003887540",
+     "t": "2026-11-29T14:43:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "“숨만 쉬었는데 뇌에 치명적”… 치매 위험 높이는 ‘대기오염’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702099.html",
+     "t": "2026-11-28T14:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "KAIST, 유전자 조절 단백질로 치매 단백질 뭉침 억제 원리 규명",
+     "link": "http://www.brainmedia.co.kr/BrainScience/25760",
+     "t": "2026-11-28T09:24:00+09:00",
+     "by": "brainmedia.co.kr"
+    },
+    {
+     "title": "대덕구의회, 대상포진·치매·자살 예방 등 보건행정 집중 점검",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=516739",
+     "t": "2026-11-27T19:36:00+09:00",
+     "by": "newsworker.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 10,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "임신성 당뇨 검사 전 금식, 50g과 100g이 다르다",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=413417",
+     "t": "2026-11-29T20:54:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
+     "title": "中 텐센트, AI 신약개발 논문 네이처 게재… 비만·당뇨·암 치료 돌파구",
+     "link": "https://www.g-enews.com/view.php?ud=2026112817301052690c8c1c064d_1",
+     "t": "2026-11-29T05:56:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "건강검진 ‘ 혈당 주의’ 떴다면 필독!…당뇨로 직행하는 최악의 야식·...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/11/28/20261128500030?wlog_tag3=naver",
+     "t": "2026-11-28T23:34:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "당뇨 진단 후 '첫 1년'이 평생 좌우…10년 뒤 합병증 위험 커진다",
+     "link": "https://www.newsis.com/view/NISX20261128_0003886985",
+     "t": "2026-11-28T15:04:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "\"운동 순서만 바꿔도 혈당 잡는다\"…당뇨 환자에게 유리한 순서는",
+     "link": "https://zdnet.co.kr/view/?no=20261127172324",
+     "t": "2026-11-28T11:52:00+09:00",
+     "by": "zdnet.co.kr"
+    }
+   ]
+  },
+  {
    "name": "오미자",
    "kind": "식품·제철",
    "count": 10,
@@ -325,47 +366,6 @@
      "link": "https://www.kbsm.net/news/view.php?idx=543641",
      "t": "2026-11-28T18:54:00+09:00",
      "by": "kbsm.net"
-    }
-   ]
-  },
-  {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "中 텐센트, AI 신약개발 논문 네이처 게재… 비만·당뇨·암 치료 돌파구",
-     "link": "https://www.g-enews.com/view.php?ud=2026112817301052690c8c1c064d_1",
-     "t": "2026-11-29T05:56:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "건강검진 ‘ 혈당 주의’ 떴다면 필독!…당뇨로 직행하는 최악의 야식·...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/11/28/20261128500030?wlog_tag3=naver",
-     "t": "2026-11-28T23:34:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "당뇨 진단 후 '첫 1년'이 평생 좌우…10년 뒤 합병증 위험 커진다",
-     "link": "https://www.newsis.com/view/NISX20261128_0003886985",
-     "t": "2026-11-28T15:04:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "\"운동 순서만 바꿔도 혈당 잡는다\"…당뇨 환자에게 유리한 순서는",
-     "link": "https://zdnet.co.kr/view/?no=20261127172324",
-     "t": "2026-11-28T11:52:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "당뇨, 심혈관 질환에 암까지…‘만병의 근원’ 염증 줄이는 식품",
-     "link": "https://kormedi.com/?p=2914654",
-     "t": "2026-11-28T11:06:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -574,47 +574,6 @@
    ]
   },
   {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "효능",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "영하 추위 뒤 영상 10도…널뛰는 날씨, 혈압 관리 어떻게 해야 할까 [건...",
-     "link": "https://www.segye.com/newsView/20261127511584?OutUrl=naver",
-     "t": "2026-11-28T20:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "혈압이 정상이어도 안심 못 해…심장성 쇼크, 몸의 변화 함께 살펴야",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01436646645650312&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-11-28T08:07:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "“혈압 떨어뜨리는 효과 ”… 아침에 즙 내서 한 잔 마시면 좋은 ‘쌉싸...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702186.html",
-     "t": "2026-11-28T04:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "찬바람 불면 혈압도 '들썩'…증상 없어도 안심 마세요",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=102484",
-     "t": "2026-11-27T09:30:00+09:00",
-     "by": "k-health.com"
-    },
-    {
-     "title": "유기농 먹거리·건강 관리 병행했더니…혈압·당화혈색소 개선",
-     "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200284",
-     "t": "2026-11-26T20:42:00+09:00",
-     "by": "doctorsnews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 4,
@@ -715,6 +674,41 @@
      "link": "http://www.whosaeng.com/175688",
      "t": "2026-11-27T10:24:00+09:00",
      "by": "whosaeng.com"
+    }
+   ]
+  },
+  {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "효능",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "영하 추위 뒤 영상 10도…널뛰는 날씨, 혈압 관리 어떻게 해야 할까 [건...",
+     "link": "https://www.segye.com/newsView/20261127511584?OutUrl=naver",
+     "t": "2026-11-28T20:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "혈압이 정상이어도 안심 못 해…심장성 쇼크, 몸의 변화 함께 살펴야",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01436646645650312&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-11-28T08:07:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "“혈압 떨어뜨리는 효과 ”… 아침에 즙 내서 한 잔 마시면 좋은 ‘쌉싸...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702186.html",
+     "t": "2026-11-28T04:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "찬바람 불면 혈압도 '들썩'…증상 없어도 안심 마세요",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=102484",
+     "t": "2026-11-27T09:30:00+09:00",
+     "by": "k-health.com"
     }
    ]
   },

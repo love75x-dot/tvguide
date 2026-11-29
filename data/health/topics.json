@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-29T10:10:46.423970+09:00",
+ "updated": "2026-11-29T11:10:50.039625+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 33,
+   "count": 34,
    "angles": [
     "효능",
     "에 좋은",
@@ -12,6 +12,12 @@
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "혈당 관리의 복병…갑자기 혈당 급상승시키는 뜻밖의 원인",
+     "link": "https://kormedi.com/?p=2914765",
+     "t": "2026-11-29T11:06:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "\"걷지 않고, 뛰지 않아도 혈당 떨어져\"⋯달리기보다 효과 좋은 '이 운동...",
      "link": "http://www.inews24.com/view/2031162",
@@ -35,24 +41,24 @@
      "link": "https://www.mt.co.kr/thebio/2026/11/29/2026112823001976221",
      "t": "2026-11-29T07:00:00+09:00",
      "by": "mt.co.kr"
-    },
-    {
-     "title": "“ 혈당 천천히 올라 체중 관리 에 도움”… 38kg 감량 김다예, ‘식후에...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/26/2026112603315.html",
-     "t": "2026-11-29T01:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 26,
+   "count": 27,
    "angles": [
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "독감 입원환자 970명, 지난겨울 정점 넘었다…초등생 확산 비상",
+     "link": "https://www.news1.kr/bio/general/6369404",
+     "t": "2026-11-29T10:55:00+09:00",
+     "by": "news1.kr"
+    },
     {
      "title": "몇 시간 만에 38도 고열·몸살… 감기와 완전히 다른 독감 의 시작 증상",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766326",
@@ -76,19 +82,13 @@
      "link": "https://www.sedaily.com/article/20120162?ref=naver",
      "t": "2026-11-28T21:06:00+09:00",
      "by": "sedaily.com"
-    },
-    {
-     "title": "[건강꿀팁] 감기· 독감 차이와 증상 , 병원에 가야 하는 기준 '위험 신호...",
-     "link": "https://www.wikitree.co.kr/articles/1178611",
-     "t": "2026-11-28T17:12:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 21,
+   "count": 20,
    "angles": [
     "부작용",
     "먹는 법",
@@ -212,46 +212,6 @@
    ]
   },
   {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 14,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "AI로 설계한 인공 단백질, 결함 있는 인슐린 수용체 활성화해 혈당 낮춰",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628273",
-     "t": "2026-11-28T12:42:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "[주말에 뭐먹지] 100kcal에 단백질 10g·당류 3g...겨울 밤 야식 죄책감 ...",
-     "link": "https://www.techm.kr/news/articleView.html?idxno=157892",
-     "t": "2026-11-28T11:00:00+09:00",
-     "by": "techm.kr"
-    },
-    {
-     "title": "KAIST, 유전자 조절 단백질로 치매 단백질 뭉침 억제 원리 규명",
-     "link": "http://www.brainmedia.co.kr/BrainScience/25760",
-     "t": "2026-11-28T09:24:00+09:00",
-     "by": "brainmedia.co.kr"
-    },
-    {
-     "title": "알츠하이머 단백질 없어도 기억력 저하…뇌 MRI서 단서 찾았다",
-     "link": "http://www.brainmedia.co.kr/BrainScience/25762",
-     "t": "2026-11-28T09:24:00+09:00",
-     "by": "brainmedia.co.kr"
-    },
-    {
-     "title": "50대 아침 식사, 굶는 것보다 중요한 단백질…김수연 의사의 추천 식단",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288098",
-     "t": "2026-11-27T20:38:00+09:00",
-     "by": "topstarnews.net"
-    }
-   ]
-  },
-  {
    "name": "치매",
    "kind": "질환·증상",
    "count": 14,
@@ -289,6 +249,46 @@
      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017560",
      "t": "2026-11-27T15:06:00+09:00",
      "by": "bosa.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 13,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "AI로 설계한 인공 단백질, 결함 있는 인슐린 수용체 활성화해 혈당 낮춰",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628273",
+     "t": "2026-11-28T12:42:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "[주말에 뭐먹지] 100kcal에 단백질 10g·당류 3g...겨울 밤 야식 죄책감 ...",
+     "link": "https://www.techm.kr/news/articleView.html?idxno=157892",
+     "t": "2026-11-28T11:00:00+09:00",
+     "by": "techm.kr"
+    },
+    {
+     "title": "KAIST, 유전자 조절 단백질로 치매 단백질 뭉침 억제 원리 규명",
+     "link": "http://www.brainmedia.co.kr/BrainScience/25760",
+     "t": "2026-11-28T09:24:00+09:00",
+     "by": "brainmedia.co.kr"
+    },
+    {
+     "title": "알츠하이머 단백질 없어도 기억력 저하…뇌 MRI서 단서 찾았다",
+     "link": "http://www.brainmedia.co.kr/BrainScience/25762",
+     "t": "2026-11-28T09:24:00+09:00",
+     "by": "brainmedia.co.kr"
+    },
+    {
+     "title": "50대 아침 식사, 굶는 것보다 중요한 단백질…김수연 의사의 추천 식단",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288098",
+     "t": "2026-11-27T20:38:00+09:00",
+     "by": "topstarnews.net"
     }
    ]
   },
@@ -344,6 +344,12 @@
    ],
    "items": [
     {
+     "title": "지방간 환자가 술까지?…\"심방세동 위험 확 뛴다\"",
+     "link": "https://www.newsis.com/view/NISX20261127_0003886418",
+     "t": "2026-11-29T11:01:00+09:00",
+     "by": "newsis.com"
+    },
+    {
      "title": "식물성 중심 '지구건강식단', 대사이상 관련 지방간 질환 발생 위험 낮춰",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628292",
      "t": "2026-11-28T19:24:00+09:00",
@@ -366,12 +372,6 @@
      "link": "https://www.sportschosun.com/life/2026-11-26/202611270100168770015640",
      "t": "2026-11-27T08:10:00+09:00",
      "by": "sportschosun.com"
-    },
-    {
-     "title": "지방간 위험 최대 42% 높아졌다… 매일 마시는 음료의 영향은?",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1195026",
-     "t": "2026-11-27T04:10:00+09:00",
-     "by": "ggilbo.com"
     }
    ]
   },
@@ -458,12 +458,18 @@
   {
    "name": "불면증",
    "kind": "질환·증상",
-   "count": 7,
+   "count": 8,
    "angles": [
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "\"불면증 치료 선택지 넓어진다\"…DORA 등장과 맞춤형 복합치료",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550160",
+     "t": "2026-11-29T10:52:00+09:00",
+     "by": "kpanews.co.kr"
+    },
     {
      "title": "불면증에 수면 무호흡증 겹치면 심혈관 질환 위험 3배",
      "link": "https://www.joongang.co.kr/article/25482695",
@@ -487,12 +493,6 @@
      "link": "https://edu.donga.com/news/articleView.html?idxno=114122",
      "t": "2026-11-27T13:08:00+09:00",
      "by": "edu.donga.com"
-    },
-    {
-     "title": "[의학칼럼] 불면증 치료, '페이스 메이커'가 필요하다",
-     "link": "https://www.news1.kr/local/moi/6367097",
-     "t": "2026-11-26T14:02:00+09:00",
-     "by": "news1.kr"
     }
    ]
   },
@@ -691,40 +691,6 @@
    ]
   },
   {
-   "name": "유방암",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "“유방암 치료 후 골다공증 위험 증가”… 뼈 건강 지키는 ‘근력·균형...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/26/2026112602977.html",
-     "t": "2026-11-27T09:46:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "'엔허투가 놓친 암세포 노린다'…지니너스, 58조 유방암 치료제 시장 정...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01230006645649984&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-11-27T07:07:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "“의료 AI로 유방암 조기 발견하고 평생 관리…1차 의료기관 역할 넓힌...",
-     "link": "https://magazine.hankyung.com/business/article/202611160534b",
-     "t": "2026-11-27T06:01:00+09:00",
-     "by": "magazine.hankyung.com"
-    },
-    {
-     "title": "'하루 한알'로 유방암 재발·사망 위험 30% '뚝'…꿈의 신약, 20년만에 美...",
-     "link": "https://www.imaeil.com/page/view/2026112610472056981",
-     "t": "2026-11-26T10:57:00+09:00",
-     "by": "imaeil.com"
-    }
-   ]
-  },
-  {
    "name": "일본선",
    "kind": "기타",
    "count": 4,
@@ -790,6 +756,34 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3452362",
      "t": "2026-11-26T15:34:00+09:00",
      "by": "newscj.com"
+    }
+   ]
+  },
+  {
+   "name": "유방암",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "“유방암 치료 후 골다공증 위험 증가”… 뼈 건강 지키는 ‘근력·균형...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/26/2026112602977.html",
+     "t": "2026-11-27T09:46:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "'엔허투가 놓친 암세포 노린다'…지니너스, 58조 유방암 치료제 시장 정...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01230006645649984&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-11-27T07:07:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "“의료 AI로 유방암 조기 발견하고 평생 관리…1차 의료기관 역할 넓힌...",
+     "link": "https://magazine.hankyung.com/business/article/202611160534b",
+     "t": "2026-11-27T06:01:00+09:00",
+     "by": "magazine.hankyung.com"
     }
    ]
   },
@@ -908,28 +902,6 @@
    ]
   },
   {
-   "name": "노로바이러스",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "[ 건강 칼럼] 연말 모임 뒤 구토·설사… 겨울철 노로바이러스, 가족에게...",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=95794",
-     "t": "2026-11-27T13:58:00+09:00",
-     "by": "thefairnews.co.kr"
-    },
-    {
-     "title": "광주 노로바이러스 검출률↑…\"식중독 예방 수칙 준수\"",
-     "link": "https://www.newsis.com/view/NISX20261126_0003884213",
-     "t": "2026-11-26T10:55:00+09:00",
-     "by": "newsis.com"
-    }
-   ]
-  },
-  {
    "name": "당근",
    "kind": "식품·제철",
    "count": 2,
@@ -1012,6 +984,26 @@
      "link": "http://www.techholic.co.kr/news/articleView.html?idxno=223828",
      "t": "2026-11-26T14:28:00+09:00",
      "by": "techholic.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "안구건조증",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "시금치부터 우슬까지…안구건조증 새 치료법",
+     "link": "https://www.dongascience.com/news/view/81079",
+     "t": "2026-11-28T18:01:00+09:00",
+     "by": "dongascience.com"
+    },
+    {
+     "title": "난방기 사용 늘어나는 겨울철 안구건조증, 안과전문의 맞춤 치료 필요",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=627953",
+     "t": "2026-11-26T14:46:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   }

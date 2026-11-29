@@ -1,10 +1,28 @@
 {
- "updated": "2026-11-29T10:10:46.423970+09:00",
+ "updated": "2026-11-29T11:10:50.039625+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 47,
+   "count": 40,
    "items": [
+    {
+     "title": "다나와 해킹 에 개인정보 유출 …주문내역·정산계좌·신분증 사본도 유출 ...",
+     "link": "https://www.dailian.co.kr/news/view/1720919/?sc=Naver",
+     "t": "2026-11-29T10:31:00+09:00",
+     "by": "dailian.co.kr"
+    },
+    {
+     "title": "순창군립도서관 해킹 공격 당해…이용자 개인정보 유출",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/11/29/2026112990013.html",
+     "t": "2026-11-29T10:27:00+09:00",
+     "by": "tvchosun.com"
+    },
+    {
+     "title": "번호·소속 다 털렸다…평강제일교회 개인정보 유출",
+     "link": "https://www.newsis.com/view/NISX20261129_0003887452",
+     "t": "2026-11-29T10:14:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "우체국도 뚫렸다…등기우편 수취인 11만명 개인정보 유출",
      "link": "https://www.hankyung.com/article/202611296600i",
@@ -16,30 +34,12 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766310",
      "t": "2026-11-29T09:20:00+09:00",
      "by": "gukjenews.com"
-    },
-    {
-     "title": "순창군립도서관 해킹 으로 개인정보 유출 …관리시스템 일시 중단",
-     "link": "https://www.yna.co.kr/view/AKR20261129008400055?input=1195m",
-     "t": "2026-11-29T07:26:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "[단독] 삼프로TV 운영사, 석 달 만에 또 개인정보 유출…무단 접근 보름...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209826",
-     "t": "2026-11-29T04:38:00+09:00",
-     "by": "dailysecu.com"
-    },
-    {
-     "title": "순창군립도서관 개인정보 유출…순창군, 긴급 대응 나서",
-     "link": "https://www.sportsseoul.com/news/read/1652871?ref=naver",
-     "t": "2026-11-28T23:47:00+09:00",
-     "by": "sportsseoul.com"
     }
    ]
   },
   {
    "name": "인터넷우체국 해킹",
-   "count": 30,
+   "count": 25,
    "items": [
     {
      "title": "인터넷우체국 해킹 …등기우편 고객 정보 11만명 이상 유출",
@@ -74,45 +74,51 @@
    ]
   },
   {
-   "name": "소상공인 마케팅",
-   "count": 12,
+   "name": "소상공인",
+   "count": 29,
    "items": [
     {
-     "title": "KT, 소상공인 대상 AI 마케팅 서비스 ‘소마 AI ’ 출시",
-     "link": "https://www.news1.kr/photos/8237923",
-     "t": "2026-11-29T10:06:00+09:00",
-     "by": "news1.kr"
+     "title": "KT, 소상공인 플랫폼 ‘사장이지’에 ‘소마 AI ’ 출시 …마케팅부터 매출...",
+     "link": "https://www.sportsseoul.com/news/read/1652933?ref=naver",
+     "t": "2026-11-29T11:09:00+09:00",
+     "by": "sportsseoul.com"
     },
     {
-     "title": "KT, 소상공인 마케팅 서비스 '소마 AI ' 출시 …마케팅 제안부터 성과 분석...",
-     "link": "https://www.ajunews.com/view/20261129094741129",
-     "t": "2026-11-29T10:00:00+09:00",
-     "by": "ajunews.com"
+     "title": "KT, 소상공인 AI 마케팅 서비스 '소마 AI ' 출시 …홍보 기획부터 콘텐츠 제...",
+     "link": "https://www.aitimes.kr/news/articleView.html?idxno=42937",
+     "t": "2026-11-29T11:04:00+09:00",
+     "by": "aitimes.kr"
     },
     {
-     "title": "KT, 소상공인 AI 마케팅 '소마 AI ' 출시 …매출분석도 업그레이드",
-     "link": "https://www.yna.co.kr/view/AKR20261129019400017?input=1195m",
-     "t": "2026-11-29T09:58:00+09:00",
-     "by": "yna.co.kr"
+     "title": "KT, 매장 정보와 날씨 반영한 소상공인 AI 마케팅 서비스 출시",
+     "link": "https://www.socialvalue.kr/news/view/1065578409157204",
+     "t": "2026-11-29T11:02:00+09:00",
+     "by": "socialvalue.kr"
     },
     {
-     "title": "KT, '사장이지'에 소상공인 마케팅 AI 출시",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=447885",
-     "t": "2026-11-29T09:50:00+09:00",
-     "by": "econonews.co.kr"
+     "title": "KT, '사장이지'에 AI 마케팅 서비스 출시 …소상공인 지원 강화",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719016",
+     "t": "2026-11-29T10:48:00+09:00",
+     "by": "digitaltoday.co.kr"
     },
     {
-     "title": "“가게 홍보도 AI 가 척척”…KT, 소상공인 마케팅 서비스 ‘소마 AI ’ 출...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01295606645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-11-29T09:46:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "KT, 소상공인 AI 마케팅 ‘소마 AI ’ 출시 …정교한 매출분석도",
+     "link": "https://sports.khan.co.kr/article/202611291041003?pt=nv",
+     "t": "2026-11-29T10:42:00+09:00",
+     "by": "sports.khan.co.kr"
     }
    ]
   },
   {
    "name": "해킹 피해",
-   "count": 8,
+   "count": 9,
    "items": [
+    {
+     "title": "SAT 주관기관도 해킹 피해…입시철 신규 계정 신청까지 막혔다",
+     "link": "https://www.joongang.co.kr/article/25482841",
+     "t": "2026-11-29T10:33:00+09:00",
+     "by": "joongang.co.kr"
+    },
     {
      "title": "디지털자산 해킹 피해 12조 원…금융 보안 원 \"선제적 안전장치 마련해야...",
      "link": "https://www.economytalk.kr/news/articleView.html?idxno=425600",
@@ -126,29 +132,29 @@
      "by": "mbn.mk.co.kr"
     },
     {
-     "title": "삼성증권 해킹 피해 고객 1만2168명…처음 발표보다 47.7% 많아",
-     "link": "https://www.ddaily.co.kr/page/view/2026112809240959915",
-     "t": "2026-11-28T11:10:00+09:00",
-     "by": "ddaily.co.kr"
-    },
-    {
      "title": "인터넷우체국도 해킹 피해...11만여명 개인정보 유출 확인",
      "link": "https://www.kgnews.co.kr/news/article.html?no=921510",
      "t": "2026-11-28T11:10:00+09:00",
      "by": "kgnews.co.kr"
     },
     {
-     "title": "인터넷우체국도 해킹 피해... 최소 11만3천여명 개인정보 유출",
-     "link": "https://vop.co.kr/A00001697806.html",
-     "t": "2026-11-28T10:38:00+09:00",
-     "by": "vop.co.kr"
+     "title": "삼성증권 해킹 피해 고객 1만2168명…처음 발표보다 47.7% 많아",
+     "link": "https://www.ddaily.co.kr/page/view/2026112809240959915",
+     "t": "2026-11-28T11:10:00+09:00",
+     "by": "ddaily.co.kr"
     }
    ]
   },
   {
    "name": "5G 단독모드",
-   "count": 8,
+   "count": 9,
    "items": [
+    {
+     "title": "LG유플러스, LTE망 의존 없는 5G 단독모드 전국망 상용 서비스",
+     "link": "http://www.datanews.co.kr/news/article.html?no=147908",
+     "t": "2026-11-29T10:12:00+09:00",
+     "by": "datanews.co.kr"
+    },
     {
      "title": "LG유플러스, 5G 단독모드 전국망 상용화...소비자 관심도 상승",
      "link": "https://www.thebigdata.co.kr/view.php?ud=202611271804479196bbceadc3c9_23",
@@ -168,52 +174,46 @@
      "by": "donga.com"
     },
     {
-     "title": "LG유플러스, 30일부터 5G 단독모드 전국 서비스 개시",
-     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=125840",
+     "title": "LG유플러스, 30일부터 5G 단독모드 전국 서비스",
+     "link": "https://www.seoultimes.news/news/article.html?no=2000102832",
      "t": "2026-11-29T09:00:00+09:00",
-     "by": "delighti.co.kr"
-    },
-    {
-     "title": "LG유플러스, 30일 5G 단독모드 전국 상용화…6G 전환 시동",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=120664",
-     "t": "2026-11-29T09:00:00+09:00",
-     "by": "businessplus.kr"
+     "by": "seoultimes.news"
     }
    ]
   },
   {
-   "name": "뚫렸다",
-   "count": 15,
+   "name": "삼성전자",
+   "count": 12,
    "items": [
     {
-     "title": "우체국도 뚫렸다…등기우편 수취인 11만명 개인정보 유출",
-     "link": "https://www.hankyung.com/article/202611296600i",
-     "t": "2026-11-29T09:49:00+09:00",
-     "by": "hankyung.com"
+     "title": "삼성전자 휴머노이드 베일 벗는다…CES서 ‘일하는 로봇’ 최초 공개",
+     "link": "https://biz.heraldcorp.com/article/10952744?ref=naver",
+     "t": "2026-11-29T10:32:00+09:00",
+     "by": "biz.heraldcorp.com"
     },
     {
-     "title": "美공군 '클라우드 원' 해킹…\"제어 영역까지 뚫렸다\"",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01259526645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-11-29T09:19:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "[단독] 삼성전자, 내년 하반기부터 ‘인간형 로봇’ 공장 투입…두뇌는...",
+     "link": "https://www.hani.co.kr/arti/economy/marketing/1289561.html",
+     "t": "2026-11-29T10:32:00+09:00",
+     "by": "hani.co.kr"
     },
     {
-     "title": "인터넷 우체국도 뚫렸다‥하루에 11만 건 유출",
-     "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6869376_37012.html",
-     "t": "2026-11-29T07:02:00+09:00",
-     "by": "imnews.imbc.com"
+     "title": "삼성전자, CES 2027서 인간형 로봇 첫선…제조 현장 혁신 승부수",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=848805",
+     "t": "2026-11-29T10:24:00+09:00",
+     "by": "jemin.com"
     },
     {
-     "title": "'또 해킹 ' 우체국도 뚫렸다…해외 IP로 11만3천명 정보 유출",
-     "link": "https://news.jtbc.co.kr/article/NB12330298?influxDiv=NAVER",
-     "t": "2026-11-28T20:45:00+09:00",
-     "by": "jtbc.co.kr"
+     "title": "삼성전자 반도체 조직 재편…SK하이닉스 AI 경쟁력 강화 주목",
+     "link": "https://www.sentv.co.kr/article/view/sentv202611290003",
+     "t": "2026-11-29T08:42:00+09:00",
+     "by": "sentv.co.kr"
     },
     {
-     "title": "인터넷우체국도 뚫렸다‥11만 명 개인정보 유출 '맞춤형 보이스피싱' 우...",
-     "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6869342_37004.html",
-     "t": "2026-11-28T20:02:00+09:00",
-     "by": "imnews.imbc.com"
+     "title": "'메모리 장인' 삼성전자 황상준 'HBM 역전' 겨냥, 차기 HBM·D램 선제 개...",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453028",
+     "t": "2026-11-29T06:00:00+09:00",
+     "by": "businesspost.co.kr"
     }
    ]
   }

@@ -1,18 +1,587 @@
 {
  "date": "2026-11-29",
- "updated": "2026-11-29T10:10:46.423970+09:00",
+ "updated": "2026-11-29T11:10:50.039625+09:00",
  "articles": [
   {
-   "title": "지구 883바퀴 달린 현대차 그룹…美 3000만대 판매 이끈 '품질 경영'",
-   "link": "https://www.fnnews.com/news/202611291003398978",
-   "t": "2026-11-29T10:10:00+09:00",
+   "title": "현대차그룹, 美 모하비 사막서 3540만㎞ 달렸다…미래차 검증 확대",
+   "link": "https://www.ddaily.co.kr/page/view/2026112909582414310",
+   "t": "2026-11-29T11:10:00+09:00",
+   "by": "ddaily.co.kr",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "제네시스",
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[2026 광저우] '파격가' 1회 충전 주행거리 1028km까지… BMW i3, 中 반격...",
+   "link": "https://www.starnewskorea.com/business-life/2026/11/29/2026112911010082821",
+   "t": "2026-11-29T11:09:00+09:00",
+   "by": "starnewskorea.com",
+   "tags": [
+    "수입차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차그룹 美사막서 주행 시험 지구 883바퀴 돌았다..3540만㎞ 돌파",
+   "link": "https://www.mt.co.kr/industry/2026/11/29/2026112909191938050",
+   "t": "2026-11-29T11:09:00+09:00",
+   "by": "mt.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "자율주행 시대 눈앞…광주서 1호 차량 '현장 실증'",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088957",
+   "t": "2026-11-29T11:08:00+09:00",
+   "by": "shinailbo.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "광주 자율주행 차 첫 시동…내년 1월 200대 목표",
+   "link": "https://www.dt.co.kr/article/12097774?ref=naver",
+   "t": "2026-11-29T11:04:00+09:00",
+   "by": "dt.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "광주 자율주행 실증도시 30일 첫 차량 투입…내년 1월까지 200대 투입",
+   "link": "https://www.ajunews.com/view/20261129101634216",
+   "t": "2026-11-29T11:02:00+09:00",
+   "by": "ajunews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "광주 자율주행 실증 30일 첫 운행…내년 1월까지 200대 투입 목표",
+   "link": "https://www.etoday.co.kr/news/view/2654025",
+   "t": "2026-11-29T11:02:00+09:00",
+   "by": "etoday.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "광주 자율주행 1호차 30일 도로로…내년 운행 3천대 예상",
+   "link": "https://www.nocutnews.co.kr/news/6613815?utm_source=naver&utm_medium=article&utm_campaign=20261129110100",
+   "t": "2026-11-29T11:02:00+09:00",
+   "by": "nocutnews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "광주 도심에 자율주행 차 200대 달린다…30일 첫 차량 투입",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01443206645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "t": "2026-11-29T11:02:00+09:00",
+   "by": "edaily.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "광주 자율주행 실증도시, '1호 차량' 실제 도로 달린다",
+   "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447078",
+   "t": "2026-11-29T11:02:00+09:00",
+   "by": "einfomax.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "\"전쟁 중 장수 안 바꾼다\"…4대 그룹, 부회장 승진 '0’",
+   "link": "https://www.asiatime.co.kr/article/20261129500036",
+   "t": "2026-11-29T11:02:00+09:00",
+   "by": "asiatime.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[기업기상도] 햇살 맞아 포근한 기업 vs 칼바람에 추운 기업",
+   "link": "http://www.yonhapnewstv.co.kr/news/MYH20261128174845Uv9",
+   "t": "2026-11-29T11:02:00+09:00",
+   "by": "yonhapnewstv.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "광주 자율주행 실증 첫발…연말 120대·내년 3000대 규모 확대",
+   "link": "https://www.etnews.com/20261129000041",
+   "t": "2026-11-29T11:01:00+09:00",
+   "by": "etnews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "전남광주 도심에 자율주행 차 첫 실증차량 30일 투입",
+   "link": "https://biz.heraldcorp.com/article/10952141?ref=naver",
+   "t": "2026-11-29T11:01:00+09:00",
+   "by": "biz.heraldcorp.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "광주 도심에 자율주행 '1호차' 달린다…연말까지 120대 투입",
+   "link": "https://www.fnnews.com/news/202611271547273864",
+   "t": "2026-11-29T11:01:00+09:00",
    "by": "fnnews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "광주 도심 달리는 자율주행 차…30일 첫 운행, 내년 1월 200대 투입",
+   "link": "https://www.nocutnews.co.kr/news/6613779?utm_source=naver&utm_medium=article&utm_campaign=20261129110100",
+   "t": "2026-11-29T11:01:00+09:00",
+   "by": "nocutnews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "광주 도심 곳곳 누빌 자율 차, 30일 현장 투입…내년 실증도시 5곳 추가",
+   "link": "https://view.asiae.co.kr/article/2026112818282854023",
+   "t": "2026-11-29T11:00:00+09:00",
+   "by": "view.asiae.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "광주 자율주행 실증차 30일 도입…송정·상무·첨단 주행",
+   "link": "https://www.news1.kr/local/gwangju-jeonnam/6368692",
+   "t": "2026-11-29T11:00:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "광주 자율주행 실증 1호차, 30일 첫 도심 운행",
+   "link": "https://www.newsis.com/view/NISX20261127_0003886353",
+   "t": "2026-11-29T11:00:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "광주 자율주행 실증도시 30일 첫 운행…내년 1월까지 200대 투입",
+   "link": "https://www.news1.kr/realestate/general/6368591",
+   "t": "2026-11-29T11:00:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "광주서 자율주행 차 200대 달린다…내년 전국 3000대로 확대",
+   "link": "https://www.fnnews.com/news/202611271504097566",
+   "t": "2026-11-29T11:00:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "전남 광주서 자율주행 1호 차량 달린다…시험운전자 탑승해 실증",
+   "link": "https://www.yna.co.kr/view/AKR20261129016000003?input=1195m",
+   "t": "2026-11-29T11:00:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "국토부, 30일 광주 자율주행 실증도시에서 1호 차량 실제 도로 운행",
+   "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121619",
+   "t": "2026-11-29T11:00:00+09:00",
+   "by": "bbsi.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "광주에 1호 자율주행 자동차 투입…연말 120대 투입 목표",
+   "link": "https://www.newsis.com/view/NISX20261129_0003887403",
+   "t": "2026-11-29T11:00:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차 그룹, 美 사막서 지구 883바퀴 달리며 품질 검증",
+   "link": "https://biz.chosun.com/industry/company/2026/11/29/MYKW7LA7JVCZDA3LMTPRLMX4NI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "t": "2026-11-29T10:59:00+09:00",
+   "by": "biz.chosun.com",
    "tags": [
     "현대",
     "기아",
     "제네시스",
     "전기차",
     "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차그룹, 모하비 사막서 3540만㎞ '품질 경영'",
+   "link": "https://www.the-today.com/news/articleView.html?idxno=94244",
+   "t": "2026-11-29T10:56:00+09:00",
+   "by": "the-today.com",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "제네시스",
+    "전기차",
+    "업계 이슈",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차그룹, 美 주행시험장 품질테스트 거리 누적 3540만㎞ 돌파 … 글로...",
+   "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=92844",
+   "t": "2026-11-29T10:54:00+09:00",
+   "by": "worktoday.co.kr",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "제네시스",
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "3차 ESS 1194MW 삼성SDI 63%·SK온 37% 양분..내달 4일 최종 확정",
+   "link": "https://kpenews.com/View.aspx?No=4334308",
+   "t": "2026-11-29T10:54:00+09:00",
+   "by": "kpenews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG전자부터 가온그룹까지…전자제품주 반등 이끈 두 가지 동력",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509267",
+   "t": "2026-11-29T10:50:00+09:00",
+   "by": "pinpointnews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "11년째 아내가 먹여 살리는데…차 3대· 오토바이 2대 거느린 남편",
+   "link": "https://www.mt.co.kr/entertainment/2026/11/29/2026112910400569035",
+   "t": "2026-11-29T10:46:00+09:00",
+   "by": "mt.co.kr",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "현대차그룹 美 주행 시험 누적 3540만km 돌파",
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087639",
+   "t": "2026-11-29T10:41:00+09:00",
+   "by": "jnilbo.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "경주시, 160억 투입해 미래형 스마트 교통도시 조성",
+   "link": "https://www.kmib.co.kr/article/20261129500139",
+   "t": "2026-11-29T10:40:00+09:00",
+   "by": "kmib.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "“중국산 이렇게까지 잘 팔릴 줄이야”…한국인들도 많이 탄다더니 ‘깜...",
+   "link": "https://www.sedaily.com/article/20120208?ref=naver",
+   "t": "2026-11-29T10:38:00+09:00",
+   "by": "sedaily.com",
+   "tags": [
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차 \"캘리포니아 주행 시험장 테스트거리 3540만㎞ 돌파\"",
+   "link": "http://www.newslock.co.kr/news/articleView.html?idxno=141254",
+   "t": "2026-11-29T10:34:00+09:00",
+   "by": "newslock.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "삼성전자 휴머노이드 베일 벗는다…CES서 ‘일하는 로봇’ 최초 공개",
+   "link": "https://biz.heraldcorp.com/article/10952744?ref=naver",
+   "t": "2026-11-29T10:32:00+09:00",
+   "by": "biz.heraldcorp.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "\"한때 100만대 넘게 팔았는데\"…현대차, 중국서 다시 승부수 [최수진의...",
+   "link": "https://www.hankyung.com/article/202611275204g",
+   "t": "2026-11-29T10:31:00+09:00",
+   "by": "hankyung.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "중국 잡으려다 한국까지?… 현대차 유럽 전략 시험대",
+   "link": "https://www.mediapen.com/news/view/1140879",
+   "t": "2026-11-29T10:30:00+09:00",
+   "by": "mediapen.com",
+   "tags": [
+    "현대",
+    "기아",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[DD 주간브리핑] 통신 3사 5G SA 상용화·AWS '리인벤트' 개막… AI 기업...",
+   "link": "https://www.ddaily.co.kr/page/view/2026112718434347414",
+   "t": "2026-11-29T10:23:00+09:00",
+   "by": "ddaily.co.kr",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "KGM·르노·GM",
+    "수입차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "안방 20%p 뺏기고 ‘6조 적자’⋯ 中 전기차 공습 앞, 내일 운명의 날",
+   "link": "https://www.viva100.com/article/20261129500264",
+   "t": "2026-11-29T10:22:00+09:00",
+   "by": "viva100.com",
+   "tags": [
+    "현대",
+    "기아",
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "판 커진 3차 ESS, 삼성SDI 웃었다…SK온도 물량 확대 [위클리배터리]",
+   "link": "https://www.ddaily.co.kr/page/view/2026112901580022012",
+   "t": "2026-11-29T10:22:00+09:00",
+   "by": "ddaily.co.kr",
+   "tags": [
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "전기차 경쟁력 강화안 곧 윤곽…생산세액공제 막판 조율",
+   "link": "https://news.mtn.co.kr/article/2026112910173541205",
+   "t": "2026-11-29T10:18:00+09:00",
+   "by": "mtn.co.kr",
+   "tags": [
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "\"가혹한 주행 검증이 경쟁력\".. 현대차 그룹, 캘리포니아 시험장 3540만km ...",
+   "link": "https://kpenews.com/View.aspx?No=4334284",
+   "t": "2026-11-29T10:16:00+09:00",
+   "by": "kpenews.com",
+   "tags": [
+    "현대",
+    "기아",
+    "제네시스",
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "지구 883바퀴 달린 현대 차그룹…美 주행시험 3540만㎞ 돌파",
+   "link": "https://www.ajunews.com/view/20261129100812194",
+   "t": "2026-11-29T10:16:00+09:00",
+   "by": "ajunews.com",
+   "tags": [
+    "현대",
+    "기아"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차그룹 캘리포니아 주행 시험장 테스트, 3540만km 돌파",
+   "link": "https://www.busan.com/view/busan/view.php?code=2026112910064137576",
+   "t": "2026-11-29T10:14:00+09:00",
+   "by": "busan.com",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "제네시스",
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "지구 883바퀴 달린 현대차 그룹…美 3000만대 판매 이끈 '품질 경영'",
+   "link": "https://www.fnnews.com/news/202611291003398978",
+   "t": "2026-11-29T10:10:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "기아",
+    "업계 이슈",
+    "전기차",
+    "제네시스",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -36,11 +605,11 @@
    "t": "2026-11-29T10:06:00+09:00",
    "by": "businessplus.kr",
    "tags": [
-    "현대",
     "기아",
-    "제네시스",
+    "업계 이슈",
     "전기차",
-    "업계 이슈"
+    "제네시스",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -64,12 +633,12 @@
    "t": "2026-11-29T10:02:00+09:00",
    "by": "press9.kr",
    "tags": [
-    "신차",
-    "현대",
     "기아",
-    "제네시스",
+    "신차",
+    "업계 이슈",
     "전기차",
-    "업계 이슈"
+    "제네시스",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -119,9 +688,9 @@
    "t": "2026-11-29T10:01:00+09:00",
    "by": "tf.co.kr",
    "tags": [
-    "현대",
     "기아",
-    "업계 이슈"
+    "업계 이슈",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -133,13 +702,13 @@
    "t": "2026-11-29T10:00:00+09:00",
    "by": "yna.co.kr",
    "tags": [
-    "신차",
-    "현대",
     "기아",
-    "제네시스",
-    "전기차",
+    "신차",
     "업계 이슈",
-    "판매·순위"
+    "전기차",
+    "제네시스",
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -151,11 +720,11 @@
    "t": "2026-11-29T10:00:00+09:00",
    "by": "nextdaily.co.kr",
    "tags": [
-    "현대",
     "기아",
-    "제네시스",
+    "업계 이슈",
     "전기차",
-    "업계 이슈"
+    "제네시스",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -167,11 +736,11 @@
    "t": "2026-11-29T10:00:00+09:00",
    "by": "g-enews.com",
    "tags": [
-    "현대",
     "기아",
-    "제네시스",
+    "업계 이슈",
     "전기차",
-    "업계 이슈"
+    "제네시스",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -207,12 +776,12 @@
    "t": "2026-11-29T09:58:00+09:00",
    "by": "bbsi.co.kr",
    "tags": [
-    "신차",
-    "현대",
     "기아",
-    "제네시스",
+    "신차",
+    "업계 이슈",
     "전기차",
-    "업계 이슈"
+    "제네시스",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -224,12 +793,12 @@
    "t": "2026-11-29T09:55:00+09:00",
    "by": "biz.heraldcorp.com",
    "tags": [
-    "신차",
-    "현대",
     "기아",
-    "제네시스",
+    "신차",
+    "업계 이슈",
     "전기차",
-    "업계 이슈"
+    "제네시스",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -242,9 +811,9 @@
    "by": "jnilbo.com",
    "tags": [
     "신차",
-    "현대",
+    "업계 이슈",
     "전기차",
-    "업계 이슈"
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -256,12 +825,12 @@
    "t": "2026-11-29T09:40:00+09:00",
    "by": "sportsseoul.com",
    "tags": [
-    "신차",
-    "현대",
     "기아",
-    "제네시스",
+    "신차",
+    "업계 이슈",
     "전기차",
-    "업계 이슈"
+    "제네시스",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -273,14 +842,14 @@
    "t": "2026-11-29T09:40:00+09:00",
    "by": "econonews.co.kr",
    "tags": [
-    "신차",
-    "현대",
     "기아",
-    "제네시스",
-    "전기차",
-    "업계 이슈",
     "리콜·결함",
-    "판매·순위"
+    "신차",
+    "업계 이슈",
+    "전기차",
+    "제네시스",
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -304,13 +873,13 @@
    "t": "2026-11-29T09:39:00+09:00",
    "by": "dailian.co.kr",
    "tags": [
-    "신차",
-    "현대",
     "기아",
-    "제네시스",
-    "전기차",
+    "신차",
     "업계 이슈",
-    "판매·순위"
+    "전기차",
+    "제네시스",
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -322,9 +891,9 @@
    "t": "2026-11-29T09:31:00+09:00",
    "by": "dt.co.kr",
    "tags": [
-    "현대",
     "기아",
-    "업계 이슈"
+    "업계 이슈",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -337,8 +906,8 @@
    "by": "choicenews.co.kr",
    "tags": [
     "신차",
-    "전기차",
-    "업계 이슈"
+    "업계 이슈",
+    "전기차"
    ],
    "cars": [],
    "flags": [],

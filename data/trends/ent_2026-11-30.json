@@ -18,18 +18,19 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
+   "last": "01:10",
    "best": 1,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 1,
-    "nate_int": 1
+    "nate_pop": 3,
+    "nate_int": 3
    },
    "count": 1,
    "inrank": true
@@ -51,18 +52,19 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
-   "best": 2,
+   "last": "01:10",
+   "best": 1,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 2,
-    "nate_int": 2
+    "nate_pop": 1,
+    "nate_int": 1
    },
    "count": 1,
    "inrank": true
@@ -91,18 +93,19 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
+   "last": "01:10",
    "best": 3,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3,
-    "nate_int": 3
+    "nate_pop": 4,
+    "nate_int": 5
    },
    "count": 2,
    "inrank": true
@@ -116,7 +119,8 @@
     "'100일의 거짓말' 박진영·김현주 사망···김유정, 진선규 처단",
     "박진영, 거사 앞두고 김유정에 미국 行 제안 \"같이 가자\"(100일의 거짓말)...",
     "박진영·김현주, 진선규 처단 후 죽음→김유정이 맞이한 독립 ('100일의 거...",
-    "박진영, 김유정과 미래 꿈꿨다 \"미국으로 떠나자\" ('100일의 거짓말')[셀럽..."
+    "박진영, 김유정과 미래 꿈꿨다 \"미국으로 떠나자\" ('100일의 거짓말')[셀럽...",
+    "진선규, '김유정 母' 송지효 잔혹 살해…'100일의 거짓말' 최종회 결말 관..."
    ],
    "links": [
     "https://news.nate.com/view/20261129n16483",
@@ -124,7 +128,8 @@
     "https://news.nate.com/view/20261129n16398",
     "https://news.nate.com/view/20261129n15933",
     "https://news.nate.com/view/20261129n16414",
-    "https://news.nate.com/view/20261129n15972"
+    "https://news.nate.com/view/20261129n15972",
+    "https://news.nate.com/view/20261129n01514"
    ],
    "articles": [
     {
@@ -156,23 +161,29 @@
      "title": "박진영, 김유정과 미래 꿈꿨다 \"미국으로 떠나자\" ('100일의 거짓말')[셀럽...",
      "link": "https://news.nate.com/view/20261129n15972",
      "media": "셀럽미디어"
+    },
+    {
+     "title": "진선규, '김유정 母' 송지효 잔혹 살해…'100일의 거짓말' 최종회 결말 관...",
+     "link": "https://news.nate.com/view/20261129n01514",
+     "media": "iMBC연예"
     }
    ],
    "first": "00:10",
-   "last": "00:10",
-   "best": 4,
+   "last": "01:10",
+   "best": 2,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
-    "nate_int": 4
+    "nate_pop": 2,
+    "nate_int": 2
    },
-   "count": 6,
+   "count": 7,
    "inrank": true
   },
   {
@@ -192,17 +203,18 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
-   "best": 6,
+   "last": "01:10",
+   "best": 5,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 6,
+    "nate_pop": 5,
     "nate_int": 6
    },
    "count": 1,
@@ -225,17 +237,18 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
+   "last": "01:10",
    "best": 8,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
+    "nate_pop": 10,
     "nate_int": 11
    },
    "count": 1,
@@ -265,18 +278,19 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
+   "last": "01:10",
    "best": 9,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 13
+    "nate_pop": 16,
+    "nate_int": 18
    },
    "count": 2,
    "inrank": true
@@ -285,33 +299,41 @@
    "id": "c8",
    "title": "이승기, 아픈 ♥이다인 위해 독박 육아…'105억' 전세 사기 집 벗어나 힐링...",
    "titles": [
-    "이승기, 아픈 ♥이다인 위해 독박 육아…'105억' 전세 사기 집 벗어나 힐링..."
+    "이승기, 아픈 ♥이다인 위해 독박 육아…'105억' 전세 사기 집 벗어나 힐링...",
+    "이승기, ♥이다인 쉬는 새 딸 양갈래머리 빗으며 \"추노 머리예요\""
    ],
    "links": [
-    "https://news.nate.com/view/20261129n16005"
+    "https://news.nate.com/view/20261129n16005",
+    "https://news.nate.com/view/20261129n15554"
    ],
    "articles": [
     {
      "title": "이승기, 아픈 ♥이다인 위해 독박 육아…'105억' 전세 사기 집 벗어나 힐링...",
      "link": "https://news.nate.com/view/20261129n16005",
      "media": "OSEN"
+    },
+    {
+     "title": "이승기, ♥이다인 쉬는 새 딸 양갈래머리 빗으며 \"추노 머리예요\"",
+     "link": "https://news.nate.com/view/20261129n15554",
+     "media": "MK스포츠"
     }
    ],
    "first": "00:10",
-   "last": "00:10",
+   "last": "01:10",
    "best": 8,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 8
+    "nate_pop": 9,
+    "nate_int": 10
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -331,18 +353,19 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
-   "best": 9,
+   "last": "01:10",
+   "best": 7,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
-    "nate_int": 9
+    "nate_pop": 7,
+    "nate_int": 7
    },
    "count": 1,
    "inrank": true
@@ -364,18 +387,19 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
+   "last": "01:10",
    "best": 12,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 12
+    "nate_pop": 23,
+    "nate_int": 22
    },
    "count": 1,
    "inrank": true
@@ -397,10 +421,11 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
+   "last": "01:10",
    "best": 14,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
@@ -408,7 +433,7 @@
    ],
    "now": {
     "nate_pop": 14,
-    "nate_int": 21
+    "nate_int": 16
    },
    "count": 1,
    "inrank": true
@@ -430,18 +455,19 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
+   "last": "01:10",
    "best": 14,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 15,
-    "nate_int": 14
+    "nate_pop": 20,
+    "nate_int": 20
    },
    "count": 1,
    "inrank": true
@@ -491,18 +517,19 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
+   "last": "01:10",
    "best": 15,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 16,
-    "nate_int": 15
+    "nate_pop": 17,
+    "nate_int": 19
    },
    "count": 5,
    "inrank": true
@@ -524,18 +551,19 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
-   "best": 17,
+   "last": "01:10",
+   "best": 13,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 17,
-    "nate_int": 18
+    "nate_pop": 13,
+    "nate_int": 15
    },
    "count": 1,
    "inrank": true
@@ -557,10 +585,11 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
-   "best": 19,
+   "last": "01:10",
+   "best": 14,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
@@ -568,7 +597,7 @@
    ],
    "now": {
     "nate_pop": 19,
-    "nate_int": 19
+    "nate_int": 14
    },
    "count": 1,
    "inrank": true
@@ -590,18 +619,19 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
-   "best": 20,
+   "last": "01:10",
+   "best": 15,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 20
+    "nate_pop": 15,
+    "nate_int": 17
    },
    "count": 1,
    "inrank": true
@@ -630,18 +660,19 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
-   "best": 23,
+   "last": "01:10",
+   "best": 21,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 24
+    "nate_pop": 21,
+    "nate_int": 28
    },
    "count": 2,
    "inrank": true
@@ -663,18 +694,19 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
+   "last": "01:10",
    "best": 24,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 24,
-    "nate_int": 25
+    "nate_pop": 29,
+    "nate_int": 26
    },
    "count": 1,
    "inrank": true
@@ -696,18 +728,19 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
-   "best": 26,
+   "last": "01:10",
+   "best": 25,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 26
+    "nate_pop": 25,
+    "nate_int": 30
    },
    "count": 1,
    "inrank": true
@@ -743,18 +776,19 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
-   "best": 27,
+   "last": "01:10",
+   "best": 13,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 27,
-    "nate_int": 27
+    "nate_pop": 18,
+    "nate_int": 13
    },
    "count": 3,
    "inrank": true
@@ -776,18 +810,19 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
-   "best": 28,
+   "last": "01:10",
+   "best": 23,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 28,
-    "nate_int": 28
+    "nate_pop": 26,
+    "nate_int": 23
    },
    "count": 1,
    "inrank": true
@@ -809,18 +844,19 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
-   "best": 29,
+   "last": "01:10",
+   "best": 27,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 29,
-    "nate_int": 29
+    "nate_pop": 30,
+    "nate_int": 27
    },
    "count": 1,
    "inrank": true
@@ -842,10 +878,11 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
+   "last": "01:10",
    "best": 31,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_int"
@@ -873,16 +910,17 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
+   "last": "01:10",
    "best": 32,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 32
+    "nate_int": 40
    },
    "count": 1,
    "inrank": true
@@ -904,16 +942,17 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
+   "last": "01:10",
    "best": 36,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 36
+    "nate_int": 39
    },
    "count": 1,
    "inrank": true
@@ -935,16 +974,17 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
+   "last": "01:10",
    "best": 37,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 37
+    "nate_int": 38
    },
    "count": 1,
    "inrank": true
@@ -966,16 +1006,17 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
-   "best": 38,
+   "last": "01:10",
+   "best": 32,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 38
+    "nate_int": 32
    },
    "count": 1,
    "inrank": true
@@ -984,31 +1025,39 @@
    "id": "c28",
    "title": "\"멘탈 걱정된다\"…AOA 출신 지민, 파격 침대 노출 사진에 팬들 우려 쏟아...",
    "titles": [
-    "\"멘탈 걱정된다\"…AOA 출신 지민, 파격 침대 노출 사진에 팬들 우려 쏟아..."
+    "\"멘탈 걱정된다\"…AOA 출신 지민, 파격 침대 노출 사진에 팬들 우려 쏟아...",
+    "\"AOA 지민이라고?\" 속옷 노출 하루 만에 딴 사람 됐다…무슨 일이?"
    ],
    "links": [
-    "https://news.nate.com/view/20261129n00167"
+    "https://news.nate.com/view/20261129n00167",
+    "https://news.nate.com/view/20261129n08300"
    ],
    "articles": [
     {
      "title": "\"멘탈 걱정된다\"…AOA 출신 지민, 파격 침대 노출 사진에 팬들 우려 쏟아...",
      "link": "https://news.nate.com/view/20261129n00167",
      "media": "MK스포츠"
+    },
+    {
+     "title": "\"AOA 지민이라고?\" 속옷 노출 하루 만에 딴 사람 됐다…무슨 일이?",
+     "link": "https://news.nate.com/view/20261129n08300",
+     "media": "스포츠서울"
     }
    ],
    "first": "00:10",
-   "last": "00:10",
+   "last": "01:10",
    "best": 40,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 40
+    "nate_int": 48
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -1036,11 +1085,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 41
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c30",
@@ -1067,11 +1114,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 42
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c31",
@@ -1098,11 +1143,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 43
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c32",
@@ -1129,11 +1172,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 45
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c33",
@@ -1152,16 +1193,17 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
-   "best": 46,
+   "last": "01:10",
+   "best": 42,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 46
+    "nate_int": 42
    },
    "count": 1,
    "inrank": true
@@ -1183,16 +1225,17 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
-   "best": 47,
+   "last": "01:10",
+   "best": 33,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 47
+    "nate_int": 33
    },
    "count": 1,
    "inrank": true
@@ -1214,16 +1257,17 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
-   "best": 48,
+   "last": "01:10",
+   "best": 43,
    "hours": [
-    "00:10"
+    "00:10",
+    "01:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 48
+    "nate_int": 43
    },
    "count": 1,
    "inrank": true
@@ -1245,10 +1289,73 @@
     }
    ],
    "first": "00:10",
-   "last": "00:10",
+   "last": "01:10",
+   "best": 46,
+   "hours": [
+    "00:10",
+    "01:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 46
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c37",
+   "title": "\"형 지금은 아니야 들어가\"…'보복 운전' 김영광, 초고속 복귀에 극과 극 ...",
+   "titles": [
+    "\"형 지금은 아니야 들어가\"…'보복 운전' 김영광, 초고속 복귀에 극과 극 ..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261129n15436"
+   ],
+   "articles": [
+    {
+     "title": "\"형 지금은 아니야 들어가\"…'보복 운전' 김영광, 초고속 복귀에 극과 극 ...",
+     "link": "https://news.nate.com/view/20261129n15436",
+     "media": "OSEN"
+    }
+   ],
+   "first": "01:10",
+   "last": "01:10",
+   "best": 45,
+   "hours": [
+    "01:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 45
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c38",
+   "title": "성시경, 냉장고만 5대…셰프들도 깜짝 \"일반 3개·업소용·와인셀러 있어\" ...",
+   "titles": [
+    "성시경, 냉장고만 5대…셰프들도 깜짝 \"일반 3개·업소용·와인셀러 있어\" ..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261129n15939"
+   ],
+   "articles": [
+    {
+     "title": "성시경, 냉장고만 5대…셰프들도 깜짝 \"일반 3개·업소용·와인셀러 있어\" ...",
+     "link": "https://news.nate.com/view/20261129n15939",
+     "media": "OSEN"
+    }
+   ],
+   "first": "01:10",
+   "last": "01:10",
    "best": 49,
    "hours": [
-    "00:10"
+    "01:10"
    ],
    "srcs": [
     "nate_int"
@@ -1268,9 +1375,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "01:10",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-11-30T00:10:44.741409+09:00",
+ "updated": "2026-11-30T01:10:41.513515+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

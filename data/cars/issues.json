@@ -1,6 +1,42 @@
 {
- "updated": "2026-11-30T00:10:55.159238+09:00",
+ "updated": "2026-11-30T01:10:49.586298+09:00",
  "car": [
+  {
+   "name": "자율주행",
+   "count": 57,
+   "items": [
+    {
+     "title": "中 앤트그룹 로비앤트, 로봇 공간 인식· 자율주행 AI 모델 오픈소스 공...",
+     "link": "https://www.irobotnews.com/news/articleView.html?idxno=49855",
+     "t": "2026-11-30T00:50:00+09:00",
+     "by": "irobotnews.com"
+    },
+    {
+     "title": "광주 자율주행 실증 1호車, 오늘 첫 도로 운행",
+     "link": "https://www.donga.com/news/Economy/article/all/20261129/135110971/2",
+     "t": "2026-11-30T00:32:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "광주 자율주행 실증 1호차, 30일부터 도심 달린다",
+     "link": "https://www.ekn.kr/web/view.php?key=20261129022126223",
+     "t": "2026-11-29T23:38:00+09:00",
+     "by": "ekn.kr"
+    },
+    {
+     "title": "전남광주통합특별시, 30일부터 광주 주요 도로서 자율주행 실증 시작",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=516779",
+     "t": "2026-11-29T22:46:00+09:00",
+     "by": "newsworker.co.kr"
+    },
+    {
+     "title": "광주 도심서 자율주행 차 도로 달린다…30일 실증 '1호 차량' 투입",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=888833",
+     "t": "2026-11-29T22:12:00+09:00",
+     "by": "getnews.co.kr"
+    }
+   ]
+  },
   {
    "name": "현대차",
    "count": 68,
@@ -38,45 +74,15 @@
    ]
   },
   {
-   "name": "자율주행",
-   "count": 56,
-   "items": [
-    {
-     "title": "광주 자율주행 실증 1호차, 30일부터 도심 달린다",
-     "link": "https://www.ekn.kr/web/view.php?key=20261129022126223",
-     "t": "2026-11-29T23:38:00+09:00",
-     "by": "ekn.kr"
-    },
-    {
-     "title": "전남광주통합특별시, 30일부터 광주 주요 도로서 자율주행 실증 시작",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=516779",
-     "t": "2026-11-29T22:46:00+09:00",
-     "by": "newsworker.co.kr"
-    },
-    {
-     "title": "광주 도심서 자율주행 차 도로 달린다…30일 실증 '1호 차량' 투입",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=888833",
-     "t": "2026-11-29T22:12:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "국민대, 자율주행 인공지능대회 수상",
-     "link": "https://www.naeil.com/news/read/610438?ref=naver",
-     "t": "2026-11-29T21:54:00+09:00",
-     "by": "naeil.com"
-    },
-    {
-     "title": "광주 송정·평동·첨단에 자율주행 차 현장 실증 실시",
-     "link": "https://www.ikbc.co.kr/article/view/kbc202611290038",
-     "t": "2026-11-29T21:12:00+09:00",
-     "by": "ikbc.co.kr"
-    }
-   ]
-  },
-  {
    "name": "지구 883바퀴",
-   "count": 31,
+   "count": 32,
    "items": [
+    {
+     "title": "사막에서 지구 883바퀴 거리 주행… 현대차그룹, 혹독한 품질 시험",
+     "link": "https://www.kmib.co.kr/article/20261129501518",
+     "t": "2026-11-30T00:34:00+09:00",
+     "by": "kmib.co.kr"
+    },
     {
      "title": "45도 사막서 지구 883바퀴 극한 주행 ' 현대차 품질 비결'",
      "link": "https://www.ulsanpress.net/news/articleView.html?idxno=587892",
@@ -100,12 +106,6 @@
      "link": "https://www.fnnews.com/news/202611291804027855",
      "t": "2026-11-29T18:05:00+09:00",
      "by": "fnnews.com"
-    },
-    {
-     "title": "\"지구 883바퀴 거리\" 현대차그룹, 美 주행시험 3540만km 돌파",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=758800",
-     "t": "2026-11-29T16:38:00+09:00",
-     "by": "econovill.com"
     }
    ]
   },
@@ -147,8 +147,14 @@
   },
   {
    "name": "전기차",
-   "count": 23,
+   "count": 22,
    "items": [
+    {
+     "title": "종부세 실거주 우대· 전기차 세액공제… 접점 못 찾는 세법 협상",
+     "link": "https://www.kmib.co.kr/article/20261129501545",
+     "t": "2026-11-30T00:53:00+09:00",
+     "by": "kmib.co.kr"
+    },
     {
      "title": "전기차 택시 전환 속도, 개인·법인 격차 뚜렷",
      "link": "http://www.gjdream.com/news/articleView.html?idxno=674663",
@@ -172,12 +178,6 @@
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725523&ref=A",
      "t": "2026-11-29T22:22:00+09:00",
      "by": "kbs.co.kr"
-    },
-    {
-     "title": "\"전기차 국내생산세액공제, 부처 검토결과 보고 판단\"",
-     "link": "https://www.fnnews.com/news/202611292118599394",
-     "t": "2026-11-29T21:20:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   },
@@ -257,7 +257,7 @@
   },
   {
    "name": "오토바",
-   "count": 17,
+   "count": 16,
    "items": [
     {
      "title": "오토바이 타고 다음 시험장으로",

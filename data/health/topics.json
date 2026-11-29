@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-29T11:10:50.039625+09:00",
+ "updated": "2026-11-29T12:10:55.836066+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 34,
+   "count": 31,
    "angles": [
     "효능",
     "에 좋은",
@@ -54,6 +54,12 @@
    ],
    "items": [
     {
+     "title": "독감 보다 무서운 합병증 '폐렴'…고령자, 열 없어도 기력 떨어지면 의심",
+     "link": "https://www.sisajournal.com/news/articleView.html?idxno=395143",
+     "t": "2026-11-29T12:00:00+09:00",
+     "by": "sisajournal.com"
+    },
+    {
      "title": "독감 입원환자 970명, 지난겨울 정점 넘었다…초등생 확산 비상",
      "link": "https://www.news1.kr/bio/general/6369404",
      "t": "2026-11-29T10:55:00+09:00",
@@ -76,23 +82,16 @@
      "link": "https://www.ytn.co.kr/_ln/0103_202611290545078069",
      "t": "2026-11-29T05:45:00+09:00",
      "by": "ytn.co.kr"
-    },
-    {
-     "title": "독감 낫자마자 또 걸렸다…3가지 바이러스 동시에 터진 中 비상",
-     "link": "https://www.sedaily.com/article/20120162?ref=naver",
-     "t": "2026-11-28T21:06:00+09:00",
-     "by": "sedaily.com"
     }
    ]
   },
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 20,
+   "count": 18,
    "angles": [
     "부작용",
-    "먹는 법",
-    "에 좋은"
+    "먹는 법"
    ],
    "items": [
     {
@@ -171,47 +170,6 @@
    ]
   },
   {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 15,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "“콜레스테롤 수치 뚝” 한고은이 ‘껍질째 갈아 마신다’는 과일",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112701489.html",
-     "t": "2026-11-29T05:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "“한국인 매일 먹는 ‘이것’, 살 빠지고 콜레스테롤 뚝”…英기자 극찬...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/11/26/20261126500243?wlog_tag3=naver",
-     "t": "2026-11-28T20:42:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "아토피·류마티스관절염 치료제, 복용 초기 콜레스테롤 관리",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=888770",
-     "t": "2026-11-28T11:14:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "콜레스테롤 상승, 치료 중단은 '제로'…서울아산병원이 찾은 관리 해법",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065609717187770",
-     "t": "2026-11-27T19:44:00+09:00",
-     "by": "megaeconomy.co.kr"
-    },
-    {
-     "title": "우파다시티닙 복용 초기 콜레스테롤 상승…지질검사 필요",
-     "link": "http://www.bokuennews.com/news/article.html?no=287872",
-     "t": "2026-11-27T15:28:00+09:00",
-     "by": "bokuennews.com"
-    }
-   ]
-  },
-  {
    "name": "치매",
    "kind": "질환·증상",
    "count": 14,
@@ -249,6 +207,47 @@
      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017560",
      "t": "2026-11-27T15:06:00+09:00",
      "by": "bosa.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 14,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "“콜레스테롤 수치 뚝” 한고은이 ‘껍질째 갈아 마신다’는 과일",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112701489.html",
+     "t": "2026-11-29T05:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "“한국인 매일 먹는 ‘이것’, 살 빠지고 콜레스테롤 뚝”…英기자 극찬...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/11/26/20261126500243?wlog_tag3=naver",
+     "t": "2026-11-28T20:42:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "아토피·류마티스관절염 치료제, 복용 초기 콜레스테롤 관리",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=888770",
+     "t": "2026-11-28T11:14:00+09:00",
+     "by": "getnews.co.kr"
+    },
+    {
+     "title": "콜레스테롤 상승, 치료 중단은 '제로'…서울아산병원이 찾은 관리 해법",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065609717187770",
+     "t": "2026-11-27T19:44:00+09:00",
+     "by": "megaeconomy.co.kr"
+    },
+    {
+     "title": "우파다시티닙 복용 초기 콜레스테롤 상승…지질검사 필요",
+     "link": "http://www.bokuennews.com/news/article.html?no=287872",
+     "t": "2026-11-27T15:28:00+09:00",
+     "by": "bokuennews.com"
     }
    ]
   },
@@ -334,9 +333,87 @@
    ]
   },
   {
+   "name": "오미자",
+   "kind": "식품·제철",
+   "count": 8,
+   "angles": [],
+   "items": [
+    {
+     "title": "문경시, 한국 식품 연구원과 오미자 기술이전 협약",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=731456",
+     "t": "2026-11-29T11:40:00+09:00",
+     "by": "hidomin.com"
+    },
+    {
+     "title": "문경시, 오미자 혈당 관리 특허기술 확보…고부가가치 산업화 추진",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010010925",
+     "t": "2026-11-29T09:32:00+09:00",
+     "by": "asiatoday.co.kr"
+    },
+    {
+     "title": "문경 오미자, 혈당 관리 기능 성 식품 으로 세계시장 문 두드린다",
+     "link": "https://www.kbsm.net/news/view.php?idx=543641",
+     "t": "2026-11-28T18:54:00+09:00",
+     "by": "kbsm.net"
+    },
+    {
+     "title": "경북 문경시, 오미자 특허기술 독점 사업권 확보…고부가가치 식품 산업...",
+     "link": "https://www.news2day.co.kr/article/20261128500026",
+     "t": "2026-11-28T15:42:00+09:00",
+     "by": "news2day.co.kr"
+    },
+    {
+     "title": "문경시, 오미자·콩 활용 당뇨 개선 식품 특허기술 독점 확보",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430037",
+     "t": "2026-11-28T08:38:00+09:00",
+     "by": "daily.hankooki.com"
+    }
+   ]
+  },
+  {
+   "name": "우유",
+   "kind": "식품·제철",
+   "count": 8,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "겨울철 더 중요한 칼슘 섭취…우유로 영양 보충",
+     "link": "https://www.sidae.com/article/2026112714565066420",
+     "t": "2026-11-27T15:05:00+09:00",
+     "by": "sidae.com"
+    },
+    {
+     "title": "칼슘 섭취 부족한 한국인… 겨울철 우유 한 잔이 필요한 이유",
+     "link": "https://www.sportschosun.com/life/2026-11-27/202611270100170860015846",
+     "t": "2026-11-27T11:12:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "한국인 부족 영양소 ‘칼슘’… 겨울철 우유 섭취가 중요한 이유",
+     "link": "https://view.asiae.co.kr/article/2026112710133605686",
+     "t": "2026-11-27T10:15:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "칼슘 섭취 부족한 국민 70.9%···우유 한 잔으로 영양 관리 시작해볼까",
+     "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=56879",
+     "t": "2026-11-27T09:12:00+09:00",
+     "by": "enetnews.co.kr"
+    },
+    {
+     "title": "겨울철 놓치기 쉬운 영양 관리…칼슘 보충엔 우유 한 잔",
+     "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=45889",
+     "t": "2026-11-27T09:06:00+09:00",
+     "by": "hemophilia.co.kr"
+    }
+   ]
+  },
+  {
    "name": "지방간",
    "kind": "질환·증상",
-   "count": 10,
+   "count": 8,
    "angles": [
     "부작용",
     "먹는 법",
@@ -376,49 +453,9 @@
    ]
   },
   {
-   "name": "우유",
-   "kind": "식품·제철",
-   "count": 9,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "겨울철 더 중요한 칼슘 섭취…우유로 영양 보충",
-     "link": "https://www.sidae.com/article/2026112714565066420",
-     "t": "2026-11-27T15:05:00+09:00",
-     "by": "sidae.com"
-    },
-    {
-     "title": "칼슘 섭취 부족한 한국인… 겨울철 우유 한 잔이 필요한 이유",
-     "link": "https://www.sportschosun.com/life/2026-11-27/202611270100170860015846",
-     "t": "2026-11-27T11:12:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "한국인 부족 영양소 ‘칼슘’… 겨울철 우유 섭취가 중요한 이유",
-     "link": "https://view.asiae.co.kr/article/2026112710133605686",
-     "t": "2026-11-27T10:15:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "칼슘 섭취 부족한 국민 70.9%···우유 한 잔으로 영양 관리 시작해볼까",
-     "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=56879",
-     "t": "2026-11-27T09:12:00+09:00",
-     "by": "enetnews.co.kr"
-    },
-    {
-     "title": "겨울철 놓치기 쉬운 영양 관리…칼슘 보충엔 우유 한 잔",
-     "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=45889",
-     "t": "2026-11-27T09:06:00+09:00",
-     "by": "hemophilia.co.kr"
-    }
-   ]
-  },
-  {
    "name": "칼슘",
    "kind": "영양제",
-   "count": 9,
+   "count": 8,
    "angles": [
     "먹는 법"
    ],
@@ -458,7 +495,7 @@
   {
    "name": "불면증",
    "kind": "질환·증상",
-   "count": 8,
+   "count": 7,
    "angles": [
     "부작용",
     "효능"
@@ -534,44 +571,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=627757",
      "t": "2026-11-26T18:36:00+09:00",
      "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "오미자",
-   "kind": "식품·제철",
-   "count": 7,
-   "angles": [],
-   "items": [
-    {
-     "title": "문경시, 오미자 혈당 관리 특허기술 확보…고부가가치 산업화 추진",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010010925",
-     "t": "2026-11-29T09:32:00+09:00",
-     "by": "asiatoday.co.kr"
-    },
-    {
-     "title": "문경 오미자, 혈당 관리 기능 성 식품 으로 세계시장 문 두드린다",
-     "link": "https://www.kbsm.net/news/view.php?idx=543641",
-     "t": "2026-11-28T18:54:00+09:00",
-     "by": "kbsm.net"
-    },
-    {
-     "title": "경북 문경시, 오미자 특허기술 독점 사업권 확보…고부가가치 식품 산업...",
-     "link": "https://www.news2day.co.kr/article/20261128500026",
-     "t": "2026-11-28T15:42:00+09:00",
-     "by": "news2day.co.kr"
-    },
-    {
-     "title": "문경시, 오미자·콩 활용 당뇨 개선 식품 특허기술 독점 확보",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430037",
-     "t": "2026-11-28T08:38:00+09:00",
-     "by": "daily.hankooki.com"
-    },
-    {
-     "title": "\"식약처 인정 오미자·콩 혈당개선 특허, 2039년까지 독점 확보\"… 문경...",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2498304",
-     "t": "2026-11-28T07:40:00+09:00",
-     "by": "enewstoday.co.kr"
     }
    ]
   },
@@ -817,26 +816,6 @@
    ]
   },
   {
-   "name": "계란",
-   "kind": "식품·제철",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "삶은 계란 이제 그만…50대 의사가 알려준 노화 막는 최고의 아침 식사...",
-     "link": "https://www.wikitree.co.kr/articles/1178256",
-     "t": "2026-11-27T10:28:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "\"계란 노른자 콜레스테롤 공포, 진짜 주범은 포화지방\"",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3763769",
-     "t": "2026-11-26T11:14:00+09:00",
-     "by": "gukjenews.com"
-    }
-   ]
-  },
-  {
    "name": "골다공증",
    "kind": "질환·증상",
    "count": 2,
@@ -1004,6 +983,29 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=627953",
      "t": "2026-11-26T14:46:00+09:00",
      "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "양배추",
+   "kind": "식품·제철",
+   "count": 2,
+   "angles": [
+    "효능",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "혈당 관리, 무조건 덜 먹기보다 식단부터…키위·양배추·낫토 주목",
+     "link": "https://www.segye.com/newsView/20261128504260?OutUrl=naver",
+     "t": "2026-11-28T14:08:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "겨울철 '혈당 관리' 주의보...키위·양배추·낫토 효과 인정",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=785499",
+     "t": "2026-11-28T08:58:00+09:00",
+     "by": "slist.kr"
     }
    ]
   }

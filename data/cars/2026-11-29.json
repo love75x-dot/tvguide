@@ -1,19 +1,515 @@
 {
  "date": "2026-11-29",
- "updated": "2026-11-29T11:10:50.039625+09:00",
+ "updated": "2026-11-29T12:10:55.836066+09:00",
  "articles": [
   {
-   "title": "현대차그룹, 美 모하비 사막서 3540만㎞ 달렸다…미래차 검증 확대",
-   "link": "https://www.ddaily.co.kr/page/view/2026112909582414310",
-   "t": "2026-11-29T11:10:00+09:00",
-   "by": "ddaily.co.kr",
+   "title": "지리자동차, 2028년 스페인 발렌시아서 유럽 전용 전동화 플랫폼 생산",
+   "link": "https://www.g-enews.com/view.php?ud=2026112912021868262bd56fbc3c_1",
+   "t": "2026-11-29T12:10:00+09:00",
+   "by": "g-enews.com",
+   "tags": [
+    "신차",
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차 그룹, 미국서 3540만km 달렸다…40년 품질 경쟁력의 비결",
+   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321191",
+   "t": "2026-11-29T12:10:00+09:00",
+   "by": "wolyo.co.kr",
+   "tags": [
+    "현대",
+    "기아",
+    "제네시스",
+    "전기차",
+    "업계 이슈",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차그룹 새만금 AI 팩토리에 2조2000억원…국민성장펀드, 5개 사업에...",
+   "link": "https://www.kizmom.com/news/articleView.html?idxno=114280",
+   "t": "2026-11-29T12:08:00+09:00",
+   "by": "kizmom.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "'지구 883바퀴' 달렸다… 현대차 그룹의 극한 품질 검증",
+   "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611290027&t=NN",
+   "t": "2026-11-29T12:06:00+09:00",
+   "by": "wowtv.co.kr",
+   "tags": [
+    "현대",
+    "기아",
+    "제네시스",
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "전남 광주서 자율주행 1호 차량 '씽씽 '…내년 1월까지 200대 운행한다",
+   "link": "https://www.livebiz.today/news/articleView.html?idxno=207029",
+   "t": "2026-11-29T12:04:00+09:00",
+   "by": "livebiz.today",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "국민성장펀드, 현대차그룹 새만금 사업에 2.2조…대한항공·두산에도 자...",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01600646645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "t": "2026-11-29T12:04:00+09:00",
+   "by": "edaily.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "국민성장펀드, 현대차 새만금 AI에 2.2조…연간 30조 목표 달성 눈앞",
+   "link": "https://www.sentv.co.kr/article/view/sentv202611270077",
+   "t": "2026-11-29T12:02:00+09:00",
+   "by": "sentv.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "국민성장펀드, 새만금 AI 사업 등 5건에 4조3000억원 지원 승인",
+   "link": "https://www.chosun.com/economy/stock-finance/2026/11/29/XOE765V5BVABVFZSHVGRGKOVJA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "t": "2026-11-29T12:02:00+09:00",
+   "by": "chosun.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "국민성장펀드, 현대차 새만금 AI 사업에 2.2조원 지원",
+   "link": "http://www.metroseoul.co.kr/article/20261127500321",
+   "t": "2026-11-29T12:02:00+09:00",
+   "by": "metroseoul.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "국민성장펀드, 현대차 새만금 등 5건 4.3조 지원",
+   "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447086",
+   "t": "2026-11-29T12:02:00+09:00",
+   "by": "einfomax.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "폭스바겐그룹, 아우디 주도로 자율주행 조직 '원팀' 통합…개발 속도전",
+   "link": "https://www.etnews.com/20261127000122",
+   "t": "2026-11-29T12:01:00+09:00",
+   "by": "etnews.com",
+   "tags": [
+    "신차",
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대 차 GPU 2만장·대한항공 무인기…국민성장펀드 4.3조 승인",
+   "link": "http://www.joseilbo.com/news/news_read.php?uid=580666&class=18&grp=",
+   "t": "2026-11-29T12:01:00+09:00",
+   "by": "joseilbo.com",
+   "tags": [
+    "현대",
+    "기아",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "국민성장펀드, 새만금 프로젝트에 2조 투입... GPU 2만 장 AI 팩토리 구축",
+   "link": "https://www.hankookilbo.com/news/article/A2026112900300003546?did=NA",
+   "t": "2026-11-29T12:01:00+09:00",
+   "by": "hankookilbo.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[인터뷰] [K-메탈 대전환] 김승현 고려아연 온산제련소장 \"회수율·전략...",
+   "link": "https://www.topdaily.kr/articles/113183",
+   "t": "2026-11-29T12:01:00+09:00",
+   "by": "topdaily.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "국민성장펀드, 현대차·대한항공 첨단사업 지원⋯총 4.3조 승인",
+   "link": "http://www.inews24.com/view/2031237",
+   "t": "2026-11-29T12:01:00+09:00",
+   "by": "inews24.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[주간차차차] 한국서 개발한 캐딜락 전기 SUV '비스틱'",
+   "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732316",
+   "t": "2026-11-29T12:00:00+09:00",
+   "by": "the-biz.co.kr",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "전기차",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차 그룹, 美 캘리포니아 주행시험 3540만㎞ 돌파⋯40년 품질경영 결...",
+   "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602537",
+   "t": "2026-11-29T12:00:00+09:00",
+   "by": "autodaily.co.kr",
+   "tags": [
+    "현대",
+    "기아",
+    "제네시스",
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "국민성장펀드, 현대차·두산·대한항공 등에 4.3조원 지원",
+   "link": "https://www.yna.co.kr/view/AKR20261128036900002?input=1195m",
+   "t": "2026-11-29T12:00:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차 AI부터 대한항공 무인기까지…국민성장펀드 4.3조 지원",
+   "link": "https://news.bizwatch.co.kr/article/market/2026/11/27/0021",
+   "t": "2026-11-29T12:00:00+09:00",
+   "by": "bizwatch.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "국민성장펀드, 현대차 새만금 AI 사업 등 4.3조 지원…누적 28.3조",
+   "link": "https://www.newsis.com/view/NISX20261127_0003886608",
+   "t": "2026-11-29T12:00:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "국민성장펀드, 현대차 새만금 AI 사업에 2.2조원 지원⋯누적 28.2조원",
+   "link": "https://www.etoday.co.kr/news/view/2653913",
+   "t": "2026-11-29T12:00:00+09:00",
+   "by": "etoday.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "국민성장펀드 4.3조 추가 승인…현대차 새만금에 2.2조 지원",
+   "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=904743",
+   "t": "2026-11-29T12:00:00+09:00",
+   "by": "newsworks.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "클로봇, 美 MIT와 피지컬 AI 개발…제조 자동화 영역 넓힐까",
+   "link": "https://www.bloter.net/news/articleView.html?idxno=679954",
+   "t": "2026-11-29T11:53:00+09:00",
+   "by": "bloter.net",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차그룹, 美 모하비 사막서 3540만km 주행시험…지구 883바퀴 거리",
+   "link": "https://www.seoultimes.news/news/article.html?no=2000102842",
+   "t": "2026-11-29T11:48:00+09:00",
+   "by": "seoultimes.news",
    "tags": [
     "신차",
     "현대",
     "기아",
     "제네시스",
     "전기차",
+    "업계 이슈",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG유플러스, 5G 단독모드 전국 상용화… 통신 품질·보안·AI 인프라 고도...",
+   "link": "https://www.koreaittimes.com/news/articleView.html?idxno=159572",
+   "t": "2026-11-29T11:46:00+09:00",
+   "by": "koreaittimes.com",
+   "tags": [
     "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "테슬라에 돌아선 월가 회의론자…로보택시 성장 기대에 목표가 475달러",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=848812",
+   "t": "2026-11-29T11:46:00+09:00",
+   "by": "jemin.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "삼성전자, 휴머노이드 시장 본격 진출… CES 2027서 '일하는 로봇' 승부...",
+   "link": "https://www.koreaittimes.com/news/articleView.html?idxno=159570",
+   "t": "2026-11-29T11:46:00+09:00",
+   "by": "koreaittimes.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[2026 광저우] 中서 반등한 폭스바겐… 본국선 \"가치 남았을 때 팔라\" 충...",
+   "link": "https://www.starnewskorea.com/business-life/2026/11/29/2026112911344175178",
+   "t": "2026-11-29T11:44:00+09:00",
+   "by": "starnewskorea.com",
+   "tags": [
+    "신차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "광주 자율주행 실증 본격화... 과학도시 대전은 어디까지 왔나",
+   "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=923647",
+   "t": "2026-11-29T11:38:00+09:00",
+   "by": "chungnamilbo.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "합천소방서, 천황산터널 대형재난 대비 합동소방훈련",
+   "link": "https://www.idomin.com/news/articleView.html?idxno=2020789",
+   "t": "2026-11-29T11:32:00+09:00",
+   "by": "idomin.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "전남광주 도심 달리는 자율주행 차 '1호'…30일 첫 운행",
+   "link": "https://www.namdonews.com/news/articleView.html?idxno=930710",
+   "t": "2026-11-29T11:30:00+09:00",
+   "by": "namdonews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "광주 도로 달리는 자율주행 차… 연말까지 120대 투입",
+   "link": "https://www.mt.co.kr/estate/2026/11/29/2026112910012147602",
+   "t": "2026-11-29T11:28:00+09:00",
+   "by": "mt.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "엔비디아·노키아, AI로 통신시장 재편…6G 시대 주도권 확보 나선다.",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=848808",
+   "t": "2026-11-29T11:26:00+09:00",
+   "by": "jemin.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[2026 광저우] -30도 혹한 뚫고 12분 만에 97% 충전… BYD '2세대 블레이...",
+   "link": "https://www.starnewskorea.com/business-life/2026/11/29/2026112911122845107",
+   "t": "2026-11-29T11:25:00+09:00",
+   "by": "starnewskorea.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대 차그룹, 美 주행시험장 누적 테스트 3540만km 넘어..'지구 883바퀴'",
+   "link": "https://www.hg-times.com/news/articleView.html?idxno=307423",
+   "t": "2026-11-29T11:22:00+09:00",
+   "by": "hg-times.com",
+   "tags": [
+    "현대",
+    "기아"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차그룹, 美 모하비 사막서 지구 883바퀴 거리 달렸다",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01502246645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "t": "2026-11-29T11:21:00+09:00",
+   "by": "edaily.co.kr",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "제네시스",
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "“45℃ 사막서 극한의 시험”… 현대차 그룹 美 시험장 누적주행 3540만㎞...",
+   "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611291110085820072",
+   "t": "2026-11-29T11:20:00+09:00",
+   "by": "dnews.co.kr",
+   "tags": [
+    "현대",
+    "기아",
+    "제네시스",
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차 , 미국 품질 테스트 3540만km 돌파…지구 883바퀴 돌았다",
+   "link": "https://m.skyedaily.com/news_view.html?ID=315367",
+   "t": "2026-11-29T11:20:00+09:00",
+   "by": "skyedaily.com",
+   "tags": [
+    "현대",
+    "기아",
+    "제네시스",
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차그룹, 美 모하비 사막서 3540만㎞ 달렸다…미래차 검증 확대",
+   "link": "https://www.ddaily.co.kr/page/view/2026112909582414310",
+   "t": "2026-11-29T11:10:00+09:00",
+   "by": "ddaily.co.kr",
+   "tags": [
+    "기아",
+    "신차",
+    "업계 이슈",
+    "전기차",
+    "제네시스",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -301,11 +797,11 @@
    "t": "2026-11-29T10:59:00+09:00",
    "by": "biz.chosun.com",
    "tags": [
-    "현대",
     "기아",
-    "제네시스",
+    "업계 이슈",
     "전기차",
-    "업계 이슈"
+    "제네시스",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -317,13 +813,13 @@
    "t": "2026-11-29T10:56:00+09:00",
    "by": "the-today.com",
    "tags": [
-    "신차",
-    "현대",
     "기아",
-    "제네시스",
-    "전기차",
+    "신차",
     "업계 이슈",
-    "판매·순위"
+    "전기차",
+    "제네시스",
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -335,12 +831,12 @@
    "t": "2026-11-29T10:54:00+09:00",
    "by": "worktoday.co.kr",
    "tags": [
-    "신차",
-    "현대",
     "기아",
-    "제네시스",
+    "신차",
+    "업계 이슈",
     "전기차",
-    "업계 이슈"
+    "제네시스",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -420,6 +916,19 @@
    "moto": false
   },
   {
+   "title": "“중국산 이렇게 잘 팔릴 줄은”…한국인들도 많이 탄다더니 ‘깜짝’...",
+   "link": "https://www.sedaily.com/article/20120208?ref=naver",
+   "t": "2026-11-29T10:38:00+09:00",
+   "by": "sedaily.com",
+   "tags": [
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
    "title": "현대차 \"캘리포니아 주행 시험장 테스트거리 3540만㎞ 돌파\"",
    "link": "http://www.newslock.co.kr/news/articleView.html?idxno=141254",
    "t": "2026-11-29T10:34:00+09:00",
@@ -461,9 +970,9 @@
    "t": "2026-11-29T10:30:00+09:00",
    "by": "mediapen.com",
    "tags": [
-    "현대",
     "기아",
-    "업계 이슈"
+    "업계 이슈",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -475,12 +984,12 @@
    "t": "2026-11-29T10:23:00+09:00",
    "by": "ddaily.co.kr",
    "tags": [
-    "신차",
-    "현대",
-    "기아",
     "KGM·르노·GM",
+    "기아",
     "수입차",
-    "업계 이슈"
+    "신차",
+    "업계 이슈",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -492,10 +1001,10 @@
    "t": "2026-11-29T10:22:00+09:00",
    "by": "viva100.com",
    "tags": [
-    "현대",
     "기아",
+    "업계 이슈",
     "전기차",
-    "업계 이슈"
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -507,8 +1016,8 @@
    "t": "2026-11-29T10:22:00+09:00",
    "by": "ddaily.co.kr",
    "tags": [
-    "전기차",
-    "업계 이슈"
+    "업계 이슈",
+    "전기차"
    ],
    "cars": [],
    "flags": [],
@@ -520,8 +1029,8 @@
    "t": "2026-11-29T10:18:00+09:00",
    "by": "mtn.co.kr",
    "tags": [
-    "전기차",
-    "업계 이슈"
+    "업계 이슈",
+    "전기차"
    ],
    "cars": [],
    "flags": [],
@@ -533,10 +1042,10 @@
    "t": "2026-11-29T10:16:00+09:00",
    "by": "kpenews.com",
    "tags": [
-    "현대",
     "기아",
+    "전기차",
     "제네시스",
-    "전기차"
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -548,8 +1057,8 @@
    "t": "2026-11-29T10:16:00+09:00",
    "by": "ajunews.com",
    "tags": [
-    "현대",
-    "기아"
+    "기아",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -561,11 +1070,11 @@
    "t": "2026-11-29T10:14:00+09:00",
    "by": "busan.com",
    "tags": [
-    "신차",
-    "현대",
     "기아",
+    "신차",
+    "전기차",
     "제네시스",
-    "전기차"
+    "현대"
    ],
    "cars": [],
    "flags": [],

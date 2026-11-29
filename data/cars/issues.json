@@ -1,10 +1,22 @@
 {
- "updated": "2026-11-29T19:08:38.442982+09:00",
+ "updated": "2026-11-29T20:08:31.574755+09:00",
  "car": [
   {
    "name": "현대차",
-   "count": 64,
+   "count": 66,
    "items": [
+    {
+     "title": "국민성장펀드, 현대차 'GPU 확보' 1.2조 등 5개 사업 4조3000억원 지원",
+     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=113530",
+     "t": "2026-11-29T19:20:00+09:00",
+     "by": "gametoc.co.kr"
+    },
+    {
+     "title": "현대차 그룹, 美 주행시험 누적 3540만km 돌파… 미래차 품질 경쟁력 강화",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363412",
+     "t": "2026-11-29T19:14:00+09:00",
+     "by": "biztribune.co.kr"
+    },
     {
      "title": "국민성장펀드, 현대차 새만금 AI·대한항공 무인기·두산 CCL에 4.3조 투입",
      "link": "http://www.segyebiz.com/newsView/20261129509885?OutUrl=naver",
@@ -22,18 +34,6 @@
      "link": "https://view.asiae.co.kr/article/2026112917595063590",
      "t": "2026-11-29T17:59:00+09:00",
      "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "국민성장펀드, 4.3조원 추가 지원… 현대차 AI 사업에 2.2조원 투입",
-     "link": "https://biz.chosun.com/stock/finance/2026/11/29/M2PT7KL4RZGLRBSCTWFSV5GRMY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-11-29T17:46:00+09:00",
-     "by": "biz.chosun.com"
-    },
-    {
-     "title": "美시험장 21년간 3540만㎞ 극한주행… 현대차 '경쟁력의 산실'",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011242",
-     "t": "2026-11-29T17:34:00+09:00",
-     "by": "asiatoday.co.kr"
     }
    ]
   },
@@ -110,45 +110,15 @@
    ]
   },
   {
-   "name": "누적",
-   "count": 25,
-   "items": [
-    {
-     "title": "현대차그룹, 美 주행시험 누적 3천540만km 돌파…품질 검증 역량 입증",
-     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134391",
-     "t": "2026-11-29T18:16:00+09:00",
-     "by": "efnews.co.kr"
-    },
-    {
-     "title": "현대차 그룹 캘리포니아 주행시험장, 누적 테스트 거리 3540만km 돌파",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733342",
-     "t": "2026-11-29T17:24:00+09:00",
-     "by": "ebn.co.kr"
-    },
-    {
-     "title": "현대차 그룹 캘리포니아 주행시험장, 누적 3540만km 돌파…“미 국가간선...",
-     "link": "https://www.lawissue.co.kr/view.php?ud=20261129165233859367191f6c6e_12",
-     "t": "2026-11-29T16:54:00+09:00",
-     "by": "lawissue.co.kr"
-    },
-    {
-     "title": "우주서 보이는 현대차 사막 주행시험장…누적 테스트 3540만㎞ 달성",
-     "link": "https://www.hani.co.kr/arti/economy/car/1289602.html",
-     "t": "2026-11-29T16:32:00+09:00",
-     "by": "hani.co.kr"
-    },
-    {
-     "title": "현대차그룹, 캘리포니아 시험장 누적 테스트 3540만km 돌파…미국 도로...",
-     "link": "https://www.newspim.com/news/view/20261129000121",
-     "t": "2026-11-29T16:27:00+09:00",
-     "by": "newspim.com"
-    }
-   ]
-  },
-  {
    "name": "전기차",
-   "count": 23,
+   "count": 21,
    "items": [
+    {
+     "title": "[사설] 중국 전기차 공습, 경남 부품업계 비상",
+     "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1556147",
+     "t": "2026-11-29T19:14:00+09:00",
+     "by": "knnews.co.kr"
+    },
     {
      "title": "중국산 전기차 공습 가속화… 경남 자동차 ·부품 업계 비상",
      "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1556145",
@@ -172,12 +142,42 @@
      "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602541",
      "t": "2026-11-29T16:50:00+09:00",
      "by": "autodaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "로봇",
+   "count": 15,
+   "items": [
+    {
+     "title": "현장구조·위치 인식 ‘설루션’… 로봇 도입, 산업현장 확산 빠르게 [기...",
+     "link": "https://www.kyeongin.com/article/1775611",
+     "t": "2026-11-29T19:26:00+09:00",
+     "by": "kyeongin.com"
     },
     {
-     "title": "中 전기차 공세에 국산차 위기…‘국내생산세액공제’ 지연에 속타는 업...",
-     "link": "https://www.etoday.co.kr/news/view/2653880",
-     "t": "2026-11-29T14:44:00+09:00",
+     "title": "폰 조립하고, 차 부품 고르고, 세탁기 나르고…삼성·현대차·LG, 로봇의...",
+     "link": "https://www.chosun.com/economy/tech_it/2026/11/29/GFU7OX32OJASTKSUUDV7OADS3U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-11-29T18:01:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "골목상권 추천 앱부터 감귤 선별 로봇까지…제주 청소년 AI 역량 뽐냈다",
+     "link": "https://www.etoday.co.kr/news/view/2654346",
+     "t": "2026-11-29T16:22:00+09:00",
      "by": "etoday.co.kr"
+    },
+    {
+     "title": "자율주행 ·로봇 서비스 누릴 '세종 미래형 아파트'",
+     "link": "https://www.hankyung.com/article/2026112968931",
+     "t": "2026-11-29T16:22:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "韓 피지컬 AI 전략 뒤쳐져...“사람과 함께 일할 로봇에 투자해야\"",
+     "link": "https://www.chosun.com/economy/tech_it/2026/11/29/KMHDBUNWRFG6LIKBD5ZWJ6OZDQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-11-29T14:10:00+09:00",
+     "by": "chosun.com"
     }
    ]
   },
@@ -257,7 +257,7 @@
   },
   {
    "name": "오토바",
-   "count": 21,
+   "count": 20,
    "items": [
     {
      "title": "오토바이 타고 다음 시험장으로",

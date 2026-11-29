@@ -1,10 +1,16 @@
 {
- "updated": "2026-11-29T18:08:36.986812+09:00",
+ "updated": "2026-11-29T19:08:38.442982+09:00",
  "car": [
   {
    "name": "현대차",
-   "count": 66,
+   "count": 64,
    "items": [
+    {
+     "title": "국민성장펀드, 현대차 새만금 AI·대한항공 무인기·두산 CCL에 4.3조 투입",
+     "link": "http://www.segyebiz.com/newsView/20261129509885?OutUrl=naver",
+     "t": "2026-11-29T18:20:00+09:00",
+     "by": "segyebiz.com"
+    },
     {
      "title": "폰 조립하고, 차 부품 고르고, 세탁기 나르고…삼성·현대차·LG, 로봇의...",
      "link": "https://www.chosun.com/economy/tech_it/2026/11/29/GFU7OX32OJASTKSUUDV7OADS3U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
@@ -28,19 +34,19 @@
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011242",
      "t": "2026-11-29T17:34:00+09:00",
      "by": "asiatoday.co.kr"
-    },
-    {
-     "title": "현대차 AI·대한항공 무인기 등···국민성장펀드 4.3조 투입",
-     "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425405",
-     "t": "2026-11-29T17:28:00+09:00",
-     "by": "sisajournal-e.com"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 49,
+   "count": 50,
    "items": [
+    {
+     "title": "광주 자율주행 실증 본격화…30일 ‘1호차’ 투입",
+     "link": "http://www.kjdaily.com/article.php?aid=1795945991693853002",
+     "t": "2026-11-29T19:00:00+09:00",
+     "by": "kjdaily.com"
+    },
     {
      "title": "광주 도심에 자율주행 1호차 달린다…내년 1월까지 200대 투입",
      "link": "https://www.donga.com/news/Economy/article/all/20261129/135110299/1",
@@ -64,12 +70,6 @@
      "link": "https://www.pennmike.com/news/articleView.html?idxno=133049",
      "t": "2026-11-29T16:54:00+09:00",
      "by": "pennmike.com"
-    },
-    {
-     "title": "경주시, 국토부 스마트도시 사업 선정… 자율주행 셔틀 도입",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092426",
-     "t": "2026-11-29T16:48:00+09:00",
-     "by": "kyongbuk.co.kr"
     }
    ]
   },
@@ -110,9 +110,51 @@
    ]
   },
   {
+   "name": "누적",
+   "count": 25,
+   "items": [
+    {
+     "title": "현대차그룹, 美 주행시험 누적 3천540만km 돌파…품질 검증 역량 입증",
+     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134391",
+     "t": "2026-11-29T18:16:00+09:00",
+     "by": "efnews.co.kr"
+    },
+    {
+     "title": "현대차 그룹 캘리포니아 주행시험장, 누적 테스트 거리 3540만km 돌파",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733342",
+     "t": "2026-11-29T17:24:00+09:00",
+     "by": "ebn.co.kr"
+    },
+    {
+     "title": "현대차 그룹 캘리포니아 주행시험장, 누적 3540만km 돌파…“미 국가간선...",
+     "link": "https://www.lawissue.co.kr/view.php?ud=20261129165233859367191f6c6e_12",
+     "t": "2026-11-29T16:54:00+09:00",
+     "by": "lawissue.co.kr"
+    },
+    {
+     "title": "우주서 보이는 현대차 사막 주행시험장…누적 테스트 3540만㎞ 달성",
+     "link": "https://www.hani.co.kr/arti/economy/car/1289602.html",
+     "t": "2026-11-29T16:32:00+09:00",
+     "by": "hani.co.kr"
+    },
+    {
+     "title": "현대차그룹, 캘리포니아 시험장 누적 테스트 3540만km 돌파…미국 도로...",
+     "link": "https://www.newspim.com/news/view/20261129000121",
+     "t": "2026-11-29T16:27:00+09:00",
+     "by": "newspim.com"
+    }
+   ]
+  },
+  {
    "name": "전기차",
    "count": 23,
    "items": [
+    {
+     "title": "중국산 전기차 공습 가속화… 경남 자동차 ·부품 업계 비상",
+     "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1556145",
+     "t": "2026-11-29T18:58:00+09:00",
+     "by": "knnews.co.kr"
+    },
     {
      "title": "李대통령, 전기차 국내생산세액공제 여부 부처 검토 후 판단",
      "link": "https://www.fnnews.com/news/202611291733301912",
@@ -136,84 +178,42 @@
      "link": "https://www.etoday.co.kr/news/view/2653880",
      "t": "2026-11-29T14:44:00+09:00",
      "by": "etoday.co.kr"
-    },
-    {
-     "title": "개통 앞둔 천황산 터널서 4중 추돌· 전기차 화재 … 합천소방서 '실전 훈...",
-     "link": "https://www.imaeil.com/page/view/2026112914334426335",
-     "t": "2026-11-29T14:35:00+09:00",
-     "by": "imaeil.com"
     }
    ]
   },
   {
-   "name": "로봇",
-   "count": 14,
+   "name": "실증도시",
+   "count": 12,
    "items": [
     {
-     "title": "폰 조립하고, 차 부품 고르고, 세탁기 나르고…삼성·현대차·LG, 로봇의...",
-     "link": "https://www.chosun.com/economy/tech_it/2026/11/29/GFU7OX32OJASTKSUUDV7OADS3U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-11-29T18:01:00+09:00",
-     "by": "chosun.com"
+     "title": "박현규 대구시의원 “대구 전역, 규제 없는 ‘AI 실증도시’로 전환해야...",
+     "link": "https://www.seoul.co.kr/news/society/2026/11/29/20261129500095?wlog_tag3=naver",
+     "t": "2026-11-29T18:26:00+09:00",
+     "by": "seoul.co.kr"
     },
     {
-     "title": "골목상권 추천 앱부터 감귤 선별 로봇까지…제주 청소년 AI 역량 뽐냈다",
-     "link": "https://www.etoday.co.kr/news/view/2654346",
-     "t": "2026-11-29T16:22:00+09:00",
-     "by": "etoday.co.kr"
+     "title": "광주 자율주행 실증도시 본격 가동…2027년 전국 3천대 확대",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2122932",
+     "t": "2026-11-29T16:16:00+09:00",
+     "by": "4th.kr"
     },
     {
-     "title": "자율주행 ·로봇 서비스 누릴 '세종 미래형 아파트'",
-     "link": "https://www.hankyung.com/article/2026112968931",
-     "t": "2026-11-29T16:22:00+09:00",
-     "by": "hankyung.com"
+     "title": "박현규 대구시의원, “규제 혁신으로 대구 전체를 ‘AI 실증도시’ 전환...",
+     "link": "https://www.segye.com/newsView/20261129507802?OutUrl=naver",
+     "t": "2026-11-29T15:21:00+09:00",
+     "by": "segye.com"
     },
     {
-     "title": "韓 피지컬 AI 전략 뒤쳐져...“사람과 함께 일할 로봇에 투자해야\"",
-     "link": "https://www.chosun.com/economy/tech_it/2026/11/29/KMHDBUNWRFG6LIKBD5ZWJ6OZDQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-11-29T14:10:00+09:00",
-     "by": "chosun.com"
+     "title": "박현규 대구시의원 “대구 전체를 AI 실증도시로…규제 혁신 없이 미래...",
+     "link": "http://www.inews24.com/view/2031536",
+     "t": "2026-11-29T13:56:00+09:00",
+     "by": "inews24.com"
     },
     {
-     "title": "中로봇 100m8초64, 긴장日 44개사, 독자AI 개발 총력전",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011114",
-     "t": "2026-11-29T13:30:00+09:00",
-     "by": "asiatoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "휴머노이드",
-   "count": 11,
-   "items": [
-    {
-     "title": "[CES 2027] 삼성·LG, 휴머노이드 맞대결…‘보여주기’ 넘어 제조·사업...",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611291016596050065",
-     "t": "2026-11-29T14:20:00+09:00",
-     "by": "dnews.co.kr"
-    },
-    {
-     "title": "자동차 공장, 휴머노이드 주 무대 되나…볼보도 실험 나서",
-     "link": "https://zdnet.co.kr/view/?no=20261129012127",
-     "t": "2026-11-29T13:49:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "삼성전자, 휴머노이드 시장 본격 진출… CES 2027서 '일하는 로봇' 승부...",
-     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=159570",
-     "t": "2026-11-29T11:46:00+09:00",
-     "by": "koreaittimes.com"
-    },
-    {
-     "title": "삼성전자 휴머노이드 베일 벗는다…CES서 ‘일하는 로봇’ 최초 공개",
-     "link": "https://biz.heraldcorp.com/article/10952744?ref=naver",
-     "t": "2026-11-29T10:32:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "샤오펑 휴머노이드 아이언, 광저우 오토쇼 데뷔와 2027년 1월 양산·첫해...",
-     "link": "https://www.g-enews.com/view.php?ud=2026112907242094312bd56fbc3c_1",
-     "t": "2026-11-29T07:40:00+09:00",
-     "by": "g-enews.com"
+     "title": "광주 자율주행 실증도시 본격 가동… 연말까지 실증차량 120대 투입 목표",
+     "link": "https://www.mtnews.net/news/articleView.html?idxno=26694",
+     "t": "2026-11-29T13:52:00+09:00",
+     "by": "mtnews.net"
     }
    ]
   }

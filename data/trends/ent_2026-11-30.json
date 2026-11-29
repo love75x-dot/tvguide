@@ -18,7 +18,7 @@
     }
    ],
    "first": "00:10",
-   "last": "06:08",
+   "last": "07:08",
    "best": 1,
    "hours": [
     "00:10",
@@ -28,15 +28,16 @@
     "03:10",
     "04:08",
     "05:08",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 2,
-    "nate_int": 2
+    "nate_pop": 11,
+    "nate_int": 12
    },
    "count": 1,
    "inrank": true
@@ -58,7 +59,7 @@
     }
    ],
    "first": "00:10",
-   "last": "06:08",
+   "last": "07:08",
    "best": 1,
    "hours": [
     "00:10",
@@ -68,15 +69,16 @@
     "03:10",
     "04:08",
     "05:08",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 1,
-    "nate_int": 1
+    "nate_pop": 3,
+    "nate_int": 4
    },
    "count": 1,
    "inrank": true
@@ -105,7 +107,7 @@
     }
    ],
    "first": "00:10",
-   "last": "06:08",
+   "last": "07:08",
    "best": 3,
    "hours": [
     "00:10",
@@ -115,15 +117,16 @@
     "03:10",
     "04:08",
     "05:08",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
-    "nate_int": 5
+    "nate_pop": 15,
+    "nate_int": 15
    },
    "count": 2,
    "inrank": true
@@ -194,7 +197,7 @@
     }
    ],
    "first": "00:10",
-   "last": "06:08",
+   "last": "07:08",
    "best": 2,
    "hours": [
     "00:10",
@@ -204,15 +207,16 @@
     "03:10",
     "04:08",
     "05:08",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3,
-    "nate_int": 3
+    "nate_pop": 6,
+    "nate_int": 10
    },
    "count": 8,
    "inrank": true
@@ -234,7 +238,7 @@
     }
    ],
    "first": "00:10",
-   "last": "06:08",
+   "last": "07:08",
    "best": 4,
    "hours": [
     "00:10",
@@ -244,15 +248,16 @@
     "03:10",
     "04:08",
     "05:08",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 4
+    "nate_pop": 23,
+    "nate_int": 13
    },
    "count": 1,
    "inrank": true
@@ -274,7 +279,7 @@
     }
    ],
    "first": "00:10",
-   "last": "06:08",
+   "last": "07:08",
    "best": 7,
    "hours": [
     "00:10",
@@ -284,15 +289,15 @@
     "03:10",
     "04:08",
     "05:08",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 12
+    "nate_int": 31
    },
    "count": 1,
    "inrank": true
@@ -321,7 +326,7 @@
     }
    ],
    "first": "00:10",
-   "last": "06:08",
+   "last": "07:08",
    "best": 8,
    "hours": [
     "00:10",
@@ -331,15 +336,16 @@
     "03:10",
     "04:08",
     "05:08",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 19
+    "nate_pop": 25,
+    "nate_int": 27
    },
    "count": 2,
    "inrank": true
@@ -368,7 +374,7 @@
     }
    ],
    "first": "00:10",
-   "last": "06:08",
+   "last": "07:08",
    "best": 8,
    "hours": [
     "00:10",
@@ -378,15 +384,15 @@
     "03:10",
     "04:08",
     "05:08",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 12,
-    "nate_int": 11
+    "nate_int": 22
    },
    "count": 2,
    "inrank": true
@@ -408,7 +414,7 @@
     }
    ],
    "first": "00:10",
-   "last": "06:08",
+   "last": "07:08",
    "best": 4,
    "hours": [
     "00:10",
@@ -418,15 +424,16 @@
     "03:10",
     "04:08",
     "05:08",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 6,
-    "nate_int": 6
+    "nate_pop": 24,
+    "nate_int": 14
    },
    "count": 1,
    "inrank": true
@@ -448,7 +455,7 @@
     }
    ],
    "first": "00:10",
-   "last": "06:08",
+   "last": "07:08",
    "best": 12,
    "hours": [
     "00:10",
@@ -457,15 +464,15 @@
     "02:40",
     "03:10",
     "04:08",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 25,
-    "nate_int": 28
+    "nate_int": 38
    },
    "count": 1,
    "inrank": true
@@ -474,20 +481,27 @@
    "id": "c11",
    "title": "'이혼' 양홍원, 술집서 포착…'원현주 곡' 나오자 자리 떴다 [MD이슈]",
    "titles": [
-    "'이혼' 양홍원, 술집서 포착…'원현주 곡' 나오자 자리 떴다 [MD이슈]"
+    "'이혼' 양홍원, 술집서 포착…'원현주 곡' 나오자 자리 떴다 [MD이슈]",
+    "양홍원, 술집서 냅다 도망·원현주, 인스타서 당당히 '광고'…이혼 후 극과..."
    ],
    "links": [
-    "https://news.nate.com/view/20261129n11932"
+    "https://news.nate.com/view/20261129n11932",
+    "https://news.nate.com/view/20261130n00437"
    ],
    "articles": [
     {
      "title": "'이혼' 양홍원, 술집서 포착…'원현주 곡' 나오자 자리 떴다 [MD이슈]",
      "link": "https://news.nate.com/view/20261129n11932",
      "media": "마이데일리"
+    },
+    {
+     "title": "양홍원, 술집서 냅다 도망·원현주, 인스타서 당당히 '광고'…이혼 후 극과...",
+     "link": "https://news.nate.com/view/20261130n00437",
+     "media": "스타뉴스"
     }
    ],
    "first": "00:10",
-   "last": "06:08",
+   "last": "07:08",
    "best": 13,
    "hours": [
     "00:10",
@@ -497,7 +511,8 @@
     "03:10",
     "04:08",
     "05:08",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_pop",
@@ -505,9 +520,9 @@
    ],
    "now": {
     "nate_pop": 18,
-    "nate_int": 16
+    "nate_int": 23
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -527,7 +542,7 @@
     }
    ],
    "first": "00:10",
-   "last": "06:08",
+   "last": "07:08",
    "best": 14,
    "hours": [
     "00:10",
@@ -537,15 +552,15 @@
     "03:10",
     "04:08",
     "05:08",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 19,
-    "nate_int": 21
+    "nate_int": 32
    },
    "count": 1,
    "inrank": true
@@ -558,14 +573,16 @@
     "곽시양♥유지애, 결혼 하루 만에 웨딩 영상 공개…\"서로 아끼고 예쁘게 살...",
     "'극비 결혼' 김종국, ♥아내 얼마나 숨기고 싶으면…\"웨딩사진 안 찍었다\" ...",
     "[TVis] '결혼 3년 차' 이상엽, 신혼집은 ♥금융업 아내 명의…\"2세는 두 ...",
-    "[전문] 곽시양, '6살 연하' ♥유지애와 결혼 하루 만에…\"아끼고 존중하며 ..."
+    "[전문] 곽시양, '6살 연하' ♥유지애와 결혼 하루 만에…\"아끼고 존중하며 ...",
+    "김종국, '극비 결혼' 1년만 또 충격 발언…\"♥아내랑 웨딩사진 안 찍었다\"..."
    ],
    "links": [
     "https://news.nate.com/view/20261129n14520",
     "https://news.nate.com/view/20261129n15652",
     "https://news.nate.com/view/20261129n14222",
     "https://news.nate.com/view/20261129n14628",
-    "https://news.nate.com/view/20261129n15545"
+    "https://news.nate.com/view/20261129n15545",
+    "https://news.nate.com/view/20261130n02629"
    ],
    "articles": [
     {
@@ -592,11 +609,16 @@
      "title": "[전문] 곽시양, '6살 연하' ♥유지애와 결혼 하루 만에…\"아끼고 존중하며 ...",
      "link": "https://news.nate.com/view/20261129n15545",
      "media": "OSEN"
+    },
+    {
+     "title": "김종국, '극비 결혼' 1년만 또 충격 발언…\"♥아내랑 웨딩사진 안 찍었다\"...",
+     "link": "https://news.nate.com/view/20261130n02629",
+     "media": "엑스포츠뉴스"
     }
    ],
    "first": "00:10",
-   "last": "06:08",
-   "best": 15,
+   "last": "07:08",
+   "best": 12,
    "hours": [
     "00:10",
     "01:10",
@@ -605,17 +627,18 @@
     "03:10",
     "04:08",
     "05:08",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 20
+    "nate_pop": 12,
+    "nate_int": 19
    },
-   "count": 5,
+   "count": 6,
    "inrank": true
   },
   {
@@ -635,7 +658,7 @@
     }
    ],
    "first": "00:10",
-   "last": "06:08",
+   "last": "07:08",
    "best": 4,
    "hours": [
     "00:10",
@@ -645,15 +668,16 @@
     "03:10",
     "04:08",
     "05:08",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 7,
-    "nate_int": 7
+    "nate_pop": 22,
+    "nate_int": 17
    },
    "count": 1,
    "inrank": true
@@ -675,7 +699,7 @@
     }
    ],
    "first": "00:10",
-   "last": "06:08",
+   "last": "07:08",
    "best": 10,
    "hours": [
     "00:10",
@@ -685,15 +709,16 @@
     "03:10",
     "04:08",
     "05:08",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
-    "nate_int": 10
+    "nate_pop": 26,
+    "nate_int": 25
    },
    "count": 1,
    "inrank": true
@@ -715,7 +740,7 @@
     }
    ],
    "first": "00:10",
-   "last": "06:08",
+   "last": "07:08",
    "best": 9,
    "hours": [
     "00:10",
@@ -725,15 +750,16 @@
     "03:10",
     "04:08",
     "05:08",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 14
+    "nate_pop": 17,
+    "nate_int": 28
    },
    "count": 1,
    "inrank": true
@@ -762,7 +788,7 @@
     }
    ],
    "first": "00:10",
-   "last": "06:08",
+   "last": "07:08",
    "best": 5,
    "hours": [
     "00:10",
@@ -772,15 +798,16 @@
     "03:10",
     "04:08",
     "05:08",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 13
+    "nate_pop": 16,
+    "nate_int": 16
    },
    "count": 2,
    "inrank": true
@@ -802,7 +829,7 @@
     }
    ],
    "first": "00:10",
-   "last": "06:08",
+   "last": "07:08",
    "best": 24,
    "hours": [
     "00:10",
@@ -810,14 +837,15 @@
     "02:10",
     "02:40",
     "03:10",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 38
+    "nate_int": 44
    },
    "count": 1,
    "inrank": true
@@ -839,7 +867,7 @@
     }
    ],
    "first": "00:10",
-   "last": "06:08",
+   "last": "07:08",
    "best": 17,
    "hours": [
     "00:10",
@@ -849,15 +877,15 @@
     "03:10",
     "04:08",
     "05:08",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 27,
-    "nate_int": 22
+    "nate_int": 33
    },
    "count": 1,
    "inrank": true
@@ -893,7 +921,7 @@
     }
    ],
    "first": "00:10",
-   "last": "06:08",
+   "last": "07:08",
    "best": 13,
    "hours": [
     "00:10",
@@ -902,14 +930,15 @@
     "02:40",
     "03:10",
     "04:08",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 36
+    "nate_int": 48
    },
    "count": 3,
    "inrank": true
@@ -931,7 +960,7 @@
     }
    ],
    "first": "00:10",
-   "last": "06:08",
+   "last": "07:08",
    "best": 23,
    "hours": [
     "00:10",
@@ -941,14 +970,15 @@
     "03:10",
     "04:08",
     "05:08",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 32
+    "nate_int": 42
    },
    "count": 1,
    "inrank": true
@@ -957,21 +987,28 @@
    "id": "c22",
    "title": "서인영 \"'초혼' 예비신랑, 재혼인 내게 결혼·이혼 경험 있어 고맙다고…\" ...",
    "titles": [
-    "서인영 \"'초혼' 예비신랑, 재혼인 내게 결혼·이혼 경험 있어 고맙다고…\" ..."
+    "서인영 \"'초혼' 예비신랑, 재혼인 내게 결혼·이혼 경험 있어 고맙다고…\" ...",
+    "서인영, 초혼 예비남편 배려에 감동…\"결혼·이혼 경험 오히려 고맙다고\"..."
    ],
    "links": [
-    "https://news.nate.com/view/20261129n16007"
+    "https://news.nate.com/view/20261129n16007",
+    "https://news.nate.com/view/20261130n01776"
    ],
    "articles": [
     {
      "title": "서인영 \"'초혼' 예비신랑, 재혼인 내게 결혼·이혼 경험 있어 고맙다고…\" ...",
      "link": "https://news.nate.com/view/20261129n16007",
      "media": "TV리포트"
+    },
+    {
+     "title": "서인영, 초혼 예비남편 배려에 감동…\"결혼·이혼 경험 오히려 고맙다고\"...",
+     "link": "https://news.nate.com/view/20261130n01776",
+     "media": "뉴스1"
     }
    ],
    "first": "00:10",
-   "last": "06:08",
-   "best": 23,
+   "last": "07:08",
+   "best": 5,
    "hours": [
     "00:10",
     "01:10",
@@ -980,16 +1017,18 @@
     "03:10",
     "04:08",
     "05:08",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 27
+    "nate_pop": 10,
+    "nate_int": 5
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -1025,11 +1064,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 41
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c24",
@@ -1081,7 +1118,7 @@
     }
    ],
    "first": "00:10",
-   "last": "06:08",
+   "last": "07:08",
    "best": 24,
    "hours": [
     "00:10",
@@ -1089,15 +1126,15 @@
     "02:10",
     "02:40",
     "03:10",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 24,
-    "nate_int": 39
+    "nate_int": 43
    },
    "count": 1,
    "inrank": true
@@ -1119,7 +1156,7 @@
     }
    ],
    "first": "00:10",
-   "last": "06:08",
+   "last": "07:08",
    "best": 25,
    "hours": [
     "00:10",
@@ -1128,15 +1165,15 @@
     "02:40",
     "03:10",
     "05:08",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 25
+    "nate_int": 41
    },
    "count": 1,
    "inrank": true
@@ -1145,21 +1182,28 @@
    "id": "c27",
    "title": "'65kg→56kg' 31기 옥순, 딴사람됐네…뼈말라 되고 미모 폭발",
    "titles": [
-    "'65kg→56kg' 31기 옥순, 딴사람됐네…뼈말라 되고 미모 폭발"
+    "'65kg→56kg' 31기 옥순, 딴사람됐네…뼈말라 되고 미모 폭발",
+    "'왕따 논란' 31기 옥순, 韓 떠나 해외취업 준비했다 \"폐 결절·악플 고소로..."
    ],
    "links": [
-    "https://news.nate.com/view/20261129n01591"
+    "https://news.nate.com/view/20261129n01591",
+    "https://news.nate.com/view/20261130n02521"
    ],
    "articles": [
     {
      "title": "'65kg→56kg' 31기 옥순, 딴사람됐네…뼈말라 되고 미모 폭발",
      "link": "https://news.nate.com/view/20261129n01591",
      "media": "스포츠조선"
+    },
+    {
+     "title": "'왕따 논란' 31기 옥순, 韓 떠나 해외취업 준비했다 \"폐 결절·악플 고소로...",
+     "link": "https://news.nate.com/view/20261130n02521",
+     "media": "스포츠조선"
     }
    ],
    "first": "00:10",
-   "last": "06:08",
-   "best": 12,
+   "last": "07:08",
+   "best": 9,
    "hours": [
     "00:10",
     "01:10",
@@ -1168,17 +1212,18 @@
     "03:10",
     "04:08",
     "05:08",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 16,
-    "nate_int": 15
+    "nate_pop": 9,
+    "nate_int": 9
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -1354,7 +1399,7 @@
     }
    ],
    "first": "00:10",
-   "last": "06:08",
+   "last": "07:08",
    "best": 24,
    "hours": [
     "00:10",
@@ -1362,15 +1407,15 @@
     "02:10",
     "02:40",
     "03:10",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 30,
-    "nate_int": 24
+    "nate_int": 46
    },
    "count": 1,
    "inrank": true
@@ -1392,7 +1437,7 @@
     }
    ],
    "first": "00:10",
-   "last": "06:08",
+   "last": "07:08",
    "best": 16,
    "hours": [
     "00:10",
@@ -1402,15 +1447,15 @@
     "03:10",
     "04:08",
     "05:08",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 18
+    "nate_int": 24
    },
    "count": 1,
    "inrank": true
@@ -1432,7 +1477,7 @@
     }
    ],
    "first": "00:10",
-   "last": "06:08",
+   "last": "07:08",
    "best": 24,
    "hours": [
     "00:10",
@@ -1441,13 +1486,14 @@
     "02:40",
     "03:10",
     "05:08",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 31
+    "nate_int": 35
    },
    "count": 1,
    "inrank": true
@@ -1456,21 +1502,28 @@
    "id": "c36",
    "title": "정준하, 요거트 가격 논란 해명 \"유재석이 그 돈이면 밥 사먹는다고\" (미우...",
    "titles": [
-    "정준하, 요거트 가격 논란 해명 \"유재석이 그 돈이면 밥 사먹는다고\" (미우..."
+    "정준하, 요거트 가격 논란 해명 \"유재석이 그 돈이면 밥 사먹는다고\" (미우...",
+    "유재석도 \"500원만 내려\"…정준하, 요거트 가격 논란에 미국 본사 방문"
    ],
    "links": [
-    "https://news.nate.com/view/20261129n16016"
+    "https://news.nate.com/view/20261129n16016",
+    "https://news.nate.com/view/20261130n00659"
    ],
    "articles": [
     {
      "title": "정준하, 요거트 가격 논란 해명 \"유재석이 그 돈이면 밥 사먹는다고\" (미우...",
      "link": "https://news.nate.com/view/20261129n16016",
      "media": "뉴스엔"
+    },
+    {
+     "title": "유재석도 \"500원만 내려\"…정준하, 요거트 가격 논란에 미국 본사 방문",
+     "link": "https://news.nate.com/view/20261130n00659",
+     "media": "머니투데이"
     }
    ],
    "first": "00:10",
-   "last": "06:08",
-   "best": 23,
+   "last": "07:08",
+   "best": 7,
    "hours": [
     "00:10",
     "01:10",
@@ -1479,17 +1532,18 @@
     "03:10",
     "04:08",
     "05:08",
-    "06:08"
+    "06:08",
+    "07:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 23
+    "nate_pop": 8,
+    "nate_int": 7
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -1548,11 +1602,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 42
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c39",
@@ -1581,11 +1633,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 44
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c40",
@@ -1644,11 +1694,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 46
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c42",
@@ -1677,11 +1725,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 43
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c43",
@@ -1710,11 +1756,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 49
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c44",
@@ -1741,11 +1785,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 45
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c45",
@@ -1772,8 +1814,337 @@
    "srcs": [
     "nate_int"
    ],
+   "now": {},
+   "count": 1,
+   "inrank": false
+  },
+  {
+   "id": "c46",
+   "title": "\"걸을 수 없어\" 클라라, 이혼 후 안타까운 소식…휠체어 타고 다니는 ...",
+   "titles": [
+    "\"걸을 수 없어\" 클라라, 이혼 후 안타까운 소식…휠체어 타고 다니는 ..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261130n01906"
+   ],
+   "articles": [
+    {
+     "title": "\"걸을 수 없어\" 클라라, 이혼 후 안타까운 소식…휠체어 타고 다니는 ...",
+     "link": "https://news.nate.com/view/20261130n01906",
+     "media": "스타뉴스"
+    }
+   ],
+   "first": "07:08",
+   "last": "07:08",
+   "best": 1,
+   "hours": [
+    "07:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
    "now": {
-    "nate_int": 48
+    "nate_pop": 1,
+    "nate_int": 1
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c47",
+   "title": "'64세' 김장훈, 시원하게 전 재산 공개했다…\"6천 3백만원 있어\" 결정...",
+   "titles": [
+    "'64세' 김장훈, 시원하게 전 재산 공개했다…\"6천 3백만원 있어\" 결정..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261130n02393"
+   ],
+   "articles": [
+    {
+     "title": "'64세' 김장훈, 시원하게 전 재산 공개했다…\"6천 3백만원 있어\" 결정...",
+     "link": "https://news.nate.com/view/20261130n02393",
+     "media": "엑스포츠뉴스"
+    }
+   ],
+   "first": "07:08",
+   "last": "07:08",
+   "best": 2,
+   "hours": [
+    "07:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 2,
+    "nate_int": 2
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c48",
+   "title": "이윤진, 압구정 90억 아파트 당근 직거래설 부인…\"확신의 사모님 상인...",
+   "titles": [
+    "이윤진, 압구정 90억 아파트 당근 직거래설 부인…\"확신의 사모님 상인..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261130n02396"
+   ],
+   "articles": [
+    {
+     "title": "이윤진, 압구정 90억 아파트 당근 직거래설 부인…\"확신의 사모님 상인...",
+     "link": "https://news.nate.com/view/20261130n02396",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "07:08",
+   "last": "07:08",
+   "best": 3,
+   "hours": [
+    "07:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 4,
+    "nate_int": 3
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c49",
+   "title": "[전문] 갓세븐 마크, 팬들에 손편지로 '깜짝' 결혼 발표…\"정말 소중한...",
+   "titles": [
+    "[전문] 갓세븐 마크, 팬들에 손편지로 '깜짝' 결혼 발표…\"정말 소중한...",
+    "갓세븐 마크 깜짝 결혼 발표 \"소중한 사람과 인생 함께하기로\"[전문]"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261130n02727",
+    "https://news.nate.com/view/20261130n02616"
+   ],
+   "articles": [
+    {
+     "title": "[전문] 갓세븐 마크, 팬들에 손편지로 '깜짝' 결혼 발표…\"정말 소중한...",
+     "link": "https://news.nate.com/view/20261130n02727",
+     "media": "스포츠서울"
+    },
+    {
+     "title": "갓세븐 마크 깜짝 결혼 발표 \"소중한 사람과 인생 함께하기로\"[전문]",
+     "link": "https://news.nate.com/view/20261130n02616",
+     "media": "뉴스엔"
+    }
+   ],
+   "first": "07:08",
+   "last": "07:08",
+   "best": 5,
+   "hours": [
+    "07:08"
+   ],
+   "srcs": [
+    "nate_pop"
+   ],
+   "now": {
+    "nate_pop": 5
+   },
+   "count": 2,
+   "inrank": true
+  },
+  {
+   "id": "c50",
+   "title": "시세는 123억원인데 월세는 0원…이특 신사동 건물이 1년째 비어 있는 까닭",
+   "titles": [
+    "시세는 123억원인데 월세는 0원…이특 신사동 건물이 1년째 비어 있는 까닭"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261130n01448"
+   ],
+   "articles": [
+    {
+     "title": "시세는 123억원인데 월세는 0원…이특 신사동 건물이 1년째 비어 있는 까닭",
+     "link": "https://news.nate.com/view/20261130n01448",
+     "media": "세계일보"
+    }
+   ],
+   "first": "07:08",
+   "last": "07:08",
+   "best": 6,
+   "hours": [
+    "07:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 7,
+    "nate_int": 6
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c51",
+   "title": "\"너희도 결혼해 봐\"…'이상화♥' 강남, 결혼 7년 됐는데도 여전히 장인 \"불...",
+   "titles": [
+    "\"너희도 결혼해 봐\"…'이상화♥' 강남, 결혼 7년 됐는데도 여전히 장인 \"불..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261130n01609"
+   ],
+   "articles": [
+    {
+     "title": "\"너희도 결혼해 봐\"…'이상화♥' 강남, 결혼 7년 됐는데도 여전히 장인 \"불...",
+     "link": "https://news.nate.com/view/20261130n01609",
+     "media": "엑스포츠뉴스"
+    }
+   ],
+   "first": "07:08",
+   "last": "07:08",
+   "best": 8,
+   "hours": [
+    "07:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 13,
+    "nate_int": 8
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c52",
+   "title": "고경표가 있었는데요, 없었습니다?…빈자리는 지수→안은진이 채운다 ('보...",
+   "titles": [
+    "고경표가 있었는데요, 없었습니다?…빈자리는 지수→안은진이 채운다 ('보..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261130n02472"
+   ],
+   "articles": [
+    {
+     "title": "고경표가 있었는데요, 없었습니다?…빈자리는 지수→안은진이 채운다 ('보...",
+     "link": "https://news.nate.com/view/20261130n02472",
+     "media": "OSEN"
+    }
+   ],
+   "first": "07:08",
+   "last": "07:08",
+   "best": 11,
+   "hours": [
+    "07:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 14,
+    "nate_int": 11
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c53",
+   "title": "'32억 풀대출' 이해인, 하루에 5만원 번다…\"건물 이자는 한 달에 1300만원...",
+   "titles": [
+    "'32억 풀대출' 이해인, 하루에 5만원 번다…\"건물 이자는 한 달에 1300만원..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261130n02402"
+   ],
+   "articles": [
+    {
+     "title": "'32억 풀대출' 이해인, 하루에 5만원 번다…\"건물 이자는 한 달에 1300만원...",
+     "link": "https://news.nate.com/view/20261130n02402",
+     "media": "스포츠서울"
+    }
+   ],
+   "first": "07:08",
+   "last": "07:08",
+   "best": 30,
+   "hours": [
+    "07:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 30,
+    "nate_int": 39
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c54",
+   "title": "\"올해 번 돈 다 까먹었다\"…'재산 300억설' 김구라, 주식투자 '한숨'",
+   "titles": [
+    "\"올해 번 돈 다 까먹었다\"…'재산 300억설' 김구라, 주식투자 '한숨'"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261130n02137"
+   ],
+   "articles": [
+    {
+     "title": "\"올해 번 돈 다 까먹었다\"…'재산 300억설' 김구라, 주식투자 '한숨'",
+     "link": "https://news.nate.com/view/20261130n02137",
+     "media": "머니투데이"
+    }
+   ],
+   "first": "07:08",
+   "last": "07:08",
+   "best": 21,
+   "hours": [
+    "07:08"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 21
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c55",
+   "title": "하하♥별, 신혼집 떠나려다…졸지에 '마포구 배신자', 구청장에 해명까지",
+   "titles": [
+    "하하♥별, 신혼집 떠나려다…졸지에 '마포구 배신자', 구청장에 해명까지"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261130n02288"
+   ],
+   "articles": [
+    {
+     "title": "하하♥별, 신혼집 떠나려다…졸지에 '마포구 배신자', 구청장에 해명까지",
+     "link": "https://news.nate.com/view/20261130n02288",
+     "media": "엑스포츠뉴스"
+    }
+   ],
+   "first": "07:08",
+   "last": "07:08",
+   "best": 50,
+   "hours": [
+    "07:08"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 50
    },
    "count": 1,
    "inrank": true
@@ -1843,9 +2214,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "07:08",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-11-30T06:08:35.838011+09:00",
+ "updated": "2026-11-30T07:08:31.239492+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

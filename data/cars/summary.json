@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T06:08:45.215728+09:00",
+ "updated": "2026-11-30T07:08:40.395257+09:00",
  "hot": [
   {
    "name": "할리데이비슨",
@@ -52,6 +52,24 @@
    "why": []
   },
   {
+   "name": "아반떼",
+   "count": 1,
+   "prev": 1,
+   "rise": -33,
+   "moto": false,
+   "why": [
+    "가격 공개"
+   ]
+  },
+  {
+   "name": "GLC",
+   "count": 1,
+   "prev": 8,
+   "rise": -25,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "사이버트럭",
    "count": 1,
    "prev": 0,
@@ -64,22 +82,6 @@
    "count": 1,
    "prev": 2,
    "rise": -34,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "아이오닉 5",
-   "count": 1,
-   "prev": 1,
-   "rise": -32,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "GV60",
-   "count": 1,
-   "prev": 0,
-   "rise": -29,
    "moto": false,
    "why": []
   }

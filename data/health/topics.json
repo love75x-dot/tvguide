@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T06:08:45.215728+09:00",
+ "updated": "2026-11-30T07:08:40.395257+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -47,7 +47,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 26,
+   "count": 25,
    "angles": [
     "에 좋은",
     "부작용"
@@ -249,47 +249,6 @@
    ]
   },
   {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 11,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "책을 읽으면 스트레스도 줄어든다고?…치매 위험까지 낮춘다는데",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60169",
-     "t": "2026-11-29T17:00:00+09:00",
-     "by": "weekly.chosun.com"
-    },
-    {
-     "title": "\"아침마다 달걀에 들기름 한 숟가락\"…신경과 전문의의 치매 예방법",
-     "link": "https://www.newsis.com/view/NISX20261129_0003887540",
-     "t": "2026-11-29T14:43:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "“숨만 쉬었는데 뇌에 치명적”… 치매 위험 높이는 ‘대기오염’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702099.html",
-     "t": "2026-11-28T14:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "KAIST, 유전자 조절 단백질로 치매 단백질 뭉침 억제 원리 규명",
-     "link": "http://www.brainmedia.co.kr/BrainScience/25760",
-     "t": "2026-11-28T09:24:00+09:00",
-     "by": "brainmedia.co.kr"
-    },
-    {
-     "title": "대덕구의회, 대상포진·치매·자살 예방 등 보건행정 집중 점검",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=516739",
-     "t": "2026-11-27T19:36:00+09:00",
-     "by": "newsworker.co.kr"
-    }
-   ]
-  },
-  {
    "name": "당뇨",
    "kind": "질환·증상",
    "count": 10,
@@ -365,6 +324,47 @@
      "link": "https://www.kbsm.net/news/view.php?idx=543641",
      "t": "2026-11-28T18:54:00+09:00",
      "by": "kbsm.net"
+    }
+   ]
+  },
+  {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 10,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "책을 읽으면 스트레스도 줄어든다고?…치매 위험까지 낮춘다는데",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60169",
+     "t": "2026-11-29T17:00:00+09:00",
+     "by": "weekly.chosun.com"
+    },
+    {
+     "title": "\"아침마다 달걀에 들기름 한 숟가락\"…신경과 전문의의 치매 예방법",
+     "link": "https://www.newsis.com/view/NISX20261129_0003887540",
+     "t": "2026-11-29T14:43:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "“숨만 쉬었는데 뇌에 치명적”… 치매 위험 높이는 ‘대기오염’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702099.html",
+     "t": "2026-11-28T14:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "KAIST, 유전자 조절 단백질로 치매 단백질 뭉침 억제 원리 규명",
+     "link": "http://www.brainmedia.co.kr/BrainScience/25760",
+     "t": "2026-11-28T09:24:00+09:00",
+     "by": "brainmedia.co.kr"
+    },
+    {
+     "title": "대덕구의회, 대상포진·치매·자살 예방 등 보건행정 집중 점검",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=516739",
+     "t": "2026-11-27T19:36:00+09:00",
+     "by": "newsworker.co.kr"
     }
    ]
   },
@@ -847,6 +847,26 @@
    ]
   },
   {
+   "name": "당근",
+   "kind": "식품·제철",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "당근 갈아 마셨더니 3주 후 나타난 변화…\"대장암 진행 신호 억제\"",
+     "link": "https://www.mt.co.kr/thebio/2026/11/30/2026112922125823671",
+     "t": "2026-11-30T07:00:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "[안현필 건강교실]뿌리채소의 여왕 당근의 건강 비밀",
+     "link": "https://www.ikunkang.com/news/articleView.html?idxno=51769",
+     "t": "2026-11-27T08:00:00+09:00",
+     "by": "ikunkang.com"
+    }
+   ]
+  },
+  {
    "name": "대상포진",
    "kind": "질환·증상",
    "count": 2,
@@ -865,6 +885,26 @@
      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=516739",
      "t": "2026-11-27T19:36:00+09:00",
      "by": "newsworker.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "당근 갈아 마셨더니 3주 후 나타난 변화…\"대장암 진행 신호 억제\"",
+     "link": "https://www.mt.co.kr/thebio/2026/11/30/2026112922125823671",
+     "t": "2026-11-30T07:00:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "서울송도병원, 전이성·재발성 대장암 환자 대상 자가 면역세포 연구 본...",
+     "link": "http://www.bokuennews.com/news/article.html?no=287853",
+     "t": "2026-11-27T13:02:00+09:00",
+     "by": "bokuennews.com"
     }
    ]
   },
@@ -914,28 +954,6 @@
    ]
   },
   {
-   "name": "유방암",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "“유방암 치료 후 골다공증 위험 증가”… 뼈 건강 지키는 ‘근력·균형...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/26/2026112602977.html",
-     "t": "2026-11-27T09:46:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "'엔허투가 놓친 암세포 노린다'…지니너스, 58조 유방암 치료제 시장 정...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01230006645649984&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-11-27T07:07:00+09:00",
-     "by": "edaily.co.kr"
-    }
-   ]
-  },
-  {
    "name": "키위",
    "kind": "식품·제철",
    "count": 2,
@@ -975,20 +993,6 @@
      "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=214885",
      "t": "2026-11-27T15:08:00+09:00",
      "by": "100ssd.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "“ 걷기 좋은 시장 만든다”...양평물맑은시장 ‘차 없는 거리’ 첫 시범...",
-     "link": "https://www.kyeonggi.com/article/20261129580288",
-     "t": "2026-11-29T17:38:00+09:00",
-     "by": "kyeonggi.com"
     }
    ]
   }

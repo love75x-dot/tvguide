@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:08:40.467534+09:00",
+ "updated": "2026-11-29T17:10:59.107214+09:00",
  "hot": [
   {
    "name": "할리데이비슨",
@@ -12,24 +12,6 @@
    ]
   },
   {
-   "name": "캐스퍼",
-   "count": 3,
-   "prev": 1,
-   "rise": 7,
-   "moto": false,
-   "why": [
-    "중고차 시세"
-   ]
-  },
-  {
-   "name": "PV5",
-   "count": 3,
-   "prev": 1,
-   "rise": 4,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "쏘나타",
    "count": 2,
    "prev": 1,
@@ -38,25 +20,20 @@
    "why": []
   },
   {
-   "name": "카니발",
-   "count": 2,
-   "prev": 0,
-   "rise": 1,
-   "moto": false,
-   "why": [
-    "판매 1위",
-    "중고차 시세"
-   ]
-  },
-  {
-   "name": "모델 Y",
+   "name": "캐스퍼",
    "count": 2,
    "prev": 2,
-   "rise": 5,
+   "rise": 7,
    "moto": false,
-   "why": [
-    "중고차 시세"
-   ]
+   "why": []
+  },
+  {
+   "name": "PV5",
+   "count": 2,
+   "prev": 2,
+   "rise": 4,
+   "moto": false,
+   "why": []
   },
   {
    "name": "아이오닉 3",
@@ -65,17 +42,6 @@
    "rise": 23,
    "moto": false,
    "why": []
-  },
-  {
-   "name": "그랜저",
-   "count": 2,
-   "prev": 0,
-   "rise": 6,
-   "moto": false,
-   "why": [
-    "판매 1위",
-    "중고차 시세"
-   ]
   },
   {
    "name": "아이오닉 5",
@@ -90,6 +56,30 @@
    "count": 1,
    "prev": 0,
    "rise": 3,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "코나",
+   "count": 1,
+   "prev": 2,
+   "rise": 0,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "K5",
+   "count": 1,
+   "prev": 0,
+   "rise": 1,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "스포티지",
+   "count": 1,
+   "prev": 1,
+   "rise": 2,
    "moto": false,
    "why": []
   }

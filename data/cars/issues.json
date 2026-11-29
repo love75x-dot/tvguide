@@ -1,10 +1,52 @@
 {
- "updated": "2026-11-29T23:10:50.452338+09:00",
+ "updated": "2026-11-30T00:10:55.159238+09:00",
  "car": [
+  {
+   "name": "현대차",
+   "count": 68,
+   "items": [
+    {
+     "title": "새만금 '피지컬 AI' 조성…현대차·대한항공에 국민성장펀드 4.3조",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436082",
+     "t": "2026-11-30T00:16:00+09:00",
+     "by": "dailysportshankook.co.kr"
+    },
+    {
+     "title": "현대차, 소형 전기 SUV '머큐리 콘셉트' 공개",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1073891",
+     "t": "2026-11-30T00:04:00+09:00",
+     "by": "ksilbo.co.kr"
+    },
+    {
+     "title": "45도 사막서 지구 883바퀴 극한 주행 ' 현대차 품질 비결'",
+     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=587892",
+     "t": "2026-11-29T21:43:00+09:00",
+     "by": "ulsanpress.net"
+    },
+    {
+     "title": "\"지구 883바퀴 돌았다\"… 현대차 그룹, 美 모하비 사막서 3540만㎞ 품질 검...",
+     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149141",
+     "t": "2026-11-29T20:12:00+09:00",
+     "by": "gpkorea.com"
+    },
+    {
+     "title": "국민성장펀드, 현대차 'GPU 확보' 1.2조 등 5개 사업 4조3000억원 지원",
+     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=113530",
+     "t": "2026-11-29T19:20:00+09:00",
+     "by": "gametoc.co.kr"
+    }
+   ]
+  },
   {
    "name": "자율주행",
    "count": 56,
    "items": [
+    {
+     "title": "광주 자율주행 실증 1호차, 30일부터 도심 달린다",
+     "link": "https://www.ekn.kr/web/view.php?key=20261129022126223",
+     "t": "2026-11-29T23:38:00+09:00",
+     "by": "ekn.kr"
+    },
     {
      "title": "전남광주통합특별시, 30일부터 광주 주요 도로서 자율주행 실증 시작",
      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=516779",
@@ -28,48 +70,6 @@
      "link": "https://www.ikbc.co.kr/article/view/kbc202611290038",
      "t": "2026-11-29T21:12:00+09:00",
      "by": "ikbc.co.kr"
-    },
-    {
-     "title": "경주시, 스마트 모빌리티 구축…AI 교통관리· 자율주행 도입",
-     "link": "https://www.nocutnews.co.kr/news/6614233?utm_source=naver&utm_medium=article&utm_campaign=20261129210605",
-     "t": "2026-11-29T21:07:00+09:00",
-     "by": "nocutnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "현대차",
-   "count": 66,
-   "items": [
-    {
-     "title": "45도 사막서 지구 883바퀴 극한 주행 ' 현대차 품질 비결'",
-     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=587892",
-     "t": "2026-11-29T21:43:00+09:00",
-     "by": "ulsanpress.net"
-    },
-    {
-     "title": "\"지구 883바퀴 돌았다\"… 현대차 그룹, 美 모하비 사막서 3540만㎞ 품질 검...",
-     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149141",
-     "t": "2026-11-29T20:12:00+09:00",
-     "by": "gpkorea.com"
-    },
-    {
-     "title": "국민성장펀드, 현대차 'GPU 확보' 1.2조 등 5개 사업 4조3000억원 지원",
-     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=113530",
-     "t": "2026-11-29T19:20:00+09:00",
-     "by": "gametoc.co.kr"
-    },
-    {
-     "title": "현대차 그룹, 美 주행시험 누적 3540만km 돌파… 미래차 품질 경쟁력 강화",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363412",
-     "t": "2026-11-29T19:14:00+09:00",
-     "by": "biztribune.co.kr"
-    },
-    {
-     "title": "국민성장펀드, 현대차 새만금 AI·대한항공 무인기·두산 CCL에 4.3조 투입",
-     "link": "http://www.segyebiz.com/newsView/20261129509885?OutUrl=naver",
-     "t": "2026-11-29T18:20:00+09:00",
-     "by": "segyebiz.com"
     }
    ]
   },
@@ -147,8 +147,20 @@
   },
   {
    "name": "전기차",
-   "count": 22,
+   "count": 23,
    "items": [
+    {
+     "title": "전기차 택시 전환 속도, 개인·법인 격차 뚜렷",
+     "link": "http://www.gjdream.com/news/articleView.html?idxno=674663",
+     "t": "2026-11-30T00:06:00+09:00",
+     "by": "gjdream.com"
+    },
+    {
+     "title": "버려진 전기차 배터리의 '재발견'…새로운 자원이 되다",
+     "link": "http://www.jejunews.com/news/articleView.html?idxno=2229136",
+     "t": "2026-11-29T23:20:00+09:00",
+     "by": "jejunews.com"
+    },
     {
      "title": "“중국차가 이 정도야?”…세계 전기차 톱10 중 8곳이 중국산",
      "link": "https://www.edaily.co.kr/News/Read?newsId=02105766645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
@@ -166,25 +178,19 @@
      "link": "https://www.fnnews.com/news/202611292118599394",
      "t": "2026-11-29T21:20:00+09:00",
      "by": "fnnews.com"
-    },
-    {
-     "title": "정부, ‘골든타임’ 사수 총력…전기차 국내생산세액공제 막판 진통",
-     "link": "https://www.yeongnam.com/web/view.php?key=20261129027073652",
-     "t": "2026-11-29T20:44:00+09:00",
-     "by": "yeongnam.com"
-    },
-    {
-     "title": "中 전기차 안방 잠식…대구·경북 부품 협력사로 번진다",
-     "link": "https://www.yeongnam.com/web/view.php?key=20261129025313651",
-     "t": "2026-11-29T20:40:00+09:00",
-     "by": "yeongnam.com"
     }
    ]
   },
   {
    "name": "전기 SUV",
-   "count": 9,
+   "count": 10,
    "items": [
+    {
+     "title": "현대차, 소형 전기 SUV '머큐리 콘셉트' 공개",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1073891",
+     "t": "2026-11-30T00:04:00+09:00",
+     "by": "ksilbo.co.kr"
+    },
     {
      "title": "현대 차, 광저우서 소형 전기 SUV '머큐리' 공개",
      "link": "https://www.ulsanpress.net/news/articleView.html?idxno=587853",
@@ -208,12 +214,6 @@
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087635",
      "t": "2026-11-29T09:49:00+09:00",
      "by": "jnilbo.com"
-    },
-    {
-     "title": "현대차, 소형 전기 SUV '머큐리 콘셉트' 첫 공개…\"中 현지화 속도↑\"",
-     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149120",
-     "t": "2026-11-29T08:32:00+09:00",
-     "by": "gpkorea.com"
     }
    ]
   }
@@ -288,30 +288,6 @@
      "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5233461",
      "t": "2026-11-28T20:11:00+09:00",
      "by": "mbn.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "할리데이비슨",
-   "count": 3,
-   "items": [
-    {
-     "title": "할리데이비슨 컬렉션스 레더 재킷 출시",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202611280020",
-     "t": "2026-11-28T08:06:00+09:00",
-     "by": "bntnews.co.kr"
-    },
-    {
-     "title": "할리데이비슨 컬렉션스, '신세틱 레더 컬렉션'...릭 오웬스x몽클레르, 가...",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=785442",
-     "t": "2026-11-28T00:30:00+09:00",
-     "by": "slist.kr"
-    },
-    {
-     "title": "할리데이비슨 , 신세틱 레더 출시",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888164",
-     "t": "2026-11-27T23:22:00+09:00",
-     "by": "hansbiz.co.kr"
     }
    ]
   }

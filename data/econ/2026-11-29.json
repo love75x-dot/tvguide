@@ -1,7 +1,47 @@
 {
  "date": "2026-11-29",
- "updated": "2026-11-29T23:10:50.452338+09:00",
+ "updated": "2026-11-30T00:10:55.159238+09:00",
  "articles": [
+  {
+   "title": "화성특례시, 노후 연립·다세대 보수비 단지당 최대 1억 원",
+   "link": "http://www.newstown.co.kr/news/articleView.html?idxno=723760",
+   "t": "2026-11-29T23:43:00+09:00",
+   "by": "newstown.co.kr",
+   "tags": [
+    "지원금·복지"
+   ],
+   "end": null
+  },
+  {
+   "title": "[횡설수설/박희창]‘증시 구원투수’ 증안펀드",
+   "link": "https://www.donga.com/news/Opinion/article/all/20261129/135111937/2",
+   "t": "2026-11-29T23:19:00+09:00",
+   "by": "donga.com",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "[특파원 칼럼/신진우]트럼프는 졌지만, 트럼프 사람들은 남았다",
+   "link": "https://www.donga.com/news/Opinion/article/all/20261129/135111737/2",
+   "t": "2026-11-29T23:13:00+09:00",
+   "by": "donga.com",
+   "tags": [
+    "금리·물가"
+   ],
+   "end": null
+  },
+  {
+   "title": "핵 쥔 채 제재 풀려는 김정은… 中과 ‘대미 담판’ 조율할 듯",
+   "link": "https://www.kmib.co.kr/article/20261129501524",
+   "t": "2026-11-29T23:12:00+09:00",
+   "by": "kmib.co.kr",
+   "tags": [
+    "경제 이슈"
+   ],
+   "end": null
+  },
   {
    "title": "李 \"핵심 지역들 집값 황당할 정도로 하락… 급락 대비 공공매입 검토\"",
    "link": "https://www.newscj.com/news/articleView.html?idxno=3453131",
@@ -22,7 +62,8 @@
    "tags": [
     "부동산"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "\"이게 하도 오래돼서\"…밑창 떨어진 李 대통령 등산화",
@@ -32,7 +73,8 @@
    "tags": [
     "부동산"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "이 대통령, 집값 급락 땐 공공매입 검토…\"전월세 대책 준비\"",
@@ -42,7 +84,8 @@
    "tags": [
     "부동산"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "李대통령 '골프 최근 타수' 질문에 \"백돌이, 연습해도 안 는다\"",
@@ -52,7 +95,8 @@
    "tags": [
     "부동산"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "최원용 평택시장, 시정연설 통해 성장과 행복의 청사진 제시",
@@ -62,7 +106,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "거래소 상폐 기준 완화…흑자 면제 신설",
@@ -72,7 +117,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "\"명품 안 사요\"…美 블프, '역대 최대' 매출 어디서 나왔나",
@@ -82,7 +128,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "아산서 세종까지 '46분 시대'…충남 광역 교통망 확충",
@@ -92,7 +139,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "철도 노조 준법투쟁에 주말 교통 차질…전철·일반열차 164편 지연",
@@ -137,7 +185,8 @@
    "tags": [
     "부동산"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[기획특집]익산시, 82개 청년 정책 으로 지방소멸 돌파구 모색",
@@ -147,7 +196,8 @@
    "tags": [
     "부동산"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[미리보는 이데일리 신문] 李 “핵심지 수십억 하락… 공공매입 검토”",
@@ -168,6 +218,17 @@
    "by": "peoplewatch.co.kr",
    "tags": [
     "주식·환율"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "용인시의회 이주연, 생활 현안 5건에 실행 일정 요구",
+   "link": "http://www.newstown.co.kr/news/articleView.html?idxno=723781",
+   "t": "2026-11-29T22:08:00+09:00",
+   "by": "newstown.co.kr",
+   "tags": [
+    "교통·개발"
    ],
    "end": null
   },
@@ -1630,6 +1691,16 @@
    ],
    "end": null,
    "gov": false
+  },
+  {
+   "title": "철도 노조 준법투쟁 닷새째… 월요일 출근길 지연 우려",
+   "link": "https://biz.chosun.com/topics/topics_social/2026/11/29/I537C2LVWZGCHJ6VRMMKG37CMM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "t": "2026-11-29T19:19:00+09:00",
+   "by": "biz.chosun.com",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null
   },
   {
    "title": "철도 노조 준법투쟁에 수도권 전철 157대 지연…전날보다 52대 늘어",
@@ -10849,71 +10920,6 @@
     "금리·물가"
    ],
    "end": null
-  },
-  {
-   "title": "코스피 무너지자… 저축은행 3분기 당기순이익 72.3% 감소",
-   "link": "https://www.mt.co.kr/finance/2026/11/29/2026112910023562205",
-   "t": "2026-11-29T12:00:00+09:00",
-   "by": "mt.co.kr",
-   "tags": [
-    "금리·물가",
-    "주식·환율"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "저축은행 3분기 연속 흑자, 올해 누적 8856억…연체율 소폭 하락",
-   "link": "https://www.news1.kr/finance/general-finance/6368747",
-   "t": "2026-11-29T12:00:00+09:00",
-   "by": "news1.kr",
-   "tags": [
-    "금리·물가"
-   ],
-   "end": null
-  },
-  {
-   "title": "저축은행 3분기 누적 순익 8856억원… 3분기 연속 흑자",
-   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002024",
-   "t": "2026-11-29T12:00:00+09:00",
-   "by": "it.chosun.com",
-   "tags": [
-    "금리·물가"
-   ],
-   "end": null
-  },
-  {
-   "title": "대지급금 안 갚은 사업주 2574명, 최대 7년간 대출 제한",
-   "link": "https://www.newsis.com/view/NISX20261128_0003887188",
-   "t": "2026-11-29T12:00:00+09:00",
-   "by": "newsis.com",
-   "tags": [
-    "금리·물가"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "임금체불 대지급금 안 갚은 사업주 2574명… 대출 등 금융거래 불이익",
-   "link": "https://www.dailian.co.kr/news/view/1720836/?sc=Naver",
-   "t": "2026-11-29T12:00:00+09:00",
-   "by": "dailian.co.kr",
-   "tags": [
-    "금리·물가"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "대지급금 안 갚은 사업주 2574명 신용제재…미납액 2833억원",
-   "link": "https://www.news1.kr/economy/employment-labor/6368785",
-   "t": "2026-11-29T12:00:00+09:00",
-   "by": "news1.kr",
-   "tags": [
-    "금리·물가"
-   ],
-   "end": null,
-   "gov": false
   }
  ]
 }

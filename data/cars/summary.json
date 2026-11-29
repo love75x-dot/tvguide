@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T23:10:50.452338+09:00",
+ "updated": "2026-11-30T00:10:55.159238+09:00",
  "hot": [
   {
    "name": "할리데이비슨",
    "count": 6,
    "prev": 1,
-   "rise": 19,
+   "rise": -19,
    "moto": true,
    "why": [
     "출시"
@@ -14,8 +14,8 @@
   {
    "name": "코나",
    "count": 2,
-   "prev": 2,
-   "rise": 0,
+   "prev": 1,
+   "rise": -33,
    "moto": false,
    "why": []
   },
@@ -23,7 +23,7 @@
    "name": "K5",
    "count": 2,
    "prev": 0,
-   "rise": 1,
+   "rise": -31,
    "moto": false,
    "why": []
   },
@@ -31,15 +31,15 @@
    "name": "스포티지",
    "count": 2,
    "prev": 1,
-   "rise": 2,
+   "rise": -31,
    "moto": false,
    "why": []
   },
   {
    "name": "쏘나타",
    "count": 2,
-   "prev": 1,
-   "rise": 15,
+   "prev": 0,
+   "rise": -31,
    "moto": false,
    "why": []
   },
@@ -47,7 +47,7 @@
    "name": "캐스퍼",
    "count": 2,
    "prev": 2,
-   "rise": 7,
+   "rise": -30,
    "moto": false,
    "why": []
   },
@@ -55,7 +55,7 @@
    "name": "아이오닉 5",
    "count": 1,
    "prev": 1,
-   "rise": 7,
+   "rise": -32,
    "moto": false,
    "why": []
   },
@@ -63,7 +63,7 @@
    "name": "GV60",
    "count": 1,
    "prev": 0,
-   "rise": 3,
+   "rise": -29,
    "moto": false,
    "why": []
   },
@@ -71,7 +71,7 @@
    "name": "넥쏘",
    "count": 1,
    "prev": 0,
-   "rise": 2,
+   "rise": -37,
    "moto": false,
    "why": []
   },
@@ -79,28 +79,12 @@
    "name": "G70",
    "count": 1,
    "prev": 0,
-   "rise": 6,
+   "rise": -31,
    "moto": false,
    "why": []
   }
  ],
  "calendar": [
-  {
-   "name": "렉스턴",
-   "status": "presale",
-   "date": "2026-11-23",
-   "title": "[ 신차 열전] 뷰익 첫 모델 ‘엘렉트라 E7’ 사전계약ㆍKGM ‘렉스턴 PHEV’...",
-   "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611231627561240241",
-   "moto": false
-  },
-  {
-   "name": "코나",
-   "status": "out",
-   "date": "2026-11-23",
-   "title": "“듀얼 머플러에 검은 휠” 차세대 코나 N 라인 첫 포착, 출시 는?",
-   "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065595001521485",
-   "moto": false
-  },
   {
    "name": "GV80",
    "status": "out",

@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30T07:08:40.395257+09:00",
+ "updated": "2026-11-30T08:08:29.280653+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 32,
+   "count": 34,
    "angles": [
     "에 좋은",
     "부작용",
@@ -12,6 +12,18 @@
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "당뇨발 예방, 당뇨병치료는 혈당 넘어 '종합 관리 '로 [이혜민 원장 칼럼...",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96058",
+     "t": "2026-11-30T08:00:00+09:00",
+     "by": "mediafine.co.kr"
+    },
+    {
+     "title": "겨울철 혈당 관리 열풍에 '키위'가 뜬다",
+     "link": "http://www.amnews.co.kr/news/articleView.html?idxno=75876",
+     "t": "2026-11-30T07:20:00+09:00",
+     "by": "amnews.co.kr"
+    },
     {
      "title": "건강 검진 혈당 110 괜찮은 줄 알았는데…정밀검사 해보니",
      "link": "https://www.segye.com/newsView/20261130500818?OutUrl=naver",
@@ -29,18 +41,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702297.html",
      "t": "2026-11-29T17:01:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "문경시, 오미자 혈당 조절 기능 성 특허기술 독점 사업화 권한 확보",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089086",
-     "t": "2026-11-29T15:12:00+09:00",
-     "by": "shinailbo.co.kr"
-    },
-    {
-     "title": "혈당 에 좋다고 올리브유 한 숟갈?… “이건 아닙니다” [닥터한방]",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725367&ref=A",
-     "t": "2026-11-29T14:03:00+09:00",
-     "by": "kbs.co.kr"
     }
    ]
   },
@@ -82,46 +82,6 @@
      "link": "https://www.newsis.com/view/NISI20261129_0021548882",
      "t": "2026-11-29T14:40:00+09:00",
      "by": "newsis.com"
-    }
-   ]
-  },
-  {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 15,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "아빠의 담배, 엄마의 감기 약…첫 중독은 가장 가까운 곳?",
-     "link": "https://www.nocutnews.co.kr/news/6614241?utm_source=naver&utm_medium=article&utm_campaign=20261130060310",
-     "t": "2026-11-30T06:04:00+09:00",
-     "by": "nocutnews.co.kr"
-    },
-    {
-     "title": "[단상지대] 감기는 병원에 가면 일주일, 안 가면 7일",
-     "link": "https://www.yeongnam.com/web/view.php?key=20261128025072363",
-     "t": "2026-11-30T06:02:00+09:00",
-     "by": "yeongnam.com"
-    },
-    {
-     "title": "감기 걸리면 천식 악화되는 이유 규명…핵심 단백질 G-CSF 주목",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628302",
-     "t": "2026-11-29T14:40:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "몇 시간 만에 38도 고열·몸살… 감기와 완전히 다른 독감 의 시작 증상",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766326",
-     "t": "2026-11-29T09:40:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "당뇨병 환자는 감기 관리 법도 다르다… 약 함부로 먹지 말고, 혈당 자주...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702301.html",
-     "t": "2026-11-28T21:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -169,6 +129,46 @@
    ]
   },
   {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 14,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "아빠의 담배, 엄마의 감기 약…첫 중독은 가장 가까운 곳?",
+     "link": "https://www.nocutnews.co.kr/news/6614241?utm_source=naver&utm_medium=article&utm_campaign=20261130060310",
+     "t": "2026-11-30T06:04:00+09:00",
+     "by": "nocutnews.co.kr"
+    },
+    {
+     "title": "[단상지대] 감기는 병원에 가면 일주일, 안 가면 7일",
+     "link": "https://www.yeongnam.com/web/view.php?key=20261128025072363",
+     "t": "2026-11-30T06:02:00+09:00",
+     "by": "yeongnam.com"
+    },
+    {
+     "title": "감기 걸리면 천식 악화되는 이유 규명…핵심 단백질 G-CSF 주목",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628302",
+     "t": "2026-11-29T14:40:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "몇 시간 만에 38도 고열·몸살… 감기와 완전히 다른 독감 의 시작 증상",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766326",
+     "t": "2026-11-29T09:40:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "당뇨병 환자는 감기 관리 법도 다르다… 약 함부로 먹지 말고, 혈당 자주...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702301.html",
+     "t": "2026-11-28T21:01:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "단백질",
    "kind": "영양제",
    "count": 13,
@@ -211,7 +211,7 @@
   {
    "name": "콜레스테롤",
    "kind": "질환·증상",
-   "count": 13,
+   "count": 12,
    "angles": [
     "부작용"
    ],
@@ -719,6 +719,32 @@
    ]
   },
   {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "당근 갈아 마셨더니 3주 후 나타난 변화…\"대장암 진행 신호 억제\"",
+     "link": "https://www.mt.co.kr/thebio/2026/11/30/2026112922125823671",
+     "t": "2026-11-30T07:00:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "3주간 당근 갈아 마셨더니 '깜짝'…대장암 진행 신호에 제동 걸렸다",
+     "link": "https://www.mt.co.kr/thebio/2026/11/30/2026112922125823671",
+     "t": "2026-11-30T07:00:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "서울송도병원, 전이성·재발성 대장암 환자 대상 자가 면역세포 연구 본...",
+     "link": "http://www.bokuennews.com/news/article.html?no=287853",
+     "t": "2026-11-27T13:02:00+09:00",
+     "by": "bokuennews.com"
+    }
+   ]
+  },
+  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 3,
@@ -745,31 +771,31 @@
    ]
   },
   {
-   "name": "유산균",
-   "kind": "영양제",
+   "name": "키위",
+   "kind": "식품·제철",
    "count": 3,
    "angles": [
     "효능",
-    "에 좋은"
+    "부작용"
    ],
    "items": [
     {
-     "title": "유한양행 공식몰 버들장터, 블랙프라이데이 할인…10월 '유산균' 관심도...",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=202611291249425730d0a8833aad_23",
-     "t": "2026-11-29T12:54:00+09:00",
-     "by": "thebigdata.co.kr"
+     "title": "겨울철 혈당 관리 열풍에 '키위'가 뜬다",
+     "link": "http://www.amnews.co.kr/news/articleView.html?idxno=75876",
+     "t": "2026-11-30T07:20:00+09:00",
+     "by": "amnews.co.kr"
     },
     {
-     "title": "[체험기] 겨울철 , 미스트를 찾지 않았다...바르는 유산균 hy '아이오셀'",
-     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108346",
-     "t": "2026-11-27T15:00:00+09:00",
-     "by": "womentimes.co.kr"
+     "title": "혈당 관리, 무조건 덜 먹기보다 식단부터…키위·양배추·낫토 주목",
+     "link": "https://www.segye.com/newsView/20261128504260?OutUrl=naver",
+     "t": "2026-11-28T14:08:00+09:00",
+     "by": "segye.com"
     },
     {
-     "title": "“몸에 좋은 유산균, 효과 사라진다”⋯ 먹을 때 피해야 할 실수 4가지",
-     "link": "https://kormedi.com/?p=2911461",
-     "t": "2026-11-27T08:03:00+09:00",
-     "by": "kormedi.com"
+     "title": "겨울철 '혈당 관리' 주의보...키위·양배추·낫토 효과 인정",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=785499",
+     "t": "2026-11-28T08:58:00+09:00",
+     "by": "slist.kr"
     }
    ]
   },
@@ -859,10 +885,10 @@
      "by": "mt.co.kr"
     },
     {
-     "title": "[안현필 건강교실]뿌리채소의 여왕 당근의 건강 비밀",
-     "link": "https://www.ikunkang.com/news/articleView.html?idxno=51769",
-     "t": "2026-11-27T08:00:00+09:00",
-     "by": "ikunkang.com"
+     "title": "3주간 당근 갈아 마셨더니 '깜짝'…대장암 진행 신호에 제동 걸렸다",
+     "link": "https://www.mt.co.kr/thebio/2026/11/30/2026112922125823671",
+     "t": "2026-11-30T07:00:00+09:00",
+     "by": "mt.co.kr"
     }
    ]
   },
@@ -885,26 +911,6 @@
      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=516739",
      "t": "2026-11-27T19:36:00+09:00",
      "by": "newsworker.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "당근 갈아 마셨더니 3주 후 나타난 변화…\"대장암 진행 신호 억제\"",
-     "link": "https://www.mt.co.kr/thebio/2026/11/30/2026112922125823671",
-     "t": "2026-11-30T07:00:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "서울송도병원, 전이성·재발성 대장암 환자 대상 자가 면역세포 연구 본...",
-     "link": "http://www.bokuennews.com/news/article.html?no=287853",
-     "t": "2026-11-27T13:02:00+09:00",
-     "by": "bokuennews.com"
     }
    ]
   },
@@ -954,25 +960,22 @@
    ]
   },
   {
-   "name": "키위",
-   "kind": "식품·제철",
+   "name": "유산균",
+   "kind": "영양제",
    "count": 2,
-   "angles": [
-    "효능",
-    "부작용"
-   ],
+   "angles": [],
    "items": [
     {
-     "title": "혈당 관리, 무조건 덜 먹기보다 식단부터…키위·양배추·낫토 주목",
-     "link": "https://www.segye.com/newsView/20261128504260?OutUrl=naver",
-     "t": "2026-11-28T14:08:00+09:00",
-     "by": "segye.com"
+     "title": "유한양행 공식몰 버들장터, 블랙프라이데이 할인…10월 '유산균' 관심도...",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=202611291249425730d0a8833aad_23",
+     "t": "2026-11-29T12:54:00+09:00",
+     "by": "thebigdata.co.kr"
     },
     {
-     "title": "겨울철 '혈당 관리' 주의보...키위·양배추·낫토 효과 인정",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=785499",
-     "t": "2026-11-28T08:58:00+09:00",
-     "by": "slist.kr"
+     "title": "[체험기] 겨울철 , 미스트를 찾지 않았다...바르는 유산균 hy '아이오셀'",
+     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108346",
+     "t": "2026-11-27T15:00:00+09:00",
+     "by": "womentimes.co.kr"
     }
    ]
   },

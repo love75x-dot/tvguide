@@ -1,17 +1,29 @@
 {
- "updated": "2026-11-29T09:29:03.829159+09:00",
+ "updated": "2026-11-29T10:10:46.423970+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 31,
+   "count": 33,
    "angles": [
+    "효능",
     "에 좋은",
     "부작용",
-    "효능",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "\"걷지 않고, 뛰지 않아도 혈당 떨어져\"⋯달리기보다 효과 좋은 '이 운동...",
+     "link": "http://www.inews24.com/view/2031162",
+     "t": "2026-11-29T10:01:00+09:00",
+     "by": "inews24.com"
+    },
+    {
+     "title": "문경시, 오미자 혈당 관리 특허기술 확보…고부가가치 산업화 추진",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010010925",
+     "t": "2026-11-29T09:32:00+09:00",
+     "by": "asiatoday.co.kr"
+    },
     {
      "title": "달게 먹은 남성, '이것' 마셨더니 혈당 청신호…멕시코 연구 주목",
      "link": "https://www.mt.co.kr/thebio/2026/11/29/2026112823001976221",
@@ -29,30 +41,24 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/11/26/2026112603315.html",
      "t": "2026-11-29T01:01:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "건강검진 ‘ 혈당 주의’ 떴다면 필독!…당뇨로 직행하는 최악의 야식·...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/11/28/20261128500030?wlog_tag3=naver",
-     "t": "2026-11-28T23:34:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "당뇨병 환자는 감기 관리 법도 다르다… 약 함부로 먹지 말고, 혈당 자주...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702301.html",
-     "t": "2026-11-28T21:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 25,
+   "count": 26,
    "angles": [
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "몇 시간 만에 38도 고열·몸살… 감기와 완전히 다른 독감 의 시작 증상",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766326",
+     "t": "2026-11-29T09:40:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "[만화로 보는 시니어 뉴스] ‘40도 고열’ 독감 주의보",
      "link": "https://bravo.etoday.co.kr/view/atc_view/20634",
@@ -76,25 +82,25 @@
      "link": "https://www.wikitree.co.kr/articles/1178611",
      "t": "2026-11-28T17:12:00+09:00",
      "by": "wikitree.co.kr"
-    },
-    {
-     "title": "독감 예방접종 후 몸살, 원인은 '면역 에너지' [박민선의 건강톡톡]",
-     "link": "https://www.sisajournal.com/news/articleView.html?idxno=395160",
-     "t": "2026-11-28T13:00:00+09:00",
-     "by": "sisajournal.com"
     }
    ]
   },
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 20,
+   "count": 21,
    "angles": [
     "부작용",
     "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "몇 시간 만에 38도 고열·몸살… 감기와 완전히 다른 독감 의 시작 증상",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766326",
+     "t": "2026-11-29T09:40:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "당뇨병 환자는 감기 관리 법도 다르다… 약 함부로 먹지 말고, 혈당 자주...",
      "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702301.html",
@@ -118,12 +124,6 @@
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=888774",
      "t": "2026-11-28T12:06:00+09:00",
      "by": "getnews.co.kr"
-    },
-    {
-     "title": "감기 나았는데 기침 계속되는 아이, 천식 여부 살펴야",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01456326645650312&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-11-28T08:27:00+09:00",
-     "by": "edaily.co.kr"
     }
    ]
   },
@@ -540,9 +540,15 @@
   {
    "name": "오미자",
    "kind": "식품·제철",
-   "count": 6,
+   "count": 7,
    "angles": [],
    "items": [
+    {
+     "title": "문경시, 오미자 혈당 관리 특허기술 확보…고부가가치 산업화 추진",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010010925",
+     "t": "2026-11-29T09:32:00+09:00",
+     "by": "asiatoday.co.kr"
+    },
     {
      "title": "문경 오미자, 혈당 관리 기능 성 식품 으로 세계시장 문 두드린다",
      "link": "https://www.kbsm.net/news/view.php?idx=543641",
@@ -566,12 +572,6 @@
      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2498304",
      "t": "2026-11-28T07:40:00+09:00",
      "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "문경시, 오미자·콩즙 당뇨개선 특허 전용실시권 확보",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3765714",
-     "t": "2026-11-27T21:10:00+09:00",
-     "by": "gukjenews.com"
     }
    ]
   },

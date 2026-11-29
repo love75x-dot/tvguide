@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:37:34.404209+09:00",
+ "updated": "2026-11-29T18:08:36.986812+09:00",
  "all": [
   {
    "name": "경기남부광역철도",
@@ -39,9 +39,57 @@
    ]
   },
   {
-   "name": "아파트",
-   "count": 29,
+   "name": "집값",
+   "count": 25,
    "items": [
+    {
+     "title": "\"매물 쌓이고 거래량 확 줄어\" 고평가된 집값 수십억씩 하락",
+     "link": "https://www.mk.co.kr/article/12221191",
+     "t": "2026-11-29T18:02:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "李대통령 \"집값 급락 대비 공공매입 검토…전월세 대책도 준비 중\"(종합...",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447104",
+     "t": "2026-11-29T17:56:00+09:00",
+     "by": "einfomax.co.kr"
+    },
+    {
+     "title": "집값 잡겠다던 李, 폭락도 대비…공공매입 검토",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430073",
+     "t": "2026-11-29T17:48:00+09:00",
+     "by": "daily.hankooki.com"
+    },
+    {
+     "title": "[속보] 이 대통령 “핵심 지역 집값 놀라울 정도로 떨어져”",
+     "link": "https://www.seoul.co.kr/news/economy/estate/2026/11/29/20261129500088?wlog_tag3=naver",
+     "t": "2026-11-29T17:46:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "이 대통령, 전월세 대책 지시…\"집값 폭락 대비 공공매입 검토\"",
+     "link": "https://www.sidae.com/article/2026112917162260349",
+     "t": "2026-11-29T17:45:00+09:00",
+     "by": "sidae.com"
+    }
+   ]
+  },
+  {
+   "name": "아파트",
+   "count": 25,
+   "items": [
+    {
+     "title": "상위 50위권 '초고가 아파트 '…3년 10개월새 최대 낙폭",
+     "link": "https://view.asiae.co.kr/article/2026112918020267934",
+     "t": "2026-11-29T18:02:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "서울 거주자 경기 아파트 매수 4년만에 최대",
+     "link": "https://www.sedaily.com/article/20120339?ref=naver",
+     "t": "2026-11-29T17:50:00+09:00",
+     "by": "sedaily.com"
+    },
     {
      "title": "상위 50개 아파트 값 3년 10개월 만 최대 하락",
      "link": "http://www.srtimes.kr/news/articleView.html?idxno=218933",
@@ -59,66 +107,96 @@
      "link": "https://www.segye.com/newsView/20261129508449?OutUrl=naver",
      "t": "2026-11-29T16:40:00+09:00",
      "by": "segye.com"
+    }
+   ]
+  },
+  {
+   "name": "증안펀드",
+   "count": 20,
+   "items": [
+    {
+     "title": "증안펀드 확충 힘실은 李대통령…“그 정도로 효과 있을지 모르겠다”",
+     "link": "https://www.mk.co.kr/article/12221194",
+     "t": "2026-11-29T18:08:00+09:00",
+     "by": "mk.co.kr"
     },
     {
-     "title": "충청권 아파트 전셋값 상승 폭 일제히 확대",
-     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2453890",
-     "t": "2026-11-29T16:40:00+09:00",
-     "by": "ccdailynews.com"
+     "title": "증안펀드 규모 확충 힘실은 李 \"그 정도로 효과 있을지 모르겠다\"",
+     "link": "https://www.mk.co.kr/article/12221189",
+     "t": "2026-11-29T18:02:00+09:00",
+     "by": "mk.co.kr"
     },
     {
-     "title": "자율주행·로봇 서비스 누릴 '세종 미래형 아파트'",
-     "link": "https://www.hankyung.com/article/2026112968931",
-     "t": "2026-11-29T16:22:00+09:00",
-     "by": "hankyung.com"
+     "title": "[주간증시전망] '5천피' 재탈환 시도···증안펀드·젠슨 황 청문회 '변...",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644269",
+     "t": "2026-11-29T18:00:00+09:00",
+     "by": "seoulfn.com"
+    },
+    {
+     "title": "외국인 매도 압력에 뒷심 부족 ' 코스피 '…증안펀드 수급 돌파구 될까",
+     "link": "https://www.newsis.com/view/NISX20261129_0003887788",
+     "t": "2026-11-29T17:57:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "증안펀드 규모 20조원대로 커지나…공매도 금지엔 당국 난색",
+     "link": "https://www.donga.com/news/Economy/article/all/20261129/135110176/1",
+     "t": "2026-11-29T17:56:00+09:00",
+     "by": "donga.com"
     }
    ]
   },
   {
    "name": "시총",
-   "count": 28,
+   "count": 23,
    "items": [
     {
-     "title": "시총 미달해도 이익 충족하면 상폐 면해‥퇴출 기준 완화",
-     "link": "https://imnews.imbc.com/news/2026/econo/article/6869465_36932.html",
-     "t": "2026-11-29T17:35:00+09:00",
-     "by": "imnews.imbc.com"
+     "title": "급락장에 벌어진 목표가 격차… 시총 톱10 괴리율 90% 넘어",
+     "link": "https://www.fnnews.com/news/202611291800146458",
+     "t": "2026-11-29T18:01:00+09:00",
+     "by": "fnnews.com"
     },
     {
-     "title": "시총 미달해도 … 이익 내면 상폐 면제",
-     "link": "https://www.mk.co.kr/article/12221116",
-     "t": "2026-11-29T17:21:00+09:00",
-     "by": "mk.co.kr"
+     "title": "\"시총 미달해도 이익 충족 땐 관리종목 제외\"",
+     "link": "https://www.fnnews.com/news/202611291800147417",
+     "t": "2026-11-29T18:01:00+09:00",
+     "by": "fnnews.com"
     },
     {
-     "title": "한국거래소, 증시 퇴출 상장폐지 요건 완화…시총 미달에도 일정 이익 ...",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=218931",
-     "t": "2026-11-29T16:46:00+09:00",
-     "by": "srtimes.kr"
+     "title": "2배 키워도 코스피 시총 0.5%…금융권 분담비율 놓고 줄다리기",
+     "link": "https://www.sedaily.com/article/20120357?ref=naver",
+     "t": "2026-11-29T18:00:00+09:00",
+     "by": "sedaily.com"
     },
     {
-     "title": "시총 상위 50개 단지 집값, 3년 10개월 만에 최대 낙폭",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2122936",
-     "t": "2026-11-29T16:42:00+09:00",
-     "by": "4th.kr"
+     "title": "시총 미달돼도 흑자 내면 상폐 안한다",
+     "link": "https://www.sedaily.com/article/20120349?ref=naver",
+     "t": "2026-11-29T17:55:00+09:00",
+     "by": "sedaily.com"
     },
     {
-     "title": "“세금 무섭다” 강남 급매물 속출…상위 50개 아파트 시총 1.06% 하락",
-     "link": "https://www.segye.com/newsView/20261129508449?OutUrl=naver",
-     "t": "2026-11-29T16:40:00+09:00",
-     "by": "segye.com"
+     "title": "거래소, 시총 미달 상폐 요건 완화…흑자기업 관리종목 지정 제외",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=631716",
+     "t": "2026-11-29T17:50:00+09:00",
+     "by": "cbci.co.kr"
     }
    ]
   },
   {
-   "name": "완화",
-   "count": 24,
+   "name": "요건 완화",
+   "count": 11,
    "items": [
     {
-     "title": "시총 미달해도 이익 충족하면 상폐 면해‥퇴출 기준 완화",
-     "link": "https://imnews.imbc.com/news/2026/econo/article/6869465_36932.html",
-     "t": "2026-11-29T17:35:00+09:00",
-     "by": "imnews.imbc.com"
+     "title": "거래소, 시총 미달 상폐 요건 완화…흑자기업 관리종목 지정 제외",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=631716",
+     "t": "2026-11-29T17:50:00+09:00",
+     "by": "cbci.co.kr"
+    },
+    {
+     "title": "관리 종목 지정 요건 완화…중기부 “금융당국과 협력 지속”",
+     "link": "https://biz.chosun.com/industry/business-venture/2026/11/29/YP5Q6LVHTVCBPFAR5FCZBBTJQ4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-11-29T17:46:00+09:00",
+     "by": "biz.chosun.com"
     },
     {
      "title": "한국거래소, 증시 퇴출 상장폐지 요건 완화…시총 미달에도 일정 이익 ...",
@@ -137,55 +215,25 @@
      "link": "http://www.inews24.com/view/2031602",
      "t": "2026-11-29T16:30:00+09:00",
      "by": "inews24.com"
-    },
-    {
-     "title": "'흑자기업 퇴출' 막는다…한국거래소, 상장폐지 요건 완화",
-     "link": "https://www.g-enews.com/view.php?ud=202611291617564174153ddfb15a_1",
-     "t": "2026-11-29T16:20:00+09:00",
-     "by": "g-enews.com"
-    }
-   ]
-  },
-  {
-   "name": "집값",
-   "count": 23,
-   "items": [
-    {
-     "title": "李대통령 “현 집값은 폭탄돌리기…급락 땐 정부가 매입”",
-     "link": "https://www.dt.co.kr/article/12097863?ref=naver",
-     "t": "2026-11-29T17:36:00+09:00",
-     "by": "dt.co.kr"
-    },
-    {
-     "title": "李대통령 “핵심 지역 집값 놀라울 정도로 하락…급락 시 공공매입 검토...",
-     "link": "https://www.dailian.co.kr/news/view/1720989/?sc=Naver",
-     "t": "2026-11-29T17:34:00+09:00",
-     "by": "dailian.co.kr"
-    },
-    {
-     "title": "李, 집값 급락 대비해 '공공매입 안전판' 검토 지시",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611290045&t=NN",
-     "t": "2026-11-29T17:32:00+09:00",
-     "by": "wowtv.co.kr"
-    },
-    {
-     "title": "李대통령 \"부동산은 폭탄 돌리기\"… 집값 식는데 전셋값은 버틴다",
-     "link": "https://www.mt.co.kr/estate/2026/11/29/2026112916315694530",
-     "t": "2026-11-29T17:27:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "李대통령 \"강남 등 주요 지역 집값 급락… 부동산 위험 대비해야\"",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=155059",
-     "t": "2026-11-29T17:26:00+09:00",
-     "by": "ziksir.com"
     }
    ]
   },
   {
    "name": "증시",
-   "count": 23,
+   "count": 21,
    "items": [
+    {
+     "title": "코스피 , 11월 G20 증시 중 수익률 '꼴찌'… 막판 반등에도 14% 하락",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=303831",
+     "t": "2026-11-29T18:02:00+09:00",
+     "by": "financialpost.co.kr"
+    },
+    {
+     "title": "증시 식자 펀드 ‘썰물’·예금 ‘밀물’…은행권 수익성 고심 커진다",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011208",
+     "t": "2026-11-29T17:58:00+09:00",
+     "by": "asiatoday.co.kr"
+    },
     {
      "title": "반도체 성과급 70조 풀려도…고용·증시 '이중 벽'에 체감은 먼발치",
      "link": "http://www.newstomato.com/ReadNews.aspx?no=1322274&inflow=N",
@@ -203,54 +251,6 @@
      "link": "https://www.mk.co.kr/article/12221079",
      "t": "2026-11-29T17:05:00+09:00",
      "by": "mk.co.kr"
-    },
-    {
-     "title": "증시 구원투수 된 증안펀드… 출자 부담 커지는 은행주엔 '복병'",
-     "link": "https://www.hankookilbo.com/news/article/A2026112915210004454?did=NA",
-     "t": "2026-11-29T17:01:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "한국거래소, 증시 퇴출 상장폐지 요건 완화…시총 미달에도 일정 이익 ...",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=218931",
-     "t": "2026-11-29T16:46:00+09:00",
-     "by": "srtimes.kr"
-    }
-   ]
-  },
-  {
-   "name": "증안펀드",
-   "count": 19,
-   "items": [
-    {
-     "title": "정부·금융권, 증안펀드 가동 채비 본격화… 투입 규모 20조 원으로 늘리...",
-     "link": "https://www.hankookilbo.com/news/article/A2026112915510004436?did=NA",
-     "t": "2026-11-29T17:31:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "증안펀드 20조원으로 커지나…\"5대금융, 1조원씩 추가 출자 검토\"",
-     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95321",
-     "t": "2026-11-29T17:20:00+09:00",
-     "by": "seouleconews.com"
-    },
-    {
-     "title": "'증안펀드 20조원론' 부상⋯5대 금융 최대 2조원씩 출자 검토",
-     "link": "https://www.etoday.co.kr/news/view/2654325",
-     "t": "2026-11-29T17:16:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "증안펀드·민간 개혁위 '투트랙' 대응…무너진 코스피 되살릴까?",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=580675&class=18&grp=",
-     "t": "2026-11-29T17:10:00+09:00",
-     "by": "joseilbo.com"
-    },
-    {
-     "title": "증안펀드 꺼내든 금융당국… 이번 주 가동 여부 촉각",
-     "link": "https://m.skyedaily.com/news_view.html?ID=315379",
-     "t": "2026-11-29T17:06:00+09:00",
-     "by": "skyedaily.com"
     }
    ]
   }

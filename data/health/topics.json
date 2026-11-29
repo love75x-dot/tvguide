@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:37:34.404209+09:00",
+ "updated": "2026-11-29T18:08:36.986812+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -47,7 +47,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 29,
+   "count": 28,
    "angles": [
     "에 좋은",
     "부작용"
@@ -455,47 +455,6 @@
    ]
   },
   {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "효능",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "영하 추위 뒤 영상 10도…널뛰는 날씨, 혈압 관리 어떻게 해야 할까 [건...",
-     "link": "https://www.segye.com/newsView/20261127511584?OutUrl=naver",
-     "t": "2026-11-28T20:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "혈압이 정상이어도 안심 못 해…심장성 쇼크, 몸의 변화 함께 살펴야",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01436646645650312&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-11-28T08:07:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "“혈압 떨어뜨리는 효과 ”… 아침에 즙 내서 한 잔 마시면 좋은 ‘쌉싸...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702186.html",
-     "t": "2026-11-28T04:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "찬바람 불면 혈압도 '들썩'…증상 없어도 안심 마세요",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=102484",
-     "t": "2026-11-27T09:30:00+09:00",
-     "by": "k-health.com"
-    },
-    {
-     "title": "유기농 먹거리·건강 관리 병행했더니…혈압·당화혈색소 개선",
-     "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200284",
-     "t": "2026-11-26T20:42:00+09:00",
-     "by": "doctorsnews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "고지혈증",
    "kind": "질환·증상",
    "count": 5,
@@ -653,6 +612,47 @@
      "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=45889",
      "t": "2026-11-27T09:06:00+09:00",
      "by": "hemophilia.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "효능",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "영하 추위 뒤 영상 10도…널뛰는 날씨, 혈압 관리 어떻게 해야 할까 [건...",
+     "link": "https://www.segye.com/newsView/20261127511584?OutUrl=naver",
+     "t": "2026-11-28T20:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "혈압이 정상이어도 안심 못 해…심장성 쇼크, 몸의 변화 함께 살펴야",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01436646645650312&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-11-28T08:07:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "“혈압 떨어뜨리는 효과 ”… 아침에 즙 내서 한 잔 마시면 좋은 ‘쌉싸...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702186.html",
+     "t": "2026-11-28T04:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "찬바람 불면 혈압도 '들썩'…증상 없어도 안심 마세요",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=102484",
+     "t": "2026-11-27T09:30:00+09:00",
+     "by": "k-health.com"
+    },
+    {
+     "title": "유기농 먹거리·건강 관리 병행했더니…혈압·당화혈색소 개선",
+     "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200284",
+     "t": "2026-11-26T20:42:00+09:00",
+     "by": "doctorsnews.co.kr"
     }
    ]
   },

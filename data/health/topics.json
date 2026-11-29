@@ -1,17 +1,23 @@
 {
- "updated": "2026-11-30T04:08:37.469570+09:00",
+ "updated": "2026-11-30T05:08:32.721506+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
    "count": 32,
    "angles": [
-    "효능",
     "에 좋은",
     "부작용",
+    "효능",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "건강 검진 혈당 110 괜찮은 줄 알았는데…정밀검사 해보니",
+     "link": "https://www.segye.com/newsView/20261130500818?OutUrl=naver",
+     "t": "2026-11-30T05:02:00+09:00",
+     "by": "segye.com"
+    },
     {
      "title": "[2026 국립순천대학교 Startup 창업 이야기] 도담쌀 이용한 혈당 조절 베...",
      "link": "https://magazine.hankyung.com/job-joy/article/202611297500d",
@@ -35,12 +41,6 @@
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725367&ref=A",
      "t": "2026-11-29T14:03:00+09:00",
      "by": "kbs.co.kr"
-    },
-    {
-     "title": "혈당 관리의 복병…갑자기 혈당 급상승시키는 뜻밖의 원인",
-     "link": "https://kormedi.com/?p=2914765",
-     "t": "2026-11-29T11:06:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -412,48 +412,6 @@
    ]
   },
   {
-   "name": "지방간",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "지방간 환자가 술까지?…\"심방세동 위험 확 뛴다\"",
-     "link": "https://www.newsis.com/view/NISX20261127_0003886418",
-     "t": "2026-11-29T11:01:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "식물성 중심 '지구건강식단', 대사이상 관련 지방간 질환 발생 위험 낮춰",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628292",
-     "t": "2026-11-28T19:24:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "지방간 노인, 술까지 마시면 심방세동 위험 확 오른다",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/26/2026112603336.html",
-     "t": "2026-11-28T15:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "노년기 심방세동 위험 높이는 '지방간'… \"대사 관리 와 함께 음주 습관...",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=102489",
-     "t": "2026-11-27T11:16:00+09:00",
-     "by": "k-health.com"
-    },
-    {
-     "title": "고령층 지방간 환자, 술 마시면 심방세동 위험 '껑충'",
-     "link": "https://www.sportschosun.com/life/2026-11-26/202611270100168770015640",
-     "t": "2026-11-27T08:10:00+09:00",
-     "by": "sportschosun.com"
-    }
-   ]
-  },
-  {
    "name": "고지혈증",
    "kind": "질환·증상",
    "count": 5,
@@ -530,6 +488,48 @@
      "link": "https://edu.donga.com/news/articleView.html?idxno=114122",
      "t": "2026-11-27T13:08:00+09:00",
      "by": "edu.donga.com"
+    }
+   ]
+  },
+  {
+   "name": "지방간",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "지방간 환자가 술까지?…\"심방세동 위험 확 뛴다\"",
+     "link": "https://www.newsis.com/view/NISX20261127_0003886418",
+     "t": "2026-11-29T11:01:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "식물성 중심 '지구건강식단', 대사이상 관련 지방간 질환 발생 위험 낮춰",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628292",
+     "t": "2026-11-28T19:24:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "지방간 노인, 술까지 마시면 심방세동 위험 확 오른다",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/26/2026112603336.html",
+     "t": "2026-11-28T15:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "노년기 심방세동 위험 높이는 '지방간'… \"대사 관리 와 함께 음주 습관...",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=102489",
+     "t": "2026-11-27T11:16:00+09:00",
+     "by": "k-health.com"
+    },
+    {
+     "title": "고령층 지방간 환자, 술 마시면 심방세동 위험 '껑충'",
+     "link": "https://www.sportschosun.com/life/2026-11-26/202611270100168770015640",
+     "t": "2026-11-27T08:10:00+09:00",
+     "by": "sportschosun.com"
     }
    ]
   },

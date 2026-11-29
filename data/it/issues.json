@@ -1,10 +1,16 @@
 {
- "updated": "2026-11-29T09:10:41.681874+09:00",
+ "updated": "2026-11-29T09:29:03.829159+09:00",
  "all": [
   {
    "name": "개인정보 유출",
    "count": 49,
    "items": [
+    {
+     "title": "순창군, 군립도서관 개인정보 유출 조사…운영 중단 보안 조치 진행",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766310",
+     "t": "2026-11-29T09:20:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "순창군립도서관 해킹 으로 개인정보 유출 …관리시스템 일시 중단",
      "link": "https://www.yna.co.kr/view/AKR20261129008400055?input=1195m",
@@ -28,18 +34,12 @@
      "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6869342_37004.html",
      "t": "2026-11-28T20:02:00+09:00",
      "by": "imnews.imbc.com"
-    },
-    {
-     "title": "인터넷우체국 해킹 …11만 명 개인정보 유출",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545319",
-     "t": "2026-11-28T20:00:00+09:00",
-     "by": "obsnews.co.kr"
     }
    ]
   },
   {
    "name": "인터넷우체국",
-   "count": 53,
+   "count": 52,
    "items": [
     {
      "title": "인터넷우체국 해킹 …등기우편 고객 정보 11만명 이상 유출",
@@ -70,6 +70,42 @@
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545319",
      "t": "2026-11-28T20:00:00+09:00",
      "by": "obsnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "메모리",
+   "count": 16,
+   "items": [
+    {
+     "title": "美 증설 압박에 메모리 고점론까지…삼성·SK, 내년 투자 '고차방정식'",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733327",
+     "t": "2026-11-29T09:24:00+09:00",
+     "by": "ebn.co.kr"
+    },
+    {
+     "title": "\"AI 메모리 경쟁에 조직도 바뀐다\"...삼성 이어 SK하이닉스 조직개편에...",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=567338",
+     "t": "2026-11-29T09:12:00+09:00",
+     "by": "joongangenews.com"
+    },
+    {
+     "title": "[비즈 인사이트] 삼성은 M&A· 반도체 조직 재편, SK하이닉스는 AI 메모리...",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=8956",
+     "t": "2026-11-29T09:00:00+09:00",
+     "by": "moneystorm.kr"
+    },
+    {
+     "title": "1년 새 330% 커진 메모리 시장…삼성·하이닉스 독주",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611290010&t=NN",
+     "t": "2026-11-29T08:25:00+09:00",
+     "by": "wowtv.co.kr"
+    },
+    {
+     "title": "메모리 호황에 장비·소재주도 들썩…한미반도체·이수페타시스 심텍 눈...",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509207",
+     "t": "2026-11-29T07:16:00+09:00",
+     "by": "pinpointnews.co.kr"
     }
    ]
   },
@@ -110,50 +146,20 @@
    ]
   },
   {
-   "name": "메모리",
-   "count": 15,
-   "items": [
-    {
-     "title": "\"AI 메모리 경쟁에 조직도 바뀐다\"...삼성 이어 SK하이닉스 조직개편에...",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=567338",
-     "t": "2026-11-29T09:12:00+09:00",
-     "by": "joongangenews.com"
-    },
-    {
-     "title": "[비즈 인사이트] 삼성은 M&A· 반도체 조직 재편, SK하이닉스는 AI 메모리...",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=8956",
-     "t": "2026-11-29T09:00:00+09:00",
-     "by": "moneystorm.kr"
-    },
-    {
-     "title": "1년 새 330% 커진 메모리 시장…삼성·하이닉스 독주",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611290010&t=NN",
-     "t": "2026-11-29T08:25:00+09:00",
-     "by": "wowtv.co.kr"
-    },
-    {
-     "title": "메모리 호황에 장비·소재주도 들썩…한미반도체·이수페타시스 심텍 눈...",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509207",
-     "t": "2026-11-29T07:16:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "1년새 4배로 불어난 메모리 시장…올해 1조 달러 육박할 듯",
-     "link": "https://www.yna.co.kr/view/AKR20261127140200003?input=1195m",
-     "t": "2026-11-29T07:07:00+09:00",
-     "by": "yna.co.kr"
-    }
-   ]
-  },
-  {
    "name": "5G 단독모드",
-   "count": 7,
+   "count": 8,
    "items": [
     {
      "title": "LG유플러스, 5G 단독모드 전국망 상용화...소비자 관심도 상승",
      "link": "https://www.thebigdata.co.kr/view.php?ud=202611271804479196bbceadc3c9_23",
      "t": "2026-11-29T09:02:00+09:00",
      "by": "thebigdata.co.kr"
+    },
+    {
+     "title": "[통신업계 소식] LG유플러스, 30일부터 5G 단독모드 전국망 상용화 外",
+     "link": "https://www.viva100.com/article/20261127500814",
+     "t": "2026-11-29T09:02:00+09:00",
+     "by": "viva100.com"
     },
     {
      "title": "LG유플러스, 30일 5G 단독모드 전국망 상용화…통신 3사 ‘SA 체제’ 임...",
@@ -172,48 +178,42 @@
      "link": "https://www.delighti.co.kr/news/articleView.html?idxno=125840",
      "t": "2026-11-29T09:00:00+09:00",
      "by": "delighti.co.kr"
-    },
-    {
-     "title": "LG유플러스, 30일 5G 단독모드 전국 상용화…6G 전환 시동",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=120664",
-     "t": "2026-11-29T09:00:00+09:00",
-     "by": "businessplus.kr"
     }
    ]
   },
   {
-   "name": "반도체",
-   "count": 13,
+   "name": "뚫렸다",
+   "count": 14,
    "items": [
     {
-     "title": "[비즈 인사이트] 삼성은 M&A· 반도체 조직 재편, SK하이닉스는 AI 메모리...",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=8956",
-     "t": "2026-11-29T09:00:00+09:00",
-     "by": "moneystorm.kr"
+     "title": "美공군 '클라우드 원' 해킹…\"제어 영역까지 뚫렸다\"",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01259526645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-11-29T09:19:00+09:00",
+     "by": "edaily.co.kr"
     },
     {
-     "title": "삼성전자 반도체 조직 재편…SK하이닉스 AI 경쟁력 강화 주목",
-     "link": "https://www.sentv.co.kr/article/view/sentv202611290003",
-     "t": "2026-11-29T08:42:00+09:00",
-     "by": "sentv.co.kr"
+     "title": "인터넷 우체국도 뚫렸다‥하루에 11만 건 유출",
+     "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6869376_37012.html",
+     "t": "2026-11-29T07:02:00+09:00",
+     "by": "imnews.imbc.com"
     },
     {
-     "title": "800조 호남 반도체 , 美는 왜 '과잉생산'이라 하나",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087604",
-     "t": "2026-11-29T08:20:00+09:00",
-     "by": "jnilbo.com"
+     "title": "'또 해킹 ' 우체국도 뚫렸다…해외 IP로 11만3천명 정보 유출",
+     "link": "https://news.jtbc.co.kr/article/NB12330298?influxDiv=NAVER",
+     "t": "2026-11-28T20:45:00+09:00",
+     "by": "jtbc.co.kr"
     },
     {
-     "title": "삼성·SK 반도체 조직 전면 정비… HBM 장비·소재주에 기회 오나",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509209",
-     "t": "2026-11-29T07:24:00+09:00",
-     "by": "pinpointnews.co.kr"
+     "title": "인터넷우체국도 뚫렸다‥11만 명 개인정보 유출 '맞춤형 보이스피싱' 우...",
+     "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6869342_37004.html",
+     "t": "2026-11-28T20:02:00+09:00",
+     "by": "imnews.imbc.com"
     },
     {
-     "title": "삼성 반도체 전열 정비에 SK하이닉스도 AI 메모리 조직 강화하나",
-     "link": "https://www.yna.co.kr/view/AKR20261127101700003?input=1195m",
-     "t": "2026-11-29T06:37:00+09:00",
-     "by": "yna.co.kr"
+     "title": "美 국방 클라우드 보안 망 뚫렸다…구글 등 빅테크 군사 인프라 사업 시...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=848756",
+     "t": "2026-11-28T19:40:00+09:00",
+     "by": "jemin.com"
     }
    ]
   }

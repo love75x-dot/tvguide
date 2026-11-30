@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T09:08:42.017890+09:00",
+ "updated": "2026-11-30T10:10:49.254982+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -12,6 +12,18 @@
     "효능"
    ],
    "items": [
+    {
+     "title": "글루메이트, 장대동 골목상권 '웰니스 메이커스'서 혈당 체험·교육 프로...",
+     "link": "https://www.abcn.kr/news/articleView.html?idxno=95165",
+     "t": "2026-11-30T10:00:00+09:00",
+     "by": "abcn.kr"
+    },
+    {
+     "title": "경북 문경 특산물 ‘오미자’…“식후 혈당 상승 억제 기능 성 인정 받았...",
+     "link": "https://www.kmib.co.kr/article/20261130500094",
+     "t": "2026-11-30T09:22:00+09:00",
+     "by": "kmib.co.kr"
+    },
     {
      "title": "매일먹는 흰쌀밥, 이렇게 먹으면 혈당 '뚝'…밥솥 보온 대신 '여기에' [...",
      "link": "https://www.imaeil.com/page/view/2026113008483585524",
@@ -29,18 +41,6 @@
      "link": "http://www.amnews.co.kr/news/articleView.html?idxno=75876",
      "t": "2026-11-30T07:20:00+09:00",
      "by": "amnews.co.kr"
-    },
-    {
-     "title": "건강 검진 혈당 110 괜찮은 줄 알았는데…정밀검사 해보니",
-     "link": "https://www.segye.com/newsView/20261130500818?OutUrl=naver",
-     "t": "2026-11-30T05:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "[2026 국립순천대학교 Startup 창업 이야기] 도담쌀 이용한 혈당 조절 베...",
-     "link": "https://magazine.hankyung.com/job-joy/article/202611297500d",
-     "t": "2026-11-29T21:48:00+09:00",
-     "by": "magazine.hankyung.com"
     }
    ]
   },
@@ -86,6 +86,49 @@
    ]
   },
   {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 16,
+   "angles": [
+    "효능",
+    "부작용",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "비만치료제 다이어트, 근육까지 잃지 않으려면",
+     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34156",
+     "t": "2026-11-30T09:18:00+09:00",
+     "by": "jhealthmedia.joins.com"
+    },
+    {
+     "title": "심장 건강 챙기고, 다이어트 효과까지… 커피 ‘이렇게’ 마셔라",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702085.html",
+     "t": "2026-11-30T03:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "미나, 수영복 입고 뽐낸 가녀린 몸매… 다이어트 비법은",
+     "link": "https://www.newsis.com/view/NISX20261127_0003886633",
+     "t": "2026-11-29T00:15:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "“조금만 먹어도 배 든든하다”… 30kg 감량 미자 추천 ‘다이어트 메뉴...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702248.html",
+     "t": "2026-11-28T22:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "퀸 와사비, 마운자로ㆍ 다이어트 근황",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288573",
+     "t": "2026-11-28T21:26:00+09:00",
+     "by": "topstarnews.net"
+    }
+   ]
+  },
+  {
    "name": "감기",
    "kind": "질환·증상",
    "count": 15,
@@ -126,52 +169,9 @@
    ]
   },
   {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 15,
-   "angles": [
-    "효능",
-    "부작용",
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "심장 건강 챙기고, 다이어트 효과까지… 커피 ‘이렇게’ 마셔라",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702085.html",
-     "t": "2026-11-30T03:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "미나, 수영복 입고 뽐낸 가녀린 몸매… 다이어트 비법은",
-     "link": "https://www.newsis.com/view/NISX20261127_0003886633",
-     "t": "2026-11-29T00:15:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "“조금만 먹어도 배 든든하다”… 30kg 감량 미자 추천 ‘다이어트 메뉴...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702248.html",
-     "t": "2026-11-28T22:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "퀸 와사비, 마운자로ㆍ 다이어트 근황",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288573",
-     "t": "2026-11-28T21:26:00+09:00",
-     "by": "topstarnews.net"
-    },
-    {
-     "title": "10kg 감량 후 다이어트 부작용 시달렸다더니…연우, '무쇠소녀단' 멤버...",
-     "link": "https://www.tenasia.co.kr/article/2026112859244",
-     "t": "2026-11-28T18:00:00+09:00",
-     "by": "tenasia.co.kr"
-    }
-   ]
-  },
-  {
    "name": "단백질",
    "kind": "영양제",
-   "count": 13,
+   "count": 12,
    "angles": [
     "먹는 법"
    ],
@@ -217,6 +217,12 @@
    ],
    "items": [
     {
+     "title": "1일 1회 경구제로 콜레스테롤 수치 \"뚝\"",
+     "link": "http://www.whosaeng.com/175728",
+     "t": "2026-11-30T09:30:00+09:00",
+     "by": "whosaeng.com"
+    },
+    {
      "title": "아토피·류마티스 경구 치료제, 투약 초기 콜레스테롤 관리해야",
      "link": "https://www.segye.com/newsView/20261129506067?OutUrl=naver",
      "t": "2026-11-29T13:16:00+09:00",
@@ -239,24 +245,24 @@
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=888770",
      "t": "2026-11-28T11:14:00+09:00",
      "by": "getnews.co.kr"
-    },
-    {
-     "title": "콜레스테롤 상승, 치료 중단은 '제로'…서울아산병원이 찾은 관리 해법",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065609717187770",
-     "t": "2026-11-27T19:44:00+09:00",
-     "by": "megaeconomy.co.kr"
     }
    ]
   },
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 10,
+   "count": 11,
    "angles": [
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "136만 희귀난치 7%로 인하, 당뇨·방광 의료비 문턱 낮춘다",
+     "link": "https://www.pharmnews.com/news/articleView.html?idxno=308428",
+     "t": "2026-11-30T09:48:00+09:00",
+     "by": "pharmnews.com"
+    },
     {
      "title": "임신성 당뇨 검사 전 금식, 50g과 100g이 다르다",
      "link": "https://www.vegannews.co.kr/news/article.html?no=413417",
@@ -280,21 +286,21 @@
      "link": "https://www.newsis.com/view/NISX20261128_0003886985",
      "t": "2026-11-28T15:04:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "\"운동 순서만 바꿔도 혈당 잡는다\"…당뇨 환자에게 유리한 순서는",
-     "link": "https://zdnet.co.kr/view/?no=20261127172324",
-     "t": "2026-11-28T11:52:00+09:00",
-     "by": "zdnet.co.kr"
     }
    ]
   },
   {
    "name": "오미자",
    "kind": "식품·제철",
-   "count": 10,
+   "count": 11,
    "angles": [],
    "items": [
+    {
+     "title": "경북 문경 특산물 ‘오미자’…“식후 혈당 상승 억제 기능 성 인정 받았...",
+     "link": "https://www.kmib.co.kr/article/20261130500094",
+     "t": "2026-11-30T09:22:00+09:00",
+     "by": "kmib.co.kr"
+    },
     {
      "title": "문경시, 오미자 혈당 조절 기능 성 특허기술 독점 사업화 권한 확보",
      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089086",
@@ -318,12 +324,6 @@
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010010925",
      "t": "2026-11-29T09:32:00+09:00",
      "by": "asiatoday.co.kr"
-    },
-    {
-     "title": "문경 오미자, 혈당 관리 기능 성 식품 으로 세계시장 문 두드린다",
-     "link": "https://www.kbsm.net/news/view.php?idx=543641",
-     "t": "2026-11-28T18:54:00+09:00",
-     "by": "kbsm.net"
     }
    ]
   },
@@ -369,6 +369,48 @@
    ]
   },
   {
+   "name": "커피",
+   "kind": "식품·제철",
+   "count": 6,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "녹차 대 커피…에너지 보충, 집중력 향상에 더 좋은 것은?",
+     "link": "https://kormedi.com/?p=2915117",
+     "t": "2026-11-30T10:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "심장 건강 챙기고, 다이어트 효과까지… 커피 ‘이렇게’ 마셔라",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702085.html",
+     "t": "2026-11-30T03:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "하루 커피 1~2잔 마신 혈전 환자, 재발 위험 절반 이상 낮아",
+     "link": "https://www.segye.com/newsView/20261129507484?OutUrl=naver",
+     "t": "2026-11-29T15:00:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "커피 하루 1~2잔 마셨더니…혈전 재발 위험 51% 낮았다",
+     "link": "https://sports.khan.co.kr/article/202611271045003?pt=nv",
+     "t": "2026-11-27T10:46:00+09:00",
+     "by": "sports.khan.co.kr"
+    },
+    {
+     "title": "커피 하루 1~2잔, 혈전 재발 위험 낮춘다",
+     "link": "https://sports.khan.co.kr/article/202611271045003?pt=nv",
+     "t": "2026-11-27T10:46:00+09:00",
+     "by": "sports.khan.co.kr"
+    }
+   ]
+  },
+  {
    "name": "불면증",
    "kind": "질환·증상",
    "count": 5,
@@ -405,90 +447,6 @@
      "link": "https://edu.donga.com/news/articleView.html?idxno=114122",
      "t": "2026-11-27T13:08:00+09:00",
      "by": "edu.donga.com"
-    }
-   ]
-  },
-  {
-   "name": "우유",
-   "kind": "식품·제철",
-   "count": 5,
-   "angles": [
-    "먹는 법",
-    "효능",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "비살균 우유, 건강상 추가 이점 근거 부족…세균 감염 위험 주의",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628298",
-     "t": "2026-11-29T15:34:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "겨울철 더 중요한 칼슘 섭취…우유로 영양 보충",
-     "link": "https://www.sidae.com/article/2026112714565066420",
-     "t": "2026-11-27T15:05:00+09:00",
-     "by": "sidae.com"
-    },
-    {
-     "title": "칼슘 섭취 부족한 한국인… 겨울철 우유 한 잔이 필요한 이유",
-     "link": "https://www.sportschosun.com/life/2026-11-27/202611270100170860015846",
-     "t": "2026-11-27T11:12:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "한국인 부족 영양소 ‘칼슘’… 겨울철 우유 섭취가 중요한 이유",
-     "link": "https://view.asiae.co.kr/article/2026112710133605686",
-     "t": "2026-11-27T10:15:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "칼슘 섭취 부족한 국민 70.9%···우유 한 잔으로 영양 관리 시작해볼까",
-     "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=56879",
-     "t": "2026-11-27T09:12:00+09:00",
-     "by": "enetnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "커피",
-   "kind": "식품·제철",
-   "count": 5,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "심장 건강 챙기고, 다이어트 효과까지… 커피 ‘이렇게’ 마셔라",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702085.html",
-     "t": "2026-11-30T03:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "하루 커피 1~2잔 마신 혈전 환자, 재발 위험 절반 이상 낮아",
-     "link": "https://www.segye.com/newsView/20261129507484?OutUrl=naver",
-     "t": "2026-11-29T15:00:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "커피 하루 1~2잔 마셨더니…혈전 재발 위험 51% 낮았다",
-     "link": "https://sports.khan.co.kr/article/202611271045003?pt=nv",
-     "t": "2026-11-27T10:46:00+09:00",
-     "by": "sports.khan.co.kr"
-    },
-    {
-     "title": "커피 하루 1~2잔, 혈전 재발 위험 낮춘다",
-     "link": "https://sports.khan.co.kr/article/202611271045003?pt=nv",
-     "t": "2026-11-27T10:46:00+09:00",
-     "by": "sports.khan.co.kr"
-    },
-    {
-     "title": "커피 하루 1~2잔 마셨더니 혈전 재발 위험 51% 감소",
-     "link": "http://www.whosaeng.com/175688",
-     "t": "2026-11-27T10:24:00+09:00",
-     "by": "whosaeng.com"
     }
    ]
   },
@@ -531,10 +489,15 @@
    "kind": "운동·생활",
    "count": 4,
    "angles": [
-    "부작용",
-    "먹는 법"
+    "부작용"
    ],
    "items": [
+    {
+     "title": "[건강 칼럼] 야근에 송년회까지, 건강 위협하는 만성피로...수면 부족이...",
+     "link": "https://idsn.co.kr/news/view/1065571401321236",
+     "t": "2026-11-30T10:06:00+09:00",
+     "by": "idsn.co.kr"
+    },
     {
      "title": "개인별 수면 패턴 분석하는 수학적 모델, 맞춤형 수면 관리에 활용 가능...",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628288",
@@ -552,12 +515,42 @@
      "link": "https://www.joongang.co.kr/article/25482695",
      "t": "2026-11-28T00:35:00+09:00",
      "by": "joongang.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "우유",
+   "kind": "식품·제철",
+   "count": 4,
+   "angles": [
+    "먹는 법",
+    "효능",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "비살균 우유, 건강상 추가 이점 근거 부족…세균 감염 위험 주의",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628298",
+     "t": "2026-11-29T15:34:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "술 마시면 잠들기 쉬워도 수면의 질은 낮아져…연말 음주 주의",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01771206645649984&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-11-27T10:07:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "겨울철 더 중요한 칼슘 섭취…우유로 영양 보충",
+     "link": "https://www.sidae.com/article/2026112714565066420",
+     "t": "2026-11-27T15:05:00+09:00",
+     "by": "sidae.com"
+    },
+    {
+     "title": "칼슘 섭취 부족한 한국인… 겨울철 우유 한 잔이 필요한 이유",
+     "link": "https://www.sportschosun.com/life/2026-11-27/202611270100170860015846",
+     "t": "2026-11-27T11:12:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "한국인 부족 영양소 ‘칼슘’… 겨울철 우유 섭취가 중요한 이유",
+     "link": "https://view.asiae.co.kr/article/2026112710133605686",
+     "t": "2026-11-27T10:15:00+09:00",
+     "by": "view.asiae.co.kr"
     }
    ]
   },
@@ -632,71 +625,63 @@
    ]
   },
   {
-   "name": "칼슘",
+   "name": "콜라겐",
    "kind": "영양제",
    "count": 4,
-   "angles": [
-    "먹는 법"
-   ],
+   "angles": [],
    "items": [
     {
-     "title": "겨울철 더 중요한 칼슘 섭취…우유로 영양 보충",
-     "link": "https://www.sidae.com/article/2026112714565066420",
-     "t": "2026-11-27T15:05:00+09:00",
-     "by": "sidae.com"
+     "title": "LG생활건강 생활정원, 콜라겐 3000mg 담은 '플라셀 나이트 콜라겐' 출시",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550262",
+     "t": "2026-11-30T10:02:00+09:00",
+     "by": "kpanews.co.kr"
     },
     {
-     "title": "칼슘 섭취 부족한 한국인… 겨울철 우유 한 잔이 필요한 이유",
-     "link": "https://www.sportschosun.com/life/2026-11-27/202611270100170860015846",
-     "t": "2026-11-27T11:12:00+09:00",
-     "by": "sportschosun.com"
+     "title": "LG생활건강, 콜라겐 3000mg 담은 액상 스틱 '플라셀 나이트 콜라겐' 출시",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90427",
+     "t": "2026-11-30T09:46:00+09:00",
+     "by": "industrynews.co.kr"
     },
     {
-     "title": "한국인 부족 영양소 ‘칼슘’… 겨울철 우유 섭취가 중요한 이유",
-     "link": "https://view.asiae.co.kr/article/2026112710133605686",
-     "t": "2026-11-27T10:15:00+09:00",
-     "by": "view.asiae.co.kr"
+     "title": "LG생활건강 생활정원, 밤에 즐기는 '플라셀 나이트 콜라겐' 출시",
+     "link": "https://www.maxmovie.com/news/articleView.html?idxno=503220",
+     "t": "2026-11-30T09:30:00+09:00",
+     "by": "maxmovie.com"
     },
     {
-     "title": "칼슘 섭취 부족한 국민 70.9%···우유 한 잔으로 영양 관리 시작해볼까",
-     "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=56879",
-     "t": "2026-11-27T09:12:00+09:00",
-     "by": "enetnews.co.kr"
+     "title": "LG생활건강, 액상 콜라겐 신제품 '플라셀 나이트 콜라겐' 출시",
+     "link": "https://www.kmaeil.com/news/articleView.html?idxno=660238",
+     "t": "2026-11-30T09:10:00+09:00",
+     "by": "kmaeil.com"
     }
    ]
   },
   {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 4,
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 3,
    "angles": [
     "효능",
-    "먹는 법"
+    "에 좋은"
    ],
    "items": [
     {
-     "title": "영하 추위 뒤 영상 10도…널뛰는 날씨, 혈압 관리 어떻게 해야 할까 [건...",
-     "link": "https://www.segye.com/newsView/20261127511584?OutUrl=naver",
-     "t": "2026-11-28T20:02:00+09:00",
-     "by": "segye.com"
+     "title": "송건우 시의원 \" 걷기 인센티브, 진영논리 아닌 예방 효과 로 평가해야\"",
+     "link": "https://www.newspim.com/news/view/20261130000351",
+     "t": "2026-11-30T10:12:00+09:00",
+     "by": "newspim.com"
     },
     {
-     "title": "혈압이 정상이어도 안심 못 해…심장성 쇼크, 몸의 변화 함께 살펴야",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01436646645650312&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-11-28T08:07:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "송건우 서울시의원 “ 걷기 인센티브, 진영논리 아닌 예방 효과 로 평가해...",
+     "link": "https://www.seoul.co.kr/news/publicnews/local_govern/smc_movement/2026/11/30/20261130500030?wlog_tag3=naver",
+     "t": "2026-11-30T09:34:00+09:00",
+     "by": "seoul.co.kr"
     },
     {
-     "title": "“혈압 떨어뜨리는 효과 ”… 아침에 즙 내서 한 잔 마시면 좋은 ‘쌉싸...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702186.html",
-     "t": "2026-11-28T04:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "찬바람 불면 혈압도 '들썩'…증상 없어도 안심 마세요",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=102484",
-     "t": "2026-11-27T09:30:00+09:00",
-     "by": "k-health.com"
+     "title": "“ 걷기 좋은 시장 만든다”...양평물맑은시장 ‘차 없는 거리’ 첫 시범...",
+     "link": "https://www.kyeonggi.com/article/20261129580288",
+     "t": "2026-11-29T17:38:00+09:00",
+     "by": "kyeonggi.com"
     }
    ]
   },
@@ -749,6 +734,60 @@
      "link": "https://kormedi.com/?p=2914654",
      "t": "2026-11-28T11:06:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "“장 건강, 유산균만 챙기지 마세요”…식이섬유 풍부한 ‘이 과일’",
+     "link": "https://view.asiae.co.kr/article/2026112716045519061",
+     "t": "2026-11-30T09:10:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "유한양행 공식몰 버들장터, 블랙프라이데이 할인…10월 '유산균' 관심도...",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=202611291249425730d0a8833aad_23",
+     "t": "2026-11-29T12:54:00+09:00",
+     "by": "thebigdata.co.kr"
+    },
+    {
+     "title": "[체험기] 겨울철 , 미스트를 찾지 않았다...바르는 유산균 hy '아이오셀'",
+     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108346",
+     "t": "2026-11-27T15:00:00+09:00",
+     "by": "womentimes.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "칼슘",
+   "kind": "영양제",
+   "count": 3,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "겨울철 더 중요한 칼슘 섭취…우유로 영양 보충",
+     "link": "https://www.sidae.com/article/2026112714565066420",
+     "t": "2026-11-27T15:05:00+09:00",
+     "by": "sidae.com"
+    },
+    {
+     "title": "칼슘 섭취 부족한 한국인… 겨울철 우유 한 잔이 필요한 이유",
+     "link": "https://www.sportschosun.com/life/2026-11-27/202611270100170860015846",
+     "t": "2026-11-27T11:12:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "한국인 부족 영양소 ‘칼슘’… 겨울철 우유 섭취가 중요한 이유",
+     "link": "https://view.asiae.co.kr/article/2026112710133605686",
+     "t": "2026-11-27T10:15:00+09:00",
+     "by": "view.asiae.co.kr"
     }
    ]
   },
@@ -806,6 +845,35 @@
      "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/27/2026112750129.html",
      "t": "2026-11-27T11:32:00+09:00",
      "by": "biz.newdaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "효능",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "영하 추위 뒤 영상 10도…널뛰는 날씨, 혈압 관리 어떻게 해야 할까 [건...",
+     "link": "https://www.segye.com/newsView/20261127511584?OutUrl=naver",
+     "t": "2026-11-28T20:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "혈압이 정상이어도 안심 못 해…심장성 쇼크, 몸의 변화 함께 살펴야",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01436646645650312&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-11-28T08:07:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "“혈압 떨어뜨리는 효과 ”… 아침에 즙 내서 한 잔 마시면 좋은 ‘쌉싸...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702186.html",
+     "t": "2026-11-28T04:01:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   },
@@ -915,69 +983,6 @@
      "link": "https://www.yna.co.kr/view/AKR20261127117000009?input=1195m",
      "t": "2026-11-27T15:41:00+09:00",
      "by": "yna.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "양배추",
-   "kind": "식품·제철",
-   "count": 2,
-   "angles": [
-    "효능",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "혈당 관리, 무조건 덜 먹기보다 식단부터…키위·양배추·낫토 주목",
-     "link": "https://www.segye.com/newsView/20261128504260?OutUrl=naver",
-     "t": "2026-11-28T14:08:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "겨울철 '혈당 관리' 주의보...키위·양배추·낫토 효과 인정",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=785499",
-     "t": "2026-11-28T08:58:00+09:00",
-     "by": "slist.kr"
-    }
-   ]
-  },
-  {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "유한양행 공식몰 버들장터, 블랙프라이데이 할인…10월 '유산균' 관심도...",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=202611291249425730d0a8833aad_23",
-     "t": "2026-11-29T12:54:00+09:00",
-     "by": "thebigdata.co.kr"
-    },
-    {
-     "title": "[체험기] 겨울철 , 미스트를 찾지 않았다...바르는 유산균 hy '아이오셀'",
-     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108346",
-     "t": "2026-11-27T15:00:00+09:00",
-     "by": "womentimes.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "폐렴",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "독감 보다 무서운 합병증 '폐렴'…고령자, 열 없어도 기력 떨어지면 의심",
-     "link": "https://www.sisajournal.com/news/articleView.html?idxno=395143",
-     "t": "2026-11-29T12:00:00+09:00",
-     "by": "sisajournal.com"
-    },
-    {
-     "title": "독감 호전되다가 다시 열나… 세균성 폐렴 걸릴 수도, 같은 듯 다른 독...",
-     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=214885",
-     "t": "2026-11-27T15:08:00+09:00",
-     "by": "100ssd.co.kr"
     }
    ]
   }

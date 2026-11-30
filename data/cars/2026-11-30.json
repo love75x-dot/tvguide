@@ -1,7 +1,864 @@
 {
  "date": "2026-11-30",
- "updated": "2026-11-30T09:08:42.017890+09:00",
+ "updated": "2026-11-30T10:10:49.254982+09:00",
  "articles": [
+  {
+   "title": "LIG D&A, K-방산 SW 인재 ‘맞춤형 육성’",
+   "link": "https://www.sedaily.com/article/20120547?ref=naver",
+   "t": "2026-11-30T10:13:00+09:00",
+   "by": "sedaily.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차그룹 차량 혹독한 시험장…누적거리 3540만km 돌파",
+   "link": "http://www.sisacast.kr/news/articleView.html?idxno=102508",
+   "t": "2026-11-30T10:12:00+09:00",
+   "by": "sisacast.kr",
+   "tags": [
+    "기아",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "SKT, '5G 단독모드' 상용화 \"LTE 꼬리표 뗀 '진짜 5G' 시대 연다\"",
+   "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147650",
+   "t": "2026-11-30T10:12:00+09:00",
+   "by": "opinionnews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "스스로 운전하는 정수장, 접안렌즈 없는 수술현미경, 자재 나르는 건설...",
+   "link": "https://platum.kr/archives/299710",
+   "t": "2026-11-30T10:12:00+09:00",
+   "by": "platum.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차, 전북대병원과 ‘의료 로봇’ 연구…새만금 임직원 의료지원도...",
+   "link": "https://www.mk.co.kr/article/12221425",
+   "t": "2026-11-30T10:12:00+09:00",
+   "by": "mk.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "\"10년 뒤 서울의 모습, 현재 정책에 반영\"...서울시 '창의행정 2.0' 추진",
+   "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121728",
+   "t": "2026-11-30T10:12:00+09:00",
+   "by": "bbsi.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "국내서 달리던 GV80 조종 불능, 미국엔 알리고 국내엔 안 알렸다…현대...",
+   "link": "https://www.greened.kr/news/articleView.html?idxno=355880",
+   "t": "2026-11-30T10:11:00+09:00",
+   "by": "greened.kr",
+   "tags": [
+    "리콜·결함"
+   ],
+   "cars": [
+    "GV80"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[현대차그룹] 산업용 로봇 상용화…북미 연구개발·중국 전동화 시장 공...",
+   "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2396151",
+   "t": "2026-11-30T10:10:00+09:00",
+   "by": "webeconomy.co.kr",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "제네시스",
+    "전기차",
+    "업계 이슈",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차·기아 모베드, 방사성폐기물 시설 안전 점검 현장 투입",
+   "link": "http://www.press9.kr/news/articleView.html?idxno=87240",
+   "t": "2026-11-30T10:10:00+09:00",
+   "by": "press9.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "반도체·車 생산 주춤…10월 생산·소비·투자 두 달 만에 '트리플 감소...",
+   "link": "https://www.news1.kr/economy/trend/6369966",
+   "t": "2026-11-30T10:10:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "AI發 전력난 속 현대차그룹의 수소 카드",
+   "link": "http://www.00news.co.kr/news/articleView.html?idxno=108437",
+   "t": "2026-11-30T10:10:00+09:00",
+   "by": "00news.co.kr",
+   "tags": [
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차, 전북대병원과 새만금 의료지원·피지컬 AI 협력 추진",
+   "link": "https://view.asiae.co.kr/article/2026113010091779172",
+   "t": "2026-11-30T10:09:00+09:00",
+   "by": "view.asiae.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대글로비스, 차 1만대 싣는 '세계 최대 운반선' 건조… 시장 주도권 강...",
+   "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732368",
+   "t": "2026-11-30T10:08:00+09:00",
+   "by": "the-biz.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차·기아, 모바일 로봇 '모베드' 양산 1호 인도…로봇 사업 상용화...",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=567450",
+   "t": "2026-11-30T10:08:00+09:00",
+   "by": "joongangenews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "국민성장펀드, AI·수소·미래항공 등 5개 사업에 4.3조원 지원",
+   "link": "https://www.newscammp.co.kr/news/articleView.html?idxno=7352",
+   "t": "2026-11-30T10:08:00+09:00",
+   "by": "newscammp.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "병원 진출한 '현대차 피지컬 AI'…전북대병원과 맞손",
+   "link": "https://www.fnnews.com/news/202611301006310188",
+   "t": "2026-11-30T10:08:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "\"전기로 80㎞는 달려야\" … EU 환경규제·수입 제한에 복잡해진 현대차...",
+   "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050021.html",
+   "t": "2026-11-30T10:06:00+09:00",
+   "by": "biz.newdaily.co.kr",
+   "tags": [
+    "신차",
+    "현대"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "연말 비수기에 신차 할인까지…11월 중고차 시세 하락 폭 커졌다",
+   "link": "https://www.khan.co.kr/article/202611301006001",
+   "t": "2026-11-30T10:06:00+09:00",
+   "by": "khan.co.kr",
+   "tags": [
+    "현대",
+    "기아",
+    "KGM·르노·GM",
+    "전기차",
+    "중고차·시세"
+   ],
+   "cars": [],
+   "flags": [
+    "가격 인하",
+    "중고차 시세"
+   ],
+   "moto": false
+  },
+  {
+   "title": "SK텔레콤, 12월 1일 5G 단독모드 상용화…산업 특화 서비스 추진",
+   "link": "https://www.sentv.co.kr/article/view/sentv202611300056",
+   "t": "2026-11-30T10:06:00+09:00",
+   "by": "sentv.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차·기아 ‘모베드’ 첫 고객 인도…로보틱스 상용화 본격화",
+   "link": "https://www.fntimes.com/html/view.php?ud=2026113010020885927492587736_18",
+   "t": "2026-11-30T10:06:00+09:00",
+   "by": "fntimes.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차·기아, '모베드' 양산 1호 투입..방폐물 안전관리 나선다",
+   "link": "http://autotimes.co.kr/detail.php?number=690168&thread=27",
+   "t": "2026-11-30T10:06:00+09:00",
+   "by": "autotimes.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "경주시, 국토부 강소형 스마트도시 선정…첨단 교통서비스 구축",
+   "link": "http://www.metroseoul.co.kr/article/20261129500242",
+   "t": "2026-11-30T10:06:00+09:00",
+   "by": "metroseoul.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "서울시, '창의행정 2.0' 추진… 공무원이 설계하는 10년 뒤 서울",
+   "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=327975",
+   "t": "2026-11-30T10:06:00+09:00",
+   "by": "pointdaily.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차, 새만금 의료 인프라 확보…전북대병원과 피지컬 AI 실증",
+   "link": "https://thetracker.co.kr/View.aspx?No=4335108",
+   "t": "2026-11-30T10:05:00+09:00",
+   "by": "thetracker.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차·기아, 모바일 로봇 모베드 양산 1호 인도",
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3453206",
+   "t": "2026-11-30T10:04:00+09:00",
+   "by": "newscj.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "SK텔레콤, 내일 5G SA 상용화...스마트폰 18종 우선 적용",
+   "link": "https://zdnet.co.kr/view/?no=20261130100216",
+   "t": "2026-11-30T10:03:00+09:00",
+   "by": "zdnet.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[배터리 안전노트 ⑦] 화재 전 배터리가 보내는 5가지 신호",
+   "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90433",
+   "t": "2026-11-30T10:02:00+09:00",
+   "by": "industrynews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "SKT, 5G 단독모드 상용화…출퇴근길 맞춤 통신 1만 명 무료 체험단 운영",
+   "link": "https://www.etoday.co.kr/news/view/2654550",
+   "t": "2026-11-30T10:02:00+09:00",
+   "by": "etoday.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "SK텔레콤, 5G SA 상용화…6G 차세대 네트워크 전환 속도",
+   "link": "https://www.moneystorm.kr/news/articleView.html?idxno=8977",
+   "t": "2026-11-30T10:02:00+09:00",
+   "by": "moneystorm.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "SKT, 12월 1일 5G SA 상용화..최신 단말 18종 우선 적용",
+   "link": "http://www.4th.kr/news/articleView.html?idxno=2122952",
+   "t": "2026-11-30T10:02:00+09:00",
+   "by": "4th.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차·기아 로봇 ‘모베드’, 첫 일터는 방사성폐기물 시설",
+   "link": "https://economist.co.kr/article/view/ecn202611300005",
+   "t": "2026-11-30T10:02:00+09:00",
+   "by": "economist.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차·기아 로봇 '모베드' 1호, 원자력시설 안전점검 투입",
+   "link": "https://www.yna.co.kr/view/AKR20261130051100003?input=1195m",
+   "t": "2026-11-30T10:02:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "테슬라 AI5 칩, 차량보다 옵티머스 먼저 간다…차량 탑재는 2028년 이후?",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719096",
+   "t": "2026-11-30T10:00:00+09:00",
+   "by": "digitaltoday.co.kr",
+   "tags": [
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "30일 광주 자율주행 실증도시 첫 차량 투입…내년 1월 200대 목표",
+   "link": "https://www.bizwork.co.kr/news/articleView.html?idxno=421286",
+   "t": "2026-11-30T10:00:00+09:00",
+   "by": "bizwork.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차·기아, '모베드' 첫 고객 인도···방폐물 시설 안전점검에 활용",
+   "link": "https://www.smartbizn.com/news/articleView.html?idxno=160966",
+   "t": "2026-11-30T10:00:00+09:00",
+   "by": "smartbizn.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "'신성장 동력인데'…美USTR 로보틱스 지목에 삼성·LG전자 '긴장'",
+   "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447181",
+   "t": "2026-11-30T09:58:00+09:00",
+   "by": "einfomax.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[국회와 경제] 전기차 국내생산 세액공제 30일 분수령··· 현대차 ·기아...",
+   "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749557",
+   "t": "2026-11-30T09:57:00+09:00",
+   "by": "polinews.co.kr",
+   "tags": [
+    "현대",
+    "기아",
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "\"배터리 이상 발열 5초 만에 감지·경보\"…광명시, 공공주차장 전기차 ...",
+   "link": "https://www.fnnews.com/news/202611300949406362",
+   "t": "2026-11-30T09:56:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "타타대우모빌리티, ‘동절기 무상점검 캠페인’ 진행",
+   "link": "http://autotimes.co.kr/detail.php?number=690167&thread=27",
+   "t": "2026-11-30T09:56:00+09:00",
+   "by": "autotimes.co.kr",
+   "tags": [
+    "리콜·결함"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차 그룹, 모하비 사막서 지구 883바퀴 달려…3540만㎞ 주행시험",
+   "link": "http://www.newscape.co.kr/news/articleView.html?idxno=126171",
+   "t": "2026-11-30T09:52:00+09:00",
+   "by": "newscape.co.kr",
+   "tags": [
+    "현대",
+    "기아",
+    "제네시스",
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "광명시, 공공주차장 25곳에 AI 전기차 화재 감지 시스템 가동",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089202",
+   "t": "2026-11-30T09:52:00+09:00",
+   "by": "shinailbo.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "높아지는 유럽 수출 장벽…중국차 공세에 현대차 ·기아 고전 [주간 CAR톡...",
+   "link": "http://www.joseilbo.com/news/news_read.php?uid=580692&class=17&grp=",
+   "t": "2026-11-30T09:51:00+09:00",
+   "by": "joseilbo.com",
+   "tags": [
+    "현대",
+    "기아",
+    "업계 이슈",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "케이카 \"차 시세 하락 폭 확대…연말 비수기에 신차 할인 겹쳐\"",
+   "link": "https://www.epnc.co.kr/news/articleView.html?idxno=410449",
+   "t": "2026-11-30T09:50:00+09:00",
+   "by": "epnc.co.kr",
+   "tags": [
+    "현대",
+    "기아",
+    "KGM·르노·GM",
+    "전기차",
+    "중고차·시세"
+   ],
+   "cars": [],
+   "flags": [
+    "가격 인하"
+   ],
+   "moto": false
+  },
+  {
+   "title": "마트서 장 보는 사이에…부산 동래구 주차 차량에서 불",
+   "link": "https://www.busan.com/view/busan/view.php?code=2026113009385204580",
+   "t": "2026-11-30T09:50:00+09:00",
+   "by": "busan.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "유럽차 위기에…EU, PHEV 규제 강화 2030년까지 연기",
+   "link": "https://zdnet.co.kr/view/?no=20261130094117",
+   "t": "2026-11-30T09:45:00+09:00",
+   "by": "zdnet.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[ESG리포트] 아디다스, 발달장애 청소년·대학생 함께하는 농구대회 外",
+   "link": "https://theviewers.co.kr/View.aspx?No=4335031",
+   "t": "2026-11-30T09:44:00+09:00",
+   "by": "theviewers.co.kr",
+   "tags": [
+    "현대"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "화성 간담회 약속 '디데이'... 전기차 , 국내생산세액공제 포함될까",
+   "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=273488",
+   "t": "2026-11-30T09:40:00+09:00",
+   "by": "asiaa.co.kr",
+   "tags": [
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "\"차라리 폭스바겐을 중국에 팔자\"…독일 자동차 산업의 위기",
+   "link": "https://www.newsverse.kr/news/articleView.html?idxno=12080",
+   "t": "2026-11-30T09:38:00+09:00",
+   "by": "newsverse.kr",
+   "tags": [
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[In터뷰] 경일대학교 최은혁 교수, \"이차전지 인재양성, 이론 넘어 현장...",
+   "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90410",
+   "t": "2026-11-30T09:36:00+09:00",
+   "by": "industrynews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "타타대우모빌리티 상용차, 12월 15일까지 무상 점검…\"와이퍼·항균필터...",
+   "link": "https://www.fnnews.com/news/202611300910145685",
+   "t": "2026-11-30T09:36:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "리콜·결함"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[AI 이달의 중고차] 거래 반등에도 시세는 하락…연말 '가성비' 기회",
+   "link": "https://www.newspim.com/news/view/20261130000143",
+   "t": "2026-11-30T09:34:00+09:00",
+   "by": "newspim.com",
+   "tags": [
+    "현대",
+    "기아",
+    "제네시스",
+    "KGM·르노·GM",
+    "전기차",
+    "중고차·시세"
+   ],
+   "cars": [],
+   "flags": [
+    "중고차 시세"
+   ],
+   "moto": false
+  },
+  {
+   "title": "10월 생산·소비·투자 '트리플 감소'…소매판매 4.2% 줄어",
+   "link": "https://www.thepowernews.co.kr/view.php?ud=202611300932038203de3f0aa1be_7",
+   "t": "2026-11-30T09:34:00+09:00",
+   "by": "thepowernews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "조달청, 조지아·튀르키예에 'AI조달혁신' 전수·수출길 연다",
+   "link": "https://www.fnnews.com/news/202611300915441411",
+   "t": "2026-11-30T09:33:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "전기주행 80㎞ 이상 PHEV에 3년 유예…EU, 자동차 탄소배출 규제 또 완화",
+   "link": "https://www.impacton.net/news/articleView.html?idxno=30886",
+   "t": "2026-11-30T09:32:00+09:00",
+   "by": "impacton.net",
+   "tags": [
+    "신차",
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "11월 중고차 가격 하락세… 아이오닉 6, 2천만 원 대로 내려와",
+   "link": "https://www.wikitree.co.kr/articles/1178906",
+   "t": "2026-11-30T09:30:00+09:00",
+   "by": "wikitree.co.kr",
+   "tags": [
+    "현대",
+    "기아",
+    "제네시스",
+    "KGM·르노·GM",
+    "전기차",
+    "중고차·시세"
+   ],
+   "cars": [
+    "아이오닉 6"
+   ],
+   "flags": [
+    "가격 공개",
+    "중고차 시세"
+   ],
+   "moto": false
+  },
+  {
+   "title": "10월 생산·소비·투자 두 달 만에 '트리플 감소'…데이터처 '9월 반도체...",
+   "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255444",
+   "t": "2026-11-30T09:30:00+09:00",
+   "by": "nextdaily.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[해외브리핑] COP31 합의 무산에도 월가 녹색금융 투자 확대 모색",
+   "link": "https://www.esgeconomy.com/news/articleView.html?idxno=17589",
+   "t": "2026-11-30T09:26:00+09:00",
+   "by": "esgeconomy.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "3000만원대 ‘골프’, 생애첫차 공식 바꾼다",
+   "link": "https://www.munhwa.com/article/11634990?ref=naver",
+   "t": "2026-11-30T09:24:00+09:00",
+   "by": "munhwa.com",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "KGM·르노·GM",
+    "수입차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "부산 대형마트 지상주차장서 차량 화재…인명피해 없어",
+   "link": "https://www.nocutnews.co.kr/news/6614282?utm_source=naver&utm_medium=article&utm_campaign=20261130092312",
+   "t": "2026-11-30T09:24:00+09:00",
+   "by": "nocutnews.co.kr",
+   "tags": [
+    "리콜·결함"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[AI와 중소기업의 미래]⑪ 자동차·운송·모빌리티 업종 AI 전환 로드맵",
+   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725738&ref=A",
+   "t": "2026-11-30T09:22:00+09:00",
+   "by": "kbs.co.kr",
+   "tags": [
+    "전기차",
+    "리콜·결함"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "How Korea's auto industry can survive a seismic shift (KOR)",
+   "link": "https://www.koreajoongangdaily.com/bilingual-news/how-koreas-auto-industry-can-survive-a-seismic-shift-kor/12996756",
+   "t": "2026-11-30T09:21:00+09:00",
+   "by": "koreajoongangdaily.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "광명시, AI 기반 전기차 화재 감지 시스템 가동...24시간 감시체계 구축",
+   "link": "https://www.kmaeil.com/news/articleView.html?idxno=660245",
+   "t": "2026-11-30T09:18:00+09:00",
+   "by": "kmaeil.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "10월 소비 4.2% 급감, 6년3개월 만에 최대 낙폭…생산·소비·투자 두 달...",
+   "link": "https://view.asiae.co.kr/article/2026113009161654999",
+   "t": "2026-11-30T09:16:00+09:00",
+   "by": "view.asiae.co.kr",
+   "tags": [
+    "신차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "보험업계 '변화의 해' 앞두고 생·손보협회장 인선 표류",
+   "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=303870",
+   "t": "2026-11-30T09:16:00+09:00",
+   "by": "financialpost.co.kr",
+   "tags": [
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "케이카, 중고차 시세 낙폭 확대…국산 2.6%·수입 2.7%↓",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=785810",
+   "t": "2026-11-30T09:12:00+09:00",
+   "by": "slist.kr",
+   "tags": [
+    "현대",
+    "기아",
+    "KGM·르노·GM",
+    "전기차",
+    "중고차·시세"
+   ],
+   "cars": [],
+   "flags": [
+    "중고차 시세"
+   ],
+   "moto": false
+  },
+  {
+   "title": "광명시, AI로 공공시설 전기차 화재 '24시간 감시'",
+   "link": "https://www.public25.com/news/articleView.html?idxno=59308",
+   "t": "2026-11-30T09:10:00+09:00",
+   "by": "public25.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
   {
    "title": "SKT, 내일부터 5G 단독모드 상용화…통신 3사 모두 전국망 완비",
    "link": "https://www.yna.co.kr/view/AKR20261130027800017?input=1195m",
@@ -56,11 +913,11 @@
    "t": "2026-11-30T09:06:00+09:00",
    "by": "gpkorea.com",
    "tags": [
-    "현대",
-    "기아",
     "KGM·르노·GM",
+    "기아",
     "전기차",
-    "중고차·시세"
+    "중고차·시세",
+    "현대"
    ],
    "cars": [
     "아반떼"
@@ -149,9 +1006,9 @@
    "t": "2026-11-30T09:02:00+09:00",
    "by": "nocutnews.co.kr",
    "tags": [
-    "신차",
     "기아",
     "수입차",
+    "신차",
     "전기차"
    ],
    "cars": [],
@@ -164,11 +1021,11 @@
    "t": "2026-11-30T09:02:00+09:00",
    "by": "biz.heraldcorp.com",
    "tags": [
-    "현대",
-    "기아",
     "KGM·르노·GM",
+    "기아",
     "전기차",
-    "중고차·시세"
+    "중고차·시세",
+    "현대"
    ],
    "cars": [
     "아반떼"
@@ -184,11 +1041,11 @@
    "t": "2026-11-30T09:02:00+09:00",
    "by": "fnnews.com",
    "tags": [
-    "현대",
-    "기아",
     "KGM·르노·GM",
+    "기아",
     "전기차",
-    "중고차·시세"
+    "중고차·시세",
+    "현대"
    ],
    "cars": [],
    "flags": [
@@ -1102,6 +1959,18 @@
    "link": "https://www.ziksir.com/news/articleView.html?idxno=155020",
    "t": "2026-11-30T07:36:00+09:00",
    "by": "ziksir.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "중국산에 잠식 전기차 시장…세액 공제 꺼내나?",
+   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725608&ref=A",
+   "t": "2026-11-30T07:36:00+09:00",
+   "by": "kbs.co.kr",
    "tags": [
     "업계 이슈"
    ],

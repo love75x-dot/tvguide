@@ -1,10 +1,22 @@
 {
- "updated": "2026-11-30T21:10:39.904697+09:00",
+ "updated": "2026-11-30T22:10:46.382414+09:00",
  "car": [
   {
    "name": "현대차",
-   "count": 64,
+   "count": 63,
    "items": [
+    {
+     "title": "현대차 개발 모바일 로봇, 방사성폐기물 시설 투입",
+     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=587971",
+     "t": "2026-11-30T21:42:00+09:00",
+     "by": "ulsanpress.net"
+    },
+    {
+     "title": "현대차·기아 로봇 '모베드' 1호, 방사성폐기물 시설 누빈다",
+     "link": "http://www.ujeil.com/news/articleView.html?idxno=396145",
+     "t": "2026-11-30T21:28:00+09:00",
+     "by": "ujeil.com"
+    },
     {
      "title": "[EBN 오늘(30일) 이슈 종합] 현대차·기아, '이동형 충전 기술' 특허 출원...",
      "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733503",
@@ -22,61 +34,25 @@
      "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065608568898345",
      "t": "2026-11-30T19:24:00+09:00",
      "by": "thedrive.co.kr"
-    },
-    {
-     "title": "현대차, 전북대병원과 맞손…새만금 의료지원·피지컬 AI 협력",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025294",
-     "t": "2026-11-30T19:20:00+09:00",
-     "by": "m-i.kr"
-    },
-    {
-     "title": "현대차, 전북대병원에 'AI-로봇 기술' 이식",
-     "link": "https://sjbnews.com/news/news.php?number=894051",
-     "t": "2026-11-30T19:06:00+09:00",
-     "by": "sjbnews.com"
-    }
-   ]
-  },
-  {
-   "name": "자율주행",
-   "count": 44,
-   "items": [
-    {
-     "title": "지역도 무인차 시대…도심 자율주행 실증 시작",
-     "link": "https://ysmbc.co.kr/NewsArticle/1548064",
-     "t": "2026-11-30T21:02:00+09:00",
-     "by": "ysmbc.co.kr"
-    },
-    {
-     "title": "광주 자율주행 차 시범 운행 시작...내년 1월까지 200대",
-     "link": "https://kjmbc.co.kr/NewsArticle/1548041",
-     "t": "2026-11-30T20:40:00+09:00",
-     "by": "kjmbc.co.kr"
-    },
-    {
-     "title": "인천시, 자율주행 실증 사업 '전세 역전' 노린다",
-     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1338220",
-     "t": "2026-11-30T20:30:00+09:00",
-     "by": "incheonilbo.com"
-    },
-    {
-     "title": "전남광주통합특별시, '광주 자율주행 실증 1호차' 도심도로 첫 운행",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304031",
-     "t": "2026-11-30T20:20:00+09:00",
-     "by": "financialpost.co.kr"
-    },
-    {
-     "title": "\"IMF보다 더한 날벼락\"…광주 자율주행 차 실증 첫날, 택시기사들은 '한...",
-     "link": "https://www.pressian.com/pages/articles/2026113017143824895?utm_source=naver&utm_medium=search",
-     "t": "2026-11-30T20:07:00+09:00",
-     "by": "pressian.com"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 52,
+   "count": 51,
    "items": [
+    {
+     "title": "[기자수첩] 전기차 생산 세액공제가 해결해 줄 수 없는 현대 차의 과제",
+     "link": "https://vop.co.kr/A00001697841.html",
+     "t": "2026-11-30T21:58:00+09:00",
+     "by": "vop.co.kr"
+    },
+    {
+     "title": "전기차 국내생산 세액공제 재경위 통과…이언주 \"끝까지 챙길 것\"",
+     "link": "https://www.betanews.net/article/view/beta202611300165",
+     "t": "2026-11-30T21:32:00+09:00",
+     "by": "betanews.net"
+    },
     {
      "title": "전기차 생산세액공제, 국회 재경위 통과",
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2025307",
@@ -94,25 +70,67 @@
      "link": "https://www.news2day.co.kr/article/20261130500129",
      "t": "2026-11-30T19:46:00+09:00",
      "by": "news2day.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "자율주행",
+   "count": 42,
+   "items": [
+    {
+     "title": "[포토] 민형배 특별시장, 자율주행 실증 1호차 점검…광주 도심 실증 본...",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025305",
+     "t": "2026-11-30T21:40:00+09:00",
+     "by": "m-i.kr"
     },
     {
-     "title": "국내서 만든 전기차 에 세액공제…이언주 발의 법안, 국회 재경위 통과",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=329151",
-     "t": "2026-11-30T19:28:00+09:00",
-     "by": "thepublic.kr"
+     "title": "' 자율주행 실증도시' 광주, 첫 실증차량 운행 시작",
+     "link": "https://www.ikbc.co.kr/article/view/kbc202611300081",
+     "t": "2026-11-30T21:13:00+09:00",
+     "by": "ikbc.co.kr"
     },
     {
-     "title": "이언주 대표발의 ' 전기차 국내생산세액공제법', 국회 재경위 통과",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3767867",
-     "t": "2026-11-30T19:22:00+09:00",
-     "by": "gukjenews.com"
+     "title": "국내최초 광주 자율주행 1호차 운행",
+     "link": "https://biz.heraldcorp.com/article/10954456?ref=naver",
+     "t": "2026-11-30T21:12:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "지역도 무인차 시대…도심 자율주행 실증 시작",
+     "link": "https://ysmbc.co.kr/NewsArticle/1548064",
+     "t": "2026-11-30T21:02:00+09:00",
+     "by": "ysmbc.co.kr"
+    },
+    {
+     "title": "광주 자율주행 차 시범 운행 시작...내년 1월까지 200대",
+     "link": "https://kjmbc.co.kr/NewsArticle/1548041",
+     "t": "2026-11-30T20:40:00+09:00",
+     "by": "kjmbc.co.kr"
     }
    ]
   },
   {
    "name": "로봇",
-   "count": 36,
+   "count": 38,
    "items": [
+    {
+     "title": "현대차 개발 모바일 로봇, 방사성폐기물 시설 투입",
+     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=587971",
+     "t": "2026-11-30T21:42:00+09:00",
+     "by": "ulsanpress.net"
+    },
+    {
+     "title": "현대차·기아 로봇 '모베드' 1호, 방사성폐기물 시설 누빈다",
+     "link": "http://www.ujeil.com/news/articleView.html?idxno=396145",
+     "t": "2026-11-30T21:28:00+09:00",
+     "by": "ujeil.com"
+    },
+    {
+     "title": "[카드뉴스] 스마트폰 기술이 로봇이 된다면",
+     "link": "https://zdnet.co.kr/view/?no=20261130094651",
+     "t": "2026-11-30T21:26:00+09:00",
+     "by": "zdnet.co.kr"
+    },
     {
      "title": "로봇이 '방폐장 감시'...위험 실시간 분석",
      "link": "https://www.tbc.co.kr/news/view?pno=20261130160349AE09352&id=213964",
@@ -124,24 +142,6 @@
      "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065608568898345",
      "t": "2026-11-30T19:24:00+09:00",
      "by": "thedrive.co.kr"
-    },
-    {
-     "title": "에브리봇, 인천 송도 오크우드 프리미어서 AI 자율주행 로봇 현장 실증...",
-     "link": "https://www.hellot.net/news/article.html?no=116764",
-     "t": "2026-11-30T19:08:00+09:00",
-     "by": "hellot.net"
-    },
-    {
-     "title": "현대차, 전북대병원에 'AI-로봇 기술' 이식",
-     "link": "https://sjbnews.com/news/news.php?number=894051",
-     "t": "2026-11-30T19:06:00+09:00",
-     "by": "sjbnews.com"
-    },
-    {
-     "title": "플랫폼 선점경쟁 앞두고…현대오토에버, 로봇 R&D 강화",
-     "link": "https://www.sedaily.com/article/20120890?ref=naver",
-     "t": "2026-11-30T18:16:00+09:00",
-     "by": "sedaily.com"
     }
    ]
   },
@@ -221,8 +221,14 @@
  "moto": [
   {
    "name": "외국인 오토바",
-   "count": 3,
+   "count": 4,
    "items": [
+    {
+     "title": "외국인 오토바이 불법배달 1000명 넘게 적발…작년 20배",
+     "link": "https://biz.heraldcorp.com/article/10954469?ref=naver",
+     "t": "2026-11-30T21:45:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
     {
      "title": "법무부, '외국인 오토바이 불법 배달' 수사 강화",
      "link": "https://www.ytn.co.kr/_ln/0103_202611301748361040",

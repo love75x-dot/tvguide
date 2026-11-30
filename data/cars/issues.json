@@ -1,45 +1,81 @@
 {
- "updated": "2026-11-30T23:08:40.525192+09:00",
+ "updated": "2026-12-01T00:08:43.231351+09:00",
  "car": [
   {
    "name": "현대차",
-   "count": 63,
+   "count": 65,
    "items": [
+    {
+     "title": "현대차·기아 모바일로봇 '모베드' 산업현장 투입",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074003",
+     "t": "2026-12-01T00:04:00+09:00",
+     "by": "ksilbo.co.kr"
+    },
+    {
+     "title": "현대차·기아 '모베드', 산업 현장 실전 배치 시작",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2498996",
+     "t": "2026-11-30T23:57:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
+    {
+     "title": "\"드디어 실제 현장 달린다\"… 방사성폐기물 시설 첫 출근한 현대차·기...",
+     "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=92914",
+     "t": "2026-11-30T23:52:00+09:00",
+     "by": "woodkorea.co.kr"
+    },
+    {
+     "title": "현대차, 전북대병원과 의료지원·피지컬 AI 연구협력 추진",
+     "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51036",
+     "t": "2026-11-30T23:34:00+09:00",
+     "by": "smarttimes.co.kr"
+    },
     {
      "title": "FSD가 바꿀 자동차의 미래…정부와 현대차, 머뭇거릴 시간 없다",
      "link": "http://kor.theasian.asia/archives/423811",
      "t": "2026-11-30T22:28:00+09:00",
      "by": "kor.theasian.asia"
+    }
+   ]
+  },
+  {
+   "name": "자율주행",
+   "count": 41,
+   "items": [
+    {
+     "title": "광주 도심 누비는 자율주행 차 120대…전국 첫 ‘도시 전체’ 실증",
+     "link": "https://www.joongang.co.kr/article/25483383",
+     "t": "2026-12-01T00:17:00+09:00",
+     "by": "joongang.co.kr"
     },
     {
-     "title": "현대차 개발 모바일 로봇, 방사성폐기물 시설 투입",
-     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=587971",
-     "t": "2026-11-30T21:42:00+09:00",
-     "by": "ulsanpress.net"
+     "title": "국토부, 광주 자율주행 실증도시 '1호 차량' 투입",
+     "link": "https://www.klnews.co.kr/news/articleView.html?idxno=323812",
+     "t": "2026-11-30T22:36:00+09:00",
+     "by": "klnews.co.kr"
     },
     {
-     "title": "현대차·기아 로봇 '모베드' 1호, 방사성폐기물 시설 누빈다",
-     "link": "http://www.ujeil.com/news/articleView.html?idxno=396145",
-     "t": "2026-11-30T21:28:00+09:00",
-     "by": "ujeil.com"
+     "title": "[포토] 민형배 특별시장, 자율주행 실증 1호차 점검…광주 도심 실증 본...",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025305",
+     "t": "2026-11-30T21:40:00+09:00",
+     "by": "m-i.kr"
     },
     {
-     "title": "[EBN 오늘(30일) 이슈 종합] 현대차·기아, '이동형 충전 기술' 특허 출원...",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733503",
-     "t": "2026-11-30T21:00:00+09:00",
-     "by": "ebn.co.kr"
+     "title": "' 자율주행 실증도시' 광주, 첫 실증차량 운행 시작",
+     "link": "https://www.ikbc.co.kr/article/view/kbc202611300081",
+     "t": "2026-11-30T21:13:00+09:00",
+     "by": "ikbc.co.kr"
     },
     {
-     "title": "[비즈투데이] 현대차·기아 모베드 양산 1호 제품 인도",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545466",
-     "t": "2026-11-30T20:14:00+09:00",
-     "by": "obsnews.co.kr"
+     "title": "국내최초 광주 자율주행 1호차 운행",
+     "link": "https://biz.heraldcorp.com/article/10954456?ref=naver",
+     "t": "2026-11-30T21:12:00+09:00",
+     "by": "biz.heraldcorp.com"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 50,
+   "count": 49,
    "items": [
     {
      "title": "[기자수첩] 전기차 생산 세액공제가 해결해 줄 수 없는 현대 차의 과제",
@@ -74,44 +110,8 @@
    ]
   },
   {
-   "name": "자율주행",
-   "count": 41,
-   "items": [
-    {
-     "title": "국토부, 광주 자율주행 실증도시 '1호 차량' 투입",
-     "link": "https://www.klnews.co.kr/news/articleView.html?idxno=323812",
-     "t": "2026-11-30T22:36:00+09:00",
-     "by": "klnews.co.kr"
-    },
-    {
-     "title": "[포토] 민형배 특별시장, 자율주행 실증 1호차 점검…광주 도심 실증 본...",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025305",
-     "t": "2026-11-30T21:40:00+09:00",
-     "by": "m-i.kr"
-    },
-    {
-     "title": "' 자율주행 실증도시' 광주, 첫 실증차량 운행 시작",
-     "link": "https://www.ikbc.co.kr/article/view/kbc202611300081",
-     "t": "2026-11-30T21:13:00+09:00",
-     "by": "ikbc.co.kr"
-    },
-    {
-     "title": "국내최초 광주 자율주행 1호차 운행",
-     "link": "https://biz.heraldcorp.com/article/10954456?ref=naver",
-     "t": "2026-11-30T21:12:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "지역도 무인차 시대…도심 자율주행 실증 시작",
-     "link": "https://ysmbc.co.kr/NewsArticle/1548064",
-     "t": "2026-11-30T21:02:00+09:00",
-     "by": "ysmbc.co.kr"
-    }
-   ]
-  },
-  {
    "name": "로봇",
-   "count": 38,
+   "count": 36,
    "items": [
     {
      "title": "원자력환경공단, 첨단 로봇으로 방폐물 관리 무인화 추진",
@@ -142,6 +142,42 @@
      "link": "https://www.tbc.co.kr/news/view?pno=20261130160349AE09352&id=213964",
      "t": "2026-11-30T21:10:00+09:00",
      "by": "tbc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "반덤핑 관세",
+   "count": 8,
+   "items": [
+    {
+     "title": "中, 한국 등 4개국산 PPS 반덤핑 관세 5년 연장…韓 기업 최대 46.8%",
+     "link": "https://www.fnnews.com/news/202611302342009704",
+     "t": "2026-11-30T23:44:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "중국, 한·미·일 등 4개국 PPS 반덤핑 관세 5년 연장",
+     "link": "https://www.news1.kr/world/northeast-asia/6371146",
+     "t": "2026-11-30T23:33:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "中, 한국 등 4개국산 PPS 반덤핑 관세 5년 연장…韓 최대 46.8%",
+     "link": "https://www.newsis.com/view/NISX20261130_0003889616",
+     "t": "2026-11-30T22:29:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "中, 韓 PPS에 반덤핑 관세 5년 연장…최대 46.8%",
+     "link": "https://www.sedaily.com/article/20120942?ref=naver",
+     "t": "2026-11-30T21:50:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "중국, 한미일 생산 PPS에 반덤핑 관세 5년 연장",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726523&ref=A",
+     "t": "2026-11-30T21:50:00+09:00",
+     "by": "kbs.co.kr"
     }
    ]
   },
@@ -178,42 +214,6 @@
      "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=456846",
      "t": "2026-11-30T16:56:00+09:00",
      "by": "goodmorningcc.com"
-    }
-   ]
-  },
-  {
-   "name": "상용화",
-   "count": 13,
-   "items": [
-    {
-     "title": "SKT, 12월 1일 5G SA 상용화…1만명 대상 혼잡 시간대 품질 시험",
-     "link": "https://sateconomy.co.kr/news/view/1065611817461513",
-     "t": "2026-11-30T20:26:00+09:00",
-     "by": "sateconomy.co.kr"
-    },
-    {
-     "title": "SK텔레콤, 12월 1일 5G 단독모드 상용화…통신 3사 전국 서비스 체제",
-     "link": "https://www.todayeconomic.com/news/article.html?no=33053",
-     "t": "2026-11-30T18:22:00+09:00",
-     "by": "todayeconomic.com"
-    },
-    {
-     "title": "한국형 로보택시 시동…2.2조 인프라 투자, 상용화 과제는",
-     "link": "https://news.mtn.co.kr/article/2026113016200885328",
-     "t": "2026-11-30T17:46:00+09:00",
-     "by": "mtn.co.kr"
-    },
-    {
-     "title": "SKT, '5G 단독모드' 상용화…\"산업 특화 네트워크 서비스 기반 마련\"",
-     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134426",
-     "t": "2026-11-30T17:34:00+09:00",
-     "by": "efnews.co.kr"
-    },
-    {
-     "title": "SKT, 5G SA 상용화로 새 먹거리 찾는다…“제조 AX·피지컬 AI 로 산업현...",
-     "link": "https://www.ceoscoredaily.com/page/view/2026113016080549399",
-     "t": "2026-11-30T17:08:00+09:00",
-     "by": "ceoscoredaily.com"
     }
    ]
   }

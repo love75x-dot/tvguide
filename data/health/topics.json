@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:08:40.525192+09:00",
+ "updated": "2026-12-01T00:08:43.231351+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -46,12 +46,18 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 21,
+   "count": 22,
    "angles": [
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "독감 인 줄 알았는데, 한 달 만에 사망… 사인은 ‘췌장암’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/30/2026113001830.html",
+     "t": "2026-12-01T00:02:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "빠른 독감 , 소아청소년 '장기 유행' 고령층 '입원 급증'",
      "link": "https://www.g-enews.com/view.php?ud=202611301547048998b065b72042_1",
@@ -75,12 +81,6 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=848866",
      "t": "2026-11-29T16:18:00+09:00",
      "by": "jemin.com"
-    },
-    {
-     "title": "제주 독감 의심 일주일 새 18.6% 증가",
-     "link": "https://www.jejumaeil.net/news/articleView.html?idxno=407221",
-     "t": "2026-11-29T14:58:00+09:00",
-     "by": "jejumaeil.net"
     }
    ]
   },
@@ -168,6 +168,47 @@
    ]
   },
   {
+   "name": "폐렴",
+   "kind": "질환·증상",
+   "count": 14,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "한림대동탄성심병원 \"고령 폐렴 입원환자 절반이 80세 이상…사망 위험...",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=730015",
+     "t": "2026-11-30T23:56:00+09:00",
+     "by": "cstimes.com"
+    },
+    {
+     "title": "나이 앞자리 ‘8’ 바뀌면 치명타 … 폐렴 입원 땐 사망 위험 2.5배 뛴다",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050395.html",
+     "t": "2026-11-30T20:46:00+09:00",
+     "by": "biz.newdaily.co.kr"
+    },
+    {
+     "title": "고령 폐렴 입원환자 절반이 80세 이상…사망 위험 2.47배",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=422983",
+     "t": "2026-11-30T19:38:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "80세 넘으면 폐렴 사망 위험 2.47배…초고령층 맞춤 진료 절실",
+     "link": "https://www.news1.kr/bio/welfare-medical/6370956",
+     "t": "2026-11-30T17:16:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "\"RSV, 독감보다 중증 폐렴·사망률 높아…국가필수 예방 접종 지정해야\"",
+     "link": "https://www.mt.co.kr/thebio/2026/11/30/2026113016203369543",
+     "t": "2026-11-30T16:32:00+09:00",
+     "by": "mt.co.kr"
+    }
+   ]
+  },
+  {
    "name": "대장암",
    "kind": "질환·증상",
    "count": 13,
@@ -202,47 +243,6 @@
      "link": "https://www.rapportian.com/news/articleView.html?idxno=243054",
      "t": "2026-11-30T14:14:00+09:00",
      "by": "rapportian.com"
-    }
-   ]
-  },
-  {
-   "name": "폐렴",
-   "kind": "질환·증상",
-   "count": 13,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "나이 앞자리 ‘8’ 바뀌면 치명타 … 폐렴 입원 땐 사망 위험 2.5배 뛴다",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050395.html",
-     "t": "2026-11-30T20:46:00+09:00",
-     "by": "biz.newdaily.co.kr"
-    },
-    {
-     "title": "고령 폐렴 입원환자 절반이 80세 이상…사망 위험 2.47배",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=422983",
-     "t": "2026-11-30T19:38:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "80세 넘으면 폐렴 사망 위험 2.47배…초고령층 맞춤 진료 절실",
-     "link": "https://www.news1.kr/bio/welfare-medical/6370956",
-     "t": "2026-11-30T17:16:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "\"RSV, 독감보다 중증 폐렴·사망률 높아…국가필수 예방 접종 지정해야\"",
-     "link": "https://www.mt.co.kr/thebio/2026/11/30/2026113016203369543",
-     "t": "2026-11-30T16:32:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "폐렴 입원 고령환자 절반이 80세 이상…초고령층 사망 위험 2.47배",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215105",
-     "t": "2026-11-30T15:17:00+09:00",
-     "by": "thefirstmedia.net"
     }
    ]
   },

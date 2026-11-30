@@ -1,29 +1,19 @@
 {
- "updated": "2026-11-30T23:08:40.525192+09:00",
+ "updated": "2026-12-01T00:08:43.231351+09:00",
  "hot": [
   {
    "name": "캐스퍼",
    "count": 3,
    "prev": 2,
-   "rise": 4,
+   "rise": -34,
    "moto": false,
    "why": []
-  },
-  {
-   "name": "할리데이비슨",
-   "count": 3,
-   "prev": 4,
-   "rise": 21,
-   "moto": true,
-   "why": [
-    "출시"
-   ]
   },
   {
    "name": "모델 3",
    "count": 2,
    "prev": 0,
-   "rise": 15,
+   "rise": -25,
    "moto": false,
    "why": [
     "리콜"
@@ -32,8 +22,8 @@
   {
    "name": "아반떼",
    "count": 2,
-   "prev": 1,
-   "rise": 1,
+   "prev": 0,
+   "rise": -34,
    "moto": false,
    "why": [
     "중고차 시세"
@@ -43,15 +33,15 @@
    "name": "쏘나타",
    "count": 2,
    "prev": 1,
-   "rise": 5,
+   "rise": -30,
    "moto": false,
    "why": []
   },
   {
    "name": "코나",
    "count": 2,
-   "prev": 1,
-   "rise": -1,
+   "prev": 0,
+   "rise": -34,
    "moto": false,
    "why": []
   },
@@ -59,23 +49,33 @@
    "name": "K5",
    "count": 2,
    "prev": 0,
-   "rise": 4,
+   "rise": -29,
    "moto": false,
    "why": []
   },
   {
    "name": "스포티지",
    "count": 2,
-   "prev": 1,
-   "rise": 2,
+   "prev": 0,
+   "rise": -32,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "할리데이비슨",
+   "count": 2,
+   "prev": 5,
+   "rise": -23,
+   "moto": true,
+   "why": [
+    "출시"
+   ]
   },
   {
    "name": "그랜저",
    "count": 1,
    "prev": 2,
-   "rise": 10,
+   "rise": -28,
    "moto": false,
    "why": []
   },
@@ -83,7 +83,7 @@
    "name": "EV5",
    "count": 1,
    "prev": 0,
-   "rise": 2,
+   "rise": -37,
    "moto": false,
    "why": []
   }

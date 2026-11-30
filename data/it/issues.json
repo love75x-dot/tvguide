@@ -1,118 +1,94 @@
 {
- "updated": "2026-11-30T15:10:48.599075+09:00",
+ "updated": "2026-11-30T16:08:33.880979+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 37,
+   "count": 45,
    "items": [
     {
-     "title": "KT스카이라이프 해킹 …고객 휴대전화번호·관리번호 7만여 건 유출",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209852",
-     "t": "2026-11-30T15:10:00+09:00",
-     "by": "dailysecu.com"
+     "title": "금융투자협회에도 해킹 시도…16명 정보 유출",
+     "link": "https://view.asiae.co.kr/article/2026113016081381649",
+     "t": "2026-11-30T16:08:00+09:00",
+     "by": "view.asiae.co.kr"
     },
     {
-     "title": "거래소 이어 금투협도 해킹 …\"피해 여부·규모 확인 중\"",
-     "link": "https://www.sidae.com/article/2026113014494577969",
-     "t": "2026-11-30T15:04:00+09:00",
-     "by": "sidae.com"
+     "title": "상장사 공시망도 해킹 표적...한국거래소 공시담당자 138명 개인정보 유...",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=329088",
+     "t": "2026-11-30T16:06:00+09:00",
+     "by": "thepublic.kr"
     },
     {
-     "title": "대구·경북 대학 잇단 해킹 …계명대도 2만여명 개인정보 유출",
-     "link": "https://www.kbsm.net/news/view.php?idx=543947",
-     "t": "2026-11-30T15:04:00+09:00",
-     "by": "kbsm.net"
+     "title": "거래소 이어 금투협도 해킹 …16명 개인정보 유출",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102292",
+     "t": "2026-11-30T16:06:00+09:00",
+     "by": "newsian.co.kr"
     },
     {
-     "title": "금융투자협회에도 해킹 시도 확인…피해 여부 점검",
-     "link": "https://biz.sbs.co.kr/article_hub/20000349763?division=NAVER",
-     "t": "2026-11-30T15:04:00+09:00",
-     "by": "biz.sbs.co.kr"
+     "title": "신한은행 베트남 법인서 해킹 시도…인터넷·모바일뱅킹 한때 먹통",
+     "link": "https://www.newsis.com/view/NISX20261130_0003889225",
+     "t": "2026-11-30T16:06:00+09:00",
+     "by": "newsis.com"
     },
     {
-     "title": "AI가 해킹 막고 난치병 치료도 돕는다…아마존 CTO의 미래 전망",
-     "link": "https://www.news1.kr/it-science/security-hacking/6370605",
-     "t": "2026-11-30T15:04:00+09:00",
-     "by": "news1.kr"
+     "title": "거래소 이어 금융투자협회도 해킹 …16명 개인정보 유출 (종합)",
+     "link": "https://www.newsis.com/view/NISX20261130_0003889233",
+     "t": "2026-11-30T16:04:00+09:00",
+     "by": "newsis.com"
     }
    ]
   },
   {
-   "name": "유출",
-   "count": 32,
+   "name": "보안",
+   "count": 22,
    "items": [
     {
-     "title": "KT스카이라이프 해킹 …고객 휴대전화번호·관리번호 7만여 건 유출",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209852",
-     "t": "2026-11-30T15:10:00+09:00",
-     "by": "dailysecu.com"
+     "title": "시큐어로그, 보안 감사·점검 자동화 특허 2건 취득…AI 기반 보안 컨설...",
+     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=203822",
+     "t": "2026-11-30T16:10:00+09:00",
+     "by": "thevaluenews.co.kr"
     },
     {
-     "title": "대구·경북 대학 잇단 해킹 …계명대도 2만여명 개인정보 유출",
-     "link": "https://www.kbsm.net/news/view.php?idx=543947",
-     "t": "2026-11-30T15:04:00+09:00",
-     "by": "kbsm.net"
+     "title": "\" 취약점 공개 전에 AI로 해킹 … 보안 경보 신속 대응 중요해져\"",
+     "link": "https://www.mk.co.kr/article/12221771",
+     "t": "2026-11-30T16:02:00+09:00",
+     "by": "mk.co.kr"
     },
     {
-     "title": "금융정보업체 에프앤가이드, 개인정보 유출…\"외부 비정상 접근\"",
-     "link": "https://www.news1.kr/finance/general-stock/6370612",
-     "t": "2026-11-30T14:56:00+09:00",
-     "by": "news1.kr"
+     "title": "[이상직 변호사의 생성과 소멸] 〈33〉AI시대 보안 (중):'점검표 보안 '의...",
+     "link": "https://www.etnews.com/20261130000054",
+     "t": "2026-11-30T16:01:00+09:00",
+     "by": "etnews.com"
     },
     {
-     "title": "KT스카이라이프도 개인정보 털렸다…이름·주소 등 7만여건 유출",
-     "link": "https://www.dt.co.kr/article/12098003?ref=naver",
-     "t": "2026-11-30T14:47:00+09:00",
-     "by": "dt.co.kr"
+     "title": "[AWS 리인벤트 2026] AWS가 AI 보안에서 다른 길 걷는 이유",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=758914",
+     "t": "2026-11-30T15:58:00+09:00",
+     "by": "econovill.com"
     },
     {
-     "title": "'매출 10% 과징금' 몽둥이에도 안 잡히는 개인정보 유출",
-     "link": "https://www.asiatime.co.kr/article/20261130500326",
-     "t": "2026-11-30T14:46:00+09:00",
-     "by": "asiatime.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "증안펀드",
-   "count": 20,
-   "items": [
-    {
-     "title": "코스피 5,150 뚫었다…18년 만에 가동된 증안펀드",
-     "link": "http://coinreaders.com/274491",
-     "t": "2026-11-30T14:58:00+09:00",
-     "by": "coinreaders.com"
-    },
-    {
-     "title": "증안펀드 30일 출자금 납입 시작…금융권 '실탄' 채운다",
-     "link": "http://www.newskr.kr/news/articleView.html?idxno=108405",
-     "t": "2026-11-30T14:08:00+09:00",
-     "by": "newskr.kr"
-    },
-    {
-     "title": "5대 금융·산은·협회 긴급 소집···증안펀드 '실탄' 투입 시점 촉각",
-     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261760",
-     "t": "2026-11-30T13:54:00+09:00",
-     "by": "womaneconomy.co.kr"
-    },
-    {
-     "title": "증안펀드, 금융사 추가 출자로 확대...10.7조 납입 개시",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025012",
-     "t": "2026-11-30T13:50:00+09:00",
-     "by": "m-i.kr"
-    },
-    {
-     "title": "증안펀드 10.7조원 납입 개시·규모 확대도 추진",
-     "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255486",
-     "t": "2026-11-30T13:30:00+09:00",
-     "by": "nextdaily.co.kr"
+     "title": "민경희 서울시의원 “관광 AI 챗봇 보안 취약성 드러나… 시민·관광객...",
+     "link": "https://www.seoul.co.kr/news/publicnews/local_govern/smc_movement/2026/11/30/20261130500260?wlog_tag3=naver",
+     "t": "2026-11-30T15:58:00+09:00",
+     "by": "seoul.co.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 24,
+   "count": 22,
    "items": [
+    {
+     "title": "반도체 온기 확산 언제쯤...소비 코로나 이후 '최악'",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611300130&t=NN",
+     "t": "2026-11-30T15:36:00+09:00",
+     "by": "wowtv.co.kr"
+    },
+    {
+     "title": "10월 생산·소비·투자 ‘트리플 감소’…“반도체·車 기저효과, AI 회...",
+     "link": "https://biz.heraldcorp.com/article/10954165?ref=naver",
+     "t": "2026-11-30T15:16:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
     {
      "title": "알바레즈앤마살 첫 한국 부실 경보 발령 \" 반도체 호황 뒤 기업 519곳 흔...",
      "link": "https://www.econovill.com/news/articleView.html?idxno=758895",
@@ -130,61 +106,31 @@
      "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425413",
      "t": "2026-11-30T15:00:00+09:00",
      "by": "sisajournal-e.com"
-    },
-    {
-     "title": "윤진식 무협 회장 “ 반도체 이을 성장동력 발굴…포스트 1조달러 대응”",
-     "link": "https://www.dt.co.kr/article/12097906?ref=naver",
-     "t": "2026-11-30T15:00:00+09:00",
-     "by": "dt.co.kr"
-    },
-    {
-     "title": "\" 반도체 이을 성장동력 찾아야\"…수출 1조달러 시대 韓무역 새판 짠다",
-     "link": "https://www.fnnews.com/news/202611300808056424",
-     "t": "2026-11-30T15:00:00+09:00",
-     "by": "fnnews.com"
-    }
-   ]
-  },
-  {
-   "name": "방미통위 방송대상",
-   "count": 11,
-   "items": [
-    {
-     "title": "방미통위 방송대상, JTBC '김부장 이야기'",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545411",
-     "t": "2026-11-30T13:58:00+09:00",
-     "by": "obsnews.co.kr"
-    },
-    {
-     "title": "'김 부장 이야기' 방미통위 방송대상 대상",
-     "link": "https://view.asiae.co.kr/article/2026113013305802598",
-     "t": "2026-11-30T13:30:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "JTBC '김부장 이야기', 2026 방미통위 방송대상 대상 수상 (종합) [K현장...",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=61555",
-     "t": "2026-11-30T12:50:00+09:00",
-     "by": "starnewsk.com"
-    },
-    {
-     "title": "2026 방미통위 방송대상에 JTBC '김부장'",
-     "link": "https://zdnet.co.kr/view/?no=20261130113621",
-     "t": "2026-11-30T12:01:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "\"평범한 가장의 초상 울렸다\"…올해 방미통위 방송대상에 JTBC '김부장' ...",
-     "link": "https://www.newsis.com/view/NISX20261130_0003888361",
-     "t": "2026-11-30T12:00:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
   {
    "name": "토스뱅크 누적",
-   "count": 10,
+   "count": 9,
    "items": [
+    {
+     "title": "토스뱅크, 3분기 누적 순익 992억원…전년동기比 21.8%↑",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888704",
+     "t": "2026-11-30T16:04:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
+    {
+     "title": "토스뱅크, 3분기 누적 순이익 992억원…전년 실적 넘었다",
+     "link": "https://view.asiae.co.kr/article/2026113016002488421",
+     "t": "2026-11-30T16:00:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "토스뱅크, 3분기 누적 순익 992억원...\"역대 최대\"",
+     "link": "https://www.fnnews.com/news/202611301140328595",
+     "t": "2026-11-30T15:57:00+09:00",
+     "by": "fnnews.com"
+    },
     {
      "title": "토스뱅크 3분기 누적 순익 992억…전년比 21.8%↑",
      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102286",
@@ -196,24 +142,78 @@
      "link": "https://www.joongangenews.com/news/articleView.html?idxno=567539",
      "t": "2026-11-30T14:52:00+09:00",
      "by": "joongangenews.com"
+    }
+   ]
+  },
+  {
+   "name": "투자",
+   "count": 15,
+   "items": [
+    {
+     "title": "생산·소비·투자 '트리플 감소'…고금리까지 겹친 경기 불안",
+     "link": "https://www.idaegu.com/news/articleView.html?idxno=667382",
+     "t": "2026-11-30T15:50:00+09:00",
+     "by": "idaegu.com"
     },
     {
-     "title": "토스뱅크, 3분기 누적 순익 992억원…전년比 21.8%↑",
-     "link": "http://www.metroseoul.co.kr/article/20261130500306",
-     "t": "2026-11-30T14:02:00+09:00",
-     "by": "metroseoul.co.kr"
+     "title": "쿠팡 과징금에 한미 시각차…“처벌과 보안 투자 사이 균형 찾아야”",
+     "link": "https://www.dailian.co.kr/news/view/1721392/?sc=Naver",
+     "t": "2026-11-30T15:36:00+09:00",
+     "by": "dailian.co.kr"
     },
     {
-     "title": "토스뱅크, 3분기 누적 순이익 992억... 전년 대비 22% 증가",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025018",
-     "t": "2026-11-30T13:56:00+09:00",
-     "by": "m-i.kr"
+     "title": "금융권도 데이터 주권 강화…유럽·아시아 은행, 자체 데이터센터 투자...",
+     "link": "https://news.appstory.co.kr/daily19734",
+     "t": "2026-11-30T15:32:00+09:00",
+     "by": "appstory.co.kr"
     },
     {
-     "title": "토스뱅크, 누적 순익 1000억 목전",
-     "link": "https://dealsite.co.kr/articles/173748",
-     "t": "2026-11-30T13:44:00+09:00",
-     "by": "dealsite.co.kr"
+     "title": "10월 생산·소비·투자 ‘트리플 감소’…“반도체·車 기저효과, AI 회...",
+     "link": "https://biz.heraldcorp.com/article/10954165?ref=naver",
+     "t": "2026-11-30T15:16:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "“투자 경험 더 나아져야” 한국투자신탁운용이 투자 앱 만든 이유",
+     "link": "https://ditoday.com/%ed%88%ac%ec%9e%90-%ea%b2%bd%ed%97%98-%eb%8d%94-%eb%82%98%ec%95%84%ec%a0%b8%ec%95%bc-%ed%95%9c%ea%b5%ad%ed%88%ac%ec%9e%90%ec%8b%a0%ed%83%81%ec%9a%b4%ec%9a%a9%ec%9d%b4-%ed%88%ac/",
+     "t": "2026-11-30T14:46:00+09:00",
+     "by": "ditoday.com"
+    }
+   ]
+  },
+  {
+   "name": "넥슨",
+   "count": 15,
+   "items": [
+    {
+     "title": "넥슨 ‘템빨: 오버기어드’, 출시 사흘 만에 구글플레이 매출 1위",
+     "link": "https://www.kmib.co.kr/article/20261130500767",
+     "t": "2026-11-30T16:03:00+09:00",
+     "by": "kmib.co.kr"
+    },
+    {
+     "title": "넥슨, 넥슨 리플레이 IP 개방 확대···'랩 트랙' 신설",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161040",
+     "t": "2026-11-30T15:52:00+09:00",
+     "by": "smartbizn.com"
+    },
+    {
+     "title": "넥슨 동시 출시 작 '템빨'·'아주르'…초반 흥행 양상은 달라",
+     "link": "https://www.yna.co.kr/view/AKR20261130114600017?input=1195m",
+     "t": "2026-11-30T15:45:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "사전예약 30만 '일랜시아 모바일'…넥슨 '프로젝트 리플레이' 첫 성공 사...",
+     "link": "http://game.dailyesports.com/view.php?ud=20261130154118685121ad998911_26",
+     "t": "2026-11-30T15:45:00+09:00",
+     "by": "game.dailyesports.com"
+    },
+    {
+     "title": "역대 실적 경신한 넥슨, 신작 '삼각편대'로 4분기 한 단계 더 도약한다",
+     "link": "https://www.gameshot.net/common/con_view.php?code=GA6b0d14b776bb8",
+     "t": "2026-11-30T15:24:00+09:00",
+     "by": "gameshot.net"
     }
    ]
   }

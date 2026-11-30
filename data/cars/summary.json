@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-30T15:10:48.599075+09:00",
+ "updated": "2026-11-30T16:08:33.880979+09:00",
  "hot": [
   {
    "name": "아반떼",
-   "count": 8,
+   "count": 6,
    "prev": 1,
    "rise": 1,
    "moto": false,
@@ -73,6 +73,14 @@
    "why": []
   },
   {
+   "name": "EV3",
+   "count": 1,
+   "prev": 1,
+   "rise": 6,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "S클래스",
    "count": 1,
    "prev": 0,
@@ -81,14 +89,6 @@
    "why": [
     "출시"
    ]
-  },
-  {
-   "name": "타스만",
-   "count": 1,
-   "prev": 1,
-   "rise": -7,
-   "moto": false,
-   "why": []
   }
  ],
  "calendar": [

@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30T15:10:48.599075+09:00",
+ "updated": "2026-11-30T16:08:33.880979+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 37,
+   "count": 35,
    "angles": [
     "부작용",
     "먹는 법",
@@ -47,7 +47,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 22,
+   "count": 21,
    "angles": [
     "에 좋은",
     "부작용"
@@ -86,56 +86,25 @@
    ]
   },
   {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 18,
-   "angles": [
-    "효능",
-    "부작용",
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "‘22kg 감량’ 이혜정, 10kg 요요 고백…“ 다이어트 진절머리 난다” [바...",
-     "link": "https://www.donga.com/news/Health/article/all/20261130/135113914/2",
-     "t": "2026-11-30T13:48:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "\"마운자로 주사 맞기 무서웠는데\"…美서 등장한 ' 다이어트 초콜릿'에 제...",
-     "link": "https://view.asiae.co.kr/article/2026113010361600078",
-     "t": "2026-11-30T10:38:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "\"마운자로 말고 월 25만원에 하루 한 조각\"…' 다이어트 초콜릿' 등장에...",
-     "link": "https://view.asiae.co.kr/article/2026113010361600078",
-     "t": "2026-11-30T10:38:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "비만치료제 다이어트, 근육까지 잃지 않으려면",
-     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34156",
-     "t": "2026-11-30T09:18:00+09:00",
-     "by": "jhealthmedia.joins.com"
-    },
-    {
-     "title": "심장 건강 챙기고, 다이어트 효과까지… 커피 ‘이렇게’ 마셔라",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702085.html",
-     "t": "2026-11-30T03:01:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 17,
+   "count": 19,
    "angles": [
     "부작용"
    ],
    "items": [
+    {
+     "title": "시린 발 녹이려다 화상 입을수도⋯당뇨 환자가 피해야 할 발 관리 습관...",
+     "link": "https://kormedi.com/?p=2915305",
+     "t": "2026-11-30T16:03:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "희귀·중증난치질환자 병원비 연평균 22만원 준다···중증 2형 당뇨 환...",
+     "link": "https://www.khan.co.kr/article/202611301518001",
+     "t": "2026-11-30T15:18:00+09:00",
+     "by": "khan.co.kr"
+    },
     {
      "title": "\"당뇨, 혈당관리 넘어 심혈관질환 등 동반질환 고려해야\"",
      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200317",
@@ -153,18 +122,49 @@
      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81219",
      "t": "2026-11-30T12:12:00+09:00",
      "by": "hitnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 18,
+   "angles": [
+    "먹는 법",
+    "효능",
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "\"마운자로 말고 이거 먹으면…\" 미국서 등장한 ' 다이어트 초콜릿'",
+     "link": "https://news.jtbc.co.kr/article/NB12330522?influxDiv=NAVER",
+     "t": "2026-11-30T15:45:00+09:00",
+     "by": "jtbc.co.kr"
     },
     {
-     "title": "희귀·난치질환 136만명 진료비 연 22만 원 줄어…중증 2형 당뇨는 418만...",
-     "link": "https://www.sedaily.com/article/20120467?ref=naver",
-     "t": "2026-11-30T12:02:00+09:00",
-     "by": "sedaily.com"
+     "title": "‘22kg 감량’ 이혜정, 10kg 요요 고백…“ 다이어트 진절머리 난다” [바...",
+     "link": "https://www.donga.com/news/Health/article/all/20261130/135113914/2",
+     "t": "2026-11-30T13:48:00+09:00",
+     "by": "donga.com"
     },
     {
-     "title": "희귀·중증난치질환 136만명 의료비 부담 낮춘다…당뇨 관리 기기 급여 적...",
-     "link": "https://www.etnews.com/20261130000185",
-     "t": "2026-11-30T12:01:00+09:00",
-     "by": "etnews.com"
+     "title": "\"다이어트는 나 자신과의 싸움? '나 자신' 절대 못 이겨\" 아구통 교수 사...",
+     "link": "https://www.ytn.co.kr/_ln/0103_202611301312423570",
+     "t": "2026-11-30T13:12:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "\"마운자로 주사 맞기 무서웠는데\"…美서 등장한 ' 다이어트 초콜릿'에 제...",
+     "link": "https://view.asiae.co.kr/article/2026113010361600078",
+     "t": "2026-11-30T10:38:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "\"마운자로 말고 월 25만원에 하루 한 조각\"…' 다이어트 초콜릿' 등장에...",
+     "link": "https://view.asiae.co.kr/article/2026113010361600078",
+     "t": "2026-11-30T10:38:00+09:00",
+     "by": "view.asiae.co.kr"
     }
    ]
   },
@@ -285,49 +285,17 @@
    ]
   },
   {
-   "name": "단백질",
+   "name": "콜라겐",
    "kind": "영양제",
    "count": 10,
    "angles": [],
    "items": [
     {
-     "title": "“소식해야 젊어진다는데”…적게 안 먹어도 몸속 ‘이 단백질’ 억제하...",
-     "link": "https://kormedi.com/?p=2914983",
-     "t": "2026-11-30T12:03:00+09:00",
-     "by": "kormedi.com"
+     "title": "LG생활건강 생활정원, \"잠들기 전 생기 한 포\" '플라셀 나이트 콜라겐' ...",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363436",
+     "t": "2026-11-30T15:58:00+09:00",
+     "by": "biztribune.co.kr"
     },
-    {
-     "title": "커지는 단백질 시장, 주목받는 농산물 소재",
-     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72322",
-     "t": "2026-11-30T11:00:00+09:00",
-     "by": "youngnong.co.kr"
-    },
-    {
-     "title": "[바이오유럽] 킴셀앤진 “빅파마 주목한 염증 유발 단백질 리지스틴…4...",
-     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=335876",
-     "t": "2026-11-30T06:02:00+09:00",
-     "by": "yakup.com"
-    },
-    {
-     "title": "“단백질 풍부하고 지방은 적어” 11kg 뺀 신봉선이 먹는 ‘소고기 요리...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112701866.html",
-     "t": "2026-11-30T02:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "감기 걸리면 천식 악화되는 이유 규명…핵심 단백질 G-CSF 주목",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628302",
-     "t": "2026-11-29T14:40:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "콜라겐",
-   "kind": "영양제",
-   "count": 9,
-   "angles": [],
-   "items": [
     {
      "title": "LG생활건강, '플라셀 나이트 콜라겐'…이디야커피, 국립중앙박물관 특화...",
      "link": "https://www.newspost.kr/news/articleView.html?idxno=227906",
@@ -351,23 +319,61 @@
      "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133324",
      "t": "2026-11-30T10:52:00+09:00",
      "by": "dailysmart.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 9,
+   "angles": [],
+   "items": [
+    {
+     "title": "“소식해야 젊어진다는데”…적게 안 먹어도 몸속 ‘이 단백질’ 억제하...",
+     "link": "https://kormedi.com/?p=2914983",
+     "t": "2026-11-30T12:03:00+09:00",
+     "by": "kormedi.com"
     },
     {
-     "title": "LG생활건강 '생활정원', 밤에 즐기는 액상 스틱 '플라셀 나이트 콜라겐...",
-     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=88615",
-     "t": "2026-11-30T10:30:00+09:00",
-     "by": "pointe.co.kr"
+     "title": "커지는 단백질 시장, 주목받는 농산물 소재",
+     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72322",
+     "t": "2026-11-30T11:00:00+09:00",
+     "by": "youngnong.co.kr"
+    },
+    {
+     "title": "[바이오유럽] 킴셀앤진 “빅파마 주목한 염증 유발 단백질 리지스틴…4...",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=335876",
+     "t": "2026-11-30T06:02:00+09:00",
+     "by": "yakup.com"
+    },
+    {
+     "title": "감기 걸리면 천식 악화되는 이유 규명…핵심 단백질 G-CSF 주목",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628302",
+     "t": "2026-11-29T14:40:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "AI로 설계한 인공 단백질, 결함 있는 인슐린 수용체 활성화해 혈당 낮춰",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628273",
+     "t": "2026-11-28T12:42:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },
   {
    "name": "폐렴",
    "kind": "질환·증상",
-   "count": 8,
+   "count": 9,
    "angles": [
     "부작용"
    ],
    "items": [
+    {
+     "title": "폐렴 입원 고령환자 절반이 80세 이상…초고령층 사망 위험 2.47배",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215105",
+     "t": "2026-11-30T15:17:00+09:00",
+     "by": "thefirstmedia.net"
+    },
     {
      "title": "폐렴 입원환자 절반이 80세 이상… 사망 위험도 2.47배",
      "link": "https://health.chosun.com/site/data/html_dir/2026/11/30/2026113001879.html",
@@ -391,12 +397,6 @@
      "link": "https://www.dailian.co.kr/news/view/1721300/?sc=Naver",
      "t": "2026-11-30T13:28:00+09:00",
      "by": "dailian.co.kr"
-    },
-    {
-     "title": "80세 넘은 초고령 폐렴…\"사망 위험 2배이상 ↑\"",
-     "link": "https://www.newsis.com/view/NISX20261130_0003888623",
-     "t": "2026-11-30T11:37:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
@@ -444,7 +444,7 @@
   {
    "name": "콜레스테롤",
    "kind": "질환·증상",
-   "count": 7,
+   "count": 6,
    "angles": [],
    "items": [
     {
@@ -480,6 +480,40 @@
    ]
   },
   {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "“출근길 커피로 때우고 점심은 5분 컷”⋯고혈압 부르는 최악의 루틴 ...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/11/30/20261130500244?wlog_tag3=naver",
+     "t": "2026-11-30T15:38:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "아침 거르면 고혈압 위험 12% 높아⋯밥 빨리 먹는 사람도 조심",
+     "link": "https://kormedi.com/?p=2915393",
+     "t": "2026-11-30T12:05:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "광주 광산구, 고혈압·당뇨병 관리 틀 바꾼다",
+     "link": "https://www.geconomy.co.kr/news/article.html?no=326211",
+     "t": "2026-11-28T16:36:00+09:00",
+     "by": "geconomy.co.kr"
+    },
+    {
+     "title": "임신 전 아빠가 먹은 항우울제…자녀 고혈압 위험 높인다?",
+     "link": "https://www.imaeil.com/page/view/2026112716565993562",
+     "t": "2026-11-27T16:59:00+09:00",
+     "by": "imaeil.com"
+    }
+   ]
+  },
+  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 4,
@@ -510,40 +544,6 @@
      "link": "https://www.joongang.co.kr/article/25482695",
      "t": "2026-11-28T00:35:00+09:00",
      "by": "joongang.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "일본선",
-   "kind": "기타",
-   "count": 4,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "'스시자로' 열풍인데…일본선 부작용 우려 '경계'",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545279",
-     "t": "2026-11-27T19:52:00+09:00",
-     "by": "obsnews.co.kr"
-    },
-    {
-     "title": "한국은 '스시자로' 열풍인데…일본선 부작용 속출에 '경고'",
-     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233322",
-     "t": "2026-11-27T16:47:00+09:00",
-     "by": "mbn.mk.co.kr"
-    },
-    {
-     "title": "한국은 '스시자로' 열풍 거세지만…일본선 부작용 '경계'",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867064&plink=ORI&cooper=NAVER",
-     "t": "2026-11-27T16:23:00+09:00",
-     "by": "sbs.co.kr"
-    },
-    {
-     "title": "한국인 '마운자로' 원정 구매 '열풍'…일본선 부작용 사례 속출 '비상'",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=731342",
-     "t": "2026-11-27T16:08:00+09:00",
-     "by": "hidomin.com"
     }
    ]
   },
@@ -587,10 +587,15 @@
    "kind": "식품·제철",
    "count": 4,
    "angles": [
-    "부작용",
-    "효능"
+    "부작용"
    ],
    "items": [
+    {
+     "title": "“출근길 커피로 때우고 점심은 5분 컷”⋯고혈압 부르는 최악의 루틴 ...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/11/30/20261130500244?wlog_tag3=naver",
+     "t": "2026-11-30T15:38:00+09:00",
+     "by": "seoul.co.kr"
+    },
     {
      "title": "과당에 망가지는 몸, 커피가 살려낼까?... \"당뇨병·지방간 위험 낮춰\"",
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70721",
@@ -602,12 +607,6 @@
      "link": "https://kormedi.com/?p=2915117",
      "t": "2026-11-30T10:06:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "심장 건강 챙기고, 다이어트 효과까지… 커피 ‘이렇게’ 마셔라",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702085.html",
-     "t": "2026-11-30T03:01:00+09:00",
-     "by": "health.chosun.com"
     },
     {
      "title": "하루 커피 1~2잔 마신 혈전 환자, 재발 위험 절반 이상 낮아",
@@ -711,34 +710,6 @@
    ]
   },
   {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "아침 거르면 고혈압 위험 12% 높아⋯밥 빨리 먹는 사람도 조심",
-     "link": "https://kormedi.com/?p=2915393",
-     "t": "2026-11-30T12:05:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "광주 광산구, 고혈압·당뇨병 관리 틀 바꾼다",
-     "link": "https://www.geconomy.co.kr/news/article.html?no=326211",
-     "t": "2026-11-28T16:36:00+09:00",
-     "by": "geconomy.co.kr"
-    },
-    {
-     "title": "임신 전 아빠가 먹은 항우울제…자녀 고혈압 위험 높인다?",
-     "link": "https://www.imaeil.com/page/view/2026112716565993562",
-     "t": "2026-11-27T16:59:00+09:00",
-     "by": "imaeil.com"
-    }
-   ]
-  },
-  {
    "name": "불면증",
    "kind": "질환·증상",
    "count": 3,
@@ -819,6 +790,34 @@
    ]
   },
   {
+   "name": "일본선",
+   "kind": "기타",
+   "count": 3,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "'스시자로' 열풍인데…일본선 부작용 우려 '경계'",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545279",
+     "t": "2026-11-27T19:52:00+09:00",
+     "by": "obsnews.co.kr"
+    },
+    {
+     "title": "한국은 '스시자로' 열풍인데…일본선 부작용 속출에 '경고'",
+     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233322",
+     "t": "2026-11-27T16:47:00+09:00",
+     "by": "mbn.mk.co.kr"
+    },
+    {
+     "title": "한국은 '스시자로' 열풍 거세지만…일본선 부작용 '경계'",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867064&plink=ORI&cooper=NAVER",
+     "t": "2026-11-27T16:23:00+09:00",
+     "by": "sbs.co.kr"
+    }
+   ]
+  },
+  {
    "name": "키위",
    "kind": "식품·제철",
    "count": 3,
@@ -844,6 +843,28 @@
      "link": "https://www.slist.kr/news/articleView.html?idxno=785499",
      "t": "2026-11-28T08:58:00+09:00",
      "by": "slist.kr"
+    }
+   ]
+  },
+  {
+   "name": "관절염",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "운동하다 무릎에서 ‘뚝’⋯통증 사라져도 방치하면 관절염 위험",
+     "link": "https://kormedi.com/?p=2915554",
+     "t": "2026-11-30T16:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "BTS RM도 겪은 발목 염좌…가벼운 부상도 방치하면 관절염 위험",
+     "link": "https://www.segye.com/newsView/20261130509290?OutUrl=naver",
+     "t": "2026-11-30T13:38:00+09:00",
+     "by": "segye.com"
     }
    ]
   },
@@ -913,28 +934,6 @@
    ]
   },
   {
-   "name": "마운자로",
-   "kind": "기타",
-   "count": 2,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "韓 '스시자로' 열풍 속에 日선 마운자로 부작용 주의보",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106624",
-     "t": "2026-11-27T16:18:00+09:00",
-     "by": "tjb.co.kr"
-    },
-    {
-     "title": "한국은 '스시자로' 열풍 거세지만…日선 마운자로 부작용 '경계'",
-     "link": "https://www.yna.co.kr/view/AKR20261127117000009?input=1195m",
-     "t": "2026-11-27T15:41:00+09:00",
-     "by": "yna.co.kr"
-    }
-   ]
-  },
-  {
    "name": "면역력",
    "kind": "질환·증상",
    "count": 2,
@@ -958,25 +957,22 @@
    ]
   },
   {
-   "name": "양배추",
-   "kind": "식품·제철",
+   "name": "비타민C",
+   "kind": "영양제",
    "count": 2,
-   "angles": [
-    "효능",
-    "부작용"
-   ],
+   "angles": [],
    "items": [
     {
-     "title": "혈당 관리, 무조건 덜 먹기보다 식단부터…키위·양배추·낫토 주목",
-     "link": "https://www.segye.com/newsView/20261128504260?OutUrl=naver",
-     "t": "2026-11-28T14:08:00+09:00",
-     "by": "segye.com"
+     "title": "목 아플 때 비타민C·얼큰 국물 챙겼는데…오히려 독이 될 수도",
+     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202611301556001&code=14",
+     "t": "2026-11-30T15:57:00+09:00",
+     "by": "lady.khan.co.kr"
     },
     {
-     "title": "겨울철 '혈당 관리' 주의보...키위·양배추·낫토 효과 인정",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=785499",
-     "t": "2026-11-28T08:58:00+09:00",
-     "by": "slist.kr"
+     "title": "신장암 환자, 녹즙·바나나·비타민C 너무 많이 먹지 마세요",
+     "link": "https://www.hankookilbo.com/news/article/A2026113008260003435?did=NA",
+     "t": "2026-11-30T11:31:00+09:00",
+     "by": "hankookilbo.com"
     }
    ]
   }

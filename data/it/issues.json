@@ -1,82 +1,124 @@
 {
- "updated": "2026-11-30T16:08:33.880979+09:00",
+ "updated": "2026-11-30T16:56:09.867033+09:00",
  "all": [
   {
-   "name": "해킹",
-   "count": 45,
+   "name": "개인정보 유출",
+   "count": 27,
    "items": [
     {
-     "title": "금융투자협회에도 해킹 시도…16명 정보 유출",
-     "link": "https://view.asiae.co.kr/article/2026113016081381649",
-     "t": "2026-11-30T16:08:00+09:00",
-     "by": "view.asiae.co.kr"
+     "title": "코인원도 개인정보 유출 가능성…고객센터 수탁업체 해킹",
+     "link": "https://biz.sbs.co.kr/article_hub/20000349807?division=NAVER",
+     "t": "2026-11-30T16:57:00+09:00",
+     "by": "biz.sbs.co.kr"
     },
     {
-     "title": "상장사 공시망도 해킹 표적...한국거래소 공시담당자 138명 개인정보 유...",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=329088",
-     "t": "2026-11-30T16:06:00+09:00",
-     "by": "thepublic.kr"
+     "title": "금융투자협회도 해킹 피해…16명 개인정보 유출",
+     "link": "https://www.fnnews.com/news/202611301650578146",
+     "t": "2026-11-30T16:52:00+09:00",
+     "by": "fnnews.com"
     },
     {
-     "title": "거래소 이어 금투협도 해킹 …16명 개인정보 유출",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102292",
-     "t": "2026-11-30T16:06:00+09:00",
-     "by": "newsian.co.kr"
+     "title": "거래소 이어 금투협도 'AI '활용한 해킹 에 당했다...16명 개인정보 유출",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=207077",
+     "t": "2026-11-30T16:50:00+09:00",
+     "by": "livebiz.today"
     },
     {
-     "title": "신한은행 베트남 법인서 해킹 시도…인터넷·모바일뱅킹 한때 먹통",
-     "link": "https://www.newsis.com/view/NISX20261130_0003889225",
-     "t": "2026-11-30T16:06:00+09:00",
-     "by": "newsis.com"
+     "title": "한국거래소도 해킹 피해…공시담당자 138명 개인정보 유출",
+     "link": "https://www.mediapen.com/news/view/1141220",
+     "t": "2026-11-30T16:42:00+09:00",
+     "by": "mediapen.com"
     },
     {
-     "title": "거래소 이어 금융투자협회도 해킹 …16명 개인정보 유출 (종합)",
-     "link": "https://www.newsis.com/view/NISX20261130_0003889233",
-     "t": "2026-11-30T16:04:00+09:00",
-     "by": "newsis.com"
+     "title": "한국거래소 이어 금융투자협회도 해킹 …회원사 16명 개인정보 유출",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726138&ref=A",
+     "t": "2026-11-30T16:41:00+09:00",
+     "by": "kbs.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "해킹",
+   "count": 51,
+   "items": [
+    {
+     "title": "코인원도 개인정보 유출 가능성…고객센터 수탁업체 해킹",
+     "link": "https://biz.sbs.co.kr/article_hub/20000349807?division=NAVER",
+     "t": "2026-11-30T16:57:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
+    {
+     "title": "금융투자협회도 해킹 피해…16명 개인정보 유출",
+     "link": "https://www.fnnews.com/news/202611301650578146",
+     "t": "2026-11-30T16:52:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "[특징주] 거래소까지 해킹 에 보안주 '들썩'…양자보안주도 상한가 행진",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9033",
+     "t": "2026-11-30T16:52:00+09:00",
+     "by": "moneystorm.kr"
+    },
+    {
+     "title": "\"대학마다 해킹 주의\" 대구·경북 대학, 잇단 해킹 에 속수무책",
+     "link": "https://www.news1.kr/local/daegu-gyeongbuk/6370886",
+     "t": "2026-11-30T16:50:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "거래소 이어 금투협도 'AI '활용한 해킹 에 당했다...16명 개인정보 유출",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=207077",
+     "t": "2026-11-30T16:50:00+09:00",
+     "by": "livebiz.today"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 22,
+   "count": 25,
    "items": [
     {
-     "title": "시큐어로그, 보안 감사·점검 자동화 특허 2건 취득…AI 기반 보안 컨설...",
-     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=203822",
-     "t": "2026-11-30T16:10:00+09:00",
-     "by": "thevaluenews.co.kr"
+     "title": "[한국의 CISO-권력지도] CEO 직속에 966억 투자…LG 보안 1위 홍관희의 '...",
+     "link": "https://www.bloter.net/news/articleView.html?idxno=680007",
+     "t": "2026-11-30T16:47:00+09:00",
+     "by": "bloter.net"
     },
     {
-     "title": "\" 취약점 공개 전에 AI로 해킹 … 보안 경보 신속 대응 중요해져\"",
-     "link": "https://www.mk.co.kr/article/12221771",
-     "t": "2026-11-30T16:02:00+09:00",
-     "by": "mk.co.kr"
+     "title": "금감원, 가상자산업계 보안 점검 강화…사고 땐 책임 추궁",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1732330",
+     "t": "2026-11-30T16:38:00+09:00",
+     "by": "ebn.co.kr"
     },
     {
-     "title": "[이상직 변호사의 생성과 소멸] 〈33〉AI시대 보안 (중):'점검표 보안 '의...",
-     "link": "https://www.etnews.com/20261130000054",
-     "t": "2026-11-30T16:01:00+09:00",
-     "by": "etnews.com"
+     "title": "비밀번호 바꿔도 무용지물?…계정 보안 위협하는 로그인 우회 경로",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719223",
+     "t": "2026-11-30T16:36:00+09:00",
+     "by": "digitaltoday.co.kr"
     },
     {
-     "title": "[AWS 리인벤트 2026] AWS가 AI 보안에서 다른 길 걷는 이유",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=758914",
-     "t": "2026-11-30T15:58:00+09:00",
-     "by": "econovill.com"
+     "title": "AI기반 사이버위협 공동 대응 등 ‘인천지역 사이버 보안 협의회’개최",
+     "link": "http://www.breaknews.com/1255219",
+     "t": "2026-11-30T16:34:00+09:00",
+     "by": "breaknews.com"
     },
     {
-     "title": "민경희 서울시의원 “관광 AI 챗봇 보안 취약성 드러나… 시민·관광객...",
-     "link": "https://www.seoul.co.kr/news/publicnews/local_govern/smc_movement/2026/11/30/20261130500260?wlog_tag3=naver",
-     "t": "2026-11-30T15:58:00+09:00",
-     "by": "seoul.co.kr"
+     "title": "SK쉴더스, 법무법인 동인과 사이버 보안 협력모델… 보안 기술 역량과 법률...",
+     "link": "https://www.updownnews.co.kr/news/articleView.html?idxno=319802",
+     "t": "2026-11-30T16:22:00+09:00",
+     "by": "updownnews.co.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 22,
+   "count": 18,
    "items": [
+    {
+     "title": "대구 반도체 기술개발 얼라이언스 공식 출범",
+     "link": "https://www.dkilbo.com/news/articleView.html?idxno=562676",
+     "t": "2026-11-30T16:50:00+09:00",
+     "by": "dkilbo.com"
+    },
     {
      "title": "반도체 온기 확산 언제쯤...소비 코로나 이후 '최악'",
      "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611300130&t=NN",
@@ -100,120 +142,78 @@
      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68696",
      "t": "2026-11-30T15:04:00+09:00",
      "by": "newsroad.co.kr"
-    },
-    {
-     "title": "韓 반도체 기판 3사, 올해만 1조원대 증설···AI 메모리 '훈풍' 지속",
-     "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425413",
-     "t": "2026-11-30T15:00:00+09:00",
-     "by": "sisajournal-e.com"
     }
    ]
   },
   {
-   "name": "토스뱅크 누적",
-   "count": 9,
+   "name": "엔키화이트햇 공모",
+   "count": 7,
    "items": [
     {
-     "title": "토스뱅크, 3분기 누적 순익 992억원…전년동기比 21.8%↑",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888704",
-     "t": "2026-11-30T16:04:00+09:00",
-     "by": "hansbiz.co.kr"
+     "title": "엔키화이트햇, 공모가 1만6500원 희망밴드 상단 확정...12월11일 상장",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509617",
+     "t": "2026-11-30T16:30:00+09:00",
+     "by": "pinpointnews.co.kr"
     },
     {
-     "title": "토스뱅크, 3분기 누적 순이익 992억원…전년 실적 넘었다",
-     "link": "https://view.asiae.co.kr/article/2026113016002488421",
-     "t": "2026-11-30T16:00:00+09:00",
-     "by": "view.asiae.co.kr"
+     "title": "엔키화이트햇, 공모가 상단 확정…기관 경쟁률 933.57대 1 기록",
+     "link": "https://www.news2day.co.kr/article/20261130500242",
+     "t": "2026-11-30T16:20:00+09:00",
+     "by": "news2day.co.kr"
     },
     {
-     "title": "토스뱅크, 3분기 누적 순익 992억원...\"역대 최대\"",
-     "link": "https://www.fnnews.com/news/202611301140328595",
-     "t": "2026-11-30T15:57:00+09:00",
-     "by": "fnnews.com"
+     "title": "[IPO] 엔키화이트햇, 공모가 1만6500원 확정…코스닥 11일 상장",
+     "link": "https://theviewers.co.kr/View.aspx?No=4336087",
+     "t": "2026-11-30T16:06:00+09:00",
+     "by": "theviewers.co.kr"
     },
     {
-     "title": "토스뱅크 3분기 누적 순익 992억…전년比 21.8%↑",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102286",
-     "t": "2026-11-30T15:10:00+09:00",
-     "by": "newsian.co.kr"
-    },
-    {
-     "title": "토스뱅크, 3분기 누적 순익 992억…비이자손익 163억 흑자",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=567539",
-     "t": "2026-11-30T14:52:00+09:00",
-     "by": "joongangenews.com"
-    }
-   ]
-  },
-  {
-   "name": "투자",
-   "count": 15,
-   "items": [
-    {
-     "title": "생산·소비·투자 '트리플 감소'…고금리까지 겹친 경기 불안",
-     "link": "https://www.idaegu.com/news/articleView.html?idxno=667382",
-     "t": "2026-11-30T15:50:00+09:00",
-     "by": "idaegu.com"
-    },
-    {
-     "title": "쿠팡 과징금에 한미 시각차…“처벌과 보안 투자 사이 균형 찾아야”",
-     "link": "https://www.dailian.co.kr/news/view/1721392/?sc=Naver",
-     "t": "2026-11-30T15:36:00+09:00",
-     "by": "dailian.co.kr"
-    },
-    {
-     "title": "금융권도 데이터 주권 강화…유럽·아시아 은행, 자체 데이터센터 투자...",
-     "link": "https://news.appstory.co.kr/daily19734",
-     "t": "2026-11-30T15:32:00+09:00",
-     "by": "appstory.co.kr"
-    },
-    {
-     "title": "10월 생산·소비·투자 ‘트리플 감소’…“반도체·車 기저효과, AI 회...",
-     "link": "https://biz.heraldcorp.com/article/10954165?ref=naver",
-     "t": "2026-11-30T15:16:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "“투자 경험 더 나아져야” 한국투자신탁운용이 투자 앱 만든 이유",
-     "link": "https://ditoday.com/%ed%88%ac%ec%9e%90-%ea%b2%bd%ed%97%98-%eb%8d%94-%eb%82%98%ec%95%84%ec%a0%b8%ec%95%bc-%ed%95%9c%ea%b5%ad%ed%88%ac%ec%9e%90%ec%8b%a0%ed%83%81%ec%9a%b4%ec%9a%a9%ec%9d%b4-%ed%88%ac/",
-     "t": "2026-11-30T14:46:00+09:00",
-     "by": "ditoday.com"
-    }
-   ]
-  },
-  {
-   "name": "넥슨",
-   "count": 15,
-   "items": [
-    {
-     "title": "넥슨 ‘템빨: 오버기어드’, 출시 사흘 만에 구글플레이 매출 1위",
-     "link": "https://www.kmib.co.kr/article/20261130500767",
-     "t": "2026-11-30T16:03:00+09:00",
-     "by": "kmib.co.kr"
-    },
-    {
-     "title": "넥슨, 넥슨 리플레이 IP 개방 확대···'랩 트랙' 신설",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161040",
+     "title": "엔키화이트햇, 공모가 1만6500원 확정…경쟁률 933대 1",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002149",
      "t": "2026-11-30T15:52:00+09:00",
-     "by": "smartbizn.com"
+     "by": "it.chosun.com"
     },
     {
-     "title": "넥슨 동시 출시 작 '템빨'·'아주르'…초반 흥행 양상은 달라",
-     "link": "https://www.yna.co.kr/view/AKR20261130114600017?input=1195m",
-     "t": "2026-11-30T15:45:00+09:00",
-     "by": "yna.co.kr"
+     "title": "엔키화이트햇, 공모가 최상단 1만6500원…수요예측 934대 1",
+     "link": "https://www.newspost.kr/news/articleView.html?idxno=227928",
+     "t": "2026-11-30T15:02:00+09:00",
+     "by": "newspost.kr"
+    }
+   ]
+  },
+  {
+   "name": "5G 단독모드",
+   "count": 7,
+   "items": [
+    {
+     "title": "12월 1일 '5G 단독모드' 온다…맞춤형 서비스 출시",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733072",
+     "t": "2026-11-30T16:39:00+09:00",
+     "by": "ebn.co.kr"
     },
     {
-     "title": "사전예약 30만 '일랜시아 모바일'…넥슨 '프로젝트 리플레이' 첫 성공 사...",
-     "link": "http://game.dailyesports.com/view.php?ud=20261130154118685121ad998911_26",
-     "t": "2026-11-30T15:45:00+09:00",
-     "by": "game.dailyesports.com"
+     "title": "LTE 의존 벗어난 5G 단독모드 시대…통신 3사, 맞춤형 통신시장 선점 경...",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=567552",
+     "t": "2026-11-30T16:16:00+09:00",
+     "by": "joongangenews.com"
     },
     {
-     "title": "역대 실적 경신한 넥슨, 신작 '삼각편대'로 4분기 한 단계 더 도약한다",
-     "link": "https://www.gameshot.net/common/con_view.php?code=GA6b0d14b776bb8",
-     "t": "2026-11-30T15:24:00+09:00",
-     "by": "gameshot.net"
+     "title": "5G 단독모드 전국 상용화 시작… 통신 3사, 특화 서비스 경쟁 시동",
+     "link": "http://www.metroseoul.co.kr/article/20261130500529",
+     "t": "2026-11-30T15:56:00+09:00",
+     "by": "metroseoul.co.kr"
+    },
+    {
+     "title": "SK텔레콤, 5G 단독모드 시대 연다…산업 현장 AI 전환까지 겨냥",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215058",
+     "t": "2026-11-30T15:16:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "LG유플러스, 5G 단독모드 전국 서비스 개시",
+     "link": "https://www.bizwork.co.kr/news/articleView.html?idxno=421316",
+     "t": "2026-11-30T14:48:00+09:00",
+     "by": "bizwork.co.kr"
     }
    ]
   }

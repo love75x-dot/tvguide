@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30T16:08:33.880979+09:00",
+ "updated": "2026-11-30T16:56:09.867033+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 35,
+   "count": 34,
    "angles": [
     "부작용",
     "먹는 법",
@@ -47,10 +47,10 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 21,
+   "count": 20,
    "angles": [
-    "에 좋은",
-    "부작용"
+    "부작용",
+    "에 좋은"
    ],
    "items": [
     {
@@ -169,84 +169,6 @@
    ]
   },
   {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 13,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "감기·중이염 뒤에도 귀 먹먹하다면… 돌발성 난청 의심해야",
-     "link": "https://www.beopbo.com/news/articleView.html?idxno=339311",
-     "t": "2026-11-30T09:00:00+09:00",
-     "by": "beopbo.com"
-    },
-    {
-     "title": "아빠의 담배, 엄마의 감기 약…첫 중독은 가장 가까운 곳?",
-     "link": "https://www.nocutnews.co.kr/news/6614241?utm_source=naver&utm_medium=article&utm_campaign=20261130060310",
-     "t": "2026-11-30T06:04:00+09:00",
-     "by": "nocutnews.co.kr"
-    },
-    {
-     "title": "[단상지대] 감기는 병원에 가면 일주일, 안 가면 7일",
-     "link": "https://www.yeongnam.com/web/view.php?key=20261128025072363",
-     "t": "2026-11-30T06:02:00+09:00",
-     "by": "yeongnam.com"
-    },
-    {
-     "title": "감기 걸리면 천식 악화되는 이유 규명…핵심 단백질 G-CSF 주목",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628302",
-     "t": "2026-11-29T14:40:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "몇 시간 만에 38도 고열·몸살… 감기와 완전히 다른 독감 의 시작 증상",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766326",
-     "t": "2026-11-29T09:40:00+09:00",
-     "by": "gukjenews.com"
-    }
-   ]
-  },
-  {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 13,
-   "angles": [],
-   "items": [
-    {
-     "title": "대장내시경 부담 줄어들까… 대변 DNA 검사, 초기 대장암 민감도 84.2%",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/30/2026113001970.html",
-     "t": "2026-11-30T14:42:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "“대변 속 DNA로 초기 대장암 잡는다”…‘K-의료’가 바꿀 대장암 조기...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/11/30/20261130500173?wlog_tag3=naver",
-     "t": "2026-11-30T14:27:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "강동경희대병원 연구 팀, 분변 DNA 검사 초기 대장암 높은 민감도 입증",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=243054",
-     "t": "2026-11-30T14:14:00+09:00",
-     "by": "rapportian.com"
-    },
-    {
-     "title": "대변 DNA로 대장암 찾는다 ... 초기 암 민감도 분변잠혈검사 앞서",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02584646645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-11-30T14:07:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "대변 속 DNA로 초기 대장암 찾는다… 분변잠혈검사보다 민감도 높아",
-     "link": "https://www.kukinews.com/article/view/kuk202611300113",
-     "t": "2026-11-30T13:54:00+09:00",
-     "by": "kukinews.com"
-    }
-   ]
-  },
-  {
    "name": "오미자",
    "kind": "식품·제철",
    "count": 13,
@@ -281,6 +203,84 @@
      "link": "https://www.kbmaeil.com/article/20261129500328",
      "t": "2026-11-29T13:06:00+09:00",
      "by": "kbmaeil.com"
+    }
+   ]
+  },
+  {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 11,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "감기·중이염 뒤에도 귀 먹먹하다면… 돌발성 난청 의심해야",
+     "link": "https://www.beopbo.com/news/articleView.html?idxno=339311",
+     "t": "2026-11-30T09:00:00+09:00",
+     "by": "beopbo.com"
+    },
+    {
+     "title": "감기 걸리면 천식 악화되는 이유 규명…핵심 단백질 G-CSF 주목",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628302",
+     "t": "2026-11-29T14:40:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "몇 시간 만에 38도 고열·몸살… 감기와 완전히 다른 독감 의 시작 증상",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766326",
+     "t": "2026-11-29T09:40:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "당뇨병 환자는 감기 관리 법도 다르다… 약 함부로 먹지 말고, 혈당 자주...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702301.html",
+     "t": "2026-11-28T21:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "[건강꿀팁] 감기· 독감 차이와 증상 , 병원에 가야 하는 기준 '위험 신호...",
+     "link": "https://www.wikitree.co.kr/articles/1178611",
+     "t": "2026-11-28T17:12:00+09:00",
+     "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 11,
+   "angles": [],
+   "items": [
+    {
+     "title": "대장내시경 부담 줄어들까… 대변 DNA 검사, 초기 대장암 민감도 84.2%",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/30/2026113001970.html",
+     "t": "2026-11-30T14:42:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "“대변 속 DNA로 초기 대장암 잡는다”…‘K-의료’가 바꿀 대장암 조기...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/11/30/20261130500173?wlog_tag3=naver",
+     "t": "2026-11-30T14:27:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "강동경희대병원 연구 팀, 분변 DNA 검사 초기 대장암 높은 민감도 입증",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=243054",
+     "t": "2026-11-30T14:14:00+09:00",
+     "by": "rapportian.com"
+    },
+    {
+     "title": "대변 DNA로 대장암 찾는다 ... 초기 암 민감도 분변잠혈검사 앞서",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02584646645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-11-30T14:07:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "대변 속 DNA로 초기 대장암 찾는다… 분변잠혈검사보다 민감도 높아",
+     "link": "https://www.kukinews.com/article/view/kuk202611300113",
+     "t": "2026-11-30T13:54:00+09:00",
+     "by": "kukinews.com"
     }
    ]
   },
@@ -323,51 +323,20 @@
    ]
   },
   {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 9,
-   "angles": [],
-   "items": [
-    {
-     "title": "“소식해야 젊어진다는데”…적게 안 먹어도 몸속 ‘이 단백질’ 억제하...",
-     "link": "https://kormedi.com/?p=2914983",
-     "t": "2026-11-30T12:03:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "커지는 단백질 시장, 주목받는 농산물 소재",
-     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72322",
-     "t": "2026-11-30T11:00:00+09:00",
-     "by": "youngnong.co.kr"
-    },
-    {
-     "title": "[바이오유럽] 킴셀앤진 “빅파마 주목한 염증 유발 단백질 리지스틴…4...",
-     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=335876",
-     "t": "2026-11-30T06:02:00+09:00",
-     "by": "yakup.com"
-    },
-    {
-     "title": "감기 걸리면 천식 악화되는 이유 규명…핵심 단백질 G-CSF 주목",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628302",
-     "t": "2026-11-29T14:40:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "AI로 설계한 인공 단백질, 결함 있는 인슐린 수용체 활성화해 혈당 낮춰",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628273",
-     "t": "2026-11-28T12:42:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "폐렴",
    "kind": "질환·증상",
-   "count": 9,
+   "count": 10,
    "angles": [
-    "부작용"
+    "부작용",
+    "에 좋은"
    ],
    "items": [
+    {
+     "title": "\"RSV, 독감보다 중증 폐렴·사망률 높아…국가필수 예방 접종 지정해야\"",
+     "link": "https://www.mt.co.kr/thebio/2026/11/30/2026113016203369543",
+     "t": "2026-11-30T16:32:00+09:00",
+     "by": "mt.co.kr"
+    },
     {
      "title": "폐렴 입원 고령환자 절반이 80세 이상…초고령층 사망 위험 2.47배",
      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215105",
@@ -391,24 +360,62 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=02571526645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-11-30T14:02:00+09:00",
      "by": "edaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 8,
+   "angles": [],
+   "items": [
+    {
+     "title": "“소식해야 젊어진다는데”…적게 안 먹어도 몸속 ‘이 단백질’ 억제하...",
+     "link": "https://kormedi.com/?p=2914983",
+     "t": "2026-11-30T12:03:00+09:00",
+     "by": "kormedi.com"
     },
     {
-     "title": "\"80세 이상 폐렴 입원환자 증가세…사망 위험 2.47배↑\"",
-     "link": "https://www.dailian.co.kr/news/view/1721300/?sc=Naver",
-     "t": "2026-11-30T13:28:00+09:00",
-     "by": "dailian.co.kr"
+     "title": "커지는 단백질 시장, 주목받는 농산물 소재",
+     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72322",
+     "t": "2026-11-30T11:00:00+09:00",
+     "by": "youngnong.co.kr"
+    },
+    {
+     "title": "감기 걸리면 천식 악화되는 이유 규명…핵심 단백질 G-CSF 주목",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628302",
+     "t": "2026-11-29T14:40:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "AI로 설계한 인공 단백질, 결함 있는 인슐린 수용체 활성화해 혈당 낮춰",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628273",
+     "t": "2026-11-28T12:42:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "[주말에 뭐먹지] 100kcal에 단백질 10g·당류 3g...겨울 밤 야식 죄책감 ...",
+     "link": "https://www.techm.kr/news/articleView.html?idxno=157892",
+     "t": "2026-11-28T11:00:00+09:00",
+     "by": "techm.kr"
     }
    ]
   },
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 7,
+   "count": 8,
    "angles": [
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "걷고 수영하면 치매 위험 24% 뚝…그런데 '이것'하면 20% 높아졌다 [매일...",
+     "link": "https://www.imaeil.com/page/view/2026113016130004960",
+     "t": "2026-11-30T16:47:00+09:00",
+     "by": "imaeil.com"
+    },
     {
      "title": "놀면서 움직이면 치매 위험 ↓ 일하면서 움직이면 치매 위험 ↑",
      "link": "http://www.whosaeng.com/175740",
@@ -432,12 +439,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702099.html",
      "t": "2026-11-28T14:01:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "KAIST, 유전자 조절 단백질로 치매 단백질 뭉침 억제 원리 규명",
-     "link": "http://www.brainmedia.co.kr/BrainScience/25760",
-     "t": "2026-11-28T09:24:00+09:00",
-     "by": "brainmedia.co.kr"
     }
    ]
   },
@@ -682,30 +683,31 @@
    ]
   },
   {
-   "name": "고지혈증",
+   "name": "면역력",
    "kind": "질환·증상",
    "count": 3,
    "angles": [
-    "부작용"
+    "효능",
+    "에 좋은"
    ],
    "items": [
     {
-     "title": "일화, 고지혈증 치료 복합제 ‘로제스타오디정’ 출시",
-     "link": "https://sports.khan.co.kr/article/202611280348003?pt=nv",
-     "t": "2026-11-28T03:48:00+09:00",
-     "by": "sports.khan.co.kr"
+     "title": "기업의 성공을 위한 ‘사회적 면역력’ [이보형의 퍼블릭 어페어즈]",
+     "link": "https://www.sedaily.com/article/20120792?ref=naver",
+     "t": "2026-11-30T16:36:00+09:00",
+     "by": "sedaily.com"
     },
     {
-     "title": "아침 공복에 먹는 음식 들… 뱃살-당뇨-고지혈증 동시에 생겼다, 뭘 먹었...",
-     "link": "https://kormedi.com/?p=2914174",
-     "t": "2026-11-27T19:02:00+09:00",
-     "by": "kormedi.com"
+     "title": "효모에서 찾은 항암 면역력, 식이 보충제로 키울 수 있을까",
+     "link": "http://www.cancerline.co.kr/html/27459.html",
+     "t": "2026-11-30T11:12:00+09:00",
+     "by": "cancerline.co.kr"
     },
     {
-     "title": "이은지, 건강 적신호…\"나이 젊은데 고지혈증 위험\" 깜짝 (이은지)",
-     "link": "http://www.tvdaily.co.kr/read.php3?aid=17957620621811533002",
-     "t": "2026-11-27T16:10:00+09:00",
-     "by": "tvdaily.co.kr"
+     "title": "“면역력 높이고 다이어트 효과까지”… 16kg 감량 홍현희도 빠진 ‘제...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/26/2026112603227.html",
+     "t": "2026-11-28T01:01:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   },
@@ -738,32 +740,6 @@
    ]
   },
   {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "[바이오유럽] 킴셀앤진 “빅파마 주목한 염증 유발 단백질 리지스틴…4...",
-     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=335876",
-     "t": "2026-11-30T06:02:00+09:00",
-     "by": "yakup.com"
-    },
-    {
-     "title": "보습제를 발라도 입술 염증 되풀이된다면…구순염 원인 확인해야",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01157846645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-11-29T08:04:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "당뇨, 심혈관 질환에 암까지…‘만병의 근원’ 염증 줄이는 식품",
-     "link": "https://kormedi.com/?p=2914654",
-     "t": "2026-11-28T11:06:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
    "name": "유산균",
    "kind": "영양제",
    "count": 3,
@@ -790,59 +766,22 @@
    ]
   },
   {
-   "name": "일본선",
-   "kind": "기타",
-   "count": 3,
-   "angles": [
-    "부작용"
-   ],
+   "name": "고지혈증",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
    "items": [
     {
-     "title": "'스시자로' 열풍인데…일본선 부작용 우려 '경계'",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545279",
-     "t": "2026-11-27T19:52:00+09:00",
-     "by": "obsnews.co.kr"
+     "title": "일화, 고지혈증 치료 복합제 ‘로제스타오디정’ 출시",
+     "link": "https://sports.khan.co.kr/article/202611280348003?pt=nv",
+     "t": "2026-11-28T03:48:00+09:00",
+     "by": "sports.khan.co.kr"
     },
     {
-     "title": "한국은 '스시자로' 열풍인데…일본선 부작용 속출에 '경고'",
-     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233322",
-     "t": "2026-11-27T16:47:00+09:00",
-     "by": "mbn.mk.co.kr"
-    },
-    {
-     "title": "한국은 '스시자로' 열풍 거세지만…일본선 부작용 '경계'",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867064&plink=ORI&cooper=NAVER",
-     "t": "2026-11-27T16:23:00+09:00",
-     "by": "sbs.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "키위",
-   "kind": "식품·제철",
-   "count": 3,
-   "angles": [
-    "효능",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "겨울철 혈당 관리 열풍에 '키위'가 뜬다",
-     "link": "http://www.amnews.co.kr/news/articleView.html?idxno=75876",
-     "t": "2026-11-30T07:20:00+09:00",
-     "by": "amnews.co.kr"
-    },
-    {
-     "title": "혈당 관리, 무조건 덜 먹기보다 식단부터…키위·양배추·낫토 주목",
-     "link": "https://www.segye.com/newsView/20261128504260?OutUrl=naver",
-     "t": "2026-11-28T14:08:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "겨울철 '혈당 관리' 주의보...키위·양배추·낫토 효과 인정",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=785499",
-     "t": "2026-11-28T08:58:00+09:00",
-     "by": "slist.kr"
+     "title": "아침 공복에 먹는 음식 들… 뱃살-당뇨-고지혈증 동시에 생겼다, 뭘 먹었...",
+     "link": "https://kormedi.com/?p=2914174",
+     "t": "2026-11-27T19:02:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },
@@ -892,26 +831,6 @@
    ]
   },
   {
-   "name": "당근",
-   "kind": "식품·제철",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "당근 갈아 마셨더니 3주 후 나타난 변화…\"대장암 진행 신호 억제\"",
-     "link": "https://www.mt.co.kr/thebio/2026/11/30/2026112922125823671",
-     "t": "2026-11-30T07:00:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "3주간 당근 갈아 마셨더니 '깜짝'…대장암 진행 신호에 제동 걸렸다",
-     "link": "https://www.mt.co.kr/thebio/2026/11/30/2026112922125823671",
-     "t": "2026-11-30T07:00:00+09:00",
-     "by": "mt.co.kr"
-    }
-   ]
-  },
-  {
    "name": "대상포진",
    "kind": "질환·증상",
    "count": 2,
@@ -934,29 +853,6 @@
    ]
   },
   {
-   "name": "면역력",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "효능",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "효모에서 찾은 항암 면역력, 식이 보충제로 키울 수 있을까",
-     "link": "http://www.cancerline.co.kr/html/27459.html",
-     "t": "2026-11-30T11:12:00+09:00",
-     "by": "cancerline.co.kr"
-    },
-    {
-     "title": "“면역력 높이고 다이어트 효과까지”… 16kg 감량 홍현희도 빠진 ‘제...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/26/2026112603227.html",
-     "t": "2026-11-28T01:01:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "비타민C",
    "kind": "영양제",
    "count": 2,
@@ -973,6 +869,95 @@
      "link": "https://www.hankookilbo.com/news/article/A2026113008260003435?did=NA",
      "t": "2026-11-30T11:31:00+09:00",
      "by": "hankookilbo.com"
+    }
+   ]
+  },
+  {
+   "name": "양배추",
+   "kind": "식품·제철",
+   "count": 2,
+   "angles": [
+    "효능",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "혈당 관리, 무조건 덜 먹기보다 식단부터…키위·양배추·낫토 주목",
+     "link": "https://www.segye.com/newsView/20261128504260?OutUrl=naver",
+     "t": "2026-11-28T14:08:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "겨울철 '혈당 관리' 주의보...키위·양배추·낫토 효과 인정",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=785499",
+     "t": "2026-11-28T08:58:00+09:00",
+     "by": "slist.kr"
+    }
+   ]
+  },
+  {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "보습제를 발라도 입술 염증 되풀이된다면…구순염 원인 확인해야",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01157846645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-11-29T08:04:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "당뇨, 심혈관 질환에 암까지…‘만병의 근원’ 염증 줄이는 식품",
+     "link": "https://kormedi.com/?p=2914654",
+     "t": "2026-11-28T11:06:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "우유",
+   "kind": "식품·제철",
+   "count": 2,
+   "angles": [
+    "효능",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "'바다의 우유' 굴부터 영양 가득 숭어까지… 겨울철 건강 별미[12월 수산...",
+     "link": "https://www.newsis.com/view/NISX20261130_0003888169",
+     "t": "2026-11-30T11:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "비살균 우유, 건강상 추가 이점 근거 부족…세균 감염 위험 주의",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628298",
+     "t": "2026-11-29T15:34:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "키위",
+   "kind": "식품·제철",
+   "count": 2,
+   "angles": [
+    "효능",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "혈당 관리, 무조건 덜 먹기보다 식단부터…키위·양배추·낫토 주목",
+     "link": "https://www.segye.com/newsView/20261128504260?OutUrl=naver",
+     "t": "2026-11-28T14:08:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "겨울철 '혈당 관리' 주의보...키위·양배추·낫토 효과 인정",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=785499",
+     "t": "2026-11-28T08:58:00+09:00",
+     "by": "slist.kr"
     }
    ]
   }

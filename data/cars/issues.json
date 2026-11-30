@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-01T02:10:51.218582+09:00",
+ "updated": "2026-12-01T03:10:54.249609+09:00",
  "car": [
   {
    "name": "현대차",
-   "count": 65,
+   "count": 64,
    "items": [
     {
      "title": "中에 ‘수소 사업’ 전진 기지… 현대차의 승부수",
@@ -75,8 +75,14 @@
   },
   {
    "name": "전기차",
-   "count": 48,
+   "count": 49,
    "items": [
+    {
+     "title": "광명시, AI로 공공주차장 전기차 화재 24시간 감시",
+     "link": "https://www.segye.com/newsView/20261201500561?OutUrl=naver",
+     "t": "2026-12-01T03:11:00+09:00",
+     "by": "segye.com"
+    },
     {
      "title": "[기자수첩] 전기차 생산 세액공제가 해결해 줄 수 없는 현대 차의 과제",
      "link": "https://vop.co.kr/A00001697841.html",
@@ -100,19 +106,19 @@
      "link": "https://kpenews.com/View.aspx?No=4335898",
      "t": "2026-11-30T20:36:00+09:00",
      "by": "kpenews.com"
-    },
-    {
-     "title": "전기차 도 국내생산 세액공제 받는다…국회 재경위 소위 통과",
-     "link": "https://www.news2day.co.kr/article/20261130500129",
-     "t": "2026-11-30T19:46:00+09:00",
-     "by": "news2day.co.kr"
     }
    ]
   },
   {
    "name": "로봇",
-   "count": 37,
+   "count": 38,
    "items": [
+    {
+     "title": "방폐물 업무 이제 로봇이 한다",
+     "link": "https://www.kmib.co.kr/article/20261130501653",
+     "t": "2026-12-01T02:17:00+09:00",
+     "by": "kmib.co.kr"
+    },
     {
      "title": "현대차-기아 로봇 ‘모베드’, 첫 직장은 방사성폐기물 관리 시설",
      "link": "https://www.donga.com/news/Economy/article/all/20261130/135117797/2",
@@ -136,12 +142,6 @@
      "link": "http://www.ujeil.com/news/articleView.html?idxno=396145",
      "t": "2026-11-30T21:28:00+09:00",
      "by": "ujeil.com"
-    },
-    {
-     "title": "[카드뉴스] 스마트폰 기술이 로봇이 된다면",
-     "link": "https://zdnet.co.kr/view/?no=20261130094651",
-     "t": "2026-11-30T21:26:00+09:00",
-     "by": "zdnet.co.kr"
     }
    ]
   },

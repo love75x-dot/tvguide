@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:10:47.549042+09:00",
+ "updated": "2026-11-30T21:10:39.904697+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -168,6 +168,47 @@
    ]
   },
   {
+   "name": "폐렴",
+   "kind": "질환·증상",
+   "count": 13,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "나이 앞자리 ‘8’ 바뀌면 치명타 … 폐렴 입원 땐 사망 위험 2.5배 뛴다",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050395.html",
+     "t": "2026-11-30T20:46:00+09:00",
+     "by": "biz.newdaily.co.kr"
+    },
+    {
+     "title": "고령 폐렴 입원환자 절반이 80세 이상…사망 위험 2.47배",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=422983",
+     "t": "2026-11-30T19:38:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "80세 넘으면 폐렴 사망 위험 2.47배…초고령층 맞춤 진료 절실",
+     "link": "https://www.news1.kr/bio/welfare-medical/6370956",
+     "t": "2026-11-30T17:16:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "\"RSV, 독감보다 중증 폐렴·사망률 높아…국가필수 예방 접종 지정해야\"",
+     "link": "https://www.mt.co.kr/thebio/2026/11/30/2026113016203369543",
+     "t": "2026-11-30T16:32:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "폐렴 입원 고령환자 절반이 80세 이상…초고령층 사망 위험 2.47배",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215105",
+     "t": "2026-11-30T15:17:00+09:00",
+     "by": "thefirstmedia.net"
+    }
+   ]
+  },
+  {
    "name": "대장암",
    "kind": "질환·증상",
    "count": 12,
@@ -206,50 +247,9 @@
    ]
   },
   {
-   "name": "폐렴",
-   "kind": "질환·증상",
-   "count": 12,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "고령 폐렴 입원환자 절반이 80세 이상…사망 위험 2.47배",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=422983",
-     "t": "2026-11-30T19:38:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "80세 넘으면 폐렴 사망 위험 2.47배…초고령층 맞춤 진료 절실",
-     "link": "https://www.news1.kr/bio/welfare-medical/6370956",
-     "t": "2026-11-30T17:16:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "\"RSV, 독감보다 중증 폐렴·사망률 높아…국가필수 예방 접종 지정해야\"",
-     "link": "https://www.mt.co.kr/thebio/2026/11/30/2026113016203369543",
-     "t": "2026-11-30T16:32:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "폐렴 입원 고령환자 절반이 80세 이상…초고령층 사망 위험 2.47배",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215105",
-     "t": "2026-11-30T15:17:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "폐렴 입원환자 절반이 80세 이상… 사망 위험도 2.47배",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/30/2026113001879.html",
-     "t": "2026-11-30T14:28:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "오미자",
    "kind": "식품·제철",
-   "count": 11,
+   "count": 10,
    "angles": [],
    "items": [
     {
@@ -287,7 +287,7 @@
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 9,
+   "count": 8,
    "angles": [
     "부작용"
    ],
@@ -327,7 +327,7 @@
   {
    "name": "콜라겐",
    "kind": "영양제",
-   "count": 9,
+   "count": 8,
    "angles": [],
    "items": [
     {
@@ -365,7 +365,7 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 8,
+   "count": 7,
    "angles": [],
    "items": [
     {
@@ -482,44 +482,6 @@
    ]
   },
   {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "1일 1회 경구제로 콜레스테롤 수치 \"뚝\"",
-     "link": "http://www.whosaeng.com/175728",
-     "t": "2026-11-30T09:30:00+09:00",
-     "by": "whosaeng.com"
-    },
-    {
-     "title": "아토피·류마티스 경구 치료제, 투약 초기 콜레스테롤 관리해야",
-     "link": "https://www.segye.com/newsView/20261129506067?OutUrl=naver",
-     "t": "2026-11-29T13:16:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "“콜레스테롤 수치 뚝” 한고은이 ‘껍질째 갈아 마신다’는 과일",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112701489.html",
-     "t": "2026-11-29T05:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "“한국인 매일 먹는 ‘이것’, 살 빠지고 콜레스테롤 뚝”…英기자 극찬...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/11/26/20261126500243?wlog_tag3=naver",
-     "t": "2026-11-28T20:42:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "아토피·류마티스관절염 치료제, 복용 초기 콜레스테롤 관리",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=888770",
-     "t": "2026-11-28T11:14:00+09:00",
-     "by": "getnews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 4,
@@ -619,6 +581,38 @@
      "link": "https://www.segye.com/newsView/20261129507484?OutUrl=naver",
      "t": "2026-11-29T15:00:00+09:00",
      "by": "segye.com"
+    }
+   ]
+  },
+  {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "아토피·류마티스 경구 치료제, 투약 초기 콜레스테롤 관리해야",
+     "link": "https://www.segye.com/newsView/20261129506067?OutUrl=naver",
+     "t": "2026-11-29T13:16:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "“콜레스테롤 수치 뚝” 한고은이 ‘껍질째 갈아 마신다’는 과일",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112701489.html",
+     "t": "2026-11-29T05:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "“한국인 매일 먹는 ‘이것’, 살 빠지고 콜레스테롤 뚝”…英기자 극찬...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/11/26/20261126500243?wlog_tag3=naver",
+     "t": "2026-11-28T20:42:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "아토피·류마티스관절염 치료제, 복용 초기 콜레스테롤 관리",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=888770",
+     "t": "2026-11-28T11:14:00+09:00",
+     "by": "getnews.co.kr"
     }
    ]
   },

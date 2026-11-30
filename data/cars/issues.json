@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-01T04:08:52.656753+09:00",
+ "updated": "2026-12-01T05:08:49.118870+09:00",
  "car": [
   {
    "name": "현대차",
-   "count": 64,
+   "count": 62,
    "items": [
     {
      "title": "中에 ‘수소 사업’ 전진 기지… 현대차의 승부수",
@@ -39,8 +39,20 @@
   },
   {
    "name": "전기차",
-   "count": 50,
+   "count": 51,
    "items": [
+    {
+     "title": "국산 전기차 도 세액공제 받는다… 1주택 종부세 차등 적용",
+     "link": "https://www.seoul.co.kr/news/economy/2026/12/01/20261201008005?wlog_tag3=naver",
+     "t": "2026-12-01T05:02:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "국산 전기차 싸진다, 내년 세액공제 대상 포함하기로",
+     "link": "https://www.donga.com/news/Economy/article/all/20261201/135118906/2",
+     "t": "2026-12-01T04:33:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "캐나다 中 전기차 쿼터 67% 남아…테슬라 수입 비중 90% 주장",
      "link": "https://www.g-enews.com/view.php?ud=2026113020500167149a1f309431_1",
@@ -58,25 +70,19 @@
      "link": "https://vop.co.kr/A00001697841.html",
      "t": "2026-11-30T21:58:00+09:00",
      "by": "vop.co.kr"
-    },
-    {
-     "title": "전기차 국내생산 세액공제 재경위 통과…이언주 \"끝까지 챙길 것\"",
-     "link": "https://www.betanews.net/article/view/beta202611300165",
-     "t": "2026-11-30T21:32:00+09:00",
-     "by": "betanews.net"
-    },
-    {
-     "title": "전기차 생산세액공제, 국회 재경위 통과",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025307",
-     "t": "2026-11-30T20:38:00+09:00",
-     "by": "m-i.kr"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 41,
+   "count": 40,
    "items": [
+    {
+     "title": "AI- 자율주행 등 ‘10년 뒤 서울’ 감안해 정책 반영",
+     "link": "https://www.donga.com/news/Society/article/all/20261130/135118024/2",
+     "t": "2026-12-01T04:31:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "전남광주서 자율주행 1호차 첫 운행",
      "link": "https://www.chosun.com/economy/economy_general/2026/12/01/5WAROEFEFZDDBHPRAIZA3MI4KI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
@@ -100,12 +106,6 @@
      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=323812",
      "t": "2026-11-30T22:36:00+09:00",
      "by": "klnews.co.kr"
-    },
-    {
-     "title": "[포토] 민형배 특별시장, 자율주행 실증 1호차 점검…광주 도심 실증 본...",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025305",
-     "t": "2026-11-30T21:40:00+09:00",
-     "by": "m-i.kr"
     }
    ]
   },

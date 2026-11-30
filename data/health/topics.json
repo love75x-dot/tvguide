@@ -1,16 +1,28 @@
 {
- "updated": "2026-12-01T04:08:52.656753+09:00",
+ "updated": "2026-12-01T05:08:49.118870+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 31,
+   "count": 33,
    "angles": [
     "부작용",
-    "효능",
-    "에 좋은"
+    "에 좋은",
+    "효능"
    ],
    "items": [
+    {
+     "title": "밥심으로 혈당 잡고 몸매 지킨다… 쌀밥의 ‘건강한 변신’",
+     "link": "https://www.seoul.co.kr/news/society/2026/12/01/20261201016002?wlog_tag3=naver",
+     "t": "2026-12-01T05:03:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "혈당 낮추려 흰쌀밥 냉장고에 넣었더니…오히려 위험 4배 급증한 이유",
+     "link": "https://www.segye.com/newsView/20261201501140?OutUrl=naver",
+     "t": "2026-12-01T05:02:00+09:00",
+     "by": "segye.com"
+    },
     {
      "title": "중증 2형 당뇨병도 인슐린펌프·연속 혈당 측정기 지원…본인부담 최대 1...",
      "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510978724",
@@ -28,18 +40,6 @@
      "link": "https://www.insight.co.kr/news/584186",
      "t": "2026-11-30T17:58:00+09:00",
      "by": "insight.co.kr"
-    },
-    {
-     "title": "남원시보건소, 만 40세 이상 혈당 관리 프로그램 모집…12주 앱 기록",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3767431",
-     "t": "2026-11-30T14:44:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "먹는 순서가 혈당 을 바꾼다",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084777",
-     "t": "2026-11-30T14:04:00+09:00",
-     "by": "newsclaim.co.kr"
     }
    ]
   },
@@ -87,11 +87,17 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 17,
+   "count": 18,
    "angles": [
     "부작용"
    ],
    "items": [
+    {
+     "title": "[사설]‘스시자로’ 열풍, 당뇨·고도비만 치료는 급여화가 바람직",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01230006645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-01T05:02:00+09:00",
+     "by": "edaily.co.kr"
+    },
     {
      "title": "‘당뇨 전 단계’ 이선민, 담배 끊었는데 “큰일 났다”…무슨 일?",
      "link": "https://kormedi.com/?p=2914798",
@@ -115,12 +121,6 @@
      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200317",
      "t": "2026-11-30T13:50:00+09:00",
      "by": "doctorsnews.co.kr"
-    },
-    {
-     "title": "희귀·난치질환자 136만명 의료비 부담 낮춘다…당뇨 기기 지원도 확대",
-     "link": "https://www.g-enews.com/view.php?ud=202611301207504453ea13369bfa_1",
-     "t": "2026-11-30T12:14:00+09:00",
-     "by": "g-enews.com"
     }
    ]
   },
@@ -168,7 +168,7 @@
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 14,
+   "count": 13,
    "angles": [
     "먹는 법",
     "부작용"

@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-30T08:58:31.363272+09:00",
+ "updated": "2026-11-30T09:08:42.017890+09:00",
  "car": [
   {
    "name": "자율주행",
-   "count": 59,
+   "count": 58,
    "items": [
     {
      "title": "광주 도심 자율주행 차 운행 시작…연말까지 120대 확대",
@@ -39,8 +39,14 @@
   },
   {
    "name": "현대차",
-   "count": 63,
+   "count": 59,
    "items": [
+    {
+     "title": "수소차 10만대 보급 앞둔 중국… 현대차 28년 기술력으로 도전장",
+     "link": "https://www.chosun.com/economy/industry-company/2026/11/30/OCNNT7NBY5CT3PIAZVG663U3UA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-11-30T09:02:00+09:00",
+     "by": "chosun.com"
+    },
     {
      "title": "현대차·CATL, 배터리 교체 생태계 공동 구축…글로벌 시장 공략 '동맹 ...",
      "link": "https://www.theguru.co.kr/news/article.html?no=110328",
@@ -64,18 +70,12 @@
      "link": "http://autotimes.co.kr/detail.php?number=690156&thread=27",
      "t": "2026-11-30T08:22:00+09:00",
      "by": "autotimes.co.kr"
-    },
-    {
-     "title": "‘삼전 평단 4만원대’ 김구라도 “현대차 70만원에 다 못 팔아”…회복...",
-     "link": "https://www.seoul.co.kr/news/economy/securities/2026/11/30/20261130500009?wlog_tag3=naver",
-     "t": "2026-11-30T08:20:00+09:00",
-     "by": "seoul.co.kr"
     }
    ]
   },
   {
    "name": "지구 883바퀴",
-   "count": 27,
+   "count": 24,
    "items": [
     {
      "title": "45도 폭염에 시속 200㎞ 질주… 현대차 , 모하비 사막서 지구 883바퀴 달렸...",
@@ -106,42 +106,6 @@
      "link": "http://www.ujeil.com/news/articleView.html?idxno=396069",
      "t": "2026-11-29T21:04:00+09:00",
      "by": "ujeil.com"
-    }
-   ]
-  },
-  {
-   "name": "누적",
-   "count": 23,
-   "items": [
-    {
-     "title": "현대차 그룹, 美 주행시험장 누적 3,540만㎞ 돌파",
-     "link": "http://autotimes.co.kr/detail.php?number=690156&thread=27",
-     "t": "2026-11-30T08:22:00+09:00",
-     "by": "autotimes.co.kr"
-    },
-    {
-     "title": "현대자동차그룹, 캘리포니아 주행 시험장 누적 주행거리 3540만km 돌파",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509350",
-     "t": "2026-11-29T22:20:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "현대차 그룹, 美 주행시험 누적 3540만km 돌파… 미래차 품질 경쟁력 강화",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363412",
-     "t": "2026-11-29T19:14:00+09:00",
-     "by": "biztribune.co.kr"
-    },
-    {
-     "title": "현대차그룹, 美 주행시험 누적 3천540만km 돌파…품질 검증 역량 입증",
-     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134391",
-     "t": "2026-11-29T18:16:00+09:00",
-     "by": "efnews.co.kr"
-    },
-    {
-     "title": "현대차 그룹 캘리포니아 주행시험장, 누적 테스트 거리 3540만km 돌파",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733342",
-     "t": "2026-11-29T17:24:00+09:00",
-     "by": "ebn.co.kr"
     }
    ]
   },
@@ -182,38 +146,74 @@
    ]
   },
   {
-   "name": "규제",
-   "count": 17,
+   "name": "누적",
+   "count": 19,
    "items": [
     {
-     "title": "유럽연합, 유로 7 시행···브레이크와 타이어도 규제 대상",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644272",
-     "t": "2026-11-30T08:26:00+09:00",
-     "by": "seoulfn.com"
+     "title": "현대차 그룹, 美 주행시험장 누적 3,540만㎞ 돌파",
+     "link": "http://autotimes.co.kr/detail.php?number=690156&thread=27",
+     "t": "2026-11-30T08:22:00+09:00",
+     "by": "autotimes.co.kr"
     },
     {
-     "title": "EU, 플러그인 하이브리드차 배출량 규제 계획 \"3년 연기\"",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147645",
-     "t": "2026-11-30T07:48:00+09:00",
-     "by": "opinionnews.co.kr"
+     "title": "현대자동차그룹, 캘리포니아 주행 시험장 누적 주행거리 3540만km 돌파",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509350",
+     "t": "2026-11-29T22:20:00+09:00",
+     "by": "pinpointnews.co.kr"
     },
     {
-     "title": "유럽연합이 유로7 규제 칼을 빼 든 이유, 배기가스 넘어 브레이크·타이...",
-     "link": "https://www.g-enews.com/view.php?ud=2026113007381239962bd56fbc3c_1",
-     "t": "2026-11-30T07:44:00+09:00",
-     "by": "g-enews.com"
+     "title": "현대차 그룹, 美 주행시험 누적 3540만km 돌파… 미래차 품질 경쟁력 강화",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363412",
+     "t": "2026-11-29T19:14:00+09:00",
+     "by": "biztribune.co.kr"
     },
     {
-     "title": "[韓경제 아킬레스건](68) '붉은 깃발법'의 재현 : 신산업 규제 샌드박스...",
-     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=82649",
-     "t": "2026-11-30T07:00:00+09:00",
-     "by": "newsfc.co.kr"
+     "title": "현대차그룹, 美 주행시험 누적 3천540만km 돌파…품질 검증 역량 입증",
+     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134391",
+     "t": "2026-11-29T18:16:00+09:00",
+     "by": "efnews.co.kr"
     },
     {
-     "title": "현대차·기아 시간 벌었다⋯EU, 플러그인하이브리드차 규제 유예",
-     "link": "http://www.inews24.com/view/2031638",
-     "t": "2026-11-30T06:59:00+09:00",
-     "by": "inews24.com"
+     "title": "현대차 그룹 캘리포니아 주행시험장, 누적 테스트 거리 3540만km 돌파",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733342",
+     "t": "2026-11-29T17:24:00+09:00",
+     "by": "ebn.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "5G 단독모드",
+   "count": 9,
+   "items": [
+    {
+     "title": "SKT, 내일부터 5G 단독모드 상용화…통신 3사 모두 전국망 완비",
+     "link": "https://www.yna.co.kr/view/AKR20261130027800017?input=1195m",
+     "t": "2026-11-30T09:09:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "[통신업계 소식] SKT, 5G 단독모드 상용화⋯ 특화 네트워크 서비스 기반...",
+     "link": "https://www.viva100.com/article/20261130500087",
+     "t": "2026-11-30T09:08:00+09:00",
+     "by": "viva100.com"
+    },
+    {
+     "title": "SKT, 5G 단독모드 시대 연다…맞춤형 네트워크 서비스 추진",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719051",
+     "t": "2026-11-30T09:08:00+09:00",
+     "by": "digitaltoday.co.kr"
+    },
+    {
+     "title": "SKT·LG유플러스, 5G 단독모드 상용화 … 맞춤형 통신 서비스 시대 연다",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050037.html",
+     "t": "2026-11-30T09:06:00+09:00",
+     "by": "biz.newdaily.co.kr"
+    },
+    {
+     "title": "SK텔레콤, 12월 1일 5G 단독모드 상용화…산업 현장 실증 착수",
+     "link": "https://www.seoultimes.news/news/article.html?no=2000102853",
+     "t": "2026-11-30T09:00:00+09:00",
+     "by": "seoultimes.news"
     }
    ]
   }

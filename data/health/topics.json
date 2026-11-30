@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T08:58:31.363272+09:00",
+ "updated": "2026-11-30T09:08:42.017890+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -47,7 +47,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 23,
+   "count": 22,
    "angles": [
     "에 좋은",
     "부작용"
@@ -82,6 +82,46 @@
      "link": "https://www.newsis.com/view/NISI20261129_0021548882",
      "t": "2026-11-29T14:40:00+09:00",
      "by": "newsis.com"
+    }
+   ]
+  },
+  {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 15,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "감기·중이염 뒤에도 귀 먹먹하다면… 돌발성 난청 의심해야",
+     "link": "https://www.beopbo.com/news/articleView.html?idxno=339311",
+     "t": "2026-11-30T09:00:00+09:00",
+     "by": "beopbo.com"
+    },
+    {
+     "title": "아빠의 담배, 엄마의 감기 약…첫 중독은 가장 가까운 곳?",
+     "link": "https://www.nocutnews.co.kr/news/6614241?utm_source=naver&utm_medium=article&utm_campaign=20261130060310",
+     "t": "2026-11-30T06:04:00+09:00",
+     "by": "nocutnews.co.kr"
+    },
+    {
+     "title": "[단상지대] 감기는 병원에 가면 일주일, 안 가면 7일",
+     "link": "https://www.yeongnam.com/web/view.php?key=20261128025072363",
+     "t": "2026-11-30T06:02:00+09:00",
+     "by": "yeongnam.com"
+    },
+    {
+     "title": "감기 걸리면 천식 악화되는 이유 규명…핵심 단백질 G-CSF 주목",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628302",
+     "t": "2026-11-29T14:40:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "몇 시간 만에 38도 고열·몸살… 감기와 완전히 다른 독감 의 시작 증상",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766326",
+     "t": "2026-11-29T09:40:00+09:00",
+     "by": "gukjenews.com"
     }
    ]
   },
@@ -125,46 +165,6 @@
      "link": "https://www.tenasia.co.kr/article/2026112859244",
      "t": "2026-11-28T18:00:00+09:00",
      "by": "tenasia.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 14,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "아빠의 담배, 엄마의 감기 약…첫 중독은 가장 가까운 곳?",
-     "link": "https://www.nocutnews.co.kr/news/6614241?utm_source=naver&utm_medium=article&utm_campaign=20261130060310",
-     "t": "2026-11-30T06:04:00+09:00",
-     "by": "nocutnews.co.kr"
-    },
-    {
-     "title": "[단상지대] 감기는 병원에 가면 일주일, 안 가면 7일",
-     "link": "https://www.yeongnam.com/web/view.php?key=20261128025072363",
-     "t": "2026-11-30T06:02:00+09:00",
-     "by": "yeongnam.com"
-    },
-    {
-     "title": "감기 걸리면 천식 악화되는 이유 규명…핵심 단백질 G-CSF 주목",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628302",
-     "t": "2026-11-29T14:40:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "몇 시간 만에 38도 고열·몸살… 감기와 완전히 다른 독감 의 시작 증상",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766326",
-     "t": "2026-11-29T09:40:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "당뇨병 환자는 감기 관리 법도 다르다… 약 함부로 먹지 말고, 혈당 자주...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702301.html",
-     "t": "2026-11-28T21:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -330,10 +330,10 @@
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 10,
+   "count": 8,
    "angles": [
-    "부작용",
-    "에 좋은"
+    "에 좋은",
+    "부작용"
    ],
    "items": [
     {
@@ -365,48 +365,6 @@
      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=516739",
      "t": "2026-11-27T19:36:00+09:00",
      "by": "newsworker.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "우유",
-   "kind": "식품·제철",
-   "count": 6,
-   "angles": [
-    "먹는 법",
-    "효능",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "비살균 우유, 건강상 추가 이점 근거 부족…세균 감염 위험 주의",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628298",
-     "t": "2026-11-29T15:34:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "겨울철 더 중요한 칼슘 섭취…우유로 영양 보충",
-     "link": "https://www.sidae.com/article/2026112714565066420",
-     "t": "2026-11-27T15:05:00+09:00",
-     "by": "sidae.com"
-    },
-    {
-     "title": "칼슘 섭취 부족한 한국인… 겨울철 우유 한 잔이 필요한 이유",
-     "link": "https://www.sportschosun.com/life/2026-11-27/202611270100170860015846",
-     "t": "2026-11-27T11:12:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "한국인 부족 영양소 ‘칼슘’… 겨울철 우유 섭취가 중요한 이유",
-     "link": "https://view.asiae.co.kr/article/2026112710133605686",
-     "t": "2026-11-27T10:15:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "칼슘 섭취 부족한 국민 70.9%···우유 한 잔으로 영양 관리 시작해볼까",
-     "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=56879",
-     "t": "2026-11-27T09:12:00+09:00",
-     "by": "enetnews.co.kr"
     }
    ]
   },
@@ -451,13 +409,21 @@
    ]
   },
   {
-   "name": "칼슘",
-   "kind": "영양제",
+   "name": "우유",
+   "kind": "식품·제철",
    "count": 5,
    "angles": [
-    "먹는 법"
+    "먹는 법",
+    "효능",
+    "부작용"
    ],
    "items": [
+    {
+     "title": "비살균 우유, 건강상 추가 이점 근거 부족…세균 감염 위험 주의",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628298",
+     "t": "2026-11-29T15:34:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "겨울철 더 중요한 칼슘 섭취…우유로 영양 보충",
      "link": "https://www.sidae.com/article/2026112714565066420",
@@ -481,12 +447,6 @@
      "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=56879",
      "t": "2026-11-27T09:12:00+09:00",
      "by": "enetnews.co.kr"
-    },
-    {
-     "title": "겨울철 놓치기 쉬운 영양 관리…칼슘 보충엔 우유 한 잔",
-     "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=45889",
-     "t": "2026-11-27T09:06:00+09:00",
-     "by": "hemophilia.co.kr"
     }
    ]
   },
@@ -668,6 +628,40 @@
      "link": "https://www.k-health.com/news/articleView.html?idxno=102489",
      "t": "2026-11-27T11:16:00+09:00",
      "by": "k-health.com"
+    }
+   ]
+  },
+  {
+   "name": "칼슘",
+   "kind": "영양제",
+   "count": 4,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "겨울철 더 중요한 칼슘 섭취…우유로 영양 보충",
+     "link": "https://www.sidae.com/article/2026112714565066420",
+     "t": "2026-11-27T15:05:00+09:00",
+     "by": "sidae.com"
+    },
+    {
+     "title": "칼슘 섭취 부족한 한국인… 겨울철 우유 한 잔이 필요한 이유",
+     "link": "https://www.sportschosun.com/life/2026-11-27/202611270100170860015846",
+     "t": "2026-11-27T11:12:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "한국인 부족 영양소 ‘칼슘’… 겨울철 우유 섭취가 중요한 이유",
+     "link": "https://view.asiae.co.kr/article/2026112710133605686",
+     "t": "2026-11-27T10:15:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "칼슘 섭취 부족한 국민 70.9%···우유 한 잔으로 영양 관리 시작해볼까",
+     "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=56879",
+     "t": "2026-11-27T09:12:00+09:00",
+     "by": "enetnews.co.kr"
     }
    ]
   },

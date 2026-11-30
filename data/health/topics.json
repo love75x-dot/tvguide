@@ -1,15 +1,14 @@
 {
- "updated": "2026-11-30T18:10:55.497716+09:00",
+ "updated": "2026-11-30T19:08:41.040378+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 32,
+   "count": 31,
    "angles": [
     "부작용",
     "효능",
-    "에 좋은",
-    "먹는 법"
+    "에 좋은"
    ],
    "items": [
     {
@@ -88,7 +87,7 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 18,
+   "count": 17,
    "angles": [
     "부작용"
    ],
@@ -128,7 +127,7 @@
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 17,
+   "count": 15,
    "angles": [
     "먹는 법",
     "효능",
@@ -286,44 +285,6 @@
    ]
   },
   {
-   "name": "콜라겐",
-   "kind": "영양제",
-   "count": 10,
-   "angles": [],
-   "items": [
-    {
-     "title": "LG생활건강 생활정원, \"잠들기 전 생기 한 포\" '플라셀 나이트 콜라겐' ...",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363436",
-     "t": "2026-11-30T15:58:00+09:00",
-     "by": "biztribune.co.kr"
-    },
-    {
-     "title": "LG생활건강, '플라셀 나이트 콜라겐'…이디야커피, 국립중앙박물관 특화...",
-     "link": "https://www.newspost.kr/news/articleView.html?idxno=227906",
-     "t": "2026-11-30T14:28:00+09:00",
-     "by": "newspost.kr"
-    },
-    {
-     "title": "LG생활 건강 , '플라셀 나이트 콜라겐'...\"굿나잇 생기 한 포\"",
-     "link": "http://www.metroseoul.co.kr/article/20261130500218",
-     "t": "2026-11-30T12:48:00+09:00",
-     "by": "metroseoul.co.kr"
-    },
-    {
-     "title": "LG생활건강 생활정원, '플라셀 나이트 콜라겐' 출시",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=142056",
-     "t": "2026-11-30T11:08:00+09:00",
-     "by": "popcornnews.net"
-    },
-    {
-     "title": "LG생활건강 생활정원, '플라셀 나이트 콜라겐' 출시…이너뷰티 라인 강...",
-     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133324",
-     "t": "2026-11-30T10:52:00+09:00",
-     "by": "dailysmart.co.kr"
-    }
-   ]
-  },
-  {
    "name": "감기",
    "kind": "질환·증상",
    "count": 9,
@@ -360,6 +321,44 @@
      "link": "https://www.mydaily.co.kr/page/view/2026112814210091078",
      "t": "2026-11-28T14:23:00+09:00",
      "by": "mydaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "콜라겐",
+   "kind": "영양제",
+   "count": 9,
+   "angles": [],
+   "items": [
+    {
+     "title": "LG생활건강 생활정원, \"잠들기 전 생기 한 포\" '플라셀 나이트 콜라겐' ...",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363436",
+     "t": "2026-11-30T15:58:00+09:00",
+     "by": "biztribune.co.kr"
+    },
+    {
+     "title": "LG생활건강, '플라셀 나이트 콜라겐'…이디야커피, 국립중앙박물관 특화...",
+     "link": "https://www.newspost.kr/news/articleView.html?idxno=227906",
+     "t": "2026-11-30T14:28:00+09:00",
+     "by": "newspost.kr"
+    },
+    {
+     "title": "LG생활 건강 , '플라셀 나이트 콜라겐'...\"굿나잇 생기 한 포\"",
+     "link": "http://www.metroseoul.co.kr/article/20261130500218",
+     "t": "2026-11-30T12:48:00+09:00",
+     "by": "metroseoul.co.kr"
+    },
+    {
+     "title": "LG생활건강 생활정원, '플라셀 나이트 콜라겐' 출시",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=142056",
+     "t": "2026-11-30T11:08:00+09:00",
+     "by": "popcornnews.net"
+    },
+    {
+     "title": "LG생활건강 생활정원, '플라셀 나이트 콜라겐' 출시…이너뷰티 라인 강...",
+     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133324",
+     "t": "2026-11-30T10:52:00+09:00",
+     "by": "dailysmart.co.kr"
     }
    ]
   },
@@ -712,52 +711,6 @@
    ]
   },
   {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "비타민마을 모노밀, 크리스찬한센 세계 특허 유산균 적용 '덴마크 프리...",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=401549",
-     "t": "2026-11-30T11:02:00+09:00",
-     "by": "fntoday.co.kr"
-    },
-    {
-     "title": "“장 건강, 유산균만 챙기지 마세요”…식이섬유 풍부한 ‘이 과일’",
-     "link": "https://view.asiae.co.kr/article/2026112716045519061",
-     "t": "2026-11-30T09:10:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "유한양행 공식몰 버들장터, 블랙프라이데이 할인…10월 '유산균' 관심도...",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=202611291249425730d0a8833aad_23",
-     "t": "2026-11-29T12:54:00+09:00",
-     "by": "thebigdata.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "고지혈증",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "일화, 고지혈증 치료 복합제 ‘로제스타오디정’ 출시",
-     "link": "https://sports.khan.co.kr/article/202611280348003?pt=nv",
-     "t": "2026-11-28T03:48:00+09:00",
-     "by": "sports.khan.co.kr"
-    },
-    {
-     "title": "아침 공복에 먹는 음식 들… 뱃살-당뇨-고지혈증 동시에 생겼다, 뭘 먹었...",
-     "link": "https://kormedi.com/?p=2914174",
-     "t": "2026-11-27T19:02:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
    "name": "관절염",
    "kind": "질환·증상",
    "count": 2,
@@ -933,6 +886,26 @@
    ]
   },
   {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "비타민마을 모노밀, 크리스찬한센 세계 특허 유산균 적용 '덴마크 프리...",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=401549",
+     "t": "2026-11-30T11:02:00+09:00",
+     "by": "fntoday.co.kr"
+    },
+    {
+     "title": "유한양행 공식몰 버들장터, 블랙프라이데이 할인…10월 '유산균' 관심도...",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=202611291249425730d0a8833aad_23",
+     "t": "2026-11-29T12:54:00+09:00",
+     "by": "thebigdata.co.kr"
+    }
+   ]
+  },
+  {
    "name": "키위",
    "kind": "식품·제철",
    "count": 2,
@@ -952,6 +925,20 @@
      "link": "https://www.slist.kr/news/articleView.html?idxno=785499",
      "t": "2026-11-28T08:58:00+09:00",
      "by": "slist.kr"
+    }
+   ]
+  },
+  {
+   "name": "고지혈증",
+   "kind": "질환·증상",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "일화, 고지혈증 치료 복합제 ‘로제스타오디정’ 출시",
+     "link": "https://sports.khan.co.kr/article/202611280348003?pt=nv",
+     "t": "2026-11-28T03:48:00+09:00",
+     "by": "sports.khan.co.kr"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:08:43.231351+09:00",
+ "updated": "2026-12-01T01:08:39.212983+09:00",
  "hot": [
   {
    "name": "캐스퍼",
@@ -62,16 +62,6 @@
    "why": []
   },
   {
-   "name": "할리데이비슨",
-   "count": 2,
-   "prev": 5,
-   "rise": -23,
-   "moto": true,
-   "why": [
-    "출시"
-   ]
-  },
-  {
    "name": "그랜저",
    "count": 1,
    "prev": 2,
@@ -86,6 +76,16 @@
    "rise": -37,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "사이버트럭",
+   "count": 1,
+   "prev": 0,
+   "rise": -19,
+   "moto": false,
+   "why": [
+    "중고차 시세"
+   ]
   }
  ],
  "calendar": [
@@ -111,14 +111,6 @@
    "date": "2026-11-28",
    "title": "기아 가 폴란드서 출시 한 도심형 전기차 EV2, 영하 기온서 달린 실제 성적...",
    "link": "https://www.g-enews.com/view.php?ud=2026112810125938292bd56fbc3c_1",
-   "moto": false
-  },
-  {
-   "name": "S클래스",
-   "status": "out",
-   "date": "2026-11-30",
-   "title": "벤츠 S클래스·마이바흐 S클래스, 8월 출시이후 판매 순항",
-   "link": "https://www.busan.com/view/busan/view.php?code=2026112514072529843",
    "moto": false
   }
  ]

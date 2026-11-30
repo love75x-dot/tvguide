@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-01T00:08:43.231351+09:00",
+ "updated": "2026-12-01T01:08:39.212983+09:00",
  "car": [
   {
    "name": "현대차",
    "count": 65,
    "items": [
+    {
+     "title": "中에 ‘수소 사업’ 전진 기지… 현대차의 승부수",
+     "link": "https://www.chosun.com/economy/industry-company/2026/12/01/5FWKHXIW5RA35EURZXR263OLIE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-01T00:34:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "현대차-기아 로봇 ‘모베드’, 첫 직장은 방사성폐기물 관리 시설",
+     "link": "https://www.donga.com/news/Economy/article/all/20261130/135117797/2",
+     "t": "2026-12-01T00:31:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "현대차·기아 모바일로봇 '모베드' 산업현장 투입",
      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074003",
@@ -22,25 +34,25 @@
      "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=92914",
      "t": "2026-11-30T23:52:00+09:00",
      "by": "woodkorea.co.kr"
-    },
-    {
-     "title": "현대차, 전북대병원과 의료지원·피지컬 AI 연구협력 추진",
-     "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51036",
-     "t": "2026-11-30T23:34:00+09:00",
-     "by": "smarttimes.co.kr"
-    },
-    {
-     "title": "FSD가 바꿀 자동차의 미래…정부와 현대차, 머뭇거릴 시간 없다",
-     "link": "http://kor.theasian.asia/archives/423811",
-     "t": "2026-11-30T22:28:00+09:00",
-     "by": "kor.theasian.asia"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 41,
+   "count": 42,
    "items": [
+    {
+     "title": "전남광주서 자율주행 1호차 첫 운행",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/01/5WAROEFEFZDDBHPRAIZA3MI4KI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-01T00:33:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "광주 자율주행 1호차 첫 운행… “도시단위 첫 실증”",
+     "link": "https://www.kmib.co.kr/article/20261130501672",
+     "t": "2026-12-01T00:26:00+09:00",
+     "by": "kmib.co.kr"
+    },
     {
      "title": "광주 도심 누비는 자율주행 차 120대…전국 첫 ‘도시 전체’ 실증",
      "link": "https://www.joongang.co.kr/article/25483383",
@@ -58,24 +70,12 @@
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2025305",
      "t": "2026-11-30T21:40:00+09:00",
      "by": "m-i.kr"
-    },
-    {
-     "title": "' 자율주행 실증도시' 광주, 첫 실증차량 운행 시작",
-     "link": "https://www.ikbc.co.kr/article/view/kbc202611300081",
-     "t": "2026-11-30T21:13:00+09:00",
-     "by": "ikbc.co.kr"
-    },
-    {
-     "title": "국내최초 광주 자율주행 1호차 운행",
-     "link": "https://biz.heraldcorp.com/article/10954456?ref=naver",
-     "t": "2026-11-30T21:12:00+09:00",
-     "by": "biz.heraldcorp.com"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 49,
+   "count": 48,
    "items": [
     {
      "title": "[기자수첩] 전기차 생산 세액공제가 해결해 줄 수 없는 현대 차의 과제",
@@ -111,8 +111,14 @@
   },
   {
    "name": "로봇",
-   "count": 36,
+   "count": 37,
    "items": [
+    {
+     "title": "현대차-기아 로봇 ‘모베드’, 첫 직장은 방사성폐기물 관리 시설",
+     "link": "https://www.donga.com/news/Economy/article/all/20261130/135117797/2",
+     "t": "2026-12-01T00:31:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "원자력환경공단, 첨단 로봇으로 방폐물 관리 무인화 추진",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3768053",
@@ -136,12 +142,6 @@
      "link": "https://zdnet.co.kr/view/?no=20261130094651",
      "t": "2026-11-30T21:26:00+09:00",
      "by": "zdnet.co.kr"
-    },
-    {
-     "title": "로봇이 '방폐장 감시'...위험 실시간 분석",
-     "link": "https://www.tbc.co.kr/news/view?pno=20261130160349AE09352&id=213964",
-     "t": "2026-11-30T21:10:00+09:00",
-     "by": "tbc.co.kr"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:08:43.231351+09:00",
+ "updated": "2026-12-01T01:08:39.212983+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -46,12 +46,24 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 22,
+   "count": 24,
    "angles": [
-    "부작용",
-    "에 좋은"
+    "에 좋은",
+    "부작용"
    ],
    "items": [
+    {
+     "title": "[건강꿀팁] 독감 등교·출근 가능 기준, '해열제' 없이 열이 내린 뒤 24시...",
+     "link": "https://www.wikitree.co.kr/articles/1179175",
+     "t": "2026-12-01T00:42:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "강원 독감 환자 5주 연속 증가⋯예방 접종 등 필수",
+     "link": "https://www.kwnews.co.kr/article/20261130501202",
+     "t": "2026-12-01T00:32:00+09:00",
+     "by": "kwnews.co.kr"
+    },
     {
      "title": "독감 인 줄 알았는데, 한 달 만에 사망… 사인은 ‘췌장암’",
      "link": "https://health.chosun.com/site/data/html_dir/2026/11/30/2026113001830.html",
@@ -69,18 +81,6 @@
      "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248038",
      "t": "2026-11-30T13:34:00+09:00",
      "by": "safetimes.co.kr"
-    },
-    {
-     "title": "독감 입원환자 970명 돌파...초등생 10명 중 1명 의심 증상 '대유행'",
-     "link": "https://theopiniontimes.news/%eb%8f%85%ea%b0%90-%ec%9e%85%ec%9b%90%ed%99%98%ec%9e%90-970%eb%aa%85-%eb%8f%8c%ed%8c%8c-%ec%b4%88%eb%93%b1%ec%83%9d-10%eb%aa%85-%ec%a4%91-1%eb%aa%85-%ec%9d%98%ec%8b%ac-%ec%a6%9d%ec%83%81-%eb%8c%80/",
-     "t": "2026-11-30T10:12:00+09:00",
-     "by": "theopiniontimes.news"
-    },
-    {
-     "title": "독감 의심환자 일주일 새 18.6% 증가",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=848866",
-     "t": "2026-11-29T16:18:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },
@@ -125,57 +125,20 @@
    ]
   },
   {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 15,
-   "angles": [
-    "먹는 법",
-    "효능",
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "\"마운자로 말고 이거 먹으면…\" 미국서 등장한 ' 다이어트 초콜릿'",
-     "link": "https://news.jtbc.co.kr/article/NB12330522?influxDiv=NAVER",
-     "t": "2026-11-30T15:45:00+09:00",
-     "by": "jtbc.co.kr"
-    },
-    {
-     "title": "‘22kg 감량’ 이혜정, 10kg 요요 고백…“ 다이어트 진절머리 난다” [바...",
-     "link": "https://www.donga.com/news/Health/article/all/20261130/135113914/2",
-     "t": "2026-11-30T13:48:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "\"다이어트는 나 자신과의 싸움? '나 자신' 절대 못 이겨\" 아구통 교수 사...",
-     "link": "https://www.ytn.co.kr/_ln/0103_202611301312423570",
-     "t": "2026-11-30T13:12:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "\"마운자로 주사 맞기 무서웠는데\"…美서 등장한 ' 다이어트 초콜릿'에 제...",
-     "link": "https://view.asiae.co.kr/article/2026113010361600078",
-     "t": "2026-11-30T10:38:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "\"마운자로 말고 월 25만원에 하루 한 조각\"…' 다이어트 초콜릿' 등장에...",
-     "link": "https://view.asiae.co.kr/article/2026113010361600078",
-     "t": "2026-11-30T10:38:00+09:00",
-     "by": "view.asiae.co.kr"
-    }
-   ]
-  },
-  {
    "name": "폐렴",
    "kind": "질환·증상",
-   "count": 14,
+   "count": 15,
    "angles": [
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "80세이상 사망 2위…폐렴, 어르신에 더 위험, 왜?",
+     "link": "https://www.newsis.com/view/NISX20261130_0003889312",
+     "t": "2026-12-01T01:01:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "한림대동탄성심병원 \"고령 폐렴 입원환자 절반이 80세 이상…사망 위험...",
      "link": "https://www.cstimes.com/news/articleView.html?idxno=730015",
@@ -199,12 +162,47 @@
      "link": "https://www.news1.kr/bio/welfare-medical/6370956",
      "t": "2026-11-30T17:16:00+09:00",
      "by": "news1.kr"
+    }
+   ]
+  },
+  {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 14,
+   "angles": [
+    "먹는 법",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "배는 부른데, 머리는 고프다… 비만약 ‘갈망 다이어트 ’에 도전",
+     "link": "https://www.donga.com/news/Health/article/all/20261130/135117374/2",
+     "t": "2026-12-01T00:32:00+09:00",
+     "by": "donga.com"
     },
     {
-     "title": "\"RSV, 독감보다 중증 폐렴·사망률 높아…국가필수 예방 접종 지정해야\"",
-     "link": "https://www.mt.co.kr/thebio/2026/11/30/2026113016203369543",
-     "t": "2026-11-30T16:32:00+09:00",
-     "by": "mt.co.kr"
+     "title": "\"마운자로 말고 이거 먹으면…\" 미국서 등장한 ' 다이어트 초콜릿'",
+     "link": "https://news.jtbc.co.kr/article/NB12330522?influxDiv=NAVER",
+     "t": "2026-11-30T15:45:00+09:00",
+     "by": "jtbc.co.kr"
+    },
+    {
+     "title": "‘22kg 감량’ 이혜정, 10kg 요요 고백…“ 다이어트 진절머리 난다” [바...",
+     "link": "https://www.donga.com/news/Health/article/all/20261130/135113914/2",
+     "t": "2026-11-30T13:48:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "\"다이어트는 나 자신과의 싸움? '나 자신' 절대 못 이겨\" 아구통 교수 사...",
+     "link": "https://www.ytn.co.kr/_ln/0103_202611301312423570",
+     "t": "2026-11-30T13:12:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "\"마운자로 주사 맞기 무서웠는데\"…美서 등장한 ' 다이어트 초콜릿'에 제...",
+     "link": "https://view.asiae.co.kr/article/2026113010361600078",
+     "t": "2026-11-30T10:38:00+09:00",
+     "by": "view.asiae.co.kr"
     }
    ]
   },
@@ -484,10 +482,8 @@
   {
    "name": "수면",
    "kind": "운동·생활",
-   "count": 5,
-   "angles": [
-    "부작용"
-   ],
+   "count": 4,
+   "angles": [],
    "items": [
     {
      "title": "[AI 헬스·취미] 회식·야식에 수면 리듬 흔들리는 12월…‘딱 1가지’만",
@@ -512,12 +508,6 @@
      "link": "https://view.asiae.co.kr/article/2026112814245874550",
      "t": "2026-11-28T14:24:00+09:00",
      "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "불면증에 수면 무호흡증 겹치면 심혈관 질환 위험 3배",
-     "link": "https://www.joongang.co.kr/article/25482695",
-     "t": "2026-11-28T00:35:00+09:00",
-     "by": "joongang.co.kr"
     }
    ]
   },
@@ -659,35 +649,6 @@
    ]
   },
   {
-   "name": "면역력",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "효능",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "기업의 성공을 위한 ‘사회적 면역력’ [이보형의 퍼블릭 어페어즈]",
-     "link": "https://www.sedaily.com/article/20120792?ref=naver",
-     "t": "2026-11-30T16:36:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "효모에서 찾은 항암 면역력, 식이 보충제로 키울 수 있을까",
-     "link": "http://www.cancerline.co.kr/html/27459.html",
-     "t": "2026-11-30T11:12:00+09:00",
-     "by": "cancerline.co.kr"
-    },
-    {
-     "title": "“면역력 높이고 다이어트 효과까지”… 16kg 감량 홍현희도 빠진 ‘제...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/26/2026112603227.html",
-     "t": "2026-11-28T01:01:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "걷기",
    "kind": "운동·생활",
    "count": 2,
@@ -776,24 +737,22 @@
    ]
   },
   {
-   "name": "불면증",
+   "name": "면역력",
    "kind": "질환·증상",
    "count": 2,
-   "angles": [
-    "부작용"
-   ],
+   "angles": [],
    "items": [
     {
-     "title": "\"불면증 치료 선택지 넓어진다\"…DORA 등장과 맞춤형 복합치료",
-     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550160",
-     "t": "2026-11-29T10:52:00+09:00",
-     "by": "kpanews.co.kr"
+     "title": "기업의 성공을 위한 ‘사회적 면역력’ [이보형의 퍼블릭 어페어즈]",
+     "link": "https://www.sedaily.com/article/20120792?ref=naver",
+     "t": "2026-11-30T16:36:00+09:00",
+     "by": "sedaily.com"
     },
     {
-     "title": "불면증에 수면 무호흡증 겹치면 심혈관 질환 위험 3배",
-     "link": "https://www.joongang.co.kr/article/25482695",
-     "t": "2026-11-28T00:35:00+09:00",
-     "by": "joongang.co.kr"
+     "title": "효모에서 찾은 항암 면역력, 식이 보충제로 키울 수 있을까",
+     "link": "http://www.cancerline.co.kr/html/27459.html",
+     "t": "2026-11-30T11:12:00+09:00",
+     "by": "cancerline.co.kr"
     }
    ]
   },
@@ -937,6 +896,20 @@
      "link": "https://www.segye.com/newsView/20261128503428?OutUrl=naver",
      "t": "2026-11-28T11:11:00+09:00",
      "by": "segye.com"
+    }
+   ]
+  },
+  {
+   "name": "녹차",
+   "kind": "식품·제철",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "녹차 대 커피…에너지 보충, 집중력 향상에 더 좋은 것은?",
+     "link": "https://kormedi.com/?p=2915117",
+     "t": "2026-11-30T10:06:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   }

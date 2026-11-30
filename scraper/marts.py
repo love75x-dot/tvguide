@@ -210,6 +210,39 @@ def safe(fn, *a, **k):
 ALERT_ON = False          # 마트·다이소 텔레그램 알림 (잠시 꺼둠, 다시 켜려면 True)
 
 
+# ---------------- 반복 알림 막기 ----------------
+TG_SENT = T.DATA / "tg_sent.json"
+
+
+def _words(t):
+    t = re.sub(r"\[[^\]]*\]|\([^)]*\)|<[^>]*>", " ", t)
+    return {w for w in re.findall(r"[가-힣A-Za-z0-9]{2,}", t)}
+
+
+def not_repeated(items, days=14):
+    """이미 보낸 글과 같거나 비슷한(단어 절반 이상 겹침) 글, 같은 묶음 안의 비슷한 글을 뺌"""
+    sent = T.load(TG_SENT, [])
+    cut = str(T.TODAY - dt.timedelta(days=days))
+    old = [set(x["w"]) for x in sent if x.get("d", "") >= cut]
+    out = []
+    for a in items:
+        w = _words(a["title"])
+        if not w:
+            continue
+        sim = lambda o: len(w & o) / max(1, min(len(w), len(o)))
+        if any(sim(o) >= 0.5 for o in old) or any(sim(_words(b["title"])) >= 0.5 for b in out):
+            continue
+        out.append(a)
+    return out
+
+
+def mark_sent(items):
+    sent = T.load(TG_SENT, [])
+    cut = str(T.TODAY - dt.timedelta(days=14))
+    sent = [x for x in sent if x.get("d", "") >= cut] + [{"d": str(T.TODAY), "w": sorted(_words(a["title"]))} for a in items]
+    T.save(TG_SENT, sent[-3000:])
+
+
 def telegram(text):
     token, chat = os.getenv("TELEGRAM_BOT_TOKEN"), os.getenv("TELEGRAM_CHAT_ID")
     if not (token and chat):

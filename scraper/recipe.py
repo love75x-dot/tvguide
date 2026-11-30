@@ -200,7 +200,8 @@ def collect():
     if test or (daily and not first):
         cut = (T.NOW - dt.timedelta(hours=24)).isoformat()
         day_rows = [a for a in rows if a["t"] >= cut and not a.get("yt")]
-        send = sorted(day_rows, key=lambda a: (a["show"] is None, a["t"]))[:10]
+        send = sorted(day_rows, key=lambda a: (a["show"] is None, a["t"]))
+        send = (send[:10] if test else M.not_repeated(send)[:10])
         dish = [d["name"] for d in dishes(day_rows)[:8]]
         if send:
             lines = [("🧪 [테스트] " if test else "") + f"🍳 <b>오늘의 방송 레시피</b> (지난 24시간 {len(day_rows)}건)"
@@ -210,6 +211,8 @@ def collect():
                              f"<a href=\"{html.escape(a['link'])}\">{html.escape(a['title'])}</a>")
             try:
                 M.telegram("".join(lines))
+                if not test:
+                    M.mark_sent(send)
             except Exception as e:
                 print(f"::warning::레시피 알림 실패: {e}")
         if not test:

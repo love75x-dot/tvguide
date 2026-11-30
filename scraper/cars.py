@@ -209,7 +209,7 @@ def collect():
             continue
         used.add(a["cars"][0])
         send.append(a)
-    send = send[:max(0, 6 - today_sent)]
+    send = M.not_repeated(send)[:max(0, 6 - today_sent)]
     if send and not first:
         lines = [f"🚗 <b>신차·자동차 소식 {len(send)}건</b>"]
         for a in send:
@@ -217,6 +217,7 @@ def collect():
                          f"<a href=\"{html.escape(a['link'])}\">{html.escape(a['title'])}</a>")
         try:
             M.telegram("".join(lines))
+            M.mark_sent(send)
             seen["sent"][str(T.TODAY)] = today_sent + len(send)
         except Exception as e:
             print(f"::warning::신차 알림 실패: {e}")

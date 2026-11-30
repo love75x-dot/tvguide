@@ -1,82 +1,88 @@
 {
- "updated": "2026-11-30T11:10:54.999161+09:00",
+ "updated": "2026-11-30T12:08:30.471390+09:00",
  "car": [
   {
    "name": "현대차",
-   "count": 62,
+   "count": 67,
    "items": [
     {
-     "title": "양산 돌입한 현대차·기아 '모베드', 방사성 폐기물 시설 첫 공급",
-     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212247",
-     "t": "2026-11-30T11:10:00+09:00",
-     "by": "lcnews.co.kr"
+     "title": "현대차 그룹 캘리포니아 주행시험장..품질 테스트 누적 주행 3540만km 돌파",
+     "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63328",
+     "t": "2026-11-30T12:04:00+09:00",
+     "by": "dailycar.co.kr"
     },
     {
-     "title": "현대차·기아 모바일 로봇, 방사성폐기물 관리시설 투입",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430254",
-     "t": "2026-11-30T11:08:00+09:00",
-     "by": "daily.hankooki.com"
+     "title": "재경에 힘 싣는 현대차, 외형보다 이익 우선⋯정의선·무뇨스·이승조 ...",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602557",
+     "t": "2026-11-30T12:04:00+09:00",
+     "by": "autodaily.co.kr"
     },
     {
-     "title": "현대차, 새만금 의료 지원체계 구축…전북대병원서 피지컬 AI 검증",
-     "link": "https://www.news1.kr/industry/auto-industry/6370286",
-     "t": "2026-11-30T11:08:00+09:00",
-     "by": "news1.kr"
+     "title": "현대차·기아 로봇 '모베드' 1호, 한국원자력환경공단 안전점검 투입",
+     "link": "http://www.techholic.co.kr/news/articleView.html?idxno=223866",
+     "t": "2026-11-30T11:58:00+09:00",
+     "by": "techholic.co.kr"
     },
     {
-     "title": "현대차, 새만금 정주여건·의료 AI 두 토끼 잡는다…전북대병원과 협력",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02132006645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-11-30T11:08:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "현대차, 인도 2위 탈환 승부수…SUV·전기차·CNG로 반격",
+     "link": "http://www.press9.kr/news/articleView.html?idxno=87261",
+     "t": "2026-11-30T11:54:00+09:00",
+     "by": "press9.kr"
     },
     {
-     "title": "현대차·기아, '모베드' 양산 1호 인도…로봇 사업 상용화 속도",
-     "link": "https://www.ajunews.com/view/20261130101905206",
-     "t": "2026-11-30T11:08:00+09:00",
-     "by": "ajunews.com"
+     "title": "현대차·기아, '모베드' 양산 1호기 인도…현장 투입 시작",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=303962",
+     "t": "2026-11-30T11:54:00+09:00",
+     "by": "financialpost.co.kr"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 44,
+   "count": 41,
    "items": [
     {
-     "title": "광주 자율주행 실증차 30일 도로 투입…연말까지 120대",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3767078",
-     "t": "2026-11-30T11:04:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "광주 ' 자율주행 차 실증' 시작…2028년 완전 무인화 목표",
-     "link": "https://www.news1.kr/local/gwangju-jeonnam/6370236",
-     "t": "2026-11-30T11:01:00+09:00",
+     "title": "[르포] 광주서 자율주행 차 첫 실증 운행…좌회전하자 핸들 '스르륵'",
+     "link": "https://www.news1.kr/local/gwangju-jeonnam/6370304",
+     "t": "2026-11-30T11:50:00+09:00",
      "by": "news1.kr"
     },
     {
-     "title": "서울시, AI· 자율주행 시대 대비 미래지향적 행정체계 추진",
-     "link": "https://hbnpress.com/news/view/1065578130901065",
-     "t": "2026-11-30T10:58:00+09:00",
-     "by": "hbnpress.com"
-    },
-    {
-     "title": "광주 도심 자율주행 차 달린다…현장 실증 본격화",
-     "link": "http://www.gjdream.com/news/articleView.html?idxno=674744",
-     "t": "2026-11-30T10:58:00+09:00",
-     "by": "gjdream.com"
-    },
-    {
-     "title": "출발하는 전남광주 자율주행 실증차",
-     "link": "https://www.news1.kr/photos/8239142",
-     "t": "2026-11-30T10:56:00+09:00",
+     "title": "광주 달리는 'AI 자율주행 차' 대당 4억…사고 발생하면(종합)",
+     "link": "https://www.news1.kr/local/gwangju-jeonnam/6370348",
+     "t": "2026-11-30T11:46:00+09:00",
      "by": "news1.kr"
+    },
+    {
+     "title": "스스로 주행하는 자율주행 차",
+     "link": "https://www.yna.co.kr/view/PYH20261130103300054?input=1196m",
+     "t": "2026-11-30T11:45:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "스스로 움직이는 자율주행 차",
+     "link": "https://www.yna.co.kr/view/PYH20261130102800054?input=1196m",
+     "t": "2026-11-30T11:45:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "시범운행 앞두고 자율주행 차 점검",
+     "link": "https://www.yna.co.kr/view/PYH20261130102500054?input=1196m",
+     "t": "2026-11-30T11:44:00+09:00",
+     "by": "yna.co.kr"
     }
    ]
   },
   {
    "name": "5G 단독모드",
-   "count": 15,
+   "count": 16,
    "items": [
+    {
+     "title": "SK텔레콤, 5G 단독모드 시대 개막…AI 융합·산업 특화 통신시장 공략",
+     "link": "https://news.ifm.kr/news/articleView.html?idxno=485900",
+     "t": "2026-11-30T11:44:00+09:00",
+     "by": "ifm.kr"
+    },
     {
      "title": "SKT, 12월부터 5G 단독모드 상용화···특화 서비스 실증 착수",
      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2498486",
@@ -100,12 +106,6 @@
      "link": "https://www.meconomynews.com/news/articleView.html?idxno=204284",
      "t": "2026-11-30T10:56:00+09:00",
      "by": "meconomynews.com"
-    },
-    {
-     "title": "SKT, '5G 단독모드' 상용화 \"LTE 꼬리표 뗀 '진짜 5G' 시대 연다\"",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147650",
-     "t": "2026-11-30T10:12:00+09:00",
-     "by": "opinionnews.co.kr"
     }
    ]
   },
@@ -113,6 +113,24 @@
    "name": "전기차",
    "count": 28,
    "items": [
+    {
+     "title": "새 자동차 번호판에 무슨 일이? 전기차 출고 문제 없나 [모터그램]",
+     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=250692",
+     "t": "2026-11-30T11:56:00+09:00",
+     "by": "sisunnews.co.kr"
+    },
+    {
+     "title": "현대차, 인도 2위 탈환 승부수…SUV·전기차·CNG로 반격",
+     "link": "http://www.press9.kr/news/articleView.html?idxno=87261",
+     "t": "2026-11-30T11:54:00+09:00",
+     "by": "press9.kr"
+    },
+    {
+     "title": "전기차에 수백억달러 쏟은 車업계, 하이브리드서 도요타 쫓는다",
+     "link": "https://www.newsis.com/view/NISX20261130_0003888616",
+     "t": "2026-11-30T11:18:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "광명시, AI로 공공시설 주차장 전기차 화재 '24시간 감시'",
      "link": "http://www.joygm.com/news/articleView.html?idxno=215642",
@@ -124,67 +142,55 @@
      "link": "https://www.khan.co.kr/article/202611301037001",
      "t": "2026-11-30T10:37:00+09:00",
      "by": "khan.co.kr"
-    },
-    {
-     "title": "인천시설공단, 전기차 화재 대응 '하부 스프링클러 설비' 특허 등록",
-     "link": "https://www.joongboo.com/news/articleView.html?idxno=363743934",
-     "t": "2026-11-30T10:32:00+09:00",
-     "by": "joongboo.com"
-    },
-    {
-     "title": "[단독]국산 전기차 싸진다, 국회 세액공제 가닥…세부조건 막판 조율",
-     "link": "https://www.mt.co.kr/politics/2026/11/30/2026113009592265399",
-     "t": "2026-11-30T10:30:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "“ 전기차 화재 이상무”…광명시, AI로 공공시설 주차장 ‘24시간 감시’",
-     "link": "http://www.inews24.com/view/2031740",
-     "t": "2026-11-30T10:26:00+09:00",
-     "by": "inews24.com"
     }
    ]
   },
   {
-   "name": "지구 883바퀴",
-   "count": 13,
+   "name": "화재",
+   "count": 20,
    "items": [
     {
-     "title": "현대차 그룹, 모하비 사막서 지구 883바퀴 달려…3540만㎞ 주행시험",
-     "link": "http://www.newscape.co.kr/news/articleView.html?idxno=126171",
-     "t": "2026-11-30T09:52:00+09:00",
-     "by": "newscape.co.kr"
+     "title": "데이터로 화재 원인 밝혀내고 AI로 제도 개선까지",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02335366645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-11-30T12:03:00+09:00",
+     "by": "edaily.co.kr"
     },
     {
-     "title": "45도 폭염에 시속 200㎞ 질주… 현대차 , 모하비 사막서 지구 883바퀴 달렸...",
-     "link": "https://www.segye.com/newsView/20261129507738?OutUrl=naver",
-     "t": "2026-11-30T06:07:00+09:00",
-     "by": "segye.com"
+     "title": "소방청, 하반기 특별성과 68건 포상…'불법 냉매 화재 규명' 최고 2000만...",
+     "link": "https://www.etoday.co.kr/news/view/2654497",
+     "t": "2026-11-30T12:02:00+09:00",
+     "by": "etoday.co.kr"
     },
     {
-     "title": "\"지구 883바퀴\"…현대차그룹, 美 주행시험 3540만km 이정표 세웠다",
-     "link": "https://www.apnews.kr/news/articleView.html?idxno=3053690",
-     "t": "2026-11-30T05:26:00+09:00",
-     "by": "apnews.kr"
+     "title": "소방청, 에어컨 화재 1524건 분석해 불법냉매 판매 차단 2000만원 포상",
+     "link": "https://www.fnnews.com/news/202611301017429864",
+     "t": "2026-11-30T12:01:00+09:00",
+     "by": "fnnews.com"
     },
     {
-     "title": "사막에서 지구 883바퀴 거리 주행… 현대차그룹, 혹독한 품질 시험",
-     "link": "https://www.kmib.co.kr/article/20261129501518",
-     "t": "2026-11-30T00:34:00+09:00",
-     "by": "kmib.co.kr"
+     "title": "소방청, '불법 냉매' 에어컨 화재 원인 규명한 공무원에 2000만원 포상",
+     "link": "https://www.mt.co.kr/policy/2026/11/30/2026113011182860605",
+     "t": "2026-11-30T12:00:00+09:00",
+     "by": "mt.co.kr"
     },
     {
-     "title": "45도 사막서 지구 883바퀴 극한 주행 ' 현대차 품질 비결'",
-     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=587892",
-     "t": "2026-11-29T21:43:00+09:00",
-     "by": "ulsanpress.net"
+     "title": "에어컨 불법 냉매 화재 원인 밝혀낸 소방청…포상금 2000만원",
+     "link": "https://www.news1.kr/local/moi/6369775",
+     "t": "2026-11-30T12:00:00+09:00",
+     "by": "news1.kr"
     }
    ]
   },
   {
    "name": "규제",
-   "count": 19,
+   "count": 18,
    "items": [
+    {
+     "title": "EU, 플러그인 하이브리드 배출가스 규제 유예",
+     "link": "https://www.etoday.co.kr/news/view/2654650",
+     "t": "2026-11-30T11:22:00+09:00",
+     "by": "etoday.co.kr"
+    },
     {
      "title": "유럽차 위기에…EU, PHEV 규제 강화 2030년까지 연기",
      "link": "https://zdnet.co.kr/view/?no=20261130094117",
@@ -208,38 +214,50 @@
      "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147645",
      "t": "2026-11-30T07:48:00+09:00",
      "by": "opinionnews.co.kr"
-    },
-    {
-     "title": "유럽연합이 유로7 규제 칼을 빼 든 이유, 배기가스 넘어 브레이크·타이...",
-     "link": "https://www.g-enews.com/view.php?ud=2026113007381239962bd56fbc3c_1",
-     "t": "2026-11-30T07:44:00+09:00",
-     "by": "g-enews.com"
     }
    ]
   }
  ],
  "moto": [
   {
-   "name": "오토바",
-   "count": 11,
+   "name": "신호 위반",
+   "count": 4,
    "items": [
     {
-     "title": "[카드뉴스] 오토바이 주차 한 칸, 권리다 VS 민폐다",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261127001619282",
-     "t": "2026-11-30T08:00:00+09:00",
-     "by": "asiatoday.co.kr"
+     "title": "'신호 위반' 오토바이 들이받고 인도로 돌진…3명 중경상",
+     "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5233461",
+     "t": "2026-11-28T20:11:00+09:00",
+     "by": "mbn.co.kr"
     },
+    {
+     "title": "신호 위반 사고로 오토바이 ·행인 등 3명 중경상…담뱃불에 한밤중 산불",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/11/28/2026112890100.html",
+     "t": "2026-11-28T19:16:00+09:00",
+     "by": "tvchosun.com"
+    },
+    {
+     "title": "[사건을 보다]신호 위반 차량이 오토바이 ‘쾅’…인도까지 돌진",
+     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562078",
+     "t": "2026-11-28T18:51:00+09:00",
+     "by": "ichannela.com"
+    },
+    {
+     "title": "신호 위반 SUV가 오토바이 '쾅'...동탄 사고로 3명 부상",
+     "link": "https://news.jtbc.co.kr/article/NB12330292?influxDiv=NAVER",
+     "t": "2026-11-28T14:19:00+09:00",
+     "by": "jtbc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "오토바 타고",
+   "count": 3,
+   "items": [
     {
      "title": "오토바이 타고 다음 시험장으로",
      "link": "https://www.sedaily.com/article/20120350?ref=naver",
      "t": "2026-11-29T17:56:00+09:00",
      "by": "sedaily.com"
-    },
-    {
-     "title": "외대 논술 마치자 교문 앞 ‘ 오토바이 ’ 행렬...\"다음 학교로 출발\" [한...",
-     "link": "https://www.segye.com/newsView/20261129508741?OutUrl=naver",
-     "t": "2026-11-29T16:39:00+09:00",
-     "by": "segye.com"
     },
     {
      "title": "오토바이 타고 타대학 논술고사장으로",
@@ -248,10 +266,10 @@
      "by": "news1.kr"
     },
     {
-     "title": "11년째 아내가 먹여 살리는데…차 3대· 오토바이 2대 거느린 남편",
-     "link": "https://www.mt.co.kr/entertainment/2026/11/29/2026112910400569035",
-     "t": "2026-11-29T10:46:00+09:00",
-     "by": "mt.co.kr"
+     "title": "수험생 수송 오토바이 타고 바로 다음 학교로",
+     "link": "https://www.newsis.com/view/NISI20261128_0021548110",
+     "t": "2026-11-28T13:05:00+09:00",
+     "by": "newsis.com"
     }
    ]
   }

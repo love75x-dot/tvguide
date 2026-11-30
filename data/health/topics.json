@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30T11:10:54.999161+09:00",
+ "updated": "2026-11-30T12:08:30.471390+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 37,
+   "count": 36,
    "angles": [
     "에 좋은",
     "부작용",
@@ -88,7 +88,7 @@
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 17,
+   "count": 18,
    "angles": [
     "효능",
     "부작용",
@@ -98,6 +98,12 @@
    "items": [
     {
      "title": "\"마운자로 주사 맞기 무서웠는데\"…美서 등장한 ' 다이어트 초콜릿'에 제...",
+     "link": "https://view.asiae.co.kr/article/2026113010361600078",
+     "t": "2026-11-30T10:38:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "\"마운자로 말고 월 25만원에 하루 한 조각\"…' 다이어트 초콜릿' 등장에...",
      "link": "https://view.asiae.co.kr/article/2026113010361600078",
      "t": "2026-11-30T10:38:00+09:00",
      "by": "view.asiae.co.kr"
@@ -119,19 +125,54 @@
      "link": "https://www.newsis.com/view/NISX20261127_0003886633",
      "t": "2026-11-29T00:15:00+09:00",
      "by": "newsis.com"
+    }
+   ]
+  },
+  {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 15,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "희귀·난치질환 136만명 진료비 연 22만 원 줄어…중증 2형 당뇨는 418만...",
+     "link": "https://www.sedaily.com/article/20120467?ref=naver",
+     "t": "2026-11-30T12:02:00+09:00",
+     "by": "sedaily.com"
     },
     {
-     "title": "“조금만 먹어도 배 든든하다”… 30kg 감량 미자 추천 ‘다이어트 메뉴...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702248.html",
-     "t": "2026-11-28T22:01:00+09:00",
-     "by": "health.chosun.com"
+     "title": "희귀·중증난치질환 136만명 의료비 부담 낮춘다…당뇨 관리 기기 급여 적...",
+     "link": "https://www.etnews.com/20261130000185",
+     "t": "2026-11-30T12:01:00+09:00",
+     "by": "etnews.com"
+    },
+    {
+     "title": "희귀ㆍ난치질환자 136만명 의료비 연 22만원↓…당뇨 지원도 확대",
+     "link": "https://www.etoday.co.kr/news/view/2654613",
+     "t": "2026-11-30T12:00:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "당뇨 환자인 내가 오마이뉴스에 마운자로 투약기 쓰는 이유",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289241&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "t": "2026-11-30T10:41:00+09:00",
+     "by": "ohmynews.com"
+    },
+    {
+     "title": "136만 희귀난치 7%로 인하, 당뇨·방광 의료비 문턱 낮춘다",
+     "link": "https://www.pharmnews.com/news/articleView.html?idxno=308428",
+     "t": "2026-11-30T09:48:00+09:00",
+     "by": "pharmnews.com"
     }
    ]
   },
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 15,
+   "count": 14,
    "angles": [
     "부작용"
    ],
@@ -172,10 +213,14 @@
    "name": "단백질",
    "kind": "영양제",
    "count": 12,
-   "angles": [
-    "먹는 법"
-   ],
+   "angles": [],
    "items": [
+    {
+     "title": "“소식해야 젊어진다는데”…적게 안 먹어도 몸속 ‘이 단백질’ 억제하...",
+     "link": "https://kormedi.com/?p=2914983",
+     "t": "2026-11-30T12:03:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "커지는 단백질 시장, 주목받는 농산물 소재",
      "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72322",
@@ -199,53 +244,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628302",
      "t": "2026-11-29T14:40:00+09:00",
      "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "AI로 설계한 인공 단백질, 결함 있는 인슐린 수용체 활성화해 혈당 낮춰",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628273",
-     "t": "2026-11-28T12:42:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 12,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "당뇨 환자인 내가 오마이뉴스에 마운자로 투약기 쓰는 이유",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289241&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "t": "2026-11-30T10:41:00+09:00",
-     "by": "ohmynews.com"
-    },
-    {
-     "title": "136만 희귀난치 7%로 인하, 당뇨·방광 의료비 문턱 낮춘다",
-     "link": "https://www.pharmnews.com/news/articleView.html?idxno=308428",
-     "t": "2026-11-30T09:48:00+09:00",
-     "by": "pharmnews.com"
-    },
-    {
-     "title": "임신성 당뇨 검사 전 금식, 50g과 100g이 다르다",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=413417",
-     "t": "2026-11-29T20:54:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "中 텐센트, AI 신약개발 논문 네이처 게재… 비만·당뇨·암 치료 돌파구",
-     "link": "https://www.g-enews.com/view.php?ud=2026112817301052690c8c1c064d_1",
-     "t": "2026-11-29T05:56:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "건강검진 ‘ 혈당 주의’ 떴다면 필독!…당뇨로 직행하는 최악의 야식·...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/11/28/20261128500030?wlog_tag3=naver",
-     "t": "2026-11-28T23:34:00+09:00",
-     "by": "seoul.co.kr"
     }
    ]
   },
@@ -290,10 +288,8 @@
   {
    "name": "콜레스테롤",
    "kind": "질환·증상",
-   "count": 12,
-   "angles": [
-    "부작용"
-   ],
+   "count": 10,
+   "angles": [],
    "items": [
     {
      "title": "1일 1회 경구제로 콜레스테롤 수치 \"뚝\"",
@@ -330,12 +326,18 @@
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 7,
+   "count": 8,
    "angles": [
-    "에 좋은",
-    "부작용"
+    "부작용",
+    "에 좋은"
    ],
    "items": [
+    {
+     "title": "놀면서 움직이면 치매 위험 ↓ 일하면서 움직이면 치매 위험 ↑",
+     "link": "http://www.whosaeng.com/175740",
+     "t": "2026-11-30T11:14:00+09:00",
+     "by": "whosaeng.com"
+    },
     {
      "title": "책을 읽으면 스트레스도 줄어든다고?…치매 위험까지 낮춘다는데",
      "link": "https://weekly.chosun.com/news/articleView.html?idxno=60169",
@@ -359,12 +361,44 @@
      "link": "http://www.brainmedia.co.kr/BrainScience/25760",
      "t": "2026-11-28T09:24:00+09:00",
      "by": "brainmedia.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [],
+   "items": [
+    {
+     "title": "서울송도병원, 전이성·재발성 대장암 첨단재생의료 임상 연구 참여자 모...",
+     "link": "https://sports.khan.co.kr/article/202611301205003?pt=nv",
+     "t": "2026-11-30T12:06:00+09:00",
+     "by": "sports.khan.co.kr"
     },
     {
-     "title": "대덕구의회, 대상포진·치매·자살 예방 등 보건행정 집중 점검",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=516739",
-     "t": "2026-11-27T19:36:00+09:00",
-     "by": "newsworker.co.kr"
+     "title": "대변 속 DNA로 초기 대장암 84% 잡아낸다…기존 분변잠혈검사보다 '우위...",
+     "link": "https://www.sportschosun.com/life/2026-11-30/202611300100183170016896",
+     "t": "2026-11-30T11:39:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "'대변 DNA 검사' 초기 대장암 민감도 84.2%...분변잠혈검사 능가",
+     "link": "http://www.medical-tribune.co.kr/news/articleView.html?idxno=216087",
+     "t": "2026-11-30T11:36:00+09:00",
+     "by": "medical-tribune.co.kr"
+    },
+    {
+     "title": "초가공식품과 대장암, 종류에 따라 달라",
+     "link": "http://www.cancerline.co.kr/html/27460.html",
+     "t": "2026-11-30T11:14:00+09:00",
+     "by": "cancerline.co.kr"
+    },
+    {
+     "title": "당근 갈아 마셨더니 3주 후 나타난 변화…\"대장암 진행 신호 억제\"",
+     "link": "https://www.mt.co.kr/thebio/2026/11/30/2026112922125823671",
+     "t": "2026-11-30T07:00:00+09:00",
+     "by": "mt.co.kr"
     }
    ]
   },
@@ -447,6 +481,46 @@
    ]
   },
   {
+   "name": "폐렴",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "80세 넘은 초고령 폐렴…\"사망 위험 2배이상 ↑\"",
+     "link": "https://www.newsis.com/view/NISX20261130_0003888623",
+     "t": "2026-11-30T11:37:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "한림대동탄성심병원 \"80세 이상 폐렴 환자, 사망 위험 2.47배 높아\"",
+     "link": "https://www.cnbizm.com/news/articleView.html?idxno=323091",
+     "t": "2026-11-30T11:22:00+09:00",
+     "by": "cnbizm.com"
+    },
+    {
+     "title": "고령 폐렴 입원환자 절반 이상이 '80세 이상'…사망 위험 2.47배 높아",
+     "link": "https://www.sportschosun.com/life/2026-11-30/202611300100183070016885",
+     "t": "2026-11-30T11:20:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "독감 보다 무서운 합병증 '폐렴'…고령자, 열 없어도 기력 떨어지면 의심",
+     "link": "https://www.sisajournal.com/news/articleView.html?idxno=395143",
+     "t": "2026-11-29T12:00:00+09:00",
+     "by": "sisajournal.com"
+    },
+    {
+     "title": "독감 호전되다가 다시 열나… 세균성 폐렴 걸릴 수도, 같은 듯 다른 독...",
+     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=214885",
+     "t": "2026-11-27T15:08:00+09:00",
+     "by": "100ssd.co.kr"
+    }
+   ]
+  },
+  {
    "name": "고지혈증",
    "kind": "질환·증상",
    "count": 4,
@@ -511,42 +585,6 @@
      "link": "https://www.joongang.co.kr/article/25482695",
      "t": "2026-11-28T00:35:00+09:00",
      "by": "joongang.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "우유",
-   "kind": "식품·제철",
-   "count": 4,
-   "angles": [
-    "먹는 법",
-    "효능",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "'바다의 우유' 굴부터 영양 가득 숭어까지… 겨울철 건강 별미[12월 수산...",
-     "link": "https://www.newsis.com/view/NISX20261130_0003888169",
-     "t": "2026-11-30T11:00:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "비살균 우유, 건강상 추가 이점 근거 부족…세균 감염 위험 주의",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628298",
-     "t": "2026-11-29T15:34:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "겨울철 더 중요한 칼슘 섭취…우유로 영양 보충",
-     "link": "https://www.sidae.com/article/2026112714565066420",
-     "t": "2026-11-27T15:05:00+09:00",
-     "by": "sidae.com"
-    },
-    {
-     "title": "칼슘 섭취 부족한 한국인… 겨울철 우유 한 잔이 필요한 이유",
-     "link": "https://www.sportschosun.com/life/2026-11-27/202611270100170860015846",
-     "t": "2026-11-27T11:12:00+09:00",
-     "by": "sportschosun.com"
     }
    ]
   },
@@ -617,42 +655,6 @@
    ]
   },
   {
-   "name": "지방간",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "지방간 환자가 술까지?…\"심방세동 위험 확 뛴다\"",
-     "link": "https://www.newsis.com/view/NISX20261127_0003886418",
-     "t": "2026-11-29T11:01:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "식물성 중심 '지구건강식단', 대사이상 관련 지방간 질환 발생 위험 낮춰",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628292",
-     "t": "2026-11-28T19:24:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "지방간 노인, 술까지 마시면 심방세동 위험 확 오른다",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/26/2026112603336.html",
-     "t": "2026-11-28T15:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "노년기 심방세동 위험 높이는 '지방간'… \"대사 관리 와 함께 음주 습관...",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=102489",
-     "t": "2026-11-27T11:16:00+09:00",
-     "by": "k-health.com"
-    }
-   ]
-  },
-  {
    "name": "걷기",
    "kind": "운동·생활",
    "count": 3,
@@ -682,28 +684,30 @@
    ]
   },
   {
-   "name": "대장암",
+   "name": "고혈압",
    "kind": "질환·증상",
    "count": 3,
-   "angles": [],
+   "angles": [
+    "부작용"
+   ],
    "items": [
     {
-     "title": "당근 갈아 마셨더니 3주 후 나타난 변화…\"대장암 진행 신호 억제\"",
-     "link": "https://www.mt.co.kr/thebio/2026/11/30/2026112922125823671",
-     "t": "2026-11-30T07:00:00+09:00",
-     "by": "mt.co.kr"
+     "title": "아침 거르면 고혈압 위험 12% 높아⋯밥 빨리 먹는 사람도 조심",
+     "link": "https://kormedi.com/?p=2915393",
+     "t": "2026-11-30T12:05:00+09:00",
+     "by": "kormedi.com"
     },
     {
-     "title": "3주간 당근 갈아 마셨더니 '깜짝'…대장암 진행 신호에 제동 걸렸다",
-     "link": "https://www.mt.co.kr/thebio/2026/11/30/2026112922125823671",
-     "t": "2026-11-30T07:00:00+09:00",
-     "by": "mt.co.kr"
+     "title": "광주 광산구, 고혈압·당뇨병 관리 틀 바꾼다",
+     "link": "https://www.geconomy.co.kr/news/article.html?no=326211",
+     "t": "2026-11-28T16:36:00+09:00",
+     "by": "geconomy.co.kr"
     },
     {
-     "title": "서울송도병원, 전이성·재발성 대장암 환자 대상 자가 면역세포 연구 본...",
-     "link": "http://www.bokuennews.com/news/article.html?no=287853",
-     "t": "2026-11-27T13:02:00+09:00",
-     "by": "bokuennews.com"
+     "title": "임신 전 아빠가 먹은 항우울제…자녀 고혈압 위험 높인다?",
+     "link": "https://www.imaeil.com/page/view/2026112716565993562",
+     "t": "2026-11-27T16:59:00+09:00",
+     "by": "imaeil.com"
     }
    ]
   },
@@ -730,6 +734,65 @@
      "link": "https://kormedi.com/?p=2914654",
      "t": "2026-11-28T11:06:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "우유",
+   "kind": "식품·제철",
+   "count": 3,
+   "angles": [
+    "효능",
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "'바다의 우유' 굴부터 영양 가득 숭어까지… 겨울철 건강 별미[12월 수산...",
+     "link": "https://www.newsis.com/view/NISX20261130_0003888169",
+     "t": "2026-11-30T11:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "비살균 우유, 건강상 추가 이점 근거 부족…세균 감염 위험 주의",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628298",
+     "t": "2026-11-29T15:34:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "겨울철 더 중요한 칼슘 섭취…우유로 영양 보충",
+     "link": "https://www.sidae.com/article/2026112714565066420",
+     "t": "2026-11-27T15:05:00+09:00",
+     "by": "sidae.com"
+    }
+   ]
+  },
+  {
+   "name": "지방간",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "지방간 환자가 술까지?…\"심방세동 위험 확 뛴다\"",
+     "link": "https://www.newsis.com/view/NISX20261127_0003886418",
+     "t": "2026-11-29T11:01:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "식물성 중심 '지구건강식단', 대사이상 관련 지방간 질환 발생 위험 낮춰",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628292",
+     "t": "2026-11-28T19:24:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "지방간 노인, 술까지 마시면 심방세동 위험 확 오른다",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/26/2026112603336.html",
+     "t": "2026-11-28T15:01:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   },
@@ -792,34 +855,6 @@
    ]
   },
   {
-   "name": "폐암",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "폐암, 조기 발견과 수술 후 재발 예방에 집중해야",
-     "link": "http://www.newsmp.com/news/articleView.html?idxno=259598",
-     "t": "2026-11-30T06:02:00+09:00",
-     "by": "newsmp.com"
-    },
-    {
-     "title": "“폐암 걸렸을 때 나타나는 증상”… ‘손가락 모양’ 변한다는데",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702093.html",
-     "t": "2026-11-29T16:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "'527억 실탄 장전' 보로노이 … 폐암 신약 임상 키워 FDA 가속승인 도전",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/27/2026112750129.html",
-     "t": "2026-11-27T11:32:00+09:00",
-     "by": "biz.newdaily.co.kr"
-    }
-   ]
-  },
-  {
    "name": "혈압",
    "kind": "질환·증상",
    "count": 3,
@@ -845,28 +880,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702186.html",
      "t": "2026-11-28T04:01:00+09:00",
      "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "광주 광산구, 고혈압·당뇨병 관리 틀 바꾼다",
-     "link": "https://www.geconomy.co.kr/news/article.html?no=326211",
-     "t": "2026-11-28T16:36:00+09:00",
-     "by": "geconomy.co.kr"
-    },
-    {
-     "title": "임신 전 아빠가 먹은 항우울제…자녀 고혈압 위험 높인다?",
-     "link": "https://www.imaeil.com/page/view/2026112716565993562",
-     "t": "2026-11-27T16:59:00+09:00",
-     "by": "imaeil.com"
     }
    ]
   },
@@ -958,25 +971,25 @@
    ]
   },
   {
-   "name": "양배추",
-   "kind": "식품·제철",
+   "name": "면역력",
+   "kind": "질환·증상",
    "count": 2,
    "angles": [
     "효능",
-    "부작용"
+    "에 좋은"
    ],
    "items": [
     {
-     "title": "혈당 관리, 무조건 덜 먹기보다 식단부터…키위·양배추·낫토 주목",
-     "link": "https://www.segye.com/newsView/20261128504260?OutUrl=naver",
-     "t": "2026-11-28T14:08:00+09:00",
-     "by": "segye.com"
+     "title": "효모에서 찾은 항암 면역력, 식이 보충제로 키울 수 있을까",
+     "link": "http://www.cancerline.co.kr/html/27459.html",
+     "t": "2026-11-30T11:12:00+09:00",
+     "by": "cancerline.co.kr"
     },
     {
-     "title": "겨울철 '혈당 관리' 주의보...키위·양배추·낫토 효과 인정",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=785499",
-     "t": "2026-11-28T08:58:00+09:00",
-     "by": "slist.kr"
+     "title": "“면역력 높이고 다이어트 효과까지”… 16kg 감량 홍현희도 빠진 ‘제...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/26/2026112603227.html",
+     "t": "2026-11-28T01:01:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   }

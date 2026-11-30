@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-01T05:08:49.118870+09:00",
+ "updated": "2026-12-01T06:08:39.708007+09:00",
  "hot": [
+  {
+   "name": "아반떼",
+   "count": 3,
+   "prev": 0,
+   "rise": -34,
+   "moto": false,
+   "why": [
+    "중고차 시세"
+   ]
+  },
   {
    "name": "캐스퍼",
    "count": 3,
@@ -27,16 +37,6 @@
    "moto": false,
    "why": [
     "리콜"
-   ]
-  },
-  {
-   "name": "아반떼",
-   "count": 2,
-   "prev": 0,
-   "rise": -34,
-   "moto": false,
-   "why": [
-    "중고차 시세"
    ]
   },
   {
@@ -72,20 +72,24 @@
    "why": []
   },
   {
-   "name": "EV4",
+   "name": "EV9",
    "count": 1,
    "prev": 0,
-   "rise": -30,
+   "rise": -31,
    "moto": false,
-   "why": []
+   "why": [
+    "가격 인하"
+   ]
   },
   {
-   "name": "그랜저",
+   "name": "셀토스",
    "count": 1,
-   "prev": 2,
-   "rise": -28,
+   "prev": 0,
+   "rise": -34,
    "moto": false,
-   "why": []
+   "why": [
+    "출시"
+   ]
   }
  ],
  "calendar": [
@@ -111,6 +115,14 @@
    "date": "2026-11-28",
    "title": "기아 가 폴란드서 출시 한 도심형 전기차 EV2, 영하 기온서 달린 실제 성적...",
    "link": "https://www.g-enews.com/view.php?ud=2026112810125938292bd56fbc3c_1",
+   "moto": false
+  },
+  {
+   "name": "셀토스",
+   "status": "out",
+   "date": "2026-12-01",
+   "title": "기아 2세대 셀토스 하이브리드 스페인 출시 …연비 23% 개선·V2L 첫 탑재",
+   "link": "https://www.g-enews.com/view.php?ud=2026120104445395802bd56fbc3c_1",
    "moto": false
   }
  ]

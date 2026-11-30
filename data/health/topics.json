@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T06:08:39.708007+09:00",
+ "updated": "2026-12-01T07:08:37.334129+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -46,7 +46,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 24,
+   "count": 23,
    "angles": [
     "에 좋은",
     "부작용"
@@ -283,46 +283,6 @@
    ]
   },
   {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "감기 걸리면 천식 악화되는 이유 규명…핵심 단백질 G-CSF 주목",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628302",
-     "t": "2026-11-29T14:40:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "몇 시간 만에 38도 고열·몸살… 감기와 완전히 다른 독감 의 시작 증상",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766326",
-     "t": "2026-11-29T09:40:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "당뇨병 환자는 감기 관리 법도 다르다… 약 함부로 먹지 말고, 혈당 자주...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702301.html",
-     "t": "2026-11-28T21:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "[건강꿀팁] 감기· 독감 차이와 증상 , 병원에 가야 하는 기준 '위험 신호...",
-     "link": "https://www.wikitree.co.kr/articles/1178611",
-     "t": "2026-11-28T17:12:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "\" 감기 조심하세요\" 한국전력·OK저축은행 선수단 감기 로 '콜록 콜록' [MD...",
-     "link": "https://www.mydaily.co.kr/page/view/2026112814210091078",
-     "t": "2026-11-28T14:23:00+09:00",
-     "by": "mydaily.co.kr"
-    }
-   ]
-  },
-  {
    "name": "콜라겐",
    "kind": "영양제",
    "count": 8,
@@ -357,6 +317,46 @@
      "link": "http://www.popcornnews.net/news/articleView.html?idxno=142056",
      "t": "2026-11-30T11:08:00+09:00",
      "by": "popcornnews.net"
+    }
+   ]
+  },
+  {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "감기 걸리면 천식 악화되는 이유 규명…핵심 단백질 G-CSF 주목",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628302",
+     "t": "2026-11-29T14:40:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "몇 시간 만에 38도 고열·몸살… 감기와 완전히 다른 독감 의 시작 증상",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766326",
+     "t": "2026-11-29T09:40:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "당뇨병 환자는 감기 관리 법도 다르다… 약 함부로 먹지 말고, 혈당 자주...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702301.html",
+     "t": "2026-11-28T21:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "[건강꿀팁] 감기· 독감 차이와 증상 , 병원에 가야 하는 기준 '위험 신호...",
+     "link": "https://www.wikitree.co.kr/articles/1178611",
+     "t": "2026-11-28T17:12:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "\" 감기 조심하세요\" 한국전력·OK저축은행 선수단 감기 로 '콜록 콜록' [MD...",
+     "link": "https://www.mydaily.co.kr/page/view/2026112814210091078",
+     "t": "2026-11-28T14:23:00+09:00",
+     "by": "mydaily.co.kr"
     }
    ]
   },
@@ -741,6 +741,26 @@
    ]
   },
   {
+   "name": "마그네슘",
+   "kind": "영양제",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "정관장, 칼슘·마그네슘 담은 어린이 영양제 '아이칼슘' 출시",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304127",
+     "t": "2026-12-01T06:58:00+09:00",
+     "by": "financialpost.co.kr"
+    },
+    {
+     "title": "닥터루템, ‘이시형 박사의 인생 마그네슘 영양제’ 누적 판매 700만 병...",
+     "link": "https://www.sentv.co.kr/article/view/sentv202611230078",
+     "t": "2026-11-29T09:02:00+09:00",
+     "by": "sentv.co.kr"
+    }
+   ]
+  },
+  {
    "name": "면역력",
    "kind": "질환·증상",
    "count": 2,
@@ -870,6 +890,26 @@
    ]
   },
   {
+   "name": "폐암",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "허가 반려 수 주 만의 대반전…서밋의 폐암 신약, 키트루다 벽 넘자 주...",
+     "link": "https://www.g-enews.com/view.php?ud=202612010635067872fda4f5ab74_1",
+     "t": "2026-12-01T07:04:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "“폐암 걸렸을 때 나타나는 증상”… ‘손가락 모양’ 변한다는데",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702093.html",
+     "t": "2026-11-29T16:01:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "고지혈증",
    "kind": "질환·증상",
    "count": 1,
@@ -880,34 +920,6 @@
      "link": "http://aftertherain.kr/sub/contents/view.php?seq=98484",
      "t": "2026-11-30T19:40:00+09:00",
      "by": "aftertherain.kr"
-    }
-   ]
-  },
-  {
-   "name": "김치",
-   "kind": "식품·제철",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "김치 담그다 병원 갈라…김장철 무릎·허리 건강 지키려면",
-     "link": "https://www.segye.com/newsView/20261128503428?OutUrl=naver",
-     "t": "2026-11-28T11:11:00+09:00",
-     "by": "segye.com"
-    }
-   ]
-  },
-  {
-   "name": "녹차",
-   "kind": "식품·제철",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "녹차 대 커피…에너지 보충, 집중력 향상에 더 좋은 것은?",
-     "link": "https://kormedi.com/?p=2915117",
-     "t": "2026-11-30T10:06:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   }

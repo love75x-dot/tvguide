@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30T12:08:30.471390+09:00",
+ "updated": "2026-11-30T13:08:42.795019+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 36,
+   "count": 35,
    "angles": [
     "에 좋은",
     "부작용",
@@ -131,12 +131,24 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 15,
+   "count": 17,
    "angles": [
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "희귀·난치질환자 136만명 의료비 부담 낮춘다…당뇨 기기 지원도 확대",
+     "link": "https://www.g-enews.com/view.php?ud=202611301207504453ea13369bfa_1",
+     "t": "2026-11-30T12:14:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "희귀·난치질환 본인부담 7%로…중증 2형 당뇨 지원 확대",
+     "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81219",
+     "t": "2026-11-30T12:12:00+09:00",
+     "by": "hitnews.co.kr"
+    },
     {
      "title": "희귀·난치질환 136만명 진료비 연 22만 원 줄어…중증 2형 당뇨는 418만...",
      "link": "https://www.sedaily.com/article/20120467?ref=naver",
@@ -154,25 +166,13 @@
      "link": "https://www.etoday.co.kr/news/view/2654613",
      "t": "2026-11-30T12:00:00+09:00",
      "by": "etoday.co.kr"
-    },
-    {
-     "title": "당뇨 환자인 내가 오마이뉴스에 마운자로 투약기 쓰는 이유",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289241&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "t": "2026-11-30T10:41:00+09:00",
-     "by": "ohmynews.com"
-    },
-    {
-     "title": "136만 희귀난치 7%로 인하, 당뇨·방광 의료비 문턱 낮춘다",
-     "link": "https://www.pharmnews.com/news/articleView.html?idxno=308428",
-     "t": "2026-11-30T09:48:00+09:00",
-     "by": "pharmnews.com"
     }
    ]
   },
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 14,
+   "count": 13,
    "angles": [
     "부작용"
    ],
@@ -206,6 +206,44 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766326",
      "t": "2026-11-29T09:40:00+09:00",
      "by": "gukjenews.com"
+    }
+   ]
+  },
+  {
+   "name": "오미자",
+   "kind": "식품·제철",
+   "count": 13,
+   "angles": [],
+   "items": [
+    {
+     "title": "[문경 24시] 문경시, 오미자·콩 활용 기능 성 식품 특허 전용실시권 확...",
+     "link": "https://www.sisajournal.com/news/articleView.html?idxno=395641",
+     "t": "2026-11-30T12:45:00+09:00",
+     "by": "sisajournal.com"
+    },
+    {
+     "title": "문경시, 오미자 이용 건강 식품 특허 기술이전 계약",
+     "link": "https://tk.newdaily.co.kr/site/data/html/2026/11/30/2026113050083.html",
+     "t": "2026-11-30T10:22:00+09:00",
+     "by": "tk.newdaily.co.kr"
+    },
+    {
+     "title": "경북 문경 특산물 ‘오미자’…“식후 혈당 상승 억제 기능 성 인정 받았...",
+     "link": "https://www.kmib.co.kr/article/20261130500094",
+     "t": "2026-11-30T09:22:00+09:00",
+     "by": "kmib.co.kr"
+    },
+    {
+     "title": "문경시, 오미자 혈당 조절 기능 성 특허기술 독점 사업화 권한 확보",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089086",
+     "t": "2026-11-29T15:12:00+09:00",
+     "by": "shinailbo.co.kr"
+    },
+    {
+     "title": "문경 오미자, 7년 연구 끝에 기능 성 인정…특허 독점 사업권 확보",
+     "link": "https://www.kbmaeil.com/article/20261129500328",
+     "t": "2026-11-29T13:06:00+09:00",
+     "by": "kbmaeil.com"
     }
    ]
   },
@@ -244,44 +282,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628302",
      "t": "2026-11-29T14:40:00+09:00",
      "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "오미자",
-   "kind": "식품·제철",
-   "count": 12,
-   "angles": [],
-   "items": [
-    {
-     "title": "문경시, 오미자 이용 건강 식품 특허 기술이전 계약",
-     "link": "https://tk.newdaily.co.kr/site/data/html/2026/11/30/2026113050083.html",
-     "t": "2026-11-30T10:22:00+09:00",
-     "by": "tk.newdaily.co.kr"
-    },
-    {
-     "title": "경북 문경 특산물 ‘오미자’…“식후 혈당 상승 억제 기능 성 인정 받았...",
-     "link": "https://www.kmib.co.kr/article/20261130500094",
-     "t": "2026-11-30T09:22:00+09:00",
-     "by": "kmib.co.kr"
-    },
-    {
-     "title": "문경시, 오미자 혈당 조절 기능 성 특허기술 독점 사업화 권한 확보",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089086",
-     "t": "2026-11-29T15:12:00+09:00",
-     "by": "shinailbo.co.kr"
-    },
-    {
-     "title": "문경 오미자, 7년 연구 끝에 기능 성 인정…특허 독점 사업권 확보",
-     "link": "https://www.kbmaeil.com/article/20261129500328",
-     "t": "2026-11-29T13:06:00+09:00",
-     "by": "kbmaeil.com"
-    },
-    {
-     "title": "문경시, 한국 식품 연구원과 오미자 기술이전 협약",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=731456",
-     "t": "2026-11-29T11:40:00+09:00",
-     "by": "hidomin.com"
     }
    ]
   },
@@ -365,9 +365,47 @@
    ]
   },
   {
+   "name": "콜라겐",
+   "kind": "영양제",
+   "count": 8,
+   "angles": [],
+   "items": [
+    {
+     "title": "LG생활 건강 , '플라셀 나이트 콜라겐'...\"굿나잇 생기 한 포\"",
+     "link": "http://www.metroseoul.co.kr/article/20261130500218",
+     "t": "2026-11-30T12:48:00+09:00",
+     "by": "metroseoul.co.kr"
+    },
+    {
+     "title": "LG생활건강 생활정원, '플라셀 나이트 콜라겐' 출시",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=142056",
+     "t": "2026-11-30T11:08:00+09:00",
+     "by": "popcornnews.net"
+    },
+    {
+     "title": "LG생활건강 생활정원, '플라셀 나이트 콜라겐' 출시…이너뷰티 라인 강...",
+     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133324",
+     "t": "2026-11-30T10:52:00+09:00",
+     "by": "dailysmart.co.kr"
+    },
+    {
+     "title": "LG생활건강 '생활정원', 밤에 즐기는 액상 스틱 '플라셀 나이트 콜라겐...",
+     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=88615",
+     "t": "2026-11-30T10:30:00+09:00",
+     "by": "pointe.co.kr"
+    },
+    {
+     "title": "LG생활건강 생활정원, 콜라겐 3000mg 담은 '플라셀 나이트 콜라겐' 출시",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550262",
+     "t": "2026-11-30T10:02:00+09:00",
+     "by": "kpanews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "대장암",
    "kind": "질환·증상",
-   "count": 7,
+   "count": 6,
    "angles": [],
    "items": [
     {
@@ -399,84 +437,6 @@
      "link": "https://www.mt.co.kr/thebio/2026/11/30/2026112922125823671",
      "t": "2026-11-30T07:00:00+09:00",
      "by": "mt.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "콜라겐",
-   "kind": "영양제",
-   "count": 7,
-   "angles": [],
-   "items": [
-    {
-     "title": "LG생활건강 생활정원, '플라셀 나이트 콜라겐' 출시",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=142056",
-     "t": "2026-11-30T11:08:00+09:00",
-     "by": "popcornnews.net"
-    },
-    {
-     "title": "LG생활건강 생활정원, '플라셀 나이트 콜라겐' 출시…이너뷰티 라인 강...",
-     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133324",
-     "t": "2026-11-30T10:52:00+09:00",
-     "by": "dailysmart.co.kr"
-    },
-    {
-     "title": "LG생활건강 '생활정원', 밤에 즐기는 액상 스틱 '플라셀 나이트 콜라겐...",
-     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=88615",
-     "t": "2026-11-30T10:30:00+09:00",
-     "by": "pointe.co.kr"
-    },
-    {
-     "title": "LG생활건강 생활정원, 콜라겐 3000mg 담은 '플라셀 나이트 콜라겐' 출시",
-     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550262",
-     "t": "2026-11-30T10:02:00+09:00",
-     "by": "kpanews.co.kr"
-    },
-    {
-     "title": "LG생활건강, 콜라겐 3000mg 담은 액상 스틱 '플라셀 나이트 콜라겐' 출시",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90427",
-     "t": "2026-11-30T09:46:00+09:00",
-     "by": "industrynews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "불면증",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "\"불면증 치료 선택지 넓어진다\"…DORA 등장과 맞춤형 복합치료",
-     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550160",
-     "t": "2026-11-29T10:52:00+09:00",
-     "by": "kpanews.co.kr"
-    },
-    {
-     "title": "불면증에 수면 무호흡증 겹치면 심혈관 질환 위험 3배",
-     "link": "https://www.joongang.co.kr/article/25482695",
-     "t": "2026-11-28T00:35:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "\"잠못드는 2030, 수면부족-불면증 구별 필요\"",
-     "link": "https://dailymedi.com/news/news_view.php?wr_id=943071",
-     "t": "2026-11-27T17:54:00+09:00",
-     "by": "dailymedi.com"
-    },
-    {
-     "title": "성인 틱장애, 불면증·공황장애 동반되면 자율신경실조증 검사·치료 필...",
-     "link": "http://www.bokuennews.com/news/article.html?no=287862",
-     "t": "2026-11-27T14:58:00+09:00",
-     "by": "bokuennews.com"
-    },
-    {
-     "title": "불면증·강박증·불안장애, 증상 간 상호작용 고려한 진단과 치료 중요",
-     "link": "https://edu.donga.com/news/articleView.html?idxno=114122",
-     "t": "2026-11-27T13:08:00+09:00",
-     "by": "edu.donga.com"
     }
    ]
   },
@@ -551,6 +511,40 @@
      "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=214863",
      "t": "2026-11-27T15:08:00+09:00",
      "by": "100ssd.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "불면증",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "\"불면증 치료 선택지 넓어진다\"…DORA 등장과 맞춤형 복합치료",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550160",
+     "t": "2026-11-29T10:52:00+09:00",
+     "by": "kpanews.co.kr"
+    },
+    {
+     "title": "불면증에 수면 무호흡증 겹치면 심혈관 질환 위험 3배",
+     "link": "https://www.joongang.co.kr/article/25482695",
+     "t": "2026-11-28T00:35:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "\"잠못드는 2030, 수면부족-불면증 구별 필요\"",
+     "link": "https://dailymedi.com/news/news_view.php?wr_id=943071",
+     "t": "2026-11-27T17:54:00+09:00",
+     "by": "dailymedi.com"
+    },
+    {
+     "title": "성인 틱장애, 불면증·공황장애 동반되면 자율신경실조증 검사·치료 필...",
+     "link": "http://www.bokuennews.com/news/article.html?no=287862",
+     "t": "2026-11-27T14:58:00+09:00",
+     "by": "bokuennews.com"
     }
    ]
   },
@@ -651,6 +645,42 @@
      "link": "https://www.hidomin.com/news/articleView.html?idxno=731342",
      "t": "2026-11-27T16:08:00+09:00",
      "by": "hidomin.com"
+    }
+   ]
+  },
+  {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용",
+    "효능",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "KGC, 겨울철 기온 급락에 따른 혈압 상승 위험 짚어…홍삼 혈행 연구 2건...",
+     "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33526",
+     "t": "2026-11-30T12:26:00+09:00",
+     "by": "fieldnews.kr"
+    },
+    {
+     "title": "영하 추위 뒤 영상 10도…널뛰는 날씨, 혈압 관리 어떻게 해야 할까 [건...",
+     "link": "https://www.segye.com/newsView/20261127511584?OutUrl=naver",
+     "t": "2026-11-28T20:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "혈압이 정상이어도 안심 못 해…심장성 쇼크, 몸의 변화 함께 살펴야",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01436646645650312&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-11-28T08:07:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "“혈압 떨어뜨리는 효과 ”… 아침에 즙 내서 한 잔 마시면 좋은 ‘쌉싸...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702186.html",
+     "t": "2026-11-28T04:01:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   },
@@ -851,35 +881,6 @@
      "link": "https://www.slist.kr/news/articleView.html?idxno=785499",
      "t": "2026-11-28T08:58:00+09:00",
      "by": "slist.kr"
-    }
-   ]
-  },
-  {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "효능",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "영하 추위 뒤 영상 10도…널뛰는 날씨, 혈압 관리 어떻게 해야 할까 [건...",
-     "link": "https://www.segye.com/newsView/20261127511584?OutUrl=naver",
-     "t": "2026-11-28T20:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "혈압이 정상이어도 안심 못 해…심장성 쇼크, 몸의 변화 함께 살펴야",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01436646645650312&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-11-28T08:07:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "“혈압 떨어뜨리는 효과 ”… 아침에 즙 내서 한 잔 마시면 좋은 ‘쌉싸...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112702186.html",
-     "t": "2026-11-28T04:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },

@@ -1,6 +1,8 @@
 {
- "updated": "2026-11-30T08:08:29.280653+09:00",
- "ended": [],
+ "updated": "2026-11-30T08:58:31.363272+09:00",
+ "ended": [
+  "생생정보"
+ ],
  "articles": [
   {
    "title": "'알토란' 신효섭 '매운돼지갈비찜'·재희 양파백숙·닭알탕수육 레시피 ...",
@@ -31,13 +33,6 @@
    "by": "joynews24.com"
   },
   {
-   "title": "‘뱀탕→바퀴벌레라면’… 솔라, 이색 먹방에 서장훈 질색 (‘아는형님...",
-   "link": "https://www.mk.co.kr/article/12220782",
-   "t": "2026-11-28T22:45:00+09:00",
-   "show": "아는 형님",
-   "by": "mk.co.kr"
-  },
-  {
    "title": "쥬얼리 서인영, 다이어트 떡볶이 레시피 …재혼 근황",
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288373",
    "t": "2026-11-28T14:10:00+09:00",
@@ -59,14 +54,41 @@
    "by": "sports.khan.co.kr"
   },
   {
-   "title": "에이핑크·휘인·후이, 캐럴로 뭉쳤다…12월 1일 '크리스마스 레시피 ' 발...",
-   "link": "https://www.sportschosun.com/entertainment/2026-11-27/202611270100170290015731",
-   "t": "2026-11-27T08:53:00+09:00",
-   "show": null,
-   "by": "sportschosun.com"
+   "title": "' 생생정보 ' 김치찌개 vs 김치만두전골, 천안·철원 맛집 대결",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=567229",
+   "t": "2026-11-27T17:58:00+09:00",
+   "show": "생생정보",
+   "by": "joongangenews.com"
+  },
+  {
+   "title": "' 생생정보 ' 구례 우리밀 팥빵, 김치찌개·김치만두전골 맛집",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16287932",
+   "t": "2026-11-27T15:42:00+09:00",
+   "show": "생생정보",
+   "by": "topstarnews.net"
   }
  ],
  "dishes": [
+  {
+   "name": "김치찌개",
+   "count": 2,
+   "shows": [
+    "생생정보"
+   ],
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=567229",
+   "title": "' 생생정보 ' 김치찌개 vs 김치만두전골, 천안·철원 맛집 대결",
+   "t": "2026-11-27T17:58:00+09:00"
+  },
+  {
+   "name": "김치만두전골",
+   "count": 2,
+   "shows": [
+    "생생정보"
+   ],
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=567229",
+   "title": "' 생생정보 ' 김치찌개 vs 김치만두전골, 천안·철원 맛집 대결",
+   "t": "2026-11-27T17:58:00+09:00"
+  },
   {
    "name": "매운돼지갈비찜",
    "count": 2,
@@ -78,24 +100,14 @@
    "t": "2026-11-29T17:16:00+09:00"
   },
   {
-   "name": "뱀탕",
+   "name": "팥빵",
    "count": 1,
    "shows": [
-    "아는 형님"
+    "생생정보"
    ],
-   "link": "https://www.mk.co.kr/article/12220782",
-   "title": "‘뱀탕→바퀴벌레라면’… 솔라, 이색 먹방에 서장훈 질색 (‘아는형님...",
-   "t": "2026-11-28T22:45:00+09:00"
-  },
-  {
-   "name": "바퀴벌레라면",
-   "count": 1,
-   "shows": [
-    "아는 형님"
-   ],
-   "link": "https://www.mk.co.kr/article/12220782",
-   "title": "‘뱀탕→바퀴벌레라면’… 솔라, 이색 먹방에 서장훈 질색 (‘아는형님...",
-   "t": "2026-11-28T22:45:00+09:00"
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16287932",
+   "title": "' 생생정보 ' 구례 우리밀 팥빵, 김치찌개·김치만두전골 맛집",
+   "t": "2026-11-27T15:42:00+09:00"
   }
  ]
 }

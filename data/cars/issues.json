@@ -1,46 +1,100 @@
 {
- "updated": "2026-11-30T17:10:49.146395+09:00",
+ "updated": "2026-11-30T18:10:55.497716+09:00",
  "car": [
   {
    "name": "현대차",
-   "count": 81,
+   "count": 74,
    "items": [
     {
-     "title": "실적 부진에도 무뇨스 연임…현대차, 북미 사업 연속성 택했다",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026113016052277838",
-     "t": "2026-11-30T17:10:00+09:00",
-     "by": "newsway.co.kr"
+     "title": "현대차·기아 로봇 ‘모베드’ 1호, 방폐물 시설 안전지킨다",
+     "link": "https://www.sentv.co.kr/article/view/sentv202611300175",
+     "t": "2026-11-30T18:08:00+09:00",
+     "by": "sentv.co.kr"
     },
     {
-     "title": "호세 무뇨스 현대차 사장, 美·유럽 잇따라 방문…\"글로벌 핵심 시장 점...",
-     "link": "https://www.newsis.com/view/NISX20261130_0003888810",
-     "t": "2026-11-30T17:08:00+09:00",
-     "by": "newsis.com"
+     "title": "현대차·전북대병원, 새만금 의료지원·피지컬 AI 협력",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=631941",
+     "t": "2026-11-30T18:04:00+09:00",
+     "by": "cbci.co.kr"
     },
     {
-     "title": "원자력환경공단, 방폐장에 현대차·기아 자율주행 로봇 투입",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509686",
-     "t": "2026-11-30T17:06:00+09:00",
-     "by": "pinpointnews.co.kr"
+     "title": "현대차·기아 모베드 양산 1호 인도… 원자력 시설 안전관리 투입",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002208",
+     "t": "2026-11-30T17:58:00+09:00",
+     "by": "it.chosun.com"
     },
     {
-     "title": "현대차, '재무통' 이승조 재경본부장 대표이사 신규 선임(종합)",
-     "link": "http://www.metroseoul.co.kr/article/20261130500583",
-     "t": "2026-11-30T17:06:00+09:00",
-     "by": "metroseoul.co.kr"
+     "title": "원자력환경공단, 현대차·기아 로보틱스랩 '모베드' 양산 1호기 방폐장...",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905003",
+     "t": "2026-11-30T17:54:00+09:00",
+     "by": "newsworks.co.kr"
     },
     {
-     "title": "현대차, 전북대병원과 새만금 임직원 의료지원·피지컬 AI 협력",
-     "link": "http://www.inews24.com/view/2032026",
-     "t": "2026-11-30T17:05:00+09:00",
-     "by": "inews24.com"
+     "title": "현대차·전북대병원, 새만금 의료지원 협약…병원 로봇 도입 검토",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5060626",
+     "t": "2026-11-30T17:52:00+09:00",
+     "by": "newsinside.kr"
+    }
+   ]
+  },
+  {
+   "name": "전기차",
+   "count": 52,
+   "items": [
+    {
+     "title": "국내에서 만든 전기차 도 세액공제…수출용 제외·공제액은 시행령에",
+     "link": "https://www.mt.co.kr/politics/2026/11/30/2026113015150291691",
+     "t": "2026-11-30T18:07:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "인천시설공단, 전기차 화재 대응 특허 등록 … 바닥 매립형 스프링클러...",
+     "link": "https://ic.newdaily.co.kr/site/data/html/2026/11/30/2026113050373.html",
+     "t": "2026-11-30T18:04:00+09:00",
+     "by": "ic.newdaily.co.kr"
+    },
+    {
+     "title": "대통령은 국가가 뛰라는데…재경부만 '전기차 브레이크'",
+     "link": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611300116&t=NNv",
+     "t": "2026-11-30T17:54:00+09:00",
+     "by": "wowtv.co.kr"
+    },
+    {
+     "title": "중국산 거센 질주에 안방 내줄라… K-전기차 세제 지원 시동",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261201010011798",
+     "t": "2026-11-30T17:46:00+09:00",
+     "by": "asiatoday.co.kr"
+    },
+    {
+     "title": "전기차 국내생산세액공제 대상 포함… 국회 조세소위 통과",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002206",
+     "t": "2026-11-30T17:46:00+09:00",
+     "by": "it.chosun.com"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 45,
+   "count": 43,
    "items": [
+    {
+     "title": "원자력환경공단, 경주 방폐장에 자율주행 로봇 '모베드' 도입",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092585",
+     "t": "2026-11-30T17:54:00+09:00",
+     "by": "kyongbuk.co.kr"
+    },
+    {
+     "title": "현대차, 자율주행 총력…광주서 '아트리아 AI' 담금질",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=758936",
+     "t": "2026-11-30T17:44:00+09:00",
+     "by": "econovill.com"
+    },
+    {
+     "title": "'광주 자율주행 실증도시' 시작···전택노련 '단계별 영향 평가' 요구",
+     "link": "https://www.laborplus.co.kr/news/articleView.html?idxno=41938",
+     "t": "2026-11-30T17:40:00+09:00",
+     "by": "laborplus.co.kr"
+    },
     {
      "title": "원자력환경공단, 방폐장에 현대차·기아 자율주행 로봇 투입",
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509686",
@@ -52,48 +106,30 @@
      "link": "https://kjmbc.co.kr/NewsArticle/1547993",
      "t": "2026-11-30T17:05:00+09:00",
      "by": "kjmbc.co.kr"
-    },
-    {
-     "title": "오늘의 포토〉 첫 실증 운행 나선 광주 자율주행 1호차",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088279",
-     "t": "2026-11-30T17:05:00+09:00",
-     "by": "jnilbo.com"
-    },
-    {
-     "title": "인천 자율주행 시범지구 또 'E등급' ···국토부 \"운영계획·재정지원 ...",
-     "link": "https://www.incheontoday.com/news/articleView.html?idxno=327089",
-     "t": "2026-11-30T16:52:00+09:00",
-     "by": "incheontoday.com"
-    },
-    {
-     "title": "'대당 4억' 자율주행 차, 30일부터 광주 누빈다…사고 나면 책임은?",
-     "link": "https://www.pressian.com/pages/articles/2026113016362015123?utm_source=naver&utm_medium=search",
-     "t": "2026-11-30T16:43:00+09:00",
-     "by": "pressian.com"
     }
    ]
   },
   {
-   "name": "전기차",
-   "count": 49,
+   "name": "화재",
+   "count": 22,
    "items": [
     {
-     "title": "전기차 국내 생산에 인센티브…투자·고용 촉진 기대",
-     "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230198",
-     "t": "2026-11-30T17:02:00+09:00",
-     "by": "energy-news.co.kr"
+     "title": "인천시설공단, 전기차 화재 대응 특허 등록 … 바닥 매립형 스프링클러...",
+     "link": "https://ic.newdaily.co.kr/site/data/html/2026/11/30/2026113050373.html",
+     "t": "2026-11-30T18:04:00+09:00",
+     "by": "ic.newdaily.co.kr"
     },
     {
-     "title": "정부, 자동차 신기술· 전기차 보조금 ·해상풍력 등 외투기업 5대 규제 푼...",
-     "link": "https://www.etnews.com/20261130000384",
-     "t": "2026-11-30T17:01:00+09:00",
-     "by": "etnews.com"
+     "title": "광명시, 공공주차장 25곳 AI 화재 감시 가동",
+     "link": "https://news.skbroadband.com/news/articleView.html?idxno=244629",
+     "t": "2026-11-30T17:28:00+09:00",
+     "by": "skbroadband.com"
     },
     {
-     "title": "' 기아 유럽 EV의 역설' 증설의 늪 빠지나…전기차 목표량 49만대인데 35만...",
-     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306146",
+     "title": "[익산·군산 24시] 군산 도시통합센터 화재…밤샘 복구로 정상 가동",
+     "link": "https://www.sisajournal.com/news/articleView.html?idxno=395712",
      "t": "2026-11-30T17:00:00+09:00",
-     "by": "newsquest.co.kr"
+     "by": "sisajournal.com"
     },
     {
      "title": "전기차 화재 , AI로 막는다…광명시, 공공시설 전용주차구역서 24시간 감...",
@@ -110,136 +146,112 @@
    ]
   },
   {
-   "name": "5G 단독모드",
-   "count": 9,
+   "name": "5G",
+   "count": 15,
    "items": [
     {
-     "title": "5G 단독모드 전국 상용화 시작… 통신 3사, 특화 서비스 경쟁 시동",
-     "link": "http://www.metroseoul.co.kr/article/20261130500529",
-     "t": "2026-11-30T15:56:00+09:00",
-     "by": "metroseoul.co.kr"
+     "title": "5G SA 시대 활짝…정체된 통신 시장·B2B 활로 주목",
+     "link": "https://www.ajunews.com/view/20261130112901588",
+     "t": "2026-11-30T18:02:00+09:00",
+     "by": "ajunews.com"
     },
     {
-     "title": "SKT, 5G 단독모드 상용화…개인 맞춤형 통신 넘어 산업 AX로",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363447",
-     "t": "2026-11-30T15:54:00+09:00",
-     "by": "biztribune.co.kr"
+     "title": "필요한 통신 품질 골라 쓴다는 '진짜 5G' 내일부터... 요금 또 오르나",
+     "link": "https://www.hankookilbo.com/news/article/A2026113016410005379?did=NA",
+     "t": "2026-11-30T17:51:00+09:00",
+     "by": "hankookilbo.com"
     },
     {
-     "title": "SK텔레콤, 5G 단독모드(SA) 상용화…특화 네트워크 서비스 기반 마련",
-     "link": "https://www.cnbizm.com/news/articleView.html?idxno=323122",
-     "t": "2026-11-30T14:56:00+09:00",
-     "by": "cnbizm.com"
+     "title": "SK텔레콤, 5G 단독모드 서비스 시작...지원 단말 순차 확대",
+     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769432",
+     "t": "2026-11-30T17:40:00+09:00",
+     "by": "consumernews.co.kr"
     },
     {
-     "title": "이통 3사, 5G 단독모드 시대 개막…맞춤형 통신서비스 경쟁 본격화",
-     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131233",
-     "t": "2026-11-30T12:16:00+09:00",
-     "by": "ntoday.co.kr"
+     "title": "SKT, '5G 단독모드' 상용화…\"산업 특화 네트워크 서비스 기반 마련\"",
+     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134426",
+     "t": "2026-11-30T17:34:00+09:00",
+     "by": "efnews.co.kr"
     },
-    {
-     "title": "SK텔레콤, 5G 단독모드 시대 개막…AI 융합·산업 특화 통신시장 공략",
-     "link": "https://news.ifm.kr/news/articleView.html?idxno=485900",
-     "t": "2026-11-30T11:44:00+09:00",
-     "by": "ifm.kr"
-    }
-   ]
-  },
-  {
-   "name": "SKT 5G",
-   "count": 7,
-   "items": [
     {
      "title": "SKT, 5G SA 상용화로 새 먹거리 찾는다…“제조 AX·피지컬 AI 로 산업현...",
      "link": "https://www.ceoscoredaily.com/page/view/2026113016080549399",
      "t": "2026-11-30T17:08:00+09:00",
      "by": "ceoscoredaily.com"
-    },
-    {
-     "title": "SKT도 5G SA 상용화…7년 만에 '5G 2막' 열려",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=757102",
-     "t": "2026-11-30T16:06:00+09:00",
-     "by": "newsprime.co.kr"
-    },
-    {
-     "title": "SKT, 5G 단독모드 상용화…개인 맞춤형 통신 넘어 산업 AX로",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363447",
-     "t": "2026-11-30T15:54:00+09:00",
-     "by": "biztribune.co.kr"
-    },
-    {
-     "title": "SKT, 내일부터 5G SA 상용화…이통3사 전국망 구축 완료",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509615",
-     "t": "2026-11-30T15:00:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "SKT, 12월 1일 5G SA 상용 서비스 시작",
-     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328003",
-     "t": "2026-11-30T12:24:00+09:00",
-     "by": "pointdaily.co.kr"
     }
    ]
   },
   {
-   "name": "반도체",
-   "count": 13,
+   "name": "미래",
+   "count": 12,
    "items": [
     {
-     "title": "기업 82% \"내년에도 수출 호조\"… 반도체 수출 6.5% 증가 전망",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=758925",
-     "t": "2026-11-30T16:42:00+09:00",
-     "by": "econovill.com"
+     "title": "인류의 지평을 넓히는 혁신가, 일론 머스크의 끝없는 도전과 미래",
+     "link": "https://news.appstory.co.kr/itpeople19668",
+     "t": "2026-11-30T17:50:00+09:00",
+     "by": "appstory.co.kr"
     },
     {
-     "title": "10월 생산·소비·투자 ‘트리플 감소’…“반도체·車 기저효과, AI 회...",
-     "link": "https://biz.heraldcorp.com/article/10954165?ref=naver",
-     "t": "2026-11-30T15:16:00+09:00",
-     "by": "biz.heraldcorp.com"
+     "title": "격변기 맞은 재계, '안정'에 방점…CEO 지키고 미래 인재 전진 배치",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011620",
+     "t": "2026-11-30T17:02:00+09:00",
+     "by": "asiatoday.co.kr"
     },
     {
-     "title": "TSMC \"1.4나노 공정 기술, 고객사 반도체 설계 구현 준비 갖춰\"",
-     "link": "https://www.yna.co.kr/view/AKR20261130099300009?input=1195m",
-     "t": "2026-11-30T14:53:00+09:00",
-     "by": "yna.co.kr"
+     "title": "신민수 청주시의원, 미래 모빌리티센터 선제적 준비 촉구",
+     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=456846",
+     "t": "2026-11-30T16:56:00+09:00",
+     "by": "goodmorningcc.com"
     },
     {
-     "title": "한국 반도체 정책에 개입하려는 미국, 이에 맞선 이 대통령의 대응 논리",
-     "link": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89441",
-     "t": "2026-11-30T14:38:00+09:00",
-     "by": "ekoreanews.co.kr"
+     "title": "성남시, 2027년 아시아 지속가능 교통 국제포럼 개최…미래 모빌리티 역...",
+     "link": "http://www.metroseoul.co.kr/article/20261130500544",
+     "t": "2026-11-30T16:54:00+09:00",
+     "by": "metroseoul.co.kr"
     },
     {
-     "title": "익산시민이 뽑은 올해의 뉴스 1위 '반도체 소부장 특화단지 지정'",
-     "link": "http://www.jmbc.co.kr/news/view/70153",
-     "t": "2026-11-30T14:05:00+09:00",
-     "by": "jmbc.co.kr"
+     "title": "TS, AI 대전환으로 교통안전 혁신…미래 모빌리티 선도",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121938",
+     "t": "2026-11-30T16:48:00+09:00",
+     "by": "bbsi.co.kr"
     }
    ]
   }
  ],
  "moto": [
   {
-   "name": "신호 위반",
-   "count": 3,
+   "name": "오토바",
+   "count": 13,
    "items": [
     {
-     "title": "'신호 위반' 오토바이 들이받고 인도로 돌진…3명 중경상",
-     "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5233461",
-     "t": "2026-11-28T20:11:00+09:00",
-     "by": "mbn.co.kr"
+     "title": "법무부, '외국인 오토바이 불법 배달' 수사 강화",
+     "link": "https://www.ytn.co.kr/_ln/0103_202611301748361040",
+     "t": "2026-11-30T17:48:00+09:00",
+     "by": "ytn.co.kr"
     },
     {
-     "title": "신호 위반 사고로 오토바이 ·행인 등 3명 중경상…담뱃불에 한밤중 산불",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/11/28/2026112890100.html",
-     "t": "2026-11-28T19:16:00+09:00",
-     "by": "tvchosun.com"
+     "title": "유학생 비자 외국인 오토바이 음식 불법 배달 단속 강화",
+     "link": "https://biz.sbs.co.kr/article_hub/20000349816?division=NAVER",
+     "t": "2026-11-30T17:28:00+09:00",
+     "by": "biz.sbs.co.kr"
     },
     {
-     "title": "[사건을 보다]신호 위반 차량이 오토바이 ‘쾅’…인도까지 돌진",
-     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562078",
-     "t": "2026-11-28T18:51:00+09:00",
-     "by": "ichannela.com"
+     "title": "외국인 오토바이 불법배달 1천명 넘게 적발…\"명의대여 수사 강화\"",
+     "link": "https://www.yna.co.kr/view/AKR20261130149400004?input=1195m",
+     "t": "2026-11-30T17:11:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "오토바이 는 막고 음식은 문 앞까지…청담동 아파트 '갑질' 논란",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105114",
+     "t": "2026-11-30T15:56:00+09:00",
+     "by": "dailypop.kr"
+    },
+    {
+     "title": "\"전동킥보드 타려다 오토바이 면허 딴다\"…PM 규제의 역설",
+     "link": "https://www.ddaily.co.kr/page/view/2026113014460156569",
+     "t": "2026-11-30T15:44:00+09:00",
+     "by": "ddaily.co.kr"
     }
    ]
   }

@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-30T22:10:46.382414+09:00",
+ "updated": "2026-11-30T23:08:40.525192+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 40,
+   "count": 39,
    "items": [
     {
      "title": "인터넷우체국 해킹 …발송인·수취인 73만여명 개인정보 유출",
@@ -39,8 +39,14 @@
   },
   {
    "name": "해킹",
-   "count": 67,
+   "count": 66,
    "items": [
+    {
+     "title": "인터넷우체국 해킹 … 73만여명 이름·주소·전화번호 유출",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050402.html",
+     "t": "2026-11-30T22:56:00+09:00",
+     "by": "biz.newdaily.co.kr"
+    },
     {
      "title": "인터넷우체국 해킹 에 73만여명 개인정보 털려",
      "link": "http://www.newsprime.co.kr/news/article.html?no=757140",
@@ -64,12 +70,6 @@
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726451&ref=A",
      "t": "2026-11-30T21:31:00+09:00",
      "by": "kbs.co.kr"
-    },
-    {
-     "title": "인터넷우체국 해킹 에 73만여 명 이름·주소·전화번호 털려",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545525",
-     "t": "2026-11-30T21:24:00+09:00",
-     "by": "obsnews.co.kr"
     }
    ]
   },
@@ -82,6 +82,12 @@
      "link": "https://www.khan.co.kr/article/202611302038015",
      "t": "2026-11-30T20:38:00+09:00",
      "by": "khan.co.kr"
+    },
+    {
+     "title": "낸드값 23개월 만에 꺾였다더니…반도체 개미 놀랄 전망",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611300185&t=NN",
+     "t": "2026-11-30T19:44:00+09:00",
+     "by": "wowtv.co.kr"
     },
     {
      "title": "반도체 ‘3배 급증’… 올해 수출액 절반 이상 ‘인천공항 이용’",
@@ -100,12 +106,6 @@
      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2498912",
      "t": "2026-11-30T17:58:00+09:00",
      "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "10월 반도체·자동차 부진에 생산·소비·투자 '트리플 감소'",
-     "link": "https://www.mk.co.kr/article/12221944",
-     "t": "2026-11-30T17:37:00+09:00",
-     "by": "mk.co.kr"
     }
    ]
   },
@@ -120,13 +120,13 @@
      "by": "venturesquare.net"
     },
     {
-     "title": "NH농협은행 기업뱅킹에 업계 최초 AI 에이전트 도입, \"고객 중심 서비스 ...",
+     "title": "NH농협은행 기업뱅킹에 AI 에이전트 도입, \"고객 중심 서비스 강화\"",
      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453296",
      "t": "2026-11-30T20:14:00+09:00",
      "by": "businesspost.co.kr"
     },
     {
-     "title": "NH농협은행 기업뱅킹에 AI 에이전트 도입, \"고객 중심 서비스 강화\"",
+     "title": "NH농협은행 기업뱅킹에 업계 최초 AI 에이전트 도입, \"고객 중심 서비스 ...",
      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453296",
      "t": "2026-11-30T20:14:00+09:00",
      "by": "businesspost.co.kr"
@@ -146,38 +146,38 @@
    ]
   },
   {
-   "name": "보안",
+   "name": "만에",
    "count": 16,
    "items": [
     {
-     "title": "포스코DX-노조미네트웍스, 산업현장 OT·IoT 보안 사업 협력",
-     "link": "https://www.klnews.co.kr/news/articleView.html?idxno=323783",
-     "t": "2026-11-30T21:56:00+09:00",
-     "by": "klnews.co.kr"
+     "title": "11월 D램 가격 1.8%↑…낸드는 23개월 만에 하락 전환",
+     "link": "https://www.khan.co.kr/article/202611302255011",
+     "t": "2026-11-30T22:55:00+09:00",
+     "by": "khan.co.kr"
     },
     {
-     "title": "\"충격·비통, 외부인 출입 제한을\" 교원단체 보안 체계 재점검 요구",
-     "link": "http://www.cctimes.kr/news/articleView.html?idxno=939925",
-     "t": "2026-11-30T20:30:00+09:00",
-     "by": "cctimes.kr"
+     "title": "인터넷우체국 해킹 피해 73만 명…이틀 만에 6배로",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726468&ref=A",
+     "t": "2026-11-30T21:37:00+09:00",
+     "by": "kbs.co.kr"
     },
     {
-     "title": "영주고 학생들, 국제 사이버 보안 경진대회 대학·고등부 1위",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849018",
-     "t": "2026-11-30T19:36:00+09:00",
-     "by": "jemin.com"
+     "title": "23개월 만에 낸드 가격 하락...한미반도체·이오테크닉스 투자심리 촉각",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509778",
+     "t": "2026-11-30T20:22:00+09:00",
+     "by": "pinpointnews.co.kr"
     },
     {
-     "title": "거래소·금투협 이어 에프앤가이드도 뚫려…자본시장 보안 '비상'",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102318",
-     "t": "2026-11-30T19:32:00+09:00",
-     "by": "newsian.co.kr"
+     "title": "11월 낸드플래시 가격 , 23개월 만에 하락 전환...D램은 상승폭 둔화",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=207090",
+     "t": "2026-11-30T20:16:00+09:00",
+     "by": "livebiz.today"
     },
     {
-     "title": "'AI 보안' 티냅스, K-디지털 그랜드챔피언십 최우수상 수상",
-     "link": "https://www.mt.co.kr/future/2026/11/30/2026113014342189447",
-     "t": "2026-11-30T19:00:00+09:00",
-     "by": "mt.co.kr"
+     "title": "D램 가격 상승세 둔화… 낸드는 23개월 만에 하락 전환",
+     "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=136&item=&no=102505",
+     "t": "2026-11-30T20:06:00+09:00",
+     "by": "weeklytrade.co.kr"
     }
    ]
   },

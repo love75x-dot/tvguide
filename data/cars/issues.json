@@ -1,10 +1,16 @@
 {
- "updated": "2026-11-30T22:10:46.382414+09:00",
+ "updated": "2026-11-30T23:08:40.525192+09:00",
  "car": [
   {
    "name": "현대차",
    "count": 63,
    "items": [
+    {
+     "title": "FSD가 바꿀 자동차의 미래…정부와 현대차, 머뭇거릴 시간 없다",
+     "link": "http://kor.theasian.asia/archives/423811",
+     "t": "2026-11-30T22:28:00+09:00",
+     "by": "kor.theasian.asia"
+    },
     {
      "title": "현대차 개발 모바일 로봇, 방사성폐기물 시설 투입",
      "link": "https://www.ulsanpress.net/news/articleView.html?idxno=587971",
@@ -28,18 +34,12 @@
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545466",
      "t": "2026-11-30T20:14:00+09:00",
      "by": "obsnews.co.kr"
-    },
-    {
-     "title": "“방사성폐기물 시설도 누빈다” 현대차·기아 로봇 ‘모베드’ 1호 인...",
-     "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065608568898345",
-     "t": "2026-11-30T19:24:00+09:00",
-     "by": "thedrive.co.kr"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 51,
+   "count": 50,
    "items": [
     {
      "title": "[기자수첩] 전기차 생산 세액공제가 해결해 줄 수 없는 현대 차의 과제",
@@ -75,8 +75,14 @@
   },
   {
    "name": "자율주행",
-   "count": 42,
+   "count": 41,
    "items": [
+    {
+     "title": "국토부, 광주 자율주행 실증도시 '1호 차량' 투입",
+     "link": "https://www.klnews.co.kr/news/articleView.html?idxno=323812",
+     "t": "2026-11-30T22:36:00+09:00",
+     "by": "klnews.co.kr"
+    },
     {
      "title": "[포토] 민형배 특별시장, 자율주행 실증 1호차 점검…광주 도심 실증 본...",
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2025305",
@@ -100,12 +106,6 @@
      "link": "https://ysmbc.co.kr/NewsArticle/1548064",
      "t": "2026-11-30T21:02:00+09:00",
      "by": "ysmbc.co.kr"
-    },
-    {
-     "title": "광주 자율주행 차 시범 운행 시작...내년 1월까지 200대",
-     "link": "https://kjmbc.co.kr/NewsArticle/1548041",
-     "t": "2026-11-30T20:40:00+09:00",
-     "by": "kjmbc.co.kr"
     }
    ]
   },
@@ -113,6 +113,12 @@
    "name": "로봇",
    "count": 38,
    "items": [
+    {
+     "title": "원자력환경공단, 첨단 로봇으로 방폐물 관리 무인화 추진",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3768053",
+     "t": "2026-11-30T22:38:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "현대차 개발 모바일 로봇, 방사성폐기물 시설 투입",
      "link": "https://www.ulsanpress.net/news/articleView.html?idxno=587971",
@@ -136,12 +142,42 @@
      "link": "https://www.tbc.co.kr/news/view?pno=20261130160349AE09352&id=213964",
      "t": "2026-11-30T21:10:00+09:00",
      "by": "tbc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "미래",
+   "count": 14,
+   "items": [
+    {
+     "title": "FSD가 바꿀 자동차의 미래…정부와 현대차, 머뭇거릴 시간 없다",
+     "link": "http://kor.theasian.asia/archives/423811",
+     "t": "2026-11-30T22:28:00+09:00",
+     "by": "kor.theasian.asia"
     },
     {
-     "title": "“방사성폐기물 시설도 누빈다” 현대차·기아 로봇 ‘모베드’ 1호 인...",
-     "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065608568898345",
-     "t": "2026-11-30T19:24:00+09:00",
+     "title": "“그랜저와는 또 다르다” 국내 디자이너가 그린 현대차 미래 세단",
+     "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065605157455360",
+     "t": "2026-11-30T18:38:00+09:00",
      "by": "thedrive.co.kr"
+    },
+    {
+     "title": "인류의 지평을 넓히는 혁신가, 일론 머스크의 끝없는 도전과 미래",
+     "link": "https://news.appstory.co.kr/itpeople19668",
+     "t": "2026-11-30T17:50:00+09:00",
+     "by": "appstory.co.kr"
+    },
+    {
+     "title": "격변기 맞은 재계, '안정'에 방점…CEO 지키고 미래 인재 전진 배치",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011620",
+     "t": "2026-11-30T17:02:00+09:00",
+     "by": "asiatoday.co.kr"
+    },
+    {
+     "title": "신민수 청주시의원, 미래 모빌리티센터 선제적 준비 촉구",
+     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=456846",
+     "t": "2026-11-30T16:56:00+09:00",
+     "by": "goodmorningcc.com"
     }
    ]
   },
@@ -180,54 +216,30 @@
      "by": "ceoscoredaily.com"
     }
    ]
-  },
-  {
-   "name": "반도체",
-   "count": 13,
-   "items": [
-    {
-     "title": "반도체 ‘3배 급증’… 올해 수출액 절반 이상 ‘인천공항 이용’",
-     "link": "https://www.kyeongin.com/article/1775684",
-     "t": "2026-11-30T19:22:00+09:00",
-     "by": "kyeongin.com"
-    },
-    {
-     "title": "신한투자증권 \"반도체 다음은 피지컬 AI\"…에스피지·로보티즈 수혜 기...",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509765",
-     "t": "2026-11-30T19:12:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "익산 '2026년 10대 뉴스' 1위는 반도체 특화단지",
-     "link": "https://sjbnews.com/news/news.php?number=893977",
-     "t": "2026-11-30T19:04:00+09:00",
-     "by": "sjbnews.com"
-    },
-    {
-     "title": "각개전투 넘어 기술동맹으로…대구 반도체 기업들의 ‘동반성장’ 승부...",
-     "link": "https://www.yeongnam.com/web/view.php?key=20261130029383844",
-     "t": "2026-11-30T18:18:00+09:00",
-     "by": "yeongnam.com"
-    },
-    {
-     "title": "기업 82% \"내년에도 수출 호조\"… 반도체 수출 6.5% 증가 전망",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=758925",
-     "t": "2026-11-30T16:42:00+09:00",
-     "by": "econovill.com"
-    }
-   ]
   }
  ],
  "moto": [
   {
-   "name": "외국인 오토바",
-   "count": 4,
+   "name": "오토바",
+   "count": 12,
    "items": [
+    {
+     "title": "38도 폭염 속 채소 파는 아내…車 3대· 오토바이 2대 가진 남편에 오은영...",
+     "link": "https://mhnse.com/news/articleView.html?idxno=1717516",
+     "t": "2026-11-30T22:52:00+09:00",
+     "by": "mhnse.com"
+    },
     {
      "title": "외국인 오토바이 불법배달 1000명 넘게 적발…작년 20배",
      "link": "https://biz.heraldcorp.com/article/10954469?ref=naver",
      "t": "2026-11-30T21:45:00+09:00",
      "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "사업 부도난 남편, 오토바이 2대·車 3대..아내는 11년째 홀로 채소 장사...",
+     "link": "https://www.starnewskorea.com/broadcast-show/2026/11/30/2026113020553725270",
+     "t": "2026-11-30T21:30:00+09:00",
+     "by": "starnewskorea.com"
     },
     {
      "title": "법무부, '외국인 오토바이 불법 배달' 수사 강화",
@@ -240,12 +252,6 @@
      "link": "https://biz.sbs.co.kr/article_hub/20000349816?division=NAVER",
      "t": "2026-11-30T17:28:00+09:00",
      "by": "biz.sbs.co.kr"
-    },
-    {
-     "title": "외국인 오토바이 불법배달 1천명 넘게 적발…\"명의대여 수사 강화\"",
-     "link": "https://www.yna.co.kr/view/AKR20261130149400004?input=1195m",
-     "t": "2026-11-30T17:11:00+09:00",
-     "by": "yna.co.kr"
     }
    ]
   }

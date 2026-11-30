@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T18:10:55.497716+09:00",
- "slot": "2026-11-30 18",
+ "updated": "2026-12-01T08:10:45.220002+09:00",
+ "slot": "2026-12-01 8",
  "costco": {
   "sale": [
    {
@@ -272,6 +272,22 @@
     "img": "https://www.costco.co.kr/medias/sys_master/images/h6a/h9d/522890755244062.jpg",
     "rating": 4.7,
     "reviews": 201,
+    "soldout": false,
+    "first": "2026-10-22"
+   },
+   {
+    "id": "687042",
+    "name": "뉴트리원 유기농 엑스트라버진 올리브유 12ml x 60",
+    "url": "https://www.costco.co.kr/Foods/Processed-Food/Oils/Nutrione-Organic-Extra-Virgin-Olive-Oil-12ml-x-60/p/687042",
+    "cat": "식품",
+    "price": 18490.0,
+    "base": 22990.0,
+    "discount": 4500.0,
+    "start": "2026-11-16",
+    "end": "2026-12-13",
+    "img": "https://www.costco.co.kr/medias/sys_master/images/h2e/h9d/383300038787102.jpg",
+    "rating": 4.5,
+    "reviews": 84,
     "soldout": false,
     "first": "2026-10-22"
    },
@@ -560,22 +576,6 @@
     "img": "https://www.costco.co.kr/medias/sys_master/images/h34/h70/520546550513694.jpg",
     "rating": 4.8,
     "reviews": 16,
-    "soldout": false,
-    "first": "2026-11-23"
-   },
-   {
-    "id": "1359722",
-    "name": "KFI버터치킨커리용소스650ML X 2",
-    "url": "https://www.costco.co.kr/Foods/Processed-Food/Instant-Food/KFI-Butter-Chicken-Cooking-Sauce-650ML-X-2/p/1359722",
-    "cat": "식품",
-    "price": 10990.0,
-    "base": 14490.0,
-    "discount": 3500.0,
-    "start": "2026-11-23",
-    "end": "2026-12-06",
-    "img": "https://www.costco.co.kr/medias/sys_master/images/h50/h15/448985035472926.png",
-    "rating": 4.8,
-    "reviews": 10,
     "soldout": false,
     "first": "2026-11-23"
    },
@@ -1268,6 +1268,22 @@
     "first": "2026-10-26"
    },
    {
+    "id": "696610",
+    "name": "레벤호프 쌀통 10kg",
+    "url": "https://www.costco.co.kr/HomeKitchen/Kitchen-Accessories/Kitchen-StorageOrganaizer/Roebenhoff-Rice-Container-10kg/p/696610",
+    "cat": "주방",
+    "price": 23990.0,
+    "base": 28990.0,
+    "discount": 5000.0,
+    "start": "2026-11-23",
+    "end": "2026-12-06",
+    "img": "https://www.costco.co.kr/medias/sys_master/images/h3d/hbc/508684611878942.jpg",
+    "rating": 5.0,
+    "reviews": 1,
+    "soldout": false,
+    "first": "2026-11-23"
+   },
+   {
     "id": "682911",
     "name": "테팔 인덕션 주물 계란말이 팬",
     "url": "https://www.costco.co.kr/HomeKitchen/Cookware/Frying-Pan-Grill/Tefal-IH-Omelet-Fry-Pan/p/682911",
@@ -1298,6 +1314,22 @@
     "reviews": 11,
     "soldout": false,
     "first": "2026-11-23"
+   },
+   {
+    "id": "651510",
+    "name": "보노 옥수수알 그대로 콘스프 21g x 18",
+    "url": "https://www.costco.co.kr/Foods/Processed-Food/Instant-Food/Vono-Corn-Soup-21g-x-18/p/651510",
+    "cat": "식품",
+    "price": 17790.0,
+    "base": 20990.0,
+    "discount": 3200.0,
+    "start": "2026-12-01",
+    "end": "2026-12-16",
+    "img": "https://www.costco.co.kr/medias/sys_master/images/he5/hbc/492414843093022.jpg",
+    "rating": 4.7,
+    "reviews": 40,
+    "soldout": false,
+    "first": "2026-11-18"
    },
    {
     "id": "643408",
@@ -1748,22 +1780,6 @@
     "first": "2026-10-22"
    },
    {
-    "id": "626491",
-    "name": "튤립 구근 / 최소구매 2",
-    "url": "https://www.costco.co.kr/PatioLawnGarden/Live-Plants/Tulip-Bulbs-Min-Order-Qty-2/p/626491",
-    "cat": "정원·야외",
-    "price": 11990.0,
-    "base": 14990.0,
-    "discount": 3000.0,
-    "start": "2026-11-14",
-    "end": "2026-12-06",
-    "img": "https://www.costco.co.kr/medias/sys_master/images/h7a/h42/506321564794910.jpg",
-    "rating": 5.0,
-    "reviews": 4,
-    "soldout": false,
-    "first": "2026-11-18"
-   },
-   {
     "id": "675695",
     "name": "CJ 비비고 갈비탕 400g x 6",
     "url": "https://www.costco.co.kr/Foods/Processed-Food/Instant-Food/CJ-Bibigo-Short-Rib-Soup-400g-x-6/p/675695",
@@ -1989,7 +2005,7 @@
    },
    {
     "id": "690102",
-    "name": "삼양1963 라면 131g x 16",
+    "name": "삼양 1963 라면 131g x 16",
     "url": "https://www.costco.co.kr/Foods/Processed-Food/PastaNoodles/Samyang-1963-Ramyun-131g-x-16/p/690102",
     "cat": "식품",
     "price": 16790.0,
@@ -2308,6 +2324,22 @@
     "first": "2026-10-22"
    },
    {
+    "id": "877469",
+    "name": "호박고구마5kg",
+    "url": "https://www.costco.co.kr/Foods/Fresh-Foods/Vegetables/Pumpkin-Sweet-Potatoes-5kg/p/877469",
+    "cat": "식품",
+    "price": 16990.0,
+    "base": 19990.0,
+    "discount": 3000.0,
+    "start": "2026-12-01",
+    "end": "2026-12-13",
+    "img": "https://www.costco.co.kr/medias/sys_master/images/hf7/h1a/525491318652958.jpg",
+    "rating": 0.0,
+    "reviews": null,
+    "soldout": false,
+    "first": "2026-12-01"
+   },
+   {
     "id": "637666",
     "name": "프리즘 LED 데스크 램프 PL-2800WH",
     "url": "https://www.costco.co.kr/FurnitureBeddingHome/Lighting/LED-Desk-Lamps/PRISM-LED-Desk-Lamp-PL-2800WH/p/637666",
@@ -2372,6 +2404,22 @@
     "first": "2026-11-23"
    },
    {
+    "id": "7771773",
+    "name": "커클랜드 시그니춰 남성 플리스 소프트쉘 재킷",
+    "url": "https://www.costco.co.kr/ClothingBagsAccessories/Clothing-for-Men/Outerwear-for-Men/Kirkland-Signature-Mens-Fleece-Softshell-Jakcet/p/7771773",
+    "cat": "의류·잡화",
+    "price": 29990.0,
+    "base": 36990.0,
+    "discount": 7000.0,
+    "start": "2026-12-01",
+    "end": "2026-12-13",
+    "img": "https://www.costco.co.kr/medias/sys_master/images/hcb/hc5/505292986646558.jpg",
+    "rating": 4.6,
+    "reviews": 9,
+    "soldout": false,
+    "first": "2026-12-01"
+   },
+   {
     "id": "693040",
     "name": "농심 신라면 블랙 134g x 16",
     "url": "https://www.costco.co.kr/Foods/Processed-Food/PastaNoodles/Nongshim-Shin-Ramyun-Black-134g-x-16/p/693040",
@@ -2386,6 +2434,22 @@
     "reviews": 7,
     "soldout": false,
     "first": "2026-10-22"
+   },
+   {
+    "id": "689065",
+    "name": "닌자 6 in 1 에어 그릴 에어프라이어 EG201KR",
+    "url": "https://www.costco.co.kr/Appliances/Kitchen-Miscellaneous/MicrowavesOvensToasters/Ninja-6-in-1-Air-Grill-Air-Fryer-EG201KR/p/689065",
+    "cat": "가전",
+    "price": 206900.0,
+    "base": 258900.0,
+    "discount": 52000.0,
+    "start": "2026-11-23",
+    "end": "2026-12-06",
+    "img": "https://www.costco.co.kr/medias/sys_master/images/h66/he9/398314646175774.jpg",
+    "rating": 0.0,
+    "reviews": null,
+    "soldout": false,
+    "first": "2026-11-23"
    },
    {
     "id": "692208",
@@ -2948,6 +3012,22 @@
     "first": "2026-10-22"
    },
    {
+    "id": "676150",
+    "name": "보노 바질크림스프 17g x 18",
+    "url": "https://www.costco.co.kr/Foods/Processed-Food/Instant-Food/Vono-Basil-Cream-Soup-17g-x-18/p/676150",
+    "cat": "식품",
+    "price": 17790.0,
+    "base": 20990.0,
+    "discount": 3200.0,
+    "start": "2026-12-01",
+    "end": "2026-12-16",
+    "img": "https://www.costco.co.kr/medias/sys_master/images/h69/h71/332959164956702.jpg",
+    "rating": 4.1,
+    "reviews": 17,
+    "soldout": false,
+    "first": "2026-11-18"
+   },
+   {
     "id": "673929",
     "name": "해마루 분리형 멀티쿠커 HMR-3600",
     "url": "https://www.costco.co.kr/Appliances/Kitchen-Miscellaneous/Electric-SkilletsGrills/Haemaru-Multi-Cooker-HMR-3600/p/673929",
@@ -3076,6 +3156,22 @@
     "first": "2026-11-23"
    },
    {
+    "id": "693188",
+    "name": "다니엘 에스떼 남성 니트 풀집",
+    "url": "https://www.costco.co.kr/ClothingBagsAccessories/Clothing-for-Men/ShirtsTopKnit-for-Men/Daniel-Hechter-Mens-Knit-Full-Zip-Up-Jacket/p/693188",
+    "cat": "의류·잡화",
+    "price": 29990.0,
+    "base": 37990.0,
+    "discount": 8000.0,
+    "start": "2026-12-01",
+    "end": "2026-12-20",
+    "img": "https://www.costco.co.kr/medias/sys_master/images/h65/h16/521195155292190.jpg",
+    "rating": 2.0,
+    "reviews": 2,
+    "soldout": false,
+    "first": "2026-11-12"
+   },
+   {
     "id": "1487588",
     "name": "크리스마스 트리 1.9m",
     "url": "https://www.costco.co.kr/BabyKidsToysPets/Christmas/Christmas-Tree/Unlit-Christmas-Tree-19m/p/1487588",
@@ -3138,6 +3234,22 @@
     "reviews": null,
     "soldout": false,
     "first": "2026-11-18"
+   },
+   {
+    "id": "696122",
+    "name": "파파레서피 리얼 센텔라 시카 클렌징 티슈 100매x 3",
+    "url": "https://www.costco.co.kr/BeautyHouseholdPersonal-Care/Beauty/CleansingRemover/Papa-Recipe-Centella-Cica-Cleansing-Tissue-100ctx3/p/696122",
+    "cat": "뷰티·생활",
+    "price": 16990.0,
+    "base": 18990.0,
+    "discount": 2000.0,
+    "start": "2026-11-23",
+    "end": "2026-12-13",
+    "img": "https://www.costco.co.kr/medias/sys_master/images/hea/hbc/485743558131742.jpg",
+    "rating": 4.7,
+    "reviews": 3,
+    "soldout": false,
+    "first": "2026-10-22"
    },
    {
     "id": "685071",
@@ -3908,6 +4020,22 @@
     "first": "2026-11-18"
    },
    {
+    "id": "566540",
+    "name": "Dole 복숭아 과일컵 113g x 16",
+    "url": "https://www.costco.co.kr/Foods/Processed-Food/Instant-Food/Dole-Diced-Peaches-113g-x-16/p/566540",
+    "cat": "식품",
+    "price": 11990.0,
+    "base": 14990.0,
+    "discount": 3000.0,
+    "start": "2026-12-01",
+    "end": "2026-12-13",
+    "img": "https://www.costco.co.kr/medias/sys_master/images/hb5/h04/118264827117598.jpg",
+    "rating": 4.6,
+    "reviews": 208,
+    "soldout": false,
+    "first": "2026-12-01"
+   },
+   {
     "id": "699580",
     "name": "완숙 토마토 4.8kg",
     "url": "https://www.costco.co.kr/Foods/Fresh-Foods/Vegetables/beef-tomato/p/699580",
@@ -4548,6 +4676,22 @@
     "first": "2026-10-22"
    },
    {
+    "id": "633564",
+    "name": "커클랜드 시그니춰 유기농토마토페이스트 170g x 12",
+    "url": "https://www.costco.co.kr/Foods/Processed-Food/Canned-Goods/Kirkland-Signature-Organic-Tomato-Paste-170g-x-12/p/633564",
+    "cat": "식품",
+    "price": 14990.0,
+    "base": 17990.0,
+    "discount": 3000.0,
+    "start": "2026-12-01",
+    "end": "2026-12-13",
+    "img": "https://www.costco.co.kr/medias/sys_master/images/hfe/hc0/397560811913246.jpg",
+    "rating": 0.0,
+    "reviews": null,
+    "soldout": false,
+    "first": "2026-12-01"
+   },
+   {
     "id": "695501",
     "name": "테크 울드라이 캡슐세제 50입",
     "url": "https://www.costco.co.kr/HomeKitchen/Cleaning-Products/Laundry-Detergent/Tech-Wool-Delicates-Pods-50-Pacs/p/695501",
@@ -4692,6 +4836,22 @@
     "first": "2026-11-30"
    },
    {
+    "id": "671382",
+    "name": "오크우드 장작 15kg",
+    "url": "https://www.costco.co.kr/GrillsAccessories/Grill-Accessories/Oak-Firewood-15kg/p/671382",
+    "cat": "기타",
+    "price": 15990.0,
+    "base": 17990.0,
+    "discount": 2000.0,
+    "start": "2026-11-26",
+    "end": "2026-12-13",
+    "img": "https://www.costco.co.kr/medias/sys_master/images/h03/h21/226116446584862.jpg",
+    "rating": 4.7,
+    "reviews": 15,
+    "soldout": false,
+    "first": "2026-11-26"
+   },
+   {
     "id": "664648",
     "name": "왕애밥상 매운 실비김치 550g X 2",
     "url": "https://www.costco.co.kr/Foods/Fresh-Foods/KimchiSide-Dishes/Wang-Ae-Bab-Sang-Spicy-Kimchi-550g-X-2/p/664648",
@@ -4738,6 +4898,22 @@
     "reviews": 53,
     "soldout": false,
     "first": "2026-11-23"
+   },
+   {
+    "id": "880456",
+    "name": "갈로팔로 스파게티 500g x 8 /최소구매 2",
+    "url": "https://www.costco.co.kr/Foods/Processed-Food/PastaNoodles/Garofalo-Spaghetti-500g-x-8-Min-Order-Qty-2/p/880456",
+    "cat": "식품",
+    "price": 12490.0,
+    "base": 14990.0,
+    "discount": 2500.0,
+    "start": "2026-12-01",
+    "end": "2026-12-13",
+    "img": "https://www.costco.co.kr/medias/sys_master/images/h58/haa/238268616966174.jpg",
+    "rating": 4.5,
+    "reviews": 30,
+    "soldout": false,
+    "first": "2026-10-22"
    },
    {
     "id": "698590",
@@ -5042,22 +5218,6 @@
     "reviews": 15,
     "soldout": false,
     "first": "2026-10-22"
-   },
-   {
-    "id": "687106",
-    "name": "오뚜기 콕콕콕 스파게티용기 120g x 12",
-    "url": "https://www.costco.co.kr/Foods/Processed-Food/PastaNoodles/Ottogi-Spaghetti-Bowl-120g-x-12/p/687106",
-    "cat": "식품",
-    "price": 12990.0,
-    "base": 14990.0,
-    "discount": 2000.0,
-    "start": "2026-11-24",
-    "end": "2026-12-06",
-    "img": "https://www.costco.co.kr/medias/sys_master/images/h95/hd0/367550834081822.jpg",
-    "rating": 4.8,
-    "reviews": 10,
-    "soldout": false,
-    "first": "2026-11-24"
    },
    {
     "id": "687105",
@@ -6420,6 +6580,22 @@
     "first": "2026-10-22"
    },
    {
+    "id": "1628919",
+    "name": "커클랜드 시그니춰 대용량 멀티백 49L x 200",
+    "url": "https://www.costco.co.kr/HomeKitchen/Cleaning-Products/Cleaning-Chemicals/Kirkland-Signature-Kitchen-Drawstring-Bag-200ct/p/1628919",
+    "cat": "주방",
+    "price": 39790.0,
+    "base": 39790.0,
+    "discount": 0,
+    "start": null,
+    "end": null,
+    "img": "https://www.costco.co.kr/medias/sys_master/images/h90/had/153666421162014.jpg",
+    "rating": 5.0,
+    "reviews": 25,
+    "soldout": false,
+    "first": "2026-12-01"
+   },
+   {
     "id": "699551",
     "name": "파파레서피 라이스 블레미쉬 선크림 50ml x 3",
     "url": "https://www.costco.co.kr/BeautyHouseholdPersonal-Care/Beauty/Sun-Care/Papa-Recipe-Rice-Blemish-Sun-Cream-50ml-x-3/p/699551",
@@ -7012,6 +7188,22 @@
     "first": "2026-10-22"
    },
    {
+    "id": "628663",
+    "name": "대봉감 5kg (14~16입)",
+    "url": "https://www.costco.co.kr/Foods/Fresh-Foods/Fruit/Persimmons-Large-5kg/p/628663",
+    "cat": "식품",
+    "price": 21990.0,
+    "base": 25990.0,
+    "discount": 4000.0,
+    "start": "2026-12-01",
+    "end": "2026-12-06",
+    "img": "https://www.costco.co.kr/medias/sys_master/images/h46/hd9/84430455472158.jpg",
+    "rating": 3.9,
+    "reviews": 19,
+    "soldout": false,
+    "first": "2026-12-01"
+   },
+   {
     "id": "621591",
     "name": "켈로그 아몬드 푸레이크 600g x 3개입",
     "url": "https://www.costco.co.kr/Foods/RiceGrains/Cereal/Kelloggs-Almond-Flakes-600g-x-3/p/621591",
@@ -7540,6 +7732,22 @@
     "first": "2026-10-22"
    },
    {
+    "id": "668328",
+    "name": "카시오 셀비아노 그랜드 하이브리드",
+    "url": "https://www.costco.co.kr/ElectronicsComputers/Musical-Instruments/Keyboard-Instruments/Casio-Celviano-Grand-Hybrid-Piano/p/668328",
+    "cat": "전자·컴퓨터",
+    "price": 2849000.0,
+    "base": 3299000.0,
+    "discount": 450000.0,
+    "start": "2026-11-23",
+    "end": "2026-12-06",
+    "img": "https://www.costco.co.kr/medias/sys_master/images/h71/hc5/187295347310622.jpg",
+    "rating": 5.0,
+    "reviews": 4,
+    "soldout": false,
+    "first": "2026-11-23"
+   },
+   {
     "id": "650281",
     "name": "하리오 V60 드리퍼 어시스트 세트",
     "url": "https://www.costco.co.kr/HomeKitchen/Kitchen-Accessories/Coffe-AccessoriesBakeware/Hario-V60-Drip-Assist-Set/p/650281",
@@ -7602,6 +7810,22 @@
     "reviews": 12,
     "soldout": false,
     "first": "2026-11-30"
+   },
+   {
+    "id": "1956430",
+    "name": "바인 남성 긴소매 니트 크루넥",
+    "url": "https://www.costco.co.kr/ClothingBagsAccessories/Clothing-for-Men/ShirtsTopKnit-for-Men/Vine-Mens-LS-Knit-Crewneck/p/1956430",
+    "cat": "의류·잡화",
+    "price": 31990.0,
+    "base": 39990.0,
+    "discount": 8000.0,
+    "start": "2026-12-01",
+    "end": "2026-12-20",
+    "img": "https://www.costco.co.kr/medias/sys_master/images/hdb/h17/416675822338078.jpg",
+    "rating": 5.0,
+    "reviews": 2,
+    "soldout": false,
+    "first": "2026-12-01"
    },
    {
     "id": "1111177",
@@ -7828,6 +8052,22 @@
     "first": "2026-10-26"
    },
    {
+    "id": "600147",
+    "name": "황금향 5kg (15-22입 이내）",
+    "url": "https://www.costco.co.kr/Foods/Fresh-Foods/Fruit/Hwang-Geum-Hyang-5kg/p/600147",
+    "cat": "식품",
+    "price": 35990.0,
+    "base": 42490.0,
+    "discount": 6500.0,
+    "start": "2026-12-01",
+    "end": "2026-12-13",
+    "img": "https://www.costco.co.kr/medias/sys_master/images/h8c/h71/47763671318558.jpg",
+    "rating": 4.2,
+    "reviews": 25,
+    "soldout": false,
+    "first": "2026-12-01"
+   },
+   {
     "id": "2010535",
     "name": "바인 남성 울 블렌디드 폴로",
     "url": "https://www.costco.co.kr/ClothingBagsAccessories/Clothing-for-Men/ShirtsTopKnit-for-Men/Vine-Mens-Wool-Blended-Polo/p/2010535",
@@ -7938,22 +8178,6 @@
     "reviews": 19,
     "soldout": false,
     "first": "2026-10-26"
-   },
-   {
-    "id": "686386",
-    "name": "원나잇 트러블 패치 대용량 90매 x 2",
-    "url": "https://www.costco.co.kr/HealthSupplement/Home-Health-CareFirst-Aid/Home-Health-Care/One-Night-Trouble-Patch-90ct-x-2/p/686386",
-    "cat": "건강",
-    "price": 35990.0,
-    "base": 41990.0,
-    "discount": 6000.0,
-    "start": "2026-11-30",
-    "end": "2026-12-20",
-    "img": "https://www.costco.co.kr/medias/sys_master/images/h6e/h63/437924777820190.jpg",
-    "rating": 4.9,
-    "reviews": 67,
-    "soldout": false,
-    "first": "2026-10-22"
    },
    {
     "id": "686290",
@@ -9364,6 +9588,22 @@
     "first": "2026-11-23"
    },
    {
+    "id": "716654",
+    "name": "푸마 맥스트라이드 슬립텍",
+    "url": "https://www.costco.co.kr/ClothingBagsAccessories/Womens-Shoes/Athletic-Shoes-for-Women/Puma-MaxStride-Lite-LS-Sliptech/p/716654",
+    "cat": "의류·잡화",
+    "price": 29990.0,
+    "base": 43990.0,
+    "discount": 14000.0,
+    "start": "2026-12-01",
+    "end": "2026-12-13",
+    "img": "https://www.costco.co.kr/medias/sys_master/images/h79/hc3/489855810928670.jpg",
+    "rating": 4.0,
+    "reviews": 1,
+    "soldout": false,
+    "first": "2026-12-01"
+   },
+   {
     "id": "700142",
     "name": "LG 모던엣지 AI 오브제 컬렉션 FIT&MAX 냉장고 333L",
     "url": "https://www.costco.co.kr/Appliances/Refrigerators/Refrigerators/LG-Objet-Refrigerator-333L/p/700142",
@@ -9728,6 +9968,22 @@
     "img": "https://www.costco.co.kr/medias/sys_master/images/hc3/h1c/345736163229726.jpg",
     "rating": 0.0,
     "reviews": null,
+    "soldout": false,
+    "first": "2026-10-22"
+   },
+   {
+    "id": "679916",
+    "name": "이디야 토피넛라떼 20g x 50입",
+    "url": "https://www.costco.co.kr/Foods/CoffeeTeaDrink/Instant-Coffee/Ediya-Coffee-Toffee-Nut-Latte-20g-x-50ct/p/679916",
+    "cat": "식품",
+    "price": 15490.0,
+    "base": 19490.0,
+    "discount": 4000.0,
+    "start": "2026-12-01",
+    "end": "2026-12-06",
+    "img": "https://www.costco.co.kr/medias/sys_master/images/hf2/h6b/298389855830046.jpg",
+    "rating": 4.4,
+    "reviews": 8,
     "soldout": false,
     "first": "2026-10-22"
    },
@@ -10868,6 +11124,22 @@
     "first": "2026-10-22"
    },
    {
+    "id": "2010538",
+    "name": "브렌우드 남성 레이어드 니트",
+    "url": "https://www.costco.co.kr/ClothingBagsAccessories/Clothing-for-Men/ShirtsTopKnit-for-Men/Brentwood-Mens-Layered-Knit/p/2010538",
+    "cat": "의류·잡화",
+    "price": 39990.0,
+    "base": 49990.0,
+    "discount": 10000.0,
+    "start": "2026-12-01",
+    "end": "2026-12-20",
+    "img": "https://www.costco.co.kr/medias/sys_master/images/h73/hd3/506903943544862.jpg",
+    "rating": 4.7,
+    "reviews": 6,
+    "soldout": false,
+    "first": "2026-10-22"
+   },
+   {
     "id": "1713505",
     "name": "선빌라 LED 정원용 우산, 지름 2.9m, 블루",
     "url": "https://www.costco.co.kr/PatioLawnGarden/ParasolsShade-Sails/ParasolsUmbrellasBase/Sunvilla-LED-Market-Umbrella-29m-Blue/p/1713505",
@@ -11826,6 +12098,22 @@
     "reviews": 3,
     "soldout": false,
     "first": "2026-10-22"
+   },
+   {
+    "id": "663360",
+    "name": "크록스 아동 바야 라인드 클로그",
+    "url": "https://www.costco.co.kr/ClothingBagsAccessories/Childrens-Shoes/Crocs-Kids-Lined-Clog/p/663360",
+    "cat": "의류·잡화",
+    "price": 26990.0,
+    "base": 33990.0,
+    "discount": 7000.0,
+    "start": "2026-12-01",
+    "end": "2026-12-13",
+    "img": "https://www.costco.co.kr/medias/sys_master/images/h5d/he6/490426641645598.jpg",
+    "rating": 5.0,
+    "reviews": 8,
+    "soldout": false,
+    "first": "2026-12-01"
    },
    {
     "id": "660682",
@@ -12962,6 +13250,22 @@
     "reviews": null,
     "soldout": false,
     "first": "2026-11-30"
+   },
+   {
+    "id": "692474",
+    "name": "다니엘 에스떼 남성 케이블 니트",
+    "url": "https://www.costco.co.kr/ClothingBagsAccessories/Clothing-for-Men/ShirtsTopKnit-for-Men/Daniel-Hechter-Mens-Cable-Knit-Sweater/p/692474",
+    "cat": "의류·잡화",
+    "price": 23990.0,
+    "base": 29990.0,
+    "discount": 6000.0,
+    "start": "2026-12-01",
+    "end": "2026-12-20",
+    "img": "https://www.costco.co.kr/medias/sys_master/images/hc1/h88/520546555265054.jpg",
+    "rating": 5.0,
+    "reviews": 3,
+    "soldout": false,
+    "first": "2026-10-22"
    },
    {
     "id": "692301",
@@ -15284,22 +15588,6 @@
     "first": "2026-10-26"
    },
    {
-    "id": "687042",
-    "name": "뉴트리원 유기농 엑스트라버진 올리브유 12ml x 60",
-    "url": "https://www.costco.co.kr/Foods/Processed-Food/Oils/Nutrione-Organic-Extra-Virgin-Olive-Oil-12ml-x-60/p/687042",
-    "cat": "식품",
-    "price": 18490.0,
-    "base": 22990.0,
-    "discount": 4500.0,
-    "start": "2026-11-16",
-    "end": "2026-12-13",
-    "img": "https://www.costco.co.kr/medias/sys_master/images/h2e/h9d/383300038787102.jpg",
-    "rating": 4.5,
-    "reviews": 84,
-    "soldout": true,
-    "first": "2026-10-22"
-   },
-   {
     "id": "667625",
     "name": "깨끗한나라 순수 프리미엄 슈퍼롱 40m x 30롤 x 2",
     "url": "https://www.costco.co.kr/BeautyHouseholdPersonal-Care/BathFacial-Tissue/BathFacial-Tissue/Soonsoo-Premium-Super-Long-Bath-Tissue-40m-x-30-roll-x-2/p/667625",
@@ -15314,6 +15602,22 @@
     "reviews": 365,
     "soldout": true,
     "first": "2026-10-22"
+   },
+   {
+    "id": "1359722",
+    "name": "KFI버터치킨커리용소스650ML X 2",
+    "url": "https://www.costco.co.kr/Foods/Processed-Food/Instant-Food/KFI-Butter-Chicken-Cooking-Sauce-650ML-X-2/p/1359722",
+    "cat": "식품",
+    "price": 10990.0,
+    "base": 14490.0,
+    "discount": 3500.0,
+    "start": "2026-11-23",
+    "end": "2026-12-06",
+    "img": "https://www.costco.co.kr/medias/sys_master/images/h50/h15/448985035472926.png",
+    "rating": 4.8,
+    "reviews": 10,
+    "soldout": true,
+    "first": "2026-11-23"
    },
    {
     "id": "698544",
@@ -15344,22 +15648,6 @@
     "img": "https://www.costco.co.kr/medias/sys_master/images/hc4/h2f/420902881460254.jpg",
     "rating": 4.6,
     "reviews": 105,
-    "soldout": true,
-    "first": "2026-11-23"
-   },
-   {
-    "id": "696610",
-    "name": "레벤호프 쌀통 10kg",
-    "url": "https://www.costco.co.kr/HomeKitchen/Kitchen-Accessories/Kitchen-StorageOrganaizer/Roebenhoff-Rice-Container-10kg/p/696610",
-    "cat": "주방",
-    "price": 23990.0,
-    "base": 28990.0,
-    "discount": 5000.0,
-    "start": "2026-11-23",
-    "end": "2026-12-06",
-    "img": "https://www.costco.co.kr/medias/sys_master/images/h3d/hbc/508684611878942.jpg",
-    "rating": 5.0,
-    "reviews": 1,
     "soldout": true,
     "first": "2026-11-23"
    },
@@ -15412,6 +15700,22 @@
     "first": "2026-10-22"
    },
    {
+    "id": "626491",
+    "name": "튤립 구근 / 최소구매 2",
+    "url": "https://www.costco.co.kr/PatioLawnGarden/Live-Plants/Tulip-Bulbs-Min-Order-Qty-2/p/626491",
+    "cat": "정원·야외",
+    "price": 11990.0,
+    "base": 14990.0,
+    "discount": 3000.0,
+    "start": "2026-11-14",
+    "end": "2026-12-06",
+    "img": "https://www.costco.co.kr/medias/sys_master/images/h7a/h42/506321564794910.jpg",
+    "rating": 5.0,
+    "reviews": 4,
+    "soldout": true,
+    "first": "2026-11-18"
+   },
+   {
     "id": "681563",
     "name": "페브리즈 다우니향 섬유탈취제 920ml x 2 /최소구매 2",
     "url": "https://www.costco.co.kr/HomeKitchen/Cleaning-Products/Laundry-Detergent/Febreze-Fabric-Refresher-920ml-x-2-Min-order-qty2/p/681563",
@@ -15428,22 +15732,6 @@
     "first": "2026-10-22"
    },
    {
-    "id": "689065",
-    "name": "닌자 6 in 1 에어 그릴 에어프라이어 EG201KR",
-    "url": "https://www.costco.co.kr/Appliances/Kitchen-Miscellaneous/MicrowavesOvensToasters/Ninja-6-in-1-Air-Grill-Air-Fryer-EG201KR/p/689065",
-    "cat": "가전",
-    "price": 206900.0,
-    "base": 258900.0,
-    "discount": 52000.0,
-    "start": "2026-11-23",
-    "end": "2026-12-06",
-    "img": "https://www.costco.co.kr/medias/sys_master/images/h66/he9/398314646175774.jpg",
-    "rating": 0.0,
-    "reviews": null,
-    "soldout": true,
-    "first": "2026-11-23"
-   },
-   {
     "id": "689159",
     "name": "백제 가마타마우동 216g x 6",
     "url": "https://www.costco.co.kr/Foods/Processed-Food/PastaNoodles/Baekje-Gamatama-Udon-216g-x-6/p/689159",
@@ -15458,22 +15746,6 @@
     "reviews": 7,
     "soldout": true,
     "first": "2026-11-16"
-   },
-   {
-    "id": "696122",
-    "name": "파파레서피 리얼 센텔라 시카 클렌징 티슈 100매x 3",
-    "url": "https://www.costco.co.kr/BeautyHouseholdPersonal-Care/Beauty/CleansingRemover/Papa-Recipe-Centella-Cica-Cleansing-Tissue-100ctx3/p/696122",
-    "cat": "뷰티·생활",
-    "price": 16990.0,
-    "base": 18990.0,
-    "discount": 2000.0,
-    "start": "2026-11-23",
-    "end": "2026-12-13",
-    "img": "https://www.costco.co.kr/medias/sys_master/images/hea/hbc/485743558131742.jpg",
-    "rating": 4.7,
-    "reviews": 3,
-    "soldout": true,
-    "first": "2026-10-22"
    },
    {
     "id": "698960",
@@ -15508,22 +15780,6 @@
     "first": "2026-11-23"
    },
    {
-    "id": "671382",
-    "name": "오크우드 장작 15kg",
-    "url": "https://www.costco.co.kr/GrillsAccessories/Grill-Accessories/Oak-Firewood-15kg/p/671382",
-    "cat": "기타",
-    "price": 15990.0,
-    "base": 17990.0,
-    "discount": 2000.0,
-    "start": "2026-11-26",
-    "end": "2026-12-13",
-    "img": "https://www.costco.co.kr/medias/sys_master/images/h03/h21/226116446584862.jpg",
-    "rating": 4.7,
-    "reviews": 15,
-    "soldout": true,
-    "first": "2026-11-26"
-   },
-   {
     "id": "1785079",
     "name": "LED 슬림 크리스마스 트리 1.9m",
     "url": "https://www.costco.co.kr/BabyKidsToysPets/Christmas/Christmas-Tree/Pre-lit-Micro-Dot-Slim-Christmas-Tree-19m/p/1785079",
@@ -15556,6 +15812,22 @@
     "first": "2026-11-26"
    },
    {
+    "id": "687106",
+    "name": "오뚜기 콕콕콕 스파게티용기 120g x 12",
+    "url": "https://www.costco.co.kr/Foods/Processed-Food/PastaNoodles/Ottogi-Spaghetti-Bowl-120g-x-12/p/687106",
+    "cat": "식품",
+    "price": 12990.0,
+    "base": 14990.0,
+    "discount": 2000.0,
+    "start": "2026-11-24",
+    "end": "2026-12-06",
+    "img": "https://www.costco.co.kr/medias/sys_master/images/h95/hd0/367550834081822.jpg",
+    "rating": 4.8,
+    "reviews": 10,
+    "soldout": true,
+    "first": "2026-11-24"
+   },
+   {
     "id": "682629",
     "name": "에피그램 남성 발마칸 코트",
     "url": "https://www.costco.co.kr/ClothingBagsAccessories/Clothing-for-Men/Outerwear-for-Men/Epigram-Mens-Balmacan-Coat/p/682629",
@@ -15572,22 +15844,6 @@
     "first": "2026-11-30"
    },
    {
-    "id": "668328",
-    "name": "카시오 셀비아노 그랜드 하이브리드",
-    "url": "https://www.costco.co.kr/ElectronicsComputers/Musical-Instruments/Keyboard-Instruments/Casio-Celviano-Grand-Hybrid-Piano/p/668328",
-    "cat": "전자·컴퓨터",
-    "price": 2849000.0,
-    "base": 3299000.0,
-    "discount": 450000.0,
-    "start": "2026-11-23",
-    "end": "2026-12-06",
-    "img": "https://www.costco.co.kr/medias/sys_master/images/h71/hc5/187295347310622.jpg",
-    "rating": 5.0,
-    "reviews": 4,
-    "soldout": true,
-    "first": "2026-11-23"
-   },
-   {
     "id": "880232",
     "name": "삼성 UHD 65 TV KU65UH8000FXKR 163cm (65), 벽걸이 포함",
     "url": "https://www.costco.co.kr/ElectronicsComputers/Televisions/152-177cm-TV/Samsung-UHD-65-TV-KU65UH8000FXKR-163cm-65/p/880232",
@@ -15600,6 +15856,22 @@
     "img": "https://www.costco.co.kr/medias/sys_master/images/hc4/h7d/467799433216030.jpg",
     "rating": 0.0,
     "reviews": null,
+    "soldout": true,
+    "first": "2026-10-22"
+   },
+   {
+    "id": "686386",
+    "name": "원나잇 트러블 패치 대용량 90매 x 2",
+    "url": "https://www.costco.co.kr/HealthSupplement/Home-Health-CareFirst-Aid/Home-Health-Care/One-Night-Trouble-Patch-90ct-x-2/p/686386",
+    "cat": "건강",
+    "price": 35990.0,
+    "base": 41990.0,
+    "discount": 6000.0,
+    "start": "2026-11-30",
+    "end": "2026-12-20",
+    "img": "https://www.costco.co.kr/medias/sys_master/images/h6e/h63/437924777820190.jpg",
+    "rating": 4.9,
+    "reviews": 67,
     "soldout": true,
     "first": "2026-10-22"
    },
@@ -16808,171 +17080,177 @@
   ],
   "blog": [
    {
-    "title": "[내돈내산] 코스트코 12월 첫째주 추천 상품 장보기｜쿠팡보다 저렴....",
-    "link": "https://blog.naver.com/utpman91/224498563513",
-    "date": "2026-11-30",
-    "by": "힙합비둘기의 잘 먹고 잘 사는 법"
+    "title": "코스트코 LG 나노셀 AI TV 야마하 디지털피아노, TV 보러 갔다가 피아....",
+    "link": "https://blog.naver.com/masaki3233/224499232737",
+    "date": "2026-12-01",
+    "by": "베리타스의 모든리뷰 | 대구맛집·코스트코"
    },
    {
-    "title": "다발골수종 당뇨 간식 추천 , 12월 첫주 코스트코 하남 스낵야드 표고....",
-    "link": "https://blog.naver.com/zzing6142/224498557796",
-    "date": "2026-11-30",
-    "by": "돌연변이 다발골수종, 4년 차 항암 기록과 희망"
+    "title": "[11월 30일 코스트코 세일] 크리스마스 장식 & 12/1 마감",
+    "link": "https://blog.naver.com/trend_info_lab/224499231746",
+    "date": "2026-12-01",
+    "by": "."
    },
    {
-    "title": "코스트코 '또 날벼락 터졌어요!' 보이면 일단 담고 봐야 하는 간식 3....",
-    "link": "https://blog.naver.com/ivorydaisy29/224498263875",
-    "date": "2026-11-30",
-    "by": "살림 데이지"
+    "title": "코스트코 '저게 뭐라고 또 몰려요?' 너도나도 2개씩 담아가는 시즌 ....",
+    "link": "https://blog.naver.com/eunvely_19/224499029512",
+    "date": "2026-12-01",
+    "by": "은블리의 성장 기록지 :)"
    },
    {
-    "title": "2026년 11월 말 코스트코 하남점 수입 초콜릿 특가! 21,990원→15,990원 ....",
-    "link": "https://blog.naver.com/misamam/224498443747",
-    "date": "2026-11-30",
-    "by": "코스트코·트레이더스 주간 할인 & 살림 추천템"
+    "title": "코스트코 방어회 출시! 로드쇼 가격부터 전국 매장별 판매 기간 총....",
+    "link": "https://blog.naver.com/cocoholic_official/224498858233",
+    "date": "2026-12-01",
+    "by": "코스트코 할인상품 및 이용 팁"
    },
    {
-    "title": "코스트코 의류 코너에 에피그램이..? 남성 발마칸 헤링본 코트 159,990....",
-    "link": "https://blog.naver.com/catandog2/224498274433",
-    "date": "2026-11-30",
-    "by": "사르르 리빙 가이드"
+    "title": "직장인 연말 선물 추천 , 대리님·과장님·부장님께 1~3만 원부터 10만 ....",
+    "link": "https://blog.naver.com/minimi8808/224498868761",
+    "date": "2026-12-01",
+    "by": "빛나는 하루, 모이는 매일, 쌓이는 행복"
    },
    {
-    "title": "다이소 \"이거 구하기 그르케 힘들어요?\" 어쩐지 옆 사람이 박스째 챙....",
-    "link": "https://blog.naver.com/hello_list/224498449551",
-    "date": "2026-11-30",
-    "by": "유니의 어썸리스트"
+    "title": "코스트코 “이거 사려고 몇 번을 다녀왔는지 모르겠어요” 연말 홈....",
+    "link": "https://blog.naver.com/snow_12/224498744312",
+    "date": "2026-12-01",
+    "by": "snow_12님의 블로그"
    },
    {
-    "title": "오늘 저녁 뭐 먹지? 코스트코 델리 밀키트 16종 총정리",
-    "link": "https://blog.naver.com/wantu1004/224498528330",
-    "date": "2026-11-30",
-    "by": "살림하는 꽃냥이"
+    "title": "우리가족 매년 먹는 스페인 까바 와인 코스트코 에서 19,990원.. 진짜 ....",
+    "link": "https://blog.naver.com/tower-82/224498659187",
+    "date": "2026-12-01",
+    "by": "토토니 리빙"
    },
    {
-    "title": "코스트코 11월 넷째주 할인 가격표 끝자리 ‘70원’ 보이면 무조건 ....",
-    "link": "https://blog.naver.com/heyoonz/224495945338",
-    "date": "2026-11-30",
-    "by": "요즘의 속사정| 트렌디한 이야기 속 속사정"
+    "title": "코스트코 와인 추천 12월 화이트,레드,스파클링,샴페인 가격 총정리",
+    "link": "https://blog.naver.com/9204zzz/224490002454",
+    "date": "2026-12-01",
+    "by": "Day tripper Sunny world"
    },
    {
-    "title": "코스트코 '이것' 가성비 좋은 거 저만 몰랐나요? 주위 카트보니 하나....",
-    "link": "https://blog.naver.com/panda754/224498462171",
-    "date": "2026-11-30",
-    "by": "팬더"
+    "title": "아토베리어 365 크림 플러스, 코스트코 제품은 달랐어요",
+    "link": "https://blog.naver.com/aldang/224498796413",
+    "date": "2026-12-01",
+    "by": "알당! 알뜰한 당신"
    },
    {
-    "title": "\"다이소 또 사고 쳤네!\" 차 있는 분들이라면 그냥 지나치기 힘들겠어....",
-    "link": "https://blog.naver.com/aingi00i/224498455174",
-    "date": "2026-11-30",
-    "by": "하루를 담는 집"
+    "title": "\"보정 낀 줄 알았는데 현장 컷 그대로라고?.. 최근 행사장 실물 분위....",
+    "link": "https://blog.naver.com/welishh23/224498715835",
+    "date": "2026-12-01",
+    "by": "나의 추천작들"
    },
    {
-    "title": "12월 첫째주 코스트코 할인 제품 알아보고 가세요!",
-    "link": "https://blog.naver.com/daechiedu/224498556211",
-    "date": "2026-11-30",
-    "by": "MJ와3GO누리기"
+    "title": "2026년 12월 대형마트 휴무일 총정리｜이마트·홈플러스·롯데마트 크....",
+    "link": "https://blog.naver.com/pick-issue_/224498413911",
+    "date": "2026-12-01",
+    "by": "픽이슈"
    },
    {
-    "title": "[ 코스트코 양재점] 2026년 12월 첫째 주 냉장·정육·치즈·베이커리 할....",
-    "link": "https://blog.naver.com/costcojubu/224498553811",
-    "date": "2026-11-30",
-    "by": "코스트코 할인 정보"
+    "title": "코스트코 \"일단 보이면 몇개씩 담아야 마음이 편해요!\" 꾸준히 쟁이....",
+    "link": "https://blog.naver.com/danberry/224498101198",
+    "date": "2026-12-01",
+    "by": "스윗, 베리홈"
    }
   ],
   "pick": [
    {
-    "title": "[내돈내산] 코스트코 12월 첫째주 추천 상품 장보기｜쿠팡보다 저렴....",
-    "link": "https://blog.naver.com/utpman91/224498563513",
-    "date": "2026-11-30",
-    "by": "힙합비둘기의 잘 먹고 잘 사는 법"
+    "title": "코스트코 LG 나노셀 AI TV 야마하 디지털피아노, TV 보러 갔다가 피아....",
+    "link": "https://blog.naver.com/masaki3233/224499232737",
+    "date": "2026-12-01",
+    "by": "베리타스의 모든리뷰 | 대구맛집·코스트코"
    },
    {
-    "title": "코스트코 11월 넷째주 할인 가격표 끝자리 ‘70원’ 보이면 무조건 ....",
-    "link": "https://blog.naver.com/heyoonz/224495945338",
-    "date": "2026-11-30",
-    "by": "요즘의 속사정| 트렌디한 이야기 속 속사정"
+    "title": "[11월 30일 코스트코 세일] 크리스마스 장식 & 12/1 마감",
+    "link": "https://blog.naver.com/trend_info_lab/224499231746",
+    "date": "2026-12-01",
+    "by": "."
    },
    {
-    "title": "코스트코 '이것' 가성비 좋은 거 저만 몰랐나요? 주위 카트보니 하나....",
-    "link": "https://blog.naver.com/panda754/224498462171",
-    "date": "2026-11-30",
-    "by": "팬더"
+    "title": "코스트코 \"잠깐, 이거 언제 들어온 거예요?\" 모르고 지나치면 아쉬울....",
+    "link": "https://blog.naver.com/happy_today-/224499002187",
+    "date": "2026-12-01",
+    "by": "두 아이 엄마의 살림 노하우"
    },
    {
-    "title": "2026년 11월 말 코스트코 하남점 수입 초콜릿 특가! 21,990원→15,990원 ....",
-    "link": "https://blog.naver.com/misamam/224498443747",
-    "date": "2026-11-30",
-    "by": "코스트코·트레이더스 주간 할인 & 살림 추천템"
+    "title": "코스트코 \"일단 보이면 몇개씩 담아야 마음이 편해요!\" 꾸준히 쟁이....",
+    "link": "https://blog.naver.com/danberry/224498101198",
+    "date": "2026-12-01",
+    "by": "스윗, 베리홈"
    },
    {
-    "title": "코스트코 '또 날벼락 터졌어요!' 보이면 일단 담고 봐야 하는 간식 3....",
-    "link": "https://blog.naver.com/ivorydaisy29/224498263875",
-    "date": "2026-11-30",
-    "by": "살림 데이지"
+    "title": "올겨울 라운딩·스키장룩 한 번에! 코스트코 남성 패딩·플리스 베스....",
+    "link": "https://blog.naver.com/jaurimawsy/224499229529",
+    "date": "2026-12-01",
+    "by": "\"연니찌\"의 리빙 스마트 북"
    },
    {
-    "title": "12월 첫째주 코스트코 할인 제품 알아보고 가세요!",
-    "link": "https://blog.naver.com/daechiedu/224498556211",
-    "date": "2026-11-30",
-    "by": "MJ와3GO누리기"
+    "title": "달래김밥 레시피, 나머지는 달래마요장이면 끝!",
+    "link": "https://blog.naver.com/bam40s/224499224641",
+    "date": "2026-12-01",
+    "by": "밤온이의 홈 레시피"
    },
    {
-    "title": "코스트코 공세점 12월 할인상품 총정리, 카트 터질 뻔한 오픈런 찐후....",
-    "link": "https://blog.naver.com/emsl60/224498539702",
-    "date": "2026-11-30",
-    "by": "이소선의 행복일상"
+    "title": "코스트코 12월 첫째주 할인상품 총정리 (11월 30일~12월 6일) 식품·크....",
+    "link": "https://blog.naver.com/biscuit_c/224499212560",
+    "date": "2026-12-01",
+    "by": "머니그랜트"
    },
    {
-    "title": "이번주 코스트코 신상품&할인",
-    "link": "https://blog.naver.com/dhalwk1/224498531563",
-    "date": "2026-11-30",
-    "by": "빵과 맛집을 사랑하는BAKERY GURU"
+    "title": "내돈내산 크리스마스 어린이집 유치원 코스트코 선물 간식 추천 , 지....",
+    "link": "https://blog.naver.com/iwithi-studio/224499211474",
+    "date": "2026-12-01",
+    "by": "아이랑아이의 육아기록"
    },
    {
-    "title": "솔직히 크림치즈랑 먹는 순간 반칙! 코스트코 무화과잼 추천",
-    "link": "https://blog.naver.com/tower-82/224498421381",
-    "date": "2026-11-30",
-    "by": "토토니 리빙"
+    "title": "코스트코 12월 첫째 주 세일 총정리! 연말파티·휴무일까지",
+    "link": "https://blog.naver.com/camof80/224499211079",
+    "date": "2026-12-01",
+    "by": "집템"
    },
    {
-    "title": "\" 이번 주 엔 뭐가 싸길래?\" 코스트코 12월 첫째주 할인상품 총정리",
-    "link": "https://blog.naver.com/kkultems_pick/224498375988",
-    "date": "2026-11-30",
-    "by": "꿀템연구소"
+    "title": "코스트코 세일 소식｜12월 1주차 채소 할인 7종 (로메인·파프리카·....",
+    "link": "https://blog.naver.com/blair_jeong/224499210173",
+    "date": "2026-12-01",
+    "by": "내가 좋아하는 것들"
    },
    {
-    "title": "바툼 욕실 온풍기 4.0 전기세 괜찮을까? 코스트코 용 차이",
-    "link": "https://blog.naver.com/afterglowhome/224498483745",
-    "date": "2026-11-30",
-    "by": ": 네모난 오후의 집 이야기"
+    "title": "코스트코 12월 첫째주 할인상품, 행사품목 리스트와 크리스마스준비",
+    "link": "https://blog.naver.com/kdsh0728/224499108619",
+    "date": "2026-12-01",
+    "by": "Dlog:맛집 뷰티 리빙 (맛티빙)"
    },
    {
-    "title": "커클랜드 섬유유연제 하늘색 vs 보라색 코스트코 에서 뭘 살까?",
-    "link": "https://blog.naver.com/wantu1004/224498457787",
-    "date": "2026-11-30",
-    "by": "살림하는 꽃냥이"
+    "title": "코스트코 12월 첫째주 할인품목｜사이버먼데이 바우처혜택까지 놓....",
+    "link": "https://blog.naver.com/rosaria703/224498867115",
+    "date": "2026-12-01",
+    "by": "오늘맘 테사의 일상기록"
    },
    {
-    "title": "코스트코 러버의 연말 장보기와 추천템 공유",
-    "link": "https://blog.naver.com/souviendrai/224498464909",
-    "date": "2026-11-30",
-    "by": "포피의 달콤한 소비"
+    "title": "코스트코 세일 소식｜12월 1주차 과일 할인 5종 (사과·귤·골드키위·....",
+    "link": "https://blog.naver.com/blair_jeong/224499189749",
+    "date": "2026-12-01",
+    "by": "내가 좋아하는 것들"
    },
    {
-    "title": "내일(12/1)부터 싹 바뀐다! CU·GS25·세븐일레븐 12월 1+1·겨울 간식 총....",
-    "link": "https://blog.naver.com/yleedo/224497700735",
-    "date": "2026-11-30",
-    "by": "머무그까"
+    "title": "다발골수종 항암 식단 단백질 필수! 코스트코 하남 돼지고기 할인 ....",
+    "link": "https://blog.naver.com/zzing6142/224498755821",
+    "date": "2026-12-01",
+    "by": "돌연변이 다발골수종, 4년 차 항암 기록과 희망"
    },
    {
-    "title": "그릭요거트 6통 18,690원? 완전 가성비 갑.. 당장 가야지",
-    "link": "https://blog.naver.com/somjjang138/224498454033",
-    "date": "2026-11-30",
-    "by": "오늘도 또소미: 쓸모 있는 꿀팁"
+    "title": "코스트코 12월 1주차 할인 크리스마스 장식, 실외 소품, 트리, 오너먼....",
+    "link": "https://blog.naver.com/yamyam1003/224497759523",
+    "date": "2026-12-01",
+    "by": "아하맘 패밀리's 냠냠트립"
    }
   ],
-  "items": []
+  "items": [
+   {
+    "name": "크리스마스 장식",
+    "count": 2,
+    "link": "https://blog.naver.com/trend_info_lab/224499231746"
+   }
+  ]
  },
  "traders": {
   "holiday": {
@@ -17034,14 +17312,14 @@
     "by": ""
    },
    {
-    "title": "이마트, 주말 장보기 할인 전...딸기부터 생활용품까지 혜택 확대",
-    "link": "http://www.popcornnews.net/news/articleView.html?idxno=141892",
+    "title": "[경제소식] 하나금융, 13년간 무료급식·김장 나눔…과천시장 표창",
+    "link": "http://www.4th.kr/news/articleView.html?idxno=2122880",
     "date": "2026-11-29",
     "by": ""
    },
    {
-    "title": "[경제소식] 하나금융, 13년간 무료급식·김장 나눔…과천시장 표창",
-    "link": "http://www.4th.kr/news/articleView.html?idxno=2122880",
+    "title": "이마트, 주말 장보기 할인 전...딸기부터 생활용품까지 혜택 확대",
+    "link": "http://www.popcornnews.net/news/articleView.html?idxno=141892",
     "date": "2026-11-29",
     "by": ""
    },
@@ -17072,182 +17350,171 @@
   ],
   "blog": [
    {
-    "title": "2026년 11월 말 코스트코 하남점 수입 초콜릿 특가! 21,990원→15,990원 ....",
-    "link": "https://blog.naver.com/misamam/224498443747",
-    "date": "2026-11-30",
+    "title": "트레이더스 추천템 ㅣ하림 닭똥집튀김, 유용욱 갈비만두, 연어칩 솔....",
+    "link": "https://blog.naver.com/se00243/224499233226",
+    "date": "2026-12-01",
+    "by": "아무거나스 마구저거스"
+   },
+   {
+    "title": "미국 여행 샌프란시스코 쇼핑템 리스트! 트레이더스 조, 스탠포드 대....",
+    "link": "https://blog.naver.com/matolife/224499232177",
+    "date": "2026-12-01",
+    "by": "24년생 용띠맘 호련의 일상"
+   },
+   {
+    "title": "2026년 11월 말 코스트코 하남점 겨울 간식 추천 ! 오마뎅 어묵탕·밀떡....",
+    "link": "https://blog.naver.com/misamam/224498462339",
+    "date": "2026-12-01",
     "by": "코스트코·트레이더스 주간 할인 & 살림 추천템"
    },
    {
-    "title": "[ 트레이더스 할인]이번주할인 뭐있나~",
-    "link": "https://blog.naver.com/newsunni/224498539200",
-    "date": "2026-11-30",
-    "by": "newsunni"
+    "title": "트레이더스 연산점 방어회 가격 49,800원 내돈내산, 남편이 극찬한 제....",
+    "link": "https://blog.naver.com/hjmu7942/224497510208",
+    "date": "2026-12-01",
+    "by": "먹는 일이 가장 중요한 초코빵떡의 보통날"
    },
    {
-    "title": "코스트코 라비올리 봉골레 레시피, 해동 후 재냉동 안 되는 거 알고 ....",
-    "link": "https://blog.naver.com/wooho_nammae/224498513415",
-    "date": "2026-11-30",
-    "by": "우호적 남매"
+    "title": "이마트 재고조회 방법 총정리: 이마트 앱으로 점포별 재고 확인하는....",
+    "link": "https://blog.naver.com/elite95/224498858484",
+    "date": "2026-12-01",
+    "by": "Smart 리빙"
    },
    {
-    "title": "코스트코 마마스초이스 돼지고기 김치찜 구매후기 간단한 저녁 메....",
-    "link": "https://blog.naver.com/mama_ribbon/224498513568",
-    "date": "2026-11-30",
-    "by": "MONGDI"
+    "title": "“이것도 코스트코꺼 라구요?” 내 주방에 감성을 더하는 코스트코 ....",
+    "link": "https://blog.naver.com/thsuajswj/224499212168",
+    "date": "2026-12-01",
+    "by": "방울이네 리빙앤리뷰"
    },
    {
-    "title": "40kg 감량 홍윤화, 트레이더스 서 4371칼로리 과자 보고 결국…",
-    "link": "https://blog.naver.com/lifepns/224498513451",
-    "date": "2026-11-30",
-    "by": "lifepns님의 블로그"
+    "title": "코스트코 입문자는 '이것'부터 담으세요! 쟁여두면 든든한 쌀·커피 ....",
+    "link": "https://blog.naver.com/yous_syou/224498684014",
+    "date": "2026-12-01",
+    "by": "♡단가맘의 쇼핑카트♡"
    },
    {
-    "title": "이마트 트레이더스 베이커리 빵 케이크 종류와 가격",
-    "link": "https://blog.naver.com/dmswls1117/224498512406",
-    "date": "2026-11-30",
-    "by": "리뷰하는 행복한 꼬꼬마 :)"
+    "title": "\"맘카페에서 그렇게 추천 하길래 샀는데 우리 애는 안 먹더라고요\" ....",
+    "link": "https://blog.naver.com/shoriri__/224498254015",
+    "date": "2026-12-01",
+    "by": "식비방어에 진심인 키티네"
    },
    {
-    "title": "이마트 트레이더스 상품권 교환 방법! 키오스크 사용법 총정리",
-    "link": "https://blog.naver.com/qkddnf0264/224498503694",
-    "date": "2026-11-30",
-    "by": "S2MAY_"
+    "title": "트레이더스 위스키 가격표 20장 글렌알라키 홍룡포까지",
+    "link": "https://blog.naver.com/hoyee081208/224498912922",
+    "date": "2026-12-01",
+    "by": "DV"
    },
    {
-    "title": "\"얼큰한 국물 당길 때 딱이네요\" 코스트코 백제 순두부찌개 쫄면",
-    "link": "https://blog.naver.com/rainmeal/224498489884",
-    "date": "2026-11-30",
-    "by": "새싹이의 하루"
+    "title": "트레이더스 추천 이와타니 야끼마루3｜연기 적은 고기 불판, 요즘 ....",
+    "link": "https://blog.naver.com/moragung/224499189714",
+    "date": "2026-12-01",
+    "by": "비나이스"
    },
    {
-    "title": "자동회전롤펜 6개월 사용후기 | 편하진 않지만 없으면 못 돌아가는 ....",
-    "link": "https://blog.naver.com/inkspilled/224498472059",
-    "date": "2026-11-30",
-    "by": "내돈내산 찐후기 찜"
+    "title": "이마트 트레이더스 추천템 , 안 샀다가 결국 다시 찾는 이유 총정리",
+    "link": "https://blog.naver.com/ganglog-/224498968258",
+    "date": "2026-12-01",
+    "by": "Ganglog"
    },
    {
-    "title": "2026년 11월 말 코스트코 하남점 김장 준비 필수템 3종! 해남 절임배추....",
-    "link": "https://blog.naver.com/misamam/224498431807",
-    "date": "2026-11-30",
-    "by": "코스트코·트레이더스 주간 할인 & 살림 추천템"
-   },
-   {
-    "title": "이마트 트레이더스 이와타니 야끼마루3 할인 가격과 특징 총정리, ....",
-    "link": "https://blog.naver.com/kay1894/224498266508",
-    "date": "2026-11-30",
-    "by": "kay의 비밀의숲"
-   },
-   {
-    "title": "다이소 그냥 지나치면 후회할 주방 수납템.. 볼 때마다 하나씩 더 사....",
-    "link": "https://blog.naver.com/ira_yang/224494530563",
-    "date": "2026-11-30",
-    "by": "살림기록장❤️"
+    "title": "이마트 트레이더스 추천템 시스테마 치실 슬림핏 대용량 구매 후기",
+    "link": "https://blog.naver.com/htuy_/224498754387",
+    "date": "2026-12-01",
+    "by": "쓸모있는 딴짓"
    }
   ],
   "pick": [
    {
-    "title": "2026년 11월 말 코스트코 하남점 수입 초콜릿 특가! 21,990원→15,990원 ....",
-    "link": "https://blog.naver.com/misamam/224498443747",
-    "date": "2026-11-30",
-    "by": "코스트코·트레이더스 주간 할인 & 살림 추천템"
-   },
-   {
-    "title": "[ 트레이더스 할인] 이번주 할인 뭐있나~",
-    "link": "https://blog.naver.com/newsunni/224498539200",
-    "date": "2026-11-30",
-    "by": "newsunni"
-   },
-   {
-    "title": "내일(12/1)부터 싹 바뀐다! CU·GS25·세븐일레븐 12월 1+1·겨울 간식 총....",
-    "link": "https://blog.naver.com/yleedo/224497700735",
-    "date": "2026-11-30",
-    "by": "머무그까"
-   },
-   {
-    "title": "트레이더스 구월점 할인 행사(11/30~12/6) & 추천 먹거리 장보기 생과일....",
-    "link": "https://blog.naver.com/papergir/224498452974",
-    "date": "2026-11-30",
-    "by": "서기' Happy House"
-   },
-   {
-    "title": "코스트코 \"비싸서 시식만 하던 그거!\" 이번주 도 9,800원 빠진 하겐다....",
-    "link": "https://blog.naver.com/llallalla110/224498431264",
-    "date": "2026-11-30",
-    "by": "반짝이와 빛나는 하루"
-   },
-   {
-    "title": "이번 주 이마트 트레이더스 할인상품 뭐 살까? 삼성카드 행사 전단....",
-    "link": "https://blog.naver.com/fillupstory/224498410030",
-    "date": "2026-11-30",
-    "by": "수도권 맛집 탐방러의 일상"
-   },
-   {
-    "title": "노브랜드 추천템 5가지, 5천 원도 안 되는 가성비 먹거리 모음",
-    "link": "https://blog.naver.com/s_value_living/224497625207",
-    "date": "2026-11-30",
+    "title": "12월 대형마트 휴무일, 일요일에도 장 볼 수 있는 곳은?",
+    "link": "https://blog.naver.com/s_value_living/224498114578",
+    "date": "2026-12-01",
     "by": "살림의 기준"
    },
    {
-    "title": "돈되는 블로그 키워드 주제 - 글감있슈 [2026년 11월 30일] 오늘 블로그....",
-    "link": "https://blog.naver.com/ssubadd/224498285743",
-    "date": "2026-11-30",
-    "by": "섭엗 - 쉬운마케팅"
+    "title": "트레이더스 12월 첫째 주 할인 뭐 사지? 소고기·엔비사과 5천원 할인....",
+    "link": "https://blog.naver.com/ggultempick/224498951080",
+    "date": "2026-12-01",
+    "by": "꿀템스파이더 | 생활·쇼핑 가이드"
    },
    {
-    "title": "코스트코 방어회 가격, 겨울 제철 대방어 맛있게 고르는 꿀팁 총정....",
-    "link": "https://blog.naver.com/lifehanspoon/224498281940",
-    "date": "2026-11-30",
-    "by": "생활한스푼"
+    "title": "코스트코 삼겹살 LA갈비 100g 가격, 마트보다 진짜 쌀까?",
+    "link": "https://blog.naver.com/sm5890/224499177802",
+    "date": "2026-12-01",
+    "by": "화니의 머니로그 : 증시·재테크·생활꿀템"
    },
    {
-    "title": "이마트 재고조회 방법 총정리! 이마트 앱·다른 지점·실시간 상품 ....",
-    "link": "https://blog.naver.com/nadaepyo_01/224498262599",
-    "date": "2026-11-30",
-    "by": "네모지 ㅣ 네게 필요한 모든 지식"
-   },
-   {
-    "title": "트레이더스 11월 마지막주 할인상품 추천템 ｜고양점 목살·맥주·와....",
-    "link": "https://blog.naver.com/eeasycomee/224498207063",
-    "date": "2026-11-30",
-    "by": "일상 기록"
-   },
-   {
-    "title": "이마트· 트레이더스 ·노브랜드 재고조회 방법 총정리 (앱 vs 웹 정확....",
-    "link": "https://blog.naver.com/smart-shopping-guide/224498207311",
-    "date": "2026-11-30",
-    "by": "현명한 쇼핑과 생활경제 연구소"
-   },
-   {
-    "title": "집값 상승이 낳은 웃픈 현실...씁쓸한 신조어 `벼락거지",
-    "link": "https://blog.naver.com/zzalforyou/224498171457",
-    "date": "2026-11-30",
+    "title": "10개월 새 3.5억 뛰었다…무서운 서울 전세, 내년이 더 문제",
+    "link": "https://blog.naver.com/zzalforyou/224499053429",
+    "date": "2026-12-01",
     "by": "짤뽀의 ForYou"
    },
    {
-    "title": "이번주 이마트 트레이더스 할인 전단지 총정리! 12월 첫째주 추천 상....",
-    "link": "https://blog.naver.com/y_yyyyyj/224498121147",
-    "date": "2026-11-30",
-    "by": "이런 날도 ꒰ᐢ. .ᐢ꒱₊˚⊹♡"
+    "title": "오늘 밤 블로그 54000자를 쓸 거야",
+    "link": "https://blog.naver.com/jjulia0927/224499007309",
+    "date": "2026-12-01",
+    "by": "˚ ༘♡ ⋆｡˚"
    },
    {
-    "title": "부산 트레이더스 명지점 추천 크리스마스딸기케이크 사전예약 종류....",
-    "link": "https://blog.naver.com/jiyoung9283/224498084500",
+    "title": "[코스트코 이번주 할인] \"사이버먼데이 5만 원 바우처부터 겨울 난방....",
+    "link": "https://blog.naver.com/1m_ggultemnote/224498564080",
+    "date": "2026-12-01",
+    "by": "1분 리뷰노트"
+   },
+   {
+    "title": "이상해",
+    "link": "https://blog.naver.com/par_jink/224498955486",
     "date": "2026-11-30",
-    "by": "맑은 눈의 지아"
+    "by": "•3•"
+   },
+   {
+    "title": "칼로리·지방 제한 식단관리 꿀템! 가농 단백이(구운맛) & 바로 먹는 ....",
+    "link": "https://blog.naver.com/flora_81/224498899877",
+    "date": "2026-11-30",
+    "by": "세남자,백썰공주 이야기"
+   },
+   {
+    "title": "이마트 트레이더스 11월 다섯째주 할인상품 총정리 이번 주 장보기 ....",
+    "link": "https://blog.naver.com/dbtl5411/224498891762",
+    "date": "2026-11-30",
+    "by": "NOEULI 블로그"
+   },
+   {
+    "title": "[이와타니 야끼마루3] 트레이더스 74,800원, 야끼마루2랑 뭐가 다를까?....",
+    "link": "https://blog.naver.com/keywordtemp/224498834443",
+    "date": "2026-11-30",
+    "by": "키워드온도계"
+   },
+   {
+    "title": "트레이더스 12월 첫째 주 할인, 11월 30일 새 전단과 크리스마스 신상....",
+    "link": "https://blog.naver.com/hatoo_mom/224498824031",
+    "date": "2026-11-30",
+    "by": "하투맘의 성장일기"
+   },
+   {
+    "title": "코스트코 “마요네즈에 찍어 먹는다고요?” 해우랑 손질한 황태채",
+    "link": "https://blog.naver.com/rainmeal/224498797018",
+    "date": "2026-11-30",
+    "by": "새싹이의 하루"
+   },
+   {
+    "title": "트레이더스 할인 11/30(월) ~ 12/6(일) 이번주 추천템",
+    "link": "https://blog.naver.com/pklaaa/224498795181",
+    "date": "2026-11-30",
+    "by": "꽁림"
+   },
+   {
+    "title": "이마트 트레이더스 할인 11/30(월) - 12/6(일) 이번주 추천템",
+    "link": "https://blog.naver.com/pklaaa/224498763520",
+    "date": "2026-11-30",
+    "by": "꽁림"
+   },
+   {
+    "title": "[ 트레이더스 이번주 할인] \"겨울 생딸기·연말 쿠키 키트부터 한파 ....",
+    "link": "https://blog.naver.com/1m_ggultemnote/224498538450",
+    "date": "2026-11-30",
+    "by": "1분 리뷰노트"
    }
   ],
-  "items": [
-   {
-    "name": "할인상품",
-    "count": 2,
-    "link": "https://blog.naver.com/fillupstory/224498410030"
-   },
-   {
-    "name": "노브랜드",
-    "count": 2,
-    "link": "https://blog.naver.com/s_value_living/224497625207"
-   }
-  ]
+  "items": []
  },
  "daiso": {
   "exhibits": [
@@ -17291,7 +17558,7 @@
     "start": "2026-12-01",
     "end": "",
     "url": "https://www.daisomall.co.kr/ds/spexhbt/C211?exbtNo=2299",
-    "upcoming": true,
+    "upcoming": false,
     "new": false,
     "first": "2026-11-30"
    },
@@ -17302,7 +17569,7 @@
     "start": "2026-12-01",
     "end": "",
     "url": "https://www.daisomall.co.kr/ds/spexhbt/C211?exbtNo=2298",
-    "upcoming": true,
+    "upcoming": false,
     "new": false,
     "first": "2026-11-29"
    },
@@ -17313,7 +17580,7 @@
     "start": "2026-12-01",
     "end": "",
     "url": "https://www.daisomall.co.kr/ds/spexhbt/C211?exbtNo=2278",
-    "upcoming": true,
+    "upcoming": false,
     "new": false,
     "first": "2026-11-23"
    },
@@ -17507,183 +17774,183 @@
   ],
   "blog": [
    {
-    "title": "다이소 추천템｜화장품, 간식, 겨울 신발 (내돈내산)",
-    "link": "https://blog.naver.com/harry3608/224498564954",
-    "date": "2026-11-30",
-    "by": "side AB x Z"
+    "title": "나름대로 열심히 굴려본 삶",
+    "link": "https://blog.naver.com/uzamyang/224499231657",
+    "date": "2026-12-01",
+    "by": "파란새 아니고 초록새"
    },
    {
-    "title": "\"평일 주유비 0원\" 쏘렌토 사려던 예산으로 더 넓은 PHEV 산다고?",
-    "link": "https://blog.naver.com/salim_garage/224498560980",
-    "date": "2026-11-30",
-    "by": "살림차고"
+    "title": "️ 다이소 5천 원 패딩 조끼 품절, 의류 매출 2배가 보여준 소비 변화",
+    "link": "https://blog.naver.com/byeoli_storyism/224498782551",
+    "date": "2026-12-01",
+    "by": "별이의 스토리즘"
    },
    {
-    "title": "[ 다이소 문구 하울] 다꾸러 심장 저격! 몰티즈 신상 스티커 4종부터 ....",
-    "link": "https://blog.naver.com/kje4103/224498560916",
-    "date": "2026-11-30",
-    "by": "재야네 다이어리"
+    "title": "다이소 품절대란 PDRN 마스크팩 | 인기 있는 이유가 궁금해 직접 써봤....",
+    "link": "https://blog.naver.com/fromsol_/224476132823",
+    "date": "2026-12-01",
+    "by": "프롬솔 to you, 기록"
    },
    {
-    "title": "크리스마스 케이크 사전예약, 모르고 매장 가면 1만원 더 내겠네",
-    "link": "https://blog.naver.com/0si-ri/224498560128",
-    "date": "2026-11-30",
-    "by": "엄마의 딴짓 | 템집 쇼핑정보"
+    "title": "근로장려금 마감 12월 1일｜기한 후 신청 방법, 지급액 95%·1월 15일 ....",
+    "link": "https://blog.naver.com/kanglogblog/224499049724",
+    "date": "2026-12-01",
+    "by": "강로그 | 직접 먹고 써본 기록"
    },
    {
-    "title": "[ 다이소 알바] 와 현타 오지네요.. 여기 뚜레쥬르인가요? 케이크 포장....",
-    "link": "https://blog.naver.com/johok6/224498558272",
-    "date": "2026-11-30",
-    "by": "쓰리잡 무한반복"
+    "title": "다이소 크리스마스 올해 왜 이렇게 예뻐요? 어드벤트 캘린더·트리 ....",
+    "link": "https://blog.naver.com/jjjh-/224497670038",
+    "date": "2026-12-01",
+    "by": "✨Serenity : 마음의 스트레스나 불안이 없는 상태"
    },
    {
-    "title": "다이소 \"이거 구하기 그르케 힘들어요?\" 어쩐지 옆 사람이 박스째 챙....",
-    "link": "https://blog.naver.com/hello_list/224498449551",
-    "date": "2026-11-30",
-    "by": "유니의 어썸리스트"
+    "title": "다이소 화장품 추천 후시덤 큐어 립크림 큐립 비교, 더마푸라민 멀....",
+    "link": "https://blog.naver.com/ddororia_/224499223925",
+    "date": "2026-12-01",
+    "by": "또또희의 먹는 하루"
    },
    {
-    "title": "다이소 크리스마스 신상 겨울 소품 같이 구경해요",
-    "link": "https://blog.naver.com/xkalsdjaak/224498297577",
-    "date": "2026-11-30",
-    "by": "어리숙 타민이네 ㅋㅋㅋㅋ♥"
+    "title": "다이소 크리스마스 가랜드 2,000원과 5,000원은 1m에 얼마나 다를까",
+    "link": "https://blog.naver.com/doubletapit/224498512497",
+    "date": "2026-12-01",
+    "by": "채아의 살림일기"
    },
    {
-    "title": "다이소 5천원 패딩 조끼·포켓 베스트, 사이즈별 핏과 실내 방한 보....",
-    "link": "https://blog.naver.com/mot8497/224498555165",
-    "date": "2026-11-30",
-    "by": "키다리 인테리어"
+    "title": "다이소 컵라면 보들보들 치즈볶음면 vs 앵그리 짜파구리",
+    "link": "https://blog.naver.com/joorecord_/224499222849",
+    "date": "2026-12-01",
+    "by": "빵히의 먹고 다닌 기록"
    },
    {
-    "title": "다이소신상 품절대란 미니키링북 어린왕자, 윤동주 시집 하늘과 바....",
-    "link": "https://blog.naver.com/sweet_johnny/224498554844",
-    "date": "2026-11-30",
-    "by": "싹싹대장 죠니"
+    "title": "2026 다이소 크리스마스 추천템 BEST 10｜1,000원부터 5,000원까지 가성비....",
+    "link": "https://blog.naver.com/semi169/224498894401",
+    "date": "2026-12-01",
+    "by": "Moderato 보통빠르기"
    },
    {
-    "title": "5",
-    "link": "https://blog.naver.com/ljk6685/224498546392",
-    "date": "2026-11-30",
-    "by": "人生을 표류"
+    "title": "2026년 10-11월 일상",
+    "link": "https://blog.naver.com/j_j_2023/224499221076",
+    "date": "2026-12-01",
+    "by": "◡̈"
    },
    {
-    "title": "양산 메가타운약국 오픈 영양제 화장품 따끈한 후기",
-    "link": "https://blog.naver.com/mashinungo/224498276105",
-    "date": "2026-11-30",
-    "by": "우당탕탕 살리미 리빙"
+    "title": "다이소 리엔케이 화장품 6종 소개, 5천원 탄력크림과 톤업 빛크림 구....",
+    "link": "https://blog.naver.com/tllmll818u/224499219211",
+    "date": "2026-12-01",
+    "by": "포메 보름이야기"
    },
    {
-    "title": "11월 일상 - 청모 그리고 청모 그리고 계단",
-    "link": "https://blog.naver.com/szero_o/224498543785",
-    "date": "2026-11-30",
-    "by": "Sun See"
+    "title": "진주 시내 소품샵 산리오 치이카와 파는 키키상점 후기",
+    "link": "https://blog.naver.com/happygong6/224499215054",
+    "date": "2026-12-01",
+    "by": "먹고 싶은거 다 먹는 블로그"
    }
   ],
   "groups": {
    "핫템": [
     {
+     "title": "나름대로 열심히 굴려본 삶",
+     "link": "https://blog.naver.com/uzamyang/224499231657",
+     "date": "2026-12-01",
+     "by": "파란새 아니고 초록새",
+     "kind": "blog"
+    },
+    {
+     "title": "백화점 대신 5천 원으로, 지금 다이소 가면 꼭 사야 할 겨울 꿀템 & ....",
+     "link": "https://blog.naver.com/halsseultjob/224499183396",
+     "date": "2026-12-01",
+     "by": "할쓸트잡 : 시니어 트렌드 잡학사전",
+     "kind": "blog"
+    },
+    {
+     "title": "다이소 쇼핑카트, 아이 장난감으로 괜찮을까? 실사용 후기 장단점",
+     "link": "https://blog.naver.com/dosi_bros/224499033054",
+     "date": "2026-12-01",
+     "by": "dosi_bros",
+     "kind": "blog"
+    },
+    {
+     "title": "다이소 3,000원 이하 핫템 10개 | 많이 팔리는 생활용품 정리",
+     "link": "https://blog.naver.com/ljj7592/224498993365",
+     "date": "2026-12-01",
+     "by": "데일리 웰니스 노트",
+     "kind": "blog"
+    },
+    {
+     "title": "바쁘다 바빠 현대사회;월요일 일과 끝엔 오미자주 한잔(핫한 스레드....",
+     "link": "https://blog.naver.com/silver1ine82/224498937051",
+     "date": "2026-11-30",
+     "by": "OUR",
+     "kind": "blog"
+    },
+    {
+     "title": "[261123-1130] 주간일지 (효창공원브런치 / 보라매공원산책/합정샌드위....",
+     "link": "https://blog.naver.com/alrud7877/224498907251",
+     "date": "2026-11-30",
+     "by": "교니의 데일리 리포트:)",
+     "kind": "blog"
+    },
+    {
+     "title": "다이소 핫템 총집합 좋다는 건 내가 다 써봤다!",
+     "link": "https://blog.naver.com/eunjin_qwer/224498851371",
+     "date": "2026-11-30",
+     "by": "엥꼬의 블로그",
+     "kind": "blog"
+    },
+    {
+     "title": "2026年 11月",
+     "link": "https://blog.naver.com/traveling_bean/224498778645",
+     "date": "2026-11-30",
+     "by": "ʕتʔ",
+     "kind": "blog"
+    },
+    {
+     "title": "무신사 코트 셋 중 제일 싼 게 캐시미어 섞인 거라고? | 무신사 스탠....",
+     "link": "https://blog.naver.com/studio_leo_01/224498649837",
+     "date": "2026-11-30",
+     "by": "신상알람 | 올리브영세일·다이소·편의점 신상",
+     "kind": "blog"
+    },
+    {
+     "title": "마곡역 맛집 인정! 분위기부터 고기 맛까지 폼 미친 마곡 고기집 일....",
+     "link": "https://blog.naver.com/hmy9451/224498708406",
+     "date": "2026-11-30",
+     "by": "생활핫템줍줍",
+     "kind": "blog"
+    },
+    {
+     "title": "채니의 11월일기",
+     "link": "https://blog.naver.com/luv_chae_eun/224498663134",
+     "date": "2026-11-30",
+     "by": "일상을 채우니✨",
+     "kind": "blog"
+    },
+    {
+     "title": "3일만에 다이소 크리스마스 눈사람블럭(sns 핫템 ) 완성 후기☃️",
+     "link": "https://blog.naver.com/niblos_-/224498663666",
+     "date": "2026-11-30",
+     "by": "꜀^. ̫.^꜆",
+     "kind": "blog"
+    },
+    {
+     "title": "고양 스타필드 다이소 뷰티템 쇼핑 후기｜PDRN 앰플부터 진정패드까....",
+     "link": "https://blog.naver.com/mukzzzi/224498633561",
+     "date": "2026-11-30",
+     "by": "시고르부부",
+     "kind": "blog"
+    },
+    {
+     "title": "역전우동 우동 페스타 가격 꼬치어묵우동 4,500원과 매장 식사 조건",
+     "link": "https://blog.naver.com/applelove3423/224498607560",
+     "date": "2026-11-30",
+     "by": "공기방울의 핫딜 & 세일 정보",
+     "kind": "blog"
+    },
+    {
      "title": "다이소 신상 품절대란 미니키링북 어린왕자, 윤동주 시집 하늘과 바....",
      "link": "https://blog.naver.com/sweet_johnny/224498554844",
      "date": "2026-11-30",
      "by": "싹싹대장 죠니",
-     "kind": "blog"
-    },
-    {
-     "title": "밀도 슈톨렌 홀리데이 에디션 33,900원, 폴바셋·컬리 파는 곳",
-     "link": "https://blog.naver.com/applelove3423/224498489803",
-     "date": "2026-11-30",
-     "by": "공기방울의 핫딜 & 세일 정보",
-     "kind": "blog"
-    },
-    {
-     "title": "다이소 핫템 다이소 인기상품 플레이101 바이 에뛰드 플럼핑 립 프라....",
-     "link": "https://blog.naver.com/bmw4503/224498404688",
-     "date": "2026-11-30",
-     "by": "칠레산 삼겹살 집",
-     "kind": "blog"
-    },
-    {
-     "title": "다이소 화잘먹템 추천! 6천 원으로 만드는 VT PDRN 광채 미스트 꿀조합....",
-     "link": "https://blog.naver.com/ji6818/224498299031",
-     "date": "2026-11-30",
-     "by": "예딩가딩가 'ᴗ'ღ",
-     "kind": "blog"
-    },
-    {
-     "title": "서울형키즈카페 등촌3동점 주차 및 방문후기 | 39개월 귤이랑 21개월 ....",
-     "link": "https://blog.naver.com/kehkeh0428/224498244558",
-     "date": "2026-11-30",
-     "by": "쓔우웅네 일상:)",
-     "kind": "blog"
-    },
-    {
-     "title": "다이소 5,000원 패딩 조끼, 실내복인 줄 알았는데 외출복이었어요",
-     "link": "https://blog.naver.com/imojeo/224498237215",
-     "date": "2026-11-30",
-     "by": "IMOJAE SELECT",
-     "kind": "blog"
-    },
-    {
-     "title": "[26NOV #2] 분량 똥",
-     "link": "https://blog.naver.com/naya030/224498216594",
-     "date": "2026-11-30",
-     "by": "찐과 함께",
-     "kind": "blog"
-    },
-    {
-     "title": "진실이네 빛소금 뭐길래, 요즘 다시 주목받는 옛날 목욕템",
-     "link": "https://blog.naver.com/0si-ri/224498199204",
-     "date": "2026-11-30",
-     "by": "엄마의 딴짓 | 템집 쇼핑정보",
-     "kind": "blog"
-    },
-    {
-     "title": "휘태커스 초콜릿 파는 곳과 맛 종류 미니슬랩 한 봉지 12,500원",
-     "link": "https://blog.naver.com/applelove3423/224498139818",
-     "date": "2026-11-30",
-     "by": "공기방울의 핫딜 & 세일 정보",
-     "kind": "blog"
-    },
-    {
-     "title": "프랑제리 크리스마스 케이크 사전예약 6종 혜택가, 딥초코 베리 신....",
-     "link": "https://blog.naver.com/applelove3423/224498063225",
-     "date": "2026-11-30",
-     "by": "공기방울의 핫딜 & 세일 정보",
-     "kind": "blog"
-    },
-    {
-     "title": "[ 다이소 치트키] 11월 마지막 월요일, 1만 원으로 책상 위에 '제자리' ....",
-     "link": "https://blog.naver.com/sister119_/224498000699",
-     "date": "2026-11-30",
-     "by": "은PD 독립공간",
-     "kind": "blog"
-    },
-    {
-     "title": "다이소 크리스마스 소품｜대구 두산오거리점 더 늦기 전에 준비해....",
-     "link": "https://blog.naver.com/13miracle/224497763887",
-     "date": "2026-11-30",
-     "by": "온전히 나를 담은",
-     "kind": "blog"
-    },
-    {
-     "title": "스타벅스 헬로키티 2차 굿즈 12월 2일 출시, 품목당 1개 구매 제한",
-     "link": "https://blog.naver.com/applelove3423/224497827887",
-     "date": "2026-11-30",
-     "by": "공기방울의 핫딜 & 세일 정보",
-     "kind": "blog"
-    },
-    {
-     "title": "크리스마스 미니 트리 소품, 5천 원 포장지 대신 천 원대면 끝난다",
-     "link": "https://blog.naver.com/yic0222/224497796606",
-     "date": "2026-11-30",
-     "by": "아만다 아카이브",
-     "kind": "blog"
-    },
-    {
-     "title": "욕실 샤워부스, 거울, 유리 석회 물때 제거 청소템 노터치 오라플 O.L....",
-     "link": "https://blog.naver.com/jbpm37093/224497782023",
-     "date": "2026-11-30",
-     "by": "A Little Empathy ✨️",
      "kind": "blog"
     },
     {
@@ -17724,108 +17991,108 @@
    ],
    "인기템": [
     {
-     "title": "다이소 \"이거 구하기 그르케 힘들어요?\" 어쩐지 옆 사람이 박스째 챙....",
-     "link": "https://blog.naver.com/hello_list/224498449551",
-     "date": "2026-11-30",
+     "title": "다이소 매장 픽업 방법, 재고 조회부터 카운터 수령까지 한 번에 정....",
+     "link": "https://blog.naver.com/so_young0930/224499234824",
+     "date": "2026-12-01",
+     "by": "쏘블리의 맛집마켓",
+     "kind": "blog"
+    },
+    {
+     "title": "AGF 2026 티켓 2만9천원, 3일권이 이득? | 일정·패스트 티켓",
+     "link": "https://blog.naver.com/c5719519/224499233806",
+     "date": "2026-12-01",
+     "by": "트렌드 줍줍",
+     "kind": "blog"
+    },
+    {
+     "title": "새해준비) 우리 가족 추억 저금통 만들기",
+     "link": "https://blog.naver.com/yesno_7/224494787961",
+     "date": "2026-12-01",
+     "by": "소잇맘 일상공간",
+     "kind": "blog"
+    },
+    {
+     "title": "다이소 크리스마스 올해 왜 이렇게 예뻐요? 어드벤트 캘린더·트리 ....",
+     "link": "https://blog.naver.com/jjjh-/224497670038",
+     "date": "2026-12-01",
+     "by": "✨Serenity : 마음의 스트레스나 불안이 없는 상태",
+     "kind": "blog"
+    },
+    {
+     "title": "다이소 품절대란 PDRN 마스크팩 | 인기 있는 이유가 궁금해 직접 써봤....",
+     "link": "https://blog.naver.com/fromsol_/224476132823",
+     "date": "2026-12-01",
+     "by": "프롬솔 to you, 기록",
+     "kind": "blog"
+    },
+    {
+     "title": "새 회사 적응중...",
+     "link": "https://blog.naver.com/bellasemper/224499230450",
+     "date": "2026-12-01",
+     "by": "소소한 일상",
+     "kind": "blog"
+    },
+    {
+     "title": "[ 다이소 추천템] 품절 대란 뷰티 꿀템! 단돈 5천 원 '미모 바이 마몽....",
+     "link": "https://blog.naver.com/toonrain/224493630823",
+     "date": "2026-12-01",
+     "by": "배쿠의 블로그",
+     "kind": "blog"
+    },
+    {
+     "title": "이마트 재고조회 방법 총정리: 이마트 앱으로 점포별 재고 확인하는....",
+     "link": "https://blog.naver.com/elite95/224498858484",
+     "date": "2026-12-01",
+     "by": "Smart 리빙",
+     "kind": "blog"
+    },
+    {
+     "title": "다이소 다이어리 vs 쿠팡, 같은 2027 먼슬리인데 4,200원 차이 (새해 다....",
+     "link": "https://blog.naver.com/eodiseosaji/224499222705",
+     "date": "2026-12-01",
+     "by": "어디서사지 | 다이소 재고·쿠팡 가격비교",
+     "kind": "blog"
+    },
+    {
+     "title": "올리브영 12월 세일기간 할인 쿠폰 오특 추천템",
+     "link": "https://blog.naver.com/lemon2102/224499207565",
+     "date": "2026-12-01",
+     "by": "한 걸음씩♡",
+     "kind": "blog"
+    },
+    {
+     "title": "아기 겨울옷 6종, 실내복부터 방수복까지 고르는 기준",
+     "link": "https://blog.naver.com/ychicando/224499207419",
+     "date": "2026-12-01",
+     "by": "생활꿀템 정리대장",
+     "kind": "blog"
+    },
+    {
+     "title": "다이소 에 '이거' 나온 거 나 빼고 전 국민이 다 알고 있나 봐요? 누가....",
+     "link": "https://blog.naver.com/milrang_/224498950124",
+     "date": "2026-12-01",
+     "by": "또이지 하우스",
+     "kind": "blog"
+    },
+    {
+     "title": "다이소 \"역대급 한정판 또 일냈어요!\" 오전 10시 오픈런까지 했는데 ....",
+     "link": "https://blog.naver.com/hello_list/224499196898",
+     "date": "2026-12-01",
      "by": "유니의 어썸리스트",
      "kind": "blog"
     },
     {
-     "title": "️ “5만원짜리보다 낫다?” 입소문 폭발한 다이소 5천원 가성비 대....",
-     "link": "https://blog.naver.com/woojoong83/224498557036",
-     "date": "2026-11-30",
-     "by": "나야나",
+     "title": "세타필 바디로션 내돈내산 모이스춰라이징 로션 영유아 보습템 모....",
+     "link": "https://blog.naver.com/gabin526/224488531120",
+     "date": "2026-12-01",
+     "by": "가빈의 소소한 일상",
      "kind": "blog"
     },
     {
-     "title": "[ 다이소 알바] 와 현타 오지네요.. 여기 뚜레쥬르인가요? 케이크 포장....",
-     "link": "https://blog.naver.com/johok6/224498558272",
-     "date": "2026-11-30",
-     "by": "쓰리잡 무한반복",
-     "kind": "blog"
-    },
-    {
-     "title": "연말 파티 크리스마스 1만원대 다이소 랜덤선물 추천",
-     "link": "https://blog.naver.com/kira12-/224498555299",
-     "date": "2026-11-30",
-     "by": "log",
-     "kind": "blog"
-    },
-    {
-     "title": "다이소 5천원 패딩 조끼·포켓 베스트, 사이즈별 핏과 실내 방한 보....",
-     "link": "https://blog.naver.com/mot8497/224498555165",
-     "date": "2026-11-30",
-     "by": "키다리 인테리어",
-     "kind": "blog"
-    },
-    {
-     "title": "[여행 | 미국 여행 선물 추천] 한국에서 찾아보기 힘든 필수 기념품 B....",
-     "link": "https://blog.naver.com/tjwjd6208/224498551619",
-     "date": "2026-11-30",
-     "by": "♪(*´θ｀)ノ나는행복합니다",
-     "kind": "blog"
-    },
-    {
-     "title": "기록 1년차의 2026년 다이어리 사용후기(총 9권;;)",
-     "link": "https://blog.naver.com/bokstay/224498535042",
-     "date": "2026-11-30",
-     "by": "썬샤인프로택터",
-     "kind": "blog"
-    },
-    {
-     "title": "대련 여행 쇼핑 리스트, 서안로 야시장 ‘대련 속눈썹 아저씨’ 후....",
-     "link": "https://blog.naver.com/ddeomandoo/224498303343",
-     "date": "2026-11-30",
-     "by": "일단 떠나는 만두.. ✈️",
-     "kind": "blog"
-    },
-    {
-     "title": "다이소 에서 단돈 만 원으로 크리스마스 분위기 내기!",
-     "link": "https://blog.naver.com/livinglive/224496225375",
-     "date": "2026-11-30",
-     "by": "livinglive님의 블로그",
-     "kind": "blog"
-    },
-    {
-     "title": "[ 다이소 알바] 허리 아작날 뻔.. 여기 아트박스인가요? 신상 필사노트....",
-     "link": "https://blog.naver.com/johok6/224498511594",
-     "date": "2026-11-30",
-     "by": "쓰리잡 무한반복",
-     "kind": "blog"
-    },
-    {
-     "title": "\"코스트코 가면 이거는 꼭 사시는게 좋아요~\".. 스킨케어와 에센스",
-     "link": "https://blog.naver.com/gakaeg/224498501179",
-     "date": "2026-11-30",
-     "by": "알돈뉴스",
-     "kind": "blog"
-    },
-    {
-     "title": "11월 소비기록",
-     "link": "https://blog.naver.com/rr_zip/224498502307",
-     "date": "2026-11-30",
-     "by": "avec",
-     "kind": "blog"
-    },
-    {
-     "title": "좁은 집 크리스마스 장식 종결! 최화정이 유리창에 붙인 ‘정전기 ....",
-     "link": "https://blog.naver.com/abumagic/224498500650",
-     "date": "2026-11-30",
-     "by": "Better daily",
-     "kind": "blog"
-    },
-    {
-     "title": "[ 다이소 ] 꽁래쉬 노글루 속눈썹 6호 바니 똥손 착용 후기(내돈내산)",
-     "link": "https://blog.naver.com/g_ngmo/224498494419",
-     "date": "2026-11-30",
-     "by": "공모의 맛 탐구 일지",
-     "kind": "blog"
-    },
-    {
-     "title": "벽에 못 안 박고 주방·욕실 넓히는 다이소 무타공 수납템, 뭐가 좋....",
-     "link": "https://blog.naver.com/carspi2/224498335336",
-     "date": "2026-11-30",
-     "by": "온살림 노트 : 자취·살림·마트 꿀템 연구소",
+     "title": "매장 4곳 돌아도 없다는 다이소 품절대란템, 보이면 바로 집어야 하....",
+     "link": "https://blog.naver.com/gksqlc9767/224499192719",
+     "date": "2026-12-01",
+     "by": "유자네",
      "kind": "blog"
     },
     {
@@ -17866,108 +18133,108 @@
    ],
    "품절템": [
     {
-     "title": "이케아 추천템 6가지, 별점 높은 겨울 조명만 골랐어요",
-     "link": "https://blog.naver.com/car-save/224498150672",
-     "date": "2026-11-30",
-     "by": "청소하는 유부남",
+     "title": "다이소 매장 픽업 방법, 재고 조회부터 카운터 수령까지 한 번에 정....",
+     "link": "https://blog.naver.com/so_young0930/224499234824",
+     "date": "2026-12-01",
+     "by": "쏘블리의 맛집마켓",
      "kind": "blog"
     },
     {
-     "title": "다이소 \"이거 구하기 그르케 힘들어요?\" 어쩐지 옆 사람이 박스째 챙....",
-     "link": "https://blog.naver.com/hello_list/224498449551",
-     "date": "2026-11-30",
+     "title": "[ 다이소 추천템] 품절 대란 뷰티 꿀템! 단돈 5천 원 '미모 바이 마몽....",
+     "link": "https://blog.naver.com/toonrain/224493630823",
+     "date": "2026-12-01",
+     "by": "배쿠의 블로그",
+     "kind": "blog"
+    },
+    {
+     "title": "노스페이스 아기띠 워머 가격·직구방법 정리, 두 벌 한 번에 살 때 ....",
+     "link": "https://blog.naver.com/selfhelp2/224497592462",
+     "date": "2026-12-01",
+     "by": "가자다이소의 제품리뷰",
+     "kind": "blog"
+    },
+    {
+     "title": "다이소 품절 대란 PDRN 마스크팩 | 인기 있는 이유가 궁금해 직접 써봤....",
+     "link": "https://blog.naver.com/fromsol_/224476132823",
+     "date": "2026-12-01",
+     "by": "프롬솔 to you, 기록",
+     "kind": "blog"
+    },
+    {
+     "title": "이마트 재고조회 방법 총정리: 이마트 앱으로 점포별 재고 확인하는....",
+     "link": "https://blog.naver.com/elite95/224498858484",
+     "date": "2026-12-01",
+     "by": "Smart 리빙",
+     "kind": "blog"
+    },
+    {
+     "title": "새해준비) 우리 가족 추억 저금통 만들기",
+     "link": "https://blog.naver.com/yesno_7/224494787961",
+     "date": "2026-12-01",
+     "by": "소잇맘 일상공간",
+     "kind": "blog"
+    },
+    {
+     "title": "다이소 크리스마스 가랜드 2,000원과 5,000원은 1m에 얼마나 다를까",
+     "link": "https://blog.naver.com/doubletapit/224498512497",
+     "date": "2026-12-01",
+     "by": "채아의 살림일기",
+     "kind": "blog"
+    },
+    {
+     "title": "올리브영 12월 세일기간 할인 쿠폰 오특 추천템",
+     "link": "https://blog.naver.com/lemon2102/224499207565",
+     "date": "2026-12-01",
+     "by": "한 걸음씩♡",
+     "kind": "blog"
+    },
+    {
+     "title": "다이소 크리스마스 트리 보러 갔다가… 뜻밖의 5,000원 품절템 발견....",
+     "link": "https://blog.naver.com/trainerchaeyeong/224499203844",
+     "date": "2026-12-01",
+     "by": "오브리빙 아카이브",
+     "kind": "blog"
+    },
+    {
+     "title": "다이소 에 '이거' 나온 거 나 빼고 전 국민이 다 알고 있나 봐요? 누가....",
+     "link": "https://blog.naver.com/milrang_/224498950124",
+     "date": "2026-12-01",
+     "by": "또이지 하우스",
+     "kind": "blog"
+    },
+    {
+     "title": "다이소 '이거' 없으면 택배 상자 버릴 때 찜찜한데.. 품절 이라던데요....",
+     "link": "https://blog.naver.com/inbinmammy/224499036584",
+     "date": "2026-12-01",
+     "by": "쩡이의 다정한 서랍 | 실속 리빙·뷰티",
+     "kind": "blog"
+    },
+    {
+     "title": "다이소 \"역대급 한정판 또 일냈어요!\" 오전 10시 오픈런까지 했는데 ....",
+     "link": "https://blog.naver.com/hello_list/224499196898",
+     "date": "2026-12-01",
      "by": "유니의 어썸리스트",
      "kind": "blog"
     },
     {
-     "title": "️ “5만원짜리보다 낫다?” 입소문 폭발한 다이소 5천원 가성비 대....",
-     "link": "https://blog.naver.com/woojoong83/224498557036",
-     "date": "2026-11-30",
-     "by": "나야나",
+     "title": "매장 4곳 돌아도 없다는 다이소 품절 대란템, 보이면 바로 집어야 하....",
+     "link": "https://blog.naver.com/gksqlc9767/224499192719",
+     "date": "2026-12-01",
+     "by": "유자네",
      "kind": "blog"
     },
     {
-     "title": "다이소 신상 품절 대란 미니키링북 어린왕자, 윤동주 시집 하늘과 바....",
-     "link": "https://blog.naver.com/sweet_johnny/224498554844",
-     "date": "2026-11-30",
-     "by": "싹싹대장 죠니",
+     "title": "코스트코 '커피 마실 때마다 하나씩 꺼내요' 연말 간식 서랍 채운 과....",
+     "link": "https://blog.naver.com/whrudals/224488703030",
+     "date": "2026-12-01",
+     "by": "리빙 피플즈",
      "kind": "blog"
     },
     {
-     "title": "다이소 5천원 패딩 조끼·포켓 베스트, 사이즈별 핏과 실내 방한 보....",
-     "link": "https://blog.naver.com/mot8497/224498555165",
-     "date": "2026-11-30",
-     "by": "키다리 인테리어",
-     "kind": "blog"
-    },
-    {
-     "title": "2만 원으로 만든 다이소 현관문 벽트리! 고리자석 하나로 못 없이 완....",
-     "link": "https://blog.naver.com/dlrlxkr111/224498544642",
-     "date": "2026-11-30",
-     "by": "말랭이의블로거",
-     "kind": "blog"
-    },
-    {
-     "title": "다이소 후시덤, 100만 개 팔렸고 품절 일만큼 대단하나?",
-     "link": "https://blog.naver.com/alwaysgrateful1234/224498146116",
-     "date": "2026-11-30",
-     "by": "생활꿀템&연예스포츠 모음",
-     "kind": "blog"
-    },
-    {
-     "title": "다이소 손앤박 아티 스프레드 컬러밤 02 피오니 내돈내산 발색 후기 ....",
-     "link": "https://blog.naver.com/dbswlsdud95/224498532987",
-     "date": "2026-11-30",
-     "by": "+롱이의 기초 뷰티",
-     "kind": "blog"
-    },
-    {
-     "title": "크리스마스트리 조립하다 진 뺐다면? 최화정이 극찬한 1초컷 원터치....",
-     "link": "https://blog.naver.com/abumagic/224498517627",
-     "date": "2026-11-30",
-     "by": "Better daily",
-     "kind": "blog"
-    },
-    {
-     "title": "다이소 에서 단돈 만 원으로 크리스마스 분위기 내기!",
-     "link": "https://blog.naver.com/livinglive/224496225375",
-     "date": "2026-11-30",
-     "by": "livinglive님의 블로그",
-     "kind": "blog"
-    },
-    {
-     "title": "11월 소비기록",
-     "link": "https://blog.naver.com/rr_zip/224498502307",
-     "date": "2026-11-30",
-     "by": "avec",
-     "kind": "blog"
-    },
-    {
-     "title": "좁은 집 크리스마스 장식 종결! 최화정이 유리창에 붙인 ‘정전기 ....",
-     "link": "https://blog.naver.com/abumagic/224498500650",
-     "date": "2026-11-30",
-     "by": "Better daily",
-     "kind": "blog"
-    },
-    {
-     "title": "\"얼큰한 국물 당길 때 딱이네요\" 코스트코 백제 순두부찌개 쫄면",
-     "link": "https://blog.naver.com/rainmeal/224498489884",
-     "date": "2026-11-30",
-     "by": "새싹이의 하루",
-     "kind": "blog"
-    },
-    {
-     "title": "만 원의 행복! 다이소 미니 크리스마스트리 만들기 (재료 및 꿀팁)",
-     "link": "https://blog.naver.com/kstack3082/224498481652",
-     "date": "2026-11-30",
-     "by": "그린트리",
-     "kind": "blog"
-    },
-    {
-     "title": "다이소 크리스마스 굿즈 품절 대란, 5천원 블록이 2만원? 재입고 확....",
-     "link": "https://blog.naver.com/stepbyministep/224498478543",
-     "date": "2026-11-30",
-     "by": "모두의 리뷰",
+     "title": "다이소 겨울 방한용품 헛걸음 막는 재고 조회법",
+     "link": "https://blog.naver.com/dltbgkssns/224498061132",
+     "date": "2026-12-01",
+     "by": "이슈한눈",
      "kind": "blog"
     },
     {
@@ -18008,108 +18275,108 @@
    ],
    "신상": [
     {
-     "title": "다이소 추천템｜화장품, 간식, 겨울 신발 (내돈내산)",
-     "link": "https://blog.naver.com/harry3608/224498564954",
-     "date": "2026-11-30",
-     "by": "side AB x Z",
+     "title": "나름대로 열심히 굴려본 삶",
+     "link": "https://blog.naver.com/uzamyang/224499231657",
+     "date": "2026-12-01",
+     "by": "파란새 아니고 초록새",
      "kind": "blog"
     },
     {
-     "title": "[ 다이소 문구 하울] 다꾸러 심장 저격! 몰티즈 신상 스티커 4종부터 ....",
-     "link": "https://blog.naver.com/kje4103/224498560916",
-     "date": "2026-11-30",
-     "by": "재야네 다이어리",
+     "title": "다이소 크리스마스 올해 왜 이렇게 예뻐요? 어드벤트 캘린더·트리 ....",
+     "link": "https://blog.naver.com/jjjh-/224497670038",
+     "date": "2026-12-01",
+     "by": "✨Serenity : 마음의 스트레스나 불안이 없는 상태",
      "kind": "blog"
     },
     {
-     "title": "\"평일 주유비 0원\" 쏘렌토 사려던 예산으로 더 넓은 PHEV 산다고?",
-     "link": "https://blog.naver.com/salim_garage/224498560980",
-     "date": "2026-11-30",
-     "by": "살림차고",
+     "title": "근로장려금 마감 12월 1일｜기한 후 신청 방법, 지급액 95%·1월 15일 ....",
+     "link": "https://blog.naver.com/kanglogblog/224499049724",
+     "date": "2026-12-01",
+     "by": "강로그 | 직접 먹고 써본 기록",
      "kind": "blog"
     },
     {
-     "title": "크리스마스 케이크 사전예약, 모르고 매장 가면 1만원 더 내겠네",
-     "link": "https://blog.naver.com/0si-ri/224498560128",
-     "date": "2026-11-30",
-     "by": "엄마의 딴짓 | 템집 쇼핑정보",
+     "title": "️ 다이소 5천 원 패딩 조끼 품절, 의류 매출 2배가 보여준 소비 변화",
+     "link": "https://blog.naver.com/byeoli_storyism/224498782551",
+     "date": "2026-12-01",
+     "by": "별이의 스토리즘",
      "kind": "blog"
     },
     {
-     "title": "다이소 크리스마스 신상 겨울 소품 같이 구경해요",
-     "link": "https://blog.naver.com/xkalsdjaak/224498297577",
-     "date": "2026-11-30",
-     "by": "어리숙 타민이네 ㅋㅋㅋㅋ♥",
+     "title": "다이소 품절대란 PDRN 마스크팩 | 인기 있는 이유가 궁금해 직접 써봤....",
+     "link": "https://blog.naver.com/fromsol_/224476132823",
+     "date": "2026-12-01",
+     "by": "프롬솔 to you, 기록",
      "kind": "blog"
     },
     {
-     "title": "다이소 \"이거 구하기 그르케 힘들어요?\" 어쩐지 옆 사람이 박스째 챙....",
-     "link": "https://blog.naver.com/hello_list/224498449551",
-     "date": "2026-11-30",
-     "by": "유니의 어썸리스트",
+     "title": "다이소 화장품 추천 후시덤 큐어 립크림 큐립 비교, 더마푸라민 멀....",
+     "link": "https://blog.naver.com/ddororia_/224499223925",
+     "date": "2026-12-01",
+     "by": "또또희의 먹는 하루",
      "kind": "blog"
     },
     {
-     "title": "[ 다이소 알바] 와 현타 오지네요.. 여기 뚜레쥬르인가요? 케이크 포장....",
-     "link": "https://blog.naver.com/johok6/224498558272",
-     "date": "2026-11-30",
-     "by": "쓰리잡 무한반복",
+     "title": "2026 다이소 크리스마스 추천템 BEST 10｜1,000원부터 5,000원까지 가성비....",
+     "link": "https://blog.naver.com/semi169/224498894401",
+     "date": "2026-12-01",
+     "by": "Moderato 보통빠르기",
      "kind": "blog"
     },
     {
-     "title": "다이소신상 품절대란 미니키링북 어린왕자, 윤동주 시집 하늘과 바....",
-     "link": "https://blog.naver.com/sweet_johnny/224498554844",
-     "date": "2026-11-30",
-     "by": "싹싹대장 죠니",
+     "title": "다이소 컵라면 보들보들 치즈볶음면 vs 앵그리 짜파구리",
+     "link": "https://blog.naver.com/joorecord_/224499222849",
+     "date": "2026-12-01",
+     "by": "빵히의 먹고 다닌 기록",
      "kind": "blog"
     },
     {
-     "title": "다이소 5천원 패딩 조끼·포켓 베스트, 사이즈별 핏과 실내 방한 보....",
-     "link": "https://blog.naver.com/mot8497/224498555165",
-     "date": "2026-11-30",
-     "by": "키다리 인테리어",
+     "title": "다이소 크리스마스 가랜드 2,000원과 5,000원은 1m에 얼마나 다를까",
+     "link": "https://blog.naver.com/doubletapit/224498512497",
+     "date": "2026-12-01",
+     "by": "채아의 살림일기",
      "kind": "blog"
     },
     {
-     "title": "5",
-     "link": "https://blog.naver.com/ljk6685/224498546392",
-     "date": "2026-11-30",
-     "by": "人生을 표류",
+     "title": "2026년 10-11월 일상",
+     "link": "https://blog.naver.com/j_j_2023/224499221076",
+     "date": "2026-12-01",
+     "by": "◡̈",
      "kind": "blog"
     },
     {
-     "title": "양산 메가타운약국 오픈 영양제 화장품 따끈한 후기",
-     "link": "https://blog.naver.com/mashinungo/224498276105",
-     "date": "2026-11-30",
-     "by": "우당탕탕 살리미 리빙",
+     "title": "다이소 리엔케이 화장품 6종 소개, 5천원 탄력크림과 톤업 빛크림 구....",
+     "link": "https://blog.naver.com/tllmll818u/224499219211",
+     "date": "2026-12-01",
+     "by": "포메 보름이야기",
      "kind": "blog"
     },
     {
-     "title": "다이소 신상 - 몰티즈앤리트리버 콜라보 스티커 4종",
-     "link": "https://blog.naver.com/ddonabest/224498543975",
-     "date": "2026-11-30",
-     "by": "또나최고",
+     "title": "다이소 에서 물건 고르다가 갑자기 발견했어요.. 이건 진짜 예상 못 ....",
+     "link": "https://blog.naver.com/ggratefull/224497159491",
+     "date": "2026-12-01",
+     "by": "오늘의 생활백서",
      "kind": "blog"
     },
     {
-     "title": "11월 일상 - 청모 그리고 청모 그리고 계단",
-     "link": "https://blog.naver.com/szero_o/224498543785",
-     "date": "2026-11-30",
-     "by": "Sun See",
+     "title": "진주 시내 소품샵 산리오 치이카와 파는 키키상점 후기",
+     "link": "https://blog.naver.com/happygong6/224499215054",
+     "date": "2026-12-01",
+     "by": "먹고 싶은거 다 먹는 블로그",
      "kind": "blog"
     },
     {
-     "title": "2026. 11월 일상",
-     "link": "https://blog.naver.com/dami_da/224498534651",
-     "date": "2026-11-30",
-     "by": "Dear My",
+     "title": "다이소 겨울필수템 총정리! 가성비 넘치는 겨울 패션 코너 신상 쇼....",
+     "link": "https://blog.naver.com/6607144/224490243552",
+     "date": "2026-12-01",
+     "by": "EAT PLAY LOVE",
      "kind": "blog"
     },
     {
-     "title": "다이소 크리스마스 마켓 | 크리스마스 소품들",
-     "link": "https://blog.naver.com/brag/224498530006",
-     "date": "2026-11-30",
-     "by": "BEST OF BEST",
+     "title": "[ 다이소 추천템] 다이소 도시락통 추천 전자레인지 가능 1,000원부터 ....",
+     "link": "https://blog.naver.com/hotsummerismine/224498244856",
+     "date": "2026-12-01",
+     "by": "방가방가햄토리",
      "kind": "blog"
     },
     {
@@ -18151,19 +18418,9 @@
   },
   "items": [
    {
-    "name": "크리스마스 케이크",
+    "name": "품절 대란",
     "count": 2,
-    "link": "https://blog.naver.com/applelove3423/224498063225"
-   },
-   {
-    "name": "스티커 4종",
-    "count": 2,
-    "link": "https://blog.naver.com/kje4103/224498560916"
-   },
-   {
-    "name": "크리스마스트리",
-    "count": 2,
-    "link": "https://blog.naver.com/abumagic/224498517627"
+    "link": "https://blog.naver.com/toonrain/224493630823"
    }
   ]
  },
@@ -18172,14 +18429,20 @@
    {
     "name": "블프",
     "count": 29,
-    "end": "2026-12-31",
-    "latest": "2026-11-30T17:56:00+09:00"
+    "end": null,
+    "latest": "2026-12-01T08:00:00+09:00"
    },
    {
     "name": "코세페",
-    "count": 9,
+    "count": 10,
     "end": null,
-    "latest": "2026-11-30T16:48:00+09:00"
+    "latest": "2026-12-01T06:07:00+09:00"
+   },
+   {
+    "name": "십일절",
+    "count": 3,
+    "end": null,
+    "latest": "2026-12-01T08:08:00+09:00"
    },
    {
     "name": "넾다세일",
@@ -18194,19 +18457,354 @@
     "latest": "2026-11-30T16:26:00+09:00"
    },
    {
-    "name": "십일절",
-    "count": 2,
-    "end": null,
-    "latest": "2026-11-30T12:00:00+09:00"
-   },
-   {
     "name": "빅스마일",
     "count": 2,
     "end": null,
-    "latest": "2026-11-29T17:42:00+09:00"
+    "latest": "2026-12-01T06:02:00+09:00"
    }
   ],
   "articles": [
+   {
+    "title": "11번가 12월 '월간 십일절 '...패션·뷰티 등 최대 83% 할인",
+    "link": "https://www.slist.kr/news/articleView.html?idxno=786065",
+    "t": "2026-12-01T08:08:00+09:00",
+    "by": "slist.kr",
+    "tags": [
+     "십일절"
+    ]
+   },
+   {
+    "title": "[마케팅 인사이트] 지하철역 '무료 가구 나눔' 광고…'오늘의집' 언급량...",
+    "link": "https://www.banronbodo.com/news/articleView.html?idxno=33438",
+    "t": "2026-12-01T08:00:00+09:00",
+    "by": "banronbodo.com",
+    "tags": [
+     "블프"
+    ]
+   },
+   {
+    "title": "블프 최대 패자는?…\"나이키·룰루레몬, 할인 해도 안사\"",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=01725286645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "t": "2026-12-01T07:37:00+09:00",
+    "by": "edaily.co.kr",
+    "tags": [
+     "블프"
+    ]
+   },
+   {
+    "title": "CU, 12월 한 달간 와인 270여 종 최대 72% 할인 프로모션 진행",
+    "link": "http://www.popcornnews.net/news/articleView.html?idxno=142173",
+    "t": "2026-12-01T07:10:00+09:00",
+    "by": "popcornnews.net",
+    "tags": [
+     "편의점",
+     "온라인몰"
+    ]
+   },
+   {
+    "title": "CU, 12월 홈파티 '와인 축제'...최대 72% 할인",
+    "link": "https://www.slist.kr/news/articleView.html?idxno=786025",
+    "t": "2026-12-01T07:08:00+09:00",
+    "by": "slist.kr",
+    "tags": [
+     "편의점"
+    ]
+   },
+   {
+    "title": "취소표 잘 찾고 쇼핑까지… 일머리 좋은 한국형 AI 비서 ‘피클’",
+    "link": "https://weekly.donga.com/3/all/11/6484042/1",
+    "t": "2026-12-01T07:02:00+09:00",
+    "by": "weekly.donga.com",
+    "tags": [
+     "블프"
+    ]
+   },
+   {
+    "title": "스탬프 모으면 할인 … 이마트 , 상시 보상 'e리워드' 출시",
+    "link": "https://biz.sbs.co.kr/article_hub/20000349890?division=NAVER",
+    "t": "2026-12-01T06:51:00+09:00",
+    "by": "biz.sbs.co.kr",
+    "tags": [
+     "대형마트"
+    ]
+   },
+   {
+    "title": "[와글와글] \"나이키야, 쓰레기야\"‥반값 할인 에 '아수라장'",
+    "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6869869_37012.html",
+    "t": "2026-12-01T06:43:00+09:00",
+    "by": "imnews.imbc.com",
+    "tags": [
+     "블프"
+    ]
+   },
+   {
+    "title": "미국 사이버먼데이, AI 쇼핑 열풍…157억 달러 전망",
+    "link": "https://www.bntnews.co.kr/article/view/bnt202612010008",
+    "t": "2026-12-01T06:14:00+09:00",
+    "by": "bntnews.co.kr",
+    "tags": [
+     "블프"
+    ]
+   },
+   {
+    "title": "신차 할인·비수기 겹쳐… 중고차 가격 뚝, 뚝, 뚝!",
+    "link": "https://www.segye.com/newsView/20261130516229?OutUrl=naver",
+    "t": "2026-12-01T06:07:00+09:00",
+    "by": "segye.com",
+    "tags": [
+     "코세페"
+    ]
+   },
+   {
+    "title": "[기자의 눈] 할인 마트된 약국, 가격표 떼고 직능 증명하라",
+    "link": "https://www.dailypharm.com/user/news/345183?REFERER=NP",
+    "t": "2026-12-01T06:02:00+09:00",
+    "by": "dailypharm.com",
+    "tags": [
+     "블프"
+    ]
+   },
+   {
+    "title": "유통가에 다시 부는 ‘빅모델’ 열풍… 브랜드 경쟁 본격화",
+    "link": "https://www.viva100.com/article/20261130500624",
+    "t": "2026-12-01T06:02:00+09:00",
+    "by": "viva100.com",
+    "tags": [
+     "빅스마일"
+    ]
+   },
+   {
+    "title": "\"장 볼 때 스탬프 쌓아 할인 ·굿즈로\"… 이마트 , 'e리워드' 출시",
+    "link": "https://www.yna.co.kr/view/AKR20261130152200030?input=1195m",
+    "t": "2026-12-01T06:00:00+09:00",
+    "by": "yna.co.kr",
+    "tags": [
+     "대형마트"
+    ]
+   },
+   {
+    "title": "롯데하 이마트 , 12월 한 달 '연말 총결산 세일'…최대 600만원 할인",
+    "link": "https://www.smartbizn.com/news/articleView.html?idxno=161069",
+    "t": "2026-12-01T06:00:00+09:00",
+    "by": "smartbizn.com",
+    "tags": [
+     "대형마트",
+     "온라인몰"
+    ]
+   },
+   {
+    "title": "롯데하 이마트 , 연말 할인 총력전...4년 7개월 만 '하 이마트 송' 부활",
+    "link": "http://www.popcornnews.net/news/articleView.html?idxno=142129",
+    "t": "2026-12-01T06:00:00+09:00",
+    "by": "popcornnews.net",
+    "tags": [
+     "대형마트",
+     "온라인몰"
+    ]
+   },
+   {
+    "title": "할인 넘어 단골 확보 경쟁... 유통업계, 상시형 리워드로 고객 묶는다",
+    "link": "https://www.greened.kr/news/articleView.html?idxno=355978",
+    "t": "2026-12-01T06:00:00+09:00",
+    "by": "greened.kr",
+    "tags": [
+     "대형마트",
+     "온라인몰"
+    ]
+   },
+   {
+    "title": "롯데하 이마트 , 연말 인기 가전 할인 행사",
+    "link": "https://www.businessplus.kr/news/articleView.html?idxno=120736",
+    "t": "2026-12-01T06:00:00+09:00",
+    "by": "businessplus.kr",
+    "tags": [
+     "대형마트",
+     "온라인몰"
+    ]
+   },
+   {
+    "title": "롯데하 이마트 , 12월 연말 가전 할인 전…신규 리워드 프로그램도 선보여",
+    "link": "https://www.thepublic.kr/news/articleView.html?idxno=329118",
+    "t": "2026-12-01T06:00:00+09:00",
+    "by": "thepublic.kr",
+    "tags": [
+     "대형마트",
+     "온라인몰"
+    ]
+   },
+   {
+    "title": "롯데하이마트, 12월 '연말 총결산 세일'…인기 가전 할인",
+    "link": "https://www.news1.kr/industry/distribution/6370859",
+    "t": "2026-12-01T06:00:00+09:00",
+    "by": "news1.kr",
+    "tags": [
+     "온라인몰"
+    ]
+   },
+   {
+    "title": "롯데하 이마트 , 연말 할인 전 확대…멤버십 도입해 재구매 유도",
+    "link": "https://thetracker.co.kr/View.aspx?No=4336242",
+    "t": "2026-12-01T05:57:00+09:00",
+    "by": "thetracker.co.kr",
+    "tags": [
+     "대형마트",
+     "온라인몰"
+    ]
+   },
+   {
+    "title": "美 연말 전기차 ‘1만 달러 현금 할인 ’ 총력전… 기아 EV9·현대 아이오...",
+    "link": "https://www.g-enews.com/view.php?ud=2026113017515617150c8c1c064d_1",
+    "t": "2026-12-01T05:56:00+09:00",
+    "by": "g-enews.com",
+    "tags": [
+     "블프"
+    ]
+   },
+   {
+    "title": "폭스바겐 반값에 판다…BYD, 블랙프라이데이 맞이 독일 할인 공세",
+    "link": "https://www.sedaily.com/article/20120943?ref=naver",
+    "t": "2026-12-01T05:54:00+09:00",
+    "by": "sedaily.com",
+    "tags": [
+     "블프"
+    ]
+   },
+   {
+    "title": "\"불안하지만 쓴다\"…美사이버먼데이 온라인 매출 최대 21조원",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=01239846645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "t": "2026-12-01T05:02:00+09:00",
+    "by": "edaily.co.kr",
+    "tags": [
+     "블프"
+    ]
+   },
+   {
+    "title": "고물가에도 美 연말쇼핑 활기…사이버먼데이 매출 호조 전망",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=680068",
+    "t": "2026-12-01T04:57:00+09:00",
+    "by": "bloter.net",
+    "tags": [
+     "블프"
+    ]
+   },
+   {
+    "title": "맘다니의 뉴욕 “배송노동자 직접고용”에… 아마존 “건당 5달러 늘수...",
+    "link": "https://www.donga.com/news/Inter/article/all/20261130/135118564/2",
+    "t": "2026-12-01T04:34:00+09:00",
+    "by": "donga.com",
+    "tags": [
+     "블프"
+    ]
+   },
+   {
+    "title": "美 연말 쇼핑객 절반 AI 활용…상품 고르지만 결제는 직접",
+    "link": "https://www.g-enews.com/view.php?ud=2026113021093025379a1f309431_1",
+    "t": "2026-12-01T04:02:00+09:00",
+    "by": "g-enews.com",
+    "tags": [
+     "블프"
+    ]
+   },
+   {
+    "title": "커지는 연말 랠리 기대감...강세장 2막 시작?[박신영의 개장전 요것만]",
+    "link": "https://www.hankyung.com/article/202612010276i",
+    "t": "2026-12-01T00:50:00+09:00",
+    "by": "hankyung.com",
+    "tags": [
+     "블프"
+    ]
+   },
+   {
+    "title": "[라지현 직썰] 혜택에 '묶인' 고객과 자발적으로 '머무는' 고객",
+    "link": "https://www.ziksir.com/news/articleView.html?idxno=155155",
+    "t": "2026-12-01T00:00:00+09:00",
+    "by": "ziksir.com",
+    "tags": [
+     "블프"
+    ]
+   },
+   {
+    "title": "영암몰, 12월 '영암만세' 할인 전 개최",
+    "link": "http://www.gjdream.com/news/articleView.html?idxno=674759",
+    "t": "2026-12-01T00:00:00+09:00",
+    "by": "gjdream.com",
+    "tags": [
+     "온라인몰"
+    ]
+   },
+   {
+    "title": "폴크스바겐 안방서 반값공세…BYD,독일서 40% 세일",
+    "link": "https://www.hankyung.com/article/202611300245i",
+    "t": "2026-11-30T22:49:00+09:00",
+    "by": "hankyung.com",
+    "tags": [
+     "블프"
+    ]
+   },
+   {
+    "title": "“나이키야, 쓰레기장이야?”…운동화 반값에 매장 초토화, 나흘간 6조...",
+    "link": "https://biz.heraldcorp.com/article/10954492?ref=naver",
+    "t": "2026-11-30T22:25:00+09:00",
+    "by": "biz.heraldcorp.com",
+    "tags": [
+     "블프",
+     "온라인몰"
+    ]
+   },
+   {
+    "title": "뉴욕증시 프리뷰, AI株 반등에 주가지수 선물 상승…젠슨 황 청문회·美...",
+    "link": "https://www.newspim.com/news/view/20261130001404",
+    "t": "2026-11-30T22:22:00+09:00",
+    "by": "newspim.com",
+    "tags": [
+     "블프"
+    ]
+   },
+   {
+    "title": "美 블랙프라이데이 , 온라인 매출 사상 최대 찍었다",
+    "link": "http://www.ktnews.com/news/articleView.html?idxno=150544",
+    "t": "2026-11-30T21:48:00+09:00",
+    "by": "ktnews.com",
+    "tags": [
+     "블프"
+    ]
+   },
+   {
+    "title": "[월드 e 브리핑] EU, 3분기 대중 무역적자 145조 원…대미 흑자 3배",
+    "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545502",
+    "t": "2026-11-30T20:46:00+09:00",
+    "by": "obsnews.co.kr",
+    "tags": [
+     "블프"
+    ]
+   },
+   {
+    "title": "폴리뉴스 모닝브리핑 11월 30일 월요일",
+    "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749650",
+    "t": "2026-11-30T19:56:00+09:00",
+    "by": "polinews.co.kr",
+    "tags": [
+     "블프"
+    ]
+   },
+   {
+    "title": "하나증권 \"미국 온라인 화장품 시장 질주…에이피알·동국제약 해외 성...",
+    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509770",
+    "t": "2026-11-30T19:40:00+09:00",
+    "by": "pinpointnews.co.kr",
+    "tags": [
+     "블프"
+    ]
+   },
+   {
+    "title": "아트박스 POOM, 최대 50% 할인 '원더 품 파티' 진행",
+    "link": "https://www.slist.kr/news/articleView.html?idxno=785992",
+    "t": "2026-11-30T18:40:00+09:00",
+    "by": "slist.kr",
+    "tags": [
+     "온라인몰"
+    ]
+   },
    {
     "title": "‘블프’( 블랙 프라이데이 ) 매출 역대 최고… 연말 샤핑시즌 ‘힘찬 출...",
     "link": "https://www.koreatimes.com/article/11633304?utm_source=naver",
@@ -18232,15 +18830,6 @@
     "by": "mediapen.com",
     "tags": [
      "블프"
-    ]
-   },
-   {
-    "title": "영암군 \"영암몰서 농특산물 30% 할인 해요\"",
-    "link": "http://www.jndn.com/article.php?aid=1796025869444037109",
-    "t": "2026-11-30T17:08:00+09:00",
-    "by": "jndn.com",
-    "tags": [
-     "온라인몰"
     ]
    },
    {
@@ -18271,19 +18860,19 @@
     ]
    },
    {
-    "title": "인천항 직구 의심품 감정했더니…아이폰 76%·스탠리 텀블러 97% 위조",
-    "link": "https://www.kgnews.co.kr/news/article.html?no=921800",
+    "title": "'GTA 6' 덕에 스팀에서 '레데리 2', 'GTA 5' 역주행",
+    "link": "https://game.donga.com/125346/",
     "t": "2026-11-30T16:30:00+09:00",
-    "by": "kgnews.co.kr",
+    "by": "game.donga.com",
     "tags": [
      "블프"
     ]
    },
    {
-    "title": "'GTA 6' 덕에 스팀에서 '레데리 2', 'GTA 5' 역주행",
-    "link": "https://game.donga.com/125346/",
+    "title": "인천항 직구 의심품 감정했더니…아이폰 76%·스탠리 텀블러 97% 위조",
+    "link": "https://www.kgnews.co.kr/news/article.html?no=921800",
     "t": "2026-11-30T16:30:00+09:00",
-    "by": "game.donga.com",
+    "by": "kgnews.co.kr",
     "tags": [
      "블프"
     ]
@@ -18307,51 +18896,6 @@
     ]
    },
    {
-    "title": "\"아무리 블프라도 너무 싸더라\"…구형 아이폰·스탠리 텀블러 '짝퉁' 무...",
-    "link": "https://www.ikbc.co.kr/article/view/kbc202611300049",
-    "t": "2026-11-30T16:12:00+09:00",
-    "by": "ikbc.co.kr",
-    "tags": [
-     "블프"
-    ]
-   },
-   {
-    "title": "갤럭시S26 울트라 17만원 구매…어떻게 가능했나",
-    "link": "https://zdnet.co.kr/view/?no=20261130142951",
-    "t": "2026-11-30T16:05:00+09:00",
-    "by": "zdnet.co.kr",
-    "tags": [
-     "블프"
-    ]
-   },
-   {
-    "title": "CJ올리브영, 올해 마지막 '올영세일'…구매 데이터로 본 K뷰티 트렌드는",
-    "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944443",
-    "t": "2026-11-30T16:02:00+09:00",
-    "by": "sports.hankooki.com",
-    "tags": [
-     "온라인몰"
-    ]
-   },
-   {
-    "title": "최대 성수기에도 안 팔리는 TV…中 광군제 판매량 전년比 12% 감소",
-    "link": "https://www.etnews.com/20261127000151",
-    "t": "2026-11-30T16:01:00+09:00",
-    "by": "etnews.com",
-    "tags": [
-     "블프"
-    ]
-   },
-   {
-    "title": "“반값도 안 되는 아이폰·스탠리 텀블러?”… 연말 해외직구 ‘짝퉁’...",
-    "link": "https://biz.heraldcorp.com/article/10954180?ref=naver",
-    "t": "2026-11-30T15:23:00+09:00",
-    "by": "biz.heraldcorp.com",
-    "tags": [
-     "블프"
-    ]
-   },
-   {
     "title": "[CAR 브리프] GMㆍ금호타이어ㆍ롯데렌탈ㆍ케이카ㆍ벤츠ㆍ폭스바겐ㆍ토...",
     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611301508552900255",
     "t": "2026-11-30T15:20:00+09:00",
@@ -18361,30 +18905,12 @@
     ]
    },
    {
-    "title": "장수 식음료 브랜드, 티셔츠 등 무신사 패션에 들어가다",
-    "link": "http://www.newsprime.co.kr/news/article.html?no=757055",
-    "t": "2026-11-30T14:50:00+09:00",
-    "by": "newsprime.co.kr",
-    "tags": [
-     "블프"
-    ]
-   },
-   {
     "title": "연말 비수기에 신차 할인까지…11월 중고차 시세 '뚝', 아반떼 9.1% 전월...",
     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065589254064479",
     "t": "2026-11-30T14:08:00+09:00",
     "by": "megaeconomy.co.kr",
     "tags": [
      "코세페"
-    ]
-   },
-   {
-    "title": "인천세관 \"해외직구 텀블러·아이폰 짝퉁 급증\"…연말까지 통관 집중 단...",
-    "link": "https://www.joongdo.co.kr/web/view.php?key=20261130010010182",
-    "t": "2026-11-30T13:36:00+09:00",
-    "by": "joongdo.co.kr",
-    "tags": [
-     "블프"
     ]
    },
    {
@@ -18398,50 +18924,13 @@
     ]
    },
    {
-    "title": "고물가에도 연말 쇼핑 ‘청신호’…연말 소매 매출 1조 달러 넘을 듯",
-    "link": "https://www.koreadaily.com/article/20261129190027180",
-    "t": "2026-11-30T12:02:00+09:00",
-    "by": "koreadaily.com",
-    "tags": [
-     "블프"
-    ]
-   },
-   {
     "title": "[캐시워크 종합] 11월 30일 월요일 낮 12시 현재 출제되고 있는 모든 문...",
     "link": "http://www.bizwnews.com/news/articleView.html?idxno=153691",
     "t": "2026-11-30T12:00:00+09:00",
     "by": "bizwnews.com",
     "tags": [
      "넾다세일",
-     "블프",
      "십일절"
-    ]
-   },
-   {
-    "title": "인천항 해외직구 의심 물품 55.6%가 '짝퉁'...연말 해외직구 단속 강화",
-    "link": "https://www.ppss.kr/news/articleView.html?idxno=323735",
-    "t": "2026-11-30T11:50:00+09:00",
-    "by": "ppss.kr",
-    "tags": [
-     "블프"
-    ]
-   },
-   {
-    "title": "버거 사면 옷 할인 , 과자 고르면 티셔츠…식품·패션 협업의 진화",
-    "link": "http://www.dailypop.kr/news/articleView.html?idxno=105003",
-    "t": "2026-11-30T11:40:00+09:00",
-    "by": "dailypop.kr",
-    "tags": [
-     "블프"
-    ]
-   },
-   {
-    "title": "\"이거 사려고 1년 기다렸어요\"…43시간 만에 1000억 '잭팟' [트렌드+]",
-    "link": "https://www.hankyung.com/article/202611308364g",
-    "t": "2026-11-30T11:35:00+09:00",
-    "by": "hankyung.com",
-    "tags": [
-     "블프"
     ]
    },
    {
@@ -18463,30 +18952,12 @@
     ]
    },
    {
-    "title": "\"AI가 대신 장 본다\"…美 블랙프라이데이 온라인 매출 17조원 '사상 최대...",
-    "link": "https://theopiniontimes.news/ai%ea%b0%80-%eb%8c%80%ec%8b%a0-%ec%9e%a5-%eb%b3%b8%eb%8b%a4%e7%be%8e-%eb%b8%94%eb%9e%99%ed%94%84%eb%9d%bc%ec%9d%b4%eb%8d%b0%ec%9d%b4-%ec%98%a8%eb%9d%bc%ec%9d%b8-%eb%a7%a4%ec%b6%9c-17/",
-    "t": "2026-11-30T10:41:00+09:00",
-    "by": "theopiniontimes.news",
-    "tags": [
-     "블프"
-    ]
-   },
-   {
     "title": "아반떼 중고차 가격 한 달 만에 9.1% 하락... 신차 할인까지 겹친 연말 ...",
     "link": "https://www.insight.co.kr/news/584085",
     "t": "2026-11-30T10:28:00+09:00",
     "by": "insight.co.kr",
     "tags": [
      "코세페"
-    ]
-   },
-   {
-    "title": "[유통 소식] CJ제일제당·파리바게뜨 신제품 출시, 유한양행 블랙 프라이...",
-    "link": "http://www.dailypop.kr/news/articleView.html?idxno=105161",
-    "t": "2026-11-30T10:16:00+09:00",
-    "by": "dailypop.kr",
-    "tags": [
-     "블프"
     ]
    },
    {
@@ -18505,71 +18976,7 @@
     "by": "bizwnews.com",
     "tags": [
      "넾다세일",
-     "블프",
      "십일절"
-    ]
-   },
-   {
-    "title": "KB 페이(KB Pay) '리브메이트', 11월 30일 월요일 자 '오늘의 퀴즈' 정답...",
-    "link": "http://www.bizwnews.com/news/articleView.html?idxno=153618",
-    "t": "2026-11-30T09:56:00+09:00",
-    "by": "bizwnews.com",
-    "tags": [
-     "블프"
-    ]
-   },
-   {
-    "title": "G마켓, 국내 오픈마켓 최초 '유튜브 쇼핑' 연동",
-    "link": "https://www.nocutnews.co.kr/news/6614313?utm_source=naver&utm_medium=article&utm_campaign=20261130095412",
-    "t": "2026-11-30T09:55:00+09:00",
-    "by": "nocutnews.co.kr",
-    "tags": [
-     "블프"
-    ]
-   },
-   {
-    "title": "미 블랙프라이데이 온라인 매출 131억달러…역대 최대",
-    "link": "https://sateconomy.co.kr/news/view/1065572534631666",
-    "t": "2026-11-30T09:50:00+09:00",
-    "by": "sateconomy.co.kr",
-    "tags": [
-     "블프"
-    ]
-   },
-   {
-    "title": "'GTA6' PC판 기다리는 사이…'레드 데드 리뎀션2' 스팀 동접 신기록",
-    "link": "https://zdnet.co.kr/view/?no=20261130093711",
-    "t": "2026-11-30T09:46:00+09:00",
-    "by": "zdnet.co.kr",
-    "tags": [
-     "블프"
-    ]
-   },
-   {
-    "title": "해외직구 아이폰·스탠리 텀블러 절반 이상 ‘짝퉁’… 인천세관 1만640...",
-    "link": "https://www.viva100.com/article/20261130500207",
-    "t": "2026-11-30T09:42:00+09:00",
-    "by": "viva100.com",
-    "tags": [
-     "블프"
-    ]
-   },
-   {
-    "title": "\"나이키인가, 쓰레기인가\"…전 품목 50% 할인 에 난장판 된 매장",
-    "link": "https://www.fnnews.com/news/202611300909479820",
-    "t": "2026-11-30T09:39:00+09:00",
-    "by": "fnnews.com",
-    "tags": [
-     "블프"
-    ]
-   },
-   {
-    "title": "갤럭시S26 울트라, 아마존 실수로 일본서 대박 할인 .. 200만원→18만원",
-    "link": "https://kbench.com/?q=node/283724",
-    "t": "2026-11-30T09:34:00+09:00",
-    "by": "kbench.com",
-    "tags": [
-     "블프"
     ]
    },
    {
@@ -18591,15 +18998,6 @@
     ]
    },
    {
-    "title": "CJ올리브영, 1억9천만건 구매 데이터로 K뷰티 트렌드 집계…연말 세일 ...",
-    "link": "https://www.news2day.co.kr/article/20261130500003",
-    "t": "2026-11-30T08:40:00+09:00",
-    "by": "news2day.co.kr",
-    "tags": [
-     "온라인몰"
-    ]
-   },
-   {
     "title": "[오뚜기] 오뚜기함태호재단 AI 심포지엄에 1,300명 참여…국내산 돌김자...",
     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2382189",
     "t": "2026-11-29T17:42:00+09:00",
@@ -18609,66 +19007,12 @@
     ]
    },
    {
-    "title": "장보기는 여기서 끝내세요… 이마트 서 최대 40% 할인 하는 ' 할인 식품'",
-    "link": "https://www.wikitree.co.kr/articles/1178747",
-    "t": "2026-11-29T15:46:00+09:00",
-    "by": "wikitree.co.kr",
-    "tags": [
-     "대형마트"
-    ]
-   },
-   {
-    "title": "이마트 , 트리 및 장식용품 최대 30% 할인",
-    "link": "https://www.hidomin.com/news/articleView.html?idxno=731500",
-    "t": "2026-11-29T14:54:00+09:00",
-    "by": "hidomin.com",
-    "tags": [
-     "대형마트"
-    ]
-   },
-   {
-    "title": "최대 50% 할인 행사 연 이마트",
-    "link": "https://www.news1.kr/photos/8238109",
-    "t": "2026-11-29T14:06:00+09:00",
-    "by": "news1.kr",
-    "tags": [
-     "대형마트"
-    ]
-   },
-   {
-    "title": "“연말 파티에 샴페인 판매 증가”…최대 25% 할인 도",
-    "link": "https://www.mk.co.kr/article/12220882",
-    "t": "2026-11-29T12:58:00+09:00",
-    "by": "mk.co.kr",
-    "tags": [
-     "편의점"
-    ]
-   },
-   {
     "title": "이마트·홈플러스·롯데마트·코스트코 휴무일, 11월 29일(일) 대형마트...",
     "link": "https://www.lecturernews.com/news/articleView.html?idxno=214686",
     "t": "2026-11-29T06:00:00+09:00",
     "by": "lecturernews.com",
     "tags": [
      "쓱데이"
-    ]
-   },
-   {
-    "title": "대형마트 휴무일? 이마트·롯데마트· 홈플러스 ·코스트코 ' 할인 전 가볼...",
-    "link": "https://www.bntnews.co.kr/article/view/bnt202611270276",
-    "t": "2026-11-28T00:02:00+09:00",
-    "by": "bntnews.co.kr",
-    "tags": [
-     "대형마트"
-    ]
-   },
-   {
-    "title": "\"美 블프에 안 밀린다\"…최대 '90% 할인' 맞불",
-    "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611270094&t=NN",
-    "t": "2026-11-27T21:00:00+09:00",
-    "by": "wowtv.co.kr",
-    "tags": [
-     "빅스마일"
     ]
    }
   ]

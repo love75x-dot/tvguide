@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:08:37.334129+09:00",
+ "updated": "2026-12-01T08:10:45.220002+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -8,9 +8,16 @@
    "angles": [
     "부작용",
     "에 좋은",
-    "효능"
+    "효능",
+    "먹는 법"
    ],
    "items": [
+    {
+     "title": "식후 치솟는 혈당 , 하루 10분 하체 운동으로 잡는다",
+     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34153",
+     "t": "2026-12-01T07:26:00+09:00",
+     "by": "jhealthmedia.joins.com"
+    },
     {
      "title": "밥심으로 혈당 잡고 몸매 지킨다… 쌀밥의 ‘건강한 변신’",
      "link": "https://www.seoul.co.kr/news/society/2026/12/01/20261201016002?wlog_tag3=naver",
@@ -34,12 +41,6 @@
      "link": "http://www.newsmp.com/news/articleView.html?idxno=259614",
      "t": "2026-11-30T19:22:00+09:00",
      "by": "newsmp.com"
-    },
-    {
-     "title": "쌀밥, 보온 기능으로 오래 두지 마세요... 냉장 보관이 혈당 관리에 좋...",
-     "link": "https://www.insight.co.kr/news/584186",
-     "t": "2026-11-30T17:58:00+09:00",
-     "by": "insight.co.kr"
     }
    ]
   },
@@ -247,7 +248,7 @@
   {
    "name": "오미자",
    "kind": "식품·제철",
-   "count": 10,
+   "count": 9,
    "angles": [],
    "items": [
     {
@@ -279,6 +280,46 @@
      "link": "https://www.hidomin.com/news/articleView.html?idxno=731456",
      "t": "2026-11-29T11:40:00+09:00",
      "by": "hidomin.com"
+    }
+   ]
+  },
+  {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 8,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "의사들이 말하는, 단백질 많이 먹고 생기는 ‘이 통증’! 어떻게 예방 할...",
+     "link": "https://www.gqkorea.co.kr/2026/12/01/%ec%9d%98%ec%82%ac%eb%93%a4%ec%9d%b4-%eb%a7%90%ed%95%98%eb%8a%94-%eb%8b%a8%eb%b0%b1%ec%a7%88-%eb%a7%8e%ec%9d%b4-%eb%a8%b9%ea%b3%a0-%ec%83%9d%ea%b8%b0%eb%8a%94-%ec%9d%b4-%ed%86%b5%ec%a6%9d/?utm_source=naver&utm_medium=partnership",
+     "t": "2026-12-01T08:06:00+09:00",
+     "by": "gqkorea.co.kr"
+    },
+    {
+     "title": "“소식해야 젊어진다는데”…적게 안 먹어도 몸속 ‘이 단백질’ 억제하...",
+     "link": "https://kormedi.com/?p=2914983",
+     "t": "2026-11-30T12:03:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "커지는 단백질 시장, 주목받는 농산물 소재",
+     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72322",
+     "t": "2026-11-30T11:00:00+09:00",
+     "by": "youngnong.co.kr"
+    },
+    {
+     "title": "감기 걸리면 천식 악화되는 이유 규명…핵심 단백질 G-CSF 주목",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628302",
+     "t": "2026-11-29T14:40:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "AI로 설계한 인공 단백질, 결함 있는 인슐린 수용체 활성화해 혈당 낮춰",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628273",
+     "t": "2026-11-28T12:42:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -357,44 +398,6 @@
      "link": "https://www.mydaily.co.kr/page/view/2026112814210091078",
      "t": "2026-11-28T14:23:00+09:00",
      "by": "mydaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 7,
-   "angles": [],
-   "items": [
-    {
-     "title": "“소식해야 젊어진다는데”…적게 안 먹어도 몸속 ‘이 단백질’ 억제하...",
-     "link": "https://kormedi.com/?p=2914983",
-     "t": "2026-11-30T12:03:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "커지는 단백질 시장, 주목받는 농산물 소재",
-     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72322",
-     "t": "2026-11-30T11:00:00+09:00",
-     "by": "youngnong.co.kr"
-    },
-    {
-     "title": "감기 걸리면 천식 악화되는 이유 규명…핵심 단백질 G-CSF 주목",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628302",
-     "t": "2026-11-29T14:40:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "AI로 설계한 인공 단백질, 결함 있는 인슐린 수용체 활성화해 혈당 낮춰",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628273",
-     "t": "2026-11-28T12:42:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "[주말에 뭐먹지] 100kcal에 단백질 10g·당류 3g...겨울 밤 야식 죄책감 ...",
-     "link": "https://www.techm.kr/news/articleView.html?idxno=157892",
-     "t": "2026-11-28T11:00:00+09:00",
-     "by": "techm.kr"
     }
    ]
   },
@@ -613,40 +616,6 @@
    ]
   },
   {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "찬바람 불면 혈압만 걱정?…'이 질환' 모르고 넘기면 뇌졸중까지 간다 ...",
-     "link": "https://www.dailian.co.kr/news/view/1721409/?sc=Naver",
-     "t": "2026-12-01T04:00:00+09:00",
-     "by": "dailian.co.kr"
-    },
-    {
-     "title": "KGC, 겨울철 기온 급락에 따른 혈압 상승 위험 짚어…홍삼 혈행 연구 2건...",
-     "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33526",
-     "t": "2026-11-30T12:26:00+09:00",
-     "by": "fieldnews.kr"
-    },
-    {
-     "title": "영하 추위 뒤 영상 10도…널뛰는 날씨, 혈압 관리 어떻게 해야 할까 [건...",
-     "link": "https://www.segye.com/newsView/20261127511584?OutUrl=naver",
-     "t": "2026-11-28T20:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "혈압이 정상이어도 안심 못 해…심장성 쇼크, 몸의 변화 함께 살펴야",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01436646645650312&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-11-28T08:07:00+09:00",
-     "by": "edaily.co.kr"
-    }
-   ]
-  },
-  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 3,
@@ -669,6 +638,34 @@
      "link": "https://kormedi.com/?p=2914654",
      "t": "2026-11-28T11:06:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "찬바람 불면 혈압만 걱정?…'이 질환' 모르고 넘기면 뇌졸중까지 간다 ...",
+     "link": "https://www.dailian.co.kr/news/view/1721409/?sc=Naver",
+     "t": "2026-12-01T04:00:00+09:00",
+     "by": "dailian.co.kr"
+    },
+    {
+     "title": "KGC, 겨울철 기온 급락에 따른 혈압 상승 위험 짚어…홍삼 혈행 연구 2건...",
+     "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33526",
+     "t": "2026-11-30T12:26:00+09:00",
+     "by": "fieldnews.kr"
+    },
+    {
+     "title": "영하 추위 뒤 영상 10도…널뛰는 날씨, 혈압 관리 어떻게 해야 할까 [건...",
+     "link": "https://www.segye.com/newsView/20261127511584?OutUrl=naver",
+     "t": "2026-11-28T20:02:00+09:00",
+     "by": "segye.com"
     }
    ]
   },

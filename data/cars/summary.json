@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-01T10:10:50.868690+09:00",
+ "updated": "2026-12-01T11:08:40.440398+09:00",
  "hot": [
+  {
+   "name": "모델 3",
+   "count": 3,
+   "prev": 1,
+   "rise": 15,
+   "moto": false,
+   "why": [
+    "중고차 시세",
+    "리콜"
+   ]
+  },
   {
    "name": "렉스턴",
    "count": 3,
@@ -30,23 +41,28 @@
    ]
   },
   {
+   "name": "트랙스",
+   "count": 2,
+   "prev": 0,
+   "rise": 12,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "트레일블레이저",
+   "count": 2,
+   "prev": 0,
+   "rise": -2,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "G80",
    "count": 2,
    "prev": 1,
    "rise": -3,
    "moto": false,
    "why": []
-  },
-  {
-   "name": "모델 3",
-   "count": 2,
-   "prev": 1,
-   "rise": 15,
-   "moto": false,
-   "why": [
-    "중고차 시세",
-    "리콜"
-   ]
   },
   {
    "name": "GLC",
@@ -69,22 +85,6 @@
    "count": 2,
    "prev": 0,
    "rise": 0,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "K5",
-   "count": 2,
-   "prev": 0,
-   "rise": 9,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "스포티지",
-   "count": 2,
-   "prev": 0,
-   "rise": 2,
    "moto": false,
    "why": []
   }

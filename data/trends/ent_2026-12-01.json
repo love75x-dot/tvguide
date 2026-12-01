@@ -95,7 +95,7 @@
     }
    ],
    "first": "00:08",
-   "last": "10:10",
+   "last": "11:08",
    "best": 1,
    "hours": [
     "00:08",
@@ -108,14 +108,15 @@
     "07:08",
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 26
+    "nate_int": 41
    },
    "count": 12,
    "inrank": true
@@ -139,7 +140,11 @@
     "\"아들만 있어서 그런가\"…유준상, 남경주 선처 탄원에 SNS 비판 빗발",
     "\"대단한 우정이네\" 유준상 SNS 초토화…'성폭행 혐의' 남경주 탄원서에 '...",
     "\"'남경주 선처' 유준상, '피해자 절규' 녹취 한번이라도 들어봤냐\"…제자 ...",
-    "제자 성폭행 남경주, 징역 1년 6개월에도 \"기회는 줄게, 구속 면했다\"…배..."
+    "제자 성폭행 남경주, 징역 1년 6개월에도 \"기회는 줄게, 구속 면했다\"…배...",
+    "유준상, 결국 사과문 게재···'제자 성폭행' 남경주 감쌌다가 '역풍'...",
+    "남경주와 32장의 탄원서…'뮤지컬 동료' 송승환·유준상 비난 폭주[셀럽이...",
+    "'제자 성폭행' 남경주 탄원서 제출한 유준상, 결국 사과",
+    "유준상, 하루만에 사과할걸 왜 남경주 탄원서 제출했나[MD이슈]"
    ],
    "links": [
     "https://news.nate.com/view/20261130n35246",
@@ -157,7 +162,11 @@
     "https://news.nate.com/view/20261201n00712",
     "https://news.nate.com/view/20261201n01254",
     "https://news.nate.com/view/20261201n00486",
-    "https://news.nate.com/view/20261201n02926"
+    "https://news.nate.com/view/20261201n02926",
+    "https://news.nate.com/view/20261201n09442",
+    "https://news.nate.com/view/20261201n10940",
+    "https://news.nate.com/view/20261201n10596",
+    "https://news.nate.com/view/20261201n09768"
    ],
    "articles": [
     {
@@ -239,10 +248,30 @@
      "title": "제자 성폭행 남경주, 징역 1년 6개월에도 \"기회는 줄게, 구속 면했다\"…배...",
      "link": "https://news.nate.com/view/20261201n02926",
      "media": "뉴스엔"
+    },
+    {
+     "title": "유준상, 결국 사과문 게재···'제자 성폭행' 남경주 감쌌다가 '역풍'...",
+     "link": "https://news.nate.com/view/20261201n09442",
+     "media": "이투데이"
+    },
+    {
+     "title": "남경주와 32장의 탄원서…'뮤지컬 동료' 송승환·유준상 비난 폭주[셀럽이...",
+     "link": "https://news.nate.com/view/20261201n10940",
+     "media": "셀럽미디어"
+    },
+    {
+     "title": "'제자 성폭행' 남경주 탄원서 제출한 유준상, 결국 사과",
+     "link": "https://news.nate.com/view/20261201n10596",
+     "media": "스포츠경향"
+    },
+    {
+     "title": "유준상, 하루만에 사과할걸 왜 남경주 탄원서 제출했나[MD이슈]",
+     "link": "https://news.nate.com/view/20261201n09768",
+     "media": "마이데일리"
     }
    ],
    "first": "00:08",
-   "last": "10:10",
+   "last": "11:08",
    "best": 1,
    "hours": [
     "00:08",
@@ -255,17 +284,18 @@
     "07:08",
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 5
+    "nate_pop": 1,
+    "nate_int": 1
    },
-   "count": 16,
+   "count": 20,
    "inrank": true
   },
   {
@@ -352,7 +382,7 @@
     }
    ],
    "first": "00:08",
-   "last": "10:10",
+   "last": "11:08",
    "best": 4,
    "hours": [
     "00:08",
@@ -365,14 +395,15 @@
     "07:08",
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 39
+    "nate_int": 46
    },
    "count": 1,
    "inrank": true
@@ -413,11 +444,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 38
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c7",
@@ -455,11 +484,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 46
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c8",
@@ -503,12 +530,14 @@
    "titles": [
     "김우리, 종부세 고지서 받고 분노…\"생양아치 수준, 전국민 거지 되길 바라...",
     "'220억 아파트' 사는 김우리, '종부세 폭탄' 분노에 대중 반응이 싸늘한 이...",
-    "김우리, 종부세 폭탄 고지서 구기더니…누리꾼들과 설전 \"내 집 220억 아냐..."
+    "김우리, 종부세 폭탄 고지서 구기더니…누리꾼들과 설전 \"내 집 220억 아냐...",
+    "김우리, 6천만원 종부세 분노에 갑론을박 \"맞는 말 했다\"vs\"거지 안 된다..."
    ],
    "links": [
     "https://news.nate.com/view/20261130n02451",
     "https://news.nate.com/view/20261130n28362",
-    "https://news.nate.com/view/20261201n00288"
+    "https://news.nate.com/view/20261201n00288",
+    "https://news.nate.com/view/20261201n03978"
    ],
    "articles": [
     {
@@ -525,10 +554,15 @@
      "title": "김우리, 종부세 폭탄 고지서 구기더니…누리꾼들과 설전 \"내 집 220억 아냐...",
      "link": "https://news.nate.com/view/20261201n00288",
      "media": "스포츠투데이"
+    },
+    {
+     "title": "김우리, 6천만원 종부세 분노에 갑론을박 \"맞는 말 했다\"vs\"거지 안 된다...",
+     "link": "https://news.nate.com/view/20261201n03978",
+     "media": "OSEN"
     }
    ],
    "first": "00:08",
-   "last": "10:10",
+   "last": "11:08",
    "best": 3,
    "hours": [
     "00:08",
@@ -540,16 +574,18 @@
     "06:08",
     "07:08",
     "08:10",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 49
+    "nate_pop": 23,
+    "nate_int": 23
    },
-   "count": 3,
+   "count": 4,
    "inrank": true
   },
   {
@@ -627,7 +663,7 @@
     }
    ],
    "first": "00:08",
-   "last": "10:10",
+   "last": "11:08",
    "best": 2,
    "hours": [
     "00:08",
@@ -640,15 +676,15 @@
     "07:08",
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 24,
-    "nate_int": 16
+    "nate_int": 24
    },
    "count": 4,
    "inrank": true
@@ -689,11 +725,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 37
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c13",
@@ -719,7 +753,7 @@
     }
    ],
    "first": "00:08",
-   "last": "10:10",
+   "last": "11:08",
    "best": 7,
    "hours": [
     "00:08",
@@ -732,15 +766,16 @@
     "07:08",
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 18,
-    "nate_int": 15
+    "nate_pop": 25,
+    "nate_int": 26
    },
    "count": 2,
    "inrank": true
@@ -825,12 +860,14 @@
    "titles": [
     "'세븐♥' 이다해, 출산 D-1…마지막까지 무알콜 맥주 파티 \"내일 파이팅\"",
     "'세븐♥' 이다해, 첫째 딸 출산은 한국→산후조리는 중국? '갑론을박'",
-    "'세븐♥' 이다해, 12월 1일 첫딸 출산…D-1까지 무알콜 맥주 파티"
+    "'세븐♥' 이다해, 12월 1일 첫딸 출산…D-1까지 무알콜 맥주 파티",
+    "'세븐♥' 이다해 \"中서 출산한다더니 韓병원 다니냐\"…검진 영상 '비판 쇄..."
    ],
    "links": [
     "https://news.nate.com/view/20261130n33751",
     "https://news.nate.com/view/20261201n02431",
-    "https://news.nate.com/view/20261201n01862"
+    "https://news.nate.com/view/20261201n01862",
+    "https://news.nate.com/view/20261201n12493"
    ],
    "articles": [
     {
@@ -847,10 +884,15 @@
      "title": "'세븐♥' 이다해, 12월 1일 첫딸 출산…D-1까지 무알콜 맥주 파티",
      "link": "https://news.nate.com/view/20261201n01862",
      "media": "마이데일리"
+    },
+    {
+     "title": "'세븐♥' 이다해 \"中서 출산한다더니 韓병원 다니냐\"…검진 영상 '비판 쇄...",
+     "link": "https://news.nate.com/view/20261201n12493",
+     "media": "OSEN"
     }
    ],
    "first": "00:08",
-   "last": "10:10",
+   "last": "11:08",
    "best": 1,
    "hours": [
     "00:08",
@@ -863,17 +905,18 @@
     "07:08",
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 7
+    "nate_pop": 11,
+    "nate_int": 13
    },
-   "count": 3,
+   "count": 4,
    "inrank": true
   },
   {
@@ -975,7 +1018,7 @@
     }
    ],
    "first": "00:08",
-   "last": "10:10",
+   "last": "11:08",
    "best": 2,
    "hours": [
     "00:08",
@@ -988,15 +1031,16 @@
     "07:08",
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 7,
-    "nate_int": 6
+    "nate_pop": 12,
+    "nate_int": 11
    },
    "count": 2,
    "inrank": true
@@ -1166,12 +1210,14 @@
    "titles": [
     "진선규 '100일의 거짓말' 친일파 미화 논란에 \"의견 상충 당연하다고 생각...",
     "'100일의 거짓말' 악인 진선규, 김유정 손에 비참한 최후 \"당신이 졌다\" [...",
-    "'해품달' 어린 연우 김유정, 14년 뒤 '100일의 거짓말'에선 81세 가경의 눈..."
+    "'해품달' 어린 연우 김유정, 14년 뒤 '100일의 거짓말'에선 81세 가경의 눈...",
+    "[단독]박진영, '100일의 거짓말' 친일 미화 논란에도 '유퀴즈' 출연"
    ],
    "links": [
     "https://news.nate.com/view/20261130n17638",
     "https://news.nate.com/view/20261130n02645",
-    "https://news.nate.com/view/20261130n35028"
+    "https://news.nate.com/view/20261130n35028",
+    "https://news.nate.com/view/20261201n11726"
    ],
    "articles": [
     {
@@ -1188,11 +1234,16 @@
      "title": "'해품달' 어린 연우 김유정, 14년 뒤 '100일의 거짓말'에선 81세 가경의 눈...",
      "link": "https://news.nate.com/view/20261130n35028",
      "media": "MK스포츠"
+    },
+    {
+     "title": "[단독]박진영, '100일의 거짓말' 친일 미화 논란에도 '유퀴즈' 출연",
+     "link": "https://news.nate.com/view/20261201n11726",
+     "media": "마이데일리"
     }
    ],
    "first": "00:08",
-   "last": "07:08",
-   "best": 16,
+   "last": "11:08",
+   "best": 4,
    "hours": [
     "00:08",
     "01:08",
@@ -1201,15 +1252,19 @@
     "04:08",
     "05:08",
     "06:08",
-    "07:08"
+    "07:08",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
-   "now": {},
-   "count": 3,
-   "inrank": false
+   "now": {
+    "nate_pop": 5,
+    "nate_int": 4
+   },
+   "count": 4,
+   "inrank": true
   },
   {
    "id": "c25",
@@ -1361,11 +1416,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 41
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c29",
@@ -1401,11 +1454,13 @@
    "title": "김종국, '극비 결혼' 1년만 또 충격 발언…\"♥아내랑 웨딩사진 안 찍었다\"...",
    "titles": [
     "김종국, '극비 결혼' 1년만 또 충격 발언…\"♥아내랑 웨딩사진 안 찍었다\"...",
-    "'지방시 한국인 며느리' 정다혜, 결혼 1년만 임신…\"우리 천사에게 감사\""
+    "'지방시 한국인 며느리' 정다혜, 결혼 1년만 임신…\"우리 천사에게 감사\"",
+    "'지방시 한국인 며느리' 정다혜, 결혼 1년여 만에 임신…볼록 D라인 공개"
    ],
    "links": [
     "https://news.nate.com/view/20261130n02629",
-    "https://news.nate.com/view/20261201n02578"
+    "https://news.nate.com/view/20261201n02578",
+    "https://news.nate.com/view/20261201n06838"
    ],
    "articles": [
     {
@@ -1417,25 +1472,31 @@
      "title": "'지방시 한국인 며느리' 정다혜, 결혼 1년만 임신…\"우리 천사에게 감사\"",
      "link": "https://news.nate.com/view/20261201n02578",
      "media": "마이데일리"
+    },
+    {
+     "title": "'지방시 한국인 며느리' 정다혜, 결혼 1년여 만에 임신…볼록 D라인 공개",
+     "link": "https://news.nate.com/view/20261201n06838",
+     "media": "스포츠조선"
     }
    ],
    "first": "00:08",
-   "last": "10:10",
-   "best": 6,
+   "last": "11:08",
+   "best": 3,
    "hours": [
     "00:08",
     "01:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 6,
-    "nate_int": 44
+    "nate_pop": 3,
+    "nate_int": 3
    },
-   "count": 2,
+   "count": 3,
    "inrank": true
   },
   {
@@ -1579,7 +1640,7 @@
     }
    ],
    "first": "01:08",
-   "last": "10:10",
+   "last": "11:08",
    "best": 1,
    "hours": [
     "01:08",
@@ -1591,15 +1652,15 @@
     "07:08",
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 25,
-    "nate_int": 21
+    "nate_int": 32
    },
    "count": 1,
    "inrank": true
@@ -1696,11 +1757,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 32
-   },
+   "now": {},
    "count": 4,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c38",
@@ -1769,7 +1828,7 @@
     }
    ],
    "first": "01:08",
-   "last": "10:10",
+   "last": "11:08",
    "best": 12,
    "hours": [
     "01:08",
@@ -1780,14 +1839,15 @@
     "07:08",
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 36
+    "nate_int": 45
    },
    "count": 1,
    "inrank": true
@@ -1809,7 +1869,7 @@
     }
    ],
    "first": "02:10",
-   "last": "10:10",
+   "last": "11:08",
    "best": 22,
    "hours": [
     "02:10",
@@ -1820,15 +1880,15 @@
     "07:08",
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 29,
-    "nate_int": 28
+    "nate_int": 44
    },
    "count": 1,
    "inrank": true
@@ -1879,7 +1939,7 @@
     }
    ],
    "first": "02:10",
-   "last": "10:10",
+   "last": "11:08",
    "best": 16,
    "hours": [
     "02:10",
@@ -1889,14 +1949,15 @@
     "07:08",
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 35
+    "nate_int": 42
    },
    "count": 1,
    "inrank": true
@@ -1946,21 +2007,22 @@
     }
    ],
    "first": "03:10",
-   "last": "10:10",
+   "last": "11:08",
    "best": 1,
    "hours": [
     "03:10",
     "06:08",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 1,
-    "nate_int": 1
+    "nate_pop": 2,
+    "nate_int": 2
    },
    "count": 5,
    "inrank": true
@@ -2280,21 +2342,22 @@
     }
    ],
    "first": "07:08",
-   "last": "10:10",
+   "last": "11:08",
    "best": 4,
    "hours": [
     "07:08",
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 17
+    "nate_pop": 29,
+    "nate_int": 30
    },
    "count": 1,
    "inrank": true
@@ -2316,21 +2379,21 @@
     }
    ],
    "first": "07:08",
-   "last": "10:10",
+   "last": "11:08",
    "best": 9,
    "hours": [
     "07:08",
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 18
+    "nate_int": 25
    },
    "count": 1,
    "inrank": true
@@ -2364,11 +2427,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 42
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c57",
@@ -2399,11 +2460,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 45
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c58",
@@ -2422,13 +2481,14 @@
     }
    ],
    "first": "07:08",
-   "last": "10:10",
+   "last": "11:08",
    "best": 14,
    "hours": [
     "07:08",
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_int",
@@ -2436,7 +2496,7 @@
    ],
    "now": {
     "nate_pop": 21,
-    "nate_int": 20
+    "nate_int": 22
    },
    "count": 1,
    "inrank": true
@@ -2458,21 +2518,22 @@
     }
    ],
    "first": "07:08",
-   "last": "10:10",
+   "last": "11:08",
    "best": 6,
    "hours": [
     "07:08",
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 9
+    "nate_pop": 13,
+    "nate_int": 15
    },
    "count": 1,
    "inrank": true
@@ -2494,20 +2555,21 @@
     }
    ],
    "first": "08:10",
-   "last": "10:10",
+   "last": "11:08",
    "best": 1,
    "hours": [
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 2,
-    "nate_int": 2
+    "nate_pop": 6,
+    "nate_int": 6
    },
    "count": 1,
    "inrank": true
@@ -2529,20 +2591,21 @@
     }
    ],
    "first": "08:10",
-   "last": "10:10",
+   "last": "11:08",
    "best": 2,
    "hours": [
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3,
-    "nate_int": 4
+    "nate_pop": 8,
+    "nate_int": 7
    },
    "count": 1,
    "inrank": true
@@ -2564,20 +2627,21 @@
     }
    ],
    "first": "08:10",
-   "last": "10:10",
+   "last": "11:08",
    "best": 8,
    "hours": [
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
-    "nate_int": 10
+    "nate_pop": 17,
+    "nate_int": 16
    },
    "count": 1,
    "inrank": true
@@ -2599,20 +2663,21 @@
     }
    ],
    "first": "08:10",
-   "last": "10:10",
+   "last": "11:08",
    "best": 12,
    "hours": [
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 12,
-    "nate_int": 12
+    "nate_pop": 14,
+    "nate_int": 17
    },
    "count": 1,
    "inrank": true
@@ -2663,20 +2728,20 @@
     }
    ],
    "first": "08:10",
-   "last": "10:10",
+   "last": "11:08",
    "best": 30,
    "hours": [
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 30,
-    "nate_int": 34
+    "nate_int": 39
    },
    "count": 1,
    "inrank": true
@@ -2698,19 +2763,20 @@
     }
    ],
    "first": "09:08",
-   "last": "10:10",
+   "last": "11:08",
    "best": 7,
    "hours": [
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 14
+    "nate_pop": 19,
+    "nate_int": 19
    },
    "count": 1,
    "inrank": true
@@ -2732,19 +2798,20 @@
     }
    ],
    "first": "09:08",
-   "last": "10:10",
+   "last": "11:08",
    "best": 8,
    "hours": [
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 8
+    "nate_pop": 15,
+    "nate_int": 9
    },
    "count": 1,
    "inrank": true
@@ -2766,19 +2833,19 @@
     }
    ],
    "first": "09:08",
-   "last": "10:10",
+   "last": "11:08",
    "best": 26,
    "hours": [
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 33
+    "nate_int": 40
    },
    "count": 1,
    "inrank": true
@@ -2800,17 +2867,18 @@
     }
    ],
    "first": "09:08",
-   "last": "10:10",
+   "last": "11:08",
    "best": 11,
    "hours": [
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 29
+    "nate_int": 34
    },
    "count": 1,
    "inrank": true
@@ -2832,19 +2900,20 @@
     }
    ],
    "first": "09:08",
-   "last": "10:10",
+   "last": "11:08",
    "best": 23,
    "hours": [
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 25
+    "nate_pop": 28,
+    "nate_int": 29
    },
    "count": 1,
    "inrank": true
@@ -2875,11 +2944,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 47
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c72",
@@ -2898,18 +2965,19 @@
     }
    ],
    "first": "10:10",
-   "last": "10:10",
+   "last": "11:08",
    "best": 3,
    "hours": [
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
-    "nate_int": 3
+    "nate_pop": 24,
+    "nate_int": 21
    },
    "count": 1,
    "inrank": true
@@ -2931,18 +2999,19 @@
     }
    ],
    "first": "10:10",
-   "last": "10:10",
+   "last": "11:08",
    "best": 5,
    "hours": [
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 11
+    "nate_pop": 27,
+    "nate_int": 28
    },
    "count": 1,
    "inrank": true
@@ -2964,16 +3033,19 @@
     }
    ],
    "first": "10:10",
-   "last": "10:10",
-   "best": 31,
+   "last": "11:08",
+   "best": 20,
    "hours": [
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
-    "nate_int"
+    "nate_int",
+    "nate_pop"
    ],
    "now": {
-    "nate_int": 31
+    "nate_pop": 20,
+    "nate_int": 20
    },
    "count": 1,
    "inrank": true
@@ -3003,8 +3075,167 @@
    "srcs": [
     "nate_int"
    ],
+   "now": {},
+   "count": 1,
+   "inrank": false
+  },
+  {
+   "id": "c76",
+   "title": "'22기 옥순♥' 경수, 아파트 주민 '연예인병' 지적에 발끈…\"본인 가정...",
+   "titles": [
+    "'22기 옥순♥' 경수, 아파트 주민 '연예인병' 지적에 발끈…\"본인 가정..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261201n09905"
+   ],
+   "articles": [
+    {
+     "title": "'22기 옥순♥' 경수, 아파트 주민 '연예인병' 지적에 발끈…\"본인 가정...",
+     "link": "https://news.nate.com/view/20261201n09905",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "11:08",
+   "last": "11:08",
+   "best": 4,
+   "hours": [
+    "11:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
    "now": {
-    "nate_int": 48
+    "nate_pop": 4,
+    "nate_int": 5
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c77",
+   "title": "[공식] 세븐틴 호시, 軍서 전방십자인대 파열…결국 의병 전역 \"정상 군복...",
+   "titles": [
+    "[공식] 세븐틴 호시, 軍서 전방십자인대 파열…결국 의병 전역 \"정상 군복..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261201n11132"
+   ],
+   "articles": [
+    {
+     "title": "[공식] 세븐틴 호시, 軍서 전방십자인대 파열…결국 의병 전역 \"정상 군복...",
+     "link": "https://news.nate.com/view/20261201n11132",
+     "media": "OSEN"
+    }
+   ],
+   "first": "11:08",
+   "last": "11:08",
+   "best": 7,
+   "hours": [
+    "11:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 7,
+    "nate_int": 10
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c78",
+   "title": "16기 상철, '두 아이 엄마' 28기 영숙에 진심 됐나…한국 거주까지 고려 (...",
+   "titles": [
+    "16기 상철, '두 아이 엄마' 28기 영숙에 진심 됐나…한국 거주까지 고려 (..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261201n10425"
+   ],
+   "articles": [
+    {
+     "title": "16기 상철, '두 아이 엄마' 28기 영숙에 진심 됐나…한국 거주까지 고려 (...",
+     "link": "https://news.nate.com/view/20261201n10425",
+     "media": "엑스포츠뉴스"
+    }
+   ],
+   "first": "11:08",
+   "last": "11:08",
+   "best": 10,
+   "hours": [
+    "11:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 10,
+    "nate_int": 12
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c79",
+   "title": "윤정수♥원진서, 결혼 1주년 화보 대신 집앞 사진관 \"나랑 살아줘 고마워\"",
+   "titles": [
+    "윤정수♥원진서, 결혼 1주년 화보 대신 집앞 사진관 \"나랑 살아줘 고마워\""
+   ],
+   "links": [
+    "https://news.nate.com/view/20261201n11196"
+   ],
+   "articles": [
+    {
+     "title": "윤정수♥원진서, 결혼 1주년 화보 대신 집앞 사진관 \"나랑 살아줘 고마워\"",
+     "link": "https://news.nate.com/view/20261201n11196",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "11:08",
+   "last": "11:08",
+   "best": 47,
+   "hours": [
+    "11:08"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 47
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c80",
+   "title": "이시영, 기은세 집 얼마나 예쁘길래…\"우리 딸 첫 유럽\"",
+   "titles": [
+    "이시영, 기은세 집 얼마나 예쁘길래…\"우리 딸 첫 유럽\""
+   ],
+   "links": [
+    "https://news.nate.com/view/20261201n00490"
+   ],
+   "articles": [
+    {
+     "title": "이시영, 기은세 집 얼마나 예쁘길래…\"우리 딸 첫 유럽\"",
+     "link": "https://news.nate.com/view/20261201n00490",
+     "media": "스타뉴스"
+    }
+   ],
+   "first": "11:08",
+   "last": "11:08",
+   "best": 49,
+   "hours": [
+    "11:08"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 49
    },
    "count": 1,
    "inrank": true
@@ -3098,9 +3329,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "11:08",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-01T10:10:41.575325+09:00",
+ "updated": "2026-12-01T11:08:30.877407+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

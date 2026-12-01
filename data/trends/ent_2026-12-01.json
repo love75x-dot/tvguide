@@ -102,7 +102,7 @@
     }
    ],
    "first": "00:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 1,
    "hours": [
     "00:08",
@@ -126,15 +126,15 @@
     "19:41",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 24,
-    "nate_int": 15
+    "nate_int": 29
    },
    "count": 13,
    "inrank": true
@@ -324,7 +324,7 @@
     }
    ],
    "first": "00:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 1,
    "hours": [
     "00:08",
@@ -350,15 +350,16 @@
     "19:41",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 15,
-    "nate_int": 9
+    "nate_pop": 18,
+    "nate_int": 11
    },
    "count": 25,
    "inrank": true
@@ -632,7 +633,7 @@
     }
    ],
    "first": "00:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 3,
    "hours": [
     "00:08",
@@ -657,7 +658,8 @@
     "19:41",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
@@ -728,7 +730,7 @@
     }
    ],
    "first": "00:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 3,
    "hours": [
     "00:08",
@@ -746,15 +748,16 @@
     "19:41",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 33
+    "nate_pop": 15,
+    "nate_int": 35
    },
    "count": 7,
    "inrank": true
@@ -1015,7 +1018,7 @@
     }
    ],
    "first": "00:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 1,
    "hours": [
     "00:08",
@@ -1036,15 +1039,16 @@
     "19:41",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 17,
-    "nate_int": 13
+    "nate_pop": 26,
+    "nate_int": 18
    },
    "count": 8,
    "inrank": true
@@ -1101,7 +1105,7 @@
     }
    ],
    "first": "00:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 1,
    "hours": [
     "00:08",
@@ -1125,15 +1129,16 @@
     "19:41",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 8
+    "nate_pop": 11,
+    "nate_int": 10
    },
    "count": 6,
    "inrank": true
@@ -1482,7 +1487,7 @@
     }
    ],
    "first": "00:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 4,
    "hours": [
     "00:08",
@@ -1505,15 +1510,16 @@
     "19:41",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 16,
-    "nate_int": 19
+    "nate_pop": 19,
+    "nate_int": 28
    },
    "count": 6,
    "inrank": true
@@ -1771,7 +1777,7 @@
     }
    ],
    "first": "00:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 3,
    "hours": [
     "00:08",
@@ -1786,15 +1792,16 @@
     "17:08",
     "18:10",
     "19:08",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 25,
-    "nate_int": 34
+    "nate_pop": 24,
+    "nate_int": 12
    },
    "count": 6,
    "inrank": true
@@ -2265,7 +2272,9 @@
     "양홍원, 원현주 노래 나오자 줄행랑…포차 사장 해명 \"아무것도 몰랐다\" [...",
     "[단독]'원현주 이혼' 양홍원, 약물 의혹 입 열었다…\"사실무근, 폭로자 금...",
     "양홍원은 술집서 도망가고, 원현주는 본업 복귀하고…이혼 5일만 엇갈린 일...",
-    "'양홍원 이혼' 원현주, 싱글맘 된 후 첫 근황 \"딸 루아, 독감 유행이지만…..."
+    "'양홍원 이혼' 원현주, 싱글맘 된 후 첫 근황 \"딸 루아, 독감 유행이지만…...",
+    "\"루아 평소랑 똑같아요\" 원현주, 양홍원과 이혼 발표 후 처음으로 입 ...",
+    "'양홍원과 파경' 원현주 근황…\"자기 관리 집중, 딸도 잘 지내\""
    ],
    "links": [
     "https://news.nate.com/view/20261130n04457",
@@ -2273,7 +2282,9 @@
     "https://news.nate.com/view/20261130n19994",
     "https://news.nate.com/view/20261130n22930",
     "https://news.nate.com/view/20261130n14245",
-    "https://news.nate.com/view/20261201n35710"
+    "https://news.nate.com/view/20261201n35710",
+    "https://news.nate.com/view/20261201n38285",
+    "https://news.nate.com/view/20261201n37986"
    ],
    "articles": [
     {
@@ -2305,10 +2316,20 @@
      "title": "'양홍원 이혼' 원현주, 싱글맘 된 후 첫 근황 \"딸 루아, 독감 유행이지만…...",
      "link": "https://news.nate.com/view/20261201n35710",
      "media": "스포츠조선"
+    },
+    {
+     "title": "\"루아 평소랑 똑같아요\" 원현주, 양홍원과 이혼 발표 후 처음으로 입 ...",
+     "link": "https://news.nate.com/view/20261201n38285",
+     "media": "TV리포트"
+    },
+    {
+     "title": "'양홍원과 파경' 원현주 근황…\"자기 관리 집중, 딸도 잘 지내\"",
+     "link": "https://news.nate.com/view/20261201n37986",
+     "media": "스타투데이"
     }
    ],
    "first": "03:10",
-   "last": "22:10",
+   "last": "23:08",
    "best": 1,
    "hours": [
     "03:10",
@@ -2327,7 +2348,8 @@
     "19:41",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_int",
@@ -2335,9 +2357,9 @@
    ],
    "now": {
     "nate_pop": 2,
-    "nate_int": 2
+    "nate_int": 4
    },
-   "count": 6,
+   "count": 8,
    "inrank": true
   },
   {
@@ -2841,7 +2863,7 @@
     }
    ],
    "first": "07:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 3,
    "hours": [
     "07:08",
@@ -2857,15 +2879,16 @@
     "19:08",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 7,
-    "nate_int": 6
+    "nate_pop": 10,
+    "nate_int": 9
    },
    "count": 5,
    "inrank": true
@@ -3071,7 +3094,7 @@
     }
    ],
    "first": "08:10",
-   "last": "22:10",
+   "last": "23:08",
    "best": 12,
    "hours": [
     "08:10",
@@ -3089,15 +3112,16 @@
     "19:41",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 27,
-    "nate_int": 22
+    "nate_pop": 17,
+    "nate_int": 15
    },
    "count": 2,
    "inrank": true
@@ -3698,7 +3722,9 @@
     "박진영, JYP 주가 30% 하락 입 열었다 \"어마어마한 책임감\"[스타이슈]",
     "지나, 성관계 상대 2명과 호감 갖고 만났다더니…10년 만에 \"남친 있...",
     "지나, 10년 만에 성매매 \"안 했다\"…\"판결문 공개하라\" 싸늘한 여론 [Oh!...",
-    "왜 하필 김지원x지창욱 '열애설' 낚였나…6년 전 로맨스가 불러온 황당 '..."
+    "왜 하필 김지원x지창욱 '열애설' 낚였나…6년 전 로맨스가 불러온 황당 '...",
+    "\"성매매? 가스라이팅 당했다\" 가수 지나, 급속 노화 이어 연일 이슈 [핫피...",
+    "'지창욱과 열애설 부인' 김지원, 은밀한 위장템 공개 \"아직 못 알아봐\""
    ],
    "links": [
     "https://news.nate.com/view/20261201n15384",
@@ -3712,7 +3738,9 @@
     "https://news.nate.com/view/20261201n26904",
     "https://news.nate.com/view/20261201n30036",
     "https://news.nate.com/view/20261201n35396",
-    "https://news.nate.com/view/20261201n36128"
+    "https://news.nate.com/view/20261201n36128",
+    "https://news.nate.com/view/20261201n38523",
+    "https://news.nate.com/view/20261201n38326"
    ],
    "articles": [
     {
@@ -3774,10 +3802,20 @@
      "title": "왜 하필 김지원x지창욱 '열애설' 낚였나…6년 전 로맨스가 불러온 황당 '...",
      "link": "https://news.nate.com/view/20261201n36128",
      "media": "OSEN"
+    },
+    {
+     "title": "\"성매매? 가스라이팅 당했다\" 가수 지나, 급속 노화 이어 연일 이슈 [핫피...",
+     "link": "https://news.nate.com/view/20261201n38523",
+     "media": "OSEN"
+    },
+    {
+     "title": "'지창욱과 열애설 부인' 김지원, 은밀한 위장템 공개 \"아직 못 알아봐\"",
+     "link": "https://news.nate.com/view/20261201n38326",
+     "media": "스포츠조선"
     }
    ],
    "first": "12:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 1,
    "hours": [
     "12:08",
@@ -3791,7 +3829,8 @@
     "19:41",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
@@ -3801,7 +3840,7 @@
     "nate_pop": 1,
     "nate_int": 1
    },
-   "count": 12,
+   "count": 14,
    "inrank": true
   },
   {
@@ -4042,11 +4081,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 47
-   },
+   "now": {},
    "count": 5,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c88",
@@ -4251,7 +4288,7 @@
     }
    ],
    "first": "13:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 12,
    "hours": [
     "13:08",
@@ -4264,14 +4301,15 @@
     "19:41",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 39
+    "nate_int": 37
    },
    "count": 1,
    "inrank": true
@@ -4606,7 +4644,7 @@
     }
    ],
    "first": "14:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 5,
    "hours": [
     "14:08",
@@ -4618,15 +4656,16 @@
     "19:41",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 18
+    "nate_pop": 25,
+    "nate_int": 19
    },
    "count": 1,
    "inrank": true
@@ -4850,21 +4889,28 @@
    "id": "c111",
    "title": "SNS 팔로워 46만인데 고작 4천 유튜브에 사과?…유준상, '보여주기식' 사...",
    "titles": [
-    "SNS 팔로워 46만인데 고작 4천 유튜브에 사과?…유준상, '보여주기식' 사..."
+    "SNS 팔로워 46만인데 고작 4천 유튜브에 사과?…유준상, '보여주기식' 사...",
+    "유준상, '46만' SNS 두고 '4000명' 구독 유튜브 사과문 올렸나[MD이슈]"
    ],
    "links": [
-    "https://news.nate.com/view/20261201n19738"
+    "https://news.nate.com/view/20261201n19738",
+    "https://news.nate.com/view/20261201n38482"
    ],
    "articles": [
     {
      "title": "SNS 팔로워 46만인데 고작 4천 유튜브에 사과?…유준상, '보여주기식' 사...",
      "link": "https://news.nate.com/view/20261201n19738",
      "media": "스포츠서울"
+    },
+    {
+     "title": "유준상, '46만' SNS 두고 '4000명' 구독 유튜브 사과문 올렸나[MD이슈]",
+     "link": "https://news.nate.com/view/20261201n38482",
+     "media": "마이데일리"
     }
    ],
    "first": "16:08",
-   "last": "22:10",
-   "best": 13,
+   "last": "23:08",
+   "best": 2,
    "hours": [
     "16:08",
     "17:08",
@@ -4872,16 +4918,18 @@
     "19:08",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 41
+    "nate_pop": 8,
+    "nate_int": 2
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -4901,7 +4949,7 @@
     }
    ],
    "first": "16:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 17,
    "hours": [
     "16:08",
@@ -4911,14 +4959,15 @@
     "19:41",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 42
+    "nate_int": 43
    },
    "count": 1,
    "inrank": true
@@ -4940,7 +4989,7 @@
     }
    ],
    "first": "17:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 3,
    "hours": [
     "17:08",
@@ -4949,15 +4998,16 @@
     "19:41",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 28
+    "nate_pop": 29,
+    "nate_int": 30
    },
    "count": 1,
    "inrank": true
@@ -5089,11 +5139,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 45
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c118",
@@ -5148,22 +5196,23 @@
     }
    ],
    "first": "19:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 2,
    "hours": [
     "19:08",
     "19:41",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 17
+    "nate_pop": 22,
+    "nate_int": 21
    },
    "count": 2,
    "inrank": true
@@ -5216,22 +5265,23 @@
     }
    ],
    "first": "19:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 5,
    "hours": [
     "19:08",
     "19:41",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
-    "nate_int": 11
+    "nate_pop": 21,
+    "nate_int": 20
    },
    "count": 1,
    "inrank": true
@@ -5260,22 +5310,22 @@
     }
    ],
    "first": "19:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 14,
    "hours": [
     "19:08",
     "19:41",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 29,
-    "nate_int": 36
+    "nate_int": 44
    },
    "count": 2,
    "inrank": true
@@ -5297,14 +5347,15 @@
     }
    ],
    "first": "19:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 12,
    "hours": [
     "19:08",
     "19:41",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
@@ -5312,7 +5363,7 @@
    ],
    "now": {
     "nate_pop": 12,
-    "nate_int": 16
+    "nate_int": 13
    },
    "count": 1,
    "inrank": true
@@ -5334,13 +5385,14 @@
     }
    ],
    "first": "19:41",
-   "last": "22:10",
+   "last": "23:08",
    "best": 15,
    "hours": [
     "19:41",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
@@ -5383,21 +5435,22 @@
     }
    ],
    "first": "19:41",
-   "last": "22:10",
+   "last": "23:08",
    "best": 2,
    "hours": [
     "19:41",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 7
+    "nate_pop": 16,
+    "nate_int": 27
    },
    "count": 3,
    "inrank": true
@@ -5480,19 +5533,20 @@
     }
    ],
    "first": "21:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 3,
    "hours": [
     "21:08",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3,
-    "nate_int": 3
+    "nate_pop": 6,
+    "nate_int": 5
    },
    "count": 1,
    "inrank": true
@@ -5514,19 +5568,20 @@
     }
    ],
    "first": "21:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 3,
    "hours": [
     "21:08",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 10
+    "nate_pop": 13,
+    "nate_int": 14
    },
    "count": 1,
    "inrank": true
@@ -5558,11 +5613,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 44
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c131",
@@ -5581,19 +5634,20 @@
     }
    ],
    "first": "21:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 12,
    "hours": [
     "21:08",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 12
+    "nate_pop": 30,
+    "nate_int": 22
    },
    "count": 1,
    "inrank": true
@@ -5615,10 +5669,11 @@
     }
    ],
    "first": "22:10",
-   "last": "22:10",
-   "best": 4,
+   "last": "23:08",
+   "best": 3,
    "hours": [
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
@@ -5626,7 +5681,7 @@
    ],
    "now": {
     "nate_pop": 4,
-    "nate_int": 4
+    "nate_int": 3
    },
    "count": 1,
    "inrank": true
@@ -5657,12 +5712,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_pop": 10,
-    "nate_int": 27
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c134",
@@ -5689,8 +5741,72 @@
    "srcs": [
     "nate_int"
    ],
+   "now": {},
+   "count": 1,
+   "inrank": false
+  },
+  {
+   "id": "c135",
+   "title": "'혼전순결' 강균성, '14세 연하' 아내와 결혼식 하루 전 위기→아슬아...",
+   "titles": [
+    "'혼전순결' 강균성, '14세 연하' 아내와 결혼식 하루 전 위기→아슬아..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261201n38802"
+   ],
+   "articles": [
+    {
+     "title": "'혼전순결' 강균성, '14세 연하' 아내와 결혼식 하루 전 위기→아슬아...",
+     "link": "https://news.nate.com/view/20261201n38802",
+     "media": "MHN스포츠"
+    }
+   ],
+   "first": "23:08",
+   "last": "23:08",
+   "best": 3,
+   "hours": [
+    "23:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
    "now": {
-    "nate_int": 48
+    "nate_pop": 3,
+    "nate_int": 45
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c136",
+   "title": "별 \"♥하하, 나 안 만났으면 무조건 이혼\"…'결혼 신분 세탁' 폭로 이...",
+   "titles": [
+    "별 \"♥하하, 나 안 만났으면 무조건 이혼\"…'결혼 신분 세탁' 폭로 이..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261201n38839"
+   ],
+   "articles": [
+    {
+     "title": "별 \"♥하하, 나 안 만났으면 무조건 이혼\"…'결혼 신분 세탁' 폭로 이...",
+     "link": "https://news.nate.com/view/20261201n38839",
+     "media": "TV리포트"
+    }
+   ],
+   "first": "23:08",
+   "last": "23:08",
+   "best": 5,
+   "hours": [
+    "23:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 5,
+    "nate_int": 47
    },
    "count": 1,
    "inrank": true
@@ -5888,9 +6004,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "23:08",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-01T22:10:42.810744+09:00",
+ "updated": "2026-12-01T23:08:30.443509+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

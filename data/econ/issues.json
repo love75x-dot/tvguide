@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:10:51.969720+09:00",
+ "updated": "2026-12-01T23:08:37.537865+09:00",
  "all": [
   {
    "name": "경기남부광역철도",
@@ -75,42 +75,6 @@
    ]
   },
   {
-   "name": "코스피",
-   "count": 26,
-   "items": [
-    {
-     "title": "코스피 5284.58 마감…12월 첫 거래일 1.21% 상승",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=414709",
-     "t": "2026-12-01T22:08:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "[심층] 12월 증시, 과도한 비관론 걷힐까…코스피 6000선 회복 기대감 솔...",
-     "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=820650",
-     "t": "2026-12-01T22:00:00+09:00",
-     "by": "startuptoday.co.kr"
-    },
-    {
-     "title": "미국증시 전망, 반도체 반등… 코스피 상승 이어갈까",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16290957",
-     "t": "2026-12-01T21:56:00+09:00",
-     "by": "topstarnews.net"
-    },
-    {
-     "title": "코스피 , 1%대 상승에 5200선 유지...삼성생명, KB금융 등 상승",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448004",
-     "t": "2026-12-01T21:30:00+09:00",
-     "by": "econonews.co.kr"
-    },
-    {
-     "title": "코스피 상승에도 삼성전자·SK하이닉스 거래대금 25%↓",
-     "link": "http://www.kjdaily.com/article.php?aid=1796125461694110276",
-     "t": "2026-12-01T20:56:00+09:00",
-     "by": "kjdaily.com"
-    }
-   ]
-  },
-  {
    "name": "철도",
    "count": 24,
    "items": [
@@ -143,6 +107,42 @@
      "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1338328",
      "t": "2026-12-01T20:16:00+09:00",
      "by": "incheonilbo.com"
+    }
+   ]
+  },
+  {
+   "name": "코스피",
+   "count": 22,
+   "items": [
+    {
+     "title": "코스피 , 1%대로 상승폭 축소…5,300선 아래로",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH202612012307415P4",
+     "t": "2026-12-01T23:08:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "코스피 전체 지배구조 준수율 47.8%…자산 5000억 미만 편입에 하락",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612011507393040504",
+     "t": "2026-12-01T23:00:00+09:00",
+     "by": "dnews.co.kr"
+    },
+    {
+     "title": "코스피 5284.58 마감…12월 첫 거래일 1.21% 상승",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=414709",
+     "t": "2026-12-01T22:08:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
+     "title": "[심층] 12월 증시, 과도한 비관론 걷힐까…코스피 6000선 회복 기대감 솔...",
+     "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=820650",
+     "t": "2026-12-01T22:00:00+09:00",
+     "by": "startuptoday.co.kr"
+    },
+    {
+     "title": "미국증시 전망, 반도체 반등… 코스피 상승 이어갈까",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16290957",
+     "t": "2026-12-01T21:56:00+09:00",
+     "by": "topstarnews.net"
     }
    ]
   },
@@ -184,8 +184,26 @@
   },
   {
    "name": "금리",
-   "count": 20,
+   "count": 21,
    "items": [
+    {
+     "title": "이더리움 1700달러 안팎…미 AI주 반등· 금리 인상 경계 교차",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632406",
+     "t": "2026-12-01T22:56:00+09:00",
+     "by": "cbci.co.kr"
+    },
+    {
+     "title": "[매일 금리 ·환율 브리핑] 12월 1일, 콜 금리 (1일) 금리 상승",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105278",
+     "t": "2026-12-01T22:40:00+09:00",
+     "by": "dailypop.kr"
+    },
+    {
+     "title": "유로존, 11월 인플레이션 완화…그래도 금리 인상 가능성 \"96%\"",
+     "link": "https://www.hankyung.com/article/202612012947i",
+     "t": "2026-12-01T22:11:00+09:00",
+     "by": "hankyung.com"
+    },
     {
      "title": "기준금리 인상에 은행권 예·적금 금리 줄인상",
      "link": "https://vop.co.kr/A00001697857.html",
@@ -197,24 +215,6 @@
      "link": "https://vop.co.kr/A00001697856.html",
      "t": "2026-12-01T21:26:00+09:00",
      "by": "vop.co.kr"
-    },
-    {
-     "title": "'연 4%' 들썩이는 금리 …변동성 지친 개미들 '눈길' 가네",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612010184&t=NN",
-     "t": "2026-12-01T21:10:00+09:00",
-     "by": "wowtv.co.kr"
-    },
-    {
-     "title": "우리은행, 주요 예·적금 금리 최대 0.25%p 인상…1년 이하 상품 중심",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769227",
-     "t": "2026-12-01T20:36:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "[이슈체크] 李대통령 “ 금리 조정 불가피”…지금도 버거운 주담대 이자...",
-     "link": "https://biz.sbs.co.kr/article_hub/20000350027?division=NAVER",
-     "t": "2026-12-01T19:47:00+09:00",
-     "by": "biz.sbs.co.kr"
     }
    ]
   },

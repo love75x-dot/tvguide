@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-01T22:10:51.969720+09:00",
+ "updated": "2026-12-01T23:08:37.537865+09:00",
  "hot": [
+  {
+   "name": "투싼",
+   "count": 7,
+   "prev": 1,
+   "rise": 3,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
+  },
   {
    "name": "아반떼",
    "count": 6,
@@ -10,16 +20,6 @@
    "why": [
     "판매 1위",
     "중고차 시세"
-   ]
-  },
-  {
-   "name": "투싼",
-   "count": 6,
-   "prev": 1,
-   "rise": 3,
-   "moto": false,
-   "why": [
-    "판매 1위"
    ]
   },
   {
@@ -35,6 +35,14 @@
    "count": 3,
    "prev": 1,
    "rise": -9,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "그랜저",
+   "count": 2,
+   "prev": 2,
+   "rise": 7,
    "moto": false,
    "why": []
   },
@@ -77,14 +85,6 @@
    "count": 2,
    "prev": 0,
    "rise": 9,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "스포티지",
-   "count": 2,
-   "prev": 0,
-   "rise": 2,
    "moto": false,
    "why": []
   }

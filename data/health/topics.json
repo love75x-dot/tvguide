@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-01T21:08:44.807190+09:00",
+ "updated": "2026-12-01T22:10:51.969720+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 47,
+   "count": 46,
    "angles": [
     "부작용",
     "에 좋은",
     "효능"
    ],
    "items": [
+    {
+     "title": "'소이현♥' 인교진, 건강 검진서 혈당 문제 발견…\"도시락 대신 샐러드\"...",
+     "link": "https://www.xportsnews.com/article/2224884",
+     "t": "2026-12-01T21:34:00+09:00",
+     "by": "xportsnews.com"
+    },
     {
      "title": "‘어른왕자’ 이경규, 혈당 잊고 ‘1일 6면’ 선언…첫 방송부터 터진 ...",
      "link": "https://www.wikitree.co.kr/articles/1179502",
@@ -34,12 +40,6 @@
      "link": "https://www.datanet.co.kr/news/articleView.html?idxno=300755",
      "t": "2026-12-01T17:04:00+09:00",
      "by": "datanet.co.kr"
-    },
-    {
-     "title": "HK이노엔·카카오헬스케어, 덱스콤 G7 공급 협력…연속 혈당 모니터링 확...",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141223",
-     "t": "2026-12-01T16:56:00+09:00",
-     "by": "e-science.co.kr"
     }
    ]
   },
@@ -208,7 +208,7 @@
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 10,
+   "count": 9,
    "angles": [
     "에 좋은"
    ],
@@ -242,46 +242,6 @@
      "link": "https://www.etoday.co.kr/news/view/2655178",
      "t": "2026-12-01T10:46:00+09:00",
      "by": "etoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 9,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "청소년 다이어트? 성장기 청소년은 감량보다 건강부터!",
-     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81122",
-     "t": "2026-12-01T14:00:00+09:00",
-     "by": "mkhealth.co.kr"
-    },
-    {
-     "title": "\"마운자로 말고 이거 먹으면…\" 미국서 등장한 ' 다이어트 초콜릿'",
-     "link": "https://news.jtbc.co.kr/article/NB12330522?influxDiv=NAVER",
-     "t": "2026-11-30T15:45:00+09:00",
-     "by": "jtbc.co.kr"
-    },
-    {
-     "title": "‘22kg 감량’ 이혜정, 10kg 요요 고백…“ 다이어트 진절머리 난다” [바...",
-     "link": "https://www.donga.com/news/Health/article/all/20261130/135113914/2",
-     "t": "2026-11-30T13:48:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "\"다이어트는 나 자신과의 싸움? '나 자신' 절대 못 이겨\" 아구통 교수 사...",
-     "link": "https://www.ytn.co.kr/_ln/0103_202611301312423570",
-     "t": "2026-11-30T13:12:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "\"마운자로 주사 맞기 무서웠는데\"…美서 등장한 ' 다이어트 초콜릿'에 제...",
-     "link": "https://view.asiae.co.kr/article/2026113010361600078",
-     "t": "2026-11-30T10:38:00+09:00",
-     "by": "view.asiae.co.kr"
     }
    ]
   },
@@ -366,42 +326,42 @@
    ]
   },
   {
-   "name": "비염",
-   "kind": "질환·증상",
-   "count": 6,
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 7,
    "angles": [
-    "효능"
+    "먹는 법"
    ],
    "items": [
     {
-     "title": "코막힘·비염에 효과 있다는 화장품… 식약처, 온라인 부당광고 127건 적...",
-     "link": "http://www.kdfnews.com/news/articleView.html?idxno=191678",
-     "t": "2026-12-01T17:52:00+09:00",
-     "by": "kdfnews.com"
+     "title": "청소년 다이어트? 성장기 청소년은 감량보다 건강부터!",
+     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81122",
+     "t": "2026-12-01T14:00:00+09:00",
+     "by": "mkhealth.co.kr"
     },
     {
-     "title": "\"코가 뻥 뚫린다더니\"...비염 치료 효과 내세운 화장품 127건 적발",
-     "link": "https://www.jtv.co.kr/news/article.php?id=72404",
-     "t": "2026-12-01T11:16:00+09:00",
-     "by": "jtv.co.kr"
+     "title": "\"마운자로 말고 이거 먹으면…\" 미국서 등장한 ' 다이어트 초콜릿'",
+     "link": "https://news.jtbc.co.kr/article/NB12330522?influxDiv=NAVER",
+     "t": "2026-11-30T15:45:00+09:00",
+     "by": "jtbc.co.kr"
     },
     {
-     "title": "화장품이 코막힘·비염 치료? 식약처, 부당광고 127건 적발",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290064&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "t": "2026-12-01T10:01:00+09:00",
-     "by": "ohmynews.com"
+     "title": "‘22kg 감량’ 이혜정, 10kg 요요 고백…“ 다이어트 진절머리 난다” [바...",
+     "link": "https://www.donga.com/news/Health/article/all/20261130/135113914/2",
+     "t": "2026-11-30T13:48:00+09:00",
+     "by": "donga.com"
     },
     {
-     "title": "비염 걸린 코 '뻥' 뚫는 감기크림?…화장품 부당광고 127건 적발",
-     "link": "https://www.news1.kr/bio/general/6371496",
-     "t": "2026-12-01T09:53:00+09:00",
-     "by": "news1.kr"
+     "title": "\"다이어트는 나 자신과의 싸움? '나 자신' 절대 못 이겨\" 아구통 교수 사...",
+     "link": "https://www.ytn.co.kr/_ln/0103_202611301312423570",
+     "t": "2026-11-30T13:12:00+09:00",
+     "by": "ytn.co.kr"
     },
     {
-     "title": "“비염·감기 완화 화장품?”…식약처, 부당광고 127건 적발",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612010040",
-     "t": "2026-12-01T09:10:00+09:00",
-     "by": "sentv.co.kr"
+     "title": "\"마운자로 주사 맞기 무서웠는데\"…美서 등장한 ' 다이어트 초콜릿'에 제...",
+     "link": "https://view.asiae.co.kr/article/2026113010361600078",
+     "t": "2026-11-30T10:38:00+09:00",
+     "by": "view.asiae.co.kr"
     }
    ]
   },
@@ -481,6 +441,46 @@
      "link": "https://www.imaeil.com/page/view/2026120111005842852",
      "t": "2026-12-01T11:09:00+09:00",
      "by": "imaeil.com"
+    }
+   ]
+  },
+  {
+   "name": "비염",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "코막힘·비염에 효과 있다는 화장품… 식약처, 온라인 부당광고 127건 적...",
+     "link": "http://www.kdfnews.com/news/articleView.html?idxno=191678",
+     "t": "2026-12-01T17:52:00+09:00",
+     "by": "kdfnews.com"
+    },
+    {
+     "title": "\"코가 뻥 뚫린다더니\"...비염 치료 효과 내세운 화장품 127건 적발",
+     "link": "https://www.jtv.co.kr/news/article.php?id=72404",
+     "t": "2026-12-01T11:16:00+09:00",
+     "by": "jtv.co.kr"
+    },
+    {
+     "title": "화장품이 코막힘·비염 치료? 식약처, 부당광고 127건 적발",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290064&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "t": "2026-12-01T10:01:00+09:00",
+     "by": "ohmynews.com"
+    },
+    {
+     "title": "비염 걸린 코 '뻥' 뚫는 감기크림?…화장품 부당광고 127건 적발",
+     "link": "https://www.news1.kr/bio/general/6371496",
+     "t": "2026-12-01T09:53:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "화장품 '비염·건선·면역 강화' 표현 금지…식약처 개정",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230505",
+     "t": "2026-11-30T11:12:00+09:00",
+     "by": "youthdaily.co.kr"
     }
    ]
   },
@@ -599,40 +599,6 @@
    ]
   },
   {
-   "name": "마그네슘",
-   "kind": "영양제",
-   "count": 4,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "정관장, 어린이 건강기능식품 에 칼슘·마그네슘 추가",
-     "link": "https://www.datasom.co.kr/news/articleView.html?idxno=211073",
-     "t": "2026-12-01T12:56:00+09:00",
-     "by": "datasom.co.kr"
-    },
-    {
-     "title": "물 없이 하루 한 포로 칼슘·마그네슘 섭취... 정관장, 어린이용 '아이칼...",
-     "link": "https://www.insight.co.kr/news/584291",
-     "t": "2026-12-01T11:16:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "정관장, 어린이 영양 시장 넓힌다...칼슘·마그네슘 담은 '아이칼슘' 출...",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=142214",
-     "t": "2026-12-01T09:18:00+09:00",
-     "by": "popcornnews.net"
-    },
-    {
-     "title": "닥터루템, ‘이시형 박사의 인생 마그네슘 영양제’ 누적 판매 700만 병...",
-     "link": "https://www.sentv.co.kr/article/view/sentv202611230078",
-     "t": "2026-11-29T09:02:00+09:00",
-     "by": "sentv.co.kr"
-    }
-   ]
-  },
-  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 4,
@@ -665,6 +631,34 @@
    ]
   },
   {
+   "name": "마그네슘",
+   "kind": "영양제",
+   "count": 3,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "정관장, 어린이 건강기능식품 에 칼슘·마그네슘 추가",
+     "link": "https://www.datasom.co.kr/news/articleView.html?idxno=211073",
+     "t": "2026-12-01T12:56:00+09:00",
+     "by": "datasom.co.kr"
+    },
+    {
+     "title": "물 없이 하루 한 포로 칼슘·마그네슘 섭취... 정관장, 어린이용 '아이칼...",
+     "link": "https://www.insight.co.kr/news/584291",
+     "t": "2026-12-01T11:16:00+09:00",
+     "by": "insight.co.kr"
+    },
+    {
+     "title": "닥터루템, ‘이시형 박사의 인생 마그네슘 영양제’ 누적 판매 700만 병...",
+     "link": "https://www.sentv.co.kr/article/view/sentv202611230078",
+     "t": "2026-11-29T09:02:00+09:00",
+     "by": "sentv.co.kr"
+    }
+   ]
+  },
+  {
    "name": "유산균",
    "kind": "영양제",
    "count": 3,
@@ -687,34 +681,6 @@
      "link": "https://www.thebigdata.co.kr/view.php?ud=202611291249425730d0a8833aad_23",
      "t": "2026-11-29T12:54:00+09:00",
      "by": "thebigdata.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "칼슘",
-   "kind": "영양제",
-   "count": 3,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "정관장, 어린이 건강기능식품 에 칼슘·마그네슘 추가",
-     "link": "https://www.datasom.co.kr/news/articleView.html?idxno=211073",
-     "t": "2026-12-01T12:56:00+09:00",
-     "by": "datasom.co.kr"
-    },
-    {
-     "title": "물 없이 하루 한 포로 칼슘·마그네슘 섭취... 정관장, 어린이용 '아이칼...",
-     "link": "https://www.insight.co.kr/news/584291",
-     "t": "2026-12-01T11:16:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "정관장, 어린이 영양 시장 넓힌다...칼슘·마그네슘 담은 '아이칼슘' 출...",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=142214",
-     "t": "2026-12-01T09:18:00+09:00",
-     "by": "popcornnews.net"
     }
    ]
   },
@@ -957,6 +923,26 @@
      "link": "https://www.kizmom.com/news/articleView.html?idxno=114312",
      "t": "2026-11-30T17:03:00+09:00",
      "by": "kizmom.com"
+    }
+   ]
+  },
+  {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "“몸속 염증 없애준다” 이기찬이 아침마다 챙겨 마시는 ‘황금빛 차’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/01/2026120101443.html",
+     "t": "2026-12-01T11:33:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "보습제를 발라도 입술 염증 되풀이된다면…구순염 원인 확인해야",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01157846645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-11-29T08:04:00+09:00",
+     "by": "edaily.co.kr"
     }
    ]
   }

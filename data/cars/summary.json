@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:08:44.807190+09:00",
+ "updated": "2026-12-01T22:10:51.969720+09:00",
  "hot": [
   {
    "name": "아반떼",
@@ -39,16 +39,6 @@
    "why": []
   },
   {
-   "name": "G80",
-   "count": 2,
-   "prev": 1,
-   "rise": -3,
-   "moto": false,
-   "why": [
-    "가격 인하"
-   ]
-  },
-  {
    "name": "X5",
    "count": 2,
    "prev": 0,
@@ -67,16 +57,6 @@
    "why": []
   },
   {
-   "name": "싼타페",
-   "count": 2,
-   "prev": 1,
-   "rise": 5,
-   "moto": false,
-   "why": [
-    "가격 인하"
-   ]
-  },
-  {
    "name": "쏘나타",
    "count": 2,
    "prev": 1,
@@ -89,6 +69,22 @@
    "count": 2,
    "prev": 0,
    "rise": 0,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "K5",
+   "count": 2,
+   "prev": 0,
+   "rise": 9,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "스포티지",
+   "count": 2,
+   "prev": 0,
+   "rise": 2,
    "moto": false,
    "why": []
   }

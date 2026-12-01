@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-01T21:08:44.807190+09:00",
+ "updated": "2026-12-01T22:10:51.969720+09:00",
  "car": [
   {
    "name": "현대차",
-   "count": 87,
+   "count": 88,
    "items": [
+    {
+     "title": "국민성장펀드, 현대차 새만금 AI 2조 2천억 지원 승인",
+     "link": "https://jtv.co.kr/news/article.php?id=72410",
+     "t": "2026-12-01T21:30:00+09:00",
+     "by": "jtv.co.kr"
+    },
+    {
+     "title": "현대차 11월 판매 5.9% ↓‥국내·외 동반 하락",
+     "link": "https://www.usmbc.co.kr/NewsArticle/876454",
+     "t": "2026-12-01T21:10:00+09:00",
+     "by": "usmbc.co.kr"
+    },
     {
      "title": "현대차, 11월 33만1494대 판매..전년比 5.9%↓",
      "link": "http://www.breaknews.com/1255805",
@@ -22,25 +34,25 @@
      "link": "https://www.hankyung.com/article/202612012891i",
      "t": "2026-12-01T20:02:00+09:00",
      "by": "hankyung.com"
-    },
-    {
-     "title": "11월 내수 왕좌 초접전··· 현대차 , 기아 앞질렀다",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499464",
-     "t": "2026-12-01T19:56:00+09:00",
-     "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "기아 웃었지만 현대차 발목…완성차 5개사 11월 판매 1% 감소",
-     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/01/2026120180226.html",
-     "t": "2026-12-01T19:44:00+09:00",
-     "by": "digitalchosun.dizzo.com"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 39,
+   "count": 40,
    "items": [
+    {
+     "title": "현대 차그룹, 전기차 충전시작 속도개선 기술 국내 충전기 3사에 확대",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55422",
+     "t": "2026-12-01T21:18:00+09:00",
+     "by": "koreareport.co.kr"
+    },
+    {
+     "title": "출고가 1,000만 원 차 팔아 736만 원 적자…베트남 전기차 빈패스트의 역...",
+     "link": "https://www.insight.co.kr/news/584335",
+     "t": "2026-12-01T21:16:00+09:00",
+     "by": "insight.co.kr"
+    },
     {
      "title": "현대 엔지니어링, 전기차 충전사업 본격 확대…'E-pit' 공식 출범",
      "link": "https://www.thedailypost.kr/news/articleView.html?idxno=117459",
@@ -58,24 +70,12 @@
      "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368297",
      "t": "2026-12-01T19:48:00+09:00",
      "by": "sisafocus.co.kr"
-    },
-    {
-     "title": "테슬라, 프랑스 전기차 시장서 판매 반등…11월 신규 등록 478.9% 급증",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849184",
-     "t": "2026-12-01T19:30:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "현대 차그룹, 전기차 충전 시작 2초대로…국내 충전 인프라 확대 적용",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363569",
-     "t": "2026-12-01T18:44:00+09:00",
-     "by": "biztribune.co.kr"
     }
    ]
   },
   {
    "name": "수출",
-   "count": 38,
+   "count": 37,
    "items": [
     {
      "title": "KGM, 11월 6805대 판매..수출 늘며 전월比 4.1%↑",
@@ -120,6 +120,12 @@
      "by": "ic.newdaily.co.kr"
     },
     {
+     "title": "운전대 뗀 테슬라…벤츠도 자율주행 앞뒀는데, 한국은",
+     "link": "https://news.jtbc.co.kr/article/NB12330777?influxDiv=NAVER",
+     "t": "2026-12-01T20:13:00+09:00",
+     "by": "jtbc.co.kr"
+    },
+    {
      "title": "車 자율주행 기술 경쟁 뜨거운데…부품사 수익성 확보는 '도돌이표'",
      "link": "https://www.ajunews.com/view/20261201152014464",
      "t": "2026-12-01T18:02:00+09:00",
@@ -136,12 +142,6 @@
      "link": "https://www.aitimes.com/news/articleView.html?idxno=218000",
      "t": "2026-12-01T16:54:00+09:00",
      "by": "aitimes.com"
-    },
-    {
-     "title": "조원철 법제처장, 자율주행 자동차 기술 개발 현장 방문",
-     "link": "https://www.yna.co.kr/view/PYH20261201181100013?input=1196m",
-     "t": "2026-12-01T16:49:00+09:00",
-     "by": "yna.co.kr"
     }
    ]
   },
@@ -183,8 +183,14 @@
   },
   {
    "name": "로봇",
-   "count": 22,
+   "count": 23,
    "items": [
+    {
+     "title": "코셀로, CES 2027서 산업현장 무인 점검용 사륜사족 로봇·점검·용접 휴...",
+     "link": "https://kr.aving.net/news/articleView.html?idxno=1817609",
+     "t": "2026-12-01T21:22:00+09:00",
+     "by": "kr.aving.net"
+    },
     {
      "title": "[포토] 관악구, AI 로봇 도입해 주민 편의 높인다",
      "link": "https://www.edaily.co.kr/News/Read?newsId=04710086645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
@@ -208,12 +214,6 @@
      "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160284088792968",
      "t": "2026-12-01T18:08:00+09:00",
      "by": "siminilbo.co.kr"
-    },
-    {
-     "title": "中, '다리 달린 로봇' 수출 통제…군사 전용 우려(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261201041851009?input=1195m",
-     "t": "2026-12-01T17:31:00+09:00",
-     "by": "yna.co.kr"
     }
    ]
   }
@@ -221,37 +221,37 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 15,
+   "count": 18,
    "items": [
+    {
+     "title": "군산에서 화물차와 부딪친 오토바이 운전자 숨져",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727585&ref=A",
+     "t": "2026-12-01T22:04:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "군산서 트럭- 오토바이 충돌… 오토바이 운전자 숨져",
+     "link": "https://www.newsis.com/view/NISX20261201_0003891479",
+     "t": "2026-12-01T21:41:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "군산서 1톤 화물차가 오토바이 추돌···1명 숨져(화면)",
+     "link": "https://jtv.co.kr/news/article.php?id=72415",
+     "t": "2026-12-01T21:30:00+09:00",
+     "by": "jtv.co.kr"
+    },
+    {
+     "title": "군산서 신호위반 트럭· 오토바이 충돌…30대 오토바이 운전자 숨져",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769289",
+     "t": "2026-12-01T21:26:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "군산 한 도로서 트럭과 오토바이 충돌, 1명 사망",
      "link": "http://www.domin.co.kr/news/articleView.html?idxno=1577584",
      "t": "2026-12-01T20:50:00+09:00",
      "by": "domin.co.kr"
-    },
-    {
-     "title": "1톤 탑차- 오토바이 충돌 사고.. 오토바이 운전자 사망",
-     "link": "http://www.jmbc.co.kr/news/view/70211",
-     "t": "2026-12-01T20:43:00+09:00",
-     "by": "jmbc.co.kr"
-    },
-    {
-     "title": "홍호수 목사, ‘중독예방 3,400km 오토바이 국토순례’ 출정",
-     "link": "https://www.christiantoday.co.kr/news/379009",
-     "t": "2026-12-01T20:04:00+09:00",
-     "by": "christiantoday.co.kr"
-    },
-    {
-     "title": "신호 위반 트럭이 오토바이 들이받아…30대 숨져",
-     "link": "https://www.nocutnews.co.kr/news/6615597?utm_source=naver&utm_medium=article&utm_campaign=20261201200029",
-     "t": "2026-12-01T20:01:00+09:00",
-     "by": "nocutnews.co.kr"
-    },
-    {
-     "title": "군산 나운동 사거리서 트럭과 충돌한 30대 오토바이 운전자 숨져",
-     "link": "https://www.news1.kr/local/jeonbuk/6372562",
-     "t": "2026-12-01T19:45:00+09:00",
-     "by": "news1.kr"
     }
    ]
   }

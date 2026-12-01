@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:10:46.366745+09:00",
+ "updated": "2026-12-02T08:10:54.112270+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -326,11 +326,17 @@
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 6,
+   "count": 7,
    "angles": [
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "청소년 다이어트 지금이 적기? 감량보다는 건강이 먼저",
+     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81128",
+     "t": "2026-12-02T08:00:00+09:00",
+     "by": "mkhealth.co.kr"
+    },
     {
      "title": "청소년 다이어트? 성장기 청소년은 감량보다 건강부터!",
      "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81122",
@@ -354,12 +360,6 @@
      "link": "https://www.ytn.co.kr/_ln/0103_202611301312423570",
      "t": "2026-11-30T13:12:00+09:00",
      "by": "ytn.co.kr"
-    },
-    {
-     "title": "\"마운자로 주사 맞기 무서웠는데\"…美서 등장한 ' 다이어트 초콜릿'에 제...",
-     "link": "https://view.asiae.co.kr/article/2026113010361600078",
-     "t": "2026-11-30T10:38:00+09:00",
-     "by": "view.asiae.co.kr"
     }
    ]
   },
@@ -484,6 +484,44 @@
    ]
   },
   {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "심부전 신약, 심장엔 새 근육·간에선 원인 단백질 억제",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336014",
+     "t": "2026-12-02T07:40:00+09:00",
+     "by": "yakup.com"
+    },
+    {
+     "title": "“라면 끓일 때 ‘이 음식 ’ 넣었더니?”…혈당 부담 덜고 단백질 함량...",
+     "link": "https://kormedi.com/?p=2916242",
+     "t": "2026-12-01T13:52:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "“소식해야 젊어진다는데”…적게 안 먹어도 몸속 ‘이 단백질’ 억제하...",
+     "link": "https://kormedi.com/?p=2914983",
+     "t": "2026-11-30T12:03:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "커지는 단백질 시장, 주목받는 농산물 소재",
+     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72322",
+     "t": "2026-11-30T11:00:00+09:00",
+     "by": "youngnong.co.kr"
+    },
+    {
+     "title": "감기 걸리면 천식 악화되는 이유 규명…핵심 단백질 G-CSF 주목",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628302",
+     "t": "2026-11-29T14:40:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "비염",
    "kind": "질환·증상",
    "count": 5,
@@ -561,38 +599,6 @@
      "link": "https://www.segye.com/newsView/20261129507484?OutUrl=naver",
      "t": "2026-11-29T15:00:00+09:00",
      "by": "segye.com"
-    }
-   ]
-  },
-  {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "“라면 끓일 때 ‘이 음식 ’ 넣었더니?”…혈당 부담 덜고 단백질 함량...",
-     "link": "https://kormedi.com/?p=2916242",
-     "t": "2026-12-01T13:52:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“소식해야 젊어진다는데”…적게 안 먹어도 몸속 ‘이 단백질’ 억제하...",
-     "link": "https://kormedi.com/?p=2914983",
-     "t": "2026-11-30T12:03:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "커지는 단백질 시장, 주목받는 농산물 소재",
-     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72322",
-     "t": "2026-11-30T11:00:00+09:00",
-     "by": "youngnong.co.kr"
-    },
-    {
-     "title": "감기 걸리면 천식 악화되는 이유 규명…핵심 단백질 G-CSF 주목",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628302",
-     "t": "2026-11-29T14:40:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },

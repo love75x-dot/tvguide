@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-02T07:10:46.366745+09:00",
+ "updated": "2026-12-02T08:10:54.112270+09:00",
  "hot": [
   {
    "name": "렉스턴",
-   "count": 8,
+   "count": 9,
    "prev": 1,
    "rise": -39,
    "moto": false,
@@ -37,6 +37,17 @@
    "rise": -38,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "모델 3",
+   "count": 2,
+   "prev": 1,
+   "rise": -25,
+   "moto": false,
+   "why": [
+    "중고차 시세",
+    "리콜"
+   ]
   },
   {
    "name": "토레스",
@@ -79,14 +90,6 @@
    "count": 2,
    "prev": 0,
    "rise": -32,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "코나",
-   "count": 2,
-   "prev": 0,
-   "rise": -33,
    "moto": false,
    "why": []
   }

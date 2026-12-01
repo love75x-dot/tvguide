@@ -1,10 +1,28 @@
 {
- "updated": "2026-12-02T07:10:46.366745+09:00",
+ "updated": "2026-12-02T08:10:54.112270+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 20,
+   "count": 18,
    "items": [
+    {
+     "title": "[단독] 카카오VX 브이엑스몰 해킹 …고객 주문·배송 관련 개인정보 유출",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209887",
+     "t": "2026-12-02T07:58:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "한화생명도 해킹 에 노출…고객·설계사 288명 개인정보 유출",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209395",
+     "t": "2026-12-02T07:58:00+09:00",
+     "by": "tfmedia.co.kr"
+    },
+    {
+     "title": "굿닥 해킹 …5만3,552명 개인정보 유출 , 병원 접수 내역까지",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209886",
+     "t": "2026-12-02T07:54:00+09:00",
+     "by": "dailysecu.com"
+    },
     {
      "title": "저축은행 개인정보 유출 13만건 넘어…전산망 공동 방어 필요성 커져",
      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430957",
@@ -16,67 +34,91 @@
      "link": "https://www.ppss.kr/news/articleView.html?idxno=324224",
      "t": "2026-12-02T01:12:00+09:00",
      "by": "ppss.kr"
-    },
-    {
-     "title": "조성민 엠피솔루션스 대표 \"망고페이 개인정보 유출, 변명의 여지 없는...",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028272",
-     "t": "2026-12-02T00:26:00+09:00",
-     "by": "nbntv.co.kr"
-    },
-    {
-     "title": "한화생명 다이렉트 해킹 …288명 개인정보 유출",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123179",
-     "t": "2026-12-02T00:00:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "개인정보 유출에 불운 겹친 아비즈, 퍼블로그 수습·잉크사자 종료",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028269",
-     "t": "2026-12-01T21:14:00+09:00",
-     "by": "nbntv.co.kr"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 31,
+   "count": 22,
    "items": [
+    {
+     "title": "[단독] 카카오VX 브이엑스몰 해킹 …고객 주문·배송 관련 개인정보 유출",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209887",
+     "t": "2026-12-02T07:58:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "한화생명도 해킹 에 노출…고객·설계사 288명 개인정보 유출",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209395",
+     "t": "2026-12-02T07:58:00+09:00",
+     "by": "tfmedia.co.kr"
+    },
+    {
+     "title": "굿닥 해킹 …5만3,552명 개인정보 유출 , 병원 접수 내역까지",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209886",
+     "t": "2026-12-02T07:54:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "AI 해킹에 AI로 맞선다…AWS 자율 보안 '컨티뉴엄' 신기능 공개",
+     "link": "https://www.yna.co.kr/view/AKR20261202007300017?input=1195m",
+     "t": "2026-12-02T07:51:00+09:00",
+     "by": "yna.co.kr"
+    },
     {
      "title": "금융권 연쇄 해킹 에 '비상'… 금감원, 긴급점검반 가동·보안인력 확충",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3453928",
      "t": "2026-12-02T07:02:00+09:00",
      "by": "newscj.com"
+    }
+   ]
+  },
+  {
+   "name": "엔비디아",
+   "count": 17,
+   "items": [
+    {
+     "title": "러트닉 美 상무, 엔비디아 관련 상원 증언 거부…공화당서도 \"소환장 찬...",
+     "link": "https://www.newspim.com/news/view/20261202000059",
+     "t": "2026-12-02T08:04:00+09:00",
+     "by": "newspim.com"
     },
     {
-     "title": "한은 예금토큰 실거래 내년으로 밀릴 듯…은행권 해킹 여파",
-     "link": "https://www.yna.co.kr/view/AKR20261201183000002?input=1195m",
-     "t": "2026-12-02T06:03:00+09:00",
-     "by": "yna.co.kr"
+     "title": "'젠슨 황 리스크' 지운 700조 승부수…엔비디아, AI 판 자체를 짰다",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=155415",
+     "t": "2026-12-02T08:02:00+09:00",
+     "by": "ziksir.com"
     },
     {
-     "title": "한화생명서도 해킹 사고…고객·설계사 288명 정보 유출",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261202054855WfA",
-     "t": "2026-12-02T05:49:00+09:00",
-     "by": "yonhapnewstv.co.kr"
+     "title": "엔비디아, 경쟁사 세레브라스와 '분리형 AI 추론' 협력 발표",
+     "link": "https://www.etnews.com/20261202000005",
+     "t": "2026-12-02T07:54:00+09:00",
+     "by": "etnews.com"
     },
     {
-     "title": "[Here Law] 일상이 된 해킹 , 일상 되찾는 힘",
-     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230347",
-     "t": "2026-12-02T05:02:00+09:00",
-     "by": "lawtimes.co.kr"
+     "title": "엔비디아, 정부 지분 인수설에 2.7%↑...美국채 10년물 금리 5% 재돌파 [...",
+     "link": "https://www.sedaily.com/article/20121544?ref=naver",
+     "t": "2026-12-02T07:05:00+09:00",
+     "by": "sedaily.com"
     },
     {
-     "title": "샘 올트먼 \"AWS에 GPT6 사이버 제공... AI 해킹 공포 속 한 줄기 빛\"",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01230006645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-02T04:41:00+09:00",
+     "title": "[MUST KNOW5]엔비디아·메타·아마존 같은날 AI 신모델 및 제품 공개…월...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01607206645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-02T07:04:00+09:00",
      "by": "edaily.co.kr"
     }
    ]
   },
   {
    "name": "게임",
-   "count": 21,
+   "count": 20,
    "items": [
+    {
+     "title": "DIY 미니어처 키트 조립 게임 '북 누크' 스팀에 출시",
+     "link": "https://www.gamemeca.com/mv.php?inflow=naver&gid=1784598",
+     "t": "2026-12-02T07:47:00+09:00",
+     "by": "gamemeca.com"
+    },
     {
      "title": "게임 빈자리 채운 신사업…네오위즈의 또 다른 성장축",
      "link": "https://www.newsway.co.kr/news/view?ud=2026120110323184870",
@@ -100,55 +142,31 @@
      "link": "https://www.sedaily.com/article/20121366?ref=naver",
      "t": "2026-12-02T05:01:00+09:00",
      "by": "sedaily.com"
-    },
-    {
-     "title": "“우리가 만든 캐릭터 좀 보세요”… 애니 축제로 몰려간 게임 사들",
-     "link": "https://www.kmib.co.kr/article/20261201502146",
-     "t": "2026-12-02T01:01:00+09:00",
-     "by": "kmib.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "AWS",
-   "count": 18,
-   "items": [
-    {
-     "title": "맷 가먼 CEO \"에이전트는 새 슈퍼 유저\"…GPU 200만개 더 들인다 [AWS 리인...",
-     "link": "https://www.ddaily.co.kr/page/view/2026120202310992834",
-     "t": "2026-12-02T06:43:00+09:00",
-     "by": "ddaily.co.kr"
-    },
-    {
-     "title": "샘 올트먼, AI 다음 무대로 '과학 발견' 꼽았다…\"내년 더 가속\" [AWS 리인...",
-     "link": "https://www.ddaily.co.kr/page/view/2026120204320826139",
-     "t": "2026-12-02T06:43:00+09:00",
-     "by": "ddaily.co.kr"
-    },
-    {
-     "title": "AWS, 프런티어 AI 모델 ‘에르고’ 공개…오픈웨이트 승부수",
-     "link": "https://byline.network/?p=9004111222630007",
-     "t": "2026-12-02T06:34:00+09:00",
-     "by": "byline.network"
-    },
-    {
-     "title": "20년 만에 고객 바꾸는 AWS…\" AI 에이전트가 새 슈퍼유저\"",
-     "link": "https://www.hankyung.com/article/202612023163i",
-     "t": "2026-12-02T06:17:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "오픈 AI ·AWS 한층 밀착… 샘 올트먼 “GPT 보안 특화 모델, 출시 당일 AW...",
-     "link": "https://biz.chosun.com/it-science/ict/2026/12/02/CBVG3BAE45HR5LJRJU2PTRD2S4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-02T05:49:00+09:00",
-     "by": "biz.chosun.com"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 16,
+   "count": 19,
    "items": [
+    {
+     "title": "[핀포인트] [SK하이닉스] 美 반도체 생산 확대 빨간불…대미 투자 전략...",
+     "link": "https://news.dealsitetv.com/articles/179402",
+     "t": "2026-12-02T08:02:00+09:00",
+     "by": "dealsitetv.com"
+    },
+    {
+     "title": "삼성물산, 반도체 '팹'에서 '아파트'까지…스마트건설 기술 확장",
+     "link": "https://www.economytalk.kr/news/articleView.html?idxno=425656",
+     "t": "2026-12-02T08:00:00+09:00",
+     "by": "economytalk.kr"
+    },
+    {
+     "title": "[르포] AI 반도체부터 휴머노이드까지…AWS 리인벤트 현장 가보니",
+     "link": "https://zdnet.co.kr/view/?no=20261202070852",
+     "t": "2026-12-02T07:15:00+09:00",
+     "by": "zdnet.co.kr"
+    },
     {
      "title": "[BS모닝] “ 반도체 가 금리 끌어올린다”…모건스탠리, 한은 최종금리 3...",
      "link": "http://www.segyebiz.com/newsView/20261201519891?OutUrl=naver",
@@ -160,60 +178,42 @@
      "link": "https://www.newstopkorea.com/ko-kr/articles/49350",
      "t": "2026-12-02T07:02:00+09:00",
      "by": "newstopkorea.com"
-    },
-    {
-     "title": "[THE Biz&CEO] 구형 반도체 의 재발견… 조기석 DB하이텍 사장의 역발상",
-     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732454",
-     "t": "2026-12-02T07:00:00+09:00",
-     "by": "the-biz.co.kr"
-    },
-    {
-     "title": "SK에코, 엔지니어링 다시 품었다… 반도체 ㆍAI 인프라 강화 ‘초강수’",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612011000137620381",
-     "t": "2026-12-02T06:22:00+09:00",
-     "by": "dnews.co.kr"
-    },
-    {
-     "title": "日 NGK 인슐레이터즈, AI 반도체 장비 부품 증산 능력 70% 확대",
-     "link": "https://www.g-enews.com/view.php?ud=2026120123493635330c8c1c064d_1",
-     "t": "2026-12-02T06:16:00+09:00",
-     "by": "g-enews.com"
     }
    ]
   },
   {
-   "name": "엔비디아",
-   "count": 13,
+   "name": "AWS",
+   "count": 18,
    "items": [
     {
-     "title": "엔비디아, 정부 지분 인수설에 2.7%↑...美국채 10년물 금리 5% 재돌파 [...",
-     "link": "https://www.sedaily.com/article/20121544?ref=naver",
-     "t": "2026-12-02T07:05:00+09:00",
-     "by": "sedaily.com"
+     "title": "[AWS 리인벤트 2026] AWS와 오픈 AI , 고객사 현장에 엔지니어 함께 보낸다",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=759184",
+     "t": "2026-12-02T08:12:00+09:00",
+     "by": "econovill.com"
     },
     {
-     "title": "[MUST KNOW5]엔비디아·메타·아마존 같은날 AI 신모델 및 제품 공개…월...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01607206645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-02T07:04:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "AWS, 아테나부터 ‘덕DB’ 이식…분석 DB 패러다임 교체",
+     "link": "https://byline.network/?p=9004111222630019",
+     "t": "2026-12-02T08:08:00+09:00",
+     "by": "byline.network"
     },
     {
-     "title": "[ AI 프리즘] \"비싼 만큼 제값 한다\" 엔비디아 vs \"핵심 기둥이 될 것\" 아...",
-     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195570",
-     "t": "2026-12-02T06:40:00+09:00",
-     "by": "wikileaks-kr.org"
+     "title": "AWS, 수학으로 자율 AI 에이전트 통제한다",
+     "link": "https://byline.network/?p=9004111222630025",
+     "t": "2026-12-02T08:08:00+09:00",
+     "by": "byline.network"
     },
     {
-     "title": "[외신 헤드라인] 엔비디아, 차세대 AI모델 공개…中 오픈웨이트 견제",
-     "link": "https://biz.sbs.co.kr/article_hub/20000350182?division=NAVER",
-     "t": "2026-12-02T06:27:00+09:00",
-     "by": "biz.sbs.co.kr"
+     "title": "‘AWS 컨텍스트’ 출시 …클라우드 3사 맥락 전쟁 본격화",
+     "link": "https://byline.network/?p=9004111222630013",
+     "t": "2026-12-02T08:06:00+09:00",
+     "by": "byline.network"
     },
     {
-     "title": "밀수 엔비디아 칩 적발 후 美 ‘3중 봉쇄’ 가동… 中 AI 업계 ‘연산력...",
-     "link": "https://www.g-enews.com/view.php?ud=2026120123401178270c8c1c064d_1",
-     "t": "2026-12-02T06:06:00+09:00",
-     "by": "g-enews.com"
+     "title": "AI 해킹에 AI로 맞선다…AWS 자율 보안 '컨티뉴엄' 신기능 공개",
+     "link": "https://www.yna.co.kr/view/AKR20261202007300017?input=1195m",
+     "t": "2026-12-02T07:51:00+09:00",
+     "by": "yna.co.kr"
     }
    ]
   }

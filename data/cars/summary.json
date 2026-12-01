@@ -1,9 +1,17 @@
 {
- "updated": "2026-12-01T11:08:40.440398+09:00",
+ "updated": "2026-12-01T12:08:44.780309+09:00",
  "hot": [
   {
+   "name": "렉스턴",
+   "count": 6,
+   "prev": 1,
+   "rise": -8,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "모델 3",
-   "count": 3,
+   "count": 4,
    "prev": 1,
    "rise": 15,
    "moto": false,
@@ -13,32 +21,30 @@
    ]
   },
   {
-   "name": "렉스턴",
-   "count": 3,
+   "name": "싼타페",
+   "count": 2,
    "prev": 1,
-   "rise": -8,
+   "rise": 5,
    "moto": false,
    "why": []
   },
   {
-   "name": "사이버트럭",
-   "count": 3,
-   "prev": 0,
-   "rise": 12,
+   "name": "그랑 콜레오스",
+   "count": 2,
+   "prev": 1,
+   "rise": -9,
    "moto": false,
    "why": [
-    "중고차 시세"
+    "가격 인하"
    ]
   },
   {
-   "name": "아반떼",
-   "count": 3,
-   "prev": 0,
-   "rise": 0,
+   "name": "EV3",
+   "count": 2,
+   "prev": 1,
+   "rise": 3,
    "moto": false,
-   "why": [
-    "중고차 시세"
-   ]
+   "why": []
   },
   {
    "name": "트랙스",
@@ -65,28 +71,24 @@
    "why": []
   },
   {
-   "name": "GLC",
+   "name": "사이버트럭",
    "count": 2,
-   "prev": 8,
+   "prev": 0,
    "rise": 12,
    "moto": false,
-   "why": []
+   "why": [
+    "중고차 시세"
+   ]
   },
   {
-   "name": "쏘나타",
-   "count": 2,
-   "prev": 1,
-   "rise": 5,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "코나",
+   "name": "아반떼",
    "count": 2,
    "prev": 0,
    "rise": 0,
    "moto": false,
-   "why": []
+   "why": [
+    "중고차 시세"
+   ]
   }
  ],
  "calendar": [
@@ -115,11 +117,11 @@
    "moto": false
   },
   {
-   "name": "셀토스",
-   "status": "out",
-   "date": "2026-12-01",
-   "title": "기아 2세대 셀토스 하이브리드 스페인 출시 …연비 23% 개선·V2L 첫 탑재",
-   "link": "https://www.g-enews.com/view.php?ud=2026120104445395802bd56fbc3c_1",
+   "name": "렉스턴",
+   "status": "tbd",
+   "date": null,
+   "title": "KGM, 내년 신차 '렉스턴 PHEV' 외장 공개",
+   "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430769",
    "moto": false
   }
  ]

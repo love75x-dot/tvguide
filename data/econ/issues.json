@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-01T11:08:40.440398+09:00",
+ "updated": "2026-12-01T12:08:44.780309+09:00",
  "all": [
   {
    "name": "경기남부광역철도",
    "count": 20,
    "pinned": true,
    "items": [
+    {
+     "title": "[기자수첩] 평택 아파트 '10억 시대'… 경기남부 부동산, 평균의 함정에...",
+     "link": "https://www.news2day.co.kr/article/20261201500097",
+     "t": "2026-12-01T11:24:00+09:00",
+     "by": "news2day.co.kr"
+    },
     {
      "title": "용인시, 국가산단 조성 공사 철도 망 구축으로 시민 불편 최소화",
      "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042686",
@@ -29,18 +35,120 @@
      "link": "https://www.thereport.co.kr/news/articleView.html?idxno=93881",
      "t": "2026-12-01T05:32:00+09:00",
      "by": "thereport.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "금리",
+   "count": 30,
+   "items": [
+    {
+     "title": "NH농협은행, 주담대·전세대출 금리 최대 0.35%p↓…3일부터 적용",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7196555",
+     "t": "2026-12-01T12:04:00+09:00",
+     "by": "weekly.hankooki.com"
     },
     {
-     "title": "오산시, 두 철도 연장 국가계획 반영 건의…GTX-C는 국비 추진 요청",
-     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=723964",
-     "t": "2026-11-30T23:47:00+09:00",
-     "by": "newstown.co.kr"
+     "title": "李대통령 \" 금리 조정 불가피…국민 생활비 부담은 덜어야\"",
+     "link": "https://www.pressian.com/pages/articles/2026120110493989153?utm_source=naver&utm_medium=search",
+     "t": "2026-12-01T12:02:00+09:00",
+     "by": "pressian.com"
+    },
+    {
+     "title": "모건스탠리 \"한은 최종 금리 3.75%까지 갈 것\"⋯기존 3.5% 전망서 상향",
+     "link": "https://www.etoday.co.kr/news/view/2655235",
+     "t": "2026-12-01T12:02:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "이 대통령 \" 금리 조정 불가피\" 생활비 부담 완화 주문",
+     "link": "https://www.hankookilbo.com/news/article/A2026120110270002080?did=NA",
+     "t": "2026-12-01T11:57:00+09:00",
+     "by": "hankookilbo.com"
+    },
+    {
+     "title": "은행권 예금 금리 줄인상…농협銀, 주담대 금리 인하",
+     "link": "https://www.kukinews.com/article/view/kuk202612010085",
+     "t": "2026-12-01T11:50:00+09:00",
+     "by": "kukinews.com"
+    }
+   ]
+  },
+  {
+   "name": "코스피",
+   "count": 26,
+   "items": [
+    {
+     "title": "하나증권 \"내년 기업이익 전망치 20% 깎아도 코스피 상단 8500\"",
+     "link": "https://www.hankyung.com/article/2026120115616",
+     "t": "2026-12-01T12:05:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "[현장] 황승택 하나證 센터장 \"내년 성장 꺾여도 코스피 상단 8500\"",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733579",
+     "t": "2026-12-01T12:04:00+09:00",
+     "by": "ebn.co.kr"
+    },
+    {
+     "title": "[오전시황] 코스피 , 코스닥 동시에 올라…상한가는 11개 종",
+     "link": "https://www.junggi.co.kr/news/articleView.html?idxno=38722",
+     "t": "2026-12-01T12:04:00+09:00",
+     "by": "junggi.co.kr"
+    },
+    {
+     "title": "외국인 매수세에 코스피 상승세...5,300선 돌파",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612011203514115",
+     "t": "2026-12-01T12:03:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "코스피 , 반도체 투톱 훈풍에 5370선…SK하이닉스 130만원 돌파(종합)",
+     "link": "https://www.newsis.com/view/NISX20261201_0003890500",
+     "t": "2026-12-01T11:50:00+09:00",
+     "by": "newsis.com"
+    }
+   ]
+  },
+  {
+   "name": "환율",
+   "count": 21,
+   "items": [
+    {
+     "title": "시장 통제 강화하고 임금 20배 올린 北…3년 새 환율 7배 뛰었다",
+     "link": "https://www.hankookilbo.com/news/article/A2026120109540005391?did=NA",
+     "t": "2026-12-01T12:06:00+09:00",
+     "by": "hankookilbo.com"
+    },
+    {
+     "title": "북한 쌀값 5배·환율 7배…\"임금 인상 여파\"",
+     "link": "https://www.asiatime.co.kr/article/20261201500174",
+     "t": "2026-12-01T12:02:00+09:00",
+     "by": "asiatime.co.kr"
+    },
+    {
+     "title": "북한 쌀값 3년 새 5.4배·달러 환율 7.1배 급등…경제 불안 커져",
+     "link": "https://www.donga.com/news/Politics/article/all/20261201/135121106/1",
+     "t": "2026-12-01T12:02:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "북한 쌀값 3년 새 5.5배·환율 7.1배...임금·가격체계 개편 여파",
+     "link": "http://www.metroseoul.co.kr/article/20261201500136",
+     "t": "2026-12-01T12:02:00+09:00",
+     "by": "metroseoul.co.kr"
+    },
+    {
+     "title": "北 쌀값 3년 새 5.5배·환율 7.1배…대규모 임금 인상에 물가 급등",
+     "link": "https://www.ajunews.com/view/20261201105426523",
+     "t": "2026-12-01T12:02:00+09:00",
+     "by": "ajunews.com"
     }
    ]
   },
   {
    "name": "글로벌 허브",
-   "count": 18,
+   "count": 8,
    "items": [
     {
      "title": "고양시, 매머드급 글로벌 AI 허브 유치위 발족···홍영표·홍남기·유...",
@@ -75,182 +183,74 @@
    ]
   },
   {
-   "name": "금리",
-   "count": 33,
+   "name": "아파트",
+   "count": 14,
    "items": [
     {
-     "title": "우리은행, 예·적금 기본 금리 최대 0.25%p 상향 조정",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430778",
-     "t": "2026-12-01T11:08:00+09:00",
-     "by": "daily.hankooki.com"
-    },
-    {
-     "title": "李대통령 \"물가안정 위한 금리 조정 불가피…국민 생활비 부담 덜어야\"",
-     "link": "https://www.mt.co.kr/politics/2026/12/01/2026120110452028072",
-     "t": "2026-12-01T11:06:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "이재명 대통령 \"한은 금리 인상 부정적 파장 최소화해야…경제지표·체...",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=305206",
-     "t": "2026-12-01T11:04:00+09:00",
-     "by": "widedaily.com"
-    },
-    {
-     "title": "NH농협은행, 주담대 금리 최대 0.35%p 인하…3일부터 적용",
-     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82200",
-     "t": "2026-12-01T11:04:00+09:00",
-     "by": "issuenbiz.com"
-    },
-    {
-     "title": "농협銀, 주담대 금리 0.35%P 인하…신용대 0.1%P↓",
-     "link": "https://www.mt.co.kr/finance/2026/12/01/2026120110550968127",
-     "t": "2026-12-01T11:04:00+09:00",
-     "by": "mt.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "코스피",
-   "count": 24,
-   "items": [
-    {
-     "title": "황승택 센터장 \"내년 코스피 상단 8500포인트…방어·성장 함께 담아야...",
-     "link": "https://view.asiae.co.kr/article/2026120111041225083",
-     "t": "2026-12-01T11:04:00+09:00",
+     "title": "수도권 아파트 39세대 당첨된 청약통장 불법 거래…118명 검거",
+     "link": "https://view.asiae.co.kr/article/2026120111322371530",
+     "t": "2026-12-01T12:04:00+09:00",
      "by": "view.asiae.co.kr"
     },
     {
-     "title": "외국인 자금 복귀에 활기 도는 코스피 증안펀드 집행 기대…삼성전자 1...",
-     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=366845",
-     "t": "2026-12-01T11:02:00+09:00",
-     "by": "smedaily.co.kr"
+     "title": "군인·다자녀 청약통장 사들인 브로커…20억 반포 아파트까지 부정 당첨",
+     "link": "https://www.seoul.co.kr/news/society/2026/12/01/20261201500123?wlog_tag3=naver",
+     "t": "2026-12-01T12:04:00+09:00",
+     "by": "seoul.co.kr"
     },
     {
-     "title": "코스피 , 4거래일 연속 상승 개장...코스닥 상승 전환",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612011100411353",
-     "t": "2026-12-01T11:00:00+09:00",
-     "by": "ytn.co.kr"
+     "title": "수도권 아파트 39채 부정당첨…군인·다자녀 청약통장 노린 브로커 일당...",
+     "link": "https://www.hankyung.com/article/202612011511i",
+     "t": "2026-12-01T12:03:00+09:00",
+     "by": "hankyung.com"
     },
     {
-     "title": "[11월 결산·12월 전망] 코스피 급락 속 코스닥 상승...증안펀드, 연말 ...",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509929",
-     "t": "2026-12-01T10:52:00+09:00",
-     "by": "pinpointnews.co.kr"
+     "title": "\"아파트만 짓다간 고사한다\"…'자족용지' 사수 나선 경기도 지자체들",
+     "link": "https://www.mt.co.kr/policy/2026/12/01/2026120111025363937",
+     "t": "2026-12-01T12:02:00+09:00",
+     "by": "mt.co.kr"
     },
     {
-     "title": "[오늘증시] 코스피 , 12월 첫발은 '상승'…외인 '사자' 모드",
-     "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=820567",
-     "t": "2026-12-01T10:52:00+09:00",
-     "by": "startuptoday.co.kr"
+     "title": "청약통장 사들여 반포 아파트 등 39채 당첨... 사기꾼들 검거",
+     "link": "https://www.chosun.com/national/national_general/2026/12/01/ADONWSJ2LBET5MW6EI2LKSUQDA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-01T12:02:00+09:00",
+     "by": "chosun.com"
     }
    ]
   },
   {
-   "name": "토스뱅크 퇴직연금",
-   "count": 9,
+   "name": "부동산",
+   "count": 14,
    "items": [
     {
-     "title": "토스뱅크, 퇴직연금 정기예금 공급 개시… 최고 연 3.75%",
-     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/01/2026120180053.html",
-     "t": "2026-12-01T11:00:00+09:00",
-     "by": "digitalchosun.dizzo.com"
+     "title": "오세훈 “정부, 실거주 집착 버리지 못해… 부동산 지옥으로 국민 내몰...",
+     "link": "https://www.dt.co.kr/article/12098218?ref=naver",
+     "t": "2026-12-01T11:57:00+09:00",
+     "by": "dt.co.kr"
     },
     {
-     "title": "토스뱅크, 퇴직연금 정기예금 공급…최고 연 3.75%",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123095",
-     "t": "2026-12-01T11:00:00+09:00",
-     "by": "4th.kr"
+     "title": "국토부, 대학가 부동산 위법 의심 광고 227건 적발…허위·부당 광고 172...",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=324001",
+     "t": "2026-12-01T11:46:00+09:00",
+     "by": "ppss.kr"
     },
     {
-     "title": "토스뱅크, 퇴직연금 시장에 정기예금 상품 공급",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=142263",
-     "t": "2026-12-01T10:56:00+09:00",
-     "by": "popcornnews.net"
-    },
-    {
-     "title": "토스뱅크, 퇴직연금 정기예금 공급…1년 만기 금리 연 3.75%",
-     "link": "https://www.news1.kr/finance/bank/6371659",
-     "t": "2026-12-01T10:54:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "토스뱅크, 퇴직연금 정기예금 공급…1년 만기 연 3.75%",
-     "link": "https://biz.heraldcorp.com/article/10954903?ref=naver",
-     "t": "2026-12-01T10:01:00+09:00",
-     "by": "biz.heraldcorp.com"
-    }
-   ]
-  },
-  {
-   "name": "증안펀드",
-   "count": 13,
-   "items": [
-    {
-     "title": "[마켓H] 실탄 20조대로 늘리는 증안펀드…'40조·100조론'까지 고개",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888981",
-     "t": "2026-12-01T11:06:00+09:00",
-     "by": "hansbiz.co.kr"
-    },
-    {
-     "title": "[사설] 증안펀드, 유동성 가뭄 해갈 효과…체질 개선이 근본책",
-     "link": "https://biz.heraldcorp.com/article/10955048?ref=naver",
-     "t": "2026-12-01T11:03:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "외국인 자금 복귀에 활기 도는 코스피 증안펀드 집행 기대…삼성전자 1...",
-     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=366845",
-     "t": "2026-12-01T11:02:00+09:00",
-     "by": "smedaily.co.kr"
-    },
-    {
-     "title": "20조 증안펀드 거론되지만…코스닥 시총 37%는 '사각지대'",
-     "link": "https://news.tf.co.kr/read/economy/2395384.htm",
-     "t": "2026-12-01T10:59:00+09:00",
+     "title": "오세훈, 부동산 세제 개편 안 비판…\"1주택자 노후 사다리 걷어차\"",
+     "link": "https://news.tf.co.kr/read/life/2395427.htm",
+     "t": "2026-12-01T11:32:00+09:00",
      "by": "tf.co.kr"
     },
     {
-     "title": "[11월 결산·12월 전망] 코스피 급락 속 코스닥 상승...증안펀드, 연말 ...",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509929",
-     "t": "2026-12-01T10:52:00+09:00",
-     "by": "pinpointnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "펀드 매수",
-   "count": 8,
-   "items": [
-    {
-     "title": "대신증권, IRP 고배당·주주환원 펀드 매수 이벤트 실시",
-     "link": "https://thetracker.co.kr/View.aspx?No=4337270",
-     "t": "2026-12-01T10:27:00+09:00",
-     "by": "thetracker.co.kr"
+     "title": "[기자수첩] 평택 아파트 '10억 시대'…경기남부 부동산, 평균의 함정에...",
+     "link": "https://www.news2day.co.kr/article/20261201500097",
+     "t": "2026-12-01T11:24:00+09:00",
+     "by": "news2day.co.kr"
     },
     {
-     "title": "대신증권, 퇴직연금에도 주주환원 투자…IRP 펀드 매수 이벤트 진행",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215201",
-     "t": "2026-12-01T10:08:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "대신증권, IRP 펀드 매수 이벤트 진행…순매수 따라 최대 3만원 지급",
-     "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6049",
-     "t": "2026-12-01T10:04:00+09:00",
-     "by": "newsmap.co.kr"
-    },
-    {
-     "title": "대신증권, IRP 고객 대상 펀드 매수 이벤트…최대 3만원 지원",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=219104",
-     "t": "2026-12-01T09:54:00+09:00",
-     "by": "srtimes.kr"
-    },
-    {
-     "title": "대신증권, IRP 고배당·주주환원 펀드 매수 이벤트",
-     "link": "https://www.etnews.com/20261201000091",
-     "t": "2026-12-01T09:53:00+09:00",
-     "by": "etnews.com"
+     "title": "오세훈, 부동산 세제 개편 에 \"정부 실거주 집착, 부동산 지옥으로 내몰아...",
+     "link": "https://news.cpbc.co.kr/article/1177361?division=NAVER",
+     "t": "2026-12-01T11:20:00+09:00",
+     "by": "cpbc.co.kr"
     }
    ]
   }

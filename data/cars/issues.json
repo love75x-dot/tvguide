@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-02T02:08:50.775463+09:00",
+ "updated": "2026-12-02T03:08:37.292442+09:00",
  "car": [
   {
    "name": "현대차",
    "count": 86,
    "items": [
+    {
+     "title": "현대차, '재무통' 이승조 대표 선임…원가·수익성 관리 강화",
+     "link": "https://www.g-enews.com/view.php?ud=20261202024211955112616b072_1",
+     "t": "2026-12-02T02:44:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "EU, 중국차 겨냥한 '유럽산' 규제…현대차·기아·도요타도 타격 위험",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261202010000567",
+     "t": "2026-12-02T02:12:00+09:00",
+     "by": "asiatoday.co.kr"
+    },
     {
      "title": "‘재무통’ 대표 내세운 현대차, 원가절감 시동",
      "link": "https://www.donga.com/news/Economy/article/all/20261201/135124402/2",
@@ -22,18 +34,6 @@
      "link": "https://jtv.co.kr/news/article.php?id=72410",
      "t": "2026-12-01T21:30:00+09:00",
      "by": "jtv.co.kr"
-    },
-    {
-     "title": "현대차 11월 판매 5.9% ↓‥국내·외 동반 하락",
-     "link": "https://www.usmbc.co.kr/NewsArticle/876454",
-     "t": "2026-12-01T21:10:00+09:00",
-     "by": "usmbc.co.kr"
-    },
-    {
-     "title": "현대차, 11월 33만1494대 판매..전년比 5.9%↓",
-     "link": "http://www.breaknews.com/1255805",
-     "t": "2026-12-01T20:56:00+09:00",
-     "by": "breaknews.com"
     }
    ]
   },
@@ -111,7 +111,7 @@
   },
   {
    "name": "자율주행",
-   "count": 28,
+   "count": 27,
    "items": [
     {
      "title": "미래로 달리는 자율주행 차, 안전벨트는 채웠나",
@@ -183,7 +183,7 @@
   },
   {
    "name": "로봇",
-   "count": 22,
+   "count": 21,
    "items": [
     {
      "title": "로봇이 ‘발레파킹’… 주차 공간·시간 확 줄여",
@@ -221,8 +221,14 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 19,
+   "count": 20,
    "items": [
+    {
+     "title": "전국 94개 지역 오토바이 순례… 중독 예방 나서",
+     "link": "https://www.kmib.co.kr/article/20261201502108",
+     "t": "2026-12-02T03:07:00+09:00",
+     "by": "kmib.co.kr"
+    },
     {
      "title": "군산서 신호위반 1t 트럭· 오토바이 충돌…30대 오토바이 운전자 숨져",
      "link": "https://www.fnnews.com/news/202612012251023211",
@@ -246,12 +252,6 @@
      "link": "https://jtv.co.kr/news/article.php?id=72415",
      "t": "2026-12-01T21:30:00+09:00",
      "by": "jtv.co.kr"
-    },
-    {
-     "title": "군산서 신호위반 트럭· 오토바이 충돌…30대 오토바이 운전자 숨져",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769289",
-     "t": "2026-12-01T21:26:00+09:00",
-     "by": "gukjenews.com"
     }
    ]
   }

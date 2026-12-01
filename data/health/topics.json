@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:08:50.775463+09:00",
+ "updated": "2026-12-02T03:08:37.292442+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -206,11 +206,18 @@
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 9,
+   "count": 10,
    "angles": [
+    "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "감기와 비슷해 놓치기 쉬운 RSV…영아 호흡곤란·수유량 변화 주의?",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215285",
+     "t": "2026-12-02T02:20:00+09:00",
+     "by": "thefirstmedia.net"
+    },
     {
      "title": "\" 감기 인 줄 알았는데\"… 손주에게서 옮는 RSV, 어르신도 안심 못 한다",
      "link": "https://www.fnnews.com/news/202612011659034192",
@@ -234,12 +241,6 @@
      "link": "https://www.medipana.com/news/articleView.html?idxno=423060",
      "t": "2026-12-01T14:56:00+09:00",
      "by": "medipana.com"
-    },
-    {
-     "title": "이기찬 노래로 감기 예방 알린다…질병청 캠페인 추진",
-     "link": "https://www.etoday.co.kr/news/view/2655178",
-     "t": "2026-12-01T10:46:00+09:00",
-     "by": "etoday.co.kr"
     }
    ]
   },

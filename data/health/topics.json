@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-01T20:10:51.496355+09:00",
+ "updated": "2026-12-01T21:08:44.807190+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 49,
+   "count": 47,
    "angles": [
     "부작용",
     "에 좋은",
     "효능"
    ],
    "items": [
+    {
+     "title": "‘어른왕자’ 이경규, 혈당 잊고 ‘1일 6면’ 선언…첫 방송부터 터진 ...",
+     "link": "https://www.wikitree.co.kr/articles/1179502",
+     "t": "2026-12-01T20:30:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "HK이노엔, 연속 혈당 측정기 '덱스콤 G7' 국내 공급 전담",
      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200365",
@@ -34,12 +40,6 @@
      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141223",
      "t": "2026-12-01T16:56:00+09:00",
      "by": "e-science.co.kr"
-    },
-    {
-     "title": "HK이노엔, 카카오헬스케어와 손잡고 연속 혈당 측정기 '덱스콤 G7' 국내 판...",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453405",
-     "t": "2026-12-01T16:52:00+09:00",
-     "by": "businesspost.co.kr"
     }
    ]
   },
@@ -52,6 +52,12 @@
     "부작용"
    ],
    "items": [
+    {
+     "title": "‘콜록콜록’ 독감 이어 RSV 기승…입원 환자 3주 새 2.3배",
+     "link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/01/KFU7ALIJCNHWTIOPH4WOHQC3VU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-01T20:27:00+09:00",
+     "by": "biz.chosun.com"
+    },
     {
      "title": "감기· 독감 유행철…한의학이 보는 겨울철 건강 관리",
      "link": "http://www.bokuennews.com/news/article.html?no=288026",
@@ -75,12 +81,6 @@
      "link": "https://www.pennmike.com/news/articleView.html?idxno=133224",
      "t": "2026-12-01T12:44:00+09:00",
      "by": "pennmike.com"
-    },
-    {
-     "title": "독감 에 코로나19까지?⋯“18세 미만, 동시 감염 가능성 약 2배”",
-     "link": "https://kormedi.com/?p=2916028",
-     "t": "2026-12-01T11:10:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -208,7 +208,7 @@
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 12,
+   "count": 10,
    "angles": [
     "에 좋은"
    ],
@@ -368,7 +368,7 @@
   {
    "name": "비염",
    "kind": "질환·증상",
-   "count": 7,
+   "count": 6,
    "angles": [
     "효능"
    ],
@@ -665,40 +665,6 @@
    ]
   },
   {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "운동 후 사우나 15분씩 8주⋯나쁜 콜레스테롤 더 줄었다",
-     "link": "https://kormedi.com/?p=2915983",
-     "t": "2026-12-01T11:04:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "아토피·류마티스 경구 치료제, 투약 초기 콜레스테롤 관리해야",
-     "link": "https://www.segye.com/newsView/20261129506067?OutUrl=naver",
-     "t": "2026-11-29T13:16:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "“콜레스테롤 수치 뚝” 한고은이 ‘껍질째 갈아 마신다’는 과일",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112701489.html",
-     "t": "2026-11-29T05:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "“한국인 매일 먹는 ‘이것’, 살 빠지고 콜레스테롤 뚝”…英기자 극찬...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/11/26/20261126500243?wlog_tag3=naver",
-     "t": "2026-11-28T20:42:00+09:00",
-     "by": "seoul.co.kr"
-    }
-   ]
-  },
-  {
    "name": "유산균",
    "kind": "영양제",
    "count": 3,
@@ -749,6 +715,34 @@
      "link": "http://www.popcornnews.net/news/articleView.html?idxno=142214",
      "t": "2026-12-01T09:18:00+09:00",
      "by": "popcornnews.net"
+    }
+   ]
+  },
+  {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "운동 후 사우나 15분씩 8주⋯나쁜 콜레스테롤 더 줄었다",
+     "link": "https://kormedi.com/?p=2915983",
+     "t": "2026-12-01T11:04:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "아토피·류마티스 경구 치료제, 투약 초기 콜레스테롤 관리해야",
+     "link": "https://www.segye.com/newsView/20261129506067?OutUrl=naver",
+     "t": "2026-11-29T13:16:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "“콜레스테롤 수치 뚝” 한고은이 ‘껍질째 갈아 마신다’는 과일",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112701489.html",
+     "t": "2026-11-29T05:01:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   },

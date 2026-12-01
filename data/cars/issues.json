@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T03:08:37.292442+09:00",
+ "updated": "2026-12-02T04:10:47.731280+09:00",
  "car": [
   {
    "name": "현대차",
@@ -39,8 +39,14 @@
   },
   {
    "name": "전기차",
-   "count": 39,
+   "count": 40,
    "items": [
+    {
+     "title": "샤오펑, 전기차 수익 부진 뚫으려 내년 1월 휴머노이드 로봇 아이언 양...",
+     "link": "https://www.g-enews.com/view.php?ud=2026120122440943522bd56fbc3c_1",
+     "t": "2026-12-02T04:06:00+09:00",
+     "by": "g-enews.com"
+    },
     {
      "title": "샤오미 YU7 GT 내년 1월 2만 위안 올린다…가격 내리는 중국 전기차 시장...",
      "link": "https://www.wikitree.co.kr/articles/1179530",
@@ -64,12 +70,6 @@
      "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55422",
      "t": "2026-12-01T21:18:00+09:00",
      "by": "koreareport.co.kr"
-    },
-    {
-     "title": "출고가 1,000만 원 차 팔아 736만 원 적자…베트남 전기차 빈패스트의 역...",
-     "link": "https://www.insight.co.kr/news/584335",
-     "t": "2026-12-01T21:16:00+09:00",
-     "by": "insight.co.kr"
     }
    ]
   },
@@ -104,42 +104,6 @@
     {
      "title": "[美·EU 이중장벽] 반도체 265% 뛸 때 승용차 2.8%↓…K자형 격차 수출 1...",
      "link": "https://www.ajunews.com/view/20261201140957143",
-     "t": "2026-12-01T18:02:00+09:00",
-     "by": "ajunews.com"
-    }
-   ]
-  },
-  {
-   "name": "자율주행",
-   "count": 27,
-   "items": [
-    {
-     "title": "미래로 달리는 자율주행 차, 안전벨트는 채웠나",
-     "link": "http://www.gjdream.com/news/articleView.html?idxno=674813",
-     "t": "2026-12-02T00:00:00+09:00",
-     "by": "gjdream.com"
-    },
-    {
-     "title": "인천공항, 화물운송에 자율주행 도입…2027년 시범운영 추진",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065618625163232",
-     "t": "2026-12-01T22:12:00+09:00",
-     "by": "megaeconomy.co.kr"
-    },
-    {
-     "title": "인천공항 내년부터 자율주행 화물견인차 운행한다 …업무협약 체결",
-     "link": "https://ic.newdaily.co.kr/site/data/html/2026/12/01/2026120150402.html",
-     "t": "2026-12-01T20:52:00+09:00",
-     "by": "ic.newdaily.co.kr"
-    },
-    {
-     "title": "운전대 뗀 테슬라…벤츠도 자율주행 앞뒀는데, 한국은",
-     "link": "https://news.jtbc.co.kr/article/NB12330777?influxDiv=NAVER",
-     "t": "2026-12-01T20:13:00+09:00",
-     "by": "jtbc.co.kr"
-    },
-    {
-     "title": "車 자율주행 기술 경쟁 뜨거운데…부품사 수익성 확보는 '도돌이표'",
-     "link": "https://www.ajunews.com/view/20261201152014464",
      "t": "2026-12-01T18:02:00+09:00",
      "by": "ajunews.com"
     }
@@ -182,9 +146,51 @@
    ]
   },
   {
+   "name": "자율주행",
+   "count": 25,
+   "items": [
+    {
+     "title": "미래로 달리는 자율주행 차, 안전벨트는 채웠나",
+     "link": "http://www.gjdream.com/news/articleView.html?idxno=674813",
+     "t": "2026-12-02T00:00:00+09:00",
+     "by": "gjdream.com"
+    },
+    {
+     "title": "인천공항, 화물운송에 자율주행 도입…2027년 시범운영 추진",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065618625163232",
+     "t": "2026-12-01T22:12:00+09:00",
+     "by": "megaeconomy.co.kr"
+    },
+    {
+     "title": "인천공항 내년부터 자율주행 화물견인차 운행한다 …업무협약 체결",
+     "link": "https://ic.newdaily.co.kr/site/data/html/2026/12/01/2026120150402.html",
+     "t": "2026-12-01T20:52:00+09:00",
+     "by": "ic.newdaily.co.kr"
+    },
+    {
+     "title": "운전대 뗀 테슬라…벤츠도 자율주행 앞뒀는데, 한국은",
+     "link": "https://news.jtbc.co.kr/article/NB12330777?influxDiv=NAVER",
+     "t": "2026-12-01T20:13:00+09:00",
+     "by": "jtbc.co.kr"
+    },
+    {
+     "title": "車 자율주행 기술 경쟁 뜨거운데…부품사 수익성 확보는 '도돌이표'",
+     "link": "https://www.ajunews.com/view/20261201152014464",
+     "t": "2026-12-01T18:02:00+09:00",
+     "by": "ajunews.com"
+    }
+   ]
+  },
+  {
    "name": "로봇",
    "count": 21,
    "items": [
+    {
+     "title": "샤오펑, 전기차 수익 부진 뚫으려 내년 1월 휴머노이드 로봇 아이언 양...",
+     "link": "https://www.g-enews.com/view.php?ud=2026120122440943522bd56fbc3c_1",
+     "t": "2026-12-02T04:06:00+09:00",
+     "by": "g-enews.com"
+    },
     {
      "title": "로봇이 ‘발레파킹’… 주차 공간·시간 확 줄여",
      "link": "https://www.chosun.com/economy/auto/2026/12/02/ZSLQMHJWCNBGHPKCKEIPUKDXK4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
@@ -208,12 +214,6 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=04710086645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-01T20:58:00+09:00",
      "by": "edaily.co.kr"
-    },
-    {
-     "title": "AI 로봇이 바꾸는 주거의 미래…신성델타테크 ‘레미’, LH AI 모듈러 홈...",
-     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/01/2026120180208.html",
-     "t": "2026-12-01T19:06:00+09:00",
-     "by": "digitalchosun.dizzo.com"
     }
    ]
   }
@@ -252,6 +252,30 @@
      "link": "https://jtv.co.kr/news/article.php?id=72415",
      "t": "2026-12-01T21:30:00+09:00",
      "by": "jtv.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "쿠팡이츠서비스",
+   "count": 3,
+   "items": [
+    {
+     "title": "한국도로교통공단, 쿠팡이츠서비스와 배달종사자 이륜차 사고 예방 교육",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=730234",
+     "t": "2026-12-02T04:10:00+09:00",
+     "by": "cstimes.com"
+    },
+    {
+     "title": "도로교통공단, 쿠팡이츠서비스와 이륜차 안전교육 진행",
+     "link": "http://autotimes.co.kr/detail.php?number=690199&thread=27",
+     "t": "2026-12-01T15:46:00+09:00",
+     "by": "autotimes.co.kr"
+    },
+    {
+     "title": "한국도로교통공단·쿠팡이츠서비스, '배달종사자 이륜차 안전교육' 통해...",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=153871",
+     "t": "2026-12-01T15:12:00+09:00",
+     "by": "bizwnews.com"
     }
    ]
   }

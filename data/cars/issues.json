@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-01T23:08:37.537865+09:00",
+ "updated": "2026-12-02T00:11:07.171510+09:00",
  "car": [
   {
    "name": "현대차",
    "count": 87,
    "items": [
+    {
+     "title": "현대차 11월 판매량 전년대비 5.9% 감소",
+     "link": "https://www.joongang.co.kr/article/25483720",
+     "t": "2026-12-02T00:02:00+09:00",
+     "by": "joongang.co.kr"
+    },
     {
      "title": "국민성장펀드, 현대차 새만금 AI 2조 2천억 지원 승인",
      "link": "https://jtv.co.kr/news/article.php?id=72410",
@@ -28,19 +34,19 @@
      "link": "http://www.srtimes.kr/news/articleView.html?idxno=219198",
      "t": "2026-12-01T20:18:00+09:00",
      "by": "srtimes.kr"
-    },
-    {
-     "title": "中 전기차 막으려던 EU…현대차·도요타에 불똥",
-     "link": "https://www.hankyung.com/article/202612012891i",
-     "t": "2026-12-01T20:02:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 38,
+   "count": 37,
    "items": [
+    {
+     "title": "현대 차그룹 \"전기차 충전시작 인증 2초면 끝\"",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074130",
+     "t": "2026-12-02T00:04:00+09:00",
+     "by": "ksilbo.co.kr"
+    },
     {
      "title": "현대 차그룹, 전기차 충전시작 속도개선 기술 국내 충전기 3사에 확대",
      "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55422",
@@ -64,12 +70,6 @@
      "link": "https://www.hankyung.com/article/202612012891i",
      "t": "2026-12-01T20:02:00+09:00",
      "by": "hankyung.com"
-    },
-    {
-     "title": "[이슈] 완성차 내수 부진 속 전기차 생산 지원…K- 자동차 돌파구 될까",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368297",
-     "t": "2026-12-01T19:48:00+09:00",
-     "by": "sisafocus.co.kr"
     }
    ]
   },
@@ -111,8 +111,14 @@
   },
   {
    "name": "자율주행",
-   "count": 28,
+   "count": 29,
    "items": [
+    {
+     "title": "미래로 달리는 자율주행 차, 안전벨트는 채웠나",
+     "link": "http://www.gjdream.com/news/articleView.html?idxno=674813",
+     "t": "2026-12-02T00:00:00+09:00",
+     "by": "gjdream.com"
+    },
     {
      "title": "인천공항, 화물운송에 자율주행 도입…2027년 시범운영 추진",
      "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065618625163232",
@@ -136,12 +142,6 @@
      "link": "https://www.ajunews.com/view/20261201152014464",
      "t": "2026-12-01T18:02:00+09:00",
      "by": "ajunews.com"
-    },
-    {
-     "title": "자율주행 실증 넘어 상용화로…법제처, 현장 규제 개선 추진",
-     "link": "https://biz.sbs.co.kr/article_hub/20000350121?division=NAVER",
-     "t": "2026-12-01T17:29:00+09:00",
-     "by": "biz.sbs.co.kr"
     }
    ]
   },
@@ -183,7 +183,7 @@
   },
   {
    "name": "로봇",
-   "count": 21,
+   "count": 20,
    "items": [
     {
      "title": "코셀로, CES 2027서 산업현장 무인 점검용 사륜사족 로봇·점검·용접 휴...",

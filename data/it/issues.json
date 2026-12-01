@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-02T04:10:47.731280+09:00",
+ "updated": "2026-12-02T05:11:04.606565+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 31,
+   "count": 30,
    "items": [
     {
      "title": "보람상조리더스, 또 개인정보 유출 …제재 반년 만에 은행 계좌번호까지...",
@@ -39,8 +39,20 @@
   },
   {
    "name": "해킹",
-   "count": 38,
+   "count": 35,
    "items": [
+    {
+     "title": "[Here Law] 일상이 된 해킹 , 일상 되찾는 힘",
+     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230347",
+     "t": "2026-12-02T05:02:00+09:00",
+     "by": "lawtimes.co.kr"
+    },
+    {
+     "title": "샘 올트먼 \"AWS에 GPT6 사이버 제공... AI 해킹 공포 속 한 줄기 빛\"",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01230006645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-02T04:41:00+09:00",
+     "by": "edaily.co.kr"
+    },
     {
      "title": "\"은행 해킹, 중소기업 생산까지 위협…금융안정 새 위험\"[만났습니다]",
      "link": "https://www.edaily.co.kr/News/Read?newsId=01223446645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
@@ -58,18 +70,6 @@
      "link": "https://www.chosun.com/economy/tech_it/2026/12/02/6I7NBCE7UNGH7MVY4EUBLL3QEM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
      "t": "2026-12-02T00:48:00+09:00",
      "by": "chosun.com"
-    },
-    {
-     "title": "보람상조리더스 해킹 …사원 개인정보 및 은행 계좌번호 유출",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209884",
-     "t": "2026-12-02T00:08:00+09:00",
-     "by": "dailysecu.com"
-    },
-    {
-     "title": "한화생명 다이렉트 해킹 …288명 개인정보 유출",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123179",
-     "t": "2026-12-02T00:00:00+09:00",
-     "by": "4th.kr"
     }
    ]
   },
@@ -77,6 +77,12 @@
    "name": "게임",
    "count": 23,
    "items": [
+    {
+     "title": "원스토어, AI 코딩 도구에서 게임 출시 까지…개발자용 플러그인 공개",
+     "link": "https://www.sedaily.com/article/20121366?ref=naver",
+     "t": "2026-12-02T05:01:00+09:00",
+     "by": "sedaily.com"
+    },
     {
      "title": "“우리가 만든 캐릭터 좀 보세요”… 애니 축제로 몰려간 게임 사들",
      "link": "https://www.kmib.co.kr/article/20261201502146",
@@ -100,12 +106,6 @@
      "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804141",
      "t": "2026-12-01T21:42:00+09:00",
      "by": "weeklytoday.com"
-    },
-    {
-     "title": "넥슨 게임 즈, 디나미스원 내부 회의록 공개... 개발자료 유출 공방 새 국...",
-     "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=62736",
-     "t": "2026-12-01T20:20:00+09:00",
-     "by": "gamevu.co.kr"
     }
    ]
   },
@@ -183,8 +183,20 @@
   },
   {
    "name": "요금제",
-   "count": 16,
+   "count": 17,
    "items": [
+    {
+     "title": "쪼개던 통신 요금제 , KT는 하나로",
+     "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/02/20261202030001?wlog_tag3=naver",
+     "t": "2026-12-02T05:05:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "이통 3사 이달부터 ‘더 저렴한 요금제’ 안내 의무화",
+     "link": "https://www.donga.com/news/Society/article/all/20261202/135126036/2",
+     "t": "2026-12-02T04:34:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "이통3사 '더 싼 요금제 ' 1년마다 알려준다",
      "link": "https://www.mt.co.kr/tech/2026/12/02/2026120119590559990",
@@ -202,18 +214,6 @@
      "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=904988",
      "t": "2026-12-01T23:46:00+09:00",
      "by": "newsworks.co.kr"
-    },
-    {
-     "title": "KT, 디지털 통신 브랜드 '냅냅' 출시 …요금제 선택 부담 줄인다",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749750",
-     "t": "2026-12-01T20:39:00+09:00",
-     "by": "polinews.co.kr"
-    },
-    {
-     "title": "데이터 덜 쓰면 포인트 더 준다…KT, 무약정 요금제 승부수",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612010207",
-     "t": "2026-12-01T18:42:00+09:00",
-     "by": "sentv.co.kr"
     }
    ]
   }

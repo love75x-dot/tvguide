@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T04:10:47.731280+09:00",
+ "updated": "2026-12-02T05:11:04.606565+09:00",
  "all": [
   {
    "name": "경기남부광역철도",
@@ -40,7 +40,7 @@
   },
   {
    "name": "코스피",
-   "count": 19,
+   "count": 17,
    "items": [
     {
      "title": "\" 코스피 , '이때' 지나면 달라진다\"...여의도 '증시 예보관'의 진단[부꾸...",
@@ -75,9 +75,51 @@
    ]
   },
   {
+   "name": "금리",
+   "count": 17,
+   "items": [
+    {
+     "title": "미·일 금리 결정 초읽기…달러·엔 160엔 돌파 시험대",
+     "link": "https://www.g-enews.com/view.php?ud=202612020346514115e7e8286d56_1",
+     "t": "2026-12-02T05:02:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "\"대출 때문에 연초에 이사하려 했는데\"…치솟는 금리 에 속타는 차주들",
+     "link": "https://www.nocutnews.co.kr/news/6615468?utm_source=naver&utm_medium=article&utm_campaign=20261202050035",
+     "t": "2026-12-02T05:01:00+09:00",
+     "by": "nocutnews.co.kr"
+    },
+    {
+     "title": "美 연준 연말 추가 긴축 전망 확산…12월 금리 결정에 쏠린 눈",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849223",
+     "t": "2026-12-02T04:42:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "유로존 물가 3.7%로 둔화…ECB, 12월 추가 금리 인상 가능성",
+     "link": "https://www.geconomy.co.kr/news/article.html?no=326376",
+     "t": "2026-12-02T04:42:00+09:00",
+     "by": "geconomy.co.kr"
+    },
+    {
+     "title": "李 \" 금리 인상 불가피...경제지표와 체감경기 간극 좁혀야\"",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499513",
+     "t": "2026-12-02T04:18:00+09:00",
+     "by": "enewstoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "증안펀드",
    "count": 14,
    "items": [
+    {
+     "title": "[열린세상] 증안펀드가 시장을 구원할까",
+     "link": "https://www.seoul.co.kr/news/editOpinion/world-stories/2026/12/02/20261202027004?wlog_tag3=naver",
+     "t": "2026-12-02T05:02:00+09:00",
+     "by": "seoul.co.kr"
+    },
     {
      "title": "안도걸 \"증안펀드 확충·자사주 매입 확대\"",
      "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669154",
@@ -101,18 +143,84 @@
      "link": "https://m.skyedaily.com/news_view.html?ID=315454",
      "t": "2026-12-02T00:04:00+09:00",
      "by": "skyedaily.com"
+    }
+   ]
+  },
+  {
+   "name": "만에",
+   "count": 16,
+   "items": [
+    {
+     "title": "유럽 제조업 경기 54개월 만에 최고…AI·방산 투자 효과",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849226",
+     "t": "2026-12-02T04:46:00+09:00",
+     "by": "jemin.com"
     },
     {
-     "title": "[증시 프리즘] 증안펀드 기대감에 돌아온 외국인… 코스피 , 대형 반도체...",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96162",
-     "t": "2026-12-02T00:00:00+09:00",
+     "title": "美 제조업 경기 11개월째 확장…고용지수 4년여 만에 최고",
+     "link": "https://biz.sbs.co.kr/article_hub/20000350152?division=NAVER",
+     "t": "2026-12-02T04:24:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
+    {
+     "title": "美 구인 2년5개월 만에 최대…실제 채용은 감소",
+     "link": "https://www.fnnews.com/news/202612020103396258",
+     "t": "2026-12-02T01:06:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "미 제조업 경기 11개월 연속 확장...고용지수 4년여 만에 최고",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612020057003740",
+     "t": "2026-12-02T00:57:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "미국 제조업 경기 11개월 연속 확장…고용지수 4년여 만에 최고",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727663&ref=A",
+     "t": "2026-12-02T00:51:00+09:00",
+     "by": "kbs.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "반등",
+   "count": 14,
+   "items": [
+    {
+     "title": "글로벌 증시 12월 첫 거래일 반등…AI 투자심리 회복세",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849222",
+     "t": "2026-12-02T04:40:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "[2027 증시 앵글⑫] 김학균 신영증권 센터장 “V자 반등보다 완만한 회복...",
+     "link": "https://www.news2day.co.kr/article/20261201500316",
+     "t": "2026-12-02T04:06:00+09:00",
+     "by": "news2day.co.kr"
+    },
+    {
+     "title": "국제금값, 장중 1% 하락 딛고 반등…달러 강세 주춤",
+     "link": "https://www.g-enews.com/view.php?ud=2026120122223932459a1f309431_1",
+     "t": "2026-12-02T03:02:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "비트코인 반등 가로막는 '물가· 금리 ·옵션시장'",
+     "link": "https://www.khgames.co.kr/news/articleView.html?idxno=310930",
+     "t": "2026-12-02T02:08:00+09:00",
+     "by": "khgames.co.kr"
+    },
+    {
+     "title": "뉴욕증시, AI 반도체주 반등…나스닥 1% 상승",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96180",
+     "t": "2026-12-02T02:02:00+09:00",
      "by": "thefairnews.co.kr"
     }
    ]
   },
   {
    "name": "철도",
-   "count": 16,
+   "count": 13,
    "items": [
     {
      "title": "신영재 홍천군수 “ 철도 ·바이오 중심 경제기반 구축”",
@@ -143,114 +251,6 @@
      "link": "https://www.kyeongin.com/article/1775804",
      "t": "2026-12-01T20:48:00+09:00",
      "by": "kyeongin.com"
-    }
-   ]
-  },
-  {
-   "name": "만에",
-   "count": 15,
-   "items": [
-    {
-     "title": "美 구인 2년5개월 만에 최대…실제 채용은 감소",
-     "link": "https://www.fnnews.com/news/202612020103396258",
-     "t": "2026-12-02T01:06:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "미 제조업 경기 11개월 연속 확장...고용지수 4년여 만에 최고",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612020057003740",
-     "t": "2026-12-02T00:57:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "미국 제조업 경기 11개월 연속 확장…고용지수 4년여 만에 최고",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727663&ref=A",
-     "t": "2026-12-02T00:51:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "美 제조업 경기 11개월째 확장…고용지수 4년여 만에 최고치",
-     "link": "https://biz.chosun.com/international/international_economy/2026/12/02/V5S4JBC2JBDX5N5F4TMCPHF2X4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-02T00:49:00+09:00",
-     "by": "biz.chosun.com"
-    },
-    {
-     "title": "비트코인 11월 24% 넘게 급락…4년여 만에 최대 낙폭",
-     "link": "http://www.kjdaily.com/article.php?aid=1796138477693998276",
-     "t": "2026-12-02T00:24:00+09:00",
-     "by": "kjdaily.com"
-    }
-   ]
-  },
-  {
-   "name": "금리",
-   "count": 15,
-   "items": [
-    {
-     "title": "유가·지표·엔비디아까지 매도 요인 수두룩…美국채 전구간 금리 10bp↑",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447519",
-     "t": "2026-12-02T02:52:00+09:00",
-     "by": "einfomax.co.kr"
-    },
-    {
-     "title": "비트코인 반등 가로막는 '물가· 금리 ·옵션시장'",
-     "link": "https://www.khgames.co.kr/news/articleView.html?idxno=310930",
-     "t": "2026-12-02T02:08:00+09:00",
-     "by": "khgames.co.kr"
-    },
-    {
-     "title": "국고채 금리 일제히 상승…3년물 연 3.693%",
-     "link": "http://www.kjdaily.com/article.php?aid=1796139198694113276",
-     "t": "2026-12-02T00:36:00+09:00",
-     "by": "kjdaily.com"
-    },
-    {
-     "title": "이더리움 1700달러 안팎…미 AI주 반등· 금리 인상 경계 교차",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632406",
-     "t": "2026-12-01T22:56:00+09:00",
-     "by": "cbci.co.kr"
-    },
-    {
-     "title": "[매일 금리 ·환율 브리핑] 12월 1일, 콜 금리 (1일) 금리 상승",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105278",
-     "t": "2026-12-01T22:40:00+09:00",
-     "by": "dailypop.kr"
-    }
-   ]
-  },
-  {
-   "name": "국민연금",
-   "count": 12,
-   "items": [
-    {
-     "title": "[사설] 국민연금 의 퇴직연금 진출 재고해야",
-     "link": "https://www.mt.co.kr/opinion/2026/12/02/2026120116054313352",
-     "t": "2026-12-02T04:05:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "2037년 65세 정년연장안…2036년까지 최대 4년 국민연금 공백",
-     "link": "https://news.tf.co.kr/read/life/2395622.htm",
-     "t": "2026-12-02T00:01:00+09:00",
-     "by": "tf.co.kr"
-    },
-    {
-     "title": "국민연금 지급 예산, 왜 1조2540억원 늘렸나…노령연금 등 차질 없이 지...",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114347",
-     "t": "2026-12-01T20:59:00+09:00",
-     "by": "kizmom.com"
-    },
-    {
-     "title": "KCGI자산운용, '사람 살리는 금융' 동참… 국민연금 접점도 확대",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363592",
-     "t": "2026-12-01T20:38:00+09:00",
-     "by": "biztribune.co.kr"
-    },
-    {
-     "title": "국민연금 , 급여 지급 예산 55조7625억 원으로 증액…대체투자 위탁비중...",
-     "link": "https://www.g-enews.com/view.php?ud=202612012026415577d6c92cbcc5_1",
-     "t": "2026-12-01T20:32:00+09:00",
-     "by": "g-enews.com"
     }
    ]
   }

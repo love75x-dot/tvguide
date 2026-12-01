@@ -1,7 +1,383 @@
 {
  "date": "2026-12-02",
- "updated": "2026-12-02T04:10:47.731280+09:00",
+ "updated": "2026-12-02T05:11:04.606565+09:00",
  "articles": [
+  {
+   "title": "오픈AI·AWS 손잡고 AI 보안 확대…안랩·지니언스 수혜 '촉각'",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510202",
+   "t": "2026-12-02T05:12:00+09:00",
+   "by": "pinpointnews.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "깃허브 코파일럿, AI 리뷰어 여럿이 코드 검토…모델 섞자 치명적 버그...",
+   "link": "https://www.wikitree.co.kr/articles/1179540",
+   "t": "2026-12-02T05:10:00+09:00",
+   "by": "wikitree.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "[AWS 리인벤트] AI 에이전트가 '슈퍼유저'로…클라우드 다시 짜는 AWS",
+   "link": "https://www.itdaily.kr/news/articleView.html?idxno=243371",
+   "t": "2026-12-02T05:08:00+09:00",
+   "by": "itdaily.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "앤트로픽 차세대 AI 학습 연기…반도체 투자시장에 새로운 변수",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=849234",
+   "t": "2026-12-02T05:08:00+09:00",
+   "by": "jemin.com",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "안랩, AI 보안 플랫폼 ‘섹옵스·엔드포인트’ 출시",
+   "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/02/20261202032005?wlog_tag3=naver",
+   "t": "2026-12-02T05:05:00+09:00",
+   "by": "seoul.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "쪼개던 통신 요금제 , KT는 하나로",
+   "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/02/20261202030001?wlog_tag3=naver",
+   "t": "2026-12-02T05:05:00+09:00",
+   "by": "seoul.co.kr",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "샘 올트먼 \"AI 혁신 내년 더 가속\"…AWS에 'GPT-6 사이버' 적용",
+   "link": "https://www.yna.co.kr/view/AKR20261202006900017?input=1195m",
+   "t": "2026-12-02T05:05:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "엔비디아 칩 중국 유통망에 쏠린 눈…130억달러 거래 기록 공개",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=849232",
+   "t": "2026-12-02T05:04:00+09:00",
+   "by": "jemin.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "[조성준의 스케치] 연말 대목에도 갤럭시 생산 더 줄어드나…삼성전자...",
+   "link": "https://www.ajunews.com/view/20261201145156325",
+   "t": "2026-12-02T05:02:00+09:00",
+   "by": "ajunews.com",
+   "tags": [
+    "스마트폰"
+   ]
+  },
+  {
+   "title": "“국내 외국인 216만 잡아라”… 카뱅·케뱅, 서비스 경쟁 치열 [경제 레...",
+   "link": "https://www.segye.com/newsView/20261201516320?OutUrl=naver",
+   "t": "2026-12-02T05:02:00+09:00",
+   "by": "segye.com",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "[글로벌 비즈 브리핑] 스마트폰 없이 AI 비서 쓴다...메타, '뮤즈 참' 출...",
+   "link": "https://biz.sbs.co.kr/article_hub/20000350166?division=NAVER",
+   "t": "2026-12-02T05:02:00+09:00",
+   "by": "biz.sbs.co.kr",
+   "tags": [
+    "AI·앱",
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "아마존 \"차세대 AI 칩 성능 10배로\"…길어진 개발 주기는 숙제",
+   "link": "https://www.hankyung.com/article/202612023107i",
+   "t": "2026-12-02T05:02:00+09:00",
+   "by": "hankyung.com",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "李 “흉악범 ‘가석방 없는 무기형’ 신속 추진”",
+   "link": "https://www.seoul.co.kr/news/politics/2026/12/02/20261202001006?wlog_tag3=naver",
+   "t": "2026-12-02T05:02:00+09:00",
+   "by": "seoul.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "[Here Law] 일상이 된 해킹 , 일상 되찾는 힘",
+   "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230347",
+   "t": "2026-12-02T05:02:00+09:00",
+   "by": "lawtimes.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "판 커지는 AI 데이터센터 시장…대형 건설사 잇단 출사표",
+   "link": "https://www.asiatime.co.kr/article/20261201500358",
+   "t": "2026-12-02T05:02:00+09:00",
+   "by": "asiatime.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "AI가 키운 반도체 생산 전쟁, 파운드리 [핫쿨기술]",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01239846645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "t": "2026-12-02T05:02:00+09:00",
+   "by": "edaily.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "원스토어, AI 코딩 도구에서 게임 출시 까지…개발자용 플러그인 공개",
+   "link": "https://www.sedaily.com/article/20121366?ref=naver",
+   "t": "2026-12-02T05:01:00+09:00",
+   "by": "sedaily.com",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "원스토어, AI 놀이터로 탈바꿈… AI 캐릭터챗 강화로 앱마켓 경계 허문다",
+   "link": "https://www.newswhoplus.com/news/articleView.html?idxno=75961",
+   "t": "2026-12-02T05:00:00+09:00",
+   "by": "newswhoplus.com",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "신작 시연부터 OST 공연까지…AGF서 K-서브컬처 팬덤 경쟁 예고",
+   "link": "https://www.dailian.co.kr/news/view/1721998/?sc=Naver",
+   "t": "2026-12-02T05:00:00+09:00",
+   "by": "dailian.co.kr",
+   "tags": [
+    "게임"
+   ]
+  },
+  {
+   "title": "젠슨 황은 의회로, 엔비디아는 우주로…위기 속 쏟아낸 청사진",
+   "link": "http://www.inews24.com/view/2032708",
+   "t": "2026-12-02T05:00:00+09:00",
+   "by": "inews24.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "전기 아끼고 묶어 ‘원전 4~5기’ 만든다⋯DR·VPP 실효성 따져보니[대한...",
+   "link": "https://www.etoday.co.kr/news/view/2655160",
+   "t": "2026-12-02T05:00:00+09:00",
+   "by": "etoday.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "전기차가 전력 되팔아 수익 낸다…V2G 상용화 ‘경제성’이 관건 [대한...",
+   "link": "https://www.etoday.co.kr/news/view/2655172",
+   "t": "2026-12-02T05:00:00+09:00",
+   "by": "etoday.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "샘 올트먼 \"2027년 AI 르네상스 온다…지금과 다른 세상 열릴 것\"",
+   "link": "https://zdnet.co.kr/view/?no=20261202045240",
+   "t": "2026-12-02T04:54:00+09:00",
+   "by": "zdnet.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "샘 올트먼 \"에이전트 학습 속도 10배 향상\"…2027년, 과학적 발견 '가속...",
+   "link": "https://news.mtn.co.kr/article/2026120204532384833",
+   "t": "2026-12-02T04:54:00+09:00",
+   "by": "mtn.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "탈엔비디아 추진하던 AWS \"엔비디아 GPU 200만개 더 들인다\"",
+   "link": "https://www.hankyung.com/article/202612023105i",
+   "t": "2026-12-02T04:49:00+09:00",
+   "by": "hankyung.com",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "샘 올트먼 “ AI 보안 모델 AWS서 동시 출시 ”…보안 동맹 강화[AWS 리인벤...",
+   "link": "https://www.sedaily.com/article/20121537?ref=naver",
+   "t": "2026-12-02T04:49:00+09:00",
+   "by": "sedaily.com",
+   "tags": [
+    "AI·앱",
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "스마트폰 없이 AI 비서 쓴다...메타, '뮤즈 참' 출시",
+   "link": "https://biz.sbs.co.kr/article_hub/20000350161?division=NAVER",
+   "t": "2026-12-02T04:48:00+09:00",
+   "by": "biz.sbs.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "월가, 내년 S&P500 평균 8591 전망…기업 이익 증가에 기대",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=849225",
+   "t": "2026-12-02T04:46:00+09:00",
+   "by": "jemin.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "샘 올트먼 \"모든 보안 AI 모델 AWS서 출시 …기업 AI 도입 함께 지원\"",
+   "link": "https://zdnet.co.kr/view/?no=20261202044208",
+   "t": "2026-12-02T04:44:00+09:00",
+   "by": "zdnet.co.kr",
+   "tags": [
+    "AI·앱",
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "젠슨 황 美 의회 출석에 시장 긴장…엔비디아 불확실성 해소 시험대",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=849224",
+   "t": "2026-12-02T04:44:00+09:00",
+   "by": "jemin.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "샘 올트먼 \"AWS에 GPT6 사이버 제공... AI 해킹 공포 속 한 줄기 빛\"",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01230006645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "t": "2026-12-02T04:41:00+09:00",
+   "by": "edaily.co.kr",
+   "tags": [
+    "AI·앱",
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "아마존, 자체 AI 모델 '에르고' 공개...中 '오픈웨이트' 홍수에 맞불",
+   "link": "https://biz.sbs.co.kr/article_hub/20000350160?division=NAVER",
+   "t": "2026-12-02T04:40:00+09:00",
+   "by": "biz.sbs.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "[AWS 리인벤트 2026] 샘 올트먼 \"새로운 르네상스 온다\"",
+   "link": "https://www.econovill.com/news/articleView.html?idxno=759168",
+   "t": "2026-12-02T04:38:00+09:00",
+   "by": "econovill.com",
+   "tags": [
+    "AI·앱",
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "이통 3사 이달부터 ‘더 저렴한 요금제’ 안내 의무화",
+   "link": "https://www.donga.com/news/Society/article/all/20261202/135126036/2",
+   "t": "2026-12-02T04:34:00+09:00",
+   "by": "donga.com",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "아마존, AI 모델 공개, 자체 칩 승부…中·엔비디아 동시 겨냥",
+   "link": "https://www.mk.co.kr/article/12223425",
+   "t": "2026-12-02T04:33:00+09:00",
+   "by": "mk.co.kr",
+   "tags": [
+    "AI·앱",
+    "보안·개인정보",
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "中, 첨단로봇 수출 규제 “군사 분야서 활용 우려”… 기술 공급망 통제...",
+   "link": "https://www.donga.com/news/Inter/article/all/20261202/135126009/2",
+   "t": "2026-12-02T04:32:00+09:00",
+   "by": "donga.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "AWS ‘에르고’ 공개…中 주도 오픈 웨이트 시장 가세 [AWS 리인벤트 202...",
+   "link": "https://www.sedaily.com/article/20121536?ref=naver",
+   "t": "2026-12-02T04:30:00+09:00",
+   "by": "sedaily.com",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "엔비디아, 차세대 AI 모델 공개...中 '오픈웨이트' 홍수 견제",
+   "link": "https://biz.sbs.co.kr/article_hub/20000350156?division=NAVER",
+   "t": "2026-12-02T04:27:00+09:00",
+   "by": "biz.sbs.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "AI 에이전트가 일하는 클라우드…AWS, 데이터 분석·운영 체계 강화",
+   "link": "https://zdnet.co.kr/view/?no=20261202035653",
+   "t": "2026-12-02T04:26:00+09:00",
+   "by": "zdnet.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "李 \"금리 인상 불가피...경제지표와 체감경기 간극 좁혀야\"",
+   "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499513",
+   "t": "2026-12-02T04:18:00+09:00",
+   "by": "enewstoday.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "[AWS 리인벤트 2026] 아마존, 오픈웨이트 '에르고'로 중국산 모델에 맞불",
+   "link": "https://www.econovill.com/news/articleView.html?idxno=759161",
+   "t": "2026-12-02T04:16:00+09:00",
+   "by": "econovill.com",
+   "tags": [
+    "AI·앱"
+   ]
+  },
   {
    "title": "\"은행 해킹, 중소기업 생산까지 위협…금융안정 새 위험\"[만났습니다]",
    "link": "https://www.edaily.co.kr/News/Read?newsId=01223446645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
@@ -13,6 +389,16 @@
   },
   {
    "title": "샤오펑, 전기차 수익 부진 뚫으려 내년 1월 휴머노이드 로봇 아이언 양...",
+   "link": "https://www.g-enews.com/view.php?ud=2026120122440943522bd56fbc3c_1",
+   "t": "2026-12-02T04:06:00+09:00",
+   "by": "g-enews.com",
+   "tags": [
+    "AI·앱",
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "샤오펑 \"3~5년 내 로봇 이익이 자동차 추월\"…예상 이익률 50% 승부수",
    "link": "https://www.g-enews.com/view.php?ud=2026120122440943522bd56fbc3c_1",
    "t": "2026-12-02T04:06:00+09:00",
    "by": "g-enews.com",
@@ -81,8 +467,8 @@
    "t": "2026-12-02T03:40:00+09:00",
    "by": "wikitree.co.kr",
    "tags": [
-    "스마트폰",
-    "노트북·태블릿"
+    "노트북·태블릿",
+    "스마트폰"
    ]
   },
   {
@@ -92,6 +478,15 @@
    "by": "newspim.com",
    "tags": [
     "IT 업계"
+   ]
+  },
+  {
+   "title": "교전으로 콩고 에볼라 확산 차단 노력 차질…사망자 6천 명 넘어",
+   "link": "https://www.voakorea.com/a/ebola-congo-120126/8229974.html",
+   "t": "2026-12-02T03:31:00+09:00",
+   "by": "voakorea.com",
+   "tags": [
+    "통신·요금"
    ]
   },
   {

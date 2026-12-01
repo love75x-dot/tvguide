@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-01T19:41:15.984603+09:00",
+ "updated": "2026-12-01T20:10:51.496355+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 40,
+   "count": 41,
    "items": [
+    {
+     "title": "[단독] 망고페이 두 차례 해킹 …결제·청구 고객 1,429명 개인정보 유출",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209879",
+     "t": "2026-12-01T19:56:00+09:00",
+     "by": "dailysecu.com"
+    },
     {
      "title": "인터넷우체국서 73만여 명 개인정보 유출 …사칭 문자 주의",
      "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092813",
@@ -28,19 +34,31 @@
      "link": "https://www.viva100.com/article/20261201501398",
      "t": "2026-12-01T18:40:00+09:00",
      "by": "viva100.com"
-    },
-    {
-     "title": "[이슈플러스] 인터넷우체국 개인정보 유출 73만여명…2차 피해 우려",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612010158",
-     "t": "2026-12-01T18:38:00+09:00",
-     "by": "sentv.co.kr"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 52,
+   "count": 51,
    "items": [
+    {
+     "title": "더존비즈온 백업서버 해킹 여파로 한화커넥트도 정보 유출 우려",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209881",
+     "t": "2026-12-01T20:12:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "동아대 도서관 전자책 대여 시스템 해킹 … 개인정보 6만5,895건 유출",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209880",
+     "t": "2026-12-01T20:04:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "[단독] 망고페이 두 차례 해킹 …결제·청구 고객 1,429명 개인정보 유출",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209879",
+     "t": "2026-12-01T19:56:00+09:00",
+     "by": "dailysecu.com"
+    },
     {
      "title": "이번엔 NH투자증권·한화생명 해킹 …5390명 정보 유출",
      "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261202.22010000216",
@@ -52,31 +70,19 @@
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=209877",
      "t": "2026-12-01T18:56:00+09:00",
      "by": "dailysecu.com"
-    },
-    {
-     "title": "한화생명서도 해킹 , 고객·설계사 등 288명 개인정보 유출",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261201010000536",
-     "t": "2026-12-01T18:52:00+09:00",
-     "by": "asiatoday.co.kr"
-    },
-    {
-     "title": "한화생명도 해킹 사고…고객·설계사 288명 개인정보 유출",
-     "link": "https://www.viva100.com/article/20261201501398",
-     "t": "2026-12-01T18:40:00+09:00",
-     "by": "viva100.com"
-    },
-    {
-     "title": "보람상조리더스, 해킹 으로 사원명·계좌번호 등 유출 ···제재 반년 만...",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=41967",
-     "t": "2026-12-01T18:36:00+09:00",
-     "by": "globale.co.kr"
     }
    ]
   },
   {
    "name": "게임",
-   "count": 24,
+   "count": 25,
    "items": [
+    {
+     "title": "넥슨 게임 즈, 디나미스 원 관련자 무단 정보 유출 정황 추가 공개",
+     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=113607",
+     "t": "2026-12-01T19:52:00+09:00",
+     "by": "gametoc.co.kr"
+    },
     {
      "title": "넥슨 게임 즈, 디나미스원 관련 회의록 공개…블루 아카이브 2부 연기 논...",
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719791",
@@ -100,12 +106,6 @@
      "link": "https://www.seoultimes.news/news/article.html?no=2000102960",
      "t": "2026-12-01T19:03:00+09:00",
      "by": "seoultimes.news"
-    },
-    {
-     "title": "오딘Q 티저에 토르·신규 종족 발키리 등장…카카오 게임 즈, 5분기 연속 ...",
-     "link": "https://www.wikitree.co.kr/articles/1179492",
-     "t": "2026-12-01T18:58:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -182,38 +182,38 @@
    ]
   },
   {
-   "name": "반도체",
-   "count": 14,
+   "name": "요금제",
+   "count": 13,
    "items": [
     {
-     "title": "주식 투자한다면 꼭 챙겨야 할 ‘운명의 48시간’…美 금리· 반도체 실...",
-     "link": "https://biz.heraldcorp.com/article/10955429?ref=naver",
-     "t": "2026-12-01T19:41:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "삼성 ‘속도’·SK ‘확장’…호남 반도체 큰 그림 그린다",
-     "link": "http://www.kjdaily.com/article.php?aid=1796119964694089002",
-     "t": "2026-12-01T19:18:00+09:00",
-     "by": "kjdaily.com"
-    },
-    {
-     "title": "AI 반도체 투자 열기 확산…한미 반도체 ·코세스·이수페타시스 '눈에 띄...",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510173",
-     "t": "2026-12-01T19:18:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "삼성전자 임단협 앞두고 신경전… 반도체 ·완제품 노조 충돌",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889236",
-     "t": "2026-12-01T18:48:00+09:00",
-     "by": "hansbiz.co.kr"
-    },
-    {
-     "title": "[단독기획][ 반도체 에 소외된 해상풍력] 반도체 유치 일등공신 해상풍력...",
-     "link": "https://www.namdonews.com/news/articleView.html?idxno=931036",
+     "title": "데이터 덜 쓰면 포인트 더 준다…KT, 무약정 요금제 승부수",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612010207",
      "t": "2026-12-01T18:42:00+09:00",
-     "by": "namdonews.com"
+     "by": "sentv.co.kr"
+    },
+    {
+     "title": "이통3사, 이달부터 '최적 요금제 ' 알려준다",
+     "link": "https://www.fnnews.com/news/202612011839106461",
+     "t": "2026-12-01T18:40:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "5만5천원에 5G 무제한…KT, 신규 요금제 ‘냅냅’ 출시",
+     "link": "https://www.hani.co.kr/arti/economy/it/1290029.html",
+     "t": "2026-12-01T18:38:00+09:00",
+     "by": "hani.co.kr"
+    },
+    {
+     "title": "돈 들여 또 만든 '통신 요금제 추천', 비용만큼 편익 클까 [IT클로즈업]",
+     "link": "https://www.ddaily.co.kr/page/view/2026120117572767736",
+     "t": "2026-12-01T18:16:00+09:00",
+     "by": "ddaily.co.kr"
+    },
+    {
+     "title": "KT 요금제 혁신…5.5만원에 무제한, 덜 쓰면 돌려준다",
+     "link": "https://www.hankyung.com/article/2026120126201",
+     "t": "2026-12-01T18:12:00+09:00",
+     "by": "hankyung.com"
     }
    ]
   }

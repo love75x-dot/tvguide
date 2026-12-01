@@ -1,10 +1,28 @@
 {
- "updated": "2026-12-01T19:41:15.984603+09:00",
+ "updated": "2026-12-01T20:10:51.496355+09:00",
  "car": [
   {
    "name": "현대차",
-   "count": 83,
+   "count": 85,
    "items": [
+    {
+     "title": "中 전기차 막으려던 EU…현대차·도요타에 불똥",
+     "link": "https://www.hankyung.com/article/202612012891i",
+     "t": "2026-12-01T20:02:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "11월 내수 왕좌 초접전··· 현대차 , 기아 앞질렀다",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499464",
+     "t": "2026-12-01T19:56:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
+    {
+     "title": "기아 웃었지만 현대차 발목…완성차 5개사 11월 판매 1% 감소",
+     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/01/2026120180226.html",
+     "t": "2026-12-01T19:44:00+09:00",
+     "by": "digitalchosun.dizzo.com"
+    },
     {
      "title": "현대차·기아, 11월 61만대 판매…기아 9개월 연속 성장",
      "link": "https://www.fnnews.com/news/202612011853248701",
@@ -16,30 +34,48 @@
      "link": "https://www.seoul.co.kr/news/economy/car/2026/12/01/20261201500296?wlog_tag3=naver",
      "t": "2026-12-01T18:32:00+09:00",
      "by": "seoul.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "전기차",
+   "count": 37,
+   "items": [
+    {
+     "title": "中 전기차 막으려던 EU…현대차·도요타에 불똥",
+     "link": "https://www.hankyung.com/article/202612012891i",
+     "t": "2026-12-01T20:02:00+09:00",
+     "by": "hankyung.com"
     },
     {
-     "title": "현대차 주춤했지만 기아 6% 성장…11월 완성차 5사, 내수·수출 희비",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90594",
-     "t": "2026-12-01T18:24:00+09:00",
-     "by": "industrynews.co.kr"
+     "title": "[이슈] 완성차 내수 부진 속 전기차 생산 지원…K- 자동차 돌파구 될까",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368297",
+     "t": "2026-12-01T19:48:00+09:00",
+     "by": "sisafocus.co.kr"
     },
     {
-     "title": "보조금 기다리나?…현대차·기아 11월 전기차 판매 ‘뚝’",
-     "link": "https://www.newstree.kr/article/view/ntr202612010022",
-     "t": "2026-12-01T18:24:00+09:00",
-     "by": "newstree.kr"
+     "title": "테슬라, 프랑스 전기차 시장서 판매 반등…11월 신규 등록 478.9% 급증",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849184",
+     "t": "2026-12-01T19:30:00+09:00",
+     "by": "jemin.com"
     },
     {
-     "title": "완성차 5사 11월 판매 1%↓… 현대차 내수 1위 탈환",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3453843",
-     "t": "2026-12-01T18:16:00+09:00",
-     "by": "newscj.com"
+     "title": "현대 차그룹, 전기차 충전 시작 2초대로…국내 충전 인프라 확대 적용",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363569",
+     "t": "2026-12-01T18:44:00+09:00",
+     "by": "biztribune.co.kr"
+    },
+    {
+     "title": "[월간자동차] 26년 10월, 신차 ·중고차 시장 동반 반등…전기차 등록 76...",
+     "link": "https://it.donga.com/110047/",
+     "t": "2026-12-01T18:42:00+09:00",
+     "by": "it.donga.com"
     }
    ]
   },
   {
    "name": "수출",
-   "count": 38,
+   "count": 37,
    "items": [
     {
      "title": "KGM, 11월 6805대 판매…토레스 EVX 수출 '견인'",
@@ -74,44 +110,8 @@
    ]
   },
   {
-   "name": "전기차",
-   "count": 35,
-   "items": [
-    {
-     "title": "테슬라, 프랑스 전기차 시장서 판매 반등…11월 신규 등록 478.9% 급증",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849184",
-     "t": "2026-12-01T19:30:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "현대 차그룹, 전기차 충전 시작 2초대로…국내 충전 인프라 확대 적용",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363569",
-     "t": "2026-12-01T18:44:00+09:00",
-     "by": "biztribune.co.kr"
-    },
-    {
-     "title": "[월간자동차] 26년 10월, 신차 ·중고차 시장 동반 반등…전기차 등록 76...",
-     "link": "https://it.donga.com/110047/",
-     "t": "2026-12-01T18:42:00+09:00",
-     "by": "it.donga.com"
-    },
-    {
-     "title": "전기차 충전기 앞 기다림 줄인다… 현대차 그룹 20~30초→2초대로",
-     "link": "https://www.seoul.co.kr/news/economy/car/2026/12/01/20261201500296?wlog_tag3=naver",
-     "t": "2026-12-01T18:32:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "보조금 기다리나?…현대차·기아 11월 전기차 판매 ‘뚝’",
-     "link": "https://www.newstree.kr/article/view/ntr202612010022",
-     "t": "2026-12-01T18:24:00+09:00",
-     "by": "newstree.kr"
-    }
-   ]
-  },
-  {
    "name": "자율주행",
-   "count": 29,
+   "count": 28,
    "items": [
     {
      "title": "車 자율주행 기술 경쟁 뜨거운데…부품사 수익성 확보는 '도돌이표'",
@@ -147,8 +147,20 @@
   },
   {
    "name": "완성차",
-   "count": 24,
+   "count": 26,
    "items": [
+    {
+     "title": "[이슈] 완성차 내수 부진 속 전기차 생산 지원…K- 자동차 돌파구 될까",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368297",
+     "t": "2026-12-01T19:48:00+09:00",
+     "by": "sisafocus.co.kr"
+    },
+    {
+     "title": "기아 웃었지만 현대차 발목…완성차 5개사 11월 판매 1% 감소",
+     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/01/2026120180226.html",
+     "t": "2026-12-01T19:44:00+09:00",
+     "by": "digitalchosun.dizzo.com"
+    },
     {
      "title": "현대차 주춤했지만 기아 6% 성장…11월 완성차 5사, 내수·수출 희비",
      "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90594",
@@ -166,24 +178,12 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3453843",
      "t": "2026-12-01T18:16:00+09:00",
      "by": "newscj.com"
-    },
-    {
-     "title": "완성차 5사, 11월 66만5731대 판매…전년比 1.0% ↓",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905192",
-     "t": "2026-12-01T18:04:00+09:00",
-     "by": "newsworks.co.kr"
-    },
-    {
-     "title": "완성차 5사, 11월 판매 희비…기아·한국GM 웃고 현대차·KGM·르노코리아...",
-     "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242396",
-     "t": "2026-12-01T17:56:00+09:00",
-     "by": "ezyeconomy.com"
     }
    ]
   },
   {
    "name": "로봇",
-   "count": 22,
+   "count": 21,
    "items": [
     {
      "title": "AI 로봇이 바꾸는 주거의 미래…신성델타테크 ‘레미’, LH AI 모듈러 홈...",
@@ -220,32 +220,38 @@
  ],
  "moto": [
   {
-   "name": "외국인 오토바",
-   "count": 4,
+   "name": "오토바",
+   "count": 13,
    "items": [
     {
-     "title": "외국인 오토바이 불법배달 1000명 넘게 적발…작년 20배",
-     "link": "https://biz.heraldcorp.com/article/10954469?ref=naver",
-     "t": "2026-11-30T21:45:00+09:00",
-     "by": "biz.heraldcorp.com"
+     "title": "홍호수 목사, ‘중독예방 3,400km 오토바이 국토순례’ 출정",
+     "link": "https://www.christiantoday.co.kr/news/379009",
+     "t": "2026-12-01T20:04:00+09:00",
+     "by": "christiantoday.co.kr"
     },
     {
-     "title": "법무부, '외국인 오토바이 불법 배달' 수사 강화",
-     "link": "https://www.ytn.co.kr/_ln/0103_202611301748361040",
-     "t": "2026-11-30T17:48:00+09:00",
-     "by": "ytn.co.kr"
+     "title": "신호 위반 트럭이 오토바이 들이받아…30대 숨져",
+     "link": "https://www.nocutnews.co.kr/news/6615597?utm_source=naver&utm_medium=article&utm_campaign=20261201200029",
+     "t": "2026-12-01T20:01:00+09:00",
+     "by": "nocutnews.co.kr"
     },
     {
-     "title": "유학생 비자 외국인 오토바이 음식 불법 배달 단속 강화",
-     "link": "https://biz.sbs.co.kr/article_hub/20000349816?division=NAVER",
-     "t": "2026-11-30T17:28:00+09:00",
-     "by": "biz.sbs.co.kr"
+     "title": "군산 나운동 사거리서 트럭과 충돌한 30대 오토바이 운전자 숨져",
+     "link": "https://www.news1.kr/local/jeonbuk/6372562",
+     "t": "2026-12-01T19:45:00+09:00",
+     "by": "news1.kr"
     },
     {
-     "title": "외국인 오토바이 불법배달 1천명 넘게 적발…\"명의대여 수사 강화\"",
-     "link": "https://www.yna.co.kr/view/AKR20261130149400004?input=1195m",
-     "t": "2026-11-30T17:11:00+09:00",
+     "title": "군산서 신호위반 트럭과 오토바이 충돌…1명 숨져",
+     "link": "https://www.yna.co.kr/view/AKR20261201185500055?input=1195m",
+     "t": "2026-12-01T19:40:00+09:00",
      "by": "yna.co.kr"
+    },
+    {
+     "title": "모브링크, 배달 라이더 위한 오토바이 리스 서비스 강화…초기 부담 낮...",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=402238",
+     "t": "2026-12-01T17:10:00+09:00",
+     "by": "fntoday.co.kr"
     }
    ]
   }

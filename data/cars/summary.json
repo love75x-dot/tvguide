@@ -1,17 +1,56 @@
 {
- "updated": "2026-12-01T16:08:38.019814+09:00",
+ "updated": "2026-12-01T17:08:35.289306+09:00",
  "hot": [
   {
    "name": "렉스턴",
-   "count": 5,
+   "count": 6,
    "prev": 1,
    "rise": -8,
    "moto": false,
    "why": []
   },
   {
-   "name": "싼타페",
+   "name": "아반떼",
+   "count": 5,
+   "prev": 0,
+   "rise": 0,
+   "moto": false,
+   "why": [
+    "판매 1위",
+    "중고차 시세"
+   ]
+  },
+  {
+   "name": "투싼",
    "count": 4,
+   "prev": 1,
+   "rise": 3,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
+  },
+  {
+   "name": "G80",
+   "count": 3,
+   "prev": 1,
+   "rise": -3,
+   "moto": false,
+   "why": [
+    "가격 인하"
+   ]
+  },
+  {
+   "name": "그랑 콜레오스",
+   "count": 3,
+   "prev": 1,
+   "rise": -9,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "싼타페",
+   "count": 3,
    "prev": 1,
    "rise": 5,
    "moto": false,
@@ -21,7 +60,7 @@
   },
   {
    "name": "모델 3",
-   "count": 4,
+   "count": 3,
    "prev": 1,
    "rise": 15,
    "moto": false,
@@ -31,13 +70,13 @@
    ]
   },
   {
-   "name": "그랑 콜레오스",
-   "count": 3,
-   "prev": 1,
-   "rise": -9,
+   "name": "X5",
+   "count": 2,
+   "prev": 0,
+   "rise": 1,
    "moto": false,
    "why": [
-    "가격 인하"
+    "사전계약"
    ]
   },
   {
@@ -49,16 +88,6 @@
    "why": []
   },
   {
-   "name": "G80",
-   "count": 2,
-   "prev": 1,
-   "rise": -3,
-   "moto": false,
-   "why": [
-    "가격 인하"
-   ]
-  },
-  {
    "name": "모델 Y",
    "count": 2,
    "prev": 3,
@@ -68,37 +97,17 @@
     "중고차 시세",
     "리콜"
    ]
-  },
-  {
-   "name": "PV5",
-   "count": 2,
-   "prev": 4,
-   "rise": 2,
-   "moto": false,
-   "why": [
-    "출시"
-   ]
-  },
-  {
-   "name": "EV3",
-   "count": 2,
-   "prev": 1,
-   "rise": 3,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "아반떼",
-   "count": 2,
-   "prev": 0,
-   "rise": 0,
-   "moto": false,
-   "why": [
-    "중고차 시세"
-   ]
   }
  ],
  "calendar": [
+  {
+   "name": "X5",
+   "status": "presale",
+   "date": "2026-12-01",
+   "title": "카빌리지, BMW X5 풀체인지 사전계약 특판 기획전 진행",
+   "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57024",
+   "moto": false
+  },
   {
    "name": "GV80",
    "status": "out",
@@ -129,14 +138,6 @@
    "date": "2026-12-01",
    "title": "'PV5 WAV' 대항마 등장…토요타 '시에나 휠체어 모델' 출시",
    "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905091",
-   "moto": false
-  },
-  {
-   "name": "렉스턴",
-   "status": "tbd",
-   "date": null,
-   "title": "KGM, 내년 신차 '렉스턴 PHEV' 외장 공개",
-   "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430769",
    "moto": false
   }
  ]

@@ -102,7 +102,7 @@
     }
    ],
    "first": "00:08",
-   "last": "18:10",
+   "last": "19:08",
    "best": 1,
    "hours": [
     "00:08",
@@ -121,15 +121,16 @@
     "15:10",
     "16:08",
     "17:08",
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 14
+    "nate_pop": 20,
+    "nate_int": 12
    },
    "count": 13,
    "inrank": true
@@ -305,7 +306,7 @@
     }
    ],
    "first": "00:08",
-   "last": "18:10",
+   "last": "19:08",
    "best": 1,
    "hours": [
     "00:08",
@@ -326,15 +327,16 @@
     "15:10",
     "16:08",
     "17:08",
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 3
+    "nate_pop": 9,
+    "nate_int": 5
    },
    "count": 23,
    "inrank": true
@@ -608,7 +610,7 @@
     }
    ],
    "first": "00:08",
-   "last": "18:10",
+   "last": "19:08",
    "best": 3,
    "hours": [
     "00:08",
@@ -628,7 +630,8 @@
     "15:10",
     "16:08",
     "17:08",
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
@@ -636,7 +639,7 @@
    ],
    "now": {
     "nate_pop": 24,
-    "nate_int": 15
+    "nate_int": 17
    },
    "count": 5,
    "inrank": true
@@ -648,13 +651,15 @@
     "김재중, 머무르 '인기가요' 1위에 분노…\"진짜 1위는 AI 아닌 무대 위 가...",
     "\"AI도 못 이기는 미모\"라더니…카리나 산타걸 무대, 몸매 겨냥 성적 댓글...",
     "카리나 산타복 얼마나 난리길래…'전 남친' 이재욱 영상에 댓글만 7900...",
-    "'산타걸' 카리나, 쏟아진 찬사 이면에…선 넘은 성희롱 댓글까지 '눈살' [..."
+    "'산타걸' 카리나, 쏟아진 찬사 이면에…선 넘은 성희롱 댓글까지 '눈살' [...",
+    "산타걸 레전드 찍은 카리나, 청청 패션까지 완벽 소화…같은 곡 다른 분위..."
    ],
    "links": [
     "https://news.nate.com/view/20261130n05000",
     "https://news.nate.com/view/20261201n19330",
     "https://news.nate.com/view/20261201n24727",
-    "https://news.nate.com/view/20261201n18143"
+    "https://news.nate.com/view/20261201n18143",
+    "https://news.nate.com/view/20261201n28720"
    ],
    "articles": [
     {
@@ -676,10 +681,15 @@
      "title": "'산타걸' 카리나, 쏟아진 찬사 이면에…선 넘은 성희롱 댓글까지 '눈살' [...",
      "link": "https://news.nate.com/view/20261201n18143",
      "media": "엑스포츠뉴스"
+    },
+    {
+     "title": "산타걸 레전드 찍은 카리나, 청청 패션까지 완벽 소화…같은 곡 다른 분위...",
+     "link": "https://news.nate.com/view/20261201n28720",
+     "media": "뉴스엔"
     }
    ],
    "first": "00:08",
-   "last": "18:10",
+   "last": "19:08",
    "best": 3,
    "hours": [
     "00:08",
@@ -692,17 +702,18 @@
     "07:08",
     "16:08",
     "17:08",
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
-    "nate_int": 6
+    "nate_pop": 7,
+    "nate_int": 8
    },
-   "count": 4,
+   "count": 5,
    "inrank": true
   },
   {
@@ -947,7 +958,7 @@
     }
    ],
    "first": "00:08",
-   "last": "18:10",
+   "last": "19:08",
    "best": 1,
    "hours": [
     "00:08",
@@ -963,15 +974,16 @@
     "15:10",
     "16:08",
     "17:08",
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 18,
-    "nate_int": 13
+    "nate_pop": 17,
+    "nate_int": 19
    },
    "count": 6,
    "inrank": true
@@ -983,13 +995,17 @@
     "'세븐♥' 이다해, 출산 D-1…마지막까지 무알콜 맥주 파티 \"내일 파이팅\"",
     "'세븐♥' 이다해, 첫째 딸 출산은 한국→산후조리는 중국? '갑론을박'",
     "'세븐♥' 이다해, 12월 1일 첫딸 출산…D-1까지 무알콜 맥주 파티",
-    "'세븐♥' 이다해 \"中서 출산한다더니 韓병원 다니냐\"…검진 영상 '비판 쇄..."
+    "'세븐♥' 이다해 \"中서 출산한다더니 韓병원 다니냐\"…검진 영상 '비판 쇄...",
+    "세븐♥이다해, 부모 됐다…결혼 3년 만 득녀 \"산모·아이 모두 건강\"",
+    "세븐♥이다해, 오늘(1일) 엄빠 된다…제왕절개로 첫 딸 출산"
    ],
    "links": [
     "https://news.nate.com/view/20261130n33751",
     "https://news.nate.com/view/20261201n02431",
     "https://news.nate.com/view/20261201n01862",
-    "https://news.nate.com/view/20261201n12493"
+    "https://news.nate.com/view/20261201n12493",
+    "https://news.nate.com/view/20261201n33089",
+    "https://news.nate.com/view/20261201n12538"
    ],
    "articles": [
     {
@@ -1011,10 +1027,20 @@
      "title": "'세븐♥' 이다해 \"中서 출산한다더니 韓병원 다니냐\"…검진 영상 '비판 쇄...",
      "link": "https://news.nate.com/view/20261201n12493",
      "media": "OSEN"
+    },
+    {
+     "title": "세븐♥이다해, 부모 됐다…결혼 3년 만 득녀 \"산모·아이 모두 건강\"",
+     "link": "https://news.nate.com/view/20261201n33089",
+     "media": "TV리포트"
+    },
+    {
+     "title": "세븐♥이다해, 오늘(1일) 엄빠 된다…제왕절개로 첫 딸 출산",
+     "link": "https://news.nate.com/view/20261201n12538",
+     "media": "스포츠경향"
     }
    ],
    "first": "00:08",
-   "last": "16:08",
+   "last": "19:08",
    "best": 1,
    "hours": [
     "00:08",
@@ -1033,15 +1059,19 @@
     "13:08",
     "14:08",
     "15:10",
-    "16:08"
+    "16:08",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
-   "now": {},
-   "count": 4,
-   "inrank": false
+   "now": {
+    "nate_pop": 5,
+    "nate_int": 7
+   },
+   "count": 6,
+   "inrank": true
   },
   {
    "id": "c17",
@@ -1387,7 +1417,7 @@
     }
    ],
    "first": "00:08",
-   "last": "18:10",
+   "last": "19:08",
    "best": 4,
    "hours": [
     "00:08",
@@ -1405,15 +1435,16 @@
     "15:10",
     "16:08",
     "17:08",
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 19
+    "nate_pop": 19,
+    "nate_int": 18
    },
    "count": 6,
    "inrank": true
@@ -1442,7 +1473,7 @@
     }
    ],
    "first": "00:08",
-   "last": "18:10",
+   "last": "19:08",
    "best": 21,
    "hours": [
     "00:08",
@@ -1453,15 +1484,15 @@
     "05:08",
     "06:08",
     "07:08",
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 38
+    "nate_int": 49
    },
    "count": 2,
    "inrank": true
@@ -1666,7 +1697,7 @@
     }
    ],
    "first": "00:08",
-   "last": "18:10",
+   "last": "19:08",
    "best": 3,
    "hours": [
     "00:08",
@@ -1679,15 +1710,15 @@
     "15:10",
     "16:08",
     "17:08",
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 15,
-    "nate_int": 17
+    "nate_int": 41
    },
    "count": 5,
    "inrank": true
@@ -2194,7 +2225,7 @@
     }
    ],
    "first": "03:10",
-   "last": "18:10",
+   "last": "19:08",
    "best": 1,
    "hours": [
     "03:10",
@@ -2208,15 +2239,16 @@
     "15:10",
     "16:08",
     "17:08",
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 7,
-    "nate_int": 9
+    "nate_pop": 15,
+    "nate_int": 14
    },
    "count": 5,
    "inrank": true
@@ -2561,11 +2593,13 @@
    "title": "'고지용과 이혼' 허양임, 일찍 철든 아들 승재에 눈물 \"기특하고 미안해\"",
    "titles": [
     "'고지용과 이혼' 허양임, 일찍 철든 아들 승재에 눈물 \"기특하고 미안해\"",
-    "'고지용과 이혼' 허양임, 너무 일찍 철든 아들에 눈물…\"기특하고 미안해\" ..."
+    "'고지용과 이혼' 허양임, 너무 일찍 철든 아들에 눈물…\"기특하고 미안해\" ...",
+    "'윤정수♥' 원진서, 2세 사주 보다가 눈물 \"언제 아이 가지나, 너무 늦어\""
    ],
    "links": [
     "https://news.nate.com/view/20261201n02403",
-    "https://news.nate.com/view/20261201n03827"
+    "https://news.nate.com/view/20261201n03827",
+    "https://news.nate.com/view/20261201n34510"
    ],
    "articles": [
     {
@@ -2577,10 +2611,15 @@
      "title": "'고지용과 이혼' 허양임, 너무 일찍 철든 아들에 눈물…\"기특하고 미안해\" ...",
      "link": "https://news.nate.com/view/20261201n03827",
      "media": "엑스포츠뉴스"
+    },
+    {
+     "title": "'윤정수♥' 원진서, 2세 사주 보다가 눈물 \"언제 아이 가지나, 너무 늦어\"",
+     "link": "https://news.nate.com/view/20261201n34510",
+     "media": "스포츠조선"
     }
    ],
    "first": "07:08",
-   "last": "18:10",
+   "last": "19:08",
    "best": 9,
    "hours": [
     "07:08",
@@ -2590,17 +2629,17 @@
     "11:08",
     "12:08",
     "17:08",
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 28,
-    "nate_int": 39
+    "nate_pop": 18
    },
-   "count": 2,
+   "count": 3,
    "inrank": true
   },
   {
@@ -2707,7 +2746,7 @@
     }
    ],
    "first": "07:08",
-   "last": "18:10",
+   "last": "19:08",
    "best": 14,
    "hours": [
     "07:08",
@@ -2719,15 +2758,15 @@
     "13:08",
     "16:08",
     "17:08",
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 16,
-    "nate_int": 30
+    "nate_int": 47
    },
    "count": 4,
    "inrank": true
@@ -2756,7 +2795,7 @@
     }
    ],
    "first": "07:08",
-   "last": "18:10",
+   "last": "19:08",
    "best": 6,
    "hours": [
     "07:08",
@@ -2767,15 +2806,16 @@
     "12:08",
     "13:08",
     "14:08",
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 20
+    "nate_pop": 22,
+    "nate_int": 38
    },
    "count": 2,
    "inrank": true
@@ -2830,12 +2870,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_pop": 29,
-    "nate_int": 42
-   },
+   "now": {},
    "count": 3,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c61",
@@ -2929,7 +2966,7 @@
     }
    ],
    "first": "08:10",
-   "last": "18:10",
+   "last": "19:08",
    "best": 12,
    "hours": [
     "08:10",
@@ -2942,15 +2979,16 @@
     "15:10",
     "16:08",
     "17:08",
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 27,
-    "nate_int": 26
+    "nate_pop": 26,
+    "nate_int": 22
    },
    "count": 1,
    "inrank": true
@@ -3068,7 +3106,7 @@
     }
    ],
    "first": "09:08",
-   "last": "18:10",
+   "last": "19:08",
    "best": 8,
    "hours": [
     "09:08",
@@ -3080,14 +3118,15 @@
     "15:10",
     "16:08",
     "17:08",
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 23
+    "nate_int": 37
    },
    "count": 1,
    "inrank": true
@@ -3129,33 +3168,45 @@
    "id": "c69",
    "title": "조윤희, 이혼 6년 차에도 \"솔로인 삶, 여전히 용기 필요해\"(솔로라서2)",
    "titles": [
-    "조윤희, 이혼 6년 차에도 \"솔로인 삶, 여전히 용기 필요해\"(솔로라서2)"
+    "조윤희, 이혼 6년 차에도 \"솔로인 삶, 여전히 용기 필요해\"(솔로라서2)",
+    "황정음, '솔로라서2' MC 자리 내줬지만…조윤희에 \"홧띵띵♥\""
    ],
    "links": [
-    "https://news.nate.com/view/20261201n04771"
+    "https://news.nate.com/view/20261201n04771",
+    "https://news.nate.com/view/20261201n33521"
    ],
    "articles": [
     {
      "title": "조윤희, 이혼 6년 차에도 \"솔로인 삶, 여전히 용기 필요해\"(솔로라서2)",
      "link": "https://news.nate.com/view/20261201n04771",
      "media": "뉴스엔"
+    },
+    {
+     "title": "황정음, '솔로라서2' MC 자리 내줬지만…조윤희에 \"홧띵띵♥\"",
+     "link": "https://news.nate.com/view/20261201n33521",
+     "media": "스포츠조선"
     }
    ],
    "first": "09:08",
-   "last": "12:08",
-   "best": 11,
+   "last": "19:08",
+   "best": 8,
    "hours": [
     "09:08",
     "10:10",
     "11:08",
-    "12:08"
+    "12:08",
+    "19:08"
    ],
    "srcs": [
-    "nate_int"
+    "nate_int",
+    "nate_pop"
    ],
-   "now": {},
-   "count": 1,
-   "inrank": false
+   "now": {
+    "nate_pop": 8,
+    "nate_int": 15
+   },
+   "count": 2,
+   "inrank": true
   },
   {
    "id": "c70",
@@ -3368,7 +3419,7 @@
     }
    ],
    "first": "11:08",
-   "last": "18:10",
+   "last": "19:08",
    "best": 3,
    "hours": [
     "11:08",
@@ -3378,14 +3429,15 @@
     "15:10",
     "16:08",
     "17:08",
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 35
+    "nate_int": 34
    },
    "count": 1,
    "inrank": true
@@ -3601,7 +3653,7 @@
     }
    ],
    "first": "12:08",
-   "last": "18:10",
+   "last": "19:08",
    "best": 1,
    "hours": [
     "12:08",
@@ -3610,7 +3662,8 @@
     "15:10",
     "16:08",
     "17:08",
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
@@ -3640,7 +3693,7 @@
     }
    ],
    "first": "12:08",
-   "last": "18:10",
+   "last": "19:08",
    "best": 5,
    "hours": [
     "12:08",
@@ -3649,14 +3702,15 @@
     "15:10",
     "16:08",
     "17:08",
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 34
+    "nate_int": 35
    },
    "count": 1,
    "inrank": true
@@ -3775,7 +3829,7 @@
     }
    ],
    "first": "12:08",
-   "last": "18:10",
+   "last": "19:08",
    "best": 10,
    "hours": [
     "12:08",
@@ -3784,14 +3838,15 @@
     "15:10",
     "16:08",
     "17:08",
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 24
+    "nate_int": 21
    },
    "count": 1,
    "inrank": true
@@ -3841,21 +3896,22 @@
     }
    ],
    "first": "12:08",
-   "last": "18:10",
+   "last": "19:08",
    "best": 10,
    "hours": [
     "12:08",
     "13:08",
     "14:08",
     "17:08",
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 40
+    "nate_int": 48
    },
    "count": 5,
    "inrank": true
@@ -4063,7 +4119,7 @@
     }
    ],
    "first": "13:08",
-   "last": "18:10",
+   "last": "19:08",
    "best": 12,
    "hours": [
     "13:08",
@@ -4071,7 +4127,8 @@
     "15:10",
     "16:08",
     "17:08",
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
@@ -4079,7 +4136,7 @@
    ],
    "now": {
     "nate_pop": 25,
-    "nate_int": 32
+    "nate_int": 31
    },
    "count": 1,
    "inrank": true
@@ -4108,19 +4165,19 @@
     }
    ],
    "first": "13:08",
-   "last": "18:10",
+   "last": "19:08",
    "best": 10,
    "hours": [
     "13:08",
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 12,
-    "nate_int": 10
+    "nate_int": 42
    },
    "count": 2,
    "inrank": true
@@ -4246,22 +4303,23 @@
     }
    ],
    "first": "14:08",
-   "last": "18:10",
+   "last": "19:08",
    "best": 6,
    "hours": [
     "14:08",
     "15:10",
     "16:08",
     "17:08",
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 25
+    "nate_pop": 30,
+    "nate_int": 30
    },
    "count": 3,
    "inrank": true
@@ -4283,22 +4341,23 @@
     }
    ],
    "first": "14:08",
-   "last": "18:10",
+   "last": "19:08",
    "best": 2,
    "hours": [
     "14:08",
     "15:10",
     "16:08",
     "17:08",
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 31
+    "nate_pop": 29,
+    "nate_int": 32
    },
    "count": 1,
    "inrank": true
@@ -4416,22 +4475,23 @@
     }
    ],
    "first": "14:08",
-   "last": "18:10",
+   "last": "19:08",
    "best": 5,
    "hours": [
     "14:08",
     "15:10",
     "16:08",
     "17:08",
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 7
+    "nate_pop": 11,
+    "nate_int": 9
    },
    "count": 1,
    "inrank": true
@@ -4668,19 +4728,20 @@
     }
    ],
    "first": "16:08",
-   "last": "18:10",
+   "last": "19:08",
    "best": 13,
    "hours": [
     "16:08",
     "17:08",
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 36
+    "nate_int": 44
    },
    "count": 1,
    "inrank": true
@@ -4702,20 +4763,21 @@
     }
    ],
    "first": "16:08",
-   "last": "18:10",
+   "last": "19:08",
    "best": 17,
    "hours": [
     "16:08",
     "17:08",
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 17,
-    "nate_int": 22
+    "nate_pop": 23,
+    "nate_int": 23
    },
    "count": 1,
    "inrank": true
@@ -4737,19 +4799,20 @@
     }
    ],
    "first": "17:08",
-   "last": "18:10",
+   "last": "19:08",
    "best": 3,
    "hours": [
     "17:08",
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3,
-    "nate_int": 4
+    "nate_pop": 6,
+    "nate_int": 6
    },
    "count": 1,
    "inrank": true
@@ -4771,19 +4834,20 @@
     }
    ],
    "first": "17:08",
-   "last": "18:10",
+   "last": "19:08",
    "best": 12,
    "hours": [
     "17:08",
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 33
+    "nate_pop": 27,
+    "nate_int": 40
    },
    "count": 1,
    "inrank": true
@@ -4815,11 +4879,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 41
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c116",
@@ -4848,11 +4910,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 43
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c117",
@@ -4871,18 +4931,19 @@
     }
    ],
    "first": "18:10",
-   "last": "18:10",
+   "last": "19:08",
    "best": 5,
    "hours": [
-    "18:10"
+    "18:10",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 8
+    "nate_pop": 10,
+    "nate_int": 11
    },
    "count": 1,
    "inrank": true
@@ -4912,8 +4973,171 @@
    "srcs": [
     "nate_int"
    ],
+   "now": {},
+   "count": 1,
+   "inrank": false
+  },
+  {
+   "id": "c119",
+   "title": "♥신민아 말 맞았다…김우빈, '택배 중독' 실토 \"지금도 집 앞에 2개 ...",
+   "titles": [
+    "♥신민아 말 맞았다…김우빈, '택배 중독' 실토 \"지금도 집 앞에 2개 ..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261201n33406"
+   ],
+   "articles": [
+    {
+     "title": "♥신민아 말 맞았다…김우빈, '택배 중독' 실토 \"지금도 집 앞에 2개 ...",
+     "link": "https://news.nate.com/view/20261201n33406",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "19:08",
+   "last": "19:08",
+   "best": 2,
+   "hours": [
+    "19:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
    "now": {
-    "nate_int": 48
+    "nate_pop": 2,
+    "nate_int": 2
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c120",
+   "title": "[단독]개그맨 故김보규, 혈액암 투병 중이었다…웃음 남기고 떠난 'MC...",
+   "titles": [
+    "[단독]개그맨 故김보규, 혈액암 투병 중이었다…웃음 남기고 떠난 'MC..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261201n32866"
+   ],
+   "articles": [
+    {
+     "title": "[단독]개그맨 故김보규, 혈액암 투병 중이었다…웃음 남기고 떠난 'MC...",
+     "link": "https://news.nate.com/view/20261201n32866",
+     "media": "스타뉴스"
+    }
+   ],
+   "first": "19:08",
+   "last": "19:08",
+   "best": 3,
+   "hours": [
+    "19:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 3,
+    "nate_int": 4
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c121",
+   "title": "\"관상이 바뀌었다\" 던, 팬 결혼식 깜짝 등장…달라진 외모 눈길",
+   "titles": [
+    "\"관상이 바뀌었다\" 던, 팬 결혼식 깜짝 등장…달라진 외모 눈길"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261201n30817"
+   ],
+   "articles": [
+    {
+     "title": "\"관상이 바뀌었다\" 던, 팬 결혼식 깜짝 등장…달라진 외모 눈길",
+     "link": "https://news.nate.com/view/20261201n30817",
+     "media": "스포츠서울"
+    }
+   ],
+   "first": "19:08",
+   "last": "19:08",
+   "best": 12,
+   "hours": [
+    "19:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 12,
+    "nate_int": 29
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c122",
+   "title": "이병헌, 아내 가방 구매는 쓸데없다더니…♥이민정 \"딸에겐 가방 3개 선물...",
+   "titles": [
+    "이병헌, 아내 가방 구매는 쓸데없다더니…♥이민정 \"딸에겐 가방 3개 선물..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261201n33997"
+   ],
+   "articles": [
+    {
+     "title": "이병헌, 아내 가방 구매는 쓸데없다더니…♥이민정 \"딸에겐 가방 3개 선물...",
+     "link": "https://news.nate.com/view/20261201n33997",
+     "media": "엑스포츠뉴스"
+    }
+   ],
+   "first": "19:08",
+   "last": "19:08",
+   "best": 16,
+   "hours": [
+    "19:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 16,
+    "nate_int": 28
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c123",
+   "title": "A2O LITE 아이찡, 깜찍하게 볼하트 [포토엔HD]",
+   "titles": [
+    "A2O LITE 아이찡, 깜찍하게 볼하트 [포토엔HD]"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261201n33196"
+   ],
+   "articles": [
+    {
+     "title": "A2O LITE 아이찡, 깜찍하게 볼하트 [포토엔HD]",
+     "link": "https://news.nate.com/view/20261201n33196",
+     "media": "뉴스엔"
+    }
+   ],
+   "first": "19:08",
+   "last": "19:08",
+   "best": 28,
+   "hours": [
+    "19:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 28,
+    "nate_int": 39
    },
    "count": 1,
    "inrank": true
@@ -5071,9 +5295,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "19:08",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-01T18:10:41.659976+09:00",
+ "updated": "2026-12-01T19:08:25.610882+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

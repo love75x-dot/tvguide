@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-01T18:10:48.937341+09:00",
+ "updated": "2026-12-01T19:08:32.223651+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 50,
+   "count": 49,
    "angles": [
     "부작용",
     "에 좋은",
     "효능"
    ],
    "items": [
+    {
+     "title": "HK이노엔, 연속 혈당 측정기 '덱스콤 G7' 국내 공급 전담",
+     "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200365",
+     "t": "2026-12-01T18:18:00+09:00",
+     "by": "doctorsnews.co.kr"
+    },
     {
      "title": "월 30만원 혈당 측정기 3만~6만원에…카카오헬스케어, HK이노엔과 손잡았...",
      "link": "https://www.donga.com/news/Health/article/all/20261201/135124213/2",
@@ -34,12 +40,6 @@
      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453405",
      "t": "2026-12-01T16:52:00+09:00",
      "by": "businesspost.co.kr"
-    },
-    {
-     "title": "[TOP's Pick] [제약] HK이노엔-카카오헬스케어, 연속 혈당 측정기 사업 협...",
-     "link": "https://www.topdaily.kr/articles/113238",
-     "t": "2026-12-01T16:07:00+09:00",
-     "by": "topdaily.kr"
     }
    ]
   },
@@ -87,11 +87,17 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 16,
+   "count": 17,
    "angles": [
     "부작용"
    ],
    "items": [
+    {
+     "title": "고지혈증·당뇨·고혈압 겹쳤을 때... 약사가 알려주는 1·2·3순위 영양...",
+     "link": "https://www.insight.co.kr/news/584350",
+     "t": "2026-12-01T19:04:00+09:00",
+     "by": "insight.co.kr"
+    },
     {
      "title": "당뇨 앓고 있다면 안과 검진으로 눈 건강 관리 해야",
      "link": "https://www.eroun.net/news/articleView.html?idxno=97120",
@@ -114,12 +120,6 @@
      "title": "‘당뇨 전 단계’ 이선민, 담배 끊었는데 “큰일 났다”…무슨 일?",
      "link": "https://kormedi.com/?p=2914798",
      "t": "2026-11-30T19:10:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "시린 발 녹이려다 화상 입을수도⋯당뇨 환자가 피해야 할 발 관리 습관...",
-     "link": "https://kormedi.com/?p=2915305",
-     "t": "2026-11-30T16:03:00+09:00",
      "by": "kormedi.com"
     }
    ]
@@ -208,7 +208,7 @@
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 13,
+   "count": 12,
    "angles": [
     "에 좋은"
    ],
@@ -286,46 +286,6 @@
    ]
   },
   {
-   "name": "비염",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "코막힘·비염에 효과 있다는 화장품… 식약처, 온라인 부당광고 127건 적...",
-     "link": "http://www.kdfnews.com/news/articleView.html?idxno=191678",
-     "t": "2026-12-01T17:52:00+09:00",
-     "by": "kdfnews.com"
-    },
-    {
-     "title": "\"코가 뻥 뚫린다더니\"...비염 치료 효과 내세운 화장품 127건 적발",
-     "link": "https://www.jtv.co.kr/news/article.php?id=72404",
-     "t": "2026-12-01T11:16:00+09:00",
-     "by": "jtv.co.kr"
-    },
-    {
-     "title": "화장품이 코막힘·비염 치료? 식약처, 부당광고 127건 적발",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290064&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "t": "2026-12-01T10:01:00+09:00",
-     "by": "ohmynews.com"
-    },
-    {
-     "title": "비염 걸린 코 '뻥' 뚫는 감기크림?…화장품 부당광고 127건 적발",
-     "link": "https://www.news1.kr/bio/general/6371496",
-     "t": "2026-12-01T09:53:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "“비염·감기 완화 화장품?”…식약처, 부당광고 127건 적발",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612010040",
-     "t": "2026-12-01T09:10:00+09:00",
-     "by": "sentv.co.kr"
-    }
-   ]
-  },
-  {
    "name": "콜라겐",
    "kind": "영양제",
    "count": 9,
@@ -366,13 +326,19 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 7,
+   "count": 8,
    "angles": [
     "부작용",
     "에 좋은",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "고지혈증·당뇨·고혈압 겹쳤을 때... 약사가 알려주는 1·2·3순위 영양...",
+     "link": "https://www.insight.co.kr/news/584350",
+     "t": "2026-12-01T19:04:00+09:00",
+     "by": "insight.co.kr"
+    },
     {
      "title": "선천성 심장질환 위험 높이는 \"고혈압\"",
      "link": "http://www.whosaeng.com/175801",
@@ -396,19 +362,53 @@
      "link": "http://aftertherain.kr/sub/contents/view.php?seq=98484",
      "t": "2026-11-30T19:40:00+09:00",
      "by": "aftertherain.kr"
+    }
+   ]
+  },
+  {
+   "name": "비염",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "코막힘·비염에 효과 있다는 화장품… 식약처, 온라인 부당광고 127건 적...",
+     "link": "http://www.kdfnews.com/news/articleView.html?idxno=191678",
+     "t": "2026-12-01T17:52:00+09:00",
+     "by": "kdfnews.com"
     },
     {
-     "title": "\"만성질환 주치의 역할\"...고혈압·당뇨병 의료비 복원 촉구",
-     "link": "https://www.kado.net/news/articleView.html?idxno=2088245",
-     "t": "2026-11-30T17:54:00+09:00",
-     "by": "kado.net"
+     "title": "\"코가 뻥 뚫린다더니\"...비염 치료 효과 내세운 화장품 127건 적발",
+     "link": "https://www.jtv.co.kr/news/article.php?id=72404",
+     "t": "2026-12-01T11:16:00+09:00",
+     "by": "jtv.co.kr"
+    },
+    {
+     "title": "화장품이 코막힘·비염 치료? 식약처, 부당광고 127건 적발",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290064&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "t": "2026-12-01T10:01:00+09:00",
+     "by": "ohmynews.com"
+    },
+    {
+     "title": "비염 걸린 코 '뻥' 뚫는 감기크림?…화장품 부당광고 127건 적발",
+     "link": "https://www.news1.kr/bio/general/6371496",
+     "t": "2026-12-01T09:53:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "“비염·감기 완화 화장품?”…식약처, 부당광고 127건 적발",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612010040",
+     "t": "2026-12-01T09:10:00+09:00",
+     "by": "sentv.co.kr"
     }
    ]
   },
   {
    "name": "오미자",
    "kind": "식품·제철",
-   "count": 7,
+   "count": 6,
    "angles": [],
    "items": [
     {
@@ -446,11 +446,10 @@
   {
    "name": "유방암",
    "kind": "질환·증상",
-   "count": 7,
+   "count": 6,
    "angles": [
     "부작용",
-    "에 좋은",
-    "효능"
+    "에 좋은"
    ],
    "items": [
     {
@@ -522,48 +521,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112701489.html",
      "t": "2026-11-29T05:01:00+09:00",
      "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "에 좋은",
-    "먹는 법",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "만성질환 예방, 정기검진으로 혈압과 혈당 의 작은 변화부터 관리 해야",
-     "link": "https://www.livesnews.com/news/article.html?no=66538",
-     "t": "2026-12-01T12:08:00+09:00",
-     "by": "livesnews.com"
-    },
-    {
-     "title": "푸룬, 겨울철 혈압 관리에 필요한 영양소도 풍부",
-     "link": "https://www.dt.co.kr/article/12098088?ref=naver",
-     "t": "2026-12-01T09:00:00+09:00",
-     "by": "dt.co.kr"
-    },
-    {
-     "title": "충주 어르신 '셀프 건강 관리 ' 정착…혈압 측정률 5배 껑충",
-     "link": "https://www.bzeronews.com/news/articleView.html?idxno=826092",
-     "t": "2026-12-01T09:00:00+09:00",
-     "by": "bzeronews.com"
-    },
-    {
-     "title": "식이섬유 섭취 하면 혈압 낮아지는 이유 밝혀져…장내 산성 환경이 핵심",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628562",
-     "t": "2026-12-01T08:54:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "KGC, 겨울철 기온 급락에 따른 혈압 상승 위험 짚어…홍삼 혈행 연구 2건...",
-     "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33526",
-     "t": "2026-11-30T12:26:00+09:00",
-     "by": "fieldnews.kr"
     }
    ]
   },
@@ -690,6 +647,47 @@
    ]
   },
   {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "만성질환 예방, 정기검진으로 혈압과 혈당 의 작은 변화부터 관리 해야",
+     "link": "https://www.livesnews.com/news/article.html?no=66538",
+     "t": "2026-12-01T12:08:00+09:00",
+     "by": "livesnews.com"
+    },
+    {
+     "title": "푸룬, 겨울철 혈압 관리에 필요한 영양소도 풍부",
+     "link": "https://www.dt.co.kr/article/12098088?ref=naver",
+     "t": "2026-12-01T09:00:00+09:00",
+     "by": "dt.co.kr"
+    },
+    {
+     "title": "충주 어르신 '셀프 건강 관리 ' 정착…혈압 측정률 5배 껑충",
+     "link": "https://www.bzeronews.com/news/articleView.html?idxno=826092",
+     "t": "2026-12-01T09:00:00+09:00",
+     "by": "bzeronews.com"
+    },
+    {
+     "title": "KGC, 겨울철 기온 급락에 따른 혈압 상승 위험 짚어…홍삼 혈행 연구 2건...",
+     "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33526",
+     "t": "2026-11-30T12:26:00+09:00",
+     "by": "fieldnews.kr"
+    },
+    {
+     "title": "영하 추위 뒤 영상 10도…널뛰는 날씨, 혈압 관리 어떻게 해야 할까 [건...",
+     "link": "https://www.segye.com/newsView/20261127511584?OutUrl=naver",
+     "t": "2026-11-28T20:02:00+09:00",
+     "by": "segye.com"
+    }
+   ]
+  },
+  {
    "name": "단백질",
    "kind": "영양제",
    "count": 4,
@@ -756,7 +754,7 @@
   {
    "name": "유산균",
    "kind": "영양제",
-   "count": 4,
+   "count": 3,
    "angles": [],
    "items": [
     {
@@ -764,12 +762,6 @@
      "link": "https://zdnet.co.kr/view/?no=20261201115000",
      "t": "2026-12-01T11:50:00+09:00",
      "by": "zdnet.co.kr"
-    },
-    {
-     "title": "쎌바이오텍, 20년 병원 전용 유산균 온라인으로 유통 확대",
-     "link": "https://www.fnnews.com/news/202612010845354912",
-     "t": "2026-12-01T08:49:00+09:00",
-     "by": "fnnews.com"
     },
     {
      "title": "비타민마을 모노밀, 크리스찬한센 세계 특허 유산균 적용 '덴마크 프리...",
@@ -861,6 +853,26 @@
      "link": "https://www.kyeonggi.com/article/20261129580288",
      "t": "2026-11-29T17:38:00+09:00",
      "by": "kyeonggi.com"
+    }
+   ]
+  },
+  {
+   "name": "고지혈증",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "고지혈증·당뇨·고혈압 겹쳤을 때... 약사가 알려주는 1·2·3순위 영양...",
+     "link": "https://www.insight.co.kr/news/584350",
+     "t": "2026-12-01T19:04:00+09:00",
+     "by": "insight.co.kr"
+    },
+    {
+     "title": "고혈압, 고지혈증 고민 무엇이든 물어보세요 / 서울대병원 순환기내과 ...",
+     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98484",
+     "t": "2026-11-30T19:40:00+09:00",
+     "by": "aftertherain.kr"
     }
    ]
   },
@@ -990,26 +1002,6 @@
      "link": "http://www.cancerline.co.kr/html/27459.html",
      "t": "2026-11-30T11:12:00+09:00",
      "by": "cancerline.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "비타민C",
-   "kind": "영양제",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "목 아플 때 비타민C·얼큰 국물 챙겼는데…오히려 독이 될 수도",
-     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202611301556001&code=14",
-     "t": "2026-11-30T15:57:00+09:00",
-     "by": "lady.khan.co.kr"
-    },
-    {
-     "title": "신장암 환자, 녹즙·바나나·비타민C 너무 많이 먹지 마세요",
-     "link": "https://www.hankookilbo.com/news/article/A2026113008260003435?did=NA",
-     "t": "2026-11-30T11:31:00+09:00",
-     "by": "hankookilbo.com"
     }
    ]
   }

@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-01T18:10:48.937341+09:00",
+ "updated": "2026-12-01T19:08:32.223651+09:00",
  "hot": [
   {
    "name": "렉스턴",
-   "count": 6,
+   "count": 7,
    "prev": 1,
    "rise": -8,
    "moto": false,
@@ -37,17 +37,6 @@
    "rise": -9,
    "moto": false,
    "why": []
-  },
-  {
-   "name": "모델 3",
-   "count": 3,
-   "prev": 1,
-   "rise": 15,
-   "moto": false,
-   "why": [
-    "중고차 시세",
-    "리콜"
-   ]
   },
   {
    "name": "G80",
@@ -88,15 +77,20 @@
    ]
   },
   {
-   "name": "모델 Y",
+   "name": "쏘나타",
    "count": 2,
-   "prev": 3,
-   "rise": 6,
+   "prev": 1,
+   "rise": 5,
    "moto": false,
-   "why": [
-    "중고차 시세",
-    "리콜"
-   ]
+   "why": []
+  },
+  {
+   "name": "코나",
+   "count": 2,
+   "prev": 0,
+   "rise": 0,
+   "moto": false,
+   "why": []
   }
  ],
  "calendar": [

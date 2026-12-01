@@ -1,7 +1,386 @@
 {
  "date": "2026-12-01",
- "updated": "2026-12-01T18:10:48.937341+09:00",
+ "updated": "2026-12-01T19:08:32.223651+09:00",
  "articles": [
+  {
+   "title": "이상인 의원 지역 정비 업계 친환경차 정비 전환 지원",
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196760",
+   "t": "2026-12-01T19:06:00+09:00",
+   "by": "ggilbo.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "AI 로봇이 바꾸는 주거의 미래…신성델타테크 ‘레미’, LH AI 모듈러 홈...",
+   "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/01/2026120180208.html",
+   "t": "2026-12-01T19:06:00+09:00",
+   "by": "digitalchosun.dizzo.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[게임 앤 플랫폼] 연말 게임시장 신작 경쟁…배틀그라운드 세계 챔피언...",
+   "link": "https://www.seoultimes.news/news/article.html?no=2000102960",
+   "t": "2026-12-01T19:03:00+09:00",
+   "by": "seoultimes.news",
+   "tags": [
+    "기아"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "SKT·LG유플러스, 5G SA 상용 서비스 시작…내 폰은 뭐가 달라지나",
+   "link": "https://it.donga.com/110045/",
+   "t": "2026-12-01T19:02:00+09:00",
+   "by": "it.donga.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "KGM, 11월 6805대 판매…토레스 EVX 수출 '견인'",
+   "link": "https://www.fnnews.com/news/202612011858284830",
+   "t": "2026-12-01T19:01:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "신차",
+    "KGM·르노·GM",
+    "전기차",
+    "판매·순위"
+   ],
+   "cars": [
+    "토레스"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[ 신차 열전] 렉스턴 PHEVㆍ시에나 WAVㆍ2027 그레나디어",
+   "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612011651398640533",
+   "t": "2026-12-01T19:00:00+09:00",
+   "by": "dnews.co.kr",
+   "tags": [
+    "신차",
+    "KGM·르노·GM",
+    "전기차"
+   ],
+   "cars": [
+    "렉스턴"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차·기아, 11월 61만대 판매…기아 9개월 연속 성장",
+   "link": "https://www.fnnews.com/news/202612011853248701",
+   "t": "2026-12-01T18:55:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "제네시스",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "“한국에서 폐차할 때까지 가장 싸게 탈 수 있는 중형차는?”",
+   "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065606256570034",
+   "t": "2026-12-01T18:48:00+09:00",
+   "by": "thedrive.co.kr",
+   "tags": [
+    "현대",
+    "기아",
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대 엔지니어링, 그룹 통합 충전사업 'E-pit' 출범",
+   "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669158",
+   "t": "2026-12-01T18:46:00+09:00",
+   "by": "kfenews.co.kr",
+   "tags": [
+    "현대",
+    "기아"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대 차그룹, 전기차 충전 시작 2초대로…국내 충전 인프라 확대 적용",
+   "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363569",
+   "t": "2026-12-01T18:44:00+09:00",
+   "by": "biztribune.co.kr",
+   "tags": [
+    "현대",
+    "기아"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[월간자동차] 26년 10월, 신차 ·중고차 시장 동반 반등…전기차 등록 76...",
+   "link": "https://it.donga.com/110047/",
+   "t": "2026-12-01T18:42:00+09:00",
+   "by": "it.donga.com",
+   "tags": [
+    "기아",
+    "제네시스",
+    "KGM·르노·GM",
+    "전기차",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [
+    "중고차 시세"
+   ],
+   "moto": false
+  },
+  {
+   "title": "[단독] 원전·플랜트·데이터센터 공략…민관원팀, 북미서 활로 찾는다",
+   "link": "https://www.sedaily.com/article/20121479?ref=naver",
+   "t": "2026-12-01T18:42:00+09:00",
+   "by": "sedaily.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "\"호남 반도체 클러스터, 10년 간 12만5천명 인력 필요\"",
+   "link": "https://www.namdonews.com/news/articleView.html?idxno=930991",
+   "t": "2026-12-01T18:40:00+09:00",
+   "by": "namdonews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "기아, 멕시코 100만대 돌파…9000억 투자로 ‘EV 영토’ 확장",
+   "link": "https://www.sentv.co.kr/article/view/sentv202612010163",
+   "t": "2026-12-01T18:40:00+09:00",
+   "by": "sentv.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "광주미래차진흥원·환경공단 수장 후보 '적격'",
+   "link": "https://www.namdonews.com/news/articleView.html?idxno=931033",
+   "t": "2026-12-01T18:38:00+09:00",
+   "by": "namdonews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "' 차량 ·사람' 한 점에 집중…구조적 위험 도사리는 시청역 역주행 도로...",
+   "link": "https://www.dailian.co.kr/news/view/1722104/?sc=Naver",
+   "t": "2026-12-01T18:34:00+09:00",
+   "by": "dailian.co.kr",
+   "tags": [
+    "리콜·결함"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "전기차 충전기 앞 기다림 줄인다… 현대차 그룹 20~30초→2초대로",
+   "link": "https://www.seoul.co.kr/news/economy/car/2026/12/01/20261201500296?wlog_tag3=naver",
+   "t": "2026-12-01T18:32:00+09:00",
+   "by": "seoul.co.kr",
+   "tags": [
+    "현대",
+    "기아",
+    "제네시스",
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "광주미래차진흥원장·환경공단 이사장 후보자들 인사청문 적격",
+   "link": "https://www.news1.kr/local/gwangju-jeonnam/6372516",
+   "t": "2026-12-01T18:31:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차 주춤했지만 기아 6% 성장…11월 완성차 5사, 내수·수출 희비",
+   "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90594",
+   "t": "2026-12-01T18:24:00+09:00",
+   "by": "industrynews.co.kr",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "제네시스",
+    "KGM·르노·GM",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "보조금 기다리나?…현대차·기아 11월 전기차 판매 ‘뚝’",
+   "link": "https://www.newstree.kr/article/view/ntr202612010022",
+   "t": "2026-12-01T18:24:00+09:00",
+   "by": "newstree.kr",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [
+    "보조금"
+   ],
+   "moto": false
+  },
+  {
+   "title": "中 BYD, 멕시코 진출 또 좌절",
+   "link": "https://www.fnnews.com/news/202612011822587796",
+   "t": "2026-12-01T18:24:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "11월 국산차 66만5731대 판매…내수 침체 두드러져",
+   "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431078",
+   "t": "2026-12-01T18:22:00+09:00",
+   "by": "daily.hankooki.com",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "제네시스",
+    "KGM·르노·GM",
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대 엔지니어링, 전기차 충전사업 본격 확대…2035년까지 충전기 25만기...",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=329395",
+   "t": "2026-12-01T18:22:00+09:00",
+   "by": "thepublic.kr",
+   "tags": [
+    "현대",
+    "기아"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "11월 완성차 판매 1.0% 감소…기아 홀로 내수·해외 동반 성장",
+   "link": "https://www.econovill.com/news/articleView.html?idxno=759125",
+   "t": "2026-12-01T18:16:00+09:00",
+   "by": "econovill.com",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "제네시스",
+    "KGM·르노·GM",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "국산차 5사 11월 판매 1%↓, 기아 국내·해외 모두 증가...베스트셀링카...",
+   "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769547",
+   "t": "2026-12-01T18:16:00+09:00",
+   "by": "consumernews.co.kr",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "제네시스",
+    "KGM·르노·GM",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "완성차 5사 11월 판매 1%↓… 현대차 내수 1위 탈환",
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3453843",
+   "t": "2026-12-01T18:16:00+09:00",
+   "by": "newscj.com",
+   "tags": [
+    "현대",
+    "기아",
+    "제네시스",
+    "KGM·르노·GM",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [
+    "판매 1위"
+   ],
+   "moto": false
+  },
+  {
+   "title": "한국가스학회 가을 학술대회 353편 최다논문 발표",
+   "link": "https://www.gasnews.com/news/articleView.html?idxno=127978",
+   "t": "2026-12-01T18:14:00+09:00",
+   "by": "gasnews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
   {
    "title": "120톤 쇳덩이가 방산·로봇 소재로…中 저가공세 정면승부",
    "link": "https://www.sedaily.com/article/20121451?ref=naver",
@@ -9,6 +388,24 @@
    "by": "sedaily.com",
    "tags": [
     "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "11월 현대·기아 점유율 95.7%…중견 3사 '한숨'",
+   "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=206589",
+   "t": "2026-12-01T18:12:00+09:00",
+   "by": "sisaon.co.kr",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "제네시스",
+    "KGM·르노·GM",
+    "전기차",
+    "판매·순위"
    ],
    "cars": [],
    "flags": [],
@@ -56,8 +453,8 @@
    "t": "2026-12-01T18:08:00+09:00",
    "by": "enewstoday.co.kr",
    "tags": [
-    "신차",
     "KGM·르노·GM",
+    "신차",
     "전기차",
     "판매·순위"
    ],
@@ -94,18 +491,34 @@
    "moto": false
   },
   {
+   "title": "현대차 10개월째 후진…기아는 9개월 연속 성장",
+   "link": "https://www.sedaily.com/article/20121438?ref=naver",
+   "t": "2026-12-01T18:06:00+09:00",
+   "by": "sedaily.com",
+   "tags": [
+    "현대",
+    "기아",
+    "제네시스",
+    "전기차",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
    "title": "완성차 5사, 11월 66만5731대 판매…전년比 1.0% ↓",
    "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905192",
    "t": "2026-12-01T18:04:00+09:00",
    "by": "newsworks.co.kr",
    "tags": [
-    "신차",
-    "현대",
-    "기아",
-    "제네시스",
     "KGM·르노·GM",
+    "기아",
+    "신차",
     "업계 이슈",
-    "판매·순위"
+    "제네시스",
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -117,11 +530,11 @@
    "t": "2026-12-01T18:02:00+09:00",
    "by": "ajunews.com",
    "tags": [
-    "신차",
-    "현대",
     "수입차",
+    "신차",
+    "업계 이슈",
     "전기차",
-    "업계 이슈"
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -205,14 +618,14 @@
    "t": "2026-12-01T17:59:00+09:00",
    "by": "dailian.co.kr",
    "tags": [
-    "신차",
-    "현대",
-    "기아",
-    "제네시스",
     "KGM·르노·GM",
+    "기아",
     "수입차",
+    "신차",
     "전기차",
-    "판매·순위"
+    "제네시스",
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [
@@ -238,12 +651,12 @@
    "t": "2026-12-01T17:58:00+09:00",
    "by": "viva100.com",
    "tags": [
-    "신차",
-    "현대",
-    "기아",
     "KGM·르노·GM",
+    "기아",
+    "신차",
     "전기차",
-    "판매·순위"
+    "판매·순위",
+    "현대"
    ],
    "cars": [
     "레이"
@@ -281,12 +694,12 @@
    "t": "2026-12-01T17:56:00+09:00",
    "by": "ezyeconomy.com",
    "tags": [
-    "신차",
-    "현대",
-    "기아",
-    "제네시스",
     "KGM·르노·GM",
-    "판매·순위"
+    "기아",
+    "신차",
+    "제네시스",
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -298,9 +711,9 @@
    "t": "2026-12-01T17:54:00+09:00",
    "by": "greened.kr",
    "tags": [
-    "현대",
     "기아",
-    "판매·순위"
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -312,8 +725,8 @@
    "t": "2026-12-01T17:54:00+09:00",
    "by": "mtn.co.kr",
    "tags": [
-    "전기차",
-    "업계 이슈"
+    "업계 이슈",
+    "전기차"
    ],
    "cars": [],
    "flags": [],
@@ -325,8 +738,8 @@
    "t": "2026-12-01T17:54:00+09:00",
    "by": "ekn.kr",
    "tags": [
-    "전기차",
-    "업계 이슈"
+    "업계 이슈",
+    "전기차"
    ],
    "cars": [],
    "flags": [],
@@ -338,8 +751,8 @@
    "t": "2026-12-01T17:52:00+09:00",
    "by": "pinpointnews.co.kr",
    "tags": [
-    "신차",
     "KGM·르노·GM",
+    "신차",
     "판매·순위"
    ],
    "cars": [],
@@ -352,13 +765,13 @@
    "t": "2026-12-01T17:52:00+09:00",
    "by": "dealsite.co.kr",
    "tags": [
-    "신차",
-    "현대",
-    "기아",
-    "제네시스",
     "KGM·르노·GM",
+    "기아",
+    "신차",
     "전기차",
-    "판매·순위"
+    "제네시스",
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -384,11 +797,11 @@
    "t": "2026-12-01T17:50:00+09:00",
    "by": "newsinside.kr",
    "tags": [
-    "신차",
-    "현대",
     "기아",
+    "신차",
     "제네시스",
-    "판매·순위"
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -400,10 +813,10 @@
    "t": "2026-12-01T17:50:00+09:00",
    "by": "dailycar.co.kr",
    "tags": [
-    "현대",
+    "KGM·르노·GM",
     "기아",
     "제네시스",
-    "KGM·르노·GM"
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -415,10 +828,10 @@
    "t": "2026-12-01T17:49:00+09:00",
    "by": "newspim.com",
    "tags": [
-    "신차",
-    "현대",
+    "KGM·르노·GM",
     "기아",
-    "KGM·르노·GM"
+    "신차",
+    "현대"
    ],
    "cars": [],
    "flags": [
@@ -433,8 +846,8 @@
    "by": "asiatoday.co.kr",
    "tags": [
     "기아",
-    "전기차",
     "업계 이슈",
+    "전기차",
     "판매·순위"
    ],
    "cars": [],
@@ -477,9 +890,9 @@
    "by": "newsian.co.kr",
    "tags": [
     "신차",
-    "현대",
     "제네시스",
-    "판매·순위"
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -491,8 +904,8 @@
    "t": "2026-12-01T17:46:00+09:00",
    "by": "sateconomy.co.kr",
    "tags": [
-    "현대",
-    "기아"
+    "기아",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -504,8 +917,8 @@
    "t": "2026-12-01T17:44:00+09:00",
    "by": "cstimes.com",
    "tags": [
-    "신차",
     "KGM·르노·GM",
+    "신차",
     "전기차",
     "판매·순위"
    ],
@@ -519,8 +932,8 @@
    "t": "2026-12-01T17:44:00+09:00",
    "by": "weekly.hankooki.com",
    "tags": [
-    "신차",
     "KGM·르노·GM",
+    "신차",
     "판매·순위"
    ],
    "cars": [],
@@ -533,9 +946,9 @@
    "t": "2026-12-01T17:44:00+09:00",
    "by": "cstimes.com",
    "tags": [
-    "현대",
     "제네시스",
-    "판매·순위"
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -548,9 +961,9 @@
    "by": "weekly.hankooki.com",
    "tags": [
     "신차",
-    "현대",
     "제네시스",
-    "판매·순위"
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -562,12 +975,12 @@
    "t": "2026-12-01T17:42:00+09:00",
    "by": "thebigdata.co.kr",
    "tags": [
-    "신차",
-    "현대",
-    "기아",
-    "제네시스",
     "KGM·르노·GM",
-    "판매·순위"
+    "기아",
+    "신차",
+    "제네시스",
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -579,10 +992,10 @@
    "t": "2026-12-01T17:42:00+09:00",
    "by": "livebiz.today",
    "tags": [
-    "신차",
-    "현대",
     "기아",
-    "제네시스"
+    "신차",
+    "제네시스",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -606,10 +1019,10 @@
    "t": "2026-12-01T17:40:00+09:00",
    "by": "pinpointnews.co.kr",
    "tags": [
-    "신차",
-    "현대",
     "기아",
-    "제네시스"
+    "신차",
+    "제네시스",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -621,8 +1034,8 @@
    "t": "2026-12-01T17:40:00+09:00",
    "by": "mydaily.co.kr",
    "tags": [
-    "현대",
-    "기아"
+    "기아",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -634,9 +1047,9 @@
    "t": "2026-12-01T17:40:00+09:00",
    "by": "hansbiz.co.kr",
    "tags": [
-    "현대",
     "기아",
-    "업계 이슈"
+    "업계 이슈",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -648,10 +1061,10 @@
    "t": "2026-12-01T17:40:00+09:00",
    "by": "hansbiz.co.kr",
    "tags": [
-    "기아",
-    "제네시스",
     "KGM·르노·GM",
-    "전기차"
+    "기아",
+    "전기차",
+    "제네시스"
    ],
    "cars": [
     "투싼"
@@ -668,9 +1081,9 @@
    "by": "cbci.co.kr",
    "tags": [
     "신차",
-    "현대",
     "제네시스",
-    "판매·순위"
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -682,11 +1095,11 @@
    "t": "2026-12-01T17:38:00+09:00",
    "by": "joongang.co.kr",
    "tags": [
-    "신차",
-    "현대",
     "기아",
+    "신차",
     "제네시스",
-    "판매·순위"
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -698,8 +1111,8 @@
    "t": "2026-12-01T17:36:00+09:00",
    "by": "khan.co.kr",
    "tags": [
-    "신차",
     "KGM·르노·GM",
+    "신차",
     "판매·순위"
    ],
    "cars": [],
@@ -712,11 +1125,11 @@
    "t": "2026-12-01T17:36:00+09:00",
    "by": "mediawatch.kr",
    "tags": [
-    "신차",
-    "현대",
     "기아",
+    "신차",
     "제네시스",
-    "판매·순위"
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -729,8 +1142,8 @@
    "by": "mbnmoney.mbn.co.kr",
    "tags": [
     "신차",
-    "현대",
-    "제네시스"
+    "제네시스",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -778,12 +1191,12 @@
    "t": "2026-12-01T17:34:00+09:00",
    "by": "ebn.co.kr",
    "tags": [
-    "신차",
-    "현대",
-    "기아",
-    "제네시스",
     "KGM·르노·GM",
-    "판매·순위"
+    "기아",
+    "신차",
+    "제네시스",
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -795,11 +1208,11 @@
    "t": "2026-12-01T17:34:00+09:00",
    "by": "einfomax.co.kr",
    "tags": [
-    "신차",
-    "현대",
     "기아",
+    "신차",
     "제네시스",
-    "판매·순위"
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -823,10 +1236,10 @@
    "t": "2026-12-01T17:33:00+09:00",
    "by": "biz.sbs.co.kr",
    "tags": [
-    "현대",
     "기아",
     "제네시스",
-    "판매·순위"
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -838,12 +1251,12 @@
    "t": "2026-12-01T17:32:00+09:00",
    "by": "mediapen.com",
    "tags": [
-    "신차",
-    "현대",
-    "기아",
-    "제네시스",
     "KGM·르노·GM",
-    "판매·순위"
+    "기아",
+    "신차",
+    "제네시스",
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -916,11 +1329,11 @@
    "t": "2026-12-01T17:29:00+09:00",
    "by": "seoulfn.com",
    "tags": [
-    "신차",
-    "현대",
-    "기아",
     "KGM·르노·GM",
-    "판매·순위"
+    "기아",
+    "신차",
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -944,8 +1357,8 @@
    "t": "2026-12-01T17:28:00+09:00",
    "by": "datanet.co.kr",
    "tags": [
-    "현대",
-    "기아"
+    "기아",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -981,10 +1394,10 @@
    "t": "2026-12-01T17:25:00+09:00",
    "by": "edaily.co.kr",
    "tags": [
-    "신차",
-    "현대",
+    "KGM·르노·GM",
     "기아",
-    "KGM·르노·GM"
+    "신차",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -996,8 +1409,8 @@
    "t": "2026-12-01T17:25:00+09:00",
    "by": "mk.co.kr",
    "tags": [
-    "판매·순위",
-    "중고차·시세"
+    "중고차·시세",
+    "판매·순위"
    ],
    "cars": [],
    "flags": [],
@@ -1009,12 +1422,12 @@
    "t": "2026-12-01T17:22:00+09:00",
    "by": "autotimes.co.kr",
    "tags": [
-    "신차",
-    "현대",
-    "기아",
-    "제네시스",
     "KGM·르노·GM",
-    "판매·순위"
+    "기아",
+    "신차",
+    "제네시스",
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -1163,9 +1576,9 @@
    "t": "2026-12-01T17:16:00+09:00",
    "by": "etoday.co.kr",
    "tags": [
-    "현대",
+    "KGM·르노·GM",
     "기아",
-    "KGM·르노·GM"
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -1177,9 +1590,9 @@
    "t": "2026-12-01T17:16:00+09:00",
    "by": "ajunews.com",
    "tags": [
-    "현대",
+    "KGM·르노·GM",
     "기아",
-    "KGM·르노·GM"
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -1216,6 +1629,18 @@
    "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889111",
    "t": "2026-12-01T17:16:00+09:00",
    "by": "getnews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "11월 수출 1천216억 달러 '역대 최대'···반도체 265%↑",
+   "link": "https://www.ktv.go.kr/content/view?content_id=764883",
+   "t": "2026-12-01T17:15:00+09:00",
+   "by": "ktv.go.kr",
    "tags": [
     "업계 이슈"
    ],
@@ -1267,9 +1692,9 @@
    "t": "2026-12-01T17:12:00+09:00",
    "by": "biz.newdaily.co.kr",
    "tags": [
-    "현대",
+    "KGM·르노·GM",
     "기아",
-    "KGM·르노·GM"
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -1281,8 +1706,8 @@
    "t": "2026-12-01T17:12:00+09:00",
    "by": "hansbiz.co.kr",
    "tags": [
-    "기아",
-    "KGM·르노·GM"
+    "KGM·르노·GM",
+    "기아"
    ],
    "cars": [],
    "flags": [],
@@ -4906,389 +5331,6 @@
    "tags": [
     "기아",
     "현대"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "이희환 유성구 부의장, 친환경차 정비업 지원 조례 발의",
-   "link": "http://www.ccnnews.co.kr/news/articleView.html?idxno=418746",
-   "t": "2026-12-01T14:32:00+09:00",
-   "by": "ccnnews.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "고양시, 정부혁신박람회서 스마트시티 기술 공개...안전·교통·행정 적...",
-   "link": "http://www.4th.kr/news/articleView.html?idxno=2123117",
-   "t": "2026-12-01T14:32:00+09:00",
-   "by": "4th.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "조선·반도체가 앞서는 내년 수출…기업 82% \"올해보다 늘 것\"",
-   "link": "https://www.m-i.kr/news/articleView.html?idxno=2025678",
-   "t": "2026-12-01T14:32:00+09:00",
-   "by": "m-i.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "현대 차그룹, 전기차 충전 대기 20~30초서 2초대로 줄이는 신기술 적용 추...",
-   "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602602",
-   "t": "2026-12-01T14:30:00+09:00",
-   "by": "autodaily.co.kr",
-   "tags": [
-    "기아",
-    "현대"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "디자인드에이아이, 독자 AI 소프트웨어 프레임워크 '메텝' 개발… 사업...",
-   "link": "https://www.epnc.co.kr/news/articleView.html?idxno=410551",
-   "t": "2026-12-01T14:30:00+09:00",
-   "by": "epnc.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "현대 차그룹, 전기차 충전 시작 2초대로 단축…국내 충전기 3사로 확대",
-   "link": "https://www.g-enews.com/view.php?ud=20261201142416844112616b072_1",
-   "t": "2026-12-01T14:28:00+09:00",
-   "by": "g-enews.com",
-   "tags": [
-    "기아",
-    "현대"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "11월 수출 1216억 달러 '역대 최대'…반도체 수출만 630억 달러",
-   "link": "https://www.nocutnews.co.kr/news/6615273?utm_source=naver&utm_medium=article&utm_campaign=20261201142726",
-   "t": "2026-12-01T14:28:00+09:00",
-   "by": "nocutnews.co.kr",
-   "tags": [
-    "전기차"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "국민대, ' 자율주행 AI 챌린지' 전 부문 석권…2개 부문 1위",
-   "link": "https://view.asiae.co.kr/article/2026112609133311007",
-   "t": "2026-12-01T14:27:00+09:00",
-   "by": "view.asiae.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [
-    "판매 1위"
-   ],
-   "moto": false
-  },
-  {
-   "title": "메르코수르 협상 멈춘 5년…中에 밀리고 EU에 쫓기는 한국",
-   "link": "https://www.newsis.com/view/NISX20261201_0003890620",
-   "t": "2026-12-01T14:27:00+09:00",
-   "by": "newsis.com",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "현대 차그룹, 국내 충전기 제조사와 협력…2초 만에 충전 시작",
-   "link": "https://www.econovill.com/news/articleView.html?idxno=759076",
-   "t": "2026-12-01T14:24:00+09:00",
-   "by": "econovill.com",
-   "tags": [
-    "기아",
-    "현대"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "연말 중고차 가격 약세...첫차, 테슬라 모델 3·모델 Y만 상승 전망",
-   "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889063",
-   "t": "2026-12-01T14:24:00+09:00",
-   "by": "getnews.co.kr",
-   "tags": [
-    "중고차·시세"
-   ],
-   "cars": [
-    "모델 Y",
-    "모델 3"
-   ],
-   "flags": [
-    "중고차 시세"
-   ],
-   "moto": false
-  },
-  {
-   "title": "현대 차그룹, 'EV 충전 시작 속도 개선 기술' 국내 충전기 제조사로 확대",
-   "link": "https://www.seoultimes.news/news/article.html?no=2000102939",
-   "t": "2026-12-01T14:23:00+09:00",
-   "by": "seoultimes.news",
-   "tags": [
-    "기아",
-    "현대"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "광명시, AI 기반 ' 전기차 화재 감시체계' 가동…24시간 조기 대응",
-   "link": "https://www.cnbnews.com/news/articleView.html?idxno=1025973",
-   "t": "2026-12-01T14:22:00+09:00",
-   "by": "cnbnews.com",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "현대 차그룹, ‘EV 충전 시작 속도 개선 기술’ 채비·SK시그넷·이브이시...",
-   "link": "https://www.sportsworldi.com/newsView/20261201511674",
-   "t": "2026-12-01T14:21:00+09:00",
-   "by": "sportsworldi.com",
-   "tags": [
-    "기아",
-    "현대"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "\"또 하나의 역사 썼다\" 기아 , 멕시코 누적 판매 100만대 돌파",
-   "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602601",
-   "t": "2026-12-01T14:20:00+09:00",
-   "by": "autodaily.co.kr",
-   "tags": [
-    "기아",
-    "전기차",
-    "판매·순위"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "최대 380만원 혜택에 무이자 할부까지... 르노코리아 가 준비한 12월 구매...",
-   "link": "https://www.insight.co.kr/news/584275",
-   "t": "2026-12-01T14:18:00+09:00",
-   "by": "insight.co.kr",
-   "tags": [
-    "KGM·르노·GM"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "95dB 넘는 오토바이 소음…규제하는 시·군·구 7곳뿐",
-   "link": "https://www.kukinews.com/article/view/kuk202612010129",
-   "t": "2026-12-01T14:18:00+09:00",
-   "by": "kukinews.com",
-   "tags": [
-    "오토바이"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": true
-  },
-  {
-   "title": "[스마트 컨슈머] 연말 수요 잡기..르노·쉐보레·캐딜락·GMC·혼다 구매...",
-   "link": "https://kpenews.com/View.aspx?No=4337960",
-   "t": "2026-12-01T14:16:00+09:00",
-   "by": "kpenews.com",
-   "tags": [
-    "KGM·르노·GM",
-    "수입차",
-    "신차"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "해외직구 어린이제품도 안전성 조사…위해 우려 땐 반송·폐기 요청",
-   "link": "https://www.news1.kr/politics/pm-bai-comm/6371969",
-   "t": "2026-12-01T14:16:00+09:00",
-   "by": "news1.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "현대 차그룹, 충전시작 2초대로 단축…기존 20~30초에서 획기적 개선",
-   "link": "https://www.busan.com/view/busan/view.php?code=2026120114112494025",
-   "t": "2026-12-01T14:14:00+09:00",
-   "by": "busan.com",
-   "tags": [
-    "기아",
-    "현대"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "모스크바 게임 개발사, 한국 기업과 게임 퍼블리싱·e스포츠 협력 논의",
-   "link": "https://www.datanet.co.kr/news/articleView.html?idxno=300733",
-   "t": "2026-12-01T14:14:00+09:00",
-   "by": "datanet.co.kr",
-   "tags": [
-    "현대"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "이번에도 역대 최대 실적...반가운 기록 행진 [자막뉴스]",
-   "link": "https://www.ytn.co.kr/_ln/0134_202612011414465629",
-   "t": "2026-12-01T14:14:00+09:00",
-   "by": "ytn.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "첫차 \"테슬라 중고차 시세 올랐다\"..모델 3·Y 상승",
-   "link": "http://www.breaknews.com/1255606",
-   "t": "2026-12-01T14:14:00+09:00",
-   "by": "breaknews.com",
-   "tags": [
-    "중고차·시세"
-   ],
-   "cars": [
-    "모델 3"
-   ],
-   "flags": [
-    "중고차 시세"
-   ],
-   "moto": false
-  },
-  {
-   "title": "기아 , 멕시코서 11년 만에 100만대…북미 3개국 '밀리언셀러' 완성",
-   "link": "http://www.metroseoul.co.kr/article/20261201500298",
-   "t": "2026-12-01T14:12:00+09:00",
-   "by": "metroseoul.co.kr",
-   "tags": [
-    "기아",
-    "전기차",
-    "판매·순위"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "음성경찰서, 어르신 이륜차 안전모 15개 전달",
-   "link": "http://www.cctimes.kr/news/articleView.html?idxno=939964",
-   "t": "2026-12-01T14:12:00+09:00",
-   "by": "cctimes.kr",
-   "tags": [
-    "오토바이"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": true
-  },
-  {
-   "title": "국산 전기차 세액공제 국회 첫 문턱 넘었다…中 저가 공세 대응 기반 마...",
-   "link": "https://www.joongangenews.com/news/articleView.html?idxno=567866",
-   "t": "2026-12-01T14:12:00+09:00",
-   "by": "joongangenews.com",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "우리 아이 안전 더 촘촘하게, 국방반도체 기술은 더 탄탄하게",
-   "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084970",
-   "t": "2026-12-01T14:10:00+09:00",
-   "by": "newsclaim.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "기준금리 올랐지만 車 할부금리는 그대로…캐피탈업계, 조달 부담에도 ...",
-   "link": "https://www.viva100.com/article/20261130500955",
-   "t": "2026-12-01T14:06:00+09:00",
-   "by": "viva100.com",
-   "tags": [
-    "기아"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "이상인 중구의원, 친환경차 정비 전환 지원 조례 발의",
-   "link": "http://www.ccnnews.co.kr/news/articleView.html?idxno=418734",
-   "t": "2026-12-01T14:06:00+09:00",
-   "by": "ccnnews.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "GS·현대·현엔, 건설로봇 현장 적용 확대 맞손",
-   "link": "https://www.fntimes.com/html/view.php?ud=202612011358578731048b718333_18",
-   "t": "2026-12-01T14:06:00+09:00",
-   "by": "fntimes.com",
-   "tags": [
-    "업계 이슈"
    ],
    "cars": [],
    "flags": [],

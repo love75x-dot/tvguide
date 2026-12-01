@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-02T06:08:29.962944+09:00",
+ "updated": "2026-12-02T07:10:46.366745+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 46,
+   "count": 45,
    "angles": [
     "부작용",
     "에 좋은",
     "효능"
    ],
    "items": [
+    {
+     "title": "'제로 슈거' 믿고 먹었는데...혈당 낮춰도 뱃살은 제자리, 왜?",
+     "link": "https://www.mt.co.kr/world/2026/12/02/2026120205594498716",
+     "t": "2026-12-02T06:30:00+09:00",
+     "by": "mt.co.kr"
+    },
     {
      "title": "당뇨병 환자, 잇몸병 3배 많다… 혈당 만큼 ‘양치’도 챙겨야",
      "link": "https://www.dt.co.kr/article/12098394?ref=naver",
@@ -34,22 +40,15 @@
      "link": "https://www.wikitree.co.kr/articles/1179502",
      "t": "2026-12-01T20:30:00+09:00",
      "by": "wikitree.co.kr"
-    },
-    {
-     "title": "HK이노엔, 연속 혈당 측정기 '덱스콤 G7' 국내 공급 전담",
-     "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200365",
-     "t": "2026-12-01T18:18:00+09:00",
-     "by": "doctorsnews.co.kr"
     }
    ]
   },
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 25,
+   "count": 24,
    "angles": [
-    "효능",
-    "부작용"
+    "효능"
    ],
    "items": [
     {
@@ -444,6 +443,47 @@
    ]
   },
   {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "레켐비가 연 치매 치료 시대, 명암도 깊어진다",
+     "link": "http://www.newsmp.com/news/articleView.html?idxno=259650",
+     "t": "2026-12-02T07:02:00+09:00",
+     "by": "newsmp.com"
+    },
+    {
+     "title": "치매 고위험 유전자 콕집어 맞춤처방",
+     "link": "https://www.mk.co.kr/article/12222884",
+     "t": "2026-12-01T16:04:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "걷고 수영하면 치매 위험 24% 뚝…그런데 '이것'하면 20% 높아졌다 [매일...",
+     "link": "https://www.imaeil.com/page/view/2026113016130004960",
+     "t": "2026-11-30T16:47:00+09:00",
+     "by": "imaeil.com"
+    },
+    {
+     "title": "놀면서 움직이면 치매 위험 ↓ 일하면서 움직이면 치매 위험 ↑",
+     "link": "http://www.whosaeng.com/175740",
+     "t": "2026-11-30T11:14:00+09:00",
+     "by": "whosaeng.com"
+    },
+    {
+     "title": "책을 읽으면 스트레스도 줄어든다고?…치매 위험까지 낮춘다는데",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60169",
+     "t": "2026-11-29T17:00:00+09:00",
+     "by": "weekly.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "비염",
    "kind": "질환·증상",
    "count": 5,
@@ -480,47 +520,6 @@
      "link": "https://www.youthdaily.co.kr/news/article.html?no=230505",
      "t": "2026-11-30T11:12:00+09:00",
      "by": "youthdaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "치매 고위험 유전자 콕집어 맞춤처방",
-     "link": "https://www.mk.co.kr/article/12222884",
-     "t": "2026-12-01T16:04:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "걷고 수영하면 치매 위험 24% 뚝…그런데 '이것'하면 20% 높아졌다 [매일...",
-     "link": "https://www.imaeil.com/page/view/2026113016130004960",
-     "t": "2026-11-30T16:47:00+09:00",
-     "by": "imaeil.com"
-    },
-    {
-     "title": "놀면서 움직이면 치매 위험 ↓ 일하면서 움직이면 치매 위험 ↑",
-     "link": "http://www.whosaeng.com/175740",
-     "t": "2026-11-30T11:14:00+09:00",
-     "by": "whosaeng.com"
-    },
-    {
-     "title": "책을 읽으면 스트레스도 줄어든다고?…치매 위험까지 낮춘다는데",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60169",
-     "t": "2026-11-29T17:00:00+09:00",
-     "by": "weekly.chosun.com"
-    },
-    {
-     "title": "\"아침마다 달걀에 들기름 한 숟가락\"…신경과 전문의의 치매 예방법",
-     "link": "https://www.newsis.com/view/NISX20261129_0003887540",
-     "t": "2026-11-29T14:43:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
@@ -630,6 +629,32 @@
    ]
   },
   {
+   "name": "노로바이러스",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "[ 건강 플러스] 제철 생굴의 '러시안 굴렛'…노로바이러스 환자 3주 새 52%...",
+     "link": "https://www.imaeil.com/page/view/2026120109413338098",
+     "t": "2026-12-02T06:31:00+09:00",
+     "by": "imaeil.com"
+    },
+    {
+     "title": "진주시, 겨울철 독감 ·노로바이러스 확산 방지 총력",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089850",
+     "t": "2026-12-01T14:14:00+09:00",
+     "by": "shinailbo.co.kr"
+    },
+    {
+     "title": "진주시, 독감 무료접종 15~18세·60~64세까지 지원···노로바이러스 감...",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=133224",
+     "t": "2026-12-01T12:44:00+09:00",
+     "by": "pennmike.com"
+    }
+   ]
+  },
+  {
    "name": "마그네슘",
    "kind": "영양제",
    "count": 3,
@@ -708,6 +733,94 @@
      "link": "https://www.newsis.com/view/NISX20261127_0003886418",
      "t": "2026-11-29T11:01:00+09:00",
      "by": "newsis.com"
+    }
+   ]
+  },
+  {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "콜레스테롤 낮추려면 흰쌀 대신 '이 곡물'... 수치 관리 돕는 곡물 5",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70782",
+     "t": "2026-12-02T07:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "운동 후 사우나 15분씩 8주⋯나쁜 콜레스테롤 더 줄었다",
+     "link": "https://kormedi.com/?p=2915983",
+     "t": "2026-12-01T11:04:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "아토피·류마티스 경구 치료제, 투약 초기 콜레스테롤 관리해야",
+     "link": "https://www.segye.com/newsView/20261129506067?OutUrl=naver",
+     "t": "2026-11-29T13:16:00+09:00",
+     "by": "segye.com"
+    }
+   ]
+  },
+  {
+   "name": "탈모",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "에 좋은",
+    "효능",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "“다들 잘못 알고 있다”…의사가 말하는 탈모 예방 하는 데 가장 중요한...",
+     "link": "https://kormedi.com/?p=2916484",
+     "t": "2026-12-02T07:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "메디톡스, '보툴리눔 톡신' 탈모 치료 활용 가능성 알려",
+     "link": "https://www.dailian.co.kr/news/view/1722146/?sc=Naver",
+     "t": "2026-12-01T18:49:00+09:00",
+     "by": "dailian.co.kr"
+    },
+    {
+     "title": "흰 참깨는 변비, 검은 참깨는 탈모…알고 먹으면 효과 보는 ‘참깨 영양 ...",
+     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612011134001&code=9",
+     "t": "2026-12-01T11:35:00+09:00",
+     "by": "lady.khan.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "문근영, 기립성 저 혈압 으로 쓰러져 이마 부상…일어날 때 ‘이 증상’ ...",
+     "link": "https://www.donga.com/news/Health/article/all/20261201/135121237/2",
+     "t": "2026-12-02T07:11:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "만성질환 예방, 정기검진으로 혈압과 혈당 의 작은 변화부터 관리 해야",
+     "link": "https://www.livesnews.com/news/article.html?no=66538",
+     "t": "2026-12-01T12:08:00+09:00",
+     "by": "livesnews.com"
+    },
+    {
+     "title": "KGC, 겨울철 기온 급락에 따른 혈압 상승 위험 짚어…홍삼 혈행 연구 2건...",
+     "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33526",
+     "t": "2026-11-30T12:26:00+09:00",
+     "by": "fieldnews.kr"
     }
    ]
   },
@@ -799,26 +912,6 @@
    ]
   },
   {
-   "name": "노로바이러스",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "진주시, 겨울철 독감 ·노로바이러스 확산 방지 총력",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089850",
-     "t": "2026-12-01T14:14:00+09:00",
-     "by": "shinailbo.co.kr"
-    },
-    {
-     "title": "진주시, 독감 무료접종 15~18세·60~64세까지 지원···노로바이러스 감...",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=133224",
-     "t": "2026-12-01T12:44:00+09:00",
-     "by": "pennmike.com"
-    }
-   ]
-  },
-  {
    "name": "대상포진",
    "kind": "질환·증상",
    "count": 2,
@@ -880,68 +973,6 @@
      "link": "http://www.cancerline.co.kr/html/27459.html",
      "t": "2026-11-30T11:12:00+09:00",
      "by": "cancerline.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "비타민C",
-   "kind": "영양제",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "목 아플 때 비타민C·얼큰 국물 챙겼는데…오히려 독이 될 수도",
-     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202611301556001&code=14",
-     "t": "2026-11-30T15:57:00+09:00",
-     "by": "lady.khan.co.kr"
-    },
-    {
-     "title": "신장암 환자, 녹즙·바나나·비타민C 너무 많이 먹지 마세요",
-     "link": "https://www.hankookilbo.com/news/article/A2026113008260003435?did=NA",
-     "t": "2026-11-30T11:31:00+09:00",
-     "by": "hankookilbo.com"
-    }
-   ]
-  },
-  {
-   "name": "시금치",
-   "kind": "식품·제철",
-   "count": 2,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "제철 시금치의 효능 4가지 / 추울수록 달고 영양 가득",
-     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37139",
-     "t": "2026-12-01T10:34:00+09:00",
-     "by": "topclass.chosun.com"
-    },
-    {
-     "title": "겨울 시금치 효능 과 성분…항산화 플라보노이드, 30초 데쳐도 유지",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114312",
-     "t": "2026-11-30T17:03:00+09:00",
-     "by": "kizmom.com"
-    }
-   ]
-  },
-  {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "“몸속 염증 없애준다” 이기찬이 아침마다 챙겨 마시는 ‘황금빛 차’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/01/2026120101443.html",
-     "t": "2026-12-01T11:33:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "보습제를 발라도 입술 염증 되풀이된다면…구순염 원인 확인해야",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01157846645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-11-29T08:04:00+09:00",
-     "by": "edaily.co.kr"
     }
    ]
   }

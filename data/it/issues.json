@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-02T06:08:29.962944+09:00",
+ "updated": "2026-12-02T07:10:46.366745+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 29,
+   "count": 20,
    "items": [
+    {
+     "title": "저축은행 개인정보 유출 13만건 넘어…전산망 공동 방어 필요성 커져",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430957",
+     "t": "2026-12-02T07:00:00+09:00",
+     "by": "daily.hankooki.com"
+    },
     {
      "title": "보람상조리더스, 또 개인정보 유출 …제재 반년 만에 은행 계좌번호까지...",
      "link": "https://www.ppss.kr/news/articleView.html?idxno=324224",
@@ -28,19 +34,19 @@
      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028269",
      "t": "2026-12-01T21:14:00+09:00",
      "by": "nbntv.co.kr"
-    },
-    {
-     "title": "미래에셋생명 이어 한화생명도 해킹 ...288명 개인정보 유출",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=324195",
-     "t": "2026-12-01T20:50:00+09:00",
-     "by": "ppss.kr"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 35,
+   "count": 31,
    "items": [
+    {
+     "title": "금융권 연쇄 해킹 에 '비상'… 금감원, 긴급점검반 가동·보안인력 확충",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3453928",
+     "t": "2026-12-02T07:02:00+09:00",
+     "by": "newscj.com"
+    },
     {
      "title": "한은 예금토큰 실거래 내년으로 밀릴 듯…은행권 해킹 여파",
      "link": "https://www.yna.co.kr/view/AKR20261201183000002?input=1195m",
@@ -64,19 +70,19 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=01230006645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-02T04:41:00+09:00",
      "by": "edaily.co.kr"
-    },
-    {
-     "title": "\"은행 해킹, 중소기업 생산까지 위협…금융안정 새 위험\"[만났습니다]",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01223446645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-02T04:11:00+09:00",
-     "by": "edaily.co.kr"
     }
    ]
   },
   {
    "name": "게임",
-   "count": 20,
+   "count": 21,
    "items": [
+    {
+     "title": "게임 빈자리 채운 신사업…네오위즈의 또 다른 성장축",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026120110323184870",
+     "t": "2026-12-02T07:10:00+09:00",
+     "by": "newsway.co.kr"
+    },
     {
      "title": "속터지는 게임 '여동생에게 운전 가르치기' 1월 19일 발매",
      "link": "https://www.gamemeca.com/mv.php?inflow=naver&gid=1784584",
@@ -100,120 +106,114 @@
      "link": "https://www.kmib.co.kr/article/20261201502146",
      "t": "2026-12-02T01:01:00+09:00",
      "by": "kmib.co.kr"
-    },
-    {
-     "title": "국산 인디 사이버펑크 퍼즐 게임 '다이얼로그' 후속작 공개",
-     "link": "https://www.gamemeca.com/mv.php?inflow=naver&gid=1784574",
-     "t": "2026-12-01T23:28:00+09:00",
-     "by": "gamemeca.com"
     }
    ]
   },
   {
    "name": "AWS",
-   "count": 17,
+   "count": 18,
    "items": [
+    {
+     "title": "맷 가먼 CEO \"에이전트는 새 슈퍼 유저\"…GPU 200만개 더 들인다 [AWS 리인...",
+     "link": "https://www.ddaily.co.kr/page/view/2026120202310992834",
+     "t": "2026-12-02T06:43:00+09:00",
+     "by": "ddaily.co.kr"
+    },
+    {
+     "title": "샘 올트먼, AI 다음 무대로 '과학 발견' 꼽았다…\"내년 더 가속\" [AWS 리인...",
+     "link": "https://www.ddaily.co.kr/page/view/2026120204320826139",
+     "t": "2026-12-02T06:43:00+09:00",
+     "by": "ddaily.co.kr"
+    },
+    {
+     "title": "AWS, 프런티어 AI 모델 ‘에르고’ 공개…오픈웨이트 승부수",
+     "link": "https://byline.network/?p=9004111222630007",
+     "t": "2026-12-02T06:34:00+09:00",
+     "by": "byline.network"
+    },
+    {
+     "title": "20년 만에 고객 바꾸는 AWS…\" AI 에이전트가 새 슈퍼유저\"",
+     "link": "https://www.hankyung.com/article/202612023163i",
+     "t": "2026-12-02T06:17:00+09:00",
+     "by": "hankyung.com"
+    },
     {
      "title": "오픈 AI ·AWS 한층 밀착… 샘 올트먼 “GPT 보안 특화 모델, 출시 당일 AW...",
      "link": "https://biz.chosun.com/it-science/ict/2026/12/02/CBVG3BAE45HR5LJRJU2PTRD2S4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
      "t": "2026-12-02T05:49:00+09:00",
      "by": "biz.chosun.com"
-    },
-    {
-     "title": "올트먼 \"AI 혁신 내년 더 가속\"…AWS에 'GPT-6 사이버' 적용",
-     "link": "https://biz.sbs.co.kr/article_hub/20000350175?division=NAVER",
-     "t": "2026-12-02T05:42:00+09:00",
-     "by": "biz.sbs.co.kr"
-    },
-    {
-     "title": "AWS, AI 에이전트의 데이터 분석 속도와 맥락 파악 개선",
-     "link": "https://www.yna.co.kr/view/AKR20261202004900017?input=1195m",
-     "t": "2026-12-02T05:28:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "AWS CEO “ AI 는 클라우드 새 고객”…샘 올트먼 “2027년에 新 르네상스...",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/02/K4HHDNSY4NF5TISAVKHJMQHXUY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-02T05:24:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "AI 정답률 54%→97%…AWS, 에이전트에 '데이터 맥락' 심었다",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01285766645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-02T05:13:00+09:00",
-     "by": "edaily.co.kr"
     }
    ]
   },
   {
-   "name": "도원암귀",
-   "count": 14,
-   "items": [
-    {
-     "title": "인기 애니 IP 신작 '도원암귀 크림슨 인페르노', 새해 앞두고 일본 시장...",
-     "link": "https://www.xportsnews.com/article/2224794",
-     "t": "2026-12-01T21:14:00+09:00",
-     "by": "xportsnews.com"
-    },
-    {
-     "title": "컴투스, 애니메이션 IP 기반 게임 확대…'도원암귀' 15일 일본 출시",
-     "link": "http://www.kdfnews.com/news/articleView.html?idxno=191680",
-     "t": "2026-12-01T19:06:00+09:00",
-     "by": "kdfnews.com"
-    },
-    {
-     "title": "컴투스, 기대작 '도원암귀' 마침내 일본 출시 확정…12월 15일 출격",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=92978",
-     "t": "2026-12-01T18:52:00+09:00",
-     "by": "worktoday.co.kr"
-    },
-    {
-     "title": "컴투스, 애니메이션 IP 신작 '도원암귀' 15일 일본 출시",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499426",
-     "t": "2026-12-01T18:50:00+09:00",
-     "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "컴투스, 신작 '도원암귀 Crimson Inferno' 15일 일본에서 서비스 시작",
-     "link": "http://www.sisacast.kr/news/articleView.html?idxno=102631",
-     "t": "2026-12-01T18:46:00+09:00",
-     "by": "sisacast.kr"
-    }
-   ]
-  },
-  {
-   "name": "요금제",
+   "name": "반도체",
    "count": 16,
    "items": [
     {
-     "title": "데이터 무제한인데 덜 쓰면 돌려준다…KT의 야심찬 새 요금제, 가격은?",
-     "link": "https://www.mk.co.kr/article/12223440",
-     "t": "2026-12-02T05:51:00+09:00",
-     "by": "mk.co.kr"
+     "title": "[BS모닝] “ 반도체 가 금리 끌어올린다”…모건스탠리, 한은 최종금리 3...",
+     "link": "http://www.segyebiz.com/newsView/20261201519891?OutUrl=naver",
+     "t": "2026-12-02T07:02:00+09:00",
+     "by": "segyebiz.com"
     },
     {
-     "title": "쪼개던 통신 요금제 , KT는 하나로",
-     "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/02/20261202030001?wlog_tag3=naver",
-     "t": "2026-12-02T05:05:00+09:00",
-     "by": "seoul.co.kr"
+     "title": "'2.6% 굴욕' 씻는다…LG화학, 양극재 빼고 반도체 ·로봇에 사활",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/49350",
+     "t": "2026-12-02T07:02:00+09:00",
+     "by": "newstopkorea.com"
     },
     {
-     "title": "이통 3사 이달부터 ‘더 저렴한 요금제’ 안내 의무화",
-     "link": "https://www.donga.com/news/Society/article/all/20261202/135126036/2",
-     "t": "2026-12-02T04:34:00+09:00",
-     "by": "donga.com"
+     "title": "[THE Biz&CEO] 구형 반도체 의 재발견… 조기석 DB하이텍 사장의 역발상",
+     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732454",
+     "t": "2026-12-02T07:00:00+09:00",
+     "by": "the-biz.co.kr"
     },
     {
-     "title": "이통3사 '더 싼 요금제 ' 1년마다 알려준다",
-     "link": "https://www.mt.co.kr/tech/2026/12/02/2026120119590559990",
-     "t": "2026-12-02T04:00:00+09:00",
-     "by": "mt.co.kr"
+     "title": "SK에코, 엔지니어링 다시 품었다… 반도체 ㆍAI 인프라 강화 ‘초강수’",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612011000137620381",
+     "t": "2026-12-02T06:22:00+09:00",
+     "by": "dnews.co.kr"
     },
     {
-     "title": "KT “데이터 덜 쓰면 포인트 주는 무한 요금제”",
-     "link": "https://www.joongang.co.kr/article/25483716",
-     "t": "2026-12-02T00:02:00+09:00",
-     "by": "joongang.co.kr"
+     "title": "日 NGK 인슐레이터즈, AI 반도체 장비 부품 증산 능력 70% 확대",
+     "link": "https://www.g-enews.com/view.php?ud=2026120123493635330c8c1c064d_1",
+     "t": "2026-12-02T06:16:00+09:00",
+     "by": "g-enews.com"
+    }
+   ]
+  },
+  {
+   "name": "엔비디아",
+   "count": 13,
+   "items": [
+    {
+     "title": "엔비디아, 정부 지분 인수설에 2.7%↑...美국채 10년물 금리 5% 재돌파 [...",
+     "link": "https://www.sedaily.com/article/20121544?ref=naver",
+     "t": "2026-12-02T07:05:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "[MUST KNOW5]엔비디아·메타·아마존 같은날 AI 신모델 및 제품 공개…월...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01607206645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-02T07:04:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "[ AI 프리즘] \"비싼 만큼 제값 한다\" 엔비디아 vs \"핵심 기둥이 될 것\" 아...",
+     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195570",
+     "t": "2026-12-02T06:40:00+09:00",
+     "by": "wikileaks-kr.org"
+    },
+    {
+     "title": "[외신 헤드라인] 엔비디아, 차세대 AI모델 공개…中 오픈웨이트 견제",
+     "link": "https://biz.sbs.co.kr/article_hub/20000350182?division=NAVER",
+     "t": "2026-12-02T06:27:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
+    {
+     "title": "밀수 엔비디아 칩 적발 후 美 ‘3중 봉쇄’ 가동… 中 AI 업계 ‘연산력...",
+     "link": "https://www.g-enews.com/view.php?ud=2026120123401178270c8c1c064d_1",
+     "t": "2026-12-02T06:06:00+09:00",
+     "by": "g-enews.com"
     }
    ]
   }

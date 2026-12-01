@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-02T06:08:29.962944+09:00",
+ "updated": "2026-12-02T07:10:46.366745+09:00",
  "hot": [
+  {
+   "name": "렉스턴",
+   "count": 8,
+   "prev": 1,
+   "rise": -39,
+   "moto": false,
+   "why": []
+  },
   {
    "name": "투싼",
    "count": 8,
@@ -23,18 +31,18 @@
    ]
   },
   {
-   "name": "렉스턴",
-   "count": 6,
-   "prev": 1,
-   "rise": -39,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "그랑 콜레오스",
    "count": 3,
    "prev": 1,
    "rise": -38,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "토레스",
+   "count": 2,
+   "prev": 0,
+   "rise": -34,
    "moto": false,
    "why": []
   },
@@ -79,14 +87,6 @@
    "count": 2,
    "prev": 0,
    "rise": -33,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "K5",
-   "count": 2,
-   "prev": 0,
-   "rise": -28,
    "moto": false,
    "why": []
   }

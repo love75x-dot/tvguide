@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T13:08:39.849309+09:00",
+ "updated": "2026-12-01T14:08:41.535620+09:00",
  "hot": [
   {
    "name": "렉스턴",
@@ -10,8 +10,24 @@
    "why": []
   },
   {
+   "name": "G80",
+   "count": 3,
+   "prev": 1,
+   "rise": -3,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "싼타페",
+   "count": 3,
+   "prev": 1,
+   "rise": 5,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "모델 3",
-   "count": 4,
+   "count": 3,
    "prev": 1,
    "rise": 15,
    "moto": false,
@@ -21,12 +37,14 @@
    ]
   },
   {
-   "name": "싼타페",
-   "count": 3,
-   "prev": 1,
-   "rise": 5,
+   "name": "PV5",
+   "count": 2,
+   "prev": 4,
+   "rise": 2,
    "moto": false,
-   "why": []
+   "why": [
+    "출시"
+   ]
   },
   {
    "name": "그랑 콜레오스",
@@ -63,14 +81,6 @@
    "why": []
   },
   {
-   "name": "G80",
-   "count": 2,
-   "prev": 1,
-   "rise": -3,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "아반떼",
    "count": 2,
    "prev": 0,
@@ -79,14 +89,6 @@
    "why": [
     "중고차 시세"
    ]
-  },
-  {
-   "name": "쏘나타",
-   "count": 2,
-   "prev": 1,
-   "rise": 5,
-   "moto": false,
-   "why": []
   }
  ],
  "calendar": [
@@ -112,6 +114,14 @@
    "date": "2026-11-28",
    "title": "기아 가 폴란드서 출시 한 도심형 전기차 EV2, 영하 기온서 달린 실제 성적...",
    "link": "https://www.g-enews.com/view.php?ud=2026112810125938292bd56fbc3c_1",
+   "moto": false
+  },
+  {
+   "name": "PV5",
+   "status": "out",
+   "date": "2026-12-01",
+   "title": "'PV5 WAV' 대항마 등장…토요타 '시에나 휠체어 모델' 출시",
+   "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905091",
    "moto": false
   },
   {

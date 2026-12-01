@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-01T13:08:39.849309+09:00",
+ "updated": "2026-12-01T14:08:41.535620+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 46,
+   "count": 45,
    "angles": [
     "에 좋은",
     "부작용",
@@ -12,6 +12,12 @@
     "효능"
    ],
    "items": [
+    {
+     "title": "“라면 끓일 때 ‘이 음식 ’ 넣었더니?”…혈당 부담 덜고 단백질 함량...",
+     "link": "https://kormedi.com/?p=2916242",
+     "t": "2026-12-01T13:52:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "HK이노엔, 카카오헬스케어 손잡고 연속 혈당 측정기 '덱스콤 G7' 공급 나서",
      "link": "http://www.popcornnews.net/news/articleView.html?idxno=142286",
@@ -35,12 +41,6 @@
      "link": "https://www.huffingtonpost.kr/article/262539",
      "t": "2026-12-01T11:06:00+09:00",
      "by": "huffingtonpost.kr"
-    },
-    {
-     "title": "HK이노엔-카카오헬스케어, 연속 혈당 측정기 판매 협력",
-     "link": "http://www.medical-tribune.co.kr/news/articleView.html?idxno=216104",
-     "t": "2026-12-01T11:06:00+09:00",
-     "by": "medical-tribune.co.kr"
     }
    ]
   },
@@ -217,6 +217,12 @@
    ],
    "items": [
     {
+     "title": "청소년 다이어트? 성장기 청소년은 감량보다 건강부터!",
+     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81122",
+     "t": "2026-12-01T14:00:00+09:00",
+     "by": "mkhealth.co.kr"
+    },
+    {
      "title": "배는 부른데, 머리는 고프다… 비만약 ‘갈망 다이어트 ’에 도전",
      "link": "https://www.donga.com/news/Health/article/all/20261130/135117374/2",
      "t": "2026-12-01T00:32:00+09:00",
@@ -239,12 +245,6 @@
      "link": "https://www.ytn.co.kr/_ln/0103_202611301312423570",
      "t": "2026-11-30T13:12:00+09:00",
      "by": "ytn.co.kr"
-    },
-    {
-     "title": "\"마운자로 주사 맞기 무서웠는데\"…美서 등장한 ' 다이어트 초콜릿'에 제...",
-     "link": "https://view.asiae.co.kr/article/2026113010361600078",
-     "t": "2026-11-30T10:38:00+09:00",
-     "by": "view.asiae.co.kr"
     }
    ]
   },
@@ -529,6 +529,46 @@
    ]
   },
   {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 6,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "“라면 끓일 때 ‘이 음식 ’ 넣었더니?”…혈당 부담 덜고 단백질 함량...",
+     "link": "https://kormedi.com/?p=2916242",
+     "t": "2026-12-01T13:52:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "추가 채혈 없이 의료기록만으로 혈액 단백질 추정하는 AI 개발",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628539",
+     "t": "2026-12-01T08:32:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "의사들이 말하는, 단백질 많이 먹고 생기는 ‘이 통증’! 어떻게 예방 할...",
+     "link": "https://www.gqkorea.co.kr/2026/12/01/%ec%9d%98%ec%82%ac%eb%93%a4%ec%9d%b4-%eb%a7%90%ed%95%98%eb%8a%94-%eb%8b%a8%eb%b0%b1%ec%a7%88-%eb%a7%8e%ec%9d%b4-%eb%a8%b9%ea%b3%a0-%ec%83%9d%ea%b8%b0%eb%8a%94-%ec%9d%b4-%ed%86%b5%ec%a6%9d/?utm_source=naver&utm_medium=partnership",
+     "t": "2026-12-01T08:06:00+09:00",
+     "by": "gqkorea.co.kr"
+    },
+    {
+     "title": "“소식해야 젊어진다는데”…적게 안 먹어도 몸속 ‘이 단백질’ 억제하...",
+     "link": "https://kormedi.com/?p=2914983",
+     "t": "2026-11-30T12:03:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "커지는 단백질 시장, 주목받는 농산물 소재",
+     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72322",
+     "t": "2026-11-30T11:00:00+09:00",
+     "by": "youngnong.co.kr"
+    }
+   ]
+  },
+  {
    "name": "유방암",
    "kind": "질환·증상",
    "count": 6,
@@ -566,47 +606,6 @@
      "link": "https://kormedi.com/?p=2915913",
      "t": "2026-12-01T08:47:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "치매도 AI로 잡아내는 시대 올까… 전 세계서 연구 활발",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/30/2026113002475.html",
-     "t": "2026-12-01T08:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "걷고 수영하면 치매 위험 24% 뚝…그런데 '이것'하면 20% 높아졌다 [매일...",
-     "link": "https://www.imaeil.com/page/view/2026113016130004960",
-     "t": "2026-11-30T16:47:00+09:00",
-     "by": "imaeil.com"
-    },
-    {
-     "title": "놀면서 움직이면 치매 위험 ↓ 일하면서 움직이면 치매 위험 ↑",
-     "link": "http://www.whosaeng.com/175740",
-     "t": "2026-11-30T11:14:00+09:00",
-     "by": "whosaeng.com"
-    },
-    {
-     "title": "책을 읽으면 스트레스도 줄어든다고?…치매 위험까지 낮춘다는데",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60169",
-     "t": "2026-11-29T17:00:00+09:00",
-     "by": "weekly.chosun.com"
-    },
-    {
-     "title": "\"아침마다 달걀에 들기름 한 숟가락\"…신경과 전문의의 치매 예방법",
-     "link": "https://www.newsis.com/view/NISX20261129_0003887540",
-     "t": "2026-11-29T14:43:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
@@ -651,46 +650,6 @@
    ]
   },
   {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 5,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "추가 채혈 없이 의료기록만으로 혈액 단백질 추정하는 AI 개발",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628539",
-     "t": "2026-12-01T08:32:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "의사들이 말하는, 단백질 많이 먹고 생기는 ‘이 통증’! 어떻게 예방 할...",
-     "link": "https://www.gqkorea.co.kr/2026/12/01/%ec%9d%98%ec%82%ac%eb%93%a4%ec%9d%b4-%eb%a7%90%ed%95%98%eb%8a%94-%eb%8b%a8%eb%b0%b1%ec%a7%88-%eb%a7%8e%ec%9d%b4-%eb%a8%b9%ea%b3%a0-%ec%83%9d%ea%b8%b0%eb%8a%94-%ec%9d%b4-%ed%86%b5%ec%a6%9d/?utm_source=naver&utm_medium=partnership",
-     "t": "2026-12-01T08:06:00+09:00",
-     "by": "gqkorea.co.kr"
-    },
-    {
-     "title": "“소식해야 젊어진다는데”…적게 안 먹어도 몸속 ‘이 단백질’ 억제하...",
-     "link": "https://kormedi.com/?p=2914983",
-     "t": "2026-11-30T12:03:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "커지는 단백질 시장, 주목받는 농산물 소재",
-     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72322",
-     "t": "2026-11-30T11:00:00+09:00",
-     "by": "youngnong.co.kr"
-    },
-    {
-     "title": "감기 걸리면 천식 악화되는 이유 규명…핵심 단백질 G-CSF 주목",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628302",
-     "t": "2026-11-29T14:40:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 5,
@@ -725,6 +684,47 @@
      "link": "https://view.asiae.co.kr/article/2026112814245874550",
      "t": "2026-11-28T14:24:00+09:00",
      "by": "view.asiae.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "치매도 AI로 잡아내는 시대 올까… 전 세계서 연구 활발",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/30/2026113002475.html",
+     "t": "2026-12-01T08:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "걷고 수영하면 치매 위험 24% 뚝…그런데 '이것'하면 20% 높아졌다 [매일...",
+     "link": "https://www.imaeil.com/page/view/2026113016130004960",
+     "t": "2026-11-30T16:47:00+09:00",
+     "by": "imaeil.com"
+    },
+    {
+     "title": "놀면서 움직이면 치매 위험 ↓ 일하면서 움직이면 치매 위험 ↑",
+     "link": "http://www.whosaeng.com/175740",
+     "t": "2026-11-30T11:14:00+09:00",
+     "by": "whosaeng.com"
+    },
+    {
+     "title": "책을 읽으면 스트레스도 줄어든다고?…치매 위험까지 낮춘다는데",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60169",
+     "t": "2026-11-29T17:00:00+09:00",
+     "by": "weekly.chosun.com"
+    },
+    {
+     "title": "\"아침마다 달걀에 들기름 한 숟가락\"…신경과 전문의의 치매 예방법",
+     "link": "https://www.newsis.com/view/NISX20261129_0003887540",
+     "t": "2026-11-29T14:43:00+09:00",
+     "by": "newsis.com"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:11:00.070234+09:00",
+ "updated": "2026-12-01T16:08:38.019814+09:00",
  "hot": [
   {
    "name": "렉스턴",
@@ -10,8 +10,18 @@
    "why": []
   },
   {
+   "name": "싼타페",
+   "count": 4,
+   "prev": 1,
+   "rise": 5,
+   "moto": false,
+   "why": [
+    "가격 인하"
+   ]
+  },
+  {
    "name": "모델 3",
-   "count": 5,
+   "count": 4,
    "prev": 1,
    "rise": 15,
    "moto": false,
@@ -21,14 +31,22 @@
    ]
   },
   {
-   "name": "싼타페",
-   "count": 4,
+   "name": "그랑 콜레오스",
+   "count": 3,
    "prev": 1,
-   "rise": 5,
+   "rise": -9,
    "moto": false,
    "why": [
     "가격 인하"
    ]
+  },
+  {
+   "name": "아이오닉 5",
+   "count": 2,
+   "prev": 1,
+   "rise": 2,
+   "moto": false,
+   "why": []
   },
   {
    "name": "G80",
@@ -62,16 +80,6 @@
    ]
   },
   {
-   "name": "그랑 콜레오스",
-   "count": 2,
-   "prev": 1,
-   "rise": -9,
-   "moto": false,
-   "why": [
-    "가격 인하"
-   ]
-  },
-  {
    "name": "EV3",
    "count": 2,
    "prev": 1,
@@ -88,14 +96,6 @@
    "why": [
     "중고차 시세"
    ]
-  },
-  {
-   "name": "쏘나타",
-   "count": 2,
-   "prev": 1,
-   "rise": 5,
-   "moto": false,
-   "why": []
   }
  ],
  "calendar": [

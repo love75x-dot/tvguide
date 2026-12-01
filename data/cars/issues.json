@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-02T00:11:07.171510+09:00",
+ "updated": "2026-12-02T01:08:40.909418+09:00",
  "car": [
   {
    "name": "현대차",
-   "count": 87,
+   "count": 86,
    "items": [
+    {
+     "title": "‘재무통’ 대표 내세운 현대차, 원가절감 시동",
+     "link": "https://www.donga.com/news/Economy/article/all/20261201/135124402/2",
+     "t": "2026-12-02T00:32:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "현대차 11월 판매량 전년대비 5.9% 감소",
      "link": "https://www.joongang.co.kr/article/25483720",
@@ -28,19 +34,25 @@
      "link": "http://www.breaknews.com/1255805",
      "t": "2026-12-01T20:56:00+09:00",
      "by": "breaknews.com"
-    },
-    {
-     "title": "완성차 5개사, '11월 차 판매량' 명암…기아·르노 웃고 현대차·KGM 부진",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=219198",
-     "t": "2026-12-01T20:18:00+09:00",
-     "by": "srtimes.kr"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 37,
+   "count": 39,
    "items": [
+    {
+     "title": "샤오미 YU7 GT 내년 1월 2만 위안 올린다…가격 내리는 중국 전기차 시장...",
+     "link": "https://www.wikitree.co.kr/articles/1179530",
+     "t": "2026-12-02T01:08:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "위기의 완성차… 빅2 전기차 집중, 중견3사는 中과 맞손",
+     "link": "https://www.kmib.co.kr/article/20261201502058",
+     "t": "2026-12-02T00:45:00+09:00",
+     "by": "kmib.co.kr"
+    },
     {
      "title": "현대 차그룹 \"전기차 충전시작 인증 2초면 끝\"",
      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074130",
@@ -58,24 +70,12 @@
      "link": "https://www.insight.co.kr/news/584335",
      "t": "2026-12-01T21:16:00+09:00",
      "by": "insight.co.kr"
-    },
-    {
-     "title": "현대 엔지니어링, 전기차 충전사업 본격 확대…'E-pit' 공식 출범",
-     "link": "https://www.thedailypost.kr/news/articleView.html?idxno=117459",
-     "t": "2026-12-01T21:08:00+09:00",
-     "by": "thedailypost.kr"
-    },
-    {
-     "title": "中 전기차 막으려던 EU…현대차·도요타에 불똥",
-     "link": "https://www.hankyung.com/article/202612012891i",
-     "t": "2026-12-01T20:02:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   },
   {
    "name": "수출",
-   "count": 36,
+   "count": 35,
    "items": [
     {
      "title": "KGM, 11월 6805대 판매..수출 늘며 전월比 4.1%↑",
@@ -111,7 +111,7 @@
   },
   {
    "name": "자율주행",
-   "count": 29,
+   "count": 28,
    "items": [
     {
      "title": "미래로 달리는 자율주행 차, 안전벨트는 채웠나",
@@ -147,8 +147,14 @@
   },
   {
    "name": "완성차",
-   "count": 30,
+   "count": 31,
    "items": [
+    {
+     "title": "위기의 완성차… 빅2 전기차 집중, 중견3사는 中과 맞손",
+     "link": "https://www.kmib.co.kr/article/20261201502058",
+     "t": "2026-12-02T00:45:00+09:00",
+     "by": "kmib.co.kr"
+    },
     {
      "title": "100년 역사 포드 쾰른 공장, 내후년 완성차 생산 중단…\"손실만 지속\"",
      "link": "https://www.news1.kr/world/europe/6372620",
@@ -172,19 +178,25 @@
      "link": "http://www.srtimes.kr/news/articleView.html?idxno=219198",
      "t": "2026-12-01T20:18:00+09:00",
      "by": "srtimes.kr"
-    },
-    {
-     "title": "완성차 5사, 11월 판매 1% 감소…기아 약진 속 중견 3사 내수 39% 급감",
-     "link": "https://www.g-enews.com/view.php?ud=202612012013028598112616b072_1",
-     "t": "2026-12-01T20:16:00+09:00",
-     "by": "g-enews.com"
     }
    ]
   },
   {
    "name": "로봇",
-   "count": 20,
+   "count": 22,
    "items": [
+    {
+     "title": "로봇이 ‘발레파킹’… 주차 공간·시간 확 줄여",
+     "link": "https://www.chosun.com/economy/auto/2026/12/02/ZSLQMHJWCNBGHPKCKEIPUKDXK4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-02T00:34:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "공사장 위험구역 로봇이 점검… 500kg 자재 운반도",
+     "link": "https://www.donga.com/news/Economy/article/all/20261201/135125010/2",
+     "t": "2026-12-02T00:31:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "코셀로, CES 2027서 산업현장 무인 점검용 사륜사족 로봇·점검·용접 휴...",
      "link": "https://kr.aving.net/news/articleView.html?idxno=1817609",
@@ -202,18 +214,6 @@
      "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/01/2026120180208.html",
      "t": "2026-12-01T19:06:00+09:00",
      "by": "digitalchosun.dizzo.com"
-    },
-    {
-     "title": "120톤 쇳덩이가 방산·로봇 소재로…中 저가공세 정면승부",
-     "link": "https://www.sedaily.com/article/20121451?ref=naver",
-     "t": "2026-12-01T18:12:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "관악구, 피지컬 AI 로봇 적용 공공서비스",
-     "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160284088792968",
-     "t": "2026-12-01T18:08:00+09:00",
-     "by": "siminilbo.co.kr"
     }
    ]
   }

@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-02T00:11:07.171510+09:00",
+ "updated": "2026-12-02T01:08:40.909418+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 40,
+   "count": 36,
    "items": [
+    {
+     "title": "보람상조리더스, 또 개인정보 유출 …제재 반년 만에 은행 계좌번호까지...",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=324224",
+     "t": "2026-12-02T01:12:00+09:00",
+     "by": "ppss.kr"
+    },
     {
      "title": "조성민 엠피솔루션스 대표 \"망고페이 개인정보 유출, 변명의 여지 없는...",
      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028272",
@@ -28,19 +34,25 @@
      "link": "https://www.ppss.kr/news/articleView.html?idxno=324195",
      "t": "2026-12-01T20:50:00+09:00",
      "by": "ppss.kr"
-    },
-    {
-     "title": "한화생명 다이렉트 해킹 …288명 개인정보 유출",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55413",
-     "t": "2026-12-01T20:42:00+09:00",
-     "by": "koreareport.co.kr"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 48,
+   "count": 45,
    "items": [
+    {
+     "title": "금융권 해킹 피해 확산 … 한화생명·NH투자증권서 개인정보 5천명 이상...",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=92995",
+     "t": "2026-12-02T00:50:00+09:00",
+     "by": "worktoday.co.kr"
+    },
+    {
+     "title": "초연결 시대가 부른 해킹 ‘초위험 시대’… 27초만에 보안망 뚫렸다",
+     "link": "https://www.chosun.com/economy/tech_it/2026/12/02/6I7NBCE7UNGH7MVY4EUBLL3QEM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-02T00:48:00+09:00",
+     "by": "chosun.com"
+    },
     {
      "title": "보람상조리더스 해킹 …사원 개인정보 및 은행 계좌번호 유출",
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=209884",
@@ -58,25 +70,19 @@
      "link": "http://www.yonhapnewstv.co.kr/news/MYH20261201231613f4I",
      "t": "2026-12-01T23:17:00+09:00",
      "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "보람상조리더스, 5월 제재 이어 또 사고··· 해킹 에 사원 계좌 정보 유출",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028268",
-     "t": "2026-12-01T20:50:00+09:00",
-     "by": "nbntv.co.kr"
-    },
-    {
-     "title": "미래에셋생명 이어 한화생명도 해킹 ...288명 개인정보 유출",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=324195",
-     "t": "2026-12-01T20:50:00+09:00",
-     "by": "ppss.kr"
     }
    ]
   },
   {
    "name": "게임",
-   "count": 23,
+   "count": 24,
    "items": [
+    {
+     "title": "“우리가 만든 캐릭터 좀 보세요”… 애니 축제로 몰려간 게임 사들",
+     "link": "https://www.kmib.co.kr/article/20261201502146",
+     "t": "2026-12-02T01:01:00+09:00",
+     "by": "kmib.co.kr"
+    },
     {
      "title": "국산 인디 사이버펑크 퍼즐 게임 '다이얼로그' 후속작 공개",
      "link": "https://www.gamemeca.com/mv.php?inflow=naver&gid=1784574",
@@ -100,12 +106,6 @@
      "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=62736",
      "t": "2026-12-01T20:20:00+09:00",
      "by": "gamevu.co.kr"
-    },
-    {
-     "title": "넥슨 게임 즈, 디나미스 원 관련자 무단 정보 유출 정황 추가 공개",
-     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=113607",
-     "t": "2026-12-01T19:52:00+09:00",
-     "by": "gametoc.co.kr"
     }
    ]
   },
@@ -147,8 +147,14 @@
   },
   {
    "name": "쓰면 포인트",
-   "count": 8,
+   "count": 9,
    "items": [
+    {
+     "title": "월 5만5000원에 데이터 무제한, 덜 쓰면 포인트로",
+     "link": "https://www.donga.com/news/Economy/article/all/20261201/135125089/2",
+     "t": "2026-12-02T00:31:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "KT “데이터 덜 쓰면 포인트 주는 무한 요금제”",
      "link": "https://www.joongang.co.kr/article/25483716",
@@ -172,12 +178,6 @@
      "link": "https://biz.sbs.co.kr/article_hub/20000350132?division=NAVER",
      "t": "2026-12-01T18:26:00+09:00",
      "by": "biz.sbs.co.kr"
-    },
-    {
-     "title": "KT, 5만5000원에 5G 무제한…덜 쓰면 포인트로 환급",
-     "link": "https://www.hankyung.com/article/2026120126201",
-     "t": "2026-12-01T18:12:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   },

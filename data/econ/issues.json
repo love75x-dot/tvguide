@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T00:11:07.171510+09:00",
+ "updated": "2026-12-02T01:08:40.909418+09:00",
  "all": [
   {
    "name": "경기남부광역철도",
@@ -39,44 +39,8 @@
    ]
   },
   {
-   "name": "국민연금",
-   "count": 21,
-   "items": [
-    {
-     "title": "2037년 65세 정년연장안…2036년까지 최대 4년 국민연금 공백",
-     "link": "https://news.tf.co.kr/read/life/2395622.htm",
-     "t": "2026-12-02T00:01:00+09:00",
-     "by": "tf.co.kr"
-    },
-    {
-     "title": "국민연금 지급 예산, 왜 1조2540억원 늘렸나…노령연금 등 차질 없이 지...",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114347",
-     "t": "2026-12-01T20:59:00+09:00",
-     "by": "kizmom.com"
-    },
-    {
-     "title": "KCGI자산운용, '사람 살리는 금융' 동참… 국민연금 접점도 확대",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363592",
-     "t": "2026-12-01T20:38:00+09:00",
-     "by": "biztribune.co.kr"
-    },
-    {
-     "title": "국민연금 , 급여 지급 예산 55조7625억 원으로 증액…대체투자 위탁비중...",
-     "link": "https://www.g-enews.com/view.php?ud=202612012026415577d6c92cbcc5_1",
-     "t": "2026-12-01T20:32:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "올해 국민연금 지급예산 1조2500억↑… 55조7600억 늘어",
-     "link": "http://www.segyebiz.com/newsView/20261201519288?OutUrl=naver",
-     "t": "2026-12-01T20:06:00+09:00",
-     "by": "segyebiz.com"
-    }
-   ]
-  },
-  {
    "name": "철도",
-   "count": 22,
+   "count": 18,
    "items": [
     {
      "title": "신영재 홍천군수 “ 철도 ·바이오 중심 경제기반 구축”",
@@ -112,8 +76,14 @@
   },
   {
    "name": "코스피",
-   "count": 19,
+   "count": 17,
    "items": [
+    {
+     "title": "코스피 나흘간 12.5% 급등…2일 추가 상승 동력 시험대",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088688",
+     "t": "2026-12-02T01:00:00+09:00",
+     "by": "jnilbo.com"
+    },
     {
      "title": "\"내년 코스피 상단 8,500…삼성전자·SK하이닉스 반등 주도\"",
      "link": "http://www.kjdaily.com/article.php?aid=1796138671694003276",
@@ -137,54 +107,84 @@
      "link": "http://www.kjdaily.com/article.php?aid=1796138342694023276",
      "t": "2026-12-02T00:22:00+09:00",
      "by": "kjdaily.com"
-    },
-    {
-     "title": "코스피 겨우 5000선 회복했는데…\" 기준금리 3.5~3.75% 유지될 것\"",
-     "link": "https://www.newsis.com/view/NISX20261201_0003890830",
-     "t": "2026-12-02T00:00:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
   {
-   "name": "금리",
-   "count": 19,
+   "name": "증안펀드",
+   "count": 14,
    "items": [
     {
-     "title": "이더리움 1700달러 안팎…미 AI주 반등· 금리 인상 경계 교차",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632406",
-     "t": "2026-12-01T22:56:00+09:00",
-     "by": "cbci.co.kr"
-    },
-    {
-     "title": "[매일 금리 ·환율 브리핑] 12월 1일, 콜 금리 (1일) 금리 상승",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105278",
-     "t": "2026-12-01T22:40:00+09:00",
-     "by": "dailypop.kr"
-    },
-    {
-     "title": "유로존, 11월 인플레이션 완화…그래도 금리 인상 가능성 \"96%\"",
-     "link": "https://www.hankyung.com/article/202612012947i",
-     "t": "2026-12-01T22:11:00+09:00",
+     "title": "[취재수첩] 기업대출·투자 여력 줄이는 증안펀드 역설",
+     "link": "https://www.hankyung.com/article/2026120126731",
+     "t": "2026-12-02T00:51:00+09:00",
      "by": "hankyung.com"
     },
     {
-     "title": "기준금리 인상에 은행권 예·적금 금리 줄인상",
-     "link": "https://vop.co.kr/A00001697857.html",
-     "t": "2026-12-01T21:26:00+09:00",
-     "by": "vop.co.kr"
+     "title": "‘증안펀드’ 확대 기대감에 증권주 들썩",
+     "link": "https://www.chosun.com/economy/money/2026/12/02/MIFAQ6YNIJBVVMBIEAWT5UIM54/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-02T00:36:00+09:00",
+     "by": "chosun.com"
     },
     {
-     "title": "르노코리아, 연말 저 금리 할부·할인 혜택 제공",
-     "link": "https://vop.co.kr/A00001697856.html",
-     "t": "2026-12-01T21:26:00+09:00",
-     "by": "vop.co.kr"
+     "title": "[스카이 View] 증안펀드 20조 원이면 충분할까",
+     "link": "https://m.skyedaily.com/news_view.html?ID=315454",
+     "t": "2026-12-02T00:04:00+09:00",
+     "by": "skyedaily.com"
+    },
+    {
+     "title": "\"증안펀드 20조원, 만능 아니다…주가 떠받치려다 대출금리 오를 수도\"",
+     "link": "https://www.newsis.com/view/NISX20261201_0003889846",
+     "t": "2026-12-02T00:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "[증시 프리즘] 증안펀드 기대감에 돌아온 외국인… 코스피 , 대형 반도체...",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96162",
+     "t": "2026-12-02T00:00:00+09:00",
+     "by": "thefairnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "국민연금",
+   "count": 14,
+   "items": [
+    {
+     "title": "2037년 65세 정년연장안…2036년까지 최대 4년 국민연금 공백",
+     "link": "https://news.tf.co.kr/read/life/2395622.htm",
+     "t": "2026-12-02T00:01:00+09:00",
+     "by": "tf.co.kr"
+    },
+    {
+     "title": "국민연금 지급 예산, 왜 1조2540억원 늘렸나…노령연금 등 차질 없이 지...",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114347",
+     "t": "2026-12-01T20:59:00+09:00",
+     "by": "kizmom.com"
+    },
+    {
+     "title": "KCGI자산운용, '사람 살리는 금융' 동참… 국민연금 접점도 확대",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363592",
+     "t": "2026-12-01T20:38:00+09:00",
+     "by": "biztribune.co.kr"
+    },
+    {
+     "title": "국민연금 , 급여 지급 예산 55조7625억 원으로 증액…대체투자 위탁비중...",
+     "link": "https://www.g-enews.com/view.php?ud=202612012026415577d6c92cbcc5_1",
+     "t": "2026-12-01T20:32:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "올해 국민연금 지급예산 1조2500억↑… 55조7600억 늘어",
+     "link": "http://www.segyebiz.com/newsView/20261201519288?OutUrl=naver",
+     "t": "2026-12-01T20:06:00+09:00",
+     "by": "segyebiz.com"
     }
    ]
   },
   {
    "name": "예산",
-   "count": 18,
+   "count": 16,
    "items": [
     {
      "title": "충남도의회 기획경제위원회, 사회연대경제국 사업 실효성 및 예산 편성...",
@@ -219,38 +219,38 @@
    ]
   },
   {
-   "name": "증안펀드",
-   "count": 12,
+   "name": "만에",
+   "count": 15,
    "items": [
     {
-     "title": "[스카이 View] 증안펀드 20조 원이면 충분할까",
-     "link": "https://m.skyedaily.com/news_view.html?ID=315454",
-     "t": "2026-12-02T00:04:00+09:00",
-     "by": "skyedaily.com"
+     "title": "美 구인 2년5개월 만에 최대…실제 채용은 감소",
+     "link": "https://www.fnnews.com/news/202612020103396258",
+     "t": "2026-12-02T01:06:00+09:00",
+     "by": "fnnews.com"
     },
     {
-     "title": "\"증안펀드 20조원, 만능 아니다…주가 떠받치려다 대출금리 오를 수도\"",
-     "link": "https://www.newsis.com/view/NISX20261201_0003889846",
-     "t": "2026-12-02T00:00:00+09:00",
-     "by": "newsis.com"
+     "title": "미 제조업 경기 11개월 연속 확장...고용지수 4년여 만에 최고",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612020057003740",
+     "t": "2026-12-02T00:57:00+09:00",
+     "by": "ytn.co.kr"
     },
     {
-     "title": "[증시 프리즘] 증안펀드 기대감에 돌아온 외국인… 코스피 , 대형 반도체...",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96162",
-     "t": "2026-12-02T00:00:00+09:00",
-     "by": "thefairnews.co.kr"
+     "title": "미국 제조업 경기 11개월 연속 확장…고용지수 4년여 만에 최고",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727663&ref=A",
+     "t": "2026-12-02T00:51:00+09:00",
+     "by": "kbs.co.kr"
     },
     {
-     "title": "‘증안펀드, 외인 ATM 될라’…“지수 방어용으로 쓰면 안돼” [투자360...",
-     "link": "https://biz.heraldcorp.com/article/10955414?ref=naver",
-     "t": "2026-12-01T22:40:00+09:00",
-     "by": "biz.heraldcorp.com"
+     "title": "美 제조업 경기 11개월째 확장…고용지수 4년여 만에 최고치",
+     "link": "https://biz.chosun.com/international/international_economy/2026/12/02/V5S4JBC2JBDX5N5F4TMCPHF2X4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-02T00:49:00+09:00",
+     "by": "biz.chosun.com"
     },
     {
-     "title": "증권금융 \"PBR 0.85배 증안펀드 가동, 사실 아냐\"",
-     "link": "https://www.news1.kr/finance/general-stock/6372580",
-     "t": "2026-12-01T20:11:00+09:00",
-     "by": "news1.kr"
+     "title": "비트코인 11월 24% 넘게 급락…4년여 만에 최대 낙폭",
+     "link": "http://www.kjdaily.com/article.php?aid=1796138477693998276",
+     "t": "2026-12-02T00:24:00+09:00",
+     "by": "kjdaily.com"
     }
    ]
   }

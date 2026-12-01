@@ -102,7 +102,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:08",
+   "last": "15:10",
    "best": 1,
    "hours": [
     "00:08",
@@ -117,15 +117,16 @@
     "09:08",
     "10:10",
     "11:08",
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 2,
-    "nate_int": 3
+    "nate_pop": 8,
+    "nate_int": 5
    },
    "count": 13,
    "inrank": true
@@ -301,7 +302,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:08",
+   "last": "15:10",
    "best": 1,
    "hours": [
     "00:08",
@@ -318,15 +319,16 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3,
-    "nate_int": 2
+    "nate_pop": 6,
+    "nate_int": 3
    },
    "count": 23,
    "inrank": true
@@ -600,7 +602,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:08",
+   "last": "15:10",
    "best": 3,
    "hours": [
     "00:08",
@@ -616,15 +618,16 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
-    "nate_int": 35
+    "nate_pop": 9,
+    "nate_int": 9
    },
    "count": 5,
    "inrank": true
@@ -908,7 +911,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:08",
+   "last": "15:10",
    "best": 1,
    "hours": [
     "00:08",
@@ -920,15 +923,16 @@
     "06:08",
     "07:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 1,
-    "nate_int": 1
+    "nate_pop": 4,
+    "nate_int": 2
    },
    "count": 6,
    "inrank": true
@@ -971,7 +975,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:08",
+   "last": "15:10",
    "best": 1,
    "hours": [
     "00:08",
@@ -988,14 +992,15 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 34
+    "nate_int": 33
    },
    "count": 4,
    "inrank": true
@@ -1321,7 +1326,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:08",
+   "last": "15:10",
    "best": 4,
    "hours": [
     "00:08",
@@ -1335,15 +1340,16 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 17,
-    "nate_int": 14
+    "nate_pop": 24,
+    "nate_int": 21
    },
    "count": 4,
    "inrank": true
@@ -1389,20 +1395,27 @@
    "id": "c26",
    "title": "'소년범 은퇴' 조진웅 없고 안재홍 있다…'시그널' 김혜수, \"15년이나 기다...",
    "titles": [
-    "'소년범 은퇴' 조진웅 없고 안재홍 있다…'시그널' 김혜수, \"15년이나 기다..."
+    "'소년범 은퇴' 조진웅 없고 안재홍 있다…'시그널' 김혜수, \"15년이나 기다...",
+    "\"15년이나 기다렸어요\"…김혜수, 조진웅 리스크 딛고 '두번째 시그널' 정면..."
    ],
    "links": [
-    "https://news.nate.com/view/20261130n23850"
+    "https://news.nate.com/view/20261130n23850",
+    "https://news.nate.com/view/20261201n10924"
    ],
    "articles": [
     {
      "title": "'소년범 은퇴' 조진웅 없고 안재홍 있다…'시그널' 김혜수, \"15년이나 기다...",
      "link": "https://news.nate.com/view/20261130n23850",
      "media": "OSEN"
+    },
+    {
+     "title": "\"15년이나 기다렸어요\"…김혜수, 조진웅 리스크 딛고 '두번째 시그널' 정면...",
+     "link": "https://news.nate.com/view/20261201n10924",
+     "media": "스포츠조선"
     }
    ],
    "first": "00:08",
-   "last": "08:10",
+   "last": "15:10",
    "best": 15,
    "hours": [
     "00:08",
@@ -1413,15 +1426,18 @@
     "05:08",
     "06:08",
     "07:08",
-    "08:10"
+    "08:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
-   "now": {},
-   "count": 1,
-   "inrank": false
+   "now": {
+    "nate_pop": 21
+   },
+   "count": 2,
+   "inrank": true
   },
   {
    "id": "c27",
@@ -1537,12 +1553,14 @@
    "titles": [
     "김종국, '극비 결혼' 1년만 또 충격 발언…\"♥아내랑 웨딩사진 안 찍었다\"...",
     "'지방시 한국인 며느리' 정다혜, 결혼 1년만 임신…\"우리 천사에게 감사\"",
-    "'지방시 한국인 며느리' 정다혜, 결혼 1년여 만에 임신…볼록 D라인 공개"
+    "'지방시 한국인 며느리' 정다혜, 결혼 1년여 만에 임신…볼록 D라인 공개",
+    "박영진, 결혼 10년 차 미모 아내 공개…\"주변에서 팔려 가는 줄 알았다고\""
    ],
    "links": [
     "https://news.nate.com/view/20261130n02629",
     "https://news.nate.com/view/20261201n02578",
-    "https://news.nate.com/view/20261201n06838"
+    "https://news.nate.com/view/20261201n06838",
+    "https://news.nate.com/view/20261201n20781"
    ],
    "articles": [
     {
@@ -1559,10 +1577,15 @@
      "title": "'지방시 한국인 며느리' 정다혜, 결혼 1년여 만에 임신…볼록 D라인 공개",
      "link": "https://news.nate.com/view/20261201n06838",
      "media": "스포츠조선"
+    },
+    {
+     "title": "박영진, 결혼 10년 차 미모 아내 공개…\"주변에서 팔려 가는 줄 알았다고\"",
+     "link": "https://news.nate.com/view/20261201n20781",
+     "media": "뉴스1"
     }
    ],
    "first": "00:08",
-   "last": "14:08",
+   "last": "15:10",
    "best": 3,
    "hours": [
     "00:08",
@@ -1571,17 +1594,18 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 26
+    "nate_pop": 13,
+    "nate_int": 18
    },
-   "count": 3,
+   "count": 4,
    "inrank": true
   },
   {
@@ -2086,7 +2110,7 @@
     }
    ],
    "first": "03:10",
-   "last": "14:08",
+   "last": "15:10",
    "best": 1,
    "hours": [
     "03:10",
@@ -2096,15 +2120,16 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 6,
-    "nate_int": 5
+    "nate_pop": 7,
+    "nate_int": 8
    },
    "count": 5,
    "inrank": true
@@ -2185,17 +2210,20 @@
     }
    ],
    "first": "05:08",
-   "last": "05:08",
+   "last": "15:10",
    "best": 41,
    "hours": [
-    "05:08"
+    "05:08",
+    "15:10"
    ],
    "srcs": [
     "nate_int"
    ],
-   "now": {},
+   "now": {
+    "nate_int": 49
+   },
    "count": 1,
-   "inrank": false
+   "inrank": true
   },
   {
    "id": "c47",
@@ -2612,11 +2640,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 40
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c60",
@@ -2642,7 +2668,7 @@
     }
    ],
    "first": "08:10",
-   "last": "14:08",
+   "last": "15:10",
    "best": 1,
    "hours": [
     "08:10",
@@ -2651,15 +2677,16 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 21
+    "nate_pop": 23,
+    "nate_int": 25
    },
    "count": 2,
    "inrank": true
@@ -2681,7 +2708,7 @@
     }
    ],
    "first": "08:10",
-   "last": "14:08",
+   "last": "15:10",
    "best": 2,
    "hours": [
     "08:10",
@@ -2690,14 +2717,15 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 29
+    "nate_int": 34
    },
    "count": 1,
    "inrank": true
@@ -2734,11 +2762,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 38
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c63",
@@ -2757,7 +2783,7 @@
     }
    ],
    "first": "08:10",
-   "last": "14:08",
+   "last": "15:10",
    "best": 12,
    "hours": [
     "08:10",
@@ -2766,15 +2792,16 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 28,
-    "nate_int": 28
+    "nate_pop": 26,
+    "nate_int": 26
    },
    "count": 1,
    "inrank": true
@@ -2892,7 +2919,7 @@
     }
    ],
    "first": "09:08",
-   "last": "14:08",
+   "last": "15:10",
    "best": 8,
    "hours": [
     "09:08",
@@ -2900,14 +2927,15 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 15
+    "nate_int": 23
    },
    "count": 1,
    "inrank": true
@@ -3008,11 +3036,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 39
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c71",
@@ -3126,22 +3152,23 @@
     }
    ],
    "first": "10:10",
-   "last": "14:08",
+   "last": "15:10",
    "best": 17,
    "hours": [
     "10:10",
     "11:08",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 25,
-    "nate_int": 31
+    "nate_pop": 19,
+    "nate_int": 39
    },
    "count": 1,
    "inrank": true
@@ -3192,21 +3219,22 @@
     }
    ],
    "first": "11:08",
-   "last": "14:08",
+   "last": "15:10",
    "best": 3,
    "hours": [
     "11:08",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 7,
-    "nate_int": 7
+    "nate_pop": 11,
+    "nate_int": 14
    },
    "count": 1,
    "inrank": true
@@ -3228,20 +3256,21 @@
     }
    ],
    "first": "11:08",
-   "last": "14:08",
+   "last": "15:10",
    "best": 7,
    "hours": [
     "11:08",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 33
+    "nate_int": 48
    },
    "count": 1,
    "inrank": true
@@ -3263,21 +3292,22 @@
     }
    ],
    "first": "11:08",
-   "last": "14:08",
+   "last": "15:10",
    "best": 10,
    "hours": [
     "11:08",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 25
+    "nate_pop": 25,
+    "nate_int": 30
    },
    "count": 1,
    "inrank": true
@@ -3311,11 +3341,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 42
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c80",
@@ -3350,35 +3378,43 @@
    "id": "c81",
    "title": "'성매매 벌금형' 지나 \"당시 남친 있고 돈 없었지만…그런 일 하지 않...",
    "titles": [
-    "'성매매 벌금형' 지나 \"당시 남친 있고 돈 없었지만…그런 일 하지 않..."
+    "'성매매 벌금형' 지나 \"당시 남친 있고 돈 없었지만…그런 일 하지 않...",
+    "지나, 10년 만에 '성매매 의혹' 전면 부인…\"그런 일 하지 않았다\""
    ],
    "links": [
-    "https://news.nate.com/view/20261201n15384"
+    "https://news.nate.com/view/20261201n15384",
+    "https://news.nate.com/view/20261201n17727"
    ],
    "articles": [
     {
      "title": "'성매매 벌금형' 지나 \"당시 남친 있고 돈 없었지만…그런 일 하지 않...",
      "link": "https://news.nate.com/view/20261201n15384",
      "media": "OSEN"
+    },
+    {
+     "title": "지나, 10년 만에 '성매매 의혹' 전면 부인…\"그런 일 하지 않았다\"",
+     "link": "https://news.nate.com/view/20261201n17727",
+     "media": "뉴시스"
     }
    ],
    "first": "12:08",
-   "last": "14:08",
+   "last": "15:10",
    "best": 1,
    "hours": [
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 4
+    "nate_pop": 10,
+    "nate_int": 7
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -3398,20 +3434,21 @@
     }
    ],
    "first": "12:08",
-   "last": "14:08",
+   "last": "15:10",
    "best": 5,
    "hours": [
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
-    "nate_int": 12
+    "nate_pop": 17,
+    "nate_int": 19
    },
    "count": 1,
    "inrank": true
@@ -3433,20 +3470,20 @@
     }
    ],
    "first": "12:08",
-   "last": "14:08",
+   "last": "15:10",
    "best": 5,
    "hours": [
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 24
+    "nate_int": 43
    },
    "count": 1,
    "inrank": true
@@ -3498,20 +3535,20 @@
     }
    ],
    "first": "12:08",
-   "last": "14:08",
+   "last": "15:10",
    "best": 4,
    "hours": [
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 13
+    "nate_int": 32
    },
    "count": 1,
    "inrank": true
@@ -3533,19 +3570,21 @@
     }
    ],
    "first": "12:08",
-   "last": "14:08",
+   "last": "15:10",
    "best": 10,
    "hours": [
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 10
+    "nate_pop": 29,
+    "nate_int": 15
    },
    "count": 1,
    "inrank": true
@@ -3592,12 +3631,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_pop": 30,
-    "nate_int": 41
-   },
+   "now": {},
    "count": 3,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c88",
@@ -3728,34 +3764,63 @@
    "id": "c92",
    "title": "23.1% 소지섭 vs 19.5% 김지원…SBS '연기대상' 행복한 고민 [돌파구]",
    "titles": [
-    "23.1% 소지섭 vs 19.5% 김지원…SBS '연기대상' 행복한 고민 [돌파구]"
+    "23.1% 소지섭 vs 19.5% 김지원…SBS '연기대상' 행복한 고민 [돌파구]",
+    "\"AI 합성 vs 진짜\" 지창욱·김지원, 6년 만의 열애설에 온라인 '들썩'",
+    "지창욱·김지원 열애설 터졌다…모자·마스크로 얼굴 가린 사진 확산→...",
+    "지창욱·김지원 팔짱 데이트, 'AI 합성짤'이었다…황당 열애설 팬들 '분...",
+    "'도시남녀' 연인이 '현실 ♥'로?…지창욱·김지원, 온라인 통해 '목격담' ..."
    ],
    "links": [
-    "https://news.nate.com/view/20261201n07820"
+    "https://news.nate.com/view/20261201n07820",
+    "https://news.nate.com/view/20261201n22776",
+    "https://news.nate.com/view/20261201n21056",
+    "https://news.nate.com/view/20261201n22412",
+    "https://news.nate.com/view/20261201n21530"
    ],
    "articles": [
     {
      "title": "23.1% 소지섭 vs 19.5% 김지원…SBS '연기대상' 행복한 고민 [돌파구]",
      "link": "https://news.nate.com/view/20261201n07820",
      "media": "스타투데이"
+    },
+    {
+     "title": "\"AI 합성 vs 진짜\" 지창욱·김지원, 6년 만의 열애설에 온라인 '들썩'",
+     "link": "https://news.nate.com/view/20261201n22776",
+     "media": "스포츠서울"
+    },
+    {
+     "title": "지창욱·김지원 열애설 터졌다…모자·마스크로 얼굴 가린 사진 확산→...",
+     "link": "https://news.nate.com/view/20261201n21056",
+     "media": "TV리포트"
+    },
+    {
+     "title": "지창욱·김지원 팔짱 데이트, 'AI 합성짤'이었다…황당 열애설 팬들 '분...",
+     "link": "https://news.nate.com/view/20261201n22412",
+     "media": "OSEN"
+    },
+    {
+     "title": "'도시남녀' 연인이 '현실 ♥'로?…지창욱·김지원, 온라인 통해 '목격담' ...",
+     "link": "https://news.nate.com/view/20261201n21530",
+     "media": "MHN스포츠"
     }
    ],
    "first": "13:08",
-   "last": "14:08",
-   "best": 15,
+   "last": "15:10",
+   "best": 1,
    "hours": [
     "13:08",
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 29,
-    "nate_int": 27
+    "nate_pop": 30,
+    "nate_int": 1
    },
-   "count": 1,
+   "count": 5,
    "inrank": true
   },
   {
@@ -3775,19 +3840,20 @@
     }
    ],
    "first": "13:08",
-   "last": "14:08",
+   "last": "15:10",
    "best": 13,
    "hours": [
     "13:08",
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 20
+    "nate_pop": 15,
+    "nate_int": 17
    },
    "count": 1,
    "inrank": true
@@ -3848,12 +3914,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_pop": 24,
-    "nate_int": 16
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c96",
@@ -3881,11 +3944,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 50
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c97",
@@ -3940,18 +4001,19 @@
     }
    ],
    "first": "14:08",
-   "last": "14:08",
+   "last": "15:10",
    "best": 8,
    "hours": [
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 11
+    "nate_pop": 12,
+    "nate_int": 13
    },
    "count": 2,
    "inrank": true
@@ -3973,16 +4035,19 @@
     }
    ],
    "first": "14:08",
-   "last": "14:08",
-   "best": 9,
+   "last": "15:10",
+   "best": 2,
    "hours": [
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
-    "nate_pop"
+    "nate_pop",
+    "nate_int"
    ],
    "now": {
-    "nate_pop": 9
+    "nate_pop": 2,
+    "nate_int": 4
    },
    "count": 1,
    "inrank": true
@@ -4004,18 +4069,19 @@
     }
    ],
    "first": "14:08",
-   "last": "14:08",
+   "last": "15:10",
    "best": 12,
    "hours": [
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 12,
-    "nate_int": 17
+    "nate_pop": 20,
+    "nate_int": 28
    },
    "count": 1,
    "inrank": true
@@ -4037,18 +4103,19 @@
     }
    ],
    "first": "14:08",
-   "last": "14:08",
+   "last": "15:10",
    "best": 8,
    "hours": [
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 8
+    "nate_pop": 22,
+    "nate_int": 29
    },
    "count": 1,
    "inrank": true
@@ -4070,18 +4137,18 @@
     }
    ],
    "first": "14:08",
-   "last": "14:08",
+   "last": "15:10",
    "best": 19,
    "hours": [
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 19,
-    "nate_int": 22
+    "nate_int": 46
    },
    "count": 1,
    "inrank": true
@@ -4103,16 +4170,19 @@
     }
    ],
    "first": "14:08",
-   "last": "14:08",
-   "best": 27,
+   "last": "15:10",
+   "best": 5,
    "hours": [
-    "14:08"
+    "14:08",
+    "15:10"
    ],
    "srcs": [
-    "nate_pop"
+    "nate_pop",
+    "nate_int"
    ],
    "now": {
-    "nate_pop": 27
+    "nate_pop": 5,
+    "nate_int": 6
    },
    "count": 1,
    "inrank": true
@@ -4142,8 +4212,172 @@
    "srcs": [
     "nate_int"
    ],
+   "now": {},
+   "count": 1,
+   "inrank": false
+  },
+  {
+   "id": "c105",
+   "title": "지창욱·김지원 열애설 터졌다…모자·마스크로 얼굴 가린 사진 확산→...",
+   "titles": [
+    "지창욱·김지원 열애설 터졌다…모자·마스크로 얼굴 가린 사진 확산→...",
+    "지창욱·김지원 팔짱 데이트, 'AI 합성짤'이었다…황당 열애설 팬들 ..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261201n21056",
+    "https://news.nate.com/view/20261201n22412"
+   ],
+   "articles": [
+    {
+     "title": "지창욱·김지원 열애설 터졌다…모자·마스크로 얼굴 가린 사진 확산→...",
+     "link": "https://news.nate.com/view/20261201n21056",
+     "media": "TV리포트"
+    },
+    {
+     "title": "지창욱·김지원 팔짱 데이트, 'AI 합성짤'이었다…황당 열애설 팬들 ...",
+     "link": "https://news.nate.com/view/20261201n22412",
+     "media": "OSEN"
+    }
+   ],
+   "first": "15:10",
+   "last": "15:10",
+   "best": 1,
+   "hours": [
+    "15:10"
+   ],
+   "srcs": [
+    "nate_pop"
+   ],
    "now": {
-    "nate_int": 46
+    "nate_pop": 1
+   },
+   "count": 2,
+   "inrank": true
+  },
+  {
+   "id": "c106",
+   "title": "[속보] 박나래, 법정 출석…'매출 10% 요구' 前매니저들 재판 증언 나섰다",
+   "titles": [
+    "[속보] 박나래, 법정 출석…'매출 10% 요구' 前매니저들 재판 증언 나섰다"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261201n20717"
+   ],
+   "articles": [
+    {
+     "title": "[속보] 박나래, 법정 출석…'매출 10% 요구' 前매니저들 재판 증언 나섰다",
+     "link": "https://news.nate.com/view/20261201n20717",
+     "media": "일간스포츠"
+    }
+   ],
+   "first": "15:10",
+   "last": "15:10",
+   "best": 10,
+   "hours": [
+    "15:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 14,
+    "nate_int": 10
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c107",
+   "title": "96kg→41kg 최준희 \"흉곽 줄이려다 숨 넘어가\" 중독 수준 뼈말라[스타이...",
+   "titles": [
+    "96kg→41kg 최준희 \"흉곽 줄이려다 숨 넘어가\" 중독 수준 뼈말라[스타이..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261201n20433"
+   ],
+   "articles": [
+    {
+     "title": "96kg→41kg 최준희 \"흉곽 줄이려다 숨 넘어가\" 중독 수준 뼈말라[스타이...",
+     "link": "https://news.nate.com/view/20261201n20433",
+     "media": "스타뉴스"
+    }
+   ],
+   "first": "15:10",
+   "last": "15:10",
+   "best": 27,
+   "hours": [
+    "15:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 27,
+    "nate_int": 42
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c108",
+   "title": "'런던 이주' 장윤주, 40대 '비현실' 몸매 실화? \"운동하는 낙으로 삽니다\"",
+   "titles": [
+    "'런던 이주' 장윤주, 40대 '비현실' 몸매 실화? \"운동하는 낙으로 삽니다\""
+   ],
+   "links": [
+    "https://news.nate.com/view/20261201n20306"
+   ],
+   "articles": [
+    {
+     "title": "'런던 이주' 장윤주, 40대 '비현실' 몸매 실화? \"운동하는 낙으로 삽니다\"",
+     "link": "https://news.nate.com/view/20261201n20306",
+     "media": "마이데일리"
+    }
+   ],
+   "first": "15:10",
+   "last": "15:10",
+   "best": 45,
+   "hours": [
+    "15:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 45
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c109",
+   "title": "갓세븐 마크, 기습 결혼 발표 아니었다…9년 전 예고한 '35살 유부남'[Oh!...",
+   "titles": [
+    "갓세븐 마크, 기습 결혼 발표 아니었다…9년 전 예고한 '35살 유부남'[Oh!..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261201n19222"
+   ],
+   "articles": [
+    {
+     "title": "갓세븐 마크, 기습 결혼 발표 아니었다…9년 전 예고한 '35살 유부남'[Oh!...",
+     "link": "https://news.nate.com/view/20261201n19222",
+     "media": "OSEN"
+    }
+   ],
+   "first": "15:10",
+   "last": "15:10",
+   "best": 47,
+   "hours": [
+    "15:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 47
    },
    "count": 1,
    "inrank": true
@@ -4269,9 +4503,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "15:10",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-01T14:08:34.215792+09:00",
+ "updated": "2026-12-01T15:10:52.096847+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

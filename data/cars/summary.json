@@ -1,35 +1,50 @@
 {
- "updated": "2026-12-01T14:08:41.535620+09:00",
+ "updated": "2026-12-01T15:11:00.070234+09:00",
  "hot": [
   {
    "name": "렉스턴",
-   "count": 6,
+   "count": 5,
    "prev": 1,
    "rise": -8,
    "moto": false,
    "why": []
   },
   {
-   "name": "G80",
-   "count": 3,
+   "name": "모델 3",
+   "count": 5,
    "prev": 1,
-   "rise": -3,
+   "rise": 15,
    "moto": false,
-   "why": []
+   "why": [
+    "중고차 시세",
+    "리콜"
+   ]
   },
   {
    "name": "싼타페",
-   "count": 3,
+   "count": 4,
    "prev": 1,
    "rise": 5,
    "moto": false,
-   "why": []
+   "why": [
+    "가격 인하"
+   ]
   },
   {
-   "name": "모델 3",
-   "count": 3,
+   "name": "G80",
+   "count": 2,
    "prev": 1,
-   "rise": 15,
+   "rise": -3,
+   "moto": false,
+   "why": [
+    "가격 인하"
+   ]
+  },
+  {
+   "name": "모델 Y",
+   "count": 2,
+   "prev": 3,
+   "rise": 6,
    "moto": false,
    "why": [
     "중고차 시세",
@@ -65,22 +80,6 @@
    "why": []
   },
   {
-   "name": "트랙스",
-   "count": 2,
-   "prev": 0,
-   "rise": 12,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "트레일블레이저",
-   "count": 2,
-   "prev": 0,
-   "rise": -2,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "아반떼",
    "count": 2,
    "prev": 0,
@@ -89,6 +88,14 @@
    "why": [
     "중고차 시세"
    ]
+  },
+  {
+   "name": "쏘나타",
+   "count": 2,
+   "prev": 1,
+   "rise": 5,
+   "moto": false,
+   "why": []
   }
  ],
  "calendar": [

@@ -1,17 +1,22 @@
 {
- "updated": "2026-12-01T17:08:35.289306+09:00",
+ "updated": "2026-12-01T18:10:48.937341+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 51,
+   "count": 50,
    "angles": [
     "부작용",
     "에 좋은",
-    "먹는 법",
     "효능"
    ],
    "items": [
+    {
+     "title": "월 30만원 혈당 측정기 3만~6만원에…카카오헬스케어, HK이노엔과 손잡았...",
+     "link": "https://www.donga.com/news/Health/article/all/20261201/135124213/2",
+     "t": "2026-12-01T17:41:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "카카오헬스케어·HK이노엔, 연속 혈당 측정기 '덱스콤 G7' 국내 유통 확대",
      "link": "https://www.datanet.co.kr/news/articleView.html?idxno=300755",
@@ -35,22 +40,16 @@
      "link": "https://www.topdaily.kr/articles/113238",
      "t": "2026-12-01T16:07:00+09:00",
      "by": "topdaily.kr"
-    },
-    {
-     "title": "2형당뇨병 환자, 알츠하이머병 위험 53% 높아… 혈당 관리 중요",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/01/2026120102372.html",
-     "t": "2026-12-01T16:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 27,
+   "count": 25,
    "angles": [
-    "부작용",
-    "효능"
+    "효능",
+    "부작용"
    ],
    "items": [
     {
@@ -168,12 +167,18 @@
   {
    "name": "폐렴",
    "kind": "질환·증상",
-   "count": 15,
+   "count": 16,
    "angles": [
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "나이 들수록 위험한 폐렴... 내게 맞는 백신 고르는 법",
+     "link": "https://www.chosun.com/medical/2026/12/01/EQAYK2NMJVE5FD22QLXFEIKMNE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-01T17:15:00+09:00",
+     "by": "chosun.com"
+    },
     {
      "title": "독감 ·감기 낫고도 계속되는 기침, 천식·폐렴 의심해야",
      "link": "https://www.joongboo.com/news/articleView.html?idxno=363744054",
@@ -197,22 +202,15 @@
      "link": "https://www.medipana.com/news/articleView.html?idxno=422983",
      "t": "2026-11-30T19:38:00+09:00",
      "by": "medipana.com"
-    },
-    {
-     "title": "80세 넘으면 폐렴 사망 위험 2.47배…초고령층 맞춤 진료 절실",
-     "link": "https://www.news1.kr/bio/welfare-medical/6370956",
-     "t": "2026-11-30T17:16:00+09:00",
-     "by": "news1.kr"
     }
    ]
   },
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 14,
+   "count": 13,
    "angles": [
-    "에 좋은",
-    "부작용"
+    "에 좋은"
    ],
    "items": [
     {
@@ -250,10 +248,9 @@
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 10,
+   "count": 9,
    "angles": [
-    "먹는 법",
-    "부작용"
+    "먹는 법"
    ],
    "items": [
     {
@@ -285,6 +282,46 @@
      "link": "https://view.asiae.co.kr/article/2026113010361600078",
      "t": "2026-11-30T10:38:00+09:00",
      "by": "view.asiae.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "비염",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "코막힘·비염에 효과 있다는 화장품… 식약처, 온라인 부당광고 127건 적...",
+     "link": "http://www.kdfnews.com/news/articleView.html?idxno=191678",
+     "t": "2026-12-01T17:52:00+09:00",
+     "by": "kdfnews.com"
+    },
+    {
+     "title": "\"코가 뻥 뚫린다더니\"...비염 치료 효과 내세운 화장품 127건 적발",
+     "link": "https://www.jtv.co.kr/news/article.php?id=72404",
+     "t": "2026-12-01T11:16:00+09:00",
+     "by": "jtv.co.kr"
+    },
+    {
+     "title": "화장품이 코막힘·비염 치료? 식약처, 부당광고 127건 적발",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290064&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "t": "2026-12-01T10:01:00+09:00",
+     "by": "ohmynews.com"
+    },
+    {
+     "title": "비염 걸린 코 '뻥' 뚫는 감기크림?…화장품 부당광고 127건 적발",
+     "link": "https://www.news1.kr/bio/general/6371496",
+     "t": "2026-12-01T09:53:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "“비염·감기 완화 화장품?”…식약처, 부당광고 127건 적발",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612010040",
+     "t": "2026-12-01T09:10:00+09:00",
+     "by": "sentv.co.kr"
     }
    ]
   },
@@ -323,46 +360,6 @@
      "link": "http://www.metroseoul.co.kr/article/20261130500218",
      "t": "2026-11-30T12:48:00+09:00",
      "by": "metroseoul.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "비염",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "\"코가 뻥 뚫린다더니\"...비염 치료 효과 내세운 화장품 127건 적발",
-     "link": "https://www.jtv.co.kr/news/article.php?id=72404",
-     "t": "2026-12-01T11:16:00+09:00",
-     "by": "jtv.co.kr"
-    },
-    {
-     "title": "화장품이 코막힘·비염 치료? 식약처, 부당광고 127건 적발",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290064&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "t": "2026-12-01T10:01:00+09:00",
-     "by": "ohmynews.com"
-    },
-    {
-     "title": "비염 걸린 코 '뻥' 뚫는 감기크림?…화장품 부당광고 127건 적발",
-     "link": "https://www.news1.kr/bio/general/6371496",
-     "t": "2026-12-01T09:53:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "“비염·감기 완화 화장품?”…식약처, 부당광고 127건 적발",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612010040",
-     "t": "2026-12-01T09:10:00+09:00",
-     "by": "sentv.co.kr"
-    },
-    {
-     "title": "'비염 연고·감기 완화' 둔갑한 화장품…식약처 \"127건 법 위반\"",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230556",
-     "t": "2026-12-01T09:02:00+09:00",
-     "by": "youthdaily.co.kr"
     }
    ]
   },
@@ -489,169 +486,6 @@
    ]
   },
   {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "에 좋은",
-    "먹는 법",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "만성질환 예방, 정기검진으로 혈압과 혈당 의 작은 변화부터 관리 해야",
-     "link": "https://www.livesnews.com/news/article.html?no=66538",
-     "t": "2026-12-01T12:08:00+09:00",
-     "by": "livesnews.com"
-    },
-    {
-     "title": "푸룬, 겨울철 혈압 관리에 필요한 영양소도 풍부",
-     "link": "https://www.dt.co.kr/article/12098088?ref=naver",
-     "t": "2026-12-01T09:00:00+09:00",
-     "by": "dt.co.kr"
-    },
-    {
-     "title": "충주 어르신 '셀프 건강 관리 ' 정착…혈압 측정률 5배 껑충",
-     "link": "https://www.bzeronews.com/news/articleView.html?idxno=826092",
-     "t": "2026-12-01T09:00:00+09:00",
-     "by": "bzeronews.com"
-    },
-    {
-     "title": "식이섬유 섭취 하면 혈압 낮아지는 이유 밝혀져…장내 산성 환경이 핵심",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628562",
-     "t": "2026-12-01T08:54:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "충주시 어르신 건강 관리 사업, 건강군 비율 12%p 상승…혈압 측정률 70%",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3767787",
-     "t": "2026-12-01T08:38:00+09:00",
-     "by": "gukjenews.com"
-    }
-   ]
-  },
-  {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 6,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "“라면 끓일 때 ‘이 음식 ’ 넣었더니?”…혈당 부담 덜고 단백질 함량...",
-     "link": "https://kormedi.com/?p=2916242",
-     "t": "2026-12-01T13:52:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "추가 채혈 없이 의료기록만으로 혈액 단백질 추정하는 AI 개발",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628539",
-     "t": "2026-12-01T08:32:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "의사들이 말하는, 단백질 많이 먹고 생기는 ‘이 통증’! 어떻게 예방 할...",
-     "link": "https://www.gqkorea.co.kr/2026/12/01/%ec%9d%98%ec%82%ac%eb%93%a4%ec%9d%b4-%eb%a7%90%ed%95%98%eb%8a%94-%eb%8b%a8%eb%b0%b1%ec%a7%88-%eb%a7%8e%ec%9d%b4-%eb%a8%b9%ea%b3%a0-%ec%83%9d%ea%b8%b0%eb%8a%94-%ec%9d%b4-%ed%86%b5%ec%a6%9d/?utm_source=naver&utm_medium=partnership",
-     "t": "2026-12-01T08:06:00+09:00",
-     "by": "gqkorea.co.kr"
-    },
-    {
-     "title": "“소식해야 젊어진다는데”…적게 안 먹어도 몸속 ‘이 단백질’ 억제하...",
-     "link": "https://kormedi.com/?p=2914983",
-     "t": "2026-11-30T12:03:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "커지는 단백질 시장, 주목받는 농산물 소재",
-     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72322",
-     "t": "2026-11-30T11:00:00+09:00",
-     "by": "youngnong.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "마그네슘",
-   "kind": "영양제",
-   "count": 6,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "정관장, 어린이 건강기능식품 에 칼슘·마그네슘 추가",
-     "link": "https://www.datasom.co.kr/news/articleView.html?idxno=211073",
-     "t": "2026-12-01T12:56:00+09:00",
-     "by": "datasom.co.kr"
-    },
-    {
-     "title": "물 없이 하루 한 포로 칼슘·마그네슘 섭취... 정관장, 어린이용 '아이칼...",
-     "link": "https://www.insight.co.kr/news/584291",
-     "t": "2026-12-01T11:16:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "정관장, 어린이 영양 시장 넓힌다...칼슘·마그네슘 담은 '아이칼슘' 출...",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=142214",
-     "t": "2026-12-01T09:18:00+09:00",
-     "by": "popcornnews.net"
-    },
-    {
-     "title": "닥터루템, 이시형 박사 성분 배합 참여 ‘인생 마그네슘 영양제’ 판매...",
-     "link": "https://www.thedrive.co.kr/news/newsview.php?ncode=1065574540953667",
-     "t": "2026-12-01T09:00:00+09:00",
-     "by": "thedrive.co.kr"
-    },
-    {
-     "title": "정관장, 칼슘·마그네슘 담은 어린이 건강기능식품 '아이칼슘' 출시",
-     "link": "https://www.news1.kr/industry/distribution/6371227",
-     "t": "2026-12-01T08:14:00+09:00",
-     "by": "news1.kr"
-    }
-   ]
-  },
-  {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "치매 고위험 유전자 콕집어 맞춤처방",
-     "link": "https://www.mk.co.kr/article/12222884",
-     "t": "2026-12-01T16:04:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "치매도 AI로 잡아내는 시대 올까… 전 세계서 연구 활발",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/30/2026113002475.html",
-     "t": "2026-12-01T08:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "걷고 수영하면 치매 위험 24% 뚝…그런데 '이것'하면 20% 높아졌다 [매일...",
-     "link": "https://www.imaeil.com/page/view/2026113016130004960",
-     "t": "2026-11-30T16:47:00+09:00",
-     "by": "imaeil.com"
-    },
-    {
-     "title": "놀면서 움직이면 치매 위험 ↓ 일하면서 움직이면 치매 위험 ↑",
-     "link": "http://www.whosaeng.com/175740",
-     "t": "2026-11-30T11:14:00+09:00",
-     "by": "whosaeng.com"
-    },
-    {
-     "title": "책을 읽으면 스트레스도 줄어든다고?…치매 위험까지 낮춘다는데",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60169",
-     "t": "2026-11-29T17:00:00+09:00",
-     "by": "weekly.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "콜레스테롤",
    "kind": "질환·증상",
    "count": 6,
@@ -688,6 +522,129 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112701489.html",
      "t": "2026-11-29T05:01:00+09:00",
      "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "에 좋은",
+    "먹는 법",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "만성질환 예방, 정기검진으로 혈압과 혈당 의 작은 변화부터 관리 해야",
+     "link": "https://www.livesnews.com/news/article.html?no=66538",
+     "t": "2026-12-01T12:08:00+09:00",
+     "by": "livesnews.com"
+    },
+    {
+     "title": "푸룬, 겨울철 혈압 관리에 필요한 영양소도 풍부",
+     "link": "https://www.dt.co.kr/article/12098088?ref=naver",
+     "t": "2026-12-01T09:00:00+09:00",
+     "by": "dt.co.kr"
+    },
+    {
+     "title": "충주 어르신 '셀프 건강 관리 ' 정착…혈압 측정률 5배 껑충",
+     "link": "https://www.bzeronews.com/news/articleView.html?idxno=826092",
+     "t": "2026-12-01T09:00:00+09:00",
+     "by": "bzeronews.com"
+    },
+    {
+     "title": "식이섬유 섭취 하면 혈압 낮아지는 이유 밝혀져…장내 산성 환경이 핵심",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628562",
+     "t": "2026-12-01T08:54:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "KGC, 겨울철 기온 급락에 따른 혈압 상승 위험 짚어…홍삼 혈행 연구 2건...",
+     "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33526",
+     "t": "2026-11-30T12:26:00+09:00",
+     "by": "fieldnews.kr"
+    }
+   ]
+  },
+  {
+   "name": "마그네슘",
+   "kind": "영양제",
+   "count": 5,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "정관장, 어린이 건강기능식품 에 칼슘·마그네슘 추가",
+     "link": "https://www.datasom.co.kr/news/articleView.html?idxno=211073",
+     "t": "2026-12-01T12:56:00+09:00",
+     "by": "datasom.co.kr"
+    },
+    {
+     "title": "물 없이 하루 한 포로 칼슘·마그네슘 섭취... 정관장, 어린이용 '아이칼...",
+     "link": "https://www.insight.co.kr/news/584291",
+     "t": "2026-12-01T11:16:00+09:00",
+     "by": "insight.co.kr"
+    },
+    {
+     "title": "정관장, 어린이 영양 시장 넓힌다...칼슘·마그네슘 담은 '아이칼슘' 출...",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=142214",
+     "t": "2026-12-01T09:18:00+09:00",
+     "by": "popcornnews.net"
+    },
+    {
+     "title": "닥터루템, 이시형 박사 성분 배합 참여 ‘인생 마그네슘 영양제’ 판매...",
+     "link": "https://www.thedrive.co.kr/news/newsview.php?ncode=1065574540953667",
+     "t": "2026-12-01T09:00:00+09:00",
+     "by": "thedrive.co.kr"
+    },
+    {
+     "title": "닥터루템, ‘이시형 박사의 인생 마그네슘 영양제’ 누적 판매 700만 병...",
+     "link": "https://www.sentv.co.kr/article/view/sentv202611230078",
+     "t": "2026-11-29T09:02:00+09:00",
+     "by": "sentv.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "치매 고위험 유전자 콕집어 맞춤처방",
+     "link": "https://www.mk.co.kr/article/12222884",
+     "t": "2026-12-01T16:04:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "걷고 수영하면 치매 위험 24% 뚝…그런데 '이것'하면 20% 높아졌다 [매일...",
+     "link": "https://www.imaeil.com/page/view/2026113016130004960",
+     "t": "2026-11-30T16:47:00+09:00",
+     "by": "imaeil.com"
+    },
+    {
+     "title": "놀면서 움직이면 치매 위험 ↓ 일하면서 움직이면 치매 위험 ↑",
+     "link": "http://www.whosaeng.com/175740",
+     "t": "2026-11-30T11:14:00+09:00",
+     "by": "whosaeng.com"
+    },
+    {
+     "title": "책을 읽으면 스트레스도 줄어든다고?…치매 위험까지 낮춘다는데",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60169",
+     "t": "2026-11-29T17:00:00+09:00",
+     "by": "weekly.chosun.com"
+    },
+    {
+     "title": "\"아침마다 달걀에 들기름 한 숟가락\"…신경과 전문의의 치매 예방법",
+     "link": "https://www.newsis.com/view/NISX20261129_0003887540",
+     "t": "2026-11-29T14:43:00+09:00",
+     "by": "newsis.com"
     }
    ]
   },
@@ -729,6 +686,38 @@
      "link": "https://www.segye.com/newsView/20261129507484?OutUrl=naver",
      "t": "2026-11-29T15:00:00+09:00",
      "by": "segye.com"
+    }
+   ]
+  },
+  {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "“라면 끓일 때 ‘이 음식 ’ 넣었더니?”…혈당 부담 덜고 단백질 함량...",
+     "link": "https://kormedi.com/?p=2916242",
+     "t": "2026-12-01T13:52:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "“소식해야 젊어진다는데”…적게 안 먹어도 몸속 ‘이 단백질’ 억제하...",
+     "link": "https://kormedi.com/?p=2914983",
+     "t": "2026-11-30T12:03:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "커지는 단백질 시장, 주목받는 농산물 소재",
+     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72322",
+     "t": "2026-11-30T11:00:00+09:00",
+     "by": "youngnong.co.kr"
+    },
+    {
+     "title": "감기 걸리면 천식 악화되는 이유 규명…핵심 단백질 G-CSF 주목",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628302",
+     "t": "2026-11-29T14:40:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -797,40 +786,6 @@
    ]
   },
   {
-   "name": "칼슘",
-   "kind": "영양제",
-   "count": 4,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "정관장, 어린이 건강기능식품 에 칼슘·마그네슘 추가",
-     "link": "https://www.datasom.co.kr/news/articleView.html?idxno=211073",
-     "t": "2026-12-01T12:56:00+09:00",
-     "by": "datasom.co.kr"
-    },
-    {
-     "title": "물 없이 하루 한 포로 칼슘·마그네슘 섭취... 정관장, 어린이용 '아이칼...",
-     "link": "https://www.insight.co.kr/news/584291",
-     "t": "2026-12-01T11:16:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "정관장, 어린이 영양 시장 넓힌다...칼슘·마그네슘 담은 '아이칼슘' 출...",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=142214",
-     "t": "2026-12-01T09:18:00+09:00",
-     "by": "popcornnews.net"
-    },
-    {
-     "title": "정관장, 칼슘·마그네슘 담은 어린이 건강기능식품 '아이칼슘' 출시",
-     "link": "https://www.news1.kr/industry/distribution/6371227",
-     "t": "2026-12-01T08:14:00+09:00",
-     "by": "news1.kr"
-    }
-   ]
-  },
-  {
    "name": "지방간",
    "kind": "질환·증상",
    "count": 3,
@@ -859,28 +814,30 @@
    ]
   },
   {
-   "name": "코로나",
-   "kind": "질환·증상",
+   "name": "칼슘",
+   "kind": "영양제",
    "count": 3,
-   "angles": [],
+   "angles": [
+    "먹는 법"
+   ],
    "items": [
     {
-     "title": "독감 에 코로나19까지?⋯“18세 미만, 동시 감염 가능성 약 2배”",
-     "link": "https://kormedi.com/?p=2916028",
-     "t": "2026-12-01T11:10:00+09:00",
-     "by": "kormedi.com"
+     "title": "정관장, 어린이 건강기능식품 에 칼슘·마그네슘 추가",
+     "link": "https://www.datasom.co.kr/news/articleView.html?idxno=211073",
+     "t": "2026-12-01T12:56:00+09:00",
+     "by": "datasom.co.kr"
     },
     {
-     "title": "코로나19·독감 동시 감염 환자, 두 질환 모두 치료받은 사례 없어",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628556",
-     "t": "2026-12-01T08:40:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "물 없이 하루 한 포로 칼슘·마그네슘 섭취... 정관장, 어린이용 '아이칼...",
+     "link": "https://www.insight.co.kr/news/584291",
+     "t": "2026-12-01T11:16:00+09:00",
+     "by": "insight.co.kr"
     },
     {
-     "title": "코로나19 후유증 환자 우울·불안 증상, 뇌 백질 부피와 연관",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628526",
-     "t": "2026-12-01T08:12:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "정관장, 어린이 영양 시장 넓힌다...칼슘·마그네슘 담은 '아이칼슘' 출...",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=142214",
+     "t": "2026-12-01T09:18:00+09:00",
+     "by": "popcornnews.net"
     }
    ]
   },
@@ -1033,6 +990,26 @@
      "link": "http://www.cancerline.co.kr/html/27459.html",
      "t": "2026-11-30T11:12:00+09:00",
      "by": "cancerline.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "비타민C",
+   "kind": "영양제",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "목 아플 때 비타민C·얼큰 국물 챙겼는데…오히려 독이 될 수도",
+     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202611301556001&code=14",
+     "t": "2026-11-30T15:57:00+09:00",
+     "by": "lady.khan.co.kr"
+    },
+    {
+     "title": "신장암 환자, 녹즙·바나나·비타민C 너무 많이 먹지 마세요",
+     "link": "https://www.hankookilbo.com/news/article/A2026113008260003435?did=NA",
+     "t": "2026-11-30T11:31:00+09:00",
+     "by": "hankookilbo.com"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T17:08:35.289306+09:00",
+ "updated": "2026-12-01T18:10:48.937341+09:00",
  "hot": [
   {
    "name": "렉스턴",
@@ -8,6 +8,16 @@
    "rise": -8,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "투싼",
+   "count": 5,
+   "prev": 1,
+   "rise": 3,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
   },
   {
    "name": "아반떼",
@@ -21,42 +31,12 @@
    ]
   },
   {
-   "name": "투싼",
-   "count": 4,
-   "prev": 1,
-   "rise": 3,
-   "moto": false,
-   "why": [
-    "판매 1위"
-   ]
-  },
-  {
-   "name": "G80",
-   "count": 3,
-   "prev": 1,
-   "rise": -3,
-   "moto": false,
-   "why": [
-    "가격 인하"
-   ]
-  },
-  {
    "name": "그랑 콜레오스",
    "count": 3,
    "prev": 1,
    "rise": -9,
    "moto": false,
    "why": []
-  },
-  {
-   "name": "싼타페",
-   "count": 3,
-   "prev": 1,
-   "rise": 5,
-   "moto": false,
-   "why": [
-    "가격 인하"
-   ]
   },
   {
    "name": "모델 3",
@@ -67,6 +47,16 @@
    "why": [
     "중고차 시세",
     "리콜"
+   ]
+  },
+  {
+   "name": "G80",
+   "count": 2,
+   "prev": 1,
+   "rise": -3,
+   "moto": false,
+   "why": [
+    "가격 인하"
    ]
   },
   {
@@ -86,6 +76,16 @@
    "rise": 2,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "싼타페",
+   "count": 2,
+   "prev": 1,
+   "rise": 5,
+   "moto": false,
+   "why": [
+    "가격 인하"
+   ]
   },
   {
    "name": "모델 Y",
@@ -130,14 +130,6 @@
    "date": "2026-11-28",
    "title": "기아 가 폴란드서 출시 한 도심형 전기차 EV2, 영하 기온서 달린 실제 성적...",
    "link": "https://www.g-enews.com/view.php?ud=2026112810125938292bd56fbc3c_1",
-   "moto": false
-  },
-  {
-   "name": "PV5",
-   "status": "out",
-   "date": "2026-12-01",
-   "title": "'PV5 WAV' 대항마 등장…토요타 '시에나 휠체어 모델' 출시",
-   "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905091",
    "moto": false
   }
  ]

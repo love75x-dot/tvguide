@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-01T08:10:45.220002+09:00",
+ "updated": "2026-12-01T09:08:44.161813+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 35,
+   "count": 26,
    "items": [
     {
      "title": "우체국 등기 개인정보 73만 명 유출 …보이스피싱 등 2차 피해 우려",
@@ -39,8 +39,14 @@
   },
   {
    "name": "인터넷우체국 해킹",
-   "count": 33,
+   "count": 23,
    "items": [
+    {
+     "title": "인터넷우체국 해킹 에 73만여명 이름·주소·전화번호 털려",
+     "link": "https://www.yna.co.kr/view/PYH20261201029800013?input=1196m",
+     "t": "2026-12-01T09:07:00+09:00",
+     "by": "yna.co.kr"
+    },
     {
      "title": "인터넷우체국 해킹 피해 73만 명…이틀 만에 6배로",
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726712&ref=A",
@@ -64,19 +70,61 @@
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=209858",
      "t": "2026-11-30T23:40:00+09:00",
      "by": "dailysecu.com"
+    }
+   ]
+  },
+  {
+   "name": "보안",
+   "count": 26,
+   "items": [
+    {
+     "title": "안랩, ' AI 플러스' 제품군 출시 …차세대 보안 사업 속도 낸다",
+     "link": "https://www.it-b.co.kr/news/articleView.html?idxno=90922",
+     "t": "2026-12-01T09:08:00+09:00",
+     "by": "it-b.co.kr"
     },
     {
-     "title": "인터넷우체국 해킹 , 73만여명 개인정보 유출 ...2차 피해 주의",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106718",
-     "t": "2026-11-30T23:28:00+09:00",
-     "by": "tjb.co.kr"
+     "title": "안랩, AI 기반 보안 플랫폼 2종 출시 …3년간 1000억 원 투자",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=142210",
+     "t": "2026-12-01T09:08:00+09:00",
+     "by": "popcornnews.net"
+    },
+    {
+     "title": "금융권이 보안 서둘러도, AI해킹은 기하급수적으로 진화",
+     "link": "http://www.datanews.co.kr/news/article.html?no=147898",
+     "t": "2026-12-01T09:06:00+09:00",
+     "by": "datanews.co.kr"
+    },
+    {
+     "title": "에스티씨랩, AI 에이전트 보안 무상 진단 프로그램 운영…가상 대기실 ...",
+     "link": "https://www.it-b.co.kr/news/articleView.html?idxno=90920",
+     "t": "2026-12-01T09:02:00+09:00",
+     "by": "it-b.co.kr"
+    },
+    {
+     "title": "안랩, AI 보안 플랫폼 2종 출시 …\"위협 분석시간 10분의1로\"",
+     "link": "https://www.yna.co.kr/view/AKR20261201031500017?input=1195m",
+     "t": "2026-12-01T09:01:00+09:00",
+     "by": "yna.co.kr"
     }
    ]
   },
   {
    "name": "앤트로픽",
-   "count": 17,
+   "count": 19,
    "items": [
+    {
+     "title": "엑스게이트, 앤트로픽 AI 모델 활용 리눅스 RCE 취약점 발견",
+     "link": "https://www.datanet.co.kr/news/articleView.html?idxno=300697",
+     "t": "2026-12-01T08:48:00+09:00",
+     "by": "datanet.co.kr"
+    },
+    {
+     "title": "엑스게이트, 앤트로픽 '클로드' 활용 보안 취약점 발굴…국제 CVE 등재",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=757157",
+     "t": "2026-12-01T08:32:00+09:00",
+     "by": "newsprime.co.kr"
+    },
     {
      "title": "앤트로픽, 양자내성 암호 관련 중대 발표 예고… 보안 업계 주목",
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719445",
@@ -94,126 +142,78 @@
      "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173651",
      "t": "2026-12-01T07:50:00+09:00",
      "by": "choicenews.co.kr"
-    },
-    {
-     "title": "앤트로픽, 양자내성암호 취약점 발견...전문가 \"당장 위협은 없어\"",
-     "link": "https://www.aitimes.com/news/articleView.html?idxno=217961",
-     "t": "2026-12-01T07:46:00+09:00",
-     "by": "aitimes.com"
-    },
-    {
-     "title": "앤트로픽, 양자내성암호 보안 연구 주목…글로벌 암호체계 긴장",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849060",
-     "t": "2026-12-01T07:44:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },
   {
-   "name": "2차 피해",
-   "count": 9,
+   "name": "반도체",
+   "count": 18,
    "items": [
     {
-     "title": "우체국 등기 개인정보 73만 명 유출 …보이스피싱 등 2차 피해 우려",
-     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562375",
-     "t": "2026-12-01T07:28:00+09:00",
-     "by": "ichannela.com"
+     "title": "[단독] CCL로 만족 못 해…두산, 반도체 용 필름 소재 개발 착수",
+     "link": "https://biz.heraldcorp.com/article/10954700?ref=naver",
+     "t": "2026-12-01T09:02:00+09:00",
+     "by": "biz.heraldcorp.com"
     },
     {
-     "title": "인터넷우체국 해킹 , 73만여명 개인정보 유출 ...2차 피해 주의",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106718",
-     "t": "2026-11-30T23:28:00+09:00",
-     "by": "tjb.co.kr"
+     "title": "반도체 폐석영이 고급 크리스털로…미트프로이데, 유럽 시장 공략",
+     "link": "https://www.hankyung.com/article/202612010665r",
+     "t": "2026-12-01T08:51:00+09:00",
+     "by": "hankyung.com"
     },
     {
-     "title": "우체국 해킹 에 2차 피해 주의보…73만명 개인정보 유출",
-     "link": "https://www.dailian.co.kr/news/view/1721565/?sc=Naver",
-     "t": "2026-11-30T20:58:00+09:00",
-     "by": "dailian.co.kr"
+     "title": "래블업 김준기 CTO, AI 인프라·반도체 R&D로 대통령 표창",
+     "link": "http://www.ikld.kr/news/articleView.html?idxno=345184",
+     "t": "2026-12-01T08:42:00+09:00",
+     "by": "ikld.kr"
     },
     {
-     "title": "우체국 개인정보 유출 73만명으로 늘어…보이스피싱 등 2차 피해 우려",
-     "link": "https://news.mtn.co.kr/article/2026113020363659809",
-     "t": "2026-11-30T20:38:00+09:00",
-     "by": "mtn.co.kr"
+     "title": "[뉴스 앤 데이터] 대기업 영업익 267% 늘고 고용은 제자리… 반도체 ·조선...",
+     "link": "https://www.seoultimes.news/news/article.html?no=2000102912",
+     "t": "2026-12-01T08:41:00+09:00",
+     "by": "seoultimes.news"
     },
     {
-     "title": "인터넷우체국 유출 73만여 명으로 불어나… 2차 피해 우려",
-     "link": "https://www.chosun.com/economy/tech_it/2026/11/30/RHLPYDPBYBFRVDUOISQCULYE7A/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-11-30T20:34:00+09:00",
-     "by": "chosun.com"
+     "title": "고용노동부 천안지청, 자동차· 반도체 ·철강 업계 화재·폭발 사고 예방...",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430608",
+     "t": "2026-12-01T07:56:00+09:00",
+     "by": "daily.hankooki.com"
     }
    ]
   },
   {
-   "name": "23개월 만에",
-   "count": 9,
+   "name": "엔비디아",
+   "count": 13,
    "items": [
     {
-     "title": "D램 8개월 연속 상승·낸드 23개월 만에 하락…메모리 가격 상승세 제동",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=567695",
-     "t": "2026-12-01T00:06:00+09:00",
-     "by": "joongangenews.com"
-    },
-    {
-     "title": "D램 가격 상승세 둔화…낸드플래시 23개월 만에 하락",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123059",
-     "t": "2026-11-30T23:14:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "11월 D램 가격 1.8%↑…낸드는 23개월 만에 하락 전환",
-     "link": "https://www.khan.co.kr/article/202611302255011",
-     "t": "2026-11-30T22:55:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "23개월 만에 낸드 가격 하락...한미반도체·이오테크닉스 투자심리 촉각",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509778",
-     "t": "2026-11-30T20:22:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "11월 낸드플래시 가격 , 23개월 만에 하락 전환...D램은 상승폭 둔화",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207090",
-     "t": "2026-11-30T20:16:00+09:00",
-     "by": "livebiz.today"
-    }
-   ]
-  },
-  {
-   "name": "보안",
-   "count": 16,
-   "items": [
-    {
-     "title": "앤트로픽, 양자내성 암호 관련 중대 발표 예고… 보안 업계 주목",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719445",
-     "t": "2026-12-01T08:12:00+09:00",
+     "title": "엔비디아만 비싼 게 아니다…인텔 그래픽카드 도 가격이 두 배",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719456",
+     "t": "2026-12-01T09:08:00+09:00",
      "by": "digitaltoday.co.kr"
     },
     {
-     "title": "'데이터 중심 보안' 급부상…이노테나, 폐쇄망 AI 문서 보안 강화 '속도...",
-     "link": "https://www.etnews.com/20261130000233",
-     "t": "2026-12-01T08:01:00+09:00",
-     "by": "etnews.com"
+     "title": "中 우회수출 의혹에 칼 빼든 엔비디아…해외 공급 AI칩 추적 강화",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888838",
+     "t": "2026-12-01T08:34:00+09:00",
+     "by": "hansbiz.co.kr"
     },
     {
-     "title": "앤트로픽, '양자내성암호' 깼다?…AI발 보안 우려 재부각",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173651",
+     "title": "[AWS 리인벤트 2026] 매스로보틱스·AWS·엔비디아 \"피지컬 AI 펠로우십 ...",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=758979",
+     "t": "2026-12-01T08:00:00+09:00",
+     "by": "econovill.com"
+    },
+    {
+     "title": "[비즈 나우] 엔비디아 지고 구글·아마존 뜬다?",
+     "link": "https://biz.sbs.co.kr/article_hub/20000349895?division=NAVER",
      "t": "2026-12-01T07:50:00+09:00",
-     "by": "choicenews.co.kr"
+     "by": "biz.sbs.co.kr"
     },
     {
-     "title": "앤트로픽, 양자내성암호 보안 연구 주목…글로벌 암호체계 긴장",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849060",
-     "t": "2026-12-01T07:44:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "[기획] AI 에이전트 확산에 보안 위협 확대…보안업계 새 시장 열린다",
-     "link": "https://www.sentv.co.kr/article/view/sentv202611300178",
-     "t": "2026-12-01T07:02:00+09:00",
-     "by": "sentv.co.kr"
+     "title": "엔비디아 공급사 日 이비덴, AI 기판 증설에 2조 엔 투자… 공장 4개 동...",
+     "link": "https://www.g-enews.com/view.php?ud=2026120107463295130c8c1c064d_1",
+     "t": "2026-12-01T07:48:00+09:00",
+     "by": "g-enews.com"
     }
    ]
   }

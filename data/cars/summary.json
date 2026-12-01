@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T08:10:45.220002+09:00",
+ "updated": "2026-12-01T09:08:44.161813+09:00",
  "hot": [
   {
    "name": "사이버트럭",
@@ -30,22 +30,23 @@
    "why": []
   },
   {
+   "name": "모델 3",
+   "count": 2,
+   "prev": 1,
+   "rise": -25,
+   "moto": false,
+   "why": [
+    "중고차 시세",
+    "리콜"
+   ]
+  },
+  {
    "name": "GLC",
    "count": 2,
    "prev": 8,
    "rise": -26,
    "moto": false,
    "why": []
-  },
-  {
-   "name": "모델 3",
-   "count": 2,
-   "prev": 0,
-   "rise": -25,
-   "moto": false,
-   "why": [
-    "리콜"
-   ]
   },
   {
    "name": "쏘나타",
@@ -80,12 +81,14 @@
    "why": []
   },
   {
-   "name": "S클래스",
+   "name": "팰리세이드",
    "count": 1,
    "prev": 0,
-   "rise": -35,
+   "rise": 4,
    "moto": false,
-   "why": []
+   "why": [
+    "판매 1위"
+   ]
   }
  ],
  "calendar": [

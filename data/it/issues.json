@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-02T05:11:04.606565+09:00",
+ "updated": "2026-12-02T06:08:29.962944+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 30,
+   "count": 29,
    "items": [
     {
      "title": "보람상조리더스, 또 개인정보 유출 …제재 반년 만에 은행 계좌번호까지...",
@@ -42,6 +42,18 @@
    "count": 35,
    "items": [
     {
+     "title": "한은 예금토큰 실거래 내년으로 밀릴 듯…은행권 해킹 여파",
+     "link": "https://www.yna.co.kr/view/AKR20261201183000002?input=1195m",
+     "t": "2026-12-02T06:03:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "한화생명서도 해킹 사고…고객·설계사 288명 정보 유출",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261202054855WfA",
+     "t": "2026-12-02T05:49:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
      "title": "[Here Law] 일상이 된 해킹 , 일상 되찾는 힘",
      "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230347",
      "t": "2026-12-02T05:02:00+09:00",
@@ -58,25 +70,25 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=01223446645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-02T04:11:00+09:00",
      "by": "edaily.co.kr"
-    },
-    {
-     "title": "금융권 해킹 피해 확산 … 한화생명·NH투자증권서 개인정보 5천명 이상...",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=92995",
-     "t": "2026-12-02T00:50:00+09:00",
-     "by": "worktoday.co.kr"
-    },
-    {
-     "title": "초연결 시대가 부른 해킹 ‘초위험 시대’… 27초만에 보안망 뚫렸다",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/02/6I7NBCE7UNGH7MVY4EUBLL3QEM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-02T00:48:00+09:00",
-     "by": "chosun.com"
     }
    ]
   },
   {
    "name": "게임",
-   "count": 23,
+   "count": 20,
    "items": [
+    {
+     "title": "속터지는 게임 '여동생에게 운전 가르치기' 1월 19일 발매",
+     "link": "https://www.gamemeca.com/mv.php?inflow=naver&gid=1784584",
+     "t": "2026-12-02T05:49:00+09:00",
+     "by": "gamemeca.com"
+    },
+    {
+     "title": "원스토어, AI 코딩 도구로 게임 출시 까지…결제·광고 연동 지원",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01302166645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-02T05:22:00+09:00",
+     "by": "edaily.co.kr"
+    },
     {
      "title": "원스토어, AI 코딩 도구에서 게임 출시 까지…개발자용 플러그인 공개",
      "link": "https://www.sedaily.com/article/20121366?ref=naver",
@@ -94,24 +106,48 @@
      "link": "https://www.gamemeca.com/mv.php?inflow=naver&gid=1784574",
      "t": "2026-12-01T23:28:00+09:00",
      "by": "gamemeca.com"
+    }
+   ]
+  },
+  {
+   "name": "AWS",
+   "count": 17,
+   "items": [
+    {
+     "title": "오픈 AI ·AWS 한층 밀착… 샘 올트먼 “GPT 보안 특화 모델, 출시 당일 AW...",
+     "link": "https://biz.chosun.com/it-science/ict/2026/12/02/CBVG3BAE45HR5LJRJU2PTRD2S4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-02T05:49:00+09:00",
+     "by": "biz.chosun.com"
     },
     {
-     "title": "에버클리어 게임 즈, 3D 서바이버라이크 신작 '웨어 자이언츠 폴' 스팀 무...",
-     "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228366",
-     "t": "2026-12-01T23:10:00+09:00",
-     "by": "gamechosun.co.kr"
+     "title": "올트먼 \"AI 혁신 내년 더 가속\"…AWS에 'GPT-6 사이버' 적용",
+     "link": "https://biz.sbs.co.kr/article_hub/20000350175?division=NAVER",
+     "t": "2026-12-02T05:42:00+09:00",
+     "by": "biz.sbs.co.kr"
     },
     {
-     "title": "[위클리오늘] 온라인 게임_컴투스, 크래프톤(12.1)",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804141",
-     "t": "2026-12-01T21:42:00+09:00",
-     "by": "weeklytoday.com"
+     "title": "AWS, AI 에이전트의 데이터 분석 속도와 맥락 파악 개선",
+     "link": "https://www.yna.co.kr/view/AKR20261202004900017?input=1195m",
+     "t": "2026-12-02T05:28:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "AWS CEO “ AI 는 클라우드 새 고객”…샘 올트먼 “2027년에 新 르네상스...",
+     "link": "https://www.chosun.com/economy/tech_it/2026/12/02/K4HHDNSY4NF5TISAVKHJMQHXUY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-02T05:24:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "AI 정답률 54%→97%…AWS, 에이전트에 '데이터 맥락' 심었다",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01285766645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-02T05:13:00+09:00",
+     "by": "edaily.co.kr"
     }
    ]
   },
   {
    "name": "도원암귀",
-   "count": 16,
+   "count": 14,
    "items": [
     {
      "title": "인기 애니 IP 신작 '도원암귀 크림슨 인페르노', 새해 앞두고 일본 시장...",
@@ -146,45 +182,15 @@
    ]
   },
   {
-   "name": "쓰면 포인트",
-   "count": 9,
-   "items": [
-    {
-     "title": "월 5만5000원에 데이터 무제한, 덜 쓰면 포인트로",
-     "link": "https://www.donga.com/news/Economy/article/all/20261201/135125089/2",
-     "t": "2026-12-02T00:31:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "KT “데이터 덜 쓰면 포인트 주는 무한 요금제”",
-     "link": "https://www.joongang.co.kr/article/25483716",
-     "t": "2026-12-02T00:02:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "데이터 덜 쓰면 포인트 더 준다…KT, 무약정 요금제 승부수",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612010207",
-     "t": "2026-12-01T18:42:00+09:00",
-     "by": "sentv.co.kr"
-    },
-    {
-     "title": "'무제한'5G 데이터, 덜 쓰면 포인트로 자동 적립",
-     "link": "https://www.fnnews.com/news/202612011839058072",
-     "t": "2026-12-01T18:40:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "데이터 덜 쓰면 포인트 주는 KT…따져보니 득실은?",
-     "link": "https://biz.sbs.co.kr/article_hub/20000350132?division=NAVER",
-     "t": "2026-12-01T18:26:00+09:00",
-     "by": "biz.sbs.co.kr"
-    }
-   ]
-  },
-  {
    "name": "요금제",
-   "count": 17,
+   "count": 16,
    "items": [
+    {
+     "title": "데이터 무제한인데 덜 쓰면 돌려준다…KT의 야심찬 새 요금제, 가격은?",
+     "link": "https://www.mk.co.kr/article/12223440",
+     "t": "2026-12-02T05:51:00+09:00",
+     "by": "mk.co.kr"
+    },
     {
      "title": "쪼개던 통신 요금제 , KT는 하나로",
      "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/02/20261202030001?wlog_tag3=naver",
@@ -208,12 +214,6 @@
      "link": "https://www.joongang.co.kr/article/25483716",
      "t": "2026-12-02T00:02:00+09:00",
      "by": "joongang.co.kr"
-    },
-    {
-     "title": "\"이 요금제가 더 쌉니다\"…12월부터 통신3사 최적요금제 안내",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=904988",
-     "t": "2026-12-01T23:46:00+09:00",
-     "by": "newsworks.co.kr"
     }
    ]
   }

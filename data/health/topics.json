@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-02T05:11:04.606565+09:00",
+ "updated": "2026-12-02T06:08:29.962944+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 45,
+   "count": 46,
    "angles": [
     "부작용",
     "에 좋은",
     "효능"
    ],
    "items": [
+    {
+     "title": "당뇨병 환자, 잇몸병 3배 많다… 혈당 만큼 ‘양치’도 챙겨야",
+     "link": "https://www.dt.co.kr/article/12098394?ref=naver",
+     "t": "2026-12-02T06:01:00+09:00",
+     "by": "dt.co.kr"
+    },
     {
      "title": "혈당 안정 위해 매일 ‘이 밥’ 먹었는데… “신장 약하면 독” 반전",
      "link": "https://kormedi.com/?p=2916777",
@@ -34,12 +40,6 @@
      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200365",
      "t": "2026-12-01T18:18:00+09:00",
      "by": "doctorsnews.co.kr"
-    },
-    {
-     "title": "월 30만원 혈당 측정기 3만~6만원에…카카오헬스케어, HK이노엔과 손잡았...",
-     "link": "https://www.donga.com/news/Health/article/all/20261201/135124213/2",
-     "t": "2026-12-01T17:41:00+09:00",
-     "by": "donga.com"
     }
    ]
   },
@@ -52,6 +52,12 @@
     "부작용"
    ],
    "items": [
+    {
+     "title": "코로나· 독감 동시 감염, 어린이가 더 많았다",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550379",
+     "t": "2026-12-02T05:46:00+09:00",
+     "by": "kpanews.co.kr"
+    },
     {
      "title": "‘콜록콜록’ 독감 이어 RSV 기승…입원 환자 3주 새 2.3배",
      "link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/01/KFU7ALIJCNHWTIOPH4WOHQC3VU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
@@ -75,19 +81,13 @@
      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089850",
      "t": "2026-12-01T14:14:00+09:00",
      "by": "shinailbo.co.kr"
-    },
-    {
-     "title": "진주시, 독감 무료접종 15~18세·60~64세까지 지원···노로바이러스 감...",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=133224",
-     "t": "2026-12-01T12:44:00+09:00",
-     "by": "pennmike.com"
     }
    ]
   },
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 18,
+   "count": 17,
    "angles": [],
    "items": [
     {
@@ -684,6 +684,34 @@
    ]
   },
   {
+   "name": "지방간",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "송년회 술잔에 간도 지친다…지방간 방치하면 간암까지",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550352",
+     "t": "2026-12-02T05:52:00+09:00",
+     "by": "kpanews.co.kr"
+    },
+    {
+     "title": "과당에 망가지는 몸, 커피가 살려낼까?... \"당뇨병·지방간 위험 낮춰\"",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70721",
+     "t": "2026-11-30T14:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "지방간 환자가 술까지?…\"심방세동 위험 확 뛴다\"",
+     "link": "https://www.newsis.com/view/NISX20261127_0003886418",
+     "t": "2026-11-29T11:01:00+09:00",
+     "by": "newsis.com"
+    }
+   ]
+  },
+  {
    "name": "걷기",
    "kind": "운동·생활",
    "count": 2,
@@ -914,29 +942,6 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=01157846645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-11-29T08:04:00+09:00",
      "by": "edaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "우유",
-   "kind": "식품·제철",
-   "count": 2,
-   "angles": [
-    "효능",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "'바다의 우유' 굴부터 영양 가득 숭어까지… 겨울철 건강 별미[12월 수산...",
-     "link": "https://www.newsis.com/view/NISX20261130_0003888169",
-     "t": "2026-11-30T11:00:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "비살균 우유, 건강상 추가 이점 근거 부족…세균 감염 위험 주의",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628298",
-     "t": "2026-11-29T15:34:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   }

@@ -1,17 +1,20 @@
 {
- "updated": "2026-12-01T19:08:32.223651+09:00",
+ "updated": "2026-12-01T19:41:15.984603+09:00",
  "hot": [
   {
-   "name": "렉스턴",
-   "count": 7,
-   "prev": 1,
-   "rise": -8,
+   "name": "아반떼",
+   "count": 6,
+   "prev": 0,
+   "rise": 0,
    "moto": false,
-   "why": []
+   "why": [
+    "판매 1위",
+    "중고차 시세"
+   ]
   },
   {
    "name": "투싼",
-   "count": 5,
+   "count": 6,
    "prev": 1,
    "rise": 3,
    "moto": false,
@@ -20,15 +23,12 @@
    ]
   },
   {
-   "name": "아반떼",
-   "count": 5,
-   "prev": 0,
-   "rise": 0,
+   "name": "렉스턴",
+   "count": 6,
+   "prev": 1,
+   "rise": -8,
    "moto": false,
-   "why": [
-    "판매 1위",
-    "중고차 시세"
-   ]
+   "why": []
   },
   {
    "name": "그랑 콜레오스",

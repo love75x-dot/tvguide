@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:08:32.223651+09:00",
+ "updated": "2026-12-01T19:41:15.984603+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -485,46 +485,6 @@
    ]
   },
   {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "운동 후 사우나 15분씩 8주⋯나쁜 콜레스테롤 더 줄었다",
-     "link": "https://kormedi.com/?p=2915983",
-     "t": "2026-12-01T11:04:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "건강검진서 콜레스테롤 높게 나왔다면...'이 영양 소' 챙겨야",
-     "link": "https://www.dailian.co.kr/news/view/1721376/?sc=Naver",
-     "t": "2026-12-01T09:00:00+09:00",
-     "by": "dailian.co.kr"
-    },
-    {
-     "title": "평소 콜레스테롤이 높게 나온다면? 식탁에서 놓치고 있던 ‘이것’",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611300171&t=NN",
-     "t": "2026-12-01T09:00:00+09:00",
-     "by": "wowtv.co.kr"
-    },
-    {
-     "title": "아토피·류마티스 경구 치료제, 투약 초기 콜레스테롤 관리해야",
-     "link": "https://www.segye.com/newsView/20261129506067?OutUrl=naver",
-     "t": "2026-11-29T13:16:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "“콜레스테롤 수치 뚝” 한고은이 ‘껍질째 갈아 마신다’는 과일",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112701489.html",
-     "t": "2026-11-29T05:01:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "마그네슘",
    "kind": "영양제",
    "count": 5,
@@ -643,6 +603,46 @@
      "link": "https://www.segye.com/newsView/20261129507484?OutUrl=naver",
      "t": "2026-11-29T15:00:00+09:00",
      "by": "segye.com"
+    }
+   ]
+  },
+  {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "운동 후 사우나 15분씩 8주⋯나쁜 콜레스테롤 더 줄었다",
+     "link": "https://kormedi.com/?p=2915983",
+     "t": "2026-12-01T11:04:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "건강검진서 콜레스테롤 높게 나왔다면...'이 영양 소' 챙겨야",
+     "link": "https://www.dailian.co.kr/news/view/1721376/?sc=Naver",
+     "t": "2026-12-01T09:00:00+09:00",
+     "by": "dailian.co.kr"
+    },
+    {
+     "title": "아토피·류마티스 경구 치료제, 투약 초기 콜레스테롤 관리해야",
+     "link": "https://www.segye.com/newsView/20261129506067?OutUrl=naver",
+     "t": "2026-11-29T13:16:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "“콜레스테롤 수치 뚝” 한고은이 ‘껍질째 갈아 마신다’는 과일",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112701489.html",
+     "t": "2026-11-29T05:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "“한국인 매일 먹는 ‘이것’, 살 빠지고 콜레스테롤 뚝”…英기자 극찬...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/11/26/20261126500243?wlog_tag3=naver",
+     "t": "2026-11-28T20:42:00+09:00",
+     "by": "seoul.co.kr"
     }
    ]
   },
@@ -774,34 +774,6 @@
      "link": "https://www.thebigdata.co.kr/view.php?ud=202611291249425730d0a8833aad_23",
      "t": "2026-11-29T12:54:00+09:00",
      "by": "thebigdata.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "지방간",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "과당에 망가지는 몸, 커피가 살려낼까?... \"당뇨병·지방간 위험 낮춰\"",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70721",
-     "t": "2026-11-30T14:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "지방간 환자가 술까지?…\"심방세동 위험 확 뛴다\"",
-     "link": "https://www.newsis.com/view/NISX20261127_0003886418",
-     "t": "2026-11-29T11:01:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "식물성 중심 '지구건강식단', 대사이상 관련 지방간 질환 발생 위험 낮춰",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628292",
-     "t": "2026-11-28T19:24:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -1002,6 +974,26 @@
      "link": "http://www.cancerline.co.kr/html/27459.html",
      "t": "2026-11-30T11:12:00+09:00",
      "by": "cancerline.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "비타민C",
+   "kind": "영양제",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "목 아플 때 비타민C·얼큰 국물 챙겼는데…오히려 독이 될 수도",
+     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202611301556001&code=14",
+     "t": "2026-11-30T15:57:00+09:00",
+     "by": "lady.khan.co.kr"
+    },
+    {
+     "title": "신장암 환자, 녹즙·바나나·비타민C 너무 많이 먹지 마세요",
+     "link": "https://www.hankookilbo.com/news/article/A2026113008260003435?did=NA",
+     "t": "2026-11-30T11:31:00+09:00",
+     "by": "hankookilbo.com"
     }
    ]
   }

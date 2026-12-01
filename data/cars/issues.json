@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:08:32.223651+09:00",
+ "updated": "2026-12-01T19:41:15.984603+09:00",
  "car": [
   {
    "name": "현대차",
@@ -75,8 +75,14 @@
   },
   {
    "name": "전기차",
-   "count": 36,
+   "count": 35,
    "items": [
+    {
+     "title": "테슬라, 프랑스 전기차 시장서 판매 반등…11월 신규 등록 478.9% 급증",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849184",
+     "t": "2026-12-01T19:30:00+09:00",
+     "by": "jemin.com"
+    },
     {
      "title": "현대 차그룹, 전기차 충전 시작 2초대로…국내 충전 인프라 확대 적용",
      "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363569",
@@ -100,12 +106,6 @@
      "link": "https://www.newstree.kr/article/view/ntr202612010022",
      "t": "2026-12-01T18:24:00+09:00",
      "by": "newstree.kr"
-    },
-    {
-     "title": "현대 엔지니어링, 전기차 충전사업 본격 확대…2035년까지 충전기 25만기...",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=329395",
-     "t": "2026-12-01T18:22:00+09:00",
-     "by": "thepublic.kr"
     }
    ]
   },
@@ -147,7 +147,7 @@
   },
   {
    "name": "완성차",
-   "count": 25,
+   "count": 24,
    "items": [
     {
      "title": "현대차 주춤했지만 기아 6% 성장…11월 완성차 5사, 내수·수출 희비",

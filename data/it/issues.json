@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-02T23:10:59.914070+09:00",
+ "updated": "2026-12-03T00:10:54.054217+09:00",
  "all": [
   {
    "name": "해킹",
    "count": 36,
    "items": [
+    {
+     "title": "금융위, 해킹 의심 단계서 입출금 차단 허용…통지 받은 이용자는 출금...",
+     "link": "https://www.wikitree.co.kr/articles/1179878",
+     "t": "2026-12-03T00:10:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "AI 해킹 시대, 방패도 AI 로…AWA·오픈 AI 보안 동맹(종합)",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04762566645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-02T23:26:00+09:00",
+     "by": "edaily.co.kr"
+    },
     {
      "title": "“어느 식당, 몇 번 테이블까지”…‘태블릿 35만대 보급’ 티오더 해킹",
      "link": "https://www.edaily.co.kr/News/Read?newsId=04651046645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
@@ -22,24 +34,12 @@
      "link": "https://www.newstnt.com/news/articleView.html?idxno=731965",
      "t": "2026-12-02T21:26:00+09:00",
      "by": "newstnt.com"
-    },
-    {
-     "title": "'테이블 주문 1위' 티오더 해킹 …손님 번호에 식당·방문 시간까지 샜다",
-     "link": "https://www.newspim.com/news/view/20261202001337",
-     "t": "2026-12-02T21:14:00+09:00",
-     "by": "newspim.com"
-    },
-    {
-     "title": "‘어디서 언제 밥 먹었는지까지’… 티오더 해킹 에 손님 정보 ·점주 비...",
-     "link": "https://biz.chosun.com/topics/topics_social/2026/12/02/4Q6NLVD5LNHNFBLAKADZWAEKLE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-02T20:52:00+09:00",
-     "by": "biz.chosun.com"
     }
    ]
   },
   {
-   "name": "유출",
-   "count": 33,
+   "name": "개인정보 유출",
+   "count": 11,
    "items": [
     {
      "title": "올리브영, 개인정보 790명 유출 … 내 정보 도 털렸을까?",
@@ -54,22 +54,22 @@
      "by": "nbntv.co.kr"
     },
     {
-     "title": "삼성화재, 위탁업체 메타엠 해킹 으로 고객 휴대전화번호 18건 유출 …\"추...",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=731965",
-     "t": "2026-12-02T21:26:00+09:00",
-     "by": "newstnt.com"
+     "title": "부산·인제대 3만 6100개 개인정보 유출",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026120218042969203",
+     "t": "2026-12-02T18:06:00+09:00",
+     "by": "busan.com"
     },
     {
-     "title": "삼성화재, 위탁업체 해킹 에 고객 정보 18건 유출 … \"관리·감독 강화할 것...",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363670",
-     "t": "2026-12-02T20:52:00+09:00",
-     "by": "biztribune.co.kr"
+     "title": "주진우 \"대학가 대규모 해킹 공격까지 당해…6만8000개 개인정보 유출 \"",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/02/2026120290228.html",
+     "t": "2026-12-02T17:40:00+09:00",
+     "by": "tvchosun.com"
     },
     {
-     "title": "티오더도 해킹 …고객 방문 매장·이용시간 유출",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123263",
-     "t": "2026-12-02T20:14:00+09:00",
-     "by": "4th.kr"
+     "title": "인터넷우체국 해킹 에 73만명 개인정보 유출 …정부, 시스템 전면 재구축...",
+     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=771402",
+     "t": "2026-12-02T17:22:00+09:00",
+     "by": "mhns.co.kr"
     }
    ]
   },
@@ -110,9 +110,63 @@
    ]
   },
   {
-   "name": "반도체",
-   "count": 17,
+   "name": "예매",
+   "count": 19,
    "items": [
+    {
+     "title": "SKT·카카오·KT, 공동 AI 브랜드 '모두의 AI ' 15일 출범…KTX 예매도 대...",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93093",
+     "t": "2026-12-02T21:06:00+09:00",
+     "by": "worktoday.co.kr"
+    },
+    {
+     "title": "코레일, 승차권 예매도 AI 로… 대화형 서비스 도입",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363675",
+     "t": "2026-12-02T20:52:00+09:00",
+     "by": "biztribune.co.kr"
+    },
+    {
+     "title": "KTX 예매도 ‘모두의 AI ’로",
+     "link": "https://www.khan.co.kr/article/202612022045055",
+     "t": "2026-12-02T20:45:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "'모두의 AI ' 통해 코레일 열차 승차권 예매 가능해진다",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431557",
+     "t": "2026-12-02T19:08:00+09:00",
+     "by": "daily.hankooki.com"
+    },
+    {
+     "title": "\"열차 승차권 예매, AI 에게 말만 하세요\"",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115212",
+     "t": "2026-12-02T19:04:00+09:00",
+     "by": "ccdn.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "반도체",
+   "count": 18,
+   "items": [
+    {
+     "title": "“첨단 기술 패권” 美·中 반도체 전쟁, 데이터센터로 번졌다..한국 영...",
+     "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63361",
+     "t": "2026-12-03T00:04:00+09:00",
+     "by": "dailycar.co.kr"
+    },
+    {
+     "title": "한국 반도체 , 다른 치킨게임을 준비할 시점 [아침을 열며]",
+     "link": "https://www.hankookilbo.com/news/article/A2026120209460004114?did=NA",
+     "t": "2026-12-03T00:00:00+09:00",
+     "by": "hankookilbo.com"
+    },
+    {
+     "title": "반도체 호황 세수, 미래투자로 돌린다…미래대응기금 신설",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68850",
+     "t": "2026-12-02T23:18:00+09:00",
+     "by": "newsroad.co.kr"
+    },
     {
      "title": "[광화문에서/이새샘]인력난 겪는 반도체 속도전… ‘젊은 건설업’에 해...",
      "link": "https://www.donga.com/news/Opinion/article/all/20261202/135133637/2",
@@ -124,67 +178,31 @@
      "link": "https://www.khan.co.kr/article/202612022040005",
      "t": "2026-12-02T20:40:00+09:00",
      "by": "khan.co.kr"
-    },
-    {
-     "title": "메모리 반도체 가격 '정점론'…충청 수출 호황 꺾이나",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197091",
-     "t": "2026-12-02T18:42:00+09:00",
-     "by": "ggilbo.com"
-    },
-    {
-     "title": "AI· 반도체 대신 전력·인프라·연료전지가 뜬다…이유는?",
-     "link": "https://biz.sbs.co.kr/article_hub/20000350412?division=NAVER",
-     "t": "2026-12-02T18:11:00+09:00",
-     "by": "biz.sbs.co.kr"
-    },
-    {
-     "title": "삼성 반도체 호황, 협력사 '온도차'…\"공동연구 등 온기 나눠야\"",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261203010001106",
-     "t": "2026-12-02T18:02:00+09:00",
-     "by": "asiatoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "에이전트",
-   "count": 14,
-   "items": [
-    {
-     "title": "iM뱅크, AI 에이전트 결제 공동 실증 추진",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567192",
-     "t": "2026-12-02T21:24:00+09:00",
-     "by": "idaegu.co.kr"
-    },
-    {
-     "title": "리뷰 답글·부가세·홍보영상까지…르몽, 1인 매장용 AI 에이전트 출시",
-     "link": "https://www.mt.co.kr/future/2026/12/02/2026120209143678153",
-     "t": "2026-12-02T20:00:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "AWS \" AI 에이전트 중심으로 클라우드 재설계\"",
-     "link": "https://www.hankyung.com/article/2026120254001",
-     "t": "2026-12-02T18:46:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "씨큐비스타, AI 에이전트 악용 데이터 유출까지 실시간 탐지…'패킷사이...",
-     "link": "https://www.aitimes.kr/news/articleView.html?idxno=42996",
-     "t": "2026-12-02T18:24:00+09:00",
-     "by": "aitimes.kr"
-    },
-    {
-     "title": "iM뱅크, 금융권 AI 에이전트 결제 공동 실증 참여",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092927",
-     "t": "2026-12-02T18:24:00+09:00",
-     "by": "kyongbuk.co.kr"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 15,
+   "count": 17,
    "items": [
+    {
+     "title": "\"빨라진 AI 에이전트 도입, 전용 보안은 미비\"…세일포인트, 통합 전략 ...",
+     "link": "https://www.ddaily.co.kr/page/view/2026120217502163569",
+     "t": "2026-12-03T00:02:00+09:00",
+     "by": "ddaily.co.kr"
+    },
+    {
+     "title": "AI 해킹 시대, 방패도 AI 로…AWA·오픈 AI 보안 동맹(종합)",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04762566645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-02T23:26:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "에스투더블유, 싱가포르 정부기관과 안보·보안 AI 솔루션 장기 공급 재...",
+     "link": "https://sports.khan.co.kr/article/202612022323003?pt=nv",
+     "t": "2026-12-02T23:24:00+09:00",
+     "by": "sports.khan.co.kr"
+    },
     {
      "title": "티오더 보안 '와르르'…점주 계좌번호·고객 방문기록까지 털렸다",
      "link": "https://www.sentv.co.kr/article/view/sentv202612020239",
@@ -196,24 +214,6 @@
      "link": "https://www.dailyt.co.kr/newsView/dlt202612020021",
      "t": "2026-12-02T19:54:00+09:00",
      "by": "dailyt.co.kr"
-    },
-    {
-     "title": "보안 株 투자 열기, 공모주 한파 녹였다…엔키화이트햇, 증거금 1.8兆",
-     "link": "https://www.mk.co.kr/article/12224335",
-     "t": "2026-12-02T18:09:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "은행 보안 점검 연 2회로는 부족… “외주망까지 상시 관리해야”",
-     "link": "https://www.g-enews.com/view.php?ud=202612021558107682cd0bfacc1c_1",
-     "t": "2026-12-02T18:00:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "네이버, ' 보안 독파모' 개발 속도…공격·방어 AI 성능 높인다",
-     "link": "https://www.news1.kr/it-science/security-hacking/6373903",
-     "t": "2026-12-02T17:52:00+09:00",
-     "by": "news1.kr"
     }
    ]
   }

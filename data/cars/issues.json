@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-02T23:10:59.914070+09:00",
+ "updated": "2026-12-03T00:10:54.054217+09:00",
  "car": [
   {
    "name": "전기차",
-   "count": 73,
+   "count": 74,
    "items": [
+    {
+     "title": "국산 전기차 ‘배터리 구독’ 만든다…구매 부담 40% 줄어",
+     "link": "https://www.joongang.co.kr/article/25484125",
+     "t": "2026-12-03T00:15:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "[설왕설래] 중국산 전기차 공습",
+     "link": "https://www.segye.com/newsView/20261202517175?OutUrl=naver",
+     "t": "2026-12-03T00:14:00+09:00",
+     "by": "segye.com"
+    },
     {
      "title": "'국산 전기차 경쟁력 되살린다'…정부, 생산세액공제·배터리 리스제 도...",
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2026458",
@@ -22,25 +34,25 @@
      "link": "https://biz.chosun.com/topics/topics_social/2026/12/02/GIT3I5HVHVFLVBI6VZG5ZE32DY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
      "t": "2026-12-02T22:15:00+09:00",
      "by": "biz.chosun.com"
-    },
-    {
-     "title": "中 전기차 공세에 '가격 인하'로 맞불…배터리값 빼고 40% 싸게",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/02/2026120290285.html",
-     "t": "2026-12-02T21:37:00+09:00",
-     "by": "tvchosun.com"
-    },
-    {
-     "title": "전기차 ‘배터리 리스제’ 도입…차값 낮추고, 기업엔 완성차·핵심 부...",
-     "link": "https://www.khan.co.kr/article/202612022129005",
-     "t": "2026-12-02T21:29:00+09:00",
-     "by": "khan.co.kr"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 26,
+   "count": 28,
    "items": [
+    {
+     "title": "[김필수 칼럼] ‘ 자율주행 ’ 용어..사용을 규제해야만 하는 이유!",
+     "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63321",
+     "t": "2026-12-03T00:06:00+09:00",
+     "by": "dailycar.co.kr"
+    },
+    {
+     "title": "당진시, 도심 주요 생활 거점 연결 스마트도심 자율주행 순환셔틀버스 ...",
+     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=724318",
+     "t": "2026-12-02T23:17:00+09:00",
+     "by": "newstown.co.kr"
+    },
     {
      "title": "배민, 배달로봇 아파트 현관 앞까지 확대 추진… 자율주행 률 99.2%",
      "link": "https://sateconomy.co.kr/news/view/1065600723186708",
@@ -58,24 +70,12 @@
      "link": "https://www.imaeil.com/page/view/2026120209102913741",
      "t": "2026-12-02T19:52:00+09:00",
      "by": "imaeil.com"
-    },
-    {
-     "title": "미군부대 반환 도로 달리는 자율주행 차… 대구서 '미래교통 축제' 열리...",
-     "link": "https://www.dkilbo.com/news/articleView.html?idxno=563104",
-     "t": "2026-12-02T19:50:00+09:00",
-     "by": "dkilbo.com"
-    },
-    {
-     "title": "美 웨이모, AMD와 자율주행 컴퓨팅 전략적 파트너십 체결",
-     "link": "https://www.irobotnews.com/news/articleView.html?idxno=49915",
-     "t": "2026-12-02T18:28:00+09:00",
-     "by": "irobotnews.com"
     }
    ]
   },
   {
    "name": "현대차",
-   "count": 30,
+   "count": 28,
    "items": [
     {
      "title": "기아, 11월 미국 판매 역대최다… 현대차 와 희비",
@@ -146,8 +146,44 @@
    ]
   },
   {
+   "name": "미래 모빌리티",
+   "count": 10,
+   "items": [
+    {
+     "title": "한국도로공사·경일대, 미래 모빌리티 산학협약…인재 양성 협력",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3770543",
+     "t": "2026-12-02T22:12:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "도로공사, 경일대와 ‘미래 모빌리티 인재 양성 및 지역발전’ 맞손",
+     "link": "https://zdnet.co.kr/view/?no=20261202220427",
+     "t": "2026-12-02T22:05:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "도로공사·경일대, 미래 모빌리티 인재 양성 협력",
+     "link": "https://www.kbsm.net/news/view.php?idx=544357",
+     "t": "2026-12-02T21:38:00+09:00",
+     "by": "kbsm.net"
+    },
+    {
+     "title": "한국도로공사-경일대, 미래 모빌리티 인재 양성 및 지역발전 산학협력",
+     "link": "https://www.ksmnews.co.kr/news/view.php?idx=632008",
+     "t": "2026-12-02T21:38:00+09:00",
+     "by": "ksmnews.co.kr"
+    },
+    {
+     "title": "BMW, 전략 차종 ‘신형 X5’ 국내도입…미래 모빌리티 파격 디자인 눈길",
+     "link": "https://www.donga.com/news/Economy/article/all/20261202/135132930/1",
+     "t": "2026-12-02T18:22:00+09:00",
+     "by": "donga.com"
+    }
+   ]
+  },
+  {
    "name": "수출",
-   "count": 20,
+   "count": 19,
    "items": [
     {
      "title": "경남, 中 자동차 부품 수출 무역적자 눈앞",
@@ -178,42 +214,6 @@
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510544",
      "t": "2026-12-02T17:12:00+09:00",
      "by": "pinpointnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "미래 모빌리티",
-   "count": 10,
-   "items": [
-    {
-     "title": "한국도로공사·경일대, 미래 모빌리티 산학협약…인재 양성 협력",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3770543",
-     "t": "2026-12-02T22:12:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "도로공사, 경일대와 ‘미래 모빌리티 인재 양성 및 지역발전’ 맞손",
-     "link": "https://zdnet.co.kr/view/?no=20261202220427",
-     "t": "2026-12-02T22:05:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "한국도로공사-경일대, 미래 모빌리티 인재 양성 및 지역발전 산학협력",
-     "link": "https://www.ksmnews.co.kr/news/view.php?idx=632008",
-     "t": "2026-12-02T21:38:00+09:00",
-     "by": "ksmnews.co.kr"
-    },
-    {
-     "title": "도로공사·경일대, 미래 모빌리티 인재 양성 협력",
-     "link": "https://www.kbsm.net/news/view.php?idx=544357",
-     "t": "2026-12-02T21:38:00+09:00",
-     "by": "kbsm.net"
-    },
-    {
-     "title": "BMW, 전략 차종 ‘신형 X5’ 국내도입…미래 모빌리티 파격 디자인 눈길",
-     "link": "https://www.donga.com/news/Economy/article/all/20261202/135132930/1",
-     "t": "2026-12-02T18:22:00+09:00",
-     "by": "donga.com"
     }
    ]
   }

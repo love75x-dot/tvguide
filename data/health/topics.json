@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:10:59.914070+09:00",
+ "updated": "2026-12-03T00:10:54.054217+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -128,12 +128,18 @@
   {
    "name": "대장암",
    "kind": "질환·증상",
-   "count": 20,
+   "count": 21,
    "angles": [
-    "에 좋은",
-    "부작용"
+    "부작용",
+    "에 좋은"
    ],
    "items": [
+    {
+     "title": "대장암 생존자 20%, 새로운 암 발생… 특히 주의해야 할 사람 있다",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/02/2026120201832.html",
+     "t": "2026-12-03T00:02:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "[ 건강 365] 배변 습관 달라졌다면? 대장암 의심",
      "link": "https://news.knn.co.kr/news/article/195257",
@@ -157,12 +163,6 @@
      "link": "https://www.sciencetimes.co.kr/news/sn/262636",
      "t": "2026-12-02T09:36:00+09:00",
      "by": "sciencetimes.co.kr"
-    },
-    {
-     "title": "대장암 생존자 최대 5명 중 1명, 새로운 암 진단받을 가능성",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628671",
-     "t": "2026-12-01T15:58:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -451,9 +451,15 @@
   {
    "name": "유산균",
    "kind": "영양제",
-   "count": 7,
+   "count": 8,
    "angles": [],
    "items": [
+    {
+     "title": "메디톡스, 체지방 감소 유산균 '락티플랜' 체험딜 진행",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215449",
+     "t": "2026-12-02T23:50:00+09:00",
+     "by": "thefirstmedia.net"
+    },
     {
      "title": "'체지방 감소·제지방량 증가 유산균' 메디톡스, 12월14일까지 '락티플랜...",
      "link": "https://www.catchnews.kr/news/articleView.html?idxno=131254",
@@ -477,12 +483,6 @@
      "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7196812",
      "t": "2026-12-02T13:16:00+09:00",
      "by": "weekly.hankooki.com"
-    },
-    {
-     "title": "국제학술지가 검증한 유산균 기술력 알린다…메디톡스, '락티플랜' 체험...",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96243",
-     "t": "2026-12-02T10:42:00+09:00",
-     "by": "thefairnews.co.kr"
     }
    ]
   },

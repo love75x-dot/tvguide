@@ -1,7 +1,1368 @@
 {
  "date": "2026-12-02",
- "updated": "2026-12-02T10:10:42.018523+09:00",
+ "updated": "2026-12-02T11:10:57.134647+09:00",
  "articles": [
+  {
+   "title": "KB캐피탈, KB차차차 '새로운 거래' 공개",
+   "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328368",
+   "t": "2026-12-02T11:14:00+09:00",
+   "by": "pointdaily.co.kr",
+   "tags": [
+    "스마트폰"
+   ]
+  },
+  {
+   "title": "카카오모빌리티, 사우디서 첫 해외 주차앱 '디리야 파킹' 출시",
+   "link": "https://www.livebiz.today/news/articleView.html?idxno=207156",
+   "t": "2026-12-02T11:14:00+09:00",
+   "by": "livebiz.today",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "야놀자클라우드솔루션, ‘YCS API’ 출시 … AI 로 호텔 시스템 연동·데이...",
+   "link": "https://byline.network/?p=9004111222630046",
+   "t": "2026-12-02T11:14:00+09:00",
+   "by": "byline.network",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "유은희 대전중구의원, 발달 장애 인·전동보조기기 보험 지원 추진",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769778",
+   "t": "2026-12-02T11:14:00+09:00",
+   "by": "gukjenews.com",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "[미국 특징주] 아마존, AI 스타트업 릴라 사이언시스와 계약 체결",
+   "link": "https://www.newspim.com/news/view/20261202000678",
+   "t": "2026-12-02T11:13:00+09:00",
+   "by": "newspim.com",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "법무법인 태평양, 지식 검색 AI 'BKL 프리즘' 출시",
+   "link": "https://www.hankyung.com/article/202612024186i",
+   "t": "2026-12-02T11:12:00+09:00",
+   "by": "hankyung.com",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "AI 가 만든 새 유출 경로 겨냥… 씨큐비스타, NDR '패킷사이버 v3.0 스케일...",
+   "link": "https://kr.aving.net/news/articleView.html?idxno=1817667",
+   "t": "2026-12-02T11:12:00+09:00",
+   "by": "kr.aving.net",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "생성형 AI가 바꾼 해킹 판도",
+   "link": "http://www.newsmaker.or.kr/news/articleView.html?idxno=186868",
+   "t": "2026-12-02T11:12:00+09:00",
+   "by": "newsmaker.or.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "톰 리 \"암호화폐·나스닥, 내년엔 오른다\"...비트코인(BTC) 10만 달러 회...",
+   "link": "http://coinreaders.com/275064",
+   "t": "2026-12-02T11:12:00+09:00",
+   "by": "coinreaders.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "[한국전광 IPO] 2200억 밸류 노리나…시장선 '무리'",
+   "link": "https://www.the-stock.kr/news/articleView.html?idxno=33986",
+   "t": "2026-12-02T11:12:00+09:00",
+   "by": "the-stock.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "해외 웹툰 성장 기대 커졌다…키다리스튜디오·핑거스토리 러브콜 쏟아...",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510347",
+   "t": "2026-12-02T11:10:00+09:00",
+   "by": "pinpointnews.co.kr",
+   "tags": [
+    "노트북·태블릿",
+    "AI·앱",
+    "게임",
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "K-콘텐츠 IP 흐름을 AI 가 지도처럼 읽는다… 트위그팜, 콘텐츠 인텔리전...",
+   "link": "https://kr.aving.net/news/articleView.html?idxno=1817663",
+   "t": "2026-12-02T11:10:00+09:00",
+   "by": "kr.aving.net",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "기보, ‘부산 데이터 위크’서 AI 기업지원 서비스 ‘K-BIGx’ 공개",
+   "link": "https://www.busan.com/view/busan/view.php?code=2026120211085926170",
+   "t": "2026-12-02T11:10:00+09:00",
+   "by": "busan.com",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "스마일게이트 퓨처랩, 인디 게임 IP 확장 조명하는 특별전시 마련",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719865",
+   "t": "2026-12-02T11:10:00+09:00",
+   "by": "digitaltoday.co.kr",
+   "tags": [
+    "게임"
+   ]
+  },
+  {
+   "title": "산청군 하반기 '올-스마일 공무원·군민' 4명 선정",
+   "link": "https://www.idomin.com/news/articleView.html?idxno=2021103",
+   "t": "2026-12-02T11:10:00+09:00",
+   "by": "idomin.com",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "전자파 강도 측정할 시니어인턴…전파진흥원 서울 근무 1명 뽑는다",
+   "link": "https://www.job-post.co.kr/news/articleView.html?idxno=242339",
+   "t": "2026-12-02T11:10:00+09:00",
+   "by": "job-post.co.kr",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "정부 산업 경쟁력 강화 및 민생 안정을 위해 내년도 할당관세 추진",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3000668",
+   "t": "2026-12-02T11:10:00+09:00",
+   "by": "intn.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "벡스인텔리전스, 'EHS-WATCH 2.0' 선보여… 공장 CCTV로 사고 위험 미리 ...",
+   "link": "https://www.etnews.com/20261202000181",
+   "t": "2026-12-02T11:08:00+09:00",
+   "by": "etnews.com",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "단양군, 스마트 경로당 생활밀착형 복지공간으로 자리매김",
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196913",
+   "t": "2026-12-02T11:08:00+09:00",
+   "by": "ggilbo.com",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "하반기만 0.75%p 뛴 기준금리에 공공요금 줄인상...연말 유통가 '소비 위...",
+   "link": "https://www.techm.kr/news/articleView.html?idxno=157979",
+   "t": "2026-12-02T11:08:00+09:00",
+   "by": "techm.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "한화투자證 “ 반도체 비관론 지나쳤다…내년 코스피 최대 9300 간다”",
+   "link": "https://www.ddaily.co.kr/page/view/2026120210410025696",
+   "t": "2026-12-02T11:07:00+09:00",
+   "by": "ddaily.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "[대구소식]iM뱅크, AI 에이전트 결제 공동실증 추진 협약 등",
+   "link": "https://www.newsis.com/view/NISX20261202_0003892229",
+   "t": "2026-12-02T11:07:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "삼성 갤럭시 핏4, 배터리 커진다…전작보다 용량 14%↑",
+   "link": "https://zdnet.co.kr/view/?no=20261202081502",
+   "t": "2026-12-02T11:06:00+09:00",
+   "by": "zdnet.co.kr",
+   "tags": [
+    "스마트폰"
+   ]
+  },
+  {
+   "title": "카카오페이, 금융권과 AI 에이전트 결제 실증 나선다",
+   "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328365",
+   "t": "2026-12-02T11:06:00+09:00",
+   "by": "pointdaily.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "게임 하나에 달라진 시장…'GTA 6' 파급 효과",
+   "link": "https://theviewers.co.kr/View.aspx?No=4339388",
+   "t": "2026-12-02T11:06:00+09:00",
+   "by": "theviewers.co.kr",
+   "tags": [
+    "AI·앱",
+    "게임"
+   ]
+  },
+  {
+   "title": "병원 예약관리 플랫폼 '굿닥' 9만3332명 개인정보 유출",
+   "link": "https://www.boannews.com/news/articleView.html?idxno=147703",
+   "t": "2026-12-02T11:06:00+09:00",
+   "by": "boannews.com",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "삼성전자 20만원 돌파…외국인 반도체 주 집중 매수",
+   "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200667",
+   "t": "2026-12-02T11:06:00+09:00",
+   "by": "mstoday.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "카카오페이, AI 에이전트 결제 실증 참여…금융사 간 호환성 확보 추진",
+   "link": "https://www.socialvalue.kr/news/view/1065578549213821",
+   "t": "2026-12-02T11:04:00+09:00",
+   "by": "socialvalue.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "[시큐리티 포커스] 파수 AI \"거버넌스가 AI 성과 좌우\"·S2W 싱가포르에...",
+   "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905270",
+   "t": "2026-12-02T11:04:00+09:00",
+   "by": "newsworks.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "과기부, 대국민 AI 브랜드 확정…15일 동시 출시",
+   "link": "https://www.newspim.com/news/view/20261202000610",
+   "t": "2026-12-02T11:04:00+09:00",
+   "by": "newspim.com",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "넥슨 '카트라이더', 아이템 버프·16인 넉아웃 방식 도입",
+   "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=62747",
+   "t": "2026-12-02T11:04:00+09:00",
+   "by": "gamevu.co.kr",
+   "tags": [
+    "게임"
+   ]
+  },
+  {
+   "title": "\"양자컴, 방산처럼 키워야\"...국내 소부장 성장 관건",
+   "link": "https://zdnet.co.kr/view/?no=20261202102024",
+   "t": "2026-12-02T11:04:00+09:00",
+   "by": "zdnet.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "李가 현대차서 꺼낸 '한국판 IRA'…1년9개월 만에 전기차도 품었다",
+   "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431246",
+   "t": "2026-12-02T11:04:00+09:00",
+   "by": "daily.hankooki.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "중국산 공세 막으려 서두른 전기차 세액공제... 통상 분쟁 불씨 가능성...",
+   "link": "https://www.lawtv.kr/news/articleView.html?idxno=61581",
+   "t": "2026-12-02T11:04:00+09:00",
+   "by": "lawtv.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "대국민 AI 서비스 ‘모두의 AI ’로 확정... 15일부터 전화·카톡·TV로 이...",
+   "link": "https://www.chosun.com/economy/tech_it/2026/12/02/AJ3IUEY2TBGTNLYJQDWHA7ZDOY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "t": "2026-12-02T11:03:00+09:00",
+   "by": "chosun.com",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "\"프리스타일 풋볼 2, 과금 아닌 재미로 승부\"",
+   "link": "https://zdnet.co.kr/view/?no=20261202101600",
+   "t": "2026-12-02T11:03:00+09:00",
+   "by": "zdnet.co.kr",
+   "tags": [
+    "AI·앱",
+    "게임"
+   ]
+  },
+  {
+   "title": "조이시티 '프리스타일 풋볼 2' 출시 D-1…손흥민 효과 주목",
+   "link": "https://zdnet.co.kr/view/?no=20261202102146",
+   "t": "2026-12-02T11:03:00+09:00",
+   "by": "zdnet.co.kr",
+   "tags": [
+    "게임"
+   ]
+  },
+  {
+   "title": "불확실성 커진 반도체 시장…삼성전자·SK하이닉스, 탄력적 설비투자로...",
+   "link": "https://www.newsis.com/view/NISX20261202_0003892140",
+   "t": "2026-12-02T11:03:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "빅테크 ‘AI 디바이스’ 경쟁 막 올랐다… 메타, 299달러 ‘뮤즈 참’ 출...",
+   "link": "https://www.chosun.com/economy/tech_it/2026/12/02/JJAJDDWJERCRHB3J4CZF2OGSF4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "t": "2026-12-02T11:02:00+09:00",
+   "by": "chosun.com",
+   "tags": [
+    "스마트폰",
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "'자율주행 99% 돌파'…배민, 배달로봇 상용화에 박차",
+   "link": "http://www.joseilbo.com/news/news_read.php?uid=580908&class=17&grp=",
+   "t": "2026-12-02T11:02:00+09:00",
+   "by": "joseilbo.com",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "(주)에어패스, 제22회 대한민국 스포츠산업대상 ‘대통령 표창’ 수상",
+   "link": "https://biz.chosun.com/industry/business_info/2026/12/02/Z44QOWXKHZFWBPNC4OH5U7CV7I/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "t": "2026-12-02T11:02:00+09:00",
+   "by": "biz.chosun.com",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "[더벨][이나인페이 IPO] 수요예측 앞두고 터진 보안사고, 금감원 조사·...",
+   "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611301424399400107929",
+   "t": "2026-12-02T11:02:00+09:00",
+   "by": "thebell.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "[더벨][완성차 플래그십 벤더사] GV90에 모인 K-부품 기술력, 외산 벽 넘...",
+   "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611300022275560104749",
+   "t": "2026-12-02T11:02:00+09:00",
+   "by": "thebell.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "SK하이닉스, AI발 메모리 공급난…中 생산장비 활용 가치 커졌다",
+   "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733674",
+   "t": "2026-12-02T11:02:00+09:00",
+   "by": "ebn.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "여신협회, 금리인하요구권 통합 시스템 도입…금융권 상생 행보",
+   "link": "https://www.newsis.com/view/NISX20261202_0003892215",
+   "t": "2026-12-02T11:02:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "SKT는 전화, 카카오는 카톡, KT는 TV…'모두의 AI ' 15일 출시",
+   "link": "https://zdnet.co.kr/view/?no=20261202110001",
+   "t": "2026-12-02T11:01:00+09:00",
+   "by": "zdnet.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "DFG, 아이폰 듀오 OLED 출하 전망 850만→660만대 하향...\"애플, 생산일정...",
+   "link": "https://zdnet.co.kr/view/?no=20261202094428",
+   "t": "2026-12-02T11:00:00+09:00",
+   "by": "zdnet.co.kr",
+   "tags": [
+    "스마트폰"
+   ]
+  },
+  {
+   "title": "[AWS 리인벤트 2026] 아마존은 왜 '오픈웨이트' 에르고 택했을까?",
+   "link": "https://www.econovill.com/news/articleView.html?idxno=759175",
+   "t": "2026-12-02T11:00:00+09:00",
+   "by": "econovill.com",
+   "tags": [
+    "AI·앱",
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "[사설]'모두의 AI ', 국민이 안 쓰면 정부 지원 무슨 소용인가",
+   "link": "https://view.asiae.co.kr/article/2026120209241303534",
+   "t": "2026-12-02T11:00:00+09:00",
+   "by": "view.asiae.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "가비아, 도메인 잠재 가치 산출 서비스 출시",
+   "link": "https://www.it-b.co.kr/news/articleView.html?idxno=90948",
+   "t": "2026-12-02T11:00:00+09:00",
+   "by": "it-b.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "빗썸, 전사적 AX 가속…조직 업무와 고객 서비스 전반에 AI 접목",
+   "link": "https://www.sisajournal.com/news/articleView.html?idxno=395914",
+   "t": "2026-12-02T11:00:00+09:00",
+   "by": "sisajournal.com",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "메타, 299달러 AI 전용 기기 '뮤즈 참' 판매 시작…앱 넘어 하드웨어로 ...",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719917",
+   "t": "2026-12-02T11:00:00+09:00",
+   "by": "digitaltoday.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "[K- 게임 , 반도체 잇는 ‘수출 엔진’ ①] 10년간 680억달러 벌어들인 K게...",
+   "link": "https://www.news2day.co.kr/article/20261112500429",
+   "t": "2026-12-02T11:00:00+09:00",
+   "by": "news2day.co.kr",
+   "tags": [
+    "게임",
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "한화생명 다이렉트 시스템 해킹 …288명 개인정보 유출",
+   "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102461",
+   "t": "2026-12-02T11:00:00+09:00",
+   "by": "newsian.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "AI가 끌어올린 D램가격, AI 투자 둔화에 하락 전환 경고",
+   "link": "https://www.epnc.co.kr/news/articleView.html?idxno=410584",
+   "t": "2026-12-02T11:00:00+09:00",
+   "by": "epnc.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "재경부는 점검 대상 넓히고, 한은은 넉달째 '수요압력'…엇갈린 물가 처...",
+   "link": "http://www.inews24.com/view/2032871",
+   "t": "2026-12-02T11:00:00+09:00",
+   "by": "inews24.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "삼성 자회사 기술유출 사건 확산…전직 임직원 넘어 로펌 대표까지",
+   "link": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525903",
+   "t": "2026-12-02T11:00:00+09:00",
+   "by": "ilyoseoul.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "[단독] 카카오 모빌리티, 사우디 진출 ‘1년 반’ 만에 현지 지도 서비스 ...",
+   "link": "https://biz.heraldcorp.com/article/10956419?ref=naver",
+   "t": "2026-12-02T10:59:00+09:00",
+   "by": "biz.heraldcorp.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "배달의민족, 배달로봇 '딜리' 상용화 2년 성과 공개",
+   "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68814",
+   "t": "2026-12-02T10:58:00+09:00",
+   "by": "newsroad.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "신한은행, 카카오톡 챗봇 서비스 출시 ...금융권, 비대면 서비스 확대",
+   "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173698",
+   "t": "2026-12-02T10:58:00+09:00",
+   "by": "choicenews.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "커지는 원전 시장…효성중공업·LS ELECTRIC 등 전력기기주 '화색도네'",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510343",
+   "t": "2026-12-02T10:58:00+09:00",
+   "by": "pinpointnews.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "샌디플로어, 반지하 게임 즈 신작 '보존계' 글로벌 퍼블리싱 계약 체결",
+   "link": "https://zdnet.co.kr/view/?no=20261202105205",
+   "t": "2026-12-02T10:57:00+09:00",
+   "by": "zdnet.co.kr",
+   "tags": [
+    "게임"
+   ]
+  },
+  {
+   "title": "[글로벌 이슈 K] 아마존·오픈AI, 기업 AX 직접 공략…삼성SDS·LG CNS '경쟁...",
+   "link": "https://www.newspim.com/news/view/20261202000512",
+   "t": "2026-12-02T10:57:00+09:00",
+   "by": "newspim.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "삼성 갤럭시 S27 울트라, 인도 규제기관 승인…S27 시리즈 출시 초읽기",
+   "link": "https://kbench.com/?q=node/283816",
+   "t": "2026-12-02T10:56:00+09:00",
+   "by": "kbench.com",
+   "tags": [
+    "스마트폰"
+   ]
+  },
+  {
+   "title": "\"리센느 앨범, 배달의 민족 주문\"…뜻밖의 손님 '팬덤', 왜 몰렸나",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=02581366645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "t": "2026-12-02T10:56:00+09:00",
+   "by": "edaily.co.kr",
+   "tags": [
+    "스마트폰"
+   ]
+  },
+  {
+   "title": "신한투자증권, IRP 신규 계좌 98% 증가…연말 연금 납입 수요 확대",
+   "link": "http://www.babytimes.co.kr/news/articleView.html?idxno=74842",
+   "t": "2026-12-02T10:56:00+09:00",
+   "by": "babytimes.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "신한은행, '카카오톡 챗봇' 출시 …24시간 금융정보 제공",
+   "link": "https://www.newsis.com/view/NISX20261202_0003892212",
+   "t": "2026-12-02T10:56:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "카카오페이, 금융결제원과 AI 에이전트 결제 기술 실증",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889416",
+   "t": "2026-12-02T10:56:00+09:00",
+   "by": "hansbiz.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "‘ 반도체 제조 난제 해결’ 임영진 저스템 대표, 산업포장 수훈",
+   "link": "https://www.munhwa.com/article/11635630?ref=naver",
+   "t": "2026-12-02T10:56:00+09:00",
+   "by": "munhwa.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "국산 전기차 가격 부담 줄어든다",
+   "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=366922",
+   "t": "2026-12-02T10:56:00+09:00",
+   "by": "smedaily.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "[특징주] 케이씨텍, 엔비디아 AI 투자 지속 전망 속 소부장 매수세 유입",
+   "link": "https://www.widedaily.com/news/articleView.html?idxno=305316",
+   "t": "2026-12-02T10:56:00+09:00",
+   "by": "widedaily.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "카톡으로 묻고 퇴근 후 상담...시중은행 '금융생활 불편 줄이기' 경쟁",
+   "link": "https://www.techm.kr/news/articleView.html?idxno=157978",
+   "t": "2026-12-02T10:54:00+09:00",
+   "by": "techm.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "[기고] 심부름꾼이 바뀌어도 같은 심부름일까",
+   "link": "https://www.jejusori.net/news/articleView.html?idxno=508874",
+   "t": "2026-12-02T10:54:00+09:00",
+   "by": "jejusori.net",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "\"투자 망했네\" 美국채· 반도체 ETF 혼쭐… 대형 저축은행 휘청",
+   "link": "https://www.mt.co.kr/finance/2026/12/02/2026120113100745777",
+   "t": "2026-12-02T10:54:00+09:00",
+   "by": "mt.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "하츠투하츠 ‘루드!’, 2026 유튜브 코리아 최고 인기곡 1위..‘대세’ ...",
+   "link": "http://www.breaknews.com/1255951",
+   "t": "2026-12-02T10:54:00+09:00",
+   "by": "breaknews.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "아토리서치 \"제이비아토디씨, 국산 AI 네트워크 관리 솔루션 'AIFM' 실증...",
+   "link": "https://www.newspim.com/news/view/20261202000539",
+   "t": "2026-12-02T10:53:00+09:00",
+   "by": "newspim.com",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "AWS·오픈AI, 사이버 보안 동맹 강화",
+   "link": "https://byline.network/?p=9004111222630042",
+   "t": "2026-12-02T10:52:00+09:00",
+   "by": "byline.network",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "또 100억... 한미 반도체 곽동신, 다섯번째 자사주 매수",
+   "link": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61539",
+   "t": "2026-12-02T10:52:00+09:00",
+   "by": "ilovepc.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "K-피지컬 AI, 제조업 기반으로 미·중 넘는다…2027년 상용화 승부",
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632564",
+   "t": "2026-12-02T10:52:00+09:00",
+   "by": "cbci.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "AI·HBM 투자 확대 기대에 반도체 장비주 매수 봇물… 더코디·이노테크...",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510340",
+   "t": "2026-12-02T10:52:00+09:00",
+   "by": "pinpointnews.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "쎄크, '2026 대드론박람회'서 고출력 전자기파 시스템 공개…군집드론 ...",
+   "link": "https://view.asiae.co.kr/article/2026120210513716334",
+   "t": "2026-12-02T10:51:00+09:00",
+   "by": "view.asiae.co.kr",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "넥슨 '템빨' 첫 소통 방송... 출시 초반 이용자 피드백 경청 약속",
+   "link": "https://www.techm.kr/news/articleView.html?idxno=157975",
+   "t": "2026-12-02T10:50:00+09:00",
+   "by": "techm.kr",
+   "tags": [
+    "게임"
+   ]
+  },
+  {
+   "title": "로망띠씨모, 신작 '원스 어폰 어 크라임' 공개 플레이테스트 시작",
+   "link": "https://zdnet.co.kr/view/?no=20261202104859",
+   "t": "2026-12-02T10:50:00+09:00",
+   "by": "zdnet.co.kr",
+   "tags": [
+    "게임"
+   ]
+  },
+  {
+   "title": "삼성전기, 실적 전망 올려도 목표가 33%↓…GS건설, 본업 정상화에 AI 데...",
+   "link": "https://www.fnnews.com/news/202612021011186200",
+   "t": "2026-12-02T10:50:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "KT, 5G 전파로 도심 드론 탐지 실증…6G 센싱 기술 확보 나서",
+   "link": "https://www.businessplus.kr/news/articleView.html?idxno=120816",
+   "t": "2026-12-02T10:50:00+09:00",
+   "by": "businessplus.kr",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "AI 해킹 사고 급증…해커도 업무 과부하?[박신영의 월가 아나토미]",
+   "link": "https://www.hankyung.com/article/202612023671i",
+   "t": "2026-12-02T10:49:00+09:00",
+   "by": "hankyung.com",
+   "tags": [
+    "통신·요금",
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "솔루엠, 12개 글로벌 기술기업과 ‘리테일 IoT HaLow 얼라이언스’ 출범...",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=02548566645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "t": "2026-12-02T10:49:00+09:00",
+   "by": "edaily.co.kr",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "아마존·오픈AI, 기업 보안 '맞손'…AWS 클라우드에서 'GPT-6 사이버' 쓴...",
+   "link": "https://www.newsis.com/view/NISX20261202_0003892130",
+   "t": "2026-12-02T10:49:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "“내년 수도권 전셋값, 집값보다 더 뛴다”…전문가 전망, 이유 들어보...",
+   "link": "https://www.mk.co.kr/article/12223750",
+   "t": "2026-12-02T10:49:00+09:00",
+   "by": "mk.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "KB캐피탈, KB차차차 온라인 중고차 안전거래 서비스 광고 공개",
+   "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126032",
+   "t": "2026-12-02T10:48:00+09:00",
+   "by": "delighti.co.kr",
+   "tags": [
+    "스마트폰"
+   ]
+  },
+  {
+   "title": "스틸리언 대학생팀, 화이트햇 해킹방어대회 국방부장관상",
+   "link": "https://www.thelec.kr/news/articleView.html?idxno=66198",
+   "t": "2026-12-02T10:48:00+09:00",
+   "by": "thelec.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "국산 전기차 세액공제 가시화에도…여전히 복잡한 셈법",
+   "link": "https://news.bizwatch.co.kr/article/industry/2026/12/02/0007",
+   "t": "2026-12-02T10:48:00+09:00",
+   "by": "bizwatch.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "연말에도 달리는 화장품…11월 수출 역대 두 번째",
+   "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447625",
+   "t": "2026-12-02T10:48:00+09:00",
+   "by": "einfomax.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "‘삼성 자회사 기술 유출’ 로펌 대표 구속 기로… “엄벌 필요”",
+   "link": "https://www.mediapen.com/news/view/1141754",
+   "t": "2026-12-02T10:48:00+09:00",
+   "by": "mediapen.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "[잘먹잘살+]신세계몰·무신사뷰티·웅진·에듀윌·SK매직·롯데百·아모...",
+   "link": "https://www.businessplus.kr/news/articleView.html?idxno=120812",
+   "t": "2026-12-02T10:46:00+09:00",
+   "by": "businessplus.kr",
+   "tags": [
+    "가전"
+   ]
+  },
+  {
+   "title": "배민 배달로봇 딜리, 관제 효율 10배 향상…2027년 서울 아파트 실내 배...",
+   "link": "http://www.ttlnews.com/news/articleView.html?idxno=3168458",
+   "t": "2026-12-02T10:46:00+09:00",
+   "by": "ttlnews.com",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "코모도, 대만 오리지널 게임 어워즈 수상작 '드림 오브 림보' 퍼블리싱...",
+   "link": "https://game.donga.com/125376/",
+   "t": "2026-12-02T10:46:00+09:00",
+   "by": "game.donga.com",
+   "tags": [
+    "게임"
+   ]
+  },
+  {
+   "title": "“이동통신 요금 올리나” 5G 투자비용 눈덩이",
+   "link": "https://magazine.hankyung.com/business/article/202612024002b",
+   "t": "2026-12-02T10:46:00+09:00",
+   "by": "magazine.hankyung.com",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "[단독] ‘온라인 주민번호’ 유효기간 설명회 돌연 연기...“ 해킹 비상인...",
+   "link": "https://www.chosun.com/economy/tech_it/2026/12/02/2FHITM4ZXRCYTPNKAPRQH32Q5Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "t": "2026-12-02T10:46:00+09:00",
+   "by": "chosun.com",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "스틸리언, 국방부 주최 해킹대회 대학생부 1위 장관상 수상",
+   "link": "https://zdnet.co.kr/view/?no=20261202104522",
+   "t": "2026-12-02T10:46:00+09:00",
+   "by": "zdnet.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "NHN KCP, 'KCP POS+'에 AI 메뉴 등록·번역 도입…\"아메리카노 4000원\" 말하...",
+   "link": "https://view.asiae.co.kr/article/2026120210453771524",
+   "t": "2026-12-02T10:45:00+09:00",
+   "by": "view.asiae.co.kr",
+   "tags": [
+    "노트북·태블릿"
+   ]
+  },
+  {
+   "title": "'5G 단독모드' 시대…체감하려면 2027년까지 시간 더 필요",
+   "link": "https://view.asiae.co.kr/article/2026120209445929305",
+   "t": "2026-12-02T10:45:00+09:00",
+   "by": "view.asiae.co.kr",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "KT, 도심 하늘도 5G로 감시한다…'기지국의 변신'",
+   "link": "https://www.greened.kr/news/articleView.html?idxno=356126",
+   "t": "2026-12-02T10:45:00+09:00",
+   "by": "greened.kr",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "SK매직, 어린이·쾌변·스파 맞춤 세정 탑재 실속형 비데 출시 … 온 가족...",
+   "link": "https://www.nbntv.kr/news/articleView.html?idxno=341215",
+   "t": "2026-12-02T10:44:00+09:00",
+   "by": "nbntv.kr",
+   "tags": [
+    "가전"
+   ]
+  },
+  {
+   "title": "[넥슨] '더 파이널스' 세계대회 NTMR 2연패…'블루 아카이브' 맘스터치 ...",
+   "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2398744",
+   "t": "2026-12-02T10:44:00+09:00",
+   "by": "webeconomy.co.kr",
+   "tags": [
+    "게임"
+   ]
+  },
+  {
+   "title": "대만, 차세대 5G 상용화 본격화…속도 최대 40% 향상",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719904",
+   "t": "2026-12-02T10:44:00+09:00",
+   "by": "digitaltoday.co.kr",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "제이비아토디씨, AI 네트워크 관리 솔루션 'AIFM' 실증 완료",
+   "link": "https://www.datanet.co.kr/news/articleView.html?idxno=300787",
+   "t": "2026-12-02T10:44:00+09:00",
+   "by": "datanet.co.kr",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "스트래티지 비트코인 85만개 돌파…올해 채굴량보다 3만개 더 샀다",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510338",
+   "t": "2026-12-02T10:44:00+09:00",
+   "by": "pinpointnews.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "'엔비디아 GTC' 콘퍼런스에서 발언하는 이언 벅",
+   "link": "https://www.newsis.com/view/NISI20261202_0002308214",
+   "t": "2026-12-02T10:42:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "스마트폰"
+   ]
+  },
+  {
+   "title": "'카이버 갤럭시 ' 출시 발표하는 이언 벅 부사장",
+   "link": "https://www.newsis.com/view/NISI20261202_0002308213",
+   "t": "2026-12-02T10:42:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "스마트폰"
+   ]
+  },
+  {
+   "title": "[오늘의 유통가] 이마트, 2026년 마지막 ‘고래잇 페스타’ 개최 外",
+   "link": "https://dealsite.co.kr/articles/173934",
+   "t": "2026-12-02T10:42:00+09:00",
+   "by": "dealsite.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "대당 250만원? 400만원?... 국내산 전기차 세액공제, 첫 단추 뀄다",
+   "link": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61531",
+   "t": "2026-12-02T10:42:00+09:00",
+   "by": "ilovepc.co.kr",
+   "tags": [
+    "PC·부품"
+   ]
+  },
+  {
+   "title": "대형 보험사도 뚫렸다…디지털 영업망 보안 과제로",
+   "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733677",
+   "t": "2026-12-02T10:40:00+09:00",
+   "by": "ebn.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "충남테크노파크, SW 공인시험기관 인정 ··· 지역기업 품질 경쟁력 높...",
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196855",
+   "t": "2026-12-02T10:40:00+09:00",
+   "by": "ggilbo.com",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "AI 개발사가 스스로 브레이크를 밟았다…앤트로픽·오픈AI \"최전선 AI, 속...",
+   "link": "https://www.eroun.net/news/articleView.html?idxno=97213",
+   "t": "2026-12-02T10:40:00+09:00",
+   "by": "eroun.net",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "엔비디아 차세대 RTX 6000, 출시 일정 윤곽…2028년 출시 가능성",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719881",
+   "t": "2026-12-02T10:40:00+09:00",
+   "by": "digitaltoday.co.kr",
+   "tags": [
+    "PC·부품"
+   ]
+  },
+  {
+   "title": "시리 AI 답변에 실시간 뉴스 반영… 애플 , 글로벌 언론사와 손잡았다",
+   "link": "https://kbench.com/?q=node/283808",
+   "t": "2026-12-02T10:40:00+09:00",
+   "by": "kbench.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "'라스트맨 스탠딩' 카카오페이손보, 역대 최대매출 경신…적자폭 축소",
+   "link": "https://www.etnews.com/20261202000150",
+   "t": "2026-12-02T10:39:00+09:00",
+   "by": "etnews.com",
+   "tags": [
+    "스마트폰"
+   ]
+  },
+  {
+   "title": "배민 배달로봇 ‘딜리’, 자율주행률 99.2%…관제 효율 10배 높였다",
+   "link": "https://www.news2day.co.kr/article/20261202500144",
+   "t": "2026-12-02T10:38:00+09:00",
+   "by": "news2day.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "배달의민족 배달로봇 딜리, 사람 개입 없이 99.2% 달렸다",
+   "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6118",
+   "t": "2026-12-02T10:38:00+09:00",
+   "by": "newsmap.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "일본 시장 노리는 신작 부터 배틀그라운드 세계대회까지… 게임 사들 연말...",
+   "link": "https://www.pressman.kr/news/articleView.html?idxno=104770",
+   "t": "2026-12-02T10:38:00+09:00",
+   "by": "pressman.kr",
+   "tags": [
+    "게임"
+   ]
+  },
+  {
+   "title": "[취재.txt] 우리는 사이버보안 사고로부터 무엇을 배웠나",
+   "link": "https://www.itdaily.kr/news/articleView.html?idxno=243390",
+   "t": "2026-12-02T10:38:00+09:00",
+   "by": "itdaily.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "보안 담당자 '대(大) 이직의 시대'... 인력 이탈을 막는 4가지 전략",
+   "link": "https://www.boannews.com/news/articleView.html?idxno=147678",
+   "t": "2026-12-02T10:38:00+09:00",
+   "by": "boannews.com",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "메디게이트 'MSPAC 2026' 개최… 관리급여·실손보험 개편에 따른 개원 ...",
+   "link": "http://www.bokuennews.com/news/article.html?no=288069",
+   "t": "2026-12-02T10:36:00+09:00",
+   "by": "bokuennews.com",
+   "tags": [
+    "스마트폰"
+   ]
+  },
+  {
+   "title": "스마일게이트 퓨처랩, '비버 클로즈업' 첫선…인디 게임 IP 확장 조명",
+   "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944539",
+   "t": "2026-12-02T10:36:00+09:00",
+   "by": "sports.hankooki.com",
+   "tags": [
+    "게임"
+   ]
+  },
+  {
+   "title": "한화생명, 외부 해킹 에 개인정보 유출 …고객·설계사 288명 피해",
+   "link": "http://www.beyondpost.co.kr/view.php?ud=202612021030053597be44c0aacd_30",
+   "t": "2026-12-02T10:36:00+09:00",
+   "by": "beyondpost.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "인도 스마트폰 1위 되찾은 삼성…온라인 할인에 뿔난 점주들 [유통노믹...",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=209407",
+   "t": "2026-12-02T10:34:00+09:00",
+   "by": "tfmedia.co.kr",
+   "tags": [
+    "스마트폰"
+   ]
+  },
+  {
+   "title": "AI 범람·표절에 스팀 체험판 축제마저 취소",
+   "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=366920",
+   "t": "2026-12-02T10:34:00+09:00",
+   "by": "smedaily.co.kr",
+   "tags": [
+    "게임"
+   ]
+  },
+  {
+   "title": "[핫 게임 ] 위메이드 '이미르컵' 누적 시청자 14만명·NHN 총상금 18억원 홀...",
+   "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2398844",
+   "t": "2026-12-02T10:34:00+09:00",
+   "by": "webeconomy.co.kr",
+   "tags": [
+    "게임"
+   ]
+  },
+  {
+   "title": "알뜰폰 만족도, 우리WON모바일 1위… 통신사 자회사 평균 밑돌아",
+   "link": "https://www.itdaily.kr/news/articleView.html?idxno=243389",
+   "t": "2026-12-02T10:34:00+09:00",
+   "by": "itdaily.kr",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "앤트로픽 암호해석 돌파에 이더리움 연구원 경고…\" 보안 전환 가속해야...",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719847",
+   "t": "2026-12-02T10:34:00+09:00",
+   "by": "digitaltoday.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "넷플릭스 신규 가입자 60%가 ‘광고 요금제 ’…“K-콘텐츠 여정 잇는다...",
+   "link": "https://biz.heraldcorp.com/article/10956319?ref=naver",
+   "t": "2026-12-02T10:31:00+09:00",
+   "by": "biz.heraldcorp.com",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "[똑똑한쇼핑] 신세계몰, 롯데백화점, 11번가, NS홈쇼핑, W컨셉, 지그재그...",
+   "link": "https://www.ekn.kr/web/view.php?key=20261202023177597",
+   "t": "2026-12-02T10:30:00+09:00",
+   "by": "ekn.kr",
+   "tags": [
+    "가전"
+   ]
+  },
+  {
+   "title": "\"K-콘텐츠 다음은 K-브랜드\"…넷플, 韓기업과 광고 협력 확대",
+   "link": "https://www.mt.co.kr/tech/2026/12/02/2026120210052374519",
+   "t": "2026-12-02T10:30:00+09:00",
+   "by": "mt.co.kr",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "넷플릭스, 광고형 요금제 27개국으로 확대…K-브랜드 유치해 광고 수익...",
+   "link": "https://www.dailian.co.kr/news/view/1722342/?sc=Naver",
+   "t": "2026-12-02T10:30:00+09:00",
+   "by": "dailian.co.kr",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "IT 인플레이션 끝났다…2027년 IT 부품 주문 감소 전망",
+   "link": "https://www.junggi.co.kr/news/articleView.html?idxno=38734",
+   "t": "2026-12-02T10:30:00+09:00",
+   "by": "junggi.co.kr",
+   "tags": [
+    "PC·부품"
+   ]
+  },
+  {
+   "title": "이지시스, CES 2027서 얼굴·홍채·비접촉 지문 통합한 국가 신원인증 기...",
+   "link": "https://kr.aving.net/news/articleView.html?idxno=1817610",
+   "t": "2026-12-02T10:28:00+09:00",
+   "by": "kr.aving.net",
+   "tags": [
+    "스마트폰"
+   ]
+  },
+  {
+   "title": "[영천 24시] 영천시보건소, 10개 읍·면 찾아가는 출장검진 실시",
+   "link": "https://www.sisajournal.com/news/articleView.html?idxno=395924",
+   "t": "2026-12-02T10:28:00+09:00",
+   "by": "sisajournal.com",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "\" 통신 기지국이 드론 감지 센서로\"···KT, 도심 환경서 기술 검증",
+   "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499592",
+   "t": "2026-12-02T10:27:00+09:00",
+   "by": "enewstoday.co.kr",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "배민 로봇 '딜리', 사람 손길 없이 99.2% 달려…배달 로봇 시대 성큼",
+   "link": "https://www.klnews.co.kr/news/articleView.html?idxno=323853",
+   "t": "2026-12-02T10:26:00+09:00",
+   "by": "klnews.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "KT, 5G 무제한 디지털 통신 브랜드 '냅냅' 출시 …데이터 적게 쓰면 포인...",
+   "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2398897",
+   "t": "2026-12-02T10:26:00+09:00",
+   "by": "webeconomy.co.kr",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "내년부터 중소 게임업체 세액공제",
+   "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=366916",
+   "t": "2026-12-02T10:24:00+09:00",
+   "by": "smedaily.co.kr",
+   "tags": [
+    "AI·앱",
+    "게임"
+   ]
+  },
+  {
+   "title": "AI가 상품 고르고 결제까지…금융권 공동 인프라 구축 나선다",
+   "link": "http://www.joseilbo.com/news/news_read.php?uid=580901&class=18&grp=",
+   "t": "2026-12-02T10:22:00+09:00",
+   "by": "joseilbo.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "외형 키운 크래프톤, 2027년 신작 과 수익성 시험대 오른다",
+   "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=62735",
+   "t": "2026-12-02T10:20:00+09:00",
+   "by": "gamevu.co.kr",
+   "tags": [
+    "게임"
+   ]
+  },
+  {
+   "title": "\"투자비 1조 늘어난 SK텔레콤, 결국 '통신요금 인상' 꺼내드나…정부 압...",
+   "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306344",
+   "t": "2026-12-02T10:20:00+09:00",
+   "by": "newsquest.co.kr",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "앤디코, 공간 절약형 산업용 RAID 모듈 'iR2026' 출시",
+   "link": "https://www.datanet.co.kr/news/articleView.html?idxno=300784",
+   "t": "2026-12-02T10:18:00+09:00",
+   "by": "datanet.co.kr",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "퍼블리싱 선구안 빛난 넥슨…템빨·아주르 프로밀리아 초기 흥행 성공",
+   "link": "https://www.dailian.co.kr/news/view/1722358/?sc=Naver",
+   "t": "2026-12-02T10:16:00+09:00",
+   "by": "dailian.co.kr",
+   "tags": [
+    "스마트폰",
+    "게임"
+   ]
+  },
+  {
+   "title": "스틸리언 연구원들, '화이트햇 2026' 해킹대회 대학생부 1위",
+   "link": "https://www.boannews.com/news/articleView.html?idxno=147692",
+   "t": "2026-12-02T10:16:00+09:00",
+   "by": "boannews.com",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "美 FAA청장 \"항공기 이륙 중단 사태, 광케이블 결함·하청업체 탓\"",
+   "link": "https://www.newsis.com/view/NISX20261202_0003891786",
+   "t": "2026-12-02T10:15:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "롯데카드, 보안평가 '100점'의 민낯…과징금 156억, 고객들 해지해야 할...",
+   "link": "https://www.the-today.com/news/articleView.html?idxno=94437",
+   "t": "2026-12-02T10:14:00+09:00",
+   "by": "the-today.com",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
   {
    "title": "JP모건 \"휴머노이드, 3년뒤 인간보다 싸진다\" … 로봇ETF 담아볼까 [김병...",
    "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/02/2026120250074.html",
@@ -226,6 +1587,15 @@
    "by": "asiaa.co.kr",
    "tags": [
     "IT 업계"
+   ]
+  },
+  {
+   "title": "한화생명 등 금융기관 해킹 이어져···고객 정보 유출",
+   "link": "http://www.koreastocknews.com/news/articleView.html?idxno=122608",
+   "t": "2026-12-02T10:04:00+09:00",
+   "by": "koreastocknews.com",
+   "tags": [
+    "보안·개인정보"
    ]
   },
   {
@@ -677,8 +2047,8 @@
    "t": "2026-12-02T09:46:00+09:00",
    "by": "mstoday.co.kr",
    "tags": [
-    "통신·요금",
-    "보안·개인정보"
+    "보안·개인정보",
+    "통신·요금"
    ]
   },
   {
@@ -687,8 +2057,8 @@
    "t": "2026-12-02T09:46:00+09:00",
    "by": "ddaily.co.kr",
    "tags": [
-    "PC·부품",
-    "IT 업계"
+    "IT 업계",
+    "PC·부품"
    ]
   },
   {
@@ -733,8 +2103,8 @@
    "t": "2026-12-02T09:42:00+09:00",
    "by": "it.chosun.com",
    "tags": [
-    "스마트폰",
     "AI·앱",
+    "스마트폰",
     "통신·요금"
    ]
   },
@@ -1140,8 +2510,8 @@
    "t": "2026-12-02T09:18:00+09:00",
    "by": "raonnews.com",
    "tags": [
-    "통신·요금",
-    "보안·개인정보"
+    "보안·개인정보",
+    "통신·요금"
    ]
   },
   {
@@ -2255,1397 +3625,6 @@
    "by": "thebell.co.kr",
    "tags": [
     "통신·요금"
-   ]
-  },
-  {
-   "title": "하나증권 \"향후 통신요금 인상 가능성 커…SK텔레콤 최선호\"",
-   "link": "https://www.yna.co.kr/view/AKR20261202030300008?input=1195m",
-   "t": "2026-12-02T08:28:00+09:00",
-   "by": "yna.co.kr",
-   "tags": [
-    "통신·요금"
-   ]
-  },
-  {
-   "title": "한화생명 해킹 으로 고객·보험설계사 288명 개인정보 유출",
-   "link": "https://www.sentv.co.kr/article/view/sentv202612020008",
-   "t": "2026-12-02T08:28:00+09:00",
-   "by": "sentv.co.kr",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "금융권 해킹 확산에 금감원 긴급점검반 구성…인력도 보강",
-   "link": "https://biz.heraldcorp.com/article/10956070?ref=naver",
-   "t": "2026-12-02T08:27:00+09:00",
-   "by": "biz.heraldcorp.com",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "미투온 품은 카카오 게임 즈…980억 투자로 흑자 전환 노린다",
-   "link": "https://www.newsis.com/view/NISX20261201_0003891329",
-   "t": "2026-12-02T08:25:00+09:00",
-   "by": "newsis.com",
-   "tags": [
-    "게임"
-   ]
-  },
-  {
-   "title": "[모닝 리포트] \"SK텔레콤, 내년 신규 요금제 출시 기대\"",
-   "link": "https://www.newspim.com/news/view/20261202000084",
-   "t": "2026-12-02T08:24:00+09:00",
-   "by": "newspim.com",
-   "tags": [
-    "통신·요금"
-   ]
-  },
-  {
-   "title": "걸그룹 모델·게임 협업에 신검 전 경품까지…은행 3곳, 장병 첫 월급통...",
-   "link": "https://www.chosun.com/economy/stock-finance/2026/12/02/VLK7DEIDHRAM7FKCC4PCCK22PM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-   "t": "2026-12-02T08:24:00+09:00",
-   "by": "chosun.com",
-   "tags": [
-    "PC·부품"
-   ]
-  },
-  {
-   "title": "카뱅·토뱅 '속도전', 케뱅 '관망'…애플페이 엇갈린 셈법",
-   "link": "https://dealsite.co.kr/articles/173568",
-   "t": "2026-12-02T08:22:00+09:00",
-   "by": "dealsite.co.kr",
-   "tags": [
-    "스마트폰"
-   ]
-  },
-  {
-   "title": "하나은행, 나라사랑카드 지드래곤 에디션 출시 사전알림 이벤트",
-   "link": "https://www.tfmedia.co.kr/news/article.html?no=209396",
-   "t": "2026-12-02T08:20:00+09:00",
-   "by": "tfmedia.co.kr",
-   "tags": [
-    "노트북·태블릿"
-   ]
-  },
-  {
-   "title": "국내 초등교실서 쌓은 노하우 해외로…아이스크림미디어, 내년 AI 수업 ...",
-   "link": "https://www.greened.kr/news/articleView.html?idxno=356114",
-   "t": "2026-12-02T08:20:00+09:00",
-   "by": "greened.kr",
-   "tags": [
-    "노트북·태블릿"
-   ]
-  },
-  {
-   "title": "연말 쇼핑 시즌 노리는 해커들…AI 활용해 2주 걸릴 공격 10시간 만에 수...",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209889",
-   "t": "2026-12-02T08:20:00+09:00",
-   "by": "dailysecu.com",
-   "tags": [
-    "보안·개인정보",
-    "통신·요금"
-   ]
-  },
-  {
-   "title": "美 해커뉴스 한국 기업 포스팅 1위는 삼성전자...SK하이닉스 관심도 401...",
-   "link": "https://www.thebigdata.co.kr/view.php?ud=20261202004830275d0a8833aad_23",
-   "t": "2026-12-02T08:18:00+09:00",
-   "by": "thebigdata.co.kr",
-   "tags": [
-    "IT 업계",
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "‘오마하의 현인’ 워런 버핏, 96세로 별세…“시간이 내게는 관대했다...",
-   "link": "https://www.kmib.co.kr/article/20261202500058",
-   "t": "2026-12-02T08:17:00+09:00",
-   "by": "kmib.co.kr",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "‘수익률 610만%’ 워런 버핏 별세…“시간이 내게는 관대했다”",
-   "link": "https://www.kmib.co.kr/article/20261202500058",
-   "t": "2026-12-02T08:17:00+09:00",
-   "by": "kmib.co.kr",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "하루 만에 반년 치 의뢰 거절했다…자율형 인공지능 해킹에 갇힌 보안 업...",
-   "link": "https://www.g-enews.com/view.php?ud=202612020748201353fda4f5ab74_1",
-   "t": "2026-12-02T08:16:00+09:00",
-   "by": "g-enews.com",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "[AWS 리인벤트 2026] AWS와 오픈 AI , 고객사 현장에 엔지니어 함께 보낸다",
-   "link": "https://www.econovill.com/news/articleView.html?idxno=759184",
-   "t": "2026-12-02T08:12:00+09:00",
-   "by": "econovill.com",
-   "tags": [
-    "AI·앱",
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "차값은 한 번, 이용료는 매달…자동차도 '구독 경제' 시대",
-   "link": "https://www.gpkorea.com/news/articleView.html?idxno=149218",
-   "t": "2026-12-02T08:12:00+09:00",
-   "by": "gpkorea.com",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "[리뷰] 에이수스 프로아트 GR1X: 나는 업무, AI는 옆에서 일한다…RTX 스...",
-   "link": "https://www.cnet.co.kr/view/?no=20261202015004",
-   "t": "2026-12-02T08:10:00+09:00",
-   "by": "cnet.co.kr",
-   "tags": [
-    "PC·부품"
-   ]
-  },
-  {
-   "title": "AWS, 아테나부터 ‘덕DB’ 이식…분석 DB 패러다임 교체",
-   "link": "https://byline.network/?p=9004111222630019",
-   "t": "2026-12-02T08:08:00+09:00",
-   "by": "byline.network",
-   "tags": [
-    "AI·앱",
-    "노트북·태블릿"
-   ]
-  },
-  {
-   "title": "AWS, 수학으로 자율 AI 에이전트 통제한다",
-   "link": "https://byline.network/?p=9004111222630025",
-   "t": "2026-12-02T08:08:00+09:00",
-   "by": "byline.network",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "DDR5 10개월째 최고가…국내 조립PC 견적도 57만원↑",
-   "link": "https://www.kbmaeil.com/article/20261202500033",
-   "t": "2026-12-02T08:08:00+09:00",
-   "by": "kbmaeil.com",
-   "tags": [
-    "PC·부품"
-   ]
-  },
-  {
-   "title": "‘AWS 컨텍스트’ 출시 …클라우드 3사 맥락 전쟁 본격화",
-   "link": "https://byline.network/?p=9004111222630013",
-   "t": "2026-12-02T08:06:00+09:00",
-   "by": "byline.network",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "S2W, 싱가포르 정부기관과 AI 보안솔루션 3년 재계약",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=01820406645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "t": "2026-12-02T08:06:00+09:00",
-   "by": "edaily.co.kr",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "[AWS 리인벤트 2026] 알리안츠 \"감사인에게 증명 못 하는 AI 에이전트는...",
-   "link": "https://www.econovill.com/news/articleView.html?idxno=759166",
-   "t": "2026-12-02T08:06:00+09:00",
-   "by": "econovill.com",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "[ 보안 觀] AI 기반 취약점 공격이 AI 취약점 을 노린다면",
-   "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=95676",
-   "t": "2026-12-02T08:06:00+09:00",
-   "by": "thefairnews.co.kr",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "S2W, 싱가포르 정부기관과 안보·보안 AI 솔루션 3년 공급 재계약",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209888",
-   "t": "2026-12-02T08:04:00+09:00",
-   "by": "dailysecu.com",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "러트닉 美 상무, 엔비디아 관련 상원 증언 거부…공화당서도 \"소환장 찬...",
-   "link": "https://www.newspim.com/news/view/20261202000059",
-   "t": "2026-12-02T08:04:00+09:00",
-   "by": "newspim.com",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "[대장간] AI 데이터센터가 만능 열쇠는 아니다",
-   "link": "http://www.snmnews.com/news/articleView.html?idxno=578191",
-   "t": "2026-12-02T08:04:00+09:00",
-   "by": "snmnews.com",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "KT, 디지털 통신 브랜드 'nap nap(냅냅)' 출시 ...외국인 전용 '웰컴 요금...",
-   "link": "http://www.wsobi.com/news/articleView.html?idxno=322989",
-   "t": "2026-12-02T08:02:00+09:00",
-   "by": "wsobi.com",
-   "tags": [
-    "AI·앱",
-    "통신·요금"
-   ]
-  },
-  {
-   "title": "[경남 브리핑 모음(12월2일)] 거제시장 “조선업 호황, 시민 삶의 개선으...",
-   "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612012101011550553",
-   "t": "2026-12-02T08:02:00+09:00",
-   "by": "dnews.co.kr",
-   "tags": [
-    "통신·요금"
-   ]
-  },
-  {
-   "title": "\"9300 찍고, 4500까지\"...롤러코스피에 내년 주식시장 전망도 \"극과 극\"",
-   "link": "https://www.youthdaily.co.kr/news/article.html?no=230606",
-   "t": "2026-12-02T08:02:00+09:00",
-   "by": "youthdaily.co.kr",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "'젠슨 황 리스크' 지운 700조 승부수…엔비디아, AI 판 자체를 짰다",
-   "link": "https://www.ziksir.com/news/articleView.html?idxno=155415",
-   "t": "2026-12-02T08:02:00+09:00",
-   "by": "ziksir.com",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "[핀포인트] [SK하이닉스] 美 반도체 생산 확대 빨간불…대미 투자 전략...",
-   "link": "https://news.dealsitetv.com/articles/179402",
-   "t": "2026-12-02T08:02:00+09:00",
-   "by": "dealsitetv.com",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "[미국 특징주] 마벨, 분기 가이던스 낙관론 충족 실패...시간 외 2% 하락",
-   "link": "https://www.newspim.com/news/view/20261202000056",
-   "t": "2026-12-02T08:01:00+09:00",
-   "by": "newspim.com",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "[분석] 휴머노이드 출격 앞둔 삼성 ··· 독자 생태계 구축",
-   "link": "https://www.datasom.co.kr/news/articleView.html?idxno=211076",
-   "t": "2026-12-02T08:00:00+09:00",
-   "by": "datasom.co.kr",
-   "tags": [
-    "스마트폰"
-   ]
-  },
-  {
-   "title": "엘박스, 개인정보 비실명화 기능 탑재한 법률 AI 데스크톱 앱 출시",
-   "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028264",
-   "t": "2026-12-02T08:00:00+09:00",
-   "by": "nbntv.co.kr",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "편의점은 지금 '택배 서비스' 전쟁 중",
-   "link": "https://news.bizwatch.co.kr/article/consumer/2026/12/01/0041",
-   "t": "2026-12-02T08:00:00+09:00",
-   "by": "bizwatch.co.kr",
-   "tags": [
-    "통신·요금"
-   ]
-  },
-  {
-   "title": "데이터 무제한 쓰고 남으면 포인트로…KT, 통신 브랜드 '냅냅' 공개",
-   "link": "https://www.itbiznews.com/news/articleView.html?idxno=233383",
-   "t": "2026-12-02T08:00:00+09:00",
-   "by": "itbiznews.com",
-   "tags": [
-    "통신·요금"
-   ]
-  },
-  {
-   "title": "삼성물산, 반도체 '팹'에서 '아파트'까지…스마트건설 기술 확장",
-   "link": "https://www.economytalk.kr/news/articleView.html?idxno=425656",
-   "t": "2026-12-02T08:00:00+09:00",
-   "by": "economytalk.kr",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "[단독] 카카오VX 브이엑스몰 해킹 …고객 주문·배송 관련 개인정보 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209887",
-   "t": "2026-12-02T07:58:00+09:00",
-   "by": "dailysecu.com",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "한화생명도 해킹 에 노출…고객·설계사 288명 개인정보 유출",
-   "link": "https://www.tfmedia.co.kr/news/article.html?no=209395",
-   "t": "2026-12-02T07:58:00+09:00",
-   "by": "tfmedia.co.kr",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "AI 낙수효과 부품 주로 확산… 서버용 기판·메모리 수요에 삼성전기·심...",
-   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510233",
-   "t": "2026-12-02T07:58:00+09:00",
-   "by": "pinpointnews.co.kr",
-   "tags": [
-    "PC·부품"
-   ]
-  },
-  {
-   "title": "링크브릭스 호라이즌 에이아이, 신보 '퍼스트펭귄' 선정",
-   "link": "https://www.etnews.com/20261202000006",
-   "t": "2026-12-02T07:57:00+09:00",
-   "by": "etnews.com",
-   "tags": [
-    "AI·앱",
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "SK텔레콤, 8년 만의 요금 인상 기대…목표가 14만원 유지-하나",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=01774486645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "t": "2026-12-02T07:56:00+09:00",
-   "by": "edaily.co.kr",
-   "tags": [
-    "AI·앱",
-    "통신·요금"
-   ]
-  },
-  {
-   "title": "고교생 해킹왕이 세운 회사, 또 일냈다…스틸리언, 국방 해킹대회 1위",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=01781046645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "t": "2026-12-02T07:56:00+09:00",
-   "by": "edaily.co.kr",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "엔비디아, 경쟁사 세레브라스와 '분리형 AI 추론' 협력 발표",
-   "link": "https://www.etnews.com/20261202000005",
-   "t": "2026-12-02T07:54:00+09:00",
-   "by": "etnews.com",
-   "tags": [
-    "AI·앱",
-    "스마트폰"
-   ]
-  },
-  {
-   "title": "굿닥 해킹 …5만3,552명 개인정보 유출 , 병원 접수 내역까지",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209886",
-   "t": "2026-12-02T07:54:00+09:00",
-   "by": "dailysecu.com",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "AI 해킹에 AI로 맞선다…AWS 자율 보안 '컨티뉴엄' 신기능 공개",
-   "link": "https://www.yna.co.kr/view/AKR20261202007300017?input=1195m",
-   "t": "2026-12-02T07:51:00+09:00",
-   "by": "yna.co.kr",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "\" AI , 금융의 새 규칙 만든다\"…금융위, 매년 10조 투입·망분리 완화 카...",
-   "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68782",
-   "t": "2026-12-02T07:50:00+09:00",
-   "by": "newsroad.co.kr",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "DIY 미니어처 키트 조립 게임 '북 누크' 스팀에 출시",
-   "link": "https://www.gamemeca.com/mv.php?inflow=naver&gid=1784598",
-   "t": "2026-12-02T07:47:00+09:00",
-   "by": "gamemeca.com",
-   "tags": [
-    "게임"
-   ]
-  },
-  {
-   "title": "사이버 공격 수분 내 대응…AWS, 자율 보안 서비스 '컨티뉴엄' 강화",
-   "link": "https://zdnet.co.kr/view/?no=20261202074620",
-   "t": "2026-12-02T07:47:00+09:00",
-   "by": "zdnet.co.kr",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "케이뱅크, 국내 거주 외국인 대상 금융 서비스 개시",
-   "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669186",
-   "t": "2026-12-02T07:46:00+09:00",
-   "by": "kfenews.co.kr",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "스틸리언 연구원, '화이트햇 2026' 해킹방어대회 대학생부 1위…국방부...",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209885",
-   "t": "2026-12-02T07:46:00+09:00",
-   "by": "dailysecu.com",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "고임금 위기 맞은 독일 제조업, 인피니언이 제시한 로봇·AI 자동화 돌파...",
-   "link": "https://www.g-enews.com/view.php?ud=202612020736082582bd56fbc3c_1",
-   "t": "2026-12-02T07:46:00+09:00",
-   "by": "g-enews.com",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "[딜메이커] [국민성장 GP] 미래에셋-브레인 첫 베팅 LS전선…홍동희 300...",
-   "link": "https://dealsite.co.kr/articles/173835",
-   "t": "2026-12-02T07:46:00+09:00",
-   "by": "dealsite.co.kr",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "LG, 계열사 AX·인프라 사업으로 수익성 개선-KB證",
-   "link": "http://www.press9.kr/news/articleView.html?idxno=87397",
-   "t": "2026-12-02T07:44:00+09:00",
-   "by": "press9.kr",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "SKT, 내년 통신요금 인상 가능성…ARPU ↑-하나證",
-   "link": "http://www.press9.kr/news/articleView.html?idxno=87396",
-   "t": "2026-12-02T07:44:00+09:00",
-   "by": "press9.kr",
-   "tags": [
-    "AI·앱",
-    "통신·요금"
-   ]
-  },
-  {
-   "title": "세계 중앙은행들, 사이버 공격 마비 크게 우려",
-   "link": "https://www.fnnews.com/news/202612020738352602",
-   "t": "2026-12-02T07:44:00+09:00",
-   "by": "fnnews.com",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "제로데이 임박했나, 모든 암호가 풀릴 수도 있다: 슬로우레터 12월2일.",
-   "link": "https://slownews.kr/170538",
-   "t": "2026-12-02T07:42:00+09:00",
-   "by": "slownews.kr",
-   "tags": [
-    "AI·앱",
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "안랩, ' AI 플러스' 제품 첫 출시 ...'섹옵스'와 '엔드포인트' 2종",
-   "link": "https://zdnet.co.kr/view/?no=20261202074114",
-   "t": "2026-12-02T07:42:00+09:00",
-   "by": "zdnet.co.kr",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "AWS, 데이터 분석 엔진 '덕DB'로 전면 개편…속도 2배·비용 절반으로",
-   "link": "https://zdnet.co.kr/view/?no=20261202073509",
-   "t": "2026-12-02T07:36:00+09:00",
-   "by": "zdnet.co.kr",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "\"더 싼 요금제 쓰세요\"…이통3사, 최적요금제 안내 의무화",
-   "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102432",
-   "t": "2026-12-02T07:36:00+09:00",
-   "by": "newsian.co.kr",
-   "tags": [
-    "통신·요금"
-   ]
-  },
-  {
-   "title": "케이스티파이, 창립 15주년 전시…내년 디자인 어워드 신설",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=01718726645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "t": "2026-12-02T07:34:00+09:00",
-   "by": "edaily.co.kr",
-   "tags": [
-    "스마트폰"
-   ]
-  },
-  {
-   "title": "[KFT 모닝 브리프] 2026.12.02 — 오늘 꼭 알아야 할 국내외 경제뉴스",
-   "link": "https://www.fntimes.com/html/view.php?ud=202612020702511746141825007d_18",
-   "t": "2026-12-02T07:34:00+09:00",
-   "by": "fntimes.com",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "AI 에이전트 기반 금융거래 본격화...민관합동 AX 추진",
-   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719702",
-   "t": "2026-12-02T07:30:00+09:00",
-   "by": "digitaltoday.co.kr",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "[모빌리티핫이슈] 테슬라·스페이스X 합병 급물살…겨울철 전기차 성능...",
-   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719675",
-   "t": "2026-12-02T07:30:00+09:00",
-   "by": "digitaltoday.co.kr",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "[밤사이 세계는] \"앨리스 황, 중국 스파이라고 믿지 않았다\" 外",
-   "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304412",
-   "t": "2026-12-02T07:30:00+09:00",
-   "by": "financialpost.co.kr",
-   "tags": [
-    "AI·앱",
-    "통신·요금"
-   ]
-  },
-  {
-   "title": "[AI 모닝브리핑] 챗GPT 대화 15%는 인생 상담…‘내 편’ AI의 함정",
-   "link": "http://coinreaders.com/274998",
-   "t": "2026-12-02T07:30:00+09:00",
-   "by": "coinreaders.com",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "'플러스' 뗀 네이버 멤버십…쇼핑 넘어 생활 플랫폼으로",
-   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719666",
-   "t": "2026-12-02T07:30:00+09:00",
-   "by": "digitaltoday.co.kr",
-   "tags": [
-    "통신·요금"
-   ]
-  },
-  {
-   "title": "메모리 패키지도 기판 공급 부족…판가 인상 시작",
-   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719685",
-   "t": "2026-12-02T07:30:00+09:00",
-   "by": "digitaltoday.co.kr",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "기업 업무 이해하는 AI 에이전트 만든다…AWS, '컨텍스트' 정식 출시",
-   "link": "https://zdnet.co.kr/view/?no=20261202072651",
-   "t": "2026-12-02T07:28:00+09:00",
-   "by": "zdnet.co.kr",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "이준석 \" AI 에 '李 정책 어때' 물었더니 '답변 불가'? 중국 AI 로도 충분\"",
-   "link": "https://www.jibs.co.kr/news/articles/articlesDetail/68138?feed=na",
-   "t": "2026-12-02T07:28:00+09:00",
-   "by": "jibs.co.kr",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "삼성·SK, 美 매치법에 中공장 부담…CXMT·YMTC 추격은 제동[NW리포트]",
-   "link": "https://www.newsway.co.kr/news/view?ud=2026120115023202834",
-   "t": "2026-12-02T07:26:00+09:00",
-   "by": "newsway.co.kr",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "'주류 문화'된 서브컬처…지스타 불참 넥슨·넷마블·엔씨, 'AGF 2026' 총촐...",
-   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089598",
-   "t": "2026-12-02T07:20:00+09:00",
-   "by": "shinailbo.co.kr",
-   "tags": [
-    "게임",
-    "스마트폰"
-   ]
-  },
-  {
-   "title": "“들썩이는 로봇주, 지금이라도?”…전문가가 던진 경고는",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=01666246645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "t": "2026-12-02T07:20:00+09:00",
-   "by": "edaily.co.kr",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "마이크론, AI발 메모리 품귀 장기화 경고…2028년까지 공급 압박",
-   "link": "https://www.jemin.com/news/articleView.html?idxno=849254",
-   "t": "2026-12-02T07:16:00+09:00",
-   "by": "jemin.com",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "블룸 에너지 급등이 던진 신호… HD현대일렉트릭·효성중공업으로 번지...",
-   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510220",
-   "t": "2026-12-02T07:16:00+09:00",
-   "by": "pinpointnews.co.kr",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "[르포] AI 반도체부터 휴머노이드까지…AWS 리인벤트 현장 가보니",
-   "link": "https://zdnet.co.kr/view/?no=20261202070852",
-   "t": "2026-12-02T07:15:00+09:00",
-   "by": "zdnet.co.kr",
-   "tags": [
-    "IT 업계",
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "[AWS 리인벤트 2026] AI 에이전트가 고른 도구…AWS, 덕DB로 분석 엔진·...",
-   "link": "https://www.ddaily.co.kr/page/view/2026120202534945030",
-   "t": "2026-12-02T07:14:00+09:00",
-   "by": "ddaily.co.kr",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "아마존, 오픈웨이트 AI '에르고' 공개…17조 추가 자금조달",
-   "link": "https://www.mt.co.kr/world/2026/12/02/2026120206301826142",
-   "t": "2026-12-02T07:14:00+09:00",
-   "by": "mt.co.kr",
-   "tags": [
-    "AI·앱",
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "B tv 핫딜, 출시 1년만에 판매액 150억 달성",
-   "link": "https://www.sedaily.com/article/20121380?ref=naver",
-   "t": "2026-12-02T07:14:00+09:00",
-   "by": "sedaily.com",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "\" AI 믿어도 됩니다\" 美 실리콘밸리는 AI 비서 구매 콘트롤하는 카드 출시 ...",
-   "link": "https://view.asiae.co.kr/article/2026113016253488512",
-   "t": "2026-12-02T07:10:00+09:00",
-   "by": "view.asiae.co.kr",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "게임 빈자리 채운 신사업…네오위즈의 또 다른 성장축",
-   "link": "https://www.newsway.co.kr/news/view?ud=2026120110323184870",
-   "t": "2026-12-02T07:10:00+09:00",
-   "by": "newsway.co.kr",
-   "tags": [
-    "게임"
-   ]
-  },
-  {
-   "title": "[월드 프리즘] '트럼프 코인' 폭락에 1억달러 묶였다…가상자산 시장, '...",
-   "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102420",
-   "t": "2026-12-02T07:08:00+09:00",
-   "by": "newsian.co.kr",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "한화투자증권, KB증권과 토큰증권 협력 위한 업무협약 체결 外",
-   "link": "https://www.rcast.co.kr/news/articleView.html?idxno=32222",
-   "t": "2026-12-02T07:06:00+09:00",
-   "by": "rcast.co.kr",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "엔비디아, 정부 지분 인수설에 2.7%↑...美국채 10년물 금리 5% 재돌파 [...",
-   "link": "https://www.sedaily.com/article/20121544?ref=naver",
-   "t": "2026-12-02T07:05:00+09:00",
-   "by": "sedaily.com",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "[MUST KNOW5]엔비디아·메타·아마존 같은날 AI 신모델 및 제품 공개…월...",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=01607206645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "t": "2026-12-02T07:04:00+09:00",
-   "by": "edaily.co.kr",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "단일 레버리지 변동성 기여, 데이터로 입증…'개미 책임론'도",
-   "link": "https://www.dailian.co.kr/news/view/1722147/?sc=Naver",
-   "t": "2026-12-02T07:03:00+09:00",
-   "by": "dailian.co.kr",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "AI 인프라 가성비 경쟁…GPU 독주 체제 흔들리나",
-   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002310",
-   "t": "2026-12-02T07:02:00+09:00",
-   "by": "it.chosun.com",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "[더벨]마크앤컴퍼니, '혁신의숲 어워즈' 개최…협력사 7곳으로 확대",
-   "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612010923102480104317",
-   "t": "2026-12-02T07:02:00+09:00",
-   "by": "thebell.co.kr",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "\"대체조제 사후통보 확인율 0.37%, 예산ㆍ정책 우선순위 탓 고도화 지연...",
-   "link": "http://www.newsmp.com/news/articleView.html?idxno=259644",
-   "t": "2026-12-02T07:02:00+09:00",
-   "by": "newsmp.com",
-   "tags": [
-    "통신·요금"
-   ]
-  },
-  {
-   "title": "금융권 연쇄 해킹 에 '비상'… 금감원, 긴급점검반 가동·보안인력 확충",
-   "link": "https://www.newscj.com/news/articleView.html?idxno=3453928",
-   "t": "2026-12-02T07:02:00+09:00",
-   "by": "newscj.com",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "[BS모닝] “ 반도체 가 금리 끌어올린다”…모건스탠리, 한은 최종금리 3...",
-   "link": "http://www.segyebiz.com/newsView/20261201519891?OutUrl=naver",
-   "t": "2026-12-02T07:02:00+09:00",
-   "by": "segyebiz.com",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "'2.6% 굴욕' 씻는다…LG화학, 양극재 빼고 반도체 ·로봇에 사활",
-   "link": "https://www.newstopkorea.com/ko-kr/articles/49350",
-   "t": "2026-12-02T07:02:00+09:00",
-   "by": "newstopkorea.com",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "[휴머노이드와 손/②]폴더블폰 기술 꺼낸 삼성…부품사도 '손' 개발",
-   "link": "https://www.businessplus.kr/news/articleView.html?idxno=120794",
-   "t": "2026-12-02T07:00:00+09:00",
-   "by": "businessplus.kr",
-   "tags": [
-    "스마트폰"
-   ]
-  },
-  {
-   "title": "[GAM]차세대 웨어러블 패권 경쟁① 메타 독주 막아설 글로벌 기업들의 ...",
-   "link": "https://www.newspim.com/news/view/20261201001126",
-   "t": "2026-12-02T07:00:00+09:00",
-   "by": "newspim.com",
-   "tags": [
-    "AI·앱",
-    "IT 업계",
-    "스마트폰"
-   ]
-  },
-  {
-   "title": "하나은행, 지드래곤 디자인 참여 '나라사랑카드' 출시 앞두고 사전 이벤...",
-   "link": "https://www.public25.com/news/articleView.html?idxno=59446",
-   "t": "2026-12-02T07:00:00+09:00",
-   "by": "public25.com",
-   "tags": [
-    "노트북·태블릿"
-   ]
-  },
-  {
-   "title": "[겨울엔 이거지] 김장은 줄어도 쓰임새는 늘었다…김치냉장고의 변신",
-   "link": "https://www.dailian.co.kr/news/view/1721929/?sc=Naver",
-   "t": "2026-12-02T07:00:00+09:00",
-   "by": "dailian.co.kr",
-   "tags": [
-    "가전"
-   ]
-  },
-  {
-   "title": "[취약점 쇼크②] '사후 패치'만으론 역부족…보안 전략 재편 시급",
-   "link": "https://www.itdaily.kr/news/articleView.html?idxno=243324",
-   "t": "2026-12-02T07:00:00+09:00",
-   "by": "itdaily.kr",
-   "tags": [
-    "AI·앱",
-    "보안·개인정보",
-    "통신·요금"
-   ]
-  },
-  {
-   "title": "[Who Is ?] 정현석 롯데쇼핑 백화점부문 대표이사 부사장",
-   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=451779",
-   "t": "2026-12-02T07:00:00+09:00",
-   "by": "businesspost.co.kr",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "[Who Is ?] 이정헌 넥슨 대표이사",
-   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453077",
-   "t": "2026-12-02T07:00:00+09:00",
-   "by": "businesspost.co.kr",
-   "tags": [
-    "AI·앱",
-    "IT 업계",
-    "게임"
-   ]
-  },
-  {
-   "title": "[전문인칼럼] 대전 BIPV, 에너지 AI 실증무대로",
-   "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2317850",
-   "t": "2026-12-02T07:00:00+09:00",
-   "by": "daejonilbo.com",
-   "tags": [
-    "통신·요금"
-   ]
-  },
-  {
-   "title": "저축은행 개인정보 유출 13만건 넘어…전산망 공동 방어 필요성 커져",
-   "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430957",
-   "t": "2026-12-02T07:00:00+09:00",
-   "by": "daily.hankooki.com",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "[12월1일] AI가 불러온 암호 해독 공포…예상보다 빨리 찾아온 위협",
-   "link": "https://www.aitimes.com/news/articleView.html?idxno=217975",
-   "t": "2026-12-02T07:00:00+09:00",
-   "by": "aitimes.com",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "4분기 LCD 패널값 인상 압력...TV업계 수익성 방어 시험대",
-   "link": "https://www.fnnews.com/news/202611301243432741",
-   "t": "2026-12-02T07:00:00+09:00",
-   "by": "fnnews.com",
-   "tags": [
-    "IT 업계",
-    "PC·부품"
-   ]
-  },
-  {
-   "title": "AI 데이터센터 확산에 전력시장 재편…효성중공업·LS ELECTRIC에 기회 열...",
-   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510215",
-   "t": "2026-12-02T07:00:00+09:00",
-   "by": "pinpointnews.co.kr",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "[THE Biz&CEO] 구형 반도체 의 재발견… 조기석 DB하이텍 사장의 역발상",
-   "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732454",
-   "t": "2026-12-02T07:00:00+09:00",
-   "by": "the-biz.co.kr",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "[비바100] ‘10년 뒤 귀해질 인재 딱 둘’⋯ 베테랑 대표가 꼽은 의외의...",
-   "link": "https://www.viva100.com/article/20261129500621",
-   "t": "2026-12-02T06:58:00+09:00",
-   "by": "viva100.com",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "[바이오유럽] 킨벨라 “바이오 기술로 건강식품 차별화…K-뷰티 이어 K-...",
-   "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336012",
-   "t": "2026-12-02T06:50:00+09:00",
-   "by": "yakup.com",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "KT, 통신 이용방식 바꾼다…\"이제는 고객에게 맞출 때\"",
-   "link": "https://www.ziksir.com/news/articleView.html?idxno=155413",
-   "t": "2026-12-02T06:50:00+09:00",
-   "by": "ziksir.com",
-   "tags": [
-    "AI·앱",
-    "통신·요금"
-   ]
-  },
-  {
-   "title": "[AWS 리인벤트 2026] 'GPT-6 사이버', 향후 베드록에 '동시 출시 ' 예고…...",
-   "link": "https://www.ddaily.co.kr/page/view/2026120204435168586",
-   "t": "2026-12-02T06:47:00+09:00",
-   "by": "ddaily.co.kr",
-   "tags": [
-    "AI·앱",
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "맷 가먼 CEO \"에이전트는 새 슈퍼 유저\"…GPU 200만개 더 들인다 [AWS 리인...",
-   "link": "https://www.ddaily.co.kr/page/view/2026120202310992834",
-   "t": "2026-12-02T06:43:00+09:00",
-   "by": "ddaily.co.kr",
-   "tags": [
-    "AI·앱",
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "[AWS 리인벤트 2026] 맷 가먼 \"1년전 보안 도구론 부족\"…'컨티뉴엄'으로...",
-   "link": "https://www.ddaily.co.kr/page/view/2026120205012730696",
-   "t": "2026-12-02T06:43:00+09:00",
-   "by": "ddaily.co.kr",
-   "tags": [
-    "AI·앱",
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "샘 올트먼, AI 다음 무대로 '과학 발견' 꼽았다…\"내년 더 가속\" [AWS 리인...",
-   "link": "https://www.ddaily.co.kr/page/view/2026120204320826139",
-   "t": "2026-12-02T06:43:00+09:00",
-   "by": "ddaily.co.kr",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "[ AI 프리즘] \"비싼 만큼 제값 한다\" 엔비디아 vs \"핵심 기둥이 될 것\" 아...",
-   "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195570",
-   "t": "2026-12-02T06:40:00+09:00",
-   "by": "wikileaks-kr.org",
-   "tags": [
-    "AI·앱",
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "젠슨 황 엔비디아 CEO, 미국 의회 출석… 반도체 수출과 중국 스파이 혐...",
-   "link": "https://www.voakorea.com/a/8230065.html",
-   "t": "2026-12-02T06:38:00+09:00",
-   "by": "voakorea.com",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "젠슨 황 또 엄호 나선 트럼프 “진실해 보여…시장도 내가 옳았다고 해...",
-   "link": "https://www.chosun.com/international/international_general/2026/12/02/LVAFK5MKFRBTZO4YQODOJ3MILA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-   "t": "2026-12-02T06:37:00+09:00",
-   "by": "chosun.com",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "AWS, 프런티어 AI 모델 ‘에르고’ 공개…오픈웨이트 승부수",
-   "link": "https://byline.network/?p=9004111222630007",
-   "t": "2026-12-02T06:34:00+09:00",
-   "by": "byline.network",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "\"추세 반등 시작?\"…삼전닉스 4일 연속 상승에 투심 '꿈틀' [분석+]",
-   "link": "https://www.hankyung.com/article/2026120123066",
-   "t": "2026-12-02T06:31:00+09:00",
-   "by": "hankyung.com",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "12월 2일 자 시사상식 퀴즈",
-   "link": "https://www.imaeil.com/page/view/2026113019123887310",
-   "t": "2026-12-02T06:31:00+09:00",
-   "by": "imaeil.com",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "TSMC 2나노 공급난…삼성, 빅테크 수주 시험대",
-   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002314",
-   "t": "2026-12-02T06:30:00+09:00",
-   "by": "it.chosun.com",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "[정해균의 Zoom-人] 정책 설계 무대 오른 기업인들…금융·산업·규제 개...",
-   "link": "https://www.newsinside.kr/news/articleView.html?idxno=5061563",
-   "t": "2026-12-02T06:30:00+09:00",
-   "by": "newsinside.kr",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "[외신 헤드라인] 엔비디아, 차세대 AI모델 공개…中 오픈웨이트 견제",
-   "link": "https://biz.sbs.co.kr/article_hub/20000350182?division=NAVER",
-   "t": "2026-12-02T06:27:00+09:00",
-   "by": "biz.sbs.co.kr",
-   "tags": [
-    "AI·앱",
-    "IT 업계",
-    "스마트폰"
-   ]
-  },
-  {
-   "title": "넥슨 〈템빨〉 구글 1위 질주 속 〈리니지M〉 앱스토어 정상 탈환",
-   "link": "https://www.globale.co.kr/news/articleView.html?idxno=41972",
-   "t": "2026-12-02T06:26:00+09:00",
-   "by": "globale.co.kr",
-   "tags": [
-    "게임"
-   ]
-  },
-  {
-   "title": "트럼프 \"젠슨 황 '불륜 상대 中스파이인 줄 몰랐다' 해명 진실해 보여\"",
-   "link": "https://www.ajunews.com/view/20261202061622607",
-   "t": "2026-12-02T06:24:00+09:00",
-   "by": "ajunews.com",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "[종심제 저가경쟁 비상](1) 묻지마式 저가 경쟁…멍드는 종합심사낙찰제",
-   "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612011432384110490",
-   "t": "2026-12-02T06:22:00+09:00",
-   "by": "dnews.co.kr",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "SK에코, 엔지니어링 다시 품었다… 반도체 ㆍAI 인프라 강화 ‘초강수’",
-   "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612011000137620381",
-   "t": "2026-12-02T06:22:00+09:00",
-   "by": "dnews.co.kr",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "[미중 AI 전쟁 2.0] ⑤ AI 경쟁의 새 전선 '통제력 확보'",
-   "link": "https://www.newspim.com/news/view/20261201001093",
-   "t": "2026-12-02T06:19:00+09:00",
-   "by": "newspim.com",
-   "tags": [
-    "AI·앱",
-    "보안·개인정보",
-    "통신·요금"
-   ]
-  },
-  {
-   "title": "20년 만에 고객 바꾸는 AWS…\" AI 에이전트가 새 슈퍼유저\"",
-   "link": "https://www.hankyung.com/article/202612023163i",
-   "t": "2026-12-02T06:17:00+09:00",
-   "by": "hankyung.com",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "60여 종 신작 정보 공개, PC 게이밍 쇼 4일 개최된다",
-   "link": "https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1784593",
-   "t": "2026-12-02T06:16:00+09:00",
-   "by": "gamemeca.com",
-   "tags": [
-    "게임"
-   ]
-  },
-  {
-   "title": "﻿전력을 예약한 사업의 책임…한국형 AIDC 그리드코드의 조건 [박지민...",
-   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002303",
-   "t": "2026-12-02T06:16:00+09:00",
-   "by": "it.chosun.com",
-   "tags": [
-    "통신·요금"
-   ]
-  },
-  {
-   "title": "日 NGK 인슐레이터즈, AI 반도체 장비 부품 증산 능력 70% 확대",
-   "link": "https://www.g-enews.com/view.php?ud=2026120123493635330c8c1c064d_1",
-   "t": "2026-12-02T06:16:00+09:00",
-   "by": "g-enews.com",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "마법소녀재판 제작진 신작 ‘마법소녀의 인습촌’ 4월 출시",
-   "link": "https://www.gamemeca.com/mv.php?inflow=naver&gid=1784596",
-   "t": "2026-12-02T06:13:00+09:00",
-   "by": "gamemeca.com",
-   "tags": [
-    "게임"
-   ]
-  },
-  {
-   "title": "[AWS 리인벤트 2026] 빅테크가 다시 판짜는 이유 \"어서옵쇼! 에이전트님...",
-   "link": "https://www.econovill.com/news/articleView.html?idxno=759174",
-   "t": "2026-12-02T06:12:00+09:00",
-   "by": "econovill.com",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "두산, CCL 호실적 발판 삼아 반도체 패키징 소재 'DAF' 공략",
-   "link": "https://www.newstopkorea.com/ko-kr/articles/49423",
-   "t": "2026-12-02T06:12:00+09:00",
-   "by": "newstopkorea.com",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "\"어? 이미 되는 건데\"… 출시 앞둔 '모두의 AI ', 승부수는?",
-   "link": "https://www.news1.kr/it-science/internet-platform/6372548",
-   "t": "2026-12-02T06:11:00+09:00",
-   "by": "news1.kr",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "오픈AI 올 현금지출 60조원…연초예상 대비 80%↑",
-   "link": "https://www.dt.co.kr/article/12098395?ref=naver",
-   "t": "2026-12-02T06:11:00+09:00",
-   "by": "dt.co.kr",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "다시 불거진 '25% 관세' 위협…민관 공동 대응",
-   "link": "http://www.yonhapnewstv.co.kr/news/MYH202612020610261bg",
-   "t": "2026-12-02T06:11:00+09:00",
-   "by": "yonhapnewstv.co.kr",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "입주 코앞인데 잔금 막막…5000만원 이상 ‘마피’ 매물 두 배 늘었다[집...",
-   "link": "https://www.sedaily.com/article/20121460?ref=naver",
-   "t": "2026-12-02T06:11:00+09:00",
-   "by": "sedaily.com",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "아이폰 결제 선택권 넓어지나…롯데카드도 애플페이 준비",
-   "link": "https://www.sedaily.com/article/20121422?ref=naver",
-   "t": "2026-12-02T06:10:00+09:00",
-   "by": "sedaily.com",
-   "tags": [
-    "IT 업계",
-    "스마트폰"
-   ]
-  },
-  {
-   "title": "[기획] 모두의 AI , 이용 실적 따라 GPU 차등 배분",
-   "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669168",
-   "t": "2026-12-02T06:10:00+09:00",
-   "by": "kfenews.co.kr",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "\"한국은 나중에\" 컴투스·스마게, 일본 IP 신작 들고 해외 선공···왜?",
-   "link": "https://www.globale.co.kr/news/articleView.html?idxno=41971",
-   "t": "2026-12-02T06:10:00+09:00",
-   "by": "globale.co.kr",
-   "tags": [
-    "게임"
-   ]
-  },
-  {
-   "title": "아이폰 결제 선택권 넓어지나…금융권 애플페이 도입 ‘고심’",
-   "link": "https://www.sedaily.com/article/20121422?ref=naver",
-   "t": "2026-12-02T06:10:00+09:00",
-   "by": "sedaily.com",
-   "tags": [
-    "스마트폰",
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "밀수 엔비디아 칩 적발 후 美 ‘3중 봉쇄’ 가동… 中 AI 업계 ‘연산력...",
-   "link": "https://www.g-enews.com/view.php?ud=2026120123401178270c8c1c064d_1",
-   "t": "2026-12-02T06:06:00+09:00",
-   "by": "g-enews.com",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "日 이비덴, 엔비디아용 기판 증산…‘새 병목서 기회 선점’",
-   "link": "https://www.sedaily.com/article/20121488?ref=naver",
-   "t": "2026-12-02T06:06:00+09:00",
-   "by": "sedaily.com",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "최초로 일본이 무대, 레이튼 교수 신작 '카구야 공주' 공개",
-   "link": "https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1784589",
-   "t": "2026-12-02T06:05:00+09:00",
-   "by": "gamemeca.com",
-   "tags": [
-    "게임"
-   ]
-  },
-  {
-   "title": "NH투자증권·한화생명… 금융권, 잇단 고객 정보 유출",
-   "link": "https://www.segye.com/newsView/20261201519703?OutUrl=naver",
-   "t": "2026-12-02T06:05:00+09:00",
-   "by": "segye.com",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "“美 못 가는 中 물량 쏟아지나”… ‘과잉생산 관세’에 K석화 유탄 걱...",
-   "link": "https://www.kmib.co.kr/article/20261201501506",
-   "t": "2026-12-02T06:04:00+09:00",
-   "by": "kmib.co.kr",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "데이터 덜 쓰면 포인트로 혜택 돌려준다",
-   "link": "https://www.segye.com/newsView/20261201516503?OutUrl=naver",
-   "t": "2026-12-02T06:03:00+09:00",
-   "by": "segye.com",
-   "tags": [
-    "통신·요금"
-   ]
-  },
-  {
-   "title": "콘서트서도 안 끊기는 5G…SA 시대 '통신 패스트트랙'은 먼 일?",
-   "link": "https://www.news1.kr/it-science/cc-newmedia/6370732",
-   "t": "2026-12-02T06:03:00+09:00",
-   "by": "news1.kr",
-   "tags": [
-    "통신·요금"
-   ]
-  },
-  {
-   "title": "한은 예금토큰 실거래 내년으로 밀릴 듯…은행권 해킹 여파",
-   "link": "https://www.yna.co.kr/view/AKR20261201183000002?input=1195m",
-   "t": "2026-12-02T06:03:00+09:00",
-   "by": "yna.co.kr",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "대구 찾은 李대통령 “TK 신공항 현실적 대안 만들어보겠다”",
-   "link": "https://www.segye.com/newsView/20261201519753?OutUrl=naver",
-   "t": "2026-12-02T06:02:00+09:00",
-   "by": "segye.com",
-   "tags": [
-    "AI·앱"
    ]
   }
  ]

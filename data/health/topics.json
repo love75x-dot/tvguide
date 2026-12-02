@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-02T10:10:42.018523+09:00",
+ "updated": "2026-12-02T11:10:57.134647+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 45,
+   "count": 44,
    "angles": [
     "에 좋은",
     "부작용"
@@ -45,49 +45,71 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 22,
+   "count": 26,
    "angles": [
+    "에 좋은",
+    "부작용",
     "효능"
    ],
    "items": [
     {
-     "title": "코로나· 독감 동시 감염, 어린이가 더 많았다",
-     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550379",
-     "t": "2026-12-02T05:46:00+09:00",
-     "by": "kpanews.co.kr"
+     "title": "독감 접종비 비교부터 무료 대상까지 심평원서 한눈에 확인",
+     "link": "https://www.pharmnews.com/news/articleView.html?idxno=308535",
+     "t": "2026-12-02T11:10:00+09:00",
+     "by": "pharmnews.com"
     },
     {
-     "title": "‘콜록콜록’ 독감 이어 RSV 기승…입원 환자 3주 새 2.3배",
-     "link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/01/KFU7ALIJCNHWTIOPH4WOHQC3VU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-01T20:27:00+09:00",
-     "by": "biz.chosun.com"
+     "title": "일찍 찾아온 독감 , RSV까지 겹쳤다…겨울철 호흡기 감염병 '주의' [119 시...",
+     "link": "https://www.dailian.co.kr/news/view/1722384/?sc=Naver",
+     "t": "2026-12-02T10:58:00+09:00",
+     "by": "dailian.co.kr"
     },
     {
-     "title": "감기· 독감 유행철…한의학이 보는 겨울철 건강 관리",
-     "link": "http://www.bokuennews.com/news/article.html?no=288026",
-     "t": "2026-12-01T16:26:00+09:00",
-     "by": "bokuennews.com"
+     "title": "겨울철 독감 유행세 확산…심평원서 의료기관별 예방접종 비용 한눈에 ...",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=305285",
+     "t": "2026-12-02T10:38:00+09:00",
+     "by": "widedaily.com"
     },
     {
-     "title": "겨울철 독감 증가세…진주시, 감염병 확산 막는다",
-     "link": "https://www.newsgn.com/news/articleView.html?idxno=589286",
-     "t": "2026-12-01T15:52:00+09:00",
-     "by": "newsgn.com"
+     "title": "심평원, 비급여 독감 예방접종 기관·지역별 비용 공개",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145025",
+     "t": "2026-12-02T10:34:00+09:00",
+     "by": "medisobizanews.com"
     },
     {
-     "title": "진주시, 겨울철 독감 ·노로바이러스 확산 방지 총력",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089850",
-     "t": "2026-12-01T14:14:00+09:00",
-     "by": "shinailbo.co.kr"
+     "title": "\"독감 예방접종 어디가 제일 쌀까\"…심평원 누리집에서 '확인'",
+     "link": "https://www.newspim.com/news/view/20261202000462",
+     "t": "2026-12-02T10:27:00+09:00",
+     "by": "newspim.com"
     }
    ]
   },
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 17,
-   "angles": [],
+   "count": 20,
+   "angles": [
+    "부작용"
+   ],
    "items": [
+    {
+     "title": "위장관암 당뇨 환자, 비만할 때보다 저체중일 때 사망 위험 UP",
+     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60234",
+     "t": "2026-12-02T10:50:00+09:00",
+     "by": "koreahealthlog.com"
+    },
+    {
+     "title": "\"저체중 2형 당뇨 환자, 비만보다 위장관암 사망 위험 커\"",
+     "link": "https://www.jasm.co.kr/news/view/327158/?sc=Naver",
+     "t": "2026-12-02T10:26:00+09:00",
+     "by": "jasm.co.kr"
+    },
+    {
+     "title": "\"2형 당뇨 환자, 저체중이면 비만보다 위장관암 사망 위험 커\"",
+     "link": "https://www.yna.co.kr/view/AKR20261202066000530?input=1195m",
+     "t": "2026-12-02T10:16:00+09:00",
+     "by": "yna.co.kr"
+    },
     {
      "title": "정상 수치인데 '당뇨 합병증' 진단? 의료진 부실 검사, 피해는 환자 몫",
      "link": "https://www.edaily.co.kr/News/Read?newsId=01095526645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
@@ -99,24 +121,6 @@
      "link": "http://www.segyebiz.com/newsView/20261201507586?OutUrl=naver",
      "t": "2026-12-01T22:58:00+09:00",
      "by": "segyebiz.com"
-    },
-    {
-     "title": "고지혈증·당뇨·고혈압 겹쳤을 때... 약사가 알려주는 1·2·3순위 영양...",
-     "link": "https://www.insight.co.kr/news/584350",
-     "t": "2026-12-01T19:04:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "당뇨 앓고 있다면 안과 검진으로 눈 건강 관리 해야",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=97120",
-     "t": "2026-12-01T14:36:00+09:00",
-     "by": "eroun.net"
-    },
-    {
-     "title": "카카오헬스케어·HK이노엔, '덱스콤 G7' 확산...\"당뇨 급여 정조준\"",
-     "link": "http://www.metroseoul.co.kr/article/20261201500304",
-     "t": "2026-12-01T14:14:00+09:00",
-     "by": "metroseoul.co.kr"
     }
    ]
   },
@@ -202,14 +206,62 @@
    ]
   },
   {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 13,
+   "angles": [
+    "부작용",
+    "에 좋은",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "서귀포시, 고혈압·당뇨병등록교육센터 민간위탁 수탁기관 선정",
+     "link": "https://www.jejudomin.co.kr/news/articleView.html?idxno=402982",
+     "t": "2026-12-02T11:08:00+09:00",
+     "by": "jejudomin.co.kr"
+    },
+    {
+     "title": "서귀포시 고혈압.당뇨병등록교육센터 수탁기관에 제주대 산학협력단 선...",
+     "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603114",
+     "t": "2026-12-02T10:54:00+09:00",
+     "by": "headlinejeju.co.kr"
+    },
+    {
+     "title": "건강검진서 고혈압 의심돼도 병원 진료 22.7%…AI가 사후관리 돕는다",
+     "link": "https://www.donga.com/news/Health/article/all/20261202/135127886/2",
+     "t": "2026-12-02T10:44:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "[건강포커스] \"임신 중 고혈압 겪은 여성, 이후 주요 심혈관 사건 위험...",
+     "link": "https://www.yna.co.kr/view/AKR20261201195400009?input=1195m",
+     "t": "2026-12-02T10:36:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "임신 중 고혈압, 출산 후 심혈관 질환 위험 높여",
+     "link": "https://www.dongascience.com/news/view/81162",
+     "t": "2026-12-02T04:00:00+09:00",
+     "by": "dongascience.com"
+    }
+   ]
+  },
+  {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 10,
+   "count": 11,
    "angles": [
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "\"누런 콧물 줄줄\"… 감기 인줄 알았는데 '이 질환'",
+     "link": "https://www.newsis.com/view/NISX20261202_0003891701",
+     "t": "2026-12-02T10:48:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "[오늘의 날씨] “ 감기 조심하세요”… 20도 안팎 일교차에 전국 곳곳 비",
      "link": "https://www.sedaily.com/article/20121514?ref=naver",
@@ -233,12 +285,47 @@
      "link": "http://www.bokuennews.com/news/article.html?no=288026",
      "t": "2026-12-01T16:26:00+09:00",
      "by": "bokuennews.com"
+    }
+   ]
+  },
+  {
+   "name": "유방암",
+   "kind": "질환·증상",
+   "count": 10,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "길리어드 ADC '트로델비', 전이성 삼중음성 유방암 1차 치료 허가",
+     "link": "https://www.pharmnews.com/news/articleView.html?idxno=308529",
+     "t": "2026-12-02T10:38:00+09:00",
+     "by": "pharmnews.com"
     },
     {
-     "title": "감기 아니다… 아직 한겨울도 아닌데 3주 만에 환자 52.4% 급증한 '이 질...",
-     "link": "https://www.wikitree.co.kr/articles/1179394",
-     "t": "2026-12-01T15:42:00+09:00",
-     "by": "wikitree.co.kr"
+     "title": "트로델비, 전이성 삼중음성 유방암 1차 적응증 확대",
+     "link": "http://www.whosaeng.com/175818",
+     "t": "2026-12-02T09:40:00+09:00",
+     "by": "whosaeng.com"
+    },
+    {
+     "title": "트로델비, 전이성 삼중음성 유방암 1차 치료로 적응증 확대",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=243155",
+     "t": "2026-12-02T09:40:00+09:00",
+     "by": "rapportian.com"
+    },
+    {
+     "title": "트로델비, 전이성 삼중음성 유방암 1차 치료 적응증 확대",
+     "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70758",
+     "t": "2026-12-02T09:26:00+09:00",
+     "by": "medicopharma.co.kr"
+    },
+    {
+     "title": "야간근무, 유방암 발생 위험 높이지 않아…네덜란드 간호사 5만5000명 분...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628606",
+     "t": "2026-12-01T16:16:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -281,89 +368,6 @@
    ]
   },
   {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [
-    "부작용",
-    "에 좋은",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "임신 중 고혈압, 출산 후 심혈관 질환 위험 높여",
-     "link": "https://www.dongascience.com/news/view/81162",
-     "t": "2026-12-02T04:00:00+09:00",
-     "by": "dongascience.com"
-    },
-    {
-     "title": "고지혈증·당뇨·고혈압 겹쳤을 때... 약사가 알려주는 1·2·3순위 영양...",
-     "link": "https://www.insight.co.kr/news/584350",
-     "t": "2026-12-01T19:04:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "선천성 심장질환 위험 높이는 \"고혈압\"",
-     "link": "http://www.whosaeng.com/175801",
-     "t": "2026-12-01T15:24:00+09:00",
-     "by": "whosaeng.com"
-    },
-    {
-     "title": "병원선 정상, 집에선 고혈압?… ‘가면고혈압’ 주의하세요",
-     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/01/20261201500118?wlog_tag3=naver",
-     "t": "2026-12-01T11:47:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "\"아침 거르거나 빨리 먹으면 고혈압 위험↑\"…日 성인 8만 6천여 명 분석...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70773",
-     "t": "2026-12-01T11:00:00+09:00",
-     "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "유방암",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "트로델비, 전이성 삼중음성 유방암 1차 적응증 확대",
-     "link": "http://www.whosaeng.com/175818",
-     "t": "2026-12-02T09:40:00+09:00",
-     "by": "whosaeng.com"
-    },
-    {
-     "title": "트로델비, 전이성 삼중음성 유방암 1차 치료로 적응증 확대",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=243155",
-     "t": "2026-12-02T09:40:00+09:00",
-     "by": "rapportian.com"
-    },
-    {
-     "title": "트로델비, 전이성 삼중음성 유방암 1차 치료 적응증 확대",
-     "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70758",
-     "t": "2026-12-02T09:26:00+09:00",
-     "by": "medicopharma.co.kr"
-    },
-    {
-     "title": "야간근무, 유방암 발생 위험 높이지 않아…네덜란드 간호사 5만5000명 분...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628606",
-     "t": "2026-12-01T16:16:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "유방암 검진받았다면 ‘이것’도 확인하세요⋯숨은 심장병 찾는 단서",
-     "link": "https://kormedi.com/?p=2916209",
-     "t": "2026-12-01T13:03:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
    "name": "다이어트",
    "kind": "운동·생활",
    "count": 8,
@@ -400,6 +404,44 @@
      "link": "https://www.donga.com/news/Health/article/all/20261130/135113914/2",
      "t": "2026-11-30T13:48:00+09:00",
      "by": "donga.com"
+    }
+   ]
+  },
+  {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 7,
+   "angles": [],
+   "items": [
+    {
+     "title": "청호나이스, 수면 위생 관리 강화…‘알러지 케어’ 매트리스 출시",
+     "link": "https://www.sedaily.com/article/20121669?ref=naver",
+     "t": "2026-12-02T10:20:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "인간은 왜 다른 영장류보다 적게 잘까…수면의 진화적 비밀",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628820",
+     "t": "2026-12-02T09:14:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "미적 감각 부족한 것은 수면 부족 탓?... \"일상의 즐거움에도 부정 영향...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70800",
+     "t": "2026-12-02T09:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "50대 이후부터 “수면의 질 높아야, 경제력도 높다”",
+     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612011528001&code=14",
+     "t": "2026-12-01T15:29:00+09:00",
+     "by": "lady.khan.co.kr"
+    },
+    {
+     "title": "프로젝트슬립, 겨울철 피부 관리와 수면 환경 점검 제안",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122022",
+     "t": "2026-12-01T09:32:00+09:00",
+     "by": "bbsi.co.kr"
     }
    ]
   },
@@ -481,44 +523,6 @@
      "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72322",
      "t": "2026-11-30T11:00:00+09:00",
      "by": "youngnong.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 6,
-   "angles": [],
-   "items": [
-    {
-     "title": "인간은 왜 다른 영장류보다 적게 잘까…수면의 진화적 비밀",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628820",
-     "t": "2026-12-02T09:14:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "미적 감각 부족한 것은 수면 부족 탓?... \"일상의 즐거움에도 부정 영향...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70800",
-     "t": "2026-12-02T09:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "50대 이후부터 “수면의 질 높아야, 경제력도 높다”",
-     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612011528001&code=14",
-     "t": "2026-12-01T15:29:00+09:00",
-     "by": "lady.khan.co.kr"
-    },
-    {
-     "title": "프로젝트슬립, 겨울철 피부 관리와 수면 환경 점검 제안",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122022",
-     "t": "2026-12-01T09:32:00+09:00",
-     "by": "bbsi.co.kr"
-    },
-    {
-     "title": "[AI 헬스·취미] 회식·야식에 수면 리듬 흔들리는 12월…‘딱 1가지’만",
-     "link": "http://coinreaders.com/274577",
-     "t": "2026-11-30T21:28:00+09:00",
-     "by": "coinreaders.com"
     }
    ]
   },
@@ -682,36 +686,75 @@
    ]
   },
   {
-   "name": "지방간",
+   "name": "혈압",
    "kind": "질환·증상",
-   "count": 4,
+   "count": 5,
    "angles": [
+    "에 좋은",
     "부작용"
    ],
    "items": [
     {
-     "title": "지방간 없애려면 지방을 더 먹어라?…美 연구 진의 뜻밖의 연구 결과",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60171",
-     "t": "2026-12-02T10:00:00+09:00",
-     "by": "weekly.chosun.com"
+     "title": "고 혈압 치료제 '테라조신', 폐섬유증 치료 가능성 확인",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628823",
+     "t": "2026-12-02T09:14:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "송년회 술잔에 간도 지친다…지방간 방치하면 간암까지",
-     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550352",
-     "t": "2026-12-02T05:52:00+09:00",
-     "by": "kpanews.co.kr"
+     "title": "문근영, 기립성 저 혈압 으로 쓰러져 이마 부상…일어날 때 ‘이 증상’ ...",
+     "link": "https://www.donga.com/news/Health/article/all/20261201/135121237/2",
+     "t": "2026-12-02T07:11:00+09:00",
+     "by": "donga.com"
     },
     {
-     "title": "과당에 망가지는 몸, 커피가 살려낼까?... \"당뇨병·지방간 위험 낮춰\"",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70721",
-     "t": "2026-11-30T14:00:00+09:00",
-     "by": "hidoc.co.kr"
+     "title": "문근영 쓰러져 이마 부상…‘기립성 저 혈압 ’ 대처 어떻게? [건강팩트체...",
+     "link": "https://www.donga.com/news/Health/article/all/20261201/135121237/2",
+     "t": "2026-12-02T07:11:00+09:00",
+     "by": "donga.com"
     },
     {
-     "title": "지방간 환자가 술까지?…\"심방세동 위험 확 뛴다\"",
-     "link": "https://www.newsis.com/view/NISX20261127_0003886418",
-     "t": "2026-11-29T11:01:00+09:00",
-     "by": "newsis.com"
+     "title": "만성질환 예방, 정기검진으로 혈압과 혈당 의 작은 변화부터 관리 해야",
+     "link": "https://www.livesnews.com/news/article.html?no=66538",
+     "t": "2026-12-01T12:08:00+09:00",
+     "by": "livesnews.com"
+    },
+    {
+     "title": "KGC, 겨울철 기온 급락에 따른 혈압 상승 위험 짚어…홍삼 혈행 연구 2건...",
+     "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33526",
+     "t": "2026-11-30T12:26:00+09:00",
+     "by": "fieldnews.kr"
+    }
+   ]
+  },
+  {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "국제학술지가 검증한 유산균 기술력 알린다…메디톡스, '락티플랜' 체험...",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96243",
+     "t": "2026-12-02T10:42:00+09:00",
+     "by": "thefairnews.co.kr"
+    },
+    {
+     "title": "쎌바이오텍, 병원 전용 유산균 ‘듀오락 아이비에스’ 온라인 출시",
+     "link": "https://zdnet.co.kr/view/?no=20261201115000",
+     "t": "2026-12-01T11:50:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "비타민마을 모노밀, 크리스찬한센 세계 특허 유산균 적용 '덴마크 프리...",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=401549",
+     "t": "2026-11-30T11:02:00+09:00",
+     "by": "fntoday.co.kr"
+    },
+    {
+     "title": "유한양행 공식몰 버들장터, 블랙프라이데이 할인…10월 '유산균' 관심도...",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=202611291249425730d0a8833aad_23",
+     "t": "2026-11-29T12:54:00+09:00",
+     "by": "thebigdata.co.kr"
     }
    ]
   },
@@ -751,37 +794,96 @@
    ]
   },
   {
-   "name": "혈압",
+   "name": "탈모",
    "kind": "질환·증상",
    "count": 4,
    "angles": [
     "에 좋은",
+    "효능",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "﻿탈모 진료 환자 3명 중 1명은 2030…초기 증상 놓치지 말아야",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628922",
+     "t": "2026-12-02T10:24:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "“다들 잘못 알고 있다”…의사가 말하는 탈모 예방 하는 데 가장 중요한...",
+     "link": "https://kormedi.com/?p=2916484",
+     "t": "2026-12-02T07:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "메디톡스, '보툴리눔 톡신' 탈모 치료 활용 가능성 알려",
+     "link": "https://www.dailian.co.kr/news/view/1722146/?sc=Naver",
+     "t": "2026-12-01T18:49:00+09:00",
+     "by": "dailian.co.kr"
+    },
+    {
+     "title": "흰 참깨는 변비, 검은 참깨는 탈모…알고 먹으면 효과 보는 ‘참깨 영양 ...",
+     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612011134001&code=9",
+     "t": "2026-12-01T11:35:00+09:00",
+     "by": "lady.khan.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "관절염",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
     "부작용"
    ],
    "items": [
     {
-     "title": "고 혈압 치료제 '테라조신', 폐섬유증 치료 가능성 확인",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628823",
-     "t": "2026-12-02T09:14:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "빔젤릭스, 건선성 관절염 및 강직성 척추염 치료까지 급여 확대",
+     "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200378",
+     "t": "2026-12-02T11:04:00+09:00",
+     "by": "doctorsnews.co.kr"
     },
     {
-     "title": "문근영, 기립성 저 혈압 으로 쓰러져 이마 부상…일어날 때 ‘이 증상’ ...",
-     "link": "https://www.donga.com/news/Health/article/all/20261201/135121237/2",
-     "t": "2026-12-02T07:11:00+09:00",
-     "by": "donga.com"
+     "title": "운동하다 무릎에서 ‘뚝’⋯통증 사라져도 방치하면 관절염 위험",
+     "link": "https://kormedi.com/?p=2915554",
+     "t": "2026-11-30T16:06:00+09:00",
+     "by": "kormedi.com"
     },
     {
-     "title": "만성질환 예방, 정기검진으로 혈압과 혈당 의 작은 변화부터 관리 해야",
-     "link": "https://www.livesnews.com/news/article.html?no=66538",
-     "t": "2026-12-01T12:08:00+09:00",
-     "by": "livesnews.com"
+     "title": "BTS RM도 겪은 발목 염좌…가벼운 부상도 방치하면 관절염 위험",
+     "link": "https://www.segye.com/newsView/20261130509290?OutUrl=naver",
+     "t": "2026-11-30T13:38:00+09:00",
+     "by": "segye.com"
+    }
+   ]
+  },
+  {
+   "name": "변비",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "먹는 법",
+    "에 좋은",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "식이섬유, 비타민까지 풍부하다...변비에 특히 도움 되는 '이 과일'",
+     "link": "https://www.wikitree.co.kr/articles/1179660",
+     "t": "2026-12-02T11:10:00+09:00",
+     "by": "wikitree.co.kr"
     },
     {
-     "title": "KGC, 겨울철 기온 급락에 따른 혈압 상승 위험 짚어…홍삼 혈행 연구 2건...",
-     "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33526",
-     "t": "2026-11-30T12:26:00+09:00",
-     "by": "fieldnews.kr"
+     "title": "“대변 잘 나오게 하는데, 포만감도 준다” 변비 때 먹으면 좋은 ‘푸룬...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/01/2026120102844.html",
+     "t": "2026-12-02T08:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "흰 참깨는 변비, 검은 참깨는 탈모…알고 먹으면 효과 보는 ‘참깨 영양 ...",
+     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612011134001&code=9",
+     "t": "2026-12-01T11:35:00+09:00",
+     "by": "lady.khan.co.kr"
     }
    ]
   },
@@ -815,58 +917,30 @@
    ]
   },
   {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "쎌바이오텍, 병원 전용 유산균 ‘듀오락 아이비에스’ 온라인 출시",
-     "link": "https://zdnet.co.kr/view/?no=20261201115000",
-     "t": "2026-12-01T11:50:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "비타민마을 모노밀, 크리스찬한센 세계 특허 유산균 적용 '덴마크 프리...",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=401549",
-     "t": "2026-11-30T11:02:00+09:00",
-     "by": "fntoday.co.kr"
-    },
-    {
-     "title": "유한양행 공식몰 버들장터, 블랙프라이데이 할인…10월 '유산균' 관심도...",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=202611291249425730d0a8833aad_23",
-     "t": "2026-11-29T12:54:00+09:00",
-     "by": "thebigdata.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "탈모",
+   "name": "지방간",
    "kind": "질환·증상",
    "count": 3,
    "angles": [
-    "에 좋은",
-    "효능",
-    "먹는 법"
+    "부작용"
    ],
    "items": [
     {
-     "title": "“다들 잘못 알고 있다”…의사가 말하는 탈모 예방 하는 데 가장 중요한...",
-     "link": "https://kormedi.com/?p=2916484",
-     "t": "2026-12-02T07:06:00+09:00",
-     "by": "kormedi.com"
+     "title": "지방간 없애려면 지방을 더 먹어라?…美 연구 진의 뜻밖의 연구 결과",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60171",
+     "t": "2026-12-02T10:00:00+09:00",
+     "by": "weekly.chosun.com"
     },
     {
-     "title": "메디톡스, '보툴리눔 톡신' 탈모 치료 활용 가능성 알려",
-     "link": "https://www.dailian.co.kr/news/view/1722146/?sc=Naver",
-     "t": "2026-12-01T18:49:00+09:00",
-     "by": "dailian.co.kr"
+     "title": "송년회 술잔에 간도 지친다…지방간 방치하면 간암까지",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550352",
+     "t": "2026-12-02T05:52:00+09:00",
+     "by": "kpanews.co.kr"
     },
     {
-     "title": "흰 참깨는 변비, 검은 참깨는 탈모…알고 먹으면 효과 보는 ‘참깨 영양 ...",
-     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612011134001&code=9",
-     "t": "2026-12-01T11:35:00+09:00",
-     "by": "lady.khan.co.kr"
+     "title": "과당에 망가지는 몸, 커피가 살려낼까?... \"당뇨병·지방간 위험 낮춰\"",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70721",
+     "t": "2026-11-30T14:00:00+09:00",
+     "by": "hidoc.co.kr"
     }
    ]
   },
@@ -936,28 +1010,6 @@
    ]
   },
   {
-   "name": "관절염",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "운동하다 무릎에서 ‘뚝’⋯통증 사라져도 방치하면 관절염 위험",
-     "link": "https://kormedi.com/?p=2915554",
-     "t": "2026-11-30T16:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "BTS RM도 겪은 발목 염좌…가벼운 부상도 방치하면 관절염 위험",
-     "link": "https://www.segye.com/newsView/20261130509290?OutUrl=naver",
-     "t": "2026-11-30T13:38:00+09:00",
-     "by": "segye.com"
-    }
-   ]
-  },
-  {
    "name": "대상포진",
    "kind": "질환·증상",
    "count": 2,
@@ -997,28 +1049,6 @@
      "link": "https://www.newsis.com/view/NISX20261202_0003891815",
      "t": "2026-12-02T09:14:00+09:00",
      "by": "newsis.com"
-    }
-   ]
-  },
-  {
-   "name": "마그네슘",
-   "kind": "영양제",
-   "count": 2,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "정관장, 어린이 건강기능식품 에 칼슘·마그네슘 추가",
-     "link": "https://www.datasom.co.kr/news/articleView.html?idxno=211073",
-     "t": "2026-12-01T12:56:00+09:00",
-     "by": "datasom.co.kr"
-    },
-    {
-     "title": "물 없이 하루 한 포로 칼슘·마그네슘 섭취... 정관장, 어린이용 '아이칼...",
-     "link": "https://www.insight.co.kr/news/584291",
-     "t": "2026-12-01T11:16:00+09:00",
-     "by": "insight.co.kr"
     }
    ]
   }

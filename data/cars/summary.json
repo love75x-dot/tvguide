@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-02T10:10:42.018523+09:00",
+ "updated": "2026-12-02T11:10:57.134647+09:00",
  "hot": [
   {
    "name": "X5",
-   "count": 14,
+   "count": 20,
    "prev": 0,
    "rise": 1,
    "moto": false,
@@ -13,22 +13,22 @@
    ]
   },
   {
-   "name": "렉스턴",
-   "count": 10,
-   "prev": 1,
-   "rise": 75,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "투싼",
-   "count": 10,
+   "count": 9,
    "prev": 1,
    "rise": 3,
    "moto": false,
    "why": [
     "판매 1위"
    ]
+  },
+  {
+   "name": "렉스턴",
+   "count": 7,
+   "prev": 1,
+   "rise": 75,
+   "moto": false,
+   "why": []
   },
   {
    "name": "아반떼",
@@ -42,14 +42,6 @@
    ]
   },
   {
-   "name": "토레스",
-   "count": 3,
-   "prev": 0,
-   "rise": 0,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "그랑 콜레오스",
    "count": 3,
    "prev": 1,
@@ -58,14 +50,22 @@
    "why": []
   },
   {
-   "name": "쏘렌토",
+   "name": "G80",
    "count": 2,
    "prev": 1,
-   "rise": 12,
+   "rise": 1,
    "moto": false,
    "why": [
     "가격 인하"
    ]
+  },
+  {
+   "name": "토레스",
+   "count": 2,
+   "prev": 0,
+   "rise": 0,
+   "moto": false,
+   "why": []
   },
   {
    "name": "모델 3",
@@ -79,20 +79,18 @@
    ]
   },
   {
-   "name": "EV3",
-   "count": 2,
-   "prev": 0,
-   "rise": 3,
-   "moto": false,
-   "why": [
-    "출시"
-   ]
-  },
-  {
    "name": "그랜저",
    "count": 2,
    "prev": 2,
    "rise": 10,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "아이오닉 5",
+   "count": 2,
+   "prev": 0,
+   "rise": 3,
    "moto": false,
    "why": []
   }
@@ -128,14 +126,6 @@
    "date": "2026-11-28",
    "title": "기아 가 폴란드서 출시 한 도심형 전기차 EV2, 영하 기온서 달린 실제 성적...",
    "link": "https://www.g-enews.com/view.php?ud=2026112810125938292bd56fbc3c_1",
-   "moto": false
-  },
-  {
-   "name": "EV3",
-   "status": "out",
-   "date": "2026-12-02",
-   "title": "기아, 2만 9890달러 EV3 미국 출시 로 보급형 전기차 시장 공략 가속",
-   "link": "https://www.g-enews.com/view.php?ud=2026120204360437312bd56fbc3c_1",
    "moto": false
   }
  ]

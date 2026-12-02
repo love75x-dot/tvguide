@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:10:57.529834+09:00",
+ "updated": "2026-12-02T13:11:03.238289+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -53,6 +53,12 @@
    ],
    "items": [
     {
+     "title": "\"비급여 진료비 정보로 독감 예방접종 의료기관·비용 비교하세요\"",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=243163",
+     "t": "2026-12-02T12:42:00+09:00",
+     "by": "rapportian.com"
+    },
+    {
      "title": "산청군, \" 건강 한 겨울 시작은 독감 예방접종\"",
      "link": "https://www.newsgn.com/news/articleView.html?idxno=589538",
      "t": "2026-12-02T12:04:00+09:00",
@@ -65,22 +71,16 @@
      "by": "munhwa.com"
     },
     {
+     "title": "“실손 있으세요? 18만원입니다”…하루면 낫는 독감 수액? ‘주사 장사...",
+     "link": "https://www.munhwa.com/article/11635703?ref=naver",
+     "t": "2026-12-02T12:00:00+09:00",
+     "by": "munhwa.com"
+    },
+    {
      "title": "독감 접종비 비교부터 무료 대상까지 심평원서 한눈에 확인",
      "link": "https://www.pharmnews.com/news/articleView.html?idxno=308535",
      "t": "2026-12-02T11:10:00+09:00",
      "by": "pharmnews.com"
-    },
-    {
-     "title": "일찍 찾아온 독감 , RSV까지 겹쳤다…겨울철 호흡기 감염병 '주의' [119 시...",
-     "link": "https://www.dailian.co.kr/news/view/1722384/?sc=Naver",
-     "t": "2026-12-02T10:58:00+09:00",
-     "by": "dailian.co.kr"
-    },
-    {
-     "title": "겨울철 독감 유행세 확산…심평원서 의료기관별 예방접종 비용 한눈에 ...",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=305285",
-     "t": "2026-12-02T10:38:00+09:00",
-     "by": "widedaily.com"
     }
    ]
   },
@@ -248,6 +248,47 @@
    ]
   },
   {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 12,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "\"\"추위가 감기 부른다?\"...겨울철 목도리 내리면 벌어지는 일",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769887",
+     "t": "2026-12-02T12:14:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "\"누런 콧물 줄줄\"… 감기 인줄 알았는데 '이 질환'",
+     "link": "https://www.newsis.com/view/NISX20261202_0003891701",
+     "t": "2026-12-02T10:48:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "[오늘의 날씨] “ 감기 조심하세요”… 20도 안팎 일교차에 전국 곳곳 비",
+     "link": "https://www.sedaily.com/article/20121514?ref=naver",
+     "t": "2026-12-02T05:01:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "감기와 비슷해 놓치기 쉬운 RSV…영아 호흡곤란·수유량 변화 주의?",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215285",
+     "t": "2026-12-02T02:20:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "\" 감기 인 줄 알았는데\"… 손주에게서 옮는 RSV, 어르신도 안심 못 한다",
+     "link": "https://www.fnnews.com/news/202612011659034192",
+     "t": "2026-12-01T17:06:00+09:00",
+     "by": "fnnews.com"
+    }
+   ]
+  },
+  {
    "name": "유방암",
    "kind": "질환·증상",
    "count": 12,
@@ -285,47 +326,6 @@
      "link": "https://www.rapportian.com/news/articleView.html?idxno=243155",
      "t": "2026-12-02T09:40:00+09:00",
      "by": "rapportian.com"
-    }
-   ]
-  },
-  {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 11,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "\"누런 콧물 줄줄\"… 감기 인줄 알았는데 '이 질환'",
-     "link": "https://www.newsis.com/view/NISX20261202_0003891701",
-     "t": "2026-12-02T10:48:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "[오늘의 날씨] “ 감기 조심하세요”… 20도 안팎 일교차에 전국 곳곳 비",
-     "link": "https://www.sedaily.com/article/20121514?ref=naver",
-     "t": "2026-12-02T05:01:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "감기와 비슷해 놓치기 쉬운 RSV…영아 호흡곤란·수유량 변화 주의?",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215285",
-     "t": "2026-12-02T02:20:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "\" 감기 인 줄 알았는데\"… 손주에게서 옮는 RSV, 어르신도 안심 못 한다",
-     "link": "https://www.fnnews.com/news/202612011659034192",
-     "t": "2026-12-01T17:06:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "감기· 독감 유행철…한의학이 보는 겨울철 건강 관리",
-     "link": "http://www.bokuennews.com/news/article.html?no=288026",
-     "t": "2026-12-01T16:26:00+09:00",
-     "by": "bokuennews.com"
     }
    ]
   },
@@ -410,12 +410,18 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 7,
+   "count": 8,
    "angles": [
     "먹는 법",
     "부작용"
    ],
    "items": [
+    {
+     "title": "단백질 가득해서 겨울에 먹기 딱 좋다… 해수부가 뽑은 '12월 대표 수산...",
+     "link": "https://www.wikitree.co.kr/articles/1179693",
+     "t": "2026-12-02T12:16:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "비만 남성 연구 해보니… 살 빨리 빼려고 적게 먹으면, 체내 단백질 손실",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/02/2026120201562.html",
@@ -438,12 +444,6 @@
      "title": "“라면 끓일 때 ‘이 음식 ’ 넣었더니?”…혈당 부담 덜고 단백질 함량...",
      "link": "https://kormedi.com/?p=2916242",
      "t": "2026-12-01T13:52:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“소식해야 젊어진다는데”…적게 안 먹어도 몸속 ‘이 단백질’ 억제하...",
-     "link": "https://kormedi.com/?p=2914983",
-     "t": "2026-11-30T12:03:00+09:00",
      "by": "kormedi.com"
     }
    ]
@@ -690,78 +690,20 @@
    ]
   },
   {
-   "name": "오미자",
-   "kind": "식품·제철",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "[문경 24시] 문경시, 오미자·콩 활용 기능 성 식품 특허 전용실시권 확...",
-     "link": "https://www.sisajournal.com/news/articleView.html?idxno=395641",
-     "t": "2026-11-30T12:45:00+09:00",
-     "by": "sisajournal.com"
-    },
-    {
-     "title": "문경시, 오미자 이용 건강 식품 특허 기술이전 계약",
-     "link": "https://tk.newdaily.co.kr/site/data/html/2026/11/30/2026113050083.html",
-     "t": "2026-11-30T10:22:00+09:00",
-     "by": "tk.newdaily.co.kr"
-    },
-    {
-     "title": "문경시, 오미자 혈당 조절 기능 성 특허기술 독점 사업화 권한 확보",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089086",
-     "t": "2026-11-29T15:12:00+09:00",
-     "by": "shinailbo.co.kr"
-    },
-    {
-     "title": "문경 오미자, 7년 연구 끝에 기능 성 인정…특허 독점 사업권 확보",
-     "link": "https://www.kbmaeil.com/article/20261129500328",
-     "t": "2026-11-29T13:06:00+09:00",
-     "by": "kbmaeil.com"
-    }
-   ]
-  },
-  {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "국제학술지가 검증한 유산균 기술력 알린다…메디톡스, '락티플랜' 체험...",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96243",
-     "t": "2026-12-02T10:42:00+09:00",
-     "by": "thefairnews.co.kr"
-    },
-    {
-     "title": "쎌바이오텍, 병원 전용 유산균 ‘듀오락 아이비에스’ 온라인 출시",
-     "link": "https://zdnet.co.kr/view/?no=20261201115000",
-     "t": "2026-12-01T11:50:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "비타민마을 모노밀, 크리스찬한센 세계 특허 유산균 적용 '덴마크 프리...",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=401549",
-     "t": "2026-11-30T11:02:00+09:00",
-     "by": "fntoday.co.kr"
-    },
-    {
-     "title": "유한양행 공식몰 버들장터, 블랙프라이데이 할인…10월 '유산균' 관심도...",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=202611291249425730d0a8833aad_23",
-     "t": "2026-11-29T12:54:00+09:00",
-     "by": "thebigdata.co.kr"
-    }
-   ]
-  },
-  {
    "name": "콜레스테롤",
    "kind": "질환·증상",
-   "count": 4,
+   "count": 5,
    "angles": [
-    "에 좋은",
-    "부작용"
+    "부작용",
+    "에 좋은"
    ],
    "items": [
+    {
+     "title": "콜레스테롤 높으면 심장만 위험? ‘발뒤꿈치 통증’도 심해진다",
+     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/02/20261202500113?wlog_tag3=naver",
+     "t": "2026-12-02T12:37:00+09:00",
+     "by": "seoul.co.kr"
+    },
     {
      "title": "[100세 건강 ] 살 안 쪘는데 콜레스테롤 높다고?…중년 혈관의 경고",
      "link": "https://www.news1.kr/bio/welfare-medical/6372263",
@@ -853,6 +795,32 @@
    ]
   },
   {
+   "name": "러닝",
+   "kind": "운동·생활",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "독립 운동 가 1만8776명의 발자취를 러닝 코스로…SKT, 광고대상 2관왕",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568044",
+     "t": "2026-12-02T13:00:00+09:00",
+     "by": "joongangenews.com"
+    },
+    {
+     "title": "SKT 'AI가 만든 독립 운동 가 러닝 코스' 캠페인, 대한민국광고대상 AI 이...",
+     "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255565",
+     "t": "2026-12-02T10:04:00+09:00",
+     "by": "nextdaily.co.kr"
+    },
+    {
+     "title": "SKT, 독립 운동 가 기린 AI 러닝 캠페인으로 광고대상 2관왕",
+     "link": "https://www.newsis.com/view/NISX20261202_0003891815",
+     "t": "2026-12-02T09:14:00+09:00",
+     "by": "newsis.com"
+    }
+   ]
+  },
+  {
    "name": "변비",
    "kind": "질환·증상",
    "count": 3,
@@ -883,6 +851,32 @@
    ]
   },
   {
+   "name": "오미자",
+   "kind": "식품·제철",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "[문경 24시] 문경시, 오미자·콩 활용 기능 성 식품 특허 전용실시권 확...",
+     "link": "https://www.sisajournal.com/news/articleView.html?idxno=395641",
+     "t": "2026-11-30T12:45:00+09:00",
+     "by": "sisajournal.com"
+    },
+    {
+     "title": "문경시, 오미자 이용 건강 식품 특허 기술이전 계약",
+     "link": "https://tk.newdaily.co.kr/site/data/html/2026/11/30/2026113050083.html",
+     "t": "2026-11-30T10:22:00+09:00",
+     "by": "tk.newdaily.co.kr"
+    },
+    {
+     "title": "문경시, 오미자 혈당 조절 기능 성 특허기술 독점 사업화 권한 확보",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089086",
+     "t": "2026-11-29T15:12:00+09:00",
+     "by": "shinailbo.co.kr"
+    }
+   ]
+  },
+  {
    "name": "우유",
    "kind": "식품·제철",
    "count": 3,
@@ -908,6 +902,32 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628298",
      "t": "2026-11-29T15:34:00+09:00",
      "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "국제학술지가 검증한 유산균 기술력 알린다…메디톡스, '락티플랜' 체험...",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96243",
+     "t": "2026-12-02T10:42:00+09:00",
+     "by": "thefairnews.co.kr"
+    },
+    {
+     "title": "쎌바이오텍, 병원 전용 유산균 ‘듀오락 아이비에스’ 온라인 출시",
+     "link": "https://zdnet.co.kr/view/?no=20261201115000",
+     "t": "2026-12-01T11:50:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "비타민마을 모노밀, 크리스찬한센 세계 특허 유산균 적용 '덴마크 프리...",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=401549",
+     "t": "2026-11-30T11:02:00+09:00",
+     "by": "fntoday.co.kr"
     }
    ]
   },
@@ -1024,26 +1044,6 @@
      "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1114160",
      "t": "2026-11-29T15:08:00+09:00",
      "by": "ccdn.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "러닝",
-   "kind": "운동·생활",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "SKT 'AI가 만든 독립 운동 가 러닝 코스' 캠페인, 대한민국광고대상 AI 이...",
-     "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255565",
-     "t": "2026-12-02T10:04:00+09:00",
-     "by": "nextdaily.co.kr"
-    },
-    {
-     "title": "SKT, 독립 운동 가 기린 AI 러닝 캠페인으로 광고대상 2관왕",
-     "link": "https://www.newsis.com/view/NISX20261202_0003891815",
-     "t": "2026-12-02T09:14:00+09:00",
-     "by": "newsis.com"
     }
    ]
   }

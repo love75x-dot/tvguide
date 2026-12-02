@@ -1,14 +1,13 @@
 {
- "updated": "2026-12-02T09:11:00.925137+09:00",
+ "updated": "2026-12-02T10:10:42.018523+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 47,
+   "count": 45,
    "angles": [
     "에 좋은",
-    "부작용",
-    "효능"
+    "부작용"
    ],
    "items": [
     {
@@ -46,7 +45,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 23,
+   "count": 22,
    "angles": [
     "효능"
    ],
@@ -124,11 +123,17 @@
   {
    "name": "대장암",
    "kind": "질환·증상",
-   "count": 16,
+   "count": 17,
    "angles": [
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "대장암 생존율을 높이는 운동 코칭, 일상 진료의 표준이 될 수 있을까",
+     "link": "https://www.sciencetimes.co.kr/news/sn/262636",
+     "t": "2026-12-02T09:36:00+09:00",
+     "by": "sciencetimes.co.kr"
+    },
     {
      "title": "대장암 생존자 최대 5명 중 1명, 새로운 암 진단받을 가능성",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628671",
@@ -152,12 +157,6 @@
      "link": "https://weekly.khan.co.kr/article/202611302248001",
      "t": "2026-11-30T22:48:00+09:00",
      "by": "weekly.khan.co.kr"
-    },
-    {
-     "title": "분변 DNA 검사로 초기 대장암 조기 발견 성능 입증",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=422976",
-     "t": "2026-11-30T17:16:00+09:00",
-     "by": "medipana.com"
     }
    ]
   },
@@ -205,7 +204,7 @@
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 11,
+   "count": 10,
    "angles": [
     "부작용",
     "에 좋은"
@@ -240,6 +239,44 @@
      "link": "https://www.wikitree.co.kr/articles/1179394",
      "t": "2026-12-01T15:42:00+09:00",
      "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "콜라겐",
+   "kind": "영양제",
+   "count": 10,
+   "angles": [],
+   "items": [
+    {
+     "title": "\"콜라겐에 면역강화까지\" 유유헬스케어, 글로벌 건기식브랜드 '82DAILY' 선...",
+     "link": "https://www.catchnews.kr/news/articleView.html?idxno=131217",
+     "t": "2026-12-02T09:53:00+09:00",
+     "by": "catchnews.kr"
+    },
+    {
+     "title": "LG생활건강 생활정원, '플라셀 나이트 콜라겐' 출시…콜라겐 3000mg 함유",
+     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=241963",
+     "t": "2026-12-01T09:50:00+09:00",
+     "by": "job-post.co.kr"
+    },
+    {
+     "title": "LG생활건강, '플라셀 나이트 콜라겐' 신제품 선봬…'이너뷰티 루틴' 혁신...",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=153742",
+     "t": "2026-11-30T21:36:00+09:00",
+     "by": "bizwnews.com"
+    },
+    {
+     "title": "LG생활건강 생활정원, \"잠들기 전 생기 한 포\" '플라셀 나이트 콜라겐' ...",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363436",
+     "t": "2026-11-30T15:58:00+09:00",
+     "by": "biztribune.co.kr"
+    },
+    {
+     "title": "LG생활건강, '플라셀 나이트 콜라겐'…이디야커피, 국립중앙박물관 특화...",
+     "link": "https://www.newspost.kr/news/articleView.html?idxno=227906",
+     "t": "2026-11-30T14:28:00+09:00",
+     "by": "newspost.kr"
     }
    ]
   },
@@ -286,40 +323,43 @@
    ]
   },
   {
-   "name": "콜라겐",
-   "kind": "영양제",
+   "name": "유방암",
+   "kind": "질환·증상",
    "count": 9,
-   "angles": [],
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
    "items": [
     {
-     "title": "LG생활건강 생활정원, '플라셀 나이트 콜라겐' 출시…콜라겐 3000mg 함유",
-     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=241963",
-     "t": "2026-12-01T09:50:00+09:00",
-     "by": "job-post.co.kr"
+     "title": "트로델비, 전이성 삼중음성 유방암 1차 적응증 확대",
+     "link": "http://www.whosaeng.com/175818",
+     "t": "2026-12-02T09:40:00+09:00",
+     "by": "whosaeng.com"
     },
     {
-     "title": "LG생활건강, '플라셀 나이트 콜라겐' 신제품 선봬…'이너뷰티 루틴' 혁신...",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=153742",
-     "t": "2026-11-30T21:36:00+09:00",
-     "by": "bizwnews.com"
+     "title": "트로델비, 전이성 삼중음성 유방암 1차 치료로 적응증 확대",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=243155",
+     "t": "2026-12-02T09:40:00+09:00",
+     "by": "rapportian.com"
     },
     {
-     "title": "LG생활건강 생활정원, \"잠들기 전 생기 한 포\" '플라셀 나이트 콜라겐' ...",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363436",
-     "t": "2026-11-30T15:58:00+09:00",
-     "by": "biztribune.co.kr"
+     "title": "트로델비, 전이성 삼중음성 유방암 1차 치료 적응증 확대",
+     "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70758",
+     "t": "2026-12-02T09:26:00+09:00",
+     "by": "medicopharma.co.kr"
     },
     {
-     "title": "LG생활건강, '플라셀 나이트 콜라겐'…이디야커피, 국립중앙박물관 특화...",
-     "link": "https://www.newspost.kr/news/articleView.html?idxno=227906",
-     "t": "2026-11-30T14:28:00+09:00",
-     "by": "newspost.kr"
+     "title": "야간근무, 유방암 발생 위험 높이지 않아…네덜란드 간호사 5만5000명 분...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628606",
+     "t": "2026-12-01T16:16:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "LG생활 건강 , '플라셀 나이트 콜라겐'...\"굿나잇 생기 한 포\"",
-     "link": "http://www.metroseoul.co.kr/article/20261130500218",
-     "t": "2026-11-30T12:48:00+09:00",
-     "by": "metroseoul.co.kr"
+     "title": "유방암 검진받았다면 ‘이것’도 확인하세요⋯숨은 심장병 찾는 단서",
+     "link": "https://kormedi.com/?p=2916209",
+     "t": "2026-12-01T13:03:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },
@@ -445,81 +485,81 @@
    ]
   },
   {
-   "name": "오미자",
-   "kind": "식품·제철",
+   "name": "수면",
+   "kind": "운동·생활",
    "count": 6,
    "angles": [],
    "items": [
     {
-     "title": "[문경 24시] 문경시, 오미자·콩 활용 기능 성 식품 특허 전용실시권 확...",
-     "link": "https://www.sisajournal.com/news/articleView.html?idxno=395641",
-     "t": "2026-11-30T12:45:00+09:00",
-     "by": "sisajournal.com"
+     "title": "인간은 왜 다른 영장류보다 적게 잘까…수면의 진화적 비밀",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628820",
+     "t": "2026-12-02T09:14:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "문경시, 오미자 이용 건강 식품 특허 기술이전 계약",
-     "link": "https://tk.newdaily.co.kr/site/data/html/2026/11/30/2026113050083.html",
-     "t": "2026-11-30T10:22:00+09:00",
-     "by": "tk.newdaily.co.kr"
+     "title": "미적 감각 부족한 것은 수면 부족 탓?... \"일상의 즐거움에도 부정 영향...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70800",
+     "t": "2026-12-02T09:00:00+09:00",
+     "by": "hidoc.co.kr"
     },
     {
-     "title": "문경시, 오미자 혈당 조절 기능 성 특허기술 독점 사업화 권한 확보",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089086",
-     "t": "2026-11-29T15:12:00+09:00",
-     "by": "shinailbo.co.kr"
+     "title": "50대 이후부터 “수면의 질 높아야, 경제력도 높다”",
+     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612011528001&code=14",
+     "t": "2026-12-01T15:29:00+09:00",
+     "by": "lady.khan.co.kr"
     },
     {
-     "title": "문경 오미자, 7년 연구 끝에 기능 성 인정…특허 독점 사업권 확보",
-     "link": "https://www.kbmaeil.com/article/20261129500328",
-     "t": "2026-11-29T13:06:00+09:00",
-     "by": "kbmaeil.com"
+     "title": "프로젝트슬립, 겨울철 피부 관리와 수면 환경 점검 제안",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122022",
+     "t": "2026-12-01T09:32:00+09:00",
+     "by": "bbsi.co.kr"
     },
     {
-     "title": "문경시, 한국 식품 연구원과 오미자 기술이전 협약",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=731456",
-     "t": "2026-11-29T11:40:00+09:00",
-     "by": "hidomin.com"
+     "title": "[AI 헬스·취미] 회식·야식에 수면 리듬 흔들리는 12월…‘딱 1가지’만",
+     "link": "http://coinreaders.com/274577",
+     "t": "2026-11-30T21:28:00+09:00",
+     "by": "coinreaders.com"
     }
    ]
   },
   {
-   "name": "유방암",
-   "kind": "질환·증상",
+   "name": "커피",
+   "kind": "식품·제철",
    "count": 6,
    "angles": [
     "부작용",
-    "에 좋은"
+    "먹는 법"
    ],
    "items": [
     {
-     "title": "야간근무, 유방암 발생 위험 높이지 않아…네덜란드 간호사 5만5000명 분...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628606",
-     "t": "2026-12-01T16:16:00+09:00",
+     "title": "[리얼푸드] 한국인 커피 입맛 달라졌다…원두커피 섭취 율 8년 새 1.6배↑",
+     "link": "https://www.realfoods.co.kr/article/10956176?ref=naver",
+     "t": "2026-12-02T09:28:00+09:00",
+     "by": "realfoods.co.kr"
+    },
+    {
+     "title": "하루 커피 3잔 이하 섭취 , 뇌졸중 발생 위험 최대 14% 낮아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628692",
+     "t": "2026-12-01T15:40:00+09:00",
      "by": "mdtoday.co.kr"
     },
     {
-     "title": "유방암 검진받았다면 ‘이것’도 확인하세요⋯숨은 심장병 찾는 단서",
-     "link": "https://kormedi.com/?p=2916209",
-     "t": "2026-12-01T13:03:00+09:00",
-     "by": "kormedi.com"
+     "title": "“출근길 커피로 때우고 점심은 5분 컷”⋯고혈압 부르는 최악의 루틴 ...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/11/30/20261130500244?wlog_tag3=naver",
+     "t": "2026-11-30T15:38:00+09:00",
+     "by": "seoul.co.kr"
     },
     {
-     "title": "\"유방암 환자, 골절 위험도 높다?\"… 뼈 건강 도 함께 관리해야 하는 이...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70723",
-     "t": "2026-12-01T13:00:00+09:00",
+     "title": "과당에 망가지는 몸, 커피가 살려낼까?... \"당뇨병·지방간 위험 낮춰\"",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70721",
+     "t": "2026-11-30T14:00:00+09:00",
      "by": "hidoc.co.kr"
     },
     {
-     "title": "가던트 리빌, 유방암 재발 신호 5개월 먼저 포착…혈액 기반 사후관리 ...",
-     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=36630",
-     "t": "2026-12-01T11:32:00+09:00",
-     "by": "biotimes.co.kr"
-    },
-    {
-     "title": "야간 근무하면 유방암 위험?…간호사 5만명 13년 추적했더니 '반전' [매...",
-     "link": "https://www.imaeil.com/page/view/2026120111005842852",
-     "t": "2026-12-01T11:09:00+09:00",
-     "by": "imaeil.com"
+     "title": "녹차 대 커피…에너지 보충, 집중력 향상에 더 좋은 것은?",
+     "link": "https://kormedi.com/?p=2915117",
+     "t": "2026-11-30T10:06:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },
@@ -604,63 +644,62 @@
    ]
   },
   {
-   "name": "수면",
-   "kind": "운동·생활",
+   "name": "오미자",
+   "kind": "식품·제철",
    "count": 5,
    "angles": [],
    "items": [
     {
-     "title": "미적 감각 부족한 것은 수면 부족 탓?... \"일상의 즐거움에도 부정 영향...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70800",
-     "t": "2026-12-02T09:00:00+09:00",
-     "by": "hidoc.co.kr"
+     "title": "[문경 24시] 문경시, 오미자·콩 활용 기능 성 식품 특허 전용실시권 확...",
+     "link": "https://www.sisajournal.com/news/articleView.html?idxno=395641",
+     "t": "2026-11-30T12:45:00+09:00",
+     "by": "sisajournal.com"
     },
     {
-     "title": "50대 이후부터 “수면의 질 높아야, 경제력도 높다”",
-     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612011528001&code=14",
-     "t": "2026-12-01T15:29:00+09:00",
-     "by": "lady.khan.co.kr"
+     "title": "문경시, 오미자 이용 건강 식품 특허 기술이전 계약",
+     "link": "https://tk.newdaily.co.kr/site/data/html/2026/11/30/2026113050083.html",
+     "t": "2026-11-30T10:22:00+09:00",
+     "by": "tk.newdaily.co.kr"
     },
     {
-     "title": "프로젝트슬립, 겨울철 피부 관리와 수면 환경 점검 제안",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122022",
-     "t": "2026-12-01T09:32:00+09:00",
-     "by": "bbsi.co.kr"
+     "title": "문경시, 오미자 혈당 조절 기능 성 특허기술 독점 사업화 권한 확보",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089086",
+     "t": "2026-11-29T15:12:00+09:00",
+     "by": "shinailbo.co.kr"
     },
     {
-     "title": "[AI 헬스·취미] 회식·야식에 수면 리듬 흔들리는 12월…‘딱 1가지’만",
-     "link": "http://coinreaders.com/274577",
-     "t": "2026-11-30T21:28:00+09:00",
-     "by": "coinreaders.com"
+     "title": "문경 오미자, 7년 연구 끝에 기능 성 인정…특허 독점 사업권 확보",
+     "link": "https://www.kbmaeil.com/article/20261129500328",
+     "t": "2026-11-29T13:06:00+09:00",
+     "by": "kbmaeil.com"
     },
     {
-     "title": "[건강 칼럼] 야근에 송년회까지, 건강 위협하는 만성피로...수면 부족이...",
-     "link": "https://idsn.co.kr/news/view/1065571401321236",
-     "t": "2026-11-30T10:06:00+09:00",
-     "by": "idsn.co.kr"
+     "title": "문경시, 한국 식품 연구원과 오미자 기술이전 협약",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=731456",
+     "t": "2026-11-29T11:40:00+09:00",
+     "by": "hidomin.com"
     }
    ]
   },
   {
-   "name": "커피",
-   "kind": "식품·제철",
-   "count": 5,
+   "name": "지방간",
+   "kind": "질환·증상",
+   "count": 4,
    "angles": [
-    "부작용",
-    "먹는 법"
+    "부작용"
    ],
    "items": [
     {
-     "title": "하루 커피 3잔 이하 섭취 , 뇌졸중 발생 위험 최대 14% 낮아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628692",
-     "t": "2026-12-01T15:40:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "지방간 없애려면 지방을 더 먹어라?…美 연구 진의 뜻밖의 연구 결과",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60171",
+     "t": "2026-12-02T10:00:00+09:00",
+     "by": "weekly.chosun.com"
     },
     {
-     "title": "“출근길 커피로 때우고 점심은 5분 컷”⋯고혈압 부르는 최악의 루틴 ...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/11/30/20261130500244?wlog_tag3=naver",
-     "t": "2026-11-30T15:38:00+09:00",
-     "by": "seoul.co.kr"
+     "title": "송년회 술잔에 간도 지친다…지방간 방치하면 간암까지",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550352",
+     "t": "2026-12-02T05:52:00+09:00",
+     "by": "kpanews.co.kr"
     },
     {
      "title": "과당에 망가지는 몸, 커피가 살려낼까?... \"당뇨병·지방간 위험 낮춰\"",
@@ -669,16 +708,109 @@
      "by": "hidoc.co.kr"
     },
     {
-     "title": "녹차 대 커피…에너지 보충, 집중력 향상에 더 좋은 것은?",
-     "link": "https://kormedi.com/?p=2915117",
-     "t": "2026-11-30T10:06:00+09:00",
+     "title": "지방간 환자가 술까지?…\"심방세동 위험 확 뛴다\"",
+     "link": "https://www.newsis.com/view/NISX20261127_0003886418",
+     "t": "2026-11-29T11:01:00+09:00",
+     "by": "newsis.com"
+    }
+   ]
+  },
+  {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "[100세 건강 ] 살 안 쪘는데 콜레스테롤 높다고?…중년 혈관의 경고",
+     "link": "https://www.news1.kr/bio/welfare-medical/6372263",
+     "t": "2026-12-02T10:00:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "콜레스테롤 낮추려면 흰쌀 대신 '이 곡물'... 수치 관리 돕는 곡물 5",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70782",
+     "t": "2026-12-02T07:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "운동 후 사우나 15분씩 8주⋯나쁜 콜레스테롤 더 줄었다",
+     "link": "https://kormedi.com/?p=2915983",
+     "t": "2026-12-01T11:04:00+09:00",
      "by": "kormedi.com"
     },
     {
-     "title": "하루 커피 1~2잔 마신 혈전 환자, 재발 위험 절반 이상 낮아",
-     "link": "https://www.segye.com/newsView/20261129507484?OutUrl=naver",
-     "t": "2026-11-29T15:00:00+09:00",
+     "title": "아토피·류마티스 경구 치료제, 투약 초기 콜레스테롤 관리해야",
+     "link": "https://www.segye.com/newsView/20261129506067?OutUrl=naver",
+     "t": "2026-11-29T13:16:00+09:00",
      "by": "segye.com"
+    }
+   ]
+  },
+  {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "고 혈압 치료제 '테라조신', 폐섬유증 치료 가능성 확인",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628823",
+     "t": "2026-12-02T09:14:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "문근영, 기립성 저 혈압 으로 쓰러져 이마 부상…일어날 때 ‘이 증상’ ...",
+     "link": "https://www.donga.com/news/Health/article/all/20261201/135121237/2",
+     "t": "2026-12-02T07:11:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "만성질환 예방, 정기검진으로 혈압과 혈당 의 작은 변화부터 관리 해야",
+     "link": "https://www.livesnews.com/news/article.html?no=66538",
+     "t": "2026-12-01T12:08:00+09:00",
+     "by": "livesnews.com"
+    },
+    {
+     "title": "KGC, 겨울철 기온 급락에 따른 혈압 상승 위험 짚어…홍삼 혈행 연구 2건...",
+     "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33526",
+     "t": "2026-11-30T12:26:00+09:00",
+     "by": "fieldnews.kr"
+    }
+   ]
+  },
+  {
+   "name": "우유",
+   "kind": "식품·제철",
+   "count": 3,
+   "angles": [
+    "효능",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "치즈 대신 우유 한 잔이 좋은 이유…잠을 방해하는 의외의 음식",
+     "link": "https://kormedi.com/?p=2916859",
+     "t": "2026-12-02T10:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "'바다의 우유' 굴부터 영양 가득 숭어까지… 겨울철 건강 별미[12월 수산...",
+     "link": "https://www.newsis.com/view/NISX20261130_0003888169",
+     "t": "2026-11-30T11:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "비살균 우유, 건강상 추가 이점 근거 부족…세균 감염 위험 주의",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628298",
+     "t": "2026-11-29T15:34:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -709,63 +841,6 @@
    ]
   },
   {
-   "name": "지방간",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "송년회 술잔에 간도 지친다…지방간 방치하면 간암까지",
-     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550352",
-     "t": "2026-12-02T05:52:00+09:00",
-     "by": "kpanews.co.kr"
-    },
-    {
-     "title": "과당에 망가지는 몸, 커피가 살려낼까?... \"당뇨병·지방간 위험 낮춰\"",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70721",
-     "t": "2026-11-30T14:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "지방간 환자가 술까지?…\"심방세동 위험 확 뛴다\"",
-     "link": "https://www.newsis.com/view/NISX20261127_0003886418",
-     "t": "2026-11-29T11:01:00+09:00",
-     "by": "newsis.com"
-    }
-   ]
-  },
-  {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "콜레스테롤 낮추려면 흰쌀 대신 '이 곡물'... 수치 관리 돕는 곡물 5",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70782",
-     "t": "2026-12-02T07:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "운동 후 사우나 15분씩 8주⋯나쁜 콜레스테롤 더 줄었다",
-     "link": "https://kormedi.com/?p=2915983",
-     "t": "2026-12-01T11:04:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "아토피·류마티스 경구 치료제, 투약 초기 콜레스테롤 관리해야",
-     "link": "https://www.segye.com/newsView/20261129506067?OutUrl=naver",
-     "t": "2026-11-29T13:16:00+09:00",
-     "by": "segye.com"
-    }
-   ]
-  },
-  {
    "name": "탈모",
    "kind": "질환·증상",
    "count": 3,
@@ -792,35 +867,6 @@
      "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612011134001&code=9",
      "t": "2026-12-01T11:35:00+09:00",
      "by": "lady.khan.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "문근영, 기립성 저 혈압 으로 쓰러져 이마 부상…일어날 때 ‘이 증상’ ...",
-     "link": "https://www.donga.com/news/Health/article/all/20261201/135121237/2",
-     "t": "2026-12-02T07:11:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "만성질환 예방, 정기검진으로 혈압과 혈당 의 작은 변화부터 관리 해야",
-     "link": "https://www.livesnews.com/news/article.html?no=66538",
-     "t": "2026-12-01T12:08:00+09:00",
-     "by": "livesnews.com"
-    },
-    {
-     "title": "KGC, 겨울철 기온 급락에 따른 혈압 상승 위험 짚어…홍삼 혈행 연구 2건...",
-     "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33526",
-     "t": "2026-11-30T12:26:00+09:00",
-     "by": "fieldnews.kr"
     }
    ]
   },
@@ -935,6 +981,26 @@
    ]
   },
   {
+   "name": "러닝",
+   "kind": "운동·생활",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "SKT 'AI가 만든 독립 운동 가 러닝 코스' 캠페인, 대한민국광고대상 AI 이...",
+     "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255565",
+     "t": "2026-12-02T10:04:00+09:00",
+     "by": "nextdaily.co.kr"
+    },
+    {
+     "title": "SKT, 독립 운동 가 기린 AI 러닝 캠페인으로 광고대상 2관왕",
+     "link": "https://www.newsis.com/view/NISX20261202_0003891815",
+     "t": "2026-12-02T09:14:00+09:00",
+     "by": "newsis.com"
+    }
+   ]
+  },
+  {
    "name": "마그네슘",
    "kind": "영양제",
    "count": 2,
@@ -953,48 +1019,6 @@
      "link": "https://www.insight.co.kr/news/584291",
      "t": "2026-12-01T11:16:00+09:00",
      "by": "insight.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "마늘",
-   "kind": "식품·제철",
-   "count": 2,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "단양 마늘, 항암 효과 있는 알린 함량 다른 지역보다 높다",
-     "link": "https://www.hani.co.kr/arti/area/chungcheong/1289975.html",
-     "t": "2026-12-01T16:02:00+09:00",
-     "by": "hani.co.kr"
-    },
-    {
-     "title": "‘마늘의 고장’ 이유 있었네…충북 단양 석회암 땅서 키우니 성분·크...",
-     "link": "https://www.khan.co.kr/article/202612011133001",
-     "t": "2026-12-01T11:33:00+09:00",
-     "by": "khan.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "면역력",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "기업의 성공을 위한 ‘사회적 면역력’ [이보형의 퍼블릭 어페어즈]",
-     "link": "https://www.sedaily.com/article/20120792?ref=naver",
-     "t": "2026-11-30T16:36:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "효모에서 찾은 항암 면역력, 식이 보충제로 키울 수 있을까",
-     "link": "http://www.cancerline.co.kr/html/27459.html",
-     "t": "2026-11-30T11:12:00+09:00",
-     "by": "cancerline.co.kr"
     }
    ]
   }

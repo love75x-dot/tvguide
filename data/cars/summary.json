@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-02T09:11:00.925137+09:00",
+ "updated": "2026-12-02T10:10:42.018523+09:00",
  "hot": [
   {
+   "name": "X5",
+   "count": 14,
+   "prev": 0,
+   "rise": 1,
+   "moto": false,
+   "why": [
+    "출시",
+    "사전계약"
+   ]
+  },
+  {
    "name": "렉스턴",
-   "count": 9,
+   "count": 10,
    "prev": 1,
    "rise": 75,
    "moto": false,
@@ -11,7 +22,7 @@
   },
   {
    "name": "투싼",
-   "count": 8,
+   "count": 10,
    "prev": 1,
    "rise": 3,
    "moto": false,
@@ -21,7 +32,7 @@
   },
   {
    "name": "아반떼",
-   "count": 6,
+   "count": 7,
    "prev": 0,
    "rise": 0,
    "moto": false,
@@ -29,6 +40,14 @@
     "판매 1위",
     "중고차 시세"
    ]
+  },
+  {
+   "name": "토레스",
+   "count": 3,
+   "prev": 0,
+   "rise": 0,
+   "moto": false,
+   "why": []
   },
   {
    "name": "그랑 콜레오스",
@@ -52,20 +71,12 @@
    "name": "모델 3",
    "count": 2,
    "prev": 1,
-   "rise": -25,
+   "rise": 8,
    "moto": false,
    "why": [
     "중고차 시세",
     "리콜"
    ]
-  },
-  {
-   "name": "토레스",
-   "count": 2,
-   "prev": 0,
-   "rise": 0,
-   "moto": false,
-   "why": []
   },
   {
    "name": "EV3",
@@ -84,16 +95,6 @@
    "rise": 10,
    "moto": false,
    "why": []
-  },
-  {
-   "name": "X5",
-   "count": 2,
-   "prev": 0,
-   "rise": 1,
-   "moto": false,
-   "why": [
-    "사전계약"
-   ]
   }
  ],
  "calendar": [

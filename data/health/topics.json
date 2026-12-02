@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:08:39.733211+09:00",
+ "updated": "2026-12-03T02:11:01.857068+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -688,6 +688,47 @@
    ]
   },
   {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "“뇌에 치명적”… 치매 위험 높이는 ‘최악의 음식’ 4가지",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/02/2026120202022.html",
+     "t": "2026-12-03T02:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "매일 조금이라도 운동하면 치매 줄어… 운동은 뇌 건강 을 위한 적립식 ...",
+     "link": "https://www.chosun.com/medical/2026/12/03/5SO4ZSWK4FEANNSC252PB2FXWE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-03T00:40:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "치매 고위험 유전자 콕집어 맞춤처방",
+     "link": "https://www.mk.co.kr/article/12222884",
+     "t": "2026-12-01T16:04:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "걷고 수영하면 치매 위험 24% 뚝…그런데 '이것'하면 20% 높아졌다 [매일...",
+     "link": "https://www.imaeil.com/page/view/2026113016130004960",
+     "t": "2026-11-30T16:47:00+09:00",
+     "by": "imaeil.com"
+    },
+    {
+     "title": "놀면서 움직이면 치매 위험 ↓ 일하면서 움직이면 치매 위험 ↑",
+     "link": "http://www.whosaeng.com/175740",
+     "t": "2026-11-30T11:14:00+09:00",
+     "by": "whosaeng.com"
+    }
+   ]
+  },
+  {
    "name": "두통",
    "kind": "질환·증상",
    "count": 4,
@@ -722,36 +763,34 @@
    ]
   },
   {
-   "name": "치매",
-   "kind": "질환·증상",
+   "name": "러닝",
+   "kind": "운동·생활",
    "count": 4,
-   "angles": [
-    "부작용"
-   ],
+   "angles": [],
    "items": [
     {
-     "title": "매일 조금이라도 운동하면 치매 줄어… 운동은 뇌 건강 을 위한 적립식 ...",
-     "link": "https://www.chosun.com/medical/2026/12/03/5SO4ZSWK4FEANNSC252PB2FXWE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-03T00:40:00+09:00",
-     "by": "chosun.com"
+     "title": "“걷기 운동 만 해” 이경실처럼 나이 탓 안 뛰는 사람, ‘슬로우 러닝’...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/02/2026120201955.html",
+     "t": "2026-12-03T01:31:00+09:00",
+     "by": "health.chosun.com"
     },
     {
-     "title": "치매 고위험 유전자 콕집어 맞춤처방",
-     "link": "https://www.mk.co.kr/article/12222884",
-     "t": "2026-12-01T16:04:00+09:00",
-     "by": "mk.co.kr"
+     "title": "SK텔레콤, 독립 운동 가 1만8776명 기록 AI로 분석…전국 러닝 코스로 구현",
+     "link": "https://www.sportschosun.com/life/2026-12-02/202612020100016540000912",
+     "t": "2026-12-02T17:58:00+09:00",
+     "by": "sportschosun.com"
     },
     {
-     "title": "걷고 수영하면 치매 위험 24% 뚝…그런데 '이것'하면 20% 높아졌다 [매일...",
-     "link": "https://www.imaeil.com/page/view/2026113016130004960",
-     "t": "2026-11-30T16:47:00+09:00",
-     "by": "imaeil.com"
+     "title": "독립 운동 가 1만8776명의 발자취를 러닝 코스로…SKT, 광고대상 2관왕",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568044",
+     "t": "2026-12-02T13:00:00+09:00",
+     "by": "joongangenews.com"
     },
     {
-     "title": "놀면서 움직이면 치매 위험 ↓ 일하면서 움직이면 치매 위험 ↑",
-     "link": "http://www.whosaeng.com/175740",
-     "t": "2026-11-30T11:14:00+09:00",
-     "by": "whosaeng.com"
+     "title": "SKT 'AI가 만든 독립 운동 가 러닝 코스' 캠페인, 대한민국광고대상 AI 이...",
+     "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255565",
+     "t": "2026-12-02T10:04:00+09:00",
+     "by": "nextdaily.co.kr"
     }
    ]
   },
@@ -780,32 +819,6 @@
      "link": "https://www.segye.com/newsView/20261130509290?OutUrl=naver",
      "t": "2026-11-30T13:38:00+09:00",
      "by": "segye.com"
-    }
-   ]
-  },
-  {
-   "name": "러닝",
-   "kind": "운동·생활",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "SK텔레콤, 독립 운동 가 1만8776명 기록 AI로 분석…전국 러닝 코스로 구현",
-     "link": "https://www.sportschosun.com/life/2026-12-02/202612020100016540000912",
-     "t": "2026-12-02T17:58:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "독립 운동 가 1만8776명의 발자취를 러닝 코스로…SKT, 광고대상 2관왕",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568044",
-     "t": "2026-12-02T13:00:00+09:00",
-     "by": "joongangenews.com"
-    },
-    {
-     "title": "SKT 'AI가 만든 독립 운동 가 러닝 코스' 캠페인, 대한민국광고대상 AI 이...",
-     "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255565",
-     "t": "2026-12-02T10:04:00+09:00",
-     "by": "nextdaily.co.kr"
     }
    ]
   },
@@ -981,6 +994,29 @@
    ]
   },
   {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 2,
+   "angles": [
+    "효능",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "“걷기 운동 만 해” 이경실처럼 나이 탓 안 뛰는 사람, ‘슬로우 러닝’...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/02/2026120201955.html",
+     "t": "2026-12-03T01:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "송건우 시의원 \" 걷기 인센티브, 진영논리 아닌 예방 효과 로 평가해야\"",
+     "link": "https://www.newspim.com/news/view/20261130000351",
+     "t": "2026-11-30T10:12:00+09:00",
+     "by": "newspim.com"
+    }
+   ]
+  },
+  {
    "name": "고지혈증",
    "kind": "질환·증상",
    "count": 2,
@@ -1019,28 +1055,6 @@
      "link": "https://www.widedaily.com/news/articleView.html?idxno=305140",
      "t": "2026-12-01T09:56:00+09:00",
      "by": "widedaily.com"
-    }
-   ]
-  },
-  {
-   "name": "마그네슘",
-   "kind": "영양제",
-   "count": 2,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "정관장, 어린이 건강기능식품 에 칼슘·마그네슘 추가",
-     "link": "https://www.datasom.co.kr/news/articleView.html?idxno=211073",
-     "t": "2026-12-01T12:56:00+09:00",
-     "by": "datasom.co.kr"
-    },
-    {
-     "title": "물 없이 하루 한 포로 칼슘·마그네슘 섭취... 정관장, 어린이용 '아이칼...",
-     "link": "https://www.insight.co.kr/news/584291",
-     "t": "2026-12-01T11:16:00+09:00",
-     "by": "insight.co.kr"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:08:31.305384+09:00",
+ "updated": "2026-12-02T21:10:59.194521+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -87,7 +87,7 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 22,
+   "count": 21,
    "angles": [
     "부작용",
     "에 좋은"
@@ -169,7 +169,7 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 16,
+   "count": 17,
    "angles": [
     "부작용",
     "에 좋은",
@@ -181,6 +181,12 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628831",
      "t": "2026-12-02T18:22:00+09:00",
      "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "구례군, 건강증진 '특별시장 표창'···고혈압·당뇨병 예방 관리 공로",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499957",
+     "t": "2026-12-02T18:19:00+09:00",
+     "by": "enewstoday.co.kr"
     },
     {
      "title": "임신 중 고혈압 위험한 이유…\"이후 주요 심혈관 사건 위험 2배\"",
@@ -199,12 +205,6 @@
      "link": "https://www.jejumaeil.net/news/articleView.html?idxno=407333",
      "t": "2026-12-02T11:46:00+09:00",
      "by": "jejumaeil.net"
-    },
-    {
-     "title": "서귀포시, 고혈압·당뇨병등록교육센터 민간위탁 수탁기관 선정",
-     "link": "https://www.jejudomin.co.kr/news/articleView.html?idxno=402982",
-     "t": "2026-12-02T11:08:00+09:00",
-     "by": "jejudomin.co.kr"
     }
    ]
   },
@@ -754,41 +754,6 @@
    ]
   },
   {
-   "name": "위암",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "당뇨병 있으면서 저체중 심하면··· 식도암·위암·대장암 사망 위험 ...",
-     "link": "https://www.khan.co.kr/article/202612021443001",
-     "t": "2026-12-02T14:43:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "매일 먹는 '이 음식'이 문제?... 위암 위험 높이는 식탁 속 음식 5가지",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70738",
-     "t": "2026-12-02T14:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "[송교영의 위암 올댓가이드] 항암치료 중 손발저림 참으면 안 되는 이유",
-     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60218",
-     "t": "2026-12-02T09:08:00+09:00",
-     "by": "koreahealthlog.com"
-    },
-    {
-     "title": "한국의 구내식당 식단을 보면 위암·대장암 발생률이 높은 이유를 알 수...",
-     "link": "https://weekly.khan.co.kr/article/202611302248001",
-     "t": "2026-11-30T22:48:00+09:00",
-     "by": "weekly.khan.co.kr"
-    }
-   ]
-  },
-  {
    "name": "혈압",
    "kind": "질환·증상",
    "count": 4,
@@ -876,6 +841,35 @@
      "link": "https://www.newsis.com/view/NISX20261130_0003888169",
      "t": "2026-11-30T11:00:00+09:00",
      "by": "newsis.com"
+    }
+   ]
+  },
+  {
+   "name": "위암",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "당뇨병 있으면서 저체중 심하면··· 식도암·위암·대장암 사망 위험 ...",
+     "link": "https://www.khan.co.kr/article/202612021443001",
+     "t": "2026-12-02T14:43:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "매일 먹는 '이 음식'이 문제?... 위암 위험 높이는 식탁 속 음식 5가지",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70738",
+     "t": "2026-12-02T14:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "한국의 구내식당 식단을 보면 위암·대장암 발생률이 높은 이유를 알 수...",
+     "link": "https://weekly.khan.co.kr/article/202611302248001",
+     "t": "2026-11-30T22:48:00+09:00",
+     "by": "weekly.khan.co.kr"
     }
    ]
   },

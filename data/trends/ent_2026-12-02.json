@@ -272,7 +272,7 @@
     }
    ],
    "first": "00:10",
-   "last": "20:08",
+   "last": "21:10",
    "best": 1,
    "hours": [
     "00:10",
@@ -296,15 +296,16 @@
     "17:48",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 4
+    "nate_pop": 11,
+    "nate_int": 5
    },
    "count": 12,
    "inrank": true
@@ -452,7 +453,7 @@
     }
    ],
    "first": "00:10",
-   "last": "20:08",
+   "last": "21:10",
    "best": 2,
    "hours": [
     "00:10",
@@ -476,15 +477,16 @@
     "17:48",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 7,
-    "nate_int": 2
+    "nate_pop": 10,
+    "nate_int": 4
    },
    "count": 19,
    "inrank": true
@@ -640,7 +642,7 @@
     }
    ],
    "first": "00:10",
-   "last": "20:08",
+   "last": "21:10",
    "best": 1,
    "hours": [
     "00:10",
@@ -664,15 +666,16 @@
     "17:48",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 14
+    "nate_pop": 15,
+    "nate_int": 12
    },
    "count": 9,
    "inrank": true
@@ -814,12 +817,14 @@
    "titles": [
     "별 \"♥하하, 나 안 만났으면 무조건 이혼\"…'결혼 신분 세탁' 폭로 이은 돌...",
     "아만다 사이프리드, 결혼 9년 만에 이혼 \"한동안 별거 중\" [ST@할리웃]",
-    "아만다 사이프리드, 10살 연상 남편과 파경…별거 3개월 만 '이혼 소송' 시..."
+    "아만다 사이프리드, 10살 연상 남편과 파경…별거 3개월 만 '이혼 소송' 시...",
+    "'이혼' 황신혜, 결혼에 회의적인 40대에…\"갔다 오더라도 가는 게 좋아\" ('..."
    ],
    "links": [
     "https://news.nate.com/view/20261201n38839",
     "https://news.nate.com/view/20261202n28420",
-    "https://news.nate.com/view/20261202n23581"
+    "https://news.nate.com/view/20261202n23581",
+    "https://news.nate.com/view/20261202n36696"
    ],
    "articles": [
     {
@@ -836,10 +841,15 @@
      "title": "아만다 사이프리드, 10살 연상 남편과 파경…별거 3개월 만 '이혼 소송' 시...",
      "link": "https://news.nate.com/view/20261202n23581",
      "media": "TV리포트"
+    },
+    {
+     "title": "'이혼' 황신혜, 결혼에 회의적인 40대에…\"갔다 오더라도 가는 게 좋아\" ('...",
+     "link": "https://news.nate.com/view/20261202n36696",
+     "media": "TV리포트"
     }
    ],
    "first": "00:10",
-   "last": "19:08",
+   "last": "21:10",
    "best": 8,
    "hours": [
     "00:10",
@@ -854,15 +864,19 @@
     "09:10",
     "17:48",
     "18:08",
-    "19:08"
+    "19:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
-   "now": {},
-   "count": 3,
-   "inrank": false
+   "now": {
+    "nate_pop": 26,
+    "nate_int": 48
+   },
+   "count": 4,
+   "inrank": true
   },
   {
    "id": "c12",
@@ -994,7 +1008,7 @@
     }
    ],
    "first": "00:10",
-   "last": "20:08",
+   "last": "21:10",
    "best": 5,
    "hours": [
     "00:10",
@@ -1010,7 +1024,8 @@
     "17:48",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
@@ -1018,7 +1033,7 @@
    ],
    "now": {
     "nate_pop": 6,
-    "nate_int": 10
+    "nate_int": 9
    },
    "count": 3,
    "inrank": true
@@ -1201,7 +1216,7 @@
     }
    ],
    "first": "00:10",
-   "last": "20:08",
+   "last": "21:10",
    "best": 14,
    "hours": [
     "00:10",
@@ -1225,7 +1240,8 @@
     "17:48",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
@@ -1645,11 +1661,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 49
-   },
+   "now": {},
    "count": 4,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c28",
@@ -2196,7 +2210,7 @@
     }
    ],
    "first": "07:10",
-   "last": "20:08",
+   "last": "21:10",
    "best": 1,
    "hours": [
     "07:10",
@@ -2213,15 +2227,16 @@
     "17:48",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 17,
-    "nate_int": 18
+    "nate_pop": 19,
+    "nate_int": 17
    },
    "count": 5,
    "inrank": true
@@ -2231,11 +2246,15 @@
    "title": "화사, 대만 공연 중 마이크가 객석으로 휙…대형 사고 후 보인 돌발 행...",
    "titles": [
     "화사, 대만 공연 중 마이크가 객석으로 휙…대형 사고 후 보인 돌발 행...",
-    "화사, 콘서트 중 관객석으로 마이크 날려…사고 직후 보인 행동 '눈길'"
+    "화사, 콘서트 중 관객석으로 마이크 날려…사고 직후 보인 행동 '눈길'",
+    "서인영, 시상식 드레스 터지는 대형 사고…\"아 미치겠네\" (개과천선)",
+    "[단독] 서인영, ♥예비남편과 찍은 웨딩화보 단독 입수…순백의 드레스 입..."
    ],
    "links": [
     "https://news.nate.com/view/20261202n02241",
-    "https://news.nate.com/view/20261202n05715"
+    "https://news.nate.com/view/20261202n05715",
+    "https://news.nate.com/view/20261202n36154",
+    "https://news.nate.com/view/20261202n06761"
    ],
    "articles": [
     {
@@ -2247,11 +2266,21 @@
      "title": "화사, 콘서트 중 관객석으로 마이크 날려…사고 직후 보인 행동 '눈길'",
      "link": "https://news.nate.com/view/20261202n05715",
      "media": "스포츠서울"
+    },
+    {
+     "title": "서인영, 시상식 드레스 터지는 대형 사고…\"아 미치겠네\" (개과천선)",
+     "link": "https://news.nate.com/view/20261202n36154",
+     "media": "엑스포츠뉴스"
+    },
+    {
+     "title": "[단독] 서인영, ♥예비남편과 찍은 웨딩화보 단독 입수…순백의 드레스 입...",
+     "link": "https://news.nate.com/view/20261202n06761",
+     "media": "일간스포츠"
     }
    ],
    "first": "07:10",
-   "last": "14:08",
-   "best": 4,
+   "last": "21:10",
+   "best": 2,
    "hours": [
     "07:10",
     "08:10",
@@ -2260,15 +2289,19 @@
     "11:10",
     "12:10",
     "13:10",
-    "14:08"
+    "14:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
-   "now": {},
-   "count": 2,
-   "inrank": false
+   "now": {
+    "nate_pop": 2,
+    "nate_int": 2
+   },
+   "count": 4,
+   "inrank": true
   },
   {
    "id": "c43",
@@ -2323,7 +2356,7 @@
     }
    ],
    "first": "08:10",
-   "last": "20:08",
+   "last": "21:10",
    "best": 7,
    "hours": [
     "08:10",
@@ -2339,14 +2372,15 @@
     "17:48",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 37
+    "nate_int": 36
    },
    "count": 1,
    "inrank": true
@@ -2404,7 +2438,7 @@
     }
    ],
    "first": "08:10",
-   "last": "20:08",
+   "last": "21:10",
    "best": 6,
    "hours": [
     "08:10",
@@ -2420,14 +2454,15 @@
     "17:48",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 25
+    "nate_int": 27
    },
    "count": 1,
    "inrank": true
@@ -2651,12 +2686,14 @@
    "titles": [
     "[단독] 서인영, ♥예비남편과 찍은 웨딩화보 단독 입수…순백의 드레스...",
     "[단독] 서인영 새 출발 본격…♥최지훈과 로맨틱 웨딩화보→12월 26일 교회...",
-    "'12월 재혼' 서인영, 꼴값 떨었다더니…6살 연상 ♥예비 신랑과 심플한 웨..."
+    "'12월 재혼' 서인영, 꼴값 떨었다더니…6살 연상 ♥예비 신랑과 심플한 웨...",
+    "[포토] 서인영 '사랑스러운 예비신부의 하트'"
    ],
    "links": [
     "https://news.nate.com/view/20261202n06761",
     "https://news.nate.com/view/20261202n07312",
-    "https://news.nate.com/view/20261202n28007"
+    "https://news.nate.com/view/20261202n28007",
+    "https://news.nate.com/view/20261202n33904"
    ],
    "articles": [
     {
@@ -2673,10 +2710,15 @@
      "title": "'12월 재혼' 서인영, 꼴값 떨었다더니…6살 연상 ♥예비 신랑과 심플한 웨...",
      "link": "https://news.nate.com/view/20261202n28007",
      "media": "뉴스엔"
+    },
+    {
+     "title": "[포토] 서인영 '사랑스러운 예비신부의 하트'",
+     "link": "https://news.nate.com/view/20261202n33904",
+     "media": "스포츠조선"
     }
    ],
    "first": "10:10",
-   "last": "20:08",
+   "last": "21:10",
    "best": 1,
    "hours": [
     "10:10",
@@ -2690,17 +2732,17 @@
     "17:48",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 30
+    "nate_int": 50
    },
-   "count": 3,
+   "count": 4,
    "inrank": true
   },
   {
@@ -2734,7 +2776,7 @@
     }
    ],
    "first": "10:10",
-   "last": "20:08",
+   "last": "21:10",
    "best": 5,
    "hours": [
     "10:10",
@@ -2748,14 +2790,15 @@
     "17:48",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 36
+    "nate_int": 35
    },
    "count": 3,
    "inrank": true
@@ -2938,7 +2981,7 @@
     }
    ],
    "first": "11:10",
-   "last": "20:08",
+   "last": "21:10",
    "best": 2,
    "hours": [
     "11:10",
@@ -2951,7 +2994,8 @@
     "17:48",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
@@ -2959,7 +3003,7 @@
    ],
    "now": {
     "nate_pop": 20,
-    "nate_int": 19
+    "nate_int": 23
    },
    "count": 2,
    "inrank": true
@@ -3014,11 +3058,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 43
-   },
+   "now": {},
    "count": 3,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c62",
@@ -3072,7 +3114,7 @@
     }
    ],
    "first": "11:10",
-   "last": "20:08",
+   "last": "21:10",
    "best": 6,
    "hours": [
     "11:10",
@@ -3085,15 +3127,16 @@
     "17:48",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 27,
-    "nate_int": 20
+    "nate_pop": 30,
+    "nate_int": 25
    },
    "count": 1,
    "inrank": true
@@ -3197,11 +3240,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 31
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c67",
@@ -3271,7 +3312,7 @@
     }
    ],
    "first": "12:10",
-   "last": "20:08",
+   "last": "21:10",
    "best": 2,
    "hours": [
     "12:10",
@@ -3283,15 +3324,16 @@
     "17:48",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 16,
-    "nate_int": 11
+    "nate_pop": 17,
+    "nate_int": 10
    },
    "count": 2,
    "inrank": true
@@ -3395,7 +3437,7 @@
     }
    ],
    "first": "12:10",
-   "last": "20:08",
+   "last": "21:10",
    "best": 4,
    "hours": [
     "12:10",
@@ -3404,15 +3446,16 @@
     "17:48",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 15
+    "nate_pop": 14,
+    "nate_int": 18
    },
    "count": 3,
    "inrank": true
@@ -3502,11 +3545,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 34
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c74",
@@ -3765,7 +3806,7 @@
     }
    ],
    "first": "15:08",
-   "last": "20:08",
+   "last": "21:10",
    "best": 4,
    "hours": [
     "15:08",
@@ -3774,14 +3815,15 @@
     "17:48",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 25,
+    "nate_pop": 28,
     "nate_int": 29
    },
    "count": 2,
@@ -3894,7 +3936,7 @@
     }
    ],
    "first": "16:08",
-   "last": "20:08",
+   "last": "21:10",
    "best": 1,
    "hours": [
     "16:08",
@@ -3902,14 +3944,15 @@
     "17:48",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 23
+    "nate_int": 34
    },
    "count": 1,
    "inrank": true
@@ -3945,12 +3988,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_pop": 30,
-    "nate_int": 40
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c87",
@@ -3990,11 +4030,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 50
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c88",
@@ -4013,7 +4051,7 @@
     }
    ],
    "first": "16:08",
-   "last": "20:08",
+   "last": "21:10",
    "best": 11,
    "hours": [
     "16:08",
@@ -4021,15 +4059,16 @@
     "17:48",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 17
+    "nate_pop": 24,
+    "nate_int": 20
    },
    "count": 1,
    "inrank": true
@@ -4165,22 +4204,23 @@
     }
    ],
    "first": "17:10",
-   "last": "20:08",
+   "last": "21:10",
    "best": 2,
    "hours": [
     "17:10",
     "17:48",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
-    "nate_int": 9
+    "nate_pop": 16,
+    "nate_int": 28
    },
    "count": 2,
    "inrank": true
@@ -4216,22 +4256,23 @@
     }
    ],
    "first": "17:10",
-   "last": "20:08",
+   "last": "21:10",
    "best": 3,
    "hours": [
     "17:10",
     "17:48",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 6
+    "nate_pop": 9,
+    "nate_int": 7
    },
    "count": 3,
    "inrank": true
@@ -4284,14 +4325,15 @@
     }
    ],
    "first": "17:10",
-   "last": "20:08",
+   "last": "21:10",
    "best": 12,
    "hours": [
     "17:10",
     "17:48",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_int",
@@ -4299,7 +4341,7 @@
    ],
    "now": {
     "nate_pop": 18,
-    "nate_int": 28
+    "nate_int": 39
    },
    "count": 1,
    "inrank": true
@@ -4352,21 +4394,22 @@
     }
    ],
    "first": "17:48",
-   "last": "20:08",
+   "last": "21:10",
    "best": 5,
    "hours": [
     "17:48",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 15,
-    "nate_int": 16
+    "nate_pop": 23,
+    "nate_int": 22
    },
    "count": 1,
    "inrank": true
@@ -4451,11 +4494,12 @@
     }
    ],
    "first": "19:08",
-   "last": "20:08",
+   "last": "21:10",
    "best": 1,
    "hours": [
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
@@ -4492,19 +4536,20 @@
     }
    ],
    "first": "19:08",
-   "last": "20:08",
+   "last": "21:10",
    "best": 2,
    "hours": [
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 2,
-    "nate_int": 7
+    "nate_pop": 3,
+    "nate_int": 8
    },
    "count": 2,
    "inrank": true
@@ -4533,18 +4578,19 @@
     }
    ],
    "first": "19:08",
-   "last": "20:08",
+   "last": "21:10",
    "best": 3,
    "hours": [
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3,
+    "nate_pop": 4,
     "nate_int": 3
    },
    "count": 2,
@@ -4574,19 +4620,20 @@
     }
    ],
    "first": "19:08",
-   "last": "20:08",
-   "best": 24,
+   "last": "21:10",
+   "best": 12,
    "hours": [
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 29,
-    "nate_int": 41
+    "nate_pop": 12,
+    "nate_int": 16
    },
    "count": 2,
    "inrank": true
@@ -4608,18 +4655,19 @@
     }
    ],
    "first": "20:08",
-   "last": "20:08",
+   "last": "21:10",
    "best": 4,
    "hours": [
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
-    "nate_int": 5
+    "nate_pop": 5,
+    "nate_int": 6
    },
    "count": 1,
    "inrank": true
@@ -4628,31 +4676,41 @@
    "id": "c105",
    "title": "[단독]\"하…반대…\" 정경미 한숨에도 ♥윤형빈, 결국 KBS 극회장 3년...",
    "titles": [
-    "[단독]\"하…반대…\" 정경미 한숨에도 ♥윤형빈, 결국 KBS 극회장 3년..."
+    "[단독]\"하…반대…\" 정경미 한숨에도 ♥윤형빈, 결국 KBS 극회장 3년...",
+    "[단독] KBS 윤형빈·MBC 김장열·SBS 안시우, 코미디언 극회장 당선 ..."
    ],
    "links": [
-    "https://news.nate.com/view/20261202n35588"
+    "https://news.nate.com/view/20261202n35588",
+    "https://news.nate.com/view/20261202n32881"
    ],
    "articles": [
     {
      "title": "[단독]\"하…반대…\" 정경미 한숨에도 ♥윤형빈, 결국 KBS 극회장 3년...",
      "link": "https://news.nate.com/view/20261202n35588",
      "media": "MK스포츠"
+    },
+    {
+     "title": "[단독] KBS 윤형빈·MBC 김장열·SBS 안시우, 코미디언 극회장 당선 ...",
+     "link": "https://news.nate.com/view/20261202n32881",
+     "media": "MK스포츠"
     }
    ],
    "first": "20:08",
-   "last": "20:08",
+   "last": "21:10",
    "best": 5,
    "hours": [
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
-    "nate_pop"
+    "nate_pop",
+    "nate_int"
    ],
    "now": {
-    "nate_pop": 5
+    "nate_pop": 7,
+    "nate_int": 11
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -4672,18 +4730,19 @@
     }
    ],
    "first": "20:08",
-   "last": "20:08",
+   "last": "21:10",
    "best": 13,
    "hours": [
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 13
+    "nate_pop": 22,
+    "nate_int": 40
    },
    "count": 1,
    "inrank": true
@@ -4705,16 +4764,19 @@
     }
    ],
    "first": "20:08",
-   "last": "20:08",
-   "best": 24,
+   "last": "21:10",
+   "best": 8,
    "hours": [
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
-    "nate_pop"
+    "nate_pop",
+    "nate_int"
    ],
    "now": {
-    "nate_pop": 24
+    "nate_pop": 8,
+    "nate_int": 14
    },
    "count": 1,
    "inrank": true
@@ -4736,18 +4798,18 @@
     }
    ],
    "first": "20:08",
-   "last": "20:08",
+   "last": "21:10",
    "best": 26,
    "hours": [
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 39
+    "nate_int": 45
    },
    "count": 1,
    "inrank": true
@@ -4769,16 +4831,17 @@
     }
    ],
    "first": "20:08",
-   "last": "20:08",
-   "best": 45,
+   "last": "21:10",
+   "best": 42,
    "hours": [
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 45
+    "nate_int": 42
    },
    "count": 1,
    "inrank": true
@@ -4787,31 +4850,112 @@
    "id": "c110",
    "title": "[ST포토] 서인영, 'S라인 뽐내며'",
    "titles": [
-    "[ST포토] 서인영, 'S라인 뽐내며'"
+    "[ST포토] 서인영, 'S라인 뽐내며'",
+    "서인영 '짬에서 나오는 바이브'[엑's HD포토]"
    ],
    "links": [
-    "https://news.nate.com/view/20261202n32611"
+    "https://news.nate.com/view/20261202n32611",
+    "https://news.nate.com/view/20261202n33741"
    ],
    "articles": [
     {
      "title": "[ST포토] 서인영, 'S라인 뽐내며'",
      "link": "https://news.nate.com/view/20261202n32611",
      "media": "스포츠투데이"
+    },
+    {
+     "title": "서인영 '짬에서 나오는 바이브'[엑's HD포토]",
+     "link": "https://news.nate.com/view/20261202n33741",
+     "media": "엑스포츠뉴스"
     }
    ],
    "first": "20:08",
-   "last": "20:08",
-   "best": 47,
+   "last": "21:10",
+   "best": 44,
    "hours": [
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
+    "nate_int": 44
+   },
+   "count": 2,
+   "inrank": true
+  },
+  {
+   "id": "c111",
+   "title": "\"♥문원이 살림 못하게 해\" 신지, 가족들에 은근 '사랑꾼' 자랑",
+   "titles": [
+    "\"♥문원이 살림 못하게 해\" 신지, 가족들에 은근 '사랑꾼' 자랑"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261202n36482"
+   ],
+   "articles": [
+    {
+     "title": "\"♥문원이 살림 못하게 해\" 신지, 가족들에 은근 '사랑꾼' 자랑",
+     "link": "https://news.nate.com/view/20261202n36482",
+     "media": "OSEN"
+    }
+   ],
+   "first": "21:10",
+   "last": "21:10",
+   "best": 21,
+   "hours": [
+    "21:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 21,
     "nate_int": 47
    },
    "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c112",
+   "title": "정지소 '확 달라진 분위기'[엑's HD포토]",
+   "titles": [
+    "정지소 '확 달라진 분위기'[엑's HD포토]",
+    "[포토] 정지소 '아이처럼 해맑은 미소'"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261202n34237",
+    "https://news.nate.com/view/20261202n34498"
+   ],
+   "articles": [
+    {
+     "title": "정지소 '확 달라진 분위기'[엑's HD포토]",
+     "link": "https://news.nate.com/view/20261202n34237",
+     "media": "엑스포츠뉴스"
+    },
+    {
+     "title": "[포토] 정지소 '아이처럼 해맑은 미소'",
+     "link": "https://news.nate.com/view/20261202n34498",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "21:10",
+   "last": "21:10",
+   "best": 25,
+   "hours": [
+    "21:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 25,
+    "nate_int": 41
+   },
+   "count": 2,
    "inrank": true
   }
  ],
@@ -4991,9 +5135,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "21:10",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-02T20:08:25.222772+09:00",
+ "updated": "2026-12-02T21:10:49.796917+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-02T11:10:57.134647+09:00",
+ "updated": "2026-12-02T12:10:57.529834+09:00",
  "hot": [
   {
    "name": "X5",
-   "count": 20,
+   "count": 23,
    "prev": 0,
    "rise": 1,
    "moto": false,
@@ -50,6 +50,16 @@
    "why": []
   },
   {
+   "name": "GV90",
+   "count": 2,
+   "prev": 0,
+   "rise": -22,
+   "moto": false,
+   "why": [
+    "가격 인하"
+   ]
+  },
+  {
    "name": "G80",
    "count": 2,
    "prev": 1,
@@ -66,17 +76,6 @@
    "rise": 0,
    "moto": false,
    "why": []
-  },
-  {
-   "name": "모델 3",
-   "count": 2,
-   "prev": 1,
-   "rise": 8,
-   "moto": false,
-   "why": [
-    "중고차 시세",
-    "리콜"
-   ]
   },
   {
    "name": "그랜저",

@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-03T07:10:42.196029+09:00",
+ "updated": "2026-12-03T08:09:27.545011+09:00",
  "all": [
   {
    "name": "경기남부광역철도",
    "count": 18,
    "pinned": true,
    "items": [
+    {
+     "title": "[전국 주요 신문 톱뉴스](3일 조간)",
+     "link": "https://www.yna.co.kr/view/AKR20261203019000011?input=1195m",
+     "t": "2026-12-03T08:00:00+09:00",
+     "by": "yna.co.kr"
+    },
     {
      "title": "'103조' 규모 국가 철도 망 계획, 4일 공청회서 사업 윤곽",
      "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1338429",
@@ -29,228 +35,222 @@
      "link": "https://view.asiae.co.kr/article/2026120218580668237",
      "t": "2026-12-02T18:58:00+09:00",
      "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "‘JTX’ 추진 심사 막바지… 동탄지선 포함될까 촉각",
-     "link": "https://www.kyeongin.com/article/1775852",
-     "t": "2026-12-02T18:44:00+09:00",
-     "by": "kyeongin.com"
-    }
-   ]
-  },
-  {
-   "name": "국회 통과",
-   "count": 11,
-   "items": [
-    {
-     "title": "[인사이트 뉴스] 825조 슈퍼예산 국회 통과…여야 막판 합의로 4.1조원 ...",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9145",
-     "t": "2026-12-03T06:24:00+09:00",
-     "by": "moneystorm.kr"
-    },
-    {
-     "title": "[출근길 브리핑-12월 3일] 825조 슈퍼예산 국회 통과·시진핑-김정은 이...",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905350",
-     "t": "2026-12-03T06:00:00+09:00",
-     "by": "newsworks.co.kr"
-    },
-    {
-     "title": "1주택자 종부세 공제 14억 국회 통과…실거주·비거주 차이는?",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632780",
-     "t": "2026-12-03T00:24:00+09:00",
-     "by": "cbci.co.kr"
-    },
-    {
-     "title": "825조 원 '슈퍼예산' 국회 통과…미래대응기금 신설 확정",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173509",
-     "t": "2026-12-03T00:08:00+09:00",
-     "by": "iminju.net"
-    },
-    {
-     "title": "내년 예산 825조원 국회 통과…노인일자리 130만개·새출발기금 7000억",
-     "link": "https://www.ajunews.com/view/20261202220637744",
-     "t": "2026-12-02T23:54:00+09:00",
-     "by": "ajunews.com"
-    }
-   ]
-  },
-  {
-   "name": "금리",
-   "count": 21,
-   "items": [
-    {
-     "title": "고신용자도 못 피한 고 금리 …가계 덮친 '이자 폭탄' [벼랑끝 민생금융③...",
-     "link": "https://www.dailian.co.kr/news/view/1722057/?sc=Naver",
-     "t": "2026-12-03T07:08:00+09:00",
-     "by": "dailian.co.kr"
-    },
-    {
-     "title": "집값 폭락해도 금리 치솟으면 내 집 마련 어렵다 ... \" 금리 가 경제 베어...",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=467308",
-     "t": "2026-12-03T07:06:00+09:00",
-     "by": "queen.co.kr"
-    },
-    {
-     "title": "기업 밀고 가계 조이자…주담대 5% 육박, 역대급 금리 역전",
-     "link": "https://www.dailian.co.kr/news/view/1722653/?sc=Naver",
-     "t": "2026-12-03T07:04:00+09:00",
-     "by": "dailian.co.kr"
-    },
-    {
-     "title": "“ 금리 1%p 오르면 이자만 400억 더 부담”…건설사 ‘비상’",
-     "link": "https://www.dailian.co.kr/news/view/1722544/?sc=Naver",
-     "t": "2026-12-03T07:00:00+09:00",
-     "by": "dailian.co.kr"
-    },
-    {
-     "title": "WTI '또 급등'...美국채 금리 & 달러가치 '또 상승', 엔화환율 '보합'",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173718",
-     "t": "2026-12-03T07:00:00+09:00",
-     "by": "choicenews.co.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 20,
+   "count": 23,
    "items": [
     {
-     "title": "반도체 브랜드평판 '삼성전자 독주'…SK하이닉스 15% 하락",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612030032",
-     "t": "2026-12-03T07:10:00+09:00",
-     "by": "bntnews.co.kr"
+     "title": "젠슨 사흘간 의회 출입…엔비디아 하락에 반도체 약세",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55475",
+     "t": "2026-12-03T08:04:00+09:00",
+     "by": "koreareport.co.kr"
     },
     {
-     "title": "\"젠슨 황 CEO, 마침내 AI 반도체 우회 유출 인정\"...美 여야, 비판 이어가...",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612030009&t=NN",
-     "t": "2026-12-03T07:07:00+09:00",
-     "by": "wowtv.co.kr"
+     "title": "반도체 초과 세수 '미래대응기금' 신설…실거주 1주택 종부세 공제 14억",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436246",
+     "t": "2026-12-03T08:02:00+09:00",
+     "by": "dailysportshankook.co.kr"
     },
     {
-     "title": "반도체 세수로 825조원 풀고 국채 줄였다…슈퍼예산, 7대 전략산업 '훈풍...",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304670",
-     "t": "2026-12-03T07:02:00+09:00",
-     "by": "financialpost.co.kr"
+     "title": "[3분증시] 뉴욕증시, 반도체 약세 속 혼조 마감",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261203075431a9d",
+     "t": "2026-12-03T07:55:00+09:00",
+     "by": "yonhapnewstv.co.kr"
     },
     {
-     "title": "반도체→헬스케어 '순환매'…S&P·나스닥 4일만에 하락[월스트리트in]",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01548166645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-03T06:58:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "삼성전자, 12월 반도체 상장 기업 브랜드평판 1위…SK하이닉스·한미반도...",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=20261203073622966d0a8833aad_23",
+     "t": "2026-12-03T07:40:00+09:00",
+     "by": "thebigdata.co.kr"
     },
     {
-     "title": "[밤사이 세계는] \"반도체 밀수 알았고, 이를 부인하지 않는다\" 外",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304669",
-     "t": "2026-12-03T06:56:00+09:00",
-     "by": "financialpost.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "국가 철도",
-   "count": 10,
-   "items": [
-    {
-     "title": "하남시, 위례선 연장·GTX 국가 철도 망 반영…‘5철 시대’ 성큼",
-     "link": "https://www.munhwa.com/article/11635847?ref=naver",
-     "t": "2026-12-03T06:22:00+09:00",
-     "by": "munhwa.com"
-    },
-    {
-     "title": "임오경 \"GTX-D·E 국가 철도 망 반영…광명 교통혁신 기대\"",
-     "link": "https://news.skbroadband.com/news/articleView.html?idxno=244923",
-     "t": "2026-12-03T05:18:00+09:00",
-     "by": "skbroadband.com"
-    },
-    {
-     "title": "4일 '국가 철도 망 공청회' 개최…인천시, 5개 핵심 노선 반영 총력",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=730454",
-     "t": "2026-12-03T04:10:00+09:00",
-     "by": "cstimes.com"
-    },
-    {
-     "title": "GTX-D·E·F 노선 만든다… 국가 철도 망에 103조 투입",
-     "link": "https://www.chosun.com/national/transport-environment/2026/12/03/NBORQ45S6FFE5HTKKURZDQTZRQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-03T00:48:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "당정 “5차 국가 철도 망 계획, 103조6000억원 규모 확정”",
-     "link": "https://www.kmib.co.kr/article/20261202502453",
-     "t": "2026-12-03T00:24:00+09:00",
-     "by": "kmib.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "825조",
-   "count": 15,
-   "items": [
-    {
-     "title": "[인사이트 뉴스] 825조 슈퍼예산 국회 통과…여야 막판 합의로 4.1조원 ...",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9145",
-     "t": "2026-12-03T06:24:00+09:00",
-     "by": "moneystorm.kr"
-    },
-    {
-     "title": "[출근길 브리핑-12월 3일] 825조 슈퍼예산 국회 통과·시진핑-김정은 이...",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905350",
-     "t": "2026-12-03T06:00:00+09:00",
-     "by": "newsworks.co.kr"
-    },
-    {
-     "title": "[박근종 칼럼] 825조 '초 슈퍼 예산' 합의 처리, 신속한 민생 집행과 엄...",
-     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=771467",
-     "t": "2026-12-03T03:48:00+09:00",
-     "by": "mhns.co.kr"
-    },
-    {
-     "title": "내년 나라살림 825조 확정…국채 17.5조 줄이고 민생 10.3조 늘려",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612030001152930742",
-     "t": "2026-12-03T00:20:00+09:00",
-     "by": "dnews.co.kr"
-    },
-    {
-     "title": "825조 원 '슈퍼예산' 국회 통과…미래대응기금 신설 확정",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173509",
-     "t": "2026-12-03T00:08:00+09:00",
-     "by": "iminju.net"
+     "title": "엇갈린 그들…서학개미는 '반도체 3배'·동학개미는 '인버스'",
+     "link": "https://view.asiae.co.kr/article/2026120215474300068",
+     "t": "2026-12-03T07:26:00+09:00",
+     "by": "view.asiae.co.kr"
     }
    ]
   },
   {
    "name": "엔비디아",
-   "count": 14,
+   "count": 18,
    "items": [
     {
-     "title": "AI주 흔들리자 '7일째 상승' 다우가 받쳤다…엔비디아 3% 급락",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68857",
-     "t": "2026-12-03T07:08:00+09:00",
-     "by": "newsroad.co.kr"
+     "title": "젠슨 사흘간 의회 출입…엔비디아 하락에 반도체 약세",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55475",
+     "t": "2026-12-03T08:04:00+09:00",
+     "by": "koreareport.co.kr"
     },
     {
-     "title": "엔비디아 불확실성에 반도체주 주춤…희토류주는 공급 차질 우려에 반등...",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612030003&t=NN",
-     "t": "2026-12-03T07:08:00+09:00",
-     "by": "wowtv.co.kr"
-    },
-    {
-     "title": "[MUST KNOW5]젠슨 황, GTC서 여유로운 모습…“엔비디아, 2주간 그리웠다...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01597366645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-03T07:07:00+09:00",
+     "title": "엔비디아, 의회 압박 재개에 3% 하락…AI 종목 순환매로[뉴스새벽배송]",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01751526645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-03T07:50:00+09:00",
      "by": "edaily.co.kr"
     },
     {
-     "title": "美증시, AI주 반등 '삼일천하'에 혼조…엔비디아 또 3% 급락",
-     "link": "https://www.dailian.co.kr/news/view/1722757/?sc=Naver",
-     "t": "2026-12-03T07:06:00+09:00",
-     "by": "dailian.co.kr"
+     "title": "[데일리 머니마켓] 뉴욕증시 혼조…엔비디아 3%↓",
+     "link": "https://www.bigtanews.co.kr/article/view/big202612030001",
+     "t": "2026-12-03T07:46:00+09:00",
+     "by": "bigtanews.co.kr"
     },
     {
-     "title": "엔비디아에 발목 잡힌 나스닥… 4거래일만에 하락",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002457",
-     "t": "2026-12-03T07:00:00+09:00",
-     "by": "it.chosun.com"
+     "title": "중국, 엔비디아 PC용 GPU 1000만개 주문…삼성전자·SK하이닉스 수혜 '모...",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510633",
+     "t": "2026-12-03T07:42:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
+    {
+     "title": "[뉴욕증시(종합)] 엔비디아 3% 하락·미 국채금리 5% 재돌파",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304675",
+     "t": "2026-12-03T07:32:00+09:00",
+     "by": "financialpost.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "금리",
+   "count": 20,
+   "items": [
+    {
+     "title": "자영업자 변동 금리 대출 급증… 금리 인상에 이자 부담 가중",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089269",
+     "t": "2026-12-03T08:05:00+09:00",
+     "by": "jnilbo.com"
+    },
+    {
+     "title": "예금 금리 연 4%대 등장…목돈 짧게 맡기라는 은행들",
+     "link": "https://news.bizwatch.co.kr/article/finance/2026/12/01/0036",
+     "t": "2026-12-03T08:00:00+09:00",
+     "by": "bizwatch.co.kr"
+    },
+    {
+     "title": "[07:48 가상자산] 비트코인, 美 국채 금리 상승·현물 ETF 자금 이탈 '겹악...",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090724",
+     "t": "2026-12-03T07:58:00+09:00",
+     "by": "shinailbo.co.kr"
+    },
+    {
+     "title": "자영업자 변동 금리 대출 42조원 늘어… 금리 0.25%p에 이자 1.9조 부담",
+     "link": "https://biz.sbs.co.kr/article_hub/20000350493?division=NAVER",
+     "t": "2026-12-03T07:26:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
+    {
+     "title": "알리안츠 \"연준 금리 인상하면 AI 관련주 타격\"",
+     "link": "https://biz.sbs.co.kr/article_hub/20000350490?division=NAVER",
+     "t": "2026-12-03T07:23:00+09:00",
+     "by": "biz.sbs.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "코스피",
+   "count": 15,
+   "items": [
+    {
+     "title": "[마켓뷰] 5거래일 연속 달린 코스피 , 잠시 쉬어가나",
+     "link": "https://www.yna.co.kr/view/AKR20261203022700008?input=1195m",
+     "t": "2026-12-03T08:03:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "“ 코스피 4500선서 증안펀드 가동 전망…연말 자금시장 부담은 추가 출...",
+     "link": "https://biz.chosun.com/stock/stock_general/2026/12/03/5VNY7SYVXZGHPNGVLRDPT5DBV4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-03T07:56:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "[ 코스피 ·코스닥, OCI 한신공영 대한항공 삼양컴텍 김동선 서진시스템 ...",
+     "link": "https://www.public25.com/news/articleView.html?idxno=59593",
+     "t": "2026-12-03T07:48:00+09:00",
+     "by": "public25.com"
+    },
+    {
+     "title": "[오늘의 증시]AI주 부진에 美 증시 혼조… 코스피 도 숨고르기 하나",
+     "link": "https://www.newsis.com/view/NISX20261203_0003893401",
+     "t": "2026-12-03T07:42:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "[마켓 프리뷰] 5거래일째 '사자' 나선 외인… 코스피 5300선 회복",
+     "link": "https://biz.sbs.co.kr/article_hub/20000350483?division=NAVER",
+     "t": "2026-12-03T07:32:00+09:00",
+     "by": "biz.sbs.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "약세",
+   "count": 15,
+   "items": [
+    {
+     "title": "젠슨 사흘간 의회 출입…엔비디아 하락에 반도체 약세",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55475",
+     "t": "2026-12-03T08:04:00+09:00",
+     "by": "koreareport.co.kr"
+    },
+    {
+     "title": "[브라질증시] 기대 이하 GDP 발표에 1.15% 하락…소비·금융주 약세",
+     "link": "https://www.newspim.com/news/view/20261203000049",
+     "t": "2026-12-03T08:02:00+09:00",
+     "by": "newspim.com"
+    },
+    {
+     "title": "[3분증시] 뉴욕증시, 반도체 약세 속 혼조 마감",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261203075431a9d",
+     "t": "2026-12-03T07:55:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "증시 오늘 '핫 이슈 '…\"뉴욕증시, AI주 약세 속 혼조\"",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005975749",
+     "t": "2026-12-03T07:16:00+09:00",
+     "by": "mbnmoney.mbn.co.kr"
+    },
+    {
+     "title": "AI 약세 속 양자 컴퓨팅 홀로 '불기둥'…인플렉션 13.9%·퀀티넘 12.2% 급...",
+     "link": "https://www.g-enews.com/view.php?ud=202612030704221315e250e8e188_1",
+     "t": "2026-12-03T07:08:00+09:00",
+     "by": "g-enews.com"
+    }
+   ]
+  },
+  {
+   "name": "뉴욕증시",
+   "count": 12,
+   "items": [
+    {
+     "title": "[3분증시] 뉴욕증시, 반도체 약세 속 혼조 마감",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261203075431a9d",
+     "t": "2026-12-03T07:55:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "[데일리 머니마켓] 뉴욕증시 혼조…엔비디아 3%↓",
+     "link": "https://www.bigtanews.co.kr/article/view/big202612030001",
+     "t": "2026-12-03T07:46:00+09:00",
+     "by": "bigtanews.co.kr"
+    },
+    {
+     "title": "젠슨 황 의회 증언·호르무즈 변수에 흔들린 뉴욕증시",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=41999",
+     "t": "2026-12-03T07:22:00+09:00",
+     "by": "globale.co.kr"
+    },
+    {
+     "title": "뉴욕증시, AI주 급락에 혼조…다우 7일째 상승",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=94480",
+     "t": "2026-12-03T07:20:00+09:00",
+     "by": "the-today.com"
+    },
+    {
+     "title": "증시 오늘 '핫 이슈 '…\"뉴욕증시, AI주 약세 속 혼조\"",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005975749",
+     "t": "2026-12-03T07:16:00+09:00",
+     "by": "mbnmoney.mbn.co.kr"
     }
    ]
   }

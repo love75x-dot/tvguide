@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:11:02.982828+09:00",
+ "updated": "2026-12-02T17:48:51.435434+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -45,13 +45,19 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 26,
+   "count": 27,
    "angles": [
     "에 좋은",
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "성인 루푸스 환자, 독감·폐렴구균 백신 접종 비율 높아…폐렴 입원도 ...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628881",
+     "t": "2026-12-02T17:20:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "초등생 10명 중 1명 ' 독감 의심'…청주 소아과·약국 '북새통'",
      "link": "https://www.inews365.com/news/article.html?no=946162",
@@ -75,12 +81,6 @@
      "link": "https://www.news1.kr/bio/welfare-medical/6373647",
      "t": "2026-12-02T15:36:00+09:00",
      "by": "news1.kr"
-    },
-    {
-     "title": "독감 백신 14종 접종비 비교…내년엔 치료제 가격도 공개",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=423194",
-     "t": "2026-12-02T15:26:00+09:00",
-     "by": "medipana.com"
     }
    ]
   },
@@ -128,12 +128,18 @@
   {
    "name": "대장암",
    "kind": "질환·증상",
-   "count": 19,
+   "count": 20,
    "angles": [
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "[ 건강 365] 배변 습관 달라졌다면? 대장암 의심",
+     "link": "https://news.knn.co.kr/news/article/195257",
+     "t": "2026-12-02T17:40:00+09:00",
+     "by": "knn.co.kr"
+    },
     {
      "title": "당뇨병 있으면서 저체중 심하면··· 식도암·위암·대장암 사망 위험 ...",
      "link": "https://www.khan.co.kr/article/202612021443001",
@@ -157,24 +163,24 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628671",
      "t": "2026-12-01T15:58:00+09:00",
      "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "서울송도병원, 대장암 환자 자가 면역세포 임상 연구 진행…참여자 19명...",
-     "link": "https://www.ikunkang.com/news/articleView.html?idxno=51946",
-     "t": "2026-12-01T10:36:00+09:00",
-     "by": "ikunkang.com"
     }
    ]
   },
   {
    "name": "폐렴",
    "kind": "질환·증상",
-   "count": 15,
+   "count": 16,
    "angles": [
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "성인 루푸스 환자, 독감·폐렴구균 백신 접종 비율 높아…폐렴 입원도 ...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628881",
+     "t": "2026-12-02T17:20:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "나이 들수록 위험한 폐렴... 내게 맞는 백신 고르는 법",
      "link": "https://www.chosun.com/medical/2026/12/01/EQAYK2NMJVE5FD22QLXFEIKMNE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
@@ -198,12 +204,6 @@
      "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050395.html",
      "t": "2026-11-30T20:46:00+09:00",
      "by": "biz.newdaily.co.kr"
-    },
-    {
-     "title": "고령 폐렴 입원환자 절반이 80세 이상…사망 위험 2.47배",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=422983",
-     "t": "2026-11-30T19:38:00+09:00",
-     "by": "medipana.com"
     }
    ]
   },
@@ -371,7 +371,7 @@
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 9,
+   "count": 8,
    "angles": [
     "먹는 법"
    ],
@@ -389,12 +389,6 @@
      "by": "mdtoday.co.kr"
     },
     {
-     "title": "청소년 다이어트 지금이 적기? 감량보다는 건강이 먼저",
-     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81128",
-     "t": "2026-12-02T08:00:00+09:00",
-     "by": "mkhealth.co.kr"
-    },
-    {
      "title": "청소년 다이어트? 성장기 청소년은 감량보다 건강부터!",
      "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81122",
      "t": "2026-12-01T14:00:00+09:00",
@@ -405,13 +399,19 @@
      "link": "https://news.jtbc.co.kr/article/NB12330522?influxDiv=NAVER",
      "t": "2026-11-30T15:45:00+09:00",
      "by": "jtbc.co.kr"
+    },
+    {
+     "title": "‘22kg 감량’ 이혜정, 10kg 요요 고백…“ 다이어트 진절머리 난다” [바...",
+     "link": "https://www.donga.com/news/Health/article/all/20261130/135113914/2",
+     "t": "2026-11-30T13:48:00+09:00",
+     "by": "donga.com"
     }
    ]
   },
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 9,
+   "count": 8,
    "angles": [
     "먹는 법",
     "부작용"
@@ -529,6 +529,44 @@
    ]
   },
   {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 6,
+   "angles": [],
+   "items": [
+    {
+     "title": "메디톡스, 유산균 ‘락티플랜’ 체험 행사 실시",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612021725183047f4ab64559d_12",
+     "t": "2026-12-02T17:26:00+09:00",
+     "by": "lawissue.co.kr"
+    },
+    {
+     "title": "[인터뷰]hy, 유산균 연구 50년 노하우 바르는 화장품 '아이오셀'에 담다",
+     "link": "https://www.newsis.com/view/NISX20261202_0003891610",
+     "t": "2026-12-02T14:13:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "메디톡스, 체지방 감소 유산균 '락티플랜' 체험딜 이벤트 실시",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7196812",
+     "t": "2026-12-02T13:16:00+09:00",
+     "by": "weekly.hankooki.com"
+    },
+    {
+     "title": "국제학술지가 검증한 유산균 기술력 알린다…메디톡스, '락티플랜' 체험...",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96243",
+     "t": "2026-12-02T10:42:00+09:00",
+     "by": "thefairnews.co.kr"
+    },
+    {
+     "title": "쎌바이오텍, 병원 전용 유산균 ‘듀오락 아이비에스’ 온라인 출시",
+     "link": "https://zdnet.co.kr/view/?no=20261201115000",
+     "t": "2026-12-01T11:50:00+09:00",
+     "by": "zdnet.co.kr"
+    }
+   ]
+  },
+  {
    "name": "커피",
    "kind": "식품·제철",
    "count": 6,
@@ -606,85 +644,6 @@
      "link": "https://www.youthdaily.co.kr/news/article.html?no=230505",
      "t": "2026-11-30T11:12:00+09:00",
      "by": "youthdaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "[인터뷰]hy, 유산균 연구 50년 노하우 바르는 화장품 '아이오셀'에 담다",
-     "link": "https://www.newsis.com/view/NISX20261202_0003891610",
-     "t": "2026-12-02T14:13:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "메디톡스, 체지방 감소 유산균 '락티플랜' 체험딜 이벤트 실시",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7196812",
-     "t": "2026-12-02T13:16:00+09:00",
-     "by": "weekly.hankooki.com"
-    },
-    {
-     "title": "국제학술지가 검증한 유산균 기술력 알린다…메디톡스, '락티플랜' 체험...",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96243",
-     "t": "2026-12-02T10:42:00+09:00",
-     "by": "thefairnews.co.kr"
-    },
-    {
-     "title": "쎌바이오텍, 병원 전용 유산균 ‘듀오락 아이비에스’ 온라인 출시",
-     "link": "https://zdnet.co.kr/view/?no=20261201115000",
-     "t": "2026-12-01T11:50:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "비타민마을 모노밀, 크리스찬한센 세계 특허 유산균 적용 '덴마크 프리...",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=401549",
-     "t": "2026-11-30T11:02:00+09:00",
-     "by": "fntoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "\"병원에선 괜찮았는데\"...겨울 새벽 혈압이 먼저 오르는 이유",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769877",
-     "t": "2026-12-02T12:08:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "고 혈압 치료제 '테라조신', 폐섬유증 치료 가능성 확인",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628823",
-     "t": "2026-12-02T09:14:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "문근영, 기립성 저 혈압 으로 쓰러져 이마 부상…일어날 때 ‘이 증상’ ...",
-     "link": "https://www.donga.com/news/Health/article/all/20261201/135121237/2",
-     "t": "2026-12-02T07:11:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "만성질환 예방, 정기검진으로 혈압과 혈당 의 작은 변화부터 관리 해야",
-     "link": "https://www.livesnews.com/news/article.html?no=66538",
-     "t": "2026-12-01T12:08:00+09:00",
-     "by": "livesnews.com"
-    },
-    {
-     "title": "KGC, 겨울철 기온 급락에 따른 혈압 상승 위험 짚어…홍삼 혈행 연구 2건...",
-     "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33526",
-     "t": "2026-11-30T12:26:00+09:00",
-     "by": "fieldnews.kr"
     }
    ]
   },
@@ -790,6 +749,41 @@
      "link": "http://www.whosaeng.com/175740",
      "t": "2026-11-30T11:14:00+09:00",
      "by": "whosaeng.com"
+    }
+   ]
+  },
+  {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "\"병원에선 괜찮았는데\"...겨울 새벽 혈압이 먼저 오르는 이유",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769877",
+     "t": "2026-12-02T12:08:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "고 혈압 치료제 '테라조신', 폐섬유증 치료 가능성 확인",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628823",
+     "t": "2026-12-02T09:14:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "만성질환 예방, 정기검진으로 혈압과 혈당 의 작은 변화부터 관리 해야",
+     "link": "https://www.livesnews.com/news/article.html?no=66538",
+     "t": "2026-12-01T12:08:00+09:00",
+     "by": "livesnews.com"
+    },
+    {
+     "title": "KGC, 겨울철 기온 급락에 따른 혈압 상승 위험 짚어…홍삼 혈행 연구 2건...",
+     "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33526",
+     "t": "2026-11-30T12:26:00+09:00",
+     "by": "fieldnews.kr"
     }
    ]
   },
@@ -1019,29 +1013,6 @@
    ]
   },
   {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 2,
-   "angles": [
-    "효능",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "송건우 시의원 \" 걷기 인센티브, 진영논리 아닌 예방 효과 로 평가해야\"",
-     "link": "https://www.newspim.com/news/view/20261130000351",
-     "t": "2026-11-30T10:12:00+09:00",
-     "by": "newspim.com"
-    },
-    {
-     "title": "“ 걷기 좋은 시장 만든다”...양평물맑은시장 ‘차 없는 거리’ 첫 시범...",
-     "link": "https://www.kyeonggi.com/article/20261129580288",
-     "t": "2026-11-29T17:38:00+09:00",
-     "by": "kyeonggi.com"
-    }
-   ]
-  },
-  {
    "name": "고지혈증",
    "kind": "질환·증상",
    "count": 2,
@@ -1058,6 +1029,28 @@
      "link": "http://aftertherain.kr/sub/contents/view.php?seq=98484",
      "t": "2026-11-30T19:40:00+09:00",
      "by": "aftertherain.kr"
+    }
+   ]
+  },
+  {
+   "name": "골다공증",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "골다공증 목표지향 치료, 약제 순서·유지가 관건",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=243116",
+     "t": "2026-12-01T11:46:00+09:00",
+     "by": "rapportian.com"
+    },
+    {
+     "title": "골다공증 전 단계 '골감소증', 증상 없어도 골절 위험…폐경기 여성 각...",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=305140",
+     "t": "2026-12-01T09:56:00+09:00",
+     "by": "widedaily.com"
     }
    ]
   }

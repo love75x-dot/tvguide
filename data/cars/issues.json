@@ -1,46 +1,94 @@
 {
- "updated": "2026-12-02T17:11:02.982828+09:00",
+ "updated": "2026-12-02T17:48:51.435434+09:00",
  "car": [
   {
    "name": "전기차",
-   "count": 64,
+   "count": 63,
    "items": [
     {
-     "title": "반도체 빼면 '냉기'… 전기차 ·주택 대책은 '계획'만",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322747&inflow=N",
+     "title": "전기차 2030년 200만대 생산 … 자율차 실증도시 4~5곳 추가",
+     "link": "https://www.mk.co.kr/article/12224308",
+     "t": "2026-12-02T17:47:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "中 전기차 겨눈 유럽 … 현대차·도요타까지 불똥",
+     "link": "https://www.mk.co.kr/article/12224309",
+     "t": "2026-12-02T17:47:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "정부 \"2030년 전기차 200만대\"…생산세액공제·배터리 리스 시범",
+     "link": "https://www.todayenergy.kr/news/articleView.html?idxno=306408",
+     "t": "2026-12-02T17:40:00+09:00",
+     "by": "todayenergy.kr"
+    },
+    {
+     "title": "' 전기차 대책' 차값 40% 덜 내도 '사실상 할부'…5년 구독료가 배터리값...",
+     "link": "https://view.asiae.co.kr/article/2026120215481212869",
+     "t": "2026-12-02T17:37:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "'中 공세에 흔들' 정부, 국산 전기차 생산세액공제",
+     "link": "https://www.bigtanews.co.kr/article/view/big202612020034",
+     "t": "2026-12-02T17:26:00+09:00",
+     "by": "bigtanews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "자율주행",
+   "count": 29,
+   "items": [
+    {
+     "title": "택시업계 \" 자율주행 택시도 기존 면허 기반으로\" 공론화",
+     "link": "http://www.inews24.com/view/2033153",
+     "t": "2026-12-02T17:42:00+09:00",
+     "by": "inews24.com"
+    },
+    {
+     "title": "AMD, 웨이모와 다년간 반도체 협력 계약… 자율주행 사업 확대",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218041",
+     "t": "2026-12-02T17:14:00+09:00",
+     "by": "aitimes.com"
+    },
+    {
+     "title": "[CEO와칭] 박중희 라이드플럭스 대표… 자율주행 실증 넘어 유료 운송에...",
+     "link": "http://www.metroseoul.co.kr/article/20261202500525",
+     "t": "2026-12-02T17:12:00+09:00",
+     "by": "metroseoul.co.kr"
+    },
+    {
+     "title": "자동차 강국이라는 착각…자율주행, 더 늦어선 안 된다",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123239",
      "t": "2026-12-02T17:10:00+09:00",
-     "by": "newstomato.com"
+     "by": "4th.kr"
     },
     {
-     "title": "추경호 현장 행정으로 국내생산세액공제 대상에 '전기차' 포함",
-     "link": "https://www.yna.co.kr/view/AKR20261202154500053?input=1195m",
+     "title": "반도체도 자율주행 도 '더 쉽게'…융기원, 공식 인스타그램 소통상 수상",
+     "link": "https://www.etnews.com/20261202000494",
      "t": "2026-12-02T17:05:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "현대차·기아, 중국 전기차 저가 공세에 맞설 '신무기'는",
-     "link": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89523",
-     "t": "2026-12-02T16:52:00+09:00",
-     "by": "ekoreanews.co.kr"
-    },
-    {
-     "title": "대전소방본부 전기차 화재 재발화 막는 수조차 성능 검증",
-     "link": "https://www.wikitree.co.kr/articles/1179810",
-     "t": "2026-12-02T16:50:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "추경호 시장, 車부품 업계 건의에 중앙부처 직접 설득…전기차 세액공제...",
-     "link": "https://www.kbmaeil.com/article/20261202500617",
-     "t": "2026-12-02T16:42:00+09:00",
-     "by": "kbmaeil.com"
+     "by": "etnews.com"
     }
    ]
   },
   {
    "name": "현대차",
-   "count": 35,
+   "count": 34,
    "items": [
+    {
+     "title": "中 전기차 겨눈 유럽 … 현대차·도요타까지 불똥",
+     "link": "https://www.mk.co.kr/article/12224309",
+     "t": "2026-12-02T17:47:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "현대차 14개월 연속 판매 감소·기아 9개월째 증가···판매 격차 축소",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749787",
+     "t": "2026-12-02T17:18:00+09:00",
+     "by": "polinews.co.kr"
+    },
     {
      "title": "현대차, 2026년 11월 33만1494대 판매...국내 6.9% 감소, 해외 5.7% 감소",
      "link": "https://www.kdpress.co.kr/news/articleView.html?idxno=210171",
@@ -58,61 +106,19 @@
      "link": "https://www.newspim.com/news/view/20261202001092",
      "t": "2026-12-02T16:50:00+09:00",
      "by": "newspim.com"
-    },
-    {
-     "title": "현대차·기아·폭스바겐 등 9만4584대 자발적 리콜",
-     "link": "https://www.ajunews.com/view/20261202160228833",
-     "t": "2026-12-02T16:22:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "기아, 멕시코 100만대 돌파… '형님' 현대차 인기 넘본다",
-     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732634",
-     "t": "2026-12-02T16:12:00+09:00",
-     "by": "the-biz.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "자율주행",
-   "count": 26,
-   "items": [
-    {
-     "title": "자동차 강국이라는 착각…자율주행, 더 늦어선 안 된다",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123239",
-     "t": "2026-12-02T17:10:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "반도체도 자율주행 도 '더 쉽게'…융기원, 공식 인스타그램 소통상 수상",
-     "link": "https://www.etnews.com/20261202000494",
-     "t": "2026-12-02T17:05:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "굴러가며 도로를 읽는다… 자율주행 시대, 타이어의 진화[그 회사 어때?...",
-     "link": "https://biz.heraldcorp.com/article/10956975?ref=naver",
-     "t": "2026-12-02T17:01:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "웨이모, AMD와 손잡고 완전 자율주행 확산 가속…차량 내 실시간 컴퓨팅...",
-     "link": "https://www.aitimes.kr/news/articleView.html?idxno=42995",
-     "t": "2026-12-02T16:58:00+09:00",
-     "by": "aitimes.kr"
-    },
-    {
-     "title": "정부, 자율주행 경쟁력 확보 위한 보안 투자 확대",
-     "link": "https://www.epnc.co.kr/news/articleView.html?idxno=410631",
-     "t": "2026-12-02T16:06:00+09:00",
-     "by": "epnc.co.kr"
     }
    ]
   },
   {
    "name": "BMW",
-   "count": 27,
+   "count": 26,
    "items": [
+    {
+     "title": "\"8년 만에 완전변경\"... BMW , 5세대 X5 선봬",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002444",
+     "t": "2026-12-02T17:32:00+09:00",
+     "by": "it.chosun.com"
+    },
     {
      "title": "8년만에 돌아온 BMW 더 뉴 X5…\"첨단 사양 늘리고 인상폭 낮춰\"",
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261202010001019",
@@ -136,19 +142,25 @@
      "link": "https://www.joongangenews.com/news/articleView.html?idxno=568143",
      "t": "2026-12-02T16:06:00+09:00",
      "by": "joongangenews.com"
-    },
-    {
-     "title": "BMW X5, SAV 기준 다시 쓴다…韓만 '특급 사양' 가격 인상은 최소",
-     "link": "https://www.apnews.kr/news/articleView.html?idxno=3053764",
-     "t": "2026-12-02T16:02:00+09:00",
-     "by": "apnews.kr"
     }
    ]
   },
   {
    "name": "관세",
-   "count": 21,
+   "count": 20,
    "items": [
+    {
+     "title": "반도체·커피 등 내년 88개 품목 할당 관세 …9278억원 지원",
+     "link": "https://news.mtn.co.kr/article/2026120216470712216",
+     "t": "2026-12-02T17:44:00+09:00",
+     "by": "mtn.co.kr"
+    },
+    {
+     "title": "정부, 내년 철강원료 11개 품목에 할당 관세 0%…올해보다 2종 늘려",
+     "link": "http://www.snmnews.com/news/articleView.html?idxno=578236",
+     "t": "2026-12-02T17:42:00+09:00",
+     "by": "snmnews.com"
+    },
     {
      "title": "중국, 한국산 PPS 반덤핑 관세 5년 연장…최고 46.8% 부과",
      "link": "https://www.job-post.co.kr/news/articleView.html?idxno=242575",
@@ -166,54 +178,42 @@
      "link": "http://www.e-platform.net/news/articleView.html?idxno=107524",
      "t": "2026-12-02T15:42:00+09:00",
      "by": "e-platform.net"
-    },
-    {
-     "title": "주력산업 할당 관세 60% 석화로 갔지만…분기 적자 절반도 못 막아",
-     "link": "https://www.asiatime.co.kr/article/20261202500353",
-     "t": "2026-12-02T15:34:00+09:00",
-     "by": "asiatime.co.kr"
-    },
-    {
-     "title": "베트남서 싸게 만들어도…美 관세 에 달라지는 셈법",
-     "link": "https://www.taxwatch.co.kr/article/tax/2026/12/02/0001/naver",
-     "t": "2026-12-02T15:32:00+09:00",
-     "by": "taxwatch.co.kr"
     }
    ]
   },
   {
-   "name": "화재",
+   "name": "수출",
    "count": 19,
    "items": [
     {
-     "title": "대전소방본부 전기차 화재 재발화 막는 수조차 성능 검증",
-     "link": "https://www.wikitree.co.kr/articles/1179810",
-     "t": "2026-12-02T16:50:00+09:00",
-     "by": "wikitree.co.kr"
+     "title": "수출 1조달러 다음은 글로벌 신시장…재외공관·기업 400명 뭉쳤다",
+     "link": "https://www.dongponews.net/news/articleView.html?idxno=62039",
+     "t": "2026-12-02T17:46:00+09:00",
+     "by": "dongponews.net"
     },
     {
-     "title": "대전소방본부, 컨테이너 수조차 현장 적용성 검증 시연회… 전기차 화재 ...",
-     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=924517",
-     "t": "2026-12-02T16:42:00+09:00",
-     "by": "chungnamilbo.co.kr"
+     "title": "대신증권 \"AI가 끌어올린 한국 수출…한미반도체·HD현대일렉트릭까지 ...",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510544",
+     "t": "2026-12-02T17:12:00+09:00",
+     "by": "pinpointnews.co.kr"
     },
     {
-     "title": "대전소방본부, 전기차 화재 대응 컨테이너 수조차 현장 검증",
-     "link": "https://www.news1.kr/local/daejeon-chungnam/6373795",
-     "t": "2026-12-02T16:34:00+09:00",
-     "by": "news1.kr"
+     "title": "“수출 1조, 앞으로 4~5년 이어져도 문제는 그 이후”",
+     "link": "https://shindonga.donga.com/3/all/13/6485299/1",
+     "t": "2026-12-02T17:01:00+09:00",
+     "by": "shindonga.donga.com"
     },
     {
-     "title": "대전소방본부, 전기차 화재 진압 컨테이너 수조차 검증 시연",
-     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=457019",
-     "t": "2026-12-02T16:24:00+09:00",
-     "by": "goodmorningcc.com"
+     "title": "경제계•재외공관장 한자리⋯수출 1조달러 이어갈 해외시장 발굴",
+     "link": "https://www.viva100.com/article/20261202501214",
+     "t": "2026-12-02T16:02:00+09:00",
+     "by": "viva100.com"
     },
     {
-     "title": "소방청, 전국 권역별 화재 감정 거점 구축한다",
-     "link": "http://fpn119.co.kr/260390",
-     "t": "2026-12-02T15:20:00+09:00",
-     "by": "fpn119.co.kr"
+     "title": "미국 이어 유럽까지 빗장…K- 자동차 수출 비상",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005975333",
+     "t": "2026-12-02T15:48:00+09:00",
+     "by": "mbnmoney.mbn.co.kr"
     }
    ]
   }
@@ -221,7 +221,7 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 19,
+   "count": 17,
    "items": [
     {
      "title": "심야에 오토바이 동호회와 승용차 추돌..2명 경상",
@@ -252,78 +252,6 @@
      "link": "https://www.newsis.com/view/NISX20261201_0003891479",
      "t": "2026-12-01T21:41:00+09:00",
      "by": "newsis.com"
-    }
-   ]
-  },
-  {
-   "name": "이륜차 사고",
-   "count": 3,
-   "items": [
-    {
-     "title": "전국 최초 AI 이륜차 사고 자동신고…예산군 행정혁신 대상",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3770134",
-     "t": "2026-12-02T15:58:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "예산군 'AI 이륜차 사고 자동신고 시스템' 행정혁신 대상",
-     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=876763",
-     "t": "2026-12-02T15:34:00+09:00",
-     "by": "dynews.co.kr"
-    },
-    {
-     "title": "예산군, AI 이륜차 사고 자동신고로 지방자치콘텐츠대상 '대상'",
-     "link": "https://www.ajunews.com/view/20261202114853998",
-     "t": "2026-12-02T11:58:00+09:00",
-     "by": "ajunews.com"
-    }
-   ]
-  },
-  {
-   "name": "배달 라이더",
-   "count": 3,
-   "items": [
-    {
-     "title": "[TN 현장] 신규 배달 라이더 안전교육 의무화 D-1…\"동영상으론 부족\"",
-     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131301",
-     "t": "2026-12-02T12:00:00+09:00",
-     "by": "ntoday.co.kr"
-    },
-    {
-     "title": "모브링크, 배달 라이더 위한 오토바이 리스 서비스 강화…초기 부담 낮...",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=402238",
-     "t": "2026-12-01T17:10:00+09:00",
-     "by": "fntoday.co.kr"
-    },
-    {
-     "title": "외국인 불법 배달 라이더 10개월간 1347명 적발…명의·계정 대여 단속 ...",
-     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261130.99099009756",
-     "t": "2026-11-30T22:22:00+09:00",
-     "by": "kookje.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "안전교육",
-   "count": 3,
-   "items": [
-    {
-     "title": "[TN 현장] 신규 배달 라이더 안전교육 의무화 D-1…\"동영상으론 부족\"",
-     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131301",
-     "t": "2026-12-02T12:00:00+09:00",
-     "by": "ntoday.co.kr"
-    },
-    {
-     "title": "도로교통공단, 쿠팡이츠서비스와 이륜차 안전교육 진행",
-     "link": "http://autotimes.co.kr/detail.php?number=690199&thread=27",
-     "t": "2026-12-01T15:46:00+09:00",
-     "by": "autotimes.co.kr"
-    },
-    {
-     "title": "한국도로교통공단·쿠팡이츠서비스, '배달종사자 이륜차 안전교육' 통해...",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=153871",
-     "t": "2026-12-01T15:12:00+09:00",
-     "by": "bizwnews.com"
     }
    ]
   }

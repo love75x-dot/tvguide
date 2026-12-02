@@ -1,10 +1,172 @@
 {
- "updated": "2026-12-02T15:08:41.310786+09:00",
+ "updated": "2026-12-02T16:08:31.777540+09:00",
  "all": [
   {
-   "name": "에이전트",
+   "name": "해킹",
+   "count": 41,
+   "items": [
+    {
+     "title": "삼성화재, 위탁업체 해킹 에 고객 정보 유출 …휴대전화번호 18건",
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=141577",
+     "t": "2026-12-02T16:08:00+09:00",
+     "by": "newslock.co.kr"
+    },
+    {
+     "title": "배경훈 \"일반인도 AI 로 해킹… 정부, 사이버보안 대책 곧 발표\"",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454126",
+     "t": "2026-12-02T16:04:00+09:00",
+     "by": "newscj.com"
+    },
+    {
+     "title": "삼성화재, 위탁업체 해킹 에 소비자 휴대전화 번호 18건 유출",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090598",
+     "t": "2026-12-02T16:04:00+09:00",
+     "by": "shinailbo.co.kr"
+    },
+    {
+     "title": "삼성화재, \"상담 위탁업체 해킹 사고로 고객 18명 전화번호 유출 \"",
+     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769602",
+     "t": "2026-12-02T16:02:00+09:00",
+     "by": "consumernews.co.kr"
+    },
+    {
+     "title": "\"나 결혼해\"…친구 번호로 온 청첩장, 알고 보니 해킹 의 덫 [2026 간첩보...",
+     "link": "https://www.sisajournal.com/news/articleView.html?idxno=395921",
+     "t": "2026-12-02T16:00:00+09:00",
+     "by": "sisajournal.com"
+    }
+   ]
+  },
+  {
+   "name": "모두",
+   "count": 23,
+   "items": [
+    {
+     "title": "오는 15일부터 전 국민 무료 AI 쓴다…정부 ‘모두의 AI ’ 예정대로 개시",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/49467",
+     "t": "2026-12-02T16:08:00+09:00",
+     "by": "newstopkorea.com"
+    },
+    {
+     "title": "'모두의 AI ' 15일 출시 …KTX 예매 서비스 도 추진",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612020139&t=NN",
+     "t": "2026-12-02T16:02:00+09:00",
+     "by": "wowtv.co.kr"
+    },
+    {
+     "title": "'모두의 AI '로 KTX 예매한다...코레일 공식 API 개방",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218006",
+     "t": "2026-12-02T16:00:00+09:00",
+     "by": "aitimes.com"
+    },
+    {
+     "title": "배경훈 부총리 \"모두의 AI , 글로벌 수준 성능 무료 제공…쿠폰 등 사용...",
+     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126088",
+     "t": "2026-12-02T15:50:00+09:00",
+     "by": "delighti.co.kr"
+    },
+    {
+     "title": "[이슈플러스] 전 국민 무료 '모두의 AI ' 15일 출시 …성능 90% 확보",
+     "link": "https://news.dealsitetv.com/articles/179520",
+     "t": "2026-12-02T15:48:00+09:00",
+     "by": "dealsitetv.com"
+    }
+   ]
+  },
+  {
+   "name": "보안",
+   "count": 22,
+   "items": [
+    {
+     "title": "차통령, 앱 다크모드 오류 개선…웹 운영 환경 보안 강화",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96381",
+     "t": "2026-12-02T16:06:00+09:00",
+     "by": "mediafine.co.kr"
+    },
+    {
+     "title": "삼성화재, 위탁업체 해킹 에 고객 18명 전화번호 유출 …보험업계 보안 우...",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431421",
+     "t": "2026-12-02T15:50:00+09:00",
+     "by": "daily.hankooki.com"
+    },
+    {
+     "title": "예보, 저축은행 리스크 워크숍…서민대출 경쟁력·AI 보안 점검",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568286",
+     "t": "2026-12-02T15:50:00+09:00",
+     "by": "joongangenews.com"
+    },
+    {
+     "title": "세이퍼존, '사이버 아이언돔' 10계층 보안 체계 공개…침투·정보유출 대...",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=887848",
+     "t": "2026-12-02T15:46:00+09:00",
+     "by": "gokorea.kr"
+    },
+    {
+     "title": "삼성화재 고객 정보 유출 …외주업체가 보안 사각지대",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905323",
+     "t": "2026-12-02T15:44:00+09:00",
+     "by": "newsworks.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "게임",
    "count": 21,
    "items": [
+    {
+     "title": "라인 게임 즈, ‘엠버 앤 블레이드’ 에픽 게임 즈 스토어 사전구매 시작",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=2026120213463520070a47484cf8_23",
+     "t": "2026-12-02T16:04:00+09:00",
+     "by": "thebigdata.co.kr"
+    },
+    {
+     "title": "라인 게임 즈, PC 신작 '엠버 앤 블레이드' 에픽 게임 즈 스토어 사전구매 ...",
+     "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228404",
+     "t": "2026-12-02T15:56:00+09:00",
+     "by": "gamechosun.co.kr"
+    },
+    {
+     "title": "게임 제친 챗GPT…올해 국내 모바일 앱 결제 수익 1위",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2026339",
+     "t": "2026-12-02T15:50:00+09:00",
+     "by": "m-i.kr"
+    },
+    {
+     "title": "중소 게임 사 제작비 10% 공제 상임위 통과 \"라이브 제외는 과제\"",
+     "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=62760",
+     "t": "2026-12-02T15:50:00+09:00",
+     "by": "gamevu.co.kr"
+    },
+    {
+     "title": "웹툰 팬덤만으론 게임 못 띄운다···'나혼렙'이 만든 IP 확장 공식",
+     "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425473",
+     "t": "2026-12-02T15:48:00+09:00",
+     "by": "sisajournal-e.com"
+    }
+   ]
+  },
+  {
+   "name": "에이전트",
+   "count": 14,
+   "items": [
+    {
+     "title": "17개 금융기관, 'AI 에이전트' 결제 공동 실증 추진… iM뱅크 참여",
+     "link": "https://www.imaeil.com/page/view/2026120215260653494",
+     "t": "2026-12-02T15:31:00+09:00",
+     "by": "imaeil.com"
+    },
+    {
+     "title": "카카오 페이, AI 에이전트 결제 공동실증 참여…금융권 결제 표준 구축 ...",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065593767091262",
+     "t": "2026-12-02T15:18:00+09:00",
+     "by": "megaeconomy.co.kr"
+    },
+    {
+     "title": "[금융 Pick] KB국민은행· 카카오 페이, 금융권 AI 에이전트 결제 생태계 ...",
+     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212434",
+     "t": "2026-12-02T15:12:00+09:00",
+     "by": "lcnews.co.kr"
+    },
     {
      "title": "아카마이, 기업 내 AI 에이전트 탐지·권한 관리 솔루션 공개",
      "link": "https://byline.network/?p=9004111222630077",
@@ -16,204 +178,42 @@
      "link": "https://www.hidomin.com/news/articleView.html?idxno=732029",
      "t": "2026-12-02T15:00:00+09:00",
      "by": "hidomin.com"
+    }
+   ]
+  },
+  {
+   "name": "반도체",
+   "count": 14,
+   "items": [
+    {
+     "title": "팀마다 AI 반도체 나눠 쓴다…에이프리카 ‘치타’, 리벨리온 칩 지원",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=922159",
+     "t": "2026-12-02T16:08:00+09:00",
+     "by": "kgnews.co.kr"
     },
     {
-     "title": "iM뱅크, AI 에이전트 결제 공동실증 MOU…17개 기관 참여",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568222",
-     "t": "2026-12-02T14:58:00+09:00",
+     "title": "반도체 만 있나? 미국 데이터센터 건설 바람 탄 K전력기기…‘AI 거품론...",
+     "link": "https://www.khan.co.kr/article/202612021602011",
+     "t": "2026-12-02T16:02:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "삼성전자, 협력사 장비 계약 잇단 연장… 반도체 투자 '속도 조절'",
+     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732620",
+     "t": "2026-12-02T15:58:00+09:00",
+     "by": "the-biz.co.kr"
+    },
+    {
+     "title": "반도체 수율 혁신에 바친 10년… 임영진 저스템 대표, 산업포장 수훈",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363646",
+     "t": "2026-12-02T15:36:00+09:00",
+     "by": "biztribune.co.kr"
+    },
+    {
+     "title": "HBM도 직접 사는 빅테크…삼성전자·SK하이닉스, AI 반도체 공급망 재편...",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568265",
+     "t": "2026-12-02T15:36:00+09:00",
      "by": "joongangenews.com"
-    },
-    {
-     "title": "AWS·오픈AI, 기업용 AI 동맹 확대...사이버 보안 ·에이전트 공략",
-     "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/02/2026120280095.html",
-     "t": "2026-12-02T14:54:00+09:00",
-     "by": "dizzotv.com"
-    },
-    {
-     "title": "메타 뮤즈, 이달 韓 상륙 …국내 AI 에이전트 시장 지각변동 예고",
-     "link": "https://www.etnews.com/20261202000353",
-     "t": "2026-12-02T14:54:00+09:00",
-     "by": "etnews.com"
-    }
-   ]
-  },
-  {
-   "name": "해킹",
-   "count": 23,
-   "items": [
-    {
-     "title": "증권사, 잇단 해킹 에 몸살…재발 방지 총력",
-     "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=206613",
-     "t": "2026-12-02T14:56:00+09:00",
-     "by": "sisaon.co.kr"
-    },
-    {
-     "title": "해킹 확산에 금감원 IT 검사국 인력 충원",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454087",
-     "t": "2026-12-02T14:48:00+09:00",
-     "by": "newscj.com"
-    },
-    {
-     "title": "한화생명, 다이렉트 홈페이지 해킹 ...288명 개인정보 유출",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=356197",
-     "t": "2026-12-02T14:48:00+09:00",
-     "by": "greened.kr"
-    },
-    {
-     "title": "북한, 코인 해킹 산업화…외화벌이 절반",
-     "link": "https://www.yonhapmidas.com/news/articleView.html?idxno=10775",
-     "t": "2026-12-02T14:40:00+09:00",
-     "by": "yonhapmidas.com"
-    },
-    {
-     "title": "배경훈 “AI로 누구나 해킹하는 시대… 보안 기업도 AI 전환 서둘러야”",
-     "link": "https://biz.chosun.com/it-science/ict/2026/12/02/RVYHG3TYYBA7JLT7DQXDJWH4SM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-02T14:37:00+09:00",
-     "by": "biz.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "게임",
-   "count": 23,
-   "items": [
-    {
-     "title": "원스토어, 게임 유통 넘어 개발·수익화 지원..플랫폼 경쟁력 강화",
-     "link": "https://kpenews.com/View.aspx?No=4340177",
-     "t": "2026-12-02T15:08:00+09:00",
-     "by": "kpenews.com"
-    },
-    {
-     "title": "게임 업계, 세제 지원 확대된다...R&D 넘어 콘텐츠 제작까지 포함",
-     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95405",
-     "t": "2026-12-02T15:06:00+09:00",
-     "by": "seouleconews.com"
-    },
-    {
-     "title": "타스키브, 게임 엔진 조작하는 퍼즐 액션 신작 '이스케이프 엔진' 스팀...",
-     "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228399",
-     "t": "2026-12-02T15:06:00+09:00",
-     "by": "gamechosun.co.kr"
-    },
-    {
-     "title": "라인 게임 즈 '엠버 앤 블레이드', 내년 1월 PC 출시 ···콘솔로 확대",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499764",
-     "t": "2026-12-02T15:01:00+09:00",
-     "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "글로벌 게임 시장 공략 기대…넷마블·넥슨 게임 즈·위메이드 '희희낙낙...",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510423",
-     "t": "2026-12-02T14:58:00+09:00",
-     "by": "pinpointnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "유출",
-   "count": 20,
-   "items": [
-    {
-     "title": "대학 18곳서 개인정보 6만8644개 계정 유출 …부산대 등 8곳 추가 확인",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905314",
-     "t": "2026-12-02T14:58:00+09:00",
-     "by": "newsworks.co.kr"
-    },
-    {
-     "title": "한화생명, 다이렉트 홈페이지 해킹 ...288명 개인정보 유출",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=356197",
-     "t": "2026-12-02T14:48:00+09:00",
-     "by": "greened.kr"
-    },
-    {
-     "title": "국힘 주진우 \"부산대 등 대학 18곳서 6만8천개 계정 정보 유출 \"",
-     "link": "https://www.yna.co.kr/view/AKR20261202121300001?input=1195m",
-     "t": "2026-12-02T14:34:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "“부산대도 뚫렸다”… 해킹 유출 계정 1만 2170개, 전국 2위",
-     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261202.99099000613",
-     "t": "2026-12-02T14:17:00+09:00",
-     "by": "kookje.co.kr"
-    },
-    {
-     "title": "AI 사이버 공격에 각국 정부 잇달아 뚫려...캐나다도 데이터 유출",
-     "link": "https://www.aitimes.com/news/articleView.html?idxno=218023",
-     "t": "2026-12-02T14:14:00+09:00",
-     "by": "aitimes.com"
-    }
-   ]
-  },
-  {
-   "name": "보안",
-   "count": 20,
-   "items": [
-    {
-     "title": "S2W, 싱가포르 정부기관과 보안 AI 3년 공급 재계약",
-     "link": "https://byline.network/?p=9004111222630080",
-     "t": "2026-12-02T15:08:00+09:00",
-     "by": "byline.network"
-    },
-    {
-     "title": "구글, 안드로이드 12월 업데이트 공개…수어 인식·보안 기능 개선",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720013",
-     "t": "2026-12-02T15:08:00+09:00",
-     "by": "digitaltoday.co.kr"
-    },
-    {
-     "title": "AWS·오픈AI, 기업용 AI 동맹 확대...사이버 보안 ·에이전트 공략",
-     "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/02/2026120280095.html",
-     "t": "2026-12-02T14:54:00+09:00",
-     "by": "dizzotv.com"
-    },
-    {
-     "title": "“설계 단계부터 보안 고려하는 개발자로 성장하고 싶어요”",
-     "link": "https://www.hani.co.kr/arti/society/schooling/1290168.html",
-     "t": "2026-12-02T14:52:00+09:00",
-     "by": "hani.co.kr"
-    },
-    {
-     "title": "배경훈 “AI로 누구나 해킹하는 시대… 보안 기업도 AI 전환 서둘러야”",
-     "link": "https://biz.chosun.com/it-science/ict/2026/12/02/RVYHG3TYYBA7JLT7DQXDJWH4SM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-02T14:37:00+09:00",
-     "by": "biz.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "모두",
-   "count": 17,
-   "items": [
-    {
-     "title": "SK·KT·카카오 만든 AI 무료로 푼다…‘모두의 AI ’ 15일 공개",
-     "link": "https://www.kukinews.com/article/view/kuk202612020147",
-     "t": "2026-12-02T15:08:00+09:00",
-     "by": "kukinews.com"
-    },
-    {
-     "title": "\"내일 오전 부산행 KTX 자리 찾아줘\"... '모두의 AI 로' 기차 예매",
-     "link": "https://www.hankookilbo.com/news/article/A2026120214130002379?did=NA",
-     "t": "2026-12-02T15:06:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "배경훈 “모두의 AI , 15일 출시 변함 없어”…무료 제공 기조 재확인",
-     "link": "https://www.ddaily.co.kr/page/view/2026120215031997465",
-     "t": "2026-12-02T15:05:00+09:00",
-     "by": "ddaily.co.kr"
-    },
-    {
-     "title": "“인공지능아, KTX 두 자리 잡아줘”…‘모두의 AI ’서 15일부터 예매 가...",
-     "link": "https://www.hani.co.kr/arti/economy/it/1290170.html",
-     "t": "2026-12-02T15:02:00+09:00",
-     "by": "hani.co.kr"
-    },
-    {
-     "title": "“부산 가는 KTX 예매해줘”…코레일 ‘모두의 AI ’ 연계 추진",
-     "link": "https://www.newstree.kr/article/view/ntr202612020003",
-     "t": "2026-12-02T15:02:00+09:00",
-     "by": "newstree.kr"
     }
    ]
   }

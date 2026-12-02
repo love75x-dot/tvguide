@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-02T15:08:41.310786+09:00",
+ "updated": "2026-12-02T16:08:31.777540+09:00",
  "hot": [
   {
    "name": "X5",
-   "count": 22,
+   "count": 29,
    "prev": 0,
    "rise": 1,
    "moto": false,
@@ -58,26 +58,6 @@
    "why": []
   },
   {
-   "name": "GV90",
-   "count": 2,
-   "prev": 0,
-   "rise": -22,
-   "moto": false,
-   "why": [
-    "가격 인하"
-   ]
-  },
-  {
-   "name": "G80",
-   "count": 2,
-   "prev": 1,
-   "rise": 1,
-   "moto": false,
-   "why": [
-    "가격 인하"
-   ]
-  },
-  {
    "name": "그랜저",
    "count": 2,
    "prev": 2,
@@ -86,12 +66,30 @@
    "why": []
   },
   {
-   "name": "아이오닉 3",
+   "name": "아이오닉 9",
    "count": 1,
-   "prev": 2,
-   "rise": -5,
+   "prev": 0,
+   "rise": 2,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "스포티지",
+   "count": 1,
+   "prev": 2,
+   "rise": 6,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "CBR",
+   "count": 1,
+   "prev": 0,
+   "rise": 53,
+   "moto": true,
+   "why": [
+    "출시"
+   ]
   }
  ],
  "calendar": [
@@ -126,6 +124,14 @@
    "title": "기아 가 폴란드서 출시 한 도심형 전기차 EV2, 영하 기온서 달린 실제 성적...",
    "link": "https://www.g-enews.com/view.php?ud=2026112810125938292bd56fbc3c_1",
    "moto": false
+  },
+  {
+   "name": "CBR",
+   "status": "tbd",
+   "date": null,
+   "title": "혼다코리아, 'CB500 슈퍼 포어·CBR500R 포어' 연내 출시 ...사전예약 개시",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=568141",
+   "moto": true
   }
  ]
 }

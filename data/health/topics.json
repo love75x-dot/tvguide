@@ -1,16 +1,28 @@
 {
- "updated": "2026-12-02T08:10:54.112270+09:00",
+ "updated": "2026-12-02T09:11:00.925137+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 45,
+   "count": 47,
    "angles": [
-    "부작용",
     "에 좋은",
+    "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "디지털 경보 시스템, 중증 정신질환 환자 혈당 이상 조기 발견에 도움",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628803",
+     "t": "2026-12-02T08:56:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "HK이노엔, 카카오헬스케어와 연속 혈당 측정기 ‘덱스콤 G7’ 영업 본격화",
+     "link": "https://www.fntimes.com/html/view.php?ud=2026120208025051987fd637f543_18",
+     "t": "2026-12-02T08:44:00+09:00",
+     "by": "fntimes.com"
+    },
     {
      "title": "'제로 슈거' 믿고 먹었는데...혈당 낮춰도 뱃살은 제자리, 왜?",
      "link": "https://www.mt.co.kr/world/2026/12/02/2026120205594498716",
@@ -28,25 +40,13 @@
      "link": "https://kormedi.com/?p=2916777",
      "t": "2026-12-02T00:06:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "'소이현♥' 인교진, 건강 검진서 혈당 문제 발견…\"도시락 대신 샐러드\"...",
-     "link": "https://www.xportsnews.com/article/2224884",
-     "t": "2026-12-01T21:34:00+09:00",
-     "by": "xportsnews.com"
-    },
-    {
-     "title": "‘어른왕자’ 이경규, 혈당 잊고 ‘1일 6면’ 선언…첫 방송부터 터진 ...",
-     "link": "https://www.wikitree.co.kr/articles/1179502",
-     "t": "2026-12-01T20:30:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 24,
+   "count": 23,
    "angles": [
     "효능"
    ],
@@ -326,11 +326,17 @@
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 7,
+   "count": 8,
    "angles": [
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "9~12세 소녀들, 다이어트 관심 없어도 틱톡 체중 감량 콘텐츠에 노출",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628789",
+     "t": "2026-12-02T08:46:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "청소년 다이어트 지금이 적기? 감량보다는 건강이 먼저",
      "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81128",
@@ -354,12 +360,87 @@
      "link": "https://www.donga.com/news/Health/article/all/20261130/135113914/2",
      "t": "2026-11-30T13:48:00+09:00",
      "by": "donga.com"
+    }
+   ]
+  },
+  {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "운동·식습관·인지훈련 병행하면 치매·심혈관 질환 예방 과 의료비 절감...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628812",
+     "t": "2026-12-02T09:06:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "\"다이어트는 나 자신과의 싸움? '나 자신' 절대 못 이겨\" 아구통 교수 사...",
-     "link": "https://www.ytn.co.kr/_ln/0103_202611301312423570",
-     "t": "2026-11-30T13:12:00+09:00",
-     "by": "ytn.co.kr"
+     "title": "레켐비가 연 치매 치료 시대, 명암도 깊어진다",
+     "link": "http://www.newsmp.com/news/articleView.html?idxno=259650",
+     "t": "2026-12-02T07:02:00+09:00",
+     "by": "newsmp.com"
+    },
+    {
+     "title": "치매 고위험 유전자 콕집어 맞춤처방",
+     "link": "https://www.mk.co.kr/article/12222884",
+     "t": "2026-12-01T16:04:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "걷고 수영하면 치매 위험 24% 뚝…그런데 '이것'하면 20% 높아졌다 [매일...",
+     "link": "https://www.imaeil.com/page/view/2026113016130004960",
+     "t": "2026-11-30T16:47:00+09:00",
+     "by": "imaeil.com"
+    },
+    {
+     "title": "놀면서 움직이면 치매 위험 ↓ 일하면서 움직이면 치매 위험 ↑",
+     "link": "http://www.whosaeng.com/175740",
+     "t": "2026-11-30T11:14:00+09:00",
+     "by": "whosaeng.com"
+    }
+   ]
+  },
+  {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 6,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "혈액 단백질 13종 분석하는 AI 개발…당뇨병·심혈관 질환 발생 위험 예측",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628801",
+     "t": "2026-12-02T08:56:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "심부전 신약, 심장엔 새 근육·간에선 원인 단백질 억제",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336014",
+     "t": "2026-12-02T07:40:00+09:00",
+     "by": "yakup.com"
+    },
+    {
+     "title": "“라면 끓일 때 ‘이 음식 ’ 넣었더니?”…혈당 부담 덜고 단백질 함량...",
+     "link": "https://kormedi.com/?p=2916242",
+     "t": "2026-12-01T13:52:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "“소식해야 젊어진다는데”…적게 안 먹어도 몸속 ‘이 단백질’ 억제하...",
+     "link": "https://kormedi.com/?p=2914983",
+     "t": "2026-11-30T12:03:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "커지는 단백질 시장, 주목받는 농산물 소재",
+     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72322",
+     "t": "2026-11-30T11:00:00+09:00",
+     "by": "youngnong.co.kr"
     }
    ]
   },
@@ -443,81 +524,42 @@
    ]
   },
   {
-   "name": "치매",
+   "name": "노로바이러스",
    "kind": "질환·증상",
-   "count": 6,
+   "count": 5,
    "angles": [
-    "부작용",
-    "에 좋은"
+    "부작용"
    ],
    "items": [
     {
-     "title": "레켐비가 연 치매 치료 시대, 명암도 깊어진다",
-     "link": "http://www.newsmp.com/news/articleView.html?idxno=259650",
-     "t": "2026-12-02T07:02:00+09:00",
-     "by": "newsmp.com"
+     "title": "[기고] 겨울철 노로바이러스 감염 주의…생활 속 소화기 건강 관리 중요",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=887753",
+     "t": "2026-12-02T09:00:00+09:00",
+     "by": "gokorea.kr"
     },
     {
-     "title": "치매 고위험 유전자 콕집어 맞춤처방",
-     "link": "https://www.mk.co.kr/article/12222884",
-     "t": "2026-12-01T16:04:00+09:00",
-     "by": "mk.co.kr"
+     "title": "진주시, 겨울철 노로바이러스 감염증 확산 차단 총력",
+     "link": "https://www.newsis.com/view/NISX20261202_0003891606",
+     "t": "2026-12-02T08:50:00+09:00",
+     "by": "newsis.com"
     },
     {
-     "title": "걷고 수영하면 치매 위험 24% 뚝…그런데 '이것'하면 20% 높아졌다 [매일...",
-     "link": "https://www.imaeil.com/page/view/2026113016130004960",
-     "t": "2026-11-30T16:47:00+09:00",
+     "title": "[ 건강 플러스] 제철 생굴의 '러시안 굴렛'…노로바이러스 환자 3주 새 52%...",
+     "link": "https://www.imaeil.com/page/view/2026120109413338098",
+     "t": "2026-12-02T06:31:00+09:00",
      "by": "imaeil.com"
     },
     {
-     "title": "놀면서 움직이면 치매 위험 ↓ 일하면서 움직이면 치매 위험 ↑",
-     "link": "http://www.whosaeng.com/175740",
-     "t": "2026-11-30T11:14:00+09:00",
-     "by": "whosaeng.com"
+     "title": "진주시, 겨울철 독감 ·노로바이러스 확산 방지 총력",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089850",
+     "t": "2026-12-01T14:14:00+09:00",
+     "by": "shinailbo.co.kr"
     },
     {
-     "title": "책을 읽으면 스트레스도 줄어든다고?…치매 위험까지 낮춘다는데",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60169",
-     "t": "2026-11-29T17:00:00+09:00",
-     "by": "weekly.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "심부전 신약, 심장엔 새 근육·간에선 원인 단백질 억제",
-     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336014",
-     "t": "2026-12-02T07:40:00+09:00",
-     "by": "yakup.com"
-    },
-    {
-     "title": "“라면 끓일 때 ‘이 음식 ’ 넣었더니?”…혈당 부담 덜고 단백질 함량...",
-     "link": "https://kormedi.com/?p=2916242",
-     "t": "2026-12-01T13:52:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“소식해야 젊어진다는데”…적게 안 먹어도 몸속 ‘이 단백질’ 억제하...",
-     "link": "https://kormedi.com/?p=2914983",
-     "t": "2026-11-30T12:03:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "커지는 단백질 시장, 주목받는 농산물 소재",
-     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72322",
-     "t": "2026-11-30T11:00:00+09:00",
-     "by": "youngnong.co.kr"
-    },
-    {
-     "title": "감기 걸리면 천식 악화되는 이유 규명…핵심 단백질 G-CSF 주목",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628302",
-     "t": "2026-11-29T14:40:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "진주시, 독감 무료접종 15~18세·60~64세까지 지원···노로바이러스 감...",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=133224",
+     "t": "2026-12-01T12:44:00+09:00",
+     "by": "pennmike.com"
     }
    ]
   },
@@ -562,6 +604,44 @@
    ]
   },
   {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "미적 감각 부족한 것은 수면 부족 탓?... \"일상의 즐거움에도 부정 영향...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70800",
+     "t": "2026-12-02T09:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "50대 이후부터 “수면의 질 높아야, 경제력도 높다”",
+     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612011528001&code=14",
+     "t": "2026-12-01T15:29:00+09:00",
+     "by": "lady.khan.co.kr"
+    },
+    {
+     "title": "프로젝트슬립, 겨울철 피부 관리와 수면 환경 점검 제안",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122022",
+     "t": "2026-12-01T09:32:00+09:00",
+     "by": "bbsi.co.kr"
+    },
+    {
+     "title": "[AI 헬스·취미] 회식·야식에 수면 리듬 흔들리는 12월…‘딱 1가지’만",
+     "link": "http://coinreaders.com/274577",
+     "t": "2026-11-30T21:28:00+09:00",
+     "by": "coinreaders.com"
+    },
+    {
+     "title": "[건강 칼럼] 야근에 송년회까지, 건강 위협하는 만성피로...수면 부족이...",
+     "link": "https://idsn.co.kr/news/view/1065571401321236",
+     "t": "2026-11-30T10:06:00+09:00",
+     "by": "idsn.co.kr"
+    }
+   ]
+  },
+  {
    "name": "커피",
    "kind": "식품·제철",
    "count": 5,
@@ -599,92 +679,6 @@
      "link": "https://www.segye.com/newsView/20261129507484?OutUrl=naver",
      "t": "2026-11-29T15:00:00+09:00",
      "by": "segye.com"
-    }
-   ]
-  },
-  {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "50대 이후부터 “수면의 질 높아야, 경제력도 높다”",
-     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612011528001&code=14",
-     "t": "2026-12-01T15:29:00+09:00",
-     "by": "lady.khan.co.kr"
-    },
-    {
-     "title": "프로젝트슬립, 겨울철 피부 관리와 수면 환경 점검 제안",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122022",
-     "t": "2026-12-01T09:32:00+09:00",
-     "by": "bbsi.co.kr"
-    },
-    {
-     "title": "[AI 헬스·취미] 회식·야식에 수면 리듬 흔들리는 12월…‘딱 1가지’만",
-     "link": "http://coinreaders.com/274577",
-     "t": "2026-11-30T21:28:00+09:00",
-     "by": "coinreaders.com"
-    },
-    {
-     "title": "[건강 칼럼] 야근에 송년회까지, 건강 위협하는 만성피로...수면 부족이...",
-     "link": "https://idsn.co.kr/news/view/1065571401321236",
-     "t": "2026-11-30T10:06:00+09:00",
-     "by": "idsn.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "노로바이러스",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "[ 건강 플러스] 제철 생굴의 '러시안 굴렛'…노로바이러스 환자 3주 새 52%...",
-     "link": "https://www.imaeil.com/page/view/2026120109413338098",
-     "t": "2026-12-02T06:31:00+09:00",
-     "by": "imaeil.com"
-    },
-    {
-     "title": "진주시, 겨울철 독감 ·노로바이러스 확산 방지 총력",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089850",
-     "t": "2026-12-01T14:14:00+09:00",
-     "by": "shinailbo.co.kr"
-    },
-    {
-     "title": "진주시, 독감 무료접종 15~18세·60~64세까지 지원···노로바이러스 감...",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=133224",
-     "t": "2026-12-01T12:44:00+09:00",
-     "by": "pennmike.com"
-    }
-   ]
-  },
-  {
-   "name": "마그네슘",
-   "kind": "영양제",
-   "count": 3,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "정관장, 어린이 건강기능식품 에 칼슘·마그네슘 추가",
-     "link": "https://www.datasom.co.kr/news/articleView.html?idxno=211073",
-     "t": "2026-12-01T12:56:00+09:00",
-     "by": "datasom.co.kr"
-    },
-    {
-     "title": "물 없이 하루 한 포로 칼슘·마그네슘 섭취... 정관장, 어린이용 '아이칼...",
-     "link": "https://www.insight.co.kr/news/584291",
-     "t": "2026-12-01T11:16:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "닥터루템, ‘이시형 박사의 인생 마그네슘 영양제’ 누적 판매 700만 병...",
-     "link": "https://www.sentv.co.kr/article/view/sentv202611230078",
-     "t": "2026-11-29T09:02:00+09:00",
-     "by": "sentv.co.kr"
     }
    ]
   },
@@ -937,6 +931,28 @@
      "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1114160",
      "t": "2026-11-29T15:08:00+09:00",
      "by": "ccdn.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "마그네슘",
+   "kind": "영양제",
+   "count": 2,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "정관장, 어린이 건강기능식품 에 칼슘·마그네슘 추가",
+     "link": "https://www.datasom.co.kr/news/articleView.html?idxno=211073",
+     "t": "2026-12-01T12:56:00+09:00",
+     "by": "datasom.co.kr"
+    },
+    {
+     "title": "물 없이 하루 한 포로 칼슘·마그네슘 섭취... 정관장, 어린이용 '아이칼...",
+     "link": "https://www.insight.co.kr/news/584291",
+     "t": "2026-12-01T11:16:00+09:00",
+     "by": "insight.co.kr"
     }
    ]
   },

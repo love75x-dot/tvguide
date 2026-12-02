@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:10:55.897429+09:00",
+ "updated": "2026-12-03T06:10:59.043587+09:00",
  "hot": [
   {
    "name": "X5",
@@ -42,12 +42,40 @@
    "why": []
   },
   {
+   "name": "싼타페",
+   "count": 3,
+   "prev": 0,
+   "rise": -13,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "그랑 콜레오스",
    "count": 3,
    "prev": 0,
    "rise": -34,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "무쏘",
+   "count": 2,
+   "prev": 0,
+   "rise": -28,
+   "moto": false,
+   "why": [
+    "리콜"
+   ]
+  },
+  {
+   "name": "포터",
+   "count": 2,
+   "prev": 0,
+   "rise": -24,
+   "moto": false,
+   "why": [
+    "리콜"
+   ]
   },
   {
    "name": "아이오닉 5",
@@ -62,32 +90,6 @@
    "count": 2,
    "prev": 0,
    "rise": -34,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "그랜저",
-   "count": 2,
-   "prev": 0,
-   "rise": -28,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "팰리세이드",
-   "count": 1,
-   "prev": 0,
-   "rise": -29,
-   "moto": false,
-   "why": [
-    "출시"
-   ]
-  },
-  {
-   "name": "S클래스",
-   "count": 1,
-   "prev": 0,
-   "rise": -40,
    "moto": false,
    "why": []
   }

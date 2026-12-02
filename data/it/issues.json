@@ -1,46 +1,166 @@
 {
- "updated": "2026-12-02T18:08:41.290846+09:00",
+ "updated": "2026-12-02T19:08:41.511509+09:00",
  "all": [
   {
    "name": "유출",
    "count": 38,
    "items": [
     {
-     "title": "부산·인제대 3만 6100개 개인정보 유출",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026120218042969203",
+     "title": "테이블오더 1위 티오더 해킹 ... 점주 계정·고객 번호 유출",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=147722",
+     "t": "2026-12-02T18:52:00+09:00",
+     "by": "boannews.com"
+    },
+    {
+     "title": "삼성화재 위탁업체 해킹 피해…고객 18명 정보 유출",
+     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131325",
+     "t": "2026-12-02T18:26:00+09:00",
+     "by": "ntoday.co.kr"
+    },
+    {
+     "title": "씨큐비스타, AI 에이전트 악용 데이터 유출까지 실시간 탐지…'패킷사이...",
+     "link": "https://www.aitimes.kr/news/articleView.html?idxno=42996",
+     "t": "2026-12-02T18:24:00+09:00",
+     "by": "aitimes.kr"
+    },
+    {
+     "title": "IP 공격에 인터넷우체국 뚫렸다…73만명 이름·연락처 등 유출",
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=141587",
+     "t": "2026-12-02T18:20:00+09:00",
+     "by": "newslock.co.kr"
+    },
+    {
+     "title": "주진우 \"부산대 등 대학서 6만 8,644개 계정 유출 …악용될 위험 커\"",
+     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5234232",
+     "t": "2026-12-02T18:13:00+09:00",
+     "by": "mbn.mk.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "에이전트",
+   "count": 17,
+   "items": [
+    {
+     "title": "AWS \" AI 에이전트 중심으로 클라우드 재설계\"",
+     "link": "https://www.hankyung.com/article/2026120254001",
+     "t": "2026-12-02T18:46:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "씨큐비스타, AI 에이전트 악용 데이터 유출까지 실시간 탐지…'패킷사이...",
+     "link": "https://www.aitimes.kr/news/articleView.html?idxno=42996",
+     "t": "2026-12-02T18:24:00+09:00",
+     "by": "aitimes.kr"
+    },
+    {
+     "title": "iM뱅크, 금융권 AI 에이전트 결제 공동 실증 참여",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092927",
+     "t": "2026-12-02T18:24:00+09:00",
+     "by": "kyongbuk.co.kr"
+    },
+    {
+     "title": "카카오페이, 금융결제원과 ‘ AI 에이전트 결제’ 공동 기술 실증 추진",
+     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/02/2026120280215.html",
      "t": "2026-12-02T18:06:00+09:00",
-     "by": "busan.com"
+     "by": "digitalchosun.dizzo.com"
     },
     {
-     "title": "에이에프아이, 뒤끝 개인정보 추가 유출 ···로그인 방식 변경",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028333",
-     "t": "2026-12-02T17:48:00+09:00",
-     "by": "nbntv.co.kr"
+     "title": "[주간보안동향] 대신 로그인하는 AI 에이전트 ‘피클’ 차단 나선 플랫...",
+     "link": "https://it.donga.com/110054/",
+     "t": "2026-12-02T18:04:00+09:00",
+     "by": "it.donga.com"
+    }
+   ]
+  },
+  {
+   "name": "모두",
+   "count": 20,
+   "items": [
+    {
+     "title": "'모두의 AI ' 통해 코레일 열차 승차권 예매 가능해진다",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431557",
+     "t": "2026-12-02T19:08:00+09:00",
+     "by": "daily.hankooki.com"
     },
     {
-     "title": "주진우 \"대학가 대규모 해킹 공격까지 당해…6만8000개 개인정보 유출 \"",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/02/2026120290228.html",
-     "t": "2026-12-02T17:40:00+09:00",
-     "by": "tvchosun.com"
+     "title": "'모두의 AI ' 15일 출격···SKT·카카오·KT, KTX 예매부터 생활 서비스 ...",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499890",
+     "t": "2026-12-02T18:55:00+09:00",
+     "by": "enewstoday.co.kr"
     },
     {
-     "title": "삼성화재, 고객 휴대전화번호 18건 유출 …위탁업체 해킹 여파",
-     "link": "https://www.1conomynews.co.kr/news/articleView.html?idxno=51782",
-     "t": "2026-12-02T17:26:00+09:00",
-     "by": "1conomynews.co.kr"
+     "title": "1조원 투입 '모두의 AI '…기업 몸값만 키우는 국민 세금",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889283",
+     "t": "2026-12-02T18:30:00+09:00",
+     "by": "hansbiz.co.kr"
     },
     {
-     "title": "삼성 ' 갤럭시 핏4' 디자인 또 유출…무게는 줄고 가격은 오른다",
-     "link": "https://kbench.com/?q=node/283840",
-     "t": "2026-12-02T17:24:00+09:00",
-     "by": "kbench.com"
+     "title": "코레일, AI 와 대화하며 기차표 예매…‘모두의 AI ’ 연동",
+     "link": "https://www.fntimes.com/html/view.php?ud=202612021806262105048b718333_18",
+     "t": "2026-12-02T18:12:00+09:00",
+     "by": "fntimes.com"
+    },
+    {
+     "title": "코레일, '모두의 AI '서 대화로 기차표 예매…15일 서비스 출시",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=202612021742027368be44c0aacd_30",
+     "t": "2026-12-02T17:56:00+09:00",
+     "by": "beyondpost.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "예매",
+   "count": 19,
+   "items": [
+    {
+     "title": "'모두의 AI ' 통해 코레일 열차 승차권 예매 가능해진다",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431557",
+     "t": "2026-12-02T19:08:00+09:00",
+     "by": "daily.hankooki.com"
+    },
+    {
+     "title": "\"열차 승차권 예매, AI 에게 말만 하세요\"",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115212",
+     "t": "2026-12-02T19:04:00+09:00",
+     "by": "ccdn.co.kr"
+    },
+    {
+     "title": "'모두의 AI ' 15일 출격···SKT·카카오·KT, KTX 예매부터 생활 서비스 ...",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499890",
+     "t": "2026-12-02T18:55:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
+    {
+     "title": "기차표 예매·쇼핑 대행…'국민 AI 비서' 시대 연다",
+     "link": "https://www.hankyung.com/article/2026120253961",
+     "t": "2026-12-02T18:46:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "\"부산행 KTX 두 자리 찾아줘\"…코레일, AI 기반 승차권 예매 추진",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=329623",
+     "t": "2026-12-02T18:32:00+09:00",
+     "by": "thepublic.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 19,
+   "count": 18,
    "items": [
+    {
+     "title": "메모리 반도체 가격 '정점론'…충청 수출 호황 꺾이나",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197091",
+     "t": "2026-12-02T18:42:00+09:00",
+     "by": "ggilbo.com"
+    },
+    {
+     "title": "AI· 반도체 대신 전력·인프라·연료전지가 뜬다…이유는?",
+     "link": "https://biz.sbs.co.kr/article_hub/20000350412?division=NAVER",
+     "t": "2026-12-02T18:11:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
     {
      "title": "삼성 반도체 호황, 협력사 '온도차'…\"공동연구 등 온기 나눠야\"",
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261203010001106",
@@ -58,60 +178,12 @@
      "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611301715599960106348",
      "t": "2026-12-02T17:48:00+09:00",
      "by": "thebell.co.kr"
-    },
-    {
-     "title": "삼성·SK, 대중 반도체 '사상 최대'라지만…범용 꺾이면 '성장 숨 고르기...",
-     "link": "https://www.ajunews.com/view/20261202153215663",
-     "t": "2026-12-02T17:48:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "엔비디아, 美 반도체 유통망 조사에 촉각…중국 우회 공급 의혹 쟁점",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849436",
-     "t": "2026-12-02T17:24:00+09:00",
-     "by": "jemin.com"
-    }
-   ]
-  },
-  {
-   "name": "모두",
-   "count": 19,
-   "items": [
-    {
-     "title": "코레일, '모두의 AI '서 대화로 기차표 예매…15일 서비스 출시",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=202612021742027368be44c0aacd_30",
-     "t": "2026-12-02T17:56:00+09:00",
-     "by": "beyondpost.co.kr"
-    },
-    {
-     "title": "[진단] '모두의 AI ' 15일 출시 … 유료 AI 대비 90% 수준의 성능은 어떨까...",
-     "link": "https://www.economytalk.kr/news/articleView.html?idxno=425671",
-     "t": "2026-12-02T17:56:00+09:00",
-     "by": "economytalk.kr"
-    },
-    {
-     "title": "국산 AI 무료 시대 열린다…'모두의 AI ' 15일 공개",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=324487",
-     "t": "2026-12-02T17:42:00+09:00",
-     "by": "ppss.kr"
-    },
-    {
-     "title": "국민 AI 비서 '모두의 AI ' 15일 출시 …전화·카톡·TV로 접근성 강화",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=759308",
-     "t": "2026-12-02T17:42:00+09:00",
-     "by": "econovill.com"
-    },
-    {
-     "title": "출격 앞둔 모두의 AI …SKT·KT·카카오, 외산 공세 속 전략 시험대",
-     "link": "https://www.bloter.net/news/articleView.html?idxno=680264",
-     "t": "2026-12-02T17:41:00+09:00",
-     "by": "bloter.net"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 18,
+   "count": 17,
    "items": [
     {
      "title": "보안 株 투자 열기, 공모주 한파 녹였다…엔키화이트햇, 증거금 1.8兆",
@@ -142,78 +214,6 @@
      "link": "http://www.inews24.com/view/2033150",
      "t": "2026-12-02T17:43:00+09:00",
      "by": "inews24.com"
-    }
-   ]
-  },
-  {
-   "name": "에이전트 결제",
-   "count": 9,
-   "items": [
-    {
-     "title": "카카오페이, 금융결제원과 ‘ AI 에이전트 결제’ 공동 기술 실증 추진",
-     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/02/2026120280215.html",
-     "t": "2026-12-02T18:06:00+09:00",
-     "by": "digitalchosun.dizzo.com"
-    },
-    {
-     "title": "iM뱅크 'AI 에이전트 결제 환경 공동 추진' 양해각서 체결",
-     "link": "https://www.dkilbo.com/news/articleView.html?idxno=563031",
-     "t": "2026-12-02T17:36:00+09:00",
-     "by": "dkilbo.com"
-    },
-    {
-     "title": "iM뱅크, 금융권 17곳과 AI 에이전트 결제 공동실증",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04073766645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-02T17:29:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "iM뱅크, AI 에이전트 결제 협약 체결 17개 기관 공동 실증",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889683",
-     "t": "2026-12-02T17:20:00+09:00",
-     "by": "hansbiz.co.kr"
-    },
-    {
-     "title": "iM뱅크, 금융권 AI 에이전트 결제 공동실증 참여…17개 기관 협력",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749800",
-     "t": "2026-12-02T17:18:00+09:00",
-     "by": "polinews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "예매",
-   "count": 15,
-   "items": [
-    {
-     "title": "\" AI 와 대화로 기차표 예매\" … 코레일, 승차권 예매 API 민간에 개방",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/02/2026120250320.html",
-     "t": "2026-12-02T18:00:00+09:00",
-     "by": "biz.newdaily.co.kr"
-    },
-    {
-     "title": "코레일, AI 대화형 예매로 철도 이용 편의 높인다",
-     "link": "http://www.ikld.kr/news/articleView.html?idxno=345321",
-     "t": "2026-12-02T17:56:00+09:00",
-     "by": "ikld.kr"
-    },
-    {
-     "title": "코레일, '모두의 AI '서 대화로 기차표 예매…15일 서비스 출시",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=202612021742027368be44c0aacd_30",
-     "t": "2026-12-02T17:56:00+09:00",
-     "by": "beyondpost.co.kr"
-    },
-    {
-     "title": "“내일 부산가는 KTX 찾아줘”…‘모두의 AI ’에서 열차 예매한다",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026120217314935029",
-     "t": "2026-12-02T17:34:00+09:00",
-     "by": "busan.com"
-    },
-    {
-     "title": "대국민 서비스 '모두의 AI ' 15일 출시 …대화로 열차 승차권 예매도",
-     "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977036&call_from=naver_news",
-     "t": "2026-12-02T17:26:00+09:00",
-     "by": "korea.kr"
     }
    ]
   }

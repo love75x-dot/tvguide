@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-02T18:08:41.290846+09:00",
- "ended": [],
+ "updated": "2026-12-02T19:08:41.511509+09:00",
+ "ended": [
+  "6시 내고향",
+  "생방송 투데이",
+  "오늘N"
+ ],
  "articles": [
+  {
+   "title": "생생정보 소갈비살 소고기된장찌개 무한 리필 맛집",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612020193",
+   "t": "2026-12-02T18:24:00+09:00",
+   "show": "생생정보",
+   "by": "bntnews.co.kr"
+  },
   {
    "title": "초겨울 입맛 사로잡을 레시피 삼종, 십 분이면 끝납니다",
    "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290363&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
@@ -31,5 +42,16 @@
    "by": "thepublic.kr"
   }
  ],
- "dishes": []
+ "dishes": [
+  {
+   "name": "소고기된장찌개",
+   "count": 1,
+   "shows": [
+    "생생정보"
+   ],
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612020193",
+   "title": "생생정보 소갈비살 소고기된장찌개 무한 리필 맛집",
+   "t": "2026-12-02T18:24:00+09:00"
+  }
+ ]
 }

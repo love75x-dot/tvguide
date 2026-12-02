@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-03T03:07:57.615650+09:00",
+ "generated": "2026-12-03T04:07:55.730086+09:00",
  "channels": [
   {
    "id": "kbs1",
    "name": "KBS1",
    "ok": true,
-   "updated": "2026-12-03T03:07:57.615650+09:00",
+   "updated": "2026-12-03T04:07:55.730086+09:00",
    "programs": [
     {
      "start": "2026-12-03T05:00:00+09:00",
@@ -902,7 +902,7 @@
    "id": "kbs2",
    "name": "KBS2",
    "ok": true,
-   "updated": "2026-12-03T03:07:57.615650+09:00",
+   "updated": "2026-12-03T04:07:55.730086+09:00",
    "programs": [
     {
      "start": "2026-12-03T05:00:00+09:00",
@@ -1477,7 +1477,7 @@
    "id": "mbc",
    "name": "MBC",
    "ok": true,
-   "updated": "2026-12-03T03:07:57.615650+09:00",
+   "updated": "2026-12-03T04:07:55.730086+09:00",
    "programs": [
     {
      "start": "2026-12-03T05:00:00+09:00",
@@ -2129,7 +2129,7 @@
    "id": "sbs",
    "name": "SBS",
    "ok": true,
-   "updated": "2026-12-03T03:07:57.615650+09:00",
+   "updated": "2026-12-03T04:07:55.730086+09:00",
    "programs": [
     {
      "start": "2026-12-03T05:00:00+09:00",
@@ -2760,7 +2760,7 @@
    "id": "jtbc",
    "name": "JTBC",
    "ok": true,
-   "updated": "2026-12-03T03:07:57.615650+09:00",
+   "updated": "2026-12-03T04:07:55.730086+09:00",
    "programs": [
     {
      "start": "2026-12-03T00:30:00+09:00",
@@ -3349,7 +3349,7 @@
    "id": "tvchosun",
    "name": "TV조선",
    "ok": true,
-   "updated": "2026-12-03T03:07:57.615650+09:00",
+   "updated": "2026-12-03T04:07:55.730086+09:00",
    "programs": [
     {
      "start": "2026-12-03T00:20:00+09:00",
@@ -4036,7 +4036,7 @@
    "id": "channela",
    "name": "채널A",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='ichannela.com', port=443): Max retries exceeded with url: /com/cmm/schedule.do?selectedDate=20261203 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ichannela.com', port=443) at 0x77d08e1e25d0>, 'Connection to ichannela.com timed out. (connect timeout=20)'))",
+   "error": "HTTPSConnectionPool(host='ichannela.com', port=443): Max retries exceeded with url: /com/cmm/schedule.do?selectedDate=20261203 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ichannela.com', port=443) at 0x7fc93d2ea4e0>, 'Connection to ichannela.com timed out. (connect timeout=20)'))",
    "updated": "2026-12-03T01:07:55.694285+09:00",
    "programs": [
     {
@@ -5172,7 +5172,7 @@
    "id": "mbn",
    "name": "MBN",
    "ok": true,
-   "updated": "2026-12-03T03:07:57.615650+09:00",
+   "updated": "2026-12-03T04:07:55.730086+09:00",
    "programs": [
     {
      "start": "2026-12-03T03:20:00+09:00",
@@ -5810,7 +5810,7 @@
    "id": "tvn",
    "name": "tvN",
    "ok": true,
-   "updated": "2026-12-03T03:07:57.615650+09:00",
+   "updated": "2026-12-03T04:07:55.730086+09:00",
    "programs": [
     {
      "start": "2026-11-30T05:55:00+09:00",
@@ -6483,7 +6483,7 @@
    "id": "ena",
    "name": "ENA",
    "ok": true,
-   "updated": "2026-12-03T03:07:57.615650+09:00",
+   "updated": "2026-12-03T04:07:55.730086+09:00",
    "programs": [
     {
      "start": "2026-12-03T00:41:00+09:00",

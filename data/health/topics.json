@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:10:54.054217+09:00",
+ "updated": "2026-12-03T01:08:39.733211+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -169,13 +169,19 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 17,
+   "count": 18,
    "angles": [
     "부작용",
     "에 좋은",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "구례군, 고혈압·당뇨병 예방 관리 우수기관 표창 수상",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089235",
+     "t": "2026-12-03T00:40:00+09:00",
+     "by": "jnilbo.com"
+    },
     {
      "title": "임신 중 고혈압 경험 여성, 출산 후 심혈관질환 발생 위험 높아",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628831",
@@ -199,12 +205,6 @@
      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=517508",
      "t": "2026-12-02T16:34:00+09:00",
      "by": "newsworker.co.kr"
-    },
-    {
-     "title": "서귀포시 고혈압·당뇨병등록교육센터 수탁기관 선정",
-     "link": "https://www.jejumaeil.net/news/articleView.html?idxno=407333",
-     "t": "2026-12-02T11:46:00+09:00",
-     "by": "jejumaeil.net"
     }
    ]
   },
@@ -722,6 +722,40 @@
    ]
   },
   {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "매일 조금이라도 운동하면 치매 줄어… 운동은 뇌 건강 을 위한 적립식 ...",
+     "link": "https://www.chosun.com/medical/2026/12/03/5SO4ZSWK4FEANNSC252PB2FXWE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-03T00:40:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "치매 고위험 유전자 콕집어 맞춤처방",
+     "link": "https://www.mk.co.kr/article/12222884",
+     "t": "2026-12-01T16:04:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "걷고 수영하면 치매 위험 24% 뚝…그런데 '이것'하면 20% 높아졌다 [매일...",
+     "link": "https://www.imaeil.com/page/view/2026113016130004960",
+     "t": "2026-11-30T16:47:00+09:00",
+     "by": "imaeil.com"
+    },
+    {
+     "title": "놀면서 움직이면 치매 위험 ↓ 일하면서 움직이면 치매 위험 ↑",
+     "link": "http://www.whosaeng.com/175740",
+     "t": "2026-11-30T11:14:00+09:00",
+     "by": "whosaeng.com"
+    }
+   ]
+  },
+  {
    "name": "관절염",
    "kind": "질환·증상",
    "count": 3,
@@ -829,34 +863,6 @@
      "link": "https://weekly.khan.co.kr/article/202611302248001",
      "t": "2026-11-30T22:48:00+09:00",
      "by": "weekly.khan.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "치매 고위험 유전자 콕집어 맞춤처방",
-     "link": "https://www.mk.co.kr/article/12222884",
-     "t": "2026-12-01T16:04:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "걷고 수영하면 치매 위험 24% 뚝…그런데 '이것'하면 20% 높아졌다 [매일...",
-     "link": "https://www.imaeil.com/page/view/2026113016130004960",
-     "t": "2026-11-30T16:47:00+09:00",
-     "by": "imaeil.com"
-    },
-    {
-     "title": "놀면서 움직이면 치매 위험 ↓ 일하면서 움직이면 치매 위험 ↑",
-     "link": "http://www.whosaeng.com/175740",
-     "t": "2026-11-30T11:14:00+09:00",
-     "by": "whosaeng.com"
     }
    ]
   },

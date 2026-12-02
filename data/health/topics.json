@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:10:51.873247+09:00",
+ "updated": "2026-12-03T05:10:55.897429+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -87,12 +87,18 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 21,
+   "count": 22,
    "angles": [
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "비만이 낫다?…저체중 제2형 당뇨 ‘이 암’ 사망 위험 13배",
+     "link": "https://www.nongmin.com/article/20261202500081",
+     "t": "2026-12-03T04:34:00+09:00",
+     "by": "nongmin.com"
+    },
     {
      "title": "당뇨 환자, 무조건 살 빼라?…\"위장관암 사망 위험 저체중일 때 더 높다...",
      "link": "https://news.jtbc.co.kr/article/NB12330994?influxDiv=NAVER",
@@ -116,12 +122,6 @@
      "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60234",
      "t": "2026-12-02T10:50:00+09:00",
      "by": "koreahealthlog.com"
-    },
-    {
-     "title": "\"저체중 2형 당뇨 환자, 비만보다 위장관암 사망 위험 커\"",
-     "link": "https://www.jasm.co.kr/news/view/327158/?sc=Naver",
-     "t": "2026-12-02T10:26:00+09:00",
-     "by": "jasm.co.kr"
     }
    ]
   },

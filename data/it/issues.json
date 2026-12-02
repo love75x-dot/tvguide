@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-03T04:10:51.873247+09:00",
+ "updated": "2026-12-03T05:10:55.897429+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 31,
+   "count": 32,
    "items": [
+    {
+     "title": "“대학 100곳 해킹 ” 주장한 ‘김젠’, 연구관리 시스템까지 노렸다",
+     "link": "https://www.donga.com/news/Society/article/all/20261203/135134071/2",
+     "t": "2026-12-03T04:33:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "금융위, 해킹 의심 단계서 입출금 차단 허용…통지 받은 이용자는 출금...",
      "link": "https://www.wikitree.co.kr/articles/1179878",
@@ -28,55 +34,19 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=849462",
      "t": "2026-12-02T21:30:00+09:00",
      "by": "jemin.com"
-    },
-    {
-     "title": "삼성화재, 위탁업체 메타엠 해킹 으로 고객 휴대전화번호 18건 유출 …\"추...",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=731965",
-     "t": "2026-12-02T21:26:00+09:00",
-     "by": "newstnt.com"
-    }
-   ]
-  },
-  {
-   "name": "유출",
-   "count": 23,
-   "items": [
-    {
-     "title": "올리브영, 개인정보 790명 유출 … 내 정보 도 털렸을까?",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1195956",
-     "t": "2026-12-02T22:00:00+09:00",
-     "by": "ggilbo.com"
-    },
-    {
-     "title": "티오더, 개인정보 유출···점주 계정·계약정보와 이용객 번호 샜다",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028335",
-     "t": "2026-12-02T21:54:00+09:00",
-     "by": "nbntv.co.kr"
-    },
-    {
-     "title": "삼성화재, 위탁업체 메타엠 해킹 으로 고객 휴대전화번호 18건 유출 …\"추...",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=731965",
-     "t": "2026-12-02T21:26:00+09:00",
-     "by": "newstnt.com"
-    },
-    {
-     "title": "삼성화재, 위탁업체 해킹 에 고객 정보 18건 유출 … \"관리·감독 강화할 것...",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363670",
-     "t": "2026-12-02T20:52:00+09:00",
-     "by": "biztribune.co.kr"
-    },
-    {
-     "title": "티오더도 해킹 …고객 방문 매장·이용시간 유출",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123263",
-     "t": "2026-12-02T20:14:00+09:00",
-     "by": "4th.kr"
     }
    ]
   },
   {
    "name": "모두",
-   "count": 22,
+   "count": 23,
    "items": [
+    {
+     "title": "[출근길 포인트] '모두의 AI' 무료· 갤럭시 Z폴드8…기아 미국서 현대차...",
+     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328450",
+     "t": "2026-12-03T05:00:00+09:00",
+     "by": "pointdaily.co.kr"
+    },
     {
      "title": "국민 비서 ‘모두의 AI ’ 15일 나온다",
      "link": "https://www.chosun.com/economy/tech_it/2026/12/03/PATM7SO5IZHKLD36ZSKLH6DW2Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
@@ -100,19 +70,19 @@
      "link": "https://www.khan.co.kr/article/202612022045055",
      "t": "2026-12-02T20:45:00+09:00",
      "by": "khan.co.kr"
-    },
-    {
-     "title": "[기자메모]‘모두의 AI ’ 혼란 일으킨 대통령 돌발 발언",
-     "link": "https://www.khan.co.kr/article/202612022041015",
-     "t": "2026-12-02T20:41:00+09:00",
-     "by": "khan.co.kr"
     }
    ]
   },
   {
    "name": "에이전트",
-   "count": 16,
+   "count": 17,
    "items": [
+    {
+     "title": "[AWS 리인벤트 2026] 델타항공 \"에이전트도 이륙 전 점검표부터\"",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=759337",
+     "t": "2026-12-03T04:46:00+09:00",
+     "by": "econovill.com"
+    },
     {
      "title": "스와미 AWS 부사장 “ AI 에이전트, 데이터 있어도 맥락 모르면 실패”",
      "link": "https://www.edaily.co.kr/News/Read?newsId=01161126645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
@@ -136,12 +106,42 @@
      "link": "https://www.ddaily.co.kr/page/view/2026120217502163569",
      "t": "2026-12-03T00:02:00+09:00",
      "by": "ddaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "반도체",
+   "count": 20,
+   "items": [
+    {
+     "title": "철강·전기·기계 등 전통 제조업… 반도체 ·AI 올라타고 ‘함박웃음’",
+     "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/03/20261203032002?wlog_tag3=naver",
+     "t": "2026-12-03T05:05:00+09:00",
+     "by": "seoul.co.kr"
     },
     {
-     "title": "iM뱅크, AI 에이전트 결제 공동 실증 추진",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567192",
-     "t": "2026-12-02T21:24:00+09:00",
-     "by": "idaegu.co.kr"
+     "title": "엔비디아 의존에 커진 미국의 위험... 반도체 생산·AI 투자 다변화 제언",
+     "link": "https://www.tokenpost.kr/news/economy/448096",
+     "t": "2026-12-03T04:20:00+09:00",
+     "by": "tokenpost.kr"
+    },
+    {
+     "title": "“기존 장비 수리·유지 보수까지 규제” 美, 中 반도체 산업 명줄 끊기...",
+     "link": "https://www.chosun.com/economy/tech_it/2026/12/03/EAPUE7XWVZCG5MCPINE4FFGR54/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-03T00:35:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "“첨단 기술 패권” 美·中 반도체 전쟁, 데이터센터로 번졌다..한국 영...",
+     "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63361",
+     "t": "2026-12-03T00:04:00+09:00",
+     "by": "dailycar.co.kr"
+    },
+    {
+     "title": "한국 반도체 , 다른 치킨게임을 준비할 시점 [아침을 열며]",
+     "link": "https://www.hankookilbo.com/news/article/A2026120209460004114?did=NA",
+     "t": "2026-12-03T00:00:00+09:00",
+     "by": "hankookilbo.com"
     }
    ]
   },
@@ -182,38 +182,38 @@
    ]
   },
   {
-   "name": "반도체",
-   "count": 18,
+   "name": "전기차",
+   "count": 15,
    "items": [
     {
-     "title": "“기존 장비 수리·유지 보수까지 규제” 美, 中 반도체 산업 명줄 끊기...",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/03/EAPUE7XWVZCG5MCPINE4FFGR54/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-03T00:35:00+09:00",
-     "by": "chosun.com"
+     "title": "국산 전기차·핵심 부품에 ‘생산세액공제’… 내년부터 배터리 구독제...",
+     "link": "https://www.seoul.co.kr/news/economy/2026/12/03/20261203010003?wlog_tag3=naver",
+     "t": "2026-12-03T05:02:00+09:00",
+     "by": "seoul.co.kr"
     },
     {
-     "title": "“첨단 기술 패권” 美·中 반도체 전쟁, 데이터센터로 번졌다..한국 영...",
-     "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63361",
-     "t": "2026-12-03T00:04:00+09:00",
-     "by": "dailycar.co.kr"
-    },
-    {
-     "title": "한국 반도체 , 다른 치킨게임을 준비할 시점 [아침을 열며]",
-     "link": "https://www.hankookilbo.com/news/article/A2026120209460004114?did=NA",
-     "t": "2026-12-03T00:00:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "반도체 호황 세수, 미래투자로 돌린다…미래대응기금 신설",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68850",
-     "t": "2026-12-02T23:18:00+09:00",
-     "by": "newsroad.co.kr"
-    },
-    {
-     "title": "[광화문에서/이새샘]인력난 겪는 반도체 속도전… ‘젊은 건설업’에 해...",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261202/135133637/2",
-     "t": "2026-12-02T23:10:00+09:00",
+     "title": "전기차 ‘배터리 구독’땐… 초기 구입비 40% 싸진다",
+     "link": "https://www.donga.com/news/Economy/article/all/20261203/135134097/2",
+     "t": "2026-12-03T04:31:00+09:00",
      "by": "donga.com"
+    },
+    {
+     "title": "[뉴스이슈&비즈] 국산 전기차 가격 낮춘다…현대차·기아에 세액공제·...",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82262",
+     "t": "2026-12-03T01:30:00+09:00",
+     "by": "issuenbiz.com"
+    },
+    {
+     "title": "추경호, 車부품 업계 목소리 정부에 전달… 전기차 국내생산세액공제 대...",
+     "link": "https://biz.chosun.com/topics/topics_social/2026/12/02/GIT3I5HVHVFLVBI6VZG5ZE32DY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-02T22:15:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "추경호 시장 '전기차 세액공제' 돌파구 열어",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567191",
+     "t": "2026-12-02T21:24:00+09:00",
+     "by": "idaegu.co.kr"
     }
    ]
   }

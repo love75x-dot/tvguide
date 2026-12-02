@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-02T19:08:41.511509+09:00",
+ "updated": "2026-12-02T20:08:31.305384+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 40,
+   "count": 41,
    "angles": [
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "“혈당 오를 텐데 어쩌나”… 남규리가 만든 ‘감자밥’, 쌀 비율 중요",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/02/2026120202608.html",
+     "t": "2026-12-02T19:31:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "초미세먼지 노출 높을수록 당뇨병 환자 혈당 지표 나빠…알부민뇨도 증...",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628838",
@@ -33,25 +39,25 @@
      "link": "https://www.tvreport.co.kr/entertainment/article/1095418/",
      "t": "2026-12-02T11:15:00+09:00",
      "by": "tvreport.co.kr"
-    },
-    {
-     "title": "'소이현♥' 인교진, 건강 검진서 혈당 문제 발견…\"도시락 대신 샐러드\"...",
-     "link": "https://www.xportsnews.com/article/2224884",
-     "t": "2026-12-01T21:34:00+09:00",
-     "by": "xportsnews.com"
     }
    ]
   },
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 29,
+   "count": 30,
    "angles": [
     "에 좋은",
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "먹는 약은 1만 원도 안 하는데…병원에서 '15만 원'짜리 독감 주사 권하...",
+     "link": "https://www.wikitree.co.kr/articles/1179843",
+     "t": "2026-12-02T20:02:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "세포 에너지 조절 단백질 'AMPK', 중증 독감 으로 인한 심장 손상 억제",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628825",
@@ -75,12 +81,6 @@
      "link": "https://www.inews365.com/news/article.html?no=946162",
      "t": "2026-12-02T17:04:00+09:00",
      "by": "inews365.com"
-    },
-    {
-     "title": "문경시, 60세 이상 어르신까지 독감 무료 접종 ‘확대’",
-     "link": "https://www.kukinews.com/article/view/kuk202612020175",
-     "t": "2026-12-02T16:06:00+09:00",
-     "by": "kukinews.com"
     }
    ]
   },
@@ -525,47 +525,6 @@
    ]
   },
   {
-   "name": "노로바이러스",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "대구시, 겨울철 노로바이러스 감염 예방 위한 식품·개인위생 관리 당부",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2026333",
-     "t": "2026-12-02T16:06:00+09:00",
-     "by": "m-i.kr"
-    },
-    {
-     "title": "대구시, 겨울철 노로바이러스 감염증 주의 당부… 손 씻기·음식 익혀 먹...",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122498",
-     "t": "2026-12-02T14:46:00+09:00",
-     "by": "bbsi.co.kr"
-    },
-    {
-     "title": "대구 북구, 겨울철 노로바이러스 예방수칙 준수 당부",
-     "link": "https://www.kbsm.net/news/view.php?idx=544292",
-     "t": "2026-12-02T14:02:00+09:00",
-     "by": "kbsm.net"
-    },
-    {
-     "title": "[기고] 겨울철 노로바이러스 감염 주의…생활 속 소화기 건강 관리 중요",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=887753",
-     "t": "2026-12-02T09:00:00+09:00",
-     "by": "gokorea.kr"
-    },
-    {
-     "title": "진주시, 겨울철 독감 ·노로바이러스 확산 방지 총력",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089850",
-     "t": "2026-12-01T14:14:00+09:00",
-     "by": "shinailbo.co.kr"
-    }
-   ]
-  },
-  {
    "name": "커피",
    "kind": "식품·제철",
    "count": 6,
@@ -607,6 +566,47 @@
    ]
   },
   {
+   "name": "노로바이러스",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "대구시, 겨울철 노로바이러스 감염 예방 위한 식품·개인위생 관리 당부",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2026333",
+     "t": "2026-12-02T16:06:00+09:00",
+     "by": "m-i.kr"
+    },
+    {
+     "title": "대구시, 겨울철 노로바이러스 감염증 주의 당부… 손 씻기·음식 익혀 먹...",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122498",
+     "t": "2026-12-02T14:46:00+09:00",
+     "by": "bbsi.co.kr"
+    },
+    {
+     "title": "대구 북구, 겨울철 노로바이러스 예방수칙 준수 당부",
+     "link": "https://www.kbsm.net/news/view.php?idx=544292",
+     "t": "2026-12-02T14:02:00+09:00",
+     "by": "kbsm.net"
+    },
+    {
+     "title": "진주시, 겨울철 독감 ·노로바이러스 확산 방지 총력",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089850",
+     "t": "2026-12-01T14:14:00+09:00",
+     "by": "shinailbo.co.kr"
+    },
+    {
+     "title": "진주시, 독감 무료접종 15~18세·60~64세까지 지원···노로바이러스 감...",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=133224",
+     "t": "2026-12-01T12:44:00+09:00",
+     "by": "pennmike.com"
+    }
+   ]
+  },
+  {
    "name": "비염",
    "kind": "질환·증상",
    "count": 5,
@@ -643,6 +643,47 @@
      "link": "https://www.youthdaily.co.kr/news/article.html?no=230505",
      "t": "2026-11-30T11:12:00+09:00",
      "by": "youthdaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "먹는 법",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "“건강식인 줄 알고 안심했는데”… 몸속 염증 키우는 반전 음식 4가지",
+     "link": "https://kormedi.com/?p=2917507",
+     "t": "2026-12-02T20:04:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "채소·콩 섭취 , 염증 지표 낮은 장내 미생물 구성과 연관",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628924",
+     "t": "2026-12-02T16:50:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "간 지방보다 '염증·섬유화'…간외암 위험과 연관",
+     "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045101",
+     "t": "2026-12-02T16:42:00+09:00",
+     "by": "docdocdoc.co.kr"
+    },
+    {
+     "title": "몸속 염증 줄이고 싶다면…‘설포라판’ 풍부한 채소 5가지",
+     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612021554011&code=9",
+     "t": "2026-12-02T15:55:00+09:00",
+     "by": "lady.khan.co.kr"
+    },
+    {
+     "title": "“몸속 염증 없애준다” 이기찬이 아침마다 챙겨 마시는 ‘황금빛 차’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/01/2026120101443.html",
+     "t": "2026-12-01T11:33:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   },
@@ -713,41 +754,6 @@
    ]
   },
   {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "먹는 법",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "채소·콩 섭취 , 염증 지표 낮은 장내 미생물 구성과 연관",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628924",
-     "t": "2026-12-02T16:50:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "간 지방보다 '염증·섬유화'…간외암 위험과 연관",
-     "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045101",
-     "t": "2026-12-02T16:42:00+09:00",
-     "by": "docdocdoc.co.kr"
-    },
-    {
-     "title": "몸속 염증 줄이고 싶다면…‘설포라판’ 풍부한 채소 5가지",
-     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612021554011&code=9",
-     "t": "2026-12-02T15:55:00+09:00",
-     "by": "lady.khan.co.kr"
-    },
-    {
-     "title": "“몸속 염증 없애준다” 이기찬이 아침마다 챙겨 마시는 ‘황금빛 차’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/01/2026120101443.html",
-     "t": "2026-12-01T11:33:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "위암",
    "kind": "질환·증상",
    "count": 4,
@@ -779,41 +785,6 @@
      "link": "https://weekly.khan.co.kr/article/202611302248001",
      "t": "2026-11-30T22:48:00+09:00",
      "by": "weekly.khan.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "운동·식습관·인지훈련 병행하면 치매·심혈관 질환 예방 과 의료비 절감...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628812",
-     "t": "2026-12-02T09:06:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "치매 고위험 유전자 콕집어 맞춤처방",
-     "link": "https://www.mk.co.kr/article/12222884",
-     "t": "2026-12-01T16:04:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "걷고 수영하면 치매 위험 24% 뚝…그런데 '이것'하면 20% 높아졌다 [매일...",
-     "link": "https://www.imaeil.com/page/view/2026113016130004960",
-     "t": "2026-11-30T16:47:00+09:00",
-     "by": "imaeil.com"
-    },
-    {
-     "title": "놀면서 움직이면 치매 위험 ↓ 일하면서 움직이면 치매 위험 ↑",
-     "link": "http://www.whosaeng.com/175740",
-     "t": "2026-11-30T11:14:00+09:00",
-     "by": "whosaeng.com"
     }
    ]
   },
@@ -905,6 +876,34 @@
      "link": "https://www.newsis.com/view/NISX20261130_0003888169",
      "t": "2026-11-30T11:00:00+09:00",
      "by": "newsis.com"
+    }
+   ]
+  },
+  {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "치매 고위험 유전자 콕집어 맞춤처방",
+     "link": "https://www.mk.co.kr/article/12222884",
+     "t": "2026-12-01T16:04:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "걷고 수영하면 치매 위험 24% 뚝…그런데 '이것'하면 20% 높아졌다 [매일...",
+     "link": "https://www.imaeil.com/page/view/2026113016130004960",
+     "t": "2026-11-30T16:47:00+09:00",
+     "by": "imaeil.com"
+    },
+    {
+     "title": "놀면서 움직이면 치매 위험 ↓ 일하면서 움직이면 치매 위험 ↑",
+     "link": "http://www.whosaeng.com/175740",
+     "t": "2026-11-30T11:14:00+09:00",
+     "by": "whosaeng.com"
     }
    ]
   },

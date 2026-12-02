@@ -1,46 +1,58 @@
 {
- "updated": "2026-12-02T19:08:41.511509+09:00",
+ "updated": "2026-12-02T20:08:31.305384+09:00",
  "car": [
   {
    "name": "전기차",
-   "count": 66,
+   "count": 69,
    "items": [
     {
-     "title": "추경호 전화 한 통 나흘 뒤…전기차 생산세액공제 들어갔다",
-     "link": "https://www.dailian.co.kr/news/view/1722702/?sc=Naver",
-     "t": "2026-12-02T19:06:00+09:00",
-     "by": "dailian.co.kr"
+     "title": "'국산 전기차 일병 구하기' 총력…초기 비용 '3천만원대'",
+     "link": "https://news.jtbc.co.kr/article/NB12331008?influxDiv=NAVER",
+     "t": "2026-12-02T20:07:00+09:00",
+     "by": "jtbc.co.kr"
     },
     {
-     "title": "韓 전기차 경쟁력 높인다…생산세액공제·배터리 리스 시행",
-     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261201.99099000111",
-     "t": "2026-12-02T19:04:00+09:00",
-     "by": "kookje.co.kr"
+     "title": "정부, 전기차 보조금 에 '공급망' 잣대…2028년 자율주행 상용화",
+     "link": "https://www.imaeil.com/page/view/2026120209102913741",
+     "t": "2026-12-02T19:52:00+09:00",
+     "by": "imaeil.com"
     },
     {
-     "title": "현대차 그룹 “전기차 생산세액공제 포함 환영…국내 생태계 강화 나설것...",
-     "link": "https://www.sedaily.com/article/20122004?ref=naver",
-     "t": "2026-12-02T18:48:00+09:00",
-     "by": "sedaily.com"
+     "title": "\"벤츠 전기차가 4000만원대?\"…中 겨냥 보급형 C클래스 개발",
+     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149251",
+     "t": "2026-12-02T19:34:00+09:00",
+     "by": "gpkorea.com"
     },
     {
-     "title": "세액 공제·배터리 구독…韓 전기차 가격 싸진다",
-     "link": "https://www.hankyung.com/article/2026120254851",
-     "t": "2026-12-02T18:40:00+09:00",
-     "by": "hankyung.com"
+     "title": "아이오닉5가 2000만원대… 국산 전기차 40% 싸진다",
+     "link": "https://www.dt.co.kr/article/12098612?ref=naver",
+     "t": "2026-12-02T19:29:00+09:00",
+     "by": "dt.co.kr"
     },
     {
-     "title": "전기차 최대 40% 싸진다… 내년 ‘배터리 구독’ 첫선 [비상경제장관회...",
-     "link": "https://www.fnnews.com/news/202612021834572914",
-     "t": "2026-12-02T18:35:00+09:00",
-     "by": "fnnews.com"
+     "title": "\"250만원 내리면 국산 전기차 살까?\"…내년 3월 가능성",
+     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149253",
+     "t": "2026-12-02T19:28:00+09:00",
+     "by": "gpkorea.com"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 26,
+   "count": 28,
    "items": [
+    {
+     "title": "정부, 전기차 보조금 에 '공급망' 잣대…2028년 자율주행 상용화",
+     "link": "https://www.imaeil.com/page/view/2026120209102913741",
+     "t": "2026-12-02T19:52:00+09:00",
+     "by": "imaeil.com"
+    },
+    {
+     "title": "미군부대 반환 도로 달리는 자율주행 차… 대구서 '미래교통 축제' 열리...",
+     "link": "https://www.dkilbo.com/news/articleView.html?idxno=563104",
+     "t": "2026-12-02T19:50:00+09:00",
+     "by": "dkilbo.com"
+    },
     {
      "title": "美 웨이모, AMD와 자율주행 컴퓨팅 전략적 파트너십 체결",
      "link": "https://www.irobotnews.com/news/articleView.html?idxno=49915",
@@ -58,24 +70,12 @@
      "link": "http://www.breaknews.com/1256179",
      "t": "2026-12-02T17:54:00+09:00",
      "by": "breaknews.com"
-    },
-    {
-     "title": "택시업계 \" 자율주행 택시도 기존 면허 기반으로\" 공론화",
-     "link": "http://www.inews24.com/view/2033153",
-     "t": "2026-12-02T17:42:00+09:00",
-     "by": "inews24.com"
-    },
-    {
-     "title": "AMD, 웨이모와 다년간 반도체 협력 계약… 자율주행 사업 확대",
-     "link": "https://www.aitimes.com/news/articleView.html?idxno=218041",
-     "t": "2026-12-02T17:14:00+09:00",
-     "by": "aitimes.com"
     }
    ]
   },
   {
    "name": "현대차",
-   "count": 31,
+   "count": 30,
    "items": [
     {
      "title": "현대차 그룹 “전기차 생산세액공제 포함 환영…국내 생태계 강화 나설것...",
@@ -111,7 +111,7 @@
   },
   {
    "name": "X5",
-   "count": 27,
+   "count": 22,
    "items": [
     {
      "title": "[포토] 국내 6만대 팔린 BMW '간판 SUV'...8년 만에 돌아온 신형 'X5'",
@@ -183,7 +183,7 @@
   },
   {
    "name": "관세",
-   "count": 17,
+   "count": 16,
    "items": [
     {
      "title": "내년 LNG·설탕·반도체 등 88개 품목 할당 관세 …9278억 지원",

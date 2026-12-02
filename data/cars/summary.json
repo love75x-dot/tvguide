@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:10:59.043587+09:00",
+ "updated": "2026-12-03T07:10:42.196029+09:00",
  "hot": [
   {
    "name": "X5",
@@ -58,6 +58,16 @@
    "why": []
   },
   {
+   "name": "팰리세이드",
+   "count": 2,
+   "prev": 0,
+   "rise": -29,
+   "moto": false,
+   "why": [
+    "출시"
+   ]
+  },
+  {
    "name": "무쏘",
    "count": 2,
    "prev": 0,
@@ -82,14 +92,6 @@
    "count": 2,
    "prev": 1,
    "rise": -30,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "EV5",
-   "count": 2,
-   "prev": 0,
-   "rise": -34,
    "moto": false,
    "why": []
   }

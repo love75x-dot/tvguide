@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-02T13:11:03.238289+09:00",
+ "updated": "2026-12-02T14:08:37.898809+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 14,
+   "count": 12,
    "items": [
     {
      "title": "NH증권·한화생명도 개인정보 유출",
@@ -38,81 +38,135 @@
    ]
   },
   {
-   "name": "에이전트 결제",
-   "count": 10,
+   "name": "반도체",
+   "count": 23,
    "items": [
     {
-     "title": "카카오페이, 금융권 ' AI 에이전트 결제' 공동실증 참여…결제 표준 마련...",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=329492",
-     "t": "2026-12-02T12:12:00+09:00",
-     "by": "thepublic.kr"
+     "title": "中 반도체 장비, 수리까지 막는다… 美 ‘매치법’ 초강수",
+     "link": "https://www.chosun.com/economy/tech_it/2026/12/02/5I62GSYFHVEA7JD7TLMIPYENI4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-02T13:57:00+09:00",
+     "by": "chosun.com"
     },
     {
-     "title": "iM뱅크, 17개 기관과 AI 에이전트 결제 실증...공동 프로토콜 마련",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769841",
-     "t": "2026-12-02T11:50:00+09:00",
-     "by": "gukjenews.com"
+     "title": "OCI, SK실트론에 8065억 폴리실리콘 공급… 반도체 소재 ‘굳히기’",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322687&inflow=N",
+     "t": "2026-12-02T13:56:00+09:00",
+     "by": "newstomato.com"
     },
     {
-     "title": "KB국민은행, 금융결제원과 'AI 에이전트 결제' 생태계 조성",
-     "link": "https://www.newsis.com/view/NISX20261202_0003892277",
-     "t": "2026-12-02T11:28:00+09:00",
-     "by": "newsis.com"
+     "title": "반도체 부터 설탕·LNG까지…88개 품목 관세 인하",
+     "link": "https://www.sidae.com/article/2026120212592257551",
+     "t": "2026-12-02T13:42:00+09:00",
+     "by": "sidae.com"
     },
     {
-     "title": "iM뱅크, AI 에이전트 결제 공동실증 참여…금융권 17개 기관 협력",
-     "link": "https://www.seoultimes.news/news/article.html?no=2000102988",
-     "t": "2026-12-02T11:28:00+09:00",
-     "by": "seoultimes.news"
+     "title": "데이터센터부터 자율주행차까지…한미 반도체 ·DB하이텍 반사이익 가능성",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510383",
+     "t": "2026-12-02T13:40:00+09:00",
+     "by": "pinpointnews.co.kr"
     },
     {
-     "title": "카카오페이, 금융결제원 주관 ' AI 에이전트 결제' 실증 참여",
-     "link": "https://www.yna.co.kr/view/AKR20261202082600017?input=1195m",
-     "t": "2026-12-02T11:26:00+09:00",
-     "by": "yna.co.kr"
+     "title": "고객에서 경쟁자로…AI 반도체 시장 넘보는 아마존·구글",
+     "link": "https://www.asiatime.co.kr/article/20261202500248",
+     "t": "2026-12-02T13:38:00+09:00",
+     "by": "asiatime.co.kr"
     }
    ]
   },
   {
-   "name": "반도체",
+   "name": "에이전트",
    "count": 19,
    "items": [
     {
-     "title": "2027년 韓산 업계 기상도… 반도체 ·전력은 '맑음', 스마트폰은 '흐림'",
-     "link": "https://www.itbiznews.com/news/articleView.html?idxno=233405",
-     "t": "2026-12-02T13:00:00+09:00",
+     "title": "에이전트가 짠 코드, 배포·운영까지 한곳에서… AWS '앰플리파이' 새로...",
+     "link": "https://platum.kr/archives/300012",
+     "t": "2026-12-02T14:08:00+09:00",
+     "by": "platum.kr"
+    },
+    {
+     "title": "카카오페이, 금융권과 ' AI 에이전트 결제' 공동실증 추진",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=219276",
+     "t": "2026-12-02T14:06:00+09:00",
+     "by": "srtimes.kr"
+    },
+    {
+     "title": "리뷰 답글부터 부가세 신고 준비까지, 르몽 외식 점주용 AI 에이전트 '마...",
+     "link": "https://platum.kr/archives/300007",
+     "t": "2026-12-02T13:44:00+09:00",
+     "by": "platum.kr"
+    },
+    {
+     "title": "카카오페이, 금융결제원 주관 ‘ AI 에이전트 결제’ 공동실증 참여",
+     "link": "https://www.munhwa.com/article/11635733?ref=naver",
+     "t": "2026-12-02T13:42:00+09:00",
+     "by": "munhwa.com"
+    },
+    {
+     "title": "클라우드 주역 된 'AI 에이전트'… AWS, 인프라·데이터· 보안 판도 재편",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454057",
+     "t": "2026-12-02T13:22:00+09:00",
+     "by": "newscj.com"
+    }
+   ]
+  },
+  {
+   "name": "게임",
+   "count": 19,
+   "items": [
+    {
+     "title": "[2026 결산] 게임 업계, PC·콘솔·모바일 경계가 흐려졌다",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=268156",
+     "t": "2026-12-02T14:02:00+09:00",
+     "by": "finomy.com"
+    },
+    {
+     "title": "퍼즐어드벤처 게임 '스완송', 18일 한국어 지원",
+     "link": "https://www.fomos.kr/redirect/news_view?news_cate_id=2&entry_id=157819",
+     "t": "2026-12-02T13:45:00+09:00",
+     "by": "fomos.kr"
+    },
+    {
+     "title": "[게임 돋보기] 엔씨·컴투스·넷마블·크래프톤, 연말 게임 시장 공략…...",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9126",
+     "t": "2026-12-02T13:42:00+09:00",
+     "by": "moneystorm.kr"
+    },
+    {
+     "title": "컴투스 '제우스: 오만의 신', 출시 100일 맞아 피자헛 협업… 게임 안팎...",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230643",
+     "t": "2026-12-02T13:28:00+09:00",
+     "by": "youthdaily.co.kr"
+    },
+    {
+     "title": "더 샌드박스, AI 기반 게임 제작 플랫폼 '더 샌드박스 스튜디오' 출시",
+     "link": "https://www.itbiznews.com/news/articleView.html?idxno=233435",
+     "t": "2026-12-02T13:24:00+09:00",
      "by": "itbiznews.com"
-    },
-    {
-     "title": "[분석] 올해 수출 1조 달러 돌파 '사상 최대'... 반도체 슈퍼 사이클 견조",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628968",
-     "t": "2026-12-02T12:48:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "AI가 바꾼 반도체 수급 구조…메모리 가격 2028년까지 강세 전망",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849286",
-     "t": "2026-12-02T12:14:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "메모리 공급과잉? \"美 빅테크 재고는 10일치\"…\"반도체 상승 사이클 202...",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=329484",
-     "t": "2026-12-02T12:12:00+09:00",
-     "by": "thepublic.kr"
-    },
-    {
-     "title": "젠슨 황 미 의회 청문회 앞두고 방첩· 반도체 유출·수출통제 쟁점 부상",
-     "link": "https://www.tokenpost.kr/news/economy/447635",
-     "t": "2026-12-02T11:26:00+09:00",
-     "by": "tokenpost.kr"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 18,
+   "count": 17,
    "items": [
+    {
+     "title": "민병철유폰 해킹 …수강 회원 개인정보 ·결제 내역·강사 평가 정보 까지 ...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209905",
+     "t": "2026-12-02T14:10:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "日, 기업 전용 '사이버 피해 110번' 개설… 해킹 신고 체계 강화",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719960",
+     "t": "2026-12-02T14:08:00+09:00",
+     "by": "digitaltoday.co.kr"
+    },
+    {
+     "title": "누적 회원 700만 소개팅 앱 '아만다' 해킹 …익명 게시글·위치 정보 까지...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209899",
+     "t": "2026-12-02T13:18:00+09:00",
+     "by": "dailysecu.com"
+    },
     {
      "title": "﻿한화생명, 해킹 으로 고객·설계사 288명 정보 유출 …금융권 '보안 비상...",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628980",
@@ -124,67 +178,25 @@
      "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=366935",
      "t": "2026-12-02T12:32:00+09:00",
      "by": "smedaily.co.kr"
-    },
-    {
-     "title": "'아르텍스'만이 아니다…美 CISA, AI 해킹 도구 5종 경고",
-     "link": "https://www.itdaily.kr/news/articleView.html?idxno=243395",
-     "t": "2026-12-02T11:56:00+09:00",
-     "by": "itdaily.kr"
-    },
-    {
-     "title": "해킹 으로 개인정보 유출 된 NH증권…\"사태 심각성 크지 않은 것으로 인지...",
-     "link": "https://www.tleaves.co.kr/news/articleView.html?idxno=10230",
-     "t": "2026-12-02T11:40:00+09:00",
-     "by": "tleaves.co.kr"
-    },
-    {
-     "title": "금감원, 해킹 대응 인력 ‘긴급 수혈’…타부서 차출",
-     "link": "https://www.kukinews.com/article/view/kuk202612020068",
-     "t": "2026-12-02T11:24:00+09:00",
-     "by": "kukinews.com"
-    }
-   ]
-  },
-  {
-   "name": "게임",
-   "count": 16,
-   "items": [
-    {
-     "title": "'서브노티카 2' 탐험지 넓힌 크래프톤…비버롹스, 게임 속 가게 문 연다",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733693",
-     "t": "2026-12-02T12:56:00+09:00",
-     "by": "ebn.co.kr"
-    },
-    {
-     "title": "[칼럼] 해고 한파와 생성형 AI 불신, 전환기 맞은 2026 게임 계",
-     "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=62753",
-     "t": "2026-12-02T12:22:00+09:00",
-     "by": "gamevu.co.kr"
-    },
-    {
-     "title": "라인 게임 즈, 신작 '엠버 앤 블레이드' 에픽 게임 즈 스토어 사전구매 시작",
-     "link": "https://www.etnews.com/20261202000221",
-     "t": "2026-12-02T12:09:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "위시리스트 10만 돌파, 라인 게임 즈 '엠버 앤 블레이드' 에픽 게임 즈 스토...",
-     "link": "https://gamefocus.co.kr/detail.php?number=180918",
-     "t": "2026-12-02T11:56:00+09:00",
-     "by": "gamefocus.co.kr"
-    },
-    {
-     "title": "\"블루 아카이브 업데이트 늦추고 이용자 흡수\"… 넥슨 게임 즈, 디나미스...",
-     "link": "https://gamefocus.co.kr/detail.php?number=180915",
-     "t": "2026-12-02T11:54:00+09:00",
-     "by": "gamefocus.co.kr"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 15,
+   "count": 14,
    "items": [
+    {
+     "title": "\"전기차 가격 낮추고 기술 격차 좁힌다\" 정부, 자동차 산업 전방위 지원",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=759247",
+     "t": "2026-12-02T14:02:00+09:00",
+     "by": "econovill.com"
+    },
+    {
+     "title": "대동여지도 역참, 지도 앱 전기차 충전소 위치는 모두 '공간 정보'",
+     "link": "https://www.korea.kr/news/reporterView.do?newsId=148976686&call_from=naver_news",
+     "t": "2026-12-02T13:54:00+09:00",
+     "by": "korea.kr"
+    },
     {
      "title": "택시·버스 원본영상으로 자율주행 AI 개발…국내생산 전기차 세액공제",
      "link": "https://www.naeil.com/news/read/610815?ref=naver",
@@ -202,18 +214,6 @@
      "link": "https://www.mediawatch.kr/news/article.html?no=261965",
      "t": "2026-12-02T12:06:00+09:00",
      "by": "mediawatch.kr"
-    },
-    {
-     "title": "전기차 배터리 값 빼고 산다…내년 2000대 리스·생산 세액공제",
-     "link": "https://www.dt.co.kr/article/12098482?ref=naver",
-     "t": "2026-12-02T11:56:00+09:00",
-     "by": "dt.co.kr"
-    },
-    {
-     "title": "전기차 배터리 값 빼고 구매…40% 싸진다",
-     "link": "https://www.dt.co.kr/article/12098482?ref=naver",
-     "t": "2026-12-02T11:56:00+09:00",
-     "by": "dt.co.kr"
     }
    ]
   }

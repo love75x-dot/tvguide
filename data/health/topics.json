@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-02T13:11:03.238289+09:00",
+ "updated": "2026-12-02T14:08:37.898809+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 45,
+   "count": 44,
    "angles": [
     "에 좋은",
     "부작용"
@@ -87,11 +87,18 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 20,
+   "count": 21,
    "angles": [
-    "부작용"
+    "부작용",
+    "에 좋은"
    ],
    "items": [
+    {
+     "title": "당뇨 '자동 감면' 끊고 '신청형 포인트'로…고령 환자 예방 관리 문턱 높...",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025905",
+     "t": "2026-12-02T13:46:00+09:00",
+     "by": "m-i.kr"
+    },
     {
      "title": "위장관암 당뇨 환자, 비만할 때보다 저체중일 때 사망 위험 UP",
      "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60234",
@@ -115,12 +122,6 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=01095526645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-02T00:12:00+09:00",
      "by": "edaily.co.kr"
-    },
-    {
-     "title": "시력 정상이라고 안심은 금물… 당뇨 환자, 증상 없어도 망막검사 받아...",
-     "link": "http://www.segyebiz.com/newsView/20261201507586?OutUrl=naver",
-     "t": "2026-12-01T22:58:00+09:00",
-     "by": "segyebiz.com"
     }
    ]
   },
@@ -368,6 +369,47 @@
    ]
   },
   {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 9,
+   "angles": [
+    "먹는 법",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "신경세포 주변에서 분비되는 단백질이 통증 억제…비마약성 진통제 개발...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628963",
+     "t": "2026-12-02T14:02:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "단백질 가득해서 겨울에 먹기 딱 좋다… 해수부가 뽑은 '12월 대표 수산...",
+     "link": "https://www.wikitree.co.kr/articles/1179693",
+     "t": "2026-12-02T12:16:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "비만 남성 연구 해보니… 살 빨리 빼려고 적게 먹으면, 체내 단백질 손실",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/02/2026120201562.html",
+     "t": "2026-12-02T12:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "혈액 단백질 13종 분석하는 AI 개발…당뇨병·심혈관 질환 발생 위험 예측",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628801",
+     "t": "2026-12-02T08:56:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "심부전 신약, 심장엔 새 근육·간에선 원인 단백질 억제",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336014",
+     "t": "2026-12-02T07:40:00+09:00",
+     "by": "yakup.com"
+    }
+   ]
+  },
+  {
    "name": "다이어트",
    "kind": "운동·생활",
    "count": 8,
@@ -404,47 +446,6 @@
      "link": "https://www.donga.com/news/Health/article/all/20261130/135113914/2",
      "t": "2026-11-30T13:48:00+09:00",
      "by": "donga.com"
-    }
-   ]
-  },
-  {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 8,
-   "angles": [
-    "먹는 법",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "단백질 가득해서 겨울에 먹기 딱 좋다… 해수부가 뽑은 '12월 대표 수산...",
-     "link": "https://www.wikitree.co.kr/articles/1179693",
-     "t": "2026-12-02T12:16:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "비만 남성 연구 해보니… 살 빨리 빼려고 적게 먹으면, 체내 단백질 손실",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/02/2026120201562.html",
-     "t": "2026-12-02T12:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "혈액 단백질 13종 분석하는 AI 개발…당뇨병·심혈관 질환 발생 위험 예측",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628801",
-     "t": "2026-12-02T08:56:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "심부전 신약, 심장엔 새 근육·간에선 원인 단백질 억제",
-     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336014",
-     "t": "2026-12-02T07:40:00+09:00",
-     "by": "yakup.com"
-    },
-    {
-     "title": "“라면 끓일 때 ‘이 음식 ’ 넣었더니?”…혈당 부담 덜고 단백질 함량...",
-     "link": "https://kormedi.com/?p=2916242",
-     "t": "2026-12-01T13:52:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -569,6 +570,47 @@
    ]
   },
   {
+   "name": "노로바이러스",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "대구 북구, 겨울철 노로바이러스 예방수칙 준수 당부",
+     "link": "https://www.kbsm.net/news/view.php?idx=544292",
+     "t": "2026-12-02T14:02:00+09:00",
+     "by": "kbsm.net"
+    },
+    {
+     "title": "[기고] 겨울철 노로바이러스 감염 주의…생활 속 소화기 건강 관리 중요",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=887753",
+     "t": "2026-12-02T09:00:00+09:00",
+     "by": "gokorea.kr"
+    },
+    {
+     "title": "진주시, 겨울철 노로바이러스 감염증 확산 차단 총력",
+     "link": "https://www.newsis.com/view/NISX20261202_0003891606",
+     "t": "2026-12-02T08:50:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "[ 건강 플러스] 제철 생굴의 '러시안 굴렛'…노로바이러스 환자 3주 새 52%...",
+     "link": "https://www.imaeil.com/page/view/2026120109413338098",
+     "t": "2026-12-02T06:31:00+09:00",
+     "by": "imaeil.com"
+    },
+    {
+     "title": "진주시, 겨울철 독감 ·노로바이러스 확산 방지 총력",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089850",
+     "t": "2026-12-01T14:14:00+09:00",
+     "by": "shinailbo.co.kr"
+    }
+   ]
+  },
+  {
    "name": "혈압",
    "kind": "질환·증상",
    "count": 6,
@@ -606,46 +648,6 @@
      "link": "https://www.livesnews.com/news/article.html?no=66538",
      "t": "2026-12-01T12:08:00+09:00",
      "by": "livesnews.com"
-    }
-   ]
-  },
-  {
-   "name": "노로바이러스",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "[기고] 겨울철 노로바이러스 감염 주의…생활 속 소화기 건강 관리 중요",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=887753",
-     "t": "2026-12-02T09:00:00+09:00",
-     "by": "gokorea.kr"
-    },
-    {
-     "title": "진주시, 겨울철 노로바이러스 감염증 확산 차단 총력",
-     "link": "https://www.newsis.com/view/NISX20261202_0003891606",
-     "t": "2026-12-02T08:50:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "[ 건강 플러스] 제철 생굴의 '러시안 굴렛'…노로바이러스 환자 3주 새 52%...",
-     "link": "https://www.imaeil.com/page/view/2026120109413338098",
-     "t": "2026-12-02T06:31:00+09:00",
-     "by": "imaeil.com"
-    },
-    {
-     "title": "진주시, 겨울철 독감 ·노로바이러스 확산 방지 총력",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089850",
-     "t": "2026-12-01T14:14:00+09:00",
-     "by": "shinailbo.co.kr"
-    },
-    {
-     "title": "진주시, 독감 무료접종 15~18세·60~64세까지 지원···노로바이러스 감...",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=133224",
-     "t": "2026-12-01T12:44:00+09:00",
-     "by": "pennmike.com"
     }
    ]
   },
@@ -690,9 +692,41 @@
    ]
   },
   {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "메디톡스, 체지방 감소 유산균 '락티플랜' 체험딜 이벤트 실시",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7196812",
+     "t": "2026-12-02T13:16:00+09:00",
+     "by": "weekly.hankooki.com"
+    },
+    {
+     "title": "국제학술지가 검증한 유산균 기술력 알린다…메디톡스, '락티플랜' 체험...",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96243",
+     "t": "2026-12-02T10:42:00+09:00",
+     "by": "thefairnews.co.kr"
+    },
+    {
+     "title": "쎌바이오텍, 병원 전용 유산균 ‘듀오락 아이비에스’ 온라인 출시",
+     "link": "https://zdnet.co.kr/view/?no=20261201115000",
+     "t": "2026-12-01T11:50:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "비타민마을 모노밀, 크리스찬한센 세계 특허 유산균 적용 '덴마크 프리...",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=401549",
+     "t": "2026-11-30T11:02:00+09:00",
+     "by": "fntoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "콜레스테롤",
    "kind": "질환·증상",
-   "count": 5,
+   "count": 4,
    "angles": [
     "부작용",
     "에 좋은"
@@ -721,12 +755,6 @@
      "link": "https://kormedi.com/?p=2915983",
      "t": "2026-12-01T11:04:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "아토피·류마티스 경구 치료제, 투약 초기 콜레스테롤 관리해야",
-     "link": "https://www.segye.com/newsView/20261129506067?OutUrl=naver",
-     "t": "2026-11-29T13:16:00+09:00",
-     "by": "segye.com"
     }
    ]
   },
@@ -906,28 +934,31 @@
    ]
   },
   {
-   "name": "유산균",
-   "kind": "영양제",
+   "name": "위암",
+   "kind": "질환·증상",
    "count": 3,
-   "angles": [],
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
    "items": [
     {
-     "title": "국제학술지가 검증한 유산균 기술력 알린다…메디톡스, '락티플랜' 체험...",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96243",
-     "t": "2026-12-02T10:42:00+09:00",
-     "by": "thefairnews.co.kr"
+     "title": "매일 먹는 '이 음식'이 문제?... 위암 위험 높이는 식탁 속 음식 5가지",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70738",
+     "t": "2026-12-02T14:00:00+09:00",
+     "by": "hidoc.co.kr"
     },
     {
-     "title": "쎌바이오텍, 병원 전용 유산균 ‘듀오락 아이비에스’ 온라인 출시",
-     "link": "https://zdnet.co.kr/view/?no=20261201115000",
-     "t": "2026-12-01T11:50:00+09:00",
-     "by": "zdnet.co.kr"
+     "title": "[송교영의 위암 올댓가이드] 항암치료 중 손발저림 참으면 안 되는 이유",
+     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60218",
+     "t": "2026-12-02T09:08:00+09:00",
+     "by": "koreahealthlog.com"
     },
     {
-     "title": "비타민마을 모노밀, 크리스찬한센 세계 특허 유산균 적용 '덴마크 프리...",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=401549",
-     "t": "2026-11-30T11:02:00+09:00",
-     "by": "fntoday.co.kr"
+     "title": "한국의 구내식당 식단을 보면 위암·대장암 발생률이 높은 이유를 알 수...",
+     "link": "https://weekly.khan.co.kr/article/202611302248001",
+     "t": "2026-11-30T22:48:00+09:00",
+     "by": "weekly.khan.co.kr"
     }
    ]
   },
@@ -1021,29 +1052,6 @@
      "link": "https://www.widedaily.com/news/articleView.html?idxno=305140",
      "t": "2026-12-01T09:56:00+09:00",
      "by": "widedaily.com"
-    }
-   ]
-  },
-  {
-   "name": "대상포진",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "\"대상포진 위험 9배인데 조혈모세포이식 환자 백신 국가지원 대상서 빠...",
-     "link": "https://www.mk.co.kr/article/12222885",
-     "t": "2026-12-01T16:04:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "대덕구의회, 정신건강·자살 예방 부터 대상포진 접종까지 보건행정 점검",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1114160",
-     "t": "2026-11-29T15:08:00+09:00",
-     "by": "ccdn.co.kr"
     }
    ]
   }

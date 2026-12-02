@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-02T13:11:03.238289+09:00",
+ "updated": "2026-12-02T14:08:37.898809+09:00",
  "hot": [
   {
    "name": "X5",
-   "count": 24,
+   "count": 25,
    "prev": 0,
    "rise": 1,
    "moto": false,
@@ -14,7 +14,7 @@
   },
   {
    "name": "투싼",
-   "count": 10,
+   "count": 8,
    "prev": 1,
    "rise": 3,
    "moto": false,
@@ -24,7 +24,7 @@
   },
   {
    "name": "아반떼",
-   "count": 8,
+   "count": 7,
    "prev": 0,
    "rise": 0,
    "moto": false,
@@ -46,6 +46,14 @@
    "count": 3,
    "prev": 1,
    "rise": -4,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "쏘렌토",
+   "count": 2,
+   "prev": 1,
+   "rise": 12,
    "moto": false,
    "why": []
   },
@@ -82,14 +90,6 @@
    "count": 2,
    "prev": 2,
    "rise": 10,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "EV2",
-   "count": 1,
-   "prev": 1,
-   "rise": 24,
    "moto": false,
    "why": []
   }

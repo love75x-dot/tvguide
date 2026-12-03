@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:09:27.545011+09:00",
+ "updated": "2026-12-03T09:08:34.748405+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -45,13 +45,19 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 30,
+   "count": 31,
    "angles": [
     "에 좋은",
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "독감 의심 환자 5주 연속 증가…제천시보건소 예방접종 당부",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3770510",
+     "t": "2026-12-03T09:02:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "먹는 약은 1만 원도 안 하는데…병원에서 '15만 원'짜리 독감 주사 권하...",
      "link": "https://www.wikitree.co.kr/articles/1179843",
@@ -75,12 +81,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628881",
      "t": "2026-12-02T17:20:00+09:00",
      "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "초등생 10명 중 1명 ' 독감 의심'…청주 소아과·약국 '북새통'",
-     "link": "https://www.inews365.com/news/article.html?no=946162",
-     "t": "2026-12-02T17:04:00+09:00",
-     "by": "inews365.com"
     }
    ]
   },
@@ -250,6 +250,46 @@
    ]
   },
   {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 12,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "감기 인 줄 알았는데 폐렴까지…최근 무섭게 확산 중인 ‘RSV’ 대체 뭐길...",
+     "link": "https://www.wikitree.co.kr/articles/1179912",
+     "t": "2026-12-03T07:50:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "감기 인 줄 알았는데 폐렴까지…RSV 환자, 2주 만에 2배 급증",
+     "link": "https://www.sidae.com/article/2026120307075895575",
+     "t": "2026-12-03T07:11:00+09:00",
+     "by": "sidae.com"
+    },
+    {
+     "title": "故 차인하, '향년 27세' 사망...하루 전 남긴 \" 감기 조심\"→7년째 추모 ...",
+     "link": "https://www.tvreport.co.kr/star/article/1095647/",
+     "t": "2026-12-03T07:01:00+09:00",
+     "by": "tvreport.co.kr"
+    },
+    {
+     "title": "\"\"추위가 감기 부른다?\"...겨울철 목도리 내리면 벌어지는 일",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769887",
+     "t": "2026-12-02T12:14:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "\"누런 콧물 줄줄\"… 감기 인줄 알았는데 '이 질환'",
+     "link": "https://www.newsis.com/view/NISX20261202_0003891701",
+     "t": "2026-12-02T10:48:00+09:00",
+     "by": "newsis.com"
+    }
+   ]
+  },
+  {
    "name": "유방암",
    "kind": "질환·증상",
    "count": 12,
@@ -287,46 +327,6 @@
      "link": "https://www.rapportian.com/news/articleView.html?idxno=243155",
      "t": "2026-12-02T09:40:00+09:00",
      "by": "rapportian.com"
-    }
-   ]
-  },
-  {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 11,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "감기 인 줄 알았는데 폐렴까지…최근 무섭게 확산 중인 ‘RSV’ 대체 뭐길...",
-     "link": "https://www.wikitree.co.kr/articles/1179912",
-     "t": "2026-12-03T07:50:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "故 차인하, '향년 27세' 사망...하루 전 남긴 \" 감기 조심\"→7년째 추모 ...",
-     "link": "https://www.tvreport.co.kr/star/article/1095647/",
-     "t": "2026-12-03T07:01:00+09:00",
-     "by": "tvreport.co.kr"
-    },
-    {
-     "title": "\"\"추위가 감기 부른다?\"...겨울철 목도리 내리면 벌어지는 일",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769887",
-     "t": "2026-12-02T12:14:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "\"누런 콧물 줄줄\"… 감기 인줄 알았는데 '이 질환'",
-     "link": "https://www.newsis.com/view/NISX20261202_0003891701",
-     "t": "2026-12-02T10:48:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "\" 감기 인 줄 알았는데\"… 손주에게서 옮는 RSV, 어르신도 안심 못 한다",
-     "link": "https://www.fnnews.com/news/202612011659034192",
-     "t": "2026-12-01T17:06:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   },
@@ -830,6 +830,35 @@
    ]
   },
   {
+   "name": "우울증",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "효능",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "고용량 효과 보이고도 웃지 못한 美 애브비, 우울증 신약 2상 혼조에 주...",
+     "link": "https://www.g-enews.com/view.php?ud=202612030828069851fda4f5ab74_1",
+     "t": "2026-12-03T08:38:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "45~55세에 우울증 진단받은 여성, 전체 사망 위험 21% 높아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628928",
+     "t": "2026-12-02T16:46:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "[의학칼럼] 우울증, 일시적 슬픔 아닌 치료 필요한 뇌 질환",
+     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212323",
+     "t": "2026-12-01T11:00:00+09:00",
+     "by": "lcnews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "우유",
    "kind": "식품·제철",
    "count": 3,
@@ -1040,28 +1069,6 @@
      "link": "http://aftertherain.kr/sub/contents/view.php?seq=98484",
      "t": "2026-11-30T19:40:00+09:00",
      "by": "aftertherain.kr"
-    }
-   ]
-  },
-  {
-   "name": "골다공증",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "골다공증 목표지향 치료, 약제 순서·유지가 관건",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=243116",
-     "t": "2026-12-01T11:46:00+09:00",
-     "by": "rapportian.com"
-    },
-    {
-     "title": "골다공증 전 단계 '골감소증', 증상 없어도 골절 위험…폐경기 여성 각...",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=305140",
-     "t": "2026-12-01T09:56:00+09:00",
-     "by": "widedaily.com"
     }
    ]
   }

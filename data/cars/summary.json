@@ -1,11 +1,19 @@
 {
- "updated": "2026-12-03T09:08:34.748405+09:00",
+ "updated": "2026-12-03T10:11:03.229653+09:00",
  "hot": [
   {
-   "name": "X5",
-   "count": 29,
+   "name": "싼타페",
+   "count": 49,
    "prev": 0,
-   "rise": -35,
+   "rise": 33,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "X5",
+   "count": 31,
+   "prev": 0,
+   "rise": 7,
    "moto": false,
    "why": [
     "출시",
@@ -13,10 +21,10 @@
    ]
   },
   {
-   "name": "싼타페",
-   "count": 20,
-   "prev": 0,
-   "rise": -13,
+   "name": "렉스턴",
+   "count": 7,
+   "prev": 1,
+   "rise": 145,
    "moto": false,
    "why": []
   },
@@ -24,7 +32,7 @@
    "name": "투싼",
    "count": 7,
    "prev": 1,
-   "rise": -31,
+   "rise": 2,
    "moto": false,
    "why": [
     "판매 1위"
@@ -34,7 +42,7 @@
    "name": "아반떼",
    "count": 6,
    "prev": 0,
-   "rise": -34,
+   "rise": -2,
    "moto": false,
    "why": [
     "판매 1위",
@@ -42,54 +50,49 @@
    ]
   },
   {
-   "name": "렉스턴",
-   "count": 6,
-   "prev": 1,
-   "rise": 42,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "아이오닉 5",
    "count": 4,
    "prev": 1,
-   "rise": -30,
+   "rise": 5,
    "moto": false,
    "why": []
   },
   {
-   "name": "그랜저",
+   "name": "쏘렌토",
    "count": 3,
    "prev": 0,
-   "rise": 10,
+   "rise": 12,
    "moto": false,
-   "why": []
+   "why": [
+    "판매 1위"
+   ]
   },
   {
-   "name": "포터",
+   "name": "모델 Y",
+   "count": 3,
+   "prev": 1,
+   "rise": 3,
+   "moto": false,
+   "why": [
+    "판매 1위",
+    "리콜"
+   ]
+  },
+  {
+   "name": "무쏘",
    "count": 3,
    "prev": 0,
-   "rise": -24,
+   "rise": 12,
    "moto": false,
    "why": [
     "리콜"
    ]
   },
   {
-   "name": "팰리세이드",
+   "name": "그랜저",
    "count": 3,
    "prev": 0,
-   "rise": 5,
-   "moto": false,
-   "why": [
-    "출시"
-   ]
-  },
-  {
-   "name": "그랑 콜레오스",
-   "count": 3,
-   "prev": 0,
-   "rise": -34,
+   "rise": 10,
    "moto": false,
    "why": []
   }
@@ -142,6 +145,14 @@
    "title": "혼다코리아, 'CB500 슈퍼 포어·CBR500R 포어' 연내 출시 ...사전예약 개시",
    "link": "https://www.joongangenews.com/news/articleView.html?idxno=568141",
    "moto": true
+  },
+  {
+   "name": "싼타페",
+   "status": "tbd",
+   "date": null,
+   "title": "현대 싼타페 부분변경 출격 예고…\"디자인 티저 첫 공개\"",
+   "link": "https://www.ajunews.com/view/20261203095019637",
+   "moto": false
   }
  ]
 }

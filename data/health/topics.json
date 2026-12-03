@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:10:42.985804+09:00",
+ "updated": "2026-12-03T15:10:55.391029+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -10,6 +10,12 @@
     "부작용"
    ],
    "items": [
+    {
+     "title": "군밤과 군고구마, 열량은 비슷한데… 혈당 스파이크 피하려면 ‘군밤’...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/03/2026120302360.html",
+     "t": "2026-12-03T14:31:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "“식후에 디저트 먹는 사람들 너무 많아”… 혈당 , 체중 관리 하는 사람의...",
      "link": "https://kormedi.com/?p=2917674",
@@ -33,12 +39,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/02/2026120202608.html",
      "t": "2026-12-02T19:31:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "초미세먼지 노출 높을수록 당뇨병 환자 혈당 지표 나빠…알부민뇨도 증...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628838",
-     "t": "2026-12-02T18:12:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -168,43 +168,43 @@
    ]
   },
   {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 15,
+   "name": "NMN",
+   "kind": "영양제",
+   "count": 13,
    "angles": [
-    "부작용",
-    "에 좋은"
+    "효능",
+    "먹는 법"
    ],
    "items": [
     {
-     "title": "중장년 식탁, 대장암 경고등 비상",
-     "link": "https://bravo.etoday.co.kr/view/atc_view/20653",
-     "t": "2026-12-03T10:30:00+09:00",
-     "by": "bravo.etoday.co.kr"
+     "title": "“먹으면 젊어져” 연예인 영양제로 뜬 NMN, 함량 0㎎도… 효능 도 ‘글쎄...",
+     "link": "https://biz.heraldcorp.com/article/10958295?ref=naver",
+     "t": "2026-12-03T14:56:00+09:00",
+     "by": "biz.heraldcorp.com"
     },
     {
-     "title": "서울송도병원, 자가 면역세포 1상 임상시험 국제학술지 발표…대장암 후...",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145074",
-     "t": "2026-12-03T10:02:00+09:00",
-     "by": "medisobizanews.com"
+     "title": "NMN 식품 '항노화' 부당광고 무더기 적발",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612031442507859",
+     "t": "2026-12-03T14:42:00+09:00",
+     "by": "ytn.co.kr"
     },
     {
-     "title": "대장암 생존자 20%, 새로운 암 발생… 특히 주의해야 할 사람 있다",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/02/2026120201832.html",
-     "t": "2026-12-03T00:02:00+09:00",
-     "by": "health.chosun.com"
+     "title": "항노화 표방 NMN 식품, 실제 효능 근거 없고 함량도 미달",
+     "link": "https://www.intn.co.kr/news/articleView.html?idxno=3000714",
+     "t": "2026-12-03T14:34:00+09:00",
+     "by": "intn.co.kr"
     },
     {
-     "title": "[ 건강 365] 배변 습관 달라졌다면? 대장암 의심",
-     "link": "https://news.knn.co.kr/news/article/195257",
-     "t": "2026-12-02T17:40:00+09:00",
-     "by": "knn.co.kr"
+     "title": "저속노화 열풍에 NMN 식품 불티…함량 미달·허위광고 무더기 적발",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230712",
+     "t": "2026-12-03T14:08:00+09:00",
+     "by": "youthdaily.co.kr"
     },
     {
-     "title": "당뇨병 있으면서 저체중 심하면··· 식도암·위암·대장암 사망 위험 ...",
-     "link": "https://www.khan.co.kr/article/202612021443001",
-     "t": "2026-12-02T14:43:00+09:00",
-     "by": "khan.co.kr"
+     "title": "'NMN 항노화' 표시 기승…80%가 부당광고",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55494",
+     "t": "2026-12-03T13:26:00+09:00",
+     "by": "koreareport.co.kr"
     }
    ]
   },
@@ -245,6 +245,47 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769887",
      "t": "2026-12-02T12:14:00+09:00",
      "by": "gukjenews.com"
+    }
+   ]
+  },
+  {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 12,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "중장년 식탁, 대장암 경고등 비상",
+     "link": "https://bravo.etoday.co.kr/view/atc_view/20653",
+     "t": "2026-12-03T10:30:00+09:00",
+     "by": "bravo.etoday.co.kr"
+    },
+    {
+     "title": "서울송도병원, 자가 면역세포 1상 임상시험 국제학술지 발표…대장암 후...",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145074",
+     "t": "2026-12-03T10:02:00+09:00",
+     "by": "medisobizanews.com"
+    },
+    {
+     "title": "대장암 생존자 20%, 새로운 암 발생… 특히 주의해야 할 사람 있다",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/02/2026120201832.html",
+     "t": "2026-12-03T00:02:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "[ 건강 365] 배변 습관 달라졌다면? 대장암 의심",
+     "link": "https://news.knn.co.kr/news/article/195257",
+     "t": "2026-12-02T17:40:00+09:00",
+     "by": "knn.co.kr"
+    },
+    {
+     "title": "당뇨병 있으면서 저체중 심하면··· 식도암·위암·대장암 사망 위험 ...",
+     "link": "https://www.khan.co.kr/article/202612021443001",
+     "t": "2026-12-02T14:43:00+09:00",
+     "by": "khan.co.kr"
     }
    ]
   },
@@ -290,84 +331,40 @@
    ]
   },
   {
-   "name": "NMN",
-   "kind": "영양제",
-   "count": 10,
-   "angles": [
-    "효능",
-    "먹는 법"
-   ],
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 9,
+   "angles": [],
    "items": [
     {
-     "title": "저속노화 열풍에 NMN 식품 불티…함량 미달·허위광고 무더기 적발",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230712",
-     "t": "2026-12-03T14:08:00+09:00",
-     "by": "youthdaily.co.kr"
+     "title": "수면 기능 성원료, 미국시장 뚫었다… 국립부경대 교원창업기업, 대한민...",
+     "link": "https://view.asiae.co.kr/article/2026120315010293147",
+     "t": "2026-12-03T15:01:00+09:00",
+     "by": "view.asiae.co.kr"
     },
     {
-     "title": "'NMN 항노화' 표시 기승…80%가 부당광고",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55494",
-     "t": "2026-12-03T13:26:00+09:00",
-     "by": "koreareport.co.kr"
+     "title": "에이슬립, 현대百 무역센터점에 슬립테크 편집숍 연다…수면 맞춤형 제...",
+     "link": "https://www.public25.com/news/articleView.html?idxno=59605",
+     "t": "2026-12-03T11:00:00+09:00",
+     "by": "public25.com"
     },
     {
-     "title": "'회춘' 내건 NMN 식품, 실상은 속 빈 강정",
-     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108576",
-     "t": "2026-12-03T13:22:00+09:00",
-     "by": "00news.co.kr"
+     "title": "에이슬립, 현대백화점에 수면 AI 기반 편집숍 운영…측정부터 상담·제...",
+     "link": "https://www.venturesquare.net/1133713/",
+     "t": "2026-12-03T10:45:00+09:00",
+     "by": "venturesquare.net"
     },
     {
-     "title": "NMN 함유 '항노화 표방' 식품 20종 조사했더니... 효능 근거 없고 함량도...",
-     "link": "http://www.foodnews.co.kr/news/articleView.html?idxno=121268",
-     "t": "2026-12-03T13:20:00+09:00",
-     "by": "foodnews.co.kr"
+     "title": "프로젝트슬립, 네이버 겨울가전 기획전서 수면·보온용품 할인",
+     "link": "https://view.asiae.co.kr/article/2026120308592373867",
+     "t": "2026-12-03T09:26:00+09:00",
+     "by": "view.asiae.co.kr"
     },
     {
-     "title": "'역노화' 내세운 NMN 식품…20개 중 16개 부당광고·1개는 성분 불검출",
-     "link": "https://www.news1.kr/economy/trend/6374603",
-     "t": "2026-12-03T12:00:00+09:00",
-     "by": "news1.kr"
-    }
-   ]
-  },
-  {
-   "name": "폐렴",
-   "kind": "질환·증상",
-   "count": 10,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "성인 루푸스 환자, 독감·폐렴구균 백신 접종 비율 높아…폐렴 입원도 ...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628881",
-     "t": "2026-12-02T17:20:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "나이 들수록 위험한 폐렴... 내게 맞는 백신 고르는 법",
-     "link": "https://www.chosun.com/medical/2026/12/01/EQAYK2NMJVE5FD22QLXFEIKMNE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-01T17:15:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "독감 ·감기 낫고도 계속되는 기침, 천식·폐렴 의심해야",
-     "link": "https://www.joongboo.com/news/articleView.html?idxno=363744054",
-     "t": "2026-12-01T09:34:00+09:00",
-     "by": "joongboo.com"
-    },
-    {
-     "title": "한림대동탄성심병원 \"고령 폐렴 입원환자 절반이 80세 이상…사망 위험...",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=730015",
-     "t": "2026-11-30T23:56:00+09:00",
-     "by": "cstimes.com"
-    },
-    {
-     "title": "나이 앞자리 ‘8’ 바뀌면 치명타 … 폐렴 입원 땐 사망 위험 2.5배 뛴다",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050395.html",
-     "t": "2026-11-30T20:46:00+09:00",
-     "by": "biz.newdaily.co.kr"
+     "title": "[리빙트렌드] 프로젝트슬립, 겨울철 피부 관리법 제안…“수면 환경도 ...",
+     "link": "https://www.ibabynews.com/news/articleView.html?idxno=157518",
+     "t": "2026-12-02T14:22:00+09:00",
+     "by": "ibabynews.com"
     }
    ]
   },
@@ -413,6 +410,47 @@
    ]
   },
   {
+   "name": "폐렴",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "성인 루푸스 환자, 독감·폐렴구균 백신 접종 비율 높아…폐렴 입원도 ...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628881",
+     "t": "2026-12-02T17:20:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "나이 들수록 위험한 폐렴... 내게 맞는 백신 고르는 법",
+     "link": "https://www.chosun.com/medical/2026/12/01/EQAYK2NMJVE5FD22QLXFEIKMNE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-01T17:15:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "독감 ·감기 낫고도 계속되는 기침, 천식·폐렴 의심해야",
+     "link": "https://www.joongboo.com/news/articleView.html?idxno=363744054",
+     "t": "2026-12-01T09:34:00+09:00",
+     "by": "joongboo.com"
+    },
+    {
+     "title": "한림대동탄성심병원 \"고령 폐렴 입원환자 절반이 80세 이상…사망 위험...",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=730015",
+     "t": "2026-11-30T23:56:00+09:00",
+     "by": "cstimes.com"
+    },
+    {
+     "title": "나이 앞자리 ‘8’ 바뀌면 치명타 … 폐렴 입원 땐 사망 위험 2.5배 뛴다",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050395.html",
+     "t": "2026-11-30T20:46:00+09:00",
+     "by": "biz.newdaily.co.kr"
+    }
+   ]
+  },
+  {
    "name": "단백질",
    "kind": "영양제",
    "count": 8,
@@ -454,40 +492,43 @@
    ]
   },
   {
-   "name": "수면",
-   "kind": "운동·생활",
+   "name": "비염",
+   "kind": "질환·증상",
    "count": 8,
-   "angles": [],
+   "angles": [
+    "효능",
+    "부작용"
+   ],
    "items": [
     {
-     "title": "에이슬립, 현대百 무역센터점에 슬립테크 편집숍 연다…수면 맞춤형 제...",
-     "link": "https://www.public25.com/news/articleView.html?idxno=59605",
-     "t": "2026-12-03T11:00:00+09:00",
-     "by": "public25.com"
+     "title": "겨울철 알레르기 비염…담배·전자담배 '이중흡연' 시 발병 위험 최대 ...",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68893",
+     "t": "2026-12-03T14:16:00+09:00",
+     "by": "newsroad.co.kr"
     },
     {
-     "title": "에이슬립, 현대백화점에 수면 AI 기반 편집숍 운영…측정부터 상담·제...",
-     "link": "https://www.venturesquare.net/1133713/",
-     "t": "2026-12-03T10:45:00+09:00",
-     "by": "venturesquare.net"
+     "title": "“감기인 줄 알았는데”… 겨울철 약 2배 폭증하는 비염, 흡연자라면 ‘...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/03/20261203500128?wlog_tag3=naver",
+     "t": "2026-12-03T13:55:00+09:00",
+     "by": "seoul.co.kr"
     },
     {
-     "title": "프로젝트슬립, 네이버 겨울가전 기획전서 수면·보온용품 할인",
-     "link": "https://view.asiae.co.kr/article/2026120308592373867",
-     "t": "2026-12-03T09:26:00+09:00",
-     "by": "view.asiae.co.kr"
+     "title": "겨울철 심해지는 비염…흡연 시 진단 가능성 ↑[e 건강 ~쏙]",
+     "link": "https://www.etoday.co.kr/news/view/2656269",
+     "t": "2026-12-03T10:10:00+09:00",
+     "by": "etoday.co.kr"
     },
     {
-     "title": "[리빙트렌드] 프로젝트슬립, 겨울철 피부 관리법 제안…“수면 환경도 ...",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=157518",
-     "t": "2026-12-02T14:22:00+09:00",
-     "by": "ibabynews.com"
+     "title": "[ 건강 칼럼] 비염에 \"한약과 양약 병행하면 단독보다 치료 유효율 높아\"",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01446486645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-03T06:32:00+09:00",
+     "by": "edaily.co.kr"
     },
     {
-     "title": "청호나이스, 수면 위생 관리 강화…‘알러지 케어’ 매트리스 출시",
-     "link": "https://www.sedaily.com/article/20121669?ref=naver",
-     "t": "2026-12-02T10:20:00+09:00",
-     "by": "sedaily.com"
+     "title": "코막힘·비염에 효과 있다는 화장품… 식약처, 온라인 부당광고 127건 적...",
+     "link": "http://www.kdfnews.com/news/articleView.html?idxno=191678",
+     "t": "2026-12-01T17:52:00+09:00",
+     "by": "kdfnews.com"
     }
    ]
   },
@@ -526,46 +567,6 @@
      "link": "https://www.newsis.com/view/NISX20261202_0003891610",
      "t": "2026-12-02T14:13:00+09:00",
      "by": "newsis.com"
-    }
-   ]
-  },
-  {
-   "name": "비염",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "“감기인 줄 알았는데”… 겨울철 약 2배 폭증하는 비염, 흡연자라면 ‘...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/03/20261203500128?wlog_tag3=naver",
-     "t": "2026-12-03T13:55:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "겨울철 심해지는 비염…흡연 시 진단 가능성 ↑[e 건강 ~쏙]",
-     "link": "https://www.etoday.co.kr/news/view/2656269",
-     "t": "2026-12-03T10:10:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "[ 건강 칼럼] 비염에 \"한약과 양약 병행하면 단독보다 치료 유효율 높아\"",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01446486645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-03T06:32:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "코막힘·비염에 효과 있다는 화장품… 식약처, 온라인 부당광고 127건 적...",
-     "link": "http://www.kdfnews.com/news/articleView.html?idxno=191678",
-     "t": "2026-12-01T17:52:00+09:00",
-     "by": "kdfnews.com"
-    },
-    {
-     "title": "\"코가 뻥 뚫린다더니\"...비염 치료 효과 내세운 화장품 127건 적발",
-     "link": "https://www.jtv.co.kr/news/article.php?id=72404",
-     "t": "2026-12-01T11:16:00+09:00",
-     "by": "jtv.co.kr"
     }
    ]
   },
@@ -648,44 +649,6 @@
      "link": "https://www.pennmike.com/news/articleView.html?idxno=133224",
      "t": "2026-12-01T12:44:00+09:00",
      "by": "pennmike.com"
-    }
-   ]
-  },
-  {
-   "name": "콜라겐",
-   "kind": "영양제",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "\"콜라겐에 면역강화까지\" 유유헬스케어, 글로벌 건기식브랜드 '82DAILY' 선...",
-     "link": "https://www.catchnews.kr/news/articleView.html?idxno=131217",
-     "t": "2026-12-02T09:53:00+09:00",
-     "by": "catchnews.kr"
-    },
-    {
-     "title": "LG생활건강 생활정원, '플라셀 나이트 콜라겐' 출시…콜라겐 3000mg 함유",
-     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=241963",
-     "t": "2026-12-01T09:50:00+09:00",
-     "by": "job-post.co.kr"
-    },
-    {
-     "title": "LG생활건강, '플라셀 나이트 콜라겐' 신제품 선봬…'이너뷰티 루틴' 혁신...",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=153742",
-     "t": "2026-11-30T21:36:00+09:00",
-     "by": "bizwnews.com"
-    },
-    {
-     "title": "LG생활건강 생활정원, \"잠들기 전 생기 한 포\" '플라셀 나이트 콜라겐' ...",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363436",
-     "t": "2026-11-30T15:58:00+09:00",
-     "by": "biztribune.co.kr"
-    },
-    {
-     "title": "LG생활건강, '플라셀 나이트 콜라겐'…이디야커피, 국립중앙박물관 특화...",
-     "link": "https://www.newspost.kr/news/articleView.html?idxno=227906",
-     "t": "2026-11-30T14:28:00+09:00",
-     "by": "newspost.kr"
     }
    ]
   },
@@ -891,6 +854,38 @@
      "link": "https://www.seoul.co.kr/news/life/health-news/2026/11/30/20261130500244?wlog_tag3=naver",
      "t": "2026-11-30T15:38:00+09:00",
      "by": "seoul.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "콜라겐",
+   "kind": "영양제",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "\"콜라겐에 면역강화까지\" 유유헬스케어, 글로벌 건기식브랜드 '82DAILY' 선...",
+     "link": "https://www.catchnews.kr/news/articleView.html?idxno=131217",
+     "t": "2026-12-02T09:53:00+09:00",
+     "by": "catchnews.kr"
+    },
+    {
+     "title": "LG생활건강 생활정원, '플라셀 나이트 콜라겐' 출시…콜라겐 3000mg 함유",
+     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=241963",
+     "t": "2026-12-01T09:50:00+09:00",
+     "by": "job-post.co.kr"
+    },
+    {
+     "title": "LG생활건강, '플라셀 나이트 콜라겐' 신제품 선봬…'이너뷰티 루틴' 혁신...",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=153742",
+     "t": "2026-11-30T21:36:00+09:00",
+     "by": "bizwnews.com"
+    },
+    {
+     "title": "LG생활건강 생활정원, \"잠들기 전 생기 한 포\" '플라셀 나이트 콜라겐' ...",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363436",
+     "t": "2026-11-30T15:58:00+09:00",
+     "by": "biztribune.co.kr"
     }
    ]
   },

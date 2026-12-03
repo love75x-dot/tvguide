@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-03T14:10:42.985804+09:00",
+ "updated": "2026-12-03T15:10:55.391029+09:00",
  "hot": [
-  {
-   "name": "싼타페",
-   "count": 34,
-   "prev": 0,
-   "rise": 33,
-   "moto": false,
-   "why": []
-  },
   {
    "name": "X5",
    "count": 26,
@@ -21,15 +13,20 @@
    ]
   },
   {
-   "name": "아반떼",
-   "count": 8,
+   "name": "싼타페",
+   "count": 22,
    "prev": 0,
-   "rise": -2,
+   "rise": 33,
    "moto": false,
-   "why": [
-    "판매 1위",
-    "중고차 시세"
-   ]
+   "why": []
+  },
+  {
+   "name": "GV90",
+   "count": 11,
+   "prev": 0,
+   "rise": -31,
+   "moto": false,
+   "why": []
   },
   {
    "name": "투싼",
@@ -42,26 +39,21 @@
    ]
   },
   {
-   "name": "GV90",
-   "count": 8,
-   "prev": 0,
-   "rise": -31,
+   "name": "아반떼",
+   "count": 6,
+   "prev": 2,
+   "rise": -2,
    "moto": false,
-   "why": []
+   "why": [
+    "가격 인하",
+    "판매 1위"
+   ]
   },
   {
    "name": "렉스턴",
-   "count": 7,
+   "count": 6,
    "prev": 1,
    "rise": 145,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "그랜저",
-   "count": 5,
-   "prev": 0,
-   "rise": 10,
    "moto": false,
    "why": []
   },
@@ -77,10 +69,20 @@
    ]
   },
   {
-   "name": "G80",
-   "count": 4,
-   "prev": 1,
-   "rise": 4,
+   "name": "쏘렌토",
+   "count": 3,
+   "prev": 0,
+   "rise": 12,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
+  },
+  {
+   "name": "그랜저",
+   "count": 3,
+   "prev": 0,
+   "rise": 10,
    "moto": false,
    "why": []
   },

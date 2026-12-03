@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:10:49.197186+09:00",
+ "updated": "2026-12-04T05:10:55.967406+09:00",
  "topics": [
   {
    "name": "독감",
@@ -612,6 +612,47 @@
    ]
   },
   {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "국물까지 먹는 습관, 혈압에 어떤 영향 줄까? [근거에 기반한 시대 건강 ...",
+     "link": "https://www.sidae.com/article/2026120315102080019",
+     "t": "2026-12-04T05:00:00+09:00",
+     "by": "sidae.com"
+    },
+    {
+     "title": "“아침에 눈 뜨자마자 이불 안에서 하세요”… 혈압 낮추는 동작 5가지",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/03/2026120302475.html",
+     "t": "2026-12-04T04:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "혈압 높은데 혈관까지 딱딱하다면⋯당뇨병 발병 위험 약 3배",
+     "link": "https://kormedi.com/?p=2917561",
+     "t": "2026-12-03T11:04:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "\"병원에선 괜찮았는데\"...겨울 새벽 혈압이 먼저 오르는 이유",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769877",
+     "t": "2026-12-02T12:08:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "만성질환 예방, 정기검진으로 혈압과 혈당 의 작은 변화부터 관리 해야",
+     "link": "https://www.livesnews.com/news/article.html?no=66538",
+     "t": "2026-12-01T12:08:00+09:00",
+     "by": "livesnews.com"
+    }
+   ]
+  },
+  {
    "name": "다이어트",
    "kind": "운동·생활",
    "count": 4,
@@ -778,41 +819,6 @@
      "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612011134001&code=9",
      "t": "2026-12-01T11:35:00+09:00",
      "by": "lady.khan.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "“아침에 눈 뜨자마자 이불 안에서 하세요”… 혈압 낮추는 동작 5가지",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/03/2026120302475.html",
-     "t": "2026-12-04T04:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "혈압 높은데 혈관까지 딱딱하다면⋯당뇨병 발병 위험 약 3배",
-     "link": "https://kormedi.com/?p=2917561",
-     "t": "2026-12-03T11:04:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "\"병원에선 괜찮았는데\"...겨울 새벽 혈압이 먼저 오르는 이유",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769877",
-     "t": "2026-12-02T12:08:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "만성질환 예방, 정기검진으로 혈압과 혈당 의 작은 변화부터 관리 해야",
-     "link": "https://www.livesnews.com/news/article.html?no=66538",
-     "t": "2026-12-01T12:08:00+09:00",
-     "by": "livesnews.com"
     }
    ]
   },

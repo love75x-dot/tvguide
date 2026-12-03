@@ -1,41 +1,43 @@
 {
- "updated": "2026-12-04T04:10:49.197186+09:00",
+ "updated": "2026-12-04T05:10:55.967406+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 42,
-   "angles": [],
+   "count": 46,
+   "angles": [
+    "절약"
+   ],
    "items": [
+    {
+     "title": "양주농협, 취약계층에 ‘사랑의 김장 김치’ 전달",
+     "link": "https://www.nongmin.com/article/20261202500502",
+     "t": "2026-12-04T05:02:00+09:00",
+     "by": "nongmin.com"
+    },
+    {
+     "title": "재료 할인·나눔에 75억 투입…농협, 김장 김치 소비촉진 온힘",
+     "link": "https://www.nongmin.com/article/20261202500609",
+     "t": "2026-12-04T05:02:00+09:00",
+     "by": "nongmin.com"
+    },
+    {
+     "title": "천안 성거농협, 김장 ·쌀 나누며 이웃사랑 실천",
+     "link": "https://www.nongmin.com/article/20261202500514",
+     "t": "2026-12-04T05:01:00+09:00",
+     "by": "nongmin.com"
+    },
+    {
+     "title": "‘사랑의 김장 나눔’ 김치 1t 푸드뱅크에",
+     "link": "https://www.donga.com/news/Society/article/all/20261204/135141110/2",
+     "t": "2026-12-04T04:34:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "'C콘칲 김장 김치맛' 크라운제과 한정판 출시",
      "link": "http://www.breaknews.com/1256663",
      "t": "2026-12-04T03:50:00+09:00",
      "by": "breaknews.com"
-    },
-    {
-     "title": "렛츠런파크 영천, 김장 7.5t으로 1500가구 겨울나기 온정",
-     "link": "https://www.ekn.kr/web/view.php?key=20261204026598673",
-     "t": "2026-12-04T03:24:00+09:00",
-     "by": "ekn.kr"
-    },
-    {
-     "title": "광해광업공단, 'AI 프론티어 성과 공유대회' 성료 및 연말 ' 김장 나눔' 진...",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=730618",
-     "t": "2026-12-04T03:24:00+09:00",
-     "by": "cstimes.com"
-    },
-    {
-     "title": "대한상의 ‘사랑의 김장 나눔’ 봉사… 김치 1t 기부",
-     "link": "https://www.kmib.co.kr/article/20261203501984",
-     "t": "2026-12-04T01:09:00+09:00",
-     "by": "kmib.co.kr"
-    },
-    {
-     "title": "\"내가 뽑은 배추로 김장 해요\"…성인 발달장애인, 농장서 '자립·소통' 배...",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089582",
-     "t": "2026-12-04T00:30:00+09:00",
-     "by": "jnilbo.com"
     }
    ]
   },
@@ -255,6 +257,55 @@
    ]
   },
   {
+   "name": "할인",
+   "kind": "생활비·절약",
+   "count": 3,
+   "angles": [
+    "절약",
+    "추천"
+   ],
+   "items": [
+    {
+     "title": "재료 할인·나눔에 75억 투입…농협, 김장 김치 소비촉진 온힘",
+     "link": "https://www.nongmin.com/article/20261202500609",
+     "t": "2026-12-04T05:02:00+09:00",
+     "by": "nongmin.com"
+    },
+    {
+     "title": "눈여겨봤던 락앤락 살림템 장만할 때···\" 신제품 도 할인\"",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500352",
+     "t": "2026-12-03T15:10:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
+    {
+     "title": "한샘, 21일까지 인테리어 할인 행사…부분 시공 혜택 강화",
+     "link": "https://www.yna.co.kr/view/AKR20261203091300030?input=1195m",
+     "t": "2026-12-03T11:32:00+09:00",
+     "by": "yna.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "결로",
+   "kind": "청소·세탁",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "결로 -펼치는 폰… 우주 기술에 호기심 더하니 ‘새 발명’ 보였다",
+     "link": "https://www.donga.com/news/It/article/all/20261203/135140300/2",
+     "t": "2026-12-04T04:33:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "“결로가 진짜 창호 문제?”…KCC글라스, 유튜브서 창호 교체 기준 소개",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612021119003940622",
+     "t": "2026-12-02T11:42:00+09:00",
+     "by": "dnews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "관리비",
    "kind": "생활비·절약",
    "count": 2,
@@ -441,29 +492,6 @@
    ]
   },
   {
-   "name": "할인",
-   "kind": "생활비·절약",
-   "count": 2,
-   "angles": [
-    "절약",
-    "추천"
-   ],
-   "items": [
-    {
-     "title": "눈여겨봤던 락앤락 살림템 장만할 때···\" 신제품 도 할인\"",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500352",
-     "t": "2026-12-03T15:10:00+09:00",
-     "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "한샘, 21일까지 인테리어 할인 행사…부분 시공 혜택 강화",
-     "link": "https://www.yna.co.kr/view/AKR20261203091300030?input=1195m",
-     "t": "2026-12-03T11:32:00+09:00",
-     "by": "yna.co.kr"
-    }
-   ]
-  },
-  {
    "name": "가습기",
    "kind": "계절 살림",
    "count": 1,
@@ -488,20 +516,6 @@
      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1195946",
      "t": "2026-12-02T05:26:00+09:00",
      "by": "ggilbo.com"
-    }
-   ]
-  },
-  {
-   "name": "결로",
-   "kind": "청소·세탁",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "“결로가 진짜 창호 문제?”…KCC글라스, 유튜브서 창호 교체 기준 소개",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612021119003940622",
-     "t": "2026-12-02T11:42:00+09:00",
-     "by": "dnews.co.kr"
     }
    ]
   },

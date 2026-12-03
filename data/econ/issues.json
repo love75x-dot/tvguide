@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-03T10:11:03.229653+09:00",
+ "updated": "2026-12-03T11:10:50.249308+09:00",
  "all": [
   {
    "name": "경기남부광역철도",
-   "count": 18,
+   "count": 19,
    "pinned": true,
    "items": [
+    {
+     "title": "반도체에 JTX까지… 용인 처인구 주거가치 더 높아지나",
+     "link": "https://www.dt.co.kr/article/12098681?ref=naver",
+     "t": "2026-12-03T10:41:00+09:00",
+     "by": "dt.co.kr"
+    },
     {
      "title": "[특집] 최원용 평택시장 시정연설, 첫 본예산안 4조 39억 원(64.9%↑)… 교...",
      "link": "https://www.kmaeil.com/news/articleView.html?idxno=660802",
@@ -29,228 +35,222 @@
      "link": "https://www.yna.co.kr/view/AKR20261203019000011?input=1195m",
      "t": "2026-12-03T08:00:00+09:00",
      "by": "yna.co.kr"
-    },
-    {
-     "title": "'103조' 규모 국가 철도 망 계획, 4일 공청회서 사업 윤곽",
-     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1338429",
-     "t": "2026-12-02T19:46:00+09:00",
-     "by": "incheonilbo.com"
-    }
-   ]
-  },
-  {
-   "name": "코스피",
-   "count": 33,
-   "items": [
-    {
-     "title": "코스피 , 6거래일째 오르며 5,400선 등락…코스닥도 1%대 상승",
-     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95418",
-     "t": "2026-12-03T10:12:00+09:00",
-     "by": "seouleconews.com"
-    },
-    {
-     "title": "[위클리오늘] 코스피 5300선 강보합 출발···환율 1320원대",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804333",
-     "t": "2026-12-03T10:10:00+09:00",
-     "by": "weeklytoday.com"
-    },
-    {
-     "title": "코스피 , 6거래일 연속 상승…5,400선 등락",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8729088&ref=A",
-     "t": "2026-12-03T10:02:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "코스피 , 6거래일째 오르며 5,400선 등락…외국인, 5거래일째 순매수 행진",
-     "link": "https://www.kwnews.co.kr/article/20261203500216",
-     "t": "2026-12-03T10:01:00+09:00",
-     "by": "kwnews.co.kr"
-    },
-    {
-     "title": "코스피 , 6거래일 연속 상승해 5400선 회복…코스닥 1.73%↑",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102545",
-     "t": "2026-12-03T10:00:00+09:00",
-     "by": "newsian.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "예산",
-   "count": 25,
-   "items": [
-    {
-     "title": "이철규 \"동해·태백·삼척·정선 핵심 사업 예산 통과\"",
-     "link": "https://www.yna.co.kr/view/AKR20261203065400062?input=1195m",
-     "t": "2026-12-03T10:12:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "내년 국방예산 72.6조 확정…전작권 전환·자주국방 예산 32% 증가",
-     "link": "https://www.news1.kr/diplomacy/defense-diplomacy/6374436",
-     "t": "2026-12-03T10:11:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "농식품부 예산 22조 8536억원으로 확정",
-     "link": "http://www.bokuennews.com/news/article.html?no=288132",
-     "t": "2026-12-03T10:06:00+09:00",
-     "by": "bokuennews.com"
-    },
-    {
-     "title": "국토부 내년 예산 역대 최대 69.4조…공적주택 44% 늘려 30.5조 투입",
-     "link": "https://view.asiae.co.kr/article/2026120310040928677",
-     "t": "2026-12-03T10:04:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "국방예산 첫 70조 돌파…전작권·자주국방 예산 32% 증액",
-     "link": "https://biz.heraldcorp.com/article/10957689?ref=naver",
-     "t": "2026-12-03T10:03:00+09:00",
-     "by": "biz.heraldcorp.com"
-    }
-   ]
-  },
-  {
-   "name": "금리",
-   "count": 23,
-   "items": [
-    {
-     "title": "금값, 3,700달러에 '좌절'...금리·달러 협공에 사면초가",
-     "link": "http://coinreaders.com/275353",
-     "t": "2026-12-03T10:12:00+09:00",
-     "by": "coinreaders.com"
-    },
-    {
-     "title": "美 경제 'AI 엔진' 식나…월가 \"내년 성장 둔화, 금리 더 오른다\"",
-     "link": "https://www.hankyung.com/article/2026120365877",
-     "t": "2026-12-03T10:09:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "한은, 성장잠재력 높였지만…물가 등 금리 인상 압박 여전",
-     "link": "http://www.metroseoul.co.kr/article/20261203500124",
-     "t": "2026-12-03T10:08:00+09:00",
-     "by": "metroseoul.co.kr"
-    },
-    {
-     "title": "업비트, 슈카·박정호와 금리부터 월급까지…‘박슈랩업’ 첫선",
-     "link": "https://www.socialvalue.kr/news/view/1065575177645326",
-     "t": "2026-12-03T10:08:00+09:00",
-     "by": "socialvalue.kr"
-    },
-    {
-     "title": "美 국채 10년물 금리 5.08%까지 상승…연준 추가 긴축에 금융시장 긴장",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849521",
-     "t": "2026-12-03T10:04:00+09:00",
-     "by": "jemin.com"
-    }
-   ]
-  },
-  {
-   "name": "토크쇼 박슈랩업",
-   "count": 11,
-   "items": [
-    {
-     "title": "업비트, 슈카·박정호 교수와 경제 토크쇼 '박슈랩업' 공개",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141365",
-     "t": "2026-12-03T09:44:00+09:00",
-     "by": "e-science.co.kr"
-    },
-    {
-     "title": "업비트, 슈카·박정호 교수 경제 토크쇼 '박슈랩업' 3일 첫 공개",
-     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3168874",
-     "t": "2026-12-03T09:38:00+09:00",
-     "by": "ttlnews.com"
-    },
-    {
-     "title": "두나무, 업비트 유튜브서 경제 토크쇼 '박슈랩업' 공개",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944624",
-     "t": "2026-12-03T09:36:00+09:00",
-     "by": "sports.hankooki.com"
-    },
-    {
-     "title": "업비트, 슈카·박정호 교수와 경제 토크쇼 '박슈랩업' 선보인다",
-     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306418",
-     "t": "2026-12-03T09:34:00+09:00",
-     "by": "newsquest.co.kr"
-    },
-    {
-     "title": "업비트, 슈카·박정호 경제 토크쇼 '박슈랩업' 공개",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733785",
-     "t": "2026-12-03T09:30:00+09:00",
-     "by": "ebn.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "역대",
-   "count": 20,
-   "items": [
-    {
-     "title": "대전·충남, 2027년도 국비 '역대 최대'....미래산업· 광역 망 구축 탄력",
-     "link": "https://www.fnnews.com/news/202612030944347322",
-     "t": "2026-12-03T10:13:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "충남도, 내년 국비 13조5722억 확보 ‘역대 최대’…AI·첨단산업 성장 ...",
-     "link": "http://www.sisanews24.co.kr/20045",
-     "t": "2026-12-03T10:12:00+09:00",
-     "by": "sisanews24.co.kr"
-    },
-    {
-     "title": "전남광주시, 2027년 국비 14조8998억원 확보…역대 최대 규모",
-     "link": "https://www.segye.com/newsView/20261203505847?OutUrl=naver",
-     "t": "2026-12-03T10:11:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "대전시 역대 최대 국비 확보… 광역철도 ·미술품수장센터·반도체연구소...",
-     "link": "https://www.joongdo.co.kr/web/view.php?key=20261203010001145",
-     "t": "2026-12-03T10:10:00+09:00",
-     "by": "joongdo.co.kr"
-    },
-    {
-     "title": "삼성E&A, 역대 10위권 3.64조 규모 초대형 공사수주...중동 쪽인듯",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9153",
-     "t": "2026-12-03T10:07:00+09:00",
-     "by": "moneystorm.kr"
     }
    ]
   },
   {
    "name": "확보",
+   "count": 33,
+   "items": [
+    {
+     "title": "전남광주 역대 최대 국비 확보… 통합 지원금 더하면 20조원",
+     "link": "https://www.chosun.com/national/national_general/2026/12/03/EISBXBWMU5CPVK5RWDEOH2NPAU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-03T11:07:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "내년 국방비 72조6559억원 역대 최대…자주국방·AI 미래전 전력 확보 속...",
+     "link": "https://www.kukinews.com/article/view/kuk202612030083",
+     "t": "2026-12-03T11:02:00+09:00",
+     "by": "kukinews.com"
+    },
+    {
+     "title": "오산역 환승주차장 내년 7월 문연다…521면 규모 주차공간 확보",
+     "link": "https://www.munhwa.com/article/11635943?ref=naver",
+     "t": "2026-12-03T11:01:00+09:00",
+     "by": "munhwa.com"
+    },
+    {
+     "title": "이철규 의원, 동해·태백·삼척·정선 미래산업·SOC 국비 확보",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090824",
+     "t": "2026-12-03T11:00:00+09:00",
+     "by": "shinailbo.co.kr"
+    },
+    {
+     "title": "충남도 내년 국비 13.5조 확보…전년比 10.1% ↑",
+     "link": "https://www.mt.co.kr/policy/2026/12/03/2026120310232433828",
+     "t": "2026-12-03T11:00:00+09:00",
+     "by": "mt.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "역대",
+   "count": 30,
+   "items": [
+    {
+     "title": "원화는 오르고 엔화는 내리고...한일 실질환율 격차 '역대 최대'",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568517",
+     "t": "2026-12-03T11:08:00+09:00",
+     "by": "joongangenews.com"
+    },
+    {
+     "title": "역대 최대 103조 6,000억 철도 망 청사진…비수도권 60% 배정·GTX D·E·F 반...",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=329682",
+     "t": "2026-12-03T11:08:00+09:00",
+     "by": "thepublic.kr"
+    },
+    {
+     "title": "전남광주 역대 최대 국비 확보… 통합 지원금 더하면 20조원",
+     "link": "https://www.chosun.com/national/national_general/2026/12/03/EISBXBWMU5CPVK5RWDEOH2NPAU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-03T11:07:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "대전시 국비 5조5천300억 원 '역대 최대'…1년 새 7천294억 원 늘어",
+     "link": "https://www.jbnews.com/news/articleView.html?idxno=1517512",
+     "t": "2026-12-03T11:06:00+09:00",
+     "by": "jbnews.com"
+    },
+    {
+     "title": "충남 내년 국비 13조5722억 ‘역대 최대’…AI·교통망 확충에 투입",
+     "link": "http://www.inews24.com/view/2033354",
+     "t": "2026-12-03T11:04:00+09:00",
+     "by": "inews24.com"
+    }
+   ]
+  },
+  {
+   "name": "코스피",
+   "count": 21,
+   "items": [
+    {
+     "title": "“ 코스피 이대로 날아가나”…도망쳤던 개미들, ‘12월 8일’일을 주목...",
+     "link": "https://www.seoul.co.kr/news/economy/securities/2026/12/03/20261203500072?wlog_tag3=naver",
+     "t": "2026-12-03T11:06:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "코스피 , 6거래일째 상승…2%대 상승으로 5400선 돌파 [fn오전시황]",
+     "link": "https://www.fnnews.com/news/202612031059137671",
+     "t": "2026-12-03T11:05:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "계엄 2년… 코스피 , 2360→5340선 뛰었지만 '반도체 쏠림'은 과제",
+     "link": "https://www.newsis.com/view/NISX20261203_0003893659",
+     "t": "2026-12-03T11:02:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "코스피 , 美기술주 약세에도 상승…5,400선 회복",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261203105337Hr1",
+     "t": "2026-12-03T10:54:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "HK이노엔, '한국ESG기준원 우수기업' 대상...\" 코스피 대형사 제쳤다\"",
+     "link": "http://www.metroseoul.co.kr/article/20261203500196",
+     "t": "2026-12-03T10:54:00+09:00",
+     "by": "metroseoul.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "금리",
    "count": 18,
    "items": [
     {
-     "title": "충남도, 내년 국비 13조5722억 확보 ‘역대 최대’…AI·첨단산업 성장 ...",
-     "link": "http://www.sisanews24.co.kr/20045",
-     "t": "2026-12-03T10:12:00+09:00",
-     "by": "sisanews24.co.kr"
+     "title": "자영업자 변동대출 42조↑... 금리 0.25%p 오르면 이자 1.9조↑",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090852",
+     "t": "2026-12-03T11:08:00+09:00",
+     "by": "shinailbo.co.kr"
     },
     {
-     "title": "대전시 국비 5조5300억 확보… 허태정 \"뜻깊은 성과\"",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290808&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "t": "2026-12-03T10:12:00+09:00",
-     "by": "ohmynews.com"
+     "title": "JP모건 \"한국, 내년 반도체 특수 2막\"…성장률 4.2%· 금리 3.75% 전망",
+     "link": "https://www.newsis.com/view/NISX20261203_0003894028",
+     "t": "2026-12-03T11:03:00+09:00",
+     "by": "newsis.com"
     },
     {
-     "title": "전남광주시, 2027년 국비 14조8998억원 확보…역대 최대 규모",
-     "link": "https://www.segye.com/newsView/20261203505847?OutUrl=naver",
-     "t": "2026-12-03T10:11:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "대전시 역대 최대 국비 확보… 광역철도 ·미술품수장센터·반도체연구소...",
-     "link": "https://www.joongdo.co.kr/web/view.php?key=20261203010001145",
-     "t": "2026-12-03T10:10:00+09:00",
-     "by": "joongdo.co.kr"
-    },
-    {
-     "title": "대전시, 내년 국비 5.5조 확보…역대 최대",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02371446645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-03T10:07:00+09:00",
+     "title": "4%대 성장 전망에도 소비 급랭…“ 금리 인상 속도 조절”",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02624006645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-03T11:03:00+09:00",
      "by": "edaily.co.kr"
+    },
+    {
+     "title": "자영업자 변동 금리 대출 반년 새 42조원 급증… 금리 인상에 이자부담 확...",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749850",
+     "t": "2026-12-03T10:58:00+09:00",
+     "by": "polinews.co.kr"
+    },
+    {
+     "title": "한신평 \"금리 재상승에 금융사 건전성 부담…중소형 증권사 취약\"",
+     "link": "https://www.news1.kr/finance/general-stock/6374596",
+     "t": "2026-12-03T10:48:00+09:00",
+     "by": "news1.kr"
+    }
+   ]
+  },
+  {
+   "name": "슈카 박정호",
+   "count": 9,
+   "items": [
+    {
+     "title": "슈카·박정호·니니 뭉쳤다…업비트 경제 토크쇼 '박슈랩업' 첫 공개",
+     "link": "http://www.metroseoul.co.kr/article/20261203500216",
+     "t": "2026-12-03T11:02:00+09:00",
+     "by": "metroseoul.co.kr"
+    },
+    {
+     "title": "업비트, 슈카·박정호 경제 토크쇼 첫선…매주 목·금 공개",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568487",
+     "t": "2026-12-03T10:42:00+09:00",
+     "by": "joongangenews.com"
+    },
+    {
+     "title": "슈카·박정호 뭉쳤다… 업비트 경제 토크쇼 '박슈랩업' 출격",
+     "link": "http://www.newswell.co.kr/news/articleView.html?idxno=24219",
+     "t": "2026-12-03T10:40:00+09:00",
+     "by": "newswell.co.kr"
+    },
+    {
+     "title": "두나무 업비트, 슈카·박정호 교수 경제 토크쇼 '박슈랩업' 공개",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=97388",
+     "t": "2026-12-03T10:38:00+09:00",
+     "by": "eroun.net"
+    },
+    {
+     "title": "업비트, 슈카·박정호 경제 토크쇼 '박슈랩업' 공개...11월 '유튜브' 관...",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=202612030856226830d0a8833aad_23",
+     "t": "2026-12-03T10:30:00+09:00",
+     "by": "thebigdata.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "예산",
+   "count": 16,
+   "items": [
+    {
+     "title": "[ 이슈 &인사이트] 825조원 예산, 어떻게 쓸 것인가",
+     "link": "https://www.ekn.kr/web/view.php?key=20261203020300702",
+     "t": "2026-12-03T11:10:00+09:00",
+     "by": "ekn.kr"
+    },
+    {
+     "title": "예산 대폭 삭감 후폭풍 속…부산시의회 예결위 심사 시작",
+     "link": "https://www.newsis.com/view/NISX20261203_0003894057",
+     "t": "2026-12-03T11:09:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "부산시 빚 3조8천억 코앞... 8600억 지방채, 내년 예산 어디쓰나?",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889911",
+     "t": "2026-12-03T11:02:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
+    {
+     "title": "아동기본수당도 예산 전용 가능…집행 안정성 확대",
+     "link": "https://view.asiae.co.kr/article/2026120310580559286",
+     "t": "2026-12-03T10:58:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "소소위서 결정된 825조 예산…여야 지도부 지역구 사업은 증액",
+     "link": "https://www.ajunews.com/view/20261203105000983",
+     "t": "2026-12-03T10:58:00+09:00",
+     "by": "ajunews.com"
     }
    ]
   }

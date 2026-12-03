@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-03T10:11:03.229653+09:00",
+ "updated": "2026-12-03T11:10:50.249308+09:00",
  "hot": [
   {
    "name": "싼타페",
-   "count": 49,
+   "count": 68,
    "prev": 0,
    "rise": 33,
    "moto": false,
@@ -18,6 +18,17 @@
    "why": [
     "출시",
     "사전계약"
+   ]
+  },
+  {
+   "name": "아반떼",
+   "count": 7,
+   "prev": 0,
+   "rise": -2,
+   "moto": false,
+   "why": [
+    "판매 1위",
+    "중고차 시세"
    ]
   },
   {
@@ -39,27 +50,16 @@
    ]
   },
   {
-   "name": "아반떼",
+   "name": "그랜저",
    "count": 6,
    "prev": 0,
-   "rise": -2,
-   "moto": false,
-   "why": [
-    "판매 1위",
-    "중고차 시세"
-   ]
-  },
-  {
-   "name": "아이오닉 5",
-   "count": 4,
-   "prev": 1,
-   "rise": 5,
+   "rise": 10,
    "moto": false,
    "why": []
   },
   {
    "name": "쏘렌토",
-   "count": 3,
+   "count": 5,
    "prev": 0,
    "rise": 12,
    "moto": false,
@@ -68,8 +68,16 @@
    ]
   },
   {
+   "name": "아이오닉 5",
+   "count": 5,
+   "prev": 1,
+   "rise": 5,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "모델 Y",
-   "count": 3,
+   "count": 5,
    "prev": 1,
    "rise": 3,
    "moto": false,
@@ -79,20 +87,10 @@
    ]
   },
   {
-   "name": "무쏘",
-   "count": 3,
-   "prev": 0,
-   "rise": 12,
-   "moto": false,
-   "why": [
-    "리콜"
-   ]
-  },
-  {
-   "name": "그랜저",
-   "count": 3,
-   "prev": 0,
-   "rise": 10,
+   "name": "G80",
+   "count": 4,
+   "prev": 1,
+   "rise": 4,
    "moto": false,
    "why": []
   }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:08:39.034166+09:00",
+ "updated": "2026-12-04T01:11:02.954375+09:00",
  "all": [
   {
    "name": "게임",
@@ -111,8 +111,20 @@
   },
   {
    "name": "비트코인",
-   "count": 16,
+   "count": 17,
    "items": [
+    {
+     "title": "미 국채가, 비트코인 폭락 촉발 위험회피에 강세",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447976",
+     "t": "2026-12-04T00:46:00+09:00",
+     "by": "einfomax.co.kr"
+    },
+    {
+     "title": "비트코인 하루 새 11% 폭락…빅테크 8곳이 동시에 경고한 '보안 위협'",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60389",
+     "t": "2026-12-04T00:31:00+09:00",
+     "by": "weekly.chosun.com"
+    },
     {
      "title": "비트코인 폭락, 암호체계 붕괴 위기인가?",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292794",
@@ -130,18 +142,6 @@
      "link": "https://www.news1.kr/world/international-economy/6375687",
      "t": "2026-12-03T22:54:00+09:00",
      "by": "news1.kr"
-    },
-    {
-     "title": "AI가 암호체계 위협…비트코인 13% 폭락",
-     "link": "https://www.fnnews.com/news/202612032232089123",
-     "t": "2026-12-03T22:34:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "AI 발전에 가상자산 보안 우려 고조…비트코인 13% 급락",
-     "link": "https://www.newsis.com/view/NISX20261203_0003895198",
-     "t": "2026-12-03T22:20:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
@@ -149,6 +149,12 @@
    "name": "해킹",
    "count": 17,
    "items": [
+    {
+     "title": "AI 해킹 공격, AI로 막았다",
+     "link": "https://www.donga.com/news/Economy/article/all/20261203/135139990/2",
+     "t": "2026-12-04T00:31:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "새빛회계법인, 더존비즈온 해킹 에 위탁 고객사 3명 정보 유출",
      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028415",
@@ -172,12 +178,6 @@
      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68915",
      "t": "2026-12-03T19:14:00+09:00",
      "by": "newsroad.co.kr"
-    },
-    {
-     "title": "이번엔 캐나다가 뚫렸다… 세계 보안망 흔드는 AI 해킹 [IT+]",
-     "link": "https://www.thescoop.co.kr/news/articleView.html?idxno=312519",
-     "t": "2026-12-03T18:29:00+09:00",
-     "by": "thescoop.co.kr"
     }
    ]
   },

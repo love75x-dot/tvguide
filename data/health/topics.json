@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:08:39.034166+09:00",
+ "updated": "2026-12-04T01:11:02.954375+09:00",
  "topics": [
   {
    "name": "독감",
@@ -87,12 +87,18 @@
   {
    "name": "NMN",
    "kind": "영양제",
-   "count": 20,
+   "count": 21,
    "angles": [
     "효능",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "노화 늦춘다더니…\"NMN 식품, 효능 근거 없어\"",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261204004607h7e",
+     "t": "2026-12-04T00:46:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
     {
      "title": "NMN 내세운 ‘저속노화’ 상술…항노화 성분조차 없었다",
      "link": "https://wemakenews.co.kr/news/view.php?no=27007",
@@ -116,12 +122,6 @@
      "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/03/20261203500273?wlog_tag3=naver",
      "t": "2026-12-03T17:43:00+09:00",
      "by": "seoul.co.kr"
-    },
-    {
-     "title": "“먹으면 젊어진다더니”… ‘항노화’ 표방 NMN 식품, 20개 중 6개 함량...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/03/2026120303031.html",
-     "t": "2026-12-03T17:30:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -287,6 +287,48 @@
    ]
   },
   {
+   "name": "비염",
+   "kind": "질환·증상",
+   "count": 11,
+   "angles": [
+    "부작용",
+    "효능",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "자생한방병원 \"일반 담배·전자담배 이중흡연, 알레르기 비염 위험 높여...",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215567",
+     "t": "2026-12-04T01:06:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "\"담배 줄이려 전자담배 피웠는데\"…'이중흡연' 시 비염 위험 최대 2.37배",
+     "link": "https://www.sportschosun.com/life/2026-12-03/202612040100025060001575",
+     "t": "2026-12-04T01:01:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "비염 탓 주르륵 흐르는 콧물… 담배 끊고 코 세척하면 증상 완화에 도움",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/03/2026120303186.html",
+     "t": "2026-12-03T18:05:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "자생한방병원 “일반·전자담배 ‘이중흡연’ 시 알레르기 비염 위험 최...",
+     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=203983",
+     "t": "2026-12-03T16:14:00+09:00",
+     "by": "thevaluenews.co.kr"
+    },
+    {
+     "title": "겨울철 알레르기 비염…담배·전자담배 '이중흡연' 시 발병 위험 최대 ...",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68893",
+     "t": "2026-12-03T14:16:00+09:00",
+     "by": "newsroad.co.kr"
+    }
+   ]
+  },
+  {
    "name": "유방암",
    "kind": "질환·증상",
    "count": 11,
@@ -447,48 +489,6 @@
      "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=36667",
      "t": "2026-12-02T14:42:00+09:00",
      "by": "biotimes.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "비염",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [
-    "부작용",
-    "효능",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "비염 탓 주르륵 흐르는 콧물… 담배 끊고 코 세척하면 증상 완화에 도움",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/03/2026120303186.html",
-     "t": "2026-12-03T18:05:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "자생한방병원 “일반·전자담배 ‘이중흡연’ 시 알레르기 비염 위험 최...",
-     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=203983",
-     "t": "2026-12-03T16:14:00+09:00",
-     "by": "thevaluenews.co.kr"
-    },
-    {
-     "title": "겨울철 알레르기 비염…담배·전자담배 '이중흡연' 시 발병 위험 최대 ...",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68893",
-     "t": "2026-12-03T14:16:00+09:00",
-     "by": "newsroad.co.kr"
-    },
-    {
-     "title": "“감기인 줄 알았는데”… 겨울철 약 2배 폭증하는 비염, 흡연자라면 ‘...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/03/20261203500128?wlog_tag3=naver",
-     "t": "2026-12-03T13:55:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "겨울철 심해지는 비염…흡연 시 진단 가능성 ↑[e 건강 ~쏙]",
-     "link": "https://www.etoday.co.kr/news/view/2656269",
-     "t": "2026-12-03T10:10:00+09:00",
-     "by": "etoday.co.kr"
     }
    ]
   },
@@ -782,6 +782,34 @@
    ]
   },
   {
+   "name": "골다공증",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "고대의대 고관절 연구 팀, 골다공증 치료 연구 로 학술대회 2관왕 수상",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215569",
+     "t": "2026-12-04T01:04:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "골다공증 목표지향 치료, 약제 순서·유지가 관건",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=243116",
+     "t": "2026-12-01T11:46:00+09:00",
+     "by": "rapportian.com"
+    },
+    {
+     "title": "골다공증 전 단계 '골감소증', 증상 없어도 골절 위험…폐경기 여성 각...",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=305140",
+     "t": "2026-12-01T09:56:00+09:00",
+     "by": "widedaily.com"
+    }
+   ]
+  },
+  {
    "name": "러닝",
    "kind": "운동·생활",
    "count": 3,
@@ -1000,28 +1028,6 @@
      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=517125",
      "t": "2026-12-01T13:00:00+09:00",
      "by": "newsworker.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "골다공증",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "골다공증 목표지향 치료, 약제 순서·유지가 관건",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=243116",
-     "t": "2026-12-01T11:46:00+09:00",
-     "by": "rapportian.com"
-    },
-    {
-     "title": "골다공증 전 단계 '골감소증', 증상 없어도 골절 위험…폐경기 여성 각...",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=305140",
-     "t": "2026-12-01T09:56:00+09:00",
-     "by": "widedaily.com"
     }
    ]
   },

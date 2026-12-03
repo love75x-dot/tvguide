@@ -1,12 +1,24 @@
 {
- "updated": "2026-12-04T00:08:39.034166+09:00",
+ "updated": "2026-12-04T01:11:02.954375+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 37,
+   "count": 39,
    "angles": [],
    "items": [
+    {
+     "title": "대한상의 ‘사랑의 김장 나눔’ 봉사… 김치 1t 기부",
+     "link": "https://www.kmib.co.kr/article/20261203501984",
+     "t": "2026-12-04T01:09:00+09:00",
+     "by": "kmib.co.kr"
+    },
+    {
+     "title": "\"내가 뽑은 배추로 김장 해요\"…성인 발달장애인, 농장서 '자립·소통' 배...",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089582",
+     "t": "2026-12-04T00:30:00+09:00",
+     "by": "jnilbo.com"
+    },
     {
      "title": "한고은♥신영수, 시이모님 믿었는데··· 김장 직접 담그다 포기('고은언...",
      "link": "http://www.osen.co.kr/article/G1112918783",
@@ -22,18 +34,6 @@
     {
      "title": "이웃·전통시장 함께 돕는 '상생 김장 나눔'",
      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074324",
-     "t": "2026-12-04T00:04:00+09:00",
-     "by": "ksilbo.co.kr"
-    },
-    {
-     "title": "대우여객·우리버스, 사랑의 김장 나눔",
-     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074321",
-     "t": "2026-12-04T00:04:00+09:00",
-     "by": "ksilbo.co.kr"
-    },
-    {
-     "title": "온산농협, 고려아연 후원으로 '사랑의 김장 김치 나눔'",
-     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074320",
      "t": "2026-12-04T00:04:00+09:00",
      "by": "ksilbo.co.kr"
     }
@@ -421,28 +421,6 @@
    ]
   },
   {
-   "name": "절약",
-   "kind": "생활비·절약",
-   "count": 2,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "[Biz-inside,China] 난방비 절약 , 익일 배송에 배터리 교환까지...독일 일...",
-     "link": "https://www.joongang.co.kr/article/25484292",
-     "t": "2026-12-03T13:48:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "도시가스 절약 캐시백, 12월부터…고지서에서 볼 숫자는",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=414115",
-     "t": "2026-12-01T00:10:00+09:00",
-     "by": "vegannews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "크리스마스 트리",
    "kind": "인테리어·가구",
    "count": 2,
@@ -654,6 +632,22 @@
      "link": "https://www.ekn.kr/web/view.php?key=20261203028138110",
      "t": "2026-12-03T10:00:00+09:00",
      "by": "ekn.kr"
+    }
+   ]
+  },
+  {
+   "name": "전기요금",
+   "kind": "생활비·절약",
+   "count": 1,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "지역별 차등 전기요금 제, 더 미룰 이유 없다",
+     "link": "https://www.kbmaeil.com/article/20261203500035",
+     "t": "2026-12-03T17:40:00+09:00",
+     "by": "kbmaeil.com"
     }
    ]
   }

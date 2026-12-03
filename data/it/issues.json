@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T02:08:34.796625+09:00",
+ "updated": "2026-12-04T03:10:47.487970+09:00",
  "all": [
   {
    "name": "게임",
@@ -24,13 +24,13 @@
      "by": "biztribune.co.kr"
     },
     {
-     "title": "삼성전자-넥슨, 신규 게임 서비스 플레이커넥트 공개···\"국내 최초\"",
+     "title": "삼성전자-넥슨, 신규 게임 서비스 플레이커넥트 공개···\"한국 최초\"",
      "link": "https://www.ngonews.kr/news/articleView.html?idxno=245078",
      "t": "2026-12-03T20:06:00+09:00",
      "by": "ngonews.kr"
     },
     {
-     "title": "삼성전자-넥슨, 신규 게임 서비스 플레이커넥트 공개···\"한국 최초\"",
+     "title": "삼성전자-넥슨, 신규 게임 서비스 플레이커넥트 공개···\"국내 최초\"",
      "link": "https://www.ngonews.kr/news/articleView.html?idxno=245078",
      "t": "2026-12-03T20:06:00+09:00",
      "by": "ngonews.kr"
@@ -75,8 +75,14 @@
   },
   {
    "name": "비트코인",
-   "count": 18,
+   "count": 19,
    "items": [
+    {
+     "title": "AI發 보안 우려에 가상자산 시장 흔들…비트코인 약 2년만에 최저",
+     "link": "https://www.bloter.net/news/articleView.html?idxno=680452",
+     "t": "2026-12-04T02:57:00+09:00",
+     "by": "bloter.net"
+    },
     {
      "title": "빅테크 8곳 경고에 비트코인 5시간 새 6.8% 털렸다",
      "link": "http://coinreaders.com/275641",
@@ -100,12 +106,6 @@
      "link": "https://weekly.chosun.com/news/articleView.html?idxno=60389",
      "t": "2026-12-04T00:31:00+09:00",
      "by": "weekly.chosun.com"
-    },
-    {
-     "title": "비트코인 폭락, 암호체계 붕괴 위기인가?",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292794",
-     "t": "2026-12-04T00:12:00+09:00",
-     "by": "topstarnews.net"
     }
    ]
   },
@@ -146,45 +146,15 @@
    ]
   },
   {
-   "name": "크래프톤",
-   "count": 14,
-   "items": [
-    {
-     "title": "플라이웨이 게임 즈, '왈츠앤잼' 글로벌 출시 … 크래프톤 PC·콘솔 라인업...",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363755",
-     "t": "2026-12-03T20:10:00+09:00",
-     "by": "biztribune.co.kr"
-    },
-    {
-     "title": "[12월 3일] 크래프톤 '왈츠앤잼', PC·콘솔 정식 출시 등 게임 업계 핫클...",
-     "link": "https://www.gameple.co.kr/news/articleView.html?idxno=217141",
-     "t": "2026-12-03T18:16:00+09:00",
-     "by": "gameple.co.kr"
-    },
-    {
-     "title": "크래프톤, '왈츠앤잼'·'디 어센트' 글로벌 출시 …PC·콘솔 라인업 확대",
-     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371227",
-     "t": "2026-12-03T18:12:00+09:00",
-     "by": "ftoday.co.kr"
-    },
-    {
-     "title": "크래프톤 산하 플라이웨이 게임 즈, 신작 '왈츠앤잼' 글로벌 출시",
-     "link": "https://zdnet.co.kr/view/?no=20261203181031",
-     "t": "2026-12-03T18:11:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "[게임 NOW] 크래프톤·넥슨·엔씨·스마일게이트",
-     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195678",
-     "t": "2026-12-03T18:00:00+09:00",
-     "by": "wikileaks-kr.org"
-    }
-   ]
-  },
-  {
    "name": "암호체계",
-   "count": 14,
+   "count": 15,
    "items": [
+    {
+     "title": "AI발 암호체계 위협…美 빅테크 8곳 공동 경고",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96481",
+     "t": "2026-12-04T02:12:00+09:00",
+     "by": "thefairnews.co.kr"
+    },
     {
      "title": "AI 발전에 암호체계 위협 우려…美 NSA·빅테크, 보안강화 촉구",
      "link": "https://www.bloter.net/news/articleView.html?idxno=680451",
@@ -208,12 +178,42 @@
      "link": "https://www.fnnews.com/news/202612032232089123",
      "t": "2026-12-03T22:34:00+09:00",
      "by": "fnnews.com"
+    }
+   ]
+  },
+  {
+   "name": "빅테크",
+   "count": 17,
+   "items": [
+    {
+     "title": "AI발 암호체계 위협…美 빅테크 8곳 공동 경고",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96481",
+     "t": "2026-12-04T02:12:00+09:00",
+     "by": "thefairnews.co.kr"
     },
     {
-     "title": "\"AI, 코인 암호체계 보안 위협\"우려에…비트코인 '11% 급락'",
-     "link": "https://www.mt.co.kr/stock/2026/12/03/2026120321195782120",
-     "t": "2026-12-03T21:43:00+09:00",
-     "by": "mt.co.kr"
+     "title": "빅테크 8곳 경고에 비트코인 5시간 새 6.8% 털렸다",
+     "link": "http://coinreaders.com/275641",
+     "t": "2026-12-04T02:10:00+09:00",
+     "by": "coinreaders.com"
+    },
+    {
+     "title": "AI 발전에 암호체계 위협 우려…美 NSA·빅테크, 보안강화 촉구",
+     "link": "https://www.bloter.net/news/articleView.html?idxno=680451",
+     "t": "2026-12-04T01:29:00+09:00",
+     "by": "bloter.net"
+    },
+    {
+     "title": "비트코인 하루 새 11% 폭락…빅테크 8곳이 동시에 경고한 '보안 위협'",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60389",
+     "t": "2026-12-04T00:31:00+09:00",
+     "by": "weekly.chosun.com"
+    },
+    {
+     "title": "“기존 암호, AI에 뚫린다”… 오픈AI· 구글 등 빅테크 8곳 ‘보안 전면...",
+     "link": "https://www.kmib.co.kr/article/20261203502190",
+     "t": "2026-12-03T23:22:00+09:00",
+     "by": "kmib.co.kr"
     }
    ]
   }

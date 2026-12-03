@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:08:48.967299+09:00",
+ "updated": "2026-12-03T23:08:28.962614+09:00",
  "hot": [
   {
    "name": "X5",
@@ -14,23 +14,12 @@
   },
   {
    "name": "GV90",
-   "count": 17,
+   "count": 16,
    "prev": 0,
    "rise": -31,
    "moto": false,
    "why": [
-    "출시",
-    "리콜"
-   ]
-  },
-  {
-   "name": "모델 Y",
-   "count": 7,
-   "prev": 2,
-   "rise": 3,
-   "moto": false,
-   "why": [
-    "판매 1위"
+    "출시"
    ]
   },
   {
@@ -52,6 +41,14 @@
    ]
   },
   {
+   "name": "모델 Y",
+   "count": 6,
+   "prev": 2,
+   "rise": 3,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "아반떼",
    "count": 6,
    "prev": 2,
@@ -71,13 +68,11 @@
   },
   {
    "name": "쏘렌토",
-   "count": 5,
+   "count": 4,
    "prev": 0,
    "rise": 12,
    "moto": false,
-   "why": [
-    "판매 1위"
-   ]
+   "why": []
   },
   {
    "name": "아이오닉 5",

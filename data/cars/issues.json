@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-03T22:08:48.967299+09:00",
+ "updated": "2026-12-03T23:08:28.962614+09:00",
  "car": [
   {
    "name": "현대차",
-   "count": 74,
+   "count": 73,
    "items": [
     {
      "title": "현대차, 30년만에 국내 신공장 준공…전기차 생산 체제 전환 속도",
@@ -75,7 +75,7 @@
   },
   {
    "name": "자율주행",
-   "count": 32,
+   "count": 31,
    "items": [
     {
      "title": "김상욱 울산시장 \" 자율주행 ·피지컬AI·수소산업 힘모으자\"",
@@ -220,9 +220,45 @@
  ],
  "moto": [
   {
-   "name": "배민라이더스쿨",
+   "name": "배민라이더스쿨 민간",
+   "count": 4,
+   "items": [
+    {
+     "title": "배민라이더스쿨, 민간 유일 '라이더 교통안전' 실습교육 맡는다",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905570",
+     "t": "2026-12-03T22:18:00+09:00",
+     "by": "newsworks.co.kr"
+    },
+    {
+     "title": "신규 배달라이더 안전교육 의무화…배민라이더스쿨, 민간 유일 실습교육...",
+     "link": "https://zdnet.co.kr/view/?no=20261203171552",
+     "t": "2026-12-03T17:18:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "배민라이더스쿨, 민간 유일 국토부 지정 배달라이더 교통안전 실습교육...",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215510",
+     "t": "2026-12-03T17:04:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "배민라이더스쿨, 민간 유일 정부 배달라이더 교통안전 실습교육기관 지...",
+     "link": "https://byline.network/?p=9004111222630349",
+     "t": "2026-12-03T15:18:00+09:00",
+     "by": "byline.network"
+    }
+   ]
+  },
+  {
+   "name": "교통안전",
    "count": 5,
    "items": [
+    {
+     "title": "배민라이더스쿨, 민간 유일 '라이더 교통안전' 실습교육 맡는다",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905570",
+     "t": "2026-12-03T22:18:00+09:00",
+     "by": "newsworks.co.kr"
+    },
     {
      "title": "우아한청년들, '배민라이더스쿨 통해 배달라이더 교통안전 실습교육 주...",
      "link": "http://www.bizwnews.com/news/articleView.html?idxno=154085",
@@ -234,12 +270,6 @@
      "link": "https://www.todayeconomic.com/news/article.html?no=33114",
      "t": "2026-12-03T18:50:00+09:00",
      "by": "todayeconomic.com"
-    },
-    {
-     "title": "신규 배달라이더 안전교육 의무화…배민라이더스쿨, 민간 유일 실습교육...",
-     "link": "https://zdnet.co.kr/view/?no=20261203171552",
-     "t": "2026-12-03T17:18:00+09:00",
-     "by": "zdnet.co.kr"
     },
     {
      "title": "배민라이더스쿨, 민간 유일 국토부 지정 배달라이더 교통안전 실습교육...",

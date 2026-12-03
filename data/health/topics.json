@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:08:48.967299+09:00",
+ "updated": "2026-12-03T23:08:28.962614+09:00",
  "topics": [
   {
    "name": "독감",
@@ -87,12 +87,18 @@
   {
    "name": "NMN",
    "kind": "영양제",
-   "count": 19,
+   "count": 20,
    "angles": [
     "효능",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "NMN 내세운 ‘저속노화’ 상술…항노화 성분조차 없었다",
+     "link": "https://wemakenews.co.kr/news/view.php?no=27007",
+     "t": "2026-12-03T22:30:00+09:00",
+     "by": "wemakenews.co.kr"
+    },
     {
      "title": "NMN 식품 먹으면 젊어진다? \" 효능 근거 없어\"",
      "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81166",
@@ -116,12 +122,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/03/2026120303031.html",
      "t": "2026-12-03T17:30:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "‘노화 방지’ 내세운 NMN 식품…항노화 효과 검증 안 됐다",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=157583",
-     "t": "2026-12-03T16:56:00+09:00",
-     "by": "ibabynews.com"
     }
    ]
   },
@@ -168,44 +168,6 @@
    ]
   },
   {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 14,
-   "angles": [],
-   "items": [
-    {
-     "title": "에이슬립, 현대백화점 무역센터점서 수면 AI 체험 공간 운영",
-     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=242904",
-     "t": "2026-12-03T17:20:00+09:00",
-     "by": "job-post.co.kr"
-    },
-    {
-     "title": "국립부경대 뉴트라잇, 수면 기능 성원료로 발명특허대전 금상 수상",
-     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1026561",
-     "t": "2026-12-03T16:56:00+09:00",
-     "by": "cnbnews.com"
-    },
-    {
-     "title": "에이슬립, 현대백화점과 슬립테크 편집숍 개최…8개 브랜드 수면 제품 ...",
-     "link": "https://www.itbiznews.com/news/articleView.html?idxno=233606",
-     "t": "2026-12-03T16:44:00+09:00",
-     "by": "itbiznews.com"
-    },
-    {
-     "title": "에이슬립, 현대백화점과 슬립테크 편집숍 운영…AI 기반 수면 관리 제품...",
-     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=36699",
-     "t": "2026-12-03T16:28:00+09:00",
-     "by": "biotimes.co.kr"
-    },
-    {
-     "title": "에이슬립·현대백화점, 수면 측정·상담 결합한 체험형 편집숍 운영",
-     "link": "https://magazine.hankyung.com/money/article/202612037774c",
-     "t": "2026-12-03T16:08:00+09:00",
-     "by": "magazine.hankyung.com"
-    }
-   ]
-  },
-  {
    "name": "당뇨",
    "kind": "질환·증상",
    "count": 13,
@@ -243,6 +205,44 @@
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2025905",
      "t": "2026-12-02T13:46:00+09:00",
      "by": "m-i.kr"
+    }
+   ]
+  },
+  {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 13,
+   "angles": [],
+   "items": [
+    {
+     "title": "에이슬립, 현대백화점 무역센터점서 수면 AI 체험 공간 운영",
+     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=242904",
+     "t": "2026-12-03T17:20:00+09:00",
+     "by": "job-post.co.kr"
+    },
+    {
+     "title": "국립부경대 뉴트라잇, 수면 기능 성원료로 발명특허대전 금상 수상",
+     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1026561",
+     "t": "2026-12-03T16:56:00+09:00",
+     "by": "cnbnews.com"
+    },
+    {
+     "title": "에이슬립, 현대백화점과 슬립테크 편집숍 개최…8개 브랜드 수면 제품 ...",
+     "link": "https://www.itbiznews.com/news/articleView.html?idxno=233606",
+     "t": "2026-12-03T16:44:00+09:00",
+     "by": "itbiznews.com"
+    },
+    {
+     "title": "에이슬립, 현대백화점과 슬립테크 편집숍 운영…AI 기반 수면 관리 제품...",
+     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=36699",
+     "t": "2026-12-03T16:28:00+09:00",
+     "by": "biotimes.co.kr"
+    },
+    {
+     "title": "에이슬립·현대백화점, 수면 측정·상담 결합한 체험형 편집숍 운영",
+     "link": "https://magazine.hankyung.com/money/article/202612037774c",
+     "t": "2026-12-03T16:08:00+09:00",
+     "by": "magazine.hankyung.com"
     }
    ]
   },
@@ -371,7 +371,7 @@
   {
    "name": "대장암",
    "kind": "질환·증상",
-   "count": 10,
+   "count": 9,
    "angles": [
     "에 좋은",
     "부작용"
@@ -678,41 +678,6 @@
    ]
   },
   {
-   "name": "위암",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "앱클론 ‘AC101’, 中 넘어 글로벌 허가 도전…위암 2상 성과 3상서 재현...",
-     "link": "https://www.kukinews.com/article/view/kuk202612030092",
-     "t": "2026-12-03T11:52:00+09:00",
-     "by": "kukinews.com"
-    },
-    {
-     "title": "당뇨병 있으면서 저체중 심하면··· 식도암·위암·대장암 사망 위험 ...",
-     "link": "https://www.khan.co.kr/article/202612021443001",
-     "t": "2026-12-02T14:43:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "매일 먹는 '이 음식'이 문제?... 위암 위험 높이는 식탁 속 음식 5가지",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70738",
-     "t": "2026-12-02T14:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "한국의 구내식당 식단을 보면 위암·대장암 발생률이 높은 이유를 알 수...",
-     "link": "https://weekly.khan.co.kr/article/202611302248001",
-     "t": "2026-11-30T22:48:00+09:00",
-     "by": "weekly.khan.co.kr"
-    }
-   ]
-  },
-  {
    "name": "콜레스테롤",
    "kind": "질환·증상",
    "count": 4,
@@ -894,6 +859,35 @@
      "link": "https://kormedi.com/?p=2916859",
      "t": "2026-12-02T10:06:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "위암",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "앱클론 ‘AC101’, 中 넘어 글로벌 허가 도전…위암 2상 성과 3상서 재현...",
+     "link": "https://www.kukinews.com/article/view/kuk202612030092",
+     "t": "2026-12-03T11:52:00+09:00",
+     "by": "kukinews.com"
+    },
+    {
+     "title": "당뇨병 있으면서 저체중 심하면··· 식도암·위암·대장암 사망 위험 ...",
+     "link": "https://www.khan.co.kr/article/202612021443001",
+     "t": "2026-12-02T14:43:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "매일 먹는 '이 음식'이 문제?... 위암 위험 높이는 식탁 속 음식 5가지",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70738",
+     "t": "2026-12-02T14:00:00+09:00",
+     "by": "hidoc.co.kr"
     }
    ]
   },

@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-03T19:08:50.802155+09:00",
+ "updated": "2026-12-03T20:08:30.590996+09:00",
  "hot": [
   {
    "name": "X5",
-   "count": 32,
+   "count": 31,
    "prev": 1,
    "rise": 7,
    "moto": false,
@@ -14,7 +14,7 @@
   },
   {
    "name": "GV90",
-   "count": 17,
+   "count": 19,
    "prev": 0,
    "rise": -31,
    "moto": false,
@@ -25,28 +25,37 @@
   },
   {
    "name": "싼타페",
-   "count": 8,
+   "count": 7,
    "prev": 1,
    "rise": 33,
    "moto": false,
    "why": []
   },
   {
-   "name": "아반떼",
-   "count": 7,
-   "prev": 2,
-   "rise": -2,
-   "moto": false,
-   "why": [
-    "가격 인하",
-    "판매 1위"
-   ]
-  },
-  {
    "name": "투싼",
    "count": 7,
    "prev": 1,
    "rise": 2,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
+  },
+  {
+   "name": "모델 Y",
+   "count": 6,
+   "prev": 2,
+   "rise": 3,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
+  },
+  {
+   "name": "아반떼",
+   "count": 6,
+   "prev": 2,
+   "rise": -2,
    "moto": false,
    "why": [
     "판매 1위"
@@ -61,10 +70,10 @@
    "why": []
   },
   {
-   "name": "모델 Y",
-   "count": 5,
-   "prev": 2,
-   "rise": 3,
+   "name": "쏘렌토",
+   "count": 4,
+   "prev": 0,
+   "rise": 12,
    "moto": false,
    "why": [
     "판매 1위"
@@ -79,20 +88,10 @@
    "why": []
   },
   {
-   "name": "쏘렌토",
+   "name": "그랜저",
    "count": 3,
-   "prev": 0,
-   "rise": 12,
-   "moto": false,
-   "why": [
-    "판매 1위"
-   ]
-  },
-  {
-   "name": "그랑 콜레오스",
-   "count": 3,
-   "prev": 0,
-   "rise": -1,
+   "prev": 1,
+   "rise": 10,
    "moto": false,
    "why": []
   }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:08:50.802155+09:00",
+ "updated": "2026-12-03T20:08:30.590996+09:00",
  "topics": [
   {
    "name": "독감",
@@ -46,7 +46,7 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 40,
+   "count": 39,
    "angles": [
     "에 좋은",
     "부작용"
@@ -128,7 +128,7 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 16,
+   "count": 15,
    "angles": [
     "부작용",
     "에 좋은",
@@ -208,7 +208,7 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 14,
+   "count": 13,
    "angles": [
     "부작용",
     "에 좋은"
@@ -531,46 +531,6 @@
    ]
   },
   {
-   "name": "폐렴",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "성인 루푸스 환자, 독감·폐렴구균 백신 접종 비율 높아…폐렴 입원도 ...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628881",
-     "t": "2026-12-02T17:20:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "나이 들수록 위험한 폐렴... 내게 맞는 백신 고르는 법",
-     "link": "https://www.chosun.com/medical/2026/12/01/EQAYK2NMJVE5FD22QLXFEIKMNE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-01T17:15:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "독감 ·감기 낫고도 계속되는 기침, 천식·폐렴 의심해야",
-     "link": "https://www.joongboo.com/news/articleView.html?idxno=363744054",
-     "t": "2026-12-01T09:34:00+09:00",
-     "by": "joongboo.com"
-    },
-    {
-     "title": "한림대동탄성심병원 \"고령 폐렴 입원환자 절반이 80세 이상…사망 위험...",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=730015",
-     "t": "2026-11-30T23:56:00+09:00",
-     "by": "cstimes.com"
-    },
-    {
-     "title": "나이 앞자리 ‘8’ 바뀌면 치명타 … 폐렴 입원 땐 사망 위험 2.5배 뛴다",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050395.html",
-     "t": "2026-11-30T20:46:00+09:00",
-     "by": "biz.newdaily.co.kr"
-    }
-   ]
-  },
-  {
    "name": "노로바이러스",
    "kind": "질환·증상",
    "count": 5,
@@ -648,6 +608,46 @@
      "link": "https://www.mk.co.kr/article/12222884",
      "t": "2026-12-01T16:04:00+09:00",
      "by": "mk.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "폐렴",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "성인 루푸스 환자, 독감·폐렴구균 백신 접종 비율 높아…폐렴 입원도 ...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628881",
+     "t": "2026-12-02T17:20:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "나이 들수록 위험한 폐렴... 내게 맞는 백신 고르는 법",
+     "link": "https://www.chosun.com/medical/2026/12/01/EQAYK2NMJVE5FD22QLXFEIKMNE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-01T17:15:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "독감 ·감기 낫고도 계속되는 기침, 천식·폐렴 의심해야",
+     "link": "https://www.joongboo.com/news/articleView.html?idxno=363744054",
+     "t": "2026-12-01T09:34:00+09:00",
+     "by": "joongboo.com"
+    },
+    {
+     "title": "한림대동탄성심병원 \"고령 폐렴 입원환자 절반이 80세 이상…사망 위험...",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=730015",
+     "t": "2026-11-30T23:56:00+09:00",
+     "by": "cstimes.com"
+    },
+    {
+     "title": "나이 앞자리 ‘8’ 바뀌면 치명타 … 폐렴 입원 땐 사망 위험 2.5배 뛴다",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050395.html",
+     "t": "2026-11-30T20:46:00+09:00",
+     "by": "biz.newdaily.co.kr"
     }
    ]
   },
@@ -1042,22 +1042,24 @@
    ]
   },
   {
-   "name": "고지혈증",
+   "name": "골다공증",
    "kind": "질환·증상",
    "count": 2,
-   "angles": [],
+   "angles": [
+    "부작용"
+   ],
    "items": [
     {
-     "title": "고지혈증·당뇨·고혈압 겹쳤을 때... 약사가 알려주는 1·2·3순위 영양...",
-     "link": "https://www.insight.co.kr/news/584350",
-     "t": "2026-12-01T19:04:00+09:00",
-     "by": "insight.co.kr"
+     "title": "골다공증 목표지향 치료, 약제 순서·유지가 관건",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=243116",
+     "t": "2026-12-01T11:46:00+09:00",
+     "by": "rapportian.com"
     },
     {
-     "title": "고혈압, 고지혈증 고민 무엇이든 물어보세요 / 서울대병원 순환기내과 ...",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98484",
-     "t": "2026-11-30T19:40:00+09:00",
-     "by": "aftertherain.kr"
+     "title": "골다공증 전 단계 '골감소증', 증상 없어도 골절 위험…폐경기 여성 각...",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=305140",
+     "t": "2026-12-01T09:56:00+09:00",
+     "by": "widedaily.com"
     }
    ]
   }

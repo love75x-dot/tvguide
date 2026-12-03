@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-03T12:08:41.684386+09:00",
+ "updated": "2026-12-03T13:10:25.354124+09:00",
  "hot": [
   {
    "name": "싼타페",
-   "count": 65,
+   "count": 53,
    "prev": 0,
    "rise": 33,
    "moto": false,
@@ -11,7 +11,7 @@
   },
   {
    "name": "X5",
-   "count": 28,
+   "count": 27,
    "prev": 0,
    "rise": 7,
    "moto": false,
@@ -50,24 +50,6 @@
    ]
   },
   {
-   "name": "그랜저",
-   "count": 5,
-   "prev": 0,
-   "rise": 10,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "쏘렌토",
-   "count": 5,
-   "prev": 0,
-   "rise": 12,
-   "moto": false,
-   "why": [
-    "판매 1위"
-   ]
-  },
-  {
    "name": "모델 Y",
    "count": 5,
    "prev": 1,
@@ -77,6 +59,14 @@
     "판매 1위",
     "리콜"
    ]
+  },
+  {
+   "name": "그랜저",
+   "count": 5,
+   "prev": 0,
+   "rise": 10,
+   "moto": false,
+   "why": []
   },
   {
    "name": "GV90",
@@ -93,6 +83,16 @@
    "rise": 4,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "쏘렌토",
+   "count": 3,
+   "prev": 0,
+   "rise": 12,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
   }
  ],
  "calendar": [
@@ -102,14 +102,6 @@
    "date": "2026-12-01",
    "title": "카빌리지, BMW X5 풀체인지 사전계약 특판 기획전 진행",
    "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57024",
-   "moto": false
-  },
-  {
-   "name": "GV80",
-   "status": "out",
-   "date": "2026-11-27",
-   "title": "제네시스 최초의 '하이브리드 GV80', 출시 첫 달 가솔린 추월... 고급차...",
-   "link": "https://www.insight.co.kr/news/583902",
    "moto": false
   },
   {
@@ -134,6 +126,14 @@
    "date": "2026-12-02",
    "title": "\"287마력 V6 품었다\"... 현대 차, 美서 ' '팰리세이드 블랙 잉크' 출시",
    "link": "https://www.gpkorea.com/news/articleView.html?idxno=149252",
+   "moto": false
+  },
+  {
+   "name": "GV80",
+   "status": "out",
+   "date": "2026-12-03",
+   "title": "유진투자증권 \"현대차, GV80 HEV 글로벌 출시 전까진 실적 저조\"",
+   "link": "http://www.breaknews.com/1256363",
    "moto": false
   },
   {

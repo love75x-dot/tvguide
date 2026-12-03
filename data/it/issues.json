@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:33:48.826961+09:00",
+ "updated": "2026-12-03T22:08:48.967299+09:00",
  "all": [
   {
    "name": "게임",
@@ -42,6 +42,12 @@
    "count": 24,
    "items": [
     {
+     "title": "[분석] 스팀 신작 83%가 동접 10명 못 넘겼다, '발견성' 위기",
+     "link": "https://www.inven.co.kr/webzine/news/?news=324184",
+     "t": "2026-12-03T21:45:00+09:00",
+     "by": "inven.co.kr"
+    },
+    {
      "title": "펄어비스 \"'도깨비' 외 신작 3~4종 준비 중\"",
      "link": "https://www.news1.kr/it-science/game-review/6375645",
      "t": "2026-12-03T20:00:00+09:00",
@@ -64,36 +70,24 @@
      "link": "https://www.techm.kr/news/articleView.html?idxno=158053",
      "t": "2026-12-03T19:30:00+09:00",
      "by": "techm.kr"
-    },
-    {
-     "title": "컴투스홀딩스, '놈' IP 신작 3종 공개…스팀 통해 글로벌 시장 공략",
-     "link": "https://www.sportschosun.com/entertainment/2026-12-03/202612030100025530001609",
-     "t": "2026-12-03T19:28:00+09:00",
-     "by": "sportschosun.com"
     }
    ]
   },
   {
-   "name": "유출",
-   "count": 20,
+   "name": "개인정보 유출",
+   "count": 11,
    "items": [
+    {
+     "title": "서울시의회 주무열 의원, 서울시가 시민 개인정보 유출 사고에 대비한 ...",
+     "link": "https://www.cnbizm.com/news/articleView.html?idxno=323730",
+     "t": "2026-12-03T22:06:00+09:00",
+     "by": "cnbizm.com"
+    },
     {
      "title": "[단독] 기업용 상담 솔루션 업체 스펙트라 해킹 …고객 개인정보 유출 가...",
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=209942",
      "t": "2026-12-03T21:30:00+09:00",
      "by": "dailysecu.com"
-    },
-    {
-     "title": "국제 보안인증 받은 옵스나우, 석 달 만에 해킹 …클라우드 정보 유출",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68915",
-     "t": "2026-12-03T19:14:00+09:00",
-     "by": "newsroad.co.kr"
-    },
-    {
-     "title": "중기부, '모두의 창업' 정보 유출 업체 사업 선정 취소…1년간 참여 제한",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207233",
-     "t": "2026-12-03T18:56:00+09:00",
-     "by": "livebiz.today"
     },
     {
      "title": "엔씨다이노스 홈페이지 해킹 …회원 개인정보 유출",
@@ -106,6 +100,12 @@
      "link": "https://www.news1.kr/industry/sb-founded/6375581",
      "t": "2026-12-03T18:13:00+09:00",
      "by": "news1.kr"
+    },
+    {
+     "title": "서울시, 개인정보 유출 배상보험·예산 없어…주무열 시의원 \"사후 구제...",
+     "link": "https://www.onews.tv/news/articleView.html?idxno=293167",
+     "t": "2026-12-03T18:06:00+09:00",
+     "by": "onews.tv"
     }
    ]
   },
@@ -147,8 +147,14 @@
   },
   {
    "name": "해킹",
-   "count": 16,
+   "count": 17,
    "items": [
+    {
+     "title": "삼성화재, 위탁사 해킹 으로 고객 휴대전화번호 18건 유출 확인",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=154056",
+     "t": "2026-12-03T21:46:00+09:00",
+     "by": "bizwnews.com"
+    },
     {
      "title": "[단독] 기업용 상담 솔루션 업체 스펙트라 해킹 …고객 개인정보 유출 가...",
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=209942",
@@ -172,12 +178,6 @@
      "link": "https://www.nocutnews.co.kr/news/6616874?utm_source=naver&utm_medium=article&utm_campaign=20261203182752",
      "t": "2026-12-03T18:28:00+09:00",
      "by": "nocutnews.co.kr"
-    },
-    {
-     "title": "엔씨다이노스 홈페이지 해킹 …회원 개인정보 유출",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=219422",
-     "t": "2026-12-03T18:18:00+09:00",
-     "by": "srtimes.kr"
     }
    ]
   },
@@ -185,6 +185,18 @@
    "name": "보안",
    "count": 15,
    "items": [
+    {
+     "title": "암호화폐 폭락 부른 '정체불명의 보안 위협'…비탈릭 부테린 작심 비판...",
+     "link": "http://coinreaders.com/275566",
+     "t": "2026-12-03T22:06:00+09:00",
+     "by": "coinreaders.com"
+    },
+    {
+     "title": "\"AI, 코인 암호체계 보안 위협\"우려에…비트코인 '11% 급락'",
+     "link": "https://www.mt.co.kr/stock/2026/12/03/2026120321195782120",
+     "t": "2026-12-03T21:43:00+09:00",
+     "by": "mt.co.kr"
+    },
     {
      "title": "“기존 암호 더 이상 안전하지 않다”…빅테크 8곳, 보안 체계 개편 촉구",
      "link": "https://www.mk.co.kr/article/12225607",
@@ -202,18 +214,6 @@
      "link": "https://www.newsis.com/view/NISX20261203_0003895146",
      "t": "2026-12-03T20:41:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "비트코인 11% 급락해 5만3000달러선…AI 암호화 보안 위협 우려",
-     "link": "https://www.news1.kr/world/international-economy/6375658",
-     "t": "2026-12-03T20:29:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "비트코인 7% 급락, 5만5천달러대로… 보안 불안에 최고가 대비 '반토막'",
-     "link": "https://www.imaeil.com/page/view/2026120319400084689",
-     "t": "2026-12-03T19:54:00+09:00",
-     "by": "imaeil.com"
     }
    ]
   }

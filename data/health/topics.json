@@ -1,16 +1,28 @@
 {
- "updated": "2026-12-03T16:08:49.085790+09:00",
+ "updated": "2026-12-03T17:08:34.558169+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 39,
+   "count": 41,
    "angles": [
     "에 좋은",
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "내년 12~26세 여성 HPV 무료 접종…75세 이상 독감 백신도 강화",
+     "link": "https://www.joongang.co.kr/article/25484393",
+     "t": "2026-12-03T17:06:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "독감 환자 3주 연속 증가…유행 확산 속 예방접종 서둘러야",
+     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=36698",
+     "t": "2026-12-03T16:12:00+09:00",
+     "by": "biotimes.co.kr"
+    },
     {
      "title": "내년부터 12~26세 여성 HPV 백신 무료 접종…독감 예방 접종 대상도 확대",
      "link": "https://www.slist.kr/news/articleView.html?idxno=786926",
@@ -28,18 +40,6 @@
      "link": "https://www.hankookilbo.com/news/article/A2026120314410003712?did=NA",
      "t": "2026-12-03T15:38:00+09:00",
      "by": "hankookilbo.com"
-    },
-    {
-     "title": "'자신은 물론 가족·이웃 건강도 지켜 주길'… 충북 제천시보건소, 독감 ...",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115279",
-     "t": "2026-12-03T14:06:00+09:00",
-     "by": "ccdn.co.kr"
-    },
-    {
-     "title": "美 독감 이어 코로나19 확산… 새 변이 'PJ.2.1' 부상",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454404",
-     "t": "2026-12-03T13:46:00+09:00",
-     "by": "newscj.com"
     }
    ]
   },
@@ -87,13 +87,19 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 17,
+   "count": 18,
    "angles": [
     "부작용",
     "에 좋은",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "\"병원에선 정상인데 집에선 고혈압?\"…'가면고혈압'vs'백의고혈압', 구별...",
+     "link": "https://www.sportschosun.com/life/2026-12-03/202612030100024030001517",
+     "t": "2026-12-03T16:36:00+09:00",
+     "by": "sportschosun.com"
+    },
     {
      "title": "잇몸병, 고혈압 위험과도 연관…올바른 양치와 정기검진 중요",
      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141376",
@@ -117,12 +123,47 @@
      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499957",
      "t": "2026-12-02T18:19:00+09:00",
      "by": "enewstoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "NMN",
+   "kind": "영양제",
+   "count": 15,
+   "angles": [
+    "효능",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "‘노화 방지’ 내세운 NMN 식품…항노화 효과 검증 안 됐다",
+     "link": "https://www.ibabynews.com/news/articleView.html?idxno=157583",
+     "t": "2026-12-03T16:56:00+09:00",
+     "by": "ibabynews.com"
     },
     {
-     "title": "임신 중 고혈압 위험한 이유…\"이후 주요 심혈관 사건 위험 2배\"",
-     "link": "https://www.hankyung.com/article/2026120254097",
-     "t": "2026-12-02T17:55:00+09:00",
-     "by": "hankyung.com"
+     "title": "‘항노화’ 내세운 NMN 식품 80% 부당광고...일부 제품 성분 불검출",
+     "link": "https://idsn.co.kr/news/view/1065598122334012",
+     "t": "2026-12-03T16:30:00+09:00",
+     "by": "idsn.co.kr"
+    },
+    {
+     "title": "“먹으면 젊어져” 연예인 영양제로 뜬 NMN, 함량 0㎎도… 효능 도 ‘글쎄...",
+     "link": "https://biz.heraldcorp.com/article/10958295?ref=naver",
+     "t": "2026-12-03T14:56:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "NMN 식품 '항노화' 부당광고 무더기 적발",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612031442507859",
+     "t": "2026-12-03T14:42:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "항노화 표방 NMN 식품, 실제 효능 근거 없고 함량도 미달",
+     "link": "https://www.intn.co.kr/news/articleView.html?idxno=3000714",
+     "t": "2026-12-03T14:34:00+09:00",
+     "by": "intn.co.kr"
     }
    ]
   },
@@ -168,43 +209,40 @@
    ]
   },
   {
-   "name": "NMN",
-   "kind": "영양제",
-   "count": 13,
-   "angles": [
-    "효능",
-    "먹는 법"
-   ],
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 14,
+   "angles": [],
    "items": [
     {
-     "title": "“먹으면 젊어져” 연예인 영양제로 뜬 NMN, 함량 0㎎도… 효능 도 ‘글쎄...",
-     "link": "https://biz.heraldcorp.com/article/10958295?ref=naver",
-     "t": "2026-12-03T14:56:00+09:00",
-     "by": "biz.heraldcorp.com"
+     "title": "국립부경대 뉴트라잇, 수면 기능 성원료로 발명특허대전 금상 수상",
+     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1026561",
+     "t": "2026-12-03T16:56:00+09:00",
+     "by": "cnbnews.com"
     },
     {
-     "title": "NMN 식품 '항노화' 부당광고 무더기 적발",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612031442507859",
-     "t": "2026-12-03T14:42:00+09:00",
-     "by": "ytn.co.kr"
+     "title": "에이슬립, 현대백화점과 슬립테크 편집숍 개최…8개 브랜드 수면 제품 ...",
+     "link": "https://www.itbiznews.com/news/articleView.html?idxno=233606",
+     "t": "2026-12-03T16:44:00+09:00",
+     "by": "itbiznews.com"
     },
     {
-     "title": "항노화 표방 NMN 식품, 실제 효능 근거 없고 함량도 미달",
-     "link": "https://www.intn.co.kr/news/articleView.html?idxno=3000714",
-     "t": "2026-12-03T14:34:00+09:00",
-     "by": "intn.co.kr"
+     "title": "에이슬립, 현대백화점과 슬립테크 편집숍 운영…AI 기반 수면 관리 제품...",
+     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=36699",
+     "t": "2026-12-03T16:28:00+09:00",
+     "by": "biotimes.co.kr"
     },
     {
-     "title": "저속노화 열풍에 NMN 식품 불티…함량 미달·허위광고 무더기 적발",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230712",
-     "t": "2026-12-03T14:08:00+09:00",
-     "by": "youthdaily.co.kr"
+     "title": "에이슬립·현대백화점, 수면 측정·상담 결합한 체험형 편집숍 운영",
+     "link": "https://magazine.hankyung.com/money/article/202612037774c",
+     "t": "2026-12-03T16:08:00+09:00",
+     "by": "magazine.hankyung.com"
     },
     {
-     "title": "'NMN 항노화' 표시 기승…80%가 부당광고",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55494",
-     "t": "2026-12-03T13:26:00+09:00",
-     "by": "koreareport.co.kr"
+     "title": "에이슬립, 슬립테크 편집숍 개최…수면 측정·제품 체험 한곳에서",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629321",
+     "t": "2026-12-03T15:56:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -290,44 +328,6 @@
    ]
   },
   {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 11,
-   "angles": [],
-   "items": [
-    {
-     "title": "에이슬립·현대백화점, 수면 측정·상담 결합한 체험형 편집숍 운영",
-     "link": "https://magazine.hankyung.com/money/article/202612037774c",
-     "t": "2026-12-03T16:08:00+09:00",
-     "by": "magazine.hankyung.com"
-    },
-    {
-     "title": "에이슬립, 슬립테크 편집숍 개최…수면 측정·제품 체험 한곳에서",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629321",
-     "t": "2026-12-03T15:56:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "수면 기능 성원료, 미국시장 뚫었다… 국립부경대 교원창업기업, 대한민...",
-     "link": "https://view.asiae.co.kr/article/2026120315010293147",
-     "t": "2026-12-03T15:01:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "에이슬립, 현대百 무역센터점에 슬립테크 편집숍 연다…수면 맞춤형 제...",
-     "link": "https://www.public25.com/news/articleView.html?idxno=59605",
-     "t": "2026-12-03T11:00:00+09:00",
-     "by": "public25.com"
-    },
-    {
-     "title": "에이슬립, 현대백화점에 수면 AI 기반 편집숍 운영…측정부터 상담·제...",
-     "link": "https://www.venturesquare.net/1133713/",
-     "t": "2026-12-03T10:45:00+09:00",
-     "by": "venturesquare.net"
-    }
-   ]
-  },
-  {
    "name": "유방암",
    "kind": "질환·증상",
    "count": 11,
@@ -365,6 +365,88 @@
      "link": "https://www.rapportian.com/news/articleView.html?idxno=243155",
      "t": "2026-12-02T09:40:00+09:00",
      "by": "rapportian.com"
+    }
+   ]
+  },
+  {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 9,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "'ERIS2', 유전자 변이가 단백질에 미치는 영향 어디까지 예측하나",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629301",
+     "t": "2026-12-03T17:04:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "노쇠, 잘 먹는 걸로 극복?…탄수화물·단백질·지방 비율 어긋나면 위험...",
+     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60256",
+     "t": "2026-12-03T12:06:00+09:00",
+     "by": "koreahealthlog.com"
+    },
+    {
+     "title": "“콩팥 건강, 단백질 종류가 관건?”…24만 명 분석서 주목받은 ‘식물...",
+     "link": "https://kormedi.com/?p=2917080",
+     "t": "2026-12-03T12:04:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "세포 에너지 조절 단백질 'AMPK', 중증 독감 으로 인한 심장 손상 억제",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628825",
+     "t": "2026-12-02T18:26:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "포스텍, 혈액 채취 없이 조직 속 단백질 분석한다…'인공 땀샘관' 기술...",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=97260",
+     "t": "2026-12-02T15:14:00+09:00",
+     "by": "eroun.net"
+    }
+   ]
+  },
+  {
+   "name": "비염",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "부작용",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "자생한방병원 “일반·전자담배 ‘이중흡연’ 시 알레르기 비염 위험 최...",
+     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=203983",
+     "t": "2026-12-03T16:14:00+09:00",
+     "by": "thevaluenews.co.kr"
+    },
+    {
+     "title": "겨울철 알레르기 비염…담배·전자담배 '이중흡연' 시 발병 위험 최대 ...",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68893",
+     "t": "2026-12-03T14:16:00+09:00",
+     "by": "newsroad.co.kr"
+    },
+    {
+     "title": "“감기인 줄 알았는데”… 겨울철 약 2배 폭증하는 비염, 흡연자라면 ‘...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/03/20261203500128?wlog_tag3=naver",
+     "t": "2026-12-03T13:55:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "겨울철 심해지는 비염…흡연 시 진단 가능성 ↑[e 건강 ~쏙]",
+     "link": "https://www.etoday.co.kr/news/view/2656269",
+     "t": "2026-12-03T10:10:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "[ 건강 칼럼] 비염에 \"한약과 양약 병행하면 단독보다 치료 유효율 높아\"",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01446486645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-03T06:32:00+09:00",
+     "by": "edaily.co.kr"
     }
    ]
   },
@@ -410,88 +492,6 @@
    ]
   },
   {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 8,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "노쇠, 잘 먹는 걸로 극복?…탄수화물·단백질·지방 비율 어긋나면 위험...",
-     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60256",
-     "t": "2026-12-03T12:06:00+09:00",
-     "by": "koreahealthlog.com"
-    },
-    {
-     "title": "“콩팥 건강, 단백질 종류가 관건?”…24만 명 분석서 주목받은 ‘식물...",
-     "link": "https://kormedi.com/?p=2917080",
-     "t": "2026-12-03T12:04:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "세포 에너지 조절 단백질 'AMPK', 중증 독감 으로 인한 심장 손상 억제",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628825",
-     "t": "2026-12-02T18:26:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "포스텍, 혈액 채취 없이 조직 속 단백질 분석한다…'인공 땀샘관' 기술...",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=97260",
-     "t": "2026-12-02T15:14:00+09:00",
-     "by": "eroun.net"
-    },
-    {
-     "title": "신경세포 주변에서 분비되는 단백질이 통증 억제…비마약성 진통제 개발...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628963",
-     "t": "2026-12-02T14:02:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "비염",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "효능",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "겨울철 알레르기 비염…담배·전자담배 '이중흡연' 시 발병 위험 최대 ...",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68893",
-     "t": "2026-12-03T14:16:00+09:00",
-     "by": "newsroad.co.kr"
-    },
-    {
-     "title": "“감기인 줄 알았는데”… 겨울철 약 2배 폭증하는 비염, 흡연자라면 ‘...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/03/20261203500128?wlog_tag3=naver",
-     "t": "2026-12-03T13:55:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "겨울철 심해지는 비염…흡연 시 진단 가능성 ↑[e 건강 ~쏙]",
-     "link": "https://www.etoday.co.kr/news/view/2656269",
-     "t": "2026-12-03T10:10:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "[ 건강 칼럼] 비염에 \"한약과 양약 병행하면 단독보다 치료 유효율 높아\"",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01446486645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-03T06:32:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "코막힘·비염에 효과 있다는 화장품… 식약처, 온라인 부당광고 127건 적...",
-     "link": "http://www.kdfnews.com/news/articleView.html?idxno=191678",
-     "t": "2026-12-01T17:52:00+09:00",
-     "by": "kdfnews.com"
-    }
-   ]
-  },
-  {
    "name": "유산균",
    "kind": "영양제",
    "count": 8,
@@ -532,10 +532,9 @@
   {
    "name": "폐렴",
    "kind": "질환·증상",
-   "count": 8,
+   "count": 7,
    "angles": [
-    "부작용",
-    "에 좋은"
+    "부작용"
    ],
    "items": [
     {
@@ -567,47 +566,6 @@
      "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050395.html",
      "t": "2026-11-30T20:46:00+09:00",
      "by": "biz.newdaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "뇌졸중 후 치매 발생률 21.5% 감소…첫해 위험은 여전히 2배 넘어",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629156",
-     "t": "2026-12-03T13:36:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "나이 들어도 건강한 뇌, 치매를 늦추는 생활 습관",
-     "link": "http://www.incheonin.com/news/articleView.html?idxno=122770",
-     "t": "2026-12-03T10:56:00+09:00",
-     "by": "incheonin.com"
-    },
-    {
-     "title": "“뇌에 치명적”… 치매 위험 높이는 ‘최악의 음식’ 4가지",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/02/2026120202022.html",
-     "t": "2026-12-03T02:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "매일 조금이라도 운동하면 치매 줄어… 운동은 뇌 건강 을 위한 적립식 ...",
-     "link": "https://www.chosun.com/medical/2026/12/03/5SO4ZSWK4FEANNSC252PB2FXWE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-03T00:40:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "치매 고위험 유전자 콕집어 맞춤처방",
-     "link": "https://www.mk.co.kr/article/12222884",
-     "t": "2026-12-01T16:04:00+09:00",
-     "by": "mk.co.kr"
     }
    ]
   },
@@ -649,6 +607,47 @@
      "link": "https://www.pennmike.com/news/articleView.html?idxno=133224",
      "t": "2026-12-01T12:44:00+09:00",
      "by": "pennmike.com"
+    }
+   ]
+  },
+  {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "뇌졸중 후 치매 발생률 21.5% 감소…첫해 위험은 여전히 2배 넘어",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629156",
+     "t": "2026-12-03T13:36:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "나이 들어도 건강한 뇌, 치매를 늦추는 생활 습관",
+     "link": "http://www.incheonin.com/news/articleView.html?idxno=122770",
+     "t": "2026-12-03T10:56:00+09:00",
+     "by": "incheonin.com"
+    },
+    {
+     "title": "“뇌에 치명적”… 치매 위험 높이는 ‘최악의 음식’ 4가지",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/02/2026120202022.html",
+     "t": "2026-12-03T02:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "매일 조금이라도 운동하면 치매 줄어… 운동은 뇌 건강 을 위한 적립식 ...",
+     "link": "https://www.chosun.com/medical/2026/12/03/5SO4ZSWK4FEANNSC252PB2FXWE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-03T00:40:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "치매 고위험 유전자 콕집어 맞춤처방",
+     "link": "https://www.mk.co.kr/article/12222884",
+     "t": "2026-12-01T16:04:00+09:00",
+     "by": "mk.co.kr"
     }
    ]
   },
@@ -935,6 +934,34 @@
    ]
   },
   {
+   "name": "코로나",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "임신부 코로나19 입원 위험 약 4배…출산 뒤에도 피로·집중력 저하",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629298",
+     "t": "2026-12-03T17:08:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "美 독감 이어 코로나19 확산… 새 변이 'PJ.2.1' 부상",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454404",
+     "t": "2026-12-03T13:46:00+09:00",
+     "by": "newscj.com"
+    },
+    {
+     "title": "독감 에 코로나19까지?⋯“18세 미만, 동시 감염 가능성 약 2배”",
+     "link": "https://kormedi.com/?p=2916028",
+     "t": "2026-12-01T11:10:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "콜라겐",
    "kind": "영양제",
    "count": 3,
@@ -1028,28 +1055,6 @@
      "link": "https://www.widedaily.com/news/articleView.html?idxno=305140",
      "t": "2026-12-01T09:56:00+09:00",
      "by": "widedaily.com"
-    }
-   ]
-  },
-  {
-   "name": "마그네슘",
-   "kind": "영양제",
-   "count": 2,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "정관장, 어린이 건강기능식품 에 칼슘·마그네슘 추가",
-     "link": "https://www.datasom.co.kr/news/articleView.html?idxno=211073",
-     "t": "2026-12-01T12:56:00+09:00",
-     "by": "datasom.co.kr"
-    },
-    {
-     "title": "물 없이 하루 한 포로 칼슘·마그네슘 섭취... 정관장, 어린이용 '아이칼...",
-     "link": "https://www.insight.co.kr/news/584291",
-     "t": "2026-12-01T11:16:00+09:00",
-     "by": "insight.co.kr"
     }
    ]
   }

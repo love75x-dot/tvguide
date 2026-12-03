@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-03T16:08:49.085790+09:00",
+ "updated": "2026-12-03T17:08:34.558169+09:00",
  "hot": [
   {
    "name": "X5",
-   "count": 27,
-   "prev": 0,
+   "count": 28,
+   "prev": 1,
    "rise": 7,
    "moto": false,
    "why": [
@@ -14,7 +14,7 @@
   },
   {
    "name": "GV90",
-   "count": 15,
+   "count": 18,
    "prev": 0,
    "rise": -31,
    "moto": false,
@@ -24,11 +24,22 @@
   },
   {
    "name": "싼타페",
-   "count": 14,
-   "prev": 0,
+   "count": 12,
+   "prev": 1,
    "rise": 33,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "아반떼",
+   "count": 8,
+   "prev": 2,
+   "rise": -2,
+   "moto": false,
+   "why": [
+    "가격 인하",
+    "판매 1위"
+   ]
   },
   {
    "name": "투싼",
@@ -43,22 +54,10 @@
   {
    "name": "모델 Y",
    "count": 6,
-   "prev": 1,
+   "prev": 2,
    "rise": 3,
    "moto": false,
    "why": [
-    "판매 1위",
-    "리콜"
-   ]
-  },
-  {
-   "name": "아반떼",
-   "count": 6,
-   "prev": 2,
-   "rise": -2,
-   "moto": false,
-   "why": [
-    "가격 인하",
     "판매 1위"
    ]
   },
@@ -72,7 +71,7 @@
   },
   {
    "name": "아이오닉 5",
-   "count": 3,
+   "count": 4,
    "prev": 1,
    "rise": 5,
    "moto": false,
@@ -107,6 +106,14 @@
    "moto": false
   },
   {
+   "name": "GV80",
+   "status": "out",
+   "date": "2026-11-27",
+   "title": "제네시스 최초의 '하이브리드 GV80', 출시 첫 달 가솔린 추월... 고급차...",
+   "link": "https://www.insight.co.kr/news/583902",
+   "moto": false
+  },
+  {
    "name": "할리데이비슨",
    "status": "out",
    "date": "2026-11-28",
@@ -128,14 +135,6 @@
    "date": "2026-12-02",
    "title": "\"287마력 V6 품었다\"... 현대 차, 美서 ' '팰리세이드 블랙 잉크' 출시",
    "link": "https://www.gpkorea.com/news/articleView.html?idxno=149252",
-   "moto": false
-  },
-  {
-   "name": "GV80",
-   "status": "out",
-   "date": "2026-12-03",
-   "title": "유진투자증권 \"현대차, GV80 HEV 글로벌 출시 전까진 실적 저조\"",
-   "link": "http://www.breaknews.com/1256363",
    "moto": false
   },
   {

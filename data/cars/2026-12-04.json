@@ -1,7 +1,404 @@
 {
  "date": "2026-12-04",
- "updated": "2026-12-04T06:08:38.442069+09:00",
+ "updated": "2026-12-04T07:08:43.273737+09:00",
  "articles": [
+  {
+   "title": "“토큰 아닌 업무를 생각해야”…AI 모델 경쟁 공식이 바뀐다 [AWS 리인...",
+   "link": "https://www.sedaily.com/article/20122621?ref=naver",
+   "t": "2026-12-04T07:09:00+09:00",
+   "by": "sedaily.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "더 똑똑한 AI보다 돈 버는 AI…산업 경쟁의 기준 바뀐다[핫쿨기술]",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01666246645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "t": "2026-12-04T07:08:00+09:00",
+   "by": "edaily.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "웨이모 로보택시에 계란 30건 투척 의심…덴버 검찰은 차량 손상 없어 ...",
+   "link": "https://www.wikitree.co.kr/articles/1180272",
+   "t": "2026-12-04T07:08:00+09:00",
+   "by": "wikitree.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "동원그룹, 동원F&B 수장에 정문목…해외 성장·수익성 개선 겨냥",
+   "link": "https://sateconomy.co.kr/news/view/1065590812586399",
+   "t": "2026-12-04T07:06:00+09:00",
+   "by": "sateconomy.co.kr",
+   "tags": [
+    "현대"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "\"국내 전기차 생산세액공제, 국민 세금으로 시간 벌어줘\"",
+   "link": "http://www.joseilbo.com/news/news_read.php?uid=581074&class=32&grp=",
+   "t": "2026-12-04T07:02:00+09:00",
+   "by": "joseilbo.com",
+   "tags": [
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[더벨][신생 CVC 톺아보기/두산] 네오플럭스 매각 3년 만에 벤처투자 DN...",
+   "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612021000166760106450",
+   "t": "2026-12-04T07:02:00+09:00",
+   "by": "thebell.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[서병수의 글로벌투자] AI 개발자들이 속도 조절 요구하는 이유",
+   "link": "https://theviewers.co.kr/View.aspx?No=4338281",
+   "t": "2026-12-04T07:02:00+09:00",
+   "by": "theviewers.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "기름때 묻은 車공장은 옛말…GV90 제조 현장 '대변신' [현장+]",
+   "link": "https://www.hankyung.com/article/202612037489g",
+   "t": "2026-12-04T07:01:00+09:00",
+   "by": "hankyung.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [
+    "GV90"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[Who Is ?] 박진수 제이에스링크 대표이사",
+   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=452062",
+   "t": "2026-12-04T07:00:00+09:00",
+   "by": "businesspost.co.kr",
+   "tags": [
+    "기아",
+    "수입차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[GAM] 테슬라 가 앞당긴 '휴머노이드 로봇 전쟁'② 中 완성차 업체 본격 참...",
+   "link": "https://www.newspim.com/news/view/20261203001176",
+   "t": "2026-12-04T07:00:00+09:00",
+   "by": "newspim.com",
+   "tags": [
+    "수입차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "'톱3' 역사 시작된 울산서...\"새로운 미래\" 현대차, 전기차 시대 연다",
+   "link": "https://www.mt.co.kr/industry/2026/12/04/2026120316582865691",
+   "t": "2026-12-04T07:00:00+09:00",
+   "by": "mt.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "수출만으론 통상 압박 못 넘는다…투자·협력으로 전략 전환 필요성↑",
+   "link": "https://www.newsis.com/view/NISX20261130_0003888284",
+   "t": "2026-12-04T07:00:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차, 30년 만의 국내 신공장 '울산EV공장' 가동…미래 모빌리티 마더...",
+   "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68921",
+   "t": "2026-12-04T07:00:00+09:00",
+   "by": "newsroad.co.kr",
+   "tags": [
+    "리콜·결함"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "삼성은 1위 지켰지만 KT·현대차 하락…대기업 브랜드 빅데이터 20% 감소",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511033",
+   "t": "2026-12-04T06:58:00+09:00",
+   "by": "pinpointnews.co.kr",
+   "tags": [
+    "업계 이슈",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [
+    "판매 1위"
+   ],
+   "moto": false
+  },
+  {
+   "title": "테슬라·스페이스X 합병 막바지 협상…교환 비율과 국가안보 규제가 변...",
+   "link": "https://www.ddaily.co.kr/page/view/2026120406543545514",
+   "t": "2026-12-04T06:55:00+09:00",
+   "by": "ddaily.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "이재용 12월 CEO 브랜드평판 1위…신창재 317% 급등, 구광모 3위",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511032",
+   "t": "2026-12-04T06:54:00+09:00",
+   "by": "pinpointnews.co.kr",
+   "tags": [
+    "현대",
+    "업계 이슈",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [
+    "판매 1위"
+   ],
+   "moto": false
+  },
+  {
+   "title": "\"테슬라-스페이스X, 성탄절 전 초대형 합병 발표 목표\"",
+   "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447993",
+   "t": "2026-12-04T06:50:00+09:00",
+   "by": "einfomax.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[MUST KNOW5]비트코인, 13% 급락하며 2년래 최저…빅테크, NSA 경고에 동...",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01613766645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "t": "2026-12-04T06:50:00+09:00",
+   "by": "edaily.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "‘뒤태 폭망’ 싼타페, 못생겨서 못사겠다?…확 바뀐 신형 “이래도 욕...",
+   "link": "https://www.mk.co.kr/article/12225516",
+   "t": "2026-12-04T06:46:00+09:00",
+   "by": "mk.co.kr",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "수입차",
+    "전기차"
+   ],
+   "cars": [
+    "싼타페"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "보라, 2종 소형 따자마자 2250만원 바이크 눈독...\"차 팔아도 못 사지만...",
+   "link": "https://www.sportschosun.com/entertainment/2026-12-04/202612040100027050001712",
+   "t": "2026-12-04T06:46:00+09:00",
+   "by": "sportschosun.com",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "[825조 내년 예산 대해부] ④ 산업부 역대 최대 규모ㆍ최고 증가율 동시...",
+   "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031648177730919",
+   "t": "2026-12-04T06:42:00+09:00",
+   "by": "dnews.co.kr",
+   "tags": [
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "기후부 예산 25조2천억원, 전력·용수 공급 집중",
+   "link": "https://www.labortoday.co.kr/news/articleView.html?idxno=238076",
+   "t": "2026-12-04T06:34:00+09:00",
+   "by": "labortoday.co.kr",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[비만약 광풍의 그늘]②시신경·췌장 손상 우려도…감량 효과에 가려진...",
+   "link": "https://view.asiae.co.kr/article/2026113015541150684",
+   "t": "2026-12-04T06:31:00+09:00",
+   "by": "view.asiae.co.kr",
+   "tags": [
+    "기아"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차, 울산 EV 공장 준공…차세대 전동화 심장으로 키운다 [biz-플러스...",
+   "link": "https://www.sedaily.com/article/20122564?ref=naver",
+   "t": "2026-12-04T06:31:00+09:00",
+   "by": "sedaily.com",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[외신 헤드라인] 엘리자베스 워런, 분할론 제기…반독점법도 적용해야",
+   "link": "https://biz.sbs.co.kr/article_hub/20000350763?division=NAVER",
+   "t": "2026-12-04T06:26:00+09:00",
+   "by": "biz.sbs.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "\"테슬라·스페이스X,성탄절 전 합병 발표 추진…협상 속도\"",
+   "link": "https://www.news1.kr/world/international-economy/6375729",
+   "t": "2026-12-04T06:26:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "신차 ·수출 쌍끌이로 11월 인도량 38.5% 늘린 중국 신흥 전기차의 시장 ...",
+   "link": "https://www.g-enews.com/view.php?ud=2026120406143272682bd56fbc3c_1",
+   "t": "2026-12-04T06:24:00+09:00",
+   "by": "g-enews.com",
+   "tags": [
+    "신차",
+    "전기차",
+    "업계 이슈",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[단독] 현대 차 인도 진출 30년 만에 누적 판매 1000만대 돌파",
+   "link": "https://thetracker.co.kr/View.aspx?No=4342927",
+   "t": "2026-12-04T06:23:00+09:00",
+   "by": "thetracker.co.kr",
+   "tags": [
+    "현대"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "내수 위축 뚫은 HEV 24%↑… 현대차 ·기아, 고부가로 반전",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890030",
+   "t": "2026-12-04T06:10:00+09:00",
+   "by": "hansbiz.co.kr",
+   "tags": [
+    "현대",
+    "기아",
+    "제네시스",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[현대차그룹 10대 뉴스] 현대차 부진 기아 약진 ...아틀라스 로봇 공개·...",
+   "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769694",
+   "t": "2026-12-04T06:10:00+09:00",
+   "by": "consumernews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "'삼성후자'라 놀림받던 삼성전기의 괄목상대…장덕현 대표 취임 후 삼성...",
+   "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769679",
+   "t": "2026-12-04T06:10:00+09:00",
+   "by": "consumernews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
   {
    "title": "BYD 회장, 헝가리 총리와 회동… ‘前 외무장관 영입 갈등’ 딛고 관계...",
    "link": "https://www.g-enews.com/view.php?ud=2026120318293647000c8c1c064d_1",
@@ -32,8 +429,8 @@
    "t": "2026-12-04T06:03:00+09:00",
    "by": "segye.com",
    "tags": [
-    "업계 이슈",
-    "리콜·결함"
+    "리콜·결함",
+    "업계 이슈"
    ],
    "cars": [],
    "flags": [],
@@ -45,10 +442,10 @@
    "t": "2026-12-04T06:02:00+09:00",
    "by": "viva100.com",
    "tags": [
-    "신차",
     "수입차",
-    "전기차",
+    "신차",
     "업계 이슈",
+    "전기차",
     "판매·순위"
    ],
    "cars": [],
@@ -73,8 +470,8 @@
    "t": "2026-12-04T06:01:00+09:00",
    "by": "economist.co.kr",
    "tags": [
-    "전기차",
-    "업계 이슈"
+    "업계 이슈",
+    "전기차"
    ],
    "cars": [],
    "flags": [],
@@ -98,8 +495,8 @@
    "t": "2026-12-04T06:00:00+09:00",
    "by": "press9.kr",
    "tags": [
-    "현대",
-    "기아"
+    "기아",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -183,8 +580,8 @@
    "t": "2026-12-04T05:58:00+09:00",
    "by": "mk.co.kr",
    "tags": [
-    "현대",
-    "업계 이슈"
+    "업계 이슈",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -196,8 +593,8 @@
    "t": "2026-12-04T05:58:00+09:00",
    "by": "mk.co.kr",
    "tags": [
-    "업계 이슈",
     "리콜·결함",
+    "업계 이슈",
     "판매·순위"
    ],
    "cars": [
@@ -289,9 +686,9 @@
    "t": "2026-12-04T05:26:00+09:00",
    "by": "g-enews.com",
    "tags": [
-    "전기차",
+    "리콜·결함",
     "업계 이슈",
-    "리콜·결함"
+    "전기차"
    ],
    "cars": [],
    "flags": [],

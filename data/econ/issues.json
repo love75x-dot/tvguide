@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:08:30.590996+09:00",
+ "updated": "2026-12-03T20:20:03.855795+09:00",
  "all": [
   {
    "name": "경기남부광역철도",
@@ -40,8 +40,20 @@
   },
   {
    "name": "국비",
-   "count": 38,
+   "count": 39,
    "items": [
+    {
+     "title": "전남광주 통합 후 국비 증가…미래산업 날개 단다",
+     "link": "http://www.kwangju.co.kr/article.php?aid=1796296200806014277",
+     "t": "2026-12-03T20:16:00+09:00",
+     "by": "kwangju.co.kr"
+    },
+    {
+     "title": "[현장] 박완수 경남도지사, \"국비 앞자리 2년 연속 갈아 치웠다\"",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890249",
+     "t": "2026-12-03T20:16:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
     {
      "title": "TK, 내년도 국비 첫 24조원 시대…경북대 추가 선정도 사실상 확실시",
      "link": "https://www.imaeil.com/page/view/2026120315141583388",
@@ -59,18 +71,42 @@
      "link": "https://www.newsis.com/view/NISX20261203_0003895132",
      "t": "2026-12-03T19:50:00+09:00",
      "by": "newsis.com"
+    }
+   ]
+  },
+  {
+   "name": "신한은행장",
+   "count": 29,
+   "items": [
+    {
+     "title": "신한금융, 차기 신한은행장에 김정남 추천…정상혁은 신한투자증권으로",
+     "link": "https://sateconomy.co.kr/news/view/1065600652273458",
+     "t": "2026-12-03T20:16:00+09:00",
+     "by": "sateconomy.co.kr"
     },
     {
-     "title": "부울경 국비 26조 시대…첨단산업 육성 기반",
-     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261204.22001001279",
-     "t": "2026-12-03T19:49:00+09:00",
-     "by": "kookje.co.kr"
+     "title": "부행장 건너뛴 김정남, 신한은행장 발탁...정상혁은 증권행",
+     "link": "https://www.techm.kr/news/articleView.html?idxno=158054",
+     "t": "2026-12-03T20:08:00+09:00",
+     "by": "techm.kr"
     },
     {
-     "title": "이언주, 용인 반도체·로봇 실증에 국비 1천630억원 확보",
-     "link": "https://www.kyeonggi.com/article/20261203580557",
-     "t": "2026-12-03T19:45:00+09:00",
-     "by": "kyeonggi.com"
+     "title": "신임 신한은행장 후보 김정남···탁월한 성과 인정받아",
+     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1026588",
+     "t": "2026-12-03T19:46:00+09:00",
+     "by": "cnbnews.com"
+    },
+    {
+     "title": "신한은행장에 김정남 펀드 대표, 70년생 부행장도 CEO로···키워드는 '...",
+     "link": "https://www.fntimes.com/html/view.php?ud=2026120318391290805e6e69892f_18",
+     "t": "2026-12-03T19:38:00+09:00",
+     "by": "fntimes.com"
+    },
+    {
+     "title": "신한은행장에 김정남 신한펀드파트너스 사장…신한카드 박창훈 연임",
+     "link": "https://www.inthenews.co.kr/news/article.html?no=95456",
+     "t": "2026-12-03T19:16:00+09:00",
+     "by": "inthenews.co.kr"
     }
    ]
   },
@@ -91,16 +127,16 @@
      "by": "knnews.co.kr"
     },
     {
-     "title": "고흥군, 농어촌 기본소득 시범사업 선정…내년부터 1인당 월 15만원",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612031748008281b3d081a4a8_7",
-     "t": "2026-12-03T19:10:00+09:00",
-     "by": "thepowernews.co.kr"
-    },
-    {
      "title": "서천군, 농어촌 기본소득 시범사업 선정…군민 월 16만~17만 원 지급 추...",
      "link": "https://www.newstnt.com/news/articleView.html?idxno=732238",
      "t": "2026-12-03T19:10:00+09:00",
      "by": "newstnt.com"
+    },
+    {
+     "title": "고흥군, 농어촌 기본소득 시범사업 선정…내년부터 1인당 월 15만원",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202612031748008281b3d081a4a8_7",
+     "t": "2026-12-03T19:10:00+09:00",
+     "by": "thepowernews.co.kr"
     },
     {
      "title": "봉화군도 '농어촌 기본소득' 선정…내년 2월부터 20만원",
@@ -111,45 +147,21 @@
    ]
   },
   {
-   "name": "신한은행장",
-   "count": 27,
-   "items": [
-    {
-     "title": "신임 신한은행장 후보 김정남···탁월한 성과 인정받아",
-     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1026588",
-     "t": "2026-12-03T19:46:00+09:00",
-     "by": "cnbnews.com"
-    },
-    {
-     "title": "신한은행장에 김정남 펀드 대표, 70년생 부행장도 CEO로···키워드는 '...",
-     "link": "https://www.fntimes.com/html/view.php?ud=2026120318391290805e6e69892f_18",
-     "t": "2026-12-03T19:38:00+09:00",
-     "by": "fntimes.com"
-    },
-    {
-     "title": "신한은행장에 김정남 신한펀드파트너스 사장…신한카드 박창훈 연임",
-     "link": "https://www.inthenews.co.kr/news/article.html?no=95456",
-     "t": "2026-12-03T19:16:00+09:00",
-     "by": "inthenews.co.kr"
-    },
-    {
-     "title": "진옥동이 키운 김정남…신한은행장 파격 발탁",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026120318313563401",
-     "t": "2026-12-03T19:06:00+09:00",
-     "by": "newsway.co.kr"
-    },
-    {
-     "title": "차기 신한은행장에 김정남 신한펀드파트너스 사장...박창훈 신한카드 연...",
-     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=242919",
-     "t": "2026-12-03T19:02:00+09:00",
-     "by": "job-post.co.kr"
-    }
-   ]
-  },
-  {
    "name": "코스피",
-   "count": 18,
+   "count": 20,
    "items": [
+    {
+     "title": "코스피 , 6거래일 연속 상승...한 달 만에 5천5백 탈환",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612032017028507",
+     "t": "2026-12-03T20:17:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "‘반도체 달러’에 외국인들 코스피 귀환…달러 환율 1321원, 26개월 만에...",
+     "link": "https://www.khan.co.kr/article/202612032015005",
+     "t": "2026-12-03T20:15:00+09:00",
+     "by": "khan.co.kr"
+    },
     {
      "title": "코스피 등락에… 예금→펀드→예금 요동치는 ‘머니무브’",
      "link": "https://www.segye.com/newsView/20261203516861?OutUrl=naver",
@@ -163,29 +175,29 @@
      "by": "hankyung.com"
     },
     {
-     "title": "코스피 3.17% 상승해 5500선 회복",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=415723",
-     "t": "2026-12-03T19:24:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "코스피 5,518.27 마감…6거래일 연속 상승",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261203185149ui9",
-     "t": "2026-12-03T18:52:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "‘진짜 이게 맞아?’ 코스피 오르니 개미들, 이번엔 ‘곱버스’에 3000억...",
-     "link": "https://biz.heraldcorp.com/article/10958293?ref=naver",
-     "t": "2026-12-03T18:40:00+09:00",
-     "by": "biz.heraldcorp.com"
+     "title": "코스피 17% 뛰자 개미들 '두근'…증권가가 주목한 숫자 [분석+]",
+     "link": "https://www.hankyung.com/article/2026120378416",
+     "t": "2026-12-03T20:01:00+09:00",
+     "by": "hankyung.com"
     }
    ]
   },
   {
    "name": "시대",
-   "count": 18,
+   "count": 20,
    "items": [
+    {
+     "title": "정년 65세 시대 열린다…'저성과자 재고용·임금피크제' 노사 격돌",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123386",
+     "t": "2026-12-03T20:18:00+09:00",
+     "by": "4th.kr"
+    },
+    {
+     "title": "비트코인 급락 중 사토시 시대 지갑 3곳 포함 휴면 주소 4곳, 24분 새 깨...",
+     "link": "https://www.wikitree.co.kr/articles/1180221",
+     "t": "2026-12-03T20:10:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "TK, 내년도 국비 첫 24조원 시대…경북대 추가 선정도 사실상 확실시",
      "link": "https://www.imaeil.com/page/view/2026120315141583388",
@@ -203,25 +215,25 @@
      "link": "https://www.artinsight.co.kr/news/view.php?no=83590",
      "t": "2026-12-03T19:40:00+09:00",
      "by": "artinsight.co.kr"
-    },
-    {
-     "title": "사상 처음으로 대구 국비 10조·경북 13조 시대 열었다",
-     "link": "https://www.yeongnam.com/web/view.php?key=20261203029384612",
-     "t": "2026-12-03T19:36:00+09:00",
-     "by": "yeongnam.com"
-    },
-    {
-     "title": "전북 국가예산 11조원 시대 개막 '역대 최다'",
-     "link": "https://www.sidae.com/article/2026120316174040184",
-     "t": "2026-12-03T19:08:00+09:00",
-     "by": "sidae.com"
     }
    ]
   },
   {
    "name": "만에",
-   "count": 17,
+   "count": 18,
    "items": [
+    {
+     "title": "코스피 , 6거래일 연속 상승...한 달 만에 5천5백 탈환",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612032017028507",
+     "t": "2026-12-03T20:17:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "‘반도체 달러’에 외국인들 코스피 귀환…달러 환율 1321원, 26개월 만에...",
+     "link": "https://www.khan.co.kr/article/202612032015005",
+     "t": "2026-12-03T20:15:00+09:00",
+     "by": "khan.co.kr"
+    },
     {
      "title": "16년 만에 군 소음피해 보상금 33% 인상…대구 8만6천명 혜택 기대",
      "link": "https://www.yeongnam.com/web/view.php?key=20261203025244593",
@@ -239,18 +251,6 @@
      "link": "https://www.kbmaeil.com/article/20261203500656",
      "t": "2026-12-03T18:32:00+09:00",
      "by": "kbmaeil.com"
-    },
-    {
-     "title": "마용성도 모두 하락...서울 아파트 값 95주 만에 상승 마감",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612031816357069",
-     "t": "2026-12-03T18:16:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "20만전자·130만닉스 '껑충'… 코스피 한 달 만에 5500선 안착",
-     "link": "https://biz.sbs.co.kr/article_hub/20000350707?division=NAVER",
-     "t": "2026-12-03T18:10:00+09:00",
-     "by": "biz.sbs.co.kr"
     }
    ]
   }

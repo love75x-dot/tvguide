@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:10:47.487970+09:00",
+ "updated": "2026-12-04T04:10:49.197186+09:00",
  "topics": [
   {
    "name": "독감",
@@ -247,6 +247,48 @@
    ]
   },
   {
+   "name": "비염",
+   "kind": "질환·증상",
+   "count": 12,
+   "angles": [
+    "부작용",
+    "효능",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "자생한방병원 \"일반 담배에 전자담배 병행하면 비염 위험 최대 2.37배↑...",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=730629",
+     "t": "2026-12-04T03:24:00+09:00",
+     "by": "cstimes.com"
+    },
+    {
+     "title": "자생한방병원 \"일반 담배·전자담배 이중흡연, 알레르기 비염 위험 높여...",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215567",
+     "t": "2026-12-04T01:06:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "\"담배 줄이려 전자담배 피웠는데\"…'이중흡연' 시 비염 위험 최대 2.37배",
+     "link": "https://www.sportschosun.com/life/2026-12-03/202612040100025060001575",
+     "t": "2026-12-04T01:01:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "비염 탓 주르륵 흐르는 콧물… 담배 끊고 코 세척하면 증상 완화에 도움",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/03/2026120303186.html",
+     "t": "2026-12-03T18:05:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "자생한방병원 “일반·전자담배 ‘이중흡연’ 시 알레르기 비염 위험 최...",
+     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=203983",
+     "t": "2026-12-03T16:14:00+09:00",
+     "by": "thevaluenews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "감기",
    "kind": "질환·증상",
    "count": 11,
@@ -283,48 +325,6 @@
      "link": "https://www.fnnews.com/news/202612011659034192",
      "t": "2026-12-01T17:06:00+09:00",
      "by": "fnnews.com"
-    }
-   ]
-  },
-  {
-   "name": "비염",
-   "kind": "질환·증상",
-   "count": 11,
-   "angles": [
-    "부작용",
-    "효능",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "자생한방병원 \"일반 담배·전자담배 이중흡연, 알레르기 비염 위험 높여...",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215567",
-     "t": "2026-12-04T01:06:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "\"담배 줄이려 전자담배 피웠는데\"…'이중흡연' 시 비염 위험 최대 2.37배",
-     "link": "https://www.sportschosun.com/life/2026-12-03/202612040100025060001575",
-     "t": "2026-12-04T01:01:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "비염 탓 주르륵 흐르는 콧물… 담배 끊고 코 세척하면 증상 완화에 도움",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/03/2026120303186.html",
-     "t": "2026-12-03T18:05:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "자생한방병원 “일반·전자담배 ‘이중흡연’ 시 알레르기 비염 위험 최...",
-     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=203983",
-     "t": "2026-12-03T16:14:00+09:00",
-     "by": "thevaluenews.co.kr"
-    },
-    {
-     "title": "겨울철 알레르기 비염…담배·전자담배 '이중흡연' 시 발병 위험 최대 ...",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68893",
-     "t": "2026-12-03T14:16:00+09:00",
-     "by": "newsroad.co.kr"
     }
    ]
   },
@@ -782,6 +782,41 @@
    ]
   },
   {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "“아침에 눈 뜨자마자 이불 안에서 하세요”… 혈압 낮추는 동작 5가지",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/03/2026120302475.html",
+     "t": "2026-12-04T04:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "혈압 높은데 혈관까지 딱딱하다면⋯당뇨병 발병 위험 약 3배",
+     "link": "https://kormedi.com/?p=2917561",
+     "t": "2026-12-03T11:04:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "\"병원에선 괜찮았는데\"...겨울 새벽 혈압이 먼저 오르는 이유",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769877",
+     "t": "2026-12-02T12:08:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "만성질환 예방, 정기검진으로 혈압과 혈당 의 작은 변화부터 관리 해야",
+     "link": "https://www.livesnews.com/news/article.html?no=66538",
+     "t": "2026-12-01T12:08:00+09:00",
+     "by": "livesnews.com"
+    }
+   ]
+  },
+  {
    "name": "골다공증",
    "kind": "질환·증상",
    "count": 3,
@@ -973,35 +1008,6 @@
      "link": "https://www.joongboo.com/news/articleView.html?idxno=363744054",
      "t": "2026-12-01T09:34:00+09:00",
      "by": "joongboo.com"
-    }
-   ]
-  },
-  {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "혈압 높은데 혈관까지 딱딱하다면⋯당뇨병 발병 위험 약 3배",
-     "link": "https://kormedi.com/?p=2917561",
-     "t": "2026-12-03T11:04:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "\"병원에선 괜찮았는데\"...겨울 새벽 혈압이 먼저 오르는 이유",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769877",
-     "t": "2026-12-02T12:08:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "만성질환 예방, 정기검진으로 혈압과 혈당 의 작은 변화부터 관리 해야",
-     "link": "https://www.livesnews.com/news/article.html?no=66538",
-     "t": "2026-12-01T12:08:00+09:00",
-     "by": "livesnews.com"
     }
    ]
   },

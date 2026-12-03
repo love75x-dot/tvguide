@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-04T05:10:55.967406+09:00",
+ "updated": "2026-12-04T06:08:38.442069+09:00",
  "all": [
   {
    "name": "비트코인",
    "count": 24,
    "items": [
+    {
+     "title": "비트코인 13% 폭락, 2년래 최저…AI 암호 해독 공포에 '존립 기반' 흔들",
+     "link": "https://www.news1.kr/world/international-economy/6375726",
+     "t": "2026-12-04T05:53:00+09:00",
+     "by": "news1.kr"
+    },
     {
      "title": "비트코인 5만달러대 추락…AI 해킹 공포",
      "link": "https://www.mt.co.kr/world/2026/12/04/2026120404331049391",
@@ -28,18 +34,12 @@
      "link": "https://biz.sbs.co.kr/article_hub/20000350733?division=NAVER",
      "t": "2026-12-04T03:57:00+09:00",
      "by": "biz.sbs.co.kr"
-    },
-    {
-     "title": "비트코인 5만달러선까지 추락…美 양자·AI 보안 경고에 시장공포",
-     "link": "https://www.yna.co.kr/view/AKR20261204003700091?input=1195m",
-     "t": "2026-12-04T03:36:00+09:00",
-     "by": "yna.co.kr"
     }
    ]
   },
   {
    "name": "게임",
-   "count": 26,
+   "count": 25,
    "items": [
     {
      "title": "韓 주요 게임 사 뭉친 'AGF 2026' 개막…지스타 넘어설까",
@@ -74,8 +74,44 @@
    ]
   },
   {
+   "name": "모바일 대전",
+   "count": 12,
+   "items": [
+    {
+     "title": "롯데하이마트, 10년 만에 '모바일 대전' 진행…400억원 규모 물량 준비",
+     "link": "http://www.newsdream.kr/news/articleView.html?idxno=123618",
+     "t": "2026-12-04T06:06:00+09:00",
+     "by": "newsdream.kr"
+    },
+    {
+     "title": "롯데하이마트, 10년 만에 '모바일 대전' 부활 … 400억 물량 푼다",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350347.html",
+     "t": "2026-12-04T06:02:00+09:00",
+     "by": "biz.newdaily.co.kr"
+    },
+    {
+     "title": "롯데하이마트, 10년 만에 '모바일 대전' 연다… 갤럭시 S26 최대 26만원 혜...",
+     "link": "https://www.etnews.com/20261203000425",
+     "t": "2026-12-04T06:01:00+09:00",
+     "by": "etnews.com"
+    },
+    {
+     "title": "롯데하이마트, 400억원 규모 모바일 대전",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82311",
+     "t": "2026-12-04T06:00:00+09:00",
+     "by": "issuenbiz.com"
+    },
+    {
+     "title": "롯데하이마트, 10년 만에 '모바일 대전'...스마트폰 할인 경쟁 나선다",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=142700",
+     "t": "2026-12-04T06:00:00+09:00",
+     "by": "popcornnews.net"
+    }
+   ]
+  },
+  {
    "name": "신작",
-   "count": 25,
+   "count": 22,
    "items": [
     {
      "title": "'퍼니싱'·'명조' 쿠로 게임 즈의 새로운 도전, 4인 활공 협동 액션 신작 ...",
@@ -110,81 +146,51 @@
    ]
   },
   {
+   "name": "만에",
+   "count": 22,
+   "items": [
+    {
+     "title": "롯데하이마트, 10년 만에 '모바일 대전' 진행…400억원 규모 물량 준비",
+     "link": "http://www.newsdream.kr/news/articleView.html?idxno=123618",
+     "t": "2026-12-04T06:06:00+09:00",
+     "by": "newsdream.kr"
+    },
+    {
+     "title": "롯데하이마트, 10년 만에 '모바일 대전' 부활 … 400억 물량 푼다",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350347.html",
+     "t": "2026-12-04T06:02:00+09:00",
+     "by": "biz.newdaily.co.kr"
+    },
+    {
+     "title": "\"갤S26이 진짜 0원이라고?\"…10년 만에 부활한 '역대급 세일'",
+     "link": "https://www.hankyung.com/article/202612037928g",
+     "t": "2026-12-04T06:01:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "롯데하이마트, 10년 만에 '모바일 대전' 연다… 갤럭시 S26 최대 26만원 혜...",
+     "link": "https://www.etnews.com/20261203000425",
+     "t": "2026-12-04T06:01:00+09:00",
+     "by": "etnews.com"
+    },
+    {
+     "title": "2분 만에 배터리 교체하고 AI 로 고장 진단… 中기업들 ‘韓 상륙’도 노...",
+     "link": "https://biz.chosun.com/industry/company/2026/12/04/PJATIPTDN5AETHOPXCQH6PMW5U/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-04T06:01:00+09:00",
+     "by": "biz.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "암호체계",
    "count": 17,
    "items": [
     {
-     "title": "오픈AI· 구글 등 빅테크 8곳 \"AI위협에 암호체계 전면 개편해야\"",
-     "link": "https://biz.sbs.co.kr/article_hub/20000350734?division=NAVER",
-     "t": "2026-12-04T04:02:00+09:00",
-     "by": "biz.sbs.co.kr"
+     "title": "오픈AI· 구글 등 빅테크 심야 긴급경고…\"암호체계 위협 과소평가 말라...",
+     "link": "https://www.news1.kr/world/international-economy/6375724",
+     "t": "2026-12-04T05:45:00+09:00",
+     "by": "news1.kr"
     },
-    {
-     "title": "오픈AI·앤스로픽 등 빅테크 8곳, 암호체계 전환 긴급 촉구",
-     "link": "https://www.g-enews.com/view.php?ud=2026120320445249089a1f309431_1",
-     "t": "2026-12-04T04:00:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "AI발 암호체계 위협…美 빅테크 8곳 공동 경고",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96481",
-     "t": "2026-12-04T02:12:00+09:00",
-     "by": "thefairnews.co.kr"
-    },
-    {
-     "title": "AI 발전에 암호체계 위협 우려…美 NSA·빅테크, 보안강화 촉구",
-     "link": "https://www.bloter.net/news/articleView.html?idxno=680451",
-     "t": "2026-12-04T01:29:00+09:00",
-     "by": "bloter.net"
-    },
-    {
-     "title": "AI가 흔드는 암호체계…PQC 전환 서둘러야",
-     "link": "https://www.datanet.co.kr/news/articleView.html?idxno=300868",
-     "t": "2026-12-04T01:22:00+09:00",
-     "by": "datanet.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "유출",
-   "count": 19,
-   "items": [
-    {
-     "title": "나노기술연구협의회, 홈페이지 보안 취약 공격으로 회원 개인정보 유출",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42029",
-     "t": "2026-12-04T00:12:00+09:00",
-     "by": "globale.co.kr"
-    },
-    {
-     "title": "[단독] 한전 개인정보 65만건 유출 경로 ‘간편조회’ 추정… ‘3중 감시...",
-     "link": "https://www.kmib.co.kr/article/20261203502052",
-     "t": "2026-12-04T00:09:00+09:00",
-     "by": "kmib.co.kr"
-    },
-    {
-     "title": "나노기술연구협의회, 회원정보·관리자 메모 등 19종 유출",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028417",
-     "t": "2026-12-04T00:06:00+09:00",
-     "by": "nbntv.co.kr"
-    },
-    {
-     "title": "새빛회계법인, 더존비즈온 해킹 에 위탁 고객사 3명 정보 유출",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028415",
-     "t": "2026-12-03T23:34:00+09:00",
-     "by": "nbntv.co.kr"
-    },
-    {
-     "title": "서울시의회 주무열 의원, 서울시가 시민 개인정보 유출 사고에 대비한 ...",
-     "link": "https://www.cnbizm.com/news/articleView.html?idxno=323730",
-     "t": "2026-12-03T22:06:00+09:00",
-     "by": "cnbizm.com"
-    }
-   ]
-  },
-  {
-   "name": "빅테크",
-   "count": 19,
-   "items": [
     {
      "title": "오픈AI· 구글 등 빅테크 8곳 \"AI위협에 암호체계 전면 개편해야\"",
      "link": "https://biz.sbs.co.kr/article_hub/20000350734?division=NAVER",
@@ -202,12 +208,6 @@
      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96481",
      "t": "2026-12-04T02:12:00+09:00",
      "by": "thefairnews.co.kr"
-    },
-    {
-     "title": "빅테크 8곳 경고에 비트코인 5시간 새 6.8% 털렸다",
-     "link": "http://coinreaders.com/275641",
-     "t": "2026-12-04T02:10:00+09:00",
-     "by": "coinreaders.com"
     },
     {
      "title": "AI 발전에 암호체계 위협 우려…美 NSA·빅테크, 보안강화 촉구",

@@ -1,14 +1,32 @@
 {
- "updated": "2026-12-04T05:10:55.967406+09:00",
+ "updated": "2026-12-04T06:08:38.442069+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 46,
+   "count": 49,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "의약품유통협회, 제약·유통업계와 함께 연말 온정…'사랑의 김장 나눔...",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336136",
+     "t": "2026-12-04T06:10:00+09:00",
+     "by": "yakup.com"
+    },
+    {
+     "title": "의약품유통협, 장애인시설에 김장 김치 350박스 전달",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550669",
+     "t": "2026-12-04T05:52:00+09:00",
+     "by": "kpanews.co.kr"
+    },
+    {
+     "title": "\" 김장 400포기\" 황윤성 가족 총출동…이찬원까지 [RE:TV]",
+     "link": "https://www.news1.kr/entertain/broadcast-tv/6375561",
+     "t": "2026-12-04T05:30:00+09:00",
+     "by": "news1.kr"
+    },
     {
      "title": "양주농협, 취약계층에 ‘사랑의 김장 김치’ 전달",
      "link": "https://www.nongmin.com/article/20261202500502",
@@ -20,24 +38,6 @@
      "link": "https://www.nongmin.com/article/20261202500609",
      "t": "2026-12-04T05:02:00+09:00",
      "by": "nongmin.com"
-    },
-    {
-     "title": "천안 성거농협, 김장 ·쌀 나누며 이웃사랑 실천",
-     "link": "https://www.nongmin.com/article/20261202500514",
-     "t": "2026-12-04T05:01:00+09:00",
-     "by": "nongmin.com"
-    },
-    {
-     "title": "‘사랑의 김장 나눔’ 김치 1t 푸드뱅크에",
-     "link": "https://www.donga.com/news/Society/article/all/20261204/135141110/2",
-     "t": "2026-12-04T04:34:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "'C콘칲 김장 김치맛' 크라운제과 한정판 출시",
-     "link": "http://www.breaknews.com/1256663",
-     "t": "2026-12-04T03:50:00+09:00",
-     "by": "breaknews.com"
     }
    ]
   },
@@ -122,6 +122,46 @@
    ]
   },
   {
+   "name": "곰팡이",
+   "kind": "청소·세탁",
+   "count": 6,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "곰팡인 줄 알고 다 버렸는데…김치 위 하얀색 '이것', 사실 이건 곰팡이 ...",
+     "link": "https://www.wikitree.co.kr/articles/1180061",
+     "t": "2026-12-04T06:00:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "된장·고추장에 핀 곰팡이 걷어내고 먹으면 괜찮을까",
+     "link": "https://www.segye.com/newsView/20261126518302?OutUrl=naver",
+     "t": "2026-12-03T14:19:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "[위키꿀팁] 귤 곰팡이 막는 보관법, '키친타월'을 깔아 얕게 펼쳐 두세...",
+     "link": "https://www.wikitree.co.kr/articles/1179494",
+     "t": "2026-12-01T19:12:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "“쥐 나오기 딱 좋아” AOA 초아, 곰팡이 뒤덮인 집으로 이사⋯눈물까지",
+     "link": "https://kormedi.com/?p=2916062",
+     "t": "2026-12-01T18:04:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "\"드디어 이사\" 초아, 38년 된 구옥 계약..곰팡이에 악취까지 '경악'",
+     "link": "https://www.starnewskorea.com/star/2026/12/01/2026120114280712993",
+     "t": "2026-12-01T15:05:00+09:00",
+     "by": "starnewskorea.com"
+    }
+   ]
+  },
+  {
    "name": "난방",
    "kind": "계절 살림",
    "count": 6,
@@ -159,46 +199,6 @@
      "link": "https://www.nspna.com/news/?mode=view&newsid=839101",
      "t": "2026-12-03T18:26:00+09:00",
      "by": "nspna.com"
-    }
-   ]
-  },
-  {
-   "name": "곰팡이",
-   "kind": "청소·세탁",
-   "count": 5,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "된장·고추장에 핀 곰팡이 걷어내고 먹으면 괜찮을까",
-     "link": "https://www.segye.com/newsView/20261126518302?OutUrl=naver",
-     "t": "2026-12-03T14:19:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "[위키꿀팁] 귤 곰팡이 막는 보관법, '키친타월'을 깔아 얕게 펼쳐 두세...",
-     "link": "https://www.wikitree.co.kr/articles/1179494",
-     "t": "2026-12-01T19:12:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "“쥐 나오기 딱 좋아” AOA 초아, 곰팡이 뒤덮인 집으로 이사⋯눈물까지",
-     "link": "https://kormedi.com/?p=2916062",
-     "t": "2026-12-01T18:04:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "\"드디어 이사\" 초아, 38년 된 구옥 계약..곰팡이에 악취까지 '경악'",
-     "link": "https://www.starnewskorea.com/star/2026/12/01/2026120114280712993",
-     "t": "2026-12-01T15:05:00+09:00",
-     "by": "starnewskorea.com"
-    },
-    {
-     "title": "매일 얼굴 맞대는 베개, 세균· 곰팡이 '온상'…건강 위협",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90529",
-     "t": "2026-12-01T10:44:00+09:00",
-     "by": "industrynews.co.kr"
     }
    ]
   },

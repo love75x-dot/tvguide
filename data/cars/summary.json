@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-03T13:10:25.354124+09:00",
+ "updated": "2026-12-03T14:10:42.985804+09:00",
  "hot": [
   {
    "name": "싼타페",
-   "count": 53,
+   "count": 34,
    "prev": 0,
    "rise": 33,
    "moto": false,
@@ -11,7 +11,7 @@
   },
   {
    "name": "X5",
-   "count": 27,
+   "count": 26,
    "prev": 0,
    "rise": 7,
    "moto": false,
@@ -22,7 +22,7 @@
   },
   {
    "name": "아반떼",
-   "count": 7,
+   "count": 8,
    "prev": 0,
    "rise": -2,
    "moto": false,
@@ -30,6 +30,24 @@
     "판매 1위",
     "중고차 시세"
    ]
+  },
+  {
+   "name": "투싼",
+   "count": 8,
+   "prev": 1,
+   "rise": 2,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
+  },
+  {
+   "name": "GV90",
+   "count": 8,
+   "prev": 0,
+   "rise": -31,
+   "moto": false,
+   "why": []
   },
   {
    "name": "렉스턴",
@@ -40,27 +58,6 @@
    "why": []
   },
   {
-   "name": "투싼",
-   "count": 7,
-   "prev": 1,
-   "rise": 2,
-   "moto": false,
-   "why": [
-    "판매 1위"
-   ]
-  },
-  {
-   "name": "모델 Y",
-   "count": 5,
-   "prev": 1,
-   "rise": 3,
-   "moto": false,
-   "why": [
-    "판매 1위",
-    "리콜"
-   ]
-  },
-  {
    "name": "그랜저",
    "count": 5,
    "prev": 0,
@@ -69,12 +66,15 @@
    "why": []
   },
   {
-   "name": "GV90",
+   "name": "모델 Y",
    "count": 4,
-   "prev": 0,
-   "rise": -31,
+   "prev": 1,
+   "rise": 3,
    "moto": false,
-   "why": []
+   "why": [
+    "판매 1위",
+    "리콜"
+   ]
   },
   {
    "name": "G80",
@@ -85,14 +85,12 @@
    "why": []
   },
   {
-   "name": "쏘렌토",
+   "name": "아이오닉 5",
    "count": 3,
-   "prev": 0,
-   "rise": 12,
+   "prev": 1,
+   "rise": 5,
    "moto": false,
-   "why": [
-    "판매 1위"
-   ]
+   "why": []
   }
  ],
  "calendar": [
@@ -143,14 +141,6 @@
    "title": "혼다코리아, 'CB500 슈퍼 포어·CBR500R 포어' 연내 출시 ...사전예약 개시",
    "link": "https://www.joongangenews.com/news/articleView.html?idxno=568141",
    "moto": true
-  },
-  {
-   "name": "싼타페",
-   "status": "tbd",
-   "date": null,
-   "title": "현대 싼타페 부분변경 출격 예고…\"디자인 티저 첫 공개\"",
-   "link": "https://www.ajunews.com/view/20261203095019637",
-   "moto": false
   }
  ]
 }

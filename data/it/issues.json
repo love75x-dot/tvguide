@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-05T05:08:36.869550+09:00",
+ "updated": "2026-12-05T06:10:45.101135+09:00",
  "all": [
   {
    "name": "유출",
-   "count": 50,
+   "count": 49,
    "items": [
+    {
+     "title": "삼성증권, 개인정보 유출 고객에 최대 1000만원 보상보험 지원",
+     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212615",
+     "t": "2026-12-05T06:06:00+09:00",
+     "by": "lcnews.co.kr"
+    },
     {
      "title": "골프존카운티, 예약정보 유출 위험에 \"정밀 조사 중\"",
      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028494",
@@ -28,19 +34,19 @@
      "link": "https://www.sedaily.com/article/20123089?ref=naver",
      "t": "2026-12-04T23:38:00+09:00",
      "by": "sedaily.com"
-    },
-    {
-     "title": "그레이트북스 개인정보 유출…회원 아이디·암호화된 비밀번호까지",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209968",
-     "t": "2026-12-04T23:20:00+09:00",
-     "by": "dailysecu.com"
     }
    ]
   },
   {
    "name": "AGF",
-   "count": 24,
+   "count": 25,
    "items": [
+    {
+     "title": "[현장] 넥슨 vs 디나미스원, \"퇴사 전 업무방해\" 논란에…어수선한 AGF",
+     "link": "http://www.newswatch.kr/news/articleView.html?idxno=82240",
+     "t": "2026-12-05T06:00:00+09:00",
+     "by": "newswatch.kr"
+    },
     {
      "title": "AGF 2026에서 국내 팬들과 첫 만남, '소녀전선:블루 코버넌트'",
      "link": "https://www.gameshot.net/common/con_view.php?code=GA6b12db77659f8",
@@ -64,24 +70,30 @@
      "link": "https://www.mk.co.kr/article/12226661",
      "t": "2026-12-04T23:18:00+09:00",
      "by": "mk.co.kr"
-    },
-    {
-     "title": "엔씨 ‘아스트라에 오라티오’, PC 버전과 함께 AGF 나들이",
-     "link": "https://www.mk.co.kr/article/12226656",
-     "t": "2026-12-04T23:03:00+09:00",
-     "by": "mk.co.kr"
     }
    ]
   },
   {
-   "name": "서브컬처",
-   "count": 18,
+   "name": "넥슨",
+   "count": 23,
    "items": [
     {
-     "title": "[르포] 서브컬처 택한 韓 게임사들…관람객 열정 지스타 넘었다",
-     "link": "https://www.nocutnews.co.kr/news/6617474?utm_source=naver&utm_medium=article&utm_campaign=20261205050110",
-     "t": "2026-12-05T05:02:00+09:00",
-     "by": "nocutnews.co.kr"
+     "title": "[현장] 넥슨 vs 디나미스원, \"퇴사 전 업무방해\" 논란에…어수선한 AGF",
+     "link": "http://www.newswatch.kr/news/articleView.html?idxno=82240",
+     "t": "2026-12-05T06:00:00+09:00",
+     "by": "newswatch.kr"
+    },
+    {
+     "title": "[AGF현장] 넥슨, 게임 속 캐릭터의 일상 재현",
+     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669452",
+     "t": "2026-12-05T05:32:00+09:00",
+     "by": "kfenews.co.kr"
+    },
+    {
+     "title": "‘파레이돌리아’ 첫 공개에 ‘아주르 프로밀리아’ 흥행세까지…넥슨...",
+     "link": "http://www.osen.co.kr/article/G1112919393",
+     "t": "2026-12-05T01:46:00+09:00",
+     "by": "osen.co.kr"
     },
     {
      "title": "[플레이BN] 풍성하게 차린 판타지 서브컬처, 넥슨 ‘아주르 프로밀리아...",
@@ -90,58 +102,10 @@
      "by": "byline.network"
     },
     {
-     "title": "위메이드커넥트, AGF서 서브컬처 게임 3종 선봬",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93236",
-     "t": "2026-12-04T23:00:00+09:00",
-     "by": "worktoday.co.kr"
-    },
-    {
-     "title": "서브컬처 팬심 잡는다…넥슨, ‘AGF 2026’서 게임 2종 출품",
-     "link": "https://byline.network/?p=9004111222630715",
-     "t": "2026-12-04T22:58:00+09:00",
-     "by": "byline.network"
-    },
-    {
-     "title": "‘AGF 2026’ 메인 스폰서 엔씨, 신작 서브컬처 ‘아스오라’ 공개",
-     "link": "https://byline.network/?p=9004111222630706",
-     "t": "2026-12-04T22:48:00+09:00",
-     "by": "byline.network"
-    }
-   ]
-  },
-  {
-   "name": "비트코인",
-   "count": 18,
-   "items": [
-    {
-     "title": "비트코인 5만730달러까지 급락…AI·양자컴퓨터 암호화 위협에 시장 충...",
-     "link": "http://www.kjdaily.com/article.php?aid=1796397255694491276",
-     "t": "2026-12-05T00:16:00+09:00",
-     "by": "kjdaily.com"
-    },
-    {
-     "title": "[김대호 진단] 비트코인의 종말? AI의 저주 \"암호체계 붕괴\"",
-     "link": "https://www.g-enews.com/view.php?ud=202612041409352259906806b77b_1",
-     "t": "2026-12-05T00:00:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "비트코인 하루 새 14% 폭락…AI가 불러온 새로운 공포",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60452",
-     "t": "2026-12-04T23:38:00+09:00",
-     "by": "weekly.chosun.com"
-    },
-    {
-     "title": "17년 잠든 비트코인 줄줄이 깼다…양자 경고 하루 만에",
-     "link": "http://coinreaders.com/275965",
-     "t": "2026-12-04T22:10:00+09:00",
-     "by": "coinreaders.com"
-    },
-    {
-     "title": "크라켄, 바빌론 기반 비트코인 스테이킹 12월 10일 종료",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849935",
-     "t": "2026-12-04T21:22:00+09:00",
-     "by": "jemin.com"
+     "title": "넥슨 ‘아주르 프로밀리아’, ‘배추닭’과 함께 AGF 상륙",
+     "link": "https://www.mk.co.kr/article/12226661",
+     "t": "2026-12-04T23:18:00+09:00",
+     "by": "mk.co.kr"
     }
    ]
   },
@@ -182,38 +146,74 @@
    ]
   },
   {
-   "name": "넥슨",
+   "name": "엔씨",
    "count": 21,
    "items": [
     {
-     "title": "‘파레이돌리아’ 첫 공개에 ‘아주르 프로밀리아’ 흥행세까지…넥슨...",
-     "link": "http://www.osen.co.kr/article/G1112919393",
-     "t": "2026-12-05T01:46:00+09:00",
+     "title": "[AGF현장] 엔씨, '아스오라' PC 첫 시연",
+     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669458",
+     "t": "2026-12-05T05:20:00+09:00",
+     "by": "kfenews.co.kr"
+    },
+    {
+     "title": "‘아스오라’ PC 버전 첫 공개 ··· 150부스 차린 엔씨, AGF 2026 현장 공...",
+     "link": "http://www.osen.co.kr/article/G1112919392",
+     "t": "2026-12-05T01:35:00+09:00",
      "by": "osen.co.kr"
     },
     {
-     "title": "[플레이BN] 풍성하게 차린 판타지 서브컬처, 넥슨 ‘아주르 프로밀리아...",
-     "link": "https://byline.network/?p=9004111222630387",
-     "t": "2026-12-05T00:52:00+09:00",
-     "by": "byline.network"
-    },
-    {
-     "title": "넥슨 ‘아주르 프로밀리아’, ‘배추닭’과 함께 AGF 상륙",
-     "link": "https://www.mk.co.kr/article/12226661",
-     "t": "2026-12-04T23:18:00+09:00",
+     "title": "엔씨 ‘아스트라에 오라티오’, PC 버전과 함께 AGF 나들이",
+     "link": "https://www.mk.co.kr/article/12226656",
+     "t": "2026-12-04T23:03:00+09:00",
      "by": "mk.co.kr"
     },
     {
-     "title": "서브컬처 팬심 잡는다…넥슨, ‘AGF 2026’서 게임 2종 출품",
-     "link": "https://byline.network/?p=9004111222630715",
-     "t": "2026-12-04T22:58:00+09:00",
+     "title": "‘AGF 2026’ 메인 스폰서 엔씨, 신작 서브컬처 ‘아스오라’ 공개",
+     "link": "https://byline.network/?p=9004111222630706",
+     "t": "2026-12-04T22:48:00+09:00",
      "by": "byline.network"
     },
     {
-     "title": "[체험기] 넥슨 ‘파레이돌리아’, 전투보다 더 즐거웠던 ‘소녀들과의 ...",
-     "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/04/2026120480222.html",
-     "t": "2026-12-04T22:22:00+09:00",
-     "by": "dizzotv.com"
+     "title": "엔씨, AGF 2026 최대 규모 부스 운영…'아스트라에 오라티오' PC 버전 첫...",
+     "link": "https://www.sportschosun.com/entertainment/2026-12-04/202612040100031270002215",
+     "t": "2026-12-04T22:17:00+09:00",
+     "by": "sportschosun.com"
+    }
+   ]
+  },
+  {
+   "name": "비트코인",
+   "count": 17,
+   "items": [
+    {
+     "title": "'AI·양자컴 공포'에 17년간 잠든 비트코인도 이동…\"안전한 지갑 주소로...",
+     "link": "https://www.news1.kr/finance/blockchain-fintech/6376687",
+     "t": "2026-12-05T06:10:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "비트코인 종말론... 비트코인 가격 5만달러 아래로 추락",
+     "link": "https://www.wikitree.co.kr/articles/1180554",
+     "t": "2026-12-05T05:34:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "비트코인 5만730달러까지 급락…AI·양자컴퓨터 암호화 위협에 시장 충...",
+     "link": "http://www.kjdaily.com/article.php?aid=1796397255694491276",
+     "t": "2026-12-05T00:16:00+09:00",
+     "by": "kjdaily.com"
+    },
+    {
+     "title": "[김대호 진단] 비트코인의 종말? AI의 저주 \"암호체계 붕괴\"",
+     "link": "https://www.g-enews.com/view.php?ud=202612041409352259906806b77b_1",
+     "t": "2026-12-05T00:00:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "비트코인 하루 새 14% 폭락…AI가 불러온 새로운 공포",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60452",
+     "t": "2026-12-04T23:38:00+09:00",
+     "by": "weekly.chosun.com"
     }
    ]
   }

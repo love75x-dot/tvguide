@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:08:29.892560+09:00",
+ "updated": "2026-12-04T09:08:37.161928+09:00",
  "topics": [
   {
    "name": "독감",
@@ -46,12 +46,18 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 40,
+   "count": 41,
    "angles": [
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "美 연속 혈당 측정기 보장 확대안에 덱스콤 15%·애보트 4% 하락",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629386",
+     "t": "2026-12-04T08:12:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "“혈당 오를까봐 안 먹는다” 인교진, 건강 검진 후 끊은 ‘의외의 음료...",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/03/2026120302918.html",
@@ -75,12 +81,6 @@
      "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612030148&t=NN",
      "t": "2026-12-03T17:26:00+09:00",
      "by": "wowtv.co.kr"
-    },
-    {
-     "title": "문경오미자, 혈당 개선 기능 성 이어 특허기술 독점 사업화 권리 확보",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567255",
-     "t": "2026-12-03T16:04:00+09:00",
-     "by": "idaegu.co.kr"
     }
    ]
   },
@@ -128,13 +128,19 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 15,
+   "count": 16,
    "angles": [
     "부작용",
     "에 좋은",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "고혈압·당뇨병 유발하는 '부신 종양'… 등쪽으로 접근해 최소침습 수술",
+     "link": "https://www.ikunkang.com/news/articleView.html?idxno=51962",
+     "t": "2026-12-04T09:00:00+09:00",
+     "by": "ikunkang.com"
+    },
     {
      "title": "\"병원에선 정상인데 집에선 고혈압?\"…'가면고혈압'vs'백의고혈압', 구별...",
      "link": "https://www.sportschosun.com/life/2026-12-03/202612030100024030001517",
@@ -158,12 +164,6 @@
      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499957",
      "t": "2026-12-02T18:19:00+09:00",
      "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "임신 중 고혈압 위험한 이유…\"이후 주요 심혈관 사건 위험 2배\"",
-     "link": "https://www.hankyung.com/article/2026120254097",
-     "t": "2026-12-02T17:55:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   },
@@ -209,6 +209,48 @@
    ]
   },
   {
+   "name": "비염",
+   "kind": "질환·증상",
+   "count": 13,
+   "angles": [
+    "부작용",
+    "효능",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "[한입 지식] 연초·전자담배 '이중흡연', 비염 위험 2.37배",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102611",
+     "t": "2026-12-04T09:04:00+09:00",
+     "by": "newsian.co.kr"
+    },
+    {
+     "title": "자생한방병원 \"일반 담배에 전자담배 병행하면 비염 위험 최대 2.37배↑...",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=730629",
+     "t": "2026-12-04T03:24:00+09:00",
+     "by": "cstimes.com"
+    },
+    {
+     "title": "자생한방병원 \"일반 담배·전자담배 이중흡연, 알레르기 비염 위험 높여...",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215567",
+     "t": "2026-12-04T01:06:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "\"담배 줄이려 전자담배 피웠는데\"…'이중흡연' 시 비염 위험 최대 2.37배",
+     "link": "https://www.sportschosun.com/life/2026-12-03/202612040100025060001575",
+     "t": "2026-12-04T01:01:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "비염 탓 주르륵 흐르는 콧물… 담배 끊고 코 세척하면 증상 완화에 도움",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/03/2026120303186.html",
+     "t": "2026-12-03T18:05:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 13,
@@ -247,44 +289,43 @@
    ]
   },
   {
-   "name": "비염",
+   "name": "염증",
    "kind": "질환·증상",
    "count": 12,
    "angles": [
     "부작용",
-    "효능",
-    "에 좋은"
+    "먹는 법"
    ],
    "items": [
     {
-     "title": "자생한방병원 \"일반 담배에 전자담배 병행하면 비염 위험 최대 2.37배↑...",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=730629",
-     "t": "2026-12-04T03:24:00+09:00",
-     "by": "cstimes.com"
+     "title": "뇌경색 치료 후에도 염증 지속되면 재발 위험 2.46배",
+     "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99340",
+     "t": "2026-12-04T08:54:00+09:00",
+     "by": "kmedinfo.co.kr"
     },
     {
-     "title": "자생한방병원 \"일반 담배·전자담배 이중흡연, 알레르기 비염 위험 높여...",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215567",
-     "t": "2026-12-04T01:06:00+09:00",
-     "by": "thefirstmedia.net"
+     "title": "유기농 ‘당근 주스’ 3주 마셨더니⋯ 대장암과 염증 신호 ‘뚝’",
+     "link": "https://kormedi.com/?p=2917035",
+     "t": "2026-12-04T07:01:00+09:00",
+     "by": "kormedi.com"
     },
     {
-     "title": "\"담배 줄이려 전자담배 피웠는데\"…'이중흡연' 시 비염 위험 최대 2.37배",
-     "link": "https://www.sportschosun.com/life/2026-12-03/202612040100025060001575",
-     "t": "2026-12-04T01:01:00+09:00",
-     "by": "sportschosun.com"
+     "title": "간 염증‧섬유화 반영 'MRI 지표', 다른 장기 암 발생 위험과 연관",
+     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60263",
+     "t": "2026-12-03T23:10:00+09:00",
+     "by": "koreahealthlog.com"
     },
     {
-     "title": "비염 탓 주르륵 흐르는 콧물… 담배 끊고 코 세척하면 증상 완화에 도움",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/03/2026120303186.html",
-     "t": "2026-12-03T18:05:00+09:00",
-     "by": "health.chosun.com"
+     "title": "쇼그렌 증후군 치료 새 지평…염증 억제 넘어 손상된 침샘 회복 가능성...",
+     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/03/20261203500113?wlog_tag3=naver",
+     "t": "2026-12-03T13:28:00+09:00",
+     "by": "seoul.co.kr"
     },
     {
-     "title": "자생한방병원 “일반·전자담배 ‘이중흡연’ 시 알레르기 비염 위험 최...",
-     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=203983",
-     "t": "2026-12-03T16:14:00+09:00",
-     "by": "thevaluenews.co.kr"
+     "title": "지방간, 지방량보다 '염증·섬유화'가 더 위험…간외암 발생 위험도 높...",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=102608",
+     "t": "2026-12-03T11:54:00+09:00",
+     "by": "k-health.com"
     }
    ]
   },
@@ -325,47 +366,6 @@
      "link": "https://www.fnnews.com/news/202612011659034192",
      "t": "2026-12-01T17:06:00+09:00",
      "by": "fnnews.com"
-    }
-   ]
-  },
-  {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 11,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "유기농 ‘당근 주스’ 3주 마셨더니⋯ 대장암과 염증 신호 ‘뚝’",
-     "link": "https://kormedi.com/?p=2917035",
-     "t": "2026-12-04T07:01:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "간 염증‧섬유화 반영 'MRI 지표', 다른 장기 암 발생 위험과 연관",
-     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60263",
-     "t": "2026-12-03T23:10:00+09:00",
-     "by": "koreahealthlog.com"
-    },
-    {
-     "title": "쇼그렌 증후군 치료 새 지평…염증 억제 넘어 손상된 침샘 회복 가능성...",
-     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/03/20261203500113?wlog_tag3=naver",
-     "t": "2026-12-03T13:28:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "지방간, 지방량보다 '염증·섬유화'가 더 위험…간외암 발생 위험도 높...",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=102608",
-     "t": "2026-12-03T11:54:00+09:00",
-     "by": "k-health.com"
-    },
-    {
-     "title": "쇼그렌 증후군 염증 억제·침샘 기능 회복 신약 후보 규명",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=243198",
-     "t": "2026-12-03T10:16:00+09:00",
-     "by": "rapportian.com"
     }
    ]
   },
@@ -527,6 +527,46 @@
      "link": "https://www.newsis.com/view/NISX20261202_0003891610",
      "t": "2026-12-02T14:13:00+09:00",
      "by": "newsis.com"
+    }
+   ]
+  },
+  {
+   "name": "골다공증",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "골다공증 주사, 약제 선택만큼 치료 순서도 중요",
+     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/01/2026120180110.html",
+     "t": "2026-12-04T09:00:00+09:00",
+     "by": "digitalchosun.dizzo.com"
+    },
+    {
+     "title": "흉부 X선 한 장으로 10년 내 골다공증 골절 위험 예측",
+     "link": "https://www.naeil.com/news/read/611133?ref=naver",
+     "t": "2026-12-04T09:00:00+09:00",
+     "by": "naeil.com"
+    },
+    {
+     "title": "고대의대 고관절 연구 팀, 골다공증 치료 연구 로 학술대회 2관왕 수상",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215569",
+     "t": "2026-12-04T01:04:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "골다공증 목표지향 치료, 약제 순서·유지가 관건",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=243116",
+     "t": "2026-12-01T11:46:00+09:00",
+     "by": "rapportian.com"
+    },
+    {
+     "title": "골다공증 전 단계 '골감소증', 증상 없어도 골절 위험…폐경기 여성 각...",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=305140",
+     "t": "2026-12-01T09:56:00+09:00",
+     "by": "widedaily.com"
     }
    ]
   },
@@ -825,34 +865,6 @@
      "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612011134001&code=9",
      "t": "2026-12-01T11:35:00+09:00",
      "by": "lady.khan.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "골다공증",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "고대의대 고관절 연구 팀, 골다공증 치료 연구 로 학술대회 2관왕 수상",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215569",
-     "t": "2026-12-04T01:04:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "골다공증 목표지향 치료, 약제 순서·유지가 관건",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=243116",
-     "t": "2026-12-01T11:46:00+09:00",
-     "by": "rapportian.com"
-    },
-    {
-     "title": "골다공증 전 단계 '골감소증', 증상 없어도 골절 위험…폐경기 여성 각...",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=305140",
-     "t": "2026-12-01T09:56:00+09:00",
-     "by": "widedaily.com"
     }
    ]
   },

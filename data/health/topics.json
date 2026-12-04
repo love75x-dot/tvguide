@@ -1,15 +1,27 @@
 {
- "updated": "2026-12-04T21:10:59.702732+09:00",
+ "updated": "2026-12-04T22:10:42.073072+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 35,
+   "count": 37,
    "angles": [
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "“코로나 때만큼 아파요”…독감 환자 6주 연속 증가",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730610&ref=A",
+     "t": "2026-12-04T21:37:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "감기· 독감 만 조심하면 되는 줄 알았는데… 4주 만에 환자 2배 넘게 늘어...",
+     "link": "https://www.wikitree.co.kr/articles/1180515",
+     "t": "2026-12-04T21:20:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "영국 덮친 이른 독감 유행…병상 채운 환자에 NHS 의료체계 '비상'",
      "link": "https://www.news2day.co.kr/article/20261204500223",
@@ -27,18 +39,6 @@
      "link": "https://www.imaeil.com/page/view/2026120409120599128",
      "t": "2026-12-04T09:13:00+09:00",
      "by": "imaeil.com"
-    },
-    {
-     "title": "내년부터 12~26세 女 HPV 백신 무료 접종…고령층 독감 백신도 강화",
-     "link": "https://www.sedaily.com/article/20122571?ref=naver",
-     "t": "2026-12-03T18:26:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "'슈퍼 독감'으로 불린 하위계통 K…중환자 28일 사망률 차이 뚜렷하지 ...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629194",
-     "t": "2026-12-03T18:12:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -94,6 +94,12 @@
    ],
    "items": [
     {
+     "title": "혈당 ·카페인·칼로리 걱정 뚝 … 광동제약, '비타500 에너지' 출시",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/01/2026120150092.html",
+     "t": "2026-12-04T21:34:00+09:00",
+     "by": "biz.newdaily.co.kr"
+    },
+    {
      "title": "밥에 곁들여 먹으면 특히 도움 된다… 혈당 딱 잡아주는 '이 채소'",
      "link": "https://www.wikitree.co.kr/articles/1180391",
      "t": "2026-12-04T17:30:00+09:00",
@@ -116,12 +122,6 @@
      "link": "https://www.g-enews.com/view.php?ud=202612041408227098fda4f5ab74_1",
      "t": "2026-12-04T14:32:00+09:00",
      "by": "g-enews.com"
-    },
-    {
-     "title": "혈당 지표에 쇼크 인교진, 아메리카노 끊은 이유[셀럽웰빙]",
-     "link": "https://www.mt.co.kr/thebio/2026/12/04/2026120411134925510",
-     "t": "2026-12-04T11:34:00+09:00",
-     "by": "mt.co.kr"
     }
    ]
   },
@@ -696,6 +696,44 @@
    ]
   },
   {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "감기· 독감 만 조심하면 되는 줄 알았는데… 4주 만에 환자 2배 넘게 늘어...",
+     "link": "https://www.wikitree.co.kr/articles/1180515",
+     "t": "2026-12-04T21:20:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[SD 장충 인터뷰] “실바 감기 기운, 이제 괜찮아졌다” 2라운드 컨디션...",
+     "link": "https://sports.donga.com/sports/article/all/20261203/135140200/1",
+     "t": "2026-12-03T18:49:00+09:00",
+     "by": "sports.donga.com"
+    },
+    {
+     "title": "감기 나은 아이, TV 소리 자꾸 키운다면…'통증 없는 중이염' 의심",
+     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34191",
+     "t": "2026-12-03T09:30:00+09:00",
+     "by": "jhealthmedia.joins.com"
+    },
+    {
+     "title": "\"\"추위가 감기 부른다?\"...겨울철 목도리 내리면 벌어지는 일",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769887",
+     "t": "2026-12-02T12:14:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "\"누런 콧물 줄줄\"… 감기 인줄 알았는데 '이 질환'",
+     "link": "https://www.newsis.com/view/NISX20261202_0003891701",
+     "t": "2026-12-02T10:48:00+09:00",
+     "by": "newsis.com"
+    }
+   ]
+  },
+  {
    "name": "골다공증",
    "kind": "질환·증상",
    "count": 5,
@@ -814,38 +852,6 @@
      "link": "https://kormedi.com/?p=2916859",
      "t": "2026-12-02T10:06:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "[SD 장충 인터뷰] “실바 감기 기운, 이제 괜찮아졌다” 2라운드 컨디션...",
-     "link": "https://sports.donga.com/sports/article/all/20261203/135140200/1",
-     "t": "2026-12-03T18:49:00+09:00",
-     "by": "sports.donga.com"
-    },
-    {
-     "title": "감기 나은 아이, TV 소리 자꾸 키운다면…'통증 없는 중이염' 의심",
-     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34191",
-     "t": "2026-12-03T09:30:00+09:00",
-     "by": "jhealthmedia.joins.com"
-    },
-    {
-     "title": "\"\"추위가 감기 부른다?\"...겨울철 목도리 내리면 벌어지는 일",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769887",
-     "t": "2026-12-02T12:14:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "\"누런 콧물 줄줄\"… 감기 인줄 알았는데 '이 질환'",
-     "link": "https://www.newsis.com/view/NISX20261202_0003891701",
-     "t": "2026-12-02T10:48:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
@@ -1016,6 +1022,34 @@
    ]
   },
   {
+   "name": "코로나",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "“코로나 때만큼 아파요”…독감 환자 6주 연속 증가",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730610&ref=A",
+     "t": "2026-12-04T21:37:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "임신부 코로나19 입원 위험 약 4배…출산 뒤에도 피로·집중력 저하",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629298",
+     "t": "2026-12-03T17:08:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "美 독감 이어 코로나19 확산… 새 변이 'PJ.2.1' 부상",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454404",
+     "t": "2026-12-03T13:46:00+09:00",
+     "by": "newscj.com"
+    }
+   ]
+  },
+  {
    "name": "콜레스테롤",
    "kind": "질환·증상",
    "count": 3,
@@ -1060,28 +1094,6 @@
      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200378",
      "t": "2026-12-02T11:04:00+09:00",
      "by": "doctorsnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "김치",
-   "kind": "식품·제철",
-   "count": 2,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "알고보면 놀라운 김치의 효능 3가지 / 건강과 지혜 담긴 발효과학의 결...",
-     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37155",
-     "t": "2026-12-04T10:46:00+09:00",
-     "by": "topclass.chosun.com"
-    },
-    {
-     "title": "[리얼푸드] 항암부터 면역 기능까지…이왕이면 ‘이 김치’",
-     "link": "https://www.realfoods.co.kr/article/10957627?ref=naver",
-     "t": "2026-12-03T09:46:00+09:00",
-     "by": "realfoods.co.kr"
     }
    ]
   }

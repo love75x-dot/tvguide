@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-04T21:10:59.702732+09:00",
+ "updated": "2026-12-04T22:10:42.073072+09:00",
  "car": [
   {
    "name": "수출",
-   "count": 46,
+   "count": 45,
    "items": [
     {
      "title": "EU·미국에서 한국 자동차 수출 좌우할 변수 돌출",
@@ -38,8 +38,80 @@
    ]
   },
   {
-   "name": "현대차",
+   "name": "로봇",
    "count": 40,
+   "items": [
+    {
+     "title": "KB금융, 혁신 스타트업 11곳 추가 발굴 … AI·로봇·디지털금융 협력 확...",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93217",
+     "t": "2026-12-04T21:28:00+09:00",
+     "by": "worktoday.co.kr"
+    },
+    {
+     "title": "대우건설, 자율주행 측량 로봇·AI 도면 분석 기술 공개",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55561",
+     "t": "2026-12-04T19:54:00+09:00",
+     "by": "koreareport.co.kr"
+    },
+    {
+     "title": "AI·로봇 시대 '산업의 감각기관' 첨단센서…대전, K센서 거점 육성",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123480",
+     "t": "2026-12-04T19:28:00+09:00",
+     "by": "4th.kr"
+    },
+    {
+     "title": "현대차 로봇 ‘스트레치’ 5000만 상자 하역… 자동차 부품 공급망도 활...",
+     "link": "https://sateconomy.co.kr/news/view/1065603767965573",
+     "t": "2026-12-04T18:10:00+09:00",
+     "by": "sateconomy.co.kr"
+    },
+    {
+     "title": "대우건설, 매립지 측량 로봇·AI 도면 분석 기술 공개",
+     "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51212",
+     "t": "2026-12-04T17:46:00+09:00",
+     "by": "smarttimes.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "자율주행",
+   "count": 33,
+   "items": [
+    {
+     "title": "증평군, 도서관에 자율주행 'AI 안내로봇' 도입···스마트 행정 본격화",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501109",
+     "t": "2026-12-04T21:35:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
+    {
+     "title": "조인철 \" 자율주행 데이터, 지역 기업 육성 연결해야\"",
+     "link": "https://www.ikbc.co.kr/article/view/kbc202612040093",
+     "t": "2026-12-04T21:26:00+09:00",
+     "by": "ikbc.co.kr"
+    },
+    {
+     "title": "대우건설, 자율주행 측량 로봇·AI 도면 분석 기술 공개",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55561",
+     "t": "2026-12-04T19:54:00+09:00",
+     "by": "koreareport.co.kr"
+    },
+    {
+     "title": "자동차손해배상진흥원, 자율주행 차 사고책임 가이드라인 공개… '선보상...",
+     "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94249",
+     "t": "2026-12-04T19:50:00+09:00",
+     "by": "insnews.co.kr"
+    },
+    {
+     "title": "울산시, 현대차에 4대 분야 공동협력 제안… 자율주행 ·수소산업 등",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3772854",
+     "t": "2026-12-04T19:30:00+09:00",
+     "by": "gukjenews.com"
+    }
+   ]
+  },
+  {
+   "name": "현대차",
+   "count": 39,
    "items": [
     {
      "title": "현대차 미국서 '완전 무인 로보택시' 상용화…미·중 본격 추격",
@@ -70,78 +142,6 @@
      "link": "https://www.sentv.co.kr/article/view/sentv202612040056",
      "t": "2026-12-04T18:30:00+09:00",
      "by": "sentv.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "자율주행",
-   "count": 33,
-   "items": [
-    {
-     "title": "대우건설, 자율주행 측량 로봇·AI 도면 분석 기술 공개",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55561",
-     "t": "2026-12-04T19:54:00+09:00",
-     "by": "koreareport.co.kr"
-    },
-    {
-     "title": "자동차손해배상진흥원, 자율주행 차 사고책임 가이드라인 공개… '선보상...",
-     "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94249",
-     "t": "2026-12-04T19:50:00+09:00",
-     "by": "insnews.co.kr"
-    },
-    {
-     "title": "울산시, 현대차에 4대 분야 공동협력 제안… 자율주행 ·수소산업 등",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3772854",
-     "t": "2026-12-04T19:30:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "라이드플럭스, 380억 규모 자율주행 국책과제 주관…광주ㆍ전남서 24대...",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612041851104650070",
-     "t": "2026-12-04T19:00:00+09:00",
-     "by": "dnews.co.kr"
-    },
-    {
-     "title": "현대차, 자율주행 실증 지연…“주행평가 이달 내 통과할것”",
-     "link": "https://www.sedaily.com/article/20123052?ref=naver",
-     "t": "2026-12-04T18:42:00+09:00",
-     "by": "sedaily.com"
-    }
-   ]
-  },
-  {
-   "name": "로봇",
-   "count": 39,
-   "items": [
-    {
-     "title": "대우건설, 자율주행 측량 로봇·AI 도면 분석 기술 공개",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55561",
-     "t": "2026-12-04T19:54:00+09:00",
-     "by": "koreareport.co.kr"
-    },
-    {
-     "title": "AI·로봇 시대 '산업의 감각기관' 첨단센서…대전, K센서 거점 육성",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123480",
-     "t": "2026-12-04T19:28:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "현대차 로봇 ‘스트레치’ 5000만 상자 하역… 자동차 부품 공급망도 활...",
-     "link": "https://sateconomy.co.kr/news/view/1065603767965573",
-     "t": "2026-12-04T18:10:00+09:00",
-     "by": "sateconomy.co.kr"
-    },
-    {
-     "title": "대우건설, 매립지 측량 로봇·AI 도면 분석 기술 공개",
-     "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51212",
-     "t": "2026-12-04T17:46:00+09:00",
-     "by": "smarttimes.co.kr"
-    },
-    {
-     "title": "서울시설공단-한양대, ' 자율주행 제설 로봇' 개발 착수",
-     "link": "http://www.breaknews.com/1256955",
-     "t": "2026-12-04T17:46:00+09:00",
-     "by": "breaknews.com"
     }
    ]
   },

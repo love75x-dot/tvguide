@@ -209,43 +209,70 @@ def norm_prog(s):
     return s.lower()
 
 
+NK_API = "https://www.nielsenkorea.co.kr/api/ratings.asp"
+NK_GROUP = {"1": "지상파", "2": "종편", "3": "케이블"}
+
+
+def _nk_rows(js):
+    """닐슨 새 API 응답에서 행 목록 찾기 (키 이름이 바뀌어도 되도록 넓게)"""
+    lst = None
+    for k in ("data", "rows", "items", "list", "result", "ratings"):
+        if isinstance(js.get(k), list):
+            lst = js[k]
+            break
+    if lst is None:
+        lst = next((v for v in js.values() if isinstance(v, list) and v and isinstance(v[0], dict)), [])
+    pick = lambda d, ks: next((d[k] for k in ks if k in d and d[k] not in (None, "")), None)
+    out = []
+    for i, r in enumerate(lst):
+        if not isinstance(r, dict):
+            continue
+        prog = pick(r, ("program", "program_name", "prog_name", "title", "pgm_name", "name"))
+        ch = pick(r, ("channel", "channel_name", "ch_name", "chname", "network"))
+        val = pick(r, ("value", "rating", "rtg", "val", "score"))
+        rank = pick(r, ("rank", "rnk", "no", "ranking")) or i + 1
+        try:
+            out.append({"rank": int(rank), "channel": txt(str(ch or "")), "program": txt(str(prog or "")), "rating": float(val)})
+        except (TypeError, ValueError):
+            pass
+    return out
+
+
 def collect_ratings():
     out = load(DATA / "ratings.json", {"days": {}})
-    if out.get("enc") != 2:                  # 예전 자료는 글자가 깨져 있어서 새로 받음
+    if out.get("enc") != 2:
         out = {"days": {}, "enc": 2}
-    for back in range(1, 15):                # 최근 2주 중 빠진 날만
-        d = TODAY - dt.timedelta(days=back)
+    base = {"tag": "daily", "market": "1000", "target": "household", "variable": "rating", "limit": "50"}
+    probe = {}
+    # 1) 날짜 없이 부르면 가장 최근 날 → 날짜 형식도 여기서 알아냄
+    latest_raw, fmt = None, None
+    for g in NK_GROUP:
+        r = S.get(NK_API, params={**base, "ch_group": g}, timeout=20, headers={"Referer": "https://www.nielsenkorea.co.kr/ratings/"})
+        js = r.json()
+        probe[g] = {k: (v if not isinstance(v, list) else v[:2]) for k, v in js.items()}
+        latest_raw = latest_raw or js.get("latest_daily_raw") or js.get("date") or js.get("latest_daily")
+    save(DATA / "ratings_probe.json", {"at": NOW.isoformat(), "sample": probe})
+    if not latest_raw:
+        raise RuntimeError("닐슨 최신 날짜를 못 찾음 (data/ratings_probe.json 참고)")
+    m = re.search(r"(20\d\d)\D?(\d\d)\D?(\d\d)", str(latest_raw))
+    last = dt.date(int(m[1]), int(m[2]), int(m[3]))
+    sep = str(latest_raw)[4] if not str(latest_raw)[4].isdigit() else ""
+    for back in range(0, 14):
+        d = last - dt.timedelta(days=back)
         if str(d) in out["days"]:
             continue
         rows = []
-        for sub, kind in NIELSEN.items():
-            url = (f"https://www.nielsenkorea.co.kr/tv_terrestrial_day.asp?menu=Tit_1&sub_menu={sub}"
-                   f"&area=00&sYear={d:%Y}&sMonth={d:%m}&sDay={d:%d}")
-            r = S.get(url, timeout=20)
-            r.raise_for_status()
-            page = r.content.decode("utf-8", errors="replace")
-            if "\ufffd" in page[:5000]:
-                page = r.content.decode("euc-kr", errors="replace")
-            if f"{d:%Y.%m.%d}" not in page:
-                if back == 1:
-                    save(DATA / "ratings_probe.json", {"at": NOW.isoformat(), "url": url, "status": r.status_code, "len": len(page),
-                                                       "final": r.url, "dates": sorted(set(re.findall(r"20\d\d\.\d\d\.\d\d", page)))[:10],
-                                                       "head": re.sub(r"\s+", " ", txt(page))[:600],
-                                                       "api": [page[max(0, m.start() - 300):m.end() + 500] for m in re.finditer(r"fetch\(|\.ajax|XMLHttpRequest|/api/|\.json", page)][:8],
-                                                       "tabs": page[page.find("var TABS"):page.find("var TABS") + 2500] if "var TABS" in page else ""})
-                break
-            body = page.split("가구시청률")[1] if "가구시청률" in page else page
-            body = body.split("시청자수 TOP")[0]
-            for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", body, re.S):
-                tds = [txt(x) for x in re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S)]
-                if len(tds) == 4 and tds[0].isdigit():
-                    try:
-                        if float(tds[3]) > 60:          # 시청자수(천 명) 표가 섞이면 버림
-                            continue
-                        rows.append({"rank": int(tds[0]), "kind": kind, "channel": tds[1],
-                                     "program": tds[2], "rating": float(tds[3])})
-                    except ValueError:
-                        pass
+        for g, kind in NK_GROUP.items():
+            try:
+                js = S.get(NK_API, params={**base, "ch_group": g, "date": d.strftime(f"%Y{sep}%m{sep}%d")}, timeout=20,
+                           headers={"Referer": "https://www.nielsenkorea.co.kr/ratings/"}).json()
+            except Exception as e:
+                print(f"  (시청률 {d} {kind} 실패: {e})")
+                continue
+            for x in _nk_rows(js):
+                if x["rating"] <= 60:
+                    x["kind"] = kind
+                    rows.append(x)
         if rows:
             out["days"][str(d)] = rows
             print(f"[OK] 시청률 {d}: {len(rows)}개")

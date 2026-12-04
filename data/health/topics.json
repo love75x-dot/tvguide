@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:08:39.426445+09:00",
+ "updated": "2026-12-05T08:50:01.464723+09:00",
  "topics": [
   {
    "name": "독감",
@@ -415,11 +415,17 @@
   {
    "name": "폐암",
    "kind": "질환·증상",
-   "count": 9,
+   "count": 10,
    "angles": [
     "부작용"
    ],
    "items": [
+    {
+     "title": "타그리소 병용, 폐암 5년 생존율 41%…단독요법 대비 14.1%p↑",
+     "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70808",
+     "t": "2026-12-05T08:38:00+09:00",
+     "by": "medicopharma.co.kr"
+    },
     {
      "title": "[메디컬 인사이트 164회] '폐암'의 다양한 원인과 최신 치료법",
      "link": "https://www.ytn.co.kr/_ln/0103_202612042040021014",
@@ -443,12 +449,6 @@
      "link": "https://www.khan.co.kr/article/202612041321001",
      "t": "2026-12-04T13:21:00+09:00",
      "by": "khan.co.kr"
-    },
-    {
-     "title": "보로노이, 차세대 폐암 표적항암제 'VRN11' 국내 1b·2상 IND 승인…1차 ...",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=305677",
-     "t": "2026-12-04T11:32:00+09:00",
-     "by": "widedaily.com"
     }
    ]
   },
@@ -613,6 +613,47 @@
    ]
   },
   {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "[초점] 비만약의 치매 치료 도전…임상 실패에도 연구는 계속된다",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=423441",
+     "t": "2026-12-05T08:48:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "입술에 자꾸 물집 잡히는 사람, 치매 위험 높다?",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=581118&class=27&grp=",
+     "t": "2026-12-04T12:32:00+09:00",
+     "by": "joseilbo.com"
+    },
+    {
+     "title": "[허프 US] 하루 커피 한 잔, 치매 예방에 도움 된다 : 너무 많이 마실 필...",
+     "link": "https://www.huffingtonpost.kr/article/262666",
+     "t": "2026-12-04T11:06:00+09:00",
+     "by": "huffingtonpost.kr"
+    },
+    {
+     "title": "뇌졸중 겪고 회복하면 안심해도 될까⋯치매 위험 여전히 두 배 이상",
+     "link": "https://kormedi.com/?p=2918139",
+     "t": "2026-12-03T19:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "은행엽엑스 급여 재평가…치매 유지·혈관질환 축소",
+     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172325&ref=naverpc",
+     "t": "2026-12-03T17:50:00+09:00",
+     "by": "medicaltimes.com"
+    }
+   ]
+  },
+  {
    "name": "커피",
    "kind": "식품·제철",
    "count": 7,
@@ -691,47 +732,6 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769887",
      "t": "2026-12-02T12:14:00+09:00",
      "by": "gukjenews.com"
-    }
-   ]
-  },
-  {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "입술에 자꾸 물집 잡히는 사람, 치매 위험 높다?",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=581118&class=27&grp=",
-     "t": "2026-12-04T12:32:00+09:00",
-     "by": "joseilbo.com"
-    },
-    {
-     "title": "[허프 US] 하루 커피 한 잔, 치매 예방에 도움 된다 : 너무 많이 마실 필...",
-     "link": "https://www.huffingtonpost.kr/article/262666",
-     "t": "2026-12-04T11:06:00+09:00",
-     "by": "huffingtonpost.kr"
-    },
-    {
-     "title": "뇌졸중 겪고 회복하면 안심해도 될까⋯치매 위험 여전히 두 배 이상",
-     "link": "https://kormedi.com/?p=2918139",
-     "t": "2026-12-03T19:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "은행엽엑스 급여 재평가…치매 유지·혈관질환 축소",
-     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172325&ref=naverpc",
-     "t": "2026-12-03T17:50:00+09:00",
-     "by": "medicaltimes.com"
-    },
-    {
-     "title": "뇌졸중 후 치매 발생률 21.5% 감소…첫해 위험은 여전히 2배 넘어",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629156",
-     "t": "2026-12-03T13:36:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },

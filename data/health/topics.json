@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:08:34.530785+09:00",
+ "updated": "2026-12-04T18:10:56.620818+09:00",
  "topics": [
   {
    "name": "독감",
@@ -48,10 +48,16 @@
    "count": 26,
    "angles": [
     "에 좋은",
-    "효능",
-    "먹는 법"
+    "먹는 법",
+    "효능"
    ],
    "items": [
+    {
+     "title": "밥에 곁들여 먹으면 특히 도움 된다… 혈당 딱 잡아주는 '이 채소'",
+     "link": "https://www.wikitree.co.kr/articles/1180391",
+     "t": "2026-12-04T17:30:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "혈당 잡는 데 효과적… 겨울에 먹으면 더 좋은 ' 음식 ' 2가지",
      "link": "https://www.wikitree.co.kr/articles/1180369",
@@ -75,12 +81,6 @@
      "link": "https://www.mt.co.kr/thebio/2026/12/04/2026120411134925510",
      "t": "2026-12-04T11:34:00+09:00",
      "by": "mt.co.kr"
-    },
-    {
-     "title": "“매일 먹는 것 중에...” 의사가 경고한 '라면보다 혈당 더 올리는' 음...",
-     "link": "https://www.wikitree.co.kr/articles/1180338",
-     "t": "2026-12-04T11:32:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -126,6 +126,47 @@
    ]
   },
   {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 16,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "고혈압 기준 미만에서도 혈압 높으면 죽상경화 더 진행",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629543",
+     "t": "2026-12-04T18:04:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "고혈압·당뇨병 초기 증상 없는 경우 많아…정기 건강검진으로 관리 해야",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=97536",
+     "t": "2026-12-04T13:08:00+09:00",
+     "by": "eroun.net"
+    },
+    {
+     "title": "우리 동네 고혈압·당뇨병 관리센터 언제 생기나",
+     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261922",
+     "t": "2026-12-04T11:40:00+09:00",
+     "by": "womaneconomy.co.kr"
+    },
+    {
+     "title": "고혈압·당뇨병 유발하는 '부신 종양'… 등쪽으로 접근해 최소침습 수술",
+     "link": "https://www.ikunkang.com/news/articleView.html?idxno=51962",
+     "t": "2026-12-04T09:00:00+09:00",
+     "by": "ikunkang.com"
+    },
+    {
+     "title": "\"병원에선 정상인데 집에선 고혈압?\"…'가면고혈압'vs'백의고혈압', 구별...",
+     "link": "https://www.sportschosun.com/life/2026-12-03/202612030100024030001517",
+     "t": "2026-12-03T16:36:00+09:00",
+     "by": "sportschosun.com"
+    }
+   ]
+  },
+  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 16,
@@ -162,47 +203,6 @@
      "link": "https://www.handmk.com/news/articleView.html?idxno=45774",
      "t": "2026-12-04T10:04:00+09:00",
      "by": "handmk.com"
-    }
-   ]
-  },
-  {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 15,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "고혈압·당뇨병 초기 증상 없는 경우 많아…정기 건강검진으로 관리 해야",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=97536",
-     "t": "2026-12-04T13:08:00+09:00",
-     "by": "eroun.net"
-    },
-    {
-     "title": "우리 동네 고혈압·당뇨병 관리센터 언제 생기나",
-     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261922",
-     "t": "2026-12-04T11:40:00+09:00",
-     "by": "womaneconomy.co.kr"
-    },
-    {
-     "title": "고혈압·당뇨병 유발하는 '부신 종양'… 등쪽으로 접근해 최소침습 수술",
-     "link": "https://www.ikunkang.com/news/articleView.html?idxno=51962",
-     "t": "2026-12-04T09:00:00+09:00",
-     "by": "ikunkang.com"
-    },
-    {
-     "title": "\"병원에선 정상인데 집에선 고혈압?\"…'가면고혈압'vs'백의고혈압', 구별...",
-     "link": "https://www.sportschosun.com/life/2026-12-03/202612030100024030001517",
-     "t": "2026-12-03T16:36:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "잇몸병, 고혈압 위험과도 연관…올바른 양치와 정기검진 중요",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141376",
-     "t": "2026-12-03T09:56:00+09:00",
-     "by": "e-science.co.kr"
     }
    ]
   },
@@ -332,11 +332,10 @@
   {
    "name": "비염",
    "kind": "질환·증상",
-   "count": 11,
+   "count": 10,
    "angles": [
     "부작용",
-    "에 좋은",
-    "효능"
+    "에 좋은"
    ],
    "items": [
     {
@@ -486,6 +485,48 @@
      "link": "https://www.sentv.co.kr/article/view/sentv202612040040",
      "t": "2026-12-04T09:42:00+09:00",
      "by": "sentv.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "고혈압 기준 미만에서도 혈압 높으면 죽상경화 더 진행",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629543",
+     "t": "2026-12-04T18:04:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "어린이·청소년, 카페인 위험한 이유…한 번 섭취 에도 혈압 상승",
+     "link": "https://www.hankyung.com/article/2026120405827",
+     "t": "2026-12-04T17:51:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "혈압 140 안 넘으면 괜찮다?⋯6년 뒤 혈관 살펴보니",
+     "link": "https://kormedi.com/?p=2918912",
+     "t": "2026-12-04T17:04:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "청소년 카페인 적정량 내 섭취 해도 혈압 상승, 국제 연구 확인",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888077",
+     "t": "2026-12-04T10:04:00+09:00",
+     "by": "gokorea.kr"
+    },
+    {
+     "title": "국물까지 먹는 습관, 혈압에 어떤 영향 줄까? [근거에 기반한 시대 건강 ...",
+     "link": "https://www.sidae.com/article/2026120315102080019",
+     "t": "2026-12-04T05:00:00+09:00",
+     "by": "sidae.com"
     }
    ]
   },
@@ -651,48 +692,6 @@
      "link": "http://www.whosaeng.com/175840",
      "t": "2026-12-02T11:20:00+09:00",
      "by": "whosaeng.com"
-    }
-   ]
-  },
-  {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "먹는 법",
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "혈압 140 안 넘으면 괜찮다?⋯6년 뒤 혈관 살펴보니",
-     "link": "https://kormedi.com/?p=2918912",
-     "t": "2026-12-04T17:04:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "청소년 카페인 적정량 내 섭취 해도 혈압 상승, 국제 연구 확인",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888077",
-     "t": "2026-12-04T10:04:00+09:00",
-     "by": "gokorea.kr"
-    },
-    {
-     "title": "국물까지 먹는 습관, 혈압에 어떤 영향 줄까? [근거에 기반한 시대 건강 ...",
-     "link": "https://www.sidae.com/article/2026120315102080019",
-     "t": "2026-12-04T05:00:00+09:00",
-     "by": "sidae.com"
-    },
-    {
-     "title": "“아침에 눈 뜨자마자 이불 안에서 하세요”… 혈압 낮추는 동작 5가지",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/03/2026120302475.html",
-     "t": "2026-12-04T04:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "혈압 높은데 혈관까지 딱딱하다면⋯당뇨병 발병 위험 약 3배",
-     "link": "https://kormedi.com/?p=2917561",
-     "t": "2026-12-03T11:04:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },

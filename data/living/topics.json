@@ -1,15 +1,33 @@
 {
- "updated": "2026-12-04T22:10:42.073072+09:00",
+ "updated": "2026-12-04T23:08:39.537347+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 202,
+   "count": 205,
    "angles": [
     "절약",
     "주의"
    ],
    "items": [
+    {
+     "title": "전남광주통합특별시, ' 김장 김치 890박스'... 옛 전남권까지 나눔 확대",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=518091",
+     "t": "2026-12-04T22:54:00+09:00",
+     "by": "newsworker.co.kr"
+    },
+    {
+     "title": "BNK경남은행, 연말 맞아 1억9000만원 규모 김장 나눔 … 취약계층 6121세...",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93233",
+     "t": "2026-12-04T22:46:00+09:00",
+     "by": "worktoday.co.kr"
+    },
+    {
+     "title": "\"♥임요환? 귀한 사람..살림 안 시켜\" 김가연, 김장 레시피 공개",
+     "link": "http://www.osen.co.kr/article/G1112919353",
+     "t": "2026-12-04T22:44:00+09:00",
+     "by": "osen.co.kr"
+    },
     {
      "title": "대성청정에너지, 안동서 '사랑의 김장 나눔'",
      "link": "http://andongmbc.co.kr/adboard/NewsView86105",
@@ -21,24 +39,6 @@
      "link": "https://www.ubc.co.kr/news/28727/",
      "t": "2026-12-04T20:56:00+09:00",
      "by": "ubc.co.kr"
-    },
-    {
-     "title": "한국도로공사 광주전남본부, 김장 김치 450가구 전달…재료비 500만원 후...",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=2026120416351731256d16d784a7_7",
-     "t": "2026-12-04T20:30:00+09:00",
-     "by": "thepowernews.co.kr"
-    },
-    {
-     "title": "민주당 전남광주통합특별시당, 김장 김치 2000포기 담가 취약계층 지원",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612041506116645caa2b7671d_7",
-     "t": "2026-12-04T20:18:00+09:00",
-     "by": "thepowernews.co.kr"
-    },
-    {
-     "title": "한국기행 '겨울, 3초 전' 5부…해발 930m, 김장 원정대",
-     "link": "https://www.wikitree.co.kr/articles/1180398",
-     "t": "2026-12-04T20:04:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -240,6 +240,32 @@
    ]
   },
   {
+   "name": "관리비",
+   "kind": "생활비·절약",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "아파트 관리비 33조 원 시대…추적60분, 관리비 횡령·입찰 담합 실태 추...",
+     "link": "https://www.lecturernews.com/news/articleView.html?idxno=214954",
+     "t": "2026-12-04T22:22:00+09:00",
+     "by": "lecturernews.com"
+    },
+    {
+     "title": "[아파트 공화국의 권력자들②] 관리소장까지 겸직한 회장… 관리비 를 '쌈...",
+     "link": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525987",
+     "t": "2026-12-03T23:18:00+09:00",
+     "by": "ilyoseoul.co.kr"
+    },
+    {
+     "title": "고병수 대구시의원, 지하도상가 간접 관리비 미정산·관리 사각지대 개선...",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=133462",
+     "t": "2026-12-03T18:38:00+09:00",
+     "by": "pennmike.com"
+    }
+   ]
+  },
+  {
    "name": "장보기",
    "kind": "생활비·절약",
    "count": 3,
@@ -357,26 +383,6 @@
      "link": "https://www.segye.com/newsView/20261126518302?OutUrl=naver",
      "t": "2026-12-03T14:19:00+09:00",
      "by": "segye.com"
-    }
-   ]
-  },
-  {
-   "name": "관리비",
-   "kind": "생활비·절약",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "[아파트 공화국의 권력자들②] 관리소장까지 겸직한 회장… 관리비 를 '쌈...",
-     "link": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525987",
-     "t": "2026-12-03T23:18:00+09:00",
-     "by": "ilyoseoul.co.kr"
-    },
-    {
-     "title": "고병수 대구시의원, 지하도상가 간접 관리비 미정산·관리 사각지대 개선...",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=133462",
-     "t": "2026-12-03T18:38:00+09:00",
-     "by": "pennmike.com"
     }
    ]
   },

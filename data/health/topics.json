@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:10:42.073072+09:00",
+ "updated": "2026-12-04T23:08:39.537347+09:00",
  "topics": [
   {
    "name": "독감",
@@ -86,13 +86,19 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 24,
+   "count": 25,
    "angles": [
     "에 좋은",
     "먹는 법",
     "효능"
    ],
    "items": [
+    {
+     "title": "“커피 당장 끊었다” 건강 검진 결과에 깜짝 놀란 인교진…혈당 관리 위...",
+     "link": "https://www.sedaily.com/article/20123084?ref=naver",
+     "t": "2026-12-04T22:52:00+09:00",
+     "by": "sedaily.com"
+    },
     {
      "title": "혈당 ·카페인·칼로리 걱정 뚝 … 광동제약, '비타500 에너지' 출시",
      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/01/2026120150092.html",
@@ -116,12 +122,47 @@
      "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34213",
      "t": "2026-12-04T15:56:00+09:00",
      "by": "jhealthmedia.joins.com"
+    }
+   ]
+  },
+  {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 16,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "양치할 때 피 나는 잇몸, 그냥 넘기면 안되는 뜻밖의 이유…‘고혈압’...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/03/20261203500229?wlog_tag3=naver",
+     "t": "2026-12-04T22:30:00+09:00",
+     "by": "seoul.co.kr"
     },
     {
-     "title": "美 메디케어, 혈당 기기 급여 문턱 높였다…덱스콤 15%·애보트 4% 동반 ...",
-     "link": "https://www.g-enews.com/view.php?ud=202612041408227098fda4f5ab74_1",
-     "t": "2026-12-04T14:32:00+09:00",
-     "by": "g-enews.com"
+     "title": "고혈압 기준 미만에서도 혈압 높으면 죽상경화 더 진행",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629543",
+     "t": "2026-12-04T18:04:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "고혈압·당뇨병 초기 증상 없는 경우 많아…정기 건강검진으로 관리 해야",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=97536",
+     "t": "2026-12-04T13:08:00+09:00",
+     "by": "eroun.net"
+    },
+    {
+     "title": "우리 동네 고혈압·당뇨병 관리센터 언제 생기나",
+     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261922",
+     "t": "2026-12-04T11:40:00+09:00",
+     "by": "womaneconomy.co.kr"
+    },
+    {
+     "title": "고혈압·당뇨병 유발하는 '부신 종양'… 등쪽으로 접근해 최소침습 수술",
+     "link": "https://www.ikunkang.com/news/articleView.html?idxno=51962",
+     "t": "2026-12-04T09:00:00+09:00",
+     "by": "ikunkang.com"
     }
    ]
   },
@@ -162,47 +203,6 @@
      "link": "https://www.handmk.com/news/articleView.html?idxno=45774",
      "t": "2026-12-04T10:04:00+09:00",
      "by": "handmk.com"
-    }
-   ]
-  },
-  {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 15,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "고혈압 기준 미만에서도 혈압 높으면 죽상경화 더 진행",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629543",
-     "t": "2026-12-04T18:04:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "고혈압·당뇨병 초기 증상 없는 경우 많아…정기 건강검진으로 관리 해야",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=97536",
-     "t": "2026-12-04T13:08:00+09:00",
-     "by": "eroun.net"
-    },
-    {
-     "title": "우리 동네 고혈압·당뇨병 관리센터 언제 생기나",
-     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261922",
-     "t": "2026-12-04T11:40:00+09:00",
-     "by": "womaneconomy.co.kr"
-    },
-    {
-     "title": "고혈압·당뇨병 유발하는 '부신 종양'… 등쪽으로 접근해 최소침습 수술",
-     "link": "https://www.ikunkang.com/news/articleView.html?idxno=51962",
-     "t": "2026-12-04T09:00:00+09:00",
-     "by": "ikunkang.com"
-    },
-    {
-     "title": "\"병원에선 정상인데 집에선 고혈압?\"…'가면고혈압'vs'백의고혈압', 구별...",
-     "link": "https://www.sportschosun.com/life/2026-12-03/202612030100024030001517",
-     "t": "2026-12-03T16:36:00+09:00",
-     "by": "sportschosun.com"
     }
    ]
   },
@@ -289,47 +289,6 @@
    ]
   },
   {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 10,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "[초점] 혈당 만 낮추던 시대는 끝났다…당뇨·심장·신장 통합치료 부상",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=423378",
-     "t": "2026-12-04T11:08:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "'마른 당뇨'가 더 위험?… 저체중일수록 위장관암 사망 위험 높아",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70939",
-     "t": "2026-12-03T16:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "[Dr. 허지만의 진료실 이야기] 임신성 당뇨 검사가 지금의 형태로 정립...",
-     "link": "https://www.huffingtonpost.kr/article/262635",
-     "t": "2026-12-03T15:40:00+09:00",
-     "by": "huffingtonpost.kr"
-    },
-    {
-     "title": "당뇨 환자, 무조건 살 빼라?…\"위장관암 사망 위험 저체중일 때 더 높다...",
-     "link": "https://news.jtbc.co.kr/article/NB12330994?influxDiv=NAVER",
-     "t": "2026-12-02T16:51:00+09:00",
-     "by": "jtbc.co.kr"
-    },
-    {
-     "title": "소녀시대 유리, ‘당뇨 전단계’ 진단?…말라도 조심해야 하는 이유",
-     "link": "https://kormedi.com/?p=2917211",
-     "t": "2026-12-02T16:10:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
    "name": "비염",
    "kind": "질환·증상",
    "count": 10,
@@ -408,6 +367,47 @@
      "title": "혈압 140 안 넘으면 괜찮다?⋯6년 뒤 혈관 살펴보니",
      "link": "https://kormedi.com/?p=2918912",
      "t": "2026-12-04T17:04:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "[초점] 혈당 만 낮추던 시대는 끝났다…당뇨·심장·신장 통합치료 부상",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=423378",
+     "t": "2026-12-04T11:08:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "'마른 당뇨'가 더 위험?… 저체중일수록 위장관암 사망 위험 높아",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70939",
+     "t": "2026-12-03T16:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "[Dr. 허지만의 진료실 이야기] 임신성 당뇨 검사가 지금의 형태로 정립...",
+     "link": "https://www.huffingtonpost.kr/article/262635",
+     "t": "2026-12-03T15:40:00+09:00",
+     "by": "huffingtonpost.kr"
+    },
+    {
+     "title": "당뇨 환자, 무조건 살 빼라?…\"위장관암 사망 위험 저체중일 때 더 높다...",
+     "link": "https://news.jtbc.co.kr/article/NB12330994?influxDiv=NAVER",
+     "t": "2026-12-02T16:51:00+09:00",
+     "by": "jtbc.co.kr"
+    },
+    {
+     "title": "소녀시대 유리, ‘당뇨 전단계’ 진단?…말라도 조심해야 하는 이유",
+     "link": "https://kormedi.com/?p=2917211",
+     "t": "2026-12-02T16:10:00+09:00",
      "by": "kormedi.com"
     }
    ]
@@ -613,6 +613,48 @@
    ]
   },
   {
+   "name": "커피",
+   "kind": "식품·제철",
+   "count": 7,
+   "angles": [
+    "먹는 법",
+    "효능",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "“커피 당장 끊었다” 건강 검진 결과에 깜짝 놀란 인교진…혈당 관리 위...",
+     "link": "https://www.sedaily.com/article/20123084?ref=naver",
+     "t": "2026-12-04T22:52:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "커피 vs 말차, 건강에 더 좋은 건?⋯“항산화 효과는 ‘이 음료’가 앞...",
+     "link": "https://kormedi.com/?p=2918183",
+     "t": "2026-12-04T16:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "매일 마시는 커피, 건강 챙기며 즐기는 ‘7가지 방법’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401593.html",
+     "t": "2026-12-04T13:19:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "[허프 US] 하루 커피 한 잔, 치매 예방에 도움 된다 : 너무 많이 마실 필...",
+     "link": "https://www.huffingtonpost.kr/article/262666",
+     "t": "2026-12-04T11:06:00+09:00",
+     "by": "huffingtonpost.kr"
+    },
+    {
+     "title": "달라진 한국인 커피 입맛, 알고보니 원두커피 섭취 비율 8년 새 1.6배로 ...",
+     "link": "https://sports.khan.co.kr/article/202612040014013?pt=nv",
+     "t": "2026-12-04T00:15:00+09:00",
+     "by": "sports.khan.co.kr"
+    }
+   ]
+  },
+  {
    "name": "치매",
    "kind": "질환·증상",
    "count": 6,
@@ -650,48 +692,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629156",
      "t": "2026-12-03T13:36:00+09:00",
      "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "커피",
-   "kind": "식품·제철",
-   "count": 6,
-   "angles": [
-    "먹는 법",
-    "효능",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "커피 vs 말차, 건강에 더 좋은 건?⋯“항산화 효과는 ‘이 음료’가 앞...",
-     "link": "https://kormedi.com/?p=2918183",
-     "t": "2026-12-04T16:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "매일 마시는 커피, 건강 챙기며 즐기는 ‘7가지 방법’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401593.html",
-     "t": "2026-12-04T13:19:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "[허프 US] 하루 커피 한 잔, 치매 예방에 도움 된다 : 너무 많이 마실 필...",
-     "link": "https://www.huffingtonpost.kr/article/262666",
-     "t": "2026-12-04T11:06:00+09:00",
-     "by": "huffingtonpost.kr"
-    },
-    {
-     "title": "달라진 한국인 커피 입맛, 알고보니 원두커피 섭취 비율 8년 새 1.6배로 ...",
-     "link": "https://sports.khan.co.kr/article/202612040014013?pt=nv",
-     "t": "2026-12-04T00:15:00+09:00",
-     "by": "sports.khan.co.kr"
-    },
-    {
-     "title": "한국인 커피 입맛 달라졌다…원두커피 섭취 비율 8년 새 1.6배로",
-     "link": "http://www.whosaeng.com/175840",
-     "t": "2026-12-02T11:20:00+09:00",
-     "by": "whosaeng.com"
     }
    ]
   },

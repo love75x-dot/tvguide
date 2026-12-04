@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04T15:10:48.692107+09:00",
+ "updated": "2026-12-04T16:08:37.642829+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 38,
+   "count": 37,
    "angles": [
     "에 좋은",
     "부작용"
@@ -45,12 +45,17 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 31,
+   "count": 28,
    "angles": [
-    "에 좋은",
-    "부작용"
+    "에 좋은"
    ],
    "items": [
+    {
+     "title": "혈당은 완만하게, 영양은 풍부하게…주목할 식품 3",
+     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34213",
+     "t": "2026-12-04T15:56:00+09:00",
+     "by": "jhealthmedia.joins.com"
+    },
     {
      "title": "美 메디케어, 혈당 기기 급여 문턱 높였다…덱스콤 15%·애보트 4% 동반 ...",
      "link": "https://www.g-enews.com/view.php?ud=202612041408227098fda4f5ab74_1",
@@ -74,24 +79,24 @@
      "link": "https://www.medipana.com/news/articleView.html?idxno=423378",
      "t": "2026-12-04T11:08:00+09:00",
      "by": "medipana.com"
-    },
-    {
-     "title": "[중국 특징주] 中 연속 혈당 측정기 업체, 내수 가격 경쟁 피해 유럽 시장...",
-     "link": "https://www.newspim.com/news/view/20261204000282",
-     "t": "2026-12-04T09:43:00+09:00",
-     "by": "newspim.com"
     }
    ]
   },
   {
    "name": "NMN",
    "kind": "영양제",
-   "count": 24,
+   "count": 25,
    "angles": [
     "효능",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "\"먹으면 주름 펴진다더니\"…NMN 식품 20개 중 16개 부당광고",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114426",
+     "t": "2026-12-04T15:31:00+09:00",
+     "by": "kizmom.com"
+    },
     {
      "title": "'저속노화' 열풍에 편승한 NMN 식품 …부당·과장광고 확인",
      "link": "https://www.cstimes.com/news/articleView.html?idxno=730723",
@@ -115,19 +120,13 @@
      "link": "http://www.yonhapnewstv.co.kr/news/MYH20261204004607h7e",
      "t": "2026-12-04T00:46:00+09:00",
      "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "NMN 내세운 ‘저속노화’ 상술…항노화 성분조차 없었다",
-     "link": "https://wemakenews.co.kr/news/view.php?no=27007",
-     "t": "2026-12-03T22:30:00+09:00",
-     "by": "wemakenews.co.kr"
     }
    ]
   },
   {
    "name": "수면",
    "kind": "운동·생활",
-   "count": 17,
+   "count": 16,
    "angles": [
     "부작용"
    ],
@@ -167,7 +166,7 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 16,
+   "count": 15,
    "angles": [
     "부작용",
     "에 좋은"
@@ -288,6 +287,48 @@
    ]
   },
   {
+   "name": "비염",
+   "kind": "질환·증상",
+   "count": 11,
+   "angles": [
+    "부작용",
+    "에 좋은",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "일반담배·전자담배 이중흡연, 알레르기 비염 위험 높여",
+     "link": "https://www.naeil.com/news/read/611269?ref=naver",
+     "t": "2026-12-04T15:16:00+09:00",
+     "by": "naeil.com"
+    },
+    {
+     "title": "[한입 지식] 연초·전자담배 '이중흡연', 비염 위험 2.37배",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102611",
+     "t": "2026-12-04T09:04:00+09:00",
+     "by": "newsian.co.kr"
+    },
+    {
+     "title": "자생한방병원 \"일반 담배에 전자담배 병행하면 비염 위험 최대 2.37배↑...",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=730629",
+     "t": "2026-12-04T03:24:00+09:00",
+     "by": "cstimes.com"
+    },
+    {
+     "title": "자생한방병원 \"일반 담배·전자담배 이중흡연, 알레르기 비염 위험 높여...",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215567",
+     "t": "2026-12-04T01:06:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "\"담배 줄이려 전자담배 피웠는데\"…'이중흡연' 시 비염 위험 최대 2.37배",
+     "link": "https://www.sportschosun.com/life/2026-12-03/202612040100025060001575",
+     "t": "2026-12-04T01:01:00+09:00",
+     "by": "sportschosun.com"
+    }
+   ]
+  },
+  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 11,
@@ -325,48 +366,6 @@
      "link": "https://www.k-health.com/news/articleView.html?idxno=102608",
      "t": "2026-12-03T11:54:00+09:00",
      "by": "k-health.com"
-    }
-   ]
-  },
-  {
-   "name": "비염",
-   "kind": "질환·증상",
-   "count": 10,
-   "angles": [
-    "부작용",
-    "에 좋은",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "[한입 지식] 연초·전자담배 '이중흡연', 비염 위험 2.37배",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102611",
-     "t": "2026-12-04T09:04:00+09:00",
-     "by": "newsian.co.kr"
-    },
-    {
-     "title": "자생한방병원 \"일반 담배에 전자담배 병행하면 비염 위험 최대 2.37배↑...",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=730629",
-     "t": "2026-12-04T03:24:00+09:00",
-     "by": "cstimes.com"
-    },
-    {
-     "title": "자생한방병원 \"일반 담배·전자담배 이중흡연, 알레르기 비염 위험 높여...",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215567",
-     "t": "2026-12-04T01:06:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "\"담배 줄이려 전자담배 피웠는데\"…'이중흡연' 시 비염 위험 최대 2.37배",
-     "link": "https://www.sportschosun.com/life/2026-12-03/202612040100025060001575",
-     "t": "2026-12-04T01:01:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "비염 탓 주르륵 흐르는 콧물… 담배 끊고 코 세척하면 증상 완화에 도움",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/03/2026120303186.html",
-     "t": "2026-12-03T18:05:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -409,47 +408,6 @@
      "link": "https://www.pharmnews.com/news/articleView.html?idxno=308529",
      "t": "2026-12-02T10:38:00+09:00",
      "by": "pharmnews.com"
-    }
-   ]
-  },
-  {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "유기농 ‘당근 주스’ 3주 마셨더니⋯ 대장암과 염증 신호 ‘뚝’",
-     "link": "https://kormedi.com/?p=2917035",
-     "t": "2026-12-04T07:01:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "중장년 식탁, 대장암 경고등 비상",
-     "link": "https://bravo.etoday.co.kr/view/atc_view/20653",
-     "t": "2026-12-03T10:30:00+09:00",
-     "by": "bravo.etoday.co.kr"
-    },
-    {
-     "title": "서울송도병원, 자가 면역세포 1상 임상시험 국제학술지 발표…대장암 후...",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145074",
-     "t": "2026-12-03T10:02:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "[ 건강 365] 배변 습관 달라졌다면? 대장암 의심",
-     "link": "https://news.knn.co.kr/news/article/195257",
-     "t": "2026-12-02T17:40:00+09:00",
-     "by": "knn.co.kr"
-    },
-    {
-     "title": "당뇨병 있으면서 저체중 심하면··· 식도암·위암·대장암 사망 위험 ...",
-     "link": "https://www.khan.co.kr/article/202612021443001",
-     "t": "2026-12-02T14:43:00+09:00",
-     "by": "khan.co.kr"
     }
    ]
   },
@@ -532,9 +490,91 @@
    ]
   },
   {
-   "name": "감기",
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 7,
+   "angles": [
+    "에 좋은",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "노타, 아마존 AI모델 '에르고' 다이어트 ...B200 GPU 절반으로 줄여",
+     "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/04/2026120480168.html",
+     "t": "2026-12-04T15:52:00+09:00",
+     "by": "dizzotv.com"
+    },
+    {
+     "title": "정지소, 확 달라진 분위기로 시선 집중…성형설vs 다이어트 '갑론을박'",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796358212532055006",
+     "t": "2026-12-04T14:16:00+09:00",
+     "by": "celuvmedia.com"
+    },
+    {
+     "title": "“다이어트에 좋은데” 녹차에 많은 ‘이 성분’⋯잘못 먹으면 간 망가...",
+     "link": "https://kormedi.com/?p=2918048",
+     "t": "2026-12-04T12:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "공공기관도 에너지 다이어트 …동서발전, 효율화 모델 확산 나서",
+     "link": "https://www.g-enews.com/view.php?ud=20261204065743510ea13369bfa_1",
+     "t": "2026-12-04T07:02:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "급격한 다이어트 , 초기 체중 감소량 중 단백질 손실 비중 2배 높여",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629085",
+     "t": "2026-12-03T18:56:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "대장암",
    "kind": "질환·증상",
    "count": 7,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "유기농 ‘당근 주스’ 3주 마셨더니⋯ 대장암과 염증 신호 ‘뚝’",
+     "link": "https://kormedi.com/?p=2917035",
+     "t": "2026-12-04T07:01:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "중장년 식탁, 대장암 경고등 비상",
+     "link": "https://bravo.etoday.co.kr/view/atc_view/20653",
+     "t": "2026-12-03T10:30:00+09:00",
+     "by": "bravo.etoday.co.kr"
+    },
+    {
+     "title": "서울송도병원, 자가 면역세포 1상 임상시험 국제학술지 발표…대장암 후...",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145074",
+     "t": "2026-12-03T10:02:00+09:00",
+     "by": "medisobizanews.com"
+    },
+    {
+     "title": "[ 건강 365] 배변 습관 달라졌다면? 대장암 의심",
+     "link": "https://news.knn.co.kr/news/article/195257",
+     "t": "2026-12-02T17:40:00+09:00",
+     "by": "knn.co.kr"
+    },
+    {
+     "title": "당뇨병 있으면서 저체중 심하면··· 식도암·위암·대장암 사망 위험 ...",
+     "link": "https://www.khan.co.kr/article/202612021443001",
+     "t": "2026-12-02T14:43:00+09:00",
+     "by": "khan.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 6,
    "angles": [],
    "items": [
     {
@@ -572,7 +612,7 @@
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 7,
+   "count": 6,
    "angles": [
     "부작용",
     "에 좋은"
@@ -611,56 +651,21 @@
    ]
   },
   {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 6,
-   "angles": [
-    "에 좋은",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "정지소, 확 달라진 분위기로 시선 집중…성형설vs 다이어트 '갑론을박'",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796358212532055006",
-     "t": "2026-12-04T14:16:00+09:00",
-     "by": "celuvmedia.com"
-    },
-    {
-     "title": "“다이어트에 좋은데” 녹차에 많은 ‘이 성분’⋯잘못 먹으면 간 망가...",
-     "link": "https://kormedi.com/?p=2918048",
-     "t": "2026-12-04T12:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "공공기관도 에너지 다이어트 …동서발전, 효율화 모델 확산 나서",
-     "link": "https://www.g-enews.com/view.php?ud=20261204065743510ea13369bfa_1",
-     "t": "2026-12-04T07:02:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "급격한 다이어트 , 초기 체중 감소량 중 단백질 손실 비중 2배 높여",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629085",
-     "t": "2026-12-03T18:56:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "AI 신호에 ‘ 다이어트 식’ 차로 개선까지…고양시, ‘출퇴근 30분 단축’...",
-     "link": "https://www.sedaily.com/article/20121944?ref=naver",
-     "t": "2026-12-02T17:51:00+09:00",
-     "by": "sedaily.com"
-    }
-   ]
-  },
-  {
    "name": "커피",
    "kind": "식품·제철",
    "count": 6,
    "angles": [
     "먹는 법",
-    "에 좋은",
-    "부작용"
+    "효능",
+    "에 좋은"
    ],
    "items": [
+    {
+     "title": "커피 vs 말차, 건강에 더 좋은 건?⋯“항산화 효과는 ‘이 음료’가 앞...",
+     "link": "https://kormedi.com/?p=2918183",
+     "t": "2026-12-04T16:06:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "매일 마시는 커피, 건강 챙기며 즐기는 ‘7가지 방법’",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401593.html",
@@ -684,12 +689,47 @@
      "link": "http://www.whosaeng.com/175840",
      "t": "2026-12-02T11:20:00+09:00",
      "by": "whosaeng.com"
+    }
+   ]
+  },
+  {
+   "name": "노로바이러스",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "노로바이러스, 음식 넘어 '사람 간 전파'가 주범",
+     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94047",
+     "t": "2026-12-04T15:44:00+09:00",
+     "by": "thereport.co.kr"
     },
     {
-     "title": "[리얼푸드] 한국인 커피 입맛 달라졌다…원두커피 섭취 율 8년 새 1.6배↑",
-     "link": "https://www.realfoods.co.kr/article/10956176?ref=naver",
-     "t": "2026-12-02T09:28:00+09:00",
-     "by": "realfoods.co.kr"
+     "title": "포천시보건소, 겨울철 노로바이러스 감염 예방 위한 위생관리 당부",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027176",
+     "t": "2026-12-04T10:30:00+09:00",
+     "by": "m-i.kr"
+    },
+    {
+     "title": "대구시, 겨울철 노로바이러스 감염 예방 위한 식품·개인위생 관리 당부",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2026333",
+     "t": "2026-12-02T16:06:00+09:00",
+     "by": "m-i.kr"
+    },
+    {
+     "title": "대구시, 겨울철 노로바이러스 감염증 주의 당부… 손 씻기·음식 익혀 먹...",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122498",
+     "t": "2026-12-02T14:46:00+09:00",
+     "by": "bbsi.co.kr"
+    },
+    {
+     "title": "대구 북구, 겨울철 노로바이러스 예방수칙 준수 당부",
+     "link": "https://www.kbsm.net/news/view.php?idx=544292",
+     "t": "2026-12-02T14:02:00+09:00",
+     "by": "kbsm.net"
     }
    ]
   },
@@ -770,41 +810,6 @@
    ]
   },
   {
-   "name": "노로바이러스",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "포천시보건소, 겨울철 노로바이러스 감염 예방 위한 위생관리 당부",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027176",
-     "t": "2026-12-04T10:30:00+09:00",
-     "by": "m-i.kr"
-    },
-    {
-     "title": "대구시, 겨울철 노로바이러스 감염 예방 위한 식품·개인위생 관리 당부",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2026333",
-     "t": "2026-12-02T16:06:00+09:00",
-     "by": "m-i.kr"
-    },
-    {
-     "title": "대구시, 겨울철 노로바이러스 감염증 주의 당부… 손 씻기·음식 익혀 먹...",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122498",
-     "t": "2026-12-02T14:46:00+09:00",
-     "by": "bbsi.co.kr"
-    },
-    {
-     "title": "대구 북구, 겨울철 노로바이러스 예방수칙 준수 당부",
-     "link": "https://www.kbsm.net/news/view.php?idx=544292",
-     "t": "2026-12-02T14:02:00+09:00",
-     "by": "kbsm.net"
-    }
-   ]
-  },
-  {
    "name": "우유",
    "kind": "식품·제철",
    "count": 4,
@@ -864,35 +869,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629168",
      "t": "2026-12-03T18:30:00+09:00",
      "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "대상포진",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "대구 군위군보건소, 대상포진 예방 접종 지원 연령 50세로 확대",
-     "link": "https://www.viva100.com/article/20261204500089",
-     "t": "2026-12-04T09:26:00+09:00",
-     "by": "viva100.com"
-    },
-    {
-     "title": "GSK 싱그릭스, 대상포진 넘어 심혈관 질환 예방 도전",
-     "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70795",
-     "t": "2026-12-04T07:50:00+09:00",
-     "by": "medicopharma.co.kr"
-    },
-    {
-     "title": "\"대상포진 위험 9배인데 조혈모세포이식 환자 백신 국가지원 대상서 빠...",
-     "link": "https://www.mk.co.kr/article/12222885",
-     "t": "2026-12-01T16:04:00+09:00",
-     "by": "mk.co.kr"
     }
    ]
   },
@@ -1078,6 +1054,28 @@
      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200378",
      "t": "2026-12-02T11:04:00+09:00",
      "by": "doctorsnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "김치",
+   "kind": "식품·제철",
+   "count": 2,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "알고보면 놀라운 김치의 효능 3가지 / 건강과 지혜 담긴 발효과학의 결...",
+     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37155",
+     "t": "2026-12-04T10:46:00+09:00",
+     "by": "topclass.chosun.com"
+    },
+    {
+     "title": "[리얼푸드] 항암부터 면역 기능까지…이왕이면 ‘이 김치’",
+     "link": "https://www.realfoods.co.kr/article/10957627?ref=naver",
+     "t": "2026-12-03T09:46:00+09:00",
+     "by": "realfoods.co.kr"
     }
    ]
   }

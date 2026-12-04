@@ -1,10 +1,136 @@
 {
- "updated": "2026-12-04T15:10:48.692107+09:00",
+ "updated": "2026-12-04T16:08:37.642829+09:00",
  "car": [
+  {
+   "name": "대우건설",
+   "count": 38,
+   "items": [
+    {
+     "title": "대우건설, AI·로봇으로 건설현장 혁신…측량부터 안전관리까지 자동화",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321563",
+     "t": "2026-12-04T15:58:00+09:00",
+     "by": "wolyo.co.kr"
+    },
+    {
+     "title": "대우건설, AI 건설기술 현장에 확대 적용…측량 로봇부터 안전관제까지",
+     "link": "https://www.donga.com/news/Economy/article/all/20261204/135144459/1",
+     "t": "2026-12-04T15:54:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "건설현장도 AI·로봇이 바꾼다···대우건설, 스마트건설 주도권 잡기",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161595",
+     "t": "2026-12-04T15:48:00+09:00",
+     "by": "smartbizn.com"
+    },
+    {
+     "title": "대우건설, AI·로봇 접목한 스마트건설 기술 6종 공개",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511291",
+     "t": "2026-12-04T15:34:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
+    {
+     "title": "대우건설, 자율주행 측량 로봇부터 AI 설계까지 스마트건설 기술 확대",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=202612041529345427205868f676_30",
+     "t": "2026-12-04T15:32:00+09:00",
+     "by": "beyondpost.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "로봇",
+   "count": 45,
+   "items": [
+    {
+     "title": "정부, 4년 내 로봇 1.5만대 공공에 투입··· 삼성·현대차·LG 등에 '단...",
+     "link": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308258",
+     "t": "2026-12-04T16:06:00+09:00",
+     "by": "greenpostkorea.co.kr"
+    },
+    {
+     "title": "대우건설, AI·로봇으로 건설현장 혁신…측량부터 안전관리까지 자동화",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321563",
+     "t": "2026-12-04T15:58:00+09:00",
+     "by": "wolyo.co.kr"
+    },
+    {
+     "title": "대우건설, AI 건설기술 현장에 확대 적용…측량 로봇부터 안전관제까지",
+     "link": "https://www.donga.com/news/Economy/article/all/20261204/135144459/1",
+     "t": "2026-12-04T15:54:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "건설현장도 AI·로봇이 바꾼다···대우건설, 스마트건설 주도권 잡기",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161595",
+     "t": "2026-12-04T15:48:00+09:00",
+     "by": "smartbizn.com"
+    },
+    {
+     "title": "로봇· 자율주행 ·콘텐츠 전면에… 글로벌 테크 판도 바뀐다",
+     "link": "https://www.mk.co.kr/article/12226229",
+     "t": "2026-12-04T15:45:00+09:00",
+     "by": "mk.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "수출",
+   "count": 43,
+   "items": [
+    {
+     "title": "현대무벡스, '7천만불 수출의 탑' 수상…수출 실적 전년比 86%↑",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027335",
+     "t": "2026-12-04T16:08:00+09:00",
+     "by": "m-i.kr"
+    },
+    {
+     "title": "현대무벡스, 4년만에 무역의 날 기념 수출의 탑 수상",
+     "link": "http://www.sisacast.kr/news/articleView.html?idxno=102795",
+     "t": "2026-12-04T16:04:00+09:00",
+     "by": "sisacast.kr"
+    },
+    {
+     "title": "GM 한국사업장, 수출 비중 98.5% 넘어⋯뷰익 추가하면 무너진 내수 살아...",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602749",
+     "t": "2026-12-04T16:00:00+09:00",
+     "by": "autodaily.co.kr"
+    },
+    {
+     "title": "현대무벡스, 美 공장 자동화 수요 잡았다…'7천만불 수출의 탑' 수상",
+     "link": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89596",
+     "t": "2026-12-04T15:58:00+09:00",
+     "by": "ekoreanews.co.kr"
+    },
+    {
+     "title": "반도체 수출 201% 폭증…韓 수출 1조달러",
+     "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200697",
+     "t": "2026-12-04T15:56:00+09:00",
+     "by": "mstoday.co.kr"
+    }
+   ]
+  },
   {
    "name": "현대차",
    "count": 39,
    "items": [
+    {
+     "title": "정부, 4년 내 로봇 1.5만대 공공에 투입··· 삼성·현대차·LG 등에 '단...",
+     "link": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308258",
+     "t": "2026-12-04T16:06:00+09:00",
+     "by": "greenpostkorea.co.kr"
+    },
+    {
+     "title": "현대차, 30년 만에 국내 신공장… 스마트팩토리 기대감↑",
+     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732835",
+     "t": "2026-12-04T15:40:00+09:00",
+     "by": "the-biz.co.kr"
+    },
+    {
+     "title": "현대차, 부분변경 '더 뉴 싼타페' 디자인 첫 공개 …전·후면에 'H-엣지 ...",
+     "link": "https://kbench.com/?q=node/283913",
+     "t": "2026-12-04T15:30:00+09:00",
+     "by": "kbench.com"
+    },
     {
      "title": "현대차 무뇨스, 취임 첫해의 '높은 문턱'…역성장 속 12월에 쏠린 눈 [김...",
      "link": "https://www.ajunews.com/view/20261204142152663",
@@ -16,60 +142,6 @@
      "link": "http://www.joseilbo.com/news/news_read.php?uid=581126&class=18&grp=",
      "t": "2026-12-04T14:51:00+09:00",
      "by": "joseilbo.com"
-    },
-    {
-     "title": "“2042년까지 중국차 못 들어온다” 美 초강수…현대차·기아 반사이익...",
-     "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065591472118484",
-     "t": "2026-12-04T14:40:00+09:00",
-     "by": "thedrive.co.kr"
-    },
-    {
-     "title": "하나증권 \" 전기차 생산 200만대 승부수\"…현대차·기아 국산차 지원에 ...",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511245",
-     "t": "2026-12-04T14:20:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "“운전석 비운 아이오닉 5”…현대차 모셔널, 美서 무인 로보택시 상용...",
-     "link": "https://www.mydaily.co.kr/page/view/2026120413583161259",
-     "t": "2026-12-04T14:03:00+09:00",
-     "by": "mydaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "로봇",
-   "count": 39,
-   "items": [
-    {
-     "title": "대우건설, 로봇 측량부터 AI 통번역까지 디지털 전환 추진",
-     "link": "https://www.bizwork.co.kr/news/articleView.html?idxno=421463",
-     "t": "2026-12-04T14:50:00+09:00",
-     "by": "bizwork.co.kr"
-    },
-    {
-     "title": "대우건설, 측량은 로봇이 하고 도면은 AI가 읽는다",
-     "link": "https://www.fetv.co.kr/news/articleView.html?idxno=314818",
-     "t": "2026-12-04T14:40:00+09:00",
-     "by": "fetv.co.kr"
-    },
-    {
-     "title": "대구가톨릭대, 칠곡 농기계 기업과 AI·로봇 산학협력 본격 시동",
-     "link": "http://www.breaknews.com/1256820",
-     "t": "2026-12-04T14:36:00+09:00",
-     "by": "breaknews.com"
-    },
-    {
-     "title": "대우건설, AI·로봇 활용 스마트건설 기술 확대…현장 생산성·안전 강화",
-     "link": "https://www.intn.co.kr/news/articleView.html?idxno=3000754",
-     "t": "2026-12-04T14:34:00+09:00",
-     "by": "intn.co.kr"
-    },
-    {
-     "title": "ATOMIX, 로보넥스트 2026서 로봇 자동화 솔루션 공개",
-     "link": "https://www.newspim.com/news/view/20261204000718",
-     "t": "2026-12-04T14:05:00+09:00",
-     "by": "newspim.com"
     }
    ]
   },
@@ -77,6 +149,18 @@
    "name": "무인 로보택시",
    "count": 20,
    "items": [
+    {
+     "title": "현대차그룹 모셔널, 미국서 완전 무인 로보택시 상용화",
+     "link": "https://www.mediapen.com/news/view/1142524",
+     "t": "2026-12-04T16:02:00+09:00",
+     "by": "mediapen.com"
+    },
+    {
+     "title": "모셔널, 美 라스베이거스서 완전 무인 로보택시 상용화",
+     "link": "https://www.news2day.co.kr/article/20261204500273",
+     "t": "2026-12-04T16:00:00+09:00",
+     "by": "news2day.co.kr"
+    },
     {
      "title": "현대차그룹 모셔널, 美라스베이거스서 완전 무인 '로보택시' 운행",
      "link": "https://www.ngetnews.com/news/articleView.html?idxno=556643",
@@ -94,61 +178,25 @@
      "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=206696",
      "t": "2026-12-04T14:34:00+09:00",
      "by": "sisaon.co.kr"
-    },
-    {
-     "title": "“운전석 비운 아이오닉 5”…현대차 모셔널, 美서 무인 로보택시 상용...",
-     "link": "https://www.mydaily.co.kr/page/view/2026120413583161259",
-     "t": "2026-12-04T14:03:00+09:00",
-     "by": "mydaily.co.kr"
-    },
-    {
-     "title": "모셔널, 美 라스베이거스서 무인 로보택시 상용 서비스 시작",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7197282",
-     "t": "2026-12-04T13:50:00+09:00",
-     "by": "weekly.hankooki.com"
-    }
-   ]
-  },
-  {
-   "name": "수출",
-   "count": 34,
-   "items": [
-    {
-     "title": "현대무벡스, 7천만불 수출의 탑 수상…스마트 물류시장 공략 가속",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173792",
-     "t": "2026-12-04T15:08:00+09:00",
-     "by": "choicenews.co.kr"
-    },
-    {
-     "title": "현대무벡스, ‘7000만불 수출의 탑’ 수상 영예…“선진시장 공략 성과...",
-     "link": "https://biz.heraldcorp.com/article/10959470?ref=naver",
-     "t": "2026-12-04T14:53:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "수출 1조 달러 시대…정부, '지속·상생·체감' 신무역·통상비전 제시",
-     "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977195&call_from=naver_news",
-     "t": "2026-12-04T14:49:00+09:00",
-     "by": "korea.kr"
-    },
-    {
-     "title": "현대무벡스, '7000만불 수출의 탑' 수상…북미·유럽 등 해외시장 확대",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448210",
-     "t": "2026-12-04T14:46:00+09:00",
-     "by": "econonews.co.kr"
-    },
-    {
-     "title": "현대무벡스, '7000만불 수출의 탑' 수상…글로벌 시장 공략 가속",
-     "link": "https://www.ajunews.com/view/20261204143648700",
-     "t": "2026-12-04T14:42:00+09:00",
-     "by": "ajunews.com"
     }
    ]
   },
   {
    "name": "산업포장 수상",
-   "count": 15,
+   "count": 17,
    "items": [
+    {
+     "title": "'무역의 날' LG이노텍, 산업포장 수상... 미래차 솔루션 수출확대",
+     "link": "https://www.meconomynews.com/news/articleView.html?idxno=204524",
+     "t": "2026-12-04T16:04:00+09:00",
+     "by": "meconomynews.com"
+    },
+    {
+     "title": "LG이노텍, '제63회 무역의 날' 산업포장 수상",
+     "link": "https://dealsite.co.kr/articles/174141",
+     "t": "2026-12-04T15:58:00+09:00",
+     "by": "dealsite.co.kr"
+    },
     {
      "title": "LG이노텍, 무역의 날 산업포장 수상…미래차 통신 기술 성과 인정",
      "link": "https://www.ziksir.com/news/articleView.html?idxno=155830",
@@ -166,95 +214,11 @@
      "link": "http://www.newslock.co.kr/news/articleView.html?idxno=141788",
      "t": "2026-12-04T13:50:00+09:00",
      "by": "newslock.co.kr"
-    },
-    {
-     "title": "LG이노텍, ‘무역의 날’ 산업포장 수상",
-     "link": "https://www.segye.com/newsView/20261204508579?OutUrl=naver",
-     "t": "2026-12-04T13:46:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "LG이노텍, ‘무역의 날’ 산업포장 수상 영예",
-     "link": "https://www.news2day.co.kr/article/20261204500070",
-     "t": "2026-12-04T13:02:00+09:00",
-     "by": "news2day.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "BMW X5",
-   "count": 15,
-   "items": [
-    {
-     "title": "[시승기] 8년 만의 완전변 'BMW X5', 뉴 클래스로 韓 소비자 공략",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7197276",
-     "t": "2026-12-04T13:56:00+09:00",
-     "by": "weekly.hankooki.com"
-    },
-    {
-     "title": "운전자와 차의 '팀워크'… BMW X5가 보여준 협업의 기술[시승기]",
-     "link": "https://www.mt.co.kr/industry/2026/12/04/2026120217035652872",
-     "t": "2026-12-04T13:55:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "[타봤더니] '더 뉴 BMW X5', 고속·코너·유턴 모두 든든",
-     "link": "https://dealsite.co.kr/articles/174069",
-     "t": "2026-12-04T11:22:00+09:00",
-     "by": "dealsite.co.kr"
-    },
-    {
-     "title": "8년만에 완전변경 BMW '더 뉴 X5'…어뎁티브에어서스·후륜조향 '기본적...",
-     "link": "https://www.asiatime.co.kr/article/20261204500113",
-     "t": "2026-12-04T10:20:00+09:00",
-     "by": "asiatime.co.kr"
-    },
-    {
-     "title": "[시승기] '힘을 다루는 미학'…8년 만에 돌아온 BMW 'X5'",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027138",
-     "t": "2026-12-04T10:10:00+09:00",
-     "by": "m-i.kr"
     }
    ]
   }
  ],
  "moto": [
-  {
-   "name": "오토바",
-   "count": 10,
-   "items": [
-    {
-     "title": "부산서 만취 상태로 오토바이 몰다 '휘청'…CCTV 관제요원에 덜미",
-     "link": "https://www.news1.kr/local/busan-gyeongnam/6376554",
-     "t": "2026-12-04T15:10:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "“단지 입구까지만 배달합니다” 강남 아파트 오토바이 통제에 뿔난 라...",
-     "link": "https://www.segye.com/newsView/20261204508481?OutUrl=naver",
-     "t": "2026-12-04T14:58:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "음주운전 오토바이 , 관제요원 신고로 검거",
-     "link": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=291655",
-     "t": "2026-12-04T14:36:00+09:00",
-     "by": "busanmbc.co.kr"
-    },
-    {
-     "title": "배달 오토바이 출입 막은 강남 아파트…라이더들 뭉친다",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612040086&t=NN",
-     "t": "2026-12-04T13:30:00+09:00",
-     "by": "wowtv.co.kr"
-    },
-    {
-     "title": "CCTV에 포착된 휘청이는 오토바이 …부산 관제요원 눈썰미에 음주운전자...",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026120411161875933",
-     "t": "2026-12-04T11:18:00+09:00",
-     "by": "busan.com"
-    }
-   ]
-  },
   {
    "name": "배민라이더스쿨 민간",
    "count": 4,
@@ -286,26 +250,38 @@
    ]
   },
   {
-   "name": "이륜차 사고",
-   "count": 3,
+   "name": "관제요원",
+   "count": 5,
    "items": [
     {
-     "title": "고고에프앤디·모터헤드·SRS라이딩스쿨·쏠트랩, 배달 이륜차 사고 예...",
-     "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160272872594440",
-     "t": "2026-12-04T11:06:00+09:00",
-     "by": "siminilbo.co.kr"
+     "title": "부산서 만취 상태로 오토바이 몰다 '휘청'…CCTV 관제요원에 덜미",
+     "link": "https://www.news1.kr/local/busan-gyeongnam/6376554",
+     "t": "2026-12-04T15:10:00+09:00",
+     "by": "news1.kr"
     },
     {
-     "title": "전국 최초 AI 이륜차 사고 자동신고…예산군 행정혁신 대상",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3770134",
-     "t": "2026-12-02T15:58:00+09:00",
-     "by": "gukjenews.com"
+     "title": "음주운전 오토바이 , 관제요원 신고로 검거",
+     "link": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=291655",
+     "t": "2026-12-04T14:36:00+09:00",
+     "by": "busanmbc.co.kr"
     },
     {
-     "title": "예산군 'AI 이륜차 사고 자동신고 시스템' 행정혁신 대상",
-     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=876763",
-     "t": "2026-12-02T15:34:00+09:00",
-     "by": "dynews.co.kr"
+     "title": "부산서 관제요원 눈썰미에 이륜차 음주 운전자 덜미",
+     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261204.99099001412",
+     "t": "2026-12-04T13:45:00+09:00",
+     "by": "kookje.co.kr"
+    },
+    {
+     "title": "CCTV에 포착된 휘청이는 오토바이 …부산 관제요원 눈썰미에 음주운전자...",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026120411161875933",
+     "t": "2026-12-04T11:18:00+09:00",
+     "by": "busan.com"
+    },
+    {
+     "title": "새벽 '휘청' 만취 오토바이 운전자…CCTV 관제요원 신고로 덜미",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895836",
+     "t": "2026-12-04T11:05:00+09:00",
+     "by": "newsis.com"
     }
    ]
   },

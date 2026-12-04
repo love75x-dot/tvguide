@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:46:19.870418+09:00",
+ "updated": "2026-12-04T17:08:34.530785+09:00",
  "topics": [
   {
    "name": "독감",
@@ -45,11 +45,19 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 28,
+   "count": 26,
    "angles": [
-    "에 좋은"
+    "에 좋은",
+    "효능",
+    "먹는 법"
    ],
    "items": [
+    {
+     "title": "혈당 잡는 데 효과적… 겨울에 먹으면 더 좋은 ' 음식 ' 2가지",
+     "link": "https://www.wikitree.co.kr/articles/1180369",
+     "t": "2026-12-04T17:00:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "혈당은 완만하게, 영양은 풍부하게…주목할 식품 3",
      "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34213",
@@ -73,12 +81,6 @@
      "link": "https://www.wikitree.co.kr/articles/1180338",
      "t": "2026-12-04T11:32:00+09:00",
      "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[초점] 혈당 만 낮추던 시대는 끝났다…당뇨·심장·신장 통합치료 부상",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=423378",
-     "t": "2026-12-04T11:08:00+09:00",
-     "by": "medipana.com"
     }
    ]
   },
@@ -653,40 +655,44 @@
    ]
   },
   {
-   "name": "감기",
+   "name": "혈압",
    "kind": "질환·증상",
-   "count": 5,
-   "angles": [],
+   "count": 6,
+   "angles": [
+    "먹는 법",
+    "에 좋은",
+    "부작용"
+   ],
    "items": [
     {
-     "title": "[SD 장충 인터뷰] “실바 감기 기운, 이제 괜찮아졌다” 2라운드 컨디션...",
-     "link": "https://sports.donga.com/sports/article/all/20261203/135140200/1",
-     "t": "2026-12-03T18:49:00+09:00",
-     "by": "sports.donga.com"
+     "title": "혈압 140 안 넘으면 괜찮다?⋯6년 뒤 혈관 살펴보니",
+     "link": "https://kormedi.com/?p=2918912",
+     "t": "2026-12-04T17:04:00+09:00",
+     "by": "kormedi.com"
     },
     {
-     "title": "감기 나은 아이, TV 소리 자꾸 키운다면…'통증 없는 중이염' 의심",
-     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34191",
-     "t": "2026-12-03T09:30:00+09:00",
-     "by": "jhealthmedia.joins.com"
+     "title": "청소년 카페인 적정량 내 섭취 해도 혈압 상승, 국제 연구 확인",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888077",
+     "t": "2026-12-04T10:04:00+09:00",
+     "by": "gokorea.kr"
     },
     {
-     "title": "\"\"추위가 감기 부른다?\"...겨울철 목도리 내리면 벌어지는 일",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769887",
-     "t": "2026-12-02T12:14:00+09:00",
-     "by": "gukjenews.com"
+     "title": "국물까지 먹는 습관, 혈압에 어떤 영향 줄까? [근거에 기반한 시대 건강 ...",
+     "link": "https://www.sidae.com/article/2026120315102080019",
+     "t": "2026-12-04T05:00:00+09:00",
+     "by": "sidae.com"
     },
     {
-     "title": "\"누런 콧물 줄줄\"… 감기 인줄 알았는데 '이 질환'",
-     "link": "https://www.newsis.com/view/NISX20261202_0003891701",
-     "t": "2026-12-02T10:48:00+09:00",
-     "by": "newsis.com"
+     "title": "“아침에 눈 뜨자마자 이불 안에서 하세요”… 혈압 낮추는 동작 5가지",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/03/2026120302475.html",
+     "t": "2026-12-04T04:01:00+09:00",
+     "by": "health.chosun.com"
     },
     {
-     "title": "\" 감기 인 줄 알았는데\"… 손주에게서 옮는 RSV, 어르신도 안심 못 한다",
-     "link": "https://www.fnnews.com/news/202612011659034192",
-     "t": "2026-12-01T17:06:00+09:00",
-     "by": "fnnews.com"
+     "title": "혈압 높은데 혈관까지 딱딱하다면⋯당뇨병 발병 위험 약 3배",
+     "link": "https://kormedi.com/?p=2917561",
+     "t": "2026-12-03T11:04:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },
@@ -813,44 +819,34 @@
    ]
   },
   {
-   "name": "혈압",
+   "name": "감기",
    "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "먹는 법",
-    "에 좋은",
-    "부작용"
-   ],
+   "count": 4,
+   "angles": [],
    "items": [
     {
-     "title": "청소년 카페인 적정량 내 섭취 해도 혈압 상승, 국제 연구 확인",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888077",
-     "t": "2026-12-04T10:04:00+09:00",
-     "by": "gokorea.kr"
+     "title": "[SD 장충 인터뷰] “실바 감기 기운, 이제 괜찮아졌다” 2라운드 컨디션...",
+     "link": "https://sports.donga.com/sports/article/all/20261203/135140200/1",
+     "t": "2026-12-03T18:49:00+09:00",
+     "by": "sports.donga.com"
     },
     {
-     "title": "국물까지 먹는 습관, 혈압에 어떤 영향 줄까? [근거에 기반한 시대 건강 ...",
-     "link": "https://www.sidae.com/article/2026120315102080019",
-     "t": "2026-12-04T05:00:00+09:00",
-     "by": "sidae.com"
+     "title": "감기 나은 아이, TV 소리 자꾸 키운다면…'통증 없는 중이염' 의심",
+     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34191",
+     "t": "2026-12-03T09:30:00+09:00",
+     "by": "jhealthmedia.joins.com"
     },
     {
-     "title": "“아침에 눈 뜨자마자 이불 안에서 하세요”… 혈압 낮추는 동작 5가지",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/03/2026120302475.html",
-     "t": "2026-12-04T04:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "혈압 높은데 혈관까지 딱딱하다면⋯당뇨병 발병 위험 약 3배",
-     "link": "https://kormedi.com/?p=2917561",
-     "t": "2026-12-03T11:04:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "\"병원에선 괜찮았는데\"...겨울 새벽 혈압이 먼저 오르는 이유",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769877",
-     "t": "2026-12-02T12:08:00+09:00",
+     "title": "\"\"추위가 감기 부른다?\"...겨울철 목도리 내리면 벌어지는 일",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769887",
+     "t": "2026-12-02T12:14:00+09:00",
      "by": "gukjenews.com"
+    },
+    {
+     "title": "\"누런 콧물 줄줄\"… 감기 인줄 알았는데 '이 질환'",
+     "link": "https://www.newsis.com/view/NISX20261202_0003891701",
+     "t": "2026-12-02T10:48:00+09:00",
+     "by": "newsis.com"
     }
    ]
   },

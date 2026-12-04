@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04T20:08:38.585658+09:00",
+ "updated": "2026-12-04T21:10:59.702732+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 36,
+   "count": 35,
    "angles": [
     "에 좋은",
     "부작용"
@@ -86,7 +86,7 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 25,
+   "count": 24,
    "angles": [
     "에 좋은",
     "먹는 법",
@@ -250,12 +250,18 @@
   {
    "name": "염증",
    "kind": "질환·증상",
-   "count": 13,
+   "count": 14,
    "angles": [
     "부작용",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "뇌경색 후에도 염증 지속된다면…뇌졸중 재발 위험 2.46배",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=102655",
+     "t": "2026-12-04T21:00:00+09:00",
+     "by": "k-health.com"
+    },
     {
      "title": "“만성 염증 생길라”… 44세 간미연이 줄인 음식 두 가지",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402511.html",
@@ -279,12 +285,6 @@
      "link": "https://kormedi.com/?p=2917035",
      "t": "2026-12-04T07:01:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "간 염증‧섬유화 반영 'MRI 지표', 다른 장기 암 발생 위험과 연관",
-     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60263",
-     "t": "2026-12-03T23:10:00+09:00",
-     "by": "koreahealthlog.com"
     }
    ]
   },
@@ -413,6 +413,46 @@
    ]
   },
   {
+   "name": "폐암",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "[메디컬 인사이트 164회] '폐암'의 다양한 원인과 최신 치료법",
+     "link": "https://www.ytn.co.kr/_ln/0103_202612042040021014",
+     "t": "2026-12-04T20:40:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "흡연자 폐암 위험 54.5배인데…담배소송 ‘개별 인과관계’ 입증 논란",
+     "link": "https://www.kukinews.com/article/view/kuk202612040070",
+     "t": "2026-12-04T14:16:00+09:00",
+     "by": "kukinews.com"
+    },
+    {
+     "title": "담배가 폐암 일으킨다는데…담배소송 13년째 쟁점은 ‘인과관계 입증’",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02866726645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-04T13:34:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "장기 흡연자 소세포폐암 위험 54배···그래도 흡연과 폐암의 인과관계...",
+     "link": "https://www.khan.co.kr/article/202612041321001",
+     "t": "2026-12-04T13:21:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "보로노이, 차세대 폐암 표적항암제 'VRN11' 국내 1b·2상 IND 승인…1차 ...",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=305677",
+     "t": "2026-12-04T11:32:00+09:00",
+     "by": "widedaily.com"
+    }
+   ]
+  },
+  {
    "name": "유방암",
    "kind": "질환·증상",
    "count": 8,
@@ -487,46 +527,6 @@
      "link": "https://www.lawissue.co.kr/view.php?ud=202612021725183047f4ab64559d_12",
      "t": "2026-12-02T17:26:00+09:00",
      "by": "lawissue.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "폐암",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "흡연자 폐암 위험 54.5배인데…담배소송 ‘개별 인과관계’ 입증 논란",
-     "link": "https://www.kukinews.com/article/view/kuk202612040070",
-     "t": "2026-12-04T14:16:00+09:00",
-     "by": "kukinews.com"
-    },
-    {
-     "title": "담배가 폐암 일으킨다는데…담배소송 13년째 쟁점은 ‘인과관계 입증’",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02866726645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-04T13:34:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "장기 흡연자 소세포폐암 위험 54배···그래도 흡연과 폐암의 인과관계...",
-     "link": "https://www.khan.co.kr/article/202612041321001",
-     "t": "2026-12-04T13:21:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "보로노이, 차세대 폐암 표적항암제 'VRN11' 국내 1b·2상 IND 승인…1차 ...",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=305677",
-     "t": "2026-12-04T11:32:00+09:00",
-     "by": "widedaily.com"
-    },
-    {
-     "title": "보로노이, 차세대 폐암 표적항암제 ‘VRN11’ 국내 임상 1b/2상 승인",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612040040",
-     "t": "2026-12-04T09:42:00+09:00",
-     "by": "sentv.co.kr"
     }
    ]
   },

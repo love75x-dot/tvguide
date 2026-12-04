@@ -1,10 +1,28 @@
 {
- "updated": "2026-12-04T20:08:38.585658+09:00",
+ "updated": "2026-12-04T21:10:59.702732+09:00",
  "all": [
   {
    "name": "유출",
-   "count": 47,
+   "count": 50,
    "items": [
+    {
+     "title": "산업은행, 퇴직연금 시스템 해킹 정황… 개인정보 유출 가능성",
+     "link": "http://www.paxetv.com/news/articleView.html?idxno=288709",
+     "t": "2026-12-04T21:02:00+09:00",
+     "by": "paxetv.com"
+    },
+    {
+     "title": "산업은행 해킹 정황, 개인정보 유출 조사",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16293603",
+     "t": "2026-12-04T20:46:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
+     "title": "NH증권, 2천800여 명 계좌번호 등 추가 유출",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546039",
+     "t": "2026-12-04T20:14:00+09:00",
+     "by": "obsnews.co.kr"
+    },
     {
      "title": "NH투자증권 고객 정보 '추가 유출 ' 확인",
      "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248275",
@@ -16,31 +34,25 @@
      "link": "https://www.sidae.com/article/2026120419420113171",
      "t": "2026-12-04T19:47:00+09:00",
      "by": "sidae.com"
-    },
-    {
-     "title": "해킹 에 흔들리는 자본시장...NH투자증권 추가 정보 유출",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123479",
-     "t": "2026-12-04T19:30:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "산업은행, 퇴직연금 고객 정보 유출 가능성…당국 5일 현장점검",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=569024",
-     "t": "2026-12-04T19:28:00+09:00",
-     "by": "joongangenews.com"
-    },
-    {
-     "title": "산은 해킹 정황…퇴직연금 고객 정보 유출 가능성",
-     "link": "https://www.donga.com/news/Economy/article/all/20261204/135145978/1",
-     "t": "2026-12-04T19:21:00+09:00",
-     "by": "donga.com"
     }
    ]
   },
   {
    "name": "비트코인",
-   "count": 21,
+   "count": 23,
    "items": [
+    {
+     "title": "일본 SBI VC트레이드, XRP·비트코인·이더리움 대상 엔화 대출 추진",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849921",
+     "t": "2026-12-04T20:14:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "AI가 해독?…'암호 무력화' 공포에 비트코인 폭락",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878442&plink=ORI&cooper=NAVER",
+     "t": "2026-12-04T20:12:00+09:00",
+     "by": "sbs.co.kr"
+    },
     {
      "title": "“양자컴이 비트코인 뚫는 거 아냐?” 공포에 3.2조원 강제 청산하고 70...",
      "link": "https://biz.heraldcorp.com/article/10959796?ref=naver",
@@ -58,18 +70,42 @@
      "link": "https://www.newspim.com/news/view/20261204001118",
      "t": "2026-12-04T18:46:00+09:00",
      "by": "newspim.com"
+    }
+   ]
+  },
+  {
+   "name": "AGF",
+   "count": 25,
+   "items": [
+    {
+     "title": "AGF 2026 넥슨 부스 완벽 가이드…'파레이돌리아' 시연부터 '아주르 프로...",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93212",
+     "t": "2026-12-04T21:10:00+09:00",
+     "by": "worktoday.co.kr"
     },
     {
-     "title": "AI·양자컴에 비트코인 근간 뚫리나...해법은 ‘양자내성’ 전환",
-     "link": "https://www.sedaily.com/article/20123041?ref=naver",
-     "t": "2026-12-04T18:28:00+09:00",
-     "by": "sedaily.com"
+     "title": "[인터뷰] AGF 주최위원회 \"게임·애니 넘어 버튜버·웹툰까지, 종합 축제...",
+     "link": "https://www.inven.co.kr/webzine/news/?news=324241",
+     "t": "2026-12-04T20:56:00+09:00",
+     "by": "inven.co.kr"
     },
     {
-     "title": "비트코인 '7000만원 붕괴' 뜻밖의 이유 보니…'섬뜩한 경고'",
-     "link": "https://www.hankyung.com/article/2026120406011",
-     "t": "2026-12-04T17:54:00+09:00",
-     "by": "hankyung.com"
+     "title": "AGF 2026 엔씨 부스 완벽 가이드…80개 시연대에서 '아스트라에 오라티오...",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93210",
+     "t": "2026-12-04T20:46:00+09:00",
+     "by": "worktoday.co.kr"
+    },
+    {
+     "title": "에어캡 ‘아가타 연옥’, AGF 2026서 첫 데모 공개…소형 부스에 대기줄...",
+     "link": "https://www.wikitree.co.kr/articles/1180509",
+     "t": "2026-12-04T20:26:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "106개사 몰린 'AGF'…엔씨·넥슨·스마일게이트, 팬심 쟁탈전",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734002",
+     "t": "2026-12-04T18:48:00+09:00",
+     "by": "ebn.co.kr"
     }
    ]
   },
@@ -110,81 +146,15 @@
    ]
   },
   {
-   "name": "AGF",
-   "count": 23,
-   "items": [
-    {
-     "title": "106개사 몰린 'AGF'…엔씨·넥슨·스마일게이트, 팬심 쟁탈전",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734002",
-     "t": "2026-12-04T18:48:00+09:00",
-     "by": "ebn.co.kr"
-    },
-    {
-     "title": "[르포] \" 게임 넘어 캐릭터를 즐긴다\"…AGF 2026 현장 스케치",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=209485",
-     "t": "2026-12-04T18:48:00+09:00",
-     "by": "tfmedia.co.kr"
-    },
-    {
-     "title": "'AGF 2026' 참가사 106곳 역대 최대 규모...엔씨·넥슨·스마일게이트 신...",
-     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769760",
-     "t": "2026-12-04T18:40:00+09:00",
-     "by": "consumernews.co.kr"
-    },
-    {
-     "title": "서브컬처에 꽂힌 게임 사들…AGF 2026 역대 최대 개막",
-     "link": "https://byline.network/?p=9004111222630581",
-     "t": "2026-12-04T18:18:00+09:00",
-     "by": "byline.network"
-    },
-    {
-     "title": "엔씨, AGF 최대 규모 150부스 운영… '아스오라' PC 버전 공개",
-     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=45992",
-     "t": "2026-12-04T18:08:00+09:00",
-     "by": "s-journal.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "서브컬처",
-   "count": 18,
-   "items": [
-    {
-     "title": "[AGF 2026] 게임·애니 넘어 서브컬처 축제로…엔씨·넥슨 신작 총출동",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568997",
-     "t": "2026-12-04T18:32:00+09:00",
-     "by": "joongangenews.com"
-    },
-    {
-     "title": "서브컬처에 꽂힌 게임 사들…AGF 2026 역대 최대 개막",
-     "link": "https://byline.network/?p=9004111222630581",
-     "t": "2026-12-04T18:18:00+09:00",
-     "by": "byline.network"
-    },
-    {
-     "title": "[르포] 엔씨·넥슨, AGF서 서브컬처 맞대결…'아스오라'·'파레이돌리아...",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=219500",
-     "t": "2026-12-04T18:12:00+09:00",
-     "by": "srtimes.kr"
-    },
-    {
-     "title": "SOOP, 버추얼 스트리머 게임 개발까지 투입 … 서브컬처 영토 넓힌다 [A...",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450299.html",
-     "t": "2026-12-04T17:58:00+09:00",
-     "by": "biz.newdaily.co.kr"
-    },
-    {
-     "title": "넥슨 '파레이돌리아', 서브컬처 유저들에 눈도장",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889625",
-     "t": "2026-12-04T17:46:00+09:00",
-     "by": "getnews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "넥슨",
-   "count": 20,
+   "count": 21,
    "items": [
+    {
+     "title": "AGF 2026 넥슨 부스 완벽 가이드…'파레이돌리아' 시연부터 '아주르 프로...",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93212",
+     "t": "2026-12-04T21:10:00+09:00",
+     "by": "worktoday.co.kr"
+    },
     {
      "title": "[게임 브리핑] 넷마블·넥슨·NHN",
      "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92182",
@@ -208,12 +178,42 @@
      "link": "https://www.joongangenews.com/news/articleView.html?idxno=568997",
      "t": "2026-12-04T18:32:00+09:00",
      "by": "joongangenews.com"
+    }
+   ]
+  },
+  {
+   "name": "엔씨",
+   "count": 19,
+   "items": [
+    {
+     "title": "AGF 2026 엔씨 부스 완벽 가이드…80개 시연대에서 '아스트라에 오라티오...",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93210",
+     "t": "2026-12-04T20:46:00+09:00",
+     "by": "worktoday.co.kr"
     },
     {
-     "title": "지스타 안 간 엔씨·넥슨·넷마블. 여긴 왜?",
-     "link": "https://biz.sbs.co.kr/article_hub/20000350960?division=NAVER",
-     "t": "2026-12-04T18:25:00+09:00",
-     "by": "biz.sbs.co.kr"
+     "title": "[현장] 엔씨 '아스트라에 오라티오', CBT 피드백 얼마나 반영했나",
+     "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=62863",
+     "t": "2026-12-04T20:02:00+09:00",
+     "by": "gamevu.co.kr"
+    },
+    {
+     "title": "[현장] 지스타 건너뛴 엔씨의 승부수…'린저씨' 벗고 1030 팬덤 잡는다",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733966",
+     "t": "2026-12-04T19:54:00+09:00",
+     "by": "ebn.co.kr"
+    },
+    {
+     "title": "[현장] 테스트 참가자 93% \" 출시 후에도 플레이\"…엔씨 '아스오라' 기대...",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733973",
+     "t": "2026-12-04T19:48:00+09:00",
+     "by": "ebn.co.kr"
+    },
+    {
+     "title": "106개사 몰린 'AGF'…엔씨·넥슨·스마일게이트, 팬심 쟁탈전",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734002",
+     "t": "2026-12-04T18:48:00+09:00",
+     "by": "ebn.co.kr"
     }
    ]
   }

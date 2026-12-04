@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T07:08:39.730636+09:00",
+ "updated": "2026-12-05T08:08:39.426445+09:00",
  "topics": [
   {
    "name": "독감",
@@ -291,13 +291,19 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 11,
+   "count": 12,
    "angles": [
     "부작용",
     "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "공부할 때 찾는 카페인 음료… 소아·청소년 혈압 높일 수도",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71000",
+     "t": "2026-12-05T08:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
     {
      "title": "증상 없어도 안심 금물…추워질수록 ‘고 혈압 ’ 확인해야 [e건강~쏙]",
      "link": "https://www.etoday.co.kr/news/view/2656899",
@@ -321,24 +327,24 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629543",
      "t": "2026-12-04T18:04:00+09:00",
      "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "어린이·청소년, 카페인 위험한 이유…한 번 섭취 에도 혈압 상승",
-     "link": "https://www.hankyung.com/article/2026120405827",
-     "t": "2026-12-04T17:51:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   },
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 10,
+   "count": 11,
    "angles": [
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "비만보다 무서운 ‘마른 당뇨’의 역습…식도암 사망 위험 무려 13배 [헬...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/03/20261203500236?wlog_tag3=naver",
+     "t": "2026-12-05T07:58:00+09:00",
+     "by": "seoul.co.kr"
+    },
     {
      "title": "노보 노디스크, 경구용 오젬픽 25mg 고용량 FDA 승인…2형 당뇨 치료 옵...",
      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550731",
@@ -362,12 +368,6 @@
      "link": "https://www.huffingtonpost.kr/article/262635",
      "t": "2026-12-03T15:40:00+09:00",
      "by": "huffingtonpost.kr"
-    },
-    {
-     "title": "당뇨 환자, 무조건 살 빼라?…\"위장관암 사망 위험 저체중일 때 더 높다...",
-     "link": "https://news.jtbc.co.kr/article/NB12330994?influxDiv=NAVER",
-     "t": "2026-12-02T16:51:00+09:00",
-     "by": "jtbc.co.kr"
     }
    ]
   },
@@ -655,6 +655,46 @@
    ]
   },
   {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "[헬스&라이프] “부모에겐 감기 , 아이에겐 폐렴”…겨울철 RSV 감염 주의...",
+     "link": "https://www.ddaily.co.kr/page/view/2026120312082075462",
+     "t": "2026-12-05T08:00:00+09:00",
+     "by": "ddaily.co.kr"
+    },
+    {
+     "title": "감기· 독감 만 조심하면 되는 줄 알았는데… 4주 만에 환자 2배 넘게 늘어...",
+     "link": "https://www.wikitree.co.kr/articles/1180515",
+     "t": "2026-12-04T21:20:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[SD 장충 인터뷰] “실바 감기 기운, 이제 괜찮아졌다” 2라운드 컨디션...",
+     "link": "https://sports.donga.com/sports/article/all/20261203/135140200/1",
+     "t": "2026-12-03T18:49:00+09:00",
+     "by": "sports.donga.com"
+    },
+    {
+     "title": "감기 나은 아이, TV 소리 자꾸 키운다면…'통증 없는 중이염' 의심",
+     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34191",
+     "t": "2026-12-03T09:30:00+09:00",
+     "by": "jhealthmedia.joins.com"
+    },
+    {
+     "title": "\"\"추위가 감기 부른다?\"...겨울철 목도리 내리면 벌어지는 일",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769887",
+     "t": "2026-12-02T12:14:00+09:00",
+     "by": "gukjenews.com"
+    }
+   ]
+  },
+  {
    "name": "치매",
    "kind": "질환·증상",
    "count": 6,
@@ -692,44 +732,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629156",
      "t": "2026-12-03T13:36:00+09:00",
      "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "감기· 독감 만 조심하면 되는 줄 알았는데… 4주 만에 환자 2배 넘게 늘어...",
-     "link": "https://www.wikitree.co.kr/articles/1180515",
-     "t": "2026-12-04T21:20:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[SD 장충 인터뷰] “실바 감기 기운, 이제 괜찮아졌다” 2라운드 컨디션...",
-     "link": "https://sports.donga.com/sports/article/all/20261203/135140200/1",
-     "t": "2026-12-03T18:49:00+09:00",
-     "by": "sports.donga.com"
-    },
-    {
-     "title": "감기 나은 아이, TV 소리 자꾸 키운다면…'통증 없는 중이염' 의심",
-     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34191",
-     "t": "2026-12-03T09:30:00+09:00",
-     "by": "jhealthmedia.joins.com"
-    },
-    {
-     "title": "\"\"추위가 감기 부른다?\"...겨울철 목도리 내리면 벌어지는 일",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769887",
-     "t": "2026-12-02T12:14:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "\"누런 콧물 줄줄\"… 감기 인줄 알았는데 '이 질환'",
-     "link": "https://www.newsis.com/view/NISX20261202_0003891701",
-     "t": "2026-12-02T10:48:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },

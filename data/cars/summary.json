@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-05T07:08:39.730636+09:00",
+ "updated": "2026-12-05T08:08:39.426445+09:00",
  "hot": [
   {
    "name": "X5",
-   "count": 33,
+   "count": 34,
    "prev": 2,
    "rise": -14,
    "moto": false,
@@ -59,9 +59,17 @@
   },
   {
    "name": "아반떼",
-   "count": 4,
+   "count": 5,
    "prev": 6,
    "rise": -34,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "렉스턴",
+   "count": 2,
+   "prev": 6,
+   "rise": 41,
    "moto": false,
    "why": []
   },
@@ -82,14 +90,6 @@
    "why": [
     "리콜"
    ]
-  },
-  {
-   "name": "그랜저",
-   "count": 2,
-   "prev": 2,
-   "rise": -27,
-   "moto": false,
-   "why": []
   }
  ],
  "calendar": [

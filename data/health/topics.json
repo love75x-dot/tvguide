@@ -1,15 +1,27 @@
 {
- "updated": "2026-12-05T06:10:45.101135+09:00",
+ "updated": "2026-12-05T07:08:39.730636+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 39,
+   "count": 41,
    "angles": [
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "[위클리 건강] 독감이 무서운 또 다른 이유…\"심근경색 위험 6배\"",
+     "link": "https://www.yna.co.kr/view/AKR20261204104600530?input=1195m",
+     "t": "2026-12-05T07:01:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "“코로나 때만큼 아파요”…독감 환자 6주 연속 증가",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730851&ref=A",
+     "t": "2026-12-05T06:43:00+09:00",
+     "by": "kbs.co.kr"
+    },
     {
      "title": "병원선 3만원, 온라인선 2000원… 검사비 부담에 ‘ 독감 키트’ 찾는 부...",
      "link": "https://biz.chosun.com/topics/topics_social/2026/12/05/QO2SQYLMR5CTJMVDZLUU6QYYZA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
@@ -27,18 +39,48 @@
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730610&ref=A",
      "t": "2026-12-04T21:37:00+09:00",
      "by": "kbs.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "혈당",
+   "kind": "질환·증상",
+   "count": 26,
+   "angles": [
+    "에 좋은",
+    "먹는 법",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "건강검진 ' 혈당 변화'가 췌장암 신호일 수도",
+     "link": "https://www.sisajournal.com/news/articleView.html?idxno=396264",
+     "t": "2026-12-05T07:05:00+09:00",
+     "by": "sisajournal.com"
     },
     {
-     "title": "감기· 독감 만 조심하면 되는 줄 알았는데… 4주 만에 환자 2배 넘게 늘어...",
-     "link": "https://www.wikitree.co.kr/articles/1180515",
-     "t": "2026-12-04T21:20:00+09:00",
+     "title": "“커피 당장 끊었다” 건강 검진 결과에 깜짝 놀란 인교진…혈당 관리 위...",
+     "link": "https://www.sedaily.com/article/20123084?ref=naver",
+     "t": "2026-12-04T22:52:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "혈당 ·카페인·칼로리 걱정 뚝 … 광동제약, '비타500 에너지' 출시",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/01/2026120150092.html",
+     "t": "2026-12-04T21:34:00+09:00",
+     "by": "biz.newdaily.co.kr"
+    },
+    {
+     "title": "밥에 곁들여 먹으면 특히 도움 된다… 혈당 딱 잡아주는 '이 채소'",
+     "link": "https://www.wikitree.co.kr/articles/1180391",
+     "t": "2026-12-04T17:30:00+09:00",
      "by": "wikitree.co.kr"
     },
     {
-     "title": "영국 덮친 이른 독감 유행…병상 채운 환자에 NHS 의료체계 '비상'",
-     "link": "https://www.news2day.co.kr/article/20261204500223",
-     "t": "2026-12-04T14:26:00+09:00",
-     "by": "news2day.co.kr"
+     "title": "혈당 잡는 데 효과적… 겨울에 먹으면 더 좋은 ' 음식 ' 2가지",
+     "link": "https://www.wikitree.co.kr/articles/1180369",
+     "t": "2026-12-04T17:00:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -80,48 +122,6 @@
      "link": "http://www.yonhapnewstv.co.kr/news/MYH20261204004607h7e",
      "t": "2026-12-04T00:46:00+09:00",
      "by": "yonhapnewstv.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "혈당",
-   "kind": "질환·증상",
-   "count": 25,
-   "angles": [
-    "에 좋은",
-    "먹는 법",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "“커피 당장 끊었다” 건강 검진 결과에 깜짝 놀란 인교진…혈당 관리 위...",
-     "link": "https://www.sedaily.com/article/20123084?ref=naver",
-     "t": "2026-12-04T22:52:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "혈당 ·카페인·칼로리 걱정 뚝 … 광동제약, '비타500 에너지' 출시",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/01/2026120150092.html",
-     "t": "2026-12-04T21:34:00+09:00",
-     "by": "biz.newdaily.co.kr"
-    },
-    {
-     "title": "밥에 곁들여 먹으면 특히 도움 된다… 혈당 딱 잡아주는 '이 채소'",
-     "link": "https://www.wikitree.co.kr/articles/1180391",
-     "t": "2026-12-04T17:30:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "혈당 잡는 데 효과적… 겨울에 먹으면 더 좋은 ' 음식 ' 2가지",
-     "link": "https://www.wikitree.co.kr/articles/1180369",
-     "t": "2026-12-04T17:00:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "혈당은 완만하게, 영양은 풍부하게…주목할 식품 3",
-     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34213",
-     "t": "2026-12-04T15:56:00+09:00",
-     "by": "jhealthmedia.joins.com"
     }
    ]
   },
@@ -856,6 +856,40 @@
    ]
   },
   {
+   "name": "코로나",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "“코로나 때만큼 아파요”…독감 환자 6주 연속 증가",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730851&ref=A",
+     "t": "2026-12-05T06:43:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "“코로나 때만큼 아파요”…독감 환자 6주 연속 증가",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730610&ref=A",
+     "t": "2026-12-04T21:37:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "임신부 코로나19 입원 위험 약 4배…출산 뒤에도 피로·집중력 저하",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629298",
+     "t": "2026-12-03T17:08:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "美 독감 이어 코로나19 확산… 새 변이 'PJ.2.1' 부상",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454404",
+     "t": "2026-12-03T13:46:00+09:00",
+     "by": "newscj.com"
+    }
+   ]
+  },
+  {
    "name": "녹차",
    "kind": "식품·제철",
    "count": 3,
@@ -965,6 +999,35 @@
    ]
   },
   {
+   "name": "비타민C",
+   "kind": "영양제",
+   "count": 3,
+   "angles": [
+    "먹는 법",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "비타민C 하루 3000mg 한 번에 먹으면 소용없다…뇌까지 제대로 보내는 올...",
+     "link": "https://www.insight.co.kr/news/584769",
+     "t": "2026-12-05T07:00:00+09:00",
+     "by": "insight.co.kr"
+    },
+    {
+     "title": "무 껍질로 ‘차’ 우려내 보자… “비타민C 풍부해 피로 풀어주는 효과 ...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/03/2026120302995.html",
+     "t": "2026-12-04T07:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "녹십초생활건강, 비타민C·D 복합 건강기능식품 출시",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=415649",
+     "t": "2026-12-03T17:12:00+09:00",
+     "by": "vegannews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "실제",
    "kind": "기타",
    "count": 3,
@@ -1046,62 +1109,6 @@
      "link": "https://weekly.chosun.com/news/articleView.html?idxno=60171",
      "t": "2026-12-02T10:00:00+09:00",
      "by": "weekly.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "코로나",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "“코로나 때만큼 아파요”…독감 환자 6주 연속 증가",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730610&ref=A",
-     "t": "2026-12-04T21:37:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "임신부 코로나19 입원 위험 약 4배…출산 뒤에도 피로·집중력 저하",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629298",
-     "t": "2026-12-03T17:08:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "美 독감 이어 코로나19 확산… 새 변이 'PJ.2.1' 부상",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454404",
-     "t": "2026-12-03T13:46:00+09:00",
-     "by": "newscj.com"
-    }
-   ]
-  },
-  {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "김숙이 ‘올해 최고의 음식’으로 꼽은 한 그릇… “콜레스테롤 잡는 식...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/03/2026120302189.html",
-     "t": "2026-12-03T13:54:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "콜레스테롤 높으면 심장만 위험? ‘발뒤꿈치 통증’도 심해진다",
-     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/02/20261202500113?wlog_tag3=naver",
-     "t": "2026-12-02T12:37:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "[100세 건강 ] 살 안 쪘는데 콜레스테롤 높다고?…중년 혈관의 경고",
-     "link": "https://www.news1.kr/bio/welfare-medical/6372263",
-     "t": "2026-12-02T10:00:00+09:00",
-     "by": "news1.kr"
     }
    ]
   }

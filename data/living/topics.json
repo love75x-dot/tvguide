@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:10:45.708533+09:00",
+ "updated": "2026-12-05T03:10:51.414101+09:00",
  "topics": [
   {
    "name": "김장",
@@ -45,12 +45,18 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 18,
+   "count": 19,
    "angles": [
     "주의",
     "절약"
    ],
    "items": [
+    {
+     "title": "헬싱키, 하수처리수 잔열로 겨울 지역 난방 생산",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=416465",
+     "t": "2026-12-05T02:20:00+09:00",
+     "by": "vegannews.co.kr"
+    },
     {
      "title": "치솟는 난방 비에 힘겨운 취약계층 겨울나기",
      "link": "https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026120418124087177?feed=na",
@@ -74,12 +80,6 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=416263",
      "t": "2026-12-04T16:58:00+09:00",
      "by": "vegannews.co.kr"
-    },
-    {
-     "title": "난방 전기화 '드라이브'…보일러업계 성장전략 주목",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=759671",
-     "t": "2026-12-04T16:34:00+09:00",
-     "by": "econovill.com"
     }
    ]
   },
@@ -262,6 +262,32 @@
      "link": "https://www.pennmike.com/news/articleView.html?idxno=133462",
      "t": "2026-12-03T18:38:00+09:00",
      "by": "pennmike.com"
+    }
+   ]
+  },
+  {
+   "name": "에너지바우처",
+   "kind": "생활비·절약",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "부산 소상공인 에너지바우처 20만원…동백전 신청 15일 마감",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850001",
+     "t": "2026-12-05T02:42:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "전남광주통합시, 에너지바우처 집중 점검… 취약계층 겨울철 난방 비 지...",
+     "link": "http://www.breaknews.com/1256630",
+     "t": "2026-12-03T20:10:00+09:00",
+     "by": "breaknews.com"
+    },
+    {
+     "title": "통합특별시, 에너지바우처 맞춤형 지원으로 효과 높인다",
+     "link": "http://www.jndn.com/article.php?aid=1796291955444359003",
+     "t": "2026-12-03T19:02:00+09:00",
+     "by": "jndn.com"
     }
    ]
   },
@@ -489,26 +515,6 @@
      "link": "https://www.khan.co.kr/article/202612021234001",
      "t": "2026-12-02T12:34:00+09:00",
      "by": "khan.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "에너지바우처",
-   "kind": "생활비·절약",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "전남광주통합시, 에너지바우처 집중 점검… 취약계층 겨울철 난방 비 지...",
-     "link": "http://www.breaknews.com/1256630",
-     "t": "2026-12-03T20:10:00+09:00",
-     "by": "breaknews.com"
-    },
-    {
-     "title": "통합특별시, 에너지바우처 맞춤형 지원으로 효과 높인다",
-     "link": "http://www.jndn.com/article.php?aid=1796291955444359003",
-     "t": "2026-12-03T19:02:00+09:00",
-     "by": "jndn.com"
     }
    ]
   },

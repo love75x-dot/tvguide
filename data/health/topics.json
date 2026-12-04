@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:10:45.708533+09:00",
+ "updated": "2026-12-05T03:10:51.414101+09:00",
  "topics": [
   {
    "name": "독감",
@@ -207,6 +207,47 @@
    ]
   },
   {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 15,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "“몸속 염증 폭발한다”… 의사가 경고한 ‘뱃살의 위험성’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401884.html",
+     "t": "2026-12-05T03:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "뇌경색 후에도 염증 지속된다면…뇌졸중 재발 위험 2.46배",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=102655",
+     "t": "2026-12-04T21:00:00+09:00",
+     "by": "k-health.com"
+    },
+    {
+     "title": "“만성 염증 생길라”… 44세 간미연이 줄인 음식 두 가지",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402511.html",
+     "t": "2026-12-04T19:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "반복되는 손습진, 면역과 염증 관리가 우선일까?",
+     "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319388",
+     "t": "2026-12-04T16:14:00+09:00",
+     "by": "mediaus.co.kr"
+    },
+    {
+     "title": "뇌경색 치료 후에도 염증 지속되면 재발 위험 2.46배",
+     "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99340",
+     "t": "2026-12-04T08:54:00+09:00",
+     "by": "kmedinfo.co.kr"
+    }
+   ]
+  },
+  {
    "name": "단백질",
    "kind": "영양제",
    "count": 14,
@@ -244,47 +285,6 @@
      "link": "http://www.bokuennews.com/news/article.html?no=288177",
      "t": "2026-12-04T09:32:00+09:00",
      "by": "bokuennews.com"
-    }
-   ]
-  },
-  {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 14,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "뇌경색 후에도 염증 지속된다면…뇌졸중 재발 위험 2.46배",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=102655",
-     "t": "2026-12-04T21:00:00+09:00",
-     "by": "k-health.com"
-    },
-    {
-     "title": "“만성 염증 생길라”… 44세 간미연이 줄인 음식 두 가지",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402511.html",
-     "t": "2026-12-04T19:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "반복되는 손습진, 면역과 염증 관리가 우선일까?",
-     "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319388",
-     "t": "2026-12-04T16:14:00+09:00",
-     "by": "mediaus.co.kr"
-    },
-    {
-     "title": "뇌경색 치료 후에도 염증 지속되면 재발 위험 2.46배",
-     "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99340",
-     "t": "2026-12-04T08:54:00+09:00",
-     "by": "kmedinfo.co.kr"
-    },
-    {
-     "title": "유기농 ‘당근 주스’ 3주 마셨더니⋯ 대장암과 염증 신호 ‘뚝’",
-     "link": "https://kormedi.com/?p=2917035",
-     "t": "2026-12-04T07:01:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },

@@ -230,7 +230,9 @@ def collect_ratings():
                 if back == 1:
                     save(DATA / "ratings_probe.json", {"at": NOW.isoformat(), "url": url, "status": r.status_code, "len": len(page),
                                                        "final": r.url, "dates": sorted(set(re.findall(r"20\d\d\.\d\d\.\d\d", page)))[:10],
-                                                       "head": re.sub(r"\s+", " ", txt(page))[:600]})
+                                                       "head": re.sub(r"\s+", " ", txt(page))[:600],
+                                                       "api": [page[max(0, m.start() - 300):m.end() + 500] for m in re.finditer(r"fetch\(|\.ajax|XMLHttpRequest|/api/|\.json", page)][:8],
+                                                       "tabs": page[page.find("var TABS"):page.find("var TABS") + 2500] if "var TABS" in page else ""})
                 break
             body = page.split("가구시청률")[1] if "가구시청률" in page else page
             body = body.split("시청자수 TOP")[0]

@@ -227,6 +227,10 @@ def collect_ratings():
             if "\ufffd" in page[:5000]:
                 page = r.content.decode("euc-kr", errors="replace")
             if f"{d:%Y.%m.%d}" not in page:
+                if back == 1:
+                    save(DATA / "ratings_probe.json", {"at": NOW.isoformat(), "url": url, "status": r.status_code, "len": len(page),
+                                                       "final": r.url, "dates": sorted(set(re.findall(r"20\d\d\.\d\d\.\d\d", page)))[:10],
+                                                       "head": re.sub(r"\s+", " ", txt(page))[:600]})
                 break
             body = page.split("가구시청률")[1] if "가구시청률" in page else page
             body = body.split("시청자수 TOP")[0]

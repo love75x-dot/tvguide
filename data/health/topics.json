@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:10:44.207000+09:00",
+ "updated": "2026-12-04T15:10:48.692107+09:00",
  "topics": [
   {
    "name": "독감",
@@ -10,6 +10,12 @@
     "부작용"
    ],
    "items": [
+    {
+     "title": "영국 덮친 이른 독감 유행…병상 채운 환자에 NHS 의료체계 '비상'",
+     "link": "https://www.news2day.co.kr/article/20261204500223",
+     "t": "2026-12-04T14:26:00+09:00",
+     "by": "news2day.co.kr"
+    },
     {
      "title": "'실손보험이 있느냐'며 18만원 독감 주사…보험금 받을 수 있을까",
      "link": "https://lawtalknews.co.kr/article/XUKV6KKCFJ84",
@@ -33,24 +39,24 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629194",
      "t": "2026-12-03T18:12:00+09:00",
      "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "내년 12~26세 여성 HPV 무료 접종…75세 이상 독감 백신도 강화",
-     "link": "https://www.joongang.co.kr/article/25484393",
-     "t": "2026-12-03T17:06:00+09:00",
-     "by": "joongang.co.kr"
     }
    ]
   },
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 33,
+   "count": 31,
    "angles": [
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "美 메디케어, 혈당 기기 급여 문턱 높였다…덱스콤 15%·애보트 4% 동반 ...",
+     "link": "https://www.g-enews.com/view.php?ud=202612041408227098fda4f5ab74_1",
+     "t": "2026-12-04T14:32:00+09:00",
+     "by": "g-enews.com"
+    },
     {
      "title": "혈당 지표에 쇼크 인교진, 아메리카노 끊은 이유[셀럽웰빙]",
      "link": "https://www.mt.co.kr/thebio/2026/12/04/2026120411134925510",
@@ -74,24 +80,24 @@
      "link": "https://www.newspim.com/news/view/20261204000282",
      "t": "2026-12-04T09:43:00+09:00",
      "by": "newspim.com"
-    },
-    {
-     "title": "美 연속 혈당 측정기 보장 확대안에 덱스콤 15%·애보트 4% 하락",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629386",
-     "t": "2026-12-04T08:12:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
   {
    "name": "NMN",
    "kind": "영양제",
-   "count": 23,
+   "count": 24,
    "angles": [
     "효능",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "'저속노화' 열풍에 편승한 NMN 식품 …부당·과장광고 확인",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=730723",
+     "t": "2026-12-04T14:22:00+09:00",
+     "by": "cstimes.com"
+    },
     {
      "title": "소비자원 \"NMN 항노화 식품 10개 중 8개 부당광고\"",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877434&plink=ORI&cooper=NAVER",
@@ -115,12 +121,6 @@
      "link": "https://wemakenews.co.kr/news/view.php?no=27007",
      "t": "2026-12-03T22:30:00+09:00",
      "by": "wemakenews.co.kr"
-    },
-    {
-     "title": "NMN 식품 먹으면 젊어진다? \" 효능 근거 없어\"",
-     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81166",
-     "t": "2026-12-03T19:06:00+09:00",
-     "by": "mkhealth.co.kr"
     }
    ]
   },
@@ -249,7 +249,7 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 13,
+   "count": 11,
    "angles": [
     "부작용",
     "에 좋은"
@@ -413,44 +413,6 @@
    ]
   },
   {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [],
-   "items": [
-    {
-     "title": "[SD 장충 인터뷰] “실바 감기 기운, 이제 괜찮아졌다” 2라운드 컨디션...",
-     "link": "https://sports.donga.com/sports/article/all/20261203/135140200/1",
-     "t": "2026-12-03T18:49:00+09:00",
-     "by": "sports.donga.com"
-    },
-    {
-     "title": "감기 나은 아이, TV 소리 자꾸 키운다면…'통증 없는 중이염' 의심",
-     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34191",
-     "t": "2026-12-03T09:30:00+09:00",
-     "by": "jhealthmedia.joins.com"
-    },
-    {
-     "title": "\"\"추위가 감기 부른다?\"...겨울철 목도리 내리면 벌어지는 일",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769887",
-     "t": "2026-12-02T12:14:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "\"누런 콧물 줄줄\"… 감기 인줄 알았는데 '이 질환'",
-     "link": "https://www.newsis.com/view/NISX20261202_0003891701",
-     "t": "2026-12-02T10:48:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "\" 감기 인 줄 알았는데\"… 손주에게서 옮는 RSV, 어르신도 안심 못 한다",
-     "link": "https://www.fnnews.com/news/202612011659034192",
-     "t": "2026-12-01T17:06:00+09:00",
-     "by": "fnnews.com"
-    }
-   ]
-  },
-  {
    "name": "대장암",
    "kind": "질환·증상",
    "count": 8,
@@ -530,6 +492,84 @@
    ]
   },
   {
+   "name": "폐암",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "흡연자 폐암 위험 54.5배인데…담배소송 ‘개별 인과관계’ 입증 논란",
+     "link": "https://www.kukinews.com/article/view/kuk202612040070",
+     "t": "2026-12-04T14:16:00+09:00",
+     "by": "kukinews.com"
+    },
+    {
+     "title": "담배가 폐암 일으킨다는데…담배소송 13년째 쟁점은 ‘인과관계 입증’",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02866726645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-04T13:34:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "장기 흡연자 소세포폐암 위험 54배···그래도 흡연과 폐암의 인과관계...",
+     "link": "https://www.khan.co.kr/article/202612041321001",
+     "t": "2026-12-04T13:21:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "보로노이, 차세대 폐암 표적항암제 'VRN11' 국내 1b·2상 IND 승인…1차 ...",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=305677",
+     "t": "2026-12-04T11:32:00+09:00",
+     "by": "widedaily.com"
+    },
+    {
+     "title": "보로노이, 차세대 폐암 표적항암제 ‘VRN11’ 국내 임상 1b/2상 승인",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612040040",
+     "t": "2026-12-04T09:42:00+09:00",
+     "by": "sentv.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [],
+   "items": [
+    {
+     "title": "[SD 장충 인터뷰] “실바 감기 기운, 이제 괜찮아졌다” 2라운드 컨디션...",
+     "link": "https://sports.donga.com/sports/article/all/20261203/135140200/1",
+     "t": "2026-12-03T18:49:00+09:00",
+     "by": "sports.donga.com"
+    },
+    {
+     "title": "감기 나은 아이, TV 소리 자꾸 키운다면…'통증 없는 중이염' 의심",
+     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34191",
+     "t": "2026-12-03T09:30:00+09:00",
+     "by": "jhealthmedia.joins.com"
+    },
+    {
+     "title": "\"\"추위가 감기 부른다?\"...겨울철 목도리 내리면 벌어지는 일",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769887",
+     "t": "2026-12-02T12:14:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "\"누런 콧물 줄줄\"… 감기 인줄 알았는데 '이 질환'",
+     "link": "https://www.newsis.com/view/NISX20261202_0003891701",
+     "t": "2026-12-02T10:48:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "\" 감기 인 줄 알았는데\"… 손주에게서 옮는 RSV, 어르신도 안심 못 한다",
+     "link": "https://www.fnnews.com/news/202612011659034192",
+     "t": "2026-12-01T17:06:00+09:00",
+     "by": "fnnews.com"
+    }
+   ]
+  },
+  {
    "name": "치매",
    "kind": "질환·증상",
    "count": 7,
@@ -571,42 +611,43 @@
    ]
   },
   {
-   "name": "폐암",
-   "kind": "질환·증상",
-   "count": 7,
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 6,
    "angles": [
-    "부작용"
+    "에 좋은",
+    "먹는 법"
    ],
    "items": [
     {
-     "title": "담배가 폐암 일으킨다는데…담배소송 13년째 쟁점은 ‘인과관계 입증’",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02866726645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-04T13:34:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "정지소, 확 달라진 분위기로 시선 집중…성형설vs 다이어트 '갑론을박'",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796358212532055006",
+     "t": "2026-12-04T14:16:00+09:00",
+     "by": "celuvmedia.com"
     },
     {
-     "title": "장기 흡연자 소세포폐암 위험 54배···그래도 흡연과 폐암의 인과관계...",
-     "link": "https://www.khan.co.kr/article/202612041321001",
-     "t": "2026-12-04T13:21:00+09:00",
-     "by": "khan.co.kr"
+     "title": "“다이어트에 좋은데” 녹차에 많은 ‘이 성분’⋯잘못 먹으면 간 망가...",
+     "link": "https://kormedi.com/?p=2918048",
+     "t": "2026-12-04T12:06:00+09:00",
+     "by": "kormedi.com"
     },
     {
-     "title": "보로노이, 차세대 폐암 표적항암제 'VRN11' 국내 1b·2상 IND 승인…1차 ...",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=305677",
-     "t": "2026-12-04T11:32:00+09:00",
-     "by": "widedaily.com"
+     "title": "공공기관도 에너지 다이어트 …동서발전, 효율화 모델 확산 나서",
+     "link": "https://www.g-enews.com/view.php?ud=20261204065743510ea13369bfa_1",
+     "t": "2026-12-04T07:02:00+09:00",
+     "by": "g-enews.com"
     },
     {
-     "title": "보로노이, 차세대 폐암 표적항암제 ‘VRN11’ 국내 임상 1b/2상 승인",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612040040",
-     "t": "2026-12-04T09:42:00+09:00",
-     "by": "sentv.co.kr"
+     "title": "급격한 다이어트 , 초기 체중 감소량 중 단백질 손실 비중 2배 높여",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629085",
+     "t": "2026-12-03T18:56:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "\"타그리소, EGFR 폐암 치료의 새로운 기준 제시\"",
-     "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99331",
-     "t": "2026-12-04T06:30:00+09:00",
-     "by": "kmedinfo.co.kr"
+     "title": "AI 신호에 ‘ 다이어트 식’ 차로 개선까지…고양시, ‘출퇴근 30분 단축’...",
+     "link": "https://www.sedaily.com/article/20121944?ref=naver",
+     "t": "2026-12-02T17:51:00+09:00",
+     "by": "sedaily.com"
     }
    ]
   },
@@ -649,88 +690,6 @@
      "link": "https://www.realfoods.co.kr/article/10956176?ref=naver",
      "t": "2026-12-02T09:28:00+09:00",
      "by": "realfoods.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "노로바이러스",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "포천시보건소, 겨울철 노로바이러스 감염 예방 위한 위생관리 당부",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027176",
-     "t": "2026-12-04T10:30:00+09:00",
-     "by": "m-i.kr"
-    },
-    {
-     "title": "대구시, 겨울철 노로바이러스 감염 예방 위한 식품·개인위생 관리 당부",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2026333",
-     "t": "2026-12-02T16:06:00+09:00",
-     "by": "m-i.kr"
-    },
-    {
-     "title": "대구시, 겨울철 노로바이러스 감염증 주의 당부… 손 씻기·음식 익혀 먹...",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122498",
-     "t": "2026-12-02T14:46:00+09:00",
-     "by": "bbsi.co.kr"
-    },
-    {
-     "title": "대구 북구, 겨울철 노로바이러스 예방수칙 준수 당부",
-     "link": "https://www.kbsm.net/news/view.php?idx=544292",
-     "t": "2026-12-02T14:02:00+09:00",
-     "by": "kbsm.net"
-    },
-    {
-     "title": "진주시, 겨울철 독감 ·노로바이러스 확산 방지 총력",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089850",
-     "t": "2026-12-01T14:14:00+09:00",
-     "by": "shinailbo.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 5,
-   "angles": [
-    "에 좋은",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "“다이어트에 좋은데” 녹차에 많은 ‘이 성분’⋯잘못 먹으면 간 망가...",
-     "link": "https://kormedi.com/?p=2918048",
-     "t": "2026-12-04T12:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "공공기관도 에너지 다이어트 …동서발전, 효율화 모델 확산 나서",
-     "link": "https://www.g-enews.com/view.php?ud=20261204065743510ea13369bfa_1",
-     "t": "2026-12-04T07:02:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "급격한 다이어트 , 초기 체중 감소량 중 단백질 손실 비중 2배 높여",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629085",
-     "t": "2026-12-03T18:56:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "AI 신호에 ‘ 다이어트 식’ 차로 개선까지…고양시, ‘출퇴근 30분 단축’...",
-     "link": "https://www.sedaily.com/article/20121944?ref=naver",
-     "t": "2026-12-02T17:51:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "“살 빨리 빼려다 몸 망가집니다”… 600kcal 극단적 다이어트의 끔찍한...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/02/20261202500257?wlog_tag3=naver",
-     "t": "2026-12-02T16:57:00+09:00",
-     "by": "seoul.co.kr"
     }
    ]
   },
@@ -811,6 +770,41 @@
    ]
   },
   {
+   "name": "노로바이러스",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "포천시보건소, 겨울철 노로바이러스 감염 예방 위한 위생관리 당부",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027176",
+     "t": "2026-12-04T10:30:00+09:00",
+     "by": "m-i.kr"
+    },
+    {
+     "title": "대구시, 겨울철 노로바이러스 감염 예방 위한 식품·개인위생 관리 당부",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2026333",
+     "t": "2026-12-02T16:06:00+09:00",
+     "by": "m-i.kr"
+    },
+    {
+     "title": "대구시, 겨울철 노로바이러스 감염증 주의 당부… 손 씻기·음식 익혀 먹...",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122498",
+     "t": "2026-12-02T14:46:00+09:00",
+     "by": "bbsi.co.kr"
+    },
+    {
+     "title": "대구 북구, 겨울철 노로바이러스 예방수칙 준수 당부",
+     "link": "https://www.kbsm.net/news/view.php?idx=544292",
+     "t": "2026-12-02T14:02:00+09:00",
+     "by": "kbsm.net"
+    }
+   ]
+  },
+  {
    "name": "우유",
    "kind": "식품·제철",
    "count": 4,
@@ -841,6 +835,35 @@
      "link": "https://kormedi.com/?p=2916859",
      "t": "2026-12-02T10:06:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "녹차",
+   "kind": "식품·제철",
+   "count": 3,
+   "angles": [
+    "에 좋은",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "녹차 마시는 고령자, 우울증상 13% 낮아",
+     "link": "http://www.medical-tribune.co.kr/news/articleView.html?idxno=216186",
+     "t": "2026-12-04T14:24:00+09:00",
+     "by": "medical-tribune.co.kr"
+    },
+    {
+     "title": "“다이어트에 좋은데” 녹차에 많은 ‘이 성분’⋯잘못 먹으면 간 망가...",
+     "link": "https://kormedi.com/?p=2918048",
+     "t": "2026-12-04T12:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "녹차 성분 EGCG, 혈당 상승 억제…쓴맛 감지 경로 관여 가능성",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629168",
+     "t": "2026-12-03T18:30:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -1055,28 +1078,6 @@
      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200378",
      "t": "2026-12-02T11:04:00+09:00",
      "by": "doctorsnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "김치",
-   "kind": "식품·제철",
-   "count": 2,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "알고보면 놀라운 김치의 효능 3가지 / 건강과 지혜 담긴 발효과학의 결...",
-     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37155",
-     "t": "2026-12-04T10:46:00+09:00",
-     "by": "topclass.chosun.com"
-    },
-    {
-     "title": "[리얼푸드] 항암부터 면역 기능까지…이왕이면 ‘이 김치’",
-     "link": "https://www.realfoods.co.kr/article/10957627?ref=naver",
-     "t": "2026-12-03T09:46:00+09:00",
-     "by": "realfoods.co.kr"
     }
    ]
   }

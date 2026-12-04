@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-04T12:08:32.624122+09:00",
+ "updated": "2026-12-04T13:10:50.941824+09:00",
  "car": [
   {
    "name": "현대차",
-   "count": 52,
+   "count": 48,
    "items": [
+    {
+     "title": "현대차 모셔널, 라스베이거스 무인 로보택시 개시",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=268951",
+     "t": "2026-12-04T12:46:00+09:00",
+     "by": "finomy.com"
+    },
+    {
+     "title": "모셔널, 라스베이거스서 레벨4 로보택시 상용화…현대차도 무인 주행 시...",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141536",
+     "t": "2026-12-04T12:26:00+09:00",
+     "by": "e-science.co.kr"
+    },
     {
      "title": "운전자 없는 현대차 로보택시, 美 누빈다",
      "link": "https://www.munhwa.com/article/11636360?ref=naver",
@@ -22,25 +34,25 @@
      "link": "https://news.mtn.co.kr/article/2026120411340483092",
      "t": "2026-12-04T11:40:00+09:00",
      "by": "mtn.co.kr"
-    },
-    {
-     "title": "58년 내연기관 심장에 세운 '마더팩토리'… 현대차 울산EV공장이 던지는...",
-     "link": "https://www.maxmovie.com/news/articleView.html?idxno=503307",
-     "t": "2026-12-04T11:26:00+09:00",
-     "by": "maxmovie.com"
-    },
-    {
-     "title": "현대차 인도 1000만대 돌파 주인공은 ‘바이욘’… 출시 두 달 만에 대기...",
-     "link": "https://www.theguru.co.kr/news/article.html?no=110626",
-     "t": "2026-12-04T11:06:00+09:00",
-     "by": "theguru.co.kr"
     }
    ]
   },
   {
    "name": "로봇",
-   "count": 45,
+   "count": 44,
    "items": [
+    {
+     "title": "국립순천대 ‘싣GO!’, 농업용 로봇 경진대회 종합우승",
+     "link": "https://www.kukinews.com/article/view/kuk202612040079",
+     "t": "2026-12-04T13:04:00+09:00",
+     "by": "kukinews.com"
+    },
+    {
+     "title": "폭설 중에 빙판길 달리며 눈 치우는 AI 로봇 개발한다",
+     "link": "https://www.joongang.co.kr/article/25484648",
+     "t": "2026-12-04T13:03:00+09:00",
+     "by": "joongang.co.kr"
+    },
     {
      "title": "대우건설, 건설 현장에 AI·로봇 기술 확대 … 스마트건설 강화",
      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450141.html",
@@ -58,18 +70,42 @@
      "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9211",
      "t": "2026-12-04T11:23:00+09:00",
      "by": "moneystorm.kr"
+    }
+   ]
+  },
+  {
+   "name": "로보택시",
+   "count": 24,
+   "items": [
+    {
+     "title": "모셔널, 완전 무인 로보택시 상용서비스",
+     "link": "https://www.naeil.com/news/read/611187?ref=naver",
+     "t": "2026-12-04T13:04:00+09:00",
+     "by": "naeil.com"
     },
     {
-     "title": "대우건설, AI·로봇 입힌 스마트건설 혁신 속도",
-     "link": "https://biz.heraldcorp.com/article/10959211?ref=naver",
-     "t": "2026-12-04T11:23:00+09:00",
-     "by": "biz.heraldcorp.com"
+     "title": "현대차 모셔널, 라스베이거스 무인 로보택시 개시",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=268951",
+     "t": "2026-12-04T12:46:00+09:00",
+     "by": "finomy.com"
     },
     {
-     "title": "대우건설, 측량부터 안전관리까지…AI·로봇 기술 현장 적용 확대",
-     "link": "https://www.ajunews.com/view/20261204105748206",
-     "t": "2026-12-04T11:08:00+09:00",
-     "by": "ajunews.com"
+     "title": "[위클리오늘] 모셔널, 美 라스베이거스서 완전 무인 로보택시 상용화·...",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804571",
+     "t": "2026-12-04T12:42:00+09:00",
+     "by": "weeklytoday.com"
+    },
+    {
+     "title": "모셔널, 라스베이거스서 레벨4 로보택시 상용화…현대차도 무인 주행 시...",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141536",
+     "t": "2026-12-04T12:26:00+09:00",
+     "by": "e-science.co.kr"
+    },
+    {
+     "title": "운전자 없는 현대차 로보택시, 美 누빈다",
+     "link": "https://www.munhwa.com/article/11636360?ref=naver",
+     "t": "2026-12-04T12:04:00+09:00",
+     "by": "munhwa.com"
     }
    ]
   },
@@ -110,8 +146,44 @@
    ]
   },
   {
+   "name": "자율주행",
+   "count": 23,
+   "items": [
+    {
+     "title": "자율주행 농기계부터 AI 온실까지…국립순천대, 미래 농업기술 특강",
+     "link": "https://www.betanews.net/article/view/beta202612040098",
+     "t": "2026-12-04T13:06:00+09:00",
+     "by": "betanews.net"
+    },
+    {
+     "title": "한국도로교통공단, ' 자율주행 버스 전국 확산'…표준 교통신호메시지로...",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=154074",
+     "t": "2026-12-04T13:00:00+09:00",
+     "by": "bizwnews.com"
+    },
+    {
+     "title": "라이드플럭스, 380억원 규모 자율주행 국가 핵심과제 주관…E2E 기술 고...",
+     "link": "https://www.public25.com/news/articleView.html?idxno=59692",
+     "t": "2026-12-04T13:00:00+09:00",
+     "by": "public25.com"
+    },
+    {
+     "title": "라이드플럭스, 차세대 자율주행 AI 개발…380억 국책과제 주도",
+     "link": "https://www.mt.co.kr/future/2026/12/04/2026120409352388858",
+     "t": "2026-12-04T12:00:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "\"선점하려다 추격 비용만 수조원\"…현대차 자율주행 , '잃어버린 7년'의...",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306541",
+     "t": "2026-12-04T11:52:00+09:00",
+     "by": "newsquest.co.kr"
+    }
+   ]
+  },
+  {
    "name": "전기차",
-   "count": 28,
+   "count": 24,
    "items": [
     {
      "title": "국산 전기차 배터리 빌려 쓰는 길 열린다…내년부터 2년간 2000대 한정",
@@ -142,78 +214,6 @@
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089865",
      "t": "2026-12-04T10:21:00+09:00",
      "by": "jnilbo.com"
-    }
-   ]
-  },
-  {
-   "name": "자율주행",
-   "count": 23,
-   "items": [
-    {
-     "title": "라이드플럭스, 차세대 자율주행 AI 개발…380억 국책과제 주도",
-     "link": "https://www.mt.co.kr/future/2026/12/04/2026120409352388858",
-     "t": "2026-12-04T12:00:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "\"선점하려다 추격 비용만 수조원\"…현대차 자율주행 , '잃어버린 7년'의...",
-     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306541",
-     "t": "2026-12-04T11:52:00+09:00",
-     "by": "newsquest.co.kr"
-    },
-    {
-     "title": "[단독] 현대차 자율주행 차, 임시운행허가 불발",
-     "link": "https://news.mtn.co.kr/article/2026120411340483092",
-     "t": "2026-12-04T11:40:00+09:00",
-     "by": "mtn.co.kr"
-    },
-    {
-     "title": "테슬라 추격하는 사이 벤츠까지… 안방서 자율주행 속도전 내몰린 현대...",
-     "link": "https://biz.chosun.com/industry/car/2026/12/04/7UVJNMQPYVBYXFR2AA4WM6ZHTA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-04T11:08:00+09:00",
-     "by": "biz.chosun.com"
-    },
-    {
-     "title": "대우건설, 자율주행 측량 로봇 등 스마트건설 기술 6종 공개",
-     "link": "https://www.inthenews.co.kr/news/article.html?no=95480",
-     "t": "2026-12-04T11:04:00+09:00",
-     "by": "inthenews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "로보택시",
-   "count": 20,
-   "items": [
-    {
-     "title": "운전자 없는 현대차 로보택시, 美 누빈다",
-     "link": "https://www.munhwa.com/article/11636360?ref=naver",
-     "t": "2026-12-04T12:04:00+09:00",
-     "by": "munhwa.com"
-    },
-    {
-     "title": "현대차그룹 모셔널, 美 라스베이거스서 완전 무인 로보택시 상용 서비스...",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448194",
-     "t": "2026-12-04T11:32:00+09:00",
-     "by": "econonews.co.kr"
-    },
-    {
-     "title": "모셔널, 美 라스베이거스서 완전 무인 로보택시 상용 서비스",
-     "link": "https://www.cnbizm.com/news/articleView.html?idxno=323776",
-     "t": "2026-12-04T11:30:00+09:00",
-     "by": "cnbizm.com"
-    },
-    {
-     "title": "[이주의모빌리티] 현대 차 모셔널, 美서 완전 무인 로보택시 상용화 外",
-     "link": "https://dealsite.co.kr/articles/174118",
-     "t": "2026-12-04T11:22:00+09:00",
-     "by": "dealsite.co.kr"
-    },
-    {
-     "title": "아이오닉 5, 美 라스베이거스서 운전자 없는 로보택시로 달린다",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=2026120410500948370ecbf9426b_23",
-     "t": "2026-12-04T11:10:00+09:00",
-     "by": "thebigdata.co.kr"
     }
    ]
   }

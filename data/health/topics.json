@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04T12:08:32.624122+09:00",
+ "updated": "2026-12-04T13:10:50.941824+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 38,
+   "count": 37,
    "angles": [
     "에 좋은",
     "부작용"
@@ -45,7 +45,7 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 35,
+   "count": 34,
    "angles": [
     "에 좋은",
     "부작용"
@@ -125,6 +125,47 @@
    ]
   },
   {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 16,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "고혈압·당뇨병 초기 증상 없는 경우 많아…정기 건강검진으로 관리 해야",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=97536",
+     "t": "2026-12-04T13:08:00+09:00",
+     "by": "eroun.net"
+    },
+    {
+     "title": "우리 동네 고혈압·당뇨병 관리센터 언제 생기나",
+     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261922",
+     "t": "2026-12-04T11:40:00+09:00",
+     "by": "womaneconomy.co.kr"
+    },
+    {
+     "title": "고혈압·당뇨병 유발하는 '부신 종양'… 등쪽으로 접근해 최소침습 수술",
+     "link": "https://www.ikunkang.com/news/articleView.html?idxno=51962",
+     "t": "2026-12-04T09:00:00+09:00",
+     "by": "ikunkang.com"
+    },
+    {
+     "title": "\"병원에선 정상인데 집에선 고혈압?\"…'가면고혈압'vs'백의고혈압', 구별...",
+     "link": "https://www.sportschosun.com/life/2026-12-03/202612030100024030001517",
+     "t": "2026-12-03T16:36:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "잇몸병, 고혈압 위험과도 연관…올바른 양치와 정기검진 중요",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141376",
+     "t": "2026-12-03T09:56:00+09:00",
+     "by": "e-science.co.kr"
+    }
+   ]
+  },
+  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 16,
@@ -159,47 +200,6 @@
      "link": "https://www.job-post.co.kr/news/articleView.html?idxno=242904",
      "t": "2026-12-03T17:20:00+09:00",
      "by": "job-post.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 15,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "우리 동네 고혈압·당뇨병 관리센터 언제 생기나",
-     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261922",
-     "t": "2026-12-04T11:40:00+09:00",
-     "by": "womaneconomy.co.kr"
-    },
-    {
-     "title": "고혈압·당뇨병 유발하는 '부신 종양'… 등쪽으로 접근해 최소침습 수술",
-     "link": "https://www.ikunkang.com/news/articleView.html?idxno=51962",
-     "t": "2026-12-04T09:00:00+09:00",
-     "by": "ikunkang.com"
-    },
-    {
-     "title": "\"병원에선 정상인데 집에선 고혈압?\"…'가면고혈압'vs'백의고혈압', 구별...",
-     "link": "https://www.sportschosun.com/life/2026-12-03/202612030100024030001517",
-     "t": "2026-12-03T16:36:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "잇몸병, 고혈압 위험과도 연관…올바른 양치와 정기검진 중요",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141376",
-     "t": "2026-12-03T09:56:00+09:00",
-     "by": "e-science.co.kr"
-    },
-    {
-     "title": "임신 중 고혈압 경험 여성, 출산 후 심혈관질환 발생 위험 높아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628831",
-     "t": "2026-12-02T18:22:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -371,12 +371,19 @@
   {
    "name": "유방암",
    "kind": "질환·증상",
-   "count": 10,
+   "count": 9,
    "angles": [
+    "효능",
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "[ESMO Asia 2026] 엔허투 조기 유방암 보조요법, 아시아에서도 효과적",
+     "link": "http://www.newsmp.com/news/articleView.html?idxno=259714",
+     "t": "2026-12-04T12:50:00+09:00",
+     "by": "newsmp.com"
+    },
     {
      "title": "여성암 1위 유방암, 식탁에서 막는다?⋯자주 챙겨 먹어야 할 음식",
      "link": "https://kormedi.com/?p=2918418",
@@ -400,12 +407,6 @@
      "link": "https://www.pharmnews.com/news/articleView.html?idxno=308529",
      "t": "2026-12-02T10:38:00+09:00",
      "by": "pharmnews.com"
-    },
-    {
-     "title": "트로델비, 전이성 삼중음성 유방암 1차 적응증 확대",
-     "link": "http://www.whosaeng.com/175818",
-     "t": "2026-12-02T09:40:00+09:00",
-     "by": "whosaeng.com"
     }
    ]
   },
@@ -491,9 +492,15 @@
   {
    "name": "유산균",
    "kind": "영양제",
-   "count": 7,
+   "count": 8,
    "angles": [],
    "items": [
+    {
+     "title": "채정안, “유산균·사과 함께 먹는다”는데… 공복? 식후? 유산균 제대...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401422.html",
+     "t": "2026-12-04T13:10:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "60℃서 두 달 넘게 살아남은 질 유산균…냉장 운송 부담 줄일 가능성",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629141",
@@ -517,19 +524,54 @@
      "link": "https://www.lawissue.co.kr/view.php?ud=202612021725183047f4ab64559d_12",
      "t": "2026-12-02T17:26:00+09:00",
      "by": "lawissue.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "입술에 자꾸 물집 잡히는 사람, 치매 위험 높다?",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=581118&class=27&grp=",
+     "t": "2026-12-04T12:32:00+09:00",
+     "by": "joseilbo.com"
     },
     {
-     "title": "[인터뷰]hy, 유산균 연구 50년 노하우 바르는 화장품 '아이오셀'에 담다",
-     "link": "https://www.newsis.com/view/NISX20261202_0003891610",
-     "t": "2026-12-02T14:13:00+09:00",
-     "by": "newsis.com"
+     "title": "[허프 US] 하루 커피 한 잔, 치매 예방에 도움 된다 : 너무 많이 마실 필...",
+     "link": "https://www.huffingtonpost.kr/article/262666",
+     "t": "2026-12-04T11:06:00+09:00",
+     "by": "huffingtonpost.kr"
+    },
+    {
+     "title": "뇌졸중 겪고 회복하면 안심해도 될까⋯치매 위험 여전히 두 배 이상",
+     "link": "https://kormedi.com/?p=2918139",
+     "t": "2026-12-03T19:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "은행엽엑스 급여 재평가…치매 유지·혈관질환 축소",
+     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172325&ref=naverpc",
+     "t": "2026-12-03T17:50:00+09:00",
+     "by": "medicaltimes.com"
+    },
+    {
+     "title": "뇌졸중 후 치매 발생률 21.5% 감소…첫해 위험은 여전히 2배 넘어",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629156",
+     "t": "2026-12-03T13:36:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },
   {
    "name": "노로바이러스",
    "kind": "질환·증상",
-   "count": 6,
+   "count": 5,
    "angles": [
     "에 좋은",
     "부작용"
@@ -564,47 +606,6 @@
      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089850",
      "t": "2026-12-01T14:14:00+09:00",
      "by": "shinailbo.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "[허프 US] 하루 커피 한 잔, 치매 예방에 도움 된다 : 너무 많이 마실 필...",
-     "link": "https://www.huffingtonpost.kr/article/262666",
-     "t": "2026-12-04T11:06:00+09:00",
-     "by": "huffingtonpost.kr"
-    },
-    {
-     "title": "뇌졸중 겪고 회복하면 안심해도 될까⋯치매 위험 여전히 두 배 이상",
-     "link": "https://kormedi.com/?p=2918139",
-     "t": "2026-12-03T19:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "은행엽엑스 급여 재평가…치매 유지·혈관질환 축소",
-     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172325&ref=naverpc",
-     "t": "2026-12-03T17:50:00+09:00",
-     "by": "medicaltimes.com"
-    },
-    {
-     "title": "뇌졸중 후 치매 발생률 21.5% 감소…첫해 위험은 여전히 2배 넘어",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629156",
-     "t": "2026-12-03T13:36:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "나이 들어도 건강한 뇌, 치매를 늦추는 생활 습관",
-     "link": "http://www.incheonin.com/news/articleView.html?idxno=122770",
-     "t": "2026-12-03T10:56:00+09:00",
-     "by": "incheonin.com"
     }
    ]
   },
@@ -803,40 +804,6 @@
    ]
   },
   {
-   "name": "두통",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "목 통증으로 ‘도수치료’ 39세男⋯일어설 때마다 두통에 시달린 까닭은...",
-     "link": "https://kormedi.com/?p=2916910",
-     "t": "2026-12-02T18:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "[건강의료칼럼]원인 모를 두통·이명·목 통증, 턱관절 때문일 수 있다",
-     "link": "https://www.namdonews.com/news/articleView.html?idxno=931096",
-     "t": "2026-12-02T16:44:00+09:00",
-     "by": "namdonews.com"
-    },
-    {
-     "title": "뇌 MRI 정상인데 두통 계속된다면?…\"동반 증상 따져 원인 감별해야\"",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70831",
-     "t": "2026-12-02T15:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "한지민, 이서진 잔소리 대비해 ‘이것’ 챙기던데… “두통 완화 효과”",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/01/2026120101467.html",
-     "t": "2026-12-01T12:31:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "우유",
    "kind": "식품·제철",
    "count": 4,
@@ -896,6 +863,32 @@
      "link": "https://www.mk.co.kr/article/12222885",
      "t": "2026-12-01T16:04:00+09:00",
      "by": "mk.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "두통",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "목 통증으로 ‘도수치료’ 39세男⋯일어설 때마다 두통에 시달린 까닭은...",
+     "link": "https://kormedi.com/?p=2916910",
+     "t": "2026-12-02T18:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "[건강의료칼럼]원인 모를 두통·이명·목 통증, 턱관절 때문일 수 있다",
+     "link": "https://www.namdonews.com/news/articleView.html?idxno=931096",
+     "t": "2026-12-02T16:44:00+09:00",
+     "by": "namdonews.com"
+    },
+    {
+     "title": "뇌 MRI 정상인데 두통 계속된다면?…\"동반 증상 따져 원인 감별해야\"",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70831",
+     "t": "2026-12-02T15:00:00+09:00",
+     "by": "hidoc.co.kr"
     }
    ]
   },
@@ -1039,32 +1032,6 @@
    ]
   },
   {
-   "name": "홍삼",
-   "kind": "영양제",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "지강인, 연말 선물 할인 기획전 진행… 홍삼· 건강 즙 최대 47% 할인",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=97505",
-     "t": "2026-12-03T18:04:00+09:00",
-     "by": "eroun.net"
-    },
-    {
-     "title": "홍삼을 요구르트 맛으로…아이 입맛 사로잡은 한방 영양제",
-     "link": "https://www.fnnews.com/news/202612021550574234",
-     "t": "2026-12-02T15:55:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "[뉴스워커_정관장] 홍삼 넘어 성장기 균형 영양까지…'아이칼슘' 출시로...",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=517125",
-     "t": "2026-12-01T13:00:00+09:00",
-     "by": "newsworker.co.kr"
-    }
-   ]
-  },
-  {
    "name": "관절염",
    "kind": "질환·증상",
    "count": 2,
@@ -1081,6 +1048,28 @@
      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200378",
      "t": "2026-12-02T11:04:00+09:00",
      "by": "doctorsnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "김치",
+   "kind": "식품·제철",
+   "count": 2,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "알고보면 놀라운 김치의 효능 3가지 / 건강과 지혜 담긴 발효과학의 결...",
+     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37155",
+     "t": "2026-12-04T10:46:00+09:00",
+     "by": "topclass.chosun.com"
+    },
+    {
+     "title": "[리얼푸드] 항암부터 면역 기능까지…이왕이면 ‘이 김치’",
+     "link": "https://www.realfoods.co.kr/article/10957627?ref=naver",
+     "t": "2026-12-03T09:46:00+09:00",
+     "by": "realfoods.co.kr"
     }
    ]
   }

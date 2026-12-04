@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:10:41.613830+09:00",
+ "updated": "2026-12-04T20:08:38.585658+09:00",
  "topics": [
   {
    "name": "독감",
@@ -373,13 +373,19 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 9,
+   "count": 10,
    "angles": [
     "부작용",
     "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "어린이·청소년, 에너지음료 한 번 마신 뒤 4시간에도 혈압 높아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629607",
+     "t": "2026-12-04T19:20:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "청소년, 에너지음료 한 잔에 혈압 ‘껑충’… 카페인 안전 기준 이내여...",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402833.html",
@@ -403,12 +409,6 @@
      "link": "https://kormedi.com/?p=2918912",
      "t": "2026-12-04T17:04:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "청소년 카페인 적정량 내 섭취 해도 혈압 상승, 국제 연구 확인",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888077",
-     "t": "2026-12-04T10:04:00+09:00",
-     "by": "gokorea.kr"
     }
    ]
   },

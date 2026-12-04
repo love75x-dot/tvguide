@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-04T13:15:33.039346+09:00",
+ "updated": "2026-12-04T13:21:34.679543+09:00",
  "car": [
   {
    "name": "현대차",
-   "count": 48,
+   "count": 47,
    "items": [
     {
      "title": "현대차 모셔널, 라스베이거스 무인 로보택시 개시",
@@ -75,8 +75,14 @@
   },
   {
    "name": "로보택시",
-   "count": 24,
+   "count": 25,
    "items": [
+    {
+     "title": "현대차그룹 모셔널, 미국서 완전 무인 로보택시 상용화…우버 맞손",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091405",
+     "t": "2026-12-04T13:20:00+09:00",
+     "by": "shinailbo.co.kr"
+    },
     {
      "title": "모셔널, 완전 무인 로보택시 상용서비스",
      "link": "https://www.naeil.com/news/read/611187?ref=naver",
@@ -100,12 +106,6 @@
      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141536",
      "t": "2026-12-04T12:26:00+09:00",
      "by": "e-science.co.kr"
-    },
-    {
-     "title": "운전자 없는 현대차 로보택시, 美 누빈다",
-     "link": "https://www.munhwa.com/article/11636360?ref=naver",
-     "t": "2026-12-04T12:04:00+09:00",
-     "by": "munhwa.com"
     }
    ]
   },
@@ -150,6 +150,12 @@
    "count": 23,
    "items": [
     {
+     "title": "라이드플럭스, 자율주행 국가 핵심과제 주관기관 선정",
+     "link": "https://www.newspim.com/news/view/20261204000321",
+     "t": "2026-12-04T13:15:00+09:00",
+     "by": "newspim.com"
+    },
+    {
      "title": "자율주행 농기계부터 AI 온실까지…국립순천대, 미래 농업기술 특강",
      "link": "https://www.betanews.net/article/view/beta202612040098",
      "t": "2026-12-04T13:06:00+09:00",
@@ -172,48 +178,42 @@
      "link": "https://www.mt.co.kr/future/2026/12/04/2026120409352388858",
      "t": "2026-12-04T12:00:00+09:00",
      "by": "mt.co.kr"
-    },
-    {
-     "title": "\"선점하려다 추격 비용만 수조원\"…현대차 자율주행 , '잃어버린 7년'의...",
-     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306541",
-     "t": "2026-12-04T11:52:00+09:00",
-     "by": "newsquest.co.kr"
     }
    ]
   },
   {
-   "name": "전기차",
-   "count": 24,
+   "name": "수출",
+   "count": 25,
    "items": [
     {
-     "title": "국산 전기차 배터리 빌려 쓰는 길 열린다…내년부터 2년간 2000대 한정",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105289",
-     "t": "2026-12-04T11:26:00+09:00",
-     "by": "dailypop.kr"
+     "title": "파이버프로, 제63회 무역의 날 ‘2000만불 수출의 탑’ 수상 영예",
+     "link": "https://www.etoday.co.kr/news/view/2656993",
+     "t": "2026-12-04T13:22:00+09:00",
+     "by": "etoday.co.kr"
     },
     {
-     "title": "우주기업이 품는 전기차…머스크의 AI 제국 재편",
-     "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200691",
-     "t": "2026-12-04T11:22:00+09:00",
-     "by": "mstoday.co.kr"
+     "title": "김정관 장관 수출 1조 달러 후 구상 ‘신무역·통상비전’ 발표",
+     "link": "https://www.viva100.com/article/20261204500460",
+     "t": "2026-12-04T13:12:00+09:00",
+     "by": "viva100.com"
     },
     {
-     "title": "중국 전기차에 맞불…쉐보레, 브라질서 보급형 해치백 '조이 EV' 공개",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720604",
-     "t": "2026-12-04T10:46:00+09:00",
-     "by": "digitaltoday.co.kr"
+     "title": "LG이노텍, 무역의 날 산업포장…미래차 부품 수출 확대 공로",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02820806645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-04T13:02:00+09:00",
+     "by": "edaily.co.kr"
     },
     {
-     "title": "中 전기차 공세에 세제 지원 맞불…현대차, 가격·공급망 경쟁력 강화",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026120410252379158",
-     "t": "2026-12-04T10:40:00+09:00",
-     "by": "newsway.co.kr"
+     "title": "LG이노텍, '무역의 날' 산업포장...미래 車 솔루션 해외 수출 '껑충'",
+     "link": "https://zdnet.co.kr/view/?no=20261204083135",
+     "t": "2026-12-04T13:01:00+09:00",
+     "by": "zdnet.co.kr"
     },
     {
-     "title": "전남광주 전기차 구입 혜택, 세금 감면은 올해가 '막차'",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089865",
-     "t": "2026-12-04T10:21:00+09:00",
-     "by": "jnilbo.com"
+     "title": "'무역의날' LG이노텍, 산업포장 수상… 미래차 통신·AP 모듈 수출 견인",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091250",
+     "t": "2026-12-04T13:00:00+09:00",
+     "by": "shinailbo.co.kr"
     }
    ]
   }

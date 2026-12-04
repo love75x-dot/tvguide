@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:15:33.039346+09:00",
+ "updated": "2026-12-04T13:21:34.679543+09:00",
  "topics": [
   {
    "name": "독감",
@@ -610,6 +610,88 @@
    ]
   },
   {
+   "name": "커피",
+   "kind": "식품·제철",
+   "count": 6,
+   "angles": [
+    "먹는 법",
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "매일 마시는 커피, 건강 챙기며 즐기는 ‘7가지 방법’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401593.html",
+     "t": "2026-12-04T13:19:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "[허프 US] 하루 커피 한 잔, 치매 예방에 도움 된다 : 너무 많이 마실 필...",
+     "link": "https://www.huffingtonpost.kr/article/262666",
+     "t": "2026-12-04T11:06:00+09:00",
+     "by": "huffingtonpost.kr"
+    },
+    {
+     "title": "달라진 한국인 커피 입맛, 알고보니 원두커피 섭취 비율 8년 새 1.6배로 ...",
+     "link": "https://sports.khan.co.kr/article/202612040014013?pt=nv",
+     "t": "2026-12-04T00:15:00+09:00",
+     "by": "sports.khan.co.kr"
+    },
+    {
+     "title": "한국인 커피 입맛 달라졌다…원두커피 섭취 비율 8년 새 1.6배로",
+     "link": "http://www.whosaeng.com/175840",
+     "t": "2026-12-02T11:20:00+09:00",
+     "by": "whosaeng.com"
+    },
+    {
+     "title": "[리얼푸드] 한국인 커피 입맛 달라졌다…원두커피 섭취 율 8년 새 1.6배↑",
+     "link": "https://www.realfoods.co.kr/article/10956176?ref=naver",
+     "t": "2026-12-02T09:28:00+09:00",
+     "by": "realfoods.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "폐암",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "장기 흡연자 소세포폐암 위험 54배···그래도 흡연과 폐암의 인과관계...",
+     "link": "https://www.khan.co.kr/article/202612041321001",
+     "t": "2026-12-04T13:21:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "보로노이, 차세대 폐암 표적항암제 'VRN11' 국내 1b·2상 IND 승인…1차 ...",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=305677",
+     "t": "2026-12-04T11:32:00+09:00",
+     "by": "widedaily.com"
+    },
+    {
+     "title": "보로노이, 차세대 폐암 표적항암제 ‘VRN11’ 국내 임상 1b/2상 승인",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612040040",
+     "t": "2026-12-04T09:42:00+09:00",
+     "by": "sentv.co.kr"
+    },
+    {
+     "title": "\"타그리소, EGFR 폐암 치료의 새로운 기준 제시\"",
+     "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99331",
+     "t": "2026-12-04T06:30:00+09:00",
+     "by": "kmedinfo.co.kr"
+    },
+    {
+     "title": "창문 닫고 에어컨 틀었더니 라돈이 문제…폐암 외에 다른 암까지 걱정",
+     "link": "https://www.ekn.kr/web/view.php?key=20261202028077329",
+     "t": "2026-12-02T16:08:00+09:00",
+     "by": "ekn.kr"
+    }
+   ]
+  },
+  {
    "name": "노로바이러스",
    "kind": "질환·증상",
    "count": 5,
@@ -647,86 +729,6 @@
      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089850",
      "t": "2026-12-01T14:14:00+09:00",
      "by": "shinailbo.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "커피",
-   "kind": "식품·제철",
-   "count": 5,
-   "angles": [
-    "먹는 법",
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "[허프 US] 하루 커피 한 잔, 치매 예방에 도움 된다 : 너무 많이 마실 필...",
-     "link": "https://www.huffingtonpost.kr/article/262666",
-     "t": "2026-12-04T11:06:00+09:00",
-     "by": "huffingtonpost.kr"
-    },
-    {
-     "title": "달라진 한국인 커피 입맛, 알고보니 원두커피 섭취 비율 8년 새 1.6배로 ...",
-     "link": "https://sports.khan.co.kr/article/202612040014013?pt=nv",
-     "t": "2026-12-04T00:15:00+09:00",
-     "by": "sports.khan.co.kr"
-    },
-    {
-     "title": "한국인 커피 입맛 달라졌다…원두커피 섭취 비율 8년 새 1.6배로",
-     "link": "http://www.whosaeng.com/175840",
-     "t": "2026-12-02T11:20:00+09:00",
-     "by": "whosaeng.com"
-    },
-    {
-     "title": "[리얼푸드] 한국인 커피 입맛 달라졌다…원두커피 섭취 율 8년 새 1.6배↑",
-     "link": "https://www.realfoods.co.kr/article/10956176?ref=naver",
-     "t": "2026-12-02T09:28:00+09:00",
-     "by": "realfoods.co.kr"
-    },
-    {
-     "title": "하루 커피 3잔 이하 섭취 , 뇌졸중 발생 위험 최대 14% 낮아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628692",
-     "t": "2026-12-01T15:40:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "폐암",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "보로노이, 차세대 폐암 표적항암제 'VRN11' 국내 1b·2상 IND 승인…1차 ...",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=305677",
-     "t": "2026-12-04T11:32:00+09:00",
-     "by": "widedaily.com"
-    },
-    {
-     "title": "보로노이, 차세대 폐암 표적항암제 ‘VRN11’ 국내 임상 1b/2상 승인",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612040040",
-     "t": "2026-12-04T09:42:00+09:00",
-     "by": "sentv.co.kr"
-    },
-    {
-     "title": "\"타그리소, EGFR 폐암 치료의 새로운 기준 제시\"",
-     "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99331",
-     "t": "2026-12-04T06:30:00+09:00",
-     "by": "kmedinfo.co.kr"
-    },
-    {
-     "title": "창문 닫고 에어컨 틀었더니 라돈이 문제…폐암 외에 다른 암까지 걱정",
-     "link": "https://www.ekn.kr/web/view.php?key=20261202028077329",
-     "t": "2026-12-02T16:08:00+09:00",
-     "by": "ekn.kr"
-    },
-    {
-     "title": "담배 피운 적 없는데 폐암⋯비흡연 폐암 환자 43%, 진단 당시 4기",
-     "link": "https://kormedi.com/?p=2917207",
-     "t": "2026-12-02T14:26:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },

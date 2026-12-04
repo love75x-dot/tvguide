@@ -1,0 +1,9 @@
+{
+ "at": "2026-12-04T13:15:25.527737+09:00",
+ "url": "https://www.nielsenkorea.co.kr/tv_terrestrial_day.asp?menu=Tit_1&sub_menu=1_1&area=00&sYear=2026&sMonth=12&sDay=03",
+ "status": 200,
+ "len": 20018,
+ "final": "https://www.nielsenkorea.co.kr/ratings/",
+ "dates": [],
+ "head": "TV 시청률 순위 — Nielsen Korea 시청률 순위로 바로 가기 솔루션 데이터 센터 시청률 순위 서비스 nielsen.com ↗ 인사이트 고객지원 닐슨 소개 상담하기 홈 시청률 순위 솔루션 인사이트 고객지원 닐슨 소개 상담하기 홈 / 데이터 센터 / 시청률 순위 TV 시청률 순위 닐슨코리아 TAM 데이터 기반 TV 프로그램 시청률 순위입니다. 전체 일일 TOP 주간 TOP 지상파 일일 TOP 20 주간 TOP 20 종편 일일 TOP 10 주간 TOP 10 케이블 일일 TOP 10 주간 TOP 10 날짜 날짜 선택 지역 전국 수도권 타겟 가구 개인 변수 시청률(%) 점유율(%) 시청자수(명) 순위 채널 프로그램 시청률(%) 데이터를 불러오고 있습니다… 50위까지 보기 ※ 출처: 닐슨코리아 TAM /* ═══════════════════════════════════════════ TV Ratings Page — Client-side Logic ═══════════════════════════════════════════ */ (function () { 'use strict'; /* ── Tab configuration ── */ var TABS = { '"
+}

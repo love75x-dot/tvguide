@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-04T13:25:37.648708+09:00",
+ "updated": "2026-12-04T14:10:44.207000+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 37,
+   "count": 38,
    "angles": [
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "'실손보험이 있느냐'며 18만원 독감 주사…보험금 받을 수 있을까",
+     "link": "https://lawtalknews.co.kr/article/XUKV6KKCFJ84",
+     "t": "2026-12-04T13:36:00+09:00",
+     "by": "lawtalknews.co.kr"
+    },
     {
      "title": "\" 독감 환자로 격리실 꽉 차 중환자실서 병실 이동도 못 해\"…현직 의사...",
      "link": "https://www.imaeil.com/page/view/2026120409120599128",
@@ -33,19 +39,13 @@
      "link": "https://www.joongang.co.kr/article/25484393",
      "t": "2026-12-03T17:06:00+09:00",
      "by": "joongang.co.kr"
-    },
-    {
-     "title": "독감 환자 3주 연속 증가…유행 확산 속 예방접종 서둘러야",
-     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=36698",
-     "t": "2026-12-03T16:12:00+09:00",
-     "by": "biotimes.co.kr"
     }
    ]
   },
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 34,
+   "count": 33,
    "angles": [
     "에 좋은",
     "부작용"
@@ -125,6 +125,46 @@
    ]
   },
   {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 17,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "\"잠을 오래 자도 문제\"… 심장병 환자, 수면 9시간 넘으면 사망 위험 51...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70948",
+     "t": "2026-12-04T14:10:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "에이슬립, 현대백화점서 맞춤형 수면 관리 솔루션 선보여…AI 기반 슬립...",
+     "link": "https://www.kbsm.net/news/view.php?idx=544577",
+     "t": "2026-12-04T11:24:00+09:00",
+     "by": "kbsm.net"
+    },
+    {
+     "title": "에이슬립, AI 수면 데이터 활용한 맞춤형 웰니스 제안…현대백화점서 체...",
+     "link": "https://hbnpress.com/news/view/1065577486072469",
+     "t": "2026-12-04T10:50:00+09:00",
+     "by": "hbnpress.com"
+    },
+    {
+     "title": "에이슬립, 현대백화점서 AI 수면 분석 체험 제공…개인별 맞춤형 수면 ...",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=403562",
+     "t": "2026-12-04T10:14:00+09:00",
+     "by": "fntoday.co.kr"
+    },
+    {
+     "title": "에이슬립, 현대백화점서 AI 기반 수면 체험 공간 운영",
+     "link": "https://www.handmk.com/news/articleView.html?idxno=45774",
+     "t": "2026-12-04T10:04:00+09:00",
+     "by": "handmk.com"
+    }
+   ]
+  },
+  {
    "name": "고혈압",
    "kind": "질환·증상",
    "count": 16,
@@ -166,47 +206,9 @@
    ]
   },
   {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 16,
-   "angles": [],
-   "items": [
-    {
-     "title": "에이슬립, 현대백화점서 맞춤형 수면 관리 솔루션 선보여…AI 기반 슬립...",
-     "link": "https://www.kbsm.net/news/view.php?idx=544577",
-     "t": "2026-12-04T11:24:00+09:00",
-     "by": "kbsm.net"
-    },
-    {
-     "title": "에이슬립, AI 수면 데이터 활용한 맞춤형 웰니스 제안…현대백화점서 체...",
-     "link": "https://hbnpress.com/news/view/1065577486072469",
-     "t": "2026-12-04T10:50:00+09:00",
-     "by": "hbnpress.com"
-    },
-    {
-     "title": "에이슬립, 현대백화점서 AI 수면 분석 체험 제공…개인별 맞춤형 수면 ...",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=403562",
-     "t": "2026-12-04T10:14:00+09:00",
-     "by": "fntoday.co.kr"
-    },
-    {
-     "title": "에이슬립, 현대백화점서 AI 기반 수면 체험 공간 운영",
-     "link": "https://www.handmk.com/news/articleView.html?idxno=45774",
-     "t": "2026-12-04T10:04:00+09:00",
-     "by": "handmk.com"
-    },
-    {
-     "title": "에이슬립, 현대백화점 무역센터점서 수면 AI 체험 공간 운영",
-     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=242904",
-     "t": "2026-12-03T17:20:00+09:00",
-     "by": "job-post.co.kr"
-    }
-   ]
-  },
-  {
    "name": "단백질",
    "kind": "영양제",
-   "count": 15,
+   "count": 14,
    "angles": [
     "부작용",
     "먹는 법"
@@ -569,43 +571,42 @@
    ]
   },
   {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 6,
+   "name": "폐암",
+   "kind": "질환·증상",
+   "count": 7,
    "angles": [
-    "에 좋은",
-    "먹는 법"
+    "부작용"
    ],
    "items": [
     {
-     "title": "“다이어트에 좋은데” 녹차에 많은 ‘이 성분’⋯잘못 먹으면 간 망가...",
-     "link": "https://kormedi.com/?p=2918048",
-     "t": "2026-12-04T12:06:00+09:00",
-     "by": "kormedi.com"
+     "title": "담배가 폐암 일으킨다는데…담배소송 13년째 쟁점은 ‘인과관계 입증’",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02866726645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-04T13:34:00+09:00",
+     "by": "edaily.co.kr"
     },
     {
-     "title": "공공기관도 에너지 다이어트 …동서발전, 효율화 모델 확산 나서",
-     "link": "https://www.g-enews.com/view.php?ud=20261204065743510ea13369bfa_1",
-     "t": "2026-12-04T07:02:00+09:00",
-     "by": "g-enews.com"
+     "title": "장기 흡연자 소세포폐암 위험 54배···그래도 흡연과 폐암의 인과관계...",
+     "link": "https://www.khan.co.kr/article/202612041321001",
+     "t": "2026-12-04T13:21:00+09:00",
+     "by": "khan.co.kr"
     },
     {
-     "title": "급격한 다이어트 , 초기 체중 감소량 중 단백질 손실 비중 2배 높여",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629085",
-     "t": "2026-12-03T18:56:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "보로노이, 차세대 폐암 표적항암제 'VRN11' 국내 1b·2상 IND 승인…1차 ...",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=305677",
+     "t": "2026-12-04T11:32:00+09:00",
+     "by": "widedaily.com"
     },
     {
-     "title": "AI 신호에 ‘ 다이어트 식’ 차로 개선까지…고양시, ‘출퇴근 30분 단축’...",
-     "link": "https://www.sedaily.com/article/20121944?ref=naver",
-     "t": "2026-12-02T17:51:00+09:00",
-     "by": "sedaily.com"
+     "title": "보로노이, 차세대 폐암 표적항암제 ‘VRN11’ 국내 임상 1b/2상 승인",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612040040",
+     "t": "2026-12-04T09:42:00+09:00",
+     "by": "sentv.co.kr"
     },
     {
-     "title": "“살 빨리 빼려다 몸 망가집니다”… 600kcal 극단적 다이어트의 끔찍한...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/02/20261202500257?wlog_tag3=naver",
-     "t": "2026-12-02T16:57:00+09:00",
-     "by": "seoul.co.kr"
+     "title": "\"타그리소, EGFR 폐암 치료의 새로운 기준 제시\"",
+     "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99331",
+     "t": "2026-12-04T06:30:00+09:00",
+     "by": "kmedinfo.co.kr"
     }
    ]
   },
@@ -652,46 +653,6 @@
    ]
   },
   {
-   "name": "폐암",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "장기 흡연자 소세포폐암 위험 54배···그래도 흡연과 폐암의 인과관계...",
-     "link": "https://www.khan.co.kr/article/202612041321001",
-     "t": "2026-12-04T13:21:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "보로노이, 차세대 폐암 표적항암제 'VRN11' 국내 1b·2상 IND 승인…1차 ...",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=305677",
-     "t": "2026-12-04T11:32:00+09:00",
-     "by": "widedaily.com"
-    },
-    {
-     "title": "보로노이, 차세대 폐암 표적항암제 ‘VRN11’ 국내 임상 1b/2상 승인",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612040040",
-     "t": "2026-12-04T09:42:00+09:00",
-     "by": "sentv.co.kr"
-    },
-    {
-     "title": "\"타그리소, EGFR 폐암 치료의 새로운 기준 제시\"",
-     "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99331",
-     "t": "2026-12-04T06:30:00+09:00",
-     "by": "kmedinfo.co.kr"
-    },
-    {
-     "title": "창문 닫고 에어컨 틀었더니 라돈이 문제…폐암 외에 다른 암까지 걱정",
-     "link": "https://www.ekn.kr/web/view.php?key=20261202028077329",
-     "t": "2026-12-02T16:08:00+09:00",
-     "by": "ekn.kr"
-    }
-   ]
-  },
-  {
    "name": "노로바이러스",
    "kind": "질환·증상",
    "count": 5,
@@ -729,6 +690,47 @@
      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089850",
      "t": "2026-12-01T14:14:00+09:00",
      "by": "shinailbo.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 5,
+   "angles": [
+    "에 좋은",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "“다이어트에 좋은데” 녹차에 많은 ‘이 성분’⋯잘못 먹으면 간 망가...",
+     "link": "https://kormedi.com/?p=2918048",
+     "t": "2026-12-04T12:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "공공기관도 에너지 다이어트 …동서발전, 효율화 모델 확산 나서",
+     "link": "https://www.g-enews.com/view.php?ud=20261204065743510ea13369bfa_1",
+     "t": "2026-12-04T07:02:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "급격한 다이어트 , 초기 체중 감소량 중 단백질 손실 비중 2배 높여",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629085",
+     "t": "2026-12-03T18:56:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "AI 신호에 ‘ 다이어트 식’ 차로 개선까지…고양시, ‘출퇴근 30분 단축’...",
+     "link": "https://www.sedaily.com/article/20121944?ref=naver",
+     "t": "2026-12-02T17:51:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "“살 빨리 빼려다 몸 망가집니다”… 600kcal 극단적 다이어트의 끔찍한...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/02/20261202500257?wlog_tag3=naver",
+     "t": "2026-12-02T16:57:00+09:00",
+     "by": "seoul.co.kr"
     }
    ]
   },

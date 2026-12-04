@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-04T13:25:37.648708+09:00",
+ "updated": "2026-12-04T14:10:44.207000+09:00",
  "hot": [
   {
    "name": "X5",
-   "count": 45,
+   "count": 47,
    "prev": 1,
    "rise": 16,
    "moto": false,
@@ -14,7 +14,7 @@
   },
   {
    "name": "GV90",
-   "count": 22,
+   "count": 21,
    "prev": 0,
    "rise": -28,
    "moto": false,
@@ -24,7 +24,7 @@
   },
   {
    "name": "아이오닉 5",
-   "count": 11,
+   "count": 13,
    "prev": 1,
    "rise": 8,
    "moto": false,
@@ -51,18 +51,18 @@
    ]
   },
   {
-   "name": "싼타페",
-   "count": 8,
-   "prev": 1,
-   "rise": 84,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "렉스턴",
    "count": 7,
    "prev": 0,
    "rise": 196,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "싼타페",
+   "count": 7,
+   "prev": 1,
+   "rise": 84,
    "moto": false,
    "why": []
   },
@@ -87,10 +87,10 @@
    ]
   },
   {
-   "name": "무쏘",
+   "name": "G80",
    "count": 3,
    "prev": 0,
-   "rise": 13,
+   "rise": 6,
    "moto": false,
    "why": [
     "리콜"

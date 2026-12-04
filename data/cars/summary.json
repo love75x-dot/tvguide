@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-04T18:10:56.620818+09:00",
+ "updated": "2026-12-04T19:10:41.613830+09:00",
  "hot": [
   {
    "name": "X5",
-   "count": 34,
+   "count": 33,
    "prev": 2,
    "rise": 16,
    "moto": false,
@@ -22,6 +22,24 @@
    ]
   },
   {
+   "name": "모델 Y",
+   "count": 9,
+   "prev": 1,
+   "rise": 11,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
+  },
+  {
+   "name": "아이오닉 5",
+   "count": 8,
+   "prev": 2,
+   "rise": 8,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "싼타페",
    "count": 8,
    "prev": 1,
@@ -30,28 +48,14 @@
    "why": []
   },
   {
-   "name": "모델 Y",
-   "count": 8,
-   "prev": 1,
-   "rise": 11,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "아이오닉 5",
-   "count": 7,
-   "prev": 2,
-   "rise": 8,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "쏘렌토",
-   "count": 4,
+   "count": 5,
    "prev": 0,
    "rise": 10,
    "moto": false,
-   "why": []
+   "why": [
+    "판매 1위"
+   ]
   },
   {
    "name": "그랜저",
@@ -70,14 +74,6 @@
    "why": []
   },
   {
-   "name": "렉스턴",
-   "count": 2,
-   "prev": 5,
-   "rise": 196,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "무쏘",
    "count": 2,
    "prev": 0,
@@ -86,6 +82,14 @@
    "why": [
     "리콜"
    ]
+  },
+  {
+   "name": "투싼",
+   "count": 2,
+   "prev": 6,
+   "rise": 2,
+   "moto": false,
+   "why": []
   }
  ],
  "calendar": [

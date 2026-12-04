@@ -1,7 +1,24 @@
 {
- "updated": "2026-12-04T18:10:56.620818+09:00",
- "ended": [],
+ "updated": "2026-12-04T19:10:41.613830+09:00",
+ "ended": [
+  "6시 내고향",
+  "생방송 투데이"
+ ],
  "articles": [
+  {
+   "title": "' 생방송 투데이 ' 칼국수·아귀찜·등갈비구이 맛집",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612040252",
+   "t": "2026-12-04T17:36:00+09:00",
+   "show": "생방송 투데이",
+   "by": "bntnews.co.kr"
+  },
+  {
+   "title": "' 생방송 투데이 ' 안동 칼국수·아귀찜·등갈비구이 맛집",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16293440",
+   "t": "2026-12-04T17:22:00+09:00",
+   "show": "생방송 투데이",
+   "by": "topstarnews.net"
+  },
   {
    "title": "'찬또테이너' 요리·입담 빛났다…황윤성과 특별한 하루(편스토랑)",
    "link": "https://www.gpkorea.com/news/articleView.html?idxno=149336",
@@ -89,6 +106,17 @@
  ],
  "dishes": [
   {
+   "name": "칼국수",
+   "count": 3,
+   "shows": [
+    "생방송 투데이",
+    "편스토랑"
+   ],
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612040252",
+   "title": "' 생방송 투데이 ' 칼국수·아귀찜·등갈비구이 맛집",
+   "t": "2026-12-04T17:36:00+09:00"
+  },
+  {
    "name": "닭볶음탕",
    "count": 2,
    "shows": [
@@ -99,22 +127,32 @@
    "t": "2026-12-03T21:30:00+09:00"
   },
   {
+   "name": "아귀찜",
+   "count": 2,
+   "shows": [
+    "생방송 투데이"
+   ],
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612040252",
+   "title": "' 생방송 투데이 ' 칼국수·아귀찜·등갈비구이 맛집",
+   "t": "2026-12-04T17:36:00+09:00"
+  },
+  {
+   "name": "등갈비구이",
+   "count": 2,
+   "shows": [
+    "생방송 투데이"
+   ],
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612040252",
+   "title": "' 생방송 투데이 ' 칼국수·아귀찜·등갈비구이 맛집",
+   "t": "2026-12-04T17:36:00+09:00"
+  },
+  {
    "name": "곰탕",
    "count": 1,
    "shows": [],
    "link": "https://www.gukjenews.com/news/articleView.html?idxno=3770528",
    "title": "이찬원도 극찬한 윤남노 '곰탕 라면' 레시피",
    "t": "2026-12-02T21:34:00+09:00"
-  },
-  {
-   "name": "칼국수",
-   "count": 1,
-   "shows": [
-    "편스토랑"
-   ],
-   "link": "https://www.bntnews.co.kr/article/view/bnt202612030270",
-   "title": "편스토랑 이찬원 된장 수육·칼국수 레시피",
-   "t": "2026-12-03T20:34:00+09:00"
   },
   {
    "name": "된장칼국수",

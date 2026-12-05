@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-05T11:08:41.236862+09:00",
+ "updated": "2026-12-05T12:10:55.983811+09:00",
  "car": [
   {
    "name": "수출",
-   "count": 48,
+   "count": 45,
    "items": [
+    {
+     "title": "HBM·SSD 수출 11개월 연속 세 자릿수 성장...고성능 반도체가 수출 견인",
+     "link": "https://www.m-economynews.com/news/article.html?no=74024",
+     "t": "2026-12-05T11:32:00+09:00",
+     "by": "m-economynews.com"
+    },
     {
      "title": "HBM·SSD 수출 11개월 연속 세 자릿수 증가…고성능 제품 경쟁력 주목",
      "link": "https://www.sentv.co.kr/article/view/sentv202612050012",
@@ -28,19 +34,25 @@
      "link": "https://dealsite.co.kr/articles/173804",
      "t": "2026-12-05T09:02:00+09:00",
      "by": "dealsite.co.kr"
-    },
-    {
-     "title": "소규모 개방경제의 경이 ‘수출 1조달러’",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1290642.html",
-     "t": "2026-12-05T09:02:00+09:00",
-     "by": "hani.co.kr"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 33,
+   "count": 35,
    "items": [
+    {
+     "title": "테슬라, 中서 주행보조 강화…완전 자율주행 은 아닌 듯",
+     "link": "https://www.dt.co.kr/article/12098978?ref=naver",
+     "t": "2026-12-05T11:27:00+09:00",
+     "by": "dt.co.kr"
+    },
+    {
+     "title": "야간 운행 '청계천 자율주행 버스' 인기",
+     "link": "https://www.ktv.go.kr/content/view?content_id=765121",
+     "t": "2026-12-05T10:30:00+09:00",
+     "by": "ktv.go.kr"
+    },
     {
      "title": "380억 국책과제 따낸 라이드플럭스… 자율주행 사업서 잇단 성과 [빛이 나...",
      "link": "https://www.sedaily.com/article/20122989?ref=naver",
@@ -58,24 +70,12 @@
      "link": "https://www.ajunews.com/view/20261204140906624",
      "t": "2026-12-05T07:00:00+09:00",
      "by": "ajunews.com"
-    },
-    {
-     "title": "테슬라(TSLA), 중국 자율주행 FSD 기능 확대…현지 전기차 시장 공략 가...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850018",
-     "t": "2026-12-05T03:50:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "박상현 경기도의원, 자율주행 공모 선정기업의 보증심사 신속화 제안",
-     "link": "https://www.etnews.com/20261205000001",
-     "t": "2026-12-05T00:48:00+09:00",
-     "by": "etnews.com"
     }
    ]
   },
   {
    "name": "무인 로보택시",
-   "count": 19,
+   "count": 18,
    "items": [
     {
      "title": "[기업] 현대차 모셔널, 미국서 완전 무인 로보택시 상용화",
@@ -111,7 +111,7 @@
   },
   {
    "name": "현대차",
-   "count": 33,
+   "count": 32,
    "items": [
     {
      "title": "남미 무역협상 재개…현대차·삼양식품·아모레퍼시픽 등 남미 시장 확...",
@@ -146,8 +146,44 @@
    ]
   },
   {
+   "name": "대우건설",
+   "count": 26,
+   "items": [
+    {
+     "title": "대우건설, AI·로봇 활용해 건설 현장 혁신 확대",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122946",
+     "t": "2026-12-05T11:36:00+09:00",
+     "by": "bbsi.co.kr"
+    },
+    {
+     "title": "대우건설, '2026 스마트건설·안전·AI EXPO' 참가…건설산업 디지털 전...",
+     "link": "http://www.sisacast.kr/news/articleView.html?idxno=102799",
+     "t": "2026-12-05T07:56:00+09:00",
+     "by": "sisacast.kr"
+    },
+    {
+     "title": "대우건설, '2026 스마트건설안전 AI EXPO' 참가…협력사와 혁신기술 6종...",
+     "link": "https://www.livesnews.com/news/article.html?no=66709",
+     "t": "2026-12-05T06:26:00+09:00",
+     "by": "livesnews.com"
+    },
+    {
+     "title": "대우건설, 자율주행 측량 로봇·AI 도면 분석 기술 공개",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55561",
+     "t": "2026-12-04T19:54:00+09:00",
+     "by": "koreareport.co.kr"
+    },
+    {
+     "title": "[건설소식] 롯데건설·호반건설·대우건설·IPARK현대산업개발·현대건설",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944793",
+     "t": "2026-12-04T18:20:00+09:00",
+     "by": "sports.hankooki.com"
+    }
+   ]
+  },
+  {
    "name": "산업포장 수상",
-   "count": 16,
+   "count": 12,
    "items": [
     {
      "title": "LG이노텍, '무역의 날' 기념식에서 산업포장 수상",
@@ -178,42 +214,6 @@
      "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282876",
      "t": "2026-12-04T15:00:00+09:00",
      "by": "businesskorea.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "대우건설",
-   "count": 25,
-   "items": [
-    {
-     "title": "대우건설, '2026 스마트건설·안전·AI EXPO' 참가…건설산업 디지털 전...",
-     "link": "http://www.sisacast.kr/news/articleView.html?idxno=102799",
-     "t": "2026-12-05T07:56:00+09:00",
-     "by": "sisacast.kr"
-    },
-    {
-     "title": "대우건설, '2026 스마트건설안전 AI EXPO' 참가…협력사와 혁신기술 6종...",
-     "link": "https://www.livesnews.com/news/article.html?no=66709",
-     "t": "2026-12-05T06:26:00+09:00",
-     "by": "livesnews.com"
-    },
-    {
-     "title": "대우건설, 자율주행 측량 로봇·AI 도면 분석 기술 공개",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55561",
-     "t": "2026-12-04T19:54:00+09:00",
-     "by": "koreareport.co.kr"
-    },
-    {
-     "title": "[건설소식] 롯데건설·호반건설·대우건설·IPARK현대산업개발·현대건설",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944793",
-     "t": "2026-12-04T18:20:00+09:00",
-     "by": "sports.hankooki.com"
-    },
-    {
-     "title": "대우건설, 매립지 측량 로봇·AI 도면 분석 기술 공개",
-     "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51212",
-     "t": "2026-12-04T17:46:00+09:00",
-     "by": "smarttimes.co.kr"
     }
    ]
   }

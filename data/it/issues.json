@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-05T11:08:41.236862+09:00",
+ "updated": "2026-12-05T12:10:55.983811+09:00",
  "all": [
   {
    "name": "정보 유출",
    "count": 24,
    "items": [
+    {
+     "title": "프랑스 BRED 은행 해킹 …고객 계좌 정보 유출 로 온라인뱅킹 일시 중단",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209977",
+     "t": "2026-12-05T12:10:00+09:00",
+     "by": "dailysecu.com"
+    },
     {
      "title": "산업은행도 고객 정보 유출 가능성...일상화된 해킹",
      "link": "https://www.ytn.co.kr/_ln/0102_202612051102084705",
@@ -28,55 +34,91 @@
      "link": "https://www.ddaily.co.kr/page/view/2026120508494288411",
      "t": "2026-12-05T09:05:00+09:00",
      "by": "ddaily.co.kr"
-    },
-    {
-     "title": "[기획] AI 안경·초소형 카메라 쏟아지는데…첨단기업 정보 유출 방어 어...",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612030182",
-     "t": "2026-12-05T07:02:00+09:00",
-     "by": "sentv.co.kr"
     }
    ]
   },
   {
-   "name": "해킹",
-   "count": 37,
+   "name": "해킹 정황",
+   "count": 19,
    "items": [
     {
-     "title": "산업은행도 고객 정보 유출 가능성...일상화된 해킹",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612051102084705",
-     "t": "2026-12-05T11:02:00+09:00",
-     "by": "ytn.co.kr"
+     "title": "산업은행도 해킹 정황…금융권 보안 강화·양자내성암호 전환 과제",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7197421",
+     "t": "2026-12-05T11:38:00+09:00",
+     "by": "weekly.hankooki.com"
     },
     {
-     "title": "보험업계 잇단 해킹 사고…위탁업체 해킹 에 보안 '구멍'",
-     "link": "https://www.mediapen.com/news/view/1142629",
-     "t": "2026-12-05T10:42:00+09:00",
-     "by": "mediapen.com"
+     "title": "산업은행 퇴직연금·뱅킹 시스템 해킹 정황… 개인정보 유출 가능성 조사",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321595",
+     "t": "2026-12-05T07:56:00+09:00",
+     "by": "wolyo.co.kr"
     },
     {
-     "title": "오픈AI·앤트로픽 보안 수준 5단계 중 3단계 불과…중국 해킹에 취약",
-     "link": "https://www.aitimes.com/news/articleView.html?idxno=218131",
+     "title": "[단독] 절세로봇 서버 11개월간 해킹 정황…주민등록번호·홈택스 비밀...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209969",
+     "t": "2026-12-04T23:40:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "산업은행 \"퇴직연금 시스템 해킹 정황… 유출 가능성 조사\"",
+     "link": "http://www.fins.co.kr/news/articleView.html?idxno=110821",
+     "t": "2026-12-04T22:46:00+09:00",
+     "by": "fins.co.kr"
+    },
+    {
+     "title": "산업은행 해킹 정황…“퇴직연금 정보 등 유출 가능성”",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730609&ref=A",
+     "t": "2026-12-04T21:37:00+09:00",
+     "by": "kbs.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "게임",
+   "count": 26,
+   "items": [
+    {
+     "title": "[韓 IT열전]⑥김정주, 게임으로 세상을 바꾸다(상)…넥슨의 시작",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01941766645675568&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-05T12:02:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "[현장] 게임 속 채팅을 갤럭시 메시지 앱에 연동… 삼성·넥슨 '플레이 ...",
+     "link": "https://www.economytalk.kr/news/articleView.html?idxno=425717",
+     "t": "2026-12-05T12:00:00+09:00",
+     "by": "economytalk.kr"
+    },
+    {
+     "title": "게임 밖으로 나온 \"팬심\"…'아주르 프로밀리아', AGF 2026서 2차 창작 '열...",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230830",
+     "t": "2026-12-05T11:30:00+09:00",
+     "by": "youthdaily.co.kr"
+    },
+    {
+     "title": "조이시티, 5대5 축구 게임 '프리스타일 풋볼 2' 글로벌 정식 출시",
+     "link": "https://www.etnews.com/20261205000047",
      "t": "2026-12-05T10:40:00+09:00",
-     "by": "aitimes.com"
+     "by": "etnews.com"
     },
     {
-     "title": "“퇴직연금 가입 정보 유출 가능성”…국책은행인 산업은행서도 해킹 정...",
-     "link": "https://www.ddaily.co.kr/page/view/2026120508494288411",
-     "t": "2026-12-05T09:05:00+09:00",
-     "by": "ddaily.co.kr"
-    },
-    {
-     "title": "오픈AI·앤트로픽도 中 해킹 위협에 무방비? 국가안보 우려",
-     "link": "https://www.fnnews.com/news/202612050855230665",
-     "t": "2026-12-05T09:05:00+09:00",
-     "by": "fnnews.com"
+     "title": "[AGF 26] 엘리멘타 '실버 팰리스', 서브컬처 게임 신성 킨텍스서 빛났다",
+     "link": "https://www.techm.kr/news/articleView.html?idxno=158097",
+     "t": "2026-12-05T10:32:00+09:00",
+     "by": "techm.kr"
     }
    ]
   },
   {
    "name": "AGF",
-   "count": 26,
+   "count": 25,
    "items": [
+    {
+     "title": "게임 밖으로 나온 \"팬심\"…'아주르 프로밀리아', AGF 2026서 2차 창작 '열...",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230830",
+     "t": "2026-12-05T11:30:00+09:00",
+     "by": "youthdaily.co.kr"
+    },
     {
      "title": "[가보니] 'AGF 2026' 개막…킨텍스로 향하는 게임·애니 팬들",
      "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368493",
@@ -100,54 +142,12 @@
      "link": "https://www.theguru.co.kr/news/article.html?no=110657",
      "t": "2026-12-05T09:22:00+09:00",
      "by": "theguru.co.kr"
-    },
-    {
-     "title": "[주말 문화지도] 게임부터 웹툰까지…AGF 2026 필수 방문 부스 톱5",
-     "link": "https://zdnet.co.kr/view/?no=20261204153328",
-     "t": "2026-12-05T09:18:00+09:00",
-     "by": "zdnet.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "게임",
-   "count": 25,
-   "items": [
-    {
-     "title": "조이시티, 5대5 축구 게임 '프리스타일 풋볼 2' 글로벌 정식 출시",
-     "link": "https://www.etnews.com/20261205000047",
-     "t": "2026-12-05T10:40:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "[AGF 26] 엘리멘타 '실버 팰리스', 서브컬처 게임 신성 킨텍스서 빛났다",
-     "link": "https://www.techm.kr/news/articleView.html?idxno=158097",
-     "t": "2026-12-05T10:32:00+09:00",
-     "by": "techm.kr"
-    },
-    {
-     "title": "[AGF 2026] 게임 패드에 음성 인식까지…넥슨 '파레이돌리아'서 즐긴 편안...",
-     "link": "https://www.ajunews.com/view/20261205094751652",
-     "t": "2026-12-05T10:30:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "[가보니] 'AGF 2026' 개막…킨텍스로 향하는 게임·애니 팬들",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368493",
-     "t": "2026-12-05T10:14:00+09:00",
-     "by": "sisafocus.co.kr"
-    },
-    {
-     "title": "AI 가 게임 개발 바꾼다…백엔드부터 유통까지 플랫폼 경쟁",
-     "link": "https://www.mediapen.com/news/view/1142637",
-     "t": "2026-12-05T10:14:00+09:00",
-     "by": "mediapen.com"
     }
    ]
   },
   {
    "name": "엔씨",
-   "count": 23,
+   "count": 22,
    "items": [
     {
      "title": "[AGF 2026] 1989년 도쿄의 마법 세계로…엔씨 '아스트라에 오라티오'에 ...",
@@ -182,38 +182,38 @@
    ]
   },
   {
-   "name": "추가 유출",
-   "count": 11,
+   "name": "비트코인",
+   "count": 18,
    "items": [
     {
-     "title": "NH증권, 2천800여 명 계좌번호 등 추가 유출",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546039",
-     "t": "2026-12-04T20:14:00+09:00",
-     "by": "obsnews.co.kr"
+     "title": "AI 발 암호체계 붕괴 우려에 비트코인 급락…5만 달러 선 무너졌다",
+     "link": "https://www.newsis.com/view/NISX20261205_0003896928",
+     "t": "2026-12-05T12:11:00+09:00",
+     "by": "newsis.com"
     },
     {
-     "title": "NH투자증권 고객 정보 '추가 유출 ' 확인",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248275",
-     "t": "2026-12-04T19:56:00+09:00",
-     "by": "safetimes.co.kr"
+     "title": "“FTX 파산 이후 첫 신뢰위기”...비트코인 4만 3000달러대로 급락",
+     "link": "https://www.sedaily.com/article/20123115?ref=naver",
+     "t": "2026-12-05T11:27:00+09:00",
+     "by": "sedaily.com"
     },
     {
-     "title": "NH투자증권서 고객 2,800여 명 정보 추가 유출",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261204191142haJ",
-     "t": "2026-12-04T19:12:00+09:00",
-     "by": "yonhapnewstv.co.kr"
+     "title": "마이클 세일러 \"비트코인 '양자 패닉'은 IT 기업의 홍보 효과\"",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720871",
+     "t": "2026-12-05T11:26:00+09:00",
+     "by": "digitaltoday.co.kr"
     },
     {
-     "title": "NH투자증권, 고객 2천8백여 명 정보 ‘추가 유출 ’…홈페이지 일시 폐쇄",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730478&ref=A",
-     "t": "2026-12-04T18:44:00+09:00",
-     "by": "kbs.co.kr"
+     "title": "“눈 깜짝할 사이 폭락”…비트코인 4만달러도 위태, 투자자들 어쩌나",
+     "link": "https://www.ekn.kr/web/view.php?key=20261205020399202",
+     "t": "2026-12-05T10:36:00+09:00",
+     "by": "ekn.kr"
     },
     {
-     "title": "NH투자증권, 고객 2859명 정보 추가 유출 …계좌번호도 포함",
-     "link": "https://www.ngetnews.com/news/articleView.html?idxno=556677",
-     "t": "2026-12-04T18:34:00+09:00",
-     "by": "ngetnews.com"
+     "title": "양자컴퓨터 공포 덮친 비트코인 5만 달러 붕괴...국내 업계도 양자 보안 ...",
+     "link": "https://www.g-enews.com/view.php?ud=202612050922373754e250e8e188_1",
+     "t": "2026-12-05T09:44:00+09:00",
+     "by": "g-enews.com"
     }
    ]
   }

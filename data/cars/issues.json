@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-05T17:08:27.567519+09:00",
+ "updated": "2026-12-05T18:08:35.491495+09:00",
  "car": [
   {
    "name": "수출",
    "count": 44,
    "items": [
+    {
+     "title": "현대무벡스, 美 수출 85배 뛰었다…'7000만불 수출의 탑' 수상",
+     "link": "https://www.apnews.kr/news/articleView.html?idxno=3053850",
+     "t": "2026-12-05T17:56:00+09:00",
+     "by": "apnews.kr"
+    },
     {
      "title": "한-메르코수르 무역협정 협상 5년 만에 재개… 자동차 ·기계 수출 시장...",
      "link": "https://www.mtnews.net/news/articleView.html?idxno=26755",
@@ -28,19 +34,19 @@
      "link": "https://www.sentv.co.kr/article/view/sentv202612050012",
      "t": "2026-12-05T10:08:00+09:00",
      "by": "sentv.co.kr"
-    },
-    {
-     "title": "현대무벡스, '7천만불 수출의 탑'…美 수출 85배 폭증이 견인",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68974",
-     "t": "2026-12-05T10:06:00+09:00",
-     "by": "newsroad.co.kr"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 29,
+   "count": 30,
    "items": [
+    {
+     "title": "‘레벨4 자율주행 차’ 상용화 코앞…사고 책임·보상 주체 ‘불분명’",
+     "link": "https://www.nongmin.com/article/20261201500417",
+     "t": "2026-12-05T17:58:00+09:00",
+     "by": "nongmin.com"
+    },
     {
      "title": "배민 배달로봇 '딜리', 자율주행 률 99.2%… 월 7000㎞ 달린다",
      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196829",
@@ -64,12 +70,6 @@
      "link": "https://www.sedaily.com/article/20122989?ref=naver",
      "t": "2026-12-05T10:01:00+09:00",
      "by": "sedaily.com"
-    },
-    {
-     "title": "[정의선의 새로운 도전②] 현대 차, 자율주행 추격전…독자 AI로 기술 주...",
-     "link": "https://www.g-enews.com/view.php?ud=202612041706137728112616b072_1",
-     "t": "2026-12-05T09:00:00+09:00",
-     "by": "g-enews.com"
     }
    ]
   },
@@ -77,6 +77,12 @@
    "name": "현대차",
    "count": 32,
    "items": [
+    {
+     "title": "미국선 현대차가 무인택시 굴리는데 한국은 아직 운전자 보조…‘제2의...",
+     "link": "https://weekly.khan.co.kr/article/202612051717001",
+     "t": "2026-12-05T17:17:00+09:00",
+     "by": "weekly.khan.co.kr"
+    },
     {
      "title": "남미 무역협상 재개…현대차·삼양식품·아모레퍼시픽 등 남미 시장 확...",
      "link": "https://www.greened.kr/news/articleView.html?idxno=356544",
@@ -100,12 +106,6 @@
      "link": "https://dealsite.co.kr/articles/173804",
      "t": "2026-12-05T09:02:00+09:00",
      "by": "dealsite.co.kr"
-    },
-    {
-     "title": "현대차 , 30년 만에 국내 신공장…2조6천억 전동화 승부수",
-     "link": "http://www.press9.kr/news/articleView.html?idxno=87662",
-     "t": "2026-12-05T09:00:00+09:00",
-     "by": "press9.kr"
     }
    ]
   },
@@ -147,7 +147,7 @@
   },
   {
    "name": "대우건설",
-   "count": 23,
+   "count": 22,
    "items": [
     {
      "title": "대우건설, AI·로봇 활용해 건설 현장 혁신 확대",
@@ -183,7 +183,7 @@
   },
   {
    "name": "무인 로보택시",
-   "count": 14,
+   "count": 13,
    "items": [
     {
      "title": "[기업] 현대차 모셔널, 미국서 완전 무인 로보택시 상용화",
@@ -220,32 +220,8 @@
  ],
  "moto": [
   {
-   "name": "오토바 출입",
-   "count": 3,
-   "items": [
-    {
-     "title": "청담동 아파트 '배달 오토바이 출입 제한' 논란…라이더들 뭉친다",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888183",
-     "t": "2026-12-04T16:38:00+09:00",
-     "by": "gokorea.kr"
-    },
-    {
-     "title": "배달 오토바이 출입 막은 강남 아파트…라이더들 뭉친다",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612040086&t=NN",
-     "t": "2026-12-04T13:30:00+09:00",
-     "by": "wowtv.co.kr"
-    },
-    {
-     "title": "청담동 아파트 배달 오토바이 출입 갈등...주차장 개방 요구에도 무응답",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=324726",
-     "t": "2026-12-03T17:40:00+09:00",
-     "by": "ppss.kr"
-    }
-   ]
-  },
-  {
    "name": "배민라이더스쿨",
-   "count": 4,
+   "count": 3,
    "items": [
     {
      "title": "배민라이더스쿨, 민간 유일 '라이더 교통안전' 실습교육 맡는다",
@@ -264,12 +240,30 @@
      "link": "https://www.todayeconomic.com/news/article.html?no=33114",
      "t": "2026-12-03T18:50:00+09:00",
      "by": "todayeconomic.com"
+    }
+   ]
+  },
+  {
+   "name": "라이더들",
+   "count": 3,
+   "items": [
+    {
+     "title": "\"배달원이 노예?\" 청담 아파트에 분노…라이더들 결국",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878099&plink=ORI&cooper=NAVER",
+     "t": "2026-12-04T16:57:00+09:00",
+     "by": "sbs.co.kr"
     },
     {
-     "title": "신규 배달라이더 안전교육 의무화…배민라이더스쿨, 민간 유일 실습교육...",
-     "link": "https://zdnet.co.kr/view/?no=20261203171552",
-     "t": "2026-12-03T17:18:00+09:00",
-     "by": "zdnet.co.kr"
+     "title": "청담동 아파트 '배달 오토바이 출입 제한' 논란…라이더들 뭉친다",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888183",
+     "t": "2026-12-04T16:38:00+09:00",
+     "by": "gokorea.kr"
+    },
+    {
+     "title": "배달 오토바이 출입 막은 강남 아파트…라이더들 뭉친다",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612040086&t=NN",
+     "t": "2026-12-04T13:30:00+09:00",
+     "by": "wowtv.co.kr"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:08:28.907558+09:00",
+ "updated": "2026-12-06T06:08:46.272169+09:00",
  "topics": [
   {
    "name": "김장",
@@ -45,12 +45,18 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 25,
+   "count": 26,
    "angles": [
     "주의",
     "절약"
    ],
    "items": [
+    {
+     "title": "[김수연의 헬스업] 찬 바람에 난방 까지… 겨울철 ‘안구건조증’ 관리는...",
+     "link": "https://www.dt.co.kr/article/12098816?ref=naver",
+     "t": "2026-12-06T06:00:00+09:00",
+     "by": "dt.co.kr"
+    },
     {
      "title": "온실 난방 기 열교환기 그을음, 열 전달 막아 효율 저하",
      "link": "https://www.vegannews.co.kr/news/article.html?no=416950",
@@ -74,12 +80,6 @@
      "link": "https://www.kyeonggi.com/article/20261205580061",
      "t": "2026-12-05T11:00:00+09:00",
      "by": "kyeonggi.com"
-    },
-    {
-     "title": "겨울철 농가 난방 비 걱정 '뚝'…태양열 활용 70% 절감",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261205101738IBs",
-     "t": "2026-12-05T10:18:00+09:00",
-     "by": "yonhapnewstv.co.kr"
     }
    ]
   },
@@ -204,9 +204,15 @@
   {
    "name": "가습기",
    "kind": "계절 살림",
-   "count": 6,
+   "count": 7,
    "angles": [],
    "items": [
+    {
+     "title": "쌀 소비 줄자 가습기로…쿠쿠·쿠첸, 생활가전 경쟁 확대",
+     "link": "https://www.newspim.com/news/view/20261204000823",
+     "t": "2026-12-06T06:00:00+09:00",
+     "by": "newspim.com"
+    },
     {
      "title": "“자고 일어나면 퍼석퍼석”…겨울철 가습기 밤새 틀어도 괜찮을까",
      "link": "https://www.khan.co.kr/article/202612050800011",
@@ -230,12 +236,6 @@
      "link": "https://www.dailian.co.kr/news/view/1723475/?sc=Naver",
      "t": "2026-12-04T12:58:00+09:00",
      "by": "dailian.co.kr"
-    },
-    {
-     "title": "쿠쿠, 가습기·온열 매트로 겨울철 생활가전 수요 잡는다",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733932",
-     "t": "2026-12-04T11:08:00+09:00",
-     "by": "ebn.co.kr"
     }
    ]
   },

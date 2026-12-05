@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-06T05:08:28.907558+09:00",
+ "updated": "2026-12-06T06:08:46.272169+09:00",
  "car": [
   {
    "name": "수출",
-   "count": 39,
+   "count": 36,
    "items": [
     {
      "title": "HBM·SSD 수출 11개월 연속 세 자릿수 증가…고성능 반도체 경쟁력 입증",
@@ -38,9 +38,51 @@
    ]
   },
   {
+   "name": "전기차",
+   "count": 35,
+   "items": [
+    {
+     "title": "전기차 배터리 신시장 열릴까…차값 40%↓ 구독료는 기름값 수준",
+     "link": "https://www.yna.co.kr/view/AKR20261204171900003?input=1195m",
+     "t": "2026-12-06T06:03:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "세금 혜택에 보조금 ·신규제도까지...국산 전기차 를 왜 지원하는 거죠?...",
+     "link": "https://www.mk.co.kr/article/12226147",
+     "t": "2026-12-06T06:01:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "[시장 전망] 글로벌 전기차 충전소 시장, 2031년 975억 달러 돌파 예상",
+     "link": "https://www.todayenergy.kr/news/articleView.html?idxno=306555",
+     "t": "2026-12-06T05:46:00+09:00",
+     "by": "todayenergy.kr"
+    },
+    {
+     "title": "현대 차, 중국 전략 전기차 '머큐리 콘셉트'로 100초 배터리 교환 승부수",
+     "link": "https://www.g-enews.com/view.php?ud=2026120520274290822bd56fbc3c_1",
+     "t": "2026-12-06T03:50:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "유럽연합 하이브리드 쿼터에 체리 자동차 , 독일서 가솔린·전기차로 라인...",
+     "link": "https://www.g-enews.com/view.php?ud=2026120520020297842bd56fbc3c_1",
+     "t": "2026-12-06T03:40:00+09:00",
+     "by": "g-enews.com"
+    }
+   ]
+  },
+  {
    "name": "자율주행",
    "count": 28,
    "items": [
+    {
+     "title": "中 자율주행 스타트업 네올릭스, 유럽 최초 ‘무인 로보밴’ 실증 돌입",
+     "link": "https://www.g-enews.com/view.php?ud=2026120516492053100c8c1c064d_1",
+     "t": "2026-12-06T05:36:00+09:00",
+     "by": "g-enews.com"
+    },
     {
      "title": "테슬라 자율주행 EU 승인에 프랑스 찬성…15일 표결 주목",
      "link": "https://www.g-enews.com/view.php?ud=2026120518211462179a1f309431_1",
@@ -64,48 +106,6 @@
      "link": "https://www.dt.co.kr/article/12098978?ref=naver",
      "t": "2026-12-05T11:27:00+09:00",
      "by": "dt.co.kr"
-    },
-    {
-     "title": "야간 운행 '청계천 자율주행 버스' 인기",
-     "link": "https://www.ktv.go.kr/content/view?content_id=765121",
-     "t": "2026-12-05T10:30:00+09:00",
-     "by": "ktv.go.kr"
-    }
-   ]
-  },
-  {
-   "name": "전기차",
-   "count": 33,
-   "items": [
-    {
-     "title": "현대 차, 중국 전략 전기차 '머큐리 콘셉트'로 100초 배터리 교환 승부수",
-     "link": "https://www.g-enews.com/view.php?ud=2026120520274290822bd56fbc3c_1",
-     "t": "2026-12-06T03:50:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "유럽연합 하이브리드 쿼터에 체리 자동차 , 독일서 가솔린·전기차로 라인...",
-     "link": "https://www.g-enews.com/view.php?ud=2026120520020297842bd56fbc3c_1",
-     "t": "2026-12-06T03:40:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "[비즈토크<하>] 현대차, 30년 만의 국내 신공장… 전기차 세액공제 업고...",
-     "link": "https://news.tf.co.kr/read/economy/2397326.htm",
-     "t": "2026-12-06T00:03:00+09:00",
-     "by": "tf.co.kr"
-    },
-    {
-     "title": "익산서 주차된 전기차 화재 , 배터리 열폭주 추정",
-     "link": "http://www.domin.co.kr/news/articleView.html?idxno=1577969",
-     "t": "2026-12-05T19:42:00+09:00",
-     "by": "domin.co.kr"
-    },
-    {
-     "title": "전기차 충전업계, 대기업·대형 자본으로 재편 가속…초고속 인프라 등...",
-     "link": "https://www.etnews.com/20261205000100",
-     "t": "2026-12-05T17:10:00+09:00",
-     "by": "etnews.com"
     }
    ]
   },
@@ -113,6 +113,18 @@
    "name": "현대차",
    "count": 31,
    "items": [
+    {
+     "title": "정의선號 현대차 2.6조 베팅…30년만의 국내 新공장으로 정면 돌파 [K전...",
+     "link": "https://www.newsis.com/view/NISX20261203_0003895200",
+     "t": "2026-12-06T06:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "현대차 HB20, 브라질 12월 초 승용차 판매 1위 등극…전월 대비 111.6% 증...",
+     "link": "https://www.g-enews.com/view.php?ud=2026120605393858912bd56fbc3c_1",
+     "t": "2026-12-06T05:48:00+09:00",
+     "by": "g-enews.com"
+    },
     {
      "title": "[비즈토크<하>] 현대차, 30년 만의 국내 신공장… 전기차 세액공제 업고...",
      "link": "https://news.tf.co.kr/read/economy/2397326.htm",
@@ -130,18 +142,6 @@
      "link": "https://www.greened.kr/news/articleView.html?idxno=356544",
      "t": "2026-12-05T10:31:00+09:00",
      "by": "greened.kr"
-    },
-    {
-     "title": "“한국만 이런 줄 알았는데”…위기의 현대차 , 돌파구는? [경제한방]",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730911&ref=A",
-     "t": "2026-12-05T09:21:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "[정의선의 새로운 도전①] 현대차 , 58년 울산 생산기지 재편…세계 제조...",
-     "link": "https://www.g-enews.com/view.php?ud=202612041625204359112616b072_1",
-     "t": "2026-12-05T09:02:00+09:00",
-     "by": "g-enews.com"
     }
    ]
   },
@@ -183,7 +183,7 @@
   },
   {
    "name": "로봇",
-   "count": 24,
+   "count": 23,
    "items": [
     {
      "title": "대우건설, AI·로봇 건설 기술 공개…가덕도 현장서도 활용 추진",

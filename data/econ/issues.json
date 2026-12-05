@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:08:28.907558+09:00",
+ "updated": "2026-12-06T06:08:46.272169+09:00",
  "all": [
   {
    "name": "경기남부광역철도",
@@ -40,8 +40,20 @@
   },
   {
    "name": "철도",
-   "count": 41,
+   "count": 40,
    "items": [
+    {
+     "title": "철도 노조 총파업 초읽기, 교통대란 오나…막판 타결 여부 촉각",
+     "link": "https://www.newsis.com/view/NISX20261204_0003896393",
+     "t": "2026-12-06T06:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "\"실제 개통은 언제?\" 지자체 숙원 실린 5차 철도 망…사업 속도에 주목",
+     "link": "https://www.newspim.com/news/view/20261204001050",
+     "t": "2026-12-06T06:00:00+09:00",
+     "by": "newspim.com"
+    },
     {
      "title": "국토부, 236조 원 철도 망 계획 설명…이월 사업과 신규 예산은 단계별 ...",
      "link": "https://www.jemin.com/news/articleView.html?idxno=850253",
@@ -59,24 +71,84 @@
      "link": "https://www.tournews21.com/news/articleView.html?idxno=149937",
      "t": "2026-12-06T01:44:00+09:00",
      "by": "tournews21.com"
-    },
+    }
+   ]
+  },
+  {
+   "name": "GTX",
+   "count": 21,
+   "items": [
     {
-     "title": "창원특례시, 5조원대 철도 사업 3건 국가 철도 망 계획안 반영",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=732360",
-     "t": "2026-12-06T01:02:00+09:00",
-     "by": "newstnt.com"
+     "title": "GTX-D·E·F 띄웠지만…3기 신도시 교통대책 87% '지각'",
+     "link": "https://www.news1.kr/realestate/general/6376695",
+     "t": "2026-12-06T05:40:00+09:00",
+     "by": "news1.kr"
     },
     {
      "title": "박정하 의원, GTX-D 원주 노선·원주~춘천 철, '국가 철도 망 반영'…핵심...",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773417",
      "t": "2026-12-05T23:14:00+09:00",
      "by": "gukjenews.com"
+    },
+    {
+     "title": "춘천원주선·동해신항선·GTX 등 강원 철도 사상 최다 확충",
+     "link": "https://biz.heraldcorp.com/article/10960188?ref=naver",
+     "t": "2026-12-05T22:21:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "GTX-B 춘천 연장 원인자 부담 추진",
+     "link": "https://www.g1tv.co.kr/news?mid=1_207_6&newsid=352025",
+     "t": "2026-12-05T21:48:00+09:00",
+     "by": "g1tv.co.kr"
+    },
+    {
+     "title": "이민근 안산시장 \" 광역철도 망 확충 청신호…GTX-F·인천공항 KTX 연장 반...",
+     "link": "https://www.ajunews.com/view/20261205203850964",
+     "t": "2026-12-05T21:28:00+09:00",
+     "by": "ajunews.com"
+    }
+   ]
+  },
+  {
+   "name": "코스피",
+   "count": 20,
+   "items": [
+    {
+     "title": "(주간증시전망)코스피 반등 재도전…연준에 달린 연말 랠리",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323104&inflow=N",
+     "t": "2026-12-06T06:02:00+09:00",
+     "by": "newstomato.com"
+    },
+    {
+     "title": "\"산타랠리는 기대하기 어렵다\"…12월 코스피, FOMC·CPI 주목",
+     "link": "https://www.news1.kr/finance/general-stock/6377186",
+     "t": "2026-12-06T06:00:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "[주간증시전망] 상승세 꺾인 코스피…FOMC·네 마녀의 날 분수령",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734029",
+     "t": "2026-12-06T06:00:00+09:00",
+     "by": "ebn.co.kr"
+    },
+    {
+     "title": "[마켓인사이트] 잘나다가 오픈AI발 악재에 '덜컹'… 코스피 향배는",
+     "link": "https://www.yna.co.kr/view/AKR20261205028400008?input=1195m",
+     "t": "2026-12-06T06:00:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "낮밤 안 가리고 미국 주식 산다… 코스피 약세장 자금 이탈 우려",
+     "link": "https://www.news1.kr/finance/general-stock/6376894",
+     "t": "2026-12-06T06:00:00+09:00",
+     "by": "news1.kr"
     }
    ]
   },
   {
    "name": "연장",
-   "count": 20,
+   "count": 18,
    "items": [
     {
      "title": "[박근종 칼럼] 정년 65세 연장, 속도전만큼 '세대 상생'의 정교한 설계의...",
@@ -111,38 +183,38 @@
    ]
   },
   {
-   "name": "코스피",
-   "count": 15,
+   "name": "금리",
+   "count": 16,
    "items": [
     {
-     "title": "[증시 UP&DOWN] 5240선 밀린 코스피 , 증안펀드·저가 매수에 반등 모색",
-     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328786",
-     "t": "2026-12-06T04:00:00+09:00",
-     "by": "pointdaily.co.kr"
+     "title": "[금융 직썰] 연준 긴축 시계 더 길어지나…한은, 금리 ·시장 조달비용 ...",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=155800",
+     "t": "2026-12-06T06:00:00+09:00",
+     "by": "ziksir.com"
     },
     {
-     "title": "코스피 주간 6.6% 상승 뒤 금요일 5% 급락…뉴욕증시 주간 보합",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633838",
-     "t": "2026-12-06T00:46:00+09:00",
-     "by": "cbci.co.kr"
+     "title": "미 연준 추가 긴축 전망…내년 3월까지 3차례 금리 인상 관측도",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731115&ref=A",
+     "t": "2026-12-06T05:37:00+09:00",
+     "by": "kbs.co.kr"
     },
     {
-     "title": "FOMC·물가지표, 외인 탈출 명분될까…코스피 5000~5900 [주간 증시 전망...",
-     "link": "https://www.dailian.co.kr/news/view/1723432/?sc=Naver",
-     "t": "2026-12-06T00:11:00+09:00",
-     "by": "dailian.co.kr"
+     "title": "美 국채 금리 동반 하락…10년물 한때 5.01%까지 밀려",
+     "link": "https://www.g-enews.com/view.php?ud=2026120517455225139a1f309431_1",
+     "t": "2026-12-06T03:02:00+09:00",
+     "by": "g-enews.com"
     },
     {
-     "title": "외국인 돌아왔다고 안심 못 한다… 코스피 반등 떠받치는 '한시적 자금'",
-     "link": "https://www.newsis.com/view/NISX20261204_0003896021",
-     "t": "2026-12-06T00:00:00+09:00",
-     "by": "newsis.com"
+     "title": "연준 금리 인상보다 소통 방식이 변수…월러 ‘0.5%포인트’ 요구 가능...",
+     "link": "https://www.g-enews.com/view.php?ud=2026120519182039049a1f309431_1",
+     "t": "2026-12-06T02:02:00+09:00",
+     "by": "g-enews.com"
     },
     {
-     "title": "\" 코스피 5000선 방어 다행…진정한 시장 분기점은 내년 3~4월\"",
-     "link": "https://www.newsis.com/view/NISX20261202_0003891785",
-     "t": "2026-12-06T00:00:00+09:00",
-     "by": "newsis.com"
+     "title": "美 고용 쇼크에 내년 금리 인상 기대 축소…연준 12월 인상 전망은 유지",
+     "link": "https://www.g-enews.com/view.php?ud=2026120519145014169a1f309431_1",
+     "t": "2026-12-06T02:00:00+09:00",
+     "by": "g-enews.com"
     }
    ]
   },
@@ -150,6 +222,12 @@
    "name": "시대",
    "count": 15,
    "items": [
+    {
+     "title": "[4th 리포트] AI 시대, 전력 인프라가 국가 경쟁력을 좌우한다",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123507",
+     "t": "2026-12-06T06:00:00+09:00",
+     "by": "4th.kr"
+    },
     {
      "title": "초저 금리 시대의 종말…부자들이 자산 70%를 미국채에 넣는 이유",
      "link": "https://www.newsis.com/view/NISX20261204_0003896097",
@@ -173,84 +251,6 @@
      "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9240",
      "t": "2026-12-05T18:03:00+09:00",
      "by": "moneystorm.kr"
-    },
-    {
-     "title": "AI 해킹 시대, 대한민국 '보안 주권' 어떻게 확보할 것인가…산학연 전...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209989",
-     "t": "2026-12-05T17:54:00+09:00",
-     "by": "dailysecu.com"
-    }
-   ]
-  },
-  {
-   "name": "비트코인",
-   "count": 12,
-   "items": [
-    {
-     "title": "위기의 코인업계…빅딜 흔들리고, 양자컴 공포에 비트코인 대폭락",
-     "link": "https://www.nocutnews.co.kr/news/6617458?utm_source=naver&utm_medium=article&utm_campaign=20261206050023",
-     "t": "2026-12-06T05:01:00+09:00",
-     "by": "nocutnews.co.kr"
-    },
-    {
-     "title": "[서학개미 레이더] 비트코인(BTC) 주간 약 20% 급락…엔비디아(NVDA) 7.8% ...",
-     "link": "http://coinreaders.com/276293",
-     "t": "2026-12-05T23:10:00+09:00",
-     "by": "coinreaders.com"
-    },
-    {
-     "title": "트럼프 미디어, 블록체인닷컴 마진콜에 2,500만 달러 송금…비트코인은...",
-     "link": "https://www.wikitree.co.kr/articles/1180675",
-     "t": "2026-12-05T21:12:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[코인 이슈 예측] 비트코인(BTC) ‘양자 방어막’ 20%…하루 새 12%p 뛰었...",
-     "link": "http://coinreaders.com/276234",
-     "t": "2026-12-05T19:10:00+09:00",
-     "by": "coinreaders.com"
-    },
-    {
-     "title": "AI·양자컴 보안 위협에 ‘비트코인’ 흔들…美 금리인상까지 겹악재",
-     "link": "https://www.sedaily.com/article/20123138?ref=naver",
-     "t": "2026-12-05T16:08:00+09:00",
-     "by": "sedaily.com"
-    }
-   ]
-  },
-  {
-   "name": "급락",
-   "count": 14,
-   "items": [
-    {
-     "title": "코스피 주간 6.6% 상승 뒤 금요일 5% 급락…뉴욕증시 주간 보합",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633838",
-     "t": "2026-12-06T00:46:00+09:00",
-     "by": "cbci.co.kr"
-    },
-    {
-     "title": "엔비디아·오픈AI 발 'AI 쇼크'에 뉴욕증시 하락… 나스닥 2.4% 급락",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436346",
-     "t": "2026-12-05T23:44:00+09:00",
-     "by": "dailysportshankook.co.kr"
-    },
-    {
-     "title": "삼전닉스 급락에 개미들 '조마조마'…월요일 장 앞두고 나온 분석",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612050044&t=NN",
-     "t": "2026-12-05T23:20:00+09:00",
-     "by": "wowtv.co.kr"
-    },
-    {
-     "title": "[서학개미 레이더] 비트코인(BTC) 주간 약 20% 급락…엔비디아(NVDA) 7.8% ...",
-     "link": "http://coinreaders.com/276293",
-     "t": "2026-12-05T23:10:00+09:00",
-     "by": "coinreaders.com"
-    },
-    {
-     "title": "세계식량가격 두 달째 하락…설탕값 급락에도 곡물 생산 감소 전망",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065596173894940",
-     "t": "2026-12-05T16:00:00+09:00",
-     "by": "megaeconomy.co.kr"
     }
    ]
   }

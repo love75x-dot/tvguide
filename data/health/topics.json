@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-05T14:08:34.903736+09:00",
+ "updated": "2026-12-05T15:10:56.859472+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 32,
+   "count": 33,
    "angles": [
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "독감 걸리면 심근경색 위험 6배…심혈관질환도 주의해야",
+     "link": "https://www.segye.com/newsView/20261205504786?OutUrl=naver",
+     "t": "2026-12-05T14:47:00+09:00",
+     "by": "segye.com"
+    },
     {
      "title": "[위클리 건강] 독감이 무서운 또 다른 이유…\"심근경색 위험 6배\"",
      "link": "https://www.yna.co.kr/view/AKR20261204104600530?input=1195m",
@@ -33,12 +39,6 @@
      "link": "https://www.news1.kr/bio/welfare-medical/6376739",
      "t": "2026-12-05T06:00:00+09:00",
      "by": "news1.kr"
-    },
-    {
-     "title": "“코로나 때만큼 아파요”…독감 환자 6주 연속 증가",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730610&ref=A",
-     "t": "2026-12-04T21:37:00+09:00",
-     "by": "kbs.co.kr"
     }
    ]
   },
@@ -128,7 +128,7 @@
   {
    "name": "수면",
    "kind": "운동·생활",
-   "count": 17,
+   "count": 16,
    "angles": [
     "부작용"
    ],
@@ -414,7 +414,7 @@
   {
    "name": "폐암",
    "kind": "질환·증상",
-   "count": 10,
+   "count": 9,
    "angles": [
     "부작용"
    ],
@@ -534,80 +534,43 @@
    ]
   },
   {
-   "name": "대장암",
+   "name": "코로나",
    "kind": "질환·증상",
-   "count": 6,
+   "count": 7,
    "angles": [
-    "부작용"
+    "부작용",
+    "효능"
    ],
    "items": [
     {
-     "title": "유기농 ‘당근 주스’ 3주 마셨더니⋯ 대장암과 염증 신호 ‘뚝’",
-     "link": "https://kormedi.com/?p=2917035",
-     "t": "2026-12-04T07:01:00+09:00",
-     "by": "kormedi.com"
+     "title": "북미서 코로나19 변이 ‘페리조브’ 확산…WHO “추가 위험 낮지만 감시...",
+     "link": "https://www.kukinews.com/article/view/kuk202612050010",
+     "t": "2026-12-05T14:44:00+09:00",
+     "by": "kukinews.com"
     },
     {
-     "title": "중장년 식탁, 대장암 경고등 비상",
-     "link": "https://bravo.etoday.co.kr/view/atc_view/20653",
-     "t": "2026-12-03T10:30:00+09:00",
-     "by": "bravo.etoday.co.kr"
+     "title": "코로나19 새 변이 '페리조브' 확산…미국 검체 20% 차지, 백신 효과는?",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633699",
+     "t": "2026-12-05T10:40:00+09:00",
+     "by": "cbci.co.kr"
     },
     {
-     "title": "서울송도병원, 자가 면역세포 1상 임상시험 국제학술지 발표…대장암 후...",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145074",
-     "t": "2026-12-03T10:02:00+09:00",
-     "by": "medisobizanews.com"
+     "title": "북미서 코로나19 새 변이 '페리조브' 확산…WHO \"추가 공중보건 위험 낮...",
+     "link": "https://view.asiae.co.kr/article/2026120509591268353",
+     "t": "2026-12-05T09:59:00+09:00",
+     "by": "view.asiae.co.kr"
     },
     {
-     "title": "[ 건강 365] 배변 습관 달라졌다면? 대장암 의심",
-     "link": "https://news.knn.co.kr/news/article/195257",
-     "t": "2026-12-02T17:40:00+09:00",
-     "by": "knn.co.kr"
+     "title": "“코로나 때만큼 아파요”…독감 환자 6주 연속 증가",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730851&ref=A",
+     "t": "2026-12-05T06:43:00+09:00",
+     "by": "kbs.co.kr"
     },
     {
-     "title": "당뇨병 있으면서 저체중 심하면··· 식도암·위암·대장암 사망 위험 ...",
-     "link": "https://www.khan.co.kr/article/202612021443001",
-     "t": "2026-12-02T14:43:00+09:00",
-     "by": "khan.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 6,
-   "angles": [],
-   "items": [
-    {
-     "title": "채정안, “유산균·사과 함께 먹는다”는데… 공복? 식후? 유산균 제대...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401422.html",
-     "t": "2026-12-04T13:10:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "60℃서 두 달 넘게 살아남은 질 유산균…냉장 운송 부담 줄일 가능성",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629141",
-     "t": "2026-12-03T12:48:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "메디톡스, 체지방 감소 유산균 '락티플랜' 체험딜 진행",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215449",
-     "t": "2026-12-02T23:50:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "'체지방 감소·제지방량 증가 유산균' 메디톡스, 12월14일까지 '락티플랜...",
-     "link": "https://www.catchnews.kr/news/articleView.html?idxno=131254",
-     "t": "2026-12-02T18:06:00+09:00",
-     "by": "catchnews.kr"
-    },
-    {
-     "title": "메디톡스, 유산균 ‘락티플랜’ 체험 행사 실시",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612021725183047f4ab64559d_12",
-     "t": "2026-12-02T17:26:00+09:00",
-     "by": "lawissue.co.kr"
+     "title": "“코로나 때만큼 아파요”…독감 환자 6주 연속 증가",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730610&ref=A",
+     "t": "2026-12-04T21:37:00+09:00",
+     "by": "kbs.co.kr"
     }
    ]
   },
@@ -654,43 +617,42 @@
    ]
   },
   {
-   "name": "코로나",
+   "name": "감기",
    "kind": "질환·증상",
-   "count": 6,
+   "count": 5,
    "angles": [
-    "부작용",
-    "효능"
+    "부작용"
    ],
    "items": [
     {
-     "title": "코로나19 새 변이 '페리조브' 확산…미국 검체 20% 차지, 백신 효과는?",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633699",
-     "t": "2026-12-05T10:40:00+09:00",
-     "by": "cbci.co.kr"
-    },
-    {
-     "title": "북미서 코로나19 새 변이 '페리조브' 확산…WHO \"추가 공중보건 위험 낮...",
-     "link": "https://view.asiae.co.kr/article/2026120509591268353",
-     "t": "2026-12-05T09:59:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "“코로나 때만큼 아파요”…독감 환자 6주 연속 증가",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730851&ref=A",
-     "t": "2026-12-05T06:43:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "“코로나 때만큼 아파요”…독감 환자 6주 연속 증가",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730610&ref=A",
-     "t": "2026-12-04T21:37:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "임신부 코로나19 입원 위험 약 4배…출산 뒤에도 피로·집중력 저하",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629298",
-     "t": "2026-12-03T17:08:00+09:00",
+     "title": "소아 리노바이러스 검출 절반, 15개 유형에 집중… 감기 백신 연구 단서",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629639",
+     "t": "2026-12-05T14:30:00+09:00",
      "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "[헬스&라이프] “부모에겐 감기 , 아이에겐 폐렴”…겨울철 RSV 감염 주의...",
+     "link": "https://www.ddaily.co.kr/page/view/2026120312082075462",
+     "t": "2026-12-05T08:00:00+09:00",
+     "by": "ddaily.co.kr"
+    },
+    {
+     "title": "감기· 독감 만 조심하면 되는 줄 알았는데… 4주 만에 환자 2배 넘게 늘어...",
+     "link": "https://www.wikitree.co.kr/articles/1180515",
+     "t": "2026-12-04T21:20:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[SD 장충 인터뷰] “실바 감기 기운, 이제 괜찮아졌다” 2라운드 컨디션...",
+     "link": "https://sports.donga.com/sports/article/all/20261203/135140200/1",
+     "t": "2026-12-03T18:49:00+09:00",
+     "by": "sports.donga.com"
+    },
+    {
+     "title": "감기 나은 아이, TV 소리 자꾸 키운다면…'통증 없는 중이염' 의심",
+     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34191",
+     "t": "2026-12-03T09:30:00+09:00",
+     "by": "jhealthmedia.joins.com"
     }
    ]
   },
@@ -735,71 +697,72 @@
    ]
   },
   {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "부작용"
-   ],
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 5,
+   "angles": [],
    "items": [
     {
-     "title": "[헬스&라이프] “부모에겐 감기 , 아이에겐 폐렴”…겨울철 RSV 감염 주의...",
-     "link": "https://www.ddaily.co.kr/page/view/2026120312082075462",
-     "t": "2026-12-05T08:00:00+09:00",
-     "by": "ddaily.co.kr"
+     "title": "채정안, “유산균·사과 함께 먹는다”는데… 공복? 식후? 유산균 제대...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401422.html",
+     "t": "2026-12-04T13:10:00+09:00",
+     "by": "health.chosun.com"
     },
     {
-     "title": "감기· 독감 만 조심하면 되는 줄 알았는데… 4주 만에 환자 2배 넘게 늘어...",
-     "link": "https://www.wikitree.co.kr/articles/1180515",
-     "t": "2026-12-04T21:20:00+09:00",
-     "by": "wikitree.co.kr"
+     "title": "60℃서 두 달 넘게 살아남은 질 유산균…냉장 운송 부담 줄일 가능성",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629141",
+     "t": "2026-12-03T12:48:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "[SD 장충 인터뷰] “실바 감기 기운, 이제 괜찮아졌다” 2라운드 컨디션...",
-     "link": "https://sports.donga.com/sports/article/all/20261203/135140200/1",
-     "t": "2026-12-03T18:49:00+09:00",
-     "by": "sports.donga.com"
+     "title": "메디톡스, 체지방 감소 유산균 '락티플랜' 체험딜 진행",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215449",
+     "t": "2026-12-02T23:50:00+09:00",
+     "by": "thefirstmedia.net"
     },
     {
-     "title": "감기 나은 아이, TV 소리 자꾸 키운다면…'통증 없는 중이염' 의심",
-     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34191",
-     "t": "2026-12-03T09:30:00+09:00",
-     "by": "jhealthmedia.joins.com"
+     "title": "'체지방 감소·제지방량 증가 유산균' 메디톡스, 12월14일까지 '락티플랜...",
+     "link": "https://www.catchnews.kr/news/articleView.html?idxno=131254",
+     "t": "2026-12-02T18:06:00+09:00",
+     "by": "catchnews.kr"
+    },
+    {
+     "title": "메디톡스, 유산균 ‘락티플랜’ 체험 행사 실시",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612021725183047f4ab64559d_12",
+     "t": "2026-12-02T17:26:00+09:00",
+     "by": "lawissue.co.kr"
     }
    ]
   },
   {
-   "name": "노로바이러스",
+   "name": "대장암",
    "kind": "질환·증상",
    "count": 4,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
+   "angles": [],
    "items": [
     {
-     "title": "노로바이러스, 음식 넘어 '사람 간 전파'가 주범",
-     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94047",
-     "t": "2026-12-04T15:44:00+09:00",
-     "by": "thereport.co.kr"
+     "title": "유기농 ‘당근 주스’ 3주 마셨더니⋯ 대장암과 염증 신호 ‘뚝’",
+     "link": "https://kormedi.com/?p=2917035",
+     "t": "2026-12-04T07:01:00+09:00",
+     "by": "kormedi.com"
     },
     {
-     "title": "포천시보건소, 겨울철 노로바이러스 감염 예방 위한 위생관리 당부",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027176",
-     "t": "2026-12-04T10:30:00+09:00",
-     "by": "m-i.kr"
+     "title": "중장년 식탁, 대장암 경고등 비상",
+     "link": "https://bravo.etoday.co.kr/view/atc_view/20653",
+     "t": "2026-12-03T10:30:00+09:00",
+     "by": "bravo.etoday.co.kr"
     },
     {
-     "title": "대구시, 겨울철 노로바이러스 감염 예방 위한 식품·개인위생 관리 당부",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2026333",
-     "t": "2026-12-02T16:06:00+09:00",
-     "by": "m-i.kr"
+     "title": "서울송도병원, 자가 면역세포 1상 임상시험 국제학술지 발표…대장암 후...",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145074",
+     "t": "2026-12-03T10:02:00+09:00",
+     "by": "medisobizanews.com"
     },
     {
-     "title": "대구시, 겨울철 노로바이러스 감염증 주의 당부… 손 씻기·음식 익혀 먹...",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122498",
-     "t": "2026-12-02T14:46:00+09:00",
-     "by": "bbsi.co.kr"
+     "title": "[ 건강 365] 배변 습관 달라졌다면? 대장암 의심",
+     "link": "https://news.knn.co.kr/news/article/195257",
+     "t": "2026-12-02T17:40:00+09:00",
+     "by": "knn.co.kr"
     }
    ]
   },
@@ -835,6 +798,34 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70853",
      "t": "2026-12-02T17:00:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "노로바이러스",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "노로바이러스, 음식 넘어 '사람 간 전파'가 주범",
+     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94047",
+     "t": "2026-12-04T15:44:00+09:00",
+     "by": "thereport.co.kr"
+    },
+    {
+     "title": "포천시보건소, 겨울철 노로바이러스 감염 예방 위한 위생관리 당부",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027176",
+     "t": "2026-12-04T10:30:00+09:00",
+     "by": "m-i.kr"
+    },
+    {
+     "title": "대구시, 겨울철 노로바이러스 감염 예방 위한 식품·개인위생 관리 당부",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2026333",
+     "t": "2026-12-02T16:06:00+09:00",
+     "by": "m-i.kr"
     }
    ]
   },
@@ -892,32 +883,6 @@
      "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70795",
      "t": "2026-12-04T07:50:00+09:00",
      "by": "medicopharma.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "두통",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "목 통증으로 ‘도수치료’ 39세男⋯일어설 때마다 두통에 시달린 까닭은...",
-     "link": "https://kormedi.com/?p=2916910",
-     "t": "2026-12-02T18:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "[건강의료칼럼]원인 모를 두통·이명·목 통증, 턱관절 때문일 수 있다",
-     "link": "https://www.namdonews.com/news/articleView.html?idxno=931096",
-     "t": "2026-12-02T16:44:00+09:00",
-     "by": "namdonews.com"
-    },
-    {
-     "title": "뇌 MRI 정상인데 두통 계속된다면?…\"동반 증상 따져 원인 감별해야\"",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70831",
-     "t": "2026-12-02T15:00:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   },
@@ -1052,24 +1017,44 @@
    ]
   },
   {
-   "name": "위암",
+   "name": "두통",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "목 통증으로 ‘도수치료’ 39세男⋯일어설 때마다 두통에 시달린 까닭은...",
+     "link": "https://kormedi.com/?p=2916910",
+     "t": "2026-12-02T18:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "[건강의료칼럼]원인 모를 두통·이명·목 통증, 턱관절 때문일 수 있다",
+     "link": "https://www.namdonews.com/news/articleView.html?idxno=931096",
+     "t": "2026-12-02T16:44:00+09:00",
+     "by": "namdonews.com"
+    }
+   ]
+  },
+  {
+   "name": "유방암",
    "kind": "질환·증상",
    "count": 2,
    "angles": [
-    "부작용"
+    "효능"
    ],
    "items": [
     {
-     "title": "앱클론 ‘AC101’, 中 넘어 글로벌 허가 도전…위암 2상 성과 3상서 재현...",
-     "link": "https://www.kukinews.com/article/view/kuk202612030092",
-     "t": "2026-12-03T11:52:00+09:00",
-     "by": "kukinews.com"
+     "title": "[ESMO Asia 2026] 엔허투 조기 유방암 보조요법, 아시아에서도 효과적",
+     "link": "http://www.newsmp.com/news/articleView.html?idxno=259714",
+     "t": "2026-12-04T12:50:00+09:00",
+     "by": "newsmp.com"
     },
     {
-     "title": "당뇨병 있으면서 저체중 심하면··· 식도암·위암·대장암 사망 위험 ...",
-     "link": "https://www.khan.co.kr/article/202612021443001",
-     "t": "2026-12-02T14:43:00+09:00",
-     "by": "khan.co.kr"
+     "title": "여성암 1위 유방암, 식탁에서 막는다?⋯자주 챙겨 먹어야 할 음식",
+     "link": "https://kormedi.com/?p=2918418",
+     "t": "2026-12-04T10:06:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   }

@@ -1,15 +1,33 @@
 {
- "updated": "2026-12-05T14:08:34.903736+09:00",
+ "updated": "2026-12-05T15:10:56.859472+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 229,
+   "count": 232,
    "angles": [
     "절약",
     "주의"
    ],
    "items": [
+    {
+     "title": "“ 김장 의 절반은 배추 절이기”",
+     "link": "https://cooknchefnews.com/news/view/1065599131533239",
+     "t": "2026-12-05T15:06:00+09:00",
+     "by": "cooknchefnews.com"
+    },
+    {
+     "title": "대구 군위군 산성면 여성자원봉사대, 김장 김치에 사랑 버무려...독거 어...",
+     "link": "https://www.pressian.com/pages/articles/2026120512271444741?utm_source=naver&utm_medium=search",
+     "t": "2026-12-05T14:37:00+09:00",
+     "by": "pressian.com"
+    },
+    {
+     "title": "속초시 김장 대축제, 국내산 재료 김치 1,000상자 지원…저소득 가구에 ...",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773256",
+     "t": "2026-12-05T14:24:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "군산 청년단체, 김장 하고 나누고",
      "link": "https://www.newstnt.com/news/articleView.html?idxno=732504",
@@ -21,36 +39,24 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773227",
      "t": "2026-12-05T13:50:00+09:00",
      "by": "gukjenews.com"
-    },
-    {
-     "title": "논산 광석면 100세건강위원회, 김장 나눔으로 이웃사랑 실천",
-     "link": "https://cc.newdaily.co.kr/site/data/html/2026/12/05/2026120550014.html",
-     "t": "2026-12-05T11:18:00+09:00",
-     "by": "cc.newdaily.co.kr"
-    },
-    {
-     "title": "두류은빛복지관 ON-세대 사랑의 김장 한마당",
-     "link": "https://www.kbmaeil.com/article/20261205500115",
-     "t": "2026-12-05T10:58:00+09:00",
-     "by": "kbmaeil.com"
-    },
-    {
-     "title": "코트 밖으로 이어진 정관장 후원... 안양시, KGC와 스포츠 ESG, 김장 김치...",
-     "link": "https://www.stnsports.co.kr/news/articleView.html?idxno=326359",
-     "t": "2026-12-05T10:41:00+09:00",
-     "by": "stnsports.co.kr"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 22,
+   "count": 23,
    "angles": [
     "주의",
     "절약"
    ],
    "items": [
+    {
+     "title": "산골집 코클, 관솔불로 조명과 부분 난방",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=416841",
+     "t": "2026-12-05T14:54:00+09:00",
+     "by": "vegannews.co.kr"
+    },
     {
      "title": "동두천여성의용소방대, 난방 취약계층에 연탄 기부금 100만원 전달",
      "link": "https://www.kyeonggi.com/article/20261205580061",
@@ -74,12 +80,6 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=416465",
      "t": "2026-12-05T02:20:00+09:00",
      "by": "vegannews.co.kr"
-    },
-    {
-     "title": "치솟는 난방 비에 힘겨운 취약계층 겨울나기",
-     "link": "https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026120418124087177?feed=na",
-     "t": "2026-12-04T20:58:00+09:00",
-     "by": "jibs.co.kr"
     }
    ]
   },
@@ -324,35 +324,6 @@
    ]
   },
   {
-   "name": "보일러",
-   "kind": "계절 살림",
-   "count": 3,
-   "angles": [
-    "방법",
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "보일러 온도 높여도 안 따뜻하다면…이것부터 확인하세요 [위키 꿀팁 ]",
-     "link": "https://www.wikitree.co.kr/articles/1180185",
-     "t": "2026-12-05T12:00:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "연탄재 치우던 시절 지나, '보일러 없는 아파트' 시대로",
-     "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113392",
-     "t": "2026-12-04T08:22:00+09:00",
-     "by": "aptn.co.kr"
-    },
-    {
-     "title": "12월 난방비 폭탄 피하려면?…도시가스 요금, 보일러 설정 비교해보니",
-     "link": "https://www.ajunews.com/view/20261202135801262",
-     "t": "2026-12-02T14:16:00+09:00",
-     "by": "ajunews.com"
-    }
-   ]
-  },
-  {
    "name": "에너지바우처",
    "kind": "생활비·절약",
    "count": 3,
@@ -375,32 +346,6 @@
      "link": "http://www.jndn.com/article.php?aid=1796291955444359003",
      "t": "2026-12-03T19:02:00+09:00",
      "by": "jndn.com"
-    }
-   ]
-  },
-  {
-   "name": "장보기",
-   "kind": "생활비·절약",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "채소값 내렸지만 외식·월세 올라…1인가구 장보기 엇갈려",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105290",
-     "t": "2026-12-04T15:10:00+09:00",
-     "by": "dailypop.kr"
-    },
-    {
-     "title": "쿠팡이츠, ‘장보기·쇼핑’에 모던하우스 입점…생활·주방용품 3000여...",
-     "link": "https://www.inthenews.co.kr/news/article.html?no=95349",
-     "t": "2026-12-02T15:52:00+09:00",
-     "by": "inthenews.co.kr"
-    },
-    {
-     "title": "쿠팡이츠, 모던하우스 입점…장보기·쇼핑 생활용품으로 영역 확대",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065589772843958",
-     "t": "2026-12-02T14:14:00+09:00",
-     "by": "megaeconomy.co.kr"
     }
    ]
   },
@@ -460,44 +405,24 @@
    ]
   },
   {
-   "name": "난방비",
-   "kind": "생활비·절약",
+   "name": "보일러",
+   "kind": "계절 살림",
    "count": 2,
    "angles": [
-    "절약"
+    "방법"
    ],
    "items": [
     {
-     "title": "[Biz-inside,China] 난방비 절약 , 익일 배송에 배터리 교환까지...독일 일...",
-     "link": "https://www.joongang.co.kr/article/25484292",
-     "t": "2026-12-03T13:48:00+09:00",
-     "by": "joongang.co.kr"
+     "title": "보일러 온도 높여도 안 따뜻하다면…이것부터 확인하세요 [위키 꿀팁 ]",
+     "link": "https://www.wikitree.co.kr/articles/1180185",
+     "t": "2026-12-05T12:00:00+09:00",
+     "by": "wikitree.co.kr"
     },
     {
-     "title": "12월 난방비 폭탄 피하려면?…도시가스 요금, 보일러 설정 비교해보니",
-     "link": "https://www.ajunews.com/view/20261202135801262",
-     "t": "2026-12-02T14:16:00+09:00",
-     "by": "ajunews.com"
-    }
-   ]
-  },
-  {
-   "name": "생활용품",
-   "kind": "주방·생활용품",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "쿠팡이츠, 모던하우스 입점...생활용품 3000여개 판매",
-     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=242568",
-     "t": "2026-12-02T16:40:00+09:00",
-     "by": "job-post.co.kr"
-    },
-    {
-     "title": "쿠팡이츠, 모던하우스 입점...생활용품도 배달로 빠르게",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=142441",
-     "t": "2026-12-02T14:24:00+09:00",
-     "by": "popcornnews.net"
+     "title": "연탄재 치우던 시절 지나, '보일러 없는 아파트' 시대로",
+     "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113392",
+     "t": "2026-12-04T08:22:00+09:00",
+     "by": "aptn.co.kr"
     }
    ]
   },
@@ -518,6 +443,26 @@
      "link": "http://www.ktnews.com/news/articleView.html?idxno=150705",
      "t": "2026-12-04T14:56:00+09:00",
      "by": "ktnews.com"
+    }
+   ]
+  },
+  {
+   "name": "장보기",
+   "kind": "생활비·절약",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "채소값 내렸지만 외식·월세 올라…1인가구 장보기 엇갈려",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105290",
+     "t": "2026-12-04T15:10:00+09:00",
+     "by": "dailypop.kr"
+    },
+    {
+     "title": "쿠팡이츠, ‘장보기·쇼핑’에 모던하우스 입점…생활·주방용품 3000여...",
+     "link": "https://www.inthenews.co.kr/news/article.html?no=95349",
+     "t": "2026-12-02T15:52:00+09:00",
+     "by": "inthenews.co.kr"
     }
    ]
   },
@@ -544,6 +489,26 @@
    ]
   },
   {
+   "name": "조명",
+   "kind": "인테리어·가구",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "산골집 코클, 관솔불로 조명과 부분 난방",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=416841",
+     "t": "2026-12-05T14:54:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
+     "title": "가구부터 조명·오브제까지... 성수에 크리스마스 거실 꾸린 무케렌시아...",
+     "link": "https://www.meconomynews.com/news/articleView.html?idxno=204504",
+     "t": "2026-12-04T02:10:00+09:00",
+     "by": "meconomynews.com"
+    }
+   ]
+  },
+  {
    "name": "결로",
    "kind": "청소·세탁",
    "count": 1,
@@ -554,6 +519,22 @@
      "link": "https://www.donga.com/news/It/article/all/20261203/135140300/2",
      "t": "2026-12-04T04:33:00+09:00",
      "by": "donga.com"
+    }
+   ]
+  },
+  {
+   "name": "난방비",
+   "kind": "생활비·절약",
+   "count": 1,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "[Biz-inside,China] 난방비 절약 , 익일 배송에 배터리 교환까지...독일 일...",
+     "link": "https://www.joongang.co.kr/article/25484292",
+     "t": "2026-12-03T13:48:00+09:00",
+     "by": "joongang.co.kr"
     }
    ]
   },
@@ -586,18 +567,16 @@
    ]
   },
   {
-   "name": "수납",
-   "kind": "정리·수납",
+   "name": "생활용품",
+   "kind": "주방·생활용품",
    "count": 1,
-   "angles": [
-    "방법"
-   ],
+   "angles": [],
    "items": [
     {
-     "title": "[대전다문화] 집안 환경을 새롭게 바꾸는 수납 꿀팁",
-     "link": "https://www.joongdo.co.kr/web/view.php?key=20261130010010459",
-     "t": "2026-12-02T14:22:00+09:00",
-     "by": "joongdo.co.kr"
+     "title": "쿠팡이츠, 모던하우스 입점...생활용품 3000여개 판매",
+     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=242568",
+     "t": "2026-12-02T16:40:00+09:00",
+     "by": "job-post.co.kr"
     }
    ]
   },
@@ -704,16 +683,18 @@
    ]
   },
   {
-   "name": "조명",
-   "kind": "인테리어·가구",
+   "name": "창틀",
+   "kind": "청소·세탁",
    "count": 1,
-   "angles": [],
+   "angles": [
+    "방법"
+   ],
    "items": [
     {
-     "title": "가구부터 조명·오브제까지... 성수에 크리스마스 거실 꾸린 무케렌시아...",
-     "link": "https://www.meconomynews.com/news/articleView.html?idxno=204504",
-     "t": "2026-12-04T02:10:00+09:00",
-     "by": "meconomynews.com"
+     "title": "[위키 꿀팁 ] 헌 '칫솔'에 극세사 천을 묶어 보세요…창틀 때가 딸려 나옵...",
+     "link": "https://www.wikitree.co.kr/articles/1179844",
+     "t": "2026-12-02T19:12:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   }

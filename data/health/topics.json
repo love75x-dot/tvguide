@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:10:41.000149+09:00",
+ "updated": "2026-12-06T08:04:58.382651+09:00",
  "topics": [
   {
    "name": "독감",
@@ -45,13 +45,19 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 27,
+   "count": 28,
    "angles": [
     "에 좋은",
     "먹는 법",
     "효능"
    ],
    "items": [
+    {
+     "title": "“라면보다 혈당 더 빨리 올린다고?”…건강식인 줄 알았던 ‘이 음식’...",
+     "link": "https://www.sedaily.com/article/20123174?ref=naver",
+     "t": "2026-12-06T07:12:00+09:00",
+     "by": "sedaily.com"
+    },
     {
      "title": "혈당 에 좋다는 ‘블랙커피’…잠 설친 아침엔 식사부터 해야 하는 이유",
      "link": "https://www.segye.com/newsView/20261206500900?OutUrl=naver",
@@ -75,12 +81,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629702",
      "t": "2026-12-05T17:14:00+09:00",
      "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "공복에 ‘이 음식’ 먼저 먹는 습관 실천했더니… 혈당 에 체중까지 줄었...",
-     "link": "https://kormedi.com/?p=2919254",
-     "t": "2026-12-05T14:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -166,6 +166,46 @@
    ]
   },
   {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 12,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "운동 끝나면 단백질 40g, 뛸 때는 전해질…유통업계, 이제 헬스장 밖까...",
+     "link": "https://www.segye.com/newsView/20261206501616?OutUrl=naver",
+     "t": "2026-12-06T07:32:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "PROTAC·분자접착제: 병 일으키는 단백질 아예 없앤다?[제약바이오 해독...",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026120411254365473",
+     "t": "2026-12-05T12:04:00+09:00",
+     "by": "newsway.co.kr"
+    },
+    {
+     "title": "60세 이상 당뇨병 환자, 혈액 속 ‘이 단백질’ 높으면⋯치매 위험 4배",
+     "link": "https://kormedi.com/?p=2919230",
+     "t": "2026-12-05T10:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "탄수화물·단백질 많이 먹어도 적게 먹어도 노쇠 빨라진다",
+     "link": "https://www.hankookilbo.com/news/article/A2026120320280003696?did=NA",
+     "t": "2026-12-04T11:30:00+09:00",
+     "by": "hankookilbo.com"
+    },
+    {
+     "title": "이마트, 980원 단백질 음료부터 4980원 건강 도시락까지… 가성비 단백질...",
+     "link": "https://www.viva100.com/article/20261204500377",
+     "t": "2026-12-04T11:14:00+09:00",
+     "by": "viva100.com"
+    }
+   ]
+  },
+  {
    "name": "혈압",
    "kind": "질환·증상",
    "count": 12,
@@ -204,46 +244,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402833.html",
      "t": "2026-12-04T18:21:00+09:00",
      "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 11,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "PROTAC·분자접착제: 병 일으키는 단백질 아예 없앤다?[제약바이오 해독...",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026120411254365473",
-     "t": "2026-12-05T12:04:00+09:00",
-     "by": "newsway.co.kr"
-    },
-    {
-     "title": "60세 이상 당뇨병 환자, 혈액 속 ‘이 단백질’ 높으면⋯치매 위험 4배",
-     "link": "https://kormedi.com/?p=2919230",
-     "t": "2026-12-05T10:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "탄수화물·단백질 많이 먹어도 적게 먹어도 노쇠 빨라진다",
-     "link": "https://www.hankookilbo.com/news/article/A2026120320280003696?did=NA",
-     "t": "2026-12-04T11:30:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "이마트, 980원 단백질 음료부터 4980원 건강 도시락까지… 가성비 단백질...",
-     "link": "https://www.viva100.com/article/20261204500377",
-     "t": "2026-12-04T11:14:00+09:00",
-     "by": "viva100.com"
-    },
-    {
-     "title": "국산 우유 살린다더니…1200억 단백질 음료, 원료는 ‘100% 수입산’",
-     "link": "https://www.mydaily.co.kr/page/view/2026120316514103354",
-     "t": "2026-12-04T10:14:00+09:00",
-     "by": "mydaily.co.kr"
     }
    ]
   },

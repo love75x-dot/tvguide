@@ -1,10 +1,10 @@
 {
- "at": "2026-12-06T07:10:36.977500+09:00",
+ "at": "2026-12-06T08:04:54.848814+09:00",
  "sample": {
   "1": {
    "success": true,
    "tab": "terrestrial-daily",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "market": "전국",
    "ch_group": 1,
    "precision": 1,
@@ -15,26 +15,26 @@
    "data": [
     {
      "rank": 1,
-     "channel": "SBS",
-     "program": "SBS금토드라마(굿파트너2)",
-     "value": 10.5
+     "channel": "KBS2",
+     "program": "KBS2주말드라마(사랑이온다)",
+     "value": 16.2
     },
     {
-     "rank": 1,
-     "channel": "KBS1",
-     "program": "KBS1일일드라마(엄마가미쳤어요)",
-     "value": 10.5
+     "rank": 2,
+     "channel": "SBS",
+     "program": "SBS금토드라마(굿파트너2)",
+     "value": 14.6
     }
    ],
-   "latest_daily": "2026-12-04",
+   "latest_daily": "2026-12-05",
    "latest_weekly": "2026-11-23 ~ 2026-11-29",
-   "latest_daily_raw": "20261204",
+   "latest_daily_raw": "20261205",
    "latest_weekly_raw": "20261123-20261129"
   },
   "2": {
    "success": true,
    "tab": "general-daily",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "market": "전국",
    "ch_group": 2,
    "precision": 3,
@@ -45,26 +45,26 @@
    "data": [
     {
      "rank": 1,
-     "channel": "TV CHOSUN",
-     "program": "트롯데스매치금타는금요일2부",
-     "value": 4.596
+     "channel": "JTBC",
+     "program": "JTBC토일드라마(신의구슬)",
+     "value": 3.081
     },
     {
      "rank": 2,
      "channel": "TV CHOSUN",
-     "program": "트롯데스매치금타는금요일3부",
-     "value": 4.229
+     "program": "강적들",
+     "value": 2.505
     }
    ],
-   "latest_daily": "2026-12-04",
+   "latest_daily": "2026-12-05",
    "latest_weekly": "2026-11-23 ~ 2026-11-29",
-   "latest_daily_raw": "20261204",
+   "latest_daily_raw": "20261205",
    "latest_weekly_raw": "20261123-20261129"
   },
   "3": {
    "success": true,
    "tab": "cable-daily",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "market": "전국",
    "ch_group": 3,
    "precision": 3,
@@ -76,19 +76,19 @@
     {
      "rank": 1,
      "channel": "tvN",
-     "program": "그냥사람친구<본>",
-     "value": 5.145
+     "program": "TVN토일드라마(기프트<본>)",
+     "value": 3.794
     },
     {
      "rank": 2,
      "channel": "tvN",
      "program": "그냥사람친구",
-     "value": 1.411
+     "value": 2.204
     }
    ],
-   "latest_daily": "2026-12-04",
+   "latest_daily": "2026-12-05",
    "latest_weekly": "2026-11-23 ~ 2026-11-29",
-   "latest_daily_raw": "20261204",
+   "latest_daily_raw": "20261205",
    "latest_weekly_raw": "20261123-20261129"
   }
  }

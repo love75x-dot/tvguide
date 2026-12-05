@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T15:10:56.859472+09:00",
+ "updated": "2026-12-05T16:08:34.477098+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 33,
+   "count": 29,
    "angles": [
     "에 좋은",
     "부작용"
@@ -168,7 +168,7 @@
   {
    "name": "염증",
    "kind": "질환·증상",
-   "count": 15,
+   "count": 14,
    "angles": [
     "부작용",
     "먹는 법"
@@ -209,7 +209,7 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 13,
+   "count": 12,
    "angles": [
     "부작용"
    ],
@@ -412,46 +412,6 @@
    ]
   },
   {
-   "name": "폐암",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "타그리소 병용, 폐암 5년 생존율 41%…단독요법 대비 14.1%p↑",
-     "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70808",
-     "t": "2026-12-05T08:38:00+09:00",
-     "by": "medicopharma.co.kr"
-    },
-    {
-     "title": "[메디컬 인사이트 164회] '폐암'의 다양한 원인과 최신 치료법",
-     "link": "https://www.ytn.co.kr/_ln/0103_202612042040021014",
-     "t": "2026-12-04T20:40:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "흡연자 폐암 위험 54.5배인데…담배소송 ‘개별 인과관계’ 입증 논란",
-     "link": "https://www.kukinews.com/article/view/kuk202612040070",
-     "t": "2026-12-04T14:16:00+09:00",
-     "by": "kukinews.com"
-    },
-    {
-     "title": "담배가 폐암 일으킨다는데…담배소송 13년째 쟁점은 ‘인과관계 입증’",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02866726645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-04T13:34:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "장기 흡연자 소세포폐암 위험 54배···그래도 흡연과 폐암의 인과관계...",
-     "link": "https://www.khan.co.kr/article/202612041321001",
-     "t": "2026-12-04T13:21:00+09:00",
-     "by": "khan.co.kr"
-    }
-   ]
-  },
-  {
    "name": "다이어트",
    "kind": "운동·생활",
    "count": 8,
@@ -489,6 +449,46 @@
      "link": "https://www.g-enews.com/view.php?ud=20261204065743510ea13369bfa_1",
      "t": "2026-12-04T07:02:00+09:00",
      "by": "g-enews.com"
+    }
+   ]
+  },
+  {
+   "name": "폐암",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "타그리소 병용, 폐암 5년 생존율 41%…단독요법 대비 14.1%p↑",
+     "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70808",
+     "t": "2026-12-05T08:38:00+09:00",
+     "by": "medicopharma.co.kr"
+    },
+    {
+     "title": "[메디컬 인사이트 164회] '폐암'의 다양한 원인과 최신 치료법",
+     "link": "https://www.ytn.co.kr/_ln/0103_202612042040021014",
+     "t": "2026-12-04T20:40:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "흡연자 폐암 위험 54.5배인데…담배소송 ‘개별 인과관계’ 입증 논란",
+     "link": "https://www.kukinews.com/article/view/kuk202612040070",
+     "t": "2026-12-04T14:16:00+09:00",
+     "by": "kukinews.com"
+    },
+    {
+     "title": "담배가 폐암 일으킨다는데…담배소송 13년째 쟁점은 ‘인과관계 입증’",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02866726645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-04T13:34:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "장기 흡연자 소세포폐암 위험 54배···그래도 흡연과 폐암의 인과관계...",
+     "link": "https://www.khan.co.kr/article/202612041321001",
+     "t": "2026-12-04T13:21:00+09:00",
+     "by": "khan.co.kr"
     }
    ]
   },
@@ -802,34 +802,6 @@
    ]
   },
   {
-   "name": "노로바이러스",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "노로바이러스, 음식 넘어 '사람 간 전파'가 주범",
-     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94047",
-     "t": "2026-12-04T15:44:00+09:00",
-     "by": "thereport.co.kr"
-    },
-    {
-     "title": "포천시보건소, 겨울철 노로바이러스 감염 예방 위한 위생관리 당부",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027176",
-     "t": "2026-12-04T10:30:00+09:00",
-     "by": "m-i.kr"
-    },
-    {
-     "title": "대구시, 겨울철 노로바이러스 감염 예방 위한 식품·개인위생 관리 당부",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2026333",
-     "t": "2026-12-02T16:06:00+09:00",
-     "by": "m-i.kr"
-    }
-   ]
-  },
-  {
    "name": "녹차",
    "kind": "식품·제철",
    "count": 3,
@@ -991,6 +963,28 @@
      "link": "https://www.realfoods.co.kr/article/10957627?ref=naver",
      "t": "2026-12-03T09:46:00+09:00",
      "by": "realfoods.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "노로바이러스",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "노로바이러스, 음식 넘어 '사람 간 전파'가 주범",
+     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94047",
+     "t": "2026-12-04T15:44:00+09:00",
+     "by": "thereport.co.kr"
+    },
+    {
+     "title": "포천시보건소, 겨울철 노로바이러스 감염 예방 위한 위생관리 당부",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027176",
+     "t": "2026-12-04T10:30:00+09:00",
+     "by": "m-i.kr"
     }
    ]
   },

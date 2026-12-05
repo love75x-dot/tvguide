@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:08:35.491495+09:00",
+ "updated": "2026-12-05T19:08:43.793696+09:00",
  "topics": [
   {
    "name": "김장",
@@ -45,12 +45,18 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 24,
+   "count": 25,
    "angles": [
     "주의",
     "절약"
    ],
    "items": [
+    {
+     "title": "온실 난방 기 열교환기 그을음, 열 전달 막아 효율 저하",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=416950",
+     "t": "2026-12-05T18:50:00+09:00",
+     "by": "vegannews.co.kr"
+    },
     {
      "title": "인천경제청, 입주기업과 연탄 1만 1천여 장 난방 취약계층 55가구 지원",
      "link": "https://www.cstimes.com/news/articleView.html?idxno=730770",
@@ -74,12 +80,6 @@
      "link": "http://www.yonhapnewstv.co.kr/news/MYH20261205101738IBs",
      "t": "2026-12-05T10:18:00+09:00",
      "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "난방 에 깬 나비, 겨울엔 서늘한 월동처로",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=416654",
-     "t": "2026-12-05T09:06:00+09:00",
-     "by": "vegannews.co.kr"
     }
    ]
   },

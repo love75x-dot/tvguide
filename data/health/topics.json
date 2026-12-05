@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-05T18:08:35.491495+09:00",
+ "updated": "2026-12-05T19:08:43.793696+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 28,
+   "count": 27,
    "angles": [
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "' 독감 검사 2만8000원 비싸'…온라인서 2000원짜리 '키트' 찾는다",
+     "link": "https://view.asiae.co.kr/article/2026120518560639437",
+     "t": "2026-12-05T19:07:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
     {
      "title": "가족이 A형 독감 에 걸렸을 때…50세 이상 흡연자 감염 위험 3.65배",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629684",
@@ -33,54 +39,6 @@
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730851&ref=A",
      "t": "2026-12-05T06:43:00+09:00",
      "by": "kbs.co.kr"
-    },
-    {
-     "title": "병원선 3만원, 온라인선 2000원… 검사비 부담에 ‘ 독감 키트’ 찾는 부...",
-     "link": "https://biz.chosun.com/topics/topics_social/2026/12/05/QO2SQYLMR5CTJMVDZLUU6QYYZA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-05T06:01:00+09:00",
-     "by": "biz.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "혈당",
-   "kind": "질환·증상",
-   "count": 26,
-   "angles": [
-    "에 좋은",
-    "먹는 법",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "인슐린 쓰는 제2형 당뇨병 환자, 연속 혈당 측정으로 당화혈색소 더 낮아...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629702",
-     "t": "2026-12-05T17:14:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "공복에 ‘이 음식’ 먼저 먹는 습관 실천했더니… 혈당 에 체중까지 줄었...",
-     "link": "https://kormedi.com/?p=2919254",
-     "t": "2026-12-05T14:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“혈당 관리는 치매 예방에도 중요”…중년의 뇌 건강 관리법",
-     "link": "https://kormedi.com/?p=2919247",
-     "t": "2026-12-05T11:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "건강검진 ' 혈당 변화'가 췌장암 신호일 수도",
-     "link": "https://www.sisajournal.com/news/articleView.html?idxno=396264",
-     "t": "2026-12-05T07:05:00+09:00",
-     "by": "sisajournal.com"
-    },
-    {
-     "title": "“커피 당장 끊었다” 건강 검진 결과에 깜짝 놀란 인교진…혈당 관리 위...",
-     "link": "https://www.sedaily.com/article/20123084?ref=naver",
-     "t": "2026-12-04T22:52:00+09:00",
-     "by": "sedaily.com"
     }
    ]
   },
@@ -126,6 +84,48 @@
    ]
   },
   {
+   "name": "혈당",
+   "kind": "질환·증상",
+   "count": 25,
+   "angles": [
+    "에 좋은",
+    "먹는 법",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "인슐린 쓰는 제2형 당뇨병 환자, 연속 혈당 측정으로 당화혈색소 더 낮아...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629702",
+     "t": "2026-12-05T17:14:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "공복에 ‘이 음식’ 먼저 먹는 습관 실천했더니… 혈당 에 체중까지 줄었...",
+     "link": "https://kormedi.com/?p=2919254",
+     "t": "2026-12-05T14:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "“혈당 관리는 치매 예방에도 중요”…중년의 뇌 건강 관리법",
+     "link": "https://kormedi.com/?p=2919247",
+     "t": "2026-12-05T11:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "건강검진 ' 혈당 변화'가 췌장암 신호일 수도",
+     "link": "https://www.sisajournal.com/news/articleView.html?idxno=396264",
+     "t": "2026-12-05T07:05:00+09:00",
+     "by": "sisajournal.com"
+    },
+    {
+     "title": "“커피 당장 끊었다” 건강 검진 결과에 깜짝 놀란 인교진…혈당 관리 위...",
+     "link": "https://www.sedaily.com/article/20123084?ref=naver",
+     "t": "2026-12-04T22:52:00+09:00",
+     "by": "sedaily.com"
+    }
+   ]
+  },
+  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 16,
@@ -162,46 +162,6 @@
      "link": "https://hbnpress.com/news/view/1065577486072469",
      "t": "2026-12-04T10:50:00+09:00",
      "by": "hbnpress.com"
-    }
-   ]
-  },
-  {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 12,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "PROTAC·분자접착제: 병 일으키는 단백질 아예 없앤다?[제약바이오 해독...",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026120411254365473",
-     "t": "2026-12-05T12:04:00+09:00",
-     "by": "newsway.co.kr"
-    },
-    {
-     "title": "60세 이상 당뇨병 환자, 혈액 속 ‘이 단백질’ 높으면⋯치매 위험 4배",
-     "link": "https://kormedi.com/?p=2919230",
-     "t": "2026-12-05T10:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "탄수화물·단백질 많이 먹어도 적게 먹어도 노쇠 빨라진다",
-     "link": "https://www.hankookilbo.com/news/article/A2026120320280003696?did=NA",
-     "t": "2026-12-04T11:30:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "이마트, 980원 단백질 음료부터 4980원 건강 도시락까지… 가성비 단백질...",
-     "link": "https://www.viva100.com/article/20261204500377",
-     "t": "2026-12-04T11:14:00+09:00",
-     "by": "viva100.com"
-    },
-    {
-     "title": "국산 우유 살린다더니…1200억 단백질 음료, 원료는 ‘100% 수입산’",
-     "link": "https://www.mydaily.co.kr/page/view/2026120316514103354",
-     "t": "2026-12-04T10:14:00+09:00",
-     "by": "mydaily.co.kr"
     }
    ]
   },
@@ -288,43 +248,42 @@
    ]
   },
   {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 10,
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 11,
    "angles": [
-    "부작용",
-    "에 좋은"
+    "부작용"
    ],
    "items": [
     {
-     "title": "\"툭하면 붓고 피나는 잇몸\"…고혈압과 관련 있다?",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895546",
-     "t": "2026-12-05T18:01:00+09:00",
-     "by": "newsis.com"
+     "title": "PROTAC·분자접착제: 병 일으키는 단백질 아예 없앤다?[제약바이오 해독...",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026120411254365473",
+     "t": "2026-12-05T12:04:00+09:00",
+     "by": "newsway.co.kr"
     },
     {
-     "title": "양치할 때 피 나는 잇몸, 그냥 넘기면 안되는 뜻밖의 이유…‘고혈압’...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/03/20261203500229?wlog_tag3=naver",
-     "t": "2026-12-04T22:30:00+09:00",
-     "by": "seoul.co.kr"
+     "title": "60세 이상 당뇨병 환자, 혈액 속 ‘이 단백질’ 높으면⋯치매 위험 4배",
+     "link": "https://kormedi.com/?p=2919230",
+     "t": "2026-12-05T10:02:00+09:00",
+     "by": "kormedi.com"
     },
     {
-     "title": "고혈압 기준 미만에서도 혈압 높으면 죽상경화 더 진행",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629543",
-     "t": "2026-12-04T18:04:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "탄수화물·단백질 많이 먹어도 적게 먹어도 노쇠 빨라진다",
+     "link": "https://www.hankookilbo.com/news/article/A2026120320280003696?did=NA",
+     "t": "2026-12-04T11:30:00+09:00",
+     "by": "hankookilbo.com"
     },
     {
-     "title": "고혈압·당뇨병 초기 증상 없는 경우 많아…정기 건강검진으로 관리 해야",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=97536",
-     "t": "2026-12-04T13:08:00+09:00",
-     "by": "eroun.net"
+     "title": "이마트, 980원 단백질 음료부터 4980원 건강 도시락까지… 가성비 단백질...",
+     "link": "https://www.viva100.com/article/20261204500377",
+     "t": "2026-12-04T11:14:00+09:00",
+     "by": "viva100.com"
     },
     {
-     "title": "우리 동네 고혈압·당뇨병 관리센터 언제 생기나",
-     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261922",
-     "t": "2026-12-04T11:40:00+09:00",
-     "by": "womaneconomy.co.kr"
+     "title": "국산 우유 살린다더니…1200억 단백질 음료, 원료는 ‘100% 수입산’",
+     "link": "https://www.mydaily.co.kr/page/view/2026120316514103354",
+     "t": "2026-12-04T10:14:00+09:00",
+     "by": "mydaily.co.kr"
     }
    ]
   },
@@ -447,6 +406,46 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=02866726645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-04T13:34:00+09:00",
      "by": "edaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "\"툭하면 붓고 피나는 잇몸\"…고혈압과 관련 있다?",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895546",
+     "t": "2026-12-05T18:01:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "양치할 때 피 나는 잇몸, 그냥 넘기면 안되는 뜻밖의 이유…‘고혈압’...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/03/20261203500229?wlog_tag3=naver",
+     "t": "2026-12-04T22:30:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "고혈압 기준 미만에서도 혈압 높으면 죽상경화 더 진행",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629543",
+     "t": "2026-12-04T18:04:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "고혈압·당뇨병 초기 증상 없는 경우 많아…정기 건강검진으로 관리 해야",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=97536",
+     "t": "2026-12-04T13:08:00+09:00",
+     "by": "eroun.net"
+    },
+    {
+     "title": "우리 동네 고혈압·당뇨병 관리센터 언제 생기나",
+     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261922",
+     "t": "2026-12-04T11:40:00+09:00",
+     "by": "womaneconomy.co.kr"
     }
    ]
   },

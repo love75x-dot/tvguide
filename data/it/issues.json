@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-05T18:08:35.491495+09:00",
+ "updated": "2026-12-05T19:08:43.793696+09:00",
  "all": [
+  {
+   "name": "유출",
+   "count": 27,
+   "items": [
+    {
+     "title": "오로라, 회원 2600여 명 개인정보 유출…외부 접근이 원인",
+     "link": "https://zdnet.co.kr/view/?no=20261205185723",
+     "t": "2026-12-05T19:05:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "11번가도 개인정보 유출 ...권태섭 신임 대표 취임 전부터 '보안 시험대'",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321612",
+     "t": "2026-12-05T18:38:00+09:00",
+     "by": "wolyo.co.kr"
+    },
+    {
+     "title": "“자녀 이름·생년월일까지 새어나갔다”…웅진씽크빅 또 해킹 유출 사...",
+     "link": "https://www.mk.co.kr/article/12226917",
+     "t": "2026-12-05T18:16:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "11번가서 개인정보 유출…판매자·고객 7485명 피해",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=922538",
+     "t": "2026-12-05T18:10:00+09:00",
+     "by": "kgnews.co.kr"
+    },
+    {
+     "title": "11번가 외부 침입에 개인정보 유출 …7,485명 피해",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261205175911VTn",
+     "t": "2026-12-05T18:00:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    }
+   ]
+  },
   {
    "name": "AGF",
    "count": 27,
@@ -74,8 +110,44 @@
    ]
   },
   {
+   "name": "게임",
+   "count": 26,
+   "items": [
+    {
+     "title": "[AGF 2026] 투신전생기·별품소, 웹툰 넘어 게임으로",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321611",
+     "t": "2026-12-05T18:16:00+09:00",
+     "by": "wolyo.co.kr"
+    },
+    {
+     "title": "서브컬처 축제 AGF 개막…국내 게임 사, 신작 앞세워 팬심 공략",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=730769",
+     "t": "2026-12-05T14:24:00+09:00",
+     "by": "cstimes.com"
+    },
+    {
+     "title": "AGF 2026, 게임 부터 방송까지 서브컬처 팬 위한 축제 눈길",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432553",
+     "t": "2026-12-05T13:04:00+09:00",
+     "by": "daily.hankooki.com"
+    },
+    {
+     "title": "[韓 IT열전]⑥김정주, 게임으로 세상을 바꾸다(상)…넥슨의 시작",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01941766645675568&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-05T12:02:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "\"넥슨은 다람쥐를 뿌려라\"…그 게임의 시작은 아버지 돈 6000만원",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01941766645675568&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-05T12:02:00+09:00",
+     "by": "edaily.co.kr"
+    }
+   ]
+  },
+  {
    "name": "비트코인",
-   "count": 21,
+   "count": 20,
    "items": [
     {
      "title": "비트코인은 폭락했는데…‘AI 암호 공포’에 오히려 웃는 종목 있다?",
@@ -106,78 +178,6 @@
      "link": "http://www.newskr.kr/news/articleView.html?idxno=108590",
      "t": "2026-12-05T12:14:00+09:00",
      "by": "newskr.kr"
-    }
-   ]
-  },
-  {
-   "name": "유출",
-   "count": 25,
-   "items": [
-    {
-     "title": "11번가서 개인정보 유출…판매자·고객 7485명 피해",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=922538",
-     "t": "2026-12-05T18:10:00+09:00",
-     "by": "kgnews.co.kr"
-    },
-    {
-     "title": "11번가 외부 침입에 개인정보 유출 …7,485명 피해",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261205175911VTn",
-     "t": "2026-12-05T18:00:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "웅진씽크빅 해킹 …학부모·자녀 개인정보 유출",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002694",
-     "t": "2026-12-05T17:32:00+09:00",
-     "by": "it.chosun.com"
-    },
-    {
-     "title": "산업은행도 고객 정보 유출 가능성...'근원 대책' 시급",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612051714396879",
-     "t": "2026-12-05T17:14:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "[단독] 11번가, 개인정보 유출 사고…개인정보위·KISA 신고 완료",
-     "link": "https://www.etnews.com/20261205000090",
-     "t": "2026-12-05T17:09:00+09:00",
-     "by": "etnews.com"
-    }
-   ]
-  },
-  {
-   "name": "게임",
-   "count": 25,
-   "items": [
-    {
-     "title": "서브컬처 축제 AGF 개막…국내 게임 사, 신작 앞세워 팬심 공략",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=730769",
-     "t": "2026-12-05T14:24:00+09:00",
-     "by": "cstimes.com"
-    },
-    {
-     "title": "AGF 2026, 게임 부터 방송까지 서브컬처 팬 위한 축제 눈길",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432553",
-     "t": "2026-12-05T13:04:00+09:00",
-     "by": "daily.hankooki.com"
-    },
-    {
-     "title": "[韓 IT열전]⑥김정주, 게임으로 세상을 바꾸다(상)…넥슨의 시작",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01941766645675568&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-05T12:02:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "\"넥슨은 다람쥐를 뿌려라\"…그 게임의 시작은 아버지 돈 6000만원",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01941766645675568&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-05T12:02:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "아버지에 6000만원 빌려 창업…게임 역사를 바꾼 26세 청년[韓 IT열전]",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01941766645675568&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-05T12:02:00+09:00",
-     "by": "edaily.co.kr"
     }
    ]
   },

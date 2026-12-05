@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:08:36.177549+09:00",
+ "updated": "2026-12-06T04:10:54.365306+09:00",
  "topics": [
   {
    "name": "독감",
@@ -450,6 +450,47 @@
    ]
   },
   {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 8,
+   "angles": [
+    "에 좋은",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "“다이어트 망칠까봐 안 먹는다” 한고은이 가장 참기 힘들다는 ‘김치...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401378.html",
+     "t": "2026-12-06T04:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "채령, 군살 없는 허리라인…' 다이어트 식단·운동'으로 꾸준한 관리",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895383",
+     "t": "2026-12-06T00:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "독하게 다이어트? AI 시대, 똑똑해진 다이어트 앱",
+     "link": "https://www.khan.co.kr/article/202612050600001",
+     "t": "2026-12-05T06:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "노타, 아마존 AI모델 '에르고' 다이어트 ...B200 GPU 절반으로 줄여",
+     "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/04/2026120480168.html",
+     "t": "2026-12-04T15:52:00+09:00",
+     "by": "dizzotv.com"
+    },
+    {
+     "title": "정지소, 확 달라진 분위기로 시선 집중…성형설vs 다이어트 '갑론을박'",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796358212532055006",
+     "t": "2026-12-04T14:16:00+09:00",
+     "by": "celuvmedia.com"
+    }
+   ]
+  },
+  {
    "name": "코로나",
    "kind": "질환·증상",
    "count": 8,
@@ -487,47 +528,6 @@
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730851&ref=A",
      "t": "2026-12-05T06:43:00+09:00",
      "by": "kbs.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 7,
-   "angles": [
-    "에 좋은",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "채령, 군살 없는 허리라인…' 다이어트 식단·운동'으로 꾸준한 관리",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895383",
-     "t": "2026-12-06T00:00:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "독하게 다이어트? AI 시대, 똑똑해진 다이어트 앱",
-     "link": "https://www.khan.co.kr/article/202612050600001",
-     "t": "2026-12-05T06:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "노타, 아마존 AI모델 '에르고' 다이어트 ...B200 GPU 절반으로 줄여",
-     "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/04/2026120480168.html",
-     "t": "2026-12-04T15:52:00+09:00",
-     "by": "dizzotv.com"
-    },
-    {
-     "title": "정지소, 확 달라진 분위기로 시선 집중…성형설vs 다이어트 '갑론을박'",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796358212532055006",
-     "t": "2026-12-04T14:16:00+09:00",
-     "by": "celuvmedia.com"
-    },
-    {
-     "title": "“다이어트에 좋은데” 녹차에 많은 ‘이 성분’⋯잘못 먹으면 간 망가...",
-     "link": "https://kormedi.com/?p=2918048",
-     "t": "2026-12-04T12:06:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -691,6 +691,34 @@
      "link": "https://www.huffingtonpost.kr/article/262635",
      "t": "2026-12-03T15:40:00+09:00",
      "by": "huffingtonpost.kr"
+    }
+   ]
+  },
+  {
+   "name": "김치",
+   "kind": "식품·제철",
+   "count": 3,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "“다이어트 망칠까봐 안 먹는다” 한고은이 가장 참기 힘들다는 ‘김치...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401378.html",
+     "t": "2026-12-06T04:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "알고보면 놀라운 김치의 효능 3가지 / 건강과 지혜 담긴 발효과학의 결...",
+     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37155",
+     "t": "2026-12-04T10:46:00+09:00",
+     "by": "topclass.chosun.com"
+    },
+    {
+     "title": "[리얼푸드] 항암부터 면역 기능까지…이왕이면 ‘이 김치’",
+     "link": "https://www.realfoods.co.kr/article/10957627?ref=naver",
+     "t": "2026-12-03T09:46:00+09:00",
+     "by": "realfoods.co.kr"
     }
    ]
   },
@@ -887,28 +915,6 @@
      "link": "https://kormedi.com/?p=2918418",
      "t": "2026-12-04T10:06:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "김치",
-   "kind": "식품·제철",
-   "count": 2,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "알고보면 놀라운 김치의 효능 3가지 / 건강과 지혜 담긴 발효과학의 결...",
-     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37155",
-     "t": "2026-12-04T10:46:00+09:00",
-     "by": "topclass.chosun.com"
-    },
-    {
-     "title": "[리얼푸드] 항암부터 면역 기능까지…이왕이면 ‘이 김치’",
-     "link": "https://www.realfoods.co.kr/article/10957627?ref=naver",
-     "t": "2026-12-03T09:46:00+09:00",
-     "by": "realfoods.co.kr"
     }
    ]
   },

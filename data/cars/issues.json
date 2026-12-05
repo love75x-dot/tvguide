@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-05T19:08:43.793696+09:00",
+ "updated": "2026-12-05T20:10:50.241354+09:00",
  "car": [
   {
    "name": "수출",
-   "count": 43,
+   "count": 41,
    "items": [
     {
      "title": "현대무벡스, 美 수출 85배 뛰었다…'7000만불 수출의 탑' 수상",
@@ -74,8 +74,44 @@
    ]
   },
   {
-   "name": "현대차",
+   "name": "전기차",
    "count": 32,
+   "items": [
+    {
+     "title": "익산서 주차된 전기차 화재 , 배터리 열폭주 추정",
+     "link": "http://www.domin.co.kr/news/articleView.html?idxno=1577969",
+     "t": "2026-12-05T19:42:00+09:00",
+     "by": "domin.co.kr"
+    },
+    {
+     "title": "전기차 충전업계, 대기업·대형 자본으로 재편 가속…초고속 인프라 등...",
+     "link": "https://www.etnews.com/20261205000100",
+     "t": "2026-12-05T17:10:00+09:00",
+     "by": "etnews.com"
+    },
+    {
+     "title": "익산 주택가서 전기차 화재 …'배터리 열폭주' 추정",
+     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5234749",
+     "t": "2026-12-05T15:56:00+09:00",
+     "by": "mbn.mk.co.kr"
+    },
+    {
+     "title": "전북 익산 주택가 전기차 화재 …10시간여 만에 완진",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879068&plink=ORI&cooper=NAVER",
+     "t": "2026-12-05T15:33:00+09:00",
+     "by": "sbs.co.kr"
+    },
+    {
+     "title": "전기차 넘어 전력망으로⋯정부 ESS 예산 8095억원, K배터리 새 수요 기반",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602767",
+     "t": "2026-12-05T15:30:00+09:00",
+     "by": "autodaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "현대차",
+   "count": 31,
    "items": [
     {
      "title": "미국선 현대차가 무인택시 굴리는데 한국은 아직 운전자 보조…‘제2의...",
@@ -110,45 +146,51 @@
    ]
   },
   {
-   "name": "전기차",
-   "count": 31,
+   "name": "트럼프",
+   "count": 24,
    "items": [
     {
-     "title": "전기차 충전업계, 대기업·대형 자본으로 재편 가속…초고속 인프라 등...",
-     "link": "https://www.etnews.com/20261205000100",
-     "t": "2026-12-05T17:10:00+09:00",
-     "by": "etnews.com"
+     "title": "트럼프, 美 공장 안 지으면 '300% 관세 ' 경고…한국도 거론",
+     "link": "https://www.newspim.com/news/view/20261205000116",
+     "t": "2026-12-05T19:17:00+09:00",
+     "by": "newspim.com"
     },
     {
-     "title": "익산 주택가서 전기차 화재 …'배터리 열폭주' 추정",
-     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5234749",
+     "title": "\"한국이 관세로 미국 착취\"…트럼프 또 '거짓' 핑계 300% 관세 협박",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123504",
+     "t": "2026-12-05T17:24:00+09:00",
+     "by": "4th.kr"
+    },
+    {
+     "title": "트럼프 “美 공장 안 지으면 최대 300% 관세 ”…한국 車 산업도 거론",
+     "link": "https://www.ddaily.co.kr/page/view/2026120515551383986",
      "t": "2026-12-05T15:56:00+09:00",
-     "by": "mbn.mk.co.kr"
+     "by": "ddaily.co.kr"
     },
     {
-     "title": "전북 익산 주택가 전기차 화재 …10시간여 만에 완진",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879068&plink=ORI&cooper=NAVER",
-     "t": "2026-12-05T15:33:00+09:00",
-     "by": "sbs.co.kr"
+     "title": "트럼프 또 한국 콕 집었다…\"美에 공장 안 지으면 관세 300%\"",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60462",
+     "t": "2026-12-05T15:28:00+09:00",
+     "by": "weekly.chosun.com"
     },
     {
-     "title": "전기차 넘어 전력망으로⋯정부 ESS 예산 8095억원, K배터리 새 수요 기반",
-     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602767",
-     "t": "2026-12-05T15:30:00+09:00",
-     "by": "autodaily.co.kr"
-    },
-    {
-     "title": "연천소방서, 전기차 폐배터리 취급시설 화재 예방 현장 안전지도 실시",
-     "link": "https://www.kyeonggi.com/article/20261205580099",
-     "t": "2026-12-05T15:25:00+09:00",
-     "by": "kyeonggi.com"
+     "title": "트럼프, 한국·중국·일본에 초고율 관세 압박…미국 공장 없으면 최대...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850099",
+     "t": "2026-12-05T15:14:00+09:00",
+     "by": "jemin.com"
     }
    ]
   },
   {
-   "name": "대우건설",
-   "count": 21,
+   "name": "로봇",
+   "count": 24,
    "items": [
+    {
+     "title": "폭설·결빙에도 눈치우는 AI 제설 로봇 개발되나",
+     "link": "https://biz.heraldcorp.com/article/10960145?ref=naver",
+     "t": "2026-12-05T19:28:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
     {
      "title": "대우건설, AI·로봇 활용해 건설 현장 혁신 확대",
      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122946",
@@ -156,64 +198,22 @@
      "by": "bbsi.co.kr"
     },
     {
-     "title": "대우건설, '2026 스마트건설·안전·AI EXPO' 참가…건설산업 디지털 전...",
-     "link": "http://www.sisacast.kr/news/articleView.html?idxno=102799",
-     "t": "2026-12-05T07:56:00+09:00",
-     "by": "sisacast.kr"
+     "title": "대구가톨릭대, 칠곡군과 농기계 AX 전환 추진…57억원 규모 AI 로봇 개발",
+     "link": "https://biz.heraldcorp.com/article/10959923?ref=naver",
+     "t": "2026-12-05T09:03:00+09:00",
+     "by": "biz.heraldcorp.com"
     },
     {
-     "title": "대우건설, '2026 스마트건설안전 AI EXPO' 참가…협력사와 혁신기술 6종...",
-     "link": "https://www.livesnews.com/news/article.html?no=66709",
-     "t": "2026-12-05T06:26:00+09:00",
-     "by": "livesnews.com"
+     "title": "KB금융, 혁신 스타트업 11곳 추가 발굴 … AI·로봇·디지털금융 협력 확...",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93217",
+     "t": "2026-12-04T21:28:00+09:00",
+     "by": "worktoday.co.kr"
     },
     {
      "title": "대우건설, 자율주행 측량 로봇·AI 도면 분석 기술 공개",
      "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55561",
      "t": "2026-12-04T19:54:00+09:00",
      "by": "koreareport.co.kr"
-    },
-    {
-     "title": "[건설소식] 롯데건설·호반건설·대우건설·IPARK현대산업개발·현대건설",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944793",
-     "t": "2026-12-04T18:20:00+09:00",
-     "by": "sports.hankooki.com"
-    }
-   ]
-  },
-  {
-   "name": "무인 로보택시",
-   "count": 13,
-   "items": [
-    {
-     "title": "[기업] 현대차 모셔널, 미국서 완전 무인 로보택시 상용화",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612050703482898",
-     "t": "2026-12-05T07:03:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "모셔널, 美 라스베이거스서 완전 무인 로보택시 상용 서비스 개시",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002685",
-     "t": "2026-12-05T00:14:00+09:00",
-     "by": "it.chosun.com"
-    },
-    {
-     "title": "현대차 미국서 '완전 무인 로보택시' 상용화…미·중 본격 추격",
-     "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5234685",
-     "t": "2026-12-04T19:47:00+09:00",
-     "by": "mbn.co.kr"
-    },
-    {
-     "title": "[오토 뉴스브리핑]모셔널, 美 라스베이거스서 완전 무인 로보택시 상용...",
-     "link": "https://www.asiatime.co.kr/article/20261204500379",
-     "t": "2026-12-04T19:04:00+09:00",
-     "by": "asiatime.co.kr"
-    },
-    {
-     "title": "현대차그룹 모셔널, 美 라스베이거스서 무인 로보택시 상용화",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612041737276310062",
-     "t": "2026-12-04T17:40:00+09:00",
-     "by": "dnews.co.kr"
     }
    ]
   }

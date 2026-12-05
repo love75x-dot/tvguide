@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:08:43.793696+09:00",
+ "updated": "2026-12-05T20:10:50.241354+09:00",
  "topics": [
   {
    "name": "독감",
@@ -12,6 +12,12 @@
    "items": [
     {
      "title": "' 독감 검사 2만8000원 비싸'…온라인서 2000원짜리 '키트' 찾는다",
+     "link": "https://view.asiae.co.kr/article/2026120518560639437",
+     "t": "2026-12-05T19:07:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "\"병원 가면 10만원, 온라인선 2000원\"… 독감 키트 '셀프 검사' 폭증",
      "link": "https://view.asiae.co.kr/article/2026120518560639437",
      "t": "2026-12-05T19:07:00+09:00",
      "by": "view.asiae.co.kr"
@@ -33,12 +39,6 @@
      "link": "https://www.yna.co.kr/view/AKR20261204104600530?input=1195m",
      "t": "2026-12-05T07:01:00+09:00",
      "by": "yna.co.kr"
-    },
-    {
-     "title": "“코로나 때만큼 아파요”…독감 환자 6주 연속 증가",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730851&ref=A",
-     "t": "2026-12-05T06:43:00+09:00",
-     "by": "kbs.co.kr"
     }
    ]
   },
@@ -86,7 +86,7 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 25,
+   "count": 24,
    "angles": [
     "에 좋은",
     "먹는 법",
@@ -162,46 +162,6 @@
      "link": "https://hbnpress.com/news/view/1065577486072469",
      "t": "2026-12-04T10:50:00+09:00",
      "by": "hbnpress.com"
-    }
-   ]
-  },
-  {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 12,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "“몸속 염증 폭발한다”… 의사가 경고한 ‘뱃살의 위험성’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401884.html",
-     "t": "2026-12-05T03:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "뇌경색 후에도 염증 지속된다면…뇌졸중 재발 위험 2.46배",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=102655",
-     "t": "2026-12-04T21:00:00+09:00",
-     "by": "k-health.com"
-    },
-    {
-     "title": "“만성 염증 생길라”… 44세 간미연이 줄인 음식 두 가지",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402511.html",
-     "t": "2026-12-04T19:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "반복되는 손습진, 면역과 염증 관리가 우선일까?",
-     "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319388",
-     "t": "2026-12-04T16:14:00+09:00",
-     "by": "mediaus.co.kr"
-    },
-    {
-     "title": "뇌경색 치료 후에도 염증 지속되면 재발 위험 2.46배",
-     "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99340",
-     "t": "2026-12-04T08:54:00+09:00",
-     "by": "kmedinfo.co.kr"
     }
    ]
   },
@@ -284,6 +244,46 @@
      "link": "https://www.mydaily.co.kr/page/view/2026120316514103354",
      "t": "2026-12-04T10:14:00+09:00",
      "by": "mydaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 11,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "“몸속 염증 폭발한다”… 의사가 경고한 ‘뱃살의 위험성’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401884.html",
+     "t": "2026-12-05T03:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "뇌경색 후에도 염증 지속된다면…뇌졸중 재발 위험 2.46배",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=102655",
+     "t": "2026-12-04T21:00:00+09:00",
+     "by": "k-health.com"
+    },
+    {
+     "title": "“만성 염증 생길라”… 44세 간미연이 줄인 음식 두 가지",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402511.html",
+     "t": "2026-12-04T19:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "반복되는 손습진, 면역과 염증 관리가 우선일까?",
+     "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319388",
+     "t": "2026-12-04T16:14:00+09:00",
+     "by": "mediaus.co.kr"
+    },
+    {
+     "title": "뇌경색 치료 후에도 염증 지속되면 재발 위험 2.46배",
+     "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99340",
+     "t": "2026-12-04T08:54:00+09:00",
+     "by": "kmedinfo.co.kr"
     }
    ]
   },
@@ -491,6 +491,46 @@
    ]
   },
   {
+   "name": "골다공증",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "분당서울대병원 공동연구팀, 흉부 X선으로 골다공증 골절 위험 예측하는...",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215684",
+     "t": "2026-12-05T19:12:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "흉부 엑스레이 한 장으로 골다공증 골절 위험 예측",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402433.html",
+     "t": "2026-12-04T16:26:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "흉부 X선 한 장으로 10년 뒤 골다공증 골절 위험까지 잡는다",
+     "link": "https://www.news1.kr/bio/general/6376183",
+     "t": "2026-12-04T10:52:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "골다공증 주사, 약제 선택만큼 치료 순서도 중요",
+     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/01/2026120180110.html",
+     "t": "2026-12-04T09:00:00+09:00",
+     "by": "digitalchosun.dizzo.com"
+    },
+    {
+     "title": "흉부 X선 한 장으로 10년 내 골다공증 골절 위험 예측",
+     "link": "https://www.naeil.com/news/read/611133?ref=naver",
+     "t": "2026-12-04T09:00:00+09:00",
+     "by": "naeil.com"
+    }
+   ]
+  },
+  {
    "name": "다이어트",
    "kind": "운동·생활",
    "count": 6,
@@ -610,46 +650,6 @@
      "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34191",
      "t": "2026-12-03T09:30:00+09:00",
      "by": "jhealthmedia.joins.com"
-    }
-   ]
-  },
-  {
-   "name": "골다공증",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "흉부 엑스레이 한 장으로 골다공증 골절 위험 예측",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402433.html",
-     "t": "2026-12-04T16:26:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "흉부 X선 한 장으로 10년 뒤 골다공증 골절 위험까지 잡는다",
-     "link": "https://www.news1.kr/bio/general/6376183",
-     "t": "2026-12-04T10:52:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "골다공증 주사, 약제 선택만큼 치료 순서도 중요",
-     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/01/2026120180110.html",
-     "t": "2026-12-04T09:00:00+09:00",
-     "by": "digitalchosun.dizzo.com"
-    },
-    {
-     "title": "흉부 X선 한 장으로 10년 내 골다공증 골절 위험 예측",
-     "link": "https://www.naeil.com/news/read/611133?ref=naver",
-     "t": "2026-12-04T09:00:00+09:00",
-     "by": "naeil.com"
-    },
-    {
-     "title": "고대의대 고관절 연구 팀, 골다공증 치료 연구 로 학술대회 2관왕 수상",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215569",
-     "t": "2026-12-04T01:04:00+09:00",
-     "by": "thefirstmedia.net"
     }
    ]
   },
@@ -983,6 +983,29 @@
    ]
   },
   {
+   "name": "오메가3",
+   "kind": "영양제",
+   "count": 2,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "오메가3 많이 먹으면 부정맥 위험?…의사가 꼽은 반드시 끊어야 할 신호",
+     "link": "https://www.newsis.com/view/NISX20261205_0003896974",
+     "t": "2026-12-05T19:28:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "건강 나눔, '콜레스티지 오메가3&6 더 레드' 출시",
+     "link": "https://www.mt.co.kr/industry/2026/12/04/2026120416255867082",
+     "t": "2026-12-04T19:29:00+09:00",
+     "by": "mt.co.kr"
+    }
+   ]
+  },
+  {
    "name": "지방간",
    "kind": "질환·증상",
    "count": 2,
@@ -1001,29 +1024,6 @@
      "link": "https://www.k-health.com/news/articleView.html?idxno=102608",
      "t": "2026-12-03T11:54:00+09:00",
      "by": "k-health.com"
-    }
-   ]
-  },
-  {
-   "name": "폐렴",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "부모님 폐렴 예방 주사, 숫자 큰 백신이 무조건 좋을까[약통팔달]",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01764646645675568&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-05T09:00:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "[헬스&라이프] “부모에겐 감기 , 아이에겐 폐렴”…겨울철 RSV 감염 주의...",
-     "link": "https://www.ddaily.co.kr/page/view/2026120312082075462",
-     "t": "2026-12-05T08:00:00+09:00",
-     "by": "ddaily.co.kr"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:10:41.071400+09:00",
+ "updated": "2026-12-06T01:08:35.399332+09:00",
  "all": [
   {
    "name": "경기남부광역철도",
@@ -40,8 +40,14 @@
   },
   {
    "name": "철도",
-   "count": 39,
+   "count": 40,
    "items": [
+    {
+     "title": "창원특례시, 5조원대 철도 사업 3건 국가 철도 망 계획안 반영",
+     "link": "https://www.newstnt.com/news/articleView.html?idxno=732360",
+     "t": "2026-12-06T01:02:00+09:00",
+     "by": "newstnt.com"
+    },
     {
      "title": "박정하 의원, GTX-D 원주 노선·원주~춘천 철, '국가 철도 망 반영'…핵심...",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773417",
@@ -65,12 +71,6 @@
      "link": "http://www.paxetv.com/news/articleView.html?idxno=288721",
      "t": "2026-12-05T22:42:00+09:00",
      "by": "paxetv.com"
-    },
-    {
-     "title": "춘천원주선·동해신항선·GTX 등 강원 철도 사상 최다 확충",
-     "link": "https://biz.heraldcorp.com/article/10960188?ref=naver",
-     "t": "2026-12-05T22:21:00+09:00",
-     "by": "biz.heraldcorp.com"
     }
    ]
   },
@@ -147,45 +147,15 @@
    ]
   },
   {
-   "name": "비트코인",
-   "count": 15,
-   "items": [
-    {
-     "title": "[서학개미 레이더] 비트코인(BTC) 주간 약 20% 급락…엔비디아(NVDA) 7.8% ...",
-     "link": "http://coinreaders.com/276293",
-     "t": "2026-12-05T23:10:00+09:00",
-     "by": "coinreaders.com"
-    },
-    {
-     "title": "트럼프 미디어, 블록체인닷컴 마진콜에 2,500만 달러 송금…비트코인은...",
-     "link": "https://www.wikitree.co.kr/articles/1180675",
-     "t": "2026-12-05T21:12:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[코인 이슈 예측] 비트코인(BTC) ‘양자 방어막’ 20%…하루 새 12%p 뛰었...",
-     "link": "http://coinreaders.com/276234",
-     "t": "2026-12-05T19:10:00+09:00",
-     "by": "coinreaders.com"
-    },
-    {
-     "title": "AI·양자컴 보안 위협에 ‘비트코인’ 흔들…美 금리인상까지 겹악재",
-     "link": "https://www.sedaily.com/article/20123138?ref=naver",
-     "t": "2026-12-05T16:08:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "[서학개미 레이더] 코스피 5% 급락 여진…비트코인 4만 4,000달러대로",
-     "link": "http://coinreaders.com/276198",
-     "t": "2026-12-05T15:10:00+09:00",
-     "by": "coinreaders.com"
-    }
-   ]
-  },
-  {
    "name": "급락",
-   "count": 17,
+   "count": 18,
    "items": [
+    {
+     "title": "코스피 주간 6.6% 상승 뒤 금요일 5% 급락…뉴욕증시 주간 보합",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633838",
+     "t": "2026-12-06T00:46:00+09:00",
+     "by": "cbci.co.kr"
+    },
     {
      "title": "엔비디아·오픈AI 발 'AI 쇼크'에 뉴욕증시 하락… 나스닥 2.4% 급락",
      "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436346",
@@ -209,12 +179,6 @@
      "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065596173894940",
      "t": "2026-12-05T16:00:00+09:00",
      "by": "megaeconomy.co.kr"
-    },
-    {
-     "title": "\"설탕값 9.7% 급락\"…세계 식량가격, 두 달 연속 내림세",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612050028&t=NN",
-     "t": "2026-12-05T15:50:00+09:00",
-     "by": "wowtv.co.kr"
     }
    ]
   },
@@ -251,6 +215,42 @@
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=209989",
      "t": "2026-12-05T17:54:00+09:00",
      "by": "dailysecu.com"
+    }
+   ]
+  },
+  {
+   "name": "비트코인",
+   "count": 13,
+   "items": [
+    {
+     "title": "[서학개미 레이더] 비트코인(BTC) 주간 약 20% 급락…엔비디아(NVDA) 7.8% ...",
+     "link": "http://coinreaders.com/276293",
+     "t": "2026-12-05T23:10:00+09:00",
+     "by": "coinreaders.com"
+    },
+    {
+     "title": "트럼프 미디어, 블록체인닷컴 마진콜에 2,500만 달러 송금…비트코인은...",
+     "link": "https://www.wikitree.co.kr/articles/1180675",
+     "t": "2026-12-05T21:12:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[코인 이슈 예측] 비트코인(BTC) ‘양자 방어막’ 20%…하루 새 12%p 뛰었...",
+     "link": "http://coinreaders.com/276234",
+     "t": "2026-12-05T19:10:00+09:00",
+     "by": "coinreaders.com"
+    },
+    {
+     "title": "AI·양자컴 보안 위협에 ‘비트코인’ 흔들…美 금리인상까지 겹악재",
+     "link": "https://www.sedaily.com/article/20123138?ref=naver",
+     "t": "2026-12-05T16:08:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "[서학개미 레이더] 코스피 5% 급락 여진…비트코인 4만 4,000달러대로",
+     "link": "http://coinreaders.com/276198",
+     "t": "2026-12-05T15:10:00+09:00",
+     "by": "coinreaders.com"
     }
    ]
   }

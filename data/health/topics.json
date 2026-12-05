@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:10:50.770685+09:00",
+ "updated": "2026-12-05T14:08:34.903736+09:00",
  "topics": [
   {
    "name": "독감",
@@ -45,13 +45,19 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 26,
+   "count": 27,
    "angles": [
     "에 좋은",
     "먹는 법",
     "효능"
    ],
    "items": [
+    {
+     "title": "공복에 ‘이 음식’ 먼저 먹는 습관 실천했더니… 혈당 에 체중까지 줄었...",
+     "link": "https://kormedi.com/?p=2919254",
+     "t": "2026-12-05T14:02:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "“혈당 관리는 치매 예방에도 중요”…중년의 뇌 건강 관리법",
      "link": "https://kormedi.com/?p=2919247",
@@ -75,12 +81,6 @@
      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/01/2026120150092.html",
      "t": "2026-12-04T21:34:00+09:00",
      "by": "biz.newdaily.co.kr"
-    },
-    {
-     "title": "밥에 곁들여 먹으면 특히 도움 된다… 혈당 딱 잡아주는 '이 채소'",
-     "link": "https://www.wikitree.co.kr/articles/1180391",
-     "t": "2026-12-04T17:30:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -209,7 +209,7 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 14,
+   "count": 13,
    "angles": [
     "부작용"
    ],
@@ -495,7 +495,7 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 8,
+   "count": 7,
    "angles": [
     "부작용",
     "에 좋은"
@@ -530,44 +530,6 @@
      "link": "https://www.huffingtonpost.kr/article/262635",
      "t": "2026-12-03T15:40:00+09:00",
      "by": "huffingtonpost.kr"
-    }
-   ]
-  },
-  {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 7,
-   "angles": [],
-   "items": [
-    {
-     "title": "채정안, “유산균·사과 함께 먹는다”는데… 공복? 식후? 유산균 제대...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401422.html",
-     "t": "2026-12-04T13:10:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "60℃서 두 달 넘게 살아남은 질 유산균…냉장 운송 부담 줄일 가능성",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629141",
-     "t": "2026-12-03T12:48:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "메디톡스, 체지방 감소 유산균 '락티플랜' 체험딜 진행",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215449",
-     "t": "2026-12-02T23:50:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "'체지방 감소·제지방량 증가 유산균' 메디톡스, 12월14일까지 '락티플랜...",
-     "link": "https://www.catchnews.kr/news/articleView.html?idxno=131254",
-     "t": "2026-12-02T18:06:00+09:00",
-     "by": "catchnews.kr"
-    },
-    {
-     "title": "메디톡스, 유산균 ‘락티플랜’ 체험 행사 실시",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612021725183047f4ab64559d_12",
-     "t": "2026-12-02T17:26:00+09:00",
-     "by": "lawissue.co.kr"
     }
    ]
   },
@@ -608,6 +570,44 @@
      "link": "https://www.khan.co.kr/article/202612021443001",
      "t": "2026-12-02T14:43:00+09:00",
      "by": "khan.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 6,
+   "angles": [],
+   "items": [
+    {
+     "title": "채정안, “유산균·사과 함께 먹는다”는데… 공복? 식후? 유산균 제대...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401422.html",
+     "t": "2026-12-04T13:10:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "60℃서 두 달 넘게 살아남은 질 유산균…냉장 운송 부담 줄일 가능성",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629141",
+     "t": "2026-12-03T12:48:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "메디톡스, 체지방 감소 유산균 '락티플랜' 체험딜 진행",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215449",
+     "t": "2026-12-02T23:50:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "'체지방 감소·제지방량 증가 유산균' 메디톡스, 12월14일까지 '락티플랜...",
+     "link": "https://www.catchnews.kr/news/articleView.html?idxno=131254",
+     "t": "2026-12-02T18:06:00+09:00",
+     "by": "catchnews.kr"
+    },
+    {
+     "title": "메디톡스, 유산균 ‘락티플랜’ 체험 행사 실시",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612021725183047f4ab64559d_12",
+     "t": "2026-12-02T17:26:00+09:00",
+     "by": "lawissue.co.kr"
     }
    ]
   },
@@ -735,47 +735,6 @@
    ]
   },
   {
-   "name": "노로바이러스",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "노로바이러스, 음식 넘어 '사람 간 전파'가 주범",
-     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94047",
-     "t": "2026-12-04T15:44:00+09:00",
-     "by": "thereport.co.kr"
-    },
-    {
-     "title": "포천시보건소, 겨울철 노로바이러스 감염 예방 위한 위생관리 당부",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027176",
-     "t": "2026-12-04T10:30:00+09:00",
-     "by": "m-i.kr"
-    },
-    {
-     "title": "대구시, 겨울철 노로바이러스 감염 예방 위한 식품·개인위생 관리 당부",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2026333",
-     "t": "2026-12-02T16:06:00+09:00",
-     "by": "m-i.kr"
-    },
-    {
-     "title": "대구시, 겨울철 노로바이러스 감염증 주의 당부… 손 씻기·음식 익혀 먹...",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122498",
-     "t": "2026-12-02T14:46:00+09:00",
-     "by": "bbsi.co.kr"
-    },
-    {
-     "title": "대구 북구, 겨울철 노로바이러스 예방수칙 준수 당부",
-     "link": "https://www.kbsm.net/news/view.php?idx=544292",
-     "t": "2026-12-02T14:02:00+09:00",
-     "by": "kbsm.net"
-    }
-   ]
-  },
-  {
    "name": "감기",
    "kind": "질환·증상",
    "count": 4,
@@ -806,6 +765,41 @@
      "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34191",
      "t": "2026-12-03T09:30:00+09:00",
      "by": "jhealthmedia.joins.com"
+    }
+   ]
+  },
+  {
+   "name": "노로바이러스",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "노로바이러스, 음식 넘어 '사람 간 전파'가 주범",
+     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94047",
+     "t": "2026-12-04T15:44:00+09:00",
+     "by": "thereport.co.kr"
+    },
+    {
+     "title": "포천시보건소, 겨울철 노로바이러스 감염 예방 위한 위생관리 당부",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027176",
+     "t": "2026-12-04T10:30:00+09:00",
+     "by": "m-i.kr"
+    },
+    {
+     "title": "대구시, 겨울철 노로바이러스 감염 예방 위한 식품·개인위생 관리 당부",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2026333",
+     "t": "2026-12-02T16:06:00+09:00",
+     "by": "m-i.kr"
+    },
+    {
+     "title": "대구시, 겨울철 노로바이러스 감염증 주의 당부… 손 씻기·음식 익혀 먹...",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122498",
+     "t": "2026-12-02T14:46:00+09:00",
+     "by": "bbsi.co.kr"
     }
    ]
   },
@@ -985,35 +979,6 @@
    ]
   },
   {
-   "name": "위암",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "앱클론 ‘AC101’, 中 넘어 글로벌 허가 도전…위암 2상 성과 3상서 재현...",
-     "link": "https://www.kukinews.com/article/view/kuk202612030092",
-     "t": "2026-12-03T11:52:00+09:00",
-     "by": "kukinews.com"
-    },
-    {
-     "title": "당뇨병 있으면서 저체중 심하면··· 식도암·위암·대장암 사망 위험 ...",
-     "link": "https://www.khan.co.kr/article/202612021443001",
-     "t": "2026-12-02T14:43:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "매일 먹는 '이 음식'이 문제?... 위암 위험 높이는 식탁 속 음식 5가지",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70738",
-     "t": "2026-12-02T14:00:00+09:00",
-     "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
    "name": "폐렴",
    "kind": "질환·증상",
    "count": 3,
@@ -1083,6 +1048,28 @@
      "link": "https://kormedi.com/?p=2917035",
      "t": "2026-12-04T07:01:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "위암",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "앱클론 ‘AC101’, 中 넘어 글로벌 허가 도전…위암 2상 성과 3상서 재현...",
+     "link": "https://www.kukinews.com/article/view/kuk202612030092",
+     "t": "2026-12-03T11:52:00+09:00",
+     "by": "kukinews.com"
+    },
+    {
+     "title": "당뇨병 있으면서 저체중 심하면··· 식도암·위암·대장암 사망 위험 ...",
+     "link": "https://www.khan.co.kr/article/202612021443001",
+     "t": "2026-12-02T14:43:00+09:00",
+     "by": "khan.co.kr"
     }
    ]
   }

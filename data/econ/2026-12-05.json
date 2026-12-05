@@ -1,7 +1,382 @@
 {
  "date": "2026-12-05",
- "updated": "2026-12-05T13:10:50.770685+09:00",
+ "updated": "2026-12-05T14:08:34.903736+09:00",
  "articles": [
+  {
+   "title": "박형우 계양구청장, 대장홍대선 '추가검토' 유감…주요과제 반영 촉구",
+   "link": "https://www.etnews.com/20261205000073",
+   "t": "2026-12-05T14:05:00+09:00",
+   "by": "etnews.com",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "[Biz&Law] 김동관의 한화에너지, 美 사업 잡음…80억대 임금 분쟁 전말",
+   "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732857",
+   "t": "2026-12-05T14:04:00+09:00",
+   "by": "the-biz.co.kr",
+   "tags": [
+    "경제 이슈"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "임종석 추천으로 금배지 단 홍익표 … 北 3대 세습 두둔·청년 비하 논란...",
+   "link": "https://www.newdaily.co.kr/site/data/html/2026/12/04/2026120450236.html",
+   "t": "2026-12-05T14:02:00+09:00",
+   "by": "newdaily.co.kr",
+   "tags": [
+    "부동산"
+   ],
+   "end": null
+  },
+  {
+   "title": "[지역경제] 연천~백마고지 경원선 전철화 추진 과제 포함···\" 국가 철도...",
+   "link": "https://www.viva100.com/article/20261205500169",
+   "t": "2026-12-05T14:02:00+09:00",
+   "by": "viva100.com",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null
+  },
+  {
+   "title": "\"복지란? 사회 공동체 유지위한 필요조건\"…진수희 서울복지재단 대표",
+   "link": "http://tbs.seoul.kr/news/newsView.do?typ_800=5&idx_800=3538919&seq_800=20531820",
+   "t": "2026-12-05T14:00:00+09:00",
+   "by": "tbs.seoul.kr",
+   "tags": [
+    "경제 이슈",
+    "지원금·복지"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "AI 투심 급변에 상승세 꺾인 코스피...다음주 FOMC 향방 '촉각'",
+   "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432438",
+   "t": "2026-12-05T14:00:00+09:00",
+   "by": "daily.hankooki.com",
+   "tags": [
+    "금리·물가",
+    "주식·환율"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "[유통체크업] 집으로 옮겨온 연말 모임… '홈파티' 수요 정조준",
+   "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732751",
+   "t": "2026-12-05T14:00:00+09:00",
+   "by": "the-biz.co.kr",
+   "tags": [
+    "금리·물가"
+   ],
+   "end": null
+  },
+  {
+   "title": "현대모비스 램프 분할…대금 시차·수장 교체기 변수는",
+   "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905588",
+   "t": "2026-12-05T14:00:00+09:00",
+   "by": "newsworks.co.kr",
+   "tags": [
+    "세금·연금"
+   ],
+   "end": null
+  },
+  {
+   "title": "“야차 할래?”…요즘 2030 보온병 들고다니는 뜻밖 이유 [비크닉]",
+   "link": "https://www.joongang.co.kr/article/25484897",
+   "t": "2026-12-05T14:00:00+09:00",
+   "by": "joongang.co.kr",
+   "tags": [
+    "경제 이슈"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "[서울, 언박싱] 진수희 서울시복지재단 대표 \"내년에도 외로움 없는 서...",
+   "link": "http://tbs.seoul.kr/news/newsView.do?typ_800=7&idx_800=3538925&seq_800=20531826",
+   "t": "2026-12-05T14:00:00+09:00",
+   "by": "tbs.seoul.kr",
+   "tags": [
+    "경제 이슈"
+   ],
+   "end": null
+  },
+  {
+   "title": "안경 하나가 바꾼 시험장과 일터…AI 시대 새로운 규칙[AI 안경 두 얼굴...",
+   "link": "https://www.newsis.com/view/NISX20261204_0003896519",
+   "t": "2026-12-05T14:00:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "경제 이슈"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "OECD, 한국 성장률 전망 올해 3.8%로 0.1%p 높여",
+   "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102652",
+   "t": "2026-12-05T13:54:00+09:00",
+   "by": "weeklytrade.co.kr",
+   "tags": [
+    "금리·물가"
+   ],
+   "end": null
+  },
+  {
+   "title": "[박준규의 이슈 언박싱] 단순착오인가, 의도적 은폐인가...'학력위조 의혹...",
+   "link": "https://www.pennmike.com/news/articleView.html?idxno=133580",
+   "t": "2026-12-05T13:54:00+09:00",
+   "by": "pennmike.com",
+   "tags": [
+    "경제 이슈"
+   ],
+   "end": null
+  },
+  {
+   "title": "[이용웅 칼럼] 디지털 금의 추락인가, 신뢰의 붕괴인가…비트코인의 정...",
+   "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9239",
+   "t": "2026-12-05T13:53:00+09:00",
+   "by": "moneystorm.kr",
+   "tags": [
+    "부동산"
+   ],
+   "end": null
+  },
+  {
+   "title": "정부, 세종·인천공항 KTX 연결 추진…GTX D·E·F 신설·지하철 2·6·8호...",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=330092",
+   "t": "2026-12-05T13:52:00+09:00",
+   "by": "thepublic.kr",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "‘역시’ 메이저리그, 선수협회 자산이 무려 6848억원…’직장폐쇄' 버...",
+   "link": "https://mhnse.com/news/articleView.html?idxno=1724440",
+   "t": "2026-12-05T13:51:00+09:00",
+   "by": "mhnse.com",
+   "tags": [
+    "지원금·복지"
+   ],
+   "end": null
+  },
+  {
+   "title": "충남 농어촌 기본소득 3곳으로 확대…서천·금산 선정",
+   "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291591&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+   "t": "2026-12-05T13:51:00+09:00",
+   "by": "ohmynews.com",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null
+  },
+  {
+   "title": "대만스타 자융제, ‘리정혁’ 현빈 소환 왜 했나...눈물 바람에 “북한...",
+   "link": "https://www.newsen.com/news_view.php?uid=202612051132142110",
+   "t": "2026-12-05T13:48:00+09:00",
+   "by": "newsen.com",
+   "tags": [
+    "경제 이슈"
+   ],
+   "end": null
+  },
+  {
+   "title": "상호금융의 포용금융 평가체계 정교화",
+   "link": "http://www.ifs.or.kr/bbs/board.php?bo_table=News&wr_id=56100",
+   "t": "2026-12-05T13:46:00+09:00",
+   "by": "ifs.or.kr",
+   "tags": [
+    "부동산"
+   ],
+   "end": null
+  },
+  {
+   "title": "\"월급서 국민연금 꼬박꼬박 떼갔는데\"…13만 직장인 '날벼락'",
+   "link": "https://www.hankyung.com/article/2026120512497",
+   "t": "2026-12-05T13:44:00+09:00",
+   "by": "hankyung.com",
+   "tags": [
+    "세금·연금"
+   ],
+   "end": null
+  },
+  {
+   "title": "충북 아파트 매매 · 전세 상승률 지방 7개 도 중 1위",
+   "link": "https://www.jbnews.com/news/articleView.html?idxno=1517660",
+   "t": "2026-12-05T13:42:00+09:00",
+   "by": "jbnews.com",
+   "tags": [
+    "부동산"
+   ],
+   "end": null
+  },
+  {
+   "title": "불리시 거래액 41% 뛰었는데…옵션만 75% 급감",
+   "link": "http://coinreaders.com/276177",
+   "t": "2026-12-05T13:40:00+09:00",
+   "by": "coinreaders.com",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "“내년 내 집 마련 기회 온다”…10억대 아파트 쏟아진다는데",
+   "link": "https://www.mk.co.kr/article/12226855",
+   "t": "2026-12-05T13:39:00+09:00",
+   "by": "mk.co.kr",
+   "tags": [
+    "금리·물가"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "고양시 철도 사업 3건 국가 철도 망 계획안 신규 반영…GTX-F 포함",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773209",
+   "t": "2026-12-05T13:36:00+09:00",
+   "by": "gukjenews.com",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "TK출신 권오을 장관, 철도망 공청회서 작심발언 “균형발전이라는데…...",
+   "link": "https://www.kbmaeil.com/article/20261205500162",
+   "t": "2026-12-05T13:34:00+09:00",
+   "by": "kbmaeil.com",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null
+  },
+  {
+   "title": "370만원 버는데 카드· 대출 이자만 390만원…매달 적자, 외벌이 가장의 눈...",
+   "link": "https://www.munhwa.com/article/11636477?ref=naver",
+   "t": "2026-12-05T13:32:00+09:00",
+   "by": "munhwa.com",
+   "tags": [
+    "금리·물가"
+   ],
+   "end": null
+  },
+  {
+   "title": "[AGF ON_AIR] 4세대 서브컬처 '출격'…실버 팰리스의 은빛 질주",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890725",
+   "t": "2026-12-05T13:30:00+09:00",
+   "by": "hansbiz.co.kr",
+   "tags": [
+    "부동산"
+   ],
+   "end": null
+  },
+  {
+   "title": "F&F 테일러메이드 인수 앞두고 주주 반대…우선매수권 포기 요구",
+   "link": "https://news.mtn.co.kr/article/2026120512553590250",
+   "t": "2026-12-05T13:26:00+09:00",
+   "by": "mtn.co.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "청주시, 중소기업 경영안정자금 153억5000만원 긴급 투입",
+   "link": "http://www.cctimes.kr/news/articleView.html?idxno=940655",
+   "t": "2026-12-05T13:22:00+09:00",
+   "by": "cctimes.kr",
+   "tags": [
+    "금리·물가"
+   ],
+   "end": null
+  },
+  {
+   "title": "충북 건의 철도 4개 사업, 제5차 국가 철도 망 계획안 반영",
+   "link": "http://www.cctimes.kr/news/articleView.html?idxno=940657",
+   "t": "2026-12-05T13:22:00+09:00",
+   "by": "cctimes.kr",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "버핏 떠난 버크셔 해서웨이, 자사주 매입가보다 15.5% 뛴 주가에 월가 시...",
+   "link": "https://www.g-enews.com/view.php?ud=202612051317423854fbbec65dfb_1",
+   "t": "2026-12-05T13:20:00+09:00",
+   "by": "g-enews.com",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "[기획·분석] 수도권 서남부 철도 지도를 다시 그리다…'신분당선 연장...",
+   "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1338645",
+   "t": "2026-12-05T13:20:00+09:00",
+   "by": "incheonilbo.com",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "인천시, 제5차 국가 철도 망 계획안에 건의사업 5개 모두 반영",
+   "link": "http://www.inews24.com/view/2034236",
+   "t": "2026-12-05T13:16:00+09:00",
+   "by": "inews24.com",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "순천시, 국비 8천억 시대 열었다…미래산업·기업 유치로 경제 대전환 ...",
+   "link": "http://www.inews24.com/view/2034148",
+   "t": "2026-12-05T13:15:00+09:00",
+   "by": "inews24.com",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null
+  },
+  {
+   "title": "한준호 학력 누락에 언론도 비판 \"문제는 학벌 아닌 정직성\"",
+   "link": "https://www.mediatoday.co.kr/news/articleView.html?idxno=338945",
+   "t": "2026-12-05T13:15:00+09:00",
+   "by": "mediatoday.co.kr",
+   "tags": [
+    "경제 이슈"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "연천군, 경원선 연천~백마고지 전철화... 국가철도망 추진과제 포함 12월...",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773191",
+   "t": "2026-12-05T13:12:00+09:00",
+   "by": "gukjenews.com",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null
+  },
   {
    "title": "(참고) 상생과 신뢰로 여는 K-반도체 도약, 「리노공업 노사 상생협약」 체결 김영훈 장관, 창립 48년 만에 첫 단협 및 노사 상생협약 체결한 리노공업 방문",
    "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792428&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-05&endDate=2026-12-05&srchWord=&period=",
@@ -43,7 +418,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "여주시 잇는 GTX-D 철도 망 계획안 반영…수도권 접근성 개선 추진",
@@ -87,7 +463,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "'10년 만의 백화점 모델' 이유 있네…\"너도나도 따라 입는다\" [김소연의...",
@@ -112,6 +489,16 @@
    "gov": false
   },
   {
+   "title": "\"제니 옷 나도 입을래\"…외국인 매출 1조 롯데百의 큰 그림 [김소연의 얼...",
+   "link": "https://www.hankyung.com/article/202612040008g",
+   "t": "2026-12-05T13:01:00+09:00",
+   "by": "hankyung.com",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
    "title": "12월4일 이브닝 뉴스 헤드라인",
    "link": "https://www.radiokorea.com/news/article.php?uid=511727",
    "t": "2026-12-05T13:00:00+09:00",
@@ -119,7 +506,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "일자리 줄었는데 실업률도 하락…美 경제의 이상한 셈법",
@@ -140,7 +528,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "이재현 CJ그룹 회장의 인사 키워드는 '백조'",
@@ -150,7 +539,8 @@
    "tags": [
     "경제 이슈"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[사실은 이렇습니다] [설명] '제5차 국가철도망 구축계획('26~'35)(안)'에는...",
@@ -160,7 +550,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[속보] 트럼프 “연준 사고방식 바꿔야”... 금리 인하 노골적 압박",
@@ -170,7 +561,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "용인특례시, 철도 지도 바뀐다…수도권 잇는 광역철도 망 ‘청신호’",
@@ -202,7 +594,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "고양은평선 일산연장·고양신사선·GTX-F 신규 반영…교통 혁명의 시작",
@@ -223,7 +616,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "자산재평가, 부동산 시가 및 회사 신용도 상승 증명의 좋은 도구[박효정...",
@@ -233,7 +627,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "대한항공, 글로벌 트래블러 ‘2026 올해의 항공사’ 선정",
@@ -243,7 +638,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "강북도 매물 쌓인다…서울 매물 증가 상위 5곳 모두 강북권",
@@ -253,7 +649,8 @@
    "tags": [
     "부동산"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "트럼프 “美에 공장 안지으면 300% 관세”",
@@ -263,7 +660,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "\"2027 설날 기차표 언제 열리나?\"…KTX 승차권 예매 예상 일정",
@@ -273,7 +671,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "부천시, GTX 3개 노선 '국가 철도 망안 반영'…역세권 개발 구상 추진",
@@ -294,7 +693,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[박준영의 靑春노트] 李의 2027년 위협하는 與의 8월",
@@ -326,7 +726,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "반도체·AI전력 ETF 거래 급증…SK하이닉스 관련 2.4조원",
@@ -336,7 +737,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "트럼프 \"이란 언제든 끝장낼 수 있어…지속가능한 합의 없으면 재공격\"",
@@ -346,7 +748,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[12월 첫째 주 세계경제동향 브리핑] 코스피 5,200선 회복…비트코인은...",
@@ -1966,6 +2369,16 @@
    "gov": false
   },
   {
+   "title": "대구가톨릭대의료원 원·하청 공동 파업, 왜?",
+   "link": "https://www.laborplus.co.kr/news/articleView.html?idxno=41961",
+   "t": "2026-12-05T09:58:00+09:00",
+   "by": "laborplus.co.kr",
+   "tags": [
+    "지원금·복지"
+   ],
+   "end": null
+  },
+  {
    "title": "벼랑 끝에 내몰린 남양주진접2지구 M3블록 토지주들…LH 대토보상 시범...",
    "link": "https://www.jasm.co.kr/news/view/327234/?sc=Naver",
    "t": "2026-12-05T09:56:00+09:00",
@@ -3035,6 +3448,28 @@
   {
    "title": "[설명] '제5차 국가철도망 구축계획('26~'35)(안)'에는 주요 병목구간 개선, 5극3특 국토균형발전을 위해 필요한 사업을 반영했습니다.",
    "link": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977304",
+   "t": "2026-12-05T09:00:00+09:00",
+   "by": "정책브리핑",
+   "tags": [
+    "사실은 이렇습니다"
+   ],
+   "gov": true,
+   "end": null
+  },
+  {
+   "title": "(참고자료)남미 거대 시장의 문을 다시 두드린다",
+   "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792433&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-05&endDate=2026-12-05&srchWord=&period=",
+   "t": "2026-12-05T09:00:00+09:00",
+   "by": "정책브리핑",
+   "tags": [
+    "정부 정책"
+   ],
+   "gov": true,
+   "end": null
+  },
+  {
+   "title": "(설명자료)석유화학단지 대응특별지역 추진 관련 보도는 사실과 다릅니다",
+   "link": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977306",
    "t": "2026-12-05T09:00:00+09:00",
    "by": "정책브리핑",
    "tags": [

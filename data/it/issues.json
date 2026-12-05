@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-05T13:10:50.770685+09:00",
+ "updated": "2026-12-05T14:08:34.903736+09:00",
  "all": [
   {
    "name": "정보 유출",
-   "count": 23,
+   "count": 20,
    "items": [
     {
      "title": "프랑스 BRED 은행 해킹 …고객 계좌 정보 유출 로 온라인뱅킹 일시 중단",
@@ -38,9 +38,27 @@
    ]
   },
   {
-   "name": "해킹 정황",
-   "count": 19,
+   "name": "해킹",
+   "count": 32,
    "items": [
+    {
+     "title": "AI 해킹 도구 '아르텍스'의 습격…\"美 CIA·FBI·농무부도 피해\"",
+     "link": "https://www.ddaily.co.kr/page/view/2026120509221122730",
+     "t": "2026-12-05T14:00:00+09:00",
+     "by": "ddaily.co.kr"
+    },
+    {
+     "title": "앤트로픽·오픈AI 최신 AI도 국가급 해킹에 취약… 보안 수준 3단계 이하",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090236",
+     "t": "2026-12-05T13:34:00+09:00",
+     "by": "jnilbo.com"
+    },
+    {
+     "title": "프랑스 BRED 은행 해킹 …고객 계좌 정보 유출 로 온라인뱅킹 일시 중단",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209977",
+     "t": "2026-12-05T12:10:00+09:00",
+     "by": "dailysecu.com"
+    },
     {
      "title": "산업은행도 해킹 정황…금융권 보안 강화·양자내성암호 전환 과제",
      "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7197421",
@@ -48,28 +66,10 @@
      "by": "weekly.hankooki.com"
     },
     {
-     "title": "산업은행 퇴직연금·뱅킹 시스템 해킹 정황… 개인정보 유출 가능성 조사",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321595",
-     "t": "2026-12-05T07:56:00+09:00",
-     "by": "wolyo.co.kr"
-    },
-    {
-     "title": "[단독] 절세로봇 서버 11개월간 해킹 정황…주민등록번호·홈택스 비밀...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209969",
-     "t": "2026-12-04T23:40:00+09:00",
+     "title": "아크로니스 백업 플러그인 취약점 실제 해킹에 악용…버전 1.9.4도 점검...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209974",
+     "t": "2026-12-05T11:26:00+09:00",
      "by": "dailysecu.com"
-    },
-    {
-     "title": "산업은행 \"퇴직연금 시스템 해킹 정황… 유출 가능성 조사\"",
-     "link": "http://www.fins.co.kr/news/articleView.html?idxno=110821",
-     "t": "2026-12-04T22:46:00+09:00",
-     "by": "fins.co.kr"
-    },
-    {
-     "title": "산업은행 해킹 정황…“퇴직연금 정보 등 유출 가능성”",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730609&ref=A",
-     "t": "2026-12-04T21:37:00+09:00",
-     "by": "kbs.co.kr"
     }
    ]
   },
@@ -96,22 +96,22 @@
      "by": "edaily.co.kr"
     },
     {
+     "title": "아버지에 6000만원 빌려 창업…게임 역사를 바꾼 26세 청년[韓 IT열전]",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01941766645675568&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-05T12:02:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
      "title": "[현장] 게임 속 채팅을 갤럭시 메시지 앱에 연동… 삼성·넥슨 '플레이 ...",
      "link": "https://www.economytalk.kr/news/articleView.html?idxno=425717",
      "t": "2026-12-05T12:00:00+09:00",
      "by": "economytalk.kr"
-    },
-    {
-     "title": "게임 밖으로 나온 \"팬심\"…'아주르 프로밀리아', AGF 2026서 2차 창작 '열...",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230830",
-     "t": "2026-12-05T11:30:00+09:00",
-     "by": "youthdaily.co.kr"
     }
    ]
   },
   {
    "name": "AGF",
-   "count": 27,
+   "count": 26,
    "items": [
     {
      "title": "AGF 2026, 게임 부터 방송까지 서브컬처 팬 위한 축제 눈길",
@@ -147,8 +147,14 @@
   },
   {
    "name": "비트코인",
-   "count": 19,
+   "count": 20,
    "items": [
+    {
+     "title": "[이용웅 칼럼] 디지털 금의 추락인가, 신뢰의 붕괴인가…비트코인의 정...",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9239",
+     "t": "2026-12-05T13:53:00+09:00",
+     "by": "moneystorm.kr"
+    },
     {
      "title": "비트코인 4만달러대 추락…AI發 암호 공포",
      "link": "http://www.newskr.kr/news/articleView.html?idxno=108590",
@@ -172,12 +178,6 @@
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720871",
      "t": "2026-12-05T11:26:00+09:00",
      "by": "digitaltoday.co.kr"
-    },
-    {
-     "title": "“눈 깜짝할 사이 폭락”…비트코인 4만달러도 위태, 투자자들 어쩌나",
-     "link": "https://www.ekn.kr/web/view.php?key=20261205020399202",
-     "t": "2026-12-05T10:36:00+09:00",
-     "by": "ekn.kr"
     }
    ]
   },
@@ -185,6 +185,12 @@
    "name": "서브컬처",
    "count": 18,
    "items": [
+    {
+     "title": "[AGF]\"1분기 출시 작 '아스오라', 10·20년 뒤에도 기억될 서브컬처 IP로 ...",
+     "link": "https://www.fomos.kr/redirect/news_view?news_cate_id=8&entry_id=157906",
+     "t": "2026-12-05T13:14:00+09:00",
+     "by": "fomos.kr"
+    },
     {
      "title": "AGF 2026, 게임 부터 방송까지 서브컬처 팬 위한 축제 눈길",
      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432553",
@@ -208,12 +214,6 @@
      "link": "https://www.techm.kr/news/articleView.html?idxno=158097",
      "t": "2026-12-05T10:32:00+09:00",
      "by": "techm.kr"
-    },
-    {
-     "title": "성인 특별관에 신작 '오즈'…위메이드커넥트, AGF서 서브컬처 3종 선봬",
-     "link": "https://zdnet.co.kr/view/?no=20261204171207",
-     "t": "2026-12-05T10:22:00+09:00",
-     "by": "zdnet.co.kr"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:29:35.519878+09:00",
+ "updated": "2026-12-05T17:08:27.567519+09:00",
  "all": [
   {
    "name": "경기남부광역철도",
@@ -43,6 +43,12 @@
    "count": 36,
    "items": [
     {
+     "title": "대구~안동 45분 시대 열리나…TK신공항 중심 철도 망 대폭 확대",
+     "link": "https://www.kbmaeil.com/article/20261205500198",
+     "t": "2026-12-05T16:44:00+09:00",
+     "by": "kbmaeil.com"
+    },
+    {
      "title": "철도 망 확충 넘어 도시공간 재편… 서울 서북·서남권 균형발전 발판",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3454960",
      "t": "2026-12-05T16:22:00+09:00",
@@ -65,12 +71,6 @@
      "link": "https://www.kbmaeil.com/article/20261205500186",
      "t": "2026-12-05T16:02:00+09:00",
      "by": "kbmaeil.com"
-    },
-    {
-     "title": "영광군, 철도 2개 노선 국가계획 반영…지역발전 전기 마련",
-     "link": "https://www.kpinews.kr/newsView/1065594971192146",
-     "t": "2026-12-05T16:01:00+09:00",
-     "by": "kpinews.kr"
     }
    ]
   },
@@ -148,7 +148,7 @@
   },
   {
    "name": "GTX",
-   "count": 22,
+   "count": 21,
    "items": [
     {
      "title": "손화정 영종구청장, GTX-D·E·KTX 공항 연장 국가계획안 반영 환영",
@@ -183,45 +183,15 @@
    ]
   },
   {
-   "name": "금리",
-   "count": 17,
-   "items": [
-    {
-     "title": "\"주담대 금리 7% 넘을 수도\"…서울 집값 하락세 이어지나",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890763",
-     "t": "2026-12-05T16:24:00+09:00",
-     "by": "hansbiz.co.kr"
-    },
-    {
-     "title": "트럼프 “ 금리 올리면 경제 죽어”…블랙아웃 기간에 워시 통화 폭로",
-     "link": "https://www.sedaily.com/article/20123140?ref=naver",
-     "t": "2026-12-05T16:09:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "뉴욕 증시 일제히 하락...트럼프 \"연준 금리 인하해야\"",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612051413214131",
-     "t": "2026-12-05T14:13:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "혼돈의 월가…닷컴버블이냐 금리 쇼크냐 [US REPORT]",
-     "link": "https://www.mk.co.kr/article/12220231",
-     "t": "2026-12-05T13:01:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "[속보] 트럼프 “연준 사고방식 바꿔야”... 금리 인하 노골적 압박",
-     "link": "https://www.munhwa.com/article/11636473?ref=naver",
-     "t": "2026-12-05T12:56:00+09:00",
-     "by": "munhwa.com"
-    }
-   ]
-  },
-  {
    "name": "엔비디아",
-   "count": 14,
+   "count": 15,
    "items": [
+    {
+     "title": "젠슨 황 엔비디아 CEO 복귀, 경제적 파장은",
+     "link": "https://biz.chosun.com/industry/industry_general/2026/12/05/JBUYKPWTKFCL7M546UVKIRNHB4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-05T16:30:00+09:00",
+     "by": "biz.chosun.com"
+    },
     {
      "title": "뉴욕증시 일제히 하락…엔비디아·오픈AI '겹악재'",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878908&plink=ORI&cooper=NAVER",
@@ -245,12 +215,42 @@
      "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131405",
      "t": "2026-12-05T10:06:00+09:00",
      "by": "ntoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "연장",
+   "count": 17,
+   "items": [
+    {
+     "title": "의정부 시민단체, 8호선 연장·캠프 스탠리 조기 반환 촉구",
+     "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1108854",
+     "t": "2026-12-05T17:04:00+09:00",
+     "by": "discoverynews.kr"
     },
     {
-     "title": "엔비디아·오픈AI 잇단 악재…나스닥 2.37% 급락",
-     "link": "https://news.jtbc.co.kr/article/NB12331490?influxDiv=NAVER",
-     "t": "2026-12-05T09:59:00+09:00",
-     "by": "jtbc.co.kr"
+     "title": "인천 계양구 \"대장홍대선 계양·청라 연장, '추가검토사업' 분류 유감\"",
+     "link": "https://www.news1.kr/local/incheon/6377165",
+     "t": "2026-12-05T15:26:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "고준호 전 도의원 \"3호선 파주 연장 세 번째 반영… 또 희망고문인가\"",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085680",
+     "t": "2026-12-05T15:24:00+09:00",
+     "by": "newsclaim.co.kr"
+    },
+    {
+     "title": "손화정 영종구청장, GTX-D·E·KTX 공항 연장 국가계획안 반영 환영",
+     "link": "https://www.livesnews.com/news/article.html?no=66719",
+     "t": "2026-12-05T15:08:00+09:00",
+     "by": "livesnews.com"
+    },
+    {
+     "title": "춘천시, GTX-B 본선·춘천 연장 동시 개통 온힘…사업비 '뚝'",
+     "link": "https://www.pressian.com/pages/articles/2026120513384400887?utm_source=naver&utm_medium=search",
+     "t": "2026-12-05T15:08:00+09:00",
+     "by": "pressian.com"
     }
    ]
   }

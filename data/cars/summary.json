@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-05T09:08:44.193587+09:00",
+ "updated": "2026-12-05T10:08:32.387647+09:00",
  "hot": [
   {
    "name": "X5",
-   "count": 34,
+   "count": 35,
    "prev": 2,
-   "rise": -14,
+   "rise": 75,
    "moto": false,
    "why": [
     "출시"
@@ -15,7 +15,7 @@
    "name": "GV90",
    "count": 16,
    "prev": 0,
-   "rise": -43,
+   "rise": -8,
    "moto": false,
    "why": [
     "출시"
@@ -25,7 +25,7 @@
    "name": "싼타페",
    "count": 9,
    "prev": 1,
-   "rise": 27,
+   "rise": 90,
    "moto": false,
    "why": []
   },
@@ -33,7 +33,7 @@
    "name": "모델 Y",
    "count": 9,
    "prev": 1,
-   "rise": -23,
+   "rise": 20,
    "moto": false,
    "why": [
     "판매 1위"
@@ -43,7 +43,15 @@
    "name": "아이오닉 5",
    "count": 8,
    "prev": 2,
-   "rise": -27,
+   "rise": 9,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "아반떼",
+   "count": 6,
+   "prev": 6,
+   "rise": -2,
    "moto": false,
    "why": []
   },
@@ -51,25 +59,17 @@
    "name": "쏘렌토",
    "count": 6,
    "prev": 0,
-   "rise": -30,
+   "rise": 4,
    "moto": false,
    "why": [
     "판매 1위"
    ]
   },
   {
-   "name": "아반떼",
-   "count": 5,
-   "prev": 6,
-   "rise": -34,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "렉스턴",
    "count": 2,
    "prev": 6,
-   "rise": 41,
+   "rise": 92,
    "moto": false,
    "why": []
   },
@@ -77,7 +77,7 @@
    "name": "쏘나타",
    "count": 2,
    "prev": 2,
-   "rise": -37,
+   "rise": -4,
    "moto": false,
    "why": []
   },
@@ -85,7 +85,7 @@
    "name": "무쏘",
    "count": 2,
    "prev": 0,
-   "rise": -25,
+   "rise": 7,
    "moto": false,
    "why": [
     "리콜"

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T09:08:44.193587+09:00",
+ "updated": "2026-12-05T10:08:32.387647+09:00",
  "all": [
   {
    "name": "경기남부광역철도",
@@ -40,85 +40,199 @@
   },
   {
    "name": "철도",
-   "count": 44,
+   "count": 35,
    "items": [
     {
-     "title": "충남 철도 4개 사업, 국가계획 반영... 16조86억원 반영",
-     "link": "http://www.newskr.kr/news/articleView.html?idxno=108580",
-     "t": "2026-12-05T09:06:00+09:00",
-     "by": "newskr.kr"
+     "title": "103조원 철도 시장 열린다…현대건설·대우건설·DL이앤씨, GTX 경험이 경...",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=356542",
+     "t": "2026-12-05T10:06:00+09:00",
+     "by": "greened.kr"
     },
     {
-     "title": "중앙첨단소재, '100만불 수출의 탑' 수상...글로벌 철도 사업 기반 확대",
-     "link": "https://www.hinews.co.kr/view.php?ud=2026120411254597959284fa285d_48",
-     "t": "2026-12-05T09:02:00+09:00",
-     "by": "hinews.co.kr"
+     "title": "고흥 '우주선 철도' 국가철도망 …벌교~녹동 46.8㎞ 1조2천억 투입",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890735",
+     "t": "2026-12-05T09:54:00+09:00",
+     "by": "hansbiz.co.kr"
     },
     {
-     "title": "양주시, 2027년 국비 113억1200만 원 추가 확보… 철도 ·문화유산 보수 ...",
-     "link": "https://www.viva100.com/article/20261205500059",
-     "t": "2026-12-05T09:02:00+09:00",
-     "by": "viva100.com"
+     "title": "대구 철도 망 5조6700억원 반영…신공항 중심 광역 교통망 구축 탄력",
+     "link": "https://www.kbmaeil.com/article/20261205500071",
+     "t": "2026-12-05T09:44:00+09:00",
+     "by": "kbmaeil.com"
     },
     {
-     "title": "중앙첨단소재, 철도 차량용 방송 전장품 수출 성과로 ‘수출의 탑’ 수상",
-     "link": "https://www.livesnews.com/news/article.html?no=66666",
-     "t": "2026-12-05T09:00:00+09:00",
-     "by": "livesnews.com"
+     "title": "충북도 건의 8개 노선, '제5차 국가 철도 망구축계획' 공청회 안 반영",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501122",
+     "t": "2026-12-05T09:20:00+09:00",
+     "by": "enewstoday.co.kr"
     },
     {
-     "title": "의정부시, 철도 교통망 확충 기대.. ‘8호선 연장·GTX-F 국가계획안’ 동...",
-     "link": "https://sports.donga.com/region/article/all/20261205/135147302/1",
-     "t": "2026-12-05T08:53:00+09:00",
-     "by": "sports.donga.com"
+     "title": "중랑구 신내차량기지 이전·GTX-E 신내역 정차, 국가 철도 망 계획 반영",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773062",
+     "t": "2026-12-05T09:20:00+09:00",
+     "by": "gukjenews.com"
     }
    ]
   },
   {
    "name": "엔비디아",
-   "count": 22,
+   "count": 24,
    "items": [
+    {
+     "title": "[마켓펄스] AI 불안 다시 덮친 월가...엔비디아 7.8% 급락에 나스닥 2%대...",
+     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131405",
+     "t": "2026-12-05T10:06:00+09:00",
+     "by": "ntoday.co.kr"
+    },
+    {
+     "title": "엔비디아·오픈AI 잇단 악재…나스닥 2.37% 급락",
+     "link": "https://news.jtbc.co.kr/article/NB12331490?influxDiv=NAVER",
+     "t": "2026-12-05T09:59:00+09:00",
+     "by": "jtbc.co.kr"
+    },
+    {
+     "title": "엔비디아·오픈AI 겹악재에 뉴욕증시 급락…나스닥 2.4%↓",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/05/6VQ577UNURCFLO53PQIETXSTCU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-05T09:45:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "엔비디아 7.8%·AMD 8% 급락…AI 투자 회의론에 뉴욕증시 '휘청'",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090203",
+     "t": "2026-12-05T09:35:00+09:00",
+     "by": "jnilbo.com"
+    },
     {
      "title": "뉴욕증시, 엔비디아·오픈AI 악재에 일제히 하락…나스닥 2.37%↓",
      "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734015",
      "t": "2026-12-05T09:08:00+09:00",
      "by": "ebn.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "오픈AI",
+   "count": 21,
+   "items": [
+    {
+     "title": "삼전닉스 덮친 '오픈AI 쇼크'…뒤늦게 공개된 내부 메모 보니",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612050016&t=NN",
+     "t": "2026-12-05T10:05:00+09:00",
+     "by": "wowtv.co.kr"
     },
     {
-     "title": "'혼돈의 AI' 뉴욕증시 직격탄…엔비디아·오픈AI 악재에 나스닥 2.4%↓",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/05/2026120590002.html",
-     "t": "2026-12-05T09:01:00+09:00",
-     "by": "tvchosun.com"
+     "title": "엔비디아·오픈AI 잇단 악재…나스닥 2.37% 급락",
+     "link": "https://news.jtbc.co.kr/article/NB12331490?influxDiv=NAVER",
+     "t": "2026-12-05T09:59:00+09:00",
+     "by": "jtbc.co.kr"
     },
     {
-     "title": "[뉴욕증시] 겹악재 '혼돈의 AI', '속슬' 20%↓···엔비디아 8%↓·앤트로...",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645026",
-     "t": "2026-12-05T08:53:00+09:00",
-     "by": "seoulfn.com"
+     "title": "6거래일 반등 하루 만에 무너졌다…삼전닉스 덮친 '오픈AI 쇼크' [주간 증...",
+     "link": "https://www.thescoop.co.kr/news/articleView.html?idxno=312544",
+     "t": "2026-12-05T09:55:00+09:00",
+     "by": "thescoop.co.kr"
     },
     {
-     "title": "美 증시, 오픈AI 매출 부진·엔비디아 공시 지연에 급락 … 나스닥 2.4% ...",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/05/2026120550006.html",
-     "t": "2026-12-05T08:44:00+09:00",
-     "by": "biz.newdaily.co.kr"
+     "title": "엔비디아·오픈AI 겹악재에 뉴욕증시 급락…나스닥 2.4%↓",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/05/6VQ577UNURCFLO53PQIETXSTCU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-05T09:45:00+09:00",
+     "by": "chosun.com"
     },
     {
-     "title": "뉴욕증시, AI 악재에 일제히 하락…엔비디아 7.81% 급락",
-     "link": "http://www.kjdaily.com/article.php?aid=1796427377694522276",
-     "t": "2026-12-05T08:38:00+09:00",
-     "by": "kjdaily.com"
+     "title": "오픈AI 매출 부진에 글로벌 AI주 급락…반도체·네오클라우드 직격탄",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218130",
+     "t": "2026-12-05T09:12:00+09:00",
+     "by": "aitimes.com"
+    }
+   ]
+  },
+  {
+   "name": "급락",
+   "count": 24,
+   "items": [
+    {
+     "title": "뉴욕증시, AI주 급락에 나스닥 2.4% 하락",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55573",
+     "t": "2026-12-05T10:06:00+09:00",
+     "by": "koreareport.co.kr"
+    },
+    {
+     "title": "[마켓펄스] AI 불안 다시 덮친 월가...엔비디아 7.8% 급락에 나스닥 2%대...",
+     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131405",
+     "t": "2026-12-05T10:06:00+09:00",
+     "by": "ntoday.co.kr"
+    },
+    {
+     "title": "엔비디아·오픈AI 잇단 악재…나스닥 2.37% 급락",
+     "link": "https://news.jtbc.co.kr/article/NB12331490?influxDiv=NAVER",
+     "t": "2026-12-05T09:59:00+09:00",
+     "by": "jtbc.co.kr"
+    },
+    {
+     "title": "비트코인 급락에 전 세계 유통량 58% '손실'",
+     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5234704",
+     "t": "2026-12-05T09:50:00+09:00",
+     "by": "mbn.mk.co.kr"
+    },
+    {
+     "title": "엔비디아·오픈AI 겹악재에 뉴욕증시 급락…나스닥 2.4%↓",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/05/6VQ577UNURCFLO53PQIETXSTCU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-05T09:45:00+09:00",
+     "by": "chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "금리",
+   "count": 24,
+   "items": [
+    {
+     "title": "트럼프, 연준 금리 인하 재차 압박…“성장률 20% 달할 것”",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612050009",
+     "t": "2026-12-05T09:42:00+09:00",
+     "by": "sentv.co.kr"
+    },
+    {
+     "title": "[분석] 美 고용 쇼크 속 ' 금리 인상' 전망…K-반도체, 긴축 경로 촉각",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305167",
+     "t": "2026-12-05T09:28:00+09:00",
+     "by": "financialpost.co.kr"
+    },
+    {
+     "title": "반도체 수출 호조에 경상수지 흑자 신기록 도전…美 금리 인상 가능성 ...",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230823",
+     "t": "2026-12-05T09:24:00+09:00",
+     "by": "youthdaily.co.kr"
+    },
+    {
+     "title": "트럼프, 연준에 금리 인하 거듭 압박…\" 금리 낮추면 성장률 20%\"",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005977495",
+     "t": "2026-12-05T09:22:00+09:00",
+     "by": "mbnmoney.mbn.co.kr"
+    },
+    {
+     "title": "정책서민금융 성실상환자, 연 3%대 금리 로 최대 3000만원 대출받는다",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=329935",
+     "t": "2026-12-05T09:10:00+09:00",
+     "by": "thepublic.kr"
     }
    ]
   },
   {
    "name": "고용",
-   "count": 26,
+   "count": 17,
    "items": [
     {
-     "title": "[오늘의금시세] 금값 급락 뒤 반전…美 고용 충격에 월요일 국내 금값은",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294149",
-     "t": "2026-12-05T08:42:00+09:00",
-     "by": "topstarnews.net"
+     "title": "[외환] 美 고용 쇼크에 떨어진 달러…1,310원대로 하락",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448179",
+     "t": "2026-12-05T09:38:00+09:00",
+     "by": "einfomax.co.kr"
+    },
+    {
+     "title": "[분석] 美 고용 쇼크 속 ' 금리 인상' 전망…K-반도체, 긴축 경로 촉각",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305167",
+     "t": "2026-12-05T09:28:00+09:00",
+     "by": "financialpost.co.kr"
     },
     {
      "title": "[뉴욕마켓워치] 비트코인 5만달러 붕괴에 고용 쇼크…주가·달러↓채권...",
@@ -127,130 +241,16 @@
      "by": "einfomax.co.kr"
     },
     {
+     "title": "[오늘의금시세] 금값 급락 뒤 반전…美 고용 충격에 월요일 국내 금값은",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294149",
+     "t": "2026-12-05T08:42:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
      "title": "[뉴욕환시] 美 고용 쇼크에 꺾인 달러…달러-엔 160엔대 유지",
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448174",
      "t": "2026-12-05T08:30:00+09:00",
      "by": "einfomax.co.kr"
-    },
-    {
-     "title": "조지아 내년 경제, 성장 속 고용·주택시장 부진",
-     "link": "https://www.koreadaily.com/article/20261204145918771",
-     "t": "2026-12-05T08:00:00+09:00",
-     "by": "koreadaily.com"
-    },
-    {
-     "title": "美 11월 고용, 예상 외 6000명 감소...0.25%p 금리 인상 전망 유효",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147970",
-     "t": "2026-12-05T07:46:00+09:00",
-     "by": "opinionnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "금리",
-   "count": 25,
-   "items": [
-    {
-     "title": "트럼프 \"연준, 금리 내려야…경제성장률 20%도 가능\"",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261205085932aCB",
-     "t": "2026-12-05T09:00:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "미 노동부 고용지표 부진... 금리 상승폭 제한 전망",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305164",
-     "t": "2026-12-05T08:52:00+09:00",
-     "by": "financialpost.co.kr"
-    },
-    {
-     "title": "트럼프, 연준 금리 결정 앞두고 인하 압박…\"사고방식 잘못돼\"",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321596",
-     "t": "2026-12-05T08:04:00+09:00",
-     "by": "wolyo.co.kr"
-    },
-    {
-     "title": "미국 고용시장 예상 밖 역성장…11월 일자리 6,000개 감소, 연준 금리 결...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850076",
-     "t": "2026-12-05T08:02:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "카드·캐피탈도 사잇돌 대출 …중 금리 시장 경쟁 확대",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612040051",
-     "t": "2026-12-05T08:02:00+09:00",
-     "by": "sentv.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "오픈AI",
-   "count": 19,
-   "items": [
-    {
-     "title": "뉴욕증시, 엔비디아·오픈AI 악재에 일제히 하락…나스닥 2.37%↓",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734015",
-     "t": "2026-12-05T09:08:00+09:00",
-     "by": "ebn.co.kr"
-    },
-    {
-     "title": "'혼돈의 AI' 뉴욕증시 직격탄…엔비디아·오픈AI 악재에 나스닥 2.4%↓",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/05/2026120590002.html",
-     "t": "2026-12-05T09:01:00+09:00",
-     "by": "tvchosun.com"
-    },
-    {
-     "title": "“삼전 69만·하닉 370만 간다”는 증권가…오픈AI 악재 딛고 재시동 걸...",
-     "link": "https://www.segye.com/newsView/20261204512903?OutUrl=naver",
-     "t": "2026-12-05T08:50:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "美 증시, 오픈AI 매출 부진·엔비디아 공시 지연에 급락 … 나스닥 2.4% ...",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/05/2026120550006.html",
-     "t": "2026-12-05T08:44:00+09:00",
-     "by": "biz.newdaily.co.kr"
-    },
-    {
-     "title": "뉴욕증시, 엔비디아·오픈AI 악재로 하락…나스닥 2.4%↓[투자360]",
-     "link": "https://biz.heraldcorp.com/article/10959889?ref=naver",
-     "t": "2026-12-05T08:21:00+09:00",
-     "by": "biz.heraldcorp.com"
-    }
-   ]
-  },
-  {
-   "name": "GTX",
-   "count": 16,
-   "items": [
-    {
-     "title": "의정부시, 철도 교통망 확충 기대.. ‘8호선 연장·GTX-F 국가계획안’ 동...",
-     "link": "https://sports.donga.com/region/article/all/20261205/135147302/1",
-     "t": "2026-12-05T08:53:00+09:00",
-     "by": "sports.donga.com"
-    },
-    {
-     "title": "GTX-E 광운대역 유치...노원구, 인천공항 30분대 시대 기대",
-     "link": "https://biz.heraldcorp.com/article/10959911?ref=naver",
-     "t": "2026-12-05T08:48:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "부천, GTX-D·E·F 타고 광역 교통 중심도시 도약하나",
-     "link": "https://biz.heraldcorp.com/article/10959901?ref=naver",
-     "t": "2026-12-05T08:35:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "GTX-B 춘천 연장 원인자 부담···시, 동시 개통 총력",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501135",
-     "t": "2026-12-05T08:29:00+09:00",
-     "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "은평구, \"고양신사선·GTX-E '제5차 국가 철도 망 구축계획' 반영\"",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501068",
-     "t": "2026-12-05T08:05:00+09:00",
-     "by": "enewstoday.co.kr"
     }
    ]
   }

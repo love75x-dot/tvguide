@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T06:08:46.272169+09:00",
+ "updated": "2026-12-06T07:10:41.000149+09:00",
  "all": [
   {
    "name": "경기남부광역철도",
@@ -40,8 +40,20 @@
   },
   {
    "name": "철도",
-   "count": 40,
+   "count": 38,
    "items": [
+    {
+     "title": "\"전주~대전 철도 신설된다\"..전주역 KTX 활성화 전망",
+     "link": "http://www.jmbc.co.kr/news/view/70337",
+     "t": "2026-12-06T07:08:00+09:00",
+     "by": "jmbc.co.kr"
+    },
+    {
+     "title": "대구∙경북 초 광역 경제권 ‘청신호’… ‘제5차 국가 철도 망’에 TK신공...",
+     "link": "https://www.segye.com/newsView/20261204510303?OutUrl=naver",
+     "t": "2026-12-06T06:59:00+09:00",
+     "by": "segye.com"
+    },
     {
      "title": "철도 노조 총파업 초읽기, 교통대란 오나…막판 타결 여부 촉각",
      "link": "https://www.newsis.com/view/NISX20261204_0003896393",
@@ -59,25 +71,97 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=850253",
      "t": "2026-12-06T03:46:00+09:00",
      "by": "jemin.com"
+    }
+   ]
+  },
+  {
+   "name": "코스피",
+   "count": 21,
+   "items": [
+    {
+     "title": "5700선 넘보던 코스피 , 하루 만에 5200선…美 반도체 급락에 반등 시험대...",
+     "link": "https://www.sedaily.com/article/20123158?ref=naver",
+     "t": "2026-12-06T07:01:00+09:00",
+     "by": "sedaily.com"
     },
     {
-     "title": "봉담~잠실 철도 에 고양 식사동 연장까지… 경기 5개 시가 주목한 철도 망...",
-     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94064",
-     "t": "2026-12-06T01:54:00+09:00",
-     "by": "thereport.co.kr"
+     "title": "\"서학개미 환호?\" 美 주식 24시간 거래한다… 코스피 자금이탈 커질까",
+     "link": "https://www.newsis.com/view/NISX20261204_0003896466",
+     "t": "2026-12-06T07:00:00+09:00",
+     "by": "newsis.com"
     },
     {
-     "title": "박관열 광주시장, 민선 9기 시정 청사진 제시…숙원 철도 사업 국가계획...",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=149937",
-     "t": "2026-12-06T01:44:00+09:00",
-     "by": "tournews21.com"
+     "title": "코스피 5% 급락에도 주간 6.6%↑…이번 주 FOMC 촉각",
+     "link": "https://www.kbmaeil.com/article/20261206500035",
+     "t": "2026-12-06T06:48:00+09:00",
+     "by": "kbmaeil.com"
+    },
+    {
+     "title": "최근 코스피 상승에도 하락장 베팅 늘어…공매도 잔고 증가",
+     "link": "https://www.yna.co.kr/view/AKR20261205024200008?input=1195m",
+     "t": "2026-12-06T06:10:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "[주간증시전망] 코스피 , 반등 동력 찾을까… 청문회·FOMC 변수",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002652",
+     "t": "2026-12-06T06:10:00+09:00",
+     "by": "it.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "금리",
+   "count": 17,
+   "items": [
+    {
+     "title": "뉴욕증시 연말 변동성 확대…브로드컴 실적·미국 연준 금리 결정에 쏠...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850280",
+     "t": "2026-12-06T07:08:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "美 금리 인상에 물가까지…원화 강세 시험대[주간외환전망]",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01118486645675896&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-06T07:01:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "[글로벌 경제지표] FOMC 결과에 모든 시선… 금리 인상 가능성·점도표·워...",
+     "link": "https://biz.sbs.co.kr/article_hub/20000350816?division=NAVER",
+     "t": "2026-12-06T07:00:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
+    {
+     "title": "[금융 직썰] 연준 긴축 시계 더 길어지나…한은, 금리 ·시장 조달비용 ...",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=155800",
+     "t": "2026-12-06T06:00:00+09:00",
+     "by": "ziksir.com"
+    },
+    {
+     "title": "미 연준 추가 긴축 전망…내년 3월까지 3차례 금리 인상 관측도",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731115&ref=A",
+     "t": "2026-12-06T05:37:00+09:00",
+     "by": "kbs.co.kr"
     }
    ]
   },
   {
    "name": "GTX",
-   "count": 21,
+   "count": 17,
    "items": [
+    {
+     "title": "노원구, GTX-E 국가철도망 반영 환영…\"광운대역 교통거점 도약\"",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091444",
+     "t": "2026-12-06T07:00:00+09:00",
+     "by": "shinailbo.co.kr"
+    },
+    {
+     "title": "GTX-D·E·F에 21조6000억원…서울 주거 수요 분산은 '물음표'",
+     "link": "https://www.news1.kr/realestate/general/6376742",
+     "t": "2026-12-06T06:10:00+09:00",
+     "by": "news1.kr"
+    },
     {
      "title": "GTX-D·E·F 띄웠지만…3기 신도시 교통대책 87% '지각'",
      "link": "https://www.news1.kr/realestate/general/6376695",
@@ -95,60 +179,12 @@
      "link": "https://biz.heraldcorp.com/article/10960188?ref=naver",
      "t": "2026-12-05T22:21:00+09:00",
      "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "GTX-B 춘천 연장 원인자 부담 추진",
-     "link": "https://www.g1tv.co.kr/news?mid=1_207_6&newsid=352025",
-     "t": "2026-12-05T21:48:00+09:00",
-     "by": "g1tv.co.kr"
-    },
-    {
-     "title": "이민근 안산시장 \" 광역철도 망 확충 청신호…GTX-F·인천공항 KTX 연장 반...",
-     "link": "https://www.ajunews.com/view/20261205203850964",
-     "t": "2026-12-05T21:28:00+09:00",
-     "by": "ajunews.com"
-    }
-   ]
-  },
-  {
-   "name": "코스피",
-   "count": 20,
-   "items": [
-    {
-     "title": "(주간증시전망)코스피 반등 재도전…연준에 달린 연말 랠리",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323104&inflow=N",
-     "t": "2026-12-06T06:02:00+09:00",
-     "by": "newstomato.com"
-    },
-    {
-     "title": "\"산타랠리는 기대하기 어렵다\"…12월 코스피, FOMC·CPI 주목",
-     "link": "https://www.news1.kr/finance/general-stock/6377186",
-     "t": "2026-12-06T06:00:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "[주간증시전망] 상승세 꺾인 코스피…FOMC·네 마녀의 날 분수령",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734029",
-     "t": "2026-12-06T06:00:00+09:00",
-     "by": "ebn.co.kr"
-    },
-    {
-     "title": "[마켓인사이트] 잘나다가 오픈AI발 악재에 '덜컹'… 코스피 향배는",
-     "link": "https://www.yna.co.kr/view/AKR20261205028400008?input=1195m",
-     "t": "2026-12-06T06:00:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "낮밤 안 가리고 미국 주식 산다… 코스피 약세장 자금 이탈 우려",
-     "link": "https://www.news1.kr/finance/general-stock/6376894",
-     "t": "2026-12-06T06:00:00+09:00",
-     "by": "news1.kr"
     }
    ]
   },
   {
    "name": "연장",
-   "count": 18,
+   "count": 15,
    "items": [
     {
      "title": "[박근종 칼럼] 정년 65세 연장, 속도전만큼 '세대 상생'의 정교한 설계의...",
@@ -183,45 +219,15 @@
    ]
   },
   {
-   "name": "금리",
-   "count": 16,
-   "items": [
-    {
-     "title": "[금융 직썰] 연준 긴축 시계 더 길어지나…한은, 금리 ·시장 조달비용 ...",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=155800",
-     "t": "2026-12-06T06:00:00+09:00",
-     "by": "ziksir.com"
-    },
-    {
-     "title": "미 연준 추가 긴축 전망…내년 3월까지 3차례 금리 인상 관측도",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731115&ref=A",
-     "t": "2026-12-06T05:37:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "美 국채 금리 동반 하락…10년물 한때 5.01%까지 밀려",
-     "link": "https://www.g-enews.com/view.php?ud=2026120517455225139a1f309431_1",
-     "t": "2026-12-06T03:02:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "연준 금리 인상보다 소통 방식이 변수…월러 ‘0.5%포인트’ 요구 가능...",
-     "link": "https://www.g-enews.com/view.php?ud=2026120519182039049a1f309431_1",
-     "t": "2026-12-06T02:02:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "美 고용 쇼크에 내년 금리 인상 기대 축소…연준 12월 인상 전망은 유지",
-     "link": "https://www.g-enews.com/view.php?ud=2026120519145014169a1f309431_1",
-     "t": "2026-12-06T02:00:00+09:00",
-     "by": "g-enews.com"
-    }
-   ]
-  },
-  {
    "name": "시대",
-   "count": 15,
+   "count": 14,
    "items": [
+    {
+     "title": "정년 65세 시대 예고…출생연도별 퇴직 나이· 연금 공백 따져보니",
+     "link": "https://www.news1.kr/economy/trend/6376493",
+     "t": "2026-12-06T07:00:00+09:00",
+     "by": "news1.kr"
+    },
     {
      "title": "[4th 리포트] AI 시대, 전력 인프라가 국가 경쟁력을 좌우한다",
      "link": "http://www.4th.kr/news/articleView.html?idxno=2123507",
@@ -245,12 +251,6 @@
      "link": "http://www.breaknews.com/1257085",
      "t": "2026-12-05T18:38:00+09:00",
      "by": "breaknews.com"
-    },
-    {
-     "title": "美 증시, 하루 23시간 거래 시대 열린다…7일부터 한국 낮에도 매매",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9240",
-     "t": "2026-12-05T18:03:00+09:00",
-     "by": "moneystorm.kr"
     }
    ]
   }

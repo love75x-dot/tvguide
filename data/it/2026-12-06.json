@@ -1,15 +1,337 @@
 {
  "date": "2026-12-06",
- "updated": "2026-12-06T06:08:46.272169+09:00",
+ "updated": "2026-12-06T07:10:41.000149+09:00",
  "articles": [
+  {
+   "title": "개인정보 유출 대란 속 'AI 에이전트 대리 권한' 해킹 우려 급증",
+   "link": "https://www.globale.co.kr/news/articleView.html?idxno=42068",
+   "t": "2026-12-06T07:12:00+09:00",
+   "by": "globale.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "AI 에이전트, 편리한 만큼 내 관계망 전체를 위험에 빠뜨릴 수도",
+   "link": "https://weekly.donga.com/3/all/11/6489337/1",
+   "t": "2026-12-06T07:02:00+09:00",
+   "by": "weekly.donga.com",
+   "tags": [
+    "보안·개인정보",
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "[IPO 돋보기] 한파 뚫고 ‘수요예측’ 흥행한 엔키화이트햇...관심 높아...",
+   "link": "https://www.news2day.co.kr/article/20261204500110",
+   "t": "2026-12-06T07:02:00+09:00",
+   "by": "news2day.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "AI가 바꾼 낸드 시장…삼성·SK는 증산, 마이크론은 철수",
+   "link": "https://www.newsway.co.kr/news/view?ud=2026120323294774177",
+   "t": "2026-12-06T07:02:00+09:00",
+   "by": "newsway.co.kr",
+   "tags": [
+    "PC·부품",
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "챗GPT·클로드에 밀린 국산 AI 앱…네카오도 전략 바꿨다",
+   "link": "https://www.news1.kr/it-science/internet-platform/6368563",
+   "t": "2026-12-06T07:01:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "AI·앱",
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "카카오, ‘카나나 스페이스’·‘톡톡박사’ 연내 동시 출격… “ AI 로 돈...",
+   "link": "https://www.ceoscoredaily.com/page/view/2026120315252707249",
+   "t": "2026-12-06T07:00:00+09:00",
+   "by": "ceoscoredaily.com",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "[ 게임 피버타임] 신작 3만개 쏟아졌는데… 이용자 어디로",
+   "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732775",
+   "t": "2026-12-06T07:00:00+09:00",
+   "by": "the-biz.co.kr",
+   "tags": [
+    "게임"
+   ]
+  },
+  {
+   "title": "PC 업체들 D램 구매 줄인다는데…메모리 업계 '오히려 환영' 왜?",
+   "link": "https://www.news1.kr/industry/general-industry/6376738",
+   "t": "2026-12-06T07:00:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "PC·부품",
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "메모리 초호황인데 재고 쌓인다…모바일 D램의 역설",
+   "link": "https://www.mt.co.kr/industry/2026/12/06/2026120414415276863",
+   "t": "2026-12-06T07:00:00+09:00",
+   "by": "mt.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "인텔 \"메모리 3사 HBM 검증 완료\"…2027년 'EMIB-T' 본격 양산",
+   "link": "http://www.inews24.com/view/2034238",
+   "t": "2026-12-06T07:00:00+09:00",
+   "by": "inews24.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "고장 난 GPU, AI가 먼저 원인 찾는다⋯구글, 서버 수리시간 18% 단축",
+   "link": "http://www.inews24.com/view/2034104",
+   "t": "2026-12-06T07:00:00+09:00",
+   "by": "inews24.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "[K-방산은 지금] 사상 첫 국방비 70조 시대… 방산 업계 어디에 돈 몰리나",
+   "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732824",
+   "t": "2026-12-06T07:00:00+09:00",
+   "by": "the-biz.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "韓 전체 생산량만큼 에틸렌 증설…석화 공급과잉 내년에도 진행형 [비즈...",
+   "link": "https://biz.heraldcorp.com/article/10959519?ref=naver",
+   "t": "2026-12-06T07:00:00+09:00",
+   "by": "biz.heraldcorp.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "AI발 암호화 위협 경고에 亞 사이버보안株 폭등… 비트코인은 최저 추락",
+   "link": "https://www.g-enews.com/view.php?ud=2026120522012553340c8c1c064d_1",
+   "t": "2026-12-06T06:56:00+09:00",
+   "by": "g-enews.com",
+   "tags": [
+    "통신·요금",
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "이탈리아, AI·양자컴퓨터 시대 암호 보안 비상…국가 정보보호 체계 전...",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=850271",
+   "t": "2026-12-06T06:56:00+09:00",
+   "by": "jemin.com",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "AI발 '칩플레이션' 직격탄···내구재 물가 17년 2개월 만에 최대폭 급...",
+   "link": "https://www.globale.co.kr/news/articleView.html?idxno=42066",
+   "t": "2026-12-06T06:56:00+09:00",
+   "by": "globale.co.kr",
+   "tags": [
+    "PC·부품"
+   ]
+  },
+  {
+   "title": "국회 금융입법 본격화… 해킹 과징금·ESG·디지털자산법 주목",
+   "link": "https://www.yna.co.kr/view/AKR20261205052700002?input=1195m",
+   "t": "2026-12-06T06:55:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "양쯔메모리, 내년 4분기 웨이퍼 생산 SK하이닉스 추월 전망",
+   "link": "https://www.g-enews.com/view.php?ud=202612060642221045fbbec65dfb_1",
+   "t": "2026-12-06T06:54:00+09:00",
+   "by": "g-enews.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "웅진씽크빅 해킹 에 고객 자녀 정보 까지 털렸다.. 개인정보 212건 유출",
+   "link": "https://kpenews.com/View.aspx?No=4345223",
+   "t": "2026-12-06T06:50:00+09:00",
+   "by": "kpenews.com",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "식당 예약부터 구매 취소까지…피클이 던진 ' AI 대리권' 논쟁",
+   "link": "https://www.yna.co.kr/view/AKR20261204168400017?input=1195m",
+   "t": "2026-12-06T06:45:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "AI·앱",
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "금융당국, 입출금 적은 코인업체에 '100% 콜드월렛' 권고",
+   "link": "https://www.yna.co.kr/view/AKR20261205049000002?input=1195m",
+   "t": "2026-12-06T06:45:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "SK하이닉스, 일본 조직 격상…AI 메모리 협력 확대",
+   "link": "https://www.kbmaeil.com/article/20261206500032",
+   "t": "2026-12-06T06:44:00+09:00",
+   "by": "kbmaeil.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "SK해운에서 간판 바꾼 'K-LNG', 아시아 최대 LNG선사 천명…\"부산에서 글...",
+   "link": "http://www.bizwnews.com/news/articleView.html?idxno=154204",
+   "t": "2026-12-06T06:42:00+09:00",
+   "by": "bizwnews.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "美·中, 경영 리스크 두고 ‘서사 전쟁’ 격화… 현지 기업 “현실은 차...",
+   "link": "https://www.g-enews.com/view.php?ud=2026120521475121560c8c1c064d_1",
+   "t": "2026-12-06T06:36:00+09:00",
+   "by": "g-enews.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "14일 출격 〈실버팰리스〉 \"진엔딩 갖춘 서브컬처 추리 액션물\"",
+   "link": "https://www.globale.co.kr/news/articleView.html?idxno=42064",
+   "t": "2026-12-06T06:34:00+09:00",
+   "by": "globale.co.kr",
+   "tags": [
+    "PC·부품"
+   ]
+  },
+  {
+   "title": "AI 메모리로 쏠리는 삼성·SK…구형 D램 파고드는 중국",
+   "link": "https://www.yna.co.kr/view/AKR20261205045300003?input=1195m",
+   "t": "2026-12-06T06:33:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "오픈AI·앤스로픽, '양자내성암호' 내년 상반기 조기 전환…AI 보안 위협...",
+   "link": "https://www.fnnews.com/news/202612060442362452",
+   "t": "2026-12-06T06:31:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "AI·앱",
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "삼성·SK ‘과잉생산’ 낙인에 300% 관세까지…美 대선 앞두고 투자 압박...",
+   "link": "https://biz.heraldcorp.com/article/10959731?ref=naver",
+   "t": "2026-12-06T06:31:00+09:00",
+   "by": "biz.heraldcorp.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "유럽연합 의장국 아일랜드, 신차 탄소 90% 감축 제안…한국산 부품 현지...",
+   "link": "https://www.g-enews.com/view.php?ud=2026120606223645312bd56fbc3c_1",
+   "t": "2026-12-06T06:28:00+09:00",
+   "by": "g-enews.com",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "이번주부터 '나스닥 23시간 거래' 개시…서학개미 영향은",
+   "link": "https://www.yna.co.kr/view/AKR20261205032800008?input=1195m",
+   "t": "2026-12-06T06:25:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "칩플레이션에 컴퓨터 물가 25.1%↑…내구재 상승률 17년2개월 만에 최대",
+   "link": "https://www.gokorea.kr/news/articleView.html?idxno=888249",
+   "t": "2026-12-06T06:20:00+09:00",
+   "by": "gokorea.kr",
+   "tags": [
+    "노트북·태블릿"
+   ]
+  },
+  {
+   "title": "[이주의 상장코인] 리추얼·파이트·스페이스앤드타임",
+   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002553",
+   "t": "2026-12-06T06:20:00+09:00",
+   "by": "it.chosun.com",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "컴퓨터값 25% 급등…내구재 물가 17년 만에 최대폭 상승",
+   "link": "https://www.kbmaeil.com/article/20261206500029",
+   "t": "2026-12-06T06:14:00+09:00",
+   "by": "kbmaeil.com",
+   "tags": [
+    "노트북·태블릿"
+   ]
+  },
+  {
+   "title": "삼성전자 전삼노 노조, 반도체 성과급 지급 제동…DX 위주 전환",
+   "link": "https://www.yna.co.kr/view/AKR20261205039100003?input=1195m",
+   "t": "2026-12-06T06:13:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "SK하이닉스, 일본 조직도 격상…메모리 개발부터 현지 밀착",
+   "link": "https://www.yna.co.kr/view/AKR20261205043200003?input=1195m",
+   "t": "2026-12-06T06:11:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
   {
    "title": "모토로라 시그니처 27, 12,000니트 화면 내세웠지만 실제 체감은 평가 갈...",
    "link": "https://www.wikitree.co.kr/articles/1180714",
    "t": "2026-12-06T06:10:00+09:00",
    "by": "wikitree.co.kr",
    "tags": [
-    "스마트폰",
-    "AI·앱"
+    "AI·앱",
+    "스마트폰"
    ]
   },
   {
@@ -63,8 +385,8 @@
    "t": "2026-12-06T06:02:00+09:00",
    "by": "kukinews.com",
    "tags": [
-    "보안·개인정보",
-    "IT 업계"
+    "IT 업계",
+    "보안·개인정보"
    ]
   },
   {
@@ -219,6 +541,15 @@
    "by": "dailian.co.kr",
    "tags": [
     "IT 업계"
+   ]
+  },
+  {
+   "title": "미군, ‘군기지 총기 난사’ 니달 하산 총살형 집행…81년 만에 처음",
+   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731119&ref=A",
+   "t": "2026-12-06T05:57:00+09:00",
+   "by": "kbs.co.kr",
+   "tags": [
+    "통신·요금"
    ]
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:08:34.477098+09:00",
+ "updated": "2026-12-05T16:29:35.519878+09:00",
  "topics": [
   {
    "name": "독감",
@@ -493,47 +493,6 @@
    ]
   },
   {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "비만보다 무서운 ‘마른 당뇨’의 역습…식도암 사망 위험 무려 13배 [헬...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/03/20261203500236?wlog_tag3=naver",
-     "t": "2026-12-05T07:58:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "노보 노디스크, 경구용 오젬픽 25mg 고용량 FDA 승인…2형 당뇨 치료 옵...",
-     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550731",
-     "t": "2026-12-05T05:54:00+09:00",
-     "by": "kpanews.co.kr"
-    },
-    {
-     "title": "[초점] 혈당 만 낮추던 시대는 끝났다…당뇨·심장·신장 통합치료 부상",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=423378",
-     "t": "2026-12-04T11:08:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "'마른 당뇨'가 더 위험?… 저체중일수록 위장관암 사망 위험 높아",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70939",
-     "t": "2026-12-03T16:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "[Dr. 허지만의 진료실 이야기] 임신성 당뇨 검사가 지금의 형태로 정립...",
-     "link": "https://www.huffingtonpost.kr/article/262635",
-     "t": "2026-12-03T15:40:00+09:00",
-     "by": "huffingtonpost.kr"
-    }
-   ]
-  },
-  {
    "name": "코로나",
    "kind": "질환·증상",
    "count": 7,
@@ -571,6 +530,47 @@
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730610&ref=A",
      "t": "2026-12-04T21:37:00+09:00",
      "by": "kbs.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "비만보다 무서운 ‘마른 당뇨’의 역습…식도암 사망 위험 무려 13배 [헬...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/03/20261203500236?wlog_tag3=naver",
+     "t": "2026-12-05T07:58:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "노보 노디스크, 경구용 오젬픽 25mg 고용량 FDA 승인…2형 당뇨 치료 옵...",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550731",
+     "t": "2026-12-05T05:54:00+09:00",
+     "by": "kpanews.co.kr"
+    },
+    {
+     "title": "[초점] 혈당 만 낮추던 시대는 끝났다…당뇨·심장·신장 통합치료 부상",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=423378",
+     "t": "2026-12-04T11:08:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "'마른 당뇨'가 더 위험?… 저체중일수록 위장관암 사망 위험 높아",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70939",
+     "t": "2026-12-03T16:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "[Dr. 허지만의 진료실 이야기] 임신성 당뇨 검사가 지금의 형태로 정립...",
+     "link": "https://www.huffingtonpost.kr/article/262635",
+     "t": "2026-12-03T15:40:00+09:00",
+     "by": "huffingtonpost.kr"
     }
    ]
   },

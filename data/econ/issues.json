@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:08:34.477098+09:00",
+ "updated": "2026-12-05T16:29:35.519878+09:00",
  "all": [
   {
    "name": "경기남부광역철도",
@@ -40,8 +40,20 @@
   },
   {
    "name": "철도",
-   "count": 34,
+   "count": 36,
    "items": [
+    {
+     "title": "철도 망 확충 넘어 도시공간 재편… 서울 서북·서남권 균형발전 발판",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454960",
+     "t": "2026-12-05T16:22:00+09:00",
+     "by": "newscj.com"
+    },
+    {
+     "title": "‘제5차 국가철도망’ 계획 공개…신규 철도 75개 확충",
+     "link": "https://www.sedaily.com/article/20123143?ref=naver",
+     "t": "2026-12-05T16:12:00+09:00",
+     "by": "sedaily.com"
+    },
     {
      "title": "공영민 고흥군수, 철도 유치 총력 결실…고흥 우주선 철도 국가계획안 ...",
      "link": "https://www.joongangenews.com/news/articleView.html?idxno=569131",
@@ -59,18 +71,6 @@
      "link": "https://www.kpinews.kr/newsView/1065594971192146",
      "t": "2026-12-05T16:01:00+09:00",
      "by": "kpinews.kr"
-    },
-    {
-     "title": "경북, 5차 국가 철도 망 11개 노선 반영...민주당도 환영",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122962",
-     "t": "2026-12-05T15:56:00+09:00",
-     "by": "bbsi.co.kr"
-    },
-    {
-     "title": "송형곤 의장, 1조2000억원 규모 고흥 우주선 철도 국가계획안 반영 환영",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=569130",
-     "t": "2026-12-05T15:52:00+09:00",
-     "by": "joongangenews.com"
     }
    ]
   },
@@ -112,8 +112,14 @@
   },
   {
    "name": "비트코인",
-   "count": 21,
+   "count": 20,
    "items": [
+    {
+     "title": "AI·양자컴 보안 위협에 ‘비트코인’ 흔들…美 금리인상까지 겹악재",
+     "link": "https://www.sedaily.com/article/20123138?ref=naver",
+     "t": "2026-12-05T16:08:00+09:00",
+     "by": "sedaily.com"
+    },
     {
      "title": "[서학개미 레이더] 코스피 5% 급락 여진…비트코인 4만 4,000달러대로",
      "link": "http://coinreaders.com/276198",
@@ -137,12 +143,6 @@
      "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043171",
      "t": "2026-12-05T12:10:00+09:00",
      "by": "kihoilbo.co.kr"
-    },
-    {
-     "title": "나스닥 2% 넘게 급락‥비트코인 5만 달러 붕괴",
-     "link": "https://imnews.imbc.com/replay/2026/nw1200/article/6871171_36967.html",
-     "t": "2026-12-05T11:52:00+09:00",
-     "by": "imnews.imbc.com"
     }
    ]
   },
@@ -183,8 +183,44 @@
    ]
   },
   {
+   "name": "금리",
+   "count": 17,
+   "items": [
+    {
+     "title": "\"주담대 금리 7% 넘을 수도\"…서울 집값 하락세 이어지나",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890763",
+     "t": "2026-12-05T16:24:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
+    {
+     "title": "트럼프 “ 금리 올리면 경제 죽어”…블랙아웃 기간에 워시 통화 폭로",
+     "link": "https://www.sedaily.com/article/20123140?ref=naver",
+     "t": "2026-12-05T16:09:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "뉴욕 증시 일제히 하락...트럼프 \"연준 금리 인하해야\"",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612051413214131",
+     "t": "2026-12-05T14:13:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "혼돈의 월가…닷컴버블이냐 금리 쇼크냐 [US REPORT]",
+     "link": "https://www.mk.co.kr/article/12220231",
+     "t": "2026-12-05T13:01:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "[속보] 트럼프 “연준 사고방식 바꿔야”... 금리 인하 노골적 압박",
+     "link": "https://www.munhwa.com/article/11636473?ref=naver",
+     "t": "2026-12-05T12:56:00+09:00",
+     "by": "munhwa.com"
+    }
+   ]
+  },
+  {
    "name": "엔비디아",
-   "count": 15,
+   "count": 14,
    "items": [
     {
      "title": "뉴욕증시 일제히 하락…엔비디아·오픈AI '겹악재'",
@@ -215,42 +251,6 @@
      "link": "https://news.jtbc.co.kr/article/NB12331490?influxDiv=NAVER",
      "t": "2026-12-05T09:59:00+09:00",
      "by": "jtbc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "금리",
-   "count": 17,
-   "items": [
-    {
-     "title": "뉴욕 증시 일제히 하락...트럼프 \"연준 금리 인하해야\"",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612051413214131",
-     "t": "2026-12-05T14:13:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "혼돈의 월가…닷컴버블이냐 금리 쇼크냐 [US REPORT]",
-     "link": "https://www.mk.co.kr/article/12220231",
-     "t": "2026-12-05T13:01:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "[속보] 트럼프 “연준 사고방식 바꿔야”... 금리 인하 노골적 압박",
-     "link": "https://www.munhwa.com/article/11636473?ref=naver",
-     "t": "2026-12-05T12:56:00+09:00",
-     "by": "munhwa.com"
-    },
-    {
-     "title": "트럼프, 연준에 금리 인하 압박 “美 성장률 20%도 가능”",
-     "link": "https://biz.heraldcorp.com/article/10960023?ref=naver",
-     "t": "2026-12-05T12:04:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "경상수지 흑자 신기록 이어질까… 美 연준 금리 인상도 주목",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454893",
-     "t": "2026-12-05T11:02:00+09:00",
-     "by": "newscj.com"
     }
    ]
   }

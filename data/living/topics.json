@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:10:55.983811+09:00",
+ "updated": "2026-12-05T13:10:50.770685+09:00",
  "topics": [
   {
    "name": "김장",
@@ -242,9 +242,15 @@
   {
    "name": "곰팡이",
    "kind": "청소·세탁",
-   "count": 3,
+   "count": 4,
    "angles": [],
    "items": [
+    {
+     "title": "\"왜 이걸 이제 알았을까요\" 욕실 곰팡이에 딱풀 바르자 벌어진 놀라운 ...",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773180",
+     "t": "2026-12-05T12:36:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "'AOA 출신' 초아, 38년 된 구옥 이사 후 충격→벽마다 곰팡이·누수까지...",
      "link": "https://www.tvreport.co.kr/entertainment/article/1096295/",
@@ -496,28 +502,6 @@
    ]
   },
   {
-   "name": "얼룩",
-   "kind": "청소·세탁",
-   "count": 2,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "[위키 꿀팁 ] 김 서린 거울에 '스퀴지'를 대 보세요…얼룩을 닦는 일이 줄...",
-     "link": "https://www.wikitree.co.kr/articles/1180238",
-     "t": "2026-12-03T22:10:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "겨울 코트 얼룩 하나 때문에 세탁 소?…집에서 부분 세탁 하는 법",
-     "link": "https://www.khan.co.kr/article/202612021234001",
-     "t": "2026-12-02T12:34:00+09:00",
-     "by": "khan.co.kr"
-    }
-   ]
-  },
-  {
    "name": "이사",
    "kind": "정리·수납",
    "count": 2,
@@ -628,6 +612,22 @@
      "link": "https://www.joongdo.co.kr/web/view.php?key=20261130010010459",
      "t": "2026-12-02T14:22:00+09:00",
      "by": "joongdo.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "얼룩",
+   "kind": "청소·세탁",
+   "count": 1,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "[위키 꿀팁 ] 김 서린 거울에 '스퀴지'를 대 보세요…얼룩을 닦는 일이 줄...",
+     "link": "https://www.wikitree.co.kr/articles/1180238",
+     "t": "2026-12-03T22:10:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },

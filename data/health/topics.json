@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T10:08:32.387647+09:00",
+ "updated": "2026-12-05T11:08:41.236862+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 41,
+   "count": 37,
    "angles": [
     "에 좋은",
     "부작용"
@@ -45,13 +45,19 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 26,
+   "count": 27,
    "angles": [
     "에 좋은",
     "먹는 법",
     "효능"
    ],
    "items": [
+    {
+     "title": "“혈당 관리는 치매 예방에도 중요”…중년의 뇌 건강 관리법",
+     "link": "https://kormedi.com/?p=2919247",
+     "t": "2026-12-05T11:06:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "건강검진 ' 혈당 변화'가 췌장암 신호일 수도",
      "link": "https://www.sisajournal.com/news/articleView.html?idxno=396264",
@@ -74,12 +80,6 @@
      "title": "밥에 곁들여 먹으면 특히 도움 된다… 혈당 딱 잡아주는 '이 채소'",
      "link": "https://www.wikitree.co.kr/articles/1180391",
      "t": "2026-12-04T17:30:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "혈당 잡는 데 효과적… 겨울에 먹으면 더 좋은 ' 음식 ' 2가지",
-     "link": "https://www.wikitree.co.kr/articles/1180369",
-     "t": "2026-12-04T17:00:00+09:00",
      "by": "wikitree.co.kr"
     }
    ]
@@ -128,7 +128,7 @@
   {
    "name": "수면",
    "kind": "운동·생활",
-   "count": 17,
+   "count": 16,
    "angles": [
     "부작용"
    ],
@@ -162,47 +162,6 @@
      "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=403562",
      "t": "2026-12-04T10:14:00+09:00",
      "by": "fntoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 16,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "양치할 때 피 나는 잇몸, 그냥 넘기면 안되는 뜻밖의 이유…‘고혈압’...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/03/20261203500229?wlog_tag3=naver",
-     "t": "2026-12-04T22:30:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "고혈압 기준 미만에서도 혈압 높으면 죽상경화 더 진행",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629543",
-     "t": "2026-12-04T18:04:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "고혈압·당뇨병 초기 증상 없는 경우 많아…정기 건강검진으로 관리 해야",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=97536",
-     "t": "2026-12-04T13:08:00+09:00",
-     "by": "eroun.net"
-    },
-    {
-     "title": "우리 동네 고혈압·당뇨병 관리센터 언제 생기나",
-     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261922",
-     "t": "2026-12-04T11:40:00+09:00",
-     "by": "womaneconomy.co.kr"
-    },
-    {
-     "title": "고혈압·당뇨병 유발하는 '부신 종양'… 등쪽으로 접근해 최소침습 수술",
-     "link": "https://www.ikunkang.com/news/articleView.html?idxno=51962",
-     "t": "2026-12-04T09:00:00+09:00",
-     "by": "ikunkang.com"
     }
    ]
   },
@@ -331,43 +290,43 @@
    ]
   },
   {
-   "name": "당뇨",
+   "name": "고혈압",
    "kind": "질환·증상",
-   "count": 11,
+   "count": 12,
    "angles": [
     "부작용",
     "에 좋은"
    ],
    "items": [
     {
-     "title": "비만보다 무서운 ‘마른 당뇨’의 역습…식도암 사망 위험 무려 13배 [헬...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/03/20261203500236?wlog_tag3=naver",
-     "t": "2026-12-05T07:58:00+09:00",
+     "title": "양치할 때 피 나는 잇몸, 그냥 넘기면 안되는 뜻밖의 이유…‘고혈압’...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/03/20261203500229?wlog_tag3=naver",
+     "t": "2026-12-04T22:30:00+09:00",
      "by": "seoul.co.kr"
     },
     {
-     "title": "노보 노디스크, 경구용 오젬픽 25mg 고용량 FDA 승인…2형 당뇨 치료 옵...",
-     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550731",
-     "t": "2026-12-05T05:54:00+09:00",
-     "by": "kpanews.co.kr"
+     "title": "고혈압 기준 미만에서도 혈압 높으면 죽상경화 더 진행",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629543",
+     "t": "2026-12-04T18:04:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "[초점] 혈당 만 낮추던 시대는 끝났다…당뇨·심장·신장 통합치료 부상",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=423378",
-     "t": "2026-12-04T11:08:00+09:00",
-     "by": "medipana.com"
+     "title": "고혈압·당뇨병 초기 증상 없는 경우 많아…정기 건강검진으로 관리 해야",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=97536",
+     "t": "2026-12-04T13:08:00+09:00",
+     "by": "eroun.net"
     },
     {
-     "title": "'마른 당뇨'가 더 위험?… 저체중일수록 위장관암 사망 위험 높아",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70939",
-     "t": "2026-12-03T16:00:00+09:00",
-     "by": "hidoc.co.kr"
+     "title": "우리 동네 고혈압·당뇨병 관리센터 언제 생기나",
+     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261922",
+     "t": "2026-12-04T11:40:00+09:00",
+     "by": "womaneconomy.co.kr"
     },
     {
-     "title": "[Dr. 허지만의 진료실 이야기] 임신성 당뇨 검사가 지금의 형태로 정립...",
-     "link": "https://www.huffingtonpost.kr/article/262635",
-     "t": "2026-12-03T15:40:00+09:00",
-     "by": "huffingtonpost.kr"
+     "title": "고혈압·당뇨병 유발하는 '부신 종양'… 등쪽으로 접근해 최소침습 수술",
+     "link": "https://www.ikunkang.com/news/articleView.html?idxno=51962",
+     "t": "2026-12-04T09:00:00+09:00",
+     "by": "ikunkang.com"
     }
    ]
   },
@@ -453,6 +412,47 @@
    ]
   },
   {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "“혈당 관리는 치매 예방에도 중요”…중년의 뇌 건강 관리법",
+     "link": "https://kormedi.com/?p=2919247",
+     "t": "2026-12-05T11:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "60세 이상 당뇨병 환자, 혈액 속 ‘이 단백질’ 높으면⋯치매 위험 4배",
+     "link": "https://kormedi.com/?p=2919230",
+     "t": "2026-12-05T10:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "[초점] 비만약의 치매 치료 도전…임상 실패에도 연구는 계속된다",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=423441",
+     "t": "2026-12-05T08:48:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "입술에 자꾸 물집 잡히는 사람, 치매 위험 높다?",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=581118&class=27&grp=",
+     "t": "2026-12-04T12:32:00+09:00",
+     "by": "joseilbo.com"
+    },
+    {
+     "title": "[허프 US] 하루 커피 한 잔, 치매 예방에 도움 된다 : 너무 많이 마실 필...",
+     "link": "https://www.huffingtonpost.kr/article/262666",
+     "t": "2026-12-04T11:06:00+09:00",
+     "by": "huffingtonpost.kr"
+    }
+   ]
+  },
+  {
    "name": "다이어트",
    "kind": "운동·생활",
    "count": 8,
@@ -494,9 +494,50 @@
    ]
   },
   {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "비만보다 무서운 ‘마른 당뇨’의 역습…식도암 사망 위험 무려 13배 [헬...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/03/20261203500236?wlog_tag3=naver",
+     "t": "2026-12-05T07:58:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "노보 노디스크, 경구용 오젬픽 25mg 고용량 FDA 승인…2형 당뇨 치료 옵...",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550731",
+     "t": "2026-12-05T05:54:00+09:00",
+     "by": "kpanews.co.kr"
+    },
+    {
+     "title": "[초점] 혈당 만 낮추던 시대는 끝났다…당뇨·심장·신장 통합치료 부상",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=423378",
+     "t": "2026-12-04T11:08:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "'마른 당뇨'가 더 위험?… 저체중일수록 위장관암 사망 위험 높아",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70939",
+     "t": "2026-12-03T16:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "[Dr. 허지만의 진료실 이야기] 임신성 당뇨 검사가 지금의 형태로 정립...",
+     "link": "https://www.huffingtonpost.kr/article/262635",
+     "t": "2026-12-03T15:40:00+09:00",
+     "by": "huffingtonpost.kr"
+    }
+   ]
+  },
+  {
    "name": "유산균",
    "kind": "영양제",
-   "count": 8,
+   "count": 7,
    "angles": [],
    "items": [
     {
@@ -528,87 +569,6 @@
      "link": "https://www.lawissue.co.kr/view.php?ud=202612021725183047f4ab64559d_12",
      "t": "2026-12-02T17:26:00+09:00",
      "by": "lawissue.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "60세 이상 당뇨병 환자, 혈액 속 ‘이 단백질’ 높으면⋯치매 위험 4배",
-     "link": "https://kormedi.com/?p=2919230",
-     "t": "2026-12-05T10:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "[초점] 비만약의 치매 치료 도전…임상 실패에도 연구는 계속된다",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=423441",
-     "t": "2026-12-05T08:48:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "입술에 자꾸 물집 잡히는 사람, 치매 위험 높다?",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=581118&class=27&grp=",
-     "t": "2026-12-04T12:32:00+09:00",
-     "by": "joseilbo.com"
-    },
-    {
-     "title": "[허프 US] 하루 커피 한 잔, 치매 예방에 도움 된다 : 너무 많이 마실 필...",
-     "link": "https://www.huffingtonpost.kr/article/262666",
-     "t": "2026-12-04T11:06:00+09:00",
-     "by": "huffingtonpost.kr"
-    },
-    {
-     "title": "뇌졸중 겪고 회복하면 안심해도 될까⋯치매 위험 여전히 두 배 이상",
-     "link": "https://kormedi.com/?p=2918139",
-     "t": "2026-12-03T19:02:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "[헬스&라이프] “부모에겐 감기 , 아이에겐 폐렴”…겨울철 RSV 감염 주의...",
-     "link": "https://www.ddaily.co.kr/page/view/2026120312082075462",
-     "t": "2026-12-05T08:00:00+09:00",
-     "by": "ddaily.co.kr"
-    },
-    {
-     "title": "감기· 독감 만 조심하면 되는 줄 알았는데… 4주 만에 환자 2배 넘게 늘어...",
-     "link": "https://www.wikitree.co.kr/articles/1180515",
-     "t": "2026-12-04T21:20:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[SD 장충 인터뷰] “실바 감기 기운, 이제 괜찮아졌다” 2라운드 컨디션...",
-     "link": "https://sports.donga.com/sports/article/all/20261203/135140200/1",
-     "t": "2026-12-03T18:49:00+09:00",
-     "by": "sports.donga.com"
-    },
-    {
-     "title": "감기 나은 아이, TV 소리 자꾸 키운다면…'통증 없는 중이염' 의심",
-     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34191",
-     "t": "2026-12-03T09:30:00+09:00",
-     "by": "jhealthmedia.joins.com"
-    },
-    {
-     "title": "\"\"추위가 감기 부른다?\"...겨울철 목도리 내리면 벌어지는 일",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769887",
-     "t": "2026-12-02T12:14:00+09:00",
-     "by": "gukjenews.com"
     }
    ]
   },
@@ -695,6 +655,87 @@
    ]
   },
   {
+   "name": "코로나",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "부작용",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "코로나19 새 변이 '페리조브' 확산…미국 검체 20% 차지, 백신 효과는?",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633699",
+     "t": "2026-12-05T10:40:00+09:00",
+     "by": "cbci.co.kr"
+    },
+    {
+     "title": "북미서 코로나19 새 변이 '페리조브' 확산…WHO \"추가 공중보건 위험 낮...",
+     "link": "https://view.asiae.co.kr/article/2026120509591268353",
+     "t": "2026-12-05T09:59:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "“코로나 때만큼 아파요”…독감 환자 6주 연속 증가",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730851&ref=A",
+     "t": "2026-12-05T06:43:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "“코로나 때만큼 아파요”…독감 환자 6주 연속 증가",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730610&ref=A",
+     "t": "2026-12-04T21:37:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "임신부 코로나19 입원 위험 약 4배…출산 뒤에도 피로·집중력 저하",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629298",
+     "t": "2026-12-03T17:08:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "[헬스&라이프] “부모에겐 감기 , 아이에겐 폐렴”…겨울철 RSV 감염 주의...",
+     "link": "https://www.ddaily.co.kr/page/view/2026120312082075462",
+     "t": "2026-12-05T08:00:00+09:00",
+     "by": "ddaily.co.kr"
+    },
+    {
+     "title": "감기· 독감 만 조심하면 되는 줄 알았는데… 4주 만에 환자 2배 넘게 늘어...",
+     "link": "https://www.wikitree.co.kr/articles/1180515",
+     "t": "2026-12-04T21:20:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[SD 장충 인터뷰] “실바 감기 기운, 이제 괜찮아졌다” 2라운드 컨디션...",
+     "link": "https://sports.donga.com/sports/article/all/20261203/135140200/1",
+     "t": "2026-12-03T18:49:00+09:00",
+     "by": "sports.donga.com"
+    },
+    {
+     "title": "감기 나은 아이, TV 소리 자꾸 키운다면…'통증 없는 중이염' 의심",
+     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34191",
+     "t": "2026-12-03T09:30:00+09:00",
+     "by": "jhealthmedia.joins.com"
+    },
+    {
+     "title": "\"\"추위가 감기 부른다?\"...겨울철 목도리 내리면 벌어지는 일",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769887",
+     "t": "2026-12-02T12:14:00+09:00",
+     "by": "gukjenews.com"
+    }
+   ]
+  },
+  {
    "name": "골다공증",
    "kind": "질환·증상",
    "count": 5,
@@ -776,86 +817,6 @@
    ]
   },
   {
-   "name": "유방암",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "[ESMO Asia 2026] 엔허투 조기 유방암 보조요법, 아시아에서도 효과적",
-     "link": "http://www.newsmp.com/news/articleView.html?idxno=259714",
-     "t": "2026-12-04T12:50:00+09:00",
-     "by": "newsmp.com"
-    },
-    {
-     "title": "여성암 1위 유방암, 식탁에서 막는다?⋯자주 챙겨 먹어야 할 음식",
-     "link": "https://kormedi.com/?p=2918418",
-     "t": "2026-12-04T10:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "삼중음성 유방암 1차 뚫은 '트로델비'…국내 ADC 시장 선점",
-     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172289&ref=naverpc",
-     "t": "2026-12-02T12:06:00+09:00",
-     "by": "medicaltimes.com"
-    },
-    {
-     "title": "길리어드, ‘트로델비’ 전이성 삼중음성 유방암 1차 치료 허가",
-     "link": "https://www.medigatenews.com/news/3768803033",
-     "t": "2026-12-02T11:34:00+09:00",
-     "by": "medigatenews.com"
-    },
-    {
-     "title": "길리어드 ADC '트로델비', 전이성 삼중음성 유방암 1차 치료 허가",
-     "link": "https://www.pharmnews.com/news/articleView.html?idxno=308529",
-     "t": "2026-12-02T10:38:00+09:00",
-     "by": "pharmnews.com"
-    }
-   ]
-  },
-  {
-   "name": "코로나",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "북미서 코로나19 새 변이 '페리조브' 확산…WHO \"추가 공중보건 위험 낮...",
-     "link": "https://view.asiae.co.kr/article/2026120509591268353",
-     "t": "2026-12-05T09:59:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "“코로나 때만큼 아파요”…독감 환자 6주 연속 증가",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730851&ref=A",
-     "t": "2026-12-05T06:43:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "“코로나 때만큼 아파요”…독감 환자 6주 연속 증가",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730610&ref=A",
-     "t": "2026-12-04T21:37:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "임신부 코로나19 입원 위험 약 4배…출산 뒤에도 피로·집중력 저하",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629298",
-     "t": "2026-12-03T17:08:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "美 독감 이어 코로나19 확산… 새 변이 'PJ.2.1' 부상",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454404",
-     "t": "2026-12-03T13:46:00+09:00",
-     "by": "newscj.com"
-    }
-   ]
-  },
-  {
    "name": "우유",
    "kind": "식품·제철",
    "count": 4,
@@ -887,6 +848,40 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70853",
      "t": "2026-12-02T17:00:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "유방암",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "[ESMO Asia 2026] 엔허투 조기 유방암 보조요법, 아시아에서도 효과적",
+     "link": "http://www.newsmp.com/news/articleView.html?idxno=259714",
+     "t": "2026-12-04T12:50:00+09:00",
+     "by": "newsmp.com"
+    },
+    {
+     "title": "여성암 1위 유방암, 식탁에서 막는다?⋯자주 챙겨 먹어야 할 음식",
+     "link": "https://kormedi.com/?p=2918418",
+     "t": "2026-12-04T10:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "삼중음성 유방암 1차 뚫은 '트로델비'…국내 ADC 시장 선점",
+     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172289&ref=naverpc",
+     "t": "2026-12-02T12:06:00+09:00",
+     "by": "medicaltimes.com"
+    },
+    {
+     "title": "길리어드, ‘트로델비’ 전이성 삼중음성 유방암 1차 치료 허가",
+     "link": "https://www.medigatenews.com/news/3768803033",
+     "t": "2026-12-02T11:34:00+09:00",
+     "by": "medigatenews.com"
     }
    ]
   },
@@ -1089,22 +1084,24 @@
    ]
   },
   {
-   "name": "관절염",
-   "kind": "질환·증상",
+   "name": "김치",
+   "kind": "식품·제철",
    "count": 2,
-   "angles": [],
+   "angles": [
+    "효능"
+   ],
    "items": [
     {
-     "title": "\"아침마다 손가락 뻣뻣\"…관절염 아닌 '이 질환 '?",
-     "link": "https://www.newsis.com/view/NISX20261203_0003894100",
-     "t": "2026-12-03T13:01:00+09:00",
-     "by": "newsis.com"
+     "title": "알고보면 놀라운 김치의 효능 3가지 / 건강과 지혜 담긴 발효과학의 결...",
+     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37155",
+     "t": "2026-12-04T10:46:00+09:00",
+     "by": "topclass.chosun.com"
     },
     {
-     "title": "빔젤릭스, 건선성 관절염 및 강직성 척추염 치료까지 급여 확대",
-     "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200378",
-     "t": "2026-12-02T11:04:00+09:00",
-     "by": "doctorsnews.co.kr"
+     "title": "[리얼푸드] 항암부터 면역 기능까지…이왕이면 ‘이 김치’",
+     "link": "https://www.realfoods.co.kr/article/10957627?ref=naver",
+     "t": "2026-12-03T09:46:00+09:00",
+     "by": "realfoods.co.kr"
     }
    ]
   }

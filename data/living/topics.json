@@ -1,15 +1,33 @@
 {
- "updated": "2026-12-06T08:04:58.382651+09:00",
+ "updated": "2026-12-06T09:08:34.218095+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 248,
+   "count": 251,
    "angles": [
     "절약",
     "주의"
    ],
    "items": [
+    {
+     "title": "보은군드림스타트, 우당고택서 가족 김장 체험…20가구 40여 명 참여",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3772076",
+     "t": "2026-12-06T09:08:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "김장 김치 과자부터 삼계탕라면까지…전통 맛 입은 식품가",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026120414485883021",
+     "t": "2026-12-06T08:44:00+09:00",
+     "by": "newsway.co.kr"
+    },
+    {
+     "title": "모아그룹, 김장 김치 4.5톤 기탁…전남광주 이웃에 온정",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090314",
+     "t": "2026-12-06T08:30:00+09:00",
+     "by": "jnilbo.com"
+    },
     {
      "title": "KFCEO 봉사위원회, 아동들과 김장 나눔…겨울철 식생활 지원",
      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091580",
@@ -21,36 +39,24 @@
      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091475",
      "t": "2026-12-06T07:00:00+09:00",
      "by": "shinailbo.co.kr"
-    },
-    {
-     "title": "대한장애인체육회, 노사 함께 김장 나눔 봉사활동 펼쳐",
-     "link": "https://www.xportsnews.com/article/2226042",
-     "t": "2026-12-06T02:59:00+09:00",
-     "by": "xportsnews.com"
-    },
-    {
-     "title": "가스안전공사 ' 김장 나눔 봉사활동' 수행",
-     "link": "https://www.todayenergy.kr/news/articleView.html?idxno=306558",
-     "t": "2026-12-05T23:34:00+09:00",
-     "by": "todayenergy.kr"
-    },
-    {
-     "title": "마산 정법사, 어린이 고사리손으로 버무린 '자비의 김장 나눔' 축제 봉행",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122991",
-     "t": "2026-12-05T22:42:00+09:00",
-     "by": "bbsi.co.kr"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 27,
+   "count": 28,
    "angles": [
     "주의",
     "절약"
    ],
    "items": [
+    {
+     "title": "겨울 문턱에 보일러· 난방 매트 민원 급증…세금 환급 수수료 분쟁도 잇...",
+     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769778",
+     "t": "2026-12-06T08:36:00+09:00",
+     "by": "consumernews.co.kr"
+    },
     {
      "title": "방울토마토 생장점 따라 오르내리는 겨울 난방 덕트",
      "link": "https://www.vegannews.co.kr/news/article.html?no=417112",
@@ -74,12 +80,6 @@
      "link": "https://www.cstimes.com/news/articleView.html?idxno=730770",
      "t": "2026-12-05T15:54:00+09:00",
      "by": "cstimes.com"
-    },
-    {
-     "title": "산골집 코클, 관솔불로 조명과 부분 난방",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=416841",
-     "t": "2026-12-05T14:54:00+09:00",
-     "by": "vegannews.co.kr"
     }
    ]
   },
@@ -164,7 +164,7 @@
   {
    "name": "트리",
    "kind": "인테리어·가구",
-   "count": 10,
+   "count": 8,
    "angles": [
     "방법"
    ],
@@ -324,6 +324,34 @@
    ]
   },
   {
+   "name": "보일러",
+   "kind": "계절 살림",
+   "count": 3,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "겨울 문턱에 보일러· 난방 매트 민원 급증…세금 환급 수수료 분쟁도 잇...",
+     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769778",
+     "t": "2026-12-06T08:36:00+09:00",
+     "by": "consumernews.co.kr"
+    },
+    {
+     "title": "보일러 온도 높여도 안 따뜻하다면…이것부터 확인하세요 [위키 꿀팁 ]",
+     "link": "https://www.wikitree.co.kr/articles/1180185",
+     "t": "2026-12-05T12:00:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "연탄재 치우던 시절 지나, '보일러 없는 아파트' 시대로",
+     "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113392",
+     "t": "2026-12-04T08:22:00+09:00",
+     "by": "aptn.co.kr"
+    }
+   ]
+  },
+  {
    "name": "에너지바우처",
    "kind": "생활비·절약",
    "count": 3,
@@ -350,28 +378,28 @@
    ]
   },
   {
-   "name": "크리스마스 트리",
-   "kind": "인테리어·가구",
+   "name": "이사",
+   "kind": "정리·수납",
    "count": 3,
    "angles": [],
    "items": [
     {
-     "title": "반짝임 가득한 겨울밤, 서울 호텔 크리스마스 트리 스폿 5",
-     "link": "https://www.vogue.co.kr/2026/12/04/%eb%b0%98%ec%a7%9d%ec%9e%84-%ea%b0%80%eb%93%9d%ed%95%9c-%ea%b2%a8%ec%9a%b8%eb%b0%a4-%ec%84%9c%ec%9a%b8-%ed%98%b8%ed%85%94-%ed%81%ac%eb%a6%ac%ec%8a%a4%eb%a7%88%ec%8a%a4-%ed%8a%b8%eb%a6%ac-%ec%8a%a4/?utm_source=naver&utm_medium=partnership",
-     "t": "2026-12-04T12:58:00+09:00",
-     "by": "vogue.co.kr"
+     "title": "이사 줄자 '집콕 소비' 노린다…가구 3사 전략 대전환",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026120412533398435",
+     "t": "2026-12-06T08:50:00+09:00",
+     "by": "newsway.co.kr"
     },
     {
-     "title": "켄싱턴호텔앤리조트, 지역색 살린 크리스마스 트리 선보여…지점별 차...",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065539946698082",
-     "t": "2026-12-04T00:22:00+09:00",
-     "by": "megaeconomy.co.kr"
+     "title": "'AOA 출신' 초아, 38년 된 구옥 이사 후 충격→벽마다 곰팡이·누수까지...",
+     "link": "https://www.tvreport.co.kr/entertainment/article/1096295/",
+     "t": "2026-12-05T12:01:00+09:00",
+     "by": "tvreport.co.kr"
     },
     {
-     "title": "켄싱턴호텔앤리조트, 지점별 개성 담은 크리스마스 트리 선봬",
-     "link": "https://thetracker.co.kr/View.aspx?No=4341025",
-     "t": "2026-12-03T08:25:00+09:00",
-     "by": "thetracker.co.kr"
+     "title": "딥블루닷 싱클리 이승곤 이사 \"AI 기업의 진짜 경쟁력은 'AI 밖'에 있다\"",
+     "link": "http://www.ktnews.com/news/articleView.html?idxno=150705",
+     "t": "2026-12-04T14:56:00+09:00",
+     "by": "ktnews.com"
     }
    ]
   },
@@ -401,48 +429,6 @@
      "link": "https://www.yna.co.kr/view/AKR20261203091300030?input=1195m",
      "t": "2026-12-03T11:32:00+09:00",
      "by": "yna.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "보일러",
-   "kind": "계절 살림",
-   "count": 2,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "보일러 온도 높여도 안 따뜻하다면…이것부터 확인하세요 [위키 꿀팁 ]",
-     "link": "https://www.wikitree.co.kr/articles/1180185",
-     "t": "2026-12-05T12:00:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "연탄재 치우던 시절 지나, '보일러 없는 아파트' 시대로",
-     "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113392",
-     "t": "2026-12-04T08:22:00+09:00",
-     "by": "aptn.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "이사",
-   "kind": "정리·수납",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "'AOA 출신' 초아, 38년 된 구옥 이사 후 충격→벽마다 곰팡이·누수까지...",
-     "link": "https://www.tvreport.co.kr/entertainment/article/1096295/",
-     "t": "2026-12-05T12:01:00+09:00",
-     "by": "tvreport.co.kr"
-    },
-    {
-     "title": "딥블루닷 싱클리 이승곤 이사 \"AI 기업의 진짜 경쟁력은 'AI 밖'에 있다\"",
-     "link": "http://www.ktnews.com/news/articleView.html?idxno=150705",
-     "t": "2026-12-04T14:56:00+09:00",
-     "by": "ktnews.com"
     }
    ]
   },
@@ -485,6 +471,26 @@
      "link": "https://www.meconomynews.com/news/articleView.html?idxno=204504",
      "t": "2026-12-04T02:10:00+09:00",
      "by": "meconomynews.com"
+    }
+   ]
+  },
+  {
+   "name": "크리스마스 트리",
+   "kind": "인테리어·가구",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "반짝임 가득한 겨울밤, 서울 호텔 크리스마스 트리 스폿 5",
+     "link": "https://www.vogue.co.kr/2026/12/04/%eb%b0%98%ec%a7%9d%ec%9e%84-%ea%b0%80%eb%93%9d%ed%95%9c-%ea%b2%a8%ec%9a%b8%eb%b0%a4-%ec%84%9c%ec%9a%b8-%ed%98%b8%ed%85%94-%ed%81%ac%eb%a6%ac%ec%8a%a4%eb%a7%88%ec%8a%a4-%ed%8a%b8%eb%a6%ac-%ec%8a%a4/?utm_source=naver&utm_medium=partnership",
+     "t": "2026-12-04T12:58:00+09:00",
+     "by": "vogue.co.kr"
+    },
+    {
+     "title": "켄싱턴호텔앤리조트, 지역색 살린 크리스마스 트리 선보여…지점별 차...",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065539946698082",
+     "t": "2026-12-04T00:22:00+09:00",
+     "by": "megaeconomy.co.kr"
     }
    ]
   },

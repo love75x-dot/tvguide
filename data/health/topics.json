@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T08:04:58.382651+09:00",
+ "updated": "2026-12-06T09:08:34.218095+09:00",
  "topics": [
   {
    "name": "독감",
@@ -166,6 +166,48 @@
    ]
   },
   {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 13,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "진료실 혈압과 집 혈압이 다르다면…백의·가면고혈압 점검",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01226726645675896&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-06T09:05:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "어린이 에너지음료 한 번만 마셔도 혈압 상승…심혈관 영향 우려",
+     "link": "https://www.segye.com/newsView/20261205503185?OutUrl=naver",
+     "t": "2026-12-05T09:55:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "공부할 때 찾는 카페인 음료… 소아·청소년 혈압 높일 수도",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71000",
+     "t": "2026-12-05T08:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "증상 없어도 안심 금물…추워질수록 ‘고 혈압 ’ 확인해야 [e건강~쏙]",
+     "link": "https://www.etoday.co.kr/news/view/2656899",
+     "t": "2026-12-05T06:00:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "어린이·청소년, 에너지음료 한 번 마신 뒤 4시간에도 혈압 높아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629607",
+     "t": "2026-12-04T19:20:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "단백질",
    "kind": "영양제",
    "count": 12,
@@ -202,48 +244,6 @@
      "link": "https://www.viva100.com/article/20261204500377",
      "t": "2026-12-04T11:14:00+09:00",
      "by": "viva100.com"
-    }
-   ]
-  },
-  {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 12,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "어린이 에너지음료 한 번만 마셔도 혈압 상승…심혈관 영향 우려",
-     "link": "https://www.segye.com/newsView/20261205503185?OutUrl=naver",
-     "t": "2026-12-05T09:55:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "공부할 때 찾는 카페인 음료… 소아·청소년 혈압 높일 수도",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71000",
-     "t": "2026-12-05T08:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "증상 없어도 안심 금물…추워질수록 ‘고 혈압 ’ 확인해야 [e건강~쏙]",
-     "link": "https://www.etoday.co.kr/news/view/2656899",
-     "t": "2026-12-05T06:00:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "어린이·청소년, 에너지음료 한 번 마신 뒤 4시간에도 혈압 높아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629607",
-     "t": "2026-12-04T19:20:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "청소년, 에너지음료 한 잔에 혈압 ‘껑충’… 카페인 안전 기준 이내여...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402833.html",
-     "t": "2026-12-04T18:21:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -723,6 +723,35 @@
    ]
   },
   {
+   "name": "노로바이러스",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "겨울철 노로바이러스 주의...제주도, 식중독 예방 위생점검 강화",
+     "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603280",
+     "t": "2026-12-06T09:00:00+09:00",
+     "by": "headlinejeju.co.kr"
+    },
+    {
+     "title": "노로바이러스, 음식 넘어 '사람 간 전파'가 주범",
+     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94047",
+     "t": "2026-12-04T15:44:00+09:00",
+     "by": "thereport.co.kr"
+    },
+    {
+     "title": "포천시보건소, 겨울철 노로바이러스 감염 예방 위한 위생관리 당부",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027176",
+     "t": "2026-12-04T10:30:00+09:00",
+     "by": "m-i.kr"
+    }
+   ]
+  },
+  {
    "name": "녹차",
    "kind": "식품·제철",
    "count": 3,
@@ -919,24 +948,30 @@
    ]
   },
   {
-   "name": "노로바이러스",
+   "name": "지방간",
    "kind": "질환·증상",
-   "count": 2,
+   "count": 3,
    "angles": [
-    "에 좋은"
+    "부작용"
    ],
    "items": [
     {
-     "title": "노로바이러스, 음식 넘어 '사람 간 전파'가 주범",
-     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94047",
-     "t": "2026-12-04T15:44:00+09:00",
-     "by": "thereport.co.kr"
+     "title": "사흘 연속 과음했다고 지방간이?…연말 술자리 생존법 [건강팩트체크]",
+     "link": "https://www.donga.com/news/Health/article/all/20261204/135136068/2",
+     "t": "2026-12-06T09:01:00+09:00",
+     "by": "donga.com"
     },
     {
-     "title": "포천시보건소, 겨울철 노로바이러스 감염 예방 위한 위생관리 당부",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027176",
-     "t": "2026-12-04T10:30:00+09:00",
-     "by": "m-i.kr"
+     "title": "지방간에 과음 겹치면 '심장'도 위험… 심방세동 발생 가능성 27% 높아",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70960",
+     "t": "2026-12-04T19:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "지방간, 지방량보다 '염증·섬유화'가 더 위험…간외암 발생 위험도 높...",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=102608",
+     "t": "2026-12-03T11:54:00+09:00",
+     "by": "k-health.com"
     }
    ]
   },
@@ -1002,28 +1037,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629141",
      "t": "2026-12-03T12:48:00+09:00",
      "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "지방간",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "지방간에 과음 겹치면 '심장'도 위험… 심방세동 발생 가능성 27% 높아",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70960",
-     "t": "2026-12-04T19:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "지방간, 지방량보다 '염증·섬유화'가 더 위험…간외암 발생 위험도 높...",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=102608",
-     "t": "2026-12-03T11:54:00+09:00",
-     "by": "k-health.com"
     }
    ]
   }

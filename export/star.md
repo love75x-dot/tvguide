@@ -1,0 +1,55 @@
+# 오늘의 글감 · 연예·방송
+갱신: 2026-12-07 08:25 (한국 시간)
+## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
+- '1420만 유튜버' 햄지, ♥12년 연인과 결혼…임신 이어 겹경사 [전문] (기사 10건) https://news.nate.com/view/20261206n15887
+- "에스파 옆에 저 여자 누구야?" 충격적 등장에 난리더니…결국 활동 접... (기사 1건) https://news.nate.com/view/20261206n15351
+- 리센느 원이, 무대 실수 논란 인정하며 눈물…잠 포기하고 연습 도와준... (기사 3건) https://news.nate.com/view/20261206n15728
+- 배두나, '급속 노화 논란' 속 외모 소신 "굳이 가릴 필요 못 느껴…맨얼굴 ... (기사 2건) https://news.nate.com/view/20261206n13245
+- '35세' 조진세, 공개 열애하더니 '돌연 이별' 고백…김원훈 "집에서 혼자 ... (기사 1건) https://news.nate.com/view/20261206n15397
+- 지예은, ♥바타 품에 번쩍 안긴 웨딩 화보 "내 생애 가장 따뜻한 12월" (기사 2건) https://news.nate.com/view/20261206n12829
+- 안세영, 고기 없이 맨밥에 김·달걀에 빵 먹는 아침 루틴…365일 몸 가볍게... (기사 3건) https://news.nate.com/view/20261206n15129
+- 박보검 손 느리다고 불평하던 할머니, 10년 회춘 비주얼에 대만족 (보검매... (기사 1건) https://news.nate.com/view/20261206n14809
+- 송혜교·공유 같이 밥 먹은 브이로그 돌연 비공개…"업로더가 삭제" 불만 ... (기사 7건) https://news.nate.com/view/20261206n12403
+- 김종민은 예비아빠 되고 담배 끊었는데…김준호, 김지민 임신에도 전자담배... (기사 1건) https://news.nate.com/view/20261206n15349
+- '왕사남' 박지훈, 대상 '올해의 배우' 수상…천만 배우의 위엄 "행복한 ... (기사 4건) https://news.nate.com/view/20261206n15820
+- [단독]'결혼' 음문석 예비신부는 7살 연하 모델 김하얀…AAA서 공개 프러... (기사 4건) https://news.nate.com/view/20261206n13399
+- 김고은, 왜 머리 안 길렀나? 허리까지 내려오는 긴 생머리 역대급 비주얼 (기사 1건) https://news.nate.com/view/20261206n09579
+- 조윤희, 딸이 '전남편' 이동건 언급하자 얼굴 빨개졌다…"아빠는 안 그랬나... (기사 1건) https://news.nate.com/view/20261206n15010
+- 이동국 쌍둥이 설아 수아 맞아? "미국에서 이러고 놀아요" 못 알아보게 자... (기사 1건) https://news.nate.com/view/20261206n10349
+- 엔믹스, '뼈말라' 해원 홀로 블랙 스타킹…설윤 얼굴 클로즈업에 대만 팬... (기사 1건) https://news.nate.com/view/20261206n11070
+- 다영, 우주소녀 이미지 완전 지웠다…브라톱+면사포에 청바지 파격 퍼포먼... (기사 1건) https://news.nate.com/view/20261206n10934
+- 김우빈, 결혼 1년 만에→180도 변한 얼굴…"너무 야위었다" 누리꾼 시끌 (기사 2건) https://news.nate.com/view/20261206n05023
+- 혜리 '우아한 수상 포즈'[★포토] (기사 3건) https://news.nate.com/view/20261206n14325
+- 있지 채령 '댄싱퀸의 무대'[★포토] (기사 1건) https://news.nate.com/view/20261206n14995
+
+## 최근 연예 기사
+- 박은영 임신 발표, 하석진 닮은 의사와 결혼 7개월 만에 경사 (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE1leGxWbTJiNGlUN2hza2dYTVFaY2pzcHdOMTZjQ1A3aXdpQUE0SzJtSFl0aFNVRDBOYmkwb2c2dmljaWNGeVlSZUNxU3V4dTk0VUlBLURhYTlMSGUwa21qVnYtTDNGSV9LZ01rODhMSQ?oc=5
+- 정용화·홍승희, 헌신적 보호에도 이별… "이제 그만 내 현실에서 나가 줄래" ('밑도 끝도 없이, 너다') (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtekNuNmRraGxlQ2VEWWFmV24taTJoYW1pYmlVbzRtaDRRWFRCN1RBckhyM3AtX0RsRWZSV0dPdnpfVXRCMnNCYlhzVnZLdzdPWlFYTmFmcGhaV0JaaV90LVBHTQ?oc=5
+- “헤어지고 울었다”…공개 열애 11개월 만에 결별 소식 전한 유명 개그맨 (위키트리) https://news.google.com/rss/articles/CBMipgFBVV95cUxNbnRXUDJQZ0pTalBoZXAtMDdBckpFaURWeEVyQVMzV21QaXRyVVF3MkRxRVZRb281VV9tRVJERXhRNmpNOHJ3b0VCZ0dZb0hzN2pXT29NTTBpb3BwRnN6NTA4V2ExNDlmWC1EQ0RZR25tTTc4NFBFTm04OW9aTEtvVVRTY2FfUVRnYTdmaXkzZGxxYUxNTXN6ZGwxOHFxQWQ3VlNGWWdn?oc=5
+- '문무' 김강우, ‘병부령 직 박탈 위기’ 이지훈에게 손 내밀어 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvR2lfN1pMWkJRcFFyTUNJMExMbkxSN09aemV5RW40X2JWN3dYVks5NS0teFRyN0VqSTI1MGxSVlNBLTZ3Q0ppX2lqdXJwSFRfdUVTN0xRTnROWUwyYzdQY3J0MlZ0UQ?oc=5
+- 김예림(레드벨벳 예리), '꽃은 미끼야' 출연 확정…우도환 약혼녀 된다 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yWWVaVG83V052d3pzR28xdjFlUzBQeFREb09qc2oxWWdjbHQtMFpEZjhsbnVNR1lRSUR5M0pGby1EbGhFOFNBcEcyZFdVaDFDZWVyWGFVeXRwM3RkYldieXUzVTFnZw?oc=5
+- ‘차기작 배경 찾았다’...드라마 작가들이 점찍은 충남 명소 (신아일보) https://news.google.com/rss/articles/CBMicEFVX3lxTFA3WExkU0U2QTVOQV9KYkhZaG04S01oMzd2NVkxLVh0WTFXWTBTZ2UweWh6cklvTDNzYVd4eThPOURWWnJyUThWN3NjaXNRcWNJUm1KRXJucGxmMDBpRDJFSDRmeC1XMExtS1FQaUNRMTA?oc=5
+- 투바투, 'AAA 2026' 대상..."모아 내년에도 행복 가득하길" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGX1dOaEY1RGVnbEQ0dTdIU3Fhd0t6MU9VVklnVFNMMjJzZDNBRzhCUnA0WF9oNjZ6R2pEZTVydERnTGNURDFqWmVRTnR1YVZqNGRaeGoydkp3VUdnRDR4S0NTdFFFQQ?oc=5
+- 구교환·도경수, 현대차 '현대 위시 테일' 비하인드 공개…"운명 같았다" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BSC1DNUpQVW5NSmE5MlVJSXViX215OTFXbGs4ZXREcDd5dnJuS3JPV3ctMm5rYnVua0lmXzMtOG5TTlJRUXBmRUo2M1RUN0hJX09iNDZGQ0R0SGRfbUZiWk1qM01rZw?oc=5
+- 티네이저, 프리싱글 '볼린' 음악방송 첫 주 활동 마쳐 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xdkcxRDVQcndxc2NwdnMzOWlJYjd4Y2hGOE9BRFdLQnZyR1NrR0dRR2RQcVl1VXhWZnd4eHYzaHdxRUM4TDZUeFdwd0tTTzJYbFhrZE5rUk1CN1Fvbndpb3FvVVVOUQ?oc=5
+- 김재중·김준수 JX, 6개 도시 아시아 투어 마무리…내년 부산 앙코르 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjSlZtOTcwVkJiYUxsZGxENk9ZNktYRjZLV3FKcFBRSWxUQ2hnS0RNbWNlN0NIdWlxdDI3Rl9ob01EQnRSUTZRd0JiSlJfRm01eWtEVVROWXM3TDFhVWdWUGNoLWk1Zw?oc=5
+- 앰퍼샌드원, 첫 정규 활동 마무리…초동 18만 장 돌파 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CU2ZmQzNNRWF6SU8xVm5UbUQ3eXJoWXhEcWV2eWM1S1BGSkdXWHZzdDRZT3c4Z21DbkItaXFPcEFOaTFWTWF3TFdwSHZRNHR5cmJ4VHBlTWhwRl83MEJNLWQtbmhlQQ?oc=5
+- 민호·카리나·도훈, 'MBC 가요대제전' 메인 MC (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FTGZuQWY0Q3VFRFBkM3F1TEZMc0NCVXRHWDFiZ2hiZGtCS0hHMEt6YlAxbGpmSG1DazRRM0FoOE5xOTZNYUpiSmphM2lMX05raGpoTHJQMVJNRHVhWHN2VzFaUU9PZw?oc=5
+- 유지애 이어 또…러블리즈 진, 비연예인과 결혼 발표 [전문] (매일경제) https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LM05CXzBBRDg1TkhFNlBIbTAtVFdNYVNGYUhwOUpzQzdIdnViZjVENkNGX3VpRXhUWEFtVXlPcHFXTVk3NGpLd0dXeF9MMnQ1a3FHZXJuQUw?oc=5
+- 김도윤 셰프, 배우 김서연과 4년째 열애 중……“‘자두’ 출신 강두가 연결해 줬다” (세계일보) https://news.google.com/rss/articles/CBMia0FVX3lxTE1nNlBFM2s5WkJQUE9MbHNsZ2l5cC1PSlBjNU40enM5YW92cXdNV1RtVkpLZlROVGF4NWtyV1JVWFdGT2lZQk1EalA5Q0VLRzZuX01JNTNrLXBaYkoyZUpuYUFsdWpvU19ZRnJj0gFUQVVfeXFMUFBjamZjbVkwV1FQTGt1Q1NwVG1Falh6Y3BrYnRBWks2UkFOampaaWFVVEhLMmU5V0ZQbG9LcXEyRWdNZko4bzJVYW9JS3hENkx1MGNY?oc=5
+- '신의 구슬' 안보현, 몽골군 습격에 생사 위기…시청률 4.5% (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE01ZkF2VDVCNXoycUlOZ0MwenJqRU5IdnNPY1dpR29wTmJFODBfZHNJb2o3STNTcnpxR3NWdXhXd1VKUkFpT0R6aURndjdjZnZCeFlDbXFFTURJTHY0b2xXYUhSSGM4UQ?oc=5
+- 마크, 'WINDMILL' 플로 팬 응원 이벤트 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DZTZHSFF4R3kySExKdm42Smt2OG8xbWR4QktlT2hiV3REdW4xRXM1c1VDb21BXzNneFJFcDNNWFZzc3JTWEUyaGdjUDRNYmxEemFPYnlxMEM1cmdibkhLQ1RKb1JXZw?oc=5
+- 임신 소식 전한 지 석 달 만에...유튜버 햄지, 12년 열애 끝 결혼 (인사이트) https://news.google.com/rss/articles/CBMiTkFVX3lxTE1FeW9lQjRKWWtjWVg3OU5OMW5mNktReXU3ZjRCNE9pdmRqVWZoX09NbUt4V1ltSC0wZXRxeTRwRDd2b2s0RDNXdWpmSzZPdw?oc=5
+- JYP 박진영, 환아 치료비 10억원 기부…5년간 50억원 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPNG9wM1VuYlNUc29RekZHVlNURE1OalgteFNRVGdELWtLWDZmbEY4bWlfdFE0TU4wUlVlbkZaTXhfMV9NaVZDMGdBU0IxNm9HamlMSjB5NExtT1ZiNlVQMWN3alp0QQ?oc=5
+- 신의구슬, 시청률 최고 5.7% (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVSmlfN0hDbzFvTUREMFNBM1dfb0FJbWVwTHRjc21VLURhVjdyYk1kdjFQRU10UG9HOEdaai1kelRyT1ZLMEVDNkIzVkJQU1piSWpYZGh0M3hEb0Q5WEhDTHV5U0s?oc=5
+- 블랙핑크 리사, BTS 정국-제이홉과 의외의 관계 "GENG MAK KA" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxQSC1qSWVCOGwxYTlmS1REWTBHQko3b2xNLXJSenVsQ3FndXdBY3ZIS3c1akVLcWN1dWdFQnlzZHpiNW13M0xRT1F1N1YyamxkSnkwOWx1VlFsY25keEdOVkdqRE10SzhidHozUGVlS08zbDIwa1IwUmg1MUJUYWdoQ1VGU1E?oc=5
+- 유재석, 엑소 카이·세훈 10년 만에 재회…"영원한 막내" ('틈만나면') (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2c0JSdWNXbzBBTTBHbEFmUkE1c2lLTVJaRUM2NG1lZHNSeDdvTTVVdmhiR25mbmE1UDBPLWtNMWJieW1MclZnVWZOa0pWdmRxb1pyT3RXSWZHVWpRMFlLS3kyaHVqQQ?oc=5
+- 여친 목소리까지 공개했는데…조진세, 4개월 전 결별 고백 (매일경제) https://news.google.com/rss/articles/CBMiZkFVX3lxTE91YmZ0aVFvcmdKMjJETkQ0RXl0Vk1iUXhKNm9vMGtPR2l0VGc5U3ZxLVh3YUNlRmNoYkVSc2MtZ3JtakNjek5QWVNvUU93QlNMM2Q0a0NwbHVHNGNnR0RXdklnNEtNQQ?oc=5
+- 배우 이호재 85세로 별세…연극계·방송가 조문 행렬 : 연예 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUWXdjQVdRaGJJWGl6ZHF4ZTU2QzZ2dDNENlJFcldlcHdTaHAybFNaUl9FQ0p2ZmRVd0ZzOE1KQUxabVZySjNyTHA1NA?oc=5
+- [단독] ‘대세’ 김민, 예능·다큐 섭렵하더니…‘화폐개혁’ 주연 캐스팅 (종합) (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHRWNFUnZURWl2bGN1NWhZREtXeUpWakZiNlRmQlowdGdtTUZSZG0zTGR4T09SWVZuNU8tekdUQlVFSVpNMmZWbWxzcnZnNFFHLUZiOEtPdFBYRE0?oc=5
+- 클라라, 오리 혀도 척척 '동방명주 뷰' 상하이 집 공개 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBBbmJtSWRBMm1wWTB0eV9UWVNzamd6cW1kZVU0WXlUaTJNaGV2RDRESnhEMERTOHZ3MjIwLTBHWGtnckVLMlpsUmZtRVJyWkE0eU54bmJtZjNHMFNiOXBTUHdFZUFtbTVhS0pFWC01MHB4RTdr?oc=5
+- [빅데이터로본다] 예능 프로그램 2026년 12월 브랜드평판... 1위 1박 2일, 2위 놀면 뭐하니, 3위 나혼자산다 (일간투데이) https://news.google.com/rss/articles/CBMia0FVX3lxTE9wMTRUUkFLMk9ianR5clpMdDlvUWJfbTRwb3lXOHJGZm95U3lINEZROHpCb2lQQU1nZzVKQlhuTk16ak5CQjhiV2RWM0Nxb0oxdzdBX193VzVqbDNma1docms4QmE1RWhsWVR3?oc=5
+- [빅데이터로본다] 예능방송인 2026년 12월 브랜드평판... 1위 유재석, 2위 문세윤, 3위 이선민 (일간투데이) https://news.google.com/rss/articles/CBMia0FVX3lxTE5nV0JJaGxjajJsc0UwTkF4clU5LXpoT0xaWmY3TU9CVTBobHRqTThvcXZ6eEF0X2VWSE9ZaTZqYWd0ajJiNUNhUEc1OEdqZXdobFdaTUI2a0JEcDV6OWw5SnVHVEdMRnFzbnNj?oc=5
+- '신인감독 김연경2' 시청률 5.3%…구솔 부상 변수에 긴장감 고조 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXdEVPVExNSmk3REI0d01zT2paMnRoSUQ0LUJ2Vng0SjlIaEpZbng1OHZUQWRDZ0NtR0ctWVozRTBXWUg5b3diU3ZpcURJaXhBb1V6ajQ5c01iOE9rMFluV1ZiSWYwQQ?oc=5
+- ‘기프트’, 2회만에 시청률 6.4%…김우빈, S등급 한시현 발탁 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RdmUxeHNTdko0X3NNOXc3OGpJcmdMRDRNSmI0S1ZkaERQdmlwU1ZKTlZBWk1BcG9fbmZXNlVEOER2el9MSldOX25NUHlqWWlHQkFueTZQaGZYQmNCeUp5bTJsTFJ6QQ?oc=5
+- 전현무 "카메라 꺼지면 기부 방법 물어봐"…이영표 폭로 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBOYkthMVlhZkFmWUp3cUpYNmd5TTlybkhrbjgxbzBBWXdmTjdQSmVBbTZwVmQtMmRnckdwaWkxazBOSWxOMlNBWXpHRmc5dW85UUQ2Um1Jc19hOGs5eTFUTS0zU0kwbmEzSG9xQnlHUWpybW8w?oc=5

@@ -64,7 +64,7 @@ jobs:
         run: |
           git config user.name "tvguide-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/
+          git add data/ export/
           git diff --cached --quiet || git commit -m "편성표 갱신 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
           git pull --rebase -X ours || true
           git push

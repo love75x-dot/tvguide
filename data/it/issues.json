@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:10:37.405513+09:00",
+ "updated": "2026-12-07T08:21:26.563296+09:00",
  "all": [
   {
    "name": "반도체",
@@ -39,8 +39,14 @@
   },
   {
    "name": "비트코인",
-   "count": 22,
+   "count": 23,
    "items": [
+    {
+     "title": "[08:05 가상자산] 비트코인, 극도의 공포 속 6%대 반등…6300만원대",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091912",
+     "t": "2026-12-07T08:22:00+09:00",
+     "by": "shinailbo.co.kr"
+    },
     {
      "title": "비트코인 신뢰 흔든 AI발 보안 공포⋯“암호체계 전환에 생태계 합의 필...",
      "link": "https://www.etoday.co.kr/news/view/2657434",
@@ -64,19 +70,19 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=01325126645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-07T07:52:00+09:00",
      "by": "edaily.co.kr"
-    },
-    {
-     "title": "[비즈 나우] 비트코인 '폭락'…한달새 '반토막'",
-     "link": "https://biz.sbs.co.kr/article_hub/20000351093?division=NAVER",
-     "t": "2026-12-07T07:46:00+09:00",
-     "by": "biz.sbs.co.kr"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 25,
+   "count": 23,
    "items": [
+    {
+     "title": "[모닝 리포트] \"라온시큐어, AI 해킹 확산에 신원인증·보안 컨설팅 수요...",
+     "link": "https://www.newspim.com/news/view/20261207000044",
+     "t": "2026-12-07T08:16:00+09:00",
+     "by": "newspim.com"
+    },
     {
      "title": "NHN클라우드 광주 데이터센터 해킹 …\" 개인정보 유출 은 미확인\"",
      "link": "https://www.yna.co.kr/view/AKR20261207016800017?input=1195m",
@@ -100,18 +106,12 @@
      "link": "https://www.sentv.co.kr/article/view/sentv202612070003",
      "t": "2026-12-07T07:44:00+09:00",
      "by": "sentv.co.kr"
-    },
-    {
-     "title": "지니언스, AI 해킹 이 연 보안 슈퍼 사이클 '수혜'…\"실적으로 증명하는...",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=757956",
-     "t": "2026-12-07T07:42:00+09:00",
-     "by": "newsprime.co.kr"
     }
    ]
   },
   {
    "name": "개인정보 유출",
-   "count": 13,
+   "count": 11,
    "items": [
     {
      "title": "NHN클라우드 광주 데이터센터 해킹 …\" 개인정보 유출 은 미확인\"",
@@ -150,6 +150,18 @@
    "count": 20,
    "items": [
     {
+     "title": "다이먼 \"방화범한테 소화기 사는 꼴\"… AI 보안 비용에 은행들 '부글'",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01410406645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-07T08:22:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "[모닝 리포트] \"라온시큐어, AI 해킹 확산에 신원인증·보안 컨설팅 수요...",
+     "link": "https://www.newspim.com/news/view/20261207000044",
+     "t": "2026-12-07T08:16:00+09:00",
+     "by": "newspim.com"
+    },
+    {
      "title": "비트코인 신뢰 흔든 AI발 보안 공포⋯“암호체계 전환에 생태계 합의 필...",
      "link": "https://www.etoday.co.kr/news/view/2657434",
      "t": "2026-12-07T08:12:00+09:00",
@@ -166,24 +178,12 @@
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210011",
      "t": "2026-12-07T07:44:00+09:00",
      "by": "dailysecu.com"
-    },
-    {
-     "title": "지니언스, AI 해킹 이 연 보안 슈퍼 사이클 '수혜'…\"실적으로 증명하는...",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=757956",
-     "t": "2026-12-07T07:42:00+09:00",
-     "by": "newsprime.co.kr"
-    },
-    {
-     "title": "라온시큐어, AI 해킹 확산 속 인증·접근통제 '수혜'…에이전틱 AI 보안...",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=757957",
-     "t": "2026-12-07T07:42:00+09:00",
-     "by": "newsprime.co.kr"
     }
    ]
   },
   {
-   "name": "오픈AI 앤트로픽",
-   "count": 10,
+   "name": "오픈AI",
+   "count": 15,
    "items": [
     {
      "title": "中 유출 우려에 美 ‘AI 암호 연구’ 제동…구글·오픈AI·앤트로픽 일시...",
@@ -192,28 +192,28 @@
      "by": "joongang.co.kr"
     },
     {
+     "title": "오픈AI·앤스로픽, 암호기술 전환 2027년 상반기로 앞당긴다",
+     "link": "https://www.newspim.com/news/view/20261207000006",
+     "t": "2026-12-07T06:11:00+09:00",
+     "by": "newspim.com"
+    },
+    {
      "title": "AI발 암호 붕괴 공포… 오픈AI·앤트로픽 경고에 비트코인 ‘반토막’ ...",
      "link": "https://www.kmib.co.kr/article/20261206501047",
      "t": "2026-12-07T06:02:00+09:00",
      "by": "kmib.co.kr"
     },
     {
-     "title": "오픈AI·앤트로픽, 수년 뒤였던 시스템 암호 이전을 2027년 상반기로 당...",
-     "link": "https://www.wikitree.co.kr/articles/1180879",
-     "t": "2026-12-07T05:30:00+09:00",
-     "by": "wikitree.co.kr"
+     "title": "챗GPT 보안 도 뚫리나…오픈AI, 암호체계 취약점 발견",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612070006",
+     "t": "2026-12-07T05:56:00+09:00",
+     "by": "bntnews.co.kr"
     },
     {
-     "title": "‘Q데이’ 공포에 고삐 죈 오픈AI·앤트로픽… “암호체계 내년 상반기...",
-     "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/07/20261207029004?wlog_tag3=naver",
-     "t": "2026-12-07T05:04:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "‘크립토칼립스’ 우려에 코인 급락…오픈AI·앤트로픽 “암호 전환 빨...",
-     "link": "https://www.joongang.co.kr/article/25485033",
-     "t": "2026-12-06T19:03:00+09:00",
-     "by": "joongang.co.kr"
+     "title": "오픈AI·앤스로픽 암호 전환 2027년 상반기로…한국 정부 목표는 2035년",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=94660",
+     "t": "2026-12-07T05:32:00+09:00",
+     "by": "the-today.com"
     }
    ]
   }

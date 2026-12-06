@@ -3123,11 +3123,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 42
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c69",
@@ -3615,7 +3613,7 @@
     "nate_int": 46
    },
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c82",
@@ -5338,6 +5336,245 @@
    ],
    "now": {
     "nate_int": 39
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c127",
+   "title": "'의사♥' 박은영 셰프, 아들 임신 발표 '깜짝'…\"17주차, 춤출 때 좋아...",
+   "titles": [
+    "'의사♥' 박은영 셰프, 아들 임신 발표 '깜짝'…\"17주차, 춤출 때 좋아...",
+    "'의사♥' 박은영 셰프, 내년 4월 아들맘 된다 \"현재 임신 17주차\""
+   ],
+   "links": [
+    "https://news.nate.com/view/20261206n15088",
+    "https://news.nate.com/view/20261206n15048"
+   ],
+   "articles": [
+    {
+     "title": "'의사♥' 박은영 셰프, 아들 임신 발표 '깜짝'…\"17주차, 춤출 때 좋아...",
+     "link": "https://news.nate.com/view/20261206n15088",
+     "media": "엑스포츠뉴스"
+    },
+    {
+     "title": "'의사♥' 박은영 셰프, 내년 4월 아들맘 된다 \"현재 임신 17주차\"",
+     "link": "https://news.nate.com/view/20261206n15048",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "22:14",
+   "last": "22:14",
+   "best": 1,
+   "hours": [
+    "22:14"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 1,
+    "nate_int": 1
+   },
+   "count": 2,
+   "inrank": true
+  },
+  {
+   "id": "c128",
+   "title": "안세영, 고기 없이 맨밥에 김·달걀에 빵 먹는 아침 루틴…365일 몸 가...",
+   "titles": [
+    "안세영, 고기 없이 맨밥에 김·달걀에 빵 먹는 아침 루틴…365일 몸 가...",
+    "'냉부해' 안세영 \"아침엔 맨밥에 김, 디저트 자제·튀김은 연말에 한 번\" ..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261206n15129",
+    "https://news.nate.com/view/20261206n15053"
+   ],
+   "articles": [
+    {
+     "title": "안세영, 고기 없이 맨밥에 김·달걀에 빵 먹는 아침 루틴…365일 몸 가...",
+     "link": "https://news.nate.com/view/20261206n15129",
+     "media": "뉴스엔"
+    },
+    {
+     "title": "'냉부해' 안세영 \"아침엔 맨밥에 김, 디저트 자제·튀김은 연말에 한 번\" ...",
+     "link": "https://news.nate.com/view/20261206n15053",
+     "media": "스포츠투데이"
+    }
+   ],
+   "first": "22:14",
+   "last": "22:14",
+   "best": 2,
+   "hours": [
+    "22:14"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 2,
+    "nate_int": 3
+   },
+   "count": 2,
+   "inrank": true
+  },
+  {
+   "id": "c129",
+   "title": "박보검 손 느리다고 불평하던 할머니, 10년 회춘 비주얼에 대만족 (보검매...",
+   "titles": [
+    "박보검 손 느리다고 불평하던 할머니, 10년 회춘 비주얼에 대만족 (보검매..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261206n14809"
+   ],
+   "articles": [
+    {
+     "title": "박보검 손 느리다고 불평하던 할머니, 10년 회춘 비주얼에 대만족 (보검매...",
+     "link": "https://news.nate.com/view/20261206n14809",
+     "media": "뉴스엔"
+    }
+   ],
+   "first": "22:14",
+   "last": "22:14",
+   "best": 6,
+   "hours": [
+    "22:14"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 6,
+    "nate_int": 6
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c130",
+   "title": "조윤희, 딸이 '전남편' 이동건 언급하자 얼굴 빨개졌다…\"아빠는 안 그랬나...",
+   "titles": [
+    "조윤희, 딸이 '전남편' 이동건 언급하자 얼굴 빨개졌다…\"아빠는 안 그랬나..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261206n15010"
+   ],
+   "articles": [
+    {
+     "title": "조윤희, 딸이 '전남편' 이동건 언급하자 얼굴 빨개졌다…\"아빠는 안 그랬나...",
+     "link": "https://news.nate.com/view/20261206n15010",
+     "media": "엑스포츠뉴스"
+    }
+   ],
+   "first": "22:14",
+   "last": "22:14",
+   "best": 19,
+   "hours": [
+    "22:14"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 20,
+    "nate_int": 19
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c131",
+   "title": "'배드민턴 세계랭킹 1위' 안세영, 멘탈 관리 비결 공개…\"연습한 나를 믿어...",
+   "titles": [
+    "'배드민턴 세계랭킹 1위' 안세영, 멘탈 관리 비결 공개…\"연습한 나를 믿어..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261206n15095"
+   ],
+   "articles": [
+    {
+     "title": "'배드민턴 세계랭킹 1위' 안세영, 멘탈 관리 비결 공개…\"연습한 나를 믿어...",
+     "link": "https://news.nate.com/view/20261206n15095",
+     "media": "OSEN"
+    }
+   ],
+   "first": "22:14",
+   "last": "22:14",
+   "best": 42,
+   "hours": [
+    "22:14"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 42
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c132",
+   "title": "박보검 46년 만에 첫 파마 하는 네 아이 엄마에 긴장…\"저도 떨려가지고\" (...",
+   "titles": [
+    "박보검 46년 만에 첫 파마 하는 네 아이 엄마에 긴장…\"저도 떨려가지고\" (..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261206n15154"
+   ],
+   "articles": [
+    {
+     "title": "박보검 46년 만에 첫 파마 하는 네 아이 엄마에 긴장…\"저도 떨려가지고\" (...",
+     "link": "https://news.nate.com/view/20261206n15154",
+     "media": "MHN스포츠"
+    }
+   ],
+   "first": "22:14",
+   "last": "22:14",
+   "best": 48,
+   "hours": [
+    "22:14"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 48
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c133",
+   "title": "산다라박, 42세 맞아? 22년 전 필리핀 홀린 얼굴 그대로",
+   "titles": [
+    "산다라박, 42세 맞아? 22년 전 필리핀 홀린 얼굴 그대로"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261206n11055"
+   ],
+   "articles": [
+    {
+     "title": "산다라박, 42세 맞아? 22년 전 필리핀 홀린 얼굴 그대로",
+     "link": "https://news.nate.com/view/20261206n11055",
+     "media": "뉴스엔"
+    }
+   ],
+   "first": "22:14",
+   "last": "22:14",
+   "best": 49,
+   "hours": [
+    "22:14"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 49
    },
    "count": 1,
    "inrank": true

@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-06T20:10:48.736672+09:00",
+ "updated": "2026-12-06T21:10:45.416568+09:00",
  "all": [
   {
    "name": "유출",
-   "count": 53,
+   "count": 54,
    "items": [
+    {
+     "title": "웅진씽크빅, 개인정보 212건 유출 … 자녀생년월일·진단이력 포함",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363839",
+     "t": "2026-12-06T20:18:00+09:00",
+     "by": "biztribune.co.kr"
+    },
+    {
+     "title": "검사도 털렸다…'공소청 복지사이트' 개인정보 유출",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879970&plink=ORI&cooper=NAVER",
+     "t": "2026-12-06T20:16:00+09:00",
+     "by": "sbs.co.kr"
+    },
     {
      "title": "11번가, 판매자·고객 개인정보 7485건 유출…비정상적 외부 접근 원인",
      "link": "https://www.fntimes.com/html/view.php?ud=202612061927531470b5b890e35c_18",
@@ -22,24 +34,48 @@
      "link": "https://www.joongang.co.kr/article/25485028",
      "t": "2026-12-06T18:10:00+09:00",
      "by": "joongang.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "반도체",
+   "count": 27,
+   "items": [
+    {
+     "title": "삼전 전삼노, ‘ 반도체 성과급 저지’ 법적 대응",
+     "link": "https://www.khan.co.kr/article/202612062026035",
+     "t": "2026-12-06T20:26:00+09:00",
+     "by": "khan.co.kr"
     },
     {
-     "title": "공소청 1만4천명 개인정보 유출",
-     "link": "https://www.mk.co.kr/article/12227259",
-     "t": "2026-12-06T17:33:00+09:00",
+     "title": "DS 초기업 vs DX 동행·전삼노…삼성전자 노조 ' 반도체 성과급' 둘러싼 ...",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305232",
+     "t": "2026-12-06T19:36:00+09:00",
+     "by": "financialpost.co.kr"
+    },
+    {
+     "title": "삼성전자 노조, 반도체 성과급 합의 뒤집기…DS·DX 갈등 노조 재편으로...",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5065509",
+     "t": "2026-12-06T19:24:00+09:00",
+     "by": "newsinside.kr"
+    },
+    {
+     "title": "메모리도 주문형 반도체 시대…삼성·SK, 달라지는 사업 공식",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01836806645675896&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-06T18:04:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "美 또 '관세협박'…난감한 K 반도체",
+     "link": "https://www.mk.co.kr/article/12227309",
+     "t": "2026-12-06T17:41:00+09:00",
      "by": "mk.co.kr"
-    },
-    {
-     "title": "공소청 복지사이트 해킹 … 검사 등 직원 1.4만 명 개인정보 유출",
-     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230674",
-     "t": "2026-12-06T17:28:00+09:00",
-     "by": "lawtimes.co.kr"
     }
    ]
   },
   {
    "name": "오픈AI 앤트로픽",
-   "count": 15,
+   "count": 14,
    "items": [
     {
      "title": "‘크립토칼립스’ 우려에 코인 급락…오픈AI·앤트로픽 “암호 전환 빨...",
@@ -70,42 +106,6 @@
      "link": "https://www.hankyung.com/article/2026120624011",
      "t": "2026-12-06T17:41:00+09:00",
      "by": "hankyung.com"
-    }
-   ]
-  },
-  {
-   "name": "반도체",
-   "count": 27,
-   "items": [
-    {
-     "title": "DS 초기업 vs DX 동행·전삼노…삼성전자 노조 ' 반도체 성과급' 둘러싼 ...",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305232",
-     "t": "2026-12-06T19:36:00+09:00",
-     "by": "financialpost.co.kr"
-    },
-    {
-     "title": "삼성전자 노조, 반도체 성과급 합의 뒤집기…DS·DX 갈등 노조 재편으로...",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5065509",
-     "t": "2026-12-06T19:24:00+09:00",
-     "by": "newsinside.kr"
-    },
-    {
-     "title": "메모리도 주문형 반도체 시대…삼성·SK, 달라지는 사업 공식",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01836806645675896&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-06T18:04:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "美 또 '관세협박'…난감한 K 반도체",
-     "link": "https://www.mk.co.kr/article/12227309",
-     "t": "2026-12-06T17:41:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "첨단 D램 기술유출·자금조달 … 고차방정식 된 '美 반도체 팹'",
-     "link": "https://www.mk.co.kr/article/12227302",
-     "t": "2026-12-06T17:39:00+09:00",
-     "by": "mk.co.kr"
     }
    ]
   },
@@ -147,7 +147,7 @@
   },
   {
    "name": "보안",
-   "count": 26,
+   "count": 24,
    "items": [
     {
      "title": "50년 디지털 암호체계 흔드는 AI… 보안 위협 어디까지 왔나",
@@ -183,7 +183,7 @@
   },
   {
    "name": "비트코인",
-   "count": 16,
+   "count": 15,
    "items": [
     {
      "title": "비트코인·리플(XRP) 전망…1,000원선 지킬까",

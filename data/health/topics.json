@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-06T20:10:48.736672+09:00",
+ "updated": "2026-12-06T21:10:45.416568+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 26,
+   "count": 27,
    "angles": [
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "미국 독감 확산…의심 증상 유행 수준 높은 지역 17곳서 30곳으로",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629739",
+     "t": "2026-12-06T21:04:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "소유, 독감 증세 속 '복면가왕' 첫 탈락…2라운드 필살기 준비했지만 아...",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629790",
@@ -33,19 +39,13 @@
      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197682",
      "t": "2026-12-06T16:14:00+09:00",
      "by": "ggilbo.com"
-    },
-    {
-     "title": "세종 독감 의심환자 전국 평균 1.5배…어린이·청소년 확산세",
-     "link": "http://www.cctimes.kr/news/articleView.html?idxno=940817",
-     "t": "2026-12-06T15:06:00+09:00",
-     "by": "cctimes.kr"
     }
    ]
   },
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 25,
+   "count": 26,
    "angles": [
     "에 좋은",
     "효능",
@@ -53,6 +53,12 @@
     "부작용"
    ],
    "items": [
+    {
+     "title": "'건강 이상설' 이경규, 혈당 관리 매일하니…\"사는 게 재미없어졌어\"('어...",
+     "link": "https://www.tenasia.co.kr/article/2026120620834",
+     "t": "2026-12-06T20:31:00+09:00",
+     "by": "tenasia.co.kr"
+    },
     {
      "title": "라면보다 혈당 빨리 올린다고?…건강식인 줄 알았던 '이것' 주의해야",
      "link": "https://view.asiae.co.kr/article/2026120618290264836",
@@ -76,12 +82,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402668.html",
      "t": "2026-12-06T11:01:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "“라면보다 혈당 더 빨리 올린다고?”…건강식인 줄 알았던 ‘이 음식’...",
-     "link": "https://www.sedaily.com/article/20123174?ref=naver",
-     "t": "2026-12-06T07:12:00+09:00",
-     "by": "sedaily.com"
     }
    ]
   },
@@ -248,6 +248,47 @@
    ]
   },
   {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 8,
+   "angles": [
+    "에 좋은",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "씨엘, 살 확 뺀 비결?…다이어트 기본 공식 ‘세 가지’ 지켰다",
+     "link": "https://kormedi.com/?p=2917144",
+     "t": "2026-12-06T21:03:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "“다이어트 망칠까봐 안 먹는다” 한고은이 가장 참기 힘들다는 ‘김치...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401378.html",
+     "t": "2026-12-06T04:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "채령, 군살 없는 허리라인…' 다이어트 식단·운동'으로 꾸준한 관리",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895383",
+     "t": "2026-12-06T00:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "독하게 다이어트? AI 시대, 똑똑해진 다이어트 앱",
+     "link": "https://www.khan.co.kr/article/202612050600001",
+     "t": "2026-12-05T06:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "노타, 아마존 AI모델 '에르고' 다이어트 ...B200 GPU 절반으로 줄여",
+     "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/04/2026120480168.html",
+     "t": "2026-12-04T15:52:00+09:00",
+     "by": "dizzotv.com"
+    }
+   ]
+  },
+  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 8,
@@ -284,47 +325,6 @@
      "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319388",
      "t": "2026-12-04T16:14:00+09:00",
      "by": "mediaus.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 7,
-   "angles": [
-    "에 좋은",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "“다이어트 망칠까봐 안 먹는다” 한고은이 가장 참기 힘들다는 ‘김치...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401378.html",
-     "t": "2026-12-06T04:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "채령, 군살 없는 허리라인…' 다이어트 식단·운동'으로 꾸준한 관리",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895383",
-     "t": "2026-12-06T00:00:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "독하게 다이어트? AI 시대, 똑똑해진 다이어트 앱",
-     "link": "https://www.khan.co.kr/article/202612050600001",
-     "t": "2026-12-05T06:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "노타, 아마존 AI모델 '에르고' 다이어트 ...B200 GPU 절반으로 줄여",
-     "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/04/2026120480168.html",
-     "t": "2026-12-04T15:52:00+09:00",
-     "by": "dizzotv.com"
-    },
-    {
-     "title": "정지소, 확 달라진 분위기로 시선 집중…성형설vs 다이어트 '갑론을박'",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796358212532055006",
-     "t": "2026-12-04T14:16:00+09:00",
-     "by": "celuvmedia.com"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:10:48.736672+09:00",
+ "updated": "2026-12-06T21:10:45.416568+09:00",
  "topics": [
   {
    "name": "김장",
@@ -11,6 +11,24 @@
    ],
    "items": [
     {
+     "title": "구미 곳곳서 겨울나기 나눔… 김장 김치·연탄·쌀 전달",
+     "link": "https://www.ksmnews.co.kr/news/view.php?idx=632488",
+     "t": "2026-12-06T20:58:00+09:00",
+     "by": "ksmnews.co.kr"
+    },
+    {
+     "title": "범어사, 김장 김치에 담은 자비의 온정",
+     "link": "http://www.ibulgyo.com/news/articleView.html?idxno=444846",
+     "t": "2026-12-06T20:18:00+09:00",
+     "by": "ibulgyo.com"
+    },
+    {
+     "title": "정읍시 태인면 기관·단체, 김장 김치 1000포기 나눔",
+     "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=451771",
+     "t": "2026-12-06T20:16:00+09:00",
+     "by": "jeonmin.co.kr"
+    },
+    {
      "title": "정관장, 전국 취약계층 2100가구에 김장 김치 21톤…\"11년째 나눔\"",
      "link": "http://www.bizwnews.com/news/articleView.html?idxno=154244",
      "t": "2026-12-06T19:38:00+09:00",
@@ -21,36 +39,24 @@
      "link": "https://www.seoul.co.kr/news/publicnews/2026/12/06/20261206500120?wlog_tag3=naver",
      "t": "2026-12-06T19:38:00+09:00",
      "by": "seoul.co.kr"
-    },
-    {
-     "title": "농협광주본부, 북광주농협 '사랑의 김장 김치 1,000여 포기'... 이웃사랑...",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=518118",
-     "t": "2026-12-06T19:06:00+09:00",
-     "by": "newsworker.co.kr"
-    },
-    {
-     "title": "[조해훈의 고전 속 이 문장] <626> 김장 하며 인생의 만년을 생각한 고려...",
-     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2000&key=20261207.22019001690",
-     "t": "2026-12-06T19:00:00+09:00",
-     "by": "kookje.co.kr"
-    },
-    {
-     "title": "고령군 귀농인연합회, 김장 나눔 재능봉사",
-     "link": "https://www.dkilbo.com/news/articleView.html?idxno=563436",
-     "t": "2026-12-06T19:00:00+09:00",
-     "by": "dkilbo.com"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 29,
+   "count": 30,
    "angles": [
     "절약",
     "주의"
    ],
    "items": [
+    {
+     "title": "히트펌프 실제로 써보니‥펑펑 써도 난방 비 9만 원",
+     "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871342_37004.html",
+     "t": "2026-12-06T20:21:00+09:00",
+     "by": "imnews.imbc.com"
+    },
     {
      "title": "칠곡군, 난방 취약계층 46가구에 난방 용품 지원",
      "link": "https://www.dkilbo.com/news/articleView.html?idxno=563416",
@@ -74,23 +80,23 @@
      "link": "https://www.kwnews.co.kr/article/20261206500025",
      "t": "2026-12-06T10:50:00+09:00",
      "by": "kwnews.co.kr"
-    },
-    {
-     "title": "연탄쿠폰 지원 대상은?… 겨울철 난방 비 부담 줄이는 에너지복지제도",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633580",
-     "t": "2026-12-06T10:16:00+09:00",
-     "by": "cbci.co.kr"
     }
    ]
   },
   {
    "name": "동파",
    "kind": "계절 살림",
-   "count": 24,
+   "count": 25,
    "angles": [
     "주의"
    ],
    "items": [
+    {
+     "title": "대구 상수도, 동절기 급수대책 추진… 한파· 동파 총력 대응",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123051",
+     "t": "2026-12-06T20:36:00+09:00",
+     "by": "bbsi.co.kr"
+    },
     {
      "title": "수도관 동파 대비 나선 대구·경북…\"수도계량기 보온 필요\"",
      "link": "https://www.nocutnews.co.kr/news/6617692?utm_source=naver&utm_medium=article&utm_campaign=20261206162626",
@@ -114,12 +120,6 @@
      "link": "https://www.seoul.co.kr/news/society/2026/12/06/20261206500079?wlog_tag3=naver",
      "t": "2026-12-06T15:38:00+09:00",
      "by": "seoul.co.kr"
-    },
-    {
-     "title": "대구시 상수도사업본부, 겨울철 수도 동파 막는다… 24시간 긴급 복구 ...",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=732488",
-     "t": "2026-12-06T15:12:00+09:00",
-     "by": "hidomin.com"
     }
    ]
   },
@@ -338,6 +338,50 @@
    ]
   },
   {
+   "name": "건조기",
+   "kind": "청소·세탁",
+   "count": 2,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "[위키 꿀팁 ] 솜·깃털·폼 베개 세탁법, '건조기' 쓰는 순서와 말리는 시...",
+     "link": "https://www.wikitree.co.kr/articles/1180837",
+     "t": "2026-12-06T20:38:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[생활의 발견] 패딩 말릴 때 건조기에 테니스공 3개 넣어보세요",
+     "link": "https://www.ajunews.com/view/20261206160944706",
+     "t": "2026-12-06T20:00:00+09:00",
+     "by": "ajunews.com"
+    }
+   ]
+  },
+  {
+   "name": "원룸",
+   "kind": "인테리어·가구",
+   "count": 2,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "박경혜, '나혼산'서 공개한 6평 원룸 떠나 14평 집 입성…\"손볼 곳 많아...",
+     "link": "https://www.tenasia.co.kr/article/2026120625694",
+     "t": "2026-12-06T20:46:00+09:00",
+     "by": "tenasia.co.kr"
+    },
+    {
+     "title": "[청년 가격표] 원룸 가스비 80% '도매요금'…2년 넘게 묶인 사이 미수금...",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230782",
+     "t": "2026-12-06T08:02:00+09:00",
+     "by": "youthdaily.co.kr"
+    }
+   ]
+  },
+  {
    "name": "조명",
    "kind": "인테리어·가구",
    "count": 2,
@@ -394,20 +438,6 @@
      "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065539946698082",
      "t": "2026-12-04T00:22:00+09:00",
      "by": "megaeconomy.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "건조기",
-   "kind": "청소·세탁",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "[생활의 발견] 패딩 말릴 때 건조기에 테니스공 3개 넣어보세요",
-     "link": "https://www.ajunews.com/view/20261206160944706",
-     "t": "2026-12-06T20:00:00+09:00",
-     "by": "ajunews.com"
     }
    ]
   },
@@ -526,22 +556,6 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=850001",
      "t": "2026-12-05T02:42:00+09:00",
      "by": "jemin.com"
-    }
-   ]
-  },
-  {
-   "name": "원룸",
-   "kind": "인테리어·가구",
-   "count": 1,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "[청년 가격표] 원룸 가스비 80% '도매요금'…2년 넘게 묶인 사이 미수금...",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230782",
-     "t": "2026-12-06T08:02:00+09:00",
-     "by": "youthdaily.co.kr"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:10:48.736672+09:00",
+ "updated": "2026-12-06T21:10:45.416568+09:00",
  "hot": [
   {
    "name": "싼타페",
@@ -37,19 +37,9 @@
   },
   {
    "name": "모델 Y",
-   "count": 5,
-   "prev": 6,
-   "rise": 20,
-   "moto": false,
-   "why": [
-    "판매 1위"
-   ]
-  },
-  {
-   "name": "쏘렌토",
    "count": 4,
-   "prev": 3,
-   "rise": 1,
+   "prev": 7,
+   "rise": 20,
    "moto": false,
    "why": [
     "판매 1위"
@@ -62,6 +52,16 @@
    "rise": -4,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "쏘렌토",
+   "count": 3,
+   "prev": 4,
+   "rise": 1,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
   },
   {
    "name": "GLC",

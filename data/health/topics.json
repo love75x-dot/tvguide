@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-06T11:10:48.810090+09:00",
+ "updated": "2026-12-06T12:10:53.820170+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 28,
+   "count": 27,
    "angles": [
     "에 좋은",
     "효능",
@@ -53,6 +53,12 @@
    ],
    "items": [
     {
+     "title": "세종 독감 환자 급증…전국 평균보다 1.5배 많아",
+     "link": "https://news.tf.co.kr/read/national/2397368.htm",
+     "t": "2026-12-06T11:34:00+09:00",
+     "by": "tf.co.kr"
+    },
+    {
      "title": "세종시 독감 의사환자 전국 평균 1.5배…어린이 확산세",
      "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2455017",
      "t": "2026-12-06T06:50:00+09:00",
@@ -75,19 +81,13 @@
      "link": "https://view.asiae.co.kr/article/2026120518560639437",
      "t": "2026-12-05T19:07:00+09:00",
      "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "가족이 A형 독감 에 걸렸을 때…50세 이상 흡연자 감염 위험 3.65배",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629684",
-     "t": "2026-12-05T17:00:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
   {
    "name": "NMN",
    "kind": "영양제",
-   "count": 25,
+   "count": 19,
    "angles": [
     "효능",
     "먹는 법"
@@ -210,7 +210,7 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 12,
+   "count": 10,
    "angles": [
     "부작용"
    ],
@@ -244,46 +244,6 @@
      "link": "https://www.viva100.com/article/20261204500377",
      "t": "2026-12-04T11:14:00+09:00",
      "by": "viva100.com"
-    }
-   ]
-  },
-  {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 10,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "황신혜, 성대 염증 진단받았다…\"속삭이지도 말라고\" (황신혜)",
-     "link": "https://www.xportsnews.com/article/2226475",
-     "t": "2026-12-06T10:19:00+09:00",
-     "by": "xportsnews.com"
-    },
-    {
-     "title": "“몸속 염증 폭발한다”… 의사가 경고한 ‘뱃살의 위험성’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401884.html",
-     "t": "2026-12-05T03:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "뇌경색 후에도 염증 지속된다면…뇌졸중 재발 위험 2.46배",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=102655",
-     "t": "2026-12-04T21:00:00+09:00",
-     "by": "k-health.com"
-    },
-    {
-     "title": "“만성 염증 생길라”… 44세 간미연이 줄인 음식 두 가지",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402511.html",
-     "t": "2026-12-04T19:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "반복되는 손습진, 면역과 염증 관리가 우선일까?",
-     "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319388",
-     "t": "2026-12-04T16:14:00+09:00",
-     "by": "mediaus.co.kr"
     }
    ]
   },
@@ -325,6 +285,46 @@
      "link": "https://www.sportschosun.com/life/2026-12-03/202612040100025060001575",
      "t": "2026-12-04T01:01:00+09:00",
      "by": "sportschosun.com"
+    }
+   ]
+  },
+  {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "황신혜, 성대 염증 진단받았다…\"속삭이지도 말라고\" (황신혜)",
+     "link": "https://www.xportsnews.com/article/2226475",
+     "t": "2026-12-06T10:19:00+09:00",
+     "by": "xportsnews.com"
+    },
+    {
+     "title": "“몸속 염증 폭발한다”… 의사가 경고한 ‘뱃살의 위험성’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401884.html",
+     "t": "2026-12-05T03:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "뇌경색 후에도 염증 지속된다면…뇌졸중 재발 위험 2.46배",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=102655",
+     "t": "2026-12-04T21:00:00+09:00",
+     "by": "k-health.com"
+    },
+    {
+     "title": "“만성 염증 생길라”… 44세 간미연이 줄인 음식 두 가지",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402511.html",
+     "t": "2026-12-04T19:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "반복되는 손습진, 면역과 염증 관리가 우선일까?",
+     "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319388",
+     "t": "2026-12-04T16:14:00+09:00",
+     "by": "mediaus.co.kr"
     }
    ]
   },
@@ -693,6 +693,41 @@
    ]
   },
   {
+   "name": "노로바이러스",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "사천시 \" 겨울철 노로바이러스 감염증 예방수칙 지켜주세요!\"",
+     "link": "https://www.newsgn.com/news/articleView.html?idxno=590159",
+     "t": "2026-12-06T11:40:00+09:00",
+     "by": "newsgn.com"
+    },
+    {
+     "title": "겨울철 노로바이러스 주의...제주도, 식중독 예방 위생점검 강화",
+     "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603280",
+     "t": "2026-12-06T09:00:00+09:00",
+     "by": "headlinejeju.co.kr"
+    },
+    {
+     "title": "노로바이러스, 음식 넘어 '사람 간 전파'가 주범",
+     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94047",
+     "t": "2026-12-04T15:44:00+09:00",
+     "by": "thereport.co.kr"
+    },
+    {
+     "title": "포천시보건소, 겨울철 노로바이러스 감염 예방 위한 위생관리 당부",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027176",
+     "t": "2026-12-04T10:30:00+09:00",
+     "by": "m-i.kr"
+    }
+   ]
+  },
+  {
    "name": "녹차",
    "kind": "식품·제철",
    "count": 4,
@@ -765,35 +800,6 @@
    ]
   },
   {
-   "name": "노로바이러스",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "겨울철 노로바이러스 주의...제주도, 식중독 예방 위생점검 강화",
-     "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603280",
-     "t": "2026-12-06T09:00:00+09:00",
-     "by": "headlinejeju.co.kr"
-    },
-    {
-     "title": "노로바이러스, 음식 넘어 '사람 간 전파'가 주범",
-     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94047",
-     "t": "2026-12-04T15:44:00+09:00",
-     "by": "thereport.co.kr"
-    },
-    {
-     "title": "포천시보건소, 겨울철 노로바이러스 감염 예방 위한 위생관리 당부",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027176",
-     "t": "2026-12-04T10:30:00+09:00",
-     "by": "m-i.kr"
-    }
-   ]
-  },
-  {
    "name": "대상포진",
    "kind": "질환·증상",
    "count": 3,
@@ -818,34 +824,6 @@
      "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70795",
      "t": "2026-12-04T07:50:00+09:00",
      "by": "medicopharma.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "실제",
-   "kind": "기타",
-   "count": 3,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "항노화 표방 식품, 실제 효능 근거 없어",
-     "link": "http://www.bokuennews.com/news/article.html?no=288172",
-     "t": "2026-12-03T17:26:00+09:00",
-     "by": "bokuennews.com"
-    },
-    {
-     "title": "항노화 표방 NMN 식품, 실제 효능 근거 없고 함량도 미달",
-     "link": "https://www.intn.co.kr/news/articleView.html?idxno=3000714",
-     "t": "2026-12-03T14:34:00+09:00",
-     "by": "intn.co.kr"
-    },
-    {
-     "title": "한국소비자원 'NMN 식품 실제 효능 근거 없고 함량도 미달'",
-     "link": "https://www.newsis.com/view/NISI20261203_0021554095",
-     "t": "2026-12-03T12:00:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
@@ -906,34 +884,6 @@
    ]
   },
   {
-   "name": "지방간",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "사흘 연속 과음했다고 지방간이?…연말 술자리 생존법 [건강팩트체크]",
-     "link": "https://www.donga.com/news/Health/article/all/20261204/135136068/2",
-     "t": "2026-12-06T09:01:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "지방간에 과음 겹치면 '심장'도 위험… 심방세동 발생 가능성 27% 높아",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70960",
-     "t": "2026-12-04T19:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "지방간, 지방량보다 '염증·섬유화'가 더 위험…간외암 발생 위험도 높...",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=102608",
-     "t": "2026-12-03T11:54:00+09:00",
-     "by": "k-health.com"
-    }
-   ]
-  },
-  {
    "name": "김치",
    "kind": "식품·제철",
    "count": 2,
@@ -978,6 +928,28 @@
    ]
   },
   {
+   "name": "실제",
+   "kind": "기타",
+   "count": 2,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "항노화 표방 식품, 실제 효능 근거 없어",
+     "link": "http://www.bokuennews.com/news/article.html?no=288172",
+     "t": "2026-12-03T17:26:00+09:00",
+     "by": "bokuennews.com"
+    },
+    {
+     "title": "항노화 표방 NMN 식품, 실제 효능 근거 없고 함량도 미달",
+     "link": "https://www.intn.co.kr/news/articleView.html?idxno=3000714",
+     "t": "2026-12-03T14:34:00+09:00",
+     "by": "intn.co.kr"
+    }
+   ]
+  },
+  {
    "name": "오메가3",
    "kind": "영양제",
    "count": 2,
@@ -1017,6 +989,28 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629141",
      "t": "2026-12-03T12:48:00+09:00",
      "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "지방간",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "사흘 연속 과음했다고 지방간이?…연말 술자리 생존법 [건강팩트체크]",
+     "link": "https://www.donga.com/news/Health/article/all/20261204/135136068/2",
+     "t": "2026-12-06T09:01:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "지방간에 과음 겹치면 '심장'도 위험… 심방세동 발생 가능성 27% 높아",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70960",
+     "t": "2026-12-04T19:00:00+09:00",
+     "by": "hidoc.co.kr"
     }
    ]
   },

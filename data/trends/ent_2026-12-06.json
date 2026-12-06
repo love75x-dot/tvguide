@@ -142,7 +142,7 @@
     }
    ],
    "first": "00:10",
-   "last": "11:10",
+   "last": "12:10",
    "best": 2,
    "hours": [
     "00:10",
@@ -157,15 +157,15 @@
     "08:04",
     "09:08",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 24,
-    "nate_int": 32
+    "nate_int": 36
    },
    "count": 13,
    "inrank": true
@@ -176,12 +176,14 @@
    "titles": [
     "'환승연애' 고민영♥이주휘, 재회 후 5년 열애 끝 결혼…이용진 사회 ...",
     "36살 차민지, 열애 소식 없이 깜짝 결혼 발표 \"다음 주에 해요\"",
-    "\"다음 주에 저 결혼합니다\"…'장나라 언니' 차민지, 깜짝 결혼 발표"
+    "\"다음 주에 저 결혼합니다\"…'장나라 언니' 차민지, 깜짝 결혼 발표",
+    "'고백부부' 장나라 언니도 '연예계 깜짝 결혼' 발표 동참, 차민지 \"다음 주..."
    ],
    "links": [
     "https://news.nate.com/view/20261205n11257",
     "https://news.nate.com/view/20261206n02408",
-    "https://news.nate.com/view/20261205n11124"
+    "https://news.nate.com/view/20261205n11124",
+    "https://news.nate.com/view/20261206n00430"
    ],
    "articles": [
     {
@@ -198,10 +200,15 @@
      "title": "\"다음 주에 저 결혼합니다\"…'장나라 언니' 차민지, 깜짝 결혼 발표",
      "link": "https://news.nate.com/view/20261205n11124",
      "media": "스포츠조선"
+    },
+    {
+     "title": "'고백부부' 장나라 언니도 '연예계 깜짝 결혼' 발표 동참, 차민지 \"다음 주...",
+     "link": "https://news.nate.com/view/20261206n00430",
+     "media": "뉴스엔"
     }
    ],
    "first": "00:10",
-   "last": "11:10",
+   "last": "12:10",
    "best": 3,
    "hours": [
     "00:10",
@@ -216,17 +223,18 @@
     "08:04",
     "09:08",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 7,
-    "nate_int": 5
+    "nate_pop": 15,
+    "nate_int": 14
    },
-   "count": 3,
+   "count": 4,
    "inrank": true
   },
   {
@@ -267,7 +275,7 @@
     }
    ],
    "first": "00:10",
-   "last": "11:10",
+   "last": "12:10",
    "best": 4,
    "hours": [
     "00:10",
@@ -282,15 +290,15 @@
     "08:04",
     "09:08",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 15,
-    "nate_int": 16
+    "nate_int": 31
    },
    "count": 4,
    "inrank": true
@@ -374,7 +382,7 @@
     }
    ],
    "first": "00:10",
-   "last": "11:10",
+   "last": "12:10",
    "best": 5,
    "hours": [
     "00:10",
@@ -388,14 +396,15 @@
     "07:10",
     "08:04",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 31
+    "nate_int": 35
    },
    "count": 4,
    "inrank": true
@@ -552,11 +561,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 47
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c11",
@@ -998,7 +1005,7 @@
     }
    ],
    "first": "00:10",
-   "last": "11:10",
+   "last": "12:10",
    "best": 16,
    "hours": [
     "00:10",
@@ -1010,15 +1017,16 @@
     "08:04",
     "09:08",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 23
+    "nate_pop": 27,
+    "nate_int": 29
    },
    "count": 3,
    "inrank": true
@@ -1117,7 +1125,7 @@
     }
    ],
    "first": "00:10",
-   "last": "11:10",
+   "last": "12:10",
    "best": 3,
    "hours": [
     "00:10",
@@ -1132,15 +1140,16 @@
     "08:04",
     "09:08",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 11
+    "nate_pop": 18,
+    "nate_int": 17
    },
    "count": 12,
    "inrank": true
@@ -1190,7 +1199,7 @@
     }
    ],
    "first": "00:10",
-   "last": "11:10",
+   "last": "12:10",
    "best": 1,
    "hours": [
     "00:10",
@@ -1205,7 +1214,8 @@
     "08:04",
     "09:08",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_int",
@@ -1213,7 +1223,7 @@
    ],
    "now": {
     "nate_pop": 1,
-    "nate_int": 2
+    "nate_int": 1
    },
    "count": 5,
    "inrank": true
@@ -1222,31 +1232,41 @@
    "id": "c25",
    "title": "음주운전 고경표 빠진 '놀뭐' 유재석, 언급 없이 리센느 미나미 부재만 해...",
    "titles": [
-    "음주운전 고경표 빠진 '놀뭐' 유재석, 언급 없이 리센느 미나미 부재만 해..."
+    "음주운전 고경표 빠진 '놀뭐' 유재석, 언급 없이 리센느 미나미 부재만 해...",
+    "'보검 매직컬2' 음주운전 고경표 지우고 찐팬 알바생 엄지원 출격[오늘TV]"
    ],
    "links": [
-    "https://news.nate.com/view/20261205n09369"
+    "https://news.nate.com/view/20261205n09369",
+    "https://news.nate.com/view/20261206n04344"
    ],
    "articles": [
     {
      "title": "음주운전 고경표 빠진 '놀뭐' 유재석, 언급 없이 리센느 미나미 부재만 해...",
      "link": "https://news.nate.com/view/20261205n09369",
      "media": "뉴스엔"
+    },
+    {
+     "title": "'보검 매직컬2' 음주운전 고경표 지우고 찐팬 알바생 엄지원 출격[오늘TV]",
+     "link": "https://news.nate.com/view/20261206n04344",
+     "media": "뉴스엔"
     }
    ],
    "first": "00:10",
-   "last": "01:08",
+   "last": "12:10",
    "best": 29,
    "hours": [
     "00:10",
-    "01:08"
+    "01:08",
+    "12:10"
    ],
    "srcs": [
     "nate_int"
    ],
-   "now": {},
-   "count": 1,
-   "inrank": false
+   "now": {
+    "nate_int": 46
+   },
+   "count": 2,
+   "inrank": true
   },
   {
    "id": "c26",
@@ -1282,20 +1302,27 @@
    "id": "c27",
    "title": "'뉴진스 퇴출' 다니엘, '무라카미 타카시' 전시회 포착…통제 불가 인파 속...",
    "titles": [
-    "'뉴진스 퇴출' 다니엘, '무라카미 타카시' 전시회 포착…통제 불가 인파 속..."
+    "'뉴진스 퇴출' 다니엘, '무라카미 타카시' 전시회 포착…통제 불가 인파 속...",
+    "'뉴진스 출신' 다니엘, 호주 무라카미 다카시 전시서 포착…북적이는 인파..."
    ],
    "links": [
-    "https://news.nate.com/view/20261205n09554"
+    "https://news.nate.com/view/20261205n09554",
+    "https://news.nate.com/view/20261206n05649"
    ],
    "articles": [
     {
      "title": "'뉴진스 퇴출' 다니엘, '무라카미 타카시' 전시회 포착…통제 불가 인파 속...",
      "link": "https://news.nate.com/view/20261205n09554",
      "media": "스포츠경향"
+    },
+    {
+     "title": "'뉴진스 출신' 다니엘, 호주 무라카미 다카시 전시서 포착…북적이는 인파...",
+     "link": "https://news.nate.com/view/20261206n05649",
+     "media": "엑스포츠뉴스"
     }
    ],
    "first": "00:10",
-   "last": "10:10",
+   "last": "12:10",
    "best": 11,
    "hours": [
     "00:10",
@@ -1309,15 +1336,18 @@
     "07:10",
     "08:04",
     "09:08",
-    "10:10"
+    "10:10",
+    "12:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
-   "now": {},
-   "count": 1,
-   "inrank": false
+   "now": {
+    "nate_int": 44
+   },
+   "count": 2,
+   "inrank": true
   },
   {
    "id": "c28",
@@ -1511,11 +1541,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 50
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c34",
@@ -1702,7 +1730,7 @@
     }
    ],
    "first": "01:08",
-   "last": "11:10",
+   "last": "12:10",
    "best": 2,
    "hours": [
     "01:08",
@@ -1716,15 +1744,16 @@
     "08:04",
     "09:08",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
-    "nate_int": 10
+    "nate_pop": 23,
+    "nate_int": 19
    },
    "count": 3,
    "inrank": true
@@ -1746,7 +1775,7 @@
     }
    ],
    "first": "01:08",
-   "last": "11:10",
+   "last": "12:10",
    "best": 2,
    "hours": [
     "01:08",
@@ -1760,15 +1789,16 @@
     "08:04",
     "09:08",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 22
+    "nate_pop": 26,
+    "nate_int": 28
    },
    "count": 1,
    "inrank": true
@@ -1900,7 +1930,7 @@
     }
    ],
    "first": "02:04",
-   "last": "11:10",
+   "last": "12:10",
    "best": 4,
    "hours": [
     "02:04",
@@ -1913,15 +1943,15 @@
     "08:04",
     "09:08",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 27,
-    "nate_int": 28
+    "nate_int": 38
    },
    "count": 1,
    "inrank": true
@@ -1957,7 +1987,7 @@
     }
    ],
    "first": "02:04",
-   "last": "11:10",
+   "last": "12:10",
    "best": 21,
    "hours": [
     "02:04",
@@ -1969,14 +1999,15 @@
     "07:10",
     "08:04",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 21
+    "nate_int": 34
    },
    "count": 3,
    "inrank": true
@@ -1998,7 +2029,7 @@
     }
    ],
    "first": "02:04",
-   "last": "11:10",
+   "last": "12:10",
    "best": 11,
    "hours": [
     "02:04",
@@ -2011,15 +2042,16 @@
     "08:04",
     "09:08",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 25
+    "nate_pop": 16,
+    "nate_int": 21
    },
    "count": 1,
    "inrank": true
@@ -2223,21 +2255,22 @@
     }
    ],
    "first": "08:04",
-   "last": "11:10",
+   "last": "12:10",
    "best": 1,
    "hours": [
     "08:04",
     "09:08",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 2,
-    "nate_int": 1
+    "nate_pop": 3,
+    "nate_int": 2
    },
    "count": 1,
    "inrank": true
@@ -2273,21 +2306,22 @@
     }
    ],
    "first": "08:04",
-   "last": "11:10",
+   "last": "12:10",
    "best": 3,
    "hours": [
     "08:04",
     "09:08",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 12
+    "nate_pop": 28,
+    "nate_int": 24
    },
    "count": 3,
    "inrank": true
@@ -2339,20 +2373,21 @@
     }
    ],
    "first": "08:04",
-   "last": "11:10",
+   "last": "12:10",
    "best": 19,
    "hours": [
     "08:04",
     "09:08",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 30
+    "nate_int": 41
    },
    "count": 1,
    "inrank": true
@@ -2386,11 +2421,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 42
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c58",
@@ -2441,21 +2474,22 @@
     }
    ],
    "first": "08:04",
-   "last": "11:10",
+   "last": "12:10",
    "best": 13,
    "hours": [
     "08:04",
     "09:08",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 28,
-    "nate_int": 13
+    "nate_pop": 29,
+    "nate_int": 16
    },
    "count": 1,
    "inrank": true
@@ -2486,11 +2520,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 48
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c61",
@@ -2509,20 +2541,21 @@
     }
    ],
    "first": "09:08",
-   "last": "11:10",
+   "last": "12:10",
    "best": 2,
    "hours": [
     "09:08",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
-    "nate_int": 3
+    "nate_pop": 7,
+    "nate_int": 4
    },
    "count": 1,
    "inrank": true
@@ -2531,70 +2564,86 @@
    "id": "c62",
    "title": "'사실상 은퇴' 엠마 왓슨, 돌연 공식 석상 깜짝 등장…눈물 참으며 꺼...",
    "titles": [
-    "'사실상 은퇴' 엠마 왓슨, 돌연 공식 석상 깜짝 등장…눈물 참으며 꺼..."
+    "'사실상 은퇴' 엠마 왓슨, 돌연 공식 석상 깜짝 등장…눈물 참으며 꺼...",
+    "엠마 왓슨, LA 스파서 금발 남성과 진한 키스 포착…멕시코 재벌과 ..."
    ],
    "links": [
-    "https://news.nate.com/view/20261206n02266"
+    "https://news.nate.com/view/20261206n02266",
+    "https://news.nate.com/view/20261206n05274"
    ],
    "articles": [
     {
      "title": "'사실상 은퇴' 엠마 왓슨, 돌연 공식 석상 깜짝 등장…눈물 참으며 꺼...",
      "link": "https://news.nate.com/view/20261206n02266",
      "media": "마이데일리"
+    },
+    {
+     "title": "엠마 왓슨, LA 스파서 금발 남성과 진한 키스 포착…멕시코 재벌과 ...",
+     "link": "https://news.nate.com/view/20261206n05274",
+     "media": "OSEN"
     }
    ],
    "first": "09:08",
-   "last": "11:10",
+   "last": "12:10",
    "best": 4,
    "hours": [
     "09:08",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 9
+    "nate_pop": 13,
+    "nate_int": 13
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
    "id": "c63",
    "title": "\"통편집하라더니 '풍자 깐 집'으로 홍보\" CCTV 사진까지 내건 '또간집' ...",
    "titles": [
-    "\"통편집하라더니 '풍자 깐 집'으로 홍보\" CCTV 사진까지 내건 '또간집' ..."
+    "\"통편집하라더니 '풍자 깐 집'으로 홍보\" CCTV 사진까지 내건 '또간집' ...",
+    "'또간집' 또 당했다…통편집 요청하더니 정작 홍보에는 '풍자' 이용"
    ],
    "links": [
-    "https://news.nate.com/view/20261206n02283"
+    "https://news.nate.com/view/20261206n02283",
+    "https://news.nate.com/view/20261206n05773"
    ],
    "articles": [
     {
      "title": "\"통편집하라더니 '풍자 깐 집'으로 홍보\" CCTV 사진까지 내건 '또간집' ...",
      "link": "https://news.nate.com/view/20261206n02283",
      "media": "스포츠조선"
+    },
+    {
+     "title": "'또간집' 또 당했다…통편집 요청하더니 정작 홍보에는 '풍자' 이용",
+     "link": "https://news.nate.com/view/20261206n05773",
+     "media": "스포츠경향"
     }
    ],
    "first": "09:08",
-   "last": "11:10",
-   "best": 14,
+   "last": "12:10",
+   "best": 5,
    "hours": [
     "09:08",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 16,
-    "nate_int": 17
+    "nate_pop": 5,
+    "nate_int": 5
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -2602,11 +2651,13 @@
    "title": "도끼♥이하이, 하와이서 과감한 수영복 데이트…입에 음식까지 쏙",
    "titles": [
     "도끼♥이하이, 하와이서 과감한 수영복 데이트…입에 음식까지 쏙",
-    "결혼설 터진 이하이♥도끼, 하와이서 파격 수영복 데이트…누가 봐도 신혼..."
+    "결혼설 터진 이하이♥도끼, 하와이서 파격 수영복 데이트…누가 봐도 신혼...",
+    "도끼♥이하이, 하와이서 신혼부부 포스…군고구마 \"아~\" 먹여주는 달달 일..."
    ],
    "links": [
     "https://news.nate.com/view/20261206n01244",
-    "https://news.nate.com/view/20261206n03211"
+    "https://news.nate.com/view/20261206n03211",
+    "https://news.nate.com/view/20261206n04757"
    ],
    "articles": [
     {
@@ -2618,25 +2669,31 @@
      "title": "결혼설 터진 이하이♥도끼, 하와이서 파격 수영복 데이트…누가 봐도 신혼...",
      "link": "https://news.nate.com/view/20261206n03211",
      "media": "뉴스엔"
+    },
+    {
+     "title": "도끼♥이하이, 하와이서 신혼부부 포스…군고구마 \"아~\" 먹여주는 달달 일...",
+     "link": "https://news.nate.com/view/20261206n04757",
+     "media": "OSEN"
     }
    ],
    "first": "09:08",
-   "last": "11:10",
+   "last": "12:10",
    "best": 3,
    "hours": [
     "09:08",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3,
+    "nate_pop": 4,
     "nate_int": 7
    },
-   "count": 2,
+   "count": 3,
    "inrank": true
   },
   {
@@ -2656,20 +2713,21 @@
     }
    ],
    "first": "09:08",
-   "last": "11:10",
+   "last": "12:10",
    "best": 17,
    "hours": [
     "09:08",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 19,
-    "nate_int": 20
+    "nate_pop": 30,
+    "nate_int": 30
    },
    "count": 1,
    "inrank": true
@@ -2721,19 +2779,20 @@
     }
    ],
    "first": "10:10",
-   "last": "11:10",
+   "last": "12:10",
    "best": 2,
    "hours": [
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 6,
-    "nate_int": 4
+    "nate_pop": 9,
+    "nate_int": 9
    },
    "count": 1,
    "inrank": true
@@ -2755,18 +2814,19 @@
     }
    ],
    "first": "10:10",
-   "last": "11:10",
+   "last": "12:10",
    "best": 5,
    "hours": [
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
+    "nate_pop": 6,
     "nate_int": 6
    },
    "count": 1,
@@ -2789,19 +2849,20 @@
     }
    ],
    "first": "10:10",
-   "last": "11:10",
+   "last": "12:10",
    "best": 8,
    "hours": [
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 8
+    "nate_pop": 10,
+    "nate_int": 10
    },
    "count": 1,
    "inrank": true
@@ -2823,11 +2884,12 @@
     }
    ],
    "first": "10:10",
-   "last": "11:10",
+   "last": "12:10",
    "best": 14,
    "hours": [
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
@@ -2835,7 +2897,7 @@
    ],
    "now": {
     "nate_pop": 14,
-    "nate_int": 19
+    "nate_int": 20
    },
    "count": 1,
    "inrank": true
@@ -2867,12 +2929,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_pop": 30,
-    "nate_int": 26
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c72",
@@ -2891,17 +2950,20 @@
     }
    ],
    "first": "10:10",
-   "last": "10:10",
+   "last": "12:10",
    "best": 44,
    "hours": [
-    "10:10"
+    "10:10",
+    "12:10"
    ],
    "srcs": [
     "nate_int"
    ],
-   "now": {},
+   "now": {
+    "nate_int": 49
+   },
    "count": 1,
-   "inrank": false
+   "inrank": true
   },
   {
    "id": "c73",
@@ -2949,18 +3011,19 @@
     }
    ],
    "first": "11:10",
-   "last": "11:10",
+   "last": "12:10",
    "best": 9,
    "hours": [
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 41
+    "nate_pop": 11,
+    "nate_int": 11
    },
    "count": 1,
    "inrank": true
@@ -2982,18 +3045,19 @@
     }
    ],
    "first": "11:10",
-   "last": "11:10",
+   "last": "12:10",
    "best": 12,
    "hours": [
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 12,
-    "nate_int": 15
+    "nate_pop": 22,
+    "nate_int": 26
    },
    "count": 1,
    "inrank": true
@@ -3002,31 +3066,41 @@
    "id": "c76",
    "title": "가수 김훈, 별세…'오라리오'·'보낼 수밖에' 등 히트곡 남겨",
    "titles": [
-    "가수 김훈, 별세…'오라리오'·'보낼 수밖에' 등 히트곡 남겨"
+    "가수 김훈, 별세…'오라리오'·'보낼 수밖에' 등 히트곡 남겨",
+    "'오라리오' 가수 김훈, 지난 5일 별세…사인 미공개"
    ],
    "links": [
-    "https://news.nate.com/view/20261206n03656"
+    "https://news.nate.com/view/20261206n03656",
+    "https://news.nate.com/view/20261206n05972"
    ],
    "articles": [
     {
      "title": "가수 김훈, 별세…'오라리오'·'보낼 수밖에' 등 히트곡 남겨",
      "link": "https://news.nate.com/view/20261206n03656",
      "media": "뉴스1"
+    },
+    {
+     "title": "'오라리오' 가수 김훈, 지난 5일 별세…사인 미공개",
+     "link": "https://news.nate.com/view/20261206n05972",
+     "media": "마이데일리"
     }
    ],
    "first": "11:10",
-   "last": "11:10",
-   "best": 18,
+   "last": "12:10",
+   "best": 8,
    "hours": [
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
-    "nate_pop"
+    "nate_pop",
+    "nate_int"
    ],
    "now": {
-    "nate_pop": 18
+    "nate_pop": 8,
+    "nate_int": 8
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -3054,11 +3128,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 39
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c78",
@@ -3077,16 +3149,17 @@
     }
    ],
    "first": "11:10",
-   "last": "11:10",
-   "best": 44,
+   "last": "12:10",
+   "best": 43,
    "hours": [
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 44
+    "nate_int": 43
    },
    "count": 1,
    "inrank": true
@@ -3116,8 +3189,169 @@
    "srcs": [
     "nate_int"
    ],
+   "now": {},
+   "count": 1,
+   "inrank": false
+  },
+  {
+   "id": "c80",
+   "title": "[단독] 배우 지일주, 오는 20일 결혼…박사과정 합격 이어 '겹경사'",
+   "titles": [
+    "[단독] 배우 지일주, 오는 20일 결혼…박사과정 합격 이어 '겹경사'"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261206n04492"
+   ],
+   "articles": [
+    {
+     "title": "[단독] 배우 지일주, 오는 20일 결혼…박사과정 합격 이어 '겹경사'",
+     "link": "https://news.nate.com/view/20261206n04492",
+     "media": "스포츠서울"
+    }
+   ],
+   "first": "12:10",
+   "last": "12:10",
+   "best": 2,
+   "hours": [
+    "12:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
    "now": {
-    "nate_int": 46
+    "nate_pop": 2,
+    "nate_int": 3
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c81",
+   "title": "​\"17만 원이라고?\" 난리 난 카리나 산타복, 명품인 줄 알았더니 '반...",
+   "titles": [
+    "​\"17만 원이라고?\" 난리 난 카리나 산타복, 명품인 줄 알았더니 '반..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261206n02850"
+   ],
+   "articles": [
+    {
+     "title": "​\"17만 원이라고?\" 난리 난 카리나 산타복, 명품인 줄 알았더니 '반...",
+     "link": "https://news.nate.com/view/20261206n02850",
+     "media": "스포츠서울"
+    }
+   ],
+   "first": "12:10",
+   "last": "12:10",
+   "best": 18,
+   "hours": [
+    "12:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 19,
+    "nate_int": 18
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c82",
+   "title": "몰카 논란 '나솔' 32기 영수, 보디 프로필 찍게 해준 비법 \"극단적인 다이...",
+   "titles": [
+    "몰카 논란 '나솔' 32기 영수, 보디 프로필 찍게 해준 비법 \"극단적인 다이..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261206n04251"
+   ],
+   "articles": [
+    {
+     "title": "몰카 논란 '나솔' 32기 영수, 보디 프로필 찍게 해준 비법 \"극단적인 다이...",
+     "link": "https://news.nate.com/view/20261206n04251",
+     "media": "뉴스엔"
+    }
+   ],
+   "first": "12:10",
+   "last": "12:10",
+   "best": 21,
+   "hours": [
+    "12:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 21,
+    "nate_int": 22
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c83",
+   "title": "'55세' 고현정, 검은 코트에 화장기 없는 얼굴…수수함 속 빛나는 미모 [★...",
+   "titles": [
+    "'55세' 고현정, 검은 코트에 화장기 없는 얼굴…수수함 속 빛나는 미모 [★..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261206n00664"
+   ],
+   "articles": [
+    {
+     "title": "'55세' 고현정, 검은 코트에 화장기 없는 얼굴…수수함 속 빛나는 미모 [★...",
+     "link": "https://news.nate.com/view/20261206n00664",
+     "media": "엑스포츠뉴스"
+    }
+   ],
+   "first": "12:10",
+   "last": "12:10",
+   "best": 25,
+   "hours": [
+    "12:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 25,
+    "nate_int": 27
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c84",
+   "title": "운동복 입었을 뿐인데…키스오브라이프 나띠, 비현실적 개미허리 인증 [스...",
+   "titles": [
+    "운동복 입었을 뿐인데…키스오브라이프 나띠, 비현실적 개미허리 인증 [스..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261206n03582"
+   ],
+   "articles": [
+    {
+     "title": "운동복 입었을 뿐인데…키스오브라이프 나띠, 비현실적 개미허리 인증 [스...",
+     "link": "https://news.nate.com/view/20261206n03582",
+     "media": "스포츠월드"
+    }
+   ],
+   "first": "12:10",
+   "last": "12:10",
+   "best": 47,
+   "hours": [
+    "12:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 47
    },
    "count": 1,
    "inrank": true
@@ -3227,9 +3461,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "12:10",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-06T11:10:44.747962+09:00",
+ "updated": "2026-12-06T12:10:49.230559+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

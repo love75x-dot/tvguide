@@ -1,10 +1,28 @@
 {
- "updated": "2026-12-06T14:10:55.424418+09:00",
+ "updated": "2026-12-06T15:08:37.830737+09:00",
  "car": [
   {
    "name": "수출",
-   "count": 41,
+   "count": 44,
    "items": [
+    {
+     "title": "한국 수출 내년 1조4천억 달러 전망…반도체가 절반",
+     "link": "https://www.dailian.co.kr/news/view/1723688/?sc=Naver",
+     "t": "2026-12-06T15:08:00+09:00",
+     "by": "dailian.co.kr"
+    },
+    {
+     "title": "내년 수출 1조4000억 달러 전망… 반도체 의존성 심화는 과제",
+     "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102654",
+     "t": "2026-12-06T14:42:00+09:00",
+     "by": "weeklytrade.co.kr"
+    },
+    {
+     "title": "“내년 수출 1.4조달러”…반도체 36.7% 늘고 자동차 1.4% 줄 듯",
+     "link": "https://www.mk.co.kr/article/12227082",
+     "t": "2026-12-06T14:37:00+09:00",
+     "by": "mk.co.kr"
+    },
     {
      "title": "“내년 수출 1.4조달러 전망… 반도체 36.7% 증가”",
      "link": "https://www.sedaily.com/article/20123222?ref=naver",
@@ -16,30 +34,48 @@
      "link": "https://www.newsway.co.kr/news/view?ud=2026120416103551899",
      "t": "2026-12-06T14:02:00+09:00",
      "by": "newsway.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "전기차",
+   "count": 31,
+   "items": [
+    {
+     "title": "배터리 빌려 쓰는 전기차… 구매 부담 40% 낮춘다",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3455073",
+     "t": "2026-12-06T15:06:00+09:00",
+     "by": "newscj.com"
     },
     {
-     "title": "무역협회 \"내년 수출 1조4000억 달러 전망… IT 호조 계속\"",
-     "link": "https://www.hankookilbo.com/news/article/A2026120610550003916?did=NA",
-     "t": "2026-12-06T13:56:00+09:00",
-     "by": "hankookilbo.com"
+     "title": "(현장+) 고쳐 쓰는 중국 전기차 …한국은 ‘통째로’ 교체",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323127&inflow=N",
+     "t": "2026-12-06T12:02:00+09:00",
+     "by": "newstomato.com"
     },
     {
-     "title": "KITA \"내년 수출 1.4兆 달러 예상\"···반도체 끌고, 선박 밀고",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645045",
-     "t": "2026-12-06T13:55:00+09:00",
-     "by": "seoulfn.com"
+     "title": "[르포] 韓은 배터리 통째로 바꾸는데…셀 하나만 교체하는 中 전기차 정...",
+     "link": "https://www.fnnews.com/news/202612051453065389",
+     "t": "2026-12-06T12:01:00+09:00",
+     "by": "fnnews.com"
     },
     {
-     "title": "무협, “내년 수출 1조4000억달러 전망…반도체 가격 경로 불확실성 커...",
-     "link": "https://www.khan.co.kr/article/202612061344001",
-     "t": "2026-12-06T13:44:00+09:00",
-     "by": "khan.co.kr"
+     "title": "[르포] \"고전압 배터리도 고친다\"…中 전기차 전문 정비소 가보니",
+     "link": "https://www.news1.kr/industry/auto-industry/6377442",
+     "t": "2026-12-06T12:00:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "\"AI로 전기차 정비시간 30~40% 단축\"…中 런치, 내년 韓 시장 진출",
+     "link": "https://www.news1.kr/industry/auto-industry/6377396",
+     "t": "2026-12-06T12:00:00+09:00",
+     "by": "news1.kr"
     }
    ]
   },
   {
    "name": "로보택시",
-   "count": 26,
+   "count": 25,
    "items": [
     {
      "title": "KAMA \"로보택시, 국내 생태계 참여 구조 설계 최적기\"",
@@ -74,74 +110,38 @@
    ]
   },
   {
-   "name": "전기차",
-   "count": 30,
-   "items": [
-    {
-     "title": "(현장+) 고쳐 쓰는 중국 전기차 …한국은 ‘통째로’ 교체",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323127&inflow=N",
-     "t": "2026-12-06T12:02:00+09:00",
-     "by": "newstomato.com"
-    },
-    {
-     "title": "[르포] 韓은 배터리 통째로 바꾸는데…셀 하나만 교체하는 中 전기차 정...",
-     "link": "https://www.fnnews.com/news/202612051453065389",
-     "t": "2026-12-06T12:01:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "[르포] \"고전압 배터리도 고친다\"…中 전기차 전문 정비소 가보니",
-     "link": "https://www.news1.kr/industry/auto-industry/6377442",
-     "t": "2026-12-06T12:00:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "\"AI로 전기차 정비시간 30~40% 단축\"…中 런치, 내년 韓 시장 진출",
-     "link": "https://www.news1.kr/industry/auto-industry/6377396",
-     "t": "2026-12-06T12:00:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "차값 40% 싸지고 구독료는 기름값만큼...전기차 '배터리 구독' 내년 첫 ...",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207291",
-     "t": "2026-12-06T11:46:00+09:00",
-     "by": "livebiz.today"
-    }
-   ]
-  },
-  {
    "name": "자율주행",
-   "count": 24,
+   "count": 23,
    "items": [
     {
-     "title": "중국 선전 자율주행 택시 살피는 오세훈 서울시장",
-     "link": "https://www.yna.co.kr/view/PYH20261206035700013?input=1196m",
-     "t": "2026-12-06T13:21:00+09:00",
-     "by": "yna.co.kr"
+     "title": "공항은 왜 자율주행 시험무대가 됐을까",
+     "link": "https://news.bizwatch.co.kr/article/industry/2026/12/04/0030",
+     "t": "2026-12-06T15:00:00+09:00",
+     "by": "bizwatch.co.kr"
     },
     {
-     "title": "“10년간 버텼다” 인천공항 자율주행 차 납품하는 서울로보틱스 [더긱스...",
-     "link": "https://www.donga.com/news/Economy/article/all/20261204/135128504/2",
-     "t": "2026-12-06T12:01:00+09:00",
-     "by": "donga.com"
+     "title": "[김필수 자동차 세상] ' 자율주행 ' 용어 사용 규제하라",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043235",
+     "t": "2026-12-06T14:50:00+09:00",
+     "by": "kihoilbo.co.kr"
     },
     {
-     "title": "미국·중국 무인 로보택시 확산…한국형 자율주행 생태계 구축 시급",
-     "link": "https://www.nocutnews.co.kr/news/6617629?utm_source=naver&utm_medium=article&utm_campaign=20261206113324",
-     "t": "2026-12-06T11:34:00+09:00",
-     "by": "nocutnews.co.kr"
+     "title": "정의선 \"자율주행 늦은 것 사실\"…테슬라·中 사이에 낀 현대차, 혁신으...",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=133627",
+     "t": "2026-12-06T14:44:00+09:00",
+     "by": "pennmike.com"
     },
     {
-     "title": "로봇이 일상이 된 중국...드론 배송에 자율주행 까지",
-     "link": "https://www.ytn.co.kr/_ln/0115_202612061129053615",
-     "t": "2026-12-06T11:29:00+09:00",
-     "by": "ytn.co.kr"
+     "title": "오세훈 시장, 선전서 UAM·무인 자율주행 ·로봇 현장 점검…“2028년 한강...",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065590739048018",
+     "t": "2026-12-06T14:36:00+09:00",
+     "by": "megaeconomy.co.kr"
     },
     {
-     "title": "[영상] \"험준한 산길 초속 5m로 달려\"…AI 자율주행 두발 로봇 등장",
-     "link": "https://zdnet.co.kr/view/?no=20261205074910",
-     "t": "2026-12-06T11:22:00+09:00",
-     "by": "zdnet.co.kr"
+     "title": "아시아 5개 도시 순방 나선 吳, 中 선전서 UAM· 자율주행 택시 점검",
+     "link": "https://www.dt.co.kr/article/12099101?ref=naver",
+     "t": "2026-12-06T14:19:00+09:00",
+     "by": "dt.co.kr"
     }
    ]
   },
@@ -186,6 +186,18 @@
    "count": 26,
    "items": [
     {
+     "title": "'가격 논란' 딛고 판매 본궤도…아반떼·투싼, 현대차 반등 이끈다",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01610486645675896&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-06T15:03:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "정의선 \"자율주행 늦은 것 사실\"…테슬라·中 사이에 낀 현대차, 혁신으...",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=133627",
+     "t": "2026-12-06T14:44:00+09:00",
+     "by": "pennmike.com"
+    },
+    {
      "title": "현대차 싼타페 하이브리드, 美서 연간 최다 판매 경신...7만대 돌파 눈앞",
      "link": "https://www.joongangenews.com/news/articleView.html?idxno=569180",
      "t": "2026-12-06T13:46:00+09:00",
@@ -202,46 +214,9 @@
      "link": "https://www.nocutnews.co.kr/news/6617630?utm_source=naver&utm_medium=article&utm_campaign=20261206113424",
      "t": "2026-12-06T11:35:00+09:00",
      "by": "nocutnews.co.kr"
-    },
-    {
-     "title": "현대차 싼타페 HEV, 美 7만대 판매 '청신호'",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027525",
-     "t": "2026-12-06T11:12:00+09:00",
-     "by": "m-i.kr"
-    },
-    {
-     "title": "100만원 꿈꾸던 현대차 , 26만원대 '털썩'…로봇랠리 다시 올까[급등주 지...",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895844",
-     "t": "2026-12-06T11:00:00+09:00",
-     "by": "newsis.com"
     }
    ]
   }
  ],
- "moto": [
-  {
-   "name": "배달 라이더",
-   "count": 3,
-   "items": [
-    {
-     "title": "바로손해사정, KB미소금융재단과 배달 라이더 교통사고 무료상담 지원",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=759723",
-     "t": "2026-12-05T20:14:00+09:00",
-     "by": "econovill.com"
-    },
-    {
-     "title": "[영상] 폭우에 잠긴 전주… 오토바이 세우고 물길 연 배달 라이더",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291660&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "t": "2026-12-05T16:01:00+09:00",
-     "by": "ohmynews.com"
-    },
-    {
-     "title": "[여전히 비(悲)정규직③] 배달 라이더 | 직고용에서 플랫폼으로…안전망...",
-     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131345",
-     "t": "2026-12-04T15:06:00+09:00",
-     "by": "ntoday.co.kr"
-    }
-   ]
-  }
- ]
+ "moto": []
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T03:08:36.663880+09:00",
+ "updated": "2026-12-07T04:10:51.986600+09:00",
  "all": [
   {
    "name": "경기남부광역철도",
@@ -40,8 +40,14 @@
   },
   {
    "name": "철도",
-   "count": 44,
+   "count": 43,
    "items": [
+    {
+     "title": "\"100년 기다린 철길, 충청의 미래를 잇다\"… 공주·서산·태안 철도 시대...",
+     "link": "https://www.tournews21.com/news/articleView.html?idxno=149959",
+     "t": "2026-12-07T03:24:00+09:00",
+     "by": "tournews21.com"
+    },
     {
      "title": "강준현 의원, '고속 철도 세종연결선 사업' 제5차 국가 철도 망 구축계획안...",
      "link": "https://www.newstnt.com/news/articleView.html?idxno=732604",
@@ -65,18 +71,48 @@
      "link": "https://www.kado.net/news/articleView.html?idxno=2089585",
      "t": "2026-12-07T00:08:00+09:00",
      "by": "kado.net"
+    }
+   ]
+  },
+  {
+   "name": "금리",
+   "count": 21,
+   "items": [
+    {
+     "title": "트럼프 \"美 금리 너무 높은 건 연준 탓…대폭 인하해야\"",
+     "link": "https://www.newsis.com/view/NISX20261207_0003897778",
+     "t": "2026-12-07T04:02:00+09:00",
+     "by": "newsis.com"
     },
     {
-     "title": "노선 두 배로… 전 도민 철도 생활권 시대 열린다",
-     "link": "https://www.kado.net/news/articleView.html?idxno=2089547",
-     "t": "2026-12-07T00:07:00+09:00",
-     "by": "kado.net"
+     "title": "트럼프 \"미 금리 너무 높은 건 연준 잘못...대폭 인하 필요\"",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612070312481507",
+     "t": "2026-12-07T03:12:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "美 국채 금리 5% 시대…슈왑 “2027년 단·중기채 유리”",
+     "link": "https://www.g-enews.com/view.php?ud=202612061810559429a1f309431_1",
+     "t": "2026-12-07T03:02:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "달러, 연초 저점서 약 10% 반등…미국 금리 ·AI 투자가 강세 견인",
+     "link": "https://www.g-enews.com/view.php?ud=2026120617514989559a1f309431_1",
+     "t": "2026-12-07T03:02:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "대문자로 쏟아낸 트럼프 \" 금리 대폭 내려라\"…시장은 '인상 100%'",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880088&plink=ORI&cooper=NAVER",
+     "t": "2026-12-07T02:40:00+09:00",
+     "by": "sbs.co.kr"
     }
    ]
   },
   {
    "name": "인상",
-   "count": 20,
+   "count": 18,
    "items": [
     {
      "title": "대문자로 쏟아낸 트럼프 \" 금리 대폭 내려라\"…시장은 '인상 100%'",
@@ -107,42 +143,6 @@
      "link": "https://www.g-enews.com/view.php?ud=202612062233557170e7e8286d56_1",
      "t": "2026-12-06T22:38:00+09:00",
      "by": "g-enews.com"
-    }
-   ]
-  },
-  {
-   "name": "금리",
-   "count": 19,
-   "items": [
-    {
-     "title": "美 국채 금리 5% 시대…슈왑 “2027년 단·중기채 유리”",
-     "link": "https://www.g-enews.com/view.php?ud=202612061810559429a1f309431_1",
-     "t": "2026-12-07T03:02:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "달러, 연초 저점서 약 10% 반등…미국 금리 ·AI 투자가 강세 견인",
-     "link": "https://www.g-enews.com/view.php?ud=2026120617514989559a1f309431_1",
-     "t": "2026-12-07T03:02:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "대문자로 쏟아낸 트럼프 \" 금리 대폭 내려라\"…시장은 '인상 100%'",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880088&plink=ORI&cooper=NAVER",
-     "t": "2026-12-07T02:40:00+09:00",
-     "by": "sbs.co.kr"
-    },
-    {
-     "title": "트럼프 \"美 금리 너무 높아…소폭 아닌 대폭 인하 필요\"",
-     "link": "https://www.news1.kr/world/usa-canada/6377723",
-     "t": "2026-12-07T02:36:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "40살 미만 첫 주택 구매자 금리 낮춰준다?…30년간 10만 달러 절감 제안",
-     "link": "https://www.radiokorea.com/news/article.php?uid=511757",
-     "t": "2026-12-07T02:26:00+09:00",
-     "by": "radiokorea.com"
     }
    ]
   },
@@ -187,6 +187,12 @@
    "count": 14,
    "items": [
     {
+     "title": "\"100년 기다린 철길, 충청의 미래를 잇다\"… 공주·서산·태안 철도 시대...",
+     "link": "https://www.tournews21.com/news/articleView.html?idxno=149959",
+     "t": "2026-12-07T03:24:00+09:00",
+     "by": "tournews21.com"
+    },
+    {
      "title": "美 국채 금리 5% 시대…슈왑 “2027년 단·중기채 유리”",
      "link": "https://www.g-enews.com/view.php?ud=202612061810559429a1f309431_1",
      "t": "2026-12-07T03:02:00+09:00",
@@ -209,18 +215,12 @@
      "link": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500866",
      "t": "2026-12-07T00:10:00+09:00",
      "by": "traveltimes.co.kr"
-    },
-    {
-     "title": "노선 두 배로… 전 도민 철도 생활권 시대 열린다",
-     "link": "https://www.kado.net/news/articleView.html?idxno=2089547",
-     "t": "2026-12-07T00:07:00+09:00",
-     "by": "kado.net"
     }
    ]
   },
   {
    "name": "확보",
-   "count": 13,
+   "count": 12,
    "items": [
     {
      "title": "순천시, 내년 국비 8018억원 확보…역대 최대 규모",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T03:08:36.663880+09:00",
+ "updated": "2026-12-07T04:10:51.986600+09:00",
  "topics": [
   {
    "name": "독감",
@@ -45,7 +45,7 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 24,
+   "count": 25,
    "angles": [
     "에 좋은",
     "효능",
@@ -53,6 +53,12 @@
     "부작용"
    ],
    "items": [
+    {
+     "title": "“혈당 폭등하고, 염증 퍼질라”… 내과 의사가 경고한 ‘빨간 소스’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402798.html",
+     "t": "2026-12-07T04:01:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "'건강 이상설' 이경규, 혈당 관리 매일하니…\"사는 게 재미없어졌어\"('어...",
      "link": "https://www.tenasia.co.kr/article/2026120620834",
@@ -76,23 +82,16 @@
      "link": "https://www.insight.co.kr/news/584999",
      "t": "2026-12-06T12:58:00+09:00",
      "by": "insight.co.kr"
-    },
-    {
-     "title": "“장·혈당·뇌 깨끗해지는 효과 ” 아침에 홍차, 점심 땐 녹차 한 잔",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402668.html",
-     "t": "2026-12-06T11:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 14,
+   "count": 13,
    "angles": [
     "먹는 법",
-    "부작용",
-    "에 좋은"
+    "부작용"
    ],
    "items": [
     {
@@ -289,6 +288,46 @@
    ]
   },
   {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "“혈당 폭등하고, 염증 퍼질라”… 내과 의사가 경고한 ‘빨간 소스’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402798.html",
+     "t": "2026-12-07T04:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "황신혜, 성대 염증 진단받았다…\"속삭이지도 말라고\" (황신혜)",
+     "link": "https://www.xportsnews.com/article/2226475",
+     "t": "2026-12-06T10:19:00+09:00",
+     "by": "xportsnews.com"
+    },
+    {
+     "title": "“몸속 염증 폭발한다”… 의사가 경고한 ‘뱃살의 위험성’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401884.html",
+     "t": "2026-12-05T03:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "뇌경색 후에도 염증 지속된다면…뇌졸중 재발 위험 2.46배",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=102655",
+     "t": "2026-12-04T21:00:00+09:00",
+     "by": "k-health.com"
+    },
+    {
+     "title": "“만성 염증 생길라”… 44세 간미연이 줄인 음식 두 가지",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402511.html",
+     "t": "2026-12-04T19:01:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 7,
@@ -325,46 +364,6 @@
      "link": "https://hbnpress.com/news/view/1065577486072469",
      "t": "2026-12-04T10:50:00+09:00",
      "by": "hbnpress.com"
-    }
-   ]
-  },
-  {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "황신혜, 성대 염증 진단받았다…\"속삭이지도 말라고\" (황신혜)",
-     "link": "https://www.xportsnews.com/article/2226475",
-     "t": "2026-12-06T10:19:00+09:00",
-     "by": "xportsnews.com"
-    },
-    {
-     "title": "“몸속 염증 폭발한다”… 의사가 경고한 ‘뱃살의 위험성’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401884.html",
-     "t": "2026-12-05T03:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "뇌경색 후에도 염증 지속된다면…뇌졸중 재발 위험 2.46배",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=102655",
-     "t": "2026-12-04T21:00:00+09:00",
-     "by": "k-health.com"
-    },
-    {
-     "title": "“만성 염증 생길라”… 44세 간미연이 줄인 음식 두 가지",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402511.html",
-     "t": "2026-12-04T19:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "반복되는 손습진, 면역과 염증 관리가 우선일까?",
-     "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319388",
-     "t": "2026-12-04T16:14:00+09:00",
-     "by": "mediaus.co.kr"
     }
    ]
   },
@@ -758,34 +757,6 @@
    ]
   },
   {
-   "name": "비염",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "일반담배·전자담배 이중흡연, 알레르기 비염 위험 높여",
-     "link": "https://www.naeil.com/news/read/611269?ref=naver",
-     "t": "2026-12-04T15:16:00+09:00",
-     "by": "naeil.com"
-    },
-    {
-     "title": "[한입 지식] 연초·전자담배 '이중흡연', 비염 위험 2.37배",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102611",
-     "t": "2026-12-04T09:04:00+09:00",
-     "by": "newsian.co.kr"
-    },
-    {
-     "title": "자생한방병원 \"일반 담배에 전자담배 병행하면 비염 위험 최대 2.37배↑...",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=730629",
-     "t": "2026-12-04T03:24:00+09:00",
-     "by": "cstimes.com"
-    }
-   ]
-  },
-  {
    "name": "비타민C",
    "kind": "영양제",
    "count": 3,
@@ -856,6 +827,28 @@
      "link": "https://kormedi.com/?p=2917035",
      "t": "2026-12-04T07:01:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "비염",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "일반담배·전자담배 이중흡연, 알레르기 비염 위험 높여",
+     "link": "https://www.naeil.com/news/read/611269?ref=naver",
+     "t": "2026-12-04T15:16:00+09:00",
+     "by": "naeil.com"
+    },
+    {
+     "title": "[한입 지식] 연초·전자담배 '이중흡연', 비염 위험 2.37배",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102611",
+     "t": "2026-12-04T09:04:00+09:00",
+     "by": "newsian.co.kr"
     }
    ]
   },

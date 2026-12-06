@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:10:46.457320+09:00",
+ "updated": "2026-12-07T02:08:36.319982+09:00",
  "all": [
   {
    "name": "유출",
@@ -147,8 +147,14 @@
   },
   {
    "name": "보안",
-   "count": 21,
+   "count": 22,
    "items": [
+    {
+     "title": "비트코인 암호체계 위협 논란…\"성급한 보안 변경 경계해야\"",
+     "link": "https://www.tokenpost.kr/news/cryptocurrency/450374",
+     "t": "2026-12-07T01:16:00+09:00",
+     "by": "tokenpost.kr"
+    },
     {
      "title": "[사설] AI발 해킹 이어 뱅크런 경고까지…‘ 보안 차르’ 속도 내야",
      "link": "https://www.sedaily.com/article/20123367?ref=naver",
@@ -172,19 +178,19 @@
      "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20261207.22023001763",
      "t": "2026-12-06T19:00:00+09:00",
      "by": "kookje.co.kr"
-    },
-    {
-     "title": "\"방화범에게 소화기 사는 격\"…AI 보안 비용 폭탄에 월가 부글부글",
-     "link": "https://www.mt.co.kr/world/2026/12/06/2026120617184317289",
-     "t": "2026-12-06T19:00:00+09:00",
-     "by": "mt.co.kr"
     }
    ]
   },
   {
    "name": "비트코인",
-   "count": 17,
+   "count": 18,
    "items": [
+    {
+     "title": "비트코인 암호체계 위협 논란…\"성급한 보안 변경 경계해야\"",
+     "link": "https://www.tokenpost.kr/news/cryptocurrency/450374",
+     "t": "2026-12-07T01:16:00+09:00",
+     "by": "tokenpost.kr"
+    },
     {
      "title": "[사설] 비트코인 덮친 암호 쇼크… 새 ‘자물쇠’ 체계 서둘러야",
      "link": "https://www.hankookilbo.com/news/article/A2026120614490003683?did=NA",
@@ -208,12 +214,6 @@
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294943",
      "t": "2026-12-06T19:48:00+09:00",
      "by": "topstarnews.net"
-    },
-    {
-     "title": "[사설] 비트코인 폭락 부른 AI 위협, 금융 보안 재정비 시급",
-     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20261207.22023001763",
-     "t": "2026-12-06T19:00:00+09:00",
-     "by": "kookje.co.kr"
     }
    ]
   }

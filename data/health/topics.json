@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:10:49.717063+09:00",
+ "updated": "2026-12-07T06:08:26.536264+09:00",
  "topics": [
   {
    "name": "독감",
@@ -45,7 +45,7 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 25,
+   "count": 27,
    "angles": [
     "에 좋은",
     "효능",
@@ -53,6 +53,18 @@
     "부작용"
    ],
    "items": [
+    {
+     "title": "\"근육 지키고 혈당·체지방만 뺐다\" 앨리스랩, 한국인 임상 입증 '살라시...",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336196",
+     "t": "2026-12-07T06:08:00+09:00",
+     "by": "yakup.com"
+    },
+    {
+     "title": "\"살라시아, 12주 연구서 체지방·혈당 동시 개선가능 확인\"",
+     "link": "https://www.dailypharm.com/user/news/345410?REFERER=NP",
+     "t": "2026-12-07T06:02:00+09:00",
+     "by": "dailypharm.com"
+    },
     {
      "title": "“혈당 폭등하고, 염증 퍼질라”… 내과 의사가 경고한 ‘빨간 소스’",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402798.html",
@@ -70,30 +82,24 @@
      "link": "https://view.asiae.co.kr/article/2026120618290264836",
      "t": "2026-12-06T18:38:00+09:00",
      "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "“남편보다 오래 살지만”… 중년 여성의 혈압-혈당 관리, 너무 중요한...",
-     "link": "https://kormedi.com/?p=2919382",
-     "t": "2026-12-06T14:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "건강식 아니었다... 라면보다 혈당 급속도로 올리는 '이 음식'",
-     "link": "https://www.insight.co.kr/news/584999",
-     "t": "2026-12-06T12:58:00+09:00",
-     "by": "insight.co.kr"
     }
    ]
   },
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 12,
+   "count": 13,
    "angles": [
     "먹는 법",
     "부작용"
    ],
    "items": [
+    {
+     "title": "\"미성년자, 카페인 음료 한번 마셔도 혈압 상승할 수 있어\"",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261206162221ur7",
+     "t": "2026-12-07T06:01:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
     {
      "title": "“남편보다 오래 살지만”… 중년 여성의 혈압-혈당 관리, 너무 중요한...",
      "link": "https://kormedi.com/?p=2919382",
@@ -117,12 +123,6 @@
      "link": "https://www.segye.com/newsView/20261205503185?OutUrl=naver",
      "t": "2026-12-05T09:55:00+09:00",
      "by": "segye.com"
-    },
-    {
-     "title": "공부할 때 찾는 카페인 음료… 소아·청소년 혈압 높일 수도",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71000",
-     "t": "2026-12-05T08:00:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   },
@@ -328,6 +328,47 @@
    ]
   },
   {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "비만한 중년서 장기 체중 감소 폭 클수록 알츠하이머 치매 위험 높아",
+     "link": "https://www.monews.co.kr/news/articleView.html?idxno=415846",
+     "t": "2026-12-07T06:02:00+09:00",
+     "by": "monews.co.kr"
+    },
+    {
+     "title": "[Health&] 기억력 저하 느껴진다면, 치매 위험 살피고 좋은 콜레스테롤 ...",
+     "link": "https://www.joongang.co.kr/article/25485140",
+     "t": "2026-12-07T05:30:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "\"뇌졸중 겪으면 치매 위험 최대 2.3배\"… 20년 지나도 위험 격차 그대로",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71011",
+     "t": "2026-12-05T13:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "“혈당 관리는 치매 예방에도 중요”…중년의 뇌 건강 관리법",
+     "link": "https://kormedi.com/?p=2919247",
+     "t": "2026-12-05T11:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "60세 이상 당뇨병 환자, 혈액 속 ‘이 단백질’ 높으면⋯치매 위험 4배",
+     "link": "https://kormedi.com/?p=2919230",
+     "t": "2026-12-05T10:02:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 7,
@@ -409,47 +450,6 @@
    ]
   },
   {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "\"뇌졸중 겪으면 치매 위험 최대 2.3배\"… 20년 지나도 위험 격차 그대로",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71011",
-     "t": "2026-12-05T13:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "“혈당 관리는 치매 예방에도 중요”…중년의 뇌 건강 관리법",
-     "link": "https://kormedi.com/?p=2919247",
-     "t": "2026-12-05T11:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "60세 이상 당뇨병 환자, 혈액 속 ‘이 단백질’ 높으면⋯치매 위험 4배",
-     "link": "https://kormedi.com/?p=2919230",
-     "t": "2026-12-05T10:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "[초점] 비만약의 치매 치료 도전…임상 실패에도 연구는 계속된다",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=423441",
-     "t": "2026-12-05T08:48:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "입술에 자꾸 물집 잡히는 사람, 치매 위험 높다?",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=581118&class=27&grp=",
-     "t": "2026-12-04T12:32:00+09:00",
-     "by": "joseilbo.com"
-    }
-   ]
-  },
-  {
    "name": "골다공증",
    "kind": "질환·증상",
    "count": 5,
@@ -486,6 +486,46 @@
      "link": "https://www.naeil.com/news/read/611133?ref=naver",
      "t": "2026-12-04T09:00:00+09:00",
      "by": "naeil.com"
+    }
+   ]
+  },
+  {
+   "name": "유방암",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "유방암 신약 경쟁 새 국면…ADC·내분비치료제 시장 재편",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=423448",
+     "t": "2026-12-07T05:50:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "“유기농 식품 먹었는데”… 유방암 진단 47세 여성, 뜻밖의 원인",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402544.html",
+     "t": "2026-12-06T20:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "[ESMO 2026] 엔허투, HER2 양성 전이성 유방암에서 피로티닙과 시너지 시...",
+     "link": "http://www.newsmp.com/news/articleView.html?idxno=259746",
+     "t": "2026-12-05T16:32:00+09:00",
+     "by": "newsmp.com"
+    },
+    {
+     "title": "[ESMO Asia 2026] 엔허투 조기 유방암 보조요법, 아시아에서도 효과적",
+     "link": "http://www.newsmp.com/news/articleView.html?idxno=259714",
+     "t": "2026-12-04T12:50:00+09:00",
+     "by": "newsmp.com"
+    },
+    {
+     "title": "여성암 1위 유방암, 식탁에서 막는다?⋯자주 챙겨 먹어야 할 음식",
+     "link": "https://kormedi.com/?p=2918418",
+     "t": "2026-12-04T10:06:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },
@@ -636,40 +676,6 @@
    ]
   },
   {
-   "name": "유방암",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "“유기농 식품 먹었는데”… 유방암 진단 47세 여성, 뜻밖의 원인",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402544.html",
-     "t": "2026-12-06T20:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "[ESMO 2026] 엔허투, HER2 양성 전이성 유방암에서 피로티닙과 시너지 시...",
-     "link": "http://www.newsmp.com/news/articleView.html?idxno=259746",
-     "t": "2026-12-05T16:32:00+09:00",
-     "by": "newsmp.com"
-    },
-    {
-     "title": "[ESMO Asia 2026] 엔허투 조기 유방암 보조요법, 아시아에서도 효과적",
-     "link": "http://www.newsmp.com/news/articleView.html?idxno=259714",
-     "t": "2026-12-04T12:50:00+09:00",
-     "by": "newsmp.com"
-    },
-    {
-     "title": "여성암 1위 유방암, 식탁에서 막는다?⋯자주 챙겨 먹어야 할 음식",
-     "link": "https://kormedi.com/?p=2918418",
-     "t": "2026-12-04T10:06:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
    "name": "녹차",
    "kind": "식품·제철",
    "count": 3,
@@ -787,6 +793,32 @@
    ]
   },
   {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "hy, 유산균 과학으로 스킨케어 지평 넓힌다…신규 브랜드 ‘아이오셀’...",
+     "link": "https://www.sportsseoul.com/news/read/1654390?ref=naver",
+     "t": "2026-12-07T06:01:00+09:00",
+     "by": "sportsseoul.com"
+    },
+    {
+     "title": "락토메이슨, 진주 아동에 유산균 대량 기탁",
+     "link": "http://www.gndomin.com/news/articleView.html?idxno=499711",
+     "t": "2026-12-06T17:54:00+09:00",
+     "by": "gndomin.com"
+    },
+    {
+     "title": "채정안, “유산균·사과 함께 먹는다”는데… 공복? 식후? 유산균 제대...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401422.html",
+     "t": "2026-12-04T13:10:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "김치",
    "kind": "식품·제철",
    "count": 2,
@@ -876,6 +908,28 @@
    ]
   },
   {
+   "name": "우울증",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "\"난 슬플 때 덤벨을 들어\"…'우울증' 개선 '근력 운동 '이 효과",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550712",
+     "t": "2026-12-07T05:52:00+09:00",
+     "by": "kpanews.co.kr"
+    },
+    {
+     "title": "겨울만 되면 무기력·과수면…혹시 계절성 우울증?",
+     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81160",
+     "t": "2026-12-07T05:00:00+09:00",
+     "by": "mkhealth.co.kr"
+    }
+   ]
+  },
+  {
    "name": "우유",
    "kind": "식품·제철",
    "count": 2,
@@ -894,26 +948,6 @@
      "link": "https://www.mydaily.co.kr/page/view/2026120316514103354",
      "t": "2026-12-04T10:14:00+09:00",
      "by": "mydaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "락토메이슨, 진주 아동에 유산균 대량 기탁",
-     "link": "http://www.gndomin.com/news/articleView.html?idxno=499711",
-     "t": "2026-12-06T17:54:00+09:00",
-     "by": "gndomin.com"
-    },
-    {
-     "title": "채정안, “유산균·사과 함께 먹는다”는데… 공복? 식후? 유산균 제대...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401422.html",
-     "t": "2026-12-04T13:10:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -959,22 +993,6 @@
      "link": "https://www.ddaily.co.kr/page/view/2026120312082075462",
      "t": "2026-12-05T08:00:00+09:00",
      "by": "ddaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "가지",
-   "kind": "기타",
-   "count": 1,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "태권도의 3가지 효능 / 어른도 아이도 태권도에 빠졌다",
-     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37158",
-     "t": "2026-12-04T11:02:00+09:00",
-     "by": "topclass.chosun.com"
     }
    ]
   }

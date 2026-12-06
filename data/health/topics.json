@@ -1,15 +1,27 @@
 {
- "updated": "2026-12-06T16:08:36.207867+09:00",
+ "updated": "2026-12-06T17:08:35.177840+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
    "count": 26,
    "angles": [
-    "에 좋은",
-    "부작용"
+    "부작용",
+    "에 좋은"
    ],
    "items": [
+    {
+     "title": "독감이 무서운 또 다른 이유…의학계 \"심근경색 위험 6배\" 지적",
+     "link": "https://www.kbsm.net/news/view.php?idx=544773",
+     "t": "2026-12-06T16:30:00+09:00",
+     "by": "kbsm.net"
+    },
+    {
+     "title": "예방 접종에도 독감 확산…점막 방어면역 한계",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197682",
+     "t": "2026-12-06T16:14:00+09:00",
+     "by": "ggilbo.com"
+    },
     {
      "title": "세종 독감 의심환자 전국 평균 1.5배…어린이·청소년 확산세",
      "link": "http://www.cctimes.kr/news/articleView.html?idxno=940817",
@@ -27,18 +39,6 @@
      "link": "https://www.sportschosun.com/life/2026-12-06/202612060100036920002651",
      "t": "2026-12-06T13:36:00+09:00",
      "by": "sportschosun.com"
-    },
-    {
-     "title": "\"나이 들면 백신도 덜 듣는다\" 75세 이상, 내년부터 '더 센 독감 백신' ...",
-     "link": "https://www.hankookilbo.com/news/article/A2026120613080002933?did=NA",
-     "t": "2026-12-06T13:36:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "세종 독감 환자 급증… 전국 평균 웃돌아",
-     "link": "https://www.inews365.com/news/article.html?no=946637",
-     "t": "2026-12-06T13:32:00+09:00",
-     "by": "inews365.com"
     }
    ]
   },
@@ -129,7 +129,7 @@
   {
    "name": "NMN",
    "kind": "영양제",
-   "count": 12,
+   "count": 10,
    "angles": [
     "먹는 법",
     "효능"
@@ -168,49 +168,9 @@
    ]
   },
   {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 11,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "[청년발언대] 잠자는 시간 줄여 살아가는 청년들…수면 부족은 더 이상...",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230750",
-     "t": "2026-12-05T12:02:00+09:00",
-     "by": "youthdaily.co.kr"
-    },
-    {
-     "title": "낮잠 안 자야 밤에 잘 잔다?…부모가 알아야 할 아기 수면 상식",
-     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81167",
-     "t": "2026-12-05T10:00:00+09:00",
-     "by": "mkhealth.co.kr"
-    },
-    {
-     "title": "\"잠을 오래 자도 문제\"… 심장병 환자, 수면 9시간 넘으면 사망 위험 51...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70948",
-     "t": "2026-12-04T14:10:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "에이슬립, 현대백화점서 맞춤형 수면 관리 솔루션 선보여…AI 기반 슬립...",
-     "link": "https://www.kbsm.net/news/view.php?idx=544577",
-     "t": "2026-12-04T11:24:00+09:00",
-     "by": "kbsm.net"
-    },
-    {
-     "title": "에이슬립, AI 수면 데이터 활용한 맞춤형 웰니스 제안…현대백화점서 체...",
-     "link": "https://hbnpress.com/news/view/1065577486072469",
-     "t": "2026-12-04T10:50:00+09:00",
-     "by": "hbnpress.com"
-    }
-   ]
-  },
-  {
    "name": "단백질",
    "kind": "영양제",
-   "count": 10,
+   "count": 9,
    "angles": [
     "부작용"
    ],
@@ -291,8 +251,16 @@
    "name": "고혈압",
    "kind": "질환·증상",
    "count": 8,
-   "angles": [],
+   "angles": [
+    "에 좋은"
+   ],
    "items": [
+    {
+     "title": "구례군, 고혈압·당뇨병 예방 관리사업 우수 전남광주시장 표창",
+     "link": "https://www.joongdo.co.kr/web/view.php?key=20261206010001217",
+     "t": "2026-12-06T16:52:00+09:00",
+     "by": "joongdo.co.kr"
+    },
     {
      "title": "병원에선 고혈압, 집에선 정상?…혈압 측정 장소에 따라 달라지는 이유",
      "link": "https://www.thepowernews.co.kr/view.php?ud=202612011030556062de3f0aa1be_7",
@@ -316,12 +284,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629543",
      "t": "2026-12-04T18:04:00+09:00",
      "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "고혈압·당뇨병 초기 증상 없는 경우 많아…정기 건강검진으로 관리 해야",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=97536",
-     "t": "2026-12-04T13:08:00+09:00",
-     "by": "eroun.net"
     }
    ]
   },
@@ -363,6 +325,46 @@
      "link": "http://www.celuvmedia.com/article.php?aid=1796358212532055006",
      "t": "2026-12-04T14:16:00+09:00",
      "by": "celuvmedia.com"
+    }
+   ]
+  },
+  {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 8,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "[청년발언대] 잠자는 시간 줄여 살아가는 청년들…수면 부족은 더 이상...",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230750",
+     "t": "2026-12-05T12:02:00+09:00",
+     "by": "youthdaily.co.kr"
+    },
+    {
+     "title": "낮잠 안 자야 밤에 잘 잔다?…부모가 알아야 할 아기 수면 상식",
+     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81167",
+     "t": "2026-12-05T10:00:00+09:00",
+     "by": "mkhealth.co.kr"
+    },
+    {
+     "title": "\"잠을 오래 자도 문제\"… 심장병 환자, 수면 9시간 넘으면 사망 위험 51...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70948",
+     "t": "2026-12-04T14:10:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "에이슬립, 현대백화점서 맞춤형 수면 관리 솔루션 선보여…AI 기반 슬립...",
+     "link": "https://www.kbsm.net/news/view.php?idx=544577",
+     "t": "2026-12-04T11:24:00+09:00",
+     "by": "kbsm.net"
+    },
+    {
+     "title": "에이슬립, AI 수면 데이터 활용한 맞춤형 웰니스 제안…현대백화점서 체...",
+     "link": "https://hbnpress.com/news/view/1065577486072469",
+     "t": "2026-12-04T10:50:00+09:00",
+     "by": "hbnpress.com"
     }
    ]
   },
@@ -448,88 +450,6 @@
    ]
   },
   {
-   "name": "비염",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "일반담배·전자담배 이중흡연, 알레르기 비염 위험 높여",
-     "link": "https://www.naeil.com/news/read/611269?ref=naver",
-     "t": "2026-12-04T15:16:00+09:00",
-     "by": "naeil.com"
-    },
-    {
-     "title": "[한입 지식] 연초·전자담배 '이중흡연', 비염 위험 2.37배",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102611",
-     "t": "2026-12-04T09:04:00+09:00",
-     "by": "newsian.co.kr"
-    },
-    {
-     "title": "자생한방병원 \"일반 담배에 전자담배 병행하면 비염 위험 최대 2.37배↑...",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=730629",
-     "t": "2026-12-04T03:24:00+09:00",
-     "by": "cstimes.com"
-    },
-    {
-     "title": "자생한방병원 \"일반 담배·전자담배 이중흡연, 알레르기 비염 위험 높여...",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215567",
-     "t": "2026-12-04T01:06:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "\"담배 줄이려 전자담배 피웠는데\"…'이중흡연' 시 비염 위험 최대 2.37배",
-     "link": "https://www.sportschosun.com/life/2026-12-03/202612040100025060001575",
-     "t": "2026-12-04T01:01:00+09:00",
-     "by": "sportschosun.com"
-    }
-   ]
-  },
-  {
-   "name": "코로나",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "부작용",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "CA주 독감 의심 환자 급증…감기·코로나19까지 동시 확산",
-     "link": "https://www.radiokorea.com/news/article.php?uid=511741",
-     "t": "2026-12-06T00:10:00+09:00",
-     "by": "radiokorea.com"
-    },
-    {
-     "title": "북미서 코로나19 변이 ‘페리조브’ 확산…WHO “추가 위험 낮지만 감시...",
-     "link": "https://www.kukinews.com/article/view/kuk202612050010",
-     "t": "2026-12-05T14:44:00+09:00",
-     "by": "kukinews.com"
-    },
-    {
-     "title": "코로나19 새 변이 '페리조브' 확산…미국 검체 20% 차지, 백신 효과는?",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633699",
-     "t": "2026-12-05T10:40:00+09:00",
-     "by": "cbci.co.kr"
-    },
-    {
-     "title": "북미서 코로나19 새 변이 '페리조브' 확산…WHO \"추가 공중보건 위험 낮...",
-     "link": "https://view.asiae.co.kr/article/2026120509591268353",
-     "t": "2026-12-05T09:59:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "“코로나 때만큼 아파요”…독감 환자 6주 연속 증가",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730851&ref=A",
-     "t": "2026-12-05T06:43:00+09:00",
-     "by": "kbs.co.kr"
-    }
-   ]
-  },
-  {
    "name": "골다공증",
    "kind": "질환·증상",
    "count": 6,
@@ -566,6 +486,47 @@
      "link": "https://www.naeil.com/news/read/611133?ref=naver",
      "t": "2026-12-04T09:00:00+09:00",
      "by": "naeil.com"
+    }
+   ]
+  },
+  {
+   "name": "비염",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "일반담배·전자담배 이중흡연, 알레르기 비염 위험 높여",
+     "link": "https://www.naeil.com/news/read/611269?ref=naver",
+     "t": "2026-12-04T15:16:00+09:00",
+     "by": "naeil.com"
+    },
+    {
+     "title": "[한입 지식] 연초·전자담배 '이중흡연', 비염 위험 2.37배",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102611",
+     "t": "2026-12-04T09:04:00+09:00",
+     "by": "newsian.co.kr"
+    },
+    {
+     "title": "자생한방병원 \"일반 담배에 전자담배 병행하면 비염 위험 최대 2.37배↑...",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=730629",
+     "t": "2026-12-04T03:24:00+09:00",
+     "by": "cstimes.com"
+    },
+    {
+     "title": "자생한방병원 \"일반 담배·전자담배 이중흡연, 알레르기 비염 위험 높여...",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215567",
+     "t": "2026-12-04T01:06:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "\"담배 줄이려 전자담배 피웠는데\"…'이중흡연' 시 비염 위험 최대 2.37배",
+     "link": "https://www.sportschosun.com/life/2026-12-03/202612040100025060001575",
+     "t": "2026-12-04T01:01:00+09:00",
+     "by": "sportschosun.com"
     }
    ]
   },
@@ -608,6 +569,47 @@
      "link": "https://www.huffingtonpost.kr/article/262666",
      "t": "2026-12-04T11:06:00+09:00",
      "by": "huffingtonpost.kr"
+    }
+   ]
+  },
+  {
+   "name": "코로나",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "부작용",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "CA주 독감 의심 환자 급증…감기·코로나19까지 동시 확산",
+     "link": "https://www.radiokorea.com/news/article.php?uid=511741",
+     "t": "2026-12-06T00:10:00+09:00",
+     "by": "radiokorea.com"
+    },
+    {
+     "title": "북미서 코로나19 변이 ‘페리조브’ 확산…WHO “추가 위험 낮지만 감시...",
+     "link": "https://www.kukinews.com/article/view/kuk202612050010",
+     "t": "2026-12-05T14:44:00+09:00",
+     "by": "kukinews.com"
+    },
+    {
+     "title": "코로나19 새 변이 '페리조브' 확산…미국 검체 20% 차지, 백신 효과는?",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633699",
+     "t": "2026-12-05T10:40:00+09:00",
+     "by": "cbci.co.kr"
+    },
+    {
+     "title": "북미서 코로나19 새 변이 '페리조브' 확산…WHO \"추가 공중보건 위험 낮...",
+     "link": "https://view.asiae.co.kr/article/2026120509591268353",
+     "t": "2026-12-05T09:59:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "“코로나 때만큼 아파요”…독감 환자 6주 연속 증가",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730851&ref=A",
+     "t": "2026-12-05T06:43:00+09:00",
+     "by": "kbs.co.kr"
     }
    ]
   },
@@ -984,29 +986,6 @@
    ]
   },
   {
-   "name": "피로",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "효능",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "무 껍질로 ‘차’ 우려내 보자… “비타민C 풍부해 피로 풀어주는 효과 ...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/03/2026120302995.html",
-     "t": "2026-12-04T07:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "임신부 코로나19 입원 위험 약 4배…출산 뒤에도 피로·집중력 저하",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629298",
-     "t": "2026-12-03T17:08:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "가지",
    "kind": "기타",
    "count": 1,
@@ -1019,6 +998,20 @@
      "link": "http://topclass.chosun.com/news/articleView.html?idxno=37158",
      "t": "2026-12-04T11:02:00+09:00",
      "by": "topclass.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "갱년기",
+   "kind": "질환·증상",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "약국 생약부터 호르몬 치료까지…갱년기 단계별 처방 [안철우 교수의 호...",
+     "link": "https://www.fnnews.com/news/202611251606369581",
+     "t": "2026-12-05T07:00:00+09:00",
+     "by": "fnnews.com"
     }
    ]
   }

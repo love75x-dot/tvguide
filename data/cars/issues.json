@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-06T23:10:43.004933+09:00",
+ "updated": "2026-12-07T00:08:32.707016+09:00",
  "car": [
   {
    "name": "수출",
-   "count": 48,
+   "count": 46,
    "items": [
     {
      "title": "무협 \"내년 韓 수출 1조4000억 달러 전망...반도체·컴퓨터 30%대 증가\"",
@@ -39,8 +39,20 @@
   },
   {
    "name": "로보택시",
-   "count": 28,
+   "count": 29,
    "items": [
+    {
+     "title": "몰려오는 미·중 로보택시…차 업계 “우리도 생태계 만들어야”",
+     "link": "https://www.joongang.co.kr/article/25485103",
+     "t": "2026-12-07T00:04:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "운전자없이 달려…현대차, 美서 로보택시 상용화",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074496",
+     "t": "2026-12-07T00:04:00+09:00",
+     "by": "ksilbo.co.kr"
+    },
     {
      "title": "현대차 모셔널, 라스베이거스서 '운전자 없는' 로보택시 상용화",
      "link": "https://www.electimes.com/news/articleView.html?idxno=375730",
@@ -58,25 +70,19 @@
      "link": "https://www.seoul.co.kr/news/economy/car/2026/12/06/20261206500113?wlog_tag3=naver",
      "t": "2026-12-06T18:18:00+09:00",
      "by": "seoul.co.kr"
-    },
-    {
-     "title": "美·中 로보택시 몰려온다…車 업계 “국내 기업 참여 방안 설계해야”",
-     "link": "https://www.joongang.co.kr/article/25485020",
-     "t": "2026-12-06T17:02:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "KAMA \"로보택시 경쟁 축, 기술에서 운영으로…지금이 韓생태계 설계 적...",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905723",
-     "t": "2026-12-06T15:48:00+09:00",
-     "by": "newsworks.co.kr"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 30,
+   "count": 31,
    "items": [
+    {
+     "title": "중국산 공세에 흔들리는 K-전기차 경쟁력 모색",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074483",
+     "t": "2026-12-07T00:04:00+09:00",
+     "by": "ksilbo.co.kr"
+    },
     {
      "title": "차체만 사고 배터리는 구독…중국산 전기차 공세 꺾을까",
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731246&ref=A",
@@ -100,18 +106,12 @@
      "link": "https://m.skyedaily.com/news_view.html?ID=315799",
      "t": "2026-12-06T16:40:00+09:00",
      "by": "skyedaily.com"
-    },
-    {
-     "title": "포르쉐코리아, 전동화 전환에 서비스 역량 집중…“프리미엄 전기차 경...",
-     "link": "https://www.etnews.com/20261204000099",
-     "t": "2026-12-06T16:01:00+09:00",
-     "by": "etnews.com"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 25,
+   "count": 24,
    "items": [
     {
      "title": "서울 강남·상암 자율주행 택시 무인 전환 검토…오세훈 선전서 관제 점...",
@@ -183,7 +183,7 @@
   },
   {
    "name": "오세훈",
-   "count": 26,
+   "count": 25,
    "items": [
     {
      "title": "서울 강남·상암 자율주행 택시 무인 전환 검토…오세훈 선전서 관제 점...",
@@ -218,5 +218,42 @@
    ]
   }
  ],
- "moto": []
+ "moto": [
+  {
+   "name": "이란 여성",
+   "count": 5,
+   "items": [
+    {
+     "title": "이란, 22일부터 여성에 오토바이 운전면허 발급…히잡은 의무",
+     "link": "https://www.news1.kr/world/middleeast-africa/6377714",
+     "t": "2026-12-07T00:18:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "이란, 여성에 오토바이 면허 첫 허용… 히잡 착용은 의무",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3455168",
+     "t": "2026-12-07T00:08:00+09:00",
+     "by": "newscj.com"
+    },
+    {
+     "title": "이란 여성, 드디어 오토바이 면허…단, '헬멧 속 히잡'",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880070&plink=ORI&cooper=NAVER",
+     "t": "2026-12-06T23:56:00+09:00",
+     "by": "sbs.co.kr"
+    },
+    {
+     "title": "이란 여성, 사상 첫 오토바이 면허 허용",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090531",
+     "t": "2026-12-06T23:43:00+09:00",
+     "by": "jnilbo.com"
+    },
+    {
+     "title": "이란, 여성에 오토바이 면허 최초 허용…\"히잡은 필수\"",
+     "link": "https://www.yna.co.kr/view/AKR20261206052600079?input=1195m",
+     "t": "2026-12-06T23:24:00+09:00",
+     "by": "yna.co.kr"
+    }
+   ]
+  }
+ ]
 }

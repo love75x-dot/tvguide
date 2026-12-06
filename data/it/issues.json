@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-06T23:10:43.004933+09:00",
+ "updated": "2026-12-07T00:08:32.707016+09:00",
  "all": [
   {
    "name": "유출",
-   "count": 55,
+   "count": 51,
    "items": [
     {
      "title": "공소청 복지사이트 뚫렸다…전·현직 1.4만명 정보 유출",
@@ -34,42 +34,6 @@
      "link": "https://www.fntimes.com/html/view.php?ud=202612061927531470b5b890e35c_18",
      "t": "2026-12-06T19:32:00+09:00",
      "by": "fntimes.com"
-    }
-   ]
-  },
-  {
-   "name": "반도체",
-   "count": 27,
-   "items": [
-    {
-     "title": "삼전 전삼노, ‘ 반도체 성과급 저지’ 법적 대응",
-     "link": "https://www.khan.co.kr/article/202612062026035",
-     "t": "2026-12-06T20:26:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "DS 초기업 vs DX 동행·전삼노…삼성전자 노조 ' 반도체 성과급' 둘러싼 ...",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305232",
-     "t": "2026-12-06T19:36:00+09:00",
-     "by": "financialpost.co.kr"
-    },
-    {
-     "title": "삼성전자 노조, 반도체 성과급 합의 뒤집기…DS·DX 갈등 노조 재편으로...",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5065509",
-     "t": "2026-12-06T19:24:00+09:00",
-     "by": "newsinside.kr"
-    },
-    {
-     "title": "메모리도 주문형 반도체 시대…삼성·SK, 달라지는 사업 공식",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01836806645675896&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-06T18:04:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "美 또 '관세협박'…난감한 K 반도체",
-     "link": "https://www.mk.co.kr/article/12227309",
-     "t": "2026-12-06T17:41:00+09:00",
-     "by": "mk.co.kr"
     }
    ]
   },
@@ -110,6 +74,78 @@
    ]
   },
   {
+   "name": "반도체",
+   "count": 25,
+   "items": [
+    {
+     "title": "“데이터센터에 불똥”..美, 中 AI 반도체 우회로 차단",
+     "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63378",
+     "t": "2026-12-07T00:14:00+09:00",
+     "by": "dailycar.co.kr"
+    },
+    {
+     "title": "ASIC의 2028년 AI 반도체 출하량, 엔비디아 GPU 추월 전망..왜?",
+     "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63379",
+     "t": "2026-12-07T00:14:00+09:00",
+     "by": "dailycar.co.kr"
+    },
+    {
+     "title": "\"증설해도 공급 과잉 없다\"…HBM이 바꾼 메모리 반도체 공식",
+     "link": "https://www.newsis.com/view/NISX20261201_0003891075",
+     "t": "2026-12-07T00:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "삼전 전삼노, ‘ 반도체 성과급 저지’ 법적 대응",
+     "link": "https://www.khan.co.kr/article/202612062026035",
+     "t": "2026-12-06T20:26:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "DS 초기업 vs DX 동행·전삼노…삼성전자 노조 ' 반도체 성과급' 둘러싼 ...",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305232",
+     "t": "2026-12-06T19:36:00+09:00",
+     "by": "financialpost.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "보안",
+   "count": 24,
+   "items": [
+    {
+     "title": "[사설] AI발 해킹 이어 뱅크런 경고까지…‘ 보안 차르’ 속도 내야",
+     "link": "https://www.sedaily.com/article/20123367?ref=naver",
+     "t": "2026-12-07T00:02:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "[사설]오픈AI-앤스로픽도 보안 무력화 경고… 국가 생존의 문제",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261206/135152191/2",
+     "t": "2026-12-06T23:31:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "50년 디지털 암호체계 흔드는 AI… 보안 위협 어디까지 왔나",
+     "link": "https://www.hankookilbo.com/news/article/A2026120611180003342?did=NA",
+     "t": "2026-12-06T19:01:00+09:00",
+     "by": "hankookilbo.com"
+    },
+    {
+     "title": "[사설] 비트코인 폭락 부른 AI 위협, 금융 보안 재정비 시급",
+     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20261207.22023001763",
+     "t": "2026-12-06T19:00:00+09:00",
+     "by": "kookje.co.kr"
+    },
+    {
+     "title": "\"방화범에게 소화기 사는 격\"…AI 보안 비용 폭탄에 월가 부글부글",
+     "link": "https://www.mt.co.kr/world/2026/12/06/2026120617184317289",
+     "t": "2026-12-06T19:00:00+09:00",
+     "by": "mt.co.kr"
+    }
+   ]
+  },
+  {
    "name": "오픈AI 앤트로픽",
    "count": 12,
    "items": [
@@ -146,45 +182,15 @@
    ]
   },
   {
-   "name": "보안",
-   "count": 23,
+   "name": "비트코인",
+   "count": 17,
    "items": [
     {
-     "title": "50년 디지털 암호체계 흔드는 AI… 보안 위협 어디까지 왔나",
-     "link": "https://www.hankookilbo.com/news/article/A2026120611180003342?did=NA",
-     "t": "2026-12-06T19:01:00+09:00",
+     "title": "[사설] 비트코인 덮친 암호 쇼크… 새 ‘자물쇠’ 체계 서둘러야",
+     "link": "https://www.hankookilbo.com/news/article/A2026120614490003683?did=NA",
+     "t": "2026-12-07T00:10:00+09:00",
      "by": "hankookilbo.com"
     },
-    {
-     "title": "[사설] 비트코인 폭락 부른 AI 위협, 금융 보안 재정비 시급",
-     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20261207.22023001763",
-     "t": "2026-12-06T19:00:00+09:00",
-     "by": "kookje.co.kr"
-    },
-    {
-     "title": "\"방화범에게 소화기 사는 격\"…AI 보안 비용 폭탄에 월가 부글부글",
-     "link": "https://www.mt.co.kr/world/2026/12/06/2026120617184317289",
-     "t": "2026-12-06T19:00:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "양자컴퓨터·AI 결합에 흔들리는 디지털 보안…빅테크도 '암호체계 전환...",
-     "link": "https://www.ajunews.com/view/20261204144331729",
-     "t": "2026-12-06T17:42:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "보안 취약한 웹사이트 접속하면 크롬서 경고 띄운다",
-     "link": "https://www.hankyung.com/article/2026120623601",
-     "t": "2026-12-06T17:34:00+09:00",
-     "by": "hankyung.com"
-    }
-   ]
-  },
-  {
-   "name": "비트코인",
-   "count": 16,
-   "items": [
     {
      "title": "오픈 AI ·앤트로픽, 모델 테스트하다 암호 약점 발견…비트코인은 이틀간...",
      "link": "https://www.wikitree.co.kr/articles/1180841",
@@ -208,12 +214,6 @@
      "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20261207.22023001763",
      "t": "2026-12-06T19:00:00+09:00",
      "by": "kookje.co.kr"
-    },
-    {
-     "title": "세계 자산 5위였던 비트코인의 추락…삼성전자에도 밀렸다",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321645",
-     "t": "2026-12-06T17:58:00+09:00",
-     "by": "wolyo.co.kr"
     }
    ]
   }

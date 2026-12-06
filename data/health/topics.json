@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-06T18:10:44.927727+09:00",
+ "updated": "2026-12-06T19:10:48.754726+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 27,
+   "count": 25,
    "angles": [
     "부작용",
     "에 좋은"
@@ -49,9 +49,16 @@
    "angles": [
     "에 좋은",
     "효능",
-    "먹는 법"
+    "먹는 법",
+    "부작용"
    ],
    "items": [
+    {
+     "title": "라면보다 혈당 빨리 올린다고?…건강식인 줄 알았던 '이것' 주의해야",
+     "link": "https://view.asiae.co.kr/article/2026120618290264836",
+     "t": "2026-12-06T18:38:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
     {
      "title": "“남편보다 오래 살지만”… 중년 여성의 혈압-혈당 관리, 너무 중요한...",
      "link": "https://kormedi.com/?p=2919382",
@@ -75,12 +82,6 @@
      "link": "https://www.sedaily.com/article/20123174?ref=naver",
      "t": "2026-12-06T07:12:00+09:00",
      "by": "sedaily.com"
-    },
-    {
-     "title": "혈당 에 좋다는 ‘블랙커피’…잠 설친 아침엔 식사부터 해야 하는 이유",
-     "link": "https://www.segye.com/newsView/20261206500900?OutUrl=naver",
-     "t": "2026-12-06T05:02:00+09:00",
-     "by": "segye.com"
     }
    ]
   },
@@ -127,46 +128,6 @@
    ]
   },
   {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 9,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "운동 끝나면 단백질 40g, 뛸 때는 전해질…유통업계, 이제 헬스장 밖까...",
-     "link": "https://www.segye.com/newsView/20261206501616?OutUrl=naver",
-     "t": "2026-12-06T07:32:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "PROTAC·분자접착제: 병 일으키는 단백질 아예 없앤다?[제약바이오 해독...",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026120411254365473",
-     "t": "2026-12-05T12:04:00+09:00",
-     "by": "newsway.co.kr"
-    },
-    {
-     "title": "60세 이상 당뇨병 환자, 혈액 속 ‘이 단백질’ 높으면⋯치매 위험 4배",
-     "link": "https://kormedi.com/?p=2919230",
-     "t": "2026-12-05T10:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "탄수화물·단백질 많이 먹어도 적게 먹어도 노쇠 빨라진다",
-     "link": "https://www.hankookilbo.com/news/article/A2026120320280003696?did=NA",
-     "t": "2026-12-04T11:30:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "이마트, 980원 단백질 음료부터 4980원 건강 도시락까지… 가성비 단백질...",
-     "link": "https://www.viva100.com/article/20261204500377",
-     "t": "2026-12-04T11:14:00+09:00",
-     "by": "viva100.com"
-    }
-   ]
-  },
-  {
    "name": "폐암",
    "kind": "질환·증상",
    "count": 9,
@@ -203,47 +164,6 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=02866726645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-04T13:34:00+09:00",
      "by": "edaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "NMN",
-   "kind": "영양제",
-   "count": 8,
-   "angles": [
-    "효능",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "\"먹으면 주름 펴진다더니\"…NMN 식품 20개 중 16개 부당광고",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114426",
-     "t": "2026-12-04T15:31:00+09:00",
-     "by": "kizmom.com"
-    },
-    {
-     "title": "'저속노화' 열풍에 편승한 NMN 식품 …부당·과장광고 확인",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=730723",
-     "t": "2026-12-04T14:22:00+09:00",
-     "by": "cstimes.com"
-    },
-    {
-     "title": "소비자원 \"NMN 항노화 식품 10개 중 8개 부당광고\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877434&plink=ORI&cooper=NAVER",
-     "t": "2026-12-04T10:30:00+09:00",
-     "by": "sbs.co.kr"
-    },
-    {
-     "title": "[이슈 톡톡] \"먹으면 주름 펴진다?\"‥'NMN 식품' 항노화 효과 검증 안 돼",
-     "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6870891_37012.html",
-     "t": "2026-12-04T07:30:00+09:00",
-     "by": "imnews.imbc.com"
-    },
-    {
-     "title": "노화 늦춘다더니…\"NMN 식품, 효능 근거 없어\"",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261204004607h7e",
-     "t": "2026-12-04T00:46:00+09:00",
-     "by": "yonhapnewstv.co.kr"
     }
    ]
   },
@@ -288,43 +208,42 @@
    ]
   },
   {
-   "name": "다이어트",
-   "kind": "운동·생활",
+   "name": "단백질",
+   "kind": "영양제",
    "count": 8,
    "angles": [
-    "에 좋은",
-    "먹는 법"
+    "부작용"
    ],
    "items": [
     {
-     "title": "“다이어트 망칠까봐 안 먹는다” 한고은이 가장 참기 힘들다는 ‘김치...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401378.html",
-     "t": "2026-12-06T04:01:00+09:00",
-     "by": "health.chosun.com"
+     "title": "운동 끝나면 단백질 40g, 뛸 때는 전해질…유통업계, 이제 헬스장 밖까...",
+     "link": "https://www.segye.com/newsView/20261206501616?OutUrl=naver",
+     "t": "2026-12-06T07:32:00+09:00",
+     "by": "segye.com"
     },
     {
-     "title": "채령, 군살 없는 허리라인…' 다이어트 식단·운동'으로 꾸준한 관리",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895383",
-     "t": "2026-12-06T00:00:00+09:00",
-     "by": "newsis.com"
+     "title": "PROTAC·분자접착제: 병 일으키는 단백질 아예 없앤다?[제약바이오 해독...",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026120411254365473",
+     "t": "2026-12-05T12:04:00+09:00",
+     "by": "newsway.co.kr"
     },
     {
-     "title": "독하게 다이어트? AI 시대, 똑똑해진 다이어트 앱",
-     "link": "https://www.khan.co.kr/article/202612050600001",
-     "t": "2026-12-05T06:00:00+09:00",
-     "by": "khan.co.kr"
+     "title": "60세 이상 당뇨병 환자, 혈액 속 ‘이 단백질’ 높으면⋯치매 위험 4배",
+     "link": "https://kormedi.com/?p=2919230",
+     "t": "2026-12-05T10:02:00+09:00",
+     "by": "kormedi.com"
     },
     {
-     "title": "노타, 아마존 AI모델 '에르고' 다이어트 ...B200 GPU 절반으로 줄여",
-     "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/04/2026120480168.html",
-     "t": "2026-12-04T15:52:00+09:00",
-     "by": "dizzotv.com"
+     "title": "탄수화물·단백질 많이 먹어도 적게 먹어도 노쇠 빨라진다",
+     "link": "https://www.hankookilbo.com/news/article/A2026120320280003696?did=NA",
+     "t": "2026-12-04T11:30:00+09:00",
+     "by": "hankookilbo.com"
     },
     {
-     "title": "정지소, 확 달라진 분위기로 시선 집중…성형설vs 다이어트 '갑론을박'",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796358212532055006",
-     "t": "2026-12-04T14:16:00+09:00",
-     "by": "celuvmedia.com"
+     "title": "이마트, 980원 단백질 음료부터 4980원 건강 도시락까지… 가성비 단백질...",
+     "link": "https://www.viva100.com/article/20261204500377",
+     "t": "2026-12-04T11:14:00+09:00",
+     "by": "viva100.com"
     }
    ]
   },
@@ -369,6 +288,47 @@
    ]
   },
   {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 7,
+   "angles": [
+    "에 좋은",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "“다이어트 망칠까봐 안 먹는다” 한고은이 가장 참기 힘들다는 ‘김치...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401378.html",
+     "t": "2026-12-06T04:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "채령, 군살 없는 허리라인…' 다이어트 식단·운동'으로 꾸준한 관리",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895383",
+     "t": "2026-12-06T00:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "독하게 다이어트? AI 시대, 똑똑해진 다이어트 앱",
+     "link": "https://www.khan.co.kr/article/202612050600001",
+     "t": "2026-12-05T06:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "노타, 아마존 AI모델 '에르고' 다이어트 ...B200 GPU 절반으로 줄여",
+     "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/04/2026120480168.html",
+     "t": "2026-12-04T15:52:00+09:00",
+     "by": "dizzotv.com"
+    },
+    {
+     "title": "정지소, 확 달라진 분위기로 시선 집중…성형설vs 다이어트 '갑론을박'",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796358212532055006",
+     "t": "2026-12-04T14:16:00+09:00",
+     "by": "celuvmedia.com"
+    }
+   ]
+  },
+  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 7,
@@ -409,43 +369,43 @@
    ]
   },
   {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 7,
+   "name": "NMN",
+   "kind": "영양제",
+   "count": 6,
    "angles": [
-    "부작용",
-    "에 좋은"
+    "먹는 법",
+    "효능"
    ],
    "items": [
     {
-     "title": "\"뇌졸중 겪으면 치매 위험 최대 2.3배\"… 20년 지나도 위험 격차 그대로",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71011",
-     "t": "2026-12-05T13:00:00+09:00",
-     "by": "hidoc.co.kr"
+     "title": "\"먹으면 주름 펴진다더니\"…NMN 식품 20개 중 16개 부당광고",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114426",
+     "t": "2026-12-04T15:31:00+09:00",
+     "by": "kizmom.com"
     },
     {
-     "title": "“혈당 관리는 치매 예방에도 중요”…중년의 뇌 건강 관리법",
-     "link": "https://kormedi.com/?p=2919247",
-     "t": "2026-12-05T11:06:00+09:00",
-     "by": "kormedi.com"
+     "title": "'저속노화' 열풍에 편승한 NMN 식품 …부당·과장광고 확인",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=730723",
+     "t": "2026-12-04T14:22:00+09:00",
+     "by": "cstimes.com"
     },
     {
-     "title": "60세 이상 당뇨병 환자, 혈액 속 ‘이 단백질’ 높으면⋯치매 위험 4배",
-     "link": "https://kormedi.com/?p=2919230",
-     "t": "2026-12-05T10:02:00+09:00",
-     "by": "kormedi.com"
+     "title": "소비자원 \"NMN 항노화 식품 10개 중 8개 부당광고\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877434&plink=ORI&cooper=NAVER",
+     "t": "2026-12-04T10:30:00+09:00",
+     "by": "sbs.co.kr"
     },
     {
-     "title": "[초점] 비만약의 치매 치료 도전…임상 실패에도 연구는 계속된다",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=423441",
-     "t": "2026-12-05T08:48:00+09:00",
-     "by": "medipana.com"
+     "title": "[이슈 톡톡] \"먹으면 주름 펴진다?\"‥'NMN 식품' 항노화 효과 검증 안 돼",
+     "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6870891_37012.html",
+     "t": "2026-12-04T07:30:00+09:00",
+     "by": "imnews.imbc.com"
     },
     {
-     "title": "입술에 자꾸 물집 잡히는 사람, 치매 위험 높다?",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=581118&class=27&grp=",
-     "t": "2026-12-04T12:32:00+09:00",
-     "by": "joseilbo.com"
+     "title": "노화 늦춘다더니…\"NMN 식품, 효능 근거 없어\"",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261204004607h7e",
+     "t": "2026-12-04T00:46:00+09:00",
+     "by": "yonhapnewstv.co.kr"
     }
    ]
   },
@@ -486,6 +446,47 @@
      "link": "https://www.naeil.com/news/read/611133?ref=naver",
      "t": "2026-12-04T09:00:00+09:00",
      "by": "naeil.com"
+    }
+   ]
+  },
+  {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "\"뇌졸중 겪으면 치매 위험 최대 2.3배\"… 20년 지나도 위험 격차 그대로",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71011",
+     "t": "2026-12-05T13:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "“혈당 관리는 치매 예방에도 중요”…중년의 뇌 건강 관리법",
+     "link": "https://kormedi.com/?p=2919247",
+     "t": "2026-12-05T11:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "60세 이상 당뇨병 환자, 혈액 속 ‘이 단백질’ 높으면⋯치매 위험 4배",
+     "link": "https://kormedi.com/?p=2919230",
+     "t": "2026-12-05T10:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "[초점] 비만약의 치매 치료 도전…임상 실패에도 연구는 계속된다",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=423441",
+     "t": "2026-12-05T08:48:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "입술에 자꾸 물집 잡히는 사람, 치매 위험 높다?",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=581118&class=27&grp=",
+     "t": "2026-12-04T12:32:00+09:00",
+     "by": "joseilbo.com"
     }
    ]
   },
@@ -573,46 +574,6 @@
    ]
   },
   {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "CA주 독감 의심 환자 급증…감기·코로나19까지 동시 확산",
-     "link": "https://www.radiokorea.com/news/article.php?uid=511741",
-     "t": "2026-12-06T00:10:00+09:00",
-     "by": "radiokorea.com"
-    },
-    {
-     "title": "소아 리노바이러스 검출 절반, 15개 유형에 집중… 감기 백신 연구 단서",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629639",
-     "t": "2026-12-05T14:30:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "[헬스&라이프] “부모에겐 감기 , 아이에겐 폐렴”…겨울철 RSV 감염 주의...",
-     "link": "https://www.ddaily.co.kr/page/view/2026120312082075462",
-     "t": "2026-12-05T08:00:00+09:00",
-     "by": "ddaily.co.kr"
-    },
-    {
-     "title": "감기· 독감 만 조심하면 되는 줄 알았는데… 4주 만에 환자 2배 넘게 늘어...",
-     "link": "https://www.wikitree.co.kr/articles/1180515",
-     "t": "2026-12-04T21:20:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[SD 장충 인터뷰] “실바 감기 기운, 이제 괜찮아졌다” 2라운드 컨디션...",
-     "link": "https://sports.donga.com/sports/article/all/20261203/135140200/1",
-     "t": "2026-12-03T18:49:00+09:00",
-     "by": "sports.donga.com"
-    }
-   ]
-  },
-  {
    "name": "비염",
    "kind": "질환·증상",
    "count": 5,
@@ -649,6 +610,40 @@
      "link": "https://www.sportschosun.com/life/2026-12-03/202612040100025060001575",
      "t": "2026-12-04T01:01:00+09:00",
      "by": "sportschosun.com"
+    }
+   ]
+  },
+  {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "CA주 독감 의심 환자 급증…감기·코로나19까지 동시 확산",
+     "link": "https://www.radiokorea.com/news/article.php?uid=511741",
+     "t": "2026-12-06T00:10:00+09:00",
+     "by": "radiokorea.com"
+    },
+    {
+     "title": "소아 리노바이러스 검출 절반, 15개 유형에 집중… 감기 백신 연구 단서",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629639",
+     "t": "2026-12-05T14:30:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "[헬스&라이프] “부모에겐 감기 , 아이에겐 폐렴”…겨울철 RSV 감염 주의...",
+     "link": "https://www.ddaily.co.kr/page/view/2026120312082075462",
+     "t": "2026-12-05T08:00:00+09:00",
+     "by": "ddaily.co.kr"
+    },
+    {
+     "title": "감기· 독감 만 조심하면 되는 줄 알았는데… 4주 만에 환자 2배 넘게 늘어...",
+     "link": "https://www.wikitree.co.kr/articles/1180515",
+     "t": "2026-12-04T21:20:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -690,7 +685,7 @@
   {
    "name": "녹차",
    "kind": "식품·제철",
-   "count": 4,
+   "count": 3,
    "angles": [
     "효능",
     "에 좋은",
@@ -714,12 +709,6 @@
      "link": "https://kormedi.com/?p=2918048",
      "t": "2026-12-04T12:06:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "녹차 성분 EGCG, 혈당 상승 억제…쓴맛 감지 경로 관여 가능성",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629168",
-     "t": "2026-12-03T18:30:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:10:44.927727+09:00",
+ "updated": "2026-12-06T19:10:48.754726+09:00",
  "all": [
   {
    "name": "유출",
@@ -39,7 +39,7 @@
   },
   {
    "name": "반도체",
-   "count": 35,
+   "count": 29,
    "items": [
     {
      "title": "메모리도 주문형 반도체 시대…삼성·SK, 달라지는 사업 공식",
@@ -74,8 +74,44 @@
    ]
   },
   {
+   "name": "오픈AI 앤트로픽",
+   "count": 15,
+   "items": [
+    {
+     "title": "‘크립토칼립스’ 우려에 코인 급락…오픈AI·앤트로픽 “암호 전환 빨...",
+     "link": "https://www.joongang.co.kr/article/25485033",
+     "t": "2026-12-06T19:03:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "암호체계 붕괴 우려에 진화 나선 오픈AI·앤트로픽...\"당장 위험 없다\"",
+     "link": "https://www.hankookilbo.com/news/article/A2026120611380001247?did=NA",
+     "t": "2026-12-06T18:01:00+09:00",
+     "by": "hankookilbo.com"
+    },
+    {
+     "title": "오픈AI·앤트로픽, AWS 타고 韓금융·공기관 두드린다",
+     "link": "https://www.sedaily.com/article/20123315?ref=naver",
+     "t": "2026-12-06T17:55:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "AI發 암호 체계 위협 고조…오픈AI·앤트로픽 “내년 차세대 암호 전환...",
+     "link": "https://www.segye.com/newsView/20261206508678?OutUrl=naver",
+     "t": "2026-12-06T17:52:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "오픈AI·앤트로픽 '양자컴도 못 뚫는 암호' 6개월내 구축",
+     "link": "https://www.hankyung.com/article/2026120624011",
+     "t": "2026-12-06T17:41:00+09:00",
+     "by": "hankyung.com"
+    }
+   ]
+  },
+  {
    "name": "삼성전자",
-   "count": 26,
+   "count": 23,
    "items": [
     {
      "title": "세계 자산 5위였던 비트코인의 추락…삼성전자에도 밀렸다",
@@ -110,45 +146,27 @@
    ]
   },
   {
-   "name": "오픈AI 앤트로픽",
-   "count": 16,
+   "name": "보안",
+   "count": 26,
    "items": [
     {
-     "title": "암호체계 붕괴 우려에 진화 나선 오픈AI·앤트로픽...\"당장 위험 없다\"",
-     "link": "https://www.hankookilbo.com/news/article/A2026120611380001247?did=NA",
-     "t": "2026-12-06T18:01:00+09:00",
+     "title": "50년 디지털 암호체계 흔드는 AI… 보안 위협 어디까지 왔나",
+     "link": "https://www.hankookilbo.com/news/article/A2026120611180003342?did=NA",
+     "t": "2026-12-06T19:01:00+09:00",
      "by": "hankookilbo.com"
     },
     {
-     "title": "오픈AI·앤트로픽, AWS 타고 韓금융·공기관 두드린다",
-     "link": "https://www.sedaily.com/article/20123315?ref=naver",
-     "t": "2026-12-06T17:55:00+09:00",
-     "by": "sedaily.com"
+     "title": "[사설] 비트코인 폭락 부른 AI 위협, 금융 보안 재정비 시급",
+     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20261207.22023001763",
+     "t": "2026-12-06T19:00:00+09:00",
+     "by": "kookje.co.kr"
     },
     {
-     "title": "AI發 암호 체계 위협 고조…오픈AI·앤트로픽 “내년 차세대 암호 전환...",
-     "link": "https://www.segye.com/newsView/20261206508678?OutUrl=naver",
-     "t": "2026-12-06T17:52:00+09:00",
-     "by": "segye.com"
+     "title": "\"방화범에게 소화기 사는 격\"…AI 보안 비용 폭탄에 월가 부글부글",
+     "link": "https://www.mt.co.kr/world/2026/12/06/2026120617184317289",
+     "t": "2026-12-06T19:00:00+09:00",
+     "by": "mt.co.kr"
     },
-    {
-     "title": "오픈AI·앤트로픽 '양자컴도 못 뚫는 암호' 6개월내 구축",
-     "link": "https://www.hankyung.com/article/2026120624011",
-     "t": "2026-12-06T17:41:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "오픈AI·앤트로픽, 인터넷 암호체계 취약점 발견…양자내성암호 전환 속...",
-     "link": "https://www.news1.kr/it-science/internet-platform/6377613",
-     "t": "2026-12-06T16:58:00+09:00",
-     "by": "news1.kr"
-    }
-   ]
-  },
-  {
-   "name": "보안",
-   "count": 24,
-   "items": [
     {
      "title": "양자컴퓨터·AI 결합에 흔들리는 디지털 보안…빅테크도 '암호체계 전환...",
      "link": "https://www.ajunews.com/view/20261204144331729",
@@ -160,31 +178,19 @@
      "link": "https://www.hankyung.com/article/2026120623601",
      "t": "2026-12-06T17:34:00+09:00",
      "by": "hankyung.com"
-    },
-    {
-     "title": "보안 ·신뢰 기술이 대세 … 안전한 AI에 쏠린 관심",
-     "link": "https://www.mk.co.kr/article/12227197",
-     "t": "2026-12-06T17:08:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "오픈AI·앤트로픽, AI발 보안 위협에 차세대 암호체계 도입 서두른다",
-     "link": "https://www.dt.co.kr/article/12099120?ref=naver",
-     "t": "2026-12-06T15:36:00+09:00",
-     "by": "dt.co.kr"
-    },
-    {
-     "title": "AI 활용 사이버공격 고도화…정부, 보안 데이터 확보 나서",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002194",
-     "t": "2026-12-06T14:52:00+09:00",
-     "by": "asiatoday.co.kr"
     }
    ]
   },
   {
    "name": "비트코인",
-   "count": 16,
+   "count": 17,
    "items": [
+    {
+     "title": "[사설] 비트코인 폭락 부른 AI 위협, 금융 보안 재정비 시급",
+     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20261207.22023001763",
+     "t": "2026-12-06T19:00:00+09:00",
+     "by": "kookje.co.kr"
+    },
     {
      "title": "세계 자산 5위였던 비트코인의 추락…삼성전자에도 밀렸다",
      "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321645",
@@ -198,22 +204,16 @@
      "by": "bizhankook.com"
     },
     {
+     "title": "비트코인 반토막 난 사이…오픈AI·앤트로픽의 '긴급 결단'",
+     "link": "https://www.hankyung.com/article/2026120624011",
+     "t": "2026-12-06T17:41:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
      "title": "양자컴퓨터 해킹 공포에 비트코인 존립 위기",
      "link": "https://www.sidae.com/article/2026120415320374068",
      "t": "2026-12-06T16:51:00+09:00",
      "by": "sidae.com"
-    },
-    {
-     "title": "AIㆍ양자 위협에 흔들리는 ‘디지털 금’⋯비트코인 암호체계 시험대 [...",
-     "link": "https://www.etoday.co.kr/news/view/2657352",
-     "t": "2026-12-06T16:04:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "비트코인, AI 암호 해독 우려에 한 달 새 반토막 [AI發 암호해독 공포]",
-     "link": "https://www.etoday.co.kr/news/view/2657351",
-     "t": "2026-12-06T16:02:00+09:00",
-     "by": "etoday.co.kr"
     }
    ]
   }

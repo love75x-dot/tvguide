@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-06T17:08:35.177840+09:00",
+ "updated": "2026-12-06T18:10:44.927727+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 26,
+   "count": 27,
    "angles": [
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "[건강꿀팁] 독감 예방접종 후 '샤워'·운동·음주 주의사항, 당일 지킬 ...",
+     "link": "https://www.wikitree.co.kr/articles/1180815",
+     "t": "2026-12-06T17:10:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "독감이 무서운 또 다른 이유…의학계 \"심근경색 위험 6배\" 지적",
      "link": "https://www.kbsm.net/news/view.php?idx=544773",
@@ -33,19 +39,13 @@
      "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115604",
      "t": "2026-12-06T13:50:00+09:00",
      "by": "ccdn.co.kr"
-    },
-    {
-     "title": "확산하는 독감 , '48시간 골든타임' 중요…백신 접종 후 2주 지나야 면역...",
-     "link": "https://www.sportschosun.com/life/2026-12-06/202612060100036920002651",
-     "t": "2026-12-06T13:36:00+09:00",
-     "by": "sportschosun.com"
     }
    ]
   },
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 26,
+   "count": 25,
    "angles": [
     "에 좋은",
     "효능",
@@ -127,47 +127,6 @@
    ]
   },
   {
-   "name": "NMN",
-   "kind": "영양제",
-   "count": 10,
-   "angles": [
-    "먹는 법",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "\"먹으면 주름 펴진다더니\"…NMN 식품 20개 중 16개 부당광고",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114426",
-     "t": "2026-12-04T15:31:00+09:00",
-     "by": "kizmom.com"
-    },
-    {
-     "title": "'저속노화' 열풍에 편승한 NMN 식품 …부당·과장광고 확인",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=730723",
-     "t": "2026-12-04T14:22:00+09:00",
-     "by": "cstimes.com"
-    },
-    {
-     "title": "소비자원 \"NMN 항노화 식품 10개 중 8개 부당광고\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877434&plink=ORI&cooper=NAVER",
-     "t": "2026-12-04T10:30:00+09:00",
-     "by": "sbs.co.kr"
-    },
-    {
-     "title": "[이슈 톡톡] \"먹으면 주름 펴진다?\"‥'NMN 식품' 항노화 효과 검증 안 돼",
-     "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6870891_37012.html",
-     "t": "2026-12-04T07:30:00+09:00",
-     "by": "imnews.imbc.com"
-    },
-    {
-     "title": "노화 늦춘다더니…\"NMN 식품, 효능 근거 없어\"",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261204004607h7e",
-     "t": "2026-12-04T00:46:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    }
-   ]
-  },
-  {
    "name": "단백질",
    "kind": "영양제",
    "count": 9,
@@ -244,6 +203,47 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=02866726645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-04T13:34:00+09:00",
      "by": "edaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "NMN",
+   "kind": "영양제",
+   "count": 8,
+   "angles": [
+    "효능",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "\"먹으면 주름 펴진다더니\"…NMN 식품 20개 중 16개 부당광고",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114426",
+     "t": "2026-12-04T15:31:00+09:00",
+     "by": "kizmom.com"
+    },
+    {
+     "title": "'저속노화' 열풍에 편승한 NMN 식품 …부당·과장광고 확인",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=730723",
+     "t": "2026-12-04T14:22:00+09:00",
+     "by": "cstimes.com"
+    },
+    {
+     "title": "소비자원 \"NMN 항노화 식품 10개 중 8개 부당광고\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877434&plink=ORI&cooper=NAVER",
+     "t": "2026-12-04T10:30:00+09:00",
+     "by": "sbs.co.kr"
+    },
+    {
+     "title": "[이슈 톡톡] \"먹으면 주름 펴진다?\"‥'NMN 식품' 항노화 효과 검증 안 돼",
+     "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6870891_37012.html",
+     "t": "2026-12-04T07:30:00+09:00",
+     "by": "imnews.imbc.com"
+    },
+    {
+     "title": "노화 늦춘다더니…\"NMN 식품, 효능 근거 없어\"",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261204004607h7e",
+     "t": "2026-12-04T00:46:00+09:00",
+     "by": "yonhapnewstv.co.kr"
     }
    ]
   },
@@ -329,46 +329,6 @@
    ]
   },
   {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 8,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "[청년발언대] 잠자는 시간 줄여 살아가는 청년들…수면 부족은 더 이상...",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230750",
-     "t": "2026-12-05T12:02:00+09:00",
-     "by": "youthdaily.co.kr"
-    },
-    {
-     "title": "낮잠 안 자야 밤에 잘 잔다?…부모가 알아야 할 아기 수면 상식",
-     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81167",
-     "t": "2026-12-05T10:00:00+09:00",
-     "by": "mkhealth.co.kr"
-    },
-    {
-     "title": "\"잠을 오래 자도 문제\"… 심장병 환자, 수면 9시간 넘으면 사망 위험 51...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70948",
-     "t": "2026-12-04T14:10:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "에이슬립, 현대백화점서 맞춤형 수면 관리 솔루션 선보여…AI 기반 슬립...",
-     "link": "https://www.kbsm.net/news/view.php?idx=544577",
-     "t": "2026-12-04T11:24:00+09:00",
-     "by": "kbsm.net"
-    },
-    {
-     "title": "에이슬립, AI 수면 데이터 활용한 맞춤형 웰니스 제안…현대백화점서 체...",
-     "link": "https://hbnpress.com/news/view/1065577486072469",
-     "t": "2026-12-04T10:50:00+09:00",
-     "by": "hbnpress.com"
-    }
-   ]
-  },
-  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 8,
@@ -409,9 +369,49 @@
    ]
   },
   {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 7,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "[청년발언대] 잠자는 시간 줄여 살아가는 청년들…수면 부족은 더 이상...",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230750",
+     "t": "2026-12-05T12:02:00+09:00",
+     "by": "youthdaily.co.kr"
+    },
+    {
+     "title": "낮잠 안 자야 밤에 잘 잔다?…부모가 알아야 할 아기 수면 상식",
+     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81167",
+     "t": "2026-12-05T10:00:00+09:00",
+     "by": "mkhealth.co.kr"
+    },
+    {
+     "title": "\"잠을 오래 자도 문제\"… 심장병 환자, 수면 9시간 넘으면 사망 위험 51...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70948",
+     "t": "2026-12-04T14:10:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "에이슬립, 현대백화점서 맞춤형 수면 관리 솔루션 선보여…AI 기반 슬립...",
+     "link": "https://www.kbsm.net/news/view.php?idx=544577",
+     "t": "2026-12-04T11:24:00+09:00",
+     "by": "kbsm.net"
+    },
+    {
+     "title": "에이슬립, AI 수면 데이터 활용한 맞춤형 웰니스 제안…현대백화점서 체...",
+     "link": "https://hbnpress.com/news/view/1065577486072469",
+     "t": "2026-12-04T10:50:00+09:00",
+     "by": "hbnpress.com"
+    }
+   ]
+  },
+  {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 8,
+   "count": 7,
    "angles": [
     "부작용",
     "에 좋은"
@@ -486,47 +486,6 @@
      "link": "https://www.naeil.com/news/read/611133?ref=naver",
      "t": "2026-12-04T09:00:00+09:00",
      "by": "naeil.com"
-    }
-   ]
-  },
-  {
-   "name": "비염",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "일반담배·전자담배 이중흡연, 알레르기 비염 위험 높여",
-     "link": "https://www.naeil.com/news/read/611269?ref=naver",
-     "t": "2026-12-04T15:16:00+09:00",
-     "by": "naeil.com"
-    },
-    {
-     "title": "[한입 지식] 연초·전자담배 '이중흡연', 비염 위험 2.37배",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102611",
-     "t": "2026-12-04T09:04:00+09:00",
-     "by": "newsian.co.kr"
-    },
-    {
-     "title": "자생한방병원 \"일반 담배에 전자담배 병행하면 비염 위험 최대 2.37배↑...",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=730629",
-     "t": "2026-12-04T03:24:00+09:00",
-     "by": "cstimes.com"
-    },
-    {
-     "title": "자생한방병원 \"일반 담배·전자담배 이중흡연, 알레르기 비염 위험 높여...",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215567",
-     "t": "2026-12-04T01:06:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "\"담배 줄이려 전자담배 피웠는데\"…'이중흡연' 시 비염 위험 최대 2.37배",
-     "link": "https://www.sportschosun.com/life/2026-12-03/202612040100025060001575",
-     "t": "2026-12-04T01:01:00+09:00",
-     "by": "sportschosun.com"
     }
    ]
   },
@@ -654,6 +613,46 @@
    ]
   },
   {
+   "name": "비염",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "일반담배·전자담배 이중흡연, 알레르기 비염 위험 높여",
+     "link": "https://www.naeil.com/news/read/611269?ref=naver",
+     "t": "2026-12-04T15:16:00+09:00",
+     "by": "naeil.com"
+    },
+    {
+     "title": "[한입 지식] 연초·전자담배 '이중흡연', 비염 위험 2.37배",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102611",
+     "t": "2026-12-04T09:04:00+09:00",
+     "by": "newsian.co.kr"
+    },
+    {
+     "title": "자생한방병원 \"일반 담배에 전자담배 병행하면 비염 위험 최대 2.37배↑...",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=730629",
+     "t": "2026-12-04T03:24:00+09:00",
+     "by": "cstimes.com"
+    },
+    {
+     "title": "자생한방병원 \"일반 담배·전자담배 이중흡연, 알레르기 비염 위험 높여...",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215567",
+     "t": "2026-12-04T01:06:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "\"담배 줄이려 전자담배 피웠는데\"…'이중흡연' 시 비염 위험 최대 2.37배",
+     "link": "https://www.sportschosun.com/life/2026-12-03/202612040100025060001575",
+     "t": "2026-12-04T01:01:00+09:00",
+     "by": "sportschosun.com"
+    }
+   ]
+  },
+  {
    "name": "노로바이러스",
    "kind": "질환·증상",
    "count": 4,
@@ -725,42 +724,6 @@
    ]
   },
   {
-   "name": "비타민C",
-   "kind": "영양제",
-   "count": 4,
-   "angles": [
-    "에 좋은",
-    "먹는 법",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "“귤보다 비타민C 많아”… 암 예방에 도움 되는 ‘제철 딸기’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402439.html",
-     "t": "2026-12-06T10:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "비타민C 하루 3000mg 한 번에 먹으면 소용없다…뇌까지 제대로 보내는 올...",
-     "link": "https://www.insight.co.kr/news/584769",
-     "t": "2026-12-05T07:00:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "무 껍질로 ‘차’ 우려내 보자… “비타민C 풍부해 피로 풀어주는 효과 ...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/03/2026120302995.html",
-     "t": "2026-12-04T07:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "녹십초생활건강, 비타민C·D 복합 건강기능식품 출시",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=415649",
-     "t": "2026-12-03T17:12:00+09:00",
-     "by": "vegannews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "당뇨",
    "kind": "질환·증상",
    "count": 3,
@@ -818,30 +781,32 @@
    ]
   },
   {
-   "name": "우유",
-   "kind": "식품·제철",
+   "name": "비타민C",
+   "kind": "영양제",
    "count": 3,
    "angles": [
-    "먹는 법"
+    "에 좋은",
+    "먹는 법",
+    "효능"
    ],
    "items": [
     {
-     "title": "틱톡·인스타그램 비살균 우유 영상 79%가 섭취 지지…정확도는 4점 만점...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629430",
-     "t": "2026-12-04T16:22:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "“귤보다 비타민C 많아”… 암 예방에 도움 되는 ‘제철 딸기’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402439.html",
+     "t": "2026-12-06T10:01:00+09:00",
+     "by": "health.chosun.com"
     },
     {
-     "title": "국산 우유 살린다더니…1200억 단백질 음료, 원료는 ‘100% 수입산’",
-     "link": "https://www.mydaily.co.kr/page/view/2026120316514103354",
-     "t": "2026-12-04T10:14:00+09:00",
-     "by": "mydaily.co.kr"
+     "title": "비타민C 하루 3000mg 한 번에 먹으면 소용없다…뇌까지 제대로 보내는 올...",
+     "link": "https://www.insight.co.kr/news/584769",
+     "t": "2026-12-05T07:00:00+09:00",
+     "by": "insight.co.kr"
     },
     {
-     "title": "심혜진, 노년기 근육량·골밀도 유지…우유 영양 가치 조명 ('노년을 건...",
-     "link": "https://mhnse.com/news/articleView.html?idxno=1722104",
-     "t": "2026-12-03T17:17:00+09:00",
-     "by": "mhnse.com"
+     "title": "무 껍질로 ‘차’ 우려내 보자… “비타민C 풍부해 피로 풀어주는 효과 ...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/03/2026120302995.html",
+     "t": "2026-12-04T07:01:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   },
@@ -941,6 +906,48 @@
    ]
   },
   {
+   "name": "우유",
+   "kind": "식품·제철",
+   "count": 2,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "틱톡·인스타그램 비살균 우유 영상 79%가 섭취 지지…정확도는 4점 만점...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629430",
+     "t": "2026-12-04T16:22:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "국산 우유 살린다더니…1200억 단백질 음료, 원료는 ‘100% 수입산’",
+     "link": "https://www.mydaily.co.kr/page/view/2026120316514103354",
+     "t": "2026-12-04T10:14:00+09:00",
+     "by": "mydaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "락토메이슨, 진주 아동에 유산균 대량 기탁",
+     "link": "http://www.gndomin.com/news/articleView.html?idxno=499711",
+     "t": "2026-12-06T17:54:00+09:00",
+     "by": "gndomin.com"
+    },
+    {
+     "title": "채정안, “유산균·사과 함께 먹는다”는데… 공복? 식후? 유산균 제대...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401422.html",
+     "t": "2026-12-04T13:10:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "지방간",
    "kind": "질환·증상",
    "count": 2,
@@ -998,20 +1005,6 @@
      "link": "http://topclass.chosun.com/news/articleView.html?idxno=37158",
      "t": "2026-12-04T11:02:00+09:00",
      "by": "topclass.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "갱년기",
-   "kind": "질환·증상",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "약국 생약부터 호르몬 치료까지…갱년기 단계별 처방 [안철우 교수의 호...",
-     "link": "https://www.fnnews.com/news/202611251606369581",
-     "t": "2026-12-05T07:00:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   }

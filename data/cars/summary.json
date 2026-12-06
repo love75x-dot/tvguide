@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:10:48.754726+09:00",
+ "updated": "2026-12-06T20:10:48.736672+09:00",
  "hot": [
   {
    "name": "싼타페",
@@ -37,8 +37,8 @@
   },
   {
    "name": "모델 Y",
-   "count": 6,
-   "prev": 5,
+   "count": 5,
+   "prev": 6,
    "rise": 20,
    "moto": false,
    "why": [
@@ -53,16 +53,6 @@
    "moto": false,
    "why": [
     "판매 1위"
-   ]
-  },
-  {
-   "name": "GV90",
-   "count": 4,
-   "prev": 12,
-   "rise": 4,
-   "moto": false,
-   "why": [
-    "출시"
    ]
   },
   {
@@ -88,6 +78,16 @@
    "rise": 27,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "GV90",
+   "count": 2,
+   "prev": 14,
+   "rise": 4,
+   "moto": false,
+   "why": [
+    "출시"
+   ]
   }
  ],
  "calendar": [

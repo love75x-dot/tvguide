@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-06T19:10:48.754726+09:00",
+ "updated": "2026-12-06T20:10:48.736672+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 25,
+   "count": 26,
    "angles": [
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "소유, 독감 증세 속 '복면가왕' 첫 탈락…2라운드 필살기 준비했지만 아...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629790",
+     "t": "2026-12-06T20:08:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "[건강꿀팁] 독감 예방접종 후 '샤워'·운동·음주 주의사항, 당일 지킬 ...",
      "link": "https://www.wikitree.co.kr/articles/1180815",
@@ -33,12 +39,6 @@
      "link": "http://www.cctimes.kr/news/articleView.html?idxno=940817",
      "t": "2026-12-06T15:06:00+09:00",
      "by": "cctimes.kr"
-    },
-    {
-     "title": "세종시, 독감 환자 급증… 예방 접종은 필수!",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115604",
-     "t": "2026-12-06T13:50:00+09:00",
-     "by": "ccdn.co.kr"
     }
    ]
   },
@@ -128,6 +128,46 @@
    ]
   },
   {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 9,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "\"노인 여성 3명 중 2명 단백질 부족\"…가정의학과 교수가 경고한 근감소...",
+     "link": "https://www.newsis.com/view/NISX20261206_0003897512",
+     "t": "2026-12-06T20:01:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "운동 끝나면 단백질 40g, 뛸 때는 전해질…유통업계, 이제 헬스장 밖까...",
+     "link": "https://www.segye.com/newsView/20261206501616?OutUrl=naver",
+     "t": "2026-12-06T07:32:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "PROTAC·분자접착제: 병 일으키는 단백질 아예 없앤다?[제약바이오 해독...",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026120411254365473",
+     "t": "2026-12-05T12:04:00+09:00",
+     "by": "newsway.co.kr"
+    },
+    {
+     "title": "60세 이상 당뇨병 환자, 혈액 속 ‘이 단백질’ 높으면⋯치매 위험 4배",
+     "link": "https://kormedi.com/?p=2919230",
+     "t": "2026-12-05T10:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "탄수화물·단백질 많이 먹어도 적게 먹어도 노쇠 빨라진다",
+     "link": "https://www.hankookilbo.com/news/article/A2026120320280003696?did=NA",
+     "t": "2026-12-04T11:30:00+09:00",
+     "by": "hankookilbo.com"
+    }
+   ]
+  },
+  {
    "name": "폐암",
    "kind": "질환·증상",
    "count": 9,
@@ -204,46 +244,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629543",
      "t": "2026-12-04T18:04:00+09:00",
      "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 8,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "운동 끝나면 단백질 40g, 뛸 때는 전해질…유통업계, 이제 헬스장 밖까...",
-     "link": "https://www.segye.com/newsView/20261206501616?OutUrl=naver",
-     "t": "2026-12-06T07:32:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "PROTAC·분자접착제: 병 일으키는 단백질 아예 없앤다?[제약바이오 해독...",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026120411254365473",
-     "t": "2026-12-05T12:04:00+09:00",
-     "by": "newsway.co.kr"
-    },
-    {
-     "title": "60세 이상 당뇨병 환자, 혈액 속 ‘이 단백질’ 높으면⋯치매 위험 4배",
-     "link": "https://kormedi.com/?p=2919230",
-     "t": "2026-12-05T10:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "탄수화물·단백질 많이 먹어도 적게 먹어도 노쇠 빨라진다",
-     "link": "https://www.hankookilbo.com/news/article/A2026120320280003696?did=NA",
-     "t": "2026-12-04T11:30:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "이마트, 980원 단백질 음료부터 4980원 건강 도시락까지… 가성비 단백질...",
-     "link": "https://www.viva100.com/article/20261204500377",
-     "t": "2026-12-04T11:14:00+09:00",
-     "by": "viva100.com"
     }
    ]
   },
@@ -683,6 +683,40 @@
    ]
   },
   {
+   "name": "유방암",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "“유기농 식품 먹었는데”… 유방암 진단 47세 여성, 뜻밖의 원인",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402544.html",
+     "t": "2026-12-06T20:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "[ESMO 2026] 엔허투, HER2 양성 전이성 유방암에서 피로티닙과 시너지 시...",
+     "link": "http://www.newsmp.com/news/articleView.html?idxno=259746",
+     "t": "2026-12-05T16:32:00+09:00",
+     "by": "newsmp.com"
+    },
+    {
+     "title": "[ESMO Asia 2026] 엔허투 조기 유방암 보조요법, 아시아에서도 효과적",
+     "link": "http://www.newsmp.com/news/articleView.html?idxno=259714",
+     "t": "2026-12-04T12:50:00+09:00",
+     "by": "newsmp.com"
+    },
+    {
+     "title": "여성암 1위 유방암, 식탁에서 막는다?⋯자주 챙겨 먹어야 할 음식",
+     "link": "https://kormedi.com/?p=2918418",
+     "t": "2026-12-04T10:06:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "녹차",
    "kind": "식품·제철",
    "count": 3,
@@ -796,34 +830,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/03/2026120302995.html",
      "t": "2026-12-04T07:01:00+09:00",
      "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "유방암",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "[ESMO 2026] 엔허투, HER2 양성 전이성 유방암에서 피로티닙과 시너지 시...",
-     "link": "http://www.newsmp.com/news/articleView.html?idxno=259746",
-     "t": "2026-12-05T16:32:00+09:00",
-     "by": "newsmp.com"
-    },
-    {
-     "title": "[ESMO Asia 2026] 엔허투 조기 유방암 보조요법, 아시아에서도 효과적",
-     "link": "http://www.newsmp.com/news/articleView.html?idxno=259714",
-     "t": "2026-12-04T12:50:00+09:00",
-     "by": "newsmp.com"
-    },
-    {
-     "title": "여성암 1위 유방암, 식탁에서 막는다?⋯자주 챙겨 먹어야 할 음식",
-     "link": "https://kormedi.com/?p=2918418",
-     "t": "2026-12-04T10:06:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },

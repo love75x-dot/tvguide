@@ -23,6 +23,13 @@ SETS = {
                ("계절 살림", ["겨울철 난방", "동파 예방", "결로 방지", "가습기 관리", "김장"]),
                ("생활비 절약", ["난방비 절약", "전기요금", "관리비", "생활비 절약"]),
                ("생활용품", ["생활용품 신제품", "주방용품", "살림템", "가전 살림"])],
+    "sportsnews": [("국가대표", ["국가대표 소집", "대표팀 경기", "국가대표 명단", "대표팀 감독"]),
+                   ("해외파", ["코리안리거", "해외파 활약", "손흥민", "이강인", "김민재", "이정후", "김하성"]),
+                   ("축구", ["K리그", "축구 대표팀"]),
+                   ("야구", ["KBO FA", "프로야구 이적", "KBO 스토브리그"]),
+                   ("배구·농구", ["V리그", "여자배구", "프로농구 KBL"]),
+                   ("골프", ["LPGA 한국 선수", "KLPGA", "PGA 한국 선수"]),
+                   ("기타 종목", ["안세영", "신유빈", "황선우", "쇼트트랙", "피겨", "T1 e스포츠"])],
     "it": [("스마트폰", ["갤럭시 출시", "아이폰 출시", "스마트폰 신제품"]),
            ("노트북·태블릿", ["노트북 신제품", "아이패드 출시", "태블릿 출시"]),
            ("가전", ["가전 신제품 출시", "로봇청소기 신제품"]),
@@ -60,6 +67,9 @@ def news(q, n=30):
     return out
 
 
+SPORTS_BAD = re.compile(r"주가|증시|매출|실적|부동산|분양|\[포토\]|포토\]|화보|열애|결혼|이혼")
+SPORTS_ANG = [("경기 결과", r"골|득점|승리|패배|결승|우승|홈런|안타|MVP|활약|멀티|도움|기록"), ("이적·계약", r"이적|계약|FA|영입|연봉|재계약|트레이드"),
+              ("부상", r"부상|수술|재활|결장|복귀"), ("대표팀", r"대표팀|국가대표|소집|명단|감독")]
 LIVING_ANG = [("방법", r"방법|하는 법|노하우|꿀팁|팁|비법"), ("추천", r"추천|인기|베스트|필수|템"), ("주의", r"주의|위험|피해|실수|금지"),
               ("절약", r"절약|아끼|줄이|비용|요금|할인")]
 
@@ -115,6 +125,8 @@ def collect():
                             continue
                         if name == "health" and (HEALTH_BAD.search(a["title"]) or not HEALTH_OK.search(a["title"])):
                             continue
+                        if name == "sportsnews" and SPORTS_BAD.search(a["title"]):
+                            continue
                         if name == "living" and (LIVING_BAD.search(a["title"]) or not LIVING_OK.search(a["title"])):
                             continue
                         k = norm(a["title"])
@@ -151,6 +163,10 @@ def collect():
             health_topics(d)
         elif name == "living":
             health_topics(d, "living_terms.json", LIVING_ANG, regex=False)
+        elif name == "sportsnews":
+            health_topics(d, "sports_players.json", SPORTS_ANG, regex=False)
+            import econ
+            econ.save_issues(d, name)
         else:
             import econ
             econ.save_issues(d, name)

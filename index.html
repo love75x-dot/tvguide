@@ -348,6 +348,7 @@ nav.main button:first-child{margin-left:auto}nav.main button:last-child{margin-r
     <button data-c="living">리빙·푸드</button>
     <button data-c="health">건강</button>
     <button data-c="star">연예·방송</button>
+    <button data-c="sports">스포츠</button>
     <button data-c="kw">키워드</button>
     <button data-c="image">이미지 합성</button>
     <button data-c="table">표 변환</button>
@@ -572,6 +573,7 @@ const CATS = {
   living: {pages:[["lnews","리빙 소식"],["trend","쇼핑 트렌드"],["mart","대형마트소식"],["recipe","요리레시피"]]},
   it:     {pages:[["car","자동차"],["moto","오토바이"],["itnews","IT/컴퓨터"]]},
   health: {pages:[["health","건강 뉴스"]]},
+  sports: {pages:[["sportsnews","스포츠 소식"]]},
   kw:     {pages:[["kw","키워드"]]},
   etc:    {pages:[["kw","키워드"]]},
   image:  {pages:[["image","이미지 합성"]]},
@@ -616,7 +618,7 @@ function go(c, p){
     if(page === "deals"){ mart = "deals"; page = "mart"; }
     loadShop();
   }
-  else if(["recipe","itnews","health","lnews"].includes(page)){ show("feed"); loadFeed(page); }
+  else if(["recipe","itnews","health","lnews","sportsnews"].includes(page)){ show("feed"); loadFeed(page); }
   else if(page === "table"){ show("table"); tbRender(); }
   else if(page === "image"){ show("image"); drawImg(); }
 }
@@ -625,20 +627,21 @@ document.querySelectorAll("#mainNav button").forEach(b => b.onclick = () => go(b
 /* ---------- 건강 소재 ---------- */
 let hTopics = [], hKind = "all", hMode = "health";
 function drawHealthTopics(){
-  const L = hMode === "lnews";
-  const kinds = (L ? ["청소·세탁","정리·수납","인테리어·가구","계절 살림","생활비·절약","주방·생활용품"] : ["식품·제철","영양제","질환·증상","운동·생활"]).filter(k => hTopics.some(t => t.kind === k));
+  const L = hMode === "lnews", SP = hMode === "sportsnews";
+  const kinds = (SP ? ["축구","야구","배구","농구","골프","기타 종목"] : L ? ["청소·세탁","정리·수납","인테리어·가구","계절 살림","생활비·절약","주방·생활용품"] : ["식품·제철","영양제","질환·증상","운동·생활"]).filter(k => hTopics.some(t => t.kind === k));
   if(hKind !== "all" && !kinds.includes(hKind)) hKind = "all";
   const list = hTopics.filter(t => hKind === "all" || t.kind === hKind).slice(0, 16);
   const q = w => `https://search.naver.com/search.naver?query=${encodeURIComponent(w)}`;
-  const angles = t => { const base = L ? (t.kind === "생활비·절약" ? [[t.name + " 아끼는 법","절약"],[t.name + " 지원","방법"],[t.name + " 꿀팁","방법"]]
+  const angles = t => { const base = SP ? (/대표팀|리그|KBO|KBL|LPGA|T1|쇼트트랙|피겨/.test(t.name) ? [[t.name + " 일정","경기 결과"],[t.name + " 명단","대표팀"],[t.name + " 순위","경기 결과"]]
+      : [[t.name + " 프로필","경기 결과"],[t.name + " 연봉","이적·계약"],[t.name + " 경기 일정","경기 결과"]]) : L ? (t.kind === "생활비·절약" ? [[t.name + " 아끼는 법","절약"],[t.name + " 지원","방법"],[t.name + " 꿀팁","방법"]]
       : t.kind === "인테리어·가구" ? [[t.name + " 추천","추천"],[t.name + " 셀프","방법"],[t.name + " 고르는 법","방법"]]
       : [[t.name + " 방법","방법"],[t.name + " 꿀팁","방법"],[t.name + " 추천템","추천"]])
       : t.kind === "질환·증상" ? [[t.name + "에 좋은 음식","에 좋은"],[t.name + " 증상","증상"],[t.name + " 예방","예방"]]
       : t.kind === "운동·생활" ? [[t.name + " 효과","효과"],[t.name + " 방법","방법"],[t.name + " 주의할 점","주의"]]
       : [[t.name + "의 효능","효능"],[t.name + " 부작용","부작용"],[t.name + " 먹는 법","먹는 법"]];
     return base.map(([w,l]) => `<a href="${q(w)}" target="_blank" rel="noopener" class="${t.angles.some(a => l.includes(a) || a.includes(l)) ? "hot" : ""}">${esc(w)}</a>`).join(""); };
-  document.getElementById("fdTop").innerHTML = `<div class="sec"><h2>${L ? "지금 뜨는 살림 소재" : "지금 뜨는 건강 소재"}</h2></div>
-    <div class="info" style="margin:-4px 0 8px">${L ? "최근 3일 리빙 기사 제목에 자주 나온 청소·정리·인테리어·계절 살림 소재예요." : "최근 3일 건강 기사 제목에 자주 나온 식품·영양제·질환이에요."} 아래 글 제목 예시를 누르면 네이버 검색이 열려요. 초록 글씨는 요즘 기사에서 실제로 많이 다룬 방향이에요.</div>
+  document.getElementById("fdTop").innerHTML = `<div class="sec"><h2>${SP ? "지금 화제인 선수·팀" : L ? "지금 뜨는 살림 소재" : "지금 뜨는 건강 소재"}</h2></div>
+    <div class="info" style="margin:-4px 0 8px">${SP ? "최근 3일 스포츠 기사 제목에 자주 나온 국내 선수·국가대표·리그예요." : L ? "최근 3일 리빙 기사 제목에 자주 나온 청소·정리·인테리어·계절 살림 소재예요." : "최근 3일 건강 기사 제목에 자주 나온 식품·영양제·질환이에요."} 아래 글 제목 예시를 누르면 네이버 검색이 열려요. 초록 글씨는 요즘 기사에서 실제로 많이 다룬 방향이에요.</div>
     <div class="chips" id="hKinds">${[["all","전체"], ...kinds.map(k => [k,k])].map(([k,l]) => `<button data-k="${k}" class="${k===hKind?"on":""}">${l}</button>`).join("")}</div>
     <div class="htopics">${list.map(t => `<details class="ht"><summary><b>${esc(t.name)}</b><small>${esc(t.kind)} · 기사 ${t.count}건</small></summary>
       <div class="hang">${angles(t)}</div>
@@ -648,7 +651,7 @@ function drawHealthTopics(){
 
 /* ---------- 건강 · IT 신제품 · 방송 레시피 기사 ---------- */
 let fdKind = "health", fdDay = "live", fdTag = "all", fdRows = [];
-const FD = {health:{dir:"data/health", q:"제목 검색 (예: 독감, 영양제, 수면)"}, lnews:{dir:"data/living", q:"제목 검색 (예: 결로, 난방비, 정리, 인테리어)"}, itnews:{dir:"data/it", q:"제목 검색 (예: 갤럭시, 아이폰, 노트북, 해킹)"},
+const FD = {health:{dir:"data/health", q:"제목 검색 (예: 독감, 영양제, 수면)"}, sportsnews:{dir:"data/sportsnews", q:"제목 검색 (예: 손흥민, 이정후, 국가대표)"}, lnews:{dir:"data/living", q:"제목 검색 (예: 결로, 난방비, 정리, 인테리어)"}, itnews:{dir:"data/it", q:"제목 검색 (예: 갤럭시, 아이폰, 노트북, 해킹)"},
             recipe:{file:"data/recipes.json", q:"제목 검색 (예: 편스토랑, 김치, 떡볶이)"}};
 async function loadFeed(kind){
   if(kind !== fdKind){ fdKind = kind; fdDay = "live"; fdTag = "all"; document.getElementById("fdQ").value = ""; }
@@ -666,7 +669,8 @@ async function loadFeed(kind){
     daysBox.hidden = true;
     const idx = await getJSON(`${F.dir}/index.json`, []);
     const iss = await getJSON(`${F.dir}/issues.json`, {});
-    if(kind === "health" || kind === "lnews"){ hMode = kind; hKind = "all"; hTopics = (await getJSON(`${F.dir}/topics.json`, {topics:[]})).topics || []; drawHealthTopics(); }
+    if(kind === "health" || kind === "lnews" || kind === "sportsnews"){ hMode = kind; hKind = "all"; hTopics = (await getJSON(`${F.dir}/topics.json`, {topics:[]})).topics || []; drawHealthTopics();
+      if(kind === "sportsnews") document.getElementById("fdTop").insertAdjacentHTML("beforeend", issueBox(iss.all, "지금 스포츠 이슈")); }
     else document.getElementById("fdTop").innerHTML = issueBox(iss.all, "지금 IT 이슈");
     document.getElementById("fdH").textContent = "최근 24시간 소식";
     const fs = await Promise.all(idx.slice(0, 2).map(x => getJSON(`${F.dir}/${x.date}.json`, {articles:[]})));

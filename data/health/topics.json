@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-06T21:10:45.416568+09:00",
+ "updated": "2026-12-06T22:10:46.840592+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 27,
+   "count": 28,
    "angles": [
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "코로나· 독감 백신 맞고 혈액암 늘었다?… “인과관계 확인 안돼” [건...",
+     "link": "https://www.segye.com/newsView/20261206507937?OutUrl=naver",
+     "t": "2026-12-06T22:02:00+09:00",
+     "by": "segye.com"
+    },
     {
      "title": "미국 독감 확산…의심 증상 유행 수준 높은 지역 17곳서 30곳으로",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629739",
@@ -33,12 +39,6 @@
      "link": "https://www.kbsm.net/news/view.php?idx=544773",
      "t": "2026-12-06T16:30:00+09:00",
      "by": "kbsm.net"
-    },
-    {
-     "title": "예방 접종에도 독감 확산…점막 방어면역 한계",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197682",
-     "t": "2026-12-06T16:14:00+09:00",
-     "by": "ggilbo.com"
     }
    ]
   },
@@ -369,6 +369,47 @@
    ]
   },
   {
+   "name": "코로나",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "부작용",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "코로나· 독감 백신 맞고 혈액암 늘었다?… “인과관계 확인 안돼” [건...",
+     "link": "https://www.segye.com/newsView/20261206507937?OutUrl=naver",
+     "t": "2026-12-06T22:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "CA주 독감 의심 환자 급증…감기·코로나19까지 동시 확산",
+     "link": "https://www.radiokorea.com/news/article.php?uid=511741",
+     "t": "2026-12-06T00:10:00+09:00",
+     "by": "radiokorea.com"
+    },
+    {
+     "title": "북미서 코로나19 변이 ‘페리조브’ 확산…WHO “추가 위험 낮지만 감시...",
+     "link": "https://www.kukinews.com/article/view/kuk202612050010",
+     "t": "2026-12-05T14:44:00+09:00",
+     "by": "kukinews.com"
+    },
+    {
+     "title": "코로나19 새 변이 '페리조브' 확산…미국 검체 20% 차지, 백신 효과는?",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633699",
+     "t": "2026-12-05T10:40:00+09:00",
+     "by": "cbci.co.kr"
+    },
+    {
+     "title": "북미서 코로나19 새 변이 '페리조브' 확산…WHO \"추가 공중보건 위험 낮...",
+     "link": "https://view.asiae.co.kr/article/2026120509591268353",
+     "t": "2026-12-05T09:59:00+09:00",
+     "by": "view.asiae.co.kr"
+    }
+   ]
+  },
+  {
    "name": "NMN",
    "kind": "영양제",
    "count": 6,
@@ -529,47 +570,6 @@
      "link": "https://www.huffingtonpost.kr/article/262666",
      "t": "2026-12-04T11:06:00+09:00",
      "by": "huffingtonpost.kr"
-    }
-   ]
-  },
-  {
-   "name": "코로나",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "CA주 독감 의심 환자 급증…감기·코로나19까지 동시 확산",
-     "link": "https://www.radiokorea.com/news/article.php?uid=511741",
-     "t": "2026-12-06T00:10:00+09:00",
-     "by": "radiokorea.com"
-    },
-    {
-     "title": "북미서 코로나19 변이 ‘페리조브’ 확산…WHO “추가 위험 낮지만 감시...",
-     "link": "https://www.kukinews.com/article/view/kuk202612050010",
-     "t": "2026-12-05T14:44:00+09:00",
-     "by": "kukinews.com"
-    },
-    {
-     "title": "코로나19 새 변이 '페리조브' 확산…미국 검체 20% 차지, 백신 효과는?",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633699",
-     "t": "2026-12-05T10:40:00+09:00",
-     "by": "cbci.co.kr"
-    },
-    {
-     "title": "북미서 코로나19 새 변이 '페리조브' 확산…WHO \"추가 공중보건 위험 낮...",
-     "link": "https://view.asiae.co.kr/article/2026120509591268353",
-     "t": "2026-12-05T09:59:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "“코로나 때만큼 아파요”…독감 환자 6주 연속 증가",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730851&ref=A",
-     "t": "2026-12-05T06:43:00+09:00",
-     "by": "kbs.co.kr"
     }
    ]
   },

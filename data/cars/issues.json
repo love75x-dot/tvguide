@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-07T07:08:38.421250+09:00",
+ "updated": "2026-12-07T08:10:37.405513+09:00",
  "car": [
   {
    "name": "수출",
    "count": 47,
    "items": [
+    {
+     "title": "'수출 1조 달러' 시대…정부 \"모두의 성장\" 비전 제시 [1분 브리프]",
+     "link": "https://view.asiae.co.kr/article/2026120618354567402",
+     "t": "2026-12-07T08:00:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "무역협회 \"내년 수출 1조4천억달러…반도체·컴퓨터 30%대 증가\"",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209511",
+     "t": "2026-12-07T07:38:00+09:00",
+     "by": "tfmedia.co.kr"
+    },
     {
      "title": "성장 '주춤' K방산, 수출 돌파구 찾는다…K-DEX 8일 개막",
      "link": "https://www.news1.kr/industry/general-industry/6377620",
@@ -22,25 +34,25 @@
      "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065609766389118",
      "t": "2026-12-07T06:06:00+09:00",
      "by": "megaeconomy.co.kr"
-    },
-    {
-     "title": "반도체 수출 7000억달러 시대…삼성전자·SK하이닉스 실적 기대 커진다",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511436",
-     "t": "2026-12-07T04:42:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "독일 수출이 2026년 1조 6450억 유로 사상 최고치를 눈앞에 두고도 웃지...",
-     "link": "https://www.g-enews.com/view.php?ud=2026120622531136582bd56fbc3c_1",
-     "t": "2026-12-07T03:50:00+09:00",
-     "by": "g-enews.com"
     }
    ]
   },
   {
    "name": "로보택시",
-   "count": 31,
+   "count": 32,
    "items": [
+    {
+     "title": "샤오펑 자율주행 로보택시 '요요' 12월 일반 공개, 광저우 전역 레벨4 시...",
+     "link": "https://www.g-enews.com/view.php?ud=202612070742342332bd56fbc3c_1",
+     "t": "2026-12-07T07:48:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "로보택시 패권 경쟁, 기술 넘어 '글로벌 생태계 전쟁'…K-모빌리티 새 성...",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065610759886551",
+     "t": "2026-12-07T07:36:00+09:00",
+     "by": "megaeconomy.co.kr"
+    },
     {
      "title": "로보택시 경쟁 가속… “한국형 모델 구축해야”",
      "link": "https://www.segye.com/newsView/20261206508559?OutUrl=naver",
@@ -58,18 +70,6 @@
      "link": "https://www.dailian.co.kr/news/view/1723636/?sc=Naver",
      "t": "2026-12-07T06:00:00+09:00",
      "by": "dailian.co.kr"
-    },
-    {
-     "title": "中 포니AI-볼트, 스페인 말라가서 레벨4 로보택시 서비스 추진",
-     "link": "https://www.irobotnews.com/news/articleView.html?idxno=49968",
-     "t": "2026-12-07T01:16:00+09:00",
-     "by": "irobotnews.com"
-    },
-    {
-     "title": "KAMA “로보택시 생태계 구축 지금이 적기”",
-     "link": "https://www.donga.com/news/Economy/article/all/20261206/135151365/2",
-     "t": "2026-12-07T00:31:00+09:00",
-     "by": "donga.com"
     }
    ]
   },
@@ -77,6 +77,12 @@
    "name": "전기차",
    "count": 31,
    "items": [
+    {
+     "title": "[중국 비즈니스 트렌드&동향] 전기차·석유 기업은 로봇 사업으로, 빅테...",
+     "link": "https://platum.kr/archives/300195",
+     "t": "2026-12-07T08:06:00+09:00",
+     "by": "platum.kr"
+    },
     {
      "title": "[원빌딩 시선] 기계식 주차장, 전기차 시대의 새 리스크가 되다",
      "link": "https://www.newstopkorea.com/ko-kr/articles/49540",
@@ -100,12 +106,6 @@
      "link": "https://www.kmecnews.co.kr/news/articleView.html?idxno=53097",
      "t": "2026-12-07T06:06:00+09:00",
      "by": "kmecnews.co.kr"
-    },
-    {
-     "title": "2030년 폐배터리 年 2,200만t 경고… EU, 전기차 ‘10% 관세 폭탄’ 처방",
-     "link": "https://www.g-enews.com/view.php?ud=2026120617074459790c8c1c064d_1",
-     "t": "2026-12-07T05:36:00+09:00",
-     "by": "g-enews.com"
     }
    ]
   },
@@ -113,6 +113,18 @@
    "name": "자율주행",
    "count": 24,
    "items": [
+    {
+     "title": "[TECH한주] 자율주행 과 AI의 '무결점 안전'을 증명하다… 미션 크리티컬...",
+     "link": "https://www.epnc.co.kr/news/articleView.html?idxno=410782",
+     "t": "2026-12-07T08:00:00+09:00",
+     "by": "epnc.co.kr"
+    },
+    {
+     "title": "샤오펑 자율주행 로보택시 '요요' 12월 일반 공개, 광저우 전역 레벨4 시...",
+     "link": "https://www.g-enews.com/view.php?ud=202612070742342332bd56fbc3c_1",
+     "t": "2026-12-07T07:48:00+09:00",
+     "by": "g-enews.com"
+    },
     {
      "title": "중국 4개 지방정부, L3·L4 자율주행 상용화 앞당길 전용 조례·육성 정...",
      "link": "https://www.g-enews.com/view.php?ud=2026120623191293092bd56fbc3c_1",
@@ -130,25 +142,25 @@
      "link": "https://www.irobotnews.com/news/articleView.html?idxno=49971",
      "t": "2026-12-07T01:46:00+09:00",
      "by": "irobotnews.com"
-    },
-    {
-     "title": "서울 강남·상암 자율주행 택시 무인 전환 검토…오세훈 선전서 관제 점...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850449",
-     "t": "2026-12-06T20:34:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "전남광주 자율주행 실증 '빨간불'…현대차 임시운행 불발",
-     "link": "https://www.namdonews.com/news/articleView.html?idxno=931471",
-     "t": "2026-12-06T18:32:00+09:00",
-     "by": "namdonews.com"
     }
    ]
   },
   {
    "name": "로봇",
-   "count": 26,
+   "count": 28,
    "items": [
+    {
+     "title": "[중국 비즈니스 트렌드&동향] 전기차·석유 기업은 로봇 사업으로, 빅테...",
+     "link": "https://platum.kr/archives/300195",
+     "t": "2026-12-07T08:06:00+09:00",
+     "by": "platum.kr"
+    },
+    {
+     "title": "LG, 전장·ESS에 AI 데이터센터·로봇까지…구광모의 '선택과 집중' 결실",
+     "link": "http://www.newsdream.kr/news/articleView.html?idxno=123499",
+     "t": "2026-12-07T08:00:00+09:00",
+     "by": "newsdream.kr"
+    },
     {
      "title": "[더벨][신생 CVC 톺아보기/두산] 그룹 내부서 3000억 실탄 마련…로봇·...",
      "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612031309279800105648",
@@ -166,54 +178,42 @@
      "link": "https://www.newsis.com/view/NISX20261125_0003882833",
      "t": "2026-12-07T05:30:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "[Books] 로봇 시리즈 세트 전 5권",
-     "link": "https://www.irobotnews.com/news/articleView.html?idxno=49973",
-     "t": "2026-12-07T02:20:00+09:00",
-     "by": "irobotnews.com"
-    },
-    {
-     "title": "서울시, 중국 선전 로봇· 자율주행 ·드론 산업 벤치마킹…수서 피지컬 ...",
-     "link": "https://www.irobotnews.com/news/articleView.html?idxno=49971",
-     "t": "2026-12-07T01:46:00+09:00",
-     "by": "irobotnews.com"
     }
    ]
   },
   {
-   "name": "현대차",
-   "count": 22,
+   "name": "싼타페 하이브리드",
+   "count": 11,
    "items": [
     {
-     "title": "전기차 전용이라던 현대차 신공장, 검은 위장막에 엔진을 숨겼나[르포]",
-     "link": "https://www.viva100.com/article/20261206500680",
-     "t": "2026-12-07T06:28:00+09:00",
-     "by": "viva100.com"
+     "title": "싼타페 하이브리드, 美 연간 최다판매 눈앞",
+     "link": "https://www.donga.com/news/Economy/article/all/20261206/135151430/2",
+     "t": "2026-12-07T00:31:00+09:00",
+     "by": "donga.com"
     },
     {
-     "title": "현대차 모셔널, 우버 앱서 아마존 죽스와 첫 무인 로보택시 정면승부",
-     "link": "https://www.g-enews.com/view.php?ud=2026120705593248092bd56fbc3c_1",
-     "t": "2026-12-07T06:06:00+09:00",
-     "by": "g-enews.com"
+     "title": "현대차 싼타페 하이브리드 美 판매 ‘날개’...연간 7만대 돌파 예상",
+     "link": "https://www.etoday.co.kr/news/view/2657343",
+     "t": "2026-12-06T16:34:00+09:00",
+     "by": "etoday.co.kr"
     },
     {
-     "title": "운전자없이 달려…현대차, 美서 로보택시 상용화",
-     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074496",
-     "t": "2026-12-07T00:04:00+09:00",
-     "by": "ksilbo.co.kr"
+     "title": "현대차 싼타페 하이브리드, 美서 연간 최다 판매 경신...7만대 돌파 눈앞",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=569180",
+     "t": "2026-12-06T13:46:00+09:00",
+     "by": "joongangenews.com"
     },
     {
-     "title": "현대차 모셔널, 라스베이거스서 '운전자 없는' 로보택시 상용화",
-     "link": "https://www.electimes.com/news/articleView.html?idxno=375730",
-     "t": "2026-12-06T22:24:00+09:00",
-     "by": "electimes.com"
+     "title": "현대 차 싼타페 하이브리드 미국에서 연간 7만 대 판매 눈앞, 역대 최고...",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453787",
+     "t": "2026-12-06T12:22:00+09:00",
+     "by": "businesspost.co.kr"
     },
     {
-     "title": "전남광주 자율주행 실증 '빨간불'…현대차 임시운행 불발",
-     "link": "https://www.namdonews.com/news/articleView.html?idxno=931471",
-     "t": "2026-12-06T18:32:00+09:00",
-     "by": "namdonews.com"
+     "title": "현대차 싼타페 하이브리드, 미국서 역대 최다 판매…연 7만대 근접",
+     "link": "https://www.nocutnews.co.kr/news/6617630?utm_source=naver&utm_medium=article&utm_campaign=20261206113424",
+     "t": "2026-12-06T11:35:00+09:00",
+     "by": "nocutnews.co.kr"
     }
    ]
   }
@@ -221,8 +221,14 @@
  "moto": [
   {
    "name": "이란 여성",
-   "count": 14,
+   "count": 15,
    "items": [
+    {
+     "title": "이란 여성, 오토바이 운전면허 첫 허용…히잡은 착용해야",
+     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563231",
+     "t": "2026-12-07T07:21:00+09:00",
+     "by": "ichannela.com"
+    },
     {
      "title": "이란, 여성에 오토바이 면허 허용…‘헬멧 속 히잡’은 필수",
      "link": "https://www.joongang.co.kr/article/25485167",
@@ -246,12 +252,6 @@
      "link": "http://www.yonhapnewstv.co.kr/news/AKR20261207060259KPP",
      "t": "2026-12-07T06:03:00+09:00",
      "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "이란, 여성 오토바이 면허 첫 허용…히잡은 의무",
-     "link": "https://www.kbmaeil.com/article/20261207500022",
-     "t": "2026-12-07T05:02:00+09:00",
-     "by": "kbmaeil.com"
     }
    ]
   }

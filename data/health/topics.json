@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:08:38.421250+09:00",
+ "updated": "2026-12-07T08:10:37.405513+09:00",
  "topics": [
   {
    "name": "독감",
@@ -45,7 +45,7 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 27,
+   "count": 28,
    "angles": [
     "에 좋은",
     "효능",
@@ -53,6 +53,12 @@
     "부작용"
    ],
    "items": [
+    {
+     "title": "당뇨치료제로도 혈당 이 안 잡힌다면, '마른 당뇨'는 췌장건강부터 확인...",
+     "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46013",
+     "t": "2026-12-07T08:06:00+09:00",
+     "by": "hemophilia.co.kr"
+    },
     {
      "title": "\"근육 지키고 혈당·체지방만 뺐다\" 앨리스랩, 한국인 임상 입증 '살라시...",
      "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336196",
@@ -76,24 +82,24 @@
      "link": "https://www.tenasia.co.kr/article/2026120620834",
      "t": "2026-12-06T20:31:00+09:00",
      "by": "tenasia.co.kr"
-    },
-    {
-     "title": "라면보다 혈당 빨리 올린다고?…건강식인 줄 알았던 '이것' 주의해야",
-     "link": "https://view.asiae.co.kr/article/2026120618290264836",
-     "t": "2026-12-06T18:38:00+09:00",
-     "by": "view.asiae.co.kr"
     }
    ]
   },
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 13,
+   "count": 14,
    "angles": [
     "먹는 법",
     "부작용"
    ],
    "items": [
+    {
+     "title": "시험기간 에너지 음료 딱 한캔, 혈압 치솟는다…4시간 지나도 '문제' [매...",
+     "link": "https://www.imaeil.com/page/view/2026120409581511710",
+     "t": "2026-12-07T08:09:00+09:00",
+     "by": "imaeil.com"
+    },
     {
      "title": "\"미성년자, 카페인 음료 한번 마셔도 혈압 상승할 수 있어\"",
      "link": "http://www.yonhapnewstv.co.kr/news/AKR20261206162221ur7",
@@ -117,12 +123,6 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=01226726645675896&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-06T09:05:00+09:00",
      "by": "edaily.co.kr"
-    },
-    {
-     "title": "어린이 에너지음료 한 번만 마셔도 혈압 상승…심혈관 영향 우려",
-     "link": "https://www.segye.com/newsView/20261205503185?OutUrl=naver",
-     "t": "2026-12-05T09:55:00+09:00",
-     "by": "segye.com"
     }
    ]
   },
@@ -163,6 +163,46 @@
      "link": "https://www.hankookilbo.com/news/article/A2026120320280003696?did=NA",
      "t": "2026-12-04T11:30:00+09:00",
      "by": "hankookilbo.com"
+    }
+   ]
+  },
+  {
+   "name": "폐암",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "“고령 결핵 환자 증가 추세… 빠르게 잡고 확실히 치료해야, 폐암 막는...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401670.html",
+     "t": "2026-12-07T08:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "[ESMO Asia 2026] JNJ \"폐암ㆍ두경부암ㆍ방광암ㆍ소화기암 리더십 확장\"",
+     "link": "http://www.newsmp.com/news/articleView.html?idxno=259750",
+     "t": "2026-12-05T17:28:00+09:00",
+     "by": "newsmp.com"
+    },
+    {
+     "title": "타그리소 병용, 폐암 5년 생존율 41%…단독요법 대비 14.1%p↑",
+     "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70808",
+     "t": "2026-12-05T08:38:00+09:00",
+     "by": "medicopharma.co.kr"
+    },
+    {
+     "title": "[메디컬 인사이트 164회] '폐암'의 다양한 원인과 최신 치료법",
+     "link": "https://www.ytn.co.kr/_ln/0103_202612042040021014",
+     "t": "2026-12-04T20:40:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "흡연자 폐암 위험 54.5배인데…담배소송 ‘개별 인과관계’ 입증 논란",
+     "link": "https://www.kukinews.com/article/view/kuk202612040070",
+     "t": "2026-12-04T14:16:00+09:00",
+     "by": "kukinews.com"
     }
    ]
   },
@@ -244,46 +284,6 @@
      "link": "https://kormedi.com/?p=2919230",
      "t": "2026-12-05T10:02:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "폐암",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "[ESMO Asia 2026] JNJ \"폐암ㆍ두경부암ㆍ방광암ㆍ소화기암 리더십 확장\"",
-     "link": "http://www.newsmp.com/news/articleView.html?idxno=259750",
-     "t": "2026-12-05T17:28:00+09:00",
-     "by": "newsmp.com"
-    },
-    {
-     "title": "타그리소 병용, 폐암 5년 생존율 41%…단독요법 대비 14.1%p↑",
-     "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70808",
-     "t": "2026-12-05T08:38:00+09:00",
-     "by": "medicopharma.co.kr"
-    },
-    {
-     "title": "[메디컬 인사이트 164회] '폐암'의 다양한 원인과 최신 치료법",
-     "link": "https://www.ytn.co.kr/_ln/0103_202612042040021014",
-     "t": "2026-12-04T20:40:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "흡연자 폐암 위험 54.5배인데…담배소송 ‘개별 인과관계’ 입증 논란",
-     "link": "https://www.kukinews.com/article/view/kuk202612040070",
-     "t": "2026-12-04T14:16:00+09:00",
-     "by": "kukinews.com"
-    },
-    {
-     "title": "담배가 폐암 일으킨다는데…담배소송 13년째 쟁점은 ‘인과관계 입증’",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02866726645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-04T13:34:00+09:00",
-     "by": "edaily.co.kr"
     }
    ]
   },
@@ -572,41 +572,6 @@
    ]
   },
   {
-   "name": "NMN",
-   "kind": "영양제",
-   "count": 4,
-   "angles": [
-    "먹는 법",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "\"먹으면 주름 펴진다더니\"…NMN 식품 20개 중 16개 부당광고",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114426",
-     "t": "2026-12-04T15:31:00+09:00",
-     "by": "kizmom.com"
-    },
-    {
-     "title": "'저속노화' 열풍에 편승한 NMN 식품 …부당·과장광고 확인",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=730723",
-     "t": "2026-12-04T14:22:00+09:00",
-     "by": "cstimes.com"
-    },
-    {
-     "title": "소비자원 \"NMN 항노화 식품 10개 중 8개 부당광고\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877434&plink=ORI&cooper=NAVER",
-     "t": "2026-12-04T10:30:00+09:00",
-     "by": "sbs.co.kr"
-    },
-    {
-     "title": "[이슈 톡톡] \"먹으면 주름 펴진다?\"‥'NMN 식품' 항노화 효과 검증 안 돼",
-     "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6870891_37012.html",
-     "t": "2026-12-04T07:30:00+09:00",
-     "by": "imnews.imbc.com"
-    }
-   ]
-  },
-  {
    "name": "감기",
    "kind": "질환·증상",
    "count": 4,
@@ -676,6 +641,69 @@
    ]
   },
   {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "당뇨치료제로도 혈당 이 안 잡힌다면, '마른 당뇨'는 췌장건강부터 확인...",
+     "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46013",
+     "t": "2026-12-07T08:06:00+09:00",
+     "by": "hemophilia.co.kr"
+    },
+    {
+     "title": "비만보다 무서운 ‘마른 당뇨’의 역습…식도암 사망 위험 무려 13배 [헬...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/03/20261203500236?wlog_tag3=naver",
+     "t": "2026-12-05T07:58:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "노보 노디스크, 경구용 오젬픽 25mg 고용량 FDA 승인…2형 당뇨 치료 옵...",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550731",
+     "t": "2026-12-05T05:54:00+09:00",
+     "by": "kpanews.co.kr"
+    },
+    {
+     "title": "[초점] 혈당 만 낮추던 시대는 끝났다…당뇨·심장·신장 통합치료 부상",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=423378",
+     "t": "2026-12-04T11:08:00+09:00",
+     "by": "medipana.com"
+    }
+   ]
+  },
+  {
+   "name": "NMN",
+   "kind": "영양제",
+   "count": 3,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "\"먹으면 주름 펴진다더니\"…NMN 식품 20개 중 16개 부당광고",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114426",
+     "t": "2026-12-04T15:31:00+09:00",
+     "by": "kizmom.com"
+    },
+    {
+     "title": "'저속노화' 열풍에 편승한 NMN 식품 …부당·과장광고 확인",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=730723",
+     "t": "2026-12-04T14:22:00+09:00",
+     "by": "cstimes.com"
+    },
+    {
+     "title": "소비자원 \"NMN 항노화 식품 10개 중 8개 부당광고\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877434&plink=ORI&cooper=NAVER",
+     "t": "2026-12-04T10:30:00+09:00",
+     "by": "sbs.co.kr"
+    }
+   ]
+  },
+  {
    "name": "녹차",
    "kind": "식품·제철",
    "count": 3,
@@ -702,63 +730,6 @@
      "link": "https://kormedi.com/?p=2918048",
      "t": "2026-12-04T12:06:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "비만보다 무서운 ‘마른 당뇨’의 역습…식도암 사망 위험 무려 13배 [헬...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/03/20261203500236?wlog_tag3=naver",
-     "t": "2026-12-05T07:58:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "노보 노디스크, 경구용 오젬픽 25mg 고용량 FDA 승인…2형 당뇨 치료 옵...",
-     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550731",
-     "t": "2026-12-05T05:54:00+09:00",
-     "by": "kpanews.co.kr"
-    },
-    {
-     "title": "[초점] 혈당 만 낮추던 시대는 끝났다…당뇨·심장·신장 통합치료 부상",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=423378",
-     "t": "2026-12-04T11:08:00+09:00",
-     "by": "medipana.com"
-    }
-   ]
-  },
-  {
-   "name": "대상포진",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "대상포진 백신 '싱그릭스', 심근경색·뇌졸중 예방 도전장",
-     "link": "https://www.dailypharm.com/user/news/345400?REFERER=NP",
-     "t": "2026-12-05T06:02:00+09:00",
-     "by": "dailypharm.com"
-    },
-    {
-     "title": "대구 군위군보건소, 대상포진 예방 접종 지원 연령 50세로 확대",
-     "link": "https://www.viva100.com/article/20261204500089",
-     "t": "2026-12-04T09:26:00+09:00",
-     "by": "viva100.com"
-    },
-    {
-     "title": "GSK 싱그릭스, 대상포진 넘어 심혈관 질환 예방 도전",
-     "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70795",
-     "t": "2026-12-04T07:50:00+09:00",
-     "by": "medicopharma.co.kr"
     }
    ]
   },
@@ -807,6 +778,28 @@
      "link": "http://topclass.chosun.com/news/articleView.html?idxno=37155",
      "t": "2026-12-04T10:46:00+09:00",
      "by": "topclass.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "대상포진",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "대상포진 백신 '싱그릭스', 심근경색·뇌졸중 예방 도전장",
+     "link": "https://www.dailypharm.com/user/news/345400?REFERER=NP",
+     "t": "2026-12-05T06:02:00+09:00",
+     "by": "dailypharm.com"
+    },
+    {
+     "title": "대구 군위군보건소, 대상포진 예방 접종 지원 연령 50세로 확대",
+     "link": "https://www.viva100.com/article/20261204500089",
+     "t": "2026-12-04T09:26:00+09:00",
+     "by": "viva100.com"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T06:08:26.536264+09:00",
+ "updated": "2026-12-07T06:48:21.441039+09:00",
  "all": [
   {
    "name": "오픈AI 앤트로픽",
@@ -42,6 +42,18 @@
    "count": 27,
    "items": [
     {
+     "title": "조직신설 1달 후 6년치 일감 '잭팟'…OCI, 반도체 ·태양광 양 날개 펼칠...",
+     "link": "https://news.bizwatch.co.kr/article/industry/2026/12/04/0032",
+     "t": "2026-12-07T06:50:00+09:00",
+     "by": "bizwatch.co.kr"
+    },
+    {
+     "title": "[건설톡] CMR? 종심제? ‘용인 반도체 국가산단 2공구’ 기로",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612041437135550025",
+     "t": "2026-12-07T06:22:00+09:00",
+     "by": "dnews.co.kr"
+    },
+    {
      "title": "전삼노, 반도체 특별성과급에 소송 예고",
      "link": "https://www.segye.com/newsView/20261206509927?OutUrl=naver",
      "t": "2026-12-07T06:06:00+09:00",
@@ -58,18 +70,6 @@
      "link": "https://www.seoul.co.kr/news/economy/2026/12/07/20261207032004?wlog_tag3=naver",
      "t": "2026-12-07T05:05:00+09:00",
      "by": "seoul.co.kr"
-    },
-    {
-     "title": "\"이병철 회장님, D램은 삼성이 해보시죠\" 직원 7명으로 반도체 수출길 ...",
-     "link": "https://www.fnnews.com/news/202612011519589703",
-     "t": "2026-12-07T05:01:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "엔비디아 사법 리스크 완화에 AI 반도체 기대…SK하이닉스·이수페타시...",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511429",
-     "t": "2026-12-07T04:18:00+09:00",
-     "by": "pinpointnews.co.kr"
     }
    ]
   },
@@ -110,45 +110,15 @@
    ]
   },
   {
-   "name": "비트코인",
-   "count": 20,
-   "items": [
-    {
-     "title": "AI발 암호 붕괴 공포… 오픈AI·앤트로픽 경고에 비트코인 ‘반토막’ ...",
-     "link": "https://www.kmib.co.kr/article/20261206501047",
-     "t": "2026-12-07T06:02:00+09:00",
-     "by": "kmib.co.kr"
-    },
-    {
-     "title": "‘ AI 공포’에 비트코인 일주일 새 30% 폭락…韓 거래소 보안도 비상",
-     "link": "https://www.sedaily.com/article/20123346?ref=naver",
-     "t": "2026-12-07T06:01:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "AI·양자컴퓨터가 흔든 비트코인…우리로·코위버 양자 보안 주 부각되나",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511443",
-     "t": "2026-12-07T05:14:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "“AI에 암호 뚫릴수 있다” 소문이 사실로… 비트코인 한달새 반토막",
-     "link": "https://www.donga.com/news/Economy/article/all/20261207/135152457/2",
-     "t": "2026-12-07T04:33:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "[글로벌 비즈 브리핑] 비트코인 한달새 반토막...AI·양자컴 공포에 '벌...",
-     "link": "https://biz.sbs.co.kr/article_hub/20000351073?division=NAVER",
-     "t": "2026-12-07T04:30:00+09:00",
-     "by": "biz.sbs.co.kr"
-    }
-   ]
-  },
-  {
    "name": "해킹",
-   "count": 23,
+   "count": 24,
    "items": [
+    {
+     "title": "환자 기록 노린 해킹 공세…헬스케어 침해 비용 13년째 전체 분야 중 최...",
+     "link": "https://www.g-enews.com/view.php?ud=202612070625124238fda4f5ab74_1",
+     "t": "2026-12-07T06:42:00+09:00",
+     "by": "g-enews.com"
+    },
     {
      "title": "NHN클라우드 해킹 사고…\"긴급 보안조치 진행\"",
      "link": "http://www.yonhapnewstv.co.kr/news/MYH20261207052307ndY",
@@ -172,18 +142,48 @@
      "link": "http://www.kjdaily.com/article.php?aid=1796569939694547276",
      "t": "2026-12-07T00:14:00+09:00",
      "by": "kjdaily.com"
+    }
+   ]
+  },
+  {
+   "name": "비트코인",
+   "count": 19,
+   "items": [
+    {
+     "title": "[외신 헤드라인] 비트코인 4만달러대 급락…한달새 반토막",
+     "link": "https://biz.sbs.co.kr/article_hub/20000351086?division=NAVER",
+     "t": "2026-12-07T06:29:00+09:00",
+     "by": "biz.sbs.co.kr"
     },
     {
-     "title": "[사설] AI발 해킹 이어 뱅크런 경고까지…‘ 보안 차르’ 속도 내야",
-     "link": "https://www.sedaily.com/article/20123367?ref=naver",
-     "t": "2026-12-07T00:02:00+09:00",
+     "title": "AI발 암호 붕괴 공포… 오픈AI·앤트로픽 경고에 비트코인 ‘반토막’ ...",
+     "link": "https://www.kmib.co.kr/article/20261206501047",
+     "t": "2026-12-07T06:02:00+09:00",
+     "by": "kmib.co.kr"
+    },
+    {
+     "title": "‘ AI 공포’에 비트코인 일주일 새 30% 폭락…韓 거래소 보안도 비상",
+     "link": "https://www.sedaily.com/article/20123346?ref=naver",
+     "t": "2026-12-07T06:01:00+09:00",
      "by": "sedaily.com"
+    },
+    {
+     "title": "AI·양자컴퓨터가 흔든 비트코인…우리로·코위버 양자 보안 주 부각되나",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511443",
+     "t": "2026-12-07T05:14:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
+    {
+     "title": "“AI에 암호 뚫릴수 있다” 소문이 사실로… 비트코인 한달새 반토막",
+     "link": "https://www.donga.com/news/Economy/article/all/20261207/135152457/2",
+     "t": "2026-12-07T04:33:00+09:00",
+     "by": "donga.com"
     }
    ]
   },
   {
    "name": "삼성전자",
-   "count": 19,
+   "count": 17,
    "items": [
     {
      "title": "삼성전자·SK하이닉스 AI 메모리에 집중…중국 창신메모리의 추격이 무...",

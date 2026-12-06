@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T06:08:26.536264+09:00",
+ "updated": "2026-12-07T06:48:21.441039+09:00",
  "topics": [
   {
    "name": "독감",
@@ -167,46 +167,6 @@
    ]
   },
   {
-   "name": "폐암",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "[ESMO Asia 2026] JNJ \"폐암ㆍ두경부암ㆍ방광암ㆍ소화기암 리더십 확장\"",
-     "link": "http://www.newsmp.com/news/articleView.html?idxno=259750",
-     "t": "2026-12-05T17:28:00+09:00",
-     "by": "newsmp.com"
-    },
-    {
-     "title": "타그리소 병용, 폐암 5년 생존율 41%…단독요법 대비 14.1%p↑",
-     "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70808",
-     "t": "2026-12-05T08:38:00+09:00",
-     "by": "medicopharma.co.kr"
-    },
-    {
-     "title": "[메디컬 인사이트 164회] '폐암'의 다양한 원인과 최신 치료법",
-     "link": "https://www.ytn.co.kr/_ln/0103_202612042040021014",
-     "t": "2026-12-04T20:40:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "흡연자 폐암 위험 54.5배인데…담배소송 ‘개별 인과관계’ 입증 논란",
-     "link": "https://www.kukinews.com/article/view/kuk202612040070",
-     "t": "2026-12-04T14:16:00+09:00",
-     "by": "kukinews.com"
-    },
-    {
-     "title": "담배가 폐암 일으킨다는데…담배소송 13년째 쟁점은 ‘인과관계 입증’",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02866726645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-04T13:34:00+09:00",
-     "by": "edaily.co.kr"
-    }
-   ]
-  },
-  {
    "name": "고혈압",
    "kind": "질환·증상",
    "count": 8,
@@ -365,6 +325,46 @@
      "link": "https://kormedi.com/?p=2919230",
      "t": "2026-12-05T10:02:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "폐암",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "[ESMO Asia 2026] JNJ \"폐암ㆍ두경부암ㆍ방광암ㆍ소화기암 리더십 확장\"",
+     "link": "http://www.newsmp.com/news/articleView.html?idxno=259750",
+     "t": "2026-12-05T17:28:00+09:00",
+     "by": "newsmp.com"
+    },
+    {
+     "title": "타그리소 병용, 폐암 5년 생존율 41%…단독요법 대비 14.1%p↑",
+     "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70808",
+     "t": "2026-12-05T08:38:00+09:00",
+     "by": "medicopharma.co.kr"
+    },
+    {
+     "title": "[메디컬 인사이트 164회] '폐암'의 다양한 원인과 최신 치료법",
+     "link": "https://www.ytn.co.kr/_ln/0103_202612042040021014",
+     "t": "2026-12-04T20:40:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "흡연자 폐암 위험 54.5배인데…담배소송 ‘개별 인과관계’ 입증 논란",
+     "link": "https://www.kukinews.com/article/view/kuk202612040070",
+     "t": "2026-12-04T14:16:00+09:00",
+     "by": "kukinews.com"
+    },
+    {
+     "title": "담배가 폐암 일으킨다는데…담배소송 13년째 쟁점은 ‘인과관계 입증’",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02866726645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-04T13:34:00+09:00",
+     "by": "edaily.co.kr"
     }
    ]
   },

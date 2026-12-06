@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-06T12:10:53.820170+09:00",
+ "updated": "2026-12-06T12:52:40.806941+09:00",
  "car": [
   {
    "name": "수출",
-   "count": 38,
+   "count": 37,
    "items": [
+    {
+     "title": "내년 수출 1조4000억달러... 반도체·컴퓨터 30%대 상승",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889688",
+     "t": "2026-12-06T12:14:00+09:00",
+     "by": "getnews.co.kr"
+    },
     {
      "title": "미국 관세 , 베트남 35%·태국 18% 예고…삼성 휴대폰·LG 가전 수출 거점...",
      "link": "https://www.g-enews.com/view.php?ud=202612061147334346fbbec65dfb_1",
@@ -28,18 +34,48 @@
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2027537",
      "t": "2026-12-06T11:42:00+09:00",
      "by": "m-i.kr"
+    }
+   ]
+  },
+  {
+   "name": "로보택시",
+   "count": 27,
+   "items": [
+    {
+     "title": "KAMA \"로보택시 생태계 설계 적기… 한국형 모델 확산해야\"",
+     "link": "https://view.asiae.co.kr/article/2026120612510207868",
+     "t": "2026-12-06T12:51:00+09:00",
+     "by": "view.asiae.co.kr"
     },
     {
-     "title": "무협 “내년 수출 1.4조달러”…‘반도체’ 훈풍에 올해보다 상향",
-     "link": "https://www.dt.co.kr/article/12099072?ref=naver",
-     "t": "2026-12-06T11:37:00+09:00",
-     "by": "dt.co.kr"
+     "title": "로보택시, 2027년 도입 전망…\"한국형 생태계 구축해야\"",
+     "link": "https://news.tf.co.kr/read/economy/2397376.htm",
+     "t": "2026-12-06T12:13:00+09:00",
+     "by": "tf.co.kr"
+    },
+    {
+     "title": "미국·중국 무인 로보택시 확산…한국형 자율주행 생태계 구축 시급",
+     "link": "https://www.nocutnews.co.kr/news/6617629?utm_source=naver&utm_medium=article&utm_campaign=20261206113324",
+     "t": "2026-12-06T11:34:00+09:00",
+     "by": "nocutnews.co.kr"
+    },
+    {
+     "title": "車 업계 \"로보택시 경쟁, 기술서 운영 생태계로…한국형 모델 구축해야...",
+     "link": "http://www.metroseoul.co.kr/article/20261206500115",
+     "t": "2026-12-06T11:24:00+09:00",
+     "by": "metroseoul.co.kr"
+    },
+    {
+     "title": "“로보택시, 주요국 영역 확대…韓 제조 기반 국내 생태계 구조 짜야”",
+     "link": "https://www.etnews.com/20261206000032",
+     "t": "2026-12-06T10:54:00+09:00",
+     "by": "etnews.com"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 32,
+   "count": 30,
    "items": [
     {
      "title": "(현장+) 고쳐 쓰는 중국 전기차 …한국은 ‘통째로’ 교체",
@@ -70,42 +106,6 @@
      "link": "https://www.livebiz.today/news/articleView.html?idxno=207291",
      "t": "2026-12-06T11:46:00+09:00",
      "by": "livebiz.today"
-    }
-   ]
-  },
-  {
-   "name": "로보택시",
-   "count": 25,
-   "items": [
-    {
-     "title": "미국·중국 무인 로보택시 확산…한국형 자율주행 생태계 구축 시급",
-     "link": "https://www.nocutnews.co.kr/news/6617629?utm_source=naver&utm_medium=article&utm_campaign=20261206113324",
-     "t": "2026-12-06T11:34:00+09:00",
-     "by": "nocutnews.co.kr"
-    },
-    {
-     "title": "車 업계 \"로보택시 경쟁, 기술서 운영 생태계로…한국형 모델 구축해야...",
-     "link": "http://www.metroseoul.co.kr/article/20261206500115",
-     "t": "2026-12-06T11:24:00+09:00",
-     "by": "metroseoul.co.kr"
-    },
-    {
-     "title": "“로보택시, 주요국 영역 확대…韓 제조 기반 국내 생태계 구조 짜야”",
-     "link": "https://www.etnews.com/20261206000032",
-     "t": "2026-12-06T10:54:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "모셔널, 라스베이거스서 완전 무인 로보택시 상용화",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090364",
-     "t": "2026-12-06T10:46:00+09:00",
-     "by": "jnilbo.com"
-    },
-    {
-     "title": "\"테슬라보다 더 싸게\"…중국산 반값 로보택시의 역습 [최수진의 모빌리...",
-     "link": "https://www.hankyung.com/article/202612040359g",
-     "t": "2026-12-06T10:31:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   },
@@ -150,6 +150,12 @@
    "count": 28,
    "items": [
     {
+     "title": "국토부, 현대차·기아·폭스바겐 등 18개 차종 리콜",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501177",
+     "t": "2026-12-06T12:22:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
+    {
      "title": "현대차 싼타페 하이브리드, 미국서 역대 최다 판매…연 7만대 근접",
      "link": "https://www.nocutnews.co.kr/news/6617630?utm_source=naver&utm_medium=article&utm_campaign=20261206113424",
      "t": "2026-12-06T11:35:00+09:00",
@@ -172,12 +178,6 @@
      "link": "https://www.mediapen.com/news/view/1142689",
      "t": "2026-12-06T10:46:00+09:00",
      "by": "mediapen.com"
-    },
-    {
-     "title": "중국산 전기차 공세에 '중국산 현대차' 맞불?⋯아이오닉 V·M 역수입 가능...",
-     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602770",
-     "t": "2026-12-06T10:30:00+09:00",
-     "by": "autodaily.co.kr"
     }
    ]
   },

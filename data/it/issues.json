@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:10:53.820170+09:00",
+ "updated": "2026-12-06T12:52:40.806941+09:00",
  "all": [
   {
    "name": "유출",
@@ -39,8 +39,14 @@
   },
   {
    "name": "반도체",
-   "count": 25,
+   "count": 26,
    "items": [
+    {
+     "title": "中 공장 막히자 美 공장도 접었다…엇박자 美 반도체 정책에 투자 셈법...",
+     "link": "https://www.asiatime.co.kr/article/20261206500040",
+     "t": "2026-12-06T12:28:00+09:00",
+     "by": "asiatime.co.kr"
+    },
     {
      "title": "무협 \"내년 韓 수출 1조4000억달러 전망\"... 반도체 ·선박 '호조' 자동차...",
      "link": "https://www.joongangenews.com/news/articleView.html?idxno=569173",
@@ -64,18 +70,12 @@
      "link": "https://view.asiae.co.kr/article/2026120611451659967",
      "t": "2026-12-06T11:45:00+09:00",
      "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "평택 반도체 캠퍼스 인접 ‘한화포레나 지제역’ 1098가구 공급",
-     "link": "https://www.sedaily.com/article/20123195?ref=naver",
-     "t": "2026-12-06T11:12:00+09:00",
-     "by": "sedaily.com"
     }
    ]
   },
   {
-   "name": "오픈AI",
-   "count": 17,
+   "name": "오픈AI 앤트로픽",
+   "count": 10,
    "items": [
     {
      "title": "오픈AI·앤트로픽, 기존 암호체계 취약점 발견...양자내성암호 전환 촉...",
@@ -96,22 +96,94 @@
      "by": "4th.kr"
     },
     {
-     "title": "AI에 암호체계 뚫릴라…오픈AI·앤스로픽, 보안 전환 속도",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01321846645675896&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-06T10:28:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
      "title": "AI發 암호 붕괴 공포에…오픈AI·앤트로픽, 내년 상반기 PQC 전환 완료",
      "link": "https://www.newsis.com/view/NISX20261206_0003897335",
      "t": "2026-12-06T09:59:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "오픈AI·앤트로픽 “인터넷 암호 약점 발견…내년 상반기까지 체계 전환...",
+     "link": "https://biz.chosun.com/it-science/ict/2026/12/06/3RDYVE6W4ZGMNMSYA3KYE63X4U/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-06T09:16:00+09:00",
+     "by": "biz.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "비트코인",
+   "count": 15,
+   "items": [
+    {
+     "title": "“2022년 폭락장보다 심각하다”…몸값 3분의 1로 쪼그라든 비트코인 [크...",
+     "link": "https://biz.heraldcorp.com/article/10960356?ref=naver",
+     "t": "2026-12-06T12:23:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "비트코인, 암호체계 무력화 우려에 급락",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731171&ref=A",
+     "t": "2026-12-06T12:04:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "비트코인 폭락 부른 AI發 '암호 대재앙'…내 스마트폰·인터넷뱅킹 안전...",
+     "link": "https://www.newsis.com/view/NISX20261206_0003897415",
+     "t": "2026-12-06T11:04:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "비트코인 덮친 '양자 공포'…한 달 새 가격 반토막",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091741",
+     "t": "2026-12-06T10:48:00+09:00",
+     "by": "shinailbo.co.kr"
+    },
+    {
+     "title": "AI·양자컴퓨터發 보안 위협에 비트코인 한 달 새 반토막 [긴급진단 암호...",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/06/2026120650025.html",
+     "t": "2026-12-06T10:22:00+09:00",
+     "by": "biz.newdaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "보안",
+   "count": 18,
+   "items": [
+    {
+     "title": "가상자산 거래소 보안 고삐…당국, 소규모 업체에 ‘100% 콜드월렛’ 권...",
+     "link": "https://www.dt.co.kr/article/12099086?ref=naver",
+     "t": "2026-12-06T12:32:00+09:00",
+     "by": "dt.co.kr"
+    },
+    {
+     "title": "이탈리아 보안 당국, AI·양자컴퓨팅이 기존 암호 흔든다…\"지금 교체 준...",
+     "link": "https://www.g-enews.com/view.php?ud=202612061149362772fda4f5ab74_1",
+     "t": "2026-12-06T12:02:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "KISA \"피지컬AI 보안 모델 곧 선봬...AI기반 SECaaS 내년 시행\"",
+     "link": "https://zdnet.co.kr/view/?no=20261205212132",
+     "t": "2026-12-06T12:01:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "KISA, 내년 중소기업에 AI 기반 보안 서비스 보급 추진",
+     "link": "https://biz.chosun.com/it-science/ict/2026/12/06/ATSNXOMOGBH3DAFHZWOY7EQSFQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-06T12:01:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "지역 中企 보안 공백 메운다…KISA, 내년 '구독형 AI 보안 ' 지원",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895232",
+     "t": "2026-12-06T12:00:00+09:00",
      "by": "newsis.com"
     }
    ]
   },
   {
    "name": "아주르 프로밀리아",
-   "count": 10,
+   "count": 9,
    "items": [
     {
      "title": "넥슨, 서브컬처 라인업 넓힌다...아주르 프로밀리아에 파레이돌리아",
@@ -142,78 +214,6 @@
      "link": "https://www.ngonews.kr/news/articleView.html?idxno=245213",
      "t": "2026-12-05T17:58:00+09:00",
      "by": "ngonews.kr"
-    }
-   ]
-  },
-  {
-   "name": "비트코인",
-   "count": 15,
-   "items": [
-    {
-     "title": "비트코인, 암호체계 무력화 우려에 급락",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731171&ref=A",
-     "t": "2026-12-06T12:04:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "비트코인 폭락 부른 AI發 '암호 대재앙'…내 스마트폰·인터넷뱅킹 안전...",
-     "link": "https://www.newsis.com/view/NISX20261206_0003897415",
-     "t": "2026-12-06T11:04:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "비트코인 덮친 '양자 공포'…한 달 새 가격 반토막",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091741",
-     "t": "2026-12-06T10:48:00+09:00",
-     "by": "shinailbo.co.kr"
-    },
-    {
-     "title": "AI·양자컴퓨터發 보안 위협에 비트코인 한 달 새 반토막 [긴급진단 암호...",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/06/2026120650025.html",
-     "t": "2026-12-06T10:22:00+09:00",
-     "by": "biz.newdaily.co.kr"
-    },
-    {
-     "title": "휴면 지갑까지 움직인 비트코인…양자 공포에 4만달러선 흔들",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=581180&class=18&grp=",
-     "t": "2026-12-06T09:14:00+09:00",
-     "by": "joseilbo.com"
-    }
-   ]
-  },
-  {
-   "name": "보안",
-   "count": 18,
-   "items": [
-    {
-     "title": "이탈리아 보안 당국, AI·양자컴퓨팅이 기존 암호 흔든다…\"지금 교체 준...",
-     "link": "https://www.g-enews.com/view.php?ud=202612061149362772fda4f5ab74_1",
-     "t": "2026-12-06T12:02:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "KISA \"피지컬AI 보안 모델 곧 선봬...AI기반 SECaaS 내년 시행\"",
-     "link": "https://zdnet.co.kr/view/?no=20261205212132",
-     "t": "2026-12-06T12:01:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "KISA, 내년 중소기업에 AI 기반 보안 서비스 보급 추진",
-     "link": "https://biz.chosun.com/it-science/ict/2026/12/06/ATSNXOMOGBH3DAFHZWOY7EQSFQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-06T12:01:00+09:00",
-     "by": "biz.chosun.com"
-    },
-    {
-     "title": "지역 中企 보안 공백 메운다…KISA, 내년 '구독형 AI 보안 ' 지원",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895232",
-     "t": "2026-12-06T12:00:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "KISA, 지역 중소기업 보안 지원 강화…\"전국 안전망 구축\"",
-     "link": "https://view.asiae.co.kr/article/2026120316325739709",
-     "t": "2026-12-06T12:00:00+09:00",
-     "by": "view.asiae.co.kr"
     }
    ]
   }

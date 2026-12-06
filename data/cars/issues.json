@@ -1,10 +1,100 @@
 {
- "updated": "2026-12-06T10:10:52.210141+09:00",
+ "updated": "2026-12-06T11:10:48.810090+09:00",
  "car": [
   {
-   "name": "전기차",
+   "name": "수출",
    "count": 33,
    "items": [
+    {
+     "title": "무협 “내년 한국 수출 1조4000억달러… 절반은 반도체”",
+     "link": "https://biz.chosun.com/industry/company/2026/12/06/IFLNKUS7RJFKXN2NVO6PBH7FZQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-06T11:11:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "무역협회 \"내년 수출 1조4000억달러…반도체·컴퓨터 30%대 증가\"",
+     "link": "https://biz.sbs.co.kr/article_hub/20000351035?division=NAVER",
+     "t": "2026-12-06T11:10:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
+    {
+     "title": "내년 수출 1조4000억 달러 전망…반도체·선박이 성장 견인",
+     "link": "https://www.ajunews.com/view/20261206092632047",
+     "t": "2026-12-06T11:02:00+09:00",
+     "by": "ajunews.com"
+    },
+    {
+     "title": "내년 수출 1조4000억弗…반도체·선박은 '끌고' 車·철강은 '뒷걸음'",
+     "link": "https://www.fnnews.com/news/202612060916521574",
+     "t": "2026-12-06T11:01:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "내년 수출 1.4조 전망…2년 연속 1조달러 넘는다",
+     "link": "https://biz.heraldcorp.com/article/10960138?ref=naver",
+     "t": "2026-12-06T11:01:00+09:00",
+     "by": "biz.heraldcorp.com"
+    }
+   ]
+  },
+  {
+   "name": "현대차",
+   "count": 31,
+   "items": [
+    {
+     "title": "100만원 꿈꾸던 현대차 , 26만원대 '털썩'…로봇랠리 다시 올까[급등주 지...",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895844",
+     "t": "2026-12-06T11:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "[르포] 사람·로봇 조화로 품질 높인다…현대차 울산EV공장 가보니",
+     "link": "https://www.mediapen.com/news/view/1142689",
+     "t": "2026-12-06T10:46:00+09:00",
+     "by": "mediapen.com"
+    },
+    {
+     "title": "중국산 전기차 공세에 '중국산 현대차' 맞불?⋯아이오닉 V·M 역수입 가능...",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602770",
+     "t": "2026-12-06T10:30:00+09:00",
+     "by": "autodaily.co.kr"
+    },
+    {
+     "title": "[메이드인 울산-下] '로봇'과 '숙련공' 공존…현대차 정의선, 생산성 승...",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091533",
+     "t": "2026-12-06T09:20:00+09:00",
+     "by": "shinailbo.co.kr"
+    },
+    {
+     "title": "현대차, 카자흐스탄서 팰리세이드 하이브리드 생산…중앙아시아 공략 강...",
+     "link": "https://www.theguru.co.kr/news/article.html?no=110664",
+     "t": "2026-12-06T09:00:00+09:00",
+     "by": "theguru.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "전기차",
+   "count": 30,
+   "items": [
+    {
+     "title": "車는 사고 배터리는 빌리고…전기차 구매 방식 바뀐다",
+     "link": "https://www.dt.co.kr/article/12099066?ref=naver",
+     "t": "2026-12-06T11:08:00+09:00",
+     "by": "dt.co.kr"
+    },
+    {
+     "title": "모델Y, 쏘렌토 제쳤다…수입 전기차 첫 ‘연간 1위’ 눈앞",
+     "link": "https://sports.donga.com/economy/article/all/20261206/135148924/1",
+     "t": "2026-12-06T10:49:00+09:00",
+     "by": "sports.donga.com"
+    },
+    {
+     "title": "중국산 전기차 공세에 '중국산 현대차' 맞불?⋯아이오닉 V·M 역수입 가능...",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602770",
+     "t": "2026-12-06T10:30:00+09:00",
+     "by": "autodaily.co.kr"
+    },
     {
      "title": "中 전기차 의 '탈CATL' 가속…배터리 제왕의 독주 흔들린다 [차이나 워치...",
      "link": "https://www.hankyung.com/article/202612038409i",
@@ -16,30 +106,12 @@
      "link": "https://www.hankyung.com/article/2026120617177",
      "t": "2026-12-06T09:11:00+09:00",
      "by": "hankyung.com"
-    },
-    {
-     "title": "테슬라, 전기차 220만 대 리콜 위기 벗어나…美 당국 급가속 결함 주장...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850289",
-     "t": "2026-12-06T08:30:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "지리 영국 대표 \"中 전기차 가격전쟁, 영국으로 번질 것\"",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01167686645675896&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-06T08:22:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "생산세액공제 통과됐지만…\"250만원·내수한정으론 역부족\" [K 전기차 의 ...",
-     "link": "https://www.newsis.com/view/NISX20261203_0003895209",
-     "t": "2026-12-06T07:00:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 27,
+   "count": 25,
    "items": [
     {
      "title": "광주 달리는 자율주행 차…내년엔 도심 전역서 실증",
@@ -74,45 +146,27 @@
    ]
   },
   {
-   "name": "현대차",
-   "count": 30,
-   "items": [
-    {
-     "title": "[메이드인 울산-下] '로봇'과 '숙련공' 공존…현대차 정의선, 생산성 승...",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091533",
-     "t": "2026-12-06T09:20:00+09:00",
-     "by": "shinailbo.co.kr"
-    },
-    {
-     "title": "현대차, 카자흐스탄서 팰리세이드 하이브리드 생산…중앙아시아 공략 강...",
-     "link": "https://www.theguru.co.kr/news/article.html?no=110664",
-     "t": "2026-12-06T09:00:00+09:00",
-     "by": "theguru.co.kr"
-    },
-    {
-     "title": "현대차 모셔널, '완전 무인' 아이오닉 5 로보택시 상용화…미 라스베이...",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=330078",
-     "t": "2026-12-06T08:48:00+09:00",
-     "by": "thepublic.kr"
-    },
-    {
-     "title": "부분변경 앞두고도 미국서 신기록, 현대차 싼타페 하이브리드 7배 뛴 배...",
-     "link": "https://www.viva100.com/article/20261206500025",
-     "t": "2026-12-06T08:02:00+09:00",
-     "by": "viva100.com"
-    },
-    {
-     "title": "현대차 팰리세이드, 베트남 '올해의 차' 대상…현지 판매는 월 100대 밑...",
-     "link": "https://www.the-today.com/news/articleView.html?idxno=94622",
-     "t": "2026-12-06T07:54:00+09:00",
-     "by": "the-today.com"
-    }
-   ]
-  },
-  {
    "name": "로보택시",
-   "count": 23,
+   "count": 25,
    "items": [
+    {
+     "title": "“로보택시, 주요국 영역 확대…韓 제조 기반 국내 생태계 구조 짜야”",
+     "link": "https://www.etnews.com/20261206000032",
+     "t": "2026-12-06T10:54:00+09:00",
+     "by": "etnews.com"
+    },
+    {
+     "title": "모셔널, 라스베이거스서 완전 무인 로보택시 상용화",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090364",
+     "t": "2026-12-06T10:46:00+09:00",
+     "by": "jnilbo.com"
+    },
+    {
+     "title": "\"테슬라보다 더 싸게\"…중국산 반값 로보택시의 역습 [최수진의 모빌리...",
+     "link": "https://www.hankyung.com/article/202612040359g",
+     "t": "2026-12-06T10:31:00+09:00",
+     "by": "hankyung.com"
+    },
     {
      "title": "“로보택시 상용화, 車·기술·플랫폼·운송 원팀 이루는 ‘한국형 모델...",
      "link": "https://biz.heraldcorp.com/article/10960291?ref=naver",
@@ -124,24 +178,6 @@
      "link": "https://www.g-enews.com/view.php?ud=20261206094527598112616b072_1",
      "t": "2026-12-06T10:10:00+09:00",
      "by": "g-enews.com"
-    },
-    {
-     "title": "[모빌리티·가정] 웨이모 로보택시, 10대도 탄다…부모 계정 연동 필수",
-     "link": "http://coinreaders.com/276348",
-     "t": "2026-12-06T10:10:00+09:00",
-     "by": "coinreaders.com"
-    },
-    {
-     "title": "로보택시 경쟁 2라운드…韓, 산업 생태계 구축 과제",
-     "link": "https://www.dt.co.kr/article/12099035?ref=naver",
-     "t": "2026-12-06T09:53:00+09:00",
-     "by": "dt.co.kr"
-    },
-    {
-     "title": "“로보택시 시대 앞두고 생태계 선점 나선 주요국... 韓 속도 내야”",
-     "link": "https://biz.chosun.com/industry/car/2026/12/06/LUA3ICG2SNDFJOEOJ4ZEPVTKZ4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-06T09:47:00+09:00",
-     "by": "biz.chosun.com"
     }
    ]
   },
@@ -178,42 +214,6 @@
      "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9242",
      "t": "2026-12-05T21:23:00+09:00",
      "by": "moneystorm.kr"
-    }
-   ]
-  },
-  {
-   "name": "수출",
-   "count": 27,
-   "items": [
-    {
-     "title": "수출 1조달러 시대 열었지만⋯美 관세·EU 쿼터·日 반덤핑 '포위망'",
-     "link": "http://www.inews24.com/view/2034010",
-     "t": "2026-12-06T09:00:00+09:00",
-     "by": "inews24.com"
-    },
-    {
-     "title": "미쓰비시, 필리핀을 하이브리드 수출 허브로 육성… 동남아 전략 재편",
-     "link": "https://www.g-enews.com/view.php?ud=2026120521424045160c8c1c064d_1",
-     "t": "2026-12-06T06:26:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "HBM·SSD 수출 11개월 연속 세 자릿수 증가…고성능 반도체 경쟁력 입증",
-     "link": "http://www.kjdaily.com/article.php?aid=1796483615694526276",
-     "t": "2026-12-06T00:16:00+09:00",
-     "by": "kjdaily.com"
-    },
-    {
-     "title": "현대무벡스, 美 수출 85배 뛰었다…'7000만불 수출의 탑' 수상",
-     "link": "https://www.apnews.kr/news/articleView.html?idxno=3053850",
-     "t": "2026-12-05T17:56:00+09:00",
-     "by": "apnews.kr"
-    },
-    {
-     "title": "한-메르코수르 무역협정 협상 5년 만에 재개… 자동차 ·기계 수출 시장...",
-     "link": "https://www.mtnews.net/news/articleView.html?idxno=26755",
-     "t": "2026-12-05T15:24:00+09:00",
-     "by": "mtnews.net"
     }
    ]
   }

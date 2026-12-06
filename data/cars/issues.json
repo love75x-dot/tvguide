@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-06T09:08:34.218095+09:00",
+ "updated": "2026-12-06T10:10:52.210141+09:00",
  "car": [
   {
    "name": "전기차",
-   "count": 36,
+   "count": 33,
    "items": [
+    {
+     "title": "中 전기차 의 '탈CATL' 가속…배터리 제왕의 독주 흔들린다 [차이나 워치...",
+     "link": "https://www.hankyung.com/article/202612038409i",
+     "t": "2026-12-06T09:55:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "전기차 가격 낮출 '배터리 구독'…새 시장 열릴까",
+     "link": "https://www.hankyung.com/article/2026120617177",
+     "t": "2026-12-06T09:11:00+09:00",
+     "by": "hankyung.com"
+    },
     {
      "title": "테슬라, 전기차 220만 대 리콜 위기 벗어나…美 당국 급가속 결함 주장...",
      "link": "https://www.jemin.com/news/articleView.html?idxno=850289",
@@ -22,24 +34,156 @@
      "link": "https://www.newsis.com/view/NISX20261203_0003895209",
      "t": "2026-12-06T07:00:00+09:00",
      "by": "newsis.com"
+    }
+   ]
+  },
+  {
+   "name": "자율주행",
+   "count": 27,
+   "items": [
+    {
+     "title": "광주 달리는 자율주행 차…내년엔 도심 전역서 실증",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261206093048MQP",
+     "t": "2026-12-06T09:31:00+09:00",
+     "by": "yonhapnewstv.co.kr"
     },
     {
-     "title": "\"배터리 빌려 쓰면 월 20만원 절감?\"… 전기차 , 가솔린·中과 경쟁 가능",
-     "link": "https://www.news1.kr/industry/auto-industry/6377012",
-     "t": "2026-12-06T06:30:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "日 전기차 점유율 첫 5% 돌파… 보조금 소진 직전 ‘막차 수요’ 몰려",
-     "link": "https://www.g-enews.com/view.php?ud=2026120521371373580c8c1c064d_1",
-     "t": "2026-12-06T06:16:00+09:00",
+     "title": "中 자율주행 스타트업 네올릭스, 유럽 최초 ‘무인 로보밴’ 실증 돌입",
+     "link": "https://www.g-enews.com/view.php?ud=2026120516492053100c8c1c064d_1",
+     "t": "2026-12-06T05:36:00+09:00",
      "by": "g-enews.com"
+    },
+    {
+     "title": "테슬라 자율주행 EU 승인에 프랑스 찬성…15일 표결 주목",
+     "link": "https://www.g-enews.com/view.php?ud=2026120518211462179a1f309431_1",
+     "t": "2026-12-06T04:02:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "‘레벨4 자율주행 차’ 상용화 코앞…사고 책임·보상 주체 ‘불분명’",
+     "link": "https://www.nongmin.com/article/20261201500417",
+     "t": "2026-12-05T17:58:00+09:00",
+     "by": "nongmin.com"
+    },
+    {
+     "title": "배민 배달로봇 '딜리', 자율주행 률 99.2%… 월 7000㎞ 달린다",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196829",
+     "t": "2026-12-05T16:56:00+09:00",
+     "by": "ggilbo.com"
+    }
+   ]
+  },
+  {
+   "name": "현대차",
+   "count": 30,
+   "items": [
+    {
+     "title": "[메이드인 울산-下] '로봇'과 '숙련공' 공존…현대차 정의선, 생산성 승...",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091533",
+     "t": "2026-12-06T09:20:00+09:00",
+     "by": "shinailbo.co.kr"
+    },
+    {
+     "title": "현대차, 카자흐스탄서 팰리세이드 하이브리드 생산…중앙아시아 공략 강...",
+     "link": "https://www.theguru.co.kr/news/article.html?no=110664",
+     "t": "2026-12-06T09:00:00+09:00",
+     "by": "theguru.co.kr"
+    },
+    {
+     "title": "현대차 모셔널, '완전 무인' 아이오닉 5 로보택시 상용화…미 라스베이...",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=330078",
+     "t": "2026-12-06T08:48:00+09:00",
+     "by": "thepublic.kr"
+    },
+    {
+     "title": "부분변경 앞두고도 미국서 신기록, 현대차 싼타페 하이브리드 7배 뛴 배...",
+     "link": "https://www.viva100.com/article/20261206500025",
+     "t": "2026-12-06T08:02:00+09:00",
+     "by": "viva100.com"
+    },
+    {
+     "title": "현대차 팰리세이드, 베트남 '올해의 차' 대상…현지 판매는 월 100대 밑...",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=94622",
+     "t": "2026-12-06T07:54:00+09:00",
+     "by": "the-today.com"
+    }
+   ]
+  },
+  {
+   "name": "로보택시",
+   "count": 23,
+   "items": [
+    {
+     "title": "“로보택시 상용화, 車·기술·플랫폼·운송 원팀 이루는 ‘한국형 모델...",
+     "link": "https://biz.heraldcorp.com/article/10960291?ref=naver",
+     "t": "2026-12-06T10:11:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "로보택시 경쟁, 기술 넘어 운영 생태계로…한국형 산업모델 구축 시급",
+     "link": "https://www.g-enews.com/view.php?ud=20261206094527598112616b072_1",
+     "t": "2026-12-06T10:10:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "[모빌리티·가정] 웨이모 로보택시, 10대도 탄다…부모 계정 연동 필수",
+     "link": "http://coinreaders.com/276348",
+     "t": "2026-12-06T10:10:00+09:00",
+     "by": "coinreaders.com"
+    },
+    {
+     "title": "로보택시 경쟁 2라운드…韓, 산업 생태계 구축 과제",
+     "link": "https://www.dt.co.kr/article/12099035?ref=naver",
+     "t": "2026-12-06T09:53:00+09:00",
+     "by": "dt.co.kr"
+    },
+    {
+     "title": "“로보택시 시대 앞두고 생태계 선점 나선 주요국... 韓 속도 내야”",
+     "link": "https://biz.chosun.com/industry/car/2026/12/06/LUA3ICG2SNDFJOEOJ4ZEPVTKZ4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-06T09:47:00+09:00",
+     "by": "biz.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "트럼프",
+   "count": 27,
+   "items": [
+    {
+     "title": "“트럼프 쪽 피해, 알려진 것보다 크다”…F-16 전투기 추락에 숨겨진 ...",
+     "link": "https://nownews.seoul.co.kr/news/newsView.php?id=20261206601001&wlog_tag3=naver",
+     "t": "2026-12-06T09:11:00+09:00",
+     "by": "nownews.seoul.co.kr"
+    },
+    {
+     "title": "한국 또 직접 거론한 트럼프, \"미국 공장 없으면 최대 300% 관세\"",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773478",
+     "t": "2026-12-06T08:58:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "트럼프, TSMC 애리조나 투자 3650억 달러로 확대 발표",
+     "link": "https://www.tokenpost.kr/news/economy/450087",
+     "t": "2026-12-06T07:58:00+09:00",
+     "by": "tokenpost.kr"
+    },
+    {
+     "title": "트럼프, TSMC 애리조나 투자 3650억 달러 주장…5공장 착공",
+     "link": "https://www.tokenpost.kr/news/cryptocurrency/450015",
+     "t": "2026-12-06T02:36:00+09:00",
+     "by": "tokenpost.kr"
+    },
+    {
+     "title": "[인사이트 뉴스] 트럼프 \"美에 공장 안 지으면 300% 관세 \"…SK하이닉스 ...",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9242",
+     "t": "2026-12-05T21:23:00+09:00",
+     "by": "moneystorm.kr"
     }
    ]
   },
   {
    "name": "수출",
-   "count": 34,
+   "count": 27,
    "items": [
     {
      "title": "수출 1조달러 시대 열었지만⋯美 관세·EU 쿼터·日 반덤핑 '포위망'",
@@ -70,150 +214,6 @@
      "link": "https://www.mtnews.net/news/articleView.html?idxno=26755",
      "t": "2026-12-05T15:24:00+09:00",
      "by": "mtnews.net"
-    }
-   ]
-  },
-  {
-   "name": "자율주행",
-   "count": 26,
-   "items": [
-    {
-     "title": "中 자율주행 스타트업 네올릭스, 유럽 최초 ‘무인 로보밴’ 실증 돌입",
-     "link": "https://www.g-enews.com/view.php?ud=2026120516492053100c8c1c064d_1",
-     "t": "2026-12-06T05:36:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "테슬라 자율주행 EU 승인에 프랑스 찬성…15일 표결 주목",
-     "link": "https://www.g-enews.com/view.php?ud=2026120518211462179a1f309431_1",
-     "t": "2026-12-06T04:02:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "‘레벨4 자율주행 차’ 상용화 코앞…사고 책임·보상 주체 ‘불분명’",
-     "link": "https://www.nongmin.com/article/20261201500417",
-     "t": "2026-12-05T17:58:00+09:00",
-     "by": "nongmin.com"
-    },
-    {
-     "title": "배민 배달로봇 '딜리', 자율주행 률 99.2%… 월 7000㎞ 달린다",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196829",
-     "t": "2026-12-05T16:56:00+09:00",
-     "by": "ggilbo.com"
-    },
-    {
-     "title": "테슬라, 中서 주행보조 강화…완전 자율주행 은 아닌 듯",
-     "link": "https://www.dt.co.kr/article/12098978?ref=naver",
-     "t": "2026-12-05T11:27:00+09:00",
-     "by": "dt.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "현대차",
-   "count": 31,
-   "items": [
-    {
-     "title": "현대차, 카자흐스탄서 팰리세이드 하이브리드 생산…중앙아시아 공략 강...",
-     "link": "https://www.theguru.co.kr/news/article.html?no=110664",
-     "t": "2026-12-06T09:00:00+09:00",
-     "by": "theguru.co.kr"
-    },
-    {
-     "title": "현대차 모셔널, '완전 무인' 아이오닉 5 로보택시 상용화…미 라스베이...",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=330078",
-     "t": "2026-12-06T08:48:00+09:00",
-     "by": "thepublic.kr"
-    },
-    {
-     "title": "부분변경 앞두고도 미국서 신기록, 현대차 싼타페 하이브리드 7배 뛴 배...",
-     "link": "https://www.viva100.com/article/20261206500025",
-     "t": "2026-12-06T08:02:00+09:00",
-     "by": "viva100.com"
-    },
-    {
-     "title": "현대차 팰리세이드, 베트남 '올해의 차' 대상…현지 판매는 월 100대 밑...",
-     "link": "https://www.the-today.com/news/articleView.html?idxno=94622",
-     "t": "2026-12-06T07:54:00+09:00",
-     "by": "the-today.com"
-    },
-    {
-     "title": "정의선號 현대차 2.6조 베팅…30년만의 국내 新공장으로 정면 돌파 [K전...",
-     "link": "https://www.newsis.com/view/NISX20261203_0003895200",
-     "t": "2026-12-06T06:00:00+09:00",
-     "by": "newsis.com"
-    }
-   ]
-  },
-  {
-   "name": "트럼프",
-   "count": 26,
-   "items": [
-    {
-     "title": "한국 또 직접 거론한 트럼프, \"미국 공장 없으면 최대 300% 관세\"",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773478",
-     "t": "2026-12-06T08:58:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "트럼프, TSMC 애리조나 투자 3650억 달러로 확대 발표",
-     "link": "https://www.tokenpost.kr/news/economy/450087",
-     "t": "2026-12-06T07:58:00+09:00",
-     "by": "tokenpost.kr"
-    },
-    {
-     "title": "트럼프, TSMC 애리조나 투자 3650억 달러 주장…5공장 착공",
-     "link": "https://www.tokenpost.kr/news/cryptocurrency/450015",
-     "t": "2026-12-06T02:36:00+09:00",
-     "by": "tokenpost.kr"
-    },
-    {
-     "title": "[인사이트 뉴스] 트럼프 \"美에 공장 안 지으면 300% 관세 \"…SK하이닉스 ...",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9242",
-     "t": "2026-12-05T21:23:00+09:00",
-     "by": "moneystorm.kr"
-    },
-    {
-     "title": "트럼프, 美 공장 안 지으면 '300% 관세 ' 경고…한국도 거론",
-     "link": "https://www.newspim.com/news/view/20261205000116",
-     "t": "2026-12-05T19:17:00+09:00",
-     "by": "newspim.com"
-    }
-   ]
-  },
-  {
-   "name": "만에",
-   "count": 19,
-   "items": [
-    {
-     "title": "'칩플레이션'에 내구재 물가 5.3%↑⋯17년 2개월 만에 최대",
-     "link": "https://www.etoday.co.kr/news/view/2657277",
-     "t": "2026-12-06T09:08:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "\"4년 만에 판매량 7배로 뛰었다\"…美서 질주한 현대 차 SUV",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612060007&t=NN",
-     "t": "2026-12-06T08:05:00+09:00",
-     "by": "wowtv.co.kr"
-    },
-    {
-     "title": "싼타페 하이브리드, 美서 11개월 만에 연간 판매 신기록",
-     "link": "https://www.kbmaeil.com/article/20261206500041",
-     "t": "2026-12-06T07:30:00+09:00",
-     "by": "kbmaeil.com"
-    },
-    {
-     "title": "칩플레이션에 컴퓨터 물가 25.1%↑…내구재 상승률 17년2개월 만에 최대",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888249",
-     "t": "2026-12-06T06:20:00+09:00",
-     "by": "gokorea.kr"
-    },
-    {
-     "title": "컴퓨터값 25% 급등…내구재 물가 17년 만에 최대폭 상승",
-     "link": "https://www.kbmaeil.com/article/20261206500029",
-     "t": "2026-12-06T06:14:00+09:00",
-     "by": "kbmaeil.com"
     }
    ]
   }

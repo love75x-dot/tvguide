@@ -1,15 +1,14 @@
 {
- "updated": "2026-12-07T17:08:34.482567+09:00",
+ "updated": "2026-12-07T18:10:46.375533+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 50,
+   "count": 49,
    "angles": [
-    "에 좋은",
     "효능",
-    "부작용",
-    "먹는 법"
+    "에 좋은",
+    "부작용"
    ],
    "items": [
     {
@@ -50,9 +49,22 @@
    "count": 31,
    "angles": [
     "부작용",
-    "먹는 법"
+    "먹는 법",
+    "에 좋은"
    ],
    "items": [
+    {
+     "title": "미역·다시마 먹으면 혈압 내려갈까⋯연구 8편 중 5편은 ‘그렇다’는데...",
+     "link": "https://kormedi.com/?p=2919991",
+     "t": "2026-12-07T18:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "걷기·달리기 제쳤다…270개 임상시험이 밝힌 혈압 낮추는 운동 1위의 정...",
+     "link": "https://www.insight.co.kr/news/585124",
+     "t": "2026-12-07T17:46:00+09:00",
+     "by": "insight.co.kr"
+    },
     {
      "title": "정관장, 혈당·콜레스테롤·혈압 관리 '레드써클 토탈케어' 출시",
      "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46038",
@@ -70,18 +82,6 @@
      "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92200",
      "t": "2026-12-07T16:12:00+09:00",
      "by": "niceeconomy.co.kr"
-    },
-    {
-     "title": "혈압 약, 저위험군 뇌졸중 위험 낮출 수 있어…연구",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721087",
-     "t": "2026-12-07T16:08:00+09:00",
-     "by": "digitaltoday.co.kr"
-    },
-    {
-     "title": "겨울철 급격한 기온 변화, 혈압 변동성 키워…고혈압·저혈압 모두 비상",
-     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/07/20261207500203?wlog_tag3=naver",
-     "t": "2026-12-07T15:55:00+09:00",
-     "by": "seoul.co.kr"
     }
    ]
   },
@@ -170,11 +170,17 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 10,
+   "count": 11,
    "angles": [
     "부작용"
    ],
    "items": [
+    {
+     "title": "남양유업, 분유·단백질·커피 주력 브랜드 앞세워 연말 수요 공략",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215731",
+     "t": "2026-12-07T17:38:00+09:00",
+     "by": "thefirstmedia.net"
+    },
     {
      "title": "단백질 경쟁, '몇 g'에서 '먹기 좋은 설계'로",
      "link": "https://cooknchefnews.com/news/view/1065580230946589",
@@ -198,19 +204,53 @@
      "link": "https://www.news1.kr/industry/distribution/6377821",
      "t": "2026-12-07T08:38:00+09:00",
      "by": "news1.kr"
+    }
+   ]
+  },
+  {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 10,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "문경시, 당뇨 개선 오미자 건강기능식품 산업화 속도 낸다",
+     "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409490",
+     "t": "2026-12-07T17:42:00+09:00",
+     "by": "agrinet.co.kr"
     },
     {
-     "title": "남양유업, 분유·단백질·커피 연말 행사…최대 66% 할인",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511500",
-     "t": "2026-12-07T08:32:00+09:00",
-     "by": "pinpointnews.co.kr"
+     "title": "음성군보건소, 인슐린 자동주입기 등 당뇨 관리 기기 3종 구입비용 지원...",
+     "link": "http://www.breaknews.com/1257450",
+     "t": "2026-12-07T17:20:00+09:00",
+     "by": "breaknews.com"
+    },
+    {
+     "title": "음성군, 제1형 당뇨 관리 기기 구입비 연 최대 138만6천 원 지원",
+     "link": "http://www.cctimes.kr/news/articleView.html?idxno=941015",
+     "t": "2026-12-07T15:20:00+09:00",
+     "by": "cctimes.kr"
+    },
+    {
+     "title": "휴온스, 4만원대 스마트 인슐린 펜…당뇨 관리 문턱 낮춘다",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891148",
+     "t": "2026-12-07T12:48:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
+    {
+     "title": "비만·당뇨 치료제, '오십견'까지 잡는다?…관절낭 섬유화 81.6% 억제",
+     "link": "https://www.sportschosun.com/life/2026-12-07/202612070100041850003016",
+     "t": "2026-12-07T11:37:00+09:00",
+     "by": "sportschosun.com"
     }
    ]
   },
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 9,
+   "count": 8,
    "angles": [
     "부작용",
     "에 좋은"
@@ -245,46 +285,6 @@
      "link": "https://www.joongdo.co.kr/web/view.php?key=20261206010001217",
      "t": "2026-12-06T16:52:00+09:00",
      "by": "joongdo.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "음성군, 제1형 당뇨 관리 기기 구입비 연 최대 138만6천 원 지원",
-     "link": "http://www.cctimes.kr/news/articleView.html?idxno=941015",
-     "t": "2026-12-07T15:20:00+09:00",
-     "by": "cctimes.kr"
-    },
-    {
-     "title": "휴온스, 4만원대 스마트 인슐린 펜…당뇨 관리 문턱 낮춘다",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891148",
-     "t": "2026-12-07T12:48:00+09:00",
-     "by": "hansbiz.co.kr"
-    },
-    {
-     "title": "비만·당뇨 치료제, '오십견'까지 잡는다?…관절낭 섬유화 81.6% 억제",
-     "link": "https://www.sportschosun.com/life/2026-12-07/202612070100041850003016",
-     "t": "2026-12-07T11:37:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "[나눔] 세포랩, 당뇨 환아 기부·쿠팡, 소외 청소년 지원 外",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787739",
-     "t": "2026-12-07T10:46:00+09:00",
-     "by": "slist.kr"
-    },
-    {
-     "title": "음성군, 제1형 당뇨 관리 기기 구입비 지원…연간 최대 138만6000원",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773817",
-     "t": "2026-12-07T08:50:00+09:00",
-     "by": "gukjenews.com"
     }
    ]
   },
@@ -489,11 +489,17 @@
   {
    "name": "커피",
    "kind": "식품·제철",
-   "count": 5,
+   "count": 6,
    "angles": [
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "남양유업, 분유·단백질·커피 주력 브랜드 앞세워 연말 수요 공략",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215731",
+     "t": "2026-12-07T17:38:00+09:00",
+     "by": "thefirstmedia.net"
+    },
     {
      "title": "남양유업, 네이버서 연말 할인 행사…분유·단백질·커피 최대 66% 할인",
      "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133691",
@@ -517,12 +523,44 @@
      "link": "https://www.segye.com/newsView/20261205504049?OutUrl=naver",
      "t": "2026-12-05T12:09:00+09:00",
      "by": "segye.com"
+    }
+   ]
+  },
+  {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "수면 부족·스트레스, 자율신경 균형 흔든다… 재발 막으려면 환경부터...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71079",
+     "t": "2026-12-07T18:00:00+09:00",
+     "by": "hidoc.co.kr"
     },
     {
-     "title": "“커피 당장 끊었다” 건강 검진 결과에 깜짝 놀란 인교진…혈당 관리 위...",
-     "link": "https://www.sedaily.com/article/20123084?ref=naver",
-     "t": "2026-12-04T22:52:00+09:00",
-     "by": "sedaily.com"
+     "title": "“빵 못 먹겠다” 아이린 털어놓은 건강 문제… 어쩌면 ‘수면 부족’ ...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/07/2026120702109.html",
+     "t": "2026-12-07T17:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "다이어트 열쇠는 식탁·수면",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085825",
+     "t": "2026-12-07T14:04:00+09:00",
+     "by": "newsclaim.co.kr"
+    },
+    {
+     "title": "[청년발언대] 잠자는 시간 줄여 살아가는 청년들…수면 부족은 더 이상...",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230750",
+     "t": "2026-12-05T12:02:00+09:00",
+     "by": "youthdaily.co.kr"
+    },
+    {
+     "title": "낮잠 안 자야 밤에 잘 잔다?…부모가 알아야 할 아기 수면 상식",
+     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81167",
+     "t": "2026-12-05T10:00:00+09:00",
+     "by": "mkhealth.co.kr"
     }
    ]
   },
@@ -599,38 +637,6 @@
    ]
   },
   {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "“빵 못 먹겠다” 아이린 털어놓은 건강 문제… 어쩌면 ‘수면 부족’ ...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/07/2026120702109.html",
-     "t": "2026-12-07T17:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "다이어트 열쇠는 식탁·수면",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085825",
-     "t": "2026-12-07T14:04:00+09:00",
-     "by": "newsclaim.co.kr"
-    },
-    {
-     "title": "[청년발언대] 잠자는 시간 줄여 살아가는 청년들…수면 부족은 더 이상...",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230750",
-     "t": "2026-12-05T12:02:00+09:00",
-     "by": "youthdaily.co.kr"
-    },
-    {
-     "title": "낮잠 안 자야 밤에 잘 잔다?…부모가 알아야 할 아기 수면 상식",
-     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81167",
-     "t": "2026-12-05T10:00:00+09:00",
-     "by": "mkhealth.co.kr"
-    }
-   ]
-  },
-  {
    "name": "폐암",
    "kind": "질환·증상",
    "count": 4,
@@ -659,6 +665,35 @@
      "link": "https://www.ytn.co.kr/_ln/0103_202612042040021014",
      "t": "2026-12-04T20:40:00+09:00",
      "by": "ytn.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "노로바이러스",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "사천시, 겨울철 노로바이러스 예방수칙 준수 당부",
+     "link": "http://www.gndomin.com/news/articleView.html?idxno=499948",
+     "t": "2026-12-07T18:10:00+09:00",
+     "by": "gndomin.com"
+    },
+    {
+     "title": "사천시 \" 겨울철 노로바이러스 감염증 예방수칙 지켜주세요!\"",
+     "link": "https://www.newsgn.com/news/articleView.html?idxno=590159",
+     "t": "2026-12-06T11:40:00+09:00",
+     "by": "newsgn.com"
+    },
+    {
+     "title": "겨울철 노로바이러스 주의...제주도, 식중독 예방 위생점검 강화",
+     "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603280",
+     "t": "2026-12-06T09:00:00+09:00",
+     "by": "headlinejeju.co.kr"
     }
    ]
   },
@@ -740,25 +775,22 @@
    ]
   },
   {
-   "name": "노로바이러스",
+   "name": "대장암",
    "kind": "질환·증상",
    "count": 2,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
+   "angles": [],
    "items": [
     {
-     "title": "사천시 \" 겨울철 노로바이러스 감염증 예방수칙 지켜주세요!\"",
-     "link": "https://www.newsgn.com/news/articleView.html?idxno=590159",
-     "t": "2026-12-06T11:40:00+09:00",
-     "by": "newsgn.com"
+     "title": "젊은 층 대장암 증가 원인은?...국립암센터, 국제 공동 연구 모색",
+     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018284",
+     "t": "2026-12-07T17:22:00+09:00",
+     "by": "bosa.co.kr"
     },
     {
-     "title": "겨울철 노로바이러스 주의...제주도, 식중독 예방 위생점검 강화",
-     "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603280",
-     "t": "2026-12-06T09:00:00+09:00",
-     "by": "headlinejeju.co.kr"
+     "title": "젊은 대장암 원인 찾는다⋯국립암센터ㆍ국제암 연구 소 공동 연구",
+     "link": "https://www.etoday.co.kr/news/view/2657629",
+     "t": "2026-12-07T10:44:00+09:00",
+     "by": "etoday.co.kr"
     }
    ]
   },
@@ -873,26 +905,6 @@
    ]
   },
   {
-   "name": "칼슘",
-   "kind": "영양제",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "다림바이오텍, 비타민·칼슘 담은 '디카디카 칼디케이' 출시",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251132",
-     "t": "2026-12-07T11:10:00+09:00",
-     "by": "sisunnews.co.kr"
-    },
-    {
-     "title": "희귀 유전성 부정맥 치료 후보물질, 심장 칼슘 통로 결합 부위 규명",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629574",
-     "t": "2026-12-04T18:10:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "가지",
    "kind": "기타",
    "count": 1,
@@ -909,6 +921,22 @@
    ]
   },
   {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 1,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "걷기·달리기 제쳤다…270개 임상시험이 밝힌 혈압 낮추는 운동 1위의 정...",
+     "link": "https://www.insight.co.kr/news/585124",
+     "t": "2026-12-07T17:46:00+09:00",
+     "by": "insight.co.kr"
+    }
+   ]
+  },
+  {
    "name": "견과류",
    "kind": "식품·제철",
    "count": 1,
@@ -921,20 +949,6 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71074",
      "t": "2026-12-07T16:02:00+09:00",
      "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "결핵",
-   "kind": "질환·증상",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "“고령 결핵 환자 증가 추세… 빠르게 잡고 확실히 치료해야, 폐암 막는...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401670.html",
-     "t": "2026-12-07T08:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   }

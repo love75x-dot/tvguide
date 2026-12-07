@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-07 17:08 (한국 시간)
+갱신: 2026-12-07 18:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **구자욱** (야구, 기사 70건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
-- **K리그** (축구, 기사 69건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
-- **원태인** (야구, 기사 40건) · 많이 다룬 방향: 이적·계약, 부상, 경기 결과
-- **이강인** (축구, 기사 28건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
-- **손흥민** (축구, 기사 26건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
-- **피겨** (기타 종목, 기사 18건)
+- **K리그** (축구, 기사 71건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
+- **구자욱** (야구, 기사 58건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
+- **원태인** (야구, 기사 36건) · 많이 다룬 방향: 이적·계약, 부상, 경기 결과
+- **손흥민** (축구, 기사 25건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **이강인** (축구, 기사 25건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
+- **안세영** (기타 종목, 기사 16건) · 많이 다룬 방향: 경기 결과
 - **이정후** (야구, 기사 16건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
-- **김도영** (야구, 기사 15건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
-- **안세영** (기타 종목, 기사 15건) · 많이 다룬 방향: 경기 결과
+- **피겨** (기타 종목, 기사 16건)
 - **김민재** (축구, 기사 12건) · 많이 다룬 방향: 경기 결과, 이적·계약
-- **쇼트트랙** (기타 종목, 기사 12건) · 많이 다룬 방향: 경기 결과, 부상
 - **최민정** (기타 종목, 기사 12건) · 많이 다룬 방향: 경기 결과
-- **T1** (기타 종목, 기사 9건) · 많이 다룬 방향: 경기 결과
-- **김시우** (골프, 기사 8건) · 많이 다룬 방향: 경기 결과, 부상
-- **김하성** (야구, 기사 8건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **T1** (기타 종목, 기사 10건) · 많이 다룬 방향: 경기 결과
+- **김도영** (야구, 기사 10건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
+- **쇼트트랙** (기타 종목, 기사 10건) · 많이 다룬 방향: 경기 결과
+- **김하성** (야구, 기사 9건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **류현진** (야구, 기사 8건) · 많이 다룬 방향: 경기 결과, 대표팀
 
 ## 지금 스포츠 이슈
-1. **구자욱** (언론사 45곳)
-   - 구자욱은 SSG로, 최지훈은 잔류... 홍창기 앞에 다시 놓인 협상 테이블 https://www.stnsports.co.kr/news/articleView.html?idxno=326424
-   - 삼성 박진만 감독, 나흘 만에 만난 SSG 구자욱에 일구대상 최고타자상 ... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378201
-   - “마음이 풀릴 수 있다면…” 308억 받고 떠난 구자욱, 이적 비판에 ‘... https://www.wikitree.co.kr/articles/1181104
-2. **KIA** (언론사 34곳)
-   - 3년 25억→또 3년 25억…김태군, KIA 안방 3년 더! https://www.nocutnews.co.kr/news/6618227?utm_source=naver&utm_medium=article&utm_campaign=20261207170439
-   - KT 안현민이 KIA 선수 집에서 생활한다고? 미국행까지 준비한 이유 https://www.ftimes.kr/news/articleView.html?idxno=41557
-   - [오피셜] '아니 어떻게 잡은 거야?' KIA, '4년 56억' 전상현 비 FA 다년계... https://www.xportsnews.com/article/2226816
-3. **K리그** (언론사 24곳)
-   - K리그 1·2 감독상 받은 서울 김기동 감독과 수원 이정효 감독 https://www.yna.co.kr/view/PYH20261207181400013?input=1196m
-   - K리그 1 MVP 2연속 수상한 이동경 https://www.newsis.com/view/NISI20261207_0021559601
-   - 울산 이동경, 2년 연속 K리그 1 최우수선수에 https://www.yna.co.kr/view/PYH20261207181000013?input=1196m
-4. **MVP** (언론사 22곳)
-   - K리그 1 MVP 2연속 수상한 이동경 https://www.newsis.com/view/NISI20261207_0021559601
-   - 이동경, 비우승팀선수 최초 2년 연속 K리그1 MVP…감독상 김기동(종합) https://www.yna.co.kr/view/AKR20261207109551007?input=1195m
-   - K리그 1 MVP 2연속 수상한 이동경, '트로피에 입맞춤' https://www.newsis.com/view/NISI20261207_0021559594
-5. **이강인** (언론사 21곳)
+1. **구자욱** (언론사 40곳)
+   - 이게 되네… 구자욱 떠나보낸 삼성, 놀랍게도 ‘이 선수’ 재영입 성공... https://www.wikitree.co.kr/articles/1181123
+   - ‘ FA 몸값 미쳤다’ 구자욱 308억·원태인 195억에 놀랐나…KIA, 124홀드 ... http://www.osen.co.kr/article/G1112920322
+   - 구자욱 '8308'로 부르는 팬들…"죄수 번호냐" 비판도 [포크뉴스] http://www.mbn.co.kr/pages/vod/programContents.php?progCode=683&menuCode=4385&bcastSeqNo=1435487
+2. **KIA** (언론사 39곳)
+   - KIA, 마무리 전상현 4년 56억원 비 FA ·포수 김태군 3년 25억 FA 계약 https://www.seoul.co.kr/news/sport/baseball/2026/12/07/20261207500254?wlog_tag3=naver
+   - 정해영 상무 가는 날, KIA는 전상현을 잡았다... 구단 첫 투수 비FA 다년... https://www.stnsports.co.kr/news/articleView.html?idxno=326428
+   - 마무리 인정받은 KIA 전상현... 56억 가치 해낼까? https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292145&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+3. **MVP** (언론사 32곳)
+   - '트로피 없이' 2연속 '최고의 별' 이동경 "다음 목표는 우승+MVP 3연패" https://www.news1.kr/sports/soccer/6378909
+   - ‘울산 특급’ 이동경, 한국 선수 최초 2년 연속 K리그 1 MVP 수상…“가... https://sports.donga.com/sports/article/all/20261207/135150254/1
+   - K리그1 MVP 2연패 이동경, "내년엔 울산 우승팀으로 다시 서겠다" https://www.topstarnews.net/news/articleView.html?idxno=16295542
+4. **우승** (언론사 22곳)
+   - '트로피 없이' 2연속 '최고의 별' 이동경 "다음 목표는 우승+MVP 3연패" https://www.news1.kr/sports/soccer/6378909
+   - [IS 현장] ‘2연속 MVP’ 이동경 “3연패가 목표, 울산이 우승하고 다시... https://isplus.com/article/view/isp202612070169
+   - MVP 2연패 울산 이동경 "내년엔 우승하고 이 자리 다시 서겠다" https://www.yna.co.kr/view/AKR20261207151800007?input=1195m
+5. **K리그** (언론사 21곳)
+   - ‘울산 특급’ 이동경, 한국 선수 최초 2년 연속 K리그 1 MVP 수상…“가... https://sports.donga.com/sports/article/all/20261207/135150254/1
+   - ' K리그 1 감독상 수상' 서울 김기동 감독 "MVP 선정 방식에 아쉬움 있어…... http://www.stoo.com/article.php?aid=110256932626
+   - K리그 2 MVP 수상 영광에도, 모든 시선은 ‘승격’…이랜드 에울레르 “... https://www.mk.co.kr/article/12228120
+6. **이강인** (언론사 18곳)
+   - 이강인 있는데 "야말 우리 팀에서 뛰었으면" 시메오네 감독 발언→ATM 회... https://www.interfootball.co.kr/news/articleView.html?idxno=700142
    - ' 이강인 의 환상적인 바이시클킥 득점, 인정 받지 못했다'…아틀레티코,... https://www.mydaily.co.kr/page/view/2026120715213416601
    - ‘韓 축구 에이스’ 이강인 보자 포옹하면서 말 걸더니…‘천재 미드필... https://www.goal.com/kr/뉴스/a/blt8f470cb66241c3bc
-   - 5골을 넣고도 졌다… 이강인 '2호 도움' 빛바랜 아틀레티코의 악몽 http://www.joynews24.com/view/2034727
-6. **우승** (언론사 21곳)
-   - '10년만 우승' FC서울, K리그1 베스트11 무려 7명 배출…감독상 김기동-... https://www.xportsnews.com/article/2226776
-   - 우승의 순간에도 잊지 않았던 동료...삼성과 오러클린, 다시 함께한다 https://isplus.com/article/view/isp202612070165
-   - 서울 10년 만의 우승 이끈 김기동, K리그1 감독상…손정범은 영플레이어... https://www.kukinews.com/article/view/kuk202612070170
 
 ## 최근 24시간 스포츠 소식
-- ' 이강인 의 환상적인 바이시클킥 득점, 인정 받지 못했다'…아틀레티코,... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120715213416601
-- "강원은 골을 잘 못넣는다?" 정경호 감독의 생각은 달랐다 [ K리그 대상] (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=217724
-- [오피셜] 다저스 울렸던 '가을 영웅' 로사리오, 35세에 은퇴…고국 푸에... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1727771
-- ‘韓 축구 에이스’ 이강인 보자 포옹하면서 말 걸더니…‘천재 미드필... (goal.com) https://www.goal.com/kr/뉴스/a/blt8f470cb66241c3bc
-- 백두급 거인들 제압하며 모래판 뒤흔든 ‘한라급 반란’··· ‘42년 만... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612071707003?pt=nv
-- 대구FC 홈구장 관람석 확장하고 폭염 견디는 잔디로 교체 (yna.co.kr) https://www.yna.co.kr/view/AKR20261207143000053?input=1195m
-- K리그 1·2 감독상 받은 서울 김기동 감독과 수원 이정효 감독 (yna.co.kr) https://www.yna.co.kr/view/PYH20261207181400013?input=1196m
-- 구자욱은 SSG로, 최지훈은 잔류... 홍창기 앞에 다시 놓인 협상 테이블 (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326424
-- K리그 1 MVP 2연속 수상한 이동경 (newsis.com) https://www.newsis.com/view/NISI20261207_0021559601
-- 박슬옹기자의 스포츠 잡지식-맨유 팬들의 '버스 막기'...효과는 긍정? (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=590525
-- 울산 이동경, 2년 연속 K리그 1 최우수선수에 (yna.co.kr) https://www.yna.co.kr/view/PYH20261207181000013?input=1196m
-- 오타니, 3월에 MLB 개막전 아닌 대만과 평가전에 뛴다고? (isplus.com) https://isplus.com/article/view/isp202612070170
-- 이동경, 비우승팀선수 최초 2년 연속 K리그1 MVP…감독상 김기동(종합) (yna.co.kr) https://www.yna.co.kr/view/AKR20261207109551007?input=1195m
-- K리그 1 MVP 2연속 수상한 이동경, '트로피에 입맞춤' (newsis.com) https://www.newsis.com/view/NISI20261207_0021559594
-- 대구FC K리그 1부 승격…대구시, 홈구장 관람 환경 개선 추진 (news1.kr) https://www.news1.kr/local/daegu-gyeongbuk/6378780
-- '이번에도 받을까' 3년 연속 골든 글러브 도전 롯데 레이예스, SSG 이적 ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120717031670547
-- 3년 25억→또 3년 25억…김태군, KIA 안방 3년 더! (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6618227?utm_source=naver&utm_medium=article&utm_campaign=20261207170439
-- 예산군, 충남 에너지 효율 평가 최우수기관 선정 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=732762
-- 삼성 박진만 감독, 나흘 만에 만난 SSG 구자욱에 일구대상 최고타자상 ... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378201
-- 울산 이동경, 2년 연속 K리그1 MVP 선정…‘비우승팀선수 최초’ (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731986&ref=A
-- [k1.interview] '서울 캡틴의 역할' 고민하고 또 고민했던 김진수 "내가 ... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=101937
-- 13골·13도움 이동경, ‘우승팀 주장’ 제치고 MVP 2연패 대기록 (sedaily.com) https://www.sedaily.com/article/20123729?ref=naver
-- 5골을 넣고도 졌다… 이강인 '2호 도움' 빛바랜 아틀레티코의 악몽 (joynews24.com) http://www.joynews24.com/view/2034727
-- 광주 이어 수원도 1부 올린 이정효, 4년 만에 감독상 수상 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03506326645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- MVP 영광은 놓쳤지만…서울-수원 삼성, K리그 챔피언들 개인상 & 베스트... (sports.donga.com) https://sports.donga.com/sports/article/all/20261207/135156453/1
-- KT 안현민이 KIA 선수 집에서 생활한다고? 미국행까지 준비한 이유 (ftimes.kr) https://www.ftimes.kr/news/articleView.html?idxno=41557
-- [오피셜] '아니 어떻게 잡은 거야?' KIA, '4년 56억' 전상현 비 FA 다년계... (xportsnews.com) https://www.xportsnews.com/article/2226816
-- “난 아직 채워지지 않은 컵…매일 성장” 女 선두 GS칼텍스의 살림꾼 ... (donga.com) https://www.donga.com/news/Sports/article/all/20261207/135156121/1
-- "조사위원회까지 속이려 했다" 맨시티 수뇌부의 충격적인 거짓말, 거짓... (osen.co.kr) http://www.osen.co.kr/article/G1112920172
-- “항상 화내는 거 아닙니다… 지지해 준 아내에게 고맙다” 이정효 감독... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261207515382
+- [문화산책] 영화(榮華)로운 영화상에 관하여 (kyeonggi.com) https://www.kyeonggi.com/article/20261207580316
+- '트로피 없이' 2연속 '최고의 별' 이동경 "다음 목표는 우승+MVP 3연패" (news1.kr) https://www.news1.kr/sports/soccer/6378909
+- 최민정, 월드투어 5차 대회 혼성계주 '금빛 합작'…남자계주 금 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=499923
+- ‘울산 특급’ 이동경, 한국 선수 최초 2년 연속 K리그 1 MVP 수상…“가... (sports.donga.com) https://sports.donga.com/sports/article/all/20261207/135150254/1
+- 신예 대거 발탁, 세대교체 신호탄… 韓가라테, 2027 국가대표 1차 선발전... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261207516665
+- 빙속 김민선·양호준, 월드컵 3차 혼성계주 동메달…0.01초 차로 은메달... (newspim.com) https://www.newspim.com/news/view/20261207001119
+- K리그1 MVP 2연패 이동경, "내년엔 울산 우승팀으로 다시 서겠다" (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16295542
+- ' K리그 1 감독상 수상' 서울 김기동 감독 "MVP 선정 방식에 아쉬움 있어…... (stoo.com) http://www.stoo.com/article.php?aid=110256932626
+- KIA, 마무리 전상현 4년 56억원 비 FA ·포수 김태군 3년 25억 FA 계약 (seoul.co.kr) https://www.seoul.co.kr/news/sport/baseball/2026/12/07/20261207500254?wlog_tag3=naver
+- 정해영 상무 가는 날, KIA는 전상현을 잡았다... 구단 첫 투수 비FA 다년... (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326428
+- 대구FC 홈구장 스탠딩석 500명 더 받는다…대구시, 시설 개선 추진 (kbmaeil.com) https://www.kbmaeil.com/article/20261207500735
+- [프로축구] 울산 이동경, 역대 최초 비우승팀 소속 K리그1 MVP 2연패…감... (newspim.com) https://www.newspim.com/news/view/20261207001150
+- ‘손정범 발굴’ 김기동 감독 ‘영플 수상’ 애제자 향해 “폭발력 더 ... (sportsseoul.com) https://www.sportsseoul.com/news/read/1654920?ref=naver
+- [SD 현장 라이브] ‘빨간 머리와 나비 넥타이’ 김진수부터 ‘요르단 전... (sports.donga.com) https://sports.donga.com/sports/article/all/20261207/135157381/1
+- 2부 ‘MVP’에 눈시울 붉힌 서울 이랜드 에울레르 “은퇴까지 고려했다... (sportsseoul.com) https://www.sportsseoul.com/news/read/1654901?ref=naver
+- ‘미래 BTS’ 키우는 K-영유아 교육, 그 뿌리는 홍익인간 (hani.co.kr) https://www.hani.co.kr/arti/society/schooling/1290925.html
+- 울산 이동경, K리그1 MVP 2연패⋯K리그2는 에울레르 [종합] (etoday.co.kr) https://www.etoday.co.kr/news/view/2657904
+- K리그 2 MVP 수상 영광에도, 모든 시선은 ‘승격’…이랜드 에울레르 “... (mk.co.kr) https://www.mk.co.kr/article/12228120
+- 안소현의 꾸준한 나눔, 취약계층에 난방비 후원을 7년째 하다니…”따뜻... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120717590199270
+- [k1.interview] 'K리그1 감독 상' 김기동이 후배 지도자들에게 "세상은 다... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=101947
+- [B11 현장] 김기동 감독, 김진수 MVP 수상 불발에 진한 아쉬움..."팀 하나... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=314710
+- [토크박스] ‘ K리그 2 감독상’ 이정효 수원 삼성 감독이 바라는 건? (sportsworldi.com) https://www.sportsworldi.com/newsView/20261207516516
+- [IS 현장] ‘2연속 MVP’ 이동경 “3연패가 목표, 울산이 우승하고 다시... (isplus.com) https://isplus.com/article/view/isp202612070169
+- '맨시티 막내였던 포든을 김민재 앞에 세우려 한다!'…과거 캡틴이었던... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=101943
+- MVP 2연패 울산 이동경 "내년엔 우승하고 이 자리 다시 서겠다" (yna.co.kr) https://www.yna.co.kr/view/AKR20261207151800007?input=1195m
+- 내년 시즌 K리그 공인구 전달 받는 권오갑 한국프로축구연맹 총재 (yna.co.kr) https://www.yna.co.kr/view/PYH20261207189100013?input=1196m
+- "내년 ACL2, 리그 , 코리아컵, ACLE까지 치러야" 김기동 감독, 더 많은 투... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=217735
+- [ K리그 시상식] '10년 만의 우승'에도 MVP 배출 실패…김기동 감독의 소... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700151
+- '우승팀 아닌데 또 MVP' 이동경의 대기록…서울 우승 이끈 김기동 감독... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1727881
+- 이동경, 비우승팀 선수 최초 2년 연속 K리그 1 MVP 영예…감독상 김기동... (mediapen.com) https://www.mediapen.com/news/view/1143068

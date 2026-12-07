@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-08T05:08:35.499192+09:00",
+ "updated": "2026-12-08T06:10:45.505784+09:00",
  "car": [
   {
    "name": "현대차",
-   "count": 28,
+   "count": 30,
    "items": [
+    {
+     "title": "류석문 현대오토에버 대표 \"내부거래 줄이겠다\"했는데...1년만에 현대차...",
+     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769792",
+     "t": "2026-12-08T06:10:00+09:00",
+     "by": "consumernews.co.kr"
+    },
+    {
+     "title": "“3년 내 中 원가 30% 격차 줄인다”…현대차 ‘초현지화’ 승부수 [SS포...",
+     "link": "https://www.sportsseoul.com/news/read/1654415?ref=naver",
+     "t": "2026-12-08T06:00:00+09:00",
+     "by": "sportsseoul.com"
+    },
     {
      "title": "넥센타이어· 현대차 , 금형 제작 전 AI로 '타이어 소음' 잡는다",
      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501739",
@@ -22,18 +34,6 @@
      "link": "http://www.breaknews.com/1257573",
      "t": "2026-12-07T19:58:00+09:00",
      "by": "breaknews.com"
-    },
-    {
-     "title": "넥센타이어, AI로 설계 단계부터 소음 잡는다… 현대차 와 공동 연구",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363921",
-     "t": "2026-12-07T19:48:00+09:00",
-     "by": "biztribune.co.kr"
-    },
-    {
-     "title": "[현장칼럼] 테슬라에 밀린 자율주행 , 현대차 탓만일까",
-     "link": "https://www.dt.co.kr/article/12099371?ref=naver",
-     "t": "2026-12-07T18:15:00+09:00",
-     "by": "dt.co.kr"
     }
    ]
   },
@@ -41,6 +41,18 @@
    "name": "자율주행",
    "count": 20,
    "items": [
+    {
+     "title": "삐걱대는 광주 자율주행 실증…200대 목표에 1대 출발",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612071605223040303",
+     "t": "2026-12-08T06:00:00+09:00",
+     "by": "dnews.co.kr"
+    },
+    {
+     "title": "머스크 \"택시기사, 자율주행 차 20대 굴릴 것…교통체증은 악화\" [IT썰]",
+     "link": "https://www.mt.co.kr/tech/2026/12/08/2026120716550266100",
+     "t": "2026-12-08T06:00:00+09:00",
+     "by": "mt.co.kr"
+    },
     {
      "title": "[단독] \"중국산도 허용해 달라\"…테슬라 자율주행 재신청",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881852&plink=ORI&cooper=NAVER",
@@ -58,18 +70,42 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=418159",
      "t": "2026-12-07T23:32:00+09:00",
      "by": "vegannews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "스페이스X 합병",
+   "count": 12,
+   "items": [
+    {
+     "title": "테슬라·스페이스X 합병 불발…4600조원 초대형 기업 탄생 무산",
+     "link": "https://www.dt.co.kr/article/12099408?ref=naver",
+     "t": "2026-12-08T06:09:00+09:00",
+     "by": "dt.co.kr"
     },
     {
-     "title": "테슬라, 국토부에 자율주행 FSD 특례 보완서류 제출",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732175&ref=A",
-     "t": "2026-12-07T19:35:00+09:00",
-     "by": "kbs.co.kr"
+     "title": "‘3.5조달러 빅딜’ 테슬라·스페이스X 합병 무산",
+     "link": "https://www.segye.com/newsView/20261207518808?OutUrl=naver",
+     "t": "2026-12-08T06:07:00+09:00",
+     "by": "segye.com"
     },
     {
-     "title": "판교 '미래의 길'…경기 자율주행 시대 앞당긴다",
-     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1338789",
-     "t": "2026-12-07T19:30:00+09:00",
-     "by": "incheonilbo.com"
+     "title": "4천조 테슬라·스페이스X 합병 무산…'머스크 제국' 제동",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881916&plink=ORI&cooper=NAVER",
+     "t": "2026-12-08T03:12:00+09:00",
+     "by": "sbs.co.kr"
+    },
+    {
+     "title": "스페이스X(SPCX), 테슬라 합병 계획 철회…독자 경영 체제 유지",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850730",
+     "t": "2026-12-08T00:10:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "테슬라·스페이스X 합병 결렬…3.5조 달러 빅딜 무산",
+     "link": "https://zdnet.co.kr/view/?no=20261207223542",
+     "t": "2026-12-07T23:33:00+09:00",
+     "by": "zdnet.co.kr"
     }
    ]
   },
@@ -77,6 +113,12 @@
    "name": "전기차",
    "count": 20,
    "items": [
+    {
+     "title": "현대차마저 CATL 쓰니… K-배터리, 내년에도 전기차 ‘보릿고개’ 우려",
+     "link": "https://biz.chosun.com/industry/company/2026/12/08/C3WRQZN32ND4RGPENETF5WQLL4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-08T06:02:00+09:00",
+     "by": "biz.chosun.com"
+    },
     {
      "title": "내년에도 전기차 보조금 대란?… 소비자 혜택, 지자체에 달렸다",
      "link": "https://www.seoul.co.kr/news/economy/2026/12/08/20261208006006?wlog_tag3=naver",
@@ -100,48 +142,42 @@
      "link": "http://www.jmbc.co.kr/news/view/70395",
      "t": "2026-12-07T20:09:00+09:00",
      "by": "jmbc.co.kr"
-    },
-    {
-     "title": "‘ 전기차 보조금 ’ 조기 소진에 절차도 제각각",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732152&ref=A",
-     "t": "2026-12-07T19:29:00+09:00",
-     "by": "kbs.co.kr"
     }
    ]
   },
   {
-   "name": "스페이스X 합병",
-   "count": 10,
+   "name": "로봇",
+   "count": 20,
    "items": [
     {
-     "title": "4천조 테슬라·스페이스X 합병 무산…'머스크 제국' 제동",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881916&plink=ORI&cooper=NAVER",
-     "t": "2026-12-08T03:12:00+09:00",
-     "by": "sbs.co.kr"
+     "title": "[2026 LG그룹 10대 뉴스] 구광모 회장 글로벌 AI동맹 강화... LG전자 로봇...",
+     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769904",
+     "t": "2026-12-08T06:10:00+09:00",
+     "by": "consumernews.co.kr"
     },
     {
-     "title": "스페이스X(SPCX), 테슬라 합병 계획 철회…독자 경영 체제 유지",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850730",
-     "t": "2026-12-08T00:10:00+09:00",
-     "by": "jemin.com"
+     "title": "대동, 과수농업 로봇·드론 현장 실증",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=418315",
+     "t": "2026-12-08T05:10:00+09:00",
+     "by": "vegannews.co.kr"
     },
     {
-     "title": "테슬라·스페이스X 합병 결렬…3.5조 달러 빅딜 무산",
-     "link": "https://zdnet.co.kr/view/?no=20261207223542",
-     "t": "2026-12-07T23:33:00+09:00",
-     "by": "zdnet.co.kr"
+     "title": "대동, 자율주행 로봇·드론 기술 과수농업으로 확장",
+     "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76028",
+     "t": "2026-12-08T00:52:00+09:00",
+     "by": "amnews.co.kr"
     },
     {
-     "title": "테슬라-스페이스X 합병 무산…4700조 '머스크 제국' 좌절",
-     "link": "https://www.hankyung.com/article/2026120752061",
-     "t": "2026-12-07T23:07:00+09:00",
-     "by": "hankyung.com"
+     "title": "중국, 휴머노이드 수출 금지...K-로봇 활로 넓어지나",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123660",
+     "t": "2026-12-08T00:50:00+09:00",
+     "by": "4th.kr"
     },
     {
-     "title": "\"충격적 반전\" 테슬라-스페이스X 합병 결렬…끝이 아닐 수도 있다?",
-     "link": "https://www.mt.co.kr/world/2026/12/07/2026120722363939932",
-     "t": "2026-12-07T22:52:00+09:00",
-     "by": "mt.co.kr"
+     "title": "실리콘밸리 동쪽 ‘로봇 거리’ 북적… AI 기술에 제조·시험 역량 더했...",
+     "link": "https://www.chosun.com/economy/tech_it/2026/12/08/45WOCBOTXNDKZHBN77QOPZG2PA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-08T00:35:00+09:00",
+     "by": "chosun.com"
     }
    ]
   },
@@ -178,42 +214,6 @@
      "link": "https://it.donga.com/110087/",
      "t": "2026-12-07T16:10:00+09:00",
      "by": "it.donga.com"
-    }
-   ]
-  },
-  {
-   "name": "로봇",
-   "count": 18,
-   "items": [
-    {
-     "title": "대동, 자율주행 로봇·드론 기술 과수농업으로 확장",
-     "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76028",
-     "t": "2026-12-08T00:52:00+09:00",
-     "by": "amnews.co.kr"
-    },
-    {
-     "title": "중국, 휴머노이드 수출 금지...K-로봇 활로 넓어지나",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123660",
-     "t": "2026-12-08T00:50:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "실리콘밸리 동쪽 ‘로봇 거리’ 북적… AI 기술에 제조·시험 역량 더했...",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/08/45WOCBOTXNDKZHBN77QOPZG2PA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-08T00:35:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "아파트 고령 입주자 위해 로봇-앱 활용 ‘일상 더 편하게’",
-     "link": "https://www.donga.com/news/Economy/article/all/20261207/135157543/2",
-     "t": "2026-12-08T00:31:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "머스크 \"AI·로봇 기업 가치, 美 경제 규모 넘어설 것\"",
-     "link": "https://www.newsis.com/view/NISX20261207_0003898960",
-     "t": "2026-12-08T00:00:00+09:00",
-     "by": "newsis.com"
     }
    ]
   }

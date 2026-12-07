@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T05:08:35.499192+09:00",
+ "updated": "2026-12-08T06:10:45.505784+09:00",
  "hot": [
   {
    "name": "싼타페",
-   "count": 23,
-   "prev": 8,
+   "count": 22,
+   "prev": 9,
    "rise": -33,
    "moto": false,
    "why": [
@@ -22,17 +22,9 @@
    ]
   },
   {
-   "name": "아반떼",
+   "name": "모델 Y",
    "count": 7,
-   "prev": 2,
-   "rise": -36,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "쏘렌토",
-   "count": 7,
-   "prev": 5,
+   "prev": 9,
    "rise": -36,
    "moto": false,
    "why": [
@@ -40,9 +32,17 @@
    ]
   },
   {
-   "name": "모델 Y",
-   "count": 7,
-   "prev": 9,
+   "name": "아반떼",
+   "count": 6,
+   "prev": 3,
+   "rise": -36,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "쏘렌토",
+   "count": 6,
+   "prev": 6,
    "rise": -36,
    "moto": false,
    "why": [

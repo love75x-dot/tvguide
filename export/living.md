@@ -1,12 +1,12 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-07 12:08 (한국 시간)
+갱신: 2026-12-07 12:20 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 372건) · 많이 다룬 방향: 절약, 주의
+- **김장** (계절 살림, 기사 374건) · 많이 다룬 방향: 절약, 주의
 - **난방** (계절 살림, 기사 33건) · 많이 다룬 방향: 절약, 주의
 - **동파** (계절 살림, 기사 27건) · 많이 다룬 방향: 주의
 - **관리비** (생활비·절약, 기사 11건)
-- **가습기** (계절 살림, 기사 7건)
-- **인테리어** (인테리어·가구, 기사 5건)
+- **가습기** (계절 살림, 기사 8건)
+- **인테리어** (인테리어·가구, 기사 4건)
 - **곰팡이** (청소·세탁, 기사 3건)
 - **원룸** (인테리어·가구, 기사 3건) · 많이 다룬 방향: 절약
 - **이사** (정리·수납, 기사 3건)
@@ -37,6 +37,9 @@
 - 할인행사: 쓱데이(~2027-02-19), 블프, 십일절, 코세페, 넾다세일
 
 ## 최근 리빙 소식
+- 극동대-에어로케이항공, ‘사랑의 김장 나눔 봉사’ 성료 (dhnews.co.kr) https://dhnews.co.kr/news/view/1065582641077067
+- 화순 곳곳에 퍼진 온정…취약계층 950가구에 김장 나눔 (viva100.com) https://www.viva100.com/article/20261207500525
+- 쿠쿠, 난방철 가습기 2종·'온열 흙 토퍼 매트' 제안 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=787786
 - 평택시, 북한이탈주민과 사랑의 김장 나눔 행사 개최 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5092092
 - 영남에너지서비스, '사랑의 김장 나눔' 봉사활동 (gasnews.com) https://www.gasnews.com/news/articleView.html?idxno=128067
 - 밀양시 산내면 새마을회, 사랑의 김장 나눔으로 이웃사랑 실천 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=590420
@@ -54,9 +57,6 @@
 - 대전 대덕구 비래동 방위협의회, 취약계층 10가구에 김장 김치 기탁 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=732657
 - 한경새마을부녀회, 1000포기 사랑의 김장 나눔 '눈길' (jejusori.net) https://www.jejusori.net/news/articleView.html?idxno=509030
 - 태안군사회복지協, 취약계층 150가구에 사랑의 김장 전달 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1197790
-- 대구광역시, 북구 태전2동 지사협, 취약가구 주거환경 개선 'HAPPY HOUSE 사... (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=771839
-- “ 전기 5% 넘게 아끼면 연 8%”…iM뱅크, 에너지 적금 한정 판매 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10961184?ref=naver
-- 국민 70% 이상 "에너지 시설 갈등 심각…주민 합의 전제돼야" (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261207.99099001991
 
 ## 최근 방송 레시피 기사
 - '냉부해' 100회 특집, 안세영 식단 관리 비법 공개 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16295265

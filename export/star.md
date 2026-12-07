@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-07 12:08 (한국 시간)
+갱신: 2026-12-07 12:20 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '1420만 유튜버' 햄지, ♥12년 연인과 결혼…임신 이어 겹경사 [전문] (기사 11건) https://news.nate.com/view/20261206n15887
 - 리센느 원이, 무대 실수 논란 인정하며 눈물…잠 포기하고 연습 도와준... (기사 4건) https://news.nate.com/view/20261206n15728
@@ -18,16 +18,18 @@
 - [속보] 전도연, LA 비평가협회 주연상 수상…뉴욕 이어 美 3대 비평가상 2... (기사 2건) https://news.nate.com/view/20261207n01778
 - '제자 성폭행' 남경주, 무죄 주장 독 됐나…현직 변호사 "상간녀로 몰아가,... (기사 1건) https://news.nate.com/view/20261207n02091
 - 아일릿 원희 "서울 구경 왔다 고터에서 길거리 캐스팅…노력 많이 했다" ... (기사 1건) https://news.nate.com/view/20261207n01595
+- 고수, 겨울 로맨스가 제철…여전한 설렘 '나인 투 식스' [RE스타] (기사 1건) https://news.nate.com/view/20261207n01884
 - '음주운전' 고경표 지우려 나로호까지 등장…감쪽같은 편집 눈길 (기사 1건) https://news.nate.com/view/20261207n03389
 - 닭똥집 먹는 송혜교 실존…민낯공개에 '꼬순내 나는 일상' 예고 (기사 1건) https://news.nate.com/view/20261207n00460
-- [단독]조진웅 불참…'시그널2' 코멘터리 녹음 완료 (기사 1건) https://news.nate.com/view/20261207n02810
 
 ## 최근 연예 기사
+- '솔로라서2' 조윤희, 전 시어머니 응원에 "너무 감사해" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TUDVIbGlGWmtlN01PV0FTdGNaRGdlRi1qUEdYYmVWS2FZUjJuMTZaT1F6enVFSGdiMWlad29IaHJGS2dnOEo2SWpkNzFHQnh5eGhWSU5lQVVWdHBKOEFQONIBeEFVX3lxTFBVRmppX19vU196T3d1TFVTRXp4UWRyRHE5WWRwTEhWNlpuNUs4U1VCRDc1UVRuY1FjWVZpVHZEMGhKeTlfWnowRXpDSG1vQ2ZkOVBnc0JuSGgyQXdZMFpTdjh0UElpT0E5YVctcWxLaW1DYms4dTN0cA?oc=5
 - 모픽AI·비에이블컴퍼니, 연세대와 AI 숏폼 드라마 제작 교육 협력 (로이슈) https://news.google.com/rss/articles/CBMiekFVX3lxTE1LMkdNeGIzZl9QSlhnNGZXMHJlU2t2N1A3QlBBeUF4d1F2V1BKbF91Um1zZXBVRjFSNGxMbE5hNUdlVE9URzV6Wko1U2pVaEh3M0doclJXQU1ydjdRaURId0MzbmJock9VNGxDeTBYaEk1Rk1OVTkwdjNB?oc=5
 - 김남길·이주빈, ENA ‘사짜변호사’로 아찔한 공조 (데일리스포츠한국) https://news.google.com/rss/articles/CBMie0FVX3lxTE9SZGhKc1hfR1VkYUdOYTJRZ0Z1MFZYc1B4LWdIbE05Tkp1VVVHZTlyTTdrME5hbDlNcUZ3VkFxd3hQaHNGT0VnckN2VllKeGNBYk85MllsdkJJcnFqZ1RZcHpGVDJUZkVwNFJPUVpjaUxzRldhaEkwQkpDRdIBf0FVX3lxTFBTSGZoNzBpZHp4ZmswaEFlTDRTbGhmbGp5SEF3TnVoa243YkpteEp3X09YWlpHMU9veE9qdVhuSVR3QTZleklvTW0wbFg1Vk5UVGhvQS1WQWNDZHlldnJlQWhYajN3M0ZWNjdMb3I5N2s5M090OGhON2FqVEZFQ3M?oc=5
 - 박은빈·김재원, MBC '궁에는 개꽃이 산다' 주연 호흡 (데일리스포츠한국) https://news.google.com/rss/articles/CBMie0FVX3lxTE4zaFFFYTZQV1VBX284TVRucVV6OWp0ZTdCLUJod1A4czBsSmg3RFVmUGMwRWdpR1BoSmQyMnJXb0UzWWFKS0s3MGFqYU1BNmtZQnFOaE9nTEp0R1FxWURjYTk2b2VpckJMb1dwdW5rRC1zR3pGaHBfaFlHVdIBf0FVX3lxTE4wTmdEeDBTZEh4TDBHYThqQU83MkxkX25iZkh4czFrd21zZjhNMjF4TUJSMWIxR0pjcVdPazVoRkdNNmZScGpBUjVMTUN2Z3JLVG81ak5XSHl1N0d0RzZCcl9jeXc3WXVVTU1uaHFnLTVvc2RheEJUZWhmS1RtZFE?oc=5
 - 아산 외암민속마을 가장 인상 깊어…드라마 작가 20명 팸투어 설문서 13명 꼽아 (타파인) https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xNFNmSm1scEtHUHNSQ1hsVE5Ldzk4cy1paW8zZ0RNZm1TYmZiNzdBQlpqWTBTVUUyRlRkSjBNOGc0S3Z1akg5QlRkVF9IcVZGTmc0YUtWLXA?oc=5
 - 모픽AI·비에이블컴퍼니, 연세대 AI 영상 제작 수업서 숏폼 드라마 제작 지원 (테크월드) https://news.google.com/rss/articles/CBMiaEFVX3lxTE51N1M3WWZtVFVSSnZKbFhQbmxmSnhsOUNDeGwtMnhDdzc4TExvdGdBWGpOLTM3bDRjaTdhRFJwNXpPUWREVmN0YWZON3FuZUZMS2ZtQVdfUFJmaGJITkszOWZwbXJBVGdl?oc=5
+- '시그널2', 조진웅 리스크 딛고 컴백…오늘(7일) 첫 방송 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FbGRySFAxWnVjek5ISlF0UWZNRHlFcjkzclQ1ZnhxOVY2UVR2bjVITE80aDQ1Zzl4Ql9haVZZNkFDQ1NQMDFhbDA0MHdTU2tWYzRJSjFWamdwYWlx0gFXQVVfeXFMTkhZN2U3dm9mZjlUdDBKME4tR2lWNVB1Ti13NXFHUnFTallpUzV0LVNKZllpQkFaSUc2V0NNQ2h4T1Z5TVR1VkRuZjVfUWtRcFFVV3I2MlNB?oc=5
 - 박은빈X김재원 ‘궁에는 개꽃이 산다’ 주연…2027년 MBC 사극 출격 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yLUs4Q1VQekY4eF9TNFVWdmw4TzlFaTRIVmhYWXN6bkMyVm9VUmh2dFRJSEJDYTZzSENwalhOQzY1bmNxSXNwTXJLSklEYzMwYUFhVnlBcGNWcDQ?oc=5
 - ‘중식여신’ 박은영, 결혼 7개월 만에 임신 소식…내년 4월 출산 (알파경제) https://news.google.com/rss/articles/CBMibkFVX3lxTFBISGpsbVdHTDhNSXFVUFpiSUFyVUVZaGFrMmY1R3JVeEU5MkxqTmZGYmNLZUJkUU0wZXpMaU9CSEdyTUowUU1lbDdKazRmaUs3SGRGV19YV2RZbUVKZjhuaGU0eV9EcnNMZXQ1S0pB?oc=5
 - [강일홍의 오늘연예] BTS, 티켓 매출 1조 원 초읽기…공연계 역사 바꿨다 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tNG5UeWJUU24xTjUtRmx2cFUtbFZSS1dfTWxYQU5acG9PVjdCVTFKNTYwdlZzR0VRak1zWXYwS3hrbVVWeW5KV3dfUElIUHdLNXdqck9RdG5GYzVK0gFXQVVfeXFMT0VyUGpJMWFPcEpTUEFzUFZPQnd6T3Y0M0ExaTgwUXcwc0tZMC12ODRpUnJyNkhJQXlBVklIbElrVG1KMXMteEhJNU9VNFhNdEQzNGdCeG1Z?oc=5
@@ -39,7 +41,7 @@
 - ‘운명전쟁’ 잇는 예능 기대... 쿠팡플레이, 무속으로 한일전 겨룬다 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UV3U0ejhpRFN1SVo5QUNCRmRqcnlLRk1UQlRtRkQ0ei1SdEdHVW11ZmVqWnFSRzF3bUlzV0duS2FzRzdsdlRnM0x2S3hoX2N6SnpnVTlUdkFvdkU?oc=5
 - 밴드 라쿠나 신곡, '아네모이아'인 이유 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE9CMElWTXBGNTNlRzRtY2c4T1o2SHRYTHh3blIzYjVrR09lSnc3aG1aMzIwTzAyUU5FZE1HYlBhbllGXzdWYjEyajZWd0xHUXFTcC10U0VyYThqZjQ5NFJMOUtaa0ttOUZOOE5xWTk2OGhBNFpO?oc=5
 - '1420만 유튜버' 햄지, 임신 이어 결혼 발표…12년 열애 끝 12일 웨딩마치 (graynews.co.kr) https://news.google.com/rss/articles/CBMiTEFVX3lxTE5WcnduUl8wTnl6d2tzZGw2WC1FT1pLTmRUYTg2bGFyZXFsNmdQYnhhc3l5Wnp0d3k5alJEd1I5TGhMT3gxSkZ3OGVucjU?oc=5
-- '성형외과 의사♥' 박은영, 임신 깜짝 발표…결혼 7개월 만 경사 (www.xportsnews.com) https://news.google.com/rss/articles/CBMiVEFVX3lxTE83ZzB5RHdZVE11NGd0bFhDMDlOY1BXUkRyNUVpQk9lTG5ZWjVYVG9xZXVLUFcxaVc0VEMwWE1CeUtmYmlJdTBRelZyZWdZVzRpTFNUMg?oc=5
+- '성형외과 의사♥' 박은영, 임신 깜짝 발표…결혼 7개월 만 경사 (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE83ZzB5RHdZVE11NGd0bFhDMDlOY1BXUkRyNUVpQk9lTG5ZWjVYVG9xZXVLUFcxaVc0VEMwWE1CeUtmYmlJdTBRelZyZWdZVzRpTFNUMg?oc=5
 - 결혼식 올린 지 7개월 만에… 박은영, 정말 경사스러운 소식 전했다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE41ZTYxYWtMSFlrbWtuNFVQY01Sam43VWtRZHNpV190b3A4RDBSUEY2UnI0dHZuVWlUanJXcnhwU3ZlcW9OWjlRanB3eFBJb21HX3lKZnVR?oc=5
 - JTBC 토일드라마 '신의 구슬' 주연 안보현, 에스콰이어 한복 화보 공개 (에스콰이어 코리아) https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lT085ZDIxejI2NURDbVo3LThSSGN0ZDR2aURqYnJ3U2hqazR3eDhfSHAtSEJSWmpGM3N3WUtuYTYxOE1jWnpEci0wOW1pSGVRTzlCemx2NkppQQ?oc=5
 - [포토] 파이기-에반스-헴스워스, 이건 사진으로 남겨야 해 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwNjJ0MDRidmVkVzE2MW1uYjRFa2VvdmhpbUhROGJNZXR4UE1oVkNfV3Q4di1NYTdaUTVBQW1SNEhOc3lnOWJFT2wxMkc3bnZIOGNxS2wtZHUzeUE?oc=5
@@ -51,5 +53,3 @@
 - MBC '놀면 뭐하니?' 12월 1주 주간 2054 시청률 예능 1위 (MBC) https://news.google.com/rss/articles/CBMiTEFVX3lxTE13Wk1YMGI0aUN4WEtjR0wyOW85OHEzd0tzY2RLV2YxdG45RjRSZExfSUp1T2lqXzhhdVZmaHVoSlNRc0hBdlE5dDVwMnU?oc=5
 - '둠스데이' 크리스 에반스 "출연 상당히 망설였다, 로다주 컴백에 결정" (조이뉴스24) https://news.google.com/rss/articles/CBMiSEFVX3lxTE5CbjhkMzlicmd0S0NSV0NVanRFQ1NoVTl0R00zeVlYSF9PemVlZXNMdFZTdXVUQzJFU2ZGdUtRdUg0aC11Nk0zTw?oc=5
 - 前시어머니까지 축하했다…클라라·조윤희, 이혼 후 예능 복귀 ‘솔로라서’[종합] (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MZmpsUHkwbmtrZ0NMUlJZaWlIbjZqb29HZWhFSE9sOHJnVkxJT0JVVmdBeE1DbUU2YWFZYTlWUjZJVFZyZThGc1pBa1ZjMHhsM0VScXlBZDJFMWF6cDNhMWNPeFpOQkJu?oc=5
-- [포토] 크리스 헴스워스, 오리지널 포즈 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjTmEyeHFrNGhObEdrYUQ3MXBXSnZNdmtwSkpzeUVFdC1PUVJIVm1NOE5yeHkwSHFDZDZZU2V6UC0weGc3cVVWQWxoci1sdERRN0Vha1NST3VNbzA?oc=5
-- [포토] 에반스-헴스워스, 익숙한 그 포즈 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE83eE1tVFVIRVZDWWNyNEFkZ1FsbmdQQVRzZk9xWnRneFQza3Q5N3NTQlZ4UUdyMkxQOUVzV3k5VWp2RVNwNzh1RkNjWGpyNzJsN3BJYUdRZGpqc0k?oc=5

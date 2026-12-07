@@ -1,12 +1,12 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-07 12:08 (한국 시간)
+갱신: 2026-12-07 12:20 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 43건) · 많이 다룬 방향: 효능, 부작용, 에 좋은, 먹는 법
+- **혈당** (질환·증상, 기사 44건) · 많이 다룬 방향: 효능, 부작용, 에 좋은, 먹는 법
 - **독감** (질환·증상, 기사 30건) · 많이 다룬 방향: 부작용, 에 좋은
-- **혈압** (질환·증상, 기사 25건) · 많이 다룬 방향: 부작용, 먹는 법
+- **혈압** (질환·증상, 기사 26건) · 많이 다룬 방향: 부작용, 먹는 법
 - **고혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 에 좋은
 - **단백질** (영양제, 기사 9건) · 많이 다룬 방향: 부작용
-- **콜레스테롤** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
+- **콜레스테롤** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용
 - **염증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 - **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 에 좋은
 - **커피** (식품·제철, 기사 7건) · 많이 다룬 방향: 먹는 법, 효능
@@ -18,6 +18,8 @@
 - **감기** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 혈당·혈압·콜레스테롤 관리 한 번에…정관장, '레드써클' 론칭 (etnews.com) https://www.etnews.com/20261207000222
+- 엠투웬티, 근감소증 치료기기 건보 적용 추진 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=305375
 - "정신과적 부작용 더는 없어... GLP-1제제, 비만치료 한계 뛰어넘었다" (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81413
 - 괴산군 한의약 건강사업, 전국 우수사례로…'생애주기별 관리' 성과 (bzeronews.com) https://www.bzeronews.com/news/articleView.html?idxno=826410
 - “맵지만 않으면 괜찮다?”…위 건강 위해 줄일 음식 3가지 (kormedi.com) https://kormedi.com/?p=2918559
@@ -46,5 +48,3 @@
 - 무릎 관절염에 효과 '제로'…천연소염제라던 '이것'의 배신[매일비타민... (imaeil.com) https://www.imaeil.com/page/view/2026120409574632444
 - [분당제생병원과 건강상식] 비만과 소화기질환 (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=922683
 - [ 건강 정보] 겨울철 에 찾아오는 불청객 '주사 피부염' (doctorstimes.com) http://www.doctorstimes.com/news/articleView.html?idxno=241442
-- 그레이코트 리서치, 고양이 3006마리 신장 연구 AI에 접목…혈액검사 기... (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=141608
-- 다림바이오텍, 비타민·칼슘 담은 '디카디카 칼디케이' 출시 (sisunnews.co.kr) http://www.sisunnews.co.kr/news/articleView.html?idxno=251132

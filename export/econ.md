@@ -1,36 +1,37 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-07 11:08 (한국 시간)
+갱신: 2026-12-07 12:08 (한국 시간)
 ## 지금 이슈
-1. **경기남부광역철도** (언론사 19곳)
+1. **경기남부광역철도** (언론사 18곳)
+   - 포천 GTX-G, 국가 철도 망 문 두드렸다… 경기 북부 교통혁명 물꼬 트나 https://www.gukjenews.com/news/articleView.html?idxno=3774228
+   - 수원시, GTX-C·KTX에 경기남부광역철도 까지…사통발달 '철도망' 눈앞 https://www.mt.co.kr/policy/2026/12/07/2026120711235773824
    - 향남 더좋은 도시 시민 모임, 철도 망 공청회 결과에 동서균형개발 촉구 https://www.m-i.kr/news/articleView.html?idxno=2027760
-   - 수원 철도망 대전환… 경기남부광역철도 반영 https://www.sentv.co.kr/article/view/sentv202612070101
-   - [의회 브리핑]김용찬 경기도의원, 경기남부광역철도 국가철도망 반영 환... https://www.nspna.com/news/?mode=view&newsid=839341
-2. **코스피** (언론사 38곳)
-   - “개미들 고점 매수 물량 쌓였다”…신영證 “코스피 반등해도 6000선 부... https://www.ddaily.co.kr/page/view/2026120710322937858
-   - 코스피 운명 가를 10일…'슈퍼 목요일' 폭풍전야 https://www.newsis.com/view/NISX20261207_0003898323
-   - 코스피 , 5180선 약세...AI주 불안 재확산 https://www.kfenews.co.kr/news/articleView.html?idxno=669487
+2. **금리** (언론사 25곳)
+   - iM뱅크, 전기 사용량 줄이면 최고 연 8% 금리 ‘e에너지 적금’ 출시 https://tk.newdaily.co.kr/site/data/html/2026/12/07/2026120750175.html
+   - 트럼프, 연준에 대폭 금리 인하 압박...FOMC 앞두고 통화정책 충돌 https://www.thepublic.kr/news/articleView.html?idxno=330173
+   - 은행권 예금 금리 잇단 인상…연 4%대 상품 속속 https://www.econovill.com/news/articleView.html?idxno=759813
 3. **철도** (언론사 23곳)
-   - 신용한 지사 " 철도 ‧농어촌기본소득 선정, 균형발전 전환점" https://www.goodmorningcc.com/news/articleView.html?idxno=457238
-   - 향남 더좋은 도시 시민 모임, 철도 망 공청회 결과에 동서균형개발 촉구 https://www.m-i.kr/news/articleView.html?idxno=2027760
-   - 강서구, GTX-E·F 등 철도 3개 노선 국가 철도 망 계획안 반영… 광역 교통... https://www.job-post.co.kr/news/articleView.html?idxno=243334
-4. **반도체** (언론사 23곳)
-   - 2027년 경제성장률 3.9%라는데…반도체 빼면 1.6%, 청년 고용도 ‘먹구름... https://www.segye.com/newsView/20261207503726?OutUrl=naver
-   - 반도체 꺾이면 K경제 성장세도 급락…낸드 하락·D램 둔화 경고등 https://www.ziksir.com/news/articleView.html?idxno=155976
-   - [증시 오늘(7일) 주요 특징주] 반도체 흔들리자 자금은 '보안·양자암호... https://www.thefairnews.co.kr/news/articleView.html?idxno=96761
-5. **반영** (언론사 20곳)
-   - 연천 경원선 전철화 철도망 초안 포함, 최종 반영 관건 https://www.sentv.co.kr/article/view/sentv202612070046
-   - 초지역서 환승 없이 인천공항…안산시 광역철도 4개 노선 국가계획 반영 https://www.mt.co.kr/policy/2026/12/07/2026120710470010769
-   - 강서구, GTX-E·F 등 철도 3개 노선 국가 철도 망 계획안 반영… 광역 교통... https://www.job-post.co.kr/news/articleView.html?idxno=243334
-6. **금리** (언론사 20곳)
-   - 중기대출 변동 금리 비중 76.7%···이자 부담 커지나 https://www.smartbizn.com/news/articleView.html?idxno=161684
-   - 월가 전문가 "연준, 역사적 생산성 향상 간과…12월 금리 인상은 실수" https://news.einfomax.co.kr/news/articleView.html?idxno=4448299
-   - 연말 '대출 셧다운' 피했지만…빡빡한 주담대 문턱에 고 금리 까지 '이중... https://www.newsis.com/view/NISX20261207_0003898300
-7. **생애최초** (언론사 13곳)
-   - 전월세 부담에 집 샀다… 서울 생애최초 매수 역대 최고(종합) https://www.newscj.com/news/articleView.html?idxno=3455203
-   - 대통령은 집 팔고, 무주택자는 집 사고…서울 매수 ‘생애최초’ 비중 ... https://www.mk.co.kr/article/12227540
-   - 서울주택 생애최초 매수자 48% 역대최대…노원구 65% http://www.seouleconews.com/news/articleView.html?idxno=95477
+   - 포천-인천GTX-G, 국가 철도 망 ‘추가검토’ 반영…교통소외 해소 기대 https://www.newsis.com/view/NISX20261207_0003898522
+   - 서해안 철도 부안역 '청신호', 제5차 국가철도망 구축계획에 반영돼 https://www.ibuan.com/news/articleView.html?idxno=56891
+   - 포천시, GTX-G 노선 '제5차 국가 철도 망' 추가검토사업 반영… 광역 교통망... https://www.eroun.net/news/articleView.html?idxno=97830
+4. **반영** (언론사 22곳)
+   - 경북도, 민선 9기 공약에 대전환 정책과제 51건 반영...핵심과제 구체화 https://www.eroun.net/news/articleView.html?idxno=97793
+   - 포천-인천GTX-G, 국가 철도 망 ‘추가검토’ 반영…교통소외 해소 기대 https://www.newsis.com/view/NISX20261207_0003898522
+   - 포천시, GTX-G 노선 '제5차 국가 철도 망' 추가검토사업 반영… 광역 교통망... https://www.eroun.net/news/articleView.html?idxno=97830
+5. **반도체** (언론사 20곳)
+   - 한경연 “내년 한국경제 3.9% 성장 전망…반도체 제외 땐 1.6%” http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261207.99099002005
+   - 한경연 "내년 韓 경제 3.9% 성장"... 반도체 빼면 1.6% 그쳐 https://www.meconomynews.com/news/articleView.html?idxno=204560
+   - 한국경제연구원 "내년 韓경제 3.9% 성장…반도체 제외시 1.6%" https://biz.sbs.co.kr/article_hub/20000351180?division=NAVER
+6. **GTX** (언론사 20곳)
+   - 포천시, GTX-G 노선 '제5차 국가 철도 망' 추가검토사업 반영… 광역 교통망... https://www.eroun.net/news/articleView.html?idxno=97830
+   - 종로, GTX-E·고양신사선 3개 역 신설 위해 지속 협의 https://www.seoul.co.kr/news/publicnews/seoul_local/news_seoul/2026/12/07/20261207500104?wlog_tag3=naver
+   - 구자열 "9935억·GTX-D·한지 겹경사"…여주~원주 전철은 숙제 https://www.newsis.com/view/NISX20261207_0003898479
+7. **코스피** (언론사 19곳)
+   - [오전시황] 코스피 ·코스닥 강보합…AI 암호 불안에 보안주 상한가 https://www.junggi.co.kr/news/articleView.html?idxno=38794
+   - '코스피 급락'에 3분기 순이익 급감한 저축은행...향후 대책은 https://www.asiaa.co.kr/news/articleView.html?idxno=274766
+   - 코스피 7월 폭락 맞힌 남자 “내년 이 신호 뜨면 탈출해라” https://www.joongang.co.kr/article/25485243
 
 ## 신청 마감 임박
+- "스펙 대신 현장 경험"… 현대해상·SK, 청년 사회혁신 인재 60명 키운다 (마감 2026-12-13) https://www.koreaittimes.com/news/articleView.html?idxno=159815
 - 2027년 옥천군 공공도서관 기간제 근로자 공개 채용 외 (마감 2026-12-21) https://www.dynews.co.kr/news/articleView.html?idxno=877069
 - 청년문화예술패스 12월 31일까지 사용…영화·도서 결제도 가능 (마감 2026-12-31) https://www.jemin.com/news/articleView.html?idxno=850137
 - 정부, 사이버보안 특화 AI 개발에 450억원 투입…고품질 보안 데이터 확... (마감 2026-12-31) https://www.dailysecu.com/news/articleView.html?idxno=209983
@@ -38,33 +39,33 @@
 - OK금융그룹, 제18기 OK배정장학생 모집…내년 1월 11일까지 접수 (마감 2027-01-11) http://www.econonews.co.kr/news/articleView.html?idxno=448275
 
 ## 최근 24시간 소식
-- 정혜영 하남시의원, 원도심 정비·자족도시 전환 방안 모색 (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1108941
-- [Biz&Law] CJ대한통운 美법인, '임금 체불' 집단소송 휘말려 (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=732898
-- 광동제약 박수현 팀장, 과학언론상 ‘커뮤니케이터’ 부문 수상 (whosaeng.com) http://www.whosaeng.com/175960
-- 산단공, 2027년 산단 특화 스마트공장 구축지원사업 참여기업 모집 (dailian.co.kr) https://www.dailian.co.kr/news/view/1723962/?sc=Naver
-- YBM넷, 수출 바우처 외국어 교육에 YBM인강 추가...전화·화상과 병행 가... (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=2026120710354297709aeda69934_7
-- 중기대출 변동 금리 비중 76.7%···이자 부담 커지나 (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=161684
-- 11월 서울 아파트 상승거래 비중 절반 아래로...5개월 연속 감소 (mk.co.kr) https://www.mk.co.kr/article/12227574
-- '빚투' 점유율 밀린 한투·미래·KB…이자율 낮춰 고객 방어 (ebn.co.kr) https://www.ebn.co.kr/news/articleView.html?idxno=1734080
-- "韓 경제 내년 3.9% 성장할 것…비반도체 부문은 오히려 둔화" [한경연] (newsroad.co.kr) http://www.newsroad.co.kr/news/articleView.html?idxno=69023
-- 소방관 화재진화수당 26년 만에 4만원 인상 “월 20만원 현실화하라” (vop.co.kr) https://vop.co.kr/A00001697922.html
-- 美 국방, 日 방위비 증액 압박…한국의 GDP 3.5% 목표 거론 (ajunews.com) https://www.ajunews.com/view/20261207105813985
-- 삼성자산운용, 퇴직연금 안전자산 ETF 5종 제시…주식·채권·환율별 위... (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065573617698280
-- 삼성SDS 주가 장중 14%대 올라, '암호체계 교체' 기대감에 LGCNS도 8%대 강... (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=453834
-- 자산운용사 3분기 순이익 94% 감소…10곳 중 6곳 적자 (sedaily.com) https://www.sedaily.com/article/20123534?ref=naver
-- 현대건설, 1조 규모 마천 5정비사업 따냈다 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=891073
-- 롯데케미칼, 우량 등급서 강등…경영 정상화 멀어지는 ‘재무 부담’ [... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261207029529625
-- "MAR로 트레이딩 배웠다"…작별 앞둔 베테랑 외환딜러의 고백 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4448301
-- 원주시, 내년 국비 9935억 원 확보…역대 최대 규모 (tf.co.kr) https://news.tf.co.kr/read/national/2397609.htm
-- 남원시, 공공기관 2차 이전 유치 총력…정읍시, 다산목민대상 본상 [전... (sisaon.co.kr) https://www.sisaon.co.kr/news/articleView.html?idxno=206720
-- 연천 경원선 전철화 철도망 초안 포함, 최종 반영 관건 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612070046
-- 장동혁 "장관, 대통령 탈옥 도움이 아냐"…2차 개각 전면 철회 촉구 (metroseoul.co.kr) http://www.metroseoul.co.kr/article/20261207500139
-- 세종·프레인글로벌, 기업 위기관리 통합 대응체계 구축 협력 (segye.com) https://www.segye.com/newsView/20261207506821?OutUrl=naver
-- "국비 최대+GTX-D+유네스코 등재"…원주시 새해 앞두고 겹경사 (news1.kr) https://www.news1.kr/local/kangwon/6378150
-- LH, 자립준비청년·가정 밖 청소년 대상 입주 지원금 지원 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=759829
-- 차바이오텍, 바이오 스타트업 13곳 모집…2억7천 지원 (1conomynews.co.kr) https://www.1conomynews.co.kr/news/articleView.html?idxno=51877
-- YBM넷, 수출 바우처 교육 서비스 확대...전화·화상 외국어에 온라인 강의... (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=202612071034168159aeda69934_30
-- 월가 전문가 "연준, 역사적 생산성 향상 간과…12월 금리 인상은 실수" (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4448299
-- OECD, 올해 한국 경제 성장률 3.8%..상하방 리스크 대체로 균형적 (kdpress.co.kr) https://www.kdpress.co.kr/news/articleView.html?idxno=210231
-- 8.4%→19.5%…삼성 갤럭시, 日 안드로이드 판매량 1위 (wolyo.co.kr) https://www.wolyo.co.kr/news/articleView.html?idxno=321672
-- [외환] 9시 이전 마(MAR) '-0.05원' 거래…픽싱 스퀘어 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4448300
+- iM뱅크, 전기 사용량 줄이면 최고 연 8% 금리 ‘e에너지 적금’ 출시 (tk.newdaily.co.kr) https://tk.newdaily.co.kr/site/data/html/2026/12/07/2026120750175.html
+- AI 금융비서 시대, 마이데이터 손봐야…위임·데이터 결합 기준 논의 (etnews.com) https://www.etnews.com/20261207000218
+- 구자열 원주시장 “대한민국 중심도시 대도약 시작” (kukinews.com) https://www.kukinews.com/article/view/kuk202612070093
+- [ 이슈 ] LG에너지솔루션, 9일 만에 또 해킹…전 세계 배터리 생산시설 멈... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210018
+- 예능 프로그램 브랜드평판 2026년 12월 빅데이터…1위 1박2일·2위 놀면 ... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634020
+- 예능방송인 브랜드평판 2026년 12월 빅데이터…1위 유재석·2위 문세윤·... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634021
+- 서울 아파트 상승거래 5개월째 감소 … 강남 3구는 하락거래 우세 (queen.co.kr) http://www.queen.co.kr/news/articleView.html?idxno=467493
+- [오전시황] 코스피 ·코스닥 강보합…AI 암호 불안에 보안주 상한가 (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=38794
+- 먹는 GLP-1 시장 확장…노보노디스크·릴리 상용화 공세 (dailypharm.com) https://www.dailypharm.com/user/news/345436?REFERER=NP
+- 신용한 충북지사 "KTX 오송역 기능 훼손하면 강력 저항" (yna.co.kr) https://www.yna.co.kr/view/AKR20261207083300064?input=1195m
+- 항공사 상장 기업 브랜드평판 2026년 12월 빅데이터…1위 대한항공·2위 ... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634016
+- 교육서비스 상장 기업 브랜드평판 2026년 12월 빅데이터…1위 메가스터디... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634018
+- 트럼프, 연준에 대폭 금리 인하 압박...FOMC 앞두고 통화정책 충돌 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=330173
+- "연 4% 예금 어디 있나"…은행권, 기준금리 인상에 예금금리도 '들썩' (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=330156
+- 삼성자산운용, 퇴직연금 안전자산 30%…노후자금 관리 선택지 넓혀 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=141627
+- 美 나스닥, 하루 23시간 거래 시대 열린다…국내 증시 영향은? (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=330184
+- "정규직 월급쟁이도 못 버텼다"… 세금 ·이자 떼고 나니 남은 돈이? (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=330140
+- 경북도, 민선 9기 공약에 대전환 정책과제 51건 반영...핵심과제 구체화 (eroun.net) https://www.eroun.net/news/articleView.html?idxno=97793
+- 비트코인 유통량 58% 손실권...보유 지갑 절반 가까이 평가손실 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=330170
+- 포천-인천GTX-G, 국가 철도 망 ‘추가검토’ 반영…교통소외 해소 기대 (newsis.com) https://www.newsis.com/view/NISX20261207_0003898522
+- 국힘 “공직 이용해 사익 추구” 강금실도 정조준 (munhwa.com) https://www.munhwa.com/article/11636812?ref=naver
+- 현대해상·SK, 사회문제 해결형 청년 인재 육성..‘트레일마크 프론티어... (kpenews.com) https://kpenews.com/View.aspx?No=4346509
+- 중·저소득층 은퇴저축, 연 1000불까지 지원 (koreadaily.com) https://www.koreadaily.com/article/20261206190206835
+- 주택·인프라 인허가 절차 간소화 (koreadaily.com) https://www.koreadaily.com/article/20261206190124334
+- [밸류업 3년 결산] KB금융, 4대 지주 중 자사주 소각률 '1위' (press9.kr) http://www.press9.kr/news/articleView.html?idxno=87800
+- 삼전닉스 등돌린 상위 1%, 삼성전기·대한전선 담았다 [주식 초고수는 ... (sedaily.com) https://www.sedaily.com/article/20123554?ref=naver
+- 놓치기 쉬운 프리랜서·노무제공자 혜택, 정부24로 한눈에 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6617908?utm_source=naver&utm_medium=article&utm_campaign=20261207120037
+- 프리랜서·배달기사라면 챙기세요…고용보험료·출산급여 지원 (yna.co.kr) https://www.yna.co.kr/view/AKR20261207033500530?input=1195m
+- 신성장 분야 300곳에 '성장 디렉터' 배치…최대 5년 집중 지원 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2027596
+- 신성장 분야 혁신기업 300개 사 키운다…최대 5년 범부처 지원 (news1.kr) https://www.news1.kr/industry/sb-founded/6377792

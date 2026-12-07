@@ -1,9 +1,9 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-08 01:08 (한국 시간)
+갱신: 2026-12-08 02:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
-- '시그널2' 조진웅 살고 김혜수x이제훈 절벽에서 '추락'…첫방부터 충... (기사 6건) https://news.nate.com/view/20261207n34935
-- 조윤희, 여배우 드레스룸 맞아? 이동건과 이혼 6년 차에 공개한 집 '충... (기사 7건) https://news.nate.com/view/20261207n33937
-- 암 환자 아내에 '커피 관장' 요구 "대장 씻어내자고"…남편의 충격 ... (기사 1건) https://news.nate.com/view/20261207n34385
+- '시그널2' 조진웅 살고 김혜수x이제훈 절벽에서 '추락'…첫방부터 충... (기사 8건) https://news.nate.com/view/20261207n34935
+- 조윤희, 여배우 드레스룸 맞아? 이동건과 이혼 6년 차에 공개한 집 '충... (기사 8건) https://news.nate.com/view/20261207n33937
+- 암 환자 아내에 '커피 관장' 요구 "대장 씻어내자고"…남편의 충격 ... (기사 2건) https://news.nate.com/view/20261207n34385
 - 백지연, '리트 만점' 이진우 의심한 이유…"본인이 했던 말을 본인이 ... (기사 2건) https://news.nate.com/view/20261207n30147
 - [속보] 전도연 또 해냈다…한국 최초 美 골든글로브 여우주연상 노미네... (기사 1건) https://news.nate.com/view/20261207n34754
 - 지드래곤 제니도 조째즈 술집 단골이었다 "정말 불편했다" 뜻밖의 고백 (짠... (기사 1건) https://news.nate.com/view/20261207n32611
@@ -15,14 +15,17 @@
 - [단독] '볼캡 푹' 김태희, 10살 큰딸 손잡고 ♥비 콘서트 직관 떼창…"끼 ... (기사 2건) https://news.nate.com/view/20261207n29817
 - 서장훈, 28억에 산 양재역 빌딩 450억에 내놨다…'26년 만에 16배' (기사 1건) https://news.nate.com/view/20261207n30030
 - 김유정 '완벽한 드레스 핏'[★포토] (기사 2건) https://news.nate.com/view/20261207n00741
-- 이하늘, ♥여자친구 공개 응원…"이쁘진 않아, 착하고 좋은 사람" [MHN:... (기사 1건) https://news.nate.com/view/20261207n29944
 - 안재현, 60㎏→77㎏ 증량하더니…듬직해진 분위기 [IS하이컷] (기사 1건) https://news.nate.com/view/20261207n21368
 - 김지민 시험관 끝 어렵게 임신했는데…전자 담배 못 끊은 김준호, 예비 아... (기사 1건) https://news.nate.com/view/20261207n22749
 - 리센느 원이, 무대 실수 논란 인정하며 눈물 "더 노력하겠다" (기사 2건) https://news.nate.com/view/20261207n02097
 - "주식에 전재산 넣어, 답 없다"…2세대 톱아이돌 출신, 경기 불황 속 나락 ... (기사 1건) https://news.nate.com/view/20261207n26021
 - '재일교포♥' 박중훈, 삼남매 자식농사 대박…"첫째 화가, 둘째 디자이너, ... (기사 1건) https://news.nate.com/view/20261207n33691
+- 현빈♥손예진, 日서 또 포착…100엔숍 앞에서 마스크도 없이 '소탈' [SC이... (기사 1건) https://news.nate.com/view/20261207n06407
 
 ## 최근 연예 기사
+- 韓연예인 사진 들고 와 "이 가방 살래요" 우르르...日도쿄에 뜬 '더현대' (머니투데이) https://news.google.com/rss/articles/CBMiakFVX3lxTE5qX3ExdEt4Vll4Qzktblp4bWQtZklSTkdlSUVJOEJzSFNzbUl4VkJyOTZTQnNzN0NGRTktZGlhYnd4NXZBSzNNcl9rTjZVb05YZnFVVHNhcWZFbnhBWWo5a0xHRW9vcmZFbFHSAW9BVV95cUxOQUNpNkZfdWlVU21jX0otZURvWkNYNGotelpSWl9aZUR6ZFZHdTNIeUFWaTZ3b0hGaEFXVkkzX3JST3dLbDh3blQxd0FnLWpCa0ZFaDNJazllRnN1RzRBazRSUTNtUzlvbk9pZ1A1Tms?oc=5
+- ‘시그널2’ 조진웅 홍보…국내 제외·日 배급사 포함 : 연예 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SY29sTnpyT25ybmxad0xibHpsTjZka3hsbHM3UVNESi1DaUpTaDdVeFg3NWxiQlRERVZSSy1QN0xsRnZFQlZqS01LYw?oc=5
+- 극장가의 겨울 속 여름: 요시하루 츠게의 만화 두 편, 쇼 미야케가 영화화 (Sortir à Paris) https://news.google.com/rss/articles/CBMinAJBVV95cUxNeDM5UFRteEtHdzdaQ1pUeUZkdlVTTFd1VFF6TEJWaGdCWjVMOHlSY0tVZEx3UG1vTlh1MExkUWtJazhjYU5kY1JkTzJodklNbGhXLUNIZTROSE9DMDZ0bExxX3RmSFY2OGJBdTFpaGJmdEtxc2lnYW5rMlBSWW96UG1fWmdsLW1WRE11ZmFHUmJDWXE4d2RncjhpZ0lzdlVsdGZ4ZkdiMjFzSzhXT1FKNDNyNUVNZXJ4SWV4YkZZa3d0bzJSLW9PRmRkRUNUUkxrbVhGUEFGbFhtRDMzVDFHd0o5bC1BclRKMXpzTDZkNHlGdzFlaGNUajM0YnpBTlBJX1FOZU43M3ZEMks5Z1dxVk0xVGJWeUtnWndWQw?oc=5
 - 신의구슬 2회 시청률 상승세, 4.5%까지 오른 고려 사극에 FT아일랜드 이홍기까지 합류했다 (Naver Blog) https://news.google.com/rss/articles/CBMikAFBVV95cUxNMExacTZ2NGNDb0NoblBOTEo2UWhJVVhhdk0tQjZNZ29NLVpEa01MOVo3SzZLb3NqNW1uNDc2Um1JSllCZzJmbk1Fc0Z1VVdVemhhTGdwc3o0dVFTdTlKRWxDVmlpZDUzU1VISkU4QzNmdm9GcUdwQnMtWkZZSG1SMDFWS3BwMjhTM0lKYkxhenY?oc=5
 - '신민아♥' 김우빈, 외박 제안 거절 "결혼해서 어려워" [김숙티비] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1qeXBudThleTY2c05jQTdmZjYtZDRVM3ZBNHo5aTduQlpIckJYQmR5dlkyc1dheDctVmJuZVR6dDRxTU9mZlU0NlIzRXhkbGNSSEo2a3c3clE2ZGlKbTREdEs4alR2dm5DSXYtb0lzODBhVkk?oc=5
 - '가능한 사랑' 골든글로브 4개 부문 노미네이트…전도연 여우주연상 지명 (열린뉴스통신) https://news.google.com/rss/articles/CBMiZkFVX3lxTE52eDAwSmxPWFhrSjdxWW12Q29hQnctQ3RYdzVuMDAyYXN5Vm45QTExQ19uUHJ2a0wybVBDTUtVcEF2UzRoU0ZITk5IWnhoSFVtbENfYWRKMW9tSzZkVkpBRm4yX2JEZw?oc=5
@@ -50,6 +53,3 @@
 - 드라마로 옮겨진 호그와트 마법학교…'해리포터' 성탄절에 첫선 (연합뉴스) https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kUjZLTk9XRXR4cTFtUFJubTNNNl9Vd2R3N1VtN0lvZEc3RG5QU2NSdUNiVy1VakZxSVc0aS1rSXVsVllJMk5ucW9oX0UxRG9QUU1iSGVibG5KY1HSAWBBVV95cUxONk9USTQ2dlV5clhTazJVUFdiRi1XSEFsdVhoMHVvY3d1bmxpX1JxMkFIMmVLNGcyUm93Uk5RZkFraW1PUUpxbllMckJEV09mME11SEJxOG5ndzNPX3oxVGU?oc=5
 - 조진웅, 김혜수·이제훈 잃을 위기에 오열…안재홍에 “나를 죽여주세요” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtOHVhTU1Ib09jUlBKUEtYMVBFTUZUcHpjUksyb2xNUU9LOXlkQVZxc3ZrelBpbmNRdlEwQ0dhWVBqS1d1MlE1M3FHY3Ytb1hyTWNROVVOcExwTE96U3AwWVZtWGpTUQ?oc=5
 - ‘두번째 시그널’ 조진웅·김혜수·이제훈, 재회 직후 차량 폭발 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE05d0FRSjJDcF8yLXQ2alo5aGZWOGx2Y1g5ay1ZbmNTd25aakdNQ0NGVTd5TEFvdm1wU0NMU0VHeU5CZDB0WUlFdTY4MHllS1lEMXUxdXZyYnhiZEJadWR0ZGZ1VUlOZw?oc=5
-- ‘두번째 시그널’ 조진웅, 사라진 김혜수·이제훈에 혼란 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvcDdoTXNGZVptcmJpeTR4MlpRc21mYnRaU3JxQzZHa2VHNktsa2tZZGF6RGN2bUZTRmZqdGdLWEJiZWZYOXM1YkV6ZnJJWHBPWHBlOG1hUk10M3ZwYUJ5cXYteEF6QQ?oc=5
-- 이영자, 후배 위해 연말 시상식 불참…가족과 호텔 뷔페 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE5FUHdXSU03UkxZU1V1a3Fkb1NzaHlGNFZ4UGthWGtZbTBsakRtOE9Sdmw1TUN5S2RSOVdwbnM0OFJrOUZlN1M4SW1JWk10bDgtVnhXLTZrX2h4U0ZocFVMajA3U0d0Sl92UW1meQ?oc=5
-- 클라라 “서로 가고자 하는 방향 달랐다”…이혼 심경 밝혀 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE1MQmJtdlJGcDBETG5LdEc3dkdYaDhBSjlMeUhXQmZFa3poYzJfdEx3SjY3SnRXcGFKYkJsWEhvRjk1VUNXM0FEZklDZWQwRlBocDVqQjhuVk5VNVhSYXQycjF5R2JNTURYeWZzQg?oc=5

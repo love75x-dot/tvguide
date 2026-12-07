@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-08T01:08:31.872662+09:00",
+ "updated": "2026-12-08T02:10:43.833031+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 54,
+   "count": 53,
    "items": [
     {
      "title": "해킹 한 번에… 제조업 ‘셧다운 공포’",
@@ -39,7 +39,7 @@
   },
   {
    "name": "유출",
-   "count": 44,
+   "count": 43,
    "items": [
     {
      "title": "행복ICT, 서버 침해···세종·김포로컬푸드 유출 정황",
@@ -75,8 +75,14 @@
   },
   {
    "name": "사이버 공격",
-   "count": 18,
+   "count": 19,
    "items": [
+    {
+     "title": "[사설] LG엔솔 글로벌 생산 중단, 사이버 공격 심각성 입증",
+     "link": "https://www.kmib.co.kr/article/20261207501746",
+     "t": "2026-12-08T01:11:00+09:00",
+     "by": "kmib.co.kr"
+    },
     {
      "title": "초유의 글로벌 생산망 ‘올스톱’… LG엔솔 사이버 공격에 뚫린 K-제조업...",
      "link": "https://news-s.kr/view.html?id=L261208004141fcf6",
@@ -100,55 +106,19 @@
      "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/07/2026120790253.html",
      "t": "2026-12-07T21:26:00+09:00",
      "by": "tvchosun.com"
-    },
-    {
-     "title": "사이버 공격 당한 LG엔솔, 전세계 공장 동시에 ‘OFF’",
-     "link": "https://www.khan.co.kr/article/202612072108005",
-     "t": "2026-12-07T21:08:00+09:00",
-     "by": "khan.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "LG엔솔",
-   "count": 24,
-   "items": [
-    {
-     "title": "초유의 글로벌 생산망 ‘올스톱’… LG엔솔 사이버 공격에 뚫린 K-제조업...",
-     "link": "https://news-s.kr/view.html?id=L261208004141fcf6",
-     "t": "2026-12-08T00:46:00+09:00",
-     "by": "news-s.kr"
-    },
-    {
-     "title": "[사설] LG엔솔 생산중단·AI발 암호위기… 사이버 전략 새로 짜야",
-     "link": "https://www.segye.com/newsView/20261207515165?OutUrl=naver",
-     "t": "2026-12-08T00:38:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "[사설]LG엔솔 글로벌 15개 공장 동시 셧다운… 해킹 안전지대 없다",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261207/135159201/2",
-     "t": "2026-12-07T23:30:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "LG엔솔, 사이버 공격에 멈췄던 글로벌 공장 재가동 … 15곳 중 10곳 정상...",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93379",
-     "t": "2026-12-07T23:22:00+09:00",
-     "by": "worktoday.co.kr"
-    },
-    {
-     "title": "해킹 에 멈춘 LG엔솔, 공장 15곳 중 10곳 생산 재개…오창 등 5곳 순차 가...",
-     "link": "https://www.fnnews.com/news/202612072300234501",
-     "t": "2026-12-07T23:03:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 23,
+   "count": 24,
    "items": [
+    {
+     "title": "양자컴퓨터 공포에 비트코인 급락… 보안 강화와 사토시 물량 동결 논쟁",
+     "link": "https://www.tokenpost.kr/news/cryptocurrency/450911",
+     "t": "2026-12-08T01:26:00+09:00",
+     "by": "tokenpost.kr"
+    },
     {
      "title": "GS네오텍, ‘AWS re:Invent 2026’ GameDay 보안 부문 2·3위, 에이전틱 A...",
      "link": "https://sports.khan.co.kr/article/202612080031003?pt=nv",
@@ -172,12 +142,6 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=04119686645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-07T21:02:00+09:00",
      "by": "edaily.co.kr"
-    },
-    {
-     "title": "미 NSA, AI 암호학 연구에 규제 “안보 위협… 보안 인가자만 허용”",
-     "link": "https://www.khan.co.kr/article/202612072050005",
-     "t": "2026-12-07T20:50:00+09:00",
-     "by": "khan.co.kr"
     }
    ]
   },
@@ -214,6 +178,42 @@
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891318",
      "t": "2026-12-07T19:40:00+09:00",
      "by": "hansbiz.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "반도체",
+   "count": 17,
+   "items": [
+    {
+     "title": "브로드컴, 9일 분기 실적 공개…AI 반도체 매출 217억 달러 기대",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850723",
+     "t": "2026-12-07T21:26:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "폴리실리콘 넘어 반도체 공정 전반으로… OCI, 소재 사업 체질 바꾼다",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363924",
+     "t": "2026-12-07T19:46:00+09:00",
+     "by": "biztribune.co.kr"
+    },
+    {
+     "title": "메모리 품귀에 반도체 전략도 바뀐다…용량 줄이고 설계 구조 다변화",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=2026120716240587060ecbf9426b_23",
+     "t": "2026-12-07T19:30:00+09:00",
+     "by": "thebigdata.co.kr"
+    },
+    {
+     "title": "삼성전자, 전력 반도체 파운드리 속도 조절…메모리 역량 집중",
+     "link": "https://www.g-enews.com/view.php?ud=202612071904492035fbbec65dfb_1",
+     "t": "2026-12-07T19:08:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "그늘 드리우는 ' 반도체 슈퍼사이클'…오픈AI·엔비디아·솔리다임 연이...",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905758",
+     "t": "2026-12-07T18:52:00+09:00",
+     "by": "newsworks.co.kr"
     }
    ]
   }

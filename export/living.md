@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-08 01:08 (한국 시간)
+갱신: 2026-12-08 02:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 368건) · 많이 다룬 방향: 절약, 추천
+- **김장** (계절 살림, 기사 370건) · 많이 다룬 방향: 절약, 추천
 - **난방** (계절 살림, 기사 51건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 28건) · 많이 다룬 방향: 주의
 - **관리비** (생활비·절약, 기사 18건)
@@ -38,6 +38,8 @@
 - 할인행사: 쓱데이(~2027-02-19), 블프, 십일절, 코세페, 넾다세일
 
 ## 최근 리빙 소식
+- 고려아연 온산제련소, 온산농협과 '사랑의 김장 김치 나눔'…1000포기 전... (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=325265
+- "따뜻한 겨울나기"···대우건설, '고척1동 사랑의 김장 나눔' 봉사 활... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2501663
 - 중구 중앙동 청년회, 취약계층에 김장 350포기 전달 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1074566
 - [사진] 농협, 김장 소비 촉진 총력전 나선다 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=72518
 - 부산시, 재생에너지 40억 원 투입…기장군 140곳 혜택 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=724771
@@ -56,8 +58,6 @@
 - 대구 서구여성단체협의회, 사랑의 김장 나눔 행사 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=567595
 - 군위군, 경로당 216곳에 김장 김치 2500㎏ 전달 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=567585
 - 충북도의회 예결위, 2027년도 충북교육청 본청 예산안 집중 심사 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2501692
-- 경산시, 겨울철 시민생활안정 종합대책 현장 점검 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=567560
-- 동강병원 직원후원회, 난방 비 지원금 (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=396506
 
 ## 최근 방송 레시피 기사
 - 전문점 안 가도 됩니다…대박난 레시피 액기스만 담은 수육 '황금 레시피 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1172233

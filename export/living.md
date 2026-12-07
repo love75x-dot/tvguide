@@ -1,10 +1,10 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-07 22:10 (한국 시간)
+갱신: 2026-12-07 23:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 372건) · 많이 다룬 방향: 절약, 추천
+- **김장** (계절 살림, 기사 368건) · 많이 다룬 방향: 절약, 추천
 - **난방** (계절 살림, 기사 51건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 28건) · 많이 다룬 방향: 주의
-- **관리비** (생활비·절약, 기사 19건)
+- **관리비** (생활비·절약, 기사 18건)
 - **전기요금** (생활비·절약, 기사 7건) · 많이 다룬 방향: 절약
 - **할인** (생활비·절약, 기사 7건) · 많이 다룬 방향: 절약
 - **가습기** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의
@@ -39,6 +39,7 @@
 - 할인행사: 쓱데이(~2027-02-19), 블프, 십일절, 코세페, 넾다세일
 
 ## 최근 리빙 소식
+- “집에선 전기장판, 회사에선 히터”…추위 피하려다 허리·목 다 망가... (sedaily.com) https://www.sedaily.com/article/20123874?ref=naver
 - [위키 꿀팁 ] '완충지'를 잔보다 높게 접어 보세요…칸막이를 살 일이 없... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181175
 - 평택시, 북한이탈주민과 사랑의 김장 나누기... "함께하는 따뜻한 겨울... (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=329043
 - 사하구 신평1동, 김장 김치로 나눈 지역 주민 온정 (pennmike.com) https://www.pennmike.com/news/articleView.html?idxno=133730
@@ -58,7 +59,6 @@
 - 대우여객·우리버스, 사랑의 김장 나눔 (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=396514
 - 금정총림 범어사, 자비의 김장 3,500포기 울력…소외이웃에 온정 전달 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4123286
 - 한전 '스마트가전 캐시백' 시범사업에 11만 가구 가입...내년 봄 확대 추... (koreareport.co.kr) https://www.koreareport.co.kr/news/articleView.html?idxno=55638
-- KLPGA 프로골퍼 안소현, 월드비전에 취약계층 난방 비 후원금 전달 (swtvnews.com) https://swtvnews.com/news/newsview.php?ncode=1065613015873628
 
 ## 최근 방송 레시피 기사
 - ' 생활의 달인 ' 미슐랭 베트남 분짜·쌀국수 달인 맛집 (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/306341
@@ -73,4 +73,3 @@
 - '냉부해' 100회 특집, 안세영 식단 관리 비법 공개 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16295265
 - '알토란' 손헌수 '두부들깨탕'·장호준 '소고기두부덮밥' 레시피 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3773737
 - 사당귀 박미희 김치 명인, 곶감 겉절이 레시피 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612060051
-- "♥임요환? 귀한 사람..살림 안 시켜" 김가연, 김장 레시피 공개 (osen.co.kr) http://www.osen.co.kr/article/G1112919353

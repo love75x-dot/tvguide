@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07T22:10:45.295538+09:00",
+ "updated": "2026-12-07T23:08:28.090049+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 50,
+   "count": 48,
    "angles": [
     "부작용",
     "효능",
@@ -249,7 +249,7 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 8,
+   "count": 7,
    "angles": [
     "부작용",
     "에 좋은"
@@ -446,42 +446,42 @@
    ]
   },
   {
-   "name": "커피",
-   "kind": "식품·제철",
-   "count": 6,
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 5,
    "angles": [
-    "먹는 법"
+    "부작용"
    ],
    "items": [
     {
-     "title": "남양유업, 분유·단백질·커피 주력 브랜드 앞세워 연말 수요 공략",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215731",
-     "t": "2026-12-07T17:38:00+09:00",
-     "by": "thefirstmedia.net"
+     "title": "살 빼려고 먹는 L-카르니틴…오히려 염증 악화시킬 수도",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60448",
+     "t": "2026-12-07T23:01:00+09:00",
+     "by": "weekly.chosun.com"
     },
     {
-     "title": "남양유업, 네이버서 연말 할인 행사…분유·단백질·커피 최대 66% 할인",
-     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133691",
-     "t": "2026-12-07T09:54:00+09:00",
-     "by": "dailysmart.co.kr"
+     "title": "살 빼려고 시작한 '저탄고지' 식단… 오히려 염증 유발한다고?",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71083",
+     "t": "2026-12-07T14:02:00+09:00",
+     "by": "hidoc.co.kr"
     },
     {
-     "title": "남양유업, 분유·단백질 음료·커피 최대 66% 할인",
-     "link": "https://www.news1.kr/industry/distribution/6377821",
-     "t": "2026-12-07T08:38:00+09:00",
-     "by": "news1.kr"
+     "title": "간 염증·섬유화 심할수록 간외암 발생 위험 높아",
+     "link": "https://www.ikunkang.com/news/articleView.html?idxno=51965",
+     "t": "2026-12-07T08:50:00+09:00",
+     "by": "ikunkang.com"
     },
     {
-     "title": "남양유업, 분유·단백질·커피 연말 행사…최대 66% 할인",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511500",
-     "t": "2026-12-07T08:32:00+09:00",
-     "by": "pinpointnews.co.kr"
+     "title": "황신혜, 성대 염증 진단받았다…\"속삭이지도 말라고\" (황신혜)",
+     "link": "https://www.xportsnews.com/article/2226475",
+     "t": "2026-12-06T10:19:00+09:00",
+     "by": "xportsnews.com"
     },
     {
-     "title": "韓 성인 10명 중 9명 커피 마신다…원두커피 섭취 8년 새 60%↑",
-     "link": "https://www.segye.com/newsView/20261205504049?OutUrl=naver",
-     "t": "2026-12-05T12:09:00+09:00",
-     "by": "segye.com"
+     "title": "“몸속 염증 폭발한다”… 의사가 경고한 ‘뱃살의 위험성’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401884.html",
+     "t": "2026-12-05T03:01:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   },
@@ -566,6 +566,46 @@
    ]
   },
   {
+   "name": "커피",
+   "kind": "식품·제철",
+   "count": 5,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "남양유업, 분유·단백질·커피 주력 브랜드 앞세워 연말 수요 공략",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215731",
+     "t": "2026-12-07T17:38:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "남양유업, 네이버서 연말 할인 행사…분유·단백질·커피 최대 66% 할인",
+     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133691",
+     "t": "2026-12-07T09:54:00+09:00",
+     "by": "dailysmart.co.kr"
+    },
+    {
+     "title": "남양유업, 분유·단백질 음료·커피 최대 66% 할인",
+     "link": "https://www.news1.kr/industry/distribution/6377821",
+     "t": "2026-12-07T08:38:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "남양유업, 분유·단백질·커피 연말 행사…최대 66% 할인",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511500",
+     "t": "2026-12-07T08:32:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
+    {
+     "title": "韓 성인 10명 중 9명 커피 마신다…원두커피 섭취 8년 새 60%↑",
+     "link": "https://www.segye.com/newsView/20261205504049?OutUrl=naver",
+     "t": "2026-12-05T12:09:00+09:00",
+     "by": "segye.com"
+    }
+   ]
+  },
+  {
    "name": "홍삼",
    "kind": "영양제",
    "count": 5,
@@ -600,40 +640,6 @@
      "link": "https://www.lawissue.co.kr/view.php?ud=202612070744569675204ead0791_12",
      "t": "2026-12-07T07:46:00+09:00",
      "by": "lawissue.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "살 빼려고 시작한 '저탄고지' 식단… 오히려 염증 유발한다고?",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71083",
-     "t": "2026-12-07T14:02:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "간 염증·섬유화 심할수록 간외암 발생 위험 높아",
-     "link": "https://www.ikunkang.com/news/articleView.html?idxno=51965",
-     "t": "2026-12-07T08:50:00+09:00",
-     "by": "ikunkang.com"
-    },
-    {
-     "title": "황신혜, 성대 염증 진단받았다…\"속삭이지도 말라고\" (황신혜)",
-     "link": "https://www.xportsnews.com/article/2226475",
-     "t": "2026-12-06T10:19:00+09:00",
-     "by": "xportsnews.com"
-    },
-    {
-     "title": "“몸속 염증 폭발한다”… 의사가 경고한 ‘뱃살의 위험성’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401884.html",
-     "t": "2026-12-05T03:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },

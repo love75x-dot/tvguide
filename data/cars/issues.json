@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:10:45.295538+09:00",
+ "updated": "2026-12-07T23:08:28.090049+09:00",
  "car": [
   {
    "name": "현대차",
@@ -39,7 +39,7 @@
   },
   {
    "name": "자율주행",
-   "count": 23,
+   "count": 22,
    "items": [
     {
      "title": "테슬라, 국토부에 자율주행 FSD 특례 보완서류 제출",
@@ -147,8 +147,14 @@
   },
   {
    "name": "타이어",
-   "count": 18,
+   "count": 17,
    "items": [
+    {
+     "title": "금호타이어, 군용 무인차량에 '펑크 없는 타이어' 공급",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501737",
+     "t": "2026-12-07T22:58:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
     {
      "title": "군용 무인차량에 '펑크 걱정 없는 타이어'…금호타이어 방산 진출",
      "link": "https://www.news2day.co.kr/article/20261207500346",
@@ -172,18 +178,12 @@
      "link": "https://www.ngetnews.com/news/articleView.html?idxno=556680",
      "t": "2026-12-07T17:52:00+09:00",
      "by": "ngetnews.com"
-    },
-    {
-     "title": "금호타이어, 한화에어로스페이스 군용 무인차량에 에어리스 타이어 공급",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=269163",
-     "t": "2026-12-07T17:38:00+09:00",
-     "by": "finomy.com"
     }
    ]
   },
   {
    "name": "수출",
-   "count": 18,
+   "count": 17,
    "items": [
     {
      "title": "엔비디아, 수출 규제 암초…피지컬 AI로 성장 모색",
@@ -221,8 +221,14 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 27,
+   "count": 28,
    "items": [
+    {
+     "title": "달리는 차량과 순찰차에 돌 던진 부산 60대… 오토바이 운전자 둔기 폭행...",
+     "link": "https://www.dt.co.kr/article/12099398?ref=naver",
+     "t": "2026-12-07T22:48:00+09:00",
+     "by": "dt.co.kr"
+    },
     {
      "title": "[밀착카메라] 경적 울리고, 오토바이 쌩쌩…말뿐인 '보행자우선도로'",
      "link": "https://news.jtbc.co.kr/article/NB12331743?influxDiv=NAVER",
@@ -246,12 +252,6 @@
      "link": "https://www.joongang.co.kr/article/25485374",
      "t": "2026-12-07T20:03:00+09:00",
      "by": "joongang.co.kr"
-    },
-    {
-     "title": "이란, 여성에 오토바이 면허 허용…\"히잡은 필수\"",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546306",
-     "t": "2026-12-07T20:00:00+09:00",
-     "by": "obsnews.co.kr"
     }
    ]
   }

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07T22:10:45.295538+09:00",
+ "updated": "2026-12-07T23:08:28.090049+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 372,
+   "count": 368,
    "angles": [
     "절약",
     "추천"
@@ -125,7 +125,7 @@
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 19,
+   "count": 18,
    "angles": [],
    "items": [
     {
@@ -506,6 +506,26 @@
    ]
   },
   {
+   "name": "전기장판",
+   "kind": "계절 살림",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "“집에선 전기장판, 회사에선 히터”…추위 피하려다 허리·목 다 망가...",
+     "link": "https://www.sedaily.com/article/20123874?ref=naver",
+     "t": "2026-12-07T22:13:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "김제시 청하면 지사협, 난방 취약가구 전기장판 지원",
+     "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=451796",
+     "t": "2026-12-07T13:44:00+09:00",
+     "by": "jeonmin.co.kr"
+    }
+   ]
+  },
+  {
    "name": "트리",
    "kind": "인테리어·가구",
    "count": 2,
@@ -698,20 +718,6 @@
      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074538",
      "t": "2026-12-07T16:30:00+09:00",
      "by": "ksilbo.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "전기장판",
-   "kind": "계절 살림",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "김제시 청하면 지사협, 난방 취약가구 전기장판 지원",
-     "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=451796",
-     "t": "2026-12-07T13:44:00+09:00",
-     "by": "jeonmin.co.kr"
     }
    ]
   }

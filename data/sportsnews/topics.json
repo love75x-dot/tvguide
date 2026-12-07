@@ -1,16 +1,28 @@
 {
- "updated": "2026-12-07T22:10:45.295538+09:00",
+ "updated": "2026-12-07T23:08:28.090049+09:00",
  "topics": [
   {
    "name": "K리그",
    "kind": "축구",
-   "count": 103,
+   "count": 105,
    "angles": [
     "경기 결과",
     "대표팀",
     "부상"
    ],
    "items": [
+    {
+     "title": "[ K리그 시상식] 힘들 때마다 따뜻한 한마디→카톡까지…'베스트11' 구성...",
+     "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=700164",
+     "t": "2026-12-07T22:30:00+09:00",
+     "by": "interfootball.co.kr"
+    },
+    {
+     "title": "이동경, 2년 연속 K리그 왕좌…우승팀 프리미엄 뚫었다",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261207221942FAQ",
+     "t": "2026-12-07T22:20:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
     {
      "title": "[ K리그 시상식] K리그 1, K리그 2 수상자들",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775055",
@@ -27,18 +39,6 @@
      "title": "[ K리그 시상식] K리그 2 MVP를 수상한 서울 이랜드 에울레르",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775048",
      "t": "2026-12-07T22:02:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "비우승팀 한계 넘은 압도적 활약…이동경, K리그 역대 두 번째 2년 연속...",
-     "link": "https://isplus.com/article/view/isp202612070176",
-     "t": "2026-12-07T22:00:00+09:00",
-     "by": "isplus.com"
-    },
-    {
-     "title": "[ K리그 시상식] 영플레이어 수상 소감 전하는 수원 삼성 고종현",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775044",
-     "t": "2026-12-07T22:00:00+09:00",
      "by": "gukjenews.com"
     }
    ]
@@ -127,56 +127,27 @@
    ]
   },
   {
-   "name": "이강인",
-   "kind": "축구",
-   "count": 22,
-   "angles": [
-    "경기 결과",
-    "대표팀"
-   ],
-   "items": [
-    {
-     "title": "[오피셜]충격 '공식발표', '韓 에이스' 이강인 에게 7분 만에 박살나더니...",
-     "link": "https://www.sportschosun.com/football/2026-12-07/202612070100043540003157",
-     "t": "2026-12-07T21:15:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "이강인 시즌 2호 도움·바이시클 킥 무효… ATM, 라리가서 5-6 역전패",
-     "link": "https://www.ftimes.kr/news/articleView.html?idxno=41566",
-     "t": "2026-12-07T21:08:00+09:00",
-     "by": "ftimes.kr"
-    },
-    {
-     "title": "[오피셜] '아시아의 보석' 이강인 에게 환상 왼발 슈팅 맞으며 호되게 당...",
-     "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=101955",
-     "t": "2026-12-07T21:00:00+09:00",
-     "by": "fourfourtwo.co.kr"
-    },
-    {
-     "title": "이강인 , 시즌 2호 도움… ATM, 5-6 역전패",
-     "link": "https://www.segye.com/newsView/20261207514937?OutUrl=naver",
-     "t": "2026-12-07T20:54:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "이강인 '3개월 만에' 시즌 2호 도움...팀 내 선발 평점 3위! 아틀레티코...",
-     "link": "https://www.mydaily.co.kr/page/view/2026120712195790737",
-     "t": "2026-12-07T19:31:00+09:00",
-     "by": "mydaily.co.kr"
-    }
-   ]
-  },
-  {
    "name": "손흥민",
    "kind": "축구",
-   "count": 21,
+   "count": 23,
    "angles": [
     "경기 결과",
     "대표팀",
     "부상"
    ],
    "items": [
+    {
+     "title": "\" 손흥민 은 역습의 달인\"...'LA FC 새 감독' 낭시에게 주어진 특명! '흥부...",
+     "link": "https://www.mydaily.co.kr/page/view/2026120721030752455",
+     "t": "2026-12-07T22:34:00+09:00",
+     "by": "mydaily.co.kr"
+    },
+    {
+     "title": "손흥민 , 레알 마드리드 선수들에게 철저히 밀렸다!…베일, 자신의 역대...",
+     "link": "https://www.xportsnews.com/article/2226666",
+     "t": "2026-12-07T22:14:00+09:00",
+     "by": "xportsnews.com"
+    },
     {
      "title": "이러면 손흥민은 뭐가 되나...MLS 수준 작심 비판했던 뮐러, '멀티골 작...",
      "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=101949",
@@ -194,29 +165,64 @@
      "link": "https://www.mydaily.co.kr/page/view/2026120712083112326",
      "t": "2026-12-07T16:35:00+09:00",
      "by": "mydaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "이강인",
+   "kind": "축구",
+   "count": 22,
+   "angles": [
+    "경기 결과",
+    "대표팀"
+   ],
+   "items": [
+    {
+     "title": "이강인 선제골 어시스트 이후 폭풍실점…시메오네 15년 체제 최대 굴욕...",
+     "link": "https://www.mydaily.co.kr/page/view/2026120716002924837",
+     "t": "2026-12-07T23:02:00+09:00",
+     "by": "mydaily.co.kr"
     },
     {
-     "title": "[오피셜]깜짝 '공식발표', 손흥민 도 방출 날벼락 다가오나...LAFC 선수단...",
-     "link": "https://www.sportschosun.com/football/2026-12-07/202612070100040780002942",
-     "t": "2026-12-07T16:25:00+09:00",
+     "title": "\"충격\" 韓 에이스 이강인 공개 저격했던 조제 모리뉴 감독, 또 판정 분노...",
+     "link": "https://www.sportschosun.com/football/2026-12-07/202612070100046400003459",
+     "t": "2026-12-07T22:47:00+09:00",
      "by": "sportschosun.com"
     },
     {
-     "title": "‘충격’ 명단 제외되자 SNS 게시글 전부 삭제했다…손흥민 도움받고 데...",
-     "link": "https://www.goal.com/kr/뉴스/a/blt0aeb10c63e3cd037",
-     "t": "2026-12-07T16:16:00+09:00",
-     "by": "goal.com"
+     "title": "[오피셜]충격 '공식발표', '韓 에이스' 이강인 에게 7분 만에 박살나더니...",
+     "link": "https://www.sportschosun.com/football/2026-12-07/202612070100043540003157",
+     "t": "2026-12-07T21:15:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "이강인 시즌 2호 도움·바이시클 킥 무효… ATM, 라리가서 5-6 역전패",
+     "link": "https://www.ftimes.kr/news/articleView.html?idxno=41566",
+     "t": "2026-12-07T21:08:00+09:00",
+     "by": "ftimes.kr"
+    },
+    {
+     "title": "[오피셜] '아시아의 보석' 이강인 에게 환상 왼발 슈팅 맞으며 호되게 당...",
+     "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=101955",
+     "t": "2026-12-07T21:00:00+09:00",
+     "by": "fourfourtwo.co.kr"
     }
    ]
   },
   {
    "name": "안세영",
    "kind": "기타 종목",
-   "count": 18,
+   "count": 19,
    "angles": [
     "경기 결과"
    ],
    "items": [
+    {
+     "title": "배드민턴 '퀸' 안세영 , BWF 사상 첫 '올해의 여자 선수' 4연패",
+     "link": "https://www.yna.co.kr/view/AKR20261207166700007?input=1195m",
+     "t": "2026-12-07T23:02:00+09:00",
+     "by": "yna.co.kr"
+    },
     {
      "title": "안세영 , BWF 올해의 선수상 女 단식 4연패-선수들이 선정한 여자 선수상...",
      "link": "https://sports.donga.com/sports/article/all/20261207/135158757/1",
@@ -240,12 +246,6 @@
      "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024028",
      "t": "2026-12-07T17:42:00+09:00",
      "by": "spotvnews.co.kr"
-    },
-    {
-     "title": "\" 안세영 과 나머지 선수들\" 외신 파격 평가! \"여자단식은 우승후보는 오...",
-     "link": "https://www.xportsnews.com/article/2226854",
-     "t": "2026-12-07T17:26:00+09:00",
-     "by": "xportsnews.com"
     }
    ]
   },
@@ -294,7 +294,7 @@
   {
    "name": "피겨",
    "kind": "기타 종목",
-   "count": 16,
+   "count": 15,
    "angles": [],
    "items": [
     {
@@ -310,12 +310,6 @@
      "by": "jeonmae.co.kr"
     },
     {
-     "title": "'쌍둥이 자매' 김유성·김유재, 회장배 피겨 랭킹전 1·2위…ISU 4대륙선...",
-     "link": "https://swtvnews.com/news/newsview.php?ncode=1065593806984157",
-     "t": "2026-12-07T15:28:00+09:00",
-     "by": "swtvnews.com"
-    },
-    {
      "title": "' 피겨 쌍둥이 자매' 김유성·김유재, 회장배 랭킹대회 1·2위…남자부 서...",
      "link": "https://www.newspim.com/news/view/20261206000170",
      "t": "2026-12-06T22:50:00+09:00",
@@ -326,6 +320,12 @@
      "link": "https://www.news1.kr/sports/general-sport/6377704",
      "t": "2026-12-06T22:41:00+09:00",
      "by": "news1.kr"
+    },
+    {
+     "title": "'쌍둥이 피겨 자매' 김유성·김유재, 랭킹 대회 '금·은 합창'",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880054&plink=ORI&cooper=NAVER",
+     "t": "2026-12-06T21:42:00+09:00",
+     "by": "sbs.co.kr"
     }
    ]
   },
@@ -814,40 +814,6 @@
    ]
   },
   {
-   "name": "KLPGA",
-   "kind": "골프",
-   "count": 4,
-   "angles": [
-    "경기 결과"
-   ],
-   "items": [
-    {
-     "title": "KLPGA 프로골퍼 안소현, 월드비전에 취약계층 난방비 후원금 전달",
-     "link": "https://swtvnews.com/news/newsview.php?ncode=1065613015873628",
-     "t": "2026-12-07T20:42:00+09:00",
-     "by": "swtvnews.com"
-    },
-    {
-     "title": "KLPGA 안소현, 취약 계층 난방비 지원...7년째 나눔 실천",
-     "link": "https://www.thegolftimes.co.kr/news/articleView.html?idxno=82428",
-     "t": "2026-12-07T17:38:00+09:00",
-     "by": "thegolftimes.co.kr"
-    },
-    {
-     "title": "KLPGA 신예 12명 태국서 격돌…오텍캐리어·MTN 루키 챔피언십 개막",
-     "link": "https://www.mt.co.kr/sports/2026/12/07/2026120715444419268",
-     "t": "2026-12-07T15:56:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "KLPGA 안소현, 7년 연속 월드비전에 취약계층 난방비 후원",
-     "link": "https://www.seoul.co.kr/news/sport/golf/2026/12/07/20261207500187?wlog_tag3=naver",
-     "t": "2026-12-07T15:26:00+09:00",
-     "by": "seoul.co.kr"
-    }
-   ]
-  },
-  {
    "name": "김연경",
    "kind": "배구",
    "count": 4,
@@ -1013,6 +979,34 @@
    ]
   },
   {
+   "name": "KLPGA",
+   "kind": "골프",
+   "count": 3,
+   "angles": [
+    "경기 결과"
+   ],
+   "items": [
+    {
+     "title": "KLPGA 프로골퍼 안소현, 월드비전에 취약계층 난방비 후원금 전달",
+     "link": "https://swtvnews.com/news/newsview.php?ncode=1065613015873628",
+     "t": "2026-12-07T20:42:00+09:00",
+     "by": "swtvnews.com"
+    },
+    {
+     "title": "KLPGA 안소현, 취약 계층 난방비 지원...7년째 나눔 실천",
+     "link": "https://www.thegolftimes.co.kr/news/articleView.html?idxno=82428",
+     "t": "2026-12-07T17:38:00+09:00",
+     "by": "thegolftimes.co.kr"
+    },
+    {
+     "title": "KLPGA 신예 12명 태국서 격돌…오텍캐리어·MTN 루키 챔피언십 개막",
+     "link": "https://www.mt.co.kr/sports/2026/12/07/2026120715444419268",
+     "t": "2026-12-07T15:56:00+09:00",
+     "by": "mt.co.kr"
+    }
+   ]
+  },
+  {
    "name": "강백호",
    "kind": "야구",
    "count": 3,
@@ -1035,34 +1029,6 @@
      "link": "https://www.sportsworldi.com/newsView/20261206510204",
      "t": "2026-12-06T21:36:00+09:00",
      "by": "sportsworldi.com"
-    }
-   ]
-  },
-  {
-   "name": "김도영",
-   "kind": "야구",
-   "count": 3,
-   "angles": [
-    "경기 결과"
-   ],
-   "items": [
-    {
-     "title": "'KIA 슈퍼스타' 트로피 또 받았다!…김도영, 일구대상 수상→최고투수상...",
-     "link": "https://www.xportsnews.com/article/2226762",
-     "t": "2026-12-07T15:19:00+09:00",
-     "by": "xportsnews.com"
-    },
-    {
-     "title": "김도영, 3루수 MVP·수비상 넘어 유격수 도전…KIA 내야 재편 이끈다",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090296",
-     "t": "2026-12-06T00:15:00+09:00",
-     "by": "jnilbo.com"
-    },
-    {
-     "title": "KIA서 또 슈퍼유격수 탄생하나…이종범 \"김도영은 나와 비교할수 없는 ...",
-     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023661",
-     "t": "2026-12-05T13:58:00+09:00",
-     "by": "spotvnews.co.kr"
     }
    ]
   },
@@ -1119,6 +1085,28 @@
      "link": "https://www.sportschosun.com/basketball/2026-12-06/202612060100038070002733",
      "t": "2026-12-06T16:29:00+09:00",
      "by": "sportschosun.com"
+    }
+   ]
+  },
+  {
+   "name": "KBO",
+   "kind": "야구",
+   "count": 2,
+   "angles": [
+    "이적·계약"
+   ],
+   "items": [
+    {
+     "title": "[AI그래픽] 7일 기준 KBO FA 체결 현황…계약 완료 7명(잔류 6, 이적 1)",
+     "link": "https://www.newspim.com/news/view/20261207001192",
+     "t": "2026-12-07T19:37:00+09:00",
+     "by": "newspim.com"
+    },
+    {
+     "title": "KBO·대구 강타한 '구자욱 쇼크' 파장은",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890878",
+     "t": "2026-12-06T19:44:00+09:00",
+     "by": "hansbiz.co.kr"
     }
    ]
   }

@@ -360,7 +360,7 @@ nav.main button:first-child{margin-left:auto}nav.main button:last-child{margin-r
 
 <div class="wrap">
 <div class="subnav" id="catNav"></div>
-<div id="exportBar" hidden><button id="exportBtn">이 카테고리 글감 복사</button><a id="exportLink" target="_blank" rel="noopener">글감 정리 주소</a></div>
+<div id="exportBar" hidden><button id="exportBtn">글감 복사</button><a id="exportLink" target="_blank" rel="noopener">글감 정리 주소</a></div>
 <!-- ===================== 건강·IT·레시피 기사 ===================== -->
 <section class="view" id="v-feed">
   <div class="week" id="fdDays" hidden></div>
@@ -610,16 +610,17 @@ function go(c, p){
   const h = `#${cat}/${page}`;
   if(location.hash !== h) history.replaceState(null, "", h);
   kwAllow = C.kw || null;
-  const EX = {econ:"econ", it:"cartech", living:"living", health:"health", sports:"sports", star:"star"}[cat];
+  const EX = page === "recipe" ? "recipe" : {econ:"econ", it:"cartech", living:"living", health:"health", sports:"sports", star:"star"}[cat];
   document.getElementById("exportBar").hidden = !EX;
   if(EX){
     const url = new URL(`export/${EX}.md`, location.href.split("#")[0]).href;
     document.getElementById("exportLink").href = url;
+    document.getElementById("exportBtn").textContent = page === "recipe" ? "요리레시피 글감 복사" : "이 카테고리 글감 복사";
     document.getElementById("exportBtn").onclick = async () => {
       const b = document.getElementById("exportBtn");
       try { const t = await (await fetch(`export/${EX}.md?t=${Date.now()}`)).text(); await navigator.clipboard.writeText(t); b.textContent = "복사됐어요! 클로드에 붙여넣기 하세요"; }
       catch(e){ b.textContent = "복사가 안 돼요. 옆 주소를 열어 주세요"; }
-      setTimeout(() => b.textContent = "이 카테고리 글감 복사", 2500);
+      setTimeout(() => b.textContent = page === "recipe" ? "요리레시피 글감 복사" : "이 카테고리 글감 복사", 2500);
     };
   }
   if(["ent","news","tv","econ","kw"].includes(page)){

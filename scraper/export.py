@@ -99,10 +99,10 @@ def build():
     deals = (m.get("deals") or {}).get("events", [])
     if deals:
         mart.append("- 할인행사: " + ", ".join(f"{e['name']}" + (f"(~{e['end']})" if e.get("end") else "") for e in deals))
-    pages["living"] = page("리빙·푸드", topics_md("living", "지금 뜨는 살림 소재"), shop_md, dish,
+    pages["living"] = page("리빙·푸드", topics_md("living", "지금 뜨는 살림 소재"), shop_md,
                            ("## 대형마트소식\n" + "\n".join(mart)) if mart else "",
-                           "## 최근 리빙 소식\n" + arts_md(recent("living", n=20)),
-                           "## 최근 방송 레시피 기사\n" + arts_md([a for a in rc.get("articles", [])][:15]))
+                           "## 최근 리빙 소식\n" + arts_md(recent("living", n=20)))
+    pages["recipe"] = page("요리레시피", dish, "## 최근 방송·유튜브 레시피 기사\n" + arts_md([a for a in rc.get("articles", [])][:30]))
     # 건강
     pages["health"] = page("건강", topics_md("health", "지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)"),
                            "## 최근 24시간 건강 소식\n" + arts_md(recent("health")))

@@ -1,55 +1,55 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-07 16:08 (한국 시간)
+갱신: 2026-12-07 17:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '1420만 유튜버' 햄지, ♥12년 연인과 결혼…임신 이어 겹경사 [전문] (기사 12건) https://news.nate.com/view/20261206n15887
 - 리센느 원이, 무대 실수 논란 인정하며 눈물…잠 포기하고 연습 도와준... (기사 5건) https://news.nate.com/view/20261206n15728
 - 배두나, '급속 노화 논란' 속 외모 소신 "굳이 가릴 필요 못 느껴…맨얼굴 ... (기사 5건) https://news.nate.com/view/20261206n13245
 - 송혜교·공유 같이 밥 먹은 브이로그 돌연 비공개…"업로더가 삭제" 불만 ... (기사 8건) https://news.nate.com/view/20261206n12403
 - 김종민은 예비아빠 되고 담배 끊었는데…김준호, 김지민 임신에도 전자담배... (기사 3건) https://news.nate.com/view/20261206n15349
-- '왕사남' 박지훈, 대상 '올해의 배우' 수상…천만 배우의 위엄 "행복한 ... (기사 5건) https://news.nate.com/view/20261206n15820
-- [단독]'결혼' 음문석 예비신부는 7살 연하 모델 김하얀…AAA서 공개 프러... (기사 5건) https://news.nate.com/view/20261206n13399
-- 조윤희, 딸이 '전남편' 이동건 언급하자 얼굴 빨개졌다…"아빠는 안 그랬나... (기사 4건) https://news.nate.com/view/20261206n15010
+- 조윤희, 딸이 '전남편' 이동건 언급하자 얼굴 빨개졌다…"아빠는 안 그랬나... (기사 5건) https://news.nate.com/view/20261206n15010
 - 배우 이호재·가수 김훈, 같은 날 나란히 별세…"황망해" 연예계 애도 물결... (기사 4건) https://news.nate.com/view/20261206n11518
 - '나는 솔로' 16기 영자, 전남편 사망…이혼 사유 재조명 [MHN:피드] (기사 4건) https://news.nate.com/view/20261206n10279
 - '이다인♥' 이승기, "요즘 왜 잘 안 나오세요?" 시민 돌직구에 내놓은 답 (기사 2건) https://news.nate.com/view/20261206n13981
 - 송혜교로 착각할 만…난리난 미연 미모 봤더니…"화려"vs"우아" 확신의 배... (기사 2건) https://news.nate.com/view/20261206n04223
-- '제자 성폭행' 남경주, 무죄 주장 독 됐나…현직 변호사 "상간녀로 몰아가,... (기사 1건) https://news.nate.com/view/20261207n02091
 - '음주운전' 고경표 지우려 나로호까지 등장…감쪽같은 편집 눈길 (기사 1건) https://news.nate.com/view/20261207n03389
 - 닭똥집 먹는 송혜교 실존…민낯공개에 '꼬순내 나는 일상' 예고 (기사 1건) https://news.nate.com/view/20261207n00460
 - 장원영-지창욱 '완벽한 비주얼 커플'[★포토] (기사 3건) https://news.nate.com/view/20261207n01547
 - 구성환, '나혼산' 설정 없는 '찐' 멤버 밝혔다…"연예인 중에 김대호·... (기사 2건) https://news.nate.com/view/20261207n02008
 - 이단·사이비 논란 억울함 토로한 박진영, 올해도 10억 기부…5년간 50억 ... (기사 1건) https://news.nate.com/view/20261207n03734
+- 카리나, 산타복으로 난리 나더니…닝닝까지 합세한 영상 눈길 [★해시태그] (기사 2건) https://news.nate.com/view/20261207n01740
 - 현빈♥손예진, 日서 또 포착…100엔숍 앞에서 마스크도 없이 '소탈' [... (기사 9건) https://news.nate.com/view/20261207n06407
 - '갈 곳 잃은' 양홍원, 찜질방서 포착…"돈도 많은데 왜?" (기사 3건) https://news.nate.com/view/20261207n03139
+- 소녀시대 효연, 아찔한 시스루 패션…반전의 섹시미 [N샷] (기사 2건) https://news.nate.com/view/20261207n02998
+- '송지은♥' 박위, 구독자 93만명도 깨졌다…CCTV 논란 이후 108일만 (기사 2건) https://news.nate.com/view/20261207n08147
 
 ## 최근 연예 기사
+- BUS 진욱, 단체 셀카로 컴백 암시 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFBiY3B3U29VTWQyb2JKOGhOQ0p5SzhSeVhOWnZZeWNRazk4Zzh6UXV5VWdEeGJpdHRIRmhoQ3dwcEJhM0VRR3pWdzExNXpjdjR4SXQ0SW5BdmFnYldfcWlMdzlKVkVUYUQ2NGNpM2c4WHRRQQ?oc=5
+- "침대 고르기도 과학"…에이스침대, 궤도와 유튜브 예능 공개 (한국경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhTURXUVdjdkZCbjhhUC1iSktyWjdhXzJoMkZEc2xWVlRXMlAyUlBPSGR1UlBKczBlQTZEaHVORkFqc0d2M1cxa0x5ZHk3WmRNaTlMV0ZNUEFHdw?oc=5
+- 에이스침대, 유튜브 예능 '에이스 궤도의 잠복근무' 공개 (이데일리) https://news.google.com/rss/articles/CBMigAFBVV95cUxNcDVCNlJvTGxMYVhRcDhhc05Tb1VncE9PU0YyUnpuaEllS2E5djlvdHBtajNjOWxqMVhXTTdEUklXU2NTdXlTR0xVM3h6bWZOQ3hGbU5tRHdSMlVoSVlLaTRlNzlURXlLRGxIMmk4S3FFcDNQUk85UGhLbkN2bldGTA?oc=5
+- '신의 구슬' 안보현, 유튜브 예능 릴레이 출격 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mTnNaUDhDbDZ1MUViZUF3eERORUkzbklkamM0ZW0yd1czTkU3U2EwZFJTLWFJME42VkVFUEdKUkNxc3lLWDdCblVVdjFyOFItdEp1c29NZHRibExnMWgyQXhUQ1I?oc=5
+- 나연X채령X원희 예능감 터졌다 ‘런닝맨’ 최고 시청률 4.4%까지 (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMQ0tYMWliWmVGNFY3UmJJUGFOQzVrTjA3cVFUemI0ODhYb3lOWEc3NXFpZndkTlh5Ym5YZkhVV0FYU0xnUEZ0S3ZVeGtUemxSYm1hSVFudk4zQjZLM09QcUREc18ydzg1?oc=5
+- [단독] ‘기프트’ 상승세 잇는다…김우빈·서은수, ‘혤스클럽’ 출연 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE13ZlQ1VU43XzdoNUJKdUZtQmVJYjU4Uk1HcTg0b1NDcnJZYmlqc1dNV0VQOXN1OGxpLUFnZklHMnpaeFNLd0pGM2xQV3R0aU9EZUdpSlJsV2s0N3M?oc=5
+- 지일주, 예비신부 얼굴 공개하며 결혼 소감 전했다 (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTFBkUnZ6c2tIVkFVSmRlelZxUjNyNWpobmRTSXA3Qi0zc25kUjZ0RW05ODZPdEZCbVhiOTJtWWxkYWRkRWZlZmFnSFNUeUFEaXMwSmpoZ0pJQXFhRkNPYnRpc1RQVnlRc3M4Q1FvQ1NBWk5KYXM?oc=5
+- 큐브베리, '전국민 AI 페스티벌'서 AI 웹드라마 제작 체험 부스 선보인다 (뉴스1) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LUkZhV2dLLTdkNDRpdFZRTmVYNzIyYWJ4dmtBUTZFLTNjNVJpRkRWS3JZZ3VRRXFfU0ZqcHBlOTNkMngwc04wT2Y2dWZkMkpwMmJLLTNXd2Z4ajlLOFBrLU5DYUM?oc=5
+- 대중은 `금수저 논란` 싸늘한데…기네스 팰트로 "연예계 진출한 두 자녀 존경스러워"[해외이슈] (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rZkRyd3QzQjgyN3N0VkZZY0xxQWVBSHgxdkJmSUVmOEMyZWVjQ0l3c1NyMWIyNU93VC1NOC1MV2J2N25MbEVKNkJ3N3BNVkdnMDhiMGJoVTh4U1l4QWZWVw?oc=5
+- 김서형, 건강 악화로 드라마 하차 이후 첫 근황..빨간 모자 '강렬' (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1sWFZ3U0xmbWwwOGJvVnZZR3d5MnpqdVFXT19lVHFhTk9UdEwwTjhlNURMNllGY25lME1tcUZYV2cwalFyajNLV1JsMXhraGxyVkhVRXZwV3ZRd1ZlZXEzYUYwWkpYTlhPMGlmNVJlM1hSUU0?oc=5
+- 박은빈X김재원, '궁개꽃' 주인공 꿰찼다…궁중 로맨스 호흡 (경북도민일보) https://news.google.com/rss/articles/CBMiakFVX3lxTE9SQ1I5OXBINUYzekpTcjJOMXk1b3pXbVUxRG5vWUgxTnBWSkpLMC02UlIyNk9ub0tFSjN0VEU0SzQxMUd3QktOZkNUdnJMb2p5aV9kMDZXdlNBR3IyVm5yNVFBMUUzQ3U0Mmc?oc=5
+- ‘냉장고를 부탁해’ 박은영 셰프, 임신 17주차 깜짝 발표…“아들 태몽은 사자” (서울경제) https://news.google.com/rss/articles/CBMiUkFVX3lxTE16U0paTnRrU0tCbElWNXZ5UXdld0VlVW94VEJjelU4ekhRS0FEc0JzblltZXV5NkoyUG5PcC1xeTN0NE1QbWlVWmw0NWlKbFdNeVHSAVNBVV95cUxOb1l2anhibndwcUpBNlNCYURxX0FQNW9jY0lhSDVxVU1oSUxKWk1jT0VNY3JmWUNGcERUWEN2UjdBc0xsZGdFOTBhLWRCM3RsMjJROA?oc=5
+- 결승 보기도 전에 우승자부터…스포일러로 멍드는 서바이벌 예능 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uaElzSEMwT3BvVm1yLXZPSE9CVDF5RTlQUzZLWVE1OHBRRUpZUVBSZElHdlNHaGNOTkVfbHBmUDVKMHllTzhOdF9RcEdrX1lIeFV5VE8xWTNqZmc?oc=5
 - 조진웅과 한준호…과거를 용서하는 기준 [시사뒷담] (매일신문) https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiU18td044SmpDQ2lPaGNJNTBLQUNaQ3B1U2FhWlRmaWtscU9sdC1Ma0FlRFlQNEVkbVFwYWpuM3ZmTFlNOXFQU2RfU2hqc3NKUV9DX25iUXExbTdjQl9tT2l3?oc=5
-- '토르' 크리스 헴스워스, KBS '뉴스9' 기상캐스터 변신…"비구름 몰고 왔나" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FNDltYjNRaVN2ZWtMOE1yS0ViS21kdjRYWnBiWnJRLWZkNC1tckdPOUNTaEN6RnRSWjZpeWl5czFJZk82MFl0MGtfanYxbnpnMl9YZU9aaXpGa0hXaEJWMndJNkJvZw?oc=5
+- ‘놀면 뭐하니?’, 12월 1주 주간 2054 시청률 예능 1위..최고 6.5% (브레이크뉴스) https://news.google.com/rss/articles/CBMiQkFVX3lxTFBhcC1jeGdiTzhSZmctNHdaUjRqemxvc3RtUXY3TWJ0NlY3NEMtMW5rQk9YT3luWUFvcWZoRGxJenhSQQ?oc=5
 - 결승 전부터 SNS에 뜬 우승자 '스포'...멍드는 서바이벌 예능 (지디넷코리아) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1helRIRGp1N1czLWdrVk9kYmZxMUN5YUZqWURkQUE3a2NqZnhlLUdOeDZhVU9FU3FiRXhFRnhCMmFHMHFKNnQ4LWtpUVRseUhFY3BNdVV3?oc=5
+- 장도연, 사고 칠까…유기견과의 공동생활로 공개 전부터 벅찬 감동 예고한 韓 예능 (‘언더독’) (TV리포트) https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xQmFNUzBsU0d0QnZGSGNub2FMRzN1Mng0QUtHcFJNLVZWZ2U4ZmF3TkZ2UzBhM2lCdHhySTRlbjB6eWUyMnUtd245Y2VlNklzNUVpcHUtSGp5NFVCaVgxR2xvY9IBaEFVX3lxTFBTbUcyQlptamtMZ2VGVXI2aFp1ZXV1djNYNm1OT0tfa25kakRILXVzYU1BOW1NMV81NnBTaVJGUTNPeGRUWExmVjJaR0FvUHV3MXJTX0hqVVVEUV9lR0JPNUFfY1dHd1B1?oc=5
 - 임신한 ♥아내 우유 먹고 싶다는데…김종민 “죽을 것 같아 안 갔다” (www.twig24.com) https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY0xxOER3NkVFSzdvcGhkSTlEMFo4WnFPcl8yX1lOZzVtS0k3QjFzS2dFOGtaSzdnNzBIdGc0RXB5LWc4RWhuZk9hbkhOeDZVYjZoWUd1QkRBNHdhTTNvNlNCd2xMMnkyQmhmN09xdkNsU2RPa0RfcXNsOUpiY1lUQm9sRHZ4VWxF?oc=5
 - 김우빈, 이렇게까지 달라진다고?... ‘기프트’ 첫 주부터 연기 변신 → 시청률 껑충 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Nd0N3RV9EVms2ZmdqQk1Xc2tlalNoYzRhVzVIUEVNLUg3Z2dBek9Vd3RIazZtVUpqVkZQNGV4X2ZXQWVEbUVKX2F3MHp6SWtHYmctNk1nc0U3bnc?oc=5
 - 허남준, 대세 행보에 날개 달았다 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE9uY19OZW5vWmlFR1h4UHhzYzZWcEdNQ0RCQzlTODUzanpOck80dlhhOV8yRHl2dWh3akZySWk4a016UkFCTHdweUd0WFFkZXEtcUlpY2FUdW5yRmZ2VDBVSXBFdkhuQkFhWmYtWnl1VHJydDl0?oc=5
+- 큐브베리, ‘2026 전국민 AI 페스티벌’서 AI 웹드라마 제작 체험 부스 운영 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XOXpvODM5XzhDaEdvZ3ExNkVKY2J2TE5TWVFsUk11dWkzQno4NnV0ZVBJbVlxb0trQi1qRWxTTVRKQkVGejQ5VVhGYURXYmxnbzJWTTdheWJWWTdMVnfSAWNBVV95cUxOVHY0QVplanVvRUdQMUFIRVBBVVd1YkVVSHBGdmtUT2pKMnozdTk4RThDSUhpT3BRWXl2YWZtV0psZ3JjTDYwVnZIWnNmNkNab2gxeDN4QXQzTXlESER4TlBnMVU?oc=5
 - 김재원 박은빈과 드라마 주연 캐스팅…'궁개꽃' 만남 (맥스무비) https://news.google.com/rss/articles/CBMia0FVX3lxTFBOZVM2SGJ1M1hGd2FyRl9CQkdhWTRPNl9rY1NXYi1vanUxRVVqVldjTlhYN3lwdFNyT0tzczlzOGQ4SERQWTdORGg2ckkxZGYzUnRnN3YwSmJzZTByazNFd1R0NXdwcHowN044?oc=5
 - 스위클, 글로벌 AI 드라마 OTT 플랫폼 ‘PEPETV’ 출시… 스마트TV 11억및 e-SIM 45억 유저 시장 공략 (뉴스인) https://news.google.com/rss/articles/CBMia0FVX3lxTFBWYU9jRThOajVHR21NS2czM19WZERuREwxbzU1bFZlRExOUTA0R3ZvZlhBRklqaVBHemt1TFVhVXZrWXBuMzlXdTFRSy1fbnZ1bjFNZWg3VDF4ZXY0TnV4WUZObFIzZ3JPeF9n?oc=5
+- 안보현, 드라마 홍보에 진심이네…절친 김우빈까지 만났다 (앳스타일) https://news.google.com/rss/articles/CBMia0FVX3lxTE5SV2tEX2JUSGRmQW5HWHVrVWVqYzRiZkI2UmxrVG1ocThiNTN0ZTZNSS1rMkFaXzZJazdoX3NOeTlKNS1BYzIwd29vT3BJVFhQRk1PYllvUU5ka2ZwaTVIa2hOdlVzdm1kV1lv0gFuQVVfeXFMTm9oa2l6d1V6SWRrTDFrNjdySFh5a0t1dS00MWtxeWxWbDdpU2dJeDhRNFo1bFUxYm5aRS12WmVEYW1uaUpaaXVTcGQweXlHNXRqY1EtWDFENVdnOV9EMW9CNVQ2LTdianM5dUMzdnc?oc=5
+- 가수 인어, ‘더샵갤러리’ 패션쇼 포토월 빛낸 압도적 아우라 (더퍼블릭) https://news.google.com/rss/articles/CBMia0FVX3lxTE02UHdESnNRWW9wWjZPNmt0QWdtZTV3di1KYWw0QjNlMTFOV3JqNVVXQk5vX3cxdlJXTEtTVURfTXBnUll1Mm8wSEE4azJhdjFBZmNXQU0tSkJfZVFwbzNDUFh0eXhiX0M1VVBJ0gFvQVVfeXFMUHJlclJwRzNZdi1IbEFmeW5HTjNSLWtaZ1hQUWN6b0U3SmFxMWFoeUhVMjE5RzR0ZzluTzhkNUJLeVkzemo3bkJMUVJpRXU0WkhZQVlFUU9CU19LeUFmT2JKSUlBV2JYN3JodGdfM0JF?oc=5
 - ‘신의 구슬’ 안보현, 유튜브 예능 종횡무진…김우빈과 찐친 케미까지 (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzTi0tUURsTmRuM09LRFBNRURUSjhjQ0xGbXhiUUJKNFZvVWhaMUh5TnhMTUEzNFk1NzdqVUZNajdjTjlKck9sZHg4eG1BV3o5RWcxWU1YTUNIYlhEam9ZWFln?oc=5
 - 김예림, SBS 새 드라마 ‘꽃은 미끼야’ 합류…우도환 약혼녀 役 (브릿지경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTE1selZiWVhKbjNSRjVEOXVxQnNCN294ZWNnbE5rZ09IWUNxcmZFdHA4NUVqWk9RUUNnRFFQbEJBd29BZk9PZC1LUE5YVGNmZ1BGZ3pWc1B6TjhEUQ?oc=5
-- 고인범, ‘오늘은 뭐묵지’ 시즌3 출연 확정 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wWjVmNlNqZ0h3bWRTbHBuOEg0dEZPeDRWeW5JVTdaUWNNN2lMaDgzaUdqTkQ4djNEdFVCZnRYaWVMNDVuam91ZWlzZkpOZEpUcG1NM3I1LW81cGdrckHSAWNBVV95cUxQMTNBS0xiZFBkeDFwSjY5NlBuU3RlSXlMUDRGVFlva29rUHQ3S0hiaGhHSTVRRkF3SjRVT1dPdzI5WkYtU09Da2dxWXdLLW5BWjUtRTg2ajl6X090S0ZYS2xuZzg?oc=5
-- 무안군, 창작 모노드라마 '품바제로' 9일 공연 (LG헬로비전) https://news.google.com/rss/articles/CBMic0FVX3lxTE01UkVqUXJhOE9HQUhkcVVKNTkxd0xyQzRMNE1wZVFKZ1I2VjJDR1V3bW1FSF85QUZYNDZTVDVRWlNIRHltR1kycVNSZVJBMk5TUFU4cUtKckVSem5TZTlkQ0g1Wl9aU0NJamNIUk52T0JIUEHSAXZBVV95cUxPRUhGTWYxak14ZGZQbkxYcmFiclhDSVNvclp4RXNzd0owSkp6ZGtSTzNKV0pQZURrM1VFSlBhaUV3bi1RVnYtdXc3ZEpHV1M2NGhFWmo5RGJSOXVPWlpxNXZvVXZ0aTh4RkJlMFlYbjhzX1BWekdn?oc=5
+- 무안군, 창작 모노드라마 '품바제로' 9일 공연 (LG헬로비전) https://news.google.com/rss/articles/CBMidkFVX3lxTE9FSEZNZjFqTXhkZlBuTFhyYWJyWENJU29yWnhFc3N3SjBKSnpka1JPM0pXSlBlRGszVUVKUGFpRXduLVFWdi11dzdkSkdXUzY0aEVaajlEYlI5dU9aWnE1dm9VdnRpOHhGQmUwWVhuOHNfUFZ6R2fSAXZBVV95cUxPRUhGTWYxak14ZGZQbkxYcmFiclhDSVNvclp4RXNzd0owSkp6ZGtSTzNKV0pQZURrM1VFSlBhaUV3bi1RVnYtdXc3ZEpHV1M2NGhFWmo5RGJSOXVPWlpxNXZvVXZ0aTh4RkJlMFlYbjhzX1BWekdn?oc=5
+- 고인범, ‘오늘은 뭐묵지’ 시즌3 출연 확정 (스포츠경향) https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxM0FLTGJkUGR4MXBKNjk2UG5TdGVJeUxQNEZUWW9rb2tQdDdLSGJoaEdJNVFGQXdKNFVPV093MjlaRi1TT0NrZ3FZd0stbkFaNS1FODZqOXpfT3RLRlhLbG5nONIBY0FVX3lxTFAxM0FLTGJkUGR4MXBKNjk2UG5TdGVJeUxQNEZUWW9rb2tQdDdLSGJoaEdJNVFGQXdKNFVPV093MjlaRi1TT0NrZ3FZd0stbkFaNS1FODZqOXpfT3RLRlhLbG5nOA?oc=5
 - 안보현, 유튜브 예능서 ‘신의 구슬’ 홍보 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFBVbUVqSE5rSm1IX0xmSVRDZU1wNFoyTnZLUm8zd24wNGhWMHlWell3Rmkzbi1iTXlKT0Q5Rll5Qld6NTdqV3FOQzhUTVdyWUMxdlRGZE1iRFU4M3RfaVBkdVhzVzRMOEJ2cGNsMmNIRDR2UQ?oc=5
-- 청주영상위, 드라마 촬영 야간 부분 통제 (중앙매일) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hd0FrbUl1SkNIVTBzVmRjWTV1WVZKY1Z3bDBaamxid2FJU0xYVlN0Y19La0YzUFdQTTRYOUhFay1VYzRFUTBxeUVzOG5wNVRVT1pBbW9GU1l0b21zUTNDaEk4VGZCQQ?oc=5
-- ‘문무’ 이현욱·김강우 부자 독대, 달라진 아들 앞 미소…이지훈은 칼 겨눴다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PVGw1TnllUXZzYlA5SENqSGowUWxaRmpWWFl6R0NGcXBmS3RBZG5mSFpsUVFVWWpNNG1TVUpfN1k4dXZ1c0k3SFcxb1g4dUpmbnZmbTRR?oc=5
-- [드라마 리뷰] 함께 산다는 것의 의미를 묻다...《티셔츠가 마를 때까지》 (리뷰타임스) https://news.google.com/rss/articles/CBMicEFVX3lxTE10MHBRZXU1WUNzNE4tR3E0SDdfcUJ0Q0VXUFdwTzh5MDB1MDU0U0dYV0hiMzNEMkdzRUdaaE9OaC0wYlhTbFRmOEVWWG0ya0VTRmVFeWJSeVVHMlVqeEwxai1vWVI1MjB0cUJTMFlWT3k?oc=5
-- [TV톡] 밥알 세던 진양철 잊어라…이성민, '신의 구슬'서 존재감 증명 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE16V3QxUjdrTFN3NW9UNXU1NDN0eW5KdmktVkM5MFQxYnl3VFowM2NRMHBDU2VTMlFMQlhZY2pHRVlZQnNhSWpqSzNHZ2hobmRsQV9Hb0NBeGg2R1FOMU5xWg?oc=5
-- 차승원, 전설의 블랙요원 맞아?... 세차장 사장 된 충격 근황 (은퇴요원) (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TcmxfMjFjYlBzZXZCNHd1UE4taEJ0Y19DWlFLVUw4Wmx6LVVpdHU2cFZNSFotLWNESWVEVkdyZG0zTl96SHZnQnVhSllhSC16c2ZYT25jYmNvUkk?oc=5
-- KS 우승 ‘숨은 공헌자’…오러클린 삼성으로 컴백, 2억6000만 원 아시아쿼터 계약 [공식발표] (스포츠동아) https://news.google.com/rss/articles/CBMickFVX3lxTFBZMkJ6YWN0VVhGUjk2QTRKa0UxTGFLR3h6WkZKVlVGV0t3RnVJSXRTNEFFN2UzcTZrTUFxVFFtOTloaUZ0akZxZnJZbkNzcVZFcFAtNkxVZEZoaE92M2dDZzVKZzJFSERpaXhkZW10QVJ1Zw?oc=5
-- 올해 최고 시청률인데…아이유, 변우석 불참 선수 친 ‘MBC 연기대상’ 홀로 참석할까 (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE5UemNtRDBramczZEV2QUlONmUwWjFDV0VCYnZnWU5EUVk4WGxKTFBSdnYyYzhwX0cxMzFDaUxCVUxIRzZrZzNvWnBNMXJaYnVuZ1lEejFOV1hBNTRRaVUzMnVfVFdRUFhuc1NpdWZ4MnlQbU5felA2MDdzSQ?oc=5
-- 청주 성화터널 9~11일 야간 부분 통제… 드라마 촬영 (충북일보) https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hR2tPQjU3OHk2WncyUXM4dUhyWFhfdlVFQXhsRi0tVlg3LTVESjFPOU4zNWhjUERSSDh0c2RnOHBrQVhvQnBUbW0zbmhKLXJxam5pRGh4RXRJYlpNUjkzcGdR?oc=5
-- 스타트렌드 영화·드라마 남자 투표 1위 변우석, 식지 않는 인기 열기 (중앙이코노미뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE4yaTl6c3ZBUHNPRXlKclFVSEdCNFBIZEhkNlF5UDVsdkp2eEplMFVyQmZtVEd3SE9DSDZEVEFITHp3MUJzY3kwb01IY0lJU09EX1RhQVY5RnRWVDlWMzVOMGZ5N2lhdXNjc3dtTTlYdE1mZw?oc=5
-- ’35세’ 조진세, 11개월 만에 공개 열애→결별…”헤어진 지 4개월, 눈물도 흘려” (‘미우새’) (TV리포트) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SY1JoczhudTVNTDcwajJ1Z2dpS1ZtbzJVMS1obE1xXzFxUkV0cUFaeC03YVdSZEFoWG9aaTk2QzB1T3FwakV2Qmtkc3FYYkF1TjFhYUJaZ0J4aHR0RzRvajQ2QdIBaEFVX3lxTE1RSm5NbFgzSWQ3cWZiN2xueXJHbDg4Y3JrOXNnMzFpdVRhRy1lbkRrSzBmWHp0cExNZUtLVTJqb3IyUHFyd28zcS0xZDFadlRpYUpuVjBRYlRpT1NFLXFQLVhmQm03WjBJ?oc=5
-- ‘욕망의 덫’ 장서희, 사직서 던지며 “이번이 마지막”…유진석 옭아맨 살인 전력 압박 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PLW02V094dm9QX2lPMTJ0NTU0aWRkSUxyNGZJTWp5ZWt1VHAzSHhLUnF4X0NkSlpwUXEtemw3Rzk4ODVQajVtbHpZazJPX0FNcWIyMFVn?oc=5
-- 조진세, 공개 열애 11개월 만 결별 고백…"헤어진 지 4개월, 성격 차이 때문에" (미우새) (www.xportsnews.com) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fVlY1Y3Brdm1NeDkxdmFWak9jWlBMTkxxQkhXNU9DbzVHVUlXWDNoUlpJNlk2dGkyTzJrOE9nSVVwSDc1RmVBYlpldXZOYXpTejJscg?oc=5
-- 트리플에스, 'AAA 2026' 수상 기세 잇는다...새 디멘션 '아우라' 11일 출격 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFBlUmlMV01nTHZGeU5rRi00b19zN2hDd1JmNFdDOWlzQjJmSUZDUHR4ZmE1am9Ib1pkNFRNREczQWtKOGgzT2tRYXVRLVF6VEVnS3NHenduRTBBZ09wRzdJMVprMGRhTmUyS2FMb2J3?oc=5
-- 이호재 배우 빈소에 김태리 조문..."할아버지 마지막 길 지켰다" (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE8tQ3d1Y2tRVndDeUpZR0QtYXhEN1FvT2J6eVU2TGR5YlRYLTlzaGhrMFlycFN1RFl5M0VKX0FkcHJPN1N1Z1UwRXN0dEVLYUdhN2RERUZqRG0xOEZtb1M2SzNNcmgxR0x3RUU0U0ZRaw?oc=5
-- 김우빈, 당당한 열애 인정 후 ‘발망 사건’ 회자…전말은? (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aNkFjeFFDUUJiOEZtTXlzNXM4cXo2V1NTSU1EajZTWlZRVHYzRGxfaEdrdHRNRHYxMV9BOFk5X1FncWpxc1QtcTZJRUUtbWpHQUVmWg?oc=5
-- 김재원·박은빈 새 드라마 주연…'궁에는 개꽃이 산다' 출연 : 연예 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4anpvM3FVWWlVU2FmTVRLSFFzZS0xUmRQWE81eGxtd0ttTDlaZU90QVZXeEtiSDh0NV9obEZuODllV0xkUi1zZFV0MA?oc=5
-- 'IQ 156' 지일주, 직접 결혼 발표…미모의 ♥예비신부 공개 "행복하게 살겠다" (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE9IX3VGeHRhWExNMGpZN3ZESE1nQWE1UnhrZlJ0WTlGNVdPYW1TNTRhcTRJeGRQNmRfWXg0alNUeG1vQ3ByNXZ5REpVUVhVQnFVNm9EZVZkdHdsa1hmY2I2Q1JUd25hNjNMQ19ZMVh4Y3U?oc=5

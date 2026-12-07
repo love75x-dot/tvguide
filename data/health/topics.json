@@ -1,46 +1,87 @@
 {
- "updated": "2026-12-07T16:08:38.131199+09:00",
+ "updated": "2026-12-07T17:08:34.482567+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 47,
+   "count": 50,
    "angles": [
-    "효능",
     "에 좋은",
+    "효능",
     "부작용",
     "먹는 법"
    ],
    "items": [
     {
+     "title": "정관장, 혈당·콜레스테롤·혈압 관리 '레드써클 토탈케어' 출시",
+     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46038",
+     "t": "2026-12-07T17:06:00+09:00",
+     "by": "s-journal.co.kr"
+    },
+    {
+     "title": "진료실 밖 환자의 응급 신호…' 혈당 데이터'가 먼저 알렸다",
+     "link": "https://www.dailian.co.kr/news/view/1724192/?sc=Naver",
+     "t": "2026-12-07T16:42:00+09:00",
+     "by": "dailian.co.kr"
+    },
+    {
+     "title": "정관장, 홍삼 앞세워 대사 건강 시장 공략…혈당·혈압·콜레스테롤 통...",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065597340348872",
+     "t": "2026-12-07T16:20:00+09:00",
+     "by": "megaeconomy.co.kr"
+    },
+    {
+     "title": "정관장, 건강 관리 브랜드 '레드써클' 론칭...혈당·혈압·콜레스테롤 통...",
+     "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92200",
+     "t": "2026-12-07T16:12:00+09:00",
+     "by": "niceeconomy.co.kr"
+    },
+    {
      "title": "\"공복 혈당 정상이면 안심?\"…식후 ' 혈당 스파이크' 반복되면 당뇨병 위...",
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71052",
      "t": "2026-12-07T16:02:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 31,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "정관장, 혈당·콜레스테롤·혈압 관리 '레드써클 토탈케어' 출시",
+     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46038",
+     "t": "2026-12-07T17:06:00+09:00",
+     "by": "s-journal.co.kr"
     },
     {
-     "title": "밥 먹기 전 채소주스 한 잔…식후 혈당 상승 완화에 도움",
-     "link": "https://www.segye.com/newsView/20261207509018?OutUrl=naver",
-     "t": "2026-12-07T15:02:00+09:00",
-     "by": "segye.com"
+     "title": "정관장, 홍삼 앞세워 대사 건강 시장 공략…혈당·혈압·콜레스테롤 통...",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065597340348872",
+     "t": "2026-12-07T16:20:00+09:00",
+     "by": "megaeconomy.co.kr"
     },
     {
-     "title": "저 혈당 에 의식 잃은 50대…환자 목숨 구한 '이것'",
-     "link": "https://www.newsis.com/view/NISX20261207_0003898461",
-     "t": "2026-12-07T14:09:00+09:00",
-     "by": "newsis.com"
+     "title": "정관장, 건강 관리 브랜드 '레드써클' 론칭...혈당·혈압·콜레스테롤 통...",
+     "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92200",
+     "t": "2026-12-07T16:12:00+09:00",
+     "by": "niceeconomy.co.kr"
     },
     {
-     "title": "식후 혈당 관리 에 물보다 채소 착즙주스가 효과적",
-     "link": "https://biz.heraldcorp.com/article/10961358?ref=naver",
-     "t": "2026-12-07T13:48:00+09:00",
-     "by": "biz.heraldcorp.com"
+     "title": "혈압 약, 저위험군 뇌졸중 위험 낮출 수 있어…연구",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721087",
+     "t": "2026-12-07T16:08:00+09:00",
+     "by": "digitaltoday.co.kr"
     },
     {
-     "title": "정관장, 콜레스테롤·혈당·혈압 관리 '레드써클 토탈케어' 출시",
-     "link": "http://www.babytimes.co.kr/news/articleView.html?idxno=74909",
-     "t": "2026-12-07T12:30:00+09:00",
-     "by": "babytimes.co.kr"
+     "title": "겨울철 급격한 기온 변화, 혈압 변동성 키워…고혈압·저혈압 모두 비상",
+     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/07/20261207500203?wlog_tag3=naver",
+     "t": "2026-12-07T15:55:00+09:00",
+     "by": "seoul.co.kr"
     }
    ]
   },
@@ -86,55 +127,32 @@
    ]
   },
   {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 29,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "혈압 약, 저위험군 뇌졸중 위험 낮출 수 있어…연구",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721087",
-     "t": "2026-12-07T16:08:00+09:00",
-     "by": "digitaltoday.co.kr"
-    },
-    {
-     "title": "겨울철 급격한 기온 변화, 혈압 변동성 키워…고혈압·저혈압 모두 비상",
-     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/07/20261207500203?wlog_tag3=naver",
-     "t": "2026-12-07T15:55:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "정관장, 콜레스테롤·혈당·혈압 관리 '레드써클 토탈케어' 출시",
-     "link": "http://www.babytimes.co.kr/news/articleView.html?idxno=74909",
-     "t": "2026-12-07T12:30:00+09:00",
-     "by": "babytimes.co.kr"
-    },
-    {
-     "title": "혈당·혈압·콜레스테롤 관리 한 번에…정관장, '레드써클' 론칭",
-     "link": "https://www.etnews.com/20261207000222",
-     "t": "2026-12-07T12:16:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "혈압 아래쪽 숫자 대수롭지 않게 봤다면?⋯심장·콩팥 건강 '적신호'",
-     "link": "https://kormedi.com/?p=2919885",
-     "t": "2026-12-07T12:03:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
    "name": "콜레스테롤",
    "kind": "질환·증상",
-   "count": 11,
+   "count": 14,
    "angles": [
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "정관장, 혈당·콜레스테롤·혈압 관리 '레드써클 토탈케어' 출시",
+     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46038",
+     "t": "2026-12-07T17:06:00+09:00",
+     "by": "s-journal.co.kr"
+    },
+    {
+     "title": "정관장, 홍삼 앞세워 대사 건강 시장 공략…혈당·혈압·콜레스테롤 통...",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065597340348872",
+     "t": "2026-12-07T16:20:00+09:00",
+     "by": "megaeconomy.co.kr"
+    },
+    {
+     "title": "정관장, 건강 관리 브랜드 '레드써클' 론칭...혈당·혈압·콜레스테롤 통...",
+     "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92200",
+     "t": "2026-12-07T16:12:00+09:00",
+     "by": "niceeconomy.co.kr"
+    },
     {
      "title": "아몬드 vs 땅콩, 콜레스테롤 낮추는 데 더 좋은 견과류는?",
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71074",
@@ -146,24 +164,6 @@
      "link": "http://www.babytimes.co.kr/news/articleView.html?idxno=74909",
      "t": "2026-12-07T12:30:00+09:00",
      "by": "babytimes.co.kr"
-    },
-    {
-     "title": "혈당·혈압·콜레스테롤 관리 한 번에…정관장, '레드써클' 론칭",
-     "link": "https://www.etnews.com/20261207000222",
-     "t": "2026-12-07T12:16:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "혈당·혈압·콜레스테롤 '한 병에'…정관장, '레드써클' 출시",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=581232&class=17&grp=",
-     "t": "2026-12-07T11:22:00+09:00",
-     "by": "joseilbo.com"
-    },
-    {
-     "title": "정관장, 혈당·혈압·콜레스테롤 관리 겨냥 '레드써클' 출시",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612070744569675204ead0791_7",
-     "t": "2026-12-07T10:54:00+09:00",
-     "by": "thepowernews.co.kr"
     }
    ]
   },
@@ -289,46 +289,6 @@
    ]
   },
   {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "살 빼려고 시작한 '저탄고지' 식단… 오히려 염증 유발한다고?",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71083",
-     "t": "2026-12-07T14:02:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "간 염증·섬유화 심할수록 간외암 발생 위험 높아",
-     "link": "https://www.ikunkang.com/news/articleView.html?idxno=51965",
-     "t": "2026-12-07T08:50:00+09:00",
-     "by": "ikunkang.com"
-    },
-    {
-     "title": "“혈당 폭등하고, 염증 퍼질라”… 내과 의사가 경고한 ‘빨간 소스’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402798.html",
-     "t": "2026-12-07T04:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "황신혜, 성대 염증 진단받았다…\"속삭이지도 말라고\" (황신혜)",
-     "link": "https://www.xportsnews.com/article/2226475",
-     "t": "2026-12-06T10:19:00+09:00",
-     "by": "xportsnews.com"
-    },
-    {
-     "title": "“몸속 염증 폭발한다”… 의사가 경고한 ‘뱃살의 위험성’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401884.html",
-     "t": "2026-12-05T03:01:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "코로나",
    "kind": "질환·증상",
    "count": 8,
@@ -366,6 +326,87 @@
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633699",
      "t": "2026-12-05T10:40:00+09:00",
      "by": "cbci.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "살 빼려고 시작한 '저탄고지' 식단… 오히려 염증 유발한다고?",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71083",
+     "t": "2026-12-07T14:02:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "간 염증·섬유화 심할수록 간외암 발생 위험 높아",
+     "link": "https://www.ikunkang.com/news/articleView.html?idxno=51965",
+     "t": "2026-12-07T08:50:00+09:00",
+     "by": "ikunkang.com"
+    },
+    {
+     "title": "“혈당 폭등하고, 염증 퍼질라”… 내과 의사가 경고한 ‘빨간 소스’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402798.html",
+     "t": "2026-12-07T04:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "황신혜, 성대 염증 진단받았다…\"속삭이지도 말라고\" (황신혜)",
+     "link": "https://www.xportsnews.com/article/2226475",
+     "t": "2026-12-06T10:19:00+09:00",
+     "by": "xportsnews.com"
+    },
+    {
+     "title": "“몸속 염증 폭발한다”… 의사가 경고한 ‘뱃살의 위험성’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401884.html",
+     "t": "2026-12-05T03:01:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "[김시효의 양한방 면역이야기] 치매가 되기 쉬운 세상으로 변한 이유 / ...",
+     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37167",
+     "t": "2026-12-07T17:02:00+09:00",
+     "by": "topclass.chosun.com"
+    },
+    {
+     "title": "비만한 중년서 장기 체중 감소 폭 클수록 알츠하이머 치매 위험 높아",
+     "link": "https://www.monews.co.kr/news/articleView.html?idxno=415846",
+     "t": "2026-12-07T06:02:00+09:00",
+     "by": "monews.co.kr"
+    },
+    {
+     "title": "[Health&] 기억력 저하 느껴진다면, 치매 위험 살피고 좋은 콜레스테롤 ...",
+     "link": "https://www.joongang.co.kr/article/25485140",
+     "t": "2026-12-07T05:30:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "\"뇌졸중 겪으면 치매 위험 최대 2.3배\"… 20년 지나도 위험 격차 그대로",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71011",
+     "t": "2026-12-05T13:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "“혈당 관리는 치매 예방에도 중요”…중년의 뇌 건강 관리법",
+     "link": "https://kormedi.com/?p=2919247",
+     "t": "2026-12-05T11:06:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },
@@ -446,47 +487,6 @@
    ]
   },
   {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "비만한 중년서 장기 체중 감소 폭 클수록 알츠하이머 치매 위험 높아",
-     "link": "https://www.monews.co.kr/news/articleView.html?idxno=415846",
-     "t": "2026-12-07T06:02:00+09:00",
-     "by": "monews.co.kr"
-    },
-    {
-     "title": "[Health&] 기억력 저하 느껴진다면, 치매 위험 살피고 좋은 콜레스테롤 ...",
-     "link": "https://www.joongang.co.kr/article/25485140",
-     "t": "2026-12-07T05:30:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "\"뇌졸중 겪으면 치매 위험 최대 2.3배\"… 20년 지나도 위험 격차 그대로",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71011",
-     "t": "2026-12-05T13:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "“혈당 관리는 치매 예방에도 중요”…중년의 뇌 건강 관리법",
-     "link": "https://kormedi.com/?p=2919247",
-     "t": "2026-12-05T11:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "60세 이상 당뇨병 환자, 혈액 속 ‘이 단백질’ 높으면⋯치매 위험 4배",
-     "link": "https://kormedi.com/?p=2919230",
-     "t": "2026-12-05T10:02:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
    "name": "커피",
    "kind": "식품·제철",
    "count": 5,
@@ -527,6 +527,44 @@
    ]
   },
   {
+   "name": "홍삼",
+   "kind": "영양제",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "정관장, 홍삼 앞세워 대사 건강 시장 공략…혈당·혈압·콜레스테롤 통...",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065597340348872",
+     "t": "2026-12-07T16:20:00+09:00",
+     "by": "megaeconomy.co.kr"
+    },
+    {
+     "title": "정관장, 대사 건강 관리 시장 공략…홍삼·홍국·코엔자임Q10 결합 제품...",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215703",
+     "t": "2026-12-07T14:08:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "정관장, 홍삼 기반 건강기능식품 사업 다각화",
+     "link": "http://www.paxetv.com/news/articleView.html?idxno=288793",
+     "t": "2026-12-07T11:54:00+09:00",
+     "by": "paxetv.com"
+    },
+    {
+     "title": "\"콜레스테롤·혈당·혈압 잡는 홍삼\"...정관장, '레드써클 토탈케어' 출...",
+     "link": "https://www.mt.co.kr/living/2026/12/07/2026120709304732704",
+     "t": "2026-12-07T09:42:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "정관장, 홍삼·홍국·코엔자임Q10 결합한 건강기능식품 선보여",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612070744569675204ead0791_12",
+     "t": "2026-12-07T07:46:00+09:00",
+     "by": "lawissue.co.kr"
+    }
+   ]
+  },
+  {
    "name": "감기",
    "kind": "질환·증상",
    "count": 4,
@@ -557,6 +595,38 @@
      "link": "https://www.wikitree.co.kr/articles/1180515",
      "t": "2026-12-04T21:20:00+09:00",
      "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "“빵 못 먹겠다” 아이린 털어놓은 건강 문제… 어쩌면 ‘수면 부족’ ...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/07/2026120702109.html",
+     "t": "2026-12-07T17:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "다이어트 열쇠는 식탁·수면",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085825",
+     "t": "2026-12-07T14:04:00+09:00",
+     "by": "newsclaim.co.kr"
+    },
+    {
+     "title": "[청년발언대] 잠자는 시간 줄여 살아가는 청년들…수면 부족은 더 이상...",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230750",
+     "t": "2026-12-05T12:02:00+09:00",
+     "by": "youthdaily.co.kr"
+    },
+    {
+     "title": "낮잠 안 자야 밤에 잘 잔다?…부모가 알아야 할 아기 수면 상식",
+     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81167",
+     "t": "2026-12-05T10:00:00+09:00",
+     "by": "mkhealth.co.kr"
     }
    ]
   },
@@ -593,60 +663,30 @@
    ]
   },
   {
-   "name": "홍삼",
-   "kind": "영양제",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "정관장, 대사 건강 관리 시장 공략…홍삼·홍국·코엔자임Q10 결합 제품...",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215703",
-     "t": "2026-12-07T14:08:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "정관장, 홍삼 기반 건강기능식품 사업 다각화",
-     "link": "http://www.paxetv.com/news/articleView.html?idxno=288793",
-     "t": "2026-12-07T11:54:00+09:00",
-     "by": "paxetv.com"
-    },
-    {
-     "title": "\"콜레스테롤·혈당·혈압 잡는 홍삼\"...정관장, '레드써클 토탈케어' 출...",
-     "link": "https://www.mt.co.kr/living/2026/12/07/2026120709304732704",
-     "t": "2026-12-07T09:42:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "정관장, 홍삼·홍국·코엔자임Q10 결합한 건강기능식품 선보여",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612070744569675204ead0791_12",
-     "t": "2026-12-07T07:46:00+09:00",
-     "by": "lawissue.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "수면",
-   "kind": "운동·생활",
+   "name": "지방간",
+   "kind": "질환·증상",
    "count": 3,
-   "angles": [],
+   "angles": [
+    "부작용"
+   ],
    "items": [
     {
-     "title": "다이어트 열쇠는 식탁·수면",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085825",
-     "t": "2026-12-07T14:04:00+09:00",
-     "by": "newsclaim.co.kr"
+     "title": "올릭스 \"지방간 치료제 1상 안전성 확인\"…후속 개발 릴리 손에",
+     "link": "https://news.bizwatch.co.kr/article/healthcare/2026/12/07/0020",
+     "t": "2026-12-07T16:21:00+09:00",
+     "by": "bizwatch.co.kr"
     },
     {
-     "title": "[청년발언대] 잠자는 시간 줄여 살아가는 청년들…수면 부족은 더 이상...",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230750",
-     "t": "2026-12-05T12:02:00+09:00",
-     "by": "youthdaily.co.kr"
+     "title": "사흘 연속 과음했다고 지방간이?…연말 술자리 생존법 [건강팩트체크]",
+     "link": "https://www.donga.com/news/Health/article/all/20261204/135136068/2",
+     "t": "2026-12-06T09:01:00+09:00",
+     "by": "donga.com"
     },
     {
-     "title": "낮잠 안 자야 밤에 잘 잔다?…부모가 알아야 할 아기 수면 상식",
-     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81167",
-     "t": "2026-12-05T10:00:00+09:00",
-     "by": "mkhealth.co.kr"
+     "title": "지방간에 과음 겹치면 '심장'도 위험… 심방세동 발생 가능성 27% 높아",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70960",
+     "t": "2026-12-04T19:00:00+09:00",
+     "by": "hidoc.co.kr"
     }
    ]
   },
@@ -696,28 +736,6 @@
      "link": "https://www.fnnews.com/news/202611251606369581",
      "t": "2026-12-05T07:00:00+09:00",
      "by": "fnnews.com"
-    }
-   ]
-  },
-  {
-   "name": "골다공증",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "분당서울대병원 공동연구팀, 흉부 X선으로 골다공증 골절 위험 예측하는...",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215684",
-     "t": "2026-12-05T19:12:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "흉부 엑스레이 한 장으로 골다공증 골절 위험 예측",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402433.html",
-     "t": "2026-12-04T16:26:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -855,28 +873,6 @@
    ]
   },
   {
-   "name": "지방간",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "사흘 연속 과음했다고 지방간이?…연말 술자리 생존법 [건강팩트체크]",
-     "link": "https://www.donga.com/news/Health/article/all/20261204/135136068/2",
-     "t": "2026-12-06T09:01:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "지방간에 과음 겹치면 '심장'도 위험… 심방세동 발생 가능성 27% 높아",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70960",
-     "t": "2026-12-04T19:00:00+09:00",
-     "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
    "name": "칼슘",
    "kind": "영양제",
    "count": 2,
@@ -893,6 +889,22 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629574",
      "t": "2026-12-04T18:10:00+09:00",
      "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "가지",
+   "kind": "기타",
+   "count": 1,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "늙은 호박, 겨울철 건강 지키는 세 가지 효능 / 호박씨도 버리지 마세요",
+     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37166",
+     "t": "2026-12-07T16:52:00+09:00",
+     "by": "topclass.chosun.com"
     }
    ]
   },

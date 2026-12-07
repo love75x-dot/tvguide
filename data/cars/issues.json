@@ -1,46 +1,16 @@
 {
- "updated": "2026-12-07T18:10:46.375533+09:00",
+ "updated": "2026-12-07T19:10:56.096397+09:00",
  "car": [
-  {
-   "name": "자율주행",
-   "count": 26,
-   "items": [
-    {
-     "title": "악천후에 해킹까지… 자율주행 차 극한 테스트 현장 가보니",
-     "link": "https://news.mtn.co.kr/article/2026120716361369189",
-     "t": "2026-12-07T17:50:00+09:00",
-     "by": "mtn.co.kr"
-    },
-    {
-     "title": "정의선 자율주행 반격 시동…모셔널, 레벨4 로보택시 상용화 개시",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261207010002787",
-     "t": "2026-12-07T17:24:00+09:00",
-     "by": "asiatoday.co.kr"
-    },
-    {
-     "title": "현대차도 막힌 실증 문턱···라이드플럭스, 자율주행 주도권 잡나",
-     "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425597",
-     "t": "2026-12-07T17:24:00+09:00",
-     "by": "sisajournal-e.com"
-    },
-    {
-     "title": "[더벨]정의선 자율주행 속도전...모셔널, 레벨4 로보택시 상용화",
-     "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612071635554440104686",
-     "t": "2026-12-07T17:08:00+09:00",
-     "by": "thebell.co.kr"
-    },
-    {
-     "title": "연세대 \"로봇· 자율주행 '피지컬 AI' 성공 열쇠는 기초 공학과 안전\"",
-     "link": "https://www.fnnews.com/news/202612071631227256",
-     "t": "2026-12-07T16:33:00+09:00",
-     "by": "fnnews.com"
-    }
-   ]
-  },
   {
    "name": "현대차",
    "count": 30,
    "items": [
+    {
+     "title": "[현장칼럼] 테슬라에 밀린 자율주행 , 현대차 탓만일까",
+     "link": "https://www.dt.co.kr/article/12099371?ref=naver",
+     "t": "2026-12-07T18:15:00+09:00",
+     "by": "dt.co.kr"
+    },
     {
      "title": "내 현대차 부품도 '라벨갈이'? 중국산→국산 둔갑 의혹, 정의선 등 고발...",
      "link": "https://www.imaeil.com/page/view/2026120717501638739",
@@ -64,12 +34,42 @@
      "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425597",
      "t": "2026-12-07T17:24:00+09:00",
      "by": "sisajournal-e.com"
+    }
+   ]
+  },
+  {
+   "name": "자율주행",
+   "count": 23,
+   "items": [
+    {
+     "title": "[현장칼럼] 테슬라에 밀린 자율주행 , 현대차 탓만일까",
+     "link": "https://www.dt.co.kr/article/12099371?ref=naver",
+     "t": "2026-12-07T18:15:00+09:00",
+     "by": "dt.co.kr"
     },
     {
-     "title": "현대차 ·기아, '핵심 텃밭' 유럽·호주·멕시코서 중국車 추격 '빨간불'",
-     "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260733",
-     "t": "2026-12-07T17:02:00+09:00",
-     "by": "insightkorea.co.kr"
+     "title": "악천후에 해킹까지… 자율주행 차 극한 테스트 현장 가보니",
+     "link": "https://news.mtn.co.kr/article/2026120716361369189",
+     "t": "2026-12-07T17:50:00+09:00",
+     "by": "mtn.co.kr"
+    },
+    {
+     "title": "정의선 자율주행 반격 시동…모셔널, 레벨4 로보택시 상용화 개시",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261207010002787",
+     "t": "2026-12-07T17:24:00+09:00",
+     "by": "asiatoday.co.kr"
+    },
+    {
+     "title": "현대차도 막힌 실증 문턱···라이드플럭스, 자율주행 주도권 잡나",
+     "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425597",
+     "t": "2026-12-07T17:24:00+09:00",
+     "by": "sisajournal-e.com"
+    },
+    {
+     "title": "[더벨]정의선 자율주행 속도전...모셔널, 레벨4 로보택시 상용화",
+     "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612071635554440104686",
+     "t": "2026-12-07T17:08:00+09:00",
+     "by": "thebell.co.kr"
     }
    ]
   },
@@ -110,45 +110,15 @@
    ]
   },
   {
-   "name": "타이어",
-   "count": 18,
-   "items": [
-    {
-     "title": "금호타이어, 군용 무인차량 타이어 시장 진출",
-     "link": "http://www.jndn.com/article.php?aid=1796633788444499113",
-     "t": "2026-12-07T18:00:00+09:00",
-     "by": "jndn.com"
-    },
-    {
-     "title": "금호타이어, 한화에어로 군용 무인차량에 에어리스 타이어 공급…국내...",
-     "link": "https://www.ngetnews.com/news/articleView.html?idxno=556680",
-     "t": "2026-12-07T17:52:00+09:00",
-     "by": "ngetnews.com"
-    },
-    {
-     "title": "금호타이어, 한화에어로스페이스 군용 무인차량에 에어리스 타이어 공급",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=269163",
-     "t": "2026-12-07T17:38:00+09:00",
-     "by": "finomy.com"
-    },
-    {
-     "title": "공기 주입 없이도 달리는 타이어",
-     "link": "https://www.mk.co.kr/article/12228062",
-     "t": "2026-12-07T17:30:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "넥센타이어, AI로 타이어 소음 예측… 신차 용 타이어 경쟁력 강화",
-     "link": "http://www.lkp.news/news/articleView.html?idxno=86842",
-     "t": "2026-12-07T17:12:00+09:00",
-     "by": "lkp.news"
-    }
-   ]
-  },
-  {
    "name": "전기차",
    "count": 18,
    "items": [
+    {
+     "title": "희토류 없는 전기차 모터, 디아이씨·인천대 공동 개발",
+     "link": "https://www.hankyung.com/article/2026120749461",
+     "t": "2026-12-07T18:19:00+09:00",
+     "by": "hankyung.com"
+    },
     {
      "title": "COP31 공약 지지했지만…전기화 예산은 전기차 편중, 산업·건물 전환은...",
      "link": "https://www.ajunews.com/view/20261207171126571",
@@ -172,18 +142,48 @@
      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453869",
      "t": "2026-12-07T16:04:00+09:00",
      "by": "businesspost.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "금호타이어",
+   "count": 15,
+   "items": [
+    {
+     "title": "금호타이어, 군 다목적 무인차량에 에어리스 타이어 공급",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511811",
+     "t": "2026-12-07T18:40:00+09:00",
+     "by": "pinpointnews.co.kr"
     },
     {
-     "title": "[ET시론]전기차 다음의 경쟁 한국은 지금 무엇에 투자할 것인가",
-     "link": "https://www.etnews.com/20261207000127",
-     "t": "2026-12-07T16:01:00+09:00",
-     "by": "etnews.com"
+     "title": "금호타이어, 방산 접수… 軍 무인차량에 탑재",
+     "link": "https://www.fnnews.com/news/202612071826338700",
+     "t": "2026-12-07T18:27:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "금호타이어, 군용 무인차량 타이어 시장 진출",
+     "link": "http://www.jndn.com/article.php?aid=1796633788444499113",
+     "t": "2026-12-07T18:00:00+09:00",
+     "by": "jndn.com"
+    },
+    {
+     "title": "금호타이어, 한화에어로 군용 무인차량에 에어리스 타이어 공급…국내...",
+     "link": "https://www.ngetnews.com/news/articleView.html?idxno=556680",
+     "t": "2026-12-07T17:52:00+09:00",
+     "by": "ngetnews.com"
+    },
+    {
+     "title": "금호타이어, 한화에어로스페이스 군용 무인차량에 에어리스 타이어 공급",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=269163",
+     "t": "2026-12-07T17:38:00+09:00",
+     "by": "finomy.com"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 18,
+   "count": 17,
    "items": [
     {
      "title": "\"차량용 반도체 전략 품목 내재화해야\"···한자연, 글로벌 협력 병행 ...",
@@ -221,7 +221,7 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 23,
+   "count": 22,
    "items": [
     {
      "title": "차량과 오토바이 에 벽돌 테러 60대 남성 검거",

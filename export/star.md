@@ -1,9 +1,9 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-07 18:10 (한국 시간)
+갱신: 2026-12-07 19:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
-- '1420만 유튜버' 햄지, ♥12년 연인과 결혼…임신 이어 겹경사 [전문] (기사 13건) https://news.nate.com/view/20261206n15887
+- '1420만 유튜버' 햄지, ♥12년 연인과 결혼…임신 이어 겹경사 [전문] (기사 14건) https://news.nate.com/view/20261206n15887
 - 리센느 원이, 무대 실수 논란 인정하며 눈물…잠 포기하고 연습 도와준... (기사 5건) https://news.nate.com/view/20261206n15728
-- 배두나, '급속 노화 논란' 속 외모 소신 "굳이 가릴 필요 못 느껴…맨얼굴 ... (기사 5건) https://news.nate.com/view/20261206n13245
+- 배두나, '급속 노화 논란' 속 외모 소신 "굳이 가릴 필요 못 느껴…맨얼굴 ... (기사 6건) https://news.nate.com/view/20261206n13245
 - 송혜교·공유 같이 밥 먹은 브이로그 돌연 비공개…"업로더가 삭제" 불만 ... (기사 8건) https://news.nate.com/view/20261206n12403
 - 김종민은 예비아빠 되고 담배 끊었는데…김준호, 김지민 임신에도 전자담배... (기사 3건) https://news.nate.com/view/20261206n15349
 - 조윤희, 딸이 '전남편' 이동건 언급하자 얼굴 빨개졌다…"아빠는 안 그랬나... (기사 5건) https://news.nate.com/view/20261206n15010
@@ -16,24 +16,32 @@
 - 장원영-지창욱 '완벽한 비주얼 커플'[★포토] (기사 3건) https://news.nate.com/view/20261207n01547
 - 구성환, '나혼산' 설정 없는 '찐' 멤버 밝혔다…"연예인 중에 김대호·... (기사 2건) https://news.nate.com/view/20261207n02008
 - 이단·사이비 논란 억울함 토로한 박진영, 올해도 10억 기부…5년간 50억 ... (기사 1건) https://news.nate.com/view/20261207n03734
-- 현빈♥손예진, 日서 또 포착…100엔숍 앞에서 마스크도 없이 '소탈' [... (기사 10건) https://news.nate.com/view/20261207n06407
+- 현빈♥손예진, 日서 또 포착…100엔숍 앞에서 마스크도 없이 '소탈' [... (기사 11건) https://news.nate.com/view/20261207n06407
 - '갈 곳 잃은' 양홍원, 찜질방서 포착…"돈도 많은데 왜?" (기사 3건) https://news.nate.com/view/20261207n03139
 - '송지은♥' 박위, 구독자 93만명도 깨졌다…CCTV 논란 이후 108일만 (기사 2건) https://news.nate.com/view/20261207n08147
 - '어벤져스' 크리스 헴스워스 "우리딸, '둠스데이' 토르 딸로 출연" [SS현... (기사 3건) https://news.nate.com/view/20261207n12270
 - [현장포토] "월드 와이드 진"…진, 리얼 잘생김 (기사 1건) https://news.nate.com/view/20261207n07195
 
 ## 최근 연예 기사
-- [노트북 단상] 전적으로 믿을 수 있습니까? (부산일보) https://news.google.com/rss/articles/CBMidEFVX3lxTE8xT3RxakRsU2xZd1p4T3FQTlhnYTVEVWVVZnBDZG1fRG1tSjN6RE85b1EteG5OQnFObGlxMEJDc0ZlVTh1MFlvREw1ci1VbVRySVQ3ZjdzTkdNUUhOUnl0X01YMm1xZG1sRlk5aXNOTGJLc3NK?oc=5
+- 안보현이 밝힌 '배우만의 특권' 정체는?… "일일드라마 시절 매사 테스트받는 압박감 심했다" 솔직 고백까지 (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KR2g1V0thY2hwNGhoUGhrR3d6X2lHU2V1OXBMQ3ZuQUpRU0NrUVRUU0I2U1cyRWZ3d1BaZnUzUnNFN3FlM0tSa3Y2Q3RubFJKaUsyRUIydGpMMHNRM194U0p5aw?oc=5
+- 드라마 '지붕 없는 집'이 최종 에피소드 수를 확정하고, 토안과 한의 심야 데이트 장면을 공개했다. (Vietnam.vn) https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbkIzck0yUHJNZkM3ay0xNWY4NEkwMm1lZWFzeUFVMEdLTWpaaUhYaENaX19lR3d3dW5JMG1EQ3lJVVJhWlF5ZmhlZGhaSFVkNUQ0T1F4b294d1E0NmtHY0toYUtvcjZVT0lkRmQtNWNIaHdYN2lIMktVelVGTDF5R1BncDFkbjdDSWNYeGFnSEFnRHZBNC0xdHFSck80UVgxMHJETVp5ano?oc=5
+- SM, 소속 아티스트 열애설 부인…“불법 유포된 내용, 모두 사실 아냐” [공식] (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE5obUIxVVNxZ3lCVVdRM3o4NDJLOUUwQVFaeDg4OWJRSHotRFhrWmdKTzJkYlZzVFp2bTFJcGlGbDVsbWJWM01ZdDJVQlM2MGhsM3lqcFBJal9UaGM?oc=5
+- 무안군, 9일 창작 모노드라마 ‘품바제로’ 공연 (일등방송) https://news.google.com/rss/articles/CBMiREFVX3lxTE90Y2U1SkZCRHpCa2VURGFtd3UyYWxZOGZjMFVSeXU1VFByalpOZlRnUjBwVFZ0YmlsS0FFM2s4U19nX19k?oc=5
+- 드라마 작가가 주목한 논산·아산 명소 어디? (www.pinenews.co.kr) https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ad0lOa0FyaFRyc0JjNE5paVBQblBzRkxQZy1TTFZISmhxX04zZGdUVVJ2WE5zSVl3aElsVnRad0Q3aHRHWjQw?oc=5
+- 킴 카다시안, 한 남성과 다정히 대화…알고보니 과거 열애설 상대 올랜드 블룸 (뉴스1) https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ydEMyNDJoOXpycVNOY1VEUGVUdnhjdFRwbk1iSFJNMGhFSm1RR2pENUNaQWh1QUw0NDhVaFM3YnJWU1ZTQmZQN1R1YjlpaHhxaGVHcFhCbHZET0RyenRsZkItQ3hfdFQw?oc=5
+- 4위 류준열・2위 양홍원…'차라리 비밀연애로 남았으면 더 좋았을 것 같은 스타' 1위는? (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fOVRBNEZVQmJIUUUyRUY5enVvVnJBYUllVXNQbms2dUZxWHRJWlo2NjBjM0habHVVNmJWTkhVS0Jnam5UdHMydDhCMGs4ZlZhckVvUFNn?oc=5
+- [노트북 단상] 전적으로 믿을 수 있습니까? (부산일보) https://news.google.com/rss/articles/CBMie0FVX3lxTE1xaDlEQkMxYTJCSXhwamVRMVFEXzV2WmtXa3h0VmtpNDEyckl1MVJoMHdpTkNHcjBHTldLVWwzYTM1ZEw3cXRMYnRsOWNNcWJwZUpjcmpndmd6XzZBQ2hFckhkRGVnRlJ6QllaLW84QmM2R3NSR1ZkTUZKNA?oc=5
 - 지일주 결혼 발표...IQ 156 뇌섹남 사로잡은 미모의 동갑 친구 (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZUllXNWM2VHBKNzBsVkVBUFJVRXJTSmNFNjFIOG42SWtOd0VGMWFzVXp0X21QNkVvSFNTT1VmYVhMS2VQNlZ2eGZSSEVqRlZuY01KQXZieTVwamRTSXZOSGdKZ3dMdUgxeF94QkhpUQ?oc=5
-- ‘푸른길’·‘메리 베리 러브’, 국경 넘은 한일 합작의 진화 (www.newsq.co.kr) https://news.google.com/rss/articles/CBMiakFVX3lxTE9RWExEMS00b3VkZkVRdEZGdkZLN3ZVUjNtUkNHMElhc3V6a3VxYnBhUTh5Slhxb2ZfVkswUW5vRGFfMFdNcmNoaEdYb3B2QkFZVGk0UFliTl9TYVloS3h4WVFITWNZY2hVNlE?oc=5
-- ‘건강 악화→복귀작 하차’ 김서형, 얼굴 꽁꽁 감싸고 ‘의외의 장소’ 방문 [MHN:피드] (mhnse.com) https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtVkV5a1hEd1Z0WmZDWUtHUUIxUFRNZ2hFU2xoU2NXNGU3anQ4LXZodHR4WEE3dmhWMm9EVE5Rdnd4TWxMUUZVQmdRUWxXRjBncVhuNmJ5NkFFajhyU1hjVHFCNA?oc=5
+- ‘푸른길’·‘메리 베리 러브’, 국경 넘은 한일 합작의 진화 (스포츠Q) https://news.google.com/rss/articles/CBMiakFVX3lxTE9RWExEMS00b3VkZkVRdEZGdkZLN3ZVUjNtUkNHMElhc3V6a3VxYnBhUTh5Slhxb2ZfVkswUW5vRGFfMFdNcmNoaEdYb3B2QkFZVGk0UFliTl9TYVloS3h4WVFITWNZY2hVNlE?oc=5
 - “드라마 촬영 ‘주 52시간’ 큰 성과지만, 갈 길 멀어요” (한겨레) https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XTFQ0MEcyQU9pNVp5YlFNV3VFSUFvcmJUdmJSZzJMUlVaOEd3ZWw5RGJzX3ZhSVBQZXFvRGF3am5uMjd3MWlVYms4ZVBKdDZIbS1wVzlxQTVMMTdpVDB5ckZMdU0?oc=5
 - '경도인지장애' 전원주, 건강 우려 속 근황 포착 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFB2WnAyZDdlbklDbWMtWGNpVXdJVVBuLTNiNHBPTmE2Z2FqamRfaFdRZlMzaUVDQ25QQUs5UU5iaVZVV3ZNOU9teXowU3Y4UElER0FraXBFakV0Zzc2ZnF2RGtQbE5XUnMxbGt6b1lfdGNFMU9T?oc=5
 - Baby DONT Cry 이현, ‘라디오스타’서 방출한 예능감…시청자 매료 & 호평 !! (뉴스인) https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZSDVock9uRWNKb3lSSUlaM2lVOGhBdjhVOE5mZHZLLWp5MjZScUtHRktQRjVKMXNPSWhLVThYbU9fZEYyQTVROHMxemxBdTlqWTIxQ0psM3ZMd0VvaWtXVHJ3VWVjcnZJdFlZ?oc=5
+- 10년 만에 시즌2로 복귀하는데… “이건 방영 안 하는 게 맞다” 말 나오는 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE81VFdRVXNWSGNvMjdUQXNheVNYckNZbEh4TmQ5VFpLd2V0RndNZ25mMFZvamFOSTdNZXdSNmRpVGxzUjQwSHpJN1JYaUp4MUdGcVdxT0N3?oc=5
 - 성훈x오세영, 키스에 이별 통보까지…엔딩 맛집 ‘보스의 노골적 취향’ (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZbWI5UFp5U0VNbWExTGVWQ1pMeXIwV2RWWU5YbjRpTWMwYlRwMG4tUURWWUFCSmFBS3hYNV9WVlA3YkExXzZ4UTZOenkwZHdqcU5BN09BU1E0Q2s?oc=5
 - 이찬원이 오랫동안 사랑받을 수밖에 없는 10가지 이유 : 연예 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxVFBDbmNOM0FCcmg0bnJPbmZJcGVEd1ZxNHZwU19pYzJvNTNXNXE5RUY2SkpLYUxvQ2ZVZ0dPWVlJYjlyMGVOYTg2QQ?oc=5
 - 스타들의 소탈한 일상…송혜교 컵라면·김태희 콘서트 응원 (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5MS2lMZXZMejhqRkc3VnRfeDNMWElsNU1xODBRdG1KOXJXVXJ0RmJwQWQyNmIyMjZMczFJVV9lejU5YVBOZGxRdU9ZNjRLbmNaR0c3Y3dUTlRHOGxXLXFUc1RMUnZ5S3NybWlReXBwV1E0SkU?oc=5
 - 가수 마이진 ‘불후의 명곡’ 첫 출연 최고 시청률 찍고 (더퍼블릭) https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZZ2xsV0RhV29LV3JyYUhuR2ZmZW91Q1RkRzVFY3FkY1kzZ3E3RVA4WmxfSEtGYVJ6eFVIblF4ZWU5SEpqcThicV9GZ0ZMLVNMTHh4NzE5LW10Y2xiYVAtenJYakJHa19MUmgw0gFvQVVfeXFMUE1BNXRiWnhMNVdxbDIxYmZHVXZDZXpRWE9zMnBYV1dqT3RUaGNLQ2ZobjgwRElvZmU1LWQyQXgyR1JxNlFvZmdEVnpZeXAxbGgtTXZMVk1LQngxNHgzVHRJNG04MllmclIwcHZVRXRR?oc=5
+- 어깨동무 연예인 봉사단, 포항 고교생 3명에 장학금 300만원 전달 (인천일보) https://news.google.com/rss/articles/CBMicEFVX3lxTE9tMTdWd2gtRUp3YzNuRmQtMHdJaEZMVmlwdHJzbDhBNTladDdVa1M2dUNOekRid2l4SEFaanJYTzZzRDdLLTlLQmI3ejFMVHpORmNxcWhVa2p1UTR1X1ZpS29sOG5lek5acFdrTU9qYlc?oc=5
 - BUS 진욱, 단체 셀카로 컴백 암시 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFBiY3B3U29VTWQyb2JKOGhOQ0p5SzhSeVhOWnZZeWNRazk4Zzh6UXV5VWdEeGJpdHRIRmhoQ3dwcEJhM0VRR3pWdzExNXpjdjR4SXQ0SW5BdmFnYldfcWlMdzlKVkVUYUQ2NGNpM2c4WHRRQQ?oc=5
 - "침대 고르기도 과학"…에이스침대, 궤도와 유튜브 예능 공개 (한국경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhTURXUVdjdkZCbjhhUC1iSktyWjdhXzJoMkZEc2xWVlRXMlAyUlBPSGR1UlBKczBlQTZEaHVORkFqc0d2M1cxa0x5ZHk3WmRNaTlMV0ZNUEFHdw?oc=5
 - 에이스침대, 유튜브 예능 '에이스 궤도의 잠복근무' 공개 (이데일리) https://news.google.com/rss/articles/CBMigAFBVV95cUxNcDVCNlJvTGxMYVhRcDhhc05Tb1VncE9PU0YyUnpuaEllS2E5djlvdHBtajNjOWxqMVhXTTdEUklXU2NTdXlTR0xVM3h6bWZOQ3hGbU5tRHdSMlVoSVlLaTRlNzlURXlLRGxIMmk4S3FFcDNQUk85UGhLbkN2bldGTA?oc=5
@@ -45,11 +53,3 @@
 - 지일주, 예비신부 얼굴 공개하며 결혼 소감 전했다 (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTFBkUnZ6c2tIVkFVSmRlelZxUjNyNWpobmRTSXA3Qi0zc25kUjZ0RW05ODZPdEZCbVhiOTJtWWxkYWRkRWZlZmFnSFNUeUFEaXMwSmpoZ0pJQXFhRkNPYnRpc1RQVnlRc3M4Q1FvQ1NBWk5KYXM?oc=5
 - 큐브베리, '전국민 AI 페스티벌'서 AI 웹드라마 제작 체험 부스 선보인다 (뉴스1) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LUkZhV2dLLTdkNDRpdFZRTmVYNzIyYWJ4dmtBUTZFLTNjNVJpRkRWS3JZZ3VRRXFfU0ZqcHBlOTNkMngwc04wT2Y2dWZkMkpwMmJLLTNXd2Z4ajlLOFBrLU5DYUM?oc=5
 - 대중은 `금수저 논란` 싸늘한데…기네스 팰트로 "연예계 진출한 두 자녀 존경스러워"[해외이슈] (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rZkRyd3QzQjgyN3N0VkZZY0xxQWVBSHgxdkJmSUVmOEMyZWVjQ0l3c1NyMWIyNU93VC1NOC1MV2J2N25MbEVKNkJ3N3BNVkdnMDhiMGJoVTh4U1l4QWZWVw?oc=5
-- 박은빈X김재원, '궁개꽃' 주인공 꿰찼다…궁중 로맨스 호흡 (경북도민일보) https://news.google.com/rss/articles/CBMiakFVX3lxTE9SQ1I5OXBINUYzekpTcjJOMXk1b3pXbVUxRG5vWUgxTnBWSkpLMC02UlIyNk9ub0tFSjN0VEU0SzQxMUd3QktOZkNUdnJMb2p5aV9kMDZXdlNBR3IyVm5yNVFBMUUzQ3U0Mmc?oc=5
-- 김서형, 건강 악화로 드라마 하차 이후 첫 근황..빨간 모자 '강렬' (스포탈코리아) https://news.google.com/rss/articles/CBMiggFBVV95cUxPZE5kWlprY0dyYXA1VW5CU1JINl9LRDZNUDJYVUNlOWpjekhBYnNZZG1OdjdOWGtHZm5QdGNFUmhtc1J6ZlJzVGlPTXl6bHhRWWd4d0hDZ05VV0RsQ1VxWGRQRHZReVJPWk5paGl3ZVh5RDAybHNnWXhHNWxxSkQ3RnlR?oc=5
-- ‘냉장고를 부탁해’ 박은영 셰프, 임신 17주차 깜짝 발표…“아들 태몽은 사자” (서울경제) https://news.google.com/rss/articles/CBMiUkFVX3lxTE16U0paTnRrU0tCbElWNXZ5UXdld0VlVW94VEJjelU4ekhRS0FEc0JzblltZXV5NkoyUG5PcC1xeTN0NE1QbWlVWmw0NWlKbFdNeVHSAVNBVV95cUxOb1l2anhibndwcUpBNlNCYURxX0FQNW9jY0lhSDVxVU1oSUxKWk1jT0VNY3JmWUNGcERUWEN2UjdBc0xsZGdFOTBhLWRCM3RsMjJROA?oc=5
-- 결승 보기도 전에 우승자부터…스포일러로 멍드는 서바이벌 예능 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uaElzSEMwT3BvVm1yLXZPSE9CVDF5RTlQUzZLWVE1OHBRRUpZUVBSZElHdlNHaGNOTkVfbHBmUDVKMHllTzhOdF9RcEdrX1lIeFV5VE8xWTNqZmc?oc=5
-- 조진웅과 한준호…과거를 용서하는 기준 [시사뒷담] (매일신문) https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiU18td044SmpDQ2lPaGNJNTBLQUNaQ3B1U2FhWlRmaWtscU9sdC1Ma0FlRFlQNEVkbVFwYWpuM3ZmTFlNOXFQU2RfU2hqc3NKUV9DX25iUXExbTdjQl9tT2l3?oc=5
-- ‘놀면 뭐하니?’, 12월 1주 주간 2054 시청률 예능 1위..최고 6.5% (브레이크뉴스) https://news.google.com/rss/articles/CBMiQkFVX3lxTFBhcC1jeGdiTzhSZmctNHdaUjRqemxvc3RtUXY3TWJ0NlY3NEMtMW5rQk9YT3luWUFvcWZoRGxJenhSQQ?oc=5
-- 결승 전부터 SNS에 뜬 우승자 '스포'...멍드는 서바이벌 예능 (지디넷코리아) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1helRIRGp1N1czLWdrVk9kYmZxMUN5YUZqWURkQUE3a2NqZnhlLUdOeDZhVU9FU3FiRXhFRnhCMmFHMHFKNnQ4LWtpUVRseUhFY3BNdVV3?oc=5
-- 장도연, 사고 칠까…유기견과의 공동생활로 공개 전부터 벅찬 감동 예고한 韓 예능 (‘언더독’) (TV리포트) https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xQmFNUzBsU0d0QnZGSGNub2FMRzN1Mng0QUtHcFJNLVZWZ2U4ZmF3TkZ2UzBhM2lCdHhySTRlbjB6eWUyMnUtd245Y2VlNklzNUVpcHUtSGp5NFVCaVgxR2xvY9IBaEFVX3lxTFBTbUcyQlptamtMZ2VGVXI2aFp1ZXV1djNYNm1OT0tfa25kakRILXVzYU1BOW1NMV81NnBTaVJGUTNPeGRUWExmVjJaR0FvUHV3MXJTX0hqVVVEUV9lR0JPNUFfY1dHd1B1?oc=5

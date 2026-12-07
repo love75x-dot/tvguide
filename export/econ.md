@@ -1,34 +1,34 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-07 18:10 (한국 시간)
+갱신: 2026-12-07 19:10 (한국 시간)
 ## 지금 이슈
 1. **경기남부광역철도** (언론사 18곳)
-   - 경기남부광역철도 수원 정거장 위치는 2030년 이후 윤곽 https://www.thereport.co.kr/news/articleView.html?idxno=94114
-   - GTX만 3개 노선 들어선다고?…한꺼번에 호재 몰린 '이 동네' https://www.hankyung.com/article/2026120747881
-   - 수원 전철역 14개서 30개로 늘어난다…‘격자 철도 ’ 완성 ‘성큼’ https://www.donga.com/news/Society/article/all/20261207/135157592/1
-2. **코스피** (언론사 37곳)
-   - 롤러 코스피 또 출렁…나스닥 23시간에 국장 '촉각' https://biz.sbs.co.kr/article_hub/20000351278?division=NAVER
-   - 삼전-마이크론 실시간 저울질… 코스피 , 美악재 선반영 줄어들 듯 https://www.hankyung.com/article/2026120749141
-   - 코스피 , 0.34% 내린 5223.94 마감…코스닥도 0.58% 하락 https://news.mtn.co.kr/article/2026120715501387254
-3. **철도** (언론사 32곳)
-   - 창원시 핵심 철도 사업 3건 국가계획 반영… 의창구, 시민 홍보 나선다 http://www.gndomin.com/news/articleView.html?idxno=500007
-   - 철도 망 대동맥 구축 예산확보가 관건 http://www.domin.co.kr/news/articleView.html?idxno=1578118
-   - 박완수 지사 "경남의 철도·산업·경제 곳곳에서 변화" http://www.gndomin.com/news/articleView.html?idxno=499990
-4. **달러 환율** (언론사 14곳)
-   - 원·달러 환율 1310원대 초반으로…연저점 넘어 2년여 만에 최저 https://www.industrynews.co.kr/news/articleView.html?idxno=91002
-   - 원·달러 환율 2년 2개월 만에 최저…수출기업 달러 매도 영향 http://www.srtimes.kr/news/articleView.html?idxno=219671
-   - “2년 2개월 만에 최저” 원·달러 환율, 1314.4원...美 고용 부진에 달... https://www.betanews.net/article/view/beta202612070131
-5. **김진일 금통위원** (언론사 9곳)
-   - 김진일 금통위원 "포워드 가이던스, 불확실성 높을수록 양날의 검" https://www.econovill.com/news/articleView.html?idxno=759879
-   - 김진일 금통위원 “美연준처럼 회의 줄일 필요 없어”…‘매파 성향’... https://www.seoul.co.kr/news/economy/finance/2026/12/07/20261207500253?wlog_tag3=naver
-   - 김진일 금통위원 "포워드 가이던스, 양날의 검...지속적 개선 추진" https://www.hankyung.com/article/202612074505i
-6. **연말** (언론사 14곳)
-   - 증시 조정에 자산운용사 실적 직격탄…연말 '리스크 관리·수익 다변화... https://www.econovill.com/news/articleView.html?idxno=759866
-   - [단독] ‘3일 내 지급’ 긴급복지 예산, 연말 또 고갈 https://www.segye.com/newsView/20261207514897?OutUrl=naver
-   - 한국투자증권, 연말 절세 수요 겨냥 ISA 신규 고객 확보 나서 http://www.thefirstmedia.net/news/articleView.html?idxno=215760
-7. **금리** (언론사 14곳)
-   - 증시 약세에 국고채 금리 일제히 하락…3년물 연 3.704% https://biz.sbs.co.kr/article_hub/20000351293?division=NAVER
-   - [인하의 착시]④하나銀 신용대출 가산 금리 , 주담대 인하 폭의 2배 올라 http://www.hansbiz.co.kr/news/articleView.html?idxno=891039
-   - 내년 美 금리 전망, 2023년 이후 최대 격차..."5% 웃돌거나 4% 밑돌거나" https://www.betanews.net/article/view/beta202612070127
+   - 수원·화성·오산 철도 망 확충… 배차 간격 단축 https://news.skbroadband.com/news/articleView.html?idxno=245304
+   - 수원 경기남부광역철도 정부 계획안에 포함…노선 확정 등은 숙제 https://www.newsworks.co.kr/news/articleView.html?idxno=905843
+   - 경기남부 철도 지도 어떻게 달라지나? https://news.skbroadband.com/news/articleView.html?idxno=245296
+2. **철도** (언론사 35곳)
+   - [사설]전남광주 철도 망 확충 청신호 기대된다 http://www.kjdaily.com/article.php?aid=1796637305694703018
+   - [사설] 첫 관문 넘은 전북 철도 망, 착공까지 가야 https://www.jjan.kr/article/20261207500326
+   - 3개 철도 사업으로 초 광역 철도 교통 중심 도시 떠올라 http://www.gocj.net/news/articleView.html?idxno=155227
+3. **코스피** (언론사 25곳)
+   - 널뛰기 장세에 규제벽까지… 코스피 상장 26년만 ‘단 1건’ https://www.dt.co.kr/article/12099382?ref=naver
+   - 코스피, FOMC 경계·AI 악재에 약보합 마감…5,223선 후퇴 https://www.goodnews1.com/news/articleView.html?idxno=467122
+   - 코스피 5341 출발해 5223 마감…반도체주 약세 https://www.kbmaeil.com/article/20261207500741
+4. **2개월 최저** (언론사 12곳)
+   - 원·달러 환율 1,310원대까지 하락…2년 2개월 만에 최저 https://www.cwn.kr/news/articleView.html?idxno=63610
+   - [외환-마감] 네고 파워로 1,310원 초반대…2년 2개월 만에 최저 https://news.einfomax.co.kr/news/articleView.html?idxno=4448373
+   - 달러 대비 원화 환율 1314.4원… 2년 2개월 만에 최저 https://www.chosun.com/economy/stock-finance/2026/12/07/MPKIXO5KEZFTDBYKQ6SNV7EMOY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+5. **신한라이프** (언론사 19곳)
+   - 신한라이프, 조직개편·경영진 인사…79팀→67팀으로 http://www.segyebiz.com/newsView/20261207517280?OutUrl=naver
+   - 신한라이프, 79개 팀서 67개 팀으로 축소…영업·자산운용 강화 https://www.businessplus.kr/news/articleView.html?idxno=121083
+   - 신한라이프, 10그룹·11본부로 개편…소비자보호책임자 전무 격상 https://www.koreareport.co.kr/news/articleView.html?idxno=55633
+6. **연말** (언론사 15곳)
+   - 연말 증시 FOMC 시험대…산타랠리냐 반짝 반등이냐 https://www.sentv.co.kr/article/view/sentv202612070157
+   - 불경기에도 '크리스마스'엔 지갑 연다…호텔·파인다이닝 '연말 특수' 호... https://www.newsworks.co.kr/news/articleView.html?idxno=905856
+   - '연말까지 금융기관 집적 이어졌다' 전북자치도, 유리자산운용 전주사무... http://www.domin.co.kr/news/articleView.html?idxno=1578173
+7. **달러** (언론사 15곳)
+   - 원·달러 환율 1,310원대까지 하락…2년 2개월 만에 최저 https://www.cwn.kr/news/articleView.html?idxno=63610
+   - 엔비디아, 시가총액 2조 5,000억 달러 증발…AI 반도체 투자 불안 확산 https://www.jemin.com/news/articleView.html?idxno=850699
+   - [오늘의 원화] 달러-원 1,314.4원…올해 최저 https://www.tokenpost.kr/news/insights/450680
 
 ## 신청 마감 임박
 - 2027년 옥천군 공공도서관 기간제 근로자 공개 채용 외 (마감 2026-12-21) https://www.dynews.co.kr/news/articleView.html?idxno=877069
@@ -40,33 +40,33 @@
 - 파주시, 2027년 영농부산물 파쇄 신청 접수 (마감 2027-01-08) https://www.vegannews.co.kr/news/article.html?no=417927
 
 ## 최근 24시간 소식
-- 김진일 금통위원 "포워드 가이던스, 불확실성 높을수록 양날의 검" (econovill.com) https://www.econovill.com/news/articleView.html?idxno=759879
-- 철새 길목에 세금 더 얹나? 가덕도신공항 밀어붙이기 논란 (newspenguin.com) https://www.newspenguin.com/news/articleView.html?idxno=22540
-- 경남은행-부산은행 합병 논란…도민 신뢰부터 돌아봐야 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=590578
-- [더나은미래 경제브리핑] 美 증시 밤낮없이 사고판다, 오늘부터 ‘야간... (futurechosun.com) https://futurechosun.com/?p=169003
-- 증시 조정에 자산운용사 실적 직격탄…연말 '리스크 관리·수익 다변화... (econovill.com) https://www.econovill.com/news/articleView.html?idxno=759866
-- 울산 금융자산 10억 이상 부자 7700명…지방 광역시 증가율 1위 (iusm.co.kr) https://www.iusm.co.kr/news/articleView.html?idxno=1071445
-- 창원시 핵심 철도 사업 3건 국가계획 반영… 의창구, 시민 홍보 나선다 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=500007
-- 철도 망 대동맥 구축 예산확보가 관건 (domin.co.kr) http://www.domin.co.kr/news/articleView.html?idxno=1578118
-- 박완수 지사 "경남의 철도·산업·경제 곳곳에서 변화" (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=499990
-- 2030년까지 공항 개발에 16조4000억원…인천공항 5단계 확장 검토 (segye.com) https://www.segye.com/newsView/20261207516637?OutUrl=naver
-- 달러 대비 원화 환율 1314.4원… 2년 2개월 만에 최저 (chosun.com) https://www.chosun.com/economy/stock-finance/2026/12/07/MPKIXO5KEZFTDBYKQ6SNV7EMOY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 금값 반등…"가상자산 못 믿겠다" (hankyung.com) https://www.hankyung.com/article/2026120749621
-- 롤러 코스피 또 출렁…나스닥 23시간에 국장 '촉각' (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000351278?division=NAVER
-- 박완수 지사 “경남 철도·산업·경제 곳곳서 변화…도민 삶의 질 개선... (kukinews.com) https://www.kukinews.com/article/view/kuk202612070217
-- 박홍근 "825조 내년 예산, 체감도 역대 정부 중 가장 클 것" (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261207180657nUR
-- 신한투자증권, AI 전담부서 이어 특허 3건 확보…증권사 기술 경쟁 가속 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=325345
-- 차바이오텍, 오픈이노베이션 참여 기업 모집…"기업당 2.7억원 지원금 " (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612070151&t=NN
-- 김진일 금통위원 “美연준처럼 회의 줄일 필요 없어”…‘매파 성향’... (seoul.co.kr) https://www.seoul.co.kr/news/economy/finance/2026/12/07/20261207500253?wlog_tag3=naver
-- [신도시 광역철도, 어긋난 궤도] ③건설부터 운영까지…지속 가능한 철... (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=922798
-- 유럽 덮친 폭염·가뭄…올해 생산 손실 160조원, 내년 먹거리값 오를 듯 (newsis.com) https://www.newsis.com/view/NISX20261207_0003899251
-- 통합특별시, 무안 국가산단 지정 속도 (jndn.com) http://www.jndn.com/article.php?aid=1796634156444508003
-- 노후 대비하려고 꼬박꼬박 돈 넣었는데…연금보험 가입자 '분통' (hankyung.com) https://www.hankyung.com/article/2026120749561
-- "행정 '관리' 민간 '운영' 역할분담 효과"… 공익사업 추진 제안도 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261208010002820
-- "美고용 부진, 연준의 골디락스 인상 속도로 이어질 수도" (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4448371
-- [이브닝컷] 출발은 좋았는데···반도체는 주춤, 보안주는 급등 (womaneconomy.co.kr) https://www.womaneconomy.co.kr/news/articleView.html?idxno=262043
-- 소득·신용 그대로인데 대출 은 어렵다…신혼부부·무주택자 금융생활의... (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=141674
-- 삼전-마이크론 실시간 저울질… 코스피 , 美악재 선반영 줄어들 듯 (hankyung.com) https://www.hankyung.com/article/2026120749141
-- 증시 약세에 국고채 금리 일제히 하락…3년물 연 3.704% (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000351293?division=NAVER
-- [분석] 2349억원 'LG AI연구원' 기반시설 수주…LG CNS 장기 매출 확보 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=305488
-- 美·英, 해외주식 '이월공제' 무기한인데…韓은 손실 못넘겨 불이익 (hankyung.com) https://www.hankyung.com/article/2026120749121
+- 괴산군, '농어촌 기본소득 시범사업' 최종 선정···내년 월 20만 원 지... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2501671
+- 신한라이프, 조직개편·경영진 인사…79팀→67팀으로 (segyebiz.com) http://www.segyebiz.com/newsView/20261207517280?OutUrl=naver
+- [경제와미래]‘농업인의 정의’, 다시 합시다 (sjbnews.com) https://sjbnews.com/news/news.php?number=894351
+- 경북도, 정책자문위원회와 함께 민선 9기 대전환 정책과제 51건 구체화 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=889837
+- [반도체·AI 대전환 제2차 포럼 토론] 박종원 "꼬리표 달린 예산 아닌 진... (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=931593
+- 우상호 “강원은 지금 대전환 중”..산업·SOC·농촌인구증가 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10961733?ref=naver
+- “내수확대·고용안정에 중점”…中, 내년 경제 정책 방향 제시 (kmib.co.kr) https://www.kmib.co.kr/article/20261207501681
+- 신한라이프, 79개 팀서 67개 팀으로 축소…영업·자산운용 강화 (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=121083
+- [사설] 인천내항 재 개발 , 속도보다 정교하게 (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043323
+- 널뛰기 장세에 규제벽까지… 코스피 상장 26년만 ‘단 1건’ (dt.co.kr) https://www.dt.co.kr/article/12099382?ref=naver
+- 미래에셋자산운용 'TIGER 머니마켓액티브 ETF' 순자산 4조 넘겨 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1027041
+- “주식 반토막 났는데요”…서동주 고민에 존리가 강조한 투자법은 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03936006645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 사학 연금 , 윤리경영 헌장 선포…책임있는 윤리경영 실천 다짐 (etnews.com) https://www.etnews.com/20261207000438
+- 신한라이프, 10그룹·11본부로 개편…소비자보호책임자 전무 격상 (koreareport.co.kr) https://www.koreareport.co.kr/news/articleView.html?idxno=55633
+- 유명현 산청군수 "농어촌 기본소득 시범사업 차질 없이 준비" (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1027052
+- 신한라이프, 2027년 조직개편 단행…조직 슬림화·영업력 강화 (ajunews.com) https://www.ajunews.com/view/20261207185733838
+- 신한라이프, 2027년 조직개편 단행…영업 경쟁력·미래 성장 기반 강화 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=156110
+- 소득별 기초연금 차등 지급, 복지위 통과‥최대 38만 원 지급 (imnews.imbc.com) https://imnews.imbc.com/news/2026/politics/article/6871583_36911.html
+- 신한라이프, 2027년 조직개편·경영진 인사…영업·자산운용 경쟁력 강... (seoultimes.news) https://www.seoultimes.news/news/article.html?no=2000103213
+- LH, 미개방데이터 활용 거점 확대…자립준비청년 지원도 강화 (wikileaks-kr.org) https://www.wikileaks-kr.org/news/articleView.html?idxno=195912
+- 서울 집값 상승세 꺾였지만…외곽은 "체감 못 해" (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261207185907Isx
+- 여주시, 세금 행정 문턱 낮춘다…징수 중심서 납세자 편의 중심으로 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7197680
+- 크림서현, 부천 식품 기업 아이케이푸드 홍보모델 활동… 라이브커머스... (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=243585
+- 무안군, 28일부터 민생안정 지원금 10만 원 지급 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=511813
+- 양평힐링기도원, 제14회 3.3.3. 금식성회 열고 ‘사륜구동 목회시스템’... (christiantoday.co.kr) https://www.christiantoday.co.kr/news/379139
+- HMM, 외국인 순매수 1위…7일 302억9000만원 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=418027
+- 원·달러 환율 1,310원대까지 하락…2년 2개월 만에 최저 (cwn.kr) https://www.cwn.kr/news/articleView.html?idxno=63610
+- 신한라이프, 2027년 조직개편·경영진 인사…영업·자산운용·소비자보... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2406368
+- [사설]전남광주 철도 망 확충 청신호 기대된다 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796637305694703018
+- '토허제 폐지법' 국회로…"규제 뿌리뽑자" VS "투기 과열 막아야" (greened.kr) https://www.greened.kr/news/articleView.html?idxno=356690

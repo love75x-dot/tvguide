@@ -1,13 +1,13 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-07 18:10 (한국 시간)
+갱신: 2026-12-07 19:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 384건) · 많이 다룬 방향: 절약, 추천
-- **난방** (계절 살림, 기사 49건) · 많이 다룬 방향: 절약
+- **김장** (계절 살림, 기사 382건) · 많이 다룬 방향: 절약, 추천
+- **난방** (계절 살림, 기사 47건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 29건) · 많이 다룬 방향: 주의
 - **관리비** (생활비·절약, 기사 22건)
 - **전기요금** (생활비·절약, 기사 9건) · 많이 다룬 방향: 절약
-- **가습기** (계절 살림, 기사 7건)
 - **할인** (생활비·절약, 기사 7건) · 많이 다룬 방향: 절약
+- **가습기** (계절 살림, 기사 6건)
 - **건조기** (청소·세탁, 기사 3건) · 많이 다룬 방향: 절약, 방법
 - **곰팡이** (청소·세탁, 기사 3건)
 - **난방비** (생활비·절약, 기사 3건)
@@ -39,26 +39,26 @@
 - 할인행사: 쓱데이(~2027-02-19), 블프, 십일절, 코세페, 넾다세일
 
 ## 최근 리빙 소식
+- 부안 해당화로타리클럽, 사랑의 김장 김치 담그기 봉사 진행 (sjbnews.com) https://sjbnews.com/news/news.php?number=894678
+- iM금융그룹, 임직원 가족과 함께 ‘빵· 김장 나눔’ 실천 (tk.newdaily.co.kr) https://tk.newdaily.co.kr/site/data/html/2026/12/07/2026120750347.html
+- 군위군, 9개 봉사단체 손길 모아 경로당 216곳에 김장 2.5톤 전달 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=889865
+- 증평군, 내년 3월까지 겨울철 복지위기가구 집중 발굴·지원 추진 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2501670
+- 대우건설, 고척1동에 김장 김치 50상자 전달…지역사회와 나눔 실천 (thedailypost.kr) https://www.thedailypost.kr/news/articleView.html?idxno=117671
+- 제주 전력 생산·소비 한눈에…에너지 통합시스템 본격화 (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=429468
+- 대구보훈병원 직원들, 급여 끝자리 모아 김장김치 500㎏·연탄 1500장 기... (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093446
+- 세대·국적 초월한 ' 김장 '… 라우어 시니어타운 1만 포기 나눔 (fnnews.com) https://www.fnnews.com/news/202612071835488311
+- 고려아연 온산제련소, 지역 취약계층에 김장 김치 1000포기 지원 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=330299
+- 국제라이온스협회 대구지구, 1만여 포기 '사랑의 합동 김장 나눔 봉사' (imaeil.com) https://www.imaeil.com/page/view/2026120718240575357
+- 내년 에너지 시장 키워드 ‘AI 전력망 병목’ 해소 (dt.co.kr) https://www.dt.co.kr/article/12099374?ref=naver
+- 극동대, 지역 취약계층 50가구에 김장 김치 전달 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2501655
+- 송산라이온스클럽, 송산면 복지시설 5곳에 쌀· 김장 김치 전달 (idjnews.kr) https://www.idjnews.kr/news/articleView.html?idxno=304489
+- 전주 덕진동 자생단체, 취약가구 62곳에 김장 김치 전달 (domin.co.kr) http://www.domin.co.kr/news/articleView.html?idxno=1578183
 - 대한적십자사봉사회 함양군협의회, 희망풍차 김장 나눔 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=499909
 - 진주남강청실회 '사랑을 나눠요! 김장 김치 나눔' 진행 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=499911
 - 진주평거복지관 사랑의 김장 김치 나눔 행사 진행 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=499895
 - 포토-경남은행 의령지점, 김장 김치 100상자 기탁 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=499968
 - 민주평통 사천시협의회, 북한이탈주민에 김장 김치 나눔 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=499908
 - 창원시 용잠사 연말 맞아 '사랑의 김장 김치' 30통 기탁 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=499913
-- 26년째 김장 으로 희망 잇다…초록우산 경남동부후원회 따뜻한 나눔 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=499984
-- BNK경남은행, 연말 맞아 밀양시에 김장 김치 기탁 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6618299?utm_source=naver&utm_medium=article&utm_campaign=20261207180739
-- [‘ 김장 철 요통’ 예방과 치료] 막 버무리다 몸 버린다 (knnews.co.kr) https://www.knnews.co.kr/news/articleView.php?idxno=1556903
-- 우이동청소년문화센터, 청소년 참여·지역공헌 성과 인정…'서울시의회... (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=245366
-- 안소현의 꾸준한 나눔, 취약계층에 난방 비 후원을 7년째 하다니…”따뜻... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120717590199270
-- [2030 칼럼] 기꺼이 김장 을 (busan.com) https://www.busan.com/view/busan/view.php?code=2026120717545724499
-- 광주글로벌모터스, 김장 김치 지역 복지시설 전달 (jndn.com) http://www.jndn.com/article.php?aid=1796633723444497011
-- 대우건설, 고척1동서 '사랑의 김장 나눔'.. 김장 김치 50상자 전달 (breaknews.com) http://www.breaknews.com/1257469
-- 합천 가회면자원봉사회, 사랑의 김장 담그기 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=590551
-- "따뜻한 손길, 행복한 밥상" 군위군 사랑의 김장 나눔 (kbmaeil.com) https://www.kbmaeil.com/article/20261207500291
-- 통영사립유치원연합회, 도천동에 김장 김치 기부 (idomin.com) https://www.idomin.com/news/articleView.html?idxno=2021629
-- 한전, 스마트가전 캐시백 시범사업에 11만 가구 참여 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2028123
-- 부산진구노인장애인복지관, 올해도 '1만 세대 김장 나눔' 첫 발 (lghellovision.net) http://news.lghellovision.net/news/articleView.html?idxno=565194
-- 거제외국인근로자지원센터, 이주노동자와 김장 나눔 (idomin.com) https://www.idomin.com/news/articleView.html?idxno=2021627
 
 ## 최근 방송 레시피 기사
 - 전문점 안 가도 됩니다…대박난 레시피 액기스만 담은 수육 '황금 레시피 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1172233

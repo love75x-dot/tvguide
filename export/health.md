@@ -1,23 +1,34 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-07 12:20 (한국 시간)
+갱신: 2026-12-07 13:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 44건) · 많이 다룬 방향: 효능, 부작용, 에 좋은, 먹는 법
+- **혈당** (질환·증상, 기사 45건) · 많이 다룬 방향: 효능, 부작용, 에 좋은, 먹는 법
 - **독감** (질환·증상, 기사 30건) · 많이 다룬 방향: 부작용, 에 좋은
-- **혈압** (질환·증상, 기사 26건) · 많이 다룬 방향: 부작용, 먹는 법
-- **고혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 에 좋은
+- **혈압** (질환·증상, 기사 27건) · 많이 다룬 방향: 부작용, 먹는 법
+- **콜레스테롤** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
 - **단백질** (영양제, 기사 9건) · 많이 다룬 방향: 부작용
-- **콜레스테롤** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용
+- **고혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 에 좋은
+- **당뇨** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 - **염증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
-- **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 에 좋은
 - **커피** (식품·제철, 기사 7건) · 많이 다룬 방향: 먹는 법, 효능
 - **코로나** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 효능
 - **폐암** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 - **다이어트** (운동·생활, 기사 6건)
-- **당뇨** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
-- **유방암** (질환·증상, 기사 6건) · 많이 다룬 방향: 효능
+- **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 에 좋은
+- **유방암** (질환·증상, 기사 5건)
 - **감기** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 택배노동자 한랭 질환 예방 캠페인 (naeil.com) https://www.naeil.com/news/read/611377?ref=naver
+- 자생생물 연구 성과, 실험실 넘어 산업 현장으로 (naeil.com) https://www.naeil.com/news/read/611388?ref=naver
+- 음성군, 내년부터 제1형 당뇨병 환자 지원 추진 (ccreview.co.kr) https://www.ccreview.co.kr/news/articleView.html?idxno=364598
+- 전북대 김광일 대학원생 대한피부연구학회 우수구연상.. '옴 감염증 아형... (veritas-a.com) https://www.veritas-a.com/news/articleView.html?idxno=641439
+- [칼럼] '마약류 오·남용' 예방 교육을 위한 길잡이 -3편- (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=308672
+- 표준 암 치료와 통합의학 접목 … ‘포괄적 통합종양학’ 출간 (naeil.com) https://www.naeil.com/news/read/611486?ref=naver
+- 세종시, 독감환자 급증... 예방 접종 당부 (ccreview.co.kr) https://www.ccreview.co.kr/news/articleView.html?idxno=364558
+- 휴온스, 4만원대 스마트 인슐린 펜…당뇨 관리 문턱 낮춘다 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=891148
+- 전신질환 있어도 발치·임플란트 가능…'병력과 복용약 확인'이 먼저 (eroun.net) https://www.eroun.net/news/articleView.html?idxno=97837
+- 정관장, 콜레스테롤·혈당·혈압 관리 '레드써클 토탈케어' 출시 (babytimes.co.kr) http://www.babytimes.co.kr/news/articleView.html?idxno=74909
+- 시술 선택지 늘어난 에스테틱…필러·스킨부스터 조합 ‘통합 치료’ 주... (kukinews.com) https://www.kukinews.com/article/view/kuk202612070054
 - 혈당·혈압·콜레스테롤 관리 한 번에…정관장, '레드써클' 론칭 (etnews.com) https://www.etnews.com/20261207000222
 - 엠투웬티, 근감소증 치료기기 건보 적용 추진 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=305375
 - "정신과적 부작용 더는 없어... GLP-1제제, 비만치료 한계 뛰어넘었다" (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81413
@@ -37,14 +48,3 @@
 - 비만·당뇨 치료제, '오십견'까지 잡는다?…관절낭 섬유화 81.6% 억제 (sportschosun.com) https://www.sportschosun.com/life/2026-12-07/202612070100041850003016
 - 가톨릭대 의대, '세포·유전체 혁신 연구소' 개소…'디지털 마우스 플랫... (rapportian.com) https://www.rapportian.com/news/articleView.html?idxno=243338
 - 블루라이트 차단 렌즈가 눈 보호, 숙면 도움?... "효과 없었다” (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026120708380003622?did=NA
-- 비만치료제 '삭센다'로 오십견 잡는다?…섬유화 81.6% 감소 (news1.kr) https://www.news1.kr/bio/general/6378198
-- 50세 이상 흡연자, 가족이 독감 걸리면 감염 위험 3.7배 [노화설계] (donga.com) https://www.donga.com/news/Health/article/all/20261207/135154084/2
-- 노사발전재단, 택배노동자 한랭질환 예방 지원…방한용품 전달 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10961182?ref=naver
-- [오늘 여수소식] 여수시, 시민 소통부터 건강 ·돌봄·이웃 나눔까지…생... (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=771838
-- “밤새 잠 설쳤다면 20분만 운동 해라”…90분 낮잠만큼 기억력 지켜준다... (kormedi.com) https://kormedi.com/?p=2919681
-- "당뇨병 치료 혁신에도 급여제도·환자 접근성은 제자리" (doctorstimes.com) http://www.doctorstimes.com/news/articleView.html?idxno=241443
-- 혈당·혈압·콜레스테롤 '한 병에'…정관장, '레드써클' 출시 (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=581232&class=17&grp=
-- 스포츠약학회, 체육지도자 대상 도핑 예방 교육 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=550848
-- 무릎 관절염에 효과 '제로'…천연소염제라던 '이것'의 배신[매일비타민... (imaeil.com) https://www.imaeil.com/page/view/2026120409574632444
-- [분당제생병원과 건강상식] 비만과 소화기질환 (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=922683
-- [ 건강 정보] 겨울철 에 찾아오는 불청객 '주사 피부염' (doctorstimes.com) http://www.doctorstimes.com/news/articleView.html?idxno=241442

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-08 02:10 (한국 시간)
+갱신: 2026-12-08 03:10 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 112건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
 - **구자욱** (야구, 기사 38건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
@@ -44,6 +44,9 @@
    - 308억 초대형 계약 탄생, KIA 슈퍼스타도 FA 가 궁금하다…"12시 땡 하면 ... https://www.xportsnews.com/article/2226831
 
 ## 최근 24시간 스포츠 소식
+- '당구 중계도 AI 시대' 대한당구연맹, 세계 최초 당구 중계에 'AI 샷 분석... (thebilliards.kr) https://www.thebilliards.kr/news/articleView.html?idxno=32703
+- 화성FC 대학생 마케터들, 홈경기 행사 기획·청소년쉼터 기부 제안 (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94120
+- 심심이, 청주 중장년 1인 가구 130명 대상 AI 고독사 예방 실증 추진 (abcn.kr) https://www.abcn.kr/news/articleView.html?idxno=95477
 - '세계 최강' 안세영 , BWF 사상 첫 '올해의 여자 선수' 4연패 위업…선수... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436438
 - 김민재 초대박! "콤파니 감독이 구단에 직접 영입 요청"...바이에른 뮌헨... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1728026
 - 축구계 충격 비보! 26세 국가대표 MF, 경기 도중 심정지로 사망…긴급 병... (xportsnews.com) https://www.xportsnews.com/article/2226917
@@ -71,6 +74,3 @@
 - 씁쓸한 ‘수상자들만의 잔치’ (sports.khan.co.kr) https://sports.khan.co.kr/article/202612080100016?pt=nv
 - 손흥민 참담한 평가! '손절+방출' 우려 커지나…"SON 기동력 우려 있어,... (xportsnews.com) https://www.xportsnews.com/article/2226908
 - 이정효 "벤투 등 외국인 감독 많이 온다, 韓 지도자 공부해야…반대로 ... (xportsnews.com) https://www.xportsnews.com/article/2226889
-- 구자욱, 할 말은 한다 → "해명할 일도 없고, 비난 조롱은 다 받겠다" (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-07/202612070100046350003455
-- 죄라도 지었나. 구자욱, 할 말은 한다 → "해명할 일도 없고, 비난 조롱... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-07/202612070100046350003455
-- [SPO 현장] "최근까지도 벤투 감독님과 연락했다" 김진수, 대표팀 시절 ... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1023997

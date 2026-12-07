@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T02:10:43.833031+09:00",
+ "updated": "2026-12-08T03:10:51.912577+09:00",
  "topics": [
   {
    "name": "김장",
@@ -45,7 +45,7 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 51,
+   "count": 50,
    "angles": [
     "절약"
    ],
@@ -444,28 +444,6 @@
    ]
   },
   {
-   "name": "에너지바우처",
-   "kind": "생활비·절약",
-   "count": 2,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "에너지바우처 따로, 요금 할인도 따로…정부, 에너지복지 제도 개편 착...",
-     "link": "https://www.newsis.com/view/NISX20261207_0003898883",
-     "t": "2026-12-07T15:36:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "부산 소상공인 에너지바우처 20만원…동백전 신청 15일 마감",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850001",
-     "t": "2026-12-05T02:42:00+09:00",
-     "by": "jemin.com"
-    }
-   ]
-  },
-  {
    "name": "이사",
    "kind": "정리·수납",
    "count": 2,
@@ -718,6 +696,22 @@
      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074538",
      "t": "2026-12-07T16:30:00+09:00",
      "by": "ksilbo.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "에너지바우처",
+   "kind": "생활비·절약",
+   "count": 1,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "에너지바우처 따로, 요금 할인도 따로…정부, 에너지복지 제도 개편 착...",
+     "link": "https://www.newsis.com/view/NISX20261207_0003898883",
+     "t": "2026-12-07T15:36:00+09:00",
+     "by": "newsis.com"
     }
    ]
   }

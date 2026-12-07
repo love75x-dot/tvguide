@@ -1,19 +1,19 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-08 02:10 (한국 시간)
+갱신: 2026-12-08 03:10 (한국 시간)
 ## 지금 이슈
 1. **경기남부광역철도** (언론사 18곳)
    - 제5차 국가 철도 망안 ' 경기 도 29개 노선' 반영… 지자체 후속 추진 총력 https://www.kpinews.kr/newsView/1065602853593847
    - "빚 없는 도시, 시민의 일상에 투자"… 이재준의 '2026 새빛만남'이 보여... https://news-s.kr/view.html?id=L26120722374025bc
    - 수원시, 철도망에 새 줄…' 경기남부광역철도 ' 국가계획안 반영 https://www.etnews.com/20261207000459
-2. **신한라이프** (언론사 35곳)
+2. **신한라이프** (언론사 36곳)
+   - 신한라이프 천상영, '영업'에 힘 실었다…현장 중심 체질 개선 https://www.apnews.kr/news/articleView.html?idxno=3053910
    - 신한라이프, 2027년 조직개편…소비자보호 책임자 전무급 격상 https://www.ngonews.kr/news/articleView.html?idxno=245381
    - [인사] 신한라이프, 조직 슬림화·전속채널 강화…2027년 조직개편 단행 https://www.lcnews.co.kr/news/articleView.html?idxno=212698
-   - 신한라이프, 소비자보호-영업경쟁력에 무게 둔 조직개편-인사 단행 http://www.newsbrite.net/news/articleView.html?idxno=201981
 3. **철도** (언론사 36곳)
+   - [사설] 미래기금 130조원이면 탈락 철도 11개 부활 https://www.kyeonggi.com/article/20261207580537
    - 용문~홍천 철도 역세권 개발 밑그림 그린다 https://www.kado.net/news/articleView.html?idxno=2089812
    - [사설] 성과로 이어져야 할 ‘ 철도 오지’ 꼬리표 뗀 강원 https://www.kwnews.co.kr/article/20261207501701
-   - 세종 도심 KTX 뚫린다…충청권 대대적 철도 망 확충 https://www.joongang.co.kr/article/25485433
-4. **반영** (언론사 23곳)
+4. **반영** (언론사 22곳)
    - 철원군 70년 숙원 '경원선 전철 연장', 제5차 국가철도망 계획 반영 http://www.starnewsk.com/news/articleView.html?idxno=61869
    - 제5차 국가 철도 망안 '경기도 29개 노선' 반영… 지자체 후속 추진 총력 https://www.kpinews.kr/newsView/1065602853593847
    - 인천 계양구, 대장홍대선 계양·청라 연장 국가 철도 망 반영 재촉구 http://www.newstown.co.kr/news/articleView.html?idxno=724761
@@ -22,13 +22,13 @@
    - 코스피 200 ETF·ETN 거래대금 30%↓…인버스 비중 확대 http://www.kjdaily.com/article.php?aid=1796657094694681276
    - 코스피 하락에도 DL·하림지주·롯데지주 등 지주사 급등 http://www.kjdaily.com/article.php?aid=1796656913694784276
 6. **금리** (언론사 16곳)
+   - 美 국채 1190억달러 입찰 돌입…연준 금리 결정 앞두고 수익률 하락 https://www.g-enews.com/view.php?ud=2026120800320499189a1f309431_1
+   - 美 경제학자 40% 이상 “이번 주 금리 0.5%P 올려야” https://www.g-enews.com/view.php?ud=2026120802124259819a1f309431_1
    - 국제 금값, 2주여 만에 최고치 찍고 반락…연준 금리 결정 경계 https://www.g-enews.com/view.php?ud=2026120723481276109a1f309431_1
-   - 코스피 약세에 국고채 금리 일제히 하락…3년물 연 3.704% http://www.kjdaily.com/article.php?aid=1796656659694692276
-   - 에버노스 홀딩스(XRPN) 주가 4.82% 상승…미국 금리 인상 전망 속 XRP 향... https://www.cbci.co.kr/news/articleView.html?idxno=634241
-7. **23시간 거래** (언론사 7곳)
-   - [사진] 낮에도 나스닥 산다…5개 미국 거래소 ‘23시간 거래’ https://www.joongang.co.kr/article/25485418
-   - 美 나스닥 23시간 거래 체제로…韓 증시 영향 촉각 https://www.fntimes.com/html/view.php?ud=202612072022551568179ad43907_18
-   - 미 증시 ‘23시간 거래’ 첫날…서학개미 투자 늘었다 https://www.khan.co.kr/article/202612072018015
+7. **엔비디아** (언론사 10곳)
+   - 합병무산에 실망한 테슬라 투자자...엔비디아 사태까지 겹치며 산타랠리... https://www.hankyung.com/article/202612085266i
+   - 뉴욕증시 혼조 출발…나스닥 1.10% 하락, 엔비디아·테슬라 투자심리 위... https://www.jemin.com/news/articleView.html?idxno=850728
+   - 미 달러화 하락…엔비디아 불확실성 고조에 기술주 약세 https://news.einfomax.co.kr/news/articleView.html?idxno=4448397
 
 ## 신청 마감 임박
 - 2027년 옥천군 공공도서관 기간제 근로자 공개 채용 외 (마감 2026-12-21) https://www.dynews.co.kr/news/articleView.html?idxno=877069
@@ -37,6 +37,14 @@
 - 차바이오텍, 판교에 바이오 창업 거점 구축…연구부터 글로벌 진출까지... (마감 2026-12-31) https://www.e-science.co.kr/news/articleView.html?idxno=141672
 
 ## 최근 24시간 소식
+- 신한라이프 천상영, '영업'에 힘 실었다…현장 중심 체질 개선 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3053910
+- [사설] 미래기금 130조원이면 탈락 철도 11개 부활 (kyeonggi.com) https://www.kyeonggi.com/article/20261207580537
+- '합병 무산' 테슬라, 10%대 폭락… 기업 가치 이견·규제 우려에 포기 (fnnews.com) https://www.fnnews.com/news/202612080235115154
+- 美 국채 1190억달러 입찰 돌입…연준 금리 결정 앞두고 수익률 하락 (g-enews.com) https://www.g-enews.com/view.php?ud=2026120800320499189a1f309431_1
+- 美 경제학자 40% 이상 “이번 주 금리 0.5%P 올려야” (g-enews.com) https://www.g-enews.com/view.php?ud=2026120802124259819a1f309431_1
+- 무안군, 28일부터 민생안정 지원금 10만원 지급 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000090889
+- 합병무산에 실망한 테슬라 투자자...엔비디아 사태까지 겹치며 산타랠리... (hankyung.com) https://www.hankyung.com/article/202612085266i
+- “AI 거품” 경고하며 첨단대출 확대… 생산적 금융의 역설 (kmib.co.kr) https://www.kmib.co.kr/article/20261207501528
 - 차바이오텍, 유망 바이오기업 13곳 키운다…美 CIC와 글로벌 진출 지원 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3053908
 - 국제 금값, 2주여 만에 최고치 찍고 반락…연준 금리 결정 경계 (g-enews.com) https://www.g-enews.com/view.php?ud=2026120723481276109a1f309431_1
 - "이미 7800개 기업이 쓴다"… 말 한마디로 전표·근태· 연말정산 까지 끝... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93047
@@ -59,11 +67,3 @@
 - [워싱턴 하늘] 두 자녀의 미국 사립학교 경험을 통해 본 '학교 선택권' (newspim.com) https://www.newspim.com/news/view/20261208000003
 - [주식 매매 상위 종목 및 환율 ] 2026년 12월 7일자 (chosun.com) https://www.chosun.com/economy/stock-finance/2026/12/08/P7LZPCMU2JGRRGYFMIDL573P5Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - [기고] 신청에 앞서 권리를 챙기는 복지 (kmib.co.kr) https://www.kmib.co.kr/article/20261207501509
-- 보안주 상한가 행렬…인스피언·아톤 애프터마켓까지 강세 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634207
-- 자산운용사 3분기 순이익 93.5% 급감…10곳 중 6곳 적자 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796657500694788276
-- 서울 집값 95주 만에 하락… 토허제 해제론 고개 (chosun.com) https://www.chosun.com/economy/real_estate/2026/12/08/FNVLCWWQSJAH7BAY7YXWOPF66Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 놀리고 있는 농지·임야·나대지 등 비사업용 토지 2028년부터 ‘양도세... (chosun.com) https://www.chosun.com/economy/economy_general/2026/12/08/4SY4UE6Z6VCH3HMNH74RWDGOU4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- [머니 컨설팅]종부세, 집값만으로 결정되지 않는다 (donga.com) https://www.donga.com/news/Economy/article/all/20261207/135157056/2
-- 뉴욕증시, 장 초반 하락…합병 결렬에 테슬라 11.93% 급락 (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=102782
-- “지수추종 상품 매달 적립, 韓-美 ETF 장기 투자가 최선” (donga.com) https://www.donga.com/news/Economy/article/all/20261207/135158119/2
-- 한컴위드·아톤·에스피소프트 회전율 100% 돌파 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796657160694785276

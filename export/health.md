@@ -1,23 +1,30 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-07 21:10 (한국 시간)
+갱신: 2026-12-07 22:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 53건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
-- **혈압** (질환·증상, 기사 29건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **혈당** (질환·증상, 기사 50건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 에 좋은
+- **혈압** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은
 - **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 부작용
 - **당뇨** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용
 - **고혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 에 좋은
-- **코로나** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 효능
 - **다이어트** (운동·생활, 기사 7건)
-- **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 에 좋은
+- **코로나** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 효능
 - **수면** (운동·생활, 기사 6건)
+- **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
 - **커피** (식품·제철, 기사 6건) · 많이 다룬 방향: 먹는 법
 - **오메가3** (영양제, 기사 5건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
 - **유방암** (질환·증상, 기사 5건)
 - **홍삼** (영양제, 기사 5건)
 
 ## 최근 24시간 건강 소식
+- 가톨릭대 성빈센트병원, 제8회 암병원 심포지엄 개최 (medigatenews.com) https://www.medigatenews.com/news/1842484915
+- 룰라 대통령도 못 피해 간 '기저세포암'… 고령층 특히 주의해야 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71106
+- 일라이릴리 차세대 비만약, 체중 최대 29% 감량…젭바운드 뛰어넘었다 (newspim.com) https://www.newspim.com/news/view/20261207001219
+- 독감 환자 한 달 새 2배로 증가…예방주사 곳곳 품절 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/07/2026120790261.html
+- 문경 '오미자' 건강기능식품 소재 본격 활용 (andongmbc.co.kr) http://andongmbc.co.kr/adboard/NewsView86128
+- 김천교육지원청, 영양교사·영양사 직무역량 강화 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=567581
+- 그냥 독감 인 줄 알았는데 “5주 만에 숨졌다”…30대 여성 목숨 앗아간... (sedaily.com) https://www.sedaily.com/article/20123865?ref=naver
 - '60세' 박중훈, 흰머리 없는 빽빽한 검은머리 비결 "염색 NO, 父 좋은 유... (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-07/202612070100046030003435
 - 여수광양항만공사, '중대재해 예방 ·한랭 질환 대비'... 건설현장 안전 ... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=518349
 - 수면 양말 신고 자면 혈액순환 잘 된다?... "더 많이 잘 수 있다" [팩트... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71108
@@ -41,10 +48,3 @@
 - 팜스빌, 농 식품 부 장관상 수상…민들레 김치 유래 유산균 개발 공로 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/07/2026120718284466628
 - “다이어트에 적합”… 파스타 면 익히는 시간 ‘7분’에 맞춰야 할 이... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/07/2026120702728.html
 - 오메가3 안 먹으면 심근경색?…홈쇼핑 4곳 '공포 마케팅' 법정제재 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261207175825
-- 교통사고 예방 위해 기관 간 공조 강화… '무사고 도시' 조성 나서 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=941053
-- [분당제생병원과 건강상식] 치매 조기 진단과 예방 수칙 강조 (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=922826
-- "오메가3 먹으면 심근경색 예방된다면서요"…홈쇼핑들 '철퇴' (inews24.com) http://www.inews24.com/view/2034819
-- 골프 vs 준비운동 (samdailbo.com) http://www.samdailbo.com/news/articleView.html?idxno=273650
-- 사천시, 겨울철 노로바이러스 예방수칙 준수 당부 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=499948
-- 광동제약, 통합 비타민 브랜드 '메가온' 론칭 (srtimes.kr) http://www.srtimes.kr/news/articleView.html?idxno=219674
-- 엠투웬티, 근감소증 치료기기 건보 적용 추진…"1년 내 상용화" (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5092375

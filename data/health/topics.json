@@ -1,16 +1,28 @@
 {
- "updated": "2026-12-07T20:08:41.612165+09:00",
+ "updated": "2026-12-07T21:10:47.676202+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 51,
+   "count": 53,
    "angles": [
+    "부작용",
     "효능",
-    "에 좋은",
-    "부작용"
+    "에 좋은"
    ],
    "items": [
+    {
+     "title": "“ 혈당 관리 만 하면 되는 줄 알았는데”…50세 이후 ‘이 병’에 주목한...",
+     "link": "https://www.sedaily.com/article/20123861?ref=naver",
+     "t": "2026-12-07T20:50:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "혈당 데이터 속 위험신호…중증 저 혈당 환자 생명 구했다",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=102689",
+     "t": "2026-12-07T20:26:00+09:00",
+     "by": "k-health.com"
+    },
     {
      "title": "사과에 땅콩버터 대신 ‘이것’ 곁들였더니…혈당 걱정 덜어주는 ‘뜻밖...",
      "link": "https://www.sedaily.com/article/20123844?ref=naver",
@@ -28,18 +40,6 @@
      "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0700&key=20261208.22013004637",
      "t": "2026-12-07T19:05:00+09:00",
      "by": "kookje.co.kr"
-    },
-    {
-     "title": "정관장, 혈당·콜레스테롤·혈압 관리 '레드써클 토탈케어' 출시",
-     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46038",
-     "t": "2026-12-07T17:06:00+09:00",
-     "by": "s-journal.co.kr"
-    },
-    {
-     "title": "진료실 밖 환자의 응급 신호…' 혈당 데이터'가 먼저 알렸다",
-     "link": "https://www.dailian.co.kr/news/view/1724192/?sc=Naver",
-     "t": "2026-12-07T16:42:00+09:00",
-     "by": "dailian.co.kr"
     }
    ]
   },
@@ -129,10 +129,9 @@
   {
    "name": "콜레스테롤",
    "kind": "질환·증상",
-   "count": 14,
+   "count": 13,
    "angles": [
-    "에 좋은",
-    "부작용"
+    "에 좋은"
    ],
    "items": [
     {
@@ -289,47 +288,6 @@
    ]
   },
   {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "[분당제생병원과 건강상식] 치매 조기 진단과 예방 수칙 강조",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=922826",
-     "t": "2026-12-07T18:20:00+09:00",
-     "by": "kgnews.co.kr"
-    },
-    {
-     "title": "[김시효의 양한방 면역이야기] 치매가 되기 쉬운 세상으로 변한 이유 / ...",
-     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37167",
-     "t": "2026-12-07T17:02:00+09:00",
-     "by": "topclass.chosun.com"
-    },
-    {
-     "title": "비만한 중년서 장기 체중 감소 폭 클수록 알츠하이머 치매 위험 높아",
-     "link": "https://www.monews.co.kr/news/articleView.html?idxno=415846",
-     "t": "2026-12-07T06:02:00+09:00",
-     "by": "monews.co.kr"
-    },
-    {
-     "title": "[Health&] 기억력 저하 느껴진다면, 치매 위험 살피고 좋은 콜레스테롤 ...",
-     "link": "https://www.joongang.co.kr/article/25485140",
-     "t": "2026-12-07T05:30:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "\"뇌졸중 겪으면 치매 위험 최대 2.3배\"… 20년 지나도 위험 격차 그대로",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71011",
-     "t": "2026-12-05T13:00:00+09:00",
-     "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
    "name": "코로나",
    "kind": "질환·증상",
    "count": 8,
@@ -409,40 +367,81 @@
    ]
   },
   {
-   "name": "유방암",
+   "name": "치매",
    "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "[분당제생병원과 건강상식] 치매 조기 진단과 예방 수칙 강조",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=922826",
+     "t": "2026-12-07T18:20:00+09:00",
+     "by": "kgnews.co.kr"
+    },
+    {
+     "title": "[김시효의 양한방 면역이야기] 치매가 되기 쉬운 세상으로 변한 이유 / ...",
+     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37167",
+     "t": "2026-12-07T17:02:00+09:00",
+     "by": "topclass.chosun.com"
+    },
+    {
+     "title": "비만한 중년서 장기 체중 감소 폭 클수록 알츠하이머 치매 위험 높아",
+     "link": "https://www.monews.co.kr/news/articleView.html?idxno=415846",
+     "t": "2026-12-07T06:02:00+09:00",
+     "by": "monews.co.kr"
+    },
+    {
+     "title": "\"뇌졸중 겪으면 치매 위험 최대 2.3배\"… 20년 지나도 위험 격차 그대로",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71011",
+     "t": "2026-12-05T13:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "“혈당 관리는 치매 예방에도 중요”…중년의 뇌 건강 관리법",
+     "link": "https://kormedi.com/?p=2919247",
+     "t": "2026-12-05T11:06:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "수면",
+   "kind": "운동·생활",
    "count": 6,
    "angles": [],
    "items": [
     {
-     "title": "셀트리온 유방암 약 허쥬마의 변신, 정맥주사에서 피하주사로 : 자체 기...",
-     "link": "https://www.huffingtonpost.kr/article/262702",
-     "t": "2026-12-07T14:00:00+09:00",
-     "by": "huffingtonpost.kr"
+     "title": "수면 양말 신고 자면 혈액순환 잘 된다?... \"더 많이 잘 수 있다\" [팩트...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71108",
+     "t": "2026-12-07T21:00:00+09:00",
+     "by": "hidoc.co.kr"
     },
     {
-     "title": "셀트리온, 유방암 치료제 허쥬마 피하주사 임상 결과 첫 공개",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889743",
-     "t": "2026-12-07T09:46:00+09:00",
-     "by": "getnews.co.kr"
+     "title": "수면 부족·스트레스, 자율신경 균형 흔든다… 재발 막으려면 환경부터...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71079",
+     "t": "2026-12-07T18:00:00+09:00",
+     "by": "hidoc.co.kr"
     },
     {
-     "title": "유방암 치료제 '허쥬마', 정맥주사서 피하주사로…셀트리온, 임상 1상 첫...",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114452",
-     "t": "2026-12-07T09:07:00+09:00",
-     "by": "kizmom.com"
-    },
-    {
-     "title": "유방암 신약 경쟁 새 국면…ADC·내분비치료제 시장 재편",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=423448",
-     "t": "2026-12-07T05:50:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "“유기농 식품 먹었는데”… 유방암 진단 47세 여성, 뜻밖의 원인",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402544.html",
-     "t": "2026-12-06T20:01:00+09:00",
+     "title": "“빵 못 먹겠다” 아이린 털어놓은 건강 문제… 어쩌면 ‘수면 부족’ ...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/07/2026120702109.html",
+     "t": "2026-12-07T17:01:00+09:00",
      "by": "health.chosun.com"
+    },
+    {
+     "title": "다이어트 열쇠는 식탁·수면",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085825",
+     "t": "2026-12-07T14:04:00+09:00",
+     "by": "newsclaim.co.kr"
+    },
+    {
+     "title": "[청년발언대] 잠자는 시간 줄여 살아가는 청년들…수면 부족은 더 이상...",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230750",
+     "t": "2026-12-05T12:02:00+09:00",
+     "by": "youthdaily.co.kr"
     }
    ]
   },
@@ -487,80 +486,82 @@
    ]
   },
   {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "수면 부족·스트레스, 자율신경 균형 흔든다… 재발 막으려면 환경부터...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71079",
-     "t": "2026-12-07T18:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "“빵 못 먹겠다” 아이린 털어놓은 건강 문제… 어쩌면 ‘수면 부족’ ...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/07/2026120702109.html",
-     "t": "2026-12-07T17:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "다이어트 열쇠는 식탁·수면",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085825",
-     "t": "2026-12-07T14:04:00+09:00",
-     "by": "newsclaim.co.kr"
-    },
-    {
-     "title": "[청년발언대] 잠자는 시간 줄여 살아가는 청년들…수면 부족은 더 이상...",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230750",
-     "t": "2026-12-05T12:02:00+09:00",
-     "by": "youthdaily.co.kr"
-    },
-    {
-     "title": "낮잠 안 자야 밤에 잘 잔다?…부모가 알아야 할 아기 수면 상식",
-     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81167",
-     "t": "2026-12-05T10:00:00+09:00",
-     "by": "mkhealth.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "염증",
-   "kind": "질환·증상",
+   "name": "오메가3",
+   "kind": "영양제",
    "count": 5,
    "angles": [
+    "먹는 법",
+    "에 좋은",
     "부작용"
    ],
    "items": [
     {
-     "title": "살 빼려고 시작한 '저탄고지' 식단… 오히려 염증 유발한다고?",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71083",
-     "t": "2026-12-07T14:02:00+09:00",
-     "by": "hidoc.co.kr"
+     "title": "오메가3 먹으면 심근경색 예방?…불안 자극 홈쇼핑 법정제재",
+     "link": "https://www.dailian.co.kr/news/view/1724287/?sc=Naver",
+     "t": "2026-12-07T20:46:00+09:00",
+     "by": "dailian.co.kr"
     },
     {
-     "title": "간 염증·섬유화 심할수록 간외암 발생 위험 높아",
-     "link": "https://www.ikunkang.com/news/articleView.html?idxno=51965",
-     "t": "2026-12-07T08:50:00+09:00",
-     "by": "ikunkang.com"
+     "title": "\"지금 300원, 나중엔 치료비 수천만원\"…오메가3 판매 홈쇼핑 4곳 법정제...",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114470",
+     "t": "2026-12-07T18:42:00+09:00",
+     "by": "kizmom.com"
     },
     {
-     "title": "황신혜, 성대 염증 진단받았다…\"속삭이지도 말라고\" (황신혜)",
-     "link": "https://www.xportsnews.com/article/2226475",
-     "t": "2026-12-06T10:19:00+09:00",
-     "by": "xportsnews.com"
+     "title": "오메가3 안 먹으면 심근경색?…홈쇼핑 4곳 '공포 마케팅' 법정제재",
+     "link": "https://zdnet.co.kr/view/?no=20261207175825",
+     "t": "2026-12-07T18:25:00+09:00",
+     "by": "zdnet.co.kr"
     },
     {
-     "title": "“몸속 염증 폭발한다”… 의사가 경고한 ‘뱃살의 위험성’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401884.html",
-     "t": "2026-12-05T03:01:00+09:00",
+     "title": "\"오메가3 먹으면 심근경색 예방된다면서요\"…홈쇼핑들 '철퇴'",
+     "link": "http://www.inews24.com/view/2034819",
+     "t": "2026-12-07T18:14:00+09:00",
+     "by": "inews24.com"
+    },
+    {
+     "title": "오메가3 많이 먹으면 부정맥 위험?…의사가 꼽은 반드시 끊어야 할 신호",
+     "link": "https://www.newsis.com/view/NISX20261205_0003896974",
+     "t": "2026-12-05T19:28:00+09:00",
+     "by": "newsis.com"
+    }
+   ]
+  },
+  {
+   "name": "유방암",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "셀트리온 유방암 약 허쥬마의 변신, 정맥주사에서 피하주사로 : 자체 기...",
+     "link": "https://www.huffingtonpost.kr/article/262702",
+     "t": "2026-12-07T14:00:00+09:00",
+     "by": "huffingtonpost.kr"
+    },
+    {
+     "title": "셀트리온, 유방암 치료제 허쥬마 피하주사 임상 결과 첫 공개",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889743",
+     "t": "2026-12-07T09:46:00+09:00",
+     "by": "getnews.co.kr"
+    },
+    {
+     "title": "유방암 치료제 '허쥬마', 정맥주사서 피하주사로…셀트리온, 임상 1상 첫...",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114452",
+     "t": "2026-12-07T09:07:00+09:00",
+     "by": "kizmom.com"
+    },
+    {
+     "title": "“유기농 식품 먹었는데”… 유방암 진단 47세 여성, 뜻밖의 원인",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402544.html",
+     "t": "2026-12-06T20:01:00+09:00",
      "by": "health.chosun.com"
     },
     {
-     "title": "뇌경색 후에도 염증 지속된다면…뇌졸중 재발 위험 2.46배",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=102655",
-     "t": "2026-12-04T21:00:00+09:00",
-     "by": "k-health.com"
+     "title": "[ESMO 2026] 엔허투, HER2 양성 전이성 유방암에서 피로티닙과 시너지 시...",
+     "link": "http://www.newsmp.com/news/articleView.html?idxno=259746",
+     "t": "2026-12-05T16:32:00+09:00",
+     "by": "newsmp.com"
     }
    ]
   },
@@ -637,70 +638,36 @@
    ]
   },
   {
-   "name": "오메가3",
-   "kind": "영양제",
+   "name": "염증",
+   "kind": "질환·증상",
    "count": 4,
    "angles": [
-    "먹는 법",
-    "에 좋은",
     "부작용"
    ],
    "items": [
     {
-     "title": "\"지금 300원, 나중엔 치료비 수천만원\"…오메가3 판매 홈쇼핑 4곳 법정제...",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114470",
-     "t": "2026-12-07T18:42:00+09:00",
-     "by": "kizmom.com"
+     "title": "살 빼려고 시작한 '저탄고지' 식단… 오히려 염증 유발한다고?",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71083",
+     "t": "2026-12-07T14:02:00+09:00",
+     "by": "hidoc.co.kr"
     },
     {
-     "title": "오메가3 안 먹으면 심근경색?…홈쇼핑 4곳 '공포 마케팅' 법정제재",
-     "link": "https://zdnet.co.kr/view/?no=20261207175825",
-     "t": "2026-12-07T18:25:00+09:00",
-     "by": "zdnet.co.kr"
+     "title": "간 염증·섬유화 심할수록 간외암 발생 위험 높아",
+     "link": "https://www.ikunkang.com/news/articleView.html?idxno=51965",
+     "t": "2026-12-07T08:50:00+09:00",
+     "by": "ikunkang.com"
     },
     {
-     "title": "\"오메가3 먹으면 심근경색 예방된다면서요\"…홈쇼핑들 '철퇴'",
-     "link": "http://www.inews24.com/view/2034819",
-     "t": "2026-12-07T18:14:00+09:00",
-     "by": "inews24.com"
+     "title": "황신혜, 성대 염증 진단받았다…\"속삭이지도 말라고\" (황신혜)",
+     "link": "https://www.xportsnews.com/article/2226475",
+     "t": "2026-12-06T10:19:00+09:00",
+     "by": "xportsnews.com"
     },
     {
-     "title": "오메가3 많이 먹으면 부정맥 위험?…의사가 꼽은 반드시 끊어야 할 신호",
-     "link": "https://www.newsis.com/view/NISX20261205_0003896974",
-     "t": "2026-12-05T19:28:00+09:00",
-     "by": "newsis.com"
-    }
-   ]
-  },
-  {
-   "name": "폐암",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "“고령 결핵 환자 증가 추세… 빠르게 잡고 확실히 치료해야, 폐암 막는...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401670.html",
-     "t": "2026-12-07T08:01:00+09:00",
+     "title": "“몸속 염증 폭발한다”… 의사가 경고한 ‘뱃살의 위험성’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401884.html",
+     "t": "2026-12-05T03:01:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "[ESMO Asia 2026] JNJ \"폐암ㆍ두경부암ㆍ방광암ㆍ소화기암 리더십 확장\"",
-     "link": "http://www.newsmp.com/news/articleView.html?idxno=259750",
-     "t": "2026-12-05T17:28:00+09:00",
-     "by": "newsmp.com"
-    },
-    {
-     "title": "타그리소 병용, 폐암 5년 생존율 41%…단독요법 대비 14.1%p↑",
-     "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70808",
-     "t": "2026-12-05T08:38:00+09:00",
-     "by": "medicopharma.co.kr"
-    },
-    {
-     "title": "[메디컬 인사이트 164회] '폐암'의 다양한 원인과 최신 치료법",
-     "link": "https://www.ytn.co.kr/_ln/0103_202612042040021014",
-     "t": "2026-12-04T20:40:00+09:00",
-     "by": "ytn.co.kr"
     }
    ]
   },
@@ -785,6 +752,32 @@
      "link": "https://www.ddaily.co.kr/page/view/2026120312082075462",
      "t": "2026-12-05T08:00:00+09:00",
      "by": "ddaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "폐암",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "“고령 결핵 환자 증가 추세… 빠르게 잡고 확실히 치료해야, 폐암 막는...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401670.html",
+     "t": "2026-12-07T08:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "[ESMO Asia 2026] JNJ \"폐암ㆍ두경부암ㆍ방광암ㆍ소화기암 리더십 확장\"",
+     "link": "http://www.newsmp.com/news/articleView.html?idxno=259750",
+     "t": "2026-12-05T17:28:00+09:00",
+     "by": "newsmp.com"
+    },
+    {
+     "title": "타그리소 병용, 폐암 5년 생존율 41%…단독요법 대비 14.1%p↑",
+     "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70808",
+     "t": "2026-12-05T08:38:00+09:00",
+     "by": "medicopharma.co.kr"
     }
    ]
   },

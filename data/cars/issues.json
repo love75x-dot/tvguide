@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-07T20:08:41.612165+09:00",
+ "updated": "2026-12-07T21:10:47.676202+09:00",
  "car": [
   {
    "name": "현대차",
    "count": 31,
    "items": [
+    {
+     "title": "'운전대' 없는 택시도 달리는데…현대차는 \"2년 뒤에나\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881680&plink=ORI&cooper=NAVER",
+     "t": "2026-12-07T20:35:00+09:00",
+     "by": "sbs.co.kr"
+    },
     {
      "title": "iM증권 \"기아, 미국서 ' 신차 공백' 현대차 판매 추월\"",
      "link": "http://www.breaknews.com/1257573",
@@ -28,18 +34,12 @@
      "link": "https://www.imaeil.com/page/view/2026120717501638739",
      "t": "2026-12-07T18:02:00+09:00",
      "by": "imaeil.com"
-    },
-    {
-     "title": "코나·스포티지 세대교체… 내년 신차 쏟아내는 현대차·기아",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010002805",
-     "t": "2026-12-07T17:48:00+09:00",
-     "by": "asiatoday.co.kr"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 24,
+   "count": 23,
    "items": [
     {
      "title": "테슬라, 국토부에 자율주행 FSD 특례 보완서류 제출",
@@ -111,8 +111,14 @@
   },
   {
    "name": "전기차",
-   "count": 20,
+   "count": 21,
    "items": [
+    {
+     "title": "조지연 의원, \" 전기차 국내 생산 늘리고, 청년 월세 부담 낮춘다 \"... 대...",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=404392",
+     "t": "2026-12-07T20:20:00+09:00",
+     "by": "fntoday.co.kr"
+    },
     {
      "title": "꼼수 판치는 전기차 보조금 ...원칙 지키면 손해?",
      "link": "http://www.jmbc.co.kr/news/view/70395",
@@ -136,19 +142,19 @@
      "link": "https://www.hankyung.com/article/2026120749461",
      "t": "2026-12-07T18:19:00+09:00",
      "by": "hankyung.com"
-    },
-    {
-     "title": "COP31 공약 지지했지만…전기화 예산은 전기차 편중, 산업·건물 전환은...",
-     "link": "https://www.ajunews.com/view/20261207171126571",
-     "t": "2026-12-07T17:54:00+09:00",
-     "by": "ajunews.com"
     }
    ]
   },
   {
    "name": "금호타이어",
-   "count": 15,
+   "count": 16,
    "items": [
+    {
+     "title": "군용 무인차량에 '펑크 걱정 없는 타이어'…금호타이어 방산 진출",
+     "link": "https://www.news2day.co.kr/article/20261207500346",
+     "t": "2026-12-07T20:38:00+09:00",
+     "by": "news2day.co.kr"
+    },
     {
      "title": "금호타이어, 군 다목적 무인차량에 에어리스 타이어 공급",
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511811",
@@ -172,48 +178,42 @@
      "link": "https://www.ngetnews.com/news/articleView.html?idxno=556680",
      "t": "2026-12-07T17:52:00+09:00",
      "by": "ngetnews.com"
-    },
-    {
-     "title": "금호타이어, 한화에어로스페이스 군용 무인차량에 에어리스 타이어 공급",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=269163",
-     "t": "2026-12-07T17:38:00+09:00",
-     "by": "finomy.com"
     }
    ]
   },
   {
-   "name": "미래",
-   "count": 17,
+   "name": "로보택시",
+   "count": 14,
    "items": [
     {
-     "title": "판교 '미래의 길'…경기 자율주행 시대 앞당긴다",
-     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1338789",
-     "t": "2026-12-07T19:30:00+09:00",
-     "by": "incheonilbo.com"
+     "title": "테슬라·웨이모 로보택시 경쟁 가속…2035년 세계 시장 4,150억 달러 전망",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850716",
+     "t": "2026-12-07T20:10:00+09:00",
+     "by": "jemin.com"
     },
     {
-     "title": "SNT그룹, 미래 무기체계 앞세워 글로벌 방산시장 정조준",
-     "link": "https://www.fnnews.com/news/202612071835183255",
-     "t": "2026-12-07T18:36:00+09:00",
-     "by": "fnnews.com"
+     "title": "모셔널, 우버 손잡고 '안전요원 없는 로보택시' 개시",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501634",
+     "t": "2026-12-07T17:50:00+09:00",
+     "by": "enewstoday.co.kr"
     },
     {
-     "title": "[현장] '수입차 무덤' 일본 놓지 않는 정의선, 전기차·수소차로 미래 모...",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453869",
-     "t": "2026-12-07T16:04:00+09:00",
-     "by": "businesspost.co.kr"
+     "title": "로보택시 생태계 조성 골든타임…‘한국형’ 광주 실증 주목",
+     "link": "http://www.kwangju.co.kr/article.php?aid=1796632200806081279",
+     "t": "2026-12-07T17:36:00+09:00",
+     "by": "kwangju.co.kr"
     },
     {
-     "title": "AI·무인기·우주 기술까지…K-DEX서 펼쳐지는 K방산의 미래",
-     "link": "https://www.kukinews.com/article/view/kuk202612070141",
-     "t": "2026-12-07T15:00:00+09:00",
-     "by": "kukinews.com"
+     "title": "정의선 자율주행 반격 시동…모셔널, 레벨4 로보택시 상용화 개시",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261207010002787",
+     "t": "2026-12-07T17:24:00+09:00",
+     "by": "asiatoday.co.kr"
     },
     {
-     "title": "인천대학교, 내년 '인공지능대학' 출범 선포... 미래 AI 핵심인재 양성...",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=150001",
-     "t": "2026-12-07T14:58:00+09:00",
-     "by": "tournews21.com"
+     "title": "[더벨]정의선 자율주행 속도전...모셔널, 레벨4 로보택시 상용화",
+     "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612071635554440104686",
+     "t": "2026-12-07T17:08:00+09:00",
+     "by": "thebell.co.kr"
     }
    ]
   }
@@ -223,6 +223,18 @@
    "name": "오토바",
    "count": 26,
    "items": [
+    {
+     "title": "오토바이 금지에 결국…\"정문 앞에\" 청담동 아파트 근황",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881683&plink=ORI&cooper=NAVER",
+     "t": "2026-12-07T20:49:00+09:00",
+     "by": "sbs.co.kr"
+    },
+    {
+     "title": "이란, 여성에 ‘ 오토바이 면허’ 허용",
+     "link": "https://www.khan.co.kr/article/202612072027005",
+     "t": "2026-12-07T20:27:00+09:00",
+     "by": "khan.co.kr"
+    },
     {
      "title": "10일 청담동 아파트서 “배달 오토바이 출입 허용” 기자회견",
      "link": "https://www.joongang.co.kr/article/25485374",
@@ -240,18 +252,6 @@
      "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5235051",
      "t": "2026-12-07T19:55:00+09:00",
      "by": "mbn.co.kr"
-    },
-    {
-     "title": "경기 이천시 상가주택 1층 오토바이 수리점서 불… 2명 2도 화상",
-     "link": "http://fpn119.co.kr/260566",
-     "t": "2026-12-07T19:30:00+09:00",
-     "by": "fpn119.co.kr"
-    },
-    {
-     "title": "차량과 오토바이 에 벽돌 테러 60대 남성 검거",
-     "link": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=291744",
-     "t": "2026-12-07T18:06:00+09:00",
-     "by": "busanmbc.co.kr"
     }
    ]
   }

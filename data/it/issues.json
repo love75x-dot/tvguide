@@ -1,46 +1,64 @@
 {
- "updated": "2026-12-07T23:08:28.090049+09:00",
+ "updated": "2026-12-08T00:01:14.759241+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 52,
+   "count": 53,
    "items": [
     {
-     "title": "해킹 에 멈춘 LG엔솔, 공장 15곳 중 10곳 생산 재개…오창 등 5곳 순차 가...",
-     "link": "https://www.fnnews.com/news/202612072300234501",
-     "t": "2026-12-07T23:03:00+09:00",
-     "by": "fnnews.com"
+     "title": "[사설] 전례 없는 공소청 정보 해킹 ... 조직 혼란·기강해이 탓 아닌가",
+     "link": "https://www.hankookilbo.com/news/article/A2026120714440000554?did=NA",
+     "t": "2026-12-08T00:10:00+09:00",
+     "by": "hankookilbo.com"
     },
     {
-     "title": "레고랜드 코리아, 추가 해킹 피해 확인…입장권 바코드 노출에 무단 사...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210047",
-     "t": "2026-12-07T23:02:00+09:00",
+     "title": "NHN클라우드 해킹에 악용된 GPU 드라이버 취약점 …KISA, 엔비디아 취약점 ...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210050",
+     "t": "2026-12-07T23:46:00+09:00",
      "by": "dailysecu.com"
     },
     {
-     "title": "부산시설공단 해킹 …공영주차장 이용객 차량번호·신용카드 번호 유출 ...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210046",
-     "t": "2026-12-07T22:52:00+09:00",
+     "title": "DHL코리아, 두 차례 해킹 피해…임직원 최소 1,031명 개인정보 유출",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210048",
+     "t": "2026-12-07T23:30:00+09:00",
      "by": "dailysecu.com"
     },
     {
-     "title": "[단독] 부산디자인진흥원 아시아디자인플랫폼 해킹 … 개인정보 유출 확인...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210045",
-     "t": "2026-12-07T22:40:00+09:00",
-     "by": "dailysecu.com"
+     "title": "[사설]LG엔솔 글로벌 15개 공장 동시 셧다운… 해킹 안전지대 없다",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261207/135159201/2",
+     "t": "2026-12-07T23:30:00+09:00",
+     "by": "donga.com"
     },
     {
-     "title": "[단독] 행복ICT 해킹 , 2022년 서비스 종료한 김포로컬푸드 개인정보 까지...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210044",
-     "t": "2026-12-07T22:32:00+09:00",
-     "by": "dailysecu.com"
+     "title": "'부자 아빠'도 전량 매도...\"암호화폐 AI 해킹 우려\"",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612072323243515",
+     "t": "2026-12-07T23:23:00+09:00",
+     "by": "ytn.co.kr"
     }
    ]
   },
   {
    "name": "유출",
-   "count": 45,
+   "count": 44,
    "items": [
+    {
+     "title": "행복ICT, 서버 침해···세종·김포로컬푸드 유출 정황",
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028574",
+     "t": "2026-12-07T23:40:00+09:00",
+     "by": "nbntv.co.kr"
+    },
+    {
+     "title": "DHL코리아, 두 차례 해킹 피해…임직원 최소 1,031명 개인정보 유출",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210048",
+     "t": "2026-12-07T23:30:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "산은 해킹 에 216명 정보 유출 …주민번호 등 포함",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261207231128yKW",
+     "t": "2026-12-07T23:12:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
     {
      "title": "부산시설공단 해킹 …공영주차장 이용객 차량번호·신용카드 번호 유출 ...",
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210046",
@@ -52,24 +70,6 @@
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210045",
      "t": "2026-12-07T22:40:00+09:00",
      "by": "dailysecu.com"
-    },
-    {
-     "title": "행복ICT 서버 해킹 …세종로컬푸드 회원·생산자 개인정보 유출 우려",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210043",
-     "t": "2026-12-07T22:18:00+09:00",
-     "by": "dailysecu.com"
-    },
-    {
-     "title": "산업은행 해킹 에 고객 216명 정보 유출 …주민번호·계좌번호 포함",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775052",
-     "t": "2026-12-07T22:04:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "세종로컬푸드 회원·생산자 정보 유출 가능성… 해킹 정황",
-     "link": "https://www.newsis.com/view/NISX20261207_0003899377",
-     "t": "2026-12-07T21:46:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
@@ -77,6 +77,12 @@
    "name": "사이버 공격",
    "count": 17,
    "items": [
+    {
+     "title": "LG엔솔, 사이버 공격에 멈췄던 글로벌 공장 재가동 … 15곳 중 10곳 정상...",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93379",
+     "t": "2026-12-07T23:22:00+09:00",
+     "by": "worktoday.co.kr"
+    },
     {
      "title": "[아주경제 오늘의 뉴스 종합] LG엔솔, 사이버 공격에 공장 셧다운...韓대...",
      "link": "https://www.ajunews.com/view/20261207214257952",
@@ -100,12 +106,42 @@
      "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1556920",
      "t": "2026-12-07T19:06:00+09:00",
      "by": "knnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "LG엔솔",
+   "count": 22,
+   "items": [
+    {
+     "title": "[사설]LG엔솔 글로벌 15개 공장 동시 셧다운… 해킹 안전지대 없다",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261207/135159201/2",
+     "t": "2026-12-07T23:30:00+09:00",
+     "by": "donga.com"
     },
     {
-     "title": "LG엔솔 사이버 공격…글로벌 공장 15개 초유의 ‘셧다운’(종합)",
-     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261208.22008002298",
-     "t": "2026-12-07T19:01:00+09:00",
-     "by": "kookje.co.kr"
+     "title": "LG엔솔, 사이버 공격에 멈췄던 글로벌 공장 재가동 … 15곳 중 10곳 정상...",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93379",
+     "t": "2026-12-07T23:22:00+09:00",
+     "by": "worktoday.co.kr"
+    },
+    {
+     "title": "해킹 에 멈춘 LG엔솔, 공장 15곳 중 10곳 생산 재개…오창 등 5곳 순차 가...",
+     "link": "https://www.fnnews.com/news/202612072300234501",
+     "t": "2026-12-07T23:03:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "LG엔솔 \"글로벌 생산시설 15곳 중 10곳 생산 재개\"",
+     "link": "https://www.mt.co.kr/industry/2026/12/07/2026120722310565424",
+     "t": "2026-12-07T22:32:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "[아주경제 오늘의 뉴스 종합] LG엔솔, 사이버 공격에 공장 셧다운...韓대...",
+     "link": "https://www.ajunews.com/view/20261207214257952",
+     "t": "2026-12-07T21:48:00+09:00",
+     "by": "ajunews.com"
     }
    ]
   },
@@ -147,10 +183,16 @@
   },
   {
    "name": "게임",
-   "count": 20,
+   "count": 18,
    "items": [
     {
      "title": "“한복, 중국 전통복장이죠?” 게임 속 AI 까지 한복공정…논란되자 말 ...",
+     "link": "https://www.seoul.co.kr/news/society/2026/12/07/20261207500279?wlog_tag3=naver",
+     "t": "2026-12-07T22:29:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "“한복은 중국 전통복장” 中 게임 속 캐릭터 황당 답변…논란되자 말 ...",
      "link": "https://www.seoul.co.kr/news/society/2026/12/07/20261207500279?wlog_tag3=naver",
      "t": "2026-12-07T22:29:00+09:00",
      "by": "seoul.co.kr"
@@ -172,48 +214,6 @@
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891318",
      "t": "2026-12-07T19:40:00+09:00",
      "by": "hansbiz.co.kr"
-    },
-    {
-     "title": "엠버 앤 블레이드, 에픽 게임 즈 스토어 글로벌 판매 1위 찍었다",
-     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=113796",
-     "t": "2026-12-07T19:38:00+09:00",
-     "by": "gametoc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "반도체",
-   "count": 17,
-   "items": [
-    {
-     "title": "브로드컴, 9일 분기 실적 공개…AI 반도체 매출 217억 달러 기대",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850723",
-     "t": "2026-12-07T21:26:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "폴리실리콘 넘어 반도체 공정 전반으로… OCI, 소재 사업 체질 바꾼다",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363924",
-     "t": "2026-12-07T19:46:00+09:00",
-     "by": "biztribune.co.kr"
-    },
-    {
-     "title": "메모리 품귀에 반도체 전략도 바뀐다…용량 줄이고 설계 구조 다변화",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=2026120716240587060ecbf9426b_23",
-     "t": "2026-12-07T19:30:00+09:00",
-     "by": "thebigdata.co.kr"
-    },
-    {
-     "title": "삼성전자, 전력 반도체 파운드리 속도 조절…메모리 역량 집중",
-     "link": "https://www.g-enews.com/view.php?ud=202612071904492035fbbec65dfb_1",
-     "t": "2026-12-07T19:08:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "그늘 드리우는 ' 반도체 슈퍼사이클'…오픈AI·엔비디아·솔리다임 연이...",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905758",
-     "t": "2026-12-07T18:52:00+09:00",
-     "by": "newsworks.co.kr"
     }
    ]
   }

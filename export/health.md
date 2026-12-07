@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-07 23:08 (한국 시간)
+갱신: 2026-12-08 00:01 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 48건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 에 좋은
@@ -18,6 +18,9 @@
 - **커피** (식품·제철, 기사 5건) · 많이 다룬 방향: 먹는 법
 
 ## 최근 24시간 건강 소식
+- 흉기난동 부려도 입원·치료 ‘공백’⋯강력범죄 예방 ‘구멍’ (kwnews.co.kr) https://www.kwnews.co.kr/article/20261207501285
+- 노보 노디스크, ASH 2026서 희귀혈액 질환 신약 데이터 공개 (kmedinfo.co.kr) http://www.kmedinfo.co.kr/news/articleView.html?idxno=99407
+- [12월 7일 병원계 이모저모⑤]강동성심, 고려대안암, 성빈센트병원 등 ... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510978850
 - 살 빼려고 먹는 L-카르니틴…오히려 염증 악화시킬 수도 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60448
 - 힘찬병원, 유튜브 건강 토크 '힘찬 건강수다' 론칭 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=288309
 - “삼겹살 먹을 때 무조건 같이 먹는데”…잘못하면 식중독 위험 키운다... (sedaily.com) https://www.sedaily.com/article/20123878?ref=naver
@@ -45,6 +48,3 @@
 - 사과에 땅콩버터 대신 ‘이것’ 곁들였더니…혈당 걱정 덜어주는 ‘뜻밖... (sedaily.com) https://www.sedaily.com/article/20123844?ref=naver
 - [홍예나의 한방 이야기] 성장기 아이 건강 한 겨울나기 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0700&key=20261208.22013000047
 - ‘ 혈당 스파이크’ 막으려면…단백질부터 먹고 식후 15분 움직이세요 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0700&key=20261208.22012002860
-- [진료실에서] 생존율 낮은 췌장암… 혈당 ·체중 큰 변화 ‘전조증상’ 놓... (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0700&key=20261208.22013004637
-- 식이섬유 보충제 먹으면 살 빠질까?⋯배 부른데 섭취 열량은 그대로 (kormedi.com) https://kormedi.com/?p=2920184
-- “아차, 내가 당뇨 전 단계지”… 밥-빵보다 달걀 먼저 먹었더니, 어떤... (kormedi.com) https://kormedi.com/?p=2919987

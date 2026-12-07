@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T23:08:28.090049+09:00",
+ "updated": "2026-12-08T00:01:14.759241+09:00",
  "hot": [
   {
    "name": "싼타페",
    "count": 23,
    "prev": 8,
-   "rise": 24,
+   "rise": -33,
    "moto": false,
    "why": [
     "출시"
@@ -13,9 +13,9 @@
   },
   {
    "name": "X5",
-   "count": 20,
-   "prev": 34,
-   "rise": 108,
+   "count": 19,
+   "prev": 33,
+   "rise": 4,
    "moto": false,
    "why": [
     "출시"
@@ -24,8 +24,8 @@
   {
    "name": "아반떼",
    "count": 7,
-   "prev": 6,
-   "rise": -4,
+   "prev": 2,
+   "rise": -36,
    "moto": false,
    "why": []
   },
@@ -33,7 +33,7 @@
    "name": "쏘렌토",
    "count": 7,
    "prev": 5,
-   "rise": -2,
+   "rise": -36,
    "moto": false,
    "why": [
     "판매 1위"
@@ -43,7 +43,7 @@
    "name": "모델 Y",
    "count": 7,
    "prev": 9,
-   "rise": 7,
+   "rise": -36,
    "moto": false,
    "why": [
     "판매 1위"
@@ -52,8 +52,8 @@
   {
    "name": "투싼",
    "count": 4,
-   "prev": 7,
-   "rise": 8,
+   "prev": 0,
+   "rise": -33,
    "moto": false,
    "why": [
     "판매 1위"
@@ -62,8 +62,8 @@
   {
    "name": "아이오닉 5",
    "count": 4,
-   "prev": 9,
-   "rise": 0,
+   "prev": 8,
+   "rise": -35,
    "moto": false,
    "why": []
   },
@@ -71,7 +71,7 @@
    "name": "K5",
    "count": 3,
    "prev": 0,
-   "rise": -2,
+   "rise": -33,
    "moto": false,
    "why": []
   },
@@ -79,7 +79,7 @@
    "name": "팰리세이드",
    "count": 3,
    "prev": 1,
-   "rise": -5,
+   "rise": -36,
    "moto": false,
    "why": []
   },
@@ -87,20 +87,12 @@
    "name": "스포티지",
    "count": 2,
    "prev": 1,
-   "rise": -2,
+   "rise": -36,
    "moto": false,
    "why": []
   }
  ],
  "calendar": [
-  {
-   "name": "X5",
-   "status": "presale",
-   "date": "2026-12-01",
-   "title": "카빌리지, BMW X5 풀체인지 사전계약 특판 기획전 진행",
-   "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57024",
-   "moto": false
-  },
   {
    "name": "팰리세이드",
    "status": "out",
@@ -123,6 +115,14 @@
    "date": "2026-12-03",
    "title": "무뇨스 현대 차 사장 “GV90 초기 반응 놀라워…미국 등 해외 시장 출시 ...",
    "link": "https://www.etoday.co.kr/news/view/2656658",
+   "moto": false
+  },
+  {
+   "name": "X5",
+   "status": "out",
+   "date": "2026-12-04",
+   "title": "\"후륜 조향·에어 서스펜션 기본\"...BMW '더 뉴 X5' 韓 출시 . 본고장 독일...",
+   "link": "https://www.g-enews.com/view.php?ud=20261204151505174831a5c2dd38_1",
    "moto": false
   },
   {

@@ -1,70 +1,68 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-07 23:08 (한국 시간)
+갱신: 2026-12-08 00:01 (한국 시간)
 ## 지금 이슈
 1. **경기남부광역철도** (언론사 18곳)
+   - 제5차 국가 철도 망안 ' 경기 도 29개 노선' 반영… 지자체 후속 추진 총력 https://www.kpinews.kr/newsView/1065602853593847
    - "빚 없는 도시, 시민의 일상에 투자"… 이재준의 '2026 새빛만남'이 보여... https://news-s.kr/view.html?id=L26120722374025bc
    - 수원시, 철도망에 새 줄…' 경기남부광역철도 ' 국가계획안 반영 https://www.etnews.com/20261207000459
-   - 경기남부광역철도 ·GTX-D·E·F 등 도 철도사업 29개 국가계획 반영 https://www.newsclaim.co.kr/news/articleView.html?idxno=3085876
 2. **신한라이프** (언론사 35곳)
    - 신한라이프, 2027년 조직개편…소비자보호 책임자 전무급 격상 https://www.ngonews.kr/news/articleView.html?idxno=245381
    - [인사] 신한라이프, 조직 슬림화·전속채널 강화…2027년 조직개편 단행 https://www.lcnews.co.kr/news/articleView.html?idxno=212698
    - 신한라이프, 소비자보호-영업경쟁력에 무게 둔 조직개편-인사 단행 http://www.newsbrite.net/news/articleView.html?idxno=201981
-3. **철도** (언론사 36곳)
-   - GTX-D·광명시흥선 '신규'···광명시 건의 4개 철도 노선 모두 국가계획... http://www.finomy.com/news/articleView.html?idxno=269184
-   - 광명시, 신천~하안~신림선 등 4개 철도 노선 국가 철도 망구축계획안에 반... https://www.webeconomy.co.kr/news/articleView.html?idxno=2406787
-   - 가덕도신공항 잇는 철도 3개 노선, 국가 철도 망 계획안에 담겼다 https://www.newstnt.com/news/articleView.html?idxno=732806
+3. **철도** (언론사 38곳)
+   - 용문~홍천 철도 역세권 개발 밑그림 그린다 https://www.kado.net/news/articleView.html?idxno=2089812
+   - [사설] 성과로 이어져야 할 ‘ 철도 오지’ 꼬리표 뗀 강원 https://www.kwnews.co.kr/article/20261207501701
+   - 세종 도심 KTX 뚫린다…충청권 대대적 철도 망 확충 https://www.joongang.co.kr/article/25485433
 4. **반영** (언론사 22곳)
+   - 제5차 국가 철도 망안 '경기도 29개 노선' 반영… 지자체 후속 추진 총력 https://www.kpinews.kr/newsView/1065602853593847
+   - 인천 계양구, 대장홍대선 계양·청라 연장 국가 철도 망 반영 재촉구 http://www.newstown.co.kr/news/articleView.html?idxno=724761
    - 음성군의회, “중부내륙철도 지선 반영 환영” https://cc.newdaily.co.kr/site/data/html/2026/12/07/2026120750383.html
-   - 광명시 건의 철도 4개 노선, 제5차 국가 철도 망 계획안에 반영 https://www.globalepic.co.kr/view.php?ud=2026120713321732005f69d33b22_29
-   - 수원시, 철도망에 새 줄…'경기남부 광역철도 ' 국가계획안 반영 https://www.etnews.com/20261207000459
-5. **코스피** (언론사 15곳)
+5. **코스피** (언론사 17곳)
+   - [금융 직썰] 산타랠리 기대감 높지만…코스피 박스권 탈출은 '안갯속' https://www.ziksir.com/news/articleView.html?idxno=156013
+   - [심층분석] 장중 210포인트 넘게 출렁인 코스피 , 5340 출발부터 5128 저점... https://www.thefairnews.co.kr/news/articleView.html?idxno=96833
    - 코스피 5,220선 후퇴…개인·외인·기관 '팔자' http://www.yonhapnewstv.co.kr/news/MYH20261207225959Sp2
-   - 코스피 , 약보합에 5200선 유지...SK스퀘어, LG에너지솔루션 등 하락 http://www.econonews.co.kr/news/articleView.html?idxno=448309
-   - 코스피 , 외인·기관 순매도세에 약보합마감 https://www.betanews.net/article/view/beta202612070140
-6. **증시** (언론사 15곳)
+6. **금리** (언론사 15곳)
+   - 에버노스 홀딩스(XRPN) 주가 4.82% 상승…미국 금리 인상 전망 속 XRP 향... https://www.cbci.co.kr/news/articleView.html?idxno=634241
+   - 트럼프 압박·증시 불안에도… 경제학자 84% "연준, 이달 금리 올린다" https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436426
+   - 트럼프 “ 금리 대폭 내려야”…시장은 이번 주 인상 가능성 95% 전망 https://www.radiokorea.com/news/article.php?uid=511777
+7. **증시** (언론사 14곳)
    - 트럼프 압박·증시 불안에도… 경제학자 84% "연준, 이달 금리 올린다" https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436426
    - [미국 특징주] 모간스탠리 "12월 FOMC, 증시 반등의 마지막 관문…강세로... https://www.newspim.com/news/view/20261207001221
    - 美 나스닥 23시간 거래 체제로…韓 증시 영향 촉각 https://www.fntimes.com/html/view.php?ud=202612072022551568179ad43907_18
-7. **금리** (언론사 15곳)
-   - 트럼프 압박·증시 불안에도… 경제학자 84% "연준, 이달 금리 올린다" https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436426
-   - 트럼프 “ 금리 대폭 내려야”…시장은 이번 주 인상 가능성 95% 전망 https://www.radiokorea.com/news/article.php?uid=511777
-   - “ 금리 너무 높다” 트럼프 압박 통할까…美경제학자들 예측은? https://biz.heraldcorp.com/article/10961781?ref=naver
 
 ## 신청 마감 임박
 - 2027년 옥천군 공공도서관 기간제 근로자 공개 채용 외 (마감 2026-12-21) https://www.dynews.co.kr/news/articleView.html?idxno=877069
 - "AI로 세상 바꿀 10대 인재 찾습니다"…선배들의 통 큰 지원 (마감 2026-12-30) https://www.edaily.co.kr/News/Read?newsId=03594886645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 차바이오텍, 판교에 바이오 창업 거점 구축…연구부터 글로벌 진출까지... (마감 2026-12-31) https://www.e-science.co.kr/news/articleView.html?idxno=141672
-- 청년문화예술패스 12월 31일까지 사용…영화·도서 결제도 가능 (마감 2026-12-31) https://www.jemin.com/news/articleView.html?idxno=850137
-- 정부, 사이버보안 특화 AI 개발에 450억원 투입…고품질 보안 데이터 확... (마감 2026-12-31) https://www.dailysecu.com/news/articleView.html?idxno=209983
 
 ## 최근 24시간 소식
-- GTX-D·광명시흥선 '신규'···광명시 건의 4개 철도 노선 모두 국가계획... (finomy.com) http://www.finomy.com/news/articleView.html?idxno=269184
-- 광명시, 신천~하안~신림선 등 4개 철도 노선 국가 철도 망구축계획안에 반... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2406787
-- 투자로 쓴맛 본 뒤 원칙 세운 ‘거시경제학의 아버지’[이준일의 세상을... (donga.com) https://www.donga.com/news/Opinion/article/all/20261207/135158729/2
-- 코스피 5,220선 후퇴…개인·외인·기관 '팔자' (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261207225959Sp2
-- 신한라이프, 2027년 조직개편…소비자보호 책임자 전무급 격상 (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=245381
-- 근로복지공단, 파업 직전 임금협상 잠정합의...총인건비 4.0% 내 인상 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=889871
-- “너도 집 샀어? 나돈데” 서울 ‘생애 최초’ 내 집 마련 역대 최대…... (sedaily.com) https://www.sedaily.com/article/20123879?ref=naver
-- "빚 없는 도시, 시민의 일상에 투자"… 이재준의 '2026 새빛만남'이 보여... (news-s.kr) https://news-s.kr/view.html?id=L26120722374025bc
-- [인사] 신한라이프, 조직 슬림화·전속채널 강화…2027년 조직개편 단행 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=212698
-- 해남군, 통합지원금 활용해 국제학교·전시장 유치 추진 (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612071605048043e91b94b033_23
-- [영웅 칼럼] 임영웅, 2026년 광고모델 브랜드평판 12개월 TOP3 … 영웅시... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16295664
-- 집은 남아도는데 전셋값은 오른다…대구에 무슨 일이 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04329606645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 음성군의회, “중부내륙철도 지선 반영 환영” (cc.newdaily.co.kr) https://cc.newdaily.co.kr/site/data/html/2026/12/07/2026120750383.html
-- 중국 예약 21.8%·오키나와 30.3% 급증… 노랑풍선 데이터로 본 올겨울 ... (geconomy.co.kr) https://www.geconomy.co.kr/news/article.html?no=326661
-- 뉴욕증시 프리뷰, 테슬라·엔비디아 급락에 나스닥 선물 하락…FOMC·CPI ... (newspim.com) https://www.newspim.com/news/view/20261207001225
-- 비자·카카오뱅크, 첫 협업 카드 출시…달라진 아시아 여행 소비에 맞춘... (venturesquare.net) https://www.venturesquare.net/1134838/
-- 가덕도신공항 잇는 철도 3개 노선, 국가 철도 망 계획안에 담겼다 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=732806
-- 한국투자증권, 연말 ISA 신규 가입 이벤트...11월 'ISA' 관심도↑ (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612071254151465d0a8833aad_23
-- 신한라이프, 소비자보호-영업경쟁력에 무게 둔 조직개편-인사 단행 (newsbrite.net) http://www.newsbrite.net/news/articleView.html?idxno=201981
-- [미국증시 전망] 나스닥 선물 약세…엔비디아·마이크론 하락, 삼성전자... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16295680
-- 공소청법·중대범죄수사청법 신속 심사…법제처, 직원 2명에 특별성과 ... (busan.com) https://www.busan.com/view/busan/view.php?code=2026120722184395427
-- 종로 북부에 GTX-E·고양신사선 3개 역 추진…평창·상명대·광화문역 기... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10961797?ref=naver
-- 트럼프 압박·증시 불안에도… 경제학자 84% "연준, 이달 금리 올린다" (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436426
-- 차인영 서울시의원, 국민의힘 서부선 추진연합회와 오세훈 시장 면담…... (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=404408
-- [사설] 경남 철도 망 확충, 계획 넘어 착공 이어져야 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600481
-- 트럼프 “ 금리 대폭 내려야”…시장은 이번 주 인상 가능성 95% 전망 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=511777
-- 신한라이프, 조직개편·경영진 인사 단행 (fins.co.kr) http://www.fins.co.kr/news/articleView.html?idxno=110840
-- 신한라이프, 10그룹 11본부 67팀 조직개편…핵심 전략 실행 제고 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4448394
-- 광명시 건의 철도 4개 노선, 제5차 국가 철도 망 계획안에 반영 (globalepic.co.kr) https://www.globalepic.co.kr/view.php?ud=2026120713321732005f69d33b22_29
-- [뉴스하이킥] 조광한 “한동훈 아니었으면 계엄도 없었을 것…당이 필요... () https://n.news.naver.com/mnews/article/214/0001540555?sid=100
+- 뉴욕증시 하락세 나스닥 1.04%↓...테슬라 11.52% 급락 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=96849
+- “금융시장 현금 메말라 작은 돌 하나에도 출렁출렁” (kmib.co.kr) https://www.kmib.co.kr/article/20261207501806
+- 연준·금통위 ‘입’ 바라보는 시장… 높은 불확실성 땐 ‘양날의 검’ (kmib.co.kr) https://www.kmib.co.kr/article/20261207501811
+- 은퇴 부부, 월 적정 연금은?…'노후준비 부족' 10명 중 7명 (dailian.co.kr) https://www.dailian.co.kr/news/view/1724266/?sc=Naver
+- [속보]비트코인(BTC) 4만6000달러 회복…4만5000달러 방어선 유용성은? (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634242
+- 인천공항 T3·5활주로 검토… 가덕도신공항 2035년 개항 (kmib.co.kr) https://www.kmib.co.kr/article/20261207501819
+- LG엔솔·에코프로비엠 공매도 금액·비중 동반 증가 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796655998694786276
+- 건설주 강세에도 건자재 부진 강원 시멘트업계 회복 불투명 (kado.net) https://www.kado.net/news/articleView.html?idxno=2089839
+- 홍천군, 용문~홍천 광역철도 역세권 개발 밑그림 그린다 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261207500255
+- 용문~홍천 철도 역세권 개발 밑그림 그린다 (kado.net) https://www.kado.net/news/articleView.html?idxno=2089812
+- "GTX-D 원주 연장, 초 광역 수도권 시대 개막" (kado.net) https://www.kado.net/news/articleView.html?idxno=2089816
+- 경원선 전철 철원연장 '수도권 1시간대' 기대 (kado.net) https://www.kado.net/news/articleView.html?idxno=2089817
+- 에버노스 홀딩스(XRPN) 주가 4.82% 상승…미국 금리 인상 전망 속 XRP 향... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634241
+- 두산에너빌리티 주가 0.1% 상승…애프터마켓서 5만원선 회복 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634201
+- [의정칼럼] 70%대 도로 포장률, 철원의 미래를 막고 있다 (kado.net) https://www.kado.net/news/articleView.html?idxno=2089774
+- [살집 말집] 사천선인 '한림풀에버' 84㎡ 4.6억원...'KCC스위첸'보다 1.7... (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=317139
+- [영상] 주식·코인·금 다 떨어진 이유?…오건영 “현금 부족 시대” (kmib.co.kr) https://www.kmib.co.kr/article/20261207501441
+- “이제는 민생안생 지원금 ” 철원군 내년 설날 지급 목표 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261207500942
+- [사설] 중국 경쟁력에 문 닫는 한국 산업단지 (skyedaily.com) https://m.skyedaily.com/news_view.html?ID=315824
+- 수입 원자재 값 급등…수출 호조· 환율 하락 '상쇄' (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1074608
+- [민주영의 마켓 나우] 부부의 은퇴설계엔 한 줄이 더 필요하다 (joongang.co.kr) https://www.joongang.co.kr/article/25485434
+- [사설] 성과로 이어져야 할 ‘ 철도 오지’ 꼬리표 뗀 강원 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261207501701
+- 울산시, 공공기관 유치 대비 '정착지원기금' 구상 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1074582
+- 세종 도심 KTX 뚫린다…충청권 대대적 철도 망 확충 (joongang.co.kr) https://www.joongang.co.kr/article/25485433
+- [자치칼럼]농어촌 기본소득 선정은 끝이 아니라 시작이다! (kwnews.co.kr) https://www.kwnews.co.kr/article/20261205500250
+- ‘빚투’ 한달새 4조 썰물…단일종목 레버리지도 시들 (joongang.co.kr) https://www.joongang.co.kr/article/25485428
+- 투자금 증발할라…시장 덮친 ‘포고’ 심리 (joongang.co.kr) https://www.joongang.co.kr/article/25485430
+- “5극 3특 강원 중부내륙 대한민국의 중심으로” (kwnews.co.kr) https://www.kwnews.co.kr/article/20261207501382
+- [위기의 韓영화①] 지원책 쏟아져도 살아남지 못하는 이유…영화계 "구... (ajunews.com) https://www.ajunews.com/view/20261207155936205
+- [사진] 낮에도 나스닥 산다…5개 미국 거래소 ‘23시간 거래’ (joongang.co.kr) https://www.joongang.co.kr/article/25485418

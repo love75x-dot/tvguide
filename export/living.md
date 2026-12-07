@@ -1,11 +1,11 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-07 10:08 (한국 시간)
+갱신: 2026-12-07 11:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 363건) · 많이 다룬 방향: 절약, 주의
-- **난방** (계절 살림, 기사 34건) · 많이 다룬 방향: 절약, 주의
-- **동파** (계절 살림, 기사 28건) · 많이 다룬 방향: 주의
-- **관리비** (생활비·절약, 기사 9건)
-- **가습기** (계절 살림, 기사 7건)
+- **김장** (계절 살림, 기사 369건) · 많이 다룬 방향: 절약, 주의
+- **난방** (계절 살림, 기사 33건) · 많이 다룬 방향: 절약, 주의
+- **동파** (계절 살림, 기사 27건) · 많이 다룬 방향: 주의
+- **관리비** (생활비·절약, 기사 11건)
+- **가습기** (계절 살림, 기사 6건)
 - **인테리어** (인테리어·가구, 기사 4건)
 - **전기요금** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약
 - **곰팡이** (청소·세탁, 기사 3건)
@@ -37,26 +37,26 @@
 - 할인행사: 블프, 십일절, 코세페, 넾다세일, 쓱데이
 
 ## 최근 리빙 소식
-- 찬바람에 시리고 난방 에 뻑뻑한 눈… 겨울철 안구건조증 관리법 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=629850
-- 진해수협 사랑의 김장 나눔 행사 개최 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3085764
-- 대우건설, 고척1동서 김장 나눔 봉사…취약계층에 김치 50상자 전달 (public25.com) https://www.public25.com/news/articleView.html?idxno=59799
-- [건설 Pick] 현대건설·대우건설, 에너지 밸류체인 공략과 현장 밀착형 ... (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=212642
-- 부산시, 기장군 140곳에 재생에너지 설비 보급…기업 RE100 지원 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1026852
-- 쿠팡, 도서·장난감 50만개 기부 캠페인...소외 아동·청소년 전달 (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=243289
-- 의소대, 겨울철 화재 취약가구 세심하게 살핀다 (fpn119.co.kr) http://fpn119.co.kr/260516
-- 단양읍, 겨울철 공중화장실 10곳 점검… 동파 예방 ·청결관리 강화 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=940896
-- 대우건설, 고척1동서 '사랑의 김장 나눔'…김치 50상자 전달 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=888328
-- [포토뉴스]시민과 함께하는 김장 체험 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261207500069
-- LH-도로공사, '데이터안심구역' 협약…임대주택 계약·관리비 자료 개뱡 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7197540
-- 부산시, 기장 140곳 재생에너지 보급···제조기업 RE100 길 튼다 (pointe.co.kr) https://www.pointe.co.kr/news/articleView.html?idxno=88945
-- LH, 도공과 데이터 개방 협약…임대 계약·관리비 료 등 제공 (jasm.co.kr) https://www.jasm.co.kr/news/view/327567/?sc=Naver
-- 중울산농협, 지역사랑 백미· 김장 김치 나눔 축제 (nongmin.com) https://www.nongmin.com/article/20261204500621
-- 아파트 시세· 관리비 한곳에서 확인한다 (aptn.co.kr) https://www.aptn.co.kr/news/articleView.html?idxno=113443
-- 속초시, 겨울철 수돗물 공급 중단 막는다… 동파 예방 대책 추진 (yna.co.kr) https://www.yna.co.kr/view/AKR20261207043000062?input=1195m
-- "잘 사는 체험"…매년 '호텔 뷔페' 가는 이영자, 얼마 들까 [머니팁] (hankyung.com) https://www.hankyung.com/article/202612073158v
-- 울산 중앙농협, 김장 김치 나눔 (nongmin.com) https://www.nongmin.com/article/20261204500618
-- "집은 건드리지 않겠다"던 남편, 아파트 12억 되자 돌변…재산분할 청구... (lawtalknews.co.kr) https://lawtalknews.co.kr/article/YVNZ252LTIEZ
-- 여수 향일암·보문복지회, 김장 김치 1만2500kg 자비나눔 (ibulgyo.com) http://www.ibulgyo.com/news/articleView.html?idxno=444841
+- 최강 엘니뇨에 따뜻한 겨울…에너지·유통·농업 변수로 (mstoday.co.kr) https://www.mstoday.co.kr/news/articleView.html?idxno=200705
+- 박용철 강화군수, 도시가스 소외지역 에너지 불편 줄인다…64억원 투입... (fieldnews.kr) http://www.fieldnews.kr/news/articleView.html?idxno=33711
+- 부산시, 기장군 140곳에 재생에너지 설비 보급 (sisafocus.co.kr) http://www.sisafocus.co.kr/news/articleView.html?idxno=368542
+- 경남은행 의령지점, 김장 김치 100상자 의령군 기탁 (idomin.com) https://www.idomin.com/news/articleView.html?idxno=2021514
+- 대구·경북, 겨울철 수도관 동파 대응체계 가동 (tbc.co.kr) https://www.tbc.co.kr/news/view?pno=20261207085422AE09691&id=214232
+- 2027년의 색은 물빛…팬톤 ‘아쿠아 스플래시’, 집 안에 들이는 법 (khan.co.kr) https://www.khan.co.kr/article/202612071101001
+- [서울&] 영등포구, 내년 3월까지 미세먼지 집중관리 (seouland.com) http://www.seouland.com/arti/society/society_general/25061.html
+- 대우건설, 고척동 주민들과 겨울맞이 김장 나눔 진행 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=511611
+- 대우건설, 고척동 취약계층에 김장 김치 350㎏ 전달 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=305328
+- 당진소방서, 겨울철 화목보일러 화재 주의 당부 (idjnews.kr) https://www.idjnews.kr/news/articleView.html?idxno=304467
+- 분당제생병원, 성남 중원구 취약계층에 김장 김치 280상자 기탁 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5092042
+- 대우건설, 서울 고척 현장서 취약계층에 김장 김치 50상자 전달 (news1.kr) https://www.news1.kr/realestate/general/6378120
+- 가야면 자원봉사회, 김장 담그기 실시 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=590371
+- 민주평화통일자문회의 사천시협의회, 사랑의 김장 나눔 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=590357
+- 보광병원, 지역 어르신 위한 '사랑의 김장 봉사' (imaeil.com) https://www.imaeil.com/page/view/2026120710493670001
+- 검단구 원당동 취약계층 200가구에 김장김치· 난방 비 지원 (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1108929
+- 에스앤아이코퍼레이션, 강서구 저소득 장애인 100가구에 김장 김치 전달 (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=102731
+- 대우건설, 고척동 재개발 현장서 이웃돕기 김장 행사 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1026868
+- 금천농협, 고령 조합원·취약계층에 '사랑의 김장 김치' 전달…지역 상생... (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=72551
+- 부산연제우체국, 김장 김치로 전한 '이웃사랑의 온기' (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=90951
 
 ## 최근 방송 레시피 기사
 - '알토란' 손헌수 '두부들깨탕'·장호준 '소고기두부덮밥' 레시피 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3773737

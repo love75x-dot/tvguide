@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-07T09:10:52.783345+09:00",
+ "updated": "2026-12-07T10:08:35.772025+09:00",
  "hot": [
   {
    "name": "싼타페",
-   "count": 19,
+   "count": 21,
    "prev": 7,
    "rise": 24,
    "moto": false,
@@ -21,11 +21,33 @@
   },
   {
    "name": "아이오닉 5",
-   "count": 9,
+   "count": 10,
    "prev": 4,
    "rise": 0,
    "moto": false,
+   "why": [
+    "판매 1위",
+    "가격 인하",
+    "보조금"
+   ]
+  },
+  {
+   "name": "투싼",
+   "count": 7,
+   "prev": 7,
+   "rise": 8,
+   "moto": false,
    "why": []
+  },
+  {
+   "name": "모델 Y",
+   "count": 6,
+   "prev": 6,
+   "rise": 7,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
   },
   {
    "name": "아반떼",
@@ -36,22 +58,14 @@
    "why": []
   },
   {
-   "name": "모델 Y",
-   "count": 5,
-   "prev": 6,
-   "rise": 7,
+   "name": "쏘렌토",
+   "count": 4,
+   "prev": 4,
+   "rise": -2,
    "moto": false,
    "why": [
     "판매 1위"
    ]
-  },
-  {
-   "name": "투싼",
-   "count": 3,
-   "prev": 7,
-   "rise": 8,
-   "moto": false,
-   "why": []
   },
   {
    "name": "렉스턴",
@@ -70,22 +84,14 @@
    "why": []
   },
   {
-   "name": "쏘렌토",
-   "count": 3,
-   "prev": 4,
+   "name": "K5",
+   "count": 2,
+   "prev": 0,
    "rise": -2,
    "moto": false,
    "why": [
     "판매 1위"
    ]
-  },
-  {
-   "name": "GLC",
-   "count": 2,
-   "prev": 0,
-   "rise": -2,
-   "moto": false,
-   "why": []
   }
  ],
  "calendar": [

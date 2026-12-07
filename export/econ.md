@@ -1,34 +1,34 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-07 09:10 (한국 시간)
+갱신: 2026-12-07 10:08 (한국 시간)
 ## 지금 이슈
-1. **경기남부광역철도** (언론사 16곳)
-   - 경기남부광역철도 , 5차 국가철도망 계획안 반영…수원 격자망 한 걸음 https://www.gukjenews.com/news/articleView.html?idxno=3773967
-   - 이재준 수원시장 “격자형 광역철도망 완성”… 경기남부광역철도 계획... http://www.beyondpost.co.kr/view.php?ud=2026120708575538654c878f8fa1_30
-   - 철도 망 '10년 지도'에 엇갈린 희비…남양주·인천 '환호' 안양·계양 '한... https://www.ebn.co.kr/news/articleView.html?idxno=1734055
-2. **금리** (언론사 45곳)
-   - "美 고용 둔화…내년 1분기 금리 인상 종료 전망"<iM證> https://www.news2day.co.kr/article/20261207500018
-   - 대출 금리 상승에 변동 금리 쏠림…중소기업 이자 부담 ‘진땀’ https://www.dt.co.kr/article/12099194?ref=naver
-   - 내년 미 금리 전망 대혼동…트럼프 “ 금리 낮춰야” https://www.khan.co.kr/article/202612070907001
-3. **코스피** (언론사 37곳)
-   - 코스피 , 1.90% 오른 5341.38 출발…코스닥도 상승 https://www.dailian.co.kr/news/view/1723826/?sc=Naver
-   - [개장시황] 코스피 , 반도체株 반등에 5300선 회복…코스닥도 2%대↑ https://www.ajunews.com/view/20261207090625395
-   - [개장시황] 코스피 , 99.83포인트(+1.90%) 오른 5341.38 출발 https://www.lcnews.co.kr/news/articleView.html?idxno=212643
-4. **FOMC** (언론사 16곳)
-   - "달러 추가 강세, 12월 FOMC 분수령"<iM證> https://www.news2day.co.kr/article/20261207500022
-   - [애널픽] 연말 증시 분수령 될 'FOMC'... 금리 안정시 '코스닥' 주목 https://theviewers.co.kr/View.aspx?No=4345906
-   - FOMC 앞두고 트럼프 “ 금리 대폭 내려야”…시장은 인상 전망 https://www.segye.com/newsView/20261207503120?OutUrl=naver
-5. **증시** (언론사 16곳)
-   - AI주 불안에 연준 변수까지⋯美 증시, 산타 랠리 시험대 [뉴욕인사이트... https://www.etoday.co.kr/news/view/2657475
-   - 지난주 오픈AI 우려에 급락 증시, 이번 주는? https://www.ytn.co.kr/_ln/0102_202612070904099245
-   - [애널픽] 연말 증시 분수령 될 'FOMC'... 금리 안정시 '코스닥' 주목 https://theviewers.co.kr/View.aspx?No=4345906
-6. **반등** (언론사 16곳)
-   - [개장시황] 코스피 , 반도체株 반등에 5300선 회복…코스닥도 2%대↑ https://www.ajunews.com/view/20261207090625395
-   - 코스피 , 1%대 반등 출발…장 초반 5300선 회복 https://www.newsis.com/view/NISX20261207_0003898028
-   - " 코스피 단기 반등 어려워…엔비디아 리스크·AI 수익화 우려"<iM證> https://www.news2day.co.kr/article/20261207500031
-7. **자산운용사** (언론사 12곳)
-   - 자산운용사 3분기 순익 94% '뚝'…62%는 적자 https://www.youthdaily.co.kr/news/article.html?no=230857
-   - 자산운용사 321곳 3분기 적자…석 달 새 101곳 증가 https://www.raonnews.com/news/article.html?no=63383
-   - 자산운용사 3분기 순이익 10곳 중 6곳 적자...증권 투자손실·운용보수 ... https://www.m-economynews.com/news/article.html?no=74061
+1. **경기남부광역철도** (언론사 17곳)
+   - 수원시,'격자형 광역철도망' 완성 한다... 경기남부광역철도 구축계획안... https://www.ajunews.com/view/20261207095747671
+   - 고찬석·조명자·채명기·김진후·이건한·김용찬 경기 도의원 “ 경기 남... https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/07/20261207500020?wlog_tag3=naver
+   - 2035년까지 철도 망 구축에 136조4000억원 투자 추진 https://www.koscaj.com/news/articleView.html?idxno=327840
+2. **코스피** (언론사 54곳)
+   - 코스피, 1.9% 상승 출발 후 하락 전환…美 AI 수익성 우려 재부각 http://www.beyondpost.co.kr/view.php?ud=202612071002371609be44c0aacd_30
+   - [하우머니] 반등장에 다시 찾아온 공포…12월 코스피 어디로? https://biz.sbs.co.kr/article_hub/20000351108?division=NAVER
+   - 코스피 , 1.9% 상승 출발 뒤 하락 전환···5200선 이탈 http://www.finomy.com/news/articleView.html?idxno=269089
+3. **금리** (언론사 31곳)
+   - 일자리 줄어든 미국, 빅스텝 멀어졌나…증권가, 내년 美 금리 인상 폭 주... https://www.mk.co.kr/article/12227509
+   - 변동 금리 80% 육박에 대출 금리 까지 동반 상승… 중소기업 이자 상환 부... https://www.fntoday.co.kr/news/articleView.html?idxno=403943
+   - 변동 금리 싸서 택했는데... 금리 인상기 中企에 '부메랑' 됐다 http://www.nongaek.com/news/articleView.html?idxno=97743
+4. **철도** (언론사 20곳)
+   - 안동시의회, 문경~안동선 등 국가 철도 망 신규사업 반영 촉구 https://daily.hankooki.com/news/articleView.html?idxno=1432753
+   - 홍천군, 용문~홍천 철도 연계 역세권 개발 밑그림 그린다 https://news.tf.co.kr/read/national/2397525.htm
+   - 울산에서 가덕도신공항·경주까지 철길 열린다… 국가 철도 망 계획안 반... https://www.cnbnews.com/news/articleView.html?idxno=1026855
+5. **반도체** (언론사 19곳)
+   - "내년 한국 경제 3.9% 성장…반도체 빼면 1.6%" https://www.fnnews.com/news/202612070957249408
+   - 한국경제연구원 "우리 경제 내년 3.9% 성장…반도체 빼면 1.6%" https://news.einfomax.co.kr/news/articleView.html?idxno=4448281
+   - “내년 성장률 3.9%, 반도체 빼면 1.6%”…첨단산업 투자로 성장 저변 넓... https://www.edaily.co.kr/News/Read?newsId=01774486645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+6. **입주 지원금** (언론사 9곳)
+   - LH, 자립준비청년·가정 밖 청소년 800명에 '입주 지원금 ' 지원 http://www.srtimes.kr/news/articleView.html?idxno=219598
+   - LH, 자립준비청년·가정 밖 청소년에 입주 지원금 지원 https://www.mt.co.kr/estate/2026/12/07/2026120709272997338
+   - LH, 자립준비청년 주거지원 확대…800명에 입주 지원금 http://www.issuenbiz.com/news/articleView.html?idxno=82368
+7. **비중 역대** (언론사 9곳)
+   - 토허제 확대에 올해 서울 생애최초 주택 매수 비중 '역대 최대' https://www.shinailbo.co.kr/news/articleView.html?idxno=5091959
+   - 서울 생애최초 주택 매수 비중 48.2% 역대 최고…노원구 65.5% https://www.thepowernews.co.kr/view.php?ud=202612070952466027de3f0aa1be_7
+   - 서울 주택 생애최초 매수 비중 48.2%로 역대 최대… 2010년 통계 이후 최... https://www.fntoday.co.kr/news/articleView.html?idxno=403945
 
 ## 신청 마감 임박
 - 2027년 옥천군 공공도서관 기간제 근로자 공개 채용 외 (마감 2026-12-21) https://www.dynews.co.kr/news/articleView.html?idxno=877069
@@ -37,33 +37,33 @@
 - OK금융그룹, 제18기 OK배정장학생 모집…내년 1월 11일까지 접수 (마감 2027-01-11) http://www.econonews.co.kr/news/articleView.html?idxno=448275
 
 ## 최근 24시간 소식
-- 상주시, 고향사랑기부하면 롯데리아 한우불고기버거 1+1 쿠폰 쏜다 (kukinews.com) https://www.kukinews.com/article/view/kuk202612070014
-- 장혁 천안시의원, 동서관통로 조기 개통·철도과 신설 촉구 (cc.newdaily.co.kr) https://cc.newdaily.co.kr/site/data/html/2026/12/07/2026120750041.html
-- 코스피 , 1.90% 오른 5341.38 출발…코스닥도 상승 (dailian.co.kr) https://www.dailian.co.kr/news/view/1723826/?sc=Naver
-- 차바이오텍, 바이오·헬스케어 유망기업 13곳 모집 (newspim.com) https://www.newspim.com/news/view/20261207000150
-- 서울 집 산 사람 절반은 '생애 첫 주택'…노원은 3명 중 2명 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=511533
-- [개장시황] 코스피 , 반도체株 반등에 5300선 회복…코스닥도 2%대↑ (ajunews.com) https://www.ajunews.com/view/20261207090625395
-- [개장시황] 코스피 , 99.83포인트(+1.90%) 오른 5341.38 출발 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=212643
-- 종로구, 북부 지역 교통 접근성 개선을 위한 '평창역', '상명대역', '광... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=323886
-- 이천 성수석 상승 속 안양 최대호 이탈...K-브랜드지수 경기 지자체장 ... (socialvalue.kr) https://www.socialvalue.kr/news/view/1065570730344092
-- [속보] 코스피 , 1.90% 오른 5,341.38 개장 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261207090855vWe
-- LH, 청년의 첫 보금자리 마련 돕는다..."입주지원 대상 800명으로 확대" (paxetv.com) http://www.paxetv.com/news/articleView.html?idxno=288744
-- 서울 주택 생애최초 매수 비중 역대 최고…노원구는 65% 넘어 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=155936
-- "美 고용 둔화…내년 1분기 금리 인상 종료 전망"<iM證> (news2day.co.kr) https://www.news2day.co.kr/article/20261207500018
-- [경제 전망] 국제금융센터, "2027년 AI 투자 수익성이 시험대에 오르는 ... (sisacast.kr) http://www.sisacast.kr/news/articleView.html?idxno=102815
-- 코스피 , 1.90% 오른 5340선 출발 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612070031
-- 코스피 , 1%대 반등 출발…장 초반 5300선 회복 (newsis.com) https://www.newsis.com/view/NISX20261207_0003898028
-- 코스피 , 1.90% 상승한 5,341.38 출발 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4448261
-- 코스피 , 1%대 상승 출발…5341.38 개장 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=328876
-- "달러 추가 강세, 12월 FOMC 분수령"<iM證> (news2day.co.kr) https://www.news2day.co.kr/article/20261207500022
-- 경기남부 광역철도 , 5차 국가철도망 계획안 반영…수원 격자망 한 걸음 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3773967
-- 행복청, 카자흐스탄 알라타우에 행복도시 건설 경험 전수 (cc.newdaily.co.kr) https://cc.newdaily.co.kr/site/data/html/2026/12/07/2026120750029.html
-- 임직원 기업인수와 종업원지주제의 가능성과 과제 (inochong.org) http://news.inochong.org/detail.php?number=6723&thread=14
-- 대출 금리 상승에 변동 금리 쏠림…중소기업 이자 부담 ‘진땀’ (dt.co.kr) https://www.dt.co.kr/article/12099194?ref=naver
-- 내년 미 금리 전망 대혼동…트럼프 “ 금리 낮춰야” (khan.co.kr) https://www.khan.co.kr/article/202612070907001
-- 코스피 , 1.90%(99.83p) 오른 5341.44 출발 (tf.co.kr) https://news.tf.co.kr/read/economy/2397471.htm
-- LH, 자립청년 입주 지원금 대상 800명으로 확대… 1인당 20만원 지원 (biz.chosun.com) https://biz.chosun.com/real_estate/real_estate_general/2026/12/07/FMD2E5X4BZDUXLB74W4KC6MYYA/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 차바이오텍, K-Bio 오픈이노베이션센터 입주기업 13곳 모집 (medisobizanews.com) http://www.medisobizanews.com/news/articleView.html?idxno=145176
-- "미국 취업자 감소, 12월 기준금리 에 영향 없을 듯"<신한투자證> (news2day.co.kr) https://www.news2day.co.kr/article/20261207500013
-- AI주 불안에 연준 변수까지⋯美 증시, 산타 랠리 시험대 [뉴욕인사이트... (etoday.co.kr) https://www.etoday.co.kr/news/view/2657475
-- 코스피 1.9% 오른 5341.38 출발…코스닥 1.7% 상승 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000351112?division=NAVER
+- 부여군, 2026년 기본형 공익직불금 307억 원 지급 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3774046
+- [자산관리와 절세] 소상공인·자영업자, 매출 중요하지만 돈 남기는 구... (theviewers.co.kr) https://theviewers.co.kr/View.aspx?No=4346073
+- 안동시의회, 문경~안동선 등 국가 철도 망 신규사업 반영 촉구 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1432753
+- 수원시,'격자형 광역철도 망' 완성 한다...경기남부 광역철도 구축계획안... (ajunews.com) https://www.ajunews.com/view/20261207095747671
+- 한준호 학력 누락·인종 비하에 언론 "신뢰 흔들려" (mediatoday.co.kr) https://www.mediatoday.co.kr/news/articleView.html?idxno=338975
+- 자본시장대전환위, 첫 메시지로 다올투자증권 매각 저격..."지배주주 프... (livebiz.today) https://www.livebiz.today/news/articleView.html?idxno=207303
+- 일자리 줄어든 미국, 빅스텝 멀어졌나…증권가, 내년 美 금리 인상 폭 주... (mk.co.kr) https://www.mk.co.kr/article/12227509
+- 미래에셋자산운용, 'TIGER 머니마켓액티브' 순자산 4조 돌파 (newspim.com) https://www.newspim.com/news/view/20261207000269
+- "내년 한국 경제 3.9% 성장…반도체 빼면 1.6%" (fnnews.com) https://www.fnnews.com/news/202612070957249408
+- 세금 고민, AI가 해결한다! 홈택스 AI 챗볼 (science.ytn.co.kr) https://science.ytn.co.kr/program/view.php?mcd=1185&hcd=&key=202612070941023731
+- 해외 예술단체 협업에 최대 1억…'코리아라운드 컬처' 공모 (newsis.com) https://www.newsis.com/view/NISX20261207_0003898153
+- 코스피, 1.9% 상승 출발 후 하락 전환…美 AI 수익성 우려 재부각 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=202612071002371609be44c0aacd_30
+- [하우머니] 반등장에 다시 찾아온 공포…12월 코스피 어디로? (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000351108?division=NAVER
+- 코스피 , 1.9% 상승 출발 뒤 하락 전환···5200선 이탈 (finomy.com) http://www.finomy.com/news/articleView.html?idxno=269089
+- [N2 증시 풍향계] 양자암호·보안·SI 관련주 대거 ‘불기둥’…‘삼성... (news2day.co.kr) https://www.news2day.co.kr/article/20261207500075
+- [ETF 열전] 하이닉스 2배 ETF에 안 밀렸다…전력설비 ETF 25%↑ (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=905755
+- [5만 석 돔구장, 왜 광명인가?] ③ 지속가능한 운영 모델 (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1338718
+- [WIKI 이슈 ] 동남아 거쳐 중국으로...美, 엔비디아 AI 칩 '우회 공급망'... (wikileaks-kr.org) https://www.wikileaks-kr.org/news/articleView.html?idxno=195852
+- 엔비디아·오픈AI發 '겹악재'…또 다시 시험대 오른 코스피 5000 (imaeil.com) https://www.imaeil.com/page/view/2026120710010664097
+- 르노코리아, 재구매 가족 할인 형제·자매까지 확대…연말 판촉 강화 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=20261206200103170961d72a7352_7
+- 은행 수익성 6개월째 하락…“새 수익원 찾아라” (mk.co.kr) https://www.mk.co.kr/article/12227502
+- 수수료 1.9조 벌고도 자기자본 투자 손실..자산운용사 3분기 성적표 (peoplewatch.co.kr) https://www.peoplewatch.co.kr/article/view/ppw202612070003
+- [이슈체크] 자산운용사 실적 빨간불...증시 조정에 순익 94% 급감 (tfmedia.co.kr) https://www.tfmedia.co.kr/news/article.html?no=209521
+- 페로타임즈 손바닥뉴스 12월7일(월) (ferrotimes.com) http://www.ferrotimes.com/news/articleView.html?idxno=51903
+- [특징주] 휴네시온, 국내 기업 잇단 해킹 사고·보안주 급등 속 상한가 (widedaily.com) https://www.widedaily.com/news/articleView.html?idxno=305747
+- 장동혁 "한준호, 서사 조작의 달인…이재명 수행 실장다워" (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008880553&plink=ORI&cooper=NAVER
+- 세종·프레인글로벌, 기업 위기관리 공동 대응 나선다 (newspim.com) https://www.newspim.com/news/view/20261207000298
+- 토허제 확대에 올해 서울 생애최초 주택 매수 비중 '역대 최대' (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5091959
+- [FOMC 폴] 12월 '25bp 인상' 만장일치…내년 인상은 1분기까지만 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4448279
+- 한국경제연구원 "우리 경제 내년 3.9% 성장…반도체 빼면 1.6%" (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4448281

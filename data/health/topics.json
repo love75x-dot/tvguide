@@ -1,10 +1,53 @@
 {
- "updated": "2026-12-07T09:10:52.783345+09:00",
+ "updated": "2026-12-07T10:08:35.772025+09:00",
  "topics": [
+  {
+   "name": "혈당",
+   "kind": "질환·증상",
+   "count": 33,
+   "angles": [
+    "효능",
+    "에 좋은",
+    "먹는 법",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "혈당·혈압·콜레스테롤 관리 한 병에 담았다... 정관장, 새 브랜드 '레...",
+     "link": "https://www.insight.co.kr/news/585076",
+     "t": "2026-12-07T10:06:00+09:00",
+     "by": "insight.co.kr"
+    },
+    {
+     "title": "감자 먹을까 고구마 먹을까… 혈당 비교의 함정",
+     "link": "https://www.segye.com/newsView/20261123509340?OutUrl=naver",
+     "t": "2026-12-07T10:06:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "혈당·열량 폭발 김밥 부담스럽다면… 밥 대신 '이 재료' 넣어보세요",
+     "link": "https://www.wikitree.co.kr/articles/1180908",
+     "t": "2026-12-07T09:52:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "식사 30분 전 채소 착즙주스, 식후 혈당 상승 억제 효과 확인",
+     "link": "http://www.whosaeng.com/175954",
+     "t": "2026-12-07T09:48:00+09:00",
+     "by": "whosaeng.com"
+    },
+    {
+     "title": "\"콜레스테롤·혈당·혈압 잡는 홍삼\"...정관장, '레드써클 토탈케어' 출...",
+     "link": "https://www.mt.co.kr/living/2026/12/07/2026120709304732704",
+     "t": "2026-12-07T09:42:00+09:00",
+     "by": "mt.co.kr"
+    }
+   ]
+  },
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 30,
+   "count": 29,
    "angles": [
     "부작용",
     "에 좋은"
@@ -43,86 +86,43 @@
    ]
   },
   {
-   "name": "혈당",
-   "kind": "질환·증상",
-   "count": 29,
-   "angles": [
-    "에 좋은",
-    "효능",
-    "먹는 법",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "살찔까, 혈당 오를까 걱정된다면…마음 편히 먹기 좋은 과일은?",
-     "link": "https://kormedi.com/?p=2919763",
-     "t": "2026-12-07T09:12:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "통증 걱정 사라질까… ‘레이저’ 혈당 측정기 개발됐다",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401993.html",
-     "t": "2026-12-07T09:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "당뇨치료제로도 혈당 이 안 잡힌다면, '마른 당뇨'는 췌장건강부터 확인...",
-     "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46013",
-     "t": "2026-12-07T08:06:00+09:00",
-     "by": "hemophilia.co.kr"
-    },
-    {
-     "title": "\"근육 지키고 혈당·체지방만 뺐다\" 앨리스랩, 한국인 임상 입증 '살라시...",
-     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336196",
-     "t": "2026-12-07T06:08:00+09:00",
-     "by": "yakup.com"
-    },
-    {
-     "title": "\"살라시아, 12주 연구서 체지방·혈당 동시 개선가능 확인\"",
-     "link": "https://www.dailypharm.com/user/news/345410?REFERER=NP",
-     "t": "2026-12-07T06:02:00+09:00",
-     "by": "dailypharm.com"
-    }
-   ]
-  },
-  {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 14,
+   "count": 17,
    "angles": [
-    "먹는 법",
-    "부작용"
+    "부작용",
+    "먹는 법"
    ],
    "items": [
+    {
+     "title": "혈당·혈압·콜레스테롤 관리 한 병에 담았다... 정관장, 새 브랜드 '레...",
+     "link": "https://www.insight.co.kr/news/585076",
+     "t": "2026-12-07T10:06:00+09:00",
+     "by": "insight.co.kr"
+    },
+    {
+     "title": "정관장, 건기식 브랜드 '레드써클' 론칭…콜레스테롤·혈압 시장 공략",
+     "link": "https://www.newsis.com/view/NISX20261207_0003898049",
+     "t": "2026-12-07T10:06:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "\"콜레스테롤·혈당·혈압 잡는 홍삼\"...정관장, '레드써클 토탈케어' 출...",
+     "link": "https://www.mt.co.kr/living/2026/12/07/2026120709304732704",
+     "t": "2026-12-07T09:42:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "겨울철 혈압 변동 커져…고혈압·저혈압 모두 심혈관 질환 주의",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01666246645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-07T09:32:00+09:00",
+     "by": "edaily.co.kr"
+    },
     {
      "title": "시험기간 에너지 음료 딱 한캔, 혈압 치솟는다…4시간 지나도 '문제' [매...",
      "link": "https://www.imaeil.com/page/view/2026120409581511710",
      "t": "2026-12-07T08:09:00+09:00",
      "by": "imaeil.com"
-    },
-    {
-     "title": "\"미성년자, 카페인 음료 한번 마셔도 혈압 상승할 수 있어\"",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261206162221ur7",
-     "t": "2026-12-07T06:01:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "“남편보다 오래 살지만”… 중년 여성의 혈압-혈당 관리, 너무 중요한...",
-     "link": "https://kormedi.com/?p=2919382",
-     "t": "2026-12-06T14:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "병원에선 고혈압, 집에선 정상?…혈압 측정 장소에 따라 달라지는 이유",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612011030556062de3f0aa1be_7",
-     "t": "2026-12-06T11:00:00+09:00",
-     "by": "thepowernews.co.kr"
-    },
-    {
-     "title": "진료실 혈압과 집 혈압이 다르다면…백의·가면고혈압 점검",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01226726645675896&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-06T09:05:00+09:00",
-     "by": "edaily.co.kr"
     }
    ]
   },
@@ -134,6 +134,18 @@
     "부작용"
    ],
    "items": [
+    {
+     "title": "분유부터 단백질 음료까지 최대 66% 할인... 남양유업, 네이버서 연말 할...",
+     "link": "https://www.insight.co.kr/news/585078",
+     "t": "2026-12-07T10:06:00+09:00",
+     "by": "insight.co.kr"
+    },
+    {
+     "title": "남양유업, 네이버서 연말 할인 행사…분유·단백질·커피 최대 66% 할인",
+     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133691",
+     "t": "2026-12-07T09:54:00+09:00",
+     "by": "dailysmart.co.kr"
+    },
     {
      "title": "남양유업, 분유·단백질 음료·커피 최대 66% 할인",
      "link": "https://www.news1.kr/industry/distribution/6377821",
@@ -151,58 +163,47 @@
      "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336199",
      "t": "2026-12-07T08:24:00+09:00",
      "by": "yakup.com"
-    },
-    {
-     "title": "\"노인 여성 3명 중 2명 단백질 부족\"…가정의학과 교수가 경고한 근감소...",
-     "link": "https://www.newsis.com/view/NISX20261206_0003897512",
-     "t": "2026-12-06T20:01:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "운동 끝나면 단백질 40g, 뛸 때는 전해질…유통업계, 이제 헬스장 밖까...",
-     "link": "https://www.segye.com/newsView/20261206501616?OutUrl=naver",
-     "t": "2026-12-06T07:32:00+09:00",
-     "by": "segye.com"
     }
    ]
   },
   {
-   "name": "폐암",
+   "name": "고혈압",
    "kind": "질환·증상",
-   "count": 9,
+   "count": 8,
    "angles": [
-    "부작용"
+    "부작용",
+    "에 좋은"
    ],
    "items": [
     {
-     "title": "“고령 결핵 환자 증가 추세… 빠르게 잡고 확실히 치료해야, 폐암 막는...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401670.html",
-     "t": "2026-12-07T08:01:00+09:00",
-     "by": "health.chosun.com"
+     "title": "겨울철 혈압 변동 커져…고혈압·저혈압 모두 심혈관 질환 주의",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01666246645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-07T09:32:00+09:00",
+     "by": "edaily.co.kr"
     },
     {
-     "title": "[ESMO Asia 2026] JNJ \"폐암ㆍ두경부암ㆍ방광암ㆍ소화기암 리더십 확장\"",
-     "link": "http://www.newsmp.com/news/articleView.html?idxno=259750",
-     "t": "2026-12-05T17:28:00+09:00",
-     "by": "newsmp.com"
+     "title": "구례군, 고혈압·당뇨병 예방 관리사업 우수 전남광주시장 표창",
+     "link": "https://www.joongdo.co.kr/web/view.php?key=20261206010001217",
+     "t": "2026-12-06T16:52:00+09:00",
+     "by": "joongdo.co.kr"
     },
     {
-     "title": "타그리소 병용, 폐암 5년 생존율 41%…단독요법 대비 14.1%p↑",
-     "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70808",
-     "t": "2026-12-05T08:38:00+09:00",
-     "by": "medicopharma.co.kr"
+     "title": "병원에선 고혈압, 집에선 정상?…혈압 측정 장소에 따라 달라지는 이유",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202612011030556062de3f0aa1be_7",
+     "t": "2026-12-06T11:00:00+09:00",
+     "by": "thepowernews.co.kr"
     },
     {
-     "title": "[메디컬 인사이트 164회] '폐암'의 다양한 원인과 최신 치료법",
-     "link": "https://www.ytn.co.kr/_ln/0103_202612042040021014",
-     "t": "2026-12-04T20:40:00+09:00",
-     "by": "ytn.co.kr"
+     "title": "\"툭하면 붓고 피나는 잇몸\"…고혈압과 관련 있다?",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895546",
+     "t": "2026-12-05T18:01:00+09:00",
+     "by": "newsis.com"
     },
     {
-     "title": "흡연자 폐암 위험 54.5배인데…담배소송 ‘개별 인과관계’ 입증 논란",
-     "link": "https://www.kukinews.com/article/view/kuk202612040070",
-     "t": "2026-12-04T14:16:00+09:00",
-     "by": "kukinews.com"
+     "title": "양치할 때 피 나는 잇몸, 그냥 넘기면 안되는 뜻밖의 이유…‘고혈압’...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/03/20261203500229?wlog_tag3=naver",
+     "t": "2026-12-04T22:30:00+09:00",
+     "by": "seoul.co.kr"
     }
    ]
   },
@@ -248,42 +249,84 @@
    ]
   },
   {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 7,
+   "name": "커피",
+   "kind": "식품·제철",
+   "count": 8,
    "angles": [
+    "먹는 법",
+    "효능",
     "에 좋은"
    ],
    "items": [
     {
-     "title": "구례군, 고혈압·당뇨병 예방 관리사업 우수 전남광주시장 표창",
-     "link": "https://www.joongdo.co.kr/web/view.php?key=20261206010001217",
-     "t": "2026-12-06T16:52:00+09:00",
-     "by": "joongdo.co.kr"
+     "title": "남양유업, 네이버서 연말 할인 행사…분유·단백질·커피 최대 66% 할인",
+     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133691",
+     "t": "2026-12-07T09:54:00+09:00",
+     "by": "dailysmart.co.kr"
     },
     {
-     "title": "병원에선 고혈압, 집에선 정상?…혈압 측정 장소에 따라 달라지는 이유",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612011030556062de3f0aa1be_7",
-     "t": "2026-12-06T11:00:00+09:00",
-     "by": "thepowernews.co.kr"
+     "title": "남양유업, 분유·단백질 음료·커피 최대 66% 할인",
+     "link": "https://www.news1.kr/industry/distribution/6377821",
+     "t": "2026-12-07T08:38:00+09:00",
+     "by": "news1.kr"
     },
     {
-     "title": "\"툭하면 붓고 피나는 잇몸\"…고혈압과 관련 있다?",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895546",
-     "t": "2026-12-05T18:01:00+09:00",
-     "by": "newsis.com"
+     "title": "남양유업, 분유·단백질·커피 연말 행사…최대 66% 할인",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511500",
+     "t": "2026-12-07T08:32:00+09:00",
+     "by": "pinpointnews.co.kr"
     },
     {
-     "title": "양치할 때 피 나는 잇몸, 그냥 넘기면 안되는 뜻밖의 이유…‘고혈압’...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/03/20261203500229?wlog_tag3=naver",
-     "t": "2026-12-04T22:30:00+09:00",
-     "by": "seoul.co.kr"
+     "title": "韓 성인 10명 중 9명 커피 마신다…원두커피 섭취 8년 새 60%↑",
+     "link": "https://www.segye.com/newsView/20261205504049?OutUrl=naver",
+     "t": "2026-12-05T12:09:00+09:00",
+     "by": "segye.com"
     },
     {
-     "title": "고혈압 기준 미만에서도 혈압 높으면 죽상경화 더 진행",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629543",
-     "t": "2026-12-04T18:04:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "“커피 당장 끊었다” 건강 검진 결과에 깜짝 놀란 인교진…혈당 관리 위...",
+     "link": "https://www.sedaily.com/article/20123084?ref=naver",
+     "t": "2026-12-04T22:52:00+09:00",
+     "by": "sedaily.com"
+    }
+   ]
+  },
+  {
+   "name": "폐암",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "“고령 결핵 환자 증가 추세… 빠르게 잡고 확실히 치료해야, 폐암 막는...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401670.html",
+     "t": "2026-12-07T08:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "[ESMO Asia 2026] JNJ \"폐암ㆍ두경부암ㆍ방광암ㆍ소화기암 리더십 확장\"",
+     "link": "http://www.newsmp.com/news/articleView.html?idxno=259750",
+     "t": "2026-12-05T17:28:00+09:00",
+     "by": "newsmp.com"
+    },
+    {
+     "title": "타그리소 병용, 폐암 5년 생존율 41%…단독요법 대비 14.1%p↑",
+     "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70808",
+     "t": "2026-12-05T08:38:00+09:00",
+     "by": "medicopharma.co.kr"
+    },
+    {
+     "title": "[메디컬 인사이트 164회] '폐암'의 다양한 원인과 최신 치료법",
+     "link": "https://www.ytn.co.kr/_ln/0103_202612042040021014",
+     "t": "2026-12-04T20:40:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "흡연자 폐암 위험 54.5배인데…담배소송 ‘개별 인과관계’ 입증 논란",
+     "link": "https://www.kukinews.com/article/view/kuk202612040070",
+     "t": "2026-12-04T14:16:00+09:00",
+     "by": "kukinews.com"
     }
    ]
   },
@@ -329,46 +372,6 @@
    ]
   },
   {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 7,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "[청년발언대] 잠자는 시간 줄여 살아가는 청년들…수면 부족은 더 이상...",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230750",
-     "t": "2026-12-05T12:02:00+09:00",
-     "by": "youthdaily.co.kr"
-    },
-    {
-     "title": "낮잠 안 자야 밤에 잘 잔다?…부모가 알아야 할 아기 수면 상식",
-     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81167",
-     "t": "2026-12-05T10:00:00+09:00",
-     "by": "mkhealth.co.kr"
-    },
-    {
-     "title": "\"잠을 오래 자도 문제\"… 심장병 환자, 수면 9시간 넘으면 사망 위험 51...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70948",
-     "t": "2026-12-04T14:10:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "에이슬립, 현대백화점서 맞춤형 수면 관리 솔루션 선보여…AI 기반 슬립...",
-     "link": "https://www.kbsm.net/news/view.php?idx=544577",
-     "t": "2026-12-04T11:24:00+09:00",
-     "by": "kbsm.net"
-    },
-    {
-     "title": "에이슬립, AI 수면 데이터 활용한 맞춤형 웰니스 제안…현대백화점서 체...",
-     "link": "https://hbnpress.com/news/view/1065577486072469",
-     "t": "2026-12-04T10:50:00+09:00",
-     "by": "hbnpress.com"
-    }
-   ]
-  },
-  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 7,
@@ -405,48 +408,6 @@
      "link": "https://www.k-health.com/news/articleView.html?idxno=102655",
      "t": "2026-12-04T21:00:00+09:00",
      "by": "k-health.com"
-    }
-   ]
-  },
-  {
-   "name": "커피",
-   "kind": "식품·제철",
-   "count": 7,
-   "angles": [
-    "먹는 법",
-    "효능",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "남양유업, 분유·단백질 음료·커피 최대 66% 할인",
-     "link": "https://www.news1.kr/industry/distribution/6377821",
-     "t": "2026-12-07T08:38:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "남양유업, 분유·단백질·커피 연말 행사…최대 66% 할인",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511500",
-     "t": "2026-12-07T08:32:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "韓 성인 10명 중 9명 커피 마신다…원두커피 섭취 8년 새 60%↑",
-     "link": "https://www.segye.com/newsView/20261205504049?OutUrl=naver",
-     "t": "2026-12-05T12:09:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "“커피 당장 끊었다” 건강 검진 결과에 깜짝 놀란 인교진…혈당 관리 위...",
-     "link": "https://www.sedaily.com/article/20123084?ref=naver",
-     "t": "2026-12-04T22:52:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "커피 vs 말차, 건강에 더 좋은 건?⋯“항산화 효과는 ‘이 음료’가 앞...",
-     "link": "https://kormedi.com/?p=2918183",
-     "t": "2026-12-04T16:06:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -492,6 +453,46 @@
    ]
   },
   {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 6,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "[청년발언대] 잠자는 시간 줄여 살아가는 청년들…수면 부족은 더 이상...",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230750",
+     "t": "2026-12-05T12:02:00+09:00",
+     "by": "youthdaily.co.kr"
+    },
+    {
+     "title": "낮잠 안 자야 밤에 잘 잔다?…부모가 알아야 할 아기 수면 상식",
+     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81167",
+     "t": "2026-12-05T10:00:00+09:00",
+     "by": "mkhealth.co.kr"
+    },
+    {
+     "title": "\"잠을 오래 자도 문제\"… 심장병 환자, 수면 9시간 넘으면 사망 위험 51...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70948",
+     "t": "2026-12-04T14:10:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "에이슬립, 현대백화점서 맞춤형 수면 관리 솔루션 선보여…AI 기반 슬립...",
+     "link": "https://www.kbsm.net/news/view.php?idx=544577",
+     "t": "2026-12-04T11:24:00+09:00",
+     "by": "kbsm.net"
+    },
+    {
+     "title": "에이슬립, AI 수면 데이터 활용한 맞춤형 웰니스 제안…현대백화점서 체...",
+     "link": "https://hbnpress.com/news/view/1065577486072469",
+     "t": "2026-12-04T10:50:00+09:00",
+     "by": "hbnpress.com"
+    }
+   ]
+  },
+  {
    "name": "유방암",
    "kind": "질환·증상",
    "count": 6,
@@ -499,6 +500,12 @@
     "효능"
    ],
    "items": [
+    {
+     "title": "셀트리온, 유방암 치료제 허쥬마 피하주사 임상 결과 첫 공개",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889743",
+     "t": "2026-12-07T09:46:00+09:00",
+     "by": "getnews.co.kr"
+    },
     {
      "title": "유방암 치료제 '허쥬마', 정맥주사서 피하주사로…셀트리온, 임상 1상 첫...",
      "link": "https://www.kizmom.com/news/articleView.html?idxno=114452",
@@ -521,12 +528,6 @@
      "title": "[ESMO 2026] 엔허투, HER2 양성 전이성 유방암에서 피로티닙과 시너지 시...",
      "link": "http://www.newsmp.com/news/articleView.html?idxno=259746",
      "t": "2026-12-05T16:32:00+09:00",
-     "by": "newsmp.com"
-    },
-    {
-     "title": "[ESMO Asia 2026] 엔허투 조기 유방암 보조요법, 아시아에서도 효과적",
-     "link": "http://www.newsmp.com/news/articleView.html?idxno=259714",
-     "t": "2026-12-04T12:50:00+09:00",
      "by": "newsmp.com"
     }
    ]
@@ -638,6 +639,40 @@
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2027176",
      "t": "2026-12-04T10:30:00+09:00",
      "by": "m-i.kr"
+    }
+   ]
+  },
+  {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "혈당·혈압·콜레스테롤 관리 한 병에 담았다... 정관장, 새 브랜드 '레...",
+     "link": "https://www.insight.co.kr/news/585076",
+     "t": "2026-12-07T10:06:00+09:00",
+     "by": "insight.co.kr"
+    },
+    {
+     "title": "정관장, 건기식 브랜드 '레드써클' 론칭…콜레스테롤·혈압 시장 공략",
+     "link": "https://www.newsis.com/view/NISX20261207_0003898049",
+     "t": "2026-12-07T10:06:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "\"콜레스테롤·혈당·혈압 잡는 홍삼\"...정관장, '레드써클 토탈케어' 출...",
+     "link": "https://www.mt.co.kr/living/2026/12/07/2026120709304732704",
+     "t": "2026-12-07T09:42:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "[Health&] 기억력 저하 느껴진다면, 치매 위험 살피고 좋은 콜레스테롤 ...",
+     "link": "https://www.joongang.co.kr/article/25485140",
+     "t": "2026-12-07T05:30:00+09:00",
+     "by": "joongang.co.kr"
     }
    ]
   },
@@ -796,28 +831,6 @@
    ]
   },
   {
-   "name": "대상포진",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "대상포진 백신 '싱그릭스', 심근경색·뇌졸중 예방 도전장",
-     "link": "https://www.dailypharm.com/user/news/345400?REFERER=NP",
-     "t": "2026-12-05T06:02:00+09:00",
-     "by": "dailypharm.com"
-    },
-    {
-     "title": "대구 군위군보건소, 대상포진 예방 접종 지원 연령 50세로 확대",
-     "link": "https://www.viva100.com/article/20261204500089",
-     "t": "2026-12-04T09:26:00+09:00",
-     "by": "viva100.com"
-    }
-   ]
-  },
-  {
    "name": "비타민C",
    "kind": "영양제",
    "count": 2,
@@ -953,18 +966,22 @@
    ]
   },
   {
-   "name": "가지",
-   "kind": "기타",
-   "count": 1,
-   "angles": [
-    "효능"
-   ],
+   "name": "홍삼",
+   "kind": "영양제",
+   "count": 2,
+   "angles": [],
    "items": [
     {
-     "title": "태권도의 3가지 효능 / 어른도 아이도 태권도에 빠졌다",
-     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37158",
-     "t": "2026-12-04T11:02:00+09:00",
-     "by": "topclass.chosun.com"
+     "title": "\"콜레스테롤·혈당·혈압 잡는 홍삼\"...정관장, '레드써클 토탈케어' 출...",
+     "link": "https://www.mt.co.kr/living/2026/12/07/2026120709304732704",
+     "t": "2026-12-07T09:42:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "정관장, 홍삼·홍국·코엔자임Q10 결합한 건강기능식품 선보여",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612070744569675204ead0791_12",
+     "t": "2026-12-07T07:46:00+09:00",
+     "by": "lawissue.co.kr"
     }
    ]
   }

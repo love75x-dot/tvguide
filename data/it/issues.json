@@ -1,46 +1,52 @@
 {
- "updated": "2026-12-08T06:10:45.505784+09:00",
+ "updated": "2026-12-08T07:10:52.003278+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 55,
+   "count": 53,
    "items": [
     {
-     "title": "[2026 은행권 10대 뉴스] 4대 지주 순익 20조 눈앞....전방위 'AI 해킹 ' 쇼...",
-     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769888",
-     "t": "2026-12-08T06:10:00+09:00",
-     "by": "consumernews.co.kr"
+     "title": "AI 해킹 에 뚫린 한국 \"은행·공장·쇼핑몰 가리지 않았다\"",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=759913",
+     "t": "2026-12-08T07:10:00+09:00",
+     "by": "econovill.com"
     },
     {
-     "title": "CJ그룹 사전 탐지·무신사는 3단계·W컨셉 24시간…유통업계 ' 해킹 보안...",
-     "link": "https://www.newspim.com/news/view/20261207001086",
-     "t": "2026-12-08T06:02:00+09:00",
-     "by": "newspim.com"
+     "title": "[Invest]해킹 두려워 외부 이메일 접속 막았다…증권가의 '웃픈' 보안 전...",
+     "link": "https://www.investchosun.com/site/data/html_dir/2026/12/07/2026120780162.html",
+     "t": "2026-12-08T07:02:00+09:00",
+     "by": "investchosun.com"
     },
     {
-     "title": "창펑 자오 “바이낸스 다음은 다른 거래소…해킹 위협 1년 더 간다” [크...",
-     "link": "https://biz.heraldcorp.com/article/10961360?ref=naver",
-     "t": "2026-12-08T06:01:00+09:00",
-     "by": "biz.heraldcorp.com"
+     "title": "보안 강화에도 해킹 여전…공급망·AI 대응이 관건",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002754",
+     "t": "2026-12-08T07:00:00+09:00",
+     "by": "it.chosun.com"
     },
     {
-     "title": "저절로 시동 꺼지고 급가속… ‘해킹에 뚫리는 車’ 안전 지킨다",
-     "link": "https://www.segye.com/newsView/20261207515118?OutUrl=naver",
-     "t": "2026-12-08T06:01:00+09:00",
-     "by": "segye.com"
+     "title": "해킹 한 번에 LG엔솔 글로벌 공장 '올스톱'…제조업 '초긴장'",
+     "link": "https://biz.sbs.co.kr/article_hub/20000351330?division=NAVER",
+     "t": "2026-12-08T07:00:00+09:00",
+     "by": "biz.sbs.co.kr"
     },
     {
-     "title": "공장 멈추고 상장 접고…AI 해킹 공세에 뚫린 아시아 기업들",
-     "link": "https://www.dt.co.kr/article/12099405?ref=naver",
-     "t": "2026-12-08T06:00:00+09:00",
-     "by": "dt.co.kr"
+     "title": "해킹에 15개 공장 ‘STOP’…LG엔솔, 보안 사고에 수주 행진 막히나 [biz...",
+     "link": "https://www.sedaily.com/article/20123801?ref=naver",
+     "t": "2026-12-08T06:41:00+09:00",
+     "by": "sedaily.com"
     }
    ]
   },
   {
    "name": "사이버 공격",
-   "count": 20,
+   "count": 18,
    "items": [
+    {
+     "title": "日 인사 소프트웨어 기업 WHI홀딩스, 사이버 공격 여파로 ‘日 최대 IPO’...",
+     "link": "https://www.g-enews.com/view.php?ud=2026120722431714020c8c1c064d_1",
+     "t": "2026-12-08T06:56:00+09:00",
+     "by": "g-enews.com"
+    },
     {
      "title": "LG엔솔, 사이버 공격 딛고 공장 10곳 재가동",
      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96854",
@@ -64,18 +70,12 @@
      "link": "https://news-s.kr/view.html?id=L261208004141fcf6",
      "t": "2026-12-08T00:46:00+09:00",
      "by": "news-s.kr"
-    },
-    {
-     "title": "LG엔솔, 사이버 공격에 멈췄던 글로벌 공장 재가동 … 15곳 중 10곳 정상...",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93379",
-     "t": "2026-12-07T23:22:00+09:00",
-     "by": "worktoday.co.kr"
     }
    ]
   },
   {
    "name": "유출",
-   "count": 37,
+   "count": 29,
    "items": [
     {
      "title": "기업 정보 유출 , 더 큰 피해 막으려면…“초기부터 법적 대응 병행해야”",
@@ -110,74 +110,38 @@
    ]
   },
   {
-   "name": "LG엔솔",
-   "count": 29,
+   "name": "보안",
+   "count": 28,
    "items": [
     {
-     "title": "[속보] LG엔솔, 32시간 만에 15곳 중 10곳 재가동…\"기술 탈취·제어권 상...",
-     "link": "https://www.the-today.com/news/articleView.html?idxno=94748",
-     "t": "2026-12-08T06:02:00+09:00",
-     "by": "the-today.com"
+     "title": "[Invest]해킹 두려워 외부 이메일 접속 막았다…증권가의 '웃픈' 보안 전...",
+     "link": "https://www.investchosun.com/site/data/html_dir/2026/12/07/2026120780162.html",
+     "t": "2026-12-08T07:02:00+09:00",
+     "by": "investchosun.com"
     },
     {
-     "title": "LG엔솔, 사이버 공격 딛고 공장 10곳 재가동",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96854",
-     "t": "2026-12-08T05:30:00+09:00",
-     "by": "thefairnews.co.kr"
+     "title": "보안 강화에도 해킹 여전…공급망·AI 대응이 관건",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002754",
+     "t": "2026-12-08T07:00:00+09:00",
+     "by": "it.chosun.com"
     },
     {
-     "title": "LG엔솔 멈춘 사이버공격…전력·교통 국가기반시설도 '경고등'",
-     "link": "https://www.news1.kr/it-science/security-hacking/6378908",
-     "t": "2026-12-08T05:30:00+09:00",
+     "title": "양자컴퓨터가 바꾸는 보안 시장… 라온시큐어·우리로 새 성장 기회",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511876",
+     "t": "2026-12-08T06:48:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
+    {
+     "title": "LG엔솔 사태로 들여다본 보안 투자…기업별 '온도차' 뚜렷",
+     "link": "https://www.news1.kr/industry/general-industry/6378700",
+     "t": "2026-12-08T06:45:00+09:00",
      "by": "news1.kr"
     },
     {
-     "title": "사이버 공격에 멈춘 LG엔솔…비상 걸린 산업계 \"보안 수준 강화\"",
-     "link": "https://www.jasm.co.kr/news/view/327627/?sc=Naver",
-     "t": "2026-12-08T05:20:00+09:00",
-     "by": "jasm.co.kr"
-    },
-    {
-     "title": "해킹당한 LG엔솔…세계 공장 ‘셧다운’",
-     "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/08/20261208001008?wlog_tag3=naver",
-     "t": "2026-12-08T05:02:00+09:00",
-     "by": "seoul.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "보안",
-   "count": 25,
-   "items": [
-    {
-     "title": "CJ그룹 사전 탐지·무신사는 3단계·W컨셉 24시간…유통업계 ' 해킹 보안...",
-     "link": "https://www.newspim.com/news/view/20261207001086",
-     "t": "2026-12-08T06:02:00+09:00",
-     "by": "newspim.com"
-    },
-    {
-     "title": "사이버 공격에 멈춘 LG엔솔…비상 걸린 산업계 \"보안 수준 강화\"",
-     "link": "https://www.jasm.co.kr/news/view/327627/?sc=Naver",
-     "t": "2026-12-08T05:20:00+09:00",
-     "by": "jasm.co.kr"
-    },
-    {
-     "title": "일론머스크, \"비트코인 보안 우려할 필요 없어\"",
-     "link": "https://www.khgames.co.kr/news/articleView.html?idxno=311149",
-     "t": "2026-12-08T05:08:00+09:00",
-     "by": "khgames.co.kr"
-    },
-    {
-     "title": "NHN클라우드는 GPU 드라이버 뚫려 해킹 … AI 소프트웨어 보안 ‘비상’",
-     "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/08/20261208002002?wlog_tag3=naver",
-     "t": "2026-12-08T05:02:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "LG엔솔 공장도 해킹에 멈췄다…제조업 경쟁력의 새 변수 '사이버 보안'",
-     "link": "https://magazine.hankyung.com/business/article/202612085255b",
-     "t": "2026-12-08T05:01:00+09:00",
-     "by": "magazine.hankyung.com"
+     "title": "해킹에 15개 공장 ‘STOP’…LG엔솔, 보안 사고에 수주 행진 막히나 [biz...",
+     "link": "https://www.sedaily.com/article/20123801?ref=naver",
+     "t": "2026-12-08T06:41:00+09:00",
+     "by": "sedaily.com"
     }
    ]
   },
@@ -185,6 +149,18 @@
    "name": "반도체",
    "count": 19,
    "items": [
+    {
+     "title": "[단독]삼성전자, 美 웨어러블 반도체 스타트업 '익사나' 추가 투자",
+     "link": "https://thetracker.co.kr/View.aspx?No=4347653",
+     "t": "2026-12-08T07:01:00+09:00",
+     "by": "thetracker.co.kr"
+    },
+    {
+     "title": "[심층분석] 반도체 시장서 존재감 더 커지는 삼성전자, 내년 변수는?",
+     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294272",
+     "t": "2026-12-08T06:30:00+09:00",
+     "by": "goodkyung.com"
+    },
     {
      "title": "\"대만, 첨단 반도체 수출통제 검토…美와 보조\"",
      "link": "https://www.newsis.com/view/NISX20261208_0003899447",
@@ -202,18 +178,42 @@
      "link": "https://www.segye.com/newsView/20261207513397?OutUrl=naver",
      "t": "2026-12-08T06:04:00+09:00",
      "by": "segye.com"
+    }
+   ]
+  },
+  {
+   "name": "암호",
+   "count": 18,
+   "items": [
+    {
+     "title": "[AI 프리즘] \"비공개 AI가 인터넷 암호 취약점 발견\" 오픈AI·앤트로픽 이...",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102784",
+     "t": "2026-12-08T06:48:00+09:00",
+     "by": "newsian.co.kr"
     },
     {
-     "title": "“AI· 반도체 는 위험”... 국민성장펀드 4조 받은 PE 업계 , 메자닌 발굴 ...",
-     "link": "https://biz.chosun.com/stock/market_trend/2026/12/08/XAHWK2XMZ5HCZPMRLHIO2BBBO4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-08T06:02:00+09:00",
-     "by": "biz.chosun.com"
+     "title": "[외신 헤드라인] 美 \"AI 암호 연구 일시 중지\"",
+     "link": "https://biz.sbs.co.kr/article_hub/20000351327?division=NAVER",
+     "t": "2026-12-08T06:25:00+09:00",
+     "by": "biz.sbs.co.kr"
     },
     {
-     "title": "삼성 반도체 ‘웨이퍼 이송장치’ 설계도 유출... 쟁점은 ‘산업기술’...",
-     "link": "https://biz.chosun.com/topics/law_firm/2026/12/08/SEOQMRSIURCWPGC6M4M6XN67TI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-08T06:01:00+09:00",
-     "by": "biz.chosun.com"
+     "title": "양자내성암호 전환 4년 앞당겨…지금 사는 장비, 암호 바꿀 수 있나",
+     "link": "https://view.asiae.co.kr/article/2026120718462316598",
+     "t": "2026-12-08T06:00:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "비트코인 뉴욕거래 4.7만 달러 반등…AI 암호 해독 공포 진정에도 불안...",
+     "link": "https://www.news1.kr/world/international-economy/6379041",
+     "t": "2026-12-08T05:41:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "암호 죄다 깨는 ‘공포의 해커’…다음엔 당신 계좌 노린다",
+     "link": "https://www.joongang.co.kr/article/25485480",
+     "t": "2026-12-08T05:00:00+09:00",
+     "by": "joongang.co.kr"
     }
    ]
   }

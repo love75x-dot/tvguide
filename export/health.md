@@ -1,23 +1,29 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-08 06:10 (한국 시간)
+갱신: 2026-12-08 07:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 50건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
-- **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 에 좋은
+- **혈당** (질환·증상, 기사 49건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **혈압** (질환·증상, 기사 27건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **독감** (질환·증상, 기사 26건) · 많이 다룬 방향: 부작용, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은
 - **당뇨** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용
 - **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 부작용
 - **고혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 에 좋은
-- **코로나** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 효능
 - **다이어트** (운동·생활, 기사 6건)
 - **수면** (운동·생활, 기사 6건)
 - **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
+- **커피** (식품·제철, 기사 6건) · 많이 다룬 방향: 먹는 법
+- **코로나** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 효능
 - **오메가3** (영양제, 기사 5건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
 - **유방암** (질환·증상, 기사 5건)
-- **커피** (식품·제철, 기사 5건) · 많이 다룬 방향: 먹는 법
 - **홍삼** (영양제, 기사 5건)
 
 ## 최근 24시간 건강 소식
+- 경기도, 헬스장·당구장 등 소규모 체육시설 안전사고 예방 교육 (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=448315
+- "폐지 수집 어르신 위한 전동리어카 도입"…서울시 "더 위험" (newsis.com) https://www.newsis.com/view/NISX20261103_0003853067
+- 위고비로 뺀 살, 어디서 빠졌나…내장지방 감소 효과 주목 (medicopharma.co.kr) https://www.medicopharma.co.kr/news/articleView.html?idxno=70833
+- 운동 후 심박수 빨리 돌아와야 건강 (san.chosun.com) http://san.chosun.com/news/articleView.html?idxno=26354
+- COPD, 일찍 찾아도 치료는 못 한다…검진·치료의 엇박자 (docdocdoc.co.kr) https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045282
+- [김길원의 헬스노트] 커피도 과유불급…하루 3잔 넘으면 심장 건강 '적신... (yna.co.kr) https://www.yna.co.kr/view/AKR20261207123700530?input=1195m
 - 인천세종병원 “겨울철 급격한 기온 변화, 고혈압·저혈압 모두 주의해... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261208028330042
 - 예방 ‧치료제 공평한 접근성 장벽..AIDS 종식 위협 (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=16&nid=336277
 - 고령의 암 환자 “일상 생활 지원이 더 시급해” (bravo.etoday.co.kr) https://bravo.etoday.co.kr/view/atc_view/20685
@@ -42,9 +48,3 @@
 - 노보 노디스크, ASH 2026서 희귀혈액 질환 신약 데이터 공개 (kmedinfo.co.kr) http://www.kmedinfo.co.kr/news/articleView.html?idxno=99407
 - [12월 7일 병원계 이모저모⑤]강동성심, 고려대안암, 성빈센트병원 등 ... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510978850
 - 살 빼려고 먹는 L-카르니틴…오히려 염증 악화시킬 수도 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60448
-- 힘찬병원, 유튜브 건강 토크 '힘찬 건강수다' 론칭 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=288309
-- “삼겹살 먹을 때 무조건 같이 먹는데”…잘못하면 식중독 위험 키운다... (sedaily.com) https://www.sedaily.com/article/20123878?ref=naver
-- 고려대 안산병원, 리라글루티드 오십견 치료 가능성 제시 (medigatenews.com) https://www.medigatenews.com/news/2804851352
-- [여행업계 이모저모] '클린 명동' 뛴 서울관광재단, 건강친화인증 연장... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=154357
-- 가톨릭대 성빈센트병원, 제8회 암병원 심포지엄 개최 (medigatenews.com) https://www.medigatenews.com/news/1842484915
-- 룰라 대통령도 못 피해 간 '기저세포암'… 고령층 특히 주의해야 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71106

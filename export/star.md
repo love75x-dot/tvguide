@@ -1,8 +1,8 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-08 06:10 (한국 시간)
+갱신: 2026-12-08 07:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '시그널2' 조진웅 살고 김혜수x이제훈 절벽에서 '추락'…첫방부터 충... (기사 8건) https://news.nate.com/view/20261207n34935
-- 조윤희, 여배우 드레스룸 맞아? 이동건과 이혼 6년 차에 공개한 집 '충... (기사 10건) https://news.nate.com/view/20261207n33937
+- 조윤희, 여배우 드레스룸 맞아? 이동건과 이혼 6년 차에 공개한 집 '충... (기사 11건) https://news.nate.com/view/20261207n33937
 - 암 환자 아내에 '커피 관장' 요구 "대장 씻어내자고"…남편의 충격 ... (기사 3건) https://news.nate.com/view/20261207n34385
 - 백지연, '리트 만점' 이진우 의심한 이유…"본인이 했던 말을 본인이 ... (기사 2건) https://news.nate.com/view/20261207n30147
 - [속보] 전도연 또 해냈다…한국 최초 美 골든글로브 여우주연상 노미네... (기사 1건) https://news.nate.com/view/20261207n34754
@@ -17,13 +17,18 @@
 - 안재현, 60㎏→77㎏ 증량하더니…듬직해진 분위기 [IS하이컷] (기사 1건) https://news.nate.com/view/20261207n21368
 - 김지민 시험관 끝 어렵게 임신했는데…전자 담배 못 끊은 김준호, 예비 아... (기사 1건) https://news.nate.com/view/20261207n22749
 - "주식에 전재산 넣어, 답 없다"…2세대 톱아이돌 출신, 경기 불황 속 나락 ... (기사 1건) https://news.nate.com/view/20261207n26021
-- '재일교포♥' 박중훈, 삼남매 자식농사 대박…"첫째 화가, 둘째 디자이너, ... (기사 1건) https://news.nate.com/view/20261207n33691
-- 현빈♥손예진, 日서 또 포착…100엔숍 앞에서 마스크도 없이 '소탈' [SC이... (기사 1건) https://news.nate.com/view/20261207n06407
+- '재일교포♥' 박중훈, 삼남매 자식농사 대박…"첫째 화가, 둘째 디자이너, ... (기사 2건) https://news.nate.com/view/20261207n33691
 - '송지은♥' 박위, 구독자 93만명도 깨졌다…CCTV 논란 이후 108일만 (기사 1건) https://news.nate.com/view/20261207n08147
-- 이하늘, ♥여친 얼굴까지 공개…"바람 피우고 있는 듯" 질투 폭발 (기사 1건) https://news.nate.com/view/20261207n32792
+- 이하늘, ♥여친 얼굴까지 공개…"바람 피우고 있는 듯" 질투 폭발 (기사 2건) https://news.nate.com/view/20261207n32792
+- 그레이, 8살 동생 남주혁 닮은꼴에 발끈 "남주혁이 날 닮은 것" (짠한형) (기사 1건) https://news.nate.com/view/20261207n32692
 
 ## 최근 연예 기사
+- 스트레이 키즈, 홍콩 카이탁 스타디움 첫 단독 공연...월드투어 일환 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VNzNiWE5SMUg0Q0ZyYjd3YVZ0UGp3V1QtRjh3RGk4bHlJaE5PcGhDT0lGSThTaE9sZWVsUjdnUHBVNnBYczd0dEtPVWdJQ1RhdmsxQ1d5Umt3UWFvN1hlY1VfVlh5QQ?oc=5
+- 13.8% 시청률 넘어설까...10년만 MBC 돌아온 '흥행퀸' 모신 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE85eDlUOUtDbGlxbm9WdHJ4WTlBOUttTHlsem5Ec0dYYWllWkpfTXBMWlotWnc2Yy1WWVBxQTBlTUh1V2dtQnVTTFZyNF9kWjhFaVB6VnN3?oc=5
+- 클라라, 직접 밝힌 '6년만에 이혼' 사유 "가고자 하는 방향 달라" [솔로라서2][★밤TV] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxPcm9XSFQzUktmbTZhYTB1TC1BSENzNWZvazBtanJId1p5OHhpWm9xYUpEWklCNUFkYU9KTlNXRzN5aWRFcjdzVC1kRmJIeWN6ZGlRZDlhZXdDZXlsY25feHpJZF9qWTFReHA2X1loNTJlVjN3Q25sUEZnUzBTRTF5bw?oc=5
 - 시즌3까지 가나…시청률 14.6%까지 터지더니 ‘넷플릭스 1위’ 찍은 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4MEYzcjlXQ085ekZMZ05mUVJHWFhRcTVFV3FMZ09YYW9kZXVvZFhoZjYweThtYXVFeF81ckp3dDFmTXBFU1Z1aDU3NXlBbTBIQ09rVWxB?oc=5
+- 박은빈, 드라마 '궁에는 개꽃이 산다' 출연 (내외뉴스통신) https://news.google.com/rss/articles/CBMicEFVX3lxTE1iZmRSbFplMzVwQ256dHpubnRxY1U5UWx2VlgydVA1UUVyUWFodVRMOVdIRk9aWl9CV08ya25tY2FHMGpTWjRXZXFfUXZoZjVUQnNWYnVTWG9FZGRMUk5GcTgwSzRGaXJSdlU4dnFFU1LSAXBBVV95cUxNYmZkUmxaZTM1cENuenR6bm50cWNVOVFsdlZYMnVQNVFFclFhaHVUTDlXSEZPWlpfQldPMmtubWNhRzBqU1o0V2VxX1F2aGY1VEJzVmJ1U1hvRWRkTFJORnE4MEs0RmlyUnZVOHZxRVNS?oc=5
+- 김예림, 드라마 ‘꽃은 미끼야’ 캐스팅 (내외뉴스통신) https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZSU9WeDlLaFlQZXk3d2N5LUh3eVhLd3VmdFdVUThwNkQ5MWkxbk83empGd1kzZzNhaGgyVzlOd1JUWWRWMEhJT0VNbTcwUGFEZ2JUQU9kVWhadVF6Q0c3MXI4LXludlloZ2ZUMdIBcEFVX3lxTE5aU0pPZXBaVkFwaUtOQVJ2UEhueHBLeUFyQ3JfTVdCckV2bF9YZG9xaXBqRjdBeUcydUhwMGdOUlRlbUpTb1RIeWo1QlJMdENkY05aTDFhVTNCUlVkTnJESlUtczFrMmRVbzBQM2ZpbkM?oc=5
 - '16세 데뷔' 간미연, 안티팬 공격에 "성인만 데뷔했으면" (한국사회복지저널) https://news.google.com/rss/articles/CBMia0FVX3lxTFBvZUZ4X2dkR1lfMGhjcDVGSUR2NFhWVldBd19Qd25rcEVkeTVRZ09RNEdUUmt3RHp3cFY3T1FmS19qemUxX2dJTTMzWHlrcjJ1TnFWZVdHbHo1SFNyb1VnOG9GdlF2SG5oS0Jj?oc=5
 - '라이어' 유연석, 성범죄자 연기 심경 "심리적으로 힘들어..쉽지 않았다" [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMiggFBVV95cUxPUkd4bjRLd2pBcXJIVTRkVkRYSl9Ldk9Od2xnMUVkcUFzZmVveFJpM3N3WDFtSVBOT2Nob3NKdTdCR21JV1JXTWJDaTZVQmstQ251bkNrZWhFV2J6Z2liZnRGZ2lyNlpvcm9UNEs1WEoxelZHTlVaaGNwNGx2c3p1MTFn?oc=5
 - 韓연예인 사진 들고 와 "이 가방 살래요" 우르르...日도쿄에 뜬 '더현대' (머니투데이) https://news.google.com/rss/articles/CBMiakFVX3lxTE5qX3ExdEt4Vll4Qzktblp4bWQtZklSTkdlSUVJOEJzSFNzbUl4VkJyOTZTQnNzN0NGRTktZGlhYnd4NXZBSzNNcl9rTjZVb05YZnFVVHNhcWZFbnhBWWo5a0xHRW9vcmZFbFHSAW9BVV95cUxOQUNpNkZfdWlVU21jX0otZURvWkNYNGotelpSWl9aZUR6ZFZHdTNIeUFWaTZ3b0hGaEFXVkkzX3JST3dLbDh3blQxd0FnLWpCa0ZFaDNJazllRnN1RzRBazRSUTNtUzlvbk9pZ1A1Tms?oc=5
@@ -34,22 +39,17 @@
 - 이주빈, ‘사짜변호사’ 주인공 차하경 역 낙점 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mT2ZJLTNwaG56b2dCdjZ0Y2R3V1B3M0xpQ2dOYlpXeS1NRGh5R3BRaWl3LXlKX0hJY1B2eDZWS0ZPSllwTXRLTlhWUExOTkpCdVllWkMyQjM0bDVxbEHSAWNBVV95cUxPbnVMX2xja3Z5X1p1RGRKV3hzd0xESHhfUDdQUkEwUUtpdFZVS1hRZUdMT0x4VUtudEpCTjZ3VmFkMXVmWXF6OVE3N3d6SlVnNmRXWlhyOW1TTFVkelVpWTFORU0?oc=5
 - 옛날 예능 자막에 많이 나올거같은 언어표현을 많이하는듯 귀여웤ㅋㅋㅋㅋㅋㅋ | SpinSpin 리퀘박스 (Howl.Link) https://news.google.com/rss/articles/CBMiO0FVX3lxTFBtX080cGppQXdraXdsS1VlTEMxS0hPbWhHaHV5cGJ1NDV2cWRVUUQwYnZKcy05dTZuYkVV?oc=5
 - 김남길과 이주빈이 '위험한 관계'에서 협업한다. (Vietnam.vn) https://news.google.com/rss/articles/CBMimAFBVV95cUxQOGZvVGp0UWNIazcxbHZmTnZxTGNuMjB2b3NLblhKNE16T0YtUTE0OVFNdTRwWW1ickp5VERwVTFsSU5YSld3MHlrcGRxQmM0UEZXa3FyZWxNTWxRNkc0d1IyY1lKdWU2c1FiLXAtQW1paTA3Nmhtd2QzekVsU2c5b0h5ZGZ3U3p2SVZ5N1RTc0tvUmdXTVMwbg?oc=5
-- 수지와 김선호는 신비로운 모습으로 시청자들을 사로잡았다. (Vietnam.vn) https://news.google.com/rss/articles/CBMijgFBVV95cUxQQVh2NkVTSGE5NlVvY0Q2bDVSMktuYUdzbFBnNmV3VDdWZFV3enRnR3VtemdyMHczUVp3bkRrcXUxMC1FR1FMM0JQbFhRczBUdVExLXprUFl3d18tNHpqRWVxRGpGUzlBNnd3UTVCWmVPVzNRcXAyM1hGSFNZUEZBWTluZk5HWkpZNHNxSTd3?oc=5
 - [단독]2년만 컴백 김재욱, 드라마 ‘크레이지 러브’ 주인공 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE54NkdPWUNob2FhUWlrUUVzeG82eVZvRHplMlg2S0MzcGJuTW9iNktqZzlSZU1iR3JjWTNJUU5NNm1VbDBJNWRKb3VEQUt1WlowaG5Jbw?oc=5
 - "예매 좌석이 전체의 13.4%뿐"...티파니 영 서울 단독 콘서트 전격 취소된 충격 이유 (살구뉴스) https://news.google.com/rss/articles/CBMicEFVX3lxTE5uZE5IdDViU2RVYVg1VXlwQm5iQ2VzTEt5ZDJFV1cwYi0xOVVueVdtSmM3QXRlT3ktWExuclpzZnR0TkhZQjJxLVBRU29fY2QwWVppb3NGVG83Z0VKQ1AydnYzMF9pQW1VQnhFUm1RbTbSAXBBVV95cUxObmROSHQ1YlNkVWFYNVV5cEJuYkNlc0xLeWQyRVdXMGItMTlVbnlXbUpjN0F0ZU95LVhMbnJac2Z0dE5IWUIycS1QUVNvX2NkMFlaaW9zRlRvN2dFSkNQMnZ2MzBfaUFtVUJ4RVJtUW02?oc=5
 - "하얀아 나랑 결혼해줘 사랑해"... 음문석, 시상식 무대서 공개 청혼한 충격 이유 (살구뉴스) https://news.google.com/rss/articles/CBMicEFVX3lxTE5wVkYzZWZrVkZ6V1ltTjBtM3gwbTdDMjJJczFGbWlqQnlJSTI2NnZWNmlKT0Zrbnppb0VuYUdSV282c1d2Um9VSmNtTk85YVkzQjNBOFA1QVFHUlpEVHhlWjdtMFl1MzNMd21WeFpaMkfSAXBBVV95cUxOcFZGM2Vma1ZGeldZbU4wbTN4MG03QzIySXMxRm1pakJ5SUkyNjZ2VjZpSk9Ga256aW9FbmFHUldvNnNXdlJvVUpjbU5POWFZM0IzQThQNUFRR1JaRFR4ZVo3bTBZdTMzTHdtVnhaWjJH?oc=5
+- 전도연, 블런트·흴러와 골든글로브 여우주연상 경쟁 : 연예 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBwNUNMQk9XM1BxMTNYbjdPTVZTZTVQMzg0QzJva19iUTVxcENCai1zU3lZWURCZGlrSGEyNW9RMGFPRTZ0OTkxSjhHVQ?oc=5
 - ‘비정상회담’ 프랑스 대표 로빈 "한국어, 예능으로 배웠다" (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hRDZXQVJPNllwZGVUVUZKRFpEelRKSnRycnE4M01KNnl0dlE0VXdWSWlib0ExMGhJdFNTbXVjTVlfbjhUUkgyNTdzZVhBMTNNMmQ1Zg?oc=5
+- [이슈] 정경호 최수영 결별에 대중도 아쉬움 토로 (JTBC) https://news.google.com/rss/articles/CBMiakFVX3lxTFBMR3lFamh1eEE1czVYdS1pbnBEUHFYZ2JVeF9KcGFjUnNlY0RSdU12dTZaSkVNUzhDYlNoWDN4VkN6WDcySF9oMDNKVFhCajlxYi16b1d5Z2h6SXE2MHB3bmVsZE40V0hNX3c?oc=5
 - ‘시그널2’ 조진웅 홍보…국내 제외·日 배급사 포함 : 연예 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SY29sTnpyT25ybmxad0xibHpsTjZka3hsbHM3UVNESi1DaUpTaDdVeFg3NWxiQlRERVZSSy1QN0xsRnZFQlZqS01LYw?oc=5
 - 극장가의 겨울 속 여름: 요시하루 츠게의 만화 두 편, 쇼 미야케가 영화화 (Sortir à Paris) https://news.google.com/rss/articles/CBMinAJBVV95cUxNeDM5UFRteEtHdzdaQ1pUeUZkdlVTTFd1VFF6TEJWaGdCWjVMOHlSY0tVZEx3UG1vTlh1MExkUWtJazhjYU5kY1JkTzJodklNbGhXLUNIZTROSE9DMDZ0bExxX3RmSFY2OGJBdTFpaGJmdEtxc2lnYW5rMlBSWW96UG1fWmdsLW1WRE11ZmFHUmJDWXE4d2RncjhpZ0lzdlVsdGZ4ZkdiMjFzSzhXT1FKNDNyNUVNZXJ4SWV4YkZZa3d0bzJSLW9PRmRkRUNUUkxrbVhGUEFGbFhtRDMzVDFHd0o5bC1BclRKMXpzTDZkNHlGdzFlaGNUajM0YnpBTlBJX1FOZU43M3ZEMks5Z1dxVk0xVGJWeUtnWndWQw?oc=5
-- 신의구슬 2회 시청률 상승세, 4.5%까지 오른 고려 사극에 FT아일랜드 이홍기까지 합류했다 (Naver Blog) https://news.google.com/rss/articles/CBMikAFBVV95cUxNMExacTZ2NGNDb0NoblBOTEo2UWhJVVhhdk0tQjZNZ29NLVpEa01MOVo3SzZLb3NqNW1uNDc2Um1JSllCZzJmbk1Fc0Z1VVdVemhhTGdwc3o0dVFTdTlKRWxDVmlpZDUzU1VISkU4QzNmdm9GcUdwQnMtWkZZSG1SMDFWS3BwMjhTM0lKYkxhenY?oc=5
+- 신의구슬 2회 시청률 상승세, 4.5%까지 오른 고려 사극에 FT아일랜드 이홍기까지 합류했다 : 네이버 블로그 (Naver Blog) https://news.google.com/rss/articles/CBMikAFBVV95cUxNMExacTZ2NGNDb0NoblBOTEo2UWhJVVhhdk0tQjZNZ29NLVpEa01MOVo3SzZLb3NqNW1uNDc2Um1JSllCZzJmbk1Fc0Z1VVdVemhhTGdwc3o0dVFTdTlKRWxDVmlpZDUzU1VISkU4QzNmdm9GcUdwQnMtWkZZSG1SMDFWS3BwMjhTM0lKYkxhenY?oc=5
 - '신민아♥' 김우빈, 외박 제안 거절 "결혼해서 어려워" [김숙티비] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1qeXBudThleTY2c05jQTdmZjYtZDRVM3ZBNHo5aTduQlpIckJYQmR5dlkyc1dheDctVmJuZVR6dDRxTU9mZlU0NlIzRXhkbGNSSEo2a3c3clE2ZGlKbTREdEs4alR2dm5DSXYtb0lzODBhVkk?oc=5
 - '가능한 사랑' 골든글로브 4개 부문 노미네이트…전도연 여우주연상 지명 (열린뉴스통신) https://news.google.com/rss/articles/CBMiZkFVX3lxTE52eDAwSmxPWFhrSjdxWW12Q29hQnctQ3RYdzVuMDAyYXN5Vm45QTExQ19uUHJ2a0wybVBDTUtVcEF2UzRoU0ZITk5IWnhoSFVtbENfYWRKMW9tSzZkVkpBRm4yX2JEZw?oc=5
 - 넷플릭스 유료 이용 51.3%, 티빙의 3.8배…숏드라마 시청 14.6%로 늘었다 (K-EnterTech Hub) https://news.google.com/rss/articles/CBMibEFVX3lxTE9XaUxKZ0xHcUZoMm9lMVo3QUR2N082VXlONWNUUE5zdkVWb2QtVUJkYTB3Q25iS2FHM0l3a3doQlhTQnhkWkpTYmFZalotNlJZUWRVY0lEOFo1cHptT0VCa2ZSN3lZTng3aFpBMQ?oc=5
-- '소년범 전력' 조진웅, 1·2회 내내 맹활약..김혜수x이제훈x안재홍과 연기 호흡 [두번째 시그널][★밤TView] (스타뉴스) https://news.google.com/rss/articles/CBMiggFBVV95cUxQLVZHdWFkUjM1MzZMN0d3WmZUT0R2dnlHR0twSDhSN3BVZ21GVG4zdWNsSU1Kd0c2WWFfMHhEZkNrdjVFTHptZEJKVnBqaWhfbHhnemN4UTd5N3E0UlB1VXc4dUQwOFhDY1NUQVdxTVdRQkc5THo0MFRyMHdhdmpLbFd3?oc=5
 - AAA 2026 음문석 깜짝 프러포즈, 결혼 발표하고 46일 지나서야 사랑하는 사람 이름을 공개한 이유 (Naver Blog) https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnpBUExvZTFTQ3YxT3NGeFFBRFlnTHJCM0xPZnVTR19vTmdYSFRaQkpfbFF1clU0aEdkY3YtVzN1SlkwYkZjdG1QUVJ6bTdRZXoyeER3cHJUcmFKZ3dCaFBRQ3Zma3BiY3JkbnQ3NG44UlhDMjdVaHktbTRWVDNucXFxa0JtdkRNT1F6Q01BMHA?oc=5
-- 김소연, 131표로 마지막 결승행 티켓 획득…정다은 아쉬운 탈락 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1WTE3MGJ4NWtOT19mR2lYUWhCeVFJYnJIbkpLYkFrVEpMam1fN0x1NXRvM3FoamljMUYwcjV6ZHJMelVDVUNuWjRIcnpWd2ZhTFpkN2JXRXB3RURqMmhMd2pwRE1NQQ?oc=5
-- '결혼 지옥' 남편, 암 투병 아내에 "커피 관장 하자…장 청소 위해" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ndmZoMjExZlFYNVV3NUU3dV83WHJSdUZpdWlmQW5DTEw5WmpLblFBekJRUW9CVW5BY1JSUkxqaGtZUzNkdWdab3g1REx6QmFhOXlHV1lUcWxrNzJsOUFJcg?oc=5
-- MBC '놀면 뭐하니?' 12일 ‘95 MBC 서울가요제’ 본선 무대 공개, 유재석·김희선 MC 호흡 (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE4zdmJkRm0zN2RPYnpjWHVNckRBZW53aHluNXFXNS1nN1VxM2xzQ213V1l0SnZJc21MQzlBOVI0MnYtaW10cHdmX2ZGaFJXZGdnZktyYktKSzdNX2hTTTFSM3podnVKYVloS3AxQjln?oc=5
-- 김혜수, 사이비 종교 살인사건에 자책…조우진 “무능했으니까요” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE14cjRJcW82NjM0ZFdYQ3NzclNiSkctVG1lRUtSQkdjSEFOMzZRc0pVWVNMWG5vRUIxX1JMZHkyeXZoWDFad0YyWTlGUkJnU1dvU2RRM0NRaGYwNGRBTG5KVWxxWS1Fdw?oc=5
-- 안보현 "캠핑장에서 출퇴근하며 드라마 찍어"→김우빈 '깜놀' (OSEN) https://news.google.com/rss/articles/CBMiU0FVX3lxTE1OWmxJbVRhNTR0Y2VRQjNSWXQ2elA3M1o2aTRHQS0zTjFYNHRtYzRFY2ZSdkJNWXZLb1RwOHp4RW1UTWJGemV6VjI5S0sxSVhkTU5R?oc=5
-- ‘틈만나면,’ 유재석, 10년 만에 엑소 카이·세훈과 재회, 자양동 틈새 공략 나선다 (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE5YNG1aa3Z5TU54LUE2SUpZOGFwVnFWM3NHY1VFZGNWb0ZHaDBTTXd6YkRtMm51OFRnM01XUmVwTm16TmIwZWREWnFDR3hUbjdsMW5zd3VYWWhpTVIzRkIxTE9TMllKaUxIZkFsaElB?oc=5
+- '소년범 전력' 조진웅, 1·2회 내내 맹활약..김혜수x이제훈x안재홍과 연기 호흡 [두번째 시그널][★밤TView] (스타뉴스) https://news.google.com/rss/articles/CBMiggFBVV95cUxQLVZHdWFkUjM1MzZMN0d3WmZUT0R2dnlHR0twSDhSN3BVZ21GVG4zdWNsSU1Kd0c2WWFfMHhEZkNrdjVFTHptZEJKVnBqaWhfbHhnemN4UTd5N3E0UlB1VXc4dUQwOFhDY1NUQVdxTVdRQkc5THo0MFRyMHdhdmpLbFd3?oc=5

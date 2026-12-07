@@ -1,13 +1,13 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-08 07:31 (한국 시간)
+갱신: 2026-12-08 08:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 366건) · 많이 다룬 방향: 절약, 추천
+- **김장** (계절 살림, 기사 367건) · 많이 다룬 방향: 절약, 추천
 - **난방** (계절 살림, 기사 51건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 27건) · 많이 다룬 방향: 주의
 - **관리비** (생활비·절약, 기사 18건)
 - **전기요금** (생활비·절약, 기사 7건) · 많이 다룬 방향: 절약
 - **할인** (생활비·절약, 기사 7건) · 많이 다룬 방향: 절약
-- **가습기** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의
+- **가습기** (계절 살림, 기사 5건) · 많이 다룬 방향: 주의
 - **정리** (정리·수납, 기사 5건)
 - **곰팡이** (청소·세탁, 기사 4건)
 - **건조기** (청소·세탁, 기사 3건) · 많이 다룬 방향: 절약, 방법
@@ -33,6 +33,12 @@
 - 할인행사: 쓱데이(~2027-02-19), 블프, 십일절, 코세페, 넾다세일
 
 ## 최근 리빙 소식
+- 16만 포기 김장 , 부산 이웃의 겨울 밥상 채웠다… 롯데그룹 16년 나눔 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026120808102794720
+- 고려아연 온산제련소, 온산농협과 김장 김치 1000포기 나눔 (ferrotimes.com) http://www.ferrotimes.com/news/articleView.html?idxno=51924
+- 하동군, 직접 기른 배추 500포기로 김장 130상자 마련 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187107
+- 바디프랜드 조사, 로봇청소기보다 '마사지체어'… 건강·휴식 트렌드 반... (economytalk.kr) https://www.economytalk.kr/news/articleView.html?idxno=425756
+- 감리회 친환경 김장 김치 나눔···“온정 나눠요” (cts.tv) http://www.cts.tv/news/view?ncate=&dpid=344387
+- 부산 롯데, 김장 1만 포기로 이웃 겨울 챙긴다 (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=771955
 - [위키꿀팁] 유자청 만드는 법, 유자와 '설탕'의 1대1 비율과 냉장 보관 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181211
 - 구미교육지원청 '2026년 사랑의 김장 나누기 행사'에 조리사 45명 참여 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2028174
 - [단독 ④] GS건설 자이홈, 성명·폰번호·차번호까지 미국에 이전 '싫으... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=96665
@@ -47,9 +53,3 @@
 - " 세탁 기 열었더니 빨래가 휴지 범벅"…이렇게 해결하세요 (ajunews.com) https://www.ajunews.com/view/20261207165602493
 - 고려아연 온산제련소, 온산농협과 '사랑의 김장 김치 나눔'…1000포기 전... (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=325265
 - "따뜻한 겨울나기"···대우건설, '고척1동 사랑의 김장 나눔' 봉사 활... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2501663
-- 중구 중앙동 청년회, 취약계층에 김장 350포기 전달 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1074566
-- [사진] 농협, 김장 소비 촉진 총력전 나선다 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=72518
-- 부산시, 재생에너지 40억 원 투입…기장군 140곳 혜택 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=724771
-- “집에선 전기장판, 회사에선 히터”…추위 피하려다 허리·목 다 망가... (sedaily.com) https://www.sedaily.com/article/20123874?ref=naver
-- [위키 꿀팁 ] '완충지'를 잔보다 높게 접어 보세요…칸막이를 살 일이 없... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181175
-- 평택시, 북한이탈주민과 사랑의 김장 나누기... "함께하는 따뜻한 겨울... (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=329043

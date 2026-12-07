@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:10:52.003278+09:00",
+ "updated": "2026-12-08T08:10:42.805220+09:00",
  "hot": [
   {
    "name": "싼타페",
@@ -13,8 +13,8 @@
   },
   {
    "name": "X5",
-   "count": 19,
-   "prev": 33,
+   "count": 18,
+   "prev": 34,
    "rise": 4,
    "moto": false,
    "why": [
@@ -60,6 +60,14 @@
    "why": []
   },
   {
+   "name": "K5",
+   "count": 3,
+   "prev": 1,
+   "rise": -33,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "아반떼",
    "count": 3,
    "prev": 6,
@@ -84,14 +92,6 @@
    "why": [
     "출시"
    ]
-  },
-  {
-   "name": "스포티지",
-   "count": 2,
-   "prev": 1,
-   "rise": -36,
-   "moto": false,
-   "why": []
   }
  ],
  "calendar": [

@@ -1,12 +1,12 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-08 07:31 (한국 시간)
+갱신: 2026-12-08 08:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 49건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
-- **혈압** (질환·증상, 기사 27건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **독감** (질환·증상, 기사 26건) · 많이 다룬 방향: 부작용, 에 좋은
+- **혈압** (질환·증상, 기사 26건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은
-- **당뇨** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용
 - **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 부작용
+- **당뇨** (질환·증상, 기사 11건)
 - **고혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 에 좋은
 - **다이어트** (운동·생활, 기사 6건)
 - **수면** (운동·생활, 기사 6건)
@@ -18,6 +18,16 @@
 - **홍삼** (영양제, 기사 5건)
 
 ## 최근 24시간 건강 소식
+- 싸이토젠, CTC 기술 기반 항전이 치료제 개발 나선다…4대 핵심사업 로... (mk.co.kr) https://www.mk.co.kr/article/12228456
+- "국민의 건강 과 삶의 질 향상에 기여할 수 있는 제품 개발하겠다" (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187200
+- 이은주 한의사 / 생태주의 건강 성생활 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187225
+- 엠파가드, 지속적인 혈당관리 를 위한 DPP-4i/SGLT-2i 복합제 (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416193
+- "정신 건강은 사회 전체가 함께 책임져야 할 과제" (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187186
+- 알츠하이머병도 당뇨병·고혈압처럼 관리하는 시대 올까? (kormedi.com) https://kormedi.com/?p=2920042
+- 걷기와 태권도, 두 길로 시민 건강을 지키다 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187196
+- 뛰지 않고도 체지방 줄이는 전신 유산소 운동 은 (jhealthmedia.joins.com) https://jhealthmedia.joins.com/news/articleView.html?idxno=34224
+- ‘대구 도심의 소화기 질환 주치의’···검진부터 고난도 시술까지 원... (kormedi.com) https://kormedi.com/?p=2919845
+- 영유아 비타민 K 결핍증 증가 추세...주사 맞아야... (whosaeng.com) http://www.whosaeng.com/175985
 - 경기도, 헬스장·당구장 등 소규모 체육시설 안전사고 예방 교육 (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=448315
 - "폐지 수집 어르신 위한 전동리어카 도입"…서울시 "더 위험" (newsis.com) https://www.newsis.com/view/NISX20261103_0003853067
 - 위고비로 뺀 살, 어디서 빠졌나…내장지방 감소 효과 주목 (medicopharma.co.kr) https://www.medicopharma.co.kr/news/articleView.html?idxno=70833
@@ -38,13 +48,3 @@
 - 치료 막막한 희귀 질환 ‘1465개’⋯진단·관리 인프라 개선 가속도[희귀... (etoday.co.kr) https://www.etoday.co.kr/news/view/2653890
 - “있지만 못 쓰는 신약”…애타는 췌장암 환자들, 결국 韓 뜬다 (joongang.co.kr) https://www.joongang.co.kr/article/25485497
 - “몸 가벼워진다”… 안세영이 아침마다 먹는 ‘달걀과 빵’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/07/2026120702722.html
-- 어르신들 내년부터 '고면역 독감 백신' 맞는다 (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/08/2026120719514720080
-- “차라리 설탕 먹는 게 낫다”… ‘제로 콜라’ 경고하는 의사, 이유는... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/07/2026120702612.html
-- 정상 체중 아이라도 5명 중 1명 이상지질혈증… 식습관 관리 필요 (kmib.co.kr) https://www.kmib.co.kr/article/20261207501567
-- 셀트리온, 허쥬마SC 임상 결과 첫 공개…글로벌 항암 전문가들 '주목' (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3053909
-- 독감 ·RSV·노로 동시 확산…영유아 특히 주의 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261208010046iZM
-- "피곤하고 추위 잘 타요"…계절탓 아닌 '이 질환'? (newsis.com) https://www.newsis.com/view/NISX20261207_0003898768
-- 흉기난동 부려도 입원·치료 ‘공백’⋯강력범죄 예방 ‘구멍’ (kwnews.co.kr) https://www.kwnews.co.kr/article/20261207501285
-- 노보 노디스크, ASH 2026서 희귀혈액 질환 신약 데이터 공개 (kmedinfo.co.kr) http://www.kmedinfo.co.kr/news/articleView.html?idxno=99407
-- [12월 7일 병원계 이모저모⑤]강동성심, 고려대안암, 성빈센트병원 등 ... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510978850
-- 살 빼려고 먹는 L-카르니틴…오히려 염증 악화시킬 수도 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60448

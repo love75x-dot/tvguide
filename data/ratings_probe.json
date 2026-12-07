@@ -1,10 +1,10 @@
 {
- "at": "2026-12-08T07:10:47.357199+09:00",
+ "at": "2026-12-08T08:10:38.953021+09:00",
  "sample": {
   "1": {
    "success": true,
    "tab": "terrestrial-daily",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "market": "전국",
    "ch_group": 1,
    "precision": 1,
@@ -15,26 +15,26 @@
    "data": [
     {
      "rank": 1,
-     "channel": "KBS2",
-     "program": "KBS2주말드라마(사랑이온다)",
-     "value": 17.8
+     "channel": "KBS1",
+     "program": "KBS1일일드라마(엄마가미쳤어요)",
+     "value": 11.7
     },
     {
      "rank": 2,
      "channel": "KBS2",
-     "program": "1박2일",
-     "value": 8.0
+     "program": "KBS2일일드라마(욕망의덫)",
+     "value": 9.5
     }
    ],
-   "latest_daily": "2026-12-06",
+   "latest_daily": "2026-12-07",
    "latest_weekly": "2026-11-30 ~ 2026-12-06",
-   "latest_daily_raw": "20261206",
+   "latest_daily_raw": "20261207",
    "latest_weekly_raw": "20261130-20261206"
   },
   "2": {
    "success": true,
    "tab": "general-daily",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "market": "전국",
    "ch_group": 2,
    "precision": 3,
@@ -46,25 +46,25 @@
     {
      "rank": 1,
      "channel": "JTBC",
-     "program": "JTBC토일드라마(신의구슬)",
-     "value": 4.5
+     "program": "JTBC뉴스룸",
+     "value": 3.286
     },
     {
      "rank": 2,
-     "channel": "JTBC",
-     "program": "냉장고를부탁해SINCE2014",
-     "value": 2.663
+     "channel": "채널A",
+     "program": "탐정들의영업비밀",
+     "value": 2.61
     }
    ],
-   "latest_daily": "2026-12-06",
+   "latest_daily": "2026-12-07",
    "latest_weekly": "2026-11-30 ~ 2026-12-06",
-   "latest_daily_raw": "20261206",
+   "latest_daily_raw": "20261207",
    "latest_weekly_raw": "20261130-20261206"
   },
   "3": {
    "success": true,
    "tab": "cable-daily",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "market": "전국",
    "ch_group": 3,
    "precision": 3,
@@ -76,19 +76,19 @@
     {
      "rank": 1,
      "channel": "tvN",
-     "program": "TVN토일드라마(기프트<본>)",
-     "value": 6.391
+     "program": "두번째시그널<본>",
+     "value": 4.759
     },
     {
      "rank": 2,
      "channel": "tvN",
-     "program": "보검매직컬2<본>",
-     "value": 2.332
+     "program": "두번째시그널<본>",
+     "value": 4.612
     }
    ],
-   "latest_daily": "2026-12-06",
+   "latest_daily": "2026-12-07",
    "latest_weekly": "2026-11-30 ~ 2026-12-06",
-   "latest_daily_raw": "20261206",
+   "latest_daily_raw": "20261207",
    "latest_weekly_raw": "20261130-20261206"
   }
  }

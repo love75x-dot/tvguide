@@ -1,34 +1,34 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-08 07:31 (한국 시간)
+갱신: 2026-12-08 08:10 (한국 시간)
 ## 지금 이슈
 1. **경기남부광역철도** (언론사 18곳)
    - '잠실~화성 36분' 경기남부광역철도 최대 수혜지는…"신봉·봉담 진안·... https://realty.chosun.com/site/data/html_dir/2026/12/07/2026120702723.html
-   - [패트롤] 성남시- 경기 광주시-이천시-용인시-여주시 https://www.ekn.kr/web/view.php?key=20261208029320015
    - 용인시, 경기남부광역철도 ·GTX-F 국가계획안 반영…3개 구 철도 연결 기... https://www.ekn.kr/web/view.php?key=20261208027000021
-2. **철도** (언론사 31곳)
+   - [패트롤] 성남시- 경기 광주시-이천시-용인시-여주시 https://www.ekn.kr/web/view.php?key=20261208029320015
+2. **엔비디아** (언론사 28곳)
+   - 뉴욕증시 동반 하락…테슬라 10.36%·엔비디아 5.72% 급락 http://www.kjdaily.com/article.php?aid=1796684317694789276
+   - 뉴욕증시, 테슬라·엔비디아 악재에 일제히 약세 https://biz.sbs.co.kr/article_hub/20000351361?division=NAVER
+   - 엔비디아·테슬라 '쇼크'...미국증시, 나스닥·S&P500 '뚝' http://www.choicenews.co.kr/news/articleView.html?idxno=173848
+3. **급락** (언론사 27곳)
+   - 뉴욕증시 동반 하락…테슬라 10.36%·엔비디아 5.72% 급락 http://www.kjdaily.com/article.php?aid=1796684317694789276
+   - [마켓뷰] 美 반도체주·테슬라 급락…겹악재 속 코스피 약세 출발할 듯 https://www.yna.co.kr/view/AKR20261208021700008?input=1195m
+   - 테슬라 10% 폭락·엔비디아 이틀째 급락… 금리 인상 우려에 뉴욕증시 ‘... https://biz.heraldcorp.com/article/10961894?ref=naver
+4. **합병 무산** (언론사 13곳)
+   - 뉴욕증시, 테슬라ㆍ스페이스X 합병 무산에 하락 [글로벌마켓 모닝 브리... https://www.etoday.co.kr/news/view/2657977
+   - 테슬라·스페이스X '합병 무산' 美 증시 하락…국장에도 하방 압력[뉴스... https://www.edaily.co.kr/News/Read?newsId=01787606645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 뉴욕증시, 테슬라-스페이스X 합병 무산에 하락 마감 https://imnews.imbc.com/replay/2026/nwtoday/article/6871706_37012.html
+5. **철도** (언론사 21곳)
+   - 금천구, GTX-D 가산디지털단지역 경유 기대…동서 철도 망도 추진 https://biz.heraldcorp.com/article/10961902?ref=naver
+   - 서산~괴산~울진 중부권 동서횡단 철도 , 제5차 국가 철도 망 계획안 신규사... https://news.bbsi.co.kr/news/articleView.html?idxno=4123298
    - "철도 안전 사각지대 없앤다" 긴급 시설 점검 근거 신설 및 음주 측정 방해 엄단 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792667&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=
-   - 2030년 수서~평택 철도 포화 우려…복복선화는 이제 계획 단계 https://www.news1.kr/realestate/general/6378808
-   - 철도 호재 품은 의왕, 빠진 안양… 철도 망 계획에 희비 https://www.newsis.com/view/NISX20261207_0003898810
-3. **엔비디아** (언론사 24곳)
-   - 美증시, AI 투자 불안에 동반 하락…테슬라 10%·엔비디아 5%↓ https://www.dailian.co.kr/news/view/1724298/?sc=Naver
-   - 미국증시 하락…테슬라 10% 급락, 엔비디아·SK하이닉스 동반 약세 https://www.topstarnews.net/news/articleView.html?idxno=16296099
-   - 美증시, 엔비디아·테슬라 급락에 일제히 하락-[글로벌 마감 시황] http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612080010&t=NN
-4. **금리** (언론사 21곳)
-   - [더벨][토스 외화채 시험대] 원화채도 6%대, 금리 민감도 '제한적' https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612041034364040104189
-   - 여전업권도 '사잇돌 대출 ' 출격…고 금리 에 공급 확대 변수되나 https://www.newsis.com/view/NISX20261207_0003899092
-   - 트럼프 ‘대폭 인하하라’ 압박에도…美 금리 또 오를까 https://www.kukinews.com/article/view/kuk202612070162
-5. **코스피** (언론사 18곳)
-   - 코스피 변곡점 될 '슈퍼위크'…FOMC·CPI·브로드컴에 쏠린 눈 https://view.asiae.co.kr/article/2026120715215094697
-   - 코스피 야간선물 1.10% 하락…삼성전자·SK하이닉스 추가 하락 부담 https://www.topstarnews.net/news/articleView.html?idxno=16296100
-   - 美 기술주 급락에 코스피 하방 압력…5200선 방어 시험대 https://www.ebn.co.kr/news/articleView.html?idxno=1734148
-6. **합병 무산** (언론사 9곳)
-   - 테슬라·스페이스X 합병 무산..."오히려 테슬라에겐 기회"-[굿모닝 글로... http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612080012&t=NN
-   - 엔비디아 내부통제, 테슬라 합병 무산에 뉴욕증시 AI·반도체 중심 하락 https://www.globale.co.kr/news/articleView.html?idxno=42101
-   - [뉴욕증시] 스페이스X·테슬라 합병 무산 엔비디아發 불안에 하락 마감... https://www.jasm.co.kr/news/view/327671/?sc=Naver
-7. **반영** (언론사 15곳)
-   - 인천 계양구, 대장홍대선 계양·청라 연장 신규사업 반영 재촉구 https://www.m-i.kr/news/articleView.html?idxno=2028157
-   - 인천시, 국가 철도 망 계획안에 건의사업 5개 모두 반영…‘1시간 생활권... https://www.ekn.kr/web/view.php?key=20261208023299990
-   - 용인시, 경기남부 광역철도 ·GTX-F 국가계획안 반영…3개 구 철도 연결 기... https://www.ekn.kr/web/view.php?key=20261208027000021
+6. **코스피** (언론사 18곳)
+   - [마켓뷰] 美 반도체주·테슬라 급락…겹악재 속 코스피 약세 출발할 듯 https://www.yna.co.kr/view/AKR20261208021700008?input=1195m
+   - [오늘의 증시]美반도체 4%↓·삼전닉스 목표가 하향…코스피 또 하락? https://www.newsis.com/view/NISX20261208_0003899498
+   - [ 코스피 ·코스닥, 현대건설 에스티아이 LG에너지솔루션 코오롱글로벌 테... https://www.public25.com/news/articleView.html?idxno=59887
+7. **증시** (언론사 14곳)
+   - 모건스탠리 "FOMC가 연말 증시 반등 계기"…삼성전자·SK하이닉스에 볕... https://www.pinpointnews.co.kr/news/articleView.html?idxno=511896
+   - 모건스탠리 “12월 FOMC 회의로 증시 불확실성 해소” 낙관 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732706&ref=A
+   - 美 반도체·AI주 '뚝'…국내 증시 하락 출발 전망[굿모닝 증시] https://view.asiae.co.kr/article/2026120807592048691
 
 ## 신청 마감 임박
 - 2027년 옥천군 공공도서관 기간제 근로자 공개 채용 외 (마감 2026-12-21) https://www.dynews.co.kr/news/articleView.html?idxno=877069
@@ -37,33 +37,33 @@
 - 차바이오텍, 판교에 바이오 창업 거점 구축…연구부터 글로벌 진출까지... (마감 2026-12-31) https://www.e-science.co.kr/news/articleView.html?idxno=141672
 
 ## 최근 24시간 소식
-- 아프가니스탄·파키스탄 특별대표, 아프간 문제 주요국 특사회의 참석 결과 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792669&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=
-- 기업의 문제를 직업계고 학생들이 해결하다 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792668&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=
-- 나이스신평, 2027년 증권업 전망…대형사 실적 둔화·일반 증권사 유지 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=325362
-- 비트코인 9주 연속 하락 뒤 반등…리플 XRP 거래 비중 확대 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16296106
-- 삼성화재, 한국ESG기준원 '우수기업' 2년 연속 선정…손보업계 최초 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026120718531738500
-- AI 해킹에 뚫린 한국 "은행·공장·쇼핑몰 가리지 않았다" (econovill.com) https://www.econovill.com/news/articleView.html?idxno=759913
-- 美증시, AI 투자 불안에 동반 하락…테슬라 10%·엔비디아 5%↓ (dailian.co.kr) https://www.dailian.co.kr/news/view/1724298/?sc=Naver
-- 인천 계양구, 대장홍대선 계양·청라 연장 신규사업 반영 재촉구 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2028157
-- 현대해상, 손해보험 브랜드평판 1위…농협손보 5.79% 상승 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=511884
-- 2027 경제밑그림 중앙경제공작회의 윤곽, 中 정치국회의 '증시안정' 첫 ... (newspim.com) https://www.newspim.com/news/view/20261208000029
-- 역대급 엔저 속 버티는 원화…연말 금융시장 가를 변수는 (dailian.co.kr) https://www.dailian.co.kr/news/view/1724159/?sc=Naver
-- 코스피 변곡점 될 '슈퍼위크'…FOMC·CPI·브로드컴에 쏠린 눈 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026120715215094697
-- 코스피 야간선물 1.10% 하락…삼성전자·SK하이닉스 추가 하락 부담 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16296100
-- "미국 압승"…SK하이닉스 ADR, 국내 주가보다 40% 비싸 (ebn.co.kr) https://www.ebn.co.kr/news/articleView.html?idxno=1734088
-- [투데이온] LG전자 인도법인, 글로벌 완성차 TCU 수주…B2B 비중 11%→15%... (the-today.com) https://www.the-today.com/news/articleView.html?idxno=94751
-- 순천시, 국비 8000억원 시대 열었다…교통·생태·콘텐츠산업 성장 기반... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2028084
-- [오늘의 주요일정·8일] 대법 전원합의체 공개변론 (safetimes.co.kr) https://www.safetimes.co.kr/news/articleView.html?idxno=248285
-- 광주공항 국내선 2027년 말 무안 이전…국가 공항개발계획안에 명시 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2028117
-- 서울대, 12월 대학 브랜드평판 1위…성균관대·연세대 2·3위 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=511883
-- "LS에코에너지, 역대 최대 매출에 이익도 50% 늘어…목표가 유지"[클릭 ... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026120716523681134
-- 30억 건물 물려받았는데…상속세 낼 돈이 없다면 (hankyung.com) https://www.hankyung.com/article/202612074455O
-- 증시 호황 누렸으니 돈 내라?…증권사에 쏠리는 증안펀드 부담 (dailian.co.kr) https://www.dailian.co.kr/news/view/1724135/?sc=Naver
-- 미국증시 하락…테슬라 10% 급락, 엔비디아·SK하이닉스 동반 약세 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16296099
-- 아이 낳으면 부동산 과 입시 문턱 낮춰주자 (weekly.donga.com) https://weekly.donga.com/3/all/11/6492355/1
-- [BS모닝] FOMC 앞둔 서울 외환시장, 원·달러환율 전망은 (segyebiz.com) http://www.segyebiz.com/newsView/20261208501894?OutUrl=naver
-- [더벨][토스 외화채 시험대] 원화채도 6%대, 금리 민감도 '제한적' (thebell.co.kr) https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612041034364040104189
-- [N2 포커스] 시중은행 연말 ‘대출절벽'은 피했지만…문턱 더 높아졌다 (news2day.co.kr) https://www.news2day.co.kr/article/20261207500353
-- 중장년 맞춤형 사업 부활? 서울시 50+센터 예산 정상화 기대 (bravo.etoday.co.kr) https://bravo.etoday.co.kr/view/atc_view/20689
-- [유진·다올 M&A] ①이재명표 자본시장 개혁 시험대...첫 타깃 왜? (theviewers.co.kr) https://theviewers.co.kr/View.aspx?No=4346830
-- 美증시, 엔비디아·테슬라 급락에 일제히 하락-[글로벌 마감 시황] (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612080010&t=NN
+- 신성장 4대 분야 혁신기업 300개사 발굴... 글로벌 선도기업으로 육성 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792673&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=
+- 중기부, 글로벌 투자자본과 국내 벤처생태계를 잇는 「K-벤처 인베스트먼트 커넥트 2026」 개최 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792672&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=
+- K-푸드 수출현장 부담 완화 위해 해외 식품안전규제 정보 확대 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792671&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=
+- 전국소방기술경연대회, '산불진화' 종목 신설 추진 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792670&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=
+- 비트코인(BTC) 반등에도 IBIT서 15억 달러 털렸다 (coinreaders.com) http://coinreaders.com/276799
+- KFC, 한조각당 990원…매운맛 UP '핫윙버켓' 출시 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=787965
+- 부부 적정 노후 연금 월 374만원···예상 수령액 255만원 '119만원 펑크... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=161755
+- 신한라이프, 조직 슬림화 단행…영업·자산운용 경쟁력 강화 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612080004
+- 뉴욕증시, 테슬라ㆍ스페이스X 합병 무산에 하락 [글로벌마켓 모닝 브리... (etoday.co.kr) https://www.etoday.co.kr/news/view/2657977
+- 뉴욕증시, 기술주 악재에 일제히 하락…나스닥 1.49%↓ (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82405
+- iM증권 "반도체 수출로 달러 공급 늘어…원·달러 환율 1200원대 조기 진... (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=143148
+- 종로구, 'GTX-E·고양신사선' 3개 역 신설 기대 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2501383
+- 현대해상, 손해보험 브랜드평판 2026년 12월...1위 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=20261208080413497346a9e4dd7f_30
+- 국립횡성숲체원, 2027년 청소년 산림교육 참가단체 모집 (jeonmae.co.kr) https://www.jeonmae.co.kr/news/articleView.html?idxno=1319983
+- iM뱅크, 전기 절감 연동 적금 출시…최고 연 8% (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=418395
+- 현대해상·SK, 청년 문제 해결 '트레일마크 프론티어' 1기 모집...11월 '청... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612080754009494d0a8833aad_23
+- 뉴욕증시 동반 하락…테슬라 10.36%·엔비디아 5.72% 급락 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796684317694789276
+- 페로타임즈 손바닥뉴스 12월8일(화) (ferrotimes.com) http://www.ferrotimes.com/news/articleView.html?idxno=51934
+- [마켓뷰] 美 반도체주·테슬라 급락…겹악재 속 코스피 약세 출발할 듯 (yna.co.kr) https://www.yna.co.kr/view/AKR20261208021700008?input=1195m
+- 모건스탠리 "FOMC가 연말 증시 반등 계기"…삼성전자·SK하이닉스에 볕... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=511896
+- 미국 주택 시장, 매매 거래 또다시 감소, 16년 만에 최저치 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187229
+- 엔·달러 환율, 160엔 재돌파...미국이 방어해도 엔화(JPY) 붕괴 (coinreaders.com) http://coinreaders.com/276812
+- 모건스탠리 “12월 FOMC 회의로 증시 불확실성 해소” 낙관 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732706&ref=A
+- 美 반도체·AI주 '뚝'…국내 증시 하락 출발 전망[굿모닝 증시] (view.asiae.co.kr) https://view.asiae.co.kr/article/2026120807592048691
+- 투자수익은 '줄고', 조달비용은 '늘고'...저축은행들, 수익구조 개선 "이... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=230887
+- 美 FOMC 앞두고 달러 강세 주춤…환율 1310원선 시험대[외환브리핑] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01810566645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 자회사 떼니 실적 '와르르'…LG전자, 본사 영업손실 속 재무건전성 "빨... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=230901
+- "한국 세제, 자본과 인재를 밖으로 밀어내고 있다" (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187209
+- 당진시, 중부권 동서횡단철도 국가철도망 계획 반영 (cc.newdaily.co.kr) https://cc.newdaily.co.kr/site/data/html/2026/12/08/2026120850020.html
+- 내년 중소·벤처기업 10대 이슈 는…중기연, 14일 심포지엄 개최 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612070237

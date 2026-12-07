@@ -1,8 +1,8 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-08 03:10 (한국 시간)
+갱신: 2026-12-08 04:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 48건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
-- **독감** (질환·증상, 기사 29건) · 많이 다룬 방향: 부작용, 에 좋은
+- **독감** (질환·증상, 기사 30건) · 많이 다룬 방향: 부작용, 에 좋은
 - **혈압** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은
 - **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 부작용
@@ -18,6 +18,7 @@
 - **홍삼** (영양제, 기사 5건)
 
 ## 최근 24시간 건강 소식
+- 어르신들 내년부터 '고면역 독감 백신' 맞는다 (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/08/2026120719514720080
 - “차라리 설탕 먹는 게 낫다”… ‘제로 콜라’ 경고하는 의사, 이유는... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/07/2026120702612.html
 - 정상 체중 아이라도 5명 중 1명 이상지질혈증… 식습관 관리 필요 (kmib.co.kr) https://www.kmib.co.kr/article/20261207501567
 - 셀트리온, 허쥬마SC 임상 결과 첫 공개…글로벌 항암 전문가들 '주목' (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3053909
@@ -47,4 +48,3 @@
 - 혈당 데이터 속 위험신호…중증 저 혈당 환자 생명 구했다 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=102689
 - 약물 전달 플랫폼 ‘혁신’… 의약품 효능 ·안전·사용편의 높인다 [기... (kyeongin.com) https://www.kyeongin.com/article/1776182
 - 휴온스 "중증 당뇨병 환자 지원 확대 환영...'디아콘 P8' 할인 판매" (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=363902
-- [12월 7일 병원·의료소식] 한양대구리병원, 가천대 길병원, 고려대 안암... (kmedinfo.co.kr) http://www.kmedinfo.co.kr/news/articleView.html?idxno=99405

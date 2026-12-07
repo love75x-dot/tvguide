@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-08T03:10:51.912577+09:00",
+ "updated": "2026-12-08T04:10:56.535085+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 53,
+   "count": 54,
    "items": [
+    {
+     "title": "[시대의눈/정혜진] 피해 기업에만 묻는 ' 해킹 책임'",
+     "link": "https://www.sidae.com/article/2026120715205625693",
+     "t": "2026-12-08T04:00:00+09:00",
+     "by": "sidae.com"
+    },
     {
      "title": "해킹 한 번에… 제조업 ‘셧다운 공포’",
      "link": "https://www.chosun.com/economy/industry-company/2026/12/08/DVIKKDERIRD37FTRY6JV6XTVFI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
@@ -28,18 +34,12 @@
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210050",
      "t": "2026-12-07T23:46:00+09:00",
      "by": "dailysecu.com"
-    },
-    {
-     "title": "DHL코리아, 두 차례 해킹 피해…임직원 최소 1,031명 개인정보 유출",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210048",
-     "t": "2026-12-07T23:30:00+09:00",
-     "by": "dailysecu.com"
     }
    ]
   },
   {
    "name": "유출",
-   "count": 42,
+   "count": 41,
    "items": [
     {
      "title": "행복ICT, 서버 침해···세종·김포로컬푸드 유출 정황",
@@ -183,7 +183,7 @@
   },
   {
    "name": "반도체",
-   "count": 16,
+   "count": 15,
    "items": [
     {
      "title": "브로드컴, 9일 분기 실적 공개…AI 반도체 매출 217억 달러 기대",

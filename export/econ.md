@@ -1,19 +1,19 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-08 03:10 (한국 시간)
+갱신: 2026-12-08 04:10 (한국 시간)
 ## 지금 이슈
 1. **경기남부광역철도** (언론사 18곳)
+   - 검색어 상위권 휩쓴 화성 '병점'… 철도 망 확충 기대감 커져 https://www.newsis.com/view/NISX20261207_0003898529
    - 제5차 국가 철도 망안 ' 경기 도 29개 노선' 반영… 지자체 후속 추진 총력 https://www.kpinews.kr/newsView/1065602853593847
    - "빚 없는 도시, 시민의 일상에 투자"… 이재준의 '2026 새빛만남'이 보여... https://news-s.kr/view.html?id=L26120722374025bc
-   - 수원시, 철도망에 새 줄…' 경기남부광역철도 ' 국가계획안 반영 https://www.etnews.com/20261207000459
 2. **신한라이프** (언론사 36곳)
    - 신한라이프 천상영, '영업'에 힘 실었다…현장 중심 체질 개선 https://www.apnews.kr/news/articleView.html?idxno=3053910
    - 신한라이프, 2027년 조직개편…소비자보호 책임자 전무급 격상 https://www.ngonews.kr/news/articleView.html?idxno=245381
    - [인사] 신한라이프, 조직 슬림화·전속채널 강화…2027년 조직개편 단행 https://www.lcnews.co.kr/news/articleView.html?idxno=212698
-3. **철도** (언론사 36곳)
+3. **철도** (언론사 37곳)
+   - 검색어 상위권 휩쓴 화성 '병점'… 철도 망 확충 기대감 커져 https://www.newsis.com/view/NISX20261207_0003898529
    - [사설] 미래기금 130조원이면 탈락 철도 11개 부활 https://www.kyeonggi.com/article/20261207580537
    - 용문~홍천 철도 역세권 개발 밑그림 그린다 https://www.kado.net/news/articleView.html?idxno=2089812
-   - [사설] 성과로 이어져야 할 ‘ 철도 오지’ 꼬리표 뗀 강원 https://www.kwnews.co.kr/article/20261207501701
-4. **반영** (언론사 22곳)
+4. **반영** (언론사 21곳)
    - 철원군 70년 숙원 '경원선 전철 연장', 제5차 국가철도망 계획 반영 http://www.starnewsk.com/news/articleView.html?idxno=61869
    - 제5차 국가 철도 망안 '경기도 29개 노선' 반영… 지자체 후속 추진 총력 https://www.kpinews.kr/newsView/1065602853593847
    - 인천 계양구, 대장홍대선 계양·청라 연장 국가 철도 망 반영 재촉구 http://www.newstown.co.kr/news/articleView.html?idxno=724761
@@ -37,6 +37,15 @@
 - 차바이오텍, 판교에 바이오 창업 거점 구축…연구부터 글로벌 진출까지... (마감 2026-12-31) https://www.e-science.co.kr/news/articleView.html?idxno=141672
 
 ## 최근 24시간 소식
+- 블랙록·코인베이스 등 9곳, 비트코인 포스트 양자 서명 개발에 자금 대... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181203
+- 삼성중공업, 2억 4800만 달러 LNG선 수주…싱가포르 푸루스 시리즈 5척 ... (g-enews.com) https://www.g-enews.com/view.php?ud=2026120720585826192bd56fbc3c_1
+- 이란 전쟁에 美 가구당 부담 307만원…두 달 새 45만원 늘어 (g-enews.com) https://www.g-enews.com/view.php?ud=2026120801483738929a1f309431_1
+- 美 1년 기대인플레 3.5%로 하락…가계 신용·고용 불안은 확대 (g-enews.com) https://www.g-enews.com/view.php?ud=2026120801462484409a1f309431_1
+- 석유최고가격제, 이제 출구를 말할 때 [이런 규제] (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60430
+- [사설]국가 핵심제조업 덮친 사이버 위협 (mt.co.kr) https://www.mt.co.kr/opinion/2026/12/08/2026120714534451108
+- 검색어 상위권 휩쓴 화성 '병점'… 철도 망 확충 기대감 커져 (newsis.com) https://www.newsis.com/view/NISX20261207_0003898529
+- 유럽증시, 미 연준 결정 앞두고 관망세로 약보합… 덴마크 풍력업체 베... (newspim.com) https://www.newspim.com/news/view/20261208000017
+- 美주식 밤낮없이 산다… 서학개미 거래대금 31%↑ (mt.co.kr) https://www.mt.co.kr/stock/2026/12/08/2026120719451970234
 - 신한라이프 천상영, '영업'에 힘 실었다…현장 중심 체질 개선 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3053910
 - [사설] 미래기금 130조원이면 탈락 철도 11개 부활 (kyeonggi.com) https://www.kyeonggi.com/article/20261207580537
 - '합병 무산' 테슬라, 10%대 폭락… 기업 가치 이견·규제 우려에 포기 (fnnews.com) https://www.fnnews.com/news/202612080235115154
@@ -58,12 +67,3 @@
 - 정부, 방한 외래관광객 3,000만 명 달성 목표 2028년으로 단축… 지방 입... (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1109016
 - 삼전닉스 반등 기다리고 있는데…뜻밖의 전망 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612080001&t=NN
 - 원전주 혼조…두산에너빌리티 강보합, 한전기술은 애프터마켓서 상승 전... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634211
-- 이 대통령 "관광 산업, 수도권 넘어 지방·일상으로 확대해야" (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2501735
-- 광주공항 국내선 ‘2027년 말 무안 이전’…국가계획안 명문화 (geconomy.co.kr) https://www.geconomy.co.kr/news/article.html?no=326664
-- 광통신주 오름세…대한광통신 8%대↑, 우리넷은 애프터마켓서 더 올라 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634210
-- 미 국채가, FOMC 경계·AI 회사채 팽창 주시하며 강보합 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4448401
-- [패트롤] 고양시-김포시-남양주시-양주시-파주시 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261208022399971
-- 삼성전자·SK하이닉스 약세에 반도체 인버스 ETF·ETN 강세 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796658002694685276
-- [워싱턴 하늘] 두 자녀의 미국 사립학교 경험을 통해 본 '학교 선택권' (newspim.com) https://www.newspim.com/news/view/20261208000003
-- [주식 매매 상위 종목 및 환율 ] 2026년 12월 7일자 (chosun.com) https://www.chosun.com/economy/stock-finance/2026/12/08/P7LZPCMU2JGRRGYFMIDL573P5Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- [기고] 신청에 앞서 권리를 챙기는 복지 (kmib.co.kr) https://www.kmib.co.kr/article/20261207501509

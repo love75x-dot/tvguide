@@ -1,12 +1,12 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-08 03:10 (한국 시간)
+갱신: 2026-12-08 04:10 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 112건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
-- **구자욱** (야구, 기사 38건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
+- **구자욱** (야구, 기사 39건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
 - **원태인** (야구, 기사 33건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **안세영** (기타 종목, 기사 28건) · 많이 다룬 방향: 경기 결과
-- **손흥민** (축구, 기사 26건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
-- **이강인** (축구, 기사 24건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **손흥민** (축구, 기사 25건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
+- **이강인** (축구, 기사 25건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **이정후** (야구, 기사 17건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **피겨** (기타 종목, 기사 15건)
 - **김민재** (축구, 기사 14건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
@@ -34,7 +34,7 @@
    - 이정효 수원 감독이 반긴 '벤버지'의 K리그행 가능성…"옆에서 숟가락 ... https://isplus.com/article/view/isp202612070201
    - 이정효 "벤투 등 외국인 감독 많이 온다, 韓 지도자 공부해야…반대로 ... https://www.xportsnews.com/article/2226889
    - 이정효의 수원처럼, 실전 기회로 자라는 유망주... K리그 가 가야할 길 [이... https://news.tf.co.kr/read/soccer/2398014.htm
-5. **우승** (언론사 24곳)
+5. **우승** (언론사 23곳)
    - "3년 동안 아내와 거의 떨어져 살았다" FC서울 10년 만의 우승 뒤에 숨겨... http://www.osen.co.kr/article/G1112920410
    - ‘한국과 붙었던 뉴칼레도니아 출신’ 프랑스 월드컵 우승 멤버 카랑뵈... https://www.spotvnews.co.kr/news/articleView.html?idxno=1024058
    - [K리그 시상식] 데뷔 첫해 우승→국가대표→영플레이어상까지! 손정범 ... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553765044
@@ -44,6 +44,8 @@
    - 308억 초대형 계약 탄생, KIA 슈퍼스타도 FA 가 궁금하다…"12시 땡 하면 ... https://www.xportsnews.com/article/2226831
 
 ## 최근 24시간 스포츠 소식
+- "이래서 매번 일찍 교체되는 것" 이강인 '리그 2호 도움·환상 바이시클... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1728071
+- 구자욱, 삼성 떠나 SSG행… KBO 역대 최고액 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1197347
 - '당구 중계도 AI 시대' 대한당구연맹, 세계 최초 당구 중계에 'AI 샷 분석... (thebilliards.kr) https://www.thebilliards.kr/news/articleView.html?idxno=32703
 - 화성FC 대학생 마케터들, 홈경기 행사 기획·청소년쉼터 기부 제안 (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94120
 - 심심이, 청주 중장년 1인 가구 130명 대상 AI 고독사 예방 실증 추진 (abcn.kr) https://www.abcn.kr/news/articleView.html?idxno=95477
@@ -72,5 +74,3 @@
 - '韓 야구 걱정 늘었다' 최정 김하성 KK, 日 160㎞ 투수 돌아온다…"과거... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-08/202612080100046940003492
 - "강인, 유니폼 갖고 싶어!" 레알 마드리드 출신 '월드클래스'도 이강인 ... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1727959
 - 씁쓸한 ‘수상자들만의 잔치’ (sports.khan.co.kr) https://sports.khan.co.kr/article/202612080100016?pt=nv
-- 손흥민 참담한 평가! '손절+방출' 우려 커지나…"SON 기동력 우려 있어,... (xportsnews.com) https://www.xportsnews.com/article/2226908
-- 이정효 "벤투 등 외국인 감독 많이 온다, 韓 지도자 공부해야…반대로 ... (xportsnews.com) https://www.xportsnews.com/article/2226889

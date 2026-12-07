@@ -1,8 +1,8 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-08 00:01 (한국 시간)
+갱신: 2026-12-08 01:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 48건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
-- **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 에 좋은
+- **독감** (질환·증상, 기사 29건) · 많이 다룬 방향: 부작용, 에 좋은
 - **혈압** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은
 - **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 부작용
@@ -18,6 +18,8 @@
 - **커피** (식품·제철, 기사 5건) · 많이 다룬 방향: 먹는 법
 
 ## 최근 24시간 건강 소식
+- 독감 ·RSV·노로 동시 확산…영유아 특히 주의 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261208010046iZM
+- "피곤하고 추위 잘 타요"…계절탓 아닌 '이 질환'? (newsis.com) https://www.newsis.com/view/NISX20261207_0003898768
 - 흉기난동 부려도 입원·치료 ‘공백’⋯강력범죄 예방 ‘구멍’ (kwnews.co.kr) https://www.kwnews.co.kr/article/20261207501285
 - 노보 노디스크, ASH 2026서 희귀혈액 질환 신약 데이터 공개 (kmedinfo.co.kr) http://www.kmedinfo.co.kr/news/articleView.html?idxno=99407
 - [12월 7일 병원계 이모저모⑤]강동성심, 고려대안암, 성빈센트병원 등 ... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510978850
@@ -46,5 +48,3 @@
 - 세종시, 경찰·교통안전공단과 교통사고 사망 예방 체계 구축 (breaknews.com) http://www.breaknews.com/1257501
 - 안재현 근황, 10㎏ 증량 효과 제대로…버건디 니트 꽉 채운 피지컬 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261207517381
 - 사과에 땅콩버터 대신 ‘이것’ 곁들였더니…혈당 걱정 덜어주는 ‘뜻밖... (sedaily.com) https://www.sedaily.com/article/20123844?ref=naver
-- [홍예나의 한방 이야기] 성장기 아이 건강 한 겨울나기 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0700&key=20261208.22013000047
-- ‘ 혈당 스파이크’ 막으려면…단백질부터 먹고 식후 15분 움직이세요 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0700&key=20261208.22012002860

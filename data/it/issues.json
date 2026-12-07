@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-08T00:01:14.759241+09:00",
+ "updated": "2026-12-08T01:08:31.872662+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 53,
+   "count": 54,
    "items": [
+    {
+     "title": "해킹 한 번에… 제조업 ‘셧다운 공포’",
+     "link": "https://www.chosun.com/economy/industry-company/2026/12/08/DVIKKDERIRD37FTRY6JV6XTVFI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-08T00:57:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "잇단 해킹 에 공공부문 보안체계 재점검 시급",
+     "link": "http://www.kwangju.co.kr/article.php?aid=1796656800806095074",
+     "t": "2026-12-08T00:26:00+09:00",
+     "by": "kwangju.co.kr"
+    },
     {
      "title": "[사설] 전례 없는 공소청 정보 해킹 ... 조직 혼란·기강해이 탓 아닌가",
      "link": "https://www.hankookilbo.com/news/article/A2026120714440000554?did=NA",
@@ -22,18 +34,6 @@
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210048",
      "t": "2026-12-07T23:30:00+09:00",
      "by": "dailysecu.com"
-    },
-    {
-     "title": "[사설]LG엔솔 글로벌 15개 공장 동시 셧다운… 해킹 안전지대 없다",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261207/135159201/2",
-     "t": "2026-12-07T23:30:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "'부자 아빠'도 전량 매도...\"암호화폐 AI 해킹 우려\"",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612072323243515",
-     "t": "2026-12-07T23:23:00+09:00",
-     "by": "ytn.co.kr"
     }
    ]
   },
@@ -75,8 +75,14 @@
   },
   {
    "name": "사이버 공격",
-   "count": 17,
+   "count": 18,
    "items": [
+    {
+     "title": "초유의 글로벌 생산망 ‘올스톱’… LG엔솔 사이버 공격에 뚫린 K-제조업...",
+     "link": "https://news-s.kr/view.html?id=L261208004141fcf6",
+     "t": "2026-12-08T00:46:00+09:00",
+     "by": "news-s.kr"
+    },
     {
      "title": "LG엔솔, 사이버 공격에 멈췄던 글로벌 공장 재가동 … 15곳 중 10곳 정상...",
      "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93379",
@@ -100,19 +106,25 @@
      "link": "https://www.khan.co.kr/article/202612072108005",
      "t": "2026-12-07T21:08:00+09:00",
      "by": "khan.co.kr"
-    },
-    {
-     "title": "LG계열사, 사이버 공격에 긴급 보안 점검",
-     "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1556920",
-     "t": "2026-12-07T19:06:00+09:00",
-     "by": "knnews.co.kr"
     }
    ]
   },
   {
    "name": "LG엔솔",
-   "count": 22,
+   "count": 24,
    "items": [
+    {
+     "title": "초유의 글로벌 생산망 ‘올스톱’… LG엔솔 사이버 공격에 뚫린 K-제조업...",
+     "link": "https://news-s.kr/view.html?id=L261208004141fcf6",
+     "t": "2026-12-08T00:46:00+09:00",
+     "by": "news-s.kr"
+    },
+    {
+     "title": "[사설] LG엔솔 생산중단·AI발 암호위기… 사이버 전략 새로 짜야",
+     "link": "https://www.segye.com/newsView/20261207515165?OutUrl=naver",
+     "t": "2026-12-08T00:38:00+09:00",
+     "by": "segye.com"
+    },
     {
      "title": "[사설]LG엔솔 글로벌 15개 공장 동시 셧다운… 해킹 안전지대 없다",
      "link": "https://www.donga.com/news/Opinion/article/all/20261207/135159201/2",
@@ -130,24 +142,12 @@
      "link": "https://www.fnnews.com/news/202612072300234501",
      "t": "2026-12-07T23:03:00+09:00",
      "by": "fnnews.com"
-    },
-    {
-     "title": "LG엔솔 \"글로벌 생산시설 15곳 중 10곳 생산 재개\"",
-     "link": "https://www.mt.co.kr/industry/2026/12/07/2026120722310565424",
-     "t": "2026-12-07T22:32:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "[아주경제 오늘의 뉴스 종합] LG엔솔, 사이버 공격에 공장 셧다운...韓대...",
-     "link": "https://www.ajunews.com/view/20261207214257952",
-     "t": "2026-12-07T21:48:00+09:00",
-     "by": "ajunews.com"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 24,
+   "count": 23,
    "items": [
     {
      "title": "GS네오텍, ‘AWS re:Invent 2026’ GameDay 보안 부문 2·3위, 에이전틱 A...",

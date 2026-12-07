@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:01:14.759241+09:00",
+ "updated": "2026-12-08T01:08:31.872662+09:00",
  "car": [
   {
    "name": "현대차",
@@ -39,8 +39,20 @@
   },
   {
    "name": "자율주행",
-   "count": 23,
+   "count": 22,
    "items": [
+    {
+     "title": "[단독] \"중국산도 허용해 달라\"…테슬라 자율주행 재신청",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881852&plink=ORI&cooper=NAVER",
+     "t": "2026-12-08T01:04:00+09:00",
+     "by": "sbs.co.kr"
+    },
+    {
+     "title": "대동, 자율주행 로봇·드론 기술 과수농업으로 확장",
+     "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76028",
+     "t": "2026-12-08T00:52:00+09:00",
+     "by": "amnews.co.kr"
+    },
     {
      "title": "폴라리스우노, 정관서 자율주행 ·차량공유 사업목적 삭제",
      "link": "https://www.vegannews.co.kr/news/article.html?no=418159",
@@ -58,18 +70,6 @@
      "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1338789",
      "t": "2026-12-07T19:30:00+09:00",
      "by": "incheonilbo.com"
-    },
-    {
-     "title": "[현장칼럼] 테슬라에 밀린 자율주행 , 현대차 탓만일까",
-     "link": "https://www.dt.co.kr/article/12099371?ref=naver",
-     "t": "2026-12-07T18:15:00+09:00",
-     "by": "dt.co.kr"
-    },
-    {
-     "title": "악천후에 해킹까지… 자율주행 차 극한 테스트 현장 가보니",
-     "link": "https://news.mtn.co.kr/article/2026120716361369189",
-     "t": "2026-12-07T17:50:00+09:00",
-     "by": "mtn.co.kr"
     }
    ]
   },
@@ -146,6 +146,42 @@
    ]
   },
   {
+   "name": "로봇",
+   "count": 19,
+   "items": [
+    {
+     "title": "대동, 자율주행 로봇·드론 기술 과수농업으로 확장",
+     "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76028",
+     "t": "2026-12-08T00:52:00+09:00",
+     "by": "amnews.co.kr"
+    },
+    {
+     "title": "중국, 휴머노이드 수출 금지...K-로봇 활로 넓어지나",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123660",
+     "t": "2026-12-08T00:50:00+09:00",
+     "by": "4th.kr"
+    },
+    {
+     "title": "실리콘밸리 동쪽 ‘로봇 거리’ 북적… AI 기술에 제조·시험 역량 더했...",
+     "link": "https://www.chosun.com/economy/tech_it/2026/12/08/45WOCBOTXNDKZHBN77QOPZG2PA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-08T00:35:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "아파트 고령 입주자 위해 로봇-앱 활용 ‘일상 더 편하게’",
+     "link": "https://www.donga.com/news/Economy/article/all/20261207/135157543/2",
+     "t": "2026-12-08T00:31:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "머스크 \"AI·로봇 기업 가치, 美 경제 규모 넘어설 것\"",
+     "link": "https://www.newsis.com/view/NISX20261207_0003898960",
+     "t": "2026-12-08T00:00:00+09:00",
+     "by": "newsis.com"
+    }
+   ]
+  },
+  {
    "name": "스페이스X 합병",
    "count": 9,
    "items": [
@@ -178,42 +214,6 @@
      "link": "http://www.4th.kr/news/articleView.html?idxno=2123653",
      "t": "2026-12-07T22:50:00+09:00",
      "by": "4th.kr"
-    }
-   ]
-  },
-  {
-   "name": "로봇",
-   "count": 17,
-   "items": [
-    {
-     "title": "머스크 \"AI·로봇 기업 가치, 美 경제 규모 넘어설 것\"",
-     "link": "https://www.newsis.com/view/NISX20261207_0003898960",
-     "t": "2026-12-08T00:00:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "대동, 로봇·드론 앞세워 과수농업 시장 본격 공략",
-     "link": "https://www.datanet.co.kr/news/articleView.html?idxno=300974",
-     "t": "2026-12-07T17:22:00+09:00",
-     "by": "datanet.co.kr"
-    },
-    {
-     "title": "네이버 D2SF, 미국 로봇 스타트업 투자...청소부터 물류까지 책임진다",
-     "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260732",
-     "t": "2026-12-07T17:08:00+09:00",
-     "by": "insightkorea.co.kr"
-    },
-    {
-     "title": "전기차 이어 로봇도 중국이 양산 주도권… 현대 차 추격전 시작",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026120714331493247",
-     "t": "2026-12-07T16:42:00+09:00",
-     "by": "newsway.co.kr"
-    },
-    {
-     "title": "연세대 \"로봇· 자율주행 '피지컬 AI' 성공 열쇠는 기초 공학과 안전\"",
-     "link": "https://www.fnnews.com/news/202612071631227256",
-     "t": "2026-12-07T16:33:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   }

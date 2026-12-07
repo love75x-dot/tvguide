@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-08 00:01 (한국 시간)
+갱신: 2026-12-08 01:08 (한국 시간)
 ## 지금 이슈
 1. **경기남부광역철도** (언론사 18곳)
    - 제5차 국가 철도 망안 ' 경기 도 29개 노선' 반영… 지자체 후속 추진 총력 https://www.kpinews.kr/newsView/1065602853593847
@@ -13,23 +13,22 @@
    - 용문~홍천 철도 역세권 개발 밑그림 그린다 https://www.kado.net/news/articleView.html?idxno=2089812
    - [사설] 성과로 이어져야 할 ‘ 철도 오지’ 꼬리표 뗀 강원 https://www.kwnews.co.kr/article/20261207501701
    - 세종 도심 KTX 뚫린다…충청권 대대적 철도 망 확충 https://www.joongang.co.kr/article/25485433
-4. **반영** (언론사 22곳)
+4. **반영** (언론사 23곳)
+   - 철원군 70년 숙원 '경원선 전철 연장', 제5차 국가철도망 계획 반영 http://www.starnewsk.com/news/articleView.html?idxno=61869
    - 제5차 국가 철도 망안 '경기도 29개 노선' 반영… 지자체 후속 추진 총력 https://www.kpinews.kr/newsView/1065602853593847
    - 인천 계양구, 대장홍대선 계양·청라 연장 국가 철도 망 반영 재촉구 http://www.newstown.co.kr/news/articleView.html?idxno=724761
-   - 음성군의회, “중부내륙철도 지선 반영 환영” https://cc.newdaily.co.kr/site/data/html/2026/12/07/2026120750383.html
-5. **코스피** (언론사 17곳)
-   - [금융 직썰] 산타랠리 기대감 높지만…코스피 박스권 탈출은 '안갯속' https://www.ziksir.com/news/articleView.html?idxno=156013
-   - [심층분석] 장중 210포인트 넘게 출렁인 코스피 , 5340 출발부터 5128 저점... https://www.thefairnews.co.kr/news/articleView.html?idxno=96833
-   - 코스피 5,220선 후퇴…개인·외인·기관 '팔자' http://www.yonhapnewstv.co.kr/news/MYH20261207225959Sp2
+5. **코스피** (언론사 18곳)
+   - 코스피 0.34% 하락 5,223…삼성바이오로직스 1.7% 상승·SK스퀘어 3.3% 하... https://www.cbci.co.kr/news/articleView.html?idxno=634203
+   - 코스피 200 ETF·ETN 거래대금 30%↓…인버스 비중 확대 http://www.kjdaily.com/article.php?aid=1796657094694681276
+   - 코스피 하락에도 DL·하림지주·롯데지주 등 지주사 급등 http://www.kjdaily.com/article.php?aid=1796656913694784276
 6. **금리** (언론사 15곳)
+   - 코스피 약세에 국고채 금리 일제히 하락…3년물 연 3.704% http://www.kjdaily.com/article.php?aid=1796656659694692276
    - 에버노스 홀딩스(XRPN) 주가 4.82% 상승…미국 금리 인상 전망 속 XRP 향... https://www.cbci.co.kr/news/articleView.html?idxno=634241
-   - 트럼프 압박·증시 불안에도… 경제학자 84% "연준, 이달 금리 올린다" https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436426
-   - 트럼프 “ 금리 대폭 내려야”…시장은 이번 주 인상 가능성 95% 전망 https://www.radiokorea.com/news/article.php?uid=511777
-7. **증시** (언론사 14곳)
    - 트럼프 압박·증시 불안에도… 경제학자 84% "연준, 이달 금리 올린다" https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436426
 7. **23시간 거래** (언론사 7곳)
    - [사진] 낮에도 나스닥 산다…5개 미국 거래소 ‘23시간 거래’ https://www.joongang.co.kr/article/25485418
    - 美 나스닥 23시간 거래 체제로…韓 증시 영향 촉각 https://www.fntimes.com/html/view.php?ud=202612072022551568179ad43907_18
+   - 미 증시 ‘23시간 거래’ 첫날…서학개미 투자 늘었다 https://www.khan.co.kr/article/202612072018015
 
 ## 신청 마감 임박
 - 2027년 옥천군 공공도서관 기간제 근로자 공개 채용 외 (마감 2026-12-21) https://www.dynews.co.kr/news/articleView.html?idxno=877069
@@ -37,33 +36,33 @@
 - 차바이오텍, 판교에 바이오 창업 거점 구축…연구부터 글로벌 진출까지... (마감 2026-12-31) https://www.e-science.co.kr/news/articleView.html?idxno=141672
 
 ## 최근 24시간 소식
-- 뉴욕증시 하락세 나스닥 1.04%↓...테슬라 11.52% 급락 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=96849
-- “금융시장 현금 메말라 작은 돌 하나에도 출렁출렁” (kmib.co.kr) https://www.kmib.co.kr/article/20261207501806
-- 연준·금통위 ‘입’ 바라보는 시장… 높은 불확실성 땐 ‘양날의 검’ (kmib.co.kr) https://www.kmib.co.kr/article/20261207501811
-- 은퇴 부부, 월 적정 연금은?…'노후준비 부족' 10명 중 7명 (dailian.co.kr) https://www.dailian.co.kr/news/view/1724266/?sc=Naver
-- [속보]비트코인(BTC) 4만6000달러 회복…4만5000달러 방어선 유용성은? (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634242
-- 인천공항 T3·5활주로 검토… 가덕도신공항 2035년 개항 (kmib.co.kr) https://www.kmib.co.kr/article/20261207501819
-- LG엔솔·에코프로비엠 공매도 금액·비중 동반 증가 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796655998694786276
-- 건설주 강세에도 건자재 부진 강원 시멘트업계 회복 불투명 (kado.net) https://www.kado.net/news/articleView.html?idxno=2089839
-- 홍천군, 용문~홍천 광역철도 역세권 개발 밑그림 그린다 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261207500255
-- 용문~홍천 철도 역세권 개발 밑그림 그린다 (kado.net) https://www.kado.net/news/articleView.html?idxno=2089812
-- "GTX-D 원주 연장, 초 광역 수도권 시대 개막" (kado.net) https://www.kado.net/news/articleView.html?idxno=2089816
-- 경원선 전철 철원연장 '수도권 1시간대' 기대 (kado.net) https://www.kado.net/news/articleView.html?idxno=2089817
-- 에버노스 홀딩스(XRPN) 주가 4.82% 상승…미국 금리 인상 전망 속 XRP 향... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634241
-- 두산에너빌리티 주가 0.1% 상승…애프터마켓서 5만원선 회복 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634201
-- [의정칼럼] 70%대 도로 포장률, 철원의 미래를 막고 있다 (kado.net) https://www.kado.net/news/articleView.html?idxno=2089774
-- [살집 말집] 사천선인 '한림풀에버' 84㎡ 4.6억원...'KCC스위첸'보다 1.7... (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=317139
-- [영상] 주식·코인·금 다 떨어진 이유?…오건영 “현금 부족 시대” (kmib.co.kr) https://www.kmib.co.kr/article/20261207501441
-- “이제는 민생안생 지원금 ” 철원군 내년 설날 지급 목표 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261207500942
-- [사설] 중국 경쟁력에 문 닫는 한국 산업단지 (skyedaily.com) https://m.skyedaily.com/news_view.html?ID=315824
-- 수입 원자재 값 급등…수출 호조· 환율 하락 '상쇄' (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1074608
-- [민주영의 마켓 나우] 부부의 은퇴설계엔 한 줄이 더 필요하다 (joongang.co.kr) https://www.joongang.co.kr/article/25485434
-- [사설] 성과로 이어져야 할 ‘ 철도 오지’ 꼬리표 뗀 강원 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261207501701
-- 울산시, 공공기관 유치 대비 '정착지원기금' 구상 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1074582
-- 세종 도심 KTX 뚫린다…충청권 대대적 철도 망 확충 (joongang.co.kr) https://www.joongang.co.kr/article/25485433
-- [자치칼럼]농어촌 기본소득 선정은 끝이 아니라 시작이다! (kwnews.co.kr) https://www.kwnews.co.kr/article/20261205500250
-- ‘빚투’ 한달새 4조 썰물…단일종목 레버리지도 시들 (joongang.co.kr) https://www.joongang.co.kr/article/25485428
-- 투자금 증발할라…시장 덮친 ‘포고’ 심리 (joongang.co.kr) https://www.joongang.co.kr/article/25485430
-- “5극 3특 강원 중부내륙 대한민국의 중심으로” (kwnews.co.kr) https://www.kwnews.co.kr/article/20261207501382
-- [위기의 韓영화①] 지원책 쏟아져도 살아남지 못하는 이유…영화계 "구... (ajunews.com) https://www.ajunews.com/view/20261207155936205
-- [사진] 낮에도 나스닥 산다…5개 미국 거래소 ‘23시간 거래’ (joongang.co.kr) https://www.joongang.co.kr/article/25485418
+- 삼전닉스 반등 기다리고 있는데…뜻밖의 전망 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612080001&t=NN
+- 원전주 혼조…두산에너빌리티 강보합, 한전기술은 애프터마켓서 상승 전... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634211
+- 이 대통령 "관광 산업, 수도권 넘어 지방·일상으로 확대해야" (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2501735
+- 광주공항 국내선 ‘2027년 말 무안 이전’…국가계획안 명문화 (geconomy.co.kr) https://www.geconomy.co.kr/news/article.html?no=326664
+- 광통신주 오름세…대한광통신 8%대↑, 우리넷은 애프터마켓서 더 올라 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634210
+- 미 국채가, FOMC 경계·AI 회사채 팽창 주시하며 강보합 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4448401
+- [패트롤] 고양시-김포시-남양주시-양주시-파주시 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261208022399971
+- 삼성전자·SK하이닉스 약세에 반도체 인버스 ETF·ETN 강세 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796658002694685276
+- [워싱턴 하늘] 두 자녀의 미국 사립학교 경험을 통해 본 '학교 선택권' (newspim.com) https://www.newspim.com/news/view/20261208000003
+- [주식 매매 상위 종목 및 환율 ] 2026년 12월 7일자 (chosun.com) https://www.chosun.com/economy/stock-finance/2026/12/08/P7LZPCMU2JGRRGYFMIDL573P5Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- [기고] 신청에 앞서 권리를 챙기는 복지 (kmib.co.kr) https://www.kmib.co.kr/article/20261207501509
+- 보안주 상한가 행렬…인스피언·아톤 애프터마켓까지 강세 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634207
+- 자산운용사 3분기 순이익 93.5% 급감…10곳 중 6곳 적자 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796657500694788276
+- 서울 집값 95주 만에 하락… 토허제 해제론 고개 (chosun.com) https://www.chosun.com/economy/real_estate/2026/12/08/FNVLCWWQSJAH7BAY7YXWOPF66Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 놀리고 있는 농지·임야·나대지 등 비사업용 토지 2028년부터 ‘양도세... (chosun.com) https://www.chosun.com/economy/economy_general/2026/12/08/4SY4UE6Z6VCH3HMNH74RWDGOU4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- [머니 컨설팅]종부세, 집값만으로 결정되지 않는다 (donga.com) https://www.donga.com/news/Economy/article/all/20261207/135157056/2
+- 뉴욕증시, 장 초반 하락…합병 결렬에 테슬라 11.93% 급락 (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=102782
+- “지수추종 상품 매달 적립, 韓-美 ETF 장기 투자가 최선” (donga.com) https://www.donga.com/news/Economy/article/all/20261207/135158119/2
+- 한컴위드·아톤·에스피소프트 회전율 100% 돌파 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796657160694785276
+- [사설] 사상 최대 예산 잉크도 안 말랐는데 추경 저울질 하나 (joongang.co.kr) https://www.joongang.co.kr/article/25485465
+- 코스피 0.34% 하락 5,223…삼성바이오로직스 1.7% 상승·SK스퀘어 3.3% 하... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634203
+- 코스피 200 ETF·ETN 거래대금 30%↓…인버스 비중 확대 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796657094694681276
+- 코스피 하락에도 DL·하림지주·롯데지주 등 지주사 급등 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796656913694784276
+- 코스피 약세에 국고채 금리 일제히 하락…3년물 연 3.704% (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796656659694692276
+- 디셈버앤컴퍼니, ‘핀트 자산배분’ 10년 성과 공개 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612080018003?pt=nv
+- 철원군 70년 숙원 '경원선 전철 연장', 제5차 국가철도망 계획 반영 (starnewsk.com) http://www.starnewsk.com/news/articleView.html?idxno=61869
+- 낮에도 '미장' 정규거래소서…서학개미 편해졌지만 '얇은 호가' 주의 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01092246645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 대원전선 7일 5.08% 상승 마감…기관 61억8000만원 순매수 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=418188
+- 달러-원, 뉴욕장서 1,310원 초반대 거래 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4448399
+- [시론] 사람 대신 AI 찾는 아이들 마음건강 괜찮을까 (joongang.co.kr) https://www.joongang.co.kr/article/25485451

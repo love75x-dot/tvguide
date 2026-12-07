@@ -27,7 +27,8 @@
    - 트럼프 “ 금리 대폭 내려야”…시장은 이번 주 인상 가능성 95% 전망 https://www.radiokorea.com/news/article.php?uid=511777
 7. **증시** (언론사 14곳)
    - 트럼프 압박·증시 불안에도… 경제학자 84% "연준, 이달 금리 올린다" https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436426
-   - [미국 특징주] 모간스탠리 "12월 FOMC, 증시 반등의 마지막 관문…강세로... https://www.newspim.com/news/view/20261207001221
+7. **23시간 거래** (언론사 7곳)
+   - [사진] 낮에도 나스닥 산다…5개 미국 거래소 ‘23시간 거래’ https://www.joongang.co.kr/article/25485418
    - 美 나스닥 23시간 거래 체제로…韓 증시 영향 촉각 https://www.fntimes.com/html/view.php?ud=202612072022551568179ad43907_18
 
 ## 신청 마감 임박

@@ -1,19 +1,21 @@
 {
- "updated": "2026-12-07T14:08:30.350786+09:00",
+ "updated": "2026-12-07T15:10:49.339435+09:00",
  "hot": [
   {
-   "name": "싼타페",
-   "count": 22,
-   "prev": 7,
-   "rise": 24,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "X5",
-   "count": 21,
+   "count": 24,
    "prev": 32,
    "rise": 108,
+   "moto": false,
+   "why": [
+    "출시"
+   ]
+  },
+  {
+   "name": "싼타페",
+   "count": 23,
+   "prev": 7,
+   "rise": 24,
    "moto": false,
    "why": [
     "출시"
@@ -28,6 +30,16 @@
    "why": []
   },
   {
+   "name": "쏘렌토",
+   "count": 7,
+   "prev": 4,
+   "rise": -2,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
+  },
+  {
    "name": "아이오닉 5",
    "count": 7,
    "prev": 7,
@@ -40,6 +52,16 @@
    ]
   },
   {
+   "name": "모델 Y",
+   "count": 6,
+   "prev": 8,
+   "rise": 7,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
+  },
+  {
    "name": "아반떼",
    "count": 6,
    "prev": 6,
@@ -48,20 +70,10 @@
    "why": []
   },
   {
-   "name": "쏘렌토",
-   "count": 5,
-   "prev": 4,
+   "name": "K5",
+   "count": 3,
+   "prev": 0,
    "rise": -2,
-   "moto": false,
-   "why": [
-    "판매 1위"
-   ]
-  },
-  {
-   "name": "모델 Y",
-   "count": 5,
-   "prev": 7,
-   "rise": 7,
    "moto": false,
    "why": [
     "판매 1위"
@@ -76,21 +88,13 @@
    "why": []
   },
   {
-   "name": "911",
+   "name": "GV90",
    "count": 2,
-   "prev": 0,
-   "rise": -7,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "K5",
-   "count": 2,
-   "prev": 0,
-   "rise": -2,
+   "prev": 15,
+   "rise": -1,
    "moto": false,
    "why": [
-    "판매 1위"
+    "출시"
    ]
   }
  ],
@@ -112,14 +116,6 @@
    "moto": false
   },
   {
-   "name": "싼타페",
-   "status": "out",
-   "date": "2026-12-03",
-   "title": "현대차 , '더 뉴 싼타페' 티저 공개… 신차 '출격준비'",
-   "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732744",
-   "moto": false
-  },
-  {
    "name": "포터",
    "status": "out",
    "date": "2026-12-03",
@@ -136,11 +132,11 @@
    "moto": false
   },
   {
-   "name": "레이",
+   "name": "싼타페",
    "status": "out",
    "date": "2026-12-07",
-   "title": "' 출시 15년차' 기아 레이, 여전히 잘 팔리는 이유는...",
-   "link": "http://autotimes.co.kr/detail.php?number=690232&thread=27",
+   "title": "현대차그룹, 美에 EREV 출시 준비… 싼타페·GV70·텔루라이드 투입",
+   "link": "https://www.mediawatch.kr/news/article.html?no=262039",
    "moto": false
   },
   {

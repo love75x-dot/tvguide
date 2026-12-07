@@ -1,50 +1,50 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-07 14:08 (한국 시간)
+갱신: 2026-12-07 15:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 46건) · 많이 다룬 방향: 효능, 부작용, 에 좋은, 먹는 법
-- **독감** (질환·증상, 기사 29건) · 많이 다룬 방향: 부작용, 에 좋은
+- **혈당** (질환·증상, 기사 47건) · 많이 다룬 방향: 효능, 에 좋은, 부작용, 먹는 법
+- **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 에 좋은
 - **혈압** (질환·증상, 기사 27건) · 많이 다룬 방향: 부작용, 먹는 법
+- **단백질** (영양제, 기사 10건) · 많이 다룬 방향: 부작용
 - **콜레스테롤** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
-- **단백질** (영양제, 기사 9건) · 많이 다룬 방향: 부작용
 - **고혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 에 좋은
 - **염증** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
-- **다이어트** (운동·생활, 기사 7건)
+- **코로나** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 효능
 - **당뇨** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
-- **코로나** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 효능
+- **다이어트** (운동·생활, 기사 6건)
+- **유방암** (질환·증상, 기사 6건)
 - **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 에 좋은
 - **커피** (식품·제철, 기사 6건) · 많이 다룬 방향: 먹는 법, 효능
-- **유방암** (질환·증상, 기사 5건)
-- **폐암** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 - **감기** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
+- **폐암** (질환·증상, 기사 4건)
 
 ## 최근 24시간 건강 소식
-- 정관장, 대사 건강 관리 시장 공략…홍삼·홍국·코엔자임Q10 결합 제품... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=215703
-- 안전관리자가 농가 찾아 위험요인 점검… 충북 제천시 농작업 안전 조례 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1115885
-- [신제품] 정관장, 대사 건강 관리 브랜드 '레드써클' 출시 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=305395
-- 퓨젠바이오 세포랩, 1형 소아당뇨 환아 지원 기부 캠페인 전개 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612071404314017204ead0791_12
-- 중증 당뇨병 요양비 지원 확대…휴온스 '디아콘 P8' 할인 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172393&ref=naverpc
-- [클릭! 자치뉴스] 강서구, 맞춤형 건강 관리 지원 ‘서울체력장 강서센터... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026120713540003738?did=NA
-- 다이어트 열쇠는 식탁·수면 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3085825
-- [반려동물 건강이야기] 발치가 능사 아니야...반려동물 치과치료도 치아... (k-health.com) https://www.k-health.com/news/articleView.html?idxno=102678
-- 인하대병원, 인천권역심뇌혈관 질환 센터 3년 간 재지정 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10961382?ref=naver
-- [위클리오늘] ' 운동 화로 살리는 골목상권'...양평군, 체육·문화로 지역... (weeklytoday.com) http://www.weeklytoday.com/news/articleView.html?idxno=804764
-- 살 빼려고 시작한 '저탄고지' 식단… 오히려 염증 유발한다고? (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71083
-- 안동병원, 경북 심뇌혈관 질환 의료기관 협력 강화 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1432865
-- 태안교육청-청소년범죄예방위원 태안지역연합회, 겨울나기 물품 전달 (chungnamilbo.co.kr) http://www.chungnamilbo.co.kr/news/articleView.html?idxno=925298
-- 인천권역심뇌혈관 질환 센터 재지정…2년 연속 우수센터 선정 (whosaeng.com) http://www.whosaeng.com/175967
-- 심뇌혈관 질환 골든타임 사수… 안동병원, 환자 연계 방안 모색 (segye.com) https://www.segye.com/newsView/20261207509543?OutUrl=naver
-- 음성군, 제1형 당뇨병 환자 기기값 덜어준다 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1115904
-- 의료기관 내 슈퍼박테리아 감염 차단 '항균동' 효과 (doctorsnews.co.kr) https://www.doctorsnews.co.kr/news/articleView.html?idxno=200441
-- 서부발전, 발전기 7기 예방 정비 완료… 겨울철 전력수급 대비 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3455328
-- 인하대병원, 복지부 인천권역심뇌혈관 질환 센터 2029년까지 재지정 (segye.com) https://www.segye.com/newsView/20261207509790?OutUrl=naver
-- [요즘, 건강 ] 겨울철 홍조에 뾰루지까지…'주사 피부염' 주의보 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=891157
-- 비만‧당뇨병 치료제 '리라글루티드', 오십견 치료에도 활용 가능 (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60300
-- 강화, 덕적 이어 백령까지…AI 만성 질환 협진 플랫폼 '속도' (doctorsnews.co.kr) https://www.doctorsnews.co.kr/news/articleView.html?idxno=200444
-- [굿모닝! 7일 식품 업계 소식] CJ제일제당·오뚜기·풀무원·KGC·하이트진... (goodkyung.com) https://www.goodkyung.com/news/articleView.html?idxno=294260
-- 2030 암 경험자들에게 듣는 현실…"병원 갈 연차도 없어" (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81180
-- 식후 혈당 관리 에 물보다 채소 착즙주스가 효과적 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10961358?ref=naver
-- 무안군, 유해인자 노출 근로자 건강진단 (newspim.com) https://www.newspim.com/news/view/20261207000729
-- 비만약이 오십견에도?…'삭센다 성분' 새 치료 가능성 확인 (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/07/2026120710055749508
-- 다올투자증권 "피엔케이피부임상연구센타, 영업 레버리지 구간" (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=730918
-- 무안군, 유해인자 노출 근로자 건강관리 강화…직업성 질환 예방 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=569381
-- 안동병원, 심뇌혈관 질환 환자 이송·진료 협력 강화 (kbmaeil.com) https://www.kbmaeil.com/article/20261207500366
+- [롱제비티] 무릎 아파 운동 배웠는데···여전히 계단 오르기 힘든 이유 (womaneconomy.co.kr) https://www.womaneconomy.co.kr/news/articleView.html?idxno=262019
+- 단백질 경쟁, '몇 g'에서 '먹기 좋은 설계'로 (cooknchefnews.com) https://cooknchefnews.com/news/view/1065580230946589
+- 비만 치료의 새 근거 제시한 칠곡 경북대병원 송지은 교수...국제학술대... (pressian.com) https://www.pressian.com/pages/articles/2026120714144296757?utm_source=naver&utm_medium=search
+- 고령군, 겨울철 취약계층 건강 지키고 학교 밖 청소년 새 출발 응원 (pressian.com) https://www.pressian.com/pages/articles/2026120713444793720?utm_source=naver&utm_medium=search
+- 밥 먹기 전 채소주스 한 잔…식후 혈당 상승 완화에 도움 (segye.com) https://www.segye.com/newsView/20261207509018?OutUrl=naver
+- 동대문구, 국제위러브유운동본부·한국 건강 관리협회 서울동부지부·김재... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=323970
+- 영주시, 겨울철 '한랭 질환 응급실 감시체계' 가동… 한파 대비 '총력' (eroun.net) https://www.eroun.net/news/articleView.html?idxno=97815
+- X염색체 연관 저인산혈증, 성장 후에도 치료 지속…'크리스비타' 급여 ... (medipana.com) https://www.medipana.com/news/articleView.html?idxno=423550
+- 김용진 넥스타 연구 원장, 디자인학자서 지역정책 연구 자로 변신… 포항에... (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=889801
+- 고려대 안암병원, 국내 첫 ‘좌각영역 제세동기’ 시술 성공 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612070172
+- 오래 앓은 섭식장애도 외래치료 후 개선…유병 기간 따른 차이 뚜렷하지... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=629915
+- 연 1회 건강보험 스케일링 혜택, 이달 31일 소멸…성인 70% 이상 미수검 (widedaily.com) https://www.widedaily.com/news/articleView.html?idxno=305826
+- 무안군, 소음·분진·야간작업 등 '유해인자 노출 근로자 특수건강진단... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=518229
+- 원주시보건소 ‘한파 대비 취약계층 방문 건강 관리’ (kwnews.co.kr) https://www.kwnews.co.kr/article/20261207500827
+- "그냥 생얼로 나간다"…배두나, 매일 20km씩 걷는 이유 [건강!톡] (hankyung.com) https://www.hankyung.com/article/202612074044H
+- 네추럴라이즈, 눈 건강 신제품 '루테인 지아잔틴 아스타잔틴 20:6' 선보여 (ikunkang.com) https://www.ikunkang.com/news/articleView.html?idxno=51974
+- 서부발전, 겨울철 전력수급 대비…설비 고장 예방 375건 완료 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=891192
+- 인하대병원 인천권역심뇌혈관 질환 센터, 2029년까지 운영 연장 (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=245327
+- 열량 낮고 비타민 가득...겨울에 챙겨 먹으면 더 좋은 '의외의 채소' (wikitree.co.kr) https://www.wikitree.co.kr/articles/1180975
+- 당뇨병 신약 연구서 출발한 세포랩, 1형 당뇨병 환아 돕는다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02587926645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 제주 화장품·감귤 가공 식품 베트남 공략… 하노이에 전용 판매거점 개... (fnnews.com) https://www.fnnews.com/news/202612071416444381
+- 밤을 샌 후 운동 , '기억력 개선에 큰 효과 ' (whosaeng.com) http://www.whosaeng.com/175972
+- “20년 전보다 지금이 더 젊다”...56세 조혜련이 '안 먹는다는 것' 3가... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1180935
+- 안동병원, 심뇌혈관 질환 골든타임 확보 '지역 의료협력 강화' (imaeil.com) https://www.imaeil.com/page/view/2026120714034439015
+- 비만·당뇨병 치료제 리라글루티드, 쥐 오십견 모델서 어깨 운동 범위 ... (inews24.com) http://www.inews24.com/view/2034565
+- 루게릭병 관련 ' 운동 과 수명의 역U자형 패턴', 루게릭병 떠나 '통용' (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60303
+- 휴온스, 당뇨병 요양비 지원 확대 맞춰 디아콘 P8 할인 판매 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=511703
+- [나눔 트렌드] 랩도리, 아동용 영양제 985개 기부…지역 아동 영양 지원... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=157656
+- 강서구, 구민의 체력 관리 와 만성질환 예방을 돕기 위해 '서울체력장 강... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=323959
+- 청도군, 겨울철 뇌졸중 예방교육…군민 건강 지킨다 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=732618

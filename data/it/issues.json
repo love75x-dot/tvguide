@@ -1,46 +1,58 @@
 {
- "updated": "2026-12-08T04:10:56.535085+09:00",
+ "updated": "2026-12-08T05:08:35.499192+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 54,
+   "count": 55,
    "items": [
     {
-     "title": "[시대의눈/정혜진] 피해 기업에만 묻는 ' 해킹 책임'",
-     "link": "https://www.sidae.com/article/2026120715205625693",
-     "t": "2026-12-08T04:00:00+09:00",
-     "by": "sidae.com"
+     "title": "NHN클라우드는 GPU 드라이버 뚫려 해킹 … AI 소프트웨어 보안 ‘비상’",
+     "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/08/20261208002002?wlog_tag3=naver",
+     "t": "2026-12-08T05:02:00+09:00",
+     "by": "seoul.co.kr"
     },
     {
-     "title": "해킹 한 번에… 제조업 ‘셧다운 공포’",
-     "link": "https://www.chosun.com/economy/industry-company/2026/12/08/DVIKKDERIRD37FTRY6JV6XTVFI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-08T00:57:00+09:00",
-     "by": "chosun.com"
+     "title": "LG엔솔 공장도 해킹에 멈췄다…제조업 경쟁력의 새 변수 '사이버 보안'",
+     "link": "https://magazine.hankyung.com/business/article/202612085255b",
+     "t": "2026-12-08T05:01:00+09:00",
+     "by": "magazine.hankyung.com"
     },
     {
-     "title": "잇단 해킹 에 공공부문 보안체계 재점검 시급",
-     "link": "http://www.kwangju.co.kr/article.php?aid=1796656800806095074",
-     "t": "2026-12-08T00:26:00+09:00",
-     "by": "kwangju.co.kr"
+     "title": "기관단총 들고 24시간 쏜다…전세계 뚫는 대 해킹 시대",
+     "link": "https://www.joongang.co.kr/article/25485498",
+     "t": "2026-12-08T05:00:00+09:00",
+     "by": "joongang.co.kr"
     },
     {
-     "title": "[사설] 전례 없는 공소청 정보 해킹 ... 조직 혼란·기강해이 탓 아닌가",
-     "link": "https://www.hankookilbo.com/news/article/A2026120714440000554?did=NA",
-     "t": "2026-12-08T00:10:00+09:00",
-     "by": "hankookilbo.com"
+     "title": "해킹 한 번에 글로벌 배터리 생산망 마비…LG엔솔 10곳 재가동",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9308",
+     "t": "2026-12-08T04:46:00+09:00",
+     "by": "moneystorm.kr"
     },
     {
-     "title": "NHN클라우드 해킹에 악용된 GPU 드라이버 취약점 …KISA, 엔비디아 취약점 ...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210050",
-     "t": "2026-12-07T23:46:00+09:00",
-     "by": "dailysecu.com"
+     "title": "생산현장 덮친 ‘해킹 공포’… 확산 막으려 전산망 끊고 공장 셧다운",
+     "link": "https://www.donga.com/news/Economy/article/all/20261208/135159240/2",
+     "t": "2026-12-08T04:32:00+09:00",
+     "by": "donga.com"
     }
    ]
   },
   {
    "name": "유출",
-   "count": 41,
+   "count": 38,
    "items": [
+    {
+     "title": "행복 ICT, 서버 침해로 개인정보 유출 정황 발생",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42097",
+     "t": "2026-12-08T05:00:00+09:00",
+     "by": "globale.co.kr"
+    },
+    {
+     "title": "부산 공공기관 보안 경고등···디자인진흥원·시설공단 개인정보 유출 ...",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42095",
+     "t": "2026-12-08T04:44:00+09:00",
+     "by": "globale.co.kr"
+    },
     {
      "title": "행복ICT, 서버 침해···세종·김포로컬푸드 유출 정황",
      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028574",
@@ -58,18 +70,6 @@
      "link": "http://www.yonhapnewstv.co.kr/news/MYH20261207231128yKW",
      "t": "2026-12-07T23:12:00+09:00",
      "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "부산시설공단 해킹 …공영주차장 이용객 차량번호·신용카드 번호 유출 ...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210046",
-     "t": "2026-12-07T22:52:00+09:00",
-     "by": "dailysecu.com"
-    },
-    {
-     "title": "[단독] 부산디자인진흥원 아시아디자인플랫폼 해킹 … 개인정보 유출 확인...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210045",
-     "t": "2026-12-07T22:40:00+09:00",
-     "by": "dailysecu.com"
     }
    ]
   },
@@ -111,8 +111,98 @@
   },
   {
    "name": "보안",
-   "count": 24,
+   "count": 28,
    "items": [
+    {
+     "title": "일론머스크, \"비트코인 보안 우려할 필요 없어\"",
+     "link": "https://www.khgames.co.kr/news/articleView.html?idxno=311149",
+     "t": "2026-12-08T05:08:00+09:00",
+     "by": "khgames.co.kr"
+    },
+    {
+     "title": "NHN클라우드는 GPU 드라이버 뚫려 해킹 … AI 소프트웨어 보안 ‘비상’",
+     "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/08/20261208002002?wlog_tag3=naver",
+     "t": "2026-12-08T05:02:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "LG엔솔 공장도 해킹에 멈췄다…제조업 경쟁력의 새 변수 '사이버 보안'",
+     "link": "https://magazine.hankyung.com/business/article/202612085255b",
+     "t": "2026-12-08T05:01:00+09:00",
+     "by": "magazine.hankyung.com"
+    },
+    {
+     "title": "부산 공공기관 보안 경고등···디자인진흥원·시설공단 개인정보 유출 ...",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42095",
+     "t": "2026-12-08T04:44:00+09:00",
+     "by": "globale.co.kr"
+    },
+    {
+     "title": "양자컴퓨터 공포에 비트코인 급락… 보안 강화와 사토시 물량 동결 논쟁",
+     "link": "https://www.tokenpost.kr/news/cryptocurrency/450911",
+     "t": "2026-12-08T01:26:00+09:00",
+     "by": "tokenpost.kr"
+    }
+   ]
+  },
+  {
+   "name": "암호",
+   "count": 16,
+   "items": [
+    {
+     "title": "암호 죄다 깨는 ‘공포의 해커’…다음엔 당신 계좌 노린다",
+     "link": "https://www.joongang.co.kr/article/25485480",
+     "t": "2026-12-08T05:00:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "\"앤트로픽·구글도 중단\" 美안보국 'AI 암호 연구' 제동…中 웃고 있다?",
+     "link": "https://www.mt.co.kr/tech/2026/12/08/2026120717532436155",
+     "t": "2026-12-08T05:00:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "[글로벌 비즈 브리핑] 美 \"AI 암호 연구 멈춰라\"...초강력 규제도? 外",
+     "link": "https://biz.sbs.co.kr/article_hub/20000351321?division=NAVER",
+     "t": "2026-12-08T04:56:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
+    {
+     "title": "“공개키 노출된 비트코인 690만개, 암호 뚫리면 다 털릴수도”",
+     "link": "https://www.donga.com/news/Economy/article/all/20261208/135159248/2",
+     "t": "2026-12-08T04:32:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "나토 \"AI 암호 해독 위협 극도로 심각\"",
+     "link": "https://www.fnnews.com/news/202612080328284286",
+     "t": "2026-12-08T03:43:00+09:00",
+     "by": "fnnews.com"
+    }
+   ]
+  },
+  {
+   "name": "비트코인",
+   "count": 13,
+   "items": [
+    {
+     "title": "일론머스크, \"비트코인 보안 우려할 필요 없어\"",
+     "link": "https://www.khgames.co.kr/news/articleView.html?idxno=311149",
+     "t": "2026-12-08T05:08:00+09:00",
+     "by": "khgames.co.kr"
+    },
+    {
+     "title": "“공개키 노출된 비트코인 690만개, 암호 뚫리면 다 털릴수도”",
+     "link": "https://www.donga.com/news/Economy/article/all/20261208/135159248/2",
+     "t": "2026-12-08T04:32:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "해시 기반 서명 SHRINCS, 리퀴드에서 시연… AI 암호 위협에 비트코인 대...",
+     "link": "https://www.wikitree.co.kr/articles/1181201",
+     "t": "2026-12-08T03:12:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "양자컴퓨터 공포에 비트코인 급락… 보안 강화와 사토시 물량 동결 논쟁",
      "link": "https://www.tokenpost.kr/news/cryptocurrency/450911",
@@ -120,100 +210,10 @@
      "by": "tokenpost.kr"
     },
     {
-     "title": "GS네오텍, ‘AWS re:Invent 2026’ GameDay 보안 부문 2·3위, 에이전틱 A...",
-     "link": "https://sports.khan.co.kr/article/202612080031003?pt=nv",
-     "t": "2026-12-08T00:32:00+09:00",
-     "by": "sports.khan.co.kr"
-    },
-    {
-     "title": "소프트프릭, AI 모델 정보 노출 진단 특허 5건 등록…API 보안 에서 AI 인...",
-     "link": "https://www.venturesquare.net/1134806/",
-     "t": "2026-12-07T22:27:00+09:00",
-     "by": "venturesquare.net"
-    },
-    {
-     "title": "에버스핀, 보안 원천기술로 해외 로열티 창출…‘300만불 수출의 탑’ ...",
-     "link": "https://www.venturesquare.net/1134803/",
-     "t": "2026-12-07T22:24:00+09:00",
-     "by": "venturesquare.net"
-    },
-    {
-     "title": "AI 암호 연구 인력까지 검증…빅테크에 ‘ 보안 인가’ 빗장",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04119686645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-07T21:02:00+09:00",
-     "by": "edaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "게임",
-   "count": 18,
-   "items": [
-    {
-     "title": "“한복, 중국 전통복장이죠?” 게임 속 AI 까지 한복공정…논란되자 말 ...",
-     "link": "https://www.seoul.co.kr/news/society/2026/12/07/20261207500279?wlog_tag3=naver",
-     "t": "2026-12-07T22:29:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "“한복은 중국 전통복장” 中 게임 속 캐릭터 황당 답변…논란되자 말 ...",
-     "link": "https://www.seoul.co.kr/news/society/2026/12/07/20261207500279?wlog_tag3=naver",
-     "t": "2026-12-07T22:29:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "[ 게임 앤 플랫폼] 연말 게임 업계 신작 체험·콘텐츠 공개…국내외 게임 ...",
-     "link": "https://www.seoultimes.news/news/article.html?no=2000103214",
-     "t": "2026-12-07T21:09:00+09:00",
-     "by": "seoultimes.news"
-    },
-    {
-     "title": "소송에 제재에 몇년씩 허송세월…\"이겨도 진 게임\" 기업들 한숨",
-     "link": "https://www.hankyung.com/article/202612074206g",
-     "t": "2026-12-07T20:01:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "KT, AI 모델 '믿:음' 방탈출 게임 공개...오프라인 고객 접점↑",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891318",
-     "t": "2026-12-07T19:40:00+09:00",
-     "by": "hansbiz.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "반도체",
-   "count": 15,
-   "items": [
-    {
-     "title": "브로드컴, 9일 분기 실적 공개…AI 반도체 매출 217억 달러 기대",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850723",
-     "t": "2026-12-07T21:26:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "폴리실리콘 넘어 반도체 공정 전반으로… OCI, 소재 사업 체질 바꾼다",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363924",
-     "t": "2026-12-07T19:46:00+09:00",
-     "by": "biztribune.co.kr"
-    },
-    {
-     "title": "메모리 품귀에 반도체 전략도 바뀐다…용량 줄이고 설계 구조 다변화",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=2026120716240587060ecbf9426b_23",
-     "t": "2026-12-07T19:30:00+09:00",
-     "by": "thebigdata.co.kr"
-    },
-    {
-     "title": "삼성전자, 전력 반도체 파운드리 속도 조절…메모리 역량 집중",
-     "link": "https://www.g-enews.com/view.php?ud=202612071904492035fbbec65dfb_1",
-     "t": "2026-12-07T19:08:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "그늘 드리우는 ' 반도체 슈퍼사이클'…오픈AI·엔비디아·솔리다임 연이...",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905758",
-     "t": "2026-12-07T18:52:00+09:00",
-     "by": "newsworks.co.kr"
+     "title": "비트코인 덮친 AI·양자컴퓨터 공포…암호체계 개편 난항",
+     "link": "http://www.kjdaily.com/article.php?aid=1796656305694691276",
+     "t": "2026-12-08T00:14:00+09:00",
+     "by": "kjdaily.com"
     }
    ]
   }

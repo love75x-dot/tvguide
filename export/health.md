@@ -1,12 +1,12 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-08 04:10 (한국 시간)
+갱신: 2026-12-08 05:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 48건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **혈당** (질환·증상, 기사 49건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **독감** (질환·증상, 기사 30건) · 많이 다룬 방향: 부작용, 에 좋은
 - **혈압** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은
+- **당뇨** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용
 - **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 부작용
-- **당뇨** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용
 - **고혈압** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 에 좋은
 - **다이어트** (운동·생활, 기사 7건)
 - **코로나** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 효능
@@ -18,6 +18,13 @@
 - **홍삼** (영양제, 기사 5건)
 
 ## 최근 24시간 건강 소식
+- 껍질째 먹을까, 갈아 마실까…사과 영양 살려 제대로 먹는 법 (segye.com) https://www.segye.com/newsView/20261124516995?OutUrl=naver
+- 동작, 희귀 질환 자에 의료비 지원 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/seoul_local/news_seoul/2026/12/08/20261208019002?wlog_tag3=naver
+- 살 빠지고 혈당 오르자 4년간 당뇨 탓…췌장암 4기 진단 2시간 만에 숨졌... (segye.com) https://www.segye.com/newsView/20261208501039?OutUrl=naver
+- [겨울엔 이거지] 나홀로 집에?…집순이·집돌이 건강 지키는 필수 영양... (dailian.co.kr) https://www.dailian.co.kr/news/view/1724038/?sc=Naver
+- 치료 막막한 희귀 질환 ‘1465개’⋯진단·관리 인프라 개선 가속도[희귀... (etoday.co.kr) https://www.etoday.co.kr/news/view/2653890
+- “있지만 못 쓰는 신약”…애타는 췌장암 환자들, 결국 韓 뜬다 (joongang.co.kr) https://www.joongang.co.kr/article/25485497
+- “몸 가벼워진다”… 안세영이 아침마다 먹는 ‘달걀과 빵’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/07/2026120702722.html
 - 어르신들 내년부터 '고면역 독감 백신' 맞는다 (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/08/2026120719514720080
 - “차라리 설탕 먹는 게 낫다”… ‘제로 콜라’ 경고하는 의사, 이유는... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/07/2026120702612.html
 - 정상 체중 아이라도 5명 중 1명 이상지질혈증… 식습관 관리 필요 (kmib.co.kr) https://www.kmib.co.kr/article/20261207501567
@@ -41,10 +48,3 @@
 - 그냥 독감 인 줄 알았는데 “5주 만에 숨졌다”…30대 여성 목숨 앗아간... (sedaily.com) https://www.sedaily.com/article/20123865?ref=naver
 - '60세' 박중훈, 흰머리 없는 빽빽한 검은머리 비결 "염색 NO, 父 좋은 유... (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-07/202612070100046030003435
 - 여수광양항만공사, '중대재해 예방 ·한랭 질환 대비'... 건설현장 안전 ... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=518349
-- 수면 양말 신고 자면 혈액순환 잘 된다?... "더 많이 잘 수 있다" [팩트... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71108
-- 음성군, 제1형 당뇨병 환자 관리 기기 구입비 지원 (cc.newdaily.co.kr) https://cc.newdaily.co.kr/site/data/html/2026/12/07/2026120750361.html
-- “ 혈당 관리 만 하면 되는 줄 알았는데”…50세 이후 ‘이 병’에 주목한... (sedaily.com) https://www.sedaily.com/article/20123861?ref=naver
-- 오메가3 먹으면 심근경색 예방?…불안 자극 홈쇼핑 법정제재 (dailian.co.kr) https://www.dailian.co.kr/news/view/1724287/?sc=Naver
-- 혈당 데이터 속 위험신호…중증 저 혈당 환자 생명 구했다 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=102689
-- 약물 전달 플랫폼 ‘혁신’… 의약품 효능 ·안전·사용편의 높인다 [기... (kyeongin.com) https://www.kyeongin.com/article/1776182
-- 휴온스 "중증 당뇨병 환자 지원 확대 환영...'디아콘 P8' 할인 판매" (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=363902

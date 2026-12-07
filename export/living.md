@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-08 04:10 (한국 시간)
+갱신: 2026-12-08 05:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 369건) · 많이 다룬 방향: 절약, 추천
 - **난방** (계절 살림, 기사 50건) · 많이 다룬 방향: 절약
@@ -38,6 +38,7 @@
 - 할인행사: 쓱데이(~2027-02-19), 블프, 십일절, 코세페, 넾다세일
 
 ## 최근 리빙 소식
+- " 세탁 기 열었더니 빨래가 휴지 범벅"…이렇게 해결하세요 (ajunews.com) https://www.ajunews.com/view/20261207165602493
 - 고려아연 온산제련소, 온산농협과 '사랑의 김장 김치 나눔'…1000포기 전... (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=325265
 - "따뜻한 겨울나기"···대우건설, '고척1동 사랑의 김장 나눔' 봉사 활... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2501663
 - 중구 중앙동 청년회, 취약계층에 김장 350포기 전달 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1074566
@@ -57,7 +58,6 @@
 - 대구 북구, 취약계층 700가구에 난방 비 7000만원 지원 (bzeronews.com) https://www.bzeronews.com/news/articleView.html?idxno=826447
 - 대구 서구여성단체협의회, 사랑의 김장 나눔 행사 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=567595
 - 군위군, 경로당 216곳에 김장 김치 2500㎏ 전달 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=567585
-- 충북도의회 예결위, 2027년도 충북교육청 본청 예산안 집중 심사 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2501692
 
 ## 최근 방송 레시피 기사
 - 전문점 안 가도 됩니다…대박난 레시피 액기스만 담은 수육 '황금 레시피 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1172233

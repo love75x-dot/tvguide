@@ -1,18 +1,18 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-08 04:10 (한국 시간)
+갱신: 2026-12-08 05:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **현대차** (언론사 28곳)
    - 넥센타이어· 현대차 , 금형 제작 전 AI로 '타이어 소음' 잡는다 http://www.enewstoday.co.kr/news/articleView.html?idxno=2501739
    - '운전대' 없는 택시도 달리는데…현대차는 "2년 뒤에나" https://news.sbs.co.kr/news/endPage.do?news_id=N1008881680&plink=ORI&cooper=NAVER
    - iM증권 "기아, 미국서 ' 신차 공백' 현대차 판매 추월" http://www.breaknews.com/1257573
-2. **자율주행** (언론사 21곳)
+2. **자율주행** (언론사 20곳)
    - [단독] "중국산도 허용해 달라"…테슬라 자율주행 재신청 https://news.sbs.co.kr/news/endPage.do?news_id=N1008881852&plink=ORI&cooper=NAVER
    - 대동, 자율주행 로봇·드론 기술 과수농업으로 확장 http://www.amnews.co.kr/news/articleView.html?idxno=76028
    - 폴라리스우노, 정관서 자율주행 ·차량공유 사업목적 삭제 https://www.vegannews.co.kr/news/article.html?no=418159
 3. **전기차** (언론사 20곳)
+   - 내년에도 전기차 보조금 대란?… 소비자 혜택, 지자체에 달렸다 https://www.seoul.co.kr/news/economy/2026/12/08/20261208006006?wlog_tag3=naver
    - 테슬라 공세에 현대 차·기아 ‘전기차 풀라인업’ 맞대응 https://www.kmib.co.kr/article/20261207501798
    - 조지연 의원, " 전기차 국내 생산 늘리고, 청년 월세 부담 낮춘다 "... 대... https://www.fntoday.co.kr/news/articleView.html?idxno=404392
-   - 꼼수 판치는 전기차 보조금 ...원칙 지키면 손해? http://www.jmbc.co.kr/news/view/70395
 4. **스페이스X 합병** (언론사 10곳)
    - 4천조 테슬라·스페이스X 합병 무산…'머스크 제국' 제동 https://news.sbs.co.kr/news/endPage.do?news_id=N1008881916&plink=ORI&cooper=NAVER
    - 스페이스X(SPCX), 테슬라 합병 계획 철회…독자 경영 체제 유지 https://www.jemin.com/news/articleView.html?idxno=850730
@@ -51,32 +51,39 @@
    - 오토바이 금지에 결국…"정문 앞에" 청담동 아파트 근황 https://news.sbs.co.kr/news/endPage.do?news_id=N1008881683&plink=ORI&cooper=NAVER
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 54곳)
-   - [시대의눈/정혜진] 피해 기업에만 묻는 ' 해킹 책임' https://www.sidae.com/article/2026120715205625693
-   - 해킹 한 번에… 제조업 ‘셧다운 공포’ https://www.chosun.com/economy/industry-company/2026/12/08/DVIKKDERIRD37FTRY6JV6XTVFI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - 잇단 해킹 에 공공부문 보안체계 재점검 시급 http://www.kwangju.co.kr/article.php?aid=1796656800806095074
-2. **유출** (언론사 41곳)
+1. **해킹** (언론사 55곳)
+   - NHN클라우드는 GPU 드라이버 뚫려 해킹 … AI 소프트웨어 보안 ‘비상’ https://www.seoul.co.kr/news/economy/industry/2026/12/08/20261208002002?wlog_tag3=naver
+   - LG엔솔 공장도 해킹에 멈췄다…제조업 경쟁력의 새 변수 '사이버 보안' https://magazine.hankyung.com/business/article/202612085255b
+   - 기관단총 들고 24시간 쏜다…전세계 뚫는 대 해킹 시대 https://www.joongang.co.kr/article/25485498
+2. **유출** (언론사 38곳)
+   - 행복 ICT, 서버 침해로 개인정보 유출 정황 발생 https://www.globale.co.kr/news/articleView.html?idxno=42097
+   - 부산 공공기관 보안 경고등···디자인진흥원·시설공단 개인정보 유출 ... https://www.globale.co.kr/news/articleView.html?idxno=42095
    - 행복ICT, 서버 침해···세종·김포로컬푸드 유출 정황 https://www.nbntv.co.kr/news/articleView.html?idxno=4028574
-   - DHL코리아, 두 차례 해킹 피해…임직원 최소 1,031명 개인정보 유출 https://www.dailysecu.com/news/articleView.html?idxno=210048
-   - 산은 해킹 에 216명 정보 유출 …주민번호 등 포함 http://www.yonhapnewstv.co.kr/news/MYH20261207231128yKW
 3. **사이버 공격** (언론사 19곳)
    - [사설] LG엔솔 글로벌 생산 중단, 사이버 공격 심각성 입증 https://www.kmib.co.kr/article/20261207501746
    - 초유의 글로벌 생산망 ‘올스톱’… LG엔솔 사이버 공격에 뚫린 K-제조업... https://news-s.kr/view.html?id=L261208004141fcf6
    - LG엔솔, 사이버 공격에 멈췄던 글로벌 공장 재가동 … 15곳 중 10곳 정상... http://www.worktoday.co.kr/news/articleView.html?idxno=93379
-4. **보안** (언론사 24곳)
-   - 양자컴퓨터 공포에 비트코인 급락… 보안 강화와 사토시 물량 동결 논쟁 https://www.tokenpost.kr/news/cryptocurrency/450911
-   - GS네오텍, ‘AWS re:Invent 2026’ GameDay 보안 부문 2·3위, 에이전틱 A... https://sports.khan.co.kr/article/202612080031003?pt=nv
-   - 소프트프릭, AI 모델 정보 노출 진단 특허 5건 등록…API 보안 에서 AI 인... https://www.venturesquare.net/1134806/
-5. **게임** (언론사 18곳)
-   - “한복, 중국 전통복장이죠?” 게임 속 AI 까지 한복공정…논란되자 말 ... https://www.seoul.co.kr/news/society/2026/12/07/20261207500279?wlog_tag3=naver
-   - “한복은 중국 전통복장” 中 게임 속 캐릭터 황당 답변…논란되자 말 ... https://www.seoul.co.kr/news/society/2026/12/07/20261207500279?wlog_tag3=naver
-   - [ 게임 앤 플랫폼] 연말 게임 업계 신작 체험·콘텐츠 공개…국내외 게임 ... https://www.seoultimes.news/news/article.html?no=2000103214
-6. **반도체** (언론사 15곳)
-   - 브로드컴, 9일 분기 실적 공개…AI 반도체 매출 217억 달러 기대 https://www.jemin.com/news/articleView.html?idxno=850723
-   - 폴리실리콘 넘어 반도체 공정 전반으로… OCI, 소재 사업 체질 바꾼다 http://www.biztribune.co.kr/news/articleView.html?idxno=363924
-   - 메모리 품귀에 반도체 전략도 바뀐다…용량 줄이고 설계 구조 다변화 https://www.thebigdata.co.kr/view.php?ud=2026120716240587060ecbf9426b_23
+4. **보안** (언론사 28곳)
+   - 일론머스크, "비트코인 보안 우려할 필요 없어" https://www.khgames.co.kr/news/articleView.html?idxno=311149
+   - NHN클라우드는 GPU 드라이버 뚫려 해킹 … AI 소프트웨어 보안 ‘비상’ https://www.seoul.co.kr/news/economy/industry/2026/12/08/20261208002002?wlog_tag3=naver
+   - LG엔솔 공장도 해킹에 멈췄다…제조업 경쟁력의 새 변수 '사이버 보안' https://magazine.hankyung.com/business/article/202612085255b
+5. **암호** (언론사 16곳)
+   - 암호 죄다 깨는 ‘공포의 해커’…다음엔 당신 계좌 노린다 https://www.joongang.co.kr/article/25485480
+   - "앤트로픽·구글도 중단" 美안보국 'AI 암호 연구' 제동…中 웃고 있다? https://www.mt.co.kr/tech/2026/12/08/2026120717532436155
+   - [글로벌 비즈 브리핑] 美 "AI 암호 연구 멈춰라"...초강력 규제도? 外 https://biz.sbs.co.kr/article_hub/20000351321?division=NAVER
+6. **비트코인** (언론사 13곳)
+   - 일론머스크, "비트코인 보안 우려할 필요 없어" https://www.khgames.co.kr/news/articleView.html?idxno=311149
+   - “공개키 노출된 비트코인 690만개, 암호 뚫리면 다 털릴수도” https://www.donga.com/news/Economy/article/all/20261208/135159248/2
+   - 해시 기반 서명 SHRINCS, 리퀴드에서 시연… AI 암호 위협에 비트코인 대... https://www.wikitree.co.kr/articles/1181201
 
 ## 최근 자동차·오토바이 소식
+- 내년에도 전기차 보조금 대란?… 소비자 혜택, 지자체에 달렸다 (seoul.co.kr) https://www.seoul.co.kr/news/economy/2026/12/08/20261208006006?wlog_tag3=naver
+- "육해공 모두 섭렵"…레이더로 모빌리티 판 바꾼다는 이곳 (mt.co.kr) https://www.mt.co.kr/future/2026/12/08/2026112417082926099
+- [글로벌 비즈 브리핑] 美 "AI 암호 연구 멈춰라"...초강력 규제도? 外 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000351321?division=NAVER
+- 아우디, 美 공장 승인...폐쇄 위기 안방 공장도 살리기로 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000351320?division=NAVER
+- 아우디 美에 공장 설립 승인…폐쇄 위기 독일 공장은 '생존' (newsis.com) https://www.newsis.com/view/NISX20261208_0003899438
+- 머니투데이 오프라인 헤드라인-8일자 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/08/2026120720150054225
+- 아우디, 미국 내 첫 공장 승인…독일 생산 기지도 그대로 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000351311?division=NAVER
 - 기아 전기 밴 PV7, 미국 관세 부담에 일반 판매 접고 유럽·캐나다 공략 (g-enews.com) https://www.g-enews.com/view.php?ud=202612072003419922bd56fbc3c_1
 - 광저우 오토쇼, 신에너지차 비중 63.9% 돌파하며 기술 생태계 경쟁 본격... (g-enews.com) https://www.g-enews.com/view.php?ud=2026120718513718312bd56fbc3c_1
 - BMW 3년간 AI에 2억 유로 투입…유럽 완성차, 중국과 신차 개발 속도 경쟁 (g-enews.com) https://www.g-enews.com/view.php?ud=2026120718132912812bd56fbc3c_1
@@ -90,32 +97,25 @@
 - [단독] "중국산도 허용해 달라"…테슬라 자율주행 재신청 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008881852&plink=ORI&cooper=NAVER
 - 이 대통령 "관광 산업, 수도권 넘어 지방·일상으로 확대해야" (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2501735
 - 대동, 자율주행 로봇·드론 기술 과수농업으로 확장 (amnews.co.kr) http://www.amnews.co.kr/news/articleView.html?idxno=76028
-- 중국, 휴머노이드 수출 금지...K-로봇 활로 넓어지나 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2123660
-- 실리콘밸리 동쪽 ‘로봇 거리’ 북적… AI 기술에 제조·시험 역량 더했... (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/08/45WOCBOTXNDKZHBN77QOPZG2PA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- [경제시평] 미국의 제301조 통상 압박 (kmib.co.kr) https://www.kmib.co.kr/article/20261207501728
-- 아파트 고령 입주자 위해 로봇-앱 활용 ‘일상 더 편하게’ (donga.com) https://www.donga.com/news/Economy/article/all/20261207/135157543/2
-- 위성-AI 접목 전력 분석… 드론 종합 방어… ‘미래 전장’ 한눈에 (donga.com) https://www.donga.com/news/Economy/article/all/20261207/135158152/2
-- 테슬라·스페이스X 초대형 합병 무산…머스크 제국 통합 제동 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=569524
-- 테슬라·스페이스X 합병무산…4천조대 '머스크 제국' 제동(종합) (yna.co.kr) https://www.yna.co.kr/view/AKR20261207163851009?input=1195m
 
 ## 최근 IT 소식
-- 빅테크도 'HBM 큰손'… 삼전닉스 미소 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/08/2026120719443263346
-- 송경희 개인정보 위원장 "스마트안경 가이드라인 연내 발표할 것" (mt.co.kr) https://www.mt.co.kr/tech/2026/12/08/2026120719444123394
-- [시대의눈/정혜진] 피해 기업에만 묻는 ' 해킹 책임' (sidae.com) https://www.sidae.com/article/2026120715205625693
-- [사설]국가 핵심제조업 덮친 사이버 위협 (mt.co.kr) https://www.mt.co.kr/opinion/2026/12/08/2026120714534451108
-- 석유최고가격제, 이제 출구를 말할 때 [이런 규제] (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60430
-- 산은 "韓 제조업 AI 전환으로 도약할때… 초기투자위한 자본공급" (mt.co.kr) https://www.mt.co.kr/finance/2026/12/08/2026120719531771986
-- 나토 "AI 암호 해독 위협 극도로 심각" (fnnews.com) https://www.fnnews.com/news/202612080328284286
-- 머스크, 스페이스X 의결권 80% 쥐고도 합병 소극적…168억 달러 테라팹 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181202
-- 왕좌의 심판과 검을 든 모험을 한 번에… 액션 RPG '다디 킹덤', 앞서 해... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=228699
-- BMW 3년간 AI에 2억 유로 투입…유럽 완성차, 중국과 신차개발 속도 경쟁 (g-enews.com) https://www.g-enews.com/view.php?ud=2026120718132912812bd56fbc3c_1
-- 블리자드, 다음 블리즈컨 2028년에 연다 (gametoc.co.kr) https://www.gametoc.co.kr/news/articleView.html?idxno=113816
-- 해시 기반 서명 SHRINCS, 리퀴드에서 시연… AI 암호 위협에 비트코인 대... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181201
-- 34개월 최저 찍은 스트래티지…‘머스크가 인수하라’ 제안 (coinreaders.com) http://coinreaders.com/276757
-- 합병무산에 실망한 테슬라 투자자...엔비디아 사태까지 겹치며 산타랠리... (hankyung.com) https://www.hankyung.com/article/202612085266i
-- [똑똑한유통] CU, GS25, 무신사, 애경산업, 에이스침대, SK매직, 신세계... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261208020169965
-- 이제는 쿠루마무스메? 레이싱에 서브컬처 액션 풍미 '소녀전선' 前 개발... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=228697
-- '제3회 대한민국 인공지능 혁신대상' 시상식 성료 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=49992
-- 라온, 원해커·원태그 확인서 획득… 에이전틱AI 보안시장 공략 '탄력' (newsbrite.net) http://www.newsbrite.net/news/articleView.html?idxno=201990
-- 원UI 9 설치 후 느려진 갤럭시, 24~48시간 기다려라…S26 울트라는 초기... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181198
-- “디지털 제품 출시 ·기능 변경 때 건강·발달 영향평가 이뤄져야” (kmib.co.kr) https://www.kmib.co.kr/article/20261207501793
+- 1인 개발 퍼즐 〈스위치링스〉, 내년 1월 14일 출시 및 사전등록 돌입 (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42098
+- 일론머스크, "비트코인 보안 우려할 필요 없어" (khgames.co.kr) https://www.khgames.co.kr/news/articleView.html?idxno=311149
+- 앤트로픽 CEO의 AI 속도조절론…SK하이닉스·삼성전자 기회와 부담 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=511871
+- 공공기관 경영평가 ' 정보 보호' 배점 상향 추진 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01256246645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- NHN클라우드는 GPU 드라이버 뚫려 해킹 … AI 소프트웨어 보안 ‘비상’ (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2026/12/08/20261208002002?wlog_tag3=naver
+- 해킹당한 LG엔솔…세계 공장 ‘셧다운’ (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2026/12/08/20261208001008?wlog_tag3=naver
+- 석 달째 둔화한 물가 상승률, 12월에도 이어질까 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01252966645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [단독] 위로금 6000만원에 노사 갈등 봉합…SK실트론 두산行 급물살 (ajunews.com) https://www.ajunews.com/view/20261207144028831
+- 엔씨 ‘아스트라에 오라티오’ AGF 부스에 사흘간 1만8000명 [오늘의 게... (sedaily.com) https://www.sedaily.com/article/20123692?ref=naver
+- LG엔솔 공장도 해킹에 멈췄다…제조업 경쟁력의 새 변수 '사이버 보안' (magazine.hankyung.com) https://magazine.hankyung.com/business/article/202612085255b
+- 'AI DC' 공급망 갖춘 韓 통신 업계 …'속도전' 생명인데 또 규제 리스크 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6618360?utm_source=naver&utm_medium=article&utm_campaign=20261208050045
+- 국내 체류 외국인 300만 시대 눈앞⋯새 금융시장 선점 경쟁 ‘치열’ [국... (etoday.co.kr) https://www.etoday.co.kr/news/view/2657769
+- [콘텐츠리더 열전⑤] kt밀리의서재 정재욱, 취임 첫해…'직접 구독·오리... (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5091905
+- 계좌 개설부터 카드 발급까지⋯300만 외국인 앞에 놓인 ‘금융의 벽’ ... (etoday.co.kr) https://www.etoday.co.kr/news/view/2657837
+- 암호 죄다 깨는 ‘공포의 해커’…다음엔 당신 계좌 노린다 (joongang.co.kr) https://www.joongang.co.kr/article/25485480
+- 행복 ICT, 서버 침해로 개인정보 유출 정황 발생 (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42097
+- 기관단총 들고 24시간 쏜다…전세계 뚫는 대 해킹 시대 (joongang.co.kr) https://www.joongang.co.kr/article/25485498
+- "앤트로픽·구글도 중단" 美안보국 'AI 암호 연구' 제동…中 웃고 있다? (mt.co.kr) https://www.mt.co.kr/tech/2026/12/08/2026120717532436155
+- 쇼핑몰부터 관제센터까지…삼성전자, 사우디·UAE 상업용 디스플레이 1... (inews24.com) http://www.inews24.com/view/2034825
+- 크레센도, HPSP 1600억 추가 대출…단계적 투자금 회수 속도 (etoday.co.kr) https://www.etoday.co.kr/news/view/2657570

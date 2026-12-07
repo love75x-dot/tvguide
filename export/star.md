@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-07 19:10 (한국 시간)
+갱신: 2026-12-07 20:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '1420만 유튜버' 햄지, ♥12년 연인과 결혼…임신 이어 겹경사 [전문] (기사 14건) https://news.nate.com/view/20261206n15887
 - 리센느 원이, 무대 실수 논란 인정하며 눈물…잠 포기하고 연습 도와준... (기사 5건) https://news.nate.com/view/20261206n15728
@@ -10,25 +10,36 @@
 - 배우 이호재·가수 김훈, 같은 날 나란히 별세…"황망해" 연예계 애도 물결... (기사 4건) https://news.nate.com/view/20261206n11518
 - '굿파트너2' 지승현, 2년만 또 눈물의 사과…장나라 "안돼 돌아가" (기사 2건) https://news.nate.com/view/20261206n08842
 - '나는 솔로' 16기 영자, 전남편 사망…이혼 사유 재조명 [MHN:피드] (기사 4건) https://news.nate.com/view/20261206n10279
-- '음주운전' 고경표 지우려 나로호까지 등장…감쪽같은 편집 눈길 (기사 2건) https://news.nate.com/view/20261207n03389
 - 닭똥집 먹는 송혜교 실존…민낯공개에 '꼬순내 나는 일상' 예고 (기사 1건) https://news.nate.com/view/20261207n00460
 - [단독]조진웅 불참…'시그널2' 코멘터리 녹음 완료 (기사 2건) https://news.nate.com/view/20261207n02810
 - 장원영-지창욱 '완벽한 비주얼 커플'[★포토] (기사 3건) https://news.nate.com/view/20261207n01547
 - 구성환, '나혼산' 설정 없는 '찐' 멤버 밝혔다…"연예인 중에 김대호·... (기사 2건) https://news.nate.com/view/20261207n02008
 - 이단·사이비 논란 억울함 토로한 박진영, 올해도 10억 기부…5년간 50억 ... (기사 1건) https://news.nate.com/view/20261207n03734
 - 현빈♥손예진, 日서 또 포착…100엔숍 앞에서 마스크도 없이 '소탈' [... (기사 11건) https://news.nate.com/view/20261207n06407
-- '갈 곳 잃은' 양홍원, 찜질방서 포착…"돈도 많은데 왜?" (기사 3건) https://news.nate.com/view/20261207n03139
+- '갈 곳 잃은' 양홍원, 찜질방서 포착…"돈도 많은데 왜?" (기사 4건) https://news.nate.com/view/20261207n03139
 - '송지은♥' 박위, 구독자 93만명도 깨졌다…CCTV 논란 이후 108일만 (기사 2건) https://news.nate.com/view/20261207n08147
 - '어벤져스' 크리스 헴스워스 "우리딸, '둠스데이' 토르 딸로 출연" [SS현... (기사 3건) https://news.nate.com/view/20261207n12270
 - [현장포토] "월드 와이드 진"…진, 리얼 잘생김 (기사 1건) https://news.nate.com/view/20261207n07195
+- 가요계 AI로 난리인데…'배다해♥' 이장원, 뜻밖의 소신발언 "잘못된 건 ... (기사 1건) https://news.nate.com/view/20261207n09942
 
 ## 최근 연예 기사
-- 안보현이 밝힌 '배우만의 특권' 정체는?… "일일드라마 시절 매사 테스트받는 압박감 심했다" 솔직 고백까지 (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KR2g1V0thY2hwNGhoUGhrR3d6X2lHU2V1OXBMQ3ZuQUpRU0NrUVRUU0I2U1cyRWZ3d1BaZnUzUnNFN3FlM0tSa3Y2Q3RubFJKaUsyRUIydGpMMHNRM194U0p5aw?oc=5
+- [소비자] 연예인의 꿈을 미끼로 한 오디션 상술, 겨울방학 앞두고 주의 (굿모닝충청) https://news.google.com/rss/articles/CBMickFVX3lxTE15S1JXVHA2N0ZKa0J2Qk15UmRuTWkyQl9neXpkS05fY3pLXzd2bGpfOFB2Tzd3MEstV0t0T1pZVVVmUWZjenNVUXBkcTBpX2xpZm12NFM3SDktcFVMQnN0Y3pXTmRpU3Q1MXRuUFpZRlFNZw?oc=5
+- SBS ‘틈만나면,’ 10년 만에 카이·세훈·유재석 재결합 (한국사회복지저널) https://news.google.com/rss/articles/CBMia0FVX3lxTFBKOWgzbHpCWkFKRnc2Z082bXFqR29NY0VQZEN6OXIyTDc3aW1zMVhPYWh2TGFzQmNPekZfTVNvTDZSSHIxZGFsZkNkMmo1bnJHbTdSc19kR29zbGt0OGUxMlJMMXpMTUtERjRR?oc=5
+- 나는솔로 25기 영수♥순자 결혼 이유? (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TcWlqRjN5NXR2cXdFWUxJcmgwemIzT1pwa280SDZ5UlJ2QTF1cEJSN0Vxb2N2bW9yaXl5R1BBYjNHRDR4b2ktVTJqYzNrcW9UYmtIOHdhUFhKWndNQUR2MlpmUi0?oc=5
+- 김우빈 '기프트' 2회 수도권 최고 시청률 7.9% (제주교통복지신문) https://news.google.com/rss/articles/CBMiYEFVX3lxTE56dmtNNjdKalMxT0JjdTMtSTlzTDlUUlJlQ2l2WkM4b3otblhCeHh5VU85QUZnVHNkNENqSFdFbTVFMkFZYXhyN3k5a1MzN1ZLWkNWWGZLbGJ0eTJBbllrMw?oc=5
+- “정신병 같은 드라마”…‘문무’ 연개소문에 중국 반응 격앙→AI에 역사 질문까지 (스포츠서울) https://news.google.com/rss/articles/CBMiWEFVX3lxTE55ZEE0VGhhZGhyV3ZZN2lnUXFOTDdpaFlVd3EyWmpWNmxfVHFyTmVrSFZOUm1Xb1BQUG1vT0VpSEdVNVlyMm9UTU1Nc1VQNVhzY2ZibGhTR3g?oc=5
+- 청주 성화터널, 9~10일 야간 교통통제...드라마 촬영 (충청매일) https://news.google.com/rss/articles/CBMiakFVX3lxTE5lcEFHdTBCWXdDbHVNLUxqdGtDWjREQXd1SzRoVkctcTdWWGo4bkR4N09GbEtzbE9QNXgyOUVzQkJtdXFtZDBUWFQwSVFPNThmZFdtMDhqTU9NQWFSR0RXUm1wVG1vbHFrRGc?oc=5
+- 유튜브 숏폼 드라마, 세로형 콘텐츠의 새로운 전성기… 한국 시장 조회수 130% 이상 급증 (한국AI부동산신문) https://news.google.com/rss/articles/CBMiTEFVX3lxTE9YVUdCcEVBOW9PZklkYjZnYjdMNTZjYVdnU3JUQnphLUxNSUhZOF9yVGJ2NnE2OFRfSFZDUUFUTE9TZmpITWhHMFNSTWM?oc=5
+- ‘굿파트너2’ 지승현, 또 대국민 사과 영상…6회 순간 최고 16.4% 직후 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xUGNDbW1mbzh3QmdfUDlpdnUtd3ZHTzE4R3QxZm9CQnowckVrY25HWDdINkIzM1pNbFdxeDJIY1N4RXFZcDRsQTVfVVRtNkpjVUZkTFlR?oc=5
+- 안보현이 밝힌 '배우만의 특권' 정체는?… "일일드라마 시절 매사 테스트받는 압박감 심했다" 솔직 고백까지 ('성시경') (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KR2g1V0thY2hwNGhoUGhrR3d6X2lHU2V1OXBMQ3ZuQUpRU0NrUVRUU0I2U1cyRWZ3d1BaZnUzUnNFN3FlM0tSa3Y2Q3RubFJKaUsyRUIydGpMMHNRM194U0p5aw?oc=5
+- 《NCIS: 뉴욕》 시즌 2, CBS가 샘 해나의 수사를 이어간다 (Sortir à Paris) https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMUgwR05XeGlBVTBHdmloMl9Yc0RYRkNEOVNfUk9ZTGVfbTlvdU5Venp5ZXRSN19NMWtZMkJpU3pDMEVpd1phVlIyc1VLMEN5UDM1aG9tUlBGOXFOZDZ4eVhnZzRiR09SQmpuRm1SVzBfWEZjdDBKbXQ1RHZCeWdEUjlKV0NxWHN3b2V1dnZJX2VodjRUNE5DclhVUlFOaE9fM3NkdEhFMEk4M21sYXFpT2JvT2QwVU5ZTzJqNUlTT3l1el9HUEp6RVlDaDZUTlZVVGpEeUdrNnRWY0Y5TGwyWWl4UnpDamY3ekV2R0s1cUExZw?oc=5
 - 드라마 '지붕 없는 집'이 최종 에피소드 수를 확정하고, 토안과 한의 심야 데이트 장면을 공개했다. (Vietnam.vn) https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbkIzck0yUHJNZkM3ay0xNWY4NEkwMm1lZWFzeUFVMEdLTWpaaUhYaENaX19lR3d3dW5JMG1EQ3lJVVJhWlF5ZmhlZGhaSFVkNUQ0T1F4b294d1E0NmtHY0toYUtvcjZVT0lkRmQtNWNIaHdYN2lIMktVelVGTDF5R1BncDFkbjdDSWNYeGFnSEFnRHZBNC0xdHFSck80UVgxMHJETVp5ano?oc=5
 - SM, 소속 아티스트 열애설 부인…“불법 유포된 내용, 모두 사실 아냐” [공식] (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE5obUIxVVNxZ3lCVVdRM3o4NDJLOUUwQVFaeDg4OWJRSHotRFhrWmdKTzJkYlZzVFp2bTFJcGlGbDVsbWJWM01ZdDJVQlM2MGhsM3lqcFBJal9UaGM?oc=5
 - 무안군, 9일 창작 모노드라마 ‘품바제로’ 공연 (일등방송) https://news.google.com/rss/articles/CBMiREFVX3lxTE90Y2U1SkZCRHpCa2VURGFtd3UyYWxZOGZjMFVSeXU1VFByalpOZlRnUjBwVFZ0YmlsS0FFM2s4U19nX19k?oc=5
 - 드라마 작가가 주목한 논산·아산 명소 어디? (www.pinenews.co.kr) https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ad0lOa0FyaFRyc0JjNE5paVBQblBzRkxQZy1TTFZISmhxX04zZGdUVVJ2WE5zSVl3aElsVnRad0Q3aHRHWjQw?oc=5
 - 킴 카다시안, 한 남성과 다정히 대화…알고보니 과거 열애설 상대 올랜드 블룸 (뉴스1) https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ydEMyNDJoOXpycVNOY1VEUGVUdnhjdFRwbk1iSFJNMGhFSm1RR2pENUNaQWh1QUw0NDhVaFM3YnJWU1ZTQmZQN1R1YjlpaHhxaGVHcFhCbHZET0RyenRsZkItQ3hfdFQw?oc=5
+- ‘건강 악화→복귀작 하차’ 김서형, 얼굴 꽁꽁 감싸고 ‘의외의 장소’ 방문 [MHN:피드] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtVkV5a1hEd1Z0WmZDWUtHUUIxUFRNZ2hFU2xoU2NXNGU3anQ4LXZodHR4WEE3dmhWMm9EVE5Rdnd4TWxMUUZVQmdRUWxXRjBncVhuNmJ5NkFFajhyU1hjVHFCNA?oc=5
+- 장원영, 피시방서도 빛난 미모…헤드폰 쓰고 윙크 [N샷] (스포탈코리아) https://news.google.com/rss/articles/CBMiggFBVV95cUxNV0Vpck5hU1YxOUM2RDZPcE11WHh5UWdOMVJiWGZ1cXVXNGxETkVZQ0xJTWROa0VLYURCcVdCbDcyLTdnTjhFVzZqQmgzd2tkMHJmVVRnYk0xV2xXUFRaZEtkc2JHMGJZZWNJS0JUZFpBa1RvV05HR0dkX0FJRjlqVFR3?oc=5
 - 4위 류준열・2위 양홍원…'차라리 비밀연애로 남았으면 더 좋았을 것 같은 스타' 1위는? (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fOVRBNEZVQmJIUUUyRUY5enVvVnJBYUllVXNQbms2dUZxWHRJWlo2NjBjM0habHVVNmJWTkhVS0Jnam5UdHMydDhCMGs4ZlZhckVvUFNn?oc=5
 - [노트북 단상] 전적으로 믿을 수 있습니까? (부산일보) https://news.google.com/rss/articles/CBMie0FVX3lxTE1xaDlEQkMxYTJCSXhwamVRMVFEXzV2WmtXa3h0VmtpNDEyckl1MVJoMHdpTkNHcjBHTldLVWwzYTM1ZEw3cXRMYnRsOWNNcWJwZUpjcmpndmd6XzZBQ2hFckhkRGVnRlJ6QllaLW84QmM2R3NSR1ZkTUZKNA?oc=5
 - 지일주 결혼 발표...IQ 156 뇌섹남 사로잡은 미모의 동갑 친구 (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZUllXNWM2VHBKNzBsVkVBUFJVRXJTSmNFNjFIOG42SWtOd0VGMWFzVXp0X21QNkVvSFNTT1VmYVhMS2VQNlZ2eGZSSEVqRlZuY01KQXZieTVwamRTSXZOSGdKZ3dMdUgxeF94QkhpUQ?oc=5
@@ -36,20 +47,9 @@
 - “드라마 촬영 ‘주 52시간’ 큰 성과지만, 갈 길 멀어요” (한겨레) https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XTFQ0MEcyQU9pNVp5YlFNV3VFSUFvcmJUdmJSZzJMUlVaOEd3ZWw5RGJzX3ZhSVBQZXFvRGF3am5uMjd3MWlVYms4ZVBKdDZIbS1wVzlxQTVMMTdpVDB5ckZMdU0?oc=5
 - '경도인지장애' 전원주, 건강 우려 속 근황 포착 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFB2WnAyZDdlbklDbWMtWGNpVXdJVVBuLTNiNHBPTmE2Z2FqamRfaFdRZlMzaUVDQ25QQUs5UU5iaVZVV3ZNOU9teXowU3Y4UElER0FraXBFakV0Zzc2ZnF2RGtQbE5XUnMxbGt6b1lfdGNFMU9T?oc=5
 - Baby DONT Cry 이현, ‘라디오스타’서 방출한 예능감…시청자 매료 & 호평 !! (뉴스인) https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZSDVock9uRWNKb3lSSUlaM2lVOGhBdjhVOE5mZHZLLWp5MjZScUtHRktQRjVKMXNPSWhLVThYbU9fZEYyQTVROHMxemxBdTlqWTIxQ0psM3ZMd0VvaWtXVHJ3VWVjcnZJdFlZ?oc=5
-- 10년 만에 시즌2로 복귀하는데… “이건 방영 안 하는 게 맞다” 말 나오는 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE81VFdRVXNWSGNvMjdUQXNheVNYckNZbEh4TmQ5VFpLd2V0RndNZ25mMFZvamFOSTdNZXdSNmRpVGxzUjQwSHpJN1JYaUp4MUdGcVdxT0N3?oc=5
+- 차승원, 제2의 전성기 맞이하나…33.8% 시청률의 전설→5년 만의 복귀로 벌써 난리 난 韓 드라마 (‘은퇴요원’) (TV리포트) https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fQ0pRS0o4LVNqNzNDQ3o5OTRMUXhJNDl4ZzFoSXpwdDhibVpuMEN0V3ppUllhbjhBT1NBNEdRUUlOS0Q2c1VlcXdjRk5GTUkwZkI5ajRCVlRQZHZaOU5tRzBVd9IBaEFVX3lxTFBtNDg0OFFZT01zVDU2YXY1SWtwN09EX05jYzZwbms3UFd4cEF2OF90N2laVEs1VWNvb1J2Y2gwTmk4NG42WnlaS1FkdjEtT3VyOGJGNUtibmN4VkNiSVlGalpXRzdiMTVi?oc=5
+- '기프트' 김우빈, 전두엽 손상 뒤 초능력…첫방 시청률 케이블·종편 1위 [종합] (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE4xSklNTjl1d195ZnNQQ1c1YTd3VDAtMXN3WHI0Yzl4aGdqQVZTMVpjVmNjdVVEbXloVG1vR2tpZ2JxT2hvbVFWWjQxeUFDZkhXTjlOcEZDOXBKajQ3NGZUUWxIWFc0MzE3eUZkeXR0YlpZUDTSAXhBVV95cUxPbi1kdEFmbUNScXlYM25uUk91ZkNGMS02VUVwVHNQZi1XUHFtYWRvYnBPTXNNQ1BTeUsyVmhsUU96enhzenVMTFlaT3dPT0NfV1loMEJUTXhfNnItUWpsTXZvVTJTYTNiYnlER3FpdE0tM0dTTEJlTjA?oc=5
+- [53rd 백상] 예능 될뻔한 '썰전'? 윤시윤, 예능작품상 호명 실수 (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RbEVkT3d5azBIYXl4dXV2bGRkbUxDUDlxVTRYUkRuOGNscnNSVXFTYkF0WEVDQm9ZYjRqY0xzRkwzQmtXSk9Lclg4ajgzUTg0Z2hWZQ?oc=5
 - 성훈x오세영, 키스에 이별 통보까지…엔딩 맛집 ‘보스의 노골적 취향’ (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZbWI5UFp5U0VNbWExTGVWQ1pMeXIwV2RWWU5YbjRpTWMwYlRwMG4tUURWWUFCSmFBS3hYNV9WVlA3YkExXzZ4UTZOenkwZHdqcU5BN09BU1E0Q2s?oc=5
 - 이찬원이 오랫동안 사랑받을 수밖에 없는 10가지 이유 : 연예 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxVFBDbmNOM0FCcmg0bnJPbmZJcGVEd1ZxNHZwU19pYzJvNTNXNXE5RUY2SkpLYUxvQ2ZVZ0dPWVlJYjlyMGVOYTg2QQ?oc=5
 - 스타들의 소탈한 일상…송혜교 컵라면·김태희 콘서트 응원 (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5MS2lMZXZMejhqRkc3VnRfeDNMWElsNU1xODBRdG1KOXJXVXJ0RmJwQWQyNmIyMjZMczFJVV9lejU5YVBOZGxRdU9ZNjRLbmNaR0c3Y3dUTlRHOGxXLXFUc1RMUnZ5S3NybWlReXBwV1E0SkU?oc=5
-- 가수 마이진 ‘불후의 명곡’ 첫 출연 최고 시청률 찍고 (더퍼블릭) https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZZ2xsV0RhV29LV3JyYUhuR2ZmZW91Q1RkRzVFY3FkY1kzZ3E3RVA4WmxfSEtGYVJ6eFVIblF4ZWU5SEpqcThicV9GZ0ZMLVNMTHh4NzE5LW10Y2xiYVAtenJYakJHa19MUmgw0gFvQVVfeXFMUE1BNXRiWnhMNVdxbDIxYmZHVXZDZXpRWE9zMnBYV1dqT3RUaGNLQ2ZobjgwRElvZmU1LWQyQXgyR1JxNlFvZmdEVnpZeXAxbGgtTXZMVk1LQngxNHgzVHRJNG04MllmclIwcHZVRXRR?oc=5
-- 어깨동무 연예인 봉사단, 포항 고교생 3명에 장학금 300만원 전달 (인천일보) https://news.google.com/rss/articles/CBMicEFVX3lxTE9tMTdWd2gtRUp3YzNuRmQtMHdJaEZMVmlwdHJzbDhBNTladDdVa1M2dUNOekRid2l4SEFaanJYTzZzRDdLLTlLQmI3ejFMVHpORmNxcWhVa2p1UTR1X1ZpS29sOG5lek5acFdrTU9qYlc?oc=5
-- BUS 진욱, 단체 셀카로 컴백 암시 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFBiY3B3U29VTWQyb2JKOGhOQ0p5SzhSeVhOWnZZeWNRazk4Zzh6UXV5VWdEeGJpdHRIRmhoQ3dwcEJhM0VRR3pWdzExNXpjdjR4SXQ0SW5BdmFnYldfcWlMdzlKVkVUYUQ2NGNpM2c4WHRRQQ?oc=5
-- "침대 고르기도 과학"…에이스침대, 궤도와 유튜브 예능 공개 (한국경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhTURXUVdjdkZCbjhhUC1iSktyWjdhXzJoMkZEc2xWVlRXMlAyUlBPSGR1UlBKczBlQTZEaHVORkFqc0d2M1cxa0x5ZHk3WmRNaTlMV0ZNUEFHdw?oc=5
-- 에이스침대, 유튜브 예능 '에이스 궤도의 잠복근무' 공개 (이데일리) https://news.google.com/rss/articles/CBMigAFBVV95cUxNcDVCNlJvTGxMYVhRcDhhc05Tb1VncE9PU0YyUnpuaEllS2E5djlvdHBtajNjOWxqMVhXTTdEUklXU2NTdXlTR0xVM3h6bWZOQ3hGbU5tRHdSMlVoSVlLaTRlNzlURXlLRGxIMmk4S3FFcDNQUk85UGhLbkN2bldGTA?oc=5
-- ‘불편해서 안 본다더니’ ... 일본에서 ‘항일 드라마’ 인기몰이 : ‘100일의 거짓말’·‘푸른길’ 흥행 (Howl.Link) https://news.google.com/rss/articles/CBMiO0FVX3lxTE82ODgtejVCUS1PeEpNYzV0YWJVdWY4WUttMkZ4Z1pieWxydUVfUnpnVUU3anMtQjNDckZj?oc=5
-- 월화극, ‘선덕여왕’ 살생부 앞에 ‘덜덜’ (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wZl9rNU9RTmd1a0daRXVQVHE5YWRjRURORW5YTFRPUEh2NTlURDkwTG56MmNUa3laTmQ1dFdyekw2QVNxSjBpZEFsa3BnT2NWZUw2cw?oc=5
-- '신의 구슬' 안보현, 유튜브 예능 릴레이 출격 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mTnNaUDhDbDZ1MUViZUF3eERORUkzbklkamM0ZW0yd1czTkU3U2EwZFJTLWFJME42VkVFUEdKUkNxc3lLWDdCblVVdjFyOFItdEp1c29NZHRibExnMWgyQXhUQ1I?oc=5
-- 나연X채령X원희 예능감 터졌다 ‘런닝맨’ 최고 시청률 4.4%까지 (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMQ0tYMWliWmVGNFY3UmJJUGFOQzVrTjA3cVFUemI0ODhYb3lOWEc3NXFpZndkTlh5Ym5YZkhVV0FYU0xnUEZ0S3ZVeGtUemxSYm1hSVFudk4zQjZLM09QcUREc18ydzg1?oc=5
-- [단독] ‘기프트’ 상승세 잇는다…김우빈·서은수, ‘혤스클럽’ 출연 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE13ZlQ1VU43XzdoNUJKdUZtQmVJYjU4Uk1HcTg0b1NDcnJZYmlqc1dNV0VQOXN1OGxpLUFnZklHMnpaeFNLd0pGM2xQV3R0aU9EZUdpSlJsV2s0N3M?oc=5
-- 지일주, 예비신부 얼굴 공개하며 결혼 소감 전했다 (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTFBkUnZ6c2tIVkFVSmRlelZxUjNyNWpobmRTSXA3Qi0zc25kUjZ0RW05ODZPdEZCbVhiOTJtWWxkYWRkRWZlZmFnSFNUeUFEaXMwSmpoZ0pJQXFhRkNPYnRpc1RQVnlRc3M4Q1FvQ1NBWk5KYXM?oc=5
-- 큐브베리, '전국민 AI 페스티벌'서 AI 웹드라마 제작 체험 부스 선보인다 (뉴스1) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LUkZhV2dLLTdkNDRpdFZRTmVYNzIyYWJ4dmtBUTZFLTNjNVJpRkRWS3JZZ3VRRXFfU0ZqcHBlOTNkMngwc04wT2Y2dWZkMkpwMmJLLTNXd2Z4ajlLOFBrLU5DYUM?oc=5
-- 대중은 `금수저 논란` 싸늘한데…기네스 팰트로 "연예계 진출한 두 자녀 존경스러워"[해외이슈] (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rZkRyd3QzQjgyN3N0VkZZY0xxQWVBSHgxdkJmSUVmOEMyZWVjQ0l3c1NyMWIyNU93VC1NOC1MV2J2N25MbEVKNkJ3N3BNVkdnMDhiMGJoVTh4U1l4QWZWVw?oc=5

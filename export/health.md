@@ -1,8 +1,8 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-07 19:10 (한국 시간)
+갱신: 2026-12-07 20:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 51건) · 많이 다룬 방향: 효능, 에 좋은, 부작용
-- **혈압** (질환·증상, 기사 30건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **혈압** (질환·증상, 기사 29건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 14건) · 많이 다룬 방향: 에 좋은, 부작용
 - **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 부작용
@@ -15,9 +15,11 @@
 - **커피** (식품·제철, 기사 6건) · 많이 다룬 방향: 먹는 법
 - **수면** (운동·생활, 기사 5건)
 - **염증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
-- **오메가3** (영양제, 기사 5건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
+- **홍삼** (영양제, 기사 5건)
 
 ## 최근 24시간 건강 소식
+- 세종시, 경찰·교통안전공단과 교통사고 사망 예방 체계 구축 (breaknews.com) http://www.breaknews.com/1257501
+- 안재현 근황, 10㎏ 증량 효과 제대로…버건디 니트 꽉 채운 피지컬 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261207517381
 - 사과에 땅콩버터 대신 ‘이것’ 곁들였더니…혈당 걱정 덜어주는 ‘뜻밖... (sedaily.com) https://www.sedaily.com/article/20123844?ref=naver
 - [홍예나의 한방 이야기] 성장기 아이 건강 한 겨울나기 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0700&key=20261208.22013000047
 - ‘ 혈당 스파이크’ 막으려면…단백질부터 먹고 식후 15분 움직이세요 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0700&key=20261208.22012002860
@@ -46,5 +48,3 @@
 - GLP-1 비만 치료제, 오십견 치료 효과 가능성 확인 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=423566
 - APEC 효과 ...경북 외국인 관광객 466만 명 돌파, ‘머무는 관광’으로 뛴... (breaknews.com) http://www.breaknews.com/1257475
 - 규칙적으로 운동 하고도 행복해지지 않는 사람 결정적 특징 (gqkorea.co.kr) https://www.gqkorea.co.kr/2026/12/07/%ea%b7%9c%ec%b9%99%ec%a0%81%ec%9c%bc%eb%a1%9c-%ec%9a%b4%eb%8f%99%ed%95%98%ea%b3%a0%eb%8f%84-%ed%96%89%eb%b3%b5%ed%95%b4%ec%a7%80%ec%a7%80-%ec%95%8a%eb%8a%94-%ec%82%ac%eb%9e%8c-%ea%b2%b0%ec%a0%95/?utm_source=naver&utm_medium=partnership
-- 걷기·달리기 제쳤다…270개 임상시험이 밝힌 혈압 낮추는 운동 1위의 정... (insight.co.kr) https://www.insight.co.kr/news/585124
-- 서부발전, 겨울철 전력수급 안정 총력…발전기 7기 예방 정비 완료 (segye.com) https://www.segye.com/newsView/20261207514838?OutUrl=naver

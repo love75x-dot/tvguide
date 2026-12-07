@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-07T15:10:49.339435+09:00",
+ "updated": "2026-12-07T16:08:38.131199+09:00",
  "hot": [
   {
    "name": "X5",
-   "count": 24,
+   "count": 26,
    "prev": 32,
    "rise": 108,
    "moto": false,
@@ -13,8 +13,8 @@
   },
   {
    "name": "싼타페",
-   "count": 23,
-   "prev": 7,
+   "count": 22,
+   "prev": 8,
    "rise": 24,
    "moto": false,
    "why": [
@@ -23,7 +23,7 @@
   },
   {
    "name": "투싼",
-   "count": 13,
+   "count": 9,
    "prev": 7,
    "rise": 8,
    "moto": false,
@@ -31,31 +31,9 @@
   },
   {
    "name": "쏘렌토",
-   "count": 7,
+   "count": 6,
    "prev": 4,
    "rise": -2,
-   "moto": false,
-   "why": [
-    "판매 1위"
-   ]
-  },
-  {
-   "name": "아이오닉 5",
-   "count": 7,
-   "prev": 7,
-   "rise": 0,
-   "moto": false,
-   "why": [
-    "판매 1위",
-    "가격 인하",
-    "보조금"
-   ]
-  },
-  {
-   "name": "모델 Y",
-   "count": 6,
-   "prev": 8,
-   "rise": 7,
    "moto": false,
    "why": [
     "판매 1위"
@@ -70,10 +48,18 @@
    "why": []
   },
   {
-   "name": "K5",
-   "count": 3,
-   "prev": 0,
-   "rise": -2,
+   "name": "아이오닉 5",
+   "count": 6,
+   "prev": 7,
+   "rise": 0,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "모델 Y",
+   "count": 5,
+   "prev": 8,
+   "rise": 7,
    "moto": false,
    "why": [
     "판매 1위"
@@ -84,6 +70,14 @@
    "count": 3,
    "prev": 1,
    "rise": -5,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "K5",
+   "count": 2,
+   "prev": 0,
+   "rise": -2,
    "moto": false,
    "why": []
   },
@@ -135,8 +129,8 @@
    "name": "싼타페",
    "status": "out",
    "date": "2026-12-07",
-   "title": "현대차그룹, 美에 EREV 출시 준비… 싼타페·GV70·텔루라이드 투입",
-   "link": "https://www.mediawatch.kr/news/article.html?no=262039",
+   "title": "현대차, 싼타페 부분변경 출시 임박…미국선 EREV 카드 '만지작'",
+   "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432933",
    "moto": false
   },
   {

@@ -1,121 +1,121 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-07 15:10 (한국 시간)
+갱신: 2026-12-07 16:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **타이어** (언론사 36곳)
-   - [타이어업계 이모저모] 군용 무인차량에 펑크 없는 타이어 달고, AI로 설... http://www.bizwnews.com/news/articleView.html?idxno=154335
+1. **자율주행** (언론사 25곳)
+   - 웹젠, 임직원 자녀 대상 로봇· 자율주행 코딩 교육 진행 https://zdnet.co.kr/view/?no=20261207154300
+   - [시승기] 더뉴 BMW X5 '에어 서스펜션에 놀라고 자율주행 기대감 UP!' https://www.gpkorea.com/news/articleView.html?idxno=149368
+   - 현대차·에이투지, 시험장서부터 '삐끗'…K- 자율주행 기술력 시험대 https://www.ddaily.co.kr/page/view/2026120709173171080
+2. **현대차** (언론사 28곳)
+   - 현대차, 싼타페 부분변경 출시 임박…미국선 EREV 카드 '만지작' https://daily.hankooki.com/news/articleView.html?idxno=1432933
+   - 넥센타이어, 현대차 와 타이어 금형 제작 전 AI 소음 예측 기술 개발 https://www.getnews.co.kr/news/articleView.html?idxno=889826
+   - 현대차 美 판매 버팀목 된 하이브리드…판매 증가율 42% https://www.newsway.co.kr/news/view?ud=2026120714480930361
+3. **타이어 공급** (언론사 14곳)
    - 금호타이어, 군용 무인차량에 ‘펑크 없는 타이어’ 공급…에어리스 기... https://www.ddaily.co.kr/page/view/2026120709190338955
-   - 금호타이어, 공기 없는 타이어로 방산시장 진출 https://www.sentv.co.kr/article/view/sentv202612070150
-2. **현대차** (언론사 32곳)
-   - 현대차·에이투지, 시험장서부터 '삐끗'…K- 자율주행 기술력 시험대 https://www.ddaily.co.kr/page/view/2026120709173171080
-   - 현대차·BYD, 브라질 자동차 시장서 현지화 경쟁 본격화 http://www.metroseoul.co.kr/article/20261207500376
-   - "중국산 부품, 국산 둔갑 의혹" 정의선 현대차 회장 경찰 고발 당해 http://www.breaknews.com/1257378
-3. **자율주행** (언론사 24곳)
-   - 현대차·에이투지, 시험장서부터 '삐끗'…K- 자율주행 기술력 시험대 https://www.ddaily.co.kr/page/view/2026120709173171080
-   - 로봇택배에 자율주행 까지…ANU·희림이 설계한 미래 아파트 첫선 https://www.dt.co.kr/article/12099277?ref=naver
-   - 대구경북 자율주행 , 수년째 '지구 단위' 맴돌아…광주는 도시 전체가 시... https://www.imaeil.com/page/view/2026120709302145084
-4. **BMW** (언론사 25곳)
+   - 금호, 한화에어로스페이스 무인차량에 에어리스 타이어 공급 https://www.autodaily.co.kr/news/articleView.html?idxno=602808
+   - 금호타이어, 한화 군용 무인차량에 에어리스 타이어 공급 http://www.metroseoul.co.kr/article/20261207500275
+4. **로봇** (언론사 26곳)
+   - [더벨][i-point] 대동, 로봇·드론 앞세워 과수농업 시장 공략 본격화 https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612071542410880105730
+   - 웹젠, 임직원 자녀 대상 로봇· 자율주행 코딩 교육 진행 https://zdnet.co.kr/view/?no=20261207154300
+   - [위키마우스 비하인드] 박찬용 밀당PT 대표 "AI·로봇 시대, 인간에게 남... https://www.wikileaks-kr.org/news/articleView.html?idxno=195381
+5. **BMW X5** (언론사 11곳)
+   - 더 뉴 BMW X5, 강화된 유로 NCAP 안전성 평가서 최고 등급 획득 https://www.mediapen.com/news/view/1142947
+   - [시승기] 더뉴 BMW X5 '에어 서스펜션에 놀라고 자율주행 기대감 UP!' https://www.gpkorea.com/news/articleView.html?idxno=149368
    - [오토 뉴스브리핑] 더 뉴 BMW X5, 한층 엄격해진 유로 NCAP에서 최고 등... https://www.asiatime.co.kr/article/20261207500295
-   - "더 엄격해진 기준 통과" BMW 신형 X5, 유로 NCAP 최고 등급 https://www.econovill.com/news/articleView.html?idxno=759854
-   - BMW 뉴 X5, 강화된 유로 NCAP서 최고 안전등급 '별 5개' 획득 https://www.shinailbo.co.kr/news/articleView.html?idxno=5092233
-5. **로봇** (언론사 22곳)
-   - 티엑스알로보틱스, 대만·유럽·북미 로봇 수출로 '300만불 수출의 탑' ... https://www.klnews.co.kr/news/articleView.html?idxno=323916
-   - 대동, 과수농업에 로봇·드론 투입…스마트농업 사업 확대 https://news.mtn.co.kr/article/2026120713375792951
-   - AI·로봇 스타트업 펀드 부실 나도 면책…442조원 규모 http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612070060&t=NN
-6. **수출** (언론사 21곳)
-   - K9·K2 개량형에 국산 헬기까지…K방산, K-DEX서 수출 활로 모색 https://www.busan.com/view/busan/view.php?code=2026120714515840596
-   - 티엑스알로보틱스, 대만·유럽·북미 로봇 수출로 '300만불 수출의 탑' ... https://www.klnews.co.kr/news/articleView.html?idxno=323916
-   - K철강 수출 반등에도…높아지는 무역 장벽 ‘부담’ http://www.newstomato.com/ReadNews.aspx?no=1323220&inflow=N
+6. **전기차** (언론사 19곳)
+   - [현장] '수입차 무덤' 일본 놓지 않는 정의선, 전기차·수소차로 미래 모... https://www.businesspost.co.kr/BP?command=article_view&num=453869
+   - [ET시론]전기차 다음의 경쟁 한국은 지금 무엇에 투자할 것인가 https://www.etnews.com/20261207000127
+   - 포드·르노 공장도 하청 업체로…중국의 전기차 무한 굴기 https://www.dt.co.kr/article/12099305?ref=naver
 
 ## 지금 화제인 차
-- **X5** 기사 24건 · 출시
-- **싼타페** 기사 23건 · 출시
-- **투싼** 기사 13건
-- **쏘렌토** 기사 7건 · 판매 1위
-- **아이오닉 5** 기사 7건 · 판매 1위, 가격 인하, 보조금
-- **모델 Y** 기사 6건 · 판매 1위
+- **X5** 기사 26건 · 출시
+- **싼타페** 기사 22건 · 출시
+- **투싼** 기사 9건
+- **쏘렌토** 기사 6건 · 판매 1위
 - **아반떼** 기사 6건
-- **K5** 기사 3건 · 판매 1위
+- **아이오닉 5** 기사 6건
+- **모델 Y** 기사 5건 · 판매 1위
+- **팰리세이드** 기사 3건
 
 ## 출시 달력
 - X5: presale 2026-12-01 — 카빌리지, BMW X5 풀체인지 사전계약 특판 기획전 진행
 - 팰리세이드: out 2026-12-02 — "287마력 V6 품었다"... 현대 차, 美서 ' '팰리세이드 블랙 잉크' 출시
 - 포터: out 2026-12-03 — 현대차 차세대 포터 출시 임박…침체한 1t 트럭 시장 '반등' 주목
 - GV90: out 2026-12-03 — 무뇨스 현대 차 사장 “GV90 초기 반응 놀라워…미국 등 해외 시장 출시 ...
-- 싼타페: out 2026-12-07 — 현대차그룹, 美에 EREV 출시 준비… 싼타페·GV70·텔루라이드 투입
+- 싼타페: out 2026-12-07 — 현대차, 싼타페 부분변경 출시 임박…미국선 EREV 카드 '만지작'
 - CBR: tbd  — 혼다코리아, 'CB500 슈퍼 포어·CBR500R 포어' 연내 출시 ...사전예약 개시
 
 ## 지금 오토바이 이슈
-1. **오토바** (언론사 20곳)
-   - 달리는 차량에 돌 던지고 오토바이 운전자 폭행한 60대 체포 https://www.kwnews.co.kr/article/20261207500910
-   - 이유 없이 달리던 차· 오토바이 에 돌 던진 60대…경찰 향해서도 벽돌 투... http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261207.99099002079
-   - 주행차량에 돌던지고 오토바이 운전자에 둔기 휘둔 60대…순찰차도 파손 https://www.newsis.com/view/NISX20261207_0003898793
+1. **오토바** (언론사 21곳)
+   - 주행 차량에 돌 던지고 오토바이 운전자 폭행…경찰차까지 부순 60대 https://www.ajunews.com/view/20261207160102214
+   - 면허 없이 달려온 이란 여성들···47년 만에 ‘ 오토바이 면허’ 받는다 https://www.khan.co.kr/article/202612071543001
+   - 달리는 차량· 오토바이 에 돌 던지고 운전자 폭행한 60대 체포 https://news.sbs.co.kr/news/endPage.do?news_id=N1008881295&plink=ORI&cooper=NAVER
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 50곳)
-   - 산업은행 해킹 피해 200여명 정보유출 ⋯계좌·주민번호까지 털렸다 http://www.inews24.com/view/2034681
-   - [증권가 연쇄 해킹 上] 증권사 해킹 피해 10만명 육박…계좌번호부터 신... https://www.greened.kr/news/articleView.html?idxno=356617
-   - [이슈 진단] 해킹 에 멈춰 선 LG엔솔 글로벌 공장… LG전자·CNS도 '보안 비... https://www.financialpost.co.kr/news/articleView.html?idxno=305412
-2. **보안** (언론사 30곳)
-   - [이슈 진단] 해킹 에 멈춰 선 LG엔솔 글로벌 공장… LG전자·CNS도 '보안 비... https://www.financialpost.co.kr/news/articleView.html?idxno=305412
+1. **해킹** (언론사 36곳)
+   - NHN클라우드 광주 데이터센터 해킹 …" 개인정보 유출 확인안돼" https://www.fnnews.com/news/202612071603256456
+   - 증권사, 해킹 위협에 보안 대응 강화···해외 IP 차단 범위 확대 https://www.seoulfn.com/news/articleView.html?idxno=645141
+   - 송경희 " 해킹 , AI가 부채 청구"…티빙 처분, 내년 1분기로 https://www.edaily.co.kr/News/Read?newsId=03132406645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+2. **보안** (언론사 29곳)
+   - 증권사, 해킹 위협에 보안 대응 강화···해외 IP 차단 범위 확대 https://www.seoulfn.com/news/articleView.html?idxno=645141
+   - [ET단상] 진정한 '보안 스위치'의 기준…'트래픽 격리'에 있다 https://www.etnews.com/20261207000140
+   - [관망경]각자도생 끝난 AI해킹 시대, 국가 보안 판 다시 짜야 https://www.etnews.com/20261207000183
+3. **유출** (언론사 23곳)
+   - NHN클라우드 광주 데이터센터 해킹 …" 개인정보 유출 확인안돼" https://www.fnnews.com/news/202612071603256456
+   - 송경희 개인정보 위원장 "티빙 유출 사고 처분, 내년 초 발표" https://www.ddaily.co.kr/page/view/2026120714480450796
+   - 송경희 개보위원장 "티빙 유출 조사완료…내년 1분기 제재 논의" https://www.yna.co.kr/view/AKR20261207113400530?input=1195m
+4. **AGF** (언론사 23곳)
+   - 스마일게이트, AGF 2026서 카제나·미래시 팬덤 결집…현장 소통 확대 https://www.e-science.co.kr/news/articleView.html?idxno=141678
+   - 지스타, AGF에서 만난 신작들. 12월 뜨겁게 달구다 https://game.donga.com/125468/
+   - [ 게임 레이더] 넥슨·스마일게이트·엔씨, 팬 접점 확대…AGF 부스·CFS 결... http://www.thevaluenews.co.kr/news/view.php?idx=204107
+5. **게임** (언론사 19곳)
+   - 라인 게임 즈, 엠버 앤 블레이드 에픽 게임 즈 판매 1위…PC·콘솔 사업 반등... https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065596915591043
+   - 美 'GTA6'부터 국내 신작 까지 'AI 복제'에 속앓이… 게임 사들 대응 고심 https://www.hankyung.com/article/2026120733011
+   - 이력서 속 이변 찾는 공포 게임 '이력사서' 10일 스팀 출시 https://www.gamemeca.com/mv.php?inflow=naver&gid=1785016
+6. **사이버 공격** (언론사 8곳)
+   - 사이버 공격에 모든 공장 멈춘 LG엔솔…작년 정보보호 투자액 24% 감소 https://www.newsis.com/view/NISX20261207_0003898756
+   - '올해 日 IPO 최대어' WHI홀딩스, 사이버 공격에 IPO 취소 https://www.newspim.com/news/view/20261207000873
    - LG그룹 사이버 공격 비상…계열사 보안 점검 확대 (종합) https://www.mydaily.co.kr/page/view/2026120714511063838
-   - AI 시대 해킹 에 멈춘 자동화 공장…보안도 제조업 경쟁력 https://www.ekn.kr/web/view.php?key=20261207027139731
-3. **아주르 프로밀리아** (언론사 15곳)
-   - 넥슨 '아주르 프로밀리아' AGF 행사 성료…게임업계 연말 콘텐츠 확대 http://www.popcornnews.net/news/articleView.html?idxno=143070
-   - 넥슨 '아주르 프로밀리아', AGF 2026 성료…팬덤 접점 확대 https://www.mediapen.com/news/view/1142888
-   - 경품 조기 소진에 코스프레쇼까지…넥슨 ‘아주르 프로밀리아’, AGF 202... https://www.gameshot.net/common/con_view.php?code=GA6b1640386936e
-4. **AGF** (언론사 25곳)
-   - 엔씨, 'AGF 2026' 아스오라 부스 성황리 마무리…내년 1분기 출시 박차 https://www.xportsnews.com/article/2226805
-   - 엔씨 '아스오라', 역대급 AGF 2026의 중심에 서다 https://www.gameple.co.kr/news/articleView.html?idxno=217176
-   - 엔씨, ‘아스트라에 오라티오’ AGF 2026 사흘간 1만8천명 방문 https://www.globalepic.co.kr/view.php?ud=2026120715013821424ee4ea3d05_29
-5. **게임** (언론사 23곳)
-   - "서브컬처가 답이다"···12만 '찐팬'에 눈 돌린 국내 게임 기업들 http://www.enewstoday.co.kr/news/articleView.html?idxno=2501444
-   - 엘리멘타 '실버 팰리스' 사전예약 3000만 돌파… 게임 업계 신작 ·e스포츠... http://www.popcornnews.net/news/articleView.html?idxno=143071
-   - 라인 게임 즈 '엠버 앤 블레이드', 에픽 게임 즈 판매 1위…내년 1월 얼리 액... https://www.pointe.co.kr/news/articleView.html?idxno=88973
-6. **LG엔솔** (언론사 17곳)
-   - [이슈 진단] 해킹 에 멈춰 선 LG엔솔 글로벌 공장… LG전자·CNS도 '보안 비... https://www.financialpost.co.kr/news/articleView.html?idxno=305412
-   - LG엔솔 시스템 차단·NHN클라우드 침해···기업 덮친 사이버 공격 https://www.seoulfn.com/news/articleView.html?idxno=645117
-   - [비즈 인사이트] 금융·가상자산 이어 산업시설 LG엔솔도 뚫렸다…해킹... https://www.moneystorm.kr/news/articleView.html?idxno=9295
 
 ## 최근 자동차·오토바이 소식
-- 달리는 차량에 돌 던지고 오토바이 운전자 폭행한 60대 체포 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261207500910
-- 이유 없이 달리던 차· 오토바이 에 돌 던진 60대…경찰 향해서도 벽돌 투... (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261207.99099002079
-- EU 탄소국경세 첫 신고 코앞…산업부·기후부, 14차 합동 설명회 (betanews.net) https://www.betanews.net/article/view/beta202612070080
-- [현장] 태블릿 연결하니 ‘이 차는 이제 해커 겁니다’…안전 위협하는... (hani.co.kr) https://www.hani.co.kr/arti/economy/economy_general/1290854.html
-- [오토 뉴스브리핑] 더 뉴 BMW X5, 한층 엄격해진 유로 NCAP에서 최고 등... (asiatime.co.kr) https://www.asiatime.co.kr/article/20261207500295
-- 함안소방서, 폐차장 전기차 폐배터리 안전관리 강화계획 추진 (fpn119.co.kr) http://fpn119.co.kr/260528
-- 영천첨단부품소재산업지구, 미래차 산업 전환 모색 (womennews.co.kr) https://www.womennews.co.kr/news/articleView.html?idxno=285369
-- "한국 과수원 맞나요?"…농촌에 등장한 '특급 일꾼'의 정체 (hankyung.com) https://www.hankyung.com/article/202612074263i
-- 야구 중계도 '진짜 5G'로…LG유플러스, 새 수익원 찾는다 (ezyeconomy.com) https://www.ezyeconomy.com/news/articleView.html?idxno=242570
-- [이슈 진단] 해킹에 멈춰 선 LG엔솔 글로벌 공장… LG전자·CNS도 '보안 비... (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=305412
-- [게임월드] 넥슨ㆍ크래프톤ㆍ스마일게이트ㆍ시프트업ㆍ카카오게임즈ㆍ... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612071452472440282
-- [미리보는 K-DEX] 역대 '최대' 규모···무기 구매 '큰손들' 몰린다 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2501450
-- 인천대, AI 중심 인공지능대학 내년 출범 (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1108971
-- 트럼프의 300% 관세 압박에 삼성·SK 대미 투자 부담 커져 (kbsm.net) https://www.kbsm.net/news/view.php?idx=544948
-- AI·무인기·우주 기술까지…K-DEX서 펼쳐지는 K방산의 미래 (kukinews.com) https://www.kukinews.com/article/view/kuk202612070141
-- 중국산 테슬라 모델Y, 기아 쏘렌토 추월…수입차 첫 연간 1위 '초읽기' (newspim.com) https://www.newspim.com/news/view/20261207000801
-- 인천대학교, 내년 '인공지능대학' 출범 선포... 미래 AI 핵심인재 양성... (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=150001
-- 카랩, 기아 K5·테슬라 모델 Y 즉시출고 문의 비중 전체 평균 두 배 넘어 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=889802
-- [타이어업계 이모저모] 군용 무인차량에 펑크 없는 타이어 달고, AI로 설... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=154335
-- 대우건설, 고척1동서 '사랑의 김장 나눔' 봉사… 취약계층 겨울나기 지... (s-journal.co.kr) https://www.s-journal.co.kr/news/articleView.html?idxno=46012
+- 더 뉴 BMW X5, 강화된 유로 NCAP 안전성 평가서 최고 등급 획득 (mediapen.com) https://www.mediapen.com/news/view/1142947
+- 지커 모기업 지리 자동차 그룹, 올해 해외 판매 100만대 돌파 (mediapen.com) https://www.mediapen.com/news/view/1142959
+- [더벨][i-point] 대동, 로봇·드론 앞세워 과수농업 시장 공략 본격화 (thebell.co.kr) https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612071542410880105730
+- 스스로 계획 짜고 오답 검증… 한양대, '생각하는 AI' 핵심기술 개발 (fnnews.com) https://www.fnnews.com/news/202612071604248818
+- 李정부, 지방공항 5곳 관광 관문으로…외국인 '서울 쏠림' 깬다 (tf.co.kr) https://news.tf.co.kr/read/economy/2397900.htm
+- [현장] '수입차 무덤' 일본 놓지 않는 정의선, 전기차·수소차로 미래 모... (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=453869
+- 주행 차량에 돌 던지고 오토바이 운전자 폭행…경찰차까지 부순 60대 (ajunews.com) https://www.ajunews.com/view/20261207160102214
+- 인천공항 쏠림 깬다…청주·무안·양양·대구·김해 국제선 확대 (newsis.com) https://www.newsis.com/view/NISX20261207_0003898442
+- 북항 재개발, 교통 연결망이 과제…부산시의회서 모빌리티 허브 논의 (mediaus.co.kr) https://www.mediaus.co.kr/news/articleView.html?idxno=319414
+- 금융위, 신산업·정책펀드 투융자 면책 확대…442조 규모 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4123243
+- [ET시론]전기차 다음의 경쟁 한국은 지금 무엇에 투자할 것인가 (etnews.com) https://www.etnews.com/20261207000127
+- 美 '25% 관세' 압박에 술렁이는데…통상 수장의 판단은 달랐다 (hankyung.com) https://www.hankyung.com/article/202612074329i
+- "지방공항 국제선↑·교통결제 간소화"…외국인 지방관광 길 넓힌다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03112726645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 박정성 통상본부장 "美 25% 관세 크게 염려할 필요 없어" (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6618132?utm_source=naver&utm_medium=article&utm_campaign=20261207160054
+- 한미공동위 연내 무산…박정성, 美 직접 찾아 301조·디지털 대응 (etnews.com) https://www.etnews.com/20261207000336
+- 박정성 통상교섭본부장 "美 과잉생산 301조 25% 우려 크지 않아…한미 관... (dailian.co.kr) https://www.dailian.co.kr/news/view/1724106/?sc=Naver
+- 현대차, 싼타페 부분변경 출시 임박…미국선 EREV 카드 '만지작' (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1432933
+- 넥센타이어, 현대차 와 타이어 금형 제작 전 AI 소음 예측 기술 개발 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=889826
+- 한화 위성부터 현대로템 무인로봇까지…K-방산 신기술 한자리에 (donga.com) https://www.donga.com/news/Economy/article/all/20261207/135156106/1
+- 망 중립성 가이드라인 손질에…통신3사, 품질 차등 요금제 셈법 복잡 (metroseoul.co.kr) http://www.metroseoul.co.kr/article/20261207500452
 
 ## 최근 IT 소식
-- 샤오미 18, 12월 10일 중국 출시 확정…사전 예약 진행 (kbench.com) https://kbench.com/?q=node/283946
-- SK매직, 연말 고객 행사 확대…구독 경쟁력 강화 나서 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065593267360607
-- AI 에이전트 시대 주도권 잡는다…AWS가 이끄는 생태계 대전환 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261207134122
-- " AI 가 대신하는 일상"...네이버·카카오·피클, AI 비서 주도권 경쟁 (techm.kr) https://www.techm.kr/news/articleView.html?idxno=158132
-- 뉴욕 이어 서울서 AI 국제 공동 청문회 개최… 벤지오·러셀 등 증언 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026120715002279421
-- 국립한밭대 모바일융합공학과, 대학생 논문대회 금상·동상 4건 수상 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1116034
-- 한밭대, 제7회 학생상담센터 참여 공모전 시상 (ccnnews.co.kr) http://www.ccnnews.co.kr/news/articleView.html?idxno=419066
-- 한남대, 2026 ANCHOR 뉴스페이스 컨퍼런스 개최 (ccnnews.co.kr) http://www.ccnnews.co.kr/news/articleView.html?idxno=419068
-- “OLED 다음은 마이크로 LED”… 삼성디스플레이의 승부수 (mk.co.kr) https://www.mk.co.kr/article/12227806
-- 트럼프 '300% 관세' 압박 삼성·SK 대미 추가 투자 고심 (businesskorea.co.kr) https://www.businesskorea.co.kr/news/articleView.html?idxno=283074
-- 파인인포, 에센코어 '2026 코리아 이어엔드 서미트' 참가 (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=121060
-- 산업은행 해킹 피해 200여명 정보유출 ⋯계좌·주민번호까지 털렸다 (inews24.com) http://www.inews24.com/view/2034681
-- [증권가 연쇄 해킹 上] 증권사 해킹 피해 10만명 육박…계좌번호부터 신... (greened.kr) https://www.greened.kr/news/articleView.html?idxno=356617
-- 내년 미 의회, 무역정책 얼마나 통제할 수 있을까? (weeklytrade.co.kr) https://weeklytrade.co.kr/news/view.html?section=1&category=136&item=&no=102672
-- “67만전자·470만닉스 전망 접었다”…노무라, 반년 만에 목표가 하향 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026120714391260292
-- [금융권 이모저모]삼성자산운용, 퇴직연금 안전자산 30% 운용 방안 제시... (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=121064
-- 삼성전자, SiC·GaN 전력 반도체 시장 진출 사실상 접어 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261207100607
-- [현장] 태블릿 연결하니 ‘이 차는 이제 해커 겁니다’…안전 위협하는... (hani.co.kr) https://www.hani.co.kr/arti/economy/economy_general/1290854.html
-- 김과외, 2022 개정 교육과정 신규과목 업데이트 (gosiweek.com) https://www.gosiweek.com/article/1065587910072951
-- 식당 예약까지 AI 가 한다…네이버는 왜 검색 다음에 ‘결제’를 노리나 (betanews.net) https://www.betanews.net/article/view/beta202612070101
+- 애플, AI 에이전트용 앱스토어 검토…수수료 수익 지킬까 (aitimes.com) https://www.aitimes.com/news/articleView.html?idxno=218181
+- 2026년 브라질 식품 산업 정보 (dream.kotra.or.kr) http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=200&CONTENTS_NO=1&bbsGbn=403&bbsSn=403&pNttSn=245526
+- 라인 게임 즈, 엠버 앤 블레이드 에픽 게임 즈 판매 1위…PC·콘솔 사업 반등... (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065596915591043
+- 라온시큐어, 원해커·원태그 '인공지능 제품·서비스 확인서' 획득 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210037
+- 오락가락 코스피…2%대 상승하다 하락 마감, 코스닥도↓ (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6618166?utm_source=naver&utm_medium=article&utm_campaign=20261207160938
+- [데일리픽] TSMC, 1나노 공정 조기 추진…증권사 블록체인 상품 경쟁 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=721096
+- '김민수 검사' 아닌 진짜 검사 이름으로 속인다면? (sidae.com) https://www.sidae.com/article/2026120714051151770
+- NHN클라우드 광주 데이터센터 해킹 …" 개인정보 유출 확인안돼" (fnnews.com) https://www.fnnews.com/news/202612071603256456
+- 신성이엔지, 영업·시공·제조 삼각편대 '전진 배치' (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=723262
+- 증권사, 해킹 위협에 보안 대응 강화···해외 IP 차단 범위 확대 (seoulfn.com) https://www.seoulfn.com/news/articleView.html?idxno=645141
+- 삼성 갤럭시 S27 어떻게 달라지나… 3000니트 밝기·4종 라인업·M16 OLED 전... (biz.chosun.com) https://biz.chosun.com/it-science/ict/2026/12/07/ZHP6NAUMIRHRDFQG2V4SBYWBE4/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- 가천누리, 장애 인 미디어 콘텐츠 공모전 장려상 (incheonin.com) http://www.incheonin.com/news/articleView.html?idxno=122845
+- 투자 사기 주의보에 "증권사 재대차 금지하라" [뉴스톡 웰스톡] (newswell.co.kr) http://www.newswell.co.kr/news/articleView.html?idxno=24315
+- 송경희 위원장 "티빙 제재 내년에…KT·LGU+ 처분은 수사 이후" (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000351251?division=NAVER
+- 유안타증권 "비트코인 흔든 양자컴퓨터 공포"…엑스게이트·드림시큐리... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=511787
+- TD코웬 "양자 리스크, 비트코인만의 문제 아니다" (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=721068
+- 수요없는 '오버스펙'…SK하이닉스, 24GB D램 생산 멈추는 이유 (insightkorea.co.kr) https://www.insightkorea.co.kr/news/articleView.html?idxno=260721
+- '국산 NPU' 리벨리온·딥엑스, 대형 계약 잇따라 따냈다 (hankyung.com) https://www.hankyung.com/article/2026120732881
+- 한컴, AI 직원 '노마디안' 앞세워 미국시장 공략 (hankyung.com) https://www.hankyung.com/article/2026120732871
+- 엔씨 ‘아스트라에 오라티오’, AGF서 흥행 예고…1만8000명 방문 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612070225

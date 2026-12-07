@@ -1,69 +1,72 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-07 15:10 (한국 시간)
+갱신: 2026-12-07 16:08 (한국 시간)
 ## 지금 이슈
-1. **경기남부광역철도** (언론사 18곳)
-   - 수원 철도망, 동서남북 연결 추진… 경기남부광역철도 계획안 반영 https://gg.newdaily.co.kr/site/data/html/2026/12/07/2026120750242.html
-   - 수원시, 경기남부광역철도 국가철도망 계획안 반영…격자형 철도망 구축... https://www.cfnews.kr/news/article.html?no=114018
-   - [조한필의 視線] GTX-C ‘비용 절감’ 은 믿어도 되겠지 https://www.kukinews.com/article/view/kuk202612070125
-2. **김진일 금통위원** (언론사 12곳)
-   - 김진일 금통위원 " 금리 안내 '양날의 검'…점도표 전제도 설명해야" https://www.newsway.co.kr/news/view?ud=2026120713245857206
-   - ‘반클릭 매파’ 김진일 금통위원…“금융안정 위해 높은 금리 선호” https://www.edaily.co.kr/News/Read?newsId=02719126645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - 김진일 금통위원이 전한 '11월 동결론'… 금리 인상 반대 의견보니 https://www.newsway.co.kr/news/view?ud=2026120714063172280
-3. **철도** (언론사 21곳)
-   - 박완수 경남도지사, "철도·산업·경제 변화, 도민 삶의 질 향상으로 이... http://www.enewstoday.co.kr/news/articleView.html?idxno=2501467
-   - 제5차 국가 철도 망 구축계획안 익산 관련 사업 3건 반영 http://www.domin.co.kr/news/articleView.html?idxno=1578107
-   - 장혁 천안시의원 "동서관통로 조기 개통·철도과 신설 시급" https://www.ccdn.co.kr/news/articleView.html?idxno=1116013
-4. **금리** (언론사 18곳)
-   - 강남 집값 하락, 과거와 다르다…세금·금리·대출 '삼중 압박' https://www.pinpointnews.co.kr/news/articleView.html?idxno=511712
-   - 김진일 위원 "금통위원 2명, 불확실성-내수 취약 들어 금리 인상 반대" https://www.fnnews.com/news/202612071503341095
-   - [MONEY] 예금 금리 4% 시대…은행 정기예금 1037조 ‘사상 최대’ http://www.segyebiz.com/newsView/20261207511838?OutUrl=naver
-5. **코스피** (언론사 17곳)
-   - 美 긴축에 AI 수익성 불안까지…코스피 산타랠리 '먹구름' https://www.newsway.co.kr/news/view?ud=2026120713564500492
-   - 우리금융硏 "12월 美 연준 금리 인상 전망…환율 보합·코스피 제한적 반... https://www.getnews.co.kr/news/articleView.html?idxno=889818
-   - 코스피 조정에 호황 끝… 한 분기 만에 운용사 순익 93% ‘뚝’ https://m.skyedaily.com/news_view.html?ID=315827
-6. **반영** (언론사 16곳)
-   - 제5차 국가 철도 망 구축계획안 익산 관련 사업 3건 반영 http://www.domin.co.kr/news/articleView.html?idxno=1578107
-   - 수원 철도망, 동서남북 연결 추진… 경기남부 광역철도 계획안 반영 https://gg.newdaily.co.kr/site/data/html/2026/12/07/2026120750242.html
-   - [지역경제] 포천 GTX-G, 국가 철도 망 ‘추가검토사업’ 반영···"사업화... https://www.viva100.com/article/20261207500804
-7. **확보** (언론사 13곳)
-   - 남양주시, 2027년 국비 등 1조6603억 원 확보… 광역 교통망 확충 탄력 https://www.shinailbo.co.kr/news/articleView.html?idxno=5092183
-   - 원주시, GTX-D 연결·역대 최대 국비 확보…교통·산업·문화 대도약 추... https://www.newstnt.com/news/articleView.html?idxno=732701
-   - 남양주시, 내년 재원 1조6603억원 확보…도시 성장 기반 확충 https://www.asiatoday.co.kr/kn/view.php?key=20261207010002548
+1. **경기남부광역철도** (언론사 17곳)
+   - 수원시, 경기남부광역철도 계획안 반영…철도망 확장 http://www.enewstoday.co.kr/news/articleView.html?idxno=2501452
+   - "우리 동네도 GTX 온다"…35조 철도 망에 하남·의왕·김포 등 수혜지 '들... https://www.pointdaily.co.kr/news/articleView.html?idxno=328963
+   - [수원 24시] 수원시, ' 경기남부광역철도 ' 국가계획 반영…격자형 철도망... https://www.sisajournal.com/news/articleView.html?idxno=396557
+2. **코스피** (언론사 33곳)
+   - [포토] 코스피 , 외국인 매도에 뒷걸음질 https://www.edaily.co.kr/News/Read?newsId=03152086645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 코스피 , 급등락 끝 0.34% 하락…반도체 약세 속 지주사 강세 [fn마감시황... https://www.fnnews.com/news/202612071559243831
+   - 코스피 0.34% 하락 마감…외국인 8522억원 순매도 https://www.etnews.com/20261207000406
+3. **김진일 금통위원** (언론사 16곳)
+   - 김진일 금통위원 " 금리 결정 회의 줄일 필요 없어" https://www.ebn.co.kr/news/articleView.html?idxno=1734129
+   - 김진일 금통위원 "통화정책, 크게 틀리는 것 피해야" http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612070142&t=NN
+   - 김진일 금통위원 "K-점도표, 높은 불확실성 속 양날의 검…실제 정책과... https://www.widedaily.com/news/articleView.html?idxno=305841
+4. **금리** (언론사 24곳)
+   - 김진일 금통위원 " 금리 결정 회의 줄일 필요 없어" https://www.ebn.co.kr/news/articleView.html?idxno=1734129
+   - 전기 아끼면 최고 연 8% 금리 …iM뱅크 ‘e에너지 적금’ 출시 https://www.kbmaeil.com/article/20261207500182
+   - 연 4% 상품 등장...은행 정기예금 금리 줄인상 https://magazine.hankyung.com/business/article/202612074318b
+5. **철도** (언론사 21곳)
+   - 민주당 강원도당 “ 철도 망 7개 노선 반영 환영…착공까지 뒷받침” https://www.kwnews.co.kr/article/20261207501192
+   - 방한객 3000만 앞당긴다…지방공항· 철도 로 '지역 직행' https://www.fnnews.com/news/202612071408020695
+   - 전남광주 10조원 철도 망 청사진…국가계획안에 5개 노선 반영 https://view.asiae.co.kr/article/2026120715401686261
+6. **반영** (언론사 20곳)
+   - 광주민항, 내년 말 무안 이전…7차 공항개발계획 반영 https://www.newsis.com/view/NISX20261207_0003898988
+   - 민주당 강원도당 “ 철도 망 7개 노선 반영 환영…착공까지 뒷받침” https://www.kwnews.co.kr/article/20261207501192
+   - 전남광주 10조원 철도 망 청사진…국가계획안에 5개 노선 반영 https://view.asiae.co.kr/article/2026120715401686261
+7. **반도체** (언론사 17곳)
+   - 코스피 , 급등락 끝 0.34% 하락…반도체 약세 속 지주사 강세 [fn마감시황... https://www.fnnews.com/news/202612071559243831
+   - 코스피 , 개인·외인·기관 매도 속 하락 마감…반도체·2차전지 동반 약... https://www.ziksir.com/news/articleView.html?idxno=156071
+   - 코스피, 외국인 매도에 5223.94 마감…반도체 약세 속 보안주 급등 https://www.financialpost.co.kr/news/articleView.html?idxno=305447
 
 ## 신청 마감 임박
 - "스펙 대신 현장 경험"… 현대해상·SK, 청년 사회혁신 인재 60명 키운다 (마감 2026-12-13) https://www.koreaittimes.com/news/articleView.html?idxno=159815
 - 2027년 옥천군 공공도서관 기간제 근로자 공개 채용 외 (마감 2026-12-21) https://www.dynews.co.kr/news/articleView.html?idxno=877069
+- 강화군노인문화센터, 2027년 노인일자리 참여자 797명 모집 (마감 2026-12-24) https://www.gukjenews.com/news/articleView.html?idxno=3774660
+- 차바이오텍, 판교에 바이오 창업 거점 구축…연구부터 글로벌 진출까지... (마감 2026-12-31) https://www.e-science.co.kr/news/articleView.html?idxno=141672
 - 청년문화예술패스 12월 31일까지 사용…영화·도서 결제도 가능 (마감 2026-12-31) https://www.jemin.com/news/articleView.html?idxno=850137
 - 정부, 사이버보안 특화 AI 개발에 450억원 투입…고품질 보안 데이터 확... (마감 2026-12-31) https://www.dailysecu.com/news/articleView.html?idxno=209983
+- 파주시, 2027년 영농부산물 파쇄 신청 접수 (마감 2027-01-08) https://www.vegannews.co.kr/news/article.html?no=417927
 
 ## 최근 24시간 소식
-- 비트코인(BTC) 46% 날아갔다…2022년엔 37%였다 (coinreaders.com) http://coinreaders.com/276589
-- "밥 대신 빵, 식당 대신 편의점"···고 물가 에 달라진 한 끼 (womaneconomy.co.kr) https://www.womaneconomy.co.kr/news/articleView.html?idxno=262033
-- 내년 미 의회, 무역정책 얼마나 통제할 수 있을까? (weeklytrade.co.kr) https://weeklytrade.co.kr/news/view.html?section=1&category=136&item=&no=102672
-- 익산시, 기본형 공익직불금 400억원 지급 (domin.co.kr) http://www.domin.co.kr/news/articleView.html?idxno=1578081
-- 반도체가 이끌 내년 3.9% 성장…“호황 성과, 소비·고용으로 확산돼야... (etoday.co.kr) https://www.etoday.co.kr/news/view/2657743
-- 박완수 경남도지사, "철도·산업·경제 변화, 도민 삶의 질 향상으로 이... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2501467
-- [롱제비티] 무릎 아파 운동 배웠는데···여전히 계단 오르기 힘든 이유 (womaneconomy.co.kr) https://www.womaneconomy.co.kr/news/articleView.html?idxno=262019
-- 전월세 부담에 등 떠밀린 무주택자…서울 내 집 마련 문턱 더 높아져 (dt.co.kr) https://www.dt.co.kr/article/12099293?ref=naver
-- LG CNS, 2349억 LG AI연구원 학습 인프라 공급계약 [공시pick] (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=581256&class=17&grp=
-- [로펌 이슈 ] 지평, 지평주조·국립생물자원관과 'K-균주' 개발 손잡아 (newspim.com) https://www.newspim.com/news/view/20261207000871
-- 강남 집값 하락, 과거와 다르다…세금·금리·대출 '삼중 압박' (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=511712
-- 시중은행 인상기 연말 눈치싸움... 남은 대출 여력 1.4조원 (pressman.kr) https://www.pressman.kr/news/articleView.html?idxno=104853
-- [금융권 이모저모]삼성자산운용, 퇴직연금 안전자산 30% 운용 방안 제시... (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=121064
-- 제5차 국가 철도 망 구축계획안 익산 관련 사업 3건 반영 (domin.co.kr) http://www.domin.co.kr/news/articleView.html?idxno=1578107
-- 수원 철도망, 동서남북 연결 추진… 경기남부 광역철도 계획안 반영 (gg.newdaily.co.kr) https://gg.newdaily.co.kr/site/data/html/2026/12/07/2026120750242.html
-- 호남권 반도체 클러스터 ②…어떻게 변하게 되나? (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=758048
-- 공항개발에 5년간 16.4조 투입…7차 계획안, 직전 대비 1.9배↑ (electimes.com) https://www.electimes.com/news/articleView.html?idxno=375772
-- "AI 신약개발, 찾는 데서 '만드는 시대'로…글로벌 빅파마도 관심 커" (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/07/2026120713200696378
-- LH, 자립준비청년 등 800명에 입주 지원금 …1인당 20만원 (newspim.com) https://www.newspim.com/news/view/20261207000872
-- 김진일 위원 "금통위원 2명, 불확실성-내수 취약 들어 금리 인상 반대" (fnnews.com) https://www.fnnews.com/news/202612071503341095
-- 5만석 돔구장 최적지 광명시 “유연한 대관 구조 설계 가능” (kmib.co.kr) https://www.kmib.co.kr/article/20261207500723
-- 스포츠강좌이용권 2027 신청 마감…헬스장 강좌는 가맹시설만 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=417907
-- 곽현희 청주시의원 “첫만남이용권 적기 지원해야” (inews24.com) http://www.inews24.com/view/2034668
-- 美 긴축에 AI 수익성 불안까지…코스피 산타랠리 '먹구름' (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026120713564500492
-- [MONEY] 예금 금리 4% 시대…은행 정기예금 1037조 ‘사상 최대’ (segyebiz.com) http://www.segyebiz.com/newsView/20261207511838?OutUrl=naver
-- 日, 3분기 GDP 수정치 발표에 촉각⋯통화 긴축 시험대 (etoday.co.kr) https://www.etoday.co.kr/news/view/2657778
-- 한경硏 "내년 3.9% 성장 ... 수출·설비투자가 견인" (efnews.co.kr) http://www.efnews.co.kr/news/articleView.html?idxno=134591
-- 주담대 갈아타기, 3억원에 금리 1%p 낮추면…중도상환수수료부터 따져야 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=633971
-- '대어의 해' 전망 무색…국내 IPO 5년래 최저 (newstomato.com) http://www.newstomato.com/ReadNews.aspx?no=1323244&inflow=N
-- 마스가 기대에 조선기자재주 활짝…태광·KS인더스트리·HD현대마린솔루... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=511736
+- 제주도, 강풍·우박 인명·농작물 피해신고 16일까지 접수 (headlinejeju.co.kr) https://www.headlinejeju.co.kr/news/articleView.html?idxno=603413
+- [포토] 코스피 , 외국인 매도에 뒷걸음질 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03152086645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 코스피 , 급등락 끝 0.34% 하락…반도체 약세 속 지주사 강세 [fn마감시황... (fnnews.com) https://www.fnnews.com/news/202612071559243831
+- 부모급여·아동수당 달라진다…2027년 아이맞이 지원금 최대 2000만원, 1월... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634000
+- 올해 서울 주택 생애최초 매수자 비중 역대 최대…노원구는 65% (hani.co.kr) https://www.hani.co.kr/arti/economy/property/1290875.html
+- [이두영의 균형발전·지방분권을 위한 외침]정부는 국가 정책 일관성 지... (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1116058
+- [기획] 대출 규제· 전세 난·직주근접까지…수도권 집값, 왜 이렇게까지... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2028026
+- 코스피 0.34% 하락 마감…외국인 8522억원 순매도 (etnews.com) https://www.etnews.com/20261207000406
+- 투자 사기 주의보에 "증권사 재대차 금지하라" [뉴스톡 웰스톡] (newswell.co.kr) http://www.newswell.co.kr/news/articleView.html?idxno=24315
+- [포토] 코스피 , 반등 시도 끝 약보합 마감…외인·기관 ‘팔자’ (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03145526645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [마감시황] 코스피 , 17.61포인트(-0.34%) 내린 5223.94 마감 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=212687
+- ‘ 광역철도 시대’ 여는 홍천군, 미래 100년 바꿀 역세권 개발 밑그림 수... (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261207010002435
+- 광주민항, 내년 말 무안 이전…7차 공항개발계획 반영 (newsis.com) https://www.newsis.com/view/NISX20261207_0003898988
+- 제주 강풍·우박 피해 16일까지 신고… 소상공인 최대 5억 융자 추천 (fnnews.com) https://www.fnnews.com/news/202612071552335124
+- [포토] 휴대폰 가격 전년 대비 10.8% 상승 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2501485
+- 주식·비트코인 급락에 ‘포모’ 가고 ‘포고’…정기예금 100조원 늘었... (joongang.co.kr) https://www.joongang.co.kr/article/25485313
+- 李정부, 지방공항 5곳 관광 관문으로…외국인 '서울 쏠림' 깬다 (tf.co.kr) https://news.tf.co.kr/read/economy/2397900.htm
+- 창동·청량리·상봉에서 구리까지...동북권 주거벨트 확장 (fnnews.com) https://www.fnnews.com/news/202612070951351793
+- 차바이오텍, 판교에 바이오 창업 거점 구축…연구부터 글로벌 진출까지... (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=141672
+- [패트롤]청송군-안동병원-한국농어촌공사 안동지사 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261207024109799
+- 세계 제조업 30% 차지한 중국…저가 공세에 각국 공장 폐쇄·감원 (ajunews.com) https://www.ajunews.com/view/20261207154214144
+- 김진일 금통위원 " 금리 결정 회의 줄일 필요 없어" (ebn.co.kr) https://www.ebn.co.kr/news/articleView.html?idxno=1734129
+- 원/달러 환율 1,314.4원…장중 2년 2개월 만에 최저 (yna.co.kr) https://www.yna.co.kr/view/AKR20261207127400002?input=1195m
+- 'AI수익성 우려 지속' 코스피 약보합 FOMC 경계감…삼성전자 1.75%↑ (smedaily.co.kr) http://www.smedaily.co.kr/news/articleView.html?idxno=367172
+- 자산운용, '증시 쇼크'에 전분기比 순익 93.5%↓ (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2501532
+- [증시-마감] 코스피 , 외인 '팔자'에 뒷걸음질…0.34% 하락 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4448360
+- 코스피 , 외국인·기관 동반 매도에 5200선 턱걸이...장초반 상승분 반납 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=511780
+- 인천공항 제5활주로·제3여객터미널 검토…정부, 5개년 계획 공개 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731944&ref=A
+- 개보위원장 “AI 에이전트·스마트글래스 가이드라인 연내 공개” (viva100.com) https://www.viva100.com/article/20261207500972
+- 靑 "관저 이전에 51억원 썼다"…野 "세부 내역 공개해야" (hankyung.com) https://www.hankyung.com/article/202612074439H

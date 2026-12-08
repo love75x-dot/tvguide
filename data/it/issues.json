@@ -1,118 +1,124 @@
 {
- "updated": "2026-12-08T13:10:41.305793+09:00",
+ "updated": "2026-12-08T14:11:39.740956+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 41,
+   "count": 40,
    "items": [
     {
-     "title": "병·의원 136곳 해킹 위기…환자 기록 627만건 복구",
-     "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200727",
-     "t": "2026-12-08T13:10:00+09:00",
-     "by": "mstoday.co.kr"
+     "title": "금융권 연쇄 해킹 'AI 도구' 아르텍스, 완전 자동화 단계 진입…\"탐지 자...",
+     "link": "https://www.ddaily.co.kr/page/view/2026120814060234409",
+     "t": "2026-12-08T14:13:00+09:00",
+     "by": "ddaily.co.kr"
     },
     {
-     "title": "LG엔솔 ‘재가동’…제조업 해킹 우려 여전",
-     "link": "https://www.naeil.com/news/read/611602?ref=naver",
-     "t": "2026-12-08T13:06:00+09:00",
-     "by": "naeil.com"
+     "title": "NHN페이코 해킹 … 개인 회원 570만명 정보 유출",
+     "link": "https://www.etnews.com/20261208000294",
+     "t": "2026-12-08T14:11:00+09:00",
+     "by": "etnews.com"
     },
     {
-     "title": "美 국무부 결제 시스템 해킹 뒤늦게 알려져…2주째 복구 못해",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002847",
-     "t": "2026-12-08T12:52:00+09:00",
-     "by": "it.chosun.com"
+     "title": "[속보] NHN페이코 해킹 에 개인정보 570만 건 유출 …“결제 정보 는 제외”",
+     "link": "https://www.sedaily.com/article/20124105?ref=naver",
+     "t": "2026-12-08T14:09:00+09:00",
+     "by": "sedaily.com"
     },
     {
-     "title": "[뉴스in뉴스] 비트코인부터 거대공장까지…모두 해킹의 먹잇감",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732961&ref=A",
-     "t": "2026-12-08T12:38:00+09:00",
+     "title": "[속보] NHN페이코 해킹 으로 개인정보 570만건 유출 …“결제 정보 미포함...",
+     "link": "https://biz.heraldcorp.com/article/10962660?ref=naver",
+     "t": "2026-12-08T14:09:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "NHN페이코 해킹 당해 개인 570만·가맹점 36만 회원 정보 털려",
+     "link": "https://www.dt.co.kr/article/12099506?ref=naver",
+     "t": "2026-12-08T14:09:00+09:00",
+     "by": "dt.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "개인정보 유출",
+   "count": 15,
+   "items": [
+    {
+     "title": "[속보] NHN페이코 해킹 에 개인정보 570만 건 유출 …“결제 정보 는 제외”",
+     "link": "https://www.sedaily.com/article/20124105?ref=naver",
+     "t": "2026-12-08T14:09:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "NHN페이코, 회원 606만명 개인정보 유출 …NHN클라우드 해킹 파장 확산",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230947",
+     "t": "2026-12-08T14:08:00+09:00",
+     "by": "youthdaily.co.kr"
+    },
+    {
+     "title": "NHN페이코 개인정보 570만 건 유출 …“주민번호·신분증 등 포함”",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733039&ref=A",
+     "t": "2026-12-08T14:08:00+09:00",
      "by": "kbs.co.kr"
     },
     {
-     "title": "국내 병·의원 136곳 해킹 침입 확인 … 경찰, 랜섬웨어 조직 국제공조...",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/08/2026120850162.html",
-     "t": "2026-12-08T12:22:00+09:00",
-     "by": "newdaily.co.kr"
+     "title": "NHN페이코도 뚫렸다⋯606만 회원 개인정보 유출",
+     "link": "https://www.viva100.com/article/20261208500758",
+     "t": "2026-12-08T14:08:00+09:00",
+     "by": "viva100.com"
+    },
+    {
+     "title": "“2만1856명 개인정보 유출 ”…경찰, NH투자·삼성증권 해킹 내사 착수",
+     "link": "https://www.ddaily.co.kr/page/view/2026120813370047253",
+     "t": "2026-12-08T14:07:00+09:00",
+     "by": "ddaily.co.kr"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 27,
+   "count": 25,
    "items": [
     {
-     "title": "공급망 참여사 71%, 파트너사 보안 요건 못 맞췄다",
-     "link": "https://zdnet.co.kr/view/?no=20261208130006",
-     "t": "2026-12-08T13:06:00+09:00",
-     "by": "zdnet.co.kr"
+     "title": "AI 에이전트가 공격 무기이자 표적…안랩 \"내년 보안 키워드는 'AGENT'\"",
+     "link": "https://www.newsis.com/view/NISX20261208_0003900256",
+     "t": "2026-12-08T14:12:00+09:00",
+     "by": "newsis.com"
     },
     {
-     "title": "AI발 보안 쇼크…글로벌 암호체계 대수술",
-     "link": "https://www.naeil.com/news/read/611588?ref=naver",
-     "t": "2026-12-08T13:04:00+09:00",
-     "by": "naeil.com"
+     "title": "비트코인 보안 공포에 들썩인 아이온큐…양자보안 수혜 어디까지",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612080108&t=NN",
+     "t": "2026-12-08T14:05:00+09:00",
+     "by": "wowtv.co.kr"
     },
     {
-     "title": "파이오링크-망고부스트, ' AI 팩토리 보안' 협력",
-     "link": "https://zdnet.co.kr/view/?no=20261208125705",
-     "t": "2026-12-08T12:58:00+09:00",
-     "by": "zdnet.co.kr"
+     "title": "특검, 중앙선관위 추가 압수수색…‘전산 보안 허위 보고’ 정황 포착",
+     "link": "https://www.kukinews.com/article/view/kuk202612080113",
+     "t": "2026-12-08T14:04:00+09:00",
+     "by": "kukinews.com"
     },
     {
-     "title": "미 국무부 해외업체 대금결제 시스템, 사이버 공격 2주째 중단… 보안 취...",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=404463",
-     "t": "2026-12-08T12:38:00+09:00",
-     "by": "fntoday.co.kr"
+     "title": "AI 해킹 ‘100% 자동화’ 시대…안랩 “내년엔 보안 제품 무력화 공격 늘...",
+     "link": "https://www.etoday.co.kr/news/view/2658239",
+     "t": "2026-12-08T14:02:00+09:00",
+     "by": "etoday.co.kr"
     },
     {
-     "title": "선관위 특검, 중앙선관위 압수수색…' 보안 보고서 허위 작성' 정황 포착",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=732781",
-     "t": "2026-12-08T12:24:00+09:00",
-     "by": "hidomin.com"
-    }
-   ]
-  },
-  {
-   "name": "연간 결제액",
-   "count": 13,
-   "items": [
-    {
-     "title": "삼성 월렛, 연간 결제액 ‘100조원 시대’ 열었다…디지털 생활 플랫폼...",
-     "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/08/2026120880064.html",
-     "t": "2026-12-08T13:02:00+09:00",
-     "by": "dizzotv.com"
-    },
-    {
-     "title": "삼성월렛, 연간 결제액 100조 원 넘어···국내 간편결제 최초",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42110",
-     "t": "2026-12-08T11:54:00+09:00",
-     "by": "globale.co.kr"
-    },
-    {
-     "title": "삼성 월렛, 연간 결제액 100조 돌파…국내 간편결제 최초",
-     "link": "https://www.fnnews.com/news/202612081121277581",
-     "t": "2026-12-08T11:42:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "삼성월렛 연간 결제액 100조원 돌파…국내 간편결제 최초",
-     "link": "https://www.cnbizm.com/news/articleView.html?idxno=324103",
-     "t": "2026-12-08T11:42:00+09:00",
-     "by": "cnbizm.com"
-    },
-    {
-     "title": "삼성월렛, 연간 결제액 100조원 돌파…국내 간편결제 서비스 ‘최초’",
-     "link": "https://www.mk.co.kr/article/12228680",
-     "t": "2026-12-08T11:26:00+09:00",
-     "by": "mk.co.kr"
+     "title": "MS 기업용 메일 서버서 치명적 취약점 …KISA \" 보안 조치 권고\"",
+     "link": "http://www.inews24.com/view/2035093",
+     "t": "2026-12-08T14:02:00+09:00",
+     "by": "inews24.com"
     }
    ]
   },
   {
    "name": "사이버 공격",
-   "count": 13,
+   "count": 11,
    "items": [
+    {
+     "title": "[Focus] 사이버 공격에 멈춰 선 LG에너지솔루션의 글로벌 배터리 공장…...",
+     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283176",
+     "t": "2026-12-08T13:48:00+09:00",
+     "by": "businesskorea.co.kr"
+    },
     {
      "title": "사이버 공격에 멈췄던 LG엔솔, 초연결 생산망 취약성 노출",
      "link": "https://www.electimes.com/news/articleView.html?idxno=375804",
@@ -136,84 +142,78 @@
      "link": "https://www.datasom.co.kr/news/articleView.html?idxno=211176",
      "t": "2026-12-08T12:00:00+09:00",
      "by": "datasom.co.kr"
-    },
-    {
-     "title": "사이버 공격 잇따르자 병원들 보안 정비 착수",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120801413.html",
-     "t": "2026-12-08T11:36:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
   {
-   "name": "개인정보 유출",
-   "count": 11,
+   "name": "연간",
+   "count": 18,
    "items": [
     {
-     "title": "[단독] 경찰, NH투자·삼성증권 개인정보 유출 사건 내사 착수",
-     "link": "https://www.sedaily.com/article/20124072?ref=naver",
-     "t": "2026-12-08T13:05:00+09:00",
-     "by": "sedaily.com"
+     "title": "삼성월렛, 연간 결제액 100조원 시대…가입자도 2000만명 돌파",
+     "link": "https://www.mk.co.kr/article/12228810",
+     "t": "2026-12-08T14:12:00+09:00",
+     "by": "mk.co.kr"
     },
     {
-     "title": "파르나스호텔, 해킹 으로 고객 개인정보 유출",
-     "link": "https://www.etnews.com/20261208000211",
-     "t": "2026-12-08T11:47:00+09:00",
-     "by": "etnews.com"
+     "title": "지하철 탈 때도, 옷 살 때도 썼다…삼성 월렛, 국내 간편결제 첫 연간 1...",
+     "link": "https://www.segye.com/newsView/20261208505747?OutUrl=naver",
+     "t": "2026-12-08T14:02:00+09:00",
+     "by": "segye.com"
     },
     {
-     "title": "파르나스호텔 올해 두 번째 개인정보 유출 : 이번엔 호텔 예약·룸서비...",
-     "link": "https://www.huffingtonpost.kr/article/262734",
-     "t": "2026-12-08T11:36:00+09:00",
-     "by": "huffingtonpost.kr"
+     "title": "삼성 월렛, 연간 누적 결제액 100조원 돌파…가입자 수 2000만명 시대 열...",
+     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3170273",
+     "t": "2026-12-08T13:58:00+09:00",
+     "by": "ttlnews.com"
     },
     {
-     "title": "파르나스호텔, 석 달 만에 또 개인정보 유출 정황…예약 시스템 관리자...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850759",
-     "t": "2026-12-08T10:40:00+09:00",
-     "by": "jemin.com"
+     "title": "삼성 월렛, 국내 간편결제 시장 최초 연간 결제 금액 '100조 원' 돌파",
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028597",
+     "t": "2026-12-08T13:54:00+09:00",
+     "by": "nbntv.co.kr"
     },
     {
-     "title": "파르나스호텔, 또 개인정보 유출 …9월 해킹 이어 석 달 만에 또 구멍",
-     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/08/2026120880034.html",
-     "t": "2026-12-08T10:38:00+09:00",
-     "by": "digitalchosun.dizzo.com"
+     "title": "삼성전자 ‘삼성 월렛’, 국내 간편결제 최초 연간 결제액 100조 돌파",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612080143",
+     "t": "2026-12-08T13:40:00+09:00",
+     "by": "sentv.co.kr"
     }
    ]
   },
   {
-   "name": "비트코인",
-   "count": 16,
+   "name": "시대",
+   "count": 15,
    "items": [
     {
-     "title": "[뉴스in뉴스] 비트코인부터 거대공장까지…모두 해킹의 먹잇감",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732961&ref=A",
-     "t": "2026-12-08T12:38:00+09:00",
-     "by": "kbs.co.kr"
+     "title": "삼성월렛, 연간 결제액 100조원 시대…가입자도 2000만명 돌파",
+     "link": "https://www.mk.co.kr/article/12228810",
+     "t": "2026-12-08T14:12:00+09:00",
+     "by": "mk.co.kr"
     },
     {
-     "title": "디지털엑스, 비트코인 급락 분석 보고서 발간",
-     "link": "https://www.khgames.co.kr/news/articleView.html?idxno=311164",
-     "t": "2026-12-08T12:02:00+09:00",
-     "by": "khgames.co.kr"
+     "title": "AI 해킹 ‘100% 자동화’ 시대…안랩 “내년엔 보안 제품 무력화 공격 늘...",
+     "link": "https://www.etoday.co.kr/news/view/2658239",
+     "t": "2026-12-08T14:02:00+09:00",
+     "by": "etoday.co.kr"
     },
     {
-     "title": "[티조Q&A] 비트코인 왜 68% 급락했나? '디지털 금'의 종말? 기회?…12가지...",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/08/2026120890114.html",
-     "t": "2026-12-08T11:41:00+09:00",
-     "by": "tvchosun.com"
+     "title": "안랩 “AI 해킹 시대 본격화”…랜섬웨어 피해만 1만건 육박",
+     "link": "https://biz.heraldcorp.com/article/10962369?ref=naver",
+     "t": "2026-12-08T14:01:00+09:00",
+     "by": "biz.heraldcorp.com"
     },
     {
-     "title": "독일 도이체방크 \"비트코인 약세 길어질 수도\"…연준·기관 변수 겹쳤다",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721381",
-     "t": "2026-12-08T11:38:00+09:00",
-     "by": "digitaltoday.co.kr"
+     "title": "안랩 “AI 해킹 시대 본격화”…랜섬웨어 피해 올 1만건 육박",
+     "link": "https://biz.heraldcorp.com/article/10962418?ref=naver",
+     "t": "2026-12-08T14:01:00+09:00",
+     "by": "biz.heraldcorp.com"
     },
     {
-     "title": "\"내 비트코인도 털리는 거 아냐?\"…AI 공포에 글로벌 큰손들 뭉쳤다",
-     "link": "https://www.mt.co.kr/world/2026/12/08/2026120809040238643",
-     "t": "2026-12-08T11:34:00+09:00",
-     "by": "mt.co.kr"
+     "title": "삼성 월렛, 연간 누적 결제액 100조원 돌파…가입자 수 2000만명 시대 열...",
+     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3170273",
+     "t": "2026-12-08T13:58:00+09:00",
+     "by": "ttlnews.com"
     }
    ]
   }

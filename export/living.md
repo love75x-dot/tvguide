@@ -1,15 +1,15 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-08 13:10 (한국 시간)
+갱신: 2026-12-08 14:11 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 402건) · 많이 다룬 방향: 절약, 추천
+- **김장** (계절 살림, 기사 416건) · 많이 다룬 방향: 절약, 추천
 - **난방** (계절 살림, 기사 56건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 29건) · 많이 다룬 방향: 주의
 - **관리비** (생활비·절약, 기사 23건)
+- **곰팡이** (청소·세탁, 기사 9건) · 많이 다룬 방향: 주의, 추천
 - **전기요금** (생활비·절약, 기사 9건) · 많이 다룬 방향: 절약, 방법
+- **트리** (인테리어·가구, 기사 7건) · 많이 다룬 방향: 추천
 - **할인** (생활비·절약, 기사 7건) · 많이 다룬 방향: 절약
-- **트리** (인테리어·가구, 기사 6건) · 많이 다룬 방향: 추천
 - **가습기** (계절 살림, 기사 5건) · 많이 다룬 방향: 주의
-- **곰팡이** (청소·세탁, 기사 5건) · 많이 다룬 방향: 주의
 - **정리** (정리·수납, 기사 5건)
 - **건조기** (청소·세탁, 기사 3건) · 많이 다룬 방향: 절약, 방법
 - **원룸** (인테리어·가구, 기사 3건) · 많이 다룬 방향: 절약
@@ -33,23 +33,23 @@
 - 할인행사: 쓱데이(~2027-02-19), 블프, 십일절, 코세페, 넾다세일
 
 ## 최근 리빙 소식
-- 우리카드, 취약계층 190가구에 김장 김치 기부 (press9.kr) http://www.press9.kr/news/articleView.html?idxno=87896
-- 미래엔서해에너지, 현장 찾아 안전점검·이웃사랑 실천 (energy-news.co.kr) https://www.energy-news.co.kr/news/articleView.html?idxno=230414
-- 효성, 마포구 이웃들의 따뜻한 겨울나기 지원…쌀· 김장 김치 전달 (dizzotv.com) https://www.dizzotv.com/site/data/html_dir/2026/12/08/2026120880063.html
-- 롯데, 부산서 16년째 김장 나눔 (naeil.com) https://www.naeil.com/news/read/611576?ref=naver
-- 고양도시관리공사, 스마트 에너지 전환…ESS·EMS 연계 체계 구축 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181334
-- 딸기 ‘잿빛·꽃 곰팡이 병’ 주의…경남농기원, 관리 당부 (newsis.com) https://www.newsis.com/view/NISX20261208_0003900180
-- KB국민카드, 독거노인 겨울나기 지원… 전기매트·이불 전달 (koreaittimes.com) https://www.koreaittimes.com/news/articleView.html?idxno=159899
-- 경남농협-한돈자조금관리위, 김장 철 한돈 소비촉진 나눔행사 개최 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3775626
-- "에너지전환 4년 미루면 탄소가격 5배 뛴다" (newspenguin.com) https://www.newspenguin.com/news/articleView.html?idxno=22542
-- 효성, 마포구 취약계층에 쌀 10톤· 김장 김치 15톤 전달 (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=93418
-- 코스콤, 서울·부산서 김장 나눔…취약계층 따뜻한 겨울나기 지원 (mk.co.kr) https://www.mk.co.kr/article/12228761
-- 세탁 기 돌리는 시간만 바꿨을 뿐인데…전기요금 돌려받는 방법 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181355
-- 미래엔서해에너지, 취약계층 가스 안전점검·쌀 나눔…따뜻한 겨울나기... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=512036
-- [기고문] 김장 으로 아픈 몸 어떻게 하지?! (medisobizanews.com) http://www.medisobizanews.com/news/articleView.html?idxno=145249
-- 여주시 수도사업소, 공용차량·카드뉴스로 겨울철 동파 예방 '밀착 홍보... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=98061
-- 추위 녹인 연탄 3만3,100장…파주시 법원읍 82가구에 건넨 겨울 온정, 그... (greened.kr) https://www.greened.kr/news/articleView.html?idxno=356750
-- 무안군, 취약계층 28가구에 사랑의 땔감 전달 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5092611
-- KB국민카드, 독거노인 방한용품 지원…따뜻한 겨울나기 도와 (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=243718
-- 대구 동구, 청소년 성장 지원부터 취약계층 겨울나기까지...민관 협력 온... (pressian.com) https://www.pressian.com/pages/articles/2026120809521750052?utm_source=naver&utm_medium=search
-- “달리는 행정, 겨울철 동파 막는다”…여주시 수도사업소의 이색 홍보 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612080137
+- 우리카드, 지역 어르신 190가구에 겨울나기 김장 김치 전달 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=156200
+- 부산시, 기장군 재생에너지 보급사업 선정 (safetimes.co.kr) https://www.safetimes.co.kr/news/articleView.html?idxno=248341
+- [카드] 우리카드, 취약계층 190가구에 김장 김치 전달 (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=758249
+- 성북구, 어린이집부터 복지재단까지 연말 나눔 이어져 (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=243804
+- 화순군, 300여 명 손길 모아 사랑의 김장 김치 나눔 (sports.donga.com) https://sports.donga.com/region/article/all/20261208/135161710/1
+- 나주시, 미뤄온 상하수도 요금 조정 재개…상수도 8.6%·하수도 29.6% 인... (sports.donga.com) https://sports.donga.com/region/article/all/20261208/135161737/1
+- 해운대구새마을회, '외국인 관광객과 함께하는 김장 체험' 개최 (fnnews.com) https://www.fnnews.com/news/202612081405507299
+- 우리카드, 창신2동과 8년째 나눔 이어가…취약계층 190가구에 김장 김치 (kdfnews.com) http://www.kdfnews.com/news/articleView.html?idxno=191954
+- 대전 변동 화암사, 취약계층에 김장 김치 1천㎏ 기탁 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1116292
+- 효성, 마포구 취약계층 대상 '사랑의 쌀· 김장 김치' 전달 (ekoreanews.co.kr) https://www.ekoreanews.co.kr/news/articleView.html?idxno=89639
+- 김장 대신 '한 통씩'…김치 사 먹는 집 40% 넘었다 (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=758245
+- 롯데, 김장 1만 포기로 부산에 온정 전해 (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=91035
+- 잦은 겨울비에 경남 딸기 곰팡이 병 확산 우려 (knnews.co.kr) https://www.knnews.co.kr/news/articleView.php?idxno=1556961
+- 경남농협, 김장 철 맞아 한돈 소비촉진·나눔행사 펼쳐 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1027134
+- 농협광주본부, 대촌농협 '사랑의 김장 김치 나눔 행사' 성황리 개최 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=518478
+- 진주 토마토 이어 딸기 농가도 수난…잿빛·꽃 곰팡이 병 확산 (news1.kr) https://www.news1.kr/local/busan-gyeongnam/6379723
+- 농협 괴산군지부·괴산농협, 사랑의 김장 나눔 실천 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1116269
+- 김장 후 다리 저림 및 엉치 통증, 보행장애까지 이어진다면 '척추관협착... (medisobizanews.com) http://www.medisobizanews.com/news/articleView.html?idxno=145201
+- 창원특례시 여성회관마산관, 사랑의 김장 나눔 행사 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=325498
+- '19년 동안 동결' 나주시 상하수도 요금 내년 1월 인상 (news1.kr) https://www.news1.kr/local/gwangju-jeonnam/6379725

@@ -1,50 +1,50 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-08 13:10 (한국 시간)
+갱신: 2026-12-08 14:11 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 52건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **혈당** (질환·증상, 기사 51건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **독감** (질환·증상, 기사 40건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈압** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **유산균** (영양제, 기사 20건)
-- **지방간** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용
-- **당뇨** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용
+- **유산균** (영양제, 기사 23건)
+- **지방간** (질환·증상, 기사 18건) · 많이 다룬 방향: 부작용
+- **당뇨** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용
+- **고혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 에 좋은
 - **단백질** (영양제, 기사 13건)
 - **콜레스테롤** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은
-- **고혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 에 좋은
 - **커피** (식품·제철, 기사 8건) · 많이 다룬 방향: 먹는 법, 부작용
+- **염증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 - **코로나** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 - **다이어트** (운동·생활, 기사 6건)
-- **염증** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
 - **유방암** (질환·증상, 기사 6건)
 - **오메가3** (영양제, 기사 5건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
-- 단양군 보건의료원, 영춘면 상1리 경로당서 '찾아가는 건강 돌봄' 운영 (inews365.com) https://www.inews365.com/news/article.html?no=947045
-- 25kg 감량 성공… 40세 신동이 술 끊고 새롭게 시작했다는 '의외의 운동... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181307
-- 하동 농어촌 기본소득 운동 본부 출범…국가 지원·제도화 촉구 (breaknews.com) http://www.breaknews.com/1257720
-- “수육엔 배추, 고등어엔 무”⋯근육 지키고 혈관 챙기는 겨울철 음식 ... (kormedi.com) https://kormedi.com/?p=2919560
-- 건국대병원·분당서울대병원, 미토콘드리아 이식으로 유전성 난청 치료... (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612081248072370204ead0791_12
-- 대형견이 소형견보다 더 빨리 늙고 암컷보다는 수컷이 (olchiolchi.com) https://www.olchiolchi.com/%eb%8c%80%ed%98%95%ea%b2%ac%ec%9d%b4-%ec%86%8c%ed%98%95%ea%b2%ac%eb%b3%b4%eb%8b%a4-%eb%8d%94-%eb%b9%a8%eb%a6%ac-%eb%8a%99%ea%b3%a0-%ec%95%94%ec%bb%b7%eb%b3%b4%eb%8b%a4%eb%8a%94-%ec%88%98%ec%bb%b7/
-- 휴온스엔, 가톨릭대와 관절 건강 소재 공동개발 … 특허 기술 확보 (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=93417
-- 허리둘레, 작을수록 좋은 건 아니었다…사망위험 낮은 범위는 나이 따라... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02801126645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 순천향대서울병원 연구 진 “지방간 환자, 적혈구 크기 편차 크면 위험” (etoday.co.kr) https://www.etoday.co.kr/news/view/2658207
-- 성동구, ‘산업안전기동대’ 운영 1주년…소규모 사업장 산재 예방 선도... (etoday.co.kr) https://www.etoday.co.kr/news/view/2658214
-- [홍남수 피부]여드름, 나이에 맞는 맞춤치료가 답이다 (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94132
-- 상명대 윤주희 연구 교수, 스포츠과학과 공학 융합으로 고령자 근감소증... (unn.net) https://news.unn.net/news/articleView.html?idxno=602170
-- 동해시, 국민영양관리 우수기관 선정…복지부 장관 표창 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5092586
-- 혼밥 청년엔 요리교실, 산업단지엔 걷기운동…지역 건강 관리 확산 (news1.kr) https://www.news1.kr/bio/welfare-medical/6379634
-- 고장 난 세포 에너지 발전소 교체…유전성 난청 치료 실마리 (news1.kr) https://www.news1.kr/bio/welfare-medical/6379626
-- 비만치료제, 오십견 치료 옵션 가능성 확인돼 (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416230
-- 바이오벤처, 신약 하나 실패하면 끝장?… "VC도 위험부담 함께 짊어져야... (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81458
-- [뉴컬웰니스] 떼어낸 귤 흰 실에도 영양 이… 비타민C·펙틴의 진실 (nc.press) https://www.nc.press/news/articleView.html?idxno=632903
-- 편두통 CGRP 표적치료, 조기 시작 중요···난치성 환자 최대 6개월 평... (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=415922
-- 2040년 국내 부인암 환자 61% 증가 전망 (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=415919
-- ‘108kg’ 조째즈, 살찌운 주범으로 꼽은 ‘두 가지 음식’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/08/2026120801338.html
-- [똑똑한유통] NS홈쇼핑, 롯데홈쇼핑, 이랜드리테일, 서울우유, 정식품, ... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261208029430161
-- 희귀질환부터 중증외상까지…필수의료 헌신 8명에 김우중 의료인상 (news1.kr) https://www.news1.kr/bio/welfare-medical/6375323
-- 한국 건강 가정진흥원·가족정책학회 협약…가족센터 종사자 교육·컨설팅... (newspim.com) https://www.newspim.com/news/view/20261208000087
-- 제주 감기바이러스 검출률 전국 2배 육박…방역당국 '비상' (newsis.com) https://www.newsis.com/view/NISX20261208_0003900137
-- 스포뉴바, 운동 후 피부 식히는 '쿨링 라인' 3종 출시 (businesskorea.co.kr) https://www.businesskorea.co.kr/news/articleView.html?idxno=283156
-- 비만약 삭센다 성분, 오십견에도 효과 있을까?⋯동물실험서 관절 움직임... (kormedi.com) https://kormedi.com/?p=2920301
-- 농어촌 기본소득 하동 운동 본부 출범…13개 읍면 주민 운동 추진 (idomin.com) https://www.idomin.com/news/articleView.html?idxno=2021663
-- 합천군 바르게살기 운동 회원들, '오도산 양수발전소 유치' 한마음 한뜻 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=590692
-- [건강 365] 상처 늦게 아무는 당뇨 환자, 절개 줄이는 임플란트가 대안... (kyosu.net) https://www.kyosu.net/news/articleView.html?idxno=213417
+- ‘어른왕자’ 이경규, 5년 전 당뇨 전 단계 진단…면 6끼 뒤 3주 클린식... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181380
+- 신장 손상과 뇌 염증의 연결고리 찾았다 (dongascience.com) https://www.dongascience.com/news/view/81307
+- 항암 신약 기대감 커진다… 에이비엘바이오·앱클론·리가켐바이오 상승... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=512080
+- 휴온스엔, 가톨릭대 의대와 '미토콘드리아 조절' 관절 건강 소재 공동연... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3170384
+- 필로텍 '실종 예방 안심양말', 미국 수출시장 '노크' (dtnews24.com) http://www.dtnews24.com/news/articleView.html?idxno=818173
+- "의학 근거 있어도 '아버지 태아 산재' 안 된다"던 노동부, 연구 용역 추... (pressian.com) https://www.pressian.com/pages/articles/2026120809535269620?utm_source=naver&utm_medium=search
+- 천안시, 겨울철 한파 대비 한랭 질환 감시체계 가동 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1116183
+- 구로우리튼튼의원, 12월 10일 개원... 통증·만성 질환 통합 진료 (socialvalue.kr) https://www.socialvalue.kr/news/view/1065597528465098
+- 횡성군, '백세활력 운동 교실' 시범사업 성료…어르신 호응 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2501937
+- 기관지 손상되면 뼈도 약해진다?... 골다공증·골절 위험 증가 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71135
+- [금융 이모저모] 동양생명, 암환자도 가입하는 '우리WON하는다시온암보... (goodkyung.com) https://www.goodkyung.com/news/articleView.html?idxno=294299
+- 조시현·전용필 교수, 차광렬 학술상 수상⋯가임력 보존·배아 착상 연구 ... (kormedi.com) https://kormedi.com/?p=2920854
+- 비만 관리, 체중만 줄이면 될까...허리둘레 중요성 확인 (news2day.co.kr) https://www.news2day.co.kr/article/20261208500136
+- 대구 서구, 세정·건강·교육 분야 잇단 성과...주민 체감 행정 빛났다 (pressian.com) https://www.pressian.com/pages/articles/2026120812584422723?utm_source=naver&utm_medium=search
+- 휴온스엔, 가톨릭대와 관절 건강 소재 기술이전 계약…동아제약, 임신 ... (sisaon.co.kr) https://www.sisaon.co.kr/news/articleView.html?idxno=206767
+- LG생활건강·한양대, '유산균 유래 엑소좀' 활용한 노화 세포 회복 과정... (techholic.co.kr) http://www.techholic.co.kr/news/articleView.html?idxno=223975
+- [뷰티업계 이모저모] 먹는 뮤신 시장 성장… 올더뮤 ‘딥글로우’ 5000만... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/08/2026120801734.html
+- 반려견 노화 속도 비교했더니…"대형견·수컷이 빨리 늙는다" (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261208134624CMu
+- LG생활건강·한양대 연구팀, 유산균 엑소좀의 피부 세포 회복 기전 나노... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3170347
+- 나이 들수록 BMI 중심 비만 진단 한계 뚜렷···“체지방·동반질환 함... (khan.co.kr) https://www.khan.co.kr/article/202612081346001
+- "기침 예절 아시나요"… 부산부민병원, 주민 대상 호흡기 건강강좌 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026120813005590611
+- 성주군, 군민 건강부터 가족 행복·청소년 문화까지...세대별 맞춤 행정... (pressian.com) https://www.pressian.com/pages/articles/2026120813204308800?utm_source=naver&utm_medium=search
+- 머리카락 빠지는 양보다 굵기·밀도 변화 중요…탈모 초기 증상과 치료... (stardailynews.co.kr) https://www.stardailynews.co.kr/news/articleView.html?idxno=604186
+- 노사발전재단, 택배노동자 한랭 질환 예방 캠페인..방한물품 전달 (breaknews.com) http://www.breaknews.com/1257754
+- "무조건 살 빼는 게 능사 아냐, 체중·허리둘레 함께 봐야" (k-health.com) https://www.k-health.com/news/articleView.html?idxno=102702
+- 무조건 체중 감량이 정답 아니다?...복부비만 관리에 새 연구 결과 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=325483
+- 휴온스엔, 가톨릭대 의대와 맞손…관절 건강 소재 공동연구·기술이전 ... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=154460
+- 음료·과자에 든 ‘이 성분’…많이 먹는 사람 고혈압 위험 39% 높았다 ... (nownews.seoul.co.kr) https://nownews.seoul.co.kr/news/newsView.php?id=20261208601007&wlog_tag3=naver
+- 한국공학대 박사과정생 권구민 씨, 자폐스펙트럼장애 아동 뇌파 연구 로... (unn.net) https://news.unn.net/news/articleView.html?idxno=602135
+- 한국인 성인 1725만명 추적 관찰했더니…허리둘레 같아도 사망 위험 달... (digitalchosun.dizzo.com) http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/08/2026120880078.html

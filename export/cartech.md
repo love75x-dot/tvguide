@@ -1,40 +1,40 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-08 11:08 (한국 시간)
+갱신: 2026-12-08 12:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **스페이스X 합병** (언론사 38곳)
+1. **스페이스X 합병** (언론사 40곳)
+   - 테슬라·스페이스X 합병 무산…머스크 기업 통합 제동 https://www.mediaus.co.kr/news/articleView.html?idxno=319443
+   - 테슬라·스페이스X 합병 무산…삼성전자 22조 계약에 쏠리는 눈 https://dealsite.co.kr/articles/174278
    - 테슬라·스페이스X 합병 협상 '결렬'…머스크의 AI 사업 통합 구상에 걸... https://www.industrynews.co.kr/news/articleView.html?idxno=91021
-   - 테슬라·스페이스X 합병 결렬…4천조원대 '머스크 제국' 무산 https://www.goodnews1.com/news/articleView.html?idxno=467147
-   - ‘4700조원 머스크 제국’ 좌초… 테슬라·스페이스X 합병 무산 부른 3대... https://biz.chosun.com/science-chosun/science/2026/12/08/IL4PHHBF3BAMZO2DYJGKN42UBI/?utm_source=naver&utm_medium=original&utm_campaign=biz
 2. **머스크 제국** (언론사 18곳)
    - '머스크 제국' 무산 후폭풍…테슬라 급락에 국내 ETF도 '흔들' https://www.g-enews.com/view.php?ud=202612081100407805153ddfb15a_1
    - 테슬라·스페이스X 합병 결렬…4천조원대 '머스크 제국' 무산 https://www.goodnews1.com/news/articleView.html?idxno=467147
    - ‘4700조원 머스크 제국’ 좌초… 테슬라·스페이스X 합병 무산 부른 3대... https://biz.chosun.com/science-chosun/science/2026/12/08/IL4PHHBF3BAMZO2DYJGKN42UBI/?utm_source=naver&utm_medium=original&utm_campaign=biz
-3. **자율주행** (언론사 21곳)
+3. **자율주행** (언론사 22곳)
+   - 美 RAI 연구소, 산악자전거형 2륜 로봇 개발…비포장 산길 자율주행 도... https://www.irobotnews.com/news/articleView.html?idxno=50001
+   - ‘운반부터 제초까지’ 대동 자율주행 로봇...21만 과수농가 공략 https://biz.heraldcorp.com/article/10962459?ref=naver
    - 트럭도 자율주행 시대…타타대우모빌리티, 미래 상용차 기술 확보 가속 https://biz.heraldcorp.com/article/10962324?ref=naver
-   - "AI· 자율주행 로봇 시대, 보안 간과 안돼"... AI스페라, 한국범죄학회 ... https://www.boannews.com/news/articleView.html?idxno=147835
-   - 똑같은 자율주행 차 1대 늘리는데 60일 소요…경제계 “낡은 규제 걷어내... https://biz.heraldcorp.com/article/10961866?ref=naver
-4. **전기차** (언론사 23곳)
-   - 테슬라·BYD, 전기차 공세 속 정책 엇박자..세제· 보조금 '반쪽 처방' https://kpenews.com/View.aspx?No=4347855
-   - 사천소방서, 전기차 폐배터리 화재 예방 안전수칙 안내 http://fpn119.co.kr/260579
-   - 리비안 전기차 공급망 기대…TCC스틸·포스코인터내셔널 '함박웃음' https://www.pinpointnews.co.kr/news/articleView.html?idxno=511999
-5. **현대차** (언론사 22곳)
+4. **전기차** (언론사 24곳)
+   - 中지커, 한국서 전기차 넘어 PHEV까지…내년 신차 3종 출시 https://www.mt.co.kr/industry/2026/12/08/2026120811124416913
+   - 지커 7GT·8X·9X 내년 韓 상륙… 전기차 넘어 PHEV 제패 넘본다 https://www.fnnews.com/news/202612081130363345
+   - 전기차 늘어도 K-배터리는 '보릿고개'…현대차·포드까지 중국산 LFP로 ... https://www.thepublic.kr/news/articleView.html?idxno=330396
+5. **현대차** (언론사 20곳)
+   - 전기차 늘어도 K-배터리는 '보릿고개'…현대차·포드까지 중국산 LFP로 ... https://www.thepublic.kr/news/articleView.html?idxno=330396
    - 정의선·이재용의 6년 전 배터리 회동…GV90으로 꽃핀 삼성· 현대차 동맹 https://www.pointdaily.co.kr/news/articleView.html?idxno=329075
    - 기아, 현대차 이어 美 워싱턴 로비 '총력전'…차량 보안·트럼프 관세 파... https://www.theguru.co.kr/news/article.html?no=110740
-   - 중국산 부품 묵인 의혹···서민위, 정의선 회장 등 현대차 관계자 9명... https://www.seoulfn.com/news/articleView.html?idxno=645208
-6. **인천대 인공지능대학** (언론사 9곳)
-   - “AI가 짠 코드 오류 잡는 능력까지 평가”…인천대 ‘인공지능대학’... https://www.munhwa.com/article/11637050?ref=naver
-   - 인천대, 내년 인공지능대학 출범…AI 전문인재 양성 본격화 https://www.shinailbo.co.kr/news/articleView.html?idxno=5092431
-   - 인천대, 인공지능대학 출범…내년 AI 중심 학제 개편 https://view.asiae.co.kr/article/2026120808361562157
+6. **수출** (언론사 18곳)
+   - 수출 비중 절반 넘긴 제네시스…"'고성능 마그마' 해외서 통했다" https://www.newsis.com/view/NISX20261208_0003900088
+   - 내년 세계 車시장 커지는데… 한국은 수출·생산 뒷걸음 https://www.newscj.com/news/articleView.html?idxno=3455612
+   - 자동차 공장 해외 현지화하더니…내년 수출 올해보다 2.1% 감소 https://www.1conomynews.co.kr/news/articleView.html?idxno=51909
 
 ## 지금 화제인 차
 - **싼타페** 기사 23건 · 출시
-- **X5** 기사 17건 · 출시
+- **X5** 기사 16건 · 출시
 - **쏘렌토** 기사 7건 · 판매 1위
 - **모델 Y** 기사 7건 · 판매 1위
+- **렉스턴** 기사 5건
 - **투싼** 기사 5건 · 판매 1위
+- **팰리세이드** 기사 4건
 - **아이오닉 5** 기사 4건
-- **GV90** 기사 3건 · 출시
-- **렉스턴** 기사 3건
 
 ## 출시 달력
 - 팰리세이드: out 2026-12-02 — "287마력 V6 품었다"... 현대 차, 美서 ' '팰리세이드 블랙 잉크' 출시
@@ -51,71 +51,71 @@
    - 배터리도 연료탱크도 없는데 10억원…배트맨 타던 오토바이 의 가치 https://view.asiae.co.kr/article/2026120809004190306
 
 ## 지금 IT 이슈
-1. **냅냅** (언론사 40곳)
-   - KT, 단일 요금제 통신 브랜드 ‘냅냅’ 출시 …디지털 고객층 공략 https://sateconomy.co.kr/news/view/1065576857828868
-   - KT, 데이터 적게 쓰면 포인트로 돌려받는 '냅냅' 서비스 http://www.newswell.co.kr/news/articleView.html?idxno=24335
-   - 복잡한 통신 요금제는 잊어라…KT, '냅냅' 정식 출시 https://www.polinews.co.kr/news/articleView.html?idxno=750218
-2. **해킹** (언론사 38곳)
-   - [사설] AI발 해킹 시대, 산업 보안망 전면 재정비해야 https://biz.heraldcorp.com/article/10962331?ref=naver
-   - 공장까지 인질로 잡는 '랜섬웨어'...산업계 덮친 해킹 공포 https://www.ebn.co.kr/news/articleView.html?idxno=1734174
-   - [사설]스마트팩토리와 AI 해킹…위협 받는 게 배터리 공장뿐일까 https://view.asiae.co.kr/article/2026120810151362671
-3. **월렛 연간** (언론사 17곳)
-   - 삼성 월렛, 연간 결제액 첫 100조원 돌파 https://www.chosun.com/economy/tech_it/2026/12/08/KNACC4YW5FHMLGP32K4LNUJHHQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - 삼성전자 월렛, 연간 결제액 100조원 첫 돌파…가입자 2000만명 넘어 https://www.seoultimes.news/news/article.html?no=2000103242
-   - 삼성 월렛, 연간 결제액 100조원 돌파 http://www.newswatch.kr/news/articleView.html?idxno=82275
-4. **유출** (언론사 32곳)
-   - 세종로컬푸드 해킹 정황… 회원·생산자 정보 유출 가능성 https://www.inews365.com/news/article.html?no=946995
-   - 파르나스호텔, 석 달 만에 또 개인정보 유출 정황…예약 시스템 관리자... https://www.jemin.com/news/articleView.html?idxno=850759
-   - 파르나스호텔, 또 개인정보 유출 …9월 해킹 이어 석 달 만에 또 구멍 http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/08/2026120880034.html
-5. **보안** (언론사 28곳)
-   - “SW 방어 한계” 셧다운 공포…AI 서버 필수 스펙 된 ‘하드웨어 보안... https://www.mediapen.com/news/view/1143223
-   - 아우토크립트, 차량용 양자내성암호(PQC) 기술로 피지컬 AI 보안 선점 나... https://www.etoday.co.kr/news/view/2658177
-   - 비트코인, 12월 1일보다 22% 하락…수요 위축에 보안 우려 겹쳐 https://www.junggi.co.kr/news/articleView.html?idxno=38810
-6. **결제액 100조원** (언론사 14곳)
-   - 삼성 월렛, 연간 결제액 첫 100조원 돌파 https://www.chosun.com/economy/tech_it/2026/12/08/KNACC4YW5FHMLGP32K4LNUJHHQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - 삼성전자 월렛, 연간 결제액 100조원 첫 돌파…가입자 2000만명 넘어 https://www.seoultimes.news/news/article.html?no=2000103242
-   - 삼성 월렛, 연간 결제액 100조원 돌파 http://www.newswatch.kr/news/articleView.html?idxno=82275
+1. **해킹** (언론사 39곳)
+   - LG엔솔發 ‘해킹 공포’…삼성 ‘ 취약점 점검’ 현대차 ‘레드팀가동’ https://www.munhwa.com/article/11637153?ref=naver
+   - [4th리포트] 해킹 에 흔들리는 공급망…사이버보안이 경제안보다 http://www.4th.kr/news/articleView.html?idxno=2123654
+   - [단독] 해킹 에 공장 멈춘 LG엔솔…KB손보에 500억 사이버보험 가입 https://www.sedaily.com/article/20124053?ref=naver
+2. **보안** (언론사 28곳)
+   - 선관위 특검, 중앙선관위 압수수색··· 보안 관리 보고서 '허위 작성' 포... https://www.todaykorea.co.kr/news/articleView.html?idxno=409859
+   - 코난테크놀로지, 에이엠과 맞손…국방 드론 AI· 통신 보안 협력 https://zdnet.co.kr/view/?no=20261208113855
+   - 특검, 중앙선관위 압수수색…" 보안 관리 보고서 허위 작성 정황" https://www.newsis.com/view/NISX20261208_0003900074
+3. **유출** (언론사 27곳)
+   - 랜섬웨어 70% 제조업 공격… 금전요구·기밀 유출 ‘이중갈취’ https://www.munhwa.com/article/11637152?ref=naver
+   - 파르나스호텔 해킹 … 고객 정보 대량 유출 https://www.munhwa.com/article/11637126?ref=naver
+   - 파르나스호텔, 해킹 으로 고객 개인정보 유출 https://www.etnews.com/20261208000211
+4. **LG엔솔** (언론사 20곳)
+   - LG엔솔 사태·AI發 암호전쟁… ‘사이버 국방’ 화급하다[사설] https://www.munhwa.com/article/11637154?ref=naver
+   - LG엔솔發 ‘해킹 공포’…삼성 ‘ 취약점 점검’ 현대차 ‘레드팀가동’ https://www.munhwa.com/article/11637153?ref=naver
+   - [단독] 해킹 에 공장 멈춘 LG엔솔…KB손보에 500억 사이버보험 가입 https://www.sedaily.com/article/20124053?ref=naver
+5. **냅냅** (언론사 23곳)
+   - KT, 5G무제한 '냅냅' 개통 시작···데이터 사용량 따라 포인트 환급 http://www.whitepaper.co.kr/news/articleView.html?idxno=269552
+   - KT, 디지털 통신 브랜드 '냅냅' 출시 ···단일 요금제 시장 공략 http://www.enewstoday.co.kr/news/articleView.html?idxno=2501800
+   - 5G 무제한 쓰고 덜쓰면 포인트 돌려주는 KT '냅냅' 8일 출격 https://www.fnnews.com/news/202612081113527441
+6. **월렛 연간** (언론사 11곳)
+   - 삼성 월렛, 연간 결제액 100조 돌파…국내 간편결제 최초 https://www.fnnews.com/news/202612081121277581
+   - 삼성 월렛, 연간 결제액 100조원 돌파…가입자 2000만명↑ https://www.smarttoday.co.kr/ko-kr/articles/114420
+   - '삼성 월렛', 연간 결제 금액 100조원 돌파…국내 간편결제 시장 최초 https://www.econovill.com/news/articleView.html?idxno=759964
 
 ## 최근 자동차·오토바이 소식
-- '눈치없는' 테슬라, 국토부에 FSD 두 번째 노크..."세액공제 판국에" (gpkorea.com) https://www.gpkorea.com/news/articleView.html?idxno=149422
-- 테슬라·BYD, 전기차 공세 속 정책 엇박자..세제· 보조금 '반쪽 처방' (kpenews.com) https://kpenews.com/View.aspx?No=4347855
-- 위성통신부터 피지컬AI까지 움직이는 6G 한자리서 본다 (fnnews.com) https://www.fnnews.com/news/202612081049511706
-- 양양군농업기술센터, 농기계 교육훈련 전국 우수기관 선정 (ajunews.com) https://www.ajunews.com/view/20261208110320088
-- [여전히 비(悲)정규직④] 배달 라이더 | 플랫폼이 만든 질주 본능...위태... (ntoday.co.kr) https://www.ntoday.co.kr/news/articleView.html?idxno=131442
-- 현대로템, 'K-DEX 2026'서 K2 전차·무인로봇 공개…미래 전장 기술 청사... (moneystorm.kr) https://www.moneystorm.kr/news/articleView.html?idxno=9323
-- '머스크 제국' 무산 후폭풍…테슬라 급락에 국내 ETF도 '흔들' (g-enews.com) https://www.g-enews.com/view.php?ud=202612081100407805153ddfb15a_1
-- “SW 방어 한계” 셧다운 공포…AI 서버 필수 스펙 된 ‘하드웨어 보안... (mediapen.com) https://www.mediapen.com/news/view/1143223
-- "일하는 피지컬 AI 공개"…마음AI, 'CES 2027'서 6개 산업 사례 소개 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261208110547
-- AMD, 피지컬 AI 생태계 본격 확대…로봇 시뮬레이션 전문기업 '로보텍AI... (aitimes.kr) https://www.aitimes.kr/news/articleView.html?idxno=43082
-- 모빌테크, 중기부 딥테크 과제 선정 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=891498
-- 더 뉴 벤츠 GLE, 2026 유로 NCAP 신차 안전도 평가서 ‘★★★★★’ 획... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10962321?ref=naver
-- 45년 만에 바뀌는 軍 기관단총…SNT모티브, 무인전력으로 영역 확대 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02522326645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 인천 자동차 부품 업계 종사자 36.2%가 50대 이상...고령화·숙련단절 빨... (joongboo.com) https://www.joongboo.com/news/articleView.html?idxno=363744752
-- 트럭도 자율주행 시대…타타대우모빌리티, 미래 상용차 기술 확보 가속 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10962324?ref=naver
-- 국립부경대, ‘인공지능과 미래융합기술 워크숍’ 개최 (busan.com) https://www.busan.com/view/busan/view.php?code=2026120811023533017
-- 시지트로닉스, 센서 매출 55억원 전망 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=891515
-- 화물열차 탈선 막는다…절연레일 5만2000여곳 전수점검 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02512486645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 사천소방서, 전기차 폐배터리 화재 예방 안전수칙 안내 (fpn119.co.kr) http://fpn119.co.kr/260579
-- "AI· 자율주행 로봇 시대, 보안 간과 안돼"... AI스페라, 한국범죄학회 ... (boannews.com) https://www.boannews.com/news/articleView.html?idxno=147835
+- '아시아 최대' 지상방산展 K-DEX 개막…45개국·581개사 참가 (yna.co.kr) https://www.yna.co.kr/view/AKR20261208092000504?input=1195m
+- LG엔솔, ESS 생산 타격… 데이터센터 인프라 불똥 (munhwa.com) https://www.munhwa.com/article/11637151?ref=naver
+- 경총 “첨단산업 규제 완화로 내수 숨통을” (munhwa.com) https://www.munhwa.com/article/11637130?ref=naver
+- 로봇 거느린 전차, 드론 실은 헬기… K방산의 진화 (munhwa.com) https://www.munhwa.com/article/11637125?ref=naver
+- 전주시, 기린대로 BRT 내년 2월 개통 목표 막바지 공사 박차 (kukinews.com) https://www.kukinews.com/article/view/kuk202612080089
+- 美 RAI 연구소, 산악자전거형 2륜 로봇 개발…비포장 산길 자율주행 도... (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50001
+- 쏘카, 차량 매입 연계한 장기 구독 서비스 ‘쏘픽 트레이드인’ 선보여 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612081151538297204ead0791_12
+- 전주 기린대로 BRT, 내년 2월 개통…교통체계 바뀐다 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=723389
+- 테슬라·스페이스X 합병 무산…머스크 기업 통합 제동 (mediaus.co.kr) https://www.mediaus.co.kr/news/articleView.html?idxno=319443
+- 벤츠 GLE, ENCAP 최고 안전 등급 획득 (autotimes.co.kr) http://autotimes.co.kr/detail.php?number=690295&thread=27
+- LG엔솔, 글로벌 공장 13곳 재가동…공급망 사이버보안 시험대 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10962496?ref=naver
+- AI '사고 회로' 역추적해 잘못된 결과 바로잡는다 (dongascience.com) https://www.dongascience.com/news/view/81301
+- 기아·현대로템, 'K-DEX 2026' 참가…현대차그룹 방산 기술 총집결 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4448526
+- 中지커, 한국서 전기차 넘어 PHEV까지…내년 신차 3종 출시 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/08/2026120811124416913
+- 전주시 "기린대로 BRT 내년 2월 개통 목표" (newspim.com) https://www.newspim.com/news/view/20261208000578
+- 지커 7GT·8X·9X 내년 韓 상륙… 전기차 넘어 PHEV 제패 넘본다 (fnnews.com) https://www.fnnews.com/news/202612081130363345
+- 수출 비중 절반 넘긴 제네시스…"'고성능 마그마' 해외서 통했다" (newsis.com) https://www.newsis.com/view/NISX20261208_0003900088
+- 명지대 정상국 교수팀, 빗물과 먼지 스스로 제거하는 '피지컬 AI의 눈' ... (unn.net) https://news.unn.net/news/articleView.html?idxno=602167
+- [이 시각 주요 뉴스] (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000351438?division=NAVER
+- ‘운반부터 제초까지’ 대동 자율주행 로봇...21만 과수농가 공략 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10962459?ref=naver
 
 ## 최근 IT 소식
-- [항공 라운지] 트리니티∙에어프랑스∙대한항공∙파라타∙에어프레미아... (kdfnews.com) http://www.kdfnews.com/news/articleView.html?idxno=191935
-- [경제소식] 카카오뱅크, AI 활용해 신용관리 서비스 강화 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2123672
-- 코히어, 음성인식 AI 경쟁 가세…한국어 등 14개 언어 지원 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261208081911
-- 블리즈컨, 내년도 개최 불발…28년 개최 예정 (wolyo.co.kr) https://www.wolyo.co.kr/news/articleView.html?idxno=321756
-- 구글, 제미나이 코딩 모델 API 가격 2배 인상…개발자 비용 부담 가중 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261208083056
-- KGM, 렉스턴 PHEV 실내 공개…15.6인치 디스플레이· AI 음성비서 탑재 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026120810035735160
-- 텐마인즈, AI 슬립봇 프로 사전판매 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=891496
-- AI 에이전트 '빅 5' 경쟁 본격화…네이버·카카오는 자체 생태계, 美 빅... (seouleconews.com) http://www.seouleconews.com/news/articleView.html?idxno=95508
-- LG엔솔 공장 멈추고 日기업은 상장 철회… 세계 곳곳서 사이버 공격 (biz.chosun.com) https://biz.chosun.com/international/international_general/2026/12/08/UNOK3O73ANGO7LYIIEIN4UTXZI/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- [사설] AI발 해킹 시대, 산업 보안망 전면 재정비해야 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10962331?ref=naver
-- 삼성전자·SK하이닉스 67만원·470만원 부르더니…노무라가 돌연 바꾼 전... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181304
-- 고사 위기 韓 SiC·GaN 생태계…중국 등 '해외 종속' 우려 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261208093126
-- [주목! e금융] IBK기업·우리은행·카카오·토스·케이뱅크..." AI 위험관리... (kdfnews.com) http://www.kdfnews.com/news/articleView.html?idxno=191934
-- 챗GPT 2년 앞선 '구광모의 AI '···6년 쌓은 내공 "시장 뚫는다" (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=329088
-- “SW 방어 한계” 셧다운 공포…AI 서버 필수 스펙 된 ‘하드웨어 보안... (mediapen.com) https://www.mediapen.com/news/view/1143223
-- SK하이닉스, 소부장 협력사 자금난 해소 나서…AI 메모리 공급망 내실 강... (greened.kr) https://www.greened.kr/news/articleView.html?idxno=356729
-- SBI인베 추연환 상무, 장관상 수상 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=891506
-- 아우토크립트, 차량용 양자내성암호(PQC) 기술로 피지컬 AI 보안 선점 나... (etoday.co.kr) https://www.etoday.co.kr/news/view/2658177
-- 클라우드플레어, PQC 전환 앞당겨 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=891500
-- 삼성 월렛, 연간 결제액 첫 100조원 돌파 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/08/KNACC4YW5FHMLGP32K4LNUJHHQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- '최원준호' 삼성 MX, 내년 스마트폰 2.3억대 출하 목표...10월 계획보다... (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261208105828
+- 中 창신메모리, HBM3E 양산 개시⋯무서운 속도로 K 반도체 추격 (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=602850
+- 구글, '제미나이 4' 고성능 모델 API 가격 두 배로 인상 (aitimes.com) https://www.aitimes.com/news/articleView.html?idxno=218203
+- 최첨단 AI 도 돈 버는 능력은 아직...15개 사업체 모두 적자 (aitimes.com) https://www.aitimes.com/news/articleView.html?idxno=218189
+- 송경희 개보위원장 "티빙 제재, 내년 1분기 논의" (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630168
+- 하나카드, 먹깨비 제휴카드 출시...이용액 20% 하나머니로 적립 (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065575859971004
+- 13일 만에 임명된 천지닝 후임, 왜 ‘현역 부총리’ 장궈칭일까 (khan.co.kr) https://www.khan.co.kr/article/202612081205001
+- 5G보다 더 비싸진 OTT 구독료 (koreadaily.com) https://www.koreadaily.com/article/20261207190346177
+- LG엔솔 사태·AI發 암호전쟁… ‘사이버 국방’ 화급하다[사설] (munhwa.com) https://www.munhwa.com/article/11637154?ref=naver
+- 이마트24, 연말 주류 매출 겨냥...위스키·와인·맥주 할인전 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=141763
+- 랜섬웨어 70% 제조업 공격… 금전요구·기밀 유출 ‘이중갈취’ (munhwa.com) https://www.munhwa.com/article/11637152?ref=naver
+- LG엔솔發 ‘해킹 공포’…삼성 ‘ 취약점 점검’ 현대차 ‘레드팀가동’ (munhwa.com) https://www.munhwa.com/article/11637153?ref=naver
+- 디지털엑스, 비트코인 급락 분석 보고서 발간 (khgames.co.kr) https://www.khgames.co.kr/news/articleView.html?idxno=311164
+- [초점] AI, 기술 시연 넘어 '현장·경제'로…미리보는 CES 2027 (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=102813
+- 병원 해킹해 연 매출 10% 요구…경찰, 랜섬웨어 공격에 FBI와 공조수사 (fnnews.com) https://www.fnnews.com/news/202612081053554432
+- LG전자, 공간 제약 허문 프리미엄 오디오…CES 2027서 신제품 공개 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=569540
+- [AroundX 미라클 | 메이즈] 가게 사장님도 놀랄 AI 의 눈썰미 (fortunekorea.co.kr) https://www.fortunekorea.co.kr/news/articleView.html?idxno=55027
+- [긴급진단·상] 사이버 공격에 멈춘 스마트팩토리 (datasom.co.kr) https://www.datasom.co.kr/news/articleView.html?idxno=211176
+- [4th리포트] 해킹 에 흔들리는 공급망…사이버보안이 경제안보다 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2123654
+- [단독] 해킹 에 공장 멈춘 LG엔솔…KB손보에 500억 사이버보험 가입 (sedaily.com) https://www.sedaily.com/article/20124053?ref=naver

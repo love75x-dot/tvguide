@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:08:31.722518+09:00",
+ "updated": "2026-12-08T12:08:32.597601+09:00",
  "hot": [
   {
    "name": "싼타페",
@@ -13,8 +13,8 @@
   },
   {
    "name": "X5",
-   "count": 17,
-   "prev": 35,
+   "count": 16,
+   "prev": 36,
    "rise": 53,
    "moto": false,
    "why": [
@@ -42,6 +42,14 @@
    ]
   },
   {
+   "name": "렉스턴",
+   "count": 5,
+   "prev": 2,
+   "rise": -13,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "투싼",
    "count": 5,
    "prev": 0,
@@ -52,10 +60,26 @@
    ]
   },
   {
+   "name": "팰리세이드",
+   "count": 4,
+   "prev": 1,
+   "rise": -4,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "아이오닉 5",
    "count": 4,
    "prev": 8,
    "rise": -1,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "GLC",
+   "count": 3,
+   "prev": 0,
+   "rise": 4,
    "moto": false,
    "why": []
   },
@@ -68,30 +92,6 @@
    "why": [
     "출시"
    ]
-  },
-  {
-   "name": "렉스턴",
-   "count": 3,
-   "prev": 2,
-   "rise": -13,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "타스만",
-   "count": 3,
-   "prev": 0,
-   "rise": -10,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "K5",
-   "count": 3,
-   "prev": 1,
-   "rise": 1,
-   "moto": false,
-   "why": []
   }
  ],
  "calendar": [

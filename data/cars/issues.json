@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-08T19:08:39.681224+09:00",
+ "updated": "2026-12-08T20:08:29.205246+09:00",
  "car": [
   {
    "name": "지커",
-   "count": 39,
+   "count": 35,
    "items": [
     {
      "title": "고급차 시장까지 중국차 공세… 지커, 내년 신차 3종 투입",
@@ -39,8 +39,14 @@
   },
   {
    "name": "전기차",
-   "count": 32,
+   "count": 30,
    "items": [
+    {
+     "title": "“ 전기차 도 아닌데 순식간에 불길” BMW M5 전복 사고에 쏟아진 비판",
+     "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065608511123612",
+     "t": "2026-12-08T19:30:00+09:00",
+     "by": "thedrive.co.kr"
+    },
     {
      "title": "아우디, 美에 SUV 공장 신설… 獨공장은 전기차 전환",
      "link": "https://www.dt.co.kr/article/12099614?ref=naver",
@@ -64,12 +70,6 @@
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010003257",
      "t": "2026-12-08T17:44:00+09:00",
      "by": "asiatoday.co.kr"
-    },
-    {
-     "title": "현대차 ·기아, 하이브리드 판매 확대···전기차 판매 흐름은 엇갈려",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750264",
-     "t": "2026-12-08T17:38:00+09:00",
-     "by": "polinews.co.kr"
     }
    ]
   },
@@ -77,6 +77,12 @@
    "name": "자율주행",
    "count": 25,
    "items": [
+    {
+     "title": "절벽길에서 핸들 놓고…아찔한 자율주행",
+     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563561",
+     "t": "2026-12-08T19:53:00+09:00",
+     "by": "ichannela.com"
+    },
     {
      "title": "자율주행 트랙터·무인제초기 결실···양양군, '농업기계 교육훈련' 전...",
      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501993",
@@ -100,19 +106,19 @@
      "link": "https://www.hankyung.com/article/2026120874911",
      "t": "2026-12-08T18:04:00+09:00",
      "by": "hankyung.com"
-    },
-    {
-     "title": "수원시의회, 수원시 자율주행 지원 조례안 상임위 통과",
-     "link": "http://www.breaknews.com/1257848",
-     "t": "2026-12-08T17:40:00+09:00",
-     "by": "breaknews.com"
     }
    ]
   },
   {
    "name": "엔비디아",
-   "count": 21,
+   "count": 20,
    "items": [
+    {
+     "title": "엔비디아, 연세대와 6G·AI-RAN 오픈 허브 구축...전 세계 두 대학만 선...",
+     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43099",
+     "t": "2026-12-08T20:08:00+09:00",
+     "by": "aitimes.kr"
+    },
     {
      "title": "KT, 엔비디아 손잡고 AI 통신 인프라 개발",
      "link": "https://www.hankyung.com/article/2026120874621",
@@ -136,12 +142,6 @@
      "link": "https://news.bizwatch.co.kr/article/mobile/2026/12/08/0035",
      "t": "2026-12-08T17:36:00+09:00",
      "by": "bizwatch.co.kr"
-    },
-    {
-     "title": "KT, 통신망에 AI 연산 접목…엔비디아와 6G 기술 협력",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=143273",
-     "t": "2026-12-08T17:04:00+09:00",
-     "by": "popcornnews.net"
     }
    ]
   },
@@ -182,38 +182,38 @@
    ]
   },
   {
-   "name": "수출",
+   "name": "배터리",
    "count": 21,
    "items": [
     {
-     "title": "중국차에 치이고, 현지생산까지… 내년 한국車 ‘수출·생산’ 동반감소",
-     "link": "https://www.dt.co.kr/article/12099615?ref=naver",
-     "t": "2026-12-08T18:50:00+09:00",
-     "by": "dt.co.kr"
+     "title": "반토막 난 국내 배터리 생산…직접환급·수출물량 지원 절실",
+     "link": "https://www.asiatime.co.kr/article/20261208500424",
+     "t": "2026-12-08T20:04:00+09:00",
+     "by": "asiatime.co.kr"
+    },
+    {
+     "title": "\"통과된 생산세액공제는 면피용\"…배터리 업계, 생산세액공제 보완 촉구",
+     "link": "https://www.electimes.com/news/articleView.html?idxno=375832",
+     "t": "2026-12-08T19:36:00+09:00",
+     "by": "electimes.com"
+    },
+    {
+     "title": "배터리 셀 공장 떠난 한국…\"소재기업만큼은 잡아야\"",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=760031",
+     "t": "2026-12-08T18:38:00+09:00",
+     "by": "econovill.com"
+    },
+    {
+     "title": "韓 배터리 제조 기반 휘청…\"적자기업 지원 사각 없애야\"",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04139366645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-08T18:30:00+09:00",
+     "by": "edaily.co.kr"
     },
     {
      "title": "배터리 소재업계 \"생산세액공제, 직접 환급 필요…수출에도 적용해야\"",
      "link": "https://www.hankyung.com/article/202612087271i",
      "t": "2026-12-08T18:26:00+09:00",
      "by": "hankyung.com"
-    },
-    {
-     "title": "잘나가는 수출·말라가는 내수…韓 완성차, 내년이 갈림길?",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905999",
-     "t": "2026-12-08T18:24:00+09:00",
-     "by": "newsworks.co.kr"
-    },
-    {
-     "title": "[단독] 국내 수출 물류 무인화 가동…구인난·비용 상승 넘을 돌파구로...",
-     "link": "https://www.hankyung.com/article/2026120873981",
-     "t": "2026-12-08T18:19:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "K-자동차, 내년 수출·생산 동반 후퇴…'연산 400만대' 사수 과제",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092834",
-     "t": "2026-12-08T17:38:00+09:00",
-     "by": "shinailbo.co.kr"
     }
    ]
   }

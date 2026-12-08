@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-08 19:08 (한국 시간)
+갱신: 2026-12-08 20:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 150건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **구자욱** (야구, 기사 71건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
-- **안세영** (기타 종목, 기사 43건) · 많이 다룬 방향: 경기 결과
+- **K리그** (축구, 기사 141건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **구자욱** (야구, 기사 87건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **안세영** (기타 종목, 기사 41건) · 많이 다룬 방향: 경기 결과
 - **원태인** (야구, 기사 34건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **이강인** (축구, 기사 29건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **손흥민** (축구, 기사 25건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
+- **이강인** (축구, 기사 30건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **김도영** (야구, 기사 27건) · 많이 다룬 방향: 경기 결과, 이적·계약
+- **손흥민** (축구, 기사 26건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
 - **이정후** (야구, 기사 18건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **김도영** (야구, 기사 17건) · 많이 다룬 방향: 경기 결과
-- **김민재** (축구, 기사 15건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
-- **피겨** (기타 종목, 기사 14건)
+- **김민재** (축구, 기사 16건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
 - **최민정** (기타 종목, 기사 12건) · 많이 다룬 방향: 경기 결과
+- **피겨** (기타 종목, 기사 11건)
 - **T1** (기타 종목, 기사 10건) · 많이 다룬 방향: 경기 결과
-- **김주형** (골프, 기사 10건) · 많이 다룬 방향: 경기 결과
-- **유해란** (골프, 기사 10건) · 많이 다룬 방향: 경기 결과
-- **LPGA** (골프, 기사 8건) · 많이 다룬 방향: 경기 결과
+- **강백호** (야구, 기사 10건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **류현진** (야구, 기사 8건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **쇼트트랙** (기타 종목, 기사 8건) · 많이 다룬 방향: 경기 결과
 
 ## 지금 스포츠 이슈
-1. **전북 정정용** (언론사 17곳)
+1. **구자욱** (언론사 35곳)
+   - MVP 김도영 97%, 최고득표율로 골든 글러브까지… SSG 이적 구자욱은 눈... https://www.smartbizn.com/news/articleView.html?idxno=161882
+   - "팬들에게 제대로 표현을 하고 싶어서..." 끝내 눈물 글썽인 구자욱, 왜... https://www.mydaily.co.kr/page/view/2026120819312987415
+   - ‘손 편지 읽으며 울먹인’ 구자욱, 삼성 팬들에게 전한 ‘진심’…“어... https://www.sportsseoul.com/news/read/1655296?ref=naver
+2. **전북 정정용** (언론사 17곳)
    - 프로축구 전북 현대, 정정용 감독 과 한 시즌 만에 결별…벤투 선임 발표... http://www.yonhapnewstv.co.kr/news/AKR20261208190309fCL
    - 전북 현대, 정정용 감독과 1년 만에 결별…차기 사령탑 파울루 벤투 거... https://www.jemin.com/news/articleView.html?idxno=850856
    - 전북, 정정용 감독과 계약 종료 상호 합의…'변화와 도약 위한 결정' https://www.mydaily.co.kr/page/view/2026120818030280276
-2. **K리그** (언론사 29곳)
-   - 대구FC K리그 1 승격…경기장 환경 개선 추진 https://news.skbroadband.com/news/articleView.html?idxno=245358
-   - K리그 전북 현대, 정정용 감독 과 한 시즌 만에 결별 https://www.seoul.co.kr/news/sport/soccer/2026/12/08/20261208500290?wlog_tag3=naver
-   - [현장핫피플] 11골 11도움에도 태극마크는 아직…'K리그 정상급 윙어' 김... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553767768
-3. **차두리** (언론사 28곳)
-   - [공식발표] ‘창단 2년 만에 준PO 돌풍’ 기대주 차두리 감독, 화성과 재... https://www.mk.co.kr/article/12229198
-   - ‘을용타’ 이을용도 피했던 ‘차미네이터’ 차두리, 감독으로 제2의 전... https://www.segye.com/newsView/20261208517190?OutUrl=naver
-   - [오피셜] 프로 입성 2년 만에 PO 진출 ‘돌풍의 팀’ 화성FC, 차두리 감독... https://www.goal.com/kr/뉴스/a/blt790f4d15ac49b267
-4. **수상** (언론사 28곳)
-   - 안세영 , 배드민턴 새 역사 썼다…‘올해의 여자 선수상’ 4연속 수상 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261209.22014002507
-   - 김도영, MVP·수비상 이어 3루수 골든글러브도 수상 https://www.ytn.co.kr/_ln/0107_202612081907473693
-   - 구자욱, 골든글러브 수상 후 눈물…"삼성 팬들 서운하게 해 죄송"(종합) https://www.newsis.com/view/NISX20261208_0003900943
-5. **구자욱** (언론사 26곳)
-   - 구자욱, 골든글러브 수상 후 눈물…"삼성 팬들 서운하게 해 죄송"(종합) https://www.newsis.com/view/NISX20261208_0003900943
-   - ‘구자욱의 눈물’...삼성 라이온즈, 한국시리즈 우승하고도 골든글러브... https://www.yeongnam.com/web/view.php?key=20261208024045528
-   - ‘골든글러브 최대 격전지’ 외야수 부문 수상 영예는 구자욱-힐리어드... https://sports.donga.com/sports/article/all/20261208/135164212/1
-6. **안세영** (언론사 24곳)
-   - 안세영 , 배드민턴 새 역사 썼다…‘올해의 여자 선수상’ 4연속 수상 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261209.22014002507
-   - "정말 많이 컸다" 안세영 2차전 상대 '日 에이스' 이런 모습은 처음 → ... https://www.spotvnews.co.kr/news/articleView.html?idxno=1024270
-   - 배드민턴 여제 안세영 , 단일 시즌 12승 새 역사 도전 http://www.jndn.com/article.php?aid=1796722617444616010
+3. **골든글러브** (언론사 27곳)
+   - 골든글러브 수상 기쁨 없었다…'파르르' 떨린 목소리, 울먹이며 전한 구... https://www.spotvnews.co.kr/news/articleView.html?idxno=1024321
+   - 12년 만에 KS 우승 삼성라이온즈, 골든글러브 '빈손'...SSG 구자욱 외야... https://www.hidomin.com/news/articleView.html?idxno=732935
+   - 'SSG맨' 구자욱, 삼성과 작별하며 눈물의 골든글러브 수상…김도영 생애... https://www.xportsnews.com/article/2227237
+4. **수상** (언론사 30곳)
+   - 골든글러브 수상 기쁨 없었다…'파르르' 떨린 목소리, 울먹이며 전한 구... https://www.spotvnews.co.kr/news/articleView.html?idxno=1024321
+   - 'SSG맨' 구자욱, 삼성과 작별하며 눈물의 골든글러브 수상…김도영 생애... https://www.xportsnews.com/article/2227237
+   - [오피셜] 2014년 신설 이래 첫 최하위 팀 사령탑 수상…이정규 광주 감독... https://www.goal.com/kr/뉴스/a/bltc355386c692b6a92
+5. **MVP** (언론사 28곳)
+   - MVP 김도영 97%, 최고득표율로 골든 글러브까지… SSG 이적 구자욱은 눈... https://www.smartbizn.com/news/articleView.html?idxno=161882
+   - 아쉽게 만장일치 불발됐지만…KIA 김도영, 야수 최초 MVP+수비상에 이어... https://www.mk.co.kr/article/12229221
+   - 김도영, MVP 이어 골든글러브 영예…허인서, 신인상·황금장갑 석권(종... https://www.newsis.com/view/NISX20261208_0003900952
+6. **K리그** (언론사 27곳)
+   - '韓 국가대표 출신' 권혁규, 3년간의 유럽 생활 마무리하고 K리그 돌아오... https://www.interfootball.co.kr/news/articleView.html?idxno=700243
+   - “ K리그 1 마지막 자존심…반드시 살아남는다” http://www.kjdaily.com/article.php?aid=1796726820694880007
+   - K리그 첫 맞춤형 공인구 공개…2027시즌 'K LEAGUE PRO' https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093562
 
 ## 최근 24시간 스포츠 소식
-- 2027년 마침내 기다리던 '초대형 발표' 나오나...바이에른 뮌헨, 김민재 ... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553767246
-- 프로축구 광주FC vs 이랜드, 1·2부 승강 놓고 2연전 격돌 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261209.22014002532
-- 남자 프로농구 3~7위 한 경기차…자고 나면 뒤집힌 순위 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261209.22014002481
-- 박인비, 세계 골프 명예의 전당 입성(종합) (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261209.22014002477
-- 안세영 , 배드민턴 새 역사 썼다…‘올해의 여자 선수상’ 4연속 수상 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261209.22014002507
-- 경기도체육회, ‘제108회 전국동계체전’ 대비 박차…도대회 평가회 개... (kyeonggi.com) https://www.kyeonggi.com/article/20261208580589
-- “K스포츠의 힘은 성적 아닌 나눔의 가치에도 있죠” (mk.co.kr) https://www.mk.co.kr/article/12229219
-- 김도영 97% 득표ㆍ허인서 최초 4관왕⋯2026 KBO 골든글러브 주인공은 [종... (etoday.co.kr) https://www.etoday.co.kr/news/view/2658479
-- 역시 김도영의 해…황금장갑으로 대미 장식 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261208010003327
-- 김도영, MVP·수비상 이어 3루수 골든글러브도 수상 (ytn.co.kr) https://www.ytn.co.kr/_ln/0107_202612081907473693
-- [현장인터뷰]유도훈 감독 "외인 싸움에선 우위가 돼야 한다" vs 양동근 ... (sportschosun.com) https://www.sportschosun.com/basketball/2026-12-08/202612080100053140004050
-- 97% 득표율 김도영 MVP, 수비상 이어 골든글러브까지 석권...국내 선수로... (seoul.co.kr) https://www.seoul.co.kr/news/sport/baseball/2026/12/08/20261208500306?wlog_tag3=naver
-- 프로축구 전북 현대, 정정용 감독 과 한 시즌 만에 결별…벤투 선임 발표... (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261208190309fCL
-- 구자욱, 골든글러브 수상 후 눈물…"삼성 팬들 서운하게 해 죄송"(종합) (newsis.com) https://www.newsis.com/view/NISX20261208_0003900943
-- '와' 득표율 '97%' 미쳤다! '홈런왕' 김도영, 생애 두 번째 골든글러브 ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120816525434475
-- 정정용 감독, 전북과 한 시즌 만에 상호 합의로 계약 해지…후임으로 파... (sports.donga.com) https://sports.donga.com/sports/article/all/20261208/135164313/1
-- KIA 김도영, 97％ 최다 득표로 3루수 골든글러브…MVP·골글 동시 석권 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16296793
-- "1R와는 다른팀이죠" 석진욱 한국전력 감독, KB손해보험 상대 '이번엔 신... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120818464214755
-- "작년엔 기모노! 올해는 승무원" 日 배드민턴 아이돌 레드카펫 등장에 ... (xportsnews.com) https://www.xportsnews.com/article/2227064
-- [웜업터뷰] '존스 홀로 출전' 현대모비스 만나는 유도훈 감독 "외국선수... () https://m.sports.naver.com/basketball/article/065/0000305825
-- ‘구자욱의 눈물’...삼성 라이온즈, 한국시리즈 우승하고도 골든글러브... (yeongnam.com) https://www.yeongnam.com/web/view.php?key=20261208024045528
-- " 이강인 UCL 우승 2회 맞아?" 아틀레티코 팬들도 애탄다...무려 1000일 넘... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=101997
-- “아직 보여주고 싶은 야구 많다” 김도영 만장일치 놓쳤지만, 올해 최... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612081854003?pt=nv
-- ‘골든글러브 최대 격전지’ 외야수 부문 수상 영예는 구자욱-힐리어드... (sports.donga.com) https://sports.donga.com/sports/article/all/20261208/135164212/1
-- 구자욱, 삼성 팬 향한 눈물의 고별사 "감사한 마음만큼은 진심"(종합) (yna.co.kr) https://www.yna.co.kr/view/AKR20261208160251007?input=1195m
-- ‘득표율 97%’ 김도영, 2년 만에 황금장갑 탈환하며 2026시즌 피날레 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026120818270000223?did=NA
-- ‘100억’ 가치 증명한 강백호, 이적 첫 시즌에 통산 3번째 골든글러브... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261208517564
-- "군대 안 갑니다" 환호한 이기혁, 병역특례 서류 제출 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04182006645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- “시작부터 함께해주셔서 감사, 정말 많은 사랑 받아 행복했다”…삼성... (mk.co.kr) https://www.mk.co.kr/article/12229210
-- 끝내 울먹인 구자욱 "서운하게 해드려 죄송…삼성에서 행복하고 정말 감... (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6618955?utm_source=naver&utm_medium=article&utm_campaign=20261208184751
+- '韓 국가대표 출신' 권혁규, 3년간의 유럽 생활 마무리하고 K리그 돌아오... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700243
+- MVP 김도영 97%, 최고득표율로 골든 글러브까지… SSG 이적 구자욱은 눈... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=161882
+- [오늘의 장면] 새 역사 쓴 안세영 '올해의 여자단식 선수 4연패' (mbn.co.kr) http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5235218
+- "팬들에게 제대로 표현을 하고 싶어서..." 끝내 눈물 글썽인 구자욱, 왜... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120819312987415
+- '10승 ERA 3.75' 158km 우완, 한국이 아니라 일본으로 향하나…"NPB 구단 ... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553765268
+- '승률 98.6% 무적 행진' 안세영 , 사상 초유의 단일 시즌 12승 정조준…왕... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436468
+- ‘안’ 넘은 기록이 없다… 이젠 시즌 12승 도전 (segye.com) https://www.segye.com/newsView/20261208515278?OutUrl=naver
+- ‘손 편지 읽으며 울먹인’ 구자욱, 삼성 팬들에게 전한 ‘진심’…“어... (sportsseoul.com) https://www.sportsseoul.com/news/read/1655296?ref=naver
+- "아직 끝나지 않았다" 서울 이랜드, 벼랑 끝 마지막 희망 노린다...광주... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102000
+- ‘세리 키즈’에서 전설로…박인비, 세계 골프 명예의 전당 입회 (ichannela.com) https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563567
+- 김도영 ‘득표율 97%’ 두 번째 황금장갑…국내선수 첫 ‘3관왕’ (khan.co.kr) https://www.khan.co.kr/article/202612081956015
+- 생활체육 배구 최강자 가린다…대한 배구 협회, V3 디비전 챔피언십 19~20일... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120819531996458
+- [공식발표] '돌풍의 주역' 차두리 감독, 화성FC와 재계약..."축구에만 집... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=101999
+- “ K리그 1 마지막 자존심…반드시 살아남는다” (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796726820694880007
+- 눈물 글썽인 구자욱 “이 마음만큼은 진심, 알아주셨으면”…삼성 팬들... (sedaily.com) https://www.sedaily.com/article/20124368?ref=naver
+- [프로배구] OK저축은행, 삼성화재전서 직장인 초대…동료 10명 모이면 단... (newspim.com) https://www.newspim.com/news/view/20261208001196
+- 골든글러브 수상 기쁨 없었다…'파르르' 떨린 목소리, 울먹이며 전한 구... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024321
+- 12년 만에 KS 우승 삼성라이온즈, 골든글러브 '빈손'...SSG 구자욱 외야... (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=732935
+- 'SSG맨' 구자욱, 삼성과 작별하며 눈물의 골든글러브 수상…김도영 생애... (xportsnews.com) https://www.xportsnews.com/article/2227237
+- 아쉽게 만장일치 불발됐지만…KIA 김도영, 야수 최초 MVP+수비상에 이어... (mk.co.kr) https://www.mk.co.kr/article/12229221
+- '韓 국가대표 수비수' 김민재, 대체 얼마나 더 보여줘야 하나…수비진 ... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700241
+- 손흥민 도, 뮐러도 비판했는데...'우승 물거품' 메시도 결국 MLS 방식에 작... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=101998
+- 한층 강해진 화력…수퍼스, 정관장 상대 2승 도전 (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1796726100806121008
+- [사건Why] '녹취' 최초 공개…프로축구 선수의 '후배 폭행' (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008883569&plink=ORI&cooper=NAVER
+- 강백호 “올해는 허인서와 ‘한화 2인분’ 했으니 내년엔 3명, 4명이 함... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612081935003?pt=nv
+- "서운하게 해서 죄송하다" 308억 구자욱, 눈물로 골든글러브 뒤흔들다.... (osen.co.kr) http://www.osen.co.kr/article/G1112920761
+- " 안세영 이 세계최강? 왕즈이가 한 번 이겨 봤잖아?" 착각하는 중국 언론... (osen.co.kr) http://www.osen.co.kr/article/G1112920943
+- K리그 첫 맞춤형 공인구 공개…2027시즌 'K LEAGUE PRO' (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093562
+- 아무 난관 없었다, 황금장갑 김도영 (hani.co.kr) https://www.hani.co.kr/arti/sports/baseball/1291112.html
+- 김도영, MVP 이어 골든글러브 영예…허인서, 신인상·황금장갑 석권(종... (newsis.com) https://www.newsis.com/view/NISX20261208_0003900952

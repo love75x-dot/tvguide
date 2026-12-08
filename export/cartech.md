@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-09 02:10 (한국 시간)
+갱신: 2026-12-09 03:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **지커** (언론사 28곳)
    - 고급차 시장까지 중국차 공세… 지커, 내년 신차 3종 투입 https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292621&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
@@ -13,10 +13,10 @@
    - 자율주행 맥쎈 달렸다⋯ 타타대우모빌리티, 미래 트럭 시동 https://www.viva100.com/article/20261208501312
    - 절벽길에서 핸들 놓고…아찔한 자율주행 https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563561
    - 자율주행 트랙터·무인제초기 결실···양양군, '농업기계 교육훈련' 전... http://www.enewstoday.co.kr/news/articleView.html?idxno=2501993
-4. **수출** (언론사 24곳)
+4. **수출** (언론사 25곳)
+   - 27개국 581개 기업 집결…K-DEX 2026, K-방산 수출 영토 넓힌다 https://www.goodmorningcc.com/news/articleView.html?idxno=457370
    - “내년 자동차 시장, 내수는 소폭 증가 수출은 감소 전망” https://www.donga.com/news/Economy/article/all/20261208/135164552/2
    - 자동차 산업 내년 더 어렵다… 수출 올해보다 2.1% 감소할 듯 https://www.kmib.co.kr/article/20261208502027
-   - 티엑스알로보틱스, 300만불 수출의 탑 수상…직수출 437만 달러 https://www.gukjenews.com/news/articleView.html?idxno=3776299
 5. **엔비디아** (언론사 19곳)
    - 기지국에 AI 심는다… 韓·엔비디아 ‘6G 동맹’ https://www.kmib.co.kr/article/20261208502019
    - KT, 통신국사에 엔비디아 GPU 입힌다…'피지컬 AI 시대' 6G 선점 https://www.apnews.kr/news/articleView.html?idxno=3053950
@@ -54,9 +54,9 @@
 
 ## 지금 IT 이슈
 1. **현대카드** (언론사 69곳)
+   - 안 털린 곳이 없다… 현대카드 80만명 정보 유출 , 동네 의원까지 타깃 https://www.seoul.co.kr/news/society/2026/12/09/20261209002002?wlog_tag3=naver
    - 현대카드에 예탁결제원까지...구멍 난 금융 보안에 불안 가중 https://www.techm.kr/news/articleView.html?idxno=158173
    - 현대카드, 가맹점주 80만명 개인정보 유출 정황 https://www.businessplus.kr/news/articleView.html?idxno=121158
-   - 현대카드 가맹점주 약 80만 명 정보 유출 정황…적립률 조회서 대량 조... https://www.mdtoday.co.kr/news/articleView.html?idxno=630320
 2. **개인정보 유출** (언론사 42곳)
    - KCC 인터넷 주문 시스템 해킹 …6만 2천여 명 개인정보 유출 https://www.gukjenews.com/news/articleView.html?idxno=3776332
    - [뉴스이슈&비즈] 페이코 606만명 개인정보 유출…계좌·주민번호까지 뚫... http://www.issuenbiz.com/news/articleView.html?idxno=82438
@@ -65,20 +65,23 @@
    - KCC 인터넷 주문 시스템 해킹 …6만 2천여 명 개인정보 유출 https://www.gukjenews.com/news/articleView.html?idxno=3776332
    - [사설] 사이버 공격에 산업계 초비상…일상이 된 AI 해킹 위협 https://www.hankyung.com/article/2026120874701
    - 혼란의 기말고사… 영재고 학생이 학교 서버까지 해킹 했다 https://www.chosun.com/national/education/2026/12/09/YMPBCVJED5FF3MQOYBP3U7VEDA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-4. **안경** (언론사 38곳)
+4. **안경** (언론사 39곳)
+   - 삼성·구글·젠몬 ‘AI 안경’ 후기…실시간 통·번역에 촬영까지 https://www.kmib.co.kr/article/20261208502085
    - 삼성전자, 일상용 안경에 AI 입혔다 https://www.thelec.kr/news/articleView.html?idxno=66525
    - [체험기] 일상으로 들어온 AI 안경…삼성은 듣고, 이븐리얼리티스는 보... https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081058518950400
-   - 화면에서 안경으로…빅테크 AI 플랫폼 전쟁 [포스트 스마트폰 경쟁] https://www.etoday.co.kr/news/view/2658164
-5. **보안** (언론사 24곳)
+5. **보안** (언론사 23곳)
    - 현대카드에 예탁결제원까지...구멍 난 금융 보안에 불안 가중 https://www.techm.kr/news/articleView.html?idxno=158173
    - “AI가 암호의 약점 찾아냈다”..오픈AI·앤스로픽의 보안 체계 전환 https://www.dailycar.co.kr/content/news.html?type=view&autoId=63405
    - 비트코인, AI 해킹 시대의 보안 과제…개인키와 가짜 고객센터 주의보 https://www.cbci.co.kr/news/articleView.html?idxno=634566
-6. **게임** (언론사 14곳)
+6. **게임** (언론사 13곳)
    - "경쟁 상대는 글로벌 기업이어야"… 게임 규제 9건, 법 개정 없이 손본... https://www.newscj.com/news/articleView.html?idxno=3455850
    - 스눕 독·아도가 부른다…스트레인저 댄 헤븐 주제가 올해 발매, 게임 은... https://www.wikitree.co.kr/articles/1181529
    - 넷마블, 차입금·사채 55% 줄이고 코웨이 지분 확대… 게임 경쟁력도 강... https://sateconomy.co.kr/news/view/1065618897442147
 
 ## 최근 자동차·오토바이 소식
+- 삼성전자는 왜 미국 냉각회사 모덱서스를 노리나 (newsverse.kr) https://www.newsverse.kr/news/articleView.html?idxno=12177
+- 시험대 오른 ‘메이드 인 車이나’ (kmib.co.kr) https://www.kmib.co.kr/article/20261208501897
+- 27개국 581개 기업 집결…K-DEX 2026, K-방산 수출 영토 넓힌다 (goodmorningcc.com) https://www.goodmorningcc.com/news/articleView.html?idxno=457370
 - 테슬라, 스페이스X 합병 무산에 독자 생존능력 시험대 (bloter.net) https://www.bloter.net/news/articleView.html?idxno=680777
 - 로봇 만드는 AI, 일자리 바꾸는 AI…부산 대학가 ‘AI 시대’ 두 질문 (kukinews.com) https://www.kukinews.com/article/view/kuk202612090004?mtm_campaign=naver
 - "꿀벌 무늬 입고 어린이자료실 누비는 AI 청소로봇"… 공공도서관·군부... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93082
@@ -96,11 +99,15 @@
 - 수능 부정 '10년 응시제한 법사위 통과…헌재법도 처리(종합2보) (news1.kr) https://www.news1.kr/politics/assembly/6380409
 - [중부내륙발전전략포럼]"미래모빌리티 클로스터, 첨단 관광상품으로 육... (kwnews.co.kr) https://www.kwnews.co.kr/article/20261208500246
 - 양양군 '농업기계 교육훈련사업 평가' 우수기관 선정 (kado.net) https://www.kado.net/news/articleView.html?idxno=2090131
-- 인천대, 인공지능대학 출범식 개최·응용연극 동아리 연극 '파랑새' 공연... (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=731126
-- 타던 차 팔아 신차 구독…쏘카, '쏘픽 트레이드인' 서비스 출시 (segyebiz.com) http://www.segyebiz.com/newsView/20261208519918?OutUrl=naver
-- KT, 통신국사에 엔비디아 GPU 입힌다…'피지컬 AI 시대' 6G 선점 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3053950
 
 ## 최근 IT 소식
+- SK하이닉스 59조 미국 공장 접고 삼성은 부지 11곳 확보…2027년 메모리 ... (g-enews.com) https://www.g-enews.com/view.php?ud=202612081832178341fbbec65dfb_1
+- "해외여행 사진, 돌아와서 올리세요"…실시간 인증샷의 함정 (ajunews.com) https://www.ajunews.com/view/20261208164012413
+- 캔바, 차세대 크리에이티브 AI '코라' 공개 (datanet.co.kr) https://www.datanet.co.kr/news/articleView.html?idxno=301037
+- 안 털린 곳이 없다… 현대카드 80만명 정보 유출 , 동네 의원까지 타깃 (seoul.co.kr) https://www.seoul.co.kr/news/society/2026/12/09/20261209002002?wlog_tag3=naver
+- 외출 잦아진 엔씨, 배경엔 사업 다변화 (kmib.co.kr) https://www.kmib.co.kr/article/20261208501893
+- 삼성·구글·젠몬 ‘AI 안경’ 후기…실시간 통·번역에 촬영까지 (kmib.co.kr) https://www.kmib.co.kr/article/20261208502085
+- 에드거 앨런 포 소설 속에 숨긴 히든 PV...엘리멘타 '실버 팰리스'의 기... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=228758
 - 샤오미 18, 10일 저녁 7시 중국 공개…6.4인치 OLED에 스냅드래곤 8 엘리... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181542
 - 테슬라, 스페이스X 합병 무산에 독자 생존능력 시험대 (bloter.net) https://www.bloter.net/news/articleView.html?idxno=680777
 - KCC 인터넷 주문 시스템 해킹 …6만 2천여 명 개인정보 유출 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3776332
@@ -114,10 +121,3 @@
 - 갤럭시 S23 FE도 원UI 9.5 대상 명단에 포함…삼성 기존 업데이트 정책 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181538
 - [인터뷰] AI 기술혁명에서 검증혁명으로… 한국, 글로벌 AI 검증 기술 주... (koreaittimes.com) https://www.koreaittimes.com/news/articleView.html?idxno=159930
 - 정직한 사람들을 바보로 만들었다 (chosun.com) https://www.chosun.com/politics/politics_general/2026/12/09/MRONYTMHTVHNDHYQ3ZONWMXL4U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- "국내 간편결제 최초 연 결제 100조 돌파"… '삼성 월렛' 가입자 2000만 ... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93073
-- 정부 부정 기류에… 삼성 평택 반도체 ‘전력난’ 우려 (chosun.com) https://www.chosun.com/economy/industry-company/2026/12/09/3KROG24EYBBSLCDKFUMBCILDH4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 빗나간 얼음이 다음 친구의 발판으로! 독특한 물리 퍼즐 '큐브 크로싱' ... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=228754
-- ‘ 반도체 기술 유출’ 알렸다 中 구금된 한국인… 배우자는 구명 운동중... (chosun.com) https://www.chosun.com/politics/diplomacy-defense/2026/12/09/A6KILQGHCVASPFFDMWT57N424U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 현대카드에 예탁결제원까지...구멍 난 금융 보안에 불안 가중 (techm.kr) https://www.techm.kr/news/articleView.html?idxno=158173
-- 혼란의 기말고사… 영재고 학생이 학교 서버까지 해킹 했다 (chosun.com) https://www.chosun.com/national/education/2026/12/09/YMPBCVJED5FF3MQOYBP3U7VEDA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- NHN페이코 해킹 공식 사과에도 이용자 불안 커지나 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634577

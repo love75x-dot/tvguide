@@ -1,14 +1,14 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-09 02:10 (한국 시간)
+갱신: 2026-12-09 03:08 (한국 시간)
 ## 지금 이슈
 1. **경기남부광역철도** (언론사 16곳)
    - “강남까지 30분… GTX 초역세권 15억원까지 오를수도” https://www.chosun.com/economy/realty/2026/12/09/IQR3MRBX2VH3FBIUQ474PPXCQU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 수원특례시, 경기남부광역철도 계획안 반영…격자형 철도망 구축 속도 http://www.newstown.co.kr/news/articleView.html?idxno=724955
    - 김상균 화성특례시의회 도시건설위원장, 철도 망 조속 추진 촉구 https://www.m-i.kr/news/articleView.html?idxno=2028707
-2. **철도** (언론사 38곳)
+2. **철도** (언론사 40곳)
+   - 막판 교섭 공전… 10일, 전국 철도 멈출까 https://www.mt.co.kr/estate/2026/12/09/2026120819390429381
+   - 충남 서해안, 철도 ·에너지 대전환 '승부수'…당진·보령 미래 성장동력... https://www.tournews21.com/news/articleView.html?idxno=150108
    - 철도 노사 막판 교섭 중단...진전 없으면 내일 총파업 https://www.ytn.co.kr/_ln/0102_202612090007107845
-   - [사설] 철도 에 첨단산업 싣고, ‘道 중부내륙 시대’ 열자 https://www.kwnews.co.kr/article/20261208500054
-   - 춘천~홍천~횡성~원주 철도 , 이제부터는 ‘노선 전쟁’ https://www.kwnews.co.kr/article/20261208501358
 3. **광역** (언론사 26곳)
    - 경기도 광역 교통사업 30개 국가계획 반영…출퇴근길 획기적 개선 기대 https://www.eroun.net/news/articleView.html?idxno=98188
    - 강원특별자치도, 광역 교통시행계획 사상 첫 이름 올려…초 광역 망 길 열... https://www.kwnews.co.kr/article/20261208501493
@@ -21,14 +21,14 @@
    - 경기도 광역 교통사업 30개 국가계획 반영…출퇴근길 획기적 개선 기대 https://www.eroun.net/news/articleView.html?idxno=98188
    - 수원특례시, 경기남부 광역철도 계획안 반영…격자형 철도망 구축 속도 http://www.newstown.co.kr/news/articleView.html?idxno=724955
    - 제5차 대도시권 광역 교통 계획안에 전남광주 5개 사업 반영 https://mpmbc.co.kr/NewsArticle/1549291
-6. **연장** (언론사 18곳)
+6. **연장** (언론사 19곳)
+   - 장성군 '광주신산업선' 장성역 연장 건의 추진 https://www.jnilbo.com/news/articleView.html?idxno=90000091249
    - [취재수첩] 정년 연장 시간표에 빠진 청년 고용 https://www.hankyung.com/article/2026120874321
    - 용인특례시, 경강선 연장·중부권 광역철도 동시 추진 https://www.mk.co.kr/article/12229328
-   - 용인시, 처인구 철도 망 확충 논의…경강선 연장-JTX 추진 https://www.cnbnews.com/news/articleView.html?idxno=1027226
 7. **금리** (언론사 16곳)
+   - 美 고용 6000명 줄어도 실업률 4%…연준 금리 셈법 달라지나 https://www.g-enews.com/view.php?ud=2026120820205587769a1f309431_1
    - 미국 금리 발표시간 한국시간은?…트럼프 '대폭 인하' 압박, FOMC 점도표... https://www.cbci.co.kr/news/articleView.html?idxno=634580
    - 달러화, 연준 금리 결정 앞두고 반등…엔·달러 160엔 넘어 https://www.g-enews.com/view.php?ud=202612081926135809a1f309431_1
-   - 美 금리 인상 확실… “채권 투자, 단기채 위주로 해야” https://www.chosun.com/economy/money/2026/12/09/R3OHDTZLYNGZBOUINWWS4O7R7Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 
 ## 신청 마감 임박
 - 중랑노인 복지 관, 2027년 노인일자리 참여자 모집…월 29만 원 지급 (마감 2026-12-11) https://www.gukjenews.com/news/articleView.html?idxno=3775988
@@ -37,6 +37,15 @@
 - 중부4군 공동장사시설 부지 모집 설명회 4개 군 순회 진행 (마감 2027-03-02) http://www.breaknews.com/1257912
 
 ## 최근 24시간 소식
+- [사설] 착공 기약없는 철도계획…선심성인가 (kyeonggi.com) https://www.kyeonggi.com/article/20261208580619
+- 美 고용 6000명 줄어도 실업률 4%…연준 금리 셈법 달라지나 (g-enews.com) https://www.g-enews.com/view.php?ud=2026120820205587769a1f309431_1
+- 머니투데이 오프라인 헤드라인-9일 (mt.co.kr) https://www.mt.co.kr/estate/2026/12/09/2026120822575864970
+- 막판 교섭 공전… 10일, 전국 철도 멈출까 (mt.co.kr) https://www.mt.co.kr/estate/2026/12/09/2026120819390429381
+- 충남 서해안, 철도 ·에너지 대전환 '승부수'…당진·보령 미래 성장동력... (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=150108
+- 상품 중개업체 트라피구라, 80억달러 배당 잔치…이란 전쟁 특수 (fnnews.com) https://www.fnnews.com/news/202612090217031884
+- 장성군 '광주신산업선' 장성역 연장 건의 추진 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000091249
+- 근로능력평가 현장 협력 논의…대구 남구, 주민 불편·직원 안전 살핀다 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612090006
+- 프랑스 정부, 부분 예산안 하원 패싱…극좌 "정부 불신임" (yna.co.kr) https://www.yna.co.kr/view/AKR20261209003100085?input=1195m
 - 신현송 한은총재 "K자형 경제 뚜렷…물가 2% 수렴 확신까지 긴축" (tfmedia.co.kr) https://www.tfmedia.co.kr/news/article.html?no=209588
 - 장혁 천안시의원 "GTX-C 국비 확보 2년 허비…결국 1226억 시비 부담" (bzeronews.com) https://www.bzeronews.com/news/articleView.html?idxno=826525
 - [뉴스 이슈 &비즈] 페이코 606만명 개인정보 유출…계좌·주민번호까지 뚫... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82438
@@ -58,12 +67,3 @@
 - 라스트 크리스마스♬… 만년 3위 왬, 올해는 머라이어 캐리 이길까 (chosun.com) https://www.chosun.com/culture-life/culture_general/2026/12/09/BRPAKSQNPFAFRCR2AH7QIPHQHA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - “강남까지 30분… GTX 초역세권 15억원까지 오를수도” (chosun.com) https://www.chosun.com/economy/realty/2026/12/09/IQR3MRBX2VH3FBIUQ474PPXCQU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - [아빠 육아휴직 공시2년] ② 아빠의 눈치를 없앤 회사들...롯데는 의무화... (newsverse.kr) https://www.newsverse.kr/news/articleView.html?idxno=12181
-- 美 금리 인상 확실… “채권 투자, 단기채 위주로 해야” (chosun.com) https://www.chosun.com/economy/money/2026/12/09/R3OHDTZLYNGZBOUINWWS4O7R7Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 하나은행, 경기도경제과학진흥원과 퇴직연금 지원 맞손...11월 '퇴직연금... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612090006015653d0a8833aad_23
-- 증시 대기자금 92조원 돌파…투자자예탁금 두 달 만에 최대 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796743957694825276
-- 전선주 일제히 올라…LS 5%대 강세, 애프터마켓서 상승폭 확대 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634515
-- [주식 매매 상위 종목 및 환율 ] 2026년 12월 8일자 (chosun.com) https://www.chosun.com/economy/stock-finance/2026/12/09/H435PI25ZBDIVMQPGU3UNM45AI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 이차전지 레버리지 ETF·ETN 13~16% 급등…상승률 1~5위 석권 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796743971694827276
-- 반도체 수출 호황에… 누적 경상흑자 전년의 4.3배로 증가 (donga.com) https://www.donga.com/news/Economy/article/all/20261208/135164543/2
-- “2027년은 건설 AI 도입 원년” “설계-시공-유지관리 전 주기 활용” (donga.com) https://www.donga.com/news/Economy/article/all/20261208/135164589/2
-- “근로자-중장비 10m내 좁혀지면 ‘안전삐삐’가 위험 알려줘” (donga.com) https://www.donga.com/news/Economy/article/all/20261208/135164604/2

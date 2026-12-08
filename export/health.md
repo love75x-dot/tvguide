@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-09 02:10 (한국 시간)
+갱신: 2026-12-09 03:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 48건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **혈당** (질환·증상, 기사 49건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **독감** (질환·증상, 기사 34건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈압** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **유산균** (영양제, 기사 23건)
@@ -18,6 +18,9 @@
 - **유방암** (질환·증상, 기사 5건)
 
 ## 최근 24시간 건강 소식
+- “지방 태우는 효과 ” 20kg 감량 심진화, ‘10분 운동 ’ 추천​ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802133.html
+- 겨울철 소변 자주 마렵고 줄기 약해졌다면…중장년 男 전립선 건강 ‘빨... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612090243003?pt=nv
+- 빵 먹을 때 ‘이것’ 곁들이니, 식후 혈당 덜 올랐다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/08/2026120801799.html
 - 후각 저하 때 연기·가스·상한 음식 냄새 놓칠 수 있어 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=418885
 - 갑자기 머리 아프다는 아이…꾀병 아닌 '이 질환 '? (newsis.com) https://www.newsis.com/view/NISX20261208_0003900658
 - 남성호르몬 높이려 매일 헬스장? “주 90분 넘기면 역 효과 ” (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802898.html
@@ -45,6 +48,3 @@
 - 제주에서 독감· 감기 원인 바이러스 동시에 유행 (jejumbc.com) https://jejumbc.com/NewsArticle/877746
 - 밥 먹기 30분 전 '이것' 넣은 주스 마셨더니… 식후 혈당 '충격' (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/08/2026120819590823869
 - 피부 노화의 시간을 되돌릴까…LG생활건강, 세포 회복 가능성 확인 (thedailypost.kr) https://www.thedailypost.kr/news/articleView.html?idxno=117721
-- 독한 놈, 안 떨어진다… 권장 시기 지났어도 ‘ 독감 예방접종’ 필요 (kyeongin.com) https://www.kyeongin.com/article/1776274
-- 순천향대서울병원 연구 팀, 지방간 환자 사망 예측 지표로 'RDW' 확인..."지... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=215899
-- 감자튀김·커피 속 '이것', 고혈압 위험 높인다?…습관처럼 먹었다면 주... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71161

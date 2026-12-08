@@ -1,12 +1,12 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-09 02:10 (한국 시간)
+갱신: 2026-12-09 03:08 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 131건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
 - **구자욱** (야구, 기사 92건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **안세영** (기타 종목, 기사 47건) · 많이 다룬 방향: 경기 결과
-- **손흥민** (축구, 기사 39건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **손흥민** (축구, 기사 40건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **김도영** (야구, 기사 38건) · 많이 다룬 방향: 경기 결과, 이적·계약
-- **이강인** (축구, 기사 37건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **이강인** (축구, 기사 38건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **원태인** (야구, 기사 34건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **이정후** (야구, 기사 20건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **김민재** (축구, 기사 16건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
@@ -44,6 +44,13 @@
    - 미와 부상으로 빠졌지만…빅토리아 28점 제 몫 IBK기업은행, 흥국생명 3... https://www.mydaily.co.kr/page/view/2026120822234569947
 
 ## 최근 24시간 스포츠 소식
+- 손흥민 대반전 신호탄 떴는데…'공격수 커리어 하이 제조기' MLS 우승 감... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024366
+- '살아있는 동상' 콩고DR 유명 축구팬, 친정팀 팬들에게 두들겨 맞았다→... (xportsnews.com) https://www.xportsnews.com/article/2227305
+- [오피셜] 이강인 , 아틀레티코 동료와 함께 네덜란드로 출국…챔피언스... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120821305734448
+- "현실이 될 줄 몰랐다" 방출 외인 다시 돌아오다니…강민호, 오러클린에... (osen.co.kr) http://www.osen.co.kr/article/G1112920965
+- 12월 ‘게임 오프시즌’에 방송 플랫폼은 더 바쁘다 (kmib.co.kr) https://www.kmib.co.kr/article/20261208501890
+- 벤투도, 포옛도 '가짜 뉴스' 부임설 반박했는데...결국 다른 감독 선택... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102016
+- 농협, 'K-인삼' 베트남 시장 공략... 하노이서 '명삼원' 런칭 (weeklytrade.co.kr) https://weeklytrade.co.kr/news/view.html?section=1&category=160&item=&no=102690
 - [현장 포커스] 기회는 주는데 주인이 없다...한국전력의 깊어지는 아웃... (newspim.com) https://www.newspim.com/news/view/20261209000029
 - '이럴수가' 득점왕이 끝내 수상 불발이라니... 무려 12년만 '깜짝 대기록... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/09/2026120816533939049
 - [오피셜] 대한민국 대표팀 21년 만에 꺾더니 운명 바뀌었다…'경질설' 도... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700256
@@ -67,10 +74,3 @@
 - [오피셜]깜짝 '공식발표', '韓 귀국 완료' 손흥민 방출 날벼락 대신 우승... (sportschosun.com) https://www.sportschosun.com/football/2026-12-08/202612090100054330004128
 - "액자에 넣어 간직할 만한 골이었다!" 이강인 , 환상적인 바이시클킥에도... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700254
 - 김지찬의 슬픈 마지막 인사→' FA 이적' 구자욱에 닿았다…박승규도 합류... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024358
-- ‘절대 1강’ 넘어 ‘전설’ 정조준 (kmib.co.kr) https://www.kmib.co.kr/article/20261208501959
-- '무려 20년 만이다' 한화, GG 2명 동시 배출…5년 만에 상 받은 강백호 ... (osen.co.kr) http://www.osen.co.kr/article/G1112920961
-- “서운하게 해드려서 죄송합니다, 삼성에서 행복했습니다” 구자욱 눈물... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120901080362603
-- ‘왕조 세터’의 귀환… 유광우 제2 전성기 (kmib.co.kr) https://www.kmib.co.kr/article/20261208502229
-- [오피셜] '전격 귀국' 손흥민 날벼락! 충격 방출 가능성 현실화되나…낭... (xportsnews.com) https://www.xportsnews.com/article/2227320
-- '19명 vs 4명'…'MLB서 더 벌어진 한일 격차' (view.asiae.co.kr) https://view.asiae.co.kr/article/2026120821205786168
-- 황금 장갑도 품은 김도영… 선배들 뛰어넘은 허인서 (kmib.co.kr) https://www.kmib.co.kr/article/20261208502224

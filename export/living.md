@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-09 04:10 (한국 시간)
+갱신: 2026-12-09 05:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 500건) · 많이 다룬 방향: 절약, 추천
+- **김장** (계절 살림, 기사 503건) · 많이 다룬 방향: 절약, 추천
 - **난방** (계절 살림, 기사 74건) · 많이 다룬 방향: 절약, 추천
 - **동파** (계절 살림, 기사 30건) · 많이 다룬 방향: 주의
 - **관리비** (생활비·절약, 기사 27건)
@@ -33,6 +33,11 @@
 - 할인행사: 쓱데이(~2027-02-19), 블프, 십일절, 코세페, 넾다세일
 
 ## 최근 리빙 소식
+- 서서울농협, 취약계층 쌀· 김장 김치 전달 (nongmin.com) https://www.nongmin.com/article/20261207500665
+- 고흥 녹동농협·고향주부모임, 김장 김치 담가 소외이웃과 나눠 (nongmin.com) https://www.nongmin.com/article/20261207500551
+- 충남 금산농협·금산농협청년부, 사랑의 김장 김치 나눔 행사 (nongmin.com) https://www.nongmin.com/article/20261207500673
+- [출근길포인트]2040년 광역철도 3000㎞로 확대…5극3특 '1시간 교통생활... (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=329152
+- 겨울철 , 실내에 들인 화분에서 얻는 것들 [생활 속 과학] (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026120809310005391?did=NA
 - 중국 남북 기온 역전에 냉 난방 전력 급증…석탄 현물가 50% 뛰었다 (g-enews.com) https://www.g-enews.com/view.php?ud=2026120818124375442bd56fbc3c_1
 - 건조기 필터 청소했는데 덜 마르면 빨래 두께부터 확인 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=418900
 - 최재구 예산군수, 내년 살림 413억 줄어도 '복지·민생예산' 늘렸다 (bzeronews.com) https://www.bzeronews.com/news/articleView.html?idxno=826526
@@ -48,8 +53,3 @@
 - 세종새나루어린이집, 지역 저소득아동 따뜻한 겨울나기 지원 (ccnnews.co.kr) http://www.ccnnews.co.kr/news/articleView.html?idxno=419158
 - ‘가스부국’ 이란 난방 아끼려 휴업…미국 봉쇄에 돈줄·에너지 가뭄 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733609&ref=A
 - 한국남동발전, 김장 2.3톤에 담은 온정…300세대에 전달 (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=91087
-- KB국민카드, 독거노인에 방한용품 전달…'취약노인 마음 잇기' 나눔 이어... (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=733128
-- 부산시, 나눔·문화·에너지로 따뜻한 연말 만든다 (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=91091
-- 잦은 비에 딸기 잿빛 곰팡이 병 발생 '비상' (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600507
-- '가스 부국'인데…이란 정부 "연료 절약 위해 공휴일 지정" (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008883710&plink=ORI&cooper=NAVER
-- 사천 사남농협, 김장 김치 1000포기 나눔 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600530

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:10:41.103637+09:00",
+ "updated": "2026-12-09T05:08:40.763422+09:00",
  "all": [
   {
    "name": "현대카드",
@@ -39,7 +39,7 @@
   },
   {
    "name": "개인정보 유출",
-   "count": 41,
+   "count": 40,
    "items": [
     {
      "title": "KCC 인터넷 주문 시스템 해킹 …6만 2천여 명 개인정보 유출",
@@ -75,8 +75,26 @@
   },
   {
    "name": "해킹",
-   "count": 66,
+   "count": 62,
    "items": [
+    {
+     "title": "[단독] 산은, 로그인 허점 때문에 뚫렸다… 해킹 알고도 12시간 못 막아",
+     "link": "https://www.kmib.co.kr/article/20261209500003",
+     "t": "2026-12-09T05:03:00+09:00",
+     "by": "kmib.co.kr"
+    },
+    {
+     "title": "AI 확산에 암호화폐 해킹 증가 전망…거래소 보안 체계 전환 촉구",
+     "link": "https://www.tokenpost.kr/news/cryptocurrency/451732",
+     "t": "2026-12-09T05:00:00+09:00",
+     "by": "tokenpost.kr"
+    },
+    {
+     "title": "'기하급수적' 발전 AI 해킹 위협에 전세계 기업·정부 초비상",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612090410535698",
+     "t": "2026-12-09T04:10:00+09:00",
+     "by": "ytn.co.kr"
+    },
     {
      "title": "美치고, 팔짝 뛸 日… AI 해킹 에 정부도 기업도 '몸살'",
      "link": "https://www.mt.co.kr/world/2026/12/09/2026120819052282024",
@@ -88,31 +106,19 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776332",
      "t": "2026-12-09T01:38:00+09:00",
      "by": "gukjenews.com"
-    },
-    {
-     "title": "[사설] 사이버 공격에 산업계 초비상…일상이 된 AI 해킹 위협",
-     "link": "https://www.hankyung.com/article/2026120874701",
-     "t": "2026-12-09T01:13:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "혼란의 기말고사… 영재고 학생이 학교 서버까지 해킹 했다",
-     "link": "https://www.chosun.com/national/education/2026/12/09/YMPBCVJED5FF3MQOYBP3U7VEDA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-09T00:46:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "NHN페이코 해킹 공식 사과에도 이용자 불안 커지나",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=634577",
-     "t": "2026-12-09T00:44:00+09:00",
-     "by": "cbci.co.kr"
     }
    ]
   },
   {
    "name": "안경",
-   "count": 39,
+   "count": 40,
    "items": [
+    {
+     "title": "젠틀몬스터 AI 안경 10일 출시 …70개 언어 통역",
+     "link": "https://www.kbmaeil.com/article/20261209500013",
+     "t": "2026-12-09T05:02:00+09:00",
+     "by": "kbmaeil.com"
+    },
     {
      "title": "삼성·구글·젠몬 ‘AI 안경’ 후기…실시간 통·번역에 촬영까지",
      "link": "https://www.kmib.co.kr/article/20261208502085",
@@ -136,54 +142,48 @@
      "link": "https://www.etoday.co.kr/news/view/2658164",
      "t": "2026-12-09T00:02:00+09:00",
      "by": "etoday.co.kr"
-    },
-    {
-     "title": "삼성전자 AI 안경 써보니…제미나이와 대화부터 번역까지",
-     "link": "https://www.g-enews.com/view.php?ud=202612081422286474139bf6e4b2_1",
-     "t": "2026-12-09T00:02:00+09:00",
-     "by": "g-enews.com"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 25,
+   "count": 26,
    "items": [
     {
-     "title": "바이비트 CEO \"인플레이션에 암호화폐 자금 돌아올 것\"…AI 보안 대응 강...",
-     "link": "https://www.tokenpost.kr/news/cryptocurrency/451707",
-     "t": "2026-12-09T04:08:00+09:00",
+     "title": "AI 공장 돌리면서 보안은 ‘뒷전’… 10대 주요 제조기업 중 9곳 투자 미...",
+     "link": "https://www.etoday.co.kr/news/view/2658294",
+     "t": "2026-12-09T05:02:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "AI 확산에 암호화폐 해킹 증가 전망…거래소 보안 체계 전환 촉구",
+     "link": "https://www.tokenpost.kr/news/cryptocurrency/451732",
+     "t": "2026-12-09T05:00:00+09:00",
      "by": "tokenpost.kr"
     },
     {
-     "title": "삼성 엑시노스 칩셋서 보안 취약점 9건 발견…차세대 '2600'도 6건 포함",
-     "link": "https://www.g-enews.com/view.php?ud=202612081942568491fbbec65dfb_1",
-     "t": "2026-12-09T03:16:00+09:00",
-     "by": "g-enews.com"
+     "title": "[사설] 국가 핵심 산업 제조시설의 사이버 보안 전면 재정비해야",
+     "link": "https://www.ddaily.co.kr/page/view/2026120815135401903",
+     "t": "2026-12-09T05:00:00+09:00",
+     "by": "ddaily.co.kr"
     },
     {
-     "title": "현대카드에 예탁결제원까지...구멍 난 금융 보안에 불안 가중",
-     "link": "https://www.techm.kr/news/articleView.html?idxno=158173",
-     "t": "2026-12-09T00:50:00+09:00",
-     "by": "techm.kr"
+     "title": "7개 부처가 ‘폭탄 돌리기’…사이버 보안 차르, 업계가 더 원한다",
+     "link": "https://www.joongang.co.kr/article/25485871",
+     "t": "2026-12-09T05:00:00+09:00",
+     "by": "joongang.co.kr"
     },
     {
-     "title": "“AI가 암호의 약점 찾아냈다”..오픈AI·앤스로픽의 보안 체계 전환",
-     "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63405",
-     "t": "2026-12-09T00:20:00+09:00",
-     "by": "dailycar.co.kr"
-    },
-    {
-     "title": "비트코인, AI 해킹 시대의 보안 과제…개인키와 가짜 고객센터 주의보",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=634566",
-     "t": "2026-12-09T00:10:00+09:00",
-     "by": "cbci.co.kr"
+     "title": "양자컴퓨터보다 빨라진 AI 암호 분석… 보안 주 투자 지형 바뀐다",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512286",
+     "t": "2026-12-09T04:26:00+09:00",
+     "by": "pinpointnews.co.kr"
     }
    ]
   },
   {
    "name": "게임",
-   "count": 13,
+   "count": 11,
    "items": [
     {
      "title": "이웃의 집을 크리스마스로 물들인다, 힐링 꾸미기 게임 '틴셀 갱: 스프루...",

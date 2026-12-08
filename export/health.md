@@ -1,13 +1,13 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-09 04:10 (한국 시간)
+갱신: 2026-12-09 05:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 51건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **혈당** (질환·증상, 기사 50건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **독감** (질환·증상, 기사 34건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **혈압** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **혈압** (질환·증상, 기사 29건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **유산균** (영양제, 기사 23건)
 - **지방간** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용
+- **콜레스테롤** (질환·증상, 기사 15건) · 많이 다룬 방향: 에 좋은
 - **당뇨** (질환·증상, 기사 13건)
-- **콜레스테롤** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은
 - **단백질** (영양제, 기사 11건)
 - **고혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용, 에 좋은
 - **염증** (질환·증상, 기사 10건) · 많이 다룬 방향: 먹는 법, 부작용
@@ -18,6 +18,15 @@
 - **유방암** (질환·증상, 기사 5건)
 
 ## 최근 24시간 건강 소식
+- [기고] 당뇨병·콩팥병 있다면 혈압 관리 는 ‘더 엄격하게’ (seoul.co.kr) https://www.seoul.co.kr/news/editOpinion/opinion/contribution/2026/12/09/20261209025001?wlog_tag3=naver
+- "허리 굵다고 무조건 감량 최선 아냐…체중 유지 중요할 수도" (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261208161133clZ
+- 굳어가는 어깨 '오십견'…비만 치료제가 새로운 대안 될까 (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81198
+- 콜레스테롤 100 미만 안심? 관상동맥 질환 환자는 55 아래로 낮춰야 (donga.com) https://www.donga.com/news/Health/article/all/20261208/135157761/2
+- 배변 편하고 콜레스테롤 개선… 장 건강 돕는 차전자피 주목 (donga.com) https://www.donga.com/news/Health/article/all/20261208/135157867/2
+- 살을 뺐더니 몸은 더 먹으라 한다… 체중 감량의 역설 (donga.com) https://www.donga.com/news/Health/article/all/20261208/135157757/2
+- 성인 예방 접종 확산 전략에서 한국의 역할 [기고] (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026120809370005923?did=NA
+- 한림대동탄성심병원 공동 연구 팀, BMI·허리둘레 조합별 사망위험 상관관... (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=731165
+- 한국공학대 권구민 박사과정생, 자폐스펙트럼장애 아동 뇌파 연구 로 '우... (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=731148
 - “30분 뒤부터 혈당 요동”… 당장 끊어야 할 ‘아침 메뉴’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802149.html
 - 알츠하이머병 막을 mRNA 치료제… 코에 한 방울 넣었더니 기억력 '회춘' (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60432
 - 소유, 탄탄한 애플힙 비결 공개…" 운동 전 카페인" (newsis.com) https://www.newsis.com/view/NISX20261208_0003899606
@@ -39,12 +48,3 @@
 - 신미정 화성특례시의회 의원, 대상포진 예방 접종 지원 대상 확대 촉구 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2028708
 - 고령친화식품을 지역 돌봄에…식품진흥원, 늘편푸드 300세트 후원 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=72582
 - 횡성 통합돌봄 백세 활력 운동 교실 “ 효과 있네” (kukinews.com) https://www.kukinews.com/article/view/kuk202612080233?mtm_campaign=naver
-- 아침에 먹는 ‘이 음식 ’, 염증 줄인다? 만성 염증 막는 아침 습관 8가지 (kormedi.com) https://kormedi.com/?p=2920296
-- [김해동네방네] 한림면·상동면·대동면·불암동 '사랑의 김장나눔' (gimhaenews.co.kr) http://www.gimhaenews.co.kr/news/articleView.html?idxno=54593
-- 북울산병원 장애인건강주치의 참여 현판 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=588570
-- 미추홀구, 장애인 가구 경제적 피해 예방 위한 민관 협력 강화 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=724869
-- 포항세명기독병원, 심근경색·뇌경색 환자 신속 치료로 일상 복귀 도와 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=632807
-- 인천 남동구, HIV 조기검사·치료 중요성 알리는 예방 캠페인 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2028640
-- ‘최동석과 분쟁’ 박지윤 “밥 한 끼 먹는 것도 버거웠다” (mk.co.kr) https://www.mk.co.kr/article/12229285
-- 41세 클라라, 확 늘어난 새치에 마시는 ‘이 차’⋯ 효과 있을까? (kormedi.com) https://kormedi.com/?p=2920731
-- 건국대병원·분당서울대병원 교수 연구 팀, 미토콘드리아 이식으로 유전... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=215912

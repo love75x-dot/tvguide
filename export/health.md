@@ -1,23 +1,34 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-08 20:08 (한국 시간)
+갱신: 2026-12-08 21:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 48건) · 많이 다룬 방향: 효능, 부작용, 에 좋은
-- **독감** (질환·증상, 기사 36건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **혈당** (질환·증상, 기사 50건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **독감** (질환·증상, 기사 37건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈압** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **유산균** (영양제, 기사 26건)
-- **지방간** (질환·증상, 기사 18건) · 많이 다룬 방향: 부작용
-- **당뇨** (질환·증상, 기사 15건)
+- **유산균** (영양제, 기사 25건)
+- **지방간** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용
+- **당뇨** (질환·증상, 기사 14건)
 - **콜레스테롤** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은
-- **단백질** (영양제, 기사 12건)
-- **고혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 에 좋은
+- **단백질** (영양제, 기사 11건)
+- **고혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용, 에 좋은
 - **염증** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용
+- **커피** (식품·제철, 기사 9건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **코로나** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은
 - **수면** (운동·생활, 기사 8건) · 많이 다룬 방향: 먹는 법
-- **커피** (식품·제철, 기사 8건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **다이어트** (운동·생활, 기사 7건)
-- **유방암** (질환·증상, 기사 5건)
+- **감기** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- ‘최동석과 분쟁’ 박지윤 “밥 한 끼 먹는 것도 버거웠다” (mk.co.kr) https://www.mk.co.kr/article/12229285
+- 41세 클라라, 확 늘어난 새치에 마시는 ‘이 차’⋯ 효과 있을까? (kormedi.com) https://kormedi.com/?p=2920731
+- 건국대병원·분당서울대병원 교수 연구 팀, 미토콘드리아 이식으로 유전... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=215912
+- 겨울철 화재 사망 위험 급증… 희망브리지 "고령층 보호 대책 시급" (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=245472
+- 제주에서 독감· 감기 원인 바이러스 동시에 유행 (jejumbc.com) https://jejumbc.com/NewsArticle/877746
+- 밥 먹기 30분 전 '이것' 넣은 주스 마셨더니… 식후 혈당 '충격' (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/08/2026120819590823869
+- 피부 노화의 시간을 되돌릴까…LG생활건강, 세포 회복 가능성 확인 (thedailypost.kr) https://www.thedailypost.kr/news/articleView.html?idxno=117721
+- 독한 놈, 안 떨어진다… 권장 시기 지났어도 ‘ 독감 예방접종’ 필요 (kyeongin.com) https://www.kyeongin.com/article/1776274
+- 순천향대서울병원 연구 팀, 지방간 환자 사망 예측 지표로 'RDW' 확인..."지... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=215899
+- 감자튀김·커피 속 '이것', 고혈압 위험 높인다?…습관처럼 먹었다면 주... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71161
+- 고 혈당 에 가려진 ‘저 혈당 ’ 위험…실시간 혈당 데이터가 ‘생사 골든타... (seoul.co.kr) https://www.seoul.co.kr/news/society/health-medical/2026/12/08/20261208500313?wlog_tag3=naver
 - “자궁근종 환자 늘고 있는데”⋯자궁 건강에 좋은 음식 4가지 (kormedi.com) https://kormedi.com/?p=2919859
 - 비만약으로 주목받던 노보노디스크, 희귀혈액 질환 서도 승부수 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=423689
 - 상명대 윤주희 연구 교수, 동네 의원서 고령자 근감소증 조기발견 가능성... (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/08/2026120850351.html
@@ -37,14 +48,3 @@
 - 휴온스엔, 미토콘드리아 조절 기술 도입…관절 건강 소재 개발 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=215877
 - [분석] TPD·mRNA 넘어 CGT·ADC·sdAb…한미약품 항암 R&D '퍼스트 무버' (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=305745
 - TPD·mRNA 넘어 CGT·ADC·sdAb…한미약품 항암 R&D '퍼스트 무버' (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=305745
-- “염증물질 먹는 셈”… 의사가 뜯어 말리고 싶다는 ‘식습관’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802408.html
-- 한미약품, TPD·mRNA 항암 후보물질 3종 비임상 성과 공개 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=330517
-- “사우나 좋아했을 뿐인데 이런 이득이”…운동 후 꾸준히 했더니 몸에... (sedaily.com) https://www.sedaily.com/article/20124341?ref=naver
-- 미래 먹거리 해법은 연구개발…콜마그룹, 기술중심 임원인사 단행 (donga.com) https://www.donga.com/news/Economy/article/all/20261208/135164523/1
-- 마음 돌보는 수학, 박사 교사와 협업… ‘ 연구 생태계’ 넓힌다 ['교실혁... (fnnews.com) https://www.fnnews.com/news/202612081817570240
-- 진주보건대 사랑의 팥죽 나눔·건강지원 봉사활동 펼쳐 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=500086
-- 진주 제이와이스토리, 연말 맞아 농식품 기탁으로 이웃돕기 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=500210
-- 농어촌 기본소득 하동 운동 본부 출범 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=500172
-- 건강 칼럼-화장은 왜 피부를 상하게 할까? (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=500135
-- LG생건, 유산균 엑소좀에서 세포 역노화 가능성 확인 (fnnews.com) https://www.fnnews.com/news/202612081812512087
-- 국립보건연구원, 내년 질병관리 연구개발에 1900억 투입 (newsis.com) https://www.newsis.com/view/NISX20261208_0003900923

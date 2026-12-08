@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-08T20:08:29.205246+09:00",
+ "updated": "2026-12-08T21:08:30.503508+09:00",
  "car": [
   {
    "name": "지커",
-   "count": 35,
+   "count": 31,
    "items": [
     {
      "title": "고급차 시장까지 중국차 공세… 지커, 내년 신차 3종 투입",
@@ -39,8 +39,14 @@
   },
   {
    "name": "전기차",
-   "count": 30,
+   "count": 29,
    "items": [
+    {
+     "title": "꾼, CES 2027서 전기차 운영 최적화 AI '일렉트라파일럿' 공개… 미주 전...",
+     "link": "https://kr.aving.net/news/articleView.html?idxno=1817944",
+     "t": "2026-12-08T20:18:00+09:00",
+     "by": "kr.aving.net"
+    },
     {
      "title": "“ 전기차 도 아닌데 순식간에 불길” BMW M5 전복 사고에 쏟아진 비판",
      "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065608511123612",
@@ -64,18 +70,12 @@
      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081745502600513",
      "t": "2026-12-08T18:00:00+09:00",
      "by": "dnews.co.kr"
-    },
-    {
-     "title": "지커, 내년 초 '7GT' 韓 투입…전기차 넘어 PHEV로 외연 확장",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010003257",
-     "t": "2026-12-08T17:44:00+09:00",
-     "by": "asiatoday.co.kr"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 25,
+   "count": 24,
    "items": [
     {
      "title": "절벽길에서 핸들 놓고…아찔한 자율주행",
@@ -111,10 +111,16 @@
   },
   {
    "name": "엔비디아",
-   "count": 20,
+   "count": 19,
    "items": [
     {
      "title": "엔비디아, 연세대와 6G·AI-RAN 오픈 허브 구축...전 세계 두 대학만 선...",
+     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43099",
+     "t": "2026-12-08T20:08:00+09:00",
+     "by": "aitimes.kr"
+    },
+    {
+     "title": "연세대, 엔비디아와 6G·AI-RAN 오픈 허브 구축...전 세계 두 대학만 선...",
      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43099",
      "t": "2026-12-08T20:08:00+09:00",
      "by": "aitimes.kr"
@@ -136,12 +142,42 @@
      "link": "https://www.thebigdata.co.kr/view.php?ud=202612081319092728d0a8833aad_23",
      "t": "2026-12-08T17:50:00+09:00",
      "by": "thebigdata.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "수출",
+   "count": 22,
+   "items": [
+    {
+     "title": "[월드 e-브리핑] 중국 11월 수출 30.2%↑…연간 최대 무역흑자 눈앞",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546437",
+     "t": "2026-12-08T20:44:00+09:00",
+     "by": "obsnews.co.kr"
     },
     {
-     "title": "KT, 엔비디아와 6G 동맹…피지컬 AI 겨냥",
-     "link": "https://news.bizwatch.co.kr/article/mobile/2026/12/08/0035",
-     "t": "2026-12-08T17:36:00+09:00",
-     "by": "bizwatch.co.kr"
+     "title": "2027년 자동차 수출·생산 동반 위축 ‘그림자’",
+     "link": "https://www.segye.com/newsView/20261208515026?OutUrl=naver",
+     "t": "2026-12-08T20:12:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "중국차에 치이고, 현지생산까지… 내년 한국車 ‘수출·생산’ 동반감소",
+     "link": "https://www.dt.co.kr/article/12099615?ref=naver",
+     "t": "2026-12-08T18:50:00+09:00",
+     "by": "dt.co.kr"
+    },
+    {
+     "title": "배터리 소재업계 \"생산세액공제, 직접 환급 필요…수출에도 적용해야\"",
+     "link": "https://www.hankyung.com/article/202612087271i",
+     "t": "2026-12-08T18:26:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "잘나가는 수출·말라가는 내수…韓 완성차, 내년이 갈림길?",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905999",
+     "t": "2026-12-08T18:24:00+09:00",
+     "by": "newsworks.co.kr"
     }
    ]
   },
@@ -178,42 +214,6 @@
      "link": "https://www.mt.co.kr/world/2026/12/07/2026120722363939932",
      "t": "2026-12-07T22:52:00+09:00",
      "by": "mt.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "배터리",
-   "count": 21,
-   "items": [
-    {
-     "title": "반토막 난 국내 배터리 생산…직접환급·수출물량 지원 절실",
-     "link": "https://www.asiatime.co.kr/article/20261208500424",
-     "t": "2026-12-08T20:04:00+09:00",
-     "by": "asiatime.co.kr"
-    },
-    {
-     "title": "\"통과된 생산세액공제는 면피용\"…배터리 업계, 생산세액공제 보완 촉구",
-     "link": "https://www.electimes.com/news/articleView.html?idxno=375832",
-     "t": "2026-12-08T19:36:00+09:00",
-     "by": "electimes.com"
-    },
-    {
-     "title": "배터리 셀 공장 떠난 한국…\"소재기업만큼은 잡아야\"",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=760031",
-     "t": "2026-12-08T18:38:00+09:00",
-     "by": "econovill.com"
-    },
-    {
-     "title": "韓 배터리 제조 기반 휘청…\"적자기업 지원 사각 없애야\"",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04139366645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-08T18:30:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "배터리 소재업계 \"생산세액공제, 직접 환급 필요…수출에도 적용해야\"",
-     "link": "https://www.hankyung.com/article/202612087271i",
-     "t": "2026-12-08T18:26:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   }

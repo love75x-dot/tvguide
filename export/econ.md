@@ -1,31 +1,31 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-08 12:08 (한국 시간)
+갱신: 2026-12-08 13:10 (한국 시간)
 ## 지금 이슈
 1. **경기남부광역철도** (언론사 19곳)
+   - 파주 3호선·김포 2호선…새 철도 망, 수도권 외곽 집값 깨울까 https://www.metroseoul.co.kr/article/20261208500198
    - 3호선 연장 무산 딛고…이상일 용인시장 주도 ' 경기남부광역철도 ' 결실 https://www.joongboo.com/news/articleView.html?idxno=363744728
    - 신미숙 경기 도의원 “동탄~청주공항 광역철도 제5차 국가 철도 망 구축계... https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/08/20261208500034?wlog_tag3=naver
-   - 용인시정연구원, 반도체 산업 전국 공급망 구축 제안 https://www.discoverynews.kr/news/articleView.html?idxno=1109026
-2. **철도** (언론사 26곳)
-   - 증평, 동서횡단 철도 분기점으로…CTX 증평역 연장도 추가검토 https://www.gukjenews.com/news/articleView.html?idxno=3775600
-   - 중부권 동서횡단 철도 국가 철도 망 반영.. 증평군·괴산군 "지역 성장 기대... http://news.mbccb.co.kr/home/sub.php?menukey=61&mod=view&RECEIVE_DATE=20261208&SEQUENCE=0103
-   - 중부권 동서횡단 철도 국가계획 반영, 증평·괴산 '반색' https://www.news1.kr/local/sejong-chungbuk/6379599
-3. **코스피** (언론사 20곳)
-   - [오전시황] 코스피 2% 넘게 내려 출발한 뒤 5,270선 상승 전환…코스닥... https://www.junggi.co.kr/news/articleView.html?idxno=38814
-   - 코스피 75% 선택했지만…개미들, 개별 종목보다 ETF 택했다 https://www.fntimes.com/html/view.php?ud=2026120811500367182a735e27af_18
-   - 코스피 내년 5,000~6,500 전망…반도체 이익 증가율 꺾이는 첫해 https://www.junggi.co.kr/news/articleView.html?idxno=38812
-4. **정파적 선동** (언론사 9곳)
-   - 李대통령 "정파적 선동-극단적 주장에 시간 허비할 수 없다" https://www.viewsnnews.com/article?q=240208
-   - 李대통령 "정파적 선동에 시간 허비 안 돼…여야, 민생에 힘 모아야“ https://news-s.kr/view.html?id=L261208111924423a
-   - 李대통령 "정파적 선동·극단적 주장에 시간 허비할 수 없다"…여야에 ... https://www.polinews.co.kr/news/articleView.html?idxno=750222
-5. **KDI** (언론사 16곳)
-   - KDI "AI 인프라 투자 중심 경기 확장…부문별 격차는 지속" https://www.taxtimes.co.kr/news/article.html?no=278149
-   - KDI "AI 인프라 중심 경기 확장 국면이지만…소비 개선세 약화" https://news.einfomax.co.kr/news/articleView.html?idxno=4448536
-   - KDI "AI 인프라 투자에 경기 확장 지속…소비 회복세는 약화" https://www.ajunews.com/view/20261208095544735
-6. **케이뱅크 개인사업자** (언론사 8곳)
-   - 케이뱅크, 개인사업자 보증서대출 공급액 1.1조원 돌파 https://www.kfenews.co.kr/news/articleView.html?idxno=669597
-   - 케이뱅크, 개인사업자 보증서 대출 누적 1.1조원…올해만 5830억원 공급 http://www.ftoday.co.kr/news/articleView.html?idxno=371515
-   - 케이뱅크, 개인사업자 보증서 대출 1.1조원 공급...올해만 5830억원 https://www.fnnews.com/news/202612080920439067
-7. **투자** (언론사 15곳)
+2. **철도** (언론사 31곳)
+   - 인천시, 철도 파업 대비 비상수송체계 가동…버스 1,729대 집중 투입 https://www.newsfreezone.co.kr/news/articleView.html?idxno=723406
+   - '총파업 D-2' 철도 노조, 4차 본교섭 앞두고 결의대회…"안전 인력 충원" https://www.news1.kr/society/incident-accident/6379655
+   - 금천구, GTX-D 국가 철도 망 구축계획안 반영 환영… 광역 교통망 확충 기대 https://www.job-post.co.kr/news/articleView.html?idxno=243724
+3. **정파적 선동** (언론사 13곳)
+   - 李대통령 "정파적 선동·극단적 주장에 시간 허비할 수 없어" https://www.pressian.com/pages/articles/2026120810343392217?utm_source=naver&utm_medium=search
+   - 이재명 대통령 "정파적 선동에 시간 허비할 수 없어"...여야에 민생 협... https://www.ppss.kr/news/articleView.html?idxno=325465
+   - 이재명 대통령, 국무회의서 '정파적 선동' 경계한 까닭 https://www.sisaweek.com/news/articleView.html?idxno=239403
+4. **코스피** (언론사 18곳)
+   - “ 코스피 연말까지 4.2% 더 오른다”…한양증권 이벤트 참여자들의 전망 https://www.mk.co.kr/article/12228758
+   - 코스피 2%대 급락 출발...서동주 주식 -50% 손실 고백·노무라 증권 목표... https://www.christiantoday.co.kr/news/379157
+   - [개장 시황] 코스피, 2.11% 급락 출발 후 5,260선 회복…외국인 5,100억원... https://www.businesskorea.co.kr/news/articleView.html?idxno=283160
+5. **소비** (언론사 17곳)
+   - 연말 소비 성수기에도…카드사, 무이자 할부 혜택 축소 https://www.financialpost.co.kr/news/articleView.html?idxno=305600
+   - KDI "경기 확장 국면" 진단에도 "소비 회복세 약화"·양극화 뚜렷 https://www.gokorea.kr/news/articleView.html?idxno=888563
+   - 강릉시, 민생안정 지원금 106억 원 소비…골목상권 매출 증가 https://www.shinailbo.co.kr/news/articleView.html?idxno=5092531
+6. **금리** (언론사 16곳)
+   - 금리 올려도 엔저 못 잡는다…日銀 내부서 '170엔' 경계론 https://www.edaily.co.kr/News/Read?newsId=02853606645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - [표] 은행간 단기 금리 기준 -코리보(08일) https://news.einfomax.co.kr/news/articleView.html?idxno=4448546
+   - 연준 금리 인상 확정...와튼스쿨 명예교수 "내년 추가 인상, 점도표가 승... http://coinreaders.com/276894
+7. **투자** (언론사 12곳)
    - "지금은 AI 초기, 하이퍼스케일러가 투자 계속할 것" https://www.koreareport.co.kr/news/articleView.html?idxno=55654
    - KDI "AI 인프라 투자 중심 경기 확장…부문별 격차는 지속" https://www.taxtimes.co.kr/news/article.html?no=278149
    - KDI "AI 인프라 투자에 경기 확장 지속…소비 회복세는 약화" https://www.ajunews.com/view/20261208095544735
@@ -39,33 +39,33 @@
 - 음성군, 중부4군 공동장사시설 주민설명회 열어 (마감 2027-03-02) https://www.ccdailynews.com/news/articleView.html?idxno=2455442
 
 ## 최근 24시간 소식
-- "지금은 AI 초기, 하이퍼스케일러가 투자 계속할 것" (koreareport.co.kr) https://www.koreareport.co.kr/news/articleView.html?idxno=55654
-- 벤처투자 역대 최대에도…李대통령 “모험자본 본연의 역할 해야” (asiatime.co.kr) https://www.asiatime.co.kr/article/20261208500183
-- 한국 OECD 30년… 경제 몸집 커졌지만 노사관계는 더 악화 (munhwa.com) https://www.munhwa.com/article/11637160?ref=naver
-- ‘거짓말쟁이 장관?’… 점입가경 한준호 허위발언에 野 “엽기적 행각... (munhwa.com) https://www.munhwa.com/article/11637157?ref=naver
-- 용적률 더 준다는데 왜 불안한가…대구 장원맨션이 따져봐야 할 '시공사... (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=888555
-- [패트롤] 고양시의회-구리시의회-의정부시의회-파주시의회 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261208021100230
-- KDI "AI 인프라 투자 중심 경기 확장…부문별 격차는 지속" (taxtimes.co.kr) https://www.taxtimes.co.kr/news/article.html?no=278149
-- [오전시황] 코스피 2% 넘게 내려 출발한 뒤 5,270선 상승 전환…코스닥... (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=38814
-- 목포 내년 국비 6783억 원…현안 79억 원 추가 (kukinews.com) https://www.kukinews.com/article/view/kuk202612080090
-- LG엔솔發 ‘해킹 공포’…삼성 ‘취약점 점검’ 현대차 ‘레드팀가동’ (munhwa.com) https://www.munhwa.com/article/11637153?ref=naver
-- 韓 경제, AI 호황에 성장세 지속... 수출 잔치에도 체감경기'냉랭' (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=581322&class=1&grp=
-- KDI "AI 인프라 중심 경기 확장 국면이지만…소비 개선세 약화" (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4448536
-- KDI "AI 인프라 투자에 경기 확장 지속…소비 회복세는 약화" (ajunews.com) https://www.ajunews.com/view/20261208095544735
-- 코스피 75% 선택했지만…개미들, 개별 종목보다 ETF 택했다 (fntimes.com) https://www.fntimes.com/html/view.php?ud=2026120811500367182a735e27af_18
-- 주가 떨어지면 보험사 건전성은…올해 결산부터 공개 (etnews.com) https://www.etnews.com/20261208000057
-- [나눔 트렌드] 기부는 한 번, 온기는 두 배...중구, 한화손해사정과 취... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=157717
-- KDI "AI 투자에 수출 호황"…소비·청년고용은 여전히 한파 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6618587?utm_source=naver&utm_medium=article&utm_campaign=20261208120049
-- KDI “AI 인프라 중심 경기 확장 지속…소비 회복세는 둔화” (etnews.com) https://www.etnews.com/20261208000148
-- 수출 호황에도 열리지 않는 지갑…소비 관련 서비스업 부진 여전 (dailian.co.kr) https://www.dailian.co.kr/news/view/1724542/?sc=Naver
-- KDI “소비 회복세 둔화되고 20대 고용 악화” (biz.chosun.com) https://biz.chosun.com/policy/policy_sub/2026/12/08/U2YWVBXN2BEF3HJPVZVASEXMHQ/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 보험 자산·부채 듀레이션갭 신규 공시…“위험관리 개선” (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10962253?ref=naver
-- 중기부, 5극 3특 ‘초광역 협업’으로 中企 키운다…1000억 투입 (sedaily.com) https://www.sedaily.com/article/20124039?ref=naver
-- ELS 팔 때 수익보다 손실 위험 먼저 설명한다 (ebn.co.kr) https://www.ebn.co.kr/news/articleView.html?idxno=1734188
-- 집값 한 풀 꺾였지만 전셋값은 '천정부지'…주택시장 불안은 여전 (newspim.com) https://www.newspim.com/news/view/20261208000010
-- 코스피 내년 5,000~6,500 전망…반도체 이익 증가율 꺾이는 첫해 (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=38812
-- 양평군, 내년부터 공공목욕탕 6곳 요금 인상…대인 2000원→4000원 (news1.kr) https://www.news1.kr/local/gyeonggi/6379636
-- KDI "AI 인프라 중심 경기 확장…소비 회복세는 약화" (yna.co.kr) https://www.yna.co.kr/view/AKR20261208073300002?input=1195m
-- KDI “AI로 경기 확장 국면에도 부문별 격차는 지속” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732904&ref=A
-- KDI "경기 확장 국면에도 소비 개선세는 약화" (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000351426?division=NAVER
-- KDI "AI 투자 중심 경기확장 국면…부문별 격차는 지속" (etoday.co.kr) https://www.etoday.co.kr/news/view/2658109
+- [월가 vs 예측시장] ‘동결’ 전망에도…SNB 인상 확률 13%, 하루 새 4%p↑ (coinreaders.com) http://coinreaders.com/276905
+- [코인 예측] 비트코인(BTC) 5만 5,000달러 확률 37%…하루 6%p 하락 (coinreaders.com) http://coinreaders.com/276903
+- [뉴스초점] 봉화군 농어촌 기본소득 내년 2월 말 첫 지급…사용조건은 ... (idaegu.com) https://www.idaegu.com/news/articleView.html?idxno=667583
+- 인천시, 철도 파업 대비 비상수송체계 가동…버스 1,729대 집중 투입 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=723406
+- [줌인] 4대금융 행장 인선 살펴보니..."회장 입김은 여전" (dailybrief.co.kr) https://www.dailybrief.co.kr/news/articleView.html?idxno=7529
+- 장기수 천안시장 "GTX-C 연장 1225억 원, 끝까지 국비 확보 나선다" (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1198157
+- '총파업 D-2' 철도 노조, 4차 본교섭 앞두고 결의대회…"안전 인력 충원" (news1.kr) https://www.news1.kr/society/incident-accident/6379655
+- ‘원화' 나홀로 강세 지속…1200원대 진입 빨라지나 (naeil.com) https://www.naeil.com/news/read/611629?ref=naver
+- 금천구, GTX-D 국가 철도 망 구축계획안 반영 환영… 광역 교통망 확충 기대 (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=243724
+- [부동산 나들이] 대우건설 '도시정비 수주 역대 최대'·부동산플래닛 '... (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=905933
+- 울산 도심공항터미널, 국가계획안 반영… 가덕도신공항 연계 본격화 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026120812520273225
+- 건설 침체에도 공사비 4.5%↑…데이터센터·LH 몰리면 더 뛴다 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261208500218
+- 한국경제, OECD 가입 30년 만에 소득 2.6배 … 생산성·저출생은 여전히... (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=93421
+- [외환] 연저점 부근 저가 매수에 보합…FOMC 대기 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4448547
+- [내년 노사관계 3대 변수] ‘노란봉투법 안착·정년연장·AI 전환’ 쟁점 (naeil.com) https://www.naeil.com/news/read/611592?ref=naver
+- 강릉시 민생안정 지원금 , 지역경제 활성화 효과 ‘톡톡’ (kwnews.co.kr) https://www.kwnews.co.kr/article/20261208500469
+- 이마트·경방 5%대 상승…잠자던 부동산 자산주 다시 움직이나 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=512039
+- 금리 올려도 엔저 못 잡는다…日銀 내부서 '170엔' 경계론 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02853606645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [표] 은행간 단기 금리 기준 -코리보(08일) (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4448546
+- 빅웨이브로보틱스·인스피언·카페24 상한가…로봇·보안주 강세 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796702480694798276
+- 라이콤, DCI 광증폭기 18억 공급계약…장중 3600원 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=418551
+- 재정 넘어 연기금까지…李대통령, 성장자본 공급망 새 판 짠다 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4448545
+- 충남 ‘GTX-C 연장안’ 해법 찾기 (naeil.com) https://www.naeil.com/news/read/611548?ref=naver
+- 대우건설, 도시정비 수주 5조3423억원 '역대 최대'…연말 8조원 도전 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=329102
+- 호반건설, 인천 가현구역 동문 사업권 인수... 골든 개발 중심 '사업 일원... (weeklytrade.co.kr) https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102681
+- [2026 부산 제조업 AI융합 기반 조성사업] 소나무정보기술 'LLM 활용 업무... (etnews.com) https://www.etnews.com/20261208000150
+- 연말 소비 성수기에도…카드사, 무이자 할부 혜택 축소 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=305600
+- 김포시, '위기브' 연계 고향사랑기부제 이벤트…선착순 300명 네이버페이... (greened.kr) https://www.greened.kr/news/articleView.html?idxno=356767
+- [데스크 칼럼] 흔들리는 조세 원칙, 조여오는 금융…새해엔 달라야 한다 (tfmedia.co.kr) https://www.tfmedia.co.kr/news/article.html?no=209315
+- "답변하는 AI서 실행하는 AI로"…콜레봅스, 내년 AI DevOps 시장 공략 본... (itdaily.kr) https://www.itdaily.kr/news/articleView.html?idxno=243531

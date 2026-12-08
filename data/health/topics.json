@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:08:32.597601+09:00",
+ "updated": "2026-12-08T13:10:41.305793+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -168,11 +168,17 @@
   {
    "name": "지방간",
    "kind": "질환·증상",
-   "count": 16,
+   "count": 17,
    "angles": [
     "부작용"
    ],
    "items": [
+    {
+     "title": "순천향대서울병원 연구 진 “지방간 환자, 적혈구 크기 편차 크면 위험”",
+     "link": "https://www.etoday.co.kr/news/view/2658207",
+     "t": "2026-12-08T12:38:00+09:00",
+     "by": "etoday.co.kr"
+    },
     {
      "title": "지방간 환자라면 혈액검사 ‘이 수치’ 살펴야⋯높을수록 사망 위험 커",
      "link": "https://kormedi.com/?p=2920517",
@@ -196,12 +202,6 @@
      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200473",
      "t": "2026-12-08T10:54:00+09:00",
      "by": "doctorsnews.co.kr"
-    },
-    {
-     "title": "지방간 환자, 혈액검사 RDW 높으면 사망 위험 45%↑",
-     "link": "http://www.bokuennews.com/news/article.html?no=288342",
-     "t": "2026-12-08T10:36:00+09:00",
-     "by": "bokuennews.com"
     }
    ]
   },
@@ -367,7 +367,7 @@
   {
    "name": "커피",
    "kind": "식품·제철",
-   "count": 9,
+   "count": 8,
    "angles": [
     "먹는 법",
     "부작용"
@@ -605,47 +605,6 @@
    ]
   },
   {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "낮 활동 적고 밤잠 자주 끊긴 고령층…치매 발생 위험 1.94배",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630026",
-     "t": "2026-12-08T08:42:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "치매 예방 의 새로운 변수 ‘숙면’… 꼭 지킬 네 가지 있다",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/07/2026120701295.html",
-     "t": "2026-12-08T08:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "[분당제생병원과 건강상식] 치매 조기 진단과 예방 수칙 강조",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=922826",
-     "t": "2026-12-07T18:20:00+09:00",
-     "by": "kgnews.co.kr"
-    },
-    {
-     "title": "[김시효의 양한방 면역이야기] 치매가 되기 쉬운 세상으로 변한 이유 / ...",
-     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37167",
-     "t": "2026-12-07T17:02:00+09:00",
-     "by": "topclass.chosun.com"
-    },
-    {
-     "title": "\"뇌졸중 겪으면 치매 위험 최대 2.3배\"… 20년 지나도 위험 격차 그대로",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71011",
-     "t": "2026-12-05T13:00:00+09:00",
-     "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
    "name": "홍삼",
    "kind": "영양제",
    "count": 5,
@@ -750,6 +709,41 @@
    ]
   },
   {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "낮 활동 적고 밤잠 자주 끊긴 고령층…치매 발생 위험 1.94배",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630026",
+     "t": "2026-12-08T08:42:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "치매 예방 의 새로운 변수 ‘숙면’… 꼭 지킬 네 가지 있다",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/07/2026120701295.html",
+     "t": "2026-12-08T08:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "[분당제생병원과 건강상식] 치매 조기 진단과 예방 수칙 강조",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=922826",
+     "t": "2026-12-07T18:20:00+09:00",
+     "by": "kgnews.co.kr"
+    },
+    {
+     "title": "[김시효의 양한방 면역이야기] 치매가 되기 쉬운 세상으로 변한 이유 / ...",
+     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37167",
+     "t": "2026-12-07T17:02:00+09:00",
+     "by": "topclass.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "갱년기",
    "kind": "질환·증상",
    "count": 3,
@@ -833,6 +827,35 @@
    ]
   },
   {
+   "name": "비타민C",
+   "kind": "영양제",
+   "count": 3,
+   "angles": [
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "[뉴컬웰니스] 떼어낸 귤 흰 실에도 영양 이… 비타민C·펙틴의 진실",
+     "link": "https://www.nc.press/news/articleView.html?idxno=632903",
+     "t": "2026-12-08T12:10:00+09:00",
+     "by": "nc.press"
+    },
+    {
+     "title": "비타민C 적절하게 섭취했을 때…심장에서 일어나는 좋은 일은?",
+     "link": "https://kormedi.com/?p=2920465",
+     "t": "2026-12-08T09:07:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "“귤보다 비타민C 많아”… 암 예방에 도움 되는 ‘제철 딸기’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402439.html",
+     "t": "2026-12-06T10:01:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "걷기",
    "kind": "운동·생활",
    "count": 2,
@@ -870,29 +893,6 @@
      "title": "“다이어트 망칠까봐 안 먹는다” 한고은이 가장 참기 힘들다는 ‘김치...",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401378.html",
      "t": "2026-12-06T04:01:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "비타민C",
-   "kind": "영양제",
-   "count": 2,
-   "angles": [
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "비타민C 적절하게 섭취했을 때…심장에서 일어나는 좋은 일은?",
-     "link": "https://kormedi.com/?p=2920465",
-     "t": "2026-12-08T09:07:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“귤보다 비타민C 많아”… 암 예방에 도움 되는 ‘제철 딸기’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402439.html",
-     "t": "2026-12-06T10:01:00+09:00",
      "by": "health.chosun.com"
     }
    ]

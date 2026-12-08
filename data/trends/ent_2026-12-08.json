@@ -465,7 +465,7 @@
     "nate_int": 50
    },
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c7",
@@ -2360,7 +2360,7 @@
     }
    ],
    "first": "07:10",
-   "last": "12:08",
+   "last": "13:14",
    "best": 3,
    "hours": [
     "07:10",
@@ -2368,7 +2368,8 @@
     "09:08",
     "10:10",
     "11:08",
-    "12:08"
+    "12:08",
+    "13:14"
    ],
    "srcs": [
     "nate_pop",
@@ -3889,6 +3890,93 @@
     "nate_pop": 4
    },
    "count": 1,
+   "inrank": false
+  },
+  {
+   "id": "c98",
+   "title": "'나솔' 31기 변호사 상철, 37만 유튜버 직접 고소했다…\"비주류 멤버라...",
+   "titles": [
+    "'나솔' 31기 변호사 상철, 37만 유튜버 직접 고소했다…\"비주류 멤버라...",
+    "'31기 상철에 피소' 리섭, 사과한다더니…\"혼인신고 미뤄라\" 저격 [엑's ...",
+    "'배슬기♥' 리섭, 31기 상철에 고소당하고도 태연…반박·법률사무소 홍보 ..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261208n14397",
+    "https://news.nate.com/view/20261208n05419",
+    "https://news.nate.com/view/20261208n04440"
+   ],
+   "articles": [
+    {
+     "title": "'나솔' 31기 변호사 상철, 37만 유튜버 직접 고소했다…\"비주류 멤버라...",
+     "link": "https://news.nate.com/view/20261208n14397",
+     "media": "스포티비뉴스"
+    },
+    {
+     "title": "'31기 상철에 피소' 리섭, 사과한다더니…\"혼인신고 미뤄라\" 저격 [엑's ...",
+     "link": "https://news.nate.com/view/20261208n05419",
+     "media": "엑스포츠뉴스"
+    },
+    {
+     "title": "'배슬기♥' 리섭, 31기 상철에 고소당하고도 태연…반박·법률사무소 홍보 ...",
+     "link": "https://news.nate.com/view/20261208n04440",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "13:14",
+   "last": "13:14",
+   "best": 2,
+   "hours": [
+    "13:14"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 2,
+    "nate_int": 5
+   },
+   "count": 3,
+   "inrank": true
+  },
+  {
+   "id": "c99",
+   "title": "[단독] 트와이스 채영·자이언티, 소속사 '한지붕 살림'···결별설 '...",
+   "titles": [
+    "[단독] 트와이스 채영·자이언티, 소속사 '한지붕 살림'···결별설 '...",
+    "트와이스 채영♥자이언티, 결별설 보란 듯…같은 건물에서 살림 시작 [Oh!..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261208n12065",
+    "https://news.nate.com/view/20261208n14985"
+   ],
+   "articles": [
+    {
+     "title": "[단독] 트와이스 채영·자이언티, 소속사 '한지붕 살림'···결별설 '...",
+     "link": "https://news.nate.com/view/20261208n12065",
+     "media": "스포츠경향"
+    },
+    {
+     "title": "트와이스 채영♥자이언티, 결별설 보란 듯…같은 건물에서 살림 시작 [Oh!...",
+     "link": "https://news.nate.com/view/20261208n14985",
+     "media": "OSEN"
+    }
+   ],
+   "first": "13:14",
+   "last": "13:14",
+   "best": 4,
+   "hours": [
+    "13:14"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 5,
+    "nate_int": 4
+   },
+   "count": 2,
    "inrank": true
   }
  ],

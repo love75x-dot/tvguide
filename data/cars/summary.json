@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T23:08:44.248121+09:00",
+ "updated": "2026-12-09T00:10:58.116245+09:00",
  "hot": [
   {
    "name": "싼타페",
    "count": 23,
    "prev": 10,
-   "rise": 6,
+   "rise": -32,
    "moto": false,
    "why": [
     "출시"
@@ -14,8 +14,8 @@
   {
    "name": "X5",
    "count": 17,
-   "prev": 36,
-   "rise": 53,
+   "prev": 13,
+   "rise": -14,
    "moto": false,
    "why": [
     "출시"
@@ -25,7 +25,7 @@
    "name": "모델 Y",
    "count": 7,
    "prev": 9,
-   "rise": 0,
+   "rise": -34,
    "moto": false,
    "why": [
     "판매 1위"
@@ -35,7 +35,7 @@
    "name": "쏘렌토",
    "count": 6,
    "prev": 6,
-   "rise": -2,
+   "rise": -34,
    "moto": false,
    "why": [
     "판매 1위"
@@ -44,24 +44,16 @@
   {
    "name": "팰리세이드",
    "count": 4,
-   "prev": 1,
-   "rise": -4,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "렉스턴",
-   "count": 4,
-   "prev": 2,
-   "rise": -13,
+   "prev": 0,
+   "rise": -36,
    "moto": false,
    "why": []
   },
   {
    "name": "스포티지",
    "count": 4,
-   "prev": 1,
-   "rise": -2,
+   "prev": 0,
+   "rise": -33,
    "moto": false,
    "why": []
   },
@@ -69,38 +61,38 @@
    "name": "투싼",
    "count": 4,
    "prev": 0,
-   "rise": 0,
+   "rise": -33,
    "moto": false,
    "why": [
     "판매 1위"
    ]
   },
   {
+   "name": "렉스턴",
+   "count": 3,
+   "prev": 2,
+   "rise": -47,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "아반떼",
    "count": 3,
    "prev": 6,
-   "rise": -4,
+   "rise": -35,
    "moto": false,
    "why": []
   },
   {
    "name": "아이오닉 5",
    "count": 3,
-   "prev": 9,
-   "rise": -1,
+   "prev": 8,
+   "rise": -31,
    "moto": false,
    "why": []
   }
  ],
  "calendar": [
-  {
-   "name": "팰리세이드",
-   "status": "out",
-   "date": "2026-12-02",
-   "title": "\"287마력 V6 품었다\"... 현대 차, 美서 ' '팰리세이드 블랙 잉크' 출시",
-   "link": "https://www.gpkorea.com/news/articleView.html?idxno=149252",
-   "moto": false
-  },
   {
    "name": "포터",
    "status": "out",
@@ -132,14 +124,6 @@
    "title": "BMW 코리아, 8년 만에 완전변경 프리미엄 SAV '더 뉴 X5' 국내 출시",
    "link": "https://www.imaeil.com/page/view/2026120810360863353",
    "moto": false
-  },
-  {
-   "name": "CBR",
-   "status": "tbd",
-   "date": null,
-   "title": "혼다코리아, 'CB500 슈퍼 포어·CBR500R 포어' 연내 출시 ...사전예약 개시",
-   "link": "https://www.joongangenews.com/news/articleView.html?idxno=568141",
-   "moto": true
   }
  ]
 }

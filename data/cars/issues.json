@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:08:44.248121+09:00",
+ "updated": "2026-12-09T00:10:58.116245+09:00",
  "car": [
   {
    "name": "지커",
@@ -38,8 +38,44 @@
    ]
   },
   {
+   "name": "전기차",
+   "count": 28,
+   "items": [
+    {
+     "title": "프리미엄 시장까지 넘보는 中 전기차",
+     "link": "https://www.kmib.co.kr/article/20261208502024",
+     "t": "2026-12-09T00:18:00+09:00",
+     "by": "kmib.co.kr"
+    },
+    {
+     "title": "꾼, CES 2027서 전기차 운영 최적화 AI '일렉트라파일럿' 공개… 미주 전...",
+     "link": "https://kr.aving.net/news/articleView.html?idxno=1817944",
+     "t": "2026-12-08T20:18:00+09:00",
+     "by": "kr.aving.net"
+    },
+    {
+     "title": "“ 전기차 도 아닌데 순식간에 불길” BMW M5 전복 사고에 쏟아진 비판",
+     "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065608511123612",
+     "t": "2026-12-08T19:30:00+09:00",
+     "by": "thedrive.co.kr"
+    },
+    {
+     "title": "아우디, 美에 SUV 공장 신설… 獨공장은 전기차 전환",
+     "link": "https://www.dt.co.kr/article/12099614?ref=naver",
+     "t": "2026-12-08T18:50:00+09:00",
+     "by": "dt.co.kr"
+    },
+    {
+     "title": "中 전기차 맹공에 국산차 흔들…테슬라·BYD 공세에 점유율 비상",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04136086645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-08T18:30:00+09:00",
+     "by": "edaily.co.kr"
+    }
+   ]
+  },
+  {
    "name": "자율주행",
-   "count": 23,
+   "count": 22,
    "items": [
     {
      "title": "자율주행 맥쎈 달렸다⋯ 타타대우모빌리티, 미래 트럭 시동",
@@ -74,45 +110,15 @@
    ]
   },
   {
-   "name": "전기차",
-   "count": 27,
-   "items": [
-    {
-     "title": "꾼, CES 2027서 전기차 운영 최적화 AI '일렉트라파일럿' 공개… 미주 전...",
-     "link": "https://kr.aving.net/news/articleView.html?idxno=1817944",
-     "t": "2026-12-08T20:18:00+09:00",
-     "by": "kr.aving.net"
-    },
-    {
-     "title": "“ 전기차 도 아닌데 순식간에 불길” BMW M5 전복 사고에 쏟아진 비판",
-     "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065608511123612",
-     "t": "2026-12-08T19:30:00+09:00",
-     "by": "thedrive.co.kr"
-    },
-    {
-     "title": "아우디, 美에 SUV 공장 신설… 獨공장은 전기차 전환",
-     "link": "https://www.dt.co.kr/article/12099614?ref=naver",
-     "t": "2026-12-08T18:50:00+09:00",
-     "by": "dt.co.kr"
-    },
-    {
-     "title": "中 전기차 맹공에 국산차 흔들…테슬라·BYD 공세에 점유율 비상",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04136086645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-08T18:30:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "中 지커, 내년 신차 3종 출시 …전기차 이어 PHEV도 투입",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081745502600513",
-     "t": "2026-12-08T18:00:00+09:00",
-     "by": "dnews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "수출",
-   "count": 23,
+   "count": 24,
    "items": [
+    {
+     "title": "자동차 산업 내년 더 어렵다… 수출 올해보다 2.1% 감소할 듯",
+     "link": "https://www.kmib.co.kr/article/20261208502027",
+     "t": "2026-12-09T00:13:00+09:00",
+     "by": "kmib.co.kr"
+    },
     {
      "title": "티엑스알로보틱스, 300만불 수출의 탑 수상…직수출 437만 달러",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776299",
@@ -136,12 +142,6 @@
      "link": "https://www.segye.com/newsView/20261208515026?OutUrl=naver",
      "t": "2026-12-08T20:12:00+09:00",
      "by": "segye.com"
-    },
-    {
-     "title": "중국차에 치이고, 현지생산까지… 내년 한국車 ‘수출·생산’ 동반감소",
-     "link": "https://www.dt.co.kr/article/12099615?ref=naver",
-     "t": "2026-12-08T18:50:00+09:00",
-     "by": "dt.co.kr"
     }
    ]
   },
@@ -149,6 +149,12 @@
    "name": "엔비디아",
    "count": 18,
    "items": [
+    {
+     "title": "KT, 통신국사에 엔비디아 GPU 입힌다…'피지컬 AI 시대' 6G 선점",
+     "link": "https://www.apnews.kr/news/articleView.html?idxno=3053950",
+     "t": "2026-12-08T23:30:00+09:00",
+     "by": "apnews.kr"
+    },
     {
      "title": "엔비디아, 연세대와 6G·AI-RAN 오픈 허브 구축...전 세계 두 대학만 선...",
      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43099",
@@ -172,48 +178,42 @@
      "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669602",
      "t": "2026-12-08T17:58:00+09:00",
      "by": "kfenews.co.kr"
-    },
-    {
-     "title": "KT, 엔비디아와 AI 기반 6G 핵심 기술 개발 협력...11월 '6G' 관심도↑",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=202612081319092728d0a8833aad_23",
-     "t": "2026-12-08T17:50:00+09:00",
-     "by": "thebigdata.co.kr"
     }
    ]
   },
   {
-   "name": "스페이스X 합병",
-   "count": 11,
+   "name": "배터리",
+   "count": 20,
    "items": [
     {
-     "title": "테슬라·스페이스X 합병 결렬… 역대 최대 M&A 불발",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3455729",
-     "t": "2026-12-08T16:06:00+09:00",
-     "by": "newscj.com"
+     "title": "반토막 난 국내 배터리 생산…직접환급·수출물량 지원 절실",
+     "link": "https://www.asiatime.co.kr/article/20261208500424",
+     "t": "2026-12-08T20:04:00+09:00",
+     "by": "asiatime.co.kr"
     },
     {
-     "title": "재추진 가능할까…테슬라·스페이스X 합병 '산 넘어 산'",
-     "link": "https://www.yna.co.kr/view/AKR20261208123600009?input=1195m",
-     "t": "2026-12-08T14:53:00+09:00",
-     "by": "yna.co.kr"
+     "title": "\"통과된 생산세액공제는 면피용\"…배터리 업계, 생산세액공제 보완 촉구",
+     "link": "https://www.electimes.com/news/articleView.html?idxno=375832",
+     "t": "2026-12-08T19:36:00+09:00",
+     "by": "electimes.com"
     },
     {
-     "title": "테슬라·스페이스X 합병 결렬…3.5조 달러 빅딜 무산",
-     "link": "https://zdnet.co.kr/view/?no=20261207223542",
-     "t": "2026-12-07T23:33:00+09:00",
-     "by": "zdnet.co.kr"
+     "title": "배터리 셀 공장 떠난 한국…\"소재기업만큼은 잡아야\"",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=760031",
+     "t": "2026-12-08T18:38:00+09:00",
+     "by": "econovill.com"
     },
     {
-     "title": "테슬라-스페이스X 합병 무산…4700조 '머스크 제국' 좌절",
-     "link": "https://www.hankyung.com/article/2026120752061",
-     "t": "2026-12-07T23:07:00+09:00",
+     "title": "韓 배터리 제조 기반 휘청…\"적자기업 지원 사각 없애야\"",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04139366645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-08T18:30:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "배터리 소재업계 \"생산세액공제, 직접 환급 필요…수출에도 적용해야\"",
+     "link": "https://www.hankyung.com/article/202612087271i",
+     "t": "2026-12-08T18:26:00+09:00",
      "by": "hankyung.com"
-    },
-    {
-     "title": "\"충격적 반전\" 테슬라-스페이스X 합병 결렬…끝이 아닐 수도 있다?",
-     "link": "https://www.mt.co.kr/world/2026/12/07/2026120722363939932",
-     "t": "2026-12-07T22:52:00+09:00",
-     "by": "mt.co.kr"
     }
    ]
   }
@@ -221,7 +221,7 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 27,
+   "count": 25,
    "items": [
     {
      "title": "오토바이 안장 훔치려던 10대, 경찰 추격 끝에 검거",

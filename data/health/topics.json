@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:08:44.248121+09:00",
+ "updated": "2026-12-09T00:10:58.116245+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -46,7 +46,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 36,
+   "count": 34,
    "angles": [
     "에 좋은",
     "부작용",
@@ -363,6 +363,47 @@
    ]
   },
   {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 10,
+   "angles": [
+    "먹는 법",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "“3000원 투자로 염증 줄인다” 쪄서 먹으면 훨씬 좋은 ‘가지’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802969.html",
+     "t": "2026-12-09T00:02:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "아침에 먹는 ‘이 음식 ’, 염증 줄인다? 만성 염증 막는 아침 습관 8가지",
+     "link": "https://kormedi.com/?p=2920296",
+     "t": "2026-12-08T22:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "“염증물질 먹는 셈”… 의사가 뜯어 말리고 싶다는 ‘식습관’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802408.html",
+     "t": "2026-12-08T18:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "'신장 손상과 뇌 염증' 연관성 제시",
+     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2319367",
+     "t": "2026-12-08T15:31:00+09:00",
+     "by": "daejonilbo.com"
+    },
+    {
+     "title": "신장 손상과 뇌 염증의 연결고리 찾았다",
+     "link": "https://www.dongascience.com/news/view/81307",
+     "t": "2026-12-08T14:10:00+09:00",
+     "by": "dongascience.com"
+    }
+   ]
+  },
+  {
    "name": "커피",
    "kind": "식품·제철",
    "count": 10,
@@ -401,86 +442,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120801311.html",
      "t": "2026-12-08T11:31:00+09:00",
      "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "아침에 먹는 ‘이 음식 ’, 염증 줄인다? 만성 염증 막는 아침 습관 8가지",
-     "link": "https://kormedi.com/?p=2920296",
-     "t": "2026-12-08T22:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“염증물질 먹는 셈”… 의사가 뜯어 말리고 싶다는 ‘식습관’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802408.html",
-     "t": "2026-12-08T18:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "'신장 손상과 뇌 염증' 연관성 제시",
-     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2319367",
-     "t": "2026-12-08T15:31:00+09:00",
-     "by": "daejonilbo.com"
-    },
-    {
-     "title": "신장 손상과 뇌 염증의 연결고리 찾았다",
-     "link": "https://www.dongascience.com/news/view/81307",
-     "t": "2026-12-08T14:10:00+09:00",
-     "by": "dongascience.com"
-    },
-    {
-     "title": "간에 낀 기름보다 무서운 '간 염증·섬유화'",
-     "link": "https://www.sisajournal.com/news/articleView.html?idxno=396648",
-     "t": "2026-12-08T10:10:00+09:00",
-     "by": "sisajournal.com"
-    }
-   ]
-  },
-  {
-   "name": "코로나",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "당진시, 독감 ·코로나19 예방접종 백신 소진 전 접종 당부",
-     "link": "http://www.breaknews.com/1257902",
-     "t": "2026-12-08T19:26:00+09:00",
-     "by": "breaknews.com"
-    },
-    {
-     "title": "코로나19 백신 접종 후 증상, 배란 전에 더 많이 보고",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630139",
-     "t": "2026-12-08T17:00:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "美 내과학회, 독감·코로나19·RSV 예방 접종 권고 지지",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630148",
-     "t": "2026-12-08T16:54:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "충남 당진시, 인플루엔자( 독감 ) 코로나19 예방접종 적극 독려",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1116310",
-     "t": "2026-12-08T14:30:00+09:00",
-     "by": "ccdn.co.kr"
-    },
-    {
-     "title": "당진시, 인플루엔자( 독감 )·코로나19 예방접종 적극 독려",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1198101",
-     "t": "2026-12-08T11:22:00+09:00",
-     "by": "ggilbo.com"
     }
    ]
   },
@@ -525,9 +486,49 @@
    ]
   },
   {
+   "name": "코로나",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "당진시, 독감 ·코로나19 예방접종 백신 소진 전 접종 당부",
+     "link": "http://www.breaknews.com/1257902",
+     "t": "2026-12-08T19:26:00+09:00",
+     "by": "breaknews.com"
+    },
+    {
+     "title": "코로나19 백신 접종 후 증상, 배란 전에 더 많이 보고",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630139",
+     "t": "2026-12-08T17:00:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "美 내과학회, 독감·코로나19·RSV 예방 접종 권고 지지",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630148",
+     "t": "2026-12-08T16:54:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "충남 당진시, 인플루엔자( 독감 ) 코로나19 예방접종 적극 독려",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1116310",
+     "t": "2026-12-08T14:30:00+09:00",
+     "by": "ccdn.co.kr"
+    },
+    {
+     "title": "당진시, 인플루엔자( 독감 )·코로나19 예방접종 적극 독려",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1198101",
+     "t": "2026-12-08T11:22:00+09:00",
+     "by": "ggilbo.com"
+    }
+   ]
+  },
+  {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 7,
+   "count": 6,
    "angles": [],
    "items": [
     {
@@ -559,46 +560,6 @@
      "link": "https://kormedi.com/?p=2917144",
      "t": "2026-12-06T21:03:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "제주에서 독감· 감기 원인 바이러스 동시에 유행",
-     "link": "https://jejumbc.com/NewsArticle/877746",
-     "t": "2026-12-08T20:58:00+09:00",
-     "by": "jejumbc.com"
-    },
-    {
-     "title": "독감 에 감기 바이러스까지 기승…제주 방역당국 비상",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850824",
-     "t": "2026-12-08T16:48:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "제주, 인플루엔자·리노바이러스 동시 유행 우려... 독감 ·감기 확산세",
-     "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603442",
-     "t": "2026-12-08T11:22:00+09:00",
-     "by": "headlinejeju.co.kr"
-    },
-    {
-     "title": "\"아직 겨울도 아닌데…\" 제주 감기 주의보",
-     "link": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403193",
-     "t": "2026-12-08T10:08:00+09:00",
-     "by": "jejudomin.co.kr"
-    },
-    {
-     "title": "CA주 독감 의심 환자 급증…감기·코로나19까지 동시 확산",
-     "link": "https://www.radiokorea.com/news/article.php?uid=511741",
-     "t": "2026-12-06T00:10:00+09:00",
-     "by": "radiokorea.com"
     }
    ]
   },
@@ -675,6 +636,40 @@
      "link": "https://www.lawissue.co.kr/view.php?ud=202612070744569675204ead0791_12",
      "t": "2026-12-07T07:46:00+09:00",
      "by": "lawissue.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "제주에서 독감· 감기 원인 바이러스 동시에 유행",
+     "link": "https://jejumbc.com/NewsArticle/877746",
+     "t": "2026-12-08T20:58:00+09:00",
+     "by": "jejumbc.com"
+    },
+    {
+     "title": "독감 에 감기 바이러스까지 기승…제주 방역당국 비상",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850824",
+     "t": "2026-12-08T16:48:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "제주, 인플루엔자·리노바이러스 동시 유행 우려... 독감 ·감기 확산세",
+     "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603442",
+     "t": "2026-12-08T11:22:00+09:00",
+     "by": "headlinejeju.co.kr"
+    },
+    {
+     "title": "\"아직 겨울도 아닌데…\" 제주 감기 주의보",
+     "link": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403193",
+     "t": "2026-12-08T10:08:00+09:00",
+     "by": "jejudomin.co.kr"
     }
    ]
   },

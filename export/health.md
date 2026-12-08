@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-09 00:10 (한국 시간)
+갱신: 2026-12-09 01:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 48건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **독감** (질환·증상, 기사 34건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
@@ -18,6 +18,9 @@
 - **유방암** (질환·증상, 기사 5건)
 
 ## 최근 24시간 건강 소식
+- 후각 저하 때 연기·가스·상한 음식 냄새 놓칠 수 있어 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=418885
+- 갑자기 머리 아프다는 아이…꾀병 아닌 '이 질환 '? (newsis.com) https://www.newsis.com/view/NISX20261208_0003900658
+- 남성호르몬 높이려 매일 헬스장? “주 90분 넘기면 역 효과 ” (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802898.html
 - 횡성군, 어르신 통합돌봄 백세활력 운동 교실 확대 운영 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261208500436
 - “3000원 투자로 염증 줄인다” 쪄서 먹으면 훨씬 좋은 ‘가지’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802969.html
 - 한미약품, 항암신약 연구 유럽 학회서 발표...R&D 혁신 영역 넓힌다 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=890025
@@ -45,6 +48,3 @@
 - 독한 놈, 안 떨어진다… 권장 시기 지났어도 ‘ 독감 예방접종’ 필요 (kyeongin.com) https://www.kyeongin.com/article/1776274
 - 순천향대서울병원 연구 팀, 지방간 환자 사망 예측 지표로 'RDW' 확인..."지... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=215899
 - 감자튀김·커피 속 '이것', 고혈압 위험 높인다?…습관처럼 먹었다면 주... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71161
-- 고 혈당 에 가려진 ‘저 혈당 ’ 위험…실시간 혈당 데이터가 ‘생사 골든타... (seoul.co.kr) https://www.seoul.co.kr/news/society/health-medical/2026/12/08/20261208500313?wlog_tag3=naver
-- “자궁근종 환자 늘고 있는데”⋯자궁 건강에 좋은 음식 4가지 (kormedi.com) https://kormedi.com/?p=2919859
-- 비만약으로 주목받던 노보노디스크, 희귀혈액 질환 서도 승부수 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=423689

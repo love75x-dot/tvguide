@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "updated": "2026-12-09T00:10:58.116245+09:00",
+ "updated": "2026-12-09T01:10:39.355420+09:00",
  "articles": [
   {
    "title": "[朝鮮칼럼] 부동산 과 주식 망친 정부, 남은 카드는 무엇인가",
@@ -10,7 +10,8 @@
    "tags": [
     "부동산"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "뉴욕증시, FOMC·엔비디아 보고서 시한 앞두고 숨 고르기",
@@ -20,7 +21,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "지식재산처, '디자인·상표 분쟁 대응 해법'…성과 공유와 현장 의견 수...",
@@ -30,7 +32,8 @@
    "tags": [
     "경제 이슈"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "수원특례시, 경기남부 광역철도 계획안 반영…격자형 철도망 구축 속도",
@@ -51,7 +54,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "신현송, ‘AI거품론’에 “2008년 금융위기와 달라”",
@@ -73,7 +77,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "성남시, 재산세 경감안 부결에 유감…대안 마련 추진",
@@ -83,7 +88,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "달러-원, 뉴욕장서 1,310원 후반대 거래",
@@ -93,7 +99,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[패트롤] 광명시-군포시-부천시-시흥시-안양시",
@@ -103,7 +110,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[패트롤] 장성군-장흥군-화순군",
@@ -125,7 +133,8 @@
    "tags": [
     "세금·연금"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[패트롤]전남광주시-북구-남구-광산구-서구",
@@ -146,7 +155,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "미국증시, 빅테크 반등에도 테슬라 3.81% 하락",
@@ -167,7 +177,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "미 달러화 강세…기술주 저가매수 속 美 국채 10년물 5% 돌파",
@@ -177,7 +188,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[시사천국] '머무르 1위' 논쟁점…AI 음악 산업 어떻게 봐야 할까",
@@ -198,7 +210,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "실시간 엔비디아 보며 삼전닉스 거래… 코스피 에 독일까 약일까",
@@ -231,7 +244,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...엔비디아 등 반도체주 동반 반...",
@@ -241,7 +255,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "영월군, 결혼·출산 지원을 ‘미래 자산형성’으로 전환",
@@ -251,7 +266,8 @@
    "tags": [
     "지원금·복지"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "에이브 WETH 부채 51%를 상위 3개 포지션이 쥐었다…헬스 팩터 중앙값 1...",
@@ -261,7 +277,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "국민의힘, 與 계파갈등에 '수권정당' 기회 왔나…장동혁 리더십 발휘가...",
@@ -1529,7 +1546,8 @@
    "tags": [
     "경제 이슈"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[미국증시 전망] 나스닥 선물 반등…엔비디아·FOMC가 좌우할 상승 지속...",
@@ -4813,6 +4831,16 @@
    "gov": false
   },
   {
+   "title": "갱신권 쓴 하남·과천 전세 가구, 새해 2억~3억 더 낼 판",
+   "link": "https://www.hani.co.kr/arti/economy/property/1291094.html",
+   "t": "2026-12-08T18:16:00+09:00",
+   "by": "hani.co.kr",
+   "tags": [
+    "부동산"
+   ],
+   "end": null
+  },
+  {
    "title": "경남문화예술진흥원 '문화누리카드 12월 이벤트' 진행",
    "link": "http://www.gndomin.com/news/articleView.html?idxno=500130",
    "t": "2026-12-08T18:15:00+09:00",
@@ -4885,7 +4913,8 @@
    "tags": [
     "경제 이슈"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "경남 진보당 \"도, 초과세수로 농어촌 기본소득 자체 추진해야\"",
@@ -10813,16 +10842,6 @@
    ],
    "end": null,
    "gov": false
-  },
-  {
-   "title": "삼성화재, 손보업계 최초 2년 연속 'ESG 우수기업' 선정",
-   "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669629",
-   "t": "2026-12-08T16:06:00+09:00",
-   "by": "kfenews.co.kr",
-   "tags": [
-    "주식·환율"
-   ],
-   "end": null
   }
  ]
 }

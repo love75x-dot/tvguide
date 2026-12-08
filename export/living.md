@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-09 00:10 (한국 시간)
+갱신: 2026-12-09 01:10 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 501건) · 많이 다룬 방향: 절약, 추천
 - **난방** (계절 살림, 기사 73건) · 많이 다룬 방향: 절약, 추천
@@ -9,8 +9,8 @@
 - **트리** (인테리어·가구, 기사 12건) · 많이 다룬 방향: 추천
 - **전기요금** (생활비·절약, 기사 11건) · 많이 다룬 방향: 절약, 방법
 - **가습기** (계절 살림, 기사 7건) · 많이 다룬 방향: 방법, 주의
+- **정리** (정리·수납, 기사 7건) · 많이 다룬 방향: 방법
 - **할인** (생활비·절약, 기사 7건) · 많이 다룬 방향: 절약
-- **정리** (정리·수납, 기사 6건)
 - **크리스마스 트리** (인테리어·가구, 기사 4건) · 많이 다룬 방향: 추천
 - **건조기** (청소·세탁, 기사 3건) · 많이 다룬 방향: 절약, 방법
 - **난방비** (생활비·절약, 기사 3건)
@@ -33,6 +33,8 @@
 - 할인행사: 쓱데이(~2027-02-19), 블프, 십일절, 코세페, 넾다세일
 
 ## 최근 리빙 소식
+- [위키 꿀팁 ] '실리콘 주걱'을 눕혀 밀어 보세요…수전 뒤 고인 물이 정리... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181537
+- [LG 생활 건강] 닥터노비드 20만개 판매 넘어…액상 콜라겐 신제품 출시 (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2408502
 - 드럼 세탁 기 배수필터 청소 전 잔수 호스로 물 빼는 순서 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=418863
 - KB국민카드, 독거노인에 이불 등 방한용품 전달...11월 '어르신' 관심도... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612090004439833d0a8833aad_23
 - "숲가꾸기 부산물이 겨울 난방 연료로" 고흥 취약계층 43가구 '가공 땔감... (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=245503
@@ -51,5 +53,3 @@
 - 경기도약, 직접 담근 김장 김치 1000kg 복지단체에 (dailypharm.com) https://www.dailypharm.com/user/news/345512?REFERER=NP
 - '가스부국' 이란 난방 아끼려 휴업…美봉쇄에 돈줄·에너지 가뭄 (yna.co.kr) https://www.yna.co.kr/view/AKR20261208189900079?input=1195m
 - [김해동네방네] 한림면·상동면·대동면·불암동 '사랑의 김장 나눔' (gimhaenews.co.kr) http://www.gimhaenews.co.kr/news/articleView.html?idxno=54593
-- 미추홀구 학익1동 학나래 적십자회, 김장 김치 300kg 기탁 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3776285
-- 대한적십자사 인천지사, 취약계층 1210가구에 방한용품 지원 (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=245491

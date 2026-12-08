@@ -1,34 +1,34 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-09 06:10 (한국 시간)
+갱신: 2026-12-09 07:08 (한국 시간)
 ## 지금 이슈
 1. **경기남부광역철도** (언론사 16곳)
+   - '동탄만 뜨는 줄 알았는데'…1년 새 집값 2억 넘게 뛴 동네 [주간이집] https://www.hankyung.com/article/2026120860356
+   - [오늘 부동산] 코레일· 철도 노조, 평행선…타결 불발 시 10일 총파업 https://www.dailian.co.kr/news/view/1724704/?sc=Naver
    - "20년 만에 지하철 온다" 일산 식사동·풍동, 10년째 집값 제자리 벗어난... https://realty.chosun.com/site/data/html_dir/2026/12/08/2026120802674.html
-   - 철도 계획 발표 날 산 집, 5년 뒤 1억 손해… 노선은 아직 예타 중 https://biz.chosun.com/real_estate/real_estate_general/2026/12/09/O2DMQA3R7BACZKEHS4STZOFSGY/?utm_source=naver&utm_medium=original&utm_campaign=biz
-   - GTX D·E·F 등 광역철도 11개 신설…수도권 출퇴근 시간 10% 단축[코주부... https://www.sedaily.com/article/20124327?ref=naver
-2. **철도** (언론사 32곳)
-   - 철도 노조, 오늘 밤 9시 ‘최종 시한’…진전 없으면 10일 총파업 https://biz.heraldcorp.com/article/10963201?ref=naver
-   - 철도 계획 발표 날 산 집, 5년 뒤 1억 손해… 노선은 아직 예타 중 https://biz.chosun.com/real_estate/real_estate_general/2026/12/09/O2DMQA3R7BACZKEHS4STZOFSGY/?utm_source=naver&utm_medium=original&utm_campaign=biz
-   - 철도 노사, 총파업 하루 앞둔 9일 막판 교섭 https://www.goodnews1.com/news/articleView.html?idxno=467208
-3. **코스피** (언론사 25곳)
-   - JP모건, 내년 코스피 전망치 42% 낮춰...ETF의 변동성 확대와 AI 투자심리... http://www.beyondpost.co.kr/view.php?ud=2026120905563465992aaae0046f_30
-   - 상장 제약·바이오사 3Q 누적 평균 매출총이익 코스피 2882억원, 코스닥... https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336331
-   - [금융 직썰] FOMC와 '네 마녀의 날'이 겹쳤다…코스피, '수급 뇌관' 터지... https://www.ziksir.com/news/articleView.html?idxno=156195
-4. **광역** (언론사 22곳)
-   - 경주 아화역에서 북울산역을 광역 전철로 https://www.pressian.com/pages/articles/2026120819143508796?utm_source=naver&utm_medium=search
-   - 경기도 광역 교통사업 30개 국가계획 반영…출퇴근길 획기적 개선 기대 https://www.eroun.net/news/articleView.html?idxno=98188
-   - 강원특별자치도, 광역 교통시행계획 사상 첫 이름 올려…초 광역 망 길 열... https://www.kwnews.co.kr/article/20261208501493
-5. **반영** (언론사 18곳)
-   - 금천구, GTX-D 가산디지털단지역 반영 환영 https://www.seoul.co.kr/news/publicnews/seoul_local/news_seoul/2026/12/09/20261209020004?wlog_tag3=naver
-   - 경기도 광역 교통사업 30개 국가계획 반영…출퇴근길 획기적 개선 기대 https://www.eroun.net/news/articleView.html?idxno=98188
-   - 수원특례시, 경기남부 광역철도 계획안 반영…격자형 철도망 구축 속도 http://www.newstown.co.kr/news/articleView.html?idxno=724955
-6. **금리** (언론사 18곳)
-   - 그 귀한 고정 금리 인데 인기 최악…보금자리론 외면받는 진짜 이유 https://www.mk.co.kr/article/12229440
-   - 연 3.8% 예금에 5000억 몰렸다…은행권 고 금리 특판 '완판 행진' https://www.newsis.com/view/NISX20261208_0003900946
-   - 美 국채 금리 소폭 상승…연준 올해 마지막 금리 결정 앞두고 관망세 https://www.news1.kr/world/usa-canada/6380427
-7. **연장** (언론사 14곳)
-   - 집값 95주 만에 꺾였지만...전셋값·매수심리 불안에 토허구역 연장 가... https://www.newspim.com/news/view/20261208001038
-   - GTX-C·위례과천선 연장 호재…청약 앞둔 의왕 아파트 관심 https://www.newsis.com/view/NISX20261208_0003900149
-   - 장성군 '광주신산업선' 장성역 연장 건의 추진 https://www.jnilbo.com/news/articleView.html?idxno=90000091249
+2. **철도** (언론사 29곳)
+   - 고양시, 철도 노조 총파업 대비 비상수송대책 마련 https://www.munhwa.com/article/11637298?ref=naver
+   - 철도 총파업 D-1…노사 막판교섭 분수령, 안전인력 충원 놓고 평행선 https://www.newsian.co.kr/news/articleView.html?idxno=102858
+   - 철도 노사, 총파업 하루 앞두고 막판교섭...안전인력 충원 등 쟁점 https://www.slist.kr/news/articleView.html?idxno=788243
+3. **뉴욕증시** (언론사 20곳)
+   - 기술주 반등에 주요지수 동반 상승…AI 소프트웨어·보안↑ [뉴욕증시 ... https://www.hankyung.com/article/2026120979026
+   - 뉴욕증시, 기술주 강세 힘입어 상승⋯애플 1%대, MS 2%대 상승-스페이스... http://www.econonews.co.kr/news/articleView.html?idxno=448384
+   - 뉴욕증시, 기술주 강세에 일제히 상승…엔비디아 등 반도체주는 하락 https://news.tf.co.kr/read/world/2398571.htm
+4. **코스피** (언론사 21곳)
+   - 美 기술주 반등에도 FOMC 경계감…코스피 상승폭 제한 https://www.ebn.co.kr/news/articleView.html?idxno=1734230
+   - [글로벌 마켓뷰] 반등한 뉴욕증시, 바닥 다지는 코스피 에 우군될듯…MS... https://www.moneystorm.kr/news/articleView.html?idxno=9341
+   - 코스피 ·코스닥 전 거래일(8일) 주요공시는...케이피항공산업, 주당 1.0주... https://www.pinpointnews.co.kr/news/articleView.html?idxno=512296
+5. **금리** (언론사 21곳)
+   - 뉴욕증시, 금리 인상 전망에도 기술주 강세에 반등… 나스닥 0.84% 상승 https://www.chosun.com/economy/int_economy/2026/12/09/MB55HFXEWJD6ZPIPM7PLOIDSWI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+   - [뉴욕증시] 금리 인상 전망 속 소프트웨어株 강세에 상승 마감 https://view.asiae.co.kr/article/2026120906595263089
+   - 美 연준 금리 결정 앞두고…뉴욕증시, 3대 지수 일제히 상승 https://www.sidae.com/article/2026120906535121106
+6. **엔비디아** (언론사 13곳)
+   - 미국증시 빅테크 반등에 나스닥 0.84% 상승…엔비디아는 약세 https://www.topstarnews.net/news/articleView.html?idxno=16296914
+   - 뉴욕증시, 기술주 강세에 일제히 상승…엔비디아 등 반도체주는 하락 https://news.tf.co.kr/read/world/2398571.htm
+   - 美증시, 빅테크 반등에 동반 상승…엔비디아는 5거래일 연속 하락 https://www.dailian.co.kr/news/view/1724833/?sc=Naver
+7. **FOMC** (언론사 11곳)
+   - 2026년 12월 FOMC 회의 후 ‘2018년 FOGO발 성탄절 악몽’ 재현 가능성 얼... http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090011&t=NN
+   - 美 기술주 반등에도 FOMC 경계감…코스피 상승폭 제한 https://www.ebn.co.kr/news/articleView.html?idxno=1734230
+   - 바클레이즈 “원달러 환율 내년 말 1,230원”…FOMC 매파 기조는 변수 [글... http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090002&t=NN
 
 ## 신청 마감 임박
 - 중랑노인 복지 관, 2027년 노인일자리 참여자 모집…월 29만 원 지급 (마감 2026-12-11) https://www.gukjenews.com/news/articleView.html?idxno=3775988
@@ -37,33 +37,33 @@
 - 중부4군 공동장사시설 부지 모집 설명회 4개 군 순회 진행 (마감 2027-03-02) http://www.breaknews.com/1257912
 
 ## 최근 24시간 소식
-- "디지털 건설기준으로, 설계·시공을 보다 효율적이고 안전하게" (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792837&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=
-- '경영 복귀 1년' 차명훈 코인원 대표, 점유율은 확 높여지만 실적은 뒷... (consumernews.co.kr) http://www.consumernews.co.kr/news/articleView.html?idxno=769945
-- [속보]기술주 반등에 나스닥 0.8%↑…FOMC 앞두고 관망 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01390726645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 그 귀한 고정 금리 인데 인기 최악…보금자리론 외면받는 진짜 이유 (mk.co.kr) https://www.mk.co.kr/article/12229440
-- 이재한 충북도 정무특보 "충북 균형발전, 10년 발판 마련" (ccreview.co.kr) https://www.ccreview.co.kr/news/articleView.html?idxno=364762
-- JP모건, 내년 코스피 전망치 42% 낮춰...ETF의 변동성 확대와 AI 투자심리... (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=2026120905563465992aaae0046f_30
-- 철도 노조, 오늘 밤 9시 ‘최종 시한’…진전 없으면 10일 총파업 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10963201?ref=naver
-- 경주 아화역에서 북울산역을 광역 전철로 (pressian.com) https://www.pressian.com/pages/articles/2026120819143508796?utm_source=naver&utm_medium=search
-- 충북인권센터, 인력 3명이 상담·조사 도맡아…구제 연결은 과제 (ccreview.co.kr) https://www.ccreview.co.kr/news/articleView.html?idxno=364760
-- 전문경영인 퇴진, 대주주 갈등…한미약품, '선진 거버넌스' 난항 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=423686
-- 엔비디아, 中에 비공개 2개 조항…“기술 美 이전 안 한다”[글로벌 모... (sedaily.com) https://www.sedaily.com/article/20124392?ref=naver
-- '재초환 폭탄' 방배삼익 재건축 조합장 "은퇴자들은 집 팔라는 얘기" [인... (realty.chosun.com) https://realty.chosun.com/site/data/html_dir/2026/12/08/2026120802237.html
-- "20년 만에 지하철 온다" 일산 식사동·풍동, 10년째 집값 제자리 벗어난... (realty.chosun.com) https://realty.chosun.com/site/data/html_dir/2026/12/08/2026120802674.html
-- [15억의 경계선]② 강남3구 매물 85% 늘어… 수억 싸게 팔린 집, 다음 거... (biz.chosun.com) https://biz.chosun.com/real_estate/real_estate_general/2026/12/09/QVINGR4D2BBAFD4EFNT4N2ZIJ4/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 집창촌 문닫자 생계도 막혔다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01334966645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- [연무대] 국힘 경기도 원외 당협위원장의 두 모습 (kgnews.co.kr) http://www.kgnews.co.kr/news/article.html?no=922822
-- 메트로신문 12월 9일자 한줄뉴스 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261208501136
-- 'IPO 추진' 인텔릭스, 해외 사업 확대…글로벌 매출 비중 60% 목표 (mtn.co.kr) https://news.mtn.co.kr/article/2026120820004252995
-- [인터뷰]“단순 기후현상 아닌 공급망 충격” (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01328406645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 거래 반 토막·경매 열기도 ‘뚝’…거침없던 서울 집값 조정 국면 진입... (etoday.co.kr) https://www.etoday.co.kr/news/view/2658292
-- 상장 제약·바이오사 3Q 누적 평균 매출총이익 코스피 2882억원, 코스닥... (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336331
-- 마더스제약·아델·이노보테라퓨틱스 줄줄이 상장 철회…제약·바이오 ... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081034420370391
-- “퇴직연금은 시간의 힘에 투자하세요” (magazine.hankyung.com) https://magazine.hankyung.com/money/article/202611198633c
-- [60+ 궁금증] 유튜브 정보, 진짜일까? 가짜일까? 구별법 (bravo.etoday.co.kr) https://bravo.etoday.co.kr/view/atc_view/20592
-- ‘연공서열’ 깬 은행장 인사…70년대생부터 비은행 CEO까지 (kukinews.com) https://www.kukinews.com/article/view/kuk202612080163?mtm_campaign=naver
-- 큰손들 연말결산 돌입…조직·전략 막바지 재정비 (mtn.co.kr) https://news.mtn.co.kr/article/2026120815221713016
-- 철도 계획 발표 날 산 집, 5년 뒤 1억 손해… 노선은 아직 예타 중 (biz.chosun.com) https://biz.chosun.com/real_estate/real_estate_general/2026/12/09/O2DMQA3R7BACZKEHS4STZOFSGY/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- "경기 동북부 공략" 이마트 트레이더스 의정부점 10일 개점 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01338246645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- [피클發 AI 에이전트 전쟁] ①국내외 5개사 격돌… 플랫폼은 ‘빗장’ (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081242072080412
-- [박상병 칼럼] 다시 불거진 '명청갈등'… 총선 땐 누가 웃을까 (ajunews.com) https://www.ajunews.com/view/20261208074543134
+- 기술주 반등에 주요지수 동반 상승…AI 소프트웨어·보안↑ [뉴욕증시 ... (hankyung.com) https://www.hankyung.com/article/2026120979026
+- 뉴욕증시, 기술주 강세 힘입어 상승⋯애플 1%대, MS 2%대 상승-스페이스... (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=448384
+- 미국증시 빅테크 반등에 나스닥 0.84% 상승…엔비디아는 약세 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16296914
+- 기업 달러·엔화예금 100조원 돌파…수출 호황에 역대 최대 (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=317241
+- 뉴욕증시, 기술주 강세에 일제히 상승…엔비디아 등 반도체주는 하락 (tf.co.kr) https://news.tf.co.kr/read/world/2398571.htm
+- 국제유가, 중동산 원유 공급 차질 우려 등 영향 반등-WTI, 0.9% 올라 배럴... (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=448383
+- [뉴욕증시] 3대 지수 상승…소프트웨어 반등·나스닥 0.84%↑ (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=305758
+- [오늘의 주요일정·9일] 기획처, 제1차 국가창업시대전략위원회 (safetimes.co.kr) https://www.safetimes.co.kr/news/articleView.html?idxno=248331
+- 실적부진에 ‘세일즈맨’ 된 백종원…더본코리아, K-소스로 돌파구 찾는... (socialvalue.kr) https://www.socialvalue.kr/news/view/1065601158824259
+- 기업 달러·엔화예금 합쳐 100조원…역대 최대 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000351598?division=NAVER
+- 모건스탠리 “中 조세 강화, 홍콩 증시 투자심리 추가 역풍 우려” (g-enews.com) https://www.g-enews.com/view.php?ud=2026120822391282920c8c1c064d_1
+- 미래대응기금 '반짝 기대감'…채권시장은 '안갯속' (dailian.co.kr) https://www.dailian.co.kr/news/view/1724720/?sc=Naver
+- "유정관·송유관 수요 증가…세아제강, 업사이클 진입" [클릭 e종목] (view.asiae.co.kr) https://view.asiae.co.kr/article/2026120817542443975
+- 美증시, 빅테크 반등에 동반 상승…엔비디아는 5거래일 연속 하락 (dailian.co.kr) https://www.dailian.co.kr/news/view/1724833/?sc=Naver
+- [데일리 머니마켓] 뉴욕증시 일제히 상승 (bigtanews.co.kr) https://www.bigtanews.co.kr/article/view/big202612090001
+- 뉴욕증시, 금리 인상 전망에도 기술주 강세에 반등… 나스닥 0.84% 상승 (chosun.com) https://www.chosun.com/economy/int_economy/2026/12/09/MB55HFXEWJD6ZPIPM7PLOIDSWI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- [증시전략] 엔비디아 급락세 진정, 반등 시도…잇단 논란은 어쩌나? (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000351583?division=NAVER
+- [행복한 동행⑯] "오늘은 잔칫집 같네"… 노병에게 전한 따뜻한 겨울 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3455825
+- 연말에 해외 주식 손익 점검하면 인당 55만 원 아낀다 (weekly.donga.com) https://weekly.donga.com/3/all/11/6493828/1
+- [Invest]삼성그룹, 성과급 '대박'에 부장보다 못 받는 임원 속출할까 (investchosun.com) https://www.investchosun.com/site/data/html_dir/2026/12/08/2026120880119.html
+- [전국포커스] CTX 민자 적격성 통과… 비용·환경 검증은 남아 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3455815
+- 고양시, 철도 노조 총파업 대비 비상수송대책 마련 (munhwa.com) https://www.munhwa.com/article/11637298?ref=naver
+- 철도 총파업 D-1…노사 막판교섭 분수령, 안전인력 충원 놓고 평행선 (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=102858
+- 우리은행 정진완, 은행 CEO 평판 1위…하나은행 이호성 바짝 추격 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=512309
+- 한독 투자손실, 영업익의 3.4배…부채비율 219%로 치솟아 [재무포커스] (sedaily.com) https://www.sedaily.com/article/20124332?ref=naver
+- '뉴토끼' 긴급차단…개정 저작권법 이후 K콘텐츠 보호, 달라진 점은? [지... (hankyung.com) https://www.hankyung.com/article/202612073470i
+- [Who Is ?] 황성환 타임폴리오자산운용 대표이사 사장 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=453298
+- [韓경제 아킬레스건](77) 자본시장 유동성 왜곡 : 부동산 에 묶여 스타트... (newsfc.co.kr) http://www.newsfc.co.kr/news/articleView.html?idxno=82994
+- [속보] 미국 뉴욕증시 도약에도 엔비디아·테슬라 하락…스페이스X 5.40... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634625
+- '텅장' 스쳐가는 월급…더 빠듯해진 20·30 살림 (sidae.com) https://www.sidae.com/article/2026120812370640307

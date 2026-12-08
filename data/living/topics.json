@@ -1,15 +1,27 @@
 {
- "updated": "2026-12-09T06:10:44.374483+09:00",
+ "updated": "2026-12-09T07:08:29.723856+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 503,
+   "count": 504,
    "angles": [
     "절약",
     "추천"
    ],
    "items": [
+    {
+     "title": "“물가 2.7% 둔화라는데 기름값 11.1%·컴퓨터 25% 급등”… 김장 채소·최...",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065562285313983",
+     "t": "2026-12-09T06:36:00+09:00",
+     "by": "megaeconomy.co.kr"
+    },
+    {
+     "title": "분당제생병원, 성남시 중원구에 김장 김치 280상자 기탁",
+     "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045320",
+     "t": "2026-12-09T06:18:00+09:00",
+     "by": "docdocdoc.co.kr"
+    },
     {
      "title": "서서울농협, 취약계층 쌀· 김장 김치 전달",
      "link": "https://www.nongmin.com/article/20261207500665",
@@ -27,25 +39,13 @@
      "link": "https://www.nongmin.com/article/20261207500673",
      "t": "2026-12-09T05:01:00+09:00",
      "by": "nongmin.com"
-    },
-    {
-     "title": "하나원 화천분소 김장 나눔 행사",
-     "link": "https://www.kado.net/news/articleView.html?idxno=2090139",
-     "t": "2026-12-09T00:07:00+09:00",
-     "by": "kado.net"
-    },
-    {
-     "title": "\"올해가 마지막 김장 \"…사 먹는 집 첫 40% 넘어",
-     "link": "http://www.gjdream.com/news/articleView.html?idxno=674990",
-     "t": "2026-12-09T00:06:00+09:00",
-     "by": "gjdream.com"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 73,
+   "count": 72,
    "angles": [
     "절약",
     "추천"
@@ -746,26 +746,6 @@
    ]
   },
   {
-   "name": "인테리어",
-   "kind": "인테리어·가구",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "\"포트폴리오부터 면접, AI 활용까지\"… 비스쿨디자인학원, 인테리어 디자...",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=404003",
-     "t": "2026-12-07T11:18:00+09:00",
-     "by": "fntoday.co.kr"
-    },
-    {
-     "title": "인테리어 효과 200%인 얼루어 픽 향수 2",
-     "link": "https://www.allurekorea.com/2026/12/06/%ec%9d%b8%ed%85%8c%eb%a6%ac%ec%96%b4-%ed%9a%a8%ea%b3%bc-200%ec%9d%b8-%ec%96%bc%eb%a3%a8%ec%96%b4-%ed%94%bd-%ed%96%a5%ec%88%98-2/?utm_source=naver&utm_medium=partnership",
-     "t": "2026-12-06T07:02:00+09:00",
-     "by": "allurekorea.com"
-    }
-   ]
-  },
-  {
    "name": "대청소",
    "kind": "청소·세탁",
    "count": 1,
@@ -850,6 +830,20 @@
      "link": "https://www.wikitree.co.kr/articles/1181010",
      "t": "2026-12-07T12:40:00+09:00",
      "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "벽지",
+   "kind": "인테리어·가구",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "윗집 누수로 천장·벽지 훼손...수리비와 거주 가족 위자료 인정",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=2026120716504373289aeda69934_23",
+     "t": "2026-12-07T17:12:00+09:00",
+     "by": "thebigdata.co.kr"
     }
    ]
   }

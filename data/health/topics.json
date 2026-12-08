@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:10:44.374483+09:00",
+ "updated": "2026-12-09T07:08:29.723856+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -54,6 +54,12 @@
    ],
    "items": [
     {
+     "title": "[건강플러스] 독감 ·RSV 동시 유행…아기 기침 땐 체온계만 보지 마세요",
+     "link": "https://www.imaeil.com/page/view/2026120812145062345",
+     "t": "2026-12-09T06:31:00+09:00",
+     "by": "imaeil.com"
+    },
+    {
      "title": "독감 비급여 주사비 5년새 5배·보험금 3년새 33배…가격 공개로 처방 바...",
      "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541284",
      "t": "2026-12-09T05:56:00+09:00",
@@ -76,12 +82,6 @@
      "link": "https://www.kyeongin.com/article/1776274",
      "t": "2026-12-08T20:44:00+09:00",
      "by": "kyeongin.com"
-    },
-    {
-     "title": "당진시, 독감 ·코로나19 예방접종 백신 소진 전 접종 당부",
-     "link": "http://www.breaknews.com/1257902",
-     "t": "2026-12-08T19:26:00+09:00",
-     "by": "breaknews.com"
     }
    ]
   },
@@ -284,6 +284,47 @@
    ]
   },
   {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 12,
+   "angles": [
+    "먹는 법",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "“몸속 염증 늘면 근육도 녹는다”⋯의사가 ‘주 2회’ 꼭 먹으라는 음...",
+     "link": "https://kormedi.com/?p=2920553",
+     "t": "2026-12-09T07:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "붉은 고기·운동 보충제 속 영양소, 염증 악화시킬 수도",
+     "link": "https://www.voakorea.com/a/what-you-know-ep101/8232605.html",
+     "t": "2026-12-09T05:11:00+09:00",
+     "by": "voakorea.com"
+    },
+    {
+     "title": "“3000원 투자로 염증 줄인다” 쪄서 먹으면 훨씬 좋은 ‘가지’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802969.html",
+     "t": "2026-12-09T00:02:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "아침에 먹는 ‘이 음식 ’, 염증 줄인다? 만성 염증 막는 아침 습관 8가지",
+     "link": "https://kormedi.com/?p=2920296",
+     "t": "2026-12-08T22:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "“염증물질 먹는 셈”… 의사가 뜯어 말리고 싶다는 ‘식습관’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802408.html",
+     "t": "2026-12-08T18:31:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "단백질",
    "kind": "영양제",
    "count": 11,
@@ -318,47 +359,6 @@
      "link": "https://www.insight.co.kr/news/585078",
      "t": "2026-12-07T10:06:00+09:00",
      "by": "insight.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 11,
-   "angles": [
-    "먹는 법",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "붉은 고기·운동 보충제 속 영양소, 염증 악화시킬 수도",
-     "link": "https://www.voakorea.com/a/what-you-know-ep101/8232605.html",
-     "t": "2026-12-09T05:11:00+09:00",
-     "by": "voakorea.com"
-    },
-    {
-     "title": "“3000원 투자로 염증 줄인다” 쪄서 먹으면 훨씬 좋은 ‘가지’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802969.html",
-     "t": "2026-12-09T00:02:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "아침에 먹는 ‘이 음식 ’, 염증 줄인다? 만성 염증 막는 아침 습관 8가지",
-     "link": "https://kormedi.com/?p=2920296",
-     "t": "2026-12-08T22:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“염증물질 먹는 셈”… 의사가 뜯어 말리고 싶다는 ‘식습관’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802408.html",
-     "t": "2026-12-08T18:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "'신장 손상과 뇌 염증' 연관성 제시",
-     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2319367",
-     "t": "2026-12-08T15:31:00+09:00",
-     "by": "daejonilbo.com"
     }
    ]
   },

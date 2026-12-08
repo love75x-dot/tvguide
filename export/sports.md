@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-09 06:10 (한국 시간)
+갱신: 2026-12-09 07:08 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 136건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
-- **구자욱** (야구, 기사 96건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **안세영** (기타 종목, 기사 50건) · 많이 다룬 방향: 경기 결과
-- **손흥민** (축구, 기사 43건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **김도영** (야구, 기사 40건) · 많이 다룬 방향: 경기 결과, 이적·계약
+- **구자욱** (야구, 기사 99건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **안세영** (기타 종목, 기사 52건) · 많이 다룬 방향: 경기 결과
+- **손흥민** (축구, 기사 46건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **김도영** (야구, 기사 41건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **이강인** (축구, 기사 40건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **원태인** (야구, 기사 36건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **김민재** (축구, 기사 20건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
 - **이정후** (야구, 기사 20건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **김민재** (축구, 기사 16건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
 - **강백호** (야구, 기사 14건) · 많이 다룬 방향: 경기 결과, 이적·계약
-- **피겨** (기타 종목, 기사 14건)
 - **최민정** (기타 종목, 기사 13건) · 많이 다룬 방향: 경기 결과
+- **피겨** (기타 종목, 기사 13건)
 - **KBO** (야구, 기사 10건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **쇼트트랙** (기타 종목, 기사 9건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **류현진** (야구, 기사 8건) · 많이 다룬 방향: 경기 결과, 대표팀
 
 ## 지금 스포츠 이슈
 1. **구자욱** (언론사 36곳)
-   - 구자욱 눈물 지켜본 박진만, "위축되지 말고 잘했으면"…삼성 떠났지만... https://www.spotvnews.co.kr/news/articleView.html?idxno=1024364
-   - '떨리는 목소리' 구자욱, 눈물 고인 고별사 "삼성 일원으로 많은 사랑 받... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378237
-   - '결국' 구자욱 여론 뒤집혔다→인생 최대의 실수는 '에이전트 NO 선임'이... https://www.starnewskorea.com/sports/2026/12/09/2026120816522535030
-2. **골든글러브** (언론사 29곳)
+   - '첫 황금장갑' SSG 박성한 "구자욱 형 덕에 득점 더 하지 않을까" https://www.newsis.com/view/NISX20261208_0003901023
+   - '308억' 구자욱, 삼성 팬들에 눈물의 손편지…"서운하게 해 죄송" https://www.mt.co.kr/sports/2026/12/09/2026120906401653665
+   - '8308' 도 넘은 조롱·비난...울먹인 구자욱도 마음고생, '첫 이적' 서툴... https://www.mydaily.co.kr/page/view/2026120823475079229
+2. **골든글러브** (언론사 30곳)
+   - '슈퍼스타' 김도영, 97％ 최고 득표율로 3루수 골든글러브 https://www.thesportstimes.co.kr/news/articleView.html?idxno=378243
    - 김도영 골든글러브…97% 압도적 득표율 https://www.bntnews.co.kr/article/view/bnt202612090008
    - MVP 김도영, 2년 만에 두 번째 골든글러브 https://www.chosun.com/sports/baseball/2026/12/09/KTNP7Y6APJBJ7ISO5OVBKZTK6U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - [뉴스1 PICK] '슈퍼스타' 김도영, 2년 만에 두 번째 골든글러브… 득표율... https://www.news1.kr/sports/baseball/6380362
-3. **전북 정정용** (언론사 13곳)
+3. **명예 전당** (언론사 12곳)
+   - 박인비 입회한 까다로운 '세계 골프 명예의 전당'…' LPGA 명예의 전당'과... https://golfhankook.hankooki.com/news/articleView.html?idxno=20022852
+   - '골든 커리어 그랜드슬램' 박인비, 세계 골프 명예의 전당 입회...내년 ... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378241
+   - ‘세계 골프 명예의 전당’ 오른 박인비 https://www.seoul.co.kr/news/peoples/2026/12/09/20261209023008?wlog_tag3=naver
+4. **전북 정정용** (언론사 11곳)
    - 'K리그1 아쉬운 5위' 전북, 정정용 감독과 한 시즌 만에 결별...후임 벤... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378232
    - 전북 현대 정정용 감독 지휘봉 내려놓기로 https://jtv.co.kr/news/article.php?id=72539
    - 전북 현대, 정정용 감독 과 결별…벤투 선임 초읽기 http://www.yonhapnewstv.co.kr/news/MYH20261208212406CWz
-4. **명예 전당** (언론사 13곳)
-   - '골든 커리어 그랜드슬램' 박인비, 세계 골프 명예의 전당 입회...내년 ... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378241
-   - ‘세계 골프 명예의 전당’ 오른 박인비 https://www.seoul.co.kr/news/peoples/2026/12/09/20261209023008?wlog_tag3=naver
-   - 박인비, 생일에 '세계 골프 명예의 전당' 헌액…박세리 이후 20년만에 한... https://golfhankook.hankooki.com/news/articleView.html?idxno=20022850
-5. **안세영** (언론사 22곳)
-   - 안세영 , ‘올해의 선수’… 사상 처음 4연패 위업 https://www.seoul.co.kr/news/sport/badminton/2026/12/09/20261209034002?wlog_tag3=naver
-   - 인타논 안세영 배드민턴 경기 중계 일정 https://www.bntnews.co.kr/article/view/bnt202612090003
-   - ‘12번째 대관식’ 준비하는 안세영 ··· 4년 연속 올해의 선수상 https://www.donga.com/news/Sports/article/all/20261209/135165395/2
-6. **황금장갑** (언론사 18곳)
-   - 김도영, 황금장갑으로 ‘화룡점정’ https://www.segye.com/newsView/20261208518473?OutUrl=naver
-   - 김도영 MVP 이어 황금장갑까지 품었다…'신인왕' 허인서 포수 부문 수상... https://www.mediapen.com/news/view/1143385
-   - 김도영 국내 선수 최초 MVP·수비상·GG 석권… 허인서 생애 첫 황금장갑 https://www.kmib.co.kr/article/20261208502136
+5. **수상** (언론사 21곳)
+   - 세계최강 안세영 , 올해의 선수상 4번째 수상 쾌거…“잊지 못할 밤, 월드... http://www.osen.co.kr/article/G1112921024
+   - 인하대, 드론 자율비행 경진대회서 '교육부장관상' 수상 https://www.cstimes.com/news/articleView.html?idxno=731159
+   - '이럴수가' 득점왕이 끝내 수상 불발이라니... 무려 12년만 '깜짝 대기록... https://www.starnewskorea.com/sports/2026/12/09/2026120816533939049
+6. **흥국생명** (언론사 17곳)
+   - '빅토리아 28점' IBK기업은행, 흥국생명 제압…한국전력, KB손보에 역전... http://www.yonhapnewstv.co.kr/news/MYH20261208232520mvD
+   - '빅토리아 28점' 기업은행, 흥국생명 잡고 선두권 추격 https://news.sbs.co.kr/news/endPage.do?news_id=N1008883703&plink=ORI&cooper=NAVER
+   - 미와 부상으로 빠졌지만…빅토리아 28점 제 몫 IBK기업은행, 흥국생명 3... https://www.mydaily.co.kr/page/view/2026120822234569947
 
 ## 최근 24시간 스포츠 소식
-- 전병우, 삼성과 14억 FA 계약 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612090009
-- ‘그 금액을 거절할 줄은 몰랐습니다’ 역대급 배팅에도 원태인 놓쳤다... (osen.co.kr) http://www.osen.co.kr/article/G1112921061
-- 구자욱 눈물 지켜본 박진만, "위축되지 말고 잘했으면"…삼성 떠났지만... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024364
-- 김도영 골든글러브…97% 압도적 득표율 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612090008
-- 손흥민 토트넘 시절 최고 연봉 넘어섰다...'EPL 챔피언' 아스널, '핵심'... (sportschosun.com) https://www.sportschosun.com/football/2026-12-09/202612090100054770004151
-- “이런 순간이 올까”… 서울 최준·구성윤, 기다림 끝에 K리그1 베스트... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261209500240
-- [SW포커스] 최하위 탈출 분수령 맞은 SOOP… 정관장전 승리의 열쇠는 ‘... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261208515921
-- “수비 위치·판단 능력 뛰어나” 양동근 감독 극찬 받은 신인 김승우,... () https://m.sports.naver.com/basketball/article/065/0000305837
-- '골든 커리어 그랜드슬램' 박인비, 세계 골프 명예의 전당 입회...내년 ... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378241
-- 훈련장도 없었던 국대 시절…‘양궁 컴파운드 선구자’ 김종호의 AG 금빛... (kukinews.com) https://www.kukinews.com/article/view/kuk202612080111?mtm_campaign=naver
-- ‘첫 승격’ 서울 이랜드 vs ‘1부 잔류’ 광주… K리그 최후의 결전 (kukinews.com) https://www.kukinews.com/article/view/kuk202612080161?mtm_campaign=naver
-- '초대박' 어떻게 대한민국에 이런 선수가 등장했나…중국 결국 인정 "AN... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120817465328667
-- 승격과 잔류 걸린 마지막 승부…서울 이랜드-광주, 에울레르 vs 바 루아... (sports.donga.com) https://sports.donga.com/sports/article/all/20261208/135162934/1
-- '미안합니다! 정말 미안합니다' 1000골 도전하는 호날두의 득점 기회 뺏... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120905102980614
-- '韓 최초' KIA 슈퍼스타의 완벽한 피날레…"정말 잘 버텼다" 자신에게 건... (xportsnews.com) https://www.xportsnews.com/article/2227336
-- [단독] 한준호, '李 공동후원회장' 출신에 5000만원 대여…7년째 안 받아 (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=396788
-- [2026 GG] 전날 밤 쓴 편지, 떨리는 손, 울먹이는 목소리…마지막 시상식... (isplus.com) https://isplus.com/article/view/isp202612080189
-- 오스틴, 외국인 GG 최다 타이…'풍전등화' LG 자존심 살렸다[스한 이슈人... (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6945005
-- 21년 프로 생활 마친 신광훈 “포항 감독 되는 건 행복한 꿈” (isplus.com) https://isplus.com/article/view/isp202612080127
-- 차두리 감독 , K리그2 화성FC와 재계약…창단 두 번째 시즌에 준PO까지 올... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378239
-- '떨리는 목소리' 구자욱, 눈물 고인 고별사 "삼성 일원으로 많은 사랑 받... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378237
-- [핌in평택] 한국전력 석진욱 감독 "바닥 기어다니면서라도 수비하는 선... (newspim.com) https://www.newspim.com/news/view/20261208001236
-- 손흥민 , LAFC 방출 임박 가능성→'유럽 복귀' 문 열리나..."막는 방법 다... (sportschosun.com) https://www.sportschosun.com/football/2026-12-09/202612090100054550004140
-- "시상식은 상상 속에도 없었는데"…19세 손정범의 다이내믹한 2026년 (news1.kr) https://www.news1.kr/sports/soccer/6379826
-- "축구에 100% 집중할 수 없었습니다"…메시가 털어놓은 힘겨웠던 6개월... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102017
-- 롯데이노, 코튼시드 팬덤 사업 확대…스포츠서 엔터·유통까지 (sedaily.com) https://www.sedaily.com/article/20124270?ref=naver
-- [핌 포커스] 삼성 원태인 4년 195억원 계약의 의미...머잖은 연평균 50억... (newspim.com) https://www.newspim.com/news/view/20261207001051
-- [핌in평택] '눈 앞에서 놓친 승리' KB 라미레스 감독 "기회 왔을 때 잡았... (newspim.com) https://www.newspim.com/news/view/20261208001224
-- 'U20도 일본에 박살 날까?' U20 아시안컵, 8강전 한일전 유력하다…한국... (osen.co.kr) http://www.osen.co.kr/article/G1112921060
-- ‘절벽대전’ 광주 FC vs 서울E… 오늘 승강 PO 1차전 (seoul.co.kr) https://www.seoul.co.kr/news/sport/soccer/2026/12/09/20261209035002?wlog_tag3=naver
+- 박인비 입회한 까다로운 '세계 골프 명예의 전당'…' LPGA 명예의 전당'과... (golfhankook.hankooki.com) https://golfhankook.hankooki.com/news/articleView.html?idxno=20022852
+- '韓 캡틴' 손흥민 , 위기이자 기회? 'LA FC 새 감독' 낭시 체제서 시험대... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120823561585902
+- 화성FC, 차두리 감독과 재계약 확정…2027시즌 프로 3년 차에도 초대 사... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181554
+- [오늘의 주요일정·9일] 기획처, 제1차 국가창업시대전략위원회 (safetimes.co.kr) https://www.safetimes.co.kr/news/articleView.html?idxno=248331
+- '10경기 9골→31경기 7골' 손흥민 득점력 왜 1년 만에 추락했나…미국 매... (osen.co.kr) http://www.osen.co.kr/article/G1112921032
+- 우리끼리 느긋하게, 낯선 사람과 취향껏…패키지여행이 달라진다[여행❟... (kmib.co.kr) https://www.kmib.co.kr/article/20261208502028
+- “내가 언제 벤투와 경쟁해 보겠나” (sports.khan.co.kr) https://sports.khan.co.kr/article/202612090700006?pt=nv
+- 뮌헨 충격패… 김민재 실책에 40경기 무패 깨졌다 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612090018
+- [한국체육진단⑫] 10년 전 IOC, 이번엔 FIFA…국제 스포츠 질서와 충돌한... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024319
+- [Who Is ?] 황성환 타임폴리오자산운용 대표이사 사장 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=453298
+- '첫 황금장갑' SSG 박성한 "구자욱 형 덕에 득점 더 하지 않을까" (newsis.com) https://www.newsis.com/view/NISX20261208_0003901023
+- '발목 부상' 미와 상태에 촉각… IBK기업은행 명운 달렸다 (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6945019
+- ‘사상 첫 4년 연속 올해의 선수’ 안세영 , 12승 도전 시작! (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733712&ref=A
+- [퍼스널리티] '무쇠소녀단3' 설인아, 청혼 유발 유죄인간 (ize.co.kr) https://www.ize.co.kr/news/articleView.html?idxno=83420
+- '308억' 구자욱, 삼성 팬들에 눈물의 손편지…"서운하게 해 죄송" (mt.co.kr) https://www.mt.co.kr/sports/2026/12/09/2026120906401653665
+- [ucl.review] '뮌헨이 5골이나 내줬다'… 김민재 풀타임에도 수비 와르르... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102019
+- 이럴 수가! ' 김민재 치명적 실점 빌미' 바이에른 뮌헨 수비진 완전 박살... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120905001397756
+- "고개만 절레절레" 김민재 , 치명적 패스 미스→5실점 대참사... 뮌헨, '약... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/09/2026120904534193591
+- [오피셜]15년 만의 우승 도전, 조별리그부터 대형 변수! 대한민국vs북한... (sportschosun.com) https://www.sportschosun.com/football/2026-12-09/202612090100054510004138
+- [김종석의 그라운드] 정인선 회장, 카자흐스탄과 MOU… 정구 '도하 AG 잔... (tennis.co.kr) https://www.tennis.co.kr/news/articleView.html?idxno=54462
+- ‘외국인 원투펀치’ 구성 마친 LG, 숙제 확실하다→기복 줄이기+오프스... (sportsseoul.com) https://www.sportsseoul.com/news/read/1655299?ref=naver
+- '8308' 도 넘은 조롱·비난...울먹인 구자욱도 마음고생, '첫 이적' 서툴... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120823475079229
+- '역사상 이런 한국 선수가 있었나' 아직도 손흥민 못 잊었다! "또 다른 ... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700261
+- [B11 현장] "단 한 경기도 만족하지 못했다"… 수원 삼성의 '문지기' 김... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=314711
+- 우승 도취는 금물…'김기동 시스템' 지키려면 '서울의 지갑'이 열려야 ... (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6945012
+- "더 받지 그랬냐"…강민호의 전병우 향한 뼈있는 한마디 (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6945016
+- '첫 유격수 GG' 박성한, 이제 수성 도전…"수비는 김도영보다 낫다" (news1.kr) https://www.news1.kr/sports/baseball/6380387
+- '슈퍼스타' 김도영, 97％ 최고 득표율로 3루수 골든글러브 (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378243
+- 세계최강 안세영 , 올해의 선수상 4번째 수상 쾌거…“잊지 못할 밤, 월드... (osen.co.kr) http://www.osen.co.kr/article/G1112921024
+- ◇오늘의 경기(9일) (yna.co.kr) https://www.yna.co.kr/view/AKR20261208150700007?input=1195m

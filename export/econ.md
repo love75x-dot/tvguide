@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-09 03:08 (한국 시간)
+갱신: 2026-12-09 04:10 (한국 시간)
 ## 지금 이슈
 1. **경기남부광역철도** (언론사 16곳)
    - “강남까지 30분… GTX 초역세권 15억원까지 오를수도” https://www.chosun.com/economy/realty/2026/12/09/IQR3MRBX2VH3FBIUQ474PPXCQU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -37,6 +37,11 @@
 - 중부4군 공동장사시설 부지 모집 설명회 4개 군 순회 진행 (마감 2027-03-02) http://www.breaknews.com/1257912
 
 ## 최근 24시간 소식
+- [사설]정년연장, 임금체계 손봐야 세대 상생 (mt.co.kr) https://www.mt.co.kr/opinion/2026/12/09/2026120816330372111
+- [시대시평/강석훈] 방황의 시대, 한국의 미래 (sidae.com) https://www.sidae.com/article/2026120810041630383
+- 유럽증시, 미 연준 '베이비스텝' 예상하며 대부분 소폭 하락… 스텔란티... (newspim.com) https://www.newspim.com/news/view/20261209000034
+- "엔화 싸도 너무 싸" 개인 몰려가 살 때...기업은 OO 쟁인다 (mt.co.kr) https://www.mt.co.kr/finance/2026/12/09/2026120819541980804
+- 인튜이트, 미국서 클로드 속 퀵북스 원장 수정 허용…승인 전엔 아무것... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181544
 - [사설] 착공 기약없는 철도계획…선심성인가 (kyeonggi.com) https://www.kyeonggi.com/article/20261208580619
 - 美 고용 6000명 줄어도 실업률 4%…연준 금리 셈법 달라지나 (g-enews.com) https://www.g-enews.com/view.php?ud=2026120820205587769a1f309431_1
 - 머니투데이 오프라인 헤드라인-9일 (mt.co.kr) https://www.mt.co.kr/estate/2026/12/09/2026120822575864970
@@ -62,8 +67,3 @@
 - 경기도 광역 교통사업 30개 국가계획 반영…출퇴근길 획기적 개선 기대 (eroun.net) https://www.eroun.net/news/articleView.html?idxno=98188
 - 美 3분기 단위노동비용 수정치 2%↓…비농업 생산성 4.9%↑(상보) (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4448625
 - 원전주 대체로 오름세…한국전력 3%대↑, 두산에너빌리티는 강보합 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634520
-- 조선주 동반 상승…삼성중공업 4%대, 한화오션도 3%선 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634519
-- 초전도체 관련주 대체로 상승…덕성 6%대↑, 파워로직스만 약세 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634518
-- 라스트 크리스마스♬… 만년 3위 왬, 올해는 머라이어 캐리 이길까 (chosun.com) https://www.chosun.com/culture-life/culture_general/2026/12/09/BRPAKSQNPFAFRCR2AH7QIPHQHA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- “강남까지 30분… GTX 초역세권 15억원까지 오를수도” (chosun.com) https://www.chosun.com/economy/realty/2026/12/09/IQR3MRBX2VH3FBIUQ474PPXCQU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- [아빠 육아휴직 공시2년] ② 아빠의 눈치를 없앤 회사들...롯데는 의무화... (newsverse.kr) https://www.newsverse.kr/news/articleView.html?idxno=12181

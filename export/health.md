@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-09 03:08 (한국 시간)
+갱신: 2026-12-09 04:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 49건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **혈당** (질환·증상, 기사 51건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **독감** (질환·증상, 기사 34건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈압** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **유산균** (영양제, 기사 23건)
@@ -14,10 +14,14 @@
 - **커피** (식품·제철, 기사 10건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **수면** (운동·생활, 기사 8건) · 많이 다룬 방향: 먹는 법
 - **코로나** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
-- **다이어트** (운동·생활, 기사 6건)
+- **다이어트** (운동·생활, 기사 5건)
 - **유방암** (질환·증상, 기사 5건)
 
 ## 최근 24시간 건강 소식
+- “30분 뒤부터 혈당 요동”… 당장 끊어야 할 ‘아침 메뉴’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802149.html
+- 알츠하이머병 막을 mRNA 치료제… 코에 한 방울 넣었더니 기억력 '회춘' (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60432
+- 소유, 탄탄한 애플힙 비결 공개…" 운동 전 카페인" (newsis.com) https://www.newsis.com/view/NISX20261208_0003899606
+- “혈당 올려 췌장에 부담” 내과 의사가 ‘김치찌개’에 안 넣는 재료 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802120.html
 - “지방 태우는 효과 ” 20kg 감량 심진화, ‘10분 운동 ’ 추천​ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802133.html
 - 겨울철 소변 자주 마렵고 줄기 약해졌다면…중장년 男 전립선 건강 ‘빨... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612090243003?pt=nv
 - 빵 먹을 때 ‘이것’ 곁들이니, 식후 혈당 덜 올랐다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/08/2026120801799.html
@@ -44,7 +48,3 @@
 - ‘최동석과 분쟁’ 박지윤 “밥 한 끼 먹는 것도 버거웠다” (mk.co.kr) https://www.mk.co.kr/article/12229285
 - 41세 클라라, 확 늘어난 새치에 마시는 ‘이 차’⋯ 효과 있을까? (kormedi.com) https://kormedi.com/?p=2920731
 - 건국대병원·분당서울대병원 교수 연구 팀, 미토콘드리아 이식으로 유전... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=215912
-- 겨울철 화재 사망 위험 급증… 희망브리지 "고령층 보호 대책 시급" (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=245472
-- 제주에서 독감· 감기 원인 바이러스 동시에 유행 (jejumbc.com) https://jejumbc.com/NewsArticle/877746
-- 밥 먹기 30분 전 '이것' 넣은 주스 마셨더니… 식후 혈당 '충격' (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/08/2026120819590823869
-- 피부 노화의 시간을 되돌릴까…LG생활건강, 세포 회복 가능성 확인 (thedailypost.kr) https://www.thedailypost.kr/news/articleView.html?idxno=117721

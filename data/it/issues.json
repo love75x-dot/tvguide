@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T03:08:28.567282+09:00",
+ "updated": "2026-12-09T04:10:41.103637+09:00",
  "all": [
   {
    "name": "현대카드",
@@ -39,7 +39,7 @@
   },
   {
    "name": "개인정보 유출",
-   "count": 42,
+   "count": 41,
    "items": [
     {
      "title": "KCC 인터넷 주문 시스템 해킹 …6만 2천여 명 개인정보 유출",
@@ -75,8 +75,14 @@
   },
   {
    "name": "해킹",
-   "count": 68,
+   "count": 66,
    "items": [
+    {
+     "title": "美치고, 팔짝 뛸 日… AI 해킹 에 정부도 기업도 '몸살'",
+     "link": "https://www.mt.co.kr/world/2026/12/09/2026120819052282024",
+     "t": "2026-12-09T03:50:00+09:00",
+     "by": "mt.co.kr"
+    },
     {
      "title": "KCC 인터넷 주문 시스템 해킹 …6만 2천여 명 개인정보 유출",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776332",
@@ -99,12 +105,6 @@
      "title": "NHN페이코 해킹 공식 사과에도 이용자 불안 커지나",
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=634577",
      "t": "2026-12-09T00:44:00+09:00",
-     "by": "cbci.co.kr"
-    },
-    {
-     "title": "비트코인, AI 해킹 시대의 보안 과제…개인키와 가짜 고객센터 주의보",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=634566",
-     "t": "2026-12-09T00:10:00+09:00",
      "by": "cbci.co.kr"
     }
    ]
@@ -147,8 +147,20 @@
   },
   {
    "name": "보안",
-   "count": 23,
+   "count": 25,
    "items": [
+    {
+     "title": "바이비트 CEO \"인플레이션에 암호화폐 자금 돌아올 것\"…AI 보안 대응 강...",
+     "link": "https://www.tokenpost.kr/news/cryptocurrency/451707",
+     "t": "2026-12-09T04:08:00+09:00",
+     "by": "tokenpost.kr"
+    },
+    {
+     "title": "삼성 엑시노스 칩셋서 보안 취약점 9건 발견…차세대 '2600'도 6건 포함",
+     "link": "https://www.g-enews.com/view.php?ud=202612081942568491fbbec65dfb_1",
+     "t": "2026-12-09T03:16:00+09:00",
+     "by": "g-enews.com"
+    },
     {
      "title": "현대카드에 예탁결제원까지...구멍 난 금융 보안에 불안 가중",
      "link": "https://www.techm.kr/news/articleView.html?idxno=158173",
@@ -166,18 +178,6 @@
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=634566",
      "t": "2026-12-09T00:10:00+09:00",
      "by": "cbci.co.kr"
-    },
-    {
-     "title": "삼성전자, AI 안경 대중화 시험대…편의·보안 '두 토끼' 잡는다",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010003171",
-     "t": "2026-12-09T00:02:00+09:00",
-     "by": "asiatoday.co.kr"
-    },
-    {
-     "title": "[현장] 삼성전자, 첫 AI 안경 '인텔리전트 아이웨어' 출격…\"보안 우려,...",
-     "link": "https://www.dailian.co.kr/news/view/1724427/?sc=Naver",
-     "t": "2026-12-09T00:00:00+09:00",
-     "by": "dailian.co.kr"
     }
    ]
   },
@@ -185,6 +185,12 @@
    "name": "게임",
    "count": 13,
    "items": [
+    {
+     "title": "이웃의 집을 크리스마스로 물들인다, 힐링 꾸미기 게임 '틴셀 갱: 스프루...",
+     "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228761",
+     "t": "2026-12-09T03:36:00+09:00",
+     "by": "gamechosun.co.kr"
+    },
     {
      "title": "\"경쟁 상대는 글로벌 기업이어야\"… 게임 규제 9건, 법 개정 없이 손본...",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3455850",
@@ -208,12 +214,6 @@
      "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212767",
      "t": "2026-12-08T20:14:00+09:00",
      "by": "lcnews.co.kr"
-    },
-    {
-     "title": "[지스타 B2B] AI 광고 물량전 시대, 게임 마케터는 무엇을 해야 할까",
-     "link": "https://www.thisisgame.com/articles/434031",
-     "t": "2026-12-08T18:51:00+09:00",
-     "by": "thisisgame.com"
     }
    ]
   }

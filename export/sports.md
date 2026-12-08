@@ -1,8 +1,8 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-09 03:08 (한국 시간)
+갱신: 2026-12-09 04:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 131건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
-- **구자욱** (야구, 기사 92건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **K리그** (축구, 기사 133건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **구자욱** (야구, 기사 93건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **안세영** (기타 종목, 기사 47건) · 많이 다룬 방향: 경기 결과
 - **손흥민** (축구, 기사 40건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **김도영** (야구, 기사 38건) · 많이 다룬 방향: 경기 결과, 이적·계약
@@ -19,9 +19,9 @@
 
 ## 지금 스포츠 이슈
 1. **구자욱** (언론사 38곳)
+   - '308억 초대형 이적' 구자욱 SSG행, GG 유격수도 반겼다…"우승이라는 목... https://www.xportsnews.com/article/2227337
    - 김지찬의 슬픈 마지막 인사→' FA 이적' 구자욱에 닿았다…박승규도 합류... https://www.spotvnews.co.kr/news/articleView.html?idxno=1024358
    - “서운하게 해드려서 죄송합니다, 삼성에서 행복했습니다” 구자욱 눈물... https://www.mydaily.co.kr/page/view/2026120901080362603
-   - ‘308억 대박 쳐놓고’ 구자욱 왜 눈물의 수상 소감 적어야 했나→삼성... http://www.osen.co.kr/article/G1112920956
 2. **전북 정정용** (언론사 19곳)
    - 'K리그1 아쉬운 5위' 전북, 정정용 감독과 한 시즌 만에 결별...후임 벤... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378232
    - 전북 현대 정정용 감독 지휘봉 내려놓기로 https://jtv.co.kr/news/article.php?id=72539
@@ -30,7 +30,7 @@
    - MVP 김도영, 2년 만에 두 번째 골든글러브 https://www.chosun.com/sports/baseball/2026/12/09/KTNP7Y6APJBJ7ISO5OVBKZTK6U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - [뉴스1 PICK] '슈퍼스타' 김도영, 2년 만에 두 번째 골든글러브… 득표율... https://www.news1.kr/sports/baseball/6380362
    - 한화 허인서, 골든글러브까지 석권… KBO 사상 첫 4관왕 https://www.tjb.co.kr/news05/bodo/view/id/107050
-4. **안세영** (언론사 25곳)
+4. **안세영** (언론사 23곳)
    - 안세영 인타논 배드민턴 오늘 중계, 경기일정은? https://www.wikitree.co.kr/articles/1181383
    - ‘ 안세영 11전 11패’ 하니 닮은 日 20세 미녀 스타, 갈라파티 블랙 원피... http://www.osen.co.kr/article/G1112920963
    - 안세영 , 정말 적수가 없다! 올해 단 1패→55연승→日 전설마저 넘어선다... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553768372
@@ -44,6 +44,13 @@
    - 미와 부상으로 빠졌지만…빅토리아 28점 제 몫 IBK기업은행, 흥국생명 3... https://www.mydaily.co.kr/page/view/2026120822234569947
 
 ## 최근 24시간 스포츠 소식
+- "더 받지 그랬어" 왜 삼성 잔류하고도 혼났나…'14억 잭팟' 선배 눈에는... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-08/202612090100054160004119
+- [시대데스크/차상엽] K리그, 가을에 시작하자 (sidae.com) https://www.sidae.com/article/2026120413461437611
+- [오피셜] '챔피언' 아스널의 확실한 내부 단속…3시즌 연속 PFA 올해의 팀... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700257
+- '김연아 이후 최초' 女 스케이터 충격 폭로…"누군가 내 스케이트에 유... (xportsnews.com) https://www.xportsnews.com/article/2227339
+- "빌라가 돈 더 준다는데도 첼시 왔다"… 이적 이유 솔직히 고백한 마르... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=314757
+- '308억 초대형 이적' 구자욱 SSG행, GG 유격수도 반겼다…"우승이라는 목... (xportsnews.com) https://www.xportsnews.com/article/2227337
+- “한국에서의 시간, 믿기 어려울 정도로 특별했다” K리그 서 뛰었던 린... (goal.com) https://www.goal.com/kr/뉴스/a/blt28bc64f17641b846
 - 손흥민 대반전 신호탄 떴는데…'공격수 커리어 하이 제조기' MLS 우승 감... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024366
 - '살아있는 동상' 콩고DR 유명 축구팬, 친정팀 팬들에게 두들겨 맞았다→... (xportsnews.com) https://www.xportsnews.com/article/2227305
 - [오피셜] 이강인 , 아틀레티코 동료와 함께 네덜란드로 출국…챔피언스... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120821305734448
@@ -67,10 +74,3 @@
 - 몽크로스 파크골프, 세계파크골프연맹 공식 후원… KLPGA 김혜연·백소진... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612090126003?pt=nv
 - 유럽파 그렇게 많다고 자랑했는데...日 국대 소속팀 줄줄이 최하위, 유... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102013
 - [오피셜]'왕조가 보인다' 아스널, '핵심 MF' 라이스와 장기 재계약 성공... (sportschosun.com) https://www.sportschosun.com/football/2026-12-08/202612090100054210004122
-- ‘골프 여제’ 박인비 세계 골프 명예의 전당 입성 (kmib.co.kr) https://www.kmib.co.kr/article/20261208502087
-- '무려 9표' KS 우승 감독 제쳤다, KIA 기적 설명하는 '깜짝 2위'… FA 보강... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-08/202612090100054070004113
-- 잔류냐, 승격이냐 그것이 문제로다...벼랑 끝에서 만난 광주FC와 서울 이... (sportschosun.com) https://www.sportschosun.com/football/2026-12-08/202612080100051030003806
-- 집 나갔던 토끼의 귀환, 이제는 LG의 딜레마?…FA 대어 홍창기 뒤 '태풍... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-09/202612090100054570004141
-- [오피셜]깜짝 '공식발표', '韓 귀국 완료' 손흥민 방출 날벼락 대신 우승... (sportschosun.com) https://www.sportschosun.com/football/2026-12-08/202612090100054330004128
-- "액자에 넣어 간직할 만한 골이었다!" 이강인 , 환상적인 바이시클킥에도... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700254
-- 김지찬의 슬픈 마지막 인사→' FA 이적' 구자욱에 닿았다…박승규도 합류... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024358

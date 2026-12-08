@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-09 03:08 (한국 시간)
+갱신: 2026-12-09 04:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **지커** (언론사 28곳)
    - 고급차 시장까지 중국차 공세… 지커, 내년 신차 3종 투입 https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292621&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
@@ -57,28 +57,33 @@
    - 안 털린 곳이 없다… 현대카드 80만명 정보 유출 , 동네 의원까지 타깃 https://www.seoul.co.kr/news/society/2026/12/09/20261209002002?wlog_tag3=naver
    - 현대카드에 예탁결제원까지...구멍 난 금융 보안에 불안 가중 https://www.techm.kr/news/articleView.html?idxno=158173
    - 현대카드, 가맹점주 80만명 개인정보 유출 정황 https://www.businessplus.kr/news/articleView.html?idxno=121158
-2. **개인정보 유출** (언론사 42곳)
+2. **개인정보 유출** (언론사 41곳)
    - KCC 인터넷 주문 시스템 해킹 …6만 2천여 명 개인정보 유출 https://www.gukjenews.com/news/articleView.html?idxno=3776332
    - [뉴스이슈&비즈] 페이코 606만명 개인정보 유출…계좌·주민번호까지 뚫... http://www.issuenbiz.com/news/articleView.html?idxno=82438
    - 현대카드, 가맹점주 80만명 개인정보 유출 정황 https://www.businessplus.kr/news/articleView.html?idxno=121158
-3. **해킹** (언론사 68곳)
+3. **해킹** (언론사 66곳)
+   - 美치고, 팔짝 뛸 日… AI 해킹 에 정부도 기업도 '몸살' https://www.mt.co.kr/world/2026/12/09/2026120819052282024
    - KCC 인터넷 주문 시스템 해킹 …6만 2천여 명 개인정보 유출 https://www.gukjenews.com/news/articleView.html?idxno=3776332
    - [사설] 사이버 공격에 산업계 초비상…일상이 된 AI 해킹 위협 https://www.hankyung.com/article/2026120874701
-   - 혼란의 기말고사… 영재고 학생이 학교 서버까지 해킹 했다 https://www.chosun.com/national/education/2026/12/09/YMPBCVJED5FF3MQOYBP3U7VEDA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 4. **안경** (언론사 39곳)
    - 삼성·구글·젠몬 ‘AI 안경’ 후기…실시간 통·번역에 촬영까지 https://www.kmib.co.kr/article/20261208502085
    - 삼성전자, 일상용 안경에 AI 입혔다 https://www.thelec.kr/news/articleView.html?idxno=66525
    - [체험기] 일상으로 들어온 AI 안경…삼성은 듣고, 이븐리얼리티스는 보... https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081058518950400
-5. **보안** (언론사 23곳)
+5. **보안** (언론사 25곳)
+   - 바이비트 CEO "인플레이션에 암호화폐 자금 돌아올 것"…AI 보안 대응 강... https://www.tokenpost.kr/news/cryptocurrency/451707
+   - 삼성 엑시노스 칩셋서 보안 취약점 9건 발견…차세대 '2600'도 6건 포함 https://www.g-enews.com/view.php?ud=202612081942568491fbbec65dfb_1
    - 현대카드에 예탁결제원까지...구멍 난 금융 보안에 불안 가중 https://www.techm.kr/news/articleView.html?idxno=158173
-   - “AI가 암호의 약점 찾아냈다”..오픈AI·앤스로픽의 보안 체계 전환 https://www.dailycar.co.kr/content/news.html?type=view&autoId=63405
-   - 비트코인, AI 해킹 시대의 보안 과제…개인키와 가짜 고객센터 주의보 https://www.cbci.co.kr/news/articleView.html?idxno=634566
 6. **게임** (언론사 13곳)
+   - 이웃의 집을 크리스마스로 물들인다, 힐링 꾸미기 게임 '틴셀 갱: 스프루... https://www.gamechosun.co.kr/webzine/article/view.php?no=228761
    - "경쟁 상대는 글로벌 기업이어야"… 게임 규제 9건, 법 개정 없이 손본... https://www.newscj.com/news/articleView.html?idxno=3455850
    - 스눕 독·아도가 부른다…스트레인저 댄 헤븐 주제가 올해 발매, 게임 은... https://www.wikitree.co.kr/articles/1181529
-   - 넷마블, 차입금·사채 55% 줄이고 코웨이 지분 확대… 게임 경쟁력도 강... https://sateconomy.co.kr/news/view/1065618897442147
 
 ## 최근 자동차·오토바이 소식
+- 스텔란티스가 연간 판매 8000대 추락한 마세라티를 살리려 중국과 손잡... (g-enews.com) https://www.g-enews.com/view.php?ud=2026120823375067462bd56fbc3c_1
+- 테슬라, 사이버캡·옵티머스 사업성 입증 압박 (g-enews.com) https://www.g-enews.com/view.php?ud=2026120820331337959a1f309431_1
+- 독일 산업생산 2.8% 감소… 자동차 생산 12.3% 급감 (g-enews.com) https://www.g-enews.com/view.php?ud=2026120821341760239a1f309431_1
+- 아마존, 네 다리 바퀴 로봇이 오스틴 가정 현관까지 택배 나른다…지상... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181546
+- 비야디, 2030년 토요타 추월 선언했지만 생산·무역 장벽에 가로막힌 현... (g-enews.com) https://www.g-enews.com/view.php?ud=2026120817471522772bd56fbc3c_1
 - 삼성전자는 왜 미국 냉각회사 모덱서스를 노리나 (newsverse.kr) https://www.newsverse.kr/news/articleView.html?idxno=12177
 - 시험대 오른 ‘메이드 인 車이나’ (kmib.co.kr) https://www.kmib.co.kr/article/20261208501897
 - 27개국 581개 기업 집결…K-DEX 2026, K-방산 수출 영토 넓힌다 (goodmorningcc.com) https://www.goodmorningcc.com/news/articleView.html?idxno=457370
@@ -94,13 +99,21 @@
 - 기지국에 AI 심는다… 韓·엔비디아 ‘6G 동맹’ (kmib.co.kr) https://www.kmib.co.kr/article/20261208502019
 - AI 열풍에 자동차업계 반도체 확보 비상…GM·포드, 마이크론과 직접 계... (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796743128694822276
 - 프리미엄 시장까지 넘보는 中 전기차 (kmib.co.kr) https://www.kmib.co.kr/article/20261208502024
-- 자동차 산업 내년 더 어렵다… 수출 올해보다 2.1% 감소할 듯 (kmib.co.kr) https://www.kmib.co.kr/article/20261208502027
-- 민경선 고양시장, K-방산 세계 진출 지원… 킨텍스를 글로벌 교류 거점... (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292696&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-- 수능 부정 '10년 응시제한 법사위 통과…헌재법도 처리(종합2보) (news1.kr) https://www.news1.kr/politics/assembly/6380409
-- [중부내륙발전전략포럼]"미래모빌리티 클로스터, 첨단 관광상품으로 육... (kwnews.co.kr) https://www.kwnews.co.kr/article/20261208500246
-- 양양군 '농업기계 교육훈련사업 평가' 우수기관 선정 (kado.net) https://www.kado.net/news/articleView.html?idxno=2090131
 
 ## 최근 IT 소식
+- 릴 펌프 ‘머스크 역부족’…비트코인 양자 위협 놓고 충돌 (coinreaders.com) http://coinreaders.com/277117
+- 바이비트 CEO "인플레이션에 암호화폐 자금 돌아올 것"…AI 보안 대응 강... (tokenpost.kr) https://www.tokenpost.kr/news/cryptocurrency/451707
+- "같은 삼성 부장인데" 성과급 14억 '그림의 떡'...고과에 희비 갈린다 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/09/2026120819525267497
+- [기자노트/홍지인] AI는 아는데 나는 모르는 내 지갑 (sidae.com) https://www.sidae.com/article/2026120710251553272
+- 美치고, 팔짝 뛸 日… AI 해킹 에 정부도 기업도 '몸살' (mt.co.kr) https://www.mt.co.kr/world/2026/12/09/2026120819052282024
+- 메모리 정점?… HBM 몸값은 2배 뛴다 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/09/2026120819343398817
+- 이웃의 집을 크리스마스로 물들인다, 힐링 꾸미기 게임 '틴셀 갱: 스프루... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=228761
+- 수리 맡긴 노트북서 사라진 삼성 4테라바이트 SSD…수리센터 착오로 반... (g-enews.com) https://www.g-enews.com/view.php?ud=202612082008544150fbbec65dfb_1
+- 고민할 시간이 없다! 지뢰찾기에 추격전을 더한 모바일 퍼즐 '럼블 스텝... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=228760
+- 부품 더미에서 시작하는 블록 조립의 즐거움, 우크라이나 부부 개발작 ... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=228759
+- 비트코인 개발진, 양자·암호해독 위협 대응 암호체계 개편안 제시 (khgames.co.kr) https://www.khgames.co.kr/news/articleView.html?idxno=311183
+- 삼성 엑시노스 칩셋서 보안 취약점 9건 발견…차세대 '2600'도 6건 포함 (g-enews.com) https://www.g-enews.com/view.php?ud=202612081942568491fbbec65dfb_1
+- 이더리움 설립자, "네트워크 검증 암호기술 안전성 약화" (khgames.co.kr) https://www.khgames.co.kr/news/articleView.html?idxno=311182
 - SK하이닉스 59조 미국 공장 접고 삼성은 부지 11곳 확보…2027년 메모리 ... (g-enews.com) https://www.g-enews.com/view.php?ud=202612081832178341fbbec65dfb_1
 - "해외여행 사진, 돌아와서 올리세요"…실시간 인증샷의 함정 (ajunews.com) https://www.ajunews.com/view/20261208164012413
 - 캔바, 차세대 크리에이티브 AI '코라' 공개 (datanet.co.kr) https://www.datanet.co.kr/news/articleView.html?idxno=301037
@@ -108,16 +121,3 @@
 - 외출 잦아진 엔씨, 배경엔 사업 다변화 (kmib.co.kr) https://www.kmib.co.kr/article/20261208501893
 - 삼성·구글·젠몬 ‘AI 안경’ 후기…실시간 통·번역에 촬영까지 (kmib.co.kr) https://www.kmib.co.kr/article/20261208502085
 - 에드거 앨런 포 소설 속에 숨긴 히든 PV...엘리멘타 '실버 팰리스'의 기... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=228758
-- 샤오미 18, 10일 저녁 7시 중국 공개…6.4인치 OLED에 스냅드래곤 8 엘리... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181542
-- 테슬라, 스페이스X 합병 무산에 독자 생존능력 시험대 (bloter.net) https://www.bloter.net/news/articleView.html?idxno=680777
-- KCC 인터넷 주문 시스템 해킹 …6만 2천여 명 개인정보 유출 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3776332
-- SK하이닉스 "中 충칭법인 지분 매각 계획 없다" (inews24.com) http://www.inews24.com/view/2035319
-- "꿀벌 무늬 입고 어린이자료실 누비는 AI 청소로봇"… 공공도서관·군부... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93082
-- AI 수요 넘치는데 데이터센터 자금 부족… 반도체 공급 확대 걸림돌 (tokenpost.kr) https://www.tokenpost.kr/news/cryptocurrency/451635
-- [뉴스이슈&비즈] 페이코 606만명 개인정보 유출…계좌·주민번호까지 뚫... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82438
-- 삼성전자, 일상용 안경에 AI 입혔다 (thelec.kr) https://www.thelec.kr/news/articleView.html?idxno=66525
-- MS의 경고 " AI 통제 불능 우려…정부가 나서야" (fnnews.com) https://www.fnnews.com/news/202612090110411391
-- [사설] 사이버 공격에 산업계 초비상…일상이 된 AI 해킹 위협 (hankyung.com) https://www.hankyung.com/article/2026120874701
-- 갤럭시 S23 FE도 원UI 9.5 대상 명단에 포함…삼성 기존 업데이트 정책 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181538
-- [인터뷰] AI 기술혁명에서 검증혁명으로… 한국, 글로벌 AI 검증 기술 주... (koreaittimes.com) https://www.koreaittimes.com/news/articleView.html?idxno=159930
-- 정직한 사람들을 바보로 만들었다 (chosun.com) https://www.chosun.com/politics/politics_general/2026/12/09/MRONYTMHTVHNDHYQ3ZONWMXL4U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news

@@ -1,16 +1,28 @@
 {
- "updated": "2026-12-09T03:08:28.567282+09:00",
+ "updated": "2026-12-09T04:10:41.103637+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 49,
+   "count": 51,
    "angles": [
     "부작용",
     "효능",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "“30분 뒤부터 혈당 요동”… 당장 끊어야 할 ‘아침 메뉴’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802149.html",
+     "t": "2026-12-09T04:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "“혈당 올려 췌장에 부담” 내과 의사가 ‘김치찌개’에 안 넣는 재료",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802120.html",
+     "t": "2026-12-09T03:31:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "빵 먹을 때 ‘이것’ 곁들이니, 식후 혈당 덜 올랐다",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120801799.html",
@@ -28,18 +40,6 @@
      "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/08/20261208500313?wlog_tag3=naver",
      "t": "2026-12-08T20:13:00+09:00",
      "by": "seoul.co.kr"
-    },
-    {
-     "title": "양주시 혈당관리 프로그램 마무리…참여자 61.1% 혈당 지표 개선·유지",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775875",
-     "t": "2026-12-08T15:20:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "“혈당 덜 오른다”… 붕어빵 먹을 때 곁들이면 좋은 ‘이 음료’",
-     "link": "https://kormedi.com/?p=2920990",
-     "t": "2026-12-08T15:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -528,7 +528,7 @@
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 6,
+   "count": 5,
    "angles": [],
    "items": [
     {
@@ -758,26 +758,6 @@
    ]
   },
   {
-   "name": "김치",
-   "kind": "식품·제철",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "팜스빌, 농 식품 부 장관상 수상…민들레 김치 유래 유산균 개발 공로",
-     "link": "https://www.mt.co.kr/industry/2026/12/07/2026120718284466628",
-     "t": "2026-12-07T18:35:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "“다이어트 망칠까봐 안 먹는다” 한고은이 가장 참기 힘들다는 ‘김치...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401378.html",
-     "t": "2026-12-06T04:01:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "대장암",
    "kind": "질환·증상",
    "count": 2,
@@ -946,6 +926,20 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71074",
      "t": "2026-12-07T16:02:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "결핵",
+   "kind": "질환·증상",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "“고령 결핵 환자 증가 추세… 빠르게 잡고 확실히 치료해야, 폐암 막는...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401670.html",
+     "t": "2026-12-07T08:01:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   }

@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-09 03:08 (한국 시간)
+갱신: 2026-12-09 04:10 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 500건) · 많이 다룬 방향: 절약, 추천
-- **난방** (계절 살림, 기사 73건) · 많이 다룬 방향: 절약, 추천
+- **난방** (계절 살림, 기사 74건) · 많이 다룬 방향: 절약, 추천
 - **동파** (계절 살림, 기사 30건) · 많이 다룬 방향: 주의
 - **관리비** (생활비·절약, 기사 27건)
 - **곰팡이** (청소·세탁, 기사 13건) · 많이 다룬 방향: 주의, 추천
@@ -33,6 +33,7 @@
 - 할인행사: 쓱데이(~2027-02-19), 블프, 십일절, 코세페, 넾다세일
 
 ## 최근 리빙 소식
+- 중국 남북 기온 역전에 냉 난방 전력 급증…석탄 현물가 50% 뛰었다 (g-enews.com) https://www.g-enews.com/view.php?ud=2026120818124375442bd56fbc3c_1
 - 건조기 필터 청소했는데 덜 마르면 빨래 두께부터 확인 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=418900
 - 최재구 예산군수, 내년 살림 413억 줄어도 '복지·민생예산' 늘렸다 (bzeronews.com) https://www.bzeronews.com/news/articleView.html?idxno=826526
 - [위키 꿀팁 ] '실리콘 주걱'을 눕혀 밀어 보세요…수전 뒤 고인 물이 정리... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181537
@@ -52,4 +53,3 @@
 - 잦은 비에 딸기 잿빛 곰팡이 병 발생 '비상' (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600507
 - '가스 부국'인데…이란 정부 "연료 절약 위해 공휴일 지정" (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008883710&plink=ORI&cooper=NAVER
 - 사천 사남농협, 김장 김치 1000포기 나눔 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600530
-- 경기도약, 직접 담근 김장 김치 1000kg 복지단체에 (dailypharm.com) https://www.dailypharm.com/user/news/345512?REFERER=NP

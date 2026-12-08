@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-08T14:11:39.740956+09:00",
+ "updated": "2026-12-08T15:10:50.162709+09:00",
  "hot": [
   {
    "name": "싼타페",
-   "count": 23,
+   "count": 22,
    "prev": 10,
    "rise": 6,
    "moto": false,
@@ -22,6 +22,14 @@
    ]
   },
   {
+   "name": "렉스턴",
+   "count": 7,
+   "prev": 2,
+   "rise": -13,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "모델 Y",
    "count": 7,
    "prev": 9,
@@ -30,24 +38,6 @@
    "why": [
     "판매 1위"
    ]
-  },
-  {
-   "name": "투싼",
-   "count": 6,
-   "prev": 0,
-   "rise": 0,
-   "moto": false,
-   "why": [
-    "판매 1위"
-   ]
-  },
-  {
-   "name": "렉스턴",
-   "count": 6,
-   "prev": 2,
-   "rise": -13,
-   "moto": false,
-   "why": []
   },
   {
    "name": "쏘렌토",
@@ -60,14 +50,22 @@
    ]
   },
   {
+   "name": "투싼",
+   "count": 5,
+   "prev": 0,
+   "rise": 0,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
+  },
+  {
    "name": "GV90",
    "count": 4,
    "prev": 16,
    "rise": -14,
    "moto": false,
-   "why": [
-    "출시"
-   ]
+   "why": []
   },
   {
    "name": "팰리세이드",
@@ -86,10 +84,10 @@
    "why": []
   },
   {
-   "name": "GLC",
+   "name": "스포티지",
    "count": 3,
-   "prev": 0,
-   "rise": 4,
+   "prev": 1,
+   "rise": -2,
    "moto": false,
    "why": []
   }
@@ -112,6 +110,14 @@
    "moto": false
   },
   {
+   "name": "GV90",
+   "status": "out",
+   "date": "2026-12-03",
+   "title": "무뇨스 현대 차 사장 “GV90 초기 반응 놀라워…미국 등 해외 시장 출시 ...",
+   "link": "https://www.etoday.co.kr/news/view/2656658",
+   "moto": false
+  },
+  {
    "name": "X5",
    "status": "out",
    "date": "2026-12-04",
@@ -125,14 +131,6 @@
    "date": "2026-12-07",
    "title": "[ 신차 공개] BMW ‘더 뉴 X5’ 국내 출시 ·현대차 ‘더 뉴 싼타페’ 티저...",
    "link": "https://it.donga.com/110087/",
-   "moto": false
-  },
-  {
-   "name": "GV90",
-   "status": "out",
-   "date": "2026-12-08",
-   "title": "현대캐피탈, 제네시스 GV90 전용 금융 프로그램 출시",
-   "link": "https://www.kmib.co.kr/article/20261207500560",
    "moto": false
   },
   {

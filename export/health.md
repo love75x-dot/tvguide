@@ -1,50 +1,50 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-08 14:11 (한국 시간)
+갱신: 2026-12-08 15:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 51건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
-- **독감** (질환·증상, 기사 40건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **혈당** (질환·증상, 기사 53건) · 많이 다룬 방향: 효능, 부작용, 에 좋은
+- **독감** (질환·증상, 기사 42건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈압** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **유산균** (영양제, 기사 23건)
-- **지방간** (질환·증상, 기사 18건) · 많이 다룬 방향: 부작용
+- **유산균** (영양제, 기사 25건)
+- **지방간** (질환·증상, 기사 19건) · 많이 다룬 방향: 부작용
 - **당뇨** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용
-- **고혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 에 좋은
+- **고혈압** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은
 - **단백질** (영양제, 기사 13건)
 - **콜레스테롤** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은
-- **커피** (식품·제철, 기사 8건) · 많이 다룬 방향: 먹는 법, 부작용
+- **커피** (식품·제철, 기사 9건) · 많이 다룬 방향: 부작용, 먹는 법
+- **다이어트** (운동·생활, 기사 7건)
 - **염증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
-- **코로나** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
-- **다이어트** (운동·생활, 기사 6건)
+- **코로나** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은
 - **유방암** (질환·증상, 기사 6건)
 - **오메가3** (영양제, 기사 5건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
-- ‘어른왕자’ 이경규, 5년 전 당뇨 전 단계 진단…면 6끼 뒤 3주 클린식... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181380
-- 신장 손상과 뇌 염증의 연결고리 찾았다 (dongascience.com) https://www.dongascience.com/news/view/81307
-- 항암 신약 기대감 커진다… 에이비엘바이오·앱클론·리가켐바이오 상승... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=512080
-- 휴온스엔, 가톨릭대 의대와 '미토콘드리아 조절' 관절 건강 소재 공동연... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3170384
-- 필로텍 '실종 예방 안심양말', 미국 수출시장 '노크' (dtnews24.com) http://www.dtnews24.com/news/articleView.html?idxno=818173
-- "의학 근거 있어도 '아버지 태아 산재' 안 된다"던 노동부, 연구 용역 추... (pressian.com) https://www.pressian.com/pages/articles/2026120809535269620?utm_source=naver&utm_medium=search
-- 천안시, 겨울철 한파 대비 한랭 질환 감시체계 가동 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1116183
-- 구로우리튼튼의원, 12월 10일 개원... 통증·만성 질환 통합 진료 (socialvalue.kr) https://www.socialvalue.kr/news/view/1065597528465098
-- 횡성군, '백세활력 운동 교실' 시범사업 성료…어르신 호응 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2501937
-- 기관지 손상되면 뼈도 약해진다?... 골다공증·골절 위험 증가 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71135
-- [금융 이모저모] 동양생명, 암환자도 가입하는 '우리WON하는다시온암보... (goodkyung.com) https://www.goodkyung.com/news/articleView.html?idxno=294299
-- 조시현·전용필 교수, 차광렬 학술상 수상⋯가임력 보존·배아 착상 연구 ... (kormedi.com) https://kormedi.com/?p=2920854
-- 비만 관리, 체중만 줄이면 될까...허리둘레 중요성 확인 (news2day.co.kr) https://www.news2day.co.kr/article/20261208500136
-- 대구 서구, 세정·건강·교육 분야 잇단 성과...주민 체감 행정 빛났다 (pressian.com) https://www.pressian.com/pages/articles/2026120812584422723?utm_source=naver&utm_medium=search
-- 휴온스엔, 가톨릭대와 관절 건강 소재 기술이전 계약…동아제약, 임신 ... (sisaon.co.kr) https://www.sisaon.co.kr/news/articleView.html?idxno=206767
-- LG생활건강·한양대, '유산균 유래 엑소좀' 활용한 노화 세포 회복 과정... (techholic.co.kr) http://www.techholic.co.kr/news/articleView.html?idxno=223975
-- [뷰티업계 이모저모] 먹는 뮤신 시장 성장… 올더뮤 ‘딥글로우’ 5000만... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/08/2026120801734.html
-- 반려견 노화 속도 비교했더니…"대형견·수컷이 빨리 늙는다" (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261208134624CMu
-- LG생활건강·한양대 연구팀, 유산균 엑소좀의 피부 세포 회복 기전 나노... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3170347
-- 나이 들수록 BMI 중심 비만 진단 한계 뚜렷···“체지방·동반질환 함... (khan.co.kr) https://www.khan.co.kr/article/202612081346001
-- "기침 예절 아시나요"… 부산부민병원, 주민 대상 호흡기 건강강좌 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026120813005590611
-- 성주군, 군민 건강부터 가족 행복·청소년 문화까지...세대별 맞춤 행정... (pressian.com) https://www.pressian.com/pages/articles/2026120813204308800?utm_source=naver&utm_medium=search
-- 머리카락 빠지는 양보다 굵기·밀도 변화 중요…탈모 초기 증상과 치료... (stardailynews.co.kr) https://www.stardailynews.co.kr/news/articleView.html?idxno=604186
-- 노사발전재단, 택배노동자 한랭 질환 예방 캠페인..방한물품 전달 (breaknews.com) http://www.breaknews.com/1257754
-- "무조건 살 빼는 게 능사 아냐, 체중·허리둘레 함께 봐야" (k-health.com) https://www.k-health.com/news/articleView.html?idxno=102702
-- 무조건 체중 감량이 정답 아니다?...복부비만 관리에 새 연구 결과 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=325483
-- 휴온스엔, 가톨릭대 의대와 맞손…관절 건강 소재 공동연구·기술이전 ... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=154460
-- 음료·과자에 든 ‘이 성분’…많이 먹는 사람 고혈압 위험 39% 높았다 ... (nownews.seoul.co.kr) https://nownews.seoul.co.kr/news/newsView.php?id=20261208601007&wlog_tag3=naver
-- 한국공학대 박사과정생 권구민 씨, 자폐스펙트럼장애 아동 뇌파 연구 로... (unn.net) https://news.unn.net/news/articleView.html?idxno=602135
-- 한국인 성인 1725만명 추적 관찰했더니…허리둘레 같아도 사망 위험 달... (digitalchosun.dizzo.com) http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/08/2026120880078.html
+- [기고] 천식·만성폐쇄성폐질환 환자의 겨울나기, 찬 공기와 호흡기 감... (tf.co.kr) https://news.tf.co.kr/read/national/2398339.htm
+- 순창군 모바일 헬스케어 수료자 54.2% 건강위험요인 감소…전국 평균보... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3775796
+- 한림의료원, ‘복부비만’...“무작정 빼는 살, 사망위험 높인다” (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261208500502
+- 지방간 환자 사망 위험, 일반 혈액검사로 예측 (dailymedi.com) https://dailymedi.com/news/news_view.php?wr_id=943462
+- ‘49kg’ 이다희, 다이어트 중에도 초콜릿?⋯가방에 챙긴 ‘이 초콜릿’ (kormedi.com) https://kormedi.com/?p=2919268
+- “혈당 덜 오른다”… 붕어빵 먹을 때 곁들이면 좋은 ‘이 음료’ (kormedi.com) https://kormedi.com/?p=2920990
+- 흡연자, 독감 걸릴 가능성 높다… 50대 이상은 3.9배까지 치솟아 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71146
+- 감자튀김·커피 속 ‘이 물질’⋯많이 먹은 사람 고혈압 위험 12%↑ (kormedi.com) https://kormedi.com/?p=2920925
+- “내 삶에 만족” 답한 사람, 사망 위험 낮았다… 국가 소득 수준과 무... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/08/2026120801987.html
+- 프리미엄 치약 선택 기준은…소비자는 디자인보다 ' 효능 ' (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1433360
+- 제주 리노바이러스 검출률 전국의 2배… 7~12세 독감 검출률 50% (fnnews.com) https://www.fnnews.com/news/202612081457036582
+- ‘초음파 유도하 침도요법’, 테니스 엘보 치료 가능성 확인 (akomnews.com) https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=69252
+- "대형견이 소형견보다 빨리 늙는다"...반려견 DNA 노화 분석 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=325450
+- 국립보건연구원, 내년 R&D에 1900억원 투입⋯신규 과제 79개 (etoday.co.kr) https://www.etoday.co.kr/news/view/2658306
+- 빵 마구 먹어도 혈당 스파이크 억제?⋯애사비급 효과 낸다는 '이것' 몇 ... (inews24.com) http://www.inews24.com/view/2035138
+- 스마트워치로 건강 측정…양구군, AI 맞춤형 건강관리 (yna.co.kr) https://www.yna.co.kr/view/AKR20261208124000062?input=1195m
+- 오믹인사이트 "AI 신약개발, 승부처는 데이터…공간생물학으로 노화 신... (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/08/2026120814100440841
+- 경북도, 심뇌혈관·금연·아토피 예방 관리 우수 시·군 선정 (kbsm.net) https://www.kbsm.net/news/view.php?idx=545120
+- LG생활건강-한양대, '유산균 유래 엑소좀' 활용 노화 세포 회복 과정 국... (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=363934
+- 식단 상담부터 낙상 예방 운동까지, 옥천 경로당 찾아간 충청대 (cc.newdaily.co.kr) https://cc.newdaily.co.kr/site/data/html/2026/12/08/2026120850225.html
+- 1100만 고령인구 시대…식품·외식기업, '시니어'에서 미래 찾는다 (newsis.com) https://www.newsis.com/view/NISX20261208_0003899477
+- 의료원장이 경로당으로… 충북 단양군, 어르신 건강강좌·진료·우울검... (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1116331
+- 대전 서구, 영양플러스사업 우수기관 선정…복지부 장관 표창 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1116339
+- 관절 건강 기능 성 소재, 휴온스엔-가톨릭대 함께 개발 (sisacast.kr) http://www.sisacast.kr/news/articleView.html?idxno=102909
+- 함양군, 34개 마을 찾아가는 치매인식개선 캠페인…"예방 수칙 실천" (newsis.com) https://www.newsis.com/view/NISX20261208_0003900383
+- "살은 빼고 근력은 더하고"… 증평군, 비만예방 전국 우수기관 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=330380
+- 철분 가득해서 건강에 좋다… 겨울 밥상에 꼭 올려야 하는 '이 수산물' (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181322
+- 체중 감량이 능사는 아니다…비만 관리의 '개별화' (medipana.com) https://www.medipana.com/news/articleView.html?idxno=423657
+- 충남 당진시, 인플루엔자( 독감 ) 코로나19 예방접종 적극 독려 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1116310
+- 충남 당진시, 동절기 뇌졸중·심근경색증 고위험군 건강 관리 당부 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1116309

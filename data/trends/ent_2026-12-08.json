@@ -137,7 +137,7 @@
     }
    ],
    "first": "00:01",
-   "last": "16:08",
+   "last": "17:10",
    "best": 1,
    "hours": [
     "00:01",
@@ -155,15 +155,16 @@
     "12:08",
     "13:10",
     "15:10",
-    "16:08"
+    "16:08",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 7
+    "nate_pop": 20,
+    "nate_int": 10
    },
    "count": 18,
    "inrank": true
@@ -843,7 +844,7 @@
     }
    ],
    "first": "00:01",
-   "last": "16:08",
+   "last": "17:10",
    "best": 5,
    "hours": [
     "00:01",
@@ -853,15 +854,16 @@
     "10:10",
     "11:08",
     "12:08",
-    "16:08"
+    "16:08",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 27,
-    "nate_int": 5
+    "nate_pop": 9,
+    "nate_int": 7
    },
    "count": 5,
    "inrank": true
@@ -1904,7 +1906,7 @@
     }
    ],
    "first": "02:10",
-   "last": "16:08",
+   "last": "17:10",
    "best": 3,
    "hours": [
     "02:10",
@@ -1920,15 +1922,16 @@
     "12:08",
     "13:10",
     "15:10",
-    "16:08"
+    "16:08",
+    "17:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 16,
-    "nate_int": 16
+    "nate_pop": 18,
+    "nate_int": 21
    },
    "count": 2,
    "inrank": true
@@ -2282,7 +2285,7 @@
     }
    ],
    "first": "07:10",
-   "last": "16:08",
+   "last": "17:10",
    "best": 1,
    "hours": [
     "07:10",
@@ -2293,15 +2296,15 @@
     "12:08",
     "13:10",
     "15:10",
-    "16:08"
+    "16:08",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 10
+    "nate_int": 23
    },
    "count": 1,
    "inrank": true
@@ -2330,7 +2333,7 @@
     }
    ],
    "first": "07:10",
-   "last": "16:08",
+   "last": "17:10",
    "best": 2,
    "hours": [
     "07:10",
@@ -2341,15 +2344,16 @@
     "12:08",
     "13:10",
     "15:10",
-    "16:08"
+    "16:08",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 22
+    "nate_pop": 25,
+    "nate_int": 30
    },
    "count": 2,
    "inrank": true
@@ -2462,12 +2466,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_pop": 23,
-    "nate_int": 41
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c60",
@@ -2527,7 +2528,7 @@
     }
    ],
    "first": "07:10",
-   "last": "16:08",
+   "last": "17:10",
    "best": 10,
    "hours": [
     "07:10",
@@ -2537,14 +2538,16 @@
     "11:08",
     "12:08",
     "15:10",
-    "16:08"
+    "16:08",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 18
+    "nate_pop": 16,
+    "nate_int": 19
    },
    "count": 2,
    "inrank": true
@@ -2896,7 +2899,7 @@
     }
    ],
    "first": "09:08",
-   "last": "16:08",
+   "last": "17:10",
    "best": 1,
    "hours": [
     "09:08",
@@ -2905,15 +2908,16 @@
     "12:08",
     "13:10",
     "15:10",
-    "16:08"
+    "16:08",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 6
+    "nate_pop": 13,
+    "nate_int": 8
    },
    "count": 3,
    "inrank": true
@@ -3027,7 +3031,7 @@
     }
    ],
    "first": "10:10",
-   "last": "16:08",
+   "last": "17:10",
    "best": 2,
    "hours": [
     "10:10",
@@ -3035,15 +3039,16 @@
     "12:08",
     "13:10",
     "15:10",
-    "16:08"
+    "16:08",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 28,
-    "nate_int": 28
+    "nate_pop": 29,
+    "nate_int": 32
    },
    "count": 1,
    "inrank": true
@@ -3064,7 +3069,8 @@
     "장민호, 성공하더니 효도 제대로 \"母에게 신용카드 드렸다\"(아침마당)",
     "머리 빡빡 민 장민호…\"지능 좋아지는 껌\" 과거 광고 재조명",
     "\"장민호 씨 맞냐?\"…'사랑과 전쟁' 흑역사 강제 소환에 부채로 얼굴 가린 ...",
-    "장민호, 母에 장신구 풀세트 선물하고 카드도 맡겼다…\"약국 알람 너무 떠\""
+    "장민호, 母에 장신구 풀세트 선물하고 카드도 맡겼다…\"약국 알람 너무 떠\"",
+    "장민호에게 이런 과거가?…'사랑과 전쟁' 배우였다 ('아침마당')"
    ],
    "links": [
     "https://news.nate.com/view/20261208n05615",
@@ -3079,7 +3085,8 @@
     "https://news.nate.com/view/20261208n05100",
     "https://news.nate.com/view/20261208n11569",
     "https://news.nate.com/view/20261208n10660",
-    "https://news.nate.com/view/20261208n13161"
+    "https://news.nate.com/view/20261208n13161",
+    "https://news.nate.com/view/20261208n08637"
    ],
    "articles": [
     {
@@ -3146,10 +3153,15 @@
      "title": "장민호, 母에 장신구 풀세트 선물하고 카드도 맡겼다…\"약국 알람 너무 떠\"",
      "link": "https://news.nate.com/view/20261208n13161",
      "media": "뉴스1"
+    },
+    {
+     "title": "장민호에게 이런 과거가?…'사랑과 전쟁' 배우였다 ('아침마당')",
+     "link": "https://news.nate.com/view/20261208n08637",
+     "media": "MHN스포츠"
     }
    ],
    "first": "10:10",
-   "last": "16:08",
+   "last": "17:10",
    "best": 4,
    "hours": [
     "10:10",
@@ -3157,17 +3169,18 @@
     "12:08",
     "13:10",
     "15:10",
-    "16:08"
+    "16:08",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 25,
-    "nate_int": 19
+    "nate_pop": 27,
+    "nate_int": 22
    },
-   "count": 13,
+   "count": 14,
    "inrank": true
   },
   {
@@ -3187,7 +3200,7 @@
     }
    ],
    "first": "10:10",
-   "last": "16:08",
+   "last": "17:10",
    "best": 8,
    "hours": [
     "10:10",
@@ -3195,15 +3208,16 @@
     "12:08",
     "13:10",
     "15:10",
-    "16:08"
+    "16:08",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 24,
-    "nate_int": 30
+    "nate_pop": 28,
+    "nate_int": 31
    },
    "count": 1,
    "inrank": true
@@ -3300,7 +3314,7 @@
     }
    ],
    "first": "10:10",
-   "last": "16:08",
+   "last": "17:10",
    "best": 12,
    "hours": [
     "10:10",
@@ -3308,15 +3322,16 @@
     "12:08",
     "13:10",
     "15:10",
-    "16:08"
+    "16:08",
+    "17:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 17,
-    "nate_int": 23
+    "nate_pop": 22,
+    "nate_int": 28
    },
    "count": 1,
    "inrank": true
@@ -3490,7 +3505,8 @@
     "[속보] 새 챕터 여는 뉴진스…민지는 배우·하니는 솔로 데뷔",
     "어도어 \"해린·혜인 내년 뉴진스로 컴백, 민지는 연기·하니는 솔로\" [공식...",
     "[공식] 뉴진스, 완전체 컴백은 없었다…해린·혜인 컴백→민지 연기·하니 ...",
-    "[속보] 뉴진스 복귀, 가닥 잡혔다···\"민지 배우·하니 솔로 활동\""
+    "[속보] 뉴진스 복귀, 가닥 잡혔다···\"민지 배우·하니 솔로 활동\"",
+    "민지는 배우·하니는 솔로…'완전체 불발' 뉴진스 2인조 컴백에 팬들도 갑..."
    ],
    "links": [
     "https://news.nate.com/view/20261208n02697",
@@ -3498,7 +3514,8 @@
     "https://news.nate.com/view/20261208n19047",
     "https://news.nate.com/view/20261208n19008",
     "https://news.nate.com/view/20261208n18974",
-    "https://news.nate.com/view/20261208n18829"
+    "https://news.nate.com/view/20261208n18829",
+    "https://news.nate.com/view/20261208n24756"
    ],
    "articles": [
     {
@@ -3530,17 +3547,23 @@
      "title": "[속보] 뉴진스 복귀, 가닥 잡혔다···\"민지 배우·하니 솔로 활동\"",
      "link": "https://news.nate.com/view/20261208n18829",
      "media": "이투데이"
+    },
+    {
+     "title": "민지는 배우·하니는 솔로…'완전체 불발' 뉴진스 2인조 컴백에 팬들도 갑...",
+     "link": "https://news.nate.com/view/20261208n24756",
+     "media": "엑스포츠뉴스"
     }
    ],
    "first": "11:08",
-   "last": "16:08",
+   "last": "17:10",
    "best": 1,
    "hours": [
     "11:08",
     "12:08",
     "13:10",
     "15:10",
-    "16:08"
+    "16:08",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
@@ -3550,7 +3573,7 @@
     "nate_pop": 1,
     "nate_int": 1
    },
-   "count": 6,
+   "count": 7,
    "inrank": true
   },
   {
@@ -3558,11 +3581,13 @@
    "title": "김유정 '백거짓' 종영 직후 일본여행 떠난 근황…\"아무리 광고지만 왜 하필...",
    "titles": [
     "김유정 '백거짓' 종영 직후 일본여행 떠난 근황…\"아무리 광고지만 왜 하필...",
-    "\"아쉽긴 하다\" 독립만세 외치던 김유정, '백거짓' 종영 후 日 여행→등 타..."
+    "\"아쉽긴 하다\" 독립만세 외치던 김유정, '백거짓' 종영 후 日 여행→등 타...",
+    "김유정, '100일의 거짓말' 종영 8일 만에 일본 사진…\"시기 아쉽다\" ..."
    ],
    "links": [
     "https://news.nate.com/view/20261208n09998",
-    "https://news.nate.com/view/20261208n20511"
+    "https://news.nate.com/view/20261208n20511",
+    "https://news.nate.com/view/20261208n25971"
    ],
    "articles": [
     {
@@ -3574,27 +3599,33 @@
      "title": "\"아쉽긴 하다\" 독립만세 외치던 김유정, '백거짓' 종영 후 日 여행→등 타...",
      "link": "https://news.nate.com/view/20261208n20511",
      "media": "헤럴드뮤즈"
+    },
+    {
+     "title": "김유정, '100일의 거짓말' 종영 8일 만에 일본 사진…\"시기 아쉽다\" ...",
+     "link": "https://news.nate.com/view/20261208n25971",
+     "media": "엑스포츠뉴스"
     }
    ],
    "first": "11:08",
-   "last": "16:08",
+   "last": "17:10",
    "best": 2,
    "hours": [
     "11:08",
     "12:08",
     "13:10",
     "15:10",
-    "16:08"
+    "16:08",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
+    "nate_pop": 2,
     "nate_int": 2
    },
-   "count": 2,
+   "count": 3,
    "inrank": true
   },
   {
@@ -3645,21 +3676,22 @@
     }
    ],
    "first": "12:08",
-   "last": "16:08",
+   "last": "17:10",
    "best": 2,
    "hours": [
     "12:08",
     "13:10",
     "15:10",
-    "16:08"
+    "16:08",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 12,
-    "nate_int": 14
+    "nate_pop": 15,
+    "nate_int": 18
    },
    "count": 1,
    "inrank": true
@@ -3681,21 +3713,21 @@
     }
    ],
    "first": "12:08",
-   "last": "16:08",
+   "last": "17:10",
    "best": 5,
    "hours": [
     "12:08",
     "13:10",
     "15:10",
-    "16:08"
+    "16:08",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 30,
-    "nate_int": 29
+    "nate_int": 47
    },
    "count": 1,
    "inrank": true
@@ -3791,12 +3823,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_pop": 21,
-    "nate_int": 26
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c94",
@@ -3924,11 +3953,13 @@
    "title": "[단독] 트와이스 채영·자이언티, 소속사 '한지붕 살림'···결별설 '...",
    "titles": [
     "[단독] 트와이스 채영·자이언티, 소속사 '한지붕 살림'···결별설 '...",
-    "트와이스 채영♥자이언티, 결별설 보란 듯…같은 건물에서 살림 시작 [Oh!..."
+    "트와이스 채영♥자이언티, 결별설 보란 듯…같은 건물에서 살림 시작 [Oh!...",
+    "[공식] 자이언티♥채영 머쓱해진 결별설…같은 건물에 회사 입주, 3년..."
    ],
    "links": [
     "https://news.nate.com/view/20261208n12065",
-    "https://news.nate.com/view/20261208n14985"
+    "https://news.nate.com/view/20261208n14985",
+    "https://news.nate.com/view/20261208n24645"
    ],
    "articles": [
     {
@@ -3940,60 +3971,74 @@
      "title": "트와이스 채영♥자이언티, 결별설 보란 듯…같은 건물에서 살림 시작 [Oh!...",
      "link": "https://news.nate.com/view/20261208n14985",
      "media": "OSEN"
+    },
+    {
+     "title": "[공식] 자이언티♥채영 머쓱해진 결별설…같은 건물에 회사 입주, 3년...",
+     "link": "https://news.nate.com/view/20261208n24645",
+     "media": "엑스포츠뉴스"
     }
    ],
    "first": "13:10",
-   "last": "16:08",
+   "last": "17:10",
    "best": 2,
    "hours": [
     "13:10",
     "15:10",
-    "16:08"
+    "16:08",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 27
+    "nate_pop": 3,
+    "nate_int": 4
    },
-   "count": 2,
+   "count": 3,
    "inrank": true
   },
   {
    "id": "c99",
    "title": "'나솔' 31기 변호사 상철, 37만 유튜버 직접 고소했다…\"비주류 멤버라...",
    "titles": [
-    "'나솔' 31기 변호사 상철, 37만 유튜버 직접 고소했다…\"비주류 멤버라..."
+    "'나솔' 31기 변호사 상철, 37만 유튜버 직접 고소했다…\"비주류 멤버라...",
+    "'나솔 31기' 변호사 상철, 배슬기 남편 고소…이유 보니"
    ],
    "links": [
-    "https://news.nate.com/view/20261208n14397"
+    "https://news.nate.com/view/20261208n14397",
+    "https://news.nate.com/view/20261208n24643"
    ],
    "articles": [
     {
      "title": "'나솔' 31기 변호사 상철, 37만 유튜버 직접 고소했다…\"비주류 멤버라...",
      "link": "https://news.nate.com/view/20261208n14397",
      "media": "스포티비뉴스"
+    },
+    {
+     "title": "'나솔 31기' 변호사 상철, 배슬기 남편 고소…이유 보니",
+     "link": "https://news.nate.com/view/20261208n24643",
+     "media": "머니투데이"
     }
    ],
    "first": "13:10",
-   "last": "16:08",
+   "last": "17:10",
    "best": 4,
    "hours": [
     "13:10",
     "15:10",
-    "16:08"
+    "16:08",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 13
+    "nate_pop": 5,
+    "nate_int": 6
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -4104,11 +4149,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_pop": 5
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c103",
@@ -4127,19 +4170,20 @@
     }
    ],
    "first": "15:10",
-   "last": "16:08",
+   "last": "17:10",
    "best": 3,
    "hours": [
     "15:10",
-    "16:08"
+    "16:08",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 7,
-    "nate_int": 11
+    "nate_pop": 17,
+    "nate_int": 20
    },
    "count": 1,
    "inrank": true
@@ -4161,19 +4205,20 @@
     }
    ],
    "first": "15:10",
-   "last": "16:08",
+   "last": "17:10",
    "best": 4,
    "hours": [
     "15:10",
-    "16:08"
+    "16:08",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 25
+    "nate_pop": 23,
+    "nate_int": 29
    },
    "count": 1,
    "inrank": true
@@ -4195,19 +4240,20 @@
     }
    ],
    "first": "15:10",
-   "last": "16:08",
+   "last": "17:10",
    "best": 2,
    "hours": [
     "15:10",
-    "16:08"
+    "16:08",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 2,
-    "nate_int": 3
+    "nate_pop": 7,
+    "nate_int": 9
    },
    "count": 1,
    "inrank": true
@@ -4229,19 +4275,19 @@
     }
    ],
    "first": "15:10",
-   "last": "16:08",
+   "last": "17:10",
    "best": 8,
    "hours": [
     "15:10",
-    "16:08"
+    "16:08",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 19,
-    "nate_int": 43
+    "nate_int": 48
    },
    "count": 1,
    "inrank": true
@@ -4263,19 +4309,20 @@
     }
    ],
    "first": "15:10",
-   "last": "16:08",
+   "last": "17:10",
    "best": 17,
    "hours": [
     "15:10",
-    "16:08"
+    "16:08",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 18,
-    "nate_int": 17
+    "nate_pop": 30,
+    "nate_int": 25
    },
    "count": 1,
    "inrank": true
@@ -4385,18 +4432,19 @@
     }
    ],
    "first": "16:08",
-   "last": "16:08",
+   "last": "17:10",
    "best": 3,
    "hours": [
-    "16:08"
+    "16:08",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3,
-    "nate_int": 4
+    "nate_pop": 6,
+    "nate_int": 5
    },
    "count": 1,
    "inrank": true
@@ -4418,18 +4466,19 @@
     }
    ],
    "first": "16:08",
-   "last": "16:08",
+   "last": "17:10",
    "best": 6,
    "hours": [
-    "16:08"
+    "16:08",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 6,
-    "nate_int": 9
+    "nate_pop": 12,
+    "nate_int": 16
    },
    "count": 1,
    "inrank": true
@@ -4451,18 +4500,19 @@
     }
    ],
    "first": "16:08",
-   "last": "16:08",
-   "best": 29,
+   "last": "17:10",
+   "best": 14,
    "hours": [
-    "16:08"
+    "16:08",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 29,
-    "nate_int": 48
+    "nate_pop": 24,
+    "nate_int": 14
    },
    "count": 1,
    "inrank": true
@@ -4492,11 +4542,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 44
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c115",
@@ -4523,11 +4571,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 45
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c116",
@@ -4554,11 +4600,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 47
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c117",
@@ -4585,8 +4629,105 @@
    "srcs": [
     "nate_int"
    ],
+   "now": {},
+   "count": 1,
+   "inrank": false
+  },
+  {
+   "id": "c118",
+   "title": "이광수, '대형 사고' 버블 강제 종료? \"얘들아 잘 있어. 잠깐이지만 즐거웠...",
+   "titles": [
+    "이광수, '대형 사고' 버블 강제 종료? \"얘들아 잘 있어. 잠깐이지만 즐거웠..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261208n24872"
+   ],
+   "articles": [
+    {
+     "title": "이광수, '대형 사고' 버블 강제 종료? \"얘들아 잘 있어. 잠깐이지만 즐거웠...",
+     "link": "https://news.nate.com/view/20261208n24872",
+     "media": "마이데일리"
+    }
+   ],
+   "first": "17:10",
+   "last": "17:10",
+   "best": 8,
+   "hours": [
+    "17:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
    "now": {
-    "nate_int": 50
+    "nate_pop": 8,
+    "nate_int": 11
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c119",
+   "title": "\"잊지 못할 거예요\"…김혜수에 푹 빠진 무명 여배우, 대체 얼마나 잘해줬길...",
+   "titles": [
+    "\"잊지 못할 거예요\"…김혜수에 푹 빠진 무명 여배우, 대체 얼마나 잘해줬길..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261208n25476"
+   ],
+   "articles": [
+    {
+     "title": "\"잊지 못할 거예요\"…김혜수에 푹 빠진 무명 여배우, 대체 얼마나 잘해줬길...",
+     "link": "https://news.nate.com/view/20261208n25476",
+     "media": "헤럴드뮤즈"
+    }
+   ],
+   "first": "17:10",
+   "last": "17:10",
+   "best": 11,
+   "hours": [
+    "17:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 11,
+    "nate_int": 15
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c120",
+   "title": "[단독] \"분하고 억울\" JYP 박진영, 구원파설 유튜버 미국까지 쫓았다",
+   "titles": [
+    "[단독] \"분하고 억울\" JYP 박진영, 구원파설 유튜버 미국까지 쫓았다"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261208n26055"
+   ],
+   "articles": [
+    {
+     "title": "[단독] \"분하고 억울\" JYP 박진영, 구원파설 유튜버 미국까지 쫓았다",
+     "link": "https://news.nate.com/view/20261208n26055",
+     "media": "스포츠경향"
+    }
+   ],
+   "first": "17:10",
+   "last": "17:10",
+   "best": 14,
+   "hours": [
+    "17:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 14,
+    "nate_int": 27
    },
    "count": 1,
    "inrank": true
@@ -4720,9 +4861,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "17:10",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-08T16:08:38.489430+09:00",
+ "updated": "2026-12-08T17:10:46.372185+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

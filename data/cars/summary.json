@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:08:43.925245+09:00",
+ "updated": "2026-12-08T17:10:50.427322+09:00",
  "hot": [
   {
    "name": "싼타페",
@@ -20,14 +20,6 @@
    "why": [
     "출시"
    ]
-  },
-  {
-   "name": "렉스턴",
-   "count": 7,
-   "prev": 2,
-   "rise": -13,
-   "moto": false,
-   "why": []
   },
   {
    "name": "모델 Y",
@@ -60,10 +52,18 @@
    ]
   },
   {
-   "name": "GV90",
+   "name": "스포티지",
    "count": 4,
-   "prev": 16,
-   "rise": -14,
+   "prev": 1,
+   "rise": -2,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "렉스턴",
+   "count": 4,
+   "prev": 2,
+   "rise": -13,
    "moto": false,
    "why": []
   },
@@ -84,10 +84,10 @@
    "why": []
   },
   {
-   "name": "스포티지",
+   "name": "GV90",
    "count": 3,
-   "prev": 1,
-   "rise": -2,
+   "prev": 16,
+   "rise": -14,
    "moto": false,
    "why": []
   }

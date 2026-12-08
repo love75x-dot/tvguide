@@ -1,75 +1,111 @@
 {
- "updated": "2026-12-08T21:08:30.503508+09:00",
+ "updated": "2026-12-08T22:10:46.580387+09:00",
  "all": [
   {
-   "name": "유출",
-   "count": 81,
+   "name": "개인정보 유출",
+   "count": 41,
    "items": [
     {
-     "title": "해킹 당한 NHN페이코 ' 개인정보 570만건 유출 ' 서울청이 수사",
-     "link": "https://news.jtbc.co.kr/article/NB12331999?influxDiv=NAVER",
-     "t": "2026-12-08T21:05:00+09:00",
-     "by": "jtbc.co.kr"
+     "title": "현대카드, 가맹점주 개인정보 유출 에 신속 대응…금전 피해 보상한다",
+     "link": "https://www.apnews.kr/news/articleView.html?idxno=3053945",
+     "t": "2026-12-08T22:10:00+09:00",
+     "by": "apnews.kr"
     },
     {
-     "title": "NHN페이코 600만명 개인 정보 유출 …동시다발 해킹 피해 '비상'",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/08/2026120890256.html",
-     "t": "2026-12-08T21:01:00+09:00",
-     "by": "tvchosun.com"
+     "title": "증권가 잇단 개인정보 유출 …경찰, NH투자·삼성증권 내사 착수",
+     "link": "https://www.news1.kr/society/incident-accident/6380373",
+     "t": "2026-12-08T21:13:00+09:00",
+     "by": "news1.kr"
     },
     {
-     "title": "현대카드, 해킹 에 개인정보 80만건 유출 …비로그인 페이지에 '구멍'",
-     "link": "https://www.bloter.net/news/articleView.html?idxno=680766",
-     "t": "2026-12-08T20:59:00+09:00",
-     "by": "bloter.net"
+     "title": "NHN페이코 606만 명 개인정보 유출 …“NHN클라우드 해킹 여파”",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733408&ref=A",
+     "t": "2026-12-08T21:12:00+09:00",
+     "by": "kbs.co.kr"
     },
     {
-     "title": "카드업계까지 번진 침해사고...현대카드 \"가맹점주 정보 유출 정황\"",
-     "link": "https://www.techm.kr/news/articleView.html?idxno=158172",
-     "t": "2026-12-08T20:58:00+09:00",
-     "by": "techm.kr"
+     "title": "경찰, NHN페이코·현대카드 개인정보 유출 사건 수사 착수",
+     "link": "https://www.nocutnews.co.kr/news/6618978?utm_source=naver&utm_medium=article&utm_campaign=20261208204752",
+     "t": "2026-12-08T20:45:00+09:00",
+     "by": "nocutnews.co.kr"
     },
     {
-     "title": "현대카드, 개인정보 80만건 유출 …카드계 첫 사례",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261208205027WCx",
-     "t": "2026-12-08T20:51:00+09:00",
-     "by": "yonhapnewstv.co.kr"
+     "title": "서울경찰청, '606만명 개인정보 유출 ' NHN페이코 해킹 사건 수사 착수",
+     "link": "https://www.dailian.co.kr/news/view/1724822/?sc=Naver",
+     "t": "2026-12-08T20:44:00+09:00",
+     "by": "dailian.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "현대카드",
+   "count": 62,
+   "items": [
+    {
+     "title": "현대카드, 가맹점주 개인정보 유출 에 신속 대응…금전 피해 보상한다",
+     "link": "https://www.apnews.kr/news/articleView.html?idxno=3053945",
+     "t": "2026-12-08T22:10:00+09:00",
+     "by": "apnews.kr"
+    },
+    {
+     "title": "“로그인 없는 페이지서 뚫렸다” 현대카드, 가맹점주 개인정보 80만 건...",
+     "link": "https://sports.donga.com/economy/article/all/20261208/135165602/1",
+     "t": "2026-12-08T21:54:00+09:00",
+     "by": "sports.donga.com"
+    },
+    {
+     "title": "현대카드 80만건 털렸다…금융보안원·예탁원까지 해킹 '속수무책'",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=94791",
+     "t": "2026-12-08T21:46:00+09:00",
+     "by": "the-today.com"
+    },
+    {
+     "title": "현대카드도 뚫렸다…금융권 해킹 피해 '일파만파'",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612080206&t=NN",
+     "t": "2026-12-08T21:44:00+09:00",
+     "by": "wowtv.co.kr"
+    },
+    {
+     "title": "116만 소상공인 정보 털렸다..현대카드·NHN페이코 정보 관리 '구멍'",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123745",
+     "t": "2026-12-08T21:36:00+09:00",
+     "by": "4th.kr"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 70,
+   "count": 69,
    "items": [
     {
-     "title": "호텔 예약하고 밥 먹었을 뿐인데… 해킹 에 '일상생활 동선'도 털려",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/08/2026120890262.html",
-     "t": "2026-12-08T21:07:00+09:00",
-     "by": "tvchosun.com"
+     "title": "NHN페이코 해킹 피해...회원 570만 명 정보 '줄줄'",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612082151417431",
+     "t": "2026-12-08T21:51:00+09:00",
+     "by": "ytn.co.kr"
     },
     {
-     "title": "해킹 당한 NHN페이코 ' 개인정보 570만건 유출 ' 서울청이 수사",
-     "link": "https://news.jtbc.co.kr/article/NB12331999?influxDiv=NAVER",
-     "t": "2026-12-08T21:05:00+09:00",
-     "by": "jtbc.co.kr"
+     "title": "현대카드 80만건 털렸다…금융보안원·예탁원까지 해킹 '속수무책'",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=94791",
+     "t": "2026-12-08T21:46:00+09:00",
+     "by": "the-today.com"
     },
     {
-     "title": "'배터리 기술 심장' 오창 서버 노렸다…전문가들 \"AI로 해킹 했을 것\"",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/08/2026120890260.html",
-     "t": "2026-12-08T21:05:00+09:00",
-     "by": "tvchosun.com"
+     "title": "현대카드도 뚫렸다…금융권 해킹 피해 '일파만파'",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612080206&t=NN",
+     "t": "2026-12-08T21:44:00+09:00",
+     "by": "wowtv.co.kr"
     },
     {
-     "title": "NHN페이코 600만명 개인 정보 유출 …동시다발 해킹 피해 '비상'",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/08/2026120890256.html",
-     "t": "2026-12-08T21:01:00+09:00",
-     "by": "tvchosun.com"
+     "title": "페이코 606만명·현대카드 80만명 정보 유출 …금융권 해킹 비상",
+     "link": "https://www.etoday.co.kr/news/view/2658491",
+     "t": "2026-12-08T21:36:00+09:00",
+     "by": "etoday.co.kr"
     },
     {
-     "title": "현대카드, 해킹 에 개인정보 80만건 유출 …비로그인 페이지에 '구멍'",
-     "link": "https://www.bloter.net/news/articleView.html?idxno=680766",
-     "t": "2026-12-08T20:59:00+09:00",
-     "by": "bloter.net"
+     "title": "AI로 똑똑해진 공장, 해킹에는 더 취약…해커들 공격대상 된 스마트팩토...",
+     "link": "https://www.dongponews.net/news/articleView.html?idxno=62171",
+     "t": "2026-12-08T21:20:00+09:00",
+     "by": "dongponews.net"
     }
    ]
   },
@@ -77,6 +113,24 @@
    "name": "보안",
    "count": 23,
    "items": [
+    {
+     "title": "[천자만필] 보안 붕괴는 국가 붕괴다",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567721",
+     "t": "2026-12-08T21:34:00+09:00",
+     "by": "idaegu.co.kr"
+    },
+    {
+     "title": "AI·양자컴퓨터發 보안 위협 경고…글로벌시장·정부 '촉각'",
+     "link": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80139",
+     "t": "2026-12-08T21:32:00+09:00",
+     "by": "hanyangeconomy.com"
+    },
+    {
+     "title": "제조 현장은 ‘초연결화’ 급속 재편 중인데…기업은 보안 인력 부족, ...",
+     "link": "https://www.khan.co.kr/article/202612082115015",
+     "t": "2026-12-08T21:15:00+09:00",
+     "by": "khan.co.kr"
+    },
     {
      "title": "금융·결제권 '보안 참사'...현대카드 80만·NHN페이코 606만명 정보유출",
      "link": "https://www.newsverse.kr/news/articleView.html?idxno=12184",
@@ -88,24 +142,6 @@
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546455",
      "t": "2026-12-08T20:08:00+09:00",
      "by": "obsnews.co.kr"
-    },
-    {
-     "title": "현대카드 개인정보 유출 …금융권 보안 비상",
-     "link": "https://www.newsis.com/view/NISI20261208_0021560909",
-     "t": "2026-12-08T20:08:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "비트코인 보안 에 초비상! 앤트로픽·오픈AI, 타원곡선 암호화 취약점 발...",
-     "link": "http://coinreaders.com/277019",
-     "t": "2026-12-08T20:02:00+09:00",
-     "by": "coinreaders.com"
-    },
-    {
-     "title": "LG엔솔 사태 ‘남 일 아니다’…삼성·SK 보안 총점검",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612080167",
-     "t": "2026-12-08T19:20:00+09:00",
-     "by": "sentv.co.kr"
     }
    ]
   },
@@ -178,42 +214,6 @@
      "link": "https://www.kmib.co.kr/article/20261208501822",
      "t": "2026-12-08T19:01:00+09:00",
      "by": "kmib.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "결제액 100조",
-   "count": 6,
-   "items": [
-    {
-     "title": "결제액 100조 넘긴 삼성 월렛, ' 갤럭시 재구매'까지 겨냥",
-     "link": "https://www.bloter.net/news/articleView.html?idxno=680761",
-     "t": "2026-12-08T19:17:00+09:00",
-     "by": "bloter.net"
-    },
-    {
-     "title": "삼성 월렛, 연간 결제액 100조 첫 돌파…삼성전자, '투게더 페스타' 프로...",
-     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=770055",
-     "t": "2026-12-08T18:18:00+09:00",
-     "by": "consumernews.co.kr"
-    },
-    {
-     "title": "삼성 월렛, 연간 결제액 100조 돌파… 생활 플랫폼 자리매김",
-     "link": "https://www.fnnews.com/news/202612081813116528",
-     "t": "2026-12-08T18:13:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "삼성월렛, 연간 결제액 100조 돌파…간편결제 사상 최초",
-     "link": "https://www.newstopkorea.com/ko-kr/articles/49599",
-     "t": "2026-12-08T17:42:00+09:00",
-     "by": "newstopkorea.com"
-    },
-    {
-     "title": "삼성 월렛, 국내 간편결제 최초 연간 결제액 100조 원 돌파",
-     "link": "https://www.sportsseoul.com/news/read/1655217?ref=naver",
-     "t": "2026-12-08T17:17:00+09:00",
-     "by": "sportsseoul.com"
     }
    ]
   }

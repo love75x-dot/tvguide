@@ -1,16 +1,16 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-08 21:08 (한국 시간)
+갱신: 2026-12-08 22:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 50건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
-- **독감** (질환·증상, 기사 37건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **혈당** (질환·증상, 기사 49건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **독감** (질환·증상, 기사 36건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈압** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **유산균** (영양제, 기사 25건)
-- **지방간** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용
+- **유산균** (영양제, 기사 24건)
+- **지방간** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용
 - **당뇨** (질환·증상, 기사 14건)
 - **콜레스테롤** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은
 - **단백질** (영양제, 기사 11건)
 - **고혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용, 에 좋은
-- **염증** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용
+- **염증** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
 - **커피** (식품·제철, 기사 9건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **코로나** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은
 - **수면** (운동·생활, 기사 8건) · 많이 다룬 방향: 먹는 법
@@ -18,6 +18,12 @@
 - **감기** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 아침에 먹는 ‘이 음식 ’, 염증 줄인다? 만성 염증 막는 아침 습관 8가지 (kormedi.com) https://kormedi.com/?p=2920296
+- [김해동네방네] 한림면·상동면·대동면·불암동 '사랑의 김장나눔' (gimhaenews.co.kr) http://www.gimhaenews.co.kr/news/articleView.html?idxno=54593
+- 북울산병원 장애인건강주치의 참여 현판 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=588570
+- 미추홀구, 장애인 가구 경제적 피해 예방 위한 민관 협력 강화 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=724869
+- 포항세명기독병원, 심근경색·뇌경색 환자 신속 치료로 일상 복귀 도와 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=632807
+- 인천 남동구, HIV 조기검사·치료 중요성 알리는 예방 캠페인 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2028640
 - ‘최동석과 분쟁’ 박지윤 “밥 한 끼 먹는 것도 버거웠다” (mk.co.kr) https://www.mk.co.kr/article/12229285
 - 41세 클라라, 확 늘어난 새치에 마시는 ‘이 차’⋯ 효과 있을까? (kormedi.com) https://kormedi.com/?p=2920731
 - 건국대병원·분당서울대병원 교수 연구 팀, 미토콘드리아 이식으로 유전... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=215912
@@ -42,9 +48,3 @@
 - 옥천군, 어린이집 동절기 정기 안전점검 착수… 화재·한파 예방 총력 (breaknews.com) http://www.breaknews.com/1257933
 - [12월 8일 병원계 이모저모①]국립암센터, 고려대구로, 서울부민, 전북... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510978874
 - [시민기자] 햇볕·바람이 만든 시래기…맛도 영양도 ‘만점’ (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=8800&key=20261209.22015004663
-- “당뇨 전 단계인데, 과일은 어떻게?”… 사과 너무 좋아하는 사람은? (kormedi.com) https://kormedi.com/?p=2920969
-- 디저트 끊기 어렵다면? 맛있고 건강 하게 만드는 디저트 레시피 5 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71142
-- "성인 3명 중 1명이 앓고 있지만, 자각 못해"...암까지 번지는 '이 병' [... (fnnews.com) https://www.fnnews.com/news/202612071545407400
-- 휴온스엔, 미토콘드리아 조절 기술 도입…관절 건강 소재 개발 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=215877
-- [분석] TPD·mRNA 넘어 CGT·ADC·sdAb…한미약품 항암 R&D '퍼스트 무버' (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=305745
-- TPD·mRNA 넘어 CGT·ADC·sdAb…한미약품 항암 R&D '퍼스트 무버' (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=305745

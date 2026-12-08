@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T21:08:30.503508+09:00",
+ "updated": "2026-12-08T22:10:46.580387+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 50,
+   "count": 49,
    "angles": [
     "부작용",
     "효능",
@@ -46,7 +46,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 37,
+   "count": 36,
    "angles": [
     "에 좋은",
     "부작용",
@@ -130,7 +130,7 @@
   {
    "name": "유산균",
    "kind": "영양제",
-   "count": 25,
+   "count": 24,
    "angles": [],
    "items": [
     {
@@ -168,7 +168,7 @@
   {
    "name": "지방간",
    "kind": "질환·증상",
-   "count": 17,
+   "count": 16,
    "angles": [
     "부작용"
    ],
@@ -365,11 +365,17 @@
   {
    "name": "염증",
    "kind": "질환·증상",
-   "count": 9,
+   "count": 10,
    "angles": [
     "부작용"
    ],
    "items": [
+    {
+     "title": "아침에 먹는 ‘이 음식 ’, 염증 줄인다? 만성 염증 막는 아침 습관 8가지",
+     "link": "https://kormedi.com/?p=2920296",
+     "t": "2026-12-08T22:06:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "“염증물질 먹는 셈”… 의사가 뜯어 말리고 싶다는 ‘식습관’",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802408.html",
@@ -393,12 +399,6 @@
      "link": "https://www.sisajournal.com/news/articleView.html?idxno=396648",
      "t": "2026-12-08T10:10:00+09:00",
      "by": "sisajournal.com"
-    },
-    {
-     "title": "살 빼려고 저탄고지 식단 했는데...잘못 먹음 염증 부른다고?",
-     "link": "https://zdnet.co.kr/view/?no=20261208094124",
-     "t": "2026-12-08T10:05:00+09:00",
-     "by": "zdnet.co.kr"
     }
    ]
   },

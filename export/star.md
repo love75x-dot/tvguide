@@ -1,9 +1,9 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-08 21:08 (한국 시간)
+갱신: 2026-12-08 22:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '시그널2' 조진웅 살고 김혜수x이제훈 절벽에서 '추락'…첫방부터 충... (기사 18건) https://news.nate.com/view/20261207n34935
 - 암 환자 아내에 '커피 관장' 요구 "대장 씻어내자고"…남편의 충격 ... (기사 5건) https://news.nate.com/view/20261207n34385
-- 김유정 '완벽한 드레스 핏'[★포토] (기사 5건) https://news.nate.com/view/20261207n00741
+- 김유정 '완벽한 드레스 핏'[★포토] (기사 6건) https://news.nate.com/view/20261207n00741
 - 950만뷰 터진 카리나 산타걸 의상, 17만원에 정식 판매 결정 (기사 3건) https://news.nate.com/view/20261207n33646
 - 성형 아니었다…48세 이지아, '달라진 인상' 언급 "중안부 줄이는 운동... (기사 3건) https://news.nate.com/view/20261207n35897
 - 송혜교가 1년간 지켜본 공유…"잘되는 데는 이유가 있구나" (걍밍경) (기사 2건) https://news.nate.com/view/20261208n02561
@@ -18,38 +18,38 @@
 - [단독] 트와이스 채영·자이언티, 소속사 '한지붕 살림'···결별설 '... (기사 3건) https://news.nate.com/view/20261208n12065
 - '나솔' 31기 변호사 상철, 37만 유튜버 직접 고소했다…"비주류 멤버라... (기사 2건) https://news.nate.com/view/20261208n14397
 - 최산, 명품 D사 파격 노출→인종차별 논란 해명…"내가 선택한 의상" [라... (기사 1건) https://news.nate.com/view/20261208n17196
-- 김장훈, 이러니 돈을 못 벌지…7만원 티켓 산 관객에 10만원 줬다 "공연 50... (기사 1건) https://news.nate.com/view/20261208n12258
 - "곰국 끓이듯 하던 거 계속해" 나영석, 장사 예능 1%대 굴욕 딛고…단 ... (기사 1건) https://news.nate.com/view/20261208n21577
 - 김혜자, 김혜경 여사 옆 먹먹한 표정…"우리나라 역사 참 슬프다" (기사 1건) https://news.nate.com/view/20261208n21965
+- 에릭남, 전처와 화끈한 이혼 토크…10년 전 추억 회상 (기사 1건) https://news.nate.com/view/20261208n26708
 
 ## 최근 연예 기사
+- [TOP이슈] 뉴진스 해린·혜인 2인 컴백→솔로로…다니엘 근황은? (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE8wVTY1aFZoVEpmdEZxRXlkUC1HUm5VY3VFRGxrNUNFNGR4TnBBZlV5R09VSzJWOVRDS0ZmU3VNc3ltSWc5YlphMXJPVTR6Qk01eDZlcXAwM1hHQU5ZRWpISTZXWWNWUFBkU0hvc2dJSFQ3Zw?oc=5
+- 결혼 25주년 장현성·양희정 부부, 첫 동반 예능서 거침없는 폭로 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE5wNDhiWDg1V3NuaGJDdmtCbkdELVo4WUxEUGk4VTVyUHJHZEZnTmhUZmZoTXVuQzNnN2dxZVhxZGpkQ2RReHpDWmduNnNmeGRlQUhwOU5BRjcwd2IyUGN1Qk5yZ3ZxTV8zd1F1WTVR?oc=5
+- 첫 장면부터 등장한 조진웅 '두번째 시그널' 4%대 출발 (동방일보) https://news.google.com/rss/articles/CBMic0FVX3lxTE5HazZxZnRfTmlWYmpWOWttREpBS2RrSWh2MFRWV2RYRl9qODhPcjhxdVVVcUIwYXU3YWxXdjM4ZVd3bE9sZTNZbThmWkRnSlBWcVZ1aU5tNzZqNEVGTjBXU3JFdlV6OXYwRU5TSVZjRzZTMTA?oc=5
+- "산타걸 카리나 쩔잖아"…러블리즈 진, 결혼 발표 나흘 만에 돌연 사과 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxQaXlPTm1DcDFTckpQdDBRM3hDNU9oNkRXUnFVYVhjdzBWYTFEYl9zdUNicUNSWjl4VUVodmNoMlpXeVRIdGVVM3hXSWtlSmpoalRTZDBhTm1DVzllQ21aRFNKZGVpNVpaRGtDOGZ2cFFrX1NSLTFwajhKOXZ5aXZDekhvczc?oc=5
+- '틈만나면' 카이, 길거리 캐스팅 당해...유재석 "역사에 남는 캐스팅인듯" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmaDR3NE9LWFJGV3R0blhkd1A1RU9vRERPcFZoeHJaLTB3NFdaZ2ZuQVZlUS1ab0h3bGh1S05obnQ4NlUtSGY2ZGR5SHJPcHJNNjY4aWtVM01IaUN6WXgzX2lqd1UwUQ?oc=5
+- 결혼 발표 나흘 만에 돌연 사과문 올린 아이돌 출신 가수, 대체 무슨 일? (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YZW9fQm42UUJodXdsUFMxaWNzNzVVdXg4TXkxUGR5NVVTT2pHVDhiZFcyMTNUdVZxcEVUQm42b3M4QTdEd21TbDRfSGpoeUhFaHJXcXR3?oc=5
+- 김유정 일본 방문 사진 공개…드라마 종영 후 시선 엇갈려 : 연예 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUWWI1cS1pTXNIZnVuNEd4Y1RrdnR5azJzNjVDcXNDMHR6MkhwYUMwVXkyQzJySnJ2cG5lQmpVcDhEYWlGbEVNTUVBZw?oc=5
+- '틈만나면’ 유재석, 세훈의 주황색 사랑에 정준하 소환 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3S083MG1yYjFpVEdSYW1KVWwtRFVnaHhtd3BPdHdTYzgwS2VYOFdiR2Z3VHhsbWVPMUNoRVpqbWlnc2R3b0tqcHNyTFE5UTBiSmJXWnI2UjhzTkV6UlFGUHBadUdIZw?oc=5
+- “조진웅 처음 보자마자…” 두번째 시그널 엇갈린 반응 (한겨레) https://news.google.com/rss/articles/CBMickFVX3lxTE02STRHU0RKSjBDa284Y0dkTnBneHN5UnFTQWJDTFVaUmtkNHlxZFVuUHRRdk0tblN6czZCcndYZlBWUnMtMHBUTnBYbktGSmZLeXVtbUNOaUxTRE5FRXBibHY2eWMxc3RMREV0eDlsRFJVdw?oc=5
+- ‘이선빈♥’ 이광수, 사고 쳤다…’미공개 신메뉴’ 공개하더니→”즐거웠다” 인사 (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE41Wk9iNXlpbjNBVHBBbkRmQkRzbHJMS3dNM0Z1Nkt0MlV3cExTMURNNkxwb2p2S0VRcURLM2sxeFN4UFVHNlUtRkdEUXZxVlRlTXhGLTA2Zm9BQ3p6MVJjTWxHUQ?oc=5
 - 표지훈, 신동엽·전소영과 2026 SBS 연기대상 MC (شبكة تواصل الإخبارية) https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TRWFfaXB1cHNDaW1Pc1NQczlxVGdMTXNCOWVaa0ZyQWJrQlEzdno3NkJVRWxTYkdTV09WZE5paVlzNUtSNklLZnlMQmRTNXdUZUlV?oc=5
 - 김원희·이창훈 공동 MC '마녀들의 수다' 첫 방송…시청률 0.6% (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE5QdG0yaFhjMTlFN3NLOTR1VEtQcUk4ajZsV0ZNUDdobkJPN3ZIOUZwZEYxNklCWGZYa2hGbzJKdWZGRmFxaU5YVExzN1F5R1l4eFZPekJ1Y0dFNG5BdWNEWUg3RWs5aTJScjdYbmNB?oc=5
+- 李대통령 “결혼이나 맞벌이로 소득 늘어도 청년임대주택 재계약 가능” (이투데이) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZHFUMzhEdFJOQTVWY2ZQRkhORW1NREtGMjJQWk81QlZxYXM0UjlsenZrSHVOM0tLNGFYZ0NQT0pORGVadFROSHg4RGxYd0FROTFvVQ?oc=5
 - 알로, 2026 윈터 아틀리에 컬렉션 공개...최초 남성복 컬렉션 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wT3VJS2paSzJ4WS15SVlJOHlvYWU1T3NrRjVMZDB2dElBMXpUZmZXNXBlWWkyZGNiUWVGZnhnUDM2b2lkc25uLW85eDVKa2JNcVZTb1FnU1RpS1dtc2ZyUERkTWdvdw?oc=5
 - 박은영 임신 발표, 성형외과 의사와 결혼 7개월 만…2세 성별은? (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTFBIUVBBNGN2UDdoRGdYMTlUeE0wcTJRdF9mMi1SVWFEdjUyNk05TUVRTXotcWVybzNDdDhUOWhLd1dkQ0dOSmxiaVhBdlJHVGZKVkJyWGtXUUlEd0l0Um5YTGF5ZmF0MDNSLV9yUm9jTQ?oc=5
 - 종영 후에도 4주 연속 화제성 1위…안 꺼진 한국 예능 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XdHNIeDhKcDlZR2dFaWJQUi1NX0tHN2w0Y1Q1N1hIdnU5QXpoelU4NWplSHAxbjJIT0ZIaGV0azdfZWFwX3NGR3dyTDB2dU5PQWFHNFlR?oc=5
 - 유진석, 전혜원에 장서희 경계 당부…“쉽게 볼 상대 아냐” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WOWdyb2Q0ell1eE0zM3pLcFplSXYyUTB1SlBKbDZLVktSZ1o0bEJwOHBOQ3dpTmRCc3pTYVpaTGxWQlk5SEhjZFhDQkxPZ1BQbkNZeGdmdnhYTjVYTGNOQ0dzOG9GUQ?oc=5
 - 러블리즈 진, 결혼 발표 4일만에 사과문...무슨 일? "특정 인물 비하하려는 의도 없었다" (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE1scEZ1OXJFNmVNNVUyM0V3ZHFXdG8wSEFsSlJZMkxtaTZyekFIS0ppN29CZ0FXR1dxd1JhTk5meVk0ckx3UzMyMXFsSGhNbDA?oc=5
-- “조진웅 처음 보자마자…” 두번째 시그널 엇갈린 반응 (한겨레) https://news.google.com/rss/articles/CBMickFVX3lxTE02STRHU0RKSjBDa284Y0dkTnBneHN5UnFTQWJDTFVaUmtkNHlxZFVuUHRRdk0tblN6czZCcndYZlBWUnMtMHBUTnBYbktGSmZLeXVtbUNOaUxTRE5FRXBibHY2eWMxc3RMREV0eDlsRFJVdw?oc=5
+- ‘아는 형님’ 이유리 "드라마 찍으며 ‘아형’ 게스트 확인했다" 고백 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ONkU2TnQtTi0wTHFOUktLdGV1MS11ak1sMG02TkIyTWtDcEpKWFNWZDYxT192OUV3RWc4RnJFbzlWd0pQbHdTOUwtZkY5MWtCeHE2dA?oc=5
 - 韓연예인 사진 들고 와 "이 가방 살래요" 우르르...日도쿄에 뜬 '더현대' (머니투데이) https://news.google.com/rss/articles/CBMiakFVX3lxTE5qX3ExdEt4Vll4Qzktblp4bWQtZklSTkdlSUVJOEJzSFNzbUl4VkJyOTZTQnNzN0NGRTktZGlhYnd4NXZBSzNNcl9rTjZVb05YZnFVVHNhcWZFbnhBWWo5a0xHRW9vcmZFbFHSAW9BVV95cUxOQUNpNkZfdWlVU21jX0otZURvWkNYNGotelpSWl9aZUR6ZFZHdTNIeUFWaTZ3b0hGaEFXVkkzX3JST3dLbDh3blQxd0FnLWpCa0ZFaDNJazllRnN1RzRBazRSUTNtUzlvbk9pZ1A1Tms?oc=5
 - ‘욕망의 덫’ 윤해영, 장서희에 단호한 선 긋기…“더는 필요 없어” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Sblg3Y2p1alJ1SjFQRkZ3UW1WWV94QUJ0Vll2Ymsxd2gwUlV5Z1VDbHJST2RiTWlDQkJHN3ZHQmw3R3hhalFackNQOUg5YllTVUU2SktQWThweGdDMjZ2N2F5aVJ0QQ?oc=5
 - 러블리즈 진, 결혼 발표 나흘 만에 사과…카리나 언급 때문? (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE1HQ3N5ZUg2dmtiX1dnNF9GSWRSM2IyZ3lzUFZpdFA1bnNvRy13bDdHQmptNnkwNXFvT1VuUk1aZG51US1VZUdBeWo0X2FrR0t4TU0xWTBoWjkwM1NYMmc1RVpiZC04N1psdXFuTTZwY0xldEnSAXhBVV95cUxQSHRXVFB2NGtvdjJEOVk3QzZRNmFTaU95ZlNyTU9XYjljamtlTnBEMGdTRkY2NFlvMVI0WmpIMEk5dDlCT0JRZ2VSaWg0SXFsUC1RWXExY3R1R3UwLWJTeXhfZjdCekVXTGp2Ym9RdXAwb1J2N3pFUHA?oc=5
 - 김동현, UFC 파이터서 예능·굿즈 콘텐츠 사업자로 : 연예 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9iUXVYWkpUZWJXSFVwUDZNT19oMTZYVmhRcnc3Tk9fb3NsOUQzZ0drSVM5MUF1MHRmcUFaVGhsOHRZX0VZT1FaUTBoQQ?oc=5
 - [연예리포트] 전도연, 골든글로브 여우주연상 후보…송혜교·공유 신작, BTS 쿠알라룸푸르 공연 (강릉뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTFBRQV9TbTJfa2Z5bGkzeFNTSUNqR0J6aGpGMzkxOWRNaDlvSHkyVk03bmVVX0swTUVJMy1ETWVGMEd4Y1g5NUFuZV9BWFotdmMzbUh5amhUcFlrSFNJX1o3cjREeWtkeGJCUm9lbHpoaw?oc=5
+- 유명 男스타, 예능서 웃음소리로 민폐 논란…“너무 커서 집중 안 돼” [MHN:글로벌] (mhnse.com) https://news.google.com/rss/articles/CBMitAFBVV95cUxQa2lZUWRnWWhqWTE3RjdCS2RfV3JIVlFiTzFwNFRkVlhvWDNLbFFhQjEzeXotQk9UV0xMdmpaVm04dW50ZHJNQ0JjbVB5Vzl4dVlQcWloSnRUZFNna2FEWTJMOXdhV2pucnZ1WVN0ekJ2Rk5pWVotcHJaTFRZYVByU2UxODV1UkhYUGpDRm5QQVBvbFhoR2NzamR5Q05MU3NUNThad3hhUGVrRjNSOUJXTDBjd1g?oc=5
 - 광천별맛김, 예능 프로에 김 제품 소개...7개 언어 자막 통해 글로벌 노출 (머니투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE8zbGZRS1EtSHZNdFpyZktEbTlMN2prcTZ5d0paNm81enBDZjVNMGtMc2sxYmEteTJyb2ZnSDFibG1wWmtTc2dlc2lld283Ri1YYWx2Mm05amZZYXEzazhZbUdyMllzYjRIT3QtTNIBckFVX3lxTFBGR1RHTlpDdE9TdEIzTTlTaERDTEhmMDhkbk1SR2d2Q2tZclZGQ05udzdFenBRVlg0aWtMZjhVVGkydFI5V3paOE0zbm5GbGp5VlNFaTBpakNyV3BrcFhhdmljaVR4WVVTR2h4MkxzZXpIdw?oc=5
-- [포토] 크리스 헴스워스, 번개 몰고 온 토르 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5WTVZyeEZMUHpLa0RUOW5OakxfLU04SmpqZk9fM2JfWHFKMXBHYldkXzZMREYtdDdLUlYwSllpNG5qaUlBOWV2X3JJNlFTYWpzMC1MRW9fV3F0TXVhTThzbEJwUWFHQ0g5TkdjUTZzV0ZGTjVp?oc=5
+- [포토] 크리스 헴스워스, 번개 몰고 온 토르 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xTkNEZWNEOTc0TXd4U1g5dGFmcDY3cGRMUnZqeGNrb3o2Wi11YUpkNGZJSzYwWkNiRFF5R0ZfTjFiVTBkYVppdmtXN2FXZFZKWHk1LUdoR0xWeFRKcDF5eA?oc=5
 - 청주대 김윤식 교수 기획 역사 미스터리 드라마 ‘백제코드: 사리함의 주인’ OTT 공개 (이뉴스투데이) https://news.google.com/rss/articles/CBMicEFVX3lxTFBHZllFVGxKODZtYVo2RkRhUnNzSTQyZHpMcjVpcWF0cVVNUWF1RDg5ZUFIdDB6UEJFX21yMm0xbkFxaUU1cjRiejJjaHMtejhEV0Znb2lLbkxEbDZOWXZkbVRoX2NFazFSN2RlZ1c3WlDSAXRBVV95cUxObUt3ZVZBejZPWEF1bU5hYzhfdEJPd1dUa21LVWJ1MW9LZGFtbzctdDJFZXUxRXJuMl81MDl1QVNuU24zQ1VYOWV2LTk1Ui1wYTdwM2lLd3NlNDlQRDhCNlB0d28yakhmVEZ4aGdfVkIwNE1uZA?oc=5
 - 소피 마르소, 송혜교 만나 "넌 최고"…한·불 첫사랑 아이콘 조우 (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE83WmZRcWpBZVd1clNJdHBUVDA4cWdUZkNUVjEyclQ4eExFZW5keENoN2pia3A1UEZxREMwZnlLYjJmRUwxY2kyWEp2SUVOTGRQSE1rYmJHS1RaUS1feVFRdjJuSUxDMGRTX0E?oc=5
 - DNA 손상시켜 암까지 부르는 '만성염증' 경고 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE5tYWg0ZlZlVXRsZHZJMzhRY0VvS2ZIbXRyZ3dzWUxhWG12X0hxenZyY0FQcHNPLUlzaEdfSE93eTYwX0kxZEJPZWQxNWc3VmRSRGdaOVM1RDRJNnlPUjgxcHpBZlEtZDdsandnNW9B?oc=5
-- 티파니의 결혼 후, 소녀시대 멤버들은 사랑과 가족에 대한 생각을 나눴습니다. (Vietnam.vn) https://news.google.com/rss/articles/CBMipgFBVV95cUxNM1RZVW8wMVY5NlFVb1VMNWJaNXhFMjE4dkptMlhJUFAwR0hZWFFudVVhMUJDcDM0X2hFWTJLM2VmMHJSZURTcDNUemxBTnM0VFk1M1hJMnRLRmFzWGtuQmVnTWd4NXFmTV9hUkNNUjdZZkNTWHBKOXViMWljWjFBQ2RBQ3N5bTRnbkJJT3FjM0RKRTJHSnRzZHp2TTlrWVdhdjZhN2lR?oc=5
-- [포토] 박경림, 닥터 둠 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxQOWl5c21HS0FJQXZxMDBabzBWeTRrQmgyN2hvUWxDbWdsVGF3N2JfejdsV1ZOV1V4ZktSRHZzcmduN3VSWno1cEdJOThzekZScHg3aWNxNDg1dlBDZXZPbjN4S0ZTY1lUVTAyX25ncHpTaDVfcThxWE1GS0FBV0VwQTdxbi0?oc=5
-- [100분 토론] (한국사회복지저널) https://news.google.com/rss/articles/CBMia0FVX3lxTE1HN2pHU2duY3YwNXBRdU5tclAyR19aX3VlMjZvY1NQRTBrZUJ2b1FtMmF1ZDdUaFVyLUstQUxJd1hQU2s0NEVqVzhsZUJQbmFNOTJBQklyUzZabHRoVWxHWFVPRWliNkZ6YVFB?oc=5
-- 엑소 카이·세훈, 헤어롤 던지기로 재능 발견! (한국사회복지저널) https://news.google.com/rss/articles/CBMia0FVX3lxTE90Z0lONlp0MV9oUllGZjRKNkNBRUxHekh5ckdMTkctdTJHODF3NkVxZmJhQzMwMlZ2NUhQM29Mc1hweEJtWHdtWDZRR0gwLWNjNzBwRTNLejFMTkhFOTFYX1k3SkNpb3NrSmMw?oc=5
-- 티빙 2027 드라마, '스터디그룹2'부터 '러브 바이러스'까지 (VDCM) https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHX1Q3T0NHYUdxVTZ3RkNoalhYVXMtWmdDeFh1cnBLaHhKT0VnZldpVnQ2dmE0bXlzalFTZnE3MUVRT2lZNXN0LWo4R0NaZXctT1ZJcmhFRXZnNXowNUJPQXlB?oc=5
-- ‘기프트’ 김우빈 교통사고 후폭풍, 시청률로 통했다…2회 수도권 최고 7.9% 찍었다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEb0xXQ3Q5VEczbk15RzJPNko5ekU0Zk9yaGRDSHYtbmtUUUtHWkRIQS1CSDNWUnlWVTFOVkJJWnVJTS1ZYi11T0dBcDRwZDBhWHljRUt3?oc=5
-- 러블리즈 진, 결혼 발표 나흘만 사과 "행동 더욱 신중했어야"[전문] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5yVThHUlg4NDc5MlRHQURJd19wQTltc0hXX2VMeWdDUWdvYWU0T3R3MTNEajRLRXJDdWYyRkJ1cjJSOGRHcy1uYWl1NGZ0Y0ZMR3gxcmZBTW1ERHYwREctbmdxREpoc01Eai04YmFVLXpvZVU?oc=5
-- 러블리즈 진, 결혼 4일만에 공개 사과했다 "특정 인물 비하 의도 없어" (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE9vLWVraS16TXVyRlEzc21PYTUxZHFsWEFpYmtwUTVseExlUW9nSFc4S3NHOWFUYmtlOXB0LUozNlh4TGQ3MzZETzF5QXg4WS15LVNMZHo3RHVwblpULURCalBONE45YlFPN0NvaV9uVUw?oc=5
-- '두번째 시그널' 견제? '크래시2' 5분 앞당긴 출발로 방어 가능할까 [IZE 포커스] (아이즈(ize)) https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3Q1plVFBYazZrWmtVdWR1OFRUR0IycTRveWp6M1dBa2Q4aHQ4VF8zVGJvYXJzNkd6QjBtTmVfVTZ4VWdwMVFrZU52RndlMDF1TDQ4QnljRE5Ec1ZNSUtXM0pyQndJUdIBakFVX3lxTE5PRjNLeGwtdE5IdEExVmFNbzR1d2NNc19GREhmeEJWdTV4ald3ejd5RWZpbC1wcUJKVTFzY1ZlZlVKSFRydm5ya0pocUVOMVRwcGJDeTFYbEo1YUxydHFTdFlRZFp1eXNycmc?oc=5
-- 솔비 이규한 웨딩화보 공개…내년 4월 비공개 야외 결혼 : 연예 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE05YjhsaGExTGdKTDhvMkVndHZyd3ZaZkVZZE1UN0VPeWJIZTBrb2otRFZPUHhyTWlYT204M0hhVmlWQnBZRHBjUEpaYw?oc=5
-- 카리나 언급 추측 속 “왜곡·인신공격 대응”…러블리즈 진, 결혼 발표 나흘 만에 사과문 (매일경제) https://news.google.com/rss/articles/CBMiV0FVX3lxTE4xU3RhaC1KTUVfTGNUNmpPM05Kb1JrZ1VzN3lDT3NsSEhXM1FoUjlMMDFublVUX3o0ZFYwaklDa042WmduSUZ5V09oZHc1WWNyUE5jVUlOcw?oc=5
-- 문경시, 2026년 자원봉사대회 개최 (국제i저널) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56MEpCU3ZkV3FmZWp1SlVMRzNEeVJ4dDU2ZE5zRV9lNllFak9TY0lxRjNqRkgxYi01am8tR2JNZTF6bm02eUt6QmRwSjYtLWMwdWx0S0tvN1hiNFVtWUtKQXlkZ1lhcEE?oc=5

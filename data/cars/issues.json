@@ -1,78 +1,6 @@
 {
- "updated": "2026-12-08T21:08:30.503508+09:00",
+ "updated": "2026-12-08T22:10:46.580387+09:00",
  "car": [
-  {
-   "name": "지커",
-   "count": 31,
-   "items": [
-    {
-     "title": "고급차 시장까지 중국차 공세… 지커, 내년 신차 3종 투입",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292621&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "t": "2026-12-08T19:01:00+09:00",
-     "by": "ohmynews.com"
-    },
-    {
-     "title": "‘한국 진출’ 中 지커, 내년 고급 하이브리드차 내놓는다",
-     "link": "https://www.seoul.co.kr/news/economy/car/2026/12/08/20261208500302?wlog_tag3=naver",
-     "t": "2026-12-08T18:26:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "[현장] 지커 핵심 인사 3인에게 직접 들은 韓 시장 전략",
-     "link": "https://www.news2day.co.kr/article/20261208500353",
-     "t": "2026-12-08T18:24:00+09:00",
-     "by": "news2day.co.kr"
-    },
-    {
-     "title": "지커, 내년 7GT·9X·8X 신차 3종 출시 ...\"고객 니즈 맞춰 라인업 확대\"",
-     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=770045",
-     "t": "2026-12-08T18:18:00+09:00",
-     "by": "consumernews.co.kr"
-    },
-    {
-     "title": "EV 넘어 PHEV까지… 中 지커, 韓 신차 공세",
-     "link": "https://www.fnnews.com/news/202612081811169896",
-     "t": "2026-12-08T18:12:00+09:00",
-     "by": "fnnews.com"
-    }
-   ]
-  },
-  {
-   "name": "전기차",
-   "count": 29,
-   "items": [
-    {
-     "title": "꾼, CES 2027서 전기차 운영 최적화 AI '일렉트라파일럿' 공개… 미주 전...",
-     "link": "https://kr.aving.net/news/articleView.html?idxno=1817944",
-     "t": "2026-12-08T20:18:00+09:00",
-     "by": "kr.aving.net"
-    },
-    {
-     "title": "“ 전기차 도 아닌데 순식간에 불길” BMW M5 전복 사고에 쏟아진 비판",
-     "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065608511123612",
-     "t": "2026-12-08T19:30:00+09:00",
-     "by": "thedrive.co.kr"
-    },
-    {
-     "title": "아우디, 美에 SUV 공장 신설… 獨공장은 전기차 전환",
-     "link": "https://www.dt.co.kr/article/12099614?ref=naver",
-     "t": "2026-12-08T18:50:00+09:00",
-     "by": "dt.co.kr"
-    },
-    {
-     "title": "中 전기차 맹공에 국산차 흔들…테슬라·BYD 공세에 점유율 비상",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04136086645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-08T18:30:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "中 지커, 내년 신차 3종 출시 …전기차 이어 PHEV도 투입",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081745502600513",
-     "t": "2026-12-08T18:00:00+09:00",
-     "by": "dnews.co.kr"
-    }
-   ]
-  },
   {
    "name": "자율주행",
    "count": 24,
@@ -110,8 +38,116 @@
    ]
   },
   {
+   "name": "지커",
+   "count": 28,
+   "items": [
+    {
+     "title": "고급차 시장까지 중국차 공세… 지커, 내년 신차 3종 투입",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292621&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "t": "2026-12-08T19:01:00+09:00",
+     "by": "ohmynews.com"
+    },
+    {
+     "title": "‘한국 진출’ 中 지커, 내년 고급 하이브리드차 내놓는다",
+     "link": "https://www.seoul.co.kr/news/economy/car/2026/12/08/20261208500302?wlog_tag3=naver",
+     "t": "2026-12-08T18:26:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "[현장] 지커 핵심 인사 3인에게 직접 들은 韓 시장 전략",
+     "link": "https://www.news2day.co.kr/article/20261208500353",
+     "t": "2026-12-08T18:24:00+09:00",
+     "by": "news2day.co.kr"
+    },
+    {
+     "title": "지커, 내년 7GT·9X·8X 신차 3종 출시 ...\"고객 니즈 맞춰 라인업 확대\"",
+     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=770045",
+     "t": "2026-12-08T18:18:00+09:00",
+     "by": "consumernews.co.kr"
+    },
+    {
+     "title": "EV 넘어 PHEV까지… 中 지커, 韓 신차 공세",
+     "link": "https://www.fnnews.com/news/202612081811169896",
+     "t": "2026-12-08T18:12:00+09:00",
+     "by": "fnnews.com"
+    }
+   ]
+  },
+  {
+   "name": "전기차",
+   "count": 27,
+   "items": [
+    {
+     "title": "꾼, CES 2027서 전기차 운영 최적화 AI '일렉트라파일럿' 공개… 미주 전...",
+     "link": "https://kr.aving.net/news/articleView.html?idxno=1817944",
+     "t": "2026-12-08T20:18:00+09:00",
+     "by": "kr.aving.net"
+    },
+    {
+     "title": "“ 전기차 도 아닌데 순식간에 불길” BMW M5 전복 사고에 쏟아진 비판",
+     "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065608511123612",
+     "t": "2026-12-08T19:30:00+09:00",
+     "by": "thedrive.co.kr"
+    },
+    {
+     "title": "아우디, 美에 SUV 공장 신설… 獨공장은 전기차 전환",
+     "link": "https://www.dt.co.kr/article/12099614?ref=naver",
+     "t": "2026-12-08T18:50:00+09:00",
+     "by": "dt.co.kr"
+    },
+    {
+     "title": "中 전기차 맹공에 국산차 흔들…테슬라·BYD 공세에 점유율 비상",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04136086645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-08T18:30:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "中 지커, 내년 신차 3종 출시 …전기차 이어 PHEV도 투입",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081745502600513",
+     "t": "2026-12-08T18:00:00+09:00",
+     "by": "dnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "수출",
+   "count": 22,
+   "items": [
+    {
+     "title": "대구·경북, 축전지 소재·IT 호조에 올 수출 훈풍",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567732",
+     "t": "2026-12-08T21:34:00+09:00",
+     "by": "idaegu.co.kr"
+    },
+    {
+     "title": "[월드 e-브리핑] 중국 11월 수출 30.2%↑…연간 최대 무역흑자 눈앞",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546437",
+     "t": "2026-12-08T20:44:00+09:00",
+     "by": "obsnews.co.kr"
+    },
+    {
+     "title": "2027년 자동차 수출·생산 동반 위축 ‘그림자’",
+     "link": "https://www.segye.com/newsView/20261208515026?OutUrl=naver",
+     "t": "2026-12-08T20:12:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "중국차에 치이고, 현지생산까지… 내년 한국車 ‘수출·생산’ 동반감소",
+     "link": "https://www.dt.co.kr/article/12099615?ref=naver",
+     "t": "2026-12-08T18:50:00+09:00",
+     "by": "dt.co.kr"
+    },
+    {
+     "title": "배터리 소재업계 \"생산세액공제, 직접 환급 필요…수출에도 적용해야\"",
+     "link": "https://www.hankyung.com/article/202612087271i",
+     "t": "2026-12-08T18:26:00+09:00",
+     "by": "hankyung.com"
+    }
+   ]
+  },
+  {
    "name": "엔비디아",
-   "count": 19,
+   "count": 18,
    "items": [
     {
      "title": "엔비디아, 연세대와 6G·AI-RAN 오픈 허브 구축...전 세계 두 대학만 선...",
@@ -142,42 +178,6 @@
      "link": "https://www.thebigdata.co.kr/view.php?ud=202612081319092728d0a8833aad_23",
      "t": "2026-12-08T17:50:00+09:00",
      "by": "thebigdata.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "수출",
-   "count": 22,
-   "items": [
-    {
-     "title": "[월드 e-브리핑] 중국 11월 수출 30.2%↑…연간 최대 무역흑자 눈앞",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546437",
-     "t": "2026-12-08T20:44:00+09:00",
-     "by": "obsnews.co.kr"
-    },
-    {
-     "title": "2027년 자동차 수출·생산 동반 위축 ‘그림자’",
-     "link": "https://www.segye.com/newsView/20261208515026?OutUrl=naver",
-     "t": "2026-12-08T20:12:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "중국차에 치이고, 현지생산까지… 내년 한국車 ‘수출·생산’ 동반감소",
-     "link": "https://www.dt.co.kr/article/12099615?ref=naver",
-     "t": "2026-12-08T18:50:00+09:00",
-     "by": "dt.co.kr"
-    },
-    {
-     "title": "배터리 소재업계 \"생산세액공제, 직접 환급 필요…수출에도 적용해야\"",
-     "link": "https://www.hankyung.com/article/202612087271i",
-     "t": "2026-12-08T18:26:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "잘나가는 수출·말라가는 내수…韓 완성차, 내년이 갈림길?",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905999",
-     "t": "2026-12-08T18:24:00+09:00",
-     "by": "newsworks.co.kr"
     }
    ]
   },
@@ -221,8 +221,20 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 27,
+   "count": 28,
    "items": [
+    {
+     "title": "음주운전 승용차, 신호 대기 오토바이 추돌.. 40대 부상",
+     "link": "https://www.ubc.co.kr/news/28750/",
+     "t": "2026-12-08T21:30:00+09:00",
+     "by": "ubc.co.kr"
+    },
+    {
+     "title": "만취 운전자가 배달 오토바이 들이받아",
+     "link": "https://www.usmbc.co.kr/NewsArticle/877765",
+     "t": "2026-12-08T21:12:00+09:00",
+     "by": "usmbc.co.kr"
+    },
     {
      "title": "울산 40대 女 음주운전하다 오토바이 '쾅'…\"면허취소 수준\"",
      "link": "https://www.news1.kr/local/ulsan/6380086",
@@ -240,18 +252,6 @@
      "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2455515",
      "t": "2026-12-08T14:50:00+09:00",
      "by": "ccdailynews.com"
-    },
-    {
-     "title": "이란, 47년 만에 女 오토바이 면허 허용…\"히잡은 써야\"",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=03116006645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-08T14:29:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "달리는 차량과 순찰차에 돌 던진 부산 60대… 오토바이 운전자 둔기 폭행...",
-     "link": "https://www.dt.co.kr/article/12099398?ref=naver",
-     "t": "2026-12-07T22:48:00+09:00",
-     "by": "dt.co.kr"
     }
    ]
   },

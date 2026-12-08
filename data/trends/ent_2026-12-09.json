@@ -18,7 +18,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 1,
    "hours": [
     "00:10",
@@ -29,15 +29,16 @@
     "04:10",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 18,
-    "nate_int": 18
+    "nate_pop": 29,
+    "nate_int": 32
    },
    "count": 1,
    "inrank": true
@@ -59,7 +60,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 2,
    "hours": [
     "00:10",
@@ -70,15 +71,16 @@
     "04:10",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 15,
-    "nate_int": 14
+    "nate_pop": 28,
+    "nate_int": 31
    },
    "count": 1,
    "inrank": true
@@ -89,12 +91,20 @@
    "titles": [
     "[속보] 뉴진스 새 앨범, 민지·하니 없다···해린·혜인 둘만",
     "민지는 배우·하니는 솔로…'완전체 불발' 뉴진스 2인조 컴백에 팬들도 갑...",
-    "'거의 해체수순'…뉴진스 2인 컴백에 엇갈린 반응"
+    "'거의 해체수순'…뉴진스 2인 컴백에 엇갈린 반응",
+    "[단독]뉴진스 민지, 배우로 새 출발…첫 작품은 '서울예전'",
+    "'올리비아 핫세' 닮은 꼴 뉴진스 민지, 배우로 전향…3년 전 발언 재조명",
+    "\"연기요\" 했던 민지, 3년 만에 배우로…뉴진스, 각자의 길로",
+    "뉴진스 민지, 연기 도전 암시 있었다 \"안 해본 거 해보고파\"[스타이슈]"
    ],
    "links": [
     "https://news.nate.com/view/20261208n18869",
     "https://news.nate.com/view/20261208n24756",
-    "https://news.nate.com/view/20261209n02930"
+    "https://news.nate.com/view/20261209n02930",
+    "https://news.nate.com/view/20261209n03568",
+    "https://news.nate.com/view/20261209n03186",
+    "https://news.nate.com/view/20261208n33124",
+    "https://news.nate.com/view/20261208n33812"
    ],
    "articles": [
     {
@@ -111,11 +121,31 @@
      "title": "'거의 해체수순'…뉴진스 2인 컴백에 엇갈린 반응",
      "link": "https://news.nate.com/view/20261209n02930",
      "media": "bnt뉴스"
+    },
+    {
+     "title": "[단독]뉴진스 민지, 배우로 새 출발…첫 작품은 '서울예전'",
+     "link": "https://news.nate.com/view/20261209n03568",
+     "media": "마이데일리"
+    },
+    {
+     "title": "'올리비아 핫세' 닮은 꼴 뉴진스 민지, 배우로 전향…3년 전 발언 재조명",
+     "link": "https://news.nate.com/view/20261209n03186",
+     "media": "OSEN"
+    },
+    {
+     "title": "\"연기요\" 했던 민지, 3년 만에 배우로…뉴진스, 각자의 길로",
+     "link": "https://news.nate.com/view/20261208n33124",
+     "media": "MK스포츠"
+    },
+    {
+     "title": "뉴진스 민지, 연기 도전 암시 있었다 \"안 해본 거 해보고파\"[스타이슈]",
+     "link": "https://news.nate.com/view/20261208n33812",
+     "media": "스타뉴스"
     }
    ],
    "first": "00:10",
-   "last": "07:08",
-   "best": 3,
+   "last": "08:10",
+   "best": 1,
    "hours": [
     "00:10",
     "01:10",
@@ -125,17 +155,18 @@
     "04:10",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 6,
-    "nate_int": 3
+    "nate_pop": 1,
+    "nate_int": 2
    },
-   "count": 3,
+   "count": 7,
    "inrank": true
   },
   {
@@ -171,11 +202,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 42
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c5",
@@ -188,7 +217,8 @@
     "'동상이몽2' 장현성·양희정 아들 근황, 한양대vs경희대 '엄친아'",
     "장항준♥김은희 \"절친 장현성, 5번 이상 죽여\" 고인 페르소나 (동상이몽2)",
     "장현성, '임수정 닮은' 예대 여신 ♥아내 공개…알고 보니 양택조 딸 \"너무...",
-    "장현성♥양희정, 각방 생활 고백 \"같이 누웠는데 어색해\" ('동상이몽2')[셀..."
+    "장현성♥양희정, 각방 생활 고백 \"같이 누웠는데 어색해\" ('동상이몽2')[셀...",
+    "'장현성 아내' 양희정, 두 아들 키우고 무기력…\"벌레 같은 삶 살아\" [동..."
    ],
    "links": [
     "https://news.nate.com/view/20261208n36273",
@@ -198,7 +228,8 @@
     "https://news.nate.com/view/20261208n36177",
     "https://news.nate.com/view/20261208n36508",
     "https://news.nate.com/view/20261209n00706",
-    "https://news.nate.com/view/20261209n03223"
+    "https://news.nate.com/view/20261209n03223",
+    "https://news.nate.com/view/20261209n03196"
    ],
    "articles": [
     {
@@ -240,10 +271,15 @@
      "title": "장현성♥양희정, 각방 생활 고백 \"같이 누웠는데 어색해\" ('동상이몽2')[셀...",
      "link": "https://news.nate.com/view/20261209n03223",
      "media": "셀럽미디어"
+    },
+    {
+     "title": "'장현성 아내' 양희정, 두 아들 키우고 무기력…\"벌레 같은 삶 살아\" [동...",
+     "link": "https://news.nate.com/view/20261209n03196",
+     "media": "스타뉴스"
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 2,
    "hours": [
     "00:10",
@@ -254,17 +290,18 @@
     "04:10",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 7,
-    "nate_int": 5
+    "nate_pop": 16,
+    "nate_int": 15
    },
-   "count": 8,
+   "count": 9,
    "inrank": true
   },
   {
@@ -298,7 +335,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 6,
    "hours": [
     "00:10",
@@ -309,15 +346,16 @@
     "04:10",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 27
+    "nate_pop": 25,
+    "nate_int": 26
    },
    "count": 3,
    "inrank": true
@@ -353,7 +391,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 3,
    "hours": [
     "00:10",
@@ -364,15 +402,16 @@
     "04:10",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 11
+    "nate_pop": 23,
+    "nate_int": 20
    },
    "count": 3,
    "inrank": true
@@ -394,7 +433,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 7,
    "hours": [
     "00:10",
@@ -405,15 +444,15 @@
     "04:10",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 24,
-    "nate_int": 25
+    "nate_int": 39
    },
    "count": 1,
    "inrank": true
@@ -423,11 +462,13 @@
    "title": "김해준♥김승혜, 결혼 2년만에 낳은 '첫 딸 얼굴'에 깜짝…\"아빠 판박이\" ...",
    "titles": [
     "김해준♥김승혜, 결혼 2년만에 낳은 '첫 딸 얼굴'에 깜짝…\"아빠 판박이\" ...",
-    "'케데헌' 이재, ♥샘김과 거리서 입맞춤 포착…깜짝 결혼 후 달달한 신혼 ..."
+    "'케데헌' 이재, ♥샘김과 거리서 입맞춤 포착…깜짝 결혼 후 달달한 신혼 ...",
+    "'살림남' 끝났지만, 이민우♥이아미 아빠 판박이 딸 벌써 돌맞이…두 딸 근..."
    ],
    "links": [
     "https://news.nate.com/view/20261208n32398",
-    "https://news.nate.com/view/20261208n18885"
+    "https://news.nate.com/view/20261208n18885",
+    "https://news.nate.com/view/20261209n03605"
    ],
    "articles": [
     {
@@ -439,10 +480,15 @@
      "title": "'케데헌' 이재, ♥샘김과 거리서 입맞춤 포착…깜짝 결혼 후 달달한 신혼 ...",
      "link": "https://news.nate.com/view/20261208n18885",
      "media": "스타뉴스"
+    },
+    {
+     "title": "'살림남' 끝났지만, 이민우♥이아미 아빠 판박이 딸 벌써 돌맞이…두 딸 근...",
+     "link": "https://news.nate.com/view/20261209n03605",
+     "media": "뉴스엔"
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 11,
    "hours": [
     "00:10",
@@ -453,16 +499,17 @@
     "04:10",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 33
+    "nate_int": 38
    },
-   "count": 2,
+   "count": 3,
    "inrank": true
   },
   {
@@ -506,11 +553,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 39
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c11",
@@ -529,7 +574,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 4,
    "hours": [
     "00:10",
@@ -540,15 +585,16 @@
     "04:10",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 16,
-    "nate_int": 16
+    "nate_pop": 19,
+    "nate_int": 21
    },
    "count": 1,
    "inrank": true
@@ -653,7 +699,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 11,
    "hours": [
     "00:10",
@@ -664,15 +710,16 @@
     "04:10",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 26
+    "nate_pop": 24,
+    "nate_int": 30
    },
    "count": 1,
    "inrank": true
@@ -694,7 +741,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 13,
    "hours": [
     "00:10",
@@ -704,14 +751,15 @@
     "03:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 30
+    "nate_int": 35
    },
    "count": 1,
    "inrank": true
@@ -733,7 +781,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 15,
    "hours": [
     "00:10",
@@ -744,14 +792,15 @@
     "04:10",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 40
+    "nate_int": 43
    },
    "count": 1,
    "inrank": true
@@ -773,7 +822,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 3,
    "hours": [
     "00:10",
@@ -784,15 +833,16 @@
     "04:10",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 12,
-    "nate_int": 13
+    "nate_pop": 17,
+    "nate_int": 17
    },
    "count": 1,
    "inrank": true
@@ -836,12 +886,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_pop": 30,
-    "nate_int": 41
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c19",
@@ -874,7 +921,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 20,
    "hours": [
     "00:10",
@@ -884,14 +931,15 @@
     "03:08",
     "04:10",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 29
+    "nate_int": 28
    },
    "count": 3,
    "inrank": true
@@ -930,11 +978,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 32
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c21",
@@ -953,7 +999,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 15,
    "hours": [
     "00:10",
@@ -964,15 +1010,15 @@
     "04:10",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 27,
-    "nate_int": 28
+    "nate_int": 34
    },
    "count": 1,
    "inrank": true
@@ -1011,11 +1057,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 35
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c23",
@@ -1113,7 +1157,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 11,
    "hours": [
     "00:10",
@@ -1124,15 +1168,16 @@
     "04:10",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 19,
-    "nate_int": 23
+    "nate_pop": 27,
+    "nate_int": 36
    },
    "count": 2,
    "inrank": true
@@ -1154,7 +1199,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 14,
    "hours": [
     "00:10",
@@ -1165,15 +1210,16 @@
     "04:10",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 21
+    "nate_pop": 26,
+    "nate_int": 25
    },
    "count": 1,
    "inrank": true
@@ -1241,7 +1287,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 5,
    "hours": [
     "00:10",
@@ -1252,15 +1298,16 @@
     "04:10",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 6
+    "nate_pop": 6,
+    "nate_int": 5
    },
    "count": 3,
    "inrank": true
@@ -1282,7 +1329,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 6,
    "hours": [
     "00:10",
@@ -1293,15 +1340,16 @@
     "04:10",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 17,
-    "nate_int": 15
+    "nate_pop": 18,
+    "nate_int": 19
    },
    "count": 1,
    "inrank": true
@@ -1335,11 +1383,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 49
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c31",
@@ -1375,11 +1421,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 45
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c32",
@@ -1405,7 +1449,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 1,
    "hours": [
     "00:10",
@@ -1416,15 +1460,16 @@
     "04:10",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 2,
-    "nate_int": 2
+    "nate_pop": 3,
+    "nate_int": 3
    },
    "count": 2,
    "inrank": true
@@ -1446,7 +1491,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 20,
    "hours": [
     "00:10",
@@ -1457,15 +1502,16 @@
     "04:10",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 22
+    "nate_pop": 22,
+    "nate_int": 29
    },
    "count": 1,
    "inrank": true
@@ -1559,11 +1605,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 38
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c37",
@@ -1641,7 +1685,7 @@
     }
    ],
    "first": "01:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 4,
    "hours": [
     "01:10",
@@ -1651,15 +1695,16 @@
     "04:10",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 9
+    "nate_pop": 15,
+    "nate_int": 16
    },
    "count": 1,
    "inrank": true
@@ -1788,11 +1833,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 46
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c44",
@@ -1986,17 +2029,18 @@
     }
    ],
    "first": "07:08",
-   "last": "07:08",
+   "last": "08:10",
    "best": 1,
    "hours": [
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 1,
+    "nate_pop": 2,
     "nate_int": 1
    },
    "count": 1,
@@ -2026,18 +2070,19 @@
     }
    ],
    "first": "07:08",
-   "last": "07:08",
+   "last": "08:10",
    "best": 3,
    "hours": [
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3,
-    "nate_int": 20
+    "nate_pop": 4,
+    "nate_int": 4
    },
    "count": 2,
    "inrank": true
@@ -2046,33 +2091,41 @@
    "id": "c52",
    "title": "47세 정경미, 7세 늦둥이 딸 생각에 울컥 \"70세까지 일해야 대학 보내\" (정...",
    "titles": [
-    "47세 정경미, 7세 늦둥이 딸 생각에 울컥 \"70세까지 일해야 대학 보내\" (정..."
+    "47세 정경미, 7세 늦둥이 딸 생각에 울컥 \"70세까지 일해야 대학 보내\" (정...",
+    "'47세' 정경미, 63.5kg 충격적 몸무게 공개…\"완전히 비만\" (정경미 테레..."
    ],
    "links": [
-    "https://news.nate.com/view/20261209n02331"
+    "https://news.nate.com/view/20261209n02331",
+    "https://news.nate.com/view/20261209n03430"
    ],
    "articles": [
     {
      "title": "47세 정경미, 7세 늦둥이 딸 생각에 울컥 \"70세까지 일해야 대학 보내\" (정...",
      "link": "https://news.nate.com/view/20261209n02331",
      "media": "엑스포츠뉴스"
+    },
+    {
+     "title": "'47세' 정경미, 63.5kg 충격적 몸무게 공개…\"완전히 비만\" (정경미 테레...",
+     "link": "https://news.nate.com/view/20261209n03430",
+     "media": "엑스포츠뉴스"
     }
    ],
    "first": "07:08",
-   "last": "07:08",
+   "last": "08:10",
    "best": 7,
    "hours": [
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
+    "nate_pop": 7,
     "nate_int": 7
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -2092,10 +2145,11 @@
     }
    ],
    "first": "07:08",
-   "last": "07:08",
+   "last": "08:10",
    "best": 8,
    "hours": [
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
@@ -2103,7 +2157,7 @@
    ],
    "now": {
     "nate_pop": 10,
-    "nate_int": 8
+    "nate_int": 9
    },
    "count": 1,
    "inrank": true
@@ -2125,17 +2179,18 @@
     }
    ],
    "first": "07:08",
-   "last": "07:08",
-   "best": 11,
+   "last": "08:10",
+   "best": 8,
    "hours": [
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
+    "nate_pop": 8,
     "nate_int": 12
    },
    "count": 1,
@@ -2166,8 +2221,238 @@
    "srcs": [
     "nate_int"
    ],
+   "now": {},
+   "count": 1,
+   "inrank": false
+  },
+  {
+   "id": "c56",
+   "title": "\"히밥이 광고비 5000만 원 요구했다\" 자영업자 폭로, 소속사 대표 직접...",
+   "titles": [
+    "\"히밥이 광고비 5000만 원 요구했다\" 자영업자 폭로, 소속사 대표 직접..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261209n01281"
+   ],
+   "articles": [
+    {
+     "title": "\"히밥이 광고비 5000만 원 요구했다\" 자영업자 폭로, 소속사 대표 직접...",
+     "link": "https://news.nate.com/view/20261209n01281",
+     "media": "마이데일리"
+    }
+   ],
+   "first": "08:10",
+   "last": "08:10",
+   "best": 5,
+   "hours": [
+    "08:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
    "now": {
-    "nate_int": 48
+    "nate_pop": 5,
+    "nate_int": 6
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c57",
+   "title": "\"개그맨 김기수 맞아?\" 용인에서 1인 미용실 운영하는 근황…헤메코도 깜짝",
+   "titles": [
+    "\"개그맨 김기수 맞아?\" 용인에서 1인 미용실 운영하는 근황…헤메코도 깜짝"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261209n03477"
+   ],
+   "articles": [
+    {
+     "title": "\"개그맨 김기수 맞아?\" 용인에서 1인 미용실 운영하는 근황…헤메코도 깜짝",
+     "link": "https://news.nate.com/view/20261209n03477",
+     "media": "마이데일리"
+    }
+   ],
+   "first": "08:10",
+   "last": "08:10",
+   "best": 9,
+   "hours": [
+    "08:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 9,
+    "nate_int": 13
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c58",
+   "title": "'임신' 박은영, 의사 남편과 방배동 이사…롯데타워 보이는 신혼집 최초 공...",
+   "titles": [
+    "'임신' 박은영, 의사 남편과 방배동 이사…롯데타워 보이는 신혼집 최초 공...",
+    "'의사♥' 박은영, 임신 발표하자마자 '냉부' 회식…윤남노도 축하"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261209n03838",
+    "https://news.nate.com/view/20261208n19679"
+   ],
+   "articles": [
+    {
+     "title": "'임신' 박은영, 의사 남편과 방배동 이사…롯데타워 보이는 신혼집 최초 공...",
+     "link": "https://news.nate.com/view/20261209n03838",
+     "media": "뉴스엔"
+    },
+    {
+     "title": "'의사♥' 박은영, 임신 발표하자마자 '냉부' 회식…윤남노도 축하",
+     "link": "https://news.nate.com/view/20261208n19679",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "08:10",
+   "last": "08:10",
+   "best": 10,
+   "hours": [
+    "08:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 11,
+    "nate_int": 10
+   },
+   "count": 2,
+   "inrank": true
+  },
+  {
+   "id": "c59",
+   "title": "성동일, 하정우 때문에 소맥 끊더니…\"와인만 한 번에 120병 구매\"",
+   "titles": [
+    "성동일, 하정우 때문에 소맥 끊더니…\"와인만 한 번에 120병 구매\""
+   ],
+   "links": [
+    "https://news.nate.com/view/20261209n03488"
+   ],
+   "articles": [
+    {
+     "title": "성동일, 하정우 때문에 소맥 끊더니…\"와인만 한 번에 120병 구매\"",
+     "link": "https://news.nate.com/view/20261209n03488",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "08:10",
+   "last": "08:10",
+   "best": 11,
+   "hours": [
+    "08:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 13,
+    "nate_int": 11
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c60",
+   "title": "신민아♥김우빈, 10년 열애+1년 부부…여태 이런 것도 못 해 봤어?",
+   "titles": [
+    "신민아♥김우빈, 10년 열애+1년 부부…여태 이런 것도 못 해 봤어?"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261209n03162"
+   ],
+   "articles": [
+    {
+     "title": "신민아♥김우빈, 10년 열애+1년 부부…여태 이런 것도 못 해 봤어?",
+     "link": "https://news.nate.com/view/20261209n03162",
+     "media": "마이데일리"
+    }
+   ],
+   "first": "08:10",
+   "last": "08:10",
+   "best": 40,
+   "hours": [
+    "08:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 40
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c61",
+   "title": "'4월 출산' 박은영 부부, 침실은 함께, 화장실은 따로…이유는 청결",
+   "titles": [
+    "'4월 출산' 박은영 부부, 침실은 함께, 화장실은 따로…이유는 청결"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261209n03862"
+   ],
+   "articles": [
+    {
+     "title": "'4월 출산' 박은영 부부, 침실은 함께, 화장실은 따로…이유는 청결",
+     "link": "https://news.nate.com/view/20261209n03862",
+     "media": "MK스포츠"
+    }
+   ],
+   "first": "08:10",
+   "last": "08:10",
+   "best": 45,
+   "hours": [
+    "08:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 45
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c62",
+   "title": "20살 딸 위치추적 엄마 \"모텔로 뜨는데 거기 갔니?\" 수시로 감시 (이호선 ...",
+   "titles": [
+    "20살 딸 위치추적 엄마 \"모텔로 뜨는데 거기 갔니?\" 수시로 감시 (이호선 ..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261209n03088"
+   ],
+   "articles": [
+    {
+     "title": "20살 딸 위치추적 엄마 \"모텔로 뜨는데 거기 갔니?\" 수시로 감시 (이호선 ...",
+     "link": "https://news.nate.com/view/20261209n03088",
+     "media": "뉴스엔"
+    }
+   ],
+   "first": "08:10",
+   "last": "08:10",
+   "best": 47,
+   "hours": [
+    "08:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 47
    },
    "count": 1,
    "inrank": true
@@ -2245,9 +2530,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "08:10",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-09T07:08:26.331088+09:00",
+ "updated": "2026-12-09T08:10:34.219486+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

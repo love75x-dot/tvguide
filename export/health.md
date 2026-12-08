@@ -1,23 +1,39 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-09 07:08 (한국 시간)
+갱신: 2026-12-09 08:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 51건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
-- **독감** (질환·증상, 기사 36건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **혈당** (질환·증상, 기사 50건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **독감** (질환·증상, 기사 37건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈압** (질환·증상, 기사 29건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **유산균** (영양제, 기사 23건)
 - **지방간** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용
 - **콜레스테롤** (질환·증상, 기사 15건) · 많이 다룬 방향: 에 좋은
 - **당뇨** (질환·증상, 기사 13건)
 - **염증** (질환·증상, 기사 12건) · 많이 다룬 방향: 먹는 법, 부작용
-- **단백질** (영양제, 기사 11건)
 - **고혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용, 에 좋은
+- **단백질** (영양제, 기사 10건)
 - **커피** (식품·제철, 기사 10건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **수면** (운동·생활, 기사 8건) · 많이 다룬 방향: 먹는 법
 - **코로나** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
-- **다이어트** (운동·생활, 기사 5건)
+- **다이어트** (운동·생활, 기사 6건)
 - **유방암** (질환·증상, 기사 5건)
 
 ## 최근 24시간 건강 소식
+- 식약처, 영유아 RSV 예방 항체의약품 개발 가이드라인 제정 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10963299?ref=naver
+- 겨울철 부족한 비타민은 '알록달록' 파프리카로 채우세요…가격 30% 뚝 (mbn.co.kr) http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5235310
+- P&K피부임상연구센타, 인체적용시험 확대…해외 출시도 지원 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=423701
+- 폐경 전후 여성의 비만치료…위고비 체중감량 효과는 달라질까 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=423700
+- 이틀 만에 끝난 "부채 다이어트 "…CJ대한통운, 결산일에 CP 2천억 상환 후... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=230943
+- "치매 한방 치료 과학적 근거 쌓는 중… 환자들의 '지푸라기' 되어 줄 것... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/08/2026120801767.html
+- 반려견 디엔에이(DNA)에 새겨진 노화 흔적, 몸집·성별 따라 다르다 (newsam.co.kr) https://www.newsam.co.kr/news/article.html?no=44661
+- 용인특례시 수지구보건소, 지역사회 건강증진사업 2관왕…복지부 장관... (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=448392
+- 버려지던 ‘억센 식방풍’, 건강·가공 식품으로 농가 소득 높인다 (newsam.co.kr) https://www.newsam.co.kr/news/article.html?no=44660
+- 이영자, 건강 이상 고백 "'전참시' 촬영하다 삐끗..허리디스크 3기였다... (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-09/202612090100054880004157
+- 中 아센티지파마, 세계 최대 혈액학회서 30건 연구 성과 내놓는다 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=423696
+- 아파도 참고 넘기는 어르신들의 건강 고민…부산힘찬병원이 살폈다 (sportschosun.com) https://www.sportschosun.com/life/2026-12-09/202612090100054840004155
+- [예산소식] 군보건소, 겨울철 심뇌혈관질환 예방·건강 관리 당부 외 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1433518
+- 담수식물 ‘대가래’에서 피부 미백 효능 확인…멜라닌 생성량 약 24% 감... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10963239?ref=naver
+- 강원도 70㎝↑ '눈 폭탄'·전국 비 소식…집에서 할 수 있는 목감기 개선... (dailian.co.kr) https://www.dailian.co.kr/news/view/1724832/?sc=Naver
+- LA 카운티 독감 환자 급증.. 응급실 방문 환자 8% 증가 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512021
 - 경유차 검은 매연, 검게 탄 고기에 있는 발암물질 ‘PAH’ (weekly.donga.com) https://weekly.donga.com/3/all/11/6493852/1
 - “AI 추천 영양제 먹었다가 부정맥 겪었어요” (weekly.donga.com) https://weekly.donga.com/3/all/11/6492628/1
 - “몸속 염증 늘면 근육도 녹는다”⋯의사가 ‘주 2회’ 꼭 먹으라는 음... (kormedi.com) https://kormedi.com/?p=2920553
@@ -32,19 +48,3 @@
 - [100세건강]술자리 뒤 발가락 '욱신'…통풍, 맥주만 피하면 될까 (news1.kr) https://www.news1.kr/bio/welfare-medical/6380334
 - 선택지 넓어진 대장염 치료…임상 승부처 '순응도·안전성' (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172437&ref=naverpc
 - 동대문구, 서울시 ‘통합돌봄 건강장수센터’ 우수기관 선정…어르신 5... (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065561307931661
-- “부딪힌 적도 없는데” 눈 주위 멍든 20개월 아기⋯암 4기 진단 (kormedi.com) https://kormedi.com/?p=2919864
-- 노쇠 막으려면 '양'만큼 '비율' 중요…탄·단·지 균형 깨지면 위험 5.6배 (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=396652
-- [바이오유럽] 큐피크바이오 "일본 마루호·코디아와 잇단 연구개발 계약... (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336347
-- 명지대, 군안전보건연구센터 개소 (naeil.com) https://www.naeil.com/news/read/611659?ref=naver
-- “감기약 먹고 맥주 마셔도 될까?” 계속 물으니 달라진 ‘AI 답변’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802514.html
-- 마운자로 독주 속 국산 에페 가세…비만치료제 시장 경쟁 공식 바뀐다 (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336344
-- "영아 입원부담 감소…'엔플론시아', RSV 예방 가치 확인" (dailypharm.com) https://www.dailypharm.com/user/news/345456?REFERER=NP
-- 담수식물 '대가래'서 피부 미백 효능 발견…멜라닌 생성 24% 억제 (newsis.com) https://www.newsis.com/view/NISX20261208_0003900767
-- 겨울철 소아청소년 ‘비타민D 결핍’ 주의…“햇빛·식단으로 챙기세요... (dt.co.kr) https://www.dt.co.kr/article/12099623?ref=naver
-- 당뇨병은 혈당 이 전부가 아니다 (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416177
-- 암 생존자 심혈관 질환 위험 예측 모델, 암종·치료 따라 달라야 (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=415938
-- 다국적제약 사회공헌 환자 이동권부터 질환 인식 개선까지 '눈길' (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3018428
-- 면역질환 경구제 새 표적 STAT6 주목 (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416147
-- 독감 비급여 주사비 5년새 5배·보험금 3년새 33배…가격 공개로 처방 바... (apsk.co.kr) https://www.apsk.co.kr/news/articleView.html?idxno=541284
-- 킨텔레스, 궤양성 대장염 치료서 증상 넘어 내시경적 관해 주목 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551009
-- 미토콘드리아 이식…유전성 난청 치료 가능성 제시 (dailymedi.com) https://dailymedi.com/news/news_view.php?wr_id=943469

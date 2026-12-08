@@ -1,34 +1,34 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-09 07:08 (한국 시간)
+갱신: 2026-12-09 08:10 (한국 시간)
 ## 지금 이슈
 1. **경기남부광역철도** (언론사 16곳)
+   - 안철수·김보석, GTX-D 연계해 야탑도촌역 신설 추진…"이번 기회 놓쳐선... https://www.tournews21.com/news/articleView.html?idxno=150128
+   - [연합뉴스 이 시각 헤드라인] - 07:30 https://www.yna.co.kr/view/AKR20261209015700011?input=1195m
    - '동탄만 뜨는 줄 알았는데'…1년 새 집값 2억 넘게 뛴 동네 [주간이집] https://www.hankyung.com/article/2026120860356
-   - [오늘 부동산] 코레일· 철도 노조, 평행선…타결 불발 시 10일 총파업 https://www.dailian.co.kr/news/view/1724704/?sc=Naver
-   - "20년 만에 지하철 온다" 일산 식사동·풍동, 10년째 집값 제자리 벗어난... https://realty.chosun.com/site/data/html_dir/2026/12/08/2026120802674.html
-2. **철도** (언론사 29곳)
-   - 고양시, 철도 노조 총파업 대비 비상수송대책 마련 https://www.munhwa.com/article/11637298?ref=naver
-   - 철도 총파업 D-1…노사 막판교섭 분수령, 안전인력 충원 놓고 평행선 https://www.newsian.co.kr/news/articleView.html?idxno=102858
-   - 철도 노사, 총파업 하루 앞두고 막판교섭...안전인력 충원 등 쟁점 https://www.slist.kr/news/articleView.html?idxno=788243
-3. **뉴욕증시** (언론사 20곳)
-   - 기술주 반등에 주요지수 동반 상승…AI 소프트웨어·보안↑ [뉴욕증시 ... https://www.hankyung.com/article/2026120979026
-   - 뉴욕증시, 기술주 강세 힘입어 상승⋯애플 1%대, MS 2%대 상승-스페이스... http://www.econonews.co.kr/news/articleView.html?idxno=448384
-   - 뉴욕증시, 기술주 강세에 일제히 상승…엔비디아 등 반도체주는 하락 https://news.tf.co.kr/read/world/2398571.htm
-4. **코스피** (언론사 21곳)
-   - 美 기술주 반등에도 FOMC 경계감…코스피 상승폭 제한 https://www.ebn.co.kr/news/articleView.html?idxno=1734230
-   - [글로벌 마켓뷰] 반등한 뉴욕증시, 바닥 다지는 코스피 에 우군될듯…MS... https://www.moneystorm.kr/news/articleView.html?idxno=9341
-   - 코스피 ·코스닥 전 거래일(8일) 주요공시는...케이피항공산업, 주당 1.0주... https://www.pinpointnews.co.kr/news/articleView.html?idxno=512296
-5. **금리** (언론사 21곳)
-   - 뉴욕증시, 금리 인상 전망에도 기술주 강세에 반등… 나스닥 0.84% 상승 https://www.chosun.com/economy/int_economy/2026/12/09/MB55HFXEWJD6ZPIPM7PLOIDSWI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - [뉴욕증시] 금리 인상 전망 속 소프트웨어株 강세에 상승 마감 https://view.asiae.co.kr/article/2026120906595263089
-   - 美 연준 금리 결정 앞두고…뉴욕증시, 3대 지수 일제히 상승 https://www.sidae.com/article/2026120906535121106
-6. **엔비디아** (언론사 13곳)
-   - 미국증시 빅테크 반등에 나스닥 0.84% 상승…엔비디아는 약세 https://www.topstarnews.net/news/articleView.html?idxno=16296914
-   - 뉴욕증시, 기술주 강세에 일제히 상승…엔비디아 등 반도체주는 하락 https://news.tf.co.kr/read/world/2398571.htm
-   - 美증시, 빅테크 반등에 동반 상승…엔비디아는 5거래일 연속 하락 https://www.dailian.co.kr/news/view/1724833/?sc=Naver
-7. **FOMC** (언론사 11곳)
-   - 2026년 12월 FOMC 회의 후 ‘2018년 FOGO발 성탄절 악몽’ 재현 가능성 얼... http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090011&t=NN
-   - 美 기술주 반등에도 FOMC 경계감…코스피 상승폭 제한 https://www.ebn.co.kr/news/articleView.html?idxno=1734230
-   - 바클레이즈 “원달러 환율 내년 말 1,230원”…FOMC 매파 기조는 변수 [글... http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090002&t=NN
+2. **뉴욕증시** (언론사 33곳)
+   - "엔비디아 악재에도 버텼다"…뉴욕증시, MS·보안주 랠리에 사흘만에 반... https://www.newstopkorea.com/ko-kr/articles/49603
+   - 금리 결정 앞두고 뉴욕증시 반등...나스닥 0.84%↑ http://www.issuenbiz.com/news/articleView.html?idxno=82444
+   - 뉴욕증시, 반도체주 부진에도 반등⋯SW·보안주 약진 http://www.inews24.com/view/2035331
+3. **반등** (언론사 33곳)
+   - 금리 결정 앞두고 뉴욕증시 반등...나스닥 0.84%↑ http://www.issuenbiz.com/news/articleView.html?idxno=82444
+   - 뉴욕증시, 반도체주 부진에도 반등⋯SW·보안주 약진 http://www.inews24.com/view/2035331
+   - [속보] 뉴욕증시, 소프트웨어 반등에 날개 … 반도체 주춤, 삼전닉스 프... https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950030.html
+4. **철도** (언론사 24곳)
+   - 이정운 특별시의원, 도시 철도 2호선 국비 969억원 감액 질타 https://www.etoday.co.kr/news/view/2658537
+   - 이현재 2기 하남..신도시 6곳· 철도 5개..."행복한 시민 하루가 달라진다... https://www.tournews21.com/news/articleView.html?idxno=150127
+   - 용인특례시, 반도체 산업 성장 이끌 미래 철도 망 구축 총력 https://www.pointdaily.co.kr/news/articleView.html?idxno=329210
+5. **금리** (언론사 24곳)
+   - 금리 결정 앞두고 뉴욕증시 반등...나스닥 0.84%↑ http://www.issuenbiz.com/news/articleView.html?idxno=82444
+   - 호주달러, 올해 최저로 추락..." 금리 동결했는데 인하 신호는 없다" http://coinreaders.com/277161
+   - [오늘의 이슈] 연준 금리 결정 하루 앞…3분기 성장률 잠정치 발표 http://www.newskr.kr/news/articleView.html?idxno=108682
+6. **코스피** (언론사 21곳)
+   - [마켓뷰] 美 FOMC 발표 앞둔 코스피…추가 상승? vs 차익실현? https://www.yna.co.kr/view/AKR20261209020800008?input=1195m
+   - [굿모닝 증시]美 금리 결정 목전…코스피 숨고르기 전망 https://view.asiae.co.kr/article/2026120907594512128
+   - JP모건 "변동성 확대·투심 약화로 내년 코스피 7200 전망" http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005979878
+7. **FOMC** (언론사 17곳)
+   - [마켓뷰] 美 FOMC 발표 앞둔 코스피…추가 상승? vs 차익실현? https://www.yna.co.kr/view/AKR20261209020800008?input=1195m
+   - FOMC·CPI·브로드컴 겹친다…10일 증시 변동성 주의 https://www.cstimes.com/news/articleView.html?idxno=731065
+   - 원·달러 환율 , 1319.0원…달러, 美 FOMC 경계 속 강보합 http://www.joseilbo.com/news/news_read.php?uid=581369&class=18&grp=
 
 ## 신청 마감 임박
 - 중랑노인 복지 관, 2027년 노인일자리 참여자 모집…월 29만 원 지급 (마감 2026-12-11) https://www.gukjenews.com/news/articleView.html?idxno=3775988
@@ -37,33 +37,33 @@
 - 중부4군 공동장사시설 부지 모집 설명회 4개 군 순회 진행 (마감 2027-03-02) http://www.breaknews.com/1257912
 
 ## 최근 24시간 소식
-- 기술주 반등에 주요지수 동반 상승…AI 소프트웨어·보안↑ [뉴욕증시 ... (hankyung.com) https://www.hankyung.com/article/2026120979026
-- 뉴욕증시, 기술주 강세 힘입어 상승⋯애플 1%대, MS 2%대 상승-스페이스... (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=448384
-- 미국증시 빅테크 반등에 나스닥 0.84% 상승…엔비디아는 약세 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16296914
-- 기업 달러·엔화예금 100조원 돌파…수출 호황에 역대 최대 (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=317241
-- 뉴욕증시, 기술주 강세에 일제히 상승…엔비디아 등 반도체주는 하락 (tf.co.kr) https://news.tf.co.kr/read/world/2398571.htm
-- 국제유가, 중동산 원유 공급 차질 우려 등 영향 반등-WTI, 0.9% 올라 배럴... (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=448383
-- [뉴욕증시] 3대 지수 상승…소프트웨어 반등·나스닥 0.84%↑ (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=305758
-- [오늘의 주요일정·9일] 기획처, 제1차 국가창업시대전략위원회 (safetimes.co.kr) https://www.safetimes.co.kr/news/articleView.html?idxno=248331
-- 실적부진에 ‘세일즈맨’ 된 백종원…더본코리아, K-소스로 돌파구 찾는... (socialvalue.kr) https://www.socialvalue.kr/news/view/1065601158824259
-- 기업 달러·엔화예금 합쳐 100조원…역대 최대 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000351598?division=NAVER
-- 모건스탠리 “中 조세 강화, 홍콩 증시 투자심리 추가 역풍 우려” (g-enews.com) https://www.g-enews.com/view.php?ud=2026120822391282920c8c1c064d_1
-- 미래대응기금 '반짝 기대감'…채권시장은 '안갯속' (dailian.co.kr) https://www.dailian.co.kr/news/view/1724720/?sc=Naver
-- "유정관·송유관 수요 증가…세아제강, 업사이클 진입" [클릭 e종목] (view.asiae.co.kr) https://view.asiae.co.kr/article/2026120817542443975
-- 美증시, 빅테크 반등에 동반 상승…엔비디아는 5거래일 연속 하락 (dailian.co.kr) https://www.dailian.co.kr/news/view/1724833/?sc=Naver
-- [데일리 머니마켓] 뉴욕증시 일제히 상승 (bigtanews.co.kr) https://www.bigtanews.co.kr/article/view/big202612090001
-- 뉴욕증시, 금리 인상 전망에도 기술주 강세에 반등… 나스닥 0.84% 상승 (chosun.com) https://www.chosun.com/economy/int_economy/2026/12/09/MB55HFXEWJD6ZPIPM7PLOIDSWI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- [증시전략] 엔비디아 급락세 진정, 반등 시도…잇단 논란은 어쩌나? (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000351583?division=NAVER
-- [행복한 동행⑯] "오늘은 잔칫집 같네"… 노병에게 전한 따뜻한 겨울 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3455825
-- 연말에 해외 주식 손익 점검하면 인당 55만 원 아낀다 (weekly.donga.com) https://weekly.donga.com/3/all/11/6493828/1
-- [Invest]삼성그룹, 성과급 '대박'에 부장보다 못 받는 임원 속출할까 (investchosun.com) https://www.investchosun.com/site/data/html_dir/2026/12/08/2026120880119.html
-- [전국포커스] CTX 민자 적격성 통과… 비용·환경 검증은 남아 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3455815
-- 고양시, 철도 노조 총파업 대비 비상수송대책 마련 (munhwa.com) https://www.munhwa.com/article/11637298?ref=naver
-- 철도 총파업 D-1…노사 막판교섭 분수령, 안전인력 충원 놓고 평행선 (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=102858
-- 우리은행 정진완, 은행 CEO 평판 1위…하나은행 이호성 바짝 추격 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=512309
-- 한독 투자손실, 영업익의 3.4배…부채비율 219%로 치솟아 [재무포커스] (sedaily.com) https://www.sedaily.com/article/20124332?ref=naver
-- '뉴토끼' 긴급차단…개정 저작권법 이후 K콘텐츠 보호, 달라진 점은? [지... (hankyung.com) https://www.hankyung.com/article/202612073470i
-- [Who Is ?] 황성환 타임폴리오자산운용 대표이사 사장 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=453298
-- [韓경제 아킬레스건](77) 자본시장 유동성 왜곡 : 부동산 에 묶여 스타트... (newsfc.co.kr) http://www.newsfc.co.kr/news/articleView.html?idxno=82994
-- [속보] 미국 뉴욕증시 도약에도 엔비디아·테슬라 하락…스페이스X 5.40... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634625
-- '텅장' 스쳐가는 월급…더 빠듯해진 20·30 살림 (sidae.com) https://www.sidae.com/article/2026120812370640307
+- 연말 소비에 온기를 더한다... 디지털 온누리상품권 10% 특별 할인 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792846&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=
+- 어린이 기호식품 판매업소 대상, 영양성분 등 표시 점검 결과 발표 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792844&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=
+- [보도참고] 식약처, 의료기기 산업계와 현장심사 소통의 장 마련 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792843&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=
+- [관계부처 합동] 한국이 제시하는 글로벌 과학기술의 미래, ｢2026 K-S&T 글로벌 포럼｣ 개최 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792839&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=
+- 한국이 제시하는 글로벌 과학기술의 미래, ｢2026 K-S&T 글로벌 포럼｣ 개최 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792845&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=
+- 해수부, 항만을 국가 에너지 전환과 탄소중립 신산업의 핵심 거점으로 키운다 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792842&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=
+- [관계부처 합동] 새로운 시장은 열고, 투자의 길은 넓힙니다. (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792840&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=
+- CJ올리브영, '생리용품 바우처 서비스' 전 매장 도입…카드사 관계없이... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=153659
+- [코인 예측] 비트코인(BTC) 5만 달러 도달 확률 55%…하루 새 12%p 하락 (coinreaders.com) http://coinreaders.com/277165
+- [전날 애프터마켓] 삼성전자·SK하이닉스 상승폭 축소⋯대형주 주춤 (etoday.co.kr) https://www.etoday.co.kr/news/view/2658530
+- " 환율 하락에도 방한 수요 늘어…내년에도 호텔업 실적↑" (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01876166645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 두나무 ‘증권플러스’, 올해 신규 가입자 29만 4704명…지난해 대비 94... (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065567949687018
+- 이정운 특별시의원, 도시 철도 2호선 국비 969억원 감액 질타 (etoday.co.kr) https://www.etoday.co.kr/news/view/2658537
+- 미국 내일 기준금리 결정…인상은 기정사실·점도표 주목 (yna.co.kr) https://www.yna.co.kr/view/AKR20261209023800009?input=1195m
+- [오늘의 신문] 조희대 탄핵안 발의·촉법소년 13세 미만 추진·트럼프 해... (kor.theasian.asia) http://kor.theasian.asia/archives/424475
+- [인공지능 줌인] EU "은행도 위험"…비용이 두 배로 들지만 암호화 전환... (wikileaks-kr.org) https://www.wikileaks-kr.org/news/articleView.html?idxno=195948
+- 강남 집주인들 집 내놓는 이유 따로 있었다…회계사가 지목한 '세금' (fnnews.com) https://www.fnnews.com/news/202612090738539739
+- [더벨][인사이드 헤지펀드] 미래에셋 헤지펀드셀렉션, 순자산 급감에 롱... (thebell.co.kr) https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612041650401200104093
+- 우리은행 정진완, 은행 CEO 브랜드평판 2026년 12월...1위 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=20261209080519721346a9e4dd7f_30
+- 세계 부채 49경원 사상 최대... 각국 정부·AI 기업 자금 확보 경쟁 심화 (fnnews.com) https://www.fnnews.com/news/202612090619457286
+- "엔비디아 악재에도 버텼다"…뉴욕증시, MS·보안주 랠리에 사흘만에 반... (newstopkorea.com) https://www.newstopkorea.com/ko-kr/articles/49603
+- 금리 결정 앞두고 뉴욕증시 반등...나스닥 0.84%↑ (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82444
+- 안철수·김보석, GTX-D 연계해 야탑도촌역 신설 추진…"이번 기회 놓쳐선... (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=150128
+- 이현재 2기 하남..신도시 6곳· 철도 5개..."행복한 시민 하루가 달라진다... (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=150127
+- 광주~나주·화순 광역철도 등 5개 사업 국가계획안 반영 (etoday.co.kr) https://www.etoday.co.kr/news/view/2658534
+- 함평군, 현안사업 국비 697억 확보…"지역 발전 가속화" (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=891771
+- “옆 동네는 농어촌 기본소득 받는데…우리 군은 뭐했나” (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1796770800806140006
+- 뉴욕증시, 반도체주 부진에도 반등⋯SW·보안주 약진 (inews24.com) http://www.inews24.com/view/2035331
+- [마켓뷰] 美 FOMC 발표 앞둔 코스피…추가 상승? vs 차익실현? (yna.co.kr) https://www.yna.co.kr/view/AKR20261209020800008?input=1195m
+- FOMC·CPI·브로드컴 겹친다…10일 증시 변동성 주의 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=731065

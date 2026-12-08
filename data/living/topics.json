@@ -1,15 +1,27 @@
 {
- "updated": "2026-12-08T22:10:46.580387+09:00",
+ "updated": "2026-12-08T23:08:44.248121+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 496,
+   "count": 497,
    "angles": [
     "절약",
     "추천"
    ],
    "items": [
+    {
+     "title": "사천 사남농협, 김장 김치 1000포기 나눔",
+     "link": "http://www.gnmaeil.com/news/articleView.html?idxno=600530",
+     "t": "2026-12-08T23:02:00+09:00",
+     "by": "gnmaeil.com"
+    },
+    {
+     "title": "경기도약, 직접 담근 김장 김치 1000kg 복지단체에",
+     "link": "https://www.dailypharm.com/user/news/345512?REFERER=NP",
+     "t": "2026-12-08T22:24:00+09:00",
+     "by": "dailypharm.com"
+    },
     {
      "title": "[김해동네방네] 한림면·상동면·대동면·불암동 '사랑의 김장 나눔'",
      "link": "http://www.gimhaenews.co.kr/news/articleView.html?idxno=54593",
@@ -27,30 +39,24 @@
      "link": "http://www.fsnews.co.kr/news/articleView.html?idxno=62897",
      "t": "2026-12-08T21:46:00+09:00",
      "by": "fsnews.co.kr"
-    },
-    {
-     "title": "울산 북구 농소2동 지사협, 취약계층 50가구에 김장 김치",
-     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588552",
-     "t": "2026-12-08T21:42:00+09:00",
-     "by": "ulsanpress.net"
-    },
-    {
-     "title": "언양농협 주부대학 회장단, 사랑의 김장 담그기 봉사",
-     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588550",
-     "t": "2026-12-08T21:42:00+09:00",
-     "by": "ulsanpress.net"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 70,
+   "count": 71,
    "angles": [
-    "추천",
-    "절약"
+    "절약",
+    "추천"
    ],
    "items": [
+    {
+     "title": "'가스부국' 이란 난방 아끼려 휴업…美봉쇄에 돈줄·에너지 가뭄",
+     "link": "https://www.yna.co.kr/view/AKR20261208189900079?input=1195m",
+     "t": "2026-12-08T22:15:00+09:00",
+     "by": "yna.co.kr"
+    },
     {
      "title": "여주시 자유총연맹, 난방 취약 10가구에 연탄 3000장 전달",
      "link": "https://www.cnbnews.com/news/articleView.html?idxno=1027192",
@@ -74,12 +80,6 @@
      "link": "https://sjbnews.com/news/news.php?number=894757",
      "t": "2026-12-08T19:12:00+09:00",
      "by": "sjbnews.com"
-    },
-    {
-     "title": "국민의힘 충남도당, ' 겨울철 난방 취약계층에 사랑의 연탄 배달로 온정...",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=518590",
-     "t": "2026-12-08T18:20:00+09:00",
-     "by": "newsworker.co.kr"
     }
    ]
   },
@@ -164,12 +164,18 @@
   {
    "name": "곰팡이",
    "kind": "청소·세탁",
-   "count": 12,
+   "count": 13,
    "angles": [
     "주의",
     "추천"
    ],
    "items": [
+    {
+     "title": "잦은 비에 딸기 잿빛 곰팡이 병 발생 '비상'",
+     "link": "http://www.gnmaeil.com/news/articleView.html?idxno=600507",
+     "t": "2026-12-08T23:02:00+09:00",
+     "by": "gnmaeil.com"
+    },
     {
      "title": "경남농기원, 잦은 비와 낮은 일조 '딸기 곰팡이 병' 주의 당부",
      "link": "http://www.gndomin.com/news/articleView.html?idxno=500211",
@@ -193,12 +199,6 @@
      "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1556961",
      "t": "2026-12-08T14:02:00+09:00",
      "by": "knnews.co.kr"
-    },
-    {
-     "title": "진주 토마토 이어 딸기 농가도 수난…잿빛·꽃 곰팡이 병 확산",
-     "link": "https://www.news1.kr/local/busan-gyeongnam/6379723",
-     "t": "2026-12-08T14:00:00+09:00",
-     "by": "news1.kr"
     }
    ]
   },
@@ -600,6 +600,34 @@
    ]
   },
   {
+   "name": "절약",
+   "kind": "생활비·절약",
+   "count": 3,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "'가스 부국'인데…이란 정부 \"연료 절약 위해 공휴일 지정\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883710&plink=ORI&cooper=NAVER",
+     "t": "2026-12-08T23:02:00+09:00",
+     "by": "sbs.co.kr"
+    },
+    {
+     "title": "[ 절약 플러스] 한 해가 가기 전, 내 돈도 결산하세요",
+     "link": "https://www.geconomy.co.kr/news/article.html?no=326699",
+     "t": "2026-12-08T15:28:00+09:00",
+     "by": "geconomy.co.kr"
+    },
+    {
+     "title": "스마트한 전기 료 절약, '낮 시간대' 가전 4종 사용하면 전기 료 캐시백",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305455",
+     "t": "2026-12-07T17:24:00+09:00",
+     "by": "financialpost.co.kr"
+    }
+   ]
+  },
+  {
    "name": "홈데코",
    "kind": "인테리어·가구",
    "count": 3,
@@ -726,28 +754,6 @@
      "link": "https://www.allurekorea.com/2026/12/06/%ec%9d%b8%ed%85%8c%eb%a6%ac%ec%96%b4-%ed%9a%a8%ea%b3%bc-200%ec%9d%b8-%ec%96%bc%eb%a3%a8%ec%96%b4-%ed%94%bd-%ed%96%a5%ec%88%98-2/?utm_source=naver&utm_medium=partnership",
      "t": "2026-12-06T07:02:00+09:00",
      "by": "allurekorea.com"
-    }
-   ]
-  },
-  {
-   "name": "절약",
-   "kind": "생활비·절약",
-   "count": 2,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "[ 절약 플러스] 한 해가 가기 전, 내 돈도 결산하세요",
-     "link": "https://www.geconomy.co.kr/news/article.html?no=326699",
-     "t": "2026-12-08T15:28:00+09:00",
-     "by": "geconomy.co.kr"
-    },
-    {
-     "title": "스마트한 전기 료 절약, '낮 시간대' 가전 4종 사용하면 전기 료 캐시백",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305455",
-     "t": "2026-12-07T17:24:00+09:00",
-     "by": "financialpost.co.kr"
     }
    ]
   },

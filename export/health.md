@@ -1,23 +1,30 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-08 22:10 (한국 시간)
+갱신: 2026-12-08 23:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 49건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **혈당** (질환·증상, 기사 48건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **독감** (질환·증상, 기사 36건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈압** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **유산균** (영양제, 기사 24건)
-- **지방간** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용
-- **당뇨** (질환·증상, 기사 14건)
+- **유산균** (영양제, 기사 23건)
+- **지방간** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용
+- **당뇨** (질환·증상, 기사 13건)
 - **콜레스테롤** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은
 - **단백질** (영양제, 기사 11건)
 - **고혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용, 에 좋은
-- **염증** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
-- **커피** (식품·제철, 기사 9건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **커피** (식품·제철, 기사 10건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **염증** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용
 - **코로나** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은
 - **수면** (운동·생활, 기사 8건) · 많이 다룬 방향: 먹는 법
 - **다이어트** (운동·생활, 기사 7건)
 - **감기** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- "금연부터 아토피 예방 까지"…경북도, 건강증진 성과 우수 시·군 선정 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3776180
+- 조선시대 음식 으로 병을 다스리는 식의(食醫) (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600575
+- 카페인 좋아하는 한국인, 급원식품 1위는 '○○커피' (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/08/2026120821022196914
+- 겨울철 가장 위험한 재난은 화재…한랭 질환 은 추위보다 고령화와 관련 ... (ikoreanspirit.com) http://www.ikoreanspirit.com/news/articleView.html?idxno=88679
+- 신미정 화성특례시의회 의원, 대상포진 예방 접종 지원 대상 확대 촉구 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2028708
+- 고령친화식품을 지역 돌봄에…식품진흥원, 늘편푸드 300세트 후원 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=72582
+- 횡성 통합돌봄 백세 활력 운동 교실 “ 효과 있네” (kukinews.com) https://www.kukinews.com/article/view/kuk202612080233?mtm_campaign=naver
 - 아침에 먹는 ‘이 음식 ’, 염증 줄인다? 만성 염증 막는 아침 습관 8가지 (kormedi.com) https://kormedi.com/?p=2920296
 - [김해동네방네] 한림면·상동면·대동면·불암동 '사랑의 김장나눔' (gimhaenews.co.kr) http://www.gimhaenews.co.kr/news/articleView.html?idxno=54593
 - 북울산병원 장애인건강주치의 참여 현판 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=588570
@@ -41,10 +48,3 @@
 - [헬스&라이프] 일찍 자면 살 더 빠진다…수면 시간 1시간 앞당겼더니 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026120810144818523
 - 갑자기 캄캄해지는 눈앞…혈압 저하으로 인한 실신 주의해야 (cctoday.co.kr) https://www.cctoday.co.kr/news/articleView.html?idxno=2241772
 - 겨울철 부족한 비타민은 '알록달록' 파프리카로 채우세요…가격 30% 뚝 (mbn.co.kr) http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5235248
-- DNA 손상시켜 암까지 부르는 '만성염증' 경고 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3775781
-- "소아 편두통, 성인과 증상 달라"…경희대병원 소아청소년과 이은혜 교... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=215894
-- '따뜻한 겨울의 역설'...대한중대재해 예방 협회, 혹한기 산업재해 예방 ... (wolyo.co.kr) https://www.wolyo.co.kr/news/articleView.html?idxno=321794
-- 당진시, 독감 ·코로나19 예방접종 백신 소진 전 접종 당부 (breaknews.com) http://www.breaknews.com/1257902
-- 옥천군, 어린이집 동절기 정기 안전점검 착수… 화재·한파 예방 총력 (breaknews.com) http://www.breaknews.com/1257933
-- [12월 8일 병원계 이모저모①]국립암센터, 고려대구로, 서울부민, 전북... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510978874
-- [시민기자] 햇볕·바람이 만든 시래기…맛도 영양도 ‘만점’ (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=8800&key=20261209.22015004663

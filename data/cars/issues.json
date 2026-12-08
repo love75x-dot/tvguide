@@ -1,42 +1,6 @@
 {
- "updated": "2026-12-08T22:10:46.580387+09:00",
+ "updated": "2026-12-08T23:08:44.248121+09:00",
  "car": [
-  {
-   "name": "자율주행",
-   "count": 24,
-   "items": [
-    {
-     "title": "절벽길에서 핸들 놓고…아찔한 자율주행",
-     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563561",
-     "t": "2026-12-08T19:53:00+09:00",
-     "by": "ichannela.com"
-    },
-    {
-     "title": "자율주행 트랙터·무인제초기 결실···양양군, '농업기계 교육훈련' 전...",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501993",
-     "t": "2026-12-08T18:58:00+09:00",
-     "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "국토부, 무인 자율주행 타운홀 개최···\"실증도시·상생모델 제도화\"",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502219",
-     "t": "2026-12-08T18:50:00+09:00",
-     "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "국토부, 내년 초 자율주행 실증도시 추가 공모…로보택시 제도화 논의",
-     "link": "https://www.fnnews.com/news/202612081825472835",
-     "t": "2026-12-08T18:31:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "자율주행 트레일러 첫 상업 운행",
-     "link": "https://www.hankyung.com/article/2026120874911",
-     "t": "2026-12-08T18:04:00+09:00",
-     "by": "hankyung.com"
-    }
-   ]
-  },
   {
    "name": "지커",
    "count": 28,
@@ -69,6 +33,42 @@
      "title": "EV 넘어 PHEV까지… 中 지커, 韓 신차 공세",
      "link": "https://www.fnnews.com/news/202612081811169896",
      "t": "2026-12-08T18:12:00+09:00",
+     "by": "fnnews.com"
+    }
+   ]
+  },
+  {
+   "name": "자율주행",
+   "count": 23,
+   "items": [
+    {
+     "title": "자율주행 맥쎈 달렸다⋯ 타타대우모빌리티, 미래 트럭 시동",
+     "link": "https://www.viva100.com/article/20261208501312",
+     "t": "2026-12-08T22:30:00+09:00",
+     "by": "viva100.com"
+    },
+    {
+     "title": "절벽길에서 핸들 놓고…아찔한 자율주행",
+     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563561",
+     "t": "2026-12-08T19:53:00+09:00",
+     "by": "ichannela.com"
+    },
+    {
+     "title": "자율주행 트랙터·무인제초기 결실···양양군, '농업기계 교육훈련' 전...",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501993",
+     "t": "2026-12-08T18:58:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
+    {
+     "title": "국토부, 무인 자율주행 타운홀 개최···\"실증도시·상생모델 제도화\"",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502219",
+     "t": "2026-12-08T18:50:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
+    {
+     "title": "국토부, 내년 초 자율주행 실증도시 추가 공모…로보택시 제도화 논의",
+     "link": "https://www.fnnews.com/news/202612081825472835",
+     "t": "2026-12-08T18:31:00+09:00",
      "by": "fnnews.com"
     }
    ]
@@ -111,8 +111,14 @@
   },
   {
    "name": "수출",
-   "count": 22,
+   "count": 23,
    "items": [
+    {
+     "title": "티엑스알로보틱스, 300만불 수출의 탑 수상…직수출 437만 달러",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776299",
+     "t": "2026-12-08T22:18:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "대구·경북, 축전지 소재·IT 호조에 올 수출 훈풍",
      "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567732",
@@ -136,12 +142,6 @@
      "link": "https://www.dt.co.kr/article/12099615?ref=naver",
      "t": "2026-12-08T18:50:00+09:00",
      "by": "dt.co.kr"
-    },
-    {
-     "title": "배터리 소재업계 \"생산세액공제, 직접 환급 필요…수출에도 적용해야\"",
-     "link": "https://www.hankyung.com/article/202612087271i",
-     "t": "2026-12-08T18:26:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   },
@@ -221,8 +221,14 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 28,
+   "count": 27,
    "items": [
+    {
+     "title": "오토바이 안장 훔치려던 10대, 경찰 추격 끝에 검거",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733559&ref=A",
+     "t": "2026-12-08T22:10:00+09:00",
+     "by": "kbs.co.kr"
+    },
     {
      "title": "음주운전 승용차, 신호 대기 오토바이 추돌.. 40대 부상",
      "link": "https://www.ubc.co.kr/news/28750/",
@@ -246,12 +252,6 @@
      "link": "https://www.newsis.com/view/NISX20261208_0003899600",
      "t": "2026-12-08T16:30:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "충북서 밤사이 교통사고 잇따라… 오토바이 운전자·동승자 중상",
-     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2455515",
-     "t": "2026-12-08T14:50:00+09:00",
-     "by": "ccdailynews.com"
     }
    ]
   },

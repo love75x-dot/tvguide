@@ -1,22 +1,22 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-08 22:10 (한국 시간)
+갱신: 2026-12-08 23:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **자율주행** (언론사 24곳)
-   - 절벽길에서 핸들 놓고…아찔한 자율주행 https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563561
-   - 자율주행 트랙터·무인제초기 결실···양양군, '농업기계 교육훈련' 전... http://www.enewstoday.co.kr/news/articleView.html?idxno=2501993
-   - 국토부, 무인 자율주행 타운홀 개최···"실증도시·상생모델 제도화" http://www.enewstoday.co.kr/news/articleView.html?idxno=2502219
-2. **지커** (언론사 28곳)
+1. **지커** (언론사 28곳)
    - 고급차 시장까지 중국차 공세… 지커, 내년 신차 3종 투입 https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292621&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
    - ‘한국 진출’ 中 지커, 내년 고급 하이브리드차 내놓는다 https://www.seoul.co.kr/news/economy/car/2026/12/08/20261208500302?wlog_tag3=naver
    - [현장] 지커 핵심 인사 3인에게 직접 들은 韓 시장 전략 https://www.news2day.co.kr/article/20261208500353
+2. **자율주행** (언론사 23곳)
+   - 자율주행 맥쎈 달렸다⋯ 타타대우모빌리티, 미래 트럭 시동 https://www.viva100.com/article/20261208501312
+   - 절벽길에서 핸들 놓고…아찔한 자율주행 https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563561
+   - 자율주행 트랙터·무인제초기 결실···양양군, '농업기계 교육훈련' 전... http://www.enewstoday.co.kr/news/articleView.html?idxno=2501993
 3. **전기차** (언론사 27곳)
    - 꾼, CES 2027서 전기차 운영 최적화 AI '일렉트라파일럿' 공개… 미주 전... https://kr.aving.net/news/articleView.html?idxno=1817944
    - “ 전기차 도 아닌데 순식간에 불길” BMW M5 전복 사고에 쏟아진 비판 https://thedrive.co.kr/news/newsview.php?ncode=1065608511123612
    - 아우디, 美에 SUV 공장 신설… 獨공장은 전기차 전환 https://www.dt.co.kr/article/12099614?ref=naver
-4. **수출** (언론사 22곳)
+4. **수출** (언론사 23곳)
+   - 티엑스알로보틱스, 300만불 수출의 탑 수상…직수출 437만 달러 https://www.gukjenews.com/news/articleView.html?idxno=3776299
    - 대구·경북, 축전지 소재·IT 호조에 올 수출 훈풍 https://www.idaegu.co.kr/news/articleView.html?idxno=567732
    - [월드 e-브리핑] 중국 11월 수출 30.2%↑…연간 최대 무역흑자 눈앞 https://www.obsnews.co.kr/news/articleView.html?idxno=1546437
-   - 2027년 자동차 수출·생산 동반 위축 ‘그림자’ https://www.segye.com/newsView/20261208515026?OutUrl=naver
 5. **엔비디아** (언론사 18곳)
    - 엔비디아, 연세대와 6G·AI-RAN 오픈 허브 구축...전 세계 두 대학만 선... https://www.aitimes.kr/news/articleView.html?idxno=43099
    - 연세대, 엔비디아와 6G·AI-RAN 오픈 허브 구축...전 세계 두 대학만 선... https://www.aitimes.kr/news/articleView.html?idxno=43099
@@ -45,42 +45,49 @@
 - CBR: tbd  — 혼다코리아, 'CB500 슈퍼 포어·CBR500R 포어' 연내 출시 ...사전예약 개시
 
 ## 지금 오토바이 이슈
-1. **오토바** (언론사 28곳)
+1. **오토바** (언론사 27곳)
+   - 오토바이 안장 훔치려던 10대, 경찰 추격 끝에 검거 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733559&ref=A
    - 음주운전 승용차, 신호 대기 오토바이 추돌.. 40대 부상 https://www.ubc.co.kr/news/28750/
    - 만취 운전자가 배달 오토바이 들이받아 https://www.usmbc.co.kr/NewsArticle/877765
-   - 울산 40대 女 음주운전하다 오토바이 '쾅'…"면허취소 수준" https://www.news1.kr/local/ulsan/6380086
 2. **배달 라이더** (언론사 3곳)
    - 쿠팡CLS 파트너사 HR그룹, 쿠팡택배 이어 배달 라이더 사업 진출…운영... https://www.mediafine.co.kr/news/articleView.html?idxno=96568
    - HR그룹, 배달 라이더 채널 ‘에이치알 라이더’ 개설… 운영 지역 확대 https://www.sentv.co.kr/article/view/sentv202612080196
    - 쿠팡CLS 파트너사 HR그룹, 택배 이어 배달 라이더 사업 진출 https://www.dailian.co.kr/news/view/1724658/?sc=Naver
 
 ## 지금 IT 이슈
-1. **개인정보 유출** (언론사 41곳)
-   - 현대카드, 가맹점주 개인정보 유출 에 신속 대응…금전 피해 보상한다 https://www.apnews.kr/news/articleView.html?idxno=3053945
-   - 증권가 잇단 개인정보 유출 …경찰, NH투자·삼성증권 내사 착수 https://www.news1.kr/society/incident-accident/6380373
-   - NHN페이코 606만 명 개인정보 유출 …“NHN클라우드 해킹 여파” https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733408&ref=A
-2. **현대카드** (언론사 62곳)
-   - 현대카드, 가맹점주 개인정보 유출 에 신속 대응…금전 피해 보상한다 https://www.apnews.kr/news/articleView.html?idxno=3053945
-   - “로그인 없는 페이지서 뚫렸다” 현대카드, 가맹점주 개인정보 80만 건... https://sports.donga.com/economy/article/all/20261208/135165602/1
-   - 현대카드 80만건 털렸다…금융보안원·예탁원까지 해킹 '속수무책' https://www.the-today.com/news/articleView.html?idxno=94791
-3. **해킹** (언론사 69곳)
-   - NHN페이코 해킹 피해...회원 570만 명 정보 '줄줄' https://www.ytn.co.kr/_ln/0102_202612082151417431
-   - 현대카드 80만건 털렸다…금융보안원·예탁원까지 해킹 '속수무책' https://www.the-today.com/news/articleView.html?idxno=94791
-   - 현대카드도 뚫렸다…금융권 해킹 피해 '일파만파' http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612080206&t=NN
-4. **보안** (언론사 23곳)
+1. **유출** (언론사 80곳)
+   - 현대카드도 해킹 에 뚫렸다…가맹점주 개인정보 80만건 유출 http://www.newsprime.co.kr/news/article.html?no=758327
+   - 한국예탁결제원, 증권대행 홈페이지 침입···접속 차단·주소 유출 https://www.nbntv.co.kr/news/articleView.html?idxno=4028643
+   - 현대카드, 가맹점주 개인정보 유출 확인…80만명 규모 조사 https://www.insightkorea.co.kr/news/articleView.html?idxno=260844
+2. **해킹** (언론사 69곳)
+   - 현대카드도 해킹 에 뚫렸다…가맹점주 개인정보 80만건 유출 http://www.newsprime.co.kr/news/article.html?no=758327
+   - '기하급수적' 발전 AI 해킹 위협에 전세계 기업·정부 초비상 https://www.ytn.co.kr/_ln/0104_202612082242184325
+   - 현대카드, 해킹 에 가맹점주 80만명 정보 노출 http://www.enewstoday.co.kr/news/articleView.html?idxno=2502290
+3. **보안** (언론사 23곳)
    - [천자만필] 보안 붕괴는 국가 붕괴다 https://www.idaegu.co.kr/news/articleView.html?idxno=567721
    - AI·양자컴퓨터發 보안 위협 경고…글로벌시장·정부 '촉각' https://www.hanyangeconomy.com/news/articleView.html?idxno=80139
    - 제조 현장은 ‘초연결화’ 급속 재편 중인데…기업은 보안 인력 부족, ... https://www.khan.co.kr/article/202612082115015
-5. **게임** (언론사 19곳)
-   - [ 게임 Pick] 넷마블 '블소 레볼루션' 신규 서버…카카오 게임 즈 '아키에이... https://www.lcnews.co.kr/news/articleView.html?idxno=212767
-   - [지스타 B2B] AI 광고 물량전 시대, 게임 마케터는 무엇을 해야 할까 https://www.thisisgame.com/articles/434031
-   - AI로 낮아진 게임 개발 문턱… 게임 쏟아지자 심의·유통 부담 커져 https://www.thepublic.kr/news/articleView.html?idxno=330544
-6. **LG엔솔** (언론사 15곳)
+4. **LG엔솔** (언론사 15곳)
    - LG엔솔 공장 2곳은 사흘째 중단…LG그룹 이틀째 '클라우드' 차단 https://news.tvchosun.com/site/data/html_dir/2026/12/08/2026120890258.html
    - 공장 멈춘 LG엔솔... "멀티클라우드 등 '집중화' 위험 재고해야" https://www.boannews.com/news/articleView.html?idxno=147858
    - LG엔솔 사태 ‘남 일 아니다’…삼성·SK 보안 총점검 https://www.sentv.co.kr/article/view/sentv202612080167
+5. **게임** (언론사 17곳)
+   - 넷마블, 차입금·사채 55% 줄이고 코웨이 지분 확대… 게임 경쟁력도 강... https://sateconomy.co.kr/news/view/1065618897442147
+   - [ 게임 Pick] 넷마블 '블소 레볼루션' 신규 서버…카카오 게임 즈 '아키에이... https://www.lcnews.co.kr/news/articleView.html?idxno=212767
+   - [지스타 B2B] AI 광고 물량전 시대, 게임 마케터는 무엇을 해야 할까 https://www.thisisgame.com/articles/434031
+6. **공격** (언론사 11곳)
+   - 싸이터, 선사·항만·조선소 랜섬웨어 공격 224% 급증…선박 운항 안전까... https://www.venturesquare.net/1135174/
+   - 사이버 공격 표적 된 제조업…AI 해킹 막을 수 있나 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733406&ref=A
+   - 중·소 병원 랜섬웨어 공격 확산 ‘주의보’ http://www.kwangju.co.kr/article.php?aid=1796727300806133006
 
 ## 최근 자동차·오토바이 소식
+- 강원도 자동차 전문정비사업조합 원주지회 ‘2026 송년의 밤’ 성료 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261208501768
+- 대전시의회 행자위, 부실 행정 279건 개선 요구… 재난장비· 보조금 감사... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2028694
+- 자율주행 맥쎈 달렸다⋯ 타타대우모빌리티, 미래 트럭 시동 (viva100.com) https://www.viva100.com/article/20261208501312
+- '역대 최대 규모' K-DEX 2026 킨텍스서 개막…27개국 581개 기업 참가 (efnews.co.kr) http://www.efnews.co.kr/news/articleView.html?idxno=134629
+- [미리보는 이데일리 신문] 토큰증권 시대 눈앞 값 매길 기준은 공백 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04562486645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 티엑스알로보틱스, 300만불 수출의 탑 수상…직수출 437만 달러 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3776299
+- 오토바이 안장 훔치려던 10대, 경찰 추격 끝에 검거 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733559&ref=A
 - 군용 타스만에 레이저 장갑차⋯ 사람 없는 전쟁터 연 ‘K 방산’ (viva100.com) https://www.viva100.com/article/20261208501299
 - 옥승철 파주시의원, 출판도시 교통망 개선 방안 논의 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1027239
 - 엄기천 배터리협회장, 국산 소재 사용에 추가 보조금 제안 (thelec.kr) https://www.thelec.kr/news/articleView.html?idxno=66553
@@ -94,32 +101,25 @@
 - [아주경제 오늘의 뉴스 종합] 개인 넘어 기업으로, VDI도 무력화...사이... (ajunews.com) https://www.ajunews.com/view/20261208211910990
 - 캐스퍼 부식 원인은 '실링'?...기계 작업 전환 과정서 오차 가능성 (ikbc.co.kr) https://www.ikbc.co.kr/article/view/kbc202612080076
 - 내년 강화 안전 기준까지 충족⋯벤츠 GLE, 유로 NCAP 별 5개 (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=602868
-- "K-방산 협력의 장 열렸다"…27개국 581개사 참가 'K-DEX 2026' 킨텍스서... (digitalchosun.dizzo.com) http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/08/2026120880075.html
-- 아시아 최대 지상방산展 개막…AI·로봇·무인체계 등 전시 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261208211710t2Y
-- 12월 2주 주요 제조업 전망 (laborplus.co.kr) https://www.laborplus.co.kr/news/articleView.html?idxno=41964
-- 만취 운전자가 배달 오토바이 들이받아 (usmbc.co.kr) https://www.usmbc.co.kr/NewsArticle/877765
-- '4,700조 규모' 합병 불발됐다…머스크 'AI 제국'에 제동 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008883528&plink=ORI&cooper=NAVER
-- 수능 부정행위 응시 제한 강화·도현이법 법사위 통과 (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2319460
-- 지커코리아, 내년 7GT·8X·9X 출격…"고객 피드백 중심 현지화 가속" (digitalchosun.dizzo.com) http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/08/2026120880172.html
 
 ## 최근 IT 소식
-- 현대카드, 가맹점주 개인정보 유출 에 신속 대응…금전 피해 보상한다 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3053945
-- 비트코인 9주째 추락…도이체방크 ‘양자 말고도 악재’ (coinreaders.com) http://coinreaders.com/277036
-- 저축銀 이어 카드사도…현대카드서도 80만명 정보유출 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7197896
-- “로그인 없는 페이지서 뚫렸다” 현대카드, 가맹점주 개인정보 80만 건... (sports.donga.com) https://sports.donga.com/economy/article/all/20261208/135165602/1
-- 2027년 AI 경쟁력, 도입 속도보다 위험 통제 역량이 좌우한다 (koreaittimes.com) https://www.koreaittimes.com/news/articleView.html?idxno=159929
-- [현장] 엔씨 '아스트라에 오라티오', AGF서 1만8000명 방문…첫 시연에 ... (onews.tv) https://www.onews.tv/news/articleView.html?idxno=293420
-- NHN페이코 해킹 피해...회원 570만 명 정보 '줄줄' (ytn.co.kr) https://www.ytn.co.kr/_ln/0102_202612082151417431
-- 김포시, AI 데이터 플랫폼 이달 공개…민간데이터 78종 연계 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1027234
-- 현대카드 80만건 털렸다…금융보안원·예탁원까지 해킹 '속수무책' (the-today.com) https://www.the-today.com/news/articleView.html?idxno=94791
-- 현대카드도 뚫렸다…금융권 해킹 피해 '일파만파' (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612080206&t=NN
-- UNIST 지원 스타트업 15곳, 두 달간 50억원 투자 유치 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=588616
-- 위험 판단하고 행동하는 AI로 중화학공업 혁신 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=588608
-- 초면인데 “말씀 많이 들었습니다”…업무공유 ‘AI비서 동맹’ 생긴다 (mk.co.kr) https://www.mk.co.kr/article/12229305
-- 116만 소상공인 정보 털렸다..현대카드·NHN페이코 정보 관리 '구멍' (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2123745
-- 페이코 606만명·현대카드 80만명 정보 유출 …금융권 해킹 비상 (etoday.co.kr) https://www.etoday.co.kr/news/view/2658491
-- [천자만필] 보안 붕괴는 국가 붕괴다 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=567721
-- AI·양자컴퓨터發 보안 위협 경고…글로벌시장·정부 '촉각' (hanyangeconomy.com) https://www.hanyangeconomy.com/news/articleView.html?idxno=80139
-- 고려대, '로봇 피부에 반사신경을 심다'···사람과 물체 구별해 다르게... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2501906
-- [아주경제 오늘의 뉴스 종합] 개인 넘어 기업으로, VDI도 무력화...사이... (ajunews.com) https://www.ajunews.com/view/20261208211910990
-- JP모건, 내년 코스피 1만2000서 7000으로 목표치 낮춰 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=891844
+- 낙엽 좀 태웠을 뿐인데 태양까지 살린다고? 인크리멘탈 신작 '리프 투 선... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=228745
+- 현대카드도 해킹 에 뚫렸다…가맹점주 개인정보 80만건 유출 (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=758327
+- 한국예탁결제원, 증권대행 홈페이지 침입···접속 차단·주소 유출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4028643
+- 현대카드, 가맹점주 개인정보 유출 확인…80만명 규모 조사 (insightkorea.co.kr) https://www.insightkorea.co.kr/news/articleView.html?idxno=260844
+- NHN페이코 개인정보 606만명 유출 경찰 수사 착수 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2123747
+- MS 사장 " AI , 통제 범위 벗어나고 있어"…美 의회에 규제 촉구 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4448618
+- 대전, 제주 매력에 퐁당…2만8000명 다녀간 '제주 왔슈!' (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3776318
+- 전작 성공으로 직장까지 그만둔 개발자, 이번에는 프로 미식축구에 도전... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=228743
+- '기하급수적' 발전 AI 해킹 위협에 전세계 기업·정부 초비상 (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612082242184325
+- 오픈AI·앤트로픽, ‘AI 속도계’ 첫 공개했지만 단위가 달라 서로 비교... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181525
+- 기업 탓만 하는 정부, 여전히 과징금 타령뿐..."'징벌'보다 '예방' 집중... (newsbrite.net) http://www.newsbrite.net/news/articleView.html?idxno=202023
+- 현대카드, 해킹 에 가맹점주 80만명 정보 노출 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2502290
+- 해킹 먼저 알리면 책임 덜어준다…美, 기업 면책 추진 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2123746
+- [미국 특징주] AI 에이전트 통제 이탈 우려에 사이버보안주 질주 (newspim.com) https://www.newspim.com/news/view/20261208001228
+- 넷마블, 차입금·사채 55% 줄이고 코웨이 지분 확대… 게임 경쟁력도 강... (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065618897442147
+- 넥슨 신작 '파레이돌리아', AGF 2026서 첫 만남…국내 관람객들 '호평' (efnews.co.kr) http://www.efnews.co.kr/news/articleView.html?idxno=134635
+- 싸이터, 선사·항만·조선소 랜섬웨어 공격 224% 급증…선박 운항 안전까... (venturesquare.net) https://www.venturesquare.net/1135174/
+- GALAX 국가대표 에디션 출시 행사 성료…RTX 5080 한정 판매 진행 (cnet.co.kr) https://www.cnet.co.kr/view/?no=20261208221844
+- 그레이박스 노티플라이, 문자메시지에 브랜드 경험을 더하다…RCS 출시 ... (venturesquare.net) https://www.venturesquare.net/1135171/
+- 강신철 “AI, 핵 능가하는 억제력 될 것”…軍, AI·우주·유무인복합체... (munhwa.com) https://www.munhwa.com/article/11637263?ref=naver

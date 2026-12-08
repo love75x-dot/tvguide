@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T22:10:46.580387+09:00",
+ "updated": "2026-12-08T23:08:44.248121+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 49,
+   "count": 48,
    "angles": [
     "부작용",
     "효능",
@@ -130,7 +130,7 @@
   {
    "name": "유산균",
    "kind": "영양제",
-   "count": 24,
+   "count": 23,
    "angles": [],
    "items": [
     {
@@ -168,7 +168,7 @@
   {
    "name": "지방간",
    "kind": "질환·증상",
-   "count": 16,
+   "count": 15,
    "angles": [
     "부작용"
    ],
@@ -208,7 +208,7 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 14,
+   "count": 13,
    "angles": [],
    "items": [
     {
@@ -236,10 +236,10 @@
      "by": "kyosu.net"
     },
     {
-     "title": "카리나 '건강미' 부럽다고? 탄탄 허벅지는 당뇨도 막는다 [건강!톡]",
-     "link": "https://www.hankyung.com/article/202612085758H",
-     "t": "2026-12-08T10:06:00+09:00",
-     "by": "hankyung.com"
+     "title": "“아차, 내가 당뇨 전 단계지”… 밥-빵보다 달걀 먼저 먹었더니, 어떤...",
+     "link": "https://kormedi.com/?p=2919987",
+     "t": "2026-12-07T19:02:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },
@@ -363,9 +363,51 @@
    ]
   },
   {
+   "name": "커피",
+   "kind": "식품·제철",
+   "count": 10,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "카페인 좋아하는 한국인, 급원식품 1위는 '○○커피'",
+     "link": "https://www.mt.co.kr/thebio/2026/12/08/2026120821022196914",
+     "t": "2026-12-08T22:56:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "감자튀김·커피 속 '이것', 고혈압 위험 높인다?…습관처럼 먹었다면 주...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71161",
+     "t": "2026-12-08T20:30:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "“ 운동 전에 커피 마셔라” 20kg 뺀 소유가 ‘ 운동 효율 높이려’ 쓴 방...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802077.html",
+     "t": "2026-12-08T16:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "감자튀김·커피 속 ‘이 물질’⋯많이 먹은 사람 고혈압 위험 12%↑",
+     "link": "https://kormedi.com/?p=2920925",
+     "t": "2026-12-08T15:01:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "“협심증·심근경색 주의” 커피, 하루에 네 잔 마시면 위험",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120801311.html",
+     "t": "2026-12-08T11:31:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "염증",
    "kind": "질환·증상",
-   "count": 10,
+   "count": 9,
    "angles": [
     "부작용"
    ],
@@ -399,48 +441,6 @@
      "link": "https://www.sisajournal.com/news/articleView.html?idxno=396648",
      "t": "2026-12-08T10:10:00+09:00",
      "by": "sisajournal.com"
-    }
-   ]
-  },
-  {
-   "name": "커피",
-   "kind": "식품·제철",
-   "count": 9,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "감자튀김·커피 속 '이것', 고혈압 위험 높인다?…습관처럼 먹었다면 주...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71161",
-     "t": "2026-12-08T20:30:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "“ 운동 전에 커피 마셔라” 20kg 뺀 소유가 ‘ 운동 효율 높이려’ 쓴 방...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802077.html",
-     "t": "2026-12-08T16:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "감자튀김·커피 속 ‘이 물질’⋯많이 먹은 사람 고혈압 위험 12%↑",
-     "link": "https://kormedi.com/?p=2920925",
-     "t": "2026-12-08T15:01:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“협심증·심근경색 주의” 커피, 하루에 네 잔 마시면 위험",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120801311.html",
-     "t": "2026-12-08T11:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "하루 3잔 넘는 커피, 심장 건강엔 독?",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467144",
-     "t": "2026-12-08T10:48:00+09:00",
-     "by": "goodnews1.com"
     }
    ]
   },

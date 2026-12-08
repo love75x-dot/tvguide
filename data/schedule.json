@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-08T22:07:54.177534+09:00",
+ "generated": "2026-12-08T23:07:57.721652+09:00",
  "channels": [
   {
    "id": "kbs1",
    "name": "KBS1",
    "ok": true,
-   "updated": "2026-12-08T22:07:54.177534+09:00",
+   "updated": "2026-12-08T23:07:57.721652+09:00",
    "programs": [
     {
      "start": "2026-12-08T05:00:00+09:00",
@@ -1357,7 +1357,7 @@
    "id": "kbs2",
    "name": "KBS2",
    "ok": true,
-   "updated": "2026-12-08T22:07:54.177534+09:00",
+   "updated": "2026-12-08T23:07:57.721652+09:00",
    "programs": [
     {
      "start": "2026-12-08T05:00:00+09:00",
@@ -2303,7 +2303,7 @@
    "id": "mbc",
    "name": "MBC",
    "ok": true,
-   "updated": "2026-12-08T22:07:54.177534+09:00",
+   "updated": "2026-12-08T23:07:57.721652+09:00",
    "programs": [
     {
      "start": "2026-12-08T05:00:00+09:00",
@@ -3256,7 +3256,7 @@
    "id": "sbs",
    "name": "SBS",
    "ok": true,
-   "updated": "2026-12-08T22:07:54.177534+09:00",
+   "updated": "2026-12-08T23:07:57.721652+09:00",
    "programs": [
     {
      "start": "2026-12-08T05:00:00+09:00",
@@ -4244,7 +4244,7 @@
    "id": "jtbc",
    "name": "JTBC",
    "ok": true,
-   "updated": "2026-12-08T22:07:54.177534+09:00",
+   "updated": "2026-12-08T23:07:57.721652+09:00",
    "programs": [
     {
      "start": "2026-12-08T00:30:00+09:00",
@@ -5134,7 +5134,7 @@
    "id": "tvchosun",
    "name": "TV조선",
    "ok": true,
-   "updated": "2026-12-08T22:07:54.177534+09:00",
+   "updated": "2026-12-08T23:07:57.721652+09:00",
    "programs": [
     {
      "start": "2026-12-08T00:30:00+09:00",
@@ -6128,9 +6128,8 @@
   {
    "id": "channela",
    "name": "채널A",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='ichannela.com', port=443): Max retries exceeded with url: /com/cmm/schedule.do?selectedDate=20261208 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ichannela.com', port=443) at 0x798bc530e570>, 'Connection to ichannela.com timed out. (connect timeout=20)'))",
-   "updated": "2026-12-08T21:07:56.249674+09:00",
+   "ok": true,
+   "updated": "2026-12-08T23:07:57.721652+09:00",
    "programs": [
     {
      "start": "2026-12-08T00:10:00+09:00",
@@ -7111,7 +7110,7 @@
    "id": "mbn",
    "name": "MBN",
    "ok": true,
-   "updated": "2026-12-08T22:07:54.177534+09:00",
+   "updated": "2026-12-08T23:07:57.721652+09:00",
    "programs": [
     {
      "start": "2026-12-08T02:40:00+09:00",
@@ -8085,7 +8084,7 @@
    "id": "tvn",
    "name": "tvN",
    "ok": true,
-   "updated": "2026-12-08T22:07:54.177534+09:00",
+   "updated": "2026-12-08T23:07:57.721652+09:00",
    "programs": [
     {
      "start": "2026-12-05T05:50:00+09:00",
@@ -8800,7 +8799,7 @@
    "id": "ena",
    "name": "ENA",
    "ok": true,
-   "updated": "2026-12-08T22:07:54.177534+09:00",
+   "updated": "2026-12-08T23:07:57.721652+09:00",
    "programs": [
     {
      "start": "2026-12-08T00:33:00+09:00",

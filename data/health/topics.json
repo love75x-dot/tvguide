@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-09T05:08:40.763422+09:00",
+ "updated": "2026-12-09T06:10:44.374483+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 50,
+   "count": 51,
    "angles": [
     "부작용",
     "효능",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "당뇨병은 혈당 이 전부가 아니다",
+     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416177",
+     "t": "2026-12-09T06:00:00+09:00",
+     "by": "monews.co.kr"
+    },
     {
      "title": "“30분 뒤부터 혈당 요동”… 당장 끊어야 할 ‘아침 메뉴’",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802149.html",
@@ -34,25 +40,31 @@
      "link": "https://www.mt.co.kr/thebio/2026/12/08/2026120819590823869",
      "t": "2026-12-08T20:48:00+09:00",
      "by": "mt.co.kr"
-    },
-    {
-     "title": "고 혈당 에 가려진 ‘저 혈당 ’ 위험…실시간 혈당 데이터가 ‘생사 골든타...",
-     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/08/20261208500313?wlog_tag3=naver",
-     "t": "2026-12-08T20:13:00+09:00",
-     "by": "seoul.co.kr"
     }
    ]
   },
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 34,
+   "count": 36,
    "angles": [
     "에 좋은",
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "독감 비급여 주사비 5년새 5배·보험금 3년새 33배…가격 공개로 처방 바...",
+     "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541284",
+     "t": "2026-12-09T05:56:00+09:00",
+     "by": "apsk.co.kr"
+    },
+    {
+     "title": "제주 독감·리노바이러스 동시 유행…주의 당부",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261209052708EKk",
+     "t": "2026-12-09T05:28:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
     {
      "title": "제주에서 독감· 감기 원인 바이러스 동시에 유행",
      "link": "https://jejumbc.com/NewsArticle/877746",
@@ -70,18 +82,6 @@
      "link": "http://www.breaknews.com/1257902",
      "t": "2026-12-08T19:26:00+09:00",
      "by": "breaknews.com"
-    },
-    {
-     "title": "美 내과학회, 독감·코로나19·RSV 예방 접종 권고 지지",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630148",
-     "t": "2026-12-08T16:54:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "독감 에 감기 바이러스까지 기승…제주 방역당국 비상",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850824",
-     "t": "2026-12-08T16:48:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },
@@ -322,6 +322,47 @@
    ]
   },
   {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 11,
+   "angles": [
+    "먹는 법",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "붉은 고기·운동 보충제 속 영양소, 염증 악화시킬 수도",
+     "link": "https://www.voakorea.com/a/what-you-know-ep101/8232605.html",
+     "t": "2026-12-09T05:11:00+09:00",
+     "by": "voakorea.com"
+    },
+    {
+     "title": "“3000원 투자로 염증 줄인다” 쪄서 먹으면 훨씬 좋은 ‘가지’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802969.html",
+     "t": "2026-12-09T00:02:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "아침에 먹는 ‘이 음식 ’, 염증 줄인다? 만성 염증 막는 아침 습관 8가지",
+     "link": "https://kormedi.com/?p=2920296",
+     "t": "2026-12-08T22:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "“염증물질 먹는 셈”… 의사가 뜯어 말리고 싶다는 ‘식습관’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802408.html",
+     "t": "2026-12-08T18:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "'신장 손상과 뇌 염증' 연관성 제시",
+     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2319367",
+     "t": "2026-12-08T15:31:00+09:00",
+     "by": "daejonilbo.com"
+    }
+   ]
+  },
+  {
    "name": "고혈압",
    "kind": "질환·증상",
    "count": 10,
@@ -359,47 +400,6 @@
      "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/07/20261207500203?wlog_tag3=naver",
      "t": "2026-12-07T15:55:00+09:00",
      "by": "seoul.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 10,
-   "angles": [
-    "먹는 법",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "“3000원 투자로 염증 줄인다” 쪄서 먹으면 훨씬 좋은 ‘가지’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802969.html",
-     "t": "2026-12-09T00:02:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "아침에 먹는 ‘이 음식 ’, 염증 줄인다? 만성 염증 막는 아침 습관 8가지",
-     "link": "https://kormedi.com/?p=2920296",
-     "t": "2026-12-08T22:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“염증물질 먹는 셈”… 의사가 뜯어 말리고 싶다는 ‘식습관’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802408.html",
-     "t": "2026-12-08T18:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "'신장 손상과 뇌 염증' 연관성 제시",
-     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2319367",
-     "t": "2026-12-08T15:31:00+09:00",
-     "by": "daejonilbo.com"
-    },
-    {
-     "title": "신장 손상과 뇌 염증의 연결고리 찾았다",
-     "link": "https://www.dongascience.com/news/view/81307",
-     "t": "2026-12-08T14:10:00+09:00",
-     "by": "dongascience.com"
     }
    ]
   },
@@ -800,6 +800,28 @@
    ]
   },
   {
+   "name": "비타민D",
+   "kind": "영양제",
+   "count": 2,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "겨울철 소아청소년 ‘비타민D 결핍’ 주의…“햇빛·식단으로 챙기세요...",
+     "link": "https://www.dt.co.kr/article/12099623?ref=naver",
+     "t": "2026-12-09T06:00:00+09:00",
+     "by": "dt.co.kr"
+    },
+    {
+     "title": "나이 들수록 부족해지는 비타민D…내 몸에 꼭 필요한 이유",
+     "link": "https://kormedi.com/?p=2919772",
+     "t": "2026-12-07T10:06:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "사과",
    "kind": "식품·제철",
    "count": 2,
@@ -926,20 +948,6 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71074",
      "t": "2026-12-07T16:02:00+09:00",
      "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "결핵",
-   "kind": "질환·증상",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "“고령 결핵 환자 증가 추세… 빠르게 잡고 확실히 치료해야, 폐암 막는...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401670.html",
-     "t": "2026-12-07T08:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   }

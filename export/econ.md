@@ -1,34 +1,34 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-09 05:08 (한국 시간)
+갱신: 2026-12-09 06:10 (한국 시간)
 ## 지금 이슈
 1. **경기남부광역철도** (언론사 16곳)
-   - 금천구, GTX-D 가산디지털단지역 반영 환영 https://www.seoul.co.kr/news/publicnews/seoul_local/news_seoul/2026/12/09/20261209020004?wlog_tag3=naver
-   - “강남까지 30분… GTX 초역세권 15억원까지 오를수도” https://www.chosun.com/economy/realty/2026/12/09/IQR3MRBX2VH3FBIUQ474PPXCQU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - 수원특례시, 경기남부광역철도 계획안 반영…격자형 철도망 구축 속도 http://www.newstown.co.kr/news/articleView.html?idxno=724955
-2. **철도** (언론사 41곳)
-   - 철도 노조 10일 총파업 예고… 경기·인천 비상대책 마련 https://www.seoul.co.kr/news/publicnews/local_govern/2026/12/09/20261209019006?wlog_tag3=naver
-   - '총파업 D-1'… 철도 노사, 안전인력 충원 등 쟁점 막판교섭 주목 https://www.yna.co.kr/view/AKR20261208174900063?input=1195m
-   - 막판 교섭 공전… 10일, 전국 철도 멈출까 https://www.mt.co.kr/estate/2026/12/09/2026120819390429381
-3. **광역** (언론사 26곳)
+   - "20년 만에 지하철 온다" 일산 식사동·풍동, 10년째 집값 제자리 벗어난... https://realty.chosun.com/site/data/html_dir/2026/12/08/2026120802674.html
+   - 철도 계획 발표 날 산 집, 5년 뒤 1억 손해… 노선은 아직 예타 중 https://biz.chosun.com/real_estate/real_estate_general/2026/12/09/O2DMQA3R7BACZKEHS4STZOFSGY/?utm_source=naver&utm_medium=original&utm_campaign=biz
+   - GTX D·E·F 등 광역철도 11개 신설…수도권 출퇴근 시간 10% 단축[코주부... https://www.sedaily.com/article/20124327?ref=naver
+2. **철도** (언론사 32곳)
+   - 철도 노조, 오늘 밤 9시 ‘최종 시한’…진전 없으면 10일 총파업 https://biz.heraldcorp.com/article/10963201?ref=naver
+   - 철도 계획 발표 날 산 집, 5년 뒤 1억 손해… 노선은 아직 예타 중 https://biz.chosun.com/real_estate/real_estate_general/2026/12/09/O2DMQA3R7BACZKEHS4STZOFSGY/?utm_source=naver&utm_medium=original&utm_campaign=biz
+   - 철도 노사, 총파업 하루 앞둔 9일 막판 교섭 https://www.goodnews1.com/news/articleView.html?idxno=467208
+3. **코스피** (언론사 25곳)
+   - JP모건, 내년 코스피 전망치 42% 낮춰...ETF의 변동성 확대와 AI 투자심리... http://www.beyondpost.co.kr/view.php?ud=2026120905563465992aaae0046f_30
+   - 상장 제약·바이오사 3Q 누적 평균 매출총이익 코스피 2882억원, 코스닥... https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336331
+   - [금융 직썰] FOMC와 '네 마녀의 날'이 겹쳤다…코스피, '수급 뇌관' 터지... https://www.ziksir.com/news/articleView.html?idxno=156195
+4. **광역** (언론사 22곳)
+   - 경주 아화역에서 북울산역을 광역 전철로 https://www.pressian.com/pages/articles/2026120819143508796?utm_source=naver&utm_medium=search
    - 경기도 광역 교통사업 30개 국가계획 반영…출퇴근길 획기적 개선 기대 https://www.eroun.net/news/articleView.html?idxno=98188
    - 강원특별자치도, 광역 교통시행계획 사상 첫 이름 올려…초 광역 망 길 열... https://www.kwnews.co.kr/article/20261208501493
-   - 제5차 대도시권 광역 교통 계획안에 전남광주 5개 사업 반영 https://mpmbc.co.kr/NewsArticle/1549291
-4. **코스피** (언론사 24곳)
-   - 코스피 2.00% 반등 5,328…LG에너지솔루션 7.5%·에코프로비엠 11.5% 상승 https://www.cbci.co.kr/news/articleView.html?idxno=634513
-   - 코스피 200 반등에도 관련 ETF·ETN 거래 21.6% 감소 http://www.kjdaily.com/article.php?aid=1796743473694826276
-   - 두산에너빌리티 주가 강보합, 5만원은 '하회'… 코스피 2% 반등 https://www.cbci.co.kr/news/articleView.html?idxno=634512
-5. **반영** (언론사 22곳)
+5. **반영** (언론사 18곳)
    - 금천구, GTX-D 가산디지털단지역 반영 환영 https://www.seoul.co.kr/news/publicnews/seoul_local/news_seoul/2026/12/09/20261209020004?wlog_tag3=naver
    - 경기도 광역 교통사업 30개 국가계획 반영…출퇴근길 획기적 개선 기대 https://www.eroun.net/news/articleView.html?idxno=98188
    - 수원특례시, 경기남부 광역철도 계획안 반영…격자형 철도망 구축 속도 http://www.newstown.co.kr/news/articleView.html?idxno=724955
-6. **금리** (언론사 17곳)
-   - '디지털 금' 위기속 금값 꿈틀…전문가들 "금리 고점을 노려라" https://www.nocutnews.co.kr/news/6618928?utm_source=naver&utm_medium=article&utm_campaign=20261209050058
-   - 美 고용 6000명 줄어도 실업률 4%…연준 금리 셈법 달라지나 https://www.g-enews.com/view.php?ud=2026120820205587769a1f309431_1
-   - 미국 금리 발표시간 한국시간은?…트럼프 '대폭 인하' 압박, FOMC 점도표... https://www.cbci.co.kr/news/articleView.html?idxno=634580
-7. **연장** (언론사 15곳)
+6. **금리** (언론사 18곳)
+   - 그 귀한 고정 금리 인데 인기 최악…보금자리론 외면받는 진짜 이유 https://www.mk.co.kr/article/12229440
+   - 연 3.8% 예금에 5000억 몰렸다…은행권 고 금리 특판 '완판 행진' https://www.newsis.com/view/NISX20261208_0003900946
+   - 美 국채 금리 소폭 상승…연준 올해 마지막 금리 결정 앞두고 관망세 https://www.news1.kr/world/usa-canada/6380427
+7. **연장** (언론사 14곳)
+   - 집값 95주 만에 꺾였지만...전셋값·매수심리 불안에 토허구역 연장 가... https://www.newspim.com/news/view/20261208001038
+   - GTX-C·위례과천선 연장 호재…청약 앞둔 의왕 아파트 관심 https://www.newsis.com/view/NISX20261208_0003900149
    - 장성군 '광주신산업선' 장성역 연장 건의 추진 https://www.jnilbo.com/news/articleView.html?idxno=90000091249
-   - [취재수첩] 정년 연장 시간표에 빠진 청년 고용 https://www.hankyung.com/article/2026120874321
-   - 용인특례시, 경강선 연장·중부권 광역철도 동시 추진 https://www.mk.co.kr/article/12229328
 
 ## 신청 마감 임박
 - 중랑노인 복지 관, 2027년 노인일자리 참여자 모집…월 29만 원 지급 (마감 2026-12-11) https://www.gukjenews.com/news/articleView.html?idxno=3775988
@@ -37,33 +37,33 @@
 - 중부4군 공동장사시설 부지 모집 설명회 4개 군 순회 진행 (마감 2027-03-02) http://www.breaknews.com/1257912
 
 ## 최근 24시간 소식
-- 식품업계 판 뒤집은 해외 실적… 동원F＆B 연 매출 5조 ‘노크’ (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2026/12/09/20261209032005?wlog_tag3=naver
-- 광진 청년 어학·자격시험 응시료 드려요 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/seoul_local/news_seoul/2026/12/09/20261209021004?wlog_tag3=naver
-- 모듈러주택 2만 가구 발주한다지만…특별법 표류·LH 사업 차질 (news1.kr) https://www.news1.kr/realestate/general/6380145
-- 작은 실천이 기후 희망으로… 동대문 깨운 ‘탄소중립 나비 효과’ [현... (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/seoul_local/place_seoul/2026/12/09/20261209021003?wlog_tag3=naver
-- [인사] (seoul.co.kr) https://www.seoul.co.kr/news/peoples/movement/2026/12/09/20261209023003?wlog_tag3=naver
-- 금천구, GTX-D 가산디지털단지역 반영 환영 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/seoul_local/news_seoul/2026/12/09/20261209020004?wlog_tag3=naver
-- 성장하는 김해 ‘대중교통 혁명’… 기다림 줄이고 생활권 잇는다 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/09/20261209022002?wlog_tag3=naver
-- [열린세상] 용산국제업무지구의 미래 (seoul.co.kr) https://www.seoul.co.kr/news/editOpinion/world-stories/2026/12/09/20261209027005?wlog_tag3=naver
-- 12월 아아·아이스크림 불티, 경량패딩 강세…계절공식 깨뜨린 이상기후 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01272646645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 오렌지주스 6% 급락·대두유 3% 하락…식품주 원가에 미칠 영향 얼마나... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=512291
-- 철도 노조 10일 총파업 예고… 경기·인천 비상대책 마련 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/2026/12/09/20261209019006?wlog_tag3=naver
-- ‘조작기소특검’ 특검보 7명 임명… 검경·민변 출신 포진 (seoul.co.kr) https://www.seoul.co.kr/news/society/law/2026/12/09/20261209010004?wlog_tag3=naver
-- "서울 몰린 외국인, 전국으로"… 마이스로 지역관광 키운다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01249686645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- [글로벌 비즈 브리핑] "AI 통제 불능"...MS의 경고 外 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000351577?division=NAVER
-- 5억 빌려 5년간 1.3억 냈는데…아직도 빚이 4.7억인 이유 (segye.com) https://www.segye.com/newsView/20261209501072?OutUrl=naver
-- “디지털金 비트코인 못 믿어”… 전세계 金에 투자자금 몰려 [경제 레... (segye.com) https://www.segye.com/newsView/20261208515096?OutUrl=naver
-- 1750만뷰 알바 영상에 다시 뜬 ‘토스트’…고 물가 속 마냥 웃지 못하는... (segye.com) https://www.segye.com/newsView/20261208513282?OutUrl=naver
-- [공익을 위하여] ESG 공시 '세이프하버' 필요하다 (lawtimes.co.kr) https://www.lawtimes.co.kr/news/articleView.html?idxno=230692
-- 화성시민 10명 중 6명 이상 “경기통합국제공항 필요성 공감, 건설 사업... (kyeonggi.com) https://www.kyeonggi.com/article/20261208580478
-- [야고부-한윤조 ] 증시가 삼킨 민생 (imaeil.com) https://www.imaeil.com/page/view/2026120816350575481
-- '디지털 금' 위기속 금값 꿈틀…전문가들 "금리 고점을 노려라" (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6618928?utm_source=naver&utm_medium=article&utm_campaign=20261209050058
-- 71억 주고 사도 해외 반출 불가?…‘나폴레옹 검’ 경매 나온다 (sedaily.com) https://www.sedaily.com/article/20124236?ref=naver
-- 檢미래위, '조작기소 특검 종료'까지 버티기? …"결론 안 낼 수도" (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6618823?utm_source=naver&utm_medium=article&utm_campaign=20261209050057
-- 70억 빌려주고 집 팔았다…압구정 파격 ‘집주인 대출 ’ (joongang.co.kr) https://www.joongang.co.kr/article/25485857
-- [출근길포인트]2040년 광역철도 3000㎞로 확대…5극3특 '1시간 교통생활... (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=329152
-- [단독] 실리콘투, 지분 투자한 ‘스코시’ 파산보호…자금 회수 빨간불 (etoday.co.kr) https://www.etoday.co.kr/news/view/2657633
-- [단독] ① 고양시 대곡 공공택지 '갈머리마을' 제외, 재해검토서 종합란... (newswhoplus.com) https://www.newswhoplus.com/news/articleView.html?idxno=76455
-- '총파업 D-1'… 철도 노사, 안전인력 충원 등 쟁점 막판교섭 주목 (yna.co.kr) https://www.yna.co.kr/view/AKR20261208174900063?input=1195m
-- 뉴욕증시, AI주 저가 매수에 반등…다우 0.26%↑ (kbmaeil.com) https://www.kbmaeil.com/article/20261209500007
-- 이스라엘 총선 후 아이젠코트, 의회 신임 투표로 총리 취임 가능성 커져 (donga.com) https://www.donga.com/news/Inter/article/all/20261209/135166086/1
+- "디지털 건설기준으로, 설계·시공을 보다 효율적이고 안전하게" (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792837&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=
+- '경영 복귀 1년' 차명훈 코인원 대표, 점유율은 확 높여지만 실적은 뒷... (consumernews.co.kr) http://www.consumernews.co.kr/news/articleView.html?idxno=769945
+- [속보]기술주 반등에 나스닥 0.8%↑…FOMC 앞두고 관망 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01390726645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 그 귀한 고정 금리 인데 인기 최악…보금자리론 외면받는 진짜 이유 (mk.co.kr) https://www.mk.co.kr/article/12229440
+- 이재한 충북도 정무특보 "충북 균형발전, 10년 발판 마련" (ccreview.co.kr) https://www.ccreview.co.kr/news/articleView.html?idxno=364762
+- JP모건, 내년 코스피 전망치 42% 낮춰...ETF의 변동성 확대와 AI 투자심리... (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=2026120905563465992aaae0046f_30
+- 철도 노조, 오늘 밤 9시 ‘최종 시한’…진전 없으면 10일 총파업 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10963201?ref=naver
+- 경주 아화역에서 북울산역을 광역 전철로 (pressian.com) https://www.pressian.com/pages/articles/2026120819143508796?utm_source=naver&utm_medium=search
+- 충북인권센터, 인력 3명이 상담·조사 도맡아…구제 연결은 과제 (ccreview.co.kr) https://www.ccreview.co.kr/news/articleView.html?idxno=364760
+- 전문경영인 퇴진, 대주주 갈등…한미약품, '선진 거버넌스' 난항 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=423686
+- 엔비디아, 中에 비공개 2개 조항…“기술 美 이전 안 한다”[글로벌 모... (sedaily.com) https://www.sedaily.com/article/20124392?ref=naver
+- '재초환 폭탄' 방배삼익 재건축 조합장 "은퇴자들은 집 팔라는 얘기" [인... (realty.chosun.com) https://realty.chosun.com/site/data/html_dir/2026/12/08/2026120802237.html
+- "20년 만에 지하철 온다" 일산 식사동·풍동, 10년째 집값 제자리 벗어난... (realty.chosun.com) https://realty.chosun.com/site/data/html_dir/2026/12/08/2026120802674.html
+- [15억의 경계선]② 강남3구 매물 85% 늘어… 수억 싸게 팔린 집, 다음 거... (biz.chosun.com) https://biz.chosun.com/real_estate/real_estate_general/2026/12/09/QVINGR4D2BBAFD4EFNT4N2ZIJ4/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- 집창촌 문닫자 생계도 막혔다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01334966645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [연무대] 국힘 경기도 원외 당협위원장의 두 모습 (kgnews.co.kr) http://www.kgnews.co.kr/news/article.html?no=922822
+- 메트로신문 12월 9일자 한줄뉴스 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261208501136
+- 'IPO 추진' 인텔릭스, 해외 사업 확대…글로벌 매출 비중 60% 목표 (mtn.co.kr) https://news.mtn.co.kr/article/2026120820004252995
+- [인터뷰]“단순 기후현상 아닌 공급망 충격” (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01328406645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 거래 반 토막·경매 열기도 ‘뚝’…거침없던 서울 집값 조정 국면 진입... (etoday.co.kr) https://www.etoday.co.kr/news/view/2658292
+- 상장 제약·바이오사 3Q 누적 평균 매출총이익 코스피 2882억원, 코스닥... (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336331
+- 마더스제약·아델·이노보테라퓨틱스 줄줄이 상장 철회…제약·바이오 ... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081034420370391
+- “퇴직연금은 시간의 힘에 투자하세요” (magazine.hankyung.com) https://magazine.hankyung.com/money/article/202611198633c
+- [60+ 궁금증] 유튜브 정보, 진짜일까? 가짜일까? 구별법 (bravo.etoday.co.kr) https://bravo.etoday.co.kr/view/atc_view/20592
+- ‘연공서열’ 깬 은행장 인사…70년대생부터 비은행 CEO까지 (kukinews.com) https://www.kukinews.com/article/view/kuk202612080163?mtm_campaign=naver
+- 큰손들 연말결산 돌입…조직·전략 막바지 재정비 (mtn.co.kr) https://news.mtn.co.kr/article/2026120815221713016
+- 철도 계획 발표 날 산 집, 5년 뒤 1억 손해… 노선은 아직 예타 중 (biz.chosun.com) https://biz.chosun.com/real_estate/real_estate_general/2026/12/09/O2DMQA3R7BACZKEHS4STZOFSGY/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- "경기 동북부 공략" 이마트 트레이더스 의정부점 10일 개점 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01338246645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [피클發 AI 에이전트 전쟁] ①국내외 5개사 격돌… 플랫폼은 ‘빗장’ (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081242072080412
+- [박상병 칼럼] 다시 불거진 '명청갈등'… 총선 땐 누가 웃을까 (ajunews.com) https://www.ajunews.com/view/20261208074543134

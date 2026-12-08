@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:08:40.763422+09:00",
+ "updated": "2026-12-09T06:10:44.374483+09:00",
  "topics": [
   {
    "name": "김장",
@@ -45,7 +45,7 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 74,
+   "count": 73,
    "angles": [
     "절약",
     "추천"
@@ -284,47 +284,6 @@
    ]
   },
   {
-   "name": "가습기",
-   "kind": "계절 살림",
-   "count": 7,
-   "angles": [
-    "방법",
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "[위키꿀팁] 가습기 '락스'를 쓴다면 식초는 금물, 냄새 없이 헹구세요",
-     "link": "https://www.wikitree.co.kr/articles/1181505",
-     "t": "2026-12-08T20:42:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "디에스필터, 수소연료전지 핵심 '막 가습기 ' 국산화 추진",
-     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283197",
-     "t": "2026-12-08T15:34:00+09:00",
-     "by": "businesskorea.co.kr"
-    },
-    {
-     "title": "“ 가습기 살균제 배상 심의에 피해자 참여 보장하라”",
-     "link": "http://www.kwangju.co.kr/article.php?aid=1796643000806108006",
-     "t": "2026-12-07T20:36:00+09:00",
-     "by": "kwangju.co.kr"
-    },
-    {
-     "title": "엔퍼센트, 롯데백화점 본점서 ‘5초세척 스텐 가습기 ’ 팝업 운영",
-     "link": "https://www.globalepic.co.kr/view.php?ud=2026120715151120456cf2d78c68_29",
-     "t": "2026-12-07T15:20:00+09:00",
-     "by": "globalepic.co.kr"
-    },
-    {
-     "title": "쿠쿠, 난방철 가습기 2종·'온열 흙 토퍼 매트' 제안",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787786",
-     "t": "2026-12-07T12:12:00+09:00",
-     "by": "slist.kr"
-    }
-   ]
-  },
-  {
    "name": "정리",
    "kind": "정리·수납",
    "count": 7,
@@ -401,6 +360,47 @@
      "link": "https://www.newsis.com/view/NISX20261207_0003898769",
      "t": "2026-12-07T14:35:00+09:00",
      "by": "newsis.com"
+    }
+   ]
+  },
+  {
+   "name": "가습기",
+   "kind": "계절 살림",
+   "count": 6,
+   "angles": [
+    "방법",
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "[위키꿀팁] 가습기 '락스'를 쓴다면 식초는 금물, 냄새 없이 헹구세요",
+     "link": "https://www.wikitree.co.kr/articles/1181505",
+     "t": "2026-12-08T20:42:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "디에스필터, 수소연료전지 핵심 '막 가습기 ' 국산화 추진",
+     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283197",
+     "t": "2026-12-08T15:34:00+09:00",
+     "by": "businesskorea.co.kr"
+    },
+    {
+     "title": "“ 가습기 살균제 배상 심의에 피해자 참여 보장하라”",
+     "link": "http://www.kwangju.co.kr/article.php?aid=1796643000806108006",
+     "t": "2026-12-07T20:36:00+09:00",
+     "by": "kwangju.co.kr"
+    },
+    {
+     "title": "엔퍼센트, 롯데백화점 본점서 ‘5초세척 스텐 가습기 ’ 팝업 운영",
+     "link": "https://www.globalepic.co.kr/view.php?ud=2026120715151120456cf2d78c68_29",
+     "t": "2026-12-07T15:20:00+09:00",
+     "by": "globalepic.co.kr"
+    },
+    {
+     "title": "쿠쿠, 난방철 가습기 2종·'온열 흙 토퍼 매트' 제안",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787786",
+     "t": "2026-12-07T12:12:00+09:00",
+     "by": "slist.kr"
     }
    ]
   },

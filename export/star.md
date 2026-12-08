@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-09 05:08 (한국 시간)
+갱신: 2026-12-09 06:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 보만 스님, '입냄새' 때문 스님들 싸움 목격…"실제로 마늘 취식 금지"... (기사 1건) https://news.nate.com/view/20261208n34864
 - 김광규, 송도 50평 떠나 연희동 입성…인테리어 싹 뜯어고쳤다 (기사 1건) https://news.nate.com/view/20261208n28297
@@ -10,23 +10,31 @@
 - 김혜수, 비리검사 아니었다…악의 축 조우진에 "반드시 잡는다" 선전포고 (... (기사 3건) https://news.nate.com/view/20261208n36203
 - [전문] 러블리즈 진, 결혼 발표 나흘만 사과문 게재…"표현과 행동에 신중... (기사 1건) https://news.nate.com/view/20261208n30534
 - 김해준♥김승혜, 결혼 2년만에 낳은 '첫 딸 얼굴'에 깜짝…"아빠 판박이" ... (기사 2건) https://news.nate.com/view/20261208n32398
-- 엑소 카이, 최근 배우 소속사에 캐스팅 당했다…유재석 "30대에도?" 충격 (... (기사 1건) https://news.nate.com/view/20261208n35104
+- 엑소 카이, 최근 배우 소속사에 캐스팅 당했다…유재석 "30대에도?" 충격 (... (기사 2건) https://news.nate.com/view/20261208n35104
 - 에릭남, 전처와 화끈한 이혼 토크…10년 전 추억 회상 (기사 1건) https://news.nate.com/view/20261208n26708
+- "흐린눈 불가능"…'두 번째 시그널' 조진웅 등장에 몰입 와장창, 시청률도 ... (기사 3건) https://news.nate.com/view/20261208n03678
 - 태연, 집순이 된 안타까운 이유…"목격담 소란스러워, 고립 생활하게 됐다"... (기사 1건) https://news.nate.com/view/20261208n32295
 - "곰국 끓이듯 자가복제" 나영석, 장사 예능 1%대 굴욕 딛고…단 2회 만에 ... (기사 1건) https://news.nate.com/view/20261208n21577
 - '나솔 31기' 변호사 상철, 배슬기 남편 고소…이유 보니 (기사 1건) https://news.nate.com/view/20261208n24643
 - "다 고쳤나봐" vs "화장이 살린 것" 성형 논란 '이지아'…결국 사실 밝혔... (기사 1건) https://news.nate.com/view/20261208n26129
+- 홍진경, 안타까운 근황 밝혔다…"주식 97% 손실, 10년 째 못 팔아" (옥문아... (기사 1건) https://news.nate.com/view/20261208n35460
+- "오히려 좋아" 터진 김유정 타투…손목부터 등까지 해외서도 반응 폭발 (기사 3건) https://news.nate.com/view/20261208n17352
 - 송혜교, 과감한 쇼츠로 뽐낸 각선미…공유와 손 꼭 잡고 역대급 투샷 (기사 1건) https://news.nate.com/view/20261208n17728
 - 신민아, 55억에 산 용리단길 땅→8년 만에 2배 이상 '껑충'…토지 가격만 '... (기사 1건) https://news.nate.com/view/20261208n19420
-- 카리나가 입은 산타걸 의상, 결국 정식 판매…가격은 17만원 [엑's 이슈] (기사 1건) https://news.nate.com/view/20261208n03395
-- 남편 사망 후 딸 홀로 키운 母 "죽음에 트라우마 있어"(이호선 상담소) [종... (기사 1건) https://news.nate.com/view/20261208n35288
-- [사진]최지우, 51세라고 믿기질 않는 미모 (기사 2건) https://news.nate.com/view/20261208n06972
 
 ## 최근 연예 기사
+- 드라마 만들던 제작사, 뮤지컬 제작 뛰어들었다…‘폭군의 셰프’ ‘우영우’ 무대로 (데일리안) https://news.google.com/rss/articles/CBMimAJBVV95cUxPQmllZ0dFTHFuUzNVeVJuU3gyYl8tYU9HQUJrUXNGN1ZIY3hLajN4UXRoUlhRUXNpOEh0b05XV2FOajhtLWJFMTN5a0ZzcUZtWlVlUXRQaUV0TzRBV2x0R19hLV92Y2pSa3NPOXFkQW9PLWtPRDhaenhNTW5CQlg1T0haRHBVYVZ3Z2FEaGhMdGpaVnpScVFlYndmd3pQNjNOU3ZLS1M2YkQwcnJNMWxsU21QV0YyRXN5VVNvb0hPSlFIWExHUzF0Wi1KSE5xbllJOGRqWFZweHFCRnpBMFhiUlpUMmFTdVRpd1lSRDZ4U1NmWnFMTTFfTHhpcFVxRVNqTXNBMVRUOFhUYWJ3bTFTYkpXQkdTTlNj?oc=5
+- 결혼 발표 러블리즈 진, 갑자기 사과 "비하 의도 없어" (뉴시스) https://news.google.com/rss/articles/CBMic0FVX3lxTE9ONElqOVVsSExwcENyMVU3aE84bGhwLXdhLUV2MzdBc3BKZkc2VjB2QlhiUDFRVkhfY0U5cjRqeWkzMHN3cm5Pd2NQZjlTRVFxUk9MOC1XdU1FQVM0aUI0LU9BTWRFbDNMdmM5ejFyaElPTEXSAXhBVV95cUxNOURYY1ppeU5BYmpiTEF2cGJJVkhrLVJ0X2lmTUpITUZ2TjVONEhMSmJULTNobi1pZElhRjMxWm1hOXg0ZHZRMlUtR2VEajNSR0RkZm9TaWFLYjdQbjVmOUJYajBhWWp0WUo2ZUhiT2ozYzByRTJEYkc?oc=5
+- 최유리, 드라마 ‘두번째 시그널’ OST 가창 참여···‘가리워진 길’ 발매 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE14TXNoM25xOGxKeW1JcXhzWnpyY29FVXJNZGNSZ04zVTZOUGpGVHVUQUk5a0RnVDVCa2pqSWR6ZjRXRU5YMWM0aVdmd2RkYlB3Y3Zrd3pXbldVdi05OWfSAWNBVV95cUxOY3IzajgxOFhhaUtrVXNhbnpCOUMydUpXcE82RkhpYnRORGJQUHhheEV1eTI3a3ktLWloMG9wdjZsZzdtY2t5OF92MVNfb2ZMaXktcGJEWktYWXdFYnMwc0hFWlU?oc=5
+- 김유정 ‘친애하는 X’, ATA 최우수 OTT 드라마상…아시아 무대서 작품상·배우상 석권 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fWlh4QUNNYXlOR1RvSjZrUUhFSHRwS1RDMEhSeWlwWXQ0Z1dsdGJOcUpiNHZ5RFVNSVE4Um5wQkVESXZtYWMyNzhOVQ?oc=5
+- 10년 만에 시즌2 떴는데…첫방부터 반응 확 갈린 초기대작 ‘한국 드라마’ (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZNndNb1lKWTViY3V1YTVPalJITzFPLUZzaWhqQWV1UnVuVllXLWljbmREQkF2aHRZTnI4OUVhZnR1ZnYwVkhUZnE1eVh3cWFFQndMdHd3?oc=5
+- '51세' 김종국, 결혼 1년 넘긴 새신랑인데..'근육 스님' 될 뻔 "결혼했습니다" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPZXFsZS1PU2c1dU4tRlp5Y214OThWMlVMYW5yRGw3QVpWWUFKZC02aWpPVW5xeGN5UlhzbFVQZ2ZOM3YySUNvNXgwMERTOFFnak1tLTd2MmtzR1pRRTRYcW1yTU8xSG5nVGlRcDNHc0Z1NTQtMnJ3SFhBRVpMWXV5Sk1tUXc?oc=5
+- [신재훈의 광고썰전 (318)] 드라마 “미안하다 사랑한다”를 완전 개콘으로 만든 소지섭의 G마켓 광고 (뉴스투데이) https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NNy1lLUg2a0xYTDVNWHJMYlgxWUFSWmpaRklTYjdEd2U0a1ZuRDYzZDBTc0ZGcC1QYzY4SWo0WmxpODVBYnk5ZGUxYXZlcUpicFFyVmFfaHBDT3pRdnc?oc=5
+- 양상국 천이슬 열애 "교제한 지 한 달…예쁘게 봐주세요" (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxaWJsV0NNRU40VnpUOUNvTGRHUzE4SXlyVzd3aFVsWUI1cFhTdHhJanB3dFBOQmlIXzdlZjVHdUpqRlVJQTZsdzRQbU9NOFJrV0hsdw?oc=5
 - [현장영상] 교육인권센터 예산 26억6,500만 원…예결위 "일률 편성" 질타, 교육활동 보호·민간단체 예능 증액 쟁점 (전북미래교육신문) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUUG4ySUdRVkNSYUFRa1FuNG54ckljWnV2b0tiQnFxQjNNX3R4UGpMSVliVWpJU3hEWGZQZDZoZVREWlBsVVphZnBtQzZ2Rjc1QnJ6WVlDaF84d0oyaW9lQw?oc=5
+- ‘2026 KBS 연기대상’, 1차 티저 공개, 오는 31일 KBS 2TV 방송 (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE16eXRIUXV6OGJueUcwMWdmMllNUk1fUk54ck9IOUtPOHJ0UEY2UEwtRXBNVThiNkpQZEhfc25KLUVlZWxDZmdwdmVzOS1DRWtubFhPRFJtczRSUWhYNklkdEpvYzRYQ2hocWNhN1B3?oc=5
 - ‘구해줘! 홈즈’ 양상국·김대호·츄 ‘양대츄’ 결성, 경기도 용인 임장 나선다 (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE04MlBoWEpteGg5b0lRWV9Ba1VFMUZBMDF4X01xSkRtYzFwUURvOTVQbnlVLTA0YjVoQkRfTmJoN0VwTV9vLWt0VjUyLXZ0eGJjenA1TXU4Q0xGeS1va1VNZ01fdjk2U3JfcHJma3lB?oc=5
 - 모두가 방시혁의 사람들 [최훈민의 심연] (매일신문) https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NMjk2M1RJc2FxbGVPOEhZNlZpczVCRmpHRjlZdU9LMHZrVkZocng2R2daNEx0QVhXMVpkZmxxNUJDNkFUQXkzWUxXa2xNamhmN280Q2VLNmYyRE5lQ1Q0eGFR?oc=5
-- 뉴진스, 해린·혜인 두 멤버로 내년 상반기 컴백 (국민일보) https://news.google.com/rss/articles/CBMiWEFVX3lxTFByNUhtNHFHOXB1VVZlMkIxZG1ZTnpJUXpWMDZIaWxETDJ4RXNxWEhKOWY5OEc0VURndVdGck1TNUZHWUR3YWpLMF9OMTVHclB6Q3dFb2dOVlc?oc=5
 - ‘2026 SBS 연기대상’, 오는 31일 생방송 확정, 신동엽·표지훈·전소영 3MC 호흡 (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTFBRWEZTUG5ybzFuNDNrMnVxbDR4N3UxQzBTNExHVVJTcmx2LXF2TkZvNVdVbGVIdlo0c3VzMTV5S3hpXzBlMUVqdERGeWdvSkFPVUtlYUJlUWQ2VFlKamhUUk9CVTNxR3NyNy1TcEVR?oc=5
 - 아옳이, 연애 삼매경에 이젠 뭘해도 기승전… (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wRWpUTmw1QUpTTDVHaHFKN0tMa2xyUFhxV1YxZllWX3hsUVYyaTlyV1NTWUlVRm5PX0t6RS1MeDBQNWJBUnpHdjFWNl9PSWMtSEYxQ0tfalVrUXNXcUw3SQ?oc=5
 - 김유정 주연 ‘100일의 거짓말’, 자체 최고 시청률 종영 (شبكة تواصل الإخبارية) https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TMW5IV0pUbkwxLThDelZQMXkzTkNKQjV4U2pPNUpiWERfUkNrcldNbXRhTnlacHpNWjFYLVFuUkNUS0YydVdnRFVtNUliRWJQYkow?oc=5
@@ -43,13 +51,5 @@
 - 엑소 카이 "얼마 전 길거리 캐스팅 당해" (틈만,) (iMBC 연예) https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KbWZTQzJGU1Y0akFVaGhxUFJJMGU0T0NPajJZQW44QUJ3aTNObU90bWsxci0yYTVDc0RzZ1VzbVF2WkppV09WNktQUzVuSG8?oc=5
 - 가족예능 맞아? "더러워" '살림남' 19금 그대로 송출 수위에...갑론을박 [Oh!쎈 이슈] (OSEN) https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xZkhVeVppTW9rNFhJTjh6b3hNSUVKdWZ0cEZDOWJKRDljSm1ERS1XWHBpWWI5WXM0SEczNk5xNm83UEV6c0szdzNlT1RpQkRMYmtR?oc=5
 - ‘SNL’ 김아영, 드라마 ‘지옥에서 온 판사’ 출연 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE91V3FucGFTRVpLZk03QjJRSFNrYnNnLXIxOTEwZjRNREh1a1ZjdTRfVmVQNl9pT2FqY3B4cG9hUnlwbkRqTkV4Vi1CUEZxaTdjekljWQ?oc=5
-- ‘친애하는 X’ 김유정, 해외서 통했다…ATA 최우수 OTT 드라마상에 은상까지 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE50STQ4dzBPQnE3Y3FKTFdpcnJJZWRwMWRxWloxaTBjZmVHNUVkVXdLUTFnaERtemkyTmVHSElaZmdWdFJiVWkyOFlfVFpmbV90YkNSZFBB?oc=5
 - 김혜수, 영생재림교 배후 조우진 향한 반격 예고…“이제 시작이야” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NeEl4NE1WREduTWNxeHkybExHbVBtUVU2NThLS3pCdjFVeXBOaEFMeDhkUWpubThtQzliSUdMX19zMUVWSTZ0U04yQnAzcGQwNFhMYUdvWEpDSHFYNkxJOC04dDVkdw?oc=5
 - Orbitshow : 지금 세계가 가장 좋아하는 드라마 (브런치) https://news.google.com/rss/articles/CBMiRkFVX3lxTE9IVWV0dmJGMjdaWDU2S2dsb2JWZFR0ZWVpTkV4MlpaNEpMQzdRYjViTG40QmQxY2RwYlhSX201c2pGRE95eUE?oc=5
-- 안재홍, 21년 후 이제훈과 무전…살인 누명 쓸 미래 알게 돼 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VODdvSGF5SXd4Nl94ZTk2REFiaDFlQnlMZkZVZUpGTTJOang3U2dxVXB1dzNqNGx4eV9hajNTYlRoR3lmMlBIcGt6dTFIWVBpU2NobmVYUTYxVFZoc0NSNWhHRXdfQQ?oc=5
-- KBS 드라마스페셜 2026 ‘가을 아침’ ‘거짓말 거짓말 거짓말’ 시청 포인트 공개 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiampxOEV3aV85N1E1UHRMQXEtTm9pZC1PMjJ3WVA2ZXNCSEJCQzBpRzJDUmd2NXNXaks2dkIwc2lpMzVhNFFoTVRXdVM1SUpoZzZtY1lENUZSeEhtOXfSAWNBVV95cUxPc25IZzgwY3FlbTRpQkt5NDBsN3pqdTJLSHBlbWhSSExaZ1M0RzdodHVyTUhUZkQ5Wkc3WXR4T3V4aVBFWE5NZlEzXzBVcHRGV2dRbC00clhDWENVWWVQR1lBdTg?oc=5
-- ‘보스의 노골적 취향’ 9·10회 9일 방송, 성훈·오세영 여수 시장서 호텔까지 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1maFVEX0xhcUdJNFp0YzN3ZWhONEFON3pnMFZvclBzQ2o1ckttd3VmZkE2VUl1Z2tYVlc3WXoxemZ1Yl9JVmpOelNRWlhNbVlmamFYOUp3?oc=5
-- 태연 "'노래 부르다 졸도할 뻔…곡 별명이 '너를 죽이는 시간'" (서플 뉴스) https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hZEg1d1dOSzJpS2lROFAwMzJCUUpLWlBWTEdTcGF6TzBLalMzYm5vRHZ2VVlXaU85ZFBFOFZINGNWTVJCU2tYWWRGdDViWVpFNUNoXzJOYkRQN2RX?oc=5
-- ‘러블리즈’ 진, 결혼 발표 나흘 만에 공개 사과…카리나 때문에? (헤럴드경제) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FQ1NiNjY2UEFrRlJRZGhGc2NoUDRaT1RGWDhxQk5VYlpNeFFNd0VrNkk3NFhERlB1cjRKVm9fUEJldklzR09QYTc4WmQ4RkhkLU9MVTl3?oc=5
-- 김동현, UFC 파이터서 예능·굿즈 콘텐츠 사업자로 (شبكة تواصل الإخبارية) https://news.google.com/rss/articles/CBMiU0FVX3lxTE10X1liZlpsTUl5Xy1ZaEVOeEpyd0JEbGZvMVh2VzFNc1VYQm0yYUZLdm42NEF4LWZBbWxMZUVoSFRSTE12cnppQ3BNeWlySTVOclpB?oc=5
-- 러블리즈 진, 사과문 올린 이유는 카리나? (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE1GczFRbWc2dHdUT1VpOXZYZEtCYnpxNlhxNUp4aDUyblRjSHNuSTNreVVXUjJqRXJEQVpYV0t6ZUw0d0FoS3RrX2luTkpDTnpqaGRUeEh0bTB3NS1yb29FRXluOXFTTlAxa2dBb3ZiWlFzQQ?oc=5

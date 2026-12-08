@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-08T15:10:50.162709+09:00",
+ "updated": "2026-12-08T16:08:43.925245+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 53,
+   "count": 54,
    "angles": [
     "효능",
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "양주시 혈당관리 프로그램 마무리…참여자 61.1% 혈당 지표 개선·유지",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775875",
+     "t": "2026-12-08T15:20:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "“혈당 덜 오른다”… 붕어빵 먹을 때 곁들이면 좋은 ‘이 음료’",
      "link": "https://kormedi.com/?p=2920990",
@@ -34,12 +40,6 @@
      "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336257",
      "t": "2026-12-08T09:30:00+09:00",
      "by": "yakup.com"
-    },
-    {
-     "title": "딸기 vs 블루베리, 혈당 엔 누가 더 나을까?",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=581293&class=27&grp=",
-     "t": "2026-12-08T08:31:00+09:00",
-     "by": "joseilbo.com"
     }
    ]
   },
@@ -130,9 +130,15 @@
   {
    "name": "유산균",
    "kind": "영양제",
-   "count": 25,
+   "count": 26,
    "angles": [],
    "items": [
+    {
+     "title": "LG생활 건강 ·한양대, 유산균 엑소좀으로 피부 세포 역노화 가능성 확인",
+     "link": "https://www.fntimes.com/html/view.php?ud=202612081506246897b5b890e35c_18",
+     "t": "2026-12-08T15:12:00+09:00",
+     "by": "fntimes.com"
+    },
     {
      "title": "LG생활건강-한양대, '유산균 유래 엑소좀' 활용 노화 세포 회복 과정 국...",
      "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363934",
@@ -156,12 +162,6 @@
      "link": "http://www.ttlnews.com/news/articleView.html?idxno=3170347",
      "t": "2026-12-08T13:46:00+09:00",
      "by": "ttlnews.com"
-    },
-    {
-     "title": "LG생활건강·한양대, 유산균 엑소좀으로 노화세포 회복 규명",
-     "link": "https://www.fnnews.com/news/202612081307339738",
-     "t": "2026-12-08T13:23:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   },
@@ -406,6 +406,46 @@
    ]
   },
   {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "'신장 손상과 뇌 염증' 연관성 제시",
+     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2319367",
+     "t": "2026-12-08T15:31:00+09:00",
+     "by": "daejonilbo.com"
+    },
+    {
+     "title": "신장 손상과 뇌 염증의 연결고리 찾았다",
+     "link": "https://www.dongascience.com/news/view/81307",
+     "t": "2026-12-08T14:10:00+09:00",
+     "by": "dongascience.com"
+    },
+    {
+     "title": "간에 낀 기름보다 무서운 '간 염증·섬유화'",
+     "link": "https://www.sisajournal.com/news/articleView.html?idxno=396648",
+     "t": "2026-12-08T10:10:00+09:00",
+     "by": "sisajournal.com"
+    },
+    {
+     "title": "살 빼려고 저탄고지 식단 했는데...잘못 먹음 염증 부른다고?",
+     "link": "https://zdnet.co.kr/view/?no=20261208094124",
+     "t": "2026-12-08T10:05:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "살 빼려고 먹는 L-카르니틴…오히려 염증 악화시킬 수도",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60448",
+     "t": "2026-12-07T23:01:00+09:00",
+     "by": "weekly.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "다이어트",
    "kind": "운동·생활",
    "count": 7,
@@ -440,46 +480,6 @@
      "link": "https://kormedi.com/?p=2917144",
      "t": "2026-12-06T21:03:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "신장 손상과 뇌 염증의 연결고리 찾았다",
-     "link": "https://www.dongascience.com/news/view/81307",
-     "t": "2026-12-08T14:10:00+09:00",
-     "by": "dongascience.com"
-    },
-    {
-     "title": "간에 낀 기름보다 무서운 '간 염증·섬유화'",
-     "link": "https://www.sisajournal.com/news/articleView.html?idxno=396648",
-     "t": "2026-12-08T10:10:00+09:00",
-     "by": "sisajournal.com"
-    },
-    {
-     "title": "살 빼려고 저탄고지 식단 했는데...잘못 먹음 염증 부른다고?",
-     "link": "https://zdnet.co.kr/view/?no=20261208094124",
-     "t": "2026-12-08T10:05:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "살 빼려고 먹는 L-카르니틴…오히려 염증 악화시킬 수도",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60448",
-     "t": "2026-12-07T23:01:00+09:00",
-     "by": "weekly.chosun.com"
-    },
-    {
-     "title": "살 빼려고 시작한 '저탄고지' 식단… 오히려 염증 유발한다고?",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71083",
-     "t": "2026-12-07T14:02:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   },
@@ -562,6 +562,46 @@
    ]
   },
   {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 5,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "자주 먹었는데… 밤 늦게 먹으면 수면 방해하는 '이 음식'",
+     "link": "https://www.wikitree.co.kr/articles/1181356",
+     "t": "2026-12-08T15:52:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "수면 양말 신고 자면 혈액순환 잘 된다?... \"더 많이 잘 수 있다\" [팩트...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71108",
+     "t": "2026-12-07T21:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "수면 부족·스트레스, 자율신경 균형 흔든다… 재발 막으려면 환경부터...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71079",
+     "t": "2026-12-07T18:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "“빵 못 먹겠다” 아이린 털어놓은 건강 문제… 어쩌면 ‘수면 부족’ ...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/07/2026120702109.html",
+     "t": "2026-12-07T17:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "다이어트 열쇠는 식탁·수면",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085825",
+     "t": "2026-12-07T14:04:00+09:00",
+     "by": "newsclaim.co.kr"
+    }
+   ]
+  },
+  {
    "name": "오메가3",
    "kind": "영양제",
    "count": 5,
@@ -638,38 +678,6 @@
      "link": "https://www.lawissue.co.kr/view.php?ud=202612070744569675204ead0791_12",
      "t": "2026-12-07T07:46:00+09:00",
      "by": "lawissue.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "수면 양말 신고 자면 혈액순환 잘 된다?... \"더 많이 잘 수 있다\" [팩트...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71108",
-     "t": "2026-12-07T21:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "수면 부족·스트레스, 자율신경 균형 흔든다… 재발 막으려면 환경부터...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71079",
-     "t": "2026-12-07T18:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "“빵 못 먹겠다” 아이린 털어놓은 건강 문제… 어쩌면 ‘수면 부족’ ...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/07/2026120702109.html",
-     "t": "2026-12-07T17:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "다이어트 열쇠는 식탁·수면",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085825",
-     "t": "2026-12-07T14:04:00+09:00",
-     "by": "newsclaim.co.kr"
     }
    ]
   },

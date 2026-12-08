@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-09 01:10 (한국 시간)
+갱신: 2026-12-09 01:34 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 보만 스님, '입냄새' 때문 스님들 싸움 목격…"실제로 마늘 취식 금지"... (기사 1건) https://news.nate.com/view/20261208n34864
 - 김광규, 송도 50평 떠나 연희동 입성…인테리어 싹 뜯어고쳤다 (기사 1건) https://news.nate.com/view/20261208n28297
@@ -7,7 +7,7 @@
 - 조진웅, 냉동창고 감금 위기→이제훈과 극적 대면 "강주서 이재한" [... (기사 1건) https://news.nate.com/view/20261208n36081
 - 장현성, '임수정 싱크로율 100%' ♥아내 공개…"너무 예뻐" (동상이몽2... (기사 6건) https://news.nate.com/view/20261208n36273
 - 김유정, '100일의 거짓말' 종영 8일 만에 일본 사진…"시기 아쉽다" VS "... (기사 3건) https://news.nate.com/view/20261208n25971
-- 김혜수, 비리검사 아니었다…악의 축 조우진에 "반드시 잡는다" 선전포고 (... (기사 2건) https://news.nate.com/view/20261208n36203
+- 김혜수, 비리검사 아니었다…악의 축 조우진에 "반드시 잡는다" 선전포고 (... (기사 3건) https://news.nate.com/view/20261208n36203
 - [전문] 러블리즈 진, 결혼 발표 나흘만 사과문 게재…"표현과 행동에 신중... (기사 1건) https://news.nate.com/view/20261208n30534
 - 김해준♥김승혜, 결혼 2년만에 낳은 '첫 딸 얼굴'에 깜짝…"아빠 판박이" ... (기사 2건) https://news.nate.com/view/20261208n32398
 - 엑소 카이, 최근 배우 소속사에 캐스팅 당했다…유재석 "30대에도?" 충격 (... (기사 1건) https://news.nate.com/view/20261208n35104
@@ -19,10 +19,12 @@
 - '나솔 31기' 변호사 상철, 배슬기 남편 고소…이유 보니 (기사 1건) https://news.nate.com/view/20261208n24643
 - "다 고쳤나봐" vs "화장이 살린 것" 성형 논란 '이지아'…결국 사실 밝혔... (기사 1건) https://news.nate.com/view/20261208n26129
 - 홍진경, 안타까운 근황 밝혔다…"주식 97% 손실, 10년 째 못 팔아" (옥문아... (기사 1건) https://news.nate.com/view/20261208n35460
-- "오히려 좋아" 터진 김유정 타투…손목부터 등까지 해외서도 반응 폭발 (기사 2건) https://news.nate.com/view/20261208n17352
+- "오히려 좋아" 터진 김유정 타투…손목부터 등까지 해외서도 반응 폭발 (기사 3건) https://news.nate.com/view/20261208n17352
 - 송혜교, 과감한 쇼츠로 뽐낸 각선미…공유와 손 꼭 잡고 역대급 투샷 (기사 1건) https://news.nate.com/view/20261208n17728
 
 ## 최근 연예 기사
+- 뉴진스, 해린·혜인 두 멤버로 내년 상반기 컴백 (국민일보) https://news.google.com/rss/articles/CBMiWEFVX3lxTFByNUhtNHFHOXB1VVZlMkIxZG1ZTnpJUXpWMDZIaWxETDJ4RXNxWEhKOWY5OEc0VURndVdGck1TNUZHWUR3YWpLMF9OMTVHclB6Q3dFb2dOVlc?oc=5
+- ‘2026 SBS 연기대상’, 오는 31일 생방송 확정, 신동엽·표지훈·전소영 3MC 호흡 (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTFBRWEZTUG5ybzFuNDNrMnVxbDR4N3UxQzBTNExHVVJTcmx2LXF2TkZvNVdVbGVIdlo0c3VzMTV5S3hpXzBlMUVqdERGeWdvSkFPVUtlYUJlUWQ2VFlKamhUUk9CVTNxR3NyNy1TcEVR?oc=5
 - 아옳이, 연애 삼매경에 이젠 뭘해도 기승전… (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wRWpUTmw1QUpTTDVHaHFKN0tMa2xyUFhxV1YxZllWX3hsUVYyaTlyV1NTWUlVRm5PX0t6RS1MeDBQNWJBUnpHdjFWNl9PSWMtSEYxQ0tfalVrUXNXcUw3SQ?oc=5
 - 김유정 주연 ‘100일의 거짓말’, 자체 최고 시청률 종영 (شبكة تواصل الإخبارية) https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TMW5IV0pUbkwxLThDelZQMXkzTkNKQjV4U2pPNUpiWERfUkNrcldNbXRhTnlacHpNWjFYLVFuUkNUS0YydVdnRFVtNUliRWJQYkow?oc=5
 - "서울예대 임수정" 장현성 와이프 양희정, 역대급 미모 (티브이데일리) https://news.google.com/rss/articles/CBMia0FVX3lxTFAwWTdTQVc5YUR5LW1LSWZLcjFZUzdOVDR6dW5CNDV2SUFfYThhMi1hSEdBenpoa05vVEZfQnFKT3ZOUGh0U0psZGh5Ynd4RFJlTkE2Sm9PeDQ2OUhfWldYaXdQRmVQOUhjOFQw?oc=5
@@ -33,6 +35,7 @@
 - "日에서 민소매가 가장 잘 어울리는 여성 아닐까" 31세 미녀 테니스 스타, 파격 노출 이어 청순미 발산…깜짝 발표에 열도 술렁 "결혼하는 줄 알았다" (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE4yMmE5T1NPM2VFRnNwV2FTUnNVZ3hRUTkzV2NxZWxHTWEzSFktQTlHZlR3V1BRN3pfOEthTm5kTldLSUE1VFZFanJiYnVkZDQ0SGhVUkRhSzVwdTVxalZVU0ZPUlJST1pRajZRNkFuRGs?oc=5
 - “조진웅 처음 보자마자…” 두번째 시그널 엇갈린 반응 (한겨레) https://news.google.com/rss/articles/CBMickFVX3lxTE02STRHU0RKSjBDa284Y0dkTnBneHN5UnFTQWJDTFVaUmtkNHlxZFVuUHRRdk0tblN6czZCcndYZlBWUnMtMHBUTnBYbktGSmZLeXVtbUNOaUxTRE5FRXBibHY2eWMxc3RMREV0eDlsRFJVdw?oc=5
 - 가족예능 맞아? "더러워" '살림남' 19금 그대로 송출 수위에...갑론을박 [Oh!쎈 이슈] (OSEN) https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xZkhVeVppTW9rNFhJTjh6b3hNSUVKdWZ0cEZDOWJKRDljSm1ERS1XWHBpWWI5WXM0SEczNk5xNm83UEV6c0szdzNlT1RpQkRMYmtR?oc=5
+- ‘SNL’ 김아영, 드라마 ‘지옥에서 온 판사’ 출연 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE91V3FucGFTRVpLZk03QjJRSFNrYnNnLXIxOTEwZjRNREh1a1ZjdTRfVmVQNl9pT2FqY3B4cG9hUnlwbkRqTkV4Vi1CUEZxaTdjekljWQ?oc=5
 - 김혜수, 영생재림교 배후 조우진 향한 반격 예고…“이제 시작이야” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NeEl4NE1WREduTWNxeHkybExHbVBtUVU2NThLS3pCdjFVeXBOaEFMeDhkUWpubThtQzliSUdMX19zMUVWSTZ0U04yQnAzcGQwNFhMYUdvWEpDSHFYNkxJOC04dDVkdw?oc=5
 - Orbitshow : 지금 세계가 가장 좋아하는 드라마 (브런치) https://news.google.com/rss/articles/CBMiRkFVX3lxTE9IVWV0dmJGMjdaWDU2S2dsb2JWZFR0ZWVpTkV4MlpaNEpMQzdRYjViTG40QmQxY2RwYlhSX201c2pGRE95eUE?oc=5
 - 韓연예인 사진 들고 와 "이 가방 살래요" 우르르...日도쿄에 뜬 '더현대' (머니투데이) https://news.google.com/rss/articles/CBMiakFVX3lxTE5qX3ExdEt4Vll4Qzktblp4bWQtZklSTkdlSUVJOEJzSFNzbUl4VkJyOTZTQnNzN0NGRTktZGlhYnd4NXZBSzNNcl9rTjZVb05YZnFVVHNhcWZFbnhBWWo5a0xHRW9vcmZFbFHSAW9BVV95cUxOQUNpNkZfdWlVU21jX0otZURvWkNYNGotelpSWl9aZUR6ZFZHdTNIeUFWaTZ3b0hGaEFXVkkzX3JST3dLbDh3blQxd0FnLWpCa0ZFaDNJazllRnN1RzRBazRSUTNtUzlvbk9pZ1A1Tms?oc=5
@@ -47,9 +50,6 @@
 - 드라마 '제이드 액시스'에 출연했던 여배우가 안티팬들을 상대로 2억 동 이상의 손해배상을 청구하며 소송을 제기했다. (Vietnam.vn) https://news.google.com/rss/articles/CBMingFBVV95cUxNQXRTTFA3R19GM1JoZEIxaG9NTnltZTk0dHByanpWbVhYX2hqU1hHYlNvMGRZQWppZ3F5OFRVUHRyRGJIc0FfM0NZUkhlaDlQeFJ3RzVSYnVuMHR0bU5OWkphQ1BIVi1GWkVCREFWbF9seXNOd2o4dk5pRnJwQ3VHRW85ZU5vZUhOUGJENmtYSl9fdFpJN1BuUk0yMXRtQQ?oc=5
 - ‘시그널’ 이문수 배우, 별세 1주기 맞아 다시 조명 (شبكة تواصل الإخبارية) https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqMGROYWhGNHBacnZOOEFjeHM0Rm8zTHJEbkF4c2x4NzgxeXRyV1A1UWpWTWhRampqcWtaa21xa0puUnFodVpObVYwaTNadDdhSTZj?oc=5
 - 장현성·양희정 부부, 결혼 25년 만에 첫 동반 예능 (제주교통복지신문) https://news.google.com/rss/articles/CBMiYEFVX3lxTE44NmhxTHhxVHNTS2IzRWVUR2tldDF5eWlQTEhZT1V5cTBKYzBaSDJtTnhfdFFIdTB1dXp0UUthYVRCcUNMVUx6b1o2MXVWWGdqbExSM2xoT3dtQnJnYWFQeA?oc=5
-- ‘산타 카리나’ 언급 발단됐나…러블리즈 진 “특정 인물 비하 아냐” (매일경제) https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tZnItaDBjT0Q3RXJuVzZuOGhyc2VZdG41bUJsTkEzX0Q0V0FPVWRlRlpUODBwcjByVWVibmJmMENaNTZoNDNCZGpyWnVrWTF3MUtZ?oc=5
+- ‘산타 카리나’ 언급 발단됐나…러블리즈 진 “특정 인물 비하 아냐” (매일경제) https://news.google.com/rss/articles/CBMiRkFVX3lxTE8zcEVNaF9VaEN2d0RVUlRWWGZNaDRMeDRjR19XUnZ2bWlwMXhLamdBNEFtLWJhdlRSeEw1SmIwRmpqUXZQb3c?oc=5
 - [TOP이슈] 뉴진스 해린·혜인 2인 컴백→솔로로…다니엘 근황은? (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE8wVTY1aFZoVEpmdEZxRXlkUC1HUm5VY3VFRGxrNUNFNGR4TnBBZlV5R09VSzJWOVRDS0ZmU3VNc3ltSWc5YlphMXJPVTR6Qk01eDZlcXAwM1hHQU5ZRWpISTZXWWNWUFBkU0hvc2dJSFQ3Zw?oc=5
 - 결혼 25주년 장현성·양희정 부부, 첫 동반 예능서 거침없는 폭로 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE5wNDhiWDg1V3NuaGJDdmtCbkdELVo4WUxEUGk4VTVyUHJHZEZnTmhUZmZoTXVuQzNnN2dxZVhxZGpkQ2RReHpDWmduNnNmeGRlQUhwOU5BRjcwd2IyUGN1Qk5yZ3ZxTV8zd1F1WTVR?oc=5
-- 이은성 결혼 소감 "직접 만나게 될 줄은 정말 몰랐는데…" (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KdzRGeFNyVG1OWVdCdERYV09zU0Q3SlBJNVl0TmVWVFNQaVRtTVlhVjlVR0VsOU9kOUstSW9yZF9hRjE5ZFpndnVXV2hFTjNHMENhYg?oc=5
-- ‘연예인 성접대’ 파문…아이돌 연습생도 가격표 있다? (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rSWl2ci1aT243STdDUFJyRnFmMDdmSnhjempmRGN1alUzclAzeGlxTmNuZFVDUURHaVcxT0dEUXpOMVZja2ZtbGVCOHVtMmczVDY3Wg?oc=5
-- 첫 장면부터 등장한 조진웅 '두번째 시그널' 4%대 출발 (동방일보) https://news.google.com/rss/articles/CBMic0FVX3lxTE5HazZxZnRfTmlWYmpWOWttREpBS2RrSWh2MFRWV2RYRl9qODhPcjhxdVVVcUIwYXU3YWxXdjM4ZVd3bE9sZTNZbThmWkRnSlBWcVZ1aU5tNzZqNEVGTjBXU3JFdlV6OXYwRU5TSVZjRzZTMTA?oc=5

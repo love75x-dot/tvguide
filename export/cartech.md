@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-09 01:10 (한국 시간)
+갱신: 2026-12-09 01:34 (한국 시간)
 ## 지금 자동차 이슈
 1. **지커** (언론사 28곳)
    - 고급차 시장까지 중국차 공세… 지커, 내년 신차 3종 투입 https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292621&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
@@ -58,17 +58,17 @@
    - 현대카드, 가맹점주 80만명 개인정보 유출 정황 https://www.businessplus.kr/news/articleView.html?idxno=121158
    - 현대카드 가맹점주 약 80만 명 정보 유출 정황…적립률 조회서 대량 조... https://www.mdtoday.co.kr/news/articleView.html?idxno=630320
 2. **개인정보 유출** (언론사 41곳)
+   - [뉴스이슈&비즈] 페이코 606만명 개인정보 유출…계좌·주민번호까지 뚫... http://www.issuenbiz.com/news/articleView.html?idxno=82438
    - 현대카드, 가맹점주 80만명 개인정보 유출 정황 https://www.businessplus.kr/news/articleView.html?idxno=121158
    - 레고랜드·부산아쿠아리움, 개인정보 유출도 판박이 https://www.nbntv.co.kr/news/articleView.html?idxno=4028646
-   - [사설] 개인정보 유출 차단 시스템 강화해야 https://www.kado.net/news/articleView.html?idxno=2090136
-3. **해킹** (언론사 68곳)
+3. **해킹** (언론사 67곳)
+   - [사설] 사이버 공격에 산업계 초비상…일상이 된 AI 해킹 위협 https://www.hankyung.com/article/2026120874701
    - 혼란의 기말고사… 영재고 학생이 학교 서버까지 해킹 했다 https://www.chosun.com/national/education/2026/12/09/YMPBCVJED5FF3MQOYBP3U7VEDA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - NHN페이코 해킹 공식 사과에도 이용자 불안 커지나 https://www.cbci.co.kr/news/articleView.html?idxno=634577
-   - 비트코인, AI 해킹 시대의 보안 과제…개인키와 가짜 고객센터 주의보 https://www.cbci.co.kr/news/articleView.html?idxno=634566
-4. **안경** (언론사 37곳)
+4. **안경** (언론사 38곳)
+   - 삼성전자, 일상용 안경에 AI 입혔다 https://www.thelec.kr/news/articleView.html?idxno=66525
    - [체험기] 일상으로 들어온 AI 안경…삼성은 듣고, 이븐리얼리티스는 보... https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081058518950400
    - 화면에서 안경으로…빅테크 AI 플랫폼 전쟁 [포스트 스마트폰 경쟁] https://www.etoday.co.kr/news/view/2658164
-   - 삼성전자 AI 안경 써보니…제미나이와 대화부터 번역까지 https://www.g-enews.com/view.php?ud=202612081422286474139bf6e4b2_1
 5. **보안** (언론사 24곳)
    - 현대카드에 예탁결제원까지...구멍 난 금융 보안에 불안 가중 https://www.techm.kr/news/articleView.html?idxno=158173
    - “AI가 암호의 약점 찾아냈다”..오픈AI·앤스로픽의 보안 체계 전환 https://www.dailycar.co.kr/content/news.html?type=view&autoId=63405
@@ -79,6 +79,7 @@
    - 넷마블, 차입금·사채 55% 줄이고 코웨이 지분 확대… 게임 경쟁력도 강... https://sateconomy.co.kr/news/view/1065618897442147
 
 ## 최근 자동차·오토바이 소식
+- "꿀벌 무늬 입고 어린이자료실 누비는 AI 청소로봇"… 공공도서관·군부... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93082
 - 현대로템, K-DEX서 수출형 K2·궤도형 무인로봇 공개…미래 지상무기 총... (wolyo.co.kr) https://www.wolyo.co.kr/news/articleView.html?idxno=321800
 - “내년 자동차 시장, 내수는 소폭 증가 수출은 감소 전망” (donga.com) https://www.donga.com/news/Economy/article/all/20261208/135164552/2
 - [미네르바의 눈] 물류단상(物流斷想): ‘무인트럭 상용화’, 앞당길 방... (news2day.co.kr) https://www.news2day.co.kr/article/20261208500158
@@ -98,9 +99,14 @@
 - KT, 통신국사에 엔비디아 GPU 입힌다…'피지컬 AI 시대' 6G 선점 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3053950
 - 리비안 R2, 모터1 ‘2026년 최고 SUV’ 뽑혔지만 주문은 퍼포먼스 트림뿐 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181527
 - 강원도 자동차 전문정비사업조합 원주지회 ‘2026 송년의 밤’ 성료 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261208501768
-- 대전시의회 행자위, 부실 행정 279건 개선 요구… 재난장비· 보조금 감사... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2028694
 
 ## 최근 IT 소식
+- "꿀벌 무늬 입고 어린이자료실 누비는 AI 청소로봇"… 공공도서관·군부... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93082
+- AI 수요 넘치는데 데이터센터 자금 부족… 반도체 공급 확대 걸림돌 (tokenpost.kr) https://www.tokenpost.kr/news/cryptocurrency/451635
+- [뉴스이슈&비즈] 페이코 606만명 개인정보 유출…계좌·주민번호까지 뚫... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82438
+- 삼성전자, 일상용 안경에 AI 입혔다 (thelec.kr) https://www.thelec.kr/news/articleView.html?idxno=66525
+- MS의 경고 " AI 통제 불능 우려…정부가 나서야" (fnnews.com) https://www.fnnews.com/news/202612090110411391
+- [사설] 사이버 공격에 산업계 초비상…일상이 된 AI 해킹 위협 (hankyung.com) https://www.hankyung.com/article/2026120874701
 - 갤럭시 S23 FE도 원UI 9.5 대상 명단에 포함…삼성 기존 업데이트 정책 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181538
 - [인터뷰] AI 기술혁명에서 검증혁명으로… 한국, 글로벌 AI 검증 기술 주... (koreaittimes.com) https://www.koreaittimes.com/news/articleView.html?idxno=159930
 - 정직한 사람들을 바보로 만들었다 (chosun.com) https://www.chosun.com/politics/politics_general/2026/12/09/MRONYTMHTVHNDHYQ3ZONWMXL4U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -115,9 +121,3 @@
 - 얼어붙은 국내 스타트업 투자 시장… 지난달 1000억원 이상 메가딜 0건 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/09/P3W4OMLYEFHNXC5EGWRMOUIKPE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - “새 자물쇠로 교체”… 보안업계 ‘Y2K급’ 특수 오나 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/09/736SO3VZU5DO5HA7RQ4BHJRQAI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 2000만명 가입 삼성월렛 年 결제 100조원 첫 돌파 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/09/ED555ENDGVFZFEKCFW7EYPAWSE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- iOS 27.3 시리, 앱 조작·10개 언어 넓히지만 클라우드 AI엔 하루 한도 붙... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181535
-- ‘추억의 휴대전화’ SKY, 19만원대 AI안경 선보여 (donga.com) https://www.donga.com/news/Economy/article/all/20261208/135164554/2
-- 피클發 ‘ AI 비서’ 돌풍, 네이버-카카오도 참전 (donga.com) https://www.donga.com/news/Economy/article/all/20261208/135164560/2
-- "Fed의 금리 인상은 실수"…엔비디아 자사주 매입 발목?[박신영의 개장... (hankyung.com) https://www.hankyung.com/article/202612097783i
-- 국가 데이터센터도 뚫렸다…페이코 600만 명 유출 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008883756&plink=ORI&cooper=NAVER
-- 피클이 달군 ‘ AI 비서’ 시장… 네카오 이어 美빅테크도 참전 (kmib.co.kr) https://www.kmib.co.kr/article/20261208502017

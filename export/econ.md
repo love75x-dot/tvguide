@@ -1,11 +1,11 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-09 01:10 (한국 시간)
+갱신: 2026-12-09 01:34 (한국 시간)
 ## 지금 이슈
 1. **경기남부광역철도** (언론사 16곳)
    - “강남까지 30분… GTX 초역세권 15억원까지 오를수도” https://www.chosun.com/economy/realty/2026/12/09/IQR3MRBX2VH3FBIUQ474PPXCQU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 수원특례시, 경기남부광역철도 계획안 반영…격자형 철도망 구축 속도 http://www.newstown.co.kr/news/articleView.html?idxno=724955
    - 김상균 화성특례시의회 도시건설위원장, 철도 망 조속 추진 촉구 https://www.m-i.kr/news/articleView.html?idxno=2028707
-2. **철도** (언론사 39곳)
+2. **철도** (언론사 38곳)
    - 철도 노사 막판 교섭 중단...진전 없으면 내일 총파업 https://www.ytn.co.kr/_ln/0102_202612090007107845
    - [사설] 철도 에 첨단산업 싣고, ‘道 중부내륙 시대’ 열자 https://www.kwnews.co.kr/article/20261208500054
    - 춘천~홍천~횡성~원주 철도 , 이제부터는 ‘노선 전쟁’ https://www.kwnews.co.kr/article/20261208501358
@@ -21,10 +21,10 @@
    - 경기도 광역 교통사업 30개 국가계획 반영…출퇴근길 획기적 개선 기대 https://www.eroun.net/news/articleView.html?idxno=98188
    - 수원특례시, 경기남부 광역철도 계획안 반영…격자형 철도망 구축 속도 http://www.newstown.co.kr/news/articleView.html?idxno=724955
    - 제5차 대도시권 광역 교통 계획안에 전남광주 5개 사업 반영 https://mpmbc.co.kr/NewsArticle/1549291
-6. **경강선 연장** (언론사 10곳)
+6. **연장** (언론사 18곳)
+   - [취재수첩] 정년 연장 시간표에 빠진 청년 고용 https://www.hankyung.com/article/2026120874321
    - 용인특례시, 경강선 연장·중부권 광역철도 동시 추진 https://www.mk.co.kr/article/12229328
    - 용인시, 처인구 철도 망 확충 논의…경강선 연장-JTX 추진 https://www.cnbnews.com/news/articleView.html?idxno=1027226
-   - 용인특례시, 경강선 연장·JTX 추진 방안 집중 논의 http://www.newstown.co.kr/news/articleView.html?idxno=724900
 7. **금리** (언론사 16곳)
    - 미국 금리 발표시간 한국시간은?…트럼프 '대폭 인하' 압박, FOMC 점도표... https://www.cbci.co.kr/news/articleView.html?idxno=634580
    - 달러화, 연준 금리 결정 앞두고 반등…엔·달러 160엔 넘어 https://www.g-enews.com/view.php?ud=202612081926135809a1f309431_1
@@ -37,6 +37,9 @@
 - 중부4군 공동장사시설 부지 모집 설명회 4개 군 순회 진행 (마감 2027-03-02) http://www.breaknews.com/1257912
 
 ## 최근 24시간 소식
+- [뉴스 이슈 &비즈] 페이코 606만명 개인정보 유출…계좌·주민번호까지 뚫... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82438
+- [백광엽 칼럼] 거액주주, 한국 경제의 '숨은 빌런' (hankyung.com) https://www.hankyung.com/article/2026120874281
+- [취재수첩] 정년 연장 시간표에 빠진 청년 고용 (hankyung.com) https://www.hankyung.com/article/2026120874321
 - 미국 금리 발표시간 한국시간은?…트럼프 '대폭 인하' 압박, FOMC 점도표... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634580
 - 미 국채가, 단위노동비용 급락 속 FOMC 대기하며 강보합 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4448627
 - [N2 기획ㅣ광주축협 경영 검증 ①] 전남광주 광주축협, 185억원 적자 뒤... (news2day.co.kr) https://www.news2day.co.kr/article/20261209500016
@@ -64,6 +67,3 @@
 - “근로자-중장비 10m내 좁혀지면 ‘안전삐삐’가 위험 알려줘” (donga.com) https://www.donga.com/news/Economy/article/all/20261208/135164604/2
 - “AI로 설계 12주→4주 단축, 건설현장 안전에 시간 더 쓸 수있어” (donga.com) https://www.donga.com/news/Economy/article/all/20261208/135164587/2
 - 월가 “12월 25bp 인상” 한목소리…관건은 내년 한 번이냐, 두 번이냐 ... (hankyung.com) https://www.hankyung.com/article/202612097780i
-- 금리 뛰고 주식 변동성에 전국 아파트 분양 ‘꽁꽁’ (donga.com) https://www.donga.com/news/Economy/article/all/20261208/135164574/2
-- "Fed의 금리 인상은 실수"…엔비디아 자사주 매입 발목?[박신영의 개장... (hankyung.com) https://www.hankyung.com/article/202612097783i
-- 코나아이·오브젠·파인텍 공매도 과열종목 지정…9일 공매도 금지 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796743354694919276

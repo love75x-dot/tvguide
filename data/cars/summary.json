@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:10:50.427322+09:00",
+ "updated": "2026-12-08T18:10:47.521285+09:00",
  "hot": [
   {
    "name": "싼타페",
@@ -42,6 +42,14 @@
    ]
   },
   {
+   "name": "렉스턴",
+   "count": 5,
+   "prev": 2,
+   "rise": -13,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "투싼",
    "count": 5,
    "prev": 0,
@@ -60,34 +68,26 @@
    "why": []
   },
   {
-   "name": "렉스턴",
-   "count": 4,
-   "prev": 2,
-   "rise": -13,
+   "name": "GV90",
+   "count": 3,
+   "prev": 16,
+   "rise": -14,
    "moto": false,
    "why": []
   },
   {
-   "name": "팰리세이드",
-   "count": 4,
-   "prev": 1,
+   "name": "아반떼",
+   "count": 3,
+   "prev": 6,
    "rise": -4,
    "moto": false,
    "why": []
   },
   {
-   "name": "아이오닉 5",
-   "count": 4,
-   "prev": 8,
-   "rise": -1,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "GV90",
+   "name": "팰리세이드",
    "count": 3,
-   "prev": 16,
-   "rise": -14,
+   "prev": 1,
+   "rise": -4,
    "moto": false,
    "why": []
   }

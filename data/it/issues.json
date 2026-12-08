@@ -1,46 +1,64 @@
 {
- "updated": "2026-12-08T17:10:50.427322+09:00",
+ "updated": "2026-12-08T18:10:47.521285+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 64,
+   "count": 72,
    "items": [
     {
-     "title": "한국예탁결제원도 해킹 공격, 일부 주주 개인정보 유출",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=788187",
-     "t": "2026-12-08T17:12:00+09:00",
-     "by": "slist.kr"
+     "title": "[단독] 현대카드, 해킹 으로 가맹점주 70만명 정보 유출",
+     "link": "https://www.etnews.com/20261208000468",
+     "t": "2026-12-08T18:13:00+09:00",
+     "by": "etnews.com"
     },
     {
-     "title": "예탁원, 증권대행 홈페이지 해킹 ···일부 주주 주소 유출 정황",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645281",
-     "t": "2026-12-08T17:10:00+09:00",
-     "by": "seoulfn.com"
+     "title": "AI로 낮아진 해킹 문턱…안랩 \"2027년엔 AI 에이전트도 공격 통로\"",
+     "link": "https://www.ajunews.com/view/20261208152353031",
+     "t": "2026-12-08T18:12:00+09:00",
+     "by": "ajunews.com"
     },
     {
-     "title": "예탁결제원도 해킹 정황...일부 주주 주소 정보 유출 조사",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2028592",
-     "t": "2026-12-08T17:08:00+09:00",
-     "by": "m-i.kr"
+     "title": "[김화균 칼럼] LG엔솔 쇼크, 해킹 이 지진보다 더 큰 재앙이다",
+     "link": "https://www.dt.co.kr/article/12099601?ref=naver",
+     "t": "2026-12-08T18:11:00+09:00",
+     "by": "dt.co.kr"
     },
     {
-     "title": "한국예탁결제원, 해킹 정황에 홈페이지 차단…주주 주소 정보 유출 의심",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121151",
-     "t": "2026-12-08T17:08:00+09:00",
-     "by": "businessplus.kr"
+     "title": "금감원, 제주은행 해킹 사고 현장 점검 착수",
+     "link": "https://biz.sbs.co.kr/article_hub/20000351550?division=NAVER",
+     "t": "2026-12-08T18:11:00+09:00",
+     "by": "biz.sbs.co.kr"
     },
     {
-     "title": "[기자수첩]AI 해킹 시대, '사이버 재난' 국가 대응체계로 전환해야",
-     "link": "https://www.mt.co.kr/policy/2026/12/08/2026120813262110204",
-     "t": "2026-12-08T17:06:00+09:00",
-     "by": "mt.co.kr"
+     "title": "美 국무부도 뚫렸다… 송금 시스템 해킹 피해",
+     "link": "https://www.fnnews.com/news/202612081809524997",
+     "t": "2026-12-08T18:11:00+09:00",
+     "by": "fnnews.com"
     }
    ]
   },
   {
    "name": "개인정보 유출",
-   "count": 24,
+   "count": 19,
    "items": [
+    {
+     "title": "페이코, 606만명 개인정보 유출…생년월일·주소 등 포함",
+     "link": "https://www.seoul.co.kr/news/economy/finance/2026/12/08/20261208500293?wlog_tag3=naver",
+     "t": "2026-12-08T17:54:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "예탁원, 홈페이지 해킹 ···주주 개인정보 유출",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502169",
+     "t": "2026-12-08T17:45:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
+    {
+     "title": "대형 해킹 사고 터졌다…NHN페이코, 606만명 개인정보 유출",
+     "link": "https://www.1conomynews.co.kr/news/articleView.html?idxno=51937",
+     "t": "2026-12-08T17:32:00+09:00",
+     "by": "1conomynews.co.kr"
+    },
     {
      "title": "한국예탁결제원도 해킹 공격, 일부 주주 개인정보 유출",
      "link": "https://www.slist.kr/news/articleView.html?idxno=788187",
@@ -52,103 +70,97 @@
      "link": "https://www.newsis.com/view/NISX20261208_0003900827",
      "t": "2026-12-08T17:11:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "고객부터 판매자까지...유통업계 개인정보 유출 잇따라",
-     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108638",
-     "t": "2026-12-08T17:06:00+09:00",
-     "by": "womentimes.co.kr"
-    },
-    {
-     "title": "예탁결제원, 해킹 공격…“주소 등 개인정보 유출 ”",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081639127560497",
-     "t": "2026-12-08T17:02:00+09:00",
-     "by": "dnews.co.kr"
-    },
-    {
-     "title": "NHN클라우드 해킹 사고, NHN페이코로 이어졌다… 개인정보 606만 명 유출",
-     "link": "https://www.epnc.co.kr/news/articleView.html?idxno=410905",
-     "t": "2026-12-08T16:54:00+09:00",
-     "by": "epnc.co.kr"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 30,
+   "count": 27,
    "items": [
     {
-     "title": "AWS, 글로벌 보안 함정 ‘매드팟’ 분석 발표…AI 취약점 공격 800% 급증",
-     "link": "https://www.metroseoul.co.kr/article/20261208500809",
-     "t": "2026-12-08T17:10:00+09:00",
-     "by": "metroseoul.co.kr"
+     "title": "계열사 해킹 파장 속 LGU+ 정상 가동…홍범식표 선제 보안 투자 주목",
+     "link": "https://www.bloter.net/news/articleView.html?idxno=680680",
+     "t": "2026-12-08T18:08:00+09:00",
+     "by": "bloter.net"
     },
     {
-     "title": "LG ‘셧다운’에 기업 AX 경고등?…정부 ‘제조 AI’ 보안 기준도 미비",
-     "link": "https://www.khan.co.kr/article/202612081709001",
-     "t": "2026-12-08T17:09:00+09:00",
-     "by": "khan.co.kr"
+     "title": "한번 뚫리니 멈췄다…'수십조 매출' 전략산업, 보안 사각지대 [AI로 무장...",
+     "link": "https://www.fnnews.com/news/202612081807128222",
+     "t": "2026-12-08T18:08:00+09:00",
+     "by": "fnnews.com"
     },
     {
-     "title": "농협중앙회, 11개 계열사 CISO 긴급 소집… 보안 점검",
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142050",
-     "t": "2026-12-08T17:06:00+09:00",
-     "by": "newslock.co.kr"
+     "title": "예탁원도 해킹 … 증권사 이어 자본시장 인프라망 ‘보안 비상’",
+     "link": "https://www.sedaily.com/article/20124315?ref=naver",
+     "t": "2026-12-08T18:07:00+09:00",
+     "by": "sedaily.com"
     },
     {
-     "title": "예탁결제원도 해킹 공격…자본시장 핵심 인프라 보안 비상",
-     "link": "https://www.metroseoul.co.kr/article/20261208501130",
-     "t": "2026-12-08T17:02:00+09:00",
-     "by": "metroseoul.co.kr"
+     "title": "특검, 중앙선관위 압수수색…허위 보안 보고서 제출 정황 포착",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321787",
+     "t": "2026-12-08T17:56:00+09:00",
+     "by": "wolyo.co.kr"
     },
     {
-     "title": "거래소·금투협 이어 예탁원까지 털렸다…자본시장 보안 '비상'",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=758311",
-     "t": "2026-12-08T17:02:00+09:00",
-     "by": "newsprime.co.kr"
+     "title": "2026 제주 사이버 보안 컨퍼런스 개최…공공기관 실태평가 대응 방안 제...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210080",
+     "t": "2026-12-08T17:54:00+09:00",
+     "by": "dailysecu.com"
     }
    ]
   },
   {
    "name": "게임",
-   "count": 21,
+   "count": 24,
    "items": [
     {
-     "title": "스트리머 팬덤을 게임 으로…컴투스홀딩스, 글로벌 FMV 시장 공략",
-     "link": "https://byline.network/?p=9004111222631085",
-     "t": "2026-12-08T17:12:00+09:00",
-     "by": "byline.network"
+     "title": "\"여름 같은 겨울, 지금 필요한 이야기\" 기후 위기 게임 '테라노바'",
+     "link": "https://www.thisisgame.com/articles/434044",
+     "t": "2026-12-08T17:58:00+09:00",
+     "by": "thisisgame.com"
     },
     {
-     "title": "마피아 게임 에서 입을 너무 많이 털면 벌어지는 일? '카드덱 마피아' 21...",
-     "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228724",
-     "t": "2026-12-08T17:02:00+09:00",
-     "by": "gamechosun.co.kr"
+     "title": "좁아지는 내수시장… 해외서 성장동력 찾는 'K 게임 '",
+     "link": "https://www.sisaweek.com/news/articleView.html?idxno=239408",
+     "t": "2026-12-08T17:52:00+09:00",
+     "by": "sisaweek.com"
     },
     {
-     "title": "카카오 게임 즈 '아키에이지 S', 내년 1월 코어테스트···개발 정보 공개",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502098",
-     "t": "2026-12-08T16:59:00+09:00",
-     "by": "enewstoday.co.kr"
+     "title": "인디 개발사 중심 FMV 게임 시장, 중견 게임 사로 영역 확대",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93437",
+     "t": "2026-12-08T17:52:00+09:00",
+     "by": "worktoday.co.kr"
     },
     {
-     "title": "\"게임은 업데이트되는데 규제는 제자리\"…정부, 게임업계 '현장 규제' 개...",
-     "link": "https://www.newsis.com/view/NISX20261208_0003900716",
-     "t": "2026-12-08T16:45:00+09:00",
-     "by": "newsis.com"
+     "title": "동방 프로젝트 팬 게임 '동방 알까기' 스팀 체험판 배포",
+     "link": "https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785105",
+     "t": "2026-12-08T17:43:00+09:00",
+     "by": "gamemeca.com"
     },
     {
-     "title": "컴투스홀딩스, 스트리머 IP로 FMV 게임 시장 도전…글로벌 콘텐츠 경쟁...",
-     "link": "https://www.sportschosun.com/entertainment/2026-12-08/202612080100051300003816",
-     "t": "2026-12-08T16:24:00+09:00",
-     "by": "sportschosun.com"
+     "title": "MS, X박스 게임 개발자 지원 강화",
+     "link": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408463",
+     "t": "2026-12-08T17:42:00+09:00",
+     "by": "tgdaily.co.kr"
     }
    ]
   },
   {
    "name": "글로벌",
-   "count": 19,
+   "count": 16,
    "items": [
+    {
+     "title": "해킹 조직 N0n, 쿠팡 계열 글로벌 명품 플랫폼 '파페치' 정보 탈취 주장...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210079",
+     "t": "2026-12-08T17:44:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "펄어비스 '붉은사막', 글로벌 누적 판매량 700만장 돌파",
+     "link": "https://www.etnews.com/20261208000448",
+     "t": "2026-12-08T17:16:00+09:00",
+     "by": "etnews.com"
+    },
     {
      "title": "스트리머 팬덤을 게임 으로…컴투스홀딩스, 글로벌 FMV 시장 공략",
      "link": "https://byline.network/?p=9004111222631085",
@@ -166,25 +178,19 @@
      "link": "https://kbench.com/?q=node/283990",
      "t": "2026-12-08T16:44:00+09:00",
      "by": "kbench.com"
-    },
-    {
-     "title": "글로벌 AI 에이전트 경쟁 본격화···국내 시장도 출격 채비",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645275",
-     "t": "2026-12-08T16:34:00+09:00",
-     "by": "seoulfn.com"
-    },
-    {
-     "title": "3Q 글로벌 TV 출하량 4990만대…전년比 5% 감소",
-     "link": "https://www.news1.kr/industry/general-industry/6380064",
-     "t": "2026-12-08T16:29:00+09:00",
-     "by": "news1.kr"
     }
    ]
   },
   {
    "name": "공장",
-   "count": 15,
+   "count": 13,
    "items": [
+    {
+     "title": "[단독]공장 멈춘 LG엔솔, KB손보에 500억 사이버보험 가입",
+     "link": "https://www.sedaily.com/article/20124276?ref=naver",
+     "t": "2026-12-08T17:44:00+09:00",
+     "by": "sedaily.com"
+    },
     {
      "title": "공장 AX 진단부터 AI 기업 매칭까지…코오롱베니트, '엑시드' 출시",
      "link": "https://zdnet.co.kr/view/?no=20261208170511",
@@ -208,12 +214,6 @@
      "link": "https://www.newsis.com/view/NISX20261208_0003900633",
      "t": "2026-12-08T16:05:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "해킹 한 번에 공장 15곳이 멈췄다… LG엔솔이 드러낸 ‘연결된 공장’의...",
-     "link": "https://www.todayeconomic.com/news/article.html?no=33180",
-     "t": "2026-12-08T16:04:00+09:00",
-     "by": "todayeconomic.com"
     }
    ]
   }

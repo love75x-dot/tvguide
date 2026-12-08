@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T17:10:50.427322+09:00",
+ "updated": "2026-12-08T18:10:47.521285+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 52,
+   "count": 49,
    "angles": [
     "효능",
     "부작용",
@@ -46,7 +46,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 41,
+   "count": 40,
    "angles": [
     "에 좋은",
     "부작용",
@@ -88,7 +88,7 @@
   {
    "name": "유산균",
    "kind": "영양제",
-   "count": 29,
+   "count": 28,
    "angles": [],
    "items": [
     {
@@ -126,7 +126,7 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 29,
+   "count": 28,
    "angles": [
     "부작용",
     "먹는 법",
@@ -152,23 +152,23 @@
      "by": "mdtoday.co.kr"
     },
     {
-     "title": "심근경색·뇌졸중 겪은 사람들, 최대 30년 전부터 혈압 차이",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630049",
-     "t": "2026-12-08T09:00:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
      "title": "미역·다시마 먹으면 혈압 내려갈까⋯연구 8편 중 5편은 ‘그렇다’는데...",
      "link": "https://kormedi.com/?p=2919991",
      "t": "2026-12-07T18:02:00+09:00",
      "by": "kormedi.com"
+    },
+    {
+     "title": "걷기·달리기 제쳤다…270개 임상시험이 밝힌 혈압 낮추는 운동 1위의 정...",
+     "link": "https://www.insight.co.kr/news/585124",
+     "t": "2026-12-07T17:46:00+09:00",
+     "by": "insight.co.kr"
     }
    ]
   },
   {
    "name": "지방간",
    "kind": "질환·증상",
-   "count": 19,
+   "count": 18,
    "angles": [
     "부작용"
    ],
@@ -209,10 +209,14 @@
    "name": "당뇨",
    "kind": "질환·증상",
    "count": 14,
-   "angles": [
-    "부작용"
-   ],
+   "angles": [],
    "items": [
+    {
+     "title": "비만·당뇨 넘어 오십견까지…GLP-1의 새로운 가능성",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065601533302124",
+     "t": "2026-12-08T17:38:00+09:00",
+     "by": "megaeconomy.co.kr"
+    },
     {
      "title": "‘어른왕자’ 이경규, 5년 전 당뇨 전 단계 진단…면 6끼 뒤 3주 클린식...",
      "link": "https://www.wikitree.co.kr/articles/1181380",
@@ -236,91 +240,6 @@
      "link": "https://www.dailyvet.co.kr/news/association/307228",
      "t": "2026-12-08T09:52:00+09:00",
      "by": "dailyvet.co.kr"
-    },
-    {
-     "title": "GLP-1 사용한 비만·당뇨 동반 심부전 환자, 사망 또는 입원 위험 22% 낮...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630028",
-     "t": "2026-12-08T08:44:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 13,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "감자튀김·커피 속 ‘이 물질’⋯많이 먹은 사람 고혈압 위험 12%↑",
-     "link": "https://kormedi.com/?p=2920925",
-     "t": "2026-12-08T15:01:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "음료·과자에 든 ‘이 성분’…많이 먹는 사람 고혈압 위험 39% 높았다 ...",
-     "link": "https://nownews.seoul.co.kr/news/newsView.php?id=20261208601007&wlog_tag3=naver",
-     "t": "2026-12-08T13:34:00+09:00",
-     "by": "nownews.seoul.co.kr"
-    },
-    {
-     "title": "겨울철 더 위험한 고혈압, 주의사항 및 예방 법은? [서형민 원장 칼럼]",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96527",
-     "t": "2026-12-08T10:20:00+09:00",
-     "by": "mediafine.co.kr"
-    },
-    {
-     "title": "겨울철 추위 '고혈압·저혈압' 모두 주의 당부",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775131",
-     "t": "2026-12-08T09:08:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "고혈압 환자, 칼륨 보충 후 수축기 혈압 7~8㎜Hg 낮아져",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630050",
-     "t": "2026-12-08T09:02:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 13,
-   "angles": [],
-   "items": [
-    {
-     "title": "붕어빵·호떡 칼로리 부담스럽다면… 단백질 가득하고 열량 낮아 대신 ...",
-     "link": "https://www.wikitree.co.kr/articles/1181286",
-     "t": "2026-12-08T11:34:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "식사량 충분해도 탄수화물·단백질·지방 비율 안 맞으면 노쇠 가능성↑",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02525606645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-08T11:04:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "방어 아니다… 칼로리 낮고 단백질 풍부해 겨울에 꼭 먹어야 하는 '의외...",
-     "link": "https://www.wikitree.co.kr/articles/1181244",
-     "t": "2026-12-08T09:56:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "단백질 채우고 당은 덜고… 고단백·저당 식단 관심 증가",
-     "link": "http://www.bokuennews.com/news/article.html?no=288293",
-     "t": "2026-12-08T09:00:00+09:00",
-     "by": "bokuennews.com"
-    },
-    {
-     "title": "남양유업, 분유·단백질·커피 주력 브랜드 앞세워 연말 수요 공략",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215731",
-     "t": "2026-12-07T17:38:00+09:00",
-     "by": "thefirstmedia.net"
     }
    ]
   },
@@ -365,21 +284,52 @@
    ]
   },
   {
-   "name": "커피",
-   "kind": "식품·제철",
-   "count": 9,
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 12,
+   "angles": [],
+   "items": [
+    {
+     "title": "붕어빵·호떡 칼로리 부담스럽다면… 단백질 가득하고 열량 낮아 대신 ...",
+     "link": "https://www.wikitree.co.kr/articles/1181286",
+     "t": "2026-12-08T11:34:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "식사량 충분해도 탄수화물·단백질·지방 비율 안 맞으면 노쇠 가능성↑",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02525606645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-08T11:04:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "방어 아니다… 칼로리 낮고 단백질 풍부해 겨울에 꼭 먹어야 하는 '의외...",
+     "link": "https://www.wikitree.co.kr/articles/1181244",
+     "t": "2026-12-08T09:56:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "남양유업, 분유·단백질·커피 주력 브랜드 앞세워 연말 수요 공략",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215731",
+     "t": "2026-12-07T17:38:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "단백질 경쟁, '몇 g'에서 '먹기 좋은 설계'로",
+     "link": "https://cooknchefnews.com/news/view/1065580230946589",
+     "t": "2026-12-07T15:06:00+09:00",
+     "by": "cooknchefnews.com"
+    }
+   ]
+  },
+  {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 11,
    "angles": [
     "부작용",
-    "먹는 법",
     "에 좋은"
    ],
    "items": [
-    {
-     "title": "“ 운동 전에 커피 마셔라” 20kg 뺀 소유가 ‘ 운동 효율 높이려’ 쓴 방...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802077.html",
-     "t": "2026-12-08T16:31:00+09:00",
-     "by": "health.chosun.com"
-    },
     {
      "title": "감자튀김·커피 속 ‘이 물질’⋯많이 먹은 사람 고혈압 위험 12%↑",
      "link": "https://kormedi.com/?p=2920925",
@@ -387,22 +337,28 @@
      "by": "kormedi.com"
     },
     {
-     "title": "“협심증·심근경색 주의” 커피, 하루에 네 잔 마시면 위험",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120801311.html",
-     "t": "2026-12-08T11:31:00+09:00",
-     "by": "health.chosun.com"
+     "title": "음료·과자에 든 ‘이 성분’…많이 먹는 사람 고혈압 위험 39% 높았다 ...",
+     "link": "https://nownews.seoul.co.kr/news/newsView.php?id=20261208601007&wlog_tag3=naver",
+     "t": "2026-12-08T13:34:00+09:00",
+     "by": "nownews.seoul.co.kr"
     },
     {
-     "title": "하루 3잔 넘는 커피, 심장 건강엔 독?",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467144",
-     "t": "2026-12-08T10:48:00+09:00",
-     "by": "goodnews1.com"
+     "title": "겨울철 더 위험한 고혈압, 주의사항 및 예방 법은? [서형민 원장 칼럼]",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96527",
+     "t": "2026-12-08T10:20:00+09:00",
+     "by": "mediafine.co.kr"
     },
     {
-     "title": "\"엥, 몸에 좋다며?\"…1잔은 약·3잔은 독, 심장병 위험 가른 커피 한 끗",
-     "link": "https://view.asiae.co.kr/article/2026120808202064784",
-     "t": "2026-12-08T08:22:00+09:00",
-     "by": "view.asiae.co.kr"
+     "title": "겨울철 추위 '고혈압·저혈압' 모두 주의 당부",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775131",
+     "t": "2026-12-08T09:08:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "고혈압 환자, 칼륨 보충 후 수축기 혈압 7~8㎜Hg 낮아져",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630050",
+     "t": "2026-12-08T09:02:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -487,6 +443,48 @@
    ]
   },
   {
+   "name": "커피",
+   "kind": "식품·제철",
+   "count": 8,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "“ 운동 전에 커피 마셔라” 20kg 뺀 소유가 ‘ 운동 효율 높이려’ 쓴 방...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802077.html",
+     "t": "2026-12-08T16:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "감자튀김·커피 속 ‘이 물질’⋯많이 먹은 사람 고혈압 위험 12%↑",
+     "link": "https://kormedi.com/?p=2920925",
+     "t": "2026-12-08T15:01:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "“협심증·심근경색 주의” 커피, 하루에 네 잔 마시면 위험",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120801311.html",
+     "t": "2026-12-08T11:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "하루 3잔 넘는 커피, 심장 건강엔 독?",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467144",
+     "t": "2026-12-08T10:48:00+09:00",
+     "by": "goodnews1.com"
+    },
+    {
+     "title": "남양유업, 분유·단백질·커피 주력 브랜드 앞세워 연말 수요 공략",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215731",
+     "t": "2026-12-07T17:38:00+09:00",
+     "by": "thefirstmedia.net"
+    }
+   ]
+  },
+  {
    "name": "다이어트",
    "kind": "운동·생활",
    "count": 7,
@@ -527,11 +525,17 @@
   {
    "name": "수면",
    "kind": "운동·생활",
-   "count": 6,
+   "count": 7,
    "angles": [
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "온병원 \"자고 일어나 팔 저림, 뇌졸중 아닌 수면 자세 탓일 수도\"",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=758320",
+     "t": "2026-12-08T17:44:00+09:00",
+     "by": "newsprime.co.kr"
+    },
     {
      "title": "잠자리서 팔·손 저림 반복된다면…뇌졸중 아닌 ‘수면 자세’가 원인일...",
      "link": "https://www.etoday.co.kr/news/view/2658397",
@@ -555,12 +559,6 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71079",
      "t": "2026-12-07T18:00:00+09:00",
      "by": "hidoc.co.kr"
-    },
-    {
-     "title": "“빵 못 먹겠다” 아이린 털어놓은 건강 문제… 어쩌면 ‘수면 부족’ ...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/07/2026120702109.html",
-     "t": "2026-12-07T17:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -717,67 +715,6 @@
    ]
   },
   {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "낮 활동 적고 밤잠 자주 끊긴 고령층…치매 발생 위험 1.94배",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630026",
-     "t": "2026-12-08T08:42:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "치매 예방 의 새로운 변수 ‘숙면’… 꼭 지킬 네 가지 있다",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/07/2026120701295.html",
-     "t": "2026-12-08T08:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "[분당제생병원과 건강상식] 치매 조기 진단과 예방 수칙 강조",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=922826",
-     "t": "2026-12-07T18:20:00+09:00",
-     "by": "kgnews.co.kr"
-    },
-    {
-     "title": "[김시효의 양한방 면역이야기] 치매가 되기 쉬운 세상으로 변한 이유 / ...",
-     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37167",
-     "t": "2026-12-07T17:02:00+09:00",
-     "by": "topclass.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "갱년기",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "쎌바이오텍, 여성 갱년기 유산균 상용화···농식품부 장관상 수상",
-     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=36778",
-     "t": "2026-12-08T11:16:00+09:00",
-     "by": "biotimes.co.kr"
-    },
-    {
-     "title": "쎌바이오텍, 갱년기 유산균 소재 개발·수출 성과로 농식품부 장관상",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2028250",
-     "t": "2026-12-08T09:00:00+09:00",
-     "by": "m-i.kr"
-    },
-    {
-     "title": "위라이브병원 유재성 대표원장 SBS '보석이네 건강수다'출연… 갱년기 ...",
-     "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46021",
-     "t": "2026-12-07T09:06:00+09:00",
-     "by": "hemophilia.co.kr"
-    }
-   ]
-  },
-  {
    "name": "노로바이러스",
    "kind": "질환·증상",
    "count": 3,
@@ -803,34 +740,6 @@
      "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603280",
      "t": "2026-12-06T09:00:00+09:00",
      "by": "headlinejeju.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "대장암 유전 위험 높고 생활습관 나쁠 때 발병 위험 더 커",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630010",
-     "t": "2026-12-08T08:26:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "젊은 층 대장암 증가 원인은?...국립암센터, 국제 공동 연구 모색",
-     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018284",
-     "t": "2026-12-07T17:22:00+09:00",
-     "by": "bosa.co.kr"
-    },
-    {
-     "title": "젊은 대장암 원인 찾는다⋯국립암센터ㆍ국제암 연구 소 공동 연구",
-     "link": "https://www.etoday.co.kr/news/view/2657629",
-     "t": "2026-12-07T10:44:00+09:00",
-     "by": "etoday.co.kr"
     }
    ]
   },
@@ -864,24 +773,22 @@
    ]
   },
   {
-   "name": "걷기",
-   "kind": "운동·생활",
+   "name": "갱년기",
+   "kind": "질환·증상",
    "count": 2,
-   "angles": [
-    "에 좋은"
-   ],
+   "angles": [],
    "items": [
     {
-     "title": "걷기와 태권도, 두 길로 시민 건강을 지키다",
-     "link": "http://www.newsmaker.or.kr/news/articleView.html?idxno=187196",
-     "t": "2026-12-08T08:02:00+09:00",
-     "by": "newsmaker.or.kr"
+     "title": "쎌바이오텍, 여성 갱년기 유산균 상용화···농식품부 장관상 수상",
+     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=36778",
+     "t": "2026-12-08T11:16:00+09:00",
+     "by": "biotimes.co.kr"
     },
     {
-     "title": "걷기·달리기 제쳤다…270개 임상시험이 밝힌 혈압 낮추는 운동 1위의 정...",
-     "link": "https://www.insight.co.kr/news/585124",
-     "t": "2026-12-07T17:46:00+09:00",
-     "by": "insight.co.kr"
+     "title": "위라이브병원 유재성 대표원장 SBS '보석이네 건강수다'출연… 갱년기 ...",
+     "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46021",
+     "t": "2026-12-07T09:06:00+09:00",
+     "by": "hemophilia.co.kr"
     }
    ]
   },
@@ -928,6 +835,26 @@
    ]
   },
   {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "젊은 층 대장암 증가 원인은?...국립암센터, 국제 공동 연구 모색",
+     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018284",
+     "t": "2026-12-07T17:22:00+09:00",
+     "by": "bosa.co.kr"
+    },
+    {
+     "title": "젊은 대장암 원인 찾는다⋯국립암센터ㆍ국제암 연구 소 공동 연구",
+     "link": "https://www.etoday.co.kr/news/view/2657629",
+     "t": "2026-12-07T10:44:00+09:00",
+     "by": "etoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "오미자",
    "kind": "식품·제철",
    "count": 2,
@@ -948,22 +875,24 @@
    ]
   },
   {
-   "name": "폐암",
+   "name": "치매",
    "kind": "질환·증상",
    "count": 2,
-   "angles": [],
+   "angles": [
+    "에 좋은"
+   ],
    "items": [
     {
-     "title": "“고령 결핵 환자 증가 추세… 빠르게 잡고 확실히 치료해야, 폐암 막는...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401670.html",
-     "t": "2026-12-07T08:01:00+09:00",
-     "by": "health.chosun.com"
+     "title": "[분당제생병원과 건강상식] 치매 조기 진단과 예방 수칙 강조",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=922826",
+     "t": "2026-12-07T18:20:00+09:00",
+     "by": "kgnews.co.kr"
     },
     {
-     "title": "[ESMO Asia 2026] JNJ \"폐암ㆍ두경부암ㆍ방광암ㆍ소화기암 리더십 확장\"",
-     "link": "http://www.newsmp.com/news/articleView.html?idxno=259750",
-     "t": "2026-12-05T17:28:00+09:00",
-     "by": "newsmp.com"
+     "title": "[김시효의 양한방 면역이야기] 치매가 되기 쉬운 세상으로 변한 이유 / ...",
+     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37167",
+     "t": "2026-12-07T17:02:00+09:00",
+     "by": "topclass.chosun.com"
     }
    ]
   },
@@ -984,6 +913,22 @@
    ]
   },
   {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 1,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "걷기·달리기 제쳤다…270개 임상시험이 밝힌 혈압 낮추는 운동 1위의 정...",
+     "link": "https://www.insight.co.kr/news/585124",
+     "t": "2026-12-07T17:46:00+09:00",
+     "by": "insight.co.kr"
+    }
+   ]
+  },
+  {
    "name": "견과류",
    "kind": "식품·제철",
    "count": 1,
@@ -996,6 +941,20 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71074",
      "t": "2026-12-07T16:02:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "결핵",
+   "kind": "질환·증상",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "“고령 결핵 환자 증가 추세… 빠르게 잡고 확실히 치료해야, 폐암 막는...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401670.html",
+     "t": "2026-12-07T08:01:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   }

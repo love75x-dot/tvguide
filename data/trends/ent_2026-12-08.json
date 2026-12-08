@@ -137,7 +137,7 @@
     }
    ],
    "first": "00:01",
-   "last": "17:10",
+   "last": "18:10",
    "best": 1,
    "hours": [
     "00:01",
@@ -156,15 +156,16 @@
     "13:10",
     "15:10",
     "16:08",
-    "17:10"
+    "17:10",
+    "18:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 10
+    "nate_pop": 17,
+    "nate_int": 11
    },
    "count": 18,
    "inrank": true
@@ -285,12 +286,16 @@
    "titles": [
     "암 환자 아내에 '커피 관장' 요구 \"대장 씻어내자고\"…남편의 충격 ...",
     "시한부 아내에 \"항암은 병원 장삿속, 환자 코스프레 하지마\" 막말한 남편 (...",
-    "암 투병 아내에게 \"진단금 얼마 나와?\"…'결혼지옥' 남편 발언에 일동 '경..."
+    "암 투병 아내에게 \"진단금 얼마 나와?\"…'결혼지옥' 남편 발언에 일동 '경...",
+    "\"육아 안하고 누워있어도 밥 차려줘\"…한일 부부 남편 발언에 갑론을박",
+    "'발칵' 뒤집어진 이경규 유튜브, 한일 커플 선 넘은 발언에 쏟아진 비난"
    ],
    "links": [
     "https://news.nate.com/view/20261207n34385",
     "https://news.nate.com/view/20261207n34744",
-    "https://news.nate.com/view/20261207n34532"
+    "https://news.nate.com/view/20261207n34532",
+    "https://news.nate.com/view/20261208n29084",
+    "https://news.nate.com/view/20261208n02341"
    ],
    "articles": [
     {
@@ -307,10 +312,20 @@
      "title": "암 투병 아내에게 \"진단금 얼마 나와?\"…'결혼지옥' 남편 발언에 일동 '경...",
      "link": "https://news.nate.com/view/20261207n34532",
      "media": "스포츠투데이"
+    },
+    {
+     "title": "\"육아 안하고 누워있어도 밥 차려줘\"…한일 부부 남편 발언에 갑론을박",
+     "link": "https://news.nate.com/view/20261208n29084",
+     "media": "뉴스1"
+    },
+    {
+     "title": "'발칵' 뒤집어진 이경규 유튜브, 한일 커플 선 넘은 발언에 쏟아진 비난",
+     "link": "https://news.nate.com/view/20261208n02341",
+     "media": "마이데일리"
     }
    ],
    "first": "00:01",
-   "last": "09:08",
+   "last": "18:10",
    "best": 3,
    "hours": [
     "00:01",
@@ -322,15 +337,19 @@
     "06:10",
     "07:10",
     "08:10",
-    "09:08"
+    "09:08",
+    "18:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
-   "now": {},
-   "count": 3,
-   "inrank": false
+   "now": {
+    "nate_pop": 7,
+    "nate_int": 13
+   },
+   "count": 5,
+   "inrank": true
   },
   {
    "id": "c4",
@@ -844,7 +863,7 @@
     }
    ],
    "first": "00:01",
-   "last": "17:10",
+   "last": "18:10",
    "best": 5,
    "hours": [
     "00:01",
@@ -855,15 +874,16 @@
     "11:08",
     "12:08",
     "16:08",
-    "17:10"
+    "17:10",
+    "18:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 7
+    "nate_pop": 8,
+    "nate_int": 8
    },
    "count": 5,
    "inrank": true
@@ -1887,11 +1907,13 @@
    "title": "950만뷰 터진 카리나 산타걸 의상, 17만원에 정식 판매 결정",
    "titles": [
     "950만뷰 터진 카리나 산타걸 의상, 17만원에 정식 판매 결정",
-    "카리나가 입은 산타걸 의상, 결국 정식 판매…가격은 17만원 [엑's 이..."
+    "카리나가 입은 산타걸 의상, 결국 정식 판매…가격은 17만원 [엑's 이...",
+    "카리나, 산타걸 다음은 디즈니 공주…튜브톱 드레스 입고 여신 강림"
    ],
    "links": [
     "https://news.nate.com/view/20261207n33646",
-    "https://news.nate.com/view/20261208n03395"
+    "https://news.nate.com/view/20261208n03395",
+    "https://news.nate.com/view/20261208n26565"
    ],
    "articles": [
     {
@@ -1903,10 +1925,15 @@
      "title": "카리나가 입은 산타걸 의상, 결국 정식 판매…가격은 17만원 [엑's 이...",
      "link": "https://news.nate.com/view/20261208n03395",
      "media": "엑스포츠뉴스"
+    },
+    {
+     "title": "카리나, 산타걸 다음은 디즈니 공주…튜브톱 드레스 입고 여신 강림",
+     "link": "https://news.nate.com/view/20261208n26565",
+     "media": "스포츠조선"
     }
    ],
    "first": "02:10",
-   "last": "17:10",
+   "last": "18:10",
    "best": 3,
    "hours": [
     "02:10",
@@ -1923,17 +1950,18 @@
     "13:10",
     "15:10",
     "16:08",
-    "17:10"
+    "17:10",
+    "18:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 18,
-    "nate_int": 21
+    "nate_pop": 24,
+    "nate_int": 30
    },
-   "count": 2,
+   "count": 3,
    "inrank": true
   },
   {
@@ -2303,22 +2331,22 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 23
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c56",
    "title": "성형 아니었다…48세 이지아, '달라진 인상' 언급 \"중안부 줄이는 운동...",
    "titles": [
     "성형 아니었다…48세 이지아, '달라진 인상' 언급 \"중안부 줄이는 운동...",
-    "\"갑자기 생긴 쌍꺼풀?\" 안재현, 달라진 눈매에 확 변한 인상 [엑's 이..."
+    "\"갑자기 생긴 쌍꺼풀?\" 안재현, 달라진 눈매에 확 변한 인상 [엑's 이...",
+    "\"다 고쳤나봐\" vs \"화장이 살린 것\" 성형 논란 '이지아'…결국 사실 밝혔..."
    ],
    "links": [
     "https://news.nate.com/view/20261207n35897",
-    "https://news.nate.com/view/20261208n10932"
+    "https://news.nate.com/view/20261208n10932",
+    "https://news.nate.com/view/20261208n26129"
    ],
    "articles": [
     {
@@ -2330,10 +2358,15 @@
      "title": "\"갑자기 생긴 쌍꺼풀?\" 안재현, 달라진 눈매에 확 변한 인상 [엑's 이...",
      "link": "https://news.nate.com/view/20261208n10932",
      "media": "엑스포츠뉴스"
+    },
+    {
+     "title": "\"다 고쳤나봐\" vs \"화장이 살린 것\" 성형 논란 '이지아'…결국 사실 밝혔...",
+     "link": "https://news.nate.com/view/20261208n26129",
+     "media": "헤럴드뮤즈"
     }
    ],
    "first": "07:10",
-   "last": "17:10",
+   "last": "18:10",
    "best": 2,
    "hours": [
     "07:10",
@@ -2345,17 +2378,18 @@
     "13:10",
     "15:10",
     "16:08",
-    "17:10"
+    "17:10",
+    "18:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 25,
-    "nate_int": 30
+    "nate_pop": 22,
+    "nate_int": 27
    },
-   "count": 2,
+   "count": 3,
    "inrank": true
   },
   {
@@ -2528,7 +2562,7 @@
     }
    ],
    "first": "07:10",
-   "last": "17:10",
+   "last": "18:10",
    "best": 10,
    "hours": [
     "07:10",
@@ -2539,15 +2573,16 @@
     "12:08",
     "15:10",
     "16:08",
-    "17:10"
+    "17:10",
+    "18:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 16,
-    "nate_int": 19
+    "nate_pop": 20,
+    "nate_int": 16
    },
    "count": 2,
    "inrank": true
@@ -2899,7 +2934,7 @@
     }
    ],
    "first": "09:08",
-   "last": "17:10",
+   "last": "18:10",
    "best": 1,
    "hours": [
     "09:08",
@@ -2909,15 +2944,16 @@
     "13:10",
     "15:10",
     "16:08",
-    "17:10"
+    "17:10",
+    "18:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 8
+    "nate_pop": 16,
+    "nate_int": 7
    },
    "count": 3,
    "inrank": true
@@ -2957,33 +2993,44 @@
    "id": "c73",
    "title": "장현성 '송중기 닮은꼴' 子, 벌써 이렇게 컸어? \"사위 삼고 싶다\" 반응 폭...",
    "titles": [
-    "장현성 '송중기 닮은꼴' 子, 벌써 이렇게 컸어? \"사위 삼고 싶다\" 반응 폭..."
+    "장현성 '송중기 닮은꼴' 子, 벌써 이렇게 컸어? \"사위 삼고 싶다\" 반응 폭...",
+    "송중기·닉쿤 닮은 장현성 아들들, 놀라운 근황…명문대 경영학도 됐다"
    ],
    "links": [
-    "https://news.nate.com/view/20261208n05071"
+    "https://news.nate.com/view/20261208n05071",
+    "https://news.nate.com/view/20261208n27932"
    ],
    "articles": [
     {
      "title": "장현성 '송중기 닮은꼴' 子, 벌써 이렇게 컸어? \"사위 삼고 싶다\" 반응 폭...",
      "link": "https://news.nate.com/view/20261208n05071",
      "media": "마이데일리"
+    },
+    {
+     "title": "송중기·닉쿤 닮은 장현성 아들들, 놀라운 근황…명문대 경영학도 됐다",
+     "link": "https://news.nate.com/view/20261208n27932",
+     "media": "스타투데이"
     }
    ],
    "first": "09:08",
-   "last": "11:08",
-   "best": 20,
+   "last": "18:10",
+   "best": 5,
    "hours": [
     "09:08",
     "10:10",
-    "11:08"
+    "11:08",
+    "18:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
-   "now": {},
-   "count": 1,
-   "inrank": false
+   "now": {
+    "nate_pop": 5,
+    "nate_int": 9
+   },
+   "count": 2,
+   "inrank": true
   },
   {
    "id": "c74",
@@ -3031,7 +3078,7 @@
     }
    ],
    "first": "10:10",
-   "last": "17:10",
+   "last": "18:10",
    "best": 2,
    "hours": [
     "10:10",
@@ -3040,14 +3087,14 @@
     "13:10",
     "15:10",
     "16:08",
-    "17:10"
+    "17:10",
+    "18:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 29,
     "nate_int": 32
    },
    "count": 1,
@@ -3161,7 +3208,7 @@
     }
    ],
    "first": "10:10",
-   "last": "17:10",
+   "last": "18:10",
    "best": 4,
    "hours": [
     "10:10",
@@ -3170,14 +3217,14 @@
     "13:10",
     "15:10",
     "16:08",
-    "17:10"
+    "17:10",
+    "18:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 27,
     "nate_int": 22
    },
    "count": 14,
@@ -3187,20 +3234,27 @@
    "id": "c77",
    "title": "주우재, 층간 소음 피해자였다…\"일상 망가져, 결국 이사 결정\" [옥문아]",
    "titles": [
-    "주우재, 층간 소음 피해자였다…\"일상 망가져, 결국 이사 결정\" [옥문아]"
+    "주우재, 층간 소음 피해자였다…\"일상 망가져, 결국 이사 결정\" [옥문아]",
+    "주우재, 일상 완전히 망가졌다…층간소음 고통 호소→\"심장 벌렁거려\" ('문..."
    ],
    "links": [
-    "https://news.nate.com/view/20261208n05585"
+    "https://news.nate.com/view/20261208n05585",
+    "https://news.nate.com/view/20261208n27094"
    ],
    "articles": [
     {
      "title": "주우재, 층간 소음 피해자였다…\"일상 망가져, 결국 이사 결정\" [옥문아]",
      "link": "https://news.nate.com/view/20261208n05585",
      "media": "스타뉴스"
+    },
+    {
+     "title": "주우재, 일상 완전히 망가졌다…층간소음 고통 호소→\"심장 벌렁거려\" ('문...",
+     "link": "https://news.nate.com/view/20261208n27094",
+     "media": "TV리포트"
     }
    ],
    "first": "10:10",
-   "last": "17:10",
+   "last": "18:10",
    "best": 8,
    "hours": [
     "10:10",
@@ -3209,17 +3263,18 @@
     "13:10",
     "15:10",
     "16:08",
-    "17:10"
+    "17:10",
+    "18:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 28,
-    "nate_int": 31
+    "nate_pop": 10,
+    "nate_int": 33
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -3314,7 +3369,7 @@
     }
    ],
    "first": "10:10",
-   "last": "17:10",
+   "last": "18:10",
    "best": 12,
    "hours": [
     "10:10",
@@ -3323,15 +3378,16 @@
     "13:10",
     "15:10",
     "16:08",
-    "17:10"
+    "17:10",
+    "18:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 28
+    "nate_pop": 21,
+    "nate_int": 29
    },
    "count": 1,
    "inrank": true
@@ -3555,7 +3611,7 @@
     }
    ],
    "first": "11:08",
-   "last": "17:10",
+   "last": "18:10",
    "best": 1,
    "hours": [
     "11:08",
@@ -3563,15 +3619,16 @@
     "13:10",
     "15:10",
     "16:08",
-    "17:10"
+    "17:10",
+    "18:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 1,
-    "nate_int": 1
+    "nate_pop": 3,
+    "nate_int": 2
    },
    "count": 7,
    "inrank": true
@@ -3607,7 +3664,7 @@
     }
    ],
    "first": "11:08",
-   "last": "17:10",
+   "last": "18:10",
    "best": 2,
    "hours": [
     "11:08",
@@ -3615,7 +3672,8 @@
     "13:10",
     "15:10",
     "16:08",
-    "17:10"
+    "17:10",
+    "18:10"
    ],
    "srcs": [
     "nate_pop",
@@ -3623,7 +3681,7 @@
    ],
    "now": {
     "nate_pop": 2,
-    "nate_int": 2
+    "nate_int": 3
    },
    "count": 3,
    "inrank": true
@@ -3676,22 +3734,23 @@
     }
    ],
    "first": "12:08",
-   "last": "17:10",
+   "last": "18:10",
    "best": 2,
    "hours": [
     "12:08",
     "13:10",
     "15:10",
     "16:08",
-    "17:10"
+    "17:10",
+    "18:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 15,
-    "nate_int": 18
+    "nate_pop": 18,
+    "nate_int": 20
    },
    "count": 1,
    "inrank": true
@@ -3726,11 +3785,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 47
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c91",
@@ -3979,21 +4036,22 @@
     }
    ],
    "first": "13:10",
-   "last": "17:10",
+   "last": "18:10",
    "best": 2,
    "hours": [
     "13:10",
     "15:10",
     "16:08",
-    "17:10"
+    "17:10",
+    "18:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3,
-    "nate_int": 4
+    "nate_pop": 6,
+    "nate_int": 10
    },
    "count": 3,
    "inrank": true
@@ -4022,21 +4080,22 @@
     }
    ],
    "first": "13:10",
-   "last": "17:10",
+   "last": "18:10",
    "best": 4,
    "hours": [
     "13:10",
     "15:10",
     "16:08",
-    "17:10"
+    "17:10",
+    "18:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 6
+    "nate_pop": 4,
+    "nate_int": 4
    },
    "count": 2,
    "inrank": true
@@ -4170,20 +4229,20 @@
     }
    ],
    "first": "15:10",
-   "last": "17:10",
+   "last": "18:10",
    "best": 3,
    "hours": [
     "15:10",
     "16:08",
-    "17:10"
+    "17:10",
+    "18:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 17,
-    "nate_int": 20
+    "nate_int": 50
    },
    "count": 1,
    "inrank": true
@@ -4205,20 +4264,21 @@
     }
    ],
    "first": "15:10",
-   "last": "17:10",
+   "last": "18:10",
    "best": 4,
    "hours": [
     "15:10",
     "16:08",
-    "17:10"
+    "17:10",
+    "18:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 29
+    "nate_pop": 28,
+    "nate_int": 31
    },
    "count": 1,
    "inrank": true
@@ -4240,20 +4300,21 @@
     }
    ],
    "first": "15:10",
-   "last": "17:10",
+   "last": "18:10",
    "best": 2,
    "hours": [
     "15:10",
     "16:08",
-    "17:10"
+    "17:10",
+    "18:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 7,
-    "nate_int": 9
+    "nate_pop": 15,
+    "nate_int": 19
    },
    "count": 1,
    "inrank": true
@@ -4286,11 +4347,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 48
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c107",
@@ -4309,20 +4368,20 @@
     }
    ],
    "first": "15:10",
-   "last": "17:10",
+   "last": "18:10",
    "best": 17,
    "hours": [
     "15:10",
     "16:08",
-    "17:10"
+    "17:10",
+    "18:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 30,
-    "nate_int": 25
+    "nate_int": 35
    },
    "count": 1,
    "inrank": true
@@ -4432,19 +4491,20 @@
     }
    ],
    "first": "16:08",
-   "last": "17:10",
+   "last": "18:10",
    "best": 3,
    "hours": [
     "16:08",
-    "17:10"
+    "17:10",
+    "18:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 6,
-    "nate_int": 5
+    "nate_pop": 9,
+    "nate_int": 6
    },
    "count": 1,
    "inrank": true
@@ -4466,19 +4526,20 @@
     }
    ],
    "first": "16:08",
-   "last": "17:10",
+   "last": "18:10",
    "best": 6,
    "hours": [
     "16:08",
-    "17:10"
+    "17:10",
+    "18:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 12,
-    "nate_int": 16
+    "nate_pop": 23,
+    "nate_int": 26
    },
    "count": 1,
    "inrank": true
@@ -4500,19 +4561,20 @@
     }
    ],
    "first": "16:08",
-   "last": "17:10",
-   "best": 14,
+   "last": "18:10",
+   "best": 12,
    "hours": [
     "16:08",
-    "17:10"
+    "17:10",
+    "18:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 24,
-    "nate_int": 14
+    "nate_pop": 26,
+    "nate_int": 12
    },
    "count": 1,
    "inrank": true
@@ -4650,18 +4712,19 @@
     }
    ],
    "first": "17:10",
-   "last": "17:10",
+   "last": "18:10",
    "best": 8,
    "hours": [
-    "17:10"
+    "17:10",
+    "18:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 11
+    "nate_pop": 13,
+    "nate_int": 14
    },
    "count": 1,
    "inrank": true
@@ -4683,18 +4746,19 @@
     }
    ],
    "first": "17:10",
-   "last": "17:10",
+   "last": "18:10",
    "best": 11,
    "hours": [
-    "17:10"
+    "17:10",
+    "18:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
-    "nate_int": 15
+    "nate_pop": 30,
+    "nate_int": 25
    },
    "count": 1,
    "inrank": true
@@ -4716,18 +4780,180 @@
     }
    ],
    "first": "17:10",
-   "last": "17:10",
+   "last": "18:10",
    "best": 14,
    "hours": [
-    "17:10"
+    "17:10",
+    "18:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 27
+    "nate_pop": 29,
+    "nate_int": 46
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c121",
+   "title": "에릭남, 전처와 화끈한 이혼 토크…10년 전 추억 회상",
+   "titles": [
+    "에릭남, 전처와 화끈한 이혼 토크…10년 전 추억 회상"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261208n26708"
+   ],
+   "articles": [
+    {
+     "title": "에릭남, 전처와 화끈한 이혼 토크…10년 전 추억 회상",
+     "link": "https://news.nate.com/view/20261208n26708",
+     "media": "스포츠동아"
+    }
+   ],
+   "first": "18:10",
+   "last": "18:10",
+   "best": 1,
+   "hours": [
+    "18:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 1,
+    "nate_int": 1
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c122",
+   "title": "'이병헌♥' 이민정, 집이 얼마나 넓으면…대형 트리 들였다 \"안 하려고 했...",
+   "titles": [
+    "'이병헌♥' 이민정, 집이 얼마나 넓으면…대형 트리 들였다 \"안 하려고 했..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261208n22414"
+   ],
+   "articles": [
+    {
+     "title": "'이병헌♥' 이민정, 집이 얼마나 넓으면…대형 트리 들였다 \"안 하려고 했...",
+     "link": "https://news.nate.com/view/20261208n22414",
+     "media": "엑스포츠뉴스"
+    }
+   ],
+   "first": "18:10",
+   "last": "18:10",
+   "best": 12,
+   "hours": [
+    "18:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 12,
+    "nate_int": 18
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c123",
+   "title": "조승우 건강이상…\"취소 잘 안 하는 배우라 더 걱정\"vs\"어떻게 잡은 표인...",
+   "titles": [
+    "조승우 건강이상…\"취소 잘 안 하는 배우라 더 걱정\"vs\"어떻게 잡은 표인..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261208n29907"
+   ],
+   "articles": [
+    {
+     "title": "조승우 건강이상…\"취소 잘 안 하는 배우라 더 걱정\"vs\"어떻게 잡은 표인...",
+     "link": "https://news.nate.com/view/20261208n29907",
+     "media": "OSEN"
+    }
+   ],
+   "first": "18:10",
+   "last": "18:10",
+   "best": 19,
+   "hours": [
+    "18:10"
+   ],
+   "srcs": [
+    "nate_pop"
+   ],
+   "now": {
+    "nate_pop": 19
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c124",
+   "title": "야옹이 작가, 출산 후 마운자로 없이 30kg 빼더니…\"요즘 감성도 모르겠는...",
+   "titles": [
+    "야옹이 작가, 출산 후 마운자로 없이 30kg 빼더니…\"요즘 감성도 모르겠는..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261208n27283"
+   ],
+   "articles": [
+    {
+     "title": "야옹이 작가, 출산 후 마운자로 없이 30kg 빼더니…\"요즘 감성도 모르겠는...",
+     "link": "https://news.nate.com/view/20261208n27283",
+     "media": "뉴스엔"
+    }
+   ],
+   "first": "18:10",
+   "last": "18:10",
+   "best": 25,
+   "hours": [
+    "18:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 25,
+    "nate_int": 45
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c125",
+   "title": "재혼 앞둔 서인영, 화려함 질렸나…웨딩 화보 속 부케도 심플 \"클래식 선호...",
+   "titles": [
+    "재혼 앞둔 서인영, 화려함 질렸나…웨딩 화보 속 부케도 심플 \"클래식 선호..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261208n28514"
+   ],
+   "articles": [
+    {
+     "title": "재혼 앞둔 서인영, 화려함 질렸나…웨딩 화보 속 부케도 심플 \"클래식 선호...",
+     "link": "https://news.nate.com/view/20261208n28514",
+     "media": "뉴스엔"
+    }
+   ],
+   "first": "18:10",
+   "last": "18:10",
+   "best": 49,
+   "hours": [
+    "18:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 49
    },
    "count": 1,
    "inrank": true
@@ -4869,9 +5095,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "18:10",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-08T17:10:46.372185+09:00",
+ "updated": "2026-12-08T18:10:43.930724+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-08T18:10:47.521285+09:00",
+ "updated": "2026-12-08T19:08:39.681224+09:00",
  "hot": [
   {
    "name": "싼타페",
-   "count": 23,
+   "count": 24,
    "prev": 10,
    "rise": 6,
    "moto": false,
@@ -42,14 +42,6 @@
    ]
   },
   {
-   "name": "렉스턴",
-   "count": 5,
-   "prev": 2,
-   "rise": -13,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "투싼",
    "count": 5,
    "prev": 0,
@@ -58,6 +50,22 @@
    "why": [
     "판매 1위"
    ]
+  },
+  {
+   "name": "팰리세이드",
+   "count": 4,
+   "prev": 1,
+   "rise": -4,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "렉스턴",
+   "count": 4,
+   "prev": 2,
+   "rise": -13,
+   "moto": false,
+   "why": []
   },
   {
    "name": "스포티지",
@@ -79,14 +87,6 @@
    "name": "아반떼",
    "count": 3,
    "prev": 6,
-   "rise": -4,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "팰리세이드",
-   "count": 3,
-   "prev": 1,
    "rise": -4,
    "moto": false,
    "why": []

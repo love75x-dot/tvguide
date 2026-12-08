@@ -1,7 +1,596 @@
 {
  "date": "2026-12-08",
- "updated": "2026-12-08T18:10:47.521285+09:00",
+ "updated": "2026-12-08T19:08:39.681224+09:00",
  "articles": [
+  {
+   "title": "맥쿼리 리서치 수장에 '모빌리티·공급망 전문가' 홍광표 본부장",
+   "link": "https://www.bloter.net/news/articleView.html?idxno=680716",
+   "t": "2026-12-08T19:02:00+09:00",
+   "by": "bloter.net",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "BRT로 정시도착, 전주 대중교통 혁신",
+   "link": "http://www.jjn.co.kr/news/articleView.html?idxno=1059577",
+   "t": "2026-12-08T19:02:00+09:00",
+   "by": "jjn.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "고급차 시장까지 중국차 공세… 지커, 내년 신차 3종 투입",
+   "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292621&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+   "t": "2026-12-08T19:01:00+09:00",
+   "by": "ohmynews.com",
+   "tags": [
+    "신차",
+    "수입차",
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "광역철도 지금보다 4배 늘린다...149조6천억원 교통망 투자 추진",
+   "link": "https://www.ppss.kr/news/articleView.html?idxno=325547",
+   "t": "2026-12-08T19:00:00+09:00",
+   "by": "ppss.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "자율주행 트랙터·무인제초기 결실···양양군, '농업기계 교육훈련' 전...",
+   "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501993",
+   "t": "2026-12-08T18:58:00+09:00",
+   "by": "enewstoday.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "강릉시, ITS 포럼 개최···지속가능한 스마트 도시 발전 방향 모색",
+   "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501912",
+   "t": "2026-12-08T18:56:00+09:00",
+   "by": "enewstoday.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "수도권 대중교통 출퇴근 72→65분…광역버스는 100% 친환경차",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883562&plink=ORI&cooper=NAVER",
+   "t": "2026-12-08T18:56:00+09:00",
+   "by": "sbs.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[N2 뷰] 전주시 노인 일자리 예산 편성 놓고 집행부,시의회간 공방 갈수...",
+   "link": "https://www.news2day.co.kr/article/20261208500130",
+   "t": "2026-12-08T18:52:00+09:00",
+   "by": "news2day.co.kr",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "아우디, 美에 SUV 공장 신설… 獨공장은 전기차 전환",
+   "link": "https://www.dt.co.kr/article/12099614?ref=naver",
+   "t": "2026-12-08T18:50:00+09:00",
+   "by": "dt.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "중국차에 치이고, 현지생산까지… 내년 한국車 ‘수출·생산’ 동반감소",
+   "link": "https://www.dt.co.kr/article/12099615?ref=naver",
+   "t": "2026-12-08T18:50:00+09:00",
+   "by": "dt.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "국토부, 무인 자율주행 타운홀 개최···\"실증도시·상생모델 제도화\"",
+   "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502219",
+   "t": "2026-12-08T18:50:00+09:00",
+   "by": "enewstoday.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "전주 기린대로 BRT 내년 2월 달린다…버스 5분 단축·교통체계 대전환",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891816",
+   "t": "2026-12-08T18:50:00+09:00",
+   "by": "hansbiz.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[르포] AI·드론으로 가득찬 K-DEX 2026… 사방이 외국 VIP 투어",
+   "link": "https://www.dt.co.kr/article/12099611?ref=naver",
+   "t": "2026-12-08T18:49:00+09:00",
+   "by": "dt.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[DM왔어요] '락스 주사' 피해 경험담 확산…\"부축까지 해주며 지켜봐\"",
+   "link": "http://www.yonhapnewstv.co.kr/news/MYH20261208184301Wq1",
+   "t": "2026-12-08T18:44:00+09:00",
+   "by": "yonhapnewstv.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "배터리 셀 공장 떠난 한국…\"소재기업만큼은 잡아야\"",
+   "link": "https://www.econovill.com/news/articleView.html?idxno=760031",
+   "t": "2026-12-08T18:38:00+09:00",
+   "by": "econovill.com",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "사람 대신 로봇이라더니… 자동차 공장서 드러난 휴머노이드의 한계",
+   "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065605148047039",
+   "t": "2026-12-08T18:32:00+09:00",
+   "by": "thedrive.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "무인차·로봇개…K방산 '미래 전장' 열었다",
+   "link": "https://www.hankyung.com/article/2026120875031",
+   "t": "2026-12-08T18:31:00+09:00",
+   "by": "hankyung.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "국토부, 내년 초 자율주행 실증도시 추가 공모…로보택시 제도화 논의",
+   "link": "https://www.fnnews.com/news/202612081825472835",
+   "t": "2026-12-08T18:31:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "韓 배터리 제조 기반 휘청…\"적자기업 지원 사각 없애야\"",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04139366645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "t": "2026-12-08T18:30:00+09:00",
+   "by": "edaily.co.kr",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "정작 급한 적자기업 혜택 못받아…K배터리 '반쪽짜리' 지원책 울상",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04142646645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "t": "2026-12-08T18:30:00+09:00",
+   "by": "edaily.co.kr",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "中 전기차 맹공에 국산차 흔들…테슬라·BYD 공세에 점유율 비상",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04136086645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "t": "2026-12-08T18:30:00+09:00",
+   "by": "edaily.co.kr",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "日, 인간만 수행하던 업무 AI로 대체할 수 있도록 제도 개혁…AI 에이전...",
+   "link": "https://www.aitimes.kr/news/articleView.html?idxno=43096",
+   "t": "2026-12-08T18:30:00+09:00",
+   "by": "aitimes.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "차 바꿀까?…내년 신차 부터 보세요",
+   "link": "https://biz.sbs.co.kr/article_hub/20000351545?division=NAVER",
+   "t": "2026-12-08T18:29:00+09:00",
+   "by": "biz.sbs.co.kr",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "수입차",
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "AI 부정행위시 수능 10년 응시제한·도현이법 법사위 통과(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261208102851001?input=1195m",
+   "t": "2026-12-08T18:29:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "리콜·결함"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "노타, 매개변수 30% 줄인 로봇 조작 AI 모델 공개…AAAI 2027에 논문 3편...",
+   "link": "https://platum.kr/archives/300527",
+   "t": "2026-12-08T18:28:00+09:00",
+   "by": "platum.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "지상군 방산 국제통합전시회 ‘K-DEX 2026’ 개막",
+   "link": "https://www.segye.com/newsView/20261208517052?OutUrl=naver",
+   "t": "2026-12-08T18:27:00+09:00",
+   "by": "segye.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "더 뉴 메르세데스-벤츠 GLE, 2026 유로 NCAP 최고 등급",
+   "link": "https://sports.khan.co.kr/article/202612081825003?pt=nv",
+   "t": "2026-12-08T18:26:00+09:00",
+   "by": "sports.khan.co.kr",
+   "tags": [
+    "신차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "배터리 소재업계 \"생산세액공제, 직접 환급 필요…수출에도 적용해야\"",
+   "link": "https://www.hankyung.com/article/202612087271i",
+   "t": "2026-12-08T18:26:00+09:00",
+   "by": "hankyung.com",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "‘한국 진출’ 中 지커, 내년 고급 하이브리드차 내놓는다",
+   "link": "https://www.seoul.co.kr/news/economy/car/2026/12/08/20261208500302?wlog_tag3=naver",
+   "t": "2026-12-08T18:26:00+09:00",
+   "by": "seoul.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[현장] 드론 띄우고 드론 잡는다… 달라진 K방산 전시장",
+   "link": "https://www.donga.com/news/Economy/article/all/20261208/135164638/1",
+   "t": "2026-12-08T18:26:00+09:00",
+   "by": "donga.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "안방 파고든 中·일감은 미국으로… 車산업 ‘이중고’",
+   "link": "https://www.seoul.co.kr/news/economy/car/2026/12/08/20261208500300?wlog_tag3=naver",
+   "t": "2026-12-08T18:24:00+09:00",
+   "by": "seoul.co.kr",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "수입차",
+    "전기차",
+    "업계 이슈",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [
+    "중고차 시세"
+   ],
+   "moto": false
+  },
+  {
+   "title": "[현장] 지커 핵심 인사 3인에게 직접 들은 韓 시장 전략",
+   "link": "https://www.news2day.co.kr/article/20261208500353",
+   "t": "2026-12-08T18:24:00+09:00",
+   "by": "news2day.co.kr",
+   "tags": [
+    "신차",
+    "제네시스",
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "잘나가는 수출·말라가는 내수…韓 완성차, 내년이 갈림길?",
+   "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905999",
+   "t": "2026-12-08T18:24:00+09:00",
+   "by": "newsworks.co.kr",
+   "tags": [
+    "기아",
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "중동에도 에어택시· 자율 차 현실로…두바이 일상 파고든 '피지컬 AI'",
+   "link": "https://www.hankyung.com/article/2026120874651",
+   "t": "2026-12-08T18:24:00+09:00",
+   "by": "hankyung.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차,‘더 뉴 싼타페’미디어 시승 코앞 ‘정제된 존재감’ 예고",
+   "link": "https://sports.khan.co.kr/article/202612081822003?pt=nv",
+   "t": "2026-12-08T18:23:00+09:00",
+   "by": "sports.khan.co.kr",
+   "tags": [
+    "신차",
+    "현대"
+   ],
+   "cars": [
+    "싼타페"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "임현기 지커코리아 대표, '실행 중심' 승부수...\"고객이 곧 경쟁력, 5년...",
+   "link": "https://www.g-enews.com/view.php?ud=20261208171919317531a5c2dd38_1",
+   "t": "2026-12-08T18:22:00+09:00",
+   "by": "g-enews.com",
+   "tags": [
+    "신차",
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "KT, 엔비디아 손잡고 AI 통신 인프라 개발",
+   "link": "https://www.hankyung.com/article/2026120874621",
+   "t": "2026-12-08T18:22:00+09:00",
+   "by": "hankyung.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[알고 지냅시다] 대리운전 사고, \"나는 운전 안 했다\"면 끝일까",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=850851",
+   "t": "2026-12-08T18:22:00+09:00",
+   "by": "jemin.com",
+   "tags": [
+    "리콜·결함"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "대전시의회 행자위, 25개 기관 행감 결산하고 279건 개선 요구",
+   "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=518571",
+   "t": "2026-12-08T18:20:00+09:00",
+   "by": "newsworker.co.kr",
+   "tags": [
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "영천 자동차부품 기업들, 미래차 전환 방안 논의",
+   "link": "https://www.cnbnews.com/news/articleView.html?idxno=1027228",
+   "t": "2026-12-08T18:20:00+09:00",
+   "by": "cnbnews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[단독] 국내 수출 물류 무인화 가동…구인난·비용 상승 넘을 돌파구로...",
+   "link": "https://www.hankyung.com/article/2026120873981",
+   "t": "2026-12-08T18:19:00+09:00",
+   "by": "hankyung.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "지커, 내년 7GT·9X·8X 신차 3종 출시 ...\"고객 니즈 맞춰 라인업 확대\"",
+   "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=770045",
+   "t": "2026-12-08T18:18:00+09:00",
+   "by": "consumernews.co.kr",
+   "tags": [
+    "신차",
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [
+    "출시"
+   ],
+   "moto": false
+  },
+  {
+   "title": "여야, 이차전지 세액공제 확대 등 논의",
+   "link": "https://www.fnnews.com/news/202612081816455211",
+   "t": "2026-12-08T18:17:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[현장][K-DEX 2026] 방산4社 총출동...AI·무인 기술로 미래 전장 청사진...",
+   "link": "https://www.thebigdata.co.kr/view.php?ud=2026120816440177420a47484cf8_23",
+   "t": "2026-12-08T18:14:00+09:00",
+   "by": "thebigdata.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "베트남 아빠들 홀린 팰리세이드 \"세련된 디자인에 AS 든든\" [르포]",
+   "link": "https://www.fnnews.com/news/202612081811421496",
+   "t": "2026-12-08T18:13:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "수입차",
+    "전기차",
+    "판매·순위"
+   ],
+   "cars": [
+    "팰리세이드"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "EV 넘어 PHEV까지… 中 지커, 韓 신차 공세",
+   "link": "https://www.fnnews.com/news/202612081811169896",
+   "t": "2026-12-08T18:12:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "신차",
+    "수입차",
+    "전기차",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
   {
    "title": "AI 특수의 확장⋯파운드리 30%↑·배터리 114%↑·AR 안경 80%↑",
    "link": "http://www.inews24.com/view/2035240",
@@ -179,8 +768,8 @@
    "t": "2026-12-08T17:58:00+09:00",
    "by": "newsworks.co.kr",
    "tags": [
-    "신차",
     "기아",
+    "신차",
     "전기차"
    ],
    "cars": [
@@ -207,8 +796,8 @@
    "t": "2026-12-08T17:52:00+09:00",
    "by": "thedrive.co.kr",
    "tags": [
-    "신차",
     "기아",
+    "신차",
     "업계 이슈"
    ],
    "cars": [],
@@ -222,8 +811,8 @@
    "by": "wowtv.co.kr",
    "tags": [
     "신차",
-    "전기차",
-    "업계 이슈"
+    "업계 이슈",
+    "전기차"
    ],
    "cars": [],
    "flags": [],
@@ -285,8 +874,8 @@
    "t": "2026-12-08T17:48:00+09:00",
    "by": "greened.kr",
    "tags": [
-    "업계 이슈",
-    "리콜·결함"
+    "리콜·결함",
+    "업계 이슈"
    ],
    "cars": [],
    "flags": [],
@@ -298,8 +887,8 @@
    "t": "2026-12-08T17:46:00+09:00",
    "by": "econovill.com",
    "tags": [
-    "신차",
-    "수입차"
+    "수입차",
+    "신차"
    ],
    "cars": [],
    "flags": [],
@@ -385,13 +974,13 @@
    "t": "2026-12-08T17:38:00+09:00",
    "by": "shinailbo.co.kr",
    "tags": [
-    "신차",
-    "현대",
     "기아",
     "수입차",
-    "전기차",
+    "신차",
     "업계 이슈",
-    "판매·순위"
+    "전기차",
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -403,11 +992,11 @@
    "t": "2026-12-08T17:38:00+09:00",
    "by": "polinews.co.kr",
    "tags": [
-    "현대",
     "기아",
-    "제네시스",
     "전기차",
-    "판매·순위"
+    "제네시스",
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -680,10 +1269,10 @@
    "t": "2026-12-08T17:26:00+09:00",
    "by": "econovill.com",
    "tags": [
-    "현대",
     "기아",
     "전기차",
-    "판매·순위"
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -731,8 +1320,8 @@
    "t": "2026-12-08T17:25:00+09:00",
    "by": "enewstoday.co.kr",
    "tags": [
-    "신차",
     "수입차",
+    "신차",
     "전기차",
     "판매·순위"
    ],
@@ -785,8 +1374,8 @@
    "t": "2026-12-08T17:20:00+09:00",
    "by": "g-enews.com",
    "tags": [
-    "신차",
     "수입차",
+    "신차",
     "전기차",
     "판매·순위"
    ],
@@ -1548,6 +2137,18 @@
   },
   {
    "title": "[단독] 현대차 공급망 파고드는 삼성…휴머노이드 부품사 쟁탈전",
+   "link": "https://www.hankyung.com/article/202612086908i",
+   "t": "2026-12-08T16:44:00+09:00",
+   "by": "hankyung.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[단독] 삼성 휴머노이드 참전에...로봇 협력사 쟁탈전 가열",
    "link": "https://www.hankyung.com/article/202612086908i",
    "t": "2026-12-08T16:44:00+09:00",
    "by": "hankyung.com",
@@ -2901,6 +3502,18 @@
    "by": "einfomax.co.kr",
    "tags": [
     "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "中 지커, 내년 신차 3종 앞세워 韓 공략",
+   "link": "https://www.sedaily.com/article/20124181?ref=naver",
+   "t": "2026-12-08T15:38:00+09:00",
+   "by": "sedaily.com",
+   "tags": [
+    "신차"
    ],
    "cars": [],
    "flags": [],
@@ -4459,637 +5072,6 @@
    "link": "https://biz.sbs.co.kr/article_hub/20000351469?division=NAVER",
    "t": "2026-12-08T13:49:00+09:00",
    "by": "biz.sbs.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "국제 지상군 방산전시회 'K-DEX 2026' 개막...\"KADEX·DX KOREA 통합 첫 무...",
-   "link": "https://www.fnnews.com/news/202612081342445413",
-   "t": "2026-12-08T13:49:00+09:00",
-   "by": "fnnews.com",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "KGM , ‘렉스턴 PHEV’ 실내 공개…15.6인치 디스플레이 탑재",
-   "link": "https://www.sentv.co.kr/article/view/sentv202612080151",
-   "t": "2026-12-08T13:48:00+09:00",
-   "by": "sentv.co.kr",
-   "tags": [
-    "KGM·르노·GM",
-    "업계 이슈",
-    "전기차"
-   ],
-   "cars": [
-    "렉스턴"
-   ],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "아우디, '카 디자인 뉴스 피플 어워드' 4개 부문 수상",
-   "link": "https://www.gokorea.kr/news/articleView.html?idxno=888586",
-   "t": "2026-12-08T13:48:00+09:00",
-   "by": "gokorea.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "테슬라·스페이스X 합병 무산… 국내 투자 관련주 약세, 배터리주는 반...",
-   "link": "https://www.mediawatch.kr/news/article.html?no=262057",
-   "t": "2026-12-08T13:48:00+09:00",
-   "by": "mediawatch.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "[현대차 인사이드] 현대차 모셔널, 로보택시 추격전…우버 호출망·수익...",
-   "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46057",
-   "t": "2026-12-08T13:48:00+09:00",
-   "by": "s-journal.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "\"해 지면 잠드는 G밸리…공원·교통으로 깨운다\"…최기찬 금천구청장",
-   "link": "https://view.asiae.co.kr/article/2026120708553147226",
-   "t": "2026-12-08T13:47:00+09:00",
-   "by": "view.asiae.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "“아픈 사람한테 10㎞ 뛰랍니다”…하남 산업단지서 벌어지는 일",
-   "link": "https://www.mk.co.kr/article/12228789",
-   "t": "2026-12-08T13:45:00+09:00",
-   "by": "mk.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "현대차, 중국 전기차 공세에 보급형·현지화로 대응",
-   "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371518",
-   "t": "2026-12-08T13:44:00+09:00",
-   "by": "ftoday.co.kr",
-   "tags": [
-    "기아",
-    "신차",
-    "전기차",
-    "판매·순위",
-    "현대"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "[현장] 테슬라보다 비싼 중국차 통할까…지커, 韓 고급차 시장 넘본다",
-   "link": "https://www.ekn.kr/web/view.php?key=20261208022330227",
-   "t": "2026-12-08T13:42:00+09:00",
-   "by": "ekn.kr",
-   "tags": [
-    "수입차",
-    "신차",
-    "업계 이슈",
-    "전기차"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "올해 휴머노이드 출하 3만 8000대 돌파…3분기 1위는 中 애지봇",
-   "link": "https://www.kgnews.co.kr/news/article.html?no=922649",
-   "t": "2026-12-08T13:42:00+09:00",
-   "by": "kgnews.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [
-    "판매 1위"
-   ],
-   "moto": false
-  },
-  {
-   "title": "KT, 엔비디아와 6G 핵심기술 손잡아…통신국사에 GPU 적용",
-   "link": "https://www.gokorea.kr/news/articleView.html?idxno=888583",
-   "t": "2026-12-08T13:42:00+09:00",
-   "by": "gokorea.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "테슬라·스페이스X 합병 무산…‘테라팹’ 불확실성에 삼성·SK 입지 커...",
-   "link": "https://www.chosun.com/economy/tech_it/2026/12/08/WF7BPKOQDNH25JDSZO5M7GLGHE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-   "t": "2026-12-08T13:42:00+09:00",
-   "by": "chosun.com",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "경총 “AI 기본법 제재 유예 더 늘려야”…중소·스타트업도 “준비 안...",
-   "link": "https://www.etnews.com/20261208000264",
-   "t": "2026-12-08T13:41:00+09:00",
-   "by": "etnews.com",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "AI스페라 강병탁 대표, 한국범죄학회 토론 참여...AI 안전기술 보안 논의",
-   "link": "https://www.dailian.co.kr/news/view/1724444/?sc=Naver",
-   "t": "2026-12-08T13:39:00+09:00",
-   "by": "dailian.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "지커 \"韓, 가장 전략적인 시장\"…내년 전기차 7GT·PHEV 8X·9X 출시",
-   "link": "https://www.news1.kr/industry/auto-industry/6379683",
-   "t": "2026-12-08T13:36:00+09:00",
-   "by": "news1.kr",
-   "tags": [
-    "신차",
-    "전기차"
-   ],
-   "cars": [],
-   "flags": [
-    "출시"
-   ],
-   "moto": false
-  },
-  {
-   "title": "지커 코리아, 내년 7GT·9X·8X 순차 출시 …PHEV로 한국 시장 공략 확대",
-   "link": "https://www.etnews.com/20261208000257",
-   "t": "2026-12-08T13:35:00+09:00",
-   "by": "etnews.com",
-   "tags": [
-    "신차",
-    "전기차"
-   ],
-   "cars": [],
-   "flags": [
-    "출시"
-   ],
-   "moto": false
-  },
-  {
-   "title": "LG에너지솔루션·삼성SDI·SK온, 전기차 부진 지속..북미 ESS 집중",
-   "link": "https://kpenews.com/View.aspx?No=4348476",
-   "t": "2026-12-08T13:34:00+09:00",
-   "by": "kpenews.com",
-   "tags": [
-    "기아",
-    "신차",
-    "전기차",
-    "현대"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "[분석] 2027년 자동차산업, 수출·생산 동반 감소 전망…국내 생산 400만...",
-   "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=205910",
-   "t": "2026-12-08T13:32:00+09:00",
-   "by": "energydaily.co.kr",
-   "tags": [
-    "기아",
-    "수입차",
-    "신차",
-    "업계 이슈",
-    "전기차",
-    "판매·순위",
-    "현대"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "흑자 쌓는 韓경제, 연간 5000억달러 정조준",
-   "link": "http://www.00news.co.kr/news/articleView.html?idxno=108701",
-   "t": "2026-12-08T13:32:00+09:00",
-   "by": "00news.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "\"누구보다 빠르게 고객을 바라본다\" 지커코리아, 내년 PHEV로 라인업 확...",
-   "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602851",
-   "t": "2026-12-08T13:30:00+09:00",
-   "by": "autodaily.co.kr",
-   "tags": [
-    "신차",
-    "전기차"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "벤츠코리아, 올해 시장 점유율 11개월 연속 뒷걸음질···10.4% 역성장",
-   "link": "https://www.seoulfn.com/news/articleView.html?idxno=645225",
-   "t": "2026-12-08T13:29:00+09:00",
-   "by": "seoulfn.com",
-   "tags": [
-    "전기차"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "車수출 10년 만에 최대인데…국산차 내수는 4.8% 뒷걸음",
-   "link": "http://www.inews24.com/view/2034889",
-   "t": "2026-12-08T13:28:00+09:00",
-   "by": "inews24.com",
-   "tags": [
-    "기아",
-    "업계 이슈",
-    "전기차",
-    "현대"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "해외 생산 확대에 車 수출·생산 동반 감소 전망…내수 회복도 제한적",
-   "link": "https://www.asiatime.co.kr/article/20261208500207",
-   "t": "2026-12-08T13:26:00+09:00",
-   "by": "asiatime.co.kr",
-   "tags": [
-    "기아",
-    "수입차",
-    "신차",
-    "전기차",
-    "판매·순위",
-    "현대"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "까다로운 독일車 '입맛 저격'…넥센타이어, 프리미엄 OE로 기술력 입증",
-   "link": "https://www.theguru.co.kr/news/article.html?no=110764",
-   "t": "2026-12-08T13:20:00+09:00",
-   "by": "theguru.co.kr",
-   "tags": [
-    "수입차",
-    "신차",
-    "전기차"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "[중국차 해외 생산] 비야디, 브라질 전기차 16만 대 양산 이어 현지 배터...",
-   "link": "https://www.g-enews.com/view.php?ud=2026120811221752962bd56fbc3c_1",
-   "t": "2026-12-08T13:20:00+09:00",
-   "by": "g-enews.com",
-   "tags": [
-    "업계 이슈",
-    "판매·순위"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "지커, 내년 한국 공략 '고삐'…포트폴리오 확대한다",
-   "link": "https://news.bizwatch.co.kr/article/industry/2026/12/08/0015",
-   "t": "2026-12-08T13:17:00+09:00",
-   "by": "bizwatch.co.kr",
-   "tags": [
-    "신차",
-    "전기차"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "현대엔지니어링 '이피트' 충전 요금 올렸다가 닷새 만에 백기",
-   "link": "https://www.consumuch.com/news/articleView.html?idxno=79777",
-   "t": "2026-12-08T13:10:00+09:00",
-   "by": "consumuch.com",
-   "tags": [
-    "기아",
-    "전기차",
-    "제네시스",
-    "현대"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "[위클리오늘] 현대 차, 연말연시 캠페인 ' 현대 위시 테일' 시작",
-   "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804959",
-   "t": "2026-12-08T13:10:00+09:00",
-   "by": "weeklytoday.com",
-   "tags": [
-    "현대"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "지커 동아시아 총괄 \"한국은 가장 전략적인 시장\"…'테크 럭셔리'로 프...",
-   "link": "https://www.asiatime.co.kr/article/20261208500180",
-   "t": "2026-12-08T13:10:00+09:00",
-   "by": "asiatime.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "[산업계 동향] 현대로템·삼표그룹·소노인터내셔널",
-   "link": "http://www.iminju.net/news/articleView.html?idxno=173746",
-   "t": "2026-12-08T13:10:00+09:00",
-   "by": "iminju.net",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "무협, 내년 수출 1조4000억 달러 예상",
-   "link": "https://www.viva100.com/article/20261208500638",
-   "t": "2026-12-08T13:10:00+09:00",
-   "by": "viva100.com",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "현대엔지니어링 '이피트' 충전 요금 혜택 유지…소비자 의견 수렴",
-   "link": "https://www.consumuch.com/news/articleView.html?idxno=79777",
-   "t": "2026-12-08T13:10:00+09:00",
-   "by": "consumuch.com",
-   "tags": [
-    "기아",
-    "전기차",
-    "제네시스",
-    "현대"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "강병탁 AI스페라 대표 \"안전 위한 기술이 새로운 위협 요인될 수 있어\"",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=02863446645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "t": "2026-12-08T13:09:00+09:00",
-   "by": "edaily.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "‘아시아 최대’ 지상방산 전시회 K-DEX 개막…45개국·581개사 참가",
-   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732976&ref=A",
-   "t": "2026-12-08T13:08:00+09:00",
-   "by": "kbs.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "내년 자동차 수출·생산 감소 전망",
-   "link": "https://www.naeil.com/news/read/611616?ref=naver",
-   "t": "2026-12-08T13:06:00+09:00",
-   "by": "naeil.com",
-   "tags": [
-    "전기차",
-    "현대"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "충남 유망기업, 올해 신규 투자 100억 끌어냈다",
-   "link": "http://www.cctimes.kr/news/articleView.html?idxno=941195",
-   "t": "2026-12-08T13:06:00+09:00",
-   "by": "cctimes.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "본전 뽑는 중고차, 혼다 핏·기아 리오",
-   "link": "https://www.koreadaily.com/article/20261207200436956",
-   "t": "2026-12-08T13:06:00+09:00",
-   "by": "koreadaily.com",
-   "tags": [
-    "판매·순위"
-   ],
-   "cars": [],
-   "flags": [
-    "중고차 시세"
-   ],
-   "moto": false
-  },
-  {
-   "title": "독일 자동차업체 ‘미국행’ 가속",
-   "link": "https://www.naeil.com/news/read/611615?ref=naver",
-   "t": "2026-12-08T13:04:00+09:00",
-   "by": "naeil.com",
-   "tags": [
-    "업계 이슈",
-    "전기차"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "테슬라 몸값에 스페이스X 합병 좌초",
-   "link": "https://www.naeil.com/news/read/611584?ref=naver",
-   "t": "2026-12-08T13:04:00+09:00",
-   "by": "naeil.com",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "“첨단산업엔 속도를, 내수경제엔 활력을”",
-   "link": "https://www.naeil.com/news/read/611597?ref=naver",
-   "t": "2026-12-08T13:04:00+09:00",
-   "by": "naeil.com",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "내년 국내 車 산업 ‘먹구름’…내수 회복 더디고 수출·생산은 감소 전...",
-   "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/08/2026120880060.html",
-   "t": "2026-12-08T13:02:00+09:00",
-   "by": "dizzotv.com",
-   "tags": [
-    "기아",
-    "업계 이슈",
-    "전기차",
-    "판매·순위",
-    "현대"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "아우디, 새로운 디자인 철학으로 경쟁력 입증…글로벌 디자인 어워드 4...",
-   "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/08/2026120880065.html",
-   "t": "2026-12-08T13:02:00+09:00",
-   "by": "dizzotv.com",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "[슬기로운 자동차 생활을 위한 차종 선택은?]스포츠실용차냐 승용차냐…...",
-   "link": "https://www.naeil.com/news/read/611574?ref=naver",
-   "t": "2026-12-08T13:02:00+09:00",
-   "by": "naeil.com",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "모빌리티 플랫폼, 軍 ‘유·무인 운용 효율화’ 해법 부상",
-   "link": "https://www.asiatime.co.kr/article/20261208500143",
-   "t": "2026-12-08T13:02:00+09:00",
-   "by": "asiatime.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "KT, 엔비디아와 피지컬 AI 겨냥한 6G 기술개발 맞손",
-   "link": "https://www.sentv.co.kr/article/view/sentv202612080131",
-   "t": "2026-12-08T13:02:00+09:00",
-   "by": "sentv.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "KT, 엔비디아와 협력해 AI 기반 6G 개발…피지컬 AI 시대 대비한다",
-   "link": "https://www.etoday.co.kr/news/view/2658105",
-   "t": "2026-12-08T13:02:00+09:00",
-   "by": "etoday.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "KT, 엔비디아와 AI 기반 6G 핵심 기술 개발 협력",
-   "link": "https://www.nocutnews.co.kr/news/6618489?utm_source=naver&utm_medium=article&utm_campaign=20261208130048",
-   "t": "2026-12-08T13:01:00+09:00",
-   "by": "nocutnews.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "KT, 엔비디아와 '6G 동맹'…통신국사에 GPU 넣는다",
-   "link": "https://www.hankyung.com/article/202612086022g",
-   "t": "2026-12-08T13:01:00+09:00",
-   "by": "hankyung.com",
    "tags": [
     "업계 이슈"
    ],

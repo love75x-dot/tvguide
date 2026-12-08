@@ -1,23 +1,40 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-08 18:10 (한국 시간)
+갱신: 2026-12-08 19:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 49건) · 많이 다룬 방향: 효능, 부작용, 에 좋은
-- **독감** (질환·증상, 기사 40건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **독감** (질환·증상, 기사 36건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **유산균** (영양제, 기사 28건)
-- **혈압** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **혈압** (질환·증상, 기사 27건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **지방간** (질환·증상, 기사 18건) · 많이 다룬 방향: 부작용
-- **당뇨** (질환·증상, 기사 14건)
+- **당뇨** (질환·증상, 기사 15건)
 - **콜레스테롤** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은
 - **단백질** (영양제, 기사 12건)
-- **고혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
-- **코로나** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은
-- **염증** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
+- **고혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 에 좋은
+- **염증** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용
 - **커피** (식품·제철, 기사 8건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **코로나** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
 - **다이어트** (운동·생활, 기사 7건)
 - **수면** (운동·생활, 기사 7건) · 많이 다룬 방향: 먹는 법
 - **오메가3** (영양제, 기사 5건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- [시민기자] 햇볕·바람이 만든 시래기…맛도 영양도 ‘만점’ (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=8800&key=20261209.22015004663
+- “당뇨 전 단계인데, 과일은 어떻게?”… 사과 너무 좋아하는 사람은? (kormedi.com) https://kormedi.com/?p=2920969
+- 디저트 끊기 어렵다면? 맛있고 건강 하게 만드는 디저트 레시피 5 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71142
+- "성인 3명 중 1명이 앓고 있지만, 자각 못해"...암까지 번지는 '이 병' [... (fnnews.com) https://www.fnnews.com/news/202612071545407400
+- 휴온스엔, 미토콘드리아 조절 기술 도입…관절 건강 소재 개발 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=215877
+- [분석] TPD·mRNA 넘어 CGT·ADC·sdAb…한미약품 항암 R&D '퍼스트 무버' (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=305745
+- “염증물질 먹는 셈”… 의사가 뜯어 말리고 싶다는 ‘식습관’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802408.html
+- 한미약품, TPD·mRNA 항암 후보물질 3종 비임상 성과 공개 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=330517
+- “사우나 좋아했을 뿐인데 이런 이득이”…운동 후 꾸준히 했더니 몸에... (sedaily.com) https://www.sedaily.com/article/20124341?ref=naver
+- 미래 먹거리 해법은 연구개발…콜마그룹, 기술중심 임원인사 단행 (donga.com) https://www.donga.com/news/Economy/article/all/20261208/135164523/1
+- 마음 돌보는 수학, 박사 교사와 협업… ‘ 연구 생태계’ 넓힌다 ['교실혁... (fnnews.com) https://www.fnnews.com/news/202612081817570240
+- 진주보건대 사랑의 팥죽 나눔·건강지원 봉사활동 펼쳐 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=500086
+- 진주 제이와이스토리, 연말 맞아 농식품 기탁으로 이웃돕기 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=500210
+- 농어촌 기본소득 하동 운동 본부 출범 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=500172
+- 건강 칼럼-화장은 왜 피부를 상하게 할까? (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=500135
+- LG생건, 유산균 엑소좀에서 세포 역노화 가능성 확인 (fnnews.com) https://www.fnnews.com/news/202612081812512087
+- 국립보건연구원, 내년 질병관리 연구개발에 1900억 투입 (newsis.com) https://www.newsis.com/view/NISX20261208_0003900923
 - 히알루론산 없는 내 인공눈물 효과 떨어질까 [메디:팩트] (kormedi.com) https://kormedi.com/?p=2920910
 - [화제의 신간] 미래엔 와이즈베리, 영유아 면역 건강 안내서 ‘0~5세 우... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=157741
 - 금암동 지역발전협의회, 취약계층에 따뜻한 겨울 선물 (jeollailbo.com) http://www.jeollailbo.com/news/articleView.html?idxno=819209
@@ -31,20 +48,3 @@
 - 위고비, 폐경 전후 여성 모두서 유의미한 체중감량 확인 (kmedinfo.co.kr) http://www.kmedinfo.co.kr/news/articleView.html?idxno=99434
 - 온병원 "자고 일어나 팔 저림, 뇌졸중 아닌 수면 자세 탓일 수도" (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=758320
 - 어웰, AI 기반 예방 의료 플랫폼 공개…“환자 일상과 병원 연결한다” (etnews.com) https://www.etnews.com/20261208000457
-- 경북도 심뇌혈관·금연·아토피 예방 우수 시군 선정 (kbmaeil.com) https://www.kbmaeil.com/article/20261208500504
-- 반려견 수컷이 암컷보다, 대형견이 소형견보다 더 빨리 늙는다 ( 연구 ) (insight.co.kr) https://www.insight.co.kr/news/585308
-- 비만·당뇨 넘어 오십견까지…GLP-1의 새로운 가능성 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065601533302124
-- 경남도, 원어민 안전보건 통역강사 추가 양성… 산업재해 예방 강화 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=590817
-- 성주군, 건강증진사업 2개 부문 우수기관 수상 (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=563788
-- 한미약품, 국제 암 학술대회서 EP300 분해제·mRNA 항암 비임상 3건 발표 (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3170524
-- 인하대병원, 인천권역심뇌혈관 질환 센터 2029년까지 재지정...지역 진료 ... (ic.newdaily.co.kr) https://ic.newdaily.co.kr/site/data/html/2026/12/08/2026120850326.html
-- 고립성 렘수면행동장애 환자, 신경퇴행성 질환 발생 위험 9.6배 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630088
-- 비만 관리, 무조건 살 빼는 게 정답 아니다…‘체중보다 허리둘레’ 주... (seoul.co.kr) https://www.seoul.co.kr/news/society/health-medical/2026/12/08/20261208500279?wlog_tag3=naver
-- “샤워에 쓰는 20만원 하나도 안 아깝다” 잘 먹는 것보다 더 중요…폭... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10962362?ref=naver
-- 道의회 김성기 의원, 경기도의료원 연구 용역 최종보고회 참석 (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=661424
-- 천안도시공사, 임직원 대상 동절기 뇌심혈관질환 예방교육 실시 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=518580
-- 한국 건강 관리협회 강원특별자치도지부,춘천시립요양원에 100만원 규모 겨... (kwnews.co.kr) https://www.kwnews.co.kr/article/20261208501443
-- 닥터에스오디, 한양대학교병원 인체적용시험 성공적 완료… 혈당관리 분... (ikunkang.com) https://www.ikunkang.com/news/articleView.html?idxno=51981
-- 한미약품, 국제 암 학술대회서 차세대 항암 신약 3종 비임상 성과 공개 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=731076
-- 살 빼고 피부 가꾸는 비타민 의 힘 (kbmaeil.com) https://www.kbmaeil.com/article/20261130500621
-- 학교에 보건센터 있으면 학생 정기 예방 진료율 높아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630124

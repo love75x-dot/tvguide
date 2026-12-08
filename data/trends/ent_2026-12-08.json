@@ -123,7 +123,7 @@
     }
    ],
    "first": "00:01",
-   "last": "10:10",
+   "last": "11:08",
    "best": 1,
    "hours": [
     "00:01",
@@ -136,15 +136,16 @@
     "07:10",
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3,
-    "nate_int": 3
+    "nate_pop": 7,
+    "nate_int": 2
    },
    "count": 16,
    "inrank": true
@@ -255,11 +256,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 49
-   },
+   "now": {},
    "count": 11,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c3",
@@ -357,11 +356,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 46
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c5",
@@ -399,30 +396,35 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 50
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c6",
    "title": "지드래곤 제니도 조째즈 술집 단골이었다 \"정말 불편했다\" 뜻밖의 고백 (짠...",
    "titles": [
-    "지드래곤 제니도 조째즈 술집 단골이었다 \"정말 불편했다\" 뜻밖의 고백 (짠..."
+    "지드래곤 제니도 조째즈 술집 단골이었다 \"정말 불편했다\" 뜻밖의 고백 (짠...",
+    "'열애설' 제니·지드래곤 단골 바 공개됐다…조째즈 \"정말 불편했다\" ('짠..."
    ],
    "links": [
-    "https://news.nate.com/view/20261207n32611"
+    "https://news.nate.com/view/20261207n32611",
+    "https://news.nate.com/view/20261208n02237"
    ],
    "articles": [
     {
      "title": "지드래곤 제니도 조째즈 술집 단골이었다 \"정말 불편했다\" 뜻밖의 고백 (짠...",
      "link": "https://news.nate.com/view/20261207n32611",
      "media": "뉴스엔"
+    },
+    {
+     "title": "'열애설' 제니·지드래곤 단골 바 공개됐다…조째즈 \"정말 불편했다\" ('짠...",
+     "link": "https://news.nate.com/view/20261208n02237",
+     "media": "스포츠조선"
     }
    ],
    "first": "00:01",
-   "last": "09:08",
+   "last": "11:08",
    "best": 6,
    "hours": [
     "00:01",
@@ -434,15 +436,18 @@
     "06:10",
     "07:10",
     "08:10",
-    "09:08"
+    "09:08",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
-   "now": {},
-   "count": 1,
-   "inrank": false
+   "now": {
+    "nate_int": 50
+   },
+   "count": 2,
+   "inrank": true
   },
   {
    "id": "c7",
@@ -480,12 +485,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_pop": 22,
-    "nate_int": 39
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c8",
@@ -511,7 +513,7 @@
     }
    ],
    "first": "00:01",
-   "last": "10:10",
+   "last": "11:08",
    "best": 7,
    "hours": [
     "00:01",
@@ -524,14 +526,15 @@
     "07:10",
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 29
+    "nate_int": 39
    },
    "count": 2,
    "inrank": true
@@ -572,11 +575,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 48
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c10",
@@ -804,21 +805,23 @@
     }
    ],
    "first": "00:01",
-   "last": "10:10",
+   "last": "11:08",
    "best": 13,
    "hours": [
     "00:01",
     "01:08",
     "02:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 32
+    "nate_pop": 29,
+    "nate_int": 42
    },
    "count": 3,
    "inrank": true
@@ -994,7 +997,7 @@
     }
    ],
    "first": "00:01",
-   "last": "10:10",
+   "last": "11:08",
    "best": 4,
    "hours": [
     "00:01",
@@ -1005,15 +1008,16 @@
     "06:10",
     "07:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 10
+    "nate_pop": 14,
+    "nate_int": 14
    },
    "count": 2,
    "inrank": true
@@ -1067,11 +1071,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 47
-   },
+   "now": {},
    "count": 3,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c22",
@@ -1383,7 +1385,7 @@
     }
    ],
    "first": "00:01",
-   "last": "10:10",
+   "last": "11:08",
    "best": 4,
    "hours": [
     "00:01",
@@ -1396,15 +1398,15 @@
     "07:10",
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 21
+    "nate_int": 45
    },
    "count": 2,
    "inrank": true
@@ -1478,21 +1480,22 @@
     }
    ],
    "first": "00:01",
-   "last": "10:10",
+   "last": "11:08",
    "best": 15,
    "hours": [
     "00:01",
     "01:08",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 17,
-    "nate_int": 15
+    "nate_pop": 18,
+    "nate_int": 20
    },
    "count": 3,
    "inrank": true
@@ -1703,12 +1706,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_pop": 29,
-    "nate_int": 40
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c40",
@@ -1734,7 +1734,7 @@
     }
    ],
    "first": "01:08",
-   "last": "10:10",
+   "last": "11:08",
    "best": 2,
    "hours": [
     "01:08",
@@ -1746,15 +1746,16 @@
     "07:10",
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 16,
-    "nate_int": 20
+    "nate_pop": 27,
+    "nate_int": 38
    },
    "count": 2,
    "inrank": true
@@ -1830,21 +1831,28 @@
    "id": "c43",
    "title": "950만뷰 터진 카리나 산타걸 의상, 17만원에 정식 판매 결정",
    "titles": [
-    "950만뷰 터진 카리나 산타걸 의상, 17만원에 정식 판매 결정"
+    "950만뷰 터진 카리나 산타걸 의상, 17만원에 정식 판매 결정",
+    "카리나가 입은 산타걸 의상, 결국 정식 판매…가격은 17만원 [엑's 이..."
    ],
    "links": [
-    "https://news.nate.com/view/20261207n33646"
+    "https://news.nate.com/view/20261207n33646",
+    "https://news.nate.com/view/20261208n03395"
    ],
    "articles": [
     {
      "title": "950만뷰 터진 카리나 산타걸 의상, 17만원에 정식 판매 결정",
      "link": "https://news.nate.com/view/20261207n33646",
      "media": "스타투데이"
+    },
+    {
+     "title": "카리나가 입은 산타걸 의상, 결국 정식 판매…가격은 17만원 [엑's 이...",
+     "link": "https://news.nate.com/view/20261208n03395",
+     "media": "엑스포츠뉴스"
     }
    ],
    "first": "02:10",
-   "last": "10:10",
-   "best": 7,
+   "last": "11:08",
+   "best": 3,
    "hours": [
     "02:10",
     "03:10",
@@ -1854,17 +1862,18 @@
     "07:10",
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 38
+    "nate_pop": 3,
+    "nate_int": 3
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -2077,31 +2086,41 @@
    "id": "c51",
    "title": "쌈디, 슬럼프 탓 히트곡 놓쳤다 \"박재범 '몸매', 원래 내 곡\" ('짠한형')",
    "titles": [
-    "쌈디, 슬럼프 탓 히트곡 놓쳤다 \"박재범 '몸매', 원래 내 곡\" ('짠한형')"
+    "쌈디, 슬럼프 탓 히트곡 놓쳤다 \"박재범 '몸매', 원래 내 곡\" ('짠한형')",
+    "쌈디, 박재범 '몸매' 원래 내 곡이었다…\"슬럼프 와서 썩혀뒀다\""
    ],
    "links": [
-    "https://news.nate.com/view/20261207n32613"
+    "https://news.nate.com/view/20261207n32613",
+    "https://news.nate.com/view/20261208n03477"
    ],
    "articles": [
     {
      "title": "쌈디, 슬럼프 탓 히트곡 놓쳤다 \"박재범 '몸매', 원래 내 곡\" ('짠한형')",
      "link": "https://news.nate.com/view/20261207n32613",
      "media": "스포츠조선"
+    },
+    {
+     "title": "쌈디, 박재범 '몸매' 원래 내 곡이었다…\"슬럼프 와서 썩혀뒀다\"",
+     "link": "https://news.nate.com/view/20261208n03477",
+     "media": "세계일보"
     }
    ],
    "first": "05:08",
-   "last": "06:10",
+   "last": "11:08",
    "best": 42,
    "hours": [
     "05:08",
-    "06:10"
+    "06:10",
+    "11:08"
    ],
    "srcs": [
     "nate_int"
    ],
-   "now": {},
-   "count": 1,
-   "inrank": false
+   "now": {
+    "nate_int": 48
+   },
+   "count": 2,
+   "inrank": true
   },
   {
    "id": "c52",
@@ -2207,20 +2226,21 @@
     }
    ],
    "first": "07:10",
-   "last": "10:10",
+   "last": "11:08",
    "best": 1,
    "hours": [
     "07:10",
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 7,
+    "nate_pop": 12,
     "nate_int": 6
    },
    "count": 1,
@@ -2230,36 +2250,44 @@
    "id": "c56",
    "title": "성형 아니었다…48세 이지아, '달라진 인상' 언급 \"중안부 줄이는 운동...",
    "titles": [
-    "성형 아니었다…48세 이지아, '달라진 인상' 언급 \"중안부 줄이는 운동..."
+    "성형 아니었다…48세 이지아, '달라진 인상' 언급 \"중안부 줄이는 운동...",
+    "\"갑자기 생긴 쌍꺼풀?\" 안재현, 달라진 눈매에 확 변한 인상 [엑's 이..."
    ],
    "links": [
-    "https://news.nate.com/view/20261207n35897"
+    "https://news.nate.com/view/20261207n35897",
+    "https://news.nate.com/view/20261208n10932"
    ],
    "articles": [
     {
      "title": "성형 아니었다…48세 이지아, '달라진 인상' 언급 \"중안부 줄이는 운동...",
      "link": "https://news.nate.com/view/20261207n35897",
      "media": "스포츠조선"
+    },
+    {
+     "title": "\"갑자기 생긴 쌍꺼풀?\" 안재현, 달라진 눈매에 확 변한 인상 [엑's 이...",
+     "link": "https://news.nate.com/view/20261208n10932",
+     "media": "엑스포츠뉴스"
     }
    ],
    "first": "07:10",
-   "last": "10:10",
+   "last": "11:08",
    "best": 2,
    "hours": [
     "07:10",
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 6,
-    "nate_int": 11
+    "nate_pop": 2,
+    "nate_int": 9
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -2279,21 +2307,22 @@
     }
    ],
    "first": "07:10",
-   "last": "10:10",
+   "last": "11:08",
    "best": 3,
    "hours": [
     "07:10",
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
-    "nate_int": 13
+    "nate_pop": 20,
+    "nate_int": 34
    },
    "count": 1,
    "inrank": true
@@ -2327,11 +2356,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 43
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c59",
@@ -2350,21 +2377,22 @@
     }
    ],
    "first": "07:10",
-   "last": "10:10",
+   "last": "11:08",
    "best": 5,
    "hours": [
     "07:10",
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 17
+    "nate_pop": 25,
+    "nate_int": 35
    },
    "count": 1,
    "inrank": true
@@ -2386,21 +2414,21 @@
     }
    ],
    "first": "07:10",
-   "last": "10:10",
+   "last": "11:08",
    "best": 8,
    "hours": [
     "07:10",
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 24,
-    "nate_int": 19
+    "nate_int": 46
    },
    "count": 1,
    "inrank": true
@@ -2422,21 +2450,22 @@
     }
    ],
    "first": "07:10",
-   "last": "10:10",
+   "last": "11:08",
    "best": 10,
    "hours": [
     "07:10",
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 16
+    "nate_pop": 24,
+    "nate_int": 23
    },
    "count": 1,
    "inrank": true
@@ -2472,21 +2501,22 @@
     }
    ],
    "first": "07:10",
-   "last": "10:10",
+   "last": "11:08",
    "best": 4,
    "hours": [
     "07:10",
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 4,
-    "nate_int": 7
+    "nate_pop": 10,
+    "nate_int": 10
    },
    "count": 3,
    "inrank": true
@@ -2520,12 +2550,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_pop": 26,
-    "nate_int": 41
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c64",
@@ -2583,20 +2610,21 @@
     }
    ],
    "first": "07:10",
-   "last": "10:10",
+   "last": "11:08",
    "best": 27,
    "hours": [
     "07:10",
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 30
+    "nate_int": 41
    },
    "count": 1,
    "inrank": true
@@ -2647,20 +2675,21 @@
     }
    ],
    "first": "08:10",
-   "last": "10:10",
+   "last": "11:08",
    "best": 10,
    "hours": [
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 18
+    "nate_pop": 28,
+    "nate_int": 37
    },
    "count": 1,
    "inrank": true
@@ -2682,20 +2711,20 @@
     }
    ],
    "first": "08:10",
-   "last": "10:10",
+   "last": "11:08",
    "best": 17,
    "hours": [
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 18,
-    "nate_int": 22
+    "nate_int": 40
    },
    "count": 1,
    "inrank": true
@@ -2717,20 +2746,21 @@
     }
    ],
    "first": "08:10",
-   "last": "10:10",
+   "last": "11:08",
    "best": 10,
    "hours": [
     "08:10",
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 12
+    "nate_pop": 17,
+    "nate_int": 16
    },
    "count": 1,
    "inrank": true
@@ -2788,11 +2818,12 @@
     }
    ],
    "first": "09:08",
-   "last": "10:10",
+   "last": "11:08",
    "best": 1,
    "hours": [
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
@@ -2832,12 +2863,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_pop": 25,
-    "nate_int": 27
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c73",
@@ -2856,19 +2884,19 @@
     }
    ],
    "first": "09:08",
-   "last": "10:10",
+   "last": "11:08",
    "best": 20,
    "hours": [
     "09:08",
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 28,
-    "nate_int": 26
+    "nate_int": 44
    },
    "count": 1,
    "inrank": true
@@ -2919,18 +2947,19 @@
     }
    ],
    "first": "10:10",
-   "last": "10:10",
+   "last": "11:08",
    "best": 2,
    "hours": [
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 2,
-    "nate_int": 2
+    "nate_pop": 9,
+    "nate_int": 7
    },
    "count": 1,
    "inrank": true
@@ -2940,11 +2969,19 @@
    "title": "장민호라고? '사랑과 전쟁' 출연 배우였다 (아침마당)",
    "titles": [
     "장민호라고? '사랑과 전쟁' 출연 배우였다 (아침마당)",
-    "장민호도 당황한 '사랑과 전쟁' 출연 과거 포착 \"KBS 저장공간 얼마인가\""
+    "장민호도 당황한 '사랑과 전쟁' 출연 과거 포착 \"KBS 저장공간 얼마인가\"",
+    "장민호, 30년 전 파격적 삭발 광고 포착 \"아이돌 데뷔 전\"(아침마당)",
+    "'아침마당' 장민호 \"母에 카드 선물, 약국 알람 계속 뜬다\"",
+    "'아침마당' 장민호, '사랑과전쟁' 공개에 진땀 \"연기하는 분 따로 있어\"",
+    "장민호 \"부친상, 말로 설명 안되는 아픔…줄 영원히 끊어진 기분\"(아침마당..."
    ],
    "links": [
     "https://news.nate.com/view/20261208n05615",
-    "https://news.nate.com/view/20261208n06258"
+    "https://news.nate.com/view/20261208n06258",
+    "https://news.nate.com/view/20261208n05370",
+    "https://news.nate.com/view/20261208n05070",
+    "https://news.nate.com/view/20261208n05521",
+    "https://news.nate.com/view/20261208n06647"
    ],
    "articles": [
     {
@@ -2956,23 +2993,44 @@
      "title": "장민호도 당황한 '사랑과 전쟁' 출연 과거 포착 \"KBS 저장공간 얼마인가\"",
      "link": "https://news.nate.com/view/20261208n06258",
      "media": "뉴스엔"
+    },
+    {
+     "title": "장민호, 30년 전 파격적 삭발 광고 포착 \"아이돌 데뷔 전\"(아침마당)",
+     "link": "https://news.nate.com/view/20261208n05370",
+     "media": "뉴스엔"
+    },
+    {
+     "title": "'아침마당' 장민호 \"母에 카드 선물, 약국 알람 계속 뜬다\"",
+     "link": "https://news.nate.com/view/20261208n05070",
+     "media": "조이뉴스24"
+    },
+    {
+     "title": "'아침마당' 장민호, '사랑과전쟁' 공개에 진땀 \"연기하는 분 따로 있어\"",
+     "link": "https://news.nate.com/view/20261208n05521",
+     "media": "조이뉴스24"
+    },
+    {
+     "title": "장민호 \"부친상, 말로 설명 안되는 아픔…줄 영원히 끊어진 기분\"(아침마당...",
+     "link": "https://news.nate.com/view/20261208n06647",
+     "media": "뉴스엔"
     }
    ],
    "first": "10:10",
-   "last": "10:10",
-   "best": 5,
+   "last": "11:08",
+   "best": 4,
    "hours": [
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 5
+    "nate_pop": 6,
+    "nate_int": 4
    },
-   "count": 2,
+   "count": 6,
    "inrank": true
   },
   {
@@ -2992,18 +3050,19 @@
     }
    ],
    "first": "10:10",
-   "last": "10:10",
+   "last": "11:08",
    "best": 8,
    "hours": [
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 8
+    "nate_pop": 11,
+    "nate_int": 11
    },
    "count": 1,
    "inrank": true
@@ -3012,31 +3071,41 @@
    "id": "c78",
    "title": "임지연, 이도현과 결별 후 전한 안타까운 소식…\"좋은 곳에서 쉬세요\"",
    "titles": [
-    "임지연, 이도현과 결별 후 전한 안타까운 소식…\"좋은 곳에서 쉬세요\""
+    "임지연, 이도현과 결별 후 전한 안타까운 소식…\"좋은 곳에서 쉬세요\"",
+    "'이도현과 결별' 임지연, 안타까운 근황…할아버지 유골함 앞 \"편히 쉬세요..."
    ],
    "links": [
-    "https://news.nate.com/view/20261208n07665"
+    "https://news.nate.com/view/20261208n07665",
+    "https://news.nate.com/view/20261208n05951"
    ],
    "articles": [
     {
      "title": "임지연, 이도현과 결별 후 전한 안타까운 소식…\"좋은 곳에서 쉬세요\"",
      "link": "https://news.nate.com/view/20261208n07665",
      "media": "스포츠조선"
+    },
+    {
+     "title": "'이도현과 결별' 임지연, 안타까운 근황…할아버지 유골함 앞 \"편히 쉬세요...",
+     "link": "https://news.nate.com/view/20261208n05951",
+     "media": "엑스포츠뉴스"
     }
    ],
    "first": "10:10",
-   "last": "10:10",
+   "last": "11:08",
    "best": 4,
    "hours": [
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
-    "nate_int"
+    "nate_int",
+    "nate_pop"
    ],
    "now": {
-    "nate_int": 4
+    "nate_pop": 13,
+    "nate_int": 13
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -3056,16 +3125,19 @@
     }
    ],
    "first": "10:10",
-   "last": "10:10",
-   "best": 25,
+   "last": "11:08",
+   "best": 15,
    "hours": [
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
-    "nate_int"
+    "nate_int",
+    "nate_pop"
    ],
    "now": {
-    "nate_int": 25
+    "nate_pop": 15,
+    "nate_int": 19
    },
    "count": 1,
    "inrank": true
@@ -3087,16 +3159,19 @@
     }
    ],
    "first": "10:10",
-   "last": "10:10",
-   "best": 31,
+   "last": "11:08",
+   "best": 15,
    "hours": [
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
-    "nate_int"
+    "nate_int",
+    "nate_pop"
    ],
    "now": {
-    "nate_int": 31
+    "nate_pop": 16,
+    "nate_int": 15
    },
    "count": 1,
    "inrank": true
@@ -3118,16 +3193,17 @@
     }
    ],
    "first": "10:10",
-   "last": "10:10",
-   "best": 34,
+   "last": "11:08",
+   "best": 27,
    "hours": [
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 34
+    "nate_int": 27
    },
    "count": 1,
    "inrank": true
@@ -3149,16 +3225,17 @@
     }
    ],
    "first": "10:10",
-   "last": "10:10",
-   "best": 35,
+   "last": "11:08",
+   "best": 26,
    "hours": [
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 35
+    "nate_int": 26
    },
    "count": 1,
    "inrank": true
@@ -3187,18 +3264,182 @@
     }
    ],
    "first": "10:10",
-   "last": "10:10",
-   "best": 36,
+   "last": "11:08",
+   "best": 25,
    "hours": [
-    "10:10"
+    "10:10",
+    "11:08"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 36
+    "nate_int": 25
    },
    "count": 2,
+   "inrank": true
+  },
+  {
+   "id": "c84",
+   "title": "42세 쌈디, 시술 의심받은 피부 상태…성형→유제품 절대 NO 독한 철...",
+   "titles": [
+    "42세 쌈디, 시술 의심받은 피부 상태…성형→유제품 절대 NO 독한 철..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261207n35904"
+   ],
+   "articles": [
+    {
+     "title": "42세 쌈디, 시술 의심받은 피부 상태…성형→유제품 절대 NO 독한 철...",
+     "link": "https://news.nate.com/view/20261207n35904",
+     "media": "뉴스엔"
+    }
+   ],
+   "first": "11:08",
+   "last": "11:08",
+   "best": 4,
+   "hours": [
+    "11:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 4,
+    "nate_int": 5
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c85",
+   "title": "박봄만 쏙 빠졌다…씨엘·산다라박·공민지, 日 도쿄서 여유로운 근황",
+   "titles": [
+    "박봄만 쏙 빠졌다…씨엘·산다라박·공민지, 日 도쿄서 여유로운 근황"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261207n35915"
+   ],
+   "articles": [
+    {
+     "title": "박봄만 쏙 빠졌다…씨엘·산다라박·공민지, 日 도쿄서 여유로운 근황",
+     "link": "https://news.nate.com/view/20261207n35915",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "11:08",
+   "last": "11:08",
+   "best": 5,
+   "hours": [
+    "11:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 5,
+    "nate_int": 17
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c86",
+   "title": "'탈퇴' 다니엘, 뉴진스 아직 못 잊었나…팬사인회서 \"해린 정말 좋아해\" [...",
+   "titles": [
+    "'탈퇴' 다니엘, 뉴진스 아직 못 잊었나…팬사인회서 \"해린 정말 좋아해\" [..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261208n02697"
+   ],
+   "articles": [
+    {
+     "title": "'탈퇴' 다니엘, 뉴진스 아직 못 잊었나…팬사인회서 \"해린 정말 좋아해\" [...",
+     "link": "https://news.nate.com/view/20261208n02697",
+     "media": "엑스포츠뉴스"
+    }
+   ],
+   "first": "11:08",
+   "last": "11:08",
+   "best": 8,
+   "hours": [
+    "11:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 8,
+    "nate_int": 12
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c87",
+   "title": "김유정 '백거짓' 종영 직후 일본여행 떠난 근황…\"아무리 광고지만 왜 하필...",
+   "titles": [
+    "김유정 '백거짓' 종영 직후 일본여행 떠난 근황…\"아무리 광고지만 왜 하필..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261208n09998"
+   ],
+   "articles": [
+    {
+     "title": "김유정 '백거짓' 종영 직후 일본여행 떠난 근황…\"아무리 광고지만 왜 하필...",
+     "link": "https://news.nate.com/view/20261208n09998",
+     "media": "마이데일리"
+    }
+   ],
+   "first": "11:08",
+   "last": "11:08",
+   "best": 26,
+   "hours": [
+    "11:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 26,
+    "nate_int": 36
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c88",
+   "title": "조째즈 아내 실물 미모 이 정도…임영웅 소개 부탁→신동엽 \"돈 많아?\" 中 ...",
+   "titles": [
+    "조째즈 아내 실물 미모 이 정도…임영웅 소개 부탁→신동엽 \"돈 많아?\" 中 ..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261207n35903"
+   ],
+   "articles": [
+    {
+     "title": "조째즈 아내 실물 미모 이 정도…임영웅 소개 부탁→신동엽 \"돈 많아?\" 中 ...",
+     "link": "https://news.nate.com/view/20261207n35903",
+     "media": "뉴스엔"
+    }
+   ],
+   "first": "11:08",
+   "last": "11:08",
+   "best": 47,
+   "hours": [
+    "11:08"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 47
+   },
+   "count": 1,
    "inrank": true
   }
  ],
@@ -3290,9 +3531,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "11:08",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-08T10:10:47.707068+09:00",
+ "updated": "2026-12-08T11:08:26.443970+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

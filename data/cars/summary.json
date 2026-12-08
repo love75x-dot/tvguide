@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T10:10:52.212615+09:00",
+ "updated": "2026-12-08T11:08:31.722518+09:00",
  "hot": [
   {
    "name": "싼타페",
-   "count": 24,
-   "prev": 9,
+   "count": 23,
+   "prev": 10,
    "rise": 6,
    "moto": false,
    "why": [
@@ -60,34 +60,36 @@
    "why": []
   },
   {
+   "name": "GV90",
+   "count": 3,
+   "prev": 16,
+   "rise": -14,
+   "moto": false,
+   "why": [
+    "출시"
+   ]
+  },
+  {
+   "name": "렉스턴",
+   "count": 3,
+   "prev": 2,
+   "rise": -13,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "타스만",
+   "count": 3,
+   "prev": 0,
+   "rise": -10,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "K5",
    "count": 3,
    "prev": 1,
    "rise": 1,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "아반떼",
-   "count": 3,
-   "prev": 6,
-   "rise": -4,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "팰리세이드",
-   "count": 3,
-   "prev": 1,
-   "rise": -4,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "렉스턴",
-   "count": 2,
-   "prev": 2,
-   "rise": -13,
    "moto": false,
    "why": []
   }

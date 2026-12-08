@@ -1,17 +1,17 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-09 01:34 (한국 시간)
+갱신: 2026-12-09 02:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 130건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **K리그** (축구, 기사 131건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
 - **구자욱** (야구, 기사 92건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **안세영** (기타 종목, 기사 46건) · 많이 다룬 방향: 경기 결과
+- **안세영** (기타 종목, 기사 47건) · 많이 다룬 방향: 경기 결과
+- **손흥민** (축구, 기사 39건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **김도영** (야구, 기사 38건) · 많이 다룬 방향: 경기 결과, 이적·계약
-- **손흥민** (축구, 기사 36건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **이강인** (축구, 기사 36건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **이강인** (축구, 기사 37건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **원태인** (야구, 기사 34건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **이정후** (야구, 기사 20건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **김민재** (축구, 기사 16건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
 - **강백호** (야구, 기사 14건) · 많이 다룬 방향: 경기 결과, 이적·계약
-- **피겨** (기타 종목, 기사 13건)
+- **피겨** (기타 종목, 기사 14건)
 - **최민정** (기타 종목, 기사 12건) · 많이 다룬 방향: 경기 결과
 - **KBO** (야구, 기사 10건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **쇼트트랙** (기타 종목, 기사 9건) · 많이 다룬 방향: 경기 결과, 대표팀
@@ -30,10 +30,10 @@
    - MVP 김도영, 2년 만에 두 번째 골든글러브 https://www.chosun.com/sports/baseball/2026/12/09/KTNP7Y6APJBJ7ISO5OVBKZTK6U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - [뉴스1 PICK] '슈퍼스타' 김도영, 2년 만에 두 번째 골든글러브… 득표율... https://www.news1.kr/sports/baseball/6380362
    - 한화 허인서, 골든글러브까지 석권… KBO 사상 첫 4관왕 https://www.tjb.co.kr/news05/bodo/view/id/107050
-4. **안세영** (언론사 24곳)
+4. **안세영** (언론사 25곳)
+   - 안세영 인타논 배드민턴 오늘 중계, 경기일정은? https://www.wikitree.co.kr/articles/1181383
    - ‘ 안세영 11전 11패’ 하니 닮은 日 20세 미녀 스타, 갈라파티 블랙 원피... http://www.osen.co.kr/article/G1112920963
    - 안세영 , 정말 적수가 없다! 올해 단 1패→55연승→日 전설마저 넘어선다... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553768372
-   - '와 진짜 대단하네' 안세영 대기록 전격 도전, SNS 직접 등판→각오 다... https://www.mydaily.co.kr/page/view/2026120823361959922
 5. **황금장갑** (언론사 18곳)
    - 김도영, 황금장갑으로 ‘화룡점정’ https://www.segye.com/newsView/20261208518473?OutUrl=naver
    - 김도영 MVP 이어 황금장갑까지 품었다…'신인왕' 허인서 포수 부문 수상... https://www.mediapen.com/news/view/1143385
@@ -44,6 +44,18 @@
    - 미와 부상으로 빠졌지만…빅토리아 28점 제 몫 IBK기업은행, 흥국생명 3... https://www.mydaily.co.kr/page/view/2026120822234569947
 
 ## 최근 24시간 스포츠 소식
+- [현장 포커스] 기회는 주는데 주인이 없다...한국전력의 깊어지는 아웃... (newspim.com) https://www.newspim.com/news/view/20261209000029
+- '이럴수가' 득점왕이 끝내 수상 불발이라니... 무려 12년만 '깜짝 대기록... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/09/2026120816533939049
+- [오피셜] 대한민국 대표팀 21년 만에 꺾더니 운명 바뀌었다…'경질설' 도... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700256
+- 안세영 인타논 배드민턴 오늘 중계, 경기일정은? (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181383
+- "너무 귀엽다, 최고의 미소야!" 日 열도 열광시킨 피겨 미녀…우노 쇼마... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024365
+- [오피셜] "팀 내 최고 대우 받을 예정" 아스날 초대박 터졌다! '22년 만의... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1729600
+- 손흥민 후계자, '양민혁 아닌' 중국인?…토트넘, '17세 194cm 中 홀란' 눈... (xportsnews.com) https://www.xportsnews.com/article/2227340
+- "충격" 손흥민 넘어 대기록 썼는데…'맨유 레전드 반열' 브루노 페르난... (sportschosun.com) https://www.sportschosun.com/football/2026-12-09/202612090100054520004139
+- '3전 전승' 한국 상대 대승 일본, 4강 진출 실패에도 자화자찬 "프랑스전... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024326
+- 최하위 확정에도 포기하지 않았다…광주FC 이정규, K리그 첫 ‘꼴찌 감... (segye.com) https://www.segye.com/newsView/20261209500503?OutUrl=naver
+- [오피셜] 대대적 변화 예고한 LAFC, 손흥민 ‘충격’ 방출 공식발표 없다... (goal.com) https://www.goal.com/kr/뉴스/a/blt1f4ca2d0977917fd
+- '韓 에이스' 이강인 의 '충격' 대반전! UCL서 1000일 넘게 침묵...PSV 원정... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120819032540519
 - '김민재+맨시티 포든' 미친 조합 터진다! 콤파니 감독 의 뮌헨 영입 요청... (sportschosun.com) https://www.sportschosun.com/football/2026-12-08/202612090100052040003903
 - 몽크로스 파크골프, 세계파크골프연맹 공식 후원… KLPGA 김혜연·백소진... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612090126003?pt=nv
 - 유럽파 그렇게 많다고 자랑했는데...日 국대 소속팀 줄줄이 최하위, 유... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102013
@@ -62,15 +74,3 @@
 - [오피셜] '전격 귀국' 손흥민 날벼락! 충격 방출 가능성 현실화되나…낭... (xportsnews.com) https://www.xportsnews.com/article/2227320
 - '19명 vs 4명'…'MLB서 더 벌어진 한일 격차' (view.asiae.co.kr) https://view.asiae.co.kr/article/2026120821205786168
 - 황금 장갑도 품은 김도영… 선배들 뛰어넘은 허인서 (kmib.co.kr) https://www.kmib.co.kr/article/20261208502224
-- ‘ 안세영 11전 11패’ 하니 닮은 日 20세 미녀 스타, 갈라파티 블랙 원피... (osen.co.kr) http://www.osen.co.kr/article/G1112920963
-- '맙소사' 대충격! 음바페 납치 음모라니…佛 경찰, 비밀 수사 끝에 10대... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120814172986147
-- 원태인 협박은 블러핑이었다?…강민호 "이젠 '태인이 형'이라고 해야, 더... (xportsnews.com) https://www.xportsnews.com/article/2227333
-- 'K리그1 아쉬운 5위' 전북, 정정용 감독과 한 시즌 만에 결별...후임 벤... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378232
-- MVP 김도영, 2년 만에 두 번째 골든글러브 (chosun.com) https://www.chosun.com/sports/baseball/2026/12/09/KTNP7Y6APJBJ7ISO5OVBKZTK6U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- '베중정' 계약까지 시간 걸리나? 잠실 원클럽맨은 말을 아꼈다…"당연히... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120817072098093
-- [TV조선] 눈물 터진 스피드퀸 (chosun.com) https://www.chosun.com/entertainments/broadcast/2026/12/09/CDBAX5ZTTVDCBPU56FBSRRJQ3M/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 역시 이강인! 실력도, 인성도 미쳤다...네덜란드서 알바레스와 나란히 ... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102012
-- '동거 감추고' 올림픽 金 따더니 약혼까지…日 피겨 커플 인기 폭발! 일... (xportsnews.com) https://www.xportsnews.com/article/2227323
-- [오피셜] 손흥민 이어 이강인까지 크게 당했다! 이게 말이 되나?…'토트... (xportsnews.com) https://www.xportsnews.com/article/2227322
-- '25세에 UCL 우승 2번' 이강인 은 아직도 배고프다...1000일 넘게 무득점... (osen.co.kr) http://www.osen.co.kr/article/G1112920757
-- ' 이정후 가 동네북인가'…美SI "시애틀, 영입 가능성 낮아" 현지 시선 냉... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-08/202612090100054190004121

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-09 01:34 (한국 시간)
+갱신: 2026-12-09 02:10 (한국 시간)
 ## 지금 이슈
 1. **경기남부광역철도** (언론사 16곳)
    - “강남까지 30분… GTX 초역세권 15억원까지 오를수도” https://www.chosun.com/economy/realty/2026/12/09/IQR3MRBX2VH3FBIUQ474PPXCQU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -13,11 +13,11 @@
    - 경기도 광역 교통사업 30개 국가계획 반영…출퇴근길 획기적 개선 기대 https://www.eroun.net/news/articleView.html?idxno=98188
    - 강원특별자치도, 광역 교통시행계획 사상 첫 이름 올려…초 광역 망 길 열... https://www.kwnews.co.kr/article/20261208501493
    - 제5차 대도시권 광역 교통 계획안에 전남광주 5개 사업 반영 https://mpmbc.co.kr/NewsArticle/1549291
-4. **코스피** (언론사 25곳)
+4. **코스피** (언론사 24곳)
    - 코스피 2.00% 반등 5,328…LG에너지솔루션 7.5%·에코프로비엠 11.5% 상승 https://www.cbci.co.kr/news/articleView.html?idxno=634513
    - 코스피 200 반등에도 관련 ETF·ETN 거래 21.6% 감소 http://www.kjdaily.com/article.php?aid=1796743473694826276
    - 두산에너빌리티 주가 강보합, 5만원은 '하회'… 코스피 2% 반등 https://www.cbci.co.kr/news/articleView.html?idxno=634512
-5. **반영** (언론사 23곳)
+5. **반영** (언론사 22곳)
    - 경기도 광역 교통사업 30개 국가계획 반영…출퇴근길 획기적 개선 기대 https://www.eroun.net/news/articleView.html?idxno=98188
    - 수원특례시, 경기남부 광역철도 계획안 반영…격자형 철도망 구축 속도 http://www.newstown.co.kr/news/articleView.html?idxno=724955
    - 제5차 대도시권 광역 교통 계획안에 전남광주 5개 사업 반영 https://mpmbc.co.kr/NewsArticle/1549291
@@ -37,6 +37,8 @@
 - 중부4군 공동장사시설 부지 모집 설명회 4개 군 순회 진행 (마감 2027-03-02) http://www.breaknews.com/1257912
 
 ## 최근 24시간 소식
+- 신현송 한은총재 "K자형 경제 뚜렷…물가 2% 수렴 확신까지 긴축" (tfmedia.co.kr) https://www.tfmedia.co.kr/news/article.html?no=209588
+- 장혁 천안시의원 "GTX-C 국비 확보 2년 허비…결국 1226억 시비 부담" (bzeronews.com) https://www.bzeronews.com/news/articleView.html?idxno=826525
 - [뉴스 이슈 &비즈] 페이코 606만명 개인정보 유출…계좌·주민번호까지 뚫... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82438
 - [백광엽 칼럼] 거액주주, 한국 경제의 '숨은 빌런' (hankyung.com) https://www.hankyung.com/article/2026120874281
 - [취재수첩] 정년 연장 시간표에 빠진 청년 고용 (hankyung.com) https://www.hankyung.com/article/2026120874321
@@ -65,5 +67,3 @@
 - 반도체 수출 호황에… 누적 경상흑자 전년의 4.3배로 증가 (donga.com) https://www.donga.com/news/Economy/article/all/20261208/135164543/2
 - “2027년은 건설 AI 도입 원년” “설계-시공-유지관리 전 주기 활용” (donga.com) https://www.donga.com/news/Economy/article/all/20261208/135164589/2
 - “근로자-중장비 10m내 좁혀지면 ‘안전삐삐’가 위험 알려줘” (donga.com) https://www.donga.com/news/Economy/article/all/20261208/135164604/2
-- “AI로 설계 12주→4주 단축, 건설현장 안전에 시간 더 쓸 수있어” (donga.com) https://www.donga.com/news/Economy/article/all/20261208/135164587/2
-- 월가 “12월 25bp 인상” 한목소리…관건은 내년 한 번이냐, 두 번이냐 ... (hankyung.com) https://www.hankyung.com/article/202612097780i

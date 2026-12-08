@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:34:23.016020+09:00",
+ "updated": "2026-12-09T02:10:35.039731+09:00",
  "all": [
   {
    "name": "현대카드",
@@ -39,8 +39,14 @@
   },
   {
    "name": "개인정보 유출",
-   "count": 41,
+   "count": 42,
    "items": [
+    {
+     "title": "KCC 인터넷 주문 시스템 해킹 …6만 2천여 명 개인정보 유출",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776332",
+     "t": "2026-12-09T01:38:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "[뉴스이슈&비즈] 페이코 606만명 개인정보 유출…계좌·주민번호까지 뚫...",
      "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82438",
@@ -64,19 +70,19 @@
      "link": "https://www.kado.net/news/articleView.html?idxno=2090136",
      "t": "2026-12-09T00:07:00+09:00",
      "by": "kado.net"
-    },
-    {
-     "title": "현대카드 해킹 …가맹점주 80만명 개인정보 유출",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91082",
-     "t": "2026-12-08T23:40:00+09:00",
-     "by": "industrynews.co.kr"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 67,
+   "count": 68,
    "items": [
+    {
+     "title": "KCC 인터넷 주문 시스템 해킹 …6만 2천여 명 개인정보 유출",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776332",
+     "t": "2026-12-09T01:38:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "[사설] 사이버 공격에 산업계 초비상…일상이 된 AI 해킹 위협",
      "link": "https://www.hankyung.com/article/2026120874701",
@@ -100,12 +106,6 @@
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=634566",
      "t": "2026-12-09T00:10:00+09:00",
      "by": "cbci.co.kr"
-    },
-    {
-     "title": "현대카드 해킹 …가맹점주 80만명 개인정보 유출",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91082",
-     "t": "2026-12-08T23:40:00+09:00",
-     "by": "industrynews.co.kr"
     }
    ]
   },

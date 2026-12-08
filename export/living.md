@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-09 01:34 (한국 시간)
+갱신: 2026-12-09 02:10 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 501건) · 많이 다룬 방향: 절약, 추천
 - **난방** (계절 살림, 기사 73건) · 많이 다룬 방향: 절약, 추천
@@ -11,8 +11,8 @@
 - **가습기** (계절 살림, 기사 7건) · 많이 다룬 방향: 방법, 주의
 - **정리** (정리·수납, 기사 7건) · 많이 다룬 방향: 방법
 - **할인** (생활비·절약, 기사 7건) · 많이 다룬 방향: 절약
+- **건조기** (청소·세탁, 기사 4건) · 많이 다룬 방향: 절약, 방법
 - **크리스마스 트리** (인테리어·가구, 기사 4건) · 많이 다룬 방향: 추천
-- **건조기** (청소·세탁, 기사 3건) · 많이 다룬 방향: 절약, 방법
 - **난방비** (생활비·절약, 기사 3건)
 - **에너지바우처** (생활비·절약, 기사 3건) · 많이 다룬 방향: 절약
 - **원룸** (인테리어·가구, 기사 3건) · 많이 다룬 방향: 절약
@@ -33,6 +33,8 @@
 - 할인행사: 쓱데이(~2027-02-19), 블프, 십일절, 코세페, 넾다세일
 
 ## 최근 리빙 소식
+- 건조기 필터 청소했는데 덜 마르면 빨래 두께부터 확인 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=418900
+- 최재구 예산군수, 내년 살림 413억 줄어도 '복지·민생예산' 늘렸다 (bzeronews.com) https://www.bzeronews.com/news/articleView.html?idxno=826526
 - [위키 꿀팁 ] '실리콘 주걱'을 눕혀 밀어 보세요…수전 뒤 고인 물이 정리... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181537
 - [LG 생활 건강] 닥터노비드 20만개 판매 넘어…액상 콜라겐 신제품 출시 (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2408502
 - 드럼 세탁 기 배수필터 청소 전 잔수 호스로 물 빼는 순서 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=418863
@@ -51,5 +53,3 @@
 - '가스 부국'인데…이란 정부 "연료 절약 위해 공휴일 지정" (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008883710&plink=ORI&cooper=NAVER
 - 사천 사남농협, 김장 김치 1000포기 나눔 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600530
 - 경기도약, 직접 담근 김장 김치 1000kg 복지단체에 (dailypharm.com) https://www.dailypharm.com/user/news/345512?REFERER=NP
-- '가스부국' 이란 난방 아끼려 휴업…美봉쇄에 돈줄·에너지 가뭄 (yna.co.kr) https://www.yna.co.kr/view/AKR20261208189900079?input=1195m
-- [김해동네방네] 한림면·상동면·대동면·불암동 '사랑의 김장 나눔' (gimhaenews.co.kr) http://www.gimhaenews.co.kr/news/articleView.html?idxno=54593

@@ -1,11 +1,11 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-08 08:10 (한국 시간)
+갱신: 2026-12-08 09:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 367건) · 많이 다룬 방향: 절약, 추천
-- **난방** (계절 살림, 기사 51건) · 많이 다룬 방향: 절약
+- **김장** (계절 살림, 기사 372건) · 많이 다룬 방향: 절약, 추천
+- **난방** (계절 살림, 기사 50건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 27건) · 많이 다룬 방향: 주의
 - **관리비** (생활비·절약, 기사 18건)
-- **전기요금** (생활비·절약, 기사 7건) · 많이 다룬 방향: 절약
+- **전기요금** (생활비·절약, 기사 8건) · 많이 다룬 방향: 절약
 - **할인** (생활비·절약, 기사 7건) · 많이 다룬 방향: 절약
 - **가습기** (계절 살림, 기사 5건) · 많이 다룬 방향: 주의
 - **정리** (정리·수납, 기사 5건)
@@ -14,8 +14,8 @@
 - **보일러** (계절 살림, 기사 3건) · 많이 다룬 방향: 방법
 - **원룸** (인테리어·가구, 기사 3건) · 많이 다룬 방향: 절약
 - **난방비** (생활비·절약, 기사 2건)
+- **세제** (청소·세탁, 기사 2건) · 많이 다룬 방향: 방법
 - **이사** (정리·수납, 기사 2건)
-- **인테리어** (인테리어·가구, 기사 2건)
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **휴지** (생활·건강) 클릭 ▲89% · 블로그 후기 1855229
@@ -33,6 +33,18 @@
 - 할인행사: 쓱데이(~2027-02-19), 블프, 십일절, 코세페, 넾다세일
 
 ## 최근 리빙 소식
+- 부산 기장군 주택·건물 140곳에 재생에너지 설비 보급 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=418425
+- 31년째 이어온 '사랑의 김장 김치'…현대제철 순천공장 성금 500만원 전달 (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=758137
+- 세이린, 식기세척기 세제의 사용 편의성 높인 '올인원 타블렛' 출시 (thebilliards.kr) https://www.thebilliards.kr/news/articleView.html?idxno=32702
+- "남편은 귀한 분" 김가연, 140kg 대용량 김장 에도…♥임요환 '제외' [MHN:... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1728000
+- 에버홈, 듀얼 용기 구성 적용한 신제품 ‘글라스텐 듀얼 다지기’ 출시 (livesnews.com) https://www.livesnews.com/news/article.html?no=66768
+- AI 교육부터 김장 ·달력까지…기보, 닷새간 ‘릴레이 나눔’ (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612080016
+- 부산시, 남구장애인복지관에 태양광 설비 설치… 전기요금 절감 (newspim.com) https://www.newspim.com/news/view/20261208000127
+- 양주 e편한세상옥정메트로포레, 김장 체험∙이웃 나눔 행사 개최 (hapt.co.kr) https://www.hapt.co.kr/news/articleView.html?idxno=170209
+- 부산시·롯데, 16년째 김장 나눔…취약계층에 1만 포기 전달 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3775157
+- 부산 장애인복지관에 태양광 발전설비…에너지나눔 사업 (yna.co.kr) https://www.yna.co.kr/view/AKR20261208021300051?input=1195m
+- 고려아연 온산제련소, 온산농협과 '사랑의 김장 김치 나눔'...11월 '나눔'... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612080751155233d0a8833aad_23
+- 대구보훈병원, 보훈가족에 김장김치·연탄 전달 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3018306
 - 16만 포기 김장 , 부산 이웃의 겨울 밥상 채웠다… 롯데그룹 16년 나눔 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026120808102794720
 - 고려아연 온산제련소, 온산농협과 김장 김치 1000포기 나눔 (ferrotimes.com) http://www.ferrotimes.com/news/articleView.html?idxno=51924
 - 하동군, 직접 기른 배추 500포기로 김장 130상자 마련 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187107
@@ -41,15 +53,3 @@
 - 부산 롯데, 김장 1만 포기로 이웃 겨울 챙긴다 (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=771955
 - [위키꿀팁] 유자청 만드는 법, 유자와 '설탕'의 1대1 비율과 냉장 보관 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181211
 - 구미교육지원청 '2026년 사랑의 김장 나누기 행사'에 조리사 45명 참여 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2028174
-- [단독 ④] GS건설 자이홈, 성명·폰번호·차번호까지 미국에 이전 '싫으... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=96665
-- 창문에 ‘이것’ 붙어보세요… 겨울 내내 곰팡이 걱정이 없습니다 [위키... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1180820
-- 금정총림 범어사, '2026 자비의 김장 나눔' (btnnews.tv) https://www.btnnews.tv/news/articleView.html?idxno=92755
-- 안소현, 7년째 취약계층 난방 비 후원 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10961856?ref=naver
-- 크라운제과, 'C콘칲 김장 김치맛' 한정판 출시…젊은 층·외국인 입맛도... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=154115
-- 美민주당, 머스크·데이터센터 집중 조사 예고 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01495686645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 부산 기장 재생에너지 설비 보급 (segye.com) https://www.segye.com/newsView/20261207514190?OutUrl=naver
-- ‘北이탈주민 1인가구’ 고립 없게… 지역사회와 연결해 정착 돕는다 (segye.com) https://www.segye.com/newsView/20261207518740?OutUrl=naver
-- 요금 은 묶이고 연료비는 뛰고…한전의 딜레마 (magazine.hankyung.com) https://magazine.hankyung.com/money/article/202611168965c
-- " 세탁 기 열었더니 빨래가 휴지 범벅"…이렇게 해결하세요 (ajunews.com) https://www.ajunews.com/view/20261207165602493
-- 고려아연 온산제련소, 온산농협과 '사랑의 김장 김치 나눔'…1000포기 전... (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=325265
-- "따뜻한 겨울나기"···대우건설, '고척1동 사랑의 김장 나눔' 봉사 활... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2501663

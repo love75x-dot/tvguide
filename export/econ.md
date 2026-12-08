@@ -1,34 +1,34 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-08 08:10 (한국 시간)
+갱신: 2026-12-08 09:08 (한국 시간)
 ## 지금 이슈
 1. **경기남부광역철도** (언론사 18곳)
+   - 용인시정연구원, 반도체 산업 전국 공급망 구축 제안 https://www.discoverynews.kr/news/articleView.html?idxno=1109026
    - '잠실~화성 36분' 경기남부광역철도 최대 수혜지는…"신봉·봉담 진안·... https://realty.chosun.com/site/data/html_dir/2026/12/07/2026120702723.html
-   - 용인시, 경기남부광역철도 ·GTX-F 국가계획안 반영…3개 구 철도 연결 기... https://www.ekn.kr/web/view.php?key=20261208027000021
    - [패트롤] 성남시- 경기 광주시-이천시-용인시-여주시 https://www.ekn.kr/web/view.php?key=20261208029320015
-2. **엔비디아** (언론사 28곳)
-   - 뉴욕증시 동반 하락…테슬라 10.36%·엔비디아 5.72% 급락 http://www.kjdaily.com/article.php?aid=1796684317694789276
-   - 뉴욕증시, 테슬라·엔비디아 악재에 일제히 약세 https://biz.sbs.co.kr/article_hub/20000351361?division=NAVER
-   - 엔비디아·테슬라 '쇼크'...미국증시, 나스닥·S&P500 '뚝' http://www.choicenews.co.kr/news/articleView.html?idxno=173848
-3. **급락** (언론사 27곳)
-   - 뉴욕증시 동반 하락…테슬라 10.36%·엔비디아 5.72% 급락 http://www.kjdaily.com/article.php?aid=1796684317694789276
-   - [마켓뷰] 美 반도체주·테슬라 급락…겹악재 속 코스피 약세 출발할 듯 https://www.yna.co.kr/view/AKR20261208021700008?input=1195m
-   - 테슬라 10% 폭락·엔비디아 이틀째 급락… 금리 인상 우려에 뉴욕증시 ‘... https://biz.heraldcorp.com/article/10961894?ref=naver
-4. **합병 무산** (언론사 13곳)
-   - 뉴욕증시, 테슬라ㆍ스페이스X 합병 무산에 하락 [글로벌마켓 모닝 브리... https://www.etoday.co.kr/news/view/2657977
-   - 테슬라·스페이스X '합병 무산' 美 증시 하락…국장에도 하방 압력[뉴스... https://www.edaily.co.kr/News/Read?newsId=01787606645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - 뉴욕증시, 테슬라-스페이스X 합병 무산에 하락 마감 https://imnews.imbc.com/replay/2026/nwtoday/article/6871706_37012.html
-5. **철도** (언론사 21곳)
-   - 금천구, GTX-D 가산디지털단지역 경유 기대…동서 철도 망도 추진 https://biz.heraldcorp.com/article/10961902?ref=naver
-   - 서산~괴산~울진 중부권 동서횡단 철도 , 제5차 국가 철도 망 계획안 신규사... https://news.bbsi.co.kr/news/articleView.html?idxno=4123298
-   - "철도 안전 사각지대 없앤다" 긴급 시설 점검 근거 신설 및 음주 측정 방해 엄단 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792667&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=
-6. **코스피** (언론사 18곳)
-   - [마켓뷰] 美 반도체주·테슬라 급락…겹악재 속 코스피 약세 출발할 듯 https://www.yna.co.kr/view/AKR20261208021700008?input=1195m
-   - [오늘의 증시]美반도체 4%↓·삼전닉스 목표가 하향…코스피 또 하락? https://www.newsis.com/view/NISX20261208_0003899498
-   - [ 코스피 ·코스닥, 현대건설 에스티아이 LG에너지솔루션 코오롱글로벌 테... https://www.public25.com/news/articleView.html?idxno=59887
-7. **증시** (언론사 14곳)
-   - 모건스탠리 "FOMC가 연말 증시 반등 계기"…삼성전자·SK하이닉스에 볕... https://www.pinpointnews.co.kr/news/articleView.html?idxno=511896
-   - 모건스탠리 “12월 FOMC 회의로 증시 불확실성 해소” 낙관 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732706&ref=A
-   - 美 반도체·AI주 '뚝'…국내 증시 하락 출발 전망[굿모닝 증시] https://view.asiae.co.kr/article/2026120807592048691
+2. **엔비디아** (언론사 29곳)
+   - 테슬라·엔비디아 급락에 나스닥 휘청 [뉴욕증시] https://www.mk.co.kr/article/12228476
+   - [국제금융 브리핑] 美 기대인플레 3.5%로 둔화...엔비디아 5.7% 급락 https://www.tokenpost.kr/news/economy/451141
+   - [해외시황] 뉴욕증시, 테슬라·엔비디아發 악재에 '하락'…나스닥 1.49%↓ http://www.newsprime.co.kr/news/article.html?no=758139
+3. **급락** (언론사 29곳)
+   - 디지털엑스 리서치센터 "비트코인 30% 급락 이유? 미확인 주장" https://www.econovill.com/news/articleView.html?idxno=759919
+   - 코스피, 美 반도체 급락·테슬라 합병 무산에 약세 출발? https://www.straightnews.co.kr/news/articleView.html?idxno=317153
+   - 테슬라·엔비디아 급락에 나스닥 휘청 [뉴욕증시] https://www.mk.co.kr/article/12228476
+4. **뉴욕증시** (언론사 23곳)
+   - 뉴욕증시, 기술주 약세에 일제히 하락...국제유가도 내려 http://www.hansbiz.co.kr/news/articleView.html?idxno=891469
+   - 뉴욕증시, 기술주 약세에 3대 지수 하락…테슬라 10%↓ https://www.sentv.co.kr/article/view/sentv202612080008
+   - 뉴욕증시, 일제히 하락…기술주 약세 테슬라 10.4%↓ https://news.sbs.co.kr/news/endPage.do?news_id=N1008882133&plink=ORI&cooper=NAVER
+5. **코스피** (언론사 26곳)
+   - 코스피 , 2.11% 내린 5,113.64 출발 http://www.yonhapnewstv.co.kr/news/AKR20261208090737qwq
+   - 코스피 , 장초반 1.61% 하락한 5139.87…코스닥 2.12%↓(2보) https://www.news1.kr/finance/market-exr/6379246
+   - [속보] 코스피 , 2.11% 내린 5113.64 개장 https://www.straightnews.co.kr/news/articleView.html?idxno=317160
+6. **철도** (언론사 16곳)
+   - 출근길 발 묶일라…인천시, 철도 파업 앞두고 대체교통망 총가동 https://www.fnnews.com/news/202612080858050544
+   - 이상식 의원, 용인 처인 철도 대안으로 JTX·신분당선 연장 제시 https://www.gukjenews.com/news/articleView.html?idxno=3775231
+   - 인천시 철도 파업 비상수송체계 가동…버스 예비차 179대 투입 https://www.viva100.com/article/20261208500086
+7. **반도체** (언론사 16곳)
+   - 韓 내년 4.1% 성장에도 '반도체 착시' 경계령…기업, 현금창출력 주목해... https://www.fnnews.com/news/202612080855340234
+   - 다올證 "내년 코스피 4710~6850…반도체 주도 어렵다" https://www.news1.kr/finance/general-stock/6379138
+   - 코스피 5113.64 출발…시총 상위 반도체·전자부품주 일제히 파란불 https://www.wikitree.co.kr/articles/1181254
 
 ## 신청 마감 임박
 - 2027년 옥천군 공공도서관 기간제 근로자 공개 채용 외 (마감 2026-12-21) https://www.dynews.co.kr/news/articleView.html?idxno=877069
@@ -37,33 +37,33 @@
 - 차바이오텍, 판교에 바이오 창업 거점 구축…연구부터 글로벌 진출까지... (마감 2026-12-31) https://www.e-science.co.kr/news/articleView.html?idxno=141672
 
 ## 최근 24시간 소식
-- 신성장 4대 분야 혁신기업 300개사 발굴... 글로벌 선도기업으로 육성 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792673&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=
-- 중기부, 글로벌 투자자본과 국내 벤처생태계를 잇는 「K-벤처 인베스트먼트 커넥트 2026」 개최 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792672&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=
-- K-푸드 수출현장 부담 완화 위해 해외 식품안전규제 정보 확대 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792671&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=
-- 전국소방기술경연대회, '산불진화' 종목 신설 추진 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792670&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=
-- 비트코인(BTC) 반등에도 IBIT서 15억 달러 털렸다 (coinreaders.com) http://coinreaders.com/276799
-- KFC, 한조각당 990원…매운맛 UP '핫윙버켓' 출시 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=787965
-- 부부 적정 노후 연금 월 374만원···예상 수령액 255만원 '119만원 펑크... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=161755
-- 신한라이프, 조직 슬림화 단행…영업·자산운용 경쟁력 강화 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612080004
-- 뉴욕증시, 테슬라ㆍ스페이스X 합병 무산에 하락 [글로벌마켓 모닝 브리... (etoday.co.kr) https://www.etoday.co.kr/news/view/2657977
-- 뉴욕증시, 기술주 악재에 일제히 하락…나스닥 1.49%↓ (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82405
-- iM증권 "반도체 수출로 달러 공급 늘어…원·달러 환율 1200원대 조기 진... (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=143148
-- 종로구, 'GTX-E·고양신사선' 3개 역 신설 기대 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2501383
-- 현대해상, 손해보험 브랜드평판 2026년 12월...1위 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=20261208080413497346a9e4dd7f_30
-- 국립횡성숲체원, 2027년 청소년 산림교육 참가단체 모집 (jeonmae.co.kr) https://www.jeonmae.co.kr/news/articleView.html?idxno=1319983
-- iM뱅크, 전기 절감 연동 적금 출시…최고 연 8% (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=418395
-- 현대해상·SK, 청년 문제 해결 '트레일마크 프론티어' 1기 모집...11월 '청... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612080754009494d0a8833aad_23
-- 뉴욕증시 동반 하락…테슬라 10.36%·엔비디아 5.72% 급락 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796684317694789276
-- 페로타임즈 손바닥뉴스 12월8일(화) (ferrotimes.com) http://www.ferrotimes.com/news/articleView.html?idxno=51934
-- [마켓뷰] 美 반도체주·테슬라 급락…겹악재 속 코스피 약세 출발할 듯 (yna.co.kr) https://www.yna.co.kr/view/AKR20261208021700008?input=1195m
-- 모건스탠리 "FOMC가 연말 증시 반등 계기"…삼성전자·SK하이닉스에 볕... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=511896
-- 미국 주택 시장, 매매 거래 또다시 감소, 16년 만에 최저치 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187229
-- 엔·달러 환율, 160엔 재돌파...미국이 방어해도 엔화(JPY) 붕괴 (coinreaders.com) http://coinreaders.com/276812
-- 모건스탠리 “12월 FOMC 회의로 증시 불확실성 해소” 낙관 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732706&ref=A
-- 美 반도체·AI주 '뚝'…국내 증시 하락 출발 전망[굿모닝 증시] (view.asiae.co.kr) https://view.asiae.co.kr/article/2026120807592048691
-- 투자수익은 '줄고', 조달비용은 '늘고'...저축은행들, 수익구조 개선 "이... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=230887
-- 美 FOMC 앞두고 달러 강세 주춤…환율 1310원선 시험대[외환브리핑] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01810566645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 자회사 떼니 실적 '와르르'…LG전자, 본사 영업손실 속 재무건전성 "빨... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=230901
-- "한국 세제, 자본과 인재를 밖으로 밀어내고 있다" (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187209
-- 당진시, 중부권 동서횡단철도 국가철도망 계획 반영 (cc.newdaily.co.kr) https://cc.newdaily.co.kr/site/data/html/2026/12/08/2026120850020.html
-- 내년 중소·벤처기업 10대 이슈 는…중기연, 14일 심포지엄 개최 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612070237
+- 금시세·금값 8일 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612080111
+- 韓 내년 4.1% 성장에도 '반도체 착시' 경계령…기업, 현금창출력 주목해... (fnnews.com) https://www.fnnews.com/news/202612080855340234
+- 日실질임금 10개월째 오르는데 소비는↓…내년 임금협상 주목 [도쿄나우... (hankyung.com) https://www.hankyung.com/article/202612085685i
+- 코스피 , 2.11% 내린 5,113.64 출발 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261208090737qwq
+- [미르의 알기쉬운 비즈니스]홍콩 개미도 韓 주식 산다…외국인 투자 문... (mediapen.com) https://www.mediapen.com/news/view/1143134
+- 출근길 발 묶일라…인천시, 철도 파업 앞두고 대체교통망 총가동 (fnnews.com) https://www.fnnews.com/news/202612080858050544
+- 심덕섭 고창군수, 본예산 1조원 시대…“고창의 새로운 역사” (sportsseoul.com) https://www.sportsseoul.com/news/read/1655014?ref=naver
+- 李대통령 " 부동산 투기 비호 보도에 허위·통계 조작 비일비재" (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=230926
+- 코스피 , 장초반 1.61% 하락한 5139.87…코스닥 2.12%↓(2보) (news1.kr) https://www.news1.kr/finance/market-exr/6379246
+- [속보] 코스피 , 2.11% 내린 5113.64 개장 (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=317160
+- 코스피 ·코스닥 장초반 붕괴…삼성전자·SK하이닉스 동반 약세 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3775222
+- [속보] 코스피 , 2.11% 내린 5113.64 출발 (chosun.com) https://www.chosun.com/economy/money/2026/12/08/PD4WJ4SY2JDKHJILPHBHVEQLOU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 삼성화재, 국내 손보사 최초 CDP 기후변화 평가 최고등급 획득 (etnews.com) https://www.etnews.com/20261208000033
+- 코스피 , 2.11% 하락한 5113.64에 출발…코스닥은 1%대 하락 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000351368?division=NAVER
+- 삼양식품, 중국·베트남 증설로 성장 지속…목표가 200만원 (fnnews.com) https://www.fnnews.com/news/202612080859216266
+- 철강주 바닥 찍었나…고려제강·현대제철 실적 개선에 매수세 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=511946
+- 청주, 무료 썰매장 2곳부터 송년공연까지… 12월 행사 풍성 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3775124
+- 육아휴직 후 사라지는 자리…“직장맘 고충, 개인 아닌 ‘사회’가 풀어... (worklaw.co.kr) http://www.worklaw.co.kr/view/view.asp?accessSite=Naver&accessMethod=Search&accessMenu=News&in_cate=126&in_cate2=0&gopage=1&bi_pidx=39766
+- [핫 이슈 ] LG엔솔, 해킹 사태 복구 속도…13곳 재가동 (newswatch.kr) http://www.newswatch.kr/news/articleView.html?idxno=82269
+- 다올證 "내년 코스피 4710~6850…반도체 주도 어렵다" (news1.kr) https://www.news1.kr/finance/general-stock/6379138
+- [월드앤 이슈 ] 美 셧다운 시한 임박…테슬라·스페이스X 합병 결렬 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261208090420Uue
+- 영월군, 결혼·출산 지원 미래 자산형성으로 '전환'…2027년부터 적용 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3775226
+- 이 대통령 " 부동산 투기비호 보도에 나쁜통계 인용·조작 많아" (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261208090329QV9
+- 李정부 인사 또 도마에…한준호·강유정 의혹 확산 (sisafocus.co.kr) http://www.sisafocus.co.kr/news/articleView.html?idxno=368597
+- 코스피 , 2.11%(110.30포인트) 내린 5113.64 출발 (tf.co.kr) https://news.tf.co.kr/read/economy/2398035.htm
+- 코스피 2% 하락 출발…코스닥 700선 붕괴 출발 (dailian.co.kr) https://www.dailian.co.kr/news/view/1724350/?sc=Naver
+- [ 코스피 ] 110.30포인트(2.11%) 내린 5113.64 출발 (sedaily.com) https://www.sedaily.com/article/20123918?ref=naver
+- [속보] 코스피 2.11% 내린 5113.64...코스닥 1.62% 내린 695.84 개장 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261208022350081
+- 코스피 5113.64 출발…시총 상위 반도체·전자부품주 일제히 파란불 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181254
+- 하나자산운용, 첫 커버드콜 ETF로 월분배 시장 공략 (press9.kr) http://www.press9.kr/news/articleView.html?idxno=87854

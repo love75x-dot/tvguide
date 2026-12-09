@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-09T18:08:35.184272+09:00",
+ "updated": "2026-12-09T19:08:29.900846+09:00",
  "hot": [
   {
    "name": "싼타페",
-   "count": 35,
+   "count": 31,
    "prev": 25,
    "rise": 5,
    "moto": false,
@@ -42,21 +42,20 @@
    ]
   },
   {
-   "name": "투싼",
-   "count": 5,
-   "prev": 1,
-   "rise": 0,
-   "moto": false,
-   "why": [
-    "중고차 시세",
-    "판매 1위"
-   ]
-  },
-  {
    "name": "쏘렌토",
    "count": 5,
    "prev": 7,
    "rise": -2,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
+  },
+  {
+   "name": "투싼",
+   "count": 4,
+   "prev": 1,
+   "rise": 0,
    "moto": false,
    "why": [
     "판매 1위"

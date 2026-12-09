@@ -1,7 +1,7 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-10 05:12 (한국 시간)
+갱신: 2026-12-10 06:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
-- '216만 유튜버' 곽튜브의 의리…'10년 학폭' 곁 지킨 친구 결혼식 빛냈... (기사 2건) https://news.nate.com/view/20261209n36602
+- '216만 유튜버' 곽튜브의 의리…'10년 학폭' 곁 지킨 친구 결혼식 빛냈... (기사 3건) https://news.nate.com/view/20261209n36602
 - 강경준 성 안 따랐다…장신영 아들, 중앙대·동국대 합격증 '화제' (기사 2건) https://news.nate.com/view/20261209n36791
 - '키 절친' 카니, 평생 쓴 가발 벗었다…콘로우 헤어 최초 공개 "오마이... (기사 1건) https://news.nate.com/view/20261209n35394
 - 박진영, 지하철서 찍힌 사진에 안절부절 "남 의식하는 것 같아 쑥스러... (기사 4건) https://news.nate.com/view/20261209n37649
@@ -17,12 +17,18 @@
 - '시그널2' 소년범 조진웅, 100억 위약금 가능성 언급…현직 변호사 "출연 ... (기사 1건) https://news.nate.com/view/20261209n33805
 - "열심히 살게요" 서인영, 구독자 100만에 소복입고 통곡…PD도 오열 (기사 1건) https://news.nate.com/view/20261209n34617
 - "하니·민지, 1년간 뉴진스 활동 참여 거듭 요청"…'2인조 개편' 발표 속 ... (기사 2건) https://news.nate.com/view/20261209n30050
+- "아줌마가 길 막아줄게" 성범죄 위기 중학생 구한 여배우…20년만 미담 공... (기사 1건) https://news.nate.com/view/20261209n02800
+- 장혁, 촬영 중 '다이너마이트 폭발' 사고…"죽었다고 생각" [유퀴즈] (기사 1건) https://news.nate.com/view/20261209n37180
+- '만취 운전' 이용규 징역 구형 날, ♥유하나 눈치 없이 맥주잔 인증 '시끌' (기사 1건) https://news.nate.com/view/20261209n29364
 - "얼굴에 너무 손댄 듯" 38세 엠마 스톤, 얼마나 달라졌길래…또 성형 ... (기사 1건) https://news.nate.com/view/20261209n30200
-- 정형돈, 美서 ♥한유라 대상포진 걸려 병원 갔는데…10분 진료비만 60만원 (기사 1건) https://news.nate.com/view/20261209n34228
-- "목란 평가하는 홍콩반점"…'흑백3' 이연복·백종원 구도에 '뼈 때리는 댓... (기사 1건) https://news.nate.com/view/20261209n32742
-- '양성애자 남성과 열애설' 조권, 주량 '80잔' 男 연예인 실명 폭로→"술 ... (기사 1건) https://news.nate.com/view/20261209n23465
 
 ## 최근 연예 기사
+- 스토킹 피해자의 일상 회복 그린 경찰 웹드라마…디지털 광고 우수상 (파이낸셜뉴스) https://news.google.com/rss/articles/CBMiWkFVX3lxTE5obFBqbDNaczdIY0ZJUHBjQXZ2akdseDB6NHdTQnAzQnBBakppQ2tBdWxtcVlpZFlIS0dZYkNzYVgxZ0pfYWFBMlluWXhjYzVfUk1JYWlhLXVKdw?oc=5
+- ‘신의 구슬’ 수현이기에 가능한 로맨스 [줌인] (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE40dXVZNGpOelhIeEF4QUhFbEU3Rk1ObGxjX2ZXS0l0RTVFUzFDanp6M2wxX1R2SXB1d0J2TmJ4cHRER05sSy13bzVDa3JYdGNEanlLQ05oUmVYaU0?oc=5
+- [브랜드평판] 드라마 브랜드 2026년 12월 빅데이터 분석결과... 1위 100일의 거짓말, 2위 재혼황후, 3위 사랑이 온… (한국기업평판연구소 브랜드평판지수) https://news.google.com/rss/articles/CBMibEFVX3lxTE92RGtwM256MGtRbXNJUEI2ajZJOTVfaVdWQ3hicFc2UkRXbzZQXzlYMFFyX0RsWHVYOU1OVlVsX1lrS1FaZWg2UWU4Z1oyN1UwY0F6Y01oMzlObEcyYnBPaUxSSzFybGFtVTFPUw?oc=5
+- tvN 일냈네...단 2회 만에 넷플릭스 1위 찍어버린 ‘한국 드라마’ (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oTENZdUxkcWE2ek5jblV6cnU4QlFyX3dZNUVkYngzTW1QQzl4ZlhJdlR2c3hmd2tNdjdTR1VaLW01cVg4aHJrdlB5NzkyMHg0aHFxOFV3?oc=5
+- 육아 예능 출연한 연예인 2세들, 입시 대박..성동일 딸은 성균관대→장신영 아들은 동국대·중앙대 [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE9YSkZiQktnUkZKbUFFck4xNzVHWlRlQjdaclI1eHBReFBtNzBpdHRLSDJCcVlnUll2eW43MUZ2OG5DNUo0MVJGQ01sVThDeEZUbk4zVUl3ZHVCRVZnY1VsU2hBSHVxZEFXc1JnUE9YOFZJVDg?oc=5
+- 드라마는 끝났지만 역사는 남았다…‘100일의 거짓말’ 속 실제 이야기 (세계일보) https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YaDhXbUJ1Q1pTOWVsenFhRXVwYkRzWEY1R0lBUnBITTVqLWMyMS1iYlZJaWlQaDd4ZHp3cVAtRlhKal9pMnlwZ2hUM0NIUkJlYWtxZTd5cmjSAVRBVV95cUxPRnJfeXlzZV9jeFdnN3dfeHpCT1hpaGh5UG9kX3B0a3NyUzlYMUN0TWxhcmd3WVFBd09pY2g1SlR6eElSV3hqWDhlN2JRZUpYWTZVbFE?oc=5
 - '최애의 최애' 베꼈다? 15년 만에 예능 복귀하는 고현정...시작부터 '표절 의혹' (파이낸셜뉴스) https://news.google.com/rss/articles/CBMiWkFVX3lxTE90SFpOVzdTTWVLcklmQmhaSE9IV2Jmb0R4WG05M25HUUg0VUJTMWZfVnRyYjQ3TGF6NUgxU1VTcTFOdTV6bDkxMG5BdlY3bFpNUnpaVWw1MV9ndw?oc=5
 - 시즌제 만든다면 '굿파트너2'처럼… 완성도·재미 다 잡았다[별의별리뷰] (이데일리) https://news.google.com/rss/articles/CBMigAFBVV95cUxPVmJnQ2s1QWR2TTQ0R3Vidmk3NGFwa2dENGdfYVFsOGtrRWg0R2Q5cnRkeDVkUWhacGJiMTRFczEzR3Vzcy1oV0NWdXJYYUVCM2ZlaGsteUFzeHRIN3V4Y3hCQkhLX3N5Mjh3bHhpbng2RnRyUmUxb1pUTFV6SU1sVg?oc=5
 - 변우석이 먼저 다가갔다…'AAA'서 김혜윤과 다정한 귓속말 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBzcDRSUkVLbG1TOTloOTFfaVNaemhyYnhoNUlUdXJyU2JhYkE0YXJEU1QwanZObmI4R3NkbHB6TkExRG1MZmJBNXR5WUxvekdvNTNhSENsZi1ubWxERTNxSnBsNzFkcHJLNTlwZHZEUWs1NjjSAXhBVV95cUxOYUM3Q1dwSnNZQkRnQlBpcDd4Y2RnVV9SV2JieE1tcWNYY244cWpUVGlrUzNfRndOdTl6T2Q0SUlyLXFrLXp1d3FWLV9uLTBJYVN5R1BfNlZnaUh1WHhHMzV5UW11R3ptLWo2YlN2OW1RRW42bDlRM2M?oc=5
@@ -30,7 +36,6 @@
 - '와' KIA 겹경사! 5년 열애 김시훈 포함 '무려' 5명 품절남된다 (스타뉴스) https://news.google.com/rss/articles/CBMidkFVX3lxTE1BNzE2V2hnMnEwLUhoUWRPZFhEZVZYODYtOFVvWHNHb0FRMWtUM3NnbWZmbXJaR3pTMjVjdmdCNEROYTFlZE1JLXljQWI0Q0hRN1pVMi1WY29XazNXUjczVUdrQWdDdm9ObVNvcXlZT2otckliMUE?oc=5
 - 박진영, ‘유 퀴즈’서 ‘100일의 거짓말’ 촬영 소회 “여전히 갓세븐이고 아이돌” (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE5Ec3NFNWNCY1l0dExfYy14bUl2d2ZhR2ZwZ3Z5RXY1NWszVTlLTXV0cG5GTFRNenlSMzJFSE1nZlBxR3A1NE5pbXhoendyLTU3U1MxT21PUEozSnRkcS13SzI4YUpic3praWV0TTNn?oc=5
 - '나는 솔로' 34기 현숙 "결혼할 마음으로 만나" 현커 발표에 영호 축하 (https://cinejin.co.kr/ko-kr) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aNmJGbEFRdlhCRjhROWxWdmphd2JmNFltXzlaMHFNQmJweEhEUkszc1VsWWlUb2FSTFZNcFc4aEh2clotSm5yWDJGTi14VHRXdzE5Vw?oc=5
-- 박병은, '가족계획2' 합류 (스포츠한국) https://news.google.com/rss/articles/CBMicEFVX3lxTE9XZFBuSmdTVE84SEpwRG94Y0hUNDBLTmNacnZrOXRYM0ZYOUFKQzJ1cS1ibzdvcWtZSVRtcXRRM1AtWXVmM1ZDNnBFQTIyNXd1NV9ZdnAtSl9SM05nVzQxdGIwQy16ZDR6ZUF2by0xVmbSAXRBVV95cUxNU0U2T0RJb25LSlJrOWI2bFduelZZQm41UmhVTlN4NDBqdUtYNUhDRGVGNTdFTXZOWUNEaVdnXzdpX1VIUjY2WVkxZllxWFNyMkVaaGRzUXdZQVYyWUhuZXN4VlVCdGJpSW1lQjZSZkxvMmxBLQ?oc=5
 - 《14 Juillet》에서 어려운 결정을 앞둔 시장 역의 알렉산드라 라미 (Sortir à Paris) https://news.google.com/rss/articles/CBMilgJBVV95cUxPRkw0UWhVQ3B3dDB1X3QycFVEVGJUQ01VMXhuV2YtQzYwbzZQRVNHRTdiT3VDNkhjRWtXRGlhRjVOUGx6Q281UGNfOElfZy10Q1pHTzFUbURlNzhLbVpObk9mcHR0STlETVBseFY3MmJYMVJqd0I2dncyV005OHVLM2xrLUR5ZDF6RmJYVzRNNjIzTlFtaGJQaXBxU2tsU0pabzFGaE03ZXRoRVNpYnd4WUNPMUxfdTNzdXN0M2NoRkxETHhXY2dZV2ZpYmRaTXp4NWFPWnJwOHhvZlI2MDdqYzliNmE0MjJSODlrQ3VTN0VjT2pXeEJ2S1hYWU45dzB0dFpKN1YwZHZpTF93OGc1NlFYNEc2UQ?oc=5
 - 한화 공식 발표! `전격 컴백` 레전드 장종훈 또 희소식 전했다, 장남 결혼한다 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE52VktROUIxY3JBMGZBOWxoZHBwUHA4OXBXdEYyNXV4TTIxZXdnSVFyd3NUWDRQTmNXa3FLOFEwWlU2cVFJVldqNFpBcVp0ODM4aE1xWVU2d3VySUs0MktfYk1Qa0pyZw?oc=5
 - '라스' 심진화 "좋아하는 연예인 만나 상처받아…불편한 티 내" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hblljYndhY1JnTXFPaURyTlpNYURJQ3RlQVNfLVVpMHV5cFQwZHdHVm10Mmw0WXZvcmpXcU94TGhjemFVR2lzeUh5RVBhS3FMWWlMWnBfeHpYOERNdjR6OQ?oc=5
@@ -48,8 +53,3 @@
 - 에이티즈 최산, 덕산스님까지 춤추게 만든 'BAD' 챌린지.."내가 보고 있는 게 맞나" [라스] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxQaW05RFpCSmpQd0lUSno4c1VadHM0Q3FUd2pmV2NXTjAzbkF5VnIwa216cjEyNURjaWJHMXdlSHMyYVA4YlF0UzZvY1lOUENxVy1oRXQtYVp4VzAtZTdkajFqZThZNnNRQk5HN3lkSDhDZUVsZ0xtY3BRazczU1VRWA?oc=5
 - “임산부 아내 심부름 거절?” 웃음 샀던 김종민, 美 범죄 통계 보니 ‘현실적 판단’ (스포츠경향) https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yQ1RBSmVRak85UlFoa2dVam04U21XMDQ0ZzFlY3RmNUhiNVNVbms5Mjh1cU81ZUd4emRPd0VYUFlVS0hsdFVNbjhKaWwxX1JqLW9aeXlyYWxTQzlPcllCTzFwNNIBY0FVX3lxTE0yQ1RBSmVRak85UlFoa2dVam04U21XMDQ0ZzFlY3RmNUhiNVNVbms5Mjh1cU81ZUd4emRPd0VYUFlVS0hsdFVNbjhKaWwxX1JqLW9aeXlyYWxTQzlPcllCTzFwNA?oc=5
 - Datasea, Deepwater와 콘텐츠 계약…미국 마이크로드라마 시장 공략 (Investing.com 한국어) https://news.google.com/rss/articles/CBMicEFVX3lxTE5xUVBwczR4UFNtY1lqNWkxNk95RlgyUWlUSjk4MkdYY1ExNUZZZUFsZ1duZ2pqR3FBX3F5UURfbHZOZEEySllDUUJwM2l2N1JRRmh3STRPSkxpYWE0OE5GdENIaWhncEV6S1lSRDNLR2s?oc=5
-- 고현정, 15년 만의 예능 MC 복귀인데…"이건 아니죠" 터져 나온 잡음 [MD이슈] (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tVFVwUlV2R0s2YXlEUkx4QXhUUDVxNVVFVUYzQ2dHT21BVVhXaHFTOEk5NlhIM0RUQTgtRmdVLWx1VUUxZ25QdHprejNoeUl6VVNUN3JwdE5DUFZaR3RBVg?oc=5
-- ‘은퇴요원+관리팀’ 차승원은 소머즈급 청력, 김도훈은 슈퍼에이스급 자뻑…능력치 보니 상극 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wRjBDWk9LTUI1c1VfTGVHTmI3dTdXOU1DRE5iTmVlUWFHVlRyYjhNeXd6eERaRy1zMVZSNTlNREk5aXNjOXB5UWp2MmloNXFTT1IzS2RB?oc=5
-- 2026년 그린스타 어워즈에서는 처음으로 예능 프로그램 부문 시상이 신설될 예정입니다. (Vietnam.vn) https://news.google.com/rss/articles/CBMinwFBVV95cUxOaU1qdlIxT0hhRlU5VXViV3ZrSFNhQ2JyY3czUjB5cVczRllIWGdBOGhvSG9zVXV5a1F6SFJURVV3XzdlejZiNU9OdDAxYmJqZ2xFNVMzNmtzTUZGVDVJOUxCMHZ3QUNZWmV4VXdtWFhMMVM1UEJtWmVLRjVKbFNyRUV6NE5JdkxkMC1LMkFtX2RpVDItTzdHWG1XT05LdG8?oc=5
-- 에이티즈 최산, 'BAD' 챌린지 비하인드 공개...'UP' 퍼포먼스에 감탄 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TMVJwRTU0RGMxLUltaWNYZmVzZGl2T2Q2M0F2UXZhVnFVaFRmZTFjeV9EcnpSeTNWVUpDMmlpeGVvaUZZdjJ0SUdFRHhFZ1VsSnc4b043QUR1RDlhWk5yQ29TRGhldw?oc=5
-- '유퀴즈' 장혁, "얼마나 좋아~" 유재석 성대모사에 불평 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE80UTVITXJnWndpeEpGMEtBa0NTVl9WZHFZa19SMlJ5MkRzRG1hVS1oa2VlRE5ISGF0eXdLcTJvZWRyQ0o5d1pPMlRyZVlRcDdTRVU4VjktR3lmLVUta2Zscw?oc=5

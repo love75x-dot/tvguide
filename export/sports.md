@@ -1,15 +1,15 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-10 05:12 (한국 시간)
+갱신: 2026-12-10 06:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 161건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
-- **구자욱** (야구, 기사 96건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
-- **안세영** (기타 종목, 기사 56건) · 많이 다룬 방향: 경기 결과
-- **손흥민** (축구, 기사 51건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **K리그** (축구, 기사 162건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **구자욱** (야구, 기사 97건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
+- **안세영** (기타 종목, 기사 57건) · 많이 다룬 방향: 경기 결과
+- **손흥민** (축구, 기사 54건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
 - **김도영** (야구, 기사 45건) · 많이 다룬 방향: 경기 결과, 이적·계약
-- **이강인** (축구, 기사 40건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **김민재** (축구, 기사 31건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
+- **이강인** (축구, 기사 42건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **김민재** (축구, 기사 33건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과
+- **쇼트트랙** (기타 종목, 기사 12건) · 많이 다룬 방향: 대표팀
 - **KBO** (야구, 기사 11건) · 많이 다룬 방향: 경기 결과, 이적·계약
-- **쇼트트랙** (기타 종목, 기사 11건) · 많이 다룬 방향: 대표팀
 - **강백호** (야구, 기사 8건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **양민혁** (축구, 기사 8건) · 많이 다룬 방향: 경기 결과
 - **원태인** (야구, 기사 8건) · 많이 다룬 방향: 이적·계약
@@ -19,9 +19,9 @@
 
 ## 지금 스포츠 이슈
 1. **SOOP** (언론사 20곳)
+   - [핌in대전] SOOP 김세진 감독, 박수빈 극찬 "이 정도 토스면 세터 고민할... https://www.newspim.com/news/view/20261209001273
    - '3G 연속 풀 세트 투혼' OK저축은행, 삼성화재에 대역전승…女 SOOP도 감... https://www.nocutnews.co.kr/news/6619698?utm_source=naver&utm_medium=article&utm_campaign=20261210031508
    - SOOP 수퍼스, 정관장 잡고 창단 두 번째 승리 http://www.jndn.com/article.php?aid=1796832058444726189
-   - [인터뷰] "팀훈련 못해 모교서 혼자 훈련했었다"…사령탑 극찬받은 SOOP... https://www.sportschosun.com/volleyball/2026-12-09/202612090100060490004635
 2. **이랜드** (언론사 23곳)
    - '1부 승격 삼세번 도전' 이랜드 김도균 감독 "의도대로 흘러간 경기 나... https://www.xportsnews.com/article/2227596
    - [ K리그 ] 광주FC, 서울 이랜드와 승강 PO 1차전 1-1 무승부...12일 최종전... https://www.gukjenews.com/news/articleView.html?idxno=3777492
@@ -35,42 +35,42 @@
    - 광주 후반기 상승세 어디로…이정규 감독 "1차전 무승부 아예 만족 못 해... https://www.xportsnews.com/article/2227595
    - [ K리그 ] 광주FC, 서울 이랜드와 승강 PO 1차전 1-1 무승부...12일 최종전... https://www.gukjenews.com/news/articleView.html?idxno=3777492
 5. **안세영** (언론사 20곳)
+   - 안세영 이 직접 상대에게 물었다 "어떻게 더 발전할 수 있을까"... 웃음 ... https://www.starnewskorea.com/sports/2026/12/10/2026121004493512806
    - 미쳤다, 안세영 ! 72승1패 승률 98.6% 경이로운 숫자...이제 단 4승이면 역... http://www.osen.co.kr/article/G1112921244
    - "야마구치, 안세영 없는 대회서 우승했잖아"…BWF 중계진 '뼈 때리는 지... https://www.xportsnews.com/article/2227605
-   - 안세영 56연승 https://www.chosun.com/sports/sports_general/2026/12/10/3AMIBSQLO5HHHIBNEL6RLEN36U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-6. **K리그** (언론사 20곳)
-   - K리그 유이의 '2년 연속 MVP' 이동경 "이동국 선배 기록, 내가 넘어서겠... https://www.hankookilbo.com/news/article/A2026120916380001806?did=NA
-   - '1골 1도움' 엄원상, K리그 1 38라운드 MVP 선정 http://www.yonhapnewstv.co.kr/news/MYH20261209233516UYh
-   - K리그 1 광주, 2부 서울E와 승강PO 1-1 비겨 https://www.yna.co.kr/view/PYH20261209218400007?input=1196m
+6. **손흥민** (언론사 18곳)
+   - [공식발표] ' 손흥민 전 동료' 에릭센, 현역 은퇴… "두 번째 실신이 은퇴... http://www.footballist.co.kr/news/articleView.html?idxno=217853
+   - [오피셜] 충격 '공식발표', 심정지로 쓰러졌던 ' 손흥민 절친' 끝내 그라... https://mhnse.com/news/articleView.html?idxno=1731369
+   - [오피셜]대기록 달성, '토트넘 1위' 손흥민 과는 단 7개 차이...EPL 리빙 레... https://www.sportschosun.com/football/2026-12-09/202612100100060320004625
 
 ## 최근 24시간 스포츠 소식
+- 카타르 농구 월드컵 예정대로…중동 안보 우려 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612100008
+- [공식발표] ' 손흥민 전 동료' 에릭센, 현역 은퇴… "두 번째 실신이 은퇴... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=217853
+- "잊히는 게 두렵다"…한화→삼성→LG '13년 프로 생활' 김민수 은퇴 (mt.co.kr) https://www.mt.co.kr/society/2026/12/10/2026121005375683750
+- 황인범 벤치 대기…리버풀·포르투, 챔피언스리그 전반 득점 없이 종료 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=851050
+- U-18 야구 우승 안방에 전한 컴투스…송병준 의장, 야구와 동행 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01364486645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 전역 1년 만에 국내 평정… 신상훈, 삼수 끝 미국행 결실 맺을까 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261209514651
+- 리커브 넘어 컴파운드까지…한승훈 감독이 그리는 ‘양궁 명문’ 현대제... (kukinews.com) https://www.kukinews.com/article/view/kuk202612080192?mtm_campaign=naver
+- "더 높은 곳을 목표로" 초보 딱지 뗀 화성 차두리 감독의 도전 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6619673?utm_source=naver&utm_medium=article&utm_campaign=20261210060109
+- [오피셜] 충격 '공식발표', 심정지로 쓰러졌던 ' 손흥민 절친' 끝내 그라... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1731369
+- 어색한 '무소속' 정수빈, 내년에도 '베중정'으로 남을 수 있을까 (news1.kr) https://www.news1.kr/sports/baseball/6381668
+- e스포츠 황제 사인 재킷에 임시완 명품 탁구채까지…스타들의 희귀 애장... (isplus.com) https://isplus.com/article/view/isp202612090103
+- 올해만 K리그 1 승격 기회 두 번 놓친 서울이랜드, 유종의 미 거둘까 (newsis.com) https://www.newsis.com/view/NISX20261209_0003902677
+- 소모되지 않는 인간관계 맺기 (readersnews.com) https://www.readersnews.com/news/articleView.html?idxno=200947
+- 안세영 이 직접 상대에게 물었다 "어떻게 더 발전할 수 있을까"... 웃음 ... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/10/2026121004493512806
+- “최고로 행복한 지금이 나의 화양연화” (joongang.co.kr) https://www.joongang.co.kr/article/25486260
+- '전반 32분 교체 투입' 이강인 , 왼발 무회전 슈팅에 적극적인 수비 가담... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=314782
+- '벤치 출발' 이강인 , 바에나 부상으로 전반 31분 조기 투입! 아틀레티코... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102070
+- 김민재 초대형 반전! 'HERE WE GO' 확인...뮌헨, 방출은 없다 "2027년, 계약... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553772183
+- [오피셜]대기록 달성, '토트넘 1위' 손흥민 과는 단 7개 차이...EPL 리빙 레... (sportschosun.com) https://www.sportschosun.com/football/2026-12-09/202612100100060320004625
+- '308억' 구자욱 이적→이제 관심사는 보상선수…'300홈런' 김재환 풀리면... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024501
+- 클린스만 또 나섰다! 韓 국가대표 김민재 직격 비판..."뮌헨, 새로운 수... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700349
+- [핌in대전] '부키리치 부진' 정관장 권순찬 감독 "오른쪽이 안 풀리니 왼... (newspim.com) https://www.newspim.com/news/view/20261209001278
+- "군대 안 갑니다!" 활짝 웃었던 이기혁, 정말 군대 가기 싫었구나…반려... (osen.co.kr) http://www.osen.co.kr/article/G1112921525
+- 여자 쇼트트랙 계주 대표팀, ANOC 어워즈 '최고의 팀' 선정 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261210052909LWC
+- '제2의 유승민 나올까' 12세 이하 韓 탁구 유망주 12명 中 상하이 출격,... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/10/2026120923001146858
+- [오피셜] "이제는 가족의 품으로" 쏘니 절친이자, 인간 승리의 아이콘 ... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553771957
+- [핌in대전] SOOP 김세진 감독, 박수빈 극찬 "이 정도 토스면 세터 고민할... (newspim.com) https://www.newspim.com/news/view/20261209001273
+- [오피셜] '흥민아 나 먼저 간다'...'SON 절친' 공식발표! 34세의 나이로... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120923052935225
 - [오피셜] 손흥민 과 토트넘 함께했던 덴마크 스타 에릭센, 결국 현역 은퇴... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=314778
 - 평창 피겨 金 자기토바의 충격 고백 "누군가 내 스케이트 속에 유리 넣... (fnnews.com) https://www.fnnews.com/news/202612092211593833
-- 구자욱 영입에 “박탈감과 분노”…스벅 노조는 왜 신세계그룹을 겨눴... (segye.com) https://www.segye.com/newsView/20261209516922?OutUrl=naver
-- 호반그룹 실행력·리더십 강화… 임원 22명 승진 (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2026/12/10/20261210032006?wlog_tag3=naver
-- ‘자책골’ 서울E, 광주와 승강 플레이오프 첫판 1-1로 비겨 (seoul.co.kr) https://www.seoul.co.kr/news/sport/soccer/2026/12/10/20261210034001?wlog_tag3=naver
-- 수준 높아진 V리그 ‘亞쿼터’… 외국인 선수와 쌍포 팡팡 (seoul.co.kr) https://www.seoul.co.kr/news/sport/volleyball/2026/12/10/20261210034002?wlog_tag3=naver
-- ‘가을 부진 징크스’ 깬 이예원 “역시 연습만 한 게 없더라고요”[권... (seoul.co.kr) https://www.seoul.co.kr/news/plan/kh-golf/2026/12/10/20261210035001?wlog_tag3=naver
-- 김민재 풀타임, 5실점 참사에 바이에른 뮌헨 주장 공개 저격…"개인적인... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120914443089935
-- “셔틀런 86번, 성구분 없어요”…철의 프로농구 여자심판 “편견을 깬... (hani.co.kr) https://www.hani.co.kr/arti/sports/basketball/1291319.html
-- 콤파니 감독 '오피셜' 폭탄 발언, 김민재 치명적 실수 너무나도 뼈아팠... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1731180
-- '벤치 전락' 설영우, 뜻밖의 1위 등극!…아우크스부르크 출전 시간 밀렸... (xportsnews.com) https://www.xportsnews.com/article/2227629
-- 축구계 ‘현실 대안’ 발등의 불, 문턱 높아질 병역특례…세미프로 될 ... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612100500016?pt=nv
-- 이효진 에잇퍼센트 대표 “온투업 개척, 1조 핀테크 일궈...간절함이 날... (etoday.co.kr) https://www.etoday.co.kr/news/view/2658743
-- " FA 가 이런 건가, 재밌네" 박성한 의미심장 발언... '구자욱 308억 핵폭탄... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/10/2026120900160456504
-- 잘가요 구자욱! "삼성 라이온즈 구자욱으로서 마지막 인사드리려 합니다... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121002095138669
-- 손흥민 방출 가능성, 美매체 "전방 압박할 만큼 충분히 움직일 수 있나... (osen.co.kr) http://www.osen.co.kr/article/G1112921269
-- 이강인 , 챔피언스리그 PSV전 벤치 출발…시메오네 선발진 변화에 교체 ... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=851048
-- 12번째 우승 향해… (donga.com) https://www.donga.com/news/Sports/article/all/20261210/135172907/2
-- 이현중, 美 G리그 세번째 더블더블 (donga.com) https://www.donga.com/news/Sports/article/all/20261210/135172905/2
-- 동료가 뽑은 ‘최고의 별’ 김민솔 “내년 5승 목표” (donga.com) https://www.donga.com/news/Sports/article/all/20261210/135172899/2
-- 한국 여자 쇼트트랙 대표 ‘최우수팀’ 선정 (donga.com) https://www.donga.com/news/Sports/article/all/20261210/135172903/2
-- K리그 유이의 '2년 연속 MVP' 이동경 "이동국 선배 기록, 내가 넘어서겠... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026120916380001806?did=NA
-- 트라이아웃 대신 자유계약 했더니... 아시아쿼터가 순위표 흔든다 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026120914570003293?did=NA
-- 김민솔은 티샷에서 벌고, 서교림은 그린에서 따라잡았다 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=892377
-- '308억 FA' 구자욱도 합류! 류현진·윤석민·박건우까지 스타 10명 총출동... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/10/2026120922331216806
-- AI의 암호해독 능력과 급락 중인 가상자산은? [퍼즐: 시사 레벨업] (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026120909270002038?did=NA
-- 손흥민 깜짝 발언! 최악의 한해였나…"2026년 생각하면 아쉬운 순간만 ... (xportsnews.com) https://www.xportsnews.com/article/2227636
-- 미쳤다, 안세영 ! 72승1패 승률 98.6% 경이로운 숫자...이제 단 4승이면 역... (osen.co.kr) http://www.osen.co.kr/article/G1112921244
-- '뮌헨 5실점 패배' 김민재 '충격' 혹평! '레전드 CB' 출신 전문가 "허술... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120922021588080
-- [군사·안보 백브리핑] 미 육사-해사 ‘밴드 배틀’ 승자는? (voakorea.com) https://www.voakorea.com/a/military-armynavygame-120926/8232972.html

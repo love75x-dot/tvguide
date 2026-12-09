@@ -1,15 +1,15 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-10 05:12 (한국 시간)
+갱신: 2026-12-10 06:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 52건) · 많이 다룬 방향: 부작용, 효능, 먹는 법, 에 좋은
-- **혈압** (질환·증상, 기사 29건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **혈압** (질환·증상, 기사 30건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **독감** (질환·증상, 기사 25건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **유산균** (영양제, 기사 23건)
+- **콜레스테롤** (질환·증상, 기사 16건) · 많이 다룬 방향: 에 좋은, 부작용
 - **지방간** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용
-- **콜레스테롤** (질환·증상, 기사 15건) · 많이 다룬 방향: 에 좋은
 - **당뇨** (질환·증상, 기사 14건)
 - **폐암** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은
-- **치매** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
+- **치매** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **커피** (식품·제철, 기사 12건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **단백질** (영양제, 기사 10건)
 - **고혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 에 좋은
@@ -18,6 +18,28 @@
 - **코로나** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
 
 ## 최근 24시간 건강 소식
+- 콜레스테롤 낮춰도 남는 심혈관 위험…' 예방 '의 다음 과제 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=423778
+- 손발은 얼음장, 몸은 천근만근… 겨울철 건강 관리, ‘한방’으로 다스리... (segyebiz.com) http://www.segyebiz.com/newsView/20261210500213?OutUrl=naver
+- 가족과 연락 끊긴 희귀질환자, 의료비 지원받을 길 열린다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01348086645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 폐경 이행기는 ‘위고비’ 체중감소 저하되는 고비? (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=16&nid=336400
+- 환자 치료권이 비대면진료 규제 완화 명분으로?…약사회, 분리 심의 촉... (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=17&nid=336406
+- “뇌졸중 재발 예방 , 출혈 위험과의 균형이 관건”…바이엘, 새로운 치... (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336401
+- "체중 감량률에 매몰된 비만 치료…유지 전략에 무게 둬야" (dailypharm.com) https://www.dailypharm.com/user/news/345559?REFERER=NP
+- 혈압은 어디서 재느냐에 따라 달라진다… 진짜 내 혈압 확인하는 법 (kukinews.com) https://www.kukinews.com/article/view/kuk202612100002?mtm_campaign=naver
+- 희귀질환자 의료비 지원 확대…부양의무자 기준 단계적 폐지 (biz.chosun.com) https://biz.chosun.com/science-chosun/bio/2026/12/10/MODSAD432BDMJAG3JVO4THN3EY/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- '항암·비만·면역' 삼중주...셀트리온, 신약 파이프라인 가속 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=308728
+- 질병청, 내년 희귀질환 의료비 지원 대상 1489개로 확대…부양의무자 기... (newspim.com) https://www.newspim.com/news/view/20261209001219
+- 지원 대상 늘리고 부양의무 기준 폐지…희귀질환 의료비 부담 낮춘다 (newsis.com) https://www.newsis.com/view/NISX20261209_0003902336
+- '의료비 지원' 희귀질환, 1489개로 확대… 부양의무자 기준 단계적 폐지 (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/10/2026120919080534408
+- 희귀질환자 발목 잡던 가족 소득 기준…2029년까지 없앤다 (news1.kr) https://www.news1.kr/bio/welfare-medical/6381664
+- 희귀질환 의료비지원 76종 추가…부양의무자 기준 2029년까지 폐지 (yna.co.kr) https://www.yna.co.kr/view/AKR20261209147700530?input=1195m
+- 부모ㆍ자녀 소득 따지던 희귀질환 지원, 내년부터 문턱 낮춘다 (etoday.co.kr) https://www.etoday.co.kr/news/view/2658971
+- 국가폐암검진 AI 판독보조 확대되나...개정 권고안에 '강한 권고' (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3018531
+- 폐동맥고혈압 악화 주범 세포 찾았다 [언박싱 연구 실] (fnnews.com) https://www.fnnews.com/news/202612092159441005
+- 곰팡이 핀 귤, 그 부분만 떼어내고 먹었다간 큰일난다 [ 건강 잇슈] (fnnews.com) https://www.fnnews.com/news/202612092056390375
+- 잠버릇보다 무서운 이것…치매 위험 2배 높인다 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551064
+- 산불 오염에 폭염 겹치면 사망 위험 더 커진다 (segye.com) https://www.segye.com/newsView/20261209514694?OutUrl=naver
+- 프로포폴·물뽕잡던 마약 저승사자…“단죄보다 치료부터” 달라진 이유 (mk.co.kr) https://www.mk.co.kr/article/12230471
 - 식약처, RSV 감염증 예방 단클론항체 비임상·임상 고려사항 안내서 제... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510978916
 - 세대를 이어주는 ‘쌀밥'…이제는 온 가족의 ‘영양 챙김이' [건강한겨... (hani.co.kr) https://www.hani.co.kr/arti/hanihealth/healthlife/1291316.html
 - ‘당뇨발 방지 신발’로 시작…18년간 당뇨 환자 지원 확대 [제1회 대한... (hani.co.kr) https://www.hani.co.kr/arti/hanihealth/pharm/1291320.html
@@ -26,25 +48,3 @@
 - 암세포 공격만으론 불충분…‘면역세포가 싸울 수 있는 환경’ 살펴야 ... (hani.co.kr) https://www.hani.co.kr/arti/hanihealth/healthcolumn/1291325.html
 - 도토리묵밥 ‘더 건강 하게’ 먹는 법… “혈당 생각하면 밥은 반 공기만... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902504.html
 - "추워서 무릎 시큰한 줄 알았는데"…관절염 아닌 '이 질환'일 수도 (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81209
-- ‘흡연’ 급성콩팥병 위험 57% 쑥…‘이만큼’ 금연땐 비흡연자만큼 뚝 (nongmin.com) https://www.nongmin.com/article/20261209500051
-- 대기 시간 단축… 암 환자 내원 3일 만에 치료 계획 완성 (donga.com) https://www.donga.com/news/Health/article/all/20261210/135172492/2
-- 20kg 감량 제이제이, 기상 직후 실천하는 ‘ 다이어트 루틴’… 뭐야? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902522.html
-- “아침 사과가 금이라더니”…먹는 순서 바꿨더니 혈당에 놀라운 변화 ... (sedaily.com) https://www.sedaily.com/article/20124904?ref=naver
-- 적은 양에 충분한 영양 담은 ‘스몰 밀’ 식품 주목 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612100347003?pt=nv
-- “ 혈당 걱정 덜어내는 법”… ‘빵순이’ 웬디의 특별한 비결 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902191.html
-- 콜레스테롤 수치 높은 사람, 밥에 넣으면 좋은 ‘3가지 곡물’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902345.html
-- ‘체지방률 36%’ 정경미, 다이어트한다면서 백설기 섭취… 이게 맞아? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902511.html
-- 식품 표시제도, 알기 쉽게 알린다 (fsnews.co.kr) http://www.fsnews.co.kr/news/articleView.html?idxno=62916
-- “공복에 먹었다간 혈당 폭발”… 내과 의사가 말리는 ‘3가지 식품’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902261.html
-- 어릴 적 즐겨 먹던 짠 과자…성인 된 뒤 장 건강에 미치는 영향은 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261209232830
-- 귤 먹는데 옆에서 쳐다보는 강아지…한 조각 줘도 될까요? (ajunews.com) https://www.ajunews.com/view/20261209161455597
-- 50대 이상에선 대장암 줄었는데… 2040은 급증 (chosun.com) https://www.chosun.com/medical/2026/12/10/UWM7FAJW2VCAVCUGZNMONQOCAE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- [Dr.이은봉의 의학 연구 다이제스트] 사람들 방귀 패턴 궁금했던 의사들... (chosun.com) https://www.chosun.com/medical/2026/12/10/SMGBRZPTCVADFH7HRRPZR4XIO4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 잠 못 들게 하는 ‘뇌 스위치’만 끈다… 부작용 줄인 불면증 신약 국내... (chosun.com) https://www.chosun.com/economy/science/2026/12/10/WDPZ66TXQBFTJFVNMKCUPG7ZLI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- “건강검진부터 복지상담까지 한자리에” (koreatimes.com) https://www.koreatimes.com/article/11634617?utm_source=naver
-- 하루 5분 숨차게 움직이면치매 위험 절반으로 줄어 (chosun.com) https://www.chosun.com/economy/science/2026/12/10/HZE46KA5RVGFBAEYAIA2R43NF4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 겨울로 가는 계절에 좋은 고구마와 호박 (koreatimes.com) https://www.koreatimes.com/article/11634602?utm_source=naver
-- [사설]기대수명 84세 시대, 울산 건강수명 높여야 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1074806
-- 양산시, 인형극으로 알레르기비염 예방 법 교육 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600657
-- “금연, 도대체 몇 년 해야 효과 있나”…115만명 추적해 보니 ‘딱 이 ... (seoul.co.kr) https://www.seoul.co.kr/news/life/health-news/2026/12/09/20261209500206?wlog_tag3=naver
-- “눈 뜨자마자 ‘이것’ 드세요”…쾌변 돕고 장 건강 지키는 아침 습관... (kormedi.com) https://kormedi.com/?p=2921159

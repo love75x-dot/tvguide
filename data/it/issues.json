@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:12:25.345027+09:00",
+ "updated": "2026-12-10T06:08:33.398742+09:00",
  "all": [
   {
    "name": "사이버 공격",
@@ -39,8 +39,14 @@
   },
   {
    "name": "LG엔솔",
-   "count": 37,
+   "count": 38,
    "items": [
+    {
+     "title": "LG엔솔, 셧다운 87시간 만에 전 사업장 생산 재개",
+     "link": "https://www.thelec.kr/news/articleView.html?idxno=66630",
+     "t": "2026-12-10T06:00:00+09:00",
+     "by": "thelec.kr"
+    },
     {
      "title": "LG엔솔, 글로벌 공장 15곳 모두 재가동…87시간 만",
      "link": "https://magazine.hankyung.com/business/article/202612100429b",
@@ -64,19 +70,19 @@
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297630",
      "t": "2026-12-10T01:18:00+09:00",
      "by": "topstarnews.net"
-    },
-    {
-     "title": "LG엔솔 글로벌 공장 15곳 생산 재개 … 사이버 공격에 87시간 셧다운",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93537",
-     "t": "2026-12-10T00:18:00+09:00",
-     "by": "worktoday.co.kr"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 40,
+   "count": 34,
    "items": [
+    {
+     "title": "SOOP도 해킹 …이용자 668명 정보 유출",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261210053517eL5",
+     "t": "2026-12-10T05:36:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
     {
      "title": "두 달 새 금융사 51곳 뚫렸다… AI 해킹 '도장 깨기'에 속수무책인 당국",
      "link": "https://www.hankookilbo.com/news/article/A2026120915500000474?did=NA",
@@ -100,19 +106,25 @@
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210121",
      "t": "2026-12-10T01:42:00+09:00",
      "by": "dailysecu.com"
-    },
-    {
-     "title": "개인정보 위, 해킹 대응 예산 삭감 논란에 해명…\"사고 대응에 119억원 투...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210118",
-     "t": "2026-12-10T01:32:00+09:00",
-     "by": "dailysecu.com"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 27,
+   "count": 26,
    "items": [
+    {
+     "title": "보안 인력 최대 68% 외주…이커머스 5社 보안 실태",
+     "link": "https://www.newspim.com/news/view/20261209000558",
+     "t": "2026-12-10T06:10:00+09:00",
+     "by": "newspim.com"
+    },
+    {
+     "title": "구멍 난 금융 보안…野 반대에 전금법 또 제동",
+     "link": "https://www.kbanker.co.kr/news/articleView.html?idxno=226641",
+     "t": "2026-12-10T06:00:00+09:00",
+     "by": "kbanker.co.kr"
+    },
     {
      "title": "파수 AI , 문서 보안에 PQC 적용 앞당긴다",
      "link": "https://www.sedaily.com/article/20124833?ref=naver",
@@ -130,18 +142,6 @@
      "link": "https://www.etnews.com/20261209000291",
      "t": "2026-12-10T03:46:00+09:00",
      "by": "etnews.com"
-    },
-    {
-     "title": "SAP 기업 핵심 업무시스템서 보안 취약점 7건…ERP 운영기업 긴급 점검",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210123",
-     "t": "2026-12-10T01:52:00+09:00",
-     "by": "dailysecu.com"
-    },
-    {
-     "title": "KISA, MS 보안 취약점 1329개 목록 공개…윈도우·쉐어포인트 등 긴급 패...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210120",
-     "t": "2026-12-10T01:38:00+09:00",
-     "by": "dailysecu.com"
     }
    ]
   },
@@ -150,70 +150,70 @@
    "count": 23,
    "items": [
     {
-     "title": "젠슨 황까지 거론된 美 반도체 안보 논란…한미 반도체 ·테크윙 수혜 가...",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512739",
-     "t": "2026-12-10T04:40:00+09:00",
-     "by": "pinpointnews.co.kr"
+     "title": "삼성·SK가 키운 반도체 생태계…해외기업 국내 투자 3배 급증",
+     "link": "https://www.newspim.com/news/view/20261209000850",
+     "t": "2026-12-10T06:06:00+09:00",
+     "by": "newspim.com"
     },
     {
-     "title": "세계 반도체 장비 1820억 달러 최고 전망…AI 투자 훈풍",
-     "link": "https://www.g-enews.com/view.php?ud=20261210015202676e7e8286d56_1",
-     "t": "2026-12-10T04:30:00+09:00",
-     "by": "g-enews.com"
+     "title": "2030년까지 공공기관 100곳에 국산 AI 반도체 도입…우선구매 법제화 추진",
+     "link": "https://www.ajunews.com/view/20261209191348279",
+     "t": "2026-12-10T06:02:00+09:00",
+     "by": "ajunews.com"
     },
     {
-     "title": "[HP AI 전략] HP, 메모리 '장기공급계약' 전환…中 반도체 조달도 검토",
-     "link": "https://www.etnews.com/20261209000303",
-     "t": "2026-12-10T03:46:00+09:00",
-     "by": "etnews.com"
+     "title": "반도체 독주에 제약바이오 떠난 개미들…거래대금 59조 뚝",
+     "link": "https://www.dailypharm.com/user/news/345462?REFERER=NP",
+     "t": "2026-12-10T06:02:00+09:00",
+     "by": "dailypharm.com"
     },
     {
-     "title": "마이크론 10% 폭등…美 반도체 법 자사주 매입 제한 2년 만에 해제",
-     "link": "https://www.news1.kr/world/international-economy/6381830",
-     "t": "2026-12-10T03:34:00+09:00",
+     "title": "반도체 로 채운 삼성 215조 곳간…DX가 M&A로 쓴다",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002982",
+     "t": "2026-12-10T06:00:00+09:00",
+     "by": "it.chosun.com"
+    },
+    {
+     "title": "정부, 국산 AI 반도체 초기 수요처로 나선다…2030년 공공기관 100곳에 도...",
+     "link": "https://www.news1.kr/economy/trend/6381692",
+     "t": "2026-12-10T06:00:00+09:00",
      "by": "news1.kr"
-    },
-    {
-     "title": "[심층분석] AI 인프라 투자가 실적 성장 이끈다… 반도체 ·전력기기 핵심...",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97108",
-     "t": "2026-12-10T00:02:00+09:00",
-     "by": "thefairnews.co.kr"
     }
    ]
   },
   {
-   "name": "개인정보",
-   "count": 19,
+   "name": "에이전트",
+   "count": 11,
    "items": [
     {
-     "title": "\"과징금 과하다\" 개인정보 위 상대 취소訴 1조원 육박",
-     "link": "https://www.mt.co.kr/tech/2026/12/10/2026120919260171281",
-     "t": "2026-12-10T04:00:00+09:00",
-     "by": "mt.co.kr"
+     "title": "구글, ‘제미나이 에이전트’·‘미니스’ 출시 … AI 에이전트 겨쟁 가세",
+     "link": "https://www.dt.co.kr/article/12099909?ref=naver",
+     "t": "2026-12-10T06:07:00+09:00",
+     "by": "dt.co.kr"
     },
     {
-     "title": "개인정보 위, 해킹 대응 예산 삭감 논란에 해명…\"사고 대응에 119억원 투...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210118",
-     "t": "2026-12-10T01:32:00+09:00",
-     "by": "dailysecu.com"
+     "title": "구글, '제미나이 에이전트' 출시 ...클로드·GPT·MS 365까지 품었다",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218273",
+     "t": "2026-12-10T06:02:00+09:00",
+     "by": "aitimes.com"
     },
     {
-     "title": "극동대학교 해킹 피해…학생역량강화시스템 개인정보 유출 정황 확인",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210117",
-     "t": "2026-12-10T01:16:00+09:00",
-     "by": "dailysecu.com"
+     "title": "구글도 AI 비서 서비스 …'제미나이 에이전트' 전세계 확대",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261210051221BK4",
+     "t": "2026-12-10T05:13:00+09:00",
+     "by": "yonhapnewstv.co.kr"
     },
     {
-     "title": "순천제일대 430명 개인정보 유출 ..\"보안 강화\"",
-     "link": "https://ysmbc.co.kr/NewsArticle/1549531",
-     "t": "2026-12-09T21:20:00+09:00",
-     "by": "ysmbc.co.kr"
+     "title": "외부 AI 에이전트 경계하는 은행… 자체 AI 키워 고객 잡는다",
+     "link": "https://www.etoday.co.kr/news/view/2658880",
+     "t": "2026-12-10T05:00:00+09:00",
+     "by": "etoday.co.kr"
     },
     {
-     "title": "웅진씽크빅, 개인정보 추가 유출…웅진프리드라이프도 사이버 침해사고",
-     "link": "https://www.geconomy.co.kr/news/article.html?no=326783",
-     "t": "2026-12-09T19:50:00+09:00",
-     "by": "geconomy.co.kr"
+     "title": "구글도 AI 에이전트 박차...'제미나이 에이전트'·'미니' 출시",
+     "link": "https://biz.sbs.co.kr/article_hub/20000351837?division=NAVER",
+     "t": "2026-12-10T04:45:00+09:00",
+     "by": "biz.sbs.co.kr"
     }
    ]
   }

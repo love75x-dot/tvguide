@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-10 01:08 (한국 시간)
+갱신: 2026-12-10 01:25 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 49건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **혈압** (질환·증상, 기사 29건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
@@ -18,6 +18,7 @@
 - **코로나** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
 
 ## 최근 24시간 건강 소식
+- 식품 표시제도, 알기 쉽게 알린다 (fsnews.co.kr) http://www.fsnews.co.kr/news/articleView.html?idxno=62916
 - “공복에 먹었다간 혈당 폭발”… 내과 의사가 말리는 ‘3가지 식품’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902261.html
 - 어릴 적 즐겨 먹던 짠 과자…성인 된 뒤 장 건강에 미치는 영향은 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261209232830
 - 귤 먹는데 옆에서 쳐다보는 강아지…한 조각 줘도 될까요? (ajunews.com) https://www.ajunews.com/view/20261209161455597
@@ -47,4 +48,3 @@
 - 심방세동 환자, 증상 없어도 '항응고제' 먹어야 할까? (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=70815
 - 고기 없이도 든든한 아침… 단백질 챙기는 채식 아침 메뉴 6 (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=581453&class=27&grp=
 - “한우 운동 장에 왜 그늘이?”…직사광선 줄여 고온 부담 완화 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=419267
-- 부산대 '노화 체취' 눈으로 본다 스마트폰 측정 센서 개발 (gnnews.co.kr) https://www.gnnews.co.kr/news/articleView.html?idxno=651246

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-10 01:08 (한국 시간)
+갱신: 2026-12-10 01:25 (한국 시간)
 ## 지금 자동차 이슈
 1. **6G** (언론사 39곳)
    - LG유플러스, 6G·AI 융합 기술 공개…LG전자·엔비디아와 피지컬 AI 협력 https://www.webeconomy.co.kr/news/articleView.html?idxno=2409442
@@ -48,18 +48,18 @@
    - HR그룹, 배달 라이더 채널 ‘에이치알 라이더’ 개설… 운영 지역 확대 https://www.sentv.co.kr/article/view/sentv202612080196
 
 ## 지금 IT 이슈
-1. **사이버 공격** (언론사 25곳)
+1. **해킹** (언론사 48곳)
+   - LG엔솔, 해킹→생산 중단 87시간만 재가동 https://www.topstarnews.net/news/articleView.html?idxno=16297630
+   - 극동대학교 해킹 피해…학생역량강화시스템 개인정보 유출 정황 확인 https://www.dailysecu.com/news/articleView.html?idxno=210117
+   - 10월 해킹 에 12월 먹통까지…글로벌 200개 항공사 묶인 '아마데우스 리... https://www.financialpost.co.kr/news/articleView.html?idxno=305972
+2. **사이버 공격** (언론사 25곳)
    - LG엔솔 글로벌 공장 15곳 생산 재개 … 사이버 공격에 87시간 셧다운 http://www.worktoday.co.kr/news/articleView.html?idxno=93537
    - LG엔솔, 사이버 공격에 멈췄던 글로벌 공장 15곳 모두 재가동 https://www.newsway.co.kr/news/view?ud=2026121000003679579
    - 사이버 공격에 멈췄던 LG엔솔…87시간 만에 국내외 생산시설 전면 재가... https://www.industrynews.co.kr/news/articleView.html?idxno=91201
-2. **해킹** (언론사 47곳)
-   - 10월 해킹 에 12월 먹통까지…글로벌 200개 항공사 묶인 '아마데우스 리... https://www.financialpost.co.kr/news/articleView.html?idxno=305972
-   - [사설] 일상이 된 대 해킹 …구시대적 방패로는 안 된다 https://www.joongang.co.kr/article/25486212
-   - 진화하는 해킹 http://www.kwangju.co.kr/article.php?aid=1796829000806163087
-3. **유출** (언론사 36곳)
+3. **유출** (언론사 35곳)
+   - 극동대학교 해킹 피해…학생역량강화시스템 개인정보 유출 정황 확인 https://www.dailysecu.com/news/articleView.html?idxno=210117
    - 순천제일대 430명 개인정보 유출 .."보안 강화" https://ysmbc.co.kr/NewsArticle/1549531
    - 대만 생명보험사 2곳 해킹으로 고객정보 54만 5천여 유출 https://imnews.imbc.com/news/2026/world/article/6872188_36925.html
-   - 웅진씽크빅 해킹 나흘 만에 추가 ' 유출 ' https://www.safetimes.co.kr/news/articleView.html?idxno=248417
 4. **공장** (언론사 30곳)
    - LG에너지솔루션, 멈춘 지 87시간 만에 15개 공장 전부 가동…침입 경로... https://www.wikitree.co.kr/articles/1181900
    - LG엔솔 글로벌 공장 15곳 생산 재개 … 사이버 공격에 87시간 셧다운 http://www.worktoday.co.kr/news/articleView.html?idxno=93537
@@ -68,7 +68,7 @@
    - 10월 해킹 에 12월 먹통까지…글로벌 200개 항공사 묶인 '아마데우스 리... https://www.financialpost.co.kr/news/articleView.html?idxno=305972
    - LG엔솔 글로벌 공장 15곳 생산 재개 … 사이버 공격에 87시간 셧다운 http://www.worktoday.co.kr/news/articleView.html?idxno=93537
    - LG엔솔 글로벌 15개 공장 완전 재가동…수사 결과·피해 산정 '2라운드' https://www.financialpost.co.kr/news/articleView.html?idxno=305971
-6. **보안** (언론사 25곳)
+6. **보안** (언론사 24곳)
    - LG엔솔 전 세계 공장 재가동…" 보안 체계 지속 강화" https://www.news1.kr/industry/general-industry/6381805
    - LG엔솔, '사이버 쇼크' 87시간만에 모두 생산재개…" 보안 강화" https://www.mt.co.kr/industry/2026/12/09/2026120922380929079
    - 아우토크립트-로비고스, 로봇·모빌리티 사이버 보안 체계 구축 위해 '맞... https://www.irobotnews.com/news/articleView.html?idxno=50031
@@ -96,6 +96,9 @@
 - 英 옥사, 피지컬 AI 기반 산업용 자율주행 차 안전 인증 획득 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50037
 
 ## 최근 IT 소식
+- LG엔솔, 해킹→생산 중단 87시간만 재가동 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16297630
+- 극동대학교 해킹 피해…학생역량강화시스템 개인정보 유출 정황 확인 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210117
+- "5년 만에 나온 도깨비!!" 펄어비스 떡상한다 (gametoc.co.kr) https://www.gametoc.co.kr/news/articleView.html?idxno=113885
 - [단독] 로그인 안 해도 고객 정보 줄줄… 산은, 당국이 경고한 허점에 뚫... (kmib.co.kr) https://www.kmib.co.kr/article/20261209502414
 - [논설실의 뉴스 읽기] 脫석탄 선언에 17조 손실 예상인데… 올해 석탄 수... (chosun.com) https://www.chosun.com/opinion/2026/12/10/JMLQXX2ZRNFNBAWLXXXZU2B5KM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 비트코인 덮친 양자컴퓨터 공포, 거래소들은 어떻게 대비하나 (byline.network) https://byline.network/?p=9004111222631241
@@ -113,6 +116,3 @@
 - 10월 해킹 에 12월 먹통까지…글로벌 200개 항공사 묶인 '아마데우스 리... (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=305972
 - [사설] 일상이 된 대 해킹 …구시대적 방패로는 안 된다 (joongang.co.kr) https://www.joongang.co.kr/article/25486212
 - 비트코인 고점 대비 68% 급락…9주 연속 하락 ‘역대 최장’ (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796829769694922276
-- “AI 완성도 좋지만, AR의 빈자리 아쉬워” 젠틀몬스터 인텔리전트 아이... (it.donga.com) https://it.donga.com/110105/
-- LG엔솔 글로벌 공장 15곳 생산 재개 … 사이버 공격에 87시간 셧다운 (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=93537
-- 진화하는 해킹 (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1796829000806163087

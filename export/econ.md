@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-10 01:08 (한국 시간)
+갱신: 2026-12-10 01:25 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 58곳)
    - 철도 노사, 교섭 타결로 파업 유보…교통대란 피했다(종합2보) https://www.newsis.com/view/NISX20261210_0003902789
@@ -10,33 +10,33 @@
    - [기고] 지역혁신의 거점으로 자리 잡은 혁 신도시 https://www.segye.com/newsView/20261209514193?OutUrl=naver
    - 'GTX·AIDC 호재 ' 부동산 시장이 먼저 반응했다 https://www.kado.net/news/articleView.html?idxno=2090483
 3. **월급·생활 속 경제** (언론사 20곳)
-   - 의사도 월급 만으로 부자 될 수 없다?…달라진 '부의 공식' https://www.newsis.com/view/NISX20261209_0003901358
    - " 월급 만 모아선 부자 못 된다"…빚 없이 100억 일군 남성의 투자 비결 https://www.newsis.com/view/NISX20261209_0003901456
+   - 의사도 월급 만으로 부자 될 수 없다?…달라진 '부의 공식' https://www.newsis.com/view/NISX20261209_0003901358
    - 의료 급여 비가 전년보다 10.3% 증가했다 http://www.gjdream.com/news/articleView.html?idxno=675007
 4. **철도** (언론사 49곳)
+   - 철도 파업 위기 넘겼다…'인력·숙소' 핵심 쟁점 한 발씩 양보 https://www.yna.co.kr/view/AKR20261210002000063?input=1195m
    - 철도 노사, 교섭 타결로 파업 유보…교통대란 피했다(종합2보) https://www.newsis.com/view/NISX20261210_0003902789
    - 철도 노사, 총파업 9시간 전 극적 쟁점합의…10일 열차 정상운행(종합) https://www.yna.co.kr/view/AKR20261210000251063?input=1195m
-   - 철도 노사, 막판 극적 합의…10일 총파업 유보·열차 정상 운행 https://www.newsworks.co.kr/news/articleView.html?idxno=906165
-5. **FOMC** (언론사 13곳)
+5. **금리** (언론사 17곳)
+   - 트럼프, FOMC 직전 연준 이사들에 직접 이메일…" 금리 내려라" https://www.edaily.co.kr/News/Read?newsId=01125046645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 미국 FOMC 금리 …주택담보대출 고정형·변동형 차주 부담 커지나 https://www.cbci.co.kr/news/articleView.html?idxno=634941
+   - "트럼프, 금리 낮추라고 연준 이사들에 이메일" https://www.ytn.co.kr/_ln/0104_202612100052298487
+6. **FOMC** (언론사 14곳)
+   - 트럼프, FOMC 직전 연준 이사들에 직접 이메일…" 금리 내려라" https://www.edaily.co.kr/News/Read?newsId=01125046645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 미국 FOMC 금리 …주택담보대출 고정형·변동형 차주 부담 커지나 https://www.cbci.co.kr/news/articleView.html?idxno=634941
    - 뉴욕 증시, FOMC 주시하며 동반 하락 출발 https://www.ytn.co.kr/_ln/0104_202612100051589229
-   - ‘워시 입에 쏠린 눈’ 뉴욕증시, 미 연준 FOMC 대기…하락 출발 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734774&ref=A
-   - '네 마녀의 날' 코스피 흔들까…FOMC·미국 물가까지 겹친 10일 주목 https://www.jnilbo.com/news/articleView.html?idxno=90000091737
-6. **연준** (언론사 15곳)
-   - "트럼프, 금리 낮추라고 연준 이사들에 이메일" https://www.ytn.co.kr/_ln/0104_202612100052298487
-   - ‘워시 입에 쏠린 눈’ 뉴욕증시, 미 연준 FOMC 대기…하락 출발 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734774&ref=A
-   - 뉴욕증시, ‘연준 기준금리 결정’ 앞두고 하락 출발… 나스닥 0.06%↓ https://biz.chosun.com/international/international_economy/2026/12/10/3HCGFFYXVRGY7IMAFTNXCKRL4A/?utm_source=naver&utm_medium=original&utm_campaign=biz
-7. **금리** (언론사 15곳)
-   - "트럼프, 금리 낮추라고 연준 이사들에 이메일" https://www.ytn.co.kr/_ln/0104_202612100052298487
-   - 트럼프, Fed 이사들에게 이메일로 금리 인하 요구 https://view.asiae.co.kr/article/2026121000253900052
-   - 美 금리 인상 확률 95%에도…뉴욕증시 3대 지수 일제히 상승 https://www.newsis.com/view/NISX20261209_0003902775
-8. **경강선 연장** (언론사 7곳)
+7. **경강선 연장** (언론사 7곳)
    - '추가검토' 경강선 연장…이상일, 국토부에 신규사업 반영 촉구 https://www.newsfreezone.co.kr/news/articleView.html?idxno=723778
    - 이상일 용인특례시장, 국토부에 경강선 연장 신규사업 반영 촉구 http://www.newstown.co.kr/news/articleView.html?idxno=725088
    - 이상일 시장, 국토부에 "경강선 연장, 국가 철도 망 신규사업으로 반영해... https://www.thereport.co.kr/news/articleView.html?idxno=94219
-9. **한준호** (언론사 12곳)
+8. **한준호** (언론사 12곳)
+   - [사설] 한준호 후보자, 임명돼도 업무 제대로 할 수 있겠나 https://www.kmib.co.kr/article/20261209502224
    - 고액 후원자 아들 보좌진 채용… 혁신당·여성계도 “한준호 사퇴하라” https://www.chosun.com/politics/assembly/2026/12/10/QS4KG3FXMVECHBK3HWBEYCZ7HM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 육아휴직 급여 반납한다는 한준호…노동부 “접수된 바 없고, 반환 요구... https://www.segye.com/newsView/20261209519907?OutUrl=naver
-   - ‘진실은 한 스푼’ 한준호 거짓말, ‘공정 역린’ 건드렸다 https://www.kmib.co.kr/article/20261209502365
+9. **코스피** (언론사 12곳)
+   - 코스피 1.27% 하락 5,260…삼성바이오로직스 4.5% 상승·SK스퀘어 4.6% 하... https://www.cbci.co.kr/news/articleView.html?idxno=634887
+   - '네 마녀의 날' 코스피 흔들까…FOMC·미국 물가까지 겹친 10일 주목 https://www.jnilbo.com/news/articleView.html?idxno=90000091737
+   - 두산에너빌리티 주가 흐름 '이목'… 코스피 는 5300선 '하회' https://www.cbci.co.kr/news/articleView.html?idxno=634889
 
 ## 신청 마감 임박
 - 중랑노인 복지 관, 2027년 노인일자리 참여자 모집…월 29만 원 지급 (마감 2026-12-11) https://www.gukjenews.com/news/articleView.html?idxno=3775988
@@ -47,6 +47,15 @@
 - 중부4군 공동장사시설 부지 모집 설명회 4개 군 순회 진행 (마감 2027-03-02) http://www.breaknews.com/1257912
 
 ## 최근 24시간 소식
+- 외국인, 9일 SK하이닉스 6293.6억원 순매도 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=419402
+- [사설] 한준호 후보자, 임명돼도 업무 제대로 할 수 있겠나 (kmib.co.kr) https://www.kmib.co.kr/article/20261209502224
+- 철도 파업 위기 넘겼다…'인력·숙소' 핵심 쟁점 한 발씩 양보 (yna.co.kr) https://www.yna.co.kr/view/AKR20261210002000063?input=1195m
+- 대한기자연합회, 임태희 전 경기교육감과 언론 환경·사회 현안 논의 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=723780
+- [시사천국] "권력 멀어진 징후"…정치권은 언제 선거제 개혁을 말하는가 (cpbc.co.kr) https://news.cpbc.co.kr/article/1177605?division=NAVER
+- [시사천국] 물가상승률 둔화했지만…장바구니 여전히 무거운 이유 (cpbc.co.kr) https://news.cpbc.co.kr/article/1177603?division=NAVER
+- 트럼프, FOMC 직전 연준 이사들에 직접 이메일…" 금리 내려라" (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01125046645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [사설] 돈 찍어 성장하던 시대가 저물고 있다 (tokenpost.kr) https://www.tokenpost.kr/news/insights/452095
+- 미국 FOMC 금리 …주택담보대출 고정형·변동형 차주 부담 커지나 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634941
 - 귤 먹는데 옆에서 쳐다보는 강아지…한 조각 줘도 될까요? (ajunews.com) https://www.ajunews.com/view/20261209161455597
 - 동두천시, 미군 공여지 반환 지연 피해액 최소 16조3942억원 추산 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=733175
 - 철도 노사, 교섭 타결로 파업 유보…교통대란 피했다(종합2보) (newsis.com) https://www.newsis.com/view/NISX20261210_0003902789
@@ -68,12 +77,3 @@
 - 철도 노사 막판 잠정합의…10일 예정 총파업 철회 (hankyung.com) https://www.hankyung.com/article/2026121004161
 - 철도 노사, 잠정 합의...오늘 총파업 유보·열차 정상 운행 (ytn.co.kr) https://www.ytn.co.kr/_ln/0102_202612100047286654
 - 철도 노사, 인력 충원 등 ‘합의’… 철도 노조 10일 총파업 ‘유보’ (seoul.co.kr) https://www.seoul.co.kr/news/society/2026/12/10/20261210500002?wlog_tag3=naver
-- 장기입원 막으려… 간병비, 첫 넉달 30% 낸 뒤 점차 늘린다 (chosun.com) https://www.chosun.com/national/welfare-medical/2026/12/10/JGUMEY7VVZGF3H7PCGLKIZTAVQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- '유보통합과 보육'…강해정·김명숙 세종시의원-한정아 원장 좌담 (ccnnews.co.kr) http://www.ccnnews.co.kr/news/articleView.html?idxno=419229
-- 조상호 세종시장, 국비 1조 8,438억 원...국가중추시설 건립 '청신호' (ccnnews.co.kr) http://www.ccnnews.co.kr/news/articleView.html?idxno=419237
-- ‘5X5 고속 철도 망’ 전국 촘촘히 엮고 시속 400㎞급 개발 추진 (kmib.co.kr) https://www.kmib.co.kr/article/20261209502395
-- 원전주 혼조…두산에너빌리티 강보합, 한전기술은 1%대 하락 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634895
-- 철도 노조·코레일 막판 잠정합의…10일 총파업 유보 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000091799
-- 특허 절벽 넘긴 빅파마 존슨앤드존슨, 2029년 고성장 예고에도 단기 이... (g-enews.com) https://www.g-enews.com/view.php?ud=202612100025093114fda4f5ab74_1
-- 철도 노사, 교섭 타결로 파업 유보…교통대란 피했다(종합) (newsis.com) https://www.newsis.com/view/NISX20261210_0003902784
-- [속보] 철도 노조·코레일 협상 타결…총파업 철회·열차 정상 운행 (ikbc.co.kr) https://www.ikbc.co.kr/article/view/kbc202612100001

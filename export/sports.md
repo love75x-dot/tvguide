@@ -1,21 +1,21 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-10 01:08 (한국 시간)
+갱신: 2026-12-10 01:25 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 160건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
-- **구자욱** (야구, 기사 90건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
+- **구자욱** (야구, 기사 91건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **안세영** (기타 종목, 기사 54건) · 많이 다룬 방향: 경기 결과
 - **김도영** (야구, 기사 45건) · 많이 다룬 방향: 경기 결과, 이적·계약
-- **손흥민** (축구, 기사 42건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **이강인** (축구, 기사 36건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **손흥민** (축구, 기사 45건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **이강인** (축구, 기사 37건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **김민재** (축구, 기사 26건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
+- **KBO** (야구, 기사 10건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **쇼트트랙** (기타 종목, 기사 10건) · 많이 다룬 방향: 대표팀
-- **KBO** (야구, 기사 8건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **강백호** (야구, 기사 8건) · 많이 다룬 방향: 경기 결과, 이적·계약
+- **양민혁** (축구, 기사 8건) · 많이 다룬 방향: 경기 결과
 - **원태인** (야구, 기사 8건) · 많이 다룬 방향: 이적·계약
+- **이정후** (야구, 기사 8건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **이정현** (농구, 기사 7건) · 많이 다룬 방향: 부상, 대표팀
-- **이정후** (야구, 기사 7건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **KLPGA** (골프, 기사 6건) · 많이 다룬 방향: 경기 결과
-- **양민혁** (축구, 기사 6건) · 많이 다룬 방향: 경기 결과
 
 ## 지금 스포츠 이슈
 1. **이랜드** (언론사 24곳)
@@ -44,6 +44,17 @@
    - K리그 2 안산, 최문식 감독과 1년 만에 동행 마무리 https://www.newsis.com/view/NISX20261209_0003902739
 
 ## 최근 24시간 스포츠 소식
+- [오피셜]충격 '공식발표', 이강인 또 '독박축구' 예고…크리스티안 로메... (sportschosun.com) https://www.sportschosun.com/football/2026-12-10/202612100100060550004639
+- '와' KBO 45년 최고의 스토브리그! 그런데 22명 중 딱 '8명'만 계약했다... (xportsnews.com) https://www.xportsnews.com/article/2227616
+- 손흥민 "더 높은 수준 올라서야" 잔인한 경고였다...양민혁, 또또또 임대... (sportschosun.com) https://www.sportschosun.com/football/2026-12-09/202612100100060290004623
+- "PL서 뛰는 것 쉬운 일 아냐" 양민혁 향한 손흥민 '작심 발언' 현실 됐다... (goal.com) https://www.goal.com/kr/뉴스/a/blt2769609a7e9eb457
+- '손흥민 절친' 에릭센 충격의 은퇴선언...심정지까지 딛고 기적의 복귀... (osen.co.kr) http://www.osen.co.kr/article/G1112921513
+- '역대급' KIA 트레이드 성공작, 왜 사실상 유격수 불가 선언했나…'무주... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-09/202612100100059820004592
+- “재밌네” 박성한, 초대형 연장 계약 소문은 사실무근…내년 FA 최대어... (osen.co.kr) http://www.osen.co.kr/article/G1112921346
+- 구자욱 떠나자 '라이언킹' 회수 이승엽의 심상치 않은 친정 행보…일부... (maniareport.com) https://www.maniareport.com/view.php?ud=20261210011438485991b55a0d56_19
+- 이정후 , 최다득표로 1위! SF '찐사랑' 받았다…'끝까지 포기할 수 없는 ... (xportsnews.com) https://www.xportsnews.com/article/2227599
+- [시사천국] 'AI 민원인'부터 올해의 사자성어 '무치지치'까지…풍자 만... (cpbc.co.kr) https://news.cpbc.co.kr/article/1177604?division=NAVER
+- '롯데行' 페덱, 삼성 말고도 韓여러팀 접촉있었다…영입전 비화→" KBO 제... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-10/202612100100060780004652
 - 정정용도 못 끊은 전북 감독 잔혹사 (kmib.co.kr) https://www.kmib.co.kr/article/20261209502427
 - 쾅·쾅·쾅… NBA 향한 눈도장 (kmib.co.kr) https://www.kmib.co.kr/article/20261209502430
 - 中 왕즈이 꺾고 코트에 '大자'로 누웠다! 日 미야자키 이렇게 컸구나…... (xportsnews.com) https://www.xportsnews.com/article/2227564
@@ -63,14 +74,3 @@
 - '꼴찌 추락 위기' 정관장 진짜 어떡하나, 준우승 멤버 이럴 줄 진짜 몰랐... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120921302015914
 - '세상에 이런 실수를' "동양인은 다 똑같다고 생각하는 건가" 황당 반응... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-10/202612100100060600004642
 - KBO리그 '깜짝 호재' 터지나…MLB 직장폐쇄, 美 현지서 韓 야구 집중 조... (xportsnews.com) https://www.xportsnews.com/article/2227546
-- [단독] 공격 보강 나선 안양…‘K3 리그 MVP + 득점왕’ 얀, 영입 (mk.co.kr) https://www.mk.co.kr/article/12230444
-- 4전 4패 풀세트 악몽 끝냈다…‘러셀 38득점’ OK저축은행, 삼성화재에... (osen.co.kr) http://www.osen.co.kr/article/G1112921524
-- "햄스트링 근육이 뼈에서 완전히 떨어져 나갔다"…파리 올림픽 여자 럭... (xportsnews.com) https://www.xportsnews.com/article/2227620
-- 광주 후반기 상승세 어디로…이정규 감독 "1차전 무승부 아예 만족 못 해... (xportsnews.com) https://www.xportsnews.com/article/2227595
-- 안세영만 있는 게 아니다! '73전 72승' 여제의 무한질주→라켓 부서져도... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024517
-- 페이커와 레이저, 파트너십 11주년 기념 싱가포르서 글로벌 팬미팅 개최 (fomos.kr) https://www.fomos.kr/redirect/news_view?news_cate_id=39&entry_id=158058
-- [데스크 칼럼] 느림보 일본에 뒤지는 한국 (hankyung.com) https://www.hankyung.com/article/2026120901221
-- 김도영, 동아스포츠대상으로 시상식 대미 장식…2024년 이후 2년 만에 탈... (sports.donga.com) https://sports.donga.com/sports/article/all/20261210/135167161/1
-- '12승 정조준' 안세영 , 배드민턴 왕중왕전 첫판 완승 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=788547
-- 레이저와 11년 동행 '페이커' 이상혁, "불사대마왕 별명이 제품으로 구... (fomos.kr) https://www.fomos.kr/redirect/news_view?news_cate_id=39&entry_id=158057
-- "파격 승부수" 올시즌 0경기→0-2에서 '깜짝 투입', 게임 체인저로 '리버... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120923003116538

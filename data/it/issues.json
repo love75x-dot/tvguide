@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-10T01:08:28.220023+09:00",
+ "updated": "2026-12-10T01:25:46.673760+09:00",
  "all": [
+  {
+   "name": "해킹",
+   "count": 48,
+   "items": [
+    {
+     "title": "LG엔솔, 해킹→생산 중단 87시간만 재가동",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297630",
+     "t": "2026-12-10T01:18:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
+     "title": "극동대학교 해킹 피해…학생역량강화시스템 개인정보 유출 정황 확인",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210117",
+     "t": "2026-12-10T01:16:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "10월 해킹 에 12월 먹통까지…글로벌 200개 항공사 묶인 '아마데우스 리...",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305972",
+     "t": "2026-12-10T00:24:00+09:00",
+     "by": "financialpost.co.kr"
+    },
+    {
+     "title": "[사설] 일상이 된 대 해킹 …구시대적 방패로는 안 된다",
+     "link": "https://www.joongang.co.kr/article/25486212",
+     "t": "2026-12-10T00:24:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "진화하는 해킹",
+     "link": "http://www.kwangju.co.kr/article.php?aid=1796829000806163087",
+     "t": "2026-12-10T00:16:00+09:00",
+     "by": "kwangju.co.kr"
+    }
+   ]
+  },
   {
    "name": "사이버 공격",
    "count": 25,
@@ -38,45 +74,15 @@
    ]
   },
   {
-   "name": "해킹",
-   "count": 47,
-   "items": [
-    {
-     "title": "10월 해킹 에 12월 먹통까지…글로벌 200개 항공사 묶인 '아마데우스 리...",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305972",
-     "t": "2026-12-10T00:24:00+09:00",
-     "by": "financialpost.co.kr"
-    },
-    {
-     "title": "[사설] 일상이 된 대 해킹 …구시대적 방패로는 안 된다",
-     "link": "https://www.joongang.co.kr/article/25486212",
-     "t": "2026-12-10T00:24:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "진화하는 해킹",
-     "link": "http://www.kwangju.co.kr/article.php?aid=1796829000806163087",
-     "t": "2026-12-10T00:16:00+09:00",
-     "by": "kwangju.co.kr"
-    },
-    {
-     "title": "국내 대기업 첫 ‘해킹 셧다운’ LG엔솔, 사흘 만에 전 생산라인 재개",
-     "link": "https://www.donga.com/news/Economy/article/all/20261209/135173336/1",
-     "t": "2026-12-09T23:06:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "'해킹 공격' LG엔솔 글로벌 공장 15곳 모두 재가동… 셧다운 87시간만",
-     "link": "https://www.hankookilbo.com/news/article/A2026120922230000924?did=NA",
-     "t": "2026-12-09T22:36:00+09:00",
-     "by": "hankookilbo.com"
-    }
-   ]
-  },
-  {
    "name": "유출",
-   "count": 36,
+   "count": 35,
    "items": [
+    {
+     "title": "극동대학교 해킹 피해…학생역량강화시스템 개인정보 유출 정황 확인",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210117",
+     "t": "2026-12-10T01:16:00+09:00",
+     "by": "dailysecu.com"
+    },
     {
      "title": "순천제일대 430명 개인정보 유출 ..\"보안 강화\"",
      "link": "https://ysmbc.co.kr/NewsArticle/1549531",
@@ -100,12 +106,6 @@
      "link": "https://www.geconomy.co.kr/news/article.html?no=326783",
      "t": "2026-12-09T19:50:00+09:00",
      "by": "geconomy.co.kr"
-    },
-    {
-     "title": "전남광주시 \"페이코 정보 유출 , 시와 무관…오해 확산\"",
-     "link": "https://www.news1.kr/local/gwangju-jeonnam/6381758",
-     "t": "2026-12-09T19:44:00+09:00",
-     "by": "news1.kr"
     }
    ]
   },
@@ -183,7 +183,7 @@
   },
   {
    "name": "보안",
-   "count": 25,
+   "count": 24,
    "items": [
     {
      "title": "LG엔솔 전 세계 공장 재가동…\" 보안 체계 지속 강화\"",

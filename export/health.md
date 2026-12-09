@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-10 03:08 (한국 시간)
+갱신: 2026-12-10 04:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 49건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **혈당** (질환·증상, 기사 51건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **혈압** (질환·증상, 기사 29건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **독감** (질환·증상, 기사 25건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **유산균** (영양제, 기사 23건)
@@ -18,6 +18,9 @@
 - **코로나** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
 
 ## 최근 24시간 건강 소식
+- “아침 사과가 금이라더니”…먹는 순서 바꿨더니 혈당에 놀라운 변화 ... (sedaily.com) https://www.sedaily.com/article/20124904?ref=naver
+- 적은 양에 충분한 영양 담은 ‘스몰 밀’ 식품 주목 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612100347003?pt=nv
+- “ 혈당 걱정 덜어내는 법”… ‘빵순이’ 웬디의 특별한 비결 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902191.html
 - 콜레스테롤 수치 높은 사람, 밥에 넣으면 좋은 ‘3가지 곡물’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902345.html
 - ‘체지방률 36%’ 정경미, 다이어트한다면서 백설기 섭취… 이게 맞아? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902511.html
 - 식품 표시제도, 알기 쉽게 알린다 (fsnews.co.kr) http://www.fsnews.co.kr/news/articleView.html?idxno=62916
@@ -45,6 +48,3 @@
 - [포천 소식] '가축분뇨 처리 및 온실가스 감축계획 수립 연구 용역' 중간... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2502792
 - 손보협회, 교통안전 유공자 발굴…사고 예방 지원 지속 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=212840
 - ‘애프터 다이어트 시장’ 활활…‘오젬픽 뷰티’ (mk.co.kr) https://www.mk.co.kr/article/12226233
-- 지방에 심뇌혈관 전문센터 생기자... "뇌졸중 사망 위험 17% 줄었다" (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71222
-- 울릉 고령층 독감 접종률 높아 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=631742
-- 심방세동 환자, 증상 없어도 '항응고제' 먹어야 할까? (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=70815

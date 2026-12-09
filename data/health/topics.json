@@ -1,16 +1,28 @@
 {
- "updated": "2026-12-10T03:08:47.249945+09:00",
+ "updated": "2026-12-10T04:10:00.495690+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 49,
+   "count": 51,
    "angles": [
     "부작용",
     "효능",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "“아침 사과가 금이라더니”…먹는 순서 바꿨더니 혈당에 놀라운 변화 ...",
+     "link": "https://www.sedaily.com/article/20124904?ref=naver",
+     "t": "2026-12-10T04:01:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "“ 혈당 걱정 덜어내는 법”… ‘빵순이’ 웬디의 특별한 비결",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902191.html",
+     "t": "2026-12-10T03:31:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "“공복에 먹었다간 혈당 폭발”… 내과 의사가 말리는 ‘3가지 식품’",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902261.html",
@@ -28,18 +40,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902742.html",
      "t": "2026-12-09T19:31:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "떡볶이 좋아하는데 혈당 걱정된다면 '이것' 넣어보세요",
-     "link": "https://www.insight.co.kr/news/585494",
-     "t": "2026-12-09T17:55:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "정관장, 혈당 ·혈압·콜레스테롤 관리 새 브랜드 '레드써클' 출시",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364002",
-     "t": "2026-12-09T16:24:00+09:00",
-     "by": "biztribune.co.kr"
     }
    ]
   },
@@ -725,6 +725,44 @@
    ]
   },
   {
+   "name": "사과",
+   "kind": "식품·제철",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "“아침 사과가 금이라더니”…먹는 순서 바꿨더니 혈당에 놀라운 변화 ...",
+     "link": "https://www.sedaily.com/article/20124904?ref=naver",
+     "t": "2026-12-10T04:01:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "“살 빠지는 음식 ” 20kg 감량 최희가 아침에 먹는 ‘사과와 달걀’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120901465.html",
+     "t": "2026-12-09T11:33:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "하루 한알, 건강과 맛을 품은 우리 사과",
+     "link": "http://www.wonyesanup.co.kr/news/articleView.html?idxno=66595",
+     "t": "2026-12-09T11:18:00+09:00",
+     "by": "wonyesanup.co.kr"
+    },
+    {
+     "title": "“당뇨 전 단계인데, 과일은 어떻게?”… 사과 너무 좋아하는 사람은?",
+     "link": "https://kormedi.com/?p=2920969",
+     "t": "2026-12-08T19:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "사과에 땅콩버터 대신 ‘이것’ 곁들였더니…혈당 걱정 덜어주는 ‘뜻밖...",
+     "link": "https://www.sedaily.com/article/20123844?ref=naver",
+     "t": "2026-12-07T19:05:00+09:00",
+     "by": "sedaily.com"
+    }
+   ]
+  },
+  {
    "name": "홍삼",
    "kind": "영양제",
    "count": 5,
@@ -791,38 +829,6 @@
      "link": "https://www.etoday.co.kr/news/view/2657629",
      "t": "2026-12-07T10:44:00+09:00",
      "by": "etoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "사과",
-   "kind": "식품·제철",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "“살 빠지는 음식 ” 20kg 감량 최희가 아침에 먹는 ‘사과와 달걀’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120901465.html",
-     "t": "2026-12-09T11:33:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "하루 한알, 건강과 맛을 품은 우리 사과",
-     "link": "http://www.wonyesanup.co.kr/news/articleView.html?idxno=66595",
-     "t": "2026-12-09T11:18:00+09:00",
-     "by": "wonyesanup.co.kr"
-    },
-    {
-     "title": "“당뇨 전 단계인데, 과일은 어떻게?”… 사과 너무 좋아하는 사람은?",
-     "link": "https://kormedi.com/?p=2920969",
-     "t": "2026-12-08T19:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "사과에 땅콩버터 대신 ‘이것’ 곁들였더니…혈당 걱정 덜어주는 ‘뜻밖...",
-     "link": "https://www.sedaily.com/article/20123844?ref=naver",
-     "t": "2026-12-07T19:05:00+09:00",
-     "by": "sedaily.com"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:08:47.249945+09:00",
+ "updated": "2026-12-10T04:10:00.495690+09:00",
  "hot": [
   {
    "name": "싼타페",
@@ -32,20 +32,20 @@
    ]
   },
   {
-   "name": "쏘렌토",
-   "count": 5,
-   "prev": 3,
-   "rise": -34,
+   "name": "모델 Y",
+   "count": 6,
+   "prev": 5,
+   "rise": -29,
    "moto": false,
    "why": [
     "판매 1위"
    ]
   },
   {
-   "name": "모델 Y",
+   "name": "쏘렌토",
    "count": 5,
-   "prev": 5,
-   "rise": -29,
+   "prev": 3,
+   "rise": -34,
    "moto": false,
    "why": [
     "판매 1위"
@@ -60,6 +60,16 @@
    "why": []
   },
   {
+   "name": "스타리아",
+   "count": 3,
+   "prev": 0,
+   "rise": -26,
+   "moto": false,
+   "why": [
+    "출시"
+   ]
+  },
+  {
    "name": "투싼",
    "count": 3,
    "prev": 1,
@@ -70,10 +80,10 @@
    ]
   },
   {
-   "name": "스타리아",
+   "name": "모델 3",
    "count": 2,
    "prev": 0,
-   "rise": -26,
+   "rise": -33,
    "moto": false,
    "why": []
   },
@@ -82,14 +92,6 @@
    "count": 2,
    "prev": 0,
    "rise": -33,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "렉스턴",
-   "count": 2,
-   "prev": 3,
-   "rise": -36,
    "moto": false,
    "why": []
   }
@@ -109,6 +111,14 @@
    "date": "2026-12-08",
    "title": "BMW 코리아, 8년 만에 완전변경 프리미엄 SAV '더 뉴 X5' 국내 출시",
    "link": "https://www.imaeil.com/page/view/2026120810360863353",
+   "moto": false
+  },
+  {
+   "name": "스타리아",
+   "status": "out",
+   "date": "2026-12-10",
+   "title": "현대 차, 일본에 전기 스타리아 출시 …560km 주행으로 법인 시장 공략",
+   "link": "https://www.g-enews.com/view.php?ud=202612092014443952bd56fbc3c_1",
    "moto": false
   },
   {

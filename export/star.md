@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-10 03:08 (한국 시간)
+갱신: 2026-12-10 04:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '216만 유튜버' 곽튜브의 의리…'10년 학폭' 곁 지킨 친구 결혼식 빛냈... (기사 2건) https://news.nate.com/view/20261209n36602
 - 강경준 성 안 따랐다…장신영 아들, 중앙대·동국대 합격증 '화제' (기사 2건) https://news.nate.com/view/20261209n36791
@@ -17,17 +17,21 @@
 - '시그널2' 소년범 조진웅, 100억 위약금 가능성 언급…현직 변호사 "출연 ... (기사 1건) https://news.nate.com/view/20261209n33805
 - "열심히 살게요" 서인영, 구독자 100만에 소복입고 통곡…PD도 오열 (기사 1건) https://news.nate.com/view/20261209n34617
 - "하니·민지, 1년간 뉴진스 활동 참여 거듭 요청"…'2인조 개편' 발표 속 ... (기사 2건) https://news.nate.com/view/20261209n30050
-- "아줌마가 길 막아줄게" 성범죄 위기 중학생 구한 여배우…20년만 미담 공... (기사 1건) https://news.nate.com/view/20261209n02800
-- 장혁, 촬영 중 '다이너마이트 폭발' 사고…"죽었다고 생각" [유퀴즈] (기사 1건) https://news.nate.com/view/20261209n37180
-- '비정상회담' 출연자, 12년 만에 한국 떠나며 큰절…"날 두 팔 벌려 맞아준... (기사 1건) https://news.nate.com/view/20261209n29431
-- '만취 운전' 이용규 징역 구형 날, ♥유하나 눈치 없이 맥주잔 인증 '시끌' (기사 1건) https://news.nate.com/view/20261209n29364
+- "얼굴에 너무 손댄 듯" 38세 엠마 스톤, 얼마나 달라졌길래…또 성형 ... (기사 1건) https://news.nate.com/view/20261209n30200
+- 정형돈, 美서 ♥한유라 대상포진 걸려 병원 갔는데…10분 진료비만 60만원 (기사 1건) https://news.nate.com/view/20261209n34228
+- "목란 평가하는 홍콩반점"…'흑백3' 이연복·백종원 구도에 '뼈 때리는 댓... (기사 1건) https://news.nate.com/view/20261209n32742
+- 혜리, 변우석과 'AAA 2026'서 장난기 폭발…"왜 이렇게 귀여워" (기사 1건) https://news.nate.com/view/20261209n22379
 
 ## 최근 연예 기사
+- 시즌제 만든다면 '굿파트너2'처럼… 완성도·재미 다 잡았다[별의별리뷰] (이데일리) https://news.google.com/rss/articles/CBMigAFBVV95cUxPVmJnQ2s1QWR2TTQ0R3Vidmk3NGFwa2dENGdfYVFsOGtrRWg0R2Q5cnRkeDVkUWhacGJiMTRFczEzR3Vzcy1oV0NWdXJYYUVCM2ZlaGsteUFzeHRIN3V4Y3hCQkhLX3N5Mjh3bHhpbng2RnRyUmUxb1pUTFV6SU1sVg?oc=5
+- 변우석이 먼저 다가갔다…'AAA'서 김혜윤과 다정한 귓속말 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBzcDRSUkVLbG1TOTloOTFfaVNaemhyYnhoNUlUdXJyU2JhYkE0YXJEU1QwanZObmI4R3NkbHB6TkExRG1MZmJBNXR5WUxvekdvNTNhSENsZi1ubWxERTNxSnBsNzFkcHJLNTlwZHZEUWs1NjjSAXhBVV95cUxOYUM3Q1dwSnNZQkRnQlBpcDd4Y2RnVV9SV2JieE1tcWNYY244cWpUVGlrUzNfRndOdTl6T2Q0SUlyLXFrLXp1d3FWLV9uLTBJYVN5R1BfNlZnaUh1WHhHMzV5UW11R3ptLWo2YlN2OW1RRW42bDlRM2M?oc=5
+- '와' KIA 겹경사! 5년 열애 김시훈 포함 '무려' 5명 품절남된다 (스타뉴스) https://news.google.com/rss/articles/CBMidkFVX3lxTE1BNzE2V2hnMnEwLUhoUWRPZFhEZVZYODYtOFVvWHNHb0FRMWtUM3NnbWZmbXJaR3pTMjVjdmdCNEROYTFlZE1JLXljQWI0Q0hRN1pVMi1WY29XazNXUjczVUdrQWdDdm9ObVNvcXlZT2otckliMUE?oc=5
+- 박진영, ‘유 퀴즈’서 ‘100일의 거짓말’ 촬영 소회 “여전히 갓세븐이고 아이돌” (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE5Ec3NFNWNCY1l0dExfYy14bUl2d2ZhR2ZwZ3Z5RXY1NWszVTlLTXV0cG5GTFRNenlSMzJFSE1nZlBxR3A1NE5pbXhoendyLTU3U1MxT21PUEozSnRkcS13SzI4YUpic3praWV0TTNn?oc=5
+- 《14 Juillet》에서 어려운 결정을 앞둔 시장 역의 알렉산드라 라미 (Sortir à Paris) https://news.google.com/rss/articles/CBMilgJBVV95cUxPRkw0UWhVQ3B3dDB1X3QycFVEVGJUQ01VMXhuV2YtQzYwbzZQRVNHRTdiT3VDNkhjRWtXRGlhRjVOUGx6Q281UGNfOElfZy10Q1pHTzFUbURlNzhLbVpObk9mcHR0STlETVBseFY3MmJYMVJqd0I2dncyV005OHVLM2xrLUR5ZDF6RmJYVzRNNjIzTlFtaGJQaXBxU2tsU0pabzFGaE03ZXRoRVNpYnd4WUNPMUxfdTNzdXN0M2NoRkxETHhXY2dZV2ZpYmRaTXp4NWFPWnJwOHhvZlI2MDdqYzliNmE0MjJSODlrQ3VTN0VjT2pXeEJ2S1hYWU45dzB0dFpKN1YwZHZpTF93OGc1NlFYNEc2UQ?oc=5
 - 한화 공식 발표! `전격 컴백` 레전드 장종훈 또 희소식 전했다, 장남 결혼한다 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE52VktROUIxY3JBMGZBOWxoZHBwUHA4OXBXdEYyNXV4TTIxZXdnSVFyd3NUWDRQTmNXa3FLOFEwWlU2cVFJVldqNFpBcVp0ODM4aE1xWVU2d3VySUs0MktfYk1Qa0pyZw?oc=5
 - '라스' 심진화 "좋아하는 연예인 만나 상처받아…불편한 티 내" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hblljYndhY1JnTXFPaURyTlpNYURJQ3RlQVNfLVVpMHV5cFQwZHdHVm10Mmw0WXZvcmpXcU94TGhjemFVR2lzeUh5RVBhS3FMWWlMWnBfeHpYOERNdjR6OQ?oc=5
 - 조진웅, 이번엔 ‘100억 위약금설’…드라마는 돌아왔지만 책임은 끝났을까 (데일리25) https://news.google.com/rss/articles/CBMibkFVX3lxTE9lal84Mzd2cWU4VFM5TTFyMzJhTTVPSHJydGkzRVNLbzRLLXVKWTVKelRUWFYyN0tBMWtkcG02OUh1ZHR0YTZ0Y1QxZnNRSS1MV2laMzNCOGd2YnFBajE5NnRSSkNabVlObnN1OFJ3?oc=5
 - 100만불 상금 건 실제 폴아웃 리얼리티 예능, 예고편 공개 (게임메카) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEalI5emtwZE45S0F3MmRZWUdDMXdmWU1EUWFMd3p6QzZNd1A0bWwxY3c0UkNlRUp1ek1xZVRnQmdKX1VsWnpRRlBtVExNVlRoMGNfMHB0TThCNjjSAVtBVV95cUxQRGpSOXprcGROOUtBdzJkWVlHQzF3ZllNRFFhTHd6ekM2TXdQNG1sMWN3NFJDZUVKdXpNcWVUZ0JnSl9VbFp6UUZQbVRMTVZUaDBjXzBwdE04QjY4?oc=5
-- 변우석이 먼저 다가갔다…'AAA'서 김혜윤과 다정한 귓속말 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBzcDRSUkVLbG1TOTloOTFfaVNaemhyYnhoNUlUdXJyU2JhYkE0YXJEU1QwanZObmI4R3NkbHB6TkExRG1MZmJBNXR5WUxvekdvNTNhSENsZi1ubWxERTNxSnBsNzFkcHJLNTlwZHZEUWs1NjjSAXhBVV95cUxOYUM3Q1dwSnNZQkRnQlBpcDd4Y2RnVV9SV2JieE1tcWNYY244cWpUVGlrUzNfRndOdTl6T2Q0SUlyLXFrLXp1d3FWLV9uLTBJYVN5R1BfNlZnaUh1WHhHMzV5UW11R3ptLWo2YlN2OW1RRW42bDlRM2M?oc=5
 - 오바마의 영상 제작사, 사우스 오브 미드나이트 드라마 제작 (게임메카) https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uM1ZlbDFWUjdEZjdJMkFtaFI3U1hNcVhZS1lld1ZBbGxoNzBLNnRjQVRLRkt1NmhHRGRqYUJncm04OUIzMkVxT3pWMWJTUFY4WHVhQ0tWRkk?oc=5
 - ‘대탈출: 도시괴담’, 공개 첫 주 티빙 1위, 3·4회서 반복 공간 탈출 미션 전개 (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE1RR25DM2pTajVoeGpIZTRvVG9vOG1TMVV1SnlVbDBXQ0g2bjJ4b093T1p0Q29DZTlvbml1dTVVNS1IdWgtSjljd3psSzVnR3JDR3Q3UkRBYXRPR3RIVEVTRkZTV1RLOWFfOTRwTURn?oc=5
 - 고현정·김원훈, JTBC 새 예능 ‘최애로그’로 호흡, 내년 상반기 방송 (www.frame-less.co.kr) https://news.google.com/rss/articles/CBMibkFVX3lxTE9XbkREYmtzZndsUFd2bTZ6OEdIQ2MtMW5LSFhrbkNtTGxpamF2RDltOUNQbEFwR2p1VnNCak5FZk1wUE96bEdzLXF0VTJmeE1JSUxURWZrTmxFVXNaMHBIcVFKc05aalQ1ZThRSHRB?oc=5
@@ -49,7 +53,3 @@
 - [연예리포트] 스트레이 키즈 고척돔 예매·두번째 시그널 5.9%·폭설 113만 돌파 (강릉뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE1rWENjTnpBbUswc2x4c2hnamhmbzdhQXJRTm1MRnNkQXVPU3FJWm5vYmhUbmpUcGpGeHRhSW1kMkFnSUx4QUpIUGNhUF9sVWowTGpZNnZCdzMyd0g5aUJRNmJhSnZSMEphdGUyOEEzRQ?oc=5
 - 로맨스의 설렘은 어디로...넷플릭스 드라마 '오만과 편견' (아이즈(ize)) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DX2NVNjVRTlhGQnVmRWFvcFVyMUEwZTUxOThkajlBcFRJUEVzaVpRUTh3d2hleFRFNHF6cjlhWHB5WVFuU2N2UFJBVEVleXlRMVdsRDN0Y015TFplejgwYURXSTZsd9IBakFVX3lxTE5yd0xQT21IZ0otaHF6ZXl0NTBGOUk2MUlGV3Z2Tm5RME1MWHhjcmx6VG5JRmI2ckItd3ZJTFA3RnpiXzhNOHE2RzN4Q3RNUEl3VGRCUEc5X0tPUEFUdUFDN2NnQTNCRzd6QWc?oc=5
 - '슈돌' 곽튜브 "아내는 내 이상형…첫눈에 결혼할 줄 알았다" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RZXAwdng5UF9kX0Rnb0stbjB3eUEweGtvMHhwV3dZY2N3blZBNUZfU3pRYUNISTQxX29NSm5ZaWZFbTliTlgxZUZBQUwwdjdJc0xSelJiM0NjczcxbXNzRQ?oc=5
-- [포토] 정호연, '호프' 넷플 공개날 '바미기르' 눈물 포스 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JaGI0dXh3VTFLZ1FmZURITUNOOUZDdW43OTY0eUczbXdXeTJCSFZNZmNJbWhKSEM4WWdpUENwaUpoYWRkWmFBNUV1WTA3aEVOeUJSUE5HeHlkZmVvRk95SA?oc=5
-- 곽튜브 "子, 기차서 너무 순해…여행 유튜버 해야 하나?" (슈돌) (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Wenk0MzBMX1lrVEJpaUR5NmtRc3Q5WDVwdWMwczkxTGhkNDBRNVZPbENybjNEZVdhUjltZmRWT0QxUDZXa29wM3I1VjU4eVN2RzBxd0tmcGJJcEI2Z0I0cg?oc=5
-- 이재, 9년 열애 끝 결혼하더니…뉴욕 트리 앞 ‘영화 같은 투샷’ 공개 (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TckpvbExlVU1rQkVneF83UlI5dGF6eEpwVEFtNGJSblRBRnF3TXdOX3lHV0VYR3hyeTlJUUJ6T0VhN2owUGMxZVZVdl95eEJHcVoxcmJsOWl4dHE3U1Ita2ln?oc=5
-- 비행기 영재 박하준, 대학 전공 항공역학·고난도 계산 척척 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE4tc21RM1dWWWRTckdRRzhjcFZfUm9veEVnSTZhS1hvM3Z2U1B5cDBtME1jNDlnd1A2ZmhxZlZTUFNMZkVtT0ZIZDZVQTM4eVNHNnZvUkVxZHNWWUxzQzlFbFNJQkRoVVZVT0VRWEJR?oc=5

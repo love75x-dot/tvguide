@@ -1,13 +1,13 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-10 03:08 (한국 시간)
+갱신: 2026-12-10 04:10 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 160건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
 - **구자욱** (야구, 기사 92건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
-- **안세영** (기타 종목, 기사 55건) · 많이 다룬 방향: 경기 결과
-- **손흥민** (축구, 기사 48건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **안세영** (기타 종목, 기사 56건) · 많이 다룬 방향: 경기 결과
+- **손흥민** (축구, 기사 49건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
 - **김도영** (야구, 기사 45건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **이강인** (축구, 기사 39건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **김민재** (축구, 기사 28건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과
+- **김민재** (축구, 기사 29건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
 - **KBO** (야구, 기사 11건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **쇼트트랙** (기타 종목, 기사 10건) · 많이 다룬 방향: 대표팀
 - **강백호** (야구, 기사 8건) · 많이 다룬 방향: 경기 결과, 이적·계약
@@ -22,10 +22,10 @@
    - '1부 승격 삼세번 도전' 이랜드 김도균 감독 "의도대로 흘러간 경기 나... https://www.xportsnews.com/article/2227596
    - [ K리그 ] 광주FC, 서울 이랜드와 승강 PO 1차전 1-1 무승부...12일 최종전... https://www.gukjenews.com/news/articleView.html?idxno=3777492
    - 선제골 지키지 못한 이랜드… 김도균 감독 “2차전은 똑같은 상황” https://www.sportsworldi.com/newsView/20261209519754
-2. **SOOP** (언론사 19곳)
+2. **SOOP** (언론사 20곳)
+   - '3G 연속 풀 세트 투혼' OK저축은행, 삼성화재에 대역전승…女 SOOP도 감... https://www.nocutnews.co.kr/news/6619698?utm_source=naver&utm_medium=article&utm_campaign=20261210031508
    - SOOP 수퍼스, 정관장 잡고 창단 두 번째 승리 http://www.jndn.com/article.php?aid=1796832058444726189
    - [인터뷰] "팀훈련 못해 모교서 혼자 훈련했었다"…사령탑 극찬받은 SOOP... https://www.sportschosun.com/volleyball/2026-12-09/202612090100060490004635
-   - '러셀 38점' OK저축은행, 삼성화재 제압…SOOP 창단 첫 원정 승 http://www.yonhapnewstv.co.kr/news/MYH20261209233603pEU
 3. **광주** (언론사 22곳)
    - 광주 후반기 상승세 어디로…이정규 감독 "1차전 무승부 아예 만족 못 해... https://www.xportsnews.com/article/2227595
    - 승강PO 운명은 2차전에서…서울E·광주 무승부 http://www.yonhapnewstv.co.kr/news/MYH20261209233339vni
@@ -35,15 +35,20 @@
    - 광주 후반기 상승세 어디로…이정규 감독 "1차전 무승부 아예 만족 못 해... https://www.xportsnews.com/article/2227595
    - [ K리그 ] 광주FC, 서울 이랜드와 승강 PO 1차전 1-1 무승부...12일 최종전... https://www.gukjenews.com/news/articleView.html?idxno=3777492
 5. **안세영** (언론사 20곳)
+   - 미쳤다, 안세영 ! 72승1패 승률 98.6% 경이로운 숫자...이제 단 4승이면 역... http://www.osen.co.kr/article/G1112921244
    - "야마구치, 안세영 없는 대회서 우승했잖아"…BWF 중계진 '뼈 때리는 지... https://www.xportsnews.com/article/2227605
    - 안세영 56연승 https://www.chosun.com/sports/sports_general/2026/12/10/3AMIBSQLO5HHHIBNEL6RLEN36U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - 안세영만 있는 게 아니다! '73전 72승' 여제의 무한질주→라켓 부서져도... https://www.spotvnews.co.kr/news/articleView.html?idxno=1024517
 6. **K리그** (언론사 20곳)
    - '1골 1도움' 엄원상, K리그 1 38라운드 MVP 선정 http://www.yonhapnewstv.co.kr/news/MYH20261209233516UYh
    - K리그 1 광주, 2부 서울E와 승강PO 1-1 비겨 https://www.yna.co.kr/view/PYH20261209218400007?input=1196m
    - K리그 2 안산, 최문식 감독과 1년 만에 동행 마무리 https://www.newsis.com/view/NISX20261209_0003902739
 
 ## 최근 24시간 스포츠 소식
+- 손흥민 깜짝 발언! 최악의 한해였나…"2026년 생각하면 아쉬운 순간만 ... (xportsnews.com) https://www.xportsnews.com/article/2227636
+- 미쳤다, 안세영 ! 72승1패 승률 98.6% 경이로운 숫자...이제 단 4승이면 역... (osen.co.kr) http://www.osen.co.kr/article/G1112921244
+- '뮌헨 5실점 패배' 김민재 '충격' 혹평! '레전드 CB' 출신 전문가 "허술... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120922021588080
+- [군사·안보 백브리핑] 미 육사-해사 ‘밴드 배틀’ 승자는? (voakorea.com) https://www.voakorea.com/a/military-armynavygame-120926/8232972.html
+- '3G 연속 풀 세트 투혼' OK저축은행, 삼성화재에 대역전승…女 SOOP도 감... (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6619698?utm_source=naver&utm_medium=article&utm_campaign=20261210031508
 - '최후의 만찬' 본인 오피셜! '900억 손실' 손흥민 과 극단적 차별 대우…... (sportschosun.com) https://www.sportschosun.com/football/2026-12-09/202612090100059300004554
 - '눈앞에서 989호 골 도둑맞았지만...' 호날두 뜻밖의 반응에 모두가 놀랐... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1731102
 - [오피셜] '설상 첫 올림픽 金메달' 최가온, 한국체육기자연맹 선정 2026년... (xportsnews.com) https://www.xportsnews.com/article/2227522
@@ -69,8 +74,3 @@
 - '역대급' KIA 트레이드 성공작, 왜 사실상 유격수 불가 선언했나…'무주... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-09/202612100100059820004592
 - “재밌네” 박성한, 초대형 연장 계약 소문은 사실무근…내년 FA 최대어... (osen.co.kr) http://www.osen.co.kr/article/G1112921346
 - 구자욱 떠나자 '라이언킹' 회수 이승엽의 심상치 않은 친정 행보…일부... (maniareport.com) https://www.maniareport.com/view.php?ud=20261210011438485991b55a0d56_19
-- 이정후 , 최다득표로 1위! SF '찐사랑' 받았다…'끝까지 포기할 수 없는 ... (xportsnews.com) https://www.xportsnews.com/article/2227599
-- [시사천국] 'AI 민원인'부터 올해의 사자성어 '무치지치'까지…풍자 만... (cpbc.co.kr) https://news.cpbc.co.kr/article/1177604?division=NAVER
-- '롯데行' 페덱, 삼성 말고도 韓여러팀 접촉있었다…영입전 비화→" KBO 제... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-10/202612100100060780004652
-- 정정용도 못 끊은 전북 감독 잔혹사 (kmib.co.kr) https://www.kmib.co.kr/article/20261209502427
-- 쾅·쾅·쾅… NBA 향한 눈도장 (kmib.co.kr) https://www.kmib.co.kr/article/20261209502430

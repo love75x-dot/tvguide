@@ -1,10 +1,10 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-10 03:08 (한국 시간)
+갱신: 2026-12-10 04:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **6G** (언론사 39곳)
+   - "韓 통신산업 재도약 기회… 글로벌 6G 협력 허브 도전장" https://www.mt.co.kr/tech/2026/12/10/2026120919260084466
    - LG유플러스, 6G·AI 융합 기술 공개…LG전자·엔비디아와 피지컬 AI 협력 https://www.webeconomy.co.kr/news/articleView.html?idxno=2409442
    - 인텔리안테크, 6G 위성통신 핵심 인프라 기술 공개 https://www.koit.co.kr/news/articleView.html?idxno=210365
-   - SK텔레콤, AI-RAN 기반 피지컬 AI 기술 공개…6G 핵심 기술 전시 https://www.lawissue.co.kr/view.php?ud=202612091915318210204ead0791_12
 2. **해동기술상 수상** (언론사 16곳)
    - LG이노텍, 문혁수 사장 해동기술상 수상…광학·반도체 기판 기술 혁신... http://www.popcornnews.net/news/articleView.html?idxno=143487
    - 문혁수 LG이노텍 사장, 해동기술상 수상 … 전자부품 기술혁신 공로 http://www.worktoday.co.kr/news/articleView.html?idxno=93519
@@ -30,15 +30,16 @@
 - **싼타페** 기사 21건 · 출시
 - **X5** 기사 13건 · 출시
 - **넥쏘** 기사 7건 · 판매 1위
+- **모델 Y** 기사 6건 · 판매 1위
 - **쏘렌토** 기사 5건 · 판매 1위
-- **모델 Y** 기사 5건 · 판매 1위
 - **스포티지** 기사 4건
+- **스타리아** 기사 3건 · 출시
 - **투싼** 기사 3건 · 판매 1위
-- **스타리아** 기사 2건
 
 ## 출시 달력
 - 싼타페: out 2026-12-07 — [ 신차 공개] BMW ‘더 뉴 X5’ 국내 출시 ·현대차 ‘더 뉴 싼타페’ 티저...
 - X5: out 2026-12-08 — BMW 코리아, 8년 만에 완전변경 프리미엄 SAV '더 뉴 X5' 국내 출시
+- 스타리아: out 2026-12-10 — 현대 차, 일본에 전기 스타리아 출시 …560km 주행으로 법인 시장 공략
 - GV90: tbd  — 제네시스, GV90 미국 출시 앞두고 뉴욕 공략⋯한국적 럭셔리 전면에
 
 ## 지금 오토바이 이슈
@@ -48,32 +49,38 @@
    - HR그룹, 배달 라이더 채널 ‘에이치알 라이더’ 개설… 운영 지역 확대 https://www.sentv.co.kr/article/view/sentv202612080196
 
 ## 지금 IT 이슈
-1. **사이버 공격** (언론사 25곳)
+1. **사이버 공격** (언론사 26곳)
+   - LG엔솔, 글로벌 공장 15곳 모두 생산 재개…사이버 공격 사흘 만 https://www.kukinews.com/article/view/kuk202612090258?mtm_campaign=naver
    - LG엔솔 글로벌 공장 15곳 생산 재개 … 사이버 공격에 87시간 셧다운 http://www.worktoday.co.kr/news/articleView.html?idxno=93537
    - LG엔솔, 사이버 공격에 멈췄던 글로벌 공장 15곳 모두 재가동 https://www.newsway.co.kr/news/view?ud=2026121000003679579
-   - 사이버 공격에 멈췄던 LG엔솔…87시간 만에 국내외 생산시설 전면 재가... https://www.industrynews.co.kr/news/articleView.html?idxno=91201
-2. **해킹** (언론사 44곳)
+2. **LG엔솔** (언론사 36곳)
+   - LG엔솔, 글로벌 공장 15곳 모두 생산 재개…사이버 공격 사흘 만 https://www.kukinews.com/article/view/kuk202612090258?mtm_campaign=naver
+   - LG엔솔, 셧다운 87시간만에 글로벌 공장 15곳 모두 재가동 https://www.livebiz.today/news/articleView.html?idxno=207443
+   - LG엔솔, 해킹→생산 중단 87시간만 재가동 https://www.topstarnews.net/news/articleView.html?idxno=16297630
+3. **해킹** (언론사 43곳)
    - 원격접속 솔루션 팀뷰어, 위험도 10점 만점 해킹 취약점 발견…긴급 패... https://www.dailysecu.com/news/articleView.html?idxno=210122
    - 인증 없이 웹서버 해킹 가능한 MS 닷넷 취약점 …위험도 9.8 https://www.dailysecu.com/news/articleView.html?idxno=210121
    - 개인정보 위, 해킹 대응 예산 삭감 논란에 해명…"사고 대응에 119억원 투... https://www.dailysecu.com/news/articleView.html?idxno=210118
-3. **유출** (언론사 34곳)
+4. **유출** (언론사 31곳)
    - 극동대학교 해킹 피해…학생역량강화시스템 개인정보 유출 정황 확인 https://www.dailysecu.com/news/articleView.html?idxno=210117
    - 순천제일대 430명 개인정보 유출 .."보안 강화" https://ysmbc.co.kr/NewsArticle/1549531
    - 대만 생명보험사 2곳 해킹으로 고객정보 54만 5천여 유출 https://imnews.imbc.com/news/2026/world/article/6872188_36925.html
-4. **공장** (언론사 30곳)
-   - LG엔솔, 셧다운 87시간만에 글로벌 공장 15곳 모두 재가동 https://www.livebiz.today/news/articleView.html?idxno=207443
-   - LG에너지솔루션, 멈춘 지 87시간 만에 15개 공장 전부 가동…침입 경로... https://www.wikitree.co.kr/articles/1181900
-   - LG엔솔 글로벌 공장 15곳 생산 재개 … 사이버 공격에 87시간 셧다운 http://www.worktoday.co.kr/news/articleView.html?idxno=93537
-5. **글로벌** (언론사 27곳)
-   - 넷마블 진성건, K-콘텐츠 글로벌 확장 공로로 대통령표창 받았다 https://www.gametoc.co.kr/news/articleView.html?idxno=113889
-   - LG엔솔, 셧다운 87시간만에 글로벌 공장 15곳 모두 재가동 https://www.livebiz.today/news/articleView.html?idxno=207443
-   - 10월 해킹 에 12월 먹통까지…글로벌 200개 항공사 묶인 '아마데우스 리... https://www.financialpost.co.kr/news/articleView.html?idxno=305972
-6. **보안** (언론사 24곳)
+5. **보안** (언론사 26곳)
+   - HP, 에이전틱 AI 보안 향상 기능 '울프 포 AI' 공개 https://zdnet.co.kr/view/?no=20261210002404
+   - [HP AI 전략] AI 에이전트 격리부터 프린터 위협 탐지까지…“ 보안 영역... https://www.etnews.com/20261209000291
    - SAP 기업 핵심 업무시스템서 보안 취약점 7건…ERP 운영기업 긴급 점검 https://www.dailysecu.com/news/articleView.html?idxno=210123
-   - KISA, MS 보안 취약점 1329개 목록 공개…윈도우·쉐어포인트 등 긴급 패... https://www.dailysecu.com/news/articleView.html?idxno=210120
-   - LG엔솔 전 세계 공장 재가동…" 보안 체계 지속 강화" https://www.news1.kr/industry/general-industry/6381805
+6. **반도체** (언론사 22곳)
+   - [HP AI 전략] HP, 메모리 '장기공급계약' 전환…中 반도체 조달도 검토 https://www.etnews.com/20261209000303
+   - 마이크론 10% 폭등…美 반도체 법 자사주 매입 제한 2년 만에 해제 https://www.news1.kr/world/international-economy/6381830
+   - [심층분석] AI 인프라 투자가 실적 성장 이끈다… 반도체 ·전력기기 핵심... https://www.thefairnews.co.kr/news/articleView.html?idxno=97108
 
 ## 최근 자동차·오토바이 소식
+- 머스크 “테슬라 FSD V15, 승객 하차 뒤 차량 단독 귀가 가능” (g-enews.com) https://www.g-enews.com/view.php?ud=2026121000131959659a1f309431_1
+- 테슬라, 구형 모델3·모델Y에도 그록 탑재…연말 AI 기능 확대 (g-enews.com) https://www.g-enews.com/view.php?ud=2026120923001149249a1f309431_1
+- "韓 통신산업 재도약 기회… 글로벌 6G 협력 허브 도전장" (mt.co.kr) https://www.mt.co.kr/tech/2026/12/10/2026120919260084466
+- 현대차 체코 공장서 나온 관세 경고…유럽 공급망에 한국 포함 촉구 (g-enews.com) https://www.g-enews.com/view.php?ud=2026120920382882572bd56fbc3c_1
+- EU, 한국 자동차 부품 등 ‘유럽산’ 인정에 이견…합의 불발 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734812&ref=A
+- 현대 차, 일본에 전기 스타리아 출시 …560km 주행으로 법인 시장 공략 (g-enews.com) https://www.g-enews.com/view.php?ud=202612092014443952bd56fbc3c_1
 - EU회원국, 韓부품 등 '메이드 인 유럽' 인정에 이견…합의 불발 (yna.co.kr) https://www.yna.co.kr/view/AKR20261210004700098?input=1195m
 - 타란티노의 백년 극장부터 123년 화과자점까지… 할리우드 너머의 LA (kmib.co.kr) https://www.kmib.co.kr/article/20261209502461
 - EU “통상 위협에 신속 반격”…미·중 겨냥 ‘킬 스위치’ 도입 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734796&ref=A
@@ -88,31 +95,25 @@
 - 철근 묶는 AI 로봇-차세대 반도체… K산업, 기술로 미래 연다 (donga.com) https://www.donga.com/news/Economy/article/all/20261209/135171147/2
 - [단독]LG전자, 실리콘밸리에 해외 첫 로봇 전진기지… 북미시장 공략 (donga.com) https://www.donga.com/news/Economy/article/all/20261209/135172146/2
 - EU, 美G20 계기 中과 정상회의 추진…중국산 제품 수입 급증 논의 (news1.kr) https://www.news1.kr/world/europe/6381819
-- [사설] 美 이어 EU도 車 환경규제 완화, 우리만 가속페달 밟나 (sedaily.com) https://www.sedaily.com/article/20124911?ref=naver
-- [사설] 안보실장 방미, 꽉 막힌 통상·안보 협의 돌파구 되길 (sedaily.com) https://www.sedaily.com/article/20124913?ref=naver
-- [확대경] 차량 에 남은 정보의 조각을 찾지 않은 국과수 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261202500753
-- [기자의 시각] 내 집 앞까지 오는 ‘유령 라이더’ (chosun.com) https://www.chosun.com/opinion/journalist_view/2026/12/09/VDN23CHILJDADLP4UKM6JUCPJE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- EU, 中과 장기 무역전쟁 대비…'킬 스위치' 도입 추진 (newsis.com) https://www.newsis.com/view/NISX20261209_0003902763
-- [ 현대 차기아] 넥쏘 1회 충전 1468.950㎞ 주행·기네스 세계기록 달성…P... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2409336
 
 ## 최근 IT 소식
-- 키미 K3.1 Pro, 모의 해킹서 미토스 5와 대등…오픈웨이트가 폐쇄형 공격... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181910
-- 에스투더블유, AI 모의해킹 플랫폼 ‘아트라(ARTRA)’ 출시 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612100248003?pt=nv
-- 검 대신 북을 두드려 싸운다! 샤머니즘 메트로이드바니아 '더 샤먼스 아... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=228805
-- 메타, 왓츠앱서 경쟁사 AI 막았나…英 경쟁당국 조사 착수 (yna.co.kr) https://www.yna.co.kr/view/AKR20261210004500085?input=1195m
-- [편의점 브리핑] GS25 셰프 도시락·세븐일레븐 헬로키티 굿즈·이마트2... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82461
-- CNBC " AI 업계의 '엄청난 자율규제' 시대 끝났다"…정부 규제 요구 커지... (newspim.com) https://www.newspim.com/news/view/20261210000013
-- 피즈글리스튜디오 '체이싱: 칼레이도라이더', 포켓 게이머 어워드 2027 '... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=228804
-- 폭풍우 휩쓸고 간 파라과이서 11명 사망…30일 간 비상사태 선포 (news1.kr) https://www.news1.kr/world/latin-america/6381827
-- AI 시대 ‘사람 찐 경험’ 발굴… 매달 창작자에 13억 쏜 네이버 (kmib.co.kr) https://www.kmib.co.kr/article/20261209502508
-- 워런 "AI가 토스터보다 규제 덜 받아"…AI 기업 겨눈다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01154566645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 메타 뮤즈, EU 성인에 열렸다…AI 안경엔 ‘몇 달 안에’ 탑재, 요금은 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181908
-- 넷마블 진성건, K-콘텐츠 글로벌 확장 공로로 대통령표창 받았다 (gametoc.co.kr) https://www.gametoc.co.kr/news/articleView.html?idxno=113889
-- SAP 기업 핵심 업무시스템서 보안 취약점 7건…ERP 운영기업 긴급 점검 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210123
-- 원격접속 솔루션 팀뷰어, 위험도 10점 만점 해킹 취약점 발견…긴급 패... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210122
-- 다시 깨어난 '도깨비(DokeV)'… 펄어비스, 16일 신규 게임 플레이 공개 예... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=228799
-- 인증 없이 웹서버 해킹 가능한 MS 닷넷 취약점 …위험도 9.8 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210121
-- 구글 제미나이 에이전트, 이메일 가진 AI 동료 ‘미니’ 투입…늘려도 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181907
-- KISA, MS 보안 취약점 1329개 목록 공개…윈도우·쉐어포인트 등 긴급 패... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210120
-- 유비소프트의 신작 , 유비소프트를 '저격'하다 (inven.co.kr) https://www.inven.co.kr/webzine/news/?news=324391
-- LG엔솔, 셧다운 87시간만에 글로벌 공장 15곳 모두 재가동 (livebiz.today) https://www.livebiz.today/news/articleView.html?idxno=207443
+- 구글 "누구나 '제미나이 에이전트' 사용"…맞춤형 '미니'도 출시 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000351828?division=NAVER
+- HP, 문서 출력·스캔에 AI 결합한 기업용 복합기 3종 출시 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261210002225
+- 제타체인 ZETA, 솔라나 이전 앞두고 24시간 139% 급등…선물 미결제약정... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181913
+- 인천대, 조지아 장관 접견·재창업기업 협약·중대재해 모의훈련 실시 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=731379
+- HP, 에이전틱 AI 보안 향상 기능 '울프 포 AI' 공개 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261210002404
+- 엔비디아 B300 서버, 美 데이터센터 우선 공급…해외 고객 주문 밀려 (g-enews.com) https://www.g-enews.com/view.php?ud=2026120923221572979a1f309431_1
+- 주사위 포커 로그라이트 '프리즈 기브 미 666' 체험판 공개 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785214
+- HP, 기업 환경 고려한 차세대 AI PC 신제품 공개 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261210001952
+- 코딩의 종말, 판단과 책임의 부상 [IT 로그인] (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60434
+- 테슬라, 구형 모델3·모델Y에도 그록 탑재…연말 AI 기능 확대 (g-enews.com) https://www.g-enews.com/view.php?ud=2026120923001149249a1f309431_1
+- 스페이스X 스타링크, 헝가리서 일반 휴대전화 직접 연결 시험 추진 (g-enews.com) https://www.g-enews.com/view.php?ud=2026120922582666829a1f309431_1
+- "과징금 과하다" 개인정보 위 상대 취소訴 1조원 육박 (mt.co.kr) https://www.mt.co.kr/tech/2026/12/10/2026120919260171281
+- 메모리 'AI 쏠림'에… 폰· PC 공급 '비상' (mt.co.kr) https://www.mt.co.kr/industry/2026/12/10/2026120919260972911
+- "성과급 꽂히면 집 산다" 삼전 직원들 줄줄이 대기...경기남부 '딴세상... (mt.co.kr) https://www.mt.co.kr/estate/2026/12/10/2026120919552945988
+- 英, 뮤즈 위해 왓츠앱서 경쟁 AI 에이전트 차단 우려 메타 조사 (news1.kr) https://www.news1.kr/world/europe/6381834
+- 연금술 사고가 났다, 마을 복구하자! '헤이븐크래프트' 출시 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785224
+- 결말 담은 '진격의 거인 3' 게임 출시 , 평가 '대체로 긍정적' (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785226
+- 구멍에서 튀어나오는 괴물 군단 막는 디펜스 '마르' 출시 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785225
+- 메타, 왓츠앱서 경쟁사 AI 막았나...영국 경쟁 당국 조사 (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612100347200655
+- [HP AI 전략] HP, 에이전틱 AI 시대 맞춰 PC 재편…기업용 PC 교체 수요 ... (etnews.com) https://www.etnews.com/20261209000289

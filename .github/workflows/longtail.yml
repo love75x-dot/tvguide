@@ -4,9 +4,6 @@ on:
   schedule:
     - cron: "30 21 * * *"   # 매일 한국 시간 오전 6시 30분 (황금 키워드 다음)
   workflow_dispatch:
-  push:                     # 미리보기용 첫 수집 (합치기 전에 지움)
-    branches: [claude/project-thread-tsalaz]
-    paths: [golden/longtail.py, golden/longtail_seeds.json, .github/workflows/longtail.yml]
 
 permissions:
   contents: write
@@ -41,7 +38,7 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "롱테일 키워드 갱신 $(TZ=Asia/Seoul date '+%Y-%m-%d')"
           for i in 1 2 3 4 5; do
-            git pull --rebase && git push && exit 0
+            git pull --rebase -X theirs && git push && exit 0   # 겹치면 방금 만든 결과를 남김
             sleep 10
           done
           exit 1

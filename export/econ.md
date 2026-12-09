@@ -1,85 +1,82 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-09 21:09 (한국 시간)
+갱신: 2026-12-09 22:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 50곳)
-   - 철도 노조, 코레일과 본교섭 재개…파업 여부 '분수령' https://www.news1.kr/realestate/general/6381774
-   - [사설] 관광객 몰리는 평택항, 시급한 도심 연결 교통망 확충 https://www.kyeongin.com/article/1776383
-   - [리포트]서대전역 고속· 광역 ·도시 철도 지나⋯" 철도 거점으로" https://tjmbc.co.kr/NewsArticle/878023
-2. **부동산 호재** (언론사 16곳)
+1. **도로·교통·철도 호재** (언론사 49곳)
+   - 파업 시한 임박 철도 노사, 4차본교섭 재개…결렬 시 내일 오전 9시 총파... https://www.kukinews.com/article/view/kuk202612090257?mtm_campaign=naver
+   - 세종시, 역대 최대 국비 확보· 광역 교통망 확충…남은 과제는 '행정수도... https://www.greened.kr/news/articleView.html?idxno=356989
+   - 천안시, 국비 1조5135억원 확보…'AI 산업·광역 교통망 ' 도시 대전환 속... https://www.greened.kr/news/articleView.html?idxno=356843
+2. **부동산 호재** (언론사 17곳)
+   - 李대통령 “재건축· 재개발 시기 조정해야…‘공공관리 반쯤 강제’ 방... https://www.sedaily.com/article/20124905?ref=naver
+   - 李대통령, ‘알박기·화염병’ 언급하며 “감안해서 정비사업 기간 정해... https://www.mk.co.kr/article/12230374
+   - 李 "재건축· 재개발 공공이 하도록 반쯤 강제하는 방법 연구하자" https://www.ajunews.com/view/20261209213917358
+3. **월급·생활 속 경제** (언론사 17곳)
+   - " 최저임금 업종별 경영 여건 반영해야" https://www.ulsanpress.net/news/articleView.html?idxno=588683
+   - 내년 참전명예수당 월 10만 원 인상 .. 보훈 급여 금 확대 http://andongmbc.co.kr/adboard/NewsView86174
+   - 라] 내년 최저임금 1만 700원.. 노인일자리·청년 지원 확대 http://andongmbc.co.kr/adboard/NewsView86175
+4. **철도** (언론사 35곳)
+   - 파업 시한 임박 철도 노사, 4차본교섭 재개…결렬 시 내일 오전 9시 총파... https://www.kukinews.com/article/view/kuk202612090257?mtm_campaign=naver
+   - 화성시, 철도 노조 파업 땐 병점역·동탄역 등 시내버스 17개 노선 집중배... https://www.thereport.co.kr/news/articleView.html?idxno=94217
+   - 철도 노사 막판 담판에도 이견 여전…시멘트업계도 ‘촉각’ https://www.dailian.co.kr/news/view/1725402/?sc=Naver
+5. **쪽방촌** (언론사 27곳)
+   - 쪽방촌 정비현장 찾은 이 대통령…"삶의 터전 내몰리지 않도록" http://www.yonhapnewstv.co.kr/news/MYH20261209211609mO6
+   - 영등포 쪽방촌 찾은 李대통령 “ 부동산 정책 제1목표, 국민 주거 안정” https://www.kyeonggi.com/article/20261209580649
    - 이 대통령은 쪽방촌으로…“정비사업 확대” 공급 속도 https://www.khan.co.kr/article/202612092108005
-   - 李대통령 " 재개발 시기 통제 필요…'공공관리 반쯤 강제' 연구" https://www.yna.co.kr/view/AKR20261209180100001?input=1195m
-   - 이재명 대통령, 영등포 쪽방촌 찾아 정비사업 점검…“공공 참여 성과로... https://www.kwnews.co.kr/article/20261209501973
-3. **정책브리핑** (언론사 1곳)
-   - 제12차 공공외교위원회 개최 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793035&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 17곳)
-   - 정보통신 부문 엔지니어링 기술자 평균임금 30만5543원 https://www.koit.co.kr/news/articleView.html?idxno=210363
-   - 청주상공회의소 '2026년 연말정산 실무강좌' 개최 http://www.cctimes.kr/news/articleView.html?idxno=941576
-   - 방글라데시 의류 노동자 임금인상 시위 뒤 무차별 보복 ‘칼바람’ https://www.hani.co.kr/arti/international/international_general/1291292.html
-5. **쪽방촌** (언론사 31곳)
-   - 이 대통령은 쪽방촌으로…“정비사업 확대” 공급 속도 https://www.khan.co.kr/article/202612092108005
-   - 쪽방촌 개발 현장 찾은 李 "민간 개발 지연 문제, 관리·통제 방안 마련... https://view.asiae.co.kr/article/2026120920500208419
-   - 李 "쪽방촌 정비사업, 주거안정·공급확대 좋은 모델" https://www.nocutnews.co.kr/news/6619666?utm_source=naver&utm_medium=article&utm_campaign=20261209204504
-6. **철도** (언론사 30곳)
-   - [속보]‘총파업 D-1’ 철도 노사, 본교섭 재개…막판 줄다리기 https://www.khan.co.kr/article/202612092107001
-   - ‘인력 충원’ 진전, ‘교대 근무자 숙소’는 평행선…전국 철도 멈추나 https://www.khan.co.kr/article/202612092058025
-   - 철도 노조, 코레일과 본교섭 재개…파업 여부 '분수령' https://www.news1.kr/realestate/general/6381774
-7. **공급** (언론사 16곳)
+6. **부동산** (언론사 14곳)
+   - 국립공주대, 공간지능 AI로 도시·교통· 부동산 난제 푼다 https://www.m-i.kr/news/articleView.html?idxno=2029186
+   - 영등포 쪽방촌 찾은 李대통령 “ 부동산 정책 제1목표, 국민 주거 안정” https://www.kyeonggi.com/article/20261209580649
+   - 부동산 꺾이자 대기업도 ‘휘청’… 부산 경제 버팀목은? https://busanmbc.co.kr/01_new/new01_view.asp?idx=291841
+7. **공급** (언론사 14곳)
    - 이 대통령은 쪽방촌으로…“정비사업 확대” 공급 속도 https://www.khan.co.kr/article/202612092108005
    - 이 대통령, 쪽방촌 점검…"공급 확대 과정서 주거 불안도" https://www.obsnews.co.kr/news/articleView.html?idxno=1546574
    - 李 “영등포 쪽방촌 정비 사업, 주거안정·주택 공급 확대 달성에 좋은... https://www.donga.com/news/Politics/article/all/20261209/135171965/1
-8. **한준호** (언론사 14곳)
-   - 주진우 "한준호 보좌진, 채용前 990만원 후원"…韓측 "전액 반환"(종합2... https://www.news1.kr/politics/assembly/6381778
-   - [데일리안 오늘뉴스 종합] "한동훈 옆에 세워달라"던 한준호, 의혹 확산... https://www.dailian.co.kr/news/view/1725397/?sc=Naver
-   - 강명구 등 국민의힘 행안위원들, 한준호 사퇴 총공세…"장관 후보직 넘... http://www.weeklytoday.com/news/articleView.html?idxno=805192
-9. **이상일 용인시장** (언론사 7곳)
-   - 이상일 용인시장, 경강선 연장 신규사업 반영 요청 https://www.cnbnews.com/news/articleView.html?idxno=1027438
-   - [현장에 답이 있다]이상일 용인시장, 신축 공동주택 찾아 주민 고충 청... https://www.nspna.com/news/?mode=view&newsid=839900
-   - 이상일 용인시장, 신축 공동주택 찾아 주민 고충 듣고 개선책 모색 http://www.beyondpost.co.kr/view.php?ud=2026120918133533264c878f8fa1_30
-10. **경강선 연장** (언론사 7곳)
+8. **경강선 연장** (언론사 7곳)
+   - 이상일 용인시장, 국토부에 서한…"경강선 연장, 신규사업 반영해야" https://view.asiae.co.kr/article/2026120921162921323
    - 이상일 용인시장, 경강선 연장 신규사업 반영 요청 https://www.cnbnews.com/news/articleView.html?idxno=1027438
    - 이상일 용인특례시장, 경강선 연장 신규사업 반영 촉구…JTX 연계 추진 http://www.hansbiz.co.kr/news/articleView.html?idxno=892350
-   - 이상일 용인특례시장 경강선 연장 신규사업 반영 건의 https://www.newsclaim.co.kr/news/articleView.html?idxno=3086239
+9. **한준호** (언론사 12곳)
+   - 한준호, 5000만원 빌려준 지인 회사 지분도 보유…경영 참여는 부인 https://www.news1.kr/politics/assembly/6381782
+   - 주진우 "한준호 보좌진, 채용前 990만원 후원"…韓측 "전액 반환"(종합2... https://www.news1.kr/politics/assembly/6381778
+   - [데일리안 오늘뉴스 종합] "한동훈 옆에 세워달라"던 한준호, 의혹 확산... https://www.dailian.co.kr/news/view/1725397/?sc=Naver
 
 ## 신청 마감 임박
 - 중랑노인 복지 관, 2027년 노인일자리 참여자 모집…월 29만 원 지급 (마감 2026-12-11) https://www.gukjenews.com/news/articleView.html?idxno=3775988
 - "AI로 세상 바꿀 10대 인재 찾습니다"…선배들의 통 큰 지원 (마감 2026-12-30) https://www.edaily.co.kr/News/Read?newsId=03594886645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 전주시, 공공근로 참여자 85명 모집 (마감 2026-12-31) https://www.pinpointnews.co.kr/news/articleView.html?idxno=512688
 - 금융권, 대학생 창업 공모전 개최·퇴직연금 사업자평가서 우수사업자 ... (마감 2027-01-31) https://www.wsobi.com/news/articleView.html?idxno=400328
+- 성주, 전 군민에 민생안정 지원금 1인당 20만원 (마감 2027-02-05) https://www.idaegu.co.kr/news/articleView.html?idxno=567894
 - 성주군, 전 군민에 민생안정 지원금 20만원 지급…4인 가구 80만원 (마감 2027-02-05) https://biz.heraldcorp.com/article/10964576?ref=naver
 - 성주군, 설 앞두고 전 군민에 민생안정 지원금 20만원 지급 추진 (마감 2027-02-05) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091129277680599
 - 성주군, 내년 설 앞두고 전 군민에 1인당 20만 원 민생안정 지원금 지급 (마감 2027-02-05) https://www.thebk.co.kr/news/articleView.html?idxno=313330
-- 성주군, 재정자립도 11.57%인데 전 군민 20만원…일회성 182억 군비 투입... (마감 2027-02-05) http://www.weeklytoday.com/news/articleView.html?idxno=805162
-- 성주군, 82억 규모 민생 지원금 지급해 골목상권 활력 제고 (마감 2027-02-05) http://www.hansbiz.co.kr/news/articleView.html?idxno=892188
 - 중부4군 공동장사시설 부지 모집 설명회 4개 군 순회 진행 (마감 2027-03-02) http://www.breaknews.com/1257912
 
 ## 최근 24시간 소식
-- 이 대통령은 쪽방촌으로…“정비사업 확대” 공급 속도 (khan.co.kr) https://www.khan.co.kr/article/202612092108005
-- 삼성전자 거래대금 6.7%↓·SK하이닉스 31.8%↓ (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796817724695039276
-- 빚 8억 숨긴 것도 모자라…이혼하자는 아내에게 돌아온 황당한 요구 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181805
-- [속보]코레일 노사 막판 교섭…결렬 땐 10일 오전 9시 총파업 (ikbc.co.kr) https://www.ikbc.co.kr/article/view/kbc202612090089
-- [속보]‘총파업 D-1’ 철도 노사, 본교섭 재개…막판 줄다리기 (khan.co.kr) https://www.khan.co.kr/article/202612092107001
-- 주진우 "한준호 보좌진, 채용前 990만원 후원"…韓측 "전액 반환"(종합2... (news1.kr) https://www.news1.kr/politics/assembly/6381778
-- [데일리안 오늘뉴스 종합] "한동훈 옆에 세워달라"던 한준호, 의혹 확산... (dailian.co.kr) https://www.dailian.co.kr/news/view/1725397/?sc=Naver
-- 이상일 용인시장, 경강선 연장 신규사업 반영 요청 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1027438
-- 李대통령 " 재개발 시기 통제 필요…'공공관리 반쯤 강제' 연구" (yna.co.kr) https://www.yna.co.kr/view/AKR20261209180100001?input=1195m
-- 녹지 많은 서울, 시민이 걷는 길도 푸른가 (lak.co.kr) http://www.lak.co.kr/news/boardview.php?id=24516
-- 부동산 꺾이자 대기업도 ‘휘청’… 부산 경제 버팀목은? (busanmbc.co.kr) https://busanmbc.co.kr/01_new/new01_view.asp?idx=291841
-- 강금실, 이해충돌 논란 일던 대관업체 “폐업 처리했다” (khan.co.kr) https://www.khan.co.kr/article/202612092104005
-- 포스코그룹, 연말 이웃사랑 성금 100억원 기탁… 1999년부터 누적 출연금... (segye.com) https://www.segye.com/newsView/20261209518860?OutUrl=naver
-- 위성락 “핵잠·핵연료 관련 한·미 협상 추동력 만들 것” (khan.co.kr) https://www.khan.co.kr/article/202612092103005
-- 크레이머 " 금리 인상, 관세·유가엔 무용지물" (coinreaders.com) http://coinreaders.com/277389
-- 단타는 일상, 분산 투자는 착시…K-ETF 안녕한가요? [스페셜리포트] (mk.co.kr) https://www.mk.co.kr/article/12226125
-- 하반기 8% 상승…병점구, 동탄 대체재? [감평사의 부동산 현장진단] (mk.co.kr) https://www.mk.co.kr/article/12226230
-- 챗GPT 닷츠 vs 클로드 듀엣, 뭐가 더 좋을까…가격·접근성·속도 비교 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=721728
-- 정직하면 손해 보는 부동산 시장, 허위 매물이 부른 '공멸'[기자수첩] (newsis.com) https://www.newsis.com/view/NISX20261209_0003902295
-- ‘인력 충원’ 진전, ‘교대 근무자 숙소’는 평행선…전국 철도 멈추나 (khan.co.kr) https://www.khan.co.kr/article/202612092058025
-- 서대문구, 복지 분야 5관왕… 위기가구 발굴부터 통합돌봄까지 성과 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10964665?ref=naver
-- 경찰, ‘폭파 협박 글’ 게시자에 손배 청구 (khan.co.kr) https://www.khan.co.kr/article/202612092058015
-- [동두천 소식] 동두천시, '2026년 재난대응 안전한국훈련' 3년 연속 우수... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2502795
-- [월드 e-브리핑] 전 세계 부채 372조 달러…정부·AI 자본조달 경쟁 (obsnews.co.kr) https://www.obsnews.co.kr/news/articleView.html?idxno=1546598
-- R)신용한 지사 대담.."수십 년 과제 첫발..차질 없이 추진" (mbccb.co.kr) http://news.mbccb.co.kr/home/sub.php?menukey=61&mod=view&RECEIVE_DATE=20261209&SEQUENCE=0125
-- 뉴욕증시 프리뷰, 美 국채 수익률·주가지수 선물 동반 하락…연준 올해... (newspim.com) https://www.newspim.com/news/view/20261209001245
-- 제너시스BBQ, 일본 첫 퀵서비스 매장 타카다노바바 오픈…'객단가 26.7%↑... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=154615
-- 우리사주조합원 주총 참석 막은 롯데지주, 손해배상 피소 (vop.co.kr) https://vop.co.kr/A00001697958.html
-- 쪽방촌 개발 현장 찾은 李 "민간 개발 지연 문제, 관리·통제 방안 마련... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026120920500208419
-- 철도 노조, 코레일과 본교섭 재개…파업 여부 '분수령' (news1.kr) https://www.news1.kr/realestate/general/6381774
+- 뉴욕증시 프리마켓 '긴축 공포'…나스닥 선물 하락, 엔비디아·AMD·마이... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=851024
+- [TECH BOX]③기술을 양산으로 잇는 금융…SK하이닉스의 공급망 상생 전략 (thedailypost.kr) https://www.thedailypost.kr/news/articleView.html?idxno=117789
+- 파업 시한 임박 철도 노사, 4차본교섭 재개…결렬 시 내일 오전 9시 총파... (kukinews.com) https://www.kukinews.com/article/view/kuk202612090257?mtm_campaign=naver
+- 화성시, 철도 노조 파업 땐 병점역·동탄역 등 시내버스 17개 노선 집중배... (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94217
+- 유승광 서천군수의 '기본사회' 실험…929억원의 정책 투자, 재정 지속성... (greened.kr) https://www.greened.kr/news/articleView.html?idxno=356984
+- 세종시, 역대 최대 국비 확보· 광역 교통망 확충…남은 과제는 '행정수도... (greened.kr) https://www.greened.kr/news/articleView.html?idxno=356989
+- 李대통령 “ 재건축 · 재개발 시기 조정해야…‘공공관리 반쯤 강제’ 방... (sedaily.com) https://www.sedaily.com/article/20124905?ref=naver
+- 요양병원에 부모님 모신 사람들 주목…내년부터 정부가 '간병비' 도와줍... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181871
+- 철도 노사 막판 담판에도 이견 여전…시멘트업계도 ‘촉각’ (dailian.co.kr) https://www.dailian.co.kr/news/view/1725402/?sc=Naver
+- 철도 노사, 파업 시한 10분 앞두고 본교섭 재개… 승진제도 '접근'·안전... (ajunews.com) https://www.ajunews.com/view/20261209211809357
+- “ 철도 총파업 대비”…경기도, 버스 증회 운행·경전철 막차 연장 추진 (kyeonggi.com) https://www.kyeonggi.com/article/20261209580654
+- "내일 뚜껑 열린다"…美 금리 인상보다 워시의 입에 쏠린 눈 [분석+] (hankyung.com) https://www.hankyung.com/article/2026120992936
+- 강원지역 아파트 분양 전망 77.8…7.8p 상승 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734697&ref=A
+- [기획] 금값 16만원대 등락…내가 산 은행앱 '골드바', 얼마 올라야 본전... (startuptoday.co.kr) https://www.startuptoday.co.kr/news/articleView.html?idxno=821440
+- 황운하 의원, 2026년 의정보고회 개최 예정 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=733361
+- 최현석 전 강원경찰청장, 법무법인 엘엑스(LX) 대표변호사로 (segye.com) https://www.segye.com/newsView/20261209519206?OutUrl=naver
+- 목포시·시의회, 서해안선·오송연결선 신속 추진 촉구 (mpmbc.co.kr) https://mpmbc.co.kr/NewsArticle/1549491
+- 광주는 철도 ·BRT…전남에는 무엇이 남나 (mpmbc.co.kr) https://mpmbc.co.kr/NewsArticle/1549486
+- 강진-광주 고속도로 개통 앞두고 소비 유출 대응 (mpmbc.co.kr) https://mpmbc.co.kr/NewsArticle/1549504
+- 경기도 예산 42조1946억원인데… 도청 4분기 인건비 954억원 빠졌다 (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=733161
+- 조선업 호황에 쌓이는 이익 엇갈린 주주환원 행보 (vop.co.kr) https://vop.co.kr/A00001697970.html
+- [뉴스하이킥] 김용태 “조희대 탄핵 발의한 범여권 의원 180명 전원, 내란... () https://n.news.naver.com/mnews/article/214/0001541103?sid=100
+- 국토부, 철도 파업 대비 비상수송대책 점검…비상수송체계 돌입 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261209212354
+- 국가의 성장과 지방의 부담…경기도 재정위기로 본 재정분권의 한계 (m-economynews.com) https://www.m-economynews.com/news/article.html?no=74210
+- 두나무 증권플러스 신규 가입자 두배 증가…MAU 55만명 돌파 (mtn.co.kr) https://news.mtn.co.kr/article/2026120916104237861
+- 국내 증권사는 코스피 9200까지 보는데 월가는 ‘최악 4000’…개미들 누... (sedaily.com) https://www.sedaily.com/article/20124902?ref=naver
+- 해남군, 광주까지 ‘40분대 이동’… 광역 교통망 확충 속도 (geconomy.co.kr) https://www.geconomy.co.kr/news/article.html?no=326792
+- 중부권 철도망 확충 기대…충주는 핵심 숙원 미반영 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734668&ref=A
+- "암호 깨는 속도가 교체 속도 앞지를 수도"...정부, 양자내성암호 전환... (mtn.co.kr) https://news.mtn.co.kr/article/2026120915133912579
+- 국립공주대, 공간지능 AI로 도시·교통· 부동산 난제 푼다 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2029186

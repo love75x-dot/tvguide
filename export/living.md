@@ -1,11 +1,11 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-09 21:09 (한국 시간)
+갱신: 2026-12-09 22:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 548건) · 많이 다룬 방향: 절약, 추천
-- **난방** (계절 살림, 기사 75건) · 많이 다룬 방향: 절약, 추천
-- **관리비** (생활비·절약, 기사 29건) · 많이 다룬 방향: 절약
-- **동파** (계절 살림, 기사 21건)
-- **곰팡이** (청소·세탁, 기사 20건) · 많이 다룬 방향: 주의, 추천
+- **김장** (계절 살림, 기사 531건) · 많이 다룬 방향: 절약, 주의, 추천
+- **난방** (계절 살림, 기사 72건) · 많이 다룬 방향: 절약, 추천
+- **관리비** (생활비·절약, 기사 30건) · 많이 다룬 방향: 절약
+- **곰팡이** (청소·세탁, 기사 22건) · 많이 다룬 방향: 주의, 추천
+- **동파** (계절 살림, 기사 20건)
 - **전기요금** (생활비·절약, 기사 18건) · 많이 다룬 방향: 절약, 방법
 - **보일러** (계절 살림, 기사 17건)
 - **트리** (인테리어·가구, 기사 17건) · 많이 다룬 방향: 추천
@@ -13,7 +13,7 @@
 - **가습기** (계절 살림, 기사 9건) · 많이 다룬 방향: 방법, 주의
 - **절약** (생활비·절약, 기사 9건) · 많이 다룬 방향: 절약
 - **할인** (생활비·절약, 기사 7건) · 많이 다룬 방향: 절약
-- **정리** (정리·수납, 기사 6건) · 많이 다룬 방향: 방법
+- **정리** (정리·수납, 기사 5건)
 - **난방비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약
 - **크리스마스 트리** (인테리어·가구, 기사 4건) · 많이 다룬 방향: 추천
 
@@ -33,6 +33,16 @@
 - 할인행사: 쓱데이(~2027-02-19), 블프, 십일절, 넾다세일, 코세페, 빅스마일
 
 ## 최근 리빙 소식
+- 새마을금고, 소외계층 2300가구에 김장 김치 23t 지원 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3777451
+- [라이선스 특집] CAA브랜드매니지먼트코리아 - 라이엇 게임즈·세서미스... (apparelnews.co.kr) http://www.apparelnews.co.kr/news/news_view/?idx=229534
+- 귤에 곰팡이 가 살짝...도려내고 먹어도 될까요[1분 생활백서] (mt.co.kr) https://www.mt.co.kr/society/2026/12/09/2026120921223662033
+- 과일에 핀 ' 곰팡이 ' 도려내고 먹었는데…'무서운 경고' (hankyung.com) https://www.hankyung.com/article/2026120903467
+- [포토뉴스] 제8회 대한민국 동물복지대상 시상식, 대상에 청소년 연합동... (dailyvet.co.kr) https://www.dailyvet.co.kr/news/photonews/307568
+- 계룡시, 노후 아파트 시설 개선부터 관리비 부담 완화까지 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2029168
+- 울산·양산범죄피해자지원센터, 범죄피해자 60세대 김장 김치 전달 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=588718
+- 밀양시 무안면 새마을남녀협, 김장 나눔 행사 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=588639
+- 좋은데이나눔재단, 적십자와 사랑의 김장 나눔 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=588669
+- 김상욱 시장, 기후에너지 분야 5대 현안사업 건의 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=588666
 - 핑크빛 트리·빛 조형물로 물든 앞산… 겨울 밤 명소로 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=632885
 - 정읍시 수성동 주민자치회, 취약계층 등 김장 김치 200상자 전달 (jeonmin.co.kr) http://www.jeonmin.co.kr/news/articleView.html?idxno=452026
 - 포항민들레·진보 로타리클럽, 사랑의 김장 나눔 합동봉사 펼쳐 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=632898
@@ -43,13 +53,3 @@
 - 평창군, 2027년 직거래장터 참여 농가·업체 모집…12월 21일까지 신청 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3777362
 - 평창군 대관령면 협의체, 취약계층 20가구에 김장 김치 전달…겨울 나눔 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3777365
 - ‘같이 삽시다’ 박미희 김치명인, 싱글즈 김장 돕는다 (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/306430
-- 경기 우수 아파트 '에너지 절약' 실천 활약 (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1339033
-- (사)무궁화복지월드 동청주봉사단, 사랑의 김장 김치 200kg 기탁 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=941572
-- 마크롱 "원전 8기 추가 건설… 금세기 최대 규모 에너지 프로젝트" (newspim.com) https://www.newspim.com/news/view/20261209001230
-- [위키꿀팁] '택배 비닐' 잘라 리스에 씌워 보세요…덮개 살 일이 없어집... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181854
-- 세종시 보림사, 취약계층 161가구에 사랑의 김장 김치 나눔 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=941549
-- 난방 비부터 건강까지…자생한방병원, '따뜻한 ESG' 실천 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065606239107146
-- 정읍시 도시농업연구회, 김장 김치 50상자 기탁…3년째 나눔 (sjbnews.com) https://sjbnews.com/news/news.php?number=894862
-- 김상욱 시장 "울산, 전기요금 3권역 지정을"…5대 현안 정부 건의 (iusm.co.kr) https://www.iusm.co.kr/news/articleView.html?idxno=1071539
-- 새마을금고, 취약계층에 김장 김치 23t 지원…지역사회 상생 활동 확대 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=330750
-- [인천 신설구 첫해 살림 현주소] 上.구정 운영 필수 예산도 '빠듯' (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043683

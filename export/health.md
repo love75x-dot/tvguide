@@ -1,9 +1,9 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-09 21:09 (한국 시간)
+갱신: 2026-12-09 22:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 48건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **혈압** (질환·증상, 기사 29건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **독감** (질환·증상, 기사 26건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **독감** (질환·증상, 기사 25건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **유산균** (영양제, 기사 23건)
 - **지방간** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용
 - **콜레스테롤** (질환·증상, 기사 14건) · 많이 다룬 방향: 에 좋은
@@ -14,10 +14,18 @@
 - **단백질** (영양제, 기사 10건)
 - **고혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 에 좋은
 - **염증** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용
-- **코로나** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은
 - **수면** (운동·생활, 기사 8건) · 많이 다룬 방향: 먹는 법
+- **코로나** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
 
 ## 최근 24시간 건강 소식
+- “눈 뜨자마자 ‘이것’ 드세요”…쾌변 돕고 장 건강 지키는 아침 습관... (kormedi.com) https://kormedi.com/?p=2921159
+- 이윤석, 건강 적신호...3개월 칩거 생활 고백→핼쑥해진 근황 [MHN:픽] (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1731287
+- 구미시, 경상북도 심뇌혈관 질환 예방 관리 성과대회서 2년 연속 수상 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2029221
+- [윤정호의 앵커칼럼] 면역이 무너질 때 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990296.html
+- 양산보건소, 알레르기 비염 예방 인형극 호응 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=588704
+- 이윤석, 건강 문제로 3개월간 칩거 "아파서 집에만 있다가 나오니까 피... (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-09/202612090100060360004627
+- 영천시, 道 건강증진사업 평가 '2관왕' (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=567857
+- 서원대, 백범김구기념관서 열린 NSCA Korea 콘퍼런스서 연구 결과 발표 (breaknews.com) http://www.breaknews.com/1258323
 - 쌈디, 40대에도 시술 없이 꿀피부 유지 비결? “‘이 음식’ 안 먹어” (kormedi.com) https://kormedi.com/?p=2920609
 - [포천 소식] '가축분뇨 처리 및 온실가스 감축계획 수립 연구 용역' 중간... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2502792
 - 손보협회, 교통안전 유공자 발굴…사고 예방 지원 지속 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=212840
@@ -40,11 +48,3 @@
 - “홀로 액화질소 다루다 참변… 난임병원 연구원 ‘2인 1조’ 의무화해... (kmib.co.kr) https://www.kmib.co.kr/article/20261209502260
 - 美 하원 공화당 "CIA, '아바나 증후군' 연구 부당 개입…뇌 손상 증거 축... (the-today.com) https://www.the-today.com/news/articleView.html?idxno=94848
 - ‘탄탄한 몸매’ 44세 이시영, 끊은 음식 3가지 있었다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902310.html
-- 난방비부터 건강까지…자생한방병원, '따뜻한 ESG' 실천 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065606239107146
-- 교통대학교, 시니어 건강증진 프로그램' 운영 (ccreview.co.kr) https://www.ccreview.co.kr/news/articleView.html?idxno=364891
-- 대웅제약, 美 카이뮨과 차세대 면역항암제 공동개발…항암 R&D 확대 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=330735
-- 다발성경화증 환자, 운동군 재발 상대위험 27% 낮아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630409
-- 호주 연구 팀 "전자도박기 영업장 1곳 줄면 해당 지역 자살 사망 9.8% 감소... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630411
-- 대웅제약, 美 카이뮨과 이중항체 항암제 'QYM2' 공동개발…독점 라이선... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634873
-- 화순 도암의 성자, 이공(李空) 이세종 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796201722694154253
-- "위약 효과에 발목"…코오롱티슈진, TG-C 美 3상 다시 짠다 (dealsite.co.kr) https://dealsite.co.kr/articles/174307

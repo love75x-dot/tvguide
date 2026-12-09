@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-09T21:09:48.227612+09:00",
+ "updated": "2026-12-09T22:10:49.637221+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 54,
+   "count": 53,
    "items": [
     {
      "title": "LG 해킹 여파…대기업 클라우드PC 긴급 보안 점검",
@@ -42,6 +42,12 @@
    "count": 46,
    "items": [
     {
+     "title": "순천제일대 430명 개인정보 유출 ..\"보안 강화\"",
+     "link": "https://ysmbc.co.kr/NewsArticle/1549531",
+     "t": "2026-12-09T21:20:00+09:00",
+     "by": "ysmbc.co.kr"
+    },
+    {
      "title": "대만 생명보험사 2곳 해킹으로 고객정보 54만 5천여 유출",
      "link": "https://imnews.imbc.com/news/2026/world/article/6872188_36925.html",
      "t": "2026-12-09T20:23:00+09:00",
@@ -64,19 +70,25 @@
      "link": "https://www.news1.kr/local/gwangju-jeonnam/6381758",
      "t": "2026-12-09T19:44:00+09:00",
      "by": "news1.kr"
-    },
-    {
-     "title": "호주 덮친 AI ' 해킹 ' … 울워스 개인정보 유출",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248411",
-     "t": "2026-12-09T19:10:00+09:00",
-     "by": "safetimes.co.kr"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 23,
+   "count": 24,
    "items": [
+    {
+     "title": "[현장] \"1년 내내 두들겨 맞았다\"…배경훈, AI 보안 투자 대폭 확대",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892362",
+     "t": "2026-12-09T21:54:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
+    {
+     "title": "순천제일대 430명 개인정보 유출 ..\"보안 강화\"",
+     "link": "https://ysmbc.co.kr/NewsArticle/1549531",
+     "t": "2026-12-09T21:20:00+09:00",
+     "by": "ysmbc.co.kr"
+    },
     {
      "title": "LG 해킹 여파…대기업 클라우드PC 긴급 보안 점검",
      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002981",
@@ -94,25 +106,31 @@
      "link": "https://biz.heraldcorp.com/article/10964390?ref=naver",
      "t": "2026-12-09T20:54:00+09:00",
      "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "美, AI 사이버 보안 전문가 모집…연방정부 시스템 보호 강화",
-     "link": "https://www.news1.kr/world/usa-canada/6381766",
-     "t": "2026-12-09T20:29:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "[사설] 해킹 에 멈춰 선 산업과 금융, 보안 패러다임 전면 쇄신해야",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567836",
-     "t": "2026-12-09T20:04:00+09:00",
-     "by": "idaegu.co.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 20,
+   "count": 21,
    "items": [
+    {
+     "title": "“ 반도체 다음은 이 직업이?”…‘AI 데이터센터 붐’에 귀해진 기술자...",
+     "link": "https://www.mk.co.kr/article/12230363",
+     "t": "2026-12-09T21:33:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "광주 반도체 -여수산단 연계...\"공급 전략·교통망 정비 시급\"",
+     "link": "https://ysmbc.co.kr/NewsArticle/1549532",
+     "t": "2026-12-09T21:20:00+09:00",
+     "by": "ysmbc.co.kr"
+    },
+    {
+     "title": "미 국방수권법안 ‘대중국 수출통제 3법’ 포함…삼전닉스 현지 반도체 ...",
+     "link": "https://www.khan.co.kr/article/202612092118015",
+     "t": "2026-12-09T21:18:00+09:00",
+     "by": "khan.co.kr"
+    },
     {
      "title": "美 국방수권법에 對中 반도체 수출통제 3법 모두 담겼다",
      "link": "https://www.dailian.co.kr/news/view/1725388/?sc=Naver",
@@ -124,24 +142,6 @@
      "link": "https://www.mt.co.kr/future/2026/12/09/2026120917162549935",
      "t": "2026-12-09T19:45:00+09:00",
      "by": "mt.co.kr"
-    },
-    {
-     "title": "“이제 중국도 빼면 좀 서운합니다”… 반도체 드림팀 ETF 나온다",
-     "link": "https://www.mk.co.kr/article/12230281",
-     "t": "2026-12-09T19:23:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "권석준 성균관대 부학장 “구조 전환기 맞은 한국 반도체 … ‘메모리 파...",
-     "link": "https://www.kyeongin.com/article/1776342",
-     "t": "2026-12-09T19:10:00+09:00",
-     "by": "kyeongin.com"
-    },
-    {
-     "title": "반도체 공장에 신도시까지…2028년 건설인력 확보전 벌어지나",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04464086645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-09T18:32:00+09:00",
-     "by": "edaily.co.kr"
     }
    ]
   },
@@ -168,22 +168,22 @@
      "by": "gameshot.net"
     },
     {
+     "title": "넷마블네오 진성건 실장, 대한민국 콘텐츠대상 대통령표창",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502711",
+     "t": "2026-12-09T18:29:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
+    {
      "title": "넷마블네오 진성건 실장, 대한민국 콘텐츠대상 대통령표창 수상",
      "link": "https://www.koreaittimes.com/news/articleView.html?idxno=159975",
      "t": "2026-12-09T18:02:00+09:00",
      "by": "koreaittimes.com"
-    },
-    {
-     "title": "넷마블네오 진성건 실장, 콘텐츠대상 게임 산업발전 대통령표창 수상",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890163",
-     "t": "2026-12-09T18:00:00+09:00",
-     "by": "getnews.co.kr"
     }
    ]
   },
   {
    "name": "넥슨",
-   "count": 19,
+   "count": 18,
    "items": [
     {
      "title": "넥슨, 신임 대표이사에 강대현 넥슨코리아 공동대표 내정",

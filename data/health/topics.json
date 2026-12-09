@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:09:48.227612+09:00",
+ "updated": "2026-12-09T22:10:49.637221+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -88,7 +88,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 26,
+   "count": 25,
    "angles": [
     "에 좋은",
     "부작용",
@@ -529,46 +529,6 @@
    ]
   },
   {
-   "name": "코로나",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "당진시, 독감 ·코로나19 예방접종 당부",
-     "link": "http://www.djtimes.co.kr/news/articleView.html?idxno=114571",
-     "t": "2026-12-09T11:06:00+09:00",
-     "by": "djtimes.co.kr"
-    },
-    {
-     "title": "당진시, 독감 ·코로나19 예방접종 백신 소진 전 접종 당부",
-     "link": "http://www.breaknews.com/1257902",
-     "t": "2026-12-08T19:26:00+09:00",
-     "by": "breaknews.com"
-    },
-    {
-     "title": "코로나19 백신 접종 후 증상, 배란 전에 더 많이 보고",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630139",
-     "t": "2026-12-08T17:00:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "美 내과학회, 독감·코로나19·RSV 예방 접종 권고 지지",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630148",
-     "t": "2026-12-08T16:54:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "충남 당진시, 인플루엔자( 독감 ) 코로나19 예방접종 적극 독려",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1116310",
-     "t": "2026-12-08T14:30:00+09:00",
-     "by": "ccdn.co.kr"
-    }
-   ]
-  },
-  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 8,
@@ -605,6 +565,46 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71108",
      "t": "2026-12-07T21:00:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "코로나",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "당진시, 독감 ·코로나19 예방접종 당부",
+     "link": "http://www.djtimes.co.kr/news/articleView.html?idxno=114571",
+     "t": "2026-12-09T11:06:00+09:00",
+     "by": "djtimes.co.kr"
+    },
+    {
+     "title": "당진시, 독감 ·코로나19 예방접종 백신 소진 전 접종 당부",
+     "link": "http://www.breaknews.com/1257902",
+     "t": "2026-12-08T19:26:00+09:00",
+     "by": "breaknews.com"
+    },
+    {
+     "title": "코로나19 백신 접종 후 증상, 배란 전에 더 많이 보고",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630139",
+     "t": "2026-12-08T17:00:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "美 내과학회, 독감·코로나19·RSV 예방 접종 권고 지지",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630148",
+     "t": "2026-12-08T16:54:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "충남 당진시, 인플루엔자( 독감 ) 코로나19 예방접종 적극 독려",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1116310",
+     "t": "2026-12-08T14:30:00+09:00",
+     "by": "ccdn.co.kr"
     }
    ]
   },
@@ -763,41 +763,6 @@
    ]
   },
   {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 4,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "삼육대 연구팀, 맞춤형 걷기 메시지로 목표 달성 지속성 높였다",
-     "link": "https://www.kyosu.net/news/articleView.html?idxno=213451",
-     "t": "2026-12-09T17:12:00+09:00",
-     "by": "kyosu.net"
-    },
-    {
-     "title": "삼육대 장사랑·손애리 교수팀 연구, 걷기 ‘작심삼일’ 막는 맞춤형 메...",
-     "link": "https://dhnews.co.kr/news/view/1065577066097800",
-     "t": "2026-12-09T10:52:00+09:00",
-     "by": "dhnews.co.kr"
-    },
-    {
-     "title": "걷기 '작심삼일' 막는 맞춤형 메시지… 연속 실패 위험 33% 낮춰",
-     "link": "https://news.unn.net/news/articleView.html?idxno=602220",
-     "t": "2026-12-09T09:58:00+09:00",
-     "by": "unn.net"
-    },
-    {
-     "title": "걷기·달리기 제쳤다…270개 임상시험이 밝힌 혈압 낮추는 운동 1위의 정...",
-     "link": "https://www.insight.co.kr/news/585124",
-     "t": "2026-12-07T17:46:00+09:00",
-     "by": "insight.co.kr"
-    }
-   ]
-  },
-  {
    "name": "사과",
    "kind": "식품·제철",
    "count": 4,
@@ -861,6 +826,34 @@
      "link": "http://www.inews24.com/view/2034819",
      "t": "2026-12-07T18:14:00+09:00",
      "by": "inews24.com"
+    }
+   ]
+  },
+  {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 3,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "삼육대 연구팀, 맞춤형 걷기 메시지로 목표 달성 지속성 높였다",
+     "link": "https://www.kyosu.net/news/articleView.html?idxno=213451",
+     "t": "2026-12-09T17:12:00+09:00",
+     "by": "kyosu.net"
+    },
+    {
+     "title": "삼육대 장사랑·손애리 교수팀 연구, 걷기 ‘작심삼일’ 막는 맞춤형 메...",
+     "link": "https://dhnews.co.kr/news/view/1065577066097800",
+     "t": "2026-12-09T10:52:00+09:00",
+     "by": "dhnews.co.kr"
+    },
+    {
+     "title": "걷기·달리기 제쳤다…270개 임상시험이 밝힌 혈압 낮추는 운동 1위의 정...",
+     "link": "https://www.insight.co.kr/news/585124",
+     "t": "2026-12-07T17:46:00+09:00",
+     "by": "insight.co.kr"
     }
    ]
   },

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09T11:31:26.877399+09:00",
+ "updated": "2026-12-09T12:10:54.251883+09:00",
  "hot": [
   {
    "name": "싼타페",
-   "count": 93,
-   "prev": 20,
+   "count": 97,
+   "prev": 21,
    "rise": 5,
    "moto": false,
    "why": [
@@ -13,13 +13,21 @@
   },
   {
    "name": "X5",
-   "count": 15,
-   "prev": 15,
+   "count": 13,
+   "prev": 17,
    "rise": 29,
    "moto": false,
    "why": [
     "출시"
    ]
+  },
+  {
+   "name": "넥쏘",
+   "count": 6,
+   "prev": 0,
+   "rise": -3,
+   "moto": false,
+   "why": []
   },
   {
    "name": "쏘렌토",
@@ -42,20 +50,13 @@
    ]
   },
   {
-   "name": "넥쏘",
-   "count": 5,
-   "prev": 0,
-   "rise": -3,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "투싼",
    "count": 5,
    "prev": 0,
    "rise": 0,
    "moto": false,
    "why": [
+    "중고차 시세",
     "판매 1위"
    ]
   },

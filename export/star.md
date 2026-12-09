@@ -1,18 +1,15 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-09 11:31 (한국 시간)
+갱신: 2026-12-09 12:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 김광규, 송도 50평 떠나 연희동 입성…인테리어 싹 뜯어고쳤다 (기사 1건) https://news.nate.com/view/20261208n28297
 - [속보] 뉴진스 새 앨범, 민지·하니 없다···해린·혜인 둘만 (기사 7건) https://news.nate.com/view/20261208n18869
-- 장현성, '임수정 싱크로율 100%' ♥아내 공개…"너무 예뻐" (동상이몽2... (기사 9건) https://news.nate.com/view/20261208n36273
-- "흐린눈 불가능"…'두 번째 시그널' 조진웅 등장에 몰입 와장창, 시청률도 ... (기사 4건) https://news.nate.com/view/20261208n03678
+- "흐린눈 불가능"…'두 번째 시그널' 조진웅 등장에 몰입 와장창, 시청률도 ... (기사 5건) https://news.nate.com/view/20261208n03678
 - 태연, 집순이 된 안타까운 이유…"목격담 소란스러워, 고립 생활하게 됐다"... (기사 1건) https://news.nate.com/view/20261208n32295
 - "다 고쳤나봐" vs "화장이 살린 것" 성형 논란 '이지아'…결국 사실 밝혔... (기사 1건) https://news.nate.com/view/20261208n26129
-- "오히려 좋아" 터진 김유정 타투…손목부터 등까지 해외서도 반응 폭발 (기사 7건) https://news.nate.com/view/20261208n17352
-- 신민아, 55억에 산 용리단길 땅→8년 만에 2배 이상 '껑충'…토지 가격만 '... (기사 1건) https://news.nate.com/view/20261208n19420
+- "오히려 좋아" 터진 김유정 타투…손목부터 등까지 해외서도 반응 폭발 (기사 8건) https://news.nate.com/view/20261208n17352
 - 주우재, 일상 완전히 망가졌다…층간소음 고통 호소→"심장 벌렁거려" ('문... (기사 3건) https://news.nate.com/view/20261208n27094
 - "심각한 수준" 고윤정, 휴대폰만한 작은 얼굴X꽉 찬 이목구비에 감탄만 (기사 1건) https://news.nate.com/view/20261208n28628
 - 가족예능 맞아? "더러워" '살림남' 19금 그대로 송출 수위에…갑론을박 [O... (기사 3건) https://news.nate.com/view/20261208n36434
-- '줄리엔 강♥' 제이제이, 수영복이 대체 얼마나 뚫린 거야…몸매 숨길 생각... (기사 1건) https://news.nate.com/view/20261208n35591
 - "아줌마가 길 막아줄게" 성범죄 위기 중학생 구한 여배우…20년만 미담... (기사 1건) https://news.nate.com/view/20261209n02800
 - "아버지가 자꾸 만져" 여고생 딸 성추행 고백에 어머니 반응 '충격' (... (기사 2건) https://news.nate.com/view/20261209n03099
 - 47세 정경미, 7세 늦둥이 딸 생각에 울컥 "70세까지 일해야 대학 보내" (정... (기사 2건) https://news.nate.com/view/20261209n02331
@@ -21,35 +18,38 @@
 - "히밥이 광고비 5000만 원 요구했다" 자영업자 폭로, 소속사 대표 직접... (기사 1건) https://news.nate.com/view/20261209n01281
 - "개그맨 김기수 맞아?" 용인에서 1인 미용실 운영하는 근황…헤메코도 깜짝 (기사 1건) https://news.nate.com/view/20261209n03477
 - '임신' 박은영, 의사 남편과 방배동 이사…롯데타워 보이는 신혼집 최초 공... (기사 5건) https://news.nate.com/view/20261209n03838
+- 신민아♥김우빈, 10년 열애+1년 부부…여태 이런 것도 못 해 봤어? (기사 1건) https://news.nate.com/view/20261209n03162
+- 로다주, 백인 배우들에겐 포옹·아시아계 배우는 패싱?…또 인종차별 ... (기사 1건) https://news.nate.com/view/20261209n04775
+- '이효리♥' 이상순, '미주신경 저하' 완치 아니었다 "건강 문제로 약속도 ... (기사 1건) https://news.nate.com/view/20261209n06019
 
 ## 최근 연예 기사
+- 키라스, 멤버 링링 고국 말레이시아서 첫 팬콘 개최 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rOUxTQ2VTOUl5ZUVjWGlVd29sVmFsRVh3RXB4T2pGeXJFYXhxakhrMVdiNy1YM1NyUGpnUTlSS3pBS3I0RVd5TjdqT05veEdlcG1SNk83NFFONWFC0gFXQVVfeXFMT0tERDJ4ai1mczQ2RDBNQ0Jzb25tN3oyWHM5dkxKSmk5UkVjeEIwZVEtWG1rd3hOWEtKN0xOc1ZjNFJZMll0aXhpNjg4bWFVdUxhMktTX1U4?oc=5
+- 수지의 두 가지 재회, 이진욱·김선호와 보여줄 얼굴은? (www.newsq.co.kr) https://news.google.com/rss/articles/CBMiakFVX3lxTE83QmRZelpSSkc1TmttVEFDQmhBU1FVMTNIMlpHbFhNRWphWEczRFZ3SGU2SVE3aXNzelRuUk12UTVpdWdQbzdqZGdQcE1wNHRxOVlDUkVVazRpNmhwZjR0YzNMZTFPVENjMWc?oc=5
+- 안방 천장 뚫는 성량 폭발‥박정현X소향X차지연 ‘꿈의 콜라보’ 이탈리아서 성사 (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE5aQVg4aHQtTk5RTDZQZDFNOVU1RUd6SW5McndtYVNzZWxEWWVRRE5sZFRycGdRUmdQNkRvV3RBTGo5bklVbmxvQjFHNElRdHllM0ZoME9mT21IS1dNZkI3NDF4WXloS0lqUWJoNE9NS2pnZUh0SFFuQUQ1SQ?oc=5
+- JTBC "고현정 예능, '최애의 최애' 아닌 '최애로그'" [공식] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzVzJ1Uzg0VWx5SldPYXViMWZHMFpCM2NSYjhlWW9wMVlDWkNndExRWDNEc1h1bEp5Zm5RQjBwRnB2OF9lcTc2dDZKcFVmb0I2SlB2aQ?oc=5
+- 안세영 뒤집기 드라마 미쳤다! 7연속 득점 괴력…월투파 1차전 1게임 21-17 '세계 5위' 21-17 격파→72승 1패 승률 98.63% 보인다 (www.xportsnews.com) https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zNHdfT0tjTUxWSzZ1elpFNmFQZzFmSVBpa1Q3Q2hGQUp4OExoVTZxYkZiMHU1OXpMRWpRb3otNWIxeTh6b1ZZdklxV29iUDJKZHRTMg?oc=5
+- ‘참교육’ 김무열vs‘김부장’ 소지섭 ‘에이판 스타 어워즈’ 후보 공개 (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE4zUXFCVXBrd04taDlzN3VpX2VYUnAwb2dsYVdCa2FXaDdQdmFYams4SV9tY3U0TENUbGg2cmg1dHExdkczZ0lrTWVtNlpyS3g1eE5ualc1RG5Kb2lEZHRzaGkwZHFEUXpQSGd1Z3NxZDg4ZnZrcXBRbTcwdw?oc=5
+- ETF 교육에 예능 접목…삼성운용 '강남역8번출구' 광고 대상 우수상 (파이낸셜뉴스) https://news.google.com/rss/articles/CBMiWkFVX3lxTE00V0RzMkY5cXVtc1R5Q2dIVlpHU0VlVEdCWXMwRnZUUnh5ZTAzZ3l6MVpMaFhjU0RLQXZET0NxQ0lmMVM5TDNzdlowQVBxbjNka2JyNDlibV9WZw?oc=5
+- 고현정, 15년만 예능 복귀인데 표절 논란 어쩌나…JTBC 측 “‘최애의 최애’ 아냐” (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CRjk1OV95bVlQVDVWM3dEMzFqdEp6RE5aZHNvdG9VY1FSWENNc08yNjJyNXFLSnZUVUdsaUFUR0ZvY2FMVW9Bci15UDZzb1Y2djZWaVdJZ3FnNmk1NWx2UXMwaGNRZWgz?oc=5
+- 르세라핌, 교세라돔 달굴 준비 완료! ‘홀리데이 파티’ 예고 (이머니뉴스) https://news.google.com/rss/articles/CBMicEFVX3lxTE56bUJmTTA2OTRETm53alVsTHpJMzcybnZYRzA0aEVCTVNLRDRrSDhnSU85c3dWMkpEa2pON0ZsUDc1UmQzdjhHOEN6cGRQbjBfcE5uSnVGbXdsYjNxT2VEUnJVZENEM1JCd0RabDA2aXM?oc=5
+- 이도현·전소니, '파괴지황' 출연…내년 방송 (대구신문) https://news.google.com/rss/articles/CBMia0FVX3lxTE1kelhFcVA3b1RWWkZEek54Zy1yMHlfaUpBRVV3ekpGdk9FeXg0ZlBHNFhQeUdPZ3B6Wm1KZVlteHlNUy1iT2dVUGVDU2JBamJoWF9qalZaQzRoYVdPTlJSVjFUNUl3a0dKYUhN?oc=5
+- '어벤져스: 둠스데이' 예매 관객 75만명 돌파 (대구신문) https://news.google.com/rss/articles/CBMia0FVX3lxTFBfem5BQTdyVHNxSHk0Um03ZzE3YjJGUkVWcG5qX0VtdE1TWk1BcXBJajFLZU5YbFlNZjR5dElDcHJaWEtkM0Z3RlRIMUlGZndCM0YweDF0dDgwNDhYRjNxd2kwa0xiQ3pFeHVB?oc=5
+- JTBC "고현정 예능, '최애의 최애' 아냐⋯'고현정X김원훈의 최애로그'" (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1NHB1a1dRbjJRVlpKSjRpU2JWUncxSkoxU0ZTUmVBNjhjdTByZVFDUDl0azlZdnNCdnNZd2pKdnRxcTExWTFCTldYOXlpQUE?oc=5
+- 고현정 예능, ‘최애의 최애’와 유사성 논란에…“공식 제목 ‘최애로그’” (매일경제) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WRThnMGM1SlRPMFlPaG9rQjQ4VDFNZktBNlVLZDh4bWU3LVNlcHJ2eldOUXRWYXpmVmt0Z2h1STJzWnhncUVMdjQzQVlEZ1NWUHNRQ2R2V2xCOS1XT2pfbkVmQThTZw?oc=5
+- 지난달 깜짝 결혼…웨딩사진 공개한 KBS 기상캐스터, “늦게나마 인사 전해” (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EVVJTd2tlMUZrYURyazRuN3pneWdwNUxxa0tDTjloMV9iWXlZRENJbVFhbHJXSTBpcHdDemJ5UXNkZ1g4c08yR0ZzelpqMG9yTXRMRmJn?oc=5
+- 고현정·김원훈, JTBC 예능 '최애로그' MC 호흡…2027년 상반기 방송 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE45RXA3Slp2MHNEMERqQ1p0NnJPdzM4V2xRRmNXSlIyZTFUMzI4ZlNsU2dJckhPOXVHX1dnTDVHTmxNZzhEMXJkdWhmd21vbGhmMlNFMEhPYlhrNUtKNDdGa21NNDVUQQ?oc=5
+- 박정현·소향·차지연, 트리오 결성…tvN 新 음악 예능 \'꿈의 콜라보\' 론칭 (티브이데일리) https://news.google.com/rss/articles/CBMia0FVX3lxTE94RDFzNWVVVkVETnBkUEtyd0tGb3V3a1RxWDl6cnZBb05XMTIxR3NHTnlBdkpySHc4MlE0STFTeUtYeF92ZkN0ZzN5b2dnb2QzZ1l5V2hFbWJCM3Z4QmtvaVBHcE9ZMzRFUVE4?oc=5
+- 코르티스 ‘GREENGREEN’, 美 ‘빌보드 200’ 117계단 상승한 70위 (이머니뉴스) https://news.google.com/rss/articles/CBMicEFVX3lxTE53bDF0Ym1qLV9nT3EtMXdFbUZDZ3NSSGlCQ1Y0dXdhMnhNcDdBUkJwc1NiZXVvd2pxSEw0Z2hrX0JsWl9veEhHRFNkMExEaXBzMHg1aFdiRkFOcTZTbnpTb2l1amJBT3VLWUQ2ZHNxMm8?oc=5
+- 뮤지컬 '이상한 변호사 우영우', 우영우 출근길 담은 공식 트레일러 공개 (데일리중앙) https://news.google.com/rss/articles/CBMibEFVX3lxTE1iWE9JOFVKZHZTQ2FLUTdMOWVOQWNydUFYZWJrQkdYVXNELWFWZnVuLXpXSi01QzBtQWN4b3ExTzlEVjFjY1FDNkZ0LWh0ZTVlel8wVEwyandycmZ0M25nZy1nSVRIOEExT0dyQg?oc=5
+- 라잇썸, 'Merry Kiss' 한국어 버전 보이스 카드 공개…컴백 예열 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5LVRaeEh1NU1nUHg4elhOLWp1b1BBaUVhb052RWJsZk5sQUhLSk5iRjk2MnhsRlphVjBSdWNFX1lpR2l5M3Bad3ZZcDZZVnpXNVAxcXNB?oc=5
+- [MBC예능결산] 발품에 한계는 없다…'구해줘! 홈즈'의 끝없는 도전 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NZUdnZUlCclF3ZkdERjh5TDNZdTVPcXg2ZDhWSjIzOXowUGdPbTJTM0dsOHRHWWZKTDVGUVRlQmdtZlpIaWE1QWpqTml2SDFRX1k1LWJDaHphNHZLWDFjQQ?oc=5
+- [속보]고현정, JTBC 예능 전격 컴백..김원훈과 '최애로그' 호흡 (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE9CR2VIM3RrazRMNXhIcThOZUtJYWdKYW1JdlY1U1RFWEdPUjdubWtnNFFIVkstQm5UZFBPN3NxdlFuNnlsWi13clVjdi1reUw1ZjRFRXdqZnJzYVZPdkNGS2RuYkhhUjF6RjM1V3hrOUZmdjg?oc=5
+- 김우빈표 야드, 시작부터 야르하다 (앳스타일) https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZbHNXX2RUY3dmaFpfTDdSRlhHbHZ1N2VsM3E1X1QzLTk2U0FSZUdDbGNHbWwzdW9NUjVTS3NaVGZjZXJiT2RuMjNOMHEzZkFYeGk2Sko3Q20yODFmbk8xQVNTY3I4dW0yeEHSAW5BVV95cUxQRkFtbmRvaFQ4RW43WnRpaEN4ejhUUFJJd2p5WDM3NTFWNXpJS1NyQkROMWRUNURRSW1RbGJOVEhuU1RZRC1qZE5heUpLbklPYVJUZTRTbk1pWTVKbjl3WDJwcE40NTZ2bGRpUGM5UQ?oc=5
+- 전통공연예술진흥재단, 창작 국악 담은 웹드라마 2편 공개 (뉴스탭) https://news.google.com/rss/articles/CBMibEFVX3lxTE9sQllzSzJzaWtsdjJnUXJOcG1ISS1YNkVDOWpCQ0VIZGtQS2p2c2w1VDVHNkQ1NVBVYWVGUkMxWEpZMUpveVhxRTZUbnZlZzBPbnFyaFplY2c2U3pQNm8yQTRDS3QteUM2UGp0eA?oc=5
+- JTBC 신규 예능 ‘고현정X김원훈의 최애로그’…최애 밀착 동행기 포문 연다! (JTBC) https://news.google.com/rss/articles/CBMiakFVX3lxTE42d3d1MmFHOXhtMmhZNmxjQ0FyakJyWEl2MGtXeGlCYU5wbC1oMXJCbV9EelVwUGhLc3F3allWaHBlWHlqbk5RRVYwdEYyNFlNdzB2WXhpZ2dPTDBmQTRDTXd1VEZsZDV3aWc?oc=5
+- ‘결혼 발표’ 러블리즈 진, 산타 카리나 “쩔어” 발언 사과 “비하 의도 없었다”[전문] (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FbVI3YUNPN0V3Z3NuUGVWWXh0WG5lbk1XLW1oWVJFWjlkcm9UQkFNc2N1b2g2QXhtX2t0el9LUUhEd080Z1JyYWdYTTItVDU0MDdWVVhGa3NDUFJwVnQtRGhJT25QM1Nj?oc=5
 - 미스 베트남 띠우 비(Tiểu Vy)가 배우 꾸옥안(Quốc Anh)과의 인연을 공개했다. (Vietnam.vn) https://news.google.com/rss/articles/CBMihwFBVV95cUxNU0xGbXJMSThMSC1VeU5xWExrQlJNNm9kUUtxTXBZVjVjZEpieUp6QjFLcVlfY1U2eXQ4M2dFbTNSYk0tNUNJREJlYkhfRjQxcUFVeFlCd0NNa2xOakFfWkVacnhnUkhUZExUaFRFOVVjbldDM2RYSzg0ZHpkN2RoaG53YmJQclk?oc=5
 - 이은지, 웨딩드레스 사진 공개에 결혼설 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FR2RhY2tvcFFwcHJYeGNVY3U5OFBOVS1rLXRWaXM3em55S0tXVFRzV2pUSTdtMVJfcEQ5c2lXQmJ3TTVSZlVNZTdJSFFJNWNWTzZvVHVjVEJaX2dmOVlVXzY5eXk?oc=5
-- 수지, '미지의 서울' 작가 만나나.."'나나와 나' 긍정 검토 중" [공식] (스타뉴스) https://news.google.com/rss/articles/CBMiggFBVV95cUxPTnBfU2s3aEZpemJGUmVaSjFwc0xIU0h0NEMxLTdVRzJTMWc0NGd6VzVIVUZSUWdJQTNRbmVwNGZOblQyckRuZzVJaFNCNlIxdldIUVlOZE8xRmQzY3hkZWFvdTgyNWxheVIwOW1uOUYxZHhES09QMkl3S0w5emp1c293?oc=5
 - [공식] 고현정, 김원훈과 손잡았다…‘최애로그’ 27년 첫방 (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE1lOG5jVFN5SGxYVC1MUVlCVi04YWtYd0VpVWlheDNwT0xfWUtjaUctcGpNU1lITzVJYkNYd3ZrVjBkclVuVEJwcXNnX3dzdTBEVHhtTG1IWUthSzhnSjJES2lEcVZIaTFVSWtOcmJR?oc=5
 - '기세중♥' 김민정, 결혼 소감 전해 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE10ZE9fYzUyYThlaHNQRXoyZlBqaDVyX24xRlVtUjNfV3hUUFZMUW90a3RpaTZmbFRwZGZwV3NfUzFBN21CUXFPd1NCLUFoTE5Jbngxd2hGQ1N3Y015U0ZwcThKYXI?oc=5
-- 알파드라이브원, 데뷔 1주년 기념 팬 이벤트 마련 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iZFU3MGtDWVVldVlIT2VRUHQwZ2hneThnTW0tdC12eUt4TGtwNXNXOGs0NGpoWXhqbVlQN2gtUXd0a1M5bnZZQnVmeTZ5Rkl0YlhzSEN5eXhtcUlI0gFXQVVfeXFMT1JsTk1zQjR3Zmp3aHZzcFdWUVBEQWxZOElKSnM5S2xmaGoxc3h3VFZzQktqT3d6OXhKMEdKNEdIczRWODhtcmtnNEpJTktKRkdLT1Y4UDVz?oc=5
-- 박진영, 김유정과 설렘 케미 뒤 숨겨진 이야기..상탈신 비화까지 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxOUWVEb0ZFMExQVzBkLW53Z0c2cHFva25mNEZTbXNPZTNjbHU4QWp3ZXZEcDNTMWlHc0JjTGNsWmQ4YU5kYXRVZUxxNWptRGNOdkp6UmpXY285ejJRbWdKa19uZnNPM2h4Z3Z1UDlBOXdNQUNudGxheVFpZ0EzQlNqN00tOHA?oc=5
-- SF9 찬희, 내년 1월 11일 입대…"군악대 최종 합격" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BRlhVeHpkRE9fX0JWRDJXX1FuSjZYVUstYUVjSUxKVFViYWtzakVjLTM4RllQMmc2NGtVOGNlVWR2T093QTlmWHpTUG51Y1dfdURYdEJqQl8tTEpBbEgyZ2R0OXdvdw?oc=5
-- 삼성자산운용, 어려운 ETF 공부도 예능처럼…'강남역8번출구'가 바꾸는 투자문화 (이코노미사이언스) https://news.google.com/rss/articles/CBMib0FVX3lxTE82eC10dVNxbUxSdzdVZnNYbmhGTnY3cl9NSkM3ZWlvS1BMS1NIdFdNSVhfdFRvaVBxaEpZQXd0elI0Z01ncXo4YzRoUnl3aWNpWTJyaVVxYXRiODA3VnYydFNLc0VSNS0tbnd4a0dlZw?oc=5
-- 태민, 카자흐 공연도 '전석 매진'…월드투어로 글로벌 인기 입증 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1LVlQWkVoVldZelBfenNRMUVUTnc1OW1HN3lNQk5CQWlLYUtEV012VDkzNVYxaC1RLW1QdDdSQXRSalJQRjlXd1ItWkdpb3NQdkRTTGtMeFNpeG92eWdFQ0ZtOS04dw?oc=5
-- 러블리즈 진, 결혼 발표 4일 만 사과 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OU3h3ZjNtckNSR2FaNzFFbktYNVZBVXFxcV9nMHpFWmxEd25zeWFVclV1WHltLU91UVZqcnlqV1Q0THZfdVZ5SWxTYVhBeWFiR2VJOHlzcmJXcnY5VWlyQzUxaGo?oc=5
-- ‘100일의 거짓말’ 밀정 연기로 열연 펼쳤는데→’틀니 착용’ 파격 변신한 男배우 정체 (‘신의 구슬’) (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE1UVDJPbS1kc0N3Q1NuYlpiQ2NvRVpyb3FGLXFiX0ViZjRUam1GZDdyVlNoM1ZHR1FYaHJkbmlja01XV3dsYVJIZWRjLWh1cnhMb25fenBBT2hub2tsSkljZFJxOA?oc=5
-- 이도현, 전역 후 차기작만 4편 확정 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKQTJsaHVBRTRzOU5YcXFUc3JxTUFVUlktdmtJdnQySngtWHV3Q09xbGhXWXRHbUpaZm15UExtaFV0NDdSTmRpT1B2azFhRnRIVDMzdmR5TTFOa1VrV2F1Ulctclk?oc=5
-- 고현정 예능, 방송 전부터 표절 논란 ‘제목·기획까지 유사’ (스포츠서울) https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rTUllY0pPWlViX1Vqcy05aEwzTjZRelNmVnRPdm9IbkJaeEEwZzNPVTNNSUdjTjNfRE91bFdRdmRUSnl1TDNZQk44RUpJSWxsWTR0bDZuWmQ?oc=5
-- 임영웅, 비밀리에 KBS 찾은 이유 [투데이픽] (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE9WQmJDc1JSX2dpcTFKR0JxMTlDUEJVaXpMejRrdmV2RFRGcl9UdElqZkhSQ2xZWXY2c196MmhYM2xKYVlWOWJ5UWplZHVqOEVsVTI1RWFFS05lRE5BNzlPeE5fUkM3RGVrdnBHSU5CeVpaSDVq?oc=5
-- 송강호·이민호, 영화 ‘허깨비’서 첫 형제 호흡…이민호 삼봉 역 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE9ySnRpY0pWVWR6VWJnS1BadHVBWFk0OGpTMGVvV09FQnprNDdfLVFUSl9SWE9uOUFpTUhET0pfdWdEOXU2eFdVV0FTbHZuQ3hJc2ZwZWxXc3RCYUQ5OWN5blZfbjlDYzlMbEtKcg?oc=5
-- 뉴진스 민지, 배우 데뷔작 확정…'서울예전' 출연 (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTE13VWZpWG5uZm1Ta3VUU3FfcWtnWVRxZHJwRXNKakN0cXVVcnl6WFQzSnZIclJ6TjNDUWwyM1pNMlA5aGxKM00wLXM2NlhnVFkxSlMzRWREVnY5emVVYzg2Q3I2Z2lPa1VKdUhjZ0xqQ080X2M?oc=5
-- 르세라핌, 첫 교세라돔 공연…'완벽한 밤' 예고 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE40bGtNSGhEMjQxRXl3eEZoSjNUT3luTEE5d1RUaTVIRXZyRVNwZVY3eVFYcFVNUk45emJpR182eUpYUksweUZMc3NxQ2dsZlFlV25IVUZsWVRiMHJv0gFXQVVfeXFMTW42VVNIZ09BMTRlN0pDOTRoX3psVFQxQ1BsWnNmaW1XVUZhUWZmZm5zeG9ZbXZfLXkweDRjMUJXV1RLcHlPa3ZYbGZtV3o3bjVZN2xqWFdj?oc=5
-- 김윤석·김선호 뭉쳤다…tvN '의원님이 보우하사' 1월 첫방 (데일리스포츠한국) https://news.google.com/rss/articles/CBMie0FVX3lxTFBuRkNFR3lORktmelZ0WDYtUzFXblVwOEhQMDBJeWVBbThicnAzVGhxNXdtSzQyaU9VTXpmVXJvT2d6cWhpRkJvU1M3ZU5ucjkxQnRKTDhzdGpua3lYSDNHSDlxRU1pX2RTU1hmMDJwYXBqc1A2QkxJczJ2NNIBf0FVX3lxTE9xSXFjdVFXeTV4cEhDWkV6YmlmSS1yampFdUkwRXFQRlpjZHZUTTFBZ2pJT2FXQkNuREVfSDlJU1hqSWF4VF96a3lzVF8yRllMdVd1N1dlVUttV1I2ZnVqRVhzbkdEa3NSci1SckY1WFo3N3hwbENpLUxUZlY3T3M?oc=5
-- 성빈, 성균관대 수시 합격…현대무용 전공 ‘컨템포러리댄스’ (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTFBrRDhsa3c5QmZhb194bWFRQkVlbXVueGJlY2JfZFFHVTVjemJiV2ZmVTRvZllrQ0doRDZxb2FaRTNiUDNxZ2p4YVVjRG1OZTJXSUVHNnYyVVhWcHdRa0c2SVAxaXRMOTJ4cGJ1Mg?oc=5
-- MBC 새 드라마 '파괴지황' 이도현X전소니, 가해자들의 영혼까지 탈탈터는 분노 만렙 형사들의 통쾌한 공조 플레이 (뉴스인스타) https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yNk1XNTV5WVpxUGhmTFl4YVhZZlBQTjloTmprXzlyYmxFcHNscnRWejlfWkhnaHRWaXJoMDJDMHFhbGxRcXk3dXJqbkhFNUVDSHEwLWFZdHRIa2hFTkRGNmNhRQ?oc=5
-- 송강호·이민호, 조선 시대 형제로 만난다…영화 ‘허깨비’ 주연 (알파경제) https://news.google.com/rss/articles/CBMibkFVX3lxTE9fU3NnTHJtODZuc040VVc5d3JMZWR1bEdEcTZsQW1jNGRLTmF6ZmU4NWoyNFJrbWktdnFzaGJhOF85dG9Mc05aTElVTlozdlRIYzlhOVlaRUhaNDNCbzJZMTlMcENTLUJVQkZFampn?oc=5
-- NMIXX, 일본 첫 베스트 앨범 'N=MIXX' 발매…12곡 수록 (한국사회복지저널) https://news.google.com/rss/articles/CBMia0FVX3lxTFByMEZZbHNwdVA2VlBfYUphb1ZQdi1oYUs0X1JUNzV2Rks1aVNxNjlRNUotZkRHaEI2Y1JXdjNwX1I4UmF1MWg5TEVDaDUtRWxxUXNJVjVYRVJuaDU0YUctajhZelV3QzVRVHpF?oc=5
-- 윤상화, 에이스팩토리 전속계약…다방면 활동 예고 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QT0JQVXVyeTdVXzctdmkyeUlnS1BneDE0QjlrWjhNamF4VTZoNEFtSlYtYk56UE93ZDZxMlo2RG41cmJLSDNOMXFFdkJlQVZrLUFZa29WeVJmUlZ60gFXQVVfeXFMT21JTmZNbm9CRDNpNFNTQ1pBOXZ1Y0lyeEw1ZjN2dG5mQzBfU1NPbHhDWlFSWUNGb0hQTVNfdUtRaG83WWMyRkdSZDFibXMxYW5uaHFyNFlV?oc=5
-- [공식] 수지, ‘라이어’ 조영민 PD와 만날까... ‘나나와 나’ 긍정 검토 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IU2JBRnVmdl9UbGY3eDdtMlQ4bTRfdUVmOWNYQXRKV1Y5ckFIVVhtbktOVmV1MzJyM20zbGNVb3ozLVpCNFhyYkw3b1lWQU5LakZJc3Q0WkFrdmc?oc=5
-- 김기수 “이제 좀 쉬고 싶다”…SNS에 지친 심경 밝혀 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE52RXFHY0VVQ0Qta0dMMUliak1qcmRUMUVDbC14MlRWVU9kOGRmVXZOYVlITm1VU3RFUkVBa05GM1U3NnBsODgtQlA4QmloQVRsbzVFVjVHQkV2SEVpUWpoWGx5T3RzMlM4OWxHTQ?oc=5
-- 뉴진스 민지, 새 앨범 대신 ‘배우 준비’…첫 작품은 드라마 ‘서울예전’? (헤럴드경제) https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MUmpOUW02UWVMMnNsRDBEeUlzWlFyZ3ZuSXFXNC02STRpSUVyTVQ5bDJvcDBRNVRkQzAyQ05QS1lNMEUzMll6R2s5NUFuaVFoUDdQbEpMVQ?oc=5
-- 기세중 결혼 발표 1주일 만에…김민정 "평생 함께하는 꿈 꾸게 됐다" 애정 [MHN:피드] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKalNHakgzVV82MWdkZmN1ekFMY3g2T1Vnb0lWY21YbV9hRXFDT2FmMnpxVVBoT0VETTY2cF9tZ21HUWZvcVdJR0FhTGh6c1RuWUNhX0JGeTY1ZTZTbHIxNmpBQQ?oc=5
-- LG채널, 신작 연애 예능 ‘스위치 룸’ 단독 선공개 (인더뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OMGFTamhDbmplUjFWa2t6cWFkRk5QbUw3aWhSb05CbzJpZDBrQUxxazNkc29XT0dUT2ZUdWt2ZmRTWDVJb1IzSGZLYlJ1Z01HYWsyOWVlUmdMMFNEQ3lJMTd4X0o?oc=5
-- [단독]황영웅 파라다이스 송년회 선물 '2027 황영웅 달력' 화제 (더퍼블릭) https://news.google.com/rss/articles/CBMia0FVX3lxTFBsR2ZYSExTeHo3dGpmcXZpLVp0NkQ1VldNUVpHdDhBZ240OV83OEhMQTJUbXVXVVc3dExLZ21CQnpsOHRKS2xfSUg2Q00tMm5SbW1MUU1xYXdYVTFTa1RYZ0ExbmI1WDhsX0F30gFvQVVfeXFMTWxoOTk2R3o2dXlFbjFvZ1RLdGJBYjFIRnlqODg0cExGUjNqa3VacE5uMnhNQmpCc0lhd1RySF96V24tT2Zxa1hqZEQ0NFVKM0N6ZUIwdDBmTlFKekQtcGhETC1Jb1NiYUx3N2JGZG5F?oc=5
+- [포토] 로몬, 훈훈 천재해커 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE9VQWhVd0NFWExheFdvTktnSThOcGUzYkowSGtZXzIwSDJSMm16ck0wZHpHSU1fSzZqTVppWWJEQkFMU00wRDhva1V6ei1zSWRJd2k2alU5WDZsWWl6VjdnNmtXbG9YOGd5WkZ0VHdWcFBjMkRI?oc=5

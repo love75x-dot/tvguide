@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-10 00:10 (한국 시간)
+갱신: 2026-12-10 01:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 532건) · 많이 다룬 방향: 주의, 절약, 추천
 - **난방** (계절 살림, 기사 71건) · 많이 다룬 방향: 절약, 추천
@@ -33,6 +33,7 @@
 - 할인행사: 쓱데이(~2027-02-19), 블프, 십일절, 넾다세일, 코세페, 빅스마일
 
 ## 최근 리빙 소식
+- 구리시, '희망2027나눔캠페인' 추진…내년 1월 31일까지 집중 모금 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=733177
 - 똑똑한 우리집 인테리어 (koreatimes.com) https://www.koreatimes.com/article/11634604?utm_source=naver
 - 정선군 정선읍 지역사회보장협의체 김장 나눔 (kado.net) https://www.kado.net/news/articleView.html?idxno=2090411
 - 울산·양산범피센터, 울프 후원으로 김장 나눔 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1074799
@@ -52,4 +53,3 @@
 - 과일에 핀 ' 곰팡이 ' 도려내고 먹었는데…'무서운 경고' (hankyung.com) https://www.hankyung.com/article/2026120903467
 - 아까운 귤, 곰팡이 만 떼어 먹었는데…알고 보니 '놀라운 반전' (hankyung.com) https://www.hankyung.com/article/2026120903467
 - [포토뉴스] 제8회 대한민국 동물복지대상 시상식, 대상에 청소년 연합동... (dailyvet.co.kr) https://www.dailyvet.co.kr/news/photonews/307568
-- 계룡시, 노후 아파트 시설 개선부터 관리비 부담 완화까지 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2029168

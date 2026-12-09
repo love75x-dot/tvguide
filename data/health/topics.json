@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-10T00:10:54.271988+09:00",
+ "updated": "2026-12-10T01:08:28.220023+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 48,
+   "count": 49,
    "angles": [
     "부작용",
     "효능",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "“공복에 먹었다간 혈당 폭발”… 내과 의사가 말리는 ‘3가지 식품’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902261.html",
+     "t": "2026-12-10T01:01:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "냉면에 달걀 나오는 이유… ‘위벽 보호’ 아닌 ‘ 혈당 급상승 방지’",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902432.html",
@@ -34,12 +40,6 @@
      "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364002",
      "t": "2026-12-09T16:24:00+09:00",
      "by": "biztribune.co.kr"
-    },
-    {
-     "title": "식후 혈당·체지방 이중 관리…앨리스랩, 2027년 독점 원료 '살라시아' ...",
-     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=36830",
-     "t": "2026-12-09T13:46:00+09:00",
-     "by": "biotimes.co.kr"
     }
    ]
   },
@@ -763,6 +763,38 @@
    ]
   },
   {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "50대 이상에선 대장암 줄었는데… 2040은 급증",
+     "link": "https://www.chosun.com/medical/2026/12/10/UWM7FAJW2VCAVCUGZNMONQOCAE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-10T00:40:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "에스티큐브, 대장암 환자 1년 생존율 62%…비간전이 환자군 82.6%",
+     "link": "https://www.newspim.com/news/view/20261209000464",
+     "t": "2026-12-09T10:45:00+09:00",
+     "by": "newspim.com"
+    },
+    {
+     "title": "젊은 층 대장암 증가 원인은?...국립암센터, 국제 공동 연구 모색",
+     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018284",
+     "t": "2026-12-07T17:22:00+09:00",
+     "by": "bosa.co.kr"
+    },
+    {
+     "title": "젊은 대장암 원인 찾는다⋯국립암센터ㆍ국제암 연구 소 공동 연구",
+     "link": "https://www.etoday.co.kr/news/view/2657629",
+     "t": "2026-12-07T10:44:00+09:00",
+     "by": "etoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "사과",
    "kind": "식품·제철",
    "count": 4,
@@ -886,28 +918,30 @@
    ]
   },
   {
-   "name": "대장암",
+   "name": "불면증",
    "kind": "질환·증상",
    "count": 3,
-   "angles": [],
+   "angles": [
+    "부작용"
+   ],
    "items": [
     {
-     "title": "에스티큐브, 대장암 환자 1년 생존율 62%…비간전이 환자군 82.6%",
-     "link": "https://www.newspim.com/news/view/20261209000464",
-     "t": "2026-12-09T10:45:00+09:00",
-     "by": "newspim.com"
+     "title": "잠 못 들게 하는 ‘뇌 스위치’만 끈다… 부작용 줄인 불면증 신약 국내...",
+     "link": "https://www.chosun.com/economy/science/2026/12/10/WDPZ66TXQBFTJFVNMKCUPG7ZLI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-10T00:35:00+09:00",
+     "by": "chosun.com"
     },
     {
-     "title": "젊은 층 대장암 증가 원인은?...국립암센터, 국제 공동 연구 모색",
-     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018284",
-     "t": "2026-12-07T17:22:00+09:00",
-     "by": "bosa.co.kr"
+     "title": "잠 못 드는 8억5000만명 잡아라…빅파마, 불면증 치료제 각축",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=330703",
+     "t": "2026-12-09T15:42:00+09:00",
+     "by": "thepublic.kr"
     },
     {
-     "title": "젊은 대장암 원인 찾는다⋯국립암센터ㆍ국제암 연구 소 공동 연구",
-     "link": "https://www.etoday.co.kr/news/view/2657629",
-     "t": "2026-12-07T10:44:00+09:00",
-     "by": "etoday.co.kr"
+     "title": "공황장애·자율신경실조증 증상... 불면증이 악화시키기에 함께 치료해...",
+     "link": "https://www.ibabynews.com/news/articleView.html?idxno=157642",
+     "t": "2026-12-07T09:28:00+09:00",
+     "by": "ibabynews.com"
     }
    ]
   },
@@ -994,26 +1028,6 @@
      "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108655",
      "t": "2026-12-09T10:48:00+09:00",
      "by": "womentimes.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "불면증",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "잠 못 드는 8억5000만명 잡아라…빅파마, 불면증 치료제 각축",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=330703",
-     "t": "2026-12-09T15:42:00+09:00",
-     "by": "thepublic.kr"
-    },
-    {
-     "title": "공황장애·자율신경실조증 증상... 불면증이 악화시키기에 함께 치료해...",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=157642",
-     "t": "2026-12-07T09:28:00+09:00",
-     "by": "ibabynews.com"
     }
    ]
   },

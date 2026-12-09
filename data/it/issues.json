@@ -1,45 +1,9 @@
 {
- "updated": "2026-12-10T00:10:54.271988+09:00",
+ "updated": "2026-12-10T01:08:28.220023+09:00",
  "all": [
   {
-   "name": "해킹",
-   "count": 50,
-   "items": [
-    {
-     "title": "10월 해킹 에 12월 먹통까지…글로벌 200개 항공사 묶인 '아마데우스 리...",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305972",
-     "t": "2026-12-10T00:24:00+09:00",
-     "by": "financialpost.co.kr"
-    },
-    {
-     "title": "[사설] 일상이 된 대 해킹 …구시대적 방패로는 안 된다",
-     "link": "https://www.joongang.co.kr/article/25486212",
-     "t": "2026-12-10T00:24:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "진화하는 해킹",
-     "link": "http://www.kwangju.co.kr/article.php?aid=1796829000806163087",
-     "t": "2026-12-10T00:16:00+09:00",
-     "by": "kwangju.co.kr"
-    },
-    {
-     "title": "국내 대기업 첫 ‘해킹 셧다운’ LG엔솔, 사흘 만에 전 생산라인 재개",
-     "link": "https://www.donga.com/news/Economy/article/all/20261209/135173336/1",
-     "t": "2026-12-09T23:06:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "'해킹 공격' LG엔솔 글로벌 공장 15곳 모두 재가동… 셧다운 87시간만",
-     "link": "https://www.hankookilbo.com/news/article/A2026120922230000924?did=NA",
-     "t": "2026-12-09T22:36:00+09:00",
-     "by": "hankookilbo.com"
-    }
-   ]
-  },
-  {
    "name": "사이버 공격",
-   "count": 26,
+   "count": 25,
    "items": [
     {
      "title": "LG엔솔 글로벌 공장 15곳 생산 재개 … 사이버 공격에 87시간 셧다운",
@@ -74,8 +38,44 @@
    ]
   },
   {
+   "name": "해킹",
+   "count": 47,
+   "items": [
+    {
+     "title": "10월 해킹 에 12월 먹통까지…글로벌 200개 항공사 묶인 '아마데우스 리...",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305972",
+     "t": "2026-12-10T00:24:00+09:00",
+     "by": "financialpost.co.kr"
+    },
+    {
+     "title": "[사설] 일상이 된 대 해킹 …구시대적 방패로는 안 된다",
+     "link": "https://www.joongang.co.kr/article/25486212",
+     "t": "2026-12-10T00:24:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "진화하는 해킹",
+     "link": "http://www.kwangju.co.kr/article.php?aid=1796829000806163087",
+     "t": "2026-12-10T00:16:00+09:00",
+     "by": "kwangju.co.kr"
+    },
+    {
+     "title": "국내 대기업 첫 ‘해킹 셧다운’ LG엔솔, 사흘 만에 전 생산라인 재개",
+     "link": "https://www.donga.com/news/Economy/article/all/20261209/135173336/1",
+     "t": "2026-12-09T23:06:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "'해킹 공격' LG엔솔 글로벌 공장 15곳 모두 재가동… 셧다운 87시간만",
+     "link": "https://www.hankookilbo.com/news/article/A2026120922230000924?did=NA",
+     "t": "2026-12-09T22:36:00+09:00",
+     "by": "hankookilbo.com"
+    }
+   ]
+  },
+  {
    "name": "유출",
-   "count": 39,
+   "count": 36,
    "items": [
     {
      "title": "순천제일대 430명 개인정보 유출 ..\"보안 강화\"",
@@ -111,7 +111,7 @@
   },
   {
    "name": "공장",
-   "count": 31,
+   "count": 30,
    "items": [
     {
      "title": "LG에너지솔루션, 멈춘 지 87시간 만에 15개 공장 전부 가동…침입 경로...",
@@ -147,7 +147,7 @@
   },
   {
    "name": "글로벌",
-   "count": 27,
+   "count": 26,
    "items": [
     {
      "title": "10월 해킹 에 12월 먹통까지…글로벌 200개 항공사 묶인 '아마데우스 리...",

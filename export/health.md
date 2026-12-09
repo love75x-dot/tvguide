@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-10 00:10 (한국 시간)
+갱신: 2026-12-10 01:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 48건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **혈당** (질환·증상, 기사 49건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **혈압** (질환·증상, 기사 29건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **독감** (질환·증상, 기사 25건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **유산균** (영양제, 기사 23건)
@@ -18,6 +18,14 @@
 - **코로나** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
 
 ## 최근 24시간 건강 소식
+- “공복에 먹었다간 혈당 폭발”… 내과 의사가 말리는 ‘3가지 식품’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902261.html
+- 어릴 적 즐겨 먹던 짠 과자…성인 된 뒤 장 건강에 미치는 영향은 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261209232830
+- 귤 먹는데 옆에서 쳐다보는 강아지…한 조각 줘도 될까요? (ajunews.com) https://www.ajunews.com/view/20261209161455597
+- 50대 이상에선 대장암 줄었는데… 2040은 급증 (chosun.com) https://www.chosun.com/medical/2026/12/10/UWM7FAJW2VCAVCUGZNMONQOCAE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- [Dr.이은봉의 의학 연구 다이제스트] 사람들 방귀 패턴 궁금했던 의사들... (chosun.com) https://www.chosun.com/medical/2026/12/10/SMGBRZPTCVADFH7HRRPZR4XIO4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 잠 못 들게 하는 ‘뇌 스위치’만 끈다… 부작용 줄인 불면증 신약 국내... (chosun.com) https://www.chosun.com/economy/science/2026/12/10/WDPZ66TXQBFTJFVNMKCUPG7ZLI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- “건강검진부터 복지상담까지 한자리에” (koreatimes.com) https://www.koreatimes.com/article/11634617?utm_source=naver
+- 하루 5분 숨차게 움직이면치매 위험 절반으로 줄어 (chosun.com) https://www.chosun.com/economy/science/2026/12/10/HZE46KA5RVGFBAEYAIA2R43NF4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 겨울로 가는 계절에 좋은 고구마와 호박 (koreatimes.com) https://www.koreatimes.com/article/11634602?utm_source=naver
 - [사설]기대수명 84세 시대, 울산 건강수명 높여야 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1074806
 - 양산시, 인형극으로 알레르기비염 예방 법 교육 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600657
@@ -40,11 +48,3 @@
 - 고기 없이도 든든한 아침… 단백질 챙기는 채식 아침 메뉴 6 (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=581453&class=27&grp=
 - “한우 운동 장에 왜 그늘이?”…직사광선 줄여 고온 부담 완화 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=419267
 - 부산대 '노화 체취' 눈으로 본다 스마트폰 측정 센서 개발 (gnnews.co.kr) https://www.gnnews.co.kr/news/articleView.html?idxno=651246
-- 냉면에 달걀 나오는 이유… ‘위벽 보호’ 아닌 ‘ 혈당 급상승 방지’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902432.html
-- 홍수아, 한국보다 4배 번다더니…베이징서 “좋은 일 생기려나” (sports.donga.com) https://sports.donga.com/ent/article/all/20261209/135172709/1
-- 이화의료원 연구 팀, 데노수맙 투여 환자 발치 시기 대규모 분석 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612091946342519204ead0791_12
-- 전북현대 유스팀, 이십삼 ‘하이픽’과 맞손…유소년 선수 영양관리 강... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091932210340706
-- 대웅제약, 美 카이뮨과 항암 T세포 인게이저 'QYM2' 공동개발 나선다 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=154673
-- 이경규, “ 혈당 오를까봐 참는다”… 탄수화물 많아 위험한 ‘면 요리’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902742.html
-- 세종시 농작업 재해 예방 성과낸 '박정윤 팀장 국무총리 표창' (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=941547
-- 생선 많이 먹을수록 우울증 위험 낮아…육류는 종류별 연관성 달라 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630309

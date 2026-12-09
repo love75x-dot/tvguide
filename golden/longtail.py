@@ -35,6 +35,7 @@ DST = HERE.parent / "data" / "longtail.json"
 MIN_Q, MAX_Q = 30, 5000      # 롱테일로 보는 한 달 검색량 범위
 MIN_LEN = 6                  # 공백 빼고 최소 글자 수
 PER_SEED = 12                # 시작 키워드 하나당 남길 개수
+BUDGET_MIN = 35              # 한 번 실행에 쓰는 최대 시간(분). 넘으면 저장하고 다음 날 이어서
 AC_SUFFIX = ["추천", "방법", "준비물", "비용", "후기", "주의사항"]
 INTENT = [  # 검색 의도 꼬리표: (표시 이름, 들어 있으면 그 의도로 보는 단어)
     ("방법", ["방법", "하는법", "만드는법", "만들기", "순서", "레시피", "신청", "계산"]),
@@ -176,8 +177,12 @@ def main(do_all=False):
             or (x[0] == "e" and ever[x[1]].index(x[2]) % 3 == turn)]
     print(f"시작 키워드 {len(allseeds)}개 중 오늘 {len(todo)}개 처리", flush=True)
 
-    fresh = {}
+    todo.sort(key=lambda x: (x[0] not in soon, x in old, x[0] == "e"))   # 다가오는 달 → 처음 보는 것 → 나머지
+    fresh, t0 = {}, time.time()
     for i, (t, c, s) in enumerate(todo, 1):
+        if time.time() - t0 > BUDGET_MIN * 60:   # 시간이 모자라면 여기까지 저장하고 다음 실행에서 이어서
+            print(f"  시간 제한으로 {i - 1}/{len(todo)}개까지만 처리", flush=True)
+            break
         try:
             rows = process(s, c)
         except Exception as e:  # 하나 실패해도 나머지는 계속
@@ -185,8 +190,12 @@ def main(do_all=False):
             continue
         fresh[(t, c, s)] = {"u": today, "rows": rows}
         if i % 20 == 0:
-            print(f"  {i}/{len(todo)} 처리", flush=True)
+            print(f"  {i}/{len(todo)} 처리 ({(time.time() - t0) / 60:.0f}분)", flush=True)
+            save(today, cats, allseeds, fresh, old)
+    save(today, cats, allseeds, fresh, old)
 
+
+def save(today, cats, allseeds, fresh, old):
     out_seeds = []
     for key in allseeds:
         g = fresh.get(key) or old.get(key)

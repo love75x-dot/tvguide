@@ -26,7 +26,9 @@ TOPICS = [("정부 정책", ["정부 정책 발표", "정책브리핑"]),
           ("금리·물가", ["기준금리", "물가 상승", "대출 금리"]),
           ("주식·환율", ["코스피", "환율"]),
           ("세금·연금", ["연말정산", "국민연금", "세금 개편"]),
-          ("교통·개발", ["광역철도", "국가철도망", "GTX", "교통 호재", "신도시 개발", "철도 노선"]),
+          ("교통·개발", ["광역철도", "국가철도망", "GTX", "교통 호재", "신도시 개발", "철도 노선", "고속도로 개통", "지하철 연장"]),
+          ("부동산 호재", ["개발 호재", "재개발 재건축", "역세권 개발"]),
+          ("월급·생활경제", ["월급", "급여", "실수령액", "최저임금", "생활비 절약", "공공요금"]),
           ("경제 이슈", ["경제 이슈", "산업 이슈", "기업 이슈"])]
 APPLY = re.compile(r"신청|접수|모집|지원금|바우처|공모")
 DATE = re.compile(r"(\d{1,2})월\s*(\d{1,2})일\s*(?:\([월화수목금토일]\)\s*)?까지|~\s*(\d{1,2})월\s*(\d{1,2})일|~\s*(\d{1,2})\.\s*(\d{1,2})\b|(\d{1,2})\.\s*(\d{1,2})\.?\s*\([월화수목금토일]\)\s*까지")
@@ -127,14 +129,26 @@ def save_issues(d, name, pick=None):
         arts += [a for a in T.load(p, {"articles": []})["articles"] if a["t"] >= cut]
     out = {}
     pinned = []
+    cut3 = (T.NOW - dt.timedelta(days=3)).isoformat()
     for w in T.load(T.ROOT / "config" / "watch.json", {}).get(name, []):
-        try:
-            got = [a for a in watch_news(w) if a["t"] >= (T.NOW - dt.timedelta(days=7)).isoformat()]
-        except Exception as e:
-            print(f"  (관심 이슈 실패 {w}: {e})")
-            continue
-        if got:
-            pinned.append({"name": w, "count": len({a["by"] for a in got}), "pinned": True, "items": got[:5]})
+        if isinstance(w, str):
+            w = {"name": w, "queries": [w]}
+        got = []
+        if w.get("gov"):
+            got = sorted([a for a in arts if a.get("gov")], key=lambda a: a["t"], reverse=True)
+        for q in w.get("queries", []):
+            try:
+                got += [a for a in watch_news(q) if a["t"] >= cut3]
+            except Exception as e:
+                print(f"  (관심 분야 실패 {q}: {e})")
+        uniq, seen = [], set()
+        for a in sorted(got, key=lambda a: a["t"], reverse=True):
+            k = re.sub(r"[^가-힣A-Za-z0-9]", "", a["title"])[:20]
+            if k not in seen:
+                seen.add(k)
+                uniq.append({kk: a.get(kk, "") for kk in ("title", "link", "t", "by")})
+        if uniq:
+            pinned.append({"name": w["name"], "count": len({a["by"] for a in uniq}), "pinned": True, "items": uniq[:8]})
     for key, flt in (pick or {"all": None}).items():
         sub = [a for a in arts if not flt or flt(a)]
         found = issues.find(sorted(sub, key=lambda a: a["t"], reverse=True)[:500])

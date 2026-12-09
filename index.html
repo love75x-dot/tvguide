@@ -1050,13 +1050,13 @@ document.getElementById("newsQ").addEventListener("input", showNews);
 /* ---------- 지금 이슈 상자 ---------- */
 function issueBox(list, title){
   if(!list || !list.length) return "";
-  return `<div class="sec"><h2>${title}</h2></div><div class="card issues">` + list.map((x,i) => `<details class="iss"><summary><span class="rk">${i+1}</span><span class="nm"><b>${esc(x.name)}${x.pinned ? ' <em class="pin">관심</em>' : ""}</b><small>${x.pinned ? "최근 7일 · " : ""}언론사 ${x.count}곳 · ${esc(x.items[0]?.title || "")}</small></span></summary>
+  return `<div class="sec"><h2>${title}</h2></div><div class="card issues">` + list.map((x,i) => `<details class="iss"><summary><span class="rk">${i+1}</span><span class="nm"><b>${esc(x.name)}${x.pinned ? ' <em class="pin">관심</em>' : ""}</b><small>${x.pinned ? "최근 3일 · " : ""}언론사 ${x.count}곳 · ${esc(x.items[0]?.title || "")}</small></span></summary>
     ${x.items.map(a => `<a class="nw" href="${esc(a.link)}" target="_blank" rel="noopener">${esc(a.title)}<small>${esc(a.by||"")}</small></a>`).join("")}</details>`).join("") + `</div>`;
 }
 
 /* ---------- 경제·정책 ---------- */
 let ecDay = "live", ecTag = "all", ecRows = [];
-const EC_ORDER = ["정부 정책","지원금·복지","부동산","금리·물가","주식·환율","세금·연금","사실은 이렇습니다"];
+const EC_ORDER = ["교통·개발","부동산 호재","정부 정책","월급·생활경제","지원금·복지","부동산","세금·연금","금리·물가","주식·환율","경제 이슈","사실은 이렇습니다"];
 async function loadEcon(){
   const idx = await getJSON("data/econ/index.json", []);
   const iss = await getJSON("data/econ/issues.json", {});

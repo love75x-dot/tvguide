@@ -63,6 +63,31 @@ nav.main button.on{color:var(--text);border-bottom-color:var(--accent)}
 .row.live{background:var(--live);font-weight:600}
 .row.live time{color:var(--accent)}
 @media(min-width:900px){#grid{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}}
+/* 황금 키워드 */
+.gk{padding:14px 14px 10px;margin:4px 0 14px;border:1.5px solid #f2c94c}
+.gk-h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.gk-h h2{font-size:17px;margin:0}
+.gk-h small{color:var(--sub);font-size:12px}
+.gk-d{font-size:12.5px;color:var(--sub);margin:4px 0 10px;line-height:1.5}
+.gk-tools{display:flex;gap:6px;align-items:center;margin:8px 0 6px;flex-wrap:wrap}
+.gk-tools .seg2{display:flex;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.gk-tools .seg2 button{border:0;background:var(--card);color:var(--sub);font-size:12.5px;padding:6px 11px;cursor:pointer}
+.gk-tools .seg2 button.on{background:var(--text);color:var(--bg)}
+.gk-copy{margin-left:auto;border:0;background:#03c75a;color:#fff;border-radius:18px;padding:7px 13px;font-size:13px;font-weight:600;cursor:pointer}
+.gk-list{counter-reset:gk}
+.gk-r{display:grid;grid-template-columns:24px 1fr auto;gap:2px 8px;align-items:center;padding:9px 2px;border-top:1px solid var(--line);text-decoration:none}
+.gk-r .n{font-size:13px;color:var(--sub);text-align:center;font-variant-numeric:tabular-nums}
+.gk-r .k{font-size:15px;font-weight:600;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gk-r .m{grid-column:2/4;font-size:12px;color:var(--sub);font-variant-numeric:tabular-nums}
+.gk-r .m b{color:var(--text);font-weight:600}.gk-r .m b.up{color:var(--accent)}
+.gk-r .m i{font-style:normal;background:var(--soft);border-radius:4px;padding:0 5px;margin-right:5px}
+.gk-r:hover .k{text-decoration:underline}
+.gd2{font-size:11px;font-weight:700;border-radius:5px;padding:3px 6px;white-space:nowrap}
+.gd2.g{background:#fff4d6;color:#a16207}.gd2.a{background:var(--bluebg);color:var(--blue)}.gd2.b{background:var(--soft);color:var(--sub)}.gd2.r{background:var(--soft);color:var(--sub)}
+@media (prefers-color-scheme:dark){.gd2.g{background:#3a2f15;color:#f2c25b}}
+.gk-more{display:block;width:100%;margin-top:6px;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:10px;padding:9px;font-size:13px;cursor:pointer}
+.gk-fb{width:100%;height:110px;margin-top:6px;font-size:12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--text)}
+@media(min-width:900px){.gk-list.two{display:grid;grid-template-columns:1fr 1fr;column-gap:22px}}
 /* 키워드(API HUB) */
 .kh{display:grid;grid-template-columns:1fr 92px 54px 62px;gap:6px;padding:7px 14px;font-size:11px;color:var(--sub);border-bottom:1px solid var(--line)}
 .kh span:not(:first-child){text-align:right}
@@ -407,6 +432,18 @@ nav.main button:first-child{margin-left:auto}nav.main button:last-child{margin-r
   </div>
 
   <div id="s-kw" class="sub">
+    <section class="card gk" id="gk">
+      <div class="gk-h"><h2>💎 황금 키워드</h2><small id="gkDate">불러오는 중…</small></div>
+      <div class="gk-d">네이버 <b>한 달 검색량 ÷ 블로그 글 수</b>(황금 지수)로 고른, 찾는 사람은 많은데 글은 적은 키워드예요. <b>황금</b> = 지수 1 이상, <b>우수</b> = 0.3 이상. 매일 아침 6시에 16개 분야를 새로 골라요.</div>
+      <div class="chips" id="gkCats"></div>
+      <div class="gk-tools">
+        <div class="seg2" id="gkMode"><button data-m="best" class="on">황금·우수</button><button data-m="gold">황금만</button><button data-m="all">전체</button></div>
+        <button class="gk-copy" id="gkCopy">키워드 복사</button>
+      </div>
+      <textarea class="gk-fb" id="gkFb" readonly hidden></textarea>
+      <div class="gk-list" id="gkList"><div class="empty">불러오는 중…</div></div>
+      <button class="gk-more" id="gkMore" hidden>더 보기</button>
+    </section>
     <div class="datebar"><button id="kwPrev">‹</button><b id="kwDate">-</b><button id="kwNext">›</button></div>
     <div class="note" id="kwNote">네이버 데이터랩 기준 <b>인기도</b>(최근 7일, 가장 많이 찾은 키워드 = 100)와 <b>상승률</b>(최근 3일 vs 그 전 7일), 네이버 <b>블로그 글 수</b>로 경쟁도를 보여줘요. <b>쓰기 좋음</b> = 찾는 사람에 비해 글이 적은 키워드, <b>오늘 뜸</b> = 그 분야 오늘 뉴스에 자주 나온 단어. 키워드를 누르면 사람들이 묻는 질문이 나와요.</div>
     <div class="chips" id="kwAreas"></div>
@@ -625,7 +662,7 @@ function go(c, p){
   }
   if(["ent","news","tv","econ","kw"].includes(page)){
     show("topics", page);
-    if(page === "kw"){ kwGroup = "all"; loadKw(); }
+    if(page === "kw"){ kwGroup = "all"; loadKw(); loadGolden(); }
     else ({ent: loadEnt, news: loadNews, econ: loadEcon, tv: renderWeek})[page]();
   } else if(page === "car" || page === "moto"){ show("cars"); carKind = page; document.getElementById("carKind").hidden = true; loadCars(); }
   else if(page === "trend"){ show("shop"); shopSub = "trend"; loadShop(); }
@@ -940,6 +977,54 @@ function renderEnt(){
     const C2 = claims(); if(C2[b.dataset.k]) delete C2[b.dataset.k]; else C2[b.dataset.k] = Date.now();
     store.set("claims", C2); renderEnt(); });
 }
+
+/* ---------- 황금 키워드 (data/golden.json, 매일 6시) ---------- */
+let gk = null, gkCat = store.get("gkCat", "all"), gkMode = store.get("gkMode", "best"), gkShown = 10;
+const GKL = {g:"황금", a:"우수", b:"보통", r:"레드오션"};
+async function loadGolden(){
+  if(!gk){
+    const d = await getJSON("data/golden.json", null);
+    if(!d){ document.getElementById("gkList").innerHTML = '<div class="empty">황금 키워드를 불러오지 못했어요. 잠시 후 새로고침해 주세요.</div>'; return; }
+    gk = d; gk.items = d.rows.map(r => ({c: d.cats[r[0]], k: r[1], g: r[2], s: r[3], x: r[4], q: r[5], d: r[6]}));
+    if(gkCat !== "all" && !d.cats.includes(gkCat)) gkCat = "all";
+  }
+  renderGolden();
+}
+function gkRows(){
+  return gk.items.filter(r => (gkCat === "all" || r.c === gkCat) &&
+    (gkMode === "all" || r.g === "g" || (gkMode === "best" && r.g === "a")));
+}
+function renderGolden(){
+  const [gy, gm, gdd] = gk.date.split("-").map(Number), gw = new Date(Date.UTC(gy, gm-1, gdd)).getUTCDay();
+  document.getElementById("gkDate").textContent = `${gm}월 ${gdd}일(${WD[gw]}) 기준`;
+  const gold = c => gk.items.filter(r => r.g === "g" && (c === "all" || r.c === c)).length;
+  const cats = document.getElementById("gkCats");
+  cats.innerHTML = ["all"].concat(gk.cats).map(c => `<button data-c="${esc(c)}" class="${c===gkCat?"on":""}">${c==="all"?"전체":esc(c)}${gold(c)?`<small>💎${gold(c)}</small>`:""}</button>`).join("");
+  cats.querySelectorAll("button").forEach(b => b.onclick = () => { gkCat = b.dataset.c; store.set("gkCat", gkCat); gkShown = 10; renderGolden(); });
+  document.querySelectorAll("#gkMode button").forEach(b => b.classList.toggle("on", b.dataset.m === gkMode));
+  const rows = gkRows(), list = document.getElementById("gkList");
+  list.classList.toggle("two", rows.length > 4);
+  list.innerHTML = rows.slice(0, gkShown).map((r, i) => `<a class="gk-r" href="https://search.naver.com/search.naver?ssc=tab.blog.all&query=${encodeURIComponent(r.k)}" target="_blank" rel="noopener">
+      <span class="n">${i+1}</span><span class="k">${esc(r.k)}</span><span class="gd2 ${r.g}">${GKL[r.g]}</span>
+      <span class="m">${gkCat==="all"?`<i>${esc(r.c)}</i>`:""}검색 <b>${fmtN(r.q)}</b> · 글 <b>${fmtN(r.d)}</b> · 지수 <b class="${r.x>=1?"up":""}">${r.x}</b></span></a>`).join("")
+    || '<div class="empty">이 분야는 오늘 조건에 맞는 키워드가 없어요. "전체"를 눌러 보세요.</div>';
+  const more = document.getElementById("gkMore");
+  more.hidden = rows.length <= gkShown;
+  more.textContent = `더 보기 (${Math.min(gkShown, rows.length)} / ${rows.length})`;
+  document.getElementById("gkCopy").textContent = `키워드 복사 (${rows.length})`;
+}
+document.getElementById("gkMode").onclick = e => { const b = e.target.closest("button"); if(!b) return; gkMode = b.dataset.m; store.set("gkMode", gkMode); gkShown = 10; renderGolden(); };
+document.getElementById("gkMore").onclick = () => { gkShown += 20; renderGolden(); };
+document.getElementById("gkCopy").onclick = async () => {
+  if(!gk) return;
+  const rows = gkRows(), fb = document.getElementById("gkFb");
+  if(!rows.length){ toast("복사할 키워드가 없어요"); return; }
+  const text = gkCat === "all"
+    ? gk.cats.map(c => { const k = rows.filter(r => r.c === c).map(r => r.k); return k.length ? `[${c}]\n${k.join("\n")}` : ""; }).filter(Boolean).join("\n\n")
+    : rows.map(r => r.k).join("\n");
+  try{ await navigator.clipboard.writeText(text); fb.hidden = true; toast(`${rows.length}개 키워드를 복사했어요`); }
+  catch(e){ fb.hidden = false; fb.value = text; fb.focus(); fb.select(); toast("아래 칸을 길게 눌러 복사해 주세요"); }
+};
 
 /* ---------- 키워드 ---------- */
 let kwIdx = [], kwDay = null, kwGroup = "all", kwData = null;

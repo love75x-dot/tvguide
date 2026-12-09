@@ -50,6 +50,7 @@ INTENT = [  # 검색 의도 꼬리표: (표시 이름, 들어 있으면 그 의�
     ("주의", ["주의사항", "주의", "부작용", "증상", "원인", "대처", "응급", "금지"]),
     ("대상", ["아이랑", "아이와", "아기", "유아", "초등", "중학생", "고등학생", "부모님", "여자", "남자", "20대", "30대", "40대", "50대", "직장인", "자취", "1인", "커플", "가족", "혼자"]),
 ]
+NOISE = ["꿈", "영어로", "제작업체", "도매", "구인", "채용"]   # 글감으로 쓰기 어려운 검색어
 norm = lambda s: re.sub(r"\s+", "", str(s)).upper()
 
 
@@ -133,7 +134,7 @@ def process(seed, cat):
     # 3) 검색량 모르는 자동완성 후보는 따로 조회 (많으면 앞쪽 30개까지)
     need = [k for n, k in cands.items() if n not in stats][:30]
     stats.update(ad_stats(need))
-    excl = score.EXCLUDE
+    excl = score.EXCLUDE + NOISE
     pool, quiet = [], []
     for n, k in cands.items():
         it = stats.get(n)

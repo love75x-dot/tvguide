@@ -4,9 +4,6 @@ on:
   schedule:
     - cron: "30 21 * * *"   # 매일 한국 시간 오전 6시 30분 (황금 키워드 다음)
   workflow_dispatch:
-  push:                     # 미리보기용 수집 (합치기 전에 지움)
-    branches: [claude/project-thread-tsalaz]
-    paths: [golden/longtail.py]
 
 permissions:
   contents: write
@@ -32,7 +29,7 @@ jobs:
           NAVER_AD_CUSTOMER_ID: ${{ secrets.NAVER_AD_CUSTOMER_ID }}
           NAVER_CLIENT_ID: ${{ secrets.NAVER_HUB_ID }}
           NAVER_CLIENT_SECRET: ${{ secrets.NAVER_HUB_SECRET }}
-        run: python longtail.py ${{ github.event_name == 'push' && '--all' || '' }}
+        run: python longtail.py
       - name: 결과 저장
         run: |
           git config user.name "tvguide-bot"

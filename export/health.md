@@ -1,16 +1,16 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-09 15:10 (한국 시간)
+갱신: 2026-12-09 16:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 52건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
-- **독감** (질환·증상, 기사 31건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **혈당** (질환·증상, 기사 49건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **독감** (질환·증상, 기사 33건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈압** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **유산균** (영양제, 기사 24건)
+- **폐암** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 에 좋은
 - **지방간** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 에 좋은
-- **콜레스테롤** (질환·증상, 기사 15건) · 많이 다룬 방향: 에 좋은
-- **치매** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **폐암** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은
+- **치매** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **당뇨** (질환·증상, 기사 13건)
-- **염증** (질환·증상, 기사 12건) · 많이 다룬 방향: 먹는 법, 부작용
+- **콜레스테롤** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은
+- **염증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용
 - **커피** (식품·제철, 기사 11건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **단백질** (영양제, 기사 10건)
 - **코로나** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 부작용
@@ -18,33 +18,33 @@
 - **수면** (운동·생활, 기사 8건) · 많이 다룬 방향: 먹는 법
 
 ## 최근 24시간 건강 소식
-- 중구민 마음건강 20년 지기 '중구정신건강복지센터', 복지부 평가서 3회... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=324255
-- [의사 엄융의의 K-건강법] 몸 속 보이지 않는 통신망, 호르몬 (yna.co.kr) https://www.yna.co.kr/view/AKR20261209121000371?input=1195m
-- 먹는 임신중지약 국내 첫 허가…임신 9주까지 사용 가능 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202612091509298577de3f0aa1be_7
-- 악사손보, 통풍·대상포진·심뇌혈관 질환 보장…건강보험 특약 소개 (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=91150
-- 건강해소아청소년과의원, 끌레도르몬테소리와 영유아 발달교육 업무협... (bokuennews.com) http://www.bokuennews.com/news/article.html?no=288425
-- 대웅제약, 美 카이뮨과 이중항체 항암제 공동개발 추진 (medicopharma.co.kr) https://www.medicopharma.co.kr/news/articleView.html?idxno=70874
-- 경기 광주시, AI·IoT 활용 어르신 건강 관리 성과 확인 (viva100.com) https://www.viva100.com/article/20261209500869
-- 영천시, 경북 건강증진사업 성과대회서 2개 분야 수상 (breaknews.com) http://www.breaknews.com/1258206
-- 이지아, 인상 달라진 이유는 성형 아니었다?…‘중안부 운동 ·메이크업... (kormedi.com) https://kormedi.com/?p=2920855
-- 대웅제약, 카이뮨과 TCE 치료제 개발…"항암 파이프라인 강화" (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261209500689
-- "중금속 부작용 없이 암세포만 콕 집어 태운다"… 이화여대, 물속서 작... (dailysmart.co.kr) http://www.dailysmart.co.kr/news/articleView.html?idxno=133896
-- 구리시, 구리전통시장서 겨울철 감염병·에이즈 예방 홍보 캠페인 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=731262
-- 40대 깊어지는 주름과의 전쟁…암웨이 '아티스트리 랩스 프로 레티놀' 일... (mtn.co.kr) https://news.mtn.co.kr/article/2026120914451489930
-- 고형암 T세포 인게이저, 부작용 낮출까…대웅제약·美 카이뮨 공동개발 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=569959
-- 다이어트할 때 특히 좋다… 열량 낮고 식이섬유 풍부해 먹기 좋은 '의외... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181667
-- "충분히 자도 피곤하다면?"… 약사가 알려주는 '비타민 B군'이 중요한 이... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71095
-- [인천소식]제물포구, 중대재해 예방 안전보건회의 등 (newsis.com) https://www.newsis.com/view/NISX20261209_0003902092
-- 치매 환자와 '비만의 역설'…"과체중일수록 오래 산다" (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261209133427
-- 대웅제약, 美 카이뮨과 이중항체 항암제 개발 착수 (medisobizanews.com) http://www.medisobizanews.com/news/articleView.html?idxno=145328
-- 대구 달성군보건소, 비만예방사업 우수기관 선정···복지부 장관 표창 (kbsm.net) https://www.kbsm.net/news/view.php?idx=545320
-- 1기 위암 환자도, 폐암 5년 생존자도⋯꾸준한 추적 관찰이 중요한 이유 (kormedi.com) https://kormedi.com/?p=2921834
-- 에스더포뮬러, 미국 틱톡샵 거래액 1년 새 13배 급증… 입에 녹여 먹는... (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=772149
-- 영천시, 경북 건강관리사업 평가 2관왕…심뇌혈관 대상·아토피 최우수 (queen.co.kr) http://www.queen.co.kr/news/articleView.html?idxno=467672
-- 한국인 기대수명 84년…사망원인 1위 암 줄고 폐렴 늘어 (segye.com) https://www.segye.com/newsView/20261209510886?OutUrl=naver
-- 노희목 대구시한의사회장 “한의 난임 치료 지원, 저출생 극복 핵심 마... (yeongnam.com) https://www.yeongnam.com/web/view.php?key=20261209025365139
-- 영천시, 심뇌혈관·아토피 예방 사업 '2관왕' 쾌거 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=733036
-- 고령 환자에서 근력 운동 의 효과 는 어디까지인가요? / 연세산돌병원 신... (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98539
-- 용인시 수지구보건소, 영양·신체활동 사업 2개 부문 수상 (viva100.com) https://www.viva100.com/article/20261209500831
-- [메디컬금강]빙판길 낙상, 고관절 골절이 위험한 이유 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1198487
-- 겨울철 ‘나쁜 습관 4가지’만 고쳐도…감기 뚝! (lady.khan.co.kr) https://lady.khan.co.kr/khlady.html?mode=view&artid=202612091445001&code=14
+- 강남구 도곡1동, 1인가구 60명에 식생활·운동·마음돌봄 지원 (siminilbo.co.kr) https://www.siminilbo.co.kr/news/newsview.php?ncode=1160290758551021
+- 中企 옴부즈만·기업은행, ‘참 좋은 중소기업·소상공인’ 42명 포상 (biz.chosun.com) https://biz.chosun.com/industry/business-venture/2026/12/09/CEJCTTLZ5ZEGPDOKNWFPFG3XFE/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- ‘진동’ 폼롤러, 일반 폼롤러 비해 근육통 완화 효과 크지 않다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902319.html
+- 황톳길 조성에 210억·세계 최초 기술개발…참 좋은 중소기업인 42명 포... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2028756
+- 최승재 중기 옴부즈만 "좋은 기업, 성과 이웃·지역과 함께 나누는 기업... (mt.co.kr) https://www.mt.co.kr/economy/2026/12/09/2026120913513017333
+- 건강칼럼/ 후두염, 단순한 목소리 변화로 넘겨서는 안 되는 이유 (ksg.co.kr) https://www.ksg.co.kr/news/main_newsView.jsp?pNum=148679
+- 익산소방서, 구급대원 감염 예방 ·안전관리 강화 논의 (domin.co.kr) http://www.domin.co.kr/news/articleView.html?idxno=1578344
+- 만성 질환 고령 환자 척추수술 합병증, 기저 질환 ·수혈량으로 예측 (seoul.co.kr) https://www.seoul.co.kr/news/society/health-medical/2026/12/09/20261209500209?wlog_tag3=naver
+- "위험 앞에서 물러서지 않았다"…생명 구한 14명의 '영웅들' (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=245544
+- 폐암 완치 후에도 정기적으로 CT 검사 받으면··· 사망률 34% 낮아 (khan.co.kr) https://www.khan.co.kr/article/202612091555011
+- 광주시, AI·IoT 기반 어르신 건강 관리 사업 성과…신체활동 개선율 86.7... (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=405166
+- 콜마비앤에이치, 농림축산 식품 과학기술대상서 연구개발 성과 인정 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=305905
+- 대웅제약, 美 카이뮨과 이중항체 항암제 공동 개발 계약 (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=906103
+- 보고신약, 약국 전용 '간 건강 에너지Q' 디자인등록결정 (dailypharm.com) https://dailypharm.com/user/news/345555?REFERER=NP
+- 인천 제물포구, 중대재해 예방 위한 부서별 안전관리 점검 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2029062
+- 대구 달성군보건소, 비만예방관리 유공 복지부 장관 표창…전국 17곳 중... (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4123789
+- 대웅제약, 기존 TCE 한계 개선 목표…차세대 이중항체 항암제 공동개발 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=141889
+- 아이 독감 에 타미플루 꼭 먹어야 할까…고위험군은 조기 치료 중요 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630493
+- [위클리오늘] 광주시, 부시장 자살예방관 지정 (weeklytoday.com) http://www.weeklytoday.com/news/articleView.html?idxno=805090
+- 폐암 치료 후 5년, 안심은 일러요…흉부 CT검사 지속 여부 살펴야 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=102730
+- 대웅제약, 美바이오기업 손잡고 ‘이중항체 항암제’ 개발 도전 (segyebiz.com) http://www.segyebiz.com/newsView/20261209513422?OutUrl=naver
+- 대웅제약, 미국 카이뮨과 이중항체 항암제 개발 (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82472
+- 콜마비앤에이치, 국산 약용작물 활용 ‘헤모힘’ 연구로 농 식품 부 장관... (todayeconomic.com) https://www.todayeconomic.com/news/article.html?no=33208
+- 겨울엔 독감 만 조심해선 안 된다… 질병관리청도 각별하게 주의 당부했... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181753
+- 잠 못 드는 8억5000만명 잡아라…빅파마, 불면증 치료제 각축 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=330703
+- [2026 식탁 결산] (중) ‘저당·고단백’ 넘어 ‘ 건강 지능’ 시대로 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261209500733
+- 식약처, 식품 표시제도 개정 기준 설명회 개최 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=212793
+- 대웅제약, 이중항체 항암제 개발 착수…美 카이뮨 손잡아 (press9.kr) http://www.press9.kr/news/articleView.html?idxno=88031
+- 대웅제약, 이중항체 항암제 개발 본격화 (kmedinfo.co.kr) http://www.kmedinfo.co.kr/news/articleView.html?idxno=99462
+- 광주시 "어르신 354명 대상 디지털 건강 관리 사업 추진…건강지표 개선... (ajunews.com) https://www.ajunews.com/view/20261209153015379

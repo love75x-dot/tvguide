@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09T15:10:43.403857+09:00",
+ "updated": "2026-12-09T16:08:36.300408+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 52,
+   "count": 49,
    "angles": [
     "부작용",
     "효능",
@@ -46,13 +46,25 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 31,
+   "count": 33,
    "angles": [
     "에 좋은",
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "아이 독감 에 타미플루 꼭 먹어야 할까…고위험군은 조기 치료 중요",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630493",
+     "t": "2026-12-09T15:46:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "겨울엔 독감 만 조심해선 안 된다… 질병관리청도 각별하게 주의 당부했...",
+     "link": "https://www.wikitree.co.kr/articles/1181753",
+     "t": "2026-12-09T15:42:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "당진시, 독감 ·코로나19 예방접종 당부",
      "link": "http://www.djtimes.co.kr/news/articleView.html?idxno=114571",
@@ -70,18 +82,6 @@
      "link": "https://www.imaeil.com/page/view/2026120812145062345",
      "t": "2026-12-09T06:31:00+09:00",
      "by": "imaeil.com"
-    },
-    {
-     "title": "독감 비급여 주사비 5년새 5배·보험금 3년새 33배…가격 공개로 처방 바...",
-     "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541284",
-     "t": "2026-12-09T05:56:00+09:00",
-     "by": "apsk.co.kr"
-    },
-    {
-     "title": "제주 독감·리노바이러스 동시 유행…주의 당부",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261209052708EKk",
-     "t": "2026-12-09T05:28:00+09:00",
-     "by": "yonhapnewstv.co.kr"
     }
    ]
   },
@@ -166,6 +166,47 @@
    ]
   },
   {
+   "name": "폐암",
+   "kind": "질환·증상",
+   "count": 17,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "폐암 완치 후에도 정기적으로 CT 검사 받으면··· 사망률 34% 낮아",
+     "link": "https://www.khan.co.kr/article/202612091555011",
+     "t": "2026-12-09T15:55:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "폐암 치료 후 5년, 안심은 일러요…흉부 CT검사 지속 여부 살펴야",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=102730",
+     "t": "2026-12-09T15:44:00+09:00",
+     "by": "k-health.com"
+    },
+    {
+     "title": "폐암 5년 생존했다고 안심은 금물…완치 후 CT 검사, 사망률 34% 낮춰",
+     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/09/20261209500194?wlog_tag3=naver",
+     "t": "2026-12-09T15:36:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "1기 위암 환자도, 폐암 5년 생존자도⋯꾸준한 추적 관찰이 중요한 이유",
+     "link": "https://kormedi.com/?p=2921834",
+     "t": "2026-12-09T14:58:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "폐암 완치 판정 후에도 흉부 CT 필요…장기 생존자 사망률 34% 감소",
+     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018493",
+     "t": "2026-12-09T11:44:00+09:00",
+     "by": "bosa.co.kr"
+    }
+   ]
+  },
+  {
    "name": "지방간",
    "kind": "질환·증상",
    "count": 16,
@@ -207,55 +248,22 @@
    ]
   },
   {
-   "name": "콜레스테롤",
+   "name": "치매",
    "kind": "질환·증상",
    "count": 15,
    "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "콜레스테롤 100 미만 안심? 관상동맥 질환 환자는 55 아래로 낮춰야",
-     "link": "https://www.donga.com/news/Health/article/all/20261208/135157761/2",
-     "t": "2026-12-09T04:33:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "배변 편하고 콜레스테롤 개선… 장 건강 돕는 차전자피 주목",
-     "link": "https://www.donga.com/news/Health/article/all/20261208/135157867/2",
-     "t": "2026-12-09T04:32:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "정관장, 혈당·콜레스테롤·혈압 관리 '레드써클 토탈케어' 출시",
-     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46038",
-     "t": "2026-12-07T17:06:00+09:00",
-     "by": "s-journal.co.kr"
-    },
-    {
-     "title": "정관장, 홍삼 앞세워 대사 건강 시장 공략…혈당·혈압·콜레스테롤 통...",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065597340348872",
-     "t": "2026-12-07T16:20:00+09:00",
-     "by": "megaeconomy.co.kr"
-    },
-    {
-     "title": "정관장, 건강 관리 브랜드 '레드써클' 론칭...혈당·혈압·콜레스테롤 통...",
-     "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92200",
-     "t": "2026-12-07T16:12:00+09:00",
-     "by": "niceeconomy.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 14,
-   "angles": [
     "부작용",
     "먹는 법",
-    "에 좋은"
+    "에 좋은",
+    "효능"
    ],
    "items": [
+    {
+     "title": "새끼손가락 운동 이 치매 막을까…손동작의 예방 효과 근거 부족",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630488",
+     "t": "2026-12-09T15:26:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "치매 환자와 '비만의 역설'…\"과체중일수록 오래 산다\"",
      "link": "https://zdnet.co.kr/view/?no=20261209133427",
@@ -279,53 +287,6 @@
      "link": "http://www.yonhapnewstv.co.kr/news/AKR20261209131513SzP",
      "t": "2026-12-09T13:16:00+09:00",
      "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "비만의 '반전'…치매 진단시 사망 위험 27% 낮았다, 왜? [매일비타민]",
-     "link": "https://www.imaeil.com/page/view/2026120911443197896",
-     "t": "2026-12-09T12:22:00+09:00",
-     "by": "imaeil.com"
-    }
-   ]
-  },
-  {
-   "name": "폐암",
-   "kind": "질환·증상",
-   "count": 14,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "1기 위암 환자도, 폐암 5년 생존자도⋯꾸준한 추적 관찰이 중요한 이유",
-     "link": "https://kormedi.com/?p=2921834",
-     "t": "2026-12-09T14:58:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "폐암 완치 판정 후에도 흉부 CT 필요…장기 생존자 사망률 34% 감소",
-     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018493",
-     "t": "2026-12-09T11:44:00+09:00",
-     "by": "bosa.co.kr"
-    },
-    {
-     "title": "폐암 완치 후 '이 검사'…\"사망 위험 34% 낮춘다\"",
-     "link": "https://www.newsis.com/view/NISX20261209_0003901667",
-     "t": "2026-12-09T11:06:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "\"폐암 완치 판정 후에도 정기 CT 검사 중요…사망 위험 34%↓\"",
-     "link": "https://www.dailian.co.kr/news/view/1725038/?sc=Naver",
-     "t": "2026-12-09T10:54:00+09:00",
-     "by": "dailian.co.kr"
-    },
-    {
-     "title": "폐암 완치 후 정기 CT 검사, 장기 생존에 도움",
-     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34244",
-     "t": "2026-12-09T10:40:00+09:00",
-     "by": "jhealthmedia.joins.com"
     }
    ]
   },
@@ -368,11 +329,50 @@
    ]
   },
   {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 13,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "정관장, 혈당·콜레스테롤·혈압 관리 '레드써클 토탈케어' 출시",
+     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46038",
+     "t": "2026-12-07T17:06:00+09:00",
+     "by": "s-journal.co.kr"
+    },
+    {
+     "title": "정관장, 홍삼 앞세워 대사 건강 시장 공략…혈당·혈압·콜레스테롤 통...",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065597340348872",
+     "t": "2026-12-07T16:20:00+09:00",
+     "by": "megaeconomy.co.kr"
+    },
+    {
+     "title": "정관장, 건강 관리 브랜드 '레드써클' 론칭...혈당·혈압·콜레스테롤 통...",
+     "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92200",
+     "t": "2026-12-07T16:12:00+09:00",
+     "by": "niceeconomy.co.kr"
+    },
+    {
+     "title": "아몬드 vs 땅콩, 콜레스테롤 낮추는 데 더 좋은 견과류는?",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71074",
+     "t": "2026-12-07T16:02:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "정관장, 콜레스테롤·혈당·혈압 관리 '레드써클 토탈케어' 출시",
+     "link": "http://www.babytimes.co.kr/news/articleView.html?idxno=74909",
+     "t": "2026-12-07T12:30:00+09:00",
+     "by": "babytimes.co.kr"
+    }
+   ]
+  },
+  {
    "name": "염증",
    "kind": "질환·증상",
-   "count": 12,
+   "count": 11,
    "angles": [
-    "먹는 법",
     "부작용"
    ],
    "items": [
@@ -395,16 +395,16 @@
      "by": "voakorea.com"
     },
     {
-     "title": "“3000원 투자로 염증 줄인다” 쪄서 먹으면 훨씬 좋은 ‘가지’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802969.html",
-     "t": "2026-12-09T00:02:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
      "title": "아침에 먹는 ‘이 음식 ’, 염증 줄인다? 만성 염증 막는 아침 습관 8가지",
      "link": "https://kormedi.com/?p=2920296",
      "t": "2026-12-08T22:06:00+09:00",
      "by": "kormedi.com"
+    },
+    {
+     "title": "“염증물질 먹는 셈”… 의사가 뜯어 말리고 싶다는 ‘식습관’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802408.html",
+     "t": "2026-12-08T18:31:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   },

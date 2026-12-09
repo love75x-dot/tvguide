@@ -134,7 +134,7 @@
     if (lt) return render();
     p = p || getJSON("data/longtail.json", null);
     const d = await p;
-    if (!d || !d.seeds) { p = null; document.getElementById("ltList").innerHTML = '<div class="empty">롱테일 키워드를 불러오지 못했어요. 잠시 후 새로고침해 주세요.</div>'; document.getElementById("ltDate").textContent = ""; return; }
+    if (!d || !d.seeds) { p = null; document.getElementById("ltList").innerHTML = '<div class="empty">롱테일 키워드를 아직 모으는 중이에요. 첫 수집이 끝나면 여기에 나와요.</div>'; document.getElementById("ltDate").textContent = ""; return; }
     lt = d; render();
   };
   if (box.offsetParent) window.loadLongtail();

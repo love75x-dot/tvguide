@@ -1,14 +1,14 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-10 04:10 (한국 시간)
+갱신: 2026-12-10 05:12 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 51건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **혈당** (질환·증상, 기사 52건) · 많이 다룬 방향: 부작용, 효능, 먹는 법, 에 좋은
 - **혈압** (질환·증상, 기사 29건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **독감** (질환·증상, 기사 25건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **유산균** (영양제, 기사 23건)
 - **지방간** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용
 - **콜레스테롤** (질환·증상, 기사 15건) · 많이 다룬 방향: 에 좋은
+- **당뇨** (질환·증상, 기사 14건)
 - **폐암** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은
-- **당뇨** (질환·증상, 기사 13건)
 - **치매** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **커피** (식품·제철, 기사 12건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **단백질** (영양제, 기사 10건)
@@ -18,6 +18,17 @@
 - **코로나** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
 
 ## 최근 24시간 건강 소식
+- 식약처, RSV 감염증 예방 단클론항체 비임상·임상 고려사항 안내서 제... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510978916
+- 세대를 이어주는 ‘쌀밥'…이제는 온 가족의 ‘영양 챙김이' [건강한겨... (hani.co.kr) https://www.hani.co.kr/arti/hanihealth/healthlife/1291316.html
+- ‘당뇨발 방지 신발’로 시작…18년간 당뇨 환자 지원 확대 [제1회 대한... (hani.co.kr) https://www.hani.co.kr/arti/hanihealth/pharm/1291320.html
+- “치료비부터 이동·돌봄·마음까지…환자가 마주한 ‘삶의 장벽’ 낮춰... (hani.co.kr) https://www.hani.co.kr/arti/hanihealth/pharm/1291326.html
+- 인구감소지역 영양군의 농어촌기본소득 실험…“월 20만원 쓰러 일부러... (hani.co.kr) https://www.hani.co.kr/arti/area/yeongnam/1291318.html
+- 암세포 공격만으론 불충분…‘면역세포가 싸울 수 있는 환경’ 살펴야 ... (hani.co.kr) https://www.hani.co.kr/arti/hanihealth/healthcolumn/1291325.html
+- 도토리묵밥 ‘더 건강 하게’ 먹는 법… “혈당 생각하면 밥은 반 공기만... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902504.html
+- "추워서 무릎 시큰한 줄 알았는데"…관절염 아닌 '이 질환'일 수도 (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81209
+- ‘흡연’ 급성콩팥병 위험 57% 쑥…‘이만큼’ 금연땐 비흡연자만큼 뚝 (nongmin.com) https://www.nongmin.com/article/20261209500051
+- 대기 시간 단축… 암 환자 내원 3일 만에 치료 계획 완성 (donga.com) https://www.donga.com/news/Health/article/all/20261210/135172492/2
+- 20kg 감량 제이제이, 기상 직후 실천하는 ‘ 다이어트 루틴’… 뭐야? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902522.html
 - “아침 사과가 금이라더니”…먹는 순서 바꿨더니 혈당에 놀라운 변화 ... (sedaily.com) https://www.sedaily.com/article/20124904?ref=naver
 - 적은 양에 충분한 영양 담은 ‘스몰 밀’ 식품 주목 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612100347003?pt=nv
 - “ 혈당 걱정 덜어내는 법”… ‘빵순이’ 웬디의 특별한 비결 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902191.html
@@ -37,14 +48,3 @@
 - 양산시, 인형극으로 알레르기비염 예방 법 교육 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600657
 - “금연, 도대체 몇 년 해야 효과 있나”…115만명 추적해 보니 ‘딱 이 ... (seoul.co.kr) https://www.seoul.co.kr/news/life/health-news/2026/12/09/20261209500206?wlog_tag3=naver
 - “눈 뜨자마자 ‘이것’ 드세요”…쾌변 돕고 장 건강 지키는 아침 습관... (kormedi.com) https://kormedi.com/?p=2921159
-- 이윤석, 건강 적신호...3개월 칩거 생활 고백→핼쑥해진 근황 [MHN:픽] (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1731287
-- 구미시, 경상북도 심뇌혈관 질환 예방 관리 성과대회서 2년 연속 수상 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2029221
-- [윤정호의 앵커칼럼] 면역이 무너질 때 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990296.html
-- 양산보건소, 알레르기 비염 예방 인형극 호응 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=588704
-- 이윤석, 건강 문제로 3개월간 칩거 "아파서 집에만 있다가 나오니까 피... (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-09/202612090100060360004627
-- 영천시, 道 건강증진사업 평가 '2관왕' (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=567857
-- 서원대, 백범김구기념관서 열린 NSCA Korea 콘퍼런스서 연구 결과 발표 (breaknews.com) http://www.breaknews.com/1258323
-- 쌈디, 40대에도 시술 없이 꿀피부 유지 비결? “‘이 음식’ 안 먹어” (kormedi.com) https://kormedi.com/?p=2920609
-- [포천 소식] '가축분뇨 처리 및 온실가스 감축계획 수립 연구 용역' 중간... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2502792
-- 손보협회, 교통안전 유공자 발굴…사고 예방 지원 지속 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=212840
-- ‘애프터 다이어트 시장’ 활활…‘오젬픽 뷰티’ (mk.co.kr) https://www.mk.co.kr/article/12226233

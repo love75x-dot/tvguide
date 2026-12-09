@@ -1,16 +1,23 @@
 {
- "updated": "2026-12-10T04:10:00.495690+09:00",
+ "updated": "2026-12-10T05:12:25.345027+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 51,
+   "count": 52,
    "angles": [
     "부작용",
     "효능",
+    "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "도토리묵밥 ‘더 건강 하게’ 먹는 법… “혈당 생각하면 밥은 반 공기만...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902504.html",
+     "t": "2026-12-10T05:01:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "“아침 사과가 금이라더니”…먹는 순서 바꿨더니 혈당에 놀라운 변화 ...",
      "link": "https://www.sedaily.com/article/20124904?ref=naver",
@@ -33,12 +40,6 @@
      "title": "냉면에 달걀 나오는 이유… ‘위벽 보호’ 아닌 ‘ 혈당 급상승 방지’",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902432.html",
      "t": "2026-12-09T20:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "이경규, “ 혈당 오를까봐 참는다”… 탄수화물 많아 위험한 ‘면 요리’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902742.html",
-     "t": "2026-12-09T19:31:00+09:00",
      "by": "health.chosun.com"
     }
    ]
@@ -246,6 +247,44 @@
    ]
   },
   {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 14,
+   "angles": [],
+   "items": [
+    {
+     "title": "‘당뇨발 방지 신발’로 시작…18년간 당뇨 환자 지원 확대 [제1회 대한...",
+     "link": "https://www.hani.co.kr/arti/hanihealth/pharm/1291320.html",
+     "t": "2026-12-10T05:02:00+09:00",
+     "by": "hani.co.kr"
+    },
+    {
+     "title": "“당뇨 전 단계인데, 과일은 어떻게?”… 사과 너무 좋아하는 사람은?",
+     "link": "https://kormedi.com/?p=2920969",
+     "t": "2026-12-08T19:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "비만·당뇨 넘어 오십견까지…GLP-1의 새로운 가능성",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065601533302124",
+     "t": "2026-12-08T17:38:00+09:00",
+     "by": "megaeconomy.co.kr"
+    },
+    {
+     "title": "‘어른왕자’ 이경규, 5년 전 당뇨 전 단계 진단…면 6끼 뒤 3주 클린식...",
+     "link": "https://www.wikitree.co.kr/articles/1181380",
+     "t": "2026-12-08T14:12:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[건강 365] 상처 늦게 아무는 당뇨 환자, 절개 줄이는 임플란트가 대안...",
+     "link": "https://www.kyosu.net/news/articleView.html?idxno=213417",
+     "t": "2026-12-08T11:52:00+09:00",
+     "by": "kyosu.net"
+    }
+   ]
+  },
+  {
    "name": "폐암",
    "kind": "질환·증상",
    "count": 14,
@@ -283,44 +322,6 @@
      "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/09/20261209500194?wlog_tag3=naver",
      "t": "2026-12-09T15:36:00+09:00",
      "by": "seoul.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 13,
-   "angles": [],
-   "items": [
-    {
-     "title": "“당뇨 전 단계인데, 과일은 어떻게?”… 사과 너무 좋아하는 사람은?",
-     "link": "https://kormedi.com/?p=2920969",
-     "t": "2026-12-08T19:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "비만·당뇨 넘어 오십견까지…GLP-1의 새로운 가능성",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065601533302124",
-     "t": "2026-12-08T17:38:00+09:00",
-     "by": "megaeconomy.co.kr"
-    },
-    {
-     "title": "‘어른왕자’ 이경규, 5년 전 당뇨 전 단계 진단…면 6끼 뒤 3주 클린식...",
-     "link": "https://www.wikitree.co.kr/articles/1181380",
-     "t": "2026-12-08T14:12:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[건강 365] 상처 늦게 아무는 당뇨 환자, 절개 줄이는 임플란트가 대안...",
-     "link": "https://www.kyosu.net/news/articleView.html?idxno=213417",
-     "t": "2026-12-08T11:52:00+09:00",
-     "by": "kyosu.net"
-    },
-    {
-     "title": "“아차, 내가 당뇨 전 단계지”… 밥-빵보다 달걀 먼저 먹었더니, 어떤...",
-     "link": "https://kormedi.com/?p=2919987",
-     "t": "2026-12-07T19:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -649,6 +650,44 @@
    ]
   },
   {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 6,
+   "angles": [],
+   "items": [
+    {
+     "title": "20kg 감량 제이제이, 기상 직후 실천하는 ‘ 다이어트 루틴’… 뭐야?",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902522.html",
+     "t": "2026-12-10T04:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "‘애프터 다이어트 시장’ 활활…‘오젬픽 뷰티’",
+     "link": "https://www.mk.co.kr/article/12226233",
+     "t": "2026-12-09T21:01:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "‘49kg’ 이다희, 다이어트 중에도 초콜릿?⋯가방에 챙긴 ‘이 초콜릿’",
+     "link": "https://kormedi.com/?p=2919268",
+     "t": "2026-12-08T15:05:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "“다이어트에 적합”… 파스타 면 익히는 시간 ‘7분’에 맞춰야 할 이...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/07/2026120702728.html",
+     "t": "2026-12-07T18:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "성유리, ‘왓츠인마이백’ 통해 ‘슬림웨이 다이어트’ 소개",
+     "link": "https://theviewers.co.kr/View.aspx?No=4346950",
+     "t": "2026-12-07T15:54:00+09:00",
+     "by": "theviewers.co.kr"
+    }
+   ]
+  },
+  {
    "name": "유방암",
    "kind": "질환·증상",
    "count": 6,
@@ -683,44 +722,6 @@
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889743",
      "t": "2026-12-07T09:46:00+09:00",
      "by": "getnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "‘애프터 다이어트 시장’ 활활…‘오젬픽 뷰티’",
-     "link": "https://www.mk.co.kr/article/12226233",
-     "t": "2026-12-09T21:01:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "‘49kg’ 이다희, 다이어트 중에도 초콜릿?⋯가방에 챙긴 ‘이 초콜릿’",
-     "link": "https://kormedi.com/?p=2919268",
-     "t": "2026-12-08T15:05:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“다이어트에 적합”… 파스타 면 익히는 시간 ‘7분’에 맞춰야 할 이...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/07/2026120702728.html",
-     "t": "2026-12-07T18:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "성유리, ‘왓츠인마이백’ 통해 ‘슬림웨이 다이어트’ 소개",
-     "link": "https://theviewers.co.kr/View.aspx?No=4346950",
-     "t": "2026-12-07T15:54:00+09:00",
-     "by": "theviewers.co.kr"
-    },
-    {
-     "title": "다이어트 열쇠는 식탁·수면",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085825",
-     "t": "2026-12-07T14:04:00+09:00",
-     "by": "newsclaim.co.kr"
     }
    ]
   },
@@ -797,6 +798,40 @@
      "link": "https://www.lawissue.co.kr/view.php?ud=202612070744569675204ead0791_12",
      "t": "2026-12-07T07:46:00+09:00",
      "by": "lawissue.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "관절염",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "\"추워서 무릎 시큰한 줄 알았는데\"…관절염 아닌 '이 질환'일 수도",
+     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81209",
+     "t": "2026-12-10T05:00:00+09:00",
+     "by": "mkhealth.co.kr"
+    },
+    {
+     "title": "코오롱티슈진, 설계 바꿔 관절염 치료제 미국 임상 재도전…가짜 약의 ...",
+     "link": "https://www.khan.co.kr/article/202612091714011",
+     "t": "2026-12-09T17:14:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "계단 오를 때 시작된 무릎 통증… 무릎 관절염 단계별 통증과 치료법",
+     "link": "http://www.bokuennews.com/news/article.html?no=288426",
+     "t": "2026-12-09T15:16:00+09:00",
+     "by": "bokuennews.com"
+    },
+    {
+     "title": "무릎 관절염에 효과 '제로'…천연소염제라던 '이것'의 배신[매일비타민...",
+     "link": "https://www.imaeil.com/page/view/2026120409574632444",
+     "t": "2026-12-07T11:20:00+09:00",
+     "by": "imaeil.com"
     }
    ]
   },
@@ -892,34 +927,6 @@
      "link": "https://www.insight.co.kr/news/585124",
      "t": "2026-12-07T17:46:00+09:00",
      "by": "insight.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "관절염",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "코오롱티슈진, 설계 바꿔 관절염 치료제 미국 임상 재도전…가짜 약의 ...",
-     "link": "https://www.khan.co.kr/article/202612091714011",
-     "t": "2026-12-09T17:14:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "계단 오를 때 시작된 무릎 통증… 무릎 관절염 단계별 통증과 치료법",
-     "link": "http://www.bokuennews.com/news/article.html?no=288426",
-     "t": "2026-12-09T15:16:00+09:00",
-     "by": "bokuennews.com"
-    },
-    {
-     "title": "무릎 관절염에 효과 '제로'…천연소염제라던 '이것'의 배신[매일비타민...",
-     "link": "https://www.imaeil.com/page/view/2026120409574632444",
-     "t": "2026-12-07T11:20:00+09:00",
-     "by": "imaeil.com"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:10:00.495690+09:00",
+ "updated": "2026-12-10T05:12:25.345027+09:00",
  "all": [
   {
    "name": "사이버 공격",
@@ -39,8 +39,14 @@
   },
   {
    "name": "LG엔솔",
-   "count": 36,
+   "count": 37,
    "items": [
+    {
+     "title": "LG엔솔, 글로벌 공장 15곳 모두 재가동…87시간 만",
+     "link": "https://magazine.hankyung.com/business/article/202612100429b",
+     "t": "2026-12-10T05:02:00+09:00",
+     "by": "magazine.hankyung.com"
+    },
     {
      "title": "LG엔솔, 글로벌 공장 15곳 모두 생산 재개…사이버 공격 사흘 만",
      "link": "https://www.kukinews.com/article/view/kuk202612090258?mtm_campaign=naver",
@@ -64,19 +70,25 @@
      "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93537",
      "t": "2026-12-10T00:18:00+09:00",
      "by": "worktoday.co.kr"
-    },
-    {
-     "title": "LG엔솔 글로벌 15개 공장 완전 재가동…수사 결과·피해 산정 '2라운드'",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305971",
-     "t": "2026-12-10T00:06:00+09:00",
-     "by": "financialpost.co.kr"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 43,
+   "count": 40,
    "items": [
+    {
+     "title": "두 달 새 금융사 51곳 뚫렸다… AI 해킹 '도장 깨기'에 속수무책인 당국",
+     "link": "https://www.hankookilbo.com/news/article/A2026120915500000474?did=NA",
+     "t": "2026-12-10T04:31:00+09:00",
+     "by": "hankookilbo.com"
+    },
+    {
+     "title": "호주도 AI 해킹 대란...대형 유통업체·우체국 뚫려",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612100427246101",
+     "t": "2026-12-10T04:27:00+09:00",
+     "by": "ytn.co.kr"
+    },
     {
      "title": "원격접속 솔루션 팀뷰어, 위험도 10점 만점 해킹 취약점 발견…긴급 패...",
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210122",
@@ -94,61 +106,19 @@
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210118",
      "t": "2026-12-10T01:32:00+09:00",
      "by": "dailysecu.com"
-    },
-    {
-     "title": "LG엔솔, 해킹→생산 중단 87시간만 재가동",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297630",
-     "t": "2026-12-10T01:18:00+09:00",
-     "by": "topstarnews.net"
-    },
-    {
-     "title": "극동대학교 해킹 피해…학생역량강화시스템 개인정보 유출 정황 확인",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210117",
-     "t": "2026-12-10T01:16:00+09:00",
-     "by": "dailysecu.com"
-    }
-   ]
-  },
-  {
-   "name": "유출",
-   "count": 31,
-   "items": [
-    {
-     "title": "극동대학교 해킹 피해…학생역량강화시스템 개인정보 유출 정황 확인",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210117",
-     "t": "2026-12-10T01:16:00+09:00",
-     "by": "dailysecu.com"
-    },
-    {
-     "title": "순천제일대 430명 개인정보 유출 ..\"보안 강화\"",
-     "link": "https://ysmbc.co.kr/NewsArticle/1549531",
-     "t": "2026-12-09T21:20:00+09:00",
-     "by": "ysmbc.co.kr"
-    },
-    {
-     "title": "대만 생명보험사 2곳 해킹으로 고객정보 54만 5천여 유출",
-     "link": "https://imnews.imbc.com/news/2026/world/article/6872188_36925.html",
-     "t": "2026-12-09T20:23:00+09:00",
-     "by": "imnews.imbc.com"
-    },
-    {
-     "title": "웅진씽크빅 해킹 나흘 만에 추가 ' 유출 '",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248417",
-     "t": "2026-12-09T19:56:00+09:00",
-     "by": "safetimes.co.kr"
-    },
-    {
-     "title": "웅진씽크빅, 개인정보 추가 유출…웅진프리드라이프도 사이버 침해사고",
-     "link": "https://www.geconomy.co.kr/news/article.html?no=326783",
-     "t": "2026-12-09T19:50:00+09:00",
-     "by": "geconomy.co.kr"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 26,
+   "count": 27,
    "items": [
+    {
+     "title": "파수 AI , 문서 보안에 PQC 적용 앞당긴다",
+     "link": "https://www.sedaily.com/article/20124833?ref=naver",
+     "t": "2026-12-10T05:01:00+09:00",
+     "by": "sedaily.com"
+    },
     {
      "title": "HP, 에이전틱 AI 보안 향상 기능 '울프 포 AI' 공개",
      "link": "https://zdnet.co.kr/view/?no=20261210002404",
@@ -172,19 +142,25 @@
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210120",
      "t": "2026-12-10T01:38:00+09:00",
      "by": "dailysecu.com"
-    },
-    {
-     "title": "LG엔솔 전 세계 공장 재가동…\" 보안 체계 지속 강화\"",
-     "link": "https://www.news1.kr/industry/general-industry/6381805",
-     "t": "2026-12-09T23:01:00+09:00",
-     "by": "news1.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 22,
+   "count": 23,
    "items": [
+    {
+     "title": "젠슨 황까지 거론된 美 반도체 안보 논란…한미 반도체 ·테크윙 수혜 가...",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512739",
+     "t": "2026-12-10T04:40:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
+    {
+     "title": "세계 반도체 장비 1820억 달러 최고 전망…AI 투자 훈풍",
+     "link": "https://www.g-enews.com/view.php?ud=20261210015202676e7e8286d56_1",
+     "t": "2026-12-10T04:30:00+09:00",
+     "by": "g-enews.com"
+    },
     {
      "title": "[HP AI 전략] HP, 메모리 '장기공급계약' 전환…中 반도체 조달도 검토",
      "link": "https://www.etnews.com/20261209000303",
@@ -202,18 +178,42 @@
      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97108",
      "t": "2026-12-10T00:02:00+09:00",
      "by": "thefairnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "개인정보",
+   "count": 19,
+   "items": [
+    {
+     "title": "\"과징금 과하다\" 개인정보 위 상대 취소訴 1조원 육박",
+     "link": "https://www.mt.co.kr/tech/2026/12/10/2026120919260171281",
+     "t": "2026-12-10T04:00:00+09:00",
+     "by": "mt.co.kr"
     },
     {
-     "title": "SEMI \"3분기 반도체 장비 매출액 488억달러...전년비 45% 상승\"",
-     "link": "https://www.thelec.kr/news/articleView.html?idxno=66610",
-     "t": "2026-12-09T23:42:00+09:00",
-     "by": "thelec.kr"
+     "title": "개인정보 위, 해킹 대응 예산 삭감 논란에 해명…\"사고 대응에 119억원 투...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210118",
+     "t": "2026-12-10T01:32:00+09:00",
+     "by": "dailysecu.com"
     },
     {
-     "title": "[창간기획] “ 반도체 호황 먼 나라 얘기”… 협력사·골목상권은 ‘칼바...",
-     "link": "https://www.kmib.co.kr/article/20261209502353",
-     "t": "2026-12-09T23:22:00+09:00",
-     "by": "kmib.co.kr"
+     "title": "극동대학교 해킹 피해…학생역량강화시스템 개인정보 유출 정황 확인",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210117",
+     "t": "2026-12-10T01:16:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "순천제일대 430명 개인정보 유출 ..\"보안 강화\"",
+     "link": "https://ysmbc.co.kr/NewsArticle/1549531",
+     "t": "2026-12-09T21:20:00+09:00",
+     "by": "ysmbc.co.kr"
+    },
+    {
+     "title": "웅진씽크빅, 개인정보 추가 유출…웅진프리드라이프도 사이버 침해사고",
+     "link": "https://www.geconomy.co.kr/news/article.html?no=326783",
+     "t": "2026-12-09T19:50:00+09:00",
+     "by": "geconomy.co.kr"
     }
    ]
   }

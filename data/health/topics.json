@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:08:39.431445+09:00",
+ "updated": "2026-12-09T15:10:43.403857+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -46,7 +46,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 32,
+   "count": 31,
    "angles": [
     "에 좋은",
     "부작용",
@@ -247,6 +247,89 @@
    ]
   },
   {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 14,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "치매 환자와 '비만의 역설'…\"과체중일수록 오래 산다\"",
+     "link": "https://zdnet.co.kr/view/?no=20261209133427",
+     "t": "2026-12-09T14:59:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "식량 불안정 겪는 중·노년층, 치매 위험 높아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630469",
+     "t": "2026-12-09T14:28:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "계단 오르고, 출근길 빠르게 걷고…하루 5분 숨차게 움직이면 치매 위험...",
+     "link": "https://www.chosun.com/economy/science/2026/12/09/QP2TV5B24RHF7AG2LG7PTBPIT4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-09T14:04:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "\"하루 2분 짧고 강한 신체활동, 치매 위험 낮춘다\"",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261209131513SzP",
+     "t": "2026-12-09T13:16:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "비만의 '반전'…치매 진단시 사망 위험 27% 낮았다, 왜? [매일비타민]",
+     "link": "https://www.imaeil.com/page/view/2026120911443197896",
+     "t": "2026-12-09T12:22:00+09:00",
+     "by": "imaeil.com"
+    }
+   ]
+  },
+  {
+   "name": "폐암",
+   "kind": "질환·증상",
+   "count": 14,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "1기 위암 환자도, 폐암 5년 생존자도⋯꾸준한 추적 관찰이 중요한 이유",
+     "link": "https://kormedi.com/?p=2921834",
+     "t": "2026-12-09T14:58:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "폐암 완치 판정 후에도 흉부 CT 필요…장기 생존자 사망률 34% 감소",
+     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018493",
+     "t": "2026-12-09T11:44:00+09:00",
+     "by": "bosa.co.kr"
+    },
+    {
+     "title": "폐암 완치 후 '이 검사'…\"사망 위험 34% 낮춘다\"",
+     "link": "https://www.newsis.com/view/NISX20261209_0003901667",
+     "t": "2026-12-09T11:06:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "\"폐암 완치 판정 후에도 정기 CT 검사 중요…사망 위험 34%↓\"",
+     "link": "https://www.dailian.co.kr/news/view/1725038/?sc=Naver",
+     "t": "2026-12-09T10:54:00+09:00",
+     "by": "dailian.co.kr"
+    },
+    {
+     "title": "폐암 완치 후 정기 CT 검사, 장기 생존에 도움",
+     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34244",
+     "t": "2026-12-09T10:40:00+09:00",
+     "by": "jhealthmedia.joins.com"
+    }
+   ]
+  },
+  {
    "name": "당뇨",
    "kind": "질환·증상",
    "count": 13,
@@ -281,47 +364,6 @@
      "link": "https://kormedi.com/?p=2919987",
      "t": "2026-12-07T19:02:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "폐암",
-   "kind": "질환·증상",
-   "count": 13,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "폐암 완치 판정 후에도 흉부 CT 필요…장기 생존자 사망률 34% 감소",
-     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018493",
-     "t": "2026-12-09T11:44:00+09:00",
-     "by": "bosa.co.kr"
-    },
-    {
-     "title": "폐암 완치 후 '이 검사'…\"사망 위험 34% 낮춘다\"",
-     "link": "https://www.newsis.com/view/NISX20261209_0003901667",
-     "t": "2026-12-09T11:06:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "\"폐암 완치 판정 후에도 정기 CT 검사 중요…사망 위험 34%↓\"",
-     "link": "https://www.dailian.co.kr/news/view/1725038/?sc=Naver",
-     "t": "2026-12-09T10:54:00+09:00",
-     "by": "dailian.co.kr"
-    },
-    {
-     "title": "폐암 완치 후 정기 CT 검사, 장기 생존에 도움",
-     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34244",
-     "t": "2026-12-09T10:40:00+09:00",
-     "by": "jhealthmedia.joins.com"
-    },
-    {
-     "title": "폐암 5년 생존 후에도 CT 검사 환자, 사망 위험 34% 낮았다",
-     "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045327",
-     "t": "2026-12-09T10:32:00+09:00",
-     "by": "docdocdoc.co.kr"
     }
    ]
   },
@@ -363,48 +405,6 @@
      "link": "https://kormedi.com/?p=2920296",
      "t": "2026-12-08T22:06:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 12,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "계단 오르고, 출근길 빠르게 걷고…하루 5분 숨차게 움직이면 치매 위험...",
-     "link": "https://www.chosun.com/economy/science/2026/12/09/QP2TV5B24RHF7AG2LG7PTBPIT4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-09T14:04:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "\"하루 2분 짧고 강한 신체활동, 치매 위험 낮춘다\"",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261209131513SzP",
-     "t": "2026-12-09T13:16:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "비만의 '반전'…치매 진단시 사망 위험 27% 낮았다, 왜? [매일비타민]",
-     "link": "https://www.imaeil.com/page/view/2026120911443197896",
-     "t": "2026-12-09T12:22:00+09:00",
-     "by": "imaeil.com"
-    },
-    {
-     "title": "병원 알아보기 전, 밤마다 배회·의심하는 '치매 행동심리증상' 이해부...",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=243453",
-     "t": "2026-12-09T11:30:00+09:00",
-     "by": "rapportian.com"
-    },
-    {
-     "title": "하루 2분 짧고 강한 신체활동, 치매 발생 위험 28% 낮게 나타나",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091473",
-     "t": "2026-12-09T10:49:00+09:00",
-     "by": "jnilbo.com"
     }
    ]
   },
@@ -687,6 +687,46 @@
    ]
   },
   {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "겨울철 ‘나쁜 습관 4가지’만 고쳐도…감기 뚝!",
+     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612091445001&code=14",
+     "t": "2026-12-09T14:46:00+09:00",
+     "by": "lady.khan.co.kr"
+    },
+    {
+     "title": "제주에서 독감· 감기 원인 바이러스 동시에 유행",
+     "link": "https://jejumbc.com/NewsArticle/877746",
+     "t": "2026-12-08T20:58:00+09:00",
+     "by": "jejumbc.com"
+    },
+    {
+     "title": "독감 에 감기 바이러스까지 기승…제주 방역당국 비상",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850824",
+     "t": "2026-12-08T16:48:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "제주, 인플루엔자·리노바이러스 동시 유행 우려... 독감 ·감기 확산세",
+     "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603442",
+     "t": "2026-12-08T11:22:00+09:00",
+     "by": "headlinejeju.co.kr"
+    },
+    {
+     "title": "\"아직 겨울도 아닌데…\" 제주 감기 주의보",
+     "link": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403193",
+     "t": "2026-12-08T10:08:00+09:00",
+     "by": "jejudomin.co.kr"
+    }
+   ]
+  },
+  {
    "name": "걷기",
    "kind": "운동·생활",
    "count": 5,
@@ -762,40 +802,6 @@
      "link": "https://www.lawissue.co.kr/view.php?ud=202612070744569675204ead0791_12",
      "t": "2026-12-07T07:46:00+09:00",
      "by": "lawissue.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "제주에서 독감· 감기 원인 바이러스 동시에 유행",
-     "link": "https://jejumbc.com/NewsArticle/877746",
-     "t": "2026-12-08T20:58:00+09:00",
-     "by": "jejumbc.com"
-    },
-    {
-     "title": "독감 에 감기 바이러스까지 기승…제주 방역당국 비상",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850824",
-     "t": "2026-12-08T16:48:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "제주, 인플루엔자·리노바이러스 동시 유행 우려... 독감 ·감기 확산세",
-     "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603442",
-     "t": "2026-12-08T11:22:00+09:00",
-     "by": "headlinejeju.co.kr"
-    },
-    {
-     "title": "\"아직 겨울도 아닌데…\" 제주 감기 주의보",
-     "link": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403193",
-     "t": "2026-12-08T10:08:00+09:00",
-     "by": "jejudomin.co.kr"
     }
    ]
   },
@@ -983,6 +989,61 @@
    ]
   },
   {
+   "name": "위암",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "1기 위암 환자도, 폐암 5년 생존자도⋯꾸준한 추적 관찰이 중요한 이유",
+     "link": "https://kormedi.com/?p=2921834",
+     "t": "2026-12-09T14:58:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "위암 수술 환자, 10명 중 3명 진료 끊겨…진료 중단 환자, 생존율 낮아",
+     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60335",
+     "t": "2026-12-09T10:06:00+09:00",
+     "by": "koreahealthlog.com"
+    },
+    {
+     "title": "생마늘 주 1회 이상 먹으면 위암 위험 69% 뚝... 10만 명 분석으로 입증...",
+     "link": "https://www.insight.co.kr/news/585174",
+     "t": "2026-12-07T17:36:00+09:00",
+     "by": "insight.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "통풍",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "악사손보, 통풍·대상포진·심뇌혈관 질환 보장…건강보험 특약 소개",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91150",
+     "t": "2026-12-09T15:12:00+09:00",
+     "by": "industrynews.co.kr"
+    },
+    {
+     "title": "국내 통풍 환자 56만명…악사손보, 관련 질환 보장 강화",
+     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329271",
+     "t": "2026-12-09T10:42:00+09:00",
+     "by": "pointdaily.co.kr"
+    },
+    {
+     "title": "[100세건강]술자리 뒤 발가락 '욱신'…통풍, 맥주만 피하면 될까",
+     "link": "https://www.news1.kr/bio/welfare-medical/6380334",
+     "t": "2026-12-09T06:20:00+09:00",
+     "by": "news1.kr"
+    }
+   ]
+  },
+  {
    "name": "편두통",
    "kind": "질환·증상",
    "count": 3,
@@ -1025,49 +1086,6 @@
      "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46021",
      "t": "2026-12-07T09:06:00+09:00",
      "by": "hemophilia.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "오미자",
-   "kind": "식품·제철",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "문경 '오미자' 건강기능식품 소재 본격 활용",
-     "link": "http://andongmbc.co.kr/adboard/NewsView86128",
-     "t": "2026-12-07T21:30:00+09:00",
-     "by": "andongmbc.co.kr"
-    },
-    {
-     "title": "문경시, 당뇨 개선 오미자 건강기능식품 산업화 속도 낸다",
-     "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409490",
-     "t": "2026-12-07T17:42:00+09:00",
-     "by": "agrinet.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "위암",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "위암 수술 환자, 10명 중 3명 진료 끊겨…진료 중단 환자, 생존율 낮아",
-     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60335",
-     "t": "2026-12-09T10:06:00+09:00",
-     "by": "koreahealthlog.com"
-    },
-    {
-     "title": "생마늘 주 1회 이상 먹으면 위암 위험 69% 뚝... 10만 명 분석으로 입증...",
-     "link": "https://www.insight.co.kr/news/585174",
-     "t": "2026-12-07T17:36:00+09:00",
-     "by": "insight.co.kr"
     }
    ]
   }

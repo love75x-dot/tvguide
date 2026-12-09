@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-09 14:08 (한국 시간)
+갱신: 2026-12-09 15:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 133건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
-- **구자욱** (야구, 기사 105건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **안세영** (기타 종목, 기사 81건) · 많이 다룬 방향: 경기 결과
-- **김민재** (축구, 기사 46건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
-- **손흥민** (축구, 기사 42건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **K리그** (축구, 기사 137건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **구자욱** (야구, 기사 109건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **안세영** (기타 종목, 기사 98건) · 많이 다룬 방향: 경기 결과
+- **김민재** (축구, 기사 41건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
+- **손흥민** (축구, 기사 41건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **이강인** (축구, 기사 37건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **김도영** (야구, 기사 36건) · 많이 다룬 방향: 경기 결과, 이적·계약
-- **이강인** (축구, 기사 35건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **원태인** (야구, 기사 28건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **쇼트트랙** (기타 종목, 기사 24건) · 많이 다룬 방향: 대표팀, 경기 결과
-- **이정후** (야구, 기사 20건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **최민정** (기타 종목, 기사 17건) · 많이 다룬 방향: 경기 결과, 대표팀
-- **강백호** (야구, 기사 13건) · 많이 다룬 방향: 경기 결과, 이적·계약
-- **KBL** (농구, 기사 12건) · 많이 다룬 방향: 경기 결과
+- **원태인** (야구, 기사 27건) · 많이 다룬 방향: 이적·계약
+- **쇼트트랙** (기타 종목, 기사 20건) · 많이 다룬 방향: 대표팀, 경기 결과
+- **이정후** (야구, 기사 19건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **최민정** (기타 종목, 기사 16건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **강백호** (야구, 기사 14건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **피겨** (기타 종목, 기사 11건)
+- **KBL** (농구, 기사 9건) · 많이 다룬 방향: 경기 결과
 - **KBO** (야구, 기사 9건) · 많이 다룬 방향: 경기 결과, 이적·계약
 
 ## 지금 스포츠 이슈
-1. **호반그룹** (언론사 34곳)
+1. **안세영** (언론사 46곳)
+   - 사상 첫 시즌 12승 노리는 안세영 , 왕중왕전서 인타논에 완승 https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990175.html
+   - 전무후무 '단일시즌 최다 12승 도전' 안세영 , 월드투어 파이널 첫판 완... https://www.ikbc.co.kr/article/view/kbc202612090041
+   - 안세영 올해 마지막 대회도 출발 좋다! 월드투어 파이널스 첫판 인타논... https://www.mediapen.com/news/view/1143570
+2. **호반그룹** (언론사 23곳)
+   - 호반그룹, 2027년 정기 임원 인사… 핵심사업 경쟁력 강화 http://www.biztribune.co.kr/news/articleView.html?idxno=364036
+   - 호반그룹, 2027년 정기 임원 인사…총 22명 승진 단행 https://www.mdtoday.co.kr/news/articleView.html?idxno=630453
    - 호반그룹, 2027년 임원 22명 승진…대한전선·호반건설 14명 https://www.financialpost.co.kr/news/articleView.html?idxno=305858
-   - 호반그룹, 2027년 임원 인사…대한전선 글로벌 사업·건설 수주 강화 https://biz.sbs.co.kr/article_hub/20000351707?division=NAVER
-   - 호반그룹, 성과·직무 전문성 중심으로 임원 22명 승진 http://www.beyondpost.co.kr/view.php?ud=202612091245391434205868f676_30
-2. **안세영** (언론사 32곳)
-   - ‘12승 도전’ 안세영 , BWF 월드투어 파이널스 첫판서 가볍게 승리 https://www.munhwa.com/article/11637474?ref=naver
-   - '사상 최초 시즌 12승 도전' 안세영 , '왕중왕전' 월드투어 파이널 첫 판... https://swtvnews.com/news/newsview.php?ncode=1065588742622264
-   - 안세영 , 왕중왕전 첫판 인타논 완파…시즌 72승 https://www.sidae.com/article/2026120914005154877
-3. **김민재** (언론사 24곳)
-   - “당장 팀 떠나라!” 김민재, 126년 역사상 ‘첫 5실점 완패’ 주범으로... https://sports.khan.co.kr/article/202612091356003?pt=nv
-   - ' 김민재 풀타임에도' 뮌헨은 홈에서 프라하에 3-5 충격패...UCL에선 힘 못... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378259
-   - 무조건 김민재 잘못? 실점 장면 3번 돌려본 독일 레전드 냉정 분석... 두... https://www.starnewskorea.com/sports/2026/12/09/2026120911494971903
-4. **여자 쇼트트랙** (언론사 12곳)
-   - ‘밀라노 金 합작’ 여자 쇼트트랙 대표팀 , ANOC 최우수 여자팀 선정 https://www.mk.co.kr/article/12229845
-   - 여자 쇼트트랙 계주 대표팀 , ANOC 어워즈 '개인 종목 최우수 여자팀' 수... https://www.newscj.com/news/articleView.html?idxno=3455928
-   - 올림픽 金 여자 쇼트트랙 계주 대표팀 , ANOC 어워즈 수상 https://www.imaeil.com/page/view/2026120911264638974
-5. **구자욱** (언론사 21곳)
-   - “행복 야구하길” 서운함 애써 삼킨 강민호, 떠나는 구자욱 울린 ‘진... https://www.sportsseoul.com/news/read/1655485?ref=naver
-   - '308억 사나이 옆자리 거부' 강민호, '초긴장'한 구자욱 마음까지 살핀... https://www.spotvnews.co.kr/news/articleView.html?idxno=1024410
-   - "구자욱 308억 계약, 참담한 박탈감과 분노 안겨줘" SSG 역대급 FA 투자에... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553770275
-6. **흥국생명** (언론사 17곳)
-   - IBK, 빅토리아 28점 앞세워 흥국생명 3-1 제압 https://www.jbnews.com/news/articleView.html?idxno=1517938
+3. **구자욱** (언론사 23곳)
+   - SSG는 좋겠네, ‘골유박’ 박성한·랜더스의 구자욱 있어서! “같이 우승... https://www.sportsseoul.com/news/read/1655483?ref=naver
+   - [영상] 구자욱 ‘눈물의 편지’…지켜본 강민호와 팬들의 한마디 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734203&ref=A
+   - 스타벅스 노조 "구자욱 308억 주고 노동자엔 탱크데이 줘" 정용진 맹비난 http://www.breaknews.com/1258196
+4. **김민재** (언론사 20곳)
+   - ' 김민재 등 수비진 무너져' 바이에른 뮌헨, 5실점 패배 https://www.imaeil.com/page/view/2026120910075205237
+   - ‘ 김민재 풀타임’ 뮌헨, 프라하에 3-5 충격패…챔피언스리그 2연패 https://www.news2day.co.kr/article/20261209500254
+   - "KIM의 최근 활약 존중하지만, 형편 없는 경합이었다"… 김민재 향해 직... https://www.besteleven.com/news/articleView.html?idxno=314769
+5. **흥국생명** (언론사 16곳)
    - '빅토리아 28점' IBK기업은행, 흥국생명 제압…한국전력, KB손보에 역전... http://www.yonhapnewstv.co.kr/news/MYH20261208232520mvD
    - '빅토리아 28점' 기업은행, 흥국생명 잡고 선두권 추격 https://news.sbs.co.kr/news/endPage.do?news_id=N1008883703&plink=ORI&cooper=NAVER
+   - 미와 부상으로 빠졌지만…빅토리아 28점 제 몫 IBK기업은행, 흥국생명 3... https://www.mydaily.co.kr/page/view/2026120822234569947
+6. **도전** (언론사 17곳)
+   - 전무후무 '단일시즌 최다 12승 도전' 안세영 , 월드투어 파이널 첫판 완... https://www.ikbc.co.kr/article/view/kbc202612090041
+   - 안세영 , 월드투어 파이널스 첫 승…시즌 12승·최다 연승 도전 https://www.mdtoday.co.kr/news/articleView.html?idxno=630476
+   - ‘창단 첫 승격 도전하는 서울 이랜드, 길목에서 만난 천적 광주’… 프... https://www.edaily.co.kr/News/Read?newsId=03457126645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 
 ## 최근 24시간 스포츠 소식
-- ‘12승 도전’ 안세영 , BWF 월드투어 파이널스 첫판서 가볍게 승리 (munhwa.com) https://www.munhwa.com/article/11637474?ref=naver
-- ‘어른왕자’ 최용수, 강남에 제 이름 딴 골목 있다더니…한강 즉석 팬... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181738
-- '사상 최초 시즌 12승 도전' 안세영 , '왕중왕전' 월드투어 파이널 첫 판... (swtvnews.com) https://swtvnews.com/news/newsview.php?ncode=1065588742622264
-- tvN 예능, 시청률·화제성 동반 질주 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16297283
-- SOOP, '레드불 홈그라운드 2026' 등 발로란트 글로벌 오프시즌 대회 3종... (thebilliards.kr) https://www.thebilliards.kr/news/articleView.html?idxno=32726
-- 전북현대 유소년팀, 하이픽과 영양 후원 협약…2년간 1억원 상당 지원 (kizmom.com) https://www.kizmom.com/news/articleView.html?idxno=114527
-- 구글 올해의 검색어 상위권에 AI 도구·월드컵·민생지원금·반도체주 (platum.kr) https://platum.kr/archives/300513
-- 안세영 , 왕중왕전 첫판 인타논 완파…시즌 72승 (sidae.com) https://www.sidae.com/article/2026120914005154877
-- 안세영·제니·장윤정…올해 구글 검색창 달군 여성들 (womennews.co.kr) https://www.womennews.co.kr/news/articleView.html?idxno=285451
-- 제미나이, 구글 '2026 올해의 검색어' 1위…월드컵·삼전닉스·두쫀쿠도... (slist.kr) https://www.slist.kr/news/articleView.html?idxno=788405
-- [광주여대, 2027 정시 특집] AI·K-웰니스 융복합 교육 혁신으로 미래 여... (dhnews.co.kr) https://dhnews.co.kr/news/view/1065589058136398
-- 코리안 남매가 뜬다…김주형·유해란, 한 팀으로 그랜트 손턴 출격 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6619297?utm_source=naver&utm_medium=article&utm_campaign=20261209140301
-- "군대 안 갑니다" 이기혁, 병역 특례 서류 제출…해외 진출도 준비 (news1.kr) https://www.news1.kr/sports/soccer/6381180
-- 베스티, 역주행 한달 만에 구글 연간 검색어 'K팝 부문 9위' (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03266886645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- KBL , 2027년 1월30~31일 올스타전 개최…잠실학생체육관서 ‘마지막 축제... (segye.com) https://www.segye.com/newsView/20261209510178?OutUrl=naver
-- 구글 올해의 검색어 1위는 ‘제미나이’ (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261209085343
-- 구글코리아, '2026 검색어' 1위는 '제미나이'...11월 '제미나이' 관심도... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612090008124707d0a8833aad_23
-- 더 시에나 앰배서더 박인비, 한국 선수 두 번째 세계 골프 명예의 전당... (businesskorea.co.kr) https://www.businesskorea.co.kr/news/articleView.html?idxno=283298
-- '진짜 미쳤다' 안세영 또 이겼다, 무려 56연승→세계 5위도 어쩔 수 없었... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120913122752115
-- AI부터 민생지원금·삼전닉스까지…구글코리아 ‘2026 올해의 검색어’... (newsis.com) https://www.newsis.com/view/NISX20261209_0003901693
-- [공식] 제니, 리센느, '호프', '김부장'…구글, '2026년 올해의 검색어'... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120909513099886
-- 올해 구글 검색어 1위는 '제미나이' (view.asiae.co.kr) https://view.asiae.co.kr/article/2026120901222090997
-- 박성한이 푼 왕조의 숙제 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292775&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-- 최민정 올림픽 기록 따라잡았다…안현수, 첫 시험대 올라 긴장 ('스피드... (tenasia.co.kr) https://www.tenasia.co.kr/article/2026120982174
-- '무쇠소녀단3', 이토록 지독하고 이토록 다정한 도전 [예능 뜯어보기] (ize.co.kr) https://www.ize.co.kr/news/articleView.html?idxno=83455
-- "제미나이·삼전닉스·늑구" 구글 검색어로 본 2026년 한국인의 하루 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=760056
-- [오피셜] 벤투호 1-4 굴욕 대패 안기도 춤까지 춘 브라질 감독의 허망한... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700299
-- K리그 '벤투의 시대' 열리나 (newdaily.co.kr) https://www.newdaily.co.kr/site/data/html/2026/12/09/2026120950245.html
-- 안세영 , 왕중왕전 첫판 2-0 완승…사상 첫 시즌 12회 우승 정조준 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=733018
-- 한화, '신인왕' 허인서·'골든글러브' 강백호 기념 상품 출시…총 20종 (news1.kr) https://www.news1.kr/sports/baseball/6381163
+- '골프 단체 최초' KLPGA , 스포츠이벤트 안전경영시스템 인증 획득! 폭염... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/09/2026120914001433171
+- '에이징커브' 손흥민 , LAFC 잔류와 유럽 복귀 갈림길 서다 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=892143
+- 호반그룹, 2027년 정기 임원 인사… 핵심사업 경쟁력 강화 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364036
+- 데이터센터 착공·스포츠 우승…GS, 하반기 호재의 연속 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1433818
+- 12월 9일 하나원큐 금융생활 OX 퀴즈 정답…연말 선물 뽑기는? (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=419102
+- 구글 '올해의 검색어' 1위는 제미나이…AI·반도체·월드컵이 이끈 2026 ... (aitimes.com) https://www.aitimes.com/news/articleView.html?idxno=218255
+- 제주SK 이건희·네게바, K리그 1 38라운드 베스트일레븐 (headlinejeju.co.kr) https://www.headlinejeju.co.kr/news/articleView.html?idxno=603557
+- SSG는 좋겠네, ‘골유박’ 박성한·랜더스의 구자욱 있어서! “같이 우승... (sportsseoul.com) https://www.sportsseoul.com/news/read/1655483?ref=naver
+- ' KBL 선두권 경쟁' 안양 정관장이 울고 웃은 이유 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=892147
+- [영상] 구자욱 ‘눈물의 편지’…지켜본 강민호와 팬들의 한마디 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734203&ref=A
+- ‘은퇴식도 취소됐다’… 만취 음주운전 사고 낸 레전드 야구선수, 1년... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181739
+- 구글 올해의 검색어 1위 ‘제미나이’…AI·경제·스포츠에 관심 집중 (byline.network) https://byline.network/?p=9004111222631156
+- 구글코리아, 2026년 올해의 검색어 발표…'제미나이' 1위 (epnc.co.kr) https://www.epnc.co.kr/news/articleView.html?idxno=410976
+- ' 김민재 등 수비진 무너져' 바이에른 뮌헨, 5실점 패배 (imaeil.com) https://www.imaeil.com/page/view/2026120910075205237
+- [공식발표] 올 시즌 마지막 K리그 1 라운드 MVP는 엄원상, 1골 1도움 '대전... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=217792
+- 스타벅스 노조 "구자욱 308억 주고 노동자엔 탱크데이 줘" 정용진 맹비난 (breaknews.com) http://www.breaknews.com/1258196
+- 더 시에나 그룹, 앰배서더 박인비 '세계 골프 명예의 전당' 헌액자 선정... (hankyung.com) https://www.hankyung.com/article/202612099403O
+- [공식발표] 친정팀 울산 울리고 대전 준우승 이끌었다! '1골 1도움' 엄원... (osen.co.kr) http://www.osen.co.kr/article/G1112921243
+- '미친 판에서는 미친 값!' 다음은 고우석의 불펜 200억 개막?...MLB 카드’... (maniareport.com) https://www.maniareport.com/view.php?ud=20261209150340136891b55a0d56_19
+- 스포츠일러스트레이티드 '스포츠 거물 50명'에 한국계 사업가 미셸 강 ... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16297354
+- 한국 여자축구, FIFA 랭킹 20위로 2026년 마감…직전 17위서 3계단 하락 (ajunews.com) https://www.ajunews.com/view/20261209145444186
+- ‘유퀴즈’ 저력에 박보검·‘무쇠소년단’까지…tvN, 신규 예능도 인기... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261209512189
+- "군대 안 간다"발언, 이기혁…병역특례 서류 제출 (sidae.com) https://www.sidae.com/article/2026120914562290056
+- '1골 1도움 활약' 대전 엄원상, K리그 1 38라운드 MVP 선정 (stoo.com) http://www.stoo.com/article.php?aid=110295139429
+- SOOP, 발로란트 글로벌 오프시즌 대회 3종 생중계 (gameshot.net) https://www.gameshot.net/common/con_view.php?code=GA6b18ee13dbb27
+- 박인비, 세계 골프 명예의 전당 입성…박세리 이어 한국 선수 두 번째 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000091659
+- UCL 우승컵 2개 들고도 못 깬 ‘1000일 무득점 침묵’… 이강인 , PSV 원정... (isplus.com) https://isplus.com/article/view/isp202612090069
+- 도대체 어디 갔나?'...실종된 로메로, 아틀레티코 역대 최장 11경기 결장... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700309
+- 건설업계, 성평등가족부 '가족친화인증' 획득·2027년 정기 임원 인사 단... (wsobi.com) https://www.wsobi.com/news/articleView.html?idxno=400323
+- [오피셜] 아시안컵에서 또 북한과 만나다니...김정수 감독 이 이끄는 한... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700313

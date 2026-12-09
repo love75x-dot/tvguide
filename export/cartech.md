@@ -1,40 +1,40 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-09 14:08 (한국 시간)
+갱신: 2026-12-09 15:10 (한국 시간)
 ## 지금 자동차 이슈
-1. **싼타페** (언론사 67곳)
-   - 현대 차, '더 뉴 싼타페' 디자인 최초 공개 https://www.cbci.co.kr/news/articleView.html?idxno=634772
-   - 현대 차, 3년 만에 새로워진 '더 뉴 싼타페' 디자인 공개 http://www.smedaily.co.kr/news/articleView.html?idxno=367279
-   - 현대 차, '더 뉴 싼타페' 내·외장 디자인 공개 http://www.finomy.com/news/articleView.html?idxno=269394
-2. **6G** (언론사 45곳)
-   - 통신 3사 수장, 송도 집결…'6G' 시대 주도권 확보 총력 [TF현장] https://news.tf.co.kr/read/economy/2398906.htm
-   - [현장] 6G 주도권 어디서 갈리나…통신 3사 수장이 제시한 해법 http://www.popcornnews.net/news/articleView.html?idxno=143420
-   - AI 품는 통신망…정부·기업 6G 선점 경쟁 https://it.chosun.com/news/articleView.html?idxno=3000000002958
-3. **자율주행** (언론사 24곳)
-   - 오토노머스에이투지, 일본서 전략적 투자 유치… 자율주행 상용화 속도 https://zdnet.co.kr/view/?no=20261209140824
-   - 일본 자율주행 상용화 속도낸다… 오토노머스에이투지, 가네마쯔 투자로... https://kr.aving.net/news/articleView.html?idxno=1817989
-   - 춘천문화재단, ‘2026 예술로 자율주행 ’ 청소년 문화예술교육 마무리 https://www.kwnews.co.kr/article/20261209500129
-4. **로봇** (언론사 27곳)
-   - 바다 위 배에서 물건이 필요하면?…“로봇이 싣고 드론이 배송” https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734178&ref=A
-   - LG유플러스, 로봇 AI 인프라 구축… 통신망 활용 범위 확대 https://www.s-journal.co.kr/news/articleView.html?idxno=46124
-   - 우주청, 40㎏급 드론·로봇으로 해상 화물 직배송 실증 https://www.dailian.co.kr/news/view/1725124/?sc=Naver
-5. **해동기술상 수상** (언론사 14곳)
-   - 문혁수 LG이노텍 사장, 제36회 해동기술상 수상 https://www.ajunews.com/view/20261209081545282
-   - 문혁수 LG이노텍 사장, 해동기술상 수상 https://www.edaily.co.kr/News/Read?newsId=03257046645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - 문혁수 LG이노텍 사장, '해동기술상' 수상…소재부품 경쟁력 향상 기여 https://www.smarttoday.co.kr/ko-kr/articles/114456
-6. **반도체** (언론사 25곳)
+1. **싼타페** (언론사 50곳)
+   - 현대 차, ‘더 뉴 싼타페’ 디자인 첫 공개…3년여 만에 내·외관 새단장 https://www.seoultimes.news/news/article.html?no=2000103300
+   - [카드] 현대 차, '더 뉴 싼타페' 디자인 공개…H-엣지 라이팅 적용 http://www.smarttimes.co.kr/news/articleView.html?idxno=51321
+   - 현대 차, 부분변경 '더 뉴 싼타페' 디자인 공개 https://weekly.hankooki.com/news/articleView.html?idxno=7198033
+2. **6G** (언론사 46곳)
+   - LG유플러스 홍범식 "6G 통신망, 상황 판단하는 AI 인프라로" http://www.4th.kr/news/articleView.html?idxno=2123802
+   - [르포]로봇 움직이고 드론 잡아내고…송도서 펼쳐진 ‘AI 시대 6G 미래’ https://www.dt.co.kr/article/12099760?ref=naver
+   - [가보니] 송도서 "무궁화 꽃이∼" 외치자 부산서 동작그만…미리 본 6G https://www.yna.co.kr/view/AKR20261209122700017?input=1195m
+3. **문혁수 LG이노텍** (언론사 17곳)
+   - 스마트폰 카메라 모듈 세계 1위 육성…문혁수 LG이노텍 사장, 해동기술... https://www.ziksir.com/news/articleView.html?idxno=156389
+   - 문혁수 LG이노텍 사장, 전자공학회 해동기술상 수상…전자·소재부품 공... https://www.financialpost.co.kr/news/articleView.html?idxno=305873
+   - 문혁수 LG이노텍 사장, '제36회 해동기술상' 수상… 소재·부품 경쟁력 ... http://www.biztribune.co.kr/news/articleView.html?idxno=364026
+4. **로봇** (언론사 28곳)
+   - '지방시대 엑스포'서 AI·로봇 산업 대전환 비전 알린다 https://www.hidomin.com/news/articleView.html?idxno=733047
+   - [르포]로봇 움직이고 드론 잡아내고…송도서 펼쳐진 ‘AI 시대 6G 미래’ https://www.dt.co.kr/article/12099760?ref=naver
+   - 엑스와이지, 휴머노이드 로봇 '듀스' 모듈형 설계 공개 https://www.irobotnews.com/news/articleView.html?idxno=50026
+5. **자율주행** (언론사 20곳)
+   - 롯데글로벌로지스, 인천-울산 800km 구간 자율주행 트레일러 화물 운송... https://byline.network/?p=9004111222631163
+   - 마스오토, 자율주행 트레일러 상용화…하루 800㎞ 달린다 https://www.ddaily.co.kr/page/view/2026120909594395716
+   - 롯데글로벌로지스, 자율주행 트레일러 도입…인천~울산 정기 운행 https://weekly.hankooki.com/news/articleView.html?idxno=7198049
+6. **반도체** (언론사 23곳)
+   - 반도체 쓸어가는 AI…자동차업계는 확보에 ‘골머리’ http://www.newstomato.com/ReadNews.aspx?no=1323576&inflow=N
    - 문혁수 LG이노텍 사장, 해동기술상 수상⋯ “모바일 광학·반도체 기판... https://www.viva100.com/article/20261209500291
    - [광주·나주 창업도시]AI·미래차·에너지에 반도체…광주·나주 창업도... https://www.etnews.com/20261208000109
-   - 문혁수 LG이노텍 사장, 해동기술상 수상…반도체 기판 기술 공로 https://www.g-enews.com/view.php?ud=20261209103219563327fa31d75c_1
 
 ## 지금 화제인 차
-- **싼타페** 기사 81건 · 출시
+- **싼타페** 기사 59건 · 출시
 - **X5** 기사 13건 · 출시
-- **넥쏘** 기사 9건
-- **투싼** 기사 6건 · 중고차 시세, 판매 1위
+- **넥쏘** 기사 8건
 - **쏘렌토** 기사 6건 · 판매 1위
 - **모델 Y** 기사 6건 · 판매 1위
+- **투싼** 기사 5건 · 중고차 시세, 판매 1위
 - **스포티지** 기사 4건
-- **아반떼** 기사 3건
+- **렉스턴** 기사 3건
 
 ## 출시 달력
 - 포터: out 2026-12-03 — 현대차 차세대 포터 출시 임박…침체한 1t 트럭 시장 '반등' 주목
@@ -44,85 +44,85 @@
 - 카이엔: out 2026-12-09 — 포르쉐, 팔리는 차 10대 중 4대가 '전기 카이엔'… 출시 48일 만에 626대 ...
 
 ## 지금 오토바이 이슈
-1. **오토바** (언론사 28곳)
+1. **오토바** (언론사 26곳)
    - 달려오는 열차 충돌 불과 1초 전... 선로 위 기절한 오토바이 운전자 구... https://www.insight.co.kr/news/585413
    - 아파트 오토바이 출입 제한에 "수백 미터 걸어오라고? 못해!" [나우쇼츠... https://www.ytn.co.kr/_ln/0103_202612091245145404
    - 전기 오토바이 구독 문턱 낮춘 사이클로이드…‘바드림 ZERO’로 배달시장... https://www.kukinews.com/article/view/kuk202612080224?mtm_campaign=naver
-2. **슬라이더블 OLED** (언론사 6곳)
+2. **배달 라이더** (언론사 6곳)
+   - 폭우 속 하수구 뚫은 배달 라이더, 전주시가 찾습니다 https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292826&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+   - HR그룹, 쿠팡CLS·쿠팡택배 현장 경험 접목해 배달 라이더 시장 진출 https://www.gukjenews.com/news/articleView.html?idxno=3776675
+   - 쿠팡CLS 협력사 HR그룹, 쿠팡택배 운영 경험 넘어 배달 라이더 사업 확장 http://www.segyebiz.com/newsView/20261209507375?OutUrl=naver
+3. **슬라이더블 OLED** (언론사 5곳)
    - LG디스플레이, 슬라이더블 OLED로 대한민국 기술대상 https://www.nocutnews.co.kr/news/6619225?utm_source=naver&utm_medium=article&utm_campaign=20261209114500
    - LGD, 세계 최초 '차량용 슬라이더블 OLED' 대한민국 기술대상 수상 https://www.shinailbo.co.kr/news/articleView.html?idxno=5093034
    - LG디스플레이, 자율주행 시대 겨냥한 ‘슬라이더블 OLED’ 기술력 인정... https://www.dizzotv.com/site/data/html_dir/2026/12/09/2026120980059.html
-3. **배달 라이더** (언론사 5곳)
-   - HR그룹, 쿠팡CLS·쿠팡택배 현장 경험 접목해 배달 라이더 시장 진출 https://www.gukjenews.com/news/articleView.html?idxno=3776675
-   - 쿠팡CLS 협력사 HR그룹, 쿠팡택배 운영 경험 넘어 배달 라이더 사업 확장 http://www.segyebiz.com/newsView/20261209507375?OutUrl=naver
-   - 쿠팡CLS 파트너사 HR그룹, 쿠팡택배 이어 배달 라이더 사업 진출…운영... https://www.mediafine.co.kr/news/articleView.html?idxno=96568
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 44곳)
-   - [2026 결산-통신] 해킹 후유증 털고 AI 투자 속도…알뜰폰은 생존 경쟁 https://www.pointdaily.co.kr/news/articleView.html?idxno=329291
-   - 인터넷 방송 플랫폼 SOOP도 해킹 피해…일부 이용자 정보 유출 https://www.yna.co.kr/view/AKR20261209109000017?input=1195m
-   - SOOP, 외부 해킹 에 일부 회원 정보 ·계정 연동 토큰 유출 https://www.newsis.com/view/NISX20261209_0003901930
-2. **유출** (언론사 35곳)
-   - 삼성, 갤럭시 판 '다이내믹 아일랜드' 도입하나…작동 영상 유출 https://www.digitaltoday.co.kr/news/articleView.html?idxno=721709
-   - 인터넷 방송 플랫폼 SOOP도 해킹 피해…일부 이용자 정보 유출 https://www.yna.co.kr/view/AKR20261209109000017?input=1195m
-   - SOOP, 외부 해킹 에 일부 회원 정보 ·계정 연동 토큰 유출 https://www.newsis.com/view/NISX20261209_0003901930
-3. **보안** (언론사 34곳)
-   - 금감원, 보험사에 '수탁사 보안' 관리 주문… 내년 GA 편법영업 집중점... https://www.pinpointnews.co.kr/news/articleView.html?idxno=512525
-   - 금감원, 금융권 해킹 확산에 보험사·GA 보안 강화 주문 https://biz.sbs.co.kr/article_hub/20000351719?division=NAVER
-   - 금감원, 연쇄 해킹에 보험사 보안 강화 주문…GA 등 수탁사도 점검 https://www.dailian.co.kr/news/view/1725155/?sc=Naver
-4. **삼성전자** (언론사 18곳)
-   - 삼성전자·SKT·KT, 정유공장·조선소서 피지컬 AI 실증…AI RAN 경쟁력 입... https://www.joongangenews.com/news/articleView.html?idxno=569814
-   - 메모리 슈퍼사이클 균열 조짐… 삼성전자·SK하이닉스 다음 변수는 AI 투... https://www.pinpointnews.co.kr/news/articleView.html?idxno=512520
-   - 삼성전자, 美모덱서스 인수에 19조 배팅...글로벌 AI공조 시장 '정조준' https://sateconomy.co.kr/news/view/1065586587442124
-5. **하이브 액실** (언론사 9곳)
-   - 컴투스플랫폼, 하이브 액실 HTML5 웹게임 지원…로그인·결제 기능 연동 https://www.newsquest.co.kr/news/articleView.html?idxno=306796
-   - 컴투스플랫폼, '하이브 액실' 웹게임 지원 확대…AI 제작 게임도 연동 https://www.thepowernews.co.kr/view.php?ud=202612091323285625de3f0aa1be_7
-   - 컴투스플랫폼, AI 기반 웹게임 시장 공략… '하이브 액실' HTML5 지원 확대 https://www.koreaittimes.com/news/articleView.html?idxno=159948
-6. **6G** (언론사 17곳)
-   - 배경훈 "6G, 韓 통신산업 재도약 기회"…AI 기지국·저궤도 위성 '승부수... https://www.youthdaily.co.kr/news/article.html?no=231000
-   - 인천시, 6G 기술 시험장 도시 전체로…공항·항만 품은 산업적 강점 승... https://weekly.hankooki.com/news/articleView.html?idxno=7197981
-   - 통신 3사 CEO "6G는 AI 시대 핵심 인프라"…산업 간 협력 강조 https://www.news1.kr/it-science/cc-newmedia/6381115
+1. **해킹** (언론사 55곳)
+   - ﻿NHN페이코·삼성證·제주銀 연쇄 해킹 에 금융권 초비상… 금융감독원... https://www.mdtoday.co.kr/news/articleView.html?idxno=630481
+   - 호주도 AI 해킹 대란…최대 슈퍼마켓에 우체국도 '탈탈' http://www.yonhapnewstv.co.kr/news/AKR20261209151236D4W
+   - SOOP 해킹 공격으로 회원 개인정보 유출 , "숲토어 제휴사 관리 허점 악용... https://www.businesspost.co.kr/BP?command=article_view&num=454072
+2. **유출** (언론사 38곳)
+   - SOOP, 외부 공격에 아이디·주문 정보 등 유출 ..."비밀번호·결제 정보 는 ... https://www.techm.kr/news/articleView.html?idxno=158198
+   - SOOP 해킹 공격으로 회원 개인정보 유출 , "숲토어 제휴사 관리 허점 악용... https://www.businesspost.co.kr/BP?command=article_view&num=454072
+   - SOOP, 외부 해킹 에 일부 회원 개인정보 유출 https://view.asiae.co.kr/article/2026120914585797054
+3. **보안** (언론사 35곳)
+   - 사업은 넓히고 보안은 뒷걸음… NHN, 잇단 사고에 내부통제 '구멍' https://it.chosun.com/news/articleView.html?idxno=3000000002966
+   - 이코드, 바이브 코딩 앱 출시 전 보안 점검 '이코드 배리파이드' 운영 https://www.cstimes.com/news/articleView.html?idxno=731270
+   - 금융권 잇단 해킹 에…금감원, 보험사·GA 보안 관리 강화 주문 https://www.newspim.com/news/view/20261209000886
+4. **반도체** (언론사 20곳)
+   - [인사이트 뉴스] 美 국방수권법에 대중 반도체 통제 3법…삼성·SK 중국... https://www.moneystorm.kr/news/articleView.html?idxno=9371
+   - 3분기 글로벌 반도체 장비 매출 488억4000만달러… 3개 분기 연속 사상 ... https://www.ddaily.co.kr/page/view/2026120914095551590
+   - D램 호황에 드리운 먹구름…삼성·SK 깊어지는 투자 고민 [ 반도체 레이다... https://www.ddaily.co.kr/page/view/2026120914444694735
+5. **금감원** (언론사 20곳)
+   - 금융권 잇단 해킹 에…금감원, 보험사·GA 보안 관리 강화 주문 https://www.newspim.com/news/view/20261209000886
+   - 잇단 금융권 해킹 에...금감원, 보험사·GA 보안 강화 주문 http://www.newsroad.co.kr/news/articleView.html?idxno=69207
+   - 수수료 분급 앞두고…금감원, GA 사업비 규제 우회 점검 예고 https://www.raonnews.com/news/article.html?no=63500
+6. **하이브 액실** (언론사 10곳)
+   - 컴투스플랫폼, ‘하이브 액실’ HTML5 웹게임까지 지원 https://zdnet.co.kr/view/?no=20261209144833
+   - 컴투스플랫폼 ‘하이브 액실’, AI 로 만든 웹게임까지 백엔드 지원 https://biz.heraldcorp.com/article/10964223?ref=naver
+   - 하이브 액실, 이제 HTML5 기반 웹게임 백엔드도 지원 https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785162
 
 ## 최근 자동차·오토바이 소식
-- 오토노머스에이투지, 일본서 전략적 투자 유치… 자율주행 상용화 속도 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261209140824
-- 통신 3사 수장, 송도 집결…'6G' 시대 주도권 확보 총력 [TF현장] (tf.co.kr) https://news.tf.co.kr/read/economy/2398906.htm
-- [동일제강 리스크] 에스폼 과반 확보 4개월 만에 매도 신고… 지배구조... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3086087
-- [현장] 6G 주도권 어디서 갈리나…통신 3사 수장이 제시한 해법 (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=143420
-- 바다 위 배에서 물건이 필요하면?…“로봇이 싣고 드론이 배송” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734178&ref=A
-- AI 품는 통신망…정부·기업 6G 선점 경쟁 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000002958
-- LG유플러스, 로봇 AI 인프라 구축… 통신망 활용 범위 확대 (s-journal.co.kr) https://www.s-journal.co.kr/news/articleView.html?idxno=46124
-- [동국씨엠 리스크] 아주스틸 인수 2년 눈앞… 멕시코 생산시설 가동률 ... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3086079
-- 현대 차 '넥쏘' 토요타 꺽고 '수소전기차 1회 충전 최장거리' 기네스 등재 (finomy.com) http://www.finomy.com/news/articleView.html?idxno=269379
-- KT, '6G 비전 페스트 2026'서 AI 시대 이끌 미래 네트워크 기술 공개 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634763
-- 한미글로벌, 부사장 2명·전무 5명 승진…SMR 신사업 조직 강화 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10964031?ref=naver
-- [기업 이모저모] 車업계의 CES 격세지감 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4448776
-- 문혁수 LG이노텍 사장, 제36회 해동기술상 수상 (ajunews.com) https://www.ajunews.com/view/20261209081545282
-- 문혁수 LG이노텍 사장, 해동기술상 수상 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03257046645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 문혁수 LG이노텍 사장, '해동기술상' 수상…소재부품 경쟁력 향상 기여 (smarttoday.co.kr) https://www.smarttoday.co.kr/ko-kr/articles/114456
-- 문혁수 LG이노텍 사장, 대한전자공학회 '해동기술상' 수상 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612090039
-- LG이노텍 문혁수 사장, '해동기술상' 수상 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6619249?utm_source=naver&utm_medium=article&utm_campaign=20261209140101
-- 문혁수 LG이노텍 사장, 해동기술상 수상⋯ “모바일 광학·반도체 기판... (viva100.com) https://www.viva100.com/article/20261209500291
-- 문혁수 LG이노텍 사장, 제36회 해동기술상 수상…광학·기판 기술 혁신... (sedaily.com) https://www.sedaily.com/article/20124486?ref=naver
-- LG이노텍 스마트폰 카메라 강자 이끈 문혁수 사장…제36회 해동기술상 ... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10963738?ref=naver
+- K방산, 육·해·공 무인전력 하나로 묶는다…독자 AI 플랫폼 개발 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2123800
+- 스마트폰 카메라 모듈 세계 1위 육성…문혁수 LG이노텍 사장, 해동기술... (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=156389
+- 롯데글로벌로지스, 인천-울산 800km 구간 자율주행 트레일러 화물 운송... (byline.network) https://byline.network/?p=9004111222631163
+- 폭우 속 하수구 뚫은 배달 라이더, 전주시가 찾습니다 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292826&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+- LG유플러스 홍범식 "6G 통신망, 상황 판단하는 AI 인프라로" (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2123802
+- '지방시대 엑스포'서 AI·로봇 산업 대전환 비전 알린다 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=733047
+- [르포]로봇 움직이고 드론 잡아내고…송도서 펼쳐진 ‘AI 시대 6G 미래’ (dt.co.kr) https://www.dt.co.kr/article/12099760?ref=naver
+- [가보니] 송도서 "무궁화 꽃이∼" 외치자 부산서 동작그만…미리 본 6G (yna.co.kr) https://www.yna.co.kr/view/AKR20261209122700017?input=1195m
+- 29세 이하 6.8%뿐인 인천 자동차 부품 업계 … 숙련 기술 단절 위기 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026120910460003256?did=NA
+- 문혁수 LG이노텍 사장, 전자공학회 해동기술상 수상…전자·소재부품 공... (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=305873
+- 앤디 김 "트럼프 정부, 韓에 투자 요구하며 관세 로 발목… 착취적" (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026120910010005664?did=NA
+- 현대 차, ‘더 뉴 싼타페’ 디자인 첫 공개…3년여 만에 내·외관 새단장 (seoultimes.news) https://www.seoultimes.news/news/article.html?no=2000103300
+- 엑스와이지, 휴머노이드 로봇 '듀스' 모듈형 설계 공개 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50026
+- 달성군 내년 국비 822억원...국회 예산 심사서 121억원 증액 (kbmaeil.com) https://www.kbmaeil.com/article/20261209500153
+- 테슬라, 2026년 연말 업데이트 공개…FSD v15 배포·구형 모델에도 그록... (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=721737
+- 문혁수 LG이노텍 사장, '제36회 해동기술상' 수상… 소재·부품 경쟁력 ... (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364026
+- [6G 비전페스트 2026] 이통 3사, 6G 핵심은 '피지컬 AI'…통신망이 로봇... (etnews.com) https://www.etnews.com/20261209000367
+- ‘왕숙도시첨단산단, AI 산업 핵심거점으로’… 남양주시 비전 선포 (kyeongin.com) https://www.kyeongin.com/article/1776307
+- 마스오토, 자율주행 트레일러 상용화…하루 800㎞ 달린다 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026120909594395716
+- SKT, 자율 네트워크부터 AI-RAN-센싱·통신 융합-위성통신까지 6G 기술 소... (babytimes.co.kr) http://www.babytimes.co.kr/news/articleView.html?idxno=74956
 
 ## 최근 IT 소식
-- 인천대 창업지원기업 픽시프트·믿는구석, 의료 인력·마케팅 협력 (livesnews.com) https://www.livesnews.com/news/article.html?no=66861
-- 中 HBM 추격 예상보다 빠르다…K-메모리 초격차 '시험대' (mtn.co.kr) https://news.mtn.co.kr/article/2026120913574694265
-- 삼성, 갤럭시 판 '다이내믹 아일랜드' 도입하나…작동 영상 유출 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=721709
-- 이택스코리아, ‘Deeptax AI ’ 출시 기념 '서울 세무실무특강' 성료 (tfmedia.co.kr) https://www.tfmedia.co.kr/news/article.html?no=209608
-- 한국 공들이는 오픈 AI …정기현 신임 대표 앞세워 소비자 접점 넓힌다 (bloter.net) https://www.bloter.net/news/articleView.html?idxno=680814
-- 일론 머스크의 '스타링크', 베트남 단말기 '반값' 프로모션…초기부담 ... (insidevina.com) https://www.insidevina.com/news/articleView.html?idxno=44705
-- 금감원, 보험사에 '수탁사 보안' 관리 주문… 내년 GA 편법영업 집중점... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=512525
-- [동일제강 리스크] 에스폼 과반 확보 4개월 만에 매도 신고… 지배구조... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3086087
-- "원화 저평가 이어진다"... S&P 진단에 현대차·기아·조선 반사이익 기... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=512526
-- 연임 성공한 박창훈 대표…신한카드 애플페이 도입 향방은 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261209500227
-- 위버스마인드, AI 영어 튜터 '톡이즈' 개편… 큰 글씨·원터치 대화 도입 (betanews.net) https://www.betanews.net/article/view/beta202612090032
-- [2026 결산-통신] 해킹 후유증 털고 AI 투자 속도…알뜰폰은 생존 경쟁 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=329291
-- 월드컵도 꺾은 검색어 1위…올해 한국 휩쓴 '구글 검색어' 정체는? (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=892090
-- 구글 올해의 검색어 1위 '제미나이' ··· AI 활용 영역 확대 (datanet.co.kr) https://www.datanet.co.kr/news/articleView.html?idxno=301013
-- LG유플러스, 로봇 AI 인프라 구축… 통신 망 활용 범위 확대 (s-journal.co.kr) https://www.s-journal.co.kr/news/articleView.html?idxno=46124
-- '호주 최대 인구' 뉴사우스웨일스주, 공립학교서 스마트안경 금지 (news1.kr) https://www.news1.kr/world/asia-australia/6381186
-- 조폐공사, 13개 연구과제 성과 공개…양자내성암호 신분증 시연 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=569925
-- 인터넷 방송 플랫폼 SOOP도 해킹 피해…일부 이용자 정보 유출 (yna.co.kr) https://www.yna.co.kr/view/AKR20261209109000017?input=1195m
-- 4년 전 선점한 반도체 변압기 기술…효성중공업, 美·中 시장 선점 경쟁... (newsquest.co.kr) https://www.newsquest.co.kr/news/articleView.html?idxno=306792
-- 올해 구글 검색어 1위 ‘제미나이’…두쫀쿠·바이브코딩 열풍 (womennews.co.kr) https://www.womennews.co.kr/news/articleView.html?idxno=285449
+- [시큐리티 포커스] 한컴위드 PQC 전 제품군 확대·파수 AI PQC 적용 앞당겨... (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=906091
+- 태평양, 전자주주총회 세미나…기업 실무·법적 쟁점 짚어 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7198003
+- 사업은 넓히고 보안은 뒷걸음… NHN, 잇단 사고에 내부통제 '구멍' (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000002966
+- ﻿NHN페이코·삼성證·제주銀 연쇄 해킹 에 금융권 초비상… 금융감독원... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630481
+- 봉이랩스, AI 에이전트 '피클'과 맞손…통신·렌탈 상품 상담·신청 연동 (financialreview.co.kr) http://www.financialreview.co.kr/news/articleView.html?idxno=46998
+- [Biz-inside,China] 드론이 혈압약 배달하고 초원 위 열기구 띄운다...저... (joongang.co.kr) https://www.joongang.co.kr/article/25486017
+- SOOP, 외부 공격에 아이디·주문 정보 등 유출 ..."비밀번호·결제 정보 는 ... (techm.kr) https://www.techm.kr/news/articleView.html?idxno=158198
+- 암호체계 붕괴 우려에…앤트로픽, 자사 AI모델 암호해독 활용금지 (hani.co.kr) https://www.hani.co.kr/arti/international/international_general/1291206.html
+- 호주도 AI 해킹 대란…최대 슈퍼마켓에 우체국도 '탈탈' (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261209151236D4W
+- [인사이트 뉴스] 美 국방수권법에 대중 반도체 통제 3법…삼성·SK 중국... (moneystorm.kr) https://www.moneystorm.kr/news/articleView.html?idxno=9371
+- 스텔라앤, CES 2027서 스토리 IP 숏애니 AI '미스릴' 공개… 해외 출판사... (kr.aving.net) https://kr.aving.net/news/articleView.html?idxno=1817968
+- '일랜시아 모바일'는 시작일 뿐, '넥슨 리플레이' 신작 미리보기 (wolyo.co.kr) https://www.wolyo.co.kr/news/articleView.html?idxno=321835
+- 대구광역시, 잠재투자기업 현장 설명회...첨단산업 13개 사 참석 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3776961
+- 교도소에 굳이 세금을 써야 하나?...'교정 투자' 다시 계산하는 법 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=2026120914540981637b682bb492_12
+- SOOP 해킹 공격으로 회원 개인정보 유출 , "숲토어 제휴사 관리 허점 악용... (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=454072
+- 이코드, 바이브 코딩 앱 출시 전 보안 점검 '이코드 배리파이드' 운영 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=731270
+- 'LG엔솔 사태'에 금융권도 긴장… 해킹 과징금법 1년 넘게 '공회전' (news1.kr) https://www.news1.kr/finance/general-finance/6381033
+- LG유플러스 홍범식 "6G 통신 망, 상황 판단하는 AI 인프라로" (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2123802
+- [Biz-inside,China] 경제 견인 효과 4천억원...마라톤으로 달리는 中 상하... (joongang.co.kr) https://www.joongang.co.kr/article/25486008
+- 재산 박살난 트럼프…美연준에 “금리 대폭 내려라” 맹폭 [이슈+] (ekn.kr) https://www.ekn.kr/web/view.php?key=20261209026130654

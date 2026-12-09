@@ -1,86 +1,86 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-09 14:08 (한국 시간)
+갱신: 2026-12-09 15:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 49곳)
-   - 해남~광주 40분 시대 열린다…강진~광주 고속도로 23일 개통 https://www.getnews.co.kr/news/articleView.html?idxno=890109
-   - 이상일 용인특례시장, 철도 망 확충부터 복지정책까지 시정 현안 점검 http://www.paxetv.com/news/articleView.html?idxno=289033
-   - 고속 철도 망 확대· 철도 차량 수급체계 개선…AI 기반 철도 안전 강화 https://idsn.co.kr/news/view/1065589255898035
-2. **부동산 호재** (언론사 7곳)
-   - 북악산 자락 정릉동 일대 재개발 … 최고 7층 885가구 단지로 탈바꿈 https://biz.chosun.com/real_estate/real_estate_general/2026/12/09/FICVJEMAUFBB3LZT35V3XQXUEU/?utm_source=naver&utm_medium=original&utm_campaign=biz
-   - 서울 정릉동 노후주거지, 최고 7층 885가구로 재개발 추진 https://www.fnnews.com/news/202612091352549437
-   - 용인특례시, 재건축 공원·녹지 기준 완화 추진 https://www.discoverynews.kr/news/articleView.html?idxno=1109193
+1. **도로·교통·철도 호재** (언론사 47곳)
+   - 서대전역, 충청권 철도 망 재편의 중심으로 부활 https://www.edaily.co.kr/News/Read?newsId=03558806645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 철도 노조 10일 무기한 총파업 예고…밤 9시 막판 담판 분수령 http://www.ftoday.co.kr/news/articleView.html?idxno=371626
+   - 대구, ‘제5차 광역 교통시행계획’에 광역 도로 7곳 반영 추진 https://www.khan.co.kr/article/202612091508001
+2. **부동산 호재** (언론사 16곳)
+   - 개발 호재 잇따른 경북도청신도시…신규 아파트 청약은 미달 https://www.imaeil.com/page/view/2026120909274858505
+   - 홍성군, 공공기관 2차 이전 충남혁 신도시 우선 배치 촉구…충남도·예산... https://www.metroseoul.co.kr/article/20261209500768
+   - IPARK현대산업개발, 강변강서아파트 공공 재건축 사업에 '원타워' 설계 제... https://www.ngonews.kr/news/articleView.html?idxno=245586
 3. **정책브리핑** (언론사 2곳)
    - 수입을 통해 교역국과 함께 성장 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792895&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=
    - 핵심광물부터 통상 인재까지, 한-아세안 경제협력 지평을 넓힌다 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792894&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 21곳)
-   - 요양병원 간병 급여 화, 내년 335곳서 시작...장기입원시 간병료 감산·본... https://www.bosa.co.kr/news/articleView.html?idxno=3018443
-   - ' 최저임금 인상' 시위 방글라데시 노동자 2500명 해고·정직 https://www.nocutnews.co.kr/news/6619272?utm_source=naver&utm_medium=article&utm_campaign=20261209133201
-   - 요양병원 간병 급여 화, 부모님 간병비 얼마나 줄까 https://bravo.etoday.co.kr/view/atc_view/20703
-5. **철도** (언론사 30곳)
-   - 이상일 용인특례시장, 철도 망 확충부터 복지정책까지 시정 현안 점검 http://www.paxetv.com/news/articleView.html?idxno=289033
-   - 고속 철도 망 확대· 철도 차량 수급체계 개선…AI 기반 철도 안전 강화 https://idsn.co.kr/news/view/1065589255898035
-   - 오산시, 철도 노조 파업 대비 비상 수송대책 마련 https://www.yna.co.kr/view/AKR20261209108900061?input=1195m
-6. **알박기** (언론사 20곳)
-   - '알박기'로 100억 챙기고 양도세 탈루 … 국세청, 개발 지역 탈세혐의자... https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950243.html
-   - 개발 지역 탈세 세무조사 84명 겨냥…'알박기·골목길 쪼개기' 등 1500억원... https://www.cbci.co.kr/news/articleView.html?idxno=634796
-   - "알박기·골목길 쪼개기 잡는다"…국세청, 개발지역 탈세혐의자 84명 세... https://www.econovill.com/news/articleView.html?idxno=760142
-7. **금리** (언론사 18곳)
-   - 트럼프, 연준 FOMC 하루 앞두고 금리 인하 거듭 압박 https://www.goodnews1.com/news/articleView.html?idxno=467228
-   - 비트코인 운명의 FOMC 임박! 금리 인상보다 무서운 내년 긴축 전망 http://coinreaders.com/277281
-   - BOJ, 이달 금리 인상 확실시...최종 금리 전망은 1.75~2% https://www.newspim.com/news/view/20261209000790
-8. **구글 검색어** (언론사 8곳)
-   - 구글 올해의 검색어 상위권에 AI 도구·월드컵·민생지원금·반도체주 https://platum.kr/archives/300513
+4. **월급·생활 속 경제** (언론사 19곳)
+   - 유한재단, 위기 가정 대학생 391명에 생활비 장학금 지급 https://www.cstimes.com/news/articleView.html?idxno=731264
+   - 방글라데시 의류 노동자 2500명 해고·정직···최저임금 인상 합의 뒤... https://www.khan.co.kr/article/202612091450001
+   - 농업·동물분야 보조금 관리 부실… 부정수급자에 수당 지급 하고 중복지... http://www.cctimes.kr/news/articleView.html?idxno=941502
+5. **철도** (언론사 31곳)
+   - 서대전역, 충청권 철도 망 재편의 중심으로 부활 https://www.edaily.co.kr/News/Read?newsId=03558806645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 철도 노조 10일 무기한 총파업 예고…밤 9시 막판 담판 분수령 http://www.ftoday.co.kr/news/articleView.html?idxno=371626
+   - 전주~대전 철도 국가 계획 반영.. 완주역 신설 기대 http://www.jmbc.co.kr/news/view/70449
+6. **구글 검색어** (언론사 10곳)
+   - 구글 올해의 검색어 1위 ‘제미나이’…AI·경제·스포츠에 관심 집중 https://byline.network/?p=9004111222631156
+   - 올해 구글 검색어 1위 '제미나이'…월드컵 2위 https://www.digitaltoday.co.kr/news/articleView.html?idxno=721732
    - 월드컵도 꺾은 검색어 1위…올해 한국 휩쓴 '구글 검색어' 정체는? http://www.hansbiz.co.kr/news/articleView.html?idxno=892090
-   - 올해 구글 검색어 1위 ‘제미나이’…두쫀쿠·바이브코딩 열풍 https://www.womennews.co.kr/news/articleView.html?idxno=285449
-9. **서대전역** (언론사 12곳)
-   - 대전시, 서대전역 중심 광역철도 망 재편… CTX 기점역 육성 https://www.jbnews.com/news/articleView.html?idxno=1517961
-   - 서대전역 부활 시동...충청권 ' 철도 거점' 부상 http://www.ccnnews.co.kr/news/articleView.html?idxno=419184
-   - 대전시, 서대전역 CTX 기점역 육성… 광역철도 망 재편 https://weekly.hankooki.com/news/articleView.html?idxno=7198011
-10. **코스피** (언론사 14곳)
-   - 외인·기관 1조원 넘게 팔았다… 코스피 5270선 등락 [fn오후시황] https://www.fnnews.com/news/202612091357513047
-   - ‘만스피’ 간다더니…글로벌IB 내년 코스피 목표치 7000으로 ‘뚝’ https://www.dt.co.kr/article/12099741?ref=naver
-   - 美 기술주 반등에도 코스피 후퇴…'슈퍼 목요일' 긴장 https://www.mstoday.co.kr/news/articleView.html?idxno=200737
+7. **금리** (언론사 19곳)
+   - 재산 박살난 트럼프…美연준에 “ 금리 대폭 내려라” 맹폭 [이슈+] https://www.ekn.kr/web/view.php?key=20261209026130654
+   - "트럼프 '애착 담요' 보좌관, 연준 이사들에 금리 인하 요구 이메일" https://www.news1.kr/world/usa-canada/6381286
+   - 트럼프 "미국 금리 , 세계에서 가장 낮아야"…연준에 인하 압박 https://news.tf.co.kr/read/world/2398937.htm
+8. **서대전역** (언론사 12곳)
+   - 서대전역, 충청권 철도 망 재편의 중심으로 부활 https://www.edaily.co.kr/News/Read?newsId=03558806645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 대전시, 서대전역 광역 철도망 구축 본격화…충청권 교통거점 육성 http://www.newsprime.co.kr/news/article.html?no=758453
+   - 대전시, 서대전역 광역 철도망 확충·환승시설 조성 추진 https://www.newspim.com/news/view/20261209000843
+9. **퇴직연금** (언론사 10곳)
+   - [단독] 공정위, ‘퇴직연금 수익률 담합 혐의’ 6개 증권사 현장 조사 https://biz.chosun.com/policy/policy_sub/2026/12/09/5ZHOHMUYWJEM5I45VYE3PG5A5Y/?utm_source=naver&utm_medium=original&utm_campaign=biz
+   - 삼성증권, 퇴직연금 우수사업자… 3분기 전업권 적립금 증가율 1위 http://www.biztribune.co.kr/news/articleView.html?idxno=364016
+   - 하나금융, 기금형 퇴직연금 시장 공략 TFT 출범 http://www.newswatch.kr/news/articleView.html?idxno=82288
+10. **성장률 한은** (언론사 6곳)
+   - S&P "한국 내년 성장률 3%"...4.1%로 본 한은과 큰 시각차 https://www.ytn.co.kr/_ln/0102_202612091425071039
+   - S&P, 내년 한국 성장률 3.0% 전망… 한은 4.1%보다 1.1%포인트 낮아 http://www.kdfnews.com/news/articleView.html?idxno=192025
+   - 세계 권위 신평사 S&P "韓 내년 성장률 3.0%" … 한은보다 1.1%p나 낮게 봤... https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950252.html
 
 ## 신청 마감 임박
 - 중랑노인 복지 관, 2027년 노인일자리 참여자 모집…월 29만 원 지급 (마감 2026-12-11) https://www.gukjenews.com/news/articleView.html?idxno=3775988
 - 잡코리아, '사외연애 송년회' 개최 (마감 2026-12-13) http://www.hansbiz.co.kr/news/articleView.html?idxno=892020
 - "AI로 세상 바꿀 10대 인재 찾습니다"…선배들의 통 큰 지원 (마감 2026-12-30) https://www.edaily.co.kr/News/Read?newsId=03594886645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 강릉 ‘땡겨요’ 쿠폰, 13·15일 발행 종료…남은 민생안정 지원금 은 강... (마감 2026-12-31) https://www.kukinews.com/article/view/kuk202612090061?mtm_campaign=naver
 - 서울시 '2027년 겨울 서울시 청년 시정 서포터즈' 참여자 모집·'오늘밤... (마감 2027-01-30) https://www.wsobi.com/news/articleView.html?idxno=400310
-- 설 앞둔 성주군, 군민 장바구니에 82억원 푼다 (마감 2027-02-05) https://www.ajunews.com/view/20261209134014646
-- 성주군, 설 앞두고 전 군민에 민생안정 지원금 20만원 지급 추진 (마감 2027-02-05) https://www.m-i.kr/news/articleView.html?idxno=2028960
-- 성주군, 설 명절 앞두고 전 군민에 20만원씩 쏜다 (마감 2027-02-05) https://www.pressian.com/pages/articles/2026120911220907627?utm_source=naver&utm_medium=search
-- 성주군, 설 앞두고 82억 푼다…전 군민 1인당 20만 원 지급 추진 (마감 2027-02-05) https://news.tf.co.kr/read/national/2398864.htm
-- "소득·재산 상관없이 1인 20만원"…설 앞두고 '민생 지원금 ' (마감 2027-02-05) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090089&t=NN
+- 성주군, 내년 설 앞 전 군민 ‘민생안정 지원금 ’ 20만 원 푼다… 82억 투... (마감 2027-02-05) http://www.breaknews.com/1258204
+- 1인당 20만원 민생안정 지원금 지급 성주군 (마감 2027-02-05) https://www.fnnews.com/news/202612091455235855
+- 성주군, '내년 설 명절 앞두고 민생 지원금 '지급 (마감 2027-02-05) https://www.pennmike.com/news/articleView.html?idxno=133914
+- [성주 소식] 모든 군민에 민생안정 지원금 20만원 지급 (마감 2027-02-05) https://www.sidae.com/article/2026120913213296227
+- [속보] “설 살림에 보탬 되도록”…소득·재산 불문 20만원씩 ‘민생지... (마감 2027-02-05) https://www.dt.co.kr/article/12099745?ref=naver
+- 성주군, 설 앞두고 전 군민에 1인당 20만원 지급 추진 (마감 2027-02-05) https://www.kbmaeil.com/article/20261209500380
 
 ## 최근 24시간 소식
-- LH 청약플러스, IT 서비스관리 국제표준 인증 획득…시스템 안정성 강화 (ajunews.com) https://www.ajunews.com/view/20261209140540815
-- 트럼프, 연준 FOMC 하루 앞두고 금리 인하 거듭 압박 (goodnews1.com) https://www.goodnews1.com/news/articleView.html?idxno=467228
-- 비트코인 운명의 FOMC 임박! 금리 인상보다 무서운 내년 긴축 전망 (coinreaders.com) http://coinreaders.com/277281
-- 남양주, 평내4지구 5천 가구 개발 가시화.. 사업 추진 위한 금융·건설 ... (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=405035
-- 이택스코리아, ‘Deeptax AI’ 출시 기념 '서울 세무실무특강' 성료 (tfmedia.co.kr) https://www.tfmedia.co.kr/news/article.html?no=209608
-- 인천환경공단 공촌사업소, 꿈베이커리에 후원금 180만원 전달 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3776872
-- 전세사기 피해 인정 4만2500건 넘어...LH 피해주택 1만2301호 매입 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=202612091359451129205868f676_30
-- 토스인컴, 매출·세금 한곳에…100일 만에 사업자 40만명 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=569917
-- [2026 결산-통신] 해킹 후유증 털고 AI 투자 속도…알뜰폰은 생존 경쟁 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=329291
-- BOJ, 이달 금리 인상 확실시...최종 금리 전망은 1.75~2% (newspim.com) https://www.newspim.com/news/view/20261209000790
-- [미리보는 FOMC] "관건은 점도표...매파 신호 나오면 변동성↑" (opinionnews.co.kr) http://www.opinionnews.co.kr/news/articleView.html?idxno=148114
-- [아유경제_부동산] 올해 12월 전국 아파트 분양전망지수 6월 이후 최저…... (areyou.co.kr) http://www.areyou.co.kr/news/articleView.html?idxno=100218
-- 구글 올해의 검색어 상위권에 AI 도구·월드컵·민생지원금·반도체주 (platum.kr) https://platum.kr/archives/300513
-- 월드컵도 꺾은 검색어 1위…올해 한국 휩쓴 '구글 검색어' 정체는? (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=892090
-- 증권플러스, 올해 신규 가입 29만명…MAU 55만명 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=569934
-- 외인·기관 1조원 넘게 팔았다… 코스피 5270선 등락 [fn오후시황] (fnnews.com) https://www.fnnews.com/news/202612091357513047
-- [동국씨엠 리스크] 아주스틸 인수 2년 눈앞… 멕시코 생산시설 가동률 ... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3086079
-- [한국철강 리스크] 담합 손배소에 대표소송… 상장폐지 추진 중 정정명... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3086080
-- 해남~광주 40분 시대 열린다…강진~광주 고속도로 23일 개통 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=890109
-- 세종시, 내년도 국비 1조 8438억원 확보…출범 이후 최대 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7198014
-- [기고] GPU 추가 도입 전 짚어야 할 AI 데이터 전략 3단계 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261209140147
-- 올해 구글 검색어 1위 ‘제미나이’…두쫀쿠·바이브코딩 열풍 (womennews.co.kr) https://www.womennews.co.kr/news/articleView.html?idxno=285449
-- 양주시, 내년 상반기 청년행정 체험 참여자 23명 모집 (yna.co.kr) https://www.yna.co.kr/view/AKR20261209110000060?input=1195m
-- 구본욱 KB손보 대표, 자산·부채 듀레이션 역전에 금리 장기채 매입 조... (fntimes.com) https://www.fntimes.com/html/view.php?ud=202611301600129614ed56b8e1f8_18
-- 증권사, 고 금리 부메랑되나?…건전성 관리 등 발등의 불 (sisaon.co.kr) https://www.sisaon.co.kr/news/articleView.html?idxno=206810
-- 제미나이, 구글 '2026 올해의 검색어' 1위…월드컵·삼전닉스·두쫀쿠도... (slist.kr) https://www.slist.kr/news/articleView.html?idxno=788405
-- 미프진 허가에 현대약품 27%대 강세…한 때 상한가도 (mt.co.kr) https://www.mt.co.kr/stock/2026/12/09/2026120914032241544
-- KT&G, 밸류업 시한 1년 앞두고 '환원' 목표 조기 달성 '눈앞' (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=892087
-- 기아 9만8,000원으로 하락…11월 글로벌 판매는 6% 증가 (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=244128
-- 쿠팡, 국내 회복에 대만 성장 더했다…3분기 매출 99억달러 (ftoday.co.kr) http://www.ftoday.co.kr/news/articleView.html?idxno=371607
+- “이게 진짜 국장”…토스트 알바생 영상 뜨자 난데없이 ‘상한가’ 찍... (sedaily.com) https://www.sedaily.com/article/20124675?ref=naver
+- 구글 올해의 검색어 1위 ‘제미나이’…AI·경제·스포츠에 관심 집중 (byline.network) https://byline.network/?p=9004111222631156
+- 서대전역, 충청권 철도 망 재편의 중심으로 부활 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03558806645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 개발 호재 잇따른 경북도청 신도시 …신규 아파트 청약은 미달 (imaeil.com) https://www.imaeil.com/page/view/2026120909274858505
+- ‘암·치매 진단’ 의사 사라진다… 핵의학 전문의 배출, 연 4명 이하 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902156.html
+- S&P “원화 저평가 여전…美 자본 유출에 수년간 약세 지속 가능성” (dt.co.kr) https://www.dt.co.kr/article/12099759?ref=naver
+- 제임스 다이슨 어워드 국내 개최 10년… 출품작 1200건 넘어 (biz.chosun.com) https://biz.chosun.com/it-science/ict/2026/12/09/OFK35J4CJBFS5BHC5WVWICANPU/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- 성주군, 내년 설 앞 전 군민 ‘민생안정 지원금 ’ 20만 원 푼다… 82억 투... (breaknews.com) http://www.breaknews.com/1258204
+- 재산 박살난 트럼프…美연준에 “ 금리 대폭 내려라” 맹폭 [이슈+] (ekn.kr) https://www.ekn.kr/web/view.php?key=20261209026130654
+- [Invest]수요예측 마치고도 한 달 새 8곳 공모 철회…리벨리온 등 IPO 대... (investchosun.com) https://www.investchosun.com/site/data/html_dir/2026/12/09/2026120980142.html
+- 존슨앤드존슨, 제약 매출 1000억달러 시대 예고…면역·항암제 성장 견... (medicopharma.co.kr) https://www.medicopharma.co.kr/news/articleView.html?idxno=70871
+- [100세 시대] 60세는 인생 2막의 시작…여성은 앞으로 28.6년 더 산다 (newsquest.co.kr) https://www.newsquest.co.kr/news/articleView.html?idxno=306804
+- 더불어민주당 대구경북 시·도당, '국회 기자간담회' (pennmike.com) https://www.pennmike.com/news/articleView.html?idxno=133916
+- 철도 노조 10일 무기한 총파업 예고…밤 9시 막판 담판 분수령 (ftoday.co.kr) http://www.ftoday.co.kr/news/articleView.html?idxno=371626
+- [K-관광의 대전환]② 방한객 3000만 시대 핵심은 '지역관광 활성화' (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=892142
+- 대구, ‘제5차 광역 교통시행계획’에 광역 도로 7곳 반영 추진 (khan.co.kr) https://www.khan.co.kr/article/202612091508001
+- 조작기소 특검, 서울역 그레이츠숭례 빌딩에 둥지…21일 현판식 (yna.co.kr) https://www.yna.co.kr/view/AKR20261209125700004?input=1195m
+- 안양시, 2026 대한민국 청년 공감 대상 지방자치단체 부문 수상 (viva100.com) https://www.viva100.com/article/20261209500880
+- IPARK현대산업 개발 , 강변강서아파트 공공재건축사업에 '원타워' 설계 제... (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=245586
+- ﻿부당청구 장기요양기관 신고 '최대 2억원' 포상 (dailymedi.com) https://dailymedi.com/news/news_view.php?wr_id=943514
+- 스타벅스 노조 "구자욱 308억 주고 노동자엔 탱크데이 줘" 정용진 맹비난 (breaknews.com) http://www.breaknews.com/1258196
+- 대전 동구, 기초생활보장 평가 2년 연속 우수…복지부 장관상 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=733284
+- 한화토탈에너지스, 서산 지역 인재 육성 '앞장'…14년째 장학금 지원 (tf.co.kr) https://news.tf.co.kr/read/national/2398955.htm
+- 전세사기 피해자 4명 중 3명은 40세 미만…30대가 절반 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6619357?utm_source=naver&utm_medium=article&utm_campaign=20261209150601
+- 전주~대전 철도 국가 계획 반영.. 완주역 신설 기대 (jmbc.co.kr) http://www.jmbc.co.kr/news/view/70449
+- 폭염 속 냉방시설 없는 지하서 작업 후 사망…"업무상 재해" (yna.co.kr) https://www.yna.co.kr/view/AKR20261209122300064?input=1195m
+- 방글라 의류업계, 대규모 시위 후 '해고 칼바람'…2500명 해고 추산 (newsis.com) https://www.newsis.com/view/NISX20261209_0003901864
+- 주 4일 근무에 육아휴직 대체인력 채용…제약업계 가족친화경영 '온 힘... (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81211
+- WB·아시아개발銀, 베트남 경제성장률 전망치 9~9.2% 상향 조정…수출·... (insidevina.com) https://www.insidevina.com/news/articleView.html?idxno=44706
+- 식료품 400명에 나눈다…19일 LA한인회 푸드뱅크 (koreadaily.com) https://www.koreadaily.com/article/20261208220542839

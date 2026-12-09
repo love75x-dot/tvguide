@@ -71,6 +71,11 @@ nav.main button.on{color:var(--text);border-bottom-color:var(--accent)}
 .ks-f button{flex:none;border:0;background:#03c75a;color:#fff;border-radius:10px;padding:0 16px;font-size:14px;font-weight:700;cursor:pointer}
 .ks-recent{margin-top:8px;display:flex;gap:5px;flex-wrap:wrap;font-size:12px;color:var(--sub);align-items:center}
 .ks-recent button{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:14px;padding:3px 9px;font-size:12px;cursor:pointer}
+.ks-rc{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.ks-rc button{border:0 !important;background:none !important;border-radius:14px}
+.ks-rc button.x{padding:3px 8px 3px 2px;color:var(--sub);font-size:11px}
+.ks-rc button.x:hover{color:var(--accent)}
+.ks-recent button.ks-clr{border:0;background:none;color:var(--sub);text-decoration:underline;padding:3px 4px}
 .ks-out{margin-top:12px}
 .ks-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .ks-top h3{margin:0;font-size:18px}
@@ -1039,8 +1044,10 @@ let ksData = null, ksSort = "q";
 const COMP = {"높음":"높음","중간":"중간","낮음":"낮음"};
 function ksRecentDraw(){
   const r = store.get("ksRecent", []), box = document.getElementById("ksRecent");
-  box.innerHTML = r.length ? "최근 " + r.map(k => `<button data-k="${esc(k)}">${esc(k)}</button>`).join("") : "";
-  box.querySelectorAll("button").forEach(b => b.onclick = () => ksSearch(b.dataset.k));
+  box.innerHTML = r.length ? "최근 " + r.map(k => `<span class="ks-rc"><button data-k="${esc(k)}">${esc(k)}</button><button class="x" data-x="${esc(k)}" title="이 검색어 지우기" aria-label="${esc(k)} 지우기">✕</button></span>`).join("") + `<button class="ks-clr" id="ksClr">전체 삭제</button>` : "";
+  box.querySelectorAll("button[data-k]").forEach(b => b.onclick = () => ksSearch(b.dataset.k));
+  box.querySelectorAll("button[data-x]").forEach(b => b.onclick = () => { store.set("ksRecent", store.get("ksRecent", []).filter(k => k !== b.dataset.x)); ksRecentDraw(); });
+  const clr = document.getElementById("ksClr"); if(clr) clr.onclick = () => { store.set("ksRecent", []); ksRecentDraw(); toast("최근 검색어를 모두 지웠어요"); };
 }
 async function ksSearch(q){
   q = String(q || "").replace(/\s+/g, " ").trim();

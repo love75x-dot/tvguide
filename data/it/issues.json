@@ -1,159 +1,99 @@
 {
- "updated": "2026-12-09T08:10:38.321530+09:00",
+ "updated": "2026-12-09T09:10:50.599202+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 45,
+   "count": 40,
    "items": [
+    {
+     "title": "NHN페이코 해킹 …탈퇴 회원도 안심 못 하나",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297021",
+     "t": "2026-12-09T09:02:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
+     "title": "정부 전산망 AI 해킹 시도 없다더니…행안부 \"현재 기술로 파악 어려워...",
+     "link": "https://www.news1.kr/politics/assembly/6380527",
+     "t": "2026-12-09T08:38:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "[앵커 리포트] 돈 아닌 '사회 마비' 노린다…생명까지 위협하는 해킹",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990051.html",
+     "t": "2026-12-09T08:34:00+09:00",
+     "by": "tvchosun.com"
+    },
+    {
+     "title": "영재학교 4개월간 해킹 몰랐다…시험지·입시자료 유출 의혹",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091353",
+     "t": "2026-12-09T08:13:00+09:00",
+     "by": "jnilbo.com"
+    },
     {
      "title": "광주 데이터센터서 시작된 해킹 …판교 거쳐 개인정보 유출",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091346",
      "t": "2026-12-09T08:10:00+09:00",
      "by": "jnilbo.com"
-    },
-    {
-     "title": "카드사 중 첫 해킹 피해…현대카드 가맹점주 개인정보 80만건 유출",
-     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367252",
-     "t": "2026-12-09T08:08:00+09:00",
-     "by": "smedaily.co.kr"
-    },
-    {
-     "title": "해킹 당한 산은, 보안인력 줄고 정부 평가도 뒷걸음",
-     "link": "https://dealsite.co.kr/articles/174300",
-     "t": "2026-12-09T08:04:00+09:00",
-     "by": "dealsite.co.kr"
-    },
-    {
-     "title": "양자컴퓨터 없이도 비트코인 해킹 가능? 클라우드플레어 CEO 발언에 업계...",
-     "link": "http://coinreaders.com/277154",
-     "t": "2026-12-09T08:00:00+09:00",
-     "by": "coinreaders.com"
-    },
-    {
-     "title": "NHN페이코 600만명 개인 정보 유출 …동시다발 해킹 피해 '비상'",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990014.html",
-     "t": "2026-12-09T07:49:00+09:00",
-     "by": "tvchosun.com"
     }
    ]
   },
   {
    "name": "유출",
-   "count": 44,
+   "count": 38,
    "items": [
     {
-     "title": "미국 투자회사 오사익 웰스에서 대규모 개인정보 유출…330만 명 이상 피...",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=404889",
-     "t": "2026-12-09T08:12:00+09:00",
-     "by": "fntoday.co.kr"
+     "title": "[특징주] 자회사 페이코 대규모 개인정보 유출 에…NHN, 7%대 급락",
+     "link": "https://biz.chosun.com/stock/stock_general/2026/12/09/CPKIGQQKSZAZNPKODWDS7VDPNA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-09T09:13:00+09:00",
+     "by": "biz.chosun.com"
     },
     {
-     "title": "광주 데이터센터서 시작된 해킹 …판교 거쳐 개인정보 유출",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091346",
-     "t": "2026-12-09T08:10:00+09:00",
-     "by": "jnilbo.com"
+     "title": "NHN, 자회사 페이코 개인정보 유출 소식에 급락",
+     "link": "https://www.hankyung.com/article/2026120982826",
+     "t": "2026-12-09T09:11:00+09:00",
+     "by": "hankyung.com"
     },
     {
-     "title": "카드사 중 첫 해킹 피해…현대카드 가맹점주 개인정보 80만건 유출",
-     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367252",
-     "t": "2026-12-09T08:08:00+09:00",
-     "by": "smedaily.co.kr"
+     "title": "현대카드, 가맹점주 80만명 개인정보 유출 정황...공개 조회 서비스서 ...",
+     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=275080",
+     "t": "2026-12-09T09:06:00+09:00",
+     "by": "asiaa.co.kr"
     },
     {
-     "title": "카드사도 뚫렸다…현대카드, 가맹점주 개인정보 80여만건 유출",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321801",
-     "t": "2026-12-09T07:56:00+09:00",
-     "by": "wolyo.co.kr"
+     "title": "현대카드, 가맹점주 80만명 개인정보 유출 …관계 당국에 즉시 신고",
+     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89060",
+     "t": "2026-12-09T08:44:00+09:00",
+     "by": "pointe.co.kr"
     },
     {
-     "title": "산업은행은 왜 개인정보 유출 다음날 '98억 보안관제 용역' 공개했나?",
-     "link": "https://www.dailybrief.co.kr/news/articleView.html?idxno=7535",
-     "t": "2026-12-09T07:53:00+09:00",
-     "by": "dailybrief.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "안경",
-   "count": 43,
-   "items": [
-    {
-     "title": "[써봤더니] 통역사부터 도슨트까지…'다재다능' 삼성·젠몬 AI 안경",
-     "link": "https://dealsite.co.kr/articles/174328",
-     "t": "2026-12-09T08:08:00+09:00",
-     "by": "dealsite.co.kr"
-    },
-    {
-     "title": "스마트폰 꺼낼 필요 없네…삼성 AI 안경 써보니",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2028727",
-     "t": "2026-12-09T07:24:00+09:00",
-     "by": "m-i.kr"
-    },
-    {
-     "title": "샤오미 AI 글래스 프로, 4K 촬영 내건다…메타·안드로이드 XR 안경은 3K...",
-     "link": "https://www.wikitree.co.kr/articles/1181555",
-     "t": "2026-12-09T07:10:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "트렌디한 AI 안경의 탄생…젠틀몬스터, 기술에 패션 입혔다[현장]",
-     "link": "https://magazine.hankyung.com/business/article/202612087667b",
-     "t": "2026-12-09T07:01:00+09:00",
-     "by": "magazine.hankyung.com"
-    },
-    {
-     "title": "젠틀몬스터 AI 안경 10일 출시 …70개 언어 통역",
-     "link": "https://www.kbmaeil.com/article/20261209500013",
-     "t": "2026-12-09T05:02:00+09:00",
-     "by": "kbmaeil.com"
-    }
-   ]
-  },
-  {
-   "name": "보안",
-   "count": 32,
-   "items": [
-    {
-     "title": "MIT 전문가 \"비트코인, 탈중앙화 구조 탓에 보안 취약점 신고 체계에 공...",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=404890",
-     "t": "2026-12-09T08:12:00+09:00",
-     "by": "fntoday.co.kr"
-    },
-    {
-     "title": "“ 해킹 뉴노멀에... 공공 기관의 보안 외주화 멈춰야”",
-     "link": "https://www.sedaily.com/article/20124178?ref=naver",
-     "t": "2026-12-09T07:31:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "앤트로픽, 가상화폐 보안 위협에 AI 암호 해독 기능 제한",
-     "link": "http://www.inews24.com/view/2035329",
-     "t": "2026-12-09T07:30:00+09:00",
-     "by": "inews24.com"
-    },
-    {
-     "title": "[이주의 관.종]보안·데이터센터·로봇 삼박자 장착…재평가 시동 켠 삼...",
-     "link": "https://view.asiae.co.kr/article/2026120815351425702",
-     "t": "2026-12-09T07:12:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "AI가 앞당긴 양자 보안 시대…PQC 전환 시장 열린다",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026120816225707574",
-     "t": "2026-12-09T07:08:00+09:00",
-     "by": "newsway.co.kr"
+     "title": "영재학교 서버 4개월간 뚫렸다…시험지·입시자료 유출 의혹까지",
+     "link": "https://www.kado.net/news/articleView.html?idxno=2090195",
+     "t": "2026-12-09T08:19:00+09:00",
+     "by": "kado.net"
     }
    ]
   },
   {
    "name": "암호 해독",
-   "count": 15,
+   "count": 17,
    "items": [
     {
-     "title": "앤트로픽, 가상화폐 보안 위협에 AI 암호 해독 기능 제한",
-     "link": "http://www.inews24.com/view/2035329",
-     "t": "2026-12-09T07:30:00+09:00",
-     "by": "inews24.com"
+     "title": "앤트로픽, 암호체계 붕괴 우려에 AI로 암호 해독 연구 금지",
+     "link": "https://www.dailian.co.kr/news/view/1724840/?sc=Naver",
+     "t": "2026-12-09T09:01:00+09:00",
+     "by": "dailian.co.kr"
+    },
+    {
+     "title": "앤트로픽, 비트코인 추락에 '클로드' 암호 해독 금지",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107063",
+     "t": "2026-12-09T08:42:00+09:00",
+     "by": "tjb.co.kr"
+    },
+    {
+     "title": "[08:23 가상자산] 비트코인, AI 암호 해독 우려 완화에 낙폭 축소…6400만...",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092881",
+     "t": "2026-12-09T08:36:00+09:00",
+     "by": "shinailbo.co.kr"
     },
     {
      "title": "앤트로픽, 클로드 암호 해독 활용 금지 명령…비트코인 반등",
@@ -162,58 +102,118 @@
      "by": "slist.kr"
     },
     {
-     "title": "앤트로픽 \"클로드로 암호 해독 금지\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883979&plink=ORI&cooper=NAVER",
-     "t": "2026-12-09T07:24:00+09:00",
-     "by": "sbs.co.kr"
+     "title": "앤트로픽, 가상화폐 보안 위협에 AI 암호 해독 기능 제한",
+     "link": "http://www.inews24.com/view/2035329",
+     "t": "2026-12-09T07:30:00+09:00",
+     "by": "inews24.com"
+    }
+   ]
+  },
+  {
+   "name": "보안",
+   "count": 32,
+   "items": [
+    {
+     "title": "NHN클라우드, 컴업 2026 참가… AI 스타트업에 인프라·보안 지원",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7197917",
+     "t": "2026-12-09T09:12:00+09:00",
+     "by": "weekly.hankooki.com"
     },
     {
-     "title": "앤트로픽, 클로드(Claude) 암호 해독 연구 차단…AI 보안 위협에 긴급 대...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850881",
-     "t": "2026-12-09T07:08:00+09:00",
-     "by": "jemin.com"
+     "title": "아태 기업 10곳 중 7곳 AI 프로젝트 멈췄다…보안·데이터 주권이 발목",
+     "link": "https://www.epnc.co.kr/news/articleView.html?idxno=410936",
+     "t": "2026-12-09T09:12:00+09:00",
+     "by": "epnc.co.kr"
     },
     {
-     "title": "美안보국 “AI 기업 암호 해독 연구 막은 바 없어”… 보안 빗장 강조",
-     "link": "https://biz.heraldcorp.com/article/10963209?ref=naver",
-     "t": "2026-12-09T06:37:00+09:00",
-     "by": "biz.heraldcorp.com"
+     "title": "KB증권 \"삼성SDS, PQC 전환 가속화… 보안 사업 수혜 기대\"",
+     "link": "https://www.news1.kr/finance/market-exr/6380537",
+     "t": "2026-12-09T09:06:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "양자컴퓨터 시대, 금융 보안 격차 해소해야[편집인칼럼]",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=760058",
+     "t": "2026-12-09T08:56:00+09:00",
+     "by": "econovill.com"
+    },
+    {
+     "title": "AI발 암호 위협 속 보안 인증서 수명 내년 또 단축…금융권 '갱신 자동화...",
+     "link": "https://www.raonnews.com/news/article.html?no=63468",
+     "t": "2026-12-09T08:50:00+09:00",
+     "by": "raonnews.com"
     }
    ]
   },
   {
    "name": "앤트로픽",
-   "count": 20,
+   "count": 25,
    "items": [
     {
-     "title": "앤트로픽 “클로드로 암호해독 금지”…NSA는 '연구 제동설' 일축",
-     "link": "https://www.etnews.com/20261209000028",
-     "t": "2026-12-09T08:13:00+09:00",
-     "by": "etnews.com"
+     "title": "비트코인(BTC) 암호, AI가 뚫었다...앤트로픽·오픈AI '심각한 결함' 발견",
+     "link": "http://coinreaders.com/277186",
+     "t": "2026-12-09T09:12:00+09:00",
+     "by": "coinreaders.com"
     },
     {
-     "title": "앤트로픽, '클로드' 등 AI모델 암호해독 사용 금지 적용",
-     "link": "https://www.newsis.com/view/NISX20261209_0003901106",
-     "t": "2026-12-09T08:08:00+09:00",
-     "by": "newsis.com"
+     "title": "앤트로픽, 암호체계 붕괴 우려에 AI로 암호 해독 연구 금지",
+     "link": "https://www.dailian.co.kr/news/view/1724840/?sc=Naver",
+     "t": "2026-12-09T09:01:00+09:00",
+     "by": "dailian.co.kr"
     },
     {
-     "title": "비트코인 급락에 앤트로픽도 대응…AI 암호해독 제한",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091357",
-     "t": "2026-12-09T07:44:00+09:00",
-     "by": "jnilbo.com"
+     "title": "앤트로픽, 비트코인 추락에 '클로드' 암호 해독 금지",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107063",
+     "t": "2026-12-09T08:42:00+09:00",
+     "by": "tjb.co.kr"
     },
     {
-     "title": "AI 암호해독 우려에 비트코인 급락…앤트로픽, 클로드 암호 공격 차단",
-     "link": "https://www.joongang.co.kr/article/25485886",
-     "t": "2026-12-09T07:40:00+09:00",
-     "by": "joongang.co.kr"
+     "title": "앤트로픽, 비트코인 급락에 자사 AI모델 암호해독 활용 금지",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890033",
+     "t": "2026-12-09T08:38:00+09:00",
+     "by": "getnews.co.kr"
     },
     {
-     "title": "앤트로픽, 가상화폐 보안 위협에 AI 암호 해독 기능 제한",
-     "link": "http://www.inews24.com/view/2035329",
-     "t": "2026-12-09T07:30:00+09:00",
-     "by": "inews24.com"
+     "title": "비트코인 추락에...앤트로픽 \"암호해독 연구에 클로드 사용금지\"[글로벌...",
+     "link": "https://www.fnnews.com/news/202612090712243772",
+     "t": "2026-12-09T08:32:00+09:00",
+     "by": "fnnews.com"
+    }
+   ]
+  },
+  {
+   "name": "비트코인",
+   "count": 22,
+   "items": [
+    {
+     "title": "월가 전문가 \"비트코인 0원 될 일 없다…문제는 은행권\"",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721576",
+     "t": "2026-12-09T09:12:00+09:00",
+     "by": "digitaltoday.co.kr"
+    },
+    {
+     "title": "비트코인(BTC) 암호, AI가 뚫었다...앤트로픽·오픈AI '심각한 결함' 발견",
+     "link": "http://coinreaders.com/277186",
+     "t": "2026-12-09T09:12:00+09:00",
+     "by": "coinreaders.com"
+    },
+    {
+     "title": "비트코인, 4만7000달러대 횡보… 美 기준금리 결정 앞두고 경계감",
+     "link": "https://biz.chosun.com/stock/finance/2026/12/09/KH2EDVSI6JE67CXS4MC6G3J2HE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-09T09:02:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "앤트로픽, 비트코인 추락에 '클로드' 암호 해독 금지",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107063",
+     "t": "2026-12-09T08:42:00+09:00",
+     "by": "tjb.co.kr"
+    },
+    {
+     "title": "비트코인 68% 폭락에 9주 연속 하락 '역대 최장 약세장'",
+     "link": "https://www.kado.net/news/articleView.html?idxno=2090200",
+     "t": "2026-12-09T08:41:00+09:00",
+     "by": "kado.net"
     }
    ]
   }

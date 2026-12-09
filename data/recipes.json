@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-09T08:10:38.321530+09:00",
- "ended": [],
+ "updated": "2026-12-09T09:10:50.599202+09:00",
+ "ended": [
+  "생생정보"
+ ],
  "articles": [
+  {
+   "title": "꽃게구이를 밥도둑으로 만든 ‘이것’…장하오의 소스 레시피 [쿠킹]",
+   "link": "https://www.joongang.co.kr/article/25485896",
+   "t": "2026-12-09T09:00:00+09:00",
+   "show": null,
+   "by": "joongang.co.kr"
+  },
+  {
+   "title": "' 생생정보 ' 피자설기·김치고등어조림·국밥 맛집",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296545",
+   "t": "2026-12-08T18:36:00+09:00",
+   "show": "생생정보",
+   "by": "topstarnews.net"
+  },
   {
    "title": "이연복·이준·이원일·윤남노 출격, '흑백 요리 사3' 내년 1월 방영 확정",
    "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321766",
@@ -43,13 +59,6 @@
    "t": "2026-12-08T10:05:00+09:00",
    "show": "흑백요리사",
    "by": "osen.co.kr"
-  },
-  {
-   "title": "'흑백 요리 사3' 이연복 드디어 등판, 이원일은 흑수저?…티저 공개 에 벌...",
-   "link": "https://www.sportschosun.com/entertainment/2026-12-08/202612080100048170003606",
-   "t": "2026-12-08T09:50:00+09:00",
-   "show": "흑백요리사",
-   "by": "sportschosun.com"
   },
   {
    "title": "서울시 학교급식 채식 레시피 1~6권 온라인 제공",
@@ -114,6 +123,16 @@
    "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773737",
    "title": "' 알토란 ' 손헌수 '두부들깨탕'·장호준 '소고기두부덮밥' 레시피",
    "t": "2026-12-06T16:54:00+09:00"
+  },
+  {
+   "name": "김치고등어조림",
+   "count": 1,
+   "shows": [
+    "생생정보"
+   ],
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296545",
+   "title": "' 생생정보 ' 피자설기·김치고등어조림·국밥 맛집",
+   "t": "2026-12-08T18:36:00+09:00"
   }
  ]
 }

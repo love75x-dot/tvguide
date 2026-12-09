@@ -141,8 +141,15 @@ def process(seed, cat):
             pool.append((k, it["total_search"]))
         elif n in from_ac:   # 자동완성에 뜨는데 검색량이 잡히지 않음 → 철 지난 주제이거나 아주 구체적인 검색어
             quiet.append((k, 0))
+    if DEBUG:
+        vols = sorted(((stats[n]["total_search"] if n in stats else None), k) for n, k in cands.items() if n in stats)
+        print(f"[{seed}] 후보 {len(cands)} (자동완성 {len(from_ac)}) 검색량 있음 {len(vols)} 범위안 {len(pool)} 적음 {len(quiet)}", flush=True)
+        print("   자동완성:", [cands[n] for n in list(from_ac)[:12]], flush=True)
+        print("   검색량:", vols[:6], vols[-6:], flush=True)
     pool.sort(key=lambda x: -x[1])   # 검색량 많은 순으로 글 수 조회
     pool = pool[:PER_SEED * 2]
+    if DEBUG:
+        print("   글수조회 대상:", len(pool), "+ 적음", len(quiet), flush=True)
     pool += quiet[:max(PER_SEED, PER_SEED * 2 - len(pool))]
 
     def docs(p):
@@ -165,6 +172,8 @@ def process(seed, cat):
                 if x < 0.02:   # 글이 검색보다 50배 넘게 많으면 뺌
                     continue
             rows.append([k, q, d, x, s, it])
+    if DEBUG:
+        print("   결과:", [(r[0], r[1], r[2]) for r in rows][:12], flush=True)
     rows.sort(key=lambda r: -r[4])
     return rows[:PER_SEED]
 
@@ -228,5 +237,12 @@ def save(today, cats, allseeds, fresh, old):
     print(f"저장 완료: data/longtail.json (시작 키워드 {len(out_seeds)}개, 롱테일 {n}개)")
 
 
+DEBUG = "--debug" in sys.argv
+
 if __name__ == "__main__":
-    main(do_all="--all" in sys.argv)
+    if DEBUG:   # 몇 개만 자세히 보기 (저장 안 함)
+        naver_api.load_env()
+        for sd, c in [("벚꽃 축제", "여행"), ("김장", "리빙/푸드"), ("크리스마스 선물", "육아·결혼"), ("적금", "재테크"), ("겨울 캠핑", "여행")]:
+            process(sd, c)
+    else:
+        main(do_all="--all" in sys.argv)

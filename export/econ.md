@@ -1,83 +1,83 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-09 16:08 (한국 시간)
+갱신: 2026-12-09 17:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 46곳)
-   - 진주시, 2026년 '대통령상 3관왕' 달성…교통·정원·자전거 최고 평가 http://www.newsprime.co.kr/news/article.html?no=758500
-   - 서울시, 내일 철도 노조 파업시 지하철 1·3·4호선 하루 18회 증편 https://www.smartbizn.com/news/articleView.html?idxno=161990
-   - 세종 도심에서 KTX 어디서 탈까…고속 철도 연결선, 남은 과제는 https://www.ekn.kr/web/view.php?key=20261209023420917
-2. **부동산 호재** (언론사 16곳)
-   - 은평구, 불광역세권 정비구역 지정…장기전세 1008세대 계획 https://www.siminilbo.co.kr/news/newsview.php?ncode=1160291012636956
-   - 부산 북항에 1조 6천억 돔 아레나…2030년 착공 목표 https://news.skbroadband.com/news/articleView.html?idxno=245547
-   - "14조 서대구 역세권 개발 , 언제까지 기다리나"…이동운 대구시의원, 공... https://www.hidomin.com/news/articleView.html?idxno=733068
-3. **월급·생활 속 경제** (언론사 19곳)
-   - 청주상공회의소, 2026 연말정산 실무강좌 https://www.ccreview.co.kr/news/articleView.html?idxno=364873
-   - 소상공인들 " 최저임금 업종별 차등 적용해야" … 국회서 제도 개선 촉구 http://www.worktoday.co.kr/news/articleView.html?idxno=93506
-   - [그래픽뉴스] 연말정산 자료, 회사에 자동으로 간다? https://www.sisaweek.com/news/articleView.html?idxno=239427
-4. **코스피** (언론사 30곳)
-   - [마켓뷰] FOMC·엔비디아 보고서 앞둔 경계감… 코스피 1.27% 하락 마감 https://biz.chosun.com/stock/stock_general/2026/12/09/HA2JM22T4RFDNLRLT27IHCFDZA/?utm_source=naver&utm_medium=original&utm_campaign=biz
-   - ‘슈퍼 목요일’ 앞둔 코스피, 경계 심리에 5300선 밑으로 [시황] https://www.dailian.co.kr/news/view/1725247/?sc=Naver
-   - 코스피, FOMC 경계감·외국인 매도에 1.27% 하락 마감 … 5260선 후퇴 https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950331.html
-5. **철도** (언론사 27곳)
-   - 세종 도심에서 KTX 어디서 탈까…고속 철도 연결선, 남은 과제는 https://www.ekn.kr/web/view.php?key=20261209023420917
-   - 서울시, 내일 철도 노조 파업시 지하철 1·3·4호선 하루 18회 증편 https://www.smartbizn.com/news/articleView.html?idxno=161990
-   - 오산시, 철도 노조 파업 대비 비상수송 가동…출퇴근 버스 집중 배차 https://www.kgnews.co.kr/news/article.html?no=923114
-6. **금리** (언론사 22곳)
-   - NH농협은행, 비대면 정기예금 금리 0.1%p↑…최고 연 3.75% https://www.dailian.co.kr/news/view/1725279/?sc=Naver
-   - 코스피, 미 연준 금리 인상 경계감 속 1%대 하락 마감 https://imnews.imbc.com/news/2026/econo/article/6872119_36932.html
-   - 신용카드·캐피탈, 고 금리 차환 불가피…차주 상환능력 약화도 부담 https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091424020840637
-7. **반도체** (언론사 19곳)
-   - 코스피 , 반도체 약세에 1%대 하락…5260선 마감 https://www.sentv.co.kr/article/view/sentv202612090243
-   - [포토]FOMC 앞두고 반도체 약세... 코스피 하락 마감 https://www.edaily.co.kr/News/Read?newsId=03824486645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - [증시-마감] 코스피 , 반도체 약세에 1.27% 하락 마감…상승 종목 우위 https://news.einfomax.co.kr/news/articleView.html?idxno=4448796
-8. **개발** (언론사 15곳)
-   - 국세청, 1500억원 이상 ‘개발 탈세’ 정조준…수도권 기획 부동산 등 집... https://biz.heraldcorp.com/article/10964425?ref=naver
-   - 남양주 평내4지구 5천 세대 개발…4개사 업무협약 https://www.nocutnews.co.kr/news/6619448?utm_source=naver&utm_medium=article&utm_campaign=20261209155902
-   - "14조 서대구 역세권 개발 , 언제까지 기다리나"…이동운 대구시의원, 공... https://www.hidomin.com/news/articleView.html?idxno=733068
-9. **대한민국 수도** (언론사 7곳)
-   - “왕숙에 AI 산업 심는다” 남양주시, '대한민국 AI 수도' 도전 선언 https://www.wikitree.co.kr/articles/1181751
-   - 남양주시, '대한민국 AI 수도' 비전 선포…왕숙을 핵심 거점으로 https://www.incheonilbo.com/news/articleView.html?idxno=1338983
-   - 남양주시, 왕숙에 AI 산업 집적…‘대한민국 AI 수도’ 도약 선언 https://www.kmib.co.kr/article/20261209501322
+1. **도로·교통·철도 호재** (언론사 42곳)
+   - 철도 노조 10일 파업 예고…KTX 운행률 77%로 줄어들 전망 https://www.fntimes.com/html/view.php?ud=202612091705566753048b718333_18
+   - 철도 노조 10일 파업 예고…수도권전철 75%·KTX 77% 운행 https://www.sedaily.com/article/20124767?ref=naver
+   - 철도 노조 총파업 '전운'… 파업시 KTX 77% 운행, 출근길 전철 90% 유지 https://www.mt.co.kr/estate/2026/12/09/2026120916343569744
+2. **부동산 호재** (언론사 19곳)
+   - 서울시, 온수역 역세권 활성화사업 변경심의 통과...주택공급량 확대 https://sateconomy.co.kr/news/view/1065598742429563
+   - 구리시의회, 딸기원1지구 재개발 공공임대주택 비율 완화 요구 https://www.newstnt.com/news/articleView.html?idxno=733292
+   - 전문학 서구청장, 남선공원체육관 ' 재건축 대신 대수선'…국비 224억 확... https://www.gukjenews.com/news/articleView.html?idxno=3777131
+3. **월급·생활 속 경제** (언론사 28곳)
+   - 포스코퓨처엠 올해 임금교섭 잠정합의안 가결…포항 사업 경쟁력 강화 ... https://www.kbmaeil.com/article/20261209500654
+   - 내년 요양병원 300여곳 간병비 급여 화…환자 부담 월 36만~79만, 장기 입... https://www.joongang.co.kr/article/25486077
+   - 간병 급여 화에 요양병원계 강력 반발...복지부, 별도 지원으로 달래기 나... https://www.bosa.co.kr/news/articleView.html?idxno=3018528
+4. **코스피** (언론사 45곳)
+   - [KDF 시황] 코스피, 1.27% 내린 5260.88 마감… 외국인 4거래일 연속 순매... http://www.kdfnews.com/news/articleView.html?idxno=192050
+   - 코스피 , FOMC 경계감에 5260선 후퇴…외인·기관 1.3조 '팔자' https://www.goodkyung.com/news/articleView.html?idxno=294358
+   - 'FOMC 경계' 코스피 1%대 하락…하루 만에 5300선 반납 http://www.newstomato.com/ReadNews.aspx?no=1323627&inflow=N
+5. **철도** (언론사 25곳)
+   - 철도 노조 10일 파업 예고…KTX 운행률 77%로 줄어들 전망 https://www.fntimes.com/html/view.php?ud=202612091705566753048b718333_18
+   - 철도 노조 10일 파업 예고…수도권전철 75%·KTX 77% 운행 https://www.sedaily.com/article/20124767?ref=naver
+   - 철도 노조 총파업 '전운'… 파업시 KTX 77% 운행, 출근길 전철 90% 유지 https://www.mt.co.kr/estate/2026/12/09/2026120916343569744
+6. **경강선 연장** (언론사 12곳)
+   - 이상일 용인시장, 경강선 연장 신규사업 반영 촉구 https://www.job-post.co.kr/news/articleView.html?idxno=244257
+   - 이상일 용인특례시장, 국토부에 경강선 연장 신규사업 반영 요청 https://www.siminilbo.co.kr/news/newsview.php?ncode=1160290989519966
+   - 이상일 용인특례시장, 국토부 장관에 서한문…“경강선 연장, 5차 국가철... https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091617010930685
+7. **금리** (언론사 20곳)
+   - [단독]고 금리 에 내 집 지키기 벅차다…캠코 주담대 채무조정 ‘역대 최... https://www.edaily.co.kr/News/Read?newsId=04195126645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 보안·기술주 강세 보였던 지수‥FOMC 금리 결정 앞두고 약세 https://imnews.imbc.com/replay/2026/nw1700/article/6872138_36981.html
+   - 공정위, 대형 증권사 6곳 '원리금 보장 퇴직연금' 금리 담합 의혹 현장... https://www.globalepic.co.kr/view.php?ud=2026120917002796507cc35ccc5c_29
+8. **앞두고** (언론사 19곳)
+   - 보안·기술주 강세 보였던 지수‥FOMC 금리 결정 앞두고 약세 https://imnews.imbc.com/replay/2026/nw1700/article/6872138_36981.html
+   - 코스피, 미국 FOMC 앞두고 1%대 하락 마감 https://www.ytn.co.kr/_ln/0102_202612091701492127
+   - 코스피 , 美 금리 결정 앞두고 경계심으로 1.27% 하락 마감 https://www.delighti.co.kr/news/articleView.html?idxno=126528
+9. **퇴직연금** (언론사 13곳)
+   - 공정위, 퇴직연금 수익률 담합한 증권사 현장 조사 착수 https://www.donga.com/news/Economy/article/all/20261209/135170447/1
+   - 공정위, 대형 증권사 6곳 '원리금 보장 퇴직연금' 금리 담합 의혹 현장... https://www.globalepic.co.kr/view.php?ud=2026120917002796507cc35ccc5c_29
+   - 공정위, 퇴직연금 수익률 짬짜미 의혹 6개 증권사 조사...가입자들 속였... https://www.livebiz.today/news/articleView.html?idxno=207427
 
 ## 신청 마감 임박
 - 중랑노인 복지 관, 2027년 노인일자리 참여자 모집…월 29만 원 지급 (마감 2026-12-11) https://www.gukjenews.com/news/articleView.html?idxno=3775988
-- 잡코리아, '사외연애 송년회' 개최 (마감 2026-12-13) http://www.hansbiz.co.kr/news/articleView.html?idxno=892020
 - "AI로 세상 바꿀 10대 인재 찾습니다"…선배들의 통 큰 지원 (마감 2026-12-30) https://www.edaily.co.kr/News/Read?newsId=03594886645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 금융권, 대학생 창업 공모전 개최·퇴직연금 사업자평가서 우수사업자 ... (마감 2027-01-31) https://www.wsobi.com/news/articleView.html?idxno=400328
+- 성주군, 내년 설 앞두고 전 군민에 1인당 20만 원 민생안정 지원금 지급 (마감 2027-02-05) https://www.thebk.co.kr/news/articleView.html?idxno=313330
+- 성주군, 재정자립도 11.57%인데 전 군민 20만원…일회성 182억 군비 투입... (마감 2027-02-05) http://www.weeklytoday.com/news/articleView.html?idxno=805162
+- 성주군, 82억 규모 민생 지원금 지급해 골목상권 활력 제고 (마감 2027-02-05) http://www.hansbiz.co.kr/news/articleView.html?idxno=892188
+- 성주군, 설 앞두고 1인당 20만 원 민생 지원금 지급 추진 (마감 2027-02-05) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093657
 - 경북 성주군, 전 군민 ‘민생안정 지원금 ’ 1인당 20만 원 지급 (마감 2027-02-05) https://www.viva100.com/article/20261209500997
 - 성주군, 전 군민에 1인당 20만원 민생안정 지원금 지급 (마감 2027-02-05) https://news.bbsi.co.kr/news/articleView.html?idxno=4123759
 - 성주군, 모든 주민 민생 지원금 20만원씩 (마감 2027-02-05) https://tk.newdaily.co.kr/site/data/html/2026/12/09/2026120950268.html
-- [성주 24시] 성주군, 설 앞두고 민생안정 지원금 1인당 20만원 지급 (마감 2027-02-05) https://www.sisajournal.com/news/articleView.html?idxno=396858
-- 성주군, 내년 설 앞 전 군민 ‘민생안정 지원금 ’ 20만 원 푼다… 82억 투... (마감 2027-02-05) http://www.breaknews.com/1258204
-- 1인당 20만원 민생안정 지원금 지급 성주군 (마감 2027-02-05) https://www.fnnews.com/news/202612091455235855
-- 성주군, '내년 설 명절 앞두고 민생 지원금 '지급 (마감 2027-02-05) https://www.pennmike.com/news/articleView.html?idxno=133914
 
 ## 최근 24시간 소식
-- [마켓뷰] FOMC·엔비디아 보고서 앞둔 경계감… 코스피 1.27% 하락 마감 (biz.chosun.com) https://biz.chosun.com/stock/stock_general/2026/12/09/HA2JM22T4RFDNLRLT27IHCFDZA/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 중국 11월 생산자 물가 5.3% 상승 … 상승 률 둔화 (mbnmoney.mbn.co.kr) http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005980355
-- [김지윤의 골든피그] "해외송금, 해 넘기면 돈 든다"…인뱅 해외송금 수... (ajunews.com) https://www.ajunews.com/view/20261209142850032
-- [오늘의금시세] 금값 60만원 턱걸이…국제금시세와 1793원 차 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16297393
-- 청주상공회의소, 2026 연말정산 실무강좌 (ccreview.co.kr) https://www.ccreview.co.kr/news/articleView.html?idxno=364873
-- 민주당 대구·경북시도당, 국비 확보 성과 설명회 개최...AI·모빌리티·... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=98349
-- 진주시, 2026년 '대통령상 3관왕' 달성…교통·정원·자전거 최고 평가 (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=758500
-- 조선유적은 품고 갠지스강은 달린다 … K건설, 클라스가 다르다 (mk.co.kr) https://www.mk.co.kr/article/12229989
-- [김아라의 보는 눈] 똑같이 먹었는데 더 나왔다…달라진 식탁의 계산서 (newsinside.kr) https://www.newsinside.kr/news/articleView.html?idxno=5067662
-- 웹케시·신용보증기금, 경리나라 데이터에 매출채권보험 연계 (inews24.com) http://www.inews24.com/view/2035642
-- 냉방시설 없는 지하서 작업하던 노동자 사망…"업무상 재해" 인정 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4123806
-- 에이판다, 한국ESG대상 포용금융 대상···"대체투자 문턱 낮춰" (fnnews.com) https://www.fnnews.com/news/202612091532272400
-- NH농협은행, 비대면 정기예금 금리 0.1%p↑…최고 연 3.75% (dailian.co.kr) https://www.dailian.co.kr/news/view/1725279/?sc=Naver
-- ‘슈퍼 목요일’ 앞둔 코스피, 경계 심리에 5300선 밑으로 [시황] (dailian.co.kr) https://www.dailian.co.kr/news/view/1725247/?sc=Naver
-- 공정위, ‘퇴직연금 수익률 담합 의혹’ 대형 증권사 6곳 현장조사 (chosun.com) https://www.chosun.com/economy/economy_general/2026/12/09/6DY5UQA4TZDX7JT7XDVQEY3LLQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 코스피, FOMC 경계감·외국인 매도에 1.27% 하락 마감 … 5260선 후퇴 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950331.html
-- KOSA, 제3회 AI·SW기업 ESG 경영대상 아이티센엔텍 등 3개사 시상 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210102
-- 은행에 쌓인 기업 달러·엔화예금 100조원 돌파…역대 최대 (dt.co.kr) https://www.dt.co.kr/article/12099791?ref=naver
-- 전북 제3금융중심지 지정 내년 초 가시화 7년 숙원 결실 주목 (jeollailbo.com) http://www.jeollailbo.com/news/articleView.html?idxno=819304
-- 세종 도심에서 KTX 어디서 탈까…고속 철도 연결선, 남은 과제는 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261209023420917
-- 서울시, 내일 철도 노조 파업시 지하철 1·3·4호선 하루 18회 증편 (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=161990
-- 강성휘 목포시장, 서해안선 조기 추진 촉구…목포역 개선도 강조 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612090245
-- 동두천시, 미군기지 반환 지연 피해 16조 3942억원 추정 (pressian.com) https://www.pressian.com/pages/articles/2026120912412710999?utm_source=naver&utm_medium=search
-- 오산시, 철도 노조 파업 대비 비상수송 가동…출퇴근 버스 집중 배차 (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=923114
-- 포스코그룹, 사회복지공동모금회에 연말 성금 100억 원 전달 (eroun.net) https://www.eroun.net/news/articleView.html?idxno=98354
-- 우리나라에 비행기가 딱 한 대뿐인 항공사가 있다…대체 어떤 곳이길래 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181786
-- 포스코그룹, 연말 이웃사랑 성금 100억원 기탁 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03857286645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 포스코그룹, 올해도 이웃사랑 성금 100억 원…1999년 이후 누적 2,220억 원 (peoplewatch.co.kr) https://www.peoplewatch.co.kr/article/view/ppw202612090010
-- 권영진 의원, 한준호 후보자 ‘매관매직’ 의혹 제기…자진 사퇴 촉구 (kukinews.com) https://www.kukinews.com/article/view/kuk202612090176?mtm_campaign=naver
-- 가스 부국 이란, 연료난·독감에 전국 하루 휴무…美 재무 "경제 공황 상... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026120909470000625?did=NA
+- 미국 연준 기준금리 4.25% 시대 열리나…트럼프 인하 압박에도 시장은 ... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=850950
+- 연말 목돈 어디에 맡길까..은행 예금도 '내 맘대로' (kpenews.com) https://kpenews.com/View.aspx?No=4349869
+- 포스코퓨처엠 올해 임금교섭 잠정합의안 가결…포항 사업 경쟁력 강화 ... (kbmaeil.com) https://www.kbmaeil.com/article/20261209500654
+- [KDF 시황] 코스피, 1.27% 내린 5260.88 마감… 외국인 4거래일 연속 순매... (kdfnews.com) http://www.kdfnews.com/news/articleView.html?idxno=192050
+- 철도 노조 10일 파업 예고…KTX 운행률 77%로 줄어들 전망 (fntimes.com) https://www.fntimes.com/html/view.php?ud=202612091705566753048b718333_18
+- 하남시, 시민 일상 바꿀 생활밀착형 사업 공개···'5철 시대' 준비 본... (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=661583
+- [울산소식] 울산의료원 200병으로 재추진…공공기관 이전 채비 (tf.co.kr) https://news.tf.co.kr/read/national/2399100.htm
+- 포스코그룹, 연말 이웃사랑 성금 100억 원 기탁…'세상에 가치를 더하다... (snmnews.com) http://www.snmnews.com/news/articleView.html?idxno=578517
+- 폭염 속 냉방시설 없는 지하 공조실서 작업 후 숨진 노동자.. "업무상 재... (mbccb.co.kr) http://news.mbccb.co.kr/home/sub.php?menukey=61&mod=view&RECEIVE_DATE=20261209&SEQUENCE=0118
+- "공무원 1만명 온다"… 세종시 청약 흥행 (mk.co.kr) https://www.mk.co.kr/article/12230100
+- ADB, 올해 韓성장률 전망 3.2→3.8%…내년 전망은 3.2% (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261209.99099003129
+- 금융사 증안펀드 출자급 납입 시작…반도체 쏠림 심화 우려 (donga.com) https://www.donga.com/news/Economy/article/all/20261209/135170362/1
+- 철도 노조 10일 파업 예고…수도권전철 75%·KTX 77% 운행 (sedaily.com) https://www.sedaily.com/article/20124767?ref=naver
+- 철도 노조 총파업 '전운'… 파업시 KTX 77% 운행, 출근길 전철 90% 유지 (mt.co.kr) https://www.mt.co.kr/estate/2026/12/09/2026120916343569744
+- GTX -B 평내호평역 5천가구 개발 (mk.co.kr) https://www.mk.co.kr/article/12230103
+- 빌라촌 묶어 중층 아파트로 … '도심 블록형' 주택공급 추진 (mk.co.kr) https://www.mk.co.kr/article/12230101
+- ‘대학도, 기자 경력도 가짜’···AI로 번역하고 가짜 번역자 내세운... (khan.co.kr) https://www.khan.co.kr/article/202612091709001
+- [분양체크] 동탄발 집값 상승에 병점도 들썩…6억대 공공분양 경쟁력은 (viva100.com) https://www.viva100.com/article/20261209500573
+- 연 4% 예금에 뭉칫돈…은행 특판 줄줄이 완판 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=731310
+- [단독]고 금리 에 내 집 지키기 벅차다…캠코 주담대 채무조정 ‘역대 최... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04195126645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 코스피 , FOMC 경계감에 5260선 후퇴…외인·기관 1.3조 '팔자' (goodkyung.com) https://www.goodkyung.com/news/articleView.html?idxno=294358
+- 최태원 "기업 규제 득실 따져야"…성장 부담 완화 촉구 (tf.co.kr) https://news.tf.co.kr/read/economy/2399059.htm
+- 'KTX 73% 줄어든 서대전역'…충청권 광역 교통 핵심 거점으로 (tjb.co.kr) https://www.tjb.co.kr/news05/bodo/view/id/107085
+- 남양주시, 왕숙 AI 혁신 클러스터 조성…글로벌 AI 허브 유치 추진 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=733301
+- 중고거래 플랫폼서 대타 알바, 계약서 없이 며칠 일하고 송금 거부…임... (lawtalknews.co.kr) https://lawtalknews.co.kr/article/DOEWZSEFIRL5
+- 한국사회보장정보원, 공공혁신 성과 학술대회서 공유 (insight.co.kr) https://www.insight.co.kr/news/585493
+- 충북 노동·기후단체 "초광역특구법 규탄한다"…1·16 희망버스 투쟁 선... (ccreview.co.kr) https://www.ccreview.co.kr/news/articleView.html?idxno=364886
+- “저 아닌데요” 삼성전자 ‘빅딜’에 상한가 찍고 ‘어리둥절’…“이... (seoul.co.kr) https://www.seoul.co.kr/news/economy/securities/2026/12/09/20261209500255?wlog_tag3=naver
+- 국토부, 비상수송대책 점검… 철도 노조 파업계획 철회 촉구 (newsis.com) https://www.newsis.com/view/NISX20261209_0003902482
+- NICE신용평가·S&P, 'AI 쏠림·고금리' 경고 (fortunekorea.co.kr) https://www.fortunekorea.co.kr/news/articleView.html?idxno=55059

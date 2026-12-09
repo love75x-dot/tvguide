@@ -63,6 +63,46 @@ nav.main button.on{color:var(--text);border-bottom-color:var(--accent)}
 .row.live{background:var(--live);font-weight:600}
 .row.live time{color:var(--accent)}
 @media(min-width:900px){#grid{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}}
+/* 키워드 직접 검색 */
+.ks{padding:14px;margin:4px 0 14px}
+.ks-f{display:flex;gap:6px}
+.ks-f input{flex:1;min-width:0;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--text);font-size:15px}
+.ks-f input:focus{outline:0;border-color:var(--brand,#03c75a)}
+.ks-f button{flex:none;border:0;background:#03c75a;color:#fff;border-radius:10px;padding:0 16px;font-size:14px;font-weight:700;cursor:pointer}
+.ks-recent{margin-top:8px;display:flex;gap:5px;flex-wrap:wrap;font-size:12px;color:var(--sub);align-items:center}
+.ks-recent button{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:14px;padding:3px 9px;font-size:12px;cursor:pointer}
+.ks-out{margin-top:12px}
+.ks-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ks-top h3{margin:0;font-size:18px}
+.ks-top a{margin-left:auto;font-size:12px;color:var(--sub)}
+.ks-score{margin:8px 0 2px;font-size:13px;color:var(--sub)}
+.ks-score b{color:var(--text);font-size:15px}
+.ks-score b.up{color:var(--accent)}
+.ks-tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin:10px 0}
+@media(min-width:600px){.ks-tiles{grid-template-columns:repeat(4,1fr)}}
+.ks-t{background:var(--soft);border-radius:9px;padding:8px 10px}
+.ks-t small{display:block;font-size:11.5px;color:var(--sub)}
+.ks-t b{font-size:16px;font-variant-numeric:tabular-nums}
+.ks-t i{font-style:normal;font-size:11px;color:var(--sub);margin-left:3px}
+.ks-sec{margin-top:14px}
+.ks-sec h4{margin:0 0 6px;font-size:14px;display:flex;align-items:center;gap:6px}
+.ks-sec h4 small{font-weight:400;color:var(--sub);font-size:11.5px}
+.ks-bars{display:flex;align-items:flex-end;gap:3px;height:110px;padding-top:14px}
+.ks-bars div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;min-width:0}
+.ks-bars span{width:100%;background:#03c75a;opacity:.75;border-radius:3px 3px 0 0;min-height:2px}
+.ks-bars div.mx span{opacity:1}
+.ks-bars em{font-style:normal;font-size:9.5px;color:var(--sub);margin-bottom:2px;white-space:nowrap}
+.ks-bars i{font-style:normal;font-size:10px;color:var(--sub);margin-top:3px}
+.ks-rel{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+.ks-rel th{font-size:11.5px;color:var(--sub);font-weight:500;text-align:right;padding:5px 4px;border-bottom:1px solid var(--line);cursor:pointer;white-space:nowrap}
+.ks-rel th:first-child,.ks-rel td:first-child{text-align:left}
+.ks-rel th.on{color:var(--text);font-weight:700}
+.ks-rel td{text-align:right;padding:7px 4px;border-bottom:1px solid var(--line)}
+.ks-rel td:first-child button{border:0;background:none;color:var(--text);font-size:13.5px;font-weight:600;padding:0;cursor:pointer;text-align:left}
+.ks-rel td:first-child button:hover{text-decoration:underline}
+.ks-posts a{display:block;padding:7px 0;border-top:1px solid var(--line);font-size:13.5px;color:var(--text);text-decoration:none}
+.ks-posts a small{display:block;color:var(--sub);font-size:11.5px;margin-top:2px}
+.ks-note{font-size:11.5px;color:var(--sub);margin-top:10px;line-height:1.5}
 /* 황금 키워드 */
 .gk{padding:14px 14px 10px;margin:4px 0 14px;border:1.5px solid #f2c94c}
 .gk-h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
@@ -432,6 +472,15 @@ nav.main button:first-child{margin-left:auto}nav.main button:last-child{margin-r
   </div>
 
   <div id="s-kw" class="sub">
+    <section class="card ks" id="ks">
+      <div class="gk-h"><h2>🔍 키워드 직접 검색</h2><small>궁금한 키워드의 검색량·글 수·황금 지수를 바로 확인</small></div>
+      <form class="ks-f" id="ksForm" autocomplete="off" style="margin-top:10px">
+        <input id="ksQ" type="search" enterkeyhint="search" maxlength="40" placeholder="예: 다이어트 도시락, 겨울 캠핑">
+        <button type="submit">조회</button>
+      </form>
+      <div class="ks-recent" id="ksRecent"></div>
+      <div class="ks-out" id="ksOut" hidden></div>
+    </section>
     <section class="card gk" id="gk">
       <div class="gk-h"><h2>💎 황금 키워드</h2><small id="gkDate">불러오는 중…</small></div>
       <div class="gk-d">네이버 <b>한 달 검색량 ÷ 블로그 글 수</b>(황금 지수)로 고른, 찾는 사람은 많은데 글은 적은 키워드예요. <b>황금</b> = 지수 1 이상, <b>우수</b> = 0.3 이상. 매일 아침 6시에 16개 분야를 새로 골라요.</div>
@@ -977,6 +1026,60 @@ function renderEnt(){
     const C2 = claims(); if(C2[b.dataset.k]) delete C2[b.dataset.k]; else C2[b.dataset.k] = Date.now();
     store.set("claims", C2); renderEnt(); });
 }
+
+/* ---------- 키워드 직접 검색 (/api/kw, 네이버 키는 서버에만) ---------- */
+let ksData = null, ksSort = "q";
+const COMP = {"높음":"높음","중간":"중간","낮음":"낮음"};
+function ksRecentDraw(){
+  const r = store.get("ksRecent", []), box = document.getElementById("ksRecent");
+  box.innerHTML = r.length ? "최근 " + r.map(k => `<button data-k="${esc(k)}">${esc(k)}</button>`).join("") : "";
+  box.querySelectorAll("button").forEach(b => b.onclick = () => ksSearch(b.dataset.k));
+}
+async function ksSearch(q){
+  q = String(q || "").replace(/\s+/g, " ").trim();
+  if(!q){ toast("키워드를 입력해 주세요"); return; }
+  const inp = document.getElementById("ksQ"), out = document.getElementById("ksOut");
+  inp.value = q; out.hidden = false;
+  out.innerHTML = `<div class="empty">「${esc(q)}」 네이버 데이터를 불러오는 중… (몇 초 걸려요)</div>`;
+  let d;
+  try{ const r = await fetch("/api/kw?q=" + encodeURIComponent(q)); d = await r.json(); }
+  catch(e){ d = {error: "서버에 연결하지 못했어요. 인터넷 연결을 확인하거나 잠시 후 다시 해 주세요."}; }
+  if(d.error){
+    out.innerHTML = `<div class="empty">${d.error === "setup" ? "아직 네이버 키가 연결되지 않았어요. (관리자: Cloudflare Pages 환경 변수 " + esc((d.missing||[]).join(", ")) + " 등록 필요)" : esc(d.error)}</div>`;
+    return;
+  }
+  const rec = store.get("ksRecent", []).filter(k => k !== q); rec.unshift(q); store.set("ksRecent", rec.slice(0, 8)); ksRecentDraw();
+  ksData = d; ksSort = "q"; ksDraw();
+}
+function ksDraw(){
+  const d = ksData, m = d.main, out = document.getElementById("ksOut");
+  const pct = (a, b) => b ? Math.round(a / b * 100) : 0;
+  const naver = `https://search.naver.com/search.naver?ssc=tab.blog.all&query=${encodeURIComponent(m.k)}`;
+  let h = `<div class="ks-top"><h3>${esc(m.k)}</h3>${m.grade ? `<span class="gd2 ${m.grade}">${GKL[m.grade]}</span>` : ""}<a href="${naver}" target="_blank" rel="noopener">네이버 블로그 결과 보기 ›</a></div>`;
+  if(!m.found) h += `<div class="ks-note">검색광고 데이터에 이 키워드가 없어요. 한 달 검색이 아주 적거나(10회 미만) 띄어쓰기가 다른 표현일 수 있어요. 아래 연관 키워드를 참고하세요.</div>`;
+  if(m.ratio != null) h += `<div class="ks-score">황금 지수 <b class="${m.ratio>=1?"up":""}">${m.ratio}</b> · 점수 <b>${m.score}</b>/100 <span style="font-size:11.5px">(검색량 ÷ 블로그 글 수, 1 이상이면 글보다 찾는 사람이 많음)</span></div>`;
+  const t = (lab, val, sub) => `<div class="ks-t"><small>${lab}</small><b>${val}</b>${sub ? `<i>${sub}</i>` : ""}</div>`;
+  h += `<div class="ks-tiles">${t("한 달 검색량", m.q.toLocaleString())}${t("모바일", m.mo.toLocaleString(), pct(m.mo, m.q) + "%")}${t("PC", m.pc.toLocaleString(), pct(m.pc, m.q) + "%")}${t("블로그 글 수", m.blog == null ? "-" : m.blog.toLocaleString())}${t("카페 글 수", m.cafe == null ? "-" : m.cafe.toLocaleString())}${t("광고 경쟁도", COMP[m.comp] || "-")}${t("월 평균 클릭", m.clk.toLocaleString(), m.ctr ? "클릭률 " + m.ctr + "%" : "")}${t("노출 광고 수", m.ads ? Math.round(m.ads) + "개" : "-")}</div>`;
+  if(d.months && d.months.length){
+    const mx = Math.max(...d.months.map(x => x.r), 1), top = d.months.reduce((a, b) => b.r > a.r ? b : a);
+    h += `<div class="ks-sec"><h4>📈 월별 검색 흐름 <small>최근 12개월 · 가장 많이 찾은 달 = ${+top.m.slice(5)}월</small></h4><div class="ks-bars">${d.months.map(x => `<div class="${x===top?"mx":""}" title="${x.m} 인기도 ${x.r}">${x.est != null ? `<em>${fmtN(x.est)}</em>` : ""}<span style="height:${Math.max(2, x.r / mx * 100)}%"></span><i>${+x.m.slice(5)}월</i></div>`).join("")}</div><div class="ks-note">막대 위 숫자는 네이버 검색어 트렌드 비율로 계산한 <b>추정 검색량</b>이에요 (지난달 = 한 달 검색량 기준).</div></div>`;
+  }
+  if(d.rel && d.rel.length){
+    const rows = d.rel.slice().sort(ksSort === "x" ? (a, b) => (b.ratio ?? -1) - (a.ratio ?? -1) : ksSort === "k" ? (a, b) => a.k.localeCompare(b.k) : (a, b) => b.q - a.q);
+    const th = (k, lab) => `<th data-s="${k}" class="${ksSort===k?"on":""}">${lab}</th>`;
+    h += `<div class="ks-sec"><h4>🔗 연관 키워드 <small>${d.rel.length}개 · 이름을 누르면 그 키워드로 조회</small></h4><table class="ks-rel"><thead><tr>${th("k","키워드")}${th("q","검색량")}<th>글 수</th>${th("x","지수")}<th>경쟁</th></tr></thead><tbody>${rows.map(r => `<tr><td><button data-k="${esc(r.k)}">${esc(r.k)}</button></td><td>${fmtN(r.q)}</td><td>${r.blog != null ? fmtN(r.blog) : "·"}</td><td>${r.grade ? `<span class="gd2 ${r.grade}">${r.ratio}</span>` : "·"}</td><td>${esc(r.comp || "-")}</td></tr>`).join("")}</tbody></table><div class="ks-note">글 수·지수는 검색량 상위 키워드만 계산해요. 「·」는 이름을 눌러 따로 조회해 보세요.</div></div>`;
+  }
+  if(d.posts && d.posts.length){
+    h += `<div class="ks-sec"><h4>📝 지금 상위에 보이는 블로그 글</h4><div class="ks-posts">${d.posts.map(p => `<a href="${esc(p.u)}" target="_blank" rel="noopener">${esc(p.t)}<small>${esc(p.n)} · ${p.d ? `${p.d.slice(0,4)}.${p.d.slice(4,6)}.${p.d.slice(6)}` : ""}</small></a>`).join("")}</div></div>`;
+  }
+  if(d.errors && d.errors.length) h += `<div class="ks-note">⚠ 일부 정보를 못 가져왔어요: ${esc(d.errors.join(" / "))}</div>`;
+  h += `<div class="ks-note">출처: 네이버 검색광고(최근 30일 검색량), 네이버 검색 API(글 수), 네이버 검색어 트렌드. 같은 키워드는 6시간 동안 저장된 결과를 보여줘요.</div>`;
+  out.innerHTML = h;
+  out.querySelectorAll(".ks-rel td button").forEach(b => b.onclick = () => { ksSearch(b.dataset.k); document.getElementById("ks").scrollIntoView({behavior:"smooth"}); });
+  out.querySelectorAll(".ks-rel th[data-s]").forEach(b => b.onclick = () => { ksSort = b.dataset.s; ksDraw(); });
+}
+document.getElementById("ksForm").onsubmit = e => { e.preventDefault(); ksSearch(document.getElementById("ksQ").value); };
+ksRecentDraw();
 
 /* ---------- 황금 키워드 (data/golden.json, 매일 6시) ---------- */
 let gk = null, gkCat = store.get("gkCat", "all"), gkMode = store.get("gkMode", "best"), gkShown = 10;

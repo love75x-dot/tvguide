@@ -88,6 +88,20 @@ chat id를 먼저 확인하고 GitHub Secret에 등록한 뒤에 4번을 진행�
 
 내 관심 분야와 기준 단어는 `config/keywords.json` 에서 바꿀 수 있어요.
 
+### 키워드 직접 검색 켜기 (Cloudflare Pages 환경 변수)
+키워드 탭 맨 위 **🔍 키워드 직접 검색** 칸은 `functions/api/kw.js`(Cloudflare Pages Function)가 네이버에 대신 물어봐요.
+네이버 키는 화면(index.html)에 넣지 않고 Cloudflare에만 저장합니다.
+1. Cloudflare 대시보드 → **Workers & Pages** → 이 사이트(Pages 프로젝트) → **Settings(설정) → Variables and Secrets(변수 및 비밀)**
+2. **Production(프로덕션)** 환경에 아래 5개를 **Secret(암호화)** 으로 추가 (GitHub Secrets에 넣은 것과 같은 값)
+   - `NAVER_AD_API_KEY` = 검색광고 엑세스라이선스
+   - `NAVER_AD_SECRET` = 검색광고 비밀키
+   - `NAVER_AD_CUSTOMER_ID` = 검색광고 CUSTOMER_ID
+   - `NAVER_HUB_ID` = NAVER API HUB Client ID
+   - `NAVER_HUB_SECRET` = NAVER API HUB Client Secret
+3. **Deployments(배포)** → 최근 배포 오른쪽 ⋯ → **Retry deployment(다시 배포)** (변수는 다음 배포부터 적용돼요)
+
+같은 키워드는 6시간 동안 저장된 결과를 다시 써서 API 호출을 아껴요.
+
 ## 표 변환 (네이버 에디터용)
 블로그 글의 표 글자(「항목 | 내용」, [표]…[/표], 마크다운 표, 엑셀 탭)를 붙여넣으면 네이버 에디터에 **진짜 표로 붙는 형태**로 복사합니다.
 표가 여러 개면 「표 1 복사」「표 2 복사」 버튼이 따로 생기고, 복사가 막히면 미리보기 표를 드래그해서 복사하면 됩니다.

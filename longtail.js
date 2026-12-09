@@ -28,7 +28,7 @@
   if (!box) return;
   box.innerHTML = `
     <div class="gk-h"><h2>🎯 롱테일 키워드</h2><small id="ltDate">불러오는 중…</small></div>
-    <div class="gk-d">검색량은 적지만(한 달 10~5,000회) <b>조건·상황이 구체적이라 찾는 사람의 의도가 분명한 긴 검색어</b>예요. 글이 적어 상위 노출이 쉬워요. 네이버 자동완성·연관 검색어에서 골라 <b>월별·계절별·상시</b>로 나눴어요.</div>
+    <div class="gk-d">검색량은 적지만(한 달 5,000회 이하) <b>조건·상황이 구체적이라 찾는 사람의 의도가 분명한 긴 검색어</b>예요. 글이 적어 상위 노출이 쉬워요. 네이버 자동완성·연관 검색어에서 골라 <b>월별·계절별·상시</b>로 나눴어요. <b>검색 적음</b> = 지금은 한 달 10회 미만으로 잡히는 검색어(철이 아닌 달 주제는 그 시기에 늘어나요).</div>
     <div class="gk-tools">
       <div class="seg2" id="ltView"><button data-v="month">월별</button><button data-v="season">계절별</button><button data-v="ever">상시</button></div>
       <button class="gk-copy" id="ltCopy">키워드 복사</button>
@@ -102,7 +102,7 @@
         <a class="k" href="https://search.naver.com/search.naver?ssc=tab.blog.all&query=${encodeURIComponent(r.k)}" target="_blank" rel="noopener">${esc(r.k)}</a>
         ${r.i ? `<span class="it">${esc(r.i)}</span>` : "<span></span>"}
         <button class="cp" data-k="${esc(r.k)}">복사</button>
-        <span class="m">${cat === "all" ? `<i>${esc(r.c)}</i>` : ""}검색 <b>${fmtN(r.q)}</b> · 글 <b>${fmtN(r.d)}</b> · 지수 <b class="${r.x >= 1 ? "up" : ""}">${r.x}</b>${r.t !== "e" && view === "season" ? ` · ${r.t}월` : ""}</span></div>`).join("")
+        <span class="m">${cat === "all" ? `<i>${esc(r.c)}</i>` : ""}${r.q ? `검색 <b>${fmtN(r.q)}</b> · 글 <b>${fmtN(r.d)}</b> · 지수 <b class="${r.x >= 1 ? "up" : ""}">${r.x}</b>` : `검색 <b>적음</b> · 글 <b>${fmtN(r.d)}</b>`}${r.t !== "e" && view === "season" ? ` · ${r.t}월` : ""}</span></div>`).join("")
       || `<div class="empty">${view === "ever" ? "" : "이 시기에 "}조건에 맞는 롱테일 키워드가 아직 없어요. 다른 분야나 ${view === "month" ? "달" : view === "season" ? "계절" : "보기"}을 눌러 보세요.</div>`;
     list.querySelectorAll(".cp").forEach(b => b.onclick = () => copy(b.dataset.k, `"${b.dataset.k}" 복사했어요`));
     const more = document.getElementById("ltMore");

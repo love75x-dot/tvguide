@@ -10,6 +10,8 @@
   - 상시: seeds.json (황금 키워드와 같은 16개 분야 시작 키워드, 사흘에 한 번씩 돌아가며)
   - 아직 결과가 없는 시작 키워드는 그날 바로 처리
 
+검색량이 10회 미만으로 잡히는 자동완성 검색어(철이 아닌 달의 주제 등)는 "검색 적음"으로 두고 글 수로만 점수
+
 결과: ../data/longtail.json (키워드 탭 '롱테일 키워드'에서 읽음)
 
 사용법:
@@ -103,17 +105,24 @@ def lt_score(q, d, intent):
     return round(ratio, 3), round(s, 1)
 
 
+def lt_score_quiet(d, intent):
+    """검색량이 10회 미만(또는 지금은 철이 아니라 적게 잡힘)인 자동완성 검색어: 글이 적을수록 점수(최대 40) + 의도(15)"""
+    s = 40 * max(0.0, min(1.0, (4 - math.log10(max(d, 1))) / 3))   # 글 10개→40, 1만 개 이상→0
+    return round(s + (15 if intent else 0), 1)
+
+
 def process(seed, cat):
     """시작 키워드 하나 → 롱테일 키워드 목록 [[키워드, 검색량, 글수, 지수, 점수, 의도], ...]"""
     base = norm(seed)
     # 1) 자동완성 후보 (띄어쓰기가 살아 있는 모양 그대로)
-    cands = {}
+    cands, from_ac = {}, set()
     with ThreadPoolExecutor(max_workers=4) as ex:
         for lst in ex.map(autocomplete, [seed] + [f"{seed} {s}" for s in AC_SUFFIX]):
             for k in lst:
                 n = norm(k)
                 if base in n and len(n) >= max(MIN_LEN, len(base) + 2):
                     cands.setdefault(n, k)
+                    from_ac.add(n)
     # 2) 검색광고 연관 키워드 (시작 키워드를 포함하고 더 긴 것)
     stats = ad_stats([seed])
     for n, it in stats.items():
@@ -123,14 +132,18 @@ def process(seed, cat):
     need = [k for n, k in cands.items() if n not in stats][:30]
     stats.update(ad_stats(need))
     excl = score.EXCLUDE
-    pool = []
+    pool, quiet = [], []
     for n, k in cands.items():
         it = stats.get(n)
-        if not it or not (MIN_Q <= it["total_search"] <= MAX_Q) or any(x in n for x in excl):
+        if any(x in n for x in excl) or (it and it["total_search"] > MAX_Q):
             continue
-        pool.append((k, it["total_search"]))
+        if it and it["total_search"] >= MIN_Q:
+            pool.append((k, it["total_search"]))
+        elif n in from_ac:   # 자동완성에 뜨는데 검색량이 잡히지 않음 → 철 지난 주제이거나 아주 구체적인 검색어
+            quiet.append((k, 0))
     pool.sort(key=lambda x: -x[1])   # 검색량 많은 순으로 글 수 조회
     pool = pool[:PER_SEED * 2]
+    pool += quiet[:max(PER_SEED, PER_SEED * 2 - len(pool))]
 
     def docs(p):
         try:
@@ -143,9 +156,14 @@ def process(seed, cat):
             if d is None:
                 continue
             it = intent_of(norm(k).replace(base, "", 1))
-            x, s = lt_score(q, d, it)
-            if x < 0.02:   # 글이 검색보다 50배 넘게 많으면 뺌
-                continue
+            if q == 0:
+                if d > 30000:   # 글이 너무 많으면 뺌
+                    continue
+                x, s = 0, lt_score_quiet(d, it)
+            else:
+                x, s = lt_score(q, d, it)
+                if x < 0.02:   # 글이 검색보다 50배 넘게 많으면 뺌
+                    continue
             rows.append([k, q, d, x, s, it])
     rows.sort(key=lambda r: -r[4])
     return rows[:PER_SEED]

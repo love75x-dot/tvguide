@@ -411,6 +411,10 @@ nav.main button.on{color:var(--brand) !important;font-weight:800 !important;bord
 #exportBar{display:flex;justify-content:flex-end;align-items:center;gap:10px;margin:-4px 0 8px}#exportBar[hidden]{display:none}
 #exportBtn{border:1px solid var(--brand);color:var(--brand);background:var(--card);border-radius:6px;padding:6px 10px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
 #exportLink{font-size:12px;color:var(--sub)}
+#gkJump{margin-right:auto;border:1.5px solid #f2c94c;background:#fff4d6;color:#a16207;border-radius:6px;padding:6px 10px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}#gkJump[hidden]{display:none}
+#gkJump:hover{background:#ffeab0}
+@media (prefers-color-scheme:dark){#gkJump{background:#3a2f15;color:#f2c25b;border-color:#8a6d1f}#gkJump:hover{background:#4a3c1a}}
+@media(max-width:480px){#exportBar{flex-wrap:wrap}}
 @media (hover:hover) and (pointer:fine) and (min-width:700px){
   body .chips{flex-wrap:wrap !important;overflow:visible !important}
   body nav.main,body #catNav{flex-wrap:wrap !important}
@@ -437,7 +441,7 @@ nav.main button:first-child{margin-left:auto}nav.main button:last-child{margin-r
 
 <div class="wrap">
 <div class="subnav" id="catNav"></div>
-<div id="exportBar" hidden><button id="exportBtn">글감 복사</button><a id="exportLink" target="_blank" rel="noopener">글감 정리 주소</a></div>
+<div id="exportBar" hidden><button id="gkJump" hidden>💎 황금 키워드 바로가기</button><button id="exportBtn">글감 복사</button><a id="exportLink" target="_blank" rel="noopener">글감 정리 주소</a></div>
 <!-- ===================== 건강·IT·레시피 기사 ===================== -->
 <section class="view" id="v-feed">
   <div class="week" id="fdDays" hidden></div>
@@ -686,6 +690,19 @@ function show(v, s){
   document.querySelectorAll(".view").forEach(e => e.classList.toggle("on", e.id === "v-" + v));
   document.querySelectorAll(".sub").forEach(e => e.hidden = e.id !== "s-" + sub);
 }
+/* 각 분야 화면 → 황금 키워드 분야 (바로가기 버튼) */
+const GK_OF = {econ:"재테크", car:"자동차/바이크", moto:"자동차/바이크", itnews:"IT/컴퓨터",
+  lnews:"리빙/푸드", trend:"리빙/푸드", mart:"리빙/푸드", recipe:"리빙/푸드",
+  health:"건강", sportsnews:"스포츠", ent:"연예·방송", news:"연예·방송", tv:"연예·방송"};
+async function gkJump(c){
+  gkCat = c; store.set("gkCat", c); gkShown = 10;
+  go("kw", "kw");
+  await loadGolden();
+  const cats = document.getElementById("gkCats"), on = cats.querySelector("button.on");
+  if(on) cats.scrollLeft = on.offsetLeft - cats.offsetLeft - (cats.clientWidth - on.offsetWidth) / 2;
+  const el = document.getElementById("gk");
+  if(el) window.scrollTo({top: el.getBoundingClientRect().top + window.scrollY - 110, behavior: "smooth"});
+}
 function go(c, p){
   if(c && !CATS[c]){            // 예전 주소(#topics/tv, #cars, #shop …)도 새 탭으로 연결
     const map = {topics:{ent:"star",news:"star",tv:"star",kw:"star",econ:"econ"}, cars:"it", car:"it", shop:"living", image:"image", table:"table", schedule:"star"};
@@ -709,7 +726,11 @@ function go(c, p){
   if(location.hash !== h) history.replaceState(null, "", h);
   kwAllow = C.kw || null;
   const EX = page === "recipe" ? "recipe" : {econ:"econ", it:"cartech", living:"living", health:"health", sports:"sports", star:"star"}[cat];
-  document.getElementById("exportBar").hidden = !EX;
+  const GKC = GK_OF[page] || null, gj = document.getElementById("gkJump");
+  gj.hidden = !GKC;
+  if(GKC) gj.onclick = () => gkJump(GKC);
+  document.getElementById("exportBar").hidden = !EX && !GKC;
+  document.getElementById("exportBtn").hidden = document.getElementById("exportLink").hidden = !EX;
   if(EX){
     const url = new URL(`export/${EX}.md`, location.href.split("#")[0]).href;
     document.getElementById("exportLink").href = url;
@@ -1105,8 +1126,10 @@ let gk = null, gkCat = store.get("gkCat", "all"), gkMode = store.get("gkMode", "
 const GKL = {g:"황금", a:"우수", b:"보통", r:"레드오션"};
 async function loadGolden(){
   if(!gk){
-    const d = await getJSON("data/golden.json", null);
-    if(!d){ document.getElementById("gkList").innerHTML = '<div class="empty">황금 키워드를 불러오지 못했어요. 잠시 후 새로고침해 주세요.</div>'; return; }
+    loadGolden.p = loadGolden.p || getJSON("data/golden.json", null);
+    const d = await loadGolden.p;
+    if(!d){ loadGolden.p = null; document.getElementById("gkList").innerHTML = '<div class="empty">황금 키워드를 불러오지 못했어요. 잠시 후 새로고침해 주세요.</div>'; return; }
+    if(gk) return renderGolden();
     gk = d; gk.items = d.rows.map(r => ({c: d.cats[r[0]], k: r[1], g: r[2], s: r[3], x: r[4], q: r[5], d: r[6]}));
     if(gkCat !== "all" && !d.cats.includes(gkCat)) gkCat = "all";
   }

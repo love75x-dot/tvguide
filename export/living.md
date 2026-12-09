@@ -1,9 +1,9 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-09 09:30 (한국 시간)
+갱신: 2026-12-09 10:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 533건) · 많이 다룬 방향: 절약, 추천
-- **난방** (계절 살림, 기사 72건) · 많이 다룬 방향: 절약, 추천
-- **동파** (계절 살림, 기사 31건) · 많이 다룬 방향: 주의
+- **김장** (계절 살림, 기사 537건) · 많이 다룬 방향: 절약, 추천
+- **난방** (계절 살림, 기사 71건) · 많이 다룬 방향: 절약, 추천
+- **동파** (계절 살림, 기사 30건) · 많이 다룬 방향: 주의
 - **관리비** (생활비·절약, 기사 29건) · 많이 다룬 방향: 절약
 - **곰팡이** (청소·세탁, 기사 14건) · 많이 다룬 방향: 주의, 추천
 - **트리** (인테리어·가구, 기사 12건) · 많이 다룬 방향: 추천
@@ -12,10 +12,10 @@
 - **할인** (생활비·절약, 기사 7건) · 많이 다룬 방향: 절약
 - **가습기** (계절 살림, 기사 6건) · 많이 다룬 방향: 방법, 주의
 - **절약** (생활비·절약, 기사 6건) · 많이 다룬 방향: 절약
+- **보일러** (계절 살림, 기사 5건)
 - **건조기** (청소·세탁, 기사 4건) · 많이 다룬 방향: 절약, 방법
 - **크리스마스 트리** (인테리어·가구, 기사 4건) · 많이 다룬 방향: 추천
 - **난방비** (생활비·절약, 기사 3건)
-- **에너지바우처** (생활비·절약, 기사 3건) · 많이 다룬 방향: 절약
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **다운** (스포츠·레저) 클릭 ▲375% · 블로그 후기 5315319
@@ -33,23 +33,23 @@
 - 할인행사: 쓱데이(~2027-02-19), 블프, 십일절, 코세페, 넾다세일, 빅스마일
 
 ## 최근 리빙 소식
+- 예산군, ‘미래 성장 집중’ 내년 예산안 8762억원 편성 (viva100.com) https://www.viva100.com/article/20261209500393
+- 부산 무이재한방병원, 제22회 김장 나눔 봉사 동참…지역사회와 따뜻한... (segyebiz.com) http://www.segyebiz.com/newsView/20261209505281?OutUrl=naver
+- 고양지역 로타리클럽, 김장 나눔·장학금으로 이웃사랑 실천 (mygoyang.com) http://www.mygoyang.com/news/articleView.html?idxno=91593
+- 집품 등록 매물 5개월 새 2배 증가… 서울도 77.1%↑ (ajunews.com) https://www.ajunews.com/view/20261209085150492
+- 드림종합병원, '사랑의 김장 나눔'…김치 20상자 전달 (imaeil.com) https://www.imaeil.com/page/view/2026120910005513708
+- 한국능률교육평가원, 정리수납전문가 자격증 무료 교육 혜택 제공 (newsroad.co.kr) http://www.newsroad.co.kr/news/articleView.html?idxno=69147
+- 자생의료재단, 취약계층 친환경 보일러 교체에 1000만원 지원 (etoday.co.kr) https://www.etoday.co.kr/news/view/2658622
+- 롯데백화점, 본점 '더콘란샵' 매장 80% 확장…프리미엄 가구 강화 (thetracker.co.kr) https://thetracker.co.kr/View.aspx?No=4349822
+- 자생의료재단, 취약계층 9가구 노후 보일러 교체 지원 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7197935
+- 경남농협본부, 김장 철 맞이 한돈 소비촉진 나눔행사 (nongmin.com) https://www.nongmin.com/article/20261208500579
+- 경남 북창원농협 ‘사랑의 김장 김치 나눔 행사’로 이웃에 온정 (nongmin.com) https://www.nongmin.com/article/20261208500567
+- KB국민카드, 2011년부터 홀몸 어르신 지원…올겨울에도 방한용품 전달 (sisacast.kr) http://www.sisacast.kr/news/articleView.html?idxno=102941
+- 홈앤쇼핑, 6년 연속 '지역사회공헌 인정제' 인정기업 선정 (newsdream.kr) http://www.newsdream.kr/news/articleView.html?idxno=123970
+- 연말 홈파티에 딱… 롯데마트가 작정하고 최대 40% 할인하는 '고급 식재... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181583
+- 자생한방병원, 취약계층에 친환경 보일러 무상 교체 지원 (whosaeng.com) http://www.whosaeng.com/176027
+- 최태원·정기선, 취약계층 아이들에 따뜻한 보금자리 선물…집수리·놀... (dailian.co.kr) https://www.dailian.co.kr/news/view/1724902/?sc=Naver
+- 봉화군 바르게살기협의회, 취약계층 60가구에 전기요 지원 (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612090840376440532
+- 대림대–안양시 가족센터, 외국인 유학생 대상 김장 체험·나눔 행사 (unn.net) https://news.unn.net/news/articleView.html?idxno=602218
+- 이웃사랑 실천한 동광양농협, 취약계층에 ' 김장 김치 나눔' 행사.."소외되... (kpenews.com) https://kpenews.com/View.aspx?No=4349783
 - 강북구, 우이천 산책로에 생활밀착형 야외 한파쉼터 '온기소' 운영 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2028825
-- [유통갤러리] 롯데百, 더콘란샵 본점 리뉴얼…글로벌 프리미엄 가구 라... (theviewers.co.kr) https://theviewers.co.kr/View.aspx?No=4349776
-- 화순농협 김장 나눔, 따뜻한 겨울나기 도왔다 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292628&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-- 권진미 홈앤쇼핑 대표 "지역사회에 실질적 도움 주는 나눔 활동 지속할... (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=143360
-- 진주시 이현동, '2026 사랑의 김장 나눔 행사' 성료 (dandinews.com) http://www.dandinews.com/news/articleView.html?idxno=18016
-- 효성, 마포구 취약계층에 쌀· 김장 김치 전달…겨울철 나눔 이어가 (handmk.com) https://www.handmk.com/news/articleView.html?idxno=45893
-- 에너지공단, 등유·LPG 난방 가구에 14만7000원 더 준다 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=891911
-- 승강기인재개발원, 거창 독거노인 15가구에 김장 김치 전달 (safetynews.co.kr) https://www.safetynews.co.kr/news/articleView.html?idxno=252020
-- 사남농협, 김장 1000포기 나눔…사회공헌 최우수농협 선정 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=333365
-- 한경면지역사회보장協, 취약계층에 김장 김치 전달 (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=429536
-- 농협경남본부, 김장 철 한돈 소비촉진…하동축협도 동참 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=333363
-- 양산농협, 동면에 쌀· 김장 김치 나눔…이웃사랑 4년째 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=333341
-- 중울산농협, 17년째 이어온 지역사랑…554가구 겨울나기 지원 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=333235
-- 북창원농협, 김장 김치 1200여 포기 나눔…주부대학과 이웃사랑 실천 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=333364
-- [우리동네 알림장] 전북 지역별 생활정보 한눈에 (skbroadband.com) https://news.skbroadband.com/news/articleView.html?idxno=245459
-- 곰팡이 핀 과일, 도려내고 먹어도 될까…눈에 안 보여도 위험 (news1.kr) https://www.news1.kr/bio/general/6380689
-- 직접 밥 짓고 김장 하고…연말 장애인 겨울나기 돕는 기업들 (segye.com) https://www.segye.com/newsView/20261209503848?OutUrl=naver
-- 양산농협, 쌀· 김장 김치 나눔 4년째…조합원 영농 지원과 지역 상생 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=333343
-- 【데일리 ESG 정책 브리핑】대기업 이사회 안건 99.54% 원안 가결·정의... (impacton.net) https://www.impacton.net/news/articleView.html?idxno=31030
-- 제주양돈농협부녀회, 김장 김치 1100포기·돼지고기 1040kg 나눔 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=333405

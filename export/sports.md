@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-09 09:30 (한국 시간)
+갱신: 2026-12-09 10:10 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 137건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
-- **구자욱** (야구, 기사 105건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **김민재** (축구, 기사 62건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
-- **손흥민** (축구, 기사 62건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **구자욱** (야구, 기사 109건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **김민재** (축구, 기사 70건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
+- **손흥민** (축구, 기사 63건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **안세영** (기타 종목, 기사 57건) · 많이 다룬 방향: 경기 결과
 - **김도영** (야구, 기사 45건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **이강인** (축구, 기사 40건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **원태인** (야구, 기사 38건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **이정후** (야구, 기사 22건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **쇼트트랙** (기타 종목, 기사 17건) · 많이 다룬 방향: 대표팀, 경기 결과
+- **쇼트트랙** (기타 종목, 기사 21건) · 많이 다룬 방향: 대표팀, 경기 결과
 - **강백호** (야구, 기사 14건) · 많이 다룬 방향: 경기 결과, 이적·계약
-- **최민정** (기타 종목, 기사 13건) · 많이 다룬 방향: 경기 결과
+- **최민정** (기타 종목, 기사 14건) · 많이 다룬 방향: 경기 결과
 - **피겨** (기타 종목, 기사 13건)
 - **KBO** (야구, 기사 12건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **류현진** (야구, 기사 8건) · 많이 다룬 방향: 경기 결과, 대표팀
 
 ## 지금 스포츠 이슈
-1. **김민재 풀타임** (언론사 19곳)
-   - 김민재 풀타임 활약...뮌헨, 안방서 프라하에 5실점 충격패 https://www.edaily.co.kr/News/Read?newsId=02266486645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - ' 김민재 풀타임' 뮌헨, 안방에서 프라하에 충격패 https://www.ytn.co.kr/_ln/0107_202612090907151954
-   - ' 김민재 풀타임' 뮌헨, 안방서 프라하에 5실점...3-5 충격패 https://www.joongang.co.kr/article/25485897
-2. **뮌헨** (언론사 32곳)
-   - 김민재 뼈아픈 패스 실수…뮌헨, 프라하에 무너진 자존심 https://www.mdtoday.co.kr/news/articleView.html?idxno=630415
-   - 김민재 풀타임 활약...뮌헨, 안방서 프라하에 5실점 충격패 https://www.edaily.co.kr/News/Read?newsId=02266486645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - 김민재 평점 5.5 혹평…바이에른 뮌헨, 챔피언스리그 5실점 충격패 https://www.jemin.com/news/articleView.html?idxno=850897
-3. **명예 전당** (언론사 12곳)
-   - 박인비, 세계 골프 명예의 전당 입회…박세리 이어 한국 선수 두번째 영... https://www.mediapen.com/news/view/1143415
-   - 박인비 세계 골프 명예의 전당 헌액..박세리 이후 두번째 https://biz.heraldcorp.com/article/10963279?ref=naver
-   - 살아있는 전설 박인비, 세계 골프 '명예의 전당' 입성 https://news.sbs.co.kr/news/endPage.do?news_id=N1008883954&plink=ORI&cooper=NAVER
-4. **흥국생명** (언론사 19곳)
+1. **김민재 풀타임** (언론사 23곳)
+   - "정말 창피한 경기력이었다" 김민재 풀타임에도 안방서 5실점… 바이에... https://www.besteleven.com/news/articleView.html?idxno=314760
+   - 김민재 풀타임 최저 평점, 패스 성공률 94%에도 뼈아팠던 수비 실책 https://www.joongangenews.com/news/articleView.html?idxno=569852
+   - 김민재 풀타임 뛰었는데…무려 5골이나 허용하더니 결국 '충격' https://www.wikitree.co.kr/articles/1181582
+2. **뮌헨** (언론사 35곳)
+   - 19년간 챔스 1승도 없던 팀에 안방서 5실점이라니…바이에른 뮌헨 충격... http://www.spochoo.com/news/articleView.html?idxno=132827
+   - 김민재 대굴욕! "17cm나 작은 선수와 공중볼 경합조차 못 해"…뮌헨 5실... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553769281
+   - [챔피언스리그] ' 김민재 풀타임' 뮌헨, 안방서 프라하에 5골이나 내주고... https://www.mediapen.com/news/view/1143450
+3. **흥국생명** (언론사 19곳)
    - IBK, 빅토리아 28점 앞세워 흥국생명 3-1 제압 https://www.jbnews.com/news/articleView.html?idxno=1517938
    - '빅토리아 28득점' IBK, 흥국생명 꺾고 선두 추격 https://www.m-i.kr/news/articleView.html?idxno=2028750
    - '빅토리아 28점' IBK기업은행, 흥국생명 제압…한국전력, KB손보에 역전... http://www.yonhapnewstv.co.kr/news/MYH20261208232520mvD
-5. **안세영** (언론사 19곳)
-   - '안세영 천하무적' 이 남자가 있었다!…세계연맹 집중조명 "승패 상관없... https://www.xportsnews.com/article/2227359
-   - "안세영 피하려면 조 1위" 다른 조도 안세영부터 신경 쓴다... 인도는 찬... https://www.starnewskorea.com/sports/2026/12/09/2026120908171642688
-   - 안세영 , 시즌 12승·60연승 대기록 도전... 항저우서 왕좌 수성 나선다 https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292658&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-6. **구자욱** (언론사 19곳)
-   - '이젠 정말 안녕' 눈물로 떠나보낸 마지막 ‘삼성의’ 구자욱 https://isplus.com/article/view/isp202612090030
-   - SSG로 떠난 구자욱, 결국 눈물...미리 써온 편지로 삼성 팬들에게 사과 https://www.insight.co.kr/news/585340
-   - 김도영, 2년 만에 수상…구자욱, 수상하고도 눈물 https://news.sbs.co.kr/news/endPage.do?news_id=N1008883953&plink=ORI&cooper=NAVER
+4. **구자욱** (언론사 18곳)
+   - 308억에 삼성 떠난 구자욱, 결국 눈물 15년간 응원해 준 팬들에게 고개... https://www.ftimes.kr/news/articleView.html?idxno=41595
+   - [기자수첩] 눈물로 매듭지은 '푸른 피'의 시간… 구자욱, '구도 인천'의... https://www.youthdaily.co.kr/news/article.html?no=230981
+   - “삼성 팬들 많이 서운하게 해 죄송” 구자욱, 골든글러브 시상식서 끝... https://www.wikitree.co.kr/articles/1181584
+5. **임원 인사** (언론사 9곳)
+   - 호반그룹, 2027년 정기 임원 인사…핵심사업 실행력 강화 방점 https://www.seoul.co.kr/news/economy/industry/2026/12/09/20261209500041?wlog_tag3=naver
+   - 호반그룹, 2027년 임원 인사 단행…핵심사업 실행력 강화 https://www.g-enews.com/view.php?ud=20261209100649177983d402397f_1
+   - 호반그룹, 임원 인사...총 22명 승진 http://www.newslock.co.kr/news/articleView.html?idxno=142068
+6. **여자 쇼트트랙** (언론사 9곳)
+   - '올림픽 금빛 질주' 여자 쇼트트랙, ANOC 최우수 여자팀 선정 https://www.etoday.co.kr/news/view/2658696
+   - 여자 쇼트트랙 계주 대표팀 , '2026 ANOC 어워즈' 최우수 팀 선정 https://www.bntnews.co.kr/article/view/bnt202612090158
+   - '밀라노 금메달' 여자 쇼트트랙 계주 대표팀, ANOC '최우수 여자팀' https://news.sbs.co.kr/news/endPage.do?news_id=N1008884261&plink=ORI&cooper=NAVER
 
 ## 최근 24시간 스포츠 소식
-- 대박! 손흥민 , 제2의 전성기 맞이하나…LAFC, 낭시 감독 선임→현지 매... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700270
-- 여자 쇼트트랙 대표팀 , 2026 ANOC 어워즈서 최우수 여자팀 선정 (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043567
-- 김민재 뼈아픈 패스 실수…뮌헨, 프라하에 무너진 자존심 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630415
-- 호반그룹 임원 인사…핵심사업 실행력 강화 (newstopkorea.com) https://www.newstopkorea.com/ko-kr/articles/49610
-- 호반그룹, 22명 규모 2027년 정기 임원 인사 단행 (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=121168
-- 야구 드라마 전성시대 열릴까… ' 스토브리그 ' 뒤 이을 주자는? (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026120717560003439?did=NA
-- IBK, 빅토리아 28점 앞세워 흥국생명 3-1 제압 (jbnews.com) https://www.jbnews.com/news/articleView.html?idxno=1517938
-- 잠실학생체육관서 열리는 마지막 KBL 올스타경기, 1월 30~31일 개최…팬... () https://m.sports.naver.com/basketball/article/065/0000305846
-- 박병호→김하성→ 이정후 →안우진→김혜성→송성문→‘0’···다 가고 ... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612090932003?pt=nv
-- [게임노트] '쇼+우스만 여전한 활약' 한국전력, '아히+보이로 맞선' KB손... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378257
-- ' 김민재 수난의 날' 바이에른 창단 첫 5실점! '챔스 0승' 슬라비아프라... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=217779
-- 호반그룹, 2027년 정기 임원 인사… 22명 승진 (biz.chosun.com) https://biz.chosun.com/real_estate/real_estate_general/2026/12/09/Y5B2ZIFX2VAOPPMDQMTLA7H7N4/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- ‘밀라노 금빛 질주’ 여자 쇼트트랙 계주 대표팀, ANOC 어워즈서 ‘최... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612090930003?pt=nv
-- 서귀포 출신의 '팔공산 황금 방패' 김강산 (mediajeju.com) https://www.mediajeju.com/news/articleView.html?idxno=367812
-- "군대 안 갑니다" 외친 이기혁, 병역특례 서류 제출 (insight.co.kr) https://www.insight.co.kr/news/585361
-- '이럴수가' 이름이 같다는 이유로 스폰서가 됐다. 이와시타 식품과 이와... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-09/202612090100055480004195
-- ' 김민재 볼 처리 능력 형편없었다'…독일 레전드 수비수 공개 저격, 5실... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120909284376193
-- "KIM, 희망 꺾은 치명적 패스 미스" 김민재 향해 외신 혹평... 평점도 충... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/09/2026120908273442341
-- 김민재 풀타임 활약...뮌헨, 안방서 프라하에 5실점 충격패 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02266486645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 도심 속 겨울 놀이터… 부천 ‘아이스월드 빙파니아’ 19일 개장 (khan.co.kr) https://www.khan.co.kr/article/202612090929001
-- 유럽 여자 핸드볼 선수권, 루마니아가 스위스 꺾고 메인 라운드 진출 (mk.co.kr) https://www.mk.co.kr/article/12229595
-- '안세영 천하무적' 이 남자가 있었다!…세계연맹 집중조명 "승패 상관없... (xportsnews.com) https://www.xportsnews.com/article/2227359
-- 우승 감독 박진만, 계약 서열이 현역 4위…삼성 위상에 걸맞나? (maniareport.com) https://www.maniareport.com/view.php?ud=20261209092302763791b55a0d56_19
-- 한준호가 5000만원 빌려주고 7년째 이자조차 안 받는 사람의 정체 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181606
-- "안세영 피하려면 조 1위" 다른 조도 안세영부터 신경 쓴다... 인도는 찬... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/09/2026120908171642688
-- 서울호서직업전문학교 학생들, 요리 월드컵서 금메달 2개 (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612098318d
-- '이젠 정말 안녕' 눈물로 떠나보낸 마지막 ‘삼성의’ 구자욱 (isplus.com) https://isplus.com/article/view/isp202612090030
-- [오피셜] 손흥민 깜짝 발표, 충격의 공식 입장 내놨다…월드컵 이어 MLS... (xportsnews.com) https://www.xportsnews.com/article/2227362
-- "초특급 다년 계약 발표한다" 헛소문, 308억 쓴 SSG는 골글 유격수 어떻... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-09/202612090100055390004190
-- 안세영 , 시즌 12승·60연승 대기록 도전... 항저우서 왕좌 수성 나선다 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292658&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+- '올림픽 금빛 질주' 여자 쇼트트랙, ANOC 최우수 여자팀 선정 (etoday.co.kr) https://www.etoday.co.kr/news/view/2658696
+- 호반그룹, 2027년 정기 임원 인사…핵심사업 실행력 강화 방점 (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2026/12/09/20261209500041?wlog_tag3=naver
+- 308억에 삼성 떠난 구자욱, 결국 눈물 15년간 응원해 준 팬들에게 고개... (ftimes.kr) https://www.ftimes.kr/news/articleView.html?idxno=41595
+- [기자수첩] 눈물로 매듭지은 '푸른 피'의 시간… 구자욱, '구도 인천'의... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=230981
+- 프로농구 올스타전, 내년 1월 철거 앞둔 잠실학생체육관서 개최 (news1.kr) https://www.news1.kr/sports/basketball/6380848
+- '슈돌' 김종민, 2027년 아빠 된다… 아들 '찡이' 태동에 축구선수 꿈까지 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3455902
+- 호반그룹, 2027년 임원 인사 단행…핵심사업 실행력 강화 (g-enews.com) https://www.g-enews.com/view.php?ud=20261209100649177983d402397f_1
+- 한국 여자축구 FIFA 20위…최고 순위 찍고 3계단 하락 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261209100808od0
+- “폰으로 적었다가 다시 적었다”…‘반쪽 얼굴, 떨리는 목소리’ 꼬깃... (sportsseoul.com) https://www.sportsseoul.com/news/read/1655381?ref=naver
+- KLPGA , 스포츠이벤트 안전경영시스템 인증 획득 (yna.co.kr) https://www.yna.co.kr/view/AKR20261209057500007?input=1195m
+- 지난해 사키, 올해는 사쿠라? 신한은행 돌풍 이끌고 유니폼 완판→홈경... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/09/2026120909231686361
+- 광주FC ‘이정규표 공격축구’로 출격…서울이랜드와 승강PO 1차전 (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1796778000806143008
+- 최저 평점 굴욕! 김민재 어쩌나…5실점 대참사→"완전히 컨디션 잃은 듯... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700274
+- “아쉬워? 연습을 죽을 만큼 해”…위기의 양동근이 던진 화두 (isplus.com) https://isplus.com/article/view/isp202612090038
+- "정말 창피한 경기력이었다" 김민재 풀타임에도 안방서 5실점… 바이에... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=314760
+- 2027년 1월, 한국 농구 의 역사와 함께한 잠실학생체육관 마지막 올스타... (osen.co.kr) http://www.osen.co.kr/article/G1112921128
+- 호반그룹 후속 임원인사…호반TBM 최현종 대표 등 22명 승진 (yna.co.kr) https://www.yna.co.kr/view/AKR20261209053100003?input=1195m
+- " 김민재 북한에 넘겨라" 폭탄 발언! 현지팬 도 넘은 인신공격…"배다른... (sportschosun.com) https://www.sportschosun.com/football/2026-12-09/202612090100055570004201
+- 2026-2027 KCC 프로농구 올스타전, 2027년 1월 잠실학생체육관 개최 (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065574801732072
+- 철거 앞둔 잠실학생체육관, 2026-2027 KBL 올스타전 내년 1월 개최 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16297091
+- 호반그룹 임원 승진 22명 중 대한전선 9명…'전력망'에 힘 실었다 (news1.kr) https://www.news1.kr/realestate/general/6380816
+- 꼴찌에게 온 마지막 기회, 이랜드가 막아야 할 광주의 열쇠는 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292697&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+- 위라이브병원 유재성 교수, 국제학술지 'PLOS ONE' 논문 심사위원 위촉 (beopbo.com) https://www.beopbo.com/news/articleView.html?idxno=339533
+- 호반그룹, 임원 인사...총 22명 승진 (newslock.co.kr) http://www.newslock.co.kr/news/articleView.html?idxno=142068
+- 19년간 챔스 1승도 없던 팀에 안방서 5실점이라니…바이에른 뮌헨 충격... (spochoo.com) http://www.spochoo.com/news/articleView.html?idxno=132827
+- 나와야 할 땐 머뭇, 지켜야 할 땐 튀어 나가! '5실점 희생양' 김민재 , 판... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=217780
+- 김민재 풀타임 최저 평점, 패스 성공률 94%에도 뼈아팠던 수비 실책 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=569852
+- ‘창단 첫 승격’ 이랜드 vs ‘1부 잔류’ 광주⋯오늘 승강 PO 격돌 (etoday.co.kr) https://www.etoday.co.kr/news/view/2658094
+- 호반그룹, 2027년 정기 임원 인사…미래 성장 기반 확보 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10963552?ref=naver
+- ‘대상’ 신상훈·‘강풍 뚫은’ 이상희·‘기세’ 오승택… KPGA투어 3인... (kmib.co.kr) https://www.kmib.co.kr/article/20261209500104

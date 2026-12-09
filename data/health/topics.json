@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T09:30:23.307993+09:00",
+ "updated": "2026-12-09T10:10:47.459330+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -88,13 +88,19 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 29,
+   "count": 30,
    "angles": [
     "부작용",
     "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "한미약품, 심혈관 위험도별 맞춤 치료 전략 제시…지질·혈압 관리 근거...",
+     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=36803",
+     "t": "2026-12-09T09:38:00+09:00",
+     "by": "biotimes.co.kr"
+    },
     {
      "title": "\"LDL-C 목표·초기 혈압 조절 중요\"",
      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99453",
@@ -118,12 +124,6 @@
      "link": "https://www.kbmaeil.com/article/20261208500208",
      "t": "2026-12-08T16:36:00+09:00",
      "by": "kbmaeil.com"
-    },
-    {
-     "title": "약 먹어도 겨울엔 껑충 뛰는 혈압 … \"아침마다 집에서 재보세요\"",
-     "link": "https://www.hankookilbo.com/news/article/A2026120709190000521?did=NA",
-     "t": "2026-12-08T11:30:00+09:00",
-     "by": "hankookilbo.com"
     }
    ]
   },
@@ -166,6 +166,47 @@
    ]
   },
   {
+   "name": "지방간",
+   "kind": "질환·증상",
+   "count": 15,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "모임많은 연말, 지방간 예방하려면? / 침묵의 장기 간(肝)에 좋은 음식 과...",
+     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37170",
+     "t": "2026-12-09T09:42:00+09:00",
+     "by": "topclass.chosun.com"
+    },
+    {
+     "title": "순천향대서울병원 연구 팀, 지방간 환자 사망 예측 지표로 'RDW' 확인...\"지...",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215899",
+     "t": "2026-12-08T20:38:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "지방간 환자 사망 위험, 일반 혈액검사로 예측",
+     "link": "https://dailymedi.com/news/news_view.php?wr_id=943462",
+     "t": "2026-12-08T15:08:00+09:00",
+     "by": "dailymedi.com"
+    },
+    {
+     "title": "지방간 환자 적혈구 크기 들쭉날쭉하면 사망 위험 45%↑",
+     "link": "https://www.news1.kr/bio/welfare-medical/6379677",
+     "t": "2026-12-08T13:16:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "순천향대서울병원 연구 진 “지방간 환자, 적혈구 크기 편차 크면 위험”",
+     "link": "https://www.etoday.co.kr/news/view/2658207",
+     "t": "2026-12-08T12:38:00+09:00",
+     "by": "etoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "콜레스테롤",
    "kind": "질환·증상",
    "count": 15,
@@ -202,46 +243,6 @@
      "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92200",
      "t": "2026-12-07T16:12:00+09:00",
      "by": "niceeconomy.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "지방간",
-   "kind": "질환·증상",
-   "count": 14,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "순천향대서울병원 연구 팀, 지방간 환자 사망 예측 지표로 'RDW' 확인...\"지...",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215899",
-     "t": "2026-12-08T20:38:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "지방간 환자 사망 위험, 일반 혈액검사로 예측",
-     "link": "https://dailymedi.com/news/news_view.php?wr_id=943462",
-     "t": "2026-12-08T15:08:00+09:00",
-     "by": "dailymedi.com"
-    },
-    {
-     "title": "지방간 환자 적혈구 크기 들쭉날쭉하면 사망 위험 45%↑",
-     "link": "https://www.news1.kr/bio/welfare-medical/6379677",
-     "t": "2026-12-08T13:16:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "순천향대서울병원 연구 진 “지방간 환자, 적혈구 크기 편차 크면 위험”",
-     "link": "https://www.etoday.co.kr/news/view/2658207",
-     "t": "2026-12-08T12:38:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "지방간 환자라면 혈액검사 ‘이 수치’ 살펴야⋯높을수록 사망 위험 커",
-     "link": "https://kormedi.com/?p=2920517",
-     "t": "2026-12-08T11:26:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -565,6 +566,88 @@
    ]
   },
   {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "치매 환자, 뚱뚱한 사람이 더 오래 산다?…‘비만의 역설’ [노화설계]",
+     "link": "https://www.donga.com/news/Health/article/all/20261209/135167150/2",
+     "t": "2026-12-09T10:06:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "하루 2분 안팎 짧고 강한 움직임…치매 위험 28% 낮아",
+     "link": "https://www.kbmaeil.com/article/20261209500073",
+     "t": "2026-12-09T09:16:00+09:00",
+     "by": "kbmaeil.com"
+    },
+    {
+     "title": "[건강포커스] \"하루 2분가량 짧고 강한 신체활동, 치매 위험 낮추는 데...",
+     "link": "https://www.yna.co.kr/view/AKR20261208101100009?input=1195m",
+     "t": "2026-12-09T09:07:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "\"치매 한방 치료 과학적 근거 쌓는 중… 환자들의 '지푸라기' 되어 줄 것...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120801767.html",
+     "t": "2026-12-09T08:02:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "[분당제생병원과 건강상식] 치매 조기 진단과 예방 수칙 강조",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=922826",
+     "t": "2026-12-07T18:20:00+09:00",
+     "by": "kgnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "폐암",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "폐암 완치 후에도 CT 검사 필요…폐암 재발·이차암 위험 계속 남아",
+     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60334",
+     "t": "2026-12-09T09:52:00+09:00",
+     "by": "koreahealthlog.com"
+    },
+    {
+     "title": "\"폐암 5년 생존은 졸업장 아닌 새 출발\"…정기 CT로 사망 위험 34% 낮춰야...",
+     "link": "https://www.fnnews.com/news/202612090921167491",
+     "t": "2026-12-09T09:29:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "폐암 완치 판정 뒤에도 정기 CT…검사군 사망률 더 낮았다",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02191046645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-09T09:09:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "폐암 완치 후에도 정기 CT 검사받으면 사망 위험 34% 낮아",
+     "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99439",
+     "t": "2026-12-09T09:08:00+09:00",
+     "by": "kmedinfo.co.kr"
+    },
+    {
+     "title": "폐암 완치 5년 지났어도 CT 검사 필요…장기 생존자 관리 새 과제",
+     "link": "https://www.news1.kr/bio/welfare-medical/6380521",
+     "t": "2026-12-09T08:27:00+09:00",
+     "by": "news1.kr"
+    }
+   ]
+  },
+  {
    "name": "유방암",
    "kind": "질환·증상",
    "count": 5,
@@ -598,88 +681,6 @@
      "title": "“유기농 식품 먹었는데”… 유방암 진단 47세 여성, 뜻밖의 원인",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402544.html",
      "t": "2026-12-06T20:01:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "하루 2분 안팎 짧고 강한 움직임…치매 위험 28% 낮아",
-     "link": "https://www.kbmaeil.com/article/20261209500073",
-     "t": "2026-12-09T09:16:00+09:00",
-     "by": "kbmaeil.com"
-    },
-    {
-     "title": "[건강포커스] \"하루 2분가량 짧고 강한 신체활동, 치매 위험 낮추는 데...",
-     "link": "https://www.yna.co.kr/view/AKR20261208101100009?input=1195m",
-     "t": "2026-12-09T09:07:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "\"치매 한방 치료 과학적 근거 쌓는 중… 환자들의 '지푸라기' 되어 줄 것...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120801767.html",
-     "t": "2026-12-09T08:02:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "[분당제생병원과 건강상식] 치매 조기 진단과 예방 수칙 강조",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=922826",
-     "t": "2026-12-07T18:20:00+09:00",
-     "by": "kgnews.co.kr"
-    },
-    {
-     "title": "[김시효의 양한방 면역이야기] 치매가 되기 쉬운 세상으로 변한 이유 / ...",
-     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37167",
-     "t": "2026-12-07T17:02:00+09:00",
-     "by": "topclass.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "폐암",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "\"폐암 5년 생존은 졸업장 아닌 새 출발\"…정기 CT로 사망 위험 34% 낮춰야...",
-     "link": "https://www.fnnews.com/news/202612090921167491",
-     "t": "2026-12-09T09:29:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "폐암 완치 판정 뒤에도 정기 CT…검사군 사망률 더 낮았다",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02191046645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-09T09:09:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "폐암 완치 후에도 정기 CT 검사받으면 사망 위험 34% 낮아",
-     "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99439",
-     "t": "2026-12-09T09:08:00+09:00",
-     "by": "kmedinfo.co.kr"
-    },
-    {
-     "title": "폐암 완치 5년 지났어도 CT 검사 필요…장기 생존자 관리 새 과제",
-     "link": "https://www.news1.kr/bio/welfare-medical/6380521",
-     "t": "2026-12-09T08:27:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "“고령 결핵 환자 증가 추세… 빠르게 잡고 확실히 치료해야, 폐암 막는...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401670.html",
-     "t": "2026-12-07T08:01:00+09:00",
      "by": "health.chosun.com"
     }
    ]
@@ -757,6 +758,41 @@
    ]
   },
   {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 4,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "걷기 '작심삼일' 막는 맞춤형 메시지… 연속 실패 위험 33% 낮춰",
+     "link": "https://news.unn.net/news/articleView.html?idxno=602220",
+     "t": "2026-12-09T09:58:00+09:00",
+     "by": "unn.net"
+    },
+    {
+     "title": "\"개인 상황별 맞춤형 알림, 걷기 실천 중단 위험 33% 낮춰\"",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=143340",
+     "t": "2026-12-09T09:12:00+09:00",
+     "by": "popcornnews.net"
+    },
+    {
+     "title": "용인특례시, 맞춤형 영양관리·걷기 정책 성과…복지부 장관상 수상",
+     "link": "https://www.tournews21.com/news/articleView.html?idxno=150133",
+     "t": "2026-12-09T08:40:00+09:00",
+     "by": "tournews21.com"
+    },
+    {
+     "title": "걷기·달리기 제쳤다…270개 임상시험이 밝힌 혈압 낮추는 운동 1위의 정...",
+     "link": "https://www.insight.co.kr/news/585124",
+     "t": "2026-12-07T17:46:00+09:00",
+     "by": "insight.co.kr"
+    }
+   ]
+  },
+  {
    "name": "오메가3",
    "kind": "영양제",
    "count": 4,
@@ -788,35 +824,6 @@
      "link": "http://www.inews24.com/view/2034819",
      "t": "2026-12-07T18:14:00+09:00",
      "by": "inews24.com"
-    }
-   ]
-  },
-  {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 3,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "\"개인 상황별 맞춤형 알림, 걷기 실천 중단 위험 33% 낮춰\"",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=143340",
-     "t": "2026-12-09T09:12:00+09:00",
-     "by": "popcornnews.net"
-    },
-    {
-     "title": "용인특례시, 맞춤형 영양관리·걷기 정책 성과…복지부 장관상 수상",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=150133",
-     "t": "2026-12-09T08:40:00+09:00",
-     "by": "tournews21.com"
-    },
-    {
-     "title": "걷기·달리기 제쳤다…270개 임상시험이 밝힌 혈압 낮추는 운동 1위의 정...",
-     "link": "https://www.insight.co.kr/news/585124",
-     "t": "2026-12-07T17:46:00+09:00",
-     "by": "insight.co.kr"
     }
    ]
   },
@@ -959,28 +966,6 @@
    ]
   },
   {
-   "name": "비타민C",
-   "kind": "영양제",
-   "count": 2,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "[뉴컬웰니스] 떼어낸 귤 흰 실에도 영양 이… 비타민C·펙틴의 진실",
-     "link": "https://www.nc.press/news/articleView.html?idxno=632903",
-     "t": "2026-12-08T12:10:00+09:00",
-     "by": "nc.press"
-    },
-    {
-     "title": "“귤보다 비타민C 많아”… 암 예방에 도움 되는 ‘제철 딸기’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402439.html",
-     "t": "2026-12-06T10:01:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "비타민D",
    "kind": "영양제",
    "count": 2,
@@ -1019,6 +1004,26 @@
      "link": "https://www.sedaily.com/article/20123844?ref=naver",
      "t": "2026-12-07T19:05:00+09:00",
      "by": "sedaily.com"
+    }
+   ]
+  },
+  {
+   "name": "오미자",
+   "kind": "식품·제철",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "문경 '오미자' 건강기능식품 소재 본격 활용",
+     "link": "http://andongmbc.co.kr/adboard/NewsView86128",
+     "t": "2026-12-07T21:30:00+09:00",
+     "by": "andongmbc.co.kr"
+    },
+    {
+     "title": "문경시, 당뇨 개선 오미자 건강기능식품 산업화 속도 낸다",
+     "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409490",
+     "t": "2026-12-07T17:42:00+09:00",
+     "by": "agrinet.co.kr"
     }
    ]
   }

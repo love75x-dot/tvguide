@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-09 09:10 (한국 시간)
+갱신: 2026-12-09 09:23 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 김광규, 송도 50평 떠나 연희동 입성…인테리어 싹 뜯어고쳤다 (기사 1건) https://news.nate.com/view/20261208n28297
 - [속보] 뉴진스 새 앨범, 민지·하니 없다···해린·혜인 둘만 (기사 7건) https://news.nate.com/view/20261208n18869
@@ -10,23 +10,30 @@
 - 에릭남, 전처와 화끈한 이혼 토크…10년 전 추억 회상 (기사 1건) https://news.nate.com/view/20261208n26708
 - "흐린눈 불가능"…'두 번째 시그널' 조진웅 등장에 몰입 와장창, 시청률도 ... (기사 4건) https://news.nate.com/view/20261208n03678
 - 태연, 집순이 된 안타까운 이유…"목격담 소란스러워, 고립 생활하게 됐다"... (기사 1건) https://news.nate.com/view/20261208n32295
-- "곰국 끓이듯 자가복제" 나영석, 장사 예능 1%대 굴욕 딛고…단 2회 만에 ... (기사 1건) https://news.nate.com/view/20261208n21577
 - "다 고쳤나봐" vs "화장이 살린 것" 성형 논란 '이지아'…결국 사실 밝혔... (기사 1건) https://news.nate.com/view/20261208n26129
 - "오히려 좋아" 터진 김유정 타투…손목부터 등까지 해외서도 반응 폭발 (기사 4건) https://news.nate.com/view/20261208n17352
+- 송혜교, 과감한 쇼츠로 뽐낸 각선미…공유와 손 꼭 잡고 역대급 투샷 (기사 2건) https://news.nate.com/view/20261208n17728
 - 신민아, 55억에 산 용리단길 땅→8년 만에 2배 이상 '껑충'…토지 가격만 '... (기사 1건) https://news.nate.com/view/20261208n19420
-- [사진]최지우, 51세라고 믿기질 않는 미모 (기사 2건) https://news.nate.com/view/20261208n06972
 - '돌싱N모솔' 투플러스 "날 갖고 노나?"…럭키황소 장난에 서운 (기사 1건) https://news.nate.com/view/20261208n35792
 - 주우재, 일상 완전히 망가졌다…층간소음 고통 호소→"심장 벌렁거려" ('문... (기사 3건) https://news.nate.com/view/20261208n27094
 - "심각한 수준" 고윤정, 휴대폰만한 작은 얼굴X꽉 찬 이목구비에 감탄만 (기사 1건) https://news.nate.com/view/20261208n28628
 - 가족예능 맞아? "더러워" '살림남' 19금 그대로 송출 수위에…갑론을박 [O... (기사 2건) https://news.nate.com/view/20261208n36434
 - 튜브톱 완벽 소화…장원영, 시상식 대기실 밝힌 매혹적인 드레스 자태 (기사 1건) https://news.nate.com/view/20261208n35179
 - '줄리엔 강♥' 제이제이, 수영복이 대체 얼마나 뚫린 거야…몸매 숨길 생각... (기사 1건) https://news.nate.com/view/20261208n35591
+- "아줌마가 길 막아줄게" 성범죄 위기 중학생 구한 여배우…20년만 미담... (기사 1건) https://news.nate.com/view/20261209n02800
 
 ## 최근 연예 기사
+- SM 스크림 레코즈, 12일 성수동서 연말 파티 개최…8시간 무료 공연 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DdjFwYXhSSzdmdHJSczlaenJHZWJBOF9ocWlNVkxnbUR6MmctTE9TNW1YdlNMdm5BUFI2NFREOVVNelcwbDRZdUhOWXQ5R2h6S2ttRF9DY0VjYi1rcE5LRXNNN1BZZw?oc=5
+- 이도현, 조폭 출신 형사 된다…MBC 새 드라마 ‘파괴지황’ 캐스팅 (스포츠서울) https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zNzlQMGlDSEtjTFFXakFFSERINlZSN1d6YmdxUGZWbFNxTFRjeTdTcXVLdmlEbndkU0dsaHp6ckZQR3Jxa3FGMnVBUF9pVzBHV3dkcXRNeW4?oc=5
+- 이도현, 비밀 간직한 형사로 변신…2027년 MBC 안방극장 복귀 (‘파괴지황’) (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xVXNWUnNWbUd2RzBDQmUxMVktaW5kTWF2NjJRdnJEc1p2THlicmROWjZpNC1iMmt1Zm94YmVLaENqWEdLcUFXWHotdklQa0R3SXlvZk1HcDh3aHcwcFVnc0NZQQ?oc=5
+- "귓속말하고 스킨십"..김유정·김혜윤, 반전 친분의 연결고리는 친언니[Oh!쎈 이슈] (미주중앙일보) https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PdTVIcEpRWllUVFA1Q1pNZFU0cTg1THE4OXZ4RWZObWpRSjdsY3JWS3V6eW5ESWdsWlFvQWVNN2dndE5ld19RY3FWcmJuMkRla0c3QUxYUXVWVThWaEt3b2hn?oc=5
+- ‘AAA 3관왕’ 장원영, 무대 뒤 모습 공개 (스페셜타임스) https://news.google.com/rss/articles/CBMickFVX3lxTE5MdEtpVmszSTRBb2hDcFZtQlpUMHQwTHhPZUJmV3N0bzMtUGdWbjU2d1dja201SkxsdUNwV2dfRmI5VnpfLUNDbUk1SFJqYU40TExhZjM4eUpHT0lRWmRmZFN6dEVpTXNPaExFZm5neXdxQQ?oc=5
 - LG전자, 한·일 연애 예능 '스위치 룸' LG채널서 선공개 (글로벌이코노믹) https://news.google.com/rss/articles/CBMihAFBVV95cUxNQTFySFhUYXdVRDhpdUx6NnEwWXJkek44WFJ2WDR4QmlQZ0hNRjNUTElOLUFxQU0yLTFmM09UNGEwSEVyamhJNnJLcDFfd3lWRXpEN1lEVXh3SDdTT0lrTXRTTUpZQmRzTmtuR1JibTAtVjZtN2VUbHVhSU5KbnY0ZXM1djY?oc=5
+- 임영웅, 트로트 가수 브랜드지수 1위…박지현·김용빈 나란히 TOP3 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWTkV0S1F5ZldzcE4ybDlvNy05U2Y2b0V1TW9OUU5rTXR2aFRiQ0hKeWxJR1dzbVpiUmVneXpZdU4xdTVWT1R4aWRqVjRNTk00cldZS1FOMWFidzA2VzFaYUFwNVMwQQ?oc=5
+- 캣츠아이, 4만명 규모 독일 야외 공연장 입성…내년 8월 단독 콘서트 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VMjFpU3VtMzZvbHR3N3pSOVBBeGlfVC01U2tWY2pmX1hVUEl0NDZ6eVRISFhLbUdCVTh0WGVmVXA4RkJvdm5mR3BtZnNlNFdKV09FWUdXNWE5QllQVDFLeHNrQjN3UQ?oc=5
+- 송혜교·공유 '천천히 강렬하게', 3천평 규모 명동 세트 구현…프로덕션 스틸 공개 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKN2NPd24zRUxxZUlYYXpnSlAtdHV0eWtpYWFiZ2EwV2psNkpZdGdtWUt6MHE3YjNNYjhuYkp2WjBCbTdGZGtuemJLT3RhaFM1V1NIcGNhWUxLb2tLVnVOSy1ZcmZMUQ?oc=5
 - LG전자, 한·일 이색 연애 예능 ‘스위치 룸’ 단독 공개 (워크투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTFBjejFhTUJJRjNXSXc3aDZRdGZqZTA0T2x3cFBUMUVDRFhmeUsxN3l4MnF5c3FpRVdNWldNMk1fc0R2Nl9xdnY4OFhhcDdZYnVjZmlvdzhxTV9HZTVvX2xLTXJseldNdXRlSG9Waw?oc=5
 - 고현정, 15년 만 예능 MC 복귀에 뜬금 표절 의혹…유사성 제기 작가 "이건 아니죠" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPMmtFWDNkUWh3OHBYRkxIVVFRYmlEb3BfeG44dTRUYmVGemc1UUk4a1Z4MzBWd2tJTnludDhSdlBheVNGb0JjSkw3S3haYmJQazhMQk5HMW9qemlBYVgwT3g3eFVscXRLY0I0UHdYWmx3TUVsWGkxVkNvYklnZWNEaWNIcG4?oc=5
-- 뉴진스 민지, ‘응답하라’ 작가 신작으로 배우 데뷔?…어도어 “결정된 것 없어” [공식] (매일경제) https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2akdSbG10el9SUklQZ0llczRqSTd1a0xjYzdabmpwQWVpdTFYQlRCcWdpcFRRTW5ISHJNVXo5b3F2aEgtYS1NWkRRQk9ESldEWHNmNEVldWhqeFlQanNmNjNhek40UQ?oc=5
 - ‘결별’ 임지연 이어 이도현도 작품으로 아픔 잊는다‥‘파괴지황’ 내년 방영 (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZM0RXay1hY3c5aHVFUXhReWtJTmYzNTBJdGhSdFFaZnROOGNiSTZna3d2cXI4aVczVmp0U0UtZi1Lc0Frb3BMRnZDSVZSVzFjWjFlclNrcEVKT0E3and3QkVnenVUc1Y5?oc=5
 - 김민정, 기세중과 결혼 소감 발표…"사이좋은 단짝으로 살아가겠다" (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTE9nVVV0clgxbnVoUHExOU5BNk5iVC12UmN5N2gxc043TmpjaDhkWWZudDF6cGVnZE1oVjF0cUdQbTBEeVZSVkxqUU8tOThhODg1RlJtXzBQaDVCdUhwanRFeHJaN0tfYUxhekdGQmZOUkx0VTg?oc=5
 - 오윤아, 이혼 11년만 재혼 후 기쁜 소식..'금지된 여자'로 본업 복귀 "아이 놓치고 싶지 않은 인물" (스타뉴스) https://news.google.com/rss/articles/CBMiggFBVV95cUxQS1dFcnNQNEhuT2F4Z3RmS0U1c3pPdVM5cEIxU1J5VlB0Q0d1UEt4TFU1aUtKc0NyY1BUb0ZURlFEeWFWTUFKcXVRaloyU1JpeUo1cDZuN2lCMXdRN2UyQzFkN3BYdVpZaWFiOFdOWmFVTXd2c2tBNWhTenNuRlRjM2tn?oc=5
@@ -46,10 +53,3 @@
 - 김지상 인생은 `빨간 불`, 지승현 커리어는 `파란 불` (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE02SjQ3NFA5SFdFaDJGVHA0dFNJYVg2d0pWZlpQR2FoMERnaFV5aExSX1pkUnpZSjlFWjRBM0lyNWduWl9wbDNfSHd1NXozZFI3dVE2NjJTZnFzOGpaa3IyX1o4UGlkUQ?oc=5
 - 러블리즈 진, 결혼 발표 4일 만에 사과…"특정 인물 비하 의도 NO" (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rdTA2VnJVako1enA3d3M4ank5UW5IOWtXRDI0SC1JNS1sSTFvdGV4cXlXSzJObEVrU3FRZ1hJU3hjMzBRQ2x6ZTBsRnNhREFOVzR4aE0zTDdPMkpV0gFXQVVfeXFMTkJmN1pHYUZXN1ZTRm1udDBzdGQ3ODNXa3dLbUQ5SFpoRUtLZURfSTFCWDJJVjNnS1dZc0ZwZm5oTDhZcS1tWDI1cjNGX2xaX19iRHdENDVN?oc=5
 - '스타일 워즈', 오늘(9일) 최종 우승자 공개 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fY283UFBlMTd2QWJYazlwSlhtTTBscEwybWN6Zm1OYkpncUctcFM0SlB4WVdCZmpOZENobURUSGhmNklMRUlhY1hhSmhCU0d1SDZnYWw2Rk43MEtDU1h0bUtGdUdZdw?oc=5
-- 차승원·김도훈, 극과 극 능력치 공개…'은퇴요원+관리팀' 환장 케미 예고 (뉴스핌) https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kQUdIS1Ftbl93MXo3RU1ZSkN5MlZwU2dyY2dySUpWbjFITThzQ0lSWV9CZ3dZaHlnYTVXai05ODc3UDdxQ0p2bG81bFFUZzVFS08wdUlxR2NpR0E2?oc=5
-- 러블리즈 진, 결혼 발표 나흘 만에 사과…“불편함 느끼셨을 분들께 죄송” (세계일보) https://news.google.com/rss/articles/CBMia0FVX3lxTE5BcGU5RmJ4S2FOTVN5akJtaUlObkQ2cXpNc3NDWGpWUnpsZUxja0ZIQy1EWTBNY0g0RnpoSUpVanc1TC1pTlltcFJfdzhHQnhPR3ZNeGVJN0RiV1FWcTJha2ZTOTRYOG02ZnVR?oc=5
-- '크래시2' 오의식, 뺑소니 진범 밝히려다 사망…이민기·곽선영 '충격' (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fRklMVkI0c1dwTG1CUE1ZcHcwaEUzMW1WQWhrT2swVTQtZUY0N3BvNlJTNS1zaFctMXk4YVpBMGNLWFJ6SHo4UlA4ODViY1B1NnRZQXF1Tm1rRkZEN1RvZlBfbGttUQ?oc=5
-- '틈만나면,' 엑소 카이·세훈 뜨자 최고 4.3%…동시간대 1위 [종합] (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE5ocjg2ZUotMkRLUmpHT2xVOUxyYmw5UkVFUUVBRXQ0ZTZJUU16OGtKRDg0RUZNVUZ0OWVnSzJlX2dTSWVBazRCbTNrcmZRaEoyQ0kwRWxqRDZ2eGlmOWdPYTRIeHNNWkVQVG1oSklQbkg0MWPSAXhBVV95cUxPM2VGTHNkdlYxWjlyaC1vMTZkcXlmbnluU0dDWk9weVpTdTdVdTNxcEZxcDZWRWNjaW11ZFFpTUF1aFk1U3BWeVFuYTR6MVM1UjVrdnE4RF9SZDNSLUhvbjRRNUtSQVJFQ0NCX2ZpdDdBZ2NMWmRFaDI?oc=5
-- 박시우, 첫 아시아 팬미팅 투어 홍콩 공연 전석 매진 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JZnNFOVZTcFZCQlFoZ2FOdkpUUlE1RXVNUlRTZjFhQ3VWSFJ6amJpOGZoZGxmZ1MtZ01mcV93NjRLVzMyVXhycEhvR2ZnUGNDVkh1b3hxTnplYWQzTXhOR3FYN3Zndw?oc=5
-- “아내 사랑해서 구역질?” 53세 바비킴도 ‘웩’…유부남 연예인들 줄줄이 겪은 ‘이것’ 정체 [라이프] (www.twig24.com) https://news.google.com/rss/articles/CBMif0FVX3lxTFAwbjY2MzA1T0hEUGVDOFd0YjI3aGRtWGJSSFl4LTRKclZwMExacmpoT2llSmZMRExVQkVTNmFoVUYtVjlza3kzaHhaMFVLN18tYjNabjV4eERSekZCWFpPa3hpU3lwQmJQMTR0Yy13R0pJTEFLYldXaHhOd212OXM?oc=5
-- '메리 베리 러브' 지창욱·남윤수, 종영 소감..."언어 달라도 교감" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fa0pSQkdsZmRsSzVNd1dibUl5NC13VWQ2V2lrVTNHUnVDYWMzUXdZb1gyZWFCdkZrT094T1hYYzRUSkl1bjh4R2JVQjJsT3I3NC01LWZLSVlQOWRjdVJRU1pwLThxQQ?oc=5

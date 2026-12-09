@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T09:10:50.599202+09:00",
+ "updated": "2026-12-09T09:23:05.081497+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -752,68 +752,6 @@
    ]
   },
   {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "에 좋은",
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "[건강포커스] \"하루 2분가량 짧고 강한 신체활동, 치매 위험 낮추는 데...",
-     "link": "https://www.yna.co.kr/view/AKR20261208101100009?input=1195m",
-     "t": "2026-12-09T09:07:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "\"치매 한방 치료 과학적 근거 쌓는 중… 환자들의 '지푸라기' 되어 줄 것...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120801767.html",
-     "t": "2026-12-09T08:02:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "용인특례시, 맞춤형 영양관리·걷기 정책 성과…복지부 장관상 수상",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=150133",
-     "t": "2026-12-09T08:40:00+09:00",
-     "by": "tournews21.com"
-    },
-    {
-     "title": "걷기·달리기 제쳤다…270개 임상시험이 밝힌 혈압 낮추는 운동 1위의 정...",
-     "link": "https://www.insight.co.kr/news/585124",
-     "t": "2026-12-07T17:46:00+09:00",
-     "by": "insight.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "편두통",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "보툴리눔 톡신, 편두통 치료시장 넓힌다…입센, 삽화성 편두통 3상 성공",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=423707",
-     "t": "2026-12-09T08:32:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "\"소아 편두통, 성인과 증상 달라\"…경희대병원 소아청소년과 이은혜 교...",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215894",
-     "t": "2026-12-08T19:32:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "편두통 CGRP 표적치료, 조기 시작 중요···난치성 환자 최대 6개월 평...",
-     "link": "https://www.monews.co.kr/news/articleView.html?idxno=415922",
-     "t": "2026-12-08T12:02:00+09:00",
-     "by": "monews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "폐암",
    "kind": "질환·증상",
    "count": 4,
@@ -844,6 +782,63 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401670.html",
      "t": "2026-12-07T08:01:00+09:00",
      "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 3,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "\"개인 상황별 맞춤형 알림, 걷기 실천 중단 위험 33% 낮춰\"",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=143340",
+     "t": "2026-12-09T09:12:00+09:00",
+     "by": "popcornnews.net"
+    },
+    {
+     "title": "용인특례시, 맞춤형 영양관리·걷기 정책 성과…복지부 장관상 수상",
+     "link": "https://www.tournews21.com/news/articleView.html?idxno=150133",
+     "t": "2026-12-09T08:40:00+09:00",
+     "by": "tournews21.com"
+    },
+    {
+     "title": "걷기·달리기 제쳤다…270개 임상시험이 밝힌 혈압 낮추는 운동 1위의 정...",
+     "link": "https://www.insight.co.kr/news/585124",
+     "t": "2026-12-07T17:46:00+09:00",
+     "by": "insight.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "마그네슘",
+   "kind": "영양제",
+   "count": 3,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "숙면에 좋다는 마그네슘…전문가들 “효과 근거 부족”",
+     "link": "https://www.koreadaily.com/article/20261208162307523",
+     "t": "2026-12-09T09:24:00+09:00",
+     "by": "koreadaily.com"
+    },
+    {
+     "title": "닥터루템, ‘이시형 박사의 인생 마그네슘 영양제’ 누적 판매 1,000만 병...",
+     "link": "https://isplus.com/article/view/isp202612080108",
+     "t": "2026-12-09T09:00:00+09:00",
+     "by": "isplus.com"
+    },
+    {
+     "title": "닥터루템 '이시형 박사의 인생 마그네슘 영양제', 누적 판매 1,000만 병 ...",
+     "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57188",
+     "t": "2026-12-07T10:52:00+09:00",
+     "by": "enetnews.co.kr"
     }
    ]
   },
@@ -894,28 +889,6 @@
    ]
   },
   {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 2,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "용인특례시, 맞춤형 영양관리·걷기 정책 성과…복지부 장관상 수상",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=150133",
-     "t": "2026-12-09T08:40:00+09:00",
-     "by": "tournews21.com"
-    },
-    {
-     "title": "걷기·달리기 제쳤다…270개 임상시험이 밝힌 혈압 낮추는 운동 1위의 정...",
-     "link": "https://www.insight.co.kr/news/585124",
-     "t": "2026-12-07T17:46:00+09:00",
-     "by": "insight.co.kr"
-    }
-   ]
-  },
-  {
    "name": "노로바이러스",
    "kind": "질환·증상",
    "count": 2,
@@ -954,26 +927,6 @@
      "link": "https://www.etoday.co.kr/news/view/2657629",
      "t": "2026-12-07T10:44:00+09:00",
      "by": "etoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "마그네슘",
-   "kind": "영양제",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "닥터루템, ‘이시형 박사의 인생 마그네슘 영양제’ 누적 판매 1,000만 병...",
-     "link": "https://isplus.com/article/view/isp202612080108",
-     "t": "2026-12-09T09:00:00+09:00",
-     "by": "isplus.com"
-    },
-    {
-     "title": "닥터루템 '이시형 박사의 인생 마그네슘 영양제', 누적 판매 1,000만 병 ...",
-     "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57188",
-     "t": "2026-12-07T10:52:00+09:00",
-     "by": "enetnews.co.kr"
     }
    ]
   },

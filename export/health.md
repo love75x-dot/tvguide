@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-09 09:10 (한국 시간)
+갱신: 2026-12-09 09:23 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 52건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **독감** (질환·증상, 기사 37건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
@@ -18,6 +18,18 @@
 - **유방암** (질환·증상, 기사 5건)
 
 ## 최근 24시간 건강 소식
+- 숙면에 좋다는 마그네슘…전문가들 “효과 근거 부족” (koreadaily.com) https://www.koreadaily.com/article/20261208162307523
+- 흡연자 급성 신손상 위험 57%↑, 금연 8년 후 43% 감소 (medical-tribune.co.kr) http://www.medical-tribune.co.kr/news/articleView.html?idxno=216251
+- 메디톨드 연구소, 두피 케어 신제품 ‘레드카페인 헤어 앰플’ 9일 출시 (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081722188170511
+- 한림대동탄성심 최훈지 교수, 내분비학회 신진연구자상 (medicaltimes.com) https://www.medicaltimes.com/Main/News/InformView.html?ID=11684&ref=naverpc
+- ‘비만약’ 의외의 효능 …‘오십견’ 새로운 치료 길 열리나 (nongmin.com) https://www.nongmin.com/article/20261207500744
+- 고령층 척추 수술, 만성질환 부담에 따른 맞춤형 치료 전략 필요 (kmedinfo.co.kr) http://www.kmedinfo.co.kr/news/articleView.html?idxno=99447
+- 상주시, 아토피·천식 예방 관리 '우수기관' 선정 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=732948
+- “흡연자 급성 신손상 위험 57% 높다”…금연하면 위험 낮아져 (whosaeng.com) http://www.whosaeng.com/176021
+- 하루 2분 안팎 짧고 강한 움직임…치매 위험 28% 낮아 (kbmaeil.com) https://www.kbmaeil.com/article/20261209500073
+- 뎅기열 방제용 모기 포획망, 점검 주기 따라 비용효과 달라져 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630373
+- "개인 상황별 맞춤형 알림, 걷기 실천 중단 위험 33% 낮춰" (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=143340
+- 함양군 치매안심센터, 34개 마을서 건강 상담 진행 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261208501307
 - 폐암 완치 판정 뒤에도 정기 CT…검사군 사망률 더 낮았다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02191046645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 폐암 완치 후에도 정기 CT 검사받으면 사망 위험 34% 낮아 (kmedinfo.co.kr) http://www.kmedinfo.co.kr/news/articleView.html?idxno=99439
 - 알코올 대사 유전자 결과 안내 후 위험 음주 점수 낮아져 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630340
@@ -36,15 +48,3 @@
 - 닥터루템, ‘이시형 박사의 인생 마그네슘 영양제’ 누적 판매 1,000만 병... (isplus.com) https://isplus.com/article/view/isp202612080108
 - 출산의 고통과 맞먹는 요로결석…수분 섭취 줄면 빨간불 [윤지환 원장 ... (mediafine.co.kr) https://www.mediafine.co.kr/news/articleView.html?idxno=96546
 - 겨울철 심해지는 피부 가려움…단순 건조증과 피부질환 구분해야 (edu.donga.com) https://edu.donga.com/news/articleView.html?idxno=114328
-- 비만대사수술 10년 지나도 체중 평균 25% 감소…동반질환도 개선 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630316
-- 식약처, 영유아 RSV 예방 항체의약품 개발 안내 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02115606645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 기온 급강하에 건조한 실내 공기까지…호흡기 건강에 '독' (jhealthmedia.joins.com) https://jhealthmedia.joins.com/news/articleView.html?idxno=34240
-- 더위 속 고강도 운동, 숨 들이쉬기 힘들수록 피부 혈류 더 줄어 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630302
-- 김치찌개 혈당 걱정…밥·라면사리 더하면 탄수화물 161g (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16296949
-- 시흥시정 연구 원, '시흥형 통합돌봄 정책모델' 개발 연구 착수보고 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2028755
-- 영유아 호흡기 세포융합 바이러스(RSV) 감염증 '비상' (kado.net) https://www.kado.net/news/articleView.html?idxno=2090201
-- 국립보건연구원, 2027년 질병관리 R&D에 1,900억 원 투입 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510978887
-- 용인특례시, 맞춤형 영양관리·걷기 정책 성과…복지부 장관상 수상 (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=150133
-- [모닝 리포트] "한미약품·올릭스, 비만 치료제 차별화 기회 여전" (newspim.com) https://www.newspim.com/news/view/20261209000086
-- [바이오스냅] 식약처, 식품 표시제도 설명회 개최 (yna.co.kr) https://www.yna.co.kr/view/AKR20261209025400017?input=1195m
-- 국립보건연구원, 2027년 질병관리 연구개발에 1,900억 원 투입 (ikunkang.com) https://www.ikunkang.com/news/articleView.html?idxno=51983

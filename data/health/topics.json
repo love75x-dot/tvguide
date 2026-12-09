@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09T10:10:47.459330+09:00",
+ "updated": "2026-12-09T11:08:29.778540+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 52,
+   "count": 51,
    "angles": [
     "부작용",
     "효능",
@@ -46,13 +46,19 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 37,
+   "count": 38,
    "angles": [
     "에 좋은",
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "당진시, 독감 ·코로나19 예방접종 당부",
+     "link": "http://www.djtimes.co.kr/news/articleView.html?idxno=114571",
+     "t": "2026-12-09T11:06:00+09:00",
+     "by": "djtimes.co.kr"
+    },
     {
      "title": "LA 카운티 독감 환자 급증.. 응급실 방문 환자 8% 증가",
      "link": "https://www.radiokorea.com/news/article.php?uid=512021",
@@ -76,19 +82,13 @@
      "link": "http://www.yonhapnewstv.co.kr/news/MYH20261209052708EKk",
      "t": "2026-12-09T05:28:00+09:00",
      "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "제주에서 독감· 감기 원인 바이러스 동시에 유행",
-     "link": "https://jejumbc.com/NewsArticle/877746",
-     "t": "2026-12-08T20:58:00+09:00",
-     "by": "jejumbc.com"
     }
    ]
   },
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 30,
+   "count": 29,
    "angles": [
     "부작용",
     "먹는 법",
@@ -168,12 +168,18 @@
   {
    "name": "지방간",
    "kind": "질환·증상",
-   "count": 15,
+   "count": 16,
    "angles": [
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "지방간, 간수치만으로 안심할 수 없다…혈액 속 적혈구가 보내는 위험 ...",
+     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/09/20261209500069?wlog_tag3=naver",
+     "t": "2026-12-09T10:50:00+09:00",
+     "by": "seoul.co.kr"
+    },
     {
      "title": "모임많은 연말, 지방간 예방하려면? / 침묵의 장기 간(肝)에 좋은 음식 과...",
      "link": "http://topclass.chosun.com/news/articleView.html?idxno=37170",
@@ -197,12 +203,6 @@
      "link": "https://www.news1.kr/bio/welfare-medical/6379677",
      "t": "2026-12-08T13:16:00+09:00",
      "by": "news1.kr"
-    },
-    {
-     "title": "순천향대서울병원 연구 진 “지방간 환자, 적혈구 크기 편차 크면 위험”",
-     "link": "https://www.etoday.co.kr/news/view/2658207",
-     "t": "2026-12-08T12:38:00+09:00",
-     "by": "etoday.co.kr"
     }
    ]
   },
@@ -285,9 +285,50 @@
    ]
   },
   {
-   "name": "염증",
+   "name": "폐암",
    "kind": "질환·증상",
    "count": 12,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "폐암 완치 후 '이 검사'…\"사망 위험 34% 낮춘다\"",
+     "link": "https://www.newsis.com/view/NISX20261209_0003901667",
+     "t": "2026-12-09T11:06:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "\"폐암 완치 판정 후에도 정기 CT 검사 중요…사망 위험 34%↓\"",
+     "link": "https://www.dailian.co.kr/news/view/1725038/?sc=Naver",
+     "t": "2026-12-09T10:54:00+09:00",
+     "by": "dailian.co.kr"
+    },
+    {
+     "title": "폐암 완치 후 정기 CT 검사, 장기 생존에 도움",
+     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34244",
+     "t": "2026-12-09T10:40:00+09:00",
+     "by": "jhealthmedia.joins.com"
+    },
+    {
+     "title": "폐암 5년 생존 후에도 CT 검사 환자, 사망 위험 34% 낮았다",
+     "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045327",
+     "t": "2026-12-09T10:32:00+09:00",
+     "by": "docdocdoc.co.kr"
+    },
+    {
+     "title": "정기 CT 검사, 폐암 5년 생존자 사망위험 34%↓",
+     "link": "http://www.medical-tribune.co.kr/news/articleView.html?idxno=216253",
+     "t": "2026-12-09T10:16:00+09:00",
+     "by": "medical-tribune.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 11,
    "angles": [
     "먹는 법",
     "부작용"
@@ -326,14 +367,27 @@
    ]
   },
   {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 10,
+   "name": "커피",
+   "kind": "식품·제철",
+   "count": 11,
    "angles": [
     "부작용",
+    "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "커피 하루 3잔 넘게 마시면 관상동맥 질환 위험 커진다",
+     "link": "https://www.segye.com/newsView/20261209504949?OutUrl=naver",
+     "t": "2026-12-09T10:54:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "카페인 좋아하는 한국인, 급원식품 1위는 '○○커피'",
+     "link": "https://www.mt.co.kr/thebio/2026/12/08/2026120821022196914",
+     "t": "2026-12-08T22:56:00+09:00",
+     "by": "mt.co.kr"
+    },
     {
      "title": "감자튀김·커피 속 '이것', 고혈압 위험 높인다?…습관처럼 먹었다면 주...",
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71161",
@@ -341,28 +395,16 @@
      "by": "hidoc.co.kr"
     },
     {
+     "title": "“ 운동 전에 커피 마셔라” 20kg 뺀 소유가 ‘ 운동 효율 높이려’ 쓴 방...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802077.html",
+     "t": "2026-12-08T16:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
      "title": "감자튀김·커피 속 ‘이 물질’⋯많이 먹은 사람 고혈압 위험 12%↑",
      "link": "https://kormedi.com/?p=2920925",
      "t": "2026-12-08T15:01:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "음료·과자에 든 ‘이 성분’…많이 먹는 사람 고혈압 위험 39% 높았다 ...",
-     "link": "https://nownews.seoul.co.kr/news/newsView.php?id=20261208601007&wlog_tag3=naver",
-     "t": "2026-12-08T13:34:00+09:00",
-     "by": "nownews.seoul.co.kr"
-    },
-    {
-     "title": "겨울철 더 위험한 고혈압, 주의사항 및 예방 법은? [서형민 원장 칼럼]",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96527",
-     "t": "2026-12-08T10:20:00+09:00",
-     "by": "mediafine.co.kr"
-    },
-    {
-     "title": "겨울철 급격한 기온 변화, 혈압 변동성 키워…고혈압·저혈압 모두 비상",
-     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/07/20261207500203?wlog_tag3=naver",
-     "t": "2026-12-07T15:55:00+09:00",
-     "by": "seoul.co.kr"
     }
    ]
   },
@@ -405,56 +447,20 @@
    ]
   },
   {
-   "name": "커피",
-   "kind": "식품·제철",
-   "count": 10,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "카페인 좋아하는 한국인, 급원식품 1위는 '○○커피'",
-     "link": "https://www.mt.co.kr/thebio/2026/12/08/2026120821022196914",
-     "t": "2026-12-08T22:56:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "감자튀김·커피 속 '이것', 고혈압 위험 높인다?…습관처럼 먹었다면 주...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71161",
-     "t": "2026-12-08T20:30:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "“ 운동 전에 커피 마셔라” 20kg 뺀 소유가 ‘ 운동 효율 높이려’ 쓴 방...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802077.html",
-     "t": "2026-12-08T16:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "감자튀김·커피 속 ‘이 물질’⋯많이 먹은 사람 고혈압 위험 12%↑",
-     "link": "https://kormedi.com/?p=2920925",
-     "t": "2026-12-08T15:01:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“협심증·심근경색 주의” 커피, 하루에 네 잔 마시면 위험",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120801311.html",
-     "t": "2026-12-08T11:31:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "코로나",
    "kind": "질환·증상",
-   "count": 9,
+   "count": 10,
    "angles": [
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "당진시, 독감 ·코로나19 예방접종 당부",
+     "link": "http://www.djtimes.co.kr/news/articleView.html?idxno=114571",
+     "t": "2026-12-09T11:06:00+09:00",
+     "by": "djtimes.co.kr"
+    },
     {
      "title": "英 코로나19 대유행기 심장 우회술 대기 길수록 수술 후 사망 위험 높아",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630335",
@@ -478,12 +484,47 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630148",
      "t": "2026-12-08T16:54:00+09:00",
      "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "감자튀김·커피 속 '이것', 고혈압 위험 높인다?…습관처럼 먹었다면 주...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71161",
+     "t": "2026-12-08T20:30:00+09:00",
+     "by": "hidoc.co.kr"
     },
     {
-     "title": "충남 당진시, 인플루엔자( 독감 ) 코로나19 예방접종 적극 독려",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1116310",
-     "t": "2026-12-08T14:30:00+09:00",
-     "by": "ccdn.co.kr"
+     "title": "감자튀김·커피 속 ‘이 물질’⋯많이 먹은 사람 고혈압 위험 12%↑",
+     "link": "https://kormedi.com/?p=2920925",
+     "t": "2026-12-08T15:01:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "음료·과자에 든 ‘이 성분’…많이 먹는 사람 고혈압 위험 39% 높았다 ...",
+     "link": "https://nownews.seoul.co.kr/news/newsView.php?id=20261208601007&wlog_tag3=naver",
+     "t": "2026-12-08T13:34:00+09:00",
+     "by": "nownews.seoul.co.kr"
+    },
+    {
+     "title": "겨울철 더 위험한 고혈압, 주의사항 및 예방 법은? [서형민 원장 칼럼]",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96527",
+     "t": "2026-12-08T10:20:00+09:00",
+     "by": "mediafine.co.kr"
+    },
+    {
+     "title": "겨울철 급격한 기온 변화, 혈압 변동성 키워…고혈압·저혈압 모두 비상",
+     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/07/20261207500203?wlog_tag3=naver",
+     "t": "2026-12-07T15:55:00+09:00",
+     "by": "seoul.co.kr"
     }
    ]
   },
@@ -528,6 +569,48 @@
    ]
   },
   {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "하루 2분 짧고 강한 신체활동, 치매 발생 위험 28% 낮게 나타나",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091473",
+     "t": "2026-12-09T10:49:00+09:00",
+     "by": "jnilbo.com"
+    },
+    {
+     "title": "하루 2분 생활 속 고강도 활동, 치매 위험 낮춰",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467216",
+     "t": "2026-12-09T10:20:00+09:00",
+     "by": "goodnews1.com"
+    },
+    {
+     "title": "치매 환자, 뚱뚱한 사람이 더 오래 산다?…‘비만의 역설’ [노화설계]",
+     "link": "https://www.donga.com/news/Health/article/all/20261209/135167150/2",
+     "t": "2026-12-09T10:06:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "하루 2분 안팎 짧고 강한 움직임…치매 위험 28% 낮아",
+     "link": "https://www.kbmaeil.com/article/20261209500073",
+     "t": "2026-12-09T09:16:00+09:00",
+     "by": "kbmaeil.com"
+    },
+    {
+     "title": "[건강포커스] \"하루 2분가량 짧고 강한 신체활동, 치매 위험 낮추는 데...",
+     "link": "https://www.yna.co.kr/view/AKR20261208101100009?input=1195m",
+     "t": "2026-12-09T09:07:00+09:00",
+     "by": "yna.co.kr"
+    }
+   ]
+  },
+  {
    "name": "다이어트",
    "kind": "운동·생활",
    "count": 6,
@@ -566,84 +649,43 @@
    ]
   },
   {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 6,
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 5,
    "angles": [
     "부작용",
-    "먹는 법",
     "에 좋은"
    ],
    "items": [
     {
-     "title": "치매 환자, 뚱뚱한 사람이 더 오래 산다?…‘비만의 역설’ [노화설계]",
-     "link": "https://www.donga.com/news/Health/article/all/20261209/135167150/2",
-     "t": "2026-12-09T10:06:00+09:00",
-     "by": "donga.com"
+     "title": "삼육대 장사랑·손애리 교수팀 연구, 걷기 ‘작심삼일’ 막는 맞춤형 메...",
+     "link": "https://dhnews.co.kr/news/view/1065577066097800",
+     "t": "2026-12-09T10:52:00+09:00",
+     "by": "dhnews.co.kr"
     },
     {
-     "title": "하루 2분 안팎 짧고 강한 움직임…치매 위험 28% 낮아",
-     "link": "https://www.kbmaeil.com/article/20261209500073",
-     "t": "2026-12-09T09:16:00+09:00",
-     "by": "kbmaeil.com"
+     "title": "걷기 '작심삼일' 막는 맞춤형 메시지… 연속 실패 위험 33% 낮춰",
+     "link": "https://news.unn.net/news/articleView.html?idxno=602220",
+     "t": "2026-12-09T09:58:00+09:00",
+     "by": "unn.net"
     },
     {
-     "title": "[건강포커스] \"하루 2분가량 짧고 강한 신체활동, 치매 위험 낮추는 데...",
-     "link": "https://www.yna.co.kr/view/AKR20261208101100009?input=1195m",
-     "t": "2026-12-09T09:07:00+09:00",
-     "by": "yna.co.kr"
+     "title": "\"개인 상황별 맞춤형 알림, 걷기 실천 중단 위험 33% 낮춰\"",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=143340",
+     "t": "2026-12-09T09:12:00+09:00",
+     "by": "popcornnews.net"
     },
     {
-     "title": "\"치매 한방 치료 과학적 근거 쌓는 중… 환자들의 '지푸라기' 되어 줄 것...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120801767.html",
-     "t": "2026-12-09T08:02:00+09:00",
-     "by": "health.chosun.com"
+     "title": "용인특례시, 맞춤형 영양관리·걷기 정책 성과…복지부 장관상 수상",
+     "link": "https://www.tournews21.com/news/articleView.html?idxno=150133",
+     "t": "2026-12-09T08:40:00+09:00",
+     "by": "tournews21.com"
     },
     {
-     "title": "[분당제생병원과 건강상식] 치매 조기 진단과 예방 수칙 강조",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=922826",
-     "t": "2026-12-07T18:20:00+09:00",
-     "by": "kgnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "폐암",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "폐암 완치 후에도 CT 검사 필요…폐암 재발·이차암 위험 계속 남아",
-     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60334",
-     "t": "2026-12-09T09:52:00+09:00",
-     "by": "koreahealthlog.com"
-    },
-    {
-     "title": "\"폐암 5년 생존은 졸업장 아닌 새 출발\"…정기 CT로 사망 위험 34% 낮춰야...",
-     "link": "https://www.fnnews.com/news/202612090921167491",
-     "t": "2026-12-09T09:29:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "폐암 완치 판정 뒤에도 정기 CT…검사군 사망률 더 낮았다",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02191046645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-09T09:09:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "폐암 완치 후에도 정기 CT 검사받으면 사망 위험 34% 낮아",
-     "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99439",
-     "t": "2026-12-09T09:08:00+09:00",
-     "by": "kmedinfo.co.kr"
-    },
-    {
-     "title": "폐암 완치 5년 지났어도 CT 검사 필요…장기 생존자 관리 새 과제",
-     "link": "https://www.news1.kr/bio/welfare-medical/6380521",
-     "t": "2026-12-09T08:27:00+09:00",
-     "by": "news1.kr"
+     "title": "걷기·달리기 제쳤다…270개 임상시험이 밝힌 혈압 낮추는 운동 1위의 정...",
+     "link": "https://www.insight.co.kr/news/585124",
+     "t": "2026-12-07T17:46:00+09:00",
+     "by": "insight.co.kr"
     }
    ]
   },
@@ -758,41 +800,6 @@
    ]
   },
   {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 4,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "걷기 '작심삼일' 막는 맞춤형 메시지… 연속 실패 위험 33% 낮춰",
-     "link": "https://news.unn.net/news/articleView.html?idxno=602220",
-     "t": "2026-12-09T09:58:00+09:00",
-     "by": "unn.net"
-    },
-    {
-     "title": "\"개인 상황별 맞춤형 알림, 걷기 실천 중단 위험 33% 낮춰\"",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=143340",
-     "t": "2026-12-09T09:12:00+09:00",
-     "by": "popcornnews.net"
-    },
-    {
-     "title": "용인특례시, 맞춤형 영양관리·걷기 정책 성과…복지부 장관상 수상",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=150133",
-     "t": "2026-12-09T08:40:00+09:00",
-     "by": "tournews21.com"
-    },
-    {
-     "title": "걷기·달리기 제쳤다…270개 임상시험이 밝힌 혈압 낮추는 운동 1위의 정...",
-     "link": "https://www.insight.co.kr/news/585124",
-     "t": "2026-12-07T17:46:00+09:00",
-     "by": "insight.co.kr"
-    }
-   ]
-  },
-  {
    "name": "오메가3",
    "kind": "영양제",
    "count": 4,
@@ -828,6 +835,32 @@
    ]
   },
   {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "에스티큐브, 대장암 환자 1년 생존율 62%…비간전이 환자군 82.6%",
+     "link": "https://www.newspim.com/news/view/20261209000464",
+     "t": "2026-12-09T10:45:00+09:00",
+     "by": "newspim.com"
+    },
+    {
+     "title": "젊은 층 대장암 증가 원인은?...국립암센터, 국제 공동 연구 모색",
+     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018284",
+     "t": "2026-12-07T17:22:00+09:00",
+     "by": "bosa.co.kr"
+    },
+    {
+     "title": "젊은 대장암 원인 찾는다⋯국립암센터ㆍ국제암 연구 소 공동 연구",
+     "link": "https://www.etoday.co.kr/news/view/2657629",
+     "t": "2026-12-07T10:44:00+09:00",
+     "by": "etoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "마그네슘",
    "kind": "영양제",
    "count": 3,
@@ -852,6 +885,34 @@
      "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57188",
      "t": "2026-12-07T10:52:00+09:00",
      "by": "enetnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "미백",
+   "kind": "기타",
+   "count": 3,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "자생 담수식물 '대가래'서 피부 미백 효능 발견",
+     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108655",
+     "t": "2026-12-09T10:48:00+09:00",
+     "by": "womentimes.co.kr"
+    },
+    {
+     "title": "담수식물 ‘대가래’에서 피부 미백 효능 확인…멜라닌 생성량 약 24% 감...",
+     "link": "https://biz.heraldcorp.com/article/10963239?ref=naver",
+     "t": "2026-12-09T07:18:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "담수식물 '대가래'서 피부 미백 효능 발견…멜라닌 생성 24% 억제",
+     "link": "https://www.newsis.com/view/NISX20261208_0003900767",
+     "t": "2026-12-09T06:00:00+09:00",
+     "by": "newsis.com"
     }
    ]
   },
@@ -920,48 +981,6 @@
      "link": "https://www.newsgn.com/news/articleView.html?idxno=590159",
      "t": "2026-12-06T11:40:00+09:00",
      "by": "newsgn.com"
-    }
-   ]
-  },
-  {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "젊은 층 대장암 증가 원인은?...국립암센터, 국제 공동 연구 모색",
-     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018284",
-     "t": "2026-12-07T17:22:00+09:00",
-     "by": "bosa.co.kr"
-    },
-    {
-     "title": "젊은 대장암 원인 찾는다⋯국립암센터ㆍ국제암 연구 소 공동 연구",
-     "link": "https://www.etoday.co.kr/news/view/2657629",
-     "t": "2026-12-07T10:44:00+09:00",
-     "by": "etoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "미백",
-   "kind": "기타",
-   "count": 2,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "담수식물 ‘대가래’에서 피부 미백 효능 확인…멜라닌 생성량 약 24% 감...",
-     "link": "https://biz.heraldcorp.com/article/10963239?ref=naver",
-     "t": "2026-12-09T07:18:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "담수식물 '대가래'서 피부 미백 효능 발견…멜라닌 생성 24% 억제",
-     "link": "https://www.newsis.com/view/NISX20261208_0003900767",
-     "t": "2026-12-09T06:00:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },

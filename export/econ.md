@@ -1,46 +1,46 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-09 10:10 (한국 시간)
+갱신: 2026-12-09 11:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 41곳)
-   - 뉴욕 지하철 서 사람 죽이고도 고작 18개월형…美서도 촉법소년 논란 https://www.dailian.co.kr/news/view/1724848/?sc=Naver
-   - 생일 며칠 차이로 종신형 대신 ‘18개월형’… 지하철 살인에 美도 ‘촉... https://biz.heraldcorp.com/article/10963569?ref=naver
-   - 10년 간 고속도로 갇혔던 '세계에서 가장 유명한' 퓨마... '1500억'짜리 다... https://www.hankookilbo.com/news/article/A2026120909190004262?did=NA
-2. **부동산 호재** (언론사 23곳)
-   - 충남도, ‘서천특화시장’ 화재 아픔 딛고 재건축 첫 삽…432억 투입해 ... https://www.metroseoul.co.kr/article/20261208501201
-   - 충남개발공사·충남도, 혁 신도시 주거 ‘AI스마트빌리지’ 세미나 성료 https://www.viva100.com/article/20261209500338
-   - 재개발 ·재건축 주민 갈등 커지는데…서울시는 교육예산 감액 https://news.ifm.kr/news/articleView.html?idxno=486752
-3. **정책브리핑** (언론사 31곳)
+1. **도로·교통·철도 호재** (언론사 51곳)
+   - 서울시, ' 철도 노조 파업' 대비 비상수송대책…1·3·4호선 증회 운행 http://www.inews24.com/view/2035452
+   - 화성시의회, 서부권 균형발전·철도망 확충 등 시정 현안 집중 점검 https://gg.newdaily.co.kr/site/data/html/2026/12/09/2026120950112.html
+   - 서울시, 철도 노조 총파업 대비 비상수송대책 마련…버스·지하철 수송력... https://www.dailian.co.kr/news/view/1725030/?sc=Naver
+2. **부동산 호재** (언론사 19곳)
+   - 3기 신도시 보상·공사비 늘자… LH, 내년 공사채 순발행 18조원 전망 https://biz.chosun.com/real_estate/real_estate_general/2026/12/09/2XPLF3XASNBB3ICXBWJ2T2MNQQ/?utm_source=naver&utm_medium=original&utm_campaign=biz
+   - 서대문구 “정비사업 아카데미 누적 수료 600명 돌파” https://www.munhwa.com/article/11637368?ref=naver
+   - 도안신도시 새아파트 '대전도안 라온프라이빗' 12월 분양 http://www.ikld.kr/news/articleView.html?idxno=345669
+3. **정책브리핑** (언론사 39곳)
    - EU 집행委와 직접 소통으로 기술규제 해법 모색 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792858&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=
    - 제30차 한-중남미 비즈니스 포럼 개최 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792857&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=
    - '수출 1조달러 저력', 혁신기술로 이어간다. https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792856&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 19곳)
-   - 고향사랑기부제 연말정산 혜택 확대…한우 답례품 주목 https://www.livesnews.com/news/article.html?no=66844
-   - 천안시·공무직노조, 2026년 임금협약 타결 ‘기본급 3.8% 인상’ https://www.viva100.com/article/20261209500340
-   - 인천시 역대 최대 예산인데…공기업은 월급 걱정 ‘한숨’ https://www.newsis.com/view/NISX20261209_0003901331
-5. **코스피** (언론사 55곳)
-   - 코스피, 美 금리 결정 앞두고 1% 가까이 하락...NHN 해킹 여파 10% 급락 https://www.m-economynews.com/news/article.html?no=74164
-   - 씨티은행 "내년 코스피 7500…글로벌 반도체 수요 지속" https://biz.sbs.co.kr/article_hub/20000351640?division=NAVER
-   - 코스피 5300선 등락…‘슈퍼 목요일’ 앞두고 관망세 https://www.segye.com/newsView/20261209504936?OutUrl=naver
-6. **ADB 성장률** (언론사 19곳)
-   - ADB, 韓 올해 성장률 3.8%로 상향…"AI 의존 수출·투자 취약" 경고 http://www.inews24.com/view/2035407
-   - ADB, 올해 韓 성장률 전망 3.2%→3.8%로 상향…내년 3.2% 예상 https://www.jasm.co.kr/news/view/327794/?sc=Naver
-   - ADB, 올해 한국 성장률 3.8%로 상향…AI發 수출·투자 호조 https://www.dailian.co.kr/news/view/1724956/?sc=Naver
-7. **반도체** (언론사 25곳)
-   - 씨티은행 "내년 코스피 7500…글로벌 반도체 수요 지속" https://biz.sbs.co.kr/article_hub/20000351640?division=NAVER
-   - 반도체 호황에 국민소득 급증…한은 "올해 1인당 GNI 4만5000달러 넘을 것... https://www.newspim.com/news/view/20261209000346
-   - '연평균 수익률 30%' ... '월가의 전설' 드라켄밀러, 반도체 팔고 '금' 샀... https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950092.html
-8. **셀트리온 옴리클** (언론사 12곳)
-   - 대형 PBM 넘어 美 주 기반 지역 보험사까지 뚫었다…셀트리온 '옴리클로... https://www.thefairnews.co.kr/news/articleView.html?idxno=97036
-   - 셀트리온 옴리클로, 美 지역 보험사서 오리지널 대체약 지정 https://www.seoultimes.news/news/article.html?no=2000103275
-   - 셀트리온 '옴리클로', 美 지역 보험 처방집서 오리지널 대체…내년 1월... https://www.kizmom.com/news/articleView.html?idxno=114511
-9. **삼성증권 퇴직연금** (언론사 11곳)
-   - 삼성증권, 퇴직연금 운용 넘어 수령까지…사업자평가 상위 20% https://sateconomy.co.kr/news/view/1065573553093725
-   - 미래에셋·NH·삼성증권, 퇴직연금 우수사업자 선정…운용·관리 역량 두... https://www.shinailbo.co.kr/news/articleView.html?idxno=5092952
-   - 적립금 25.9조 돌파·증가율 전업권 1위…삼성증권, 퇴직연금 평가 상위... https://www.sportsseoul.com/news/read/1655358?ref=naver
-10. **금리 인상** (언론사 11곳)
-   - 한화투자증권 "美 금리 인상 기정사실…관전 포인트는 2027년 점도표" http://www.srtimes.kr/news/articleView.html?idxno=219842
-   - 농협은행, NH올원e예금 금리 0.1%p 인상⋯최고 연 3.75% https://www.etoday.co.kr/news/view/2658687
-   - "연준 금리 인상에도 美 채권 랠리 가능성…5% 수익률 매력적" https://news.einfomax.co.kr/news/articleView.html?idxno=4448703
+4. **월급·생활 속 경제** (언론사 17곳)
+   - 유한재단, 복지사각지대 대학·대학원생 391명에 생활비 장학금 https://futurechosun.com/?p=169119
+   - 미국 AI 산업의 민낯…필리핀선 저임금 노동에 강제이주 위기 https://www.mk.co.kr/article/12229693
+   - 송치영 소공연 회장 " 최저임금 , 감당 가능한 합리적 기준 마련해야" https://www.newspim.com/news/view/20261209000477
+5. **금리** (언론사 27곳)
+   - 트럼프, 연준 압박…"미 금리 , 세계 최저여야" https://news.sbs.co.kr/news/endPage.do?news_id=N1008884536&plink=ORI&cooper=NAVER
+   - [인터뷰] S&P "한은 추가 금리 인상 없을 것…초과 세수 활용이 중요" https://news.einfomax.co.kr/news/articleView.html?idxno=4448726
+   - 농협·하나 이어 예금 금리 줄인상…5대 은행 대표 예금 최고 연 3.75% http://www.srtimes.kr/news/articleView.html?idxno=219849
+6. **철도** (언론사 26곳)
+   - 서울시, ' 철도 노조 파업' 대비 비상수송대책…1·3·4호선 증회 운행 http://www.inews24.com/view/2035452
+   - 서울시, 철도 노조 총파업 대비 비상수송대책 마련…버스·지하철 수송력... https://www.dailian.co.kr/news/view/1725030/?sc=Naver
+   - 10일 철도 노조 파업 대비…지하철 증회·버스 집중배차 연장 https://news.tf.co.kr/read/life/2398755.htm
+7. **삼성증권 퇴직연금** (언론사 13곳)
+   - 삼성증권, 퇴직연금 우수사업자 2년 연속 선정...운용·서비스 경쟁력 ... https://www.pinpointnews.co.kr/news/articleView.html?idxno=512460
+   - 삼성증권, 2년 연속 퇴직연금 우수사업자 선정 https://www.joongangenews.com/news/articleView.html?idxno=569875
+   - 삼성증권, 퇴직연금 사업자평가에서 우수사업자 선정 https://www.delighti.co.kr/news/articleView.html?idxno=126482
+8. **서울시** (언론사 24곳)
+   - 서울시, ' 철도 노조 파업' 대비 비상수송대책…1·3·4호선 증회 운행 http://www.inews24.com/view/2035452
+   - 서울시, 철도 노조 총파업 대비 비상수송대책 마련…버스·지하철 수송력... https://www.dailian.co.kr/news/view/1725030/?sc=Naver
+   - 서울시, 철도 파업 비상수송대책…1·3·4호선 하루 18회 증회 https://www.asiatime.co.kr/article/20261209500143
+9. **코스피** (언론사 19곳)
+   - 한국씨티은행, 내년 코스피 목표 7500…성장률 4.1% https://www.slist.kr/news/articleView.html?idxno=788378
+   - 씨티 "내년 코스피 1만→7,500 하향...성장률은 4.1% 유지" https://www.tjb.co.kr/news05/bodo/view/id/107069
+   - [증시 프리즘] 코스피 '슈퍼 목요일' 경계에 장중 1%대 약세…코스닥은... https://www.moneystorm.kr/news/articleView.html?idxno=9355
+10. **반도체** (언론사 19곳)
+   - [속보] 국민소득 4.5만불 시대…반도체 호황에 명목 GDP 29.7%↑, 47년만 ... https://www.pressian.com/pages/articles/2026120910192170134?utm_source=naver&utm_medium=search
+   - AI 비관론 커지는 월가…반도체 눈높이 줄줄이 낮췄다 https://www.sedaily.com/article/20124539?ref=naver
+   - [포커스] 반도체 호황에 3분기 성장률 1.1% 신장…민간소비는 뒷걸음 https://www.startuptoday.co.kr/news/articleView.html?idxno=821314
 
 ## 신청 마감 임박
 - 중랑노인 복지 관, 2027년 노인일자리 참여자 모집…월 29만 원 지급 (마감 2026-12-11) https://www.gukjenews.com/news/articleView.html?idxno=3775988
@@ -48,36 +48,38 @@
 - [IT라운지] '같이가치 연말 선물함'·미브 'AI 취업사진 무료'·'아기상어... (마감 2026-12-13) https://www.newsworks.co.kr/news/articleView.html?idxno=906019
 - 잡코리아, '사외연애 송년회' 개최..."솔로 직장인 위한 이색 연말 모임... (마감 2026-12-13) http://www.paxetv.com/news/articleView.html?idxno=288968
 - "AI로 세상 바꿀 10대 인재 찾습니다"…선배들의 통 큰 지원 (마감 2026-12-30) https://www.edaily.co.kr/News/Read?newsId=03594886645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 강릉 ‘땡겨요’ 쿠폰, 13·15일 발행 종료…남은 민생안정 지원금 은 강... (마감 2026-12-31) https://www.kukinews.com/article/view/kuk202612090061?mtm_campaign=naver
+- 하나은행, 2027년 신생아 적금 출시...미성년자 고객 유치전 '후끈' (마감 2027-01-05) http://www.choicenews.co.kr/news/articleView.html?idxno=173896
 - 중부4군 공동장사시설 부지 모집 설명회 4개 군 순회 진행 (마감 2027-03-02) http://www.breaknews.com/1257912
 
 ## 최근 24시간 소식
-- 코스피, 美 금리 결정 앞두고 1% 가까이 하락...NHN 해킹 여파 10% 급락 (m-economynews.com) https://www.m-economynews.com/news/article.html?no=74164
-- [N잡 앱테크] KB Pay, 12월9일 'KB스타뱅킹 스타퀴즈' 오늘의 퀴즈 정답 (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=243974
-- 한국은행, 3분기 실질 GDP 1.1% 성장 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4123599
-- 삼성증권, 퇴직연금 운용 넘어 수령까지…사업자평가 상위 20% (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065573553093725
-- 한준호, 육아휴직 중 '나홀로 싱가폴 유학' 인정·사과… 급여 반납도 검... (pennmike.com) https://www.pennmike.com/news/articleView.html?idxno=133853
-- [장애인 정책 칼럼] (welfarenews.net) https://www.welfarenews.net/news/articleView.html?idxno=213392
-- 양세찬 -90% 충격·장현승 전 재산 날렸다…주가 하락에 연예계도 곡소... (osen.co.kr) http://www.osen.co.kr/article/G1112921115
-- [하우머니] 산타랠리 실종 위기, 연말보다 내년 초를 준비할 때인가? (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000351614?division=NAVER
-- 힘 빠진 연말 '공매도 되사기'...삼성전자엔 남은 기대감 (bizwatch.co.kr) https://news.bizwatch.co.kr/article/market/2026/12/09/0008
-- '삼성 미래 먹거리 AI 공조'…데이터센터 설비 '외연 확장' 이재용 승부... (news1.kr) https://www.news1.kr/industry/general-industry/6380587
-- [전격시사] 드러나는 무더기 허위 발언? 한준호 청문회 어디로? (이용우... (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733940&ref=A
-- 생계 걱정에 학업 포기 없도록…유한재단, 대학생 391명에 11억7300만원 ... (newsquest.co.kr) https://www.newsquest.co.kr/news/articleView.html?idxno=306757
-- [실전재테크]연말 토허제 만료 코앞…내년 실수요 장세 속 '세제·금융'... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026120811524471950
-- 집품 등록 매물 5개월 새 2배 증가… 서울도 77.1%↑ (ajunews.com) https://www.ajunews.com/view/20261209085150492
-- 한화투자증권 "美 금리 인상 기정사실…관전 포인트는 2027년 점도표" (srtimes.kr) http://www.srtimes.kr/news/articleView.html?idxno=219842
-- 한때 세계 2위 경제대국이었는데…日의 씁쓸한 신기록 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090043&t=NN
-- [N2 증시 풍향계] 투심 위축 속 냉각·공조·스마트카 테마 ‘불기둥’... (news2day.co.kr) https://www.news2day.co.kr/article/20261209500084
-- 두나무 증권플러스 '인기', 신규 가입자 94%↑ (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2028789
-- [N잡 앱테크] 신한 쏠퀴즈,12월 9일 오늘의 퀴즈 정답 (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=243973
-- 대한전선 임직원, 당진에 고향사랑기부 400만 원 (djtimes.co.kr) http://www.djtimes.co.kr/news/articleView.html?idxno=114562
-- BBQ, 일본서 배달·포장 특화 매장 첫선…도쿄 시작 오사카로 확대 (ajunews.com) https://www.ajunews.com/view/20261209100601967
-- BBQ, 도쿄 대학가에 日 첫 퀵서비스 매장 선봬···오사카·시부야·나고... (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42132
-- 건설업계, 어려워도 나눔은 계속…현장·지역사회 '상생경영' 실천 (g-enews.com) https://www.g-enews.com/view.php?ud=202612090956478784d6c92cbcc5_1
-- AXA손해보험, 통풍 환자 56만명 시대…질병 보장으로 의료비 부담 대비 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574891032623
-- 비트코인 68% 폭락, 9주째 추락… ‘디지털 금’의 장기 상승론 흔들리... (jibs.co.kr) https://www.jibs.co.kr/news/articles/articlesDetail/68441?feed=na
-- 일산 마지막 ‘노른자 땅’ 풀린다…1665세대 용지 매각 (dt.co.kr) https://www.dt.co.kr/article/12099674?ref=naver
-- 뉴욕 지하철 서 사람 죽이고도 고작 18개월형…美서도 촉법소년 논란 (dailian.co.kr) https://www.dailian.co.kr/news/view/1724848/?sc=Naver
-- “커플 되면 10만원, 결혼하면 100만원”…잡코리아의 이색 소개팅 (donga.com) https://www.donga.com/news/Economy/article/all/20261209/135166979/2
-- 비트코인발 연쇄 폭락 경고! 블룸버그 전문가 "모든 자산의 거품 끝날 ... (coinreaders.com) http://coinreaders.com/277214
-- 도쿄증시 일제히 하락 출발…닛케이지수 6만선 붕괴 (newsis.com) https://www.newsis.com/view/NISX20261209_0003901294
+- 제너시스BBQ, 일본 배달 수요 겨냥···현지 맞춤형 매장 전략 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1027297
+- 3분기 경제성장률 1.1%…금융·보험업 4.4% 감소 (fins.co.kr) http://www.fins.co.kr/news/articleView.html?idxno=110870
+- 한화토탈에너지스 14년째 서산 고교생에 장학금 (naeil.com) https://www.naeil.com/news/read/611787?ref=naver
+- 익산시, 5030억 ‘자율항공로봇 클러스터’ 첫발 뗀다…내년 시범사업비... (jjan.kr) https://www.jjan.kr/article/20261209500055
+- 서울시, ' 철도 노조 파업' 대비 비상수송대책…1·3·4호선 증회 운행 (inews24.com) http://www.inews24.com/view/2035452
+- 계약금 0원으로 입주 시까지… '충주연수 경남아너스빌 센터원' 선착순... (rcast.co.kr) https://www.rcast.co.kr/news/articleView.html?idxno=32289
+- 전국 아파트 분양가 다시 최고치…비수도권 상승세 두드러져 (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=602894
+- [금융권 이모저모]한국투자증권, 비대면 간편 가입 MMW형 CMA 잔고 1000억... (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=121181
+- 한은 "1인당 국민소득 4.5만달러 넘을 듯"…가계 구매력은 1.9%↑ (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026120910300749868
+- "신세계, 4분기 백화점 성장률 둔화…목표주가 하향" (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=38830
+- 화성시의회, 서부권 균형발전·철도망 확충 등 시정 현안 집중 점검 (gg.newdaily.co.kr) https://gg.newdaily.co.kr/site/data/html/2026/12/09/2026120950112.html
+- 동두천시, 미군기지 미반환 피해 최소 16조 원 추산 (jeonmae.co.kr) https://www.jeonmae.co.kr/news/articleView.html?idxno=1320591
+- BBQ, 일본서 배달·포장 특화 매장 첫 선 (foodnews.co.kr) http://www.foodnews.co.kr/news/articleView.html?idxno=121336
+- 방글라 의류 노동자들 대규모 시위 후 2천500명 해고·정직 (yna.co.kr) https://www.yna.co.kr/view/AKR20261209078900104?input=1195m
+- 3분기 성장률 1.1%....명목 GDP 29.7%↑, 47년 만에 최고 (womennews.co.kr) https://www.womennews.co.kr/news/articleView.html?idxno=285472
+- 에이판다파트너스, 제4회 한국ESG대상포용금융 부문 등 3개 부문 수상 (dt.co.kr) https://www.dt.co.kr/article/12099694?ref=naver
+- 1조원짜리 빌딩 거래 터졌다…서울 상업용 부동산 거래액 '껑충' (dailian.co.kr) https://www.dailian.co.kr/news/view/1725034/?sc=Naver
+- 대전 동구, 기초생활보장 평가 2년 연속 우수 지자체 선정 (newspim.com) https://www.newspim.com/news/view/20261209000540
+- '국내 농기계 1위' 대동, 비상경영…M&A 가능성 열어둬 (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=396843
+- 인천 사랑의열매, 복지기관 등 이동차량 지원···복지 사각지대 해소 (incheontoday.com) https://www.incheontoday.com/news/articleView.html?idxno=327505
+- 유한재단, 복지 사각지대 대학·대학원생 391명에 생활비 장학금 (futurechosun.com) https://futurechosun.com/?p=169119
+- 조희대 탄핵·조작기소특검 '쌍끌이 역풍'…'제2의 조국 사태' 이재명 정... (ilyoseoul.co.kr) https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526014
+- 日 명목GDP 사상 첫 700조엔 눈앞… 순위는 뒷걸음 (dt.co.kr) https://www.dt.co.kr/article/12099692?ref=naver
+- LG엔솔 해킹사태에 긴장한 K배터리, 패권 경쟁 속 기술 보안 비상 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950129.html
+- [오늘 금시세] 12월 9일 순금 1돈 얼마? (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1198330
+- [외환] 9시 이전 마(MAR) '파' 거래…픽싱 스퀘어 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4448729
+- 국힘 "사회적 합의 없는 정년연장법 반대…오히려 세대 갈등 야기" (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2028884
+- GH, 고양 방송영상밸리 마지막 주거용지 공급… 6만5456㎡ 규모 (gg.newdaily.co.kr) https://gg.newdaily.co.kr/site/data/html/2026/12/09/2026120950105.html
+- [속보] 국민소득 4.5만불 시대…반도체 호황에 명목 GDP 29.7%↑, 47년만 ... (pressian.com) https://www.pressian.com/pages/articles/2026120910192170134?utm_source=naver&utm_medium=search
+- [기획] 스벅·메가커피 흥행 속 이디야의 고민 (tleaves.co.kr) https://www.tleaves.co.kr/news/articleView.html?idxno=10261

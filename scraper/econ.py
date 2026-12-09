@@ -141,6 +141,8 @@ def save_issues(d, name, pick=None):
                 got += [a for a in watch_news(q) if a["t"] >= cut3]
             except Exception as e:
                 print(f"  (관심 분야 실패 {q}: {e})")
+        if w.get("must"):
+            got = [a for a in got if re.search(w["must"], a["title"])]
         uniq, seen = [], set()
         for a in sorted(got, key=lambda a: a["t"], reverse=True):
             k = re.sub(r"[^가-힣A-Za-z0-9]", "", a["title"])[:20]

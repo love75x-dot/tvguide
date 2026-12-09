@@ -24,7 +24,7 @@ export function golden(search, docs) {
   return { ratio: Math.round(ratio * 1000) / 1000, score: Math.round(score * 10) / 10, grade: g };
 }
 
-async function adStats(env, q) {
+export async function adStats(env, q) {
   const uri = "/keywordstool", ts = String(Date.now());
   const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(env.NAVER_AD_SECRET), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
   const sig = btoa(String.fromCharCode(...new Uint8Array(await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(`${ts}.GET.${uri}`)))));
@@ -43,7 +43,7 @@ async function adStats(env, q) {
 
 const hubHeaders = env => ({ "X-NCP-APIGW-API-KEY-ID": env.NAVER_HUB_ID, "X-NCP-APIGW-API-KEY": env.NAVER_HUB_SECRET, "Content-Type": "application/json" });
 
-async function hubSearch(env, kind, q, display = 1, sort = "sim") {
+export async function hubSearch(env, kind, q, display = 1, sort = "sim") {
   const r = await fetch(`${HUB}/search/v1/${kind}?query=${encodeURIComponent(q)}&display=${display}&sort=${sort}`, { headers: hubHeaders(env) });
   if (!r.ok) throw new Error(`${kind} ${r.status}`);
   return r.json();

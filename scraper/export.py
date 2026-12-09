@@ -60,6 +60,26 @@ def topics_md(d, title):
     return "\n".join(lines)
 
 
+def benefit_md():
+    """건강 · 효능 글감: 이달 제철 식품을 효능과 묶어서 (config/benefits.json)"""
+    bf = j("config/benefits.json", {}) or {}
+    m = T.NOW.month
+
+    def ins(it):
+        if not it.get("season"):
+            return False
+        a, b = it["season"]
+        return a <= m <= b if a <= b else (m >= a or m <= b)
+    kw = {n["name"]: n["kw"] for n in bf.get("needs", [])}
+    items = [it for it in bf.get("items", []) if ins(it)]
+    if not items:
+        return ""
+    lines = [f"## {m}월 제철 효능 글감 (○○의 효능 · ○○에 좋은 음식)"]
+    for it in items:
+        lines.append(f"- **{it['name']}의 효능** ({it['kind']}) · 연관 효능: {', '.join(it['good'])} · 예) {kw.get(it['good'][0], it['good'][0])}에 좋은 {it['name']}")
+    return "\n".join(lines)
+
+
 def page(title, *parts):
     head = f"# 오늘의 글감 · {title}\n갱신: {T.NOW:%Y-%m-%d %H:%M} (한국 시간)\n"
     return head + "\n\n".join(p for p in parts if p) + "\n"
@@ -104,7 +124,7 @@ def build():
                            "## 최근 리빙 소식\n" + arts_md(recent("living", n=20)))
     pages["recipe"] = page("요리레시피", dish, "## 최근 방송·유튜브 레시피 기사\n" + arts_md([a for a in rc.get("articles", [])][:30]))
     # 건강
-    pages["health"] = page("건강", topics_md("health", "지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)"),
+    pages["health"] = page("건강", topics_md("health", "지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)"), benefit_md(),
                            "## 최근 24시간 건강 소식\n" + arts_md(recent("health")))
     # 스포츠
     pages["sports"] = page("스포츠", topics_md("sportsnews", "지금 화제인 선수·팀"),

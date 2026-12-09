@@ -28,7 +28,7 @@
   if (!box) return;
   box.innerHTML = `
     <div class="gk-h"><h2>🎯 롱테일 키워드</h2><small id="ltDate">불러오는 중…</small></div>
-    <div class="gk-d">검색량은 적지만(한 달 30~5,000회) <b>조건·상황이 구체적이라 찾는 사람의 의도가 분명한 긴 검색어</b>예요. 글이 적어 상위 노출이 쉬워요. 네이버 자동완성·연관 검색어에서 골라 <b>월별·계절별·상시</b>로 나눴어요.</div>
+    <div class="gk-d">검색량은 적지만(한 달 10~5,000회) <b>조건·상황이 구체적이라 찾는 사람의 의도가 분명한 긴 검색어</b>예요. 글이 적어 상위 노출이 쉬워요. 네이버 자동완성·연관 검색어에서 골라 <b>월별·계절별·상시</b>로 나눴어요.</div>
     <div class="gk-tools">
       <div class="seg2" id="ltView"><button data-v="month">월별</button><button data-v="season">계절별</button><button data-v="ever">상시</button></div>
       <button class="gk-copy" id="ltCopy">키워드 복사</button>

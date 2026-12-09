@@ -32,7 +32,7 @@ import score
 
 HERE = Path(__file__).parent
 DST = HERE.parent / "data" / "longtail.json"
-MIN_Q, MAX_Q = 30, 5000      # 롱테일로 보는 한 달 검색량 범위
+MIN_Q, MAX_Q = 10, 5000      # 롱테일로 보는 한 달 검색량 범위
 MIN_LEN = 6                  # 공백 빼고 최소 글자 수
 PER_SEED = 12                # 시작 키워드 하나당 남길 개수
 BUDGET_MIN = 35              # 한 번 실행에 쓰는 최대 시간(분). 넘으면 저장하고 다음 날 이어서
@@ -119,8 +119,8 @@ def process(seed, cat):
     for n, it in stats.items():
         if base in n and len(n) >= max(MIN_LEN, len(base) + 2):
             cands.setdefault(n, it["keyword"])
-    # 3) 검색량 모르는 자동완성 후보는 따로 조회 (많으면 앞쪽 20개까지)
-    need = [k for n, k in cands.items() if n not in stats][:20]
+    # 3) 검색량 모르는 자동완성 후보는 따로 조회 (많으면 앞쪽 30개까지)
+    need = [k for n, k in cands.items() if n not in stats][:30]
     stats.update(ad_stats(need))
     excl = score.EXCLUDE
     pool = []

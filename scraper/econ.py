@@ -150,7 +150,7 @@ def save_issues(d, name, pick=None):
                 seen.add(k)
                 uniq.append({kk: a.get(kk, "") for kk in ("title", "link", "t", "by")})
         if uniq:
-            pinned.append({"name": w["name"], "count": len({a["by"] for a in uniq}), "pinned": True, "items": uniq[:8]})
+            pinned.append({"name": w["name"], "count": len(uniq) if w.get("gov") else len({a["by"] for a in uniq}), "pinned": True, "items": uniq[:8]})
     for key, flt in (pick or {"all": None}).items():
         sub = [a for a in arts if not flt or flt(a)]
         found = issues.find(sorted(sub, key=lambda a: a["t"], reverse=True)[:500])

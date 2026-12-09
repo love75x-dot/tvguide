@@ -1050,7 +1050,7 @@ document.getElementById("newsQ").addEventListener("input", showNews);
 /* ---------- 지금 이슈 상자 ---------- */
 function issueBox(list, title){
   if(!list || !list.length) return "";
-  return `<div class="sec"><h2>${title}</h2></div><div class="card issues">` + list.map((x,i) => `<details class="iss"><summary><span class="rk">${i+1}</span><span class="nm"><b>${esc(x.name)}${x.pinned ? ' <em class="pin">관심</em>' : ""}</b><small>${x.pinned ? "최근 3일 · " : ""}언론사 ${x.count}곳 · ${esc(x.items[0]?.title || "")}</small></span></summary>
+  return `<div class="sec"><h2>${title}</h2></div><div class="card issues">` + list.map((x,i) => `<details class="iss"><summary><span class="rk">${i+1}</span><span class="nm"><b>${esc(x.name)}${x.pinned ? ' <em class="pin">관심</em>' : ""}</b><small>${x.pinned ? "최근 3일 · " : ""}${x.name === "정책브리핑" ? "글 " + x.count + "건" : "언론사 " + x.count + "곳"} · ${esc(x.items[0]?.title || "")}</small></span></summary>
     ${x.items.map(a => `<a class="nw" href="${esc(a.link)}" target="_blank" rel="noopener">${esc(a.title)}<small>${esc(a.by||"")}</small></a>`).join("")}</details>`).join("") + `</div>`;
 }
 

@@ -32,7 +32,7 @@ jobs:
           NAVER_AD_CUSTOMER_ID: ${{ secrets.NAVER_AD_CUSTOMER_ID }}
           NAVER_CLIENT_ID: ${{ secrets.NAVER_HUB_ID }}
           NAVER_CLIENT_SECRET: ${{ secrets.NAVER_HUB_SECRET }}
-        run: python longtail.py ${{ github.event_name == 'push' && '--debug' || '' }}
+        run: python longtail.py ${{ github.event_name == 'push' && '--all' || '' }}
       - name: 결과 저장
         run: |
           git config user.name "tvguide-bot"

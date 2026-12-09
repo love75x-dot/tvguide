@@ -95,13 +95,15 @@ def ad_stats(words):
     return out
 
 
-def lt_score(q, d, intent):
-    """쓰기 좋은 정도(0~100): 글 대비 검색(60) + 검색량(25) + 의도가 분명함(15)"""
+def lt_score(q, d, intent, k=""):
+    """쓰기 좋은 정도(0~100): 글 대비 검색(40) + 검색량(30) + 의도가 분명함(15) + 구체적임(15)
+    (블로그 글 수는 단어가 다 들어간 글을 모두 세서 크게 나오므로, 지수가 낮아도 빼지 않고 순서만 뒤로)"""
     clip = lambda x: max(0.0, min(1.0, x))
     ratio = q / max(d, 1)
-    s = 60 * clip((math.log10(max(ratio, 1e-9)) + 1.5) / 2)     # 지수 0.03→0, 3 이상→60
-    s += 25 * clip(math.log10(max(q, 1) / MIN_Q) / math.log10(MAX_Q / MIN_Q))
+    s = 40 * clip((math.log10(max(ratio, 1e-9)) + 2.5) / 2.5)   # 지수 0.003→0, 1 이상→40
+    s += 30 * clip(math.log10(max(q, 1) / MIN_Q) / math.log10(MAX_Q / MIN_Q))
     s += 15 if intent else 0
+    s += 15 * clip((len(norm(k)) - 5) / 6)                       # 6글자→2.5, 11글자 이상→15
     return round(ratio, 3), round(s, 1)
 
 
@@ -168,9 +170,7 @@ def process(seed, cat):
                     continue
                 x, s = 0, lt_score_quiet(d, it)
             else:
-                x, s = lt_score(q, d, it)
-                if x < 0.02:   # 글이 검색보다 50배 넘게 많으면 뺌
-                    continue
+                x, s = lt_score(q, d, it, k)
             rows.append([k, q, d, x, s, it])
     if DEBUG:
         print("   결과:", [(r[0], r[1], r[2]) for r in rows][:12], flush=True)

@@ -1,10 +1,11 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-09 12:10 (한국 시간)
+갱신: 2026-12-09 13:10 (한국 시간)
 ## 지금 뜨는 요리
 - **두부들깨탕** (알토란)
 - **소고기두부덮밥** (알토란)
 
 ## 최근 방송·유튜브 레시피 기사
+- 차승원, 임영웅도 반한 특별 메뉴 공개 …"요리할 때 신나" (편스토랑) (enews.imbc.com) http://enews.imbc.com/News/RetrieveNewsInfo/527592
 - 차승원, 김치 2개-국 2개 동시에 뚝딱… 레시피 공개 한다 "요리할 땐 신나... (atstar1.com) http://www.atstar1.com/news/articleView.html?idxno=6041685
 - 차승원, 7년 만에 '편스토랑' 출격…임영웅도 반한 특별 메뉴 공개 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=788366
 - 꽃게구이를 밥도둑으로 만든 ‘이것’…장하오의 소스 레시피 [쿠킹] (joongang.co.kr) https://www.joongang.co.kr/article/25485896
@@ -16,4 +17,3 @@
 - '흑백 요리 사' 박은영 셰프, 임신 경사… 내년 4월 출산 예정 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026120712570001954?did=NA
 - '냉부해' 100회 특집, 안세영 식단 관리 비법 공개 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16295265
 - ' 알토란 ' 손헌수 '두부들깨탕'·장호준 '소고기두부덮밥' 레시피 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3773737
-- 사당귀 박미희 김치 명인, 곶감 겉절이 레시피 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612060051

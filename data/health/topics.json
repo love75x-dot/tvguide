@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:10:54.251883+09:00",
+ "updated": "2026-12-09T13:10:46.591082+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -11,6 +11,12 @@
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "이천시, 혈당 자가 관리 시범 운영",
+     "link": "http://www.breaknews.com/1258105",
+     "t": "2026-12-09T12:56:00+09:00",
+     "by": "breaknews.com"
+    },
     {
      "title": "동물성·식물성 고단백 식사, 혈중 아미노산 반응 달라…식후 혈당은 비...",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630336",
@@ -33,12 +39,6 @@
      "title": "“30분 뒤부터 혈당 요동”… 당장 끊어야 할 ‘아침 메뉴’",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802149.html",
      "t": "2026-12-09T04:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "“혈당 올려 췌장에 부담” 내과 의사가 ‘김치찌개’에 안 넣는 재료",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802120.html",
-     "t": "2026-12-09T03:31:00+09:00",
      "by": "health.chosun.com"
     }
    ]
@@ -447,6 +447,48 @@
    ]
   },
   {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 10,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "비만의 '반전'…치매 진단시 사망 위험 27% 낮았다, 왜? [매일비타민]",
+     "link": "https://www.imaeil.com/page/view/2026120911443197896",
+     "t": "2026-12-09T12:22:00+09:00",
+     "by": "imaeil.com"
+    },
+    {
+     "title": "병원 알아보기 전, 밤마다 배회·의심하는 '치매 행동심리증상' 이해부...",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=243453",
+     "t": "2026-12-09T11:30:00+09:00",
+     "by": "rapportian.com"
+    },
+    {
+     "title": "하루 2분 짧고 강한 신체활동, 치매 발생 위험 28% 낮게 나타나",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091473",
+     "t": "2026-12-09T10:49:00+09:00",
+     "by": "jnilbo.com"
+    },
+    {
+     "title": "하루 2분 생활 속 고강도 활동, 치매 위험 낮춰",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467216",
+     "t": "2026-12-09T10:20:00+09:00",
+     "by": "goodnews1.com"
+    },
+    {
+     "title": "치매 환자, 뚱뚱한 사람이 더 오래 산다?…‘비만의 역설’ [노화설계]",
+     "link": "https://www.donga.com/news/Health/article/all/20261209/135167150/2",
+     "t": "2026-12-09T10:06:00+09:00",
+     "by": "donga.com"
+    }
+   ]
+  },
+  {
    "name": "코로나",
    "kind": "질환·증상",
    "count": 10,
@@ -525,48 +567,6 @@
      "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/07/20261207500203?wlog_tag3=naver",
      "t": "2026-12-07T15:55:00+09:00",
      "by": "seoul.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "병원 알아보기 전, 밤마다 배회·의심하는 '치매 행동심리증상' 이해부...",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=243453",
-     "t": "2026-12-09T11:30:00+09:00",
-     "by": "rapportian.com"
-    },
-    {
-     "title": "하루 2분 짧고 강한 신체활동, 치매 발생 위험 28% 낮게 나타나",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091473",
-     "t": "2026-12-09T10:49:00+09:00",
-     "by": "jnilbo.com"
-    },
-    {
-     "title": "하루 2분 생활 속 고강도 활동, 치매 위험 낮춰",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467216",
-     "t": "2026-12-09T10:20:00+09:00",
-     "by": "goodnews1.com"
-    },
-    {
-     "title": "치매 환자, 뚱뚱한 사람이 더 오래 산다?…‘비만의 역설’ [노화설계]",
-     "link": "https://www.donga.com/news/Health/article/all/20261209/135167150/2",
-     "t": "2026-12-09T10:06:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "하루 2분 안팎 짧고 강한 움직임…치매 위험 28% 낮아",
-     "link": "https://www.kbmaeil.com/article/20261209500073",
-     "t": "2026-12-09T09:16:00+09:00",
-     "by": "kbmaeil.com"
     }
    ]
   },
@@ -800,6 +800,40 @@
    ]
   },
   {
+   "name": "미백",
+   "kind": "기타",
+   "count": 4,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "담수식물 ‘대가래’서 미백 효능 확인",
+     "link": "https://www.naeil.com/news/read/611706?ref=naver",
+     "t": "2026-12-09T13:02:00+09:00",
+     "by": "naeil.com"
+    },
+    {
+     "title": "자생 담수식물 '대가래'서 피부 미백 효능 발견",
+     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108655",
+     "t": "2026-12-09T10:48:00+09:00",
+     "by": "womentimes.co.kr"
+    },
+    {
+     "title": "담수식물 ‘대가래’에서 피부 미백 효능 확인…멜라닌 생성량 약 24% 감...",
+     "link": "https://biz.heraldcorp.com/article/10963239?ref=naver",
+     "t": "2026-12-09T07:18:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "담수식물 '대가래'서 피부 미백 효능 발견…멜라닌 생성 24% 억제",
+     "link": "https://www.newsis.com/view/NISX20261208_0003900767",
+     "t": "2026-12-09T06:00:00+09:00",
+     "by": "newsis.com"
+    }
+   ]
+  },
+  {
    "name": "사과",
    "kind": "식품·제철",
    "count": 4,
@@ -917,34 +951,6 @@
      "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57188",
      "t": "2026-12-07T10:52:00+09:00",
      "by": "enetnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "미백",
-   "kind": "기타",
-   "count": 3,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "자생 담수식물 '대가래'서 피부 미백 효능 발견",
-     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108655",
-     "t": "2026-12-09T10:48:00+09:00",
-     "by": "womentimes.co.kr"
-    },
-    {
-     "title": "담수식물 ‘대가래’에서 피부 미백 효능 확인…멜라닌 생성량 약 24% 감...",
-     "link": "https://biz.heraldcorp.com/article/10963239?ref=naver",
-     "t": "2026-12-09T07:18:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "담수식물 '대가래'서 피부 미백 효능 발견…멜라닌 생성 24% 억제",
-     "link": "https://www.newsis.com/view/NISX20261208_0003900767",
-     "t": "2026-12-09T06:00:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },

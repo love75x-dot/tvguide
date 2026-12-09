@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-09 22:10 (한국 시간)
+갱신: 2026-12-09 23:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 48건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **혈압** (질환·증상, 기사 29건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
@@ -9,7 +9,7 @@
 - **콜레스테롤** (질환·증상, 기사 14건) · 많이 다룬 방향: 에 좋은
 - **폐암** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은
 - **당뇨** (질환·증상, 기사 13건)
-- **치매** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
+- **치매** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **커피** (식품·제철, 기사 12건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **단백질** (영양제, 기사 10건)
 - **고혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 에 좋은
@@ -18,6 +18,8 @@
 - **코로나** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
 
 ## 최근 24시간 건강 소식
+- 양산시, 인형극으로 알레르기비염 예방 법 교육 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600657
+- “금연, 도대체 몇 년 해야 효과 있나”…115만명 추적해 보니 ‘딱 이 ... (seoul.co.kr) https://www.seoul.co.kr/news/life/health-news/2026/12/09/20261209500206?wlog_tag3=naver
 - “눈 뜨자마자 ‘이것’ 드세요”…쾌변 돕고 장 건강 지키는 아침 습관... (kormedi.com) https://kormedi.com/?p=2921159
 - 이윤석, 건강 적신호...3개월 칩거 생활 고백→핼쑥해진 근황 [MHN:픽] (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1731287
 - 구미시, 경상북도 심뇌혈관 질환 예방 관리 성과대회서 2년 연속 수상 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2029221
@@ -46,5 +48,3 @@
 - 생선 많이 먹을수록 우울증 위험 낮아…육류는 종류별 연관성 달라 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630309
 - 집에서 잰 체중으로 간경변 복수 악화 살핀다…호주 연구 팀, 앱 시험 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630310
 - “홀로 액화질소 다루다 참변… 난임병원 연구원 ‘2인 1조’ 의무화해... (kmib.co.kr) https://www.kmib.co.kr/article/20261209502260
-- 美 하원 공화당 "CIA, '아바나 증후군' 연구 부당 개입…뇌 손상 증거 축... (the-today.com) https://www.the-today.com/news/articleView.html?idxno=94848
-- ‘탄탄한 몸매’ 44세 이시영, 끊은 음식 3가지 있었다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902310.html

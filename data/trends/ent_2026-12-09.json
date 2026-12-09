@@ -167,7 +167,7 @@
     }
    ],
    "first": "00:10",
-   "last": "22:10",
+   "last": "23:08",
    "best": 1,
    "hours": [
     "00:10",
@@ -196,15 +196,16 @@
     "19:08",
     "20:10",
     "21:09",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 6
+    "nate_pop": 18,
+    "nate_int": 12
    },
    "count": 10,
    "inrank": true
@@ -333,7 +334,7 @@
     }
    ],
    "first": "00:10",
-   "last": "22:10",
+   "last": "23:08",
    "best": 2,
    "hours": [
     "00:10",
@@ -354,15 +355,16 @@
     "11:31",
     "14:08",
     "15:10",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 32
+    "nate_pop": 9,
+    "nate_int": 20
    },
    "count": 11,
    "inrank": true
@@ -405,7 +407,7 @@
     }
    ],
    "first": "00:10",
-   "last": "22:10",
+   "last": "23:08",
    "best": 6,
    "hours": [
     "00:10",
@@ -424,15 +426,16 @@
     "10:10",
     "11:08",
     "21:09",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 17,
-    "nate_int": 25
+    "nate_pop": 27,
+    "nate_int": 33
    },
    "count": 4,
    "inrank": true
@@ -510,7 +513,7 @@
     }
    ],
    "first": "00:10",
-   "last": "22:10",
+   "last": "23:08",
    "best": 3,
    "hours": [
     "00:10",
@@ -536,14 +539,15 @@
     "19:08",
     "20:10",
     "21:09",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 23
+    "nate_int": 25
    },
    "count": 9,
    "inrank": true
@@ -827,7 +831,7 @@
     }
    ],
    "first": "00:10",
-   "last": "22:10",
+   "last": "23:08",
    "best": 3,
    "hours": [
     "00:10",
@@ -847,15 +851,16 @@
     "14:08",
     "20:10",
     "21:09",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 8
+    "nate_pop": 11,
+    "nate_int": 11
    },
    "count": 7,
    "inrank": true
@@ -1162,7 +1167,7 @@
     }
    ],
    "first": "00:10",
-   "last": "22:10",
+   "last": "23:08",
    "best": 7,
    "hours": [
     "00:10",
@@ -1190,14 +1195,15 @@
     "19:08",
     "20:10",
     "21:09",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
+    "nate_pop": 15,
     "nate_int": 14
    },
    "count": 11,
@@ -1378,11 +1384,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 43
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c24",
@@ -2115,7 +2119,7 @@
     }
    ],
    "first": "01:10",
-   "last": "22:10",
+   "last": "23:08",
    "best": 9,
    "hours": [
     "01:10",
@@ -2126,15 +2130,16 @@
     "19:08",
     "20:10",
     "21:09",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 15,
-    "nate_int": 18
+    "nate_pop": 16,
+    "nate_int": 26
    },
    "count": 2,
    "inrank": true
@@ -2364,7 +2369,7 @@
     }
    ],
    "first": "07:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 1,
    "hours": [
     "07:08",
@@ -2385,14 +2390,15 @@
     "19:08",
     "20:10",
     "21:09",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
+    "nate_pop": 17,
     "nate_int": 9
    },
    "count": 1,
@@ -2405,13 +2411,19 @@
     "\"아버지가 자꾸 만져\" 여고생 딸 성추행 고백에 어머니 반응 '충격' (...",
     "장영란, 충격적 성추행 피해 경험 고백 \"지능범이네\" 이호선 탄식 (상담소)",
     "전희철, 딸 지우♥최수린 아들 승훈 요가 데이트에 분노…\"왜 자꾸 만져\" (...",
-    "승훈, 혜인·지우 몰표 속 최종 선택은…'이종혁 아들' 준수는 '0표' [내..."
+    "승훈, 혜인·지우 몰표 속 최종 선택은…'이종혁 아들' 준수는 '0표' [내...",
+    "이종혁 아들 준수 0표에 당황…\"우리 집안에서 0표가 없었어\" ('내새끼의연...",
+    "이종혁, 子 준수 행동에 결국 '답답함' 폭발…\"그 타이밍에 왜 웃어\" ('내 ...",
+    "'이동국 딸' 재시의 선택은 상문? \"정이 든 것 같아\"…승훈에게 호감 보이..."
    ],
    "links": [
     "https://news.nate.com/view/20261209n03099",
     "https://news.nate.com/view/20261209n03100",
     "https://news.nate.com/view/20261209n36902",
-    "https://news.nate.com/view/20261209n36710"
+    "https://news.nate.com/view/20261209n36710",
+    "https://news.nate.com/view/20261209n36543",
+    "https://news.nate.com/view/20261209n36576",
+    "https://news.nate.com/view/20261209n36675"
    ],
    "articles": [
     {
@@ -2433,10 +2445,25 @@
      "title": "승훈, 혜인·지우 몰표 속 최종 선택은…'이종혁 아들' 준수는 '0표' [내...",
      "link": "https://news.nate.com/view/20261209n36710",
      "media": "스타뉴스"
+    },
+    {
+     "title": "이종혁 아들 준수 0표에 당황…\"우리 집안에서 0표가 없었어\" ('내새끼의연...",
+     "link": "https://news.nate.com/view/20261209n36543",
+     "media": "MHN스포츠"
+    },
+    {
+     "title": "이종혁, 子 준수 행동에 결국 '답답함' 폭발…\"그 타이밍에 왜 웃어\" ('내 ...",
+     "link": "https://news.nate.com/view/20261209n36576",
+     "media": "OSEN"
+    },
+    {
+     "title": "'이동국 딸' 재시의 선택은 상문? \"정이 든 것 같아\"…승훈에게 호감 보이...",
+     "link": "https://news.nate.com/view/20261209n36675",
+     "media": "스타뉴스"
     }
    ],
    "first": "07:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 3,
    "hours": [
     "07:08",
@@ -2452,17 +2479,18 @@
     "14:08",
     "15:10",
     "16:08",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 6,
-    "nate_int": 10
+    "nate_pop": 10,
+    "nate_int": 13
    },
-   "count": 4,
+   "count": 7,
    "inrank": true
   },
   {
@@ -2639,7 +2667,7 @@
     }
    ],
    "first": "08:10",
-   "last": "22:10",
+   "last": "23:08",
    "best": 5,
    "hours": [
     "08:10",
@@ -2659,15 +2687,16 @@
     "19:08",
     "20:10",
     "21:09",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 18,
-    "nate_int": 20
+    "nate_pop": 23,
+    "nate_int": 22
    },
    "count": 1,
    "inrank": true
@@ -2954,7 +2983,7 @@
     }
    ],
    "first": "09:10",
-   "last": "22:10",
+   "last": "23:08",
    "best": 4,
    "hours": [
     "09:10",
@@ -2973,14 +3002,16 @@
     "19:08",
     "20:10",
     "21:09",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 28
+    "nate_pop": 28,
+    "nate_int": 30
    },
    "count": 3,
    "inrank": true
@@ -3125,7 +3156,7 @@
     }
    ],
    "first": "09:10",
-   "last": "22:10",
+   "last": "23:08",
    "best": 1,
    "hours": [
     "09:10",
@@ -3144,15 +3175,16 @@
     "19:08",
     "20:10",
     "21:09",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 1,
-    "nate_int": 1
+    "nate_pop": 5,
+    "nate_int": 4
    },
    "count": 8,
    "inrank": true
@@ -3288,7 +3320,7 @@
     }
    ],
    "first": "09:15",
-   "last": "22:10",
+   "last": "23:08",
    "best": 1,
    "hours": [
     "09:15",
@@ -3307,14 +3339,15 @@
     "19:08",
     "20:10",
     "21:09",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 30
+    "nate_int": 31
    },
    "count": 3,
    "inrank": true
@@ -3538,7 +3571,7 @@
     }
    ],
    "first": "10:10",
-   "last": "22:10",
+   "last": "23:08",
    "best": 5,
    "hours": [
     "10:10",
@@ -3554,14 +3587,15 @@
     "19:08",
     "20:10",
     "21:09",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 35
+    "nate_int": 40
    },
    "count": 2,
    "inrank": true
@@ -3656,7 +3690,7 @@
     }
    ],
    "first": "11:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 1,
    "hours": [
     "11:08",
@@ -3671,15 +3705,16 @@
     "19:08",
     "20:10",
     "21:09",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 27
+    "nate_pop": 24,
+    "nate_int": 28
    },
    "count": 2,
    "inrank": true
@@ -3884,7 +3919,7 @@
     }
    ],
    "first": "11:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 23,
    "hours": [
     "11:08",
@@ -3899,13 +3934,14 @@
     "19:08",
     "20:10",
     "21:09",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 38
+    "nate_int": 41
    },
    "count": 1,
    "inrank": true
@@ -4280,7 +4316,7 @@
     }
    ],
    "first": "14:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 7,
    "hours": [
     "14:08",
@@ -4291,13 +4327,15 @@
     "19:08",
     "20:10",
     "21:09",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
+    "nate_pop": 29,
     "nate_int": 29
    },
    "count": 1,
@@ -4351,7 +4389,7 @@
     }
    ],
    "first": "15:10",
-   "last": "22:10",
+   "last": "23:08",
    "best": 2,
    "hours": [
     "15:10",
@@ -4361,15 +4399,16 @@
     "19:08",
     "20:10",
     "21:09",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 27,
-    "nate_int": 31
+    "nate_pop": 26,
+    "nate_int": 36
    },
    "count": 1,
    "inrank": true
@@ -4521,7 +4560,7 @@
     }
    ],
    "first": "15:10",
-   "last": "22:10",
+   "last": "23:08",
    "best": 15,
    "hours": [
     "15:10",
@@ -4531,13 +4570,14 @@
     "19:08",
     "20:10",
     "21:09",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 39
+    "nate_int": 32
    },
    "count": 3,
    "inrank": true
@@ -4580,7 +4620,7 @@
     }
    ],
    "first": "16:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 1,
    "hours": [
     "16:08",
@@ -4589,15 +4629,15 @@
     "19:08",
     "20:10",
     "21:09",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 28,
-    "nate_int": 22
+    "nate_int": 24
    },
    "count": 4,
    "inrank": true
@@ -4619,7 +4659,7 @@
     }
    ],
    "first": "16:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 2,
    "hours": [
     "16:08",
@@ -4628,15 +4668,16 @@
     "19:08",
     "20:10",
     "21:09",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 25,
-    "nate_int": 33
+    "nate_pop": 30,
+    "nate_int": 35
    },
    "count": 1,
    "inrank": true
@@ -4665,7 +4706,7 @@
     }
    ],
    "first": "16:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 11,
    "hours": [
     "16:08",
@@ -4674,15 +4715,15 @@
     "19:08",
     "20:10",
     "21:09",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 24,
-    "nate_int": 26
+    "nate_int": 34
    },
    "count": 2,
    "inrank": true
@@ -4908,7 +4949,7 @@
     }
    ],
    "first": "17:10",
-   "last": "22:10",
+   "last": "23:08",
    "best": 2,
    "hours": [
     "17:10",
@@ -4916,14 +4957,15 @@
     "19:08",
     "20:10",
     "21:09",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 16,
+    "nate_pop": 22,
     "nate_int": 15
    },
    "count": 2,
@@ -5070,22 +5112,23 @@
     }
    ],
    "first": "18:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 6,
    "hours": [
     "18:08",
     "19:08",
     "20:10",
     "21:09",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 17
+    "nate_pop": 21,
+    "nate_int": 18
    },
    "count": 1,
    "inrank": true
@@ -5170,20 +5213,21 @@
     }
    ],
    "first": "19:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 1,
    "hours": [
     "19:08",
     "20:10",
     "21:09",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3,
+    "nate_pop": 6,
     "nate_int": 2
    },
    "count": 1,
@@ -5206,13 +5250,14 @@
     }
    ],
    "first": "19:08",
-   "last": "22:10",
+   "last": "23:08",
    "best": 5,
    "hours": [
     "19:08",
     "20:10",
     "21:09",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
@@ -5220,7 +5265,7 @@
    ],
    "now": {
     "nate_pop": 19,
-    "nate_int": 19
+    "nate_int": 21
    },
    "count": 1,
    "inrank": true
@@ -5367,20 +5412,21 @@
     }
    ],
    "first": "20:10",
-   "last": "22:10",
+   "last": "23:08",
    "best": 2,
    "hours": [
     "20:10",
     "21:09",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 4
+    "nate_pop": 8,
+    "nate_int": 10
    },
    "count": 1,
    "inrank": true
@@ -5402,20 +5448,21 @@
     }
    ],
    "first": "20:10",
-   "last": "22:10",
+   "last": "23:08",
    "best": 3,
    "hours": [
     "20:10",
     "21:09",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 12,
-    "nate_int": 13
+    "nate_pop": 20,
+    "nate_int": 17
    },
    "count": 1,
    "inrank": true
@@ -5448,11 +5495,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 47
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c130",
@@ -5501,19 +5546,20 @@
     }
    ],
    "first": "21:09",
-   "last": "22:10",
+   "last": "23:08",
    "best": 4,
    "hours": [
     "21:09",
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 12
+    "nate_pop": 14,
+    "nate_int": 19
    },
    "count": 1,
    "inrank": true
@@ -5571,18 +5617,19 @@
     }
    ],
    "first": "22:10",
-   "last": "22:10",
-   "best": 2,
+   "last": "23:08",
+   "best": 1,
    "hours": [
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 2,
-    "nate_int": 3
+    "nate_pop": 4,
+    "nate_int": 1
    },
    "count": 2,
    "inrank": true
@@ -5604,18 +5651,19 @@
     }
    ],
    "first": "22:10",
-   "last": "22:10",
-   "best": 4,
+   "last": "23:08",
+   "best": 1,
    "hours": [
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
-    "nate_int": 11
+    "nate_pop": 1,
+    "nate_int": 3
    },
    "count": 1,
    "inrank": true
@@ -5653,12 +5701,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_pop": 7,
-    "nate_int": 16
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c136",
@@ -5686,12 +5731,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_pop": 30,
-    "nate_int": 45
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c137",
@@ -5710,16 +5752,17 @@
     }
    ],
    "first": "22:10",
-   "last": "22:10",
+   "last": "23:08",
    "best": 42,
    "hours": [
-    "22:10"
+    "22:10",
+    "23:08"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 42
+    "nate_int": 45
    },
    "count": 1,
    "inrank": true
@@ -5749,8 +5792,165 @@
    "srcs": [
     "nate_int"
    ],
+   "now": {},
+   "count": 1,
+   "inrank": false
+  },
+  {
+   "id": "c139",
+   "title": "강경준 성 안 따랐다…장신영 아들, 중앙대·동국대 합격증 '화제'",
+   "titles": [
+    "강경준 성 안 따랐다…장신영 아들, 중앙대·동국대 합격증 '화제'"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261209n36791"
+   ],
+   "articles": [
+    {
+     "title": "강경준 성 안 따랐다…장신영 아들, 중앙대·동국대 합격증 '화제'",
+     "link": "https://news.nate.com/view/20261209n36791",
+     "media": "머니투데이"
+    }
+   ],
+   "first": "23:08",
+   "last": "23:08",
+   "best": 2,
+   "hours": [
+    "23:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
    "now": {
-    "nate_int": 48
+    "nate_pop": 2,
+    "nate_int": 5
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c140",
+   "title": "예비 신혼부부답네…지예은♥바타, 뽀뽀샷 깜짝·스킨십 '달달' [★해...",
+   "titles": [
+    "예비 신혼부부답네…지예은♥바타, 뽀뽀샷 깜짝·스킨십 '달달' [★해..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261209n35933"
+   ],
+   "articles": [
+    {
+     "title": "예비 신혼부부답네…지예은♥바타, 뽀뽀샷 깜짝·스킨십 '달달' [★해...",
+     "link": "https://news.nate.com/view/20261209n35933",
+     "media": "엑스포츠뉴스"
+    }
+   ],
+   "first": "23:08",
+   "last": "23:08",
+   "best": 3,
+   "hours": [
+    "23:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 3,
+    "nate_int": 6
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c141",
+   "title": "곽튜브, '♥5세 연하 공무원'과 첫눈에 결혼 직감 \"내 이상형\"('슈돌')",
+   "titles": [
+    "곽튜브, '♥5세 연하 공무원'과 첫눈에 결혼 직감 \"내 이상형\"('슈돌')"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261209n36410"
+   ],
+   "articles": [
+    {
+     "title": "곽튜브, '♥5세 연하 공무원'과 첫눈에 결혼 직감 \"내 이상형\"('슈돌')",
+     "link": "https://news.nate.com/view/20261209n36410",
+     "media": "OSEN"
+    }
+   ],
+   "first": "23:08",
+   "last": "23:08",
+   "best": 43,
+   "hours": [
+    "23:08"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 43
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c142",
+   "title": "장혁, 촬영 중 '다이너마이트 폭발' 사고…\"죽었다고 생각\" [유퀴즈]",
+   "titles": [
+    "장혁, 촬영 중 '다이너마이트 폭발' 사고…\"죽었다고 생각\" [유퀴즈]"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261209n37180"
+   ],
+   "articles": [
+    {
+     "title": "장혁, 촬영 중 '다이너마이트 폭발' 사고…\"죽었다고 생각\" [유퀴즈]",
+     "link": "https://news.nate.com/view/20261209n37180",
+     "media": "스타뉴스"
+    }
+   ],
+   "first": "23:08",
+   "last": "23:08",
+   "best": 49,
+   "hours": [
+    "23:08"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 49
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c143",
+   "title": "최수린, 여자들 홀린 '메기남' 子 반전 스윗함에 '동공지진'…\"나한테도 좀...",
+   "titles": [
+    "최수린, 여자들 홀린 '메기남' 子 반전 스윗함에 '동공지진'…\"나한테도 좀..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261209n35841"
+   ],
+   "articles": [
+    {
+     "title": "최수린, 여자들 홀린 '메기남' 子 반전 스윗함에 '동공지진'…\"나한테도 좀...",
+     "link": "https://news.nate.com/view/20261209n35841",
+     "media": "OSEN"
+    }
+   ],
+   "first": "23:08",
+   "last": "23:08",
+   "best": 50,
+   "hours": [
+    "23:08"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 50
    },
    "count": 1,
    "inrank": true
@@ -5972,9 +6172,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "23:08",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-09T22:10:45.677930+09:00",
+ "updated": "2026-12-09T23:08:40.596976+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

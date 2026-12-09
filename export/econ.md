@@ -1,81 +1,82 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-09 09:23 (한국 시간)
+갱신: 2026-12-09 09:30 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 65곳)
-   - [ 광역 교통사업 추진 브리핑] 경기도 광역 교통 30개 국가계획 뚫었다…최... https://www.nspna.com/news/?mode=view&newsid=839693
-   - [오늘 일본은] 러시아, 일본 기자 구금 지속…법원, 구금 불복 신청 기각 https://www.pointe.co.kr/news/articleView.html?idxno=89061
-   - ‘잠정 휴업’ 무안공항···광주 민간공항 안고 재개항할까 http://www.mdilbo.com/detail/0kIA7d/761255
-2. **부동산 호재** (언론사 73곳)
-   - [9일 용인시] 재건축 공원·녹지 기준 완화 건의 등 https://www.asiatime.co.kr/article/20261209500050
-   - “시흥에 국내 최대 16m 산타가 떴다” https://www.mk.co.kr/article/12229589
-   - 화순전남대병원 상급종합병원 탈락…서남권 국가병원 설립 영향은 https://www.news1.kr/local/gwangju-jeonnam/6380688
+1. **도로·교통·철도 호재** (언론사 41곳)
+   - 남양주시, 광역 교통 국가계획안에 6개 사업 포함… 별내~노원 연결도로... https://www.lawissue.co.kr/view.php?ud=2026120822454593d94aa4ada6_12
+   - 이견 못 좁힌 철도 노사, 내일 총파업 위기 https://www.seoulfn.com/news/articleView.html?idxno=645318
+   - 대구시, 광역 도로 7개 사업 제5차 광역 교통시행계획 반영 추진 https://www.newspim.com/news/view/20261209000265
+2. **부동산 호재** (언론사 22곳)
+   - 임숙희 부천시의원, 대장 신도시 입주 대비 통학·교통 안전대책 촉구 https://www.siminilbo.co.kr/news/newsview.php?ncode=1160264244457603
+   - 6개월 걸리던 심의가 3개월로…창원 재건축 속도 붙는다 https://www.sedaily.com/article/20124465?ref=naver
+   - 내방역 역세권 재개발 , 서울시 통합심의 통과 https://www.financialpost.co.kr/news/articleView.html?idxno=305787
 3. **정책브리핑** (언론사 1곳)
    - EU 집행委와 직접 소통으로 기술규제 해법 모색 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792858&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=
    - 제30차 한-중남미 비즈니스 포럼 개최 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792857&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=
    - '수출 1조달러 저력', 혁신기술로 이어간다. https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792856&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 99곳)
+4. **월급·생활 속 경제** (언론사 24곳)
    - 근로장려금 115만5000원 받을 수 있는 가구는?…재산에 따라 https://www.cbci.co.kr/news/articleView.html?idxno=634632
-   - 정청래 “소도 웃을 일”… 대통령 중재 이틀 만에 김민석에 다시 공개... https://www.jibs.co.kr/news/articles/articlesDetail/68438?feed=na
-   - 매일유업, 임직원 바자회 수익금 기부...쪽방촌 등 3곳 지원 https://www.womentimes.co.kr/news/articleView.html?idxno=108646
-5. **코스피** (언론사 42곳)
-   - 코스피, 美 금리 결정 앞두고 0.98% 하락 출발 https://www.etnews.com/20261209000056
-   - 코스피 ·코스닥, 내림세로 장 출발 https://www.hg-times.com/news/articleView.html?idxno=307732
-   - 코스피, 1.6% 하락···5240선 출발 http://www.enewstoday.co.kr/news/articleView.html?idxno=2502357
-6. **ADB 성장률** (언론사 15곳)
-   - ADB, 올해 한국 성장률 3.8%로 상향…내년 3.2% 전망 https://www.ajunews.com/view/20261209090156560
-   - ADB, 올해 한국 성장률 전망치 3.8%로 상향…내년은 3.2% https://www.chosun.com/economy/economy_general/2026/12/09/WQ3LXA7GF5GMVBVDRSISORALTI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - ADB, 올해 韓 성장률 전망 3.2%→3.8%로 상향…내년 3.2% 전망 https://biz.sbs.co.kr/article_hub/20000351621?division=NAVER
-7. **뉴욕증시** (언론사 21곳)
-   - [개장시황] 뉴욕증시 상승에도 코스피 1% 가까이 하락⋯5270선 https://www.viva100.com/article/20261208500458
-   - 뉴욕증시 반등에도 코스피 1%대 하락 출발…삼전·하이닉스 '약세' https://news.tf.co.kr/read/economy/2398608.htm
-   - 뉴욕증시, 기술주 강세에 반등…나스닥 0.84% 상승 https://www.donga.com/news/Economy/article/all/20261209/135166832/2
-8. **철도** (언론사 22곳)
+   - 유한재단, 대학생 등에 생활비 장학금 11억7천여만원 지급 http://www.medisobizanews.com/news/articleView.html?idxno=145294
+   - 유한재단, 복지사각지대 대학생 391명에 생활비 장학금 지원 http://www.press9.kr/news/articleView.html?idxno=87968
+5. **코스피** (언론사 48곳)
+   - “엔비디아 닷새째 하락”…코스피, 1% 밀리며 하루 만에 5300선 내줘 https://www.ddaily.co.kr/page/view/2026120909263823583
+   - [마감시황] 코스피 ·코스닥 동반 상승... 코스피 5300선 회복 https://www.hanyangeconomy.com/news/articleView.html?idxno=80136
+   - [개장] 미 FOMC 경계감… 코스피 , 장 초반 1% 하락 http://www.hansbiz.co.kr/news/articleView.html?idxno=891920
+6. **ADB 성장률** (언론사 18곳)
+   - ADB, 올해 韓 성장률 3.8%로 상향…AI·반도체 견인 https://www.pointdaily.co.kr/news/articleView.html?idxno=329229
+   - ADB, 한국 올해 성장률 3.8%·내년 3.2%로 상향 https://www.imaeil.com/page/view/2026120909271389330
+   - ADB, 내년 韓 성장률 3.2%로 상향…올해도 3.8%로 높여 https://www.dt.co.kr/article/12099658?ref=naver
+7. **셀트리온 옴리클** (언론사 11곳)
+   - 셀트리온 옴리클로, 美 지역 보험사서 오리지널 대체약 지정 https://www.seoultimes.news/news/article.html?no=2000103275
+   - 셀트리온 '옴리클로', 美 지역 보험 처방집서 오리지널 대체…내년 1월... https://www.kizmom.com/news/articleView.html?idxno=114511
+   - 셀트리온 ‘옴리클로’ 美 지역보험 처방집서 오리지널 대체 https://www.edaily.co.kr/News/Read?newsId=02250086645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+8. **철도** (언론사 21곳)
+   - 이견 못 좁힌 철도 노사, 내일 총파업 위기 https://www.seoulfn.com/news/articleView.html?idxno=645318
    - ' 철도 중심도시' 익산, 호남 철도 관문 위상 강화 http://www.jeollailbo.com/news/articleView.html?idxno=819220
    - [기획특집]고창군, 농어촌기본소득·서해안 철도 망 결실 https://www.sportsseoul.com/news/read/1655352?ref=naver
-   - 신임 국토부 철도 국장에 방현하 국토정보정책관 https://www.redaily.co.kr/news/articleView.html?idxno=18477
-9. **FOMC** (언론사 17곳)
-   - 미 반도체주 하락·FOMC 경계감에 양대 증시 1%대 하락 출발 https://www.mt.co.kr/stock/2026/12/09/2026120909150489173
-   - 올해 마지막 FOMC 결과 앞두고…코스피, 1.5% 하락세 https://biz.chosun.com/stock/stock_general/2026/12/09/YKA6CH6BBZGWHBIW7WLKXVBTII/?utm_source=naver&utm_medium=original&utm_campaign=biz
-   - 코스피 , FOMC 경계감·외국인 매도에 하락 출발 https://news.einfomax.co.kr/news/articleView.html?idxno=4448683
-10. **반도체** (언론사 18곳)
-   - '반도체 호황' 3분기 명목 GDP 29.7%↑…47년 만에 최대폭 https://www.g-enews.com/view.php?ud=202612090841217652bb91c46fcd_1
-   - 반도체 호황에 3분기 명목 GDP 급증…민간소비는 0.2% 감소 https://www.sentv.co.kr/article/view/sentv202612090026
-   - 코스피 ·코스닥 동반 급락…반도체·바이오주 '휘청' http://www.newskr.kr/news/articleView.html?idxno=108686
+9. **반도체** (언론사 21곳)
+   - 연준 매파 기조에 반도체 추가 하락 우려…AI 투자 둔화도 변수 https://www.tokenpost.kr/news/cryptocurrency/451852
+   - [서울데이터랩] 코스피 , 장 초반 1%대 하락…반도체 대형주 약세에 5230.3... https://www.seoul.co.kr/news/economy/securities/2026/12/09/20261209500024?wlog_tag3=naver
+   - ADB, 올해 韓 성장률 3.8%로 상향…AI·반도체 견인 https://www.pointdaily.co.kr/news/articleView.html?idxno=329229
+10. **FOMC** (언론사 17곳)
+   - 비트코인, 5만 달러 탈환 눈앞에 두고 주춤…FOMC·양자컴퓨터 위협 넘을... https://www.cbci.co.kr/news/articleView.html?idxno=634663
+   - [개장] 미 FOMC 경계감… 코스피 , 장 초반 1% 하락 http://www.hansbiz.co.kr/news/articleView.html?idxno=891920
+   - 코스피, FOMC 경계감에 1.6% 내린 5200선 출발…삼전·닉스 동반 약세 https://www.mk.co.kr/article/12229596
 
 ## 신청 마감 임박
 - 중랑노인 복지 관, 2027년 노인일자리 참여자 모집…월 29만 원 지급 (마감 2026-12-11) https://www.gukjenews.com/news/articleView.html?idxno=3775988
+- [IT라운지] '같이가치 연말 선물함'·미브 'AI 취업사진 무료'·'아기상어... (마감 2026-12-13) https://www.newsworks.co.kr/news/articleView.html?idxno=906019
 - 잡코리아, '사외연애 송년회' 개최..."솔로 직장인 위한 이색 연말 모임... (마감 2026-12-13) http://www.paxetv.com/news/articleView.html?idxno=288968
 - "AI로 세상 바꿀 10대 인재 찾습니다"…선배들의 통 큰 지원 (마감 2026-12-30) https://www.edaily.co.kr/News/Read?newsId=03594886645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 중부4군 공동장사시설 부지 모집 설명회 4개 군 순회 진행 (마감 2027-03-02) http://www.breaknews.com/1257912
 
 ## 최근 24시간 소식
-- 코스피, 美 금리 결정 앞두고 0.98% 하락 출발 (etnews.com) https://www.etnews.com/20261209000056
-- 성남시, 재산세 경감 조례안 부결에 유감 표명… 대안 모색 (siminilbo.co.kr) https://www.siminilbo.co.kr/news/newsview.php?ncode=1160289148430926
-- 코스피 ·코스닥, 내림세로 장 출발 (hg-times.com) https://www.hg-times.com/news/articleView.html?idxno=307732
-- [오늘의 원화] 달러-원 1,322.0원 출발…전 거래일 마감보다 1.8원 높게 (tokenpost.kr) https://www.tokenpost.kr/news/insights/451851
-- 컨테이너선 이어 LNG선도 훈풍…해운주 재평가 불붙나 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=512388
-- [분석] 노인·장애인 방문재활 길 열려도···공급·이용 여건 뒷받침돼... (womaneconomy.co.kr) https://www.womaneconomy.co.kr/news/articleView.html?idxno=262103
-- 셀트리온 옴리클로, 美 지역 보험사 공략 확대···오리지널 처방 대체... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=161891
-- '반도체 호황' 3분기 명목 GDP 29.7%↑…47년 만에 최대폭 (g-enews.com) https://www.g-enews.com/view.php?ud=202612090841217652bb91c46fcd_1
-- 농협우리사료 급이농가들 출하성적 쑥쑥 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=333427
-- 하이닉스보다 삼성전자 주목한 증권가…연말 수급 개선 기대하는 이유 (fnnews.com) https://www.fnnews.com/news/202612090908014172
-- 코스피, 1.6% 하락···5240선 출발 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2502357
-- '1조 원대' 제2우주센터 고흥으로 오나 ...우주청, 9일 입지 발표 (ikbc.co.kr) https://www.ikbc.co.kr/article/view/kbc202612090007
-- [강릉보선 인터뷰②]김경수 민주당 전 지역위원장 "책임 정치할 것" (newsis.com) https://www.newsis.com/view/NISX20261209_0003901265
-- [개장시황] 코스피 0.93% 하락 출발…삼전닉스 동반 약세 (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=931730
-- [오늘 일본은] 러시아, 일본 기자 구금 지속…법원, 구금 불복 신청 기각 (pointe.co.kr) https://www.pointe.co.kr/news/articleView.html?idxno=89061
-- [개장시황] 뉴욕증시 상승에도 코스피 1% 가까이 하락⋯5270선 (viva100.com) https://www.viva100.com/article/20261208500458
-- 삼성전자, 美 냉각업체 모덱서스 19조원에 인수…역대 최대 M&A (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026120909194662549
-- [ 광역 교통사업 추진 브리핑] 경기도 광역 교통 30개 국가계획 뚫었다…최... (nspna.com) https://www.nspna.com/news/?mode=view&newsid=839693
-- [재 개발 포커스] 장위11구역①…길이 막힐 때마다 새로운 길을 열었다 (geconomy.co.kr) https://www.geconomy.co.kr/news/article.html?no=326737
-- 반도체 호황에 3분기 명목 GDP 급증…민간소비는 0.2% 감소 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612090026
-- "원하는 스포츠 배우세요" 원주시, 스포츠 강좌 수강료 지원 (yna.co.kr) https://www.yna.co.kr/view/AKR20261209040100062?input=1195m
-- 3분기 실질 GNI 39년 만에 최대폭 증가…가계 실질소득은 1.9% (raonnews.com) https://www.raonnews.com/news/article.html?no=63469
-- 근로장려금 115만5000원 받을 수 있는 가구는?…재산에 따라 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634632
-- [빅데이터투데이] 은행 CEO 2026년 12월 브랜드평판 랭킹... 1위 우리은행... (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=404546
-- [빅데이터투데이] 생명보험 2026년 12월 브랜드평판 랭킹... 1위 교보생명... (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=404544
-- 미 반도체주 하락·FOMC 경계감에 양대 증시 1%대 하락 출발 (mt.co.kr) https://www.mt.co.kr/stock/2026/12/09/2026120909150489173
-- [포토] 코스피 1.63% 내린 5240선 출발 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026120909195346157
-- [포토] 코스피 , 1%대 하락 출발 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026120909191034631
-- 삼성증권, 퇴직연금 사업자평가서 우수사업자 선정 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026120909192740648
-- 셀트리온 '옴리클로' 美 지역 기반 보험사서 오리지널 대체약 지정 (etnews.com) https://www.etnews.com/20261209000051
+- 힐스코리아, ‘사이언스 다이어트 고양이 습식 파우치’ 체험 진행…10... (donga.com) https://www.donga.com/news/Economy/article/all/20261209/135166964/1
+- [IT라운지] '같이가치 연말 선물함'·미브 'AI 취업사진 무료'·'아기상어... (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=906019
+- 비트코인, 5만 달러 탈환 눈앞에 두고 주춤…FOMC·양자컴퓨터 위협 넘을... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634663
+- “엔비디아 닷새째 하락”…코스피, 1% 밀리며 하루 만에 5300선 내줘 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026120909263823583
+- 연준 매파 기조에 반도체 추가 하락 우려…AI 투자 둔화도 변수 (tokenpost.kr) https://www.tokenpost.kr/news/cryptocurrency/451852
+- [마감시황] 코스피 ·코스닥 동반 상승... 코스피 5300선 회복 (hanyangeconomy.com) https://www.hanyangeconomy.com/news/articleView.html?idxno=80136
+- "더뉴싼타페 디자인 보자마자 탄성 와!"…현대차 주가도 들썩 (hankyung.com) https://www.hankyung.com/article/2026120983536
+- [개장] 미 FOMC 경계감… 코스피 , 장 초반 1% 하락 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=891920
+- '역대 2위' 경상흑자 낸 10월, 외환 순공급은 하반기 최저 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4448689
+- 셀트리온 옴리클로, 美 지역 보험사서 오리지널 대체약 지정 (seoultimes.news) https://www.seoultimes.news/news/article.html?no=2000103275
+- 권한 지켜도 정보를 흘린다면? AI 어시스턴트 도입 전 정해야 할 역할별... (itworld.co.kr) https://www.itworld.co.kr/article/4258230/권한-지켜도-정보를-흘린다면-ai-어시스턴트-도입-전-정.html
+- 한화토탈에너지스, 서산 고교생들에 장학금·치료비 지원 (viva100.com) https://www.viva100.com/article/20261209500280
+- [KOL 인덱스] “비트코인 100만 달러” 전망에 커뮤니티 주목… ETF 자금... (tokenpost.kr) https://www.tokenpost.kr/news/cryptocurrency/451853
+- [서울데이터랩] 코스피 , 장 초반 1%대 하락…반도체 대형주 약세에 5230.3... (seoul.co.kr) https://www.seoul.co.kr/news/economy/securities/2026/12/09/20261209500024?wlog_tag3=naver
+- 전북혁신도시, 대체투자 금융 기반 확대 (sportsseoul.com) https://www.sportsseoul.com/news/read/1655362?ref=naver
+- 10월 서울 상업·업무용 빌딩 2조7천930억원 거래…연중 최대 (yna.co.kr) https://www.yna.co.kr/view/AKR20261209039200003?input=1195m
+- BBQ, 도쿄에 日 첫 퀵서비스 매장…"오사카·시부야로 확대" (mt.co.kr) https://www.mt.co.kr/living/2026/12/09/2026120909190886074
+- 셀트리온 '옴리클로', 美 지역 보험 처방집서 오리지널 대체…내년 1월... (kizmom.com) https://www.kizmom.com/news/articleView.html?idxno=114511
+- ‘시·공간 제약없는 배움’으로 전문성 업그레이드… “20년 현장 한계... (munhwa.com) https://www.munhwa.com/article/11637335?ref=naver
+- 덤브치킨, 저녁 중심 치킨 시장서 점심 식사 수요까지 공략 (itbiznews.com) https://www.itbiznews.com/news/articleView.html?idxno=234158
+- ADB, 올해 韓 성장률 3.8%로 상향…AI·반도체 견인 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=329229
+- 천안시, 내년 정부예산 1조5135억 확보…농촌 기반 확충·AI 미래산업 추... (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=333360
+- 남양주시, 광역 교통 국가계획안에 6개 사업 포함… 별내~노원 연결도로... (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=2026120822454593d94aa4ada6_12
+- GH, 고양 방송영상밸리 주상복합용지 M3·M4 공급…"1665세대 건립 규모... (econovill.com) https://www.econovill.com/news/articleView.html?idxno=760078
+- GH, 고양 방송영상밸리 주상복합용지 2필지 공급…1665가구 규모 (bizwork.co.kr) https://www.bizwork.co.kr/news/articleView.html?idxno=421589
+- 임숙희 부천시의원, 대장 신도시 입주 대비 통학·교통 안전대책 촉구 (siminilbo.co.kr) https://www.siminilbo.co.kr/news/newsview.php?ncode=1160264244457603
+- HD현대1%나눔재단, 대한상의와 아동시설 개선 활동 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1027264
+- 쿠팡, 납품가 협상·광고 계약 분리...내부 컴플라이언스 강화 (mt.co.kr) https://www.mt.co.kr/living/2026/12/09/2026120909103798111
+- 이견 못 좁힌 철도 노사, 내일 총파업 위기 (seoulfn.com) https://www.seoulfn.com/news/articleView.html?idxno=645318
+- [ 정책 포커스] 금융위, 2027회계연도 금융위 소관 예산 9.6조원 수준 확정 (sisacast.kr) http://www.sisacast.kr/news/articleView.html?idxno=102779

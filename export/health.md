@@ -1,9 +1,9 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-09 09:23 (한국 시간)
+갱신: 2026-12-09 09:30 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 52건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **독감** (질환·증상, 기사 37건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **혈압** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **혈압** (질환·증상, 기사 29건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **유산균** (영양제, 기사 23건)
 - **콜레스테롤** (질환·증상, 기사 15건) · 많이 다룬 방향: 에 좋은
 - **지방간** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용
@@ -18,6 +18,12 @@
 - **유방암** (질환·증상, 기사 5건)
 
 ## 최근 24시간 건강 소식
+- "LDL-C 목표·초기 혈압 조절 중요" (kmedinfo.co.kr) http://www.kmedinfo.co.kr/news/articleView.html?idxno=99453
+- 피엔케이피부임상연구센타, 인체적용시험 고도화·글로벌 사업 확대 (newspim.com) https://www.newspim.com/news/view/20261209000117
+- 식약처, 영유아 RSV 예방 항체의약품 개발 가이드라인 마련 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172446&ref=naverpc
+- 김포시보건소, 국가유공자 40명 대상 구강건강·절주 캠페인 실시 (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=661433
+- "폐암 5년 생존은 졸업장 아닌 새 출발"…정기 CT로 사망 위험 34% 낮춰야... (fnnews.com) https://www.fnnews.com/news/202612090921167491
+- 국산 약용작물의 과학적 가치 입증…콜마비앤에이치, 농식품 과학기술... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436481
 - 숙면에 좋다는 마그네슘…전문가들 “효과 근거 부족” (koreadaily.com) https://www.koreadaily.com/article/20261208162307523
 - 흡연자 급성 신손상 위험 57%↑, 금연 8년 후 43% 감소 (medical-tribune.co.kr) http://www.medical-tribune.co.kr/news/articleView.html?idxno=216251
 - 메디톨드 연구소, 두피 케어 신제품 ‘레드카페인 헤어 앰플’ 9일 출시 (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081722188170511
@@ -42,9 +48,3 @@
 - 담배 피우면 급성 신손상 위험 57% 증가···금연 기간 길수록 감소 (doctorstimes.com) http://www.doctorstimes.com/news/articleView.html?idxno=241489
 - GLP-1·SGLT-2 계열 당뇨병 약물, 파킨슨병 진단 위험 낮은 것과 연관 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630279
 - 횡성군보건소, 어르신 14명 '바른 자세 운동 교실' 마무리…총 8회 운영 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3776421
-- 임신 간격 ‘이 기간’보다 짧은 여성…빈혈·조산 위험 껑충 (kormedi.com) https://kormedi.com/?p=2920116
-- 롯데복지·의료재단, 3년간 외국인 근로자 895명 '건강검진' 지원 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=569818
-- 연인에게, 당뇨병 사실 언제 고백할까? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/07/2026120702233.html
-- 닥터루템, ‘이시형 박사의 인생 마그네슘 영양제’ 누적 판매 1,000만 병... (isplus.com) https://isplus.com/article/view/isp202612080108
-- 출산의 고통과 맞먹는 요로결석…수분 섭취 줄면 빨간불 [윤지환 원장 ... (mediafine.co.kr) https://www.mediafine.co.kr/news/articleView.html?idxno=96546
-- 겨울철 심해지는 피부 가려움…단순 건조증과 피부질환 구분해야 (edu.donga.com) https://edu.donga.com/news/articleView.html?idxno=114328

@@ -1,118 +1,124 @@
 {
- "updated": "2026-12-09T09:23:05.081497+09:00",
+ "updated": "2026-12-09T09:30:23.307993+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 40,
+   "count": 45,
    "items": [
+    {
+     "title": "에스투더블유, AI 해킹에 맞서는 AI 개발…정찰부터 침투·검증까지 자율...",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305795",
+     "t": "2026-12-09T09:34:00+09:00",
+     "by": "financialpost.co.kr"
+    },
+    {
+     "title": "카드사·예탁원까지 뚫렸다...금융권 '전방위 해킹 ' 공포에 당국 대응 한...",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=569835",
+     "t": "2026-12-09T09:32:00+09:00",
+     "by": "joongangenews.com"
+    },
+    {
+     "title": "공장 CCTV 해킹 표적 급부상…카메라 공격 23.9% 차지",
+     "link": "https://www.thelec.kr/news/articleView.html?idxno=66545",
+     "t": "2026-12-09T09:28:00+09:00",
+     "by": "thelec.kr"
+    },
+    {
+     "title": "현대카드, 해킹 으로 가맹점주 개인정보 80여만건 유출",
+     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269579",
+     "t": "2026-12-09T09:26:00+09:00",
+     "by": "whitepaper.co.kr"
+    },
     {
      "title": "NHN, 페이코 해킹 여파에 장 초반 9% 급락",
      "link": "https://www.newsis.com/view/NISX20261209_0003901340",
      "t": "2026-12-09T09:23:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "NHN 급락 출발…페이코 해킹 여파",
-     "link": "https://www.mt.co.kr/stock/2026/12/09/2026120909151122845",
-     "t": "2026-12-09T09:16:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "LG엔솔에 이어 페이코·현대카드·예탁결제원까지... 해킹 공포에 휩싸인...",
-     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212771",
-     "t": "2026-12-09T09:16:00+09:00",
-     "by": "lcnews.co.kr"
-    },
-    {
-     "title": "\"AI가 암호 뚫을라\"… 앤트로픽, 클로드 암호 해킹 연구 막는다",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002920",
-     "t": "2026-12-09T09:16:00+09:00",
-     "by": "it.chosun.com"
-    },
-    {
-     "title": "NHN페이코 해킹 …탈퇴 회원도 안심 못 하나",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297021",
-     "t": "2026-12-09T09:02:00+09:00",
-     "by": "topstarnews.net"
     }
    ]
   },
   {
    "name": "유출",
-   "count": 40,
+   "count": 42,
    "items": [
+    {
+     "title": "현대카드, 가맹점주 80만명 정보 유출",
+     "link": "https://www.kukinews.com/article/view/kuk202612090015?mtm_campaign=naver",
+     "t": "2026-12-09T09:34:00+09:00",
+     "by": "kukinews.com"
+    },
+    {
+     "title": "현대카드, 가맹점주 80만명 개인정보 유출",
+     "link": "https://news.dealsitetv.com/articles/179817",
+     "t": "2026-12-09T09:32:00+09:00",
+     "by": "dealsitetv.com"
+    },
+    {
+     "title": "[특징주] NHN, 페이코 대규모 개인정보 유출 .. 10%대 '급락'",
+     "link": "https://www.g-enews.com/view.php?ud=20261209092458898644093b5d4e_1",
+     "t": "2026-12-09T09:30:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "현대카드, 해킹 으로 가맹점주 개인정보 80여만건 유출",
+     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269579",
+     "t": "2026-12-09T09:26:00+09:00",
+     "by": "whitepaper.co.kr"
+    },
     {
      "title": "NHN페이코 606만명 정보 유출 … 잇단 계열사 보안 사고에 그룹 내부통제...",
      "link": "https://www.job-post.co.kr/news/articleView.html?idxno=243968",
      "t": "2026-12-09T09:24:00+09:00",
      "by": "job-post.co.kr"
-    },
-    {
-     "title": "현대카드 가맹점주 개인정보 유출…약 80만건 정황",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55693",
-     "t": "2026-12-09T09:20:00+09:00",
-     "by": "koreareport.co.kr"
-    },
-    {
-     "title": "8월에 뚫린 영재학교, 12월에야 알았다…입시자료 유출 의혹까지",
-     "link": "https://news.jtbc.co.kr/article/NB12332048?influxDiv=NAVER",
-     "t": "2026-12-09T09:15:00+09:00",
-     "by": "jtbc.co.kr"
-    },
-    {
-     "title": "의료AI 에어스메디컬, 환자 27명 '검사 정보 ' 유출",
-     "link": "https://dailymedi.com/news/news_view.php?wr_id=943457",
-     "t": "2026-12-09T09:14:00+09:00",
-     "by": "dailymedi.com"
-    },
-    {
-     "title": "[특징주] 자회사 페이코 대규모 개인정보 유출 에…NHN, 7%대 급락",
-     "link": "https://biz.chosun.com/stock/stock_general/2026/12/09/CPKIGQQKSZAZNPKODWDS7VDPNA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-09T09:13:00+09:00",
-     "by": "biz.chosun.com"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 28,
+   "count": 30,
    "items": [
     {
-     "title": "S2W, AI 자율형 모의해킹 플랫폼 '아트라' 출시 …상시 보안 점검 체계 구...",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=305966",
-     "t": "2026-12-09T09:24:00+09:00",
-     "by": "widedaily.com"
+     "title": "S2W, AI 모의해킹 플랫폼 '아트라' 출시…상시 보안 점검",
+     "link": "https://www.etnews.com/20261209000070",
+     "t": "2026-12-09T09:34:00+09:00",
+     "by": "etnews.com"
     },
     {
-     "title": "NHN페이코 606만명 정보 유출 … 잇단 계열사 보안 사고에 그룹 내부통제...",
-     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=243968",
-     "t": "2026-12-09T09:24:00+09:00",
-     "by": "job-post.co.kr"
+     "title": "파수 AI , 문서 보안 솔루션에 양자내성암호 적용…2027년 초부터 순차 전...",
+     "link": "https://www.ajunews.com/view/20261209092222670",
+     "t": "2026-12-09T09:28:00+09:00",
+     "by": "ajunews.com"
     },
     {
-     "title": "파수 AI , 문서 보안에 양자내성암호 적용",
-     "link": "https://view.asiae.co.kr/article/2026120909163628668",
-     "t": "2026-12-09T09:16:00+09:00",
-     "by": "view.asiae.co.kr"
+     "title": "아우토크립트-로비고스, 로봇·모빌리티 보안 협력",
+     "link": "https://www.etnews.com/20261209000064",
+     "t": "2026-12-09T09:28:00+09:00",
+     "by": "etnews.com"
     },
     {
-     "title": "비트코인, 9주 연속 하락 '역대급 침체'... AI가 흔드는 가상화폐 보안",
-     "link": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80141",
-     "t": "2026-12-09T09:16:00+09:00",
-     "by": "hanyangeconomy.com"
+     "title": "파수 AI , 데이터 보안 솔루션에 '양자내성암호' 적용 앞당긴다",
+     "link": "https://www.newsis.com/view/NISX20261209_0003901348",
+     "t": "2026-12-09T09:27:00+09:00",
+     "by": "newsis.com"
     },
     {
-     "title": "NHN클라우드, 컴업 2026 참가… AI 스타트업에 인프라·보안 지원",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7197917",
-     "t": "2026-12-09T09:12:00+09:00",
-     "by": "weekly.hankooki.com"
+     "title": "파수 AI , 문서 보안에 양자내성암호 적용 앞당겨...내년초부터 전환",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721607",
+     "t": "2026-12-09T09:26:00+09:00",
+     "by": "digitaltoday.co.kr"
     }
    ]
   },
   {
    "name": "앤트로픽",
-   "count": 23,
+   "count": 20,
    "items": [
+    {
+     "title": "비트코인 흔든 AI…앤트로픽, 암호 해독 제동",
+     "link": "https://zdnet.co.kr/view/?no=20261209070027",
+     "t": "2026-12-09T09:31:00+09:00",
+     "by": "zdnet.co.kr"
+    },
     {
      "title": "\"AI가 암호 뚫을라\"… 앤트로픽, 클로드 암호 해킹 연구 막는다",
      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002920",
@@ -136,19 +142,25 @@
      "link": "https://www.tjb.co.kr/news05/bodo/view/id/107063",
      "t": "2026-12-09T08:42:00+09:00",
      "by": "tjb.co.kr"
-    },
-    {
-     "title": "앤트로픽, 비트코인 급락에 자사 AI모델 암호해독 활용 금지",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890033",
-     "t": "2026-12-09T08:38:00+09:00",
-     "by": "getnews.co.kr"
     }
    ]
   },
   {
    "name": "비트코인",
-   "count": 21,
+   "count": 20,
    "items": [
+    {
+     "title": "비트코인 바닥은 어디?…암호 기술 위협에 투심 위축",
+     "link": "https://www.nocutnews.co.kr/news/6619039?utm_source=naver&utm_medium=article&utm_campaign=20261209093159",
+     "t": "2026-12-09T09:32:00+09:00",
+     "by": "nocutnews.co.kr"
+    },
+    {
+     "title": "비트코인 흔든 AI…앤트로픽, 암호 해독 제동",
+     "link": "https://zdnet.co.kr/view/?no=20261209070027",
+     "t": "2026-12-09T09:31:00+09:00",
+     "by": "zdnet.co.kr"
+    },
     {
      "title": "비트코인, 9주 연속 하락 '역대급 침체'... AI가 흔드는 가상화폐 보안",
      "link": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80141",
@@ -166,54 +178,42 @@
      "link": "http://coinreaders.com/277186",
      "t": "2026-12-09T09:12:00+09:00",
      "by": "coinreaders.com"
-    },
-    {
-     "title": "비트코인, 4만7000달러대 횡보… 美 기준금리 결정 앞두고 경계감",
-     "link": "https://biz.chosun.com/stock/finance/2026/12/09/KH2EDVSI6JE67CXS4MC6G3J2HE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-09T09:02:00+09:00",
-     "by": "biz.chosun.com"
-    },
-    {
-     "title": "앤트로픽, 비트코인 추락에 '클로드' 암호 해독 금지",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107063",
-     "t": "2026-12-09T08:42:00+09:00",
-     "by": "tjb.co.kr"
     }
    ]
   },
   {
-   "name": "글로벌",
-   "count": 14,
+   "name": "대한항공 연말",
+   "count": 9,
    "items": [
     {
-     "title": "자본시장대전환위, 국제자문위원 3명 선임…글로벌 투자자 시각 제도화...",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=305969",
-     "t": "2026-12-09T09:24:00+09:00",
-     "by": "widedaily.com"
+     "title": "대한항공, 연말 지역사회 나눔 활동…아동 안전부터 환우 위로까지",
+     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329228",
+     "t": "2026-12-09T09:30:00+09:00",
+     "by": "pointdaily.co.kr"
     },
     {
-     "title": "업스테이지, '솔라 미니 4.5'로 글로벌 소형 AI 모델 경쟁력 입증",
-     "link": "https://www.datanet.co.kr/news/articleView.html?idxno=301042",
-     "t": "2026-12-09T09:22:00+09:00",
-     "by": "datanet.co.kr"
+     "title": "대한항공, 연말 나눔 활동…아동 실종방지 배지 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261209034200003?input=1195m",
+     "t": "2026-12-09T09:30:00+09:00",
+     "by": "yna.co.kr"
     },
     {
-     "title": "자본시장대전환위, 글로벌 투자 전문가 3명 영입…코리아 디스카운트 해...",
-     "link": "https://www.etoday.co.kr/news/view/2658624",
+     "title": "대한항공, 연말 사회공헌 활동 확대…아동 안전· 장애 인 복지 지원",
+     "link": "https://www.lawissue.co.kr/view.php?ud=20261209091736153367191f6c6e_12",
      "t": "2026-12-09T09:20:00+09:00",
-     "by": "etoday.co.kr"
+     "by": "lawissue.co.kr"
     },
     {
-     "title": "AI 로 증명사진부터 비즈니스 프로필까지…이스트에이드, 글로벌 구직자...",
-     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43105",
-     "t": "2026-12-09T09:06:00+09:00",
-     "by": "aitimes.kr"
+     "title": "“배지에 담은 안심, 노래에 담은 위로”…대한항공, 연말 이웃사랑 실...",
+     "link": "https://www.g-enews.com/view.php?ud=202612090910167436ea14faf6f5_1",
+     "t": "2026-12-09T09:14:00+09:00",
+     "by": "g-enews.com"
     },
     {
-     "title": "자본시장대전환위, 국제자문위원 3명 위촉…글로벌 투자자 의견 반영",
-     "link": "https://www.newsis.com/view/NISX20261209_0003901279",
-     "t": "2026-12-09T09:04:00+09:00",
-     "by": "newsis.com"
+     "title": "대한항공, 연말 맞아 사회공헌 전개…스마트 배지 800개 기부",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321809",
+     "t": "2026-12-09T09:10:00+09:00",
+     "by": "wolyo.co.kr"
     }
    ]
   }

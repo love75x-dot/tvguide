@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T09:23:05.081497+09:00",
+ "updated": "2026-12-09T09:30:23.307993+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -88,13 +88,19 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 28,
+   "count": 29,
    "angles": [
     "부작용",
     "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "\"LDL-C 목표·초기 혈압 조절 중요\"",
+     "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99453",
+     "t": "2026-12-09T09:32:00+09:00",
+     "by": "kmedinfo.co.kr"
+    },
     {
      "title": "[기고] 당뇨병·콩팥병 있다면 혈압 관리 는 ‘더 엄격하게’",
      "link": "https://www.seoul.co.kr/news/editOpinion/opinion/contribution/2026/12/09/20261209025001?wlog_tag3=naver",
@@ -118,12 +124,6 @@
      "link": "https://www.hankookilbo.com/news/article/A2026120709190000521?did=NA",
      "t": "2026-12-08T11:30:00+09:00",
      "by": "hankookilbo.com"
-    },
-    {
-     "title": "미역·다시마 먹으면 혈압 내려갈까⋯연구 8편 중 5편은 ‘그렇다’는데...",
-     "link": "https://kormedi.com/?p=2919991",
-     "t": "2026-12-07T18:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -645,6 +645,46 @@
    ]
   },
   {
+   "name": "폐암",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "\"폐암 5년 생존은 졸업장 아닌 새 출발\"…정기 CT로 사망 위험 34% 낮춰야...",
+     "link": "https://www.fnnews.com/news/202612090921167491",
+     "t": "2026-12-09T09:29:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "폐암 완치 판정 뒤에도 정기 CT…검사군 사망률 더 낮았다",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02191046645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-09T09:09:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "폐암 완치 후에도 정기 CT 검사받으면 사망 위험 34% 낮아",
+     "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99439",
+     "t": "2026-12-09T09:08:00+09:00",
+     "by": "kmedinfo.co.kr"
+    },
+    {
+     "title": "폐암 완치 5년 지났어도 CT 검사 필요…장기 생존자 관리 새 과제",
+     "link": "https://www.news1.kr/bio/welfare-medical/6380521",
+     "t": "2026-12-09T08:27:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "“고령 결핵 환자 증가 추세… 빠르게 잡고 확실히 치료해야, 폐암 막는...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401670.html",
+     "t": "2026-12-07T08:01:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "홍삼",
    "kind": "영양제",
    "count": 5,
@@ -748,40 +788,6 @@
      "link": "http://www.inews24.com/view/2034819",
      "t": "2026-12-07T18:14:00+09:00",
      "by": "inews24.com"
-    }
-   ]
-  },
-  {
-   "name": "폐암",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "폐암 완치 판정 뒤에도 정기 CT…검사군 사망률 더 낮았다",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02191046645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-09T09:09:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "폐암 완치 후에도 정기 CT 검사받으면 사망 위험 34% 낮아",
-     "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99439",
-     "t": "2026-12-09T09:08:00+09:00",
-     "by": "kmedinfo.co.kr"
-    },
-    {
-     "title": "폐암 완치 5년 지났어도 CT 검사 필요…장기 생존자 관리 새 과제",
-     "link": "https://www.news1.kr/bio/welfare-medical/6380521",
-     "t": "2026-12-09T08:27:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "“고령 결핵 환자 증가 추세… 빠르게 잡고 확실히 치료해야, 폐암 막는...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120401670.html",
-     "t": "2026-12-07T08:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09T09:23:05.081497+09:00",
+ "updated": "2026-12-09T09:30:23.307993+09:00",
  "hot": [
   {
    "name": "싼타페",
-   "count": 42,
-   "prev": 15,
+   "count": 50,
+   "prev": 16,
    "rise": 5,
    "moto": false,
    "why": [
@@ -52,6 +52,14 @@
    ]
   },
   {
+   "name": "아반떼",
+   "count": 4,
+   "prev": 6,
+   "rise": -4,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "스포티지",
    "count": 4,
    "prev": 0,
@@ -76,18 +84,10 @@
    "why": []
   },
   {
-   "name": "아반떼",
-   "count": 3,
-   "prev": 6,
-   "rise": -4,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "타스만",
+   "name": "카이엔",
    "count": 2,
    "prev": 0,
-   "rise": -2,
+   "rise": 11,
    "moto": false,
    "why": []
   }

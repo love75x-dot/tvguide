@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-09 09:23 (한국 시간)
+갱신: 2026-12-09 09:30 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 김광규, 송도 50평 떠나 연희동 입성…인테리어 싹 뜯어고쳤다 (기사 1건) https://news.nate.com/view/20261208n28297
 - [속보] 뉴진스 새 앨범, 민지·하니 없다···해린·혜인 둘만 (기사 7건) https://news.nate.com/view/20261208n18869
@@ -23,11 +23,17 @@
 - "아줌마가 길 막아줄게" 성범죄 위기 중학생 구한 여배우…20년만 미담... (기사 1건) https://news.nate.com/view/20261209n02800
 
 ## 최근 연예 기사
+- ‘각성’ 이준혁, 입시지옥에 빠진 아이들 구한다…사제 히어로의 등장 (데일리안) https://news.google.com/rss/articles/CBMiowJBVV95cUxPXzBhU3ZyZDNzSUFxWm9WOERLdzNPVWlaaGNrS3VMSFRBcUotYzQtTUp3Zm1hTGcya2tUYzlod1V0eks0WmtPR1JoS0Nla3BRR29WV3dvUEhZR21vMTVySWtsT0hWUXczU1FvS0Z5cEU5MWZ6WVdWS2RtUXFvM2ctOWlhVEhtYkpIN2F2RHZlbWdsZG9sV3JNd0RuMkRZcy0wLUZ4RzUzdzNxN3ZfY2pYOVZPZ2d5dVRwbHptRW53eEhGbFRTOUFDQ2pQSHFldzJrSERrbFlLOXYxY2RhWTA1Wk92dlV3WGFmLV9rSXNjYTlKUERIMlpHNXpuX0hfc0pkdmZrMHM1cWdQUmpqLTFlTFgzTkhoLW16NG1MYzdydEl6VEE?oc=5
+- 송강호·이민호, 산골 형제로 만난다…‘허깨비’서 첫 연기 호흡 (데일리안) https://news.google.com/rss/articles/CBMiU0FVX3lxTE53WXh1NnQyLUZpTEI4VGt5V0VhanVqSGJxdzlrQzV4b1I3VVlJd0hGMmR4akhTUHJ5bGJ0VG9fcml1QTVDUm1vWXl5anpZdndFb0lZ?oc=5
+- 이도현, 전역 후 차기작만 네 편..임지연과 공개 열애 마침표 속 '열일'[스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1Ya3dldkxVd1p6VG5vcU9YUEg1VXU3UXQwUUZ1WGlzSThSeC1QaTE2N1AzOU5jY1o5ODdmNGVCN3ZBWXNBRnRiRkxEcTRnU0ZFV1JVRzlELV9wMS1xSTl0U2ZaMGNEdWx0RFR3aEo5ZzJvUDQ?oc=5
+- ‘굿파트너2’ 김지상은 활동 중단, 배우 지승현은 쉼 없는 행보! (아시아뉴스통신) https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qcGNTeTg3endoWV94Tkhsa1U0ZTVfZFRKR3pjbFhjWnFITzlfcmRpYzl2LTIyNmZTY3g2RWQ4ODZPaFcxQ2Q0WUU4N3NXdEIwTmF3TkZzdVlkaThh?oc=5
+- 이도현, 결별 아픔 딛고 본업 컴백...4년만 안방 복귀작 '파괴지황' [공식] (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tMnJJWlRCbjRQNUYxZ1JIV01fdVduR3U1b3hJOVR2TkJnVF9XVW1JMnBjbExwbEVBalZlYjZqVm5ad052WWh1Vl80MnYwNHJCYXRxUQ?oc=5
 - SM 스크림 레코즈, 12일 성수동서 연말 파티 개최…8시간 무료 공연 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DdjFwYXhSSzdmdHJSczlaenJHZWJBOF9ocWlNVkxnbUR6MmctTE9TNW1YdlNMdm5BUFI2NFREOVVNelcwbDRZdUhOWXQ5R2h6S2ttRF9DY0VjYi1rcE5LRXNNN1BZZw?oc=5
 - 이도현, 조폭 출신 형사 된다…MBC 새 드라마 ‘파괴지황’ 캐스팅 (스포츠서울) https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zNzlQMGlDSEtjTFFXakFFSERINlZSN1d6YmdxUGZWbFNxTFRjeTdTcXVLdmlEbndkU0dsaHp6ckZQR3Jxa3FGMnVBUF9pVzBHV3dkcXRNeW4?oc=5
 - 이도현, 비밀 간직한 형사로 변신…2027년 MBC 안방극장 복귀 (‘파괴지황’) (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xVXNWUnNWbUd2RzBDQmUxMVktaW5kTWF2NjJRdnJEc1p2THlicmROWjZpNC1iMmt1Zm94YmVLaENqWEdLcUFXWHotdklQa0R3SXlvZk1HcDh3aHcwcFVnc0NZQQ?oc=5
 - "귓속말하고 스킨십"..김유정·김혜윤, 반전 친분의 연결고리는 친언니[Oh!쎈 이슈] (미주중앙일보) https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PdTVIcEpRWllUVFA1Q1pNZFU0cTg1THE4OXZ4RWZObWpRSjdsY3JWS3V6eW5ESWdsWlFvQWVNN2dndE5ld19RY3FWcmJuMkRla0c3QUxYUXVWVThWaEt3b2hn?oc=5
-- ‘AAA 3관왕’ 장원영, 무대 뒤 모습 공개 (스페셜타임스) https://news.google.com/rss/articles/CBMickFVX3lxTE5MdEtpVmszSTRBb2hDcFZtQlpUMHQwTHhPZUJmV3N0bzMtUGdWbjU2d1dja201SkxsdUNwV2dfRmI5VnpfLUNDbUk1SFJqYU40TExhZjM4eUpHT0lRWmRmZFN6dEVpTXNPaExFZm5neXdxQQ?oc=5
+- ‘AAA 3관왕’ 장원영, 무대 뒤 모습 공개 (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTE93Z0ZvX1dLTzJfS0QyQzYyLXFrNDNmZjd0SHRwMEVpLW5Vc3cwdUFWU24wMHhEOVJERkVqeEpsQXZCSTJuZDMzRU1uTWNRekYzYjYzaDk5SjRuZWREUDJNUDEzTFlCN3ljX1dUWmRzTXE4QmM?oc=5
+- 뉴진스 민지, 드라마 '서울예전'으로 연기 데뷔?… 어도어 "결정된 작품 없어" (한국일보) https://news.google.com/rss/articles/CBMibkFVX3lxTFBsNjVTeDFTaVcxelRmc3hnSE4xZzNqeXNYenZhMldudWNvU2dVZjVTTTVFRkdzLUVxY1dTZW1PS25NUVhnRzBSZGsxMWxZZEZ0QUFxam4wMnN1ZHhXODdyczdYcFNMVXpqR2o5OXZn0gFzQVVfeXFMUHRNZzlsalR6VE5Ebmt0VURSckpHc3Q3R2lrN3hrUlBBdHMxMktJaHhpZlFmdUI5LUxXYzNubHgxcTFnaE5YYlhUazA1Y0xuWjFmemJ5d0wtdDV5bElLQXYwZGVCX3RrWFM2VmlfV1FHVUc4Zw?oc=5
 - LG전자, 한·일 연애 예능 '스위치 룸' LG채널서 선공개 (글로벌이코노믹) https://news.google.com/rss/articles/CBMihAFBVV95cUxNQTFySFhUYXdVRDhpdUx6NnEwWXJkek44WFJ2WDR4QmlQZ0hNRjNUTElOLUFxQU0yLTFmM09UNGEwSEVyamhJNnJLcDFfd3lWRXpEN1lEVXh3SDdTT0lrTXRTTUpZQmRzTmtuR1JibTAtVjZtN2VUbHVhSU5KbnY0ZXM1djY?oc=5
 - 임영웅, 트로트 가수 브랜드지수 1위…박지현·김용빈 나란히 TOP3 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWTkV0S1F5ZldzcE4ybDlvNy05U2Y2b0V1TW9OUU5rTXR2aFRiQ0hKeWxJR1dzbVpiUmVneXpZdU4xdTVWT1R4aWRqVjRNTk00cldZS1FOMWFidzA2VzFaYUFwNVMwQQ?oc=5
 - 캣츠아이, 4만명 규모 독일 야외 공연장 입성…내년 8월 단독 콘서트 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VMjFpU3VtMzZvbHR3N3pSOVBBeGlfVC01U2tWY2pmX1hVUEl0NDZ6eVRISFhLbUdCVTh0WGVmVXA4RkJvdm5mR3BtZnNlNFdKV09FWUdXNWE5QllQVDFLeHNrQjN3UQ?oc=5
@@ -36,6 +42,7 @@
 - 고현정, 15년 만 예능 MC 복귀에 뜬금 표절 의혹…유사성 제기 작가 "이건 아니죠" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPMmtFWDNkUWh3OHBYRkxIVVFRYmlEb3BfeG44dTRUYmVGemc1UUk4a1Z4MzBWd2tJTnludDhSdlBheVNGb0JjSkw3S3haYmJQazhMQk5HMW9qemlBYVgwT3g3eFVscXRLY0I0UHdYWmx3TUVsWGkxVkNvYklnZWNEaWNIcG4?oc=5
 - ‘결별’ 임지연 이어 이도현도 작품으로 아픔 잊는다‥‘파괴지황’ 내년 방영 (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZM0RXay1hY3c5aHVFUXhReWtJTmYzNTBJdGhSdFFaZnROOGNiSTZna3d2cXI4aVczVmp0U0UtZi1Lc0Frb3BMRnZDSVZSVzFjWjFlclNrcEVKT0E3and3QkVnenVUc1Y5?oc=5
 - 김민정, 기세중과 결혼 소감 발표…"사이좋은 단짝으로 살아가겠다" (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTE9nVVV0clgxbnVoUHExOU5BNk5iVC12UmN5N2gxc043TmpjaDhkWWZudDF6cGVnZE1oVjF0cUdQbTBEeVZSVkxqUU8tOThhODg1RlJtXzBQaDVCdUhwanRFeHJaN0tfYUxhekdGQmZOUkx0VTg?oc=5
+- 엘루이, 자작곡 NPC로 컴백 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mc0tDTlNBekoxNnZvU1JjeW13Q0ExX3p4OEJ6cUhZdGpuLWcxQXNUYlNUWWdBUlV5ajR3eGV5Q0JydUlTVVBobWVhNkNPWU5FYXRrWnd0MnVjaFUtanV6OTBydTc?oc=5
 - 오윤아, 이혼 11년만 재혼 후 기쁜 소식..'금지된 여자'로 본업 복귀 "아이 놓치고 싶지 않은 인물" (스타뉴스) https://news.google.com/rss/articles/CBMiggFBVV95cUxQS1dFcnNQNEhuT2F4Z3RmS0U1c3pPdVM5cEIxU1J5VlB0Q0d1UEt4TFU1aUtKc0NyY1BUb0ZURlFEeWFWTUFKcXVRaloyU1JpeUo1cDZuN2lCMXdRN2UyQzFkN3BYdVpZaWFiOFdOWmFVTXd2c2tBNWhTenNuRlRjM2tn?oc=5
 - 브라이언 체이스·박재범·디모렉스 뭉쳤다…'BEST WORST' 오늘(9일) 발매 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zaTI4TC1BY0pJOXJlcGRObFZpdXpPTjM0cTh3T2txVk9CNGtHNmZHUlBjNUlIbWlDbUVhWGNqb3JGNXBjb3pqanFUb0t6ODBIcklwa2lYVG42X1FiSy1QLWNHT3FiUQ?oc=5
 - '리트 만점자' 만났던 백지연…"인터뷰하다 보면 거짓말 드러나" > 연예뉴스 (SeattleN) https://news.google.com/rss/articles/CBMicEFVX3lxTE1vX1htMXhnbFlOXzZpRnZYaGExbklmR1ZpM0RQc1dxTlh4VEdLY0l5c20zM3dTb2tZMjdQV0FRdUZkdkE3TXNNWjFxSEJrcl9pM3cyRWhxWFVYY2VkRlpsOEl5bnlIeVh6Z21RejRUQ0I?oc=5
@@ -46,10 +53,3 @@
 - '살림남' 김남일·김보민 부부 '19금 스킨십'..."가족예능이 이래도 돼?" [어떻게 생각하세요] (파이낸셜뉴스) https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lbUhZNmZlTzlLckgyblBQTXI4Nmk4R1N4eWhUZG4zOWVkVnhTeVlRRlBGc1NFUHJ5ZUh5S2lSVVI5eFdOT1ZpbHJBSEx1SXl4SVQtaGVYOGZuZw?oc=5
 - 에반·알디원·넥스지 총출동…'쇼챔피언' 하반기 결산 어워즈 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CcHloVFV6aFUya3BBQ0JUZ1BMRHVfdVhWclBLSVozeDVheHQwQjNJc2tPRDhxczkxeFluNjJ0Z1hWSnRmdWwxOEllc1dpUW8wbTU3RjlCZjh5QV9TZXBIZmh4M2c5QQ?oc=5
 - 15년 명맥 이은 K팝 장수 유닛…슈퍼주니어-D&E, 내년 1월 4일 컴백 (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTFAzX2FHSVo4dkFPMXBReXR5YTJzMllUZURYQjFiQnhPNjR2dEtzTzBkT29WdV94MVRDQW1OSFVzdExEem5aRGZwalVFcUpRNExrQlVWaTNfdUdINUljbVozWG83a0VKLWZEd3A4Qkx3?oc=5
-- 김혜수, 촬영 없는 날도 두 달 내내 출근... “‘시그널’ 현장 놓치고 싶지 않았다” (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GalJHb2Z5d280eGxtYXFvc0pLbDF3ZUEwamltai12WkVOMHVtcE4zTjJXOFhOMDRvRnY5M29pVTdFQzNSRUM2bVd6bWk0eVZ3Z3BEUkxGZ045T28?oc=5
-- "시크한 카리스마" 차승원-김도훈, 드라마 '은퇴요원+관리팀' (KBS연예) https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QSXhLQlRrRllNQW1ncFdLdFNrRjhXV1F2c0lhaXJ3T2liWnRkR3cxX243bjFJeGVsS2xkcG85cjgyX05kbF9jMXhHUlVoa2xJd09xM1JwcE53TnZ2b2c?oc=5
-- 이도현·전소니, MBC '파괴지황' 출연 확정...형사 콤비 결성 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFAweG5hSngxM083TlR4VUFXanNJZG1yVXJKNjk2dzNIMUtKLUcybFVBVXZPaS1TX1dNRXBMdVJEbnFXLVY4NHdLcWpEZ0J6NnQwRE03REY4aXFTbVRiNlRQbHcydHNGUQ?oc=5
-- 뉴진스 민지, 배우 데뷔작부터 주연 맡는다…‘응답하라’ 작가와 호흡 (세계일보) https://news.google.com/rss/articles/CBMia0FVX3lxTE5QQkRiWlBSRUtoOWpYRGNqRmVVaS1LZjVOQlBGM21pX0VCUGFoazdZNjRKb0RydHFLTzNmRVJ5VWpVaVJsN0FHdW1fVFZFTV9uUk5LRVFYMmREQmRTcXpHeGNJekhvd0lDdzQ0?oc=5
-- 김지상 인생은 `빨간 불`, 지승현 커리어는 `파란 불` (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE02SjQ3NFA5SFdFaDJGVHA0dFNJYVg2d0pWZlpQR2FoMERnaFV5aExSX1pkUnpZSjlFWjRBM0lyNWduWl9wbDNfSHd1NXozZFI3dVE2NjJTZnFzOGpaa3IyX1o4UGlkUQ?oc=5
-- 러블리즈 진, 결혼 발표 4일 만에 사과…"특정 인물 비하 의도 NO" (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rdTA2VnJVako1enA3d3M4ank5UW5IOWtXRDI0SC1JNS1sSTFvdGV4cXlXSzJObEVrU3FRZ1hJU3hjMzBRQ2x6ZTBsRnNhREFOVzR4aE0zTDdPMkpV0gFXQVVfeXFMTkJmN1pHYUZXN1ZTRm1udDBzdGQ3ODNXa3dLbUQ5SFpoRUtLZURfSTFCWDJJVjNnS1dZc0ZwZm5oTDhZcS1tWDI1cjNGX2xaX19iRHdENDVN?oc=5
-- '스타일 워즈', 오늘(9일) 최종 우승자 공개 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fY283UFBlMTd2QWJYazlwSlhtTTBscEwybWN6Zm1OYkpncUctcFM0SlB4WVdCZmpOZENobURUSGhmNklMRUlhY1hhSmhCU0d1SDZnYWw2Rk43MEtDU1h0bUtGdUdZdw?oc=5

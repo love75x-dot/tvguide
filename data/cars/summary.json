@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09T11:08:29.778540+09:00",
+ "updated": "2026-12-09T11:31:26.877399+09:00",
  "hot": [
   {
    "name": "싼타페",
    "count": 93,
-   "prev": 19,
+   "prev": 20,
    "rise": 5,
    "moto": false,
    "why": [
@@ -42,6 +42,14 @@
    ]
   },
   {
+   "name": "넥쏘",
+   "count": 5,
+   "prev": 0,
+   "rise": -3,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "투싼",
    "count": 5,
    "prev": 0,
@@ -50,14 +58,6 @@
    "why": [
     "판매 1위"
    ]
-  },
-  {
-   "name": "넥쏘",
-   "count": 4,
-   "prev": 0,
-   "rise": -3,
-   "moto": false,
-   "why": []
   },
   {
    "name": "스포티지",
@@ -76,20 +76,22 @@
    "why": []
   },
   {
-   "name": "팰리세이드",
-   "count": 3,
-   "prev": 2,
-   "rise": -4,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "렉스턴",
    "count": 3,
    "prev": 2,
    "rise": -6,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "카이엔",
+   "count": 2,
+   "prev": 0,
+   "rise": 11,
+   "moto": false,
+   "why": [
+    "출시"
+   ]
   }
  ],
  "calendar": [
@@ -123,6 +125,14 @@
    "date": "2026-12-08",
    "title": "BMW 코리아, 8년 만에 완전변경 프리미엄 SAV '더 뉴 X5' 국내 출시",
    "link": "https://www.imaeil.com/page/view/2026120810360863353",
+   "moto": false
+  },
+  {
+   "name": "카이엔",
+   "status": "out",
+   "date": "2026-12-09",
+   "title": "포르쉐, 팔리는 차 10대 중 4대가 '전기 카이엔'… 출시 48일 만에 626대 ...",
+   "link": "https://www.widedaily.com/news/articleView.html?idxno=306031",
    "moto": false
   }
  ]

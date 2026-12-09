@@ -1,38 +1,38 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-09 11:08 (한국 시간)
+갱신: 2026-12-09 11:31 (한국 시간)
 ## 지금 자동차 이슈
-1. **싼타페** (언론사 74곳)
+1. **싼타페** (언론사 75곳)
+   - 3년 만에 얼굴 바꾼 싼타페… 현대 차, 'H-엣지 라이팅'에 플레오스 커넥... https://www.industrynews.co.kr/news/articleView.html?idxno=91128
    - 현대차, 중형 SUV '더 뉴 싼타페' 내·외장 디자인 최초 공개 https://www.businesspost.co.kr/BP?command=article_view&num=454027
    - '더 뉴 싼타페' 디자인 첫 공개... 'H-엣지 라이팅' 전·후면 장착 https://www.ilovepc.co.kr/news/articleView.html?idxno=61622
-   - [WITH CAR] "실루엣은 그대로, 디자인은 새롭게"… 현대 차, '더 뉴 싼타페... http://www.iminju.net/news/articleView.html?idxno=173794
-2. **자율주행 트레일러** (언론사 18곳)
+2. **자율주행 트레일러** (언론사 19곳)
+   - 롯데글로벌로지스, 마스오토와 ' 자율주행 트레일러' 화물운송 시동 http://www.efnews.co.kr/news/articleView.html?idxno=134646
    - 롯데글로벌로지스, 물류업계 최초로 자율주행 트레일러 화물운송 시작 https://www.businesspost.co.kr/BP?command=article_view&num=454026
    - 롯데글로벌로지스, 마스오토와 자율주행 트레일러 화물운송 개시 http://www.newsdream.kr/news/articleView.html?idxno=123964
-   - 박일수 마스오토 대표 " 자율주행 트레일러 상업 운송 시작…20조 시장 잡... https://www.hankyung.com/article/202612086631i
-3. **로봇** (언론사 28곳)
-   - LG유플러스, 6G 미래 서비스 선보여…로봇·가전 연결 기술 전시 https://www.thepowernews.co.kr/view.php?ud=202612091103473595de3f0aa1be_7
-   - SKT, 6G 전시서 AI 기지국 기술 공개…로봇 제어·드론 감지 시연 https://www.thepowernews.co.kr/view.php?ud=202612091100462137de3f0aa1be_7
-   - 아마존, 배송 로봇 실증 재개…계단 오르는 4족 보행 로봇 시험 https://www.irobotnews.com/news/articleView.html?idxno=50019
-4. **6G** (언론사 28곳)
-   - LG유플러스, 6G 미래 서비스 선보여…로봇·가전 연결 기술 전시 https://www.thepowernews.co.kr/view.php?ud=202612091103473595de3f0aa1be_7
-   - 배경훈, 글로벌 기업에 韓 6G 투자 요청…삼성·엔비디아·통신 3사 협력 https://www.joongangenews.com/news/articleView.html?idxno=569877
-   - SKT, 6G 전시서 AI 기지국 기술 공개…로봇 제어·드론 감지 시연 https://www.thepowernews.co.kr/view.php?ud=202612091100462137de3f0aa1be_7
-5. **반도체** (언론사 18곳)
+3. **6G** (언론사 36곳)
+   - KT, 전국 3500여개 통신국사 AI 연산 거점으로…6G 네트워크 청사진 공개 http://www.kdfnews.com/news/articleView.html?idxno=192006
+   - 통신국사가 AI 연산기지로…KT, 로봇 움직이고 드론 감지하는 6G 기술 공... https://www.industrynews.co.kr/news/articleView.html?idxno=91133
+   - LG유플러스, '6G 비전 페스트' 참가... AI가 통신망 관리하는 자율 운영... https://www.hinews.co.kr/view.php?ud=2026120911245529249284fa285d_48
+4. **로봇** (언론사 30곳)
+   - 현대차 , 해외 생산 확대 속 울산공장 로봇 투자 시험대 https://www.sisajournal-e.com/news/articleView.html?idxno=425658
+   - 통신국사가 AI 연산기지로…KT, 로봇 움직이고 드론 감지하는 6G 기술 공... https://www.industrynews.co.kr/news/articleView.html?idxno=91133
+   - 현대오토에버, AI 인프라·로봇 성장 기대에 6% 상승 [종목 NOW] https://www.fnnews.com/news/202612091022330046
+5. **반도체** (언론사 19곳)
+   - 최종현학술원 "AI 반도체 경쟁 핵심, 속도보다 통합 시스템 구축" https://www.econovill.com/news/articleView.html?idxno=760126
    - "좋은 칩만으론 부족하다"…최종현학술원, 한국 AI 반도체 시스템 경쟁... http://www.sisacast.kr/news/articleView.html?idxno=102947
    - [포커스] 반도체 호황에 3분기 성장률 1.1% 신장…민간소비는 뒷걸음 https://www.startuptoday.co.kr/news/articleView.html?idxno=821314
-   - “韓 AI 반도체, 선수는 있지만 팀이 없다”…전문가들 ‘시스템 경쟁’... https://www.sedaily.com/article/20124559?ref=naver
-6. **모빌리티** (언론사 14곳)
-   - 차봇, ‘차봇 3.0’ 선포…데이터 기반 AI 모빌리티 기업 전환 https://biz.chosun.com/it-science/ict/2026/12/09/6AOMFKY5FFCCBO7LV2XSIWB3HM/?utm_source=naver&utm_medium=original&utm_campaign=biz
-   - 차봇, 새 BI와 함께 '차봇 3.0' 선포…AI 모빌리티 기업 전환 https://www.epnc.co.kr/news/articleView.html?idxno=410943
-   - 100만 운전자 데이터에 AI 접목…차봇, 모빌리티 플랫폼 진화 https://www.fnnews.com/news/202612090959340544
+6. **현대차** (언론사 17곳)
+   - 현대차 ·기아 74만 원·65만 원…퀘벡 신차 딜러 수수료 반환 소송 피소 https://www.g-enews.com/view.php?ud=202612091122234455fbbec65dfb_1
+   - 현대차 , 해외 생산 확대 속 울산공장 로봇 투자 시험대 https://www.sisajournal-e.com/news/articleView.html?idxno=425658
+   - 현대차, 중형 SUV '더 뉴 싼타페' 내·외장 디자인 최초 공개 https://www.businesspost.co.kr/BP?command=article_view&num=454027
 
 ## 지금 화제인 차
 - **싼타페** 기사 93건 · 출시
 - **X5** 기사 15건 · 출시
 - **쏘렌토** 기사 6건 · 판매 1위
 - **모델 Y** 기사 6건 · 판매 1위
+- **넥쏘** 기사 5건
 - **투싼** 기사 5건 · 판매 1위
-- **넥쏘** 기사 4건
 - **스포티지** 기사 4건
 - **아반떼** 기사 3건
 
@@ -41,6 +41,7 @@
 - GV90: out 2026-12-03 — 무뇨스 현대 차 사장 “GV90 초기 반응 놀라워…미국 등 해외 시장 출시 ...
 - 싼타페: out 2026-12-07 — [ 신차 공개] BMW ‘더 뉴 X5’ 국내 출시 ·현대차 ‘더 뉴 싼타페’ 티저...
 - X5: out 2026-12-08 — BMW 코리아, 8년 만에 완전변경 프리미엄 SAV '더 뉴 X5' 국내 출시
+- 카이엔: out 2026-12-09 — 포르쉐, 팔리는 차 10대 중 4대가 '전기 카이엔'… 출시 48일 만에 626대 ...
 
 ## 지금 오토바이 이슈
 1. **오토바** (언론사 28곳)
@@ -51,77 +52,77 @@
    - LGD, 세계 최초 '차량용 슬라이더블 OLED' 대한민국 기술대상 수상 https://www.shinailbo.co.kr/news/articleView.html?idxno=5093034
    - LG디스플레이, 자율주행 시대 겨냥한 ‘슬라이더블 OLED’ 기술력 인정... https://www.dizzotv.com/site/data/html_dir/2026/12/09/2026120980059.html
    - LG디스플레이, 세계 첫 차량용 슬라이더블 OLED로 대한민국 기술대상 수... https://www.nextdaily.co.kr/news/articleView.html?idxno=255832
-3. **배달 라이더** (언론사 3곳)
+3. **배달 라이더** (언론사 5곳)
+   - HR그룹, 쿠팡CLS·쿠팡택배 현장 경험 접목해 배달 라이더 시장 진출 https://www.gukjenews.com/news/articleView.html?idxno=3776675
+   - 쿠팡CLS 협력사 HR그룹, 쿠팡택배 운영 경험 넘어 배달 라이더 사업 확장 http://www.segyebiz.com/newsView/20261209507375?OutUrl=naver
    - 쿠팡CLS 파트너사 HR그룹, 쿠팡택배 이어 배달 라이더 사업 진출…운영... https://www.mediafine.co.kr/news/articleView.html?idxno=96568
-   - HR그룹, 배달 라이더 채널 ‘에이치알 라이더’ 개설… 운영 지역 확대 https://www.sentv.co.kr/article/view/sentv202612080196
-   - 쿠팡CLS 파트너사 HR그룹, 택배 이어 배달 라이더 사업 진출 https://www.dailian.co.kr/news/view/1724658/?sc=Naver
 
 ## 지금 IT 이슈
-1. **유출** (언론사 51곳)
-   - 현대카드, 가맹점주 80만명 개인정보 유출 정황…당국 신고 https://sateconomy.co.kr/news/view/1065576721579125
-   - NHN페이코, 신분증 사본까지 탈탈 털렸다…606만 회원 정보 유출 '날벼락... http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/09/2026120980064.html
-   - 과기부 영재학교, 재학생 해킹 4개월 몰랐다…시험지 유출 의혹까지 https://www.ikbc.co.kr/article/view/kbc202612090023
-2. **삼성전자** (언론사 41곳)
-   - 삼성전자, SKT·KT와 석유화학 공장·조선소 AI RAN 구축·피지컬 AI 실증 https://www.womentimes.co.kr/news/articleView.html?idxno=108658
-   - 순찰부터 정밀 용접까지… 삼성전자, 피지컬 AI 실증 https://www.newsmap.co.kr/news/articleView.html?idxno=6521
-   - 삼성전자, SKT·KT와 피지컬 AI 실증…공장 순찰·조선소 용접 로봇 연결 https://www.thepowernews.co.kr/view.php?ud=20261209105910621de3f0aa1be_7
-3. **해킹** (언론사 49곳)
-   - S2W, 스스로 취약점 찾는 모의 해킹 플랫폼 ‘아트라’ 공개 https://biz.chosun.com/it-science/ict/2026/12/09/M2QN434FBZG7FNGXC74QMJVJHY/?utm_source=naver&utm_medium=original&utm_campaign=biz
-   - 네슬레, 킷캣 초콜릿 대량 절도에 이어 이번에는 직원 정보 해킹 피해 https://www.fnnews.com/news/202612091031485605
-   - [사설]국가 AI 데이터센터 해킹 , 보안 없는 인프라 확충은 위험하다 https://view.asiae.co.kr/article/2026120910061138924
-4. **보안** (언론사 27곳)
-   - [컬럼] OT 보안 "볼 수 있어야 보호할 수 있다" https://www.datanet.co.kr/news/articleView.html?idxno=301064
-   - 해수부, 10일 ‘전국 항만 합동 보안 훈련 세미나’…UPA 최우수상 https://www.dailian.co.kr/news/view/1724856/?sc=Naver
-   - 해수부, 항만 합동 보안 훈련 세미나 개최…UPA 우수사례 최우수상 https://www.ajunews.com/view/20261209100416945
-5. **통신** (언론사 23곳)
+1. **삼성전자** (언론사 42곳)
+   - 삼성전자, 美 모덱서스 19조 인수…하만 넘은 역대 최대 M&A https://www.econovill.com/news/articleView.html?idxno=760129
+   - 삼성전자, AI 기반 네트워크 활용해 석유화학·조선소 현장서 피지컬 AI... https://www.businesspost.co.kr/BP?command=article_view&num=454050
+   - 노태문의 승부수…AI 공조시장 품고 내년 로보틱스 빅딜 기대 [삼성전자... https://biz.heraldcorp.com/article/10963775?ref=naver
+2. **유출** (언론사 47곳)
+   - 금융권, 가맹점주 개인정보 유출 ·기아 차량 이용고객 대상 프로모션 진... https://www.wsobi.com/news/articleView.html?idxno=400309
+   - NHN페이코, 회원·가맹점 606만명 개인정보 유출 …당국 중징계 및 보안 ... https://www.widedaily.com/news/articleView.html?idxno=306017
+   - 현대카드, 가맹점주 80만명 개인정보 유출 정황…성명·주소·계좌번호... https://zdnet.co.kr/view/?no=20261209105426
+3. **해킹** (언론사 45곳)
+   - AI 해킹 위협에 초비상…‘D-7’ 모두의 AI , 보안 총력전 https://biz.heraldcorp.com/article/10963421?ref=naver
+   - LG CNS 해킹 정황 포착은 'VDI 관리 서버'…계열사 확산 촉각 https://news.ifm.kr/news/articleView.html?idxno=486776
+   - NHN클라우드 해킹 에…고객사 ‘연쇄 경고등’ https://biz.heraldcorp.com/article/10963818?ref=naver
+4. **보안** (언론사 30곳)
+   - 다날, 연세대 정종문 교수 연구팀과 AIㆍ양자 보안 기술 협력 https://www.etoday.co.kr/news/view/2658760
+   - AI 해킹 위협에 초비상…‘D-7’ 모두의 AI , 보안 총력전 https://biz.heraldcorp.com/article/10963421?ref=naver
+   - 파수 AI , 양자 보안 위협에 선제 대응…제품군 확대 추진 http://www.hansbiz.co.kr/news/articleView.html?idxno=891955
+5. **통신** (언론사 18곳)
+   - LG유플러스, '6G 비전 페스트' 참가... AI가 통신 망 관리하는 자율 운영... https://www.hinews.co.kr/view.php?ud=2026120911245529249284fa285d_48
+   - 통신 3사, '6G 비전 페스트 2026' 참가…피지컬 AI 받칠 차세대 네트워크... https://www.newsworks.co.kr/news/articleView.html?idxno=906052
    - 통신 3사, AI 입힌 6G 기술 공개…미래 네트워크 청사진 제시 https://news.tf.co.kr/read/economy/2398658.htm
-   - LG유플러스, AI· 통신 융합한 6G 미래 공개…로봇이 택배 나르고 통신 망... https://www.eroun.net/news/articleView.html?idxno=98242
-   - 삼성전자, AI 통신 망으로 로봇 실증…공장 순찰·용접 수행 http://www.newstomato.com/ReadNews.aspx?no=1323529&inflow=N
-6. **반도체** (언론사 15곳)
-   - 정부, 반도체·이차전지·AIDC 등 16.4조원 현장대기 프로젝트 신속 가동 https://www.mtnews.net/news/articleView.html?idxno=26777
-   - 미 국방수권법 합의안에 대중 반도체 수출통제 3법 모두 담겼다 https://www.khan.co.kr/article/202612091102001
-   - AI 비관론 커지는 월가…반도체 눈높이 줄줄이 낮췄다 https://www.sedaily.com/article/20124539?ref=naver
+6. **반도체** (언론사 16곳)
+   - “ 반도체 슈퍼사이클 벌써 끝?”…목표가 반토막 속 삼성의 19조 승부수... https://www.ekn.kr/web/view.php?key=20261209027380650
+   - “내년 4%대 성장은 착시 아냐… 반도체 온기 점차 내수로 번질 것” https://www.mk.co.kr/article/12229745
+   - 최종현학술원 " AI 반도체 경쟁 핵심, 속도보다 통합 시스템 구축" https://www.econovill.com/news/articleView.html?idxno=760126
 
 ## 최근 자동차·오토바이 소식
-- WD, 고용량 스토리지 전환 장벽 낮춘 '트랙플렉스' 기술 공개 (todayenergy.kr) https://www.todayenergy.kr/news/articleView.html?idxno=306707
-- 현대차, 중형 SUV '더 뉴 싼타페' 내·외장 디자인 최초 공개 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=454027
-- 오토노머스A2Z, 첫 해외 투자 유치…日 공략 속도 (tf.co.kr) https://news.tf.co.kr/read/economy/2398758.htm
-- "좋은 칩만으론 부족하다"…최종현학술원, 한국 AI 반도체 시스템 경쟁... (sisacast.kr) http://www.sisacast.kr/news/articleView.html?idxno=102947
-- LG유플러스, 6G 미래 서비스 선보여…로봇·가전 연결 기술 전시 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202612091103473595de3f0aa1be_7
-- 美 관세 넘으니 EU 탄소장벽…K수출기업 ‘이중고’ (asiatime.co.kr) https://www.asiatime.co.kr/article/20261209500154
-- 전기차 외면하던 이탈리아도 뚫렸다…中 전기차 점유율 1위 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02686326645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 수출용 조선 기자재 싣고 달린다…마스오토, 국내 최장 자율주행 화물운... (mk.co.kr) https://www.mk.co.kr/article/12229719
-- '더 뉴 싼타페' 디자인 첫 공개... 'H-엣지 라이팅' 전·후면 장착 (ilovepc.co.kr) https://www.ilovepc.co.kr/news/articleView.html?idxno=61622
-- 롯데글로벌로지스, 물류업계 최초로 자율주행 트레일러 화물운송 시작 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=454026
-- LGD, 세계 최초 '차량용 슬라이더블 OLED' 대한민국 기술대상 수상 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5093034
-- [특징주] 씨메스로보틱스, AI 로보틱스 테마 수급 유입에 급등...물류·제... (widedaily.com) https://www.widedaily.com/news/articleView.html?idxno=306007
-- 전기 오토바이 구독 문턱 낮춘 사이클로이드…‘바드림 ZERO’로 배달시장... (kukinews.com) https://www.kukinews.com/article/view/kuk202612080224?mtm_campaign=naver
-- 삼성SDI, 차세대 각형 배터리 기술로 대통령상 수상 (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=317271
-- 배경훈, 글로벌 기업에 韓 6G 투자 요청…삼성·엔비디아·통신 3사 협력 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=569877
-- [더벨]NH아문디운용, 해외주식 랩 운용역 충원했다 (thebell.co.kr) https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612031713057960101223
-- SKT, 6G 전시서 AI 기지국 기술 공개…로봇 제어·드론 감지 시연 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202612091100462137de3f0aa1be_7
-- "내년 기업 신용도 'K자형' 양극화…조선·전력기기 웃고 2차전지·건설... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026120911021316013
-- 헤이딜러, 12월 중고차 시세 발표..'눈길 강자' 1위는 지프 체로키 (breaknews.com) http://www.breaknews.com/1258075
-- LG엔솔, 사흘간 손실만 2000억…‘해킹 배후’는 여전히 미궁 (sedaily.com) https://www.sedaily.com/article/20124508?ref=naver
+- 삼성SDI, 차세대 배터리로 대한민국 기술대상 대통령상…LG디플은 국무... (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261209113129CZw
+- 포르쉐, 팔리는 차 10대 중 4대가 '전기 카이엔'… 출시 48일 만에 626대 ... (widedaily.com) https://www.widedaily.com/news/articleView.html?idxno=306031
+- 현대차 ·기아 74만 원·65만 원…퀘벡 신차 딜러 수수료 반환 소송 피소 (g-enews.com) https://www.g-enews.com/view.php?ud=202612091122234455fbbec65dfb_1
+- 현대차 , 해외 생산 확대 속 울산공장 로봇 투자 시험대 (sisajournal-e.com) https://www.sisajournal-e.com/news/articleView.html?idxno=425658
+- 3년 만에 얼굴 바꾼 싼타페… 현대 차, 'H-엣지 라이팅'에 플레오스 커넥... (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=91128
+- AI FOMO에서 JOMO로…기업들이 돌변한 까닭 (fortunekorea.co.kr) https://www.fortunekorea.co.kr/news/articleView.html?idxno=55054
+- 유럽의회 한국산 부품도 '유럽산'으로 인정하기로 잠정 합의 : EU 이사회... (huffingtonpost.kr) https://www.huffingtonpost.kr/article/262771
+- KT, 전국 3500여개 통신국사 AI 연산 거점으로…6G 네트워크 청사진 공개 (kdfnews.com) http://www.kdfnews.com/news/articleView.html?idxno=192006
+- 통신국사가 AI 연산기지로…KT, 로봇 움직이고 드론 감지하는 6G 기술 공... (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=91133
+- LG유플러스, '6G 비전 페스트' 참가... AI가 통신망 관리하는 자율 운영... (hinews.co.kr) https://www.hinews.co.kr/view.php?ud=2026120911245529249284fa285d_48
+- 통신3사, 기술 총망라…‘6G 비전 페스트’서 피지컬 AI 공개 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10963826?ref=naver
+- 남해소방서, 터널 화재 대비 유관기관 합동 소방훈련 실시 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=590925
+- 현대오토에버, AI 인프라·로봇 성장 기대에 6% 상승 [종목 NOW] (fnnews.com) https://www.fnnews.com/news/202612091022330046
+- K-배터리 국내 생산 3년 새 반토막…소재산업마저 해외이전 우려 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10963803?ref=naver
+- 삼성SDI·삼성디스플레이·LGD, 국가 기술혁신상 휩쓸어 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10963797?ref=naver
+- 주한 외국기업 건의에 대한 규제 합리화 방안 5건 (weeklytrade.co.kr) https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102700
+- HR그룹, 쿠팡CLS·쿠팡택배 현장 경험 접목해 배달 라이더 시장 진출 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3776675
+- 통신 3사, '6G 비전 페스트 2026' 참가…피지컬 AI 받칠 차세대 네트워크... (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=906052
+- 삼성전자, 19조 원에 '미국 냉각 공장' 샀다…AI 데이터센터 '열 병목' 공... (bizhankook.com) https://bizhankook.com/articles/samsung-acquires-us-cooling-plant.html
+- [단독]서귀포 우박 재난문자 지연은 구조적 결함 탓…행정시 직접 발송... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026120911024524211
 
 ## 최근 IT 소식
-- S2W, AI 모의해킹 플랫폼 ‘아트라’ 16일 출시 (byline.network) https://byline.network/?p=9004111222631127
-- "직원이 행복해야 기업도 성장"…제주 보구정, 국무총리 표창 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3776657
-- 앤트로픽 "클로드 이용한 '암호 해독 기술 개발' 금지" (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=93481
-- "연 1~2회 정기 점검으론 안 돼"…업계, AI '자율형 모의해킹' 플랫폼 시... (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=305817
-- [기자수첩] 글래스윙 팔던 사기꾼들이 암호 종말교로 헤쳐 모였다 (womaneconomy.co.kr) https://www.womaneconomy.co.kr/news/articleView.html?idxno=262096
-- 현대카드, 가맹점주 80만명 개인정보 유출 정황…당국 신고 (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065576721579125
-- 비트코인 일병 구하기…월스트리트·가상자산 구루 뭉친다 (joongang.co.kr) https://www.joongang.co.kr/article/25485929
-- 드리미, CES 2027서 차세대 로봇청소기·스마트홈 기술 소개 (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=602897
-- [금융권 이모저모]카카오뱅크, 세이프박스 1억원 입금한도 없앤다 外 (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=121184
-- 삼성전자, SKT·KT와 석유화학 공장·조선소 AI RAN 구축·피지컬 AI 실증 (womentimes.co.kr) https://www.womentimes.co.kr/news/articleView.html?idxno=108658
-- NHN페이코, 신분증 사본까지 탈탈 털렸다…606만 회원 정보 유출 '날벼락... (digitalchosun.dizzo.com) http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/09/2026120980064.html
-- AI 암호 위협에 앤트로픽 "해독 연구 금지"…금융권, 3월부터 인증서 교... (greened.kr) https://www.greened.kr/news/articleView.html?idxno=356863
-- 정부, 반도체·이차전지·AIDC 등 16.4조원 현장대기 프로젝트 신속 가동 (mtnews.net) https://www.mtnews.net/news/articleView.html?idxno=26777
-- [금융권 이모저모]한국투자증권, 비대면 간편 가입 MMW형 CMA 잔고 1000억... (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=121181
-- 대기열에 굿즈 완판! 엔씨가 오프라인 전시에 '진심'인 이유 (khgames.co.kr) https://www.khgames.co.kr/news/articleView.html?idxno=311195
-- 넷마블, 난임치료비부터 550평 어린이집까지…일·가정 양립 지원 (seouleconews.com) http://www.seouleconews.com/news/articleView.html?idxno=95541
-- LG유플러스, 6G 미래 서비스 선보여…로봇·가전 연결 기술 전시 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202612091103473595de3f0aa1be_7
-- 두산 품 떠나더니 용 됐다··· DN솔루션즈, DN그룹의 성장 엔진으로 (the-today.com) https://www.the-today.com/news/articleView.html?idxno=94828
-- 뛰는 CXMT, 나는 삼성·SK…HBM 기술·고객망 격차는 여전 (sidae.com) https://www.sidae.com/article/2026120814460620748
-- DB증권 "쿠콘, AI ·글로벌 결제 중심으로 사업 재편"…3분기 매출 17%↑ (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026120911045070351
+- 구글, 이미지 AI '나노바나나 3' 공개…정교한 편집도 지원 (etnews.com) https://www.etnews.com/20261209000203
+- AI 시대 대규모 전산망 마비 대비 "현금부터 챙겨라" (koreadaily.com) https://www.koreadaily.com/article/20261208183230120
+- [IT는 지금] 업스테이지 '솔라 미니 4.5', 글로벌 소형 AI 모델 최상위권... (dealsite.co.kr) https://dealsite.co.kr/articles/174348
+- 배경훈 부총리 "6G 기술 투자 늘려야"…국제표준화·실증 지원 의지 표명 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=731246
+- [오늘의 게임·콘텐츠 소식] 넥슨, PC ‘오버워치’ 시즌6 ‘그림자 추적... (dealsite.co.kr) https://dealsite.co.kr/articles/174352
+- 차봇, 창립 10년 만에 ' AI 모빌리티 기업' 선언...견적 상담 체계 바꾼다 (livebiz.today) https://www.livebiz.today/news/articleView.html?idxno=207411
+- 일론 머스크 X의 前 제품 책임자, AI 기업 설립 (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=110831
+- 엔씨, 'AGF 2026'서 대형 행사 운영 역량 입증...흥행·안전·콘텐츠 다 ... (asiaa.co.kr) https://www.asiaa.co.kr/news/articleView.html?idxno=275169
+- 금융권, 가맹점주 개인정보 유출 ·기아 차량 이용고객 대상 프로모션 진... (wsobi.com) https://www.wsobi.com/news/articleView.html?idxno=400309
+- 시중 은행 '양자내성암호' 비상…AI와 양자 쌍끌이 위협 (koreareport.co.kr) https://www.koreareport.co.kr/news/articleView.html?idxno=55701
+- 다날, 연세대 정종문 교수 연구팀과 AIㆍ양자 보안 기술 협력 (etoday.co.kr) https://www.etoday.co.kr/news/view/2658760
+- 美 버티브, 버스덕트 증설 속도전...韓 전선 업계 도 가세 (dealsite.co.kr) https://dealsite.co.kr/articles/174358
+- AI 해킹 위협에 초비상…‘D-7’ 모두의 AI , 보안 총력전 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10963421?ref=naver
+- “ AI 인프라는 10년 레이스 지금은 한국의 황금기” (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10963843?ref=naver
+- SK하이닉스 자사주 매입 ‘다음 주 끝난다’ (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10963846?ref=naver
+- 탈원전의 가혹한 청구서, 10년 후에 돌아온다 [배문숙의 현장에서] (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10963847?ref=naver
+- 자본시장 대전환위, 국제자문단 3명 위촉…코리아 디스카운트 해소 나선... (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=325680
+- 터틀날리지, 중견·중소기업 AX 컨설팅 서비스 '에이파이 26' 출시 (epnc.co.kr) https://www.epnc.co.kr/news/articleView.html?idxno=410956
+- AI ·디지털 채널 손보는 금융업계 (pressman.kr) https://www.pressman.kr/news/articleView.html?idxno=104898
+- LG CNS 해킹 정황 포착은 'VDI 관리 서버'…계열사 확산 촉각 (ifm.kr) https://news.ifm.kr/news/articleView.html?idxno=486776

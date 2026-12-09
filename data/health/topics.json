@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:08:29.778540+09:00",
+ "updated": "2026-12-09T11:31:26.877399+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -529,6 +529,48 @@
    ]
   },
   {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "병원 알아보기 전, 밤마다 배회·의심하는 '치매 행동심리증상' 이해부...",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=243453",
+     "t": "2026-12-09T11:30:00+09:00",
+     "by": "rapportian.com"
+    },
+    {
+     "title": "하루 2분 짧고 강한 신체활동, 치매 발생 위험 28% 낮게 나타나",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091473",
+     "t": "2026-12-09T10:49:00+09:00",
+     "by": "jnilbo.com"
+    },
+    {
+     "title": "하루 2분 생활 속 고강도 활동, 치매 위험 낮춰",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467216",
+     "t": "2026-12-09T10:20:00+09:00",
+     "by": "goodnews1.com"
+    },
+    {
+     "title": "치매 환자, 뚱뚱한 사람이 더 오래 산다?…‘비만의 역설’ [노화설계]",
+     "link": "https://www.donga.com/news/Health/article/all/20261209/135167150/2",
+     "t": "2026-12-09T10:06:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "하루 2분 안팎 짧고 강한 움직임…치매 위험 28% 낮아",
+     "link": "https://www.kbmaeil.com/article/20261209500073",
+     "t": "2026-12-09T09:16:00+09:00",
+     "by": "kbmaeil.com"
+    }
+   ]
+  },
+  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 8,
@@ -565,48 +607,6 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71108",
      "t": "2026-12-07T21:00:00+09:00",
      "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "하루 2분 짧고 강한 신체활동, 치매 발생 위험 28% 낮게 나타나",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091473",
-     "t": "2026-12-09T10:49:00+09:00",
-     "by": "jnilbo.com"
-    },
-    {
-     "title": "하루 2분 생활 속 고강도 활동, 치매 위험 낮춰",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467216",
-     "t": "2026-12-09T10:20:00+09:00",
-     "by": "goodnews1.com"
-    },
-    {
-     "title": "치매 환자, 뚱뚱한 사람이 더 오래 산다?…‘비만의 역설’ [노화설계]",
-     "link": "https://www.donga.com/news/Health/article/all/20261209/135167150/2",
-     "t": "2026-12-09T10:06:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "하루 2분 안팎 짧고 강한 움직임…치매 위험 28% 낮아",
-     "link": "https://www.kbmaeil.com/article/20261209500073",
-     "t": "2026-12-09T09:16:00+09:00",
-     "by": "kbmaeil.com"
-    },
-    {
-     "title": "[건강포커스] \"하루 2분가량 짧고 강한 신체활동, 치매 위험 낮추는 데...",
-     "link": "https://www.yna.co.kr/view/AKR20261208101100009?input=1195m",
-     "t": "2026-12-09T09:07:00+09:00",
-     "by": "yna.co.kr"
     }
    ]
   },
@@ -917,6 +917,32 @@
    ]
   },
   {
+   "name": "사과",
+   "kind": "식품·제철",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "하루 한알, 건강과 맛을 품은 우리 사과",
+     "link": "http://www.wonyesanup.co.kr/news/articleView.html?idxno=66595",
+     "t": "2026-12-09T11:18:00+09:00",
+     "by": "wonyesanup.co.kr"
+    },
+    {
+     "title": "“당뇨 전 단계인데, 과일은 어떻게?”… 사과 너무 좋아하는 사람은?",
+     "link": "https://kormedi.com/?p=2920969",
+     "t": "2026-12-08T19:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "사과에 땅콩버터 대신 ‘이것’ 곁들였더니…혈당 걱정 덜어주는 ‘뜻밖...",
+     "link": "https://www.sedaily.com/article/20123844?ref=naver",
+     "t": "2026-12-07T19:05:00+09:00",
+     "by": "sedaily.com"
+    }
+   ]
+  },
+  {
    "name": "편두통",
    "kind": "질환·증상",
    "count": 3,
@@ -1003,26 +1029,6 @@
      "link": "https://kormedi.com/?p=2919772",
      "t": "2026-12-07T10:06:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "사과",
-   "kind": "식품·제철",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "“당뇨 전 단계인데, 과일은 어떻게?”… 사과 너무 좋아하는 사람은?",
-     "link": "https://kormedi.com/?p=2920969",
-     "t": "2026-12-08T19:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "사과에 땅콩버터 대신 ‘이것’ 곁들였더니…혈당 걱정 덜어주는 ‘뜻밖...",
-     "link": "https://www.sedaily.com/article/20123844?ref=naver",
-     "t": "2026-12-07T19:05:00+09:00",
-     "by": "sedaily.com"
     }
    ]
   },

@@ -1,18 +1,18 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-10 01:25 (한국 시간)
+갱신: 2026-12-10 02:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **6G** (언론사 39곳)
    - LG유플러스, 6G·AI 융합 기술 공개…LG전자·엔비디아와 피지컬 AI 협력 https://www.webeconomy.co.kr/news/articleView.html?idxno=2409442
    - 인텔리안테크, 6G 위성통신 핵심 인프라 기술 공개 https://www.koit.co.kr/news/articleView.html?idxno=210365
    - SK텔레콤, AI-RAN 기반 피지컬 AI 기술 공개…6G 핵심 기술 전시 https://www.lawissue.co.kr/view.php?ud=202612091915318210204ead0791_12
-2. **자율주행** (언론사 26곳)
-   - “2년 내 양산차에 적용”..벤츠, 英 웨이브 자율주행 AI 탑재 https://www.dailycar.co.kr/content/news.html?type=view&autoId=63417
-   - 롯데글로벌로지스, ' 자율주행 트레일러' 인천~울산 800㎞ 주 5회 운행 https://www.newsworks.co.kr/news/articleView.html?idxno=906161
-   - 포엔, 레벨4 자율주행 차량용 12V 리튬 배터리팩 양산 시작 https://platum.kr/archives/300678
-3. **해동기술상 수상** (언론사 16곳)
+2. **해동기술상 수상** (언론사 16곳)
    - LG이노텍, 문혁수 사장 해동기술상 수상…광학·반도체 기판 기술 혁신... http://www.popcornnews.net/news/articleView.html?idxno=143487
    - 문혁수 LG이노텍 사장, 해동기술상 수상 … 전자부품 기술혁신 공로 http://www.worktoday.co.kr/news/articleView.html?idxno=93519
    - 문혁수 LG이노텍 사장, 해동기술상 수상...혁신 기술 개발·상용화 공로... https://www.mdtoday.co.kr/news/articleView.html?idxno=630511
+3. **자율주행** (언론사 25곳)
+   - “2년 내 양산차에 적용”..벤츠, 英 웨이브 자율주행 AI 탑재 https://www.dailycar.co.kr/content/news.html?type=view&autoId=63417
+   - 롯데글로벌로지스, ' 자율주행 트레일러' 인천~울산 800㎞ 주 5회 운행 https://www.newsworks.co.kr/news/articleView.html?idxno=906161
+   - 포엔, 레벨4 자율주행 차량용 12V 리튬 배터리팩 양산 시작 https://platum.kr/archives/300678
 4. **로봇** (언론사 27곳)
    - “순찰·용접 로봇 투입해 피지컬 AI 실증”..삼성전자, SKT·KT와 기술 검... https://www.dailycar.co.kr/content/news.html?type=view&autoId=63420
    - 철근 묶는 AI 로봇-차세대 반도체… K산업, 기술로 미래 연다 https://www.donga.com/news/Economy/article/all/20261209/135171147/2
@@ -48,32 +48,35 @@
    - HR그룹, 배달 라이더 채널 ‘에이치알 라이더’ 개설… 운영 지역 확대 https://www.sentv.co.kr/article/view/sentv202612080196
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 48곳)
-   - LG엔솔, 해킹→생산 중단 87시간만 재가동 https://www.topstarnews.net/news/articleView.html?idxno=16297630
-   - 극동대학교 해킹 피해…학생역량강화시스템 개인정보 유출 정황 확인 https://www.dailysecu.com/news/articleView.html?idxno=210117
-   - 10월 해킹 에 12월 먹통까지…글로벌 200개 항공사 묶인 '아마데우스 리... https://www.financialpost.co.kr/news/articleView.html?idxno=305972
-2. **사이버 공격** (언론사 25곳)
+1. **사이버 공격** (언론사 25곳)
    - LG엔솔 글로벌 공장 15곳 생산 재개 … 사이버 공격에 87시간 셧다운 http://www.worktoday.co.kr/news/articleView.html?idxno=93537
    - LG엔솔, 사이버 공격에 멈췄던 글로벌 공장 15곳 모두 재가동 https://www.newsway.co.kr/news/view?ud=2026121000003679579
    - 사이버 공격에 멈췄던 LG엔솔…87시간 만에 국내외 생산시설 전면 재가... https://www.industrynews.co.kr/news/articleView.html?idxno=91201
-3. **유출** (언론사 35곳)
+2. **해킹** (언론사 46곳)
+   - 원격접속 솔루션 팀뷰어, 위험도 10점 만점 해킹 취약점 발견…긴급 패... https://www.dailysecu.com/news/articleView.html?idxno=210122
+   - 인증 없이 웹서버 해킹 가능한 MS 닷넷 취약점 …위험도 9.8 https://www.dailysecu.com/news/articleView.html?idxno=210121
+   - 개인정보 위, 해킹 대응 예산 삭감 논란에 해명…"사고 대응에 119억원 투... https://www.dailysecu.com/news/articleView.html?idxno=210118
+3. **유출** (언론사 34곳)
    - 극동대학교 해킹 피해…학생역량강화시스템 개인정보 유출 정황 확인 https://www.dailysecu.com/news/articleView.html?idxno=210117
    - 순천제일대 430명 개인정보 유출 .."보안 강화" https://ysmbc.co.kr/NewsArticle/1549531
    - 대만 생명보험사 2곳 해킹으로 고객정보 54만 5천여 유출 https://imnews.imbc.com/news/2026/world/article/6872188_36925.html
 4. **공장** (언론사 30곳)
+   - LG엔솔, 셧다운 87시간만에 글로벌 공장 15곳 모두 재가동 https://www.livebiz.today/news/articleView.html?idxno=207443
    - LG에너지솔루션, 멈춘 지 87시간 만에 15개 공장 전부 가동…침입 경로... https://www.wikitree.co.kr/articles/1181900
    - LG엔솔 글로벌 공장 15곳 생산 재개 … 사이버 공격에 87시간 셧다운 http://www.worktoday.co.kr/news/articleView.html?idxno=93537
-   - LG엔솔 글로벌 15개 공장 완전 재가동…수사 결과·피해 산정 '2라운드' https://www.financialpost.co.kr/news/articleView.html?idxno=305971
-5. **글로벌** (언론사 26곳)
+5. **글로벌** (언론사 27곳)
+   - 넷마블 진성건, K-콘텐츠 글로벌 확장 공로로 대통령표창 받았다 https://www.gametoc.co.kr/news/articleView.html?idxno=113889
+   - LG엔솔, 셧다운 87시간만에 글로벌 공장 15곳 모두 재가동 https://www.livebiz.today/news/articleView.html?idxno=207443
    - 10월 해킹 에 12월 먹통까지…글로벌 200개 항공사 묶인 '아마데우스 리... https://www.financialpost.co.kr/news/articleView.html?idxno=305972
-   - LG엔솔 글로벌 공장 15곳 생산 재개 … 사이버 공격에 87시간 셧다운 http://www.worktoday.co.kr/news/articleView.html?idxno=93537
-   - LG엔솔 글로벌 15개 공장 완전 재가동…수사 결과·피해 산정 '2라운드' https://www.financialpost.co.kr/news/articleView.html?idxno=305971
 6. **보안** (언론사 24곳)
+   - SAP 기업 핵심 업무시스템서 보안 취약점 7건…ERP 운영기업 긴급 점검 https://www.dailysecu.com/news/articleView.html?idxno=210123
+   - KISA, MS 보안 취약점 1329개 목록 공개…윈도우·쉐어포인트 등 긴급 패... https://www.dailysecu.com/news/articleView.html?idxno=210120
    - LG엔솔 전 세계 공장 재가동…" 보안 체계 지속 강화" https://www.news1.kr/industry/general-industry/6381805
-   - LG엔솔, '사이버 쇼크' 87시간만에 모두 생산재개…" 보안 강화" https://www.mt.co.kr/industry/2026/12/09/2026120922380929079
-   - 아우토크립트-로비고스, 로봇·모빌리티 사이버 보안 체계 구축 위해 '맞... https://www.irobotnews.com/news/articleView.html?idxno=50031
 
 ## 최근 자동차·오토바이 소식
+- 타란티노의 백년 극장부터 123년 화과자점까지… 할리우드 너머의 LA (kmib.co.kr) https://www.kmib.co.kr/article/20261209502461
+- EU “통상 위협에 신속 반격”…미·중 겨냥 ‘킬 스위치’ 도입 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734796&ref=A
+- EU "통상위협에 신속 반격"…中공세·美압박 맞서 '킬 스위치' (yna.co.kr) https://www.yna.co.kr/view/AKR20261210002300098?input=1195m
 - [논설실의 뉴스 읽기] 脫석탄 선언에 17조 손실 예상인데… 올해 석탄 수... (chosun.com) https://www.chosun.com/opinion/2026/12/10/JMLQXX2ZRNFNBAWLXXXZU2B5KM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 미라이 제친 넥쏘… ‘1회 충전에 1469㎞’ 기네스 세계 기록 (kmib.co.kr) https://www.kmib.co.kr/article/20261209502393
 - [2027 해외 유망주] 로보틱스 ① 엔비디아·아마존이 투자한 휴머노이드... (newspim.com) https://www.newspim.com/news/view/20261210000004
@@ -91,11 +94,21 @@
 - EU, 中과 장기 무역전쟁 대비…'킬 스위치' 도입 추진 (newsis.com) https://www.newsis.com/view/NISX20261209_0003902763
 - [ 현대 차기아] 넥쏘 1회 충전 1468.950㎞ 주행·기네스 세계기록 달성…P... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2409336
 - [패트롤] 전남광주시-광산구-서구-북구-남구 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261209028561053
-- 롯데글로벌로지스, ' 자율주행 트레일러' 인천~울산 800㎞ 주 5회 운행 (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=906161
-- 포엔, 레벨4 자율주행 차량용 12V 리튬 배터리팩 양산 시작 (platum.kr) https://platum.kr/archives/300678
-- 英 옥사, 피지컬 AI 기반 산업용 자율주행 차 안전 인증 획득 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50037
 
 ## 최근 IT 소식
+- 워런 "AI가 토스터보다 규제 덜 받아"…AI 기업 겨눈다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01154566645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 메타 뮤즈, EU 성인에 열렸다…AI 안경엔 ‘몇 달 안에’ 탑재, 요금은 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181908
+- 넷마블 진성건, K-콘텐츠 글로벌 확장 공로로 대통령표창 받았다 (gametoc.co.kr) https://www.gametoc.co.kr/news/articleView.html?idxno=113889
+- SAP 기업 핵심 업무시스템서 보안 취약점 7건…ERP 운영기업 긴급 점검 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210123
+- 원격접속 솔루션 팀뷰어, 위험도 10점 만점 해킹 취약점 발견…긴급 패... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210122
+- 다시 깨어난 '도깨비(DokeV)'… 펄어비스, 16일 신규 게임 플레이 공개 예... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=228799
+- 인증 없이 웹서버 해킹 가능한 MS 닷넷 취약점 …위험도 9.8 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210121
+- 구글 제미나이 에이전트, 이메일 가진 AI 동료 ‘미니’ 투입…늘려도 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181907
+- KISA, MS 보안 취약점 1329개 목록 공개…윈도우·쉐어포인트 등 긴급 패... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210120
+- 유비소프트의 신작 , 유비소프트를 '저격'하다 (inven.co.kr) https://www.inven.co.kr/webzine/news/?news=324391
+- LG엔솔, 셧다운 87시간만에 글로벌 공장 15곳 모두 재가동 (livebiz.today) https://www.livebiz.today/news/articleView.html?idxno=207443
+- 개인정보 위, 해킹 대응 예산 삭감 논란에 해명…"사고 대응에 119억원 투... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210118
+- [뉴스이슈&비즈] 조원태, 한진칼 지분 0.49% 매입권리 확보…호반과 지... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82483
 - LG엔솔, 해킹→생산 중단 87시간만 재가동 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16297630
 - 극동대학교 해킹 피해…학생역량강화시스템 개인정보 유출 정황 확인 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210117
 - "5년 만에 나온 도깨비!!" 펄어비스 떡상한다 (gametoc.co.kr) https://www.gametoc.co.kr/news/articleView.html?idxno=113885
@@ -103,16 +116,3 @@
 - [논설실의 뉴스 읽기] 脫석탄 선언에 17조 손실 예상인데… 올해 석탄 수... (chosun.com) https://www.chosun.com/opinion/2026/12/10/JMLQXX2ZRNFNBAWLXXXZU2B5KM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 비트코인 덮친 양자컴퓨터 공포, 거래소들은 어떻게 대비하나 (byline.network) https://byline.network/?p=9004111222631241
 - 日 애니메이션 같은 그림체·세계관… 주류 영역 노리는 ‘서브컬처 게... (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/10/HATXVQKQGRCJLMTDF3DYM4LXNI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 코딩 몰라도… 챗GPT 도움 받아, 90만원 상품 100원에 결제 성공 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/10/S2UIN65WNBG5RLQVH2BJV3UGAY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 대신 쇼핑하고 예약·결제까지 뚝딱… ‘ AI 비서’ 누가누가 잘하나 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/10/FWDSHWP455HLNMJ26VX7YOQVGI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- MS “정부에 위험한 AI 출시 막을 권한을” (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/10/V2GMMB2MEZE3BMAWUGVYJ5LOKQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 상담·예매, 피클은 안 되고 ‘모두의 AI ’엔 허용 논란 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/10/22CPU6FWEZDUZFBIGVG67B5VDM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- “순찰·용접 로봇 투입해 피지컬 AI 실증”..삼성전자, SKT·KT와 기술 검... (dailycar.co.kr) https://www.dailycar.co.kr/content/news.html?type=view&autoId=63420
-- 블룸버그 “AI 수요 둔화로 메모리 ‘슈퍼사이클’ 짧아질수도” (donga.com) https://www.donga.com/news/Economy/article/all/20261209/135172165/2
-- [단독]LG전자, 실리콘밸리에 해외 첫 로봇 전진기지… 북미시장 공략 (donga.com) https://www.donga.com/news/Economy/article/all/20261209/135172146/2
-- 한국전자인증 회전율 138%…정보보안주 손바뀜 활발 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796830049695041276
-- LG에너지솔루션, 멈춘 지 87시간 만에 15개 공장 전부 가동…침입 경로... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181900
-- 현대약품 상한가·에스투더블유 25% 급등 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796829661695040276
-- 10월 해킹 에 12월 먹통까지…글로벌 200개 항공사 묶인 '아마데우스 리... (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=305972
-- [사설] 일상이 된 대 해킹 …구시대적 방패로는 안 된다 (joongang.co.kr) https://www.joongang.co.kr/article/25486212
-- 비트코인 고점 대비 68% 급락…9주 연속 하락 ‘역대 최장’ (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796829769694922276

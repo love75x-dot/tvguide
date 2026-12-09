@@ -1,42 +1,6 @@
 {
- "updated": "2026-12-10T01:25:46.673760+09:00",
+ "updated": "2026-12-10T02:10:39.991316+09:00",
  "all": [
-  {
-   "name": "해킹",
-   "count": 48,
-   "items": [
-    {
-     "title": "LG엔솔, 해킹→생산 중단 87시간만 재가동",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297630",
-     "t": "2026-12-10T01:18:00+09:00",
-     "by": "topstarnews.net"
-    },
-    {
-     "title": "극동대학교 해킹 피해…학생역량강화시스템 개인정보 유출 정황 확인",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210117",
-     "t": "2026-12-10T01:16:00+09:00",
-     "by": "dailysecu.com"
-    },
-    {
-     "title": "10월 해킹 에 12월 먹통까지…글로벌 200개 항공사 묶인 '아마데우스 리...",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305972",
-     "t": "2026-12-10T00:24:00+09:00",
-     "by": "financialpost.co.kr"
-    },
-    {
-     "title": "[사설] 일상이 된 대 해킹 …구시대적 방패로는 안 된다",
-     "link": "https://www.joongang.co.kr/article/25486212",
-     "t": "2026-12-10T00:24:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "진화하는 해킹",
-     "link": "http://www.kwangju.co.kr/article.php?aid=1796829000806163087",
-     "t": "2026-12-10T00:16:00+09:00",
-     "by": "kwangju.co.kr"
-    }
-   ]
-  },
   {
    "name": "사이버 공격",
    "count": 25,
@@ -74,8 +38,44 @@
    ]
   },
   {
+   "name": "해킹",
+   "count": 46,
+   "items": [
+    {
+     "title": "원격접속 솔루션 팀뷰어, 위험도 10점 만점 해킹 취약점 발견…긴급 패...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210122",
+     "t": "2026-12-10T01:48:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "인증 없이 웹서버 해킹 가능한 MS 닷넷 취약점 …위험도 9.8",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210121",
+     "t": "2026-12-10T01:42:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "개인정보 위, 해킹 대응 예산 삭감 논란에 해명…\"사고 대응에 119억원 투...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210118",
+     "t": "2026-12-10T01:32:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "LG엔솔, 해킹→생산 중단 87시간만 재가동",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297630",
+     "t": "2026-12-10T01:18:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
+     "title": "극동대학교 해킹 피해…학생역량강화시스템 개인정보 유출 정황 확인",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210117",
+     "t": "2026-12-10T01:16:00+09:00",
+     "by": "dailysecu.com"
+    }
+   ]
+  },
+  {
    "name": "유출",
-   "count": 35,
+   "count": 34,
    "items": [
     {
      "title": "극동대학교 해킹 피해…학생역량강화시스템 개인정보 유출 정황 확인",
@@ -114,6 +114,12 @@
    "count": 30,
    "items": [
     {
+     "title": "LG엔솔, 셧다운 87시간만에 글로벌 공장 15곳 모두 재가동",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=207443",
+     "t": "2026-12-10T01:36:00+09:00",
+     "by": "livebiz.today"
+    },
+    {
      "title": "LG에너지솔루션, 멈춘 지 87시간 만에 15개 공장 전부 가동…침입 경로...",
      "link": "https://www.wikitree.co.kr/articles/1181900",
      "t": "2026-12-10T00:28:00+09:00",
@@ -136,19 +142,25 @@
      "link": "https://www.newsway.co.kr/news/view?ud=2026121000003679579",
      "t": "2026-12-10T00:02:00+09:00",
      "by": "newsway.co.kr"
-    },
-    {
-     "title": "LG엔솔, 사이버 공격에 멈췄던 공장 15곳 사흘만에 모두 재가동",
-     "link": "https://www.joongang.co.kr/article/25486148",
-     "t": "2026-12-09T23:50:00+09:00",
-     "by": "joongang.co.kr"
     }
    ]
   },
   {
    "name": "글로벌",
-   "count": 26,
+   "count": 27,
    "items": [
+    {
+     "title": "넷마블 진성건, K-콘텐츠 글로벌 확장 공로로 대통령표창 받았다",
+     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=113889",
+     "t": "2026-12-10T01:52:00+09:00",
+     "by": "gametoc.co.kr"
+    },
+    {
+     "title": "LG엔솔, 셧다운 87시간만에 글로벌 공장 15곳 모두 재가동",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=207443",
+     "t": "2026-12-10T01:36:00+09:00",
+     "by": "livebiz.today"
+    },
     {
      "title": "10월 해킹 에 12월 먹통까지…글로벌 200개 항공사 묶인 '아마데우스 리...",
      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305972",
@@ -166,18 +178,6 @@
      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305971",
      "t": "2026-12-10T00:06:00+09:00",
      "by": "financialpost.co.kr"
-    },
-    {
-     "title": "비트코인 변동성 줄자 거래대금 급감…글로벌 24%·업비트 20%↓",
-     "link": "http://www.kjdaily.com/article.php?aid=1796828567695043276",
-     "t": "2026-12-10T00:04:00+09:00",
-     "by": "kjdaily.com"
-    },
-    {
-     "title": "LG엔솔, 사이버 공격에 멈췄던 글로벌 공장 15곳 모두 재가동",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026121000003679579",
-     "t": "2026-12-10T00:02:00+09:00",
-     "by": "newsway.co.kr"
     }
    ]
   },
@@ -185,6 +185,18 @@
    "name": "보안",
    "count": 24,
    "items": [
+    {
+     "title": "SAP 기업 핵심 업무시스템서 보안 취약점 7건…ERP 운영기업 긴급 점검",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210123",
+     "t": "2026-12-10T01:52:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "KISA, MS 보안 취약점 1329개 목록 공개…윈도우·쉐어포인트 등 긴급 패...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210120",
+     "t": "2026-12-10T01:38:00+09:00",
+     "by": "dailysecu.com"
+    },
     {
      "title": "LG엔솔 전 세계 공장 재가동…\" 보안 체계 지속 강화\"",
      "link": "https://www.news1.kr/industry/general-industry/6381805",
@@ -202,18 +214,6 @@
      "link": "https://www.irobotnews.com/news/articleView.html?idxno=50031",
      "t": "2026-12-09T22:38:00+09:00",
      "by": "irobotnews.com"
-    },
-    {
-     "title": "보안 소프트웨어 개발·공급 엔키화이트햇, 11일 코스닥 상장",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55732",
-     "t": "2026-12-09T22:36:00+09:00",
-     "by": "koreareport.co.kr"
-    },
-    {
-     "title": "GA에 맡겨도 '관리 책임'은 보험사…금감원, 해킹 보안·판매 위탁 관리...",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=356985",
-     "t": "2026-12-09T22:20:00+09:00",
-     "by": "greened.kr"
     }
    ]
   }

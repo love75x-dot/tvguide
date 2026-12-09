@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:25:46.673760+09:00",
+ "updated": "2026-12-10T02:10:39.991316+09:00",
  "car": [
   {
    "name": "6G",
@@ -38,42 +38,6 @@
    ]
   },
   {
-   "name": "자율주행",
-   "count": 26,
-   "items": [
-    {
-     "title": "“2년 내 양산차에 적용”..벤츠, 英 웨이브 자율주행 AI 탑재",
-     "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63417",
-     "t": "2026-12-10T00:34:00+09:00",
-     "by": "dailycar.co.kr"
-    },
-    {
-     "title": "롯데글로벌로지스, ' 자율주행 트레일러' 인천~울산 800㎞ 주 5회 운행",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906161",
-     "t": "2026-12-09T23:32:00+09:00",
-     "by": "newsworks.co.kr"
-    },
-    {
-     "title": "포엔, 레벨4 자율주행 차량용 12V 리튬 배터리팩 양산 시작",
-     "link": "https://platum.kr/archives/300678",
-     "t": "2026-12-09T23:32:00+09:00",
-     "by": "platum.kr"
-    },
-    {
-     "title": "英 옥사, 피지컬 AI 기반 산업용 자율주행 차 안전 인증 획득",
-     "link": "https://www.irobotnews.com/news/articleView.html?idxno=50037",
-     "t": "2026-12-09T23:24:00+09:00",
-     "by": "irobotnews.com"
-    },
-    {
-     "title": "포엔, 배터리 재제조에서 자율주행 차 부품 제조로…12V 리튬 배터리팩 ...",
-     "link": "https://www.venturesquare.net/1135521/",
-     "t": "2026-12-09T23:17:00+09:00",
-     "by": "venturesquare.net"
-    }
-   ]
-  },
-  {
    "name": "해동기술상 수상",
    "count": 16,
    "items": [
@@ -106,6 +70,42 @@
      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305873",
      "t": "2026-12-09T15:06:00+09:00",
      "by": "financialpost.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "자율주행",
+   "count": 25,
+   "items": [
+    {
+     "title": "“2년 내 양산차에 적용”..벤츠, 英 웨이브 자율주행 AI 탑재",
+     "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63417",
+     "t": "2026-12-10T00:34:00+09:00",
+     "by": "dailycar.co.kr"
+    },
+    {
+     "title": "롯데글로벌로지스, ' 자율주행 트레일러' 인천~울산 800㎞ 주 5회 운행",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906161",
+     "t": "2026-12-09T23:32:00+09:00",
+     "by": "newsworks.co.kr"
+    },
+    {
+     "title": "포엔, 레벨4 자율주행 차량용 12V 리튬 배터리팩 양산 시작",
+     "link": "https://platum.kr/archives/300678",
+     "t": "2026-12-09T23:32:00+09:00",
+     "by": "platum.kr"
+    },
+    {
+     "title": "英 옥사, 피지컬 AI 기반 산업용 자율주행 차 안전 인증 획득",
+     "link": "https://www.irobotnews.com/news/articleView.html?idxno=50037",
+     "t": "2026-12-09T23:24:00+09:00",
+     "by": "irobotnews.com"
+    },
+    {
+     "title": "포엔, 배터리 재제조에서 자율주행 차 부품 제조로…12V 리튬 배터리팩 ...",
+     "link": "https://www.venturesquare.net/1135521/",
+     "t": "2026-12-09T23:17:00+09:00",
+     "by": "venturesquare.net"
     }
    ]
   },

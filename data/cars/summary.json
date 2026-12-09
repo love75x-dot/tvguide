@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09T13:10:46.591082+09:00",
+ "updated": "2026-12-09T14:08:39.431445+09:00",
  "hot": [
   {
    "name": "싼타페",
-   "count": 88,
-   "prev": 22,
+   "count": 81,
+   "prev": 23,
    "rise": 5,
    "moto": false,
    "why": [
@@ -23,11 +23,22 @@
   },
   {
    "name": "넥쏘",
-   "count": 7,
+   "count": 9,
    "prev": 0,
    "rise": -3,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "투싼",
+   "count": 6,
+   "prev": 0,
+   "rise": 0,
+   "moto": false,
+   "why": [
+    "중고차 시세",
+    "판매 1위"
+   ]
   },
   {
    "name": "쏘렌토",
@@ -46,17 +57,6 @@
    "rise": 3,
    "moto": false,
    "why": [
-    "판매 1위"
-   ]
-  },
-  {
-   "name": "투싼",
-   "count": 5,
-   "prev": 0,
-   "rise": 0,
-   "moto": false,
-   "why": [
-    "중고차 시세",
     "판매 1위"
    ]
   },
@@ -85,14 +85,12 @@
    "why": []
   },
   {
-   "name": "카이엔",
+   "name": "타스만",
    "count": 2,
    "prev": 0,
-   "rise": 11,
+   "rise": -2,
    "moto": false,
-   "why": [
-    "출시"
-   ]
+   "why": []
   }
  ],
  "calendar": [

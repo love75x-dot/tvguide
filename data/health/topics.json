@@ -1,16 +1,28 @@
 {
- "updated": "2026-12-09T13:10:46.591082+09:00",
+ "updated": "2026-12-09T14:08:39.431445+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 51,
+   "count": 52,
    "angles": [
     "부작용",
     "효능",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "식후 혈당·체지방 이중 관리…앨리스랩, 2027년 독점 원료 '살라시아' ...",
+     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=36830",
+     "t": "2026-12-09T13:46:00+09:00",
+     "by": "biotimes.co.kr"
+    },
+    {
+     "title": "앨리스랩, 인체적용시험 기반 ‘살라시아’ 신제품 공개... 식후 혈당·...",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065587938074437",
+     "t": "2026-12-09T13:44:00+09:00",
+     "by": "megaeconomy.co.kr"
+    },
     {
      "title": "이천시, 혈당 자가 관리 시범 운영",
      "link": "http://www.breaknews.com/1258105",
@@ -28,25 +40,13 @@
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296949",
      "t": "2026-12-09T08:52:00+09:00",
      "by": "topstarnews.net"
-    },
-    {
-     "title": "당뇨병은 혈당 이 전부가 아니다",
-     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416177",
-     "t": "2026-12-09T06:00:00+09:00",
-     "by": "monews.co.kr"
-    },
-    {
-     "title": "“30분 뒤부터 혈당 요동”… 당장 끊어야 할 ‘아침 메뉴’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802149.html",
-     "t": "2026-12-09T04:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 37,
+   "count": 32,
    "angles": [
     "에 좋은",
     "부작용",
@@ -88,7 +88,7 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 29,
+   "count": 28,
    "angles": [
     "부작용",
     "먹는 법",
@@ -328,12 +328,18 @@
   {
    "name": "염증",
    "kind": "질환·증상",
-   "count": 11,
+   "count": 12,
    "angles": [
     "먹는 법",
     "부작용"
    ],
    "items": [
+    {
+     "title": "“염증 없앤다” 요리에 넣으면 좋은 향신료 4가지",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120901798.html",
+     "t": "2026-12-09T13:31:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "“몸속 염증 늘면 근육도 녹는다”⋯의사가 ‘주 2회’ 꼭 먹으라는 음...",
      "link": "https://kormedi.com/?p=2920553",
@@ -357,12 +363,48 @@
      "link": "https://kormedi.com/?p=2920296",
      "t": "2026-12-08T22:06:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 12,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "계단 오르고, 출근길 빠르게 걷고…하루 5분 숨차게 움직이면 치매 위험...",
+     "link": "https://www.chosun.com/economy/science/2026/12/09/QP2TV5B24RHF7AG2LG7PTBPIT4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-09T14:04:00+09:00",
+     "by": "chosun.com"
     },
     {
-     "title": "“염증물질 먹는 셈”… 의사가 뜯어 말리고 싶다는 ‘식습관’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802408.html",
-     "t": "2026-12-08T18:31:00+09:00",
-     "by": "health.chosun.com"
+     "title": "\"하루 2분 짧고 강한 신체활동, 치매 위험 낮춘다\"",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261209131513SzP",
+     "t": "2026-12-09T13:16:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "비만의 '반전'…치매 진단시 사망 위험 27% 낮았다, 왜? [매일비타민]",
+     "link": "https://www.imaeil.com/page/view/2026120911443197896",
+     "t": "2026-12-09T12:22:00+09:00",
+     "by": "imaeil.com"
+    },
+    {
+     "title": "병원 알아보기 전, 밤마다 배회·의심하는 '치매 행동심리증상' 이해부...",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=243453",
+     "t": "2026-12-09T11:30:00+09:00",
+     "by": "rapportian.com"
+    },
+    {
+     "title": "하루 2분 짧고 강한 신체활동, 치매 발생 위험 28% 낮게 나타나",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091473",
+     "t": "2026-12-09T10:49:00+09:00",
+     "by": "jnilbo.com"
     }
    ]
   },
@@ -443,48 +485,6 @@
      "link": "https://www.insight.co.kr/news/585078",
      "t": "2026-12-07T10:06:00+09:00",
      "by": "insight.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 10,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "비만의 '반전'…치매 진단시 사망 위험 27% 낮았다, 왜? [매일비타민]",
-     "link": "https://www.imaeil.com/page/view/2026120911443197896",
-     "t": "2026-12-09T12:22:00+09:00",
-     "by": "imaeil.com"
-    },
-    {
-     "title": "병원 알아보기 전, 밤마다 배회·의심하는 '치매 행동심리증상' 이해부...",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=243453",
-     "t": "2026-12-09T11:30:00+09:00",
-     "by": "rapportian.com"
-    },
-    {
-     "title": "하루 2분 짧고 강한 신체활동, 치매 발생 위험 28% 낮게 나타나",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091473",
-     "t": "2026-12-09T10:49:00+09:00",
-     "by": "jnilbo.com"
-    },
-    {
-     "title": "하루 2분 생활 속 고강도 활동, 치매 위험 낮춰",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467216",
-     "t": "2026-12-09T10:20:00+09:00",
-     "by": "goodnews1.com"
-    },
-    {
-     "title": "치매 환자, 뚱뚱한 사람이 더 오래 산다?…‘비만의 역설’ [노화설계]",
-     "link": "https://www.donga.com/news/Health/article/all/20261209/135167150/2",
-     "t": "2026-12-09T10:06:00+09:00",
-     "by": "donga.com"
     }
    ]
   },
@@ -649,6 +649,44 @@
    ]
   },
   {
+   "name": "유방암",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [],
+   "items": [
+    {
+     "title": "'환자자기평가도구'가 젊은 유방암 환자 치료 완주 이끌어",
+     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416099",
+     "t": "2026-12-09T13:48:00+09:00",
+     "by": "monews.co.kr"
+    },
+    {
+     "title": "[초점] 두 명이 판독하던 유방암 검진…AI가 한 명의 몫 해낼까",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=423625",
+     "t": "2026-12-08T10:38:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "셀트리온 유방암 약 허쥬마의 변신, 정맥주사에서 피하주사로 : 자체 기...",
+     "link": "https://www.huffingtonpost.kr/article/262702",
+     "t": "2026-12-07T14:00:00+09:00",
+     "by": "huffingtonpost.kr"
+    },
+    {
+     "title": "셀트리온, 유방암 치료제 허쥬마 피하주사 임상 결과 첫 공개",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889743",
+     "t": "2026-12-07T09:46:00+09:00",
+     "by": "getnews.co.kr"
+    },
+    {
+     "title": "유방암 치료제 '허쥬마', 정맥주사서 피하주사로…셀트리온, 임상 1상 첫...",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114452",
+     "t": "2026-12-07T09:07:00+09:00",
+     "by": "kizmom.com"
+    }
+   ]
+  },
+  {
    "name": "걷기",
    "kind": "운동·생활",
    "count": 5,
@@ -686,44 +724,6 @@
      "link": "https://www.insight.co.kr/news/585124",
      "t": "2026-12-07T17:46:00+09:00",
      "by": "insight.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "유방암",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "[초점] 두 명이 판독하던 유방암 검진…AI가 한 명의 몫 해낼까",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=423625",
-     "t": "2026-12-08T10:38:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "셀트리온 유방암 약 허쥬마의 변신, 정맥주사에서 피하주사로 : 자체 기...",
-     "link": "https://www.huffingtonpost.kr/article/262702",
-     "t": "2026-12-07T14:00:00+09:00",
-     "by": "huffingtonpost.kr"
-    },
-    {
-     "title": "셀트리온, 유방암 치료제 허쥬마 피하주사 임상 결과 첫 공개",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889743",
-     "t": "2026-12-07T09:46:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "유방암 치료제 '허쥬마', 정맥주사서 피하주사로…셀트리온, 임상 1상 첫...",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114452",
-     "t": "2026-12-07T09:07:00+09:00",
-     "by": "kizmom.com"
-    },
-    {
-     "title": "“유기농 식품 먹었는데”… 유방암 진단 47세 여성, 뜻밖의 원인",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402544.html",
-     "t": "2026-12-06T20:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },

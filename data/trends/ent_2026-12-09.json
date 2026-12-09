@@ -146,7 +146,7 @@
     }
    ],
    "first": "00:10",
-   "last": "13:10",
+   "last": "14:08",
    "best": 1,
    "hours": [
     "00:10",
@@ -166,14 +166,15 @@
     "11:08",
     "11:31",
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 10,
+    "nate_pop": 11,
     "nate_int": 7
    },
    "count": 7,
@@ -228,7 +229,8 @@
     "장항준♥김은희 \"절친 장현성, 5번 이상 죽여\" 고인 페르소나 (동상이몽2)",
     "장현성, '임수정 닮은' 예대 여신 ♥아내 공개…알고 보니 양택조 딸 \"너무...",
     "장현성♥양희정, 각방 생활 고백 \"같이 누웠는데 어색해\" ('동상이몽2')[셀...",
-    "'장현성 아내' 양희정, 두 아들 키우고 무기력…\"벌레 같은 삶 살아\" [동..."
+    "'장현성 아내' 양희정, 두 아들 키우고 무기력…\"벌레 같은 삶 살아\" [동...",
+    "전현무, 곽튜브 결혼 생활에 질색…\"저렇게 될까 봐 결혼 못 해\" (전현무계..."
    ],
    "links": [
     "https://news.nate.com/view/20261208n36273",
@@ -239,7 +241,8 @@
     "https://news.nate.com/view/20261208n36508",
     "https://news.nate.com/view/20261209n00706",
     "https://news.nate.com/view/20261209n03223",
-    "https://news.nate.com/view/20261209n03196"
+    "https://news.nate.com/view/20261209n03196",
+    "https://news.nate.com/view/20261209n06456"
    ],
    "articles": [
     {
@@ -286,10 +289,15 @@
      "title": "'장현성 아내' 양희정, 두 아들 키우고 무기력…\"벌레 같은 삶 살아\" [동...",
      "link": "https://news.nate.com/view/20261209n03196",
      "media": "스타뉴스"
+    },
+    {
+     "title": "전현무, 곽튜브 결혼 생활에 질색…\"저렇게 될까 봐 결혼 못 해\" (전현무계...",
+     "link": "https://news.nate.com/view/20261209n06456",
+     "media": "스포츠동아"
     }
    ],
    "first": "00:10",
-   "last": "11:31",
+   "last": "14:08",
    "best": 2,
    "hours": [
     "00:10",
@@ -307,15 +315,19 @@
     "09:30",
     "10:10",
     "11:08",
-    "11:31"
+    "11:31",
+    "14:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
-   "now": {},
-   "count": 9,
-   "inrank": false
+   "now": {
+    "nate_pop": 13,
+    "nate_int": 11
+   },
+   "count": 10,
+   "inrank": true
   },
   {
    "id": "c6",
@@ -382,13 +394,15 @@
     "김혜수, 비리검사 아니었다…악의 축 조우진에 \"반드시 잡는다\" 선전포고 (...",
     "'사이비 뇌물 검사'의 정체는 조우진…'빌런' 자처하던 김혜수, '반전' 있...",
     "조진웅 \"중요한 건 사람\"…김혜수, 비리 검사 조우진 잡는다 \"이제 시작\" (...",
-    "비리 검사인 줄 알았는데 '큰 그림'이었다…'두 번째 시그널' 김혜수, 소름..."
+    "비리 검사인 줄 알았는데 '큰 그림'이었다…'두 번째 시그널' 김혜수, 소름...",
+    "'두번째 시그널' 안재홍, '숨멎' 열연"
    ],
    "links": [
     "https://news.nate.com/view/20261208n36203",
     "https://news.nate.com/view/20261208n36356",
     "https://news.nate.com/view/20261209n00530",
-    "https://news.nate.com/view/20261209n07231"
+    "https://news.nate.com/view/20261209n07231",
+    "https://news.nate.com/view/20261209n06728"
    ],
    "articles": [
     {
@@ -410,10 +424,15 @@
      "title": "비리 검사인 줄 알았는데 '큰 그림'이었다…'두 번째 시그널' 김혜수, 소름...",
      "link": "https://news.nate.com/view/20261209n07231",
      "media": "스포츠경향"
+    },
+    {
+     "title": "'두번째 시그널' 안재홍, '숨멎' 열연",
+     "link": "https://news.nate.com/view/20261209n06728",
+     "media": "스포츠서울"
     }
    ],
    "first": "00:10",
-   "last": "13:10",
+   "last": "14:08",
    "best": 3,
    "hours": [
     "00:10",
@@ -430,16 +449,17 @@
     "09:23",
     "09:30",
     "10:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 50
+    "nate_int": 49
    },
-   "count": 4,
+   "count": 5,
    "inrank": true
   },
   {
@@ -714,8 +734,8 @@
     }
    ],
    "first": "00:10",
-   "last": "13:10",
-   "best": 4,
+   "last": "14:08",
+   "best": 3,
    "hours": [
     "00:10",
     "01:10",
@@ -730,15 +750,16 @@
     "11:08",
     "11:31",
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 4
+    "nate_pop": 10,
+    "nate_int": 3
    },
    "count": 6,
    "inrank": true
@@ -786,11 +807,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 45
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c15",
@@ -913,11 +932,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 42
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c18",
@@ -974,7 +991,8 @@
     "김유정, 지난해 '흑장미' 어디 갔나…핑크 드레스 입고 확 달라졌다",
     "튜브톱 완벽 소화…장원영, 시상식 대기실 밝힌 매혹적인 드레스 자태",
     "최산, 걸그룹 일어서자 시선 돌렸다…\"매너남\" 반응 폭발",
-    "\"내가 니들보다 못난 게 뭐야\"…혜리, '몸매 지적' 보란듯 파격 드레스(스..."
+    "\"내가 니들보다 못난 게 뭐야\"…혜리, '몸매 지적' 보란듯 파격 드레스(스...",
+    "\"귓속말하고 스킨십\"…김유정·김혜윤, 반전 친분의 연결고리는 친언니[Oh..."
    ],
    "links": [
     "https://news.nate.com/view/20261208n17352",
@@ -985,7 +1003,8 @@
     "https://news.nate.com/view/20261209n05405",
     "https://news.nate.com/view/20261208n35179",
     "https://news.nate.com/view/20261209n10626",
-    "https://news.nate.com/view/20261209n14660"
+    "https://news.nate.com/view/20261209n14660",
+    "https://news.nate.com/view/20261209n07114"
    ],
    "articles": [
     {
@@ -1032,11 +1051,16 @@
      "title": "\"내가 니들보다 못난 게 뭐야\"…혜리, '몸매 지적' 보란듯 파격 드레스(스...",
      "link": "https://news.nate.com/view/20261209n14660",
      "media": "뉴스엔"
+    },
+    {
+     "title": "\"귓속말하고 스킨십\"…김유정·김혜윤, 반전 친분의 연결고리는 친언니[Oh...",
+     "link": "https://news.nate.com/view/20261209n07114",
+     "media": "OSEN"
     }
    ],
    "first": "00:10",
-   "last": "13:10",
-   "best": 13,
+   "last": "14:08",
+   "best": 7,
    "hours": [
     "00:10",
     "01:10",
@@ -1054,17 +1078,18 @@
     "11:08",
     "11:31",
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 15,
-    "nate_int": 16
+    "nate_pop": 7,
+    "nate_int": 8
    },
-   "count": 9,
+   "count": 10,
    "inrank": true
   },
   {
@@ -1421,7 +1446,7 @@
     }
    ],
    "first": "00:10",
-   "last": "13:10",
+   "last": "14:08",
    "best": 5,
    "hours": [
     "00:10",
@@ -1441,14 +1466,15 @@
     "11:08",
     "11:31",
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 28
+    "nate_int": 32
    },
    "count": 3,
    "inrank": true
@@ -1601,7 +1627,7 @@
     }
    ],
    "first": "00:10",
-   "last": "13:10",
+   "last": "14:08",
    "best": 1,
    "hours": [
     "00:10",
@@ -1621,15 +1647,16 @@
     "11:08",
     "11:31",
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 8
+    "nate_pop": 22,
+    "nate_int": 14
    },
    "count": 3,
    "inrank": true
@@ -2193,7 +2220,7 @@
     }
    ],
    "first": "07:08",
-   "last": "13:10",
+   "last": "14:08",
    "best": 1,
    "hours": [
     "07:08",
@@ -2205,15 +2232,16 @@
     "11:08",
     "11:31",
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 6,
-    "nate_int": 2
+    "nate_pop": 1,
+    "nate_int": 1
    },
    "count": 1,
    "inrank": true
@@ -2242,7 +2270,7 @@
     }
    ],
    "first": "07:08",
-   "last": "13:10",
+   "last": "14:08",
    "best": 3,
    "hours": [
     "07:08",
@@ -2254,15 +2282,15 @@
     "11:08",
     "11:31",
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 30,
-    "nate_int": 29
+    "nate_int": 33
    },
    "count": 2,
    "inrank": true
@@ -2291,7 +2319,7 @@
     }
    ],
    "first": "07:08",
-   "last": "13:10",
+   "last": "14:08",
    "best": 7,
    "hours": [
     "07:08",
@@ -2303,14 +2331,15 @@
     "11:08",
     "11:31",
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 37
+    "nate_int": 43
    },
    "count": 2,
    "inrank": true
@@ -2332,7 +2361,7 @@
     }
    ],
    "first": "07:08",
-   "last": "13:10",
+   "last": "14:08",
    "best": 8,
    "hours": [
     "07:08",
@@ -2344,14 +2373,15 @@
     "11:08",
     "11:31",
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 35
+    "nate_int": 42
    },
    "count": 1,
    "inrank": true
@@ -2391,11 +2421,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 38
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c55",
@@ -2443,7 +2471,7 @@
     }
    ],
    "first": "08:10",
-   "last": "13:10",
+   "last": "14:08",
    "best": 5,
    "hours": [
     "08:10",
@@ -2454,15 +2482,16 @@
     "11:08",
     "11:31",
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
-    "nate_int": 11
+    "nate_pop": 17,
+    "nate_int": 13
    },
    "count": 1,
    "inrank": true
@@ -2484,7 +2513,7 @@
     }
    ],
    "first": "08:10",
-   "last": "13:10",
+   "last": "14:08",
    "best": 7,
    "hours": [
     "08:10",
@@ -2495,15 +2524,16 @@
     "11:08",
     "11:31",
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 16,
-    "nate_int": 18
+    "nate_pop": 26,
+    "nate_int": 26
    },
    "count": 1,
    "inrank": true
@@ -2516,14 +2546,16 @@
     "'의사♥' 박은영, 임신 발표하자마자 '냉부' 회식…윤남노도 축하",
     "'아들 임신' 박은영, ♥의사 남편과 방배동 입성…\"남의 집이다\"",
     "'흑백요리사' 박은영, 임신 깜짝 발표…\"내년 4월, 아들 출산\"",
-    "'4월 출산' 박은영 부부, 침실은 함께, 화장실은 따로…이유는 청결"
+    "'4월 출산' 박은영 부부, 침실은 함께, 화장실은 따로…이유는 청결",
+    "'임신' 박은영, ♥의사 남편과 화장실 따로 쓴다…\"오히려 깔끔해\" 대만족 ..."
    ],
    "links": [
     "https://news.nate.com/view/20261209n03838",
     "https://news.nate.com/view/20261208n19679",
     "https://news.nate.com/view/20261209n00304",
     "https://news.nate.com/view/20261208n12474",
-    "https://news.nate.com/view/20261209n03862"
+    "https://news.nate.com/view/20261209n03862",
+    "https://news.nate.com/view/20261209n16775"
    ],
    "articles": [
     {
@@ -2550,10 +2582,15 @@
      "title": "'4월 출산' 박은영 부부, 침실은 함께, 화장실은 따로…이유는 청결",
      "link": "https://news.nate.com/view/20261209n03862",
      "media": "MK스포츠"
+    },
+    {
+     "title": "'임신' 박은영, ♥의사 남편과 화장실 따로 쓴다…\"오히려 깔끔해\" 대만족 ...",
+     "link": "https://news.nate.com/view/20261209n16775",
+     "media": "엑스포츠뉴스"
     }
    ],
    "first": "08:10",
-   "last": "13:10",
+   "last": "14:08",
    "best": 3,
    "hours": [
     "08:10",
@@ -2564,17 +2601,17 @@
     "11:08",
     "11:31",
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 29,
-    "nate_int": 31
+    "nate_int": 41
    },
-   "count": 5,
+   "count": 6,
    "inrank": true
   },
   {
@@ -2629,7 +2666,7 @@
     }
    ],
    "first": "08:10",
-   "last": "13:10",
+   "last": "14:08",
    "best": 17,
    "hours": [
     "08:10",
@@ -2640,15 +2677,15 @@
     "11:08",
     "11:31",
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 28,
-    "nate_int": 32
+    "nate_int": 39
    },
    "count": 1,
    "inrank": true
@@ -2719,11 +2756,13 @@
    "title": "로다주, 백인 배우들에겐 포옹·아시아계 배우는 패싱?…또 인종차별 ...",
    "titles": [
     "로다주, 백인 배우들에겐 포옹·아시아계 배우는 패싱?…또 인종차별 ...",
-    "로다주, 또 아시아계 패싱?…\"벌써 몇 번째\" 누리꾼 부글"
+    "로다주, 또 아시아계 패싱?…\"벌써 몇 번째\" 누리꾼 부글",
+    "로다주, '샹치' 시무 리우 패싱 논란 갑론을박…\"의도적 무시vs억울..."
    ],
    "links": [
     "https://news.nate.com/view/20261209n04775",
-    "https://news.nate.com/view/20261209n14099"
+    "https://news.nate.com/view/20261209n14099",
+    "https://news.nate.com/view/20261209n11416"
    ],
    "articles": [
     {
@@ -2735,10 +2774,15 @@
      "title": "로다주, 또 아시아계 패싱?…\"벌써 몇 번째\" 누리꾼 부글",
      "link": "https://news.nate.com/view/20261209n14099",
      "media": "머니투데이"
+    },
+    {
+     "title": "로다주, '샹치' 시무 리우 패싱 논란 갑론을박…\"의도적 무시vs억울...",
+     "link": "https://news.nate.com/view/20261209n11416",
+     "media": "OSEN"
     }
    ],
    "first": "09:10",
-   "last": "13:10",
+   "last": "14:08",
    "best": 4,
    "hours": [
     "09:10",
@@ -2748,17 +2792,18 @@
     "11:08",
     "11:31",
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 10
+    "nate_pop": 6,
+    "nate_int": 5
    },
-   "count": 2,
+   "count": 3,
    "inrank": true
   },
   {
@@ -2814,7 +2859,7 @@
     }
    ],
    "first": "09:10",
-   "last": "13:10",
+   "last": "14:08",
    "best": 14,
    "hours": [
     "09:10",
@@ -2824,15 +2869,15 @@
     "11:08",
     "11:31",
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 25,
-    "nate_int": 27
+    "nate_int": 45
    },
    "count": 1,
    "inrank": true
@@ -2842,11 +2887,13 @@
    "title": "성동일, 자식 농사 성공…'무용 전공' 딸 성빈, 성균관대 합격",
    "titles": [
     "성동일, 자식 농사 성공…'무용 전공' 딸 성빈, 성균관대 합격",
-    "성동일 딸 성빈, 성균관대 수시 합격…발레 접고 현대무용 택한 결실"
+    "성동일 딸 성빈, 성균관대 수시 합격…발레 접고 현대무용 택한 결실",
+    "성동일이 화냈던 딸의 '돌발행동'…성균관대 합격으로 돌아왔다"
    ],
    "links": [
     "https://news.nate.com/view/20261209n06254",
-    "https://news.nate.com/view/20261209n06926"
+    "https://news.nate.com/view/20261209n06926",
+    "https://news.nate.com/view/20261209n18778"
    ],
    "articles": [
     {
@@ -2858,10 +2905,15 @@
      "title": "성동일 딸 성빈, 성균관대 수시 합격…발레 접고 현대무용 택한 결실",
      "link": "https://news.nate.com/view/20261209n06926",
      "media": "스포츠조선"
+    },
+    {
+     "title": "성동일이 화냈던 딸의 '돌발행동'…성균관대 합격으로 돌아왔다",
+     "link": "https://news.nate.com/view/20261209n18778",
+     "media": "스포츠서울"
     }
    ],
    "first": "09:10",
-   "last": "13:10",
+   "last": "14:08",
    "best": 1,
    "hours": [
     "09:10",
@@ -2871,7 +2923,8 @@
     "11:08",
     "11:31",
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_pop",
@@ -2879,9 +2932,9 @@
    ],
    "now": {
     "nate_pop": 4,
-    "nate_int": 3
+    "nate_int": 4
    },
-   "count": 2,
+   "count": 3,
    "inrank": true
   },
   {
@@ -2901,7 +2954,7 @@
     }
    ],
    "first": "09:10",
-   "last": "13:10",
+   "last": "14:08",
    "best": 14,
    "hours": [
     "09:10",
@@ -2911,15 +2964,16 @@
     "11:08",
     "11:31",
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 19,
-    "nate_int": 24
+    "nate_pop": 29,
+    "nate_int": 29
    },
    "count": 1,
    "inrank": true
@@ -2989,20 +3043,27 @@
    "id": "c64",
    "title": "'90세 현역' 신구, 불안정한 걸음에 손까지 덜덜…\"눈물 난다\" 건강 우...",
    "titles": [
-    "'90세 현역' 신구, 불안정한 걸음에 손까지 덜덜…\"눈물 난다\" 건강 우..."
+    "'90세 현역' 신구, 불안정한 걸음에 손까지 덜덜…\"눈물 난다\" 건강 우...",
+    "'90세' 신구, 5개월 사이 달라진 근황…건재했던 '짠한형' 재조명 속 ..."
    ],
    "links": [
-    "https://news.nate.com/view/20261209n06320"
+    "https://news.nate.com/view/20261209n06320",
+    "https://news.nate.com/view/20261209n18840"
    ],
    "articles": [
     {
      "title": "'90세 현역' 신구, 불안정한 걸음에 손까지 덜덜…\"눈물 난다\" 건강 우...",
      "link": "https://news.nate.com/view/20261209n06320",
      "media": "스포츠조선"
+    },
+    {
+     "title": "'90세' 신구, 5개월 사이 달라진 근황…건재했던 '짠한형' 재조명 속 ...",
+     "link": "https://news.nate.com/view/20261209n18840",
+     "media": "스포츠서울"
     }
    ],
    "first": "09:15",
-   "last": "13:10",
+   "last": "14:08",
    "best": 2,
    "hours": [
     "09:15",
@@ -3012,17 +3073,18 @@
     "11:08",
     "11:31",
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 7,
-    "nate_int": 5
+    "nate_pop": 2,
+    "nate_int": 6
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -3089,20 +3151,27 @@
    "id": "c67",
    "title": "고현정, 15년 만 예능 MC 복귀에 뜬금 표절 의혹…유사성 제기 작가 \"이건...",
    "titles": [
-    "고현정, 15년 만 예능 MC 복귀에 뜬금 표절 의혹…유사성 제기 작가 \"이건..."
+    "고현정, 15년 만 예능 MC 복귀에 뜬금 표절 의혹…유사성 제기 작가 \"이건...",
+    "고현정 예능 복귀작 '표절 논란'…\"제목까지 똑같아\" vs \"그 제목 아니야\""
    ],
    "links": [
-    "https://news.nate.com/view/20261209n06666"
+    "https://news.nate.com/view/20261209n06666",
+    "https://news.nate.com/view/20261209n17108"
    ],
    "articles": [
     {
      "title": "고현정, 15년 만 예능 MC 복귀에 뜬금 표절 의혹…유사성 제기 작가 \"이건...",
      "link": "https://news.nate.com/view/20261209n06666",
      "media": "스포츠조선"
+    },
+    {
+     "title": "고현정 예능 복귀작 '표절 논란'…\"제목까지 똑같아\" vs \"그 제목 아니야\"",
+     "link": "https://news.nate.com/view/20261209n17108",
+     "media": "헤럴드경제"
     }
    ],
    "first": "09:15",
-   "last": "13:10",
+   "last": "14:08",
    "best": 4,
    "hours": [
     "09:15",
@@ -3112,17 +3181,18 @@
     "11:08",
     "11:31",
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 20
+    "nate_pop": 30,
+    "nate_int": 21
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -3231,22 +3301,23 @@
     }
    ],
    "first": "10:10",
-   "last": "13:10",
+   "last": "14:08",
    "best": 5,
    "hours": [
     "10:10",
     "11:08",
     "11:31",
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 18,
-    "nate_int": 13
+    "nate_pop": 24,
+    "nate_int": 16
    },
    "count": 1,
    "inrank": true
@@ -3268,22 +3339,22 @@
     }
    ],
    "first": "10:10",
-   "last": "13:10",
+   "last": "14:08",
    "best": 22,
    "hours": [
     "10:10",
     "11:08",
     "11:31",
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 27,
-    "nate_int": 30
+    "nate_int": 38
    },
    "count": 1,
    "inrank": true
@@ -3343,21 +3414,22 @@
     }
    ],
    "first": "11:08",
-   "last": "13:10",
+   "last": "14:08",
    "best": 1,
    "hours": [
     "11:08",
     "11:31",
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 1,
-    "nate_int": 1
+    "nate_pop": 3,
+    "nate_int": 2
    },
    "count": 2,
    "inrank": true
@@ -3379,21 +3451,22 @@
     }
    ],
    "first": "11:08",
-   "last": "13:10",
+   "last": "14:08",
    "best": 5,
    "hours": [
     "11:08",
     "11:31",
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 12,
-    "nate_int": 9
+    "nate_pop": 27,
+    "nate_int": 20
    },
    "count": 1,
    "inrank": true
@@ -3415,21 +3488,22 @@
     }
    ],
    "first": "11:08",
-   "last": "13:10",
+   "last": "14:08",
    "best": 2,
    "hours": [
     "11:08",
     "11:31",
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 6
+    "nate_pop": 19,
+    "nate_int": 12
    },
    "count": 1,
    "inrank": true
@@ -3463,11 +3537,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 40
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c84",
@@ -3486,21 +3558,22 @@
     }
    ],
    "first": "11:08",
-   "last": "13:10",
+   "last": "14:08",
    "best": 14,
    "hours": [
     "11:08",
     "11:31",
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 15
+    "nate_pop": 16,
+    "nate_int": 18
    },
    "count": 1,
    "inrank": true
@@ -3522,13 +3595,14 @@
     }
    ],
    "first": "11:08",
-   "last": "13:10",
+   "last": "14:08",
    "best": 16,
    "hours": [
     "11:08",
     "11:31",
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_int"
@@ -3556,19 +3630,20 @@
     }
    ],
    "first": "11:08",
-   "last": "13:10",
+   "last": "14:08",
    "best": 23,
    "hours": [
     "11:08",
     "11:31",
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 23
+    "nate_int": 35
    },
    "count": 1,
    "inrank": true
@@ -3620,19 +3695,19 @@
     }
    ],
    "first": "12:10",
-   "last": "13:10",
+   "last": "14:08",
    "best": 22,
    "hours": [
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 26
+    "nate_int": 36
    },
    "count": 1,
    "inrank": true
@@ -3654,19 +3729,20 @@
     }
    ],
    "first": "12:10",
-   "last": "13:10",
+   "last": "14:08",
    "best": 20,
    "hours": [
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 25
+    "nate_pop": 28,
+    "nate_int": 27
    },
    "count": 1,
    "inrank": true
@@ -3697,11 +3773,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 48
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c91",
@@ -3720,19 +3794,19 @@
     }
    ],
    "first": "12:10",
-   "last": "13:10",
+   "last": "14:08",
    "best": 24,
    "hours": [
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 24,
-    "nate_int": 33
+    "nate_int": 37
    },
    "count": 1,
    "inrank": true
@@ -3763,22 +3837,22 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 49
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c93",
    "title": "[포토] '가족계획2' 배두나, 아무나 소화 못하는 승마복 패션",
    "titles": [
     "[포토] '가족계획2' 배두나, 아무나 소화 못하는 승마복 패션",
-    "[포토] '가족계획2' 이수현, 롱다리로 사뿐 사뿐"
+    "[포토] '가족계획2' 이수현, 롱다리로 사뿐 사뿐",
+    "류승범 떠나고 박병은 합류…'가족계획2', 시즌1 영광 재현할까(종합)"
    ],
    "links": [
     "https://news.nate.com/view/20261209n14428",
-    "https://news.nate.com/view/20261209n15210"
+    "https://news.nate.com/view/20261209n15210",
+    "https://news.nate.com/view/20261209n16940"
    ],
    "articles": [
     {
@@ -3790,22 +3864,30 @@
      "title": "[포토] '가족계획2' 이수현, 롱다리로 사뿐 사뿐",
      "link": "https://news.nate.com/view/20261209n15210",
      "media": "조이뉴스24"
+    },
+    {
+     "title": "류승범 떠나고 박병은 합류…'가족계획2', 시즌1 영광 재현할까(종합)",
+     "link": "https://news.nate.com/view/20261209n16940",
+     "media": "더팩트"
     }
    ],
    "first": "12:10",
-   "last": "13:10",
-   "best": 41,
+   "last": "14:08",
+   "best": 5,
    "hours": [
     "12:10",
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
-    "nate_int"
+    "nate_int",
+    "nate_pop"
    ],
    "now": {
-    "nate_int": 41
+    "nate_pop": 5,
+    "nate_int": 31
    },
-   "count": 2,
+   "count": 3,
    "inrank": true
   },
   {
@@ -3825,18 +3907,19 @@
     }
    ],
    "first": "13:10",
-   "last": "13:10",
+   "last": "14:08",
    "best": 2,
    "hours": [
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 2,
-    "nate_int": 14
+    "nate_pop": 8,
+    "nate_int": 9
    },
    "count": 1,
    "inrank": true
@@ -3858,16 +3941,19 @@
     }
    ],
    "first": "13:10",
-   "last": "13:10",
+   "last": "14:08",
    "best": 3,
    "hours": [
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
-    "nate_pop"
+    "nate_pop",
+    "nate_int"
    ],
    "now": {
-    "nate_pop": 3
+    "nate_pop": 20,
+    "nate_int": 23
    },
    "count": 1,
    "inrank": true
@@ -3889,18 +3975,84 @@
     }
    ],
    "first": "13:10",
-   "last": "13:10",
+   "last": "14:08",
    "best": 23,
    "hours": [
-    "13:10"
+    "13:10",
+    "14:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 34
+    "nate_int": 40
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c97",
+   "title": "\"노처녀 남자 꼬셔 시집이나 가라\" 악플 박제한 경리 \"명령하지 마라\" 사이...",
+   "titles": [
+    "\"노처녀 남자 꼬셔 시집이나 가라\" 악플 박제한 경리 \"명령하지 마라\" 사이..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261209n18034"
+   ],
+   "articles": [
+    {
+     "title": "\"노처녀 남자 꼬셔 시집이나 가라\" 악플 박제한 경리 \"명령하지 마라\" 사이...",
+     "link": "https://news.nate.com/view/20261209n18034",
+     "media": "뉴스엔"
+    }
+   ],
+   "first": "14:08",
+   "last": "14:08",
+   "best": 9,
+   "hours": [
+    "14:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 9,
+    "nate_int": 10
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c98",
+   "title": "캣츠아이 윤채, 인기 이 정도였어? 티모시 샬라메, 실물 영접에 욕설까지[...",
+   "titles": [
+    "캣츠아이 윤채, 인기 이 정도였어? 티모시 샬라메, 실물 영접에 욕설까지[..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261209n09755"
+   ],
+   "articles": [
+    {
+     "title": "캣츠아이 윤채, 인기 이 정도였어? 티모시 샬라메, 실물 영접에 욕설까지[...",
+     "link": "https://news.nate.com/view/20261209n09755",
+     "media": "OSEN"
+    }
+   ],
+   "first": "14:08",
+   "last": "14:08",
+   "best": 14,
+   "hours": [
+    "14:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 14,
+    "nate_int": 44
    },
    "count": 1,
    "inrank": true
@@ -4050,9 +4202,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "14:08",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-09T13:10:42.774303+09:00",
+ "updated": "2026-12-09T14:08:34.832889+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

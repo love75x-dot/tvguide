@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-09 23:08 (한국 시간)
+갱신: 2026-12-10 00:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 48건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **혈압** (질환·증상, 기사 29건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
@@ -18,6 +18,8 @@
 - **코로나** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
 
 ## 최근 24시간 건강 소식
+- 겨울로 가는 계절에 좋은 고구마와 호박 (koreatimes.com) https://www.koreatimes.com/article/11634602?utm_source=naver
+- [사설]기대수명 84세 시대, 울산 건강수명 높여야 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1074806
 - 양산시, 인형극으로 알레르기비염 예방 법 교육 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600657
 - “금연, 도대체 몇 년 해야 효과 있나”…115만명 추적해 보니 ‘딱 이 ... (seoul.co.kr) https://www.seoul.co.kr/news/life/health-news/2026/12/09/20261209500206?wlog_tag3=naver
 - “눈 뜨자마자 ‘이것’ 드세요”…쾌변 돕고 장 건강 지키는 아침 습관... (kormedi.com) https://kormedi.com/?p=2921159
@@ -46,5 +48,3 @@
 - 이경규, “ 혈당 오를까봐 참는다”… 탄수화물 많아 위험한 ‘면 요리’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902742.html
 - 세종시 농작업 재해 예방 성과낸 '박정윤 팀장 국무총리 표창' (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=941547
 - 생선 많이 먹을수록 우울증 위험 낮아…육류는 종류별 연관성 달라 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630309
-- 집에서 잰 체중으로 간경변 복수 악화 살핀다…호주 연구 팀, 앱 시험 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630310
-- “홀로 액화질소 다루다 참변… 난임병원 연구원 ‘2인 1조’ 의무화해... (kmib.co.kr) https://www.kmib.co.kr/article/20261209502260

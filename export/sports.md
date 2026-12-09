@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-09 23:08 (한국 시간)
+갱신: 2026-12-10 00:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 162건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
-- **구자욱** (야구, 기사 92건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
-- **안세영** (기타 종목, 기사 49건) · 많이 다룬 방향: 경기 결과
-- **김도영** (야구, 기사 44건) · 많이 다룬 방향: 경기 결과, 이적·계약
-- **손흥민** (축구, 기사 37건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **이강인** (축구, 기사 35건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **김민재** (축구, 기사 22건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
-- **이정후** (야구, 기사 9건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **K리그** (축구, 기사 160건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **구자욱** (야구, 기사 90건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
+- **안세영** (기타 종목, 기사 52건) · 많이 다룬 방향: 경기 결과
+- **김도영** (야구, 기사 45건) · 많이 다룬 방향: 경기 결과, 이적·계약
+- **손흥민** (축구, 기사 41건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **이강인** (축구, 기사 36건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **김민재** (축구, 기사 24건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
+- **쇼트트랙** (기타 종목, 기사 9건) · 많이 다룬 방향: 대표팀
 - **KBO** (야구, 기사 8건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **강백호** (야구, 기사 8건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **원태인** (야구, 기사 8건) · 많이 다룬 방향: 이적·계약
-- **쇼트트랙** (기타 종목, 기사 7건) · 많이 다룬 방향: 대표팀
 - **이정현** (농구, 기사 7건) · 많이 다룬 방향: 부상, 대표팀
+- **이정후** (야구, 기사 7건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **KLPGA** (골프, 기사 6건) · 많이 다룬 방향: 경기 결과
 - **양민혁** (축구, 기사 6건) · 많이 다룬 방향: 경기 결과
 
 ## 지금 스포츠 이슈
-1. **K리그** (언론사 23곳)
+1. **이랜드** (언론사 24곳)
+   - '1부 승격 삼세번 도전' 이랜드 김도균 감독 "의도대로 흘러간 경기 나... https://www.xportsnews.com/article/2227596
+   - [ K리그 ] 광주FC, 서울 이랜드와 승강 PO 1차전 1-1 무승부...12일 최종전... https://www.gukjenews.com/news/articleView.html?idxno=3777492
+   - 선제골 지키지 못한 이랜드… 김도균 감독 “2차전은 똑같은 상황” https://www.sportsworldi.com/newsView/20261209519754
+2. **광주** (언론사 22곳)
+   - 승강PO 운명은 2차전에서…서울E·광주 무승부 http://www.yonhapnewstv.co.kr/news/MYH20261209233339vni
+   - '점유율'의 광주와 '역습' 이랜드의 대결... 승부 가리지 못했다 https://www.stnsports.co.kr/news/articleView.html?idxno=326511
+   - K리그 1 광주, 2부 서울E와 승강PO 1-1 비겨 https://www.yna.co.kr/view/PYH20261209218400007?input=1196m
+3. **SOOP** (언론사 18곳)
+   - '러셀 38점' OK저축은행, 삼성화재 제압…SOOP 창단 첫 원정 승 http://www.yonhapnewstv.co.kr/news/MYH20261209233603pEU
+   - 최하위 SOOP, 경기감각 올라온다... 정관장 3-1로 꺾어 https://www.stnsports.co.kr/news/articleView.html?idxno=326512
+   - ‘선두 잡더니 정관장까지’ 확 달라진 김세진호 SOOP https://www.dailian.co.kr/news/view/1725411/?sc=Naver
+4. **안세영** (언론사 20곳)
+   - '12승 정조준' 안세영 , 배드민턴 왕중왕전 첫판 완승 https://www.slist.kr/news/articleView.html?idxno=788547
+   - 질 줄 모르는 안세영 … 왕중왕전 첫 경기부터 '압도적 파워' https://www.dkilbo.com/news/articleView.html?idxno=563985
+   - 전무후무 '12승' 정조준 안세영 , 배드민턴 왕중왕전 첫판 완승(종합) https://www.yna.co.kr/view/AKR20261209099251007?input=1195m
+5. **K리그** (언론사 20곳)
+   - '1골 1도움' 엄원상, K리그 1 38라운드 MVP 선정 http://www.yonhapnewstv.co.kr/news/MYH20261209233516UYh
    - K리그 1 광주, 2부 서울E와 승강PO 1-1 비겨 https://www.yna.co.kr/view/PYH20261209218400007?input=1196m
    - K리그 2 안산, 최문식 감독과 1년 만에 동행 마무리 https://www.newsis.com/view/NISX20261209_0003902739
-   - [프로축구] K리그 2 안산, 최문식 감독과 1년만에 결별 https://www.newspim.com/news/view/20261209001266
-2. **이랜드** (언론사 21곳)
-   - 광주FC, 서울 이랜드와 승강PO 첫판 무승부... 12일 최종전 http://www.hansbiz.co.kr/news/articleView.html?idxno=892373
+6. **1차전 무승부** (언론사 9곳)
+   - [ K리그 ] 광주FC, 서울 이랜드와 승강 PO 1차전 1-1 무승부...12일 최종전... https://www.gukjenews.com/news/articleView.html?idxno=3777492
+   - [kpo.interview] '승강 PO 1차전은 무승부'... 김도균 감독 "선수들은 준... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102059
    - '승강 PO 1차전 무승부' 서울 이랜드 김도균 감독 "승격 못하면 감독으... https://www.mydaily.co.kr/page/view/2026120921270262259
-   - ‘강등이냐 첫 승격이냐’ 광주-서울 이랜드, 결국 마지막 90분으로 https://www.dailian.co.kr/news/view/1725403/?sc=Naver
-3. **광주** (언론사 21곳)
-   - K리그 1 광주, 2부 서울E와 승강PO 1-1 비겨 https://www.yna.co.kr/view/PYH20261209218400007?input=1196m
-   - ‘강등이냐 첫 승격이냐’ 광주-서울 이랜드, 결국 마지막 90분으로 https://www.dailian.co.kr/news/view/1725403/?sc=Naver
-   - K리그 1 마지막 티켓, 끝의 끝까지 간다→이랜드 vs 광주 결국 2차전 혈투... https://www.xportsnews.com/article/2227587
-4. **SOOP** (언론사 17곳)
-   - ‘선두 잡더니 정관장까지’ 확 달라진 김세진호 SOOP https://www.dailian.co.kr/news/view/1725411/?sc=Naver
-   - 신생팀 SOOP, 창단 첫 원정승... 정관장은 5연패 https://www.hankookilbo.com/news/article/A2026120921340000620?did=NA
-   - '러셀 38점' OK저축은행, 삼성화재에 대역전승…SOOP은 정관장 격파(종합... https://www.newsis.com/view/NISX20261209_0003902673
-5. **흥국생명** (언론사 16곳)
-   - '빅토리아 28점' IBK기업은행, 흥국생명 제압…한국전력, KB손보에 역전... http://www.yonhapnewstv.co.kr/news/MYH20261208232520mvD
-   - '빅토리아 28점' 기업은행, 흥국생명 잡고 선두권 추격 https://news.sbs.co.kr/news/endPage.do?news_id=N1008883703&plink=ORI&cooper=NAVER
-   - 미와 부상으로 빠졌지만…빅토리아 28점 제 몫 IBK기업은행, 흥국생명 3... https://www.mydaily.co.kr/page/view/2026120822234569947
-6. **안세영** (언론사 16곳)
-   - 안세영 , 가뿐히 56연승 달리고도 “어떻게 하면 발전할까요?” https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734649&ref=A
-   - 또 압도…무적의 안세영! 왕중왕전서 '시즌 12연승' 도전 https://news.jtbc.co.kr/article/NB12332191?influxDiv=NAVER
-   - 안세영 다음 상대는 왕즈이 꺾은 '日 아이돌' 미야자키…"이길 가능성이... https://mhnse.com/news/articleView.html?idxno=1731196
 
 ## 최근 24시간 스포츠 소식
-- ‘스피드퀸’ 맏언니 신새봄 “내가 따라잡을게” 계주 리더십에 김효진... (newsen.com) https://www.newsen.com/news_view.php?uid=202612092309251710
-- [오피셜]"인간승리 아이콘" '손흥민 절친' 크리스티안 에릭센, 결국 그라... (sportschosun.com) https://www.sportschosun.com/football/2026-12-09/202612090100060470004634
-- [AI상보] '러셀 38점' OK저축은행, 삼성화재에 '리버스 스윕승' (newspim.com) https://www.newspim.com/news/view/20261209001282
-- ‘스피드퀸’ 박윤정, 계주 명단 제외되자 “내가 안 타는 게 맞아” 울... (newsen.com) https://www.newsen.com/news_view.php?uid=202612092304341710
-- K리그 1 광주, 2부 서울E와 승강PO 1-1 비겨 (yna.co.kr) https://www.yna.co.kr/view/PYH20261209218400007?input=1196m
-- "100점, 아니 100점 이상이야" 이강인 존재하는 ATM 라커룸 단결력은 굳... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102062
-- [EASL] ‘3점슛 3개+6어시스트’ 성공적 복귀전 치른 이정현 “무리하지... () https://m.sports.naver.com/basketball/article/065/0000305922
-- 손흥민의 EPL 첫 골 도운 에릭센, 34세에 은퇴..."모든 순간이 좋았다" (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04913446645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- [EASL] '3점차 패패' 알바크 도쿄 라이언 리치맨 감독, "한국 농구 강하... () https://m.sports.naver.com/basketball/article/065/0000305919
-- 광주FC, 서울 이랜드와 승강PO 첫판 무승부... 12일 최종전 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=892373
-- 남자는 韓 이강인, 여자는 日 하세가와! AIPS 체육기자들이 뽑은 아시아... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120922475947016
-- [오피셜] '35세' 손흥민 방출이냐 중용이냐!…SON 활용법 드디어 나온다... (xportsnews.com) https://www.xportsnews.com/article/2227613
-- '군대 안간다'고 외친 이기혁, 병역특례 서류 재차 제출 (kado.net) https://www.kado.net/news/articleView.html?idxno=2090486
-- 허훈 26점·허웅 11점…KCC, 세 번째 맞대결 만에 삼성 제압 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261209224019AqZ
-- 조희대 탄핵 추진에 변호사 연서명 등장…"탄핵 사유 아니다" (news1.kr) https://www.news1.kr/society/court-prosecution/6381797
-- 안산그리너스FC, 최문식 감독과 동행에 마침표 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3777462
-- '이럴 수가' 왕빈+호키 67점에도 충격의 '리버스 스윕' 패배...국내 선수... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120922362076519
-- OK, 삼성화재에 0-2→3-2 역전승…시즌 첫 5세트 승리(종합) (news1.kr) https://www.news1.kr/sports/volleyball/6381796
-- OK저축은행, 5세트 혈투 끝에 삼성화재 제압 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008885747&plink=ORI&cooper=NAVER
-- '韓 국가대표 수비수' 김민재 날벼락, 재계약 협상 변수 될까...이적 이... (sportschosun.com) https://www.sportschosun.com/football/2026-12-09/202612090100059830004593
-- “에이전트를 통해 듣는 것보다 직접 진심을…추천하지 않습니다” 구자... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120922234015158
-- 러셀 38점 폭발…OK저축은행, 삼성화재에 풀세트 대역전승 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16297576
-- ‘선두 잡더니 정관장까지’ 확 달라진 김세진호 SOOP (dailian.co.kr) https://www.dailian.co.kr/news/view/1725411/?sc=Naver
-- "조금 더 버텨주고 싶었어"…서울E GK 민성준, 무승부 속 빛난 책임감[승... (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6945094
-- '0:2->3:2 대역전승' OK저축은행, 삼성화재 꺾었다...러셀 38득점 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04847846645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- OK저축은행, 삼성화재에 대역전승...러셀 38점 (ytn.co.kr) https://www.ytn.co.kr/_ln/0107_202612092218307731
-- '슈돌' 김종민 "子, 태동 엄청나… 손흥민 같은 축구선수 될 것 같아" (enews.imbc.com) http://enews.imbc.com/News/RetrieveNewsInfo/527632
-- [프로 배구 중간순위] 9일 (yna.co.kr) https://www.yna.co.kr/view/AKR20261203196255007?input=1195m
-- 신생팀 SOOP, 창단 첫 원정승... 정관장은 5연패 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026120921340000620?did=NA
-- 허훈 26득점, 허웅 쐐기 3점포...KCC 공동 5위 도약, 삼성은 2위로 밀려나 (seoul.co.kr) https://www.seoul.co.kr/news/sport/basketball/2026/12/09/20261209500306?wlog_tag3=naver
+- 페이커와 레이저, 파트너십 11주년 기념 싱가포르서 글로벌 팬미팅 개최 (fomos.kr) https://www.fomos.kr/redirect/news_view?news_cate_id=39&entry_id=158058
+- [데스크 칼럼] 느림보 일본에 뒤지는 한국 (hankyung.com) https://www.hankyung.com/article/2026120901221
+- 김도영, 동아스포츠대상으로 시상식 대미 장식…2024년 이후 2년 만에 탈... (sports.donga.com) https://sports.donga.com/sports/article/all/20261210/135167161/1
+- '12승 정조준' 안세영 , 배드민턴 왕중왕전 첫판 완승 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=788547
+- 레이저와 11년 동행 '페이커' 이상혁, "불사대마왕 별명이 제품으로 구... (fomos.kr) https://www.fomos.kr/redirect/news_view?news_cate_id=39&entry_id=158057
+- "파격 승부수" 올시즌 0경기→0-2에서 '깜짝 투입', 게임 체인저로 '리버... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026120923003116538
+- 질 줄 모르는 안세영 … 왕중왕전 첫 경기부터 '압도적 파워' (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=563985
+- '커리를 위해' 대형 영입 예고한 GSW... 진짜 라스트 댄스가 온다? () https://m.sports.naver.com/basketball/article/065/0000305925
+- 월드컵·아시안게임 누빈 오렌지 군단 '육성의 힘' (kado.net) https://www.kado.net/news/articleView.html?idxno=2090446
+- 한국 축구 U-20 아시안컵 조별리그 '남북 대결' (kado.net) https://www.kado.net/news/articleView.html?idxno=2090442
+- '러셀 38점·전광인 결승 블로킹' OK저축은행, 3경기 연속 풀세트 혈투 ... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436516
+- 쇼트트랙 국가대표 심석희, ANOC 어워즈 시상대 영예 (kado.net) https://www.kado.net/news/articleView.html?idxno=2090443
+- 후임은 벤투? 시상식 굴욕 전북, 새판짜기 돌입 (dailian.co.kr) https://www.dailian.co.kr/news/view/1725238/?sc=Naver
+- 안전 문제 여전한데… 철거·재건축 '감감' (kado.net) https://www.kado.net/news/articleView.html?idxno=2090421
+- "한국 선수가 다친 무릎만 공격" 눈물 쏟았던 인도 선수…이제 평정심 ... (xportsnews.com) https://www.xportsnews.com/article/2227529
+- [오피셜]'월드컵 출전 목표' 손흥민 LA FC 결별→'토트넘 임대' 시나리오... (sportschosun.com) https://www.sportschosun.com/football/2026-12-09/202612090100059290004553
+- 삼성 떠난 구자욱의 눈물 인사, “TV 보며 같이 울었어요” 원태인의 고... (osen.co.kr) http://www.osen.co.kr/article/G1112921247
+- ‘강릉의 딸’ 심석희가 이끈 女쇼트트랙, 세계 최고의 여자팀 수상 영... (kwnews.co.kr) https://www.kwnews.co.kr/article/20261209501345
+- 강원FC의 겨울 방학숙제 ‘집토끼 지키기’ (kwnews.co.kr) https://www.kwnews.co.kr/article/20261209501441
+- 2026 동아스포츠대상을 빛낸 영광의 얼굴은? (sports.donga.com) https://sports.donga.com/sports/article/all/20261209/135165098/1
+- 정장 바꿔입고…오전 훈련→오후 시상식 강행군도 OK, 동아스포츠대상... (sports.donga.com) https://sports.donga.com/sports/article/all/20261209/135170226/1
+- ‘한국선수단 월드투어 파이널스 첫 날 승률 100% 달성’ 여자복식 백하... (osen.co.kr) http://www.osen.co.kr/article/G1112921517
+- SSG, 청라돔 프로젝트의 마지막 퍼즐은 ‘박성한 잡기’ [김대호의 야구... (tf.co.kr) https://news.tf.co.kr/read/baseball/2399180.htm
+- "매우 형편없는 수비였다" 前 바이에른 뮌헨 수비수 충격 혹평! 김민재 ... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1731046
+- 고맙다 '불사조' 상무, 이제 한국 축구의 뿌리가 되어다오 [박순규의 창... (tf.co.kr) https://news.tf.co.kr/read/soccer/2398820.htm
+- 이래서 MLB서 버티는구나! '삼성 출신' 37세 우완 에이스, 6K 호투로 시즌... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553770884
+- 경기 때도 웃음꽃, 그 뒤엔 동병상련 (joongang.co.kr) https://www.joongang.co.kr/article/25486162
+- 수비 전문 아니었어? 중거리포 펑펑 터뜨리는 박정웅 (isplus.com) https://isplus.com/article/view/isp202612090059
+- [오피셜] 손흥민과 'DESK' 라인 구성했던 MF 에릭센, 심정지 딛고 일어섰... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700345
+- 대만 이어 日도 들썩…치어리더 안지현에 "압도적 미녀" (newsis.com) https://www.newsis.com/view/NISX20261209_0003901257

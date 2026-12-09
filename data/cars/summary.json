@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T23:08:45.232481+09:00",
+ "updated": "2026-12-10T00:10:54.271988+09:00",
  "hot": [
   {
    "name": "싼타페",
-   "count": 22,
-   "prev": 25,
-   "rise": 5,
+   "count": 21,
+   "prev": 18,
+   "rise": -30,
    "moto": false,
    "why": [
     "출시"
@@ -14,8 +14,8 @@
   {
    "name": "X5",
    "count": 13,
-   "prev": 17,
-   "rise": 29,
+   "prev": 11,
+   "rise": -21,
    "moto": false,
    "why": [
     "출시"
@@ -23,9 +23,9 @@
   },
   {
    "name": "넥쏘",
-   "count": 6,
+   "count": 5,
    "prev": 0,
-   "rise": -3,
+   "rise": -32,
    "moto": false,
    "why": [
     "판매 1위"
@@ -34,8 +34,8 @@
   {
    "name": "쏘렌토",
    "count": 5,
-   "prev": 7,
-   "rise": -2,
+   "prev": 3,
+   "rise": -34,
    "moto": false,
    "why": [
     "판매 1위"
@@ -44,18 +44,8 @@
   {
    "name": "모델 Y",
    "count": 5,
-   "prev": 11,
-   "rise": 3,
-   "moto": false,
-   "why": [
-    "판매 1위"
-   ]
-  },
-  {
-   "name": "투싼",
-   "count": 4,
-   "prev": 1,
-   "rise": 0,
+   "prev": 5,
+   "rise": -29,
    "moto": false,
    "why": [
     "판매 1위"
@@ -65,15 +55,25 @@
    "name": "스포티지",
    "count": 4,
    "prev": 0,
-   "rise": 0,
+   "rise": -33,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "투싼",
+   "count": 3,
+   "prev": 1,
+   "rise": -34,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
   },
   {
    "name": "스타리아",
    "count": 2,
    "prev": 0,
-   "rise": 3,
+   "rise": -26,
    "moto": false,
    "why": []
   },
@@ -81,7 +81,7 @@
    "name": "타스만",
    "count": 2,
    "prev": 0,
-   "rise": -2,
+   "rise": -33,
    "moto": false,
    "why": []
   },
@@ -89,28 +89,12 @@
    "name": "렉스턴",
    "count": 2,
    "prev": 3,
-   "rise": -6,
+   "rise": -36,
    "moto": false,
    "why": []
   }
  ],
  "calendar": [
-  {
-   "name": "포터",
-   "status": "out",
-   "date": "2026-12-03",
-   "title": "현대차 차세대 포터 출시 임박…침체한 1t 트럭 시장 '반등' 주목",
-   "link": "https://www.ajunews.com/view/20261203160900524",
-   "moto": false
-  },
-  {
-   "name": "GV90",
-   "status": "out",
-   "date": "2026-12-03",
-   "title": "무뇨스 현대 차 사장 “GV90 초기 반응 놀라워…미국 등 해외 시장 출시 ...",
-   "link": "https://www.etoday.co.kr/news/view/2656658",
-   "moto": false
-  },
   {
    "name": "싼타페",
    "status": "out",
@@ -125,6 +109,14 @@
    "date": "2026-12-08",
    "title": "BMW 코리아, 8년 만에 완전변경 프리미엄 SAV '더 뉴 X5' 국내 출시",
    "link": "https://www.imaeil.com/page/view/2026120810360863353",
+   "moto": false
+  },
+  {
+   "name": "GV90",
+   "status": "tbd",
+   "date": null,
+   "title": "제네시스, GV90 미국 출시 앞두고 뉴욕 공략⋯한국적 럭셔리 전면에",
+   "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602750",
    "moto": false
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:08:45.232481+09:00",
+ "updated": "2026-12-10T00:10:54.271988+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -932,6 +932,28 @@
    ]
   },
   {
+   "name": "고구마",
+   "kind": "식품·제철",
+   "count": 2,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "겨울로 가는 계절에 좋은 고구마와 호박",
+     "link": "https://www.koreatimes.com/article/11634602?utm_source=naver",
+     "t": "2026-12-10T00:12:00+09:00",
+     "by": "koreatimes.com"
+    },
+    {
+     "title": "감자 먹을까 고구마 먹을까… 혈당 비교의 함정",
+     "link": "https://www.segye.com/newsView/20261123509340?OutUrl=naver",
+     "t": "2026-12-07T10:06:00+09:00",
+     "by": "segye.com"
+    }
+   ]
+  },
+  {
    "name": "대상포진",
    "kind": "질환·증상",
    "count": 2,
@@ -1012,28 +1034,6 @@
      "link": "https://kormedi.com/?p=2919772",
      "t": "2026-12-07T10:06:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "억제",
-   "kind": "기타",
-   "count": 2,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "담수식물서 피부세포 멜라닌 색소 억제 효능 발견",
-     "link": "https://tk.newdaily.co.kr/site/data/html/2026/12/09/2026120950274.html",
-     "t": "2026-12-09T15:18:00+09:00",
-     "by": "tk.newdaily.co.kr"
-    },
-    {
-     "title": "낙동강생물자원관, 대가래 추출물서 멜라닌 생성 억제 효능 확인",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1433700",
-     "t": "2026-12-09T11:18:00+09:00",
-     "by": "daily.hankooki.com"
     }
    ]
   }

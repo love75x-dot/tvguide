@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-10 02:10 (한국 시간)
+갱신: 2026-12-10 03:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **6G** (언론사 39곳)
    - LG유플러스, 6G·AI 융합 기술 공개…LG전자·엔비디아와 피지컬 AI 협력 https://www.webeconomy.co.kr/news/articleView.html?idxno=2409442
@@ -52,7 +52,7 @@
    - LG엔솔 글로벌 공장 15곳 생산 재개 … 사이버 공격에 87시간 셧다운 http://www.worktoday.co.kr/news/articleView.html?idxno=93537
    - LG엔솔, 사이버 공격에 멈췄던 글로벌 공장 15곳 모두 재가동 https://www.newsway.co.kr/news/view?ud=2026121000003679579
    - 사이버 공격에 멈췄던 LG엔솔…87시간 만에 국내외 생산시설 전면 재가... https://www.industrynews.co.kr/news/articleView.html?idxno=91201
-2. **해킹** (언론사 46곳)
+2. **해킹** (언론사 44곳)
    - 원격접속 솔루션 팀뷰어, 위험도 10점 만점 해킹 취약점 발견…긴급 패... https://www.dailysecu.com/news/articleView.html?idxno=210122
    - 인증 없이 웹서버 해킹 가능한 MS 닷넷 취약점 …위험도 9.8 https://www.dailysecu.com/news/articleView.html?idxno=210121
    - 개인정보 위, 해킹 대응 예산 삭감 논란에 해명…"사고 대응에 119억원 투... https://www.dailysecu.com/news/articleView.html?idxno=210118
@@ -74,6 +74,7 @@
    - LG엔솔 전 세계 공장 재가동…" 보안 체계 지속 강화" https://www.news1.kr/industry/general-industry/6381805
 
 ## 최근 자동차·오토바이 소식
+- EU회원국, 韓부품 등 '메이드 인 유럽' 인정에 이견…합의 불발 (yna.co.kr) https://www.yna.co.kr/view/AKR20261210004700098?input=1195m
 - 타란티노의 백년 극장부터 123년 화과자점까지… 할리우드 너머의 LA (kmib.co.kr) https://www.kmib.co.kr/article/20261209502461
 - EU “통상 위협에 신속 반격”…미·중 겨냥 ‘킬 스위치’ 도입 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734796&ref=A
 - EU "통상위협에 신속 반격"…中공세·美압박 맞서 '킬 스위치' (yna.co.kr) https://www.yna.co.kr/view/AKR20261210002300098?input=1195m
@@ -93,9 +94,17 @@
 - [기자의 시각] 내 집 앞까지 오는 ‘유령 라이더’ (chosun.com) https://www.chosun.com/opinion/journalist_view/2026/12/09/VDN23CHILJDADLP4UKM6JUCPJE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - EU, 中과 장기 무역전쟁 대비…'킬 스위치' 도입 추진 (newsis.com) https://www.newsis.com/view/NISX20261209_0003902763
 - [ 현대 차기아] 넥쏘 1회 충전 1468.950㎞ 주행·기네스 세계기록 달성…P... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2409336
-- [패트롤] 전남광주시-광산구-서구-북구-남구 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261209028561053
 
 ## 최근 IT 소식
+- 키미 K3.1 Pro, 모의 해킹서 미토스 5와 대등…오픈웨이트가 폐쇄형 공격... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181910
+- 에스투더블유, AI 모의해킹 플랫폼 ‘아트라(ARTRA)’ 출시 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612100248003?pt=nv
+- 검 대신 북을 두드려 싸운다! 샤머니즘 메트로이드바니아 '더 샤먼스 아... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=228805
+- 메타, 왓츠앱서 경쟁사 AI 막았나…英 경쟁당국 조사 착수 (yna.co.kr) https://www.yna.co.kr/view/AKR20261210004500085?input=1195m
+- [편의점 브리핑] GS25 셰프 도시락·세븐일레븐 헬로키티 굿즈·이마트2... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82461
+- CNBC " AI 업계의 '엄청난 자율규제' 시대 끝났다"…정부 규제 요구 커지... (newspim.com) https://www.newspim.com/news/view/20261210000013
+- 피즈글리스튜디오 '체이싱: 칼레이도라이더', 포켓 게이머 어워드 2027 '... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=228804
+- 폭풍우 휩쓸고 간 파라과이서 11명 사망…30일 간 비상사태 선포 (news1.kr) https://www.news1.kr/world/latin-america/6381827
+- AI 시대 ‘사람 찐 경험’ 발굴… 매달 창작자에 13억 쏜 네이버 (kmib.co.kr) https://www.kmib.co.kr/article/20261209502508
 - 워런 "AI가 토스터보다 규제 덜 받아"…AI 기업 겨눈다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01154566645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 메타 뮤즈, EU 성인에 열렸다…AI 안경엔 ‘몇 달 안에’ 탑재, 요금은 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181908
 - 넷마블 진성건, K-콘텐츠 글로벌 확장 공로로 대통령표창 받았다 (gametoc.co.kr) https://www.gametoc.co.kr/news/articleView.html?idxno=113889
@@ -107,12 +116,3 @@
 - KISA, MS 보안 취약점 1329개 목록 공개…윈도우·쉐어포인트 등 긴급 패... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210120
 - 유비소프트의 신작 , 유비소프트를 '저격'하다 (inven.co.kr) https://www.inven.co.kr/webzine/news/?news=324391
 - LG엔솔, 셧다운 87시간만에 글로벌 공장 15곳 모두 재가동 (livebiz.today) https://www.livebiz.today/news/articleView.html?idxno=207443
-- 개인정보 위, 해킹 대응 예산 삭감 논란에 해명…"사고 대응에 119억원 투... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210118
-- [뉴스이슈&비즈] 조원태, 한진칼 지분 0.49% 매입권리 확보…호반과 지... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82483
-- LG엔솔, 해킹→생산 중단 87시간만 재가동 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16297630
-- 극동대학교 해킹 피해…학생역량강화시스템 개인정보 유출 정황 확인 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210117
-- "5년 만에 나온 도깨비!!" 펄어비스 떡상한다 (gametoc.co.kr) https://www.gametoc.co.kr/news/articleView.html?idxno=113885
-- [단독] 로그인 안 해도 고객 정보 줄줄… 산은, 당국이 경고한 허점에 뚫... (kmib.co.kr) https://www.kmib.co.kr/article/20261209502414
-- [논설실의 뉴스 읽기] 脫석탄 선언에 17조 손실 예상인데… 올해 석탄 수... (chosun.com) https://www.chosun.com/opinion/2026/12/10/JMLQXX2ZRNFNBAWLXXXZU2B5KM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 비트코인 덮친 양자컴퓨터 공포, 거래소들은 어떻게 대비하나 (byline.network) https://byline.network/?p=9004111222631241
-- 日 애니메이션 같은 그림체·세계관… 주류 영역 노리는 ‘서브컬처 게... (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/10/HATXVQKQGRCJLMTDF3DYM4LXNI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news

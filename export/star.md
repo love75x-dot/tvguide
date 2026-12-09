@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-10 02:10 (한국 시간)
+갱신: 2026-12-10 03:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '216만 유튜버' 곽튜브의 의리…'10년 학폭' 곁 지킨 친구 결혼식 빛냈... (기사 2건) https://news.nate.com/view/20261209n36602
 - 강경준 성 안 따랐다…장신영 아들, 중앙대·동국대 합격증 '화제' (기사 2건) https://news.nate.com/view/20261209n36791
@@ -24,7 +24,9 @@
 
 ## 최근 연예 기사
 - 한화 공식 발표! `전격 컴백` 레전드 장종훈 또 희소식 전했다, 장남 결혼한다 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE52VktROUIxY3JBMGZBOWxoZHBwUHA4OXBXdEYyNXV4TTIxZXdnSVFyd3NUWDRQTmNXa3FLOFEwWlU2cVFJVldqNFpBcVp0ODM4aE1xWVU2d3VySUs0MktfYk1Qa0pyZw?oc=5
-- 100만불 상금 건 실제 폴아웃 리얼리티 예능, 예고편 공개 (게임메카) https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UblhaYUNKbmI0eGVuV1F3OXF0eHVHdXd3X29oeDJncHN0N3ZITkdDT1VrZm1uV3NiVEJ2Y25BaE5CRkxZVm1vSVpzSDdRemxnLWVBTU1PTWHSAVtBVV95cUxQRGpSOXprcGROOUtBdzJkWVlHQzF3ZllNRFFhTHd6ekM2TXdQNG1sMWN3NFJDZUVKdXpNcWVUZ0JnSl9VbFp6UUZQbVRMTVZUaDBjXzBwdE04QjY4?oc=5
+- '라스' 심진화 "좋아하는 연예인 만나 상처받아…불편한 티 내" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hblljYndhY1JnTXFPaURyTlpNYURJQ3RlQVNfLVVpMHV5cFQwZHdHVm10Mmw0WXZvcmpXcU94TGhjemFVR2lzeUh5RVBhS3FMWWlMWnBfeHpYOERNdjR6OQ?oc=5
+- 조진웅, 이번엔 ‘100억 위약금설’…드라마는 돌아왔지만 책임은 끝났을까 (데일리25) https://news.google.com/rss/articles/CBMibkFVX3lxTE9lal84Mzd2cWU4VFM5TTFyMzJhTTVPSHJydGkzRVNLbzRLLXVKWTVKelRUWFYyN0tBMWtkcG02OUh1ZHR0YTZ0Y1QxZnNRSS1MV2laMzNCOGd2YnFBajE5NnRSSkNabVlObnN1OFJ3?oc=5
+- 100만불 상금 건 실제 폴아웃 리얼리티 예능, 예고편 공개 (게임메카) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEalI5emtwZE45S0F3MmRZWUdDMXdmWU1EUWFMd3p6QzZNd1A0bWwxY3c0UkNlRUp1ek1xZVRnQmdKX1VsWnpRRlBtVExNVlRoMGNfMHB0TThCNjjSAVtBVV95cUxQRGpSOXprcGROOUtBdzJkWVlHQzF3ZllNRFFhTHd6ekM2TXdQNG1sMWN3NFJDZUVKdXpNcWVUZ0JnSl9VbFp6UUZQbVRMTVZUaDBjXzBwdE04QjY4?oc=5
 - 변우석이 먼저 다가갔다…'AAA'서 김혜윤과 다정한 귓속말 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBzcDRSUkVLbG1TOTloOTFfaVNaemhyYnhoNUlUdXJyU2JhYkE0YXJEU1QwanZObmI4R3NkbHB6TkExRG1MZmJBNXR5WUxvekdvNTNhSENsZi1ubWxERTNxSnBsNzFkcHJLNTlwZHZEUWs1NjjSAXhBVV95cUxOYUM3Q1dwSnNZQkRnQlBpcDd4Y2RnVV9SV2JieE1tcWNYY244cWpUVGlrUzNfRndOdTl6T2Q0SUlyLXFrLXp1d3FWLV9uLTBJYVN5R1BfNlZnaUh1WHhHMzV5UW11R3ptLWo2YlN2OW1RRW42bDlRM2M?oc=5
 - 오바마의 영상 제작사, 사우스 오브 미드나이트 드라마 제작 (게임메카) https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uM1ZlbDFWUjdEZjdJMkFtaFI3U1hNcVhZS1lld1ZBbGxoNzBLNnRjQVRLRkt1NmhHRGRqYUJncm04OUIzMkVxT3pWMWJTUFY4WHVhQ0tWRkk?oc=5
 - ‘대탈출: 도시괴담’, 공개 첫 주 티빙 1위, 3·4회서 반복 공간 탈출 미션 전개 (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE1RR25DM2pTajVoeGpIZTRvVG9vOG1TMVV1SnlVbDBXQ0g2bjJ4b093T1p0Q29DZTlvbml1dTVVNS1IdWgtSjljd3psSzVnR3JDR3Q3UkRBYXRPR3RIVEVTRkZTV1RLOWFfOTRwTURn?oc=5
@@ -35,9 +37,8 @@
 - 조진웅, 거액 위약금 물까 안 물까…1년 밀린 '두번째 시그널' 결국 방영 (뉴시스) https://news.google.com/rss/articles/CBMieEFVX3lxTE1lRm05dnlqYzVtdEVhTHlBUWNJazdkdDZLb1E2WUYxMVlzM3djc0w1ZnJZZjBKVFhPUGRlQVcwRjRBQTJmdGxmdmJORlplV0tMTTJkN3drSVlNWmxfelN3czRTQ3lfM29JbEVBSXUwM0ZjN2Nuay03M9IBeEFVX3lxTE1lRm05dnlqYzVtdEVhTHlBUWNJazdkdDZLb1E2WUYxMVlzM3djc0w1ZnJZZjBKVFhPUGRlQVcwRjRBQTJmdGxmdmJORlplV0tMTTJkN3drSVlNWmxfelN3czRTQ3lfM29JbEVBSXUwM0ZjN2Nuay03Mw?oc=5
 - 에이티즈 최산, 덕산스님까지 춤추게 만든 'BAD' 챌린지.."내가 보고 있는 게 맞나" [라스] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxQaW05RFpCSmpQd0lUSno4c1VadHM0Q3FUd2pmV2NXTjAzbkF5VnIwa216cjEyNURjaWJHMXdlSHMyYVA4YlF0UzZvY1lOUENxVy1oRXQtYVp4VzAtZTdkajFqZThZNnNRQk5HN3lkSDhDZUVsZ0xtY3BRazczU1VRWA?oc=5
 - “임산부 아내 심부름 거절?” 웃음 샀던 김종민, 美 범죄 통계 보니 ‘현실적 판단’ (스포츠경향) https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yQ1RBSmVRak85UlFoa2dVam04U21XMDQ0ZzFlY3RmNUhiNVNVbms5Mjh1cU81ZUd4emRPd0VYUFlVS0hsdFVNbjhKaWwxX1JqLW9aeXlyYWxTQzlPcllCTzFwNNIBY0FVX3lxTE0yQ1RBSmVRak85UlFoa2dVam04U21XMDQ0ZzFlY3RmNUhiNVNVbms5Mjh1cU81ZUd4emRPd0VYUFlVS0hsdFVNbjhKaWwxX1JqLW9aeXlyYWxTQzlPcllCTzFwNA?oc=5
-- '라스' 최산, 콤플렉스 극복하려 벌크업...가슴 춤 각광에 "뿌듯하더라고요" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE56YTJBbHlJbmJ4dXJPajZPS2wteE91NzZkYnJZU2p1LVlMMWVPNm5DRXBvbGtfcEluT2E3WmdEOUhEcTlVVGZqWDNFQmoxM1VfMk1lWGxoV1Q4R3Vxazc4eUVRQnZ2Zw?oc=5
 - Datasea, Deepwater와 콘텐츠 계약…미국 마이크로드라마 시장 공략 (Investing.com 한국어) https://news.google.com/rss/articles/CBMicEFVX3lxTE5xUVBwczR4UFNtY1lqNWkxNk95RlgyUWlUSjk4MkdYY1ExNUZZZUFsZ1duZ2pqR3FBX3F5UURfbHZOZEEySllDUUJwM2l2N1JRRmh3STRPSkxpYWE0OE5GdENIaWhncEV6S1lSRDNLR2s?oc=5
-- 고현정, 15년 만의 예능 MC 복귀인데…"이건 아니죠" 터져 나온 잡음 [MD이슈] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hMXd3VW8xVlczSWxwSkJmV2oxRDE3ZHYtMl9uUGUtODV3bDM0ekllc19hMHNJZ2l0QzUyOGZqOVN5Rjk4WjMzdWw2U0pMS0RrZk5JUFp3eVRnRklIMVZid0dSb29kZw?oc=5
+- 고현정, 15년 만의 예능 MC 복귀인데…"이건 아니죠" 터져 나온 잡음 [MD이슈] (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tVFVwUlV2R0s2YXlEUkx4QXhUUDVxNVVFVUYzQ2dHT21BVVhXaHFTOEk5NlhIM0RUQTgtRmdVLWx1VUUxZ25QdHprejNoeUl6VVNUN3JwdE5DUFZaR3RBVg?oc=5
 - 2026년 그린스타 어워즈에서는 처음으로 예능 프로그램 부문 시상이 신설될 예정입니다. (Vietnam.vn) https://news.google.com/rss/articles/CBMinwFBVV95cUxOaU1qdlIxT0hhRlU5VXViV3ZrSFNhQ2JyY3czUjB5cVczRllIWGdBOGhvSG9zVXV5a1F6SFJURVV3XzdlejZiNU9OdDAxYmJqZ2xFNVMzNmtzTUZGVDVJOUxCMHZ3QUNZWmV4VXdtWFhMMVM1UEJtWmVLRjVKbFNyRUV6NE5JdkxkMC1LMkFtX2RpVDItTzdHWG1XT05LdG8?oc=5
 - 에이티즈 최산, 'BAD' 챌린지 비하인드 공개...'UP' 퍼포먼스에 감탄 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TMVJwRTU0RGMxLUltaWNYZmVzZGl2T2Q2M0F2UXZhVnFVaFRmZTFjeV9EcnpSeTNWVUpDMmlpeGVvaUZZdjJ0SUdFRHhFZ1VsSnc4b043QUR1RDlhWk5yQ29TRGhldw?oc=5
 - '유퀴즈' 장혁, "얼마나 좋아~" 유재석 성대모사에 불평 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE80UTVITXJnWndpeEpGMEtBa0NTVl9WZHFZa19SMlJ5MkRzRG1hVS1oa2VlRE5ISGF0eXdLcTJvZWRyQ0o5d1pPMlRyZVlRcDdTRVU4VjktR3lmLVUta2Zscw?oc=5
@@ -52,4 +53,3 @@
 - 곽튜브 "子, 기차서 너무 순해…여행 유튜버 해야 하나?" (슈돌) (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Wenk0MzBMX1lrVEJpaUR5NmtRc3Q5WDVwdWMwczkxTGhkNDBRNVZPbENybjNEZVdhUjltZmRWT0QxUDZXa29wM3I1VjU4eVN2RzBxd0tmcGJJcEI2Z0I0cg?oc=5
 - 이재, 9년 열애 끝 결혼하더니…뉴욕 트리 앞 ‘영화 같은 투샷’ 공개 (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TckpvbExlVU1rQkVneF83UlI5dGF6eEpwVEFtNGJSblRBRnF3TXdOX3lHV0VYR3hyeTlJUUJ6T0VhN2owUGMxZVZVdl95eEJHcVoxcmJsOWl4dHE3U1Ita2ln?oc=5
 - 비행기 영재 박하준, 대학 전공 항공역학·고난도 계산 척척 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE4tc21RM1dWWWRTckdRRzhjcFZfUm9veEVnSTZhS1hvM3Z2U1B5cDBtME1jNDlnd1A2ZmhxZlZTUFNMZkVtT0ZIZDZVQTM4eVNHNnZvUkVxZHNWWUxzQzlFbFNJQkRoVVZVT0VRWEJR?oc=5
-- [6회] KBS 드라마스페셜 2026 사운드:트랙 (대한민국 대표 공영미디어 KBS) https://news.google.com/rss/articles/CBMiqgJBVV95cUxQTDRrZ3MzdnNfY2VaUXhIeERseER4SEVWNEJVdE5TU2YzM0FnbUlVV0I3TnJUTWxLV0Y3bnhoUVpHMW8tRmh5TTY2UVZENW9oSzVmUy1tUTlQdlJnNEZES21sNHF2ZWdsT0U5b3RvT0tuOWo0UXpIY0lyU1dkMjhESXVRMkI1MVpQRDIweFM3T2plVktXTFZWQUNOVkRLMTRTQWxiOVJkbEQwWExLSnRrcGUxRVBJSnNJN013bmtfeHl5U2xSdHhSYzFSRlZoWUoxNmxGZ0FCYnZZam9VbWV2aDR6d05YSXJCWkxIRm04dXV4akVOUFgyRkxOaFY2akUzZ2lCQU5ra2dqX3VvTFdEZTFrb0hMb3pWZlRtYXJpMkFRYXo4SGk2SVh3?oc=5

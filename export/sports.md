@@ -1,13 +1,13 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-10 02:10 (한국 시간)
+갱신: 2026-12-10 03:08 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 160건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
-- **구자욱** (야구, 기사 91건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
+- **구자욱** (야구, 기사 92건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **안세영** (기타 종목, 기사 55건) · 많이 다룬 방향: 경기 결과
-- **손흥민** (축구, 기사 47건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **손흥민** (축구, 기사 48건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
 - **김도영** (야구, 기사 45건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **이강인** (축구, 기사 39건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **김민재** (축구, 기사 27건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
+- **김민재** (축구, 기사 28건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과
 - **KBO** (야구, 기사 11건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **쇼트트랙** (기타 종목, 기사 10건) · 많이 다룬 방향: 대표팀
 - **강백호** (야구, 기사 8건) · 많이 다룬 방향: 경기 결과, 이적·계약
@@ -44,6 +44,14 @@
    - K리그 2 안산, 최문식 감독과 1년 만에 동행 마무리 https://www.newsis.com/view/NISX20261209_0003902739
 
 ## 최근 24시간 스포츠 소식
+- '최후의 만찬' 본인 오피셜! '900억 손실' 손흥민 과 극단적 차별 대우…... (sportschosun.com) https://www.sportschosun.com/football/2026-12-09/202612090100059300004554
+- '눈앞에서 989호 골 도둑맞았지만...' 호날두 뜻밖의 반응에 모두가 놀랐... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1731102
+- [오피셜] '설상 첫 올림픽 金메달' 최가온, 한국체육기자연맹 선정 2026년... (xportsnews.com) https://www.xportsnews.com/article/2227522
+- " 김민재 봤어? 수비 새로 영입해야 되는 거 아닌가" 김민재 알까기 굴욕... (xportsnews.com) https://www.xportsnews.com/article/2227610
+- 우리끼리 느긋하게, 낯선 사람과 취향껏… 패키지여행이 달라진다 (kmib.co.kr) https://www.kmib.co.kr/article/20261209502421
+- [현장 포커스] 부키리치 막히니 종휘만 힘겹다…정관장의 끝없는 악순환 (newspim.com) https://www.newspim.com/news/view/20261210000014
+- 화성FC, '첫 준PO' 이끈 차두리와 재계약…2027시즌에도 동행 (etnews.com) https://www.etnews.com/20261210000021
+- 쉽지 않았던 작별…구자욱, 새벽 1시 삼성 팬들에게 마지막 인사 “부족... (osen.co.kr) http://www.osen.co.kr/article/G1112921533
 - 日 여자배구 최고 미녀는 누구? 3114명에게 물었더니…'MVP' 사토 요시노... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024518
 - "야마구치, 안세영 없는 대회서 우승했잖아"…BWF 중계진 '뼈 때리는 지... (xportsnews.com) https://www.xportsnews.com/article/2227605
 - '체코 팀에 5실점' 김민재 최악 경기에도 뮌헨 단장은 오히려 감쌌다...... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102067
@@ -66,11 +74,3 @@
 - '롯데行' 페덱, 삼성 말고도 韓여러팀 접촉있었다…영입전 비화→" KBO 제... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-10/202612100100060780004652
 - 정정용도 못 끊은 전북 감독 잔혹사 (kmib.co.kr) https://www.kmib.co.kr/article/20261209502427
 - 쾅·쾅·쾅… NBA 향한 눈도장 (kmib.co.kr) https://www.kmib.co.kr/article/20261209502430
-- 中 왕즈이 꺾고 코트에 '大자'로 누웠다! 日 미야자키 이렇게 컸구나…... (xportsnews.com) https://www.xportsnews.com/article/2227564
-- 광주FC, 서울E와 승강 PO 1차전 무승부…잔류 운명은 2차전으로 (jndn.com) http://www.jndn.com/article.php?aid=1796832052444725105
-- SOOP 수퍼스, 정관장 잡고 창단 두 번째 승리 (jndn.com) http://www.jndn.com/article.php?aid=1796832058444726189
-- "와, 카리나 능가하는 피지컬 미쳤다!" 세계에서 가장 섹시한 럭비 선수... (osen.co.kr) http://www.osen.co.kr/article/G1112921527
-- '벨링엄을 유혹하나요?!' 여친 카스트로, 침대 위에서 파격적인 상의 탈... (osen.co.kr) http://www.osen.co.kr/article/G1112921522
-- " 손흥민 은 월드클래스, 지금 토트넘엔 월클 단 하나도 없어" 前 토트넘... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102065
-- 강민호 잔류후배들 향한 유쾌한 메시지…“남아준 태인이, 형이라 부를... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612100100006?pt=nv
-- " 김민재 위치 선정 최악…2실점 직접적 책임" 뮌헨 전문 매체도 김민재 ... (osen.co.kr) http://www.osen.co.kr/article/G1112921293

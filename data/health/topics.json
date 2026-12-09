@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:10:39.991316+09:00",
+ "updated": "2026-12-10T03:08:47.249945+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -208,11 +208,17 @@
   {
    "name": "콜레스테롤",
    "kind": "질환·증상",
-   "count": 14,
+   "count": 15,
    "angles": [
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "콜레스테롤 수치 높은 사람, 밥에 넣으면 좋은 ‘3가지 곡물’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902345.html",
+     "t": "2026-12-10T03:01:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "정관장, 혈당 ·혈압·콜레스테롤 관리 새 브랜드 '레드써클' 출시",
      "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364002",
@@ -236,12 +242,6 @@
      "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92200",
      "t": "2026-12-07T16:12:00+09:00",
      "by": "niceeconomy.co.kr"
-    },
-    {
-     "title": "아몬드 vs 땅콩, 콜레스테롤 낮추는 데 더 좋은 견과류는?",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71074",
-     "t": "2026-12-07T16:02:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   },

@@ -151,7 +151,7 @@ export async function onRequestGet({ request, env, waitUntil }) {
   if (missing.length) return json({ error: "setup", missing }, 503);
 
   const cache = caches.default;
-  const key = new Request(`${u.origin}/api/kw?q=${encodeURIComponent(q.toLowerCase())}`);
+  const key = new Request(`${u.origin}/api/kw?v=2&q=${encodeURIComponent(q.toLowerCase())}`);
   const hit = await cache.match(key);
   if (hit) return hit;
 

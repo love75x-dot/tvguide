@@ -1,35 +1,35 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-09 19:08 (한국 시간)
+갱신: 2026-12-09 20:10 (한국 시간)
 ## 지금 자동차 이슈
-1. **6G** (언론사 41곳)
+1. **6G** (언론사 40곳)
+   - SK텔레콤, AI-RAN 기반 피지컬 AI 기술 공개…6G 핵심 기술 전시 https://www.lawissue.co.kr/view.php?ud=202612091915318210204ead0791_12
+   - 공장 순찰로봇 영상, 기지국이 분석한다…통신 3사의 6G 실험 https://zdnet.co.kr/view/?no=20261209170453
    - LG유플러스, 6G 핵심 전략으로 '네트워크 지능' 제시…AI 인프라 경쟁 본... https://www.thepublic.kr/news/articleView.html?idxno=330748
-   - SKT, 6G 비전 페스트서 AI 기반 차세대 네트워크 기술 공개 https://www.eroun.net/news/articleView.html?idxno=98417
-   - AI 기지국·로봇·스마트홈까지… 통신 3사 '6G 경쟁' 본격화 https://www.fnnews.com/news/202612091827164408
-2. **문혁수 LG이노텍** (언론사 20곳)
+2. **해동기술상 수상** (언론사 20곳)
+   - LG이노텍, 문혁수 사장 해동기술상 수상…광학·반도체 기판 기술 혁신... http://www.popcornnews.net/news/articleView.html?idxno=143487
    - 문혁수 LG이노텍 사장, 해동기술상 수상 … 전자부품 기술혁신 공로 http://www.worktoday.co.kr/news/articleView.html?idxno=93519
    - 문혁수 LG이노텍 사장, 해동기술상 수상...혁신 기술 개발·상용화 공로... https://www.mdtoday.co.kr/news/articleView.html?idxno=630511
-   - 문혁수 LG이노텍 사장, 해동기술상 수상… “광학·반도체 기판 혁신” https://www.kmib.co.kr/article/20261209501217
-3. **싼타페 디자인** (언론사 14곳)
+3. **로봇** (언론사 27곳)
+   - [현장]휴머노이드 배터리부터 용접 로봇까지···코엑스에 모인 산업기... http://www.finomy.com/news/articleView.html?idxno=269426
+   - 삼성 로봇, 엔비디아와 휴머노이드 표준 만든다 https://www.dt.co.kr/article/12099865?ref=naver
+   - 아우토크립트-로비고스, 로봇·모빌리티 사이버보안 체계 구축 협력 https://www.mt.co.kr/future/2026/12/09/2026120918220486811
+4. **자율주행** (언론사 20곳)
+   - [이슈대담] 광주 자율주행 실증 본격화…상용화 언제? https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734459&ref=A
+   - " 자율주행 부터 HBM까지"…연세대, AI 반도체 인재 양성 속도 ↑ https://www.mt.co.kr/future/2026/12/09/2026120917005028023
+   - 마스오토·롯데글로벌로지스, 자율주행 트레일러 화물운송 시작…하루... https://zdnet.co.kr/view/?no=20261209174918
+5. **싼타페 디자인** (언론사 12곳)
    - 현대 차, '더 뉴 싼타페' 디자인 공개…전·후면 H 조명 적용 https://www.fetv.co.kr/news/articleView.html?idxno=315081
    - 현대 차, '더 뉴 싼타페' 디자인 공개…H-엣지 라이팅 적용 https://news.dealsitetv.com/articles/179842
    - 현대 차, 3년 만에 싼타페 부분변경… '더 뉴 싼타페' 디자인 공개 http://www.biztribune.co.kr/news/articleView.html?idxno=364044
-4. **로봇** (언론사 26곳)
-   - 삼성 로봇, 엔비디아와 휴머노이드 표준 만든다 https://www.dt.co.kr/article/12099865?ref=naver
-   - 아우토크립트-로비고스, 로봇·모빌리티 사이버보안 체계 구축 협력 https://www.mt.co.kr/future/2026/12/09/2026120918220486811
-   - AI 기지국·로봇·스마트홈까지… 통신 3사 '6G 경쟁' 본격화 https://www.fnnews.com/news/202612091827164408
-5. **자율주행** (언론사 21곳)
-   - 마스오토·롯데글로벌로지스, 자율주행 트레일러 화물운송 시작…하루... https://zdnet.co.kr/view/?no=20261209174918
-   - 산업거점-항만 ' 자율주행 트럭'이 잇는다…인천~울산 국내 첫 운송 https://www.mt.co.kr/future/2026/12/09/2026120915184069864
-   - 국내 첫 자율주행 트레일러, 인천~울산 800㎞ 달린다 https://www.dt.co.kr/article/12099859?ref=naver
-6. **글로벌** (언론사 18곳)
-   - 캔랩, 캐나다 생산거점 구축 추진… 열화상 센서 글로벌 시장 공략 본격... https://www.hankookilbo.com/news/article/A2026120909110005272?did=NA
-   - ‘특수 볼트’에 대한 집념으로 ‘글로벌 톱 3’ 자리매김 [명문향토기... https://www.busan.com/view/busan/view.php?code=2026120918265027186
-   - '글로벌 AI 허브' 유치 도전장…남양주시 新 성장동력은 'AI' https://www.edaily.co.kr/News/Read?newsId=04414886645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+6. **배터리** (언론사 18곳)
+   - 삼성SDI·LG디스플레이, 대한민국 기술대상 수상…배터리·OLED 기술력 인... http://www.popcornnews.net/news/articleView.html?idxno=143486
+   - [현장]휴머노이드 배터리부터 용접 로봇까지···코엑스에 모인 산업기... http://www.finomy.com/news/articleView.html?idxno=269426
+   - 사용후 배터리 재활용 … 순환경제 신산업 육성 https://www.segye.com/newsView/20261209515623?OutUrl=naver
 
 ## 지금 화제인 차
-- **싼타페** 기사 31건 · 출시
+- **싼타페** 기사 27건 · 출시
 - **X5** 기사 13건 · 출시
-- **넥쏘** 기사 7건 · 판매 1위
+- **넥쏘** 기사 6건 · 판매 1위
 - **모델 Y** 기사 6건 · 판매 1위
 - **쏘렌토** 기사 5건 · 판매 1위
 - **투싼** 기사 4건 · 판매 1위
@@ -43,81 +43,77 @@
 - X5: out 2026-12-08 — BMW 코리아, 8년 만에 완전변경 프리미엄 SAV '더 뉴 X5' 국내 출시
 
 ## 지금 오토바이 이슈
-1. **오토바** (언론사 15곳)
-   - 달려오는 열차 충돌 불과 1초 전... 선로 위 기절한 오토바이 운전자 구... https://www.insight.co.kr/news/585413
-   - 아파트 오토바이 출입 제한에 "수백 미터 걸어오라고? 못해!" [나우쇼츠... https://www.ytn.co.kr/_ln/0103_202612091245145404
-   - 오토바이 안장 훔치려던 10대, 경찰 추격 끝에 검거 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733559&ref=A
-2. **배달 라이더** (언론사 4곳)
+1. **배달 라이더** (언론사 4곳)
    - 폭우 속 하수구 뚫은 배달 라이더, 전주시가 찾습니다 https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292826&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
    - 쿠팡CLS 파트너사 HR그룹, 쿠팡택배 이어 배달 라이더 사업 진출…운영... https://www.mediafine.co.kr/news/articleView.html?idxno=96568
    - HR그룹, 배달 라이더 채널 ‘에이치알 라이더’ 개설… 운영 지역 확대 https://www.sentv.co.kr/article/view/sentv202612080196
 
 ## 지금 IT 이슈
 1. **해킹** (언론사 53곳)
-   - 호주 덮친 AI ' 해킹 ' … 울워스 개인정보 유출 https://www.safetimes.co.kr/news/articleView.html?idxno=248411
-   - NHN페이코 570만 회원 해킹 후폭풍…탈퇴회원 포함·비암호화 CI 유출 '파... https://www.financialpost.co.kr/news/articleView.html?idxno=305955
-   - SOOP, 이용자 668명 개인정보 유출 …20년 된 해킹 수법에 뚫렸다 https://www.thepublic.kr/news/articleView.html?idxno=330744
-2. **유출** (언론사 51곳)
-   - 호주 덮친 AI ' 해킹 ' … 울워스 개인정보 유출 https://www.safetimes.co.kr/news/articleView.html?idxno=248411
-   - NHN페이코 570만 회원 해킹 후폭풍…탈퇴회원 포함·비암호화 CI 유출 '파... https://www.financialpost.co.kr/news/articleView.html?idxno=305955
-   - ‘간편결제 앱’서 개인정보 유출 “또 털렸나” 커지는 소비자 불안 https://www.knnews.co.kr/news/articleView.php?idxno=1557115
-3. **보안** (언론사 29곳)
+   - 엘지 계열사가 쓰는 '유클라우드'…모인 만큼 커지는 해킹 위험 https://www.hani.co.kr/arti/economy/it/1291301.html
+   - [사설] 해킹 에 멈춰 선 산업과 금융, 보안 패러다임 전면 쇄신해야 https://www.idaegu.co.kr/news/articleView.html?idxno=567836
+   - 해킹 공포 확산…인천 산업계 '비상' https://www.incheonilbo.com/news/articleView.html?idxno=1339041
+2. **유출** (언론사 46곳)
+   - 웅진씽크빅 해킹 나흘 만에 추가 ' 유출 ' https://www.safetimes.co.kr/news/articleView.html?idxno=248417
+   - 웅진씽크빅, 개인정보 추가 유출…웅진프리드라이프도 사이버 침해사고 https://www.geconomy.co.kr/news/article.html?no=326783
+   - 전남광주시 "페이코 정보 유출 , 시와 무관…오해 확산" https://www.news1.kr/local/gwangju-jeonnam/6381758
+3. **보안** (언론사 24곳)
+   - [사설] 해킹 에 멈춰 선 산업과 금융, 보안 패러다임 전면 쇄신해야 https://www.idaegu.co.kr/news/articleView.html?idxno=567836
    - 배경훈 "내년 정보보호 전환점…정부가 보안 기업 'VVIP 고객' 되도록 노... https://www.newsis.com/view/NISX20261209_0003902656
    - 보안 투자 3년 새 2.4배 늘렸는데…SOOP, 숲토어 털린 까닭은 https://www.bloter.net/news/articleView.html?idxno=680892
-   - [사설] 4개월간 해킹 몰랐던 한과영, 디지털 보안 강화해야 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20261210.22019002888
-4. **넥슨** (언론사 26곳)
+4. **넷마블네오** (언론사 18곳)
+   - 넷마블네오 진성건 실장, 콘텐츠대상 게임 산업발전유공 대통령표창 https://www.lawissue.co.kr/view.php?ud=202612092008228141204ead0791_12
+   - 넷마블네오 진성건 실장, 콘텐츠대상 게임 산업발전유공 부문 대통령 표... https://www.edaily.co.kr/News/Read?newsId=04608406645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 넷마블네오 진성건 실장 대통령표창 수상...K- 게임 위상 높였다 https://www.gameshot.net/common/con_view.php?code=GA6b192e6d38cb5
+5. **반도체** (언론사 21곳)
+   - 美 국방수권법에 對中 반도체 수출통제 3법 모두 담겼다 https://www.dailian.co.kr/news/view/1725388/?sc=Naver
+   - "AA 건전지로 AI 돌린다"…삼전닉스 출신이 만든 AI 반도체 공개 https://www.mt.co.kr/future/2026/12/09/2026120917162549935
+   - “이제 중국도 빼면 좀 서운합니다”… 반도체 드림팀 ETF 나온다 https://www.mk.co.kr/article/12230281
+6. **넥슨** (언론사 21곳)
+   - 넥슨, 신임 대표이사에 강대현 넥슨코리아 공동대표 내정 http://www.worktoday.co.kr/news/articleView.html?idxno=93528
+   - '메이플·던파' 키운 강대현, 넥슨 차기 대표에... " AI 로 핵심 IP 수명 늘... https://www.stnsports.co.kr/news/articleView.html?idxno=326505
    - [이슈진단+] 개발·라이브· AI 거친 강대현, 넥슨 총지휘한다 https://zdnet.co.kr/view/?no=20261209175046
-   - 넥슨, 차기 대표에 강대현 내정…IP 성장 전략에 AI 혁신 더한다 http://www.popcornnews.net/news/articleView.html?idxno=143480
-   - 넥슨, 신임 대표에 강대현 내정··· AI 기반 IP 성장 전략 강화 http://www.enewstoday.co.kr/news/articleView.html?idxno=2502645
-5. **삼성전자** (언론사 18곳)
-   - 로봇이 순찰하고 용접한다…삼성전자, AI 네트워크로 산업 현장 피지컬... https://www.cbci.co.kr/news/articleView.html?idxno=634861
-   - 삼성전자 19兆 빅딜.. 美 모덱서스 품는다 [삼성전자 19조 M&A] https://www.fnnews.com/news/202612091812587594
-   - 플랙트 품었던 삼성전자, 1년 만에 19조원 모덱서스 인수...왜? https://zdnet.co.kr/view/?no=20261207135430
-6. **대통령표창 수상** (언론사 10곳)
-   - 넷마블네오 진성건 실장, 대한민국 콘텐츠대상 대통령표창 수상 https://www.koreaittimes.com/news/articleView.html?idxno=159975
-   - 넷마블네오 진성건 실장, 콘텐츠대상 게임 산업발전 대통령표창 수상 https://www.getnews.co.kr/news/articleView.html?idxno=890163
-   - 넷마블 진성건 실장, 대통령표창 수상···'나혼렙' 글로벌 흥행 공로 https://www.smartbizn.com/news/articleView.html?idxno=162016
 
 ## 최근 자동차·오토바이 소식
-- 청주 경덕중학교, 책으로 생각 키우고 미래 꿈 찾는다 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=941540
-- 대구 수출 3년 만에 100억달러 회복…경북 4년 만에 최대 실적 전망 (yeongnam.com) https://www.yeongnam.com/web/view.php?key=20261209021315574
-- 마스오토·롯데글로벌로지스, 자율주행 트레일러 화물운송 시작…하루... (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261209174918
-- "과학기술 위상 달라졌는데 헌법·규제 그대로"···과학기술자문회의... (hellodd.com) http://www.hellodd.com/news/articleView.html?idxno=114183
-- 전기차 보조금 고민 중인 EU, 韓 부품은 인정하되 완제품은 배제 전망 (fnnews.com) https://www.fnnews.com/news/202612091852507304
-- 사용후 배터리 재활용 … 순환경제 신산업 육성 (segye.com) https://www.segye.com/newsView/20261209515623?OutUrl=naver
-- 7조 투자유치 울산 AI데이터센터, 인허가 대폭 줄인다(종합) (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261210.22002002951
-- 캔랩, 캐나다 생산거점 구축 추진… 열화상 센서 글로벌 시장 공략 본격... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026120909110005272?did=NA
-- [기획] ‘리베로’ 노태문, 초대형 딜 지휘… ‘삼성 AX’ 판 키운다 (dt.co.kr) https://www.dt.co.kr/article/12099869?ref=naver
-- 산업거점-항만 ' 자율주행 트럭'이 잇는다…인천~울산 국내 첫 운송 (mt.co.kr) https://www.mt.co.kr/future/2026/12/09/2026120915184069864
-- 경기도의회 안전행정위 김동희 의원 "생활안전 격차 해소 결과로 증명" (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043689
-- 인천, 차세대 통신망으로 성장엔진 '시동' (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043691
-- 경주시, 시민 의견 담아 2032년까지 스마트도시 조성 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=725048
-- LG유플러스, 6G 핵심 전략으로 '네트워크 지능' 제시…AI 인프라 경쟁 본... (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=330748
-- 삼성 로봇, 엔비디아와 휴머노이드 표준 만든다 (dt.co.kr) https://www.dt.co.kr/article/12099865?ref=naver
-- 70년 전 하늘의 전설을 자동차로…롤스로이스 스펙터 에어스피드 공개 (news2day.co.kr) https://www.news2day.co.kr/article/20261209500399
-- 극한 구조조정에도… ‘벼랑 끝’ 유럽차 (dt.co.kr) https://www.dt.co.kr/article/12099864?ref=naver
-- 남양주시, 왕숙 첨단산단에 AI 클러스터 조성…6대 과제 제시 (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=150165
-- 중첩규제 한계 딛고 ‘대한민국 AI 수도’로…남양주시, 왕숙 산업단지... (kyeonggi.com) https://www.kyeonggi.com/article/20261209580613
-- "AI 반도체 경쟁, 칩에서 시스템으로…한국, 개별 기업 기술력 결집해야... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2409487
+- LGD, 차량용 OLED 국무총리상 (kfenews.co.kr) https://www.kfenews.co.kr/news/articleView.html?idxno=669708
+- “모비스 70층입니다, 간만에 웃네요”…CES 앞두고 9.1% 급등 (mk.co.kr) https://www.mk.co.kr/article/12230296
+- "차 고르고 타는 과정의 불확실 없앤다"…차봇, '3.0' 전환 선언 (mt.co.kr) https://www.mt.co.kr/future/2026/12/09/2026120915223972181
+- 철강 도시를 깨운 대학의 힘, 피츠버그 / 주정민 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796813779694972028
+- 해임 제청부터 대통령 결재까지 하루?...홍문표, aT 사장 해임에 법적 대... (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=330772
+- [현장출동] 테슬라 "FSD 허가해 달라" 재신청…'반쪽 허용' 끝날까? (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008885609&plink=ORI&cooper=NAVER
+- LG이노텍, 문혁수 사장 해동기술상 수상…광학·반도체 기판 기술 혁신... (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=143487
+- "AA 건전지로 AI 돌린다"…삼전닉스 출신이 만든 AI 반도체 공개 (mt.co.kr) https://www.mt.co.kr/future/2026/12/09/2026120917162549935
+- 기술 넘어 시민 체감으로… 경주시, 원탁회의로 제2차 스마트도시 밑그... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2502796
+- 삼성SDI·LG디스플레이, 대한민국 기술대상 수상…배터리·OLED 기술력 인... (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=143486
+- [이슈대담] 광주 자율주행 실증 본격화…상용화 언제? (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734459&ref=A
+- 2036년 폐기물 순환이용률 82.1%로…매립률은 절반으로 낮춘다 (korea.kr) https://www.korea.kr/news/policyNewsView.do?newsId=148977599&call_from=naver_news
+- [단독] LG화학·LG에너지솔루션, 美 제조물책임 소송 피소 (sateconomy.co.kr) http://sateconomy.co.kr/news/view/1065608769783846
+- [현장]휴머노이드 배터리부터 용접 로봇까지···코엑스에 모인 산업기... (finomy.com) http://www.finomy.com/news/articleView.html?idxno=269426
+- [위기의 대동] 대동만의 일 아니다…환율·비용 폭탄에 흔들리는 대구·... (yeongnam.com) https://www.yeongnam.com/web/view.php?key=20261209026305740
+- 차봇 모빌리티, 창립 10주년 맞아 '차봇 3.0' 선언…"AI 모빌리티 기업 ... (digitalchosun.dizzo.com) http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/09/2026120980194.html
+- [위기의 대동] ‘농슬라’ 신화에서 1조 빚…농기계 1위 기업 어쩌다 이... (yeongnam.com) https://www.yeongnam.com/web/view.php?key=20261209025585732
+- SK텔레콤, AI-RAN 기반 피지컬 AI 기술 공개…6G 핵심 기술 전시 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612091915318210204ead0791_12
+- [종달새FOCUS] 김동희 경기도의원 “기억에 남는 정치인보다 필요할 때... (kyeonggi.com) https://www.kyeonggi.com/article/20261209580618
+- " 자율주행 부터 HBM까지"…연세대, AI 반도체 인재 양성 속도 ↑ (mt.co.kr) https://www.mt.co.kr/future/2026/12/09/2026120917005028023
 
 ## 최근 IT 소식
-- AI 검색 강화에도 힘 못 쓰는 '다음'…점유율 역대 최저 (ebn.co.kr) https://www.ebn.co.kr/news/articleView.html?idxno=1734300
-- 호주 덮친 AI ' 해킹 ' … 울워스 개인정보 유출 (safetimes.co.kr) https://www.safetimes.co.kr/news/articleView.html?idxno=248411
-- 권석준 성균관대 부학장 “구조 전환기 맞은 한국 반도체 … ‘메모리 파... (kyeongin.com) https://www.kyeongin.com/article/1776342
-- ﻿배재광의 역설의 사전 ①: 대한민국은 이미 뚫렸다 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2123828
-- NHN페이코 570만 회원 해킹 후폭풍…탈퇴회원 포함·비암호화 CI 유출 '파... (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=305955
-- '더 위쳐 4' 한국어 더빙 지원 "역시 CDPR" (gameple.co.kr) https://www.gameple.co.kr/news/articleView.html?idxno=217208
-- 배경훈 "내년 정보보호 전환점…정부가 보안 기업 'VVIP 고객' 되도록 노... (newsis.com) https://www.newsis.com/view/NISX20261209_0003902656
-- [봇규의 헬로BOT] 피지컬 AI발 ‘파워’ 게임 ① | GPU는 ‘빽빽’하게,... (hellot.net) https://www.hellot.net/news/article.html?no=117047
-- ‘간편결제 앱’서 개인정보 유출 “또 털렸나” 커지는 소비자 불안 (knnews.co.kr) https://www.knnews.co.kr/news/articleView.php?idxno=1557115
-- 보안 투자 3년 새 2.4배 늘렸는데…SOOP, 숲토어 털린 까닭은 (bloter.net) https://www.bloter.net/news/articleView.html?idxno=680892
-- 에이블리, AI 추천 기술로 창업부터 해외 진출까지…벤처창업진흥 유공... (venturesquare.net) https://www.venturesquare.net/1135476/
-- 빅딜 vs 자체기술… 삼성·LG, AI 냉각 ‘정면승부’ (dt.co.kr) https://www.dt.co.kr/article/12099870?ref=naver
-- 농촌진흥청, ‘2026년 AI 이삭이·애즈티스(ASTIS) 활용 경진대회’ (sjbnews.com) https://sjbnews.com/news/news.php?number=894979
-- 日 양대 항공사 시스템 먹통…국내선 118편 결항 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04536246645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- [줌업] 금융 '사각지대' 안전한가... 직접통제 힘든 유관기관 비상등 (startuptoday.co.kr) https://www.startuptoday.co.kr/news/articleView.html?idxno=821438
-- 양산시, 12월 자동차세 145억원 부과·31일까지 납부 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=725057
-- 6G 주도권 잡아라… 통신 3사, AI 네트워크로 ‘피지컬 AI’ 시대 준비 (dt.co.kr) https://www.dt.co.kr/article/12099868?ref=naver
-- SOOP, 이용자 668명 개인정보 유출 …20년 된 해킹 수법에 뚫렸다 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=330744
-- 테슬라-스페이스X 합병 불발에 '테라팹' 불확실성↑… 삼성·SK 반사 이... (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=330694
-- “고객님 AI와는 상담 안 합니다”…공연계도 ‘AI 에이전트’ 경계령 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04513286645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 재사용 로켓 시대…고흥 ‘제2우주센터’ 품었다 (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1796814600806183277
+- 넷마블네오 진성건 실장, 콘텐츠대상 게임 산업발전유공 대통령표창 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612092008228141204ead0791_12
+- 업스테이지, 독자 개발 AI 모델 '솔라 미니 4.5' 공개 … 미·중 기술 추... (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=93535
+- 삼성전자, 美 냉각설비업체 '모덱서스' 19조원에 인수…역대 최대 M&A (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436511
+- [경제돋보기] AI 3대 강국 꿈꾸는 한국, 어디까지 왔을까 (sisacast.kr) http://www.sisacast.kr/news/articleView.html?idxno=102995
+- 엘지 계열사가 쓰는 '유클라우드'…모인 만큼 커지는 해킹 위험 (hani.co.kr) https://www.hani.co.kr/arti/economy/it/1291301.html
+- [사설] 해킹 에 멈춰 선 산업과 금융, 보안 패러다임 전면 쇄신해야 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=567836
+- [K-Power] 해외 진출 기업의 전초기지로…달라지는 재외공관 (sisacast.kr) http://www.sisacast.kr/news/articleView.html?idxno=102986
+- "차 고르고 타는 과정의 불확실 없앤다"…차봇, '3.0' 전환 선언 (mt.co.kr) https://www.mt.co.kr/future/2026/12/09/2026120915223972181
+- 해킹 공포 확산…인천 산업계 '비상' (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1339041
+- 랜섬웨어 정황 발견에 우려...LG엔솔 "오늘 생산 정상화" (ytn.co.kr) https://www.ytn.co.kr/_ln/0102_202612091958312947
+- 세계 덮치는 AI 해킹 공포…"인간 방어능력 넘었다" (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2123829
+- AI 활용 사이버 공격 91배 급증…아르텍스로 침투·정보탈취 자동화 (datanet.co.kr) https://www.datanet.co.kr/news/articleView.html?idxno=301084
+- 컴투스플랫폼, 하이브 액실 웹게임 지원 (kfenews.co.kr) https://www.kfenews.co.kr/news/articleView.html?idxno=669732
+- 웅진씽크빅 해킹 나흘 만에 추가 ' 유출 ' (safetimes.co.kr) https://www.safetimes.co.kr/news/articleView.html?idxno=248417
+- 몇 분이면 뚫리는 비밀번호…몇 자리면 안전? (ichannela.com) https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563751
+- 항공 시스템 전산 장애에 대한항공 등 항공사 예약·발권 차질 (yna.co.kr) https://www.yna.co.kr/view/AKR20261209178300003?input=1195m
+- 이해진·네이버 경영진 한자리에… AI 인프라·사우디 사업에 방점 (fnnews.com) https://www.fnnews.com/news/202612091948435565
+- [체험기] 축구에 더한 MOBA의 문법, 팀워크로 완성한 '프리스타일 풋볼... (thisisgame.com) https://www.thisisgame.com/articles/434085
+- 웅진씽크빅, 개인정보 추가 유출…웅진프리드라이프도 사이버 침해사고 (geconomy.co.kr) https://www.geconomy.co.kr/news/article.html?no=326783

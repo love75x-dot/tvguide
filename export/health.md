@@ -1,9 +1,9 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-09 19:08 (한국 시간)
+갱신: 2026-12-09 20:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 47건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
-- **혈압** (질환·증상, 기사 31건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **독감** (질환·증상, 기사 27건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **혈당** (질환·증상, 기사 49건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **혈압** (질환·증상, 기사 29건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **독감** (질환·증상, 기사 26건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **유산균** (영양제, 기사 23건)
 - **지방간** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 에 좋은
 - **폐암** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 에 좋은
@@ -11,13 +11,20 @@
 - **당뇨** (질환·증상, 기사 13건)
 - **치매** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **커피** (식품·제철, 기사 12건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **단백질** (영양제, 기사 10건)
 - **고혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 에 좋은
+- **단백질** (영양제, 기사 9건)
 - **염증** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용
 - **코로나** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은
 - **수면** (운동·생활, 기사 8건) · 많이 다룬 방향: 먹는 법
 
 ## 최근 24시간 건강 소식
+- 부산대 '노화 체취' 눈으로 본다 스마트폰 측정 센서 개발 (gnnews.co.kr) https://www.gnnews.co.kr/news/articleView.html?idxno=651246
+- 냉면에 달걀 나오는 이유… ‘위벽 보호’ 아닌 ‘ 혈당 급상승 방지’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902432.html
+- 홍수아, 한국보다 4배 번다더니…베이징서 “좋은 일 생기려나” (sports.donga.com) https://sports.donga.com/ent/article/all/20261209/135172709/1
+- 이화의료원 연구 팀, 데노수맙 투여 환자 발치 시기 대규모 분석 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612091946342519204ead0791_12
+- 전북현대 유스팀, 이십삼 ‘하이픽’과 맞손…유소년 선수 영양관리 강... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091932210340706
+- 대웅제약, 美 카이뮨과 항암 T세포 인게이저 'QYM2' 공동개발 나선다 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=154673
+- 이경규, “ 혈당 오를까봐 참는다”… 탄수화물 많아 위험한 ‘면 요리’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902742.html
 - 세종시 농작업 재해 예방 성과낸 '박정윤 팀장 국무총리 표창' (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=941547
 - 생선 많이 먹을수록 우울증 위험 낮아…육류는 종류별 연관성 달라 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630309
 - 집에서 잰 체중으로 간경변 복수 악화 살핀다…호주 연구 팀, 앱 시험 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630310
@@ -41,10 +48,3 @@
 - 대웅제약, 美 카이뮨과 난치성 고형암 치료제 개발…항암 신약 다각화 (etnews.com) https://www.etnews.com/20261209000489
 - 대웅제약, 美 카이뮨과 이중항체 항암제 공동개발 … 독점 도입 옵션 확... (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950389.html
 - 건강칼럼-회전근개 파열 방치하면 인공관절 수술해야 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=500254
-- “폐경 후 불어난 체중, 유방암과도 관련 있다고?”…줄여볼 식품 3가지 (kormedi.com) https://kormedi.com/?p=2920861
-- 영천시, 경북도 건강증진사업 성과대회 2관왕 (betanews.net) https://www.betanews.net/article/view/beta202612090150
-- “치과만 가면 공포” 45세女⋯혈압 치솟아 임플란트도 못했다고? (kormedi.com) https://kormedi.com/?p=2921997
-- “체중 관리 에 도움” 태연이 ‘붕어빵 대신’ 겨울에 먹는 간식… 뭐야... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902381.html
-- 추운 집, 혈압·뇌졸중 위험 키운다… 겨울철 실내 적정 온도는? (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71141
-- "45세가 건강의 대전환기"…중년 이후 반드시 지켜야 할 3가지 (newsis.com) https://www.newsis.com/view/NISX20261209_0003901342
-- 한양대병원, 위식도역류 질환 ·소화불량증 공개강좌 개최 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612091757026353204ead0791_12

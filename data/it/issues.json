@@ -1,46 +1,64 @@
 {
- "updated": "2026-12-09T19:08:29.900846+09:00",
+ "updated": "2026-12-09T20:10:43.380090+09:00",
  "all": [
   {
    "name": "해킹",
    "count": 53,
    "items": [
     {
-     "title": "호주 덮친 AI ' 해킹 ' … 울워스 개인정보 유출",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248411",
-     "t": "2026-12-09T19:10:00+09:00",
+     "title": "엘지 계열사가 쓰는 '유클라우드'…모인 만큼 커지는 해킹 위험",
+     "link": "https://www.hani.co.kr/arti/economy/it/1291301.html",
+     "t": "2026-12-09T20:06:00+09:00",
+     "by": "hani.co.kr"
+    },
+    {
+     "title": "[사설] 해킹 에 멈춰 선 산업과 금융, 보안 패러다임 전면 쇄신해야",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567836",
+     "t": "2026-12-09T20:04:00+09:00",
+     "by": "idaegu.co.kr"
+    },
+    {
+     "title": "해킹 공포 확산…인천 산업계 '비상'",
+     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1339041",
+     "t": "2026-12-09T20:00:00+09:00",
+     "by": "incheonilbo.com"
+    },
+    {
+     "title": "세계 덮치는 AI 해킹 공포…\"인간 방어능력 넘었다\"",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123829",
+     "t": "2026-12-09T19:58:00+09:00",
+     "by": "4th.kr"
+    },
+    {
+     "title": "웅진씽크빅 해킹 나흘 만에 추가 ' 유출 '",
+     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248417",
+     "t": "2026-12-09T19:56:00+09:00",
      "by": "safetimes.co.kr"
-    },
-    {
-     "title": "NHN페이코 570만 회원 해킹 후폭풍…탈퇴회원 포함·비암호화 CI 유출 '파...",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305955",
-     "t": "2026-12-09T19:08:00+09:00",
-     "by": "financialpost.co.kr"
-    },
-    {
-     "title": "SOOP, 이용자 668명 개인정보 유출 …20년 된 해킹 수법에 뚫렸다",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=330744",
-     "t": "2026-12-09T18:54:00+09:00",
-     "by": "thepublic.kr"
-    },
-    {
-     "title": "[사설] 4개월간 해킹 몰랐던 한과영, 디지털 보안 강화해야",
-     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20261210.22019002888",
-     "t": "2026-12-09T18:51:00+09:00",
-     "by": "kookje.co.kr"
-    },
-    {
-     "title": "이동약자 접근성 정보 플랫폼 '계단뿌셔클럽' 해킹 …회원 개인정보 유출",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210114",
-     "t": "2026-12-09T18:44:00+09:00",
-     "by": "dailysecu.com"
     }
    ]
   },
   {
    "name": "유출",
-   "count": 51,
+   "count": 46,
    "items": [
+    {
+     "title": "웅진씽크빅 해킹 나흘 만에 추가 ' 유출 '",
+     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248417",
+     "t": "2026-12-09T19:56:00+09:00",
+     "by": "safetimes.co.kr"
+    },
+    {
+     "title": "웅진씽크빅, 개인정보 추가 유출…웅진프리드라이프도 사이버 침해사고",
+     "link": "https://www.geconomy.co.kr/news/article.html?no=326783",
+     "t": "2026-12-09T19:50:00+09:00",
+     "by": "geconomy.co.kr"
+    },
+    {
+     "title": "전남광주시 \"페이코 정보 유출 , 시와 무관…오해 확산\"",
+     "link": "https://www.news1.kr/local/gwangju-jeonnam/6381758",
+     "t": "2026-12-09T19:44:00+09:00",
+     "by": "news1.kr"
+    },
     {
      "title": "호주 덮친 AI ' 해킹 ' … 울워스 개인정보 유출",
      "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248411",
@@ -52,31 +70,19 @@
      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305955",
      "t": "2026-12-09T19:08:00+09:00",
      "by": "financialpost.co.kr"
-    },
-    {
-     "title": "‘간편결제 앱’서 개인정보 유출 “또 털렸나” 커지는 소비자 불안",
-     "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1557115",
-     "t": "2026-12-09T19:04:00+09:00",
-     "by": "knnews.co.kr"
-    },
-    {
-     "title": "SOOP, 이용자 668명 개인정보 유출 …20년 된 해킹 수법에 뚫렸다",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=330744",
-     "t": "2026-12-09T18:54:00+09:00",
-     "by": "thepublic.kr"
-    },
-    {
-     "title": "웅진씽크빅, 개인정보 추가 유출 확인…웅진프리드라이프도 비정상 접근",
-     "link": "https://www.dailian.co.kr/news/view/1725381/?sc=Naver",
-     "t": "2026-12-09T18:47:00+09:00",
-     "by": "dailian.co.kr"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 29,
+   "count": 24,
    "items": [
+    {
+     "title": "[사설] 해킹 에 멈춰 선 산업과 금융, 보안 패러다임 전면 쇄신해야",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567836",
+     "t": "2026-12-09T20:04:00+09:00",
+     "by": "idaegu.co.kr"
+    },
     {
      "title": "배경훈 \"내년 정보보호 전환점…정부가 보안 기업 'VVIP 고객' 되도록 노...",
      "link": "https://www.newsis.com/view/NISX20261209_0003902656",
@@ -100,21 +106,105 @@
      "link": "https://www.mt.co.kr/future/2026/12/09/2026120918220486811",
      "t": "2026-12-09T18:42:00+09:00",
      "by": "mt.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "넷마블네오",
+   "count": 18,
+   "items": [
+    {
+     "title": "넷마블네오 진성건 실장, 콘텐츠대상 게임 산업발전유공 대통령표창",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612092008228141204ead0791_12",
+     "t": "2026-12-09T20:12:00+09:00",
+     "by": "lawissue.co.kr"
     },
     {
-     "title": "민간 양자내성암호 전환 가이드 공개...KISA \" 보안 위험성·전환 가능성...",
-     "link": "https://www.techm.kr/news/articleView.html?idxno=158218",
+     "title": "넷마블네오 진성건 실장, 콘텐츠대상 게임 산업발전유공 부문 대통령 표...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04608406645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-09T19:48:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "넷마블네오 진성건 실장 대통령표창 수상...K- 게임 위상 높였다",
+     "link": "https://www.gameshot.net/common/con_view.php?code=GA6b192e6d38cb5",
+     "t": "2026-12-09T19:38:00+09:00",
+     "by": "gameshot.net"
+    },
+    {
+     "title": "진성건 넷마블네오 실장, 콘텐츠대상 대통령표창…'나혼렙' 글로벌 흥행...",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=143481",
      "t": "2026-12-09T18:40:00+09:00",
-     "by": "techm.kr"
+     "by": "popcornnews.net"
+    },
+    {
+     "title": "넷마블네오 진성건 실장, 대한민국 콘텐츠대상 대통령표창 수상",
+     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=159975",
+     "t": "2026-12-09T18:02:00+09:00",
+     "by": "koreaittimes.com"
+    }
+   ]
+  },
+  {
+   "name": "반도체",
+   "count": 21,
+   "items": [
+    {
+     "title": "美 국방수권법에 對中 반도체 수출통제 3법 모두 담겼다",
+     "link": "https://www.dailian.co.kr/news/view/1725388/?sc=Naver",
+     "t": "2026-12-09T19:47:00+09:00",
+     "by": "dailian.co.kr"
+    },
+    {
+     "title": "\"AA 건전지로 AI 돌린다\"…삼전닉스 출신이 만든 AI 반도체 공개",
+     "link": "https://www.mt.co.kr/future/2026/12/09/2026120917162549935",
+     "t": "2026-12-09T19:45:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "“이제 중국도 빼면 좀 서운합니다”… 반도체 드림팀 ETF 나온다",
+     "link": "https://www.mk.co.kr/article/12230281",
+     "t": "2026-12-09T19:23:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "권석준 성균관대 부학장 “구조 전환기 맞은 한국 반도체 … ‘메모리 파...",
+     "link": "https://www.kyeongin.com/article/1776342",
+     "t": "2026-12-09T19:10:00+09:00",
+     "by": "kyeongin.com"
+    },
+    {
+     "title": "반도체 공장에 신도시까지…2028년 건설인력 확보전 벌어지나",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04464086645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-09T18:32:00+09:00",
+     "by": "edaily.co.kr"
     }
    ]
   },
   {
    "name": "넥슨",
-   "count": 26,
+   "count": 21,
    "items": [
     {
+     "title": "넥슨, 신임 대표이사에 강대현 넥슨코리아 공동대표 내정",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93528",
+     "t": "2026-12-09T19:36:00+09:00",
+     "by": "worktoday.co.kr"
+    },
+    {
+     "title": "'메이플·던파' 키운 강대현, 넥슨 차기 대표에... \" AI 로 핵심 IP 수명 늘...",
+     "link": "https://www.stnsports.co.kr/news/articleView.html?idxno=326505",
+     "t": "2026-12-09T19:28:00+09:00",
+     "by": "stnsports.co.kr"
+    },
+    {
      "title": "[이슈진단+] 개발·라이브· AI 거친 강대현, 넥슨 총지휘한다",
+     "link": "https://zdnet.co.kr/view/?no=20261209175046",
+     "t": "2026-12-09T18:38:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "개발·라이브· AI 거친 강대현, 넥슨 총지휘한다",
      "link": "https://zdnet.co.kr/view/?no=20261209175046",
      "t": "2026-12-09T18:38:00+09:00",
      "by": "zdnet.co.kr"
@@ -124,96 +214,6 @@
      "link": "http://www.popcornnews.net/news/articleView.html?idxno=143480",
      "t": "2026-12-09T18:34:00+09:00",
      "by": "popcornnews.net"
-    },
-    {
-     "title": "넥슨, 신임 대표에 강대현 내정··· AI 기반 IP 성장 전략 강화",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502645",
-     "t": "2026-12-09T18:29:00+09:00",
-     "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "넥슨 새 대표에 ‘20년 게임 개발통’ 강대현",
-     "link": "https://www.sedaily.com/article/20124823?ref=naver",
-     "t": "2026-12-09T17:57:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "넥슨 일본법인 대표에 강대현 넥슨코리아 대표…3년 만에 교체",
-     "link": "https://www.dt.co.kr/article/12099840?ref=naver",
-     "t": "2026-12-09T17:56:00+09:00",
-     "by": "dt.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "삼성전자",
-   "count": 18,
-   "items": [
-    {
-     "title": "로봇이 순찰하고 용접한다…삼성전자, AI 네트워크로 산업 현장 피지컬...",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=634861",
-     "t": "2026-12-09T18:18:00+09:00",
-     "by": "cbci.co.kr"
-    },
-    {
-     "title": "삼성전자 19兆 빅딜.. 美 모덱서스 품는다 [삼성전자 19조 M&A]",
-     "link": "https://www.fnnews.com/news/202612091812587594",
-     "t": "2026-12-09T18:14:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "플랙트 품었던 삼성전자, 1년 만에 19조원 모덱서스 인수...왜?",
-     "link": "https://zdnet.co.kr/view/?no=20261207135430",
-     "t": "2026-12-09T18:12:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "삼성전자, 美 모덱서스 19조 인수…AI 공조 승부수",
-     "link": "https://www.newstopkorea.com/ko-kr/articles/49622",
-     "t": "2026-12-09T18:00:00+09:00",
-     "by": "newstopkorea.com"
-    },
-    {
-     "title": "삼성전자, 내년 스마트폰 출하 목표 2억3000만대⋯프리미엄 제품으로 승...",
-     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602916",
-     "t": "2026-12-09T17:48:00+09:00",
-     "by": "autodaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "대통령표창 수상",
-   "count": 10,
-   "items": [
-    {
-     "title": "넷마블네오 진성건 실장, 대한민국 콘텐츠대상 대통령표창 수상",
-     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=159975",
-     "t": "2026-12-09T18:02:00+09:00",
-     "by": "koreaittimes.com"
-    },
-    {
-     "title": "넷마블네오 진성건 실장, 콘텐츠대상 게임 산업발전 대통령표창 수상",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890163",
-     "t": "2026-12-09T18:00:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "넷마블 진성건 실장, 대통령표창 수상···'나혼렙' 글로벌 흥행 공로",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=162016",
-     "t": "2026-12-09T17:24:00+09:00",
-     "by": "smartbizn.com"
-    },
-    {
-     "title": "'나혼렙' 7000만 흥행 주역 진성건 넷마블네오 실장, 대통령표창 수상",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91169",
-     "t": "2026-12-09T17:18:00+09:00",
-     "by": "industrynews.co.kr"
-    },
-    {
-     "title": "넷마블네오 진성건 실장, 대통령표창 수상",
-     "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6575",
-     "t": "2026-12-09T17:10:00+09:00",
-     "by": "newsmap.co.kr"
     }
    ]
   }

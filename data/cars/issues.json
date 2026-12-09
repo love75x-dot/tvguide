@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-09T19:08:29.900846+09:00",
+ "updated": "2026-12-09T20:10:43.380090+09:00",
  "car": [
   {
    "name": "6G",
-   "count": 41,
+   "count": 40,
    "items": [
+    {
+     "title": "SK텔레콤, AI-RAN 기반 피지컬 AI 기술 공개…6G 핵심 기술 전시",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612091915318210204ead0791_12",
+     "t": "2026-12-09T19:18:00+09:00",
+     "by": "lawissue.co.kr"
+    },
+    {
+     "title": "공장 순찰로봇 영상, 기지국이 분석한다…통신 3사의 6G 실험",
+     "link": "https://zdnet.co.kr/view/?no=20261209170453",
+     "t": "2026-12-09T19:15:00+09:00",
+     "by": "zdnet.co.kr"
+    },
     {
      "title": "LG유플러스, 6G 핵심 전략으로 '네트워크 지능' 제시…AI 인프라 경쟁 본...",
      "link": "https://www.thepublic.kr/news/articleView.html?idxno=330748",
@@ -22,25 +34,19 @@
      "link": "https://www.fnnews.com/news/202612091827164408",
      "t": "2026-12-09T18:29:00+09:00",
      "by": "fnnews.com"
-    },
-    {
-     "title": "로봇의 두뇌가 된 기지국…이통 3사, AI 품은 6G 기술 경쟁",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91179",
-     "t": "2026-12-09T18:22:00+09:00",
-     "by": "industrynews.co.kr"
-    },
-    {
-     "title": "[줌인] SKT, 6G 무대서 AI-RAN 사업성 시험대 올렸다...\"기지국이 로봇 대...",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105610",
-     "t": "2026-12-09T18:20:00+09:00",
-     "by": "dailypop.kr"
     }
    ]
   },
   {
-   "name": "문혁수 LG이노텍",
+   "name": "해동기술상 수상",
    "count": 20,
    "items": [
+    {
+     "title": "LG이노텍, 문혁수 사장 해동기술상 수상…광학·반도체 기판 기술 혁신...",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=143487",
+     "t": "2026-12-09T19:46:00+09:00",
+     "by": "popcornnews.net"
+    },
     {
      "title": "문혁수 LG이노텍 사장, 해동기술상 수상 … 전자부품 기술혁신 공로",
      "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93519",
@@ -60,12 +66,6 @@
      "by": "kmib.co.kr"
     },
     {
-     "title": "스마트폰 카메라 모듈 세계 1위 육성…문혁수 LG이노텍 사장, 해동기술...",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=156389",
-     "t": "2026-12-09T15:12:00+09:00",
-     "by": "ziksir.com"
-    },
-    {
      "title": "문혁수 LG이노텍 사장, 전자공학회 해동기술상 수상…전자·소재부품 공...",
      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305873",
      "t": "2026-12-09T15:06:00+09:00",
@@ -74,8 +74,80 @@
    ]
   },
   {
+   "name": "로봇",
+   "count": 27,
+   "items": [
+    {
+     "title": "[현장]휴머노이드 배터리부터 용접 로봇까지···코엑스에 모인 산업기...",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=269426",
+     "t": "2026-12-09T19:28:00+09:00",
+     "by": "finomy.com"
+    },
+    {
+     "title": "삼성 로봇, 엔비디아와 휴머노이드 표준 만든다",
+     "link": "https://www.dt.co.kr/article/12099865?ref=naver",
+     "t": "2026-12-09T18:52:00+09:00",
+     "by": "dt.co.kr"
+    },
+    {
+     "title": "아우토크립트-로비고스, 로봇·모빌리티 사이버보안 체계 구축 협력",
+     "link": "https://www.mt.co.kr/future/2026/12/09/2026120918220486811",
+     "t": "2026-12-09T18:42:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "AI 기지국·로봇·스마트홈까지… 통신 3사 '6G 경쟁' 본격화",
+     "link": "https://www.fnnews.com/news/202612091827164408",
+     "t": "2026-12-09T18:29:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "[WIKI 현장] 로봇이 택배 받고 AI가 통신망 관리…LG유플러스의 미래상",
+     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196040",
+     "t": "2026-12-09T18:24:00+09:00",
+     "by": "wikileaks-kr.org"
+    }
+   ]
+  },
+  {
+   "name": "자율주행",
+   "count": 20,
+   "items": [
+    {
+     "title": "[이슈대담] 광주 자율주행 실증 본격화…상용화 언제?",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734459&ref=A",
+     "t": "2026-12-09T19:34:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "\" 자율주행 부터 HBM까지\"…연세대, AI 반도체 인재 양성 속도 ↑",
+     "link": "https://www.mt.co.kr/future/2026/12/09/2026120917005028023",
+     "t": "2026-12-09T19:15:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "마스오토·롯데글로벌로지스, 자율주행 트레일러 화물운송 시작…하루...",
+     "link": "https://zdnet.co.kr/view/?no=20261209174918",
+     "t": "2026-12-09T19:06:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "산업거점-항만 ' 자율주행 트럭'이 잇는다…인천~울산 국내 첫 운송",
+     "link": "https://www.mt.co.kr/future/2026/12/09/2026120915184069864",
+     "t": "2026-12-09T19:00:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "국내 첫 자율주행 트레일러, 인천~울산 800㎞ 달린다",
+     "link": "https://www.dt.co.kr/article/12099859?ref=naver",
+     "t": "2026-12-09T18:40:00+09:00",
+     "by": "dt.co.kr"
+    }
+   ]
+  },
+  {
    "name": "싼타페 디자인",
-   "count": 14,
+   "count": 12,
    "items": [
     {
      "title": "현대 차, '더 뉴 싼타페' 디자인 공개…전·후면 H 조명 적용",
@@ -110,151 +182,43 @@
    ]
   },
   {
-   "name": "로봇",
-   "count": 26,
-   "items": [
-    {
-     "title": "삼성 로봇, 엔비디아와 휴머노이드 표준 만든다",
-     "link": "https://www.dt.co.kr/article/12099865?ref=naver",
-     "t": "2026-12-09T18:52:00+09:00",
-     "by": "dt.co.kr"
-    },
-    {
-     "title": "아우토크립트-로비고스, 로봇·모빌리티 사이버보안 체계 구축 협력",
-     "link": "https://www.mt.co.kr/future/2026/12/09/2026120918220486811",
-     "t": "2026-12-09T18:42:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "AI 기지국·로봇·스마트홈까지… 통신 3사 '6G 경쟁' 본격화",
-     "link": "https://www.fnnews.com/news/202612091827164408",
-     "t": "2026-12-09T18:29:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "[WIKI 현장] 로봇이 택배 받고 AI가 통신망 관리…LG유플러스의 미래상",
-     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196040",
-     "t": "2026-12-09T18:24:00+09:00",
-     "by": "wikileaks-kr.org"
-    },
-    {
-     "title": "로봇의 두뇌가 된 기지국…이통 3사, AI 품은 6G 기술 경쟁",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91179",
-     "t": "2026-12-09T18:22:00+09:00",
-     "by": "industrynews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "자율주행",
-   "count": 21,
-   "items": [
-    {
-     "title": "마스오토·롯데글로벌로지스, 자율주행 트레일러 화물운송 시작…하루...",
-     "link": "https://zdnet.co.kr/view/?no=20261209174918",
-     "t": "2026-12-09T19:06:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "산업거점-항만 ' 자율주행 트럭'이 잇는다…인천~울산 국내 첫 운송",
-     "link": "https://www.mt.co.kr/future/2026/12/09/2026120915184069864",
-     "t": "2026-12-09T19:00:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "국내 첫 자율주행 트레일러, 인천~울산 800㎞ 달린다",
-     "link": "https://www.dt.co.kr/article/12099859?ref=naver",
-     "t": "2026-12-09T18:40:00+09:00",
-     "by": "dt.co.kr"
-    },
-    {
-     "title": "롯데글로벌로지스, ' 자율주행 트레일러' 운송 시동…인천~울산 800㎞ 달...",
-     "link": "https://www.ajunews.com/view/20261209093325728",
-     "t": "2026-12-09T18:18:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "마스오토·롯데글로벌로지스, 국내 최초 자율주행 트레일러 화물운송 시...",
-     "link": "https://www.hellot.net/news/article.html?no=117045",
-     "t": "2026-12-09T18:08:00+09:00",
-     "by": "hellot.net"
-    }
-   ]
-  },
-  {
-   "name": "글로벌",
+   "name": "배터리",
    "count": 18,
    "items": [
     {
-     "title": "캔랩, 캐나다 생산거점 구축 추진… 열화상 센서 글로벌 시장 공략 본격...",
-     "link": "https://www.hankookilbo.com/news/article/A2026120909110005272?did=NA",
-     "t": "2026-12-09T19:01:00+09:00",
-     "by": "hankookilbo.com"
+     "title": "삼성SDI·LG디스플레이, 대한민국 기술대상 수상…배터리·OLED 기술력 인...",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=143486",
+     "t": "2026-12-09T19:40:00+09:00",
+     "by": "popcornnews.net"
     },
     {
-     "title": "‘특수 볼트’에 대한 집념으로 ‘글로벌 톱 3’ 자리매김 [명문향토기...",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026120918265027186",
-     "t": "2026-12-09T18:30:00+09:00",
-     "by": "busan.com"
+     "title": "[현장]휴머노이드 배터리부터 용접 로봇까지···코엑스에 모인 산업기...",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=269426",
+     "t": "2026-12-09T19:28:00+09:00",
+     "by": "finomy.com"
     },
     {
-     "title": "'글로벌 AI 허브' 유치 도전장…남양주시 新 성장동력은 'AI'",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04414886645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-09T18:08:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "사용후 배터리 재활용 … 순환경제 신산업 육성",
+     "link": "https://www.segye.com/newsView/20261209515623?OutUrl=naver",
+     "t": "2026-12-09T19:02:00+09:00",
+     "by": "segye.com"
     },
     {
-     "title": "앞선 기술로 '수소차 글로벌 1위' 다진 넥쏘..\"정책 지원 강화해야\"",
-     "link": "https://www.mt.co.kr/industry/2026/12/09/2026120916551664038",
-     "t": "2026-12-09T17:30:00+09:00",
-     "by": "mt.co.kr"
+     "title": "\"국내산 배터리 소재 사용, 추가 혜택 필요\"",
+     "link": "https://ysmbc.co.kr/NewsArticle/1549484",
+     "t": "2026-12-09T17:28:00+09:00",
+     "by": "ysmbc.co.kr"
     },
     {
-     "title": "남양주시, 왕숙 AI 혁신 클러스터 조성…글로벌 AI 허브 유치 추진",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=733301",
-     "t": "2026-12-09T17:08:00+09:00",
-     "by": "newstnt.com"
+     "title": "LG엔솔 등 배터리 3사, 美 ESS 시장에 '미래경영' 승부 건다",
+     "link": "http://www.nongaek.com/news/articleView.html?idxno=97791",
+     "t": "2026-12-09T16:40:00+09:00",
+     "by": "nongaek.com"
     }
    ]
   }
  ],
  "moto": [
-  {
-   "name": "오토바",
-   "count": 15,
-   "items": [
-    {
-     "title": "달려오는 열차 충돌 불과 1초 전... 선로 위 기절한 오토바이 운전자 구...",
-     "link": "https://www.insight.co.kr/news/585413",
-     "t": "2026-12-09T13:00:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "아파트 오토바이 출입 제한에 \"수백 미터 걸어오라고? 못해!\" [나우쇼츠...",
-     "link": "https://www.ytn.co.kr/_ln/0103_202612091245145404",
-     "t": "2026-12-09T12:45:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "오토바이 안장 훔치려던 10대, 경찰 추격 끝에 검거",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733559&ref=A",
-     "t": "2026-12-08T22:10:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "음주운전 승용차, 신호 대기 오토바이 추돌.. 40대 부상",
-     "link": "https://www.ubc.co.kr/news/28750/",
-     "t": "2026-12-08T21:30:00+09:00",
-     "by": "ubc.co.kr"
-    },
-    {
-     "title": "만취 운전자가 배달 오토바이 들이받아",
-     "link": "https://www.usmbc.co.kr/NewsArticle/877765",
-     "t": "2026-12-08T21:12:00+09:00",
-     "by": "usmbc.co.kr"
-    }
-   ]
-  },
   {
    "name": "배달 라이더",
    "count": 4,

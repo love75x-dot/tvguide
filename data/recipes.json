@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-09T19:08:29.900846+09:00",
+ "updated": "2026-12-09T20:10:43.380090+09:00",
  "ended": [
   "6시 내고향",
   "생방송 투데이",
+  "생생정보",
   "오늘N"
  ],
  "articles": [
@@ -63,6 +64,13 @@
    "by": "joongang.co.kr"
   },
   {
+   "title": "' 생생정보 ' 피자설기·김치고등어조림·국밥 맛집",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296545",
+   "t": "2026-12-08T18:36:00+09:00",
+   "show": "생생정보",
+   "by": "topstarnews.net"
+  },
+  {
    "title": "이연복·이준·이원일·윤남노 출격, '흑백 요리 사3' 내년 1월 방영 확정",
    "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321766",
    "t": "2026-12-08T14:30:00+09:00",
@@ -113,6 +121,16 @@
   }
  ],
  "dishes": [
+  {
+   "name": "김치고등어조림",
+   "count": 1,
+   "shows": [
+    "생생정보"
+   ],
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296545",
+   "title": "' 생생정보 ' 피자설기·김치고등어조림·국밥 맛집",
+   "t": "2026-12-08T18:36:00+09:00"
+  },
   {
    "name": "밥차",
    "count": 1,

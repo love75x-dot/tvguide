@@ -1,16 +1,28 @@
 {
- "updated": "2026-12-09T19:08:29.900846+09:00",
+ "updated": "2026-12-09T20:10:43.380090+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 47,
+   "count": 49,
    "angles": [
     "부작용",
     "효능",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "냉면에 달걀 나오는 이유… ‘위벽 보호’ 아닌 ‘ 혈당 급상승 방지’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902432.html",
+     "t": "2026-12-09T20:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "이경규, “ 혈당 오를까봐 참는다”… 탄수화물 많아 위험한 ‘면 요리’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902742.html",
+     "t": "2026-12-09T19:31:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "떡볶이 좋아하는데 혈당 걱정된다면 '이것' 넣어보세요",
      "link": "https://www.insight.co.kr/news/585494",
@@ -28,25 +40,13 @@
      "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=36830",
      "t": "2026-12-09T13:46:00+09:00",
      "by": "biotimes.co.kr"
-    },
-    {
-     "title": "앨리스랩, 인체적용시험 기반 ‘살라시아’ 신제품 공개... 식후 혈당·...",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065587938074437",
-     "t": "2026-12-09T13:44:00+09:00",
-     "by": "megaeconomy.co.kr"
-    },
-    {
-     "title": "이천시, 혈당 자가 관리 시범 운영",
-     "link": "http://www.breaknews.com/1258105",
-     "t": "2026-12-09T12:56:00+09:00",
-     "by": "breaknews.com"
     }
    ]
   },
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 31,
+   "count": 29,
    "angles": [
     "부작용",
     "먹는 법",
@@ -78,17 +78,17 @@
      "by": "biztribune.co.kr"
     },
     {
-     "title": "한미약품, 심혈관 위험도별 맞춤 치료 전략 제시…지질·혈압 관리 근거...",
-     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=36803",
-     "t": "2026-12-09T09:38:00+09:00",
-     "by": "biotimes.co.kr"
+     "title": "갑자기 캄캄해지는 눈앞…혈압 저하으로 인한 실신 주의해야",
+     "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2241772",
+     "t": "2026-12-08T19:46:00+09:00",
+     "by": "cctoday.co.kr"
     }
    ]
   },
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 27,
+   "count": 26,
    "angles": [
     "에 좋은",
     "부작용",
@@ -411,44 +411,6 @@
    ]
   },
   {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 10,
-   "angles": [],
-   "items": [
-    {
-     "title": "붕어빵·호떡 칼로리 부담스럽다면… 단백질 가득하고 열량 낮아 대신 ...",
-     "link": "https://www.wikitree.co.kr/articles/1181286",
-     "t": "2026-12-08T11:34:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "식사량 충분해도 탄수화물·단백질·지방 비율 안 맞으면 노쇠 가능성↑",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02525606645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-08T11:04:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "남양유업, 분유·단백질·커피 주력 브랜드 앞세워 연말 수요 공략",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215731",
-     "t": "2026-12-07T17:38:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "단백질 경쟁, '몇 g'에서 '먹기 좋은 설계'로",
-     "link": "https://cooknchefnews.com/news/view/1065580230946589",
-     "t": "2026-12-07T15:06:00+09:00",
-     "by": "cooknchefnews.com"
-    },
-    {
-     "title": "분유부터 단백질 음료까지 최대 66% 할인... 남양유업, 네이버서 연말 할...",
-     "link": "https://www.insight.co.kr/news/585078",
-     "t": "2026-12-07T10:06:00+09:00",
-     "by": "insight.co.kr"
-    }
-   ]
-  },
-  {
    "name": "고혈압",
    "kind": "질환·증상",
    "count": 9,
@@ -486,6 +448,44 @@
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96527",
      "t": "2026-12-08T10:20:00+09:00",
      "by": "mediafine.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 9,
+   "angles": [],
+   "items": [
+    {
+     "title": "붕어빵·호떡 칼로리 부담스럽다면… 단백질 가득하고 열량 낮아 대신 ...",
+     "link": "https://www.wikitree.co.kr/articles/1181286",
+     "t": "2026-12-08T11:34:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "식사량 충분해도 탄수화물·단백질·지방 비율 안 맞으면 노쇠 가능성↑",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02525606645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-08T11:04:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "남양유업, 분유·단백질·커피 주력 브랜드 앞세워 연말 수요 공략",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215731",
+     "t": "2026-12-07T17:38:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "단백질 경쟁, '몇 g'에서 '먹기 좋은 설계'로",
+     "link": "https://cooknchefnews.com/news/view/1065580230946589",
+     "t": "2026-12-07T15:06:00+09:00",
+     "by": "cooknchefnews.com"
+    },
+    {
+     "title": "분유부터 단백질 음료까지 최대 66% 할인... 남양유업, 네이버서 연말 할...",
+     "link": "https://www.insight.co.kr/news/585078",
+     "t": "2026-12-07T10:06:00+09:00",
+     "by": "insight.co.kr"
     }
    ]
   },
@@ -610,44 +610,6 @@
    ]
   },
   {
-   "name": "유방암",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [],
-   "items": [
-    {
-     "title": "“폐경 후 불어난 체중, 유방암과도 관련 있다고?”…줄여볼 식품 3가지",
-     "link": "https://kormedi.com/?p=2920861",
-     "t": "2026-12-09T18:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "'환자자기평가도구'가 젊은 유방암 환자 치료 완주 이끌어",
-     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416099",
-     "t": "2026-12-09T13:48:00+09:00",
-     "by": "monews.co.kr"
-    },
-    {
-     "title": "[초점] 두 명이 판독하던 유방암 검진…AI가 한 명의 몫 해낼까",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=423625",
-     "t": "2026-12-08T10:38:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "셀트리온 유방암 약 허쥬마의 변신, 정맥주사에서 피하주사로 : 자체 기...",
-     "link": "https://www.huffingtonpost.kr/article/262702",
-     "t": "2026-12-07T14:00:00+09:00",
-     "by": "huffingtonpost.kr"
-    },
-    {
-     "title": "셀트리온, 유방암 치료제 허쥬마 피하주사 임상 결과 첫 공개",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889743",
-     "t": "2026-12-07T09:46:00+09:00",
-     "by": "getnews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "감기",
    "kind": "질환·증상",
    "count": 6,
@@ -684,6 +646,44 @@
      "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603442",
      "t": "2026-12-08T11:22:00+09:00",
      "by": "headlinejeju.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "유방암",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [],
+   "items": [
+    {
+     "title": "“폐경 후 불어난 체중, 유방암과도 관련 있다고?”…줄여볼 식품 3가지",
+     "link": "https://kormedi.com/?p=2920861",
+     "t": "2026-12-09T18:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "'환자자기평가도구'가 젊은 유방암 환자 치료 완주 이끌어",
+     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416099",
+     "t": "2026-12-09T13:48:00+09:00",
+     "by": "monews.co.kr"
+    },
+    {
+     "title": "[초점] 두 명이 판독하던 유방암 검진…AI가 한 명의 몫 해낼까",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=423625",
+     "t": "2026-12-08T10:38:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "셀트리온 유방암 약 허쥬마의 변신, 정맥주사에서 피하주사로 : 자체 기...",
+     "link": "https://www.huffingtonpost.kr/article/262702",
+     "t": "2026-12-07T14:00:00+09:00",
+     "by": "huffingtonpost.kr"
+    },
+    {
+     "title": "셀트리온, 유방암 치료제 허쥬마 피하주사 임상 결과 첫 공개",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889743",
+     "t": "2026-12-07T09:46:00+09:00",
+     "by": "getnews.co.kr"
     }
    ]
   },

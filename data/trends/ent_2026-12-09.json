@@ -41,7 +41,7 @@
     "nate_int": 44
    },
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c2",
@@ -458,7 +458,7 @@
     "nate_int": 49
    },
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c9",
@@ -2289,8 +2289,8 @@
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 6
+    "nate_pop": 7,
+    "nate_int": 8
    },
    "count": 1,
    "inrank": true
@@ -2334,11 +2334,13 @@
    "title": "'임신' 박은영, 의사 남편과 방배동 이사…롯데타워 보이는 신혼집 최초 공...",
    "titles": [
     "'임신' 박은영, 의사 남편과 방배동 이사…롯데타워 보이는 신혼집 최초 공...",
-    "'의사♥' 박은영, 임신 발표하자마자 '냉부' 회식…윤남노도 축하"
+    "'의사♥' 박은영, 임신 발표하자마자 '냉부' 회식…윤남노도 축하",
+    "'아들 임신' 박은영, ♥의사 남편과 방배동 입성…\"남의 집이다\""
    ],
    "links": [
     "https://news.nate.com/view/20261209n03838",
-    "https://news.nate.com/view/20261208n19679"
+    "https://news.nate.com/view/20261208n19679",
+    "https://news.nate.com/view/20261209n00304"
    ],
    "articles": [
     {
@@ -2350,6 +2352,11 @@
      "title": "'의사♥' 박은영, 임신 발표하자마자 '냉부' 회식…윤남노도 축하",
      "link": "https://news.nate.com/view/20261208n19679",
      "media": "스포츠조선"
+    },
+    {
+     "title": "'아들 임신' 박은영, ♥의사 남편과 방배동 입성…\"남의 집이다\"",
+     "link": "https://news.nate.com/view/20261209n00304",
+     "media": "스포츠동아"
     }
    ],
    "first": "08:10",
@@ -2367,7 +2374,7 @@
     "nate_pop": 3,
     "nate_int": 3
    },
-   "count": 2,
+   "count": 3,
    "inrank": true
   },
   {
@@ -2719,7 +2726,235 @@
     "nate_int"
    ],
    "now": {
-    "nate_int": 47
+    "nate_pop": 1,
+    "nate_int": 28
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c64",
+   "title": "'90세 현역' 신구, 불안정한 걸음에 손까지 덜덜…\"눈물 난다\" 건강 우...",
+   "titles": [
+    "'90세 현역' 신구, 불안정한 걸음에 손까지 덜덜…\"눈물 난다\" 건강 우..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261209n06320"
+   ],
+   "articles": [
+    {
+     "title": "'90세 현역' 신구, 불안정한 걸음에 손까지 덜덜…\"눈물 난다\" 건강 우...",
+     "link": "https://news.nate.com/view/20261209n06320",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "09:15",
+   "last": "09:15",
+   "best": 5,
+   "hours": [
+    "09:15"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 5,
+    "nate_int": 39
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c65",
+   "title": "로다주, 백인 배우들에겐 포옹·아시아계 배우는 패싱?…또 인종차별 논란",
+   "titles": [
+    "로다주, 백인 배우들에겐 포옹·아시아계 배우는 패싱?…또 인종차별 논란"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261209n04775"
+   ],
+   "articles": [
+    {
+     "title": "로다주, 백인 배우들에겐 포옹·아시아계 배우는 패싱?…또 인종차별 논란",
+     "link": "https://news.nate.com/view/20261209n04775",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "09:15",
+   "last": "09:15",
+   "best": 4,
+   "hours": [
+    "09:15"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 6,
+    "nate_int": 4
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c66",
+   "title": "박수홍, 가정 보육 중…딸 재이 행동에 결국 울컥 \"아빠 다 먹어?\"[행복해...",
+   "titles": [
+    "박수홍, 가정 보육 중…딸 재이 행동에 결국 울컥 \"아빠 다 먹어?\"[행복해..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261209n04697"
+   ],
+   "articles": [
+    {
+     "title": "박수홍, 가정 보육 중…딸 재이 행동에 결국 울컥 \"아빠 다 먹어?\"[행복해...",
+     "link": "https://news.nate.com/view/20261209n04697",
+     "media": "스타뉴스"
+    }
+   ],
+   "first": "09:15",
+   "last": "09:15",
+   "best": 15,
+   "hours": [
+    "09:15"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 15,
+    "nate_int": 16
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c67",
+   "title": "고현정, 15년 만 예능 MC 복귀에 뜬금 표절 의혹…유사성 제기 작가 \"이건...",
+   "titles": [
+    "고현정, 15년 만 예능 MC 복귀에 뜬금 표절 의혹…유사성 제기 작가 \"이건..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261209n06666"
+   ],
+   "articles": [
+    {
+     "title": "고현정, 15년 만 예능 MC 복귀에 뜬금 표절 의혹…유사성 제기 작가 \"이건...",
+     "link": "https://news.nate.com/view/20261209n06666",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "09:15",
+   "last": "09:15",
+   "best": 18,
+   "hours": [
+    "09:15"
+   ],
+   "srcs": [
+    "nate_pop"
+   ],
+   "now": {
+    "nate_pop": 18
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c68",
+   "title": "에스파 카리나 '화장기 없는 미모도 완벽'[포토엔HD]",
+   "titles": [
+    "에스파 카리나 '화장기 없는 미모도 완벽'[포토엔HD]"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261209n04360"
+   ],
+   "articles": [
+    {
+     "title": "에스파 카리나 '화장기 없는 미모도 완벽'[포토엔HD]",
+     "link": "https://news.nate.com/view/20261209n04360",
+     "media": "뉴스엔"
+    }
+   ],
+   "first": "09:15",
+   "last": "09:15",
+   "best": 27,
+   "hours": [
+    "09:15"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 27,
+    "nate_int": 29
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c69",
+   "title": "'이효리♥' 이상순, '미주신경 저하' 완치 아니었다 \"건강 문제로 약속도 ...",
+   "titles": [
+    "'이효리♥' 이상순, '미주신경 저하' 완치 아니었다 \"건강 문제로 약속도 ..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261209n06019"
+   ],
+   "articles": [
+    {
+     "title": "'이효리♥' 이상순, '미주신경 저하' 완치 아니었다 \"건강 문제로 약속도 ...",
+     "link": "https://news.nate.com/view/20261209n06019",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "09:15",
+   "last": "09:15",
+   "best": 15,
+   "hours": [
+    "09:15"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 30,
+    "nate_int": 15
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c70",
+   "title": "한그루, 이혼 후 잠깐 쉬는줄 알았는데…알고보니 공백기 우울증 \"본업 벗...",
+   "titles": [
+    "한그루, 이혼 후 잠깐 쉬는줄 알았는데…알고보니 공백기 우울증 \"본업 벗..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261209n02736"
+   ],
+   "articles": [
+    {
+     "title": "한그루, 이혼 후 잠깐 쉬는줄 알았는데…알고보니 공백기 우울증 \"본업 벗...",
+     "link": "https://news.nate.com/view/20261209n02736",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "09:15",
+   "last": "09:15",
+   "best": 49,
+   "hours": [
+    "09:15"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 49
    },
    "count": 1,
    "inrank": true

@@ -1,13 +1,11 @@
 # 오늘의 글감 · 연예·방송
 갱신: 2026-12-09 09:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
-- 보만 스님, '입냄새' 때문 스님들 싸움 목격…"실제로 마늘 취식 금지"... (기사 1건) https://news.nate.com/view/20261208n34864
 - 김광규, 송도 50평 떠나 연희동 입성…인테리어 싹 뜯어고쳤다 (기사 1건) https://news.nate.com/view/20261208n28297
 - [속보] 뉴진스 새 앨범, 민지·하니 없다···해린·혜인 둘만 (기사 7건) https://news.nate.com/view/20261208n18869
 - 장현성, '임수정 싱크로율 100%' ♥아내 공개…"너무 예뻐" (동상이몽2... (기사 9건) https://news.nate.com/view/20261208n36273
 - 김유정, '100일의 거짓말' 종영 8일 만에 일본 사진…"시기 아쉽다" VS "... (기사 3건) https://news.nate.com/view/20261208n25971
 - 김혜수, 비리검사 아니었다…악의 축 조우진에 "반드시 잡는다" 선전포고 (... (기사 3건) https://news.nate.com/view/20261208n36203
-- [전문] 러블리즈 진, 결혼 발표 나흘만 사과문 게재…"표현과 행동에 신중... (기사 1건) https://news.nate.com/view/20261208n30534
 - 김해준♥김승혜, 결혼 2년만에 낳은 '첫 딸 얼굴'에 깜짝…"아빠 판박이" ... (기사 3건) https://news.nate.com/view/20261208n32398
 - 에릭남, 전처와 화끈한 이혼 토크…10년 전 추억 회상 (기사 1건) https://news.nate.com/view/20261208n26708
 - "흐린눈 불가능"…'두 번째 시그널' 조진웅 등장에 몰입 와장창, 시청률도 ... (기사 4건) https://news.nate.com/view/20261208n03678
@@ -21,6 +19,8 @@
 - 주우재, 일상 완전히 망가졌다…층간소음 고통 호소→"심장 벌렁거려" ('문... (기사 3건) https://news.nate.com/view/20261208n27094
 - "심각한 수준" 고윤정, 휴대폰만한 작은 얼굴X꽉 찬 이목구비에 감탄만 (기사 1건) https://news.nate.com/view/20261208n28628
 - 가족예능 맞아? "더러워" '살림남' 19금 그대로 송출 수위에…갑론을박 [O... (기사 2건) https://news.nate.com/view/20261208n36434
+- 튜브톱 완벽 소화…장원영, 시상식 대기실 밝힌 매혹적인 드레스 자태 (기사 1건) https://news.nate.com/view/20261208n35179
+- '줄리엔 강♥' 제이제이, 수영복이 대체 얼마나 뚫린 거야…몸매 숨길 생각... (기사 1건) https://news.nate.com/view/20261208n35591
 
 ## 최근 연예 기사
 - LG전자, 한·일 연애 예능 '스위치 룸' LG채널서 선공개 (글로벌이코노믹) https://news.google.com/rss/articles/CBMihAFBVV95cUxNQTFySFhUYXdVRDhpdUx6NnEwWXJkek44WFJ2WDR4QmlQZ0hNRjNUTElOLUFxQU0yLTFmM09UNGEwSEVyamhJNnJLcDFfd3lWRXpEN1lEVXh3SDdTT0lrTXRTTUpZQmRzTmtuR1JibTAtVjZtN2VUbHVhSU5KbnY0ZXM1djY?oc=5

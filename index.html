@@ -85,8 +85,8 @@ nav.main button.on{color:var(--text);border-bottom-color:var(--accent)}
 .ks-t b{font-size:16px;font-variant-numeric:tabular-nums}
 .ks-t i{font-style:normal;font-size:11px;color:var(--sub);margin-left:3px}
 .ks-sec{margin-top:14px}
-.ks-sec h4{margin:0 0 6px;font-size:14px;display:flex;align-items:center;gap:6px}
-.ks-sec h4 small{font-weight:400;color:var(--sub);font-size:11.5px}
+.ks-sec h4{margin:0 0 6px;font-size:14px}
+.ks-sec h4 small{display:block;font-weight:400;color:var(--sub);font-size:11.5px;margin-top:1px}
 .ks-bars{display:flex;align-items:flex-end;gap:3px;height:110px;padding-top:14px}
 .ks-bars div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;min-width:0}
 .ks-bars span{width:100%;background:#03c75a;opacity:.75;border-radius:3px 3px 0 0;min-height:2px}
@@ -102,6 +102,13 @@ nav.main button.on{color:var(--text);border-bottom-color:var(--accent)}
 .ks-rel td:first-child button:hover{text-decoration:underline}
 .ks-posts a{display:block;padding:7px 0;border-top:1px solid var(--line);font-size:13.5px;color:var(--text);text-decoration:none}
 .ks-posts a small{display:block;color:var(--sub);font-size:11.5px;margin-top:2px}
+.ks-chips{display:flex;flex-wrap:wrap;gap:6px}
+.ks-chips button{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:16px;padding:5px 10px;font-size:13px;cursor:pointer;text-align:left}
+.ks-chips button small{color:var(--sub);font-size:11px;margin-left:4px;font-variant-numeric:tabular-nums}
+.ks-chips button i{font-style:normal;font-size:10.5px;color:#03a14b;border:1px solid #9be0b8;border-radius:8px;padding:0 5px;margin-right:4px}
+.ks-chips button:hover{border-color:#03c75a}
+.ks-qs a{display:block;padding:7px 0;border-top:1px solid var(--line);font-size:13.5px;color:var(--text);text-decoration:none}
+.ks-qs a:before{content:"Q. ";color:#03a14b;font-weight:700}
 .ks-note{font-size:11.5px;color:var(--sub);margin-top:10px;line-height:1.5}
 /* 황금 키워드 */
 .gk{padding:14px 14px 10px;margin:4px 0 14px;border:1.5px solid #f2c94c}
@@ -1064,6 +1071,11 @@ function ksDraw(){
     const mx = Math.max(...d.months.map(x => x.r), 1), top = d.months.reduce((a, b) => b.r > a.r ? b : a);
     h += `<div class="ks-sec"><h4>📈 월별 검색 흐름 <small>최근 12개월 · 가장 많이 찾은 달 = ${+top.m.slice(5)}월</small></h4><div class="ks-bars">${d.months.map(x => `<div class="${x===top?"mx":""}" title="${x.m} 인기도 ${x.r}">${x.est != null ? `<em>${fmtN(x.est)}</em>` : ""}<span style="height:${Math.max(2, x.r / mx * 100)}%"></span><i>${+x.m.slice(5)}월</i></div>`).join("")}</div><div class="ks-note">막대 위 숫자는 네이버 검색어 트렌드 비율로 계산한 <b>추정 검색량</b>이에요 (지난달 = 한 달 검색량 기준).</div></div>`;
   }
+  const chip = x => `<button data-k="${esc(x.k)}">${x.tag ? `<i>${esc(x.tag)}</i>` : ""}${esc(x.k)}${x.q != null ? `<small>${fmtN(x.q)}</small>` : ""}</button>`;
+  if(d.ac && d.ac.length) h += `<div class="ks-sec"><h4>🔤 자동완성 키워드 <small>네이버 검색창에 치면 뜨는 추천어 · 숫자는 한 달 검색량</small></h4><div class="ks-chips">${d.ac.map(chip).join("")}</div></div>`;
+  if(d.ask && d.ask.length) h += `<div class="ks-sec"><h4>❓ 질문형 키워드 <small>추천·방법·가격처럼 묻는 검색어 · AI 브리핑이 잘 뜨는 형태</small></h4><div class="ks-chips">${d.ask.map(chip).join("")}</div></div>`;
+  if(d.acOk === false) h += `<div class="ks-note">자동완성 키워드는 지금 네이버에서 가져오지 못했어요. 잠시 후 다시 조회해 보세요.</div>`;
+  if(d.questions && d.questions.length) h += `<div class="ks-sec"><h4>💬 사람들이 묻는 질문 <small>지식iN · 글 소제목이나 FAQ로 쓰기 좋아요</small></h4><div class="ks-qs">${d.questions.map(x => `<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a>`).join("")}</div></div>`;
   if(d.rel && d.rel.length){
     const rows = d.rel.slice().sort(ksSort === "x" ? (a, b) => (b.ratio ?? -1) - (a.ratio ?? -1) : ksSort === "k" ? (a, b) => a.k.localeCompare(b.k) : (a, b) => b.q - a.q);
     const th = (k, lab) => `<th data-s="${k}" class="${ksSort===k?"on":""}">${lab}</th>`;
@@ -1073,9 +1085,9 @@ function ksDraw(){
     h += `<div class="ks-sec"><h4>📝 지금 상위에 보이는 블로그 글</h4><div class="ks-posts">${d.posts.map(p => `<a href="${esc(p.u)}" target="_blank" rel="noopener">${esc(p.t)}<small>${esc(p.n)} · ${p.d ? `${p.d.slice(0,4)}.${p.d.slice(4,6)}.${p.d.slice(6)}` : ""}</small></a>`).join("")}</div></div>`;
   }
   if(d.errors && d.errors.length) h += `<div class="ks-note">⚠ 일부 정보를 못 가져왔어요: ${esc(d.errors.join(" / "))}</div>`;
-  h += `<div class="ks-note">출처: 네이버 검색광고(최근 30일 검색량), 네이버 검색 API(글 수), 네이버 검색어 트렌드. 같은 키워드는 6시간 동안 저장된 결과를 보여줘요.</div>`;
+  h += `<div class="ks-note">출처: 네이버 검색광고(최근 30일 검색량), 네이버 검색 API(글 수·지식iN), 네이버 검색어 트렌드, 네이버 검색창 자동완성. 같은 키워드는 6시간 동안 저장된 결과를 보여줘요.</div>`;
   out.innerHTML = h;
-  out.querySelectorAll(".ks-rel td button").forEach(b => b.onclick = () => { ksSearch(b.dataset.k); document.getElementById("ks").scrollIntoView({behavior:"smooth"}); });
+  out.querySelectorAll(".ks-rel td button, .ks-chips button").forEach(b => b.onclick = () => { ksSearch(b.dataset.k); document.getElementById("ks").scrollIntoView({behavior:"smooth"}); });
   out.querySelectorAll(".ks-rel th[data-s]").forEach(b => b.onclick = () => { ksSort = b.dataset.s; ksDraw(); });
 }
 document.getElementById("ksForm").onsubmit = e => { e.preventDefault(); ksSearch(document.getElementById("ksQ").value); };

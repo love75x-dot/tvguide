@@ -28,7 +28,8 @@ async function adStats(env, q) {
   const uri = "/keywordstool", ts = String(Date.now());
   const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(env.NAVER_AD_SECRET), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
   const sig = btoa(String.fromCharCode(...new Uint8Array(await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(`${ts}.GET.${uri}`)))));
-  const url = `${AD}${uri}?hintKeywords=${encodeURIComponent(q.replace(/[\s,]+/g, ""))}&showDetail=1`;
+  const hints = (Array.isArray(q) ? q : [q]).slice(0, 5).map(k => k.replace(/[\s,]+/g, "")).join(",");   // 공백·쉼표 불가, 최대 5개
+  const url = `${AD}${uri}?hintKeywords=${encodeURIComponent(hints)}&showDetail=1`;
   const r = await fetch(url, { headers: { "X-Timestamp": ts, "X-API-KEY": env.NAVER_AD_API_KEY, "X-Customer": String(env.NAVER_AD_CUSTOMER_ID), "X-Signature": sig } });
   if (!r.ok) throw new Error(`검색광고 API ${r.status}: ${(await r.text()).slice(0, 200)}`);
   return ((await r.json()).keywordList || []).map(x => {
@@ -63,14 +64,46 @@ async function monthlyTrend(env, q) {
 
 const strip = s => String(s || "").replace(/<[^>]*>/g, "").replace(/&quot;/g, '"').replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&#39;/g, "'");
 
+
+// 네이버 검색창 자동완성 (공식 API 아님 → 막히면 빈 목록으로 넘어감)
+const AC_SUFFIX = ["추천", "방법", "가격", "후기", "차이", "효과", "만들기", "비교"];
+export async function autocomplete(q) {
+  const u = "https://ac.search.naver.com/nx/ac?" + new URLSearchParams({ q, con: "1", frm: "nv", ans: "2", r_format: "json",
+    r_enc: "UTF-8", r_unicode: "0", t_koreng: "1", run: "2", rev: "4", q_enc: "UTF-8", st: "100" });
+  const r = await fetch(u, { headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+    "Referer": "https://www.naver.com/", "Accept": "application/json" } });
+  if (!r.ok) throw new Error(`자동완성 ${r.status}`);
+  const j = await r.json(), out = [];
+  for (const group of j.items || []) for (const it of group || []) {
+    const k = Array.isArray(it) ? (Array.isArray(it[0]) ? it[0][0] : it[0]) : it;
+    if (typeof k === "string" && k.trim() && !out.includes(k.trim())) out.push(k.trim());
+  }
+  return out;
+}
+
+// 자동완성: 키워드 그대로 + 질문형 꼬리말(추천·방법…)을 붙인 것
+export async function suggestions(q) {
+  const base = q.trim();
+  const [main, ...more] = await Promise.all([base, ...AC_SUFFIX.map(s => `${base} ${s}`)].map(x => autocomplete(x).catch(() => null)));
+  const ok = main !== null || more.some(x => x !== null);
+  const seen = new Set((main || []).map(norm));
+  const ask = [];
+  more.forEach((list, i) => (list || []).slice(0, 3).forEach(k => {
+    if (!seen.has(norm(k)) && norm(k) !== norm(base)) { seen.add(norm(k)); ask.push({ k, tag: AC_SUFFIX[i] }); }
+  }));
+  return { ok, ac: (main || []).filter(k => norm(k) !== norm(base)).slice(0, 10), ask: ask.slice(0, 18) };
+}
+
 export async function lookup(env, q) {
   const errors = [];
   const safe = (p, name) => p.catch(e => { errors.push(`${name}: ${e.message}`); return null; });
-  const [ad, blog, cafe, trend] = await Promise.all([
+  const [ad, blog, cafe, trend, kin, sug] = await Promise.all([
     safe(adStats(env, q), "검색량"),
     safe(hubSearch(env, "blog", q, 5), "블로그"),
     safe(hubSearch(env, "cafearticle", q, 1), "카페"),
     safe(monthlyTrend(env, q), "트렌드"),
+    safe(hubSearch(env, "kin", q, 10), "지식iN"),
+    suggestions(q).catch(() => ({ ok: false, ac: [], ask: [] })),
   ]);
   const list = ad || [];
   const me = list.find(x => norm(x.k) === norm(q)) || null;
@@ -93,8 +126,20 @@ export async function lookup(env, q) {
     catch (e) { /* 글 수 실패는 비워 둠 */ }
   }));
 
+  // 자동완성 키워드의 한 달 검색량: 연관 키워드에 있으면 그대로, 없으면 위쪽 5개만 따로 조회
+  const vol = new Map(list.map(x => [norm(x.k), x.q]));
+  const acKw = sug.ac.map(k => ({ k, q: vol.get(norm(k)) ?? null }));
+  const askKw = sug.ask.map(x => ({ ...x, q: vol.get(norm(x.k)) ?? null }));
+  const need = acKw.filter(x => x.q == null).slice(0, 5).map(x => x.k);
+  if (need.length) {
+    try { (await adStats(env, need)).forEach(x => vol.set(norm(x.k), x.q)); } catch (e) { /* 검색량 없이 보여줌 */ }
+    acKw.concat(askKw).forEach(x => { if (x.q == null) x.q = vol.get(norm(x.k)) ?? null; });
+  }
+  const questions = [];
+  for (const it of kin?.items || []) { const t = strip(it.title).trim(); if (t && !questions.some(x => x.t === t)) questions.push({ t, u: it.link }); }
+
   const posts = (blog?.items || []).map(it => ({ t: strip(it.title), u: it.link, n: strip(it.bloggername), d: it.postdate }));
-  return { q, at: new Date().toISOString(), main, months, rel, posts, errors };
+  return { q, at: new Date().toISOString(), main, months, rel, posts, ac: acKw, ask: askKw, acOk: sug.ok, questions, errors };
 }
 
 export async function onRequestGet({ request, env, waitUntil }) {

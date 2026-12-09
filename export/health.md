@@ -1,23 +1,32 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-09 20:10 (한국 시간)
+갱신: 2026-12-09 21:09 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 49건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **혈당** (질환·증상, 기사 48건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **혈압** (질환·증상, 기사 29건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **독감** (질환·증상, 기사 26건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **유산균** (영양제, 기사 23건)
-- **지방간** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 에 좋은
-- **폐암** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 에 좋은
+- **지방간** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용
 - **콜레스테롤** (질환·증상, 기사 14건) · 많이 다룬 방향: 에 좋은
+- **폐암** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은
 - **당뇨** (질환·증상, 기사 13건)
 - **치매** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **커피** (식품·제철, 기사 12건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **단백질** (영양제, 기사 10건)
 - **고혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 에 좋은
-- **단백질** (영양제, 기사 9건)
 - **염증** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용
 - **코로나** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은
 - **수면** (운동·생활, 기사 8건) · 많이 다룬 방향: 먹는 법
 
 ## 최근 24시간 건강 소식
+- 쌈디, 40대에도 시술 없이 꿀피부 유지 비결? “‘이 음식’ 안 먹어” (kormedi.com) https://kormedi.com/?p=2920609
+- [포천 소식] '가축분뇨 처리 및 온실가스 감축계획 수립 연구 용역' 중간... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2502792
+- 손보협회, 교통안전 유공자 발굴…사고 예방 지원 지속 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=212840
+- ‘애프터 다이어트 시장’ 활활…‘오젬픽 뷰티’ (mk.co.kr) https://www.mk.co.kr/article/12226233
+- 지방에 심뇌혈관 전문센터 생기자... "뇌졸중 사망 위험 17% 줄었다" (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71222
+- 울릉 고령층 독감 접종률 높아 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=631742
+- 심방세동 환자, 증상 없어도 '항응고제' 먹어야 할까? (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=70815
+- 고기 없이도 든든한 아침… 단백질 챙기는 채식 아침 메뉴 6 (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=581453&class=27&grp=
+- “한우 운동 장에 왜 그늘이?”…직사광선 줄여 고온 부담 완화 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=419267
 - 부산대 '노화 체취' 눈으로 본다 스마트폰 측정 센서 개발 (gnnews.co.kr) https://www.gnnews.co.kr/news/articleView.html?idxno=651246
 - 냉면에 달걀 나오는 이유… ‘위벽 보호’ 아닌 ‘ 혈당 급상승 방지’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902432.html
 - 홍수아, 한국보다 4배 번다더니…베이징서 “좋은 일 생기려나” (sports.donga.com) https://sports.donga.com/ent/article/all/20261209/135172709/1
@@ -39,12 +48,3 @@
 - 대웅제약, 美 카이뮨과 이중항체 항암제 'QYM2' 공동개발…독점 라이선... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634873
 - 화순 도암의 성자, 이공(李空) 이세종 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796201722694154253
 - "위약 효과에 발목"…코오롱티슈진, TG-C 美 3상 다시 짠다 (dealsite.co.kr) https://dealsite.co.kr/articles/174307
-- 문경시, 모범음식점 64곳 선정…상·하수도 요금 30% 감면 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093748
-- [오늘의 뷰티] LG생활 건강 ·몽클로스·애경산업·에이피알·파켓 (financialreview.co.kr) http://www.financialreview.co.kr/news/articleView.html?idxno=47005
-- 동태탕에 MSG 넣어라… “덜 짠데 맛있어서 건강에 이득” (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902594.html
-- 예산군보건소, 조기증상 인지율 '전국 상회'... 겨울철 119 신고 당부 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=518653
-- [4th- Infra] 고령자 우울증 사각지대…자살 위험 조기 발견 체계 시급 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2123820
-- 담배, 콩팥 건강 에도 적신호…금연 오래 유지할수록 급성 신손상 위험 낮... (k-health.com) https://www.k-health.com/news/articleView.html?idxno=102740
-- 대웅제약, 美 카이뮨과 난치성 고형암 치료제 개발…항암 신약 다각화 (etnews.com) https://www.etnews.com/20261209000489
-- 대웅제약, 美 카이뮨과 이중항체 항암제 공동개발 … 독점 도입 옵션 확... (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950389.html
-- 건강칼럼-회전근개 파열 방치하면 인공관절 수술해야 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=500254

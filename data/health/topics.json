@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09T20:10:43.380090+09:00",
+ "updated": "2026-12-09T21:09:48.227612+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 49,
+   "count": 48,
    "angles": [
     "부작용",
     "효능",
@@ -96,6 +96,12 @@
    ],
    "items": [
     {
+     "title": "울릉 고령층 독감 접종률 높아",
+     "link": "https://www.ksmnews.co.kr/news/view.php?idx=631742",
+     "t": "2026-12-09T20:52:00+09:00",
+     "by": "ksmnews.co.kr"
+    },
+    {
      "title": "뉴욕시 독감 환자 급확산세",
      "link": "https://www.koreatimes.com/article/11634487?utm_source=naver",
      "t": "2026-12-09T17:00:00+09:00",
@@ -118,12 +124,6 @@
      "link": "http://www.djtimes.co.kr/news/articleView.html?idxno=114571",
      "t": "2026-12-09T11:06:00+09:00",
      "by": "djtimes.co.kr"
-    },
-    {
-     "title": "제주에서 독감· 감기 원인 바이러스 동시에 유행",
-     "link": "https://jejumbc.com/NewsArticle/877746",
-     "t": "2026-12-08T20:58:00+09:00",
-     "by": "jejumbc.com"
     }
    ]
   },
@@ -168,10 +168,9 @@
   {
    "name": "지방간",
    "kind": "질환·증상",
-   "count": 16,
+   "count": 15,
    "angles": [
-    "부작용",
-    "에 좋은"
+    "부작용"
    ],
    "items": [
     {
@@ -179,12 +178,6 @@
      "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/09/20261209500069?wlog_tag3=naver",
      "t": "2026-12-09T10:50:00+09:00",
      "by": "seoul.co.kr"
-    },
-    {
-     "title": "모임많은 연말, 지방간 예방하려면? / 침묵의 장기 간(肝)에 좋은 음식 과...",
-     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37170",
-     "t": "2026-12-09T09:42:00+09:00",
-     "by": "topclass.chosun.com"
     },
     {
      "title": "순천향대서울병원 연구 팀, 지방간 환자 사망 예측 지표로 'RDW' 확인...\"지...",
@@ -203,47 +196,12 @@
      "link": "https://www.news1.kr/bio/welfare-medical/6379677",
      "t": "2026-12-08T13:16:00+09:00",
      "by": "news1.kr"
-    }
-   ]
-  },
-  {
-   "name": "폐암",
-   "kind": "질환·증상",
-   "count": 15,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "폐암 막겠다며 환기설비 키웠는데… 정작 급식실선 끄고 조리",
-     "link": "https://pk.newdaily.co.kr/site/data/html/2026/12/09/2026120950394.html",
-     "t": "2026-12-09T17:38:00+09:00",
-     "by": "pk.newdaily.co.kr"
     },
     {
-     "title": "폐암 5년 생존 이후에도…끝나지 않은 '암 관리'",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=423789",
-     "t": "2026-12-09T16:46:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "폐암 완치 후에도 정기적으로 CT 검사 받으면··· 사망률 34% 낮아",
-     "link": "https://www.khan.co.kr/article/202612091555011",
-     "t": "2026-12-09T15:55:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "폐암 치료 후 5년, 안심은 일러요…흉부 CT검사 지속 여부 살펴야",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=102730",
-     "t": "2026-12-09T15:44:00+09:00",
-     "by": "k-health.com"
-    },
-    {
-     "title": "폐암 5년 생존했다고 안심은 금물…완치 후 CT 검사, 사망률 34% 낮춰",
-     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/09/20261209500194?wlog_tag3=naver",
-     "t": "2026-12-09T15:36:00+09:00",
-     "by": "seoul.co.kr"
+     "title": "순천향대서울병원 연구 진 “지방간 환자, 적혈구 크기 편차 크면 위험”",
+     "link": "https://www.etoday.co.kr/news/view/2658207",
+     "t": "2026-12-08T12:38:00+09:00",
+     "by": "etoday.co.kr"
     }
    ]
   },
@@ -284,6 +242,47 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71074",
      "t": "2026-12-07T16:02:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "폐암",
+   "kind": "질환·증상",
+   "count": 14,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "폐암 막겠다며 환기설비 키웠는데… 정작 급식실선 끄고 조리",
+     "link": "https://pk.newdaily.co.kr/site/data/html/2026/12/09/2026120950394.html",
+     "t": "2026-12-09T17:38:00+09:00",
+     "by": "pk.newdaily.co.kr"
+    },
+    {
+     "title": "폐암 5년 생존 이후에도…끝나지 않은 '암 관리'",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=423789",
+     "t": "2026-12-09T16:46:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "폐암 완치 후에도 정기적으로 CT 검사 받으면··· 사망률 34% 낮아",
+     "link": "https://www.khan.co.kr/article/202612091555011",
+     "t": "2026-12-09T15:55:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "폐암 치료 후 5년, 안심은 일러요…흉부 CT검사 지속 여부 살펴야",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=102730",
+     "t": "2026-12-09T15:44:00+09:00",
+     "by": "k-health.com"
+    },
+    {
+     "title": "폐암 5년 생존했다고 안심은 금물…완치 후 CT 검사, 사망률 34% 낮춰",
+     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/09/20261209500194?wlog_tag3=naver",
+     "t": "2026-12-09T15:36:00+09:00",
+     "by": "seoul.co.kr"
     }
    ]
   },
@@ -411,6 +410,44 @@
    ]
   },
   {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 10,
+   "angles": [],
+   "items": [
+    {
+     "title": "고기 없이도 든든한 아침… 단백질 챙기는 채식 아침 메뉴 6",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=581453&class=27&grp=",
+     "t": "2026-12-09T20:32:00+09:00",
+     "by": "joseilbo.com"
+    },
+    {
+     "title": "붕어빵·호떡 칼로리 부담스럽다면… 단백질 가득하고 열량 낮아 대신 ...",
+     "link": "https://www.wikitree.co.kr/articles/1181286",
+     "t": "2026-12-08T11:34:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "식사량 충분해도 탄수화물·단백질·지방 비율 안 맞으면 노쇠 가능성↑",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02525606645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-08T11:04:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "남양유업, 분유·단백질·커피 주력 브랜드 앞세워 연말 수요 공략",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215731",
+     "t": "2026-12-07T17:38:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "단백질 경쟁, '몇 g'에서 '먹기 좋은 설계'로",
+     "link": "https://cooknchefnews.com/news/view/1065580230946589",
+     "t": "2026-12-07T15:06:00+09:00",
+     "by": "cooknchefnews.com"
+    }
+   ]
+  },
+  {
    "name": "고혈압",
    "kind": "질환·증상",
    "count": 9,
@@ -448,44 +485,6 @@
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96527",
      "t": "2026-12-08T10:20:00+09:00",
      "by": "mediafine.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 9,
-   "angles": [],
-   "items": [
-    {
-     "title": "붕어빵·호떡 칼로리 부담스럽다면… 단백질 가득하고 열량 낮아 대신 ...",
-     "link": "https://www.wikitree.co.kr/articles/1181286",
-     "t": "2026-12-08T11:34:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "식사량 충분해도 탄수화물·단백질·지방 비율 안 맞으면 노쇠 가능성↑",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02525606645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-08T11:04:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "남양유업, 분유·단백질·커피 주력 브랜드 앞세워 연말 수요 공략",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215731",
-     "t": "2026-12-07T17:38:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "단백질 경쟁, '몇 g'에서 '먹기 좋은 설계'로",
-     "link": "https://cooknchefnews.com/news/view/1065580230946589",
-     "t": "2026-12-07T15:06:00+09:00",
-     "by": "cooknchefnews.com"
-    },
-    {
-     "title": "분유부터 단백질 음료까지 최대 66% 할인... 남양유업, 네이버서 연말 할...",
-     "link": "https://www.insight.co.kr/news/585078",
-     "t": "2026-12-07T10:06:00+09:00",
-     "by": "insight.co.kr"
     }
    ]
   },
@@ -694,6 +693,12 @@
    "angles": [],
    "items": [
     {
+     "title": "‘애프터 다이어트 시장’ 활활…‘오젬픽 뷰티’",
+     "link": "https://www.mk.co.kr/article/12226233",
+     "t": "2026-12-09T21:01:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
      "title": "‘49kg’ 이다희, 다이어트 중에도 초콜릿?⋯가방에 챙긴 ‘이 초콜릿’",
      "link": "https://kormedi.com/?p=2919268",
      "t": "2026-12-08T15:05:00+09:00",
@@ -716,12 +721,6 @@
      "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085825",
      "t": "2026-12-07T14:04:00+09:00",
      "by": "newsclaim.co.kr"
-    },
-    {
-     "title": "씨엘, 살 확 뺀 비결?…다이어트 기본 공식 ‘세 가지’ 지켰다",
-     "link": "https://kormedi.com/?p=2917144",
-     "t": "2026-12-06T21:03:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },

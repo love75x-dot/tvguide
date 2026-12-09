@@ -1,15 +1,27 @@
 {
- "updated": "2026-12-09T20:10:43.380090+09:00",
+ "updated": "2026-12-09T21:09:48.227612+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 549,
+   "count": 548,
    "angles": [
     "절약",
     "추천"
    ],
    "items": [
+    {
+     "title": "정읍시 수성동 주민자치회, 취약계층 등 김장 김치 200상자 전달",
+     "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452026",
+     "t": "2026-12-09T20:54:00+09:00",
+     "by": "jeonmin.co.kr"
+    },
+    {
+     "title": "포항민들레·진보 로타리클럽, 사랑의 김장 나눔 합동봉사 펼쳐",
+     "link": "https://www.ksmnews.co.kr/news/view.php?idx=632898",
+     "t": "2026-12-09T20:52:00+09:00",
+     "by": "ksmnews.co.kr"
+    },
     {
      "title": "대구축산농협, 북구 저소득층에 김장 김치 140박스 후원",
      "link": "https://www.bzeronews.com/news/articleView.html?idxno=826586",
@@ -27,25 +39,13 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3777365",
      "t": "2026-12-09T19:44:00+09:00",
      "by": "gukjenews.com"
-    },
-    {
-     "title": "‘같이 삽시다’ 박미희 김치명인, 싱글즈 김장 돕는다",
-     "link": "https://enter.etoday.co.kr/news/view/306430",
-     "t": "2026-12-09T19:40:00+09:00",
-     "by": "enter.etoday.co.kr"
-    },
-    {
-     "title": "(사)무궁화복지월드 동청주봉사단, 사랑의 김장 김치 200kg 기탁",
-     "link": "http://www.cctimes.kr/news/articleView.html?idxno=941572",
-     "t": "2026-12-09T19:16:00+09:00",
-     "by": "cctimes.kr"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 76,
+   "count": 75,
    "angles": [
     "절약",
     "추천"
@@ -126,7 +126,7 @@
   {
    "name": "동파",
    "kind": "계절 살림",
-   "count": 22,
+   "count": 21,
    "angles": [],
    "items": [
     {
@@ -284,11 +284,17 @@
   {
    "name": "트리",
    "kind": "인테리어·가구",
-   "count": 16,
+   "count": 17,
    "angles": [
     "추천"
    ],
    "items": [
+    {
+     "title": "핑크빛 트리·빛 조형물로 물든 앞산… 겨울 밤 명소로",
+     "link": "https://www.ksmnews.co.kr/news/view.php?idx=632885",
+     "t": "2026-12-09T21:08:00+09:00",
+     "by": "ksmnews.co.kr"
+    },
     {
      "title": "6m 트리에 홀로그램 열차까지… 호텔가, 화려한 크리스마스 장식으로 방...",
      "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/09/2026120980186.html",
@@ -312,12 +318,6 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=03017606645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-09T12:18:00+09:00",
      "by": "edaily.co.kr"
-    },
-    {
-     "title": "지그재그, 크리스마스 트리 거래액 급증···풀세트 10배 늘어",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161853",
-     "t": "2026-12-08T16:18:00+09:00",
-     "by": "smartbizn.com"
     }
    ]
   },
@@ -591,35 +591,6 @@
    ]
   },
   {
-   "name": "건조기",
-   "kind": "청소·세탁",
-   "count": 3,
-   "angles": [
-    "절약",
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "건조기 필터 청소했는데 덜 마르면 빨래 두께부터 확인",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=418900",
-     "t": "2026-12-09T02:10:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "한전, 세탁기·건조기 낮에 돌리면 전기요금 부담 줄어든다",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891194",
-     "t": "2026-12-07T14:48:00+09:00",
-     "by": "hansbiz.co.kr"
-    },
-    {
-     "title": "[위키 꿀팁 ] 솜·깃털·폼 베개 세탁법, '건조기' 쓰는 순서와 말리는 시...",
-     "link": "https://www.wikitree.co.kr/articles/1180837",
-     "t": "2026-12-06T20:38:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
    "name": "고물가",
    "kind": "생활비·절약",
    "count": 3,
@@ -754,6 +725,28 @@
    ]
   },
   {
+   "name": "건조기",
+   "kind": "청소·세탁",
+   "count": 2,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "건조기 필터 청소했는데 덜 마르면 빨래 두께부터 확인",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=418900",
+     "t": "2026-12-09T02:10:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
+     "title": "한전, 세탁기·건조기 낮에 돌리면 전기요금 부담 줄어든다",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891194",
+     "t": "2026-12-07T14:48:00+09:00",
+     "by": "hansbiz.co.kr"
+    }
+   ]
+  },
+  {
    "name": "다이소",
    "kind": "주방·생활용품",
    "count": 2,
@@ -814,26 +807,6 @@
      "link": "https://www.mt.co.kr/living/2026/12/08/2026120814570170822",
      "t": "2026-12-08T15:03:00+09:00",
      "by": "mt.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "원룸",
-   "kind": "인테리어·가구",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "\"빨래 널어놓으면 방 한가운데를 다 차지해요\"…원룸에서 건조대와 함께...",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105272",
-     "t": "2026-12-07T11:20:00+09:00",
-     "by": "dailypop.kr"
-    },
-    {
-     "title": "박경혜, '나혼산'서 공개한 6평 원룸 떠나 14평 집 입성…\"손볼 곳 많아...",
-     "link": "https://www.tenasia.co.kr/article/2026120625694",
-     "t": "2026-12-06T20:46:00+09:00",
-     "by": "tenasia.co.kr"
     }
    ]
   },
@@ -914,6 +887,20 @@
      "link": "http://www.seouland.com/arti/society/society_general/25061.html",
      "t": "2026-12-07T10:58:00+09:00",
      "by": "seouland.com"
+    }
+   ]
+  },
+  {
+   "name": "버리기",
+   "kind": "정리·수납",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "연말 집 정리 , 버리기 전에 확인하세요…돈 되는 중고물품 5가지",
+     "link": "https://www.koreadaily.com/article/20261206190110366",
+     "t": "2026-12-07T12:02:00+09:00",
+     "by": "koreadaily.com"
     }
    ]
   }

@@ -1,39 +1,39 @@
 {
- "updated": "2026-12-09T20:10:43.380090+09:00",
+ "updated": "2026-12-09T21:09:48.227612+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 53,
+   "count": 54,
    "items": [
     {
-     "title": "엘지 계열사가 쓰는 '유클라우드'…모인 만큼 커지는 해킹 위험",
-     "link": "https://www.hani.co.kr/arti/economy/it/1291301.html",
-     "t": "2026-12-09T20:06:00+09:00",
-     "by": "hani.co.kr"
+     "title": "LG 해킹 여파…대기업 클라우드PC 긴급 보안 점검",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002981",
+     "t": "2026-12-09T21:12:00+09:00",
+     "by": "it.chosun.com"
     },
     {
-     "title": "[사설] 해킹 에 멈춰 선 산업과 금융, 보안 패러다임 전면 쇄신해야",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567836",
-     "t": "2026-12-09T20:04:00+09:00",
-     "by": "idaegu.co.kr"
+     "title": "美 FBI \"AI 해킹, 수개월 걸리던 공격 3시간이면 끝…인간 방어 한계\"",
+     "link": "https://www.newspim.com/news/view/20261209001252",
+     "t": "2026-12-09T21:08:00+09:00",
+     "by": "newspim.com"
     },
     {
-     "title": "해킹 공포 확산…인천 산업계 '비상'",
-     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1339041",
-     "t": "2026-12-09T20:00:00+09:00",
-     "by": "incheonilbo.com"
+     "title": "' AI 해킹 일상화'에 보안업계 \"국가 AI 예산 10% 사이버보안에 투자해주...",
+     "link": "https://www.techm.kr/news/articleView.html?idxno=158220",
+     "t": "2026-12-09T20:58:00+09:00",
+     "by": "techm.kr"
     },
     {
-     "title": "세계 덮치는 AI 해킹 공포…\"인간 방어능력 넘었다\"",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123829",
-     "t": "2026-12-09T19:58:00+09:00",
-     "by": "4th.kr"
+     "title": "호주도 AI 해킹 대란…온라인쇼핑 이틀째 마비",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546600",
+     "t": "2026-12-09T20:56:00+09:00",
+     "by": "obsnews.co.kr"
     },
     {
-     "title": "웅진씽크빅 해킹 나흘 만에 추가 ' 유출 '",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248417",
-     "t": "2026-12-09T19:56:00+09:00",
-     "by": "safetimes.co.kr"
+     "title": "대만 생명보험사 2곳 해킹으로 고객정보 54만 5천여 유출",
+     "link": "https://imnews.imbc.com/news/2026/world/article/6872188_36925.html",
+     "t": "2026-12-09T20:23:00+09:00",
+     "by": "imnews.imbc.com"
     }
    ]
   },
@@ -41,6 +41,12 @@
    "name": "유출",
    "count": 46,
    "items": [
+    {
+     "title": "대만 생명보험사 2곳 해킹으로 고객정보 54만 5천여 유출",
+     "link": "https://imnews.imbc.com/news/2026/world/article/6872188_36925.html",
+     "t": "2026-12-09T20:23:00+09:00",
+     "by": "imnews.imbc.com"
+    },
     {
      "title": "웅진씽크빅 해킹 나흘 만에 추가 ' 유출 '",
      "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248417",
@@ -64,90 +70,48 @@
      "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248411",
      "t": "2026-12-09T19:10:00+09:00",
      "by": "safetimes.co.kr"
-    },
-    {
-     "title": "NHN페이코 570만 회원 해킹 후폭풍…탈퇴회원 포함·비암호화 CI 유출 '파...",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305955",
-     "t": "2026-12-09T19:08:00+09:00",
-     "by": "financialpost.co.kr"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 24,
+   "count": 23,
    "items": [
+    {
+     "title": "LG 해킹 여파…대기업 클라우드PC 긴급 보안 점검",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002981",
+     "t": "2026-12-09T21:12:00+09:00",
+     "by": "it.chosun.com"
+    },
+    {
+     "title": "정보보호산업인의 밤 행사 온 배경훈 장관 “ AI 보안 투자 늘리겠다”",
+     "link": "https://byline.network/?p=9004111222631293",
+     "t": "2026-12-09T21:08:00+09:00",
+     "by": "byline.network"
+    },
+    {
+     "title": "고객사 2만곳 중 新암호 도입 ‘0’…AI發 보안 위기에 글로벌 기업 속...",
+     "link": "https://biz.heraldcorp.com/article/10964390?ref=naver",
+     "t": "2026-12-09T20:54:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "美, AI 사이버 보안 전문가 모집…연방정부 시스템 보호 강화",
+     "link": "https://www.news1.kr/world/usa-canada/6381766",
+     "t": "2026-12-09T20:29:00+09:00",
+     "by": "news1.kr"
+    },
     {
      "title": "[사설] 해킹 에 멈춰 선 산업과 금융, 보안 패러다임 전면 쇄신해야",
      "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567836",
      "t": "2026-12-09T20:04:00+09:00",
      "by": "idaegu.co.kr"
-    },
-    {
-     "title": "배경훈 \"내년 정보보호 전환점…정부가 보안 기업 'VVIP 고객' 되도록 노...",
-     "link": "https://www.newsis.com/view/NISX20261209_0003902656",
-     "t": "2026-12-09T19:06:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "보안 투자 3년 새 2.4배 늘렸는데…SOOP, 숲토어 털린 까닭은",
-     "link": "https://www.bloter.net/news/articleView.html?idxno=680892",
-     "t": "2026-12-09T19:04:00+09:00",
-     "by": "bloter.net"
-    },
-    {
-     "title": "[사설] 4개월간 해킹 몰랐던 한과영, 디지털 보안 강화해야",
-     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20261210.22019002888",
-     "t": "2026-12-09T18:51:00+09:00",
-     "by": "kookje.co.kr"
-    },
-    {
-     "title": "아우토크립트-로비고스, 로봇·모빌리티 사이버 보안 체계 구축 협력",
-     "link": "https://www.mt.co.kr/future/2026/12/09/2026120918220486811",
-     "t": "2026-12-09T18:42:00+09:00",
-     "by": "mt.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "넷마블네오",
-   "count": 18,
-   "items": [
-    {
-     "title": "넷마블네오 진성건 실장, 콘텐츠대상 게임 산업발전유공 대통령표창",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612092008228141204ead0791_12",
-     "t": "2026-12-09T20:12:00+09:00",
-     "by": "lawissue.co.kr"
-    },
-    {
-     "title": "넷마블네오 진성건 실장, 콘텐츠대상 게임 산업발전유공 부문 대통령 표...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04608406645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-09T19:48:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "넷마블네오 진성건 실장 대통령표창 수상...K- 게임 위상 높였다",
-     "link": "https://www.gameshot.net/common/con_view.php?code=GA6b192e6d38cb5",
-     "t": "2026-12-09T19:38:00+09:00",
-     "by": "gameshot.net"
-    },
-    {
-     "title": "진성건 넷마블네오 실장, 콘텐츠대상 대통령표창…'나혼렙' 글로벌 흥행...",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=143481",
-     "t": "2026-12-09T18:40:00+09:00",
-     "by": "popcornnews.net"
-    },
-    {
-     "title": "넷마블네오 진성건 실장, 대한민국 콘텐츠대상 대통령표창 수상",
-     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=159975",
-     "t": "2026-12-09T18:02:00+09:00",
-     "by": "koreaittimes.com"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 21,
+   "count": 20,
    "items": [
     {
      "title": "美 국방수권법에 對中 반도체 수출통제 3법 모두 담겼다",
@@ -182,8 +146,44 @@
    ]
   },
   {
+   "name": "진성건 실장",
+   "count": 10,
+   "items": [
+    {
+     "title": "넷마블네오 진성건 실장, 콘텐츠대상 게임 산업발전유공 대통령표창",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612092008228141204ead0791_12",
+     "t": "2026-12-09T20:12:00+09:00",
+     "by": "lawissue.co.kr"
+    },
+    {
+     "title": "넷마블네오 진성건 실장, 콘텐츠대상 게임 산업발전유공 부문 대통령 표...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04608406645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-09T19:48:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "넷마블네오 진성건 실장 대통령표창 수상...K- 게임 위상 높였다",
+     "link": "https://www.gameshot.net/common/con_view.php?code=GA6b192e6d38cb5",
+     "t": "2026-12-09T19:38:00+09:00",
+     "by": "gameshot.net"
+    },
+    {
+     "title": "넷마블네오 진성건 실장, 대한민국 콘텐츠대상 대통령표창 수상",
+     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=159975",
+     "t": "2026-12-09T18:02:00+09:00",
+     "by": "koreaittimes.com"
+    },
+    {
+     "title": "넷마블네오 진성건 실장, 콘텐츠대상 게임 산업발전 대통령표창 수상",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890163",
+     "t": "2026-12-09T18:00:00+09:00",
+     "by": "getnews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "넥슨",
-   "count": 21,
+   "count": 19,
    "items": [
     {
      "title": "넥슨, 신임 대표이사에 강대현 넥슨코리아 공동대표 내정",

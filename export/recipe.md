@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-09 20:10 (한국 시간)
+갱신: 2026-12-09 21:09 (한국 시간)
 ## 지금 뜨는 요리
 - **김치고등어조림** (생생정보)
 - **밥차** (편스토랑)
@@ -12,7 +12,6 @@
 - 차승원, 임영웅도 반한 특별 메뉴 공개 …"요리할 때 신나" (편스토랑) (enews.imbc.com) http://enews.imbc.com/News/RetrieveNewsInfo/527592
 - 차승원, 김치 2개-국 2개 동시에 뚝딱… 레시피 공개한다 "요리할 땐 신나... (atstar1.com) http://www.atstar1.com/news/articleView.html?idxno=6041685
 - 차승원, 7년 만에 '편스토랑' 출격…임영웅도 반한 특별 메뉴 공개 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=788366
-- 꽃게구이를 밥도둑으로 만든 ‘이것’…장하오의 소스 레시피 [쿠킹] (joongang.co.kr) https://www.joongang.co.kr/article/25485896
 - ' 생생정보 ' 피자설기·김치고등어조림·국밥 맛집 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16296545
 - 이연복·이준·이원일·윤남노 출격, '흑백 요리 사3' 내년 1월 방영 확정 (wolyo.co.kr) https://www.wolyo.co.kr/news/articleView.html?idxno=321766
 - '흑백 요리 사' 박은영, 임신 "춤추면 태아 좋아해" (mediafine.co.kr) https://www.mediafine.co.kr/news/articleView.html?idxno=96552

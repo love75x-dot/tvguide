@@ -1,14 +1,14 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-09 20:10 (한국 시간)
+갱신: 2026-12-09 21:09 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 549건) · 많이 다룬 방향: 절약, 추천
-- **난방** (계절 살림, 기사 76건) · 많이 다룬 방향: 절약, 추천
+- **김장** (계절 살림, 기사 548건) · 많이 다룬 방향: 절약, 추천
+- **난방** (계절 살림, 기사 75건) · 많이 다룬 방향: 절약, 추천
 - **관리비** (생활비·절약, 기사 29건) · 많이 다룬 방향: 절약
-- **동파** (계절 살림, 기사 22건)
+- **동파** (계절 살림, 기사 21건)
 - **곰팡이** (청소·세탁, 기사 20건) · 많이 다룬 방향: 주의, 추천
 - **전기요금** (생활비·절약, 기사 18건) · 많이 다룬 방향: 절약, 방법
 - **보일러** (계절 살림, 기사 17건)
-- **트리** (인테리어·가구, 기사 16건) · 많이 다룬 방향: 추천
+- **트리** (인테리어·가구, 기사 17건) · 많이 다룬 방향: 추천
 - **조명** (인테리어·가구, 기사 11건) · 많이 다룬 방향: 절약
 - **가습기** (계절 살림, 기사 9건) · 많이 다룬 방향: 방법, 주의
 - **절약** (생활비·절약, 기사 9건) · 많이 다룬 방향: 절약
@@ -33,6 +33,10 @@
 - 할인행사: 쓱데이(~2027-02-19), 블프, 십일절, 넾다세일, 코세페, 빅스마일
 
 ## 최근 리빙 소식
+- 핑크빛 트리·빛 조형물로 물든 앞산… 겨울 밤 명소로 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=632885
+- 정읍시 수성동 주민자치회, 취약계층 등 김장 김치 200상자 전달 (jeonmin.co.kr) http://www.jeonmin.co.kr/news/articleView.html?idxno=452026
+- 포항민들레·진보 로타리클럽, 사랑의 김장 나눔 합동봉사 펼쳐 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=632898
+- [위키꿀팁] '떡국 떡' 끓이는 시간 3~6분, 냉장 떡과 냉동 떡을 불리는 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181870
 - 세탁 기 세척력 시험에서 오염포를 수건에 붙이는 까닭 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=419257
 - 대구축산농협, 북구 저소득층에 김장 김치 140박스 후원 (bzeronews.com) https://www.bzeronews.com/news/articleView.html?idxno=826586
 - 새마을금고중앙회, 전국 취약계층 2300가구에 김장 김치 23t 지원 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612091949014766204ead0791_12
@@ -49,7 +53,3 @@
 - 김상욱 시장 "울산, 전기요금 3권역 지정을"…5대 현안 정부 건의 (iusm.co.kr) https://www.iusm.co.kr/news/articleView.html?idxno=1071539
 - 새마을금고, 취약계층에 김장 김치 23t 지원…지역사회 상생 활동 확대 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=330750
 - [인천 신설구 첫해 살림 현주소] 上.구정 운영 필수 예산도 '빠듯' (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043683
-- 세대·국적 아우른 김장 온정…22년째 이웃나눔 실천 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261210.22009002718
-- 도로공사 경주지사·외동휴게소, 김장 나눔 및 성금 모금 실천 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3777142
-- 경기대 외식산업경영 동문회, 지역아동센터에 김장 김치 전달 (mk.co.kr) https://www.mk.co.kr/article/12230272
-- [함께가자 우리ESG] 새마을금고중앙회, 소외계층에 김장 김치 23t 전달 (newslock.co.kr) http://www.newslock.co.kr/news/articleView.html?idxno=142186

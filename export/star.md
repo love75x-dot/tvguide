@@ -1,7 +1,8 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-09 20:10 (한국 시간)
+갱신: 2026-12-09 21:09 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - [속보] 뉴진스 새 앨범, 민지·하니 없다···해린·혜인 둘만 (기사 10건) https://news.nate.com/view/20261208n18869
+- 김유정, '100일의 거짓말' 종영 8일 만에 일본 사진…"시기 아쉽다" VS "... (기사 4건) https://news.nate.com/view/20261208n25971
 - 김혜수, 비리검사 아니었다…악의 축 조우진에 "반드시 잡는다" 선전포고 (... (기사 9건) https://news.nate.com/view/20261208n36203
 - "흐린눈 불가능"…'두 번째 시그널' 조진웅 등장에 몰입 와장창, 시청률도 ... (기사 7건) https://news.nate.com/view/20261208n03678
 - "오히려 좋아" 터진 김유정 타투…손목부터 등까지 해외서도 반응 폭발 (기사 11건) https://news.nate.com/view/20261208n17352
@@ -11,7 +12,7 @@
 - "아줌마가 길 막아줄게" 성범죄 위기 중학생 구한 여배우…20년만 미담... (기사 1건) https://news.nate.com/view/20261209n02800
 - "히밥이 광고비 5000만 원 요구했다" 자영업자 폭로, 소속사 대표 직접... (기사 1건) https://news.nate.com/view/20261209n01281
 - 로다주, 백인 배우들에겐 포옹·아시아계 배우는 패싱?…또 인종차별 ... (기사 3건) https://news.nate.com/view/20261209n04775
-- 성동일, 자식 농사 성공…'무용 전공' 딸 성빈, 성균관대 합격 (기사 7건) https://news.nate.com/view/20261209n06254
+- 성동일, 자식 농사 성공…'무용 전공' 딸 성빈, 성균관대 합격 (기사 8건) https://news.nate.com/view/20261209n06254
 - '90세 현역' 신구, 불안정한 걸음에 손까지 덜덜…"눈물 난다" 건강 우... (기사 3건) https://news.nate.com/view/20261209n06320
 - [단독]'황정민 스토킹' 40대 女 결국 구속됐다…추가 고소 끝 영장 발부 (기사 2건) https://news.nate.com/view/20261209n05586
 - 최산, 짧은 치마 입은 女아이돌에 고개 돌렸다…순간 포착된 매너행동 ... (기사 2건) https://news.nate.com/view/20261209n09719
@@ -20,36 +21,6 @@
 - "노처녀 남자 꼬셔 시집이나 가라" 악플 박제한 경리 "명령하지 마라" 사이... (기사 1건) https://news.nate.com/view/20261209n18034
 - 혜리, 변우석과 'AAA 2026'서 장난기 폭발…"왜 이렇게 귀여워" (기사 1건) https://news.nate.com/view/20261209n22379
 - 장민호·붐, 웬디와 깜짝 합동 무대…아이돌 본능 깨어났다 (편스토랑) (기사 3건) https://news.nate.com/view/20261209n19794
-- "대전 30대 강도살인 피의자, 10만 구독자 복싱 유튜버 '지노 복서'" (기사 4건) https://news.nate.com/view/20261209n23970
 
 ## 최근 연예 기사
-- 주새벽, 갑자기 찾아온 박현정에 언짢...윤해, "이해하려고 노력해" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPNDBJeUNzTzNUYVR3TXgxekluS2h0R2tNQjZLdGRyMmVjMjU5d1hvWFdJcHYwaXVIZThIVE8wMzh4SFdCbGwwNnJmX3o0OTRweERnX2NERGFoSUFrXzZKcVZyRExyZw?oc=5
-- ‘SS등급’ 천재 투수 등장…김우빈 ‘기프트’, 2회 만에 시청률 2.6% 껑충 (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tVFdVajN5ZjNYc3JXQldqNUZTMEpSRVIxV2lZN080TUZEQjhkSGdBNnBwTGx3M0NxU203cnRmdkNyR0gtVXJLdE5TOXgwcEIxM3RzUFM3VUUyYlVBb2QwLUZOZw?oc=5
-- [포토] 아역배우 김민채, 감독님 축하드려요 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTFByY054cVo5OUVIQjJfTk9CUVBuNUkzT0R5djZ3VWp2cVJQZTFXRGxRRXVlOXJXOUo2cWtUYWswVUZTbGpTVkZYQXBTVDdPUWRnTk9sWU1TcFgtOEk?oc=5
-- 에릭남, 한국서 안 보인다 했더니…미국 서바이벌 예능 결승까지 진출 (스타패션) https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LSUdoOGdaelROaTVad0NBZzVLT2RDMXJzbkZITFBoeEtoelVVcGd1Xy1lRkJMTjdUUXZlU0MyU25KbFh1UGhYb2JDcnE4SjJfQzJ4cDBkRDFOWU9hOXRJ?oc=5
-- 김종민, 2027년 태어날 아들 '찡이' 폭풍 태동 자랑 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE9jdnpFblJuOVpYMHhnYnEtS2RoWDJCRFpYSzBfRG5HR2RSc3luQUMtcFQ1clF1N05TWmtGMVgtVTJRWlh1Snczb0VMcWxmdk5Eb01PZmdVWTNkWnQyNm1yX0FmZVd4UzhKWlgtcXBB?oc=5
-- 비행기 영재 박하준, 대학 수준 항공역학 능력 공개 (한국사회복지저널) https://news.google.com/rss/articles/CBMia0FVX3lxTE1uU05CUkp4OUpxZjdjdzM4WF9pMUY5bjBjMXh5SHp1Z3VzemxWOGJnUmdNeExkcm9MOXF4TzhUczA1bW9SY1MtX0NqYkNXY1F1a3A5REtWN0lremtzeHpDSWdZamJHbXlBV0ZR?oc=5
-- '결혼 발표' 갓세븐 마크도 나섰다..美 지하철 희생자 추모 "더 이상 간과해선 안 돼" (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE9OWUg4TUp2NlVzVy05VklrR0ctY2o1T1BZMkNmd2RXbTFKcnQ4UFd4UnpUaVZFSWJVVlJnZkZDclFzMS02M1FRVkhhRktTZTRLWmc3dGV1ekFON0pqVml6NGhBOWVISXdJMjVreEk2ZVZ3Tzg?oc=5
-- SBS '틈만나면,' 4.3% 시청률로 예능 1위 차지 (한국사회복지저널) https://news.google.com/rss/articles/CBMia0FVX3lxTFBBamd1cV9FUFkxdktMU1JKOWRvdlkxNzJOVmhhcVVhOGkzeEZZUWdQV1ZZQjZVczRfVGFfXy14bHR2R1pVNHF1dTJGVWtPam1mVzJhY2tteGVWUDdUVTczSFNCUHVMbXhqdlpR?oc=5
-- "열심히 살게요" 서인영, 구독자 100만에 소복입고 통곡..PD도 오열 (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxQUjQwU0hVOTk5aXlpaExMVlc2OWpDWVdTUFVnZWwwTDdnYmhOZlhzUFlHS3lJQ2RLZmdTbGpfZ0JFQkRSQTNrTTh0LW1IeUZpVUQtWTZXVGt6SWZfN3IwZ3VMMzJKU2RMV216V1ZCYWRzYV9MXzNnUkZxbWZGNDhzejVQYmc1ek9DeVBFQk1FQjViSlnSAacBQVVfeXFMUGxEQnVDTmFQdm1ES3FYQzlrWWh0Zjl2RldXdjFaYjlIZWJPNHRZY0tUTnl5cU81YWFHMVh4WnczS0E2MHhzYmlVMS1QWmZuSGozeG1hbnVBUll5cDJocHBMVnUyWHlLRE45RDVWMEFucDFjZFdOM2FDQkJxTmNrWlFNSGFIa1A3TmJraFc1MFJ5T0RPUWdnUVlNYV9RNWVKZTI4X3RTSHM?oc=5
-- 12월 10일, TOP7과 역대 가왕들의 대결 성사 (한국사회복지저널) https://news.google.com/rss/articles/CBMia0FVX3lxTE45d3ppcGQzUlRuYXdDMW9OVnA5YkJRbDFTWGtMejdMSmthWkV3QWctZzB3eWtfZDNVY0dZbjQwaDhKamhpcGQwY0VSN3A3cFhmZUppQmxPNkFaamU2eTRQX1gtbFdrbDVSNzhZ?oc=5
-- 12월 11일, 트롯 어벤져스 특별 무대 공개 (한국사회복지저널) https://news.google.com/rss/articles/CBMia0FVX3lxTE1yVkdxR0xGdUJUSDJQLTIwRlEzcXZTZEppWTViYUtLTEhqV3JyU0UtdVJVTWFhb2ttaHk3eThLLWd4YlVoUW9ubURjZFRsbG0zUWtKZGowamVrZ2dyUVdXS3R5OERqWGxpV2pv?oc=5
-- '황신혜의 같이 삽시다' 촬영지에 박미희 김치 명인 출격 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFBxTW5nbERNdTUwNXNNWWo4aUd4Xy1La09DMU9pdFlRa2Q5ZEVKejItQ3d0cEVuSTRTOVAxZzFxbko3TkpVb2JNc0FodzQ1TS0zRzAyRmw4S1FQdmVLdG15WTNOQTZWbUJiNDAxaF9R?oc=5
-- 숏드라마 할인 몰랐다면? KT 청구 결제 시 앱 최대 3천원 할인 : 네이버 블로그 (Naver Blog) https://news.google.com/rss/articles/CBMikAFBVV95cUxQeXBRV3k1YlZyTHpCVTRrb0ozbUJpR0FTVjZjMGJMOXFzXzRuclQ4Rzc5aTBCbUdKdWw3WHE5OW9BYnNaM3V2ckVDU0lyd2x3ZHk5UF9SNTlTdFNjRDhGSmNDM2s0U0VJX2F3c0xGMWt5Q1hQV284WEtFeFl3dnM5d25yN3ZCWU0zMHh5ZWRkMG0?oc=5
-- 뉴진스 민지, ‘응답하라’ 작가 손잡나…신작 ‘서울예전’ 주연 물망 (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lcGRZQXpLM2dLcVVJQkxZYk1lakpxdTZubzBDRnQ3TmY3NEJWZzNnV0xweFVjelpqMXpsMmYwWWgxcmQ1QzFfRF9aUjZfbVZtV0NWV2t1eUxJaC03VTlRem5B?oc=5
-- 드라마도 이보다 극적일 수는 없다! 초대 챔피언을 향한 단 하나의 샷, 은하수 vs 출세해라!류원정 하이라이트 (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTE5pQkZHTldrUHFwZF9UQ01WT0Q4cG1XYms0OE9KRlRFZ3lFN0d0THlENGxscDgtSXUzM05CYXEyUldjRG1rTjk4T2dNWHAtNDdhdkNnMjVOc2FRYXVXN2o5R3dCbmx5Qk5OVjNHeTB3Zkw5OXMtOTdj?oc=5
-- 30넘은 사람한테 (네이트) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zXzdNT042QTRHUXIzbm1Ld1VWcEhOVW5xS3prblF4QVFsNTVadTNKYldXd1ZVemJ6ZlhhYU84VDc0clJqcHBlWW4tcFRNMUpYTGs1SGRR?oc=5
-- 뉴베러, 황광희 웹예능 ‘할인광’ 출연...최대 98% 할인 프로모션 진행 (m.thepowernews.co.kr) https://news.google.com/rss/articles/CBMifkFVX3lxTE9yVS16RkN0bEZkekJ5bnlWUHI0RlVKcHJyZFNpZXV4VkFIdFBSZkNMZGhoVXRuOEw0Q3Zad295dUUtdlFOTzVMSVZIRXFPbV9URUtzX1A2NE9JOUR2ZVhjSjVzQVhYejZNNFNoVkJPZmlPSlNMTzlTakJOVi12UQ?oc=5
-- 덱스터스튜디오, VFX로 1932년 경성 재현···‘100일의 거짓말’ 제작 참여 (이뉴스투데이) https://news.google.com/rss/articles/CBMicEFVX3lxTE5SXzhrQ0R6M0F0c18yUFF6dGt5eW9KRTVBVzRxSExELUJxcjVUR0dmQXRmaHpNYXpzRkFWT3lNTnZYTkdTUWFPaUo1N21aZzhpY1ZGUHRsS3pmZE4yOEozbXFsd1JJSzF3X3huRWtMMDjSAXRBVV95cUxPeXdfRjN4UTg4aEU5ZXA3di1PaV9HaHpKSjBmOTJ2VTF5WHRwRzRnNkxNa3JPcEN5MVVHOHRUSWF2Zm1FZDNDQ3dXZlNhZGwtc0ZsQlNxWkdleUxfQS1LV2xHNDZCYjc3OEktd0I5S0U1TjZDYg?oc=5
-- 김윤석, 내달 20년 만에 안방극장 복귀 (세계일보) https://news.google.com/rss/articles/CBMia0FVX3lxTFByQVdXNnA1OGs1V1djNU54MEg5d01HTU9WWDQ5QWNFNi1rZ3FOeks4ei1nVTc3N05QVUtEd1Uyb0xlYmIwRFJWU2RWWnY1UUFrZlNaR0hqSlZlZWNUME1CSFFyUDZENnMtNG0w0gFUQVVfeXFMTVV6WmtHZFJFRk9KUEtaV2djaXRNcnplUFdobUF6NmRXQmdiTmNRLV9ER1VOTUdDZGM3dXoxQzNqdHNHQnJZYUZ6YkFOYktudlRnYkZK?oc=5
-- 정동원·민수현·김중연, 'iMGC' 트롯킹 총공세…최종 승자는? (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBlUER6VWNwZ2NBclhqYU9iNG5HblhYeGVyZnJRLTE3anpVamRhX1VyWEFaUnJNNzhMMjEtNHBFWDN1bVB2NEktam9QQ2dMenA5NXhmNHJoNl91dTh3MnhTX0NRUGFteXRmcThQbHlaVWRLTlhS?oc=5
-- [MBC예능결산] 웃음만큼 따스했던 휴머니즘…겨울에 또 꺼내볼 '마니또 클럽' (iMBC 연예) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Wa2loVmJyVUNhXzJ1RE5iOFk2X2pKdXpseHNnOXNGSF9LU19CT2Zsb3ZXTk42M0d2UnZwZmFrRUJyVVZFUGFhdW9ueVYxb3c4Wk04aQ?oc=5
-- 션 베이커 감독전 스페셜 포스터 공개 (한스경제) https://news.google.com/rss/articles/CBMia0FVX3lxTE5Rd1NMdzlYWUJSZE5WdXE4eXRGaGwtTTZfWWZvYldjN0k5Y1hBbDBOUi1lb1d4Tm1sc2NFcmdwd3dhdnV3OTUwc2JGS25NcEFZQjNYX2F2V2dzUEYza3FVcVZxbkJES1Y4MFhz0gFvQVVfeXFMUGFKSWI2LUpuT1pvSUVsenFBcHlMMFhhZ0dDZ0N2TzNWODdyOVNNRjVoNUVrWTk4RnJFRkRvUXd2bFdpQTBNWTFaQ2dDOW9fQV96V2laNUhfZGQ0Q2ZnUWN6ZjFNTkhyc09CTExwbkg4?oc=5
-- BTS RM, 뉴욕 지하철 피살 중국계 이민자 추모 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE1nSE12MkhrQkpkcUNpR08xOTg2ak15TERfc0tpYXVZSzdnODZwNjFySmJBdmdzdXBfYndVVkJUMUY4WVZTeGcyT2pZdHhGUHZtTm5CeEVXX2E3cTNfdXJlS2dteENqbUM5eGRoa0dZM3dfb1Jo?oc=5
-- 청년문화예술패스, 19~20세 청년에 최대 20만원 지원 (코리아아트뉴스) https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0dko1NFhUN0xXYWpxVHkzSHFxSGpRUUZfLXRWcGEyTnlhd0plWWppaVFFM29OVnREWXNWWUdVLS1WQkg5N1ZkamgxMjc0M3M?oc=5
-- '유퀴즈' 장혁 박진영 출연…"얼마나 좋아" (맥스무비) https://news.google.com/rss/articles/CBMia0FVX3lxTE9PanJlZS1ndFg1UGJGdTRnVEVRLXc2SzVGYzlIbk5PMUNNREJnS1ZnTW9VZUM2UzA5cERQTC16X2dOVXVKdi1lbHVrZkl4bkc2dlVBTGVrbVZ0NFE0cmZ5V3dvVGN5eXB3dExr?oc=5
-- 서지혜, 보증금 떼인 전직 교사 변신…옛 제자 박소이와 뜻밖의 재회 (‘거짓말 거짓말 거짓말’) (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIN1FOZWR5WGNGc2hkMTU3enVZVmlZeDVlRjZyLUxtRjNUWWhWWVRVQXM1Q21hcExWNXRMZTlsaHNpbGFHV05pSEltQXpEY094Sk01WEJqbVdPMHVuODB4UGVfTQ?oc=5
-- 하마구치 류스케 데뷔작 '열정' 개봉…극장 필람 포인트 공개 (한스경제) https://news.google.com/rss/articles/CBMia0FVX3lxTE9CR2NPNlVBUzFRYWhWN19tdFNDc2NjWllzSE5XY1hkWk1Dc05XN3lCc2o5UUE2bGJyVkw1OEJ1MWZvaWNwRXJxdWo2RkxweHl1YXg0NzcyeVJ2YjYyNWdKWl9oNmlMdndrb2RJ?oc=5
-- '모두의 행복을 위해' 스틸마저 공포 (한스경제) https://news.google.com/rss/articles/CBMia0FVX3lxTE5TemxSU3lmNUZoUTBYa1hpLXo5S1ROaHlkS18zU0NnMURFcE1YSFRZWUxrdm9ZRWxsRmJzaHZvR2tkR0ZBdnJfaklSTE1PV3Jkd3lNdDZqcGRINWpzZEFjWTh6QkNvQ2ZpMHBF?oc=5
-- ‘무현, 두 도시 이야기: 파이널 컷’ 재개봉 (1) (한스경제) https://news.google.com/rss/articles/CBMia0FVX3lxTE03Tm9pVGtJQW1uai02UGQ4MUUtVzZqTjM1b2Q3bnp5RXZsRDhKQzJvNzd1Uk96UjJoWHRxSVg0T2ZHUXdPRHFIT1hPVlNzQ0VSalZKbXFaVGY4QUY2QV9iTnp2WjZ1U0Q1Zld30gFvQVVfeXFMTzhQX19YZEdKUUNaX2VJNERZOGloTjJIeThudkJha296TnlybkgySTJiM2pNTGxwMFVCUk9tTFAweFJSRnBubUtEWnViY21fQlh1NnBYaWhfenp2Q0x2bnFYdGRORFo0OWtYNUFZa0tF?oc=5
-- '고래의 바다', 2주 차 릴레이 GV 라인업 공개 (한스경제) https://news.google.com/rss/articles/CBMia0FVX3lxTE1FWUtIa01uNDFwSmQ1Q2N3bEdxYlJSd0VrLW9XQTlSajlJM2pXM1NtUG01eUFBQ1drcFcwZWpxOVJkaml1R3p3XzJuR05paE1Vd2xiT2Q0LTJIRkxJbi1obnpDU1BzbnJabWJZ0gFvQVVfeXFMTm4xNjM1bi1IZlVqUnY1WFhZQ3FQRnU4dGtidldqQzRBekpmM2lfZ05sVTNMT2pfcUpsc3ZaajNjOTNRN1p0eGZBQ2UxaVhXM05NOVd1R0V1d1cwSVVCakUtXzJ6NkVTcmRSTXU0ano0?oc=5
+

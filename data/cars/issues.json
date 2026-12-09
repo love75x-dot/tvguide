@@ -1,42 +1,6 @@
 {
- "updated": "2026-12-09T20:10:43.380090+09:00",
+ "updated": "2026-12-09T21:09:48.227612+09:00",
  "car": [
-  {
-   "name": "6G",
-   "count": 40,
-   "items": [
-    {
-     "title": "SK텔레콤, AI-RAN 기반 피지컬 AI 기술 공개…6G 핵심 기술 전시",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612091915318210204ead0791_12",
-     "t": "2026-12-09T19:18:00+09:00",
-     "by": "lawissue.co.kr"
-    },
-    {
-     "title": "공장 순찰로봇 영상, 기지국이 분석한다…통신 3사의 6G 실험",
-     "link": "https://zdnet.co.kr/view/?no=20261209170453",
-     "t": "2026-12-09T19:15:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "LG유플러스, 6G 핵심 전략으로 '네트워크 지능' 제시…AI 인프라 경쟁 본...",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=330748",
-     "t": "2026-12-09T18:52:00+09:00",
-     "by": "thepublic.kr"
-    },
-    {
-     "title": "SKT, 6G 비전 페스트서 AI 기반 차세대 네트워크 기술 공개",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=98417",
-     "t": "2026-12-09T18:38:00+09:00",
-     "by": "eroun.net"
-    },
-    {
-     "title": "AI 기지국·로봇·스마트홈까지… 통신 3사 '6G 경쟁' 본격화",
-     "link": "https://www.fnnews.com/news/202612091827164408",
-     "t": "2026-12-09T18:29:00+09:00",
-     "by": "fnnews.com"
-    }
-   ]
-  },
   {
    "name": "해동기술상 수상",
    "count": 20,
@@ -74,9 +38,51 @@
    ]
   },
   {
+   "name": "6G",
+   "count": 38,
+   "items": [
+    {
+     "title": "인텔리안테크, 6G 위성통신 핵심 인프라 기술 공개",
+     "link": "https://www.koit.co.kr/news/articleView.html?idxno=210365",
+     "t": "2026-12-09T20:18:00+09:00",
+     "by": "koit.co.kr"
+    },
+    {
+     "title": "SK텔레콤, AI-RAN 기반 피지컬 AI 기술 공개…6G 핵심 기술 전시",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612091915318210204ead0791_12",
+     "t": "2026-12-09T19:18:00+09:00",
+     "by": "lawissue.co.kr"
+    },
+    {
+     "title": "공장 순찰로봇 영상, 기지국이 분석한다…통신 3사의 6G 실험",
+     "link": "https://zdnet.co.kr/view/?no=20261209170453",
+     "t": "2026-12-09T19:15:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "LG유플러스, 6G 핵심 전략으로 '네트워크 지능' 제시…AI 인프라 경쟁 본...",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=330748",
+     "t": "2026-12-09T18:52:00+09:00",
+     "by": "thepublic.kr"
+    },
+    {
+     "title": "SKT, 6G 비전 페스트서 AI 기반 차세대 네트워크 기술 공개",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=98417",
+     "t": "2026-12-09T18:38:00+09:00",
+     "by": "eroun.net"
+    }
+   ]
+  },
+  {
    "name": "로봇",
    "count": 27,
    "items": [
+    {
+     "title": "‘톡파원 25시’ 홍지윤 합류, 4차원 입담에 로봇 강아지까지…이찬원 ...",
+     "link": "https://www.wikitree.co.kr/articles/1181867",
+     "t": "2026-12-09T20:26:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "[현장]휴머노이드 배터리부터 용접 로봇까지···코엑스에 모인 산업기...",
      "link": "http://www.finomy.com/news/articleView.html?idxno=269426",
@@ -100,19 +106,19 @@
      "link": "https://www.fnnews.com/news/202612091827164408",
      "t": "2026-12-09T18:29:00+09:00",
      "by": "fnnews.com"
-    },
-    {
-     "title": "[WIKI 현장] 로봇이 택배 받고 AI가 통신망 관리…LG유플러스의 미래상",
-     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196040",
-     "t": "2026-12-09T18:24:00+09:00",
-     "by": "wikileaks-kr.org"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 20,
+   "count": 19,
    "items": [
+    {
+     "title": "자율주행 부품 안전시험·성능평가 ‘원스톱’",
+     "link": "http://www.kjdaily.com/article.php?aid=1796815487695025002",
+     "t": "2026-12-09T20:38:00+09:00",
+     "by": "kjdaily.com"
+    },
     {
      "title": "[이슈대담] 광주 자율주행 실증 본격화…상용화 언제?",
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734459&ref=A",
@@ -136,19 +142,19 @@
      "link": "https://www.mt.co.kr/future/2026/12/09/2026120915184069864",
      "t": "2026-12-09T19:00:00+09:00",
      "by": "mt.co.kr"
-    },
-    {
-     "title": "국내 첫 자율주행 트레일러, 인천~울산 800㎞ 달린다",
-     "link": "https://www.dt.co.kr/article/12099859?ref=naver",
-     "t": "2026-12-09T18:40:00+09:00",
-     "by": "dt.co.kr"
     }
    ]
   },
   {
    "name": "싼타페 디자인",
-   "count": 12,
+   "count": 11,
    "items": [
+    {
+     "title": "3년 만에 돌아왔다… 현대 차, 부분변경 '더 뉴 싼타페' 디자인 최초 공개",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=330775",
+     "t": "2026-12-09T20:48:00+09:00",
+     "by": "thepublic.kr"
+    },
     {
      "title": "현대 차, '더 뉴 싼타페' 디자인 공개…전·후면 H 조명 적용",
      "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315081",
@@ -172,12 +178,6 @@
      "link": "https://www.seoultimes.news/news/article.html?no=2000103300",
      "t": "2026-12-09T15:04:00+09:00",
      "by": "seoultimes.news"
-    },
-    {
-     "title": "[카드] 현대 차, '더 뉴 싼타페' 디자인 공개…H-엣지 라이팅 적용",
-     "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51321",
-     "t": "2026-12-09T14:56:00+09:00",
-     "by": "smarttimes.co.kr"
     }
    ]
   },

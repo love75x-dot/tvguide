@@ -1,48 +1,50 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-11 07:10 (한국 시간)
+갱신: 2026-12-11 08:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 34곳)
-   - '교통섬' 파주, 전철 3개 들어선다…'3호선 연장선' 정거장 5곳은 https://realty.chosun.com/site/data/html_dir/2026/12/10/2026121002664.html
-   - "5억~7억짜리 GTX 역세권 아파트, 이런 곳 고르면 3년 뒤 15억" https://realty.chosun.com/site/data/html_dir/2026/12/10/2026121002863.html
-   - GTX-D 추진 가시화… GS·대우 등 대형사 참여 검토 본격화 https://news.mtn.co.kr/article/2026121017475374480
-2. **부동산 호재** (언론사 23곳)
+1. **도로·교통·철도 호재** (언론사 36곳)
+   - 부산 노포∼양산 북정 25분 주파…도시 철도 양산선 31일 개통 https://www.yna.co.kr/view/AKR20261211019100051?input=1195m
+   - 부산시 도시 철도 양산선 31일 개통…15년의 노력 결실 https://www.newspim.com/news/view/20261211000032
+   - 도시 철도 양산선 12월 31일 정식 개통…부산 노포↔양산 북정 25분대 생... https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065566274523548
+2. **부동산 호재** (언론사 24곳)
+   - 리글리필드 옆 루프탑 관람석 건물 3채, 아파트로 재개발 https://www.koreadaily.com/article/20261210141159044
+   - 박승원 광명시장 "시민 행복의 바로미터, 지방정부 역할"…복지· 신도시 ... https://www.tournews21.com/news/articleView.html?idxno=150255
    - [기획] 계양 신도시 첫 입주 앞두고…대장홍대선 연장, 무엇이 남았나 https://www.vegannews.co.kr/news/article.html?no=419963
-   - [팔도핫플레이스] 수원 광교 신도시 문화 중심지 '경기도서관' https://www.imaeil.com/page/view/2026120911304711181
-   - [오늘 부동산] LH, 민간택지 미분양도 매입…기준가격 최대 100% 보장 https://www.dailian.co.kr/news/view/1725929/?sc=Naver
-3. **정책브리핑** (언론사 39곳)
+3. **정책브리핑** (언론사 41곳)
+   - 식약처, 비·무알코올 표시 제품 알코올 함량 및 표시·광고 점검결과 발표 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793281&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
+   - 소방청, 국민안전을 책임질 항공·법무 분야 전문인재 선발 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793280&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
    - '27년 문화선도산단 선정 합동 공모 추진 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793279&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
-   - 국가무형유산 '경주교동법주' 최경 보유자 별세 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793277&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
-   - 산림항공본부, 규제합리화 현장지원센터 운영 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793235&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 21곳)
+4. **월급·생활 속 경제** (언론사 20곳)
+   - 재혼재산분할, 혼인 전 자산과 전혼 자녀 지원금은 어디까지 나눌까 https://www.thepowernews.co.kr/view.php?ud=2026121013261917549aeda69934_7
+   - "첫 월급 150만원"…50세에 9급 된 '늦깎이 신입' 117만뷰 https://www.hankyung.com/article/202612113335H
    - '직무정지' 조희대, 공관·경호· 월급 은 어떻게 되나 https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190087.html
-   - 美 물가 둔화에도 뉴욕증시 흔들…고금리 장기화에 세계경제 긴장 https://www.geconomy.co.kr/news/article.html?no=326851
-   - 미 물가 고공행진 여전...트럼프 "미중 무역휴전 연장할 것" https://www.ytn.co.kr/_ln/0104_202612110608176017
-5. **금리** (언론사 33곳)
-   - 美 증시, AI 거품·고 금리 공포에 3대 지수 동반 하락 https://www.dailian.co.kr/news/view/1726028/?sc=Naver
-   - 트럼프 "워시, 연준 이사회에 맞설 용기 없어" 금리 인상 비판 https://www.edaily.co.kr/News/Read?newsId=01574406645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - 美 연준, 만장일치 금리 0.25%p 인상…한미 금리차 다시 1.00%p·국내 리츠... https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065564097629447
-6. **긴축** (언론사 22곳)
-   - 뉴욕증시, 추가 긴축·AI 투자 불안에 일제히 급락…다우 3.1%↓ https://www.khan.co.kr/article/202612110702001
-   - 은행 주담대 늘었지만 신용대출은 둔화…한·미 긴축에 이자 부담 커진... http://www.segyebiz.com/newsView/20261210519662?OutUrl=naver
-   - [뉴욕증시] 추가 긴축·AI 투자 우려에 3%대 급락···달러↑·금값↓ https://www.seoulfn.com/news/articleView.html?idxno=645525
-7. **뉴욕증시** (언론사 17곳)
-   - "연준 금리 정책 미쳤다" 트럼프 격앙…AI 투자 불안에 뉴욕증시 2%대 급... http://www.newsroad.co.kr/news/articleView.html?idxno=69327
-   - [속보]‘엔비디아 5.5% 급락’… 금리 인상+AI 거품 우려까지...뉴욕증시... https://www.munhwa.com/article/11637903?ref=naver
-   - 뉴욕증시, 추가 긴축·AI 투자 불안에 일제히 급락…다우 3.1%↓ https://www.khan.co.kr/article/202612110702001
-8. **투자** (언론사 16곳)
-   - "연준 금리 정책 미쳤다" 트럼프 격앙…AI 투자 불안에 뉴욕증시 2%대 급... http://www.newsroad.co.kr/news/articleView.html?idxno=69327
-   - [Invest]증권사 해외 부동산 투자 잔액 7.3조…만기 펀드 손실이 연말 실... https://www.investchosun.com/site/data/html_dir/2026/12/10/2026121080136.html
-   - 뉴욕증시, 추가 긴축·AI 투자 불안에 일제히 급락…다우 3.1%↓ https://www.khan.co.kr/article/202612110702001
-9. **트럼프** (언론사 15곳)
-   - 트럼프 "워시, 연준 이사회에 맞설 용기 없어" 금리 인상 비판 https://www.edaily.co.kr/News/Read?newsId=01574406645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - "연준이 증시 1500포인트 끌어내렸다"…트럼프 맹비난 https://biz.sbs.co.kr/article_hub/20000352112?division=NAVER
-   - "연준 금리 정책 미쳤다" 트럼프 격앙…AI 투자 불안에 뉴욕증시 2%대 급... http://www.newsroad.co.kr/news/articleView.html?idxno=69327
-10. **CPI** (언론사 12곳)
-   - 美 CPI '불안'..달러 '치솟고' vs 유로·파운드·엔화가치 '추락' http://www.choicenews.co.kr/news/articleView.html?idxno=173952
-   - 미국 11월 CPI 3.7% 상승…휘발유값 급락에 전월 대비 0.1% 하락 https://www.slist.kr/news/articleView.html?idxno=788902
-   - 美 CPI 하락에…해셋 백악관 위원장 "환상적 수치" https://biz.sbs.co.kr/article_hub/20000352089?division=NAVER
+5. **급락** (언론사 39곳)
+   - 비트코인 -6.9%…CPI·뉴욕증시 급락에 5만달러 하루 만에 반납 https://www.digitaltoday.co.kr/news/articleView.html?idxno=722018
+   - 뉴욕증시 3% 급락에 AI 투자 경고등…美 긴축·재정 부담도 확대[뉴스새... https://www.edaily.co.kr/News/Read?newsId=01807286645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - [속보] 연준 추가 긴축·AI 자금난 이중고 … 뉴욕증시 3%대 급락, 삼전... https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150025.html
+6. **금리** (언론사 35곳)
+   - 금리·공사비·공급난 '3중고'···2027년 건설 부동산 '회복의 갈림길' http://www.enewstoday.co.kr/news/articleView.html?idxno=2502556
+   - 치솟는 주담대 금리 , 아파트 입주 전망 '뚝' [1분 브리프] https://view.asiae.co.kr/article/2026121107082362138
+   - 트럼프, 연일 연준 비난…" 금리 정책 제정신 아냐" https://www.newsis.com/view/NISX20261211_0003904645
+7. **불안** (언론사 18곳)
+   - AI 불안 · 인플레 우려에...미국증시 '휘청', M7 '전멸' http://www.choicenews.co.kr/news/articleView.html?idxno=173950
+   - AI 자금 불안에 뉴욕증시 하락…나스닥 3%↓ http://www.smedaily.co.kr/news/articleView.html?idxno=367371
+   - [마켓무버]뉴욕증시, 연준 추가 긴축·AI 투자 불안에 급락…다우 3.13%↓ https://www.edaily.co.kr/News/Read?newsId=01774486645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+8. **트럼프** (언론사 15곳)
+   - 트럼프, 연일 연준 비난…" 금리 정책 제정신 아냐" https://www.newsis.com/view/NISX20261211_0003904645
+   - 뉴욕증시, 금리 인상 우려·AI 투자 불안에 하락...트럼프도 비판 http://www.joseilbo.com/news/news_read.php?uid=581574&class=53&grp=
+   - 트럼프, 기준금리 인상한 연준 의장 비판…"이사회와 맞설 용기가 없다... https://www.fntoday.co.kr/news/articleView.html?idxno=405924
+9. **코스피** (언론사 14곳)
+   - [AI MY 증시전망] 엔스케일發 자금난 쇼크…"코스피 하락 출발" https://www.newspim.com/news/view/20261211000037
+   - [마켓뷰] '슈퍼 목요일' 선방한 코스피, 美증시 급락에 약세 전망 https://www.yna.co.kr/view/AKR20261211019500008?input=1195m
+   - 李대통령 “ 코스피 5000, 임기 말 목표였는데…너무 빨리 올라 조정 국면... https://www.segye.com/newsView/20261211502637?OutUrl=naver
+10. **반도체** (언론사 14곳)
+   - AI 성장주에 닥친 자금 조달 경고…반도체 대신 통신·배당주 부각되나 https://www.pinpointnews.co.kr/news/articleView.html?idxno=513200
+   - [굿모닝 오늘의 증시] 엔스케일 악재에 반도체 급락, 물가 ·금리 ‘이중... http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005981630
+   - 강달러 압박 심화, 반도체 네고론 역부족⋯"1330원대 회복 시도" [ 환율 전... https://www.etoday.co.kr/news/view/2659643
 
 ## 신청 마감 임박
+- [주간 기업동향] 최태원 SK그룹 회장, 대구와 AX 인재 양성 협력 外 (마감 2026-12-13) https://www.banronbodo.com/news/articleView.html?idxno=33523
+- 경기도주식회사, 여성청소년 생리용품 연말 특별 기획전…구매 혜택 확... (마감 2026-12-31) http://www.mediagunpo.co.kr/22238
 - 전주시, 공공근로 참여자 85명 모집 (마감 2026-12-31) https://www.pinpointnews.co.kr/news/articleView.html?idxno=512688
 - 한국저작권보호원, 해외 저작권 바우처 32건 지원…권리구제 성과 확대 (마감 2027-02-01) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612100058&t=NN
 - 소득은 역대급인데… ‘인구 방어전’ 나선 참외의 성지 (마감 2027-02-05) https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/11/20261211019002?wlog_tag3=naver
@@ -53,33 +55,33 @@
 - 성주군, 설 앞두고 전 군민에 민생안정 지원금 20만원 지급 추진 (마감 2027-02-05) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091129277680599
 
 ## 최근 24시간 소식
-- '美 태양광 232조 발효'…한화·OCI, 반사이익 따져보니 (bizwatch.co.kr) https://news.bizwatch.co.kr/article/industry/2026/12/10/0029
-- "알바비 60만원에 국민연금 9만원?…사실은 이렇습니다" 정은경, 직접 반... (fnnews.com) https://www.fnnews.com/news/202612110624289268
-- 마포구 착한가격업소 83곳으로 확대…연말 외식비 부담 덜어준다 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10966237?ref=naver
-- 美 증시, AI 거품·고 금리 공포에 3대 지수 동반 하락 (dailian.co.kr) https://www.dailian.co.kr/news/view/1726028/?sc=Naver
-- [역사 속 오늘] 12월 11일…유니세프 창설에서 교토의정서·KAL기 납북까... (upkoreanews.kr) https://www.upkoreanews.kr/news/articleView.html?idxno=101668
-- 엔비디아, 5% 넘게 급락하며 올들어 최저치...AI불안감과 인플레이션 압... (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=2026121106580374512aaae0046f_30
-- 트럼프 "워시, 연준 이사회에 맞설 용기 없어" 금리 인상 비판 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01574406645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- "연준이 증시 1500포인트 끌어내렸다"…트럼프 맹비난 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000352112?division=NAVER
-- '직무정지' 조희대, 공관·경호· 월급 은 어떻게 되나 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190087.html
-- 한국인터넷진흥원, 과기정통부 공공기관 브랜드평판 1위…연구재단 2위 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=513182
-- 페로타임즈 손바닥뉴스 12월11일(금) (ferrotimes.com) http://www.ferrotimes.com/news/articleView.html?idxno=52023
-- 美 연준, 만장일치 금리 0.25%p 인상…한미 금리차 다시 1.00%p·국내 리츠... (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065564097629447
-- "연준 금리 정책 미쳤다" 트럼프 격앙…AI 투자 불안에 뉴욕증시 2%대 급... (newsroad.co.kr) http://www.newsroad.co.kr/news/articleView.html?idxno=69327
-- [포토] 이 돈이 내 돈이면.....연준 금리 인상에 원/달러 환율은 (jasm.co.kr) https://www.jasm.co.kr/news/view/327965/?sc=Naver
-- 美 CPI '불안'..달러 '치솟고' vs 유로·파운드·엔화가치 '추락' (choicenews.co.kr) http://www.choicenews.co.kr/news/articleView.html?idxno=173952
-- [김민서의 AI가-중계] 조진웅 불러낸 tvN, 잃을 것 없는 방송사의 선택 (mediapen.com) https://www.mediapen.com/news/view/1143934
-- [속보]‘엔비디아 5.5% 급락’… 금리 인상+AI 거품 우려까지...뉴욕증시... (munhwa.com) https://www.munhwa.com/article/11637903?ref=naver
-- 李 "주식시장 여전히 저평가.. 경영권 남용 등 원인 제거하면 정상화" (jibs.co.kr) https://www.jibs.co.kr/news/articles/articlesDetail/68517?feed=na
-- "60만 원 간신히 버는데" 국민연금 만 '9만 원'?…사실은 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008887853&plink=ORI&cooper=NAVER
-- 일감 줄고 보험도 줄었다…건설 불황에 위축되는 근재보험 (dailian.co.kr) https://www.dailian.co.kr/news/view/1725849/?sc=Naver
-- [ 이슈 분석] '트럼프식 다자주의' 시험대 G20 임박…미중회담 주목 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000352103?division=NAVER
-- 증시 '최악 시나리오'…전쟁·한미 금리 차·반도체 낙수효과 (dailian.co.kr) https://www.dailian.co.kr/news/view/1725856/?sc=Naver
-- [Invest]증권사 해외 부동산 투자 잔액 7.3조…만기 펀드 손실이 연말 실... (investchosun.com) https://www.investchosun.com/site/data/html_dir/2026/12/10/2026121080136.html
-- 부동산 담보 대신 혁신기업에 베팅…신한은행, 5조 더 풀었다 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026121014293575939
-- [천지일보 이슈종합] 헌정사 첫 대법원장 탄핵안 가결·美 연준 '고 금리 ... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3456612
-- [Invest]국고채 이어 퇴직연금까지…증권사 관행에 '불법' 낙인 찍는 공... (investchosun.com) https://www.investchosun.com/site/data/html_dir/2026/12/10/2026121080119.html
-- [해외실적 딥다이브] [삼성카드] "국내는 이미 한계…글로벌서 블루오션... (dealsitetv.com) https://news.dealsitetv.com/articles/179851
-- [더벨][thebell Forum | Capital Market Forum 2027] "공모채 조달 경쟁력 ... (thebell.co.kr) https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612101035582320102063
-- 연준, 금리 0.25%P 인상 이어 2027년 추가 인상까지...비트코인(BTC) 어디... (coinreaders.com) http://coinreaders.com/277824
-- 뉴욕증시, 추가 긴축·AI 투자 불안에 일제히 급락…다우 3.1%↓ (khan.co.kr) https://www.khan.co.kr/article/202612110702001
+- “달바글로벌, 4분기 영업익 73% 증가할 듯”…목표가 20만원으로 쑥 (mk.co.kr) https://www.mk.co.kr/article/12231653
+- 식약처, 비·무알코올 표시 제품 알코올 함량 및 표시·광고 점검결과 발표 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793281&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
+- 소방청, 국민안전을 책임질 항공·법무 분야 전문인재 선발 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793280&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
+- 내년 희귀질환 의료비 지원 1489개로 확대…부양의무자 기준 단계적 폐... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630839
+- AI 불안 · 인플레 우려에...미국증시 '휘청', M7 '전멸' (choicenews.co.kr) http://www.choicenews.co.kr/news/articleView.html?idxno=173950
+- AI 성장주에 닥친 자금 조달 경고…반도체 대신 통신·배당주 부각되나 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=513200
+- 비트코인 -6.9%…CPI·뉴욕증시 급락에 5만달러 하루 만에 반납 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=722018
+- 파미셀, 두산에 96억원 전자재료 소재 공급 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=419999
+- 뉴욕증시 3% 급락에 AI 투자 경고등…美 긴축·재정 부담도 확대[뉴스새... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01807286645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 부산시의회, 내년 시 예산 19조3164억원 의결...오페라하우스 지방채 30... (breaknews.com) http://www.breaknews.com/1258894
+- 알바천국, 꿀알바 채용관 지원 2배 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=892944
+- [보험 트렌드] 정종표 DB손해보험 대표, ‘사람 살리는 금융’ 릴레이 ... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158027
+- [AI MY 증시전망] 엔스케일發 자금난 쇼크…"코스피 하락 출발" (newspim.com) https://www.newspim.com/news/view/20261211000037
+- "소득·재산 안 따지고 매달 15만~20만 원 지원금 드려요" (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3778919
+- "실속 없는(?) 외형 성장"…CJ제일제당, 별도 영업이익률 0%대에 부채부... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231051
+- 美 물가, 기대치 부합...비트코인(BTC)·금, 반짝 반등 후 왜 고꾸라졌나 (coinreaders.com) http://coinreaders.com/277847
+- [속보] 연준 추가 긴축·AI 자금난 이중고 … 뉴욕증시 3%대 급락, 삼전... (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150025.html
+- AI 자금 불안에 뉴욕증시 하락…나스닥 3%↓ (smedaily.co.kr) http://www.smedaily.co.kr/news/articleView.html?idxno=367371
+- [더벨][thebell desk] 시장 생존자들 (thebell.co.kr) https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612081724569120104537
+- 빌딩 등 비핵심 자산 처분 요구에…에이플러스에셋, 부동산 자회사 완전... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231015
+- 지영일 의원, 플랫폼시티 공정 만회 대책 주문 (breaknews.com) http://www.breaknews.com/1258914
+- 신입인데 '쉰살'...9급 공무원 브이로그, '100만뷰' 터졌다 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110022&t=NN
+- [여성뉴스] 서울시여성가족재단-G마켓, 워라밸 중소기업 판로 확대 지원... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158021
+- 부산 노포∼양산 북정 25분 주파…도시 철도 양산선 31일 개통 (yna.co.kr) https://www.yna.co.kr/view/AKR20261211019100051?input=1195m
+- [주간 기업동향] 최태원 SK그룹 회장, 대구와 AX 인재 양성 협력 外 (banronbodo.com) https://www.banronbodo.com/news/articleView.html?idxno=33523
+- [GAM]일라이 릴리 '삼중 호재' ① 젭바운드 앞지른 차기 비만약 승전보 (newspim.com) https://www.newspim.com/news/view/20261210001101
+- 동대문구, 복지 부·행안부 ‘그냥드림’ 평가 서울 유일 S등급…특별교... (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065567439213166
+- 금리·공사비·공급난 '3중고'···2027년 건설 부동산 '회복의 갈림길' (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2502556
+- [글로벌 마켓시황] 3대 지수 3% 안팎 급락…데이터센터 투자에 제동 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008887852&plink=ORI&cooper=NAVER
+- 치솟는 주담대 금리 , 아파트 입주 전망 '뚝' [1분 브리프] (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121107082362138

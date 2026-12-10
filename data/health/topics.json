@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:10:49.459064+09:00",
+ "updated": "2026-12-11T08:08:37.902619+09:00",
  "topics": [
   {
    "name": "독감",
@@ -208,6 +208,49 @@
    ]
   },
   {
+   "name": "커피",
+   "kind": "식품·제철",
+   "count": 13,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "효능",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "20kg 뺀 소유 “운동 중 커피 말고 물”…운동 전 카페인, 정말 효과 있...",
+     "link": "https://www.donga.com/news/Health/article/all/20261210/135177443/2",
+     "t": "2026-12-11T07:30:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "튀기고 볶고…감자튀김·커피 속 ‘이 성분’ 고혈압 위험 높인다",
+     "link": "https://www.nongmin.com/article/20261209500137",
+     "t": "2026-12-10T19:10:00+09:00",
+     "by": "nongmin.com"
+    },
+    {
+     "title": "커피와 함께 섭취해 단백질 보충하는 7가지 ‘이것’은?",
+     "link": "https://biz.heraldcorp.com/article/10965506?ref=naver",
+     "t": "2026-12-10T13:06:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "아침 커피에 단백질 더하면 근육 건강까지 챙긴다",
+     "link": "http://www.whosaeng.com/176064",
+     "t": "2026-12-10T09:26:00+09:00",
+     "by": "whosaeng.com"
+    },
+    {
+     "title": "아침에 커피 한 잔 시켜놓고, 건강 요인을 따져보니…몇가지 섞어보니 ...",
+     "link": "https://sports.khan.co.kr/article/202612100919003?pt=nv",
+     "t": "2026-12-10T09:20:00+09:00",
+     "by": "sports.khan.co.kr"
+    }
+   ]
+  },
+  {
    "name": "폐암",
    "kind": "질환·증상",
    "count": 13,
@@ -249,56 +292,20 @@
    ]
   },
   {
-   "name": "커피",
-   "kind": "식품·제철",
-   "count": 12,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "튀기고 볶고…감자튀김·커피 속 ‘이 성분’ 고혈압 위험 높인다",
-     "link": "https://www.nongmin.com/article/20261209500137",
-     "t": "2026-12-10T19:10:00+09:00",
-     "by": "nongmin.com"
-    },
-    {
-     "title": "커피와 함께 섭취해 단백질 보충하는 7가지 ‘이것’은?",
-     "link": "https://biz.heraldcorp.com/article/10965506?ref=naver",
-     "t": "2026-12-10T13:06:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "아침 커피에 단백질 더하면 근육 건강까지 챙긴다",
-     "link": "http://www.whosaeng.com/176064",
-     "t": "2026-12-10T09:26:00+09:00",
-     "by": "whosaeng.com"
-    },
-    {
-     "title": "아침에 커피 한 잔 시켜놓고, 건강 요인을 따져보니…몇가지 섞어보니 ...",
-     "link": "https://sports.khan.co.kr/article/202612100919003?pt=nv",
-     "t": "2026-12-10T09:20:00+09:00",
-     "by": "sports.khan.co.kr"
-    },
-    {
-     "title": "“고혈압 생길라”… 감자튀김 말고도 조심해야 할 ‘커피 속 아크릴아...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902677.html",
-     "t": "2026-12-09T17:28:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 12,
+   "count": 13,
    "angles": [
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "관절도 지키고 혈압도 낮추고…고혈압에 좋은 운동 은 [출근길인터뷰]",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261211080250TiR",
+     "t": "2026-12-11T08:04:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
     {
      "title": "[노벨드럭] 세계 첫 선택적 ASI 고 혈압 약 '박스펜디'",
      "link": "https://www.dailypharm.com/user/news/345609?REFERER=NP",
@@ -322,12 +329,88 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630646",
      "t": "2026-12-10T09:14:00+09:00",
      "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "관절도 지키고 혈압도 낮추고…고혈압에 좋은 운동 은 [출근길인터뷰]",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261211080250TiR",
+     "t": "2026-12-11T08:04:00+09:00",
+     "by": "yonhapnewstv.co.kr"
     },
     {
-     "title": "혈압은 어디서 재느냐에 따라 달라진다… 진짜 내 혈압 확인하는 법",
-     "link": "https://www.kukinews.com/article/view/kuk202612100002?mtm_campaign=naver",
-     "t": "2026-12-10T06:02:00+09:00",
-     "by": "kukinews.com"
+     "title": "튀기고 볶고…감자튀김·커피 속 ‘이 성분’ 고혈압 위험 높인다",
+     "link": "https://www.nongmin.com/article/20261209500137",
+     "t": "2026-12-10T19:10:00+09:00",
+     "by": "nongmin.com"
+    },
+    {
+     "title": "“왜, 당뇨병과 고혈압이 동시에”… 국에 밥 말아 먹는 식습관은?",
+     "link": "https://kormedi.com/?p=2922556",
+     "t": "2026-12-10T19:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "[롱제비티] 고혈압 예방용 '대시' 식단 콩팥 환자 먹였더니···몸속 '필...",
+     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262166",
+     "t": "2026-12-10T16:26:00+09:00",
+     "by": "womaneconomy.co.kr"
+    },
+    {
+     "title": "“고혈압 생길라”… 감자튀김 말고도 조심해야 할 ‘커피 속 아크릴아...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902677.html",
+     "t": "2026-12-09T17:28:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 9,
+   "angles": [
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "테이크핏, '액상 단백질 3년째 1위' 기념 1+1 이벤트",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=788928",
+     "t": "2026-12-11T07:48:00+09:00",
+     "by": "slist.kr"
+    },
+    {
+     "title": "사노피와 빅딜 아델, 이번엔 노화 단백질 ‘β2M’ 공략…알츠하이머병...",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336471",
+     "t": "2026-12-11T06:02:00+09:00",
+     "by": "yakup.com"
+    },
+    {
+     "title": "커피와 함께 섭취해 단백질 보충하는 7가지 ‘이것’은?",
+     "link": "https://biz.heraldcorp.com/article/10965506?ref=naver",
+     "t": "2026-12-10T13:06:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "5060은 ‘간헐적 단식’ 하면 안 된다?…의사가 강조한 '단백질 스위치...",
+     "link": "https://kormedi.com/?p=2922189",
+     "t": "2026-12-10T13:05:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "“근육 지키려고 단백질만 챙겨 먹었는데?”…뼈 건강에 도 좋은 음식 궁...",
+     "link": "https://kormedi.com/?p=2920909",
+     "t": "2026-12-10T12:04:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },
@@ -368,88 +451,6 @@
      "link": "https://jejumbc.com/NewsArticle/877746",
      "t": "2026-12-08T20:58:00+09:00",
      "by": "jejumbc.com"
-    }
-   ]
-  },
-  {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "튀기고 볶고…감자튀김·커피 속 ‘이 성분’ 고혈압 위험 높인다",
-     "link": "https://www.nongmin.com/article/20261209500137",
-     "t": "2026-12-10T19:10:00+09:00",
-     "by": "nongmin.com"
-    },
-    {
-     "title": "“왜, 당뇨병과 고혈압이 동시에”… 국에 밥 말아 먹는 식습관은?",
-     "link": "https://kormedi.com/?p=2922556",
-     "t": "2026-12-10T19:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "[롱제비티] 고혈압 예방용 '대시' 식단 콩팥 환자 먹였더니···몸속 '필...",
-     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262166",
-     "t": "2026-12-10T16:26:00+09:00",
-     "by": "womaneconomy.co.kr"
-    },
-    {
-     "title": "“고혈압 생길라”… 감자튀김 말고도 조심해야 할 ‘커피 속 아크릴아...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902677.html",
-     "t": "2026-12-09T17:28:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "감자튀김·커피 속 '이것', 고혈압 위험 높인다?…습관처럼 먹었다면 주...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71161",
-     "t": "2026-12-08T20:30:00+09:00",
-     "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 8,
-   "angles": [
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "사노피와 빅딜 아델, 이번엔 노화 단백질 ‘β2M’ 공략…알츠하이머병...",
-     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336471",
-     "t": "2026-12-11T06:02:00+09:00",
-     "by": "yakup.com"
-    },
-    {
-     "title": "커피와 함께 섭취해 단백질 보충하는 7가지 ‘이것’은?",
-     "link": "https://biz.heraldcorp.com/article/10965506?ref=naver",
-     "t": "2026-12-10T13:06:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "5060은 ‘간헐적 단식’ 하면 안 된다?…의사가 강조한 '단백질 스위치...",
-     "link": "https://kormedi.com/?p=2922189",
-     "t": "2026-12-10T13:05:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“근육 지키려고 단백질만 챙겨 먹었는데?”…뼈 건강에 도 좋은 음식 궁...",
-     "link": "https://kormedi.com/?p=2920909",
-     "t": "2026-12-10T12:04:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "아침 커피에 단백질 더하면 근육 건강까지 챙긴다",
-     "link": "http://www.whosaeng.com/176064",
-     "t": "2026-12-10T09:26:00+09:00",
-     "by": "whosaeng.com"
     }
    ]
   },

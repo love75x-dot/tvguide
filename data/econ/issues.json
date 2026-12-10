@@ -1,11 +1,23 @@
 {
- "updated": "2026-12-11T04:08:31.019990+09:00",
+ "updated": "2026-12-11T05:10:43.421199+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
-   "count": 34,
+   "count": 36,
    "pinned": true,
    "items": [
+    {
+     "title": "GTX-D 추진 가시화… GS·대우 등 대형사 참여 검토 본격화",
+     "link": "https://news.mtn.co.kr/article/2026121017475374480",
+     "t": "2026-12-11T05:02:00+09:00",
+     "by": "mtn.co.kr"
+    },
+    {
+     "title": "오산, 철도 -하천에 막힌 도로 뚫는다",
+     "link": "https://www.donga.com/news/Society/article/all/20261211/135180825/2",
+     "t": "2026-12-11T04:33:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "[패트롤] 인천시-인천시의회-인천시교육청-인천교통공사-인천도시공사",
      "link": "https://www.ekn.kr/web/view.php?key=20261211029161770",
@@ -41,26 +53,38 @@
      "link": "http://www.gjdream.com/news/articleView.html?idxno=675061",
      "t": "2026-12-11T00:00:00+09:00",
      "by": "gjdream.com"
-    },
-    {
-     "title": "[전남광주통합특별시] 1조원대 제2우주센터 고흥 유치… 광역 자원회수시...",
-     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2411109",
-     "t": "2026-12-10T23:58:00+09:00",
-     "by": "webeconomy.co.kr"
-    },
-    {
-     "title": "[사천시] 우주항공산업 성장 기반 확충 …체류형 관광·농업·교통·복지...",
-     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2411281",
-     "t": "2026-12-10T23:42:00+09:00",
-     "by": "webeconomy.co.kr"
     }
    ]
   },
   {
    "name": "부동산 호재",
-   "count": 23,
+   "count": 27,
    "pinned": true,
    "items": [
+    {
+     "title": "미분양 매입확약 민간택지로 확대…착공 속도는 '사업성'에 달렸다",
+     "link": "https://www.news1.kr/realestate/general/6383096",
+     "t": "2026-12-11T05:10:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "‘삼송역 역세권’ 고양 동산취락지구 개발 본격 추진",
+     "link": "https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/11/20261211019007?wlog_tag3=naver",
+     "t": "2026-12-11T05:03:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "60억 찍었던 압구정이 38억…강남 재건축 집값 30% 빠졌다",
+     "link": "https://www.newsis.com/view/NISX20261210_0003904106",
+     "t": "2026-12-11T05:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "광주신세계, 광천터미널 신관 2027년 초 착공 목표",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=419921",
+     "t": "2026-12-11T04:26:00+09:00",
+     "by": "vegannews.co.kr"
+    },
     {
      "title": "강릉시 '재정부담'에 재개발 해법 막막",
      "link": "https://www.kado.net/news/articleView.html?idxno=2090680",
@@ -84,30 +108,6 @@
      "link": "http://www.gnmaeil.com/news/articleView.html?idxno=600750",
      "t": "2026-12-10T23:26:00+09:00",
      "by": "gnmaeil.com"
-    },
-    {
-     "title": "우리자산신탁, 중동 한아름마을 재건축 예비사업시행자 신청",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3778780",
-     "t": "2026-12-10T23:02:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "우리자산신탁, 부천 한아름마을 재건축 예비사업시행자 신청",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612102236276556204ead0791_12",
-     "t": "2026-12-10T22:40:00+09:00",
-     "by": "lawissue.co.kr"
-    },
-    {
-     "title": "경북체육회, 경산에서 도청 신도시 로 이전해 업무 시작",
-     "link": "http://andongmbc.co.kr/adboard/NewsView86192",
-     "t": "2026-12-10T22:04:00+09:00",
-     "by": "andongmbc.co.kr"
-    },
-    {
-     "title": "주택공급 통합지원센터 11일 출범… 재개발 지원팀 서울 5·경기·인천 3권...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851216",
-     "t": "2026-12-10T21:58:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },
@@ -168,9 +168,33 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 25,
+   "count": 24,
    "pinned": true,
    "items": [
+    {
+     "title": "비자로 데려오고, 집과 학교가 붙잡는다⋯글로벌 인재 쟁탈전 [연봉 1억...",
+     "link": "https://www.etoday.co.kr/news/view/2659590",
+     "t": "2026-12-11T05:02:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "서울서 누리던 생활, 싱가포르에선 연 1938만원 더 든다 [연봉 1억 김대...",
+     "link": "https://www.etoday.co.kr/news/view/2659588",
+     "t": "2026-12-11T05:02:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "뉴욕서 연봉 1억 빠듯하지만…현지 보수 반영하니 달랐다 [연봉 1억 김대...",
+     "link": "https://www.etoday.co.kr/news/view/2659585",
+     "t": "2026-12-11T05:02:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "세금 떼니 월 238만원 차이⋯두바이 833만원 vs 도쿄 595만원 [연봉 1억 ...",
+     "link": "https://www.etoday.co.kr/news/view/2659581",
+     "t": "2026-12-11T05:00:00+09:00",
+     "by": "etoday.co.kr"
+    },
     {
      "title": "10년 동안 게임만 한 부부…장인이 준 생활비 100만원으로 버텼다",
      "link": "https://www.mt.co.kr/entertainment/2026/12/11/2026121103092649161",
@@ -194,66 +218,78 @@
      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074954",
      "t": "2026-12-11T00:04:00+09:00",
      "by": "ksilbo.co.kr"
-    },
-    {
-     "title": "[사설]고물가에 공공요금 줄인상, 주름 잡힌 서민 가계",
-     "link": "https://www.kwnews.co.kr/article/20261210500082",
-     "t": "2026-12-11T00:03:00+09:00",
-     "by": "kwnews.co.kr"
-    },
-    {
-     "title": "상반기 근로장려금, 실제 수령액은?",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635177",
-     "t": "2026-12-11T00:00:00+09:00",
-     "by": "cbci.co.kr"
-    },
-    {
-     "title": "미국 11월 소비자물가 3.7% 상승…근원 CPI 2.9%로 인플레이션 부담 지속",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851236",
-     "t": "2026-12-10T23:56:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "유가 하락에 한숨 돌린 美 물가…전월 대비 0.1% 하락",
-     "link": "https://www.ajunews.com/view/20261210230743563",
-     "t": "2026-12-10T23:16:00+09:00",
-     "by": "ajunews.com"
     }
    ]
   },
   {
    "name": "금리",
-   "count": 29,
+   "count": 33,
    "items": [
     {
-     "title": "[사설]고 금리 충격파, 금융 안전망 점검할 때",
-     "link": "https://www.mt.co.kr/opinion/2026/12/11/2026121016035972413",
-     "t": "2026-12-11T04:00:00+09:00",
-     "by": "mt.co.kr"
+     "title": "연준 또 금리 올렸다…솔라나 고점서 80% 날아갔다",
+     "link": "http://coinreaders.com/277808",
+     "t": "2026-12-11T05:10:00+09:00",
+     "by": "coinreaders.com"
     },
     {
-     "title": "모기지 금리 7.35%로 상승…주택 구입 대출 신청 18% 급감",
-     "link": "https://www.koreadaily.com/article/20261210104254871",
-     "t": "2026-12-11T03:44:00+09:00",
-     "by": "koreadaily.com"
+     "title": "미국 고용시장 버티기에 금리 인하 멀어지나…KB금융·통신주 주목",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513167",
+     "t": "2026-12-11T05:10:00+09:00",
+     "by": "pinpointnews.co.kr"
     },
     {
-     "title": "모건스탠리·바클레이스, 내년 美 금리 인상 전망 상향",
-     "link": "https://www.g-enews.com/view.php?ud=2026121021144340179a1f309431_1",
-     "t": "2026-12-11T03:02:00+09:00",
+     "title": "[사설] 미 금리 또 올렸다...한국도 고금리 장기전 대비해야",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01223446645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-11T05:02:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "미 금리 4%대 ‘긴축의 시대’… 한은 가계빚 관리 ‘딜레마’",
+     "link": "https://www.seoul.co.kr/news/economy/2026/12/11/20261211008005?wlog_tag3=naver",
+     "t": "2026-12-11T05:02:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "트럼프 \"연준 금리 정책은 미친 짓…주식 끌어내려\"",
+     "link": "https://www.newspim.com/news/view/20261211000017",
+     "t": "2026-12-11T04:54:00+09:00",
+     "by": "newspim.com"
+    }
+   ]
+  },
+  {
+   "name": "추가 긴축",
+   "count": 9,
+   "items": [
+    {
+     "title": "뉴욕증시, 추가 긴축·AI 투자 불안에 장중 2%대 하락",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612110459345614",
+     "t": "2026-12-11T04:59:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "뉴욕증시, 추가 긴축·AI 투자 불안에 장중 2%대 급락",
+     "link": "https://www.yna.co.kr/view/AKR20261211006300072?input=1195m",
+     "t": "2026-12-11T04:41:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "미국 11월 CPI, 유가 진정에 하락…추가 긴축 가능성 여전",
+     "link": "https://www.bloter.net/news/articleView.html?idxno=681042",
+     "t": "2026-12-11T02:05:00+09:00",
+     "by": "bloter.net"
+    },
+    {
+     "title": "美 근원 CPI 상승률 6개월 만에 최고…추가 긴축 가능성 여전(종합)",
+     "link": "https://view.asiae.co.kr/article/2026121101571388445",
+     "t": "2026-12-11T01:57:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "국제 금값, 연준 추가 긴축에 1.8% 하락…은 4.2%↓",
+     "link": "https://www.g-enews.com/view.php?ud=2026121019044027629a1f309431_1",
+     "t": "2026-12-11T01:02:00+09:00",
      "by": "g-enews.com"
-    },
-    {
-     "title": "트럼프, 연준 금리 인상에 \"실망…워시, 이사회와 맞서야\"",
-     "link": "https://www.fnnews.com/news/202612110027580900",
-     "t": "2026-12-11T00:52:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "美연준, 금리 0.25%p 인상… 워시 “동시다발 긴축 시대”",
-     "link": "https://www.chosun.com/economy/economy_general/2026/12/11/MWQ5FL4DH5BE3FQUQ55ULUH46Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-11T00:32:00+09:00",
-     "by": "chosun.com"
     }
    ]
   },
@@ -294,81 +330,15 @@
    ]
   },
   {
-   "name": "아파트",
-   "count": 14,
-   "items": [
-    {
-     "title": "서울 아파트 매매가 96주 만에 하락…주택공급 촉진 이어간다",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3778868",
-     "t": "2026-12-11T03:08:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "서울 아파트 시장 '찬바람'... 전세 는 96주째 상승 행진",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612110037004373",
-     "t": "2026-12-11T00:37:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "서울 아파트 값 2주 연속 하락… 전셋값은 오름 폭 커져",
-     "link": "https://www.chosun.com/economy/real_estate/2026/12/11/A7T2KV76PNFDZCTZSGUKJUYJAQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-11T00:32:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "14년래 최고 금리 에 아파트 입주전망 급락",
-     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074955",
-     "t": "2026-12-11T00:04:00+09:00",
-     "by": "ksilbo.co.kr"
-    },
-    {
-     "title": "강원 아파트 입주율 45.3%로 뚝…전국 권역 중 최저",
-     "link": "https://www.kwnews.co.kr/article/20261210501717",
-     "t": "2026-12-11T00:02:00+09:00",
-     "by": "kwnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "추가 긴축",
-   "count": 7,
-   "items": [
-    {
-     "title": "미국 11월 CPI, 유가 진정에 하락…추가 긴축 가능성 여전",
-     "link": "https://www.bloter.net/news/articleView.html?idxno=681042",
-     "t": "2026-12-11T02:05:00+09:00",
-     "by": "bloter.net"
-    },
-    {
-     "title": "美 근원 CPI 상승률 6개월 만에 최고…추가 긴축 가능성 여전(종합)",
-     "link": "https://view.asiae.co.kr/article/2026121101571388445",
-     "t": "2026-12-11T01:57:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "국제 금값, 연준 추가 긴축에 1.8% 하락…은 4.2%↓",
-     "link": "https://www.g-enews.com/view.php?ud=2026121019044027629a1f309431_1",
-     "t": "2026-12-11T01:02:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "뉴욕증시, 美 물가 3.7% 상승에 일제히 하락… 추가 긴축 우려",
-     "link": "https://biz.chosun.com/international/international_economy/2026/12/11/7BF3XBH4NBFSRJNK6OQXB36GLY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-11T00:53:00+09:00",
-     "by": "biz.chosun.com"
-    },
-    {
-     "title": "[뉴욕증시]美 CPI 여전히 3%대에 추가 긴축 우려…일제히 하락세",
-     "link": "https://view.asiae.co.kr/article/2026121100253471549",
-     "t": "2026-12-11T00:25:00+09:00",
-     "by": "view.asiae.co.kr"
-    }
-   ]
-  },
-  {
    "name": "조정 국면",
-   "count": 7,
+   "count": 8,
    "items": [
+    {
+     "title": "李대통령 \"우리 주식시장 이제 조정 국면...선진 시장 환경 조성할 것\"",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209653",
+     "t": "2026-12-11T04:08:00+09:00",
+     "by": "tfmedia.co.kr"
+    },
     {
      "title": "[사진] 대통령 “ 코스피 급격히 올라, 이제 조정 국면”",
      "link": "https://www.joongang.co.kr/article/25486591",
@@ -392,48 +362,78 @@
      "link": "https://vop.co.kr/A00001697985.html",
      "t": "2026-12-10T22:38:00+09:00",
      "by": "vop.co.kr"
-    },
-    {
-     "title": "李대통령 \"주식시장, 이제 조정 국면…'고평가' 만드는 게 목표\"",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093883",
-     "t": "2026-12-10T22:34:00+09:00",
-     "by": "shinailbo.co.kr"
     }
    ]
   },
   {
-   "name": "국민연금",
-   "count": 11,
+   "name": "증시",
+   "count": 14,
    "items": [
     {
-     "title": "‘월 60만원 버는데 국민연금 9만원’ 논란…정은경 “월 보험료 5만7천...",
-     "link": "https://www.kyeonggi.com/article/20261210580688",
-     "t": "2026-12-10T23:22:00+09:00",
-     "by": "kyeonggi.com"
+     "title": "李 \"가슴이 콱 막힌다\"…증시·가계 빚·관세 담판에 털어놓은 속내 [청...",
+     "link": "https://view.asiae.co.kr/article/2026121021285314664",
+     "t": "2026-12-11T05:01:00+09:00",
+     "by": "view.asiae.co.kr"
     },
     {
-     "title": "아르바이트비 60만 원에 국민연금 보험료 9만 원?...\"사실 아냐\"",
-     "link": "https://www.ytn.co.kr/_ln/0103_202612102239270265",
-     "t": "2026-12-10T22:39:00+09:00",
-     "by": "ytn.co.kr"
+     "title": "트럼프 \"연준 금리 정책 제정신 아냐…증시 2.3조 달러 날려\"",
+     "link": "https://www.news1.kr/world/usa-canada/6383321",
+     "t": "2026-12-11T04:43:00+09:00",
+     "by": "news1.kr"
     },
     {
-     "title": "“알바비 60만원인데 국민연금 9만원?”…난리난 사연, 사실은",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04667446645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-10T21:58:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "트럼프 \"연준 금리 정책 미쳤다…증시 1천500포인트 끌어내려\"",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449072",
+     "t": "2026-12-11T04:32:00+09:00",
+     "by": "einfomax.co.kr"
     },
     {
-     "title": "“알바로 월 60만원 버는데 국민연금 9만원 내라고?”…복지부 장관까지...",
-     "link": "https://www.etnews.com/20261210000555",
-     "t": "2026-12-10T21:53:00+09:00",
-     "by": "etnews.com"
+     "title": "이 대통령, 증시 하락에 “저도 가슴 콱 막혀…산 높으면 골 깊어 조정...",
+     "link": "https://weekly.khan.co.kr/article/202612110348001",
+     "t": "2026-12-11T03:48:00+09:00",
+     "by": "weekly.khan.co.kr"
     },
     {
-     "title": "국민연금 , 기준소득 60만 원이면 보험료 5만 7,000원…근로자 몫 2만 8,5...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851208",
-     "t": "2026-12-10T21:50:00+09:00",
-     "by": "jemin.com"
+     "title": "증시 ‘버팀목’ 하이닉스 자사주 매입, 이르면 다음 주 끝나",
+     "link": "https://www.chosun.com/economy/money/2026/12/11/S6SZQNIG2BCEFESNLHLOVBEO2M/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-11T00:36:00+09:00",
+     "by": "chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "CPI",
+   "count": 14,
+   "items": [
+    {
+     "title": "美 CPI 하락에…해셋 백악관 위원장 \"환상적 수치\"",
+     "link": "https://biz.sbs.co.kr/article_hub/20000352089?division=NAVER",
+     "t": "2026-12-11T04:58:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
+    {
+     "title": "11월 CPI가 주식 무너뜨린 까닭…'연준 풋' 기대 꺾은 2018년 데자뷔",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449070",
+     "t": "2026-12-11T04:18:00+09:00",
+     "by": "einfomax.co.kr"
+    },
+    {
+     "title": "근원 CPI 2.9%, 1년여 만에 가장 빨라…비트코인 4만 7,660달러로 밀렸다",
+     "link": "https://www.wikitree.co.kr/articles/1182278",
+     "t": "2026-12-11T04:12:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "해싯 백악관 위원장 \"11월 CPI는 환상적 수치…6개월 연율 1.9%\"",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449068",
+     "t": "2026-12-11T03:30:00+09:00",
+     "by": "einfomax.co.kr"
+    },
+    {
+     "title": "미국 11월 CPI, 유가 진정에 하락…추가 긴축 가능성 여전",
+     "link": "https://www.bloter.net/news/articleView.html?idxno=681042",
+     "t": "2026-12-11T02:05:00+09:00",
+     "by": "bloter.net"
     }
    ]
   }

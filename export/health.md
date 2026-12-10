@@ -1,8 +1,8 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-11 04:08 (한국 시간)
+갱신: 2026-12-11 05:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 24건) · 많이 다룬 방향: 에 좋은, 부작용, 먹는 법, 효능
-- **혈당** (질환·증상, 기사 23건) · 많이 다룬 방향: 부작용, 먹는 법, 효능
+- **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 부작용, 먹는 법, 효능
 - **유산균** (영양제, 기사 22건)
 - **지방간** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용
 - **치매** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
@@ -18,6 +18,13 @@
 - **콜레스테롤** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 에 좋은
 
 ## 최근 24시간 건강 소식
+- 건선은 만성 염증질환…“피부 넘어 관절과 심뇌혈관까지 위협” [건강... (hani.co.kr) https://www.hani.co.kr/arti/hanihealth/medical/1291537.html
+- 김치찌개에 라면사리, 밥까지 말았더니… 혈당 만 문제 아니었다 (segye.com) https://www.segye.com/newsView/20261211501113?OutUrl=naver
+- “인공 감미료·보존제 첨가땐 초가공식품”…美 정부 차원 첫 공식 정... (nongmin.com) https://www.nongmin.com/article/20261209500535
+- “혈관 건강 지키는 밥”… 흰쌀밥에 ‘오독오독 톳’ 올려라 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/10/2026121002808.html
+- 한번 맞고 효과 쭉…국내 바이오, 장기지속형 주사제 기술 '각축' (etoday.co.kr) https://www.etoday.co.kr/news/view/2658221
+- 같은 초가공식품인데… 요거트 먹으면 ‘느리게’ 늙고 소시지 먹으면 ... (donga.com) https://www.donga.com/news/Health/article/all/20261211/135180005/2
+- [인하대병원 메디 스토리]전립선암 로봇수술, 요실금 후유증 줄여 (donga.com) https://www.donga.com/news/Health/article/all/20261210/135179475/2
 - “딸 크는 모습 보고 싶어서” 34kg 빼고 암 이겨낸 54세 남성… 비결은... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/10/2026121002700.html
 - “다들 러닝 하길래 매일 5km 뛰었는데…오히려 건강에 안 좋다고요?” (sedaily.com) https://www.sedaily.com/article/20125446?ref=naver
 - “응급의학과 교수가 안 먹는 음식”… 혈당 급격히 뛰게 하는 ‘빵·떡... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/10/2026121002800.html
@@ -41,10 +48,3 @@
 - [대구신용보증재단상] ㈜에이팜 건강 - 비타민 D3 체내 흡수율 개선 특허... (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=568069
 - 나도 모르게 신체 노화 빨라진다?…주의해야 할 음식 3가지 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512171
 - 일산백병원 이승환 교수팀, 뇌파·맥파 5분 측정해 정신 건강 질환 환자 ... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216145
-- 6개 신도시와 5철시대...10조투자유치 시너지 효과 로 하남 대변화 기대 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=891788
-- 남구보건소, AI·대면 결합한 어르신 건강 관리 성과 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=633048
-- 충주시, '26년 충북도 통합건강증진사업 성과대회 최우수 기관 선정 (breaknews.com) http://www.breaknews.com/1258831
-- 음성군보건소, '26 충북도 통합건강증진사업 우수기관 선정… 맞춤형 건... (breaknews.com) http://www.breaknews.com/1258820
-- 증평군정신건강복지센터, 중증정신 질환 자·자살위험군 사회적 소외감 완... (breaknews.com) http://www.breaknews.com/1258801
-- 잦은 비에 흐린 겨울 날씨, ‘비타민D 결핍·수면 불균형’ 주의해야 (breaknews.com) http://www.breaknews.com/1258834
-- 국민 24만5000명 참여한 건강연구 25년…한국인 맞춤형 질병 예방 추진 (newscammp.co.kr) https://www.newscammp.co.kr/news/articleView.html?idxno=7425

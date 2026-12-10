@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-11 04:08 (한국 시간)
+갱신: 2026-12-11 05:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 368건) · 많이 다룬 방향: 주의, 절약
+- **김장** (계절 살림, 기사 370건) · 많이 다룬 방향: 주의, 절약
 - **난방** (계절 살림, 기사 44건) · 많이 다룬 방향: 추천, 절약
 - **곰팡이** (청소·세탁, 기사 32건) · 많이 다룬 방향: 주의, 추천
 - **보일러** (계절 살림, 기사 16건)
@@ -33,6 +33,9 @@
 - 할인행사: 쓱데이(~2027-02-19), 블프, 십일절, 넾다세일, 코세페, 빅스마일
 
 ## 최근 리빙 소식
+- 고령농민·취약계층 찾아 이불세탁·청소 봉사 (nongmin.com) https://www.nongmin.com/article/20261209500498
+- 울산 중울산농협, ‘백미· 김장 김치 나눔 축제’ 성황 (nongmin.com) https://www.nongmin.com/article/20261209500506
+- 양주 백석농협, 김장 김치 나누며 이웃사랑 실천 (nongmin.com) https://www.nongmin.com/article/20261209500566
 - 美 가계 연말 최대 부담은 선물값 아닌 난방 비 (g-enews.com) https://www.g-enews.com/view.php?ud=202612102241185829a1f309431_1
 - 광산구 월곡1동, 돌봄 이웃에 김장 나눔 (kfenews.co.kr) https://www.kfenews.co.kr/news/articleView.html?idxno=669785
 - 한국교통안전공단, 김천지역 취약계층에 동절기 에너지복지 지원 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=731548
@@ -50,6 +53,3 @@
 - 한국마사회 영남지역본부, '사랑의 김장 나누기' (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600730
 - 남해 창선면 새마을회, 김장 김치 1500포기 나눔 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600735
 - 한국교통안전공단, 김천 취약계층 겨울철 난방 지원 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612102301377804204ead0791_12
-- 영천시, 경북 22개 시·군 중 에너지 정책 '최우수' (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=150242
-- 울산둥지로타리클럽, 김장 김치 나눔 (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=396781
-- 한전 등 에너지공기업 10곳, 중소·중견기업에 기술 123건 무상 이전 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7198366

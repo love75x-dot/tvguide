@@ -1,50 +1,51 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-11 04:08 (한국 시간)
+갱신: 2026-12-11 05:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 34곳)
+1. **도로·교통·철도 호재** (언론사 36곳)
+   - GTX-D 추진 가시화… GS·대우 등 대형사 참여 검토 본격화 https://news.mtn.co.kr/article/2026121017475374480
+   - 오산, 철도 -하천에 막힌 도로 뚫는다 https://www.donga.com/news/Society/article/all/20261211/135180825/2
    - [패트롤] 인천시-인천시의회-인천시교육청-인천교통공사-인천도시공사 https://www.ekn.kr/web/view.php?key=20261211029161770
-   - 복기왕 의원, '읍내리지내 입체교차로' 정식 개통 환영 https://www.newstnt.com/news/articleView.html?idxno=733603
-   - 복기왕 의원 "국토부·대전청과 공정 점검... 개통 이 끝 아닌 새 출발점... https://www.ngonews.kr/news/articleView.html?idxno=245710
-2. **부동산 호재** (언론사 23곳)
-   - 강릉시 '재정부담'에 재개발 해법 막막 https://www.kado.net/news/articleView.html?idxno=2090680
-   - 김정애 서울시의원 "정비사업 시민교육 확대해야"…예산 감액 속 홍보 ... https://www.fntoday.co.kr/news/articleView.html?idxno=405908
-   - 경북체육회, 안동 도청 신도시 시대 연다…신축 회관서 10일부터 업무 https://www.pressian.com/pages/articles/2026121022240210172?utm_source=naver&utm_medium=search
+2. **부동산 호재** (언론사 27곳)
+   - 미분양 매입확약 민간택지로 확대…착공 속도는 '사업성'에 달렸다 https://www.news1.kr/realestate/general/6383096
+   - ‘삼송역 역세권’ 고양 동산취락지구 개발 본격 추진 https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/11/20261211019007?wlog_tag3=naver
+   - 60억 찍었던 압구정이 38억…강남 재건축 집값 30% 빠졌다 https://www.newsis.com/view/NISX20261210_0003904106
 3. **정책브리핑** (언론사 38곳)
    - 국가무형유산 '경주교동법주' 최경 보유자 별세 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793277&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
    - 산림항공본부, 규제합리화 현장지원센터 운영 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793235&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
    - 범부처가 힘을 모아 K-이니셔티브 확산을 수출·수주 성과로 이어나간다 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793231&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 25곳)
-   - 10년 동안 게임만 한 부부…장인이 준 생활비 100만원으로 버텼다 https://www.mt.co.kr/entertainment/2026/12/11/2026121103092649161
-   - 풀타임 근로자 절반, 기본 생활비도 감당 못 해 https://www.koreadaily.com/article/20261210104244866
-   - 젠슨 황, 불륜→'연봉 1320원' 충격 근황..."2500억 주식보상도 박탈" https://www.mt.co.kr/world/2026/12/11/2026121019442426664
-5. **금리** (언론사 29곳)
-   - [사설]고 금리 충격파, 금융 안전망 점검할 때 https://www.mt.co.kr/opinion/2026/12/11/2026121016035972413
-   - 모기지 금리 7.35%로 상승…주택 구입 대출 신청 18% 급감 https://www.koreadaily.com/article/20261210104254871
-   - 모건스탠리·바클레이스, 내년 美 금리 인상 전망 상향 https://www.g-enews.com/view.php?ud=2026121021144340179a1f309431_1
-6. **물가** (언론사 17곳)
+4. **월급·생활 속 경제** (언론사 24곳)
+   - 비자로 데려오고, 집과 학교가 붙잡는다⋯글로벌 인재 쟁탈전 [연봉 1억... https://www.etoday.co.kr/news/view/2659590
+   - 서울서 누리던 생활, 싱가포르에선 연 1938만원 더 든다 [연봉 1억 김대... https://www.etoday.co.kr/news/view/2659588
+   - 뉴욕서 연봉 1억 빠듯하지만…현지 보수 반영하니 달랐다 [연봉 1억 김대... https://www.etoday.co.kr/news/view/2659585
+5. **금리** (언론사 33곳)
+   - 연준 또 금리 올렸다…솔라나 고점서 80% 날아갔다 http://coinreaders.com/277808
+   - 미국 고용시장 버티기에 금리 인하 멀어지나…KB금융·통신주 주목 https://www.pinpointnews.co.kr/news/articleView.html?idxno=513167
+   - [사설] 미 금리 또 올렸다...한국도 고금리 장기전 대비해야 https://www.edaily.co.kr/News/Read?newsId=01223446645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+6. **추가 긴축** (언론사 9곳)
+   - 뉴욕증시, 추가 긴축·AI 투자 불안에 장중 2%대 하락 https://www.ytn.co.kr/_ln/0104_202612110459345614
+   - 뉴욕증시, 추가 긴축·AI 투자 불안에 장중 2%대 급락 https://www.yna.co.kr/view/AKR20261211006300072?input=1195m
+   - 미국 11월 CPI, 유가 진정에 하락…추가 긴축 가능성 여전 https://www.bloter.net/news/articleView.html?idxno=681042
+7. **물가** (언론사 17곳)
    - 미국 11월 물가 3.7% 상승…기름값 내렸지만 물가 부담 여전 https://news.mtn.co.kr/article/2026121102244698126
    - 뉴욕증시, 美 물가 3.7% 상승에 일제히 하락… 추가 긴축 우려 https://biz.chosun.com/international/international_economy/2026/12/11/7BF3XBH4NBFSRJNK6OQXB36GLY/?utm_source=naver&utm_medium=original&utm_campaign=biz
    - [사설]고 물가 에 공공요금 줄인상, 주름 잡힌 서민 가계 https://www.kwnews.co.kr/article/20261210500082
-7. **아파트** (언론사 14곳)
-   - 서울 아파트 매매가 96주 만에 하락…주택공급 촉진 이어간다 https://www.gukjenews.com/news/articleView.html?idxno=3778868
-   - 서울 아파트 시장 '찬바람'... 전세 는 96주째 상승 행진 https://www.ytn.co.kr/_ln/0102_202612110037004373
-   - 서울 아파트 값 2주 연속 하락… 전셋값은 오름 폭 커져 https://www.chosun.com/economy/real_estate/2026/12/11/A7T2KV76PNFDZCTZSGUKJUYJAQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-8. **추가 긴축** (언론사 7곳)
-   - 미국 11월 CPI, 유가 진정에 하락…추가 긴축 가능성 여전 https://www.bloter.net/news/articleView.html?idxno=681042
-   - 美 근원 CPI 상승률 6개월 만에 최고…추가 긴축 가능성 여전(종합) https://view.asiae.co.kr/article/2026121101571388445
-   - 국제 금값, 연준 추가 긴축에 1.8% 하락…은 4.2%↓ https://www.g-enews.com/view.php?ud=2026121019044027629a1f309431_1
-9. **조정 국면** (언론사 7곳)
+8. **조정 국면** (언론사 8곳)
+   - 李대통령 "우리 주식시장 이제 조정 국면...선진 시장 환경 조성할 것" https://www.tfmedia.co.kr/news/article.html?no=209653
    - [사진] 대통령 “ 코스피 급격히 올라, 이제 조정 국면” https://www.joongang.co.kr/article/25486591
    - 이재명 대통령 "한국 증시 여전히 저평가…지금은 조정 국면" https://www.the-today.com/news/articleView.html?idxno=94915
-   - 李대통령 "韓주식시장 조정 국면…저평가 여전" https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436565
-10. **국민연금** (언론사 11곳)
-   - ‘월 60만원 버는데 국민연금 9만원’ 논란…정은경 “월 보험료 5만7천... https://www.kyeonggi.com/article/20261210580688
-   - 아르바이트비 60만 원에 국민연금 보험료 9만 원?..."사실 아냐" https://www.ytn.co.kr/_ln/0103_202612102239270265
-   - “알바비 60만원인데 국민연금 9만원?”…난리난 사연, 사실은 https://www.edaily.co.kr/News/Read?newsId=04667446645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+9. **증시** (언론사 14곳)
+   - 李 "가슴이 콱 막힌다"…증시·가계 빚·관세 담판에 털어놓은 속내 [청... https://view.asiae.co.kr/article/2026121021285314664
+   - 트럼프 "연준 금리 정책 제정신 아냐…증시 2.3조 달러 날려" https://www.news1.kr/world/usa-canada/6383321
+   - 트럼프 "연준 금리 정책 미쳤다…증시 1천500포인트 끌어내려" https://news.einfomax.co.kr/news/articleView.html?idxno=4449072
+10. **CPI** (언론사 14곳)
+   - 美 CPI 하락에…해셋 백악관 위원장 "환상적 수치" https://biz.sbs.co.kr/article_hub/20000352089?division=NAVER
+   - 11월 CPI가 주식 무너뜨린 까닭…'연준 풋' 기대 꺾은 2018년 데자뷔 https://news.einfomax.co.kr/news/articleView.html?idxno=4449070
+   - 근원 CPI 2.9%, 1년여 만에 가장 빨라…비트코인 4만 7,660달러로 밀렸다 https://www.wikitree.co.kr/articles/1182278
 
 ## 신청 마감 임박
 - 전주시, 공공근로 참여자 85명 모집 (마감 2026-12-31) https://www.pinpointnews.co.kr/news/articleView.html?idxno=512688
 - 한국저작권보호원, 해외 저작권 바우처 32건 지원…권리구제 성과 확대 (마감 2027-02-01) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612100058&t=NN
+- 소득은 역대급인데… ‘인구 방어전’ 나선 참외의 성지 (마감 2027-02-05) https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/11/20261211019002?wlog_tag3=naver
 - 성주군, 설 앞두고 전 군민에 민생 지원금 20만원 지급 (마감 2027-02-05) https://daily.hankooki.com/news/articleView.html?idxno=1434406
 - 성주군, 82억원 풀어 민생경제 지원 (마감 2027-02-05) https://www.joongdo.co.kr/web/view.php?key=20261210010003808
 - 성주, 전 군민에 민생안정 지원금 1인당 20만원 (마감 2027-02-05) https://www.idaegu.co.kr/news/articleView.html?idxno=567894
@@ -52,33 +53,33 @@
 - 성주군, 설 앞두고 전 군민에 민생안정 지원금 20만원 지급 추진 (마감 2027-02-05) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091129277680599
 
 ## 최근 24시간 소식
-- 머니투데이 오프라인 헤드라인-11일 (mt.co.kr) https://www.mt.co.kr/society/2026/12/11/2026121021184112875
-- [허원순의 경제로 세상보기] 다시 고금리 시대,정부·한은 같은 방향 보... (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=890314
-- [사설]고 금리 충격파, 금융 안전망 점검할 때 (mt.co.kr) https://www.mt.co.kr/opinion/2026/12/11/2026121016035972413
-- 美 가계 연말 최대 부담은 선물값 아닌 난방비 (g-enews.com) https://www.g-enews.com/view.php?ud=202612102241185829a1f309431_1
-- [시대의창/서정건] 트럼프 참패 그후… 2년 뒤 美 대선 어디로 (sidae.com) https://www.sidae.com/article/2026121009541048065
-- 한화오션, 4724억원 규모 FSRU 1척 수주 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=419908
-- 의료AI 평가 '하세월'… 기업들은 '발동동' (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/11/2026121019475269877
-- 이 대통령, 증시 하락에 “저도 가슴 콱 막혀…산 높으면 골 깊어 조정... (weekly.khan.co.kr) https://weekly.khan.co.kr/article/202612110348001
-- 모기지 금리 7.35%로 상승…주택 구입 대출 신청 18% 급감 (koreadaily.com) https://www.koreadaily.com/article/20261210104254871
-- 풀타임 근로자 절반, 기본 생활비도 감당 못 해 (koreadaily.com) https://www.koreadaily.com/article/20261210104244866
-- 감사 전하는 연말 팁, 얼마면 될까 (koreadaily.com) https://www.koreadaily.com/article/20261210104214898
-- [기획] 반토막 난 증권주, 내년 반등의 조건 (kfenews.co.kr) https://www.kfenews.co.kr/news/articleView.html?idxno=669771
-- 인도네시아 KB은행, 원·루피아 직거래로 한국발 송금 공략 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121020454349638c1ed9d56c_1
-- 해싯 백악관 위원장 "11월 CPI는 환상적 수치…6개월 연율 1.9%" (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449068
-- 제주 일가족 비극에 울컥했던 이 대통령…"국가가 질 빚을 개인이 졌다... (thescoop.co.kr) https://www.thescoop.co.kr/news/articleView.html?idxno=312614
-- 트럼프에 매 들었다… 美, 석달 만에 '긴축' (mt.co.kr) https://www.mt.co.kr/world/2026/12/11/2026121020145881520
-- 서울 아파트 매매가 96주 만에 하락…주택공급 촉진 이어간다 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3778868
-- 고흥 제2우주센터 확정…국비 1조원대 투입 (kfenews.co.kr) https://www.kfenews.co.kr/news/articleView.html?idxno=669793
-- [사설] 반도체 호황인데 곳간 비어가는 ‘반도체 경기도’ (kyeonggi.com) https://www.kyeonggi.com/article/20261210580648
-- 취업한 딸에게 5000만원 준 아빠…7년 만에 주식 계좌 6.6억 비결 공개 (news1.kr) https://www.news1.kr/society/general-society/6382134
-- 美 국채시장서 커지는 연준의 과잉 긴축 경고음 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121021164986099a1f309431_1
-- 모건스탠리·바클레이스, 내년 美 금리 인상 전망 상향 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121021144340179a1f309431_1
-- 스위스, 美 긴축에도 기준금리 0% 유지 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121022390711859a1f309431_1
-- 유럽증시, 미 연준의 매파적 분위기가 만든 한파로 일제히 하락… 화학... (newspim.com) https://www.newspim.com/news/view/20261211000012
-- 추미애 경기도지사, 대통령에 지방재정 4대 현안 건의 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612100268
-- "국내 자원업계 활성화" 광해광업공단, 내년 민간지원사업에 995억 원 투... (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=731532
-- 인천시, 아동정책 4관왕·'그냥드림'·어업규제 완화 등 잇단 정부 평가... (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=731553
-- 환율은 하락세… 원자재 수입 부담 줄지만 수출 경쟁력 저하 (kmib.co.kr) https://www.kmib.co.kr/article/20261210502385
-- 미국 11월 물가 3.7% 상승…기름값 내렸지만 물가 부담 여전 (mtn.co.kr) https://news.mtn.co.kr/article/2026121102244698126
-- 트럼프 "내년 1월 만료 미중 무역휴전 연장…워시, 이사회와 안 맞서"(종... (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449067
+- "입사 6개월 딱 채우자마자 육아휴직"…하루 3~4시간 자며 버틴 카페 사... (fnnews.com) https://www.fnnews.com/news/202612101623036049
+- 캐나다, 원주민 주도 자연보전에 5년간 2억2000만 캐나다달러 이상 지원 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=419934
+- 미분양 매입확약 민간택지로 확대…착공 속도는 '사업성'에 달렸다 (news1.kr) https://www.news1.kr/realestate/general/6383096
+- 연준 또 금리 올렸다…솔라나 고점서 80% 날아갔다 (coinreaders.com) http://coinreaders.com/277808
+- 미국 고용시장 버티기에 금리 인하 멀어지나…KB금융·통신주 주목 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=513167
+- [글로벌 비즈 브리핑] 엔비디아, 네오클라우드 '돈줄' 경고...관련주 '뚝... (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000352094?division=NAVER
+- 이 대통령 "피스메이커 '정교한 준비'…바둑은 '즉흥'" (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261211050642FZ4
+- 국민성장펀드, AI 보안·핵심광물 등 투자 늘린다 (seoul.co.kr) https://www.seoul.co.kr/news/economy/2026/12/11/20261211031003?wlog_tag3=naver
+- ‘65세 정년’ 셈법… 日은 기업이 선택, 韓은 법정 시간표만 본다 (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2026/12/11/20261211032002?wlog_tag3=naver
+- 주택 인허가·자금 조달 ‘원스톱’…“협상 3개월 단축·30억 절감 효과... (seoul.co.kr) https://www.seoul.co.kr/news/economy/2026/12/11/20261211032006?wlog_tag3=naver
+- 가장자리에서 발을 내딛는 어린이…응답받지 못해도 [.txt] (hani.co.kr) https://www.hani.co.kr/arti/culture/book/1291536.html
+- 젠슨 황 ‘불륜의 대가’는 연봉 1달러 (seoul.co.kr) https://www.seoul.co.kr/news/peoples/2026/12/11/20261211023004?wlog_tag3=naver
+- 소득은 역대급인데… ‘인구 방어전’ 나선 참외의 성지 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/11/20261211019002?wlog_tag3=naver
+- 광주 자원회수시설 ‘삼거동’ 재낙점 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/11/20261211019004?wlog_tag3=naver
+- [서울신문·삼성 공동 캠페인] “청년과 함께 예산·도시 설계… ‘재도... (seoul.co.kr) https://www.seoul.co.kr/news/plan/youngman_area_future/2026/12/11/20261211012001?wlog_tag3=naver
+- ‘삼송역 역세권’ 고양 동산취락지구 개발 본격 추진 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/11/20261211019007?wlog_tag3=naver
+- 美 실업 급여 시스템 AI 공격에 가동 중단 (seoul.co.kr) https://www.seoul.co.kr/news/international/USA-amrica/2026/12/11/20261211011003?wlog_tag3=naver
+- ‘투강’ 온다... 野의 다음 타깃은 강금실·강유정 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01236566645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 육아휴직 내고 자기계발 찬스?… 속끓는 동료들 (seoul.co.kr) https://www.seoul.co.kr/news/society/2026/12/11/20261211010007?wlog_tag3=naver
+- [사설] 미 금리 또 올렸다...한국도 고금리 장기전 대비해야 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01223446645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 미 금리 4%대 ‘긴축의 시대’… 한은 가계빚 관리 ‘딜레마’ (seoul.co.kr) https://www.seoul.co.kr/news/economy/2026/12/11/20261211008005?wlog_tag3=naver
+- 李대통령, 13~19일 G20 참석·페루 방문… 한미 정상회담 일정 조율 (seoul.co.kr) https://www.seoul.co.kr/news/politics/president/2026/12/11/20261211006004?wlog_tag3=naver
+- 뉴욕서 연봉 1억 빠듯하지만…현지 보수 반영하니 달랐다 [연봉 1억 김대... (etoday.co.kr) https://www.etoday.co.kr/news/view/2659585
+- 서울서 누리던 생활, 싱가포르에선 연 1938만원 더 든다 [연봉 1억 김대... (etoday.co.kr) https://www.etoday.co.kr/news/view/2659588
+- GTX-D 추진 가시화… GS·대우 등 대형사 참여 검토 본격화 (mtn.co.kr) https://news.mtn.co.kr/article/2026121017475374480
+- 경북도, 경제 분야 국비 1990억원 확보…구미·포항 산업 기반 확충 (ajunews.com) https://www.ajunews.com/view/20261211012136611
+- 남들은 다 연봉 1억이라던데?…직장인 절반은 월 300만원도 못 번다 (segye.com) https://www.segye.com/newsView/20261211501091?OutUrl=naver
+- 3%p 낮아진 산정특례 본인부담금, ‘희망’을 쏘아 올렸다 [건강한겨레... (hani.co.kr) https://www.hani.co.kr/arti/hanihealth/healthcolumn/1291526.html
+- 비자로 데려오고, 집과 학교가 붙잡는다⋯글로벌 인재 쟁탈전 [연봉 1억... (etoday.co.kr) https://www.etoday.co.kr/news/view/2659590
+- “답이 없는 세상, 과학자들의 공존과 성찰을 책으로” [.txt] (hani.co.kr) https://www.hani.co.kr/arti/culture/book/1291530.html

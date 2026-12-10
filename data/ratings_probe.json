@@ -1,10 +1,10 @@
 {
- "at": "2026-12-10T06:08:30.223414+09:00",
+ "at": "2026-12-11T00:08:28.333373+09:00",
  "sample": {
   "1": {
    "success": true,
    "tab": "terrestrial-daily",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "market": "전국",
    "ch_group": 1,
    "precision": 1,
@@ -17,24 +17,24 @@
      "rank": 1,
      "channel": "KBS1",
      "program": "KBS1일일드라마(엄마가미쳤어요)",
-     "value": 11.6
+     "value": 11.3
     },
     {
      "rank": 2,
      "channel": "KBS2",
      "program": "KBS2일일드라마(욕망의덫)",
-     "value": 9.8
+     "value": 9.0
     }
    ],
-   "latest_daily": "2026-12-08",
+   "latest_daily": "2026-12-09",
    "latest_weekly": "2026-11-30 ~ 2026-12-06",
-   "latest_daily_raw": "20261208",
+   "latest_daily_raw": "20261209",
    "latest_weekly_raw": "20261130-20261206"
   },
   "2": {
    "success": true,
    "tab": "general-daily",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "market": "전국",
    "ch_group": 2,
    "precision": 3,
@@ -47,24 +47,24 @@
      "rank": 1,
      "channel": "JTBC",
      "program": "JTBC뉴스룸",
-     "value": 3.373
+     "value": 2.901
     },
     {
      "rank": 2,
-     "channel": "JTBC",
-     "program": "한블리한문철의블랙박스리뷰",
-     "value": 2.425
+     "channel": "TV CHOSUN",
+     "program": "TV조선뉴스9",
+     "value": 2.154
     }
    ],
-   "latest_daily": "2026-12-08",
+   "latest_daily": "2026-12-09",
    "latest_weekly": "2026-11-30 ~ 2026-12-06",
-   "latest_daily_raw": "20261208",
+   "latest_daily_raw": "20261209",
    "latest_weekly_raw": "20261130-20261206"
   },
   "3": {
    "success": true,
    "tab": "cable-daily",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "market": "전국",
    "ch_group": 3,
    "precision": 3,
@@ -76,19 +76,19 @@
     {
      "rank": 1,
      "channel": "tvN",
-     "program": "두번째시그널<본>",
-     "value": 5.928
+     "program": "유퀴즈온더블럭<본>",
+     "value": 4.97
     },
     {
      "rank": 2,
      "channel": "ENA",
-     "program": "크래시2<본>",
-     "value": 3.997
+     "program": "나는SOLO<본>",
+     "value": 2.34
     }
    ],
-   "latest_daily": "2026-12-08",
+   "latest_daily": "2026-12-09",
    "latest_weekly": "2026-11-30 ~ 2026-12-06",
-   "latest_daily_raw": "20261208",
+   "latest_daily_raw": "20261209",
    "latest_weekly_raw": "20261130-20261206"
   }
  }

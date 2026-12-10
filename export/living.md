@@ -1,55 +1,55 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-10 06:08 (한국 시간)
+갱신: 2026-12-11 00:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 534건) · 많이 다룬 방향: 주의, 절약, 추천
-- **난방** (계절 살림, 기사 72건) · 많이 다룬 방향: 추천, 절약
-- **관리비** (생활비·절약, 기사 30건) · 많이 다룬 방향: 절약
-- **곰팡이** (청소·세탁, 기사 25건) · 많이 다룬 방향: 주의, 추천
-- **동파** (계절 살림, 기사 20건)
-- **전기요금** (생활비·절약, 기사 19건) · 많이 다룬 방향: 절약, 방법
-- **보일러** (계절 살림, 기사 17건)
-- **트리** (인테리어·가구, 기사 17건) · 많이 다룬 방향: 추천
+- **김장** (계절 살림, 기사 368건) · 많이 다룬 방향: 주의, 절약
+- **난방** (계절 살림, 기사 43건) · 많이 다룬 방향: 추천, 절약
+- **곰팡이** (청소·세탁, 기사 32건) · 많이 다룬 방향: 주의, 추천
+- **보일러** (계절 살림, 기사 16건)
+- **트리** (인테리어·가구, 기사 16건) · 많이 다룬 방향: 추천
+- **관리비** (생활비·절약, 기사 15건) · 많이 다룬 방향: 절약
+- **동파** (계절 살림, 기사 15건)
+- **전기요금** (생활비·절약, 기사 15건) · 많이 다룬 방향: 절약, 방법
 - **조명** (인테리어·가구, 기사 11건) · 많이 다룬 방향: 절약
-- **가습기** (계절 살림, 기사 9건) · 많이 다룬 방향: 방법, 주의
-- **절약** (생활비·절약, 기사 9건) · 많이 다룬 방향: 절약
-- **할인** (생활비·절약, 기사 7건) · 많이 다룬 방향: 절약
-- **정리** (정리·수납, 기사 5건)
-- **난방비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약
+- **절약** (생활비·절약, 기사 8건) · 많이 다룬 방향: 절약
+- **가습기** (계절 살림, 기사 5건) · 많이 다룬 방향: 방법
+- **인테리어** (인테리어·가구, 기사 5건)
+- **수납** (정리·수납, 기사 4건)
 - **크리스마스 트리** (인테리어·가구, 기사 4건) · 많이 다룬 방향: 추천
+- **난방비** (생활비·절약, 기사 3건) · 많이 다룬 방향: 절약
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
-- **다운** (스포츠·레저) 클릭 ▲375% · 블로그 후기 5317401
-- **후드티** (패션의류) 클릭 ▲48% · 블로그 후기 515075
-- **운동화** (패션잡화) 클릭 ▲23% · 블로그 후기 5629648
-- **김장김치** (식품) 클릭 ▲58% · 블로그 후기 321735
-- **노트북** (디지털·가전) 클릭 ▲27% · 블로그 후기 3486777
-- **커피** (식품) 클릭 ▲42% · 블로그 후기 27480037
-- **커튼** (가구·인테리어) 클릭 ▲24% · 블로그 후기 2982535
-- **꽃배달** (여가·생활편의) 클릭 ▲13% · 블로그 후기 339558
-- **쿠션** (화장품·미용) 클릭 ▲34% · 블로그 후기 2813313
-- **클렌징폼** (화장품·미용) 클릭 ▲30% · 블로그 후기 791611
+- **공연 티켓** (여가·생활편의) 클릭 ▲200% · 블로그 후기 1186619
+- **아기 내복** (출산·육아) 클릭 ▲89% · 블로그 후기 118638
+- **물티슈** (출산·육아) 클릭 ▲28% · 블로그 후기 2548284
+- **암막커튼** (가구·인테리어) 클릭 ▲41% · 블로그 후기 659290
+- **앰플** (화장품·미용) 클릭 ▲70% · 블로그 후기 1639694
+- **모자** (패션잡화) 클릭 ▲36% · 블로그 후기 3660076
+- **칫솔** (생활·건강) 클릭 ▲17% · 블로그 후기 1741580
+- **호텔** (여가·생활편의) 클릭 ▲87% · 블로그 후기 12959620
+- **유모차** (출산·육아) 클릭 ▲31% · 블로그 후기 1747051
+- **레깅스** (패션의류) 클릭 ▲44% · 블로그 후기 498567
 
 ## 대형마트소식
 - 할인행사: 쓱데이(~2027-02-19), 블프, 십일절, 넾다세일, 코세페, 빅스마일
 
 ## 최근 리빙 소식
-- [노컷영상] 김장 하려고 절임배추 10박스 주문했는데 곳곳이 갈변…업체... (consumernews.co.kr) http://www.consumernews.co.kr/news/articleView.html?idxno=770093
-- 김장 대신 가족여행, 대량 대신 소량…달라진 2030 생각 들어보니 (kukinews.com) https://www.kukinews.com/article/view/kuk202612090212?mtm_campaign=naver
-- “식당 대신 집에서”…송년회 달라지자 배달앱, 홈파티 공략 (sedaily.com) https://www.sedaily.com/article/20124853?ref=naver
-- 곰팡이 핀 귤, 그 부분만 떼어내고 먹었다간 큰일난다 [건강잇슈] (fnnews.com) https://www.fnnews.com/news/202612092056390375
-- [단독] 인구 줄었는데 급증한 청소 인건비… 커지는 공정성 논란 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/10/20261210018005?wlog_tag3=naver
-- 곰팡이 핀 귤, 아깝다고 도려내 먹었는데…끓여도 독소 못 없앤다고? (segye.com) https://www.segye.com/newsView/20261210501317?OutUrl=naver
-- 한온시스템, 영하 40도에도 난방 되는 전기차 냉매모듈 기술 공개 (electimes.com) https://www.electimes.com/news/articleView.html?idxno=375908
-- 지진 많은 대만이 '탈원전' 정책을 뒤집은 이유 [아침을 열며] (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026120818090002524?did=NA
-- 김상욱 울산시장, 기후부 장관에 그린수소 실증· 전기요금 3권역 등 5건... (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=150173
-- 구리시, '희망2027나눔캠페인' 추진…내년 1월 31일까지 집중 모금 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=733177
-- 똑똑한 우리집 인테리어 (koreatimes.com) https://www.koreatimes.com/article/11634604?utm_source=naver
-- 정선군 정선읍 지역사회보장협의체 김장 나눔 (kado.net) https://www.kado.net/news/articleView.html?idxno=2090411
-- 울산·양산범피센터, 울프 후원으로 김장 나눔 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1074799
-- 이란, 전국 정부·공공기관 '하루 휴무' 명령… "연료 절약하고 독감 확... (newspim.com) https://www.newspim.com/news/view/20261209001286
-- “낮에는 왜 걷을까”…겨울 하우스 보온커튼의 역할 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=419364
-- 새만금개발공사, 김장 김치 510㎏ 나눔…취약계층 102세대에 온정 전달 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=892376
-- 고성 ' 김장 나눔축제' 20년… 따뜻한 나눔 확산 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600661
-- 하동읍 새마을부녀회, 김장 김치 900포기 이웃 나눔 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600640
-- 문경시, 산북면 25개 마을과 어려운 이웃에 김장 김치 나눔 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3777467
-- 울산 적십자사-좋은데이, 사랑의 김장 나눔 (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=396674
+- 평창 고랭지 김장 축제위원회 장학기금 기탁 (kado.net) https://www.kado.net/news/articleView.html?idxno=2090718
+- 국제로타리 3721지구, 1300만원 상당 김장 기부 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1074913
+- 새마을금고중앙회, 김장 김치 23t 전국 2300가구에 전달 (thedailypost.kr) https://www.thedailypost.kr/news/articleView.html?idxno=117781
+- 전기요금 고지서, 왜 이렇게 비싼가 -- LADWP와 SCE 읽는 법 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512177
+- 마산자유무역지역기업협회, 난방 비 기탁 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600721
+- LH, 환아·취약계층 아동에 크리스마스 선물… 김장 김치 2억 5000만 원 구... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3778795
+- 한국마사회 영남지역본부, '사랑의 김장 나누기' (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600730
+- 남해 창선면 새마을회, 김장 김치 1500포기 나눔 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600735
+- 한국교통안전공단, 김천 취약계층 겨울철 난방 지원 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612102301377804204ead0791_12
+- 영천시, 경북 22개 시·군 중 에너지 정책 '최우수' (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=150242
+- 울산둥지로타리클럽, 김장 김치 나눔 (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=396781
+- 한전 등 에너지공기업 10곳, 중소·중견기업에 기술 123건 무상 이전 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7198366
+- 무학, 울산 취약계층 260가구에 김장 김치 전달 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121015430005212?did=NA
+- [위키 꿀팁 ] '포일'은 난방기 뒤 벽에 붙이세요, 직접 덮으면 큰일 납니... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182253
+- 2년 만에 25개 건설사 품었다…삼성물산 '홈닉', 주거 플랫폼 시장 주도 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054028
+- 삼성물산 '홈닉' 협력 건설사 25곳…대광건영 합류 (pennmike.com) https://www.pennmike.com/news/articleView.html?idxno=134073
+- 매일 밤 얼굴 비비는 베개, 일주일이면 세균·곰팡이 득실 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/10/2026121002866.html
+- 쯔양, 홍성 마을 찾아 김장 봉사하고 3천만원 후원 (insight.co.kr) https://www.insight.co.kr/news/585686
+- 가천대 길병원, 취약계층·시각장애인 130가구에 김장 김치 1300㎏ 전달 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216144
+- 차승원 표 김장 내공 폭발.."이광수, 내 김치 가져가고 유재석에 명절 ... (starnewskorea.com) https://www.starnewskorea.com/broadcast-show/2026/12/10/2026121020065970762

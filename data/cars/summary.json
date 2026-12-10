@@ -1,21 +1,29 @@
 {
- "updated": "2026-12-10T06:08:33.398742+09:00",
+ "updated": "2026-12-11T00:08:34.873554+09:00",
  "hot": [
   {
-   "name": "싼타페",
-   "count": 21,
-   "prev": 18,
-   "rise": -30,
+   "name": "렉스턴",
+   "count": 45,
+   "prev": 2,
+   "rise": -28,
    "moto": false,
    "why": [
     "출시"
    ]
   },
   {
-   "name": "X5",
-   "count": 13,
-   "prev": 11,
-   "rise": -21,
+   "name": "싼타페",
+   "count": 19,
+   "prev": 23,
+   "rise": 76,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "G90",
+   "count": 15,
+   "prev": 0,
+   "rise": -32,
    "moto": false,
    "why": [
     "출시"
@@ -23,39 +31,27 @@
   },
   {
    "name": "넥쏘",
-   "count": 8,
+   "count": 9,
    "prev": 0,
-   "rise": -32,
+   "rise": 119,
    "moto": false,
    "why": [
     "판매 1위"
    ]
   },
   {
-   "name": "모델 Y",
-   "count": 6,
-   "prev": 5,
+   "name": "토레스",
+   "count": 3,
+   "prev": 0,
    "rise": -29,
    "moto": false,
-   "why": [
-    "판매 1위"
-   ]
+   "why": []
   },
   {
-   "name": "쏘렌토",
-   "count": 5,
-   "prev": 3,
-   "rise": -34,
-   "moto": false,
-   "why": [
-    "판매 1위"
-   ]
-  },
-  {
-   "name": "스포티지",
-   "count": 4,
+   "name": "액티언",
+   "count": 3,
    "prev": 0,
-   "rise": -33,
+   "rise": -39,
    "moto": false,
    "why": []
   },
@@ -63,35 +59,33 @@
    "name": "스타리아",
    "count": 3,
    "prev": 0,
-   "rise": -26,
+   "rise": -29,
    "moto": false,
    "why": [
     "출시"
    ]
   },
   {
-   "name": "투싼",
-   "count": 3,
-   "prev": 1,
-   "rise": -34,
-   "moto": false,
-   "why": [
-    "판매 1위"
-   ]
-  },
-  {
-   "name": "모델 3",
+   "name": "스포티지",
    "count": 2,
-   "prev": 0,
-   "rise": -33,
+   "prev": 2,
+   "rise": -34,
    "moto": false,
    "why": []
   },
   {
-   "name": "타스만",
-   "count": 2,
-   "prev": 0,
-   "rise": -33,
+   "name": "할리데이비슨",
+   "count": 1,
+   "prev": 1,
+   "rise": -40,
+   "moto": true,
+   "why": []
+  },
+  {
+   "name": "PV5",
+   "count": 1,
+   "prev": 1,
+   "rise": -36,
    "moto": false,
    "why": []
   }
@@ -130,11 +124,11 @@
    "moto": false
   },
   {
-   "name": "GV90",
-   "status": "tbd",
-   "date": null,
-   "title": "제네시스, GV90 미국 출시 앞두고 뉴욕 공략⋯한국적 럭셔리 전면에",
-   "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602750",
+   "name": "렉스턴",
+   "status": "out",
+   "date": "2026-12-10",
+   "title": "내달 출시 '렉스턴 PHEV'…KGM '택갈이' 시선에 기술로 답했다",
+   "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906272",
    "moto": false
   }
  ]

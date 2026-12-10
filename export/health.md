@@ -1,50 +1,50 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-10 06:08 (한국 시간)
+갱신: 2026-12-11 00:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 52건) · 많이 다룬 방향: 부작용, 효능, 먹는 법, 에 좋은
-- **혈압** (질환·증상, 기사 30건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **독감** (질환·증상, 기사 25건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **유산균** (영양제, 기사 23건)
-- **콜레스테롤** (질환·증상, 기사 16건) · 많이 다룬 방향: 에 좋은, 부작용
-- **지방간** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용
-- **당뇨** (질환·증상, 기사 14건)
-- **폐암** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은
-- **치매** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
+- **독감** (질환·증상, 기사 24건) · 많이 다룬 방향: 에 좋은, 부작용, 먹는 법, 효능
+- **유산균** (영양제, 기사 22건)
+- **혈당** (질환·증상, 기사 22건) · 많이 다룬 방향: 부작용, 먹는 법, 효능
+- **지방간** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용
+- **치매** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
+- **폐암** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 에 좋은
 - **커피** (식품·제철, 기사 12건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **단백질** (영양제, 기사 10건)
-- **고혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 에 좋은
-- **염증** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용
-- **수면** (운동·생활, 기사 8건) · 많이 다룬 방향: 먹는 법
-- **코로나** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
+- **혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
+- **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
+- **고혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 에 좋은
+- **단백질** (영양제, 기사 7건) · 많이 다룬 방향: 먹는 법, 에 좋은
+- **당뇨** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
+- **염증** (질환·증상, 기사 7건)
+- **코로나** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은
+- **콜레스테롤** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 에 좋은
 
 ## 최근 24시간 건강 소식
-- 콜레스테롤 낮춰도 남는 심혈관 위험…' 예방 '의 다음 과제 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=423778
-- 손발은 얼음장, 몸은 천근만근… 겨울철 건강 관리, ‘한방’으로 다스리... (segyebiz.com) http://www.segyebiz.com/newsView/20261210500213?OutUrl=naver
-- 가족과 연락 끊긴 희귀질환자, 의료비 지원받을 길 열린다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01348086645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 폐경 이행기는 ‘위고비’ 체중감소 저하되는 고비? (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=16&nid=336400
-- 환자 치료권이 비대면진료 규제 완화 명분으로?…약사회, 분리 심의 촉... (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=17&nid=336406
-- “뇌졸중 재발 예방 , 출혈 위험과의 균형이 관건”…바이엘, 새로운 치... (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336401
-- "체중 감량률에 매몰된 비만 치료…유지 전략에 무게 둬야" (dailypharm.com) https://www.dailypharm.com/user/news/345559?REFERER=NP
-- 혈압은 어디서 재느냐에 따라 달라진다… 진짜 내 혈압 확인하는 법 (kukinews.com) https://www.kukinews.com/article/view/kuk202612100002?mtm_campaign=naver
-- 희귀질환자 의료비 지원 확대…부양의무자 기준 단계적 폐지 (biz.chosun.com) https://biz.chosun.com/science-chosun/bio/2026/12/10/MODSAD432BDMJAG3JVO4THN3EY/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- '항암·비만·면역' 삼중주...셀트리온, 신약 파이프라인 가속 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=308728
-- 질병청, 내년 희귀질환 의료비 지원 대상 1489개로 확대…부양의무자 기... (newspim.com) https://www.newspim.com/news/view/20261209001219
-- 지원 대상 늘리고 부양의무 기준 폐지…희귀질환 의료비 부담 낮춘다 (newsis.com) https://www.newsis.com/view/NISX20261209_0003902336
-- '의료비 지원' 희귀질환, 1489개로 확대… 부양의무자 기준 단계적 폐지 (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/10/2026120919080534408
-- 희귀질환자 발목 잡던 가족 소득 기준…2029년까지 없앤다 (news1.kr) https://www.news1.kr/bio/welfare-medical/6381664
-- 희귀질환 의료비지원 76종 추가…부양의무자 기준 2029년까지 폐지 (yna.co.kr) https://www.yna.co.kr/view/AKR20261209147700530?input=1195m
-- 부모ㆍ자녀 소득 따지던 희귀질환 지원, 내년부터 문턱 낮춘다 (etoday.co.kr) https://www.etoday.co.kr/news/view/2658971
-- 국가폐암검진 AI 판독보조 확대되나...개정 권고안에 '강한 권고' (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3018531
-- 폐동맥고혈압 악화 주범 세포 찾았다 [언박싱 연구 실] (fnnews.com) https://www.fnnews.com/news/202612092159441005
-- 곰팡이 핀 귤, 그 부분만 떼어내고 먹었다간 큰일난다 [ 건강 잇슈] (fnnews.com) https://www.fnnews.com/news/202612092056390375
-- 잠버릇보다 무서운 이것…치매 위험 2배 높인다 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551064
-- 산불 오염에 폭염 겹치면 사망 위험 더 커진다 (segye.com) https://www.segye.com/newsView/20261209514694?OutUrl=naver
-- 프로포폴·물뽕잡던 마약 저승사자…“단죄보다 치료부터” 달라진 이유 (mk.co.kr) https://www.mk.co.kr/article/12230471
-- 식약처, RSV 감염증 예방 단클론항체 비임상·임상 고려사항 안내서 제... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510978916
-- 세대를 이어주는 ‘쌀밥'…이제는 온 가족의 ‘영양 챙김이' [건강한겨... (hani.co.kr) https://www.hani.co.kr/arti/hanihealth/healthlife/1291316.html
-- ‘당뇨발 방지 신발’로 시작…18년간 당뇨 환자 지원 확대 [제1회 대한... (hani.co.kr) https://www.hani.co.kr/arti/hanihealth/pharm/1291320.html
-- “치료비부터 이동·돌봄·마음까지…환자가 마주한 ‘삶의 장벽’ 낮춰... (hani.co.kr) https://www.hani.co.kr/arti/hanihealth/pharm/1291326.html
-- 인구감소지역 영양군의 농어촌기본소득 실험…“월 20만원 쓰러 일부러... (hani.co.kr) https://www.hani.co.kr/arti/area/yeongnam/1291318.html
-- 암세포 공격만으론 불충분…‘면역세포가 싸울 수 있는 환경’ 살펴야 ... (hani.co.kr) https://www.hani.co.kr/arti/hanihealth/healthcolumn/1291325.html
-- 도토리묵밥 ‘더 건강 하게’ 먹는 법… “혈당 생각하면 밥은 반 공기만... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902504.html
-- "추워서 무릎 시큰한 줄 알았는데"…관절염 아닌 '이 질환'일 수도 (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81209
+- 안전보건공단 서울동부지사, 송파 건설현장서 한파·화재 예방 캠페인 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=202612110014536274be44c0aacd_30
+- 옹진군, 의료·생활체육 결합한 건강복지 강화…장정민 군수 "섬 주민 건... (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326557
+- "중년 성인 3주 섭취했더니 주관적 피로도 뚝"… 국제학술지가 주목한 ... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93119
+- '하반신 마비' 현대화 "걷고 싶어 운동 량 늘려, 10kg 빠졌다"(미스트롯포... (stoo.com) http://www.stoo.com/article.php?aid=110321821529
+- 대웅제약, 美 카이뮨과 이중항체 항암제 공동개발…독점 도입 옵션 확보 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216162
+- 데노수맙 주사 후 5~7개월이 발치 적기?… 국내 연구 진, 대규모 분석 결... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216165
+- 한국수자원공사, 올해 중대재해 0건…위험 요소 2455건 사전 제거 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3778793
+- 국립보건연구원, 서울 코엑스서 ‘한국인유전체역학조사사업 25주년 기... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510978939
+- 하루 2분, 짧고 강하게… 치매 위험 낮춘 ‘계단 오르기’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/10/2026121002729.html
+- 강원대병원, '아토피·천식센터 개소 10주년'… 예방 관리 성과 '공유' (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3778755
+- [제약뷰티]﻿대웅제약﻿·카이뮨, 이중항체 항암제 공동개발 外 JW신약·... (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=890347
+- 아스테로모프·구글 딥마인드·MS, 질병의 단서를 찾는 AI…치료 가설부... (venturesquare.net) https://www.venturesquare.net/1135730/
+- “밥 먹고 바나나 한 개쯤이야?”⋯ 혈당 신경 쓰인다면 ‘이렇게’ 드세... (kormedi.com) https://kormedi.com/?p=2921972
+- [대구신용보증재단상] ㈜에이팜 건강 - 비타민 D3 체내 흡수율 개선 특허... (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=568069
+- 나도 모르게 신체 노화 빨라진다?…주의해야 할 음식 3가지 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512171
+- 일산백병원 이승환 교수팀, 뇌파·맥파 5분 측정해 정신 건강 질환 환자 ... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216145
+- 6개 신도시와 5철시대...10조투자유치 시너지 효과 로 하남 대변화 기대 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=891788
+- 남구보건소, AI·대면 결합한 어르신 건강 관리 성과 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=633048
+- 충주시, '26년 충북도 통합건강증진사업 성과대회 최우수 기관 선정 (breaknews.com) http://www.breaknews.com/1258831
+- 음성군보건소, '26 충북도 통합건강증진사업 우수기관 선정… 맞춤형 건... (breaknews.com) http://www.breaknews.com/1258820
+- 증평군정신건강복지센터, 중증정신 질환 자·자살위험군 사회적 소외감 완... (breaknews.com) http://www.breaknews.com/1258801
+- 잦은 비에 흐린 겨울 날씨, ‘비타민D 결핍·수면 불균형’ 주의해야 (breaknews.com) http://www.breaknews.com/1258834
+- 국민 24만5000명 참여한 건강연구 25년…한국인 맞춤형 질병 예방 추진 (newscammp.co.kr) https://www.newscammp.co.kr/news/articleView.html?idxno=7425
+- 혈당 때문에 ‘이것’ 끊었던 이경규…하루 여섯 그릇 먹방, 괜찮나? (kormedi.com) https://kormedi.com/?p=2920944
+- 희귀질환 의료비 지원 문턱 낮춘다…내년부터 대상 질환 1489개로 확대 (factin.co.kr) https://www.factin.co.kr/news/articleView.html?idxno=7534
+- 우유자조금, 국산 우유 섭취 활성화 필요 (amnews.co.kr) http://www.amnews.co.kr/news/articleView.html?idxno=76135
+- [12월 10일 병원계 이모저모③]강원대, 고려대안암, 단국대, 분당제생병... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510978933
+- "체지방은 빼도 '이것'은 유지해야"… 많을수록 뇌졸중·당뇨병 위험 감... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71284
+- [기고] 1형당뇨 아이의 자유를 찾아서… 무선 인슐린펌프는 왜 (kyeongin.com) https://www.kyeongin.com/article/1776477
+- '독감·노로바이러스' 기승.. "개인 위생 철저해야" (jmbc.co.kr) http://www.jmbc.co.kr/news/view/70493

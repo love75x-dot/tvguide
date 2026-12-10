@@ -1,19 +1,18 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-11 06:08 (한국 시간)
+갱신: 2026-12-11 07:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '솔로지옥4' 이시안, 랄랄 민폐에 결국 욕설 폭발 "XX 시끄럽네" (기사 1건) https://news.nate.com/view/20261210n38490
-- "프라하에서 단칸방 살이" 배우 김지수, 원룸 집 최초공개 [순간포착] (기사 1건) https://news.nate.com/view/20261210n39074
+- "프라하에서 단칸방 살이" 배우 김지수, 원룸 집 최초공개 [순간포착] (기사 2건) https://news.nate.com/view/20261210n39074
 - "첫만남에 관계 시도하려 덤벼" 남편 고백에 이동건 혼신의 실드 "인간... (기사 8건) https://news.nate.com/view/20261210n39018
 - 몸통은 XXS, 가슴은 G컵까지…장윤주, 46세 '무보정 핏'의 위엄 (기사 2건) https://news.nate.com/view/20261210n35312
 - '82세' 선우용여, 19금 화끈 소신 "집 작아도 밤낮으로 사랑하니 애 ... (기사 1건) https://news.nate.com/view/20261210n39397
-- "거지같은 인생 재밌어졌냐?"…아이들 슈화, '겨드랑이 제모' 지적에 댓글... (기사 2건) https://news.nate.com/view/20261210n38255
+- "거지같은 인생 재밌어졌냐?"…아이들 슈화, '겨드랑이 제모' 지적에 댓글... (기사 3건) https://news.nate.com/view/20261210n38255
 - '♥김우빈' 신민아, 실물 이런 느낌…초근접샷에 '구미호' 시절 소환 (기사 2건) https://news.nate.com/view/20261210n37626
 - 48년간 계좌이체-음식 배달 주문 안 해본 남편 충격, 서장훈 일침 "그냥 하... (기사 1건) https://news.nate.com/view/20261210n39486
 - '겨드랑이 말리나?'…혜리, 시상식서 때아닌 '소파관람' 논란 (기사 1건) https://news.nate.com/view/20261210n28166
 - [공식] 박진영, '유퀴즈' 상금에 사비 5천만원 보탰다…독립유공자 후손에 ... (기사 1건) https://news.nate.com/view/20261210n07076
 - 미노이, AOMG 전 대표 공개 저격…"경찰서 안 가려고 날 이렇게 만들어"... (기사 1건) https://news.nate.com/view/20261210n32436
 - 남자들 다 눈 감아…에스파 카리나, 난리날 만한 큐트 섹시 산타걸 (기사 3건) https://news.nate.com/view/20261210n19677
-- 혜리, 이젠 시상식 태도까지 논란…너무 편한 자세에 "예의 없다"vs"쉴 수... (기사 1건) https://news.nate.com/view/20261210n20792
 - 설인아, 스키점프대 역주행 전국 순위 21등 → '무쇠소녀단3' 쇼트트랙 대... (기사 1건) https://news.nate.com/view/20261210n39155
 - 에이티즈 'BAD' 추는 88세 팝핀 댄서 "위암 선고 후 죽음 공포 이겨내려... (기사 1건) https://news.nate.com/view/20261210n38532
 - 34기 광수, 쌍꺼풀 수술하고 15kg 이상 감량…"'나솔' 보고 충격" (기사 2건) https://news.nate.com/view/20261210n20391
@@ -21,15 +20,28 @@
 - "쌍커풀 재수술 9일 됐어요"…손담비, 쿨한 민낯 공개 (기사 1건) https://news.nate.com/view/20261210n21571
 - "와, 잘생겼네" 감탄 터졌다…'추사랑 남사친' 유토, 앤톤 닮은꼴로 폭풍 ... (기사 1건) https://news.nate.com/view/20261210n28993
 - '54세' 이윤석, 싹 벗겨진 충격의 탈모 실태…이경규도 깜짝 "가슴 찡해" (... (기사 2건) https://news.nate.com/view/20261210n35355
+- 던, 현아와 공개 연애→이별 후 방황 심했나…"이제야 확실한 취향 생겨" ... (기사 1건) https://news.nate.com/view/20261210n22702
 
 ## 최근 연예 기사
+- 김우빈→공명·오정세까지…쏟아지는 야구 드라마, 홈런은 누가 칠까[초점S] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE8teng3eDBLRDYxYmpZSzI0aHBCNkhDSEt3QVZLeXBtWnBVT0V4aERjU2VzbXMyT01mT1lreFdiZmFSUWN2ZWNvZmQ4d0R1YzVxUkRMbVNXY242YVlpTjlLOVhpOVNBSklvbUtCdHlOYnk?oc=5
+- 정승환, 데뷔 10주년 맞아 자작곡 '훨훨' 발매…오늘(11일)부터 단독 콘서트 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE91a052akFaZTl1VkFSWGstZ2pYeFhMamx5aUREUlhKQUgwUkZTbHB1a0JiVjk0eWNiR0NhLWppZTZjMXgzZ28ycXhXRXdqZWR5LWs5cnNzTUE5TnpXd1B3Qkp4aTBjUQ?oc=5
+- 안보현·이성민 '신의 구슬', 폼 미친 神의 사극 [드라마 쪼개보기] (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBYWUxRSEwyRHRZb3dLVG9nZG0xeURoa1dZUmptVTVDNEtTQ0YwWFdTcU0ySkFfVk1NdmNKc0lJZnIxX01ESVdJa3NyMUhrSWRFRXp0OG04S1ExX1NXaGNLRUxFWDVMMDc3T1BZUWpELU9FNEXSAXhBVV95cUxOZDVWb3hVU3RrWVBWSWFMMDlQdG92aUpXWVN0ZFkyTjF5V1Q1YUJFZ2ZiNTJDUmhlUDNBNUpUaUw0NTBaM2c5RE9RUk0xSjFSMHlJQlJMa0pERW5maHBMQ2QzblRCSjFqMXdZNjJNRnNMUzdFUTBiYXU?oc=5
+- 넷플릭스가 작정하고 만든 '한국 드라마'…드디어 오늘 베일 벗는다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoZVhZU2hfUEk4eDFmbjZvOXhLYmxSZUoxNmZQaXd2bi1ESFN2eENoVTRaNWVNamctaHd1MmtQQmRkTjExSFdlRDZ2dWNqRVVLQXdfTVhB?oc=5
+- [온탕냉탕] 성범죄 위기 중학생 구한 이혜숙→뉴진스, 2인 체제로 새 전환점 (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QWG9fMm1ibHRqMWNIUTVaRUtmaEVzQmNOanQ3WU95R09zekJuQlNnam1uWjdma2dUMTJYQkNlRFJpeGJXRm8xbGxOeVZJWWhqcGRwdEtGWUlvVHFKVUgxSmtB?oc=5
+- Simstory•Minari ramp up production of new drama ‘Heart-Pounding Cruise’! Yoon San-ha·Park Jung-yeon confirmed as leads (스포츠경향) https://news.google.com/rss/articles/CBMiYkFVX3lxTE5iTm9fcDhJaG9wY2JkbmVadlVFMHg2eEgxN0xfajRwVFdvTnMxRW9DYTVBVGxGcDJhdHYtdlVnMGpIT0JYYXNlUnhBTkdTVEprcHBOakg5Y3pZbGRmWUlOMVBn?oc=5
+- 심스토리•미나리, 신작 드라마 ‘두근두근 크루즈’ 제작 본격화! 윤산하·박정연 주연 확정 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xN0hUbVBZbzV1ZVczcGZSQTkxTUptamRrMnRmOHB3NU9FUkNNWnVBeFJDNHpnd3JRVFJWZmp2Mjl2RGtaT1BMT0tIemgxbXNxdFRKeE9BSnYwQkZTTmfSAWNBVV95cUxQZFVnYVhfOTF0bE43cXVDTzdtNDBkZmtueDhJR2Q4NnllcFNkRmVBOG5aek5QWkVZWnZaejNnT1JqSVluN1R0SVZwZ2JiZXpETDNKX3l6Z3JPUmcwdlYtcW10bzA?oc=5
+- 신민아, 예쁜 듯 난해한 듯…파격 형광색 시스루 패션 [MD★스타] (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CU2p2MHdlUU15NkwtRHE0S1RSRG5DYlZpRUx4X3N6SGNTS0lQQVF2S1JnSjM4WXpLaDBMQTBVYTNDeXhaWXhya0VOYk9hV3h1SVRvcDgyNDBqU0ZlMXpMaQ?oc=5
+- 지예은·바타 12일 화촉…라움아트센터서 결혼식 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE40QU9iTlNBck42eXBTeWpIcTBpU3g2N0QxVWtWQW5IWjM3WDduWnlMdkI3UjVVMG1EUzRFSnJJdFA1MnQ1Y2E3ekJOVQ?oc=5
+- 클로즈 유어 아이즈, 첫 연기 도전 ‘전지적 차애시점’으로 마이크로드라마까지 접수 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE1BRnozaW5XZS13TEhNRVR3VGlTWjJZZXBBWFNXRERMWWZFZ0YwOHFubGJGTTd4ZFlhQmt6WjBUZjFmVjQ2ZFlBZXFidmtzcDBOcnBxWGR0cEZxTkpDQUHSAWNBVV95cUxNN2VOeGRjc0NNUWhOZzk1ZjVXMUU1YVc0TGlzLXFsVm1LSHpCcC1Hb0U0ZWNaVTFQbXlzUUlwQlM1cVpJS2stWkt2Rkl4OFR3RFY3OFBSTjZuM2ZjTF9JYmZwM2s?oc=5
 - [유석재의 돌발史전 2.0] 1993년 KBS ‘연개소문 실종 사건’의 전말 (조선일보) https://news.google.com/rss/articles/CBMilAFBVV95cUxQRkJTSXpOcUxsWV9lRm90TlJBbkVWUFE0LW95QjRYZUp0RXlwWmFHSFVsTlQ4WGczSXF2WV93T0w4SVJMdU5SRWdaalJWckxmU0thb1J3QWlTdEZRVjllaXF5RnI2MGZWdnBmOW9pRmUtVDBHM0FfeWMzYlltY3VVMi1wVEZXZWhDTHdCb0ZkM0RUM2lD?oc=5
 - 14.3% 시청률 찍고 종영했는데...한국인이 사랑한 드라마 평판 1위 등극한 '한국 드라마' (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE82LVZRay16WDdJU25sRXV2VHhqa2MtXzF5bjFlXzdQTFJYUV9QMnJzTWdPUUE2UmZwY1p1OEIyT3VtUUh6NlZvSElobloyY0NVNHJkWGZ3?oc=5
+- '7년 열애 결실' KT 배제성, 13일 결혼한다! 어깨 부상 털고 ERA 2.92 반등 "언제나 든든한 힘이 돼준 신부에 감사해요" (머니투데이) https://news.google.com/rss/articles/CBMiakFVX3lxTE0yYlB3aFRHUmY5bjJFNGpuSjVUQjNGQ1BfZC1XZWxzdmlRZmdxWWtzcjRTZ1lTbXhRZVJFUjBPV042QUJOV3lJek9QVEhFdllDaTlCZDFJTHJXcHdPZ3hmUkJKTzR4dUVFa1HSAW9BVV95cUxNNFdjdVc5d0xNcDJKeGxlX20zSlBNc0lIelFROC1jejM5dUdINmlUd1NUazF6bDBxNUswV2ozZk1RNzd2ZlJEekUxLUp5VER6amtQNmxHQzEydjFkems3b3MzS3p3bG1JN0twNXZkc2c?oc=5
+- [이슈] 정경호 최수영 결별에 대중도 아쉬움 토로 (JTBC) https://news.google.com/rss/articles/CBMiakFVX3lxTFBMR3lFamh1eEE1czVYdS1pbnBEUHFYZ2JVeF9KcGFjUnNlY0RSdU12dTZaSkVNUzhDYlNoWDN4VkN6WDcySF9oMDNKVFhCajlxYi16b1d5Z2h6SXE2MHB3bmVsZE40V0hNX3c?oc=5
 - [단독] 장서희 “복수극 꼬리표 떼고 싶었다… ‘욕망의 덫’ 위해 의상만 300벌, 주미란의 처절한 끝 기대” [IS인터뷰] (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE44RWx6eG1sLXA3WjhpcVZ5blFBYk9xakluUEJrZVlqRjBmNVZyb3VEeUZoUko1SmZ5dWM4NkVJNkdDelM4MmZxOEVQLTlObVhHRHhKVU5vdVIwMjQ?oc=5
+- '와' KIA 겹경사! 5년 열애 김시훈 포함 '무려' 5명 품절남된다 (머니투데이) https://news.google.com/rss/articles/CBMiakFVX3lxTFBMTmlmZVBXMUFFYm1OdU5uQzVuekZ2b1JiY0taZTJqNVVtX1RzNG9KUEYzNzZHRHJ3TFZLcUthTDkxdzVsYTktQk81c05raTNNdkstRVN5TWRQM1Z5VnFtSTJMVTZkbnNMYXfSAW9BVV95cUxOWTQzNzlfSHRyNmFsbXFUTHJsT09wV3d5Qlc4M2ZFZEZfZktyb0syN1NiWG1CLXJIRzdXLTMyN210bEdhQXRxMjlxamxIV2Z6Ymw0ZHBiZUc5dTEzMndBVF8zNHpuQS1lSWJfdDFrbUk?oc=5
 - '구 01커플' 공대생 변승주, 결혼 발표... 예비 신부는 누구? (금강일보) https://news.google.com/rss/articles/CBMiakFVX3lxTFBzZzRrWUVVWU1HNC1sTF85TEtGWlZQRklrV2R6bXA0WWFsSHYwUDJKaUd0eUJuNHRuc2MycE56bHZCTk80Q19LbWp2aDZ4aFc2NF9sbkFMV2R5R21jMUI5MmF5RGZOVktURVE?oc=5
-- “중국산 물량 공세 질릴만… 한국 AI 숏드라마는 퀄리티 강점” (동아일보) https://news.google.com/rss/articles/CBMia0FVX3lxTE1ORzJGLTQyeHl6ZDZGeE8wcTY4alZva0lOUmtQdnVWLUktdFF6a05hSmt0UXlwWDRycWhVSWFPeVRaZVhCUHNVVnBfcWtDLVFwVzg1cTlickl5d0RyLXQ5SmZTQzZ5MHNMYnhn0gFmQVVfeXFMTk4wTnRGVkFRLXhKZkJQR2IyRDNFTEhPRmNvZlJfMGxlRE5BMlpJdGZDTHFfcDZFcFlGNVUtdTRrMm1oNDhlVmJDVFhqQ3l1N2xlVXMwbW8tR25SWTlrbllnWC1iNWZ3?oc=5
+- “중국산 물량 공세 질릴만… 한국 AI 숏드라마는 퀄리티 강점” (동아일보) https://news.google.com/rss/articles/CBMidkFVX3lxTE5naV90X3ZoQ3VNaExKNFhERDg5UmliT0tEbVdQUnY5N1ItSzBzUThLWHlpaHZCZ19IVVNVVHZHNktYemRlRTh4WnRhUTFveU4wQ1R2VXVqN0J3STFkUUpSWVFPSEpuVFhYbjRSd3VjMkllUnV3WEHSAWZBVV95cUxOTjBOdEZWQVEteEpmQlBHYjJEM0VMSE9GY29mUl8wbGVETkEyWkl0ZkNMcV9wNkVwWUY1VS11NGsybWg0OGVWYkNUWGpDeXU3bGVVczBtby1HblJZOWtuWWdYLWI1Znc?oc=5
 - 80억 초대형 계약 성사! 이 남자 누가 데려가나 했더니→3년 연애 끝 결혼 발표 “아내 덕에 야구 더 잘할 수 있었다” (머니투데이) https://news.google.com/rss/articles/CBMiakFVX3lxTE95dEdFdUdiVU1EOEx4cVFZNWlLRHFoQTg1VldCa19ja01haklnV1lhLWw0OU1kRjhnaGxmSEpPOVhQa0c1bjNEdnBtTjVYT0F5bjBhbmkxMVNubXlNQjJiVHpHWmNHOXF5Q0HSAW9BVV95cUxPZnlaaU9pOWVfUjI2allBR29sMzlJMXJmcndPZGxYTzcydW5EaEl5aWFlYzNKLWpiaWwxY1podHF0OTk2TDFJb1BvU1hReEd1VHlPN0syUnlISTFZcWpSZGF1eGpXVXplbkNZcEk5enc?oc=5
-- ‘2월 출산’ 김지민, ♥김준호 골프 취소되자 급하게 차린 밥상…미안할 일도 많네 [RE:스타] (TV리포트) https://news.google.com/rss/articles/CBMiY0FVX3lxTE12eFJRN21hZ2ZaZHN4RHU4Y0VxWnBzaFc5SlVpT2lyNUJLa1g5M3B5THk1TUVIR19zeWZIejNNVlVXU0pxeC1zdDZYRXM3Tmc1ZDFXS3o4ZUF6RU1jOFJ1NGFNNNIBaEFVX3lxTE0xLUVOMWU4aUU4UlJkUldZcW04Vkh6ZEZrSUR5dURNLVZJNUpFa0pUdnFJemI0Q09KMEZwdmVGeDMtX1kzbmU2c2VKN0d0ZGFIWUhzaGRRT09HWk9PSllVdGV4TjVuUlBl?oc=5
 - 꾸인 응아를 비롯한 수많은 베트남 스타들이 공개적으로 애정을 표현했다. (Vietnam.vn) https://news.google.com/rss/articles/CBMie0FVX3lxTE41TEtRdno0bUNSUlRMYktBVjBQMWQ2UFZqX1VoVDZtWGw0S0dTcVo0Ujh1Y3FjNFU2dklHX2RKUF9ybzJZSk9POFhCQ05Sd1RyTnh4Q3hFYWdWNDAxWHRjQWtqVVZ0emt1bWxHNGxEeWtTOEZZZngwMXU5UQ?oc=5
 - 인기 예능 속 셀럽이 입은 그 패딩, 어디 거? 자주(JAJU), 셀럽 착용 경량 패딩 점퍼 판매 호조 (신세계그룹 뉴스룸) https://news.google.com/rss/articles/CBMikAFBVV95cUxQQlZrUlMyRDZ2VmtLZXJtQ0hlRzduODN2OWR1OUhYd1ZHN2QzdkdObHJuYVNFYnc5NTdycWNOZTJoN2dNbUl1aENSbkNkNlhBQUhoYWpROEZZMl96UnowbXZWbkVIbDhWbV9uM01JOTBfck1OVGEzdnZCT3lrTXdVclNtM0xwQ0hUZHRYLWUxOGM?oc=5
 - [단독]2년만 컴백 김재욱, 드라마 ‘크레이지 러브’ 주인공 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE54NkdPWUNob2FhUWlrUUVzeG82eVZvRHplMlg2S0MzcGJuTW9iNktqZzlSZU1iR3JjWTNJUU5NNm1VbDBJNWRKb3VEQUt1WlowaG5Jbw?oc=5
@@ -41,15 +53,3 @@
 - 춘길, 역전 위기에 무승부 제안...윤윤서 "승패 가려야 재밌어" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GVTIzMGU2STNkeDY3dFctZTRINzl4ZUFqLWhvNTl4b1VnZFBHRWg4NURXbWVBZURDLXBuUTMzYTZUMlYtU3AzWWJkTlpweDhsamJwZzhJbHFwMW9yT1pnUnAySDhMZw?oc=5
 - [내가 본 '이선'] 연기 대신 '살아낸' 이영복의 시간 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zZDNtc1BLYmpYeHBaWHhyV3NuUUhUNlJwNmpxUmEwSFhPUFJiXzRIMVRUQ0VlTm9jZERjQUg1UlMxRHA1cXdubGpfeHdMc2dodnVXRzNDX25oYlcx0gFXQVVfeXFMTTN0LUx1T09lQ1hjUGZDSGg2WnFfTzdTZ09ldEdGWFcyd211V291aC1INWxjWHNZU3JpeFhaV0ZvRFgwZ1o1MF9JX01CNjN5VVNYaV9naXkw?oc=5
 - 단독) 장나라·탕웨이·문소리, 작품이 맺어준 인연…배우와 감독의 특별한 러브스토리 (한국미디어일보) https://news.google.com/rss/articles/CBMifkFVX3lxTE5JMFRzNFRiYkllQkVpdDZqSmE3d1VGTV9pcUZrQWpOcFRBaFFEXzlaaVNjaWppRFVNVGd3OXBlVTNyU2dDNkRzX3dMWGVQbEtoWW1odW01TUE0MkFGTF9DYXp0dlFjM0o4NVl3MnI3QVpMQU5TR1ExLS1Fekhmdw?oc=5
-- 윤태화, 100점으로 현대화 꺾었다…미스팀 연패 탈출 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Vd0ppOVBNNE9zMWNnb2VxQXlTSnFjU2Jtb1FpTkEtSUhjdVhBcERIV3czSEJZVzNwVEtudURWY1ZXOVM5d1JNbC1yOFd2aDFHQ0xoeUkzdGpzTE1CMUZFY1BiLWNqZw?oc=5
-- 윤태화·현대화, 우승 파트너서 적으로…삼행시 신경전 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIRktiSmdHTmtFbzRyZm5CcnNCNjlMSW5yeWxjanpodHZHVTllTXEtYW8xczQ5UzVJeFlQVVlNSXFsYUc0azRxTl9aYm9hUFdrM2xvTjRHS0gwUHpKeTAwaFQ1UHRFdw?oc=5
-- [오피셜] KT 이준수 코치, 7년 열애 끝 13일 결혼! "평생 함께하게 돼 기쁘다" (머니투데이) https://news.google.com/rss/articles/CBMiakFVX3lxTE5nY0pyYzRlbTZqNGtLWTAzYUdWYnZad2dqT3hrUERoN3lwVDdSOHNBdXM3Sm5wcmljVTBwUFZtWEJ6dzVCOFFHNXBtSzlGSEpFRDBiSXFETl9KUmtsWWVqSFhWcGJUYmdkbHfSAW9BVV95cUxQN3RTX3kxUUQyN1ZRT1RPQ0d0S09yRUljcThPbTVzaE9tWkwydzN3ckJvX0tRQ3Awa041WHI4LW54SkNlYUV3ZnZPTjZoZ2pGeWVaOXp1a2hrMHUtS0p0ZXBQSnVCYlRaRnUxVmhNMVk?oc=5
-- 드라마 '타오쉬안 2027' 시즌 10에는 어떤 새로운 내용이 있을까요? (Vietnam.vn) https://news.google.com/rss/articles/CBMiggFBVV95cUxNUGFYeWZtbTFwMFo1SXAxeWUzUHpuU0RGQS1pVkI2MUs3Q3hINFJMZnl4M1Q0b19VM3dyZHZjVkY0VzEzcVZtYjlzRjZKTmNxeWFWaHdWUWZVS0xrYjNwSFJ1cVZ1b2tXRGp1bVI5YjBpcFZ3Y05ZYUktMmkzLVJMNjhR?oc=5
-- 코쿤·안재현 이어 광희까지..연예계 '종이인형'들의 반란, 벌크업 제대로 (미주중앙일보) https://news.google.com/rss/articles/CBMiYkFVX3lxTE80ZUpnang0UW50ZDROUnFOOVB5U3QyVjE3ZmRGQnk0UjlpUC1WQ0pEUjRPMDNlM0RlTk4zZ0dqOENwNUVFdnhlWFBLQmJ3TmhNRUVpNFo5bFJsOWdNSk9LNW5B?oc=5
-- 베트남 미인대회 최초 한국혼혈女대생, 연예계 진출 전면 거부한 사연…“서울교대 가고파” (서울신문) https://news.google.com/rss/articles/CBMid0FVX3lxTE5hc0VKcTdtMW1vME5rVGNVU0I5ZWMtZlpkNkRDenRIOWxIQnZKNGdNOHRUQlFMeTlDVjg1S3VLa0hzSWpHTmE5SGR2dHVWV29pc2s4cDRJTVhEOTJQYXdaRF9WWnUwMU1GdFo0emtaR0xIbmZ4YVZ3?oc=5
-- "인기 드라마의 미남 스타"는 한때 부모님의 반대에 부딪혔지만, 이제는 가족의 자랑이 되었다. (Vietnam.vn) https://news.google.com/rss/articles/CBMingFBVV95cUxOUS1FUVIxQ09PM1EtR3BFLVhmb3UzR0xINHBjYlhJLUNvVEVNTGpxTlVsVlVPTWFRYWdZQ2ZwSVFkTEY4T1JzdmlPTW9OWDc1ZHhvRmhpaV8tNVlpYlpuWXRxcmRiekhMVlVJZVRPQ3c4ZEFXZmFMY01BRnZOM1g2NFlRS2dnVW8zQ0hUQ2J4ZW9xcU50YmRFRFI5SERydw?oc=5
-- ‘나솔사계’ 사상 최초 ‘글로벌 특집’ 최종 커플 공개 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qeHBhMXhEMEVYX3YySWJZeXN3THpRWlVlU2RsZjJWaDhpeUxXU2RnR0V5dWNVQTktbmpMLV9xbi1VNzF2ZXctUzMtc1BRcjJZODZTd0VZT1pIR2daUmE1Rw?oc=5
-- `스타킹 출신` 이준, 강호동에게 예능 어떻게 배웠길래…`니돈내산` 뒤집어놨다 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWU0I2TFhHc0VVcnBEeURfY2RJU3AyeWpHVDdaeU05UV9UNXI3X2pYdFFHaVNITWZlcXBEZDliOEk1cmFoMTZyNEQ0azBRRnZqZEp3S24yY05Da2oycDQwVDdxV3ppdw?oc=5
-- 안솔빈, 가족 구박에 옥살이까지…복수 다짐 (금지된 여자) (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE54bk13aVpyeDFtYTZjRlJSNmZOaWItdTJocFV2dklBMVRRZ3pJMzl1RVN2Rng1dW16N20wVHFQTnItNDJ1YWZKQ3VnVzhRVVVxYWtNOGVwT3hMckNHd2VwMUpOYldvNTJVb3c2bC1R?oc=5
-- 고창군, " K팝그룹 '피프티피프티', 고창서 2박 3일 농촌체험 "…예능 콘텐츠 ‘샤넬이네 새 외갓집’ 인기 (파이낸스투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTFBobFBmWVhQaV9XamRnZDZ6eU9VLTRwUmVmWHZSekpmQnpHU0tIZ2hDTmVZV2pNbU5WOWkweHk2cy1Ecks4ZWNrb0pNQjNwZWk3WDJCMjVubnhQMS0wUmdudlowRWZ0OU9Edm9uaw?oc=5
-- 야구가 공통점! '마구마구 2026' 드라마 '기프트' 컬래버 연다 (PNN) https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kZEdCUElnRWh3OW9TUm1LNWIzS2w2QUd1NG5FanFSeUxVMFJ2NXJvRjFvX3FPM1hRRWY1ajJnSDNiS0ZDbmpCaVdTbmtrX21ld3IwNVlkaWVUVVI3VUpUTkxZbWlUeGRX?oc=5

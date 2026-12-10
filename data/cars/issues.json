@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T06:08:33.244595+09:00",
+ "updated": "2026-12-11T07:10:49.459064+09:00",
  "car": [
   {
    "name": "렉스턴 PHEV",
@@ -75,8 +75,14 @@
   },
   {
    "name": "자율주행",
-   "count": 21,
+   "count": 22,
    "items": [
+    {
+     "title": "[리포트] 자율주행 이 바꿀 건설산업...한미글로벌, PM으로 새 시장 정조...",
+     "link": "http://www.paxetv.com/news/articleView.html?idxno=289165",
+     "t": "2026-12-11T07:04:00+09:00",
+     "by": "paxetv.com"
+    },
     {
      "title": "[ 자율주행 포럼] ② 자율주행 이 바꾸는 도시 생활권…건설산업 역할 확...",
      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306214",
@@ -100,12 +106,42 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=01213606645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-11T05:02:00+09:00",
      "by": "edaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "전기차",
+   "count": 24,
+   "items": [
+    {
+     "title": "[2027 전망] ③ LG·삼성·SK, 전기차·ESS 동반 성장… “K-배터리, 제2 ...",
+     "link": "https://www.ceoscoredaily.com/page/view/2026121014240151001",
+     "t": "2026-12-11T07:02:00+09:00",
+     "by": "ceoscoredaily.com"
     },
     {
-     "title": "더스윙, 15만대 모빌리티 운영 경험을 자율주행 기술로…스케일업 팁스...",
-     "link": "https://www.venturesquare.net/1135738/",
-     "t": "2026-12-10T22:25:00+09:00",
-     "by": "venturesquare.net"
+     "title": "“中 전기차, 5년 뒤 가치 없어질 것”… 前 폭스바겐 CEO 경고에 中 술...",
+     "link": "https://www.g-enews.com/view.php?ud=202612101958526110c8c1c064d_1",
+     "t": "2026-12-11T06:26:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "대당 109만원… '반쪽짜리' 전기차 세액공제",
+     "link": "https://www.sidae.com/article/2026120909022723952",
+     "t": "2026-12-11T05:30:00+09:00",
+     "by": "sidae.com"
+    },
+    {
+     "title": "위성곤 지사, 전기차 구매 보조금 지원 확대 요청",
+     "link": "https://jejumbc.com/NewsArticle/878241",
+     "t": "2026-12-10T21:02:00+09:00",
+     "by": "jejumbc.com"
+    },
+    {
+     "title": "제주도, 재정특례 반영... 전기차 정부에 재정지원 확대 요청",
+     "link": "https://www.newsjeju.net/news/articleView.html?idxno=429675",
+     "t": "2026-12-10T18:28:00+09:00",
+     "by": "newsjeju.net"
     }
    ]
   },
@@ -142,42 +178,6 @@
      "link": "https://www.thelec.kr/news/articleView.html?idxno=66666",
      "t": "2026-12-10T18:12:00+09:00",
      "by": "thelec.kr"
-    }
-   ]
-  },
-  {
-   "name": "전기차",
-   "count": 23,
-   "items": [
-    {
-     "title": "대당 109만원… '반쪽짜리' 전기차 세액공제",
-     "link": "https://www.sidae.com/article/2026120909022723952",
-     "t": "2026-12-11T05:30:00+09:00",
-     "by": "sidae.com"
-    },
-    {
-     "title": "위성곤 지사, 전기차 구매 보조금 지원 확대 요청",
-     "link": "https://jejumbc.com/NewsArticle/878241",
-     "t": "2026-12-10T21:02:00+09:00",
-     "by": "jejumbc.com"
-    },
-    {
-     "title": "제주도, 재정특례 반영... 전기차 정부에 재정지원 확대 요청",
-     "link": "https://www.newsjeju.net/news/articleView.html?idxno=429675",
-     "t": "2026-12-10T18:28:00+09:00",
-     "by": "newsjeju.net"
-    },
-    {
-     "title": "현대차·기아, 캐나다 수출 好好… 전기차 보조금 유지에 '질주'",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261211010004507",
-     "t": "2026-12-10T18:00:00+09:00",
-     "by": "asiatoday.co.kr"
-    },
-    {
-     "title": "자연스러운 '체험 마케팅' 노린다…'렌터카'로 반전 꾀하는 중국 전기차",
-     "link": "https://ilyo.co.kr/?ac=article_view&entry_id=514016",
-     "t": "2026-12-10T17:42:00+09:00",
-     "by": "ilyo.co.kr"
     }
    ]
   },
@@ -221,8 +221,26 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 11,
+   "count": 12,
    "items": [
+    {
+     "title": "배달 오토바이 출입 막은 강남 아파트…배달기사 따라가 보니",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736039&ref=A",
+     "t": "2026-12-11T06:44:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "택시· 오토바이 충돌‥10대 배달기사 중상",
+     "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6872584_37012.html",
+     "t": "2026-12-11T06:33:00+09:00",
+     "by": "imnews.imbc.com"
+    },
+    {
+     "title": "\" 오토바이 못 들어갑니다\"…아파트 출입 제한에 배달앱도 '골머리'",
+     "link": "https://www.news1.kr/industry/distribution/6383101",
+     "t": "2026-12-11T06:30:00+09:00",
+     "by": "news1.kr"
+    },
     {
      "title": "경기 안산서 택시· 오토바이 충돌…배달기사 병원 이송",
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736011&ref=A",
@@ -234,24 +252,6 @@
      "link": "https://www.ytn.co.kr/_ln/0103_202612110350116710",
      "t": "2026-12-11T03:50:00+09:00",
      "by": "ytn.co.kr"
-    },
-    {
-     "title": "안산서 택시·배달 오토바이 교통사고…10대 배달기사 중상",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887846&plink=ORI&cooper=NAVER",
-     "t": "2026-12-11T02:41:00+09:00",
-     "by": "sbs.co.kr"
-    },
-    {
-     "title": "오토바이 막히자…\"정문 배달\" vs \"문 앞이 원칙\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887811&plink=ORI&cooper=NAVER",
-     "t": "2026-12-11T00:38:00+09:00",
-     "by": "sbs.co.kr"
-    },
-    {
-     "title": "경기 안산서 택시가 오토바이 들이받아‥10대 1명 중상",
-     "link": "https://imnews.imbc.com/news/2026/society/article/6872544_36918.html",
-     "t": "2026-12-10T23:37:00+09:00",
-     "by": "imnews.imbc.com"
     }
    ]
   },

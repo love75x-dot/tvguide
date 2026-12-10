@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-11 06:08 (한국 시간)
+갱신: 2026-12-11 07:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 370건) · 많이 다룬 방향: 주의, 절약
+- **김장** (계절 살림, 기사 369건) · 많이 다룬 방향: 주의, 절약
 - **난방** (계절 살림, 기사 45건) · 많이 다룬 방향: 절약, 추천
 - **곰팡이** (청소·세탁, 기사 32건) · 많이 다룬 방향: 주의, 추천
 - **전기요금** (생활비·절약, 기사 17건) · 많이 다룬 방향: 절약, 방법
@@ -33,6 +33,15 @@
 - 할인행사: 쓱데이(~2027-02-19), 블프, 십일절, 넾다세일, 코세페, 빅스마일
 
 ## 최근 리빙 소식
+- [위키 꿀팁 ] '휴지심' 링 절개를 넓혀 보세요…두꺼운 포장지에 주름이 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182285
+- 횟집 가업을 잇는 회심의 카드는 딸 (busan.com) https://www.busan.com/view/busan/view.php?code=2026120907424498919
+- "피부 관리도, 연말 파티도 집에서"…홈코노미족 유치 경쟁 (newsis.com) https://www.newsis.com/view/NISX20261210_0003904219
+- [문화연예 플러스] 쯔양의 따뜻한 나눔‥ 김장 봉사에 3천만 원 후원 (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nwtoday/article/6872604_37012.html
+- [겨울엔 이거지] “ 겨울철 집 보러 갈 땐”…결로·외풍까지 잡아내는 ... (dailian.co.kr) https://www.dailian.co.kr/news/view/1725728/?sc=Naver
+- 차승원, 캐시미어 입고 김장 ‥입맛 고급 아내 덕 요리 실력 일취월장(편... (newsen.com) https://www.newsen.com/news_view.php?uid=202612102024016110
+- '13남매 장녀' 남보라, 母와 앞치마 입고 홈쇼핑 등장..김치 사업가로 변... (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-11/202612110100068050005175
+- 이른 추위에 웃었던 난방 가전업계…이상고온에 '겨울 특수' 변수 (news1.kr) https://www.news1.kr/industry/general-industry/6379658
+- "환기 안 한 탓" vs "단열 부실"…원룸 '결로·곰팡이' 분쟁 (newsis.com) https://www.newsis.com/view/NISX20261210_0003904509
 - ‘연내 도입’ 공언했던 ‘산업용 전기요금 지역별 차등제’, 결국 해 ... (biz.chosun.com) https://biz.chosun.com/industry/company/2026/12/11/Y7RPOOGQSFH2BGGLPIFBSDBSTI/?utm_source=naver&utm_medium=original&utm_campaign=biz
 - 서울시·시설공단 겨울철 종합대책 가동…제설· 동파 대응 강화 (news1.kr) https://www.news1.kr/local/seoul/6383213
 - 美 연말 가계 최대 부담은 난방 ·전기요금…선물·여행 비용보다 앞서 (news1.kr) https://www.news1.kr/world/international-economy/6383326
@@ -44,12 +53,3 @@
 - 한국교통안전공단, 김천지역 취약계층에 동절기 에너지복지 지원 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=731548
 - 빗썸, 필리핀 중앙은행·세계은행과 '자금 세탁 방지' 운영 경험 공유…가... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=154762
 - 한국마사회 영남본부, 김장 에 담은 온정···기부금 1000만원도 쾌척 (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=91299
-- '13남매 장녀' 남보라, 母와 홈쇼핑까지 진출..김치 사업 열혈 행보 (osen.co.kr) http://www.osen.co.kr/article/G1112922092
-- 한화에너지 임직원들의 '건강한 동행', 대전·세종 겨울 녹인다 (ccnnews.co.kr) http://www.ccnnews.co.kr/news/articleView.html?idxno=419301
-- [위키꿀팁] 연근 자르자마자 '식촛물'에 담그는 시간, 갈변 막는 5~10분 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182268
-- 평창 고랭지 김장 축제위원회 장학기금 기탁 (kado.net) https://www.kado.net/news/articleView.html?idxno=2090718
-- 국제로타리 3721지구, 1300만원 상당 김장 기부 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1074913
-- 새마을금고중앙회, 김장 김치 23t 전국 2300가구에 전달 (thedailypost.kr) https://www.thedailypost.kr/news/articleView.html?idxno=117781
-- 전기요금 고지서, 왜 이렇게 비싼가 -- LADWP와 SCE 읽는 법 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512177
-- 마산자유무역지역기업협회, 난방 비 기탁 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600721
-- LH, 환아·취약계층 아동에 크리스마스 선물… 김장 김치 2억 5000만 원 구... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3778795

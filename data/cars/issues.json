@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T02:10:52.409941+09:00",
+ "updated": "2026-12-11T03:10:46.745095+09:00",
  "car": [
   {
    "name": "렉스턴 PHEV",
@@ -75,7 +75,7 @@
   },
   {
    "name": "자율주행",
-   "count": 21,
+   "count": 20,
    "items": [
     {
      "title": "더스윙, 15만대 모빌리티 운영 경험을 자율주행 기술로…스케일업 팁스...",
@@ -224,6 +224,12 @@
    "count": 10,
    "items": [
     {
+     "title": "안산서 택시·배달 오토바이 교통사고…10대 배달기사 중상",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887846&plink=ORI&cooper=NAVER",
+     "t": "2026-12-11T02:41:00+09:00",
+     "by": "sbs.co.kr"
+    },
+    {
      "title": "오토바이 막히자…\"정문 배달\" vs \"문 앞이 원칙\"",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887811&plink=ORI&cooper=NAVER",
      "t": "2026-12-11T00:38:00+09:00",
@@ -246,12 +252,30 @@
      "link": "https://www.newspim.com/news/view/20261210001497",
      "t": "2026-12-10T22:44:00+09:00",
      "by": "newspim.com"
+    }
+   ]
+  },
+  {
+   "name": "시민점검단",
+   "count": 3,
+   "items": [
+    {
+     "title": "한국교통안전공단, '라이더 도로안전 시민점검단' 시상…위험요인 9,653...",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=731547",
+     "t": "2026-12-11T02:38:00+09:00",
+     "by": "cstimes.com"
     },
     {
-     "title": "오토바이 막히자 \"정문 배달\"…플랫폼은 \"문 앞이 원칙\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887573&plink=ORI&cooper=NAVER",
-     "t": "2026-12-10T21:16:00+09:00",
-     "by": "sbs.co.kr"
+     "title": "교통안전공단-우아한청년들, '라이더 시민점검단' 우수활동자 시상",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434426",
+     "t": "2026-12-10T17:38:00+09:00",
+     "by": "daily.hankooki.com"
+    },
+    {
+     "title": "우아한청년들·한국교통안전공단, '2026 라이더 도로안전 시민점검단 시...",
+     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3171334",
+     "t": "2026-12-10T17:28:00+09:00",
+     "by": "ttlnews.com"
     }
    ]
   },

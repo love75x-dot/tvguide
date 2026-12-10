@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-11 02:10 (한국 시간)
+갱신: 2026-12-11 03:10 (한국 시간)
 ## 지금 뜨는 요리
 - **밥차** (편스토랑)
 - **반전** (편스토랑)
@@ -19,7 +19,6 @@
 - '흑백 요리 사3' 티저부터 난리난 이유 (etoday.co.kr) https://www.etoday.co.kr/news/view/2659070
 - 차승원, 임영웅도 반한 메뉴 뭐길래…여의도서 밥차 오픈(' 편스토랑 ') (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024447
 - 차승원, 편스토랑 뜬다…임영웅 반한 집밥 레시피 공개 (newsis.com) https://www.newsis.com/view/NISX20261209_0003901943
-- 차승원, 임영웅도 반한 특별 메뉴 공개…"요리할 때 신나" ( 편스토랑 ) (enews.imbc.com) http://enews.imbc.com/News/RetrieveNewsInfo/527592
 - 차승원, 김치 2개-국 2개 동시에 뚝딱… 레시피 공개한다 " 요리 할 땐 신나... (atstar1.com) http://www.atstar1.com/news/articleView.html?idxno=6041685
 - 이연복·이준·이원일·윤남노 출격, '흑백 요리 사3' 내년 1월 방영 확정 (wolyo.co.kr) https://www.wolyo.co.kr/news/articleView.html?idxno=321766
 - '흑백 요리 사' 박은영, 임신 "춤추면 태아 좋아해" (mediafine.co.kr) https://www.mediafine.co.kr/news/articleView.html?idxno=96552

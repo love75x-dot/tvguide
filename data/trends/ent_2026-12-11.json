@@ -18,19 +18,20 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
+   "last": "03:10",
    "best": 1,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
+    "nate_pop": 5,
     "nate_int": 5
    },
    "count": 1,
@@ -53,12 +54,13 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
+   "last": "03:10",
    "best": 1,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_pop",
@@ -137,12 +139,13 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
+   "last": "03:10",
    "best": 2,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_pop",
@@ -179,20 +182,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
+   "last": "03:10",
    "best": 4,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 8
+    "nate_pop": 6,
+    "nate_int": 7
    },
    "count": 2,
    "inrank": true
@@ -214,20 +218,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
+   "last": "03:10",
    "best": 5,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 7,
-    "nate_int": 6
+    "nate_pop": 8,
+    "nate_int": 8
    },
    "count": 1,
    "inrank": true
@@ -256,20 +261,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
+   "last": "03:10",
    "best": 6,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 7
+    "nate_pop": 7,
+    "nate_int": 6
    },
    "count": 2,
    "inrank": true
@@ -298,20 +304,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
+   "last": "03:10",
    "best": 7,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 17,
-    "nate_int": 13
+    "nate_pop": 20,
+    "nate_int": 22
    },
    "count": 2,
    "inrank": true
@@ -333,19 +340,20 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
+   "last": "03:10",
    "best": 4,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 6,
+    "nate_pop": 4,
     "nate_int": 4
    },
    "count": 1,
@@ -368,20 +376,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
+   "last": "03:10",
    "best": 6,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 18,
-    "nate_int": 14
+    "nate_pop": 12,
+    "nate_int": 16
    },
    "count": 1,
    "inrank": true
@@ -403,19 +412,20 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
+   "last": "03:10",
    "best": 4,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 34
+    "nate_int": 37
    },
    "count": 1,
    "inrank": true
@@ -437,20 +447,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
-   "best": 11,
+   "last": "03:10",
+   "best": 9,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 16,
-    "nate_int": 12
+    "nate_pop": 9,
+    "nate_int": 13
    },
    "count": 1,
    "inrank": true
@@ -459,35 +470,43 @@
    "id": "c12",
    "title": "남자들 다 눈 감아…에스파 카리나, 난리날 만한 큐트 섹시 산타걸",
    "titles": [
-    "남자들 다 눈 감아…에스파 카리나, 난리날 만한 큐트 섹시 산타걸"
+    "남자들 다 눈 감아…에스파 카리나, 난리날 만한 큐트 섹시 산타걸",
+    "\"남자들 다 눈 감아\" '950만뷰' 산타 카리나 또 떴다…이번엔 리본 달고 '..."
    ],
    "links": [
-    "https://news.nate.com/view/20261210n19677"
+    "https://news.nate.com/view/20261210n19677",
+    "https://news.nate.com/view/20261210n21328"
    ],
    "articles": [
     {
      "title": "남자들 다 눈 감아…에스파 카리나, 난리날 만한 큐트 섹시 산타걸",
      "link": "https://news.nate.com/view/20261210n19677",
      "media": "뉴스엔"
+    },
+    {
+     "title": "\"남자들 다 눈 감아\" '950만뷰' 산타 카리나 또 떴다…이번엔 리본 달고 '...",
+     "link": "https://news.nate.com/view/20261210n21328",
+     "media": "헤럴드뮤즈"
     }
    ],
    "first": "00:08",
-   "last": "02:10",
+   "last": "03:10",
    "best": 13,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 29,
-    "nate_int": 22
+    "nate_pop": 14,
+    "nate_int": 21
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -507,19 +526,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
+   "last": "03:10",
    "best": 11,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 38
+    "nate_pop": 28,
+    "nate_int": 36
    },
    "count": 1,
    "inrank": true
@@ -541,12 +562,13 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
+   "last": "03:10",
    "best": 9,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_pop",
@@ -575,20 +597,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
+   "last": "03:10",
    "best": 8,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 15,
-    "nate_int": 11
+    "nate_pop": 23,
+    "nate_int": 19
    },
    "count": 1,
    "inrank": true
@@ -610,20 +633,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
+   "last": "03:10",
    "best": 13,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 28
+    "nate_pop": 30,
+    "nate_int": 25
    },
    "count": 1,
    "inrank": true
@@ -652,20 +676,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
+   "last": "03:10",
    "best": 17,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 24,
-    "nate_int": 23
+    "nate_pop": 25,
+    "nate_int": 28
    },
    "count": 2,
    "inrank": true
@@ -687,20 +712,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
-   "best": 11,
+   "last": "03:10",
+   "best": 10,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
-    "nate_int": 19
+    "nate_pop": 10,
+    "nate_int": 17
    },
    "count": 1,
    "inrank": true
@@ -722,20 +748,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
+   "last": "03:10",
    "best": 10,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 18
+    "nate_pop": 15,
+    "nate_int": 15
    },
    "count": 1,
    "inrank": true
@@ -787,20 +814,20 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
+   "last": "03:10",
    "best": 21,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 21
+    "nate_int": 23
    },
    "count": 1,
    "inrank": true
@@ -870,11 +897,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 40
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c24",
@@ -900,20 +925,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
+   "last": "03:10",
    "best": 14,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 16
+    "nate_pop": 16,
+    "nate_int": 14
    },
    "count": 2,
    "inrank": true
@@ -935,19 +961,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
+   "last": "03:10",
    "best": 26,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 33
+    "nate_pop": 29,
+    "nate_int": 30
    },
    "count": 1,
    "inrank": true
@@ -969,20 +997,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
+   "last": "03:10",
    "best": 20,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 30
+    "nate_pop": 21,
+    "nate_int": 20
    },
    "count": 1,
    "inrank": true
@@ -1004,20 +1033,20 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
+   "last": "03:10",
    "best": 23,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 28,
-    "nate_int": 31
+    "nate_int": 24
    },
    "count": 1,
    "inrank": true
@@ -1039,20 +1068,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
+   "last": "03:10",
    "best": 15,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 19,
-    "nate_int": 20
+    "nate_pop": 18,
+    "nate_int": 18
    },
    "count": 1,
    "inrank": true
@@ -1104,18 +1134,19 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
+   "last": "03:10",
    "best": 24,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 39
+    "nate_int": 47
    },
    "count": 1,
    "inrank": true
@@ -1137,18 +1168,19 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
+   "last": "03:10",
    "best": 25,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 35
+    "nate_int": 38
    },
    "count": 1,
    "inrank": true
@@ -1199,18 +1231,21 @@
     }
    ],
    "first": "00:08",
-   "last": "01:08",
+   "last": "03:10",
    "best": 31,
    "hours": [
     "00:08",
-    "01:08"
+    "01:08",
+    "03:10"
    ],
    "srcs": [
     "nate_int"
    ],
-   "now": {},
+   "now": {
+    "nate_int": 49
+   },
    "count": 1,
-   "inrank": false
+   "inrank": true
   },
   {
    "id": "c34",
@@ -1229,19 +1264,20 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
+   "last": "03:10",
    "best": 29,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 36
+    "nate_int": 39
    },
    "count": 1,
    "inrank": true
@@ -1263,20 +1299,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
-   "best": 15,
+   "last": "03:10",
+   "best": 12,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 15
+    "nate_pop": 19,
+    "nate_int": 12
    },
    "count": 1,
    "inrank": true
@@ -1285,33 +1322,41 @@
    "id": "c36",
    "title": "34기 영숙, 라방 말미 오열…\"지난주 母 돌아가셔, 악플 나아져 다행\"",
    "titles": [
-    "34기 영숙, 라방 말미 오열…\"지난주 母 돌아가셔, 악플 나아져 다행\""
+    "34기 영숙, 라방 말미 오열…\"지난주 母 돌아가셔, 악플 나아져 다행\"",
+    "34기 영숙, 순자 타투 폭로하더니…\"먼저 문신 좋다고 해, 숨길 의지 없는 ..."
    ],
    "links": [
-    "https://news.nate.com/view/20261210n22563"
+    "https://news.nate.com/view/20261210n22563",
+    "https://news.nate.com/view/20261210n23645"
    ],
    "articles": [
     {
      "title": "34기 영숙, 라방 말미 오열…\"지난주 母 돌아가셔, 악플 나아져 다행\"",
      "link": "https://news.nate.com/view/20261210n22563",
      "media": "스타뉴스"
+    },
+    {
+     "title": "34기 영숙, 순자 타투 폭로하더니…\"먼저 문신 좋다고 해, 숨길 의지 없는 ...",
+     "link": "https://news.nate.com/view/20261210n23645",
+     "media": "스포츠조선"
     }
    ],
    "first": "00:08",
-   "last": "02:10",
-   "best": 34,
+   "last": "03:10",
+   "best": 32,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 41
+    "nate_int": 32
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -1360,18 +1405,23 @@
     }
    ],
    "first": "00:08",
-   "last": "01:08",
-   "best": 42,
+   "last": "03:10",
+   "best": 27,
    "hours": [
     "00:08",
-    "01:08"
+    "01:08",
+    "03:10"
    ],
    "srcs": [
-    "nate_int"
+    "nate_int",
+    "nate_pop"
    ],
-   "now": {},
+   "now": {
+    "nate_pop": 27,
+    "nate_int": 40
+   },
    "count": 1,
-   "inrank": false
+   "inrank": true
   },
   {
    "id": "c39",
@@ -1390,18 +1440,19 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
-   "best": 43,
+   "last": "03:10",
+   "best": 41,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 45
+    "nate_int": 41
    },
    "count": 1,
    "inrank": true
@@ -1423,18 +1474,19 @@
     }
    ],
    "first": "00:08",
-   "last": "02:10",
-   "best": 46,
+   "last": "03:10",
+   "best": 43,
    "hours": [
     "00:08",
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 49
+    "nate_int": 43
    },
    "count": 1,
    "inrank": true
@@ -1472,11 +1524,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 50
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c42",
@@ -1502,11 +1552,12 @@
     }
    ],
    "first": "01:08",
-   "last": "02:10",
+   "last": "03:10",
    "best": 2,
    "hours": [
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_pop",
@@ -1536,19 +1587,20 @@
     }
    ],
    "first": "01:08",
-   "last": "02:10",
+   "last": "03:10",
    "best": 24,
    "hours": [
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 30,
-    "nate_int": 24
+    "nate_pop": 24,
+    "nate_int": 26
    },
    "count": 1,
    "inrank": true
@@ -1570,17 +1622,18 @@
     }
    ],
    "first": "01:08",
-   "last": "02:10",
-   "best": 47,
+   "last": "03:10",
+   "best": 42,
    "hours": [
     "01:08",
-    "02:10"
+    "02:10",
+    "03:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 47
+    "nate_int": 42
    },
    "count": 1,
    "inrank": true
@@ -1610,9 +1663,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "03:10",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-11T02:10:48.519398+09:00",
+ "updated": "2026-12-11T03:10:43.362370+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T02:10:52.409941+09:00",
+ "updated": "2026-12-11T03:10:46.745095+09:00",
  "topics": [
   {
    "name": "독감",
@@ -45,6 +45,48 @@
    ]
   },
   {
+   "name": "혈당",
+   "kind": "질환·증상",
+   "count": 23,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "“응급의학과 교수가 안 먹는 음식”… 혈당 급격히 뛰게 하는 ‘빵·떡...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/10/2026121002800.html",
+     "t": "2026-12-11T03:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "“밥 먹고 바나나 한 개쯤이야?”⋯ 혈당 신경 쓰인다면 ‘이렇게’ 드세...",
+     "link": "https://kormedi.com/?p=2921972",
+     "t": "2026-12-10T22:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "혈당 때문에 ‘이것’ 끊었던 이경규…하루 여섯 그릇 먹방, 괜찮나?",
+     "link": "https://kormedi.com/?p=2920944",
+     "t": "2026-12-10T21:03:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "“기름진 맛 시원해지고, 식후 혈당 잡는다” 케이윌이 라멘에 넣은 ‘식...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/10/2026121002705.html",
+     "t": "2026-12-10T19:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "혈당 에 너무 신경 쓰면 ‘독’⋯완벽하게 관리 하려다 삶의 질 ‘뚝’",
+     "link": "https://kormedi.com/?p=2922569",
+     "t": "2026-12-10T18:02:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "유산균",
    "kind": "영양제",
    "count": 22,
@@ -79,48 +121,6 @@
      "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46097",
      "t": "2026-12-08T16:12:00+09:00",
      "by": "s-journal.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "혈당",
-   "kind": "질환·증상",
-   "count": 22,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "“밥 먹고 바나나 한 개쯤이야?”⋯ 혈당 신경 쓰인다면 ‘이렇게’ 드세...",
-     "link": "https://kormedi.com/?p=2921972",
-     "t": "2026-12-10T22:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "혈당 때문에 ‘이것’ 끊었던 이경규…하루 여섯 그릇 먹방, 괜찮나?",
-     "link": "https://kormedi.com/?p=2920944",
-     "t": "2026-12-10T21:03:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“기름진 맛 시원해지고, 식후 혈당 잡는다” 케이윌이 라멘에 넣은 ‘식...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/10/2026121002705.html",
-     "t": "2026-12-10T19:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "혈당 에 너무 신경 쓰면 ‘독’⋯완벽하게 관리 하려다 삶의 질 ‘뚝’",
-     "link": "https://kormedi.com/?p=2922569",
-     "t": "2026-12-10T18:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“설탕보다 250배 단데, 혈당 부담은 적다” 육중완이 시장서 발견한 ‘...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/10/2026121002059.html",
-     "t": "2026-12-10T14:18:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },

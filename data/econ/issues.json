@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-11T02:10:52.409941+09:00",
+ "updated": "2026-12-11T03:10:46.745095+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
-   "count": 35,
+   "count": 34,
    "pinned": true,
    "items": [
+    {
+     "title": "[패트롤] 인천시-인천시의회-인천시교육청-인천교통공사-인천관광공사",
+     "link": "https://www.ekn.kr/web/view.php?key=20261211022441764",
+     "t": "2026-12-11T02:20:00+09:00",
+     "by": "ekn.kr"
+    },
     {
      "title": "복기왕 의원, '읍내리지내 입체교차로' 정식 개통 환영",
      "link": "https://www.newstnt.com/news/articleView.html?idxno=733603",
@@ -47,12 +53,6 @@
      "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2411281",
      "t": "2026-12-10T23:42:00+09:00",
      "by": "webeconomy.co.kr"
-    },
-    {
-     "title": "[사설] 부울경 광역 교통망, 계획 넘어 실행이 답",
-     "link": "http://www.gnmaeil.com/news/articleView.html?idxno=600771",
-     "t": "2026-12-10T23:26:00+09:00",
-     "by": "gnmaeil.com"
     }
    ]
   },
@@ -168,9 +168,15 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 24,
+   "count": 25,
    "pinned": true,
    "items": [
+    {
+     "title": "젠슨 황, 불륜→'연봉 1320원' 충격 근황...\"2500억 주식보상도 박탈\"",
+     "link": "https://www.mt.co.kr/world/2026/12/11/2026121019442426664",
+     "t": "2026-12-11T03:00:00+09:00",
+     "by": "mt.co.kr"
+    },
     {
      "title": "[PB가 들려주는 재테크 이야기]퇴직금, 노후의 든든한 생활비 가 되려면",
      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074954",
@@ -212,12 +218,6 @@
      "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72591",
      "t": "2026-12-10T22:58:00+09:00",
      "by": "youngnong.co.kr"
-    },
-    {
-     "title": "휘발유 가격 내려도 물가는 여전히 고공행진…11월 소비자물가 3.7% 상승",
-     "link": "https://www.radiokorea.com/news/article.php?uid=512176",
-     "t": "2026-12-10T22:56:00+09:00",
-     "by": "radiokorea.com"
     }
    ]
   },
@@ -225,6 +225,12 @@
    "name": "금리",
    "count": 27,
    "items": [
+    {
+     "title": "모건스탠리·바클레이스, 내년 美 금리 인상 전망 상향",
+     "link": "https://www.g-enews.com/view.php?ud=2026121021144340179a1f309431_1",
+     "t": "2026-12-11T03:02:00+09:00",
+     "by": "g-enews.com"
+    },
     {
      "title": "트럼프, 연준 금리 인상에 \"실망…워시, 이사회와 맞서야\"",
      "link": "https://www.fnnews.com/news/202612110027580900",
@@ -248,19 +254,19 @@
      "link": "https://www.hankyung.com/article/2026121027401",
      "t": "2026-12-11T00:23:00+09:00",
      "by": "hankyung.com"
-    },
-    {
-     "title": "국고채 금리 대체로 상승…3년물 연 3.628%·10년물 3.730%",
-     "link": "http://www.kjdaily.com/article.php?aid=1796915830695155276",
-     "t": "2026-12-11T00:20:00+09:00",
-     "by": "kjdaily.com"
     }
    ]
   },
   {
    "name": "물가",
-   "count": 16,
+   "count": 17,
    "items": [
+    {
+     "title": "미국 11월 물가 3.7% 상승…기름값 내렸지만 물가 부담 여전",
+     "link": "https://news.mtn.co.kr/article/2026121102244698126",
+     "t": "2026-12-11T02:26:00+09:00",
+     "by": "mtn.co.kr"
+    },
     {
      "title": "뉴욕증시, 美 물가 3.7% 상승에 일제히 하락… 추가 긴축 우려",
      "link": "https://biz.chosun.com/international/international_economy/2026/12/11/7BF3XBH4NBFSRJNK6OQXB36GLY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
@@ -284,12 +290,6 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=851236",
      "t": "2026-12-10T23:56:00+09:00",
      "by": "jemin.com"
-    },
-    {
-     "title": "미국 11월 소비자 물가 , 유가 하락에 오름세 꺾여…전월 대비 0.1%↓",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735970&ref=A",
-     "t": "2026-12-10T23:53:00+09:00",
-     "by": "kbs.co.kr"
     }
    ]
   },
@@ -297,6 +297,12 @@
    "name": "아파트",
    "count": 14,
    "items": [
+    {
+     "title": "서울 아파트 매매가 96주 만에 하락…주택공급 촉진 이어간다",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3778868",
+     "t": "2026-12-11T03:08:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "서울 아파트 시장 '찬바람'... 전세 는 96주째 상승 행진",
      "link": "https://www.ytn.co.kr/_ln/0102_202612110037004373",
@@ -320,12 +326,6 @@
      "link": "https://www.kwnews.co.kr/article/20261210501717",
      "t": "2026-12-11T00:02:00+09:00",
      "by": "kwnews.co.kr"
-    },
-    {
-     "title": "한국부동산원, 전국 아파트 매매 0.02%· 전세 0.07% 상승…서울 매매 는 ...",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3778773",
-     "t": "2026-12-10T22:50:00+09:00",
-     "by": "gukjenews.com"
     }
    ]
   },

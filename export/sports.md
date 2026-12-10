@@ -1,12 +1,12 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-11 02:10 (한국 시간)
+갱신: 2026-12-11 03:10 (한국 시간)
 ## 지금 화제인 선수·팀
 - **구자욱** (야구, 기사 101건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상
-- **안세영** (기타 종목, 기사 70건) · 많이 다룬 방향: 경기 결과
+- **안세영** (기타 종목, 기사 71건) · 많이 다룬 방향: 경기 결과
 - **K리그** (축구, 기사 64건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
 - **손흥민** (축구, 기사 52건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
+- **이강인** (축구, 기사 46건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **김도영** (야구, 기사 45건) · 많이 다룬 방향: 경기 결과, 이적·계약
-- **이강인** (축구, 기사 43건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
 - **김민재** (축구, 기사 19건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과
 - **쇼트트랙** (기타 종목, 기사 14건) · 많이 다룬 방향: 부상, 대표팀
 - **KLPGA** (골프, 기사 11건) · 많이 다룬 방향: 경기 결과
@@ -33,17 +33,23 @@
 4. **안세영** (언론사 21곳)
    - "배드민턴 실력을 어떻게 향상시켜야 할까요?" 안세영 이래서 여제구나... https://www.mydaily.co.kr/page/view/2026121015053686183
    - " 안세영 , 미야자키에 0-2 완패…1월 신제도에선 그렇다"→中 ' 안세영 죽... https://www.xportsnews.com/article/2227944
-   - 안세영 , 미야자키에 역전승…월드투어 파이널스 2연승 https://www.gukjenews.com/news/articleView.html?idxno=3778814
-5. **손흥민** (언론사 17곳)
+   - "15점제로는 안세영 , 미야자키에 0-2 패배"…中 ' 안세영 죽이기' 신점수... https://www.xportsnews.com/article/2227944
+5. **이강인** (언론사 17곳)
+   - "성실히 움직였지만 경기 흐름에 관여하지 못했다" 이강인 또다시 아쉬... https://mhnse.com/news/articleView.html?idxno=1732703
+   - [오피셜] 충격 '공식발표', 이강인 은 저승사자? 골 넣은 팀 감독 또 잘렸... https://www.xportsnews.com/article/2227945
+   - [오피셜] 마침내 재계약 공식발표 떴다! ‘韓축구 에이스’ 이강인 노렸... https://www.goal.com/kr/뉴스/a/blt87eaa98ffcc7a268
+6. **손흥민** (언론사 17곳)
    - "어려운 결정이었다"…심장마비로 두 번 쓰러진 손흥민 절친, 현역 은퇴... https://www.mydaily.co.kr/page/view/2026121015464326575
    - '단 1명' 유일한 1차 지명... 'U20 월드컵 스타' 이하은 " 손흥민 처럼 양... https://www.starnewskorea.com/sports/2026/12/11/2026121011584386999
    - 손흥민 도 "놀라운 커리어 보낸 걸 축하해" 메시지…'기적의 아이콘' 에... https://www.interfootball.co.kr/news/articleView.html?idxno=700416
-6. **이강인** (언론사 16곳)
-   - " 이강인 퇴장당해야 했다" 쿠르투아의 판정 불만→前 심판은 "ATM 선수들... https://www.interfootball.co.kr/news/articleView.html?idxno=700420
-   - " 이강인 이 날 속였다" "역대급 사기꾼" 심상치 않은 AT 마드리드 팬들의... https://www.spotvnews.co.kr/news/articleView.html?idxno=1024637
-   - '韓 에이스' 이강인 , 바에나 부상으로 '조기 투입'...西 매체 "볼 소유에... https://www.mydaily.co.kr/page/view/2026121018263645030
 
 ## 최근 24시간 스포츠 소식
+- "성실히 움직였지만 경기 흐름에 관여하지 못했다" 이강인 또다시 아쉬... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1732703
+- 미국 징가스·콜레스닉, 그랑프리 파이널 아이스댄스 경쟁 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3778857
+- 프랑스 케빈 아이모즈, 충칭 그랑프리 파이널 남자 쇼트 출전 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3778856
+- 푸르니에 보드리와 시제론, 충칭서 아이스 댄스 경기 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3778855
+- [오피셜] 충격 '공식발표', 이강인 은 저승사자? 골 넣은 팀 감독 또 잘렸... (xportsnews.com) https://www.xportsnews.com/article/2227945
+- [오피셜] 마침내 재계약 공식발표 떴다! ‘韓축구 에이스’ 이강인 노렸... (goal.com) https://www.goal.com/kr/뉴스/a/blt87eaa98ffcc7a268
 - 두 얼굴의 벤투, 징크스 깨고 명가 재건 이끌까 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612110200006?pt=nv
 - " 이강인 퇴장당해야 했다" 쿠르투아의 판정 불만→前 심판은 "ATM 선수들... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700420
 - '아뿔사!' 韓 국가대표 CB에게 닥친 위기…'개막 후 7경기 연속 선발' 이... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102113
@@ -53,6 +59,7 @@
 - "배드민턴 실력을 어떻게 향상시켜야 할까요?" 안세영 이래서 여제구나... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121015053686183
 - [GOAL 인터뷰] 현대가 더비서 기립박수 받으며 '아름다운 퇴장'…이용 코... (goal.com) https://www.goal.com/kr/뉴스/a/blt99adfe50d1bb5e5e
 - " 안세영 , 미야자키에 0-2 완패…1월 신제도에선 그렇다"→中 ' 안세영 죽... (xportsnews.com) https://www.xportsnews.com/article/2227944
+- "15점제로는 안세영 , 미야자키에 0-2 패배"…中 ' 안세영 죽이기' 신점수... (xportsnews.com) https://www.xportsnews.com/article/2227944
 - 안세영 , 미야자키에 역전승…월드투어 파이널스 2연승 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3778814
 - '韓 에이스' 이강인 , 바에나 부상으로 '조기 투입'...西 매체 "볼 소유에... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121018263645030
 - [오피셜] ‘창단 10주년 도약 나선다!’ 프로축구 안산, 새 사령탑에 임... (goal.com) https://www.goal.com/kr/뉴스/a/blt6e1d7d74d8c4e6d8
@@ -67,10 +74,3 @@
 - [오피셜] 충격의 공식발표 '클럽서 성폭행 혐의→4년6개월 징역→14개월... (sportschosun.com) https://www.sportschosun.com/football/2026-12-10/202612100100066690005091
 - “패스, 패스, 패스, 패스, 패스”…여섯 번 만에 이하은 이름이 불렸다 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612110100006?pt=nv
 - [오피셜] ‘8개월 동행 마무리’ 프로축구 충남아산, 구단 최초 외국인... (goal.com) https://www.goal.com/kr/뉴스/a/blt9dc2ff9f002323e3
-- '조국 배신 논란' 금메달 스타, 막상 '아시아인 폭행 사망사건' 침묵 '도... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/11/2026121015235585093
-- '배드민턴 GOAT' 안세영 이럴 수가 "몸이 잘 움직이지 않았다" 철렁 고백... (sportschosun.com) https://www.sportschosun.com/sports-news/2026-12-10/202612100100066840005103
-- '최지훈 67억→구자욱 308억→홍창기 100억' FA 광풍 속 GG급 외야수 겨... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121015335555153
-- 월드컵 16강 이끈 벤투, 4년 만에 한국 복귀 (chosun.com) https://www.chosun.com/sports/football/2026/12/11/XWXUKPTX35F2JNOXC6NPKBJ57Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- ‘출루왕’ 홍창기, 4년 100억에 KIA 이적 (chosun.com) https://www.chosun.com/sports/baseball/2026/12/11/URZWLD6MMRGO5MSDCIHPDTDKJM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- “토레스를 김하성 으로 교체, 분명한 다운그레이드” 美굴욕…한물간 ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121100350661834
-- 홍창기 100억 계약 따냈다! 이제 시선은 김호령으로…KIA 제안 고사했었... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024653

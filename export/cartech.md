@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-11 01:08 (한국 시간)
+갱신: 2026-12-11 02:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **렉스턴 PHEV** (언론사 35곳)
    - KGM, '렉스턴 PHEV' 테크 프리뷰 개최···핵심 기술 공개 http://www.finomy.com/news/articleView.html?idxno=269588
@@ -21,10 +21,10 @@
    - 위성곤 지사, 전기차 구매 보조금 지원 확대 요청 https://jejumbc.com/NewsArticle/878241
    - 제주도, 재정특례 반영... 전기차 정부에 재정지원 확대 요청 https://www.newsjeju.net/news/articleView.html?idxno=429675
    - 현대차·기아, 캐나다 수출 好好… 전기차 보조금 유지에 '질주' https://www.asiatoday.co.kr/kn/view.php?key=20261211010004507
-6. **로봇** (언론사 21곳)
+6. **로봇** (언론사 20곳)
+   - 코윈로보틱스, 반도체 Wafer 이송 로봇 사업 본격화 https://www.irobotnews.com/news/articleView.html?idxno=50055
    - 로봇 활용 강국 한국, 희토류 등 핵심 소재·부품 자립은 과제 https://www.koreaittimes.com/news/articleView.html?idxno=160031
    - 대구시, AI·로봇으로 주력 산업 재편…‘지방시대 엑스포’서 미래 성... http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/10/2026121080206.html
-   - 인제대·김해시, 12일 AI·로봇 코딩대회 개최 http://www.gimhaenews.co.kr/news/articleView.html?idxno=54609
 
 ## 지금 화제인 차
 - **렉스턴** 기사 45건 · 출시
@@ -54,11 +54,11 @@
    - 청담 고급 아파트 ‘배달 오토바이 금지’ 논란…라이더들 ‘차별’ 반... https://www.kukinews.com/article/view/kuk202612100198?mtm_campaign=naver
 
 ## 지금 IT 이슈
-1. **사이버 공격** (언론사 20곳)
+1. **사이버 공격** (언론사 19곳)
    - 사이버 공격에 멈췄던 LG엔솔…87시간 만에 국내외 생산시설 전면 재가... https://www.industrynews.co.kr/news/articleView.html?idxno=91201
    - LG엔솔, 사이버 공격에 멈췄던 공장 15곳 사흘만에 모두 재가동 https://www.joongang.co.kr/article/25486148
    - LG엔솔, 사이버 공격 나흘 만에 글로벌 전 공장 생산 재개 https://zdnet.co.kr/view/?no=20261209234022
-2. **LG엔솔** (언론사 28곳)
+2. **LG엔솔** (언론사 25곳)
    - LG엔솔 글로벌 공장 모두 정상화…정부, LG 계열사 침해 연관성 조사 https://magazine.hankyung.com/business/article/202612103041b
    - 사이버 공격에 멈췄던 LG엔솔…87시간 만에 국내외 생산시설 전면 재가... https://www.industrynews.co.kr/news/articleView.html?idxno=91201
    - LG엔솔, 사이버 공격에 멈췄던 공장 15곳 사흘만에 모두 재가동 https://www.joongang.co.kr/article/25486148
@@ -70,16 +70,19 @@
    - LG U+, 구독 플랫폼 '유독'에 AI 회의록 서비스 '티로' 출시 https://www.ziksir.com/news/articleView.html?idxno=156538
    - LG유플러스, 유독에 AI 회의록 '티로' 추가…AI 구독 상품 13종으로 확대 https://www.m-i.kr/news/articleView.html?idxno=2029718
    - LG유플러스 유독, AI 회의록 '티로' 출시 ..상품 13종으로 늘려 https://www.dizzotv.com/site/data/html_dir/2026/12/10/2026121080107.html
-5. **개인정보 유출** (언론사 10곳)
+5. **글로벌** (언론사 24곳)
+   - K-인디게임, 기발한 상상력으로 글로벌 무대 두드리다 https://www.ajunews.com/view/20261209162958698
+   - 글로벌 파운드리 매출 14% 증가에도 삼성전자 입지 위축…TSMC와 격차 68... https://www.businesskorea.co.kr/news/articleView.html?idxno=283461
+   - ‘글로벌 공룡’ 독점 깬 K-효소 기술… HLB제넥스, 반도체 ·분유 소재 ... https://www.geconomy.co.kr/news/article.html?no=326846
+6. **개인정보 유출** (언론사 10곳)
    - 롯데온, 고객 714만명 개인정보 유출···경찰 수사 의뢰 https://www.smartbizn.com/news/articleView.html?idxno=162176
    - 개인정보 위, 중소기업·공공기관 개인정보 유출 예방 지원…11일부터 접... https://www.m-i.kr/news/articleView.html?idxno=2029774
    - 롯데온, 고객 714만명 개인정보 유출…이름·휴대폰번호·환불계좌 등 https://www.mydaily.co.kr/page/view/2026121021311863295
-6. **삼성전자** (언론사 15곳)
-   - 삼성전자·TSMC 파운드리 점유율 격차 68.6%p…中 SMIC 추격 http://www.kjdaily.com/article.php?aid=1796915906695157276
-   - 글로벌 파운드리 매출 14% 증가에도 삼성전자 입지 위축…TSMC와 격차 68... https://www.businesskorea.co.kr/news/articleView.html?idxno=283461
-   - "안경 쓰고 AI와 대화한다"…젠틀몬스터·구글·삼성전자 손잡은 스마트... https://www.gpkorea.com/news/articleView.html?idxno=149521
 
 ## 최근 자동차·오토바이 소식
+- 2030년 부활 선언한 마세라티, 中 기술 활용해 승부수 띄운다 (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=602950
+- 코윈로보틱스, 반도체 Wafer 이송 로봇 사업 본격화 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50055
+- 트럼프는 '휴전 연장', 의회는 '중국車 빗장'…거래·안보 따로 간다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01154566645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 中 자동차 수출, 세계 첫 1000만대 돌파 (chosun.com) https://www.chosun.com/economy/auto/2026/12/11/GZV2FMXUVFGHROHVYFNYQNI46I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 中자동차 자국 시장 판매량, 올해 22.5% 감소 (chosun.com) https://www.chosun.com/economy/auto/2026/12/11/ZVLUDCCFW5EG7C3AVJYAKKQ4GQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - “중국차는 車 펜타닐”… 미국 내 판매금지법 하원 통과 (chosun.com) https://www.chosun.com/economy/industry-company/2026/12/11/MDCBASNOWBHZNJ5ZTOHJ7GQ3GA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -97,11 +100,13 @@
 - 경기 안산서 택시가 오토바이 들이받아‥10대 1명 중상 (imnews.imbc.com) https://imnews.imbc.com/news/2026/society/article/6872544_36918.html
 - 배달 오토바이 출입 막은 강남 아파트…배달기사 따라가 보니 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735962&ref=A
 - 딥엑스, GPU로 개발하고 NPU로 양산한다…CES 2027서 피지컬 AI 상용화 기... (venturesquare.net) https://www.venturesquare.net/1135843/
-- 세계 최강이 물러서다…'미국은 왜 중국을 막지 못하는가' (yna.co.kr) https://www.yna.co.kr/view/AKR20261210205300005?input=1195m
-- 배기가스 부품 강자 코렌스, 방산으로 영토 넓힌다…한화와 美 앨라배마... (kukinews.com) https://www.kukinews.com/article/view/kuk202612100282?mtm_campaign=naver
-- 김해시, 국·도비 1조4031억 확보 '역대 최대' (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600743
 
 ## 최근 IT 소식
+- 화웨이 워치 에어, 6.9mm 두께로 애플워치보다 3mm 얇아…배터리도 최대... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182273
+- WHO, 에볼라 확산 민주콩고 '6개월 휴전' 촉구 (yna.co.kr) https://www.yna.co.kr/view/AKR20261211003400099?input=1195m
+- 트럼프, 하원 출석 앞둔 젠슨 황 엄호…"칩 만드는 천재" (news1.kr) https://www.news1.kr/world/usa-canada/6383313
+- 트럼프와 맞섰던 아모데이, 美타임 '올해의 인물' 선정 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01174246645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 구글 제미나이 포 홈, 말로 알려 준 강아지 이름·손전등 위치 기억…미... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182272
 - 사이게임즈, NHN테코러스 해킹 에 서버 AWS로 통째 이전…우마무스메 23일... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182269
 - 中 반도체 무섭게 쫓아온다더니…삼전닉스 개미들 주목할 분석 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110002&t=NN
 - 새로운 다크에덴을 만나보세요 (gametoc.co.kr) https://www.gametoc.co.kr/news/articleView.html?idxno=113923
@@ -117,8 +122,3 @@
 - 소 떼를 몰거나 고블린이 되어 뗏목을 만들거나, 더 갱 스튜디오 협동 ... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=228863
 - 식단표 만들고 최저가 구매까지 한 번에… 인스타 게시물로 주말 나들이... (kmib.co.kr) https://www.kmib.co.kr/article/20261210502402
 - 브로드컴에 기대 거는 월가...2028년 AI 매출은 여전히 불안[박신영의 개... (hankyung.com) https://www.hankyung.com/article/202612113128i
-- 피델리티 “비트코인 새 주소로 옮기고 기존 주소 재사용 말아야” (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796916166695067276
-- "전기만으로 141km, 완충·주유 시 1191km 달린다"… 내년 1월 출격 '렉스... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93123
-- 삼성전자·TSMC 파운드리 점유율 격차 68.6%p…中 SMIC 추격 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796915906695157276
-- SK하이닉스, 말레이시아에 메모리 반도체 후공정 공장 짓는다 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1796915605695156276
-- 크리스마스이브엔 혼자 온 여행자끼리 모인다 [주간 여행산업 동향] (traveltimes.co.kr) https://www.traveltimes.co.kr/news/articleView.html?idxno=500909

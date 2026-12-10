@@ -1,11 +1,11 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-11 01:08 (한국 시간)
+갱신: 2026-12-11 02:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 37곳)
+1. **도로·교통·철도 호재** (언론사 35곳)
    - 복기왕 의원, '읍내리지내 입체교차로' 정식 개통 환영 https://www.newstnt.com/news/articleView.html?idxno=733603
    - 복기왕 의원 "국토부·대전청과 공정 점검... 개통 이 끝 아닌 새 출발점... https://www.ngonews.kr/news/articleView.html?idxno=245710
    - " 철도 접근성 개선·시군 연계 강화… 균형성장 핵심 과제" https://www.kado.net/news/articleView.html?idxno=2090667
-2. **부동산 호재** (언론사 25곳)
+2. **부동산 호재** (언론사 23곳)
    - 강릉시 '재정부담'에 재개발 해법 막막 https://www.kado.net/news/articleView.html?idxno=2090680
    - 김정애 서울시의원 "정비사업 시민교육 확대해야"…예산 감액 속 홍보 ... https://www.fntoday.co.kr/news/articleView.html?idxno=405908
    - 경북체육회, 안동 도청 신도시 시대 연다…신축 회관서 10일부터 업무 https://www.pressian.com/pages/articles/2026121022240210172?utm_source=naver&utm_medium=search
@@ -25,18 +25,18 @@
    - 뉴욕증시, 美 물가 3.7% 상승에 일제히 하락… 추가 긴축 우려 https://biz.chosun.com/international/international_economy/2026/12/11/7BF3XBH4NBFSRJNK6OQXB36GLY/?utm_source=naver&utm_medium=original&utm_campaign=biz
    - [사설]고 물가 에 공공요금 줄인상, 주름 잡힌 서민 가계 https://www.kwnews.co.kr/article/20261210500082
    - 뉴욕증시, 물가 부담·AI 투자 우려에 동반 약세…다우·나스닥·S&P500 하... https://www.jemin.com/news/articleView.html?idxno=851237
-7. **아파트** (언론사 15곳)
+7. **아파트** (언론사 14곳)
    - 서울 아파트 시장 '찬바람'... 전세 는 96주째 상승 행진 https://www.ytn.co.kr/_ln/0102_202612110037004373
    - 서울 아파트 값 2주 연속 하락… 전셋값은 오름 폭 커져 https://www.chosun.com/economy/real_estate/2026/12/11/A7T2KV76PNFDZCTZSGUKJUYJAQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 14년래 최고 금리 에 아파트 입주전망 급락 https://www.ksilbo.co.kr/news/articleView.html?idxno=1074955
-8. **조정 국면** (언론사 7곳)
+8. **추가 긴축** (언론사 7곳)
+   - 미국 11월 CPI, 유가 진정에 하락…추가 긴축 가능성 여전 https://www.bloter.net/news/articleView.html?idxno=681042
+   - 美 근원 CPI 상승률 6개월 만에 최고…추가 긴축 가능성 여전(종합) https://view.asiae.co.kr/article/2026121101571388445
+   - 국제 금값, 연준 추가 긴축에 1.8% 하락…은 4.2%↓ https://www.g-enews.com/view.php?ud=2026121019044027629a1f309431_1
+9. **조정 국면** (언론사 7곳)
    - [사진] 대통령 “ 코스피 급격히 올라, 이제 조정 국면” https://www.joongang.co.kr/article/25486591
    - 이재명 대통령 "한국 증시 여전히 저평가…지금은 조정 국면" https://www.the-today.com/news/articleView.html?idxno=94915
    - 李대통령 "韓주식시장 조정 국면…저평가 여전" https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436565
-9. **박승원 광명시장** (언론사 7곳)
-   - 박승원 광명시장 “사회복지 예산 2배 늘었지만…1인 1통합계정 필요” https://www.segye.com/newsView/20261210518782?OutUrl=naver
-   - 박승원 광명시장, 신도시 기반시설 설치 의무화 촉구 https://www.sentv.co.kr/article/view/sentv202612100261
-   - 박승원 광명시장, 복지· 신도시 정주환경 개선 정부에 건의 https://www.kmib.co.kr/article/20261210501878
 10. **국민연금** (언론사 11곳)
    - ‘월 60만원 버는데 국민연금 9만원’ 논란…정은경 “월 보험료 5만7천... https://www.kyeonggi.com/article/20261210580688
    - 아르바이트비 60만 원에 국민연금 보험료 9만 원?..."사실 아냐" https://www.ytn.co.kr/_ln/0103_202612102239270265
@@ -52,6 +52,20 @@
 - 성주군, 설 앞두고 전 군민에 민생안정 지원금 20만원 지급 추진 (마감 2027-02-05) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091129277680599
 
 ## 최근 24시간 소식
+- Nscale, 450억 달러 몬라크 캠퍼스 공사 중단…금융 조달 2027년 1분기 전... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182274
+- 미국 11월 CPI, 유가 진정에 하락…추가 긴축 가능성 여전 (bloter.net) https://www.bloter.net/news/articleView.html?idxno=681042
+- "대출 잘 나오는 집이 좋은 집은 아냐"…2027년 '내 집 마련' 전략은 (newsis.com) https://www.newsis.com/view/NISX20261210_0003903119
+- 美 근원 CPI 상승률 6개월 만에 최고…추가 긴축 가능성 여전(종합) (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121101571388445
+- [충북] 충북 5개 군 기본소득 확정...철도·도로망도 확충 (ytn.co.kr) https://www.ytn.co.kr/_ln/0115_202612110156581700
+- 승객 늘어도 돈 못 버는 항공사…내년 글로벌 항공업계 순익 36% 감소 전... (greened.kr) https://www.greened.kr/news/articleView.html?idxno=357148
+- 소규모학교 통폐합, 청년인구 감소 초래 우려 (hangyo.com) https://www.hangyo.com/news/article.html?no=110382
+- "2억 있다면 '이 곳'"…부동산 전문가가 꼽은 10년 뒤 달라질 서울 입지... (newsis.com) https://www.newsis.com/view/NISX20261209_0003901247
+- [뉴스 이슈 &비즈] 이마트, 동서울터미널·센터필드에 1조원 베팅 이유는... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82529
+- 샌더스·워런 반대에도 401(k) 대안자산 규칙 확정…“혜택은 운용사 몫... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182271
+- 금값 내년에 더 떨어질까 걱정인데…뜻밖의 전망 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110003&t=NN
+- 수원시, 사랑의 온도탑 제막… 10억원 모금 목표 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3456613
+- 산천어축제·강원랜드 번 돈, 지역주민에 온기 지핀다 (kmib.co.kr) https://www.kmib.co.kr/article/20261210502210
+- 美 CPI 발표 후 페드워치서 내년 1월 25bp 인상 확률 80% 돌파 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449064
 - 국가무형유산 '경주교동법주' 최경 보유자 별세 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793277&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
 - 머스크 "AI 부채 위기 이미 와"…필리지수 1.8%↓ (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449063
 - 국제 금값, 연준 추가 긴축에 1.8% 하락…은 4.2%↓ (g-enews.com) https://www.g-enews.com/view.php?ud=2026121019044027629a1f309431_1
@@ -68,17 +82,3 @@
 - 추미애, 이재명 대통령에 재정분권 촉구 (hankyung.com) https://www.hankyung.com/article/202612113136h
 - 이란, 미 봉쇄·제재로 의료 시스템 붕괴… "암 환자 치료 포기하고 어... (newspim.com) https://www.newspim.com/news/view/20261211000005
 - “공부하는게 의미 있나” AI 우울증 앓는 2030 (chosun.com) https://www.chosun.com/national/national_general/2026/12/11/GM4NYPCDAVBA7HPVT6CBLRNRT4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 영영 떠나버린 버스… 7년새 터미널 42곳 문 닫았다 (chosun.com) https://www.chosun.com/national/national_general/2026/12/11/EUZVD6OOWFGBXPU3D7MCS7FH6M/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 美 11월 CPI 5개월 만에 ↓…근원 CPI는 6개월 만에 최고 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121100461074547
-- 신성델타테크 4%대 내림…초전도체 관련주 약세 우위, 덕성은 강보합 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=635267
-- 박미옥·윤영일·김명숙 광산구의원... 반복되는 행정 오류·예산 실효성... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=519109
-- 美 11월 CPI 5개월 만에 하락…인플레 우려는 여전 (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103020
-- 美 11월 CPI 전년비 3.7%, 예상치 부합…근원 CPI 2.9%로 컨센서스 동일(... (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449060
-- [여의춘추] ‘부자 국가, 가난한 국민’의 불편한 현실 (kmib.co.kr) https://www.kmib.co.kr/article/20261210502189
-- [세상만사] ‘우리 이니’도 성공하지 못했는데 (kmib.co.kr) https://www.kmib.co.kr/article/20261210502192
-- 서울 아파트 시장 '찬바람'... 전세 는 96주째 상승 행진 (ytn.co.kr) https://www.ytn.co.kr/_ln/0102_202612110037004373
-- 李대통령 " 코스피 너무 빨리 올라 불안했다…여전히 저평가 상태" (imaeil.com) https://www.imaeil.com/page/view/2026121100123335279
-- 증시 ‘버팀목’ 하이닉스 자사주 매입, 이르면 다음 주 끝나 (chosun.com) https://www.chosun.com/economy/money/2026/12/11/S6SZQNIG2BCEFESNLHLOVBEO2M/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 가온전선 3%대 상승…전선주 혼조, 애프터마켓선 상승폭 다소 줄어 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=635266
-- [현장] "알프스 이제 사진 말고 물과 음악을 느끼도 들으세요".. 오스트... (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1109408
-- [주식 매매 상위 종목 및 환율 ] 2026년 12월 10일자 (chosun.com) https://www.chosun.com/economy/stock-finance/2026/12/11/A6IKTSZHTNDZZBNEXDL5PSYHAU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news

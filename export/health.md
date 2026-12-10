@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-11 01:08 (한국 시간)
+갱신: 2026-12-11 02:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 24건) · 많이 다룬 방향: 에 좋은, 부작용, 먹는 법, 효능
 - **유산균** (영양제, 기사 22건)
@@ -18,6 +18,8 @@
 - **콜레스테롤** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 에 좋은
 
 ## 최근 24시간 건강 소식
+- 68kg에 140kg 데드리프트 들던 운동 마니아, ‘신부전’ 진단받은 사연 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/10/2026121003017.html
+- 분당차병원, 전립선암 브라키테라피 2000례 달성…기념 심포지엄 개최 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216183
 - 한화에너지 임직원들의 ' 건강 한 동행', 대전·세종 겨울 녹인다 (ccnnews.co.kr) http://www.ccnnews.co.kr/news/articleView.html?idxno=419301
 - “이미 처방 받았다면 큰 걱정 말기를… 비만약 시신경질환 위험, 미미... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/08/2026120801893.html
 - 안전보건공단 서울동부지사, 송파 건설현장서 한파·화재 예방 캠페인 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=202612110014536274be44c0aacd_30
@@ -46,5 +48,3 @@
 - 혈당 때문에 ‘이것’ 끊었던 이경규…하루 여섯 그릇 먹방, 괜찮나? (kormedi.com) https://kormedi.com/?p=2920944
 - 희귀질환 의료비 지원 문턱 낮춘다…내년부터 대상 질환 1489개로 확대 (factin.co.kr) https://www.factin.co.kr/news/articleView.html?idxno=7534
 - 우유자조금, 국산 우유 섭취 활성화 필요 (amnews.co.kr) http://www.amnews.co.kr/news/articleView.html?idxno=76135
-- [12월 10일 병원계 이모저모③]강원대, 고려대안암, 단국대, 분당제생병... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510978933
-- "체지방은 빼도 '이것'은 유지해야"… 많을수록 뇌졸중·당뇨병 위험 감... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71284

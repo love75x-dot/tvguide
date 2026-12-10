@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:10:43.421199+09:00",
+ "updated": "2026-12-11T06:08:33.244595+09:00",
  "topics": [
   {
    "name": "독감",
@@ -167,7 +167,7 @@
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 13,
+   "count": 14,
    "angles": [
     "부작용",
     "먹는 법",
@@ -175,6 +175,12 @@
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "노년기 외로움, 치매 위험 높인다…'가끔'보다 '지속성'이 관건",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551146",
+     "t": "2026-12-11T05:52:00+09:00",
+     "by": "kpanews.co.kr"
+    },
     {
      "title": "하루 2분, 짧고 강하게… 치매 위험 낮춘 ‘계단 오르기’",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/10/2026121002729.html",
@@ -198,12 +204,6 @@
      "link": "https://www.hankyung.com/article/2026120999267",
      "t": "2026-12-09T17:34:00+09:00",
      "by": "hankyung.com"
-    },
-    {
-     "title": "새끼손가락 운동 이 치매 막을까…손동작의 예방 효과 근거 부족",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630488",
-     "t": "2026-12-09T15:26:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -293,12 +293,18 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 11,
+   "count": 12,
    "angles": [
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "[노벨드럭] 세계 첫 선택적 ASI 고 혈압 약 '박스펜디'",
+     "link": "https://www.dailypharm.com/user/news/345609?REFERER=NP",
+     "t": "2026-12-11T06:02:00+09:00",
+     "by": "dailypharm.com"
+    },
     {
      "title": "중년기에 체중 5% 넘게 줄여 유지한 과체중 성인, 62세 혈압·콜레스테롤...",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630566",
@@ -322,12 +328,6 @@
      "link": "https://www.kukinews.com/article/view/kuk202612100002?mtm_campaign=naver",
      "t": "2026-12-10T06:02:00+09:00",
      "by": "kukinews.com"
-    },
-    {
-     "title": "“치과만 가면 공포” 45세女⋯혈압 치솟아 임플란트도 못했다고?",
-     "link": "https://kormedi.com/?p=2921997",
-     "t": "2026-12-09T18:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -415,12 +415,18 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 7,
+   "count": 8,
    "angles": [
     "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "사노피와 빅딜 아델, 이번엔 노화 단백질 ‘β2M’ 공략…알츠하이머병...",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336471",
+     "t": "2026-12-11T06:02:00+09:00",
+     "by": "yakup.com"
+    },
     {
      "title": "커피와 함께 섭취해 단백질 보충하는 7가지 ‘이것’은?",
      "link": "https://biz.heraldcorp.com/article/10965506?ref=naver",
@@ -444,12 +450,6 @@
      "link": "http://www.whosaeng.com/176064",
      "t": "2026-12-10T09:26:00+09:00",
      "by": "whosaeng.com"
-    },
-    {
-     "title": "고기 없이도 든든한 아침… 단백질 챙기는 채식 아침 메뉴 6",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=581453&class=27&grp=",
-     "t": "2026-12-09T20:32:00+09:00",
-     "by": "joseilbo.com"
     }
    ]
   },
@@ -798,6 +798,52 @@
    ]
   },
   {
+   "name": "편두통",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "편두통 급성기 치료, 약물선택·복용시점·치료반응별 전략 중요",
+     "link": "https://www.pharmnews.com/news/articleView.html?idxno=308730",
+     "t": "2026-12-11T06:00:00+09:00",
+     "by": "pharmnews.com"
+    },
+    {
+     "title": "\"소아 편두통, 성인과 증상 달라\"…경희대병원 소아청소년과 이은혜 교...",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215894",
+     "t": "2026-12-08T19:32:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "편두통 CGRP 표적치료, 조기 시작 중요···난치성 환자 최대 6개월 평...",
+     "link": "https://www.monews.co.kr/news/articleView.html?idxno=415922",
+     "t": "2026-12-08T12:02:00+09:00",
+     "by": "monews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "갱년기",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "남성 갱년기, 운동으로 늦출 수 있을까 [근거에 기반한 시대건강 120] ⑮",
+     "link": "https://www.sidae.com/article/2026121014403262414",
+     "t": "2026-12-11T05:30:00+09:00",
+     "by": "sidae.com"
+    },
+    {
+     "title": "쎌바이오텍, 여성 갱년기 유산균 상용화···농식품부 장관상 수상",
+     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=36778",
+     "t": "2026-12-08T11:16:00+09:00",
+     "by": "biotimes.co.kr"
+    }
+   ]
+  },
+  {
    "name": "걷기",
    "kind": "운동·생활",
    "count": 2,
@@ -942,50 +988,6 @@
      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1433700",
      "t": "2026-12-09T11:18:00+09:00",
      "by": "daily.hankooki.com"
-    }
-   ]
-  },
-  {
-   "name": "우울증",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "생선 많이 먹을수록 우울증 위험 낮아…육류는 종류별 연관성 달라",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630309",
-     "t": "2026-12-09T19:08:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "[4th- Infra] 고령자 우울증 사각지대…자살 위험 조기 발견 체계 시급",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123820",
-     "t": "2026-12-09T18:24:00+09:00",
-     "by": "4th.kr"
-    }
-   ]
-  },
-  {
-   "name": "우유",
-   "kind": "식품·제철",
-   "count": 2,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "우유자조금, 국산 우유 섭취 활성화 필요",
-     "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76135",
-     "t": "2026-12-10T20:40:00+09:00",
-     "by": "amnews.co.kr"
-    },
-    {
-     "title": "우유자조금위원회 \"노년층 우유 섭취 확대 시 사회경제적 편익 2조원\"",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198308",
-     "t": "2026-12-10T16:10:00+09:00",
-     "by": "weekly.hankooki.com"
     }
    ]
   }

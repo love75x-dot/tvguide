@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-11 05:10 (한국 시간)
+갱신: 2026-12-11 06:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '솔로지옥4' 이시안, 랄랄 민폐에 결국 욕설 폭발 "XX 시끄럽네" (기사 1건) https://news.nate.com/view/20261210n38490
 - "프라하에서 단칸방 살이" 배우 김지수, 원룸 집 최초공개 [순간포착] (기사 1건) https://news.nate.com/view/20261210n39074
@@ -10,19 +10,22 @@
 - '♥김우빈' 신민아, 실물 이런 느낌…초근접샷에 '구미호' 시절 소환 (기사 2건) https://news.nate.com/view/20261210n37626
 - 48년간 계좌이체-음식 배달 주문 안 해본 남편 충격, 서장훈 일침 "그냥 하... (기사 1건) https://news.nate.com/view/20261210n39486
 - '겨드랑이 말리나?'…혜리, 시상식서 때아닌 '소파관람' 논란 (기사 1건) https://news.nate.com/view/20261210n28166
+- [공식] 박진영, '유퀴즈' 상금에 사비 5천만원 보탰다…독립유공자 후손에 ... (기사 1건) https://news.nate.com/view/20261210n07076
 - 미노이, AOMG 전 대표 공개 저격…"경찰서 안 가려고 날 이렇게 만들어"... (기사 1건) https://news.nate.com/view/20261210n32436
 - 남자들 다 눈 감아…에스파 카리나, 난리날 만한 큐트 섹시 산타걸 (기사 3건) https://news.nate.com/view/20261210n19677
 - 혜리, 이젠 시상식 태도까지 논란…너무 편한 자세에 "예의 없다"vs"쉴 수... (기사 1건) https://news.nate.com/view/20261210n20792
 - 설인아, 스키점프대 역주행 전국 순위 21등 → '무쇠소녀단3' 쇼트트랙 대... (기사 1건) https://news.nate.com/view/20261210n39155
+- 에이티즈 'BAD' 추는 88세 팝핀 댄서 "위암 선고 후 죽음 공포 이겨내려... (기사 1건) https://news.nate.com/view/20261210n38532
 - 34기 광수, 쌍꺼풀 수술하고 15kg 이상 감량…"'나솔' 보고 충격" (기사 2건) https://news.nate.com/view/20261210n20391
 - [TD포토] 티파니 영 '미친 각선미' (기사 1건) https://news.nate.com/view/20261210n26598
 - "쌍커풀 재수술 9일 됐어요"…손담비, 쿨한 민낯 공개 (기사 1건) https://news.nate.com/view/20261210n21571
 - "와, 잘생겼네" 감탄 터졌다…'추사랑 남사친' 유토, 앤톤 닮은꼴로 폭풍 ... (기사 1건) https://news.nate.com/view/20261210n28993
 - '54세' 이윤석, 싹 벗겨진 충격의 탈모 실태…이경규도 깜짝 "가슴 찡해" (... (기사 2건) https://news.nate.com/view/20261210n35355
-- 던, 현아와 공개 연애→이별 후 방황 심했나…"이제야 확실한 취향 생겨" ... (기사 1건) https://news.nate.com/view/20261210n22702
-- '회계사' 34기 정숙 맞아? 몰라보게 예뻐졌네…"살 빼라고 해서 운동" (촌... (기사 1건) https://news.nate.com/view/20261210n23908
 
 ## 최근 연예 기사
+- [유석재의 돌발史전 2.0] 1993년 KBS ‘연개소문 실종 사건’의 전말 (조선일보) https://news.google.com/rss/articles/CBMilAFBVV95cUxQRkJTSXpOcUxsWV9lRm90TlJBbkVWUFE0LW95QjRYZUp0RXlwWmFHSFVsTlQ4WGczSXF2WV93T0w4SVJMdU5SRWdaalJWckxmU0thb1J3QWlTdEZRVjllaXF5RnI2MGZWdnBmOW9pRmUtVDBHM0FfeWMzYlltY3VVMi1wVEZXZWhDTHdCb0ZkM0RUM2lD?oc=5
+- 14.3% 시청률 찍고 종영했는데...한국인이 사랑한 드라마 평판 1위 등극한 '한국 드라마' (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE82LVZRay16WDdJU25sRXV2VHhqa2MtXzF5bjFlXzdQTFJYUV9QMnJzTWdPUUE2UmZwY1p1OEIyT3VtUUh6NlZvSElobloyY0NVNHJkWGZ3?oc=5
+- [단독] 장서희 “복수극 꼬리표 떼고 싶었다… ‘욕망의 덫’ 위해 의상만 300벌, 주미란의 처절한 끝 기대” [IS인터뷰] (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE44RWx6eG1sLXA3WjhpcVZ5blFBYk9xakluUEJrZVlqRjBmNVZyb3VEeUZoUko1SmZ5dWM4NkVJNkdDelM4MmZxOEVQLTlObVhHRHhKVU5vdVIwMjQ?oc=5
 - '구 01커플' 공대생 변승주, 결혼 발표... 예비 신부는 누구? (금강일보) https://news.google.com/rss/articles/CBMiakFVX3lxTFBzZzRrWUVVWU1HNC1sTF85TEtGWlZQRklrV2R6bXA0WWFsSHYwUDJKaUd0eUJuNHRuc2MycE56bHZCTk80Q19LbWp2aDZ4aFc2NF9sbkFMV2R5R21jMUI5MmF5RGZOVktURVE?oc=5
 - “중국산 물량 공세 질릴만… 한국 AI 숏드라마는 퀄리티 강점” (동아일보) https://news.google.com/rss/articles/CBMia0FVX3lxTE1ORzJGLTQyeHl6ZDZGeE8wcTY4alZva0lOUmtQdnVWLUktdFF6a05hSmt0UXlwWDRycWhVSWFPeVRaZVhCUHNVVnBfcWtDLVFwVzg1cTlickl5d0RyLXQ5SmZTQzZ5MHNMYnhn0gFmQVVfeXFMTk4wTnRGVkFRLXhKZkJQR2IyRDNFTEhPRmNvZlJfMGxlRE5BMlpJdGZDTHFfcDZFcFlGNVUtdTRrMm1oNDhlVmJDVFhqQ3l1N2xlVXMwbW8tR25SWTlrbllnWC1iNWZ3?oc=5
 - 80억 초대형 계약 성사! 이 남자 누가 데려가나 했더니→3년 연애 끝 결혼 발표 “아내 덕에 야구 더 잘할 수 있었다” (머니투데이) https://news.google.com/rss/articles/CBMiakFVX3lxTE95dEdFdUdiVU1EOEx4cVFZNWlLRHFoQTg1VldCa19ja01haklnV1lhLWw0OU1kRjhnaGxmSEpPOVhQa0c1bjNEdnBtTjVYT0F5bjBhbmkxMVNubXlNQjJiVHpHWmNHOXF5Q0HSAW9BVV95cUxPZnlaaU9pOWVfUjI2allBR29sMzlJMXJmcndPZGxYTzcydW5EaEl5aWFlYzNKLWpiaWwxY1podHF0OTk2TDFJb1BvU1hReEd1VHlPN0syUnlISTFZcWpSZGF1eGpXVXplbkNZcEk5enc?oc=5
@@ -50,6 +53,3 @@
 - 안솔빈, 가족 구박에 옥살이까지…복수 다짐 (금지된 여자) (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE54bk13aVpyeDFtYTZjRlJSNmZOaWItdTJocFV2dklBMVRRZ3pJMzl1RVN2Rng1dW16N20wVHFQTnItNDJ1YWZKQ3VnVzhRVVVxYWtNOGVwT3hMckNHd2VwMUpOYldvNTJVb3c2bC1R?oc=5
 - 고창군, " K팝그룹 '피프티피프티', 고창서 2박 3일 농촌체험 "…예능 콘텐츠 ‘샤넬이네 새 외갓집’ 인기 (파이낸스투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTFBobFBmWVhQaV9XamRnZDZ6eU9VLTRwUmVmWHZSekpmQnpHU0tIZ2hDTmVZV2pNbU5WOWkweHk2cy1Ecks4ZWNrb0pNQjNwZWk3WDJCMjVubnhQMS0wUmdudlowRWZ0OU9Edm9uaw?oc=5
 - 야구가 공통점! '마구마구 2026' 드라마 '기프트' 컬래버 연다 (PNN) https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kZEdCUElnRWh3OW9TUm1LNWIzS2w2QUd1NG5FanFSeUxVMFJ2NXJvRjFvX3FPM1hRRWY1ajJnSDNiS0ZDbmpCaVdTbmtrX21ld3IwNVlkaWVUVVI3VUpUTkxZbWlUeGRX?oc=5
-- 방송미디어통신위원회·시청자미디어재단, 12월 11일 ‘2026 정보무결성 강화 국제 컨퍼런스’ 개최 (도민연합뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE5MSXo5cWREN3NQLVFOaXBMVzczNWFrWHhlREJWTEZ4ajc2Nk1ZSFhMZllsbEZmRnBkcDYyR3A3bHBJblFFX3lSTEdRdURwd2t6T3R5cmJWMnhYaUtsRkZ5a1VaZExpczZTSkE?oc=5
-- 2027 충청U대회 조직위 ‘2026 대한민국 지방시대엑스포’ 참가 (도민연합뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE9EM3ROSUx1cGRBdDFOb1FyUEV5WUlUNnZNb1pWOTZRVUVqb3h6cTItcm92QmpYcUt4UFpXVE9NYmF6NHpMcEFfcXlRREJEdERIYUozOFp2bHdydG1IMU51THpuYjBxRHRETFE?oc=5
-- 엔믹스, 차승원 닭곰탕 푸트트럭 방문...- 닭곰탕 매력에 푹 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyaWFReFZIYkVDTGF2UTIxenBnY2VsWTVzdWpKdXNnNVo4aHpBQ0JFN2ZQUTNfNXNPM0dlaU53ZGlhQ1BpTjd5SmowSVBhc05NczVsM2VOWUl3ampORXpHUk84a2pMdw?oc=5

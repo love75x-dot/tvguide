@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:10:43.421199+09:00",
+ "updated": "2026-12-11T06:08:33.244595+09:00",
  "topics": [
   {
    "name": "김장",
@@ -45,12 +45,18 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 44,
+   "count": 45,
    "angles": [
-    "추천",
-    "절약"
+    "절약",
+    "추천"
    ],
    "items": [
+    {
+     "title": "美 연말 가계 최대 부담은 난방 ·전기요금…선물·여행 비용보다 앞서",
+     "link": "https://www.news1.kr/world/international-economy/6383326",
+     "t": "2026-12-11T05:54:00+09:00",
+     "by": "news1.kr"
+    },
     {
      "title": "美 가계 연말 최대 부담은 선물값 아닌 난방 비",
      "link": "https://www.g-enews.com/view.php?ud=202612102241185829a1f309431_1",
@@ -74,12 +80,6 @@
      "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113483",
      "t": "2026-12-10T11:38:00+09:00",
      "by": "aptn.co.kr"
-    },
-    {
-     "title": "한온시스템, 영하 40도에도 난방 되는 전기차 냉매모듈 기술 공개",
-     "link": "https://www.electimes.com/news/articleView.html?idxno=375908",
-     "t": "2026-12-10T04:42:00+09:00",
-     "by": "electimes.com"
     }
    ]
   },
@@ -121,6 +121,85 @@
      "link": "https://www.sisajournal.com/news/articleView.html?idxno=396995",
      "t": "2026-12-10T09:52:00+09:00",
      "by": "sisajournal.com"
+    }
+   ]
+  },
+  {
+   "name": "전기요금",
+   "kind": "생활비·절약",
+   "count": 17,
+   "angles": [
+    "절약",
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "‘연내 도입’ 공언했던 ‘산업용 전기요금 지역별 차등제’, 결국 해 ...",
+     "link": "https://biz.chosun.com/industry/company/2026/12/11/Y7RPOOGQSFH2BGGLPIFBSDBSTI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-11T06:02:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "美 연말 가계 최대 부담은 난방 ·전기요금…선물·여행 비용보다 앞서",
+     "link": "https://www.news1.kr/world/international-economy/6383326",
+     "t": "2026-12-11T05:54:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "전기요금 고지서, 왜 이렇게 비싼가 -- LADWP와 SCE 읽는 법",
+     "link": "https://www.radiokorea.com/news/article.php?uid=512177",
+     "t": "2026-12-10T23:30:00+09:00",
+     "by": "radiokorea.com"
+    },
+    {
+     "title": "논산시, 관행적 전기요금 지출 구조 개선…시민단체 예산효율화 대상",
+     "link": "https://www.newstnt.com/news/articleView.html?idxno=733581",
+     "t": "2026-12-10T20:04:00+09:00",
+     "by": "newstnt.com"
+    },
+    {
+     "title": "논산시 '최우수 지방자치단체 대상' 수상… 전기요금 연 1억 2천만원 절...",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723997",
+     "t": "2026-12-10T18:02:00+09:00",
+     "by": "newsfreezone.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "동파",
+   "kind": "계절 살림",
+   "count": 16,
+   "angles": [],
+   "items": [
+    {
+     "title": "서울시·시설공단 겨울철 종합대책 가동…제설· 동파 대응 강화",
+     "link": "https://www.news1.kr/local/seoul/6383213",
+     "t": "2026-12-11T06:00:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "[독자기고] 한파와 수도 동파 , 사전점검으로 격파",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851145",
+     "t": "2026-12-10T19:24:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "부산시설공단, 도로 결빙·시설물 동파 등 겨울철 재난 선제 대응",
+     "link": "https://www.pressian.com/pages/articles/2026120916303040947?utm_source=naver&utm_medium=search",
+     "t": "2026-12-10T15:36:00+09:00",
+     "by": "pressian.com"
+    },
+    {
+     "title": "한파와 수도 동파 , 사전점검으로 격파!",
+     "link": "https://www.newsjeju.net/news/articleView.html?idxno=429658",
+     "t": "2026-12-10T13:28:00+09:00",
+     "by": "newsjeju.net"
+    },
+    {
+     "title": "영덕군, 내년 3월 19일까지 '동절기 수도시설 동파 방지' 총력전",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502760",
+     "t": "2026-12-09T18:08:00+09:00",
+     "by": "enewstoday.co.kr"
     }
    ]
   },
@@ -239,85 +318,6 @@
      "link": "https://www.kyeonggi.com/article/20261209580018",
      "t": "2026-12-09T08:24:00+09:00",
      "by": "kyeonggi.com"
-    }
-   ]
-  },
-  {
-   "name": "동파",
-   "kind": "계절 살림",
-   "count": 15,
-   "angles": [],
-   "items": [
-    {
-     "title": "[독자기고] 한파와 수도 동파 , 사전점검으로 격파",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851145",
-     "t": "2026-12-10T19:24:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "부산시설공단, 도로 결빙·시설물 동파 등 겨울철 재난 선제 대응",
-     "link": "https://www.pressian.com/pages/articles/2026120916303040947?utm_source=naver&utm_medium=search",
-     "t": "2026-12-10T15:36:00+09:00",
-     "by": "pressian.com"
-    },
-    {
-     "title": "한파와 수도 동파 , 사전점검으로 격파!",
-     "link": "https://www.newsjeju.net/news/articleView.html?idxno=429658",
-     "t": "2026-12-10T13:28:00+09:00",
-     "by": "newsjeju.net"
-    },
-    {
-     "title": "영덕군, 내년 3월 19일까지 '동절기 수도시설 동파 방지' 총력전",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502760",
-     "t": "2026-12-09T18:08:00+09:00",
-     "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "영덕군, 겨울철 수도 동파 막는다…내년 3월까지 비상대응 나선다",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=98370",
-     "t": "2026-12-09T17:48:00+09:00",
-     "by": "eroun.net"
-    }
-   ]
-  },
-  {
-   "name": "전기요금",
-   "kind": "생활비·절약",
-   "count": 15,
-   "angles": [
-    "절약",
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "전기요금 고지서, 왜 이렇게 비싼가 -- LADWP와 SCE 읽는 법",
-     "link": "https://www.radiokorea.com/news/article.php?uid=512177",
-     "t": "2026-12-10T23:30:00+09:00",
-     "by": "radiokorea.com"
-    },
-    {
-     "title": "논산시, 관행적 전기요금 지출 구조 개선…시민단체 예산효율화 대상",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=733581",
-     "t": "2026-12-10T20:04:00+09:00",
-     "by": "newstnt.com"
-    },
-    {
-     "title": "논산시 '최우수 지방자치단체 대상' 수상… 전기요금 연 1억 2천만원 절...",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723997",
-     "t": "2026-12-10T18:02:00+09:00",
-     "by": "newsfreezone.co.kr"
-    },
-    {
-     "title": "김상욱 울산시장, 기후부 장관에 그린수소 실증· 전기요금 3권역 등 5건...",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=150173",
-     "t": "2026-12-10T03:10:00+09:00",
-     "by": "tournews21.com"
-    },
-    {
-     "title": "김상욱 시장 \"울산, 전기요금 3권역 지정을\"…5대 현안 정부 건의",
-     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071539",
-     "t": "2026-12-09T18:54:00+09:00",
-     "by": "iusm.co.kr"
     }
    ]
   },

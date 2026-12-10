@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-11T05:10:43.421199+09:00",
+ "updated": "2026-12-11T06:08:33.244595+09:00",
  "all": [
   {
    "name": "메타 뮤즈",
-   "count": 15,
+   "count": 16,
    "items": [
+    {
+     "title": "메타 ‘뮤즈’ 상륙… AI 비서 격전지 된 한국",
+     "link": "https://www.segye.com/newsView/20261210515980?OutUrl=naver",
+     "t": "2026-12-11T06:04:00+09:00",
+     "by": "segye.com"
+    },
     {
      "title": "메타 AI '뮤즈' 국내 서비스 시작…올리브영·쏘카·무신사·요기요 연결",
      "link": "https://www.jemin.com/news/articleView.html?idxno=851218",
@@ -28,12 +34,6 @@
      "link": "https://www.joongang.co.kr/article/25486478",
      "t": "2026-12-10T18:07:00+09:00",
      "by": "joongang.co.kr"
-    },
-    {
-     "title": "메타 '뮤즈' 한국 상륙…네카오·피클과 안방 쟁탈전",
-     "link": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612100153&t=NNv",
-     "t": "2026-12-10T18:02:00+09:00",
-     "by": "wowtv.co.kr"
     }
    ]
   },
@@ -110,81 +110,51 @@
    ]
   },
   {
-   "name": "SK하이닉스 말레이시아",
-   "count": 9,
+   "name": "해킹",
+   "count": 18,
    "items": [
     {
-     "title": "SK하이닉스, 말레이시아에 범용 메모리 후공정 거점 구축",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436570",
-     "t": "2026-12-11T03:46:00+09:00",
-     "by": "dailysportshankook.co.kr"
+     "title": "클라우드 해킹 잇따르는데…정부 전산망, 민간 이전 확대 괜찮을까",
+     "link": "https://www.kukinews.com/article/view/kuk202612100240?mtm_campaign=naver",
+     "t": "2026-12-11T06:02:00+09:00",
+     "by": "kukinews.com"
     },
     {
-     "title": "SK하이닉스, 말레이시아에 10만평 규모 후공정 공장 검토",
-     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283465",
-     "t": "2026-12-11T01:02:00+09:00",
-     "by": "businesskorea.co.kr"
+     "title": "한 달 새 3배 늘어난 전금·온투업 해킹 피해업체…추가 대책 통할까",
+     "link": "https://www.newsis.com/view/NISX20261210_0003904282",
+     "t": "2026-12-11T06:00:00+09:00",
+     "by": "newsis.com"
     },
     {
-     "title": "SK하이닉스, 말레이시아에 메모리 반도체 후공정 공장 짓는다",
-     "link": "http://www.kjdaily.com/article.php?aid=1796915605695156276",
-     "t": "2026-12-11T00:16:00+09:00",
-     "by": "kjdaily.com"
+     "title": "롯데온·코웨이 정보 유출 줄줄이…일상화된 해킹",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261211051024BBa",
+     "t": "2026-12-11T05:11:00+09:00",
+     "by": "yonhapnewstv.co.kr"
     },
     {
-     "title": "SK하이닉스, 말레이시아에 범용 메모리 후공정 생산기지 구축",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93610",
-     "t": "2026-12-11T00:02:00+09:00",
-     "by": "worktoday.co.kr"
+     "title": "사이게임즈, NHN테코러스 해킹 에 서버 AWS로 통째 이전…우마무스메 23일...",
+     "link": "https://www.wikitree.co.kr/articles/1182269",
+     "t": "2026-12-11T01:10:00+09:00",
+     "by": "wikitree.co.kr"
     },
     {
-     "title": "SK하이닉스, 말레이시아에 범용 메모리 후공정 기지 짓는다",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612100270",
-     "t": "2026-12-10T23:02:00+09:00",
-     "by": "sentv.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "게임",
-   "count": 17,
-   "items": [
-    {
-     "title": "[뉴겜] 펄어비스 '도깨비', 신규 티저 공개…16일 게임 플레이 영상 예고...",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93592",
-     "t": "2026-12-10T21:00:00+09:00",
-     "by": "worktoday.co.kr"
-    },
-    {
-     "title": "펄어비스, 신작 '도깨비' 티저 공개…오는 16일 2026 게임 플레이 영상 선...",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=156536",
-     "t": "2026-12-10T20:42:00+09:00",
-     "by": "ziksir.com"
-    },
-    {
-     "title": "NHN클라우드 해킹 에 일본 게임까지 '마비'…AWS에 고객 서비스 이탈",
-     "link": "https://news.mtn.co.kr/article/2026121019181454917",
-     "t": "2026-12-10T20:00:00+09:00",
-     "by": "mtn.co.kr"
-    },
-    {
-     "title": "펄어비스, 신작 '도깨비' 티저 공개... 신규 게임 플레이 영상 예고",
-     "link": "http://www.sisacast.kr/news/articleView.html?idxno=103060",
-     "t": "2026-12-10T18:42:00+09:00",
-     "by": "sisacast.kr"
-    },
-    {
-     "title": "국산 인디 게임 '체스 인 헬', 스팀 상점 페이지 18일 공개 예정",
-     "link": "http://game.dailyesports.com/view.php?ud=20261210175714560121ad998911_26",
-     "t": "2026-12-10T18:35:00+09:00",
-     "by": "game.dailyesports.com"
+     "title": "[단독]인터넷 노출 제어 시스템 6500개… ‘해킹 먹잇감’ 우려",
+     "link": "https://www.donga.com/news/Economy/article/all/20261210/135179665/2",
+     "t": "2026-12-11T00:33:00+09:00",
+     "by": "donga.com"
     }
    ]
   },
   {
    "name": "삼성전자",
-   "count": 14,
+   "count": 15,
    "items": [
+    {
+     "title": "성과급 갈등 해넘기는 삼성전자, 내년 임단협도 가시밭길",
+     "link": "https://www.sidae.com/article/2026121011212698154",
+     "t": "2026-12-11T05:45:00+09:00",
+     "by": "sidae.com"
+    },
     {
      "title": "삼성전자·TSMC 파운드리 점유율 격차 68.6%p…中 SMIC 추격",
      "link": "http://www.kjdaily.com/article.php?aid=1796915906695157276",
@@ -208,12 +178,42 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=04368966645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-10T18:47:00+09:00",
      "by": "edaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "SK하이닉스 말레이시아",
+   "count": 9,
+   "items": [
+    {
+     "title": "SK하이닉스, 말레이시아에 범용 메모리 후공정 거점 추진",
+     "link": "https://news.mtn.co.kr/article/2026121021281254019",
+     "t": "2026-12-11T06:02:00+09:00",
+     "by": "mtn.co.kr"
     },
     {
-     "title": "글로벌 파운드리 시장 역대 최대…TSMC 독주 속 삼성전자 HBM4로 실적 개...",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570375",
-     "t": "2026-12-10T17:34:00+09:00",
-     "by": "joongangenews.com"
+     "title": "SK하이닉스, 말레이시아에 범용 메모리 후공정 거점 구축",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436570",
+     "t": "2026-12-11T03:46:00+09:00",
+     "by": "dailysportshankook.co.kr"
+    },
+    {
+     "title": "SK하이닉스, 말레이시아에 10만평 규모 후공정 공장 검토",
+     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283465",
+     "t": "2026-12-11T01:02:00+09:00",
+     "by": "businesskorea.co.kr"
+    },
+    {
+     "title": "SK하이닉스, 말레이시아에 메모리 반도체 후공정 공장 짓는다",
+     "link": "http://www.kjdaily.com/article.php?aid=1796915605695156276",
+     "t": "2026-12-11T00:16:00+09:00",
+     "by": "kjdaily.com"
+    },
+    {
+     "title": "SK하이닉스, 말레이시아에 범용 메모리 후공정 생산기지 구축",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93610",
+     "t": "2026-12-11T00:02:00+09:00",
+     "by": "worktoday.co.kr"
     }
    ]
   }

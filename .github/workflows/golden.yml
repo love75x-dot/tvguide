@@ -25,7 +25,7 @@ jobs:
         working-directory: golden
         env:
           NAVER_AD_API_KEY: ${{ secrets.NAVER_AD_API_KEY }}
-          NAVER_AD_SECRET_KEY: ${{ secrets.NAVER_AD_SECRET }}
+          NAVER_AD_SECRET_KEY: ${{ secrets.NAVER_AD_SECRET || secrets.NAVER_AD_SECRET_KEY }}
           NAVER_AD_CUSTOMER_ID: ${{ secrets.NAVER_AD_CUSTOMER_ID }}
           NAVER_CLIENT_ID: ${{ secrets.NAVER_HUB_ID }}
           NAVER_CLIENT_SECRET: ${{ secrets.NAVER_HUB_SECRET }}

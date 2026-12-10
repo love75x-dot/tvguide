@@ -509,6 +509,7 @@ nav.main button:first-child{margin-left:auto}nav.main button:last-child{margin-r
       <div class="gk-list" id="gkList"><div class="empty">불러오는 중…</div></div>
       <button class="gk-more" id="gkMore" hidden>더 보기</button>
     </section>
+    <section class="card gk lt" id="lt"></section>
     <div class="datebar"><button id="kwPrev">‹</button><b id="kwDate">-</b><button id="kwNext">›</button></div>
     <div class="note" id="kwNote">네이버 데이터랩 기준 <b>인기도</b>(최근 7일, 가장 많이 찾은 키워드 = 100)와 <b>상승률</b>(최근 3일 vs 그 전 7일), 네이버 <b>블로그 글 수</b>로 경쟁도를 보여줘요. <b>쓰기 좋음</b> = 찾는 사람에 비해 글이 적은 키워드, <b>오늘 뜸</b> = 그 분야 오늘 뉴스에 자주 나온 단어. 키워드를 누르면 사람들이 묻는 질문이 나와요.</div>
     <div class="chips" id="kwAreas"></div>
@@ -744,7 +745,7 @@ function go(c, p){
   }
   if(["ent","news","tv","econ","kw"].includes(page)){
     show("topics", page);
-    if(page === "kw"){ kwGroup = "all"; loadKw(); loadGolden(); }
+    if(page === "kw"){ kwGroup = "all"; loadKw(); loadGolden(); window.loadLongtail && loadLongtail(); }
     else ({ent: loadEnt, news: loadNews, econ: loadEcon, tv: renderWeek})[page]();
   } else if(page === "car" || page === "moto"){ show("cars"); carKind = page; document.getElementById("carKind").hidden = true; loadCars(); }
   else if(page === "trend"){ show("shop"); shopSub = "trend"; loadShop(); }
@@ -1737,5 +1738,6 @@ document.querySelectorAll(".note").forEach(n => { if(n.id === "shNote") return;
 setInterval(() => { if(page==="tv") renderWeek(); }, 60e3);
 setInterval(async () => { await loadBase(); renderSchedule(); if(!["table","image"].includes(page)) go(cat, page); }, 15*60e3);
 </script>
+<script src="longtail.js"></script>
 </body>
 </html>

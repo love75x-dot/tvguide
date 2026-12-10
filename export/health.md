@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-11 03:10 (한국 시간)
+갱신: 2026-12-11 04:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 24건) · 많이 다룬 방향: 에 좋은, 부작용, 먹는 법, 효능
 - **혈당** (질환·증상, 기사 23건) · 많이 다룬 방향: 부작용, 먹는 법, 효능
@@ -18,6 +18,8 @@
 - **콜레스테롤** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 에 좋은
 
 ## 최근 24시간 건강 소식
+- “딸 크는 모습 보고 싶어서” 34kg 빼고 암 이겨낸 54세 남성… 비결은... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/10/2026121002700.html
+- “다들 러닝 하길래 매일 5km 뛰었는데…오히려 건강에 안 좋다고요?” (sedaily.com) https://www.sedaily.com/article/20125446?ref=naver
 - “응급의학과 교수가 안 먹는 음식”… 혈당 급격히 뛰게 하는 ‘빵·떡... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/10/2026121002800.html
 - 68kg에 140kg 데드리프트 들던 운동 마니아, ‘신부전’ 진단받은 사연 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/10/2026121003017.html
 - 분당차병원, 전립선암 브라키테라피 2000례 달성…기념 심포지엄 개최 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216183
@@ -46,5 +48,3 @@
 - 증평군정신건강복지센터, 중증정신 질환 자·자살위험군 사회적 소외감 완... (breaknews.com) http://www.breaknews.com/1258801
 - 잦은 비에 흐린 겨울 날씨, ‘비타민D 결핍·수면 불균형’ 주의해야 (breaknews.com) http://www.breaknews.com/1258834
 - 국민 24만5000명 참여한 건강연구 25년…한국인 맞춤형 질병 예방 추진 (newscammp.co.kr) https://www.newscammp.co.kr/news/articleView.html?idxno=7425
-- 혈당 때문에 ‘이것’ 끊었던 이경규…하루 여섯 그릇 먹방, 괜찮나? (kormedi.com) https://kormedi.com/?p=2920944
-- 희귀질환 의료비 지원 문턱 낮춘다…내년부터 대상 질환 1489개로 확대 (factin.co.kr) https://www.factin.co.kr/news/articleView.html?idxno=7534

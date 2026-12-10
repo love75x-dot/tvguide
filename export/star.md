@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-11 03:10 (한국 시간)
+갱신: 2026-12-11 04:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '솔로지옥4' 이시안, 랄랄 민폐에 결국 욕설 폭발 "XX 시끄럽네" (기사 1건) https://news.nate.com/view/20261210n38490
 - "프라하에서 단칸방 살이" 배우 김지수, 원룸 집 최초공개 [순간포착] (기사 1건) https://news.nate.com/view/20261210n39074
@@ -10,29 +10,31 @@
 - '♥김우빈' 신민아, 실물 이런 느낌…초근접샷에 '구미호' 시절 소환 (기사 2건) https://news.nate.com/view/20261210n37626
 - 48년간 계좌이체-음식 배달 주문 안 해본 남편 충격, 서장훈 일침 "그냥 하... (기사 1건) https://news.nate.com/view/20261210n39486
 - '겨드랑이 말리나?'…혜리, 시상식서 때아닌 '소파관람' 논란 (기사 1건) https://news.nate.com/view/20261210n28166
-- [공식] 박진영, '유퀴즈' 상금에 사비 5천만원 보탰다…독립유공자 후손에 ... (기사 1건) https://news.nate.com/view/20261210n07076
 - 미노이, AOMG 전 대표 공개 저격…"경찰서 안 가려고 날 이렇게 만들어"... (기사 1건) https://news.nate.com/view/20261210n32436
-- 남자들 다 눈 감아…에스파 카리나, 난리날 만한 큐트 섹시 산타걸 (기사 2건) https://news.nate.com/view/20261210n19677
+- 남자들 다 눈 감아…에스파 카리나, 난리날 만한 큐트 섹시 산타걸 (기사 3건) https://news.nate.com/view/20261210n19677
 - 혜리, 이젠 시상식 태도까지 논란…너무 편한 자세에 "예의 없다"vs"쉴 수... (기사 1건) https://news.nate.com/view/20261210n20792
-- 아일릿 원희, 대선배들 앞에서 대뜸 "아 X친"…'런닝맨'서 욕설 논란 (기사 1건) https://news.nate.com/view/20261210n15591
 - 설인아, 스키점프대 역주행 전국 순위 21등 → '무쇠소녀단3' 쇼트트랙 대... (기사 1건) https://news.nate.com/view/20261210n39155
 - 에이티즈 'BAD' 추는 88세 팝핀 댄서 "위암 선고 후 죽음 공포 이겨내려... (기사 1건) https://news.nate.com/view/20261210n38532
 - 34기 광수, 쌍꺼풀 수술하고 15kg 이상 감량…"'나솔' 보고 충격" (기사 2건) https://news.nate.com/view/20261210n20391
 - [TD포토] 티파니 영 '미친 각선미' (기사 1건) https://news.nate.com/view/20261210n26598
 - "쌍커풀 재수술 9일 됐어요"…손담비, 쿨한 민낯 공개 (기사 1건) https://news.nate.com/view/20261210n21571
 - "와, 잘생겼네" 감탄 터졌다…'추사랑 남사친' 유토, 앤톤 닮은꼴로 폭풍 ... (기사 1건) https://news.nate.com/view/20261210n28993
+- '54세' 이윤석, 싹 벗겨진 충격의 탈모 실태…이경규도 깜짝 "가슴 찡해" (... (기사 2건) https://news.nate.com/view/20261210n35355
+- 던, 현아와 공개 연애→이별 후 방황 심했나…"이제야 확실한 취향 생겨" ... (기사 1건) https://news.nate.com/view/20261210n22702
 
 ## 최근 연예 기사
-- 인기 예능 속 셀럽이 입은 그 패딩, 어디 거? 자주(JAJU), 셀럽 착용 경량 패딩 점퍼 판매 호조 (신세계그룹 뉴스룸) https://news.google.com/rss/articles/CBMikAFBVV95cUxOMGx2Tm5JSDU2eDcyQXRtVTh0OTRHT3NYNGZrd1pQWkd1MDVHMVFzWlppRGJSRTJKQVhOdUQ0U3drYjFuVV8yOHlpeklXTUpncEpWNm5aS2djXzBfbHlyVnlMeTdteWUzeFNOcDlpa0VUT1dNaVFSWkxlRHZvNVlSV3RIa1Y2ZGd4Y3VKay16bUo?oc=5
-- [단독]2년만 컴백 김재욱, 드라마 ‘크레이지 러브’ 주인공 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE54NkdPWUNob2FhUWlrUUVzeG82eVZvRHplMlg2S0MzcGJuTW9iNktqZzlSZU1iR3JjWTNJUU5NNm1VbDBJNWRKb3VEQUt1WlowaG5Jbw?oc=5
+- 꾸인 응아를 비롯한 수많은 베트남 스타들이 공개적으로 애정을 표현했다. (Vietnam.vn) https://news.google.com/rss/articles/CBMie0FVX3lxTE41TEtRdno0bUNSUlRMYktBVjBQMWQ2UFZqX1VoVDZtWGw0S0dTcVo0Ujh1Y3FjNFU2dklHX2RKUF9ybzJZSk9POFhCQ05Sd1RyTnh4Q3hFYWdWNDAxWHRjQWtqVVZ0emt1bWxHNGxEeWtTOEZZZngwMXU5UQ?oc=5
+- 인기 예능 속 셀럽이 입은 그 패딩, 어디 거? 자주(JAJU), 셀럽 착용 경량 패딩 점퍼 판매 호조 (신세계그룹 뉴스룸) https://news.google.com/rss/articles/CBMikAFBVV95cUxQQlZrUlMyRDZ2VmtLZXJtQ0hlRzduODN2OWR1OUhYd1ZHN2QzdkdObHJuYVNFYnc5NTdycWNOZTJoN2dNbUl1aENSbkNkNlhBQUhoYWpROEZZMl96UnowbXZWbkVIbDhWbV9uM01JOTBfck1OVGEzdnZCT3lrTXdVclNtM0xwQ0hUZHRYLWUxOGM?oc=5
 - '런닝맨'의 여자 주인공이 결혼합니다. (Vietnam.vn) https://news.google.com/rss/articles/CBMiZEFVX3lxTE81UEhfY05aRXIwVkE2OXJrWC1rLWtHQ0dPZFpWSUhraGhTNlN0Z1Z1M1YzNjRBd0NncXhLU3BleHVwelZmWXVXSkN4N3JIcnA4N0ZOX3ZzYkViQlgwb0hTOXFxVUs?oc=5
-- ‘비서진’ 이서진·김광규, 류현진·배지현 부부 전담 수발, 모교 후원 행사 지원 나선다 (www.frame-less.co.kr) https://news.google.com/rss/articles/CBMibkFVX3lxTE9SbFNoNmNWWlhnV1RRRy1Qb1VkRWFDSkdfdWxkazd1SmFKUEhScUI2WDBQazlqRWZHU0VvSldzUC1VZ3czbnBkTnFvSEZNTEFGS05TZWFyNWMxazlZb2toWDZuX0h2MkZRc0JGV3F3?oc=5
+- ‘비서진’ 이서진·김광규, 류현진·배지현 부부 전담 수발, 모교 후원 행사 지원 나선다 (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE9SbFNoNmNWWlhnV1RRRy1Qb1VkRWFDSkdfdWxkazd1SmFKUEhScUI2WDBQazlqRWZHU0VvSldzUC1VZ3czbnBkTnFvSEZNTEFGS05TZWFyNWMxazlZb2toWDZuX0h2MkZRc0JGV3F3?oc=5
 - 박명수, 현봉식에 일침 “예능에서 말 좀 해, 날로 먹지 말고” (편스토랑) (iMBC 연예) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiUG9odFZrTlVmR3ZkcjYxLWZ6WG1LYURTUmp3S2MwM3RROTZmYVROWlNjM0p6SV80ZkdyZUo5TUtFLXVPaTB2cmVZanBWSDU3OWtZVA?oc=5
 - [AI드라마의 역습②] 유튜브로 몰려드는 AI 드라마, 국경 없는 영상시장 (케이트렌디뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTFBLdnRWcW4wb0Rub1d6bGdEVS1uS3Ria3FZMWRrdWhKdGJCXzkzalRkeGYyMVdDelFuLUFMenMxOXZCNTJxTXNXZHdQcVBaeTBDZGxaM2xaWThjZWhmUTFYZVFDRUNZdnpNUzRGM1pHVQ?oc=5
 - 춘길, 역전 위기에 무승부 제안...윤윤서 "승패 가려야 재밌어" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GVTIzMGU2STNkeDY3dFctZTRINzl4ZUFqLWhvNTl4b1VnZFBHRWg4NURXbWVBZURDLXBuUTMzYTZUMlYtU3AzWWJkTlpweDhsamJwZzhJbHFwMW9yT1pnUnAySDhMZw?oc=5
 - [내가 본 '이선'] 연기 대신 '살아낸' 이영복의 시간 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zZDNtc1BLYmpYeHBaWHhyV3NuUUhUNlJwNmpxUmEwSFhPUFJiXzRIMVRUQ0VlTm9jZERjQUg1UlMxRHA1cXdubGpfeHdMc2dodnVXRzNDX25oYlcx0gFXQVVfeXFMTTN0LUx1T09lQ1hjUGZDSGg2WnFfTzdTZ09ldEdGWFcyd211V291aC1INWxjWHNZU3JpeFhaV0ZvRFgwZ1o1MF9JX01CNjN5VVNYaV9naXkw?oc=5
+- ‘엄마가 미쳤어요’ 53회, 고모 차영옥 강경헌 집 찾아왔다…“전진희 대표님 댁이죠?” (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BaE9nWVRmcmI4WkRxVTN4cndCWXlxV2xVTGRmZWVIOVVXcTBSakphZldCOTRkb0xubFlpaU05UTAwXy03VXdqN2pCVm5WUm5SUmt0UWJn?oc=5
 - 윤태화, 100점으로 현대화 꺾었다…미스팀 연패 탈출 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Vd0ppOVBNNE9zMWNnb2VxQXlTSnFjU2Jtb1FpTkEtSUhjdVhBcERIV3czSEJZVzNwVEtudURWY1ZXOVM5d1JNbC1yOFd2aDFHQ0xoeUkzdGpzTE1CMUZFY1BiLWNqZw?oc=5
 - 윤태화·현대화, 우승 파트너서 적으로…삼행시 신경전 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIRktiSmdHTmtFbzRyZm5CcnNCNjlMSW5yeWxjanpodHZHVTllTXEtYW8xczQ5UzVJeFlQVVlNSXFsYUc0azRxTl9aYm9hUFdrM2xvTjRHS0gwUHpKeTAwaFQ1UHRFdw?oc=5
+- ‘문무’ 김강우, 화제성 2위 뒤에 숨은 반전…라코이 언급량은 3주 연속 줄었다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1URkVoeThsQWtETG1PMUZrdzFmbXllc3pDYlVEZEtudXJaTHRGaFdFdTQ2MEY3ZXpzcmtyZU1uTGNPRVktQklfb1JNT1QxN3dYb1ljYVRR?oc=5
 - [오피셜] KT 이준수 코치, 7년 열애 끝 13일 결혼! "평생 함께하게 돼 기쁘다" (머니투데이) https://news.google.com/rss/articles/CBMiakFVX3lxTE5nY0pyYzRlbTZqNGtLWTAzYUdWYnZad2dqT3hrUERoN3lwVDdSOHNBdXM3Sm5wcmljVTBwUFZtWEJ6dzVCOFFHNXBtSzlGSEpFRDBiSXFETl9KUmtsWWVqSFhWcGJUYmdkbHfSAW9BVV95cUxQN3RTX3kxUUQyN1ZRT1RPQ0d0S09yRUljcThPbTVzaE9tWkwydzN3ckJvX0tRQ3Awa041WHI4LW54SkNlYUV3ZnZPTjZoZ2pGeWVaOXp1a2hrMHUtS0p0ZXBQSnVCYlRaRnUxVmhNMVk?oc=5
 - 드라마 '타오쉬안 2027' 시즌 10에는 어떤 새로운 내용이 있을까요? (Vietnam.vn) https://news.google.com/rss/articles/CBMiggFBVV95cUxNUGFYeWZtbTFwMFo1SXAxeWUzUHpuU0RGQS1pVkI2MUs3Q3hINFJMZnl4M1Q0b19VM3dyZHZjVkY0VzEzcVZtYjlzRjZKTmNxeWFWaHdWUWZVS0xrYjNwSFJ1cVZ1b2tXRGp1bVI5YjBpcFZ3Y05ZYUktMmkzLVJMNjhR?oc=5
 - 코쿤·안재현 이어 광희까지..연예계 '종이인형'들의 반란, 벌크업 제대로 (미주중앙일보) https://news.google.com/rss/articles/CBMiYkFVX3lxTE80ZUpnang0UW50ZDROUnFOOVB5U3QyVjE3ZmRGQnk0UjlpUC1WQ0pEUjRPMDNlM0RlTk4zZ0dqOENwNUVFdnhlWFBLQmJ3TmhNRUVpNFo5bFJsOWdNSk9LNW5B?oc=5
@@ -50,6 +52,4 @@
 - 솔비 "꽃밭 가꾸며 그림 그리고 사는 게 꿈"…이규한 답변은? (스포탈코리아) https://news.google.com/rss/articles/CBMiggFBVV95cUxOSTEyNFZyQUhfQWNYc0Nvai16RUpkUkRCV1p0VV9YTVNzV0xPR0FNVTFCQmRyVnRYWmppQ2tzMzJjYXgyX3pGLXhzRkFXQ3dBNHNQYklRTzNWdjFSRWFzUlNLS2lCRHpNaGFJNnlPMk9sd0k5eFVZQkdPRnRYNUNfN193?oc=5
 - [7회] KBS 드라마스페셜 2026 사운드:트랙 (대한민국 대표 공영미디어 KBS) https://news.google.com/rss/articles/CBMiqgJBVV95cUxNSXJnUnVVOFpKNlRmV1pKdjFwa0JpMmphX1hwZWlfV0luSkVCT1U2UUxWTlh3clZVQWxIUGs2R2xldjFXNVpkTjhpdHdmZ0gtVVZSNXEwdU02SkVWVmtkblhpcVE2Um1faXJob0c4MFByR0RpZDdhSzRFSzFUcDhnRW1ZNXd3b3RvbnhEN19sS0JSbC1Ld3lUNUl1Sk5ZMVN3U21kdjRCU1FlT1cwNDVsRW1zVTh3ejU1cTZIaHlDNlRwdkJJbVQ5X0xRcTlGWjVtTTFRLTFfeXhxcW1tZWw1OWhqLXlKRV83dkVHc05MeVk2cUdMRzltOUFPcUhSYmFDRHhqT0xxMmYzcjM1T1FHR0tiUzg5Q3haZlpIVzhoNHNlT3RiN21DOGlB?oc=5
 - 1970년 남영호 침몰 사건의 비밀 드디어 풀리나? (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE4ybDVpZWpkM19SM1pLcVd1RlIwcXowWU81NWlwTC1iMnR3c1NwdEpaS0lEcnFYYlhJSk81d0k1UEM4Wk83YmdKaUN3eUxubU1Oa0FnTUtFQk41ZTl3anFHUThUR2c2MmJfMllHWlNn?oc=5
-- [포토] 에이티즈 산, 뚜렷한 눈빛 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwNkFGRnQzSS1SZE85ZkZMbU51VXNZVXFsQWhhQ19uSHdQblZ4TmlnazJrSFYzb0UyeHJvNWpiWFp0V3ZuYkZHYUQwSy1PNkp2bWxhWEM5Z3R2MlVEN0FlZA?oc=5
-- 조세호, 조폭 친분 논란 후 심경 고백…"아내도 걱정할 정도" (스포탈코리아) https://news.google.com/rss/articles/CBMiggFBVV95cUxObnMzVlA3R2xxc2cyNGNnUVVheG9Ua2EwaGY2anh5eW1NZ0kwMHJNU1ltN1JwenZlUnBSVjlXZGRRSUxQakR6c3E2MnRDTFlJNG45ZVAtOGtQeGJsa1lXaVcyYWZGakZBZTJGYWJycG9DdFNRb0Zub29kcXVmZUMyMTd3?oc=5
-- [포토] 안효섭, 케이 훈훈 헌터 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBOczloMHRYWHV2UGlvSG5ZcEZnMlgxSWdvZDA3TjdBQWk2d3F5TzUyQTNiSGI0aDZEWVJLSnl0WmVuaTYzelgxYk9LdUV0YVpLdm0ySFdmWVFjcEpTd2NwS0NlSzNWcWdPR1JNOE56WjRCWVhw?oc=5
+- ‘가족계획2’ 박병은 철용은 류승범 대체 캐스팅 아니다…김정민 감독이 선 그은 이유 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Id2FyaW5rOVdoQ2N5U0FtR043RDhaQzdBR1pOb2Y2MDBrQzAzbkF6WmlBSXVQU1M5UnRrSE8yRllEampEM2paS3NtQ05NLTRXZGJkMExn?oc=5

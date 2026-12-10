@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-11 03:10 (한국 시간)
+갱신: 2026-12-11 04:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **렉스턴 PHEV** (언론사 35곳)
    - KGM, '렉스턴 PHEV' 테크 프리뷰 개최···핵심 기술 공개 http://www.finomy.com/news/articleView.html?idxno=269588
@@ -44,10 +44,10 @@
 - 렉스턴: out 2026-12-10 — 내달 출시 '렉스턴 PHEV'…KGM '택갈이' 시선에 기술로 답했다
 
 ## 지금 오토바이 이슈
-1. **오토바** (언론사 10곳)
+1. **오토바** (언론사 11곳)
+   - 안산에서 택시· 오토바이 충돌...배달기사 병원 이송 https://www.ytn.co.kr/_ln/0103_202612110350116710
    - 안산서 택시·배달 오토바이 교통사고…10대 배달기사 중상 https://news.sbs.co.kr/news/endPage.do?news_id=N1008887846&plink=ORI&cooper=NAVER
    - 오토바이 막히자…"정문 배달" vs "문 앞이 원칙" https://news.sbs.co.kr/news/endPage.do?news_id=N1008887811&plink=ORI&cooper=NAVER
-   - 경기 안산서 택시가 오토바이 들이받아‥10대 1명 중상 https://imnews.imbc.com/news/2026/society/article/6872544_36918.html
 2. **시민점검단** (언론사 3곳)
    - 한국교통안전공단, '라이더 도로안전 시민점검단' 시상…위험요인 9,653... https://www.cstimes.com/news/articleView.html?idxno=731547
    - 교통안전공단-우아한청년들, '라이더 시민점검단' 우수활동자 시상 https://daily.hankooki.com/news/articleView.html?idxno=1434426
@@ -62,28 +62,30 @@
    - 메타 AI '뮤즈' 국내 서비스 시작…올리브영·쏘카·무신사·요기요 연결 https://www.jemin.com/news/articleView.html?idxno=851218
    - 메타, '뮤즈' 밀어주기 의혹… 英 경쟁당국 조사 착수 https://it.chosun.com/news/articleView.html?idxno=3000000003031
    - 메타 ‘뮤즈’ 한국 출시 …‘ AI 비서’ 누가 누가 일 잘하나 https://www.khan.co.kr/article/202612102022025
-2. **사이버 공격** (언론사 14곳)
-   - 사이버 공격에 멈췄던 LG엔솔…87시간 만에 국내외 생산시설 전면 재가... https://www.industrynews.co.kr/news/articleView.html?idxno=91201
-   - LG엔솔, 사이버 공격에 멈췄던 공장 15곳 사흘만에 모두 재가동 https://www.joongang.co.kr/article/25486148
-   - LG엔솔, 사이버 공격 나흘 만에 글로벌 전 공장 생산 재개 https://zdnet.co.kr/view/?no=20261209234022
-3. **유독 회의록** (언론사 13곳)
+2. **유독 회의록** (언론사 13곳)
    - LG U+, 구독 플랫폼 '유독'에 AI 회의록 서비스 '티로' 출시 https://www.ziksir.com/news/articleView.html?idxno=156538
    - LG유플러스, 유독에 AI 회의록 '티로' 추가…AI 구독 상품 13종으로 확대 https://www.m-i.kr/news/articleView.html?idxno=2029718
    - LG유플러스 유독, AI 회의록 '티로' 출시 ..상품 13종으로 늘려 https://www.dizzotv.com/site/data/html_dir/2026/12/10/2026121080107.html
-4. **LG엔솔** (언론사 18곳)
-   - LG엔솔 글로벌 공장 모두 정상화…정부, LG 계열사 침해 연관성 조사 https://magazine.hankyung.com/business/article/202612103041b
+3. **사이버 공격** (언론사 10곳)
    - 사이버 공격에 멈췄던 LG엔솔…87시간 만에 국내외 생산시설 전면 재가... https://www.industrynews.co.kr/news/articleView.html?idxno=91201
    - LG엔솔, 사이버 공격에 멈췄던 공장 15곳 사흘만에 모두 재가동 https://www.joongang.co.kr/article/25486148
-5. **글로벌** (언론사 20곳)
-   - K-인디게임, 기발한 상상력으로 글로벌 무대 두드리다 https://www.ajunews.com/view/20261209162958698
-   - 글로벌 파운드리 매출 14% 증가에도 삼성전자 입지 위축…TSMC와 격차 68... https://www.businesskorea.co.kr/news/articleView.html?idxno=283461
-   - ‘글로벌 공룡’ 독점 깬 K-효소 기술… HLB제넥스, 반도체 ·분유 소재 ... https://www.geconomy.co.kr/news/article.html?no=326846
-6. **개인정보 유출** (언론사 10곳)
+   - LG엔솔, 사이버 공격 나흘 만에 글로벌 전 공장 생산 재개 https://zdnet.co.kr/view/?no=20261209234022
+4. **개인정보 유출** (언론사 10곳)
    - 롯데온, 고객 714만명 개인정보 유출···경찰 수사 의뢰 https://www.smartbizn.com/news/articleView.html?idxno=162176
    - 개인정보 위, 중소기업·공공기관 개인정보 유출 예방 지원…11일부터 접... https://www.m-i.kr/news/articleView.html?idxno=2029774
    - 롯데온, 고객 714만명 개인정보 유출…이름·휴대폰번호·환불계좌 등 https://www.mydaily.co.kr/page/view/2026121021311863295
+5. **삼성전자** (언론사 15곳)
+   - 삼성전자·TSMC 파운드리 점유율 격차 68.6%p…中 SMIC 추격 http://www.kjdaily.com/article.php?aid=1796915906695157276
+   - 글로벌 파운드리 매출 14% 증가에도 삼성전자 입지 위축…TSMC와 격차 68... https://www.businesskorea.co.kr/news/articleView.html?idxno=283461
+   - "안경 쓰고 AI와 대화한다"…젠틀몬스터·구글·삼성전자 손잡은 스마트... https://www.gpkorea.com/news/articleView.html?idxno=149521
+6. **글로벌** (언론사 18곳)
+   - K-인디게임, 기발한 상상력으로 글로벌 무대 두드리다 https://www.ajunews.com/view/20261209162958698
+   - 글로벌 파운드리 매출 14% 증가에도 삼성전자 입지 위축…TSMC와 격차 68... https://www.businesskorea.co.kr/news/articleView.html?idxno=283461
+   - ‘글로벌 공룡’ 독점 깬 K-효소 기술… HLB제넥스, 반도체 ·분유 소재 ... https://www.geconomy.co.kr/news/article.html?no=326846
 
 ## 최근 자동차·오토바이 소식
+- 비야디 '신의 눈' 소프트웨어 무료 선언, 테슬라·니오와 정면 승부 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121022234086902bd56fbc3c_1
+- 안산에서 택시· 오토바이 충돌...배달기사 병원 이송 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612110350116710
 - 마세라티 부활의 첫 단추는 품질…고장률 76% 감소, 고객 신뢰 회복 시작 (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=602952
 - 마세라티, 2028년 신형 르반떼·2030년 콰트로포르테 부활…V6 하이브리... (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=602951
 - 마세라티, 신형 르반떼·트리덴티 콘셉트카 공개 (mk.co.kr) https://www.mk.co.kr/article/12231531
@@ -102,10 +104,16 @@
 - 오토바이 막히자…"정문 배달" vs "문 앞이 원칙" (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008887811&plink=ORI&cooper=NAVER
 - GV90 닮은 G90… 그릴 없애고 차체 길어졌다 (donga.com) https://www.donga.com/news/Economy/article/all/20261210/135179764/2
 - "하늘을 나는 기술을 만든다"…대한항공, 무인기부터 군용기 정비까지 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=329615
-- [사설] 中 자동차 수출 1000만대 돌파…한국은 생존경쟁력 갖췄나 (hankyung.com) https://www.hankyung.com/article/2026121027391
-- 중국차, 미국서 못 판다…미 하원, 2042년까지 고강도 규제 (joongang.co.kr) https://www.joongang.co.kr/article/25486579
 
 ## 최근 IT 소식
+- "운영 힘들다" 방송업계 아우성…방미통위, AM라디오 단계적 폐지 (mt.co.kr) https://www.mt.co.kr/tech/2026/12/11/2026121015184699928
+- "美 사이버사령부 내부망 2개, 외국 적대세력에 해킹당해" (news1.kr) https://www.news1.kr/world/usa-canada/6383319
+- SK하이닉스, 말레이시아에 범용 메모리 후공정 거점 구축 (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436570
+- AP값 치솟자… 삼성 엑시노스 '귀한 몸' (mt.co.kr) https://www.mt.co.kr/industry/2026/12/11/2026121019333317383
+- 최수진 "AI 글래스 제도 정비 속도 내야"…'활용 지도사' 양성도 모색 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054039
+- '솔트 앤 생츄어리' 시리즈의 세 번째 작품, 스카스튜디오 '솔트 앤 새크... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=228870
+- 아이폰 듀오, 미국 애플스토어 269곳 중 266곳서 픽업 가능…묵혀둔 광... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182277
+- 크래프톤, 경량화 신작 '비지엠아이 에어' 인도 정식 출시…초기 용량 ... (g-enews.com) https://www.g-enews.com/view.php?ud=2026121019470266048c1ed9d56c_1
 - 자금난 시달리는 엔스케일, 美데이터센터 공사 '스톱' (mt.co.kr) https://www.mt.co.kr/world/2026/12/11/2026121019442934511
 - 한국인터넷진흥원(KISA), '착한 해커' 412명 배출…화이트햇스쿨 제4기 ... (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=731527
 - 마법 같은 하룻밤, 은하수를 품은 말… 엘리멘타 '실버 팰리스', 출시 버... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=228869
@@ -118,11 +126,3 @@
 - 화웨이 워치 에어, 6.9mm 두께로 애플워치보다 3mm 얇아…배터리도 최대... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182273
 - WHO, 에볼라 확산 민주콩고 '6개월 휴전' 촉구 (yna.co.kr) https://www.yna.co.kr/view/AKR20261211003400099?input=1195m
 - 트럼프, 하원 출석 앞둔 젠슨 황 엄호…"칩 만드는 천재" (news1.kr) https://www.news1.kr/world/usa-canada/6383313
-- 트럼프와 맞섰던 아모데이, 美타임 '올해의 인물' 선정 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01174246645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 구글 제미나이 포 홈, 말로 알려 준 강아지 이름·손전등 위치 기억…미... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182272
-- 사이게임즈, NHN테코러스 해킹 에 서버 AWS로 통째 이전…우마무스메 23일... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182269
-- 中 반도체 무섭게 쫓아온다더니…삼전닉스 개미들 주목할 분석 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110002&t=NN
-- 새로운 다크에덴을 만나보세요 (gametoc.co.kr) https://www.gametoc.co.kr/news/articleView.html?idxno=113923
-- SK하이닉스, 말레이시아에 10만평 규모 후공정 공장 검토 (businesskorea.co.kr) https://www.businesskorea.co.kr/news/articleView.html?idxno=283465
-- 中 갤봇, '학습 성능' 높인 휴머노이드 로봇 신제품 공개 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50047
-- " 노트북 이 이렇게 예뻐도 되나"… 팬톤 7가지 컬러 입은 '아이디어패드... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93131

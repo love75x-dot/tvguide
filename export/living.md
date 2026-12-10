@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-11 03:10 (한국 시간)
+갱신: 2026-12-11 04:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 367건) · 많이 다룬 방향: 주의, 절약
-- **난방** (계절 살림, 기사 43건) · 많이 다룬 방향: 추천, 절약
+- **김장** (계절 살림, 기사 368건) · 많이 다룬 방향: 주의, 절약
+- **난방** (계절 살림, 기사 44건) · 많이 다룬 방향: 추천, 절약
 - **곰팡이** (청소·세탁, 기사 32건) · 많이 다룬 방향: 주의, 추천
 - **보일러** (계절 살림, 기사 16건)
 - **트리** (인테리어·가구, 기사 16건) · 많이 다룬 방향: 추천
@@ -33,6 +33,8 @@
 - 할인행사: 쓱데이(~2027-02-19), 블프, 십일절, 넾다세일, 코세페, 빅스마일
 
 ## 최근 리빙 소식
+- 美 가계 연말 최대 부담은 선물값 아닌 난방 비 (g-enews.com) https://www.g-enews.com/view.php?ud=202612102241185829a1f309431_1
+- 광산구 월곡1동, 돌봄 이웃에 김장 나눔 (kfenews.co.kr) https://www.kfenews.co.kr/news/articleView.html?idxno=669785
 - 한국교통안전공단, 김천지역 취약계층에 동절기 에너지복지 지원 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=731548
 - 빗썸, 필리핀 중앙은행·세계은행과 '자금 세탁 방지' 운영 경험 공유…가... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=154762
 - 한국마사회 영남본부, 김장 에 담은 온정···기부금 1000만원도 쾌척 (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=91299
@@ -51,5 +53,3 @@
 - 영천시, 경북 22개 시·군 중 에너지 정책 '최우수' (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=150242
 - 울산둥지로타리클럽, 김장 김치 나눔 (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=396781
 - 한전 등 에너지공기업 10곳, 중소·중견기업에 기술 123건 무상 이전 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7198366
-- 무학, 울산 취약계층 260가구에 김장 김치 전달 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121015430005212?did=NA
-- [위키 꿀팁 ] '포일'은 난방기 뒤 벽에 붙이세요, 직접 덮으면 큰일 납니... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182253

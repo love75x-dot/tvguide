@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-11T00:08:34.873554+09:00",
+ "updated": "2026-12-11T01:08:36.714341+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
-   "count": 36,
+   "count": 37,
    "pinned": true,
    "items": [
+    {
+     "title": "복기왕 의원, '읍내리지내 입체교차로' 정식 개통 환영",
+     "link": "https://www.newstnt.com/news/articleView.html?idxno=733603",
+     "t": "2026-12-11T00:30:00+09:00",
+     "by": "newstnt.com"
+    },
     {
      "title": "복기왕 의원 \"국토부·대전청과 공정 점검... 개통 이 끝 아닌 새 출발점...",
      "link": "https://www.ngonews.kr/news/articleView.html?idxno=245710",
@@ -45,12 +51,6 @@
     {
      "title": "[사설] 부울경 광역 교통망, 계획 넘어 실행이 답",
      "link": "http://www.gnmaeil.com/news/articleView.html?idxno=600771",
-     "t": "2026-12-10T23:26:00+09:00",
-     "by": "gnmaeil.com"
-    },
-    {
-     "title": "국립진주박물관 이전 신축 15일 착공 식",
-     "link": "http://www.gnmaeil.com/news/articleView.html?idxno=600750",
      "t": "2026-12-10T23:26:00+09:00",
      "by": "gnmaeil.com"
     }
@@ -113,9 +113,15 @@
   },
   {
    "name": "정책브리핑",
-   "count": 37,
+   "count": 38,
    "pinned": true,
    "items": [
+    {
+     "title": "국가무형유산 '경주교동법주' 최경 보유자 별세",
+     "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793277&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=",
+     "t": "2026-12-11T01:08:36.714341+09:00",
+     "by": "정책브리핑"
+    },
     {
      "title": "산림항공본부, 규제합리화 현장지원센터 운영",
      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793235&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=",
@@ -155,12 +161,6 @@
     {
      "title": "한-체코 \"두코바니 원전 차질 없이 추진\"…파트너십 공동선언",
      "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977693",
-     "t": "2026-12-10T09:00:00+09:00",
-     "by": "정책브리핑"
-    },
-    {
-     "title": "이 대통령, G20 참석·페루 공식 방문…핵심광물·방산 협력 강화",
-     "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977696",
      "t": "2026-12-10T09:00:00+09:00",
      "by": "정책브리핑"
     }
@@ -223,80 +223,50 @@
   },
   {
    "name": "금리",
-   "count": 24,
+   "count": 27,
    "items": [
+    {
+     "title": "트럼프, 연준 금리 인상에 \"실망…워시, 이사회와 맞서야\"",
+     "link": "https://www.fnnews.com/news/202612110027580900",
+     "t": "2026-12-11T00:52:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "美연준, 금리 0.25%p 인상… 워시 “동시다발 긴축 시대”",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/11/MWQ5FL4DH5BE3FQUQ55ULUH46Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-11T00:32:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "미 달러화 상승…연준 매파적 금리 인상에 DXY 104.8선 후반",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449059",
+     "t": "2026-12-11T00:26:00+09:00",
+     "by": "einfomax.co.kr"
+    },
+    {
+     "title": "[사설] 내년에도 금리 인상 하겠다는 美…고 금리 충격 대비해야",
+     "link": "https://www.hankyung.com/article/2026121027401",
+     "t": "2026-12-11T00:23:00+09:00",
+     "by": "hankyung.com"
+    },
     {
      "title": "국고채 금리 대체로 상승…3년물 연 3.628%·10년물 3.730%",
      "link": "http://www.kjdaily.com/article.php?aid=1796915830695155276",
      "t": "2026-12-11T00:20:00+09:00",
      "by": "kjdaily.com"
-    },
-    {
-     "title": "'미 금리 인상' 한국과 격차 더 벌어져…코스피 '외국인 이탈' 우려",
-     "link": "https://www.news1.kr/finance/general-stock/6383168",
-     "t": "2026-12-11T00:17:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "美 연준, 내년 금리 두 번 더 올린다… 한은도 추가 긴축 압박",
-     "link": "https://www.kmib.co.kr/article/20261210502387",
-     "t": "2026-12-11T00:14:00+09:00",
-     "by": "kmib.co.kr"
-    },
-    {
-     "title": "미 연준 정책 금리 0.25%p 인상...정부 \"금융시장 안정적…증안펀드 가동...",
-     "link": "https://www.kdpress.co.kr/news/articleView.html?idxno=210309",
-     "t": "2026-12-11T00:12:00+09:00",
-     "by": "kdpress.co.kr"
-    },
-    {
-     "title": "14년래 최고 금리 에 아파트 입주전망 급락",
-     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074955",
-     "t": "2026-12-11T00:04:00+09:00",
-     "by": "ksilbo.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "아파트",
-   "count": 17,
-   "items": [
-    {
-     "title": "14년래 최고 금리 에 아파트 입주전망 급락",
-     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074955",
-     "t": "2026-12-11T00:04:00+09:00",
-     "by": "ksilbo.co.kr"
-    },
-    {
-     "title": "강원 아파트 입주율 45.3%로 뚝…전국 권역 중 최저",
-     "link": "https://www.kwnews.co.kr/article/20261210501717",
-     "t": "2026-12-11T00:02:00+09:00",
-     "by": "kwnews.co.kr"
-    },
-    {
-     "title": "한국부동산원, 전국 아파트 매매 0.02%· 전세 0.07% 상승…서울 매매 는 ...",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3778773",
-     "t": "2026-12-10T22:50:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "울산 아파트 매매 가격 0.01%↓…2주 연속 하락",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735898&ref=A",
-     "t": "2026-12-10T22:01:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "울산 아파트 값 2주째 하락…동구 0.08%로 최대 낙폭",
-     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588743",
-     "t": "2026-12-10T21:42:00+09:00",
-     "by": "ulsanpress.net"
     }
    ]
   },
   {
    "name": "물가",
-   "count": 14,
+   "count": 16,
    "items": [
+    {
+     "title": "뉴욕증시, 美 물가 3.7% 상승에 일제히 하락… 추가 긴축 우려",
+     "link": "https://biz.chosun.com/international/international_economy/2026/12/11/7BF3XBH4NBFSRJNK6OQXB36GLY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-11T00:53:00+09:00",
+     "by": "biz.chosun.com"
+    },
     {
      "title": "[사설]고 물가 에 공공요금 줄인상, 주름 잡힌 서민 가계",
      "link": "https://www.kwnews.co.kr/article/20261210500082",
@@ -316,16 +286,46 @@
      "by": "jemin.com"
     },
     {
-     "title": "美 11월 소비자 물가 3.7% 상승…물가 상승 압박 지속(종합)",
-     "link": "https://www.news1.kr/world/usa-canada/6383297",
-     "t": "2026-12-10T23:21:00+09:00",
-     "by": "news1.kr"
+     "title": "미국 11월 소비자 물가 , 유가 하락에 오름세 꺾여…전월 대비 0.1%↓",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735970&ref=A",
+     "t": "2026-12-10T23:53:00+09:00",
+     "by": "kbs.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "아파트",
+   "count": 15,
+   "items": [
+    {
+     "title": "서울 아파트 시장 '찬바람'... 전세 는 96주째 상승 행진",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612110037004373",
+     "t": "2026-12-11T00:37:00+09:00",
+     "by": "ytn.co.kr"
     },
     {
-     "title": "유가 하락에 한숨 돌린 美 물가…전월 대비 0.1% 하락",
-     "link": "https://www.ajunews.com/view/20261210230743563",
-     "t": "2026-12-10T23:16:00+09:00",
-     "by": "ajunews.com"
+     "title": "서울 아파트 값 2주 연속 하락… 전셋값은 오름 폭 커져",
+     "link": "https://www.chosun.com/economy/real_estate/2026/12/11/A7T2KV76PNFDZCTZSGUKJUYJAQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-11T00:32:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "14년래 최고 금리 에 아파트 입주전망 급락",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074955",
+     "t": "2026-12-11T00:04:00+09:00",
+     "by": "ksilbo.co.kr"
+    },
+    {
+     "title": "강원 아파트 입주율 45.3%로 뚝…전국 권역 중 최저",
+     "link": "https://www.kwnews.co.kr/article/20261210501717",
+     "t": "2026-12-11T00:02:00+09:00",
+     "by": "kwnews.co.kr"
+    },
+    {
+     "title": "한국부동산원, 전국 아파트 매매 0.02%· 전세 0.07% 상승…서울 매매 는 ...",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3778773",
+     "t": "2026-12-10T22:50:00+09:00",
+     "by": "gukjenews.com"
     }
    ]
   },
@@ -402,38 +402,38 @@
    ]
   },
   {
-   "name": "동막 옥정",
-   "count": 7,
+   "name": "국민연금",
+   "count": 11,
    "items": [
     {
-     "title": "안성시, 동막~옥정 노선 11일 개통 …금강호수 관광 한몫",
-     "link": "https://news-s.kr/view.html?id=L2612102121357cc3",
-     "t": "2026-12-10T21:28:00+09:00",
-     "by": "news-s.kr"
+     "title": "‘월 60만원 버는데 국민연금 9만원’ 논란…정은경 “월 보험료 5만7천...",
+     "link": "https://www.kyeonggi.com/article/20261210580688",
+     "t": "2026-12-10T23:22:00+09:00",
+     "by": "kyeonggi.com"
     },
     {
-     "title": "안성시 동막~옥정 간 도로 오는 11일 개통",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086438",
-     "t": "2026-12-10T21:06:00+09:00",
-     "by": "newsclaim.co.kr"
+     "title": "아르바이트비 60만 원에 국민연금 보험료 9만 원?...\"사실 아냐\"",
+     "link": "https://www.ytn.co.kr/_ln/0103_202612102239270265",
+     "t": "2026-12-10T22:39:00+09:00",
+     "by": "ytn.co.kr"
     },
     {
-     "title": "안성 동부권에 새로운 교통 대동맥 열린다…동막~옥정 도로 11일 개통",
-     "link": "https://www.ekn.kr/web/view.php?key=20261210024171568",
-     "t": "2026-12-10T18:52:00+09:00",
-     "by": "ekn.kr"
+     "title": "“알바비 60만원인데 국민연금 9만원?”…난리난 사연, 사실은",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04667446645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-10T21:58:00+09:00",
+     "by": "edaily.co.kr"
     },
     {
-     "title": "김보라 안성시장, 동막~옥정 도로 개통 …안성 동부권 균형발전 본격 시...",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=2026121018374080624c878f8fa1_30",
-     "t": "2026-12-10T18:50:00+09:00",
-     "by": "beyondpost.co.kr"
+     "title": "“알바로 월 60만원 버는데 국민연금 9만원 내라고?”…복지부 장관까지...",
+     "link": "https://www.etnews.com/20261210000555",
+     "t": "2026-12-10T21:53:00+09:00",
+     "by": "etnews.com"
     },
     {
-     "title": "안성시, 동막~옥정 도로 11일 개통",
-     "link": "https://www.naeil.com/news/read/611966?ref=naver",
-     "t": "2026-12-10T17:44:00+09:00",
-     "by": "naeil.com"
+     "title": "국민연금 , 기준소득 60만 원이면 보험료 5만 7,000원…근로자 몫 2만 8,5...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851208",
+     "t": "2026-12-10T21:50:00+09:00",
+     "by": "jemin.com"
     }
    ]
   }

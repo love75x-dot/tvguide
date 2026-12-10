@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:08:34.873554+09:00",
+ "updated": "2026-12-11T01:08:36.714341+09:00",
  "hot": [
   {
    "name": "렉스턴",
@@ -21,7 +21,7 @@
   },
   {
    "name": "G90",
-   "count": 15,
+   "count": 16,
    "prev": 0,
    "rise": -32,
    "moto": false,
@@ -66,26 +66,26 @@
    ]
   },
   {
-   "name": "스포티지",
+   "name": "GV90",
    "count": 2,
-   "prev": 2,
-   "rise": -34,
+   "prev": 1,
+   "rise": -50,
    "moto": false,
    "why": []
   },
   {
-   "name": "할리데이비슨",
-   "count": 1,
-   "prev": 1,
-   "rise": -40,
-   "moto": true,
+   "name": "그랜저",
+   "count": 2,
+   "prev": 0,
+   "rise": -31,
+   "moto": false,
    "why": []
   },
   {
-   "name": "PV5",
-   "count": 1,
-   "prev": 1,
-   "rise": -36,
+   "name": "K5",
+   "count": 2,
+   "prev": 3,
+   "rise": -35,
    "moto": false,
    "why": []
   }

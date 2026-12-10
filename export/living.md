@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-11 00:08 (한국 시간)
+갱신: 2026-12-11 01:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 368건) · 많이 다룬 방향: 주의, 절약
 - **난방** (계절 살림, 기사 43건) · 많이 다룬 방향: 추천, 절약
@@ -33,6 +33,8 @@
 - 할인행사: 쓱데이(~2027-02-19), 블프, 십일절, 넾다세일, 코세페, 빅스마일
 
 ## 최근 리빙 소식
+- 한화에너지 임직원들의 '건강한 동행', 대전·세종 겨울 녹인다 (ccnnews.co.kr) http://www.ccnnews.co.kr/news/articleView.html?idxno=419301
+- [위키꿀팁] 연근 자르자마자 '식촛물'에 담그는 시간, 갈변 막는 5~10분 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182268
 - 평창 고랭지 김장 축제위원회 장학기금 기탁 (kado.net) https://www.kado.net/news/articleView.html?idxno=2090718
 - 국제로타리 3721지구, 1300만원 상당 김장 기부 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1074913
 - 새마을금고중앙회, 김장 김치 23t 전국 2300가구에 전달 (thedailypost.kr) https://www.thedailypost.kr/news/articleView.html?idxno=117781
@@ -51,5 +53,3 @@
 - 삼성물산 '홈닉' 협력 건설사 25곳…대광건영 합류 (pennmike.com) https://www.pennmike.com/news/articleView.html?idxno=134073
 - 매일 밤 얼굴 비비는 베개, 일주일이면 세균·곰팡이 득실 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/10/2026121002866.html
 - 쯔양, 홍성 마을 찾아 김장 봉사하고 3천만원 후원 (insight.co.kr) https://www.insight.co.kr/news/585686
-- 가천대 길병원, 취약계층·시각장애인 130가구에 김장 김치 1300㎏ 전달 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216144
-- 차승원 표 김장 내공 폭발.."이광수, 내 김치 가져가고 유재석에 명절 ... (starnewskorea.com) https://www.starnewskorea.com/broadcast-show/2026/12/10/2026121020065970762

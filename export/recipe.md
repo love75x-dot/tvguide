@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-11 00:08 (한국 시간)
+갱신: 2026-12-11 01:08 (한국 시간)
 ## 지금 뜨는 요리
 - **밥차** (편스토랑)
 - **반전** (편스토랑)
@@ -15,7 +15,6 @@
 - 차승원, '편스토랑- 집밥 프로젝트' 출격… "제가 해서 먹는 요리들로 ... (tvdaily.co.kr) http://www.tvdaily.co.kr/read.php3?aid=17969034311813131019
 - 편스토랑 차승원X임영웅, 집밥 레시피 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612090179
 - '흑백 요리 사3', 화려한 귀환 예고…백종원·안성재보단 셰프에 집중 [TE... (tenasia.co.kr) https://www.tenasia.co.kr/article/2026121019304
-- 앤더블 장하오, 셰프 깜짝 변신…'꽃마요 좋아하오?' 레시피 공개 (enews.imbc.com) http://enews.imbc.com/News/RetrieveNewsInfo/527728
 - “목란을 홍콩반점이 평가한다고?”..이연복 합류 ‘흑백 요리 사3’ 베일... (heraldmuse.com) https://www.heraldmuse.com/article/10965723?ref=naver
 - '흑백 요리 사3' 티저부터 난리난 이유 (etoday.co.kr) https://www.etoday.co.kr/news/view/2659070
 - 차승원, 임영웅도 반한 메뉴 뭐길래…여의도서 밥차 오픈(' 편스토랑 ') (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024447

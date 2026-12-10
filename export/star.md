@@ -1,9 +1,9 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-11 00:08 (한국 시간)
+갱신: 2026-12-11 01:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '솔로지옥4' 이시안, 랄랄 민폐에 결국 욕설 폭발 "XX 시끄럽네" (기사 1건) https://news.nate.com/view/20261210n38490
 - "프라하에서 단칸방 살이" 배우 김지수, 원룸 집 최초공개 [순간포착] (기사 1건) https://news.nate.com/view/20261210n39074
-- "첫만남에 관계 시도하려 덤벼" 남편 고백에 이동건 혼신의 실드 "인간... (기사 4건) https://news.nate.com/view/20261210n39018
+- "첫만남에 관계 시도하려 덤벼" 남편 고백에 이동건 혼신의 실드 "인간... (기사 8건) https://news.nate.com/view/20261210n39018
 - 몸통은 XXS, 가슴은 G컵까지…장윤주, 46세 '무보정 핏'의 위엄 (기사 2건) https://news.nate.com/view/20261210n35312
 - '82세' 선우용여, 19금 화끈 소신 "집 작아도 밤낮으로 사랑하니 애 ... (기사 1건) https://news.nate.com/view/20261210n39397
 - "거지같은 인생 재밌어졌냐?"…아이들 슈화, '겨드랑이 제모' 지적에 댓글... (기사 2건) https://news.nate.com/view/20261210n38255
@@ -20,11 +20,12 @@
 - 34기 광수, 쌍꺼풀 수술하고 15kg 이상 감량…"'나솔' 보고 충격" (기사 2건) https://news.nate.com/view/20261210n20391
 - [TD포토] 티파니 영 '미친 각선미' (기사 1건) https://news.nate.com/view/20261210n26598
 - "쌍커풀 재수술 9일 됐어요"…손담비, 쿨한 민낯 공개 (기사 1건) https://news.nate.com/view/20261210n21571
-- '이숙캠' 27기 부부 "아이 10년간 처남·장모에 맡겨, 보러 안가도 안 불... (기사 1건) https://news.nate.com/view/20261210n39023
+- "와, 잘생겼네" 감탄 터졌다…'추사랑 남사친' 유토, 앤톤 닮은꼴로 폭풍 ... (기사 1건) https://news.nate.com/view/20261210n28993
 
 ## 최근 연예 기사
+- [AI드라마의 역습②] 유튜브로 몰려드는 AI 드라마, 국경 없는 영상시장 (케이트렌디뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTFBLdnRWcW4wb0Rub1d6bGdEVS1uS3Ria3FZMWRrdWhKdGJCXzkzalRkeGYyMVdDelFuLUFMenMxOXZCNTJxTXNXZHdQcVBaeTBDZGxaM2xaWThjZWhmUTFYZVFDRUNZdnpNUzRGM1pHVQ?oc=5
+- 춘길, 역전 위기에 무승부 제안...윤윤서 "승패 가려야 재밌어" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GVTIzMGU2STNkeDY3dFctZTRINzl4ZUFqLWhvNTl4b1VnZFBHRWg4NURXbWVBZURDLXBuUTMzYTZUMlYtU3AzWWJkTlpweDhsamJwZzhJbHFwMW9yT1pnUnAySDhMZw?oc=5
 - [내가 본 '이선'] 연기 대신 '살아낸' 이영복의 시간 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zZDNtc1BLYmpYeHBaWHhyV3NuUUhUNlJwNmpxUmEwSFhPUFJiXzRIMVRUQ0VlTm9jZERjQUg1UlMxRHA1cXdubGpfeHdMc2dodnVXRzNDX25oYlcx0gFXQVVfeXFMTTN0LUx1T09lQ1hjUGZDSGg2WnFfTzdTZ09ldEdGWFcyd211V291aC1INWxjWHNZU3JpeFhaV0ZvRFgwZ1o1MF9JX01CNjN5VVNYaV9naXkw?oc=5
-- [움짤] 에이티즈 산, 글로벌 섹시 BAD맨 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE95cTRuM0JYX1cyTUlKNzU2dmtKU3prZHZnV1l0Z3AxVlVmNEZJMnVMZ29sZW10bWZKa1AwcTFMeHBGZTE2WGZ6c000RlgwLVJlSm9LSl9SMmRhM2JZektDemhMMEp5aGJmZmdOYjdQOGhTandx?oc=5
 - 윤태화, 100점으로 현대화 꺾었다…미스팀 연패 탈출 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Vd0ppOVBNNE9zMWNnb2VxQXlTSnFjU2Jtb1FpTkEtSUhjdVhBcERIV3czSEJZVzNwVEtudURWY1ZXOVM5d1JNbC1yOFd2aDFHQ0xoeUkzdGpzTE1CMUZFY1BiLWNqZw?oc=5
 - 윤태화·현대화, 우승 파트너서 적으로…삼행시 신경전 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIRktiSmdHTmtFbzRyZm5CcnNCNjlMSW5yeWxjanpodHZHVTllTXEtYW8xczQ5UzVJeFlQVVlNSXFsYUc0azRxTl9aYm9hUFdrM2xvTjRHS0gwUHpKeTAwaFQ1UHRFdw?oc=5
 - [오피셜] KT 이준수 코치, 7년 열애 끝 13일 결혼! "평생 함께하게 돼 기쁘다" (스타뉴스) https://news.google.com/rss/articles/CBMidkFVX3lxTE0tZXI2SzhzTVF5dFZjUE93cE1FRHVtNzIzdnZDekk5MTZlTktIaXNCLWd4NU4xa3M5azlobmNuRFJtTUtHYzExLWFuRVNRWXpyaDV6cnE5Y1cyVU1qUG55QWF5NUxGWTRBRkJmUzUyMTFlUkg3WEE?oc=5
@@ -33,6 +34,7 @@
 - 베트남 미인대회 최초 한국혼혈女대생, 연예계 진출 전면 거부한 사연…“서울교대 가고파” (서울신문) https://news.google.com/rss/articles/CBMid0FVX3lxTE5hc0VKcTdtMW1vME5rVGNVU0I5ZWMtZlpkNkRDenRIOWxIQnZKNGdNOHRUQlFMeTlDVjg1S3VLa0hzSWpHTmE5SGR2dHVWV29pc2s4cDRJTVhEOTJQYXdaRF9WWnUwMU1GdFo0emtaR0xIbmZ4YVZ3?oc=5
 - '구 01커플' 공대생 변승주, 결혼 발표... 예비 신부는 누구? (금강일보) https://news.google.com/rss/articles/CBMiakFVX3lxTFBzZzRrWUVVWU1HNC1sTF85TEtGWlZQRklrV2R6bXA0WWFsSHYwUDJKaUd0eUJuNHRuc2MycE56bHZCTk80Q19LbWp2aDZ4aFc2NF9sbkFMV2R5R21jMUI5MmF5RGZOVktURVE?oc=5
 - "인기 드라마의 미남 스타"는 한때 부모님의 반대에 부딪혔지만, 이제는 가족의 자랑이 되었다. (Vietnam.vn) https://news.google.com/rss/articles/CBMingFBVV95cUxOUS1FUVIxQ09PM1EtR3BFLVhmb3UzR0xINHBjYlhJLUNvVEVNTGpxTlVsVlVPTWFRYWdZQ2ZwSVFkTEY4T1JzdmlPTW9OWDc1ZHhvRmhpaV8tNVlpYlpuWXRxcmRiekhMVlVJZVRPQ3c4ZEFXZmFMY01BRnZOM1g2NFlRS2dnVW8zQ0hUQ2J4ZW9xcU50YmRFRFI5SERydw?oc=5
+- ‘나솔사계’ 사상 최초 ‘글로벌 특집’ 최종 커플 공개 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qeHBhMXhEMEVYX3YySWJZeXN3THpRWlVlU2RsZjJWaDhpeUxXU2RnR0V5dWNVQTktbmpMLV9xbi1VNzF2ZXctUzMtc1BRcjJZODZTd0VZT1pIR2daUmE1Rw?oc=5
 - `스타킹 출신` 이준, 강호동에게 예능 어떻게 배웠길래…`니돈내산` 뒤집어놨다 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWU0I2TFhHc0VVcnBEeURfY2RJU3AyeWpHVDdaeU05UV9UNXI3X2pYdFFHaVNITWZlcXBEZDliOEk1cmFoMTZyNEQ0azBRRnZqZEp3S24yY05Da2oycDQwVDdxV3ppdw?oc=5
 - 안솔빈, 가족 구박에 옥살이까지…복수 다짐 (금지된 여자) (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE54bk13aVpyeDFtYTZjRlJSNmZOaWItdTJocFV2dklBMVRRZ3pJMzl1RVN2Rng1dW16N20wVHFQTnItNDJ1YWZKQ3VnVzhRVVVxYWtNOGVwT3hMckNHd2VwMUpOYldvNTJVb3c2bC1R?oc=5
 - 고창군, " K팝그룹 '피프티피프티', 고창서 2박 3일 농촌체험 "…예능 콘텐츠 ‘샤넬이네 새 외갓집’ 인기 (파이낸스투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTFBobFBmWVhQaV9XamRnZDZ6eU9VLTRwUmVmWHZSekpmQnpHU0tIZ2hDTmVZV2pNbU5WOWkweHk2cy1Ecks4ZWNrb0pNQjNwZWk3WDJCMjVubnhQMS0wUmdudlowRWZ0OU9Edm9uaw?oc=5
@@ -42,14 +44,12 @@
 - 2027 충청U대회 조직위 ‘2026 대한민국 지방시대엑스포’ 참가 (서프라이즈뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE5nXzlNVUV3dHYyeWV1dUgxMUpaZGFrRVN0S0kyM0pXQ09SeWhnS0Fwa2U5aU5MUWhnRHRaQXZycVYzNWRpSk9lV3JSOEZmVTBpcWhqeUdXRUVpTG5aeWpqbVhrdTFIUi1kVE9Cem1n?oc=5
 - 뉴진스 민지, 배우 데뷔작 확정…'응답하라' 작가 신작 출연 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE44VE5lNVZMR0JyWnJuWVdYM3ZONnEzYXpkVENRUUFOMlphNVJkQUJHV1drbG4zWmtKV3FLOUMtR0RwcGtWdUIwZmhUMy1FYlU0eWZZVmJ5dTdNaWY1NFJtN2lvY3FyWkpxcXE1a0NVUkFJVmvSAXhBVV95cUxQY0JBZTJlbTVhejUzMkpndUFOZndwcHlDdndvVEM1VS1nMWdUVFFrZVcxdF84Tlk3dGVOWUhzdFJDZFo1aGZ5bVo1WEpDa0wxaE9hQmw4NFltWW9LMk1ZajlmcldkMG81MXF0elFlOHNoZzlLazlFV1M?oc=5
 - 엔믹스, 차승원 닭곰탕 푸트트럭 방문...- 닭곰탕 매력에 푹 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyaWFReFZIYkVDTGF2UTIxenBnY2VsWTVzdWpKdXNnNVo4aHpBQ0JFN2ZQUTNfNXNPM0dlaU53ZGlhQ1BpTjd5SmowSVBhc05NczVsM2VOWUl3ampORXpHUk84a2pMdw?oc=5
+- 솔비 "꽃밭 가꾸며 그림 그리고 사는 게 꿈"…이규한 답변은? (스포탈코리아) https://news.google.com/rss/articles/CBMiggFBVV95cUxOSTEyNFZyQUhfQWNYc0Nvai16RUpkUkRCV1p0VV9YTVNzV0xPR0FNVTFCQmRyVnRYWmppQ2tzMzJjYXgyX3pGLXhzRkFXQ3dBNHNQYklRTzNWdjFSRWFzUlNLS2lCRHpNaGFJNnlPMk9sd0k5eFVZQkdPRnRYNUNfN193?oc=5
 - [7회] KBS 드라마스페셜 2026 사운드:트랙 (대한민국 대표 공영미디어 KBS) https://news.google.com/rss/articles/CBMiqgJBVV95cUxNSXJnUnVVOFpKNlRmV1pKdjFwa0JpMmphX1hwZWlfV0luSkVCT1U2UUxWTlh3clZVQWxIUGs2R2xldjFXNVpkTjhpdHdmZ0gtVVZSNXEwdU02SkVWVmtkblhpcVE2Um1faXJob0c4MFByR0RpZDdhSzRFSzFUcDhnRW1ZNXd3b3RvbnhEN19sS0JSbC1Ld3lUNUl1Sk5ZMVN3U21kdjRCU1FlT1cwNDVsRW1zVTh3ejU1cTZIaHlDNlRwdkJJbVQ5X0xRcTlGWjVtTTFRLTFfeXhxcW1tZWw1OWhqLXlKRV83dkVHc05MeVk2cUdMRzltOUFPcUhSYmFDRHhqT0xxMmYzcjM1T1FHR0tiUzg5Q3haZlpIVzhoNHNlT3RiN21DOGlB?oc=5
 - 1970년 남영호 침몰 사건의 비밀 드디어 풀리나? (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE4ybDVpZWpkM19SM1pLcVd1RlIwcXowWU81NWlwTC1iMnR3c1NwdEpaS0lEcnFYYlhJSk81d0k1UEM4Wk83YmdKaUN3eUxubU1Oa0FnTUtFQk41ZTl3anFHUThUR2c2MmJfMllHWlNn?oc=5
 - [포토] 에이티즈 산, 뚜렷한 눈빛 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwNkFGRnQzSS1SZE85ZkZMbU51VXNZVXFsQWhhQ19uSHdQblZ4TmlnazJrSFYzb0UyeHJvNWpiWFp0V3ZuYkZHYUQwSy1PNkp2bWxhWEM5Z3R2MlVEN0FlZA?oc=5
-- ‘실화탐사대’ 주식 포모 증후군, 신체적 통증까지…“전치 4주 수준” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzWGgzTTZIWHc2MzV1enBfaXUwajcwaGFyOF9LSGFYVzYzTDFFZ21seWVuV1VfMzFyM3h5UF9oYXBhT082c29DeFQ2SWNfV2drdnhlYVBnSkxCOEZXNm0zdHpWZFFVdw?oc=5
+- 조세호, 조폭 친분 논란 후 심경 고백…"아내도 걱정할 정도" (스포탈코리아) https://news.google.com/rss/articles/CBMiggFBVV95cUxObnMzVlA3R2xxc2cyNGNnUVVheG9Ua2EwaGY2anh5eW1NZ0kwMHJNU1ltN1JwenZlUnBSVjlXZGRRSUxQakR6c3E2MnRDTFlJNG45ZVAtOGtQeGJsa1lXaVcyYWZGakZBZTJGYWJycG9DdFNRb0Zub29kcXVmZUMyMTd3?oc=5
 - [포토] 안효섭, 케이 훈훈 헌터 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBOczloMHRYWHV2UGlvSG5ZcEZnMlgxSWdvZDA3TjdBQWk2d3F5TzUyQTNiSGI0aDZEWVJLSnl0WmVuaTYzelgxYk9LdUV0YVpLdm0ySFdmWVFjcEpTd2NwS0NlSzNWcWdPR1JNOE56WjRCWVhw?oc=5
 - [포토] 김민하, 러블리 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPd3pHRGNkNVRuclNzaVZXVE44dDhqVHpEM3NfSFR2N0JVbjNqU3BaaHpXRTdFck13M05Va3h0TTFfbVMxWnIyTVg5QUpxb1VUVXNoNnhGaHdTRHZIdGNxdzJCNzJwQUN4X191d0otZ0tHZkhRRm9TYkZXMG1hYjI4MlpvMkw?oc=5
 - [영상] 김민하, '걸 크러쉬 락 스타' (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE56ZnNjZkNCUDYxY2pJYk5XajNaQXpubkVpVWtxUS1LRThfOW1yUmh5RGc2WFI1dUptc19XUk50V09vU3FpZnE1aHVEOW1xa1pDcXVJYmdabEdvRnJULVB4WllpelVfRmtKNFhtWkdLTlVDbFQ3?oc=5
-- [영상] 안효섭, '촉촉 버건디의 남자' (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE9SaW1fX1p5MU5Lc3hCVHNzQTBHWUlCU1VvNGZhYnRzMDZ5MUowZlFWU1doS1hKV0pCcXRYWmd1U2xGNkEwcy1ZdEdUbGx4enpCejRhRTl4dnBBdG9QV2NIY050U0dGUkpFdHhVaVB1SDRjT29T?oc=5
-- [포토] 우즈, K타이거 포스 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFB4QkRzY2NCZUMzNU1JdWVYQ21zRG91Y1htY3VEd2JuSHdRVGxxcFVhS2ZCcUh4YXNJWUEyVDVRZnBDMHBwelVUR01PNFp0QTMyaVRwZW1yYzFMdW1DX2FSOFdiNVMwSURXdTZTWmIweXIwZktC?oc=5
-- [포토] 나홍진, 밤이 길어 내가 아쿠마다 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBOWkMxcml0ekJISjl0LU13ZUZua2dfOV9WcmwyTXNLREZDSmozU1gzTDlaX0YzQ1V6bEhkTDVVWkNKakFkX3pmNFZnVjZaaVZxVXhnVUZfMXljSnZXWkJCQzYtX3hlRVhUaWROODA5WXd1LW5T?oc=5
-- ‘예비쀼’ 솔비♥이규한, 공개 열애 후 달라진 데이트? “마스크 안 쓰고 손잡아 행복” (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nZDhXcVhyLTF5UDM0WjBRYWtEZ0xhWnlwcVdHVnczU0E1TzZ1VVRoYkhLYk9XSzNOcFEybTNZcnRQZ0EzOEV2cktXUzdrUGl3dmlwSm1IelE5akVhdVHSAWNBVV95cUxNRjNaWHpUT254ODJFdWdaYkNlSXNSU0s0NEJuTEo4OGtYRE1iYUVDU3hXbWVrdW5DZWdKaFdtUExPMmhTcnZ2Nm5lOWpUZFJPRF9qb2tYalRBMlViSjEzQTAtLTg?oc=5
+- [영상] 우즈, 기품있는 왕족 비주얼 '냥냥 어린왕자' (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE9mUDRETm14dnV3d3lzZm1fLUNnazZQYk1DbUU0a2h4LXBXVS10ZS1OUHRUQThvYWRud3FWczNnTHpmbGgxN2ZrQWF1emY5a3dNdDJEQmluZlI3X2lPWndwb20ycW1MZ2k3c19IV2I3d3hiNEtG?oc=5

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-11 00:08 (한국 시간)
+갱신: 2026-12-11 01:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 24건) · 많이 다룬 방향: 에 좋은, 부작용, 먹는 법, 효능
 - **유산균** (영양제, 기사 22건)
@@ -18,6 +18,8 @@
 - **콜레스테롤** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 에 좋은
 
 ## 최근 24시간 건강 소식
+- 한화에너지 임직원들의 ' 건강 한 동행', 대전·세종 겨울 녹인다 (ccnnews.co.kr) http://www.ccnnews.co.kr/news/articleView.html?idxno=419301
+- “이미 처방 받았다면 큰 걱정 말기를… 비만약 시신경질환 위험, 미미... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/08/2026120801893.html
 - 안전보건공단 서울동부지사, 송파 건설현장서 한파·화재 예방 캠페인 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=202612110014536274be44c0aacd_30
 - 옹진군, 의료·생활체육 결합한 건강복지 강화…장정민 군수 "섬 주민 건... (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326557
 - "중년 성인 3주 섭취했더니 주관적 피로도 뚝"… 국제학술지가 주목한 ... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93119
@@ -46,5 +48,3 @@
 - 우유자조금, 국산 우유 섭취 활성화 필요 (amnews.co.kr) http://www.amnews.co.kr/news/articleView.html?idxno=76135
 - [12월 10일 병원계 이모저모③]강원대, 고려대안암, 단국대, 분당제생병... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510978933
 - "체지방은 빼도 '이것'은 유지해야"… 많을수록 뇌졸중·당뇨병 위험 감... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71284
-- [기고] 1형당뇨 아이의 자유를 찾아서… 무선 인슐린펌프는 왜 (kyeongin.com) https://www.kyeongin.com/article/1776477
-- '독감·노로바이러스' 기승.. "개인 위생 철저해야" (jmbc.co.kr) http://www.jmbc.co.kr/news/view/70493

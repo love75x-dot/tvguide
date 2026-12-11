@@ -1,46 +1,16 @@
 {
- "updated": "2026-12-11T08:08:37.902619+09:00",
+ "updated": "2026-12-11T09:00:20.547291+09:00",
  "all": [
   {
-   "name": "메타 뮤즈",
-   "count": 15,
-   "items": [
-    {
-     "title": "메타 ‘뮤즈’ 상륙… AI 비서 격전지 된 한국",
-     "link": "https://www.segye.com/newsView/20261210515980?OutUrl=naver",
-     "t": "2026-12-11T06:04:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "메타 AI '뮤즈' 국내 서비스 시작…올리브영·쏘카·무신사·요기요 연결",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851218",
-     "t": "2026-12-10T22:00:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "메타, '뮤즈' 밀어주기 의혹… 英 경쟁당국 조사 착수",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003031",
-     "t": "2026-12-10T20:50:00+09:00",
-     "by": "it.chosun.com"
-    },
-    {
-     "title": "메타 ‘뮤즈’ 한국 출시 …‘ AI 비서’ 누가 누가 일 잘하나",
-     "link": "https://www.khan.co.kr/article/202612102022025",
-     "t": "2026-12-10T20:22:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "[팩플] ’AI비서 끝판왕’ 메타 뮤즈 국내 상륙…모두의 AI까지 비서 전...",
-     "link": "https://www.joongang.co.kr/article/25486478",
-     "t": "2026-12-10T18:07:00+09:00",
-     "by": "joongang.co.kr"
-    }
-   ]
-  },
-  {
    "name": "개인정보 유출",
-   "count": 13,
+   "count": 14,
    "items": [
+    {
+     "title": "롯데온 714만 명 개인정보 유출 …공동현관 비번·환불 계좌까지 노출 우...",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190066.html",
+     "t": "2026-12-11T08:18:00+09:00",
+     "by": "tvchosun.com"
+    },
     {
      "title": "롯데온도 해킹 …회원 714만명 개인정보 유출",
      "link": "http://www.yonhapnewstv.co.kr/news/MYH202612110756122ge",
@@ -64,12 +34,78 @@
      "link": "https://www.smartbizn.com/news/articleView.html?idxno=162176",
      "t": "2026-12-10T23:16:00+09:00",
      "by": "smartbizn.com"
+    }
+   ]
+  },
+  {
+   "name": "해킹",
+   "count": 24,
+   "items": [
+    {
+     "title": "중소 금융사에 24시간 무상 보안 관제…해킹 징후 실시간 공유",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=731573",
+     "t": "2026-12-11T08:48:00+09:00",
+     "by": "cstimes.com"
     },
     {
-     "title": "개인정보 위, 중소기업·공공기관 개인정보 유출 예방 지원…11일부터 접...",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2029774",
-     "t": "2026-12-10T22:30:00+09:00",
-     "by": "m-i.kr"
+     "title": "병원 해킹 대비해 AI 방어망 구축…대만, 전국 4개 보안 거점 추진",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722026",
+     "t": "2026-12-11T08:44:00+09:00",
+     "by": "digitaltoday.co.kr"
+    },
+    {
+     "title": "[뉴스의 맥] 산업계·금융계 덮친 AI 해킹 공포",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190068.html",
+     "t": "2026-12-11T08:26:00+09:00",
+     "by": "tvchosun.com"
+    },
+    {
+     "title": "전금·온투업 해킹 피해 60억원…금융당국 보안 규제 강화",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892946",
+     "t": "2026-12-11T08:08:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
+    {
+     "title": "롯데온도 해킹 …회원 714만명 개인정보 유출",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH202612110756122ge",
+     "t": "2026-12-11T07:57:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "SK하이닉스 말레이시아",
+   "count": 12,
+   "items": [
+    {
+     "title": "SK하이닉스, 말레이시아에 범용 메모리 패키징 거점 짓는다",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=731575",
+     "t": "2026-12-11T09:00:00+09:00",
+     "by": "cstimes.com"
+    },
+    {
+     "title": "SK하이닉스, 말레이시아에 메모리 후공정 거점 세운다",
+     "link": "https://view.asiae.co.kr/article/2026121108495854100",
+     "t": "2026-12-11T08:49:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "SK하이닉스, 말레이시아에 메모리 후공정 공장 짓는다…공급망 다변화",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570449",
+     "t": "2026-12-11T08:48:00+09:00",
+     "by": "joongangenews.com"
+    },
+    {
+     "title": "SK하이닉스, 말레이시아에 범용 메모리 후공정 거점 추진",
+     "link": "https://news.mtn.co.kr/article/2026121021281254019",
+     "t": "2026-12-11T06:02:00+09:00",
+     "by": "mtn.co.kr"
+    },
+    {
+     "title": "SK하이닉스, 말레이시아에 범용 메모리 후공정 거점 구축",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436570",
+     "t": "2026-12-11T03:46:00+09:00",
+     "by": "dailysportshankook.co.kr"
     }
    ]
   },
@@ -77,6 +113,12 @@
    "name": "게임",
    "count": 23,
    "items": [
+    {
+     "title": "베일 벗는 펄어비스 신작 ‘도깨비’, 16일 신규 게임 플레이 영상 공개",
+     "link": "http://www.osen.co.kr/article/G1112922124",
+     "t": "2026-12-11T09:01:00+09:00",
+     "by": "osen.co.kr"
+    },
     {
      "title": "더 게임 어워드2026 11일 오전 10시 개막···〈GTA6〉 8개 부문 최다 후보",
      "link": "https://www.globale.co.kr/news/articleView.html?idxno=42185",
@@ -100,91 +142,67 @@
      "link": "https://news.bizwatch.co.kr/article/mobile/2026/12/03/0025",
      "t": "2026-12-11T07:40:00+09:00",
      "by": "bizwatch.co.kr"
-    },
-    {
-     "title": "' 게임 계 오스카상' 더 게임 어워드 오늘 시상식…GTA 6 GOTY 받나",
-     "link": "https://www.yna.co.kr/view/AKR20261210179700017?input=1195m",
-     "t": "2026-12-11T07:30:00+09:00",
-     "by": "yna.co.kr"
     }
    ]
   },
   {
-   "name": "해킹",
-   "count": 22,
+   "name": "보안",
+   "count": 21,
    "items": [
     {
-     "title": "전금·온투업 해킹 피해 60억원…금융당국 보안 규제 강화",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892946",
-     "t": "2026-12-11T08:08:00+09:00",
-     "by": "hansbiz.co.kr"
+     "title": "저축은행·상호금융 중앙회에 맡긴 보안…사고 나면 누가 책임지나",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=357130",
+     "t": "2026-12-11T08:58:00+09:00",
+     "by": "greened.kr"
     },
     {
-     "title": "롯데온도 해킹 …회원 714만명 개인정보 유출",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH202612110756122ge",
-     "t": "2026-12-11T07:57:00+09:00",
-     "by": "yonhapnewstv.co.kr"
+     "title": "AI가 대신하는 금융 거래, 누가 허락했나…아톤, 보안 해법 제시",
+     "link": "https://www.mt.co.kr/tech/2026/12/11/2026121108464895159",
+     "t": "2026-12-11T08:48:00+09:00",
+     "by": "mt.co.kr"
     },
     {
-     "title": "美 사이버사령부도 해킹 당해… 공군 SW에선 中 코드 발견",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003127",
-     "t": "2026-12-11T07:34:00+09:00",
-     "by": "it.chosun.com"
+     "title": "중소 금융사에 24시간 무상 보안 관제…해킹 징후 실시간 공유",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=731573",
+     "t": "2026-12-11T08:48:00+09:00",
+     "by": "cstimes.com"
     },
     {
-     "title": "증권업계, 잇단 해킹 에 초긴장...사전 차단·조기 탐지 '총력'",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721981",
-     "t": "2026-12-11T07:30:00+09:00",
+     "title": "병원 해킹 대비해 AI 방어망 구축…대만, 전국 4개 보안 거점 추진",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722026",
+     "t": "2026-12-11T08:44:00+09:00",
      "by": "digitaltoday.co.kr"
     },
     {
-     "title": "마이크로소프트, 윈도우 서버 해킹 위협에 긴급 보안 대응…기업 정보 유...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851245",
-     "t": "2026-12-11T07:22:00+09:00",
-     "by": "jemin.com"
-    }
-   ]
-  },
-  {
-   "name": "SK하이닉스 말레이시아",
-   "count": 9,
-   "items": [
-    {
-     "title": "SK하이닉스, 말레이시아에 범용 메모리 후공정 거점 추진",
-     "link": "https://news.mtn.co.kr/article/2026121021281254019",
-     "t": "2026-12-11T06:02:00+09:00",
-     "by": "mtn.co.kr"
-    },
-    {
-     "title": "SK하이닉스, 말레이시아에 범용 메모리 후공정 거점 구축",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436570",
-     "t": "2026-12-11T03:46:00+09:00",
-     "by": "dailysportshankook.co.kr"
-    },
-    {
-     "title": "SK하이닉스, 말레이시아에 10만평 규모 후공정 공장 검토",
-     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283465",
-     "t": "2026-12-11T01:02:00+09:00",
-     "by": "businesskorea.co.kr"
-    },
-    {
-     "title": "SK하이닉스, 말레이시아에 메모리 반도체 후공정 공장 짓는다",
-     "link": "http://www.kjdaily.com/article.php?aid=1796915605695156276",
-     "t": "2026-12-11T00:16:00+09:00",
-     "by": "kjdaily.com"
-    },
-    {
-     "title": "SK하이닉스, 말레이시아에 범용 메모리 후공정 생산기지 구축",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93610",
-     "t": "2026-12-11T00:02:00+09:00",
-     "by": "worktoday.co.kr"
+     "title": "AI 보안 플랫폼 키우는 엔키화이트햇, 코스닥 입성[오늘상장]",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01935206645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-11T08:42:00+09:00",
+     "by": "edaily.co.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 17,
+   "count": 20,
    "items": [
+    {
+     "title": "엔비디아, 해외 AI 클라우드 소유권 유지 추진…中 반도체 밀반출 틀어...",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722035",
+     "t": "2026-12-11T08:58:00+09:00",
+     "by": "digitaltoday.co.kr"
+    },
+    {
+     "title": "인하대 함형철 교수팀 반도체 온실가스 분해 촉매 수명 차이 원자 수준...",
+     "link": "https://www.veritas-a.com/news/articleView.html?idxno=642417",
+     "t": "2026-12-11T08:54:00+09:00",
+     "by": "veritas-a.com"
+    },
+    {
+     "title": "美, 삼성·SK 中 공장에 '5년 숨통'··· 반도체 공급망 불확실성은 현재...",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=162180",
+     "t": "2026-12-11T08:20:00+09:00",
+     "by": "smartbizn.com"
+    },
     {
      "title": "TSMC·삼성 멈춰 세운 미 반도체 규정…중국 전기차 자체 칩의 발목 잡다",
      "link": "https://www.g-enews.com/view.php?ud=202612110759519840fbbec65dfb_1",
@@ -196,24 +214,6 @@
      "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005981633",
      "t": "2026-12-11T08:06:00+09:00",
      "by": "mbnmoney.mbn.co.kr"
-    },
-    {
-     "title": "무안공항 항공수요 하향 조정…장기 폐쇄· 반도체 수요 반영됐나",
-     "link": "https://mpmbc.co.kr/NewsArticle/1549751",
-     "t": "2026-12-11T08:06:00+09:00",
-     "by": "mpmbc.co.kr"
-    },
-    {
-     "title": "앤트로픽 사장 “개인적 추문보다 반도체 수출통제가 본질”",
-     "link": "https://www.m-economynews.com/news/article.html?no=74276",
-     "t": "2026-12-11T08:04:00+09:00",
-     "by": "m-economynews.com"
-    },
-    {
-     "title": "[기업 기술의 힘 上] 디스플레이·냉난방· 반도체 등 산업기술 진흥에 ...",
-     "link": "https://www.banronbodo.com/news/articleView.html?idxno=33533",
-     "t": "2026-12-11T08:00:00+09:00",
-     "by": "banronbodo.com"
     }
    ]
   }

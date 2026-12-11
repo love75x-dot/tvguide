@@ -1,19 +1,19 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-11 08:08 (한국 시간)
+갱신: 2026-12-11 09:00 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 366건) · 많이 다룬 방향: 주의, 절약
-- **난방** (계절 살림, 기사 46건) · 많이 다룬 방향: 절약, 추천
+- **김장** (계절 살림, 기사 371건) · 많이 다룬 방향: 주의, 추천, 절약
+- **난방** (계절 살림, 기사 47건) · 많이 다룬 방향: 추천, 절약
 - **곰팡이** (청소·세탁, 기사 32건) · 많이 다룬 방향: 주의, 추천
-- **전기요금** (생활비·절약, 기사 17건) · 많이 다룬 방향: 절약, 방법
+- **관리비** (생활비·절약, 기사 16건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 16건)
 - **보일러** (계절 살림, 기사 16건)
+- **전기요금** (생활비·절약, 기사 16건) · 많이 다룬 방향: 절약, 방법
 - **트리** (인테리어·가구, 기사 16건) · 많이 다룬 방향: 추천
-- **관리비** (생활비·절약, 기사 15건) · 많이 다룬 방향: 절약
 - **조명** (인테리어·가구, 기사 11건) · 많이 다룬 방향: 절약
 - **절약** (생활비·절약, 기사 8건) · 많이 다룬 방향: 절약
 - **가습기** (계절 살림, 기사 5건) · 많이 다룬 방향: 방법
+- **수납** (정리·수납, 기사 5건)
 - **인테리어** (인테리어·가구, 기사 5건)
-- **수납** (정리·수납, 기사 4건)
 - **크리스마스 트리** (인테리어·가구, 기사 4건) · 많이 다룬 방향: 추천
 - **난방비** (생활비·절약, 기사 3건) · 많이 다룬 방향: 절약
 
@@ -33,23 +33,23 @@
 - 할인행사: 블프, 십일절, 코세페, 쓱데이, 빅스마일
 
 ## 최근 리빙 소식
+- KT&G, 연말 취약계층 겨울나기 지원..."연탄 5만장, 김장 김치 4만kg" (mt.co.kr) https://www.mt.co.kr/living/2026/12/11/2026121108554298975
+- 경남에너지, 임직원 자발적 참여로 지역사회 나눔 실천 (e-platform.net) http://www.e-platform.net/news/articleView.html?idxno=107814
+- 한국토요타, 2026 서울사회공헌대전 수상… 김장 나눔 진심 통했다 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1434536
+- 한국토요타, 15년간 이어온 김장 나눔…서울사회공헌대전 표창 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5093912
+- 한국토요타자동차, 15년간 김장 나눔 공로 서울시사회복지협의회장 표창 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=156614
+- 한국토요타자동차 '15년 김장 나눔 공로' 서울사회공헌대전 표창 (fnnews.com) https://www.fnnews.com/news/202612110843233875
+- 한국토요타, 15년 김장 나눔 공로 서울사회복지협의회장 표창 (gpkorea.com) https://www.gpkorea.com/news/articleView.html?idxno=149527
+- KT&G, 연말 취약계층에 연탄 5만장· 김장 김치 4만㎏ 지원 (news1.kr) https://www.news1.kr/industry/distribution/6383449
+- KT&G 상상펀드 연탄 5만장과 김장 4만kg 겨울나기 지원 (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2456088
+- 쿠팡로지스틱스서비스, 혹한기 배송기사 건강관리… 난방 시스템 가동 (news1.kr) https://www.news1.kr/industry/distribution/6383403
+- 경남적십자사, 사랑의 김장 2천여 포기 나눔 (knn.co.kr) https://news.knn.co.kr/news/article/195644
+- 백화점업계, 오프프라이스 브랜드 '마크오프' 론칭...모듈형 수납가구 ... (wsobi.com) https://www.wsobi.com/news/articleView.html?idxno=400389
+- 구해줘 홈즈, 용인 숲세권 집 4곳 임장 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16298566
+- 체납 관리비 청구, 관리단집회 결의 없이도 가능 (hapt.co.kr) https://www.hapt.co.kr/news/articleView.html?idxno=170247
 - 구해줘홈즈, 용인 빌라 아파트 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612110053
 - 혹한기 배송 현장에 의료진 파견·차폐식 난방 가동…쿠팡로지스틱스서... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=97292
+- 인기 유튜버 쯔양, 홍성서 김장 봉사하고 3천만 원 후원 (tjmbc.co.kr) https://tjmbc.co.kr/NewsArticle/878348
 - 하동 적량면 별맛 김치 축제 성료…500여 명 참여해 김장 체험 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187386
 - [위키 꿀팁 ] '휴지심' 링 절개를 넓혀 보세요…두꺼운 포장지에 주름이 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182285
 - 횟집 가업을 잇는 회심의 카드는 딸 (busan.com) https://www.busan.com/view/busan/view.php?code=2026120907424498919
-- "피부 관리도, 연말 파티도 집에서"…홈코노미족 유치 경쟁 (newsis.com) https://www.newsis.com/view/NISX20261210_0003904219
-- [문화연예 플러스] 쯔양의 따뜻한 나눔‥ 김장 봉사에 3천만 원 후원 (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nwtoday/article/6872604_37012.html
-- [겨울엔 이거지] “ 겨울철 집 보러 갈 땐”…결로·외풍까지 잡아내는 ... (dailian.co.kr) https://www.dailian.co.kr/news/view/1725728/?sc=Naver
-- 차승원, 캐시미어 입고 김장 ‥입맛 고급 아내 덕 요리 실력 일취월장(편... (newsen.com) https://www.newsen.com/news_view.php?uid=202612102024016110
-- '13남매 장녀' 남보라, 母와 앞치마 입고 홈쇼핑 등장..김치 사업가로 변... (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-11/202612110100068050005175
-- 이른 추위에 웃었던 난방 가전업계…이상고온에 '겨울 특수' 변수 (news1.kr) https://www.news1.kr/industry/general-industry/6379658
-- "환기 안 한 탓" vs "단열 부실"…원룸 '결로·곰팡이' 분쟁 (newsis.com) https://www.newsis.com/view/NISX20261210_0003904509
-- ‘연내 도입’ 공언했던 ‘산업용 전기요금 지역별 차등제’, 결국 해 ... (biz.chosun.com) https://biz.chosun.com/industry/company/2026/12/11/Y7RPOOGQSFH2BGGLPIFBSDBSTI/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 서울시·시설공단 겨울철 종합대책 가동…제설· 동파 대응 강화 (news1.kr) https://www.news1.kr/local/seoul/6383213
-- 美 연말 가계 최대 부담은 난방 ·전기요금…선물·여행 비용보다 앞서 (news1.kr) https://www.news1.kr/world/international-economy/6383326
-- 고령농민·취약계층 찾아 이불세탁·청소 봉사 (nongmin.com) https://www.nongmin.com/article/20261209500498
-- 울산 중울산농협, ‘백미· 김장 김치 나눔 축제’ 성황 (nongmin.com) https://www.nongmin.com/article/20261209500506
-- 양주 백석농협, 김장 김치 나누며 이웃사랑 실천 (nongmin.com) https://www.nongmin.com/article/20261209500566
-- 美 가계 연말 최대 부담은 선물값 아닌 난방 비 (g-enews.com) https://www.g-enews.com/view.php?ud=202612102241185829a1f309431_1
-- 광산구 월곡1동, 돌봄 이웃에 김장 나눔 (kfenews.co.kr) https://www.kfenews.co.kr/news/articleView.html?idxno=669785

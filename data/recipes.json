@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-11T08:08:37.902619+09:00",
- "ended": [],
+ "updated": "2026-12-11T09:00:20.547291+09:00",
+ "ended": [
+  "생생정보",
+  "오늘N"
+ ],
  "articles": [
+  {
+   "title": "대신 만들어주지 않는다, 만드는 법 을 가르친다…임정 빌드앤라이트 대...",
+   "link": "https://www.venturesquare.net/1135120/",
+   "t": "2026-12-11T08:09:00+09:00",
+   "show": null,
+   "by": "venturesquare.net"
+  },
   {
    "title": "'흑백 요리 사3' 이연복·이준 화려한 라인업... 첫 공개 일은?",
    "link": "https://www.ggilbo.com/news/articleView.html?idxno=1198025",
@@ -87,6 +97,13 @@
    "by": "spotvnews.co.kr"
   },
   {
+   "title": "' 생생정보 ' 피자설기·김치고등어조림·국밥 맛집",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296545",
+   "t": "2026-12-08T18:36:00+09:00",
+   "show": "생생정보",
+   "by": "topstarnews.net"
+  },
+  {
    "title": "이연복·이준·이원일·윤남노 출격, '흑백 요리 사3' 내년 1월 방영 확정",
    "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321766",
    "t": "2026-12-08T14:30:00+09:00",
@@ -116,6 +133,16 @@
   }
  ],
  "dishes": [
+  {
+   "name": "김치고등어조림",
+   "count": 1,
+   "shows": [
+    "생생정보"
+   ],
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296545",
+   "title": "' 생생정보 ' 피자설기·김치고등어조림·국밥 맛집",
+   "t": "2026-12-08T18:36:00+09:00"
+  },
   {
    "name": "밥차",
    "count": 1,

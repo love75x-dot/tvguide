@@ -1,9 +1,389 @@
 {
  "date": "2026-12-11",
- "updated": "2026-12-11T08:08:37.902619+09:00",
+ "updated": "2026-12-11T09:00:20.547291+09:00",
  "articles": [
   {
+   "title": "한화투자증권 \"현대모비스, 전동화 회복·로봇사업 확장 본격화\"",
+   "link": "https://www.g-enews.com/view.php?ud=20261211085030489644093b5d4e_1",
+   "t": "2026-12-11T09:00:00+09:00",
+   "by": "g-enews.com",
+   "tags": [
+    "현대",
+    "기아",
+    "전기차",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[세 번째 엔진, 정의선] 테슬라와 엔비디아가 사랑한 현대차 사장",
+   "link": "https://www.globale.co.kr/news/articleView.html?idxno=40941",
+   "t": "2026-12-11T09:00:00+09:00",
+   "by": "globale.co.kr",
+   "tags": [
+    "기아",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "【데일리 ESG 정책 브리핑】국민성장펀드 40조원 확대·국가 핵심인프라...",
+   "link": "https://www.impacton.net/news/articleView.html?idxno=31079",
+   "t": "2026-12-11T09:00:00+09:00",
+   "by": "impacton.net",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대모비스, 전동화·로봇 '쌍끌이 성장' 기대…내년 영업익 4조원 전망",
+   "link": "http://www.newsprime.co.kr/news/article.html?no=758782",
+   "t": "2026-12-11T08:56:00+09:00",
+   "by": "newsprime.co.kr",
+   "tags": [
+    "현대",
+    "기아",
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "중부발전, 발전소 점검 AI 로봇·드론 등 AX 우수사례 공유",
+   "link": "http://www.paxetv.com/news/articleView.html?idxno=289174",
+   "t": "2026-12-11T08:56:00+09:00",
+   "by": "paxetv.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "트럼프, 중국과 관세 충돌 피한다…미·중 무역 휴전 추가 연장 예고",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=851255",
+   "t": "2026-12-11T08:56:00+09:00",
+   "by": "jemin.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[중국 특징주] 中 '하늘 나는 택시' 상용화 속도…주하이 에어쇼서 신기...",
+   "link": "https://www.newspim.com/news/view/20261211000164",
+   "t": "2026-12-11T08:55:00+09:00",
+   "by": "newspim.com",
+   "tags": [
+    "신차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[현대코퍼레이션50년-5] 당대 최고의 인재들이 대거 지원하다",
+   "link": "https://www.thebigdata.co.kr/view.php?ud=202612110157234386570d99e4c8_23",
+   "t": "2026-12-11T08:54:00+09:00",
+   "by": "thebigdata.co.kr",
+   "tags": [
+    "신차",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "추위 속 달리는 라이더에 따뜻한 한 잔…배민 커피트럭 운영",
+   "link": "https://www.etnews.com/20261211000013",
+   "t": "2026-12-11T08:52:00+09:00",
+   "by": "etnews.com",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "캡스톤파트너스, '딥엑스' 2분기 이익 반영에 '당근'까지…하반기 성과...",
+   "link": "http://www.newsprime.co.kr/news/article.html?no=758775",
+   "t": "2026-12-11T08:52:00+09:00",
+   "by": "newsprime.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "더 강렬한 카이엔 일렉트릭의 등장, 그리고 ‘포르쉐코리아의 준비’",
+   "link": "https://www.sportsseoul.com/news/read/1655830?ref=naver",
+   "t": "2026-12-11T08:50:00+09:00",
+   "by": "sportsseoul.com",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [
+    "카이엔"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "채비, 완속 충전사업 성장 '목표치 상회'…내년 전기차 보조금 대폭 확...",
+   "link": "http://www.newsprime.co.kr/news/article.html?no=758768",
+   "t": "2026-12-11T08:50:00+09:00",
+   "by": "newsprime.co.kr",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [
+    "보조금"
+   ],
+   "moto": false
+  },
+  {
+   "title": "배터리 교체비 3000만원 시대…\"고장 난 부분만 고칠 수 없을까\"",
+   "link": "https://www.gpkorea.com/news/articleView.html?idxno=149477",
+   "t": "2026-12-11T08:50:00+09:00",
+   "by": "gpkorea.com",
+   "tags": [
+    "업계 이슈",
+    "리콜·결함"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "경과원·하남도시공사, 스타트업 2곳 초기투자 협약 이끌어",
+   "link": "https://www.metroseoul.co.kr/article/20261210501116",
+   "t": "2026-12-11T08:46:00+09:00",
+   "by": "metroseoul.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "중부발전, AI 전환 성과 따져본다…기술 도입 넘어 실효성 평가",
+   "link": "https://www.g-enews.com/view.php?ud=202612110840253121ea13369bfa_1",
+   "t": "2026-12-11T08:44:00+09:00",
+   "by": "g-enews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "한파에 빙판길까지 … 배달업계, 라이더 겨울나기 지원 나섰다",
+   "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150037.html",
+   "t": "2026-12-11T08:40:00+09:00",
+   "by": "biz.newdaily.co.kr",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "[모닝 리포트] \"대덕전자, 최대 실적 전망에도 목표가 하향\"",
+   "link": "https://www.newspim.com/news/view/20261211000073",
+   "t": "2026-12-11T08:40:00+09:00",
+   "by": "newspim.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "산업부, 제1회 산업규제혁신의 날 개최…퍼스트 무버형 규제혁신으로 도...",
+   "link": "https://www.dailian.co.kr/news/view/1726063/?sc=Naver",
+   "t": "2026-12-11T08:39:00+09:00",
+   "by": "dailian.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[아이온의 AI:온] 키링부터 차까지…AI 비서 '자리싸움'",
+   "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190077.html",
+   "t": "2026-12-11T08:38:00+09:00",
+   "by": "tvchosun.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "\"배달 오토바이 출입 금지\" 청담르엘 갈등 확산…배달 플랫폼까지 불똥",
+   "link": "http://www.joseilbo.com/news/news_read.php?uid=581579&class=33&grp=",
+   "t": "2026-12-11T08:37:00+09:00",
+   "by": "joseilbo.com",
+   "tags": [
+    "오토바이",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "전기차 베팅 흔들리고 중국서 밀리고…혼다·벤츠, 경영진 물갈이",
+   "link": "https://zdnet.co.kr/view/?no=20261211082613",
+   "t": "2026-12-11T08:34:00+09:00",
+   "by": "zdnet.co.kr",
+   "tags": [
+    "전기차",
+    "업계 이슈",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "안산 교차로서 택시- 오토바이 충돌…10대 중상",
+   "link": "https://www.news1.kr/local/gyeonggi/6383414",
+   "t": "2026-12-11T08:34:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "허태정 대전시장, 중앙지방협력회의서 대덕특구 규제 완화 건의",
+   "link": "https://cc.newdaily.co.kr/site/data/html/2026/12/10/2026121050404.html",
+   "t": "2026-12-11T08:34:00+09:00",
+   "by": "cc.newdaily.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "옵토닉스, 대한민국 기술대상 수상",
+   "link": "https://www.thelec.kr/news/articleView.html?idxno=66690",
+   "t": "2026-12-11T08:30:00+09:00",
+   "by": "thelec.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "5G 가입자 4000만 시대…통신3사, 성장축 넓힌다",
+   "link": "http://www.datanews.co.kr/news/article.html?no=148095",
+   "t": "2026-12-11T08:22:00+09:00",
+   "by": "datanews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "도구로보틱스, 안전·치안 분야 3개 상 수상",
+   "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411073",
+   "t": "2026-12-11T08:22:00+09:00",
+   "by": "epnc.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "튀르키예 포드 오토산 CEO, EU 역내산 배제 시 보복 조치 경고",
+   "link": "https://www.g-enews.com/view.php?ud=2026121108100366032bd56fbc3c_1",
+   "t": "2026-12-11T08:16:00+09:00",
+   "by": "g-enews.com",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "美의회, 한국 등 전세계 미군기지서 중국車 출입 금지 추진",
+   "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602959",
+   "t": "2026-12-11T08:14:00+09:00",
+   "by": "autodaily.co.kr",
+   "tags": [
+    "현대",
+    "기아",
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "TSMC·삼성 멈춰 세운 미 반도체 규정…중국 전기차 자체 칩의 발목 잡다",
+   "link": "https://www.g-enews.com/view.php?ud=202612110759519840fbbec65dfb_1",
+   "t": "2026-12-11T08:12:00+09:00",
+   "by": "g-enews.com",
+   "tags": [
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
    "title": "[르포] ‘무인기 만물상’ 대한항공, ‘50분 AI MRO’ 기술로 규제·인증...",
+   "link": "https://www.ekn.kr/web/view.php?key=20261211027591762",
+   "t": "2026-12-11T08:10:00+09:00",
+   "by": "ekn.kr",
+   "tags": [
+    "리콜·결함"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[르포] ‘무인기 만물상’ 대한항공, ‘50분 AI MRO’로 규제·인증 벽 넘...",
    "link": "https://www.ekn.kr/web/view.php?key=20261211027591762",
    "t": "2026-12-11T08:10:00+09:00",
    "by": "ekn.kr",
@@ -92,9 +472,9 @@
    "t": "2026-12-11T07:58:00+09:00",
    "by": "edaily.co.kr",
    "tags": [
-    "현대",
     "기아",
-    "전기차"
+    "전기차",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -118,9 +498,9 @@
    "t": "2026-12-11T07:54:00+09:00",
    "by": "popcornnews.net",
    "tags": [
-    "현대",
     "기아",
-    "전기차"
+    "전기차",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -133,8 +513,8 @@
    "by": "g-enews.com",
    "tags": [
     "신차",
-    "전기차",
-    "업계 이슈"
+    "업계 이슈",
+    "전기차"
    ],
    "cars": [],
    "flags": [],
@@ -159,8 +539,8 @@
    "by": "wikitree.co.kr",
    "tags": [
     "수입차",
-    "전기차",
-    "업계 이슈"
+    "업계 이슈",
+    "전기차"
    ],
    "cars": [],
    "flags": [],
@@ -997,6 +1377,21 @@
     "신차",
     "업계 이슈",
     "전기차",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "'이탈리아 자부심' 마세라티, 中 기술 손잡고 생존 승부수",
+   "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602950",
+   "t": "2026-12-11T02:00:00+09:00",
+   "by": "autodaily.co.kr",
+   "tags": [
+    "신차",
+    "전기차",
+    "업계 이슈",
     "판매·순위"
    ],
    "cars": [],

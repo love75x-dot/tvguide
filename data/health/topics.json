@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-11T08:08:37.902619+09:00",
+ "updated": "2026-12-11T09:00:20.547291+09:00",
  "topics": [
+  {
+   "name": "혈당",
+   "kind": "질환·증상",
+   "count": 25,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "저 혈당 에 빠진 당뇨병 환자, 연속 혈당 측정기가 살렸다",
+     "link": "https://www.sisajournal.com/news/articleView.html?idxno=397212",
+     "t": "2026-12-11T08:56:00+09:00",
+     "by": "sisajournal.com"
+    },
+    {
+     "title": "김치찌개에 라면사리, 밥까지 말았더니… 혈당 만 문제 아니었다",
+     "link": "https://www.segye.com/newsView/20261211501113?OutUrl=naver",
+     "t": "2026-12-11T05:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "“응급의학과 교수가 안 먹는 음식”… 혈당 급격히 뛰게 하는 ‘빵·떡...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/10/2026121002800.html",
+     "t": "2026-12-11T03:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "“밥 먹고 바나나 한 개쯤이야?”⋯ 혈당 신경 쓰인다면 ‘이렇게’ 드세...",
+     "link": "https://kormedi.com/?p=2921972",
+     "t": "2026-12-10T22:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "혈당 때문에 ‘이것’ 끊었던 이경규…하루 여섯 그릇 먹방, 괜찮나?",
+     "link": "https://kormedi.com/?p=2920944",
+     "t": "2026-12-10T21:03:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
   {
    "name": "독감",
    "kind": "질환·증상",
@@ -41,48 +83,6 @@
      "link": "https://www.ksmnews.co.kr/news/view.php?idx=631742",
      "t": "2026-12-09T20:52:00+09:00",
      "by": "ksmnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "혈당",
-   "kind": "질환·증상",
-   "count": 24,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "김치찌개에 라면사리, 밥까지 말았더니… 혈당 만 문제 아니었다",
-     "link": "https://www.segye.com/newsView/20261211501113?OutUrl=naver",
-     "t": "2026-12-11T05:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "“응급의학과 교수가 안 먹는 음식”… 혈당 급격히 뛰게 하는 ‘빵·떡...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/10/2026121002800.html",
-     "t": "2026-12-11T03:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "“밥 먹고 바나나 한 개쯤이야?”⋯ 혈당 신경 쓰인다면 ‘이렇게’ 드세...",
-     "link": "https://kormedi.com/?p=2921972",
-     "t": "2026-12-10T22:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "혈당 때문에 ‘이것’ 끊었던 이경규…하루 여섯 그릇 먹방, 괜찮나?",
-     "link": "https://kormedi.com/?p=2920944",
-     "t": "2026-12-10T21:03:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“기름진 맛 시원해지고, 식후 혈당 잡는다” 케이윌이 라멘에 넣은 ‘식...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/10/2026121002705.html",
-     "t": "2026-12-10T19:31:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -455,6 +455,47 @@
    ]
   },
   {
+   "name": "코로나",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "코로나19 백신 배분 시 성별 사망 위험 고려했다면 사망률 격차 줄었을...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630878",
+     "t": "2026-12-11T08:18:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "당진시, 독감 ·코로나19 예방접종 당부",
+     "link": "http://www.djtimes.co.kr/news/articleView.html?idxno=114571",
+     "t": "2026-12-09T11:06:00+09:00",
+     "by": "djtimes.co.kr"
+    },
+    {
+     "title": "당진시, 독감 ·코로나19 예방접종 백신 소진 전 접종 당부",
+     "link": "http://www.breaknews.com/1257902",
+     "t": "2026-12-08T19:26:00+09:00",
+     "by": "breaknews.com"
+    },
+    {
+     "title": "코로나19 백신 접종 후 증상, 배란 전에 더 많이 보고",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630139",
+     "t": "2026-12-08T17:00:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "美 내과학회, 독감·코로나19·RSV 예방 접종 권고 지지",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630148",
+     "t": "2026-12-08T16:54:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "당뇨",
    "kind": "질환·증상",
    "count": 7,
@@ -533,46 +574,6 @@
    ]
   },
   {
-   "name": "코로나",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "당진시, 독감 ·코로나19 예방접종 당부",
-     "link": "http://www.djtimes.co.kr/news/articleView.html?idxno=114571",
-     "t": "2026-12-09T11:06:00+09:00",
-     "by": "djtimes.co.kr"
-    },
-    {
-     "title": "당진시, 독감 ·코로나19 예방접종 백신 소진 전 접종 당부",
-     "link": "http://www.breaknews.com/1257902",
-     "t": "2026-12-08T19:26:00+09:00",
-     "by": "breaknews.com"
-    },
-    {
-     "title": "코로나19 백신 접종 후 증상, 배란 전에 더 많이 보고",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630139",
-     "t": "2026-12-08T17:00:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "美 내과학회, 독감·코로나19·RSV 예방 접종 권고 지지",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630148",
-     "t": "2026-12-08T16:54:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "충남 당진시, 인플루엔자( 독감 ) 코로나19 예방접종 적극 독려",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1116310",
-     "t": "2026-12-08T14:30:00+09:00",
-     "by": "ccdn.co.kr"
-    }
-   ]
-  },
-  {
    "name": "콜레스테롤",
    "kind": "질환·증상",
    "count": 6,
@@ -614,6 +615,44 @@
    ]
   },
   {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "광주 70개 아파트 4만4천여 세대 ‘탄소 다이어트 ’…온실가스 2,028톤 감...",
+     "link": "http://www.breaknews.com/1258933",
+     "t": "2026-12-11T08:42:00+09:00",
+     "by": "breaknews.com"
+    },
+    {
+     "title": "힐스펫뉴트리션코리아, '사이언스 다이어트 고양이 습식 파우치' 출시 ...",
+     "link": "https://www.fnnews.com/news/202612090942095107",
+     "t": "2026-12-10T09:01:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "20kg 감량 제이제이, 기상 직후 실천하는 ‘ 다이어트 루틴’… 뭐야?",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902522.html",
+     "t": "2026-12-10T04:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "‘애프터 다이어트 시장’ 활활…‘오젬픽 뷰티’",
+     "link": "https://www.mk.co.kr/article/12226233",
+     "t": "2026-12-09T21:01:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "‘49kg’ 이다희, 다이어트 중에도 초콜릿?⋯가방에 챙긴 ‘이 초콜릿’",
+     "link": "https://kormedi.com/?p=2919268",
+     "t": "2026-12-08T15:05:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 5,
@@ -651,38 +690,6 @@
      "link": "https://www.wikitree.co.kr/articles/1181356",
      "t": "2026-12-08T15:52:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "힐스펫뉴트리션코리아, '사이언스 다이어트 고양이 습식 파우치' 출시 ...",
-     "link": "https://www.fnnews.com/news/202612090942095107",
-     "t": "2026-12-10T09:01:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "20kg 감량 제이제이, 기상 직후 실천하는 ‘ 다이어트 루틴’… 뭐야?",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902522.html",
-     "t": "2026-12-10T04:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "‘애프터 다이어트 시장’ 활활…‘오젬픽 뷰티’",
-     "link": "https://www.mk.co.kr/article/12226233",
-     "t": "2026-12-09T21:01:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "‘49kg’ 이다희, 다이어트 중에도 초콜릿?⋯가방에 챙긴 ‘이 초콜릿’",
-     "link": "https://kormedi.com/?p=2919268",
-     "t": "2026-12-08T15:05:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },

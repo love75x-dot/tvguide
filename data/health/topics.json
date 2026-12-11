@@ -1,6 +1,49 @@
 {
- "updated": "2026-12-11T09:10:46.909298+09:00",
+ "updated": "2026-12-11T10:10:49.839672+09:00",
  "topics": [
+  {
+   "name": "독감",
+   "kind": "질환·증상",
+   "count": 26,
+   "angles": [
+    "에 좋은",
+    "부작용",
+    "먹는 법",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "광주지역 독감 검출률 5주 연속 25% 이상…연말연시 확산 주의",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570496",
+     "t": "2026-12-11T09:48:00+09:00",
+     "by": "joongangenews.com"
+    },
+    {
+     "title": "전남광주특별시, 광주 독감 검출률 27%…7~18세 학령기 감염 주의",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97311",
+     "t": "2026-12-11T09:40:00+09:00",
+     "by": "thefairnews.co.kr"
+    },
+    {
+     "title": "'독감·노로바이러스' 기승.. \"개인 위생 철저해야\"",
+     "link": "http://www.jmbc.co.kr/news/view/70493",
+     "t": "2026-12-10T20:11:00+09:00",
+     "by": "jmbc.co.kr"
+    },
+    {
+     "title": "독감 ·RSV 입원환자 4주 새 가파른 상승세",
+     "link": "https://www.dkilbo.com/news/articleView.html?idxno=564057",
+     "t": "2026-12-10T17:47:00+09:00",
+     "by": "dkilbo.com"
+    },
+    {
+     "title": "\" 독감 앓고 난 뒤 폐결핵까지?\"… 고령층 발생률 13배, 반드시 지켜야 할...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71152",
+     "t": "2026-12-10T17:02:00+09:00",
+     "by": "hidoc.co.kr"
+    }
+   ]
+  },
   {
    "name": "혈당",
    "kind": "질환·증상",
@@ -44,52 +87,9 @@
    ]
   },
   {
-   "name": "독감",
-   "kind": "질환·증상",
-   "count": 24,
-   "angles": [
-    "에 좋은",
-    "부작용",
-    "먹는 법",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "'독감·노로바이러스' 기승.. \"개인 위생 철저해야\"",
-     "link": "http://www.jmbc.co.kr/news/view/70493",
-     "t": "2026-12-10T20:11:00+09:00",
-     "by": "jmbc.co.kr"
-    },
-    {
-     "title": "독감 ·RSV 입원환자 4주 새 가파른 상승세",
-     "link": "https://www.dkilbo.com/news/articleView.html?idxno=564057",
-     "t": "2026-12-10T17:47:00+09:00",
-     "by": "dkilbo.com"
-    },
-    {
-     "title": "\" 독감 앓고 난 뒤 폐결핵까지?\"… 고령층 발생률 13배, 반드시 지켜야 할...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71152",
-     "t": "2026-12-10T17:02:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "김해시, 청소년·취약계층도 독감 무료접종 지원",
-     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89138",
-     "t": "2026-12-10T10:08:00+09:00",
-     "by": "pointe.co.kr"
-    },
-    {
-     "title": "울릉 고령층 독감 접종률 높아",
-     "link": "https://www.ksmnews.co.kr/news/view.php?idx=631742",
-     "t": "2026-12-09T20:52:00+09:00",
-     "by": "ksmnews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "유산균",
    "kind": "영양제",
-   "count": 22,
+   "count": 21,
    "angles": [],
    "items": [
     {
@@ -121,46 +121,6 @@
      "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46097",
      "t": "2026-12-08T16:12:00+09:00",
      "by": "s-journal.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "지방간",
-   "kind": "질환·증상",
-   "count": 14,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "지방간, 간수치만으로 안심할 수 없다…혈액 속 적혈구가 보내는 위험 ...",
-     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/09/20261209500069?wlog_tag3=naver",
-     "t": "2026-12-09T10:50:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "순천향대서울병원 연구 팀, 지방간 환자 사망 예측 지표로 'RDW' 확인...\"지...",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215899",
-     "t": "2026-12-08T20:38:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "지방간 환자 사망 위험, 일반 혈액검사로 예측",
-     "link": "https://dailymedi.com/news/news_view.php?wr_id=943462",
-     "t": "2026-12-08T15:08:00+09:00",
-     "by": "dailymedi.com"
-    },
-    {
-     "title": "지방간 환자 적혈구 크기 들쭉날쭉하면 사망 위험 45%↑",
-     "link": "https://www.news1.kr/bio/welfare-medical/6379677",
-     "t": "2026-12-08T13:16:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "순천향대서울병원 연구 진 “지방간 환자, 적혈구 크기 편차 크면 위험”",
-     "link": "https://www.etoday.co.kr/news/view/2658207",
-     "t": "2026-12-08T12:38:00+09:00",
-     "by": "etoday.co.kr"
     }
    ]
   },
@@ -204,6 +164,46 @@
      "link": "https://www.hankyung.com/article/2026120999267",
      "t": "2026-12-09T17:34:00+09:00",
      "by": "hankyung.com"
+    }
+   ]
+  },
+  {
+   "name": "지방간",
+   "kind": "질환·증상",
+   "count": 13,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "지방간, 간수치만으로 안심할 수 없다…혈액 속 적혈구가 보내는 위험 ...",
+     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/09/20261209500069?wlog_tag3=naver",
+     "t": "2026-12-09T10:50:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "순천향대서울병원 연구 팀, 지방간 환자 사망 예측 지표로 'RDW' 확인...\"지...",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215899",
+     "t": "2026-12-08T20:38:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "지방간 환자 사망 위험, 일반 혈액검사로 예측",
+     "link": "https://dailymedi.com/news/news_view.php?wr_id=943462",
+     "t": "2026-12-08T15:08:00+09:00",
+     "by": "dailymedi.com"
+    },
+    {
+     "title": "지방간 환자 적혈구 크기 들쭉날쭉하면 사망 위험 45%↑",
+     "link": "https://www.news1.kr/bio/welfare-medical/6379677",
+     "t": "2026-12-08T13:16:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "순천향대서울병원 연구 진 “지방간 환자, 적혈구 크기 편차 크면 위험”",
+     "link": "https://www.etoday.co.kr/news/view/2658207",
+     "t": "2026-12-08T12:38:00+09:00",
+     "by": "etoday.co.kr"
     }
    ]
   },
@@ -335,12 +335,24 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 10,
+   "count": 12,
    "angles": [
     "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "남양유업 테이크핏, 액상 단백질 시장 3년 연속 1위…고객 감사 행사",
+     "link": "https://www.newsis.com/view/NISX20261211_0003904816",
+     "t": "2026-12-11T09:16:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "남양유업 테이크핏, 액상 단백질 시장 3년 연속 1위 수성",
+     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283476",
+     "t": "2026-12-11T09:16:00+09:00",
+     "by": "businesskorea.co.kr"
+    },
     {
      "title": "남양유업 테이크핏, 액상 단백질 시장 3년 연속 1위… 고객 감사 이벤트",
      "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6653",
@@ -358,18 +370,6 @@
      "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336471",
      "t": "2026-12-11T06:02:00+09:00",
      "by": "yakup.com"
-    },
-    {
-     "title": "커피와 함께 섭취해 단백질 보충하는 7가지 ‘이것’은?",
-     "link": "https://biz.heraldcorp.com/article/10965506?ref=naver",
-     "t": "2026-12-10T13:06:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "5060은 ‘간헐적 단식’ 하면 안 된다?…의사가 강조한 '단백질 스위치...",
-     "link": "https://kormedi.com/?p=2922189",
-     "t": "2026-12-10T13:05:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -415,9 +415,50 @@
    ]
   },
   {
+   "name": "코로나",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "노보노디스크, 비만약으로 코로나19 후유증 치료 도전",
+     "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70909",
+     "t": "2026-12-11T09:24:00+09:00",
+     "by": "medicopharma.co.kr"
+    },
+    {
+     "title": "코로나19 백신 배분 시 성별 사망 위험 고려했다면 사망률 격차 줄었을...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630878",
+     "t": "2026-12-11T08:18:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "당진시, 독감 ·코로나19 예방접종 당부",
+     "link": "http://www.djtimes.co.kr/news/articleView.html?idxno=114571",
+     "t": "2026-12-09T11:06:00+09:00",
+     "by": "djtimes.co.kr"
+    },
+    {
+     "title": "당진시, 독감 ·코로나19 예방접종 백신 소진 전 접종 당부",
+     "link": "http://www.breaknews.com/1257902",
+     "t": "2026-12-08T19:26:00+09:00",
+     "by": "breaknews.com"
+    },
+    {
+     "title": "코로나19 백신 접종 후 증상, 배란 전에 더 많이 보고",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630139",
+     "t": "2026-12-08T17:00:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 8,
+   "count": 7,
    "angles": [
     "부작용"
    ],
@@ -451,47 +492,6 @@
      "link": "https://jejumbc.com/NewsArticle/877746",
      "t": "2026-12-08T20:58:00+09:00",
      "by": "jejumbc.com"
-    }
-   ]
-  },
-  {
-   "name": "코로나",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "코로나19 백신 배분 시 성별 사망 위험 고려했다면 사망률 격차 줄었을...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630878",
-     "t": "2026-12-11T08:18:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "당진시, 독감 ·코로나19 예방접종 당부",
-     "link": "http://www.djtimes.co.kr/news/articleView.html?idxno=114571",
-     "t": "2026-12-09T11:06:00+09:00",
-     "by": "djtimes.co.kr"
-    },
-    {
-     "title": "당진시, 독감 ·코로나19 예방접종 백신 소진 전 접종 당부",
-     "link": "http://www.breaknews.com/1257902",
-     "t": "2026-12-08T19:26:00+09:00",
-     "by": "breaknews.com"
-    },
-    {
-     "title": "코로나19 백신 접종 후 증상, 배란 전에 더 많이 보고",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630139",
-     "t": "2026-12-08T17:00:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "美 내과학회, 독감·코로나19·RSV 예방 접종 권고 지지",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630148",
-     "t": "2026-12-08T16:54:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -538,7 +538,7 @@
   {
    "name": "염증",
    "kind": "질환·증상",
-   "count": 7,
+   "count": 6,
    "angles": [],
    "items": [
     {

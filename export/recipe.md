@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-11 09:10 (한국 시간)
+갱신: 2026-12-11 10:10 (한국 시간)
 ## 지금 뜨는 요리
 - **김치고등어조림** (생생정보)
 - **밥차** (편스토랑)
@@ -14,11 +14,10 @@
 - '편스토랑' 차승원, 김치 담그다 떠올린 故 장모⋯"밝은 이야기 해!" 울... (etoday.co.kr) https://www.etoday.co.kr/news/view/2659608
 - '편스토랑' 차승원, 집밥마스터 된 반전 이유 "학생때부터 요리...좋아서... (joynews24.com) http://www.joynews24.com/view/2036289
 - 차승원, 만능 김치 양념 레시피 …생강 깜빡하고 '머쓱' (news1.kr) https://www.news1.kr/entertain/broadcast-tv/6383232
-- '편스토랑' 차승원 "요리 너무 신나, 집사람 입이 고급" [TV캡처] (stoo.com) http://www.stoo.com/article.php?aid=110320866648
-- 차승원, '편스토랑- 집밥 프로젝트' 출격… "제가 해서 먹는 요리들로 ... (tvdaily.co.kr) http://www.tvdaily.co.kr/read.php3?aid=17969034311813131019
+- ' 편스토랑 ' 차승원 "요리 너무 신나, 집사람 입이 고급" [TV캡처] (stoo.com) http://www.stoo.com/article.php?aid=110320866648
+- 차승원, ' 편스토랑 - 집밥 프로젝트' 출격… "제가 해서 먹는 요리들로 ... (tvdaily.co.kr) http://www.tvdaily.co.kr/read.php3?aid=17969034311813131019
 - 편스토랑 차승원X임영웅, 집밥 레시피 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612090179
 - '흑백 요리 사3', 화려한 귀환 예고…백종원·안성재보단 셰프에 집중 [TE... (tenasia.co.kr) https://www.tenasia.co.kr/article/2026121019304
-- “목란을 홍콩반점이 평가한다고?”..이연복 합류 ‘흑백 요리 사3’ 베일... (heraldmuse.com) https://www.heraldmuse.com/article/10965723?ref=naver
 - 차승원, 임영웅도 반한 메뉴 뭐길래…여의도서 밥차 오픈('편스토랑') (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024447
 - ' 생생정보 ' 피자설기·김치고등어조림·국밥 맛집 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16296545
 - 이연복·이준·이원일·윤남노 출격, '흑백 요리 사3' 내년 1월 방영 확정 (wolyo.co.kr) https://www.wolyo.co.kr/news/articleView.html?idxno=321766

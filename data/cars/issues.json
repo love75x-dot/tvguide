@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:08:40.476401+09:00",
+ "updated": "2026-12-12T07:10:50.184466+09:00",
  "car": [
   {
    "name": "현대차그룹",
@@ -110,45 +110,15 @@
    ]
   },
   {
-   "name": "전기차",
-   "count": 23,
-   "items": [
-    {
-     "title": "수입 전기차 3사, 3색 매력으로 韓 공략... 테슬라 는 '기술', BYD는 '가격'...",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207520",
-     "t": "2026-12-12T06:00:00+09:00",
-     "by": "livebiz.today"
-    },
-    {
-     "title": "\"영국, 중국산 전기차 관세 인상으로 가닥\"…EU와 발맞추나",
-     "link": "https://www.yna.co.kr/view/AKR20261211180700085?input=1195m",
-     "t": "2026-12-12T00:23:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "영국, 중국산 전기차 관세 인상 검토… EU의 '메이드 인 유럽' 참여 위한...",
-     "link": "https://www.newspim.com/news/view/20261211001099",
-     "t": "2026-12-11T23:39:00+09:00",
-     "by": "newspim.com"
-    },
-    {
-     "title": "영국, 중국산 전기차 관세 인상 추진…비야디·체리 가격 인상 초읽기",
-     "link": "https://www.g-enews.com/view.php?ud=2026121121060883022bd56fbc3c_1",
-     "t": "2026-12-11T21:26:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "현대차, 체코 노쇼비체 공장에 210억 코루나 투자…차세대 전기차 생산...",
-     "link": "https://www.g-enews.com/view.php?ud=2026121120514459962bd56fbc3c_1",
-     "t": "2026-12-11T21:06:00+09:00",
-     "by": "g-enews.com"
-    }
-   ]
-  },
-  {
    "name": "자율주행",
-   "count": 19,
+   "count": 20,
    "items": [
+    {
+     "title": "日 종합상사 韓 '풀스택 자율주행 '에 투자…밸류체인 공략 포석",
+     "link": "https://www.mt.co.kr/future/2026/12/12/2026121116134191968",
+     "t": "2026-12-12T07:00:00+09:00",
+     "by": "mt.co.kr"
+    },
     {
      "title": "신상진 성남시장, TV조선 경영대상 스마트도시 분야 수상…AI· 자율주행 ...",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779891",
@@ -172,12 +142,6 @@
      "link": "https://www.imaeil.com/page/view/2026121121151383651",
      "t": "2026-12-11T21:16:00+09:00",
      "by": "imaeil.com"
-    },
-    {
-     "title": "\" 자율주행 차 타려면 면허 있어야\" 면허증 반납 안 하는 노인들",
-     "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5235896",
-     "t": "2026-12-11T19:27:00+09:00",
-     "by": "mbn.co.kr"
     }
    ]
   },
@@ -214,6 +178,42 @@
      "link": "https://www.joongangenews.com/news/articleView.html?idxno=570609",
      "t": "2026-12-11T17:06:00+09:00",
      "by": "joongangenews.com"
+    }
+   ]
+  },
+  {
+   "name": "전기차",
+   "count": 20,
+   "items": [
+    {
+     "title": "수입 전기차 3사, 3색 매력으로 韓 공략... 테슬라 는 '기술', BYD는 '가격'...",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=207520",
+     "t": "2026-12-12T06:00:00+09:00",
+     "by": "livebiz.today"
+    },
+    {
+     "title": "\"영국, 중국산 전기차 관세 인상으로 가닥\"…EU와 발맞추나",
+     "link": "https://www.yna.co.kr/view/AKR20261211180700085?input=1195m",
+     "t": "2026-12-12T00:23:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "영국, 중국산 전기차 관세 인상 검토… EU의 '메이드 인 유럽' 참여 위한...",
+     "link": "https://www.newspim.com/news/view/20261211001099",
+     "t": "2026-12-11T23:39:00+09:00",
+     "by": "newspim.com"
+    },
+    {
+     "title": "영국, 중국산 전기차 관세 인상 추진…비야디·체리 가격 인상 초읽기",
+     "link": "https://www.g-enews.com/view.php?ud=2026121121060883022bd56fbc3c_1",
+     "t": "2026-12-11T21:26:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "현대차, 체코 노쇼비체 공장에 210억 코루나 투자…차세대 전기차 생산...",
+     "link": "https://www.g-enews.com/view.php?ud=2026121120514459962bd56fbc3c_1",
+     "t": "2026-12-11T21:06:00+09:00",
+     "by": "g-enews.com"
     }
    ]
   }

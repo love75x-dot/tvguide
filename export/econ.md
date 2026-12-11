@@ -1,46 +1,46 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-12 06:08 (한국 시간)
+갱신: 2026-12-12 07:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 40곳)
+1. **도로·교통·철도 호재** (언론사 38곳)
+   - 한남뉴타운 '보광역' 위치 연말 담판…합의 불발 땐 신설 무산 위기 https://view.asiae.co.kr/article/2026121114063114211
    - '교통지옥' 용인, GTX·고속철·반도체선까지 한번에…수혜지 '이곳' https://realty.chosun.com/site/data/html_dir/2026/12/11/2026121100849.html
    - 출퇴근 땐 더 빠른 대중교통, 비혼잡시간엔 승용차보다 28% 더 걸려 https://www.mt.co.kr/estate/2026/12/12/2026121114271123862
-   - 광명 철도 4개 노선, 정부 광역 교통계획안에… 2개는 '추가 검토' https://www.thereport.co.kr/news/articleView.html?idxno=94236
-2. **부동산 호재** (언론사 20곳)
+2. **부동산 호재** (언론사 17곳)
+   - "10분씩 트는 보일러, 손발 시려요"… 재개발 앞둔 쪽방촌 겨울나기 https://www.news1.kr/society/general-society/6384304
    - 박승원 광명시장, 현금성 복지급여 통합·광명시흥 신도시 광역교통 조... https://www.thereport.co.kr/news/articleView.html?idxno=94274
    - [경기 현안 리포트] 내년 말 입주 경기도 3기 신도시 … 교통대책 93% 착... https://news-s.kr/view.html?id=L2612120007205938
-   - 여의도 재건축 놓고 삼성·현대·GS·대우 4강전 https://www.theguru.co.kr/news/article.html?no=110853
 3. **정책브리핑** (언론사 36곳)
    - 산림항공본부, 규제합리화 현장지원센터 운영 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793235&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
    - 범부처가 힘을 모아 K-이니셔티브 확산을 수출·수주 성과로 이어나간다 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793231&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
    - 초·중·고 학생동아리 1000개 지원…'창업 휴학' 법제화 추진 https://www.korea.kr/news/policyNewsView.do?newsId=148977701
-4. **월급·생활 속 경제** (언론사 29곳)
+4. **월급·생활 속 경제** (언론사 26곳)
+   - "월세 50만원 냈다면 102만원"…무주택 직장인 연말정산 꿀팁 https://www.news1.kr/realestate/general/6384320
+   - 연준 월러 "2027년 금리 추가 인상 가능…물가 안정돼야 인하" https://www.tokenpost.kr/news/economy/453580
    - ‘세계의 봉제공장’ 방글라 노동자의 슬픈 운명···임금은 올랐지만... https://weekly.khan.co.kr/article/202612120600041
-   - 연말정산 다가오는데...혹시 '오디세우스 약정' 아시나요 [한입에 쏙] https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110129&t=NNv
-   - 월급 쓰고 싶다던 딸, 매달 250만원씩 주식에 넣었더니…7년 뒤 6.6억원 https://www.segye.com/newsView/20261212500145?OutUrl=naver
-5. **60원 인하** (언론사 14곳)
-   - 오늘부터 기름값 60원 인하…주유소도 내릴까 https://www.thescoop.co.kr/news/articleView.html?idxno=312633
-   - 석유 최고가 반년만에 60원 인하, 휘발유 1724원-경유 1713원 https://www.donga.com/news/Economy/article/all/20261211/135187454/2
-   - 정부, 휘발유·경유·등유 최고가격 L당 60원 인하…12일 0시 적용 https://www.gukjenews.com/news/articleView.html?idxno=3779796
-6. **금리** (언론사 17곳)
-   - 연준 위원들 " 금리 더 올릴 수도"…월러 "트럼프 이메일, 읽고 지웠다" https://www.edaily.co.kr/News/Read?newsId=01207046645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - [시세] 이더리움(ETH) 금리 우려에 밀렸다…1,413.59달러 지킬까 http://coinreaders.com/278107
-   - "美 연준 금리 올렸지만 내년엔 인하 전환"…김영익 교수의 반전 전망 https://www.newsis.com/view/NISX20261211_0003905242
-7. **코스피** (언론사 16곳)
-   - [증시 UP&DOWN] '오천피' 위태 코스피 …'실적·로봇' 담고 '밸류 부담·약... https://www.pointdaily.co.kr/news/articleView.html?idxno=329699
-   - AI 데이터센터 자금난 우려… 코스피 5%대 하락 https://www.donga.com/news/Economy/article/all/20261211/135187452/2
-   - 코스피 오천피 턱걸이…미국 추가 긴축 우려에 AI 자금난 공포 겹쳐 https://www.joongang.co.kr/article/25486905
-8. **한준호** (언론사 15곳)
+5. **코스피** (언론사 20곳)
+   - [주간증시전망] 5000선 위협받은 코스피…다음주 주요 대외 일정 주목 http://www.segyebiz.com/newsView/20261212500465?OutUrl=naver
+   - [주간증시전망] 美·中 정상회담·PPI 주목…"다음주 코스피 5000~5900선 전... https://www.etoday.co.kr/news/view/2659961
+   - 코스피 급락에도 급등한 제주항공, 겨울 성수기 빛 보나 [코주부] https://www.sedaily.com/article/20125829?ref=naver
+6. **금리** (언론사 16곳)
+   - “고정 금리 라 마음 놨는데…” 5년 전 영끌한 김 과장, 이달부터 매달 ... https://biz.heraldcorp.com/article/10967156?ref=naver
+   - 美 연준 내부서 물가 재반등 경고…내년 추가 금리 인상 무게 https://biz.chosun.com/international/international_economy/2026/12/12/IBJCDW4EDBG75PF3AWKEEPBYFU/?utm_source=naver&utm_medium=original&utm_campaign=biz
+   - 연준 월러 "2027년 금리 추가 인상 가능… 물가 안정돼야 인하" https://www.tokenpost.kr/news/economy/453580
+7. **반도체** (언론사 15곳)
+   - 미 긴축 경계감에 환율 들썩…반도체 수출 달러가 ‘방파제’ https://www.dailian.co.kr/news/view/1726344/?sc=Naver
+   - 흔들리는 반도체, 비반도체가 코스피 구원투수 될까요[경제뭔데] https://www.khan.co.kr/article/202612120700021
+   - [데일리 머니마켓] 필라델피아 반도체 지수 4.24% 상승 https://www.bigtanews.co.kr/article/view/big202612120001
+8. **급락** (언론사 15곳)
+   - 코스피 급락에도 급등한 제주항공, 겨울 성수기 빛 보나 [코주부] https://www.sedaily.com/article/20125829?ref=naver
+   - 뉴욕증시, 기술주 반등·유가 급락에 혼조⋯나스닥 1.09%↑ [상보] https://www.etoday.co.kr/news/view/2660008
+   - 뉴욕증시, 반도체주 반등·국제유가 급락 속 혼조⋯나스닥 1.09% 상승 https://www.news2day.co.kr/article/20261212500030
+9. **한준호** (언론사 12곳)
+   - 조희대·한준호 이슈, 李대통령 지지율 얼마나 더 끌어내릴까 [여론 뒤... https://www.edaily.co.kr/News/Read?newsId=01325126645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
    - '조희대·한준호' 쌍끌이 역풍 맞은 李·與, '韓 손절론' 솔솔 https://www.jasm.co.kr/news/view/328045/?sc=Naver
    - 이 대통령 지지율 최저치...한준호에 대법원장 사태까지 부담 '가중' https://www.ytn.co.kr/_ln/0101_202612120434102445
-   - [사설] 대통령 지지율 최저, 탄핵과 한준호에 돌아선 민심 https://www.joongang.co.kr/article/25486880
-9. **민주당** (언론사 13곳)
-   - ‘공화당 텃밭’ 루이지애나 결선투표… 민주당 또 이변 일으킬까 https://biz.chosun.com/international/international_general/2026/12/12/U2R6IL4GTREUHG24WYTPO3K3TY/?utm_source=naver&utm_medium=original&utm_campaign=biz
-   - [뉴스분석] 민주당, 사법개혁·민생 투트랙으로 '포스트 탄핵' 정국 주도... https://www.newspim.com/news/view/20261211000944
-   - 30대가 된 '원조 이대남'…8년 사이 달라진 민주당 지지율 https://weekly.chosun.com/news/articleView.html?idxno=60640
-10. **급락** (언론사 13곳)
-   - 유가 급락·AI 우려 완화 속...달러 가치 '약세', 엔화 환율 '하락' http://www.choicenews.co.kr/news/articleView.html?idxno=173978
-   - 뉴욕증시, 유가 7% 급락에 반등…반도체주 강세 https://www.kbmaeil.com/article/20261212500011
-   - 유럽증시, 미 연준 매파적 기조와 유가 급락 영향으로 일제히 내려… 에... https://www.newspim.com/news/view/20261212000012
+10. **60원 인하** (언론사 6곳)
+   - 석유 최고가 오늘부터 60원 인하...휘발유 가격 30주째 하락 https://www.womennews.co.kr/news/articleView.html?idxno=285613
+   - 오늘부터 기름값 60원 인하…주유소도 내릴까 https://www.thescoop.co.kr/news/articleView.html?idxno=312633
+   - 석유 최고가 반년만에 60원 인하, 휘발유 1724원-경유 1713원 https://www.donga.com/news/Economy/article/all/20261211/135187454/2
 
 ## 신청 마감 임박
 - 한국저작권보호원, 해외 저작권 바우처 32건 지원…권리구제 성과 확대 (마감 2027-02-01) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612100058&t=NN
@@ -49,33 +49,33 @@
 - 성주군, 82억원 풀어 민생경제 지원 (마감 2027-02-05) https://www.joongdo.co.kr/web/view.php?key=20261210010003808
 
 ## 최근 24시간 소식
-- [증권 Pick] 이번주 상장 소식 모아보기 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=212970
-- 에스티팜, 올리고 초기과제 확보 병행…실적·성장성 확보 전략화 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=423981
-- [흑과백⑬-백] 트리니티, 'SSC' 서비스 차별화…중장거리 경쟁력 강화 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5093960
-- 에필로그 - 은퇴가 두렵지 않은 나라를 꿈꾸며 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01249686645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 약가인하 앞둔 제약사 신용도, '재무여력' 관건 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=423987
-- ‘세계의 봉제공장’ 방글라 노동자의 슬픈 운명···임금은 올랐지만... (weekly.khan.co.kr) https://weekly.khan.co.kr/article/202612120600041
-- '제2의 김광규' 김동현, 50억 빚내 산 압구정 아파트 사자마자 폭락 (realty.chosun.com) https://realty.chosun.com/site/data/html_dir/2026/12/11/2026121100827.html
-- 아파트 막히자 빌라로… 30대, 50대 제치고 서울 비 아파트 매수 첫 1위 (biz.chosun.com) https://biz.chosun.com/real_estate/real_estate_general/2026/12/10/RLTG2KZDCRDRZCRTCCB2JZI5N4/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- ‘공화당 텃밭’ 루이지애나 결선투표… 민주당 또 이변 일으킬까 (biz.chosun.com) https://biz.chosun.com/international/international_general/2026/12/12/U2R6IL4GTREUHG24WYTPO3K3TY/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- [베스트&워스트] 디아이씨 37% 급등·현대약품 '미프지미소' 상한가…코... (etoday.co.kr) https://www.etoday.co.kr/news/view/2659959
-- 집값보다 주가 베팅한 초고자산가…"금융자산 300억 이상만 1만명" (realty.chosun.com) https://realty.chosun.com/site/data/html_dir/2026/12/11/2026121101053.html
-- 인증기준도 안 정했는데 지정제부터…ESG 공시법 남은 과제는 (biz.chosun.com) https://biz.chosun.com/stock/stock_general/2026/12/12/Y5YIROXEJ5CABKNT7EKHKHRV7A/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- '주가 누르기 방지법'에 지주사주 급등…저PBR에 볕들까 (mtn.co.kr) https://news.mtn.co.kr/article/2026121115334837267
-- [데스크 칼럼] 나의 비겁함에 대한 변명 (biz.chosun.com) https://biz.chosun.com/opinion/desk_column/2026/12/12/LDEICMEKNVDVFIE25BQZIO2QXI/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 정직하게 살아도 괜찮다는 믿음 줄 수 있도록 [.txt] (hani.co.kr) https://www.hani.co.kr/arti/culture/book/1291695.html
-- '교통지옥' 용인, GTX·고속철·반도체선까지 한번에…수혜지 '이곳' (realty.chosun.com) https://realty.chosun.com/site/data/html_dir/2026/12/11/2026121100849.html
-- HK이노엔, 내년 영업익 39% 급증…케이캡 美·유럽 진출 분수령[인베스... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01230006645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- "수술·간호 야간가산 있는데 조제만 소외"…병원약사들의 호소 (dailypharm.com) https://www.dailypharm.com/user/news/345635?REFERER=NP
-- 보험료 인상·보장 축소 내세워…연말 보험시장 ‘절판마케팅’ 한창 (kukinews.com) https://www.kukinews.com/article/view/kuk202612110157?mtm_campaign=naver
-- 적발 한계 드러난 면대약국…'개설 전 검증' 입법 재도전 (dailypharm.com) https://www.dailypharm.com/user/news/345657?REFERER=NP
-- [베스트&워스트] 이스트에이드 96% 급등·AI 보안주 강세…동전주·계약... (etoday.co.kr) https://www.etoday.co.kr/news/view/2659965
-- 기간 늘린다더니… 보험 ‘배타적 사용권’ 80%가 6개월 이하 (biz.chosun.com) https://biz.chosun.com/stock/finance/2026/12/12/5SJAOMSYPBCBXDENEF7MUTHURY/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- "50대인데 1억도 못 벌어?" 9852만원이 평균소득, 기죽을 필요 없는 이유... (fnnews.com) https://www.fnnews.com/news/202612041916001187
-- 방위비 1.5배 늘리는 日..재원 마련에 법인세까지 올리나 (fnnews.com) https://www.fnnews.com/news/202612112335157920
-- [이번주 증시는?]반등 기대 꺾은 '검은 금요일'…다음 주도 AI 불안감 지... (fnnews.com) https://www.fnnews.com/news/202612111602009042
-- [정책 인사이트] 5년 만에 재개된 ‘한·남미 무역협정’ 협상… 농업계... (biz.chosun.com) https://biz.chosun.com/policy/policy_sub/2026/12/12/Z74VGDJ5BNCIRKMVGEVEZDHIXE/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- [뉴스분석] 민주당, 사법개혁·민생 투트랙으로 '포스트 탄핵' 정국 주도... (newspim.com) https://www.newspim.com/news/view/20261211000944
-- '조희대·한준호' 쌍끌이 역풍 맞은 李·與, '韓 손절론' 솔솔 (jasm.co.kr) https://www.jasm.co.kr/news/view/328045/?sc=Naver
-- 청년 주거비 낮춘다더니…시중 월세보다 비싼 청년안심주택 (newspim.com) https://www.newspim.com/news/view/20261211000763
-- 30대가 된 '원조 이대남'…8년 사이 달라진 민주당 지지율 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60640
+- [생활정보] 2027년 고용보험 적용 대상 확인, '월 소득' 기준 점검 순서 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182618
+- [주末머니]1월 금융주 투자 1순위는 OO주, 이유보니 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121114243286185
+- [겨울엔 이거지] 기온 떨어지자 주가는 '쑥'…한파주에 온기 (dailian.co.kr) https://www.dailian.co.kr/news/view/1726391/?sc=Naver
+- 美 시카고 연은 총재 "인플레이션 대응 늦었을 가능성 있어" (opinionnews.co.kr) http://www.opinionnews.co.kr/news/articleView.html?idxno=148268
+- 미국증시 혼조 마감, 나스닥 1.09%↑…브로드컴·마이크론 급등 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16299303
+- 양자컴퓨터 관련주 일제히 밀려…아이씨티케이 12%대 내림 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=635693
+- “열차가 레일 아래에?”…독일 부퍼탈 현수 철도 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=420608
+- 추미애 지사 국회 찾아 경기도 재정난 호소… 지방재정 제도 개선 촉구 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3086637
+- "월세 50만원 냈다면 102만원"…무주택 직장인 연말정산 꿀팁 (news1.kr) https://www.news1.kr/realestate/general/6384320
+- 李대통령 언급한 일본 부동산 , 지금은 어떤 모습일까[손바닥 부동산 ] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01472726645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 미 긴축 경계감에 환율 들썩…반도체 수출 달러가 ‘방파제’ (dailian.co.kr) https://www.dailian.co.kr/news/view/1726344/?sc=Naver
+- 공급 부족에 서울 전셋값 '꼿꼿'…2차 공공기관 이전에 쏠린 눈 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449276
+- “서울 아파트 값 하락 전환은 일시 조정… 상승 사이클은 이제 절반 도... (weekly.donga.com) https://weekly.donga.com/3/all/11/6497545/1
+- [주간증시전망] 5000선 위협받은 코스피…다음주 주요 대외 일정 주목 (segyebiz.com) http://www.segyebiz.com/newsView/20261212500465?OutUrl=naver
+- 외국인 관광객 몰려오는데⋯정작 여행 포기하는 일본인 (etoday.co.kr) https://www.etoday.co.kr/news/view/2659228
+- [주간증시전망] 美·中 정상회담·PPI 주목…"다음주 코스피 5000~5900선 전... (etoday.co.kr) https://www.etoday.co.kr/news/view/2659961
+- 외국인·기관·개인 모두 SK하이닉스 팔았다⋯삼성전자는 '반대로' (news2day.co.kr) https://www.news2day.co.kr/article/20261212500036
+- '1박 2일' 이준, "커피 16년 만에 마셔봐" (kstar.kbs.co.kr) https://kstar.kbs.co.kr/list_view.html?idx=416754
+- 도시정비 판 키우는 IPARK현산…전진기지 세우고 영토 확장 속도 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026121114491863171
+- 완벽한 복제본보다 결점 있는 팝스타가 좋아 [.txt] (hani.co.kr) https://www.hani.co.kr/arti/culture/book/1291697.html
+- 자금 부담에 오래 살까 두렵다?…‘장수위험’ 나눠서 지는 시대 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01456326645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [치과 노무칼럼] 연말에 챙겨야 할 노무관리 체크 리스트 (dentalnews.or.kr) https://www.dentalnews.or.kr/news/article.html?no=49012
+- [천지일보 이슈 종합] 대학가 조희대 탄핵 파문·석유 최고가격 인하·국... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3456886
+- “고정 금리 라 마음 놨는데…” 5년 전 영끌한 김 과장, 이달부터 매달 ... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10967156?ref=naver
+- 코스피 급락에도 급등한 제주항공, 겨울 성수기 빛 보나 [코주부] (sedaily.com) https://www.sedaily.com/article/20125829?ref=naver
+- 조증 환자, 요즘엔 카드를 긁지만 200년 전엔 차(茶)를 뿌렸다? (kormedi.com) https://kormedi.com/?p=2922028
+- 매경이 전하는 세상의 지식 (매-세-지, 12월 12일) (mk.co.kr) https://www.mk.co.kr/article/12232214
+- 바다 위에서 일어나는 갈등 [지평 기후에너지리포트] (mk.co.kr) https://www.mk.co.kr/article/12232131
+- [韓경제 아킬레스건](80) 조세 회피와 탈세 : 투명하지 못한 지하경제의... (newsfc.co.kr) http://www.newsfc.co.kr/news/articleView.html?idxno=82997
+- 같은 반포주공인데 한쪽은 3억, 한쪽은 0원…재초환에 엇갈린 운명 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60641

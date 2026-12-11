@@ -1,16 +1,28 @@
 {
- "updated": "2026-12-12T06:08:40.476401+09:00",
+ "updated": "2026-12-12T07:10:50.184466+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 56,
+   "count": 58,
    "angles": [
     "부작용",
     "에 좋은",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "[인터뷰] 독감 접종률 80% 넘었지만… 곽경근 회장 \"이젠 백신의 질 따져...",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003128",
+     "t": "2026-12-12T07:00:00+09:00",
+     "by": "it.chosun.com"
+    },
+    {
+     "title": "독감 입원 7년 만에 최다…고령층 사망 늘어",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889574&plink=ORI&cooper=NAVER",
+     "t": "2026-12-12T06:36:00+09:00",
+     "by": "sbs.co.kr"
+    },
     {
      "title": "번지는 독감 , 환자 7주째 증가-입원 7년새 최다",
      "link": "https://www.donga.com/news/Health/article/all/20261211/135187287/2",
@@ -28,18 +40,6 @@
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889390&plink=ORI&cooper=NAVER",
      "t": "2026-12-11T21:01:00+09:00",
      "by": "sbs.co.kr"
-    },
-    {
-     "title": "질병청 \"지금이라도 접종\"... 독감 입원환자 7년 만에 최다 [자막뉴스]",
-     "link": "https://www.ytn.co.kr/_ln/0134_202612111915539531",
-     "t": "2026-12-11T19:15:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "독감 입원환자 7년 만에 최다...확진 후 사망도 급증",
-     "link": "https://www.ytn.co.kr/_ln/0103_202612111912553902",
-     "t": "2026-12-11T19:12:00+09:00",
-     "by": "ytn.co.kr"
     }
    ]
   },
@@ -460,11 +460,17 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 5,
+   "count": 6,
    "angles": [
     "부작용"
    ],
    "items": [
+    {
+     "title": "비만약 넘어 2형 당뇨 무대로 향한 릴리 파운다요, 노보 오젬픽 알약과...",
+     "link": "https://www.g-enews.com/view.php?ud=20261212064352191fda4f5ab74_1",
+     "t": "2026-12-12T06:58:00+09:00",
+     "by": "g-enews.com"
+    },
     {
      "title": "아침 공복에 먼저 먹지 말아야 것들…‘당뇨 전 단계’, 체중에 어떤 변...",
      "link": "https://kormedi.com/?p=2923318",
@@ -488,12 +494,6 @@
      "link": "https://www.imaeil.com/page/view/2026120913000838475",
      "t": "2026-12-10T14:30:00+09:00",
      "by": "imaeil.com"
-    },
-    {
-     "title": "‘당뇨발 방지 신발’로 시작…18년간 당뇨 환자 지원 확대 [제1회 대한...",
-     "link": "https://www.hani.co.kr/arti/hanihealth/pharm/1291320.html",
-     "t": "2026-12-10T05:02:00+09:00",
-     "by": "hani.co.kr"
     }
    ]
   },
@@ -888,6 +888,26 @@
    ]
   },
   {
+   "name": "갱년기",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "남성 갱년기, 노화라고 넘기지 마라 [안철우 교수의 호르몬 백과사전]",
+     "link": "https://www.fnnews.com/news/202612111021251891",
+     "t": "2026-12-12T07:00:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "남성 갱년기, 운동으로 늦출 수 있을까 [근거에 기반한 시대건강 120] ⑮",
+     "link": "https://www.sidae.com/article/2026121014403262414",
+     "t": "2026-12-11T05:30:00+09:00",
+     "by": "sidae.com"
+    }
+   ]
+  },
+  {
    "name": "대장암",
    "kind": "질환·증상",
    "count": 2,
@@ -966,29 +986,6 @@
      "link": "https://www.insight.co.kr/news/585499",
      "t": "2026-12-09T17:51:00+09:00",
      "by": "insight.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "변비",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "“변비 있으면 치매 위험 크다”… 서울대 교수가 말하는 ‘장 건강 중...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101126.html",
-     "t": "2026-12-11T11:40:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "케일의 놀라운 효능 4가지… \"변비 여성, 배변 횟수 10% 늘어\"",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71166",
-     "t": "2026-12-10T20:00:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   }

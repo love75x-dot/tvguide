@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-11 19:08 (한국 시간)
+갱신: 2026-12-11 20:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 333건) · 많이 다룬 방향: 주의, 방법, 추천, 절약
+- **김장** (계절 살림, 기사 328건) · 많이 다룬 방향: 주의, 방법, 추천, 절약
 - **난방** (계절 살림, 기사 50건) · 많이 다룬 방향: 추천, 절약, 주의, 방법
 - **곰팡이** (청소·세탁, 기사 23건) · 많이 다룬 방향: 주의
 - **보일러** (계절 살림, 기사 18건)
@@ -33,6 +33,12 @@
 - 할인행사: 블프, 십일절, 코세페, 쓱데이
 
 ## 최근 리빙 소식
+- 씨스코 안성 취약계층 난방 비 500만원 기탁 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3086620
+- 英 기자가 전북 완주까지 찾아간 이유…가디언, 한국 김장 문화 보도 (munhwa.com) https://www.munhwa.com/article/11638139?ref=naver
+- 광주국세청, '사랑의 김장 나눔'으로 지역사회에 온기 더해 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6620728?utm_source=naver&utm_medium=article&utm_campaign=20261211193928
+- 떠나지 못하는 홈플러스 상인들…단전 위기 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736659&ref=A
+- '사랑의 김장 나눔' 광주국세청 봉사·기부 훈훈 (newsis.com) https://www.newsis.com/view/NISX20261211_0003906028
+- 영천시, 노인일자리·에너지 분야 연이은 수상…행정 역량 입증 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121119053658429
 - 전주농협, 따뜻한 겨울나기 이웃사랑 김장 축제…소외이웃에 온정 전해 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=333619
 - " 김장 후 김치 통에 꽉 채워 넣었다면 당장 덜어내세요" (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779695
 - "저녁까지 축축한 겨울 빨래 살리는 실내 건조 수칙 총정리" (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779693
@@ -47,9 +53,3 @@
 - 집에 있는 소화기 '이 날짜' 넘겼다면 불 앞에서 한 방울도 안 나옵니다 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779649
 - 나주시, 김장 김치 100가구 전달…여성단체 회원 30여 명 참여 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187483
 - 나주시, 빛가람동 봉사회·의용소방대 김장 300여 포기 나눔 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187403
-- 나주시, 치유텃밭 작물로 김장 500kg 담가 100가구에 전달 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187398
-- 한전KDN, 나주 취약가구 600여 곳 조명 교체…3년간 1,218가구 지원 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187446
-- 전남광주통합특별시, 김장 3만 포기 398개 사회복지시설에 전달 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187471
-- 윤혜진, 시어머니표 김장 김치 먹다 '울컥'... "돌아가신 엄마 그리워" (insight.co.kr) https://www.insight.co.kr/news/585732
-- 이민근 안산시장, 원도심 주차난 해소·시민참여 확대…생활밀착 행정 ... (fieldnews.kr) http://www.fieldnews.kr/news/articleView.html?idxno=33787
-- 이웃들의 겨울나기 위해 김장 김치 10톤 전달 (djtimes.co.kr) http://www.djtimes.co.kr/news/articleView.html?idxno=114626

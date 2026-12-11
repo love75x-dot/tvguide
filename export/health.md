@@ -1,23 +1,29 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-11 19:08 (한국 시간)
+갱신: 2026-12-11 20:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 54건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **독감** (질환·증상, 기사 55건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **치매** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **폐암** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은
-- **혈압** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은
+- **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은, 부작용
 - **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **커피** (식품·제철, 기사 10건) · 많이 다룬 방향: 부작용, 효능, 먹는 법
-- **콜레스테롤** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 에 좋은
+- **콜레스테롤** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **감기** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
-- **고혈압** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
+- **고혈압** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 - **다이어트** (운동·생활, 기사 5건) · 많이 다룬 방향: 에 좋은
 - **염증** (질환·증상, 기사 5건)
-- **코로나** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 부작용
 - **관절염** (질환·증상, 기사 4건)
 - **당뇨** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
+- **우유** (식품·제철, 기사 4건) · 많이 다룬 방향: 먹는 법
 
 ## 최근 24시간 건강 소식
+- “뜻밖의 콜레스테롤 개선 효과”… 운동 후 ‘사우나’ 하면 좋아 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102396.html
+- 기운 없을 때 찾는 '누룽지삼계탕'… 미처 몰랐던 건강 효과 3가지 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71250
+- 하남시, 고혈압·당뇨병 관리체계 2027년부터 전환 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779705
+- 다 쓴 마운자로, 감기약 어디에 버릴까…"폐의약품 수거함에" (mbn.co.kr) http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5235884
+- 질병청 "지금이라도 접종"... 독감 입원환자 7년 만에 최다 [자막뉴스] (ytn.co.kr) https://www.ytn.co.kr/_ln/0134_202612111915539531
+- 독감 입원환자 7년 만에 최다...확진 후 사망도 급증 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612111912553902
 - 아침 공복에 먼저 먹지 말아야 것들…‘당뇨 전 단계’, 체중에 어떤 변... (kormedi.com) https://kormedi.com/?p=2923318
 - 살기 좋은 곳 찾으려면 ‘그 동네 강아지 수명’을 봐라 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102424.html
 - 건강 챙기려 먹었다가 간 손상?...식약처 "국내 보고 없어" (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110155&t=NN
@@ -42,9 +48,3 @@
 - “38℃ 이상 열나고 목 아프고”…‘ 독감 ’ 입원환자 10명중 7명 ‘65세... (nongmin.com) https://www.nongmin.com/article/20261211500312
 - 개정 이상지질혈증 지침 '조기·적극 치료'…한미 '로수젯' 주목 (docdocdoc.co.kr) https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045408
 - 서울성모병원, 신저로부터 혈액암 환자 위한 모자 기부받아 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3018740
-- 와인 하루 한 잔은 심장에 좋다?⋯美 심혈관병 예방지침 7년 만에 개정 (kormedi.com) https://kormedi.com/?p=2923565
-- [ 건강 꿀팁] 저온화상 응급처치 방법, '전기장판' 온열기 병원 가야 하는... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182522
-- 페니트리움바이오, 항암 신약 '올인'…사업구조 전면 재편 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=893285
-- 개 DNA에 새겨진 노화 흔적, 몸집·암수 따라 다르다 (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94296
-- 약 발라도 가려워하는 아이…아토피 말고 ‘이 질환’ 의심해봐야 (mk.co.kr) https://www.mk.co.kr/article/12232149
-- 광주지역 독감 , 작년보다 1.4배…예방접종 당부 (kjmbc.co.kr) https://kjmbc.co.kr/NewsArticle/1549869

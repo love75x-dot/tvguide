@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T23:52:48.828543+09:00",
+ "updated": "2026-12-12T00:10:49.567505+09:00",
  "hot": [
   {
    "name": "렉스턴",
    "count": 47,
-   "prev": 4,
-   "rise": 5,
+   "prev": 3,
+   "rise": -28,
    "moto": false,
    "why": [
     "출시",
@@ -15,8 +15,8 @@
   {
    "name": "싼타페",
    "count": 19,
-   "prev": 25,
-   "rise": 143,
+   "prev": 23,
+   "rise": 105,
    "moto": false,
    "why": []
   },
@@ -24,7 +24,7 @@
    "name": "G90",
    "count": 15,
    "prev": 0,
-   "rise": 223,
+   "rise": 191,
    "moto": false,
    "why": [
     "출시"
@@ -34,7 +34,7 @@
    "name": "넥쏘",
    "count": 10,
    "prev": 0,
-   "rise": 316,
+   "rise": 274,
    "moto": false,
    "why": [
     "판매 1위"
@@ -44,7 +44,7 @@
    "name": "스타리아",
    "count": 4,
    "prev": 1,
-   "rise": 6,
+   "rise": -30,
    "moto": false,
    "why": [
     "출시"
@@ -54,7 +54,7 @@
    "name": "PV5",
    "count": 3,
    "prev": 1,
-   "rise": -4,
+   "rise": -33,
    "moto": false,
    "why": []
   },
@@ -62,7 +62,7 @@
    "name": "토레스",
    "count": 3,
    "prev": 0,
-   "rise": 6,
+   "rise": -31,
    "moto": false,
    "why": []
   },
@@ -70,7 +70,7 @@
    "name": "액티언",
    "count": 3,
    "prev": 0,
-   "rise": -6,
+   "rise": -37,
    "moto": false,
    "why": []
   },
@@ -78,7 +78,7 @@
    "name": "타스만",
    "count": 2,
    "prev": 2,
-   "rise": 7,
+   "rise": -29,
    "moto": false,
    "why": []
   },
@@ -86,7 +86,7 @@
    "name": "모델 Y",
    "count": 2,
    "prev": 7,
-   "rise": 2,
+   "rise": -35,
    "moto": false,
    "why": []
   }

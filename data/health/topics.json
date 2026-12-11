@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-11T23:52:48.828543+09:00",
+ "updated": "2026-12-12T00:10:49.567505+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 54,
+   "count": 55,
    "angles": [
     "부작용",
     "에 좋은",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "독감 입원환자 1,738명…지난겨울 유행 정점의 2배 넘어",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631182",
+     "t": "2026-12-11T23:54:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "독감 입원 환자 7년 만에 최다…고령층은 사망자 늘었다",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889390&plink=ORI&cooper=NAVER",
@@ -34,25 +40,25 @@
      "link": "https://www.donga.com/news/Society/article/all/20261211/135184736/1",
      "t": "2026-12-11T18:14:00+09:00",
      "by": "donga.com"
-    },
-    {
-     "title": "독감 입원환자 7년 만에 최다…10명 중 7명은 '고령층'",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=102807",
-     "t": "2026-12-11T18:00:00+09:00",
-     "by": "k-health.com"
     }
    ]
   },
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 23,
+   "count": 24,
    "angles": [
     "먹는 법",
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "“전골에 사리 대신 ‘이 음식’ 넣었더니?”…혈당 부담 덜고 단백질까...",
+     "link": "https://kormedi.com/?p=2923294",
+     "t": "2026-12-12T00:02:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "혈당 낮추는 대신 인슐린 만드는 세포 보호⋯당뇨병 악화 늦출 가능성 ...",
      "link": "https://kormedi.com/?p=2923340",
@@ -76,12 +82,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121100910.html",
      "t": "2026-12-11T10:26:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "저 혈당 에 빠진 당뇨병 환자, 연속 혈당 측정기가 살렸다",
-     "link": "https://www.sisajournal.com/news/articleView.html?idxno=397212",
-     "t": "2026-12-11T08:56:00+09:00",
-     "by": "sisajournal.com"
     }
    ]
   },
@@ -337,6 +337,46 @@
    ]
   },
   {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 7,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "“오래 못 산다”는 말에 다이어트 결심… 40대 남성이 10kg 뺀 방법 ‘두...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101823.html",
+     "t": "2026-12-12T00:02:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "\"3㎏ 감량부터 복근까지\"…'43세' 이현이의 현실 다이어트 비법",
+     "link": "https://www.newsis.com/view/NISX20261207_0003897952",
+     "t": "2026-12-12T00:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "싱글벙글 뛰어야 지방 소모…슬로조깅이 다이어트 에 좋은 결정적 이유",
+     "link": "https://www.hankookilbo.com/news/article/A2026121111320001986?did=NA",
+     "t": "2026-12-11T14:01:00+09:00",
+     "by": "hankookilbo.com"
+    },
+    {
+     "title": "광주 70개 아파트 4만4천여 세대 ‘탄소 다이어트 ’…온실가스 2,028톤 감...",
+     "link": "http://www.breaknews.com/1258933",
+     "t": "2026-12-11T08:42:00+09:00",
+     "by": "breaknews.com"
+    },
+    {
+     "title": "힐스펫뉴트리션코리아, '사이언스 다이어트 고양이 습식 파우치' 출시 ...",
+     "link": "https://www.fnnews.com/news/202612090942095107",
+     "t": "2026-12-10T09:01:00+09:00",
+     "by": "fnnews.com"
+    }
+   ]
+  },
+  {
    "name": "감기",
    "kind": "질환·증상",
    "count": 6,
@@ -414,46 +454,6 @@
      "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262166",
      "t": "2026-12-10T16:26:00+09:00",
      "by": "womaneconomy.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 5,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "싱글벙글 뛰어야 지방 소모…슬로조깅이 다이어트 에 좋은 결정적 이유",
-     "link": "https://www.hankookilbo.com/news/article/A2026121111320001986?did=NA",
-     "t": "2026-12-11T14:01:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "광주 70개 아파트 4만4천여 세대 ‘탄소 다이어트 ’…온실가스 2,028톤 감...",
-     "link": "http://www.breaknews.com/1258933",
-     "t": "2026-12-11T08:42:00+09:00",
-     "by": "breaknews.com"
-    },
-    {
-     "title": "힐스펫뉴트리션코리아, '사이언스 다이어트 고양이 습식 파우치' 출시 ...",
-     "link": "https://www.fnnews.com/news/202612090942095107",
-     "t": "2026-12-10T09:01:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "20kg 감량 제이제이, 기상 직후 실천하는 ‘ 다이어트 루틴’… 뭐야?",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902522.html",
-     "t": "2026-12-10T04:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "‘애프터 다이어트 시장’ 활활…‘오젬픽 뷰티’",
-     "link": "https://www.mk.co.kr/article/12226233",
-     "t": "2026-12-09T21:01:00+09:00",
-     "by": "mk.co.kr"
     }
    ]
   },

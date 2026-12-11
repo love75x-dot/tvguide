@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:52:48.828543+09:00",
+ "updated": "2026-12-12T00:10:49.567505+09:00",
  "topics": [
   {
    "name": "김장",
@@ -47,7 +47,7 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 49,
+   "count": 50,
    "angles": [
     "추천",
     "주의",
@@ -55,6 +55,12 @@
     "절약"
    ],
    "items": [
+    {
+     "title": "등유·LPG 난방 가구 14만7000원 추가 지원…에너지바우처 신청 마감은?",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=634629",
+     "t": "2026-12-12T00:00:00+09:00",
+     "by": "cbci.co.kr"
+    },
     {
      "title": "농협자산관리회사, 금호농협에 겨울철 난방 용품 전달",
      "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093960",
@@ -78,12 +84,6 @@
      "link": "https://tjmbc.co.kr/NewsArticle/878507",
      "t": "2026-12-11T20:40:00+09:00",
      "by": "tjmbc.co.kr"
-    },
-    {
-     "title": "씨스코 안성 취약계층 난방 비 500만원 기탁",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086620",
-     "t": "2026-12-11T19:58:00+09:00",
-     "by": "newsclaim.co.kr"
     }
    ]
   },
@@ -811,6 +811,20 @@
    ]
   },
   {
+   "name": "에너지바우처",
+   "kind": "생활비·절약",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "등유·LPG 난방 가구 14만7000원 추가 지원…에너지바우처 신청 마감은?",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=634629",
+     "t": "2026-12-12T00:00:00+09:00",
+     "by": "cbci.co.kr"
+    }
+   ]
+  },
+  {
    "name": "온수매트",
    "kind": "계절 살림",
    "count": 1,
@@ -821,22 +835,6 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776267",
      "t": "2026-12-09T08:40:00+09:00",
      "by": "gukjenews.com"
-    }
-   ]
-  },
-  {
-   "name": "전기장판",
-   "kind": "계절 살림",
-   "count": 1,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "[건강꿀팁] 저온화상 응급처치 방법, '전기장판' 온열기 병원 가야 하는...",
-     "link": "https://www.wikitree.co.kr/articles/1182522",
-     "t": "2026-12-11T17:10:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   }

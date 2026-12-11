@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:52:48.828543+09:00",
+ "updated": "2026-12-12T00:10:49.567505+09:00",
  "car": [
   {
    "name": "현대차그룹",
@@ -111,8 +111,14 @@
   },
   {
    "name": "전기차",
-   "count": 23,
+   "count": 24,
    "items": [
+    {
+     "title": "\"영국, 중국산 전기차 관세 인상으로 가닥\"…EU와 발맞추나",
+     "link": "https://www.yna.co.kr/view/AKR20261211180700085?input=1195m",
+     "t": "2026-12-12T00:23:00+09:00",
+     "by": "yna.co.kr"
+    },
     {
      "title": "영국, 중국산 전기차 관세 인상 검토… EU의 '메이드 인 유럽' 참여 위한...",
      "link": "https://www.newspim.com/news/view/20261211001099",
@@ -136,12 +142,42 @@
      "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131611",
      "t": "2026-12-11T18:26:00+09:00",
      "by": "ntoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "자율주행",
+   "count": 17,
+   "items": [
+    {
+     "title": "마이크론, 세계 첫 차량용 LPDDR6 공급… 자율주행 ·휴머노이드 AI 시장 선...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851322",
+     "t": "2026-12-12T00:24:00+09:00",
+     "by": "jemin.com"
     },
     {
-     "title": "중국 전기차 시장서 존재감 잃은 기아…EV5도 '벼랑 끝'",
-     "link": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52066",
-     "t": "2026-12-11T18:16:00+09:00",
-     "by": "1conomynews.co.kr"
+     "title": "도구로보틱스, AI 자율주행 순찰로봇으로 경찰청장상 등 3관왕",
+     "link": "https://www.imaeil.com/page/view/2026121121151383651",
+     "t": "2026-12-11T21:16:00+09:00",
+     "by": "imaeil.com"
+    },
+    {
+     "title": "\" 자율주행 차 타려면 면허 있어야\" 면허증 반납 안 하는 노인들",
+     "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5235896",
+     "t": "2026-12-11T19:27:00+09:00",
+     "by": "mbn.co.kr"
+    },
+    {
+     "title": "정의선 회장 \"자율주행, 늦은 건 사실\"…'2년 시계' 돌린 현대 차, 이달 ...",
+     "link": "https://www.todayeconomic.com/news/article.html?no=33245",
+     "t": "2026-12-11T18:46:00+09:00",
+     "by": "todayeconomic.com"
+    },
+    {
+     "title": "쏘카, 자율주행 데이터 사업 본격화…미래 먹거리 확보 속도",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612110108",
+     "t": "2026-12-11T18:42:00+09:00",
+     "by": "sentv.co.kr"
     }
    ]
   },
@@ -178,42 +214,6 @@
      "link": "https://www.g-enews.com/view.php?ud=20261211164102318831a5c2dd38_1",
      "t": "2026-12-11T16:50:00+09:00",
      "by": "g-enews.com"
-    }
-   ]
-  },
-  {
-   "name": "자율주행",
-   "count": 16,
-   "items": [
-    {
-     "title": "도구로보틱스, AI 자율주행 순찰로봇으로 경찰청장상 등 3관왕",
-     "link": "https://www.imaeil.com/page/view/2026121121151383651",
-     "t": "2026-12-11T21:16:00+09:00",
-     "by": "imaeil.com"
-    },
-    {
-     "title": "\" 자율주행 차 타려면 면허 있어야\" 면허증 반납 안 하는 노인들",
-     "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5235896",
-     "t": "2026-12-11T19:27:00+09:00",
-     "by": "mbn.co.kr"
-    },
-    {
-     "title": "정의선 회장 \"자율주행, 늦은 건 사실\"…'2년 시계' 돌린 현대 차, 이달 ...",
-     "link": "https://www.todayeconomic.com/news/article.html?no=33245",
-     "t": "2026-12-11T18:46:00+09:00",
-     "by": "todayeconomic.com"
-    },
-    {
-     "title": "쏘카, 자율주행 데이터 사업 본격화…미래 먹거리 확보 속도",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612110108",
-     "t": "2026-12-11T18:42:00+09:00",
-     "by": "sentv.co.kr"
-    },
-    {
-     "title": "[단독] 카카오 자율주행 트럭, 내년 제주서 달린다",
-     "link": "https://www.hankyung.com/article/2026121150841",
-     "t": "2026-12-11T17:42:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   }

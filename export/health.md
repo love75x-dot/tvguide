@@ -1,23 +1,29 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-11 23:52 (한국 시간)
+갱신: 2026-12-12 00:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 54건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
-- **혈당** (질환·증상, 기사 23건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
+- **독감** (질환·증상, 기사 55건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
 - **치매** (질환·증상, 기사 19건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
 - **폐암** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은
 - **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은, 부작용
 - **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **커피** (식품·제철, 기사 9건) · 많이 다룬 방향: 효능, 부작용, 먹는 법, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **다이어트** (운동·생활, 기사 7건) · 많이 다룬 방향: 에 좋은
 - **감기** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
 - **고혈압** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
-- **다이어트** (운동·생활, 기사 5건) · 많이 다룬 방향: 에 좋은
 - **당뇨** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 - **관절염** (질환·증상, 기사 4건)
 - **염증** (질환·증상, 기사 4건)
 - **우유** (식품·제철, 기사 4건) · 많이 다룬 방향: 먹는 법
 
 ## 최근 24시간 건강 소식
+- [전라 Insight] "몸 만큼 중요한 정신건강, 지역이 함께 돌봐야" (jeollailbo.com) http://www.jeollailbo.com/news/articleView.html?idxno=819402
+- “전골에 사리 대신 ‘이 음식’ 넣었더니?”…혈당 부담 덜고 단백질까... (kormedi.com) https://kormedi.com/?p=2923294
+- “오래 못 산다”는 말에 다이어트 결심… 40대 남성이 10kg 뺀 방법 ‘두... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101823.html
+- '아침 최저 -5도'·일요일 또 비 소식…겨울철, 체온 높이는 '이 음식 ' 건... (dailian.co.kr) https://www.dailian.co.kr/news/view/1726511/?sc=Naver
+- "3㎏ 감량부터 복근까지"…'43세' 이현이의 현실 다이어트 비법 (newsis.com) https://www.newsis.com/view/NISX20261207_0003897952
+- 독감 입원환자 1,738명…지난겨울 유행 정점의 2배 넘어 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631182
 - 요리에 서툰 사람이 직접 밥 해 먹었더니…치매 위험 67% 낮았다 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60674
 - 48세 정가은, 여전한 8등신 늘씬 몸매…비결은 ‘이 운동 ’? (kormedi.com) https://kormedi.com/?p=2921876
 - “치매 위험 83%까지 낮췄다”…‘비만 주사’ 맞았다가 뜻밖의 효과 [헬... (seoul.co.kr) https://www.seoul.co.kr/news/life/health-news/2026/12/10/20261210500204?wlog_tag3=naver
@@ -42,9 +48,3 @@
 - 건강 챙기려 먹었다가 간 손상?...식약처 "국내 보고 없어" (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110155&t=NN
 - 신고자와 주변인까지 말려 죽이는 보복소송: 흥사단 투명사회 운동 본부... (slownews.kr) https://slownews.kr/171031
 - “감기겠지 했는데, 젖도 잘 안 먹네”… 놓치지 말아야 할 아기 행동 3... (kormedi.com) https://kormedi.com/?p=2921745
-- [지금, 명의] “유방암, 암은 떼고 가슴은 살려…흉터까지 최소화” (sedaily.com) https://www.sedaily.com/article/20125786?ref=naver
-- 독감 입원 7년만에 최다…“감염 초기부터 폐렴, 빠르게 중증화” (donga.com) https://www.donga.com/news/Society/article/all/20261211/135184736/1
-- [오늘의 식품리뷰] 빙그레·남양유업·정관장·샘표·오뚜기 (financialreview.co.kr) http://www.financialreview.co.kr/news/articleView.html?idxno=47086
-- [똑똑한유통] 동서식품 CCM 3회 연속 지정, 빙그레 바나나맛우유 복단지... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261211029312224
-- 김해시, 겨울철 호흡기 감염 대비 예방접종 대상·장소 안내 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187527
-- 늙으면 피도 늙는다⋯혈액암·심근경색 부르는 ‘혈액 변이’ 정체 (kormedi.com) https://kormedi.com/?p=2923005

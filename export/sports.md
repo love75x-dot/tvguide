@@ -1,11 +1,11 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-12 03:08 (한국 시간)
+갱신: 2026-12-12 04:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **안세영** (기타 종목, 기사 158건) · 많이 다룬 방향: 경기 결과
+- **안세영** (기타 종목, 기사 159건) · 많이 다룬 방향: 경기 결과
 - **K리그** (축구, 기사 63건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
 - **구자욱** (야구, 기사 61건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
-- **손흥민** (축구, 기사 58건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **이강인** (축구, 기사 37건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **손흥민** (축구, 기사 61건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **이강인** (축구, 기사 39건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
 - **김민재** (축구, 기사 27건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
 - **KBO** (야구, 기사 14건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
 - **KLPGA** (골프, 기사 13건) · 많이 다룬 방향: 경기 결과
@@ -19,9 +19,9 @@
 
 ## 지금 스포츠 이슈
 1. **안세영** (언론사 57곳)
+   - "믿을 수 있겠는가" 안세영 탈락에 전 세계가 놀랐다! BWF도 佛·中·日·... https://www.spotvnews.co.kr/news/articleView.html?idxno=1024866
    - '175주 세계 1위' 안세영의 충격 탈락…야마구치-천위페이 맞대결서도 ... https://www.xportsnews.com/article/2228201
    - 안세영 이 졌다… 57연승 마감 https://www.donga.com/news/Sports/article/all/20261212/135187306/2
-   - '충격 예선 탈락' 경악! '세계 최강자' 안세영 이 무너졌다, 또 중국 선수... https://www.mydaily.co.kr/page/view/2026121119393616408
 2. **충남아산** (언론사 26곳)
    - 변성환 전 수원 삼성 감독, 충남아산 사령탑으로 새출발…'눈물의 이별... https://www.xportsnews.com/article/2228256
    - 변성환 前 수원 삼성 감독, 충남아산 감독에 취임…“공격적인 축구로 ... https://sports.donga.com/sports/article/all/20261211/135187066/1
@@ -44,6 +44,14 @@
    - '톨렌티노 21점·안영준 부상 복귀 맹활약' 서울 SK, 부산 KCC 꺾고 단독... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436607
 
 ## 최근 24시간 스포츠 소식
+- 팬도 울고 선수도 운 308억의 선택… 프로야구 에 '절대'란 없다 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60638
+- '맨유 이적' 현실화 초대박! 강등 위기 속 구원자… 손흥민 과 함께한 '유... (sportschosun.com) https://www.sportschosun.com/football/2026-12-11/202612110100070580005459
+- '치마가 올라가도 유니폼 마음에 들어' 묵살하더니…또 선수들 반발 속... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024859
+- ‘한국축구 자존심’ 이강인 과 맞대결 후 감탄한 日 국가대표 MF “볼 다... (goal.com) https://www.goal.com/kr/뉴스/a/bltc221e85c8c150da3
+- [오피셜] 결국 ‘공식발표’ 손흥민 과 ‘11년 인연’ 마침표, 토트넘 레... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612120332003?pt=nv
+- "믿을 수 있겠는가" 안세영 탈락에 전 세계가 놀랐다! BWF도 佛·中·日·... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024866
+- " 손흥민 ? 그런 스타 없는 팀이 훨씬 강하다" 충격 평가 등장…"LAFC 축구... (xportsnews.com) https://www.xportsnews.com/article/2228140
+- 이강인 "그렇게 생각 안 해" 공식 발언, "거리가 멀다"던 시메오네 감독... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121118494777499
 - '175주 세계 1위' 안세영의 충격 탈락…야마구치-천위페이 맞대결서도 ... (xportsnews.com) https://www.xportsnews.com/article/2228201
 - MLS 올해의 감독은 뭔가 다르다..." 손흥민 ? 축구는 팀 스포츠..물론 함께... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700508
 - "이적료? 1억 유로 내놔!"…노르웨이 MF 대체 누구길래? 아스널 제대로... (xportsnews.com) https://www.xportsnews.com/article/2228270
@@ -66,11 +74,3 @@
 - 제2의 손흥민 은 양민혁 아닌 윌리엄스 바넷이었다...데 제르비 "팬들과... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700506
 - [오피셜] 깜짝 '공식발표', 이강인 독박축구 또 터지나…7골 5AS 바에나 ... (xportsnews.com) https://www.xportsnews.com/article/2228307
 - 클럽 챔피언도 시도 대표도 보령으로... 셔틀콕 시즌 마지막 승부, 보령... (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326586
-- "엉덩이로 커리어 쌓아" 비키니 사진 비난받은 19세 女 챔피언 소신 밝... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024844
-- '김혜성 옛 경쟁자' 올스타 출신 내야수가 이런 평가를? '직장 폐쇄' MLB... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553778552
-- [그랑프리 파이널] 연기 펼치는 푸르니에 보드리-시제론 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779848
-- ‘쇼팽남’ 이미지 넘어…독일·러시아 음악으로 영토 확장 (joongang.co.kr) https://www.joongang.co.kr/article/25486886
-- ‘해결사’ 양현준 (chosun.com) https://www.chosun.com/sports/world-football/2026/12/12/DCIKZZCSYVEJBENRC6BCV4GZUA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- ‘무적’ 안세영 도 사람이었다 (chosun.com) https://www.chosun.com/sports/sports_general/2026/12/12/V45QXO2N55GR5EXCDCP7WDAICY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- '이럴 수가' 안세영 시즌 두 번째 패배→뜨거운 눈물…의미심장 '여제'... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121117564797575
-- 중국 5-0 대파한 '스페인 U-17 에이스' 툰카라 포부 대단하다..."바르셀로... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700505

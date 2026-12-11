@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-12 03:08 (한국 시간)
+갱신: 2026-12-12 04:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 56건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
@@ -9,8 +9,8 @@
 - **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **커피** (식품·제철, 기사 9건) · 많이 다룬 방향: 효능, 부작용, 먹는 법, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
 - **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 에 좋은
-- **감기** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 - **고혈압** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
 - **당뇨** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 - **관절염** (질환·증상, 기사 4건)
@@ -18,6 +18,9 @@
 - **우유** (식품·제철, 기사 4건) · 많이 다룬 방향: 먹는 법
 
 ## 최근 24시간 건강 소식
+- “집에서 근육 키우는 6가지 방법”…김병곤 박사의 운동 처방 (nongmin.com) https://www.nongmin.com/article/20261210500394
+- 열흘째 콧물 훌쩍 김대리, 감기 약 안 먹냐 구박했는데…이럴수가! [김효... (dailian.co.kr) https://www.dailian.co.kr/news/view/1725612/?sc=Naver
+- “살찐 것도 아닌데 배만 볼록”… 건강 에 좋다고 챙겨 먹은 ‘이것’ 때... (sedaily.com) https://www.sedaily.com/article/20125865?ref=naver
 - 살 빼려면 술부터 줄여라?…안보현이 밝힌 다이어트 습관 (newsis.com) https://www.newsis.com/view/NISX20261209_0003902052
 - “췌장암 진단 후 3개월 만 사망”… 처음 겪은 증상, 뭔지 봤더니? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101386.html
 - “몸에 발암물질 쌓일라”… 화학과 교수가 경고한 ‘해산물’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101315.html
@@ -45,6 +48,3 @@
 - [메디컬 인사이트 166회] '협심증'의 증상과 최신 치료법 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612112040016810
 - 체중감량 후 얼굴 변화…볼륨 채우는 것만이 능사 아냐 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=102816
 - '스타틴' 부작용, 어디까지 확인됐나… 66개 항목 분석해보니 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71229
-- 인천시교육청, '2026 인천교육정책 연구 콘퍼런스' 개최 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779715
-- “뜻밖의 콜레스테롤 개선 효과”… 운동 후 ‘사우나’ 하면 좋아 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102396.html
-- 기운 없을 때 찾는 '누룽지삼계탕'… 미처 몰랐던 건강 효과 3가지 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71250

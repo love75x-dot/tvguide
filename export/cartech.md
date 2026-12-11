@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-12 03:08 (한국 시간)
+갱신: 2026-12-12 04:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **현대차그룹** (언론사 67곳)
    - 현대차그룹, 2030년까지 8.5조원 투입… 협력사 미래차 전환 지원 https://it.chosun.com/news/articleView.html?idxno=3000000003226
@@ -74,12 +74,13 @@
    - AWS, 기업의 업무 맥락까지 이해하는 AI 에이전트…‘AWS 컨텍스트’ 정... https://www.venturesquare.net/1136610/
    - 네이버 AI 에이전트 '버드', 이르면 내주 출시 …추천부터 구매·예약까지 https://www.ebn.co.kr/news/articleView.html?idxno=1734448
    - 네이버, AI 에이전트 ‘버드’ 막바지 사내 테스트 http://www.newstomato.com/ReadNews.aspx?no=1323922&inflow=N
-6. **게임** (언론사 19곳)
-   - 롭 넬슨 “개발팀에 충분한 시간·공간·자원 필요”…GTA6 올해의 게임 ... https://www.wikitree.co.kr/articles/1182578
-   - '그랑블루 판타지'와 '우마무스메'에 이어… 사이 게임 스 신작 RPG '로스트... https://www.gamechosun.co.kr/webzine/article/view.php?no=228919
-   - 좀비 생존 게임 '낙원', 2027년 3월 글로벌 베타 테스트…TGA서 신규 트레... https://www.sportschosun.com/entertainment/2026-12-11/202612110100071510005519
+6. **반도체** (언론사 18곳)
+   - '합종연횡' 나선 K-방산…AI·무인체계· 반도체 동맹 가속 https://www.greened.kr/news/articleView.html?idxno=357223
+   - 두산 오너 5세 박상수·박상우 나란히 상무 승진… 반도체 ·미래사업 담... https://www.gukjenews.com/news/articleView.html?idxno=3779826
+   - 405점이면 수도권 의대 노려볼만…‘잘나가는 반도체 학과’ 합격선 무려 https://www.mk.co.kr/article/12232405
 
 ## 최근 자동차·오토바이 소식
+- 월급보다 물가가 더 올랐다…미국 소비자 연말 생활비 부담 가중 (koreadaily.com) https://www.koreadaily.com/article/20261211110341724
 - 신상진 성남시장, TV조선 경영대상 스마트도시 분야 수상…AI· 자율주행 ... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779891
 - 속초 조양동 도로서 택시와 오토바이 충돌…운전자 강릉아산 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779886
 - 로봇이 잡초 제거, 트랙터는 자율주행 … AI, 논밭 갈아엎다 (donga.com) https://www.donga.com/news/Economy/article/all/20261211/135186131/2
@@ -99,9 +100,11 @@
 - "한국 車, 中부품 세탁해 美서 돈 벌어"… 美무역대표 '표적 관세' 정조... (fnnews.com) https://www.fnnews.com/news/202612112319384115
 - [시사천국] '거짓말'과 '개소리'는 어떻게 다른가…문학이 써내려간 인... (cpbc.co.kr) https://news.cpbc.co.kr/article/1177652?division=NAVER
 - “회장 눈밖에 나 지하주차장 근무” “툭하면 폭언”…쏟아지는 ‘이... (hani.co.kr) https://www.hani.co.kr/arti/society/labor/1291688.html
-- ‘이해욱 갑질’ 제보 46건…“지하주차장 책상 놓고 근무” “개XX야” (hani.co.kr) https://www.hani.co.kr/arti/society/labor/1291688.html
 
 ## 최근 IT 소식
+- 샤오미 18, 256GB는 1,000위안 1TB는 2,200위안 인상…메모리값 4배 뛴 탓 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182593
+- 말로 들리지 않는 그래프 수치, 화면해설이 전하는 정보 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=420498
+- 홍대에 모습을 드러낼 탐정들? 엘리멘타 '실버 팰리스' 필오프 이벤트에... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=228944
 - 뉴섬, AI 긴급 정지 계획 마련 지시했지만…모델을 끌 권한은 아직 캘리... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182591
 - 해리 왕자·마크롱·빌 게이츠 등 개인정보 노출 의혹…英내무부 조사 ... (news1.kr) https://www.news1.kr/world/europe/6384603
 - 샤오미 AI 글래스 프로, 코받침 카메라로 시선 읽고 홍채로 결제…2,799위... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182589
@@ -119,6 +122,3 @@
 - 샤오미 워치 6, 배터리 1,200mAh로 29% 키우고도 무게는 9g 줄였다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182585
 - 서울대 의대 413~414점…정시 합격선 8~10점 낮아질 듯 (joongang.co.kr) https://www.joongang.co.kr/article/25486891
 - 빌 게이츠 "AI 보안 위협, 공포마케팅 아냐…매주 발생할 것" (newsis.com) https://www.newsis.com/view/NISX20261212_0003906192
-- '합종연횡' 나선 K-방산…AI·무인체계· 반도체 동맹 가속 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=357223
-- ‘AI 부채 공포’에 코스피 5% 급락… 외국인 2.7조 팔아치워 (chosun.com) https://www.chosun.com/economy/stock-finance/2026/12/12/INWDM4DWGBFTVEXBAU6UEJVMAE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- AI칩 밀반출 막으려… 엔비디아, 판매 대신 임대 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/12/R4RUZRAL4JHSZH7LI2TTHFAQRE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news

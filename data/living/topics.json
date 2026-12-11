@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:08:33.158000+09:00",
+ "updated": "2026-12-12T04:10:51.732029+09:00",
  "topics": [
   {
    "name": "김장",
@@ -47,7 +47,7 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 50,
+   "count": 51,
    "angles": [
     "추천",
     "주의",
@@ -55,6 +55,12 @@
     "절약"
    ],
    "items": [
+    {
+     "title": "겨울철 찬 공기와 난방 이 피부를 건조하게 하는 이유",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=420502",
+     "t": "2026-12-12T03:40:00+09:00",
+     "by": "vegannews.co.kr"
+    },
     {
      "title": "등유·LPG 난방 가구 14만7000원 추가 지원…에너지바우처 신청 마감은?",
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=634629",
@@ -78,12 +84,6 @@
      "link": "https://www.tjb.co.kr/news05/bodo/view/id/107194",
      "t": "2026-12-11T20:42:00+09:00",
      "by": "tjb.co.kr"
-    },
-    {
-     "title": "[리포트]버려지던 온실 열로 난방 을⋯ 난방 비 부담 '뚝'",
-     "link": "https://tjmbc.co.kr/NewsArticle/878507",
-     "t": "2026-12-11T20:40:00+09:00",
-     "by": "tjmbc.co.kr"
     }
    ]
   },
@@ -640,6 +640,28 @@
    ]
   },
   {
+   "name": "생활비",
+   "kind": "생활비·절약",
+   "count": 2,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "월급보다 물가가 더 올랐다…미국 소비자 연말 생활비 부담 가중",
+     "link": "https://www.koreadaily.com/article/20261211110341724",
+     "t": "2026-12-12T04:04:00+09:00",
+     "by": "koreadaily.com"
+    },
+    {
+     "title": "난방비 줄이고 전기 료 낮춘다…제천시, 에너지 소외지역 생활비 절감 대...",
+     "link": "https://www.joongdo.co.kr/web/view.php?key=20261209010003031",
+     "t": "2026-12-09T11:44:00+09:00",
+     "by": "joongdo.co.kr"
+    }
+   ]
+  },
+  {
    "name": "생활용품",
    "kind": "주방·생활용품",
    "count": 2,
@@ -745,22 +767,6 @@
      "link": "https://www.wikitree.co.kr/articles/1181556",
      "t": "2026-12-09T07:12:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "생활비",
-   "kind": "생활비·절약",
-   "count": 1,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "난방비 줄이고 전기 료 낮춘다…제천시, 에너지 소외지역 생활비 절감 대...",
-     "link": "https://www.joongdo.co.kr/web/view.php?key=20261209010003031",
-     "t": "2026-12-09T11:44:00+09:00",
-     "by": "joongdo.co.kr"
     }
    ]
   },

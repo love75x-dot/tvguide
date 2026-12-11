@@ -1,16 +1,16 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-11 22:08 (한국 시간)
+갱신: 2026-12-11 23:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 315건) · 많이 다룬 방향: 주의, 방법, 추천, 절약
+- **김장** (계절 살림, 기사 314건) · 많이 다룬 방향: 주의, 방법, 추천, 절약
 - **난방** (계절 살림, 기사 50건) · 많이 다룬 방향: 추천, 절약, 주의, 방법
-- **곰팡이** (청소·세탁, 기사 23건) · 많이 다룬 방향: 주의
+- **곰팡이** (청소·세탁, 기사 22건) · 많이 다룬 방향: 주의
 - **보일러** (계절 살림, 기사 18건)
 - **가습기** (계절 살림, 기사 14건)
 - **동파** (계절 살림, 기사 14건)
 - **전기요금** (생활비·절약, 기사 13건) · 많이 다룬 방향: 절약
 - **조명** (인테리어·가구, 기사 13건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 8건) · 많이 다룬 방향: 절약
-- **절약** (생활비·절약, 기사 8건) · 많이 다룬 방향: 절약
+- **절약** (생활비·절약, 기사 7건) · 많이 다룬 방향: 절약
 - **트리** (인테리어·가구, 기사 6건) · 많이 다룬 방향: 추천
 - **인테리어** (인테리어·가구, 기사 5건)
 - **수납** (정리·수납, 기사 4건)
@@ -33,6 +33,10 @@
 - 할인행사: 블프, 십일절, 코세페, 쓱데이
 
 ## 최근 리빙 소식
+- 부평구, 성촌의 집에 17kW 태양광 설비 설치 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779766
+- 플라이빗, 전 임직원 AML 교육 … 가상자산 자금 세탁 대응 역량 강화 (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=93670
+- 농협자산관리회사, 금호농협에 겨울철 난방 용품 전달 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093960
+- 군위 농산물·대구 소비자 정성 한데… 김장 김치 200통 나눔 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093959
 - 영천시, 신재생에너지 설비 1082곳 보급…경북 에너지대상 최우수상 수... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2503708
 - 윤경희 청송군수 "군민 안전 최우선"…생활안전 인프라 확충 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779530
 - ' 가습기 살균제' SK케미칼·애경산업 전 대표, 파기환송심서 무죄 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=326224
@@ -49,7 +53,3 @@
 - '사랑의 김장 나눔' 광주국세청 봉사·기부 훈훈 (newsis.com) https://www.newsis.com/view/NISX20261211_0003906028
 - 영천시, 노인일자리·에너지 분야 연이은 수상…행정 역량 입증 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121119053658429
 - 전주농협, 따뜻한 겨울나기 이웃사랑 김장 축제…소외이웃에 온정 전해 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=333619
-- " 김장 후 김치 통에 꽉 채워 넣었다면 당장 덜어내세요" (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779695
-- "저녁까지 축축한 겨울 빨래 살리는 실내 건조 수칙 총정리" (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779693
-- 영천시, 2026 경상북도 에너지대상 공공부문 최우수 등극 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=892866
-- 제주예총, '2026 김장 김치 나눔 행사' 개최…소외이웃에 온정 전달 (headlinejeju.co.kr) https://www.headlinejeju.co.kr/news/articleView.html?idxno=603731

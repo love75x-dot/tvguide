@@ -106,11 +106,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 48
-   },
+   "now": {},
    "count": 4,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c3",
@@ -192,7 +190,7 @@
     }
    ],
    "first": "00:08",
-   "last": "22:08",
+   "last": "23:08",
    "best": 2,
    "hours": [
     "00:08",
@@ -218,14 +216,15 @@
     "19:08",
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 35
+    "nate_int": 46
    },
    "count": 10,
    "inrank": true
@@ -535,7 +534,7 @@
     }
    ],
    "first": "00:08",
-   "last": "22:08",
+   "last": "23:08",
    "best": 4,
    "hours": [
     "00:08",
@@ -561,15 +560,16 @@
     "19:08",
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 26
+    "nate_pop": 21,
+    "nate_int": 30
    },
    "count": 7,
    "inrank": true
@@ -655,12 +655,14 @@
    "titles": [
     "남자들 다 눈 감아…에스파 카리나, 난리날 만한 큐트 섹시 산타걸",
     "\"남자들 다 눈 감아\" '950만뷰' 산타 카리나 또 떴다…이번엔 리본 달고 '...",
-    "'산타 카리나' 남자 버전 나왔다…최산, 입으로 '리본 풀기'에 반응 폭발"
+    "'산타 카리나' 남자 버전 나왔다…최산, 입으로 '리본 풀기'에 반응 폭발",
+    "\"나는 이걸 입어버려\" 권성준, 이순채 다음은 산타 카리나?…직접 패러디 ..."
    ],
    "links": [
     "https://news.nate.com/view/20261210n19677",
     "https://news.nate.com/view/20261210n21328",
-    "https://news.nate.com/view/20261210n18178"
+    "https://news.nate.com/view/20261210n18178",
+    "https://news.nate.com/view/20261211n30692"
    ],
    "articles": [
     {
@@ -677,10 +679,15 @@
      "title": "'산타 카리나' 남자 버전 나왔다…최산, 입으로 '리본 풀기'에 반응 폭발",
      "link": "https://news.nate.com/view/20261210n18178",
      "media": "스포츠조선"
+    },
+    {
+     "title": "\"나는 이걸 입어버려\" 권성준, 이순채 다음은 산타 카리나?…직접 패러디 ...",
+     "link": "https://news.nate.com/view/20261211n30692",
+     "media": "스포츠서울"
     }
    ],
    "first": "00:08",
-   "last": "13:10",
+   "last": "23:08",
    "best": 13,
    "hours": [
     "00:08",
@@ -695,15 +702,19 @@
     "09:00",
     "09:10",
     "10:10",
-    "13:10"
+    "13:10",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
-   "now": {},
-   "count": 3,
-   "inrank": false
+   "now": {
+    "nate_pop": 29,
+    "nate_int": 37
+   },
+   "count": 4,
+   "inrank": true
   },
   {
    "id": "c13",
@@ -1202,7 +1213,7 @@
     }
    ],
    "first": "00:08",
-   "last": "22:08",
+   "last": "23:08",
    "best": 1,
    "hours": [
     "00:08",
@@ -1228,14 +1239,15 @@
     "19:08",
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 28
+    "nate_int": 35
    },
    "count": 5,
    "inrank": true
@@ -1702,7 +1714,7 @@
     }
    ],
    "first": "00:08",
-   "last": "22:08",
+   "last": "23:08",
    "best": 1,
    "hours": [
     "00:08",
@@ -1725,15 +1737,16 @@
     "19:08",
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 12
+    "nate_pop": 23,
+    "nate_int": 15
    },
    "count": 7,
    "inrank": true
@@ -2061,11 +2074,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 49
-   },
+   "now": {},
    "count": 11,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c43",
@@ -2221,7 +2232,7 @@
     }
    ],
    "first": "07:10",
-   "last": "22:08",
+   "last": "23:08",
    "best": 1,
    "hours": [
     "07:10",
@@ -2240,15 +2251,15 @@
     "19:08",
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 29,
-    "nate_int": 27
+    "nate_int": 33
    },
    "count": 4,
    "inrank": true
@@ -2270,7 +2281,7 @@
     }
    ],
    "first": "07:10",
-   "last": "22:08",
+   "last": "23:08",
    "best": 1,
    "hours": [
     "07:10",
@@ -2289,14 +2300,15 @@
     "19:08",
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 29
+    "nate_int": 34
    },
    "count": 1,
    "inrank": true
@@ -2653,7 +2665,7 @@
     }
    ],
    "first": "08:08",
-   "last": "22:08",
+   "last": "23:08",
    "best": 24,
    "hours": [
     "08:08",
@@ -2670,14 +2682,15 @@
     "19:08",
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 30
+    "nate_int": 24
    },
    "count": 3,
    "inrank": true
@@ -2997,7 +3010,7 @@
     }
    ],
    "first": "10:10",
-   "last": "22:08",
+   "last": "23:08",
    "best": 1,
    "hours": [
     "10:10",
@@ -3012,7 +3025,8 @@
     "19:08",
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
@@ -3020,7 +3034,7 @@
    ],
    "now": {
     "nate_pop": 30,
-    "nate_int": 25
+    "nate_int": 32
    },
    "count": 2,
    "inrank": true
@@ -3075,7 +3089,7 @@
     }
    ],
    "first": "11:10",
-   "last": "22:08",
+   "last": "23:08",
    "best": 1,
    "hours": [
     "11:10",
@@ -3089,15 +3103,16 @@
     "19:08",
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 21
+    "nate_pop": 13,
+    "nate_int": 17
    },
    "count": 1,
    "inrank": true
@@ -3450,7 +3465,7 @@
     }
    ],
    "first": "13:10",
-   "last": "22:08",
+   "last": "23:08",
    "best": 2,
    "hours": [
     "13:10",
@@ -3462,14 +3477,15 @@
     "19:08",
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 39
+    "nate_int": 44
    },
    "count": 1,
    "inrank": true
@@ -3505,7 +3521,7 @@
     }
    ],
    "first": "13:10",
-   "last": "22:08",
+   "last": "23:08",
    "best": 4,
    "hours": [
     "13:10",
@@ -3517,14 +3533,15 @@
     "19:08",
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 17,
+    "nate_pop": 14,
     "nate_int": 10
    },
    "count": 3,
@@ -3591,7 +3608,7 @@
     }
    ],
    "first": "13:10",
-   "last": "22:08",
+   "last": "23:08",
    "best": 1,
    "hours": [
     "13:10",
@@ -3603,15 +3620,16 @@
     "19:08",
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 2
+    "nate_pop": 10,
+    "nate_int": 3
    },
    "count": 3,
    "inrank": true
@@ -3732,7 +3750,7 @@
     }
    ],
    "first": "13:10",
-   "last": "22:08",
+   "last": "23:08",
    "best": 5,
    "hours": [
     "13:10",
@@ -3744,7 +3762,8 @@
     "19:08",
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
@@ -3752,7 +3771,7 @@
    ],
    "now": {
     "nate_pop": 26,
-    "nate_int": 36
+    "nate_int": 42
    },
    "count": 1,
    "inrank": true
@@ -3781,7 +3800,7 @@
     }
    ],
    "first": "14:08",
-   "last": "22:08",
+   "last": "23:08",
    "best": 1,
    "hours": [
     "14:08",
@@ -3792,15 +3811,16 @@
     "19:08",
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 13
+    "nate_pop": 18,
+    "nate_int": 14
    },
    "count": 2,
    "inrank": true
@@ -3964,7 +3984,7 @@
     }
    ],
    "first": "15:08",
-   "last": "22:08",
+   "last": "23:08",
    "best": 1,
    "hours": [
     "15:08",
@@ -3974,7 +3994,8 @@
     "19:08",
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
@@ -3982,7 +4003,7 @@
    ],
    "now": {
     "nate_pop": 5,
-    "nate_int": 7
+    "nate_int": 6
    },
    "count": 2,
    "inrank": true
@@ -4018,7 +4039,7 @@
     }
    ],
    "first": "15:08",
-   "last": "22:08",
+   "last": "23:08",
    "best": 3,
    "hours": [
     "15:08",
@@ -4028,14 +4049,16 @@
     "19:08",
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 24
+    "nate_pop": 28,
+    "nate_int": 28
    },
    "count": 3,
    "inrank": true
@@ -4092,7 +4115,7 @@
     }
    ],
    "first": "15:08",
-   "last": "22:08",
+   "last": "23:08",
    "best": 9,
    "hours": [
     "15:08",
@@ -4102,15 +4125,16 @@
     "19:08",
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 28,
-    "nate_int": 22
+    "nate_pop": 27,
+    "nate_int": 21
    },
    "count": 1,
    "inrank": true
@@ -4164,7 +4188,7 @@
     }
    ],
    "first": "15:08",
-   "last": "22:08",
+   "last": "23:08",
    "best": 17,
    "hours": [
     "15:08",
@@ -4174,14 +4198,15 @@
     "19:08",
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 40
+    "nate_int": 43
    },
    "count": 1,
    "inrank": true
@@ -4373,7 +4398,7 @@
     }
    ],
    "first": "17:08",
-   "last": "22:08",
+   "last": "23:08",
    "best": 2,
    "hours": [
     "17:08",
@@ -4381,15 +4406,16 @@
     "19:08",
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 20
+    "nate_pop": 24,
+    "nate_int": 29
    },
    "count": 1,
    "inrank": true
@@ -4425,11 +4451,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 38
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c105",
@@ -4513,7 +4537,7 @@
     }
    ],
    "first": "17:08",
-   "last": "22:08",
+   "last": "23:08",
    "best": 22,
    "hours": [
     "17:08",
@@ -4521,14 +4545,15 @@
     "19:08",
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 33
+    "nate_int": 40
    },
    "count": 1,
    "inrank": true
@@ -4550,22 +4575,22 @@
     }
    ],
    "first": "18:10",
-   "last": "22:08",
+   "last": "23:08",
    "best": 2,
    "hours": [
     "18:10",
     "19:08",
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 19,
-    "nate_int": 19
+    "nate_int": 39
    },
    "count": 1,
    "inrank": true
@@ -4587,14 +4612,15 @@
     }
    ],
    "first": "18:10",
-   "last": "22:08",
+   "last": "23:08",
    "best": 3,
    "hours": [
     "18:10",
     "19:08",
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
@@ -4602,7 +4628,7 @@
    ],
    "now": {
     "nate_pop": 15,
-    "nate_int": 16
+    "nate_int": 18
    },
    "count": 1,
    "inrank": true
@@ -4624,22 +4650,23 @@
     }
    ],
    "first": "18:10",
-   "last": "22:08",
+   "last": "23:08",
    "best": 4,
    "hours": [
     "18:10",
     "19:08",
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 16,
-    "nate_int": 17
+    "nate_pop": 17,
+    "nate_int": 19
    },
    "count": 1,
    "inrank": true
@@ -4673,11 +4700,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 50
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c112",
@@ -4696,13 +4721,14 @@
     }
    ],
    "first": "19:08",
-   "last": "22:08",
+   "last": "23:08",
    "best": 1,
    "hours": [
     "19:08",
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
@@ -4710,7 +4736,7 @@
    ],
    "now": {
     "nate_pop": 2,
-    "nate_int": 3
+    "nate_int": 2
    },
    "count": 1,
    "inrank": true
@@ -4732,21 +4758,22 @@
     }
    ],
    "first": "19:08",
-   "last": "22:08",
+   "last": "23:08",
    "best": 4,
    "hours": [
     "19:08",
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 6,
-    "nate_int": 6
+    "nate_pop": 7,
+    "nate_int": 5
    },
    "count": 1,
    "inrank": true
@@ -4780,11 +4807,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 37
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c115",
@@ -4803,20 +4828,21 @@
     }
    ],
    "first": "20:10",
-   "last": "22:08",
+   "last": "23:08",
    "best": 3,
    "hours": [
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
-    "nate_int": 8
+    "nate_pop": 20,
+    "nate_int": 20
    },
    "count": 1,
    "inrank": true
@@ -4849,11 +4875,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 41
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c117",
@@ -4872,20 +4896,20 @@
     }
    ],
    "first": "20:10",
-   "last": "22:08",
+   "last": "23:08",
    "best": 6,
    "hours": [
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 25,
-    "nate_int": 31
+    "nate_int": 38
    },
    "count": 1,
    "inrank": true
@@ -4907,20 +4931,20 @@
     }
    ],
    "first": "20:10",
-   "last": "22:08",
+   "last": "23:08",
    "best": 15,
    "hours": [
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 24,
-    "nate_int": 18
+    "nate_int": 22
    },
    "count": 1,
    "inrank": true
@@ -4942,20 +4966,21 @@
     }
    ],
    "first": "20:10",
-   "last": "22:08",
+   "last": "23:08",
    "best": 19,
    "hours": [
     "20:10",
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 32
+    "nate_pop": 19,
+    "nate_int": 36
    },
    "count": 1,
    "inrank": true
@@ -5001,24 +5026,32 @@
    "id": "c121",
    "title": "\"조커 같아\"·\"실 리프팅 부작용\" 황정음, 180도 달라진 얼굴…어떤가 ...",
    "titles": [
-    "\"조커 같아\"·\"실 리프팅 부작용\" 황정음, 180도 달라진 얼굴…어떤가 ..."
+    "\"조커 같아\"·\"실 리프팅 부작용\" 황정음, 180도 달라진 얼굴…어떤가 ...",
+    "\"비 오면 얼굴 시려\" 황광희, 성형 부작용 토로"
    ],
    "links": [
-    "https://news.nate.com/view/20261211n25679"
+    "https://news.nate.com/view/20261211n25679",
+    "https://news.nate.com/view/20261211n30426"
    ],
    "articles": [
     {
      "title": "\"조커 같아\"·\"실 리프팅 부작용\" 황정음, 180도 달라진 얼굴…어떤가 ...",
      "link": "https://news.nate.com/view/20261211n25679",
      "media": "헤럴드뮤즈"
+    },
+    {
+     "title": "\"비 오면 얼굴 시려\" 황광희, 성형 부작용 토로",
+     "link": "https://news.nate.com/view/20261211n30426",
+     "media": "OSEN"
     }
    ],
    "first": "21:08",
-   "last": "22:08",
+   "last": "23:08",
    "best": 1,
    "hours": [
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
@@ -5028,7 +5061,7 @@
     "nate_pop": 1,
     "nate_int": 1
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -5048,11 +5081,12 @@
     }
    ],
    "first": "21:08",
-   "last": "22:08",
+   "last": "23:08",
    "best": 3,
    "hours": [
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
@@ -5060,7 +5094,7 @@
    ],
    "now": {
     "nate_pop": 3,
-    "nate_int": 5
+    "nate_int": 9
    },
    "count": 1,
    "inrank": true
@@ -5082,19 +5116,20 @@
     }
    ],
    "first": "21:08",
-   "last": "22:08",
+   "last": "23:08",
    "best": 7,
    "hours": [
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 7,
-    "nate_int": 11
+    "nate_pop": 9,
+    "nate_int": 13
    },
    "count": 1,
    "inrank": true
@@ -5116,17 +5151,18 @@
     }
    ],
    "first": "21:08",
-   "last": "22:08",
+   "last": "23:08",
    "best": 44,
    "hours": [
     "21:08",
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 45
+    "nate_int": 48
    },
    "count": 1,
    "inrank": true
@@ -5155,18 +5191,19 @@
     }
    ],
    "first": "22:08",
-   "last": "22:08",
+   "last": "23:08",
    "best": 4,
    "hours": [
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
-    "nate_int": 4
+    "nate_pop": 8,
+    "nate_int": 8
    },
    "count": 2,
    "inrank": true
@@ -5188,16 +5225,19 @@
     }
    ],
    "first": "22:08",
-   "last": "22:08",
+   "last": "23:08",
    "best": 9,
    "hours": [
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
-    "nate_pop"
+    "nate_pop",
+    "nate_int"
    ],
    "now": {
-    "nate_pop": 9
+    "nate_pop": 12,
+    "nate_int": 12
    },
    "count": 1,
    "inrank": true
@@ -5219,18 +5259,19 @@
     }
    ],
    "first": "22:08",
-   "last": "22:08",
+   "last": "23:08",
    "best": 10,
    "hours": [
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 23
+    "nate_pop": 16,
+    "nate_int": 16
    },
    "count": 1,
    "inrank": true
@@ -5252,16 +5293,18 @@
     }
    ],
    "first": "22:08",
-   "last": "22:08",
+   "last": "23:08",
    "best": 12,
    "hours": [
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
-    "nate_pop"
+    "nate_pop",
+    "nate_int"
    ],
    "now": {
-    "nate_pop": 12
+    "nate_int": 50
    },
    "count": 1,
    "inrank": true
@@ -5283,18 +5326,162 @@
     }
    ],
    "first": "22:08",
-   "last": "22:08",
+   "last": "23:08",
    "best": 27,
    "hours": [
-    "22:08"
+    "22:08",
+    "23:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 27,
-    "nate_int": 34
+    "nate_int": 31
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c130",
+   "title": "류효영, '싱글대디' 이태성과 만남에 가족 반대 있었다…결국 눈물 ...",
+   "titles": [
+    "류효영, '싱글대디' 이태성과 만남에 가족 반대 있었다…결국 눈물 ...",
+    "이태성은 전생에 나라를 구했나…♥류효영, 알고 보니 '미스춘향 진' 출신",
+    "'서울대 출신' 여배우, 사촌 동생 '정체' 깜짝…직업 알고 보니→\"이번 작..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261211n30985",
+    "https://news.nate.com/view/20261211n30966",
+    "https://news.nate.com/view/20261211n25527"
+   ],
+   "articles": [
+    {
+     "title": "류효영, '싱글대디' 이태성과 만남에 가족 반대 있었다…결국 눈물 ...",
+     "link": "https://news.nate.com/view/20261211n30985",
+     "media": "스타뉴스"
+    },
+    {
+     "title": "이태성은 전생에 나라를 구했나…♥류효영, 알고 보니 '미스춘향 진' 출신",
+     "link": "https://news.nate.com/view/20261211n30966",
+     "media": "OSEN"
+    },
+    {
+     "title": "'서울대 출신' 여배우, 사촌 동생 '정체' 깜짝…직업 알고 보니→\"이번 작...",
+     "link": "https://news.nate.com/view/20261211n25527",
+     "media": "MHN스포츠"
+    }
+   ],
+   "first": "23:08",
+   "last": "23:08",
+   "best": 4,
+   "hours": [
+    "23:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 4,
+    "nate_int": 7
+   },
+   "count": 3,
+   "inrank": true
+  },
+  {
+   "id": "c131",
+   "title": "황광희, 성형 후유증 이 정도였나…\"비 오면 얼굴 실리콘 위치 다 느껴져\" ...",
+   "titles": [
+    "황광희, 성형 후유증 이 정도였나…\"비 오면 얼굴 실리콘 위치 다 느껴져\" ..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261211n30902"
+   ],
+   "articles": [
+    {
+     "title": "황광희, 성형 후유증 이 정도였나…\"비 오면 얼굴 실리콘 위치 다 느껴져\" ...",
+     "link": "https://news.nate.com/view/20261211n30902",
+     "media": "엑스포츠뉴스"
+    }
+   ],
+   "first": "23:08",
+   "last": "23:08",
+   "best": 4,
+   "hours": [
+    "23:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 6,
+    "nate_int": 4
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c132",
+   "title": "'서울대 출신' 여배우, 사촌 동생 '정체' 깜짝…직업 알고 보니→\"이번 작...",
+   "titles": [
+    "'서울대 출신' 여배우, 사촌 동생 '정체' 깜짝…직업 알고 보니→\"이번 작..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261211n25527"
+   ],
+   "articles": [
+    {
+     "title": "'서울대 출신' 여배우, 사촌 동생 '정체' 깜짝…직업 알고 보니→\"이번 작...",
+     "link": "https://news.nate.com/view/20261211n25527",
+     "media": "MHN스포츠"
+    }
+   ],
+   "first": "23:08",
+   "last": "23:08",
+   "best": 11,
+   "hours": [
+    "23:08"
+   ],
+   "srcs": [
+    "nate_pop"
+   ],
+   "now": {
+    "nate_pop": 11
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c133",
+   "title": "곽튜브 신혼인데…\"아기 돌 전, 이혼율 높아\" 걱정 차단 [전현무계획4][별...",
+   "titles": [
+    "곽튜브 신혼인데…\"아기 돌 전, 이혼율 높아\" 걱정 차단 [전현무계획4][별..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261211n30779"
+   ],
+   "articles": [
+    {
+     "title": "곽튜브 신혼인데…\"아기 돌 전, 이혼율 높아\" 걱정 차단 [전현무계획4][별...",
+     "link": "https://news.nate.com/view/20261211n30779",
+     "media": "스타뉴스"
+    }
+   ],
+   "first": "23:08",
+   "last": "23:08",
+   "best": 25,
+   "hours": [
+    "23:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 25,
+    "nate_int": 27
    },
    "count": 1,
    "inrank": true
@@ -5492,9 +5679,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "23:08",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-11T22:08:26.484338+09:00",
+ "updated": "2026-12-11T23:08:32.014623+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

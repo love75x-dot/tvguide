@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:08:30.823383+09:00",
+ "updated": "2026-12-11T23:08:36.332287+09:00",
  "topics": [
   {
    "name": "독감",
@@ -88,14 +88,20 @@
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 17,
+   "count": 18,
    "angles": [
     "부작용",
     "먹는 법",
-    "에 좋은",
-    "효능"
+    "효능",
+    "에 좋은"
    ],
    "items": [
+    {
+     "title": "“치매 위험 83%까지 낮췄다”…‘비만 주사’ 맞았다가 뜻밖의 효과 [헬...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/10/20261210500204?wlog_tag3=naver",
+     "t": "2026-12-11T23:02:00+09:00",
+     "by": "seoul.co.kr"
+    },
     {
      "title": "'하루 4.5분'에 치매 위험 50% 뚝… 연구 로 밝혀진 비밀",
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71314",
@@ -119,12 +125,6 @@
      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551146",
      "t": "2026-12-11T05:52:00+09:00",
      "by": "kpanews.co.kr"
-    },
-    {
-     "title": "하루 2분, 짧고 강하게… 치매 위험 낮춘 ‘계단 오르기’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/10/2026121002729.html",
-     "t": "2026-12-10T23:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -254,7 +254,7 @@
   {
    "name": "커피",
    "kind": "식품·제철",
-   "count": 10,
+   "count": 9,
    "angles": [
     "효능",
     "부작용",
@@ -876,28 +876,6 @@
    ]
   },
   {
-   "name": "대상포진",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "악사손보, 통풍·대상포진·심뇌혈관 질환 보장…건강보험 특약 소개",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91150",
-     "t": "2026-12-09T15:12:00+09:00",
-     "by": "industrynews.co.kr"
-    },
-    {
-     "title": "신미정 화성특례시의회 의원, 대상포진 예방 접종 지원 대상 확대 촉구",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2028708",
-     "t": "2026-12-08T22:34:00+09:00",
-     "by": "m-i.kr"
-    }
-   ]
-  },
-  {
    "name": "대장암",
    "kind": "질환·증상",
    "count": 2,
@@ -976,6 +954,29 @@
      "link": "https://www.insight.co.kr/news/585499",
      "t": "2026-12-09T17:51:00+09:00",
      "by": "insight.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "변비",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "부작용",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "“변비 있으면 치매 위험 크다”… 서울대 교수가 말하는 ‘장 건강 중...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101126.html",
+     "t": "2026-12-11T11:40:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "케일의 놀라운 효능 4가지… \"변비 여성, 배변 횟수 10% 늘어\"",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71166",
+     "t": "2026-12-10T20:00:00+09:00",
+     "by": "hidoc.co.kr"
     }
    ]
   }

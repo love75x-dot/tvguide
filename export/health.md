@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-12 05:10 (한국 시간)
+갱신: 2026-12-12 06:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 56건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
@@ -13,11 +13,15 @@
 - **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 에 좋은
 - **고혈압** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
 - **당뇨** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
+- **걷기** (운동·생활, 기사 4건)
 - **관절염** (질환·증상, 기사 4건)
 - **염증** (질환·증상, 기사 4건)
-- **우유** (식품·제철, 기사 4건) · 많이 다룬 방향: 먹는 법
 
 ## 최근 24시간 건강 소식
+- 걷기·근력운동보다 ‘즐겁다’…중장년 우울 개선 1위 찍은 의외의 운... (segye.com) https://www.segye.com/newsView/20261207505794?OutUrl=naver
+- “살 덜 찌는 효과”… 내과 의사가 ‘라면에 꼭 넣으라’ 추천한 식품 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101396.html
+- 성형설에 “중안부 축소 운동 ” 해명한 이지아, 실제 얼굴 짧아질까? [헬... (seoul.co.kr) https://www.seoul.co.kr/news/life/health-news/2026/12/10/20261210500213?wlog_tag3=naver
+- 지뉴브, 항암제를 루게릭병 치료제로…신경 회복 단서 찾는다 (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336523
 - 땅콩버터 vs 아몬드버터, 뭐가 더 좋을까? “비타민·칼슘은 아몬드, 엽... (hani.co.kr) https://www.hani.co.kr/arti/international/international_general/1291690.html
 - 국대 경기력 치트키, ‘치아’ [건강한겨레] (hani.co.kr) https://www.hani.co.kr/arti/hanihealth/medical/1291691.html
 - '20kg 감량' 소유가 운동할 때 절대 안 마시는 음료…"이것만 바꿔도 효... (fnnews.com) https://www.fnnews.com/news/202612111924298717
@@ -44,7 +48,3 @@
 - 48세 정가은, 여전한 8등신 늘씬 몸매…비결은 ‘이 운동 ’? (kormedi.com) https://kormedi.com/?p=2921876
 - “치매 위험 83%까지 낮췄다”…‘비만 주사’ 맞았다가 뜻밖의 효과 [헬... (seoul.co.kr) https://www.seoul.co.kr/news/life/health-news/2026/12/10/20261210500204?wlog_tag3=naver
 - “뱃살 너무 많아” 건강 하려 살 뺐는데…되레 사망위험 높인다고? [헬... (sedaily.com) https://www.sedaily.com/article/20125857?ref=naver
-- 눈 뜨자마자 커피 마셔도 될까? 위 건강에 좋은 아침 습관 3가지 (kormedi.com) https://kormedi.com/?p=2921902
-- 60대엔 '근육'과 '사람' 챙겨야… 건강하게 나이 드는 비결은? [60+더 건... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71325
-- 국립암센터, 아시아 6개국 암생존자 국제심포지엄 개최 (medigatenews.com) https://www.medigatenews.com/news/3461328218
-- 독감 입원 환자 7년 만에 최다…고령층은 사망자 늘었다 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008889390&plink=ORI&cooper=NAVER

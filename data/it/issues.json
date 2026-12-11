@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-12T05:10:38.737144+09:00",
+ "updated": "2026-12-12T06:08:40.476401+09:00",
  "all": [
   {
    "name": "유출",
-   "count": 43,
+   "count": 42,
    "items": [
+    {
+     "title": "일상이 털린다…더 큰 공포는 ' 유출 정보 의 결합'",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905381",
+     "t": "2026-12-12T06:01:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "[기자수첩] 금융 정보 유출 와중에 AI 강국 외친 박상진 산업은행 회장",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893165",
+     "t": "2026-12-12T06:00:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
     {
      "title": "\"마크롱·올트먼·해리왕자·졸리…유명 인사 여권정보 유출\"(종합)",
      "link": "https://www.yna.co.kr/view/AKR20261211175151085?input=1195m",
@@ -22,18 +34,6 @@
      "link": "https://www.globale.co.kr/news/articleView.html?idxno=42205",
      "t": "2026-12-11T23:20:00+09:00",
      "by": "globale.co.kr"
-    },
-    {
-     "title": "마크롱·올트먼·해리 왕자·졸리…세계 유명 인사 여권 정보 유출 정황",
-     "link": "https://www.ikbc.co.kr/article/view/kbc202612110086",
-     "t": "2026-12-11T23:19:00+09:00",
-     "by": "ikbc.co.kr"
-    },
-    {
-     "title": "에어프레미아, 메타엠 이어 또 외주 뚫렸다···이름·전화 유출 가능성",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028892",
-     "t": "2026-12-11T23:12:00+09:00",
-     "by": "nbntv.co.kr"
     }
    ]
   },
@@ -41,6 +41,12 @@
    "name": "해킹",
    "count": 38,
    "items": [
+    {
+     "title": "해커만 좋은 일 시켰다…전세계 AI 해킹 5개월새 100배 늘었다는데",
+     "link": "https://www.mk.co.kr/article/12232446",
+     "t": "2026-12-12T06:10:00+09:00",
+     "by": "mk.co.kr"
+    },
     {
      "title": "“은행보다 고객 단말기에 더 큰 해킹 구멍… AI 사기 가능”",
      "link": "https://biz.chosun.com/stock/finance/2026/12/12/3LKDPLNHMVDBPHSATSWYSPHRGA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
@@ -64,31 +70,13 @@
      "link": "https://www.donga.com/news/Opinion/article/all/20261211/135187237/2",
      "t": "2026-12-11T23:13:00+09:00",
      "by": "donga.com"
-    },
-    {
-     "title": "기아샵 해킹 에 고객 90만 명 정보 노출…차량번호·계약 정보 까지 털렸다...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851311",
-     "t": "2026-12-11T22:12:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },
   {
-   "name": "보안",
-   "count": 25,
+   "name": "양자 보안",
+   "count": 13,
    "items": [
-    {
-     "title": "빌 게이츠 \"AI 보안 위협, 공포마케팅 아냐…매주 발생할 것\"",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906192",
-     "t": "2026-12-12T00:59:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "[동아시론/김승주]AI 해킹이 드러낸 한국 보안 의 민낯",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261211/135187237/2",
-     "t": "2026-12-11T23:13:00+09:00",
-     "by": "donga.com"
-    },
     {
      "title": "국가AI전략위, 양자 보안 전략 논의…“핵심기반시설 PQC 전환해야”",
      "link": "https://www.etnews.com/20261211000375",
@@ -96,16 +84,28 @@
      "by": "etnews.com"
     },
     {
-     "title": "개인정보 지키려면 이것부터…사이버보안 CEO가 꼽은 보안 수칙 6가지",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722161",
-     "t": "2026-12-11T21:00:00+09:00",
-     "by": "digitaltoday.co.kr"
+     "title": "정부, AI발 암호 위협 대응…국가 양자 보안 전략 재점검",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635572",
+     "t": "2026-12-11T18:12:00+09:00",
+     "by": "cbci.co.kr"
     },
     {
-     "title": "시스코 이메일 보안 장비 원격 코드 실행 취약점 경고…실제 공격에도 ...",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722196",
-     "t": "2026-12-11T20:42:00+09:00",
-     "by": "digitaltoday.co.kr"
+     "title": "국가AI전략위원회, 양자 보안 대응 가속…2031년 핵심 암호체계 전환 추...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851305",
+     "t": "2026-12-11T18:00:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "“AI가 암호체계 근간 흔든다”…정부, 양자 보안 전략 점검 나서",
+     "link": "https://www.mk.co.kr/article/12232215",
+     "t": "2026-12-11T17:34:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "AI가 기존 암호체계까지 위협…국가AI전략위 양자 보안 전략 점검",
+     "link": "https://www.kmib.co.kr/article/20261211500427",
+     "t": "2026-12-11T17:27:00+09:00",
+     "by": "kmib.co.kr"
     }
    ]
   },
@@ -146,45 +146,15 @@
    ]
   },
   {
-   "name": "에이전트",
-   "count": 18,
-   "items": [
-    {
-     "title": "AWS, 기업의 업무 맥락까지 이해하는 AI 에이전트…‘AWS 컨텍스트’ 정...",
-     "link": "https://www.venturesquare.net/1136610/",
-     "t": "2026-12-11T21:55:00+09:00",
-     "by": "venturesquare.net"
-    },
-    {
-     "title": "네이버 AI 에이전트 '버드', 이르면 내주 출시 …추천부터 구매·예약까지",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734448",
-     "t": "2026-12-11T19:54:00+09:00",
-     "by": "ebn.co.kr"
-    },
-    {
-     "title": "네이버, AI 에이전트 ‘버드’ 막바지 사내 테스트",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323922&inflow=N",
-     "t": "2026-12-11T18:36:00+09:00",
-     "by": "newstomato.com"
-    },
-    {
-     "title": "메타 ‘뮤즈’ 국내 상륙 첫날 40만명 설치… AI 에이전트 경쟁 가열",
-     "link": "https://www.ddaily.co.kr/page/view/2026121118022081422",
-     "t": "2026-12-11T18:03:00+09:00",
-     "by": "ddaily.co.kr"
-    },
-    {
-     "title": "네이버, AI 에이전트 '버드' 연내 출시 …피클·뮤즈와 경쟁",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722186",
-     "t": "2026-12-11T17:50:00+09:00",
-     "by": "digitaltoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "여권 정보",
-   "count": 10,
+   "count": 11,
    "items": [
+    {
+     "title": "게이츠·올트먼·졸리 여권 정보 뚫렸다…해외 6개국 출입국 시스템 결...",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449271",
+     "t": "2026-12-12T05:46:00+09:00",
+     "by": "einfomax.co.kr"
+    },
     {
      "title": "알트먼·빌 게이츠 여권 정보 노출…한국인 비자 신청서 9843건도 포함",
      "link": "https://www.aitimes.com/news/articleView.html?idxno=218362",
@@ -208,12 +178,42 @@
      "link": "https://www.ikbc.co.kr/article/view/kbc202612110086",
      "t": "2026-12-11T23:19:00+09:00",
      "by": "ikbc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "게임",
+   "count": 19,
+   "items": [
+    {
+     "title": "8분기 적자 카카오 게임 즈, 무료 POE2· 신작 앞세워 반등 시동",
+     "link": "https://www.sidae.com/article/2026121111245237601",
+     "t": "2026-12-12T06:00:00+09:00",
+     "by": "sidae.com"
     },
     {
-     "title": "마크롱·해리 왕자·샘 올트먼 여권 정보 유출 의혹…세계 유명 인사들...",
-     "link": "https://www.sedaily.com/article/20125858?ref=naver",
-     "t": "2026-12-11T22:34:00+09:00",
-     "by": "sedaily.com"
+     "title": "넷마블 김병록 \"세나 리버스, 장수 게임으로 키운다\"",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003175",
+     "t": "2026-12-12T05:00:00+09:00",
+     "by": "it.chosun.com"
+    },
+    {
+     "title": "롭 넬슨 “개발팀에 충분한 시간·공간·자원 필요”…GTA6 올해의 게임 ...",
+     "link": "https://www.wikitree.co.kr/articles/1182578",
+     "t": "2026-12-11T23:20:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "'그랑블루 판타지'와 '우마무스메'에 이어… 사이 게임 스 신작 RPG '로스트...",
+     "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228919",
+     "t": "2026-12-11T23:12:00+09:00",
+     "by": "gamechosun.co.kr"
+    },
+    {
+     "title": "좀비 생존 게임 '낙원', 2027년 3월 글로벌 베타 테스트…TGA서 신규 트레...",
+     "link": "https://www.sportschosun.com/entertainment/2026-12-11/202612110100071510005519",
+     "t": "2026-12-11T23:08:00+09:00",
+     "by": "sportschosun.com"
     }
    ]
   }

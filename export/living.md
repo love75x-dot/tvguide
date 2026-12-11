@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-12 05:10 (한국 시간)
+갱신: 2026-12-12 06:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 312건) · 많이 다룬 방향: 주의, 방법, 추천, 절약
 - **난방** (계절 살림, 기사 51건) · 많이 다룬 방향: 추천, 주의, 방법, 절약
@@ -33,6 +33,8 @@
 - 할인행사: 블프, 십일절, 코세페, 쓱데이
 
 ## 최근 리빙 소식
+- 아침 운동 루틴도, 옷 쇼핑도, 맛집 예약까지…AI 비서에 맡겨본 하루[춘... (newsis.com) https://www.newsis.com/view/NISX20261211_0003905946
+- [단독] 한국의 환경·에너지 제도가 美 통상 족쇄로…K철강, '배출권 상... (the-today.com) https://www.the-today.com/news/articleView.html?idxno=94970
 - 월급보다 물가가 더 올랐다…미국 소비자 연말 생활비 부담 가중 (koreadaily.com) https://www.koreadaily.com/article/20261211110341724
 - 겨울철 찬 공기와 난방 이 피부를 건조하게 하는 이유 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=420502
 - 한전 태양광 발전량 추정 특허에 관심…에너지공기업 기술 123건 무상 이... (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=420482
@@ -51,5 +53,3 @@
 - (R)"냉 난방 비는 절반, 딸기 수확량은 30% 증가"…비결은? (tjb.co.kr) https://www.tjb.co.kr/news05/bodo/view/id/107194
 - "냉 난방 비는 절반, 딸기 수확량은 30% 증가"…비결은? (tjb.co.kr) https://www.tjb.co.kr/news05/bodo/view/id/107194
 - [리포트]버려지던 온실 열로 난방 을⋯ 난방 비 부담 '뚝' (tjmbc.co.kr) https://tjmbc.co.kr/NewsArticle/878507
-- 18년째 이어온 아름다운 약속… 담양, 사랑의 김장 김치 800포기로 겨울 ... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3171882
-- 씨스코 안성 취약계층 난방 비 500만원 기탁 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3086620

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T05:10:38.737144+09:00",
+ "updated": "2026-12-12T06:08:40.476401+09:00",
  "car": [
   {
    "name": "현대차그룹",
@@ -39,8 +39,20 @@
   },
   {
    "name": "중국산 부품",
-   "count": 20,
+   "count": 22,
    "items": [
+    {
+     "title": "美 무역대표, 한국차 겨냥 “중국산 부품 세탁”",
+     "link": "https://www.kbmaeil.com/article/20261212500003",
+     "t": "2026-12-12T05:16:00+09:00",
+     "by": "kbmaeil.com"
+    },
+    {
+     "title": "트럼프 행정부 \"한국이 중국산 부품 세탁...표적 관세 필요\"",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612120507468180",
+     "t": "2026-12-12T05:07:00+09:00",
+     "by": "ytn.co.kr"
+    },
     {
      "title": "그리어 미 무역대표 \"한국차, 중국산 부품 세탁\"… 관세 압박 강화",
      "link": "https://news.mtn.co.kr/article/2026121200282314530",
@@ -58,25 +70,19 @@
      "link": "https://news.jtbc.co.kr/article/NB12332647?influxDiv=NAVER",
      "t": "2026-12-11T22:39:00+09:00",
      "by": "jtbc.co.kr"
-    },
-    {
-     "title": "美무역대표 \"韓, 중국산 부품 수입해 세탁…美기업에 피해\" 주장",
-     "link": "https://www.news1.kr/world/usa-canada/6384578",
-     "t": "2026-12-11T22:03:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "\"한국, 중국산 부품 세탁\"…美무역대표, 韓 자동차 기업 '비판'",
-     "link": "https://www.hankyung.com/article/2026121153867",
-     "t": "2026-12-11T21:40:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   },
   {
    "name": "로봇",
-   "count": 28,
+   "count": 29,
    "items": [
+    {
+     "title": "[현장] 오목 고수에 경찰에 ‘취직’까지…코엑스서 만난 별별 로봇",
+     "link": "https://www.ekn.kr/web/view.php?key=20261211027152197",
+     "t": "2026-12-12T06:00:00+09:00",
+     "by": "ekn.kr"
+    },
     {
      "title": "로봇이 잡초 제거, 트랙터는 자율주행 … AI, 논밭 갈아엎다",
      "link": "https://www.donga.com/news/Economy/article/all/20261211/135186131/2",
@@ -100,12 +106,42 @@
      "link": "https://it.donga.com/110120/",
      "t": "2026-12-11T20:52:00+09:00",
      "by": "it.donga.com"
+    }
+   ]
+  },
+  {
+   "name": "전기차",
+   "count": 23,
+   "items": [
+    {
+     "title": "수입 전기차 3사, 3색 매력으로 韓 공략... 테슬라 는 '기술', BYD는 '가격'...",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=207520",
+     "t": "2026-12-12T06:00:00+09:00",
+     "by": "livebiz.today"
     },
     {
-     "title": "엑스와이지, 세미 휴머노이드 로봇 '듀스' 모듈형 설계 공개",
-     "link": "https://www.klnews.co.kr/news/articleView.html?idxno=323972",
-     "t": "2026-12-11T18:08:00+09:00",
-     "by": "klnews.co.kr"
+     "title": "\"영국, 중국산 전기차 관세 인상으로 가닥\"…EU와 발맞추나",
+     "link": "https://www.yna.co.kr/view/AKR20261211180700085?input=1195m",
+     "t": "2026-12-12T00:23:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "영국, 중국산 전기차 관세 인상 검토… EU의 '메이드 인 유럽' 참여 위한...",
+     "link": "https://www.newspim.com/news/view/20261211001099",
+     "t": "2026-12-11T23:39:00+09:00",
+     "by": "newspim.com"
+    },
+    {
+     "title": "영국, 중국산 전기차 관세 인상 추진…비야디·체리 가격 인상 초읽기",
+     "link": "https://www.g-enews.com/view.php?ud=2026121121060883022bd56fbc3c_1",
+     "t": "2026-12-11T21:26:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "현대차, 체코 노쇼비체 공장에 210억 코루나 투자…차세대 전기차 생산...",
+     "link": "https://www.g-enews.com/view.php?ud=2026121120514459962bd56fbc3c_1",
+     "t": "2026-12-11T21:06:00+09:00",
+     "by": "g-enews.com"
     }
    ]
   },
@@ -142,42 +178,6 @@
      "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5235896",
      "t": "2026-12-11T19:27:00+09:00",
      "by": "mbn.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "전기차",
-   "count": 22,
-   "items": [
-    {
-     "title": "\"영국, 중국산 전기차 관세 인상으로 가닥\"…EU와 발맞추나",
-     "link": "https://www.yna.co.kr/view/AKR20261211180700085?input=1195m",
-     "t": "2026-12-12T00:23:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "영국, 중국산 전기차 관세 인상 검토… EU의 '메이드 인 유럽' 참여 위한...",
-     "link": "https://www.newspim.com/news/view/20261211001099",
-     "t": "2026-12-11T23:39:00+09:00",
-     "by": "newspim.com"
-    },
-    {
-     "title": "영국, 중국산 전기차 관세 인상 추진…비야디·체리 가격 인상 초읽기",
-     "link": "https://www.g-enews.com/view.php?ud=2026121121060883022bd56fbc3c_1",
-     "t": "2026-12-11T21:26:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "현대차, 체코 노쇼비체 공장에 210억 코루나 투자…차세대 전기차 생산...",
-     "link": "https://www.g-enews.com/view.php?ud=2026121120514459962bd56fbc3c_1",
-     "t": "2026-12-11T21:06:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "불나기 전 알고 바로 끈다…교통안전공단, 전기차 화재 대응 기술 검증",
-     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131611",
-     "t": "2026-12-11T18:26:00+09:00",
-     "by": "ntoday.co.kr"
     }
    ]
   },
@@ -221,8 +221,14 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 18,
+   "count": 19,
    "items": [
+    {
+     "title": "외제차 들이받고 냅다 튄 오토바이 …번호판 없어 속수무책",
+     "link": "https://news.jtbc.co.kr/article/NB12332652?influxDiv=NAVER",
+     "t": "2026-12-12T06:00:00+09:00",
+     "by": "jtbc.co.kr"
+    },
     {
      "title": "속초 조양동 도로서 택시와 오토바이 충돌…운전자 강릉아산",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779886",
@@ -246,12 +252,6 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=04109846645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-11T21:00:00+09:00",
      "by": "edaily.co.kr"
-    },
-    {
-     "title": "\"AI로 만든 비자?\"…불법 취업 의심하자 오토바이 버리고 도주한 외국인...",
-     "link": "https://www.newsis.com/view/NISX20261211_0003906130",
-     "t": "2026-12-11T20:34:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:10:44.737280+09:00",
+ "updated": "2026-12-11T19:08:35.358877+09:00",
  "car": [
   {
    "name": "현대차그룹",
@@ -74,8 +74,80 @@
    ]
   },
   {
+   "name": "전기차",
+   "count": 22,
+   "items": [
+    {
+     "title": "불나기 전 알고 바로 끈다…교통안전공단, 전기차 화재 대응 기술 검증",
+     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131611",
+     "t": "2026-12-11T18:26:00+09:00",
+     "by": "ntoday.co.kr"
+    },
+    {
+     "title": "중국 전기차 시장서 존재감 잃은 기아…EV5도 '벼랑 끝'",
+     "link": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52066",
+     "t": "2026-12-11T18:16:00+09:00",
+     "by": "1conomynews.co.kr"
+    },
+    {
+     "title": "포니에서 전기차 강국까지…'모두의 AI'가 배울 역전의 문법",
+     "link": "https://zdnet.co.kr/view/?no=20261211143233",
+     "t": "2026-12-11T17:25:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "전기차·로봇·플라잉카에 같은 AI칩…산업 경계 허무는 샤오펑",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=03499766645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-11T16:38:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "2026년 호주 전기차 시장, 생활비·연료 부담 속 지속 성장",
+     "link": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=180&CONTENTS_NO=1&bbsGbn=243&bbsSn=243&pNttSn=245602",
+     "t": "2026-12-11T15:50:00+09:00",
+     "by": "dream.kotra.or.kr"
+    }
+   ]
+  },
+  {
+   "name": "자율주행",
+   "count": 17,
+   "items": [
+    {
+     "title": "정의선 회장 \"자율주행, 늦은 건 사실\"…'2년 시계' 돌린 현대 차, 이달 ...",
+     "link": "https://www.todayeconomic.com/news/article.html?no=33245",
+     "t": "2026-12-11T18:46:00+09:00",
+     "by": "todayeconomic.com"
+    },
+    {
+     "title": "쏘카, 자율주행 데이터 사업 본격화…미래 먹거리 확보 속도",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612110108",
+     "t": "2026-12-11T18:42:00+09:00",
+     "by": "sentv.co.kr"
+    },
+    {
+     "title": "[단독] 카카오 자율주행 트럭, 내년 제주서 달린다",
+     "link": "https://www.hankyung.com/article/2026121150841",
+     "t": "2026-12-11T17:42:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "자율주행 기술 토대 마련… 손상혁, 실시간 시스템 분야 최고 권위상 수...",
+     "link": "https://www.hankookilbo.com/news/article/A2026121114310002665?did=NA",
+     "t": "2026-12-11T15:11:00+09:00",
+     "by": "hankookilbo.com"
+    },
+    {
+     "title": "[K-테크 페스티벌] 한국자동차연구원, AI 자율주행 부터 전기차 부품까지...",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=357144",
+     "t": "2026-12-11T14:28:00+09:00",
+     "by": "greened.kr"
+    }
+   ]
+  },
+  {
    "name": "수출",
-   "count": 24,
+   "count": 20,
    "items": [
     {
      "title": "수출 1조달러 달성 주역 'AEO 기업'",
@@ -110,14 +182,20 @@
    ]
   },
   {
-   "name": "전기차",
-   "count": 22,
+   "name": "산업",
+   "count": 17,
    "items": [
     {
-     "title": "포니에서 전기차 강국까지…'모두의 AI'가 배울 역전의 문법",
-     "link": "https://zdnet.co.kr/view/?no=20261211143233",
-     "t": "2026-12-11T17:25:00+09:00",
-     "by": "zdnet.co.kr"
+     "title": "조현일 경산시장, 미래혁신융합포럼서 AX 시대 산업 전략 제시",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893284",
+     "t": "2026-12-11T18:54:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
+    {
+     "title": "산업부, 올해 산업 규제특례 72건 승인…73조5000억원 규모 투자 프로젝...",
+     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=244789",
+     "t": "2026-12-11T16:48:00+09:00",
+     "by": "job-post.co.kr"
     },
     {
      "title": "전기차·로봇·플라잉카에 같은 AI칩…산업 경계 허무는 샤오펑",
@@ -126,94 +204,16 @@
      "by": "edaily.co.kr"
     },
     {
-     "title": "2026년 호주 전기차 시장, 생활비·연료 부담 속 지속 성장",
-     "link": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=180&CONTENTS_NO=1&bbsGbn=243&bbsSn=243&pNttSn=245602",
-     "t": "2026-12-11T15:50:00+09:00",
-     "by": "dream.kotra.or.kr"
+     "title": "현대차그룹, 미래차 산업 생태계 전환 위해 8조5천억 상생 지원",
+     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134719",
+     "t": "2026-12-11T16:26:00+09:00",
+     "by": "efnews.co.kr"
     },
     {
-     "title": "한국타이어·금호타이어, 전기차 타이어 시장 공략···기술 경쟁서 공...",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750505",
-     "t": "2026-12-11T15:41:00+09:00",
-     "by": "polinews.co.kr"
-    },
-    {
-     "title": "베트남, ' 전기차 ' 판매량 3년 새 20배 급증…작년 18.5만 대 동남아 최대...",
-     "link": "https://www.insidevina.com/news/articleView.html?idxno=44734",
-     "t": "2026-12-11T15:02:00+09:00",
-     "by": "insidevina.com"
-    }
-   ]
-  },
-  {
-   "name": "자율주행",
-   "count": 15,
-   "items": [
-    {
-     "title": "[단독] 카카오 자율주행 트럭, 내년 제주서 달린다",
-     "link": "https://www.hankyung.com/article/2026121150841",
-     "t": "2026-12-11T17:42:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "자율주행 기술 토대 마련… 손상혁, 실시간 시스템 분야 최고 권위상 수...",
-     "link": "https://www.hankookilbo.com/news/article/A2026121114310002665?did=NA",
-     "t": "2026-12-11T15:11:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "[K-테크 페스티벌] 한국자동차연구원, AI 자율주행 부터 전기차 부품까지...",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=357144",
-     "t": "2026-12-11T14:28:00+09:00",
-     "by": "greened.kr"
-    },
-    {
-     "title": "롯데글로벌로지스, 자율주행 50만㎞ 실증 넘어 800㎞ 정기운송…산업물...",
-     "link": "https://www.upkoreanews.kr/news/articleView.html?idxno=101659",
-     "t": "2026-12-11T14:08:00+09:00",
-     "by": "upkoreanews.kr"
-    },
-    {
-     "title": "첨단산업 교통망 확충..지자체 자율주행 물류 인프라 경쟁",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123981",
-     "t": "2026-12-11T14:04:00+09:00",
-     "by": "4th.kr"
-    }
-   ]
-  },
-  {
-   "name": "마세라티",
-   "count": 14,
-   "items": [
-    {
-     "title": "마세라티, '트리덴테' 콘셉트카 세계 최초 공개 ...미래 디자인 방향성 ...",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570609",
-     "t": "2026-12-11T17:06:00+09:00",
-     "by": "joongangenews.com"
-    },
-    {
-     "title": "\"2028년 신형 르반떼로 시작\"...마세라티, 품질 혁신·E-세그먼트 복귀로...",
-     "link": "https://www.g-enews.com/view.php?ud=20261211164102318831a5c2dd38_1",
-     "t": "2026-12-11T16:50:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "마세라티 ‘르반떼’가 돌아온다… 신규 모델 2028년 출시",
-     "link": "https://www.kmib.co.kr/article/20261211500354",
-     "t": "2026-12-11T16:22:00+09:00",
-     "by": "kmib.co.kr"
-    },
-    {
-     "title": "마세라티, 2028년 신형 르반떼 출격…럭셔리차 공략 가속",
-     "link": "https://www.etnews.com/20261211000312",
-     "t": "2026-12-11T15:38:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "마세라티, 신형 '르반떼'로 E-세그먼트 복귀 예고···'트리덴테 콘셉트...",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645587",
-     "t": "2026-12-11T15:16:00+09:00",
-     "by": "seoulfn.com"
+     "title": "고정밀 지도 반출 가시화… 안보부터 산업 생태계까지 우려",
+     "link": "https://www.mediapen.com/news/view/1144126",
+     "t": "2026-12-11T15:56:00+09:00",
+     "by": "mediapen.com"
     }
    ]
   }
@@ -223,6 +223,12 @@
    "name": "라이더",
    "count": 17,
    "items": [
+    {
+     "title": "폭우 속 배수구 뚫은 배달 라이더...\"주인공 찾습니다\" [앵커리포트]",
+     "link": "https://www.ytn.co.kr/_ln/0103_202612111827229562",
+     "t": "2026-12-11T18:27:00+09:00",
+     "by": "ytn.co.kr"
+    },
     {
      "title": "배민, 겨울철 라이더 안전 챙긴다…현장 휴식 지원부터 방한용품 전달까...",
      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216236",
@@ -246,19 +252,25 @@
      "link": "http://www.newsdream.kr/news/articleView.html?idxno=124246",
      "t": "2026-12-11T12:56:00+09:00",
      "by": "newsdream.kr"
-    },
-    {
-     "title": "배민, '온기충전 커피트럭' 운영…혹한기 라이더 현장 안전 지원",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570543",
-     "t": "2026-12-11T11:30:00+09:00",
-     "by": "joongangenews.com"
     }
    ]
   },
   {
-   "name": "오토바",
-   "count": 16,
+   "name": "배달",
+   "count": 15,
    "items": [
+    {
+     "title": "폭우 속 배수구 뚫은 배달 라이더...\"주인공 찾습니다\" [앵커리포트]",
+     "link": "https://www.ytn.co.kr/_ln/0103_202612111827229562",
+     "t": "2026-12-11T18:27:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "조국, 배달 오토바이 막는 아파트…‘배달 불가 지역’ 지정 검토해야",
+     "link": "https://www.kyeonggi.com/article/20261211580306",
+     "t": "2026-12-11T18:20:00+09:00",
+     "by": "kyeonggi.com"
+    },
     {
      "title": "[영상] 배달 오토바이 만 막는다는 강남 초고가 아파트 근황",
      "link": "https://www.yna.co.kr/view/AKR20261211158800797?input=1195m",
@@ -266,28 +278,40 @@
      "by": "yna.co.kr"
     },
     {
-     "title": "청담르엘 앞에 선 라이더들 \" 오토바이 만 막는 건 차별\"",
-     "link": "https://www.ajunews.com/view/20261211165103432",
-     "t": "2026-12-11T16:54:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "세워둔 오토바이 넘어트렸다면, 책임보험 보상될까",
-     "link": "https://www.consumuch.com/news/articleView.html?idxno=79532",
-     "t": "2026-12-11T12:02:00+09:00",
-     "by": "consumuch.com"
+     "title": "우아한청년들, 배달 라이더 대상 '온기충전 커피트럭' 운영",
+     "link": "http://www.newsdream.kr/news/articleView.html?idxno=124246",
+     "t": "2026-12-11T12:56:00+09:00",
+     "by": "newsdream.kr"
     },
     {
      "title": "배달은 시고 오토바이 는 막고…청담르엘 갈등에 플랫폼도 난감",
      "link": "https://www.ddaily.co.kr/page/view/2026121111224662983",
      "t": "2026-12-11T11:38:00+09:00",
      "by": "ddaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "전기 오토바",
+   "count": 3,
+   "items": [
+    {
+     "title": "[미국 특징주] 할리데이비슨 전기 오토바이 '라이브와이어', 상장 4년 만...",
+     "link": "https://www.newspim.com/news/view/20261210001497",
+     "t": "2026-12-10T22:44:00+09:00",
+     "by": "newspim.com"
     },
     {
-     "title": "배달은 시키고 오토바이 는 막고…청담르엘 갈등에 플랫폼도 난감",
-     "link": "https://www.ddaily.co.kr/page/view/2026121111224662983",
-     "t": "2026-12-11T11:38:00+09:00",
-     "by": "ddaily.co.kr"
+     "title": "전기 오토바이 대중화 현실로…베트남 이륜차 시장 지각변동",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721882",
+     "t": "2026-12-10T10:40:00+09:00",
+     "by": "digitaltoday.co.kr"
+    },
+    {
+     "title": "베트남 전기 오토바이 판매 108만대 돌파… 신차 3대 중 1대",
+     "link": "https://www.g-enews.com/view.php?ud=2026121000004224469a1f309431_1",
+     "t": "2026-12-10T05:00:00+09:00",
+     "by": "g-enews.com"
     }
    ]
   }

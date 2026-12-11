@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-11T18:10:44.737280+09:00",
+ "updated": "2026-12-11T19:08:35.358877+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 53,
+   "count": 54,
    "angles": [
     "부작용",
     "에 좋은",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "독감 입원 7년만에 최다…“감염 초기부터 폐렴, 빠르게 중증화”",
+     "link": "https://www.donga.com/news/Society/article/all/20261211/135184736/1",
+     "t": "2026-12-11T18:14:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "독감 입원환자 7년 만에 최다…10명 중 7명은 '고령층'",
      "link": "https://www.k-health.com/news/articleView.html?idxno=102807",
@@ -34,12 +40,6 @@
      "link": "https://www.nongmin.com/article/20261211500312",
      "t": "2026-12-11T17:33:00+09:00",
      "by": "nongmin.com"
-    },
-    {
-     "title": "광주지역 독감 , 작년보다 1.4배…예방접종 당부",
-     "link": "https://kjmbc.co.kr/NewsArticle/1549869",
-     "t": "2026-12-11T17:05:00+09:00",
-     "by": "kjmbc.co.kr"
     }
    ]
   },
@@ -416,44 +416,6 @@
    ]
   },
   {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [],
-   "items": [
-    {
-     "title": "임신·수유기 먹은 지방 종류 따라 새끼 생쥐의 장내 미생물·뇌 염증 지...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630954",
-     "t": "2026-12-11T12:40:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "같은 식이섬유 보충제에도 혈압·염증 반응 달라…장내 세균이 예측 단...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630941",
-     "t": "2026-12-11T11:34:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "고 혈압 환자, 싱겁게 먹어야 할 이유 하나 더⋯골수에 남은 ‘염증의 기...",
-     "link": "https://kormedi.com/?p=2922522",
-     "t": "2026-12-10T13:24:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“염증 없앤다” 요리에 넣으면 좋은 향신료 4가지",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120901798.html",
-     "t": "2026-12-09T13:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "아침에 먹는 ‘이 음식 ’, 염증 줄인다? 만성 염증 막는 아침 습관 8가지",
-     "link": "https://kormedi.com/?p=2920296",
-     "t": "2026-12-08T22:06:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
    "name": "다이어트",
    "kind": "운동·생활",
    "count": 5,
@@ -490,6 +452,44 @@
      "link": "https://www.mk.co.kr/article/12226233",
      "t": "2026-12-09T21:01:00+09:00",
      "by": "mk.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "임신·수유기 먹은 지방 종류 따라 새끼 생쥐의 장내 미생물·뇌 염증 지...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630954",
+     "t": "2026-12-11T12:40:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "같은 식이섬유 보충제에도 혈압·염증 반응 달라…장내 세균이 예측 단...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630941",
+     "t": "2026-12-11T11:34:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "고 혈압 환자, 싱겁게 먹어야 할 이유 하나 더⋯골수에 남은 ‘염증의 기...",
+     "link": "https://kormedi.com/?p=2922522",
+     "t": "2026-12-10T13:24:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "“염증 없앤다” 요리에 넣으면 좋은 향신료 4가지",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120901798.html",
+     "t": "2026-12-09T13:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "아침에 먹는 ‘이 음식 ’, 염증 줄인다? 만성 염증 막는 아침 습관 8가지",
+     "link": "https://kormedi.com/?p=2920296",
+     "t": "2026-12-08T22:06:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },
@@ -575,6 +575,12 @@
    ],
    "items": [
     {
+     "title": "아침 공복에 먼저 먹지 말아야 것들…‘당뇨 전 단계’, 체중에 어떤 변...",
+     "link": "https://kormedi.com/?p=2923318",
+     "t": "2026-12-11T19:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
      "title": "늘어나는 2030 당뇨…\"인지조차 못 해\"",
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004453",
      "t": "2026-12-10T17:46:00+09:00",
@@ -591,44 +597,6 @@
      "link": "https://www.hani.co.kr/arti/hanihealth/pharm/1291320.html",
      "t": "2026-12-10T05:02:00+09:00",
      "by": "hani.co.kr"
-    },
-    {
-     "title": "“당뇨 전 단계인데, 과일은 어떻게?”… 사과 너무 좋아하는 사람은?",
-     "link": "https://kormedi.com/?p=2920969",
-     "t": "2026-12-08T19:02:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "사과",
-   "kind": "식품·제철",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "“아침 사과가 금이라더니”…먹는 순서 바꿨더니 혈당에 놀라운 변화 ...",
-     "link": "https://www.sedaily.com/article/20124904?ref=naver",
-     "t": "2026-12-10T04:01:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "“살 빠지는 음식 ” 20kg 감량 최희가 아침에 먹는 ‘사과와 달걀’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120901465.html",
-     "t": "2026-12-09T11:33:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "하루 한알, 건강과 맛을 품은 우리 사과",
-     "link": "http://www.wonyesanup.co.kr/news/articleView.html?idxno=66595",
-     "t": "2026-12-09T11:18:00+09:00",
-     "by": "wonyesanup.co.kr"
-    },
-    {
-     "title": "“당뇨 전 단계인데, 과일은 어떻게?”… 사과 너무 좋아하는 사람은?",
-     "link": "https://kormedi.com/?p=2920969",
-     "t": "2026-12-08T19:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -749,6 +717,32 @@
    ]
   },
   {
+   "name": "사과",
+   "kind": "식품·제철",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "“아침 사과가 금이라더니”…먹는 순서 바꿨더니 혈당에 놀라운 변화 ...",
+     "link": "https://www.sedaily.com/article/20124904?ref=naver",
+     "t": "2026-12-10T04:01:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "“살 빠지는 음식 ” 20kg 감량 최희가 아침에 먹는 ‘사과와 달걀’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120901465.html",
+     "t": "2026-12-09T11:33:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "하루 한알, 건강과 맛을 품은 우리 사과",
+     "link": "http://www.wonyesanup.co.kr/news/articleView.html?idxno=66595",
+     "t": "2026-12-09T11:18:00+09:00",
+     "by": "wonyesanup.co.kr"
+    }
+   ]
+  },
+  {
    "name": "우울증",
    "kind": "질환·증상",
    "count": 3,
@@ -774,6 +768,32 @@
      "link": "http://www.4th.kr/news/articleView.html?idxno=2123820",
      "t": "2026-12-09T18:24:00+09:00",
      "by": "4th.kr"
+    }
+   ]
+  },
+  {
+   "name": "유방암",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "[지금, 명의] “유방암, 암은 떼고 가슴은 살려…흉터까지 최소화”",
+     "link": "https://www.sedaily.com/article/20125786?ref=naver",
+     "t": "2026-12-11T18:15:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "“폐경 후 불어난 체중, 유방암과도 관련 있다고?”…줄여볼 식품 3가지",
+     "link": "https://kormedi.com/?p=2920861",
+     "t": "2026-12-09T18:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "'환자자기평가도구'가 젊은 유방암 환자 치료 완주 이끌어",
+     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416099",
+     "t": "2026-12-09T13:48:00+09:00",
+     "by": "monews.co.kr"
     }
    ]
   },
@@ -968,26 +988,6 @@
      "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108655",
      "t": "2026-12-09T10:48:00+09:00",
      "by": "womentimes.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "바나나",
-   "kind": "식품·제철",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "“밥 먹고 바나나 한 개쯤이야?”⋯ 혈당 신경 쓰인다면 ‘이렇게’ 드세...",
-     "link": "https://kormedi.com/?p=2921972",
-     "t": "2026-12-10T22:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "고 혈압 환자 '바나나' 드세요... 칼륨이 나트륨 배출 돕는다 (연구)",
-     "link": "https://www.insight.co.kr/news/585499",
-     "t": "2026-12-09T17:51:00+09:00",
-     "by": "insight.co.kr"
     }
    ]
   }

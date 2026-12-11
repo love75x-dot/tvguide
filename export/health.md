@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-11 18:10 (한국 시간)
+갱신: 2026-12-11 19:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 53건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **독감** (질환·증상, 기사 54건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **치매** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **폐암** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은
@@ -11,13 +11,21 @@
 - **콜레스테롤** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 에 좋은
 - **감기** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 - **고혈압** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
-- **염증** (질환·증상, 기사 6건)
 - **다이어트** (운동·생활, 기사 5건) · 많이 다룬 방향: 에 좋은
+- **염증** (질환·증상, 기사 5건)
 - **코로나** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 부작용
 - **관절염** (질환·증상, 기사 4건)
 - **당뇨** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 아침 공복에 먼저 먹지 말아야 것들…‘당뇨 전 단계’, 체중에 어떤 변... (kormedi.com) https://kormedi.com/?p=2923318
+- 살기 좋은 곳 찾으려면 ‘그 동네 강아지 수명’을 봐라 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102424.html
+- 건강 챙기려 먹었다가 간 손상?...식약처 "국내 보고 없어" (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110155&t=NN
+- 신고자와 주변인까지 말려 죽이는 보복소송: 흥사단 투명사회 운동 본부... (slownews.kr) https://slownews.kr/171031
+- “감기겠지 했는데, 젖도 잘 안 먹네”… 놓치지 말아야 할 아기 행동 3... (kormedi.com) https://kormedi.com/?p=2921745
+- [지금, 명의] “유방암, 암은 떼고 가슴은 살려…흉터까지 최소화” (sedaily.com) https://www.sedaily.com/article/20125786?ref=naver
+- 독감 입원 7년만에 최다…“감염 초기부터 폐렴, 빠르게 중증화” (donga.com) https://www.donga.com/news/Society/article/all/20261211/135184736/1
+- [오늘의 식품리뷰] 빙그레·남양유업·정관장·샘표·오뚜기 (financialreview.co.kr) http://www.financialreview.co.kr/news/articleView.html?idxno=47086
 - [똑똑한유통] 동서식품 CCM 3회 연속 지정, 빙그레 바나나맛우유 복단지... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261211029312224
 - 김해시, 겨울철 호흡기 감염 대비 예방접종 대상·장소 안내 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187527
 - 늙으면 피도 늙는다⋯혈액암·심근경색 부르는 ‘혈액 변이’ 정체 (kormedi.com) https://kormedi.com/?p=2923005
@@ -40,11 +48,3 @@
 - 개 DNA에 새겨진 노화 흔적, 몸집·암수 따라 다르다 (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94296
 - 약 발라도 가려워하는 아이…아토피 말고 ‘이 질환’ 의심해봐야 (mk.co.kr) https://www.mk.co.kr/article/12232149
 - 광주지역 독감 , 작년보다 1.4배…예방접종 당부 (kjmbc.co.kr) https://kjmbc.co.kr/NewsArticle/1549869
-- 마포소방서, 근골격계 질환 예방 요가 프로그램 운영 (fpn119.co.kr) http://fpn119.co.kr/260789
-- “출출할 때 ‘이 음식 ’ 먹었더니?”…근육 건강 까지 챙기는 단백질 간... (kormedi.com) https://kormedi.com/?p=2921810
-- [백세인생] 고령층 독감 환자 급증…무료 예방접종·예방수칙 필수 (1conomynews.co.kr) https://www.1conomynews.co.kr/news/articleView.html?idxno=52061
-- "허리 수술 앞뒀다면 나이보다 이것부터"…합병증 위험 2.5배 높이는 요... (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81218
-- [제약바이오 소식] 페니트리움바이오사이언스, 항암 전문기업으로 출범... (hani.co.kr) https://www.hani.co.kr/arti/hanihealth/pharm/1291644.html
-- 광주보건환경연, '12월 둘째 주 독감 검출률 27.0%'... 연말 실내모임 주... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=519292
-- 어깨 아프면 무조건 오십견?… 회전근개파열과 증상 차이는 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261211512493
-- 강력 독감·코로나 새 변이 급속 확산… 동시 대유행 우려 (koreatimes.com) https://www.koreatimes.com/article/11634976?utm_source=naver

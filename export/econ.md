@@ -1,49 +1,48 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-11 18:10 (한국 시간)
+갱신: 2026-12-11 19:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 41곳)
-   - 충북 교통현안 잇단 결실…광역교통망 확충·중부 고속도로 확장 https://www.nocutnews.co.kr/news/6620694?utm_source=naver&utm_medium=article&utm_campaign=20261211181028
-   - 서울 대중교통비, 월 6만2000원 넘으면 초과분 환급 https://www.vegannews.co.kr/news/article.html?no=420254
-   - 해남군, 광주까지 40분대… 고속도로 개통 앞두고 교통망 확장 http://www.newsmaker.or.kr/news/articleView.html?idxno=187449
-2. **부동산 호재** (언론사 24곳)
-   - 이채명 경기도의원, 재건축· 재개발 입주 전 대중교통 수요조사 제도화... https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/11/20261211500283?wlog_tag3=naver
-   - 빨라진 서울 정비사업, 지속적인 공급 위한 후속 조치 필요 http://www.finomy.com/news/articleView.html?idxno=268645
-   - 조인철 "광주 군 공항 부지 먼저 넘겨달라"…반도체 산단 2028년 착공 목... https://www.ikbc.co.kr/article/view/kbc202612110064
+1. **도로·교통·철도 호재** (언론사 39곳)
+   - 김용석 대광위원장, 9호선 4단계 연장 적기 개통 주문 http://www.ikld.kr/news/articleView.html?idxno=345844
+   - [용인시 정책 브리핑]용인특례시, 최대 1조원 규모 철도 기금 조성 추진... https://www.nspna.com/news/?mode=view&newsid=840340
+   - 부천 지하고속도로 '전 구간 지하화'…서영석, 국토부 장관에 건의서 https://www.betanews.net/article/view/beta202612110119
+2. **부동산 호재** (언론사 21곳)
+   - 신가동 재개발 비대위, 조합 운영 의혹 규명·사업 정상화 촉구 https://www.namdonews.com/news/articleView.html?idxno=932082
+   - 현대건설, 잠실 장미아파트 재건축 수주전 본격 돌입 https://www.m-i.kr/news/articleView.html?idxno=2030186
+   - 내년 말 입주하는 경기도 3기 신도시 … 교통대책 93% 착공 못했다 https://www.chosun.com/national/regional/2026/12/11/6ESW7GL5YJBTXMNBWLZLUF6HCU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 3. **정책브리핑** (언론사 38곳)
    - 산림항공본부, 규제합리화 현장지원센터 운영 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793235&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
    - 범부처가 힘을 모아 K-이니셔티브 확산을 수출·수주 성과로 이어나간다 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793231&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
    - 초·중·고 학생동아리 1000개 지원…'창업 휴학' 법제화 추진 https://www.korea.kr/news/policyNewsView.do?newsId=148977701
-4. **월급·생활 속 경제** (언론사 27곳)
+4. **월급·생활 속 경제** (언론사 25곳)
    - 프리랜서·자영업자 육아 수당 150만원… 2027년 6월 시행 예정 https://www.womennews.co.kr/news/articleView.html?idxno=285598
    - 대구 달서구, 9개 구.군 첫 '생활 임금 조례' 제정...기간제 노동자들에게... https://www.pn.or.kr/news/articleView.html?idxno=34507
    - '이해욱 심야소집' 2주 만에 박상신 DL이앤씨 대표 사과…노조 " 월급 쟁... https://www.newsquest.co.kr/news/articleView.html?idxno=306996
-5. **코스피** (언론사 31곳)
-   - '검은 금요일'… 코스피 , AI 자금 조달 우려에 5.36% 급락 https://www.goodnews1.com/news/articleView.html?idxno=467365
-   - [속보]AI투자 불안에 또 '검은 금요일'… 코스피 5,000선 턱걸이 https://www.ikbc.co.kr/article/view/kbc202612110065
-   - 코스피 5.36% 급락 마감…삼성전자·SK하이닉스 하락 https://www.vegannews.co.kr/news/article.html?no=420249
-6. **인하** (언론사 29곳)
-   - 정부, 석유 최고가격 6개월 만에 인하…L당 60원↓ https://www.cbci.co.kr/news/articleView.html?idxno=635565
-   - 12일부터 석유최고가 휘발유 1724원·경유 1713원…리터당 60원 인하 https://biz.heraldcorp.com/article/10967203?ref=naver
-   - 석유 최고가격, 5차례 동결 끝 인하…휘발유·경유·등유 L당 60원↓ https://www.edaily.co.kr/News/Read?newsId=03896646645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-7. **금리** (언론사 24곳)
-   - 신현송 “해외 금리 오른다고 한국도 따라 올리진 않아”…통화정책 독... https://www.ddaily.co.kr/page/view/2026121118041182260
-   - 우리은행, 17일부터 주담대·전세 대출 금리 최대 0.36%p↓ … 중도상환수... https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150284.html
-   - 우리은행 중도상환수수료 연말까지 면제…주담대·전세대 금리 인하 https://www.news1.kr/finance/general-finance/6384474
-8. **철도 기금** (언론사 10곳)
-   - 용인시, '최대 1조원' 철도 기금 조성 나서 '속도전' https://www.jasm.co.kr/news/view/328076/?sc=Naver
-   - 용인시, 철도 기금 조성 추진...반도체산업 세수로 재원 마련 https://www.ajunews.com/view/20261211172918524
-   - 이상일 용인시장, 2030년까지 철도 기금 최대 1조원 조성 추진…조례안 ... http://www.fieldnews.kr/news/articleView.html?idxno=33845
-9. **외국인** (언론사 19곳)
-   - [위클리오늘] 코스피 5.36% 급락 5064···외국인 2조6909억 순매도 http://www.weeklytoday.com/news/articleView.html?idxno=805322
-   - 3조 넘게 던진 외국인…5천피 또 위태 https://www.hankyung.com/article/2026121151051
-   - AI 위기에 짓눌린 K반도체株 … 외국인 5주만에 순매도 최대 https://www.mk.co.kr/article/12232247
-10. **조성** (언론사 15곳)
-   - 용인시, '최대 1조원' 철도 기금 조성 나서 '속도전' https://www.jasm.co.kr/news/view/328076/?sc=Naver
-   - 남양주시, 왕숙 신도시 중심 수소도시 조성 https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293648&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-   - 용인시, 철도 기금 조성 추진...반도체산업 세수로 재원 마련 https://www.ajunews.com/view/20261211172918524
+5. **60원 인하** (언론사 23곳)
+   - 석유 최고가 리터당 60원 인하…내년까지 연장할 듯 https://www.sedaily.com/article/20125818?ref=naver
+   - 정부, 석유최고가격 60원 인하…주유소 기름값 인하 여지 생겨 https://www.busan.com/view/busan/view.php?code=2026121118443471645
+   - 내일부터 석유 최고가격 리터당 60원 인하…적용 기간 2주로 단축 https://news.bbsi.co.kr/news/articleView.html?idxno=4124339
+6. **석유 최고가격** (언론사 21곳)
+   - 내일부터 석유 최고가격 리터당 60원 인하…적용 기간 2주로 단축 https://news.bbsi.co.kr/news/articleView.html?idxno=4124339
+   - 12일부터 석유 최고가격 60원 인하…휘발유 1724원·경유 1713원 https://www.gukjenews.com/news/articleView.html?idxno=3779683
+   - 석유 최고가격 반년 만에 60원 인하…휘발유 리터당 '1724원' https://www.newsworks.co.kr/news/articleView.html?idxno=906469
+7. **코스피** (언론사 26곳)
+   - 코스피, '검은 금요일' 또 덮쳤다…미국발 AI 자금난 우려 https://magazine.hankyung.com/money/article/202612115275c
+   - 코스피 운명쥔 매운맛 美 FOMC…그래도 시장은 "금리인상 두 번이면 끝"... https://view.asiae.co.kr/article/2026121014122719110
+   - 코스피 5000부터 검찰청 폐지까지…격동의 2026년 https://www.kgnews.co.kr/news/article.html?no=923423
+8. **금리** (언론사 25곳)
+   - [채권-마감] 30년 금리 9.0bp↓…AI 투자 우려에 채권 매력 부각 https://news.einfomax.co.kr/news/articleView.html?idxno=4449259
+   - 최태원 " 금리 오르냐" 질문에...신현송 "호미로 여력 확보" https://www.fnnews.com/news/202612111828211637
+   - 짐 크레이머, 연준 금리 인상에 공격적 투자 경고…"현금 확보 중요" https://www.thefairnews.co.kr/news/articleView.html?idxno=97398
+9. **철도 기금** (언론사 9곳)
+   - [용인시 정책 브리핑]용인특례시, 최대 1조원 규모 철도 기금 조성 추진... https://www.nspna.com/news/?mode=view&newsid=840340
+   - 이상일 용인시장, 최대 1조 철도 기금 조성 시동…‘ 철도 중심도시’ 도... http://www.beyondpost.co.kr/view.php?ud=2026121117595599704c878f8fa1_30
+   - 이상일 용인시장 " 철도 기금은 민선9기 공약…시 재정 여건 보며 단계적... http://www.newsroad.co.kr/news/articleView.html?idxno=69399
+10. **외국인** (언론사 16곳)
+   - 외국인 '18만' 찾은 대전 중구…박용갑 "관광특구 지정해야" https://www.betanews.net/article/view/beta202612110020
+   - 또다시 '검은 금요일'... 코스피 5.36% 폭락, 외국인 약 2조7000억원 순매... https://www.wikileaks-kr.org/news/articleView.html?idxno=196213
+   - 11월엔 둘 다 팔았는데…12월 외국인, 닉스 팔고 삼전 산다 https://www.kpinews.kr/newsView/1065596461619662
 
 ## 신청 마감 임박
-- 위민 레드 게임즈, 여성이 개발 주도한 게임 40편 이상 공개 (마감 2026-12-30) https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785315
 - 전주시, 공공근로 참여자 85명 모집 (마감 2026-12-31) https://www.pinpointnews.co.kr/news/articleView.html?idxno=512688
 - 한국저작권보호원, 해외 저작권 바우처 32건 지원…권리구제 성과 확대 (마감 2027-02-01) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612100058&t=NN
 - 성주군, 민생안정 지원금 내달 18일부터 신청 (마감 2027-02-05) https://www.seongjuro.co.kr/news/view.php?idx=61595
@@ -52,36 +51,35 @@
 - 성주, 전 군민에 민생안정 지원금 1인당 20만원 (마감 2027-02-05) https://www.idaegu.co.kr/news/articleView.html?idxno=567894
 - 성주군, 전 군민에 민생안정 지원금 20만원 지급…4인 가구 80만원 (마감 2027-02-05) https://biz.heraldcorp.com/article/10964576?ref=naver
 - 성주군, 설 앞두고 전 군민에 민생안정 지원금 20만원 지급 추진 (마감 2027-02-05) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091129277680599
-- 전주시, 35개 동 주민센터서 겨울철 나눔 접수창구 운영 (마감 2027-02-28) http://www.newsmaker.or.kr/news/articleView.html?idxno=187514
 
 ## 최근 24시간 소식
-- 휴네시온, 'N2SF 도입 지원사업 사례공유회'서 한국 부동산 원 성과 공개 (boannews.com) https://www.boannews.com/news/articleView.html?idxno=147954
-- 신현송 "집무실에 호미 갖다 놔"…최태원 "메모리 반도체 수요 지속" (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=635567
-- FX스와프, 한산한 거래에 보합권…"연말 달러 수급 주시" (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449254
-- 귀금속부터 산업금속까지 약세…풍산·고려아연 실적 변수 커졌다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=513539
-- 서울 대중교통비, 월 6만2000원 넘으면 초과분 환급 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=420254
-- 이채명 경기도의원, 재건축·재개발 입주 전 대중교통 수요조사 제도화... (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/11/20261211500283?wlog_tag3=naver
-- 진보성향 단체들, 한준호 사퇴 촉구..."靑 인사시스템 심각한 문제" (slist.kr) https://www.slist.kr/news/articleView.html?idxno=789131
-- AI 자금난 쇼크…'검은 금요일' 5천피 또 위태 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000352317?division=NAVER
-- 시대가 어느 땐데…배두나·경리, '시집이나 가라' 악플에 몸살 [ 이슈 in... (enews.imbc.com) http://enews.imbc.com/News/RetrieveNewsInfo/527874
-- 빨라진 서울 정비사업, 지속적인 공급 위한 후속 조치 필요 (finomy.com) http://www.finomy.com/news/articleView.html?idxno=268645
-- '검은 금요일'… 코스피 , AI 자금 조달 우려에 5.36% 급락 (goodnews1.com) https://www.goodnews1.com/news/articleView.html?idxno=467365
-- 정부, 석유 최고가격 6개월 만에 인하…L당 60원↓ (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=635565
-- DL이앤씨, 'e편한세상 센텀 리버루체' 분양 (kfenews.co.kr) https://www.kfenews.co.kr/news/articleView.html?idxno=669861
-- 공무원연금공단, '공공기관 감사인대회' 기관·개인 최우수상 수상 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7198544
-- AI 투자 불안에 주식 팔고 채권 사고…국고채 3·10년물 금리차 2년 4개... (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008889315&plink=ORI&cooper=NAVER
-- [속보]AI투자 불안에 또 '검은 금요일'… 코스피 5,000선 턱걸이 (ikbc.co.kr) https://www.ikbc.co.kr/article/view/kbc202612110065
-- 12일부터 석유최고가 휘발유 1724원·경유 1713원…리터당 60원 인하 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10967203?ref=naver
-- "공약사업 우선 vs 구정 발목잡기"…부산 남구의회 여야 충돌 (news1.kr) https://www.news1.kr/local/busan-gyeongnam/6384465
-- 조인철 "광주 군 공항 부지 먼저 넘겨달라"…반도체 산단 2028년 착공 목... (ikbc.co.kr) https://www.ikbc.co.kr/article/view/kbc202612110064
-- 엔화 가치 또 떨어지더니…日 재무장관 "주저 없이 과감한 조치" (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110151&t=NN
-- ['클릭' 증시] AI 데이터센터 '돈줄' 경고음...엔비디아도 몸 사린다 (00news.co.kr) http://www.00news.co.kr/news/articleView.html?idxno=108813
-- 석유 최고가격, 5차례 동결 끝 인하…휘발유·경유·등유 L당 60원↓ (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03896646645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 건보공단, '통합돌봄 전문기관 성과공유대회' 개최 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7198536
-- 신현송 “해외 금리 오른다고 한국도 따라 올리진 않아”…통화정책 독... (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121118041182260
-- 13차 석유 최고가격 60원씩 인하…5개월여 만에 조정(종합) (newsis.com) https://www.newsis.com/view/NISX20261211_0003905645
-- 김상욱 "시내버스 적자 보전 연 1000억…교통공사 설립 불가피"(종합) (news1.kr) https://www.news1.kr/local/ulsan/6384432
-- 석유 최고가, 6개월 만에 60원 인하…2주 후 추가 조정 검토 (hankyung.com) https://www.hankyung.com/article/2026121152117
-- 카리플렉스 매각·여천NCC 2725억 출자...DL 김종현의 자본배분 셈법 (insight.co.kr) https://www.insight.co.kr/news/585839
-- 고흥군 등 전남·경남 9개 시군, 관광·농수산 공동사업 추진 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187389
-- 해남군, 광주까지 40분대…고속도로 개통 앞두고 교통망 확장 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187449
+- [증권가H] 예탁원 "해킹으로 주주 63명 정보 유출" 등 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=893305
+- 신현녀 용인시의원, 플랫폼시티 보상·공사 지연 대책 요구 (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1109535
+- 신용한표 노인일자리 '기사회생'…밥퍼 대체 사업비 부활 (newsis.com) https://www.newsis.com/view/NISX20261211_0003905995
+- 교통약자 이동권 보장 속도…특별교통수단 확충 나선 지자체 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124029
+- 농협전북본부, 고향사랑기부제 활성화 위한 홍보활동 전개 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=333618
+- 석유 최고가 리터당 60원 인하…내년까지 연장할 듯 (sedaily.com) https://www.sedaily.com/article/20125818?ref=naver
+- [기로에 선 성남 민생정책②] 자격증 따려던 취준생 어쩌나…'올패스' ... (hankyung.com) https://www.hankyung.com/article/202612115287h
+- 고창은 변전소 유치 혜택을 태양광 사업에…장성은 주민 제안 송전노선... (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=420265
+- 세계의 모범이었던 유럽, 어쩌다 복합 위기에 직면했나 (mtn.co.kr) https://news.mtn.co.kr/article/2026121115363416071
+- 용인특례시, 2027년 예산 4조3992억 원 확정 (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1109534
+- 최태원·신현송 AI 대담 "메모리 견조…거버넌스 혁신 시급" (newstopkorea.com) https://www.newstopkorea.com/ko-kr/articles/49677
+- [기로에 선 성남 민생정책①] 청년·복지사업 줄줄이 제동…여야 예산 ... (hankyung.com) https://www.hankyung.com/article/202612115283h
+- [채권-마감] 30년 금리 9.0bp↓…AI 투자 우려에 채권 매력 부각 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449259
+- 현대건설, 평택 '힐스테이트 고덕엘리스트' 2122가구 이달 분양 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2030185
+- 이삭토스트 직원에 쏟아진 찬사… 우리는 ‘알바 노동’을 얼마나 알고... (kyeongin.com) https://www.kyeongin.com/article/1776516
+- [ 이슈 직썰] 구글 고정밀 지도 반출…국회서 안보 공백·플랫폼 종속 우... (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=156754
+- [굿모닝! 이 법안] 기업형첨단도시 조성·육성 특별법안 대기 중 (goodkyung.com) https://www.goodkyung.com/news/articleView.html?idxno=294424
+- [증권 이모저모] 미래에셋자산운용 'TIGER 200커버드콜액티브' 첫 분배금... (goodkyung.com) https://www.goodkyung.com/news/articleView.html?idxno=294420
+- 英 10월 GDP 전월비 0% 성장…예상치 0.1% 하회(상보) (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449257
+- 김용석 대광위원장, 9호선 4단계 연장 적기 개통 주문 (ikld.kr) http://www.ikld.kr/news/articleView.html?idxno=345844
+- [로엘 법무법인 전수련 변호사] 회사에 선고된 벌금, 못 내면 어떻게 되... (ilyoseoul.co.kr) https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526380
+- [기자수첩] 축산 소비침체 장기화, 정부 나서야 (agrinet.co.kr) https://www.agrinet.co.kr/news/articleView.html?idxno=409660
+- 뒤늦은 공시… 투자자 알 권리의 공백 (sisaweek.com) https://www.sisaweek.com/news/articleView.html?idxno=239495
+- 현대차그룹 퇴직 연금 선호도조사에서..미래에셋증권 존재감 부각 (choicenews.co.kr) http://www.choicenews.co.kr/news/articleView.html?idxno=173977
+- 용인시, 내년 예산 4조3992억 확정…본예산 첫 4조 돌파 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=2026121118412566164c878f8fa1_30
+- 정부, 석유최고가격 60원 인하…주유소 기름값 인하 여지 생겨 (busan.com) https://www.busan.com/view/busan/view.php?code=2026121118443471645
+- 강유정 "교통 위반, 남편 운전" 해명…"AI 저작권 보호 법제화 필요"(종... (newsis.com) https://www.newsis.com/view/NISX20261211_0003906080
+- 244억 주고 샀는데 반년 넘게 '텅텅'…손예진 빌딩의 반전 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03958966645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 코스피, '검은 금요일' 또 덮쳤다…미국발 AI 자금난 우려 (magazine.hankyung.com) https://magazine.hankyung.com/money/article/202612115275c
+- 코스피 운명쥔 매운맛 美 FOMC…그래도 시장은 "금리인상 두 번이면 끝"... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121014122719110

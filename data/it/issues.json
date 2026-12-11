@@ -1,82 +1,94 @@
 {
- "updated": "2026-12-11T18:10:44.737280+09:00",
+ "updated": "2026-12-11T19:08:35.358877+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 48,
+   "count": 47,
    "items": [
     {
-     "title": "CU 고객센터 해킹 …이름·전화번호 등 개인정보 500여건 유출",
-     "link": "https://biz.heraldcorp.com/article/10967199?ref=naver",
-     "t": "2026-12-11T18:03:00+09:00",
-     "by": "biz.heraldcorp.com"
+     "title": "[증권가H] 예탁원 \" 해킹 으로 주주 63명 정보 유출 \" 등",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893305",
+     "t": "2026-12-11T19:06:00+09:00",
+     "by": "hansbiz.co.kr"
     },
     {
-     "title": "LG엔솔 글로벌 공장 15곳 멈췄다…‘AI 해킹 공포’에 휩싸인 산업계",
-     "link": "https://ilyo.co.kr/?ac=article_view&entry_id=514049",
-     "t": "2026-12-11T17:58:00+09:00",
-     "by": "ilyo.co.kr"
-    },
-    {
-     "title": "[단독] NHN클라우드 해킹 일파만파…NHN커머스 거쳐 기아까지 피해",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003219",
-     "t": "2026-12-11T17:54:00+09:00",
-     "by": "it.chosun.com"
-    },
-    {
-     "title": "한국예탁결제원 해킹 피해 확대, 주소 이어 성명·실명번호 유출",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028846",
-     "t": "2026-12-11T17:48:00+09:00",
-     "by": "nbntv.co.kr"
-    },
-    {
-     "title": "BGF리테일 고객센터 해킹 … 개인정보 497건 유출",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=03847446645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-11T17:44:00+09:00",
+     "title": "취약점 공개 하루 만에 AI 해킹…\"패치 빨리한 기업, 과징금 깎아줘야\"",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=03975366645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-11T18:56:00+09:00",
      "by": "edaily.co.kr"
+    },
+    {
+     "title": "NHN클라우드 해킹 여파…기아샵 고객 90만명 개인정보 유출",
+     "link": "https://www.newsis.com/view/NISX20261211_0003906068",
+     "t": "2026-12-11T18:37:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "AI 해킹·AI 안경으로 새는 기술…산업부, 민·관 '3단계' 대응",
+     "link": "https://www.betanews.net/article/view/beta202612110116",
+     "t": "2026-12-11T18:32:00+09:00",
+     "by": "betanews.net"
+    },
+    {
+     "title": "금융감독원, ' 해킹 ' 정보유출 현대카드·예탁결제원 현장점검",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612111828300866",
+     "t": "2026-12-11T18:28:00+09:00",
+     "by": "ytn.co.kr"
     }
    ]
   },
   {
    "name": "개인정보",
-   "count": 36,
+   "count": 39,
    "items": [
     {
-     "title": "강남언니, 상담신청 API 비정상 접근 172만 명 개인정보 유출",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42197",
-     "t": "2026-12-11T18:08:00+09:00",
-     "by": "globale.co.kr"
+     "title": "NHN클라우드 해킹 여파…기아샵 고객 90만명 개인정보 유출",
+     "link": "https://www.newsis.com/view/NISX20261211_0003906068",
+     "t": "2026-12-11T18:37:00+09:00",
+     "by": "newsis.com"
     },
     {
-     "title": "CU 고객센터 해킹 …이름·전화번호 등 개인정보 500여건 유출",
-     "link": "https://biz.heraldcorp.com/article/10967199?ref=naver",
-     "t": "2026-12-11T18:03:00+09:00",
-     "by": "biz.heraldcorp.com"
+     "title": "‘강남언니’ 172만명 개인정보 유출…시술·수술 정보에 상담 사진까지...",
+     "link": "https://www.geconomy.co.kr/news/article.html?no=326875",
+     "t": "2026-12-11T18:36:00+09:00",
+     "by": "geconomy.co.kr"
     },
     {
-     "title": "CU 고객센터 서버 뚫렸다…BGF리테일, 이름·연락처 등 개인정보 497건 해...",
-     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306997",
-     "t": "2026-12-11T18:02:00+09:00",
-     "by": "newsquest.co.kr"
+     "title": "'강남언니' 172만명 개인정보 유출⋯성형수술 정보에 상담 사진까지",
+     "link": "https://www.etoday.co.kr/news/view/2659984",
+     "t": "2026-12-11T18:34:00+09:00",
+     "by": "etoday.co.kr"
     },
     {
-     "title": "알뜰폰 개인정보 유출 잇따라...정부, 보안 합동점검",
-     "link": "https://zdnet.co.kr/view/?no=20261211175248",
-     "t": "2026-12-11T17:53:00+09:00",
-     "by": "zdnet.co.kr"
+     "title": "CU 고객센터 해킹 으로 개인정보 497건 유출",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261211182430enU",
+     "t": "2026-12-11T18:25:00+09:00",
+     "by": "yonhapnewstv.co.kr"
     },
     {
-     "title": "CU 고객센터 개인정보 497건 유출",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003217",
-     "t": "2026-12-11T17:50:00+09:00",
-     "by": "it.chosun.com"
+     "title": "NHN커머스 운영 '기아샵' 개인정보 유출 …차대번호도 샜다",
+     "link": "https://dealsite.co.kr/articles/174558",
+     "t": "2026-12-11T18:22:00+09:00",
+     "by": "dealsite.co.kr"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 30,
+   "count": 29,
    "items": [
+    {
+     "title": "[코인 시황] 비트코인, 4만6000달러대로 후퇴…AI發 투매에 지갑 보안 우...",
+     "link": "https://www.newspim.com/news/view/20261211001017",
+     "t": "2026-12-11T18:17:00+09:00",
+     "by": "newspim.com"
+    },
+    {
+     "title": "롯데온 이어 CU까지…유통가 잇단 개인정보 유출 에 ‘보안 비상’",
+     "link": "https://www.mydaily.co.kr/page/view/2026121118120391049",
+     "t": "2026-12-11T18:15:00+09:00",
+     "by": "mydaily.co.kr"
+    },
     {
      "title": "정부, AI발 암호 위협 대응…국가 양자 보안 전략 재점검",
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635572",
@@ -94,18 +106,6 @@
      "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251545",
      "t": "2026-12-11T18:00:00+09:00",
      "by": "sisunnews.co.kr"
-    },
-    {
-     "title": "국가AI전략위원회, 양자 보안 대응 가속…2031년 핵심 암호체계 전환 추...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851305",
-     "t": "2026-12-11T18:00:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "[기고]정상 설비 멈춰 세운 사이버공격, OT 보안 적색등",
-     "link": "https://news.mtn.co.kr/article/2026121117293798788",
-     "t": "2026-12-11T17:56:00+09:00",
-     "by": "mtn.co.kr"
     }
    ]
   },
@@ -113,6 +113,18 @@
    "name": "네이버",
    "count": 26,
    "items": [
+    {
+     "title": "네이버, AI 에이전트 ‘버드’ 막바지 사내 테스트",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323922&inflow=N",
+     "t": "2026-12-11T18:36:00+09:00",
+     "by": "newstomato.com"
+    },
+    {
+     "title": "네이버 AI 비서 '버드' 출격 임박…피클·뮤즈와 정면승부",
+     "link": "https://www.fnnews.com/news/202612111443297880",
+     "t": "2026-12-11T18:22:00+09:00",
+     "by": "fnnews.com"
+    },
     {
      "title": "스타벅스, 전 매장서 네이버 페이 QR 결제 가능 간편결제 선택지 넓혀",
      "link": "https://www.hinews.co.kr/view.php?ud=202612111800405734e2061ec2df_48",
@@ -130,25 +142,19 @@
      "link": "https://www.hankyung.com/article/2026121150991",
      "t": "2026-12-11T17:48:00+09:00",
      "by": "hankyung.com"
-    },
-    {
-     "title": "네이버, '피클' 막고 자체 AI 비서 '버드' 띄운다",
-     "link": "https://www.thelec.kr/news/articleView.html?idxno=66739",
-     "t": "2026-12-11T17:48:00+09:00",
-     "by": "thelec.kr"
-    },
-    {
-     "title": "네이버, '버드'로 개인용 AI 에이전트 시장 참전…뮤즈·피클과 경쟁",
-     "link": "https://www.ajunews.com/view/20261211173730557",
-     "t": "2026-12-11T17:46:00+09:00",
-     "by": "ajunews.com"
     }
    ]
   },
   {
    "name": "에이전트",
-   "count": 21,
+   "count": 19,
    "items": [
+    {
+     "title": "네이버, AI 에이전트 ‘버드’ 막바지 사내 테스트",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323922&inflow=N",
+     "t": "2026-12-11T18:36:00+09:00",
+     "by": "newstomato.com"
+    },
     {
      "title": "메타 ‘뮤즈’ 국내 상륙 첫날 40만명 설치… AI 에이전트 경쟁 가열",
      "link": "https://www.ddaily.co.kr/page/view/2026121118022081422",
@@ -172,48 +178,42 @@
      "link": "https://futurechosun.com/?p=169413",
      "t": "2026-12-11T17:44:00+09:00",
      "by": "futurechosun.com"
-    },
-    {
-     "title": "네이버, 이르면 다음주 AI 에이전트 ‘버드’ 출시",
-     "link": "https://biz.chosun.com/it-science/ict/2026/12/11/RSY5X4O7GNFUREHKNFKPZ5D7DU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-11T17:37:00+09:00",
-     "by": "biz.chosun.com"
     }
    ]
   },
   {
-   "name": "글로벌",
-   "count": 23,
+   "name": "넥슨",
+   "count": 22,
    "items": [
     {
-     "title": "LG엔솔 글로벌 공장 15곳 멈췄다…‘AI 해킹 공포’에 휩싸인 산업계",
-     "link": "https://ilyo.co.kr/?ac=article_view&entry_id=514049",
-     "t": "2026-12-11T17:58:00+09:00",
-     "by": "ilyo.co.kr"
+     "title": "넥슨, '메이플스토리월드' AI 창작 기능 '휙' 시범 서비스 공개",
+     "link": "https://www.news1.kr/it-science/game-review/6384422",
+     "t": "2026-12-11T18:56:00+09:00",
+     "by": "news1.kr"
     },
     {
-     "title": "엘리멘타 ‘실버 팰리스’, 글로벌 사전예약 3500만명 돌파",
-     "link": "https://zdnet.co.kr/view/?no=20261211174928",
-     "t": "2026-12-11T17:50:00+09:00",
-     "by": "zdnet.co.kr"
+     "title": "넥슨 '낙원: LAST PARADISE', 'TGA 2026'서 2027년 3월 글로벌 베타 테스트...",
+     "link": "https://gamefocus.co.kr/detail.php?number=181219",
+     "t": "2026-12-11T18:44:00+09:00",
+     "by": "gamefocus.co.kr"
     },
     {
-     "title": "엔키화이트햇, 코스닥 상장…\"글로벌 AI 보안 시장 공략 가속\"",
-     "link": "https://www.itdaily.kr/news/articleView.html?idxno=243635",
-     "t": "2026-12-11T17:50:00+09:00",
-     "by": "itdaily.kr"
+     "title": "넥슨 '빈딕투스: 디파잉 페이트', TGA서 신규 트레일러 공개… 2027년 1월...",
+     "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228904",
+     "t": "2026-12-11T18:32:00+09:00",
+     "by": "gamechosun.co.kr"
     },
     {
-     "title": "AI 데이터센터·글로벌 PMC, 엔지니어링산업 '새 성장축'",
-     "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230556",
-     "t": "2026-12-11T17:42:00+09:00",
-     "by": "energy-news.co.kr"
+     "title": "[게임 앤 플랫폼] 스마일게이트·엔씨·넥슨 신작 공개…연말 게임 출시 ...",
+     "link": "https://www.seoultimes.news/news/article.html?no=2000103408",
+     "t": "2026-12-11T18:07:00+09:00",
+     "by": "seoultimes.news"
     },
     {
-     "title": "엔키화이트햇, 코스닥 상장…AI 모의해킹·글로벌 사업 확대",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003194",
-     "t": "2026-12-11T17:32:00+09:00",
-     "by": "it.chosun.com"
+     "title": "[게임 NOW] 넥슨·스마일게이트·컴투스·크래프톤·넷마블",
+     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196149",
+     "t": "2026-12-11T17:52:00+09:00",
+     "by": "wikileaks-kr.org"
     }
    ]
   }

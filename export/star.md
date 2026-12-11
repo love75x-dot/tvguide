@@ -1,11 +1,11 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-11 13:10 (한국 시간)
+갱신: 2026-12-11 14:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
+- '솔로지옥4' 이시안, 랄랄 민폐에 결국 욕설 폭발 "XX 시끄럽네" (기사 1건) https://news.nate.com/view/20261210n38490
 - "프라하에서 단칸방 살이" 배우 김지수, 원룸 집 최초공개 [순간포착] (기사 3건) https://news.nate.com/view/20261210n39074
 - "첫만남에 관계 시도하려 덤벼" 남편 고백에 이동건 혼신의 실드 "인간... (기사 9건) https://news.nate.com/view/20261210n39018
 - '♥김우빈' 신민아, 실물 이런 느낌…초근접샷에 '구미호' 시절 소환 (기사 3건) https://news.nate.com/view/20261210n37626
 - '겨드랑이 말리나?'…혜리, 시상식서 때아닌 '소파관람' 논란 (기사 6건) https://news.nate.com/view/20261210n28166
-- 남자들 다 눈 감아…에스파 카리나, 난리날 만한 큐트 섹시 산타걸 (기사 3건) https://news.nate.com/view/20261210n19677
 - '54세' 이윤석, 싹 벗겨진 충격의 탈모 실태…이경규도 깜짝 "가슴 찡해" (... (기사 5건) https://news.nate.com/view/20261210n35355
 - 34기 영숙, 라방 말미 오열…"지난주 母 돌아가셔, 악플 나아져 다행" (기사 3건) https://news.nate.com/view/20261210n22563
 - 차승원, 가난했던 유년시절 떠올리며 울컥 "반지하에 이사만 13번 다녀"(편... (기사 4건) https://news.nate.com/view/20261210n38180
@@ -14,42 +14,42 @@
 - '최동석과 분쟁' 박지윤, 왼손 약지 반지에 크롭티 패션…분위기 확 바... (기사 1건) https://news.nate.com/view/20261211n02675
 - "굶어 죽진 않을 거야" 이혜영, 시스루 입고 30년 모은 명품백 공개…... (기사 1건) https://news.nate.com/view/20261211n02271
 - 강민경, 허리는 한 줌인데 골반이…얼굴 가려도 눈을 못 떼겠네 (기사 1건) https://news.nate.com/view/20261211n00585
-- BTS 진 '몸짱의 멋진 손인사'[포토엔HD] (기사 3건) https://news.nate.com/view/20261211n00677
 - 전진, 유산 아픔 딛고 난자 채취 다시 시작한 ♥류이서 위해 '든든 외... (기사 1건) https://news.nate.com/view/20261211n05071
 - [단독] 김다현, 2027학년도 대학 진학 않기로…"많이 고민하고 설계" (기사 1건) https://news.nate.com/view/20261211n04445
 - 정우성에 '떨떠름'했던 혜리, 이번엔 소파에 기댔다고 논란…가혹한 시선 ... (기사 1건) https://news.nate.com/view/20261211n03755
 - 박민영, 육성재에 기습 만취 키스…'나인 투 식스' 자체 최고 시청률 4.0% ... (기사 2건) https://news.nate.com/view/20261211n04592
 - GD도 그냥 못 지나쳤다…대성 닮은꼴 대만 여배우 게시물에 ♥ '꾹' (기사 1건) https://news.nate.com/view/20261210n34624
 - 제시, '헉' 소리 나는 몸매 근황…"경이로울 지경" (기사 1건) https://news.nate.com/view/20261211n02711
+- '33세' 혜리, 태도 논란만? 드레스+헤어스타일도 '혹평' [엑's 이슈] (기사 2건) https://news.nate.com/view/20261211n05465
 
 ## 최근 연예 기사
-- 【C1 연예읽기】 소양구이보다 뜨거운 결혼 토크! 곽튜브 “아내와 싸울 일 없다”…황보라, 하정우 결혼 뒷이야기까지 (씨원뉴스) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05WURMNHB4S0g4Ul9Ib2xOUE5XdmZIUjRYSWNLOHFnR0RPWTZfa2RTVkNJb0RFS3RxbkRtU1dfNmNIR0lnY1JFRWNOQy1MQjZpSVM4TGdWMjdVWlNCTEFoX295UjFpTW8?oc=5
+- ‘나 혼자 산다’ 김민, 로또 1254회 황금손 출격…산불 진압·재능기부 선행 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4UlZsSksyVWRoSXZ6b3pVVG9yMXU4ZHA4ZXUyS1lDUmNrNlFIcldEanhkalV0NUNvcjdvRjN2MTRtLXlvZTdtZUpOMnZuYWdDWWdwZXIzR0U4bXpvelBuSGMySWJ0Zw?oc=5
+- ‘스타일 워즈’ 종영 혜리, 첫 서바이벌 MC 마치고 스파이 아내로 돌아온다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pNUNrakNCWXdJaXd6UjZ1M1pIYVZLMWxMeWc2c1NLUlczanAwTi1vbjVTRE9SVm1mLU9nZlJteWVXYjZxWmxzSnhaa1J3LWI2bXIyakNB?oc=5
+- 전참시·미우새·런닝맨에 우리 제품 나오게 하는 법…준콤, 인기 예능 PPL 진행 (한국공공정책신문) https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5DdGswWFpNZkRfVW5qVFF0R3R1bHlKVXZuN0xucnJXQ3FkZXMwWGFaV3FocVJBZmRYc3BrZ2hnc0lPUUk?oc=5
+- 14.6% 찍은 ‘굿파트너2’, 이번엔 장나라·김혜윤 앞 멱살잡이 소동 (매일경제) https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zczViX29wZVhBbW84Q2RxT1JxZjRLRlVRelFzTmZvd2dMaXZidHpDNXR1QlNJVjMwNjVJNE1aTHUweDE1bEJkYVZuOUJQRkhSaVpzMEg2Y0hKYTNEM1NMSEJvOU91Zw?oc=5
+- 김유정, 조용히 나눴다…뒤늦게 알려진 통 큰 기부 [투데이픽] (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE9XMVpTRXVFOE50bElnSTdpTDltWkdJMEZxdEs4QzhEbF9KYmljbGhBM2VhUGRtOVdReEc3b1JQMUlhR0M3RTM4UXU0SF9VQTNJYXR6Y09ya2ZwUWdna2g0M3pVdzloUjJjN3UyQXRqcXBxdnI4?oc=5
+- 박민영♥육성재 기습 만취 키스, 자체 최고시청률 (나인 투 식스) (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE9KQzFJZ1RKWl9FbUVLTk9mTW9JY2pGVWlkNTM5amlyZjVlclV4NUdXOHA5SVprVk8tYjJwSENQTmVoV2NfQ29TODFQX2tSQk1DWGJqZllRejF1LXJrcDlSdEoySU82XzVFbUpfTlBR?oc=5
+- 포레스텔라, 15일 시즌송 '디스 이즈 아워 크리스마스' 발매 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kSUNaZnV3bHpxSjhQN3I5a2xGbUEtejB1aWFHUlAweWhsZlR0dV8yMDZFLTlqc3NMUWozU2E3TV8wSGl5clBnWktTbS1ReFV0UmpPMEg0UXFJaHdUaFhKVG5wZUFXUQ?oc=5
+- MBC, 2027년 드라마 라인업 공개..‘라인의 법칙’부터 ‘하얀 스캔들’까지 (브레이크뉴스) https://news.google.com/rss/articles/CBMiR0FVX3lxTFBjc1h4Z1BVZ1ctaXJTYzQ2VVJXb3BBRmVuQlp3LXNDM2g3NTJLTlVGeWFmZjFnaUVITllxMzFVejBHc05JSklV?oc=5
+- 뮤지컬 '시카고' 새 시즌 개막…브로드웨이 다녀온 아이비 "더 떨려" (톱뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE5WVGZyQzBtWl9CMDREVE90TEpqNlI2Rm1zVnVCY1NrUkJWdzQ1UC1NcTNsZXFINVhmY0x4RXJfTVZETWJEUjBLOTlKRmtnc1ZKSXpsbWdobHcyTTJEUlhGWGJzQm1OUEEzQkptWHBjWQ?oc=5
+- 한일 가수 대결에 이어 무당 대결까지…강남, 한일 예능의 단골이 됐다 (스타패션) https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTaFJLUFFVRXQybXJhS0RjdHljVGxnYmYwQ19oVE1wZEQ2dDZLR05hOXpMU2xickpSN1c3NERlVlVZWThteG4wSUtlVS05Z1lvSnhkUTZGclhBbEZ6OTRF?oc=5
+- 기안84, 지예은 청첩장 모임서 깜짝 연애 상담 진행 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hSDQ3ai1SSGxOcVJhYlUtSm5tQXJLT1VxYkxsbzRMSVI4T0wxd2tXR3BKTF8welU1dW1STWRjTmJIeDdSZXFXbkwxZw?oc=5
+- EBS1 ‘보통의 기록 회고’ 12월 14~18일 방송 (한국사회복지저널) https://news.google.com/rss/articles/CBMia0FVX3lxTFBva2o3NFZ6WEVqVUp0aTlVUnZ6cmhaT0NXX2xaM0RyOTVtbGdrMGk4SlFWRDFPazR4bVJnWEl2S2xGb0FzQlEyZFBFS1BqbDhiX2xGNDEzaDlYaGpZUWNCYUF6UTV3UjB5TjZv?oc=5
 - 이것이 한국 예능이다…크리스 에반스·헴스워스, 에픽하이 만나 ‘반식이·햄식이’ 됐다 (스포츠서울) https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VcUprQUNiYzJGS0wxMDBnZkVkYnBFSVdnLTRqRWRmS21WWUx4M2syUlFoVGk5eFNZZzhIRU5Fa0JqbzA4WHFBVXY0RzVXT3RzOXlNMXEydmQ?oc=5
+- 강남, 이번엔 무당부터 밴드까지…한일 예능 접수 나선다 (지피코리아) https://news.google.com/rss/articles/CBMibkFVX3lxTE04T19fYTl4ODZuQmhDU3B6UURJelp1VHJqdTY3enNvc21sQWhnS2xEdGF5M1k4VWVJXzF5UmZOT19WbHhPampBMlpkTEJVOW5yTk1WaTRvdDhIX1VacEdJY1Z1dnNrRjNUeGVwSmZn0gFuQVVfeXFMTThPX19hOXg4Nm5CaENTcHpRREl6WnVUcmp1Njd6c29zbWxBaGdLbER0YXkzWThVZUlfMXlSZk5PX1ZseE9qakEyWmRMQlU5bnJOTVZpNG90OEhfVVpwR0ljVnV2c2tGM1R4ZXBKZmc?oc=5
 - [강일홍의 오늘연예] 아이유에게 무슨 일이?…게시물 전부 삭제·팔로잉 0명 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Ha19tQXhiWHdzODdCdW5CaFBQSUwtaU1qNzBCTDNFWjZJQk5QSHdTNGxHUG1vUGQ0NTAzMEVIS21ReTJDS01SQllGU3FHclUyV0Y1bmJqVndRa0NF0gFXQVVfeXFMT3FnMm02WExhS1BKczJRTDBmRjlnRUt1NFMyUy1lWWM5c08zVWxsZU1udng3bHBDNFpIWjQ4eDEtUDBGdnlrWm9DTnZLRmtqWUhpNlBuSGhv?oc=5
-- 고현정 GD까지 나섰다‥JTBC 악재 속 판 키우는 예능 (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE80RkprLXFVSUVEbllialFGT1NiRWxmNVpTTlBSTmNaM3VBeTFXU0RueFZOX2w2MkJLWTRIdlRvMFBHX0ViLWxNM19fdFdBVWNxZUJ0NDlycW05dDdybXJVVWRLSU9LSTAx?oc=5
 - [공식] 日여행 악플, 누가 책임지나?.."김유정, '역사 공부' 후 1억 기부" 소속사도 몰랐다 [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE84OHIxeXA4Z2VGUU5GRWIxdEx5NTBqanAyQy04TXZIWXlLZ1V3UVExWmVPM0FXcW12VzRPMmVqdXl3R1hWZW1Md201ek1naXlyVTJWMGtfVTJ1bnd1dU9tTkloQ25BNTNiUUY4YXo5NXFob2s?oc=5
-- 오랜 연애 끝에 부부 되는 하정우♥차정원…오는 13일 비공개 결혼식 (www.animalplanet.co.kr) https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3eWtBdHNHRTdxYm0xYkx3Q2IxT2I3YjVmSDRQMTlJTUVKUmRVeDdDMDBaQ19OREpHTktCaFNfaUdvdHdkWG56RGlmVkR5WDIybktQalJoVnZyaUt3MnE1U3dn?oc=5
 - 윤혜진, 공구 부정 시선에 “싫으면 서로를 위해 떠나야” (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTFB3Zms1TVAwOHNZYm0wMzVPeGZ6V0dEOTNvc2sySzlzVXVqanZxSHZiclpqTVZKclNIQTVSbVJ0aFQ3TnJNa2hWVXhiTTBiQWpGTUk3R2kxYmM1SV9Takc3MGFrSU5YNFRTemNGWQ?oc=5
+- ‘요리하는 돌아이’ 윤남노, 다시 취사병 된다…JTBC 새 예능 출격 (알파경제) https://news.google.com/rss/articles/CBMibkFVX3lxTE1kUmNhYUo4djI5TE93b3BzTUlfdGI5b1FsbXRjNFY3ODBIMl8yT0ZNTHZDOGt5SncwU2NBMzZiZkpseFkwT0RkbkdJZFlZeWhuMm13eTRQWk1nem1HTkdVbldtdkd5WWdTLUt1N2tB?oc=5
 - 예능에서 사랑받은 지예은, 댄서 바타와 내일(12일) 결혼…배우와 안무가의 만남 (www.animalplanet.co.kr) https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVUEkzMHo3U00wdFZhSmlRRWZZb1ExTk9pbGlvb1F2ZjFaSjZtdHBndV9tMVIzSWp0NDRORHgyWjFwenVTSmtEZkd4QVVtTmFuNjhIOHk3Q1c2STRBT2pRT0lR?oc=5
 - 하이브가 다른 연예기획사와 차별화되는 10가지 특징 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE80UVlsV0Q3THdGSmQzQjdHQ0hUVHpROWxKb0hTN2QxZVBIaTB0TnZLbGlNUFpiTDhZQkwzUU4yX192aERzd0NhTDV1TQ?oc=5
+- '뜨거운 안녕' 고건한, 아수라 흔드는 치밀한 전략…비열한 악역 텐션 (RNX뉴스) https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FekZSZEZoUUZGY1c1QUdFaVNFdWhmNUNvZEZ6ZlRqdzd3aTZ5Wk1vVEdmcllmNGFNOG52bWVGZU8xLUJUdWRxaXZHT3gycWJOTHhZSEF4bm5LajE1NlBrbUFkaw?oc=5
+- 레드벨벳 조이, 짝사랑 상대 지키는 추적자로…피원하모니 인탁과 로맨스 호흡 (알파경제) https://news.google.com/rss/articles/CBMibkFVX3lxTE5OMXVQMm9DNy1nZk15ZEs3cEt0Z3FrOUh2a1ZZMUR3b21JdTREMUMteGNZVTZWU0RoM3EwNVMxQko5TTRsQ0RwMnE4azJnaW1FbW01aWpRUVBmOVpIMmpTUGZCQWJmOFZHalo2b2hB?oc=5
 - “소상공인 나눔 드라마 1200만뷰 폭발”… KB국민카드 ‘국민극장’, PR·광고 3관왕 싹쓸이 (스마트경제) https://news.google.com/rss/articles/CBMicEFVX3lxTE1wdzdjYjNaWXVhVW9SSlhsd1FsUXRiWGVNVkFXT2FRQ1Q3ZmRmZ1ppZnVOQWpMcmliWnhCTXlHZDdqa0tuZjN5MW1rTWlEOUVRcTBwUkR3LTk2S1E0blJNVlA0eUx4T3dQak51Ri1lT18?oc=5
 - [포토] 스키즈 승민, 음료 들고 몰래 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBvS2ZTeU5XcGhIc2pfRHBhelY5VjNvTklLOGNlYUJlaUJKTW94SkhvUWJYMTg0d0JxMzZXSTZIckxaYk1sdE1OYURob3hNZnVKWkxiSm00UldQdkFCOVhpSzZFYzJqbTA4WFB5REZGNDR0dVl6?oc=5
-- [롯데] 다나카 세이야, 일반인 여성과 결혼 발표 "아내가 나의 전부. 평생 소중히 여기고 계속 사랑하겠다"고 약속 (パ・リーグ.com) https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zR3RpSU0wM05nUmlaZkExRUtmMjZ3S2VoSWlOM2diaDVkUUUtUG84TTB0R1d2TGlDRWxoZm5VLWlRdmxGRldKa2VfRXJza1J5VzZPUTlYSmtMTlJUV0E0?oc=5
-- 김건모, 10년 만에 자작곡으로 컴백..15일 '솔파미레도시라솔' 발매 (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxNc1ZTRlVlOVRuN2lJUHplWlJ3XzZrdG80R2R4dEJqWUxKSEpOTkktXzVmYW1rRjVPcWFkTXFta1J1MW9oc2NxVGZfR1VJaHMyV3NidXFWUHBEX3pmQjVXLVpfTzVxWkhWU0NvMXVrNGhyUzRpekNsZzlwSUVyVjJFMDk4Vlc2aXVyZl83WkEwV0ZEQlXSAacBQVVfeXFMUHlZRHI2YlRZb0ozckVUaEVWUjBkcXFHRWg1X090TzNnX1Z5MEE1T0dxNHAzSnVRS2FNYnBfZXhHaHhaUzhjWHl4U2tGbUVDWGN5b3lFM0xRT04xajRXZE1LWElvRUtudy10MTFENlRRY0xkdWI0ZjJHWU15aFhYbThfUzlZbGx1aW9OTWVLUlRnMFZRb2FlMDM5MC03WTk3d21VTTVUT00?oc=5
+- ‘100일의 거짓말’ 김유정, 독립운동 후손 지원 위해 1억원 기부 (매일경제) https://news.google.com/rss/articles/CBMiRkFVX3lxTFBqWndtYWxKM0NfWFVBcF9lcWtMejZvOC1zSkhZSVFleVh5Q19ZdnROZmo0ZWRzd2FGODJqNzNvZ0ZVSUQtclE?oc=5
+- tvN 진짜 잘하네…’2.3억 뷰’ 달성→동시간대 ‘1위’로 연일 화제인 韓 예능 (TV리포트) https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aOWk5aXgxelBOT3RGOTNheVpDT2NzWWl4bExvRVprRzQ2UzE0bDFtSkxwNE55d0t6dnN6R1JqLW1wRnZsZmJUU2Iyc3Q5RTA4UDI0cXpQNWo1a0Y3VmfSAWNBVV95cUxQb2lBeXdJOTlDZllsLXlVaFMyX1JIN2FZUDQ1cm0yY0VWeGtDZkdrdTExWUpXcjFYXzl0NE15YXlmelY1QVpzcVZqMFZQTUVLeWc4RUZSdXN2NzRwWWwxeFYyMjg?oc=5
 - 장나라 ‘굿파트너2’ 14.6% 찍고 지원군까지 왔다‥이민혁 OST 합류 (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE54YnVUeEQwWUxzeEVHY1k0bW5adzhWUWZzcDBZYVlaRHAzLVFuMEI2T0Y0c1A1a2NiVGFlMTdlc3FPMGtDNkJzX2dxRG94VXR5WmJ4QUo0NFZTY3dYTm1jMU9YM2dPdjZf?oc=5
 - [포토] 스키즈 한, 횡단 네온 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE1iZ1pnRmM0TFg5V0g3NENTaHNpeFVkQmNoNG8zR1lDZlA0TmFhdkc4Y1VDMFBwS0I5aEFQUTB5NFE5T2o4clZJS0RhamluQUg2RFY4ZHppNzRYVjhXdHdFeW1xRkpraVVYN3FIeUJlTWN0bl9X?oc=5
 - 이규한, ♥솔비와 데이트 중 진땀…“결혼하려면 원래 이렇게 할 게 많나” (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE1HRlNLVFkydGJ0dDV2QTljZkJOaWFHOThyM3RsMlh5bng2SHlQelF1U3JhZG1pTkV3Mi1JdzlEZGNncWtyaWY4d0lkcURfTWFFYmxlcjd2QVlzVUY4Q2xrbjIzWkJpYlJTak51VDJn?oc=5
-- [엔터, 지금 뉴시스] GD는 남고, 하정우는 간다 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UUlVSVmdRV0ZWSjFTM0M5OTctVlRaeEhUcldCa1NrQ0NHWUlOb3I0dk9fck1hd1p4eUhVZ2pIRzJVYkJ6Yll6dE01T01EZjkyenk0dVNXYUJFQUQxQUlaVdIBeEFVX3lxTE14X3gtY0dHeWQ2MDNkR0RnZU8tVmFnamNHZ1VjNkt6djc2RHBaakhjSUgwWkpxTkF4SDd5V0lzVDJNejJQR0pFS2h5Zko2MjVzWHNFcGhMNERTLUZjdU9qaElBQzhmOVN1QkJhNzlSSlB4N2R3ZHBqUA?oc=5
 - '최애로그'→'굿데이2'…JTBC, 2027년 예능 라인업 강화 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zTGc1RUQtRlpIaUlFNEpyWHN2NnB3LW5kWGpGT3FZaVRjY3VCN2V2RVZMMHc4YVdITTk3dFh6RUxBUld6UzMxMnotb3p1bVhmVGhTaVdKR3JVNzdM0gFXQVVfeXFMT3ZicEd3NG5Sb1JoWll6YXNIc25VcWxYZUpjLVZLb1k4YnFQUHJtVWtvZGpNYk9sT2FKVnFsN2wtc0tVdDZTcWl4aEtreXFURVBta3piLW9B?oc=5
-- 원스토어, 中 AI 숏드라마 매칭 행사 참가...‘원드라마’ 협력사 발굴 박차 (아시아에이) https://news.google.com/rss/articles/CBMibkFVX3lxTFA5MUptYmEyMjM4WW1CSXYwdUphTktVSm5SVGczekRaY3hlNEdRbmVoM0R6Q1hyRWdZN0lBcG9kclhTQkdfRE9hdzB0UmFlY0lpeHpZWkNNUHBRTU9JcVROZGFDSkUtS1RMTkxITlNn0gFuQVVfeXFMUDkxSm1iYTIyMzhZbUJJdjB1SmFOS1VKblJUZzN6RFpjeGU0R1FuZWgzRHpDWHJFZ1k3SUFwb2RyWFNCR19ET2F3MHRSYWVjSWl4ellaQ01QcFFNT0lxVE5kYUNKRS1LVExOTEhOU2c?oc=5
-- 축의금과는 또 다른 선물…기안84가 지예은의 결혼을 위해 직접 준비한 것은? (스타패션) https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJNHF0VUx4eG81ZHVkanc4Z0RLSzM2SmVRcVprMUtzdGFTZGk4a21LMUlGUnFFaE5tMHBaOEI4cVJyalc0ZUVVbEdJakJYX21OcUx4bjhtODVnRG96TEJJ?oc=5
-- JTBC, \'굿데이2\'→고현정 \'최애로그\'…예능 라인업 강화 (티브이데일리) https://news.google.com/rss/articles/CBMia0FVX3lxTE1Sbi1sOHNJcGZxUTZySTZ0OFVlT25PXzZ5YzhLMDVkVERqVG1XUU9UTW1nN1VjZ2w5alpNQndDenN1bWIwTDh0RWswNTBaeVRUNDl3dXJ4cHM4T05ERGpHSGIwbFJjUlhmNHJ3?oc=5
-- [포토] 스키즈 현진, ACDC 하이웨이 SLEEP (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE8xX0dCS21iNUZZYmFUTnJON2pZNGJ3SnBMR1pFVk9uRXR6cV9xZHE3VjU2Rkx0aFZqbWdFNGJsOWlhWGhaOVNYMmNUSVVYNkNKWWRibUt2TERPOUY2ZlNaNk8tbWF5ZkxQaHhwSDZSSmJLNll2?oc=5
-- 예원, 아이돌 연습생 출신 사장님으로…‘시고르 아모르’ 합류 (앳스타일) https://news.google.com/rss/articles/CBMiakFVX3lxTFBBRUpUY1g2Vkt0ZFJndWdTZUJ3Z2xTNkhEWkViQVBnTWgzcnM3S2ItREFYOU10UkhMVnFZNXNlM3JmcDJsX0U1ZHg5SGxlNVBkZV9WSWxpSGtpUEhuLVd2UHI2bUpvVm8xdFHSAW5BVV95cUxNRXVJS2xLM1d5Vl9ZeUYwOGVaRUVfajl3SzRyWGZTb2tZMU90N29qV1pGZk83OVlUdVA4bkZ5VTBDaWFQUlFNVk9KRFl2cDF2eEdCYXIwWGFtMkpTaVkwMVVzSEtiVzFFVXhoQThLQQ?oc=5
-- 강남, \'한일 무당전\'부터 \'밴드왕\'까지…한·일 예능 종횡무진 출격 (티브이데일리) https://news.google.com/rss/articles/CBMia0FVX3lxTE1WU1lDaklTdUZoMUVoR29nQUsxVlR4eTM4U1NBVk53NF9GcG9KMElySGg2dXR3REN3QjhaWUR3RVZMaFYzOHJnYW5aZ1BtbEE5ajdwSV95R0pIVU5Rd1JHd25PQXRuNmlJQURR?oc=5
-- 어차피 대상은 '김부장'?..진짜 차원이 다르다, '2026 SBS 연기대상' 역대급 흥행작 풍년 (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE9YWHNrZGYyQkI2YTdHOFo5NlRMaFNjNElhUWdGV1VjOFhoZlVVU3g2NXc0YW1CMnJQeUZMY2cwU3lCQmRLOWZGckJmVi1ranluTzNsRWd2akhjMVJ4Tl9MYy1zNmtLX0FTaWc5bTIzYU9MUlk?oc=5
-- 베트남 드라마: 일상 이야기의 매력. (Vietnam.vn) https://news.google.com/rss/articles/CBMihwFBVV95cUxPRmhuUk5NVVAyS0lQUUQ4VTFxMWg3aFktb2ZMYTVRZ3Q4MkJwMGxQUloyNVJBdDVNYXBFLW5hZktXbl9iY1hOTXI2NmN1LWdGV1pNcnZGaGw1aVhuVk5uZml3c3B3V051Q01DejU0THVybW9tSGNzQnpJMklfTDNVdHR3ZWs2TUE?oc=5
-- 이민혁, 드라마 ‘굿파트너2’ OST 합류. “오늘(11일) 네 번째 OST ‘워킹 얼론’ 발매” (RNX뉴스) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9PSjJPRTYtbzlqMXdhaWMzLVhNZ3RqTFVsUTFNYnRqSk42XzA2R1Y3d2U2VWtHUVpRYmdyN2FWVkpqNnBKbGxpVVZ6c1ZEV3htVXc4NVh6amtTNTRzQWtVbFpxZw?oc=5
-- [포토] 스키즈 방찬, 뚜렷한 금발 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE53dV9hM0N3S0dlRzFkQzNmRFM5TnExQmNlUnBUY2tnRlBSNU8zTk1ORWFHRXg4TFFnTlM0TXNXV01hMXlEMXVxY3VrNWFEUW1iMU9LcVltbkpJOGZuM2htS3VJVWZGMk14bUo3bjRtQVFxZjRf?oc=5
-- '닥터X' '김부장'부터 '굿파트너2'까지⋯'SBS 연기대상' 행복한 고민 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rSWhKVnIya2F4NU1OdmVMdTZwaGdLaUhDV1E1ekVQWVVVdWdxUV9TWnlsU3hwT3VpQVZvSXkxaEZ5cGdEangtdml2Y3Q0ZVk?oc=5
-- ‘80억 사나이’ 하영민, 3년 열애 끝 결혼... 12일 결혼식 올린다 (인사이트) https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wMG0tQ0tnSS1EbG1vdnp5bFRFbmhOc2xrcklhYUFiTmhXS2l4MTJlUEphTGZ1OHl6Y0FCc3NYTVdwRVpxY2xMR3k1Smp5dw?oc=5

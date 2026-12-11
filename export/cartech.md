@@ -1,19 +1,19 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-12 00:10 (한국 시간)
+갱신: 2026-12-12 01:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **현대차그룹** (언론사 66곳)
    - 현대차그룹, 협력사 미래차·로봇 전환에 8.5조원 규모 상생협력…중기... https://www.venturesquare.net/1136629/
    - 현대차그룹, 협력사 미래차·AX 전환에 '8.5조' 규모 상생 지원 나서 https://www.todaykorea.co.kr/news/articleView.html?idxno=410173
    - 현대차그룹, 협력사에 8조5000억원 지원…"전동화·AI 전환 가속" https://www.gpkorea.com/news/articleView.html?idxno=149562
-2. **중국산 부품** (언론사 19곳)
+2. **중국산 부품** (언론사 20곳)
+   - 그리어 미 무역대표 "한국차, 중국산 부품 세탁"… 관세 압박 강화 https://news.mtn.co.kr/article/2026121200282314530
    - "한국 車업체, 중국산 부품 세탁" https://www.mk.co.kr/article/12232384
    - 미국 무역대표 "한국 기업이 중국산 부품 '세탁'해 수출” https://news.jtbc.co.kr/article/NB12332647?influxDiv=NAVER
-   - 美무역대표 "韓, 중국산 부품 수입해 세탁…美기업에 피해" 주장 https://www.news1.kr/world/usa-canada/6384578
 3. **로봇** (언론사 28곳)
    - 가트너, 2027년 스마트 로봇 시장 71조원 전망…2029년 다기능 로봇이 시... https://www.venturesquare.net/1136673/
    - 현대차그룹, 협력사 미래차·로봇 전환에 8.5조원 규모 상생협력…중기... https://www.venturesquare.net/1136629/
    - [위클리_피지컬AI] 영상이 아닌 물리법칙으로 로봇 학습을 진행하려는 ... https://it.donga.com/110120/
-4. **전기차** (언론사 24곳)
+4. **전기차** (언론사 22곳)
    - "영국, 중국산 전기차 관세 인상으로 가닥"…EU와 발맞추나 https://www.yna.co.kr/view/AKR20261211180700085?input=1195m
    - 영국, 중국산 전기차 관세 인상 검토… EU의 '메이드 인 유럽' 참여 위한... https://www.newspim.com/news/view/20261211001099
    - 영국, 중국산 전기차 관세 인상 추진…비야디·체리 가격 인상 초읽기 https://www.g-enews.com/view.php?ud=2026121121060883022bd56fbc3c_1
@@ -55,18 +55,18 @@
 
 ## 지금 IT 이슈
 1. **유출** (언론사 46곳)
+   - "마크롱·올트먼·해리왕자·졸리…유명 인사 여권정보 유출"(종합) https://www.yna.co.kr/view/AKR20261211175151085?input=1195m
    - 해외여행 다녀왔는데 여권 정보 유출 ?…6개국 출입국 시스템 해킹 의혹 https://www.radiokorea.com/news/article.php?uid=512319
    - 에어프레미아, 분석 서비스 '믹스패널' 불법 접근에 개인정보 유출 https://www.globale.co.kr/news/articleView.html?idxno=42205
-   - 마크롱·올트먼·해리 왕자·졸리…세계 유명 인사 여권 정보 유출 정황 https://www.ikbc.co.kr/article/view/kbc202612110086
 2. **해킹** (언론사 39곳)
    - NHN 클라우드 해킹 여파 확산…이번엔 기아샵 90만명 개인정보 털렸다 https://news.mtn.co.kr/article/2026121120274242004
    - 해외여행 다녀왔는데 여권 정보 유출 ?…6개국 출입국 시스템 해킹 의혹 https://www.radiokorea.com/news/article.php?uid=512319
    - [동아시론/김승주]AI 해킹이 드러낸 한국 보안 의 민낯 https://www.donga.com/news/Opinion/article/all/20261211/135187237/2
 3. **보안** (언론사 27곳)
+   - 빌 게이츠 "AI 보안 위협, 공포마케팅 아냐…매주 발생할 것" https://www.newsis.com/view/NISX20261212_0003906192
    - [동아시론/김승주]AI 해킹이 드러낸 한국 보안 의 민낯 https://www.donga.com/news/Opinion/article/all/20261211/135187237/2
    - 국가AI전략위, 양자 보안 전략 논의…“핵심기반시설 PQC 전환해야” https://www.etnews.com/20261211000375
-   - 개인정보 지키려면 이것부터…사이버보안 CEO가 꼽은 보안 수칙 6가지 https://www.digitaltoday.co.kr/news/articleView.html?idxno=722161
-4. **네이버** (언론사 24곳)
+4. **네이버** (언론사 23곳)
    - 네이버 AI 비서 이름은 '버드'…이르면 다음주 출시 http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110168&t=NN
    - 네이버 AI 에이전트 '버드', 이르면 내주 출시 …추천부터 구매·예약까지 https://www.ebn.co.kr/news/articleView.html?idxno=1734448
    - 네이버, AI 에이전트 ‘버드’ 막바지 사내 테스트 http://www.newstomato.com/ReadNews.aspx?no=1323922&inflow=N
@@ -80,6 +80,9 @@
    - 좀비 생존 게임 '낙원', 2027년 3월 글로벌 베타 테스트…TGA서 신규 트레... https://www.sportschosun.com/entertainment/2026-12-11/202612110100071510005519
 
 ## 최근 자동차·오토바이 소식
+- 현대차, 미래차 전환 위해 협력사에 8조 쏜다 (chosun.com) https://www.chosun.com/economy/industry-company/2026/12/12/NNXJY7ZEFBFVRGCWDNROOR3L3U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 그리어 미 무역대표 "한국차, 중국산 부품 세탁"… 관세 압박 강화 (mtn.co.kr) https://news.mtn.co.kr/article/2026121200282314530
+- 안드로이드 오토 ‘시엘로’ 발표 없이 풀렸다…지도 전체 화면인데 위... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182581
 - 마이크론, 세계 첫 차량용 LPDDR6 공급… 자율주행 ·휴머노이드 AI 시장 선... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=851322
 - "영국, 중국산 전기차 관세 인상으로 가닥"…EU와 발맞추나 (yna.co.kr) https://www.yna.co.kr/view/AKR20261211180700085?input=1195m
 - 중부발전, '2026년 AX 추진위원회 성과 공유회' 개최 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261211500041
@@ -97,11 +100,17 @@
 - 폭스바겐, 독일 드레스덴에 차량용 반도체 연구개발 허브 설립 추진 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121122393732992bd56fbc3c_1
 - 가트너, 2027년 스마트 로봇 시장 71조원 전망…2029년 다기능 로봇이 시... (venturesquare.net) https://www.venturesquare.net/1136673/
 - ‘갑질대마왕’ 이해욱 “나가 개XX야” 해고···찍힌 임원 지하 4층 ... (weekly.khan.co.kr) https://weekly.khan.co.kr/article/202612112241001
-- ‘갑질대마왕’ 이해욱 “나가 개XX야” 해고···찍힌 임원 지하주차... (weekly.khan.co.kr) https://weekly.khan.co.kr/article/202612112241001
-- 미국 무역대표 "한국 기업이 중국산 부품 '세탁'해 수출” (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12332647?influxDiv=NAVER
-- 현대차그룹, 협력사 미래차·로봇 전환에 8.5조원 규모 상생협력…중기... (venturesquare.net) https://www.venturesquare.net/1136629/
 
 ## 최근 IT 소식
+- "마크롱·올트먼·해리왕자·졸리…유명 인사 여권정보 유출"(종합) (yna.co.kr) https://www.yna.co.kr/view/AKR20261211175151085?input=1195m
+- 샤오미 워치 6, 배터리 1,200mAh로 29% 키우고도 무게는 9g 줄였다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182585
+- 서울대 의대 413~414점…정시 합격선 8~10점 낮아질 듯 (joongang.co.kr) https://www.joongang.co.kr/article/25486891
+- 빌 게이츠 "AI 보안 위협, 공포마케팅 아냐…매주 발생할 것" (newsis.com) https://www.newsis.com/view/NISX20261212_0003906192
+- '합종연횡' 나선 K-방산…AI·무인체계· 반도체 동맹 가속 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=357223
+- ‘AI 부채 공포’에 코스피 5% 급락… 외국인 2.7조 팔아치워 (chosun.com) https://www.chosun.com/economy/stock-finance/2026/12/12/INWDM4DWGBFTVEXBAU6UEJVMAE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- AI칩 밀반출 막으려… 엔비디아, 판매 대신 임대 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/12/R4RUZRAL4JHSZH7LI2TTHFAQRE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 두산 오너 5세 박상수·박상우 나란히 상무 승진… 반도체 ·미래사업 담... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779826
+- 美 라스베이거스에서 새해 업무 보고받는 기관장들 (chosun.com) https://www.chosun.com/national/weekend/2026/12/12/PSZAQH6MGJAUJNIBU6BYENDTYE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 안드로이드 오토 ‘시엘로’ 발표 없이 풀렸다…지도 전체 화면인데 위... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182581
 - 마크롱·해리왕자·올트먼·게이츠 등 여권 정보 털려 (newsis.com) https://www.newsis.com/view/NISX20261211_0003906179
 - 브릴스·하이젠알앤엠 급등…로봇株 강세 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797002492695184276
@@ -113,12 +122,3 @@
 - [전라 Insight] 김동열의 성공한 정책들-한국 석유화학 구조 대전환 (jeollailbo.com) http://www.jeollailbo.com/news/articleView.html?idxno=819404
 - 저출산·고령화 시대, 국가 생존 전략 다시 짠다...'대한민국, 인구의 판... (nc.press) https://www.nc.press/news/articleView.html?idxno=633179
 - 해커가 17일 걸릴 작업, AI는 하루면 가능 (joongang.co.kr) https://www.joongang.co.kr/article/25486855
-- 빌 게이츠 "공포 마케팅 아니다…AI發 사이버 공격, 매주 닥친다" (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=581654&class=42&grp=
-- [사설] ‘사회적 교섭’ 내건 민주노총, 타협안 제시가 첫걸음이다 (sedaily.com) https://www.sedaily.com/article/20125832?ref=naver
-- 대형마트 휴무일? 이마트·롯데마트·홈플러스·코스트코 '제철 할인전... (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612110250
-- '전 국민 무료 AI ' 출시 D-3…인공지능 일상이 된다 (tf.co.kr) https://news.tf.co.kr/read/economy/2400120.htm
-- [주간사모펀드] 칼 빼든 TPG…카카오, 모빌리티 지배력 잃고 인적분할도... (tf.co.kr) https://news.tf.co.kr/read/economy/2400179.htm
-- 405점이면 수도권 의대 노려볼만…‘잘나가는 반도체 학과’ 합격선 무려 (mk.co.kr) https://www.mk.co.kr/article/12232405
-- 美 우주 데이터센터 100만 기 추진…韓 업계 "소량 맞춤 제작으론 한계... (mtn.co.kr) https://news.mtn.co.kr/article/2026121016313757612
-- NHN 클라우드 해킹 여파 확산…이번엔 기아샵 90만명 개인정보 털렸다 (mtn.co.kr) https://news.mtn.co.kr/article/2026121120274242004
-- “AI 암호위협에 핵심시설은 ‘철벽방어’, 기타시설은 ‘복원력’ 지원... (munhwa.com) https://www.munhwa.com/article/11638167?ref=naver

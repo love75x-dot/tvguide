@@ -1,16 +1,16 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-12 00:10 (한국 시간)
+갱신: 2026-12-12 01:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 55건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
-- **치매** (질환·증상, 기사 19건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
+- **치매** (질환·증상, 기사 20건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
 - **폐암** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은
 - **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은, 부작용
 - **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **커피** (식품·제철, 기사 9건) · 많이 다룬 방향: 효능, 부작용, 먹는 법, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **감기** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 - **다이어트** (운동·생활, 기사 7건) · 많이 다룬 방향: 에 좋은
-- **감기** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
 - **고혈압** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
 - **당뇨** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 - **관절염** (질환·증상, 기사 4건)
@@ -18,6 +18,12 @@
 - **우유** (식품·제철, 기사 4건) · 많이 다룬 방향: 먹는 법
 
 ## 최근 24시간 건강 소식
+- “한 끼도 안 먹었다” 송가인, 살 빠진 비결일까… 대사 건강에는 독 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101336.html
+- 팔다리에 힘빠지고 발음이 어눌…혹시 이 질환?[몸의경고] (newsis.com) https://www.newsis.com/view/NISX20261211_0003905592
+- [건강꿀팁] '숨 멈춤' 목격하면 병원에 가세요, 수면다원검사로 확진합... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182584
+- 3시간 내리 앉아 있으면 치매 위험… 틈틈이 스쿼트라도 해야 (chosun.com) https://www.chosun.com/culture-life/book/2026/12/12/TDBIWDLK2JCCFHKRJ6UB67RD3I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 코 훌쩍훌쩍 우리 아이, 감기 아닐지도 몰라요 (joongang.co.kr) https://www.joongang.co.kr/article/25486882
+- "뛸 때 가슴 아프면 즉시 멈춰야"…의사가 말하는 달리기 '위험 신호' (newsis.com) https://www.newsis.com/view/NISX20261210_0003904032
 - [전라 Insight] "몸 만큼 중요한 정신건강, 지역이 함께 돌봐야" (jeollailbo.com) http://www.jeollailbo.com/news/articleView.html?idxno=819402
 - “전골에 사리 대신 ‘이 음식’ 넣었더니?”…혈당 부담 덜고 단백질까... (kormedi.com) https://kormedi.com/?p=2923294
 - “오래 못 산다”는 말에 다이어트 결심… 40대 남성이 10kg 뺀 방법 ‘두... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101823.html
@@ -42,9 +48,3 @@
 - 다 쓴 마운자로, 감기약 어디에 버릴까…"폐의약품 수거함에" (mbn.co.kr) http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5235884
 - 질병청 "지금이라도 접종"... 독감 입원환자 7년 만에 최다 [자막뉴스] (ytn.co.kr) https://www.ytn.co.kr/_ln/0134_202612111915539531
 - 독감 입원환자 7년 만에 최다...확진 후 사망도 급증 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612111912553902
-- 아침 공복에 먼저 먹지 말아야 것들…‘당뇨 전 단계’, 체중에 어떤 변... (kormedi.com) https://kormedi.com/?p=2923318
-- 아침 공복에 먼저 먹지 말아야 할 것들…‘당뇨 전 단계’, 체중에 어떤... (kormedi.com) https://kormedi.com/?p=2923318
-- 살기 좋은 곳 찾으려면 ‘그 동네 강아지 수명’을 봐라 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102424.html
-- 건강 챙기려 먹었다가 간 손상?...식약처 "국내 보고 없어" (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110155&t=NN
-- 신고자와 주변인까지 말려 죽이는 보복소송: 흥사단 투명사회 운동 본부... (slownews.kr) https://slownews.kr/171031
-- “감기겠지 했는데, 젖도 잘 안 먹네”… 놓치지 말아야 할 아기 행동 3... (kormedi.com) https://kormedi.com/?p=2921745

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:10:49.567505+09:00",
+ "updated": "2026-12-12T01:08:46.568015+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
@@ -58,7 +58,7 @@
   },
   {
    "name": "부동산 호재",
-   "count": 23,
+   "count": 21,
    "pinned": true,
    "items": [
     {
@@ -222,44 +222,8 @@
    ]
   },
   {
-   "name": "석유 최고가격",
-   "count": 25,
-   "items": [
-    {
-     "title": "정부, 5개월 반 만에 석유 최고가격 인하… 기름값 1700원대 전망",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456839",
-     "t": "2026-12-11T23:00:00+09:00",
-     "by": "newscj.com"
-    },
-    {
-     "title": "석유 최고가격 6개월 만에 리터당 60원 인하, 12일부터 적용",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454345",
-     "t": "2026-12-11T20:46:00+09:00",
-     "by": "businesspost.co.kr"
-    },
-    {
-     "title": "석유 최고가격 리터당 60원 인하⋯ 적용 기간도 2주로 ‘단축’",
-     "link": "https://www.viva100.com/article/20261211500732",
-     "t": "2026-12-11T20:02:00+09:00",
-     "by": "viva100.com"
-    },
-    {
-     "title": "석유 최고가격 5개월 만에 내렸다…휘발유·경유·등유 60원씩 인하",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103088",
-     "t": "2026-12-11T19:46:00+09:00",
-     "by": "newsian.co.kr"
-    },
-    {
-     "title": "내일부터 석유 최고가격 리터당 60원 인하…적용 기간 2주로 단축",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124339",
-     "t": "2026-12-11T18:44:00+09:00",
-     "by": "bbsi.co.kr"
-    }
-   ]
-  },
-  {
    "name": "60원 인하",
-   "count": 25,
+   "count": 24,
    "items": [
     {
      "title": "정부, 휘발유·경유·등유 최고가격 L당 60원 인하…12일 0시 적용",
@@ -294,9 +258,87 @@
    ]
   },
   {
-   "name": "금리",
-   "count": 22,
+   "name": "석유",
+   "count": 33,
    "items": [
+    {
+     "title": "[알파분석] 석유에서 반도체로…달러 패권을 지탱하는 힘이 바뀌고 있다",
+     "link": "https://www.tokenpost.kr/news/insights/453539",
+     "t": "2026-12-12T01:10:00+09:00",
+     "by": "tokenpost.kr"
+    },
+    {
+     "title": "6개월 전보다 유가 25% 높은데, 석유 최고가 내린 정부",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/12/ZET7NLP74RBV7PG3FTXTF5PFWU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-12T00:44:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "[사설] 비상상황 아닌데도 또 연장한 석유 최고가격제",
+     "link": "https://www.hankyung.com/article/2026121151491",
+     "t": "2026-12-12T00:20:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "정부, 5개월 반 만에 석유 최고가격 인하… 기름값 1700원대 전망",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456839",
+     "t": "2026-12-11T23:00:00+09:00",
+     "by": "newscj.com"
+    },
+    {
+     "title": "6개월 만에 석유 최고가 60원 하락…공급가 휘발유 1724원·경유 1713원",
+     "link": "https://www.g-enews.com/view.php?ud=202612112042447677923c501012_1",
+     "t": "2026-12-11T20:48:00+09:00",
+     "by": "g-enews.com"
+    }
+   ]
+  },
+  {
+   "name": "코스피",
+   "count": 18,
+   "items": [
+    {
+     "title": "‘AI 부채 공포’에 코스피 5% 급락… 외국인 2.7조 팔아치워",
+     "link": "https://www.chosun.com/economy/stock-finance/2026/12/12/INWDM4DWGBFTVEXBAU6UEJVMAE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-12T00:45:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "코스피 5.36% 급락 5,064…삼성전자 4.0%·SK하이닉스 5.8% 하락",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635663",
+     "t": "2026-12-12T00:36:00+09:00",
+     "by": "cbci.co.kr"
+    },
+    {
+     "title": "SK하이닉스 인버스2X 15.8%↑…반도체· 코스피 200 인버스 강세",
+     "link": "http://www.kjdaily.com/article.php?aid=1797002881695182276",
+     "t": "2026-12-12T00:30:00+09:00",
+     "by": "kjdaily.com"
+    },
+    {
+     "title": "코스피 200 상품 거래 4.4조…급락장에도 18.38% 감소",
+     "link": "http://www.kjdaily.com/article.php?aid=1797002492695181276",
+     "t": "2026-12-12T00:24:00+09:00",
+     "by": "kjdaily.com"
+    },
+    {
+     "title": "두산에너빌리티 주가, 코스피 5%대 급락에 약세…새주 흐름 이목",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635608",
+     "t": "2026-12-12T00:06:00+09:00",
+     "by": "cbci.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "금리",
+   "count": 18,
+   "items": [
+    {
+     "title": "국고채 금리 일제히 하락…3년물 연 3.555%·10년물 3.642%",
+     "link": "http://www.kjdaily.com/article.php?aid=1797002582695180276",
+     "t": "2026-12-12T00:26:00+09:00",
+     "by": "kjdaily.com"
+    },
     {
      "title": "미 연준, 1월 금리 인상 확률 70% 육박…월가 긴축 장기화에 초긴장",
      "link": "https://www.jemin.com/news/articleView.html?idxno=851318",
@@ -320,84 +362,42 @@
      "link": "https://www.segye.com/newsView/20261211511201?OutUrl=naver",
      "t": "2026-12-11T23:06:00+09:00",
      "by": "segye.com"
-    },
-    {
-     "title": "금리 인상에 커진 부담… 美신용평가사 “내년 만기 사모사채 올해 4배...",
-     "link": "https://biz.chosun.com/international/international_economy/2026/12/11/57LLIOZRSRC2PPNYKEJI2H7X6A/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-11T21:47:00+09:00",
-     "by": "biz.chosun.com"
     }
    ]
   },
   {
-   "name": "코스피",
-   "count": 18,
+   "name": "한준호",
+   "count": 15,
    "items": [
     {
-     "title": "코스피 200 상품 거래 4.4조…급락장에도 18.38% 감소",
-     "link": "http://www.kjdaily.com/article.php?aid=1797002492695181276",
-     "t": "2026-12-12T00:24:00+09:00",
-     "by": "kjdaily.com"
+     "title": "[사설] 대통령 지지율 최저, 탄핵과 한준호에 돌아선 민심",
+     "link": "https://www.joongang.co.kr/article/25486880",
+     "t": "2026-12-12T00:35:00+09:00",
+     "by": "joongang.co.kr"
     },
     {
-     "title": "두산에너빌리티 주가, 코스피 5%대 급락에 약세…새주 흐름 이목",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635608",
-     "t": "2026-12-12T00:06:00+09:00",
-     "by": "cbci.co.kr"
+     "title": "李 지지율 ‘취임 후 최저’ 35%… 曺 탄핵·한준호 겹악재",
+     "link": "https://www.kmib.co.kr/article/20261211500623",
+     "t": "2026-12-12T00:00:00+09:00",
+     "by": "kmib.co.kr"
     },
     {
-     "title": "코스피 , 5%대 낙폭에 5000선 위태...삼성전기, SK하이닉스 등 하락",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448545",
-     "t": "2026-12-11T21:30:00+09:00",
-     "by": "econonews.co.kr"
+     "title": "[사설]李 지지율 ‘취임 후 최저’… 한준호 인사부터 바로잡아야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261211/135187296/2",
+     "t": "2026-12-11T23:31:00+09:00",
+     "by": "donga.com"
     },
     {
-     "title": "'또 폭락' 코스피, 연말까지 이대로 쭉?…다음주가 더 중요해진 이유",
-     "link": "https://www.etnews.com/20261211000373",
-     "t": "2026-12-11T21:20:00+09:00",
-     "by": "etnews.com"
+     "title": "쏟아지는 한준호 풍자 \"설거지 알바=수중 세라믹 기술자\"",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04273846645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-11T23:15:00+09:00",
+     "by": "edaily.co.kr"
     },
     {
-     "title": "코스피 전 업종이 하락했다…외국인 투매에 도로 5천피",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889385&plink=ORI&cooper=NAVER",
-     "t": "2026-12-11T20:37:00+09:00",
-     "by": "sbs.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "철도",
-   "count": 14,
-   "items": [
-    {
-     "title": "충남도의회, 중부권 동서횡단 철도 조기 착공 ‘4대 전략’ 제시",
-     "link": "https://www.metroseoul.co.kr/article/20261211500388",
-     "t": "2026-12-11T22:14:00+09:00",
-     "by": "metroseoul.co.kr"
-    },
-    {
-     "title": "[충남도의회 브리핑] ‘중부권 동서횡단 철도 ’ 조기 착공 로드맵 확정",
-     "link": "https://www.kukinews.com/article/view/kuk202612110128?mtm_campaign=naver",
-     "t": "2026-12-11T21:38:00+09:00",
-     "by": "kukinews.com"
-    },
-    {
-     "title": "노포에서 양산 북정까지 25분 주파… 도시 철도 양산선 12월 31일 정식 개...",
-     "link": "https://www.bzeronews.com/news/articleView.html?idxno=826677",
-     "t": "2026-12-11T21:36:00+09:00",
-     "by": "bzeronews.com"
-    },
-    {
-     "title": "이상식 의원, 용인 처인 철도 해법 발표… \"잠실로 가는 JTX, 강남으로 가...",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779713",
-     "t": "2026-12-11T20:12:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "이게 전주~김천 철도 맞나?.. \"임실로 돌아간다\"",
-     "link": "http://www.jmbc.co.kr/news/view/70534",
-     "t": "2026-12-11T20:10:00+09:00",
-     "by": "jmbc.co.kr"
+     "title": "[김민주의 민심읽기] 李 지지율 35% 최저…한준호 논란에 대법원장 탄핵...",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750604",
+     "t": "2026-12-11T22:40:00+09:00",
+     "by": "polinews.co.kr"
     }
    ]
   },

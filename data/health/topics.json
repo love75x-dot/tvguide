@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:00:20.547291+09:00",
+ "updated": "2026-12-11T09:10:46.909298+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -333,6 +333,47 @@
    ]
   },
   {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 10,
+   "angles": [
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "남양유업 테이크핏, 액상 단백질 시장 3년 연속 1위… 고객 감사 이벤트",
+     "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6653",
+     "t": "2026-12-11T09:06:00+09:00",
+     "by": "newsmap.co.kr"
+    },
+    {
+     "title": "테이크핏, '액상 단백질 3년째 1위' 기념 1+1 이벤트",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=788928",
+     "t": "2026-12-11T07:48:00+09:00",
+     "by": "slist.kr"
+    },
+    {
+     "title": "사노피와 빅딜 아델, 이번엔 노화 단백질 ‘β2M’ 공략…알츠하이머병...",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336471",
+     "t": "2026-12-11T06:02:00+09:00",
+     "by": "yakup.com"
+    },
+    {
+     "title": "커피와 함께 섭취해 단백질 보충하는 7가지 ‘이것’은?",
+     "link": "https://biz.heraldcorp.com/article/10965506?ref=naver",
+     "t": "2026-12-10T13:06:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "5060은 ‘간헐적 단식’ 하면 안 된다?…의사가 강조한 '단백질 스위치...",
+     "link": "https://kormedi.com/?p=2922189",
+     "t": "2026-12-10T13:05:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "고혈압",
    "kind": "질환·증상",
    "count": 9,
@@ -370,47 +411,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902677.html",
      "t": "2026-12-09T17:28:00+09:00",
      "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 9,
-   "angles": [
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "테이크핏, '액상 단백질 3년째 1위' 기념 1+1 이벤트",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=788928",
-     "t": "2026-12-11T07:48:00+09:00",
-     "by": "slist.kr"
-    },
-    {
-     "title": "사노피와 빅딜 아델, 이번엔 노화 단백질 ‘β2M’ 공략…알츠하이머병...",
-     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336471",
-     "t": "2026-12-11T06:02:00+09:00",
-     "by": "yakup.com"
-    },
-    {
-     "title": "커피와 함께 섭취해 단백질 보충하는 7가지 ‘이것’은?",
-     "link": "https://biz.heraldcorp.com/article/10965506?ref=naver",
-     "t": "2026-12-10T13:06:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "5060은 ‘간헐적 단식’ 하면 안 된다?…의사가 강조한 '단백질 스위치...",
-     "link": "https://kormedi.com/?p=2922189",
-     "t": "2026-12-10T13:05:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“근육 지키려고 단백질만 챙겨 먹었는데?”…뼈 건강에 도 좋은 음식 궁...",
-     "link": "https://kormedi.com/?p=2920909",
-     "t": "2026-12-10T12:04:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -914,6 +914,26 @@
    ]
   },
   {
+   "name": "마그네슘",
+   "kind": "영양제",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "메디트리, 액상 활력샷 젖산 마그네슘 영양제 출시",
+     "link": "http://www.e2news.com/news/articleView.html?idxno=336956",
+     "t": "2026-12-11T09:06:00+09:00",
+     "by": "e2news.com"
+    },
+    {
+     "title": "닥터루템 '이시형 박사의 인생 마그네슘 영양제', 누적 판매 1,000만 병 ...",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775461",
+     "t": "2026-12-11T09:06:00+09:00",
+     "by": "gukjenews.com"
+    }
+   ]
+  },
+  {
    "name": "미백",
    "kind": "기타",
    "count": 2,
@@ -974,28 +994,6 @@
      "link": "https://www.livesnews.com/news/article.html?no=66849",
      "t": "2026-12-09T11:40:00+09:00",
      "by": "livesnews.com"
-    }
-   ]
-  },
-  {
-   "name": "억제",
-   "kind": "기타",
-   "count": 2,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "담수식물서 피부세포 멜라닌 색소 억제 효능 발견",
-     "link": "https://tk.newdaily.co.kr/site/data/html/2026/12/09/2026120950274.html",
-     "t": "2026-12-09T15:18:00+09:00",
-     "by": "tk.newdaily.co.kr"
-    },
-    {
-     "title": "낙동강생물자원관, 대가래 추출물서 멜라닌 생성 억제 효능 확인",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1433700",
-     "t": "2026-12-09T11:18:00+09:00",
-     "by": "daily.hankooki.com"
     }
    ]
   }

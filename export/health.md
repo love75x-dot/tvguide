@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-11 09:00 (한국 시간)
+갱신: 2026-12-11 09:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 부작용, 먹는 법, 효능
 - **독감** (질환·증상, 기사 24건) · 많이 다룬 방향: 에 좋은, 부작용, 먹는 법, 효능
@@ -9,8 +9,8 @@
 - **커피** (식품·제철, 기사 13건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
 - **폐암** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 에 좋은
 - **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 에 좋은
+- **단백질** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **고혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 에 좋은
-- **단백질** (영양제, 기사 9건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
 - **코로나** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 부작용
 - **당뇨** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
@@ -18,6 +18,15 @@
 - **콜레스테롤** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 에 좋은
 
 ## 최근 24시간 건강 소식
+- [유통갤러리] 쿠팡로지스틱스서비스, 혹한기 배송기사 건강관리 外 (theviewers.co.kr) https://theviewers.co.kr/View.aspx?No=4353476
+- 국내 암생존자 33% 우울 증상 겪어..."맞춤형 관리 체계 필요" (rapportian.com) https://www.rapportian.com/news/articleView.html?idxno=243528
+- 쿠팡로지스틱스서비스, 위탁배송기사 혹한기 건강보호 캠페인 나서 (inthenews.co.kr) https://www.inthenews.co.kr/news/article.html?no=95789
+- 쿠팡로지스틱스서비스, 한파 대비 배송기사 건강상담·방한용품 지원 (dailian.co.kr) https://www.dailian.co.kr/news/view/1726061/?sc=Naver
+- 메디트리, 액상 활력샷 젖산 마그네슘 영양제 출시 (e2news.com) http://www.e2news.com/news/articleView.html?idxno=336956
+- 닥터루템 '이시형 박사의 인생 마그네슘 영양제', 누적 판매 1,000만 병 ... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3775461
+- 남양유업 테이크핏, 액상 단백질 시장 3년 연속 1위… 고객 감사 이벤트 (newsmap.co.kr) https://www.newsmap.co.kr/news/articleView.html?idxno=6653
+- 목디스크 수술 앞두고 알아야 할 치료 선택 기준 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261211503702
+- 튀김 안 먹는 안세영, 아침 ‘이렇게’ 먹어⋯몸 가볍게 유지하는 비결... (kormedi.com) https://kormedi.com/?p=2919911
 - [ 건강 프라임_칼럼] 임플란트 오래 쓰려면, 무엇에 유의해야 할까 (sisunnews.co.kr) http://www.sisunnews.co.kr/news/articleView.html?idxno=251453
 - 쿠팡CLS, 겨울철 배송기사 건강관리 강화…한파 안전대책 현장 점검 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065570957022449
 - 저 혈당 에 빠진 당뇨병 환자, 연속 혈당 측정기가 살렸다 (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=397212
@@ -39,12 +48,3 @@
 - 브로콜리, 5분만 쪄라… “항암 효과 극대화하고 비타민 C 지키는 법” (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/10/2026121002951.html
 - AI 시대 건강 정보를 읽는 힘, 건강지능(HQ) ② (woman.chosun.com) http://woman.chosun.com/news/articleView.html?idxno=126976
 - 잘못 복용한 영양제·감기약, ‘약인성 간손상’ 주의 [e 건강 ~쏙] (etoday.co.kr) https://www.etoday.co.kr/news/view/2659340
-- 충주시, '맞춤형 건강마을 사업'으로 충북 통합건강증진사업 성과대회 ... (queen.co.kr) http://www.queen.co.kr/news/articleView.html?idxno=467784
-- [건강뉴스] 쿠팡, 경남 산청서 찾아가는 건강검진 ‘온동네 케어’ 개최... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158065
-- 영광군, 군민 정신건강 지원 강화 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=97289
-- 초록우산·팜스빌, 아동 건강 지원에 3억원대 '나눔'…임직원도 '산타 봉... (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=245656
-- 영유아 위한 'RSV 예방 약' 국내서도 나오나…개발 가이드라인 마련 (bizwatch.co.kr) https://news.bizwatch.co.kr/article/healthcare/2026/12/10/0032
-- 테이크핏, '액상 단백질 3년째 1위' 기념 1+1 이벤트 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=788928
-- 술 1잔도, 대마초 흡연도 심장 건강 해친다 (newsis.com) https://www.newsis.com/view/NISX20261211_0003904644
-- 20kg 뺀 소유 “운동 중 커피 말고 물”…운동 전 카페인, 정말 효과 있... (donga.com) https://www.donga.com/news/Health/article/all/20261210/135177443/2
-- 2027 농식품 장바구니 공식, ‘덜 담고, 더 잘 먹는다’ (newsam.co.kr) https://www.newsam.co.kr/news/article.html?no=44687

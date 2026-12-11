@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:00:20.547291+09:00",
+ "updated": "2026-12-11T09:10:46.909298+09:00",
  "all": [
   {
    "name": "개인정보 유출",
@@ -39,8 +39,20 @@
   },
   {
    "name": "해킹",
-   "count": 24,
+   "count": 25,
    "items": [
+    {
+     "title": "'해킹 포비아' 공장 멈출라…현대차그룹 5사, 보안 투자 '4배'로",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093774",
+     "t": "2026-12-11T09:10:00+09:00",
+     "by": "shinailbo.co.kr"
+    },
+    {
+     "title": "온투업·전금업 해킹 47건…석 달 새 회사자금 60억 무단이체",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612110016",
+     "t": "2026-12-11T09:08:00+09:00",
+     "by": "sentv.co.kr"
+    },
     {
      "title": "중소 금융사에 24시간 무상 보안 관제…해킹 징후 실시간 공유",
      "link": "https://www.cstimes.com/news/articleView.html?idxno=731573",
@@ -58,18 +70,6 @@
      "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190068.html",
      "t": "2026-12-11T08:26:00+09:00",
      "by": "tvchosun.com"
-    },
-    {
-     "title": "전금·온투업 해킹 피해 60억원…금융당국 보안 규제 강화",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892946",
-     "t": "2026-12-11T08:08:00+09:00",
-     "by": "hansbiz.co.kr"
-    },
-    {
-     "title": "롯데온도 해킹 …회원 714만명 개인정보 유출",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH202612110756122ge",
-     "t": "2026-12-11T07:57:00+09:00",
-     "by": "yonhapnewstv.co.kr"
     }
    ]
   },
@@ -110,8 +110,44 @@
    ]
   },
   {
+   "name": "보안",
+   "count": 22,
+   "items": [
+    {
+     "title": "'해킹 포비아' 공장 멈출라…현대차그룹 5사, 보안 투자 '4배'로",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093774",
+     "t": "2026-12-11T09:10:00+09:00",
+     "by": "shinailbo.co.kr"
+    },
+    {
+     "title": "공모주 불황 잊은 보안 새내기…엔키화이트햇, 상장 첫날 180%대 상승",
+     "link": "https://www.mt.co.kr/stock/2026/12/11/2026121109073198334",
+     "t": "2026-12-11T09:08:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "저축은행·상호금융 중앙회에 맡긴 보안…사고 나면 누가 책임지나",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=357130",
+     "t": "2026-12-11T08:58:00+09:00",
+     "by": "greened.kr"
+    },
+    {
+     "title": "AI가 대신하는 금융 거래, 누가 허락했나…아톤, 보안 해법 제시",
+     "link": "https://www.mt.co.kr/tech/2026/12/11/2026121108464895159",
+     "t": "2026-12-11T08:48:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "중소 금융사에 24시간 무상 보안 관제…해킹 징후 실시간 공유",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=731573",
+     "t": "2026-12-11T08:48:00+09:00",
+     "by": "cstimes.com"
+    }
+   ]
+  },
+  {
    "name": "게임",
-   "count": 23,
+   "count": 22,
    "items": [
     {
      "title": "베일 벗는 펄어비스 신작 ‘도깨비’, 16일 신규 게임 플레이 영상 공개",
@@ -146,74 +182,38 @@
    ]
   },
   {
-   "name": "보안",
-   "count": 21,
+   "name": "앤트로픽",
+   "count": 18,
    "items": [
     {
-     "title": "저축은행·상호금융 중앙회에 맡긴 보안…사고 나면 누가 책임지나",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=357130",
-     "t": "2026-12-11T08:58:00+09:00",
-     "by": "greened.kr"
+     "title": "앤트로픽, 스스로 업무 처리하는 AI 에이전트 '클로드 듀엣' 한국 출시",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454240",
+     "t": "2026-12-11T09:12:00+09:00",
+     "by": "businesspost.co.kr"
     },
     {
-     "title": "AI가 대신하는 금융 거래, 누가 허락했나…아톤, 보안 해법 제시",
-     "link": "https://www.mt.co.kr/tech/2026/12/11/2026121108464895159",
-     "t": "2026-12-11T08:48:00+09:00",
-     "by": "mt.co.kr"
+     "title": "앤트로픽, 업무용 AI 에이전트 ‘클로드 듀엣’ 한국 정식 출시",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612110019",
+     "t": "2026-12-11T09:08:00+09:00",
+     "by": "sentv.co.kr"
     },
     {
-     "title": "중소 금융사에 24시간 무상 보안 관제…해킹 징후 실시간 공유",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=731573",
-     "t": "2026-12-11T08:48:00+09:00",
-     "by": "cstimes.com"
+     "title": "앤트로픽 사장 \"우린 中 스파이와 관계하는 직원 없어…中에 칩 팔지 말...",
+     "link": "https://www.ajunews.com/view/20261211085610881",
+     "t": "2026-12-11T09:06:00+09:00",
+     "by": "ajunews.com"
     },
     {
-     "title": "병원 해킹 대비해 AI 방어망 구축…대만, 전국 4개 보안 거점 추진",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722026",
-     "t": "2026-12-11T08:44:00+09:00",
-     "by": "digitaltoday.co.kr"
+     "title": "앤트로픽, 업무 먼저 챙기는 AI ‘클로드 듀엣’ 출시",
+     "link": "https://www.etoday.co.kr/news/view/2659690",
+     "t": "2026-12-11T08:56:00+09:00",
+     "by": "etoday.co.kr"
     },
     {
-     "title": "AI 보안 플랫폼 키우는 엔키화이트햇, 코스닥 입성[오늘상장]",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01935206645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-11T08:42:00+09:00",
-     "by": "edaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "반도체",
-   "count": 20,
-   "items": [
-    {
-     "title": "엔비디아, 해외 AI 클라우드 소유권 유지 추진…中 반도체 밀반출 틀어...",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722035",
-     "t": "2026-12-11T08:58:00+09:00",
-     "by": "digitaltoday.co.kr"
-    },
-    {
-     "title": "인하대 함형철 교수팀 반도체 온실가스 분해 촉매 수명 차이 원자 수준...",
-     "link": "https://www.veritas-a.com/news/articleView.html?idxno=642417",
-     "t": "2026-12-11T08:54:00+09:00",
-     "by": "veritas-a.com"
-    },
-    {
-     "title": "美, 삼성·SK 中 공장에 '5년 숨통'··· 반도체 공급망 불확실성은 현재...",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=162180",
-     "t": "2026-12-11T08:20:00+09:00",
-     "by": "smartbizn.com"
-    },
-    {
-     "title": "TSMC·삼성 멈춰 세운 미 반도체 규정…중국 전기차 자체 칩의 발목 잡다",
-     "link": "https://www.g-enews.com/view.php?ud=202612110759519840fbbec65dfb_1",
-     "t": "2026-12-11T08:12:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "경쟁사 \"연봉 확 올려주겠다\"…삼성 미국 반도체 팹 인력 유출 비상",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005981633",
-     "t": "2026-12-11T08:06:00+09:00",
-     "by": "mbnmoney.mbn.co.kr"
+     "title": "中 스캔들이 바꾼 AI칩 공급망…엔비디아 '통제모델' 대 앤트로픽 '수출...",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306239",
+     "t": "2026-12-11T08:56:00+09:00",
+     "by": "financialpost.co.kr"
     }
    ]
   }

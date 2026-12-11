@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-11 09:00 (한국 시간)
+갱신: 2026-12-11 09:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 371건) · 많이 다룬 방향: 주의, 추천, 절약
+- **김장** (계절 살림, 기사 370건) · 많이 다룬 방향: 주의, 추천, 절약
 - **난방** (계절 살림, 기사 47건) · 많이 다룬 방향: 추천, 절약
 - **곰팡이** (청소·세탁, 기사 32건) · 많이 다룬 방향: 주의, 추천
 - **관리비** (생활비·절약, 기사 16건) · 많이 다룬 방향: 절약
@@ -33,6 +33,10 @@
 - 할인행사: 블프, 십일절, 코세페, 쓱데이, 빅스마일
 
 ## 최근 리빙 소식
+- 쿠팡로지스틱스서비스, 한파 대비 배송기사 건강상담·방한용품 지원 (dailian.co.kr) https://www.dailian.co.kr/news/view/1726061/?sc=Naver
+- '홈즈' 김대호·양상국·츄, 용인 임장 나섰다…숲세권 매물 매력은? (enews.imbc.com) http://enews.imbc.com/News/RetrieveNewsInfo/527788
+- 전남공동모금회 2026 사랑의 김장 김치 나눔 행사 개최 (ikbc.co.kr) https://www.ikbc.co.kr/article/view/kbc202612110007
+- 경남에너지, '아름다운 하루' 행사… 생활 용품 1500여 점 기증 (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=772366
 - KT&G, 연말 취약계층 겨울나기 지원..."연탄 5만장, 김장 김치 4만kg" (mt.co.kr) https://www.mt.co.kr/living/2026/12/11/2026121108554298975
 - 경남에너지, 임직원 자발적 참여로 지역사회 나눔 실천 (e-platform.net) http://www.e-platform.net/news/articleView.html?idxno=107814
 - 한국토요타, 2026 서울사회공헌대전 수상… 김장 나눔 진심 통했다 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1434536
@@ -49,7 +53,3 @@
 - 체납 관리비 청구, 관리단집회 결의 없이도 가능 (hapt.co.kr) https://www.hapt.co.kr/news/articleView.html?idxno=170247
 - 구해줘홈즈, 용인 빌라 아파트 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612110053
 - 혹한기 배송 현장에 의료진 파견·차폐식 난방 가동…쿠팡로지스틱스서... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=97292
-- 인기 유튜버 쯔양, 홍성서 김장 봉사하고 3천만 원 후원 (tjmbc.co.kr) https://tjmbc.co.kr/NewsArticle/878348
-- 하동 적량면 별맛 김치 축제 성료…500여 명 참여해 김장 체험 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187386
-- [위키 꿀팁 ] '휴지심' 링 절개를 넓혀 보세요…두꺼운 포장지에 주름이 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182285
-- 횟집 가업을 잇는 회심의 카드는 딸 (busan.com) https://www.busan.com/view/busan/view.php?code=2026120907424498919

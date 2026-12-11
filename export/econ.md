@@ -1,46 +1,46 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-11 09:00 (한국 시간)
+갱신: 2026-12-11 09:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 35곳)
-   - GTX·재개발 추진되는 청량리…'청량리 시그니처' 조성 https://www.bizwork.co.kr/news/articleView.html?idxno=421666
-   - 김포 철도망 확충에 '더블 역세권' 기대…'한강 푸르지오 리버프론트' ... https://www.bizwork.co.kr/news/articleView.html?idxno=421682
-   - '양산 북정까지 25분' 도시 철도 양산선 31일 개통 https://www.nocutnews.co.kr/news/6620392?utm_source=naver&utm_medium=article&utm_campaign=20261211084823
+1. **도로·교통·철도 호재** (언론사 34곳)
+   - 부산 노포~양산 북정 '25분'…도시 철도 양산선 31일 개통 https://www.news1.kr/local/busan-gyeongnam/6383476
+   - 부산~양산 25분 시대 열린다...양산도시 철도 31일 정식 개통 https://www.fnnews.com/news/202612110856163163
+   - 구미시, 역대 최대 국비 확보· 광역 교통망 확충…미래 성장 기반 강화 https://www.fnnews.com/news/202612101535004456
 2. **부동산 호재** (언론사 19곳)
-   - "공공공지 아닌 학교용지로 명시해라"…재건축· 재개발 발목잡는 교육청... https://www.housingherald.co.kr/news/articleView.html?idxno=63667
-   - 대통령이 지시한 공공 재개발 , 5년간 착공 '0'건 https://news.einfomax.co.kr/news/articleView.html?idxno=4449110
-   - GTX· 재개발 추진되는 청량리…'청량리 시그니처' 조성 https://www.bizwork.co.kr/news/articleView.html?idxno=421666
-3. **정책브리핑** (언론사 48곳)
+   - LH, 광명시흥 공공주택지구 혁신 아이디어 공모전 개최 https://biz.chosun.com/real_estate/real_estate_general/2026/12/11/RM5V3YZLDVFB3LSNN5QA57BE34/?utm_source=naver&utm_medium=original&utm_campaign=biz
+   - 학교용지 둘러싼 오락가락 행정에 전국 정비사업 곳곳 혼란 https://www.housingherald.co.kr/news/articleView.html?idxno=63668
+   - LH, 신도시 혁신 아이디어 공모전 연다 https://www.joongangenews.com/news/articleView.html?idxno=570453
+3. **정책브리핑** (언론사 49곳)
    - 국민권익위원회 인사 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793287&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
    - "현금 납부 이외에 계좌이체도 가능해야"… 사립대학 증명서 발급 수수료 납부 방식 '개선' https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793286&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
    - "청년의 열정이 정책의 결실로", 국민권익위, 제3기 2030청년자문단 마무리 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793285&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 21곳)
-   - 현대위아, 임직원 월급 1%씩 모아 ‘드림카’ 10대 기부…“사회 공헌 ... https://biz.heraldcorp.com/article/10966295?ref=naver
-   - 월급 1%씩 모아 차량 200대 기부…현대위아의 따뜻한 동행 https://www.fnnews.com/news/202612110805477833
-   - 현대위아 임직원, 월급 1% 모아 복지시설에 차량 10대 기부 https://view.asiae.co.kr/article/2026121108195355108
-5. **급락** (언론사 57곳)
-   - 뉴욕증시, AI 자금난·추가 긴축 우려에 약세…3% 안팎 급락 https://www.newstopkorea.com/ko-kr/articles/49658
-   - [해외시황] 뉴욕증시, AI 자금난·추가 긴축 우려에 '급락'…나스닥 3.03... http://www.newsprime.co.kr/news/article.html?no=758777
-   - [국제금융리포트] 美 나스닥 3% 급락… 금리 인상·AI 우려 확산 https://www.ajunews.com/view/20261211085221871
+4. **월급·생활 속 경제** (언론사 24곳)
+   - 대신증권, 연말정산 절세 전략 공개…놓치기 쉬운 공제 항목 짚는다 https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065571612112054
+   - 현대위아, 월급 1% 모아 나눔 실천…복지시설에 차량 200대 기증 https://www.etoday.co.kr/news/view/2659706
+   - "첫 월급 ? 150만원" 50살에 9급 공무원 된 김민수씨…유튜브 '대박' https://www.edaily.co.kr/News/Read?newsId=02043446645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+5. **급락** (언론사 61곳)
+   - [시세] 솔라나(SOL) 7% 급락…58.63달러 되찾을까 http://coinreaders.com/277863
+   - 코스피 4% 급락 개장...간 밤 미 증시 하락 영향 https://www.chosun.com/economy/stock-finance/2026/12/11/YMXB5OHW7NG5ZCWMJYHSAAVGBQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+   - [속보] 코스피, 반도체주 급락에 '매도 사이드카' 발동 https://www.ziksir.com/news/articleView.html?idxno=156621
 6. **금리** (언론사 31곳)
+   - 美 또 금리 인상…내년에도 고 금리 시대 이어지나 http://www.dailypop.kr/news/articleView.html?idxno=105650
+   - 뉴욕증시 3% 급락…AI 데이터센터 자금난에 고 금리 공포 겹쳤다 http://www.joseilbo.com/news/news_read.php?uid=581581&class=42&grp=
    - [국제금융리포트] 美 나스닥 3% 급락… 금리 인상·AI 우려 확산 https://www.ajunews.com/view/20261211085221871
-   - 한미 금리 차 1%p로 확대…한은, 가계대출 1208조에 추가 인상 부담 https://thetracker.co.kr/View.aspx?No=4353455
-   - 현대캐피탈, 여전업 최초 '사잇돌2' 출시…중 금리 시장 공략 https://www.straightnews.co.kr/news/articleView.html?idxno=317478
-7. **코스피** (언론사 14곳)
-   - [증시전망대] 슈퍼 목요일엔 선방한 코스피, 뉴욕 증시 급락 여진에 '약... http://www.newsroad.co.kr/news/articleView.html?idxno=69332
-   - [어제장 오늘장] 외국인 닷새째 팔았다…반도체 반등에도 불안한 코스피 https://biz.sbs.co.kr/article_hub/20000352123?division=NAVER
-   - 연준 추가 인상 공포·엔비디아 급락에 코스피 전망은? https://www.gukjenews.com/news/articleView.html?idxno=3778929
-8. **연말** (언론사 14곳)
+7. **출발** (언론사 15곳)
+   - [속보] 코스피 , 211.33포인트 내린 5139.76 출발 https://www.todaykorea.co.kr/news/articleView.html?idxno=410071
+   - 코스피 , 3.95%(211.33포인트) 내린 5139.76 출발 https://news.tf.co.kr/read/economy/2399829.htm
+   - [속보] 코스피 , 美 증시 급락에 3.95% 하락 출발…5,139 https://www.viva100.com/article/20261211500039
+8. **철도 양산선** (언론사 7곳)
+   - 부산 노포~양산 북정 '25분'…도시 철도 양산선 31일 개통 https://www.news1.kr/local/busan-gyeongnam/6383476
+   - '양산 북정까지 25분' 도시 철도 양산선 31일 개통 https://www.nocutnews.co.kr/news/6620392?utm_source=naver&utm_medium=article&utm_campaign=20261211084823
+   - 양산~부산 이동 편해진다…도시 철도 양산선 31일 개통 https://www.khan.co.kr/article/202612110846001
+9. **비트코인** (언론사 11곳)
+   - [시세] 비트코인(BTC) 6.94% 하락…4만 8,238달러 되찾을까 http://coinreaders.com/277865
+   - [크립토 브리핑] 美 연준 긴축 우려에 비트코인·이더리움 후퇴 https://www.techm.kr/news/articleView.html?idxno=158244
+   - 비트코인 6382만 원대 하락, 미국 인플레이션 우려 지속 https://www.businesspost.co.kr/BP?command=article_view&num=454237
+10. **연말** (언론사 13곳)
    - [핫 이슈 ] SK텔레콤, 연말까지 700여명 규모 희망퇴직 완료 http://www.newswatch.kr/news/articleView.html?idxno=82313
    - 포스코그룹, 연말 이웃사랑 성금 100억 기탁…28년째 이어온 나눔 https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526299
    - KT&G, 연말 취약계층에 연탄 5만장·김장김치 4만㎏ 지원 https://www.news1.kr/industry/distribution/6383449
-9. **반도체** (언론사 14곳)
-   - AI 반도체 호황에 한국 성장 3.9%…AMRO "성장 과실 확산이 과제" http://www.newsroad.co.kr/news/articleView.html?idxno=69339
-   - [어제장 오늘장] 외국인 닷새째 팔았다…반도체 반등에도 불안한 코스피 https://biz.sbs.co.kr/article_hub/20000352123?division=NAVER
-   - 삼전닉스, 반도체 투자 1.8배 늘 때 기업저축은 4.3배 예상 https://www.datasom.co.kr/news/articleView.html?idxno=211241
-10. **성장** (언론사 12곳)
-   - AI 반도체 호황에 한국 성장 3.9%…AMRO "성장 과실 확산이 과제" http://www.newsroad.co.kr/news/articleView.html?idxno=69339
-   - 토스뱅크의 다음 성장 과제는 기업금융... 관련 사업 준비 속도 http://www.lkp.news/news/articleView.html?idxno=86977
-   - 현대차證 “파마리서치, 화장품이 성장 견인… 수익성 둔화는 불가피” https://biz.chosun.com/stock/stock_general/2026/12/11/MAABCEHRBRGQRC2MUOK4K755N4/?utm_source=naver&utm_medium=original&utm_campaign=biz
 
 ## 신청 마감 임박
 - [주간 기업동향] 최태원 SK그룹 회장, 대구와 AX 인재 양성 협력 外 (마감 2026-12-13) https://www.banronbodo.com/news/articleView.html?idxno=33523
@@ -55,33 +55,33 @@
 - 성주군, 설 앞두고 전 군민에 민생안정 지원금 20만원 지급 추진 (마감 2027-02-05) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091129277680599
 
 ## 최근 24시간 소식
-- 국민권익위원회 인사 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793287&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
-- "현금 납부 이외에 계좌이체도 가능해야"… 사립대학 증명서 발급 수수료 납부 방식 '개선' (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793286&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
-- "청년의 열정이 정책의 결실로", 국민권익위, 제3기 2030청년자문단 마무리 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793285&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
-- "군 복무기간, 명확히 표시돼야"…고충민원 처리 계기로 병적증명서 관련 규정도 개정 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793284&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
-- 국민과 정부 잇는 소통 창구, '2026 대한민국 정책기자단' 활동 마무리 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793283&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
-- '인제 하추리산촌마을'과 '상주 함창명주마을', 2026년 유엔관광기구 '최우수 관광 마을'로 선정 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793282&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
-- 메이사, 스마트건설 포럼 개최…“건설 AI 병목은 ‘현장 상태’ 데이터... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612110840129570890
-- 김포 철도 망 확충에 '더블 역세권' 기대…'한강 푸르지오 리버프론트' ... (bizwork.co.kr) https://www.bizwork.co.kr/news/articleView.html?idxno=421682
-- 두산건설, 올해 17곳 시공권 확보…신규 수주 6조원 눈앞 (sisaon.co.kr) https://www.sisaon.co.kr/news/articleView.html?idxno=206749
-- 대통령이 지시한 공공 재개발 , 5년간 착공 '0'건 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449110
-- 춘천 역세권 개발 사업 본격화…인근 주거단지 '더 리치먼드 리버센트 소... (delighti.co.kr) https://www.delighti.co.kr/news/articleView.html?idxno=126600
-- [Special] 2026 부동산 분야 리그테이블 (legaltimes.co.kr) http://www.legaltimes.co.kr/news/articleView.html?idxno=97491
-- [비즈 인사이트] 정유 4사 영업익 15조원 돌파…광고비·연구개발비는 ... (seoultimes.news) https://www.seoultimes.news/news/article.html?no=2000102647
-- 힐스코리아 고양이 습식 파우치 체험단 후기 공개 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216142
-- [핫 이슈 ] SK텔레콤, 연말까지 700여명 규모 희망퇴직 완료 (newswatch.kr) http://www.newswatch.kr/news/articleView.html?idxno=82313
-- 뉴욕증시, AI 자금난·추가 긴축 우려에 약세…3% 안팎 급락 (newstopkorea.com) https://www.newstopkorea.com/ko-kr/articles/49658
-- 현대캐피탈, '사잇돌 대출 2' 출시…중신용자 접근성 확대 (srtimes.kr) http://www.srtimes.kr/news/articleView.html?idxno=220034
-- 달바글로벌, 외형·내실 '두 마리 토끼'…내년 매출 9000억원 돌파 전망 (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=758785
-- 현대차證 "한국금융지주, 거래대금 감소…목표가 17.6%↓" (news1.kr) https://www.news1.kr/finance/general-stock/6383393
-- AI 반도체 호황에 한국 성장 3.9%…AMRO "성장 과실 확산이 과제" (newsroad.co.kr) http://www.newsroad.co.kr/news/articleView.html?idxno=69339
-- 강남3구 이어 한강벨트도 하락···서울 아파트 시장 냉각 (seoulfn.com) https://www.seoulfn.com/news/articleView.html?idxno=645530
-- 트럼프, 중국과 관세 충돌 피한다…미·중 무역 휴전 추가 연장 예고 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=851255
-- 현대캐피탈, 여전업계 최초 ‘사잇돌2’ 출시…최저 연 6.9% (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10966323?ref=naver
-- BNK부산은행, 내년 환율 ·글로벌 경제 전망… 지역기업 환리스크 관리 ... (g-enews.com) https://www.g-enews.com/view.php?ud=20261211081942627bb91c46fcd_1
-- [이계송칼럼] 열아홉 살에 얻는 대학 간판이 평생 신분증인 사회 (worldkorean.net) http://www.worldkorean.net/news/articleView.html?idxno=58409
-- 추미애 지사, 이재명 대통령에 4대 재정 현안 공식 건의 “교부세 산정... (hbnpress.com) https://hbnpress.com/news/view/1065588526876298
-- 현대위아, 임직원 급여 1%에 담은 나눔..."드림카 누적 200대 기증" (paxetv.com) http://www.paxetv.com/news/articleView.html?idxno=289170
-- KT&G, '상상나눔 On-情' 활동…취약계층에 연탄 5만여 장·김치 4만kg 등... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=513225
-- 힐스코리아, '고양이 습식 파우치' 출시 세 달… 급여 경험 공유 (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=20261210093709861737600e7ec7_23
-- [ESG] 현대위아, 임직원 급여 1% 모아 복지시설에 차량 기증...누적 200대... (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=570448
+- 中, AI 키우고 일자리 늘린다…기술혁신·고용안정 동시 추진 (ajunews.com) https://www.ajunews.com/view/20261211085428874
+- [시세] 비트코인(BTC) 6.94% 하락…4만 8,238달러 되찾을까 (coinreaders.com) http://coinreaders.com/277865
+- [시세] 도지코인(DOGE) 5% 하락…0.0416달러 지킬까 (coinreaders.com) http://coinreaders.com/277866
+- [시세] 카르다노(ADA) 4.91% 밀렸다…0.1280달러 시험대 (coinreaders.com) http://coinreaders.com/277867
+- 美 또 금리 인상…내년에도 고 금리 시대 이어지나 (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=105650
+- [크립토 브리핑] 美 연준 긴축 우려에 비트코인·이더리움 후퇴 (techm.kr) https://www.techm.kr/news/articleView.html?idxno=158244
+- [시세] 솔라나(SOL) 7% 급락…58.63달러 되찾을까 (coinreaders.com) http://coinreaders.com/277863
+- 코스피 4% 급락 개장...간 밤 미 증시 하락 영향 (chosun.com) https://www.chosun.com/economy/stock-finance/2026/12/11/YMXB5OHW7NG5ZCWMJYHSAAVGBQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- [속보] 코스피 , 211.33포인트 내린 5139.76 출발 (todaykorea.co.kr) https://www.todaykorea.co.kr/news/articleView.html?idxno=410071
+- [속보] 코스피, 반도체주 급락에 '매도 사이드카' 발동 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=156621
+- KB증권, 퇴직연금 수수료 낮춘다…장기할인·청년기업 우대 확대 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1434566
+- 희귀질환자 비 급여 약값·특수식 부담…정부가 실태 파악 추진 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510978830
+- [속보] 코스피 급락에 매도 사이드카 발동 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000352132?division=NAVER
+- 코스피 , 3.95%(211.33포인트) 내린 5139.76 출발 (tf.co.kr) https://news.tf.co.kr/read/economy/2399829.htm
+- [속보] 코스피 , 4% 급락에 매도 사이드카 발동…올해 35번째 (mt.co.kr) https://www.mt.co.kr/stock/2026/12/11/2026121109090189625
+- 뉴욕증시 3% 급락…코스피, 반도체 반등 하루 만에 시험대 (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=317479
+- 케이뱅크, 출범 첫 금융 감정보고서 발간…올해 돈 감정 '안도'와 '아쉬... (pointe.co.kr) https://www.pointe.co.kr/news/articleView.html?idxno=89182
+- 현대캐피탈, 여전업계 첫 '사잇돌2' 출시… 대출 문턱 낮춘다 (ajunews.com) https://www.ajunews.com/view/20261211090344920
+- [속보] 코스피 , 美 증시 급락에 3.95% 하락 출발…5,139 (viva100.com) https://www.viva100.com/article/20261211500039
+- [속보] 코스피 , 장 초반 4% 급락…5100선 출발 (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=906341
+- 미래에셋자산운용, TIGER 200커버드콜액티브 17일 첫 분배금 지급 (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=143737
+- [속보] 코스피 급락에 매도 사이드카 (sedaily.com) https://www.sedaily.com/article/20125486?ref=naver
+- [개장시황] 코스피 , 美 증시 급락 여파에 4%대 하락…SK하이닉스 6%↓ (ajunews.com) https://www.ajunews.com/view/20261211084753847
+- [속보] 삼전닉스 하락에… 코스피 매도 사이드카 발동 (dailian.co.kr) https://www.dailian.co.kr/news/view/1726073/?sc=Naver
+- 코스피 , 3.95% 내린 5130선 출발 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612110026
+- [부산소식] 양산선 31일 개통…기장 방사선의과학 산업화 추진 (tf.co.kr) https://news.tf.co.kr/read/national/2399822.htm
+- 장기수 천안시장 선두 수성…1~6위까지 자리 지킨 충남 지자체장 K-브랜... (socialvalue.kr) https://www.socialvalue.kr/news/view/1065571238129135
+- 현대위아, 월급 1% 모아 나눔 실천…복지시설에 차량 200대 기증 (etoday.co.kr) https://www.etoday.co.kr/news/view/2659706
+- 기업 퇴직연금 비용 낮춰 '장기 고객' 붙잡는다…KB증권, DC 수수료 개편 (globalepic.co.kr) https://www.globalepic.co.kr/view.php?ud=2026121109040489087cc35ccc5c_29
+- [속보] 코스피 , 4%대 급락에 '매도 사이드카' 발동 (newsis.com) https://www.newsis.com/view/NISX20261211_0003904821

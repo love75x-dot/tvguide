@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:10:52.108634+09:00",
+ "updated": "2026-12-11T13:10:39.996448+09:00",
  "hot": [
   {
    "name": "렉스턴",
@@ -13,7 +13,7 @@
   },
   {
    "name": "싼타페",
-   "count": 20,
+   "count": 21,
    "prev": 23,
    "rise": 143,
    "moto": false,
@@ -31,12 +31,22 @@
   },
   {
    "name": "넥쏘",
-   "count": 9,
+   "count": 10,
    "prev": 0,
    "rise": 316,
    "moto": false,
    "why": [
     "판매 1위"
+   ]
+  },
+  {
+   "name": "스타리아",
+   "count": 4,
+   "prev": 0,
+   "rise": 6,
+   "moto": false,
+   "why": [
+    "출시"
    ]
   },
   {
@@ -72,20 +82,10 @@
    "why": []
   },
   {
-   "name": "스타리아",
-   "count": 3,
-   "prev": 0,
-   "rise": 6,
-   "moto": false,
-   "why": [
-    "출시"
-   ]
-  },
-  {
-   "name": "그랜저",
+   "name": "PV5",
    "count": 2,
-   "prev": 0,
-   "rise": 1,
+   "prev": 1,
+   "rise": -4,
    "moto": false,
    "why": []
   }

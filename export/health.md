@@ -1,8 +1,8 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-11 17:08 (한국 시간)
+갱신: 2026-12-11 18:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 49건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
-- **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 부작용
+- **독감** (질환·증상, 기사 53건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **치매** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **폐암** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은
 - **혈압** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은
@@ -13,11 +13,29 @@
 - **고혈압** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
 - **염증** (질환·증상, 기사 6건)
 - **다이어트** (운동·생활, 기사 5건) · 많이 다룬 방향: 에 좋은
-- **당뇨** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 - **코로나** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 부작용
 - **관절염** (질환·증상, 기사 4건)
+- **당뇨** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- [똑똑한유통] 동서식품 CCM 3회 연속 지정, 빙그레 바나나맛우유 복단지... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261211029312224
+- 김해시, 겨울철 호흡기 감염 대비 예방접종 대상·장소 안내 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187527
+- 늙으면 피도 늙는다⋯혈액암·심근경색 부르는 ‘혈액 변이’ 정체 (kormedi.com) https://kormedi.com/?p=2923005
+- 독감 입원환자 7년 만에 최다…10명 중 7명은 '고령층' (k-health.com) https://www.k-health.com/news/articleView.html?idxno=102807
+- 청송영양축산업협동조합, 영양군에 한우곰탕 600팩 기탁 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261211500283
+- 광주 독감 검출률 5주 연속 25% 상회…“연말연시 예방접종·위생수칙 철... (breaknews.com) http://www.breaknews.com/1259184
+- 충남도의회, 동서횡단철도·문화관광·탄소중립 3대 연구모임 정책 해법... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=519305
+- 혈당 낮추는 대신 인슐린 만드는 세포 보호⋯당뇨병 악화 늦출 가능성 ... (kormedi.com) https://kormedi.com/?p=2923340
+- 식약처, '아쉬아간다추출물' 내년 수시 재평가…어린이용 부당광고 건강 ... (foodnews.co.kr) http://www.foodnews.co.kr/news/articleView.html?idxno=121393
+- 대구 서구, 고립된 이웃 찾고 건강 ·자립까지 보듬는다...촘촘한 복지안... (pressian.com) https://www.pressian.com/pages/articles/2026121117351755933?utm_source=naver&utm_medium=search
+- 광주 독감 검출률 5주째 25% 웃돌아…"연말 실내모임 확산 주의" (pressian.com) https://www.pressian.com/pages/articles/2026121117110931518?utm_source=naver&utm_medium=search
+- 의료윤리연구회 "미프지미소 허가 보류해야…생명보호 입법부터" (doctorsnews.co.kr) https://www.doctorsnews.co.kr/news/articleView.html?idxno=200546
+- “이제 국가 예방 접종 안전관리에 한의사의 전문성 더할 때” (akomnews.com) https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=69289
+- “38℃ 이상 열나고 목 아프고”…‘ 독감 ’ 입원환자 10명중 7명 ‘65세... (nongmin.com) https://www.nongmin.com/article/20261211500312
+- 개정 이상지질혈증 지침 '조기·적극 치료'…한미 '로수젯' 주목 (docdocdoc.co.kr) https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045408
+- 서울성모병원, 신저로부터 혈액암 환자 위한 모자 기부받아 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3018740
+- 와인 하루 한 잔은 심장에 좋다?⋯美 심혈관병 예방지침 7년 만에 개정 (kormedi.com) https://kormedi.com/?p=2923565
+- [ 건강 꿀팁] 저온화상 응급처치 방법, '전기장판' 온열기 병원 가야 하는... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182522
 - 페니트리움바이오, 항암 신약 '올인'…사업구조 전면 재편 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=893285
 - 개 DNA에 새겨진 노화 흔적, 몸집·암수 따라 다르다 (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94296
 - 약 발라도 가려워하는 아이…아토피 말고 ‘이 질환’ 의심해봐야 (mk.co.kr) https://www.mk.co.kr/article/12232149
@@ -30,21 +48,3 @@
 - 광주보건환경연, '12월 둘째 주 독감 검출률 27.0%'... 연말 실내모임 주... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=519292
 - 어깨 아프면 무조건 오십견?… 회전근개파열과 증상 차이는 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261211512493
 - 강력 독감·코로나 새 변이 급속 확산… 동시 대유행 우려 (koreatimes.com) https://www.koreatimes.com/article/11634976?utm_source=naver
-- 낙태약 허가에 의료윤리연구회 반발…'생명보호 입법' 요구 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=423976
-- 안전보건공단 고양파주지사, 코레일과 한랭 질환 예방 캠페인 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=202612111629339680be44c0aacd_30
-- 콜대원 연간 캠페인 '감기의 소리', 누적 조회수 1억회 돌파… 디지털 ... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3171631
-- 한림대동탄성심병원 김민승 교수, 신경과학회 젊은 연구자상·우수구연... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216217
-- 糖 많이 먹을수록 인지장애 위험 증가… “종류 불문 전체 섭취 량 줄여... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101580.html
-- 쿠팡로지스틱스서비스, 한파 대비 배송기사 건강보호 강화…의료진 현... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216212
-- 서대문구 건강·안전 행정 도마…구의회 최은정 의원, 예방 중심 관리체... (jeonmae.co.kr) https://www.jeonmae.co.kr/news/articleView.html?idxno=1321645
-- 美 응급실 알코올 관련 환자 방문 시 알코올 사용 장애 치료제 처방률 ... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631026
-- 노보 노디스크, 영국 비만·당뇨병 임상시험에 5년간 2억 파운드 넘게 투... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631025
-- 샤페론 자회사 니즈테크, 탈모 증상 완화 샴푸 '보엘브 가르디앙' 출시 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4124300
-- 이대·분당서울대병원 연구 팀, MRONJ 발생 위험 비교 (dentalnews.or.kr) https://www.dentalnews.or.kr/news/article.html?no=48958
-- 아동기 부정적 경험, 8세부터 신체적·정신적 건강에 영향 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631013
-- 외로움·스트레스는 정신건강, 나이·동네 운동 여건은 심혈관·대사질... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631060
-- 정관장, 안은진 앞세워 ' 건강 한 예쁨' 알린다…이너케어 시장 공략 본격... (updownnews.co.kr) https://www.updownnews.co.kr/news/articleView.html?idxno=320005
-- 바이오해킹과 운동 …몸의 적응 능력에 주목하다[김태오의 피트니스웰] (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121019110635836
-- "가족 중 누가, 몇 살에 심근경색 겪었나"…미 심혈관 예방 지침, 아동기... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631086
-- 생선 vs 닭고기 vs 소고기…‘이 고기’ 먹으면 우울증 위험 17% 낮아 (kormedi.com) https://kormedi.com/?p=2921327
-- 전립선·췌장암 제외 모든 암 겨냥... 페니트리움바이오, 항암제 특허 확... (insight.co.kr) https://www.insight.co.kr/news/585816

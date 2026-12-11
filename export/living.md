@@ -1,14 +1,14 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-11 17:08 (한국 시간)
+갱신: 2026-12-11 18:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 349건) · 많이 다룬 방향: 주의, 방법, 추천, 절약
-- **난방** (계절 살림, 기사 50건) · 많이 다룬 방향: 추천, 절약, 주의, 방법
+- **김장** (계절 살림, 기사 346건) · 많이 다룬 방향: 주의, 방법, 추천, 절약
+- **난방** (계절 살림, 기사 51건) · 많이 다룬 방향: 추천, 절약, 주의, 방법
 - **곰팡이** (청소·세탁, 기사 24건) · 많이 다룬 방향: 주의
-- **보일러** (계절 살림, 기사 17건)
+- **보일러** (계절 살림, 기사 18건)
 - **동파** (계절 살림, 기사 14건)
-- **전기요금** (생활비·절약, 기사 14건) · 많이 다룬 방향: 절약
-- **조명** (인테리어·가구, 기사 13건) · 많이 다룬 방향: 절약
-- **가습기** (계절 살림, 기사 8건) · 많이 다룬 방향: 방법
+- **조명** (인테리어·가구, 기사 14건) · 많이 다룬 방향: 절약
+- **가습기** (계절 살림, 기사 13건) · 많이 다룬 방향: 방법
+- **전기요금** (생활비·절약, 기사 13건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 8건) · 많이 다룬 방향: 절약
 - **절약** (생활비·절약, 기사 8건) · 많이 다룬 방향: 절약
 - **트리** (인테리어·가구, 기사 6건) · 많이 다룬 방향: 추천
@@ -30,26 +30,26 @@
 - **단백질쉐이크** (식품) 클릭 ▲23% · 블로그 후기 471869
 
 ## 대형마트소식
-- 할인행사: 블프, 십일절, 코세페, 쓱데이, 빅스마일
+- 할인행사: 블프, 십일절, 코세페, 쓱데이
 
 ## 최근 리빙 소식
-- [건강꿀팁] 저온화상 응급처치 방법, '전기장판' 온열기 병원 가야 하는... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182522
-- 신생아 가습기 선택 시 ‘세척 편의’ 중요…부모들이 살펴보는 관리 기... (gosiweek.com) https://www.gosiweek.com/article/1065600377776310
-- ‘ 가습기 살균제’ SK케미칼·애경 前대표, 파기환송심 다시 무죄 (segyebiz.com) http://www.segyebiz.com/newsView/20261211512702?OutUrl=naver
-- “이 집이 그 집 맞아?…사진과 딴판” AI 보정 세입자낚는 ‘하우스피... (koreatimes.com) https://www.koreatimes.com/article/11634883?utm_source=naver
-- 광주국세청, 김장 나눔 행사…복지시설 2곳에 김치 400㎏ (news1.kr) https://www.news1.kr/local/gwangju-jeonnam/6384351
-- 전북 난방 기기 화재 피해액 전년比 1.8배 ↑ (newsis.com) https://www.newsis.com/view/NISX20261211_0003905906
-- 신생아 가습기 는 세척이 편해야…구매 고객 리뷰서 '세척' 최다 언급 (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=406271
-- 순창 읍내에 청년근로자 기숙사 준공…14일부터 2차 모집 (yna.co.kr) https://www.yna.co.kr/view/AKR20261211141400055?input=1195m
-- 성진택 부산 서구의회 예결위원장, 생활폐기물 대행용역 예산 5784만원 ... (viva100.com) https://www.viva100.com/article/20261211500635
-- 삼성물산 주거 플랫폼 ‘홈닉’, 도입 건설사 1년 새 2배 늘어 (vop.co.kr) https://vop.co.kr/A00001698017.html
-- 광주지방국세청, 사랑의 김장 김치 전달…지역사회 나눔 실천 (taxtimes.co.kr) https://www.taxtimes.co.kr/news/article.html?no=278222
-- 제주신화월드 행복공작소, 6년째 김장 나눔 행사 (jejusori.net) https://www.jejusori.net/news/articleView.html?idxno=509221
-- ‘사랑의 김장 나눔’ 15년 공로..한국토요타자, 서울사회공헌대전 표창 (dailycar.co.kr) https://www.dailycar.co.kr/content/news.html?type=view&autoId=63437
-- ' 가습기 살균제' SK케미칼·애경 前대표 파기환송심서 다시 무죄 (yna.co.kr) https://www.yna.co.kr/view/AKR20261211136300004?input=1195m
-- 도드람, 2026년 이천 설성면 사랑의 김장 나눔 행사 참여 (amnews.co.kr) http://www.amnews.co.kr/news/articleView.html?idxno=76138
-- 경남 김해 장유농협, 농촌사랑 봉사단과 김장 김치·라면 나눔 (nongmin.com) https://www.nongmin.com/article/20261210500558
-- 한국마사회 영남지역본부 김장 나누기·아동 지원 등 나눔 실천 (mt.co.kr) https://www.mt.co.kr/policy/2026/12/11/2026121116161444419
-- 경남 창녕농협, 제8회 사랑의 김장 김치 나눔행사 (nongmin.com) https://www.nongmin.com/article/20261210500551
-- 경기도, 에너지 위기대응 우수 아파트 6곳 선정 (aptn.co.kr) https://www.aptn.co.kr/news/articleView.html?idxno=113496
-- 가스안전公 전남서부지사, 김장 김치로 이웃사랑 실천 (energy-news.co.kr) https://www.energy-news.co.kr/news/articleView.html?idxno=230548
+- 나주시, 김장 김치 100가구 전달…여성단체 회원 30여 명 참여 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187483
+- 나주시, 빛가람동 봉사회·의용소방대 김장 300여 포기 나눔 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187403
+- 나주시, 치유텃밭 작물로 김장 500kg 담가 100가구에 전달 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187398
+- 한전KDN, 나주 취약가구 600여 곳 조명 교체…3년간 1,218가구 지원 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187446
+- 전남광주통합특별시, 김장 3만 포기 398개 사회복지시설에 전달 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187471
+- 윤혜진, 시어머니표 김장 김치 먹다 '울컥'... "돌아가신 엄마 그리워" (insight.co.kr) https://www.insight.co.kr/news/585732
+- 이민근 안산시장, 원도심 주차난 해소·시민참여 확대…생활밀착 행정 ... (fieldnews.kr) http://www.fieldnews.kr/news/articleView.html?idxno=33787
+- 이웃들의 겨울나기 위해 김장 김치 10톤 전달 (djtimes.co.kr) http://www.djtimes.co.kr/news/articleView.html?idxno=114626
+- 도드람, '사랑의 김장 나눔' 600포기 기부 (breaknews.com) http://www.breaknews.com/1259227
+- ' 가습기 살균제 참사' SK케미칼·애경산업 전 대표 파기환송심 무죄 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631142
+- "겨울 김장 걱정 덜어드립니다"…삼호농협, 취약계층 김장 나눔 행사 개... (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=72750
+- 고령군 곳곳에 번지는 나눔의 온기... 김장 부터 성금·쌀·겨울이불까지 (pressian.com) https://www.pressian.com/pages/articles/2026121115451484930?utm_source=naver&utm_medium=search
+- 새마을운동 의령군지회, 올해도 사랑의 김장 김치 나눔 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779608
+- 보일러 고장난 집까지 챙겨요… S-OIL, 울산에 난방 비 1억원 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121117380839840
+- [ESG] 한국토요타자동차, 서울사회공헌대전서 표창...15년간 김장 나눔 공... (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=570623
+- "누가 시키지도 않았는데"…무인 문구점 청소한 울산 초등생 '훈훈' (newsis.com) https://www.newsis.com/view/NISX20261211_0003904738
+- ' 가습기 살균제' SK케미칼·애경 전 대표 무죄…"인과관계 입증 부족" (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6620667?utm_source=naver&utm_medium=article&utm_campaign=20261211172027
+- "아파트 관리비 문제, 관심 갖는 게 해결의 출발점" (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293541&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+- [ESG] KT&G, 연말 취약계층에 연탄· 김장 김치 나눔…전국서 봉사활동 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=570597
+- ‘ 가습기 살균제 사태’ SK케미칼·애경산업 전 대표, 파기환송심 무죄 (sedaily.com) https://www.sedaily.com/article/20125722?ref=naver

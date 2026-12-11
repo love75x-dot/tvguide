@@ -1,55 +1,55 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-11 16:10 (한국 시간)
+갱신: 2026-12-11 17:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - "첫만남에 관계 시도하려 덤벼" 남편 고백에 이동건 혼신의 실드 "인간... (기사 10건) https://news.nate.com/view/20261210n39018
-- '♥김우빈' 신민아, 실물 이런 느낌…초근접샷에 '구미호' 시절 소환 (기사 3건) https://news.nate.com/view/20261210n37626
 - '겨드랑이 말리나?'…혜리, 시상식서 때아닌 '소파관람' 논란 (기사 6건) https://news.nate.com/view/20261210n28166
 - '54세' 이윤석, 싹 벗겨진 충격의 탈모 실태…이경규도 깜짝 "가슴 찡해" (... (기사 5건) https://news.nate.com/view/20261210n35355
-- 윤문식, 집 18채나 있었다…재혼 앞두고 아들·딸에 6채씩 증여 (동치미) (기사 2건) https://news.nate.com/view/20261210n32818
 - 34기 영숙, 라방 말미 오열…"지난주 母 돌아가셔, 악플 나아져 다행" (기사 5건) https://news.nate.com/view/20261210n22563
 - 14기 광수♥백합, 커플 탄생…작약 택한 7기 영식 반전에 MC들 '깜짝' ('... (기사 11건) https://news.nate.com/view/20261211n00309
 - '3336만 팔로워' 아이유, 인스타 피드 전격 삭제·팔로잉 '0'…정규 6... (기사 4건) https://news.nate.com/view/20261211n01039
 - '최동석과 분쟁' 박지윤, 왼손 약지 반지에 크롭티 패션…분위기 확 바... (기사 1건) https://news.nate.com/view/20261211n02675
-- "굶어 죽진 않을 거야" 이혜영, 시스루 입고 30년 모은 명품백 공개…... (기사 1건) https://news.nate.com/view/20261211n02271
 - BTS 진 '몸짱의 멋진 손인사'[포토엔HD] (기사 3건) https://news.nate.com/view/20261211n00677
 - 전진, 유산 아픔 딛고 난자 채취 다시 시작한 ♥류이서 위해 '든든 외... (기사 1건) https://news.nate.com/view/20261211n05071
 - 정우성에 '떨떠름'했던 혜리, 이번엔 소파에 기댔다고 논란…가혹한 시선 ... (기사 1건) https://news.nate.com/view/20261211n03755
-- 제시, '헉' 소리 나는 몸매 근황…"경이로울 지경" (기사 1건) https://news.nate.com/view/20261211n02711
 - '33세' 혜리, 태도 논란만? 드레스+헤어스타일도 '혹평' [엑's 이슈] (기사 2건) https://news.nate.com/view/20261211n05465
 - "제시 맞아?" 6개월 만에 SNS 복귀했는데…달라진 눈매에 시선 집중 (기사 1건) https://news.nate.com/view/20261211n03147
-- 이영애, '아이돌 지망생' 16세 딸과 동네 마트 나들이…"마이 귀요미♥" (기사 1건) https://news.nate.com/view/20261211n09084
 - "비판해도 또 벗는다"…'노출 논란' 시드니 스위니, 또 파격 란제리 화보로... (기사 1건) https://news.nate.com/view/20261211n09362
 - "19금 아니면 볼 이유 없다"며 '웹툰' 취향 공개한 걸그룹 멤버 [MHN:픽] (기사 1건) https://news.nate.com/view/20261211n12335
 - '최정훈♥' 한지민, 미담 또 나왔다…무명 배우 울린 쫑파티 "쩌리처럼 있... (기사 1건) https://news.nate.com/view/20261211n11410
+- '임신설 부인' 한예슬, ♥10세 연하 남편과 해외서 포착…달달한 신혼 (기사 1건) https://news.nate.com/view/20261211n04723
+- [공식] '日 사진'으로 악플 받았던 김유정, 독립운동가 후손에 1억 ... (기사 3건) https://news.nate.com/view/20261211n14133
+- '수색대 자원' 김수현, 북한 지뢰 폭발로 다친 장병들에 3억 기부 (기사 3건) https://news.nate.com/view/20261211n15128
+- [공식] 브아걸 제아, 단독 콘서트 일주일 앞두고 돌연 취소…"치아 발치 후... (기사 1건) https://news.nate.com/view/20261211n11828
+- 수지의 청순함이냐, 장원영의 러블리냐…450만원대 같은 옷 다른 느낌, 승... (기사 1건) https://news.nate.com/view/20261211n02643
 
 ## 최근 연예 기사
+- 하입프린세스, 1주년 앨범에 블락비 '베리 굿' 리메이크 수록 (한국사회복지저널) https://news.google.com/rss/articles/CBMia0FVX3lxTE9wZVh5amFjMzFTcF8zRVdJNjkwX3NUTU8wS2tEcm1RVWNNMS12RXBMVmNKekNvOUFfaFdVUXRTbk1zUEtjVVVyeERmZzdzTHZ5YU44YUtIbmNQVmYwel91SHYydHV5UmN2S0xj?oc=5
+- [롯데] '꿈'에서 '지옥'으로 급전직하한 1년, 아킬레스건 파열로 승리 없이 시즌을 마친 다네이치 아쓰키가 2,000만 엔 삭감된 금액에 계약 | 퍼시픽 리그.com | 프로야구 (パ・リーグ.com) https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rb0FpdWU3RTVkMS1CRG5LMDN1ZTFZWE44c3RiVTZPU1lkeUs2M1NLUXFUemNKVDh6ek5BM2hqSUZJMGZvc21vSmhIQWxESDdBbEV1Y1JLS1FHSnlRaFMw?oc=5
+- 게임 속 겨울 이벤트에 AI 공모전·드라마 협업까지…게임업계, 이용자 참여 이벤트 잇따라 (데일리팝) https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3WnpRN0ZSQlZrRTB6eXZkLUg1N0dmXzlIdVBBb2RBVm5jWjJlSFpjYlFOWnR2VkgzR3JDaG1Qdkxrb1VxQ0E3ZERJMU5vdmUzNlUwUjRadnZWcUVCQ2daLVJlZjdaVG1l?oc=5
+- 이수지 전성기는 계속, 시트콤 '스마일 클리닉'도 통했다 (www.newsq.co.kr) https://news.google.com/rss/articles/CBMiakFVX3lxTE1MRlMxVXJrZnp3WjhnZUd3RDQ2U1IxaS14QW9JSHBRWkU2Qk5RWExpZjBDOWlBRFJEdjM2N3UzLTJySVRvVHJLVjgtdWQ1WE1fempuVmJsQlphVVdvUmtXQmlQTGJvRmh4Y3c?oc=5
+- 드라마 '작은 마을' 33화: 하오 부인이 도 씨에게 1억 VND를 추가로 요구하자, 팜 부인이 전화를 빼앗아 도 씨를 위협한다. (Vietnam.vn) https://news.google.com/rss/articles/CBMiswFBVV95cUxOUnVrZVZ2aU9sMFFtRjFIbHR2TDA4b2NLZ3c2elhlZVo0NzhubDl5TTI1Z25fVUM5bHIxUFl4SHRqbFRhUm1kTVFpZjFycXFwcTZyd2J1aDJaUjl6Qmx5VjBwNmFxcFptRWVOMU5ZdExtTVp1d1JjOU1ZWW5KeDk5TUtmYXRGS1Bjc3BqUmlxRnRfUVN4OUdWUm1LakRBT21qLU9NZmIwaDFIaVIyelI2NVZlNA?oc=5
+- [공식] '궁개꽃' 박은빈♥김재원→신민아·이도현·송강, 시상식 못지않은 MBC 라인업 발표 (OSEN) https://news.google.com/rss/articles/CBMiU0FVX3lxTE0tazNqcjdlOEFkanpaWDdXM1g5Q2psSmktaENsWElzc0ttQmxtMm5nZ056YVlfak1Pd0J4U0JTV09Dd0FjMjNoZ0NsLXVEOGxHQmtr?oc=5
+- 송혜교, 푸른 눈빛에 붉은 입술…뱀파이어 떠올리는 매혹적 분위기 (한국연예스포츠신문) https://news.google.com/rss/articles/CBMiakFVX3lxTE1qaEx4NmY5YXdSN0EwTl9JdnQtMmU2UUc3bkpLOVpHN1lwcE1ybDVPUm1QejgycGp5Nld3U2dwS3FWcjdxQUFzQmlxUDM2THFlVFYzRHpBRmNqWDVscUI1dUl0UUFCbDc3Tmc?oc=5
+- 100만 원이 결혼 날짜 바꿨다? (주간현대) https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5aQW1IdnlOcjB0ckFCcm9lcFNwd25wR0NaY2psdF9TeWxyaWlxbzRCSDlROVdNbmo0ZkIyaHo4TVBhVDA?oc=5
+- 외도녀 응징 기대 '굿파트너2', 오늘(11일) 자체 최고 경신 절호의 찬스 [iZE 포커스] (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE9WeG10ZlFZRzJaY0U1LUhoLW01bmhvR3h5ZVRwN2J2azZrSjkxdXpXVkthbDBDRTFNcWpGcjY4WnNEUU5UQVk1Q241SEU0LUM0eGFjdEhPS3FHdGlTak5jeE5CZVIyWFRUemtsYUNtTmJEVm_SAXhBVV95cUxOQ3ZZZ3Z6SlhqUXg0ZG1FQ29kTldFcGw0UHJHTTFWQTR5TlN4c1dFUkZhdTBadnBuTVVZeXdOVnROMENFUDE0WHBWTWpVVHdyb1IyQ1hiZWhMUUNKY1hiMXRRdjl5dXo5QW5idmpZakxBUWpLOGltdWY?oc=5
+- 결혼 전 배우자 주택 매각시 생애최초취득세 감면…결혼 페널티 개선 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhRXFfejJ3UVNDWTN0TU13NUR4MDBpRWZGcTBtYThyUFRsbTNocE5aZkFoRENYckk1T1RkelltVzNzeTBLUUcxRngwOGhDR21PaVVTTkJITm9veHp5bmVwT9IBeEFVX3lxTFBDNTV1WHkteEZnWkpqYUZlbE96QXpPVm1nYzM0OVhVR0YyS1hHT0hfLXltYlpBa0hwN2hrODBjcGhYZ2RWd3JBNnpDQTNpcXBSMlM4WFE0UFVWSXJNOEhwTTdaZ3Z2ZHktRTFVUVBhU05ISElzLTRlZw?oc=5
+- TV CHOSUN [시고르 아모르] 예원, “명산시장 ‘공식 금쪽이’로 돌아온다!” 사랑스러운 반전 푼수美 폭발! (한국시사경제) https://news.google.com/rss/articles/CBMiakFVX3lxTFAyaGpjUUcwa2xjaUVhc0hWT1h5S01VeVNmRWxTTFdOTWxNVTJhN3VhMXhnWmN1T1JLbjc2MVBYdEU4eUVmMnFnMm9ueUtMcGZwOFdwR3VzRXRGYm5ZT3RzSUNnUVJYdEVqaXc?oc=5
+- 결혼 전 각자 소형주택 1채씩 보유해도…혼인신고 후 청약 땐 무주택 인정 (이데일리) https://news.google.com/rss/articles/CBMigAFBVV95cUxPSmJQTTR0bS1MaWhubEFwMWtqd0pScC13RnZjOE5NMEh5cEZfWmo1bWRhdk1IbWt5LWFpVkFRdm5Bel9oeXhEX2dDRHRwRFppZkVmLWZ1eTJuU1U3eGZNek9wdEI2OVFZZml1ZFNtNzFLVEpYTnA4ZDZjanUzNWFSSA?oc=5
+- 6회 만에 자체 최고…전국 4.0%·분당 5.6% 찍은 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IM1NuNEN6MnNzYW05Z1FVV0x0UE5DQ1JSS0pteFY2MV9BY0ZqTXZXb3ZUSEpWQzIyQ3JIRk5YMWpwUEhiVzNvcHBCby04c3pTTFdybTVR?oc=5
+- 결혼 페널티 11건 해소…신생아 특공 추가 출산시 기회 더 준다 (이투데이) https://news.google.com/rss/articles/CBMiVEFVX3lxTE43TzQ5U1Y3Qk94eEczSDNnNUljVEctZVI1QTdiajVub1pBS3ZObDNteGhxblYzcGpTNU1UYV90ZmRWMkx4UWs2Y0h2akNrdGE3SGdoVg?oc=5
+- 결혼 전 소형주택 1채씩 있어도 청약 땐 '무주택'…결혼 페널티 7건 더 푼다 (아이뉴스24) https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5Wjg5NGc5aDAyZ3dlR3AzZ3gtWnRQN015LUZkc05VZVdOUEMzdjhXRnEyV0lpTkpNbXk3ZklELXFkUVVITkJEeWI2VQ?oc=5
+- 라붐 유정, ♥여의도 증권맨과 12일 결혼…아껴둔 웨딩 화보 공개 (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qeFpwOWdjaDZubGdqZDJ3T1BiNGJXRV9GblhxdEEyc3B3UlU2dkRiczEwaU1YOVVYZTZHSWE5eXdfMGU2dlRkQWtGelJIN1ZEUEdBV3lIQzZTckdqYTg2Zg?oc=5
+- 오페라 '겨울연가'의 미녀 배우는 자신보다 어린 남편의 존재를 비밀로 하고 있다. 51세인 그녀는 여전히 눈부시게 아름답다. (Vietnam.vn) https://news.google.com/rss/articles/CBMingFBVV95cUxPZVdoR0syQWJ1WVVBOXJ5M0ZZalQwXzg0YzB3c0dUUV82aWNONlNJRDhFV01JM3lqZ0h1SHNLSWdMb0REOVFVN1llWk1GYmFhNFd1VHpoN0dwXzBkQzVqUEtEMFZNQWlDbURia3h5Uy04cENzb0dRR0ZXZzJCc0p1UFBZOVRGTzZ5cGdCZm1xREExVEM1ZVdRdzVCZTVZQQ?oc=5
+- ‘나인 투 식스’ 주현영, 현실감 높인 생활 연기..유쾌함 속 진정성 더했다 (브레이크뉴스) https://news.google.com/rss/articles/CBMiR0FVX3lxTE1IVXhYVzVEbXk0QXlKN2QtSHhVcy1mT0hEaGNhZ1ZvbTV3VjllN19MQ2tuTzNFLU5yMWFOWnB3ekt4WGlXWlBj?oc=5
+- [영상] 하츠투하츠, '가려도 빛나는 요정 미모'...숨길 수 없는 예쁨 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrcC0xazF3aEZJZS1yWVFsU1NMQzR2NFFhMS14VmplOTJTOUxpOUtPT3R1MW05NFhBM1dWQ2xkemloZFZEMktobi0zcXE3YjRmb2oyRXZ3Ykk5R3c?oc=5
+- ‘100일의 거짓말’ 김유정, 독립유공자 후손에 1억 기부 (한겨레) https://news.google.com/rss/articles/CBMickFVX3lxTE5fWVp3TmI0YlY5Q2tXV0ZtV2lIbHZZemlILU5XVHprbE5uQVpuZnNaLUxMTzEwMHZkS2NoYzZHdExMVEFGMFZLSlpBWFZFN05WN2VILVZsUVNPRUo3N0pmQ01Pc01ncTJ6NF9ueTAzdWprUQ?oc=5
 - ‘라이어’ 종영한 MBC, 이번 주 금토극 대신 예능 편성 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE5TLXJQUUN3amRZRXNSRW9ZcWdFRklvTXFIbDEwc2tuano4cjdDeGxLVHItODgwYjB2ckNrUTRUYlpuTXhZd0d2MzhXcGRmbm5OODBDMzRkOVctM2VyeEhGOXFLbXNOaFZMNHBXSHRueXlIdw?oc=5
+- 정보생태계 회복탄력성 구축 정보무결성 강화 국제 컨퍼런스 개최 (메가충청뉴스) https://news.google.com/rss/articles/CBMibEFVX3lxTE5fUVV4QWlwT2xDNDhOeU9WQmliLUZzX01RWU9mVFljM0JmTXZrdHhrb3JBRVB2MTgzRDJUNVllcnlfS0VUWEM3dXlIR1daYmUtcFNLeXk0bE0tNFdVTV9JVENadXRHcXJVRkZ1Vg?oc=5
 - [단독]가수 하루, 대만 앨범 녹음 위해 14일 출국 나들이 (더퍼블릭) https://news.google.com/rss/articles/CBMia0FVX3lxTE1WT0I1OFVLY3ZPSE9GOTY0YlRCQVU4WExxaFdGSVRmMHRneE5WaFdHT2Nma2pzWHdtRE9SRU95Z0ljckxnVUNDblg3a0taY0JXRl9RanpmTER2V0F2bU5SNmFrTnptYUREUzZv0gFvQVVfeXFMTURPU1RTWHV0RmhyRDJ5UldnbmVLZ09oQnlRemdkQlFINVVZMUdVekk2ejFqa3V2VTZFUEd3eFpacFgtQThwMGhhWjB4VEFvOEpkYmpWZDJjN0ttZFphMHVNR2l6NzZ4V3llRmxkSDAw?oc=5
+- [포토] 에이티즈 우영, 뚜렷한 눈동자 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE94bDRuVUNMdHJwb3R4U2t6R2FpNzdZbmlzamV6VnAyQkFlRjB5QzRVRE1oTjRfNEY4YnNDU01oYkQ5Z3lTcEx0emVsNlpKVWd0MHYwdGxuTmFoelNqclJCdFRoRjRlbnhyME9DUW9za0t0SjAw?oc=5
+- 시크함에 청순 한 스푼.. 도쿄 향하는 하츠투하츠(Hearts2Hearts) 주은 공항패션 [O! STAR 숏폼] (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxPLVotSXdHWFJJZ3gydzJCTGZxMlZ0QVlxWS1JUDQ4d19ubXFUVUxyaUpqMG40QmpIU0IwSldiWENheEhpTlYtTVNETTNfanJjZTMwUzBqZU1jcWxRdmpFYnd6YlVaUlpOVElhUmpVaEVPZnB5RUVENkF3MWRvcWYwOUN1YzY5RUNOXzBUU09QbkpheEHSAacBQVVfeXFMTWFyVjF4dG9BNWZrUTBBanJGRkl0bjJvWXZxZTVibHhOWUdxZVhuaDR1ZEZTdF8zR01lNVIwZEdjbThVTXVhblJudFgwODE1TzMzQ3RUbE9Jc3lxX20zMFkzejAxUEZJQlI4a3BqSENiZ3RyYk8xVWFGZ0ZBT2ZzWW80MHdrbWxWNi1qNkctMkdBengtWGJ4VHZZZGxmY2xaV19lSm82LUU?oc=5
+- [포토] 에이티즈 종호, 가족오락관 고요속의 외침 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE9EclFVeFRfYVlwV21aZ3ZPdGdROHJyVl9XWG82VGpXUTRQU2s1SmdORVI5RVA2VnVjZGdwWUE5ZUdnZmNtMldQV2ZjSGR6N2RqdHIyT3dYRDdrUzd1Ym84T21nTHN4aFZqUW4zSFduem52SHhI?oc=5
 - 지드래곤·고현정의 예능 도전기 (아시아투데이) https://news.google.com/rss/articles/CBMibkFVX3lxTE1TZGFmMUJKU2l4RFJtRlVWTXJtMEI5MmhqbkdjSDNTb3FPLTB3M3UwTmFsVGxOSXhfSHJiTlFDcGFSTVMtaDltaENYWWtXbFZ5QnBEOXZwWjd5b24tTTJsYVIwcTgzSGhPVFVubDJB?oc=5
 - 류다인, SBS ‘각성’으로 안방극장 컴백 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kY2xsTWNiRjN5Z2ZvNkU0dnpjLWxkTTJLLVd4RmJhZkxyc2NPNkZfanV2MjktMkNKdGJIREsybDVjbm9na2R0UERSSWdoQUJwTXJGbFpR?oc=5
 - 판타지오, KBS 일일드라마 자체 최고 시청률 11.9% 경신 (데일리바이트) https://news.google.com/rss/articles/CBMilgFBVV95cUxPU2EtS3A2MVFKZG85VHc1LV96UHRSbW1mWS1vZlV4S1lLWDlmZ3pnQm9sYnFySHc0OC1TSkd2VnF6STRJZnRCVG8zUzVaOFNzRUdHUkQ3dVQ5c2J0VndzOFNsT0F6TjlWYloyVm5EbTB0X1JXQ3hUSU5yek5wTWstZkRpYi04NHpCWTkyal9pU3BTUlNRRkE?oc=5
 - 판타지오, 일일드라마 시청률 11.9% 기록 (뉴스핌) https://news.google.com/rss/articles/CBMiXEFVX3lxTE13eTZNZkg4eDZ5Wi1tU09kdmFtTE1XVDZ0aVBRU19XN3d1X2U2QkNTRFMtTGlZRVBLQVNfT3AwYjUyclZFTElqNTRhRXNCcnV3THFRN3lYYlVnQTVj?oc=5
-- 드라마 ‘겨울연가’, 4K 영상·크로스오버 음악으로 무대에 오른다 (비욘드포스트) https://news.google.com/rss/articles/CBMifEFVX3lxTE84Tmp0U2tuVVo0M1ZjMmVMektxRmN5Y3hHZWVDVGppa1JZenRkVzliODdiNWlHWDh3MkdITVJTV2txT1VOVWZiNkU1ZXJycEtuWW1TNVdYTUdpWFRXRG1iU2NjeW50bmlfSjJXXzdWRUdybXB3YV8xZUQ5Y1M?oc=5
-- [포토] 에이티즈 여상, 코에 눈꽃송이 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE9mbF92NEJRdlFuWlFHLUZDdEVBV2J2M0xOQVNvRTFuTDBwVGpRZWtLLW1kY1VlWDJIaWJZNmFKYThvbGpxcWU5bmlQUnNkQm5PcTNzSDRVMXRKWFNmcnBvMGI0WGNhOVJRendwVURXMXpxSWVT?oc=5
-- 배우 김성희, '벚꽃동산' 이후 더욱 빛난다…연극계 러브콜 쇄도 (더퍼블릭) https://news.google.com/rss/articles/CBMia0FVX3lxTE9aV3RxQ1hiVm1Na2tvOHJZRl9qNmxUMmJuVXZFV2ZrVFVPUjhmcmpmb19uajh0ODI2R0FrTEx3c2o3ZVU4UndZYWIwX3Y2SVJZYURDZXRsR1IteEtPTFpveGV3Rk9TeWk0WnZZ0gFvQVVfeXFMUFdRMW52QUtKZXdlWktocFotNVQ1eGlHTk9JY1dJYjJ4MlViX09iWlNjUmdYbk5XNWFhVlBtWGFQY0h3Smc4VnVYc3Q0d2lldnJrV2xzWV9fV0l4Mi1aZEdjUDhsVmRBQkZlQ1hGa0lv?oc=5
-- 원스토어, 中 숏드라마 189편 배급 계약···게임 넘어 콘텐츠 다각화 (이뉴스투데이) https://news.google.com/rss/articles/CBMicEFVX3lxTE5LSkRIOHFRQTJtSW5FRm80TnJOM1p1WEFNTEZJRmF1NngzNHQ4djBBQXFKUm5GQ3dXM2dQTW1iUXNRUlc3c01DOUU1YnhfdnhmWXFNQ1paZkJzTjB3OXlMY2F3ZWV1VktFM1NOYm5RSFPSAXRBVV95cUxNckgxS3lEY1E0ZGFXXzA3M1ZhNXdOc3JIT3lCMkQtZGROOTJMUjVIWkc3enhmTmswWk9pbHJlVExDbHRTd3VBcDNSa3VXdXFlVHNxYUx2bGd4VXpFTkVzTmZON1BQR1BKb2JRZ0E2aTV1aTVzRg?oc=5
-- "이번 주말 연예계 잔칫날"⋯지예은♥바타·하정우♥차정원, 스타 부부 된다 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIRDFSYUx4NndGWlNFY3p0NVZQWFR6U1NObDM4YlFCSkNkUnBRMGFQRE9oSTBILWtqMTgxYi1raUNnVnl3bmpHVGc0ZEV5Wk0?oc=5
-- [포토] 에이티즈 산, 북부대공 눈빛 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBBVk1YUDJENDZMemFRakF6VU9kbjJ5WklWNnEwMDF6STlSTnpHY3M3YThVaDNCYkpXS05PQVpIR1JrLWRRUmFUWUM5RUcyUFlzSGpRMkNyV0tMX3BQbjdJTVlPdmxrZlRlSmt1NmRqaU5vZmtE?oc=5
-- 드라마 속 덕천고, ‘마구마구 2026’에 등장…출석하면 유니폼 지급 (펜앤마이크) https://news.google.com/rss/articles/CBMia0FVX3lxTE11UGFYM1N3WHlTVy1NOXZ4TXVPbzBXSlRsX095ZEl2VmN4OTZXZW1ZYUFlRkNlUWdfb1BoZ0pncmRGeDVXQnRSNTVEaktvLVhRTWstM1dBRDdzdFJxR05DZlk3TDRRQ05ZRVp30gFvQVVfeXFMT3lFQXE2UjVqTTJIRHNSdkNvZk5MQnVqc1RHYXpYY3JjSHNkWmd4TFV4ckVRanF2QmJ2RGRMbGlsLVJjRWpZbUd0MXRZbklQUFJGamE2M3JjLWFSbFhxRE9pY3hJR1A2OWpvTFpwaUcw?oc=5
-- [포토] 에이티즈 홍중, 캡틴 하트 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsenpYc0hUcnY3d1kzdlg2QkQxa2d3bjBfbkpjU3JuY2VhMk5yb29JWjhGZXYtSnNCTzlhWV9XZ0h4SnZlN0F3aDVzUzU4M0Z4ZTlmRmlZdjROY0k?oc=5
-- [포토] 에이티즈 산, 볼하트 발사 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtWlJuZVQ5OGlDbEJHeVhraGZ2SFp0YldsSHAzVktVTzNHZHR3SElXWUd0NVhidXFSQ2pHNlVMWlNuMW12eDkzRG4tNHZTc25QdXhQWTlhYm1vQVU?oc=5
-- 박명수, ‘무한도전’ 같은 예능 다시 꿈꾸지만…”기회 없어, MZ들 원하지 않아” (‘라디오쇼’) (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tU0ZXbF8tZlE2WVdYeUtPbGtIdjRwbXVaeXRrWWNaVHl0dThHdE04TVE4cUJGaUFjT3hZR3puVUR5akU2dnp3X2p3TTRjMl9yVjVpVmZuZVB6TGNTM2FCUXctZw?oc=5
-- 여의도 증권맨과 2년 열애 결실…라붐 유정, 내일(12일) 겨울의 신부 된다 (스포츠서울) https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zbGhnN0pmZzVMbE9pcE9PZGFyLWRsOEFiOXZmT2NHMDNKZVpYUzFyeW5aTHVZejZpY1FuOXlVc3E3SlpXa1RPdW05MjJaVm1wLXFNdjhHSVQ?oc=5
-- [포토] 에이티즈, 도쿄 잘 다녀올게요 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0V01JZVNKbGxTWUI5VFlLRmpkT2RQTFVuM2lMTWp3X0o4a3RBLVZVX0dIZEFBdTMwSFMyQ0ktWGhPcjN2dGNTcXBldV9LSUZWM0loUnA5WkoxWVU?oc=5
-- 김요한, `백어택급` 초고속 열애…11살 연하 오연희와 2달 만에 아버지 상견례 [신랑수업2] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zMUxaWG1UMlNudEw0ZkxyZUNVQUNDcTlza0lDc041WHNCOUZvZkpGT1BfbENIS1NTb2pyQ3pQdnpnYXNhNGdMNXJ2XzBDQS1NdUdWSjhXazBvdzFDY21nemJPempOQQ?oc=5
-- [포토] 트와이스 모모, 빨간망토 요정 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE1OWWtzb1ZNS0lvOG1JdDlJYmFoUVdFZk9yS3ktX3BGWlhkanY0WkFNQVNnbEQ1VUZDTVFvT0hKZld1c2RUWllOaTQ4VTVjWmp3UTRzRVV4QVdUdDI3b3ljNFV6VzVlSExFUW43LXZrRE5QWFIz?oc=5
-- 팀(Tim), 새 프로필 공개…가요계 정식 컴백 예고 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OVy1kTHN0NllVXzA1VE5lbkNmVTltMUxLcURqSWw5bXJOVGhyQjN4VkhhNHhEcmQzOEp2d1dLSVRpd21hNWw1enNjMC1nYWhsSE84Vnp3?oc=5
-- 배우 김유정, 드라마 ‘100일의 거짓말’ 전후로 1억 원 남몰래 기부한 사연 (한국IT산업뉴스) https://news.google.com/rss/articles/CBMiTEFVX3lxTE5yVG1yaEZtRXk0d3Q1bll0Y0pKcjB4c21FMTd6SExrRm0wLWdjVzZJTEE5bmU0dXhkNEIwS2NQN1NWcF9SV0k0M0JhTVA?oc=5
-- 드라마 '작은 동네' 32화: 하오 부인의 아들이 팜 부인의 불륜을 추궁하기 위해 하숙집에 찾아오자, 팜 부인은 도 씨와의 별거를 선언한다. (Vietnam.vn) https://news.google.com/rss/articles/CBMiugFBVV95cUxOTlJoRUFfVzFxc3REU3lzNjllNXZjX1BJdzh4cm9tbVlkV1lkVWV2NUdial9WemJqSndKTkFiWTVmVUJ4WkdCOUZ2SUdiOW5WTjlrRWN1YnRST0J4Wk1rb2FoV1hkdHZ0amhWczRoRjdobmlUcmhWamdlY3pOZmxsN21oR2JCQy1ULVkyMFkwZzFhOUM1clVBXzh2anFMaHVDWEZmcWVKM01jNUlqVVFWOS0za1NLM0tlNXc?oc=5
-- 원스토어, 중국 줘위안과 손잡고 숏드라마 배급 (게임메카) https://news.google.com/rss/articles/CBMiWEFVX3lxTE82UUNnNDBjVEFLWTVET0s5a2plOFc2cXd6Q2RWUW5kY0RITUd4eVp6MmUyNDlvNmYyVDZXa01aOGtDLU8tSFZxcEJCNG1GVU5oanJRRTlTZE_SAVtBVV95cUxPVjFReUVscDBFM0xmMEpza1pxaHItelVWUUNNYm4yRE5FbWtnZGRsc2VyTjNJeS1UM0t2WEx1Y0M3bHJnRF9OVHlGUVhEV1J3UHpJV3V2anh5bXlz?oc=5
-- MBC, 내년에도 사극·로맨스…오피스물·범죄 액션극까지 (아시아투데이) https://news.google.com/rss/articles/CBMibkFVX3lxTE01dzA0SjYxSXlxdGdQQTZoUkw5MUZ3NTJTV3k2SkFBaThmRDdDQkUxRmNYWHZRY2dMemtfejJ6b3lhUnhndDRtSTF0SnJOMnFkTkJBM1ZiLUpYR2duckdSbWdZS1VUcFRUMjBtN3pB?oc=5
-- [포토] 트와이스 모모, 신비로운 눈동자 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5KdDBKQjZkTXZiOERHcWtoYXhONGplc0V5bHB5RkFJMDNxQjdwWDRwZEdLWTJmZUdTOGVWWUZTemxaVl81RmxBaUx4anBiN1E4cWtHV3R0YkFiWE5yN0oyazA1VUx3eHdybmptSlViLWt5SFZY?oc=5
-- [포토] 트와이스 사나, 햄찌 사모예드 하트 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBOMlhCZkxQYjBzWXBFZ0VaRHlGSTdVRXVsa0pOWEFYQWNnRmVRRnU0dUlhaWNPeldhMWs0ZkVlaEZtWmwxb1JYZzRGTVR5TjNhUXQwMjJab0wtMWM1eFdNVk1KWTFxSjRFbWk0Q1NGNEhTM1Jl?oc=5
-- [포토] 하츠투하츠 주은, 도쿄 잘 다녀올게요 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hejZCWWpjcFFkXzBxNno0eFpndjFScmwzemI5VUk1NFI3Q1NaWXNTQmlTSEZvcV94MkxNSkpHcnVNSWZmNC1veWh4a2xhVGZWbWxXMjAtbEJUM28?oc=5
-- 아이칠린 이지·김예찬 주연 ‘오늘부터 디바!’, 릴숏 국내 주간 랭킹 1위 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzeE5RdUxtS0prU0lMQUxBcmQ1NVZ3cFdOVU0tTUlnQnllU28zVE1jM2pQeTh2RnZmRkt4MWpacDIyUV9TdWxVSEhBcUE0RFYzVnVLcXNpOUFzX2c0cmNIOG12bExhUQ?oc=5
-- [포토] 도쿄로 출국하는 트와이스 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nYjd4VlB2Z0tUcmRhcm9jVERQNmYxOTFkeUxPcW5rVDVHTU5NSDZXVW9vbDVwN0k4UzJKTXg2VFp2bWZFLTVSemZvRy1qYkhxVU54bFNoRW9lblU?oc=5

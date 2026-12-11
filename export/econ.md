@@ -1,50 +1,49 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-11 16:10 (한국 시간)
+갱신: 2026-12-11 17:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 32곳)
-   - GTX-B 착공·경인선 지하화 계획안 반영… 부평, 교통·주거환경 변화 전... http://www.ikld.kr/news/articleView.html?idxno=345816
-   - [11일 부산시] 노포~양산 북정 잇는 도시 철도 '양산선' 31일 개통 등 https://www.asiatime.co.kr/article/20261211500289
-   - 정선 아우라지 스카이워크 이달 준공…내년 봄 개통 https://news.bbsi.co.kr/news/articleView.html?idxno=4124276
-2. **부동산 호재** (언론사 23곳)
-   - 현대건설, 3조원대 잠실 장미 재건축 수주전 출사표 https://www.newsinside.kr/news/articleView.html?idxno=5069223
-   - "한 달 이자만 15억"…재건축· 재개발 주민들, 한양도성 등재 반대 https://www.mt.co.kr/policy/2026/12/11/2026121114432629579
-   - 현대건설, 5129가구 규모 잠실 ‘장미아파트 재건축’ 수주전 돌입 https://www.lawissue.co.kr/view.php?ud=20261211160315865467191f6c6e_12
+1. **도로·교통·철도 호재** (언론사 37곳)
+   - 양산시, 31일 도시 철도 시대 열린다···부산·양산 광역 교통망 새 전기 https://www.smartbizn.com/news/articleView.html?idxno=162289
+   - 의정부시, 필수 교통예산 394억원 추경으로 미뤄…재원 확보 방안도 불... https://www.kukinews.com/article/view/kuk202612110131?mtm_campaign=naver
+   - 용인특례시, 철도 기금 조성 본격화 https://www.job-post.co.kr/news/articleView.html?idxno=244794
+2. **부동산 호재** (언론사 31곳)
+   - 현대건설 잠실 장미아파트 재건축 출사표, 입찰공고 앞두고 임직원 도열... https://www.businesspost.co.kr/BP?command=article_view&num=454318
+   - 한국토지주택공사, 신도시 혁신 아이디어 공모전 개최 https://www.nbntv.co.kr/news/articleView.html?idxno=4028840
+   - 남양주시, 왕숙 신도시 에 '수소모빌리티' 구축…보급 확대 https://www.newsis.com/view/NISX20261211_0003905936
 3. **정책브리핑** (언론사 40곳)
    - 2026년 소비자중심경영(CCM) 지정확인서 수여 및 우수기업 포상 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793402&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
    - 국방과 민간의 기술협력, 미래 성장동력으로 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793375&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
    - 산림항공본부, 규제합리화 현장지원센터 운영 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793235&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 30곳)
-   - 트럼프 행정부, H-1B 비자 임금 기준 올려…"미국인 근로자 보호" https://www.yna.co.kr/view/AKR20261211130400009?input=1195m
-   - 대신증권, 연말정산 절세 전략 온라인 세미나 개최 https://www.seoultimes.news/news/article.html?no=2000103401
-   - 강유정, 보좌진에 1억5천 전별금 지급 해명 “실직에도 퇴직 수당 없어서... https://www.womennews.co.kr/news/articleView.html?idxno=285602
-5. **코스피** (언론사 38곳)
-   - AI 자금조달 불안에 코스피 다시 ‘검은 금요일’…5000선 가까스로 사... https://www.ekn.kr/web/view.php?key=20261211022262095
-   - 코스피 5.36% 급락해 5064···외국인 2.7조 '팔자'에 매도 사이드카 https://www.thereport.co.kr/news/articleView.html?idxno=94290
-   - '검은 금요일'… 코스피 , 5.4% 급락 https://www.kfenews.co.kr/news/articleView.html?idxno=669879
-6. **금리** (언론사 15곳)
-   - 신현송 "주요국 금리 올려도 韓 같은 속도 아냐…선제 대응으로 재량 확... https://news.einfomax.co.kr/news/articleView.html?idxno=4449226
-   - [中 증시 마감] 美 금리 우려에 하락...딥시크 관련주 급등 https://www.ajunews.com/view/20261211160110252
-   - 우리은행, 17일부터 주담대·전세 대출 금리 최대 0.36%p 인하 https://www.yna.co.kr/view/AKR20261211129900002?input=1195m
-7. **증시** (언론사 14곳)
-   - 미국 증시 폭락 여파…日 닛케이 3.76% 급락 https://www.newsworks.co.kr/news/articleView.html?idxno=906439
-   - 미 증시·반도체 하락…'매도 사이드카' 속 코스피 5%대 약세 https://www.youthdaily.co.kr/news/article.html?no=231134
-   - 미 증시·반도체 지수 하락…'매도 사이드카' 속 코스피 5%대 약세 https://www.youthdaily.co.kr/news/article.html?no=231134
-8. **외국인** (언론사 14곳)
-   - 코스피 5.36% 급락해 5064···외국인 2.7조 '팔자'에 매도 사이드카 https://www.thereport.co.kr/news/articleView.html?idxno=94290
-   - 코스피 5.36% 급락 ‘검은 금요일’...AI 투자 우려에 외국인 2.7조 매도 https://www.m-economynews.com/news/article.html?no=74314
-   - 코스피 , 5%대 떨어진 5000선 마감…외국인 2.7조 순매도 https://view.asiae.co.kr/article/2026121116050456854
-9. **신도시** (언론사 12곳)
-   - 무협, 카자흐스탄 신도시 개발 사업 韓 기업 진출 돕는다 https://www.fnnews.com/news/202612111556379895
-   - 중앙아시아 신도시 개발 에 쏠리는 눈…무협, 韓 기업 참여 지원 https://biz.heraldcorp.com/article/10967020?ref=naver
-   - LH, 광명시흥 신도시 혁신 아이디어 공모전 열어 https://www.cnbizm.com/news/articleView.html?idxno=324651
-10. **개발** (언론사 12곳)
-   - [현장] 사당역 서울레미콘 부지 개발, 상습 정체 구간 '해법'은? https://bizhankook.com/articles/seoul-remicon-site-development.html
-   - 무협, 카자흐스탄 신도시 개발 사업 韓 기업 진출 돕는다 https://www.fnnews.com/news/202612111556379895
-   - 중앙아시아 신도시 개발 에 쏠리는 눈…무협, 韓 기업 참여 지원 https://biz.heraldcorp.com/article/10967020?ref=naver
+4. **월급·생활 속 경제** (언론사 27곳)
+   - 대신증권, 연말정산 절세 전략 라이브 세미나 개최 https://www.nbntv.co.kr/news/articleView.html?idxno=4028839
+   - 美 H-1B 비자 임금 기준 올려…'외국인 대신 미국인 고용' https://biz.sbs.co.kr/article_hub/20000352300?division=NAVER
+   - 대신증권, 연말정산 절세 전략 세미나 개최 http://www.enewstoday.co.kr/news/articleView.html?idxno=2503577
+5. **코스피** (언론사 55곳)
+   - 단골 악재 'AI 투자 불안'에 코스피 '휘청' https://www.econotelling.com/news/articleView.html?idxno=21885
+   - 맥 없이 흘러내린 코스피 …삼전 5%대·하닉 8%대 급락 http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5235891
+   - ‘AI 인프라 불안·美 긴축 공포’에 코스피 5%↓…5000선 턱걸이 https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612111638584340988
+6. **증시** (언론사 18곳)
+   - “237조원 들고 韓증시 떠났다”...금융위기 때보다 거센 ‘外人 엑소더... https://www.ekn.kr/web/view.php?key=20261211021262141
+   - 국고채 금리 위험회피 속 하락…AI 투자 불안에 증시 급락(종합) https://www.yna.co.kr/view/AKR20261211142451008?input=1195m
+   - 엔비디아 AI 생태계 ‘균열’… 네오클라우드 ‘돈맥경화’가 증시 덮쳤... https://biz.chosun.com/stock/stock_general/2026/12/11/4ZIBFPE7C5DKJHGCZ3VWSCWZ2U/?utm_source=naver&utm_medium=original&utm_campaign=biz
+7. **투자** (언론사 16곳)
+   - 美 금리 인상에 AI 회사채도 ‘흔들’…데이터센터 투자 비상 https://www.mk.co.kr/article/12232153
+   - 단골 악재 'AI 투자 불안'에 코스피 '휘청' https://www.econotelling.com/news/articleView.html?idxno=21885
+   - 대만 가권지수, AI 투자 우려에 5% 넘게 급락(상보) https://news.einfomax.co.kr/news/articleView.html?idxno=4449236
+8. **금리** (언론사 16곳)
+   - 美 금리 인상에 AI 회사채도 ‘흔들’…데이터센터 투자 비상 https://www.mk.co.kr/article/12232153
+   - 신현송 "전 세계와 같은 속도로 금리 올리는 건 아냐…정책 재량 확보" https://www.mt.co.kr/economy/2026/12/11/2026121116464537592
+   - 신현송 한은총재 "주요국과 같은 속도로 금리 올릴 필요 없어" https://www.newspim.com/news/view/20261211000994
+9. **DL이앤씨** (언론사 12곳)
+   - DL이앤씨 노조, 이해욱 회장 갑질 추가 공개…“직접 공개 사과해야” https://www.ceoscoredaily.com/page/view/2026121116282705433
+   - 이해욱 DL그룹 회장 갑질 사태…DL이앤씨 노조 추가 피해 공개 https://www.newsway.co.kr/news/view?ud=2026121116335871258
+   - [AT 현장] '공포의 일터' 폭로 나선 DL이앤씨 직원들…곪아온 조직문화... https://www.asiatime.co.kr/article/20261211500293
+10. **한준호** (언론사 13곳)
+   - 曺 탄핵·한준호 인사 후폭풍 … 李지지율 35%로 최저 https://www.mk.co.kr/article/12232142
+   - 참여연대, 한준호 자진 사퇴 촉구…"인사검증 실패 책임은 대통령에게" https://www.siminsori.com/news/articleView.html?idxno=402789
+   - 참여연대-경실련 "한준호 자격 없다. 즉각 사퇴하라" https://www.viewsnnews.com/article?q=240320
 
 ## 신청 마감 임박
 - 위민 레드 게임즈, 여성이 개발 주도한 게임 40편 이상 공개 (마감 2026-12-30) https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785315
-- 봉화 2027년부터 농자재 지원체계 확 바꾼다 (마감 2026-12-31) https://www.hidomin.com/news/articleView.html?idxno=733367
 - 전주시, 공공근로 참여자 85명 모집 (마감 2026-12-31) https://www.pinpointnews.co.kr/news/articleView.html?idxno=512688
 - 한국저작권보호원, 해외 저작권 바우처 32건 지원…권리구제 성과 확대 (마감 2027-02-01) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612100058&t=NN
 - 성주군, 설 앞두고 전 군민에 민생 지원금 20만원 지급 (마감 2027-02-05) https://daily.hankooki.com/news/articleView.html?idxno=1434406
@@ -55,33 +54,33 @@
 - 전주시, 35개 동 주민센터서 겨울철 나눔 접수창구 운영 (마감 2027-02-28) http://www.newsmaker.or.kr/news/articleView.html?idxno=187514
 
 ## 최근 24시간 소식
-- 미국 증시 폭락 여파…日 닛케이 3.76% 급락 (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=906439
-- AI 자금조달 불안에 코스피 다시 ‘검은 금요일’…5000선 가까스로 사... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261211022262095
-- 코스피 5.36% 급락해 5064···외국인 2.7조 '팔자'에 매도 사이드카 (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94290
-- 신현송 "주요국 금리 올려도 韓 같은 속도 아냐…선제 대응으로 재량 확... (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449226
-- [도쿄환시] 달러-엔 소폭 상승…美 추가 금리인상 관측 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449228
-- 파주지역세무사회, 파주시와 고향사랑기부제 활성화 업무협약 (taxtimes.co.kr) https://www.taxtimes.co.kr/news/article.html?no=278221
-- "한 달 이자만 15억"… 재건축 · 재개발 주민들, 한양도성 등재 반대 (mt.co.kr) https://www.mt.co.kr/policy/2026/12/11/2026121114432629579
-- [코인시황] 美 물가 부담에 코인시장 다시 약세…비트코인 6200만원대 (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=906441
-- "내년 금융생활 기대되지만 걱정도"...10명 중 8명 금융상품 신규 이용·... (greened.kr) https://www.greened.kr/news/articleView.html?idxno=357236
-- '검은 금요일'… 코스피 , 5.4% 급락 (kfenews.co.kr) https://www.kfenews.co.kr/news/articleView.html?idxno=669879
-- 미 증시·반도체 하락…'매도 사이드카' 속 코스피 5%대 약세 (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231134
-- [증시-마감] 美CPI 충격에 코스피 '와르르' 5%대 급락…2주래 최저 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449224
-- 주력 사업 업황 꺾인 롯데정밀화학, 4Q 실적 반토막 우려···내년도 '흐... (koreastocknews.com) http://www.koreastocknews.com/news/articleView.html?idxno=122824
-- 미 증시·반도체 지수 하락…'매도 사이드카' 속 코스피 5%대 약세 (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231134
-- 대신증권, 연말정산 절세 전략 온라인 세미나 개최 (seoultimes.news) https://www.seoultimes.news/news/article.html?no=2000103401
-- 트럼프 행정부, H-1B 비자 임금기준 올려…"미국인 근로자 보호" (yna.co.kr) https://www.yna.co.kr/view/AKR20261211130400009?input=1195m
-- KT&G, 연말 취약계층에 온정 나눈다···연탄 5만장·김장김치 4만㎏ 지... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=162274
-- [속보] 삼전·닉스·TSMC 예외 없었다…줄줄이 '검은 금요일' (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110120&t=NN
-- 코스피 , 또 '검은 금요일'…미국발 불안에 업종 불문 하락(종합) (yna.co.kr) https://www.yna.co.kr/view/AKR20261211077151008?input=1195m
-- 사이드카 올해만 107회… 코스피 5%대 폭락, 5000선 붕괴 위기 (tf.co.kr) https://news.tf.co.kr/read/economy/2400142.htm
-- [Special] 2026 건설 분야 리그테이블 (legaltimes.co.kr) http://www.legaltimes.co.kr/news/articleView.html?idxno=97494
-- [中 증시 마감] 美 금리 우려에 하락...딥시크 관련주 급등 (ajunews.com) https://www.ajunews.com/view/20261211160110252
-- 코스피 , AI 투자 지연 우려에 5% 이상 급락…코스닥도 3%대 하락 (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=733316
-- [마감시황] 美 AI 투자 불안에 코스피 5%대 급락…5100선 붕괴 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5094148
-- 코스피 5.36% 급락 ‘검은 금요일’...AI 투자 우려에 외국인 2.7조 매도 (m-economynews.com) https://www.m-economynews.com/news/article.html?no=74314
-- 코스피 덮친 '검은 금요일'…5%대 급락에 5100선 붕괴 (newsfc.co.kr) http://www.newsfc.co.kr/news/articleView.html?idxno=83136
-- [속보] 코스피 , 5.36% 내린 5,064.32 마감…삼전닉스 급락 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261211160515mZT
-- 코스피 , 5.36% 급락한 5064 마감...美 긴축 장기화 우려에 AI 불안까지 (opinionnews.co.kr) http://www.opinionnews.co.kr/news/articleView.html?idxno=148246
-- [마감시황] AI 인프라 ‘돈줄’ 공포에 코스피 5%대 급락…5060선 후퇴 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261211500286
-- GTX-B 착공·경인선 지하화 계획안 반영… 부평, 교통·주거환경 변화 전... (ikld.kr) http://www.ikld.kr/news/articleView.html?idxno=345816
+- 美 금리 인상에 AI 회사채도 ‘흔들’…데이터센터 투자 비상 (mk.co.kr) https://www.mk.co.kr/article/12232153
+- 의정부시, 필수 교통예산 394억원 추경으로 미뤄…재원 확보 방안도 불... (kukinews.com) https://www.kukinews.com/article/view/kuk202612110131?mtm_campaign=naver
+- 양산시, 31일 도시 철도 시대 열린다···부산·양산 광역 교통망 새 전기 (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=162289
+- 금감원, '애널 차명거래·불법대출' 현대차證에 기관주의·과태료 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449237
+- [목포시 소식] 2027년부터 노인 목욕·이·미용 이용권 카드로 전환 등 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=724126
+- 나사렛대 대학원 부동산 학 박사과정, 개설 2년 만에 첫 박사 10명 배출 (jbnews.com) https://www.jbnews.com/news/articleView.html?idxno=1518170
+- [데일리픽] 엇갈린 비트·이더·XRP…부품 공급망 눈길 로봇으로 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=722159
+- [증권 투데이] 예탁결제원, 증권대행 홈페이지 해킹…주주 63명 개인정보... (dealsitetv.com) https://news.dealsitetv.com/articles/179958
+- DL이앤씨 노조, 이해욱 회장 갑질 추가 공개…“직접 공개 사과해야” (ceoscoredaily.com) https://www.ceoscoredaily.com/page/view/2026121116282705433
+- KB증권, 퇴직연금 DC형 수수료 인하…장기고객 할인 확대 (fetv.co.kr) https://www.fetv.co.kr/news/articleView.html?idxno=315247
+- 현대캐피탈, SGI서울보증과 중금리 신용대출 '사잇돌2' 출시 (fetv.co.kr) https://www.fetv.co.kr/news/articleView.html?idxno=315246
+- 이해욱 DL그룹 회장 갑질 사태…DL이앤씨 노조 추가 피해 공개 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026121116335871258
+- 신생아 특공 당첨 가구, 추가 출산 땐 비수도권 비규제지역서 '한 번 더... (news1.kr) https://www.news1.kr/politics/president/6384344
+- 신현송 "전 세계와 같은 속도로 금리 올리는 건 아냐…정책 재량 확보" (mt.co.kr) https://www.mt.co.kr/economy/2026/12/11/2026121116464537592
+- 하남시, 관내 모든 학교 체육시설 시민에 개방 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2503575
+- 曺 탄핵·한준호 인사 후폭풍 … 李지지율 35%로 최저 (mk.co.kr) https://www.mk.co.kr/article/12232142
+- 外人 ‘셀코리아’ 10개월째…올해 증시서 233조 순유출 (mk.co.kr) https://www.mk.co.kr/article/12232147
+- 단골 악재 'AI 투자 불안'에 코스피 '휘청' (econotelling.com) https://www.econotelling.com/news/articleView.html?idxno=21885
+- 매일경제TV 뉴스M 주요뉴스 (12월 11일 금요일) (mbnmoney.mbn.co.kr) http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005982146
+- 대만 가권지수, AI 투자 우려에 5% 넘게 급락(상보) (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449236
+- [페어한가] 제왕처럼 지시하고 투명인간처럼 숨은 이해욱 회장의 비겁한... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=97412
+- "발전도상인에서 윤석열 닮은꼴까지…" 李 대통령 직격 '레벨업' 유시민... (ilyoseoul.co.kr) https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526337
+- 96억 비자금 의혹 무죄 김상철 한컴 회장…검찰·김 회장 쌍방 항소, 왜 (ilyoseoul.co.kr) https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526332
+- 참여연대, 한준호 자진 사퇴 촉구…"인사검증 실패 책임은 대통령에게" (siminsori.com) https://www.siminsori.com/news/articleView.html?idxno=402789
+- '토스트 만들다 주저앉은 이삭토스트 직원' 사진 급속 확산 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182520
+- "내 갈 길 간다!" 李 대통령 360분 만찬 중재 무산...김민석vs정청래 '마... (ilyoseoul.co.kr) https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526361
+- 신현송 한은총재 "주요국과 같은 속도로 금리 올릴 필요 없어" (newspim.com) https://www.newspim.com/news/view/20261211000994
+- 슬로파간다·베어 스티프닝·디스퍼전 트레이드[This Week 경제용어] (mk.co.kr) https://www.mk.co.kr/article/12232139
+- "시장 열려도 담을 상품 없다"…토큰증권, 시행 앞 보완 요구 (ftoday.co.kr) http://www.ftoday.co.kr/news/articleView.html?idxno=371833
+- 수도권 민간택지까지 미분양 매입확약…착공 관건은 가격 (newspim.com) https://www.newspim.com/news/view/20261211000915

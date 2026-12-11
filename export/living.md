@@ -1,16 +1,16 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-11 14:08 (한국 시간)
+갱신: 2026-12-11 15:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 355건) · 많이 다룬 방향: 주의, 추천, 절약
-- **난방** (계절 살림, 기사 50건) · 많이 다룬 방향: 추천, 절약
-- **곰팡이** (청소·세탁, 기사 26건) · 많이 다룬 방향: 주의, 추천
+- **김장** (계절 살림, 기사 352건) · 많이 다룬 방향: 주의, 추천, 절약
+- **난방** (계절 살림, 기사 51건) · 많이 다룬 방향: 추천, 절약
+- **곰팡이** (청소·세탁, 기사 25건) · 많이 다룬 방향: 주의
 - **보일러** (계절 살림, 기사 17건)
 - **동파** (계절 살림, 기사 15건)
 - **전기요금** (생활비·절약, 기사 15건) · 많이 다룬 방향: 절약
 - **조명** (인테리어·가구, 기사 13건) · 많이 다룬 방향: 절약
-- **트리** (인테리어·가구, 기사 11건) · 많이 다룬 방향: 추천
 - **관리비** (생활비·절약, 기사 10건) · 많이 다룬 방향: 절약
 - **절약** (생활비·절약, 기사 9건) · 많이 다룬 방향: 절약
+- **트리** (인테리어·가구, 기사 9건) · 많이 다룬 방향: 추천
 - **가습기** (계절 살림, 기사 5건) · 많이 다룬 방향: 방법
 - **수납** (정리·수납, 기사 5건)
 - **인테리어** (인테리어·가구, 기사 5건)
@@ -33,23 +33,23 @@
 - 할인행사: 블프, 십일절, 코세페, 쓱데이, 빅스마일
 
 ## 최근 리빙 소식
-- 한국토요타, 임직원 참여형 사회공헌 결실…15년 김장 봉사로 표창 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2030031
-- "상상나눔 On-情" KT&G, 연탄 5만장· 김장 김치 4만kg 풀어 기업시민 이미... (catchnews.kr) https://www.catchnews.kr/news/articleView.html?idxno=131588
-- 경남 의령농협, 보일러 설치 지원으로 따뜻한 겨울나기 앞장 (nongmin.com) https://www.nongmin.com/article/20261210500526
-- [119기고] 화목보일러 화재, 예방이 최선이다 (fpn119.co.kr) http://fpn119.co.kr/260769
-- 경남 의령 동부농협, 사랑의 김장 김치 나눔행사 (nongmin.com) https://www.nongmin.com/article/20261210500529
-- '득점으로 나눈 김치' 전북현대·전북신협, '사랑의 김장 나눔봉사'로 지... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=217902
-- 김장 김치 전달·물품후원·커피트럭 운영·안심키링 기부 사회공헌 실천 (wsobi.com) https://www.wsobi.com/news/articleView.html?idxno=400413
-- '아름다운 하루' 경남에너지, 생활 용품 1천5백여 점 기증 (lghellovision.net) http://news.lghellovision.net/news/articleView.html?idxno=565716
-- 부평구 장애인거주시설 '성촌의 집'에 17kW 태양광 발전설비 설치 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2030014
-- [포토뉴스]원주 명륜2동생활체육회 권경섭 회장 저소득층 김치 후원 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261211500196
-- [금주의 의왕시] 약사가 집으로 간다…의왕시 올해 30명 복약 점검 外 (joongboo.com) https://www.joongboo.com/news/articleView.html?idxno=363745023
-- 한전KDN, 취약계층 600가구 고효율 LED 조명 교체…에너지 복지 확대 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261211022202020
-- 나주시·한전KDN, 취약계층 600가구 노후 조명 교체 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=97390
-- 경남에너지, 임직원 기증품 1500여 점으로 지역사회 나눔 실천 (pennmike.com) https://www.pennmike.com/news/articleView.html?idxno=134132
-- [슬기로운 반려생활] "산책 후 발바닥 핥는 반려견 걱정돼"… 겨울철 제... (sisacast.kr) http://www.sisacast.kr/news/articleView.html?idxno=103077
-- 문지르면 번진다, 레드 와인 얼룩을 지우는 확실한 방법 6 (gqkorea.co.kr) https://www.gqkorea.co.kr/2026/12/11/%eb%ac%b8%ec%a7%80%eb%a5%b4%eb%a9%b4-%eb%b2%88%ec%a7%84%eb%8b%a4-%eb%a0%88%eb%93%9c-%ec%99%80%ec%9d%b8-%ec%96%bc%eb%a3%a9%ec%9d%84-%ec%a7%80%ec%9a%b0%eb%8a%94-%ed%99%95%ec%8b%a4%ed%95%9c-%eb%b0%a9/?utm_source=naver&utm_medium=partnership
-- 겨울 철 원룸 '결로·곰팡이' 분쟁 급증…보증금 공제 막으려면 초기 기... (widedaily.com) https://www.widedaily.com/news/articleView.html?idxno=306221
-- 캐나다 1인가구 5명 중 1명 '주거 취약'…자녀 없는 부부의 4배 [글로벌... (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=105286
-- 사회적협동조합 좋은, 인천 검단구 아라1동에 김치·생활 용품 기탁 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5093988
-- 집품, 등록 매물 6월 대비 11월 102.5% 증가…중개사 가입도 확대 (magazine.hankyung.com) https://magazine.hankyung.com/business/article/202612114316b
+- 광주환경공단, '현장 중심 안전·나눔 실천'... 김병수 이사장 퇴임 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=519252
+- 한국토요타자동차, 서울사회공헌대전 표창…15년간 김장 나눔 공로 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7198480
+- 경남에너지 임직원 '아름다운 하루' 동참…'나눔 문화' 확산 (e2news.com) http://www.e2news.com/news/articleView.html?idxno=337042
+- 산청소방서, 화재안전취약계층 대상 찾아가는 소방안전교육 (fpn119.co.kr) http://fpn119.co.kr/260781
+- 주거 플랫폼 키우는 삼성물산…홈닉, 몸집 키웠지만 수익화는 숙제 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026121114075377366
+- 아워홈, 벤슨 키워 포천 공장 돌린다…가맹사업 본격화 (thetracker.co.kr) https://thetracker.co.kr/View.aspx?No=4354413
+- "화장품 배달 됩니다"···생활 용품 사업으로 배송 지도 넓히는 플랫폼... (todaykorea.co.kr) https://www.todaykorea.co.kr/news/articleView.html?idxno=410124
+- KT&G, 전국 취약계층에 연탄 5만장·김장김치 4만kg 전달…겨울나기 지원 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=142116
+- KT&G, 연말 나눔 문화 확산…취약계층에 '연탄· 김장 김치' 지원 (100ssd.co.kr) https://www.100ssd.co.kr/news/articleView.html?idxno=215309
+- 충북 남제천농협, 경로당 78곳에 난방 비 1560만원 지원 (nongmin.com) https://www.nongmin.com/article/20261211500077
+- 부산항만공사, 겨울철 주요 항만현장 특별 점검 및 방한용품 지원 (lghellovision.net) http://news.lghellovision.net/news/articleView.html?idxno=565739
+- 한국토요타자동차, 15년 김장 나눔 공로로 서울사회공헌대전 표창 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=890412
+- [동포의 창] 지구촌 곳곳 연말 맞아 ' 김장 ·한식 페스티벌' 풍성 (yna.co.kr) https://www.yna.co.kr/view/AKR20261211103700371?input=1195m
+- 도드람, 연탄 나눔·김장 봉사로 취약계층 겨울나기 지원 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=306379
+- 금감원, 금융권과 취약층에 온기 나눔…연탄· 난방 유 기부 (ajunews.com) https://www.ajunews.com/view/20261211143648996
+- 금감원·금융권, 취약계층에 연탄· 난방 유 기부 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10966888?ref=naver
+- 쿠팡로지스틱스서비스, '배송기사 건강 지킨다'…차폐식 난방 시스템·현... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=154936
+- 건협부산동래, 부산진구노인복지관 찾아 김장 나눔 봉사활동 (busan.com) https://www.busan.com/view/busan/view.php?code=2026121114365647002
+- 공인중개사·집배원·검침원까지…생활밀착형 복지 안전망 넓힌다 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2123987
+- 한국토요타, 서울시사회복지협의회장 표창 수상… 김장 나눔 15년 공로 (mediapen.com) https://www.mediapen.com/news/view/1144152

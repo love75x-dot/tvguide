@@ -1,12 +1,13 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-11 14:08 (한국 시간)
+갱신: 2026-12-11 15:08 (한국 시간)
 ## 지금 뜨는 요리
 - **밥차** (편스토랑)
 - **반전** (편스토랑)
 - **만능김치양념** (편스토랑)
 
 ## 최근 방송·유튜브 레시피 기사
-- '재혼' 류담 처갓집, '흑백 요리 사3' 출격…'목란' 이연복-'스와니예' 이... (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-11/202612110100069550005307
+- 네스프레소, 연말∙홀리데이 분위기 더할 홈파티 커피 레시피 3종 공개 (enetnews.co.kr) https://www.enetnews.co.kr/news/articleView.html?idxno=57394
+- '재혼' 류담 처갓집, '흑백 요리 사3' 출격…이연복-윤남노-이원일 만난다 (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-11/202612110100069550005307
 - [ㅇㅌㅂ②] 파브리 "'흑백 요리 사' 후 귀여운 이미지 만족…최현석 셰프... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026112923390168421
 - '삼시세끼' 요리 실력 숨은 이유..차승원 "아내 입맛이 고급" 깜짝 고백... (starnewskorea.com) https://www.starnewskorea.com/star/2026/12/11/2026121110263745945
 - “라면 이렇게 먹으면 100배 더 맛있습니다” [위키 레시피 ] (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182341
@@ -20,4 +21,3 @@
 - ' 편스토랑 ' 차승원 "요리 너무 신나, 집사람 입이 고급" [TV캡처] (stoo.com) http://www.stoo.com/article.php?aid=110320866648
 - 차승원, ' 편스토랑 - 집밥 프로젝트' 출격… "제가 해서 먹는 요리들로 ... (tvdaily.co.kr) http://www.tvdaily.co.kr/read.php3?aid=17969034311813131019
 - 차승원, 임영웅도 반한 메뉴 뭐길래…여의도서 밥차 오픈('편스토랑') (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024447
-- 이연복·이준·이원일·윤남노 출격, '흑백 요리 사3' 내년 1월 방영 확정 (wolyo.co.kr) https://www.wolyo.co.kr/news/articleView.html?idxno=321766

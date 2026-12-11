@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-11T14:08:27.643905+09:00",
+ "updated": "2026-12-11T15:08:39.748900+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 39,
+   "count": 43,
    "angles": [
     "부작용",
     "에 좋은",
@@ -12,45 +12,44 @@
    ],
    "items": [
     {
-     "title": "독감 입원환자 7년 만에 최다…양성 사망 신고도 급증 [헬시타임]",
-     "link": "https://www.sedaily.com/article/20125591?ref=naver",
-     "t": "2026-12-11T13:55:00+09:00",
-     "by": "sedaily.com"
+     "title": "﻿ 독감 환자 7년만에 최다…고령층 확산세 심상찮다",
+     "link": "https://dailymedi.com/news/news_view.php?wr_id=943601",
+     "t": "2026-12-11T15:00:00+09:00",
+     "by": "dailymedi.com"
     },
     {
-     "title": "독감 기세 무섭다…입원환자 늘고 사망 신고도 급증",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110073&t=NN",
-     "t": "2026-12-11T13:46:00+09:00",
-     "by": "wowtv.co.kr"
+     "title": "[뉴컬건강] 독감 입원환자 7년만에 최다, 고위험군 증상 가볍더라도 진...",
+     "link": "https://www.nc.press/news/articleView.html?idxno=633163",
+     "t": "2026-12-11T14:49:00+09:00",
+     "by": "nc.press"
     },
     {
-     "title": "독감 입원환자 7년 만에 최다…질병청 “고령층 입원·사망 우려”",
-     "link": "https://www.mk.co.kr/article/12231851",
-     "t": "2026-12-11T13:42:00+09:00",
-     "by": "mk.co.kr"
+     "title": "[지역 리포트] 전남광주통합특별시, \" 독감 주의\"... 인플루엔자 27% 증가...",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306349",
+     "t": "2026-12-11T14:38:00+09:00",
+     "by": "financialpost.co.kr"
     },
     {
-     "title": "광주 독감 검출률 5주째 25% 넘어…연말연시 주의",
-     "link": "http://news.lghellovision.net/news/articleView.html?idxno=565713",
-     "t": "2026-12-11T13:42:00+09:00",
-     "by": "lghellovision.net"
+     "title": "독감 환자 7주 연속 증가...입원환자 6년 11개월 만에 최다",
+     "link": "https://www.m-economynews.com/news/article.html?no=74308",
+     "t": "2026-12-11T14:34:00+09:00",
+     "by": "m-economynews.com"
     },
     {
-     "title": "독감 입원환자 7년 만에 최다…10명 중 7명 고령층",
-     "link": "https://www.dailian.co.kr/news/view/1726242/?sc=Naver",
-     "t": "2026-12-11T13:25:00+09:00",
-     "by": "dailian.co.kr"
+     "title": "독감 의심환자 7주간 연속 증가…입원환자는 2020년 이후 최다",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026121114245468843",
+     "t": "2026-12-11T14:31:00+09:00",
+     "by": "busan.com"
     }
    ]
   },
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 26,
+   "count": 24,
    "angles": [
     "먹는 법",
-    "부작용",
-    "효능"
+    "부작용"
    ],
    "items": [
     {
@@ -88,7 +87,7 @@
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 16,
+   "count": 17,
    "angles": [
     "부작용",
     "먹는 법",
@@ -96,6 +95,12 @@
     "효능"
    ],
    "items": [
+    {
+     "title": "'하루 4.5분'에 치매 위험 50% 뚝… 연구 로 밝혀진 비밀",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71314",
+     "t": "2026-12-11T14:14:00+09:00",
+     "by": "hidoc.co.kr"
+    },
     {
      "title": "치매 예방 영양제· 음식 은? 초기증상부터 기억력 관리까지 알아두세요",
      "link": "https://www.christiantoday.co.kr/news/379250",
@@ -119,12 +124,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/10/2026121002729.html",
      "t": "2026-12-10T23:01:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "\"아버지 목둘레 재봐야겠네\"…치매 위험 알리는 '이 신호' [건강!톡]",
-     "link": "https://www.hankyung.com/article/2026121029857",
-     "t": "2026-12-10T19:59:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   },
@@ -213,7 +212,7 @@
   {
    "name": "커피",
    "kind": "식품·제철",
-   "count": 12,
+   "count": 11,
    "angles": [
     "부작용",
     "효능",
@@ -295,82 +294,6 @@
    ]
   },
   {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [],
-   "items": [
-    {
-     "title": "임신·수유기 먹은 지방 종류 따라 새끼 생쥐의 장내 미생물·뇌 염증 지...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630954",
-     "t": "2026-12-11T12:40:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "같은 식이섬유 보충제에도 혈압·염증 반응 달라…장내 세균이 예측 단...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630941",
-     "t": "2026-12-11T11:34:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "고 혈압 환자, 싱겁게 먹어야 할 이유 하나 더⋯골수에 남은 ‘염증의 기...",
-     "link": "https://kormedi.com/?p=2922522",
-     "t": "2026-12-10T13:24:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“염증 없앤다” 요리에 넣으면 좋은 향신료 4가지",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120901798.html",
-     "t": "2026-12-09T13:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "아침에 먹는 ‘이 음식 ’, 염증 줄인다? 만성 염증 막는 아침 습관 8가지",
-     "link": "https://kormedi.com/?p=2920296",
-     "t": "2026-12-08T22:06:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 8,
-   "angles": [],
-   "items": [
-    {
-     "title": "'유산균 엑소좀'으로 피부 노화 막는다...LG생건과 한양대 공동 연구",
-     "link": "http://www.newsbrite.net/news/articleView.html?idxno=202026",
-     "t": "2026-12-09T12:10:00+09:00",
-     "by": "newsbrite.net"
-    },
-    {
-     "title": "LG생건, 유산균 엑소좀에서 세포 역노화 가능성 확인",
-     "link": "https://www.fnnews.com/news/202612081812512087",
-     "t": "2026-12-08T18:14:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "LG생활건강, 유산균 엑소좀 활용 피부세포 회복 원리 규명",
-     "link": "https://www.ngetnews.com/news/articleView.html?idxno=556781",
-     "t": "2026-12-08T16:36:00+09:00",
-     "by": "ngetnews.com"
-    },
-    {
-     "title": "쎌바이오텍, 유산균 기술 상용화 성과로 농식품부 장관상",
-     "link": "https://www.dailypharm.com/user/news/345501?REFERER=NP",
-     "t": "2026-12-08T16:20:00+09:00",
-     "by": "dailypharm.com"
-    },
-    {
-     "title": "LG생활 건강 ·한양대, 유산균 엑소좀 활용해 노화 세포 회복 가능성 확인",
-     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46097",
-     "t": "2026-12-08T16:12:00+09:00",
-     "by": "s-journal.co.kr"
-    }
-   ]
-  },
-  {
    "name": "감기",
    "kind": "질환·증상",
    "count": 7,
@@ -411,84 +334,40 @@
    ]
   },
   {
-   "name": "고혈압",
+   "name": "염증",
    "kind": "질환·증상",
    "count": 7,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
+   "angles": [],
    "items": [
     {
-     "title": "관절도 지키고 혈압도 낮추고…고혈압에 좋은 운동 은 [출근길인터뷰]",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261211080250TiR",
-     "t": "2026-12-11T08:04:00+09:00",
-     "by": "yonhapnewstv.co.kr"
+     "title": "임신·수유기 먹은 지방 종류 따라 새끼 생쥐의 장내 미생물·뇌 염증 지...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630954",
+     "t": "2026-12-11T12:40:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "튀기고 볶고…감자튀김·커피 속 ‘이 성분’ 고혈압 위험 높인다",
-     "link": "https://www.nongmin.com/article/20261209500137",
-     "t": "2026-12-10T19:10:00+09:00",
-     "by": "nongmin.com"
+     "title": "같은 식이섬유 보충제에도 혈압·염증 반응 달라…장내 세균이 예측 단...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630941",
+     "t": "2026-12-11T11:34:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "“왜, 당뇨병과 고혈압이 동시에”… 국에 밥 말아 먹는 식습관은?",
-     "link": "https://kormedi.com/?p=2922556",
-     "t": "2026-12-10T19:02:00+09:00",
+     "title": "고 혈압 환자, 싱겁게 먹어야 할 이유 하나 더⋯골수에 남은 ‘염증의 기...",
+     "link": "https://kormedi.com/?p=2922522",
+     "t": "2026-12-10T13:24:00+09:00",
      "by": "kormedi.com"
     },
     {
-     "title": "[롱제비티] 고혈압 예방용 '대시' 식단 콩팥 환자 먹였더니···몸속 '필...",
-     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262166",
-     "t": "2026-12-10T16:26:00+09:00",
-     "by": "womaneconomy.co.kr"
-    },
-    {
-     "title": "“고혈압 생길라”… 감자튀김 말고도 조심해야 할 ‘커피 속 아크릴아...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902677.html",
-     "t": "2026-12-09T17:28:00+09:00",
+     "title": "“염증 없앤다” 요리에 넣으면 좋은 향신료 4가지",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120901798.html",
+     "t": "2026-12-09T13:31:00+09:00",
      "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "코로나",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "노보노디스크, 비만약으로 코로나19 후유증 치료 도전",
-     "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70909",
-     "t": "2026-12-11T09:24:00+09:00",
-     "by": "medicopharma.co.kr"
     },
     {
-     "title": "코로나19 백신 배분 시 성별 사망 위험 고려했다면 사망률 격차 줄었을...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630878",
-     "t": "2026-12-11T08:18:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "당진시, 독감 ·코로나19 예방접종 당부",
-     "link": "http://www.djtimes.co.kr/news/articleView.html?idxno=114571",
-     "t": "2026-12-09T11:06:00+09:00",
-     "by": "djtimes.co.kr"
-    },
-    {
-     "title": "당진시, 독감 ·코로나19 예방접종 백신 소진 전 접종 당부",
-     "link": "http://www.breaknews.com/1257902",
-     "t": "2026-12-08T19:26:00+09:00",
-     "by": "breaknews.com"
-    },
-    {
-     "title": "코로나19 백신 접종 후 증상, 배란 전에 더 많이 보고",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630139",
-     "t": "2026-12-08T17:00:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "아침에 먹는 ‘이 음식 ’, 염증 줄인다? 만성 염증 막는 아침 습관 8가지",
+     "link": "https://kormedi.com/?p=2920296",
+     "t": "2026-12-08T22:06:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },
@@ -534,9 +413,129 @@
    ]
   },
   {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "관절도 지키고 혈압도 낮추고…고혈압에 좋은 운동 은 [출근길인터뷰]",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261211080250TiR",
+     "t": "2026-12-11T08:04:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "튀기고 볶고…감자튀김·커피 속 ‘이 성분’ 고혈압 위험 높인다",
+     "link": "https://www.nongmin.com/article/20261209500137",
+     "t": "2026-12-10T19:10:00+09:00",
+     "by": "nongmin.com"
+    },
+    {
+     "title": "“왜, 당뇨병과 고혈압이 동시에”… 국에 밥 말아 먹는 식습관은?",
+     "link": "https://kormedi.com/?p=2922556",
+     "t": "2026-12-10T19:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "[롱제비티] 고혈압 예방용 '대시' 식단 콩팥 환자 먹였더니···몸속 '필...",
+     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262166",
+     "t": "2026-12-10T16:26:00+09:00",
+     "by": "womaneconomy.co.kr"
+    },
+    {
+     "title": "“고혈압 생길라”… 감자튀김 말고도 조심해야 할 ‘커피 속 아크릴아...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120902677.html",
+     "t": "2026-12-09T17:28:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 6,
+   "angles": [],
+   "items": [
+    {
+     "title": "'유산균 엑소좀'으로 피부 노화 막는다...LG생건과 한양대 공동 연구",
+     "link": "http://www.newsbrite.net/news/articleView.html?idxno=202026",
+     "t": "2026-12-09T12:10:00+09:00",
+     "by": "newsbrite.net"
+    },
+    {
+     "title": "LG생건, 유산균 엑소좀에서 세포 역노화 가능성 확인",
+     "link": "https://www.fnnews.com/news/202612081812512087",
+     "t": "2026-12-08T18:14:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "LG생활건강, 유산균 엑소좀 활용 피부세포 회복 원리 규명",
+     "link": "https://www.ngetnews.com/news/articleView.html?idxno=556781",
+     "t": "2026-12-08T16:36:00+09:00",
+     "by": "ngetnews.com"
+    },
+    {
+     "title": "쎌바이오텍, 유산균 기술 상용화 성과로 농식품부 장관상",
+     "link": "https://www.dailypharm.com/user/news/345501?REFERER=NP",
+     "t": "2026-12-08T16:20:00+09:00",
+     "by": "dailypharm.com"
+    },
+    {
+     "title": "LG생활 건강 ·한양대, 유산균 엑소좀 활용해 노화 세포 회복 가능성 확인",
+     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46097",
+     "t": "2026-12-08T16:12:00+09:00",
+     "by": "s-journal.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "코로나",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "노보노디스크, 비만약으로 코로나19 후유증 치료 도전",
+     "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70909",
+     "t": "2026-12-11T09:24:00+09:00",
+     "by": "medicopharma.co.kr"
+    },
+    {
+     "title": "코로나19 백신 배분 시 성별 사망 위험 고려했다면 사망률 격차 줄었을...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630878",
+     "t": "2026-12-11T08:18:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "당진시, 독감 ·코로나19 예방접종 당부",
+     "link": "http://www.djtimes.co.kr/news/articleView.html?idxno=114571",
+     "t": "2026-12-09T11:06:00+09:00",
+     "by": "djtimes.co.kr"
+    },
+    {
+     "title": "당진시, 독감 ·코로나19 예방접종 백신 소진 전 접종 당부",
+     "link": "http://www.breaknews.com/1257902",
+     "t": "2026-12-08T19:26:00+09:00",
+     "by": "breaknews.com"
+    },
+    {
+     "title": "코로나19 백신 접종 후 증상, 배란 전에 더 많이 보고",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630139",
+     "t": "2026-12-08T17:00:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 6,
+   "count": 5,
    "angles": [
     "에 좋은"
    ],
@@ -576,7 +575,7 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 6,
+   "count": 5,
    "angles": [
     "부작용"
    ],
@@ -719,36 +718,36 @@
    ]
   },
   {
-   "name": "지방간",
-   "kind": "질환·증상",
+   "name": "우유",
+   "kind": "식품·제철",
    "count": 4,
    "angles": [
-    "부작용"
+    "먹는 법"
    ],
    "items": [
     {
-     "title": "지방간 환자, 혈액검사서 '이 수치' 높으면 사망 위험 45% 높다",
-     "link": "https://www.hankookilbo.com/news/article/A2026121110020003832?did=NA",
-     "t": "2026-12-11T11:31:00+09:00",
-     "by": "hankookilbo.com"
+     "title": "65세 이상 우유 섭취 늘리면…직접의료비 연 4266억원 절감 추정",
+     "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409634",
+     "t": "2026-12-11T10:32:00+09:00",
+     "by": "agrinet.co.kr"
     },
     {
-     "title": "지방간, 간수치만으로 안심할 수 없다…혈액 속 적혈구가 보내는 위험 ...",
-     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/09/20261209500069?wlog_tag3=naver",
-     "t": "2026-12-09T10:50:00+09:00",
-     "by": "seoul.co.kr"
+     "title": "\"노년층 우유 섭취 확대 땐 연간 2조원 편익 추정\"",
+     "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409634",
+     "t": "2026-12-11T10:32:00+09:00",
+     "by": "agrinet.co.kr"
     },
     {
-     "title": "순천향대서울병원 연구 팀, 지방간 환자 사망 예측 지표로 'RDW' 확인...\"지...",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215899",
-     "t": "2026-12-08T20:38:00+09:00",
-     "by": "thefirstmedia.net"
+     "title": "우유자조금, 국산 우유 섭취 활성화 필요",
+     "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76135",
+     "t": "2026-12-10T20:40:00+09:00",
+     "by": "amnews.co.kr"
     },
     {
-     "title": "지방간 환자 사망 위험, 일반 혈액검사로 예측",
-     "link": "https://dailymedi.com/news/news_view.php?wr_id=943462",
-     "t": "2026-12-08T15:08:00+09:00",
-     "by": "dailymedi.com"
+     "title": "우유자조금위원회 \"노년층 우유 섭취 확대 시 사회경제적 편익 2조원\"",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198308",
+     "t": "2026-12-10T16:10:00+09:00",
+     "by": "weekly.hankooki.com"
     }
    ]
   },
@@ -807,30 +806,30 @@
    ]
   },
   {
-   "name": "우유",
-   "kind": "식품·제철",
+   "name": "지방간",
+   "kind": "질환·증상",
    "count": 3,
    "angles": [
-    "먹는 법"
+    "부작용"
    ],
    "items": [
     {
-     "title": "65세 이상 우유 섭취 늘리면…직접의료비 연 4266억원 절감 추정",
-     "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409634",
-     "t": "2026-12-11T10:32:00+09:00",
-     "by": "agrinet.co.kr"
+     "title": "지방간 환자, 혈액검사서 '이 수치' 높으면 사망 위험 45% 높다",
+     "link": "https://www.hankookilbo.com/news/article/A2026121110020003832?did=NA",
+     "t": "2026-12-11T11:31:00+09:00",
+     "by": "hankookilbo.com"
     },
     {
-     "title": "우유자조금, 국산 우유 섭취 활성화 필요",
-     "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76135",
-     "t": "2026-12-10T20:40:00+09:00",
-     "by": "amnews.co.kr"
+     "title": "지방간, 간수치만으로 안심할 수 없다…혈액 속 적혈구가 보내는 위험 ...",
+     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/09/20261209500069?wlog_tag3=naver",
+     "t": "2026-12-09T10:50:00+09:00",
+     "by": "seoul.co.kr"
     },
     {
-     "title": "우유자조금위원회 \"노년층 우유 섭취 확대 시 사회경제적 편익 2조원\"",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198308",
-     "t": "2026-12-10T16:10:00+09:00",
-     "by": "weekly.hankooki.com"
+     "title": "순천향대서울병원 연구 팀, 지방간 환자 사망 예측 지표로 'RDW' 확인...\"지...",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215899",
+     "t": "2026-12-08T20:38:00+09:00",
+     "by": "thefirstmedia.net"
     }
    ]
   },

@@ -191,34 +191,71 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- 헤더 -->
 <header id="header" class="header" style="height:auto; padding-bottom: 0;">
 
-    <!-- 사이드톡, AI 인공지능 고객상담 서비스, 인공지능 챗봇 (sidetalk.kr) -->
-    <script src="https://pages.sidetalk.ai/sidetalk.js"></script>
-    <script>
-        // 사이드톡 위젯 초기화
-        // $(document).ready) 없이 sidetalk.js 직후 실행 → SidetalkAI 정의 보장
-        $.getJSON('/com/sidetalk/signature.do', function (data) {
-            var initOptions = {
-                siteKey: data.siteKey || ''
-            };
+    
 
-            if (data.success) {
-                // 로그인 회원: userInfo 추가
-                initOptions.userInfo = {
-                    signature: data.signature,
-                    member_id: data.memberId,
-                    user_name: data.userName,
-                    user_email: '',
-                    user_phone: ''
-                };
-            }
+    
+    
 
-            if (typeof SidetalkAI === 'function' && initOptions.siteKey) {
-                SidetalkAI('init', initOptions);
-            }
-        }).fail(function () {
-            console.warn('[Sidetalk] signature.do 호출 실패');
+<link rel="stylesheet" href="/css/chatbot/chatbot.css">
+
+
+<button id="chatbot-toggle-btn" class="chatbot-toggle-btn" title="AI 상담" aria-label="AI 상담 열기">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M20 2H4C2.9 2 2 2.9 2 4v18l4-4h14c1.1 0 2-.9
+                 2-2V4c0-1.1-.9-2-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"></path>
+    </svg>
+</button>
+
+
+<div id="chatbot-widget" class="chatbot-widget" role="dialog" aria-label="채널A AI 상담">
+
+    
+    <div class="chatbot-header">
+        <div class="chatbot-header-left">
+            <span class="chatbot-online-dot" title="AI 온라인"></span>
+            <div>
+                <div class="chatbot-header-title">채널A AI 상담</div>
+                <div class="chatbot-header-sub">AI가 답변드립니다</div>
+            </div>
+        </div>
+        <div class="chatbot-header-actions">
+            <button id="chatbot-reset-btn" class="chatbot-header-btn" title="대화 초기화" aria-label="대화 초기화">&#8635;
+            </button>
+            <button id="chatbot-close-btn" class="chatbot-header-btn" title="닫기" aria-label="닫기">&#10005;</button>
+        </div>
+    </div>
+
+    
+    <div id="chatbot-messages" class="chatbot-messages" role="log" aria-live="polite"></div>
+
+    
+    <div id="chatbot-typing" class="chatbot-typing" style="display:none;" aria-hidden="true">
+        <span></span><span></span><span></span>
+    </div>
+
+    
+    <div class="chatbot-inputarea">
+        <textarea id="chatbot-input" class="chatbot-input"
+                  placeholder="메시지를 입력하세요…" rows="1"
+                  aria-label="챗봇 메시지 입력"></textarea>
+        <button id="chatbot-send-btn" class="chatbot-send-btn" title="전송" aria-label="전송">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"></path>
+            </svg>
+        </button>
+    </div>
+</div>
+
+<script src="/js/chatbot/chatbot.js"></script>
+<script>
+    $(document).ready(function () {
+        ChannelAChatbot.init({
+            apiBase: '/com/chatbot',
+            category: '',       /* RAG 카테고리 필터 (빈값 = 전체) */
+            useStream: true
         });
-    </script>
+    });
+</script>
 
     <div class="base_width">
         <!-- PC GNB -->

@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-11T14:08:27.643905+09:00",
+ "updated": "2026-12-11T15:08:39.748900+09:00",
  "hot": [
   {
    "name": "렉스턴",
-   "count": 48,
+   "count": 49,
    "prev": 2,
    "rise": 5,
    "moto": false,
@@ -21,7 +21,7 @@
   },
   {
    "name": "G90",
-   "count": 17,
+   "count": 16,
    "prev": 0,
    "rise": 223,
    "moto": false,
@@ -58,14 +58,6 @@
    "why": []
   },
   {
-   "name": "GV90",
-   "count": 3,
-   "prev": 1,
-   "rise": -23,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "필랑트",
    "count": 3,
    "prev": 1,
@@ -86,6 +78,14 @@
    "count": 3,
    "prev": 0,
    "rise": -6,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "타스만",
+   "count": 2,
+   "prev": 1,
+   "rise": 7,
    "moto": false,
    "why": []
   }

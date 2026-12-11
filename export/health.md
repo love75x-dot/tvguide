@@ -1,50 +1,50 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-11 14:08 (한국 시간)
+갱신: 2026-12-11 15:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 39건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
-- **혈당** (질환·증상, 기사 26건) · 많이 다룬 방향: 먹는 법, 부작용, 효능
-- **치매** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
+- **독감** (질환·증상, 기사 43건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 부작용
+- **치매** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **폐암** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은
 - **혈압** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은
-- **커피** (식품·제철, 기사 12건) · 많이 다룬 방향: 부작용, 효능, 먹는 법, 에 좋은
+- **커피** (식품·제철, 기사 11건) · 많이 다룬 방향: 부작용, 효능, 먹는 법, 에 좋은
 - **단백질** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법, 에 좋은
-- **염증** (질환·증상, 기사 8건)
-- **유산균** (영양제, 기사 8건)
 - **감기** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
-- **고혈압** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 에 좋은
-- **코로나** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
+- **염증** (질환·증상, 기사 7건)
 - **콜레스테롤** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 에 좋은
-- **다이어트** (운동·생활, 기사 6건) · 많이 다룬 방향: 에 좋은
-- **당뇨** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
+- **고혈압** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
+- **유산균** (영양제, 기사 6건)
+- **코로나** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
+- **다이어트** (운동·생활, 기사 5건) · 많이 다룬 방향: 에 좋은
+- **당뇨** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
-- 제약바이오업계 산업재해 예방 공동전선…협력사까지 안전망 확대 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2123984
-- 한미약품 '로수젯', 심혈관 질환 고위험군 맞춤형 LDL-C 치료 옵션 주목 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631065
-- 인천시교육청, 평화·AI 융합 교육정책 연구 성과 공유 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2030020
-- “오메가3 영양제 끊으라는 신호”… 약사가 경고한 3가지 증상 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101306.html
-- 싱글벙글 뛰어야 지방 소모…슬로조깅이 다이어트 에 좋은 결정적 이유 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121111320001986?did=NA
-- 면역체계가 바이러스를 기억해도 재감염되는 이유 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631003
-- 전 세계 소아청소년 비만 증가…성인기 만성 질환 발생 위험 높여 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631002
-- 희귀 백질뇌병증, 뇌세포가 부피를 되찾는 통로에서 치료 단서 발견 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631005
-- 치매 예방 영양제· 음식 은? 초기증상부터 기억력 관리까지 알아두세요 (christiantoday.co.kr) https://www.christiantoday.co.kr/news/379250
-- 인천시교육청 '2026 인천교육정책 연구 콘퍼런스' 개최… 미래교육 방향... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3086533
-- 초콜릿·과자·시리얼까지… '초가공식품' 규제하면 벌어질 일 [분석+] (thescoop.co.kr) https://www.thescoop.co.kr/news/articleView.html?idxno=312611
-- 파킨슨병약·고 혈압 약 병용하자 방사선에 버티던 종양 줄어 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631000
-- 독감 입원환자 7년 만에 최다…양성 사망 신고도 급증 [헬시타임] (sedaily.com) https://www.sedaily.com/article/20125591?ref=naver
-- 페니트리움바이오, 항암제 특허 전용실시권 확보…신약 개발 집중 (news1.kr) https://www.news1.kr/bio/pharmaceutical-bio/6383975
-- 삼일열 말라리아 감염·재발 연구 모델 개발…백신과 치료제 개발 가속... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630996
-- 인천시교육청, 교육정책 연구 콘퍼런스 개최…미래교육·현안 논의 (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=245785
-- 수면무호흡증, 비만 외에도 뇌 신경신호 조절 관련 유전적 요인 영향 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630986
-- 위고비 마운자로가 바꾼 식탁… 양 적어도 영양 많은 ‘스몰빌’ 식품 ... (kormedi.com) https://kormedi.com/?p=2923140
-- 쿠팡로지스틱스서비스, 위탁배송기사 한파 대비 건강보호 활동 전개 (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=324585
-- 디지털 재활 확대되지만…복합만성질환자도 충분히 활용할 수 있을까 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630984
-- 휴온스엔, 최예림 프로 광고 모델 선정... 건강기능식품 브랜드 접점 확... (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=142073
-- 독감 기세 무섭다…입원환자 늘고 사망 신고도 급증 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110073&t=NN
-- ADHD 국제 합의 보고서 발표…유전적 요인부터 치료 효과 까지 최신 근거... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630980
-- 시간당 최대 150개 별똥별…영양서 펼쳐지는 겨울 우주쇼 (yeongnam.com) https://www.yeongnam.com/web/view.php?key=20261211029566046
-- 독감 입원환자 7년 만에 최다…질병청 “고령층 입원·사망 우려” (mk.co.kr) https://www.mk.co.kr/article/12231851
-- 광주 독감 검출률 5주째 25% 넘어…연말연시 주의 (lghellovision.net) http://news.lghellovision.net/news/articleView.html?idxno=565713
-- 호르몬 피임과 우울 증상의 관계, 12~16세와 16~21세서 다른 양상 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630978
-- 성주군보건소, 심뇌혈관질환 예방·금연사업 성과 인정받아 (seongjuro.co.kr) https://www.seongjuro.co.kr/news/view.php?idx=61578
-- AI 활용해 HIV 검사 및 치료 접근성 개선 가능성 제시 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630975
-- 출생 직후 활력 낮은 신생아, '탯줄 짜기'로 사망·뇌손상 줄이는 효과... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630973
+- 쿠팡로지스틱스서비스, 배송기사 혹한기 건강관리 강화 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5094078
+- 16년 만에 다시 거론된 일반약 DUR...청소년 'OD' 예방 책 될까 (updownnews.co.kr) https://www.updownnews.co.kr/news/articleView.html?idxno=319999
+- 한미약품, IMCVP 2026서 로수젯 임상 근거 공유…위험도별 LDL-C 관리 강조 (biotimes.co.kr) https://www.biotimes.co.kr/news/articleView.html?idxno=36902
+- ﻿ 독감 환자 7년만에 최다…고령층 확산세 심상찮다 (dailymedi.com) https://dailymedi.com/news/news_view.php?wr_id=943601
+- 고려대 안암병원, 서울 권역응급센터 평가서 구로병원과 함께 A등급 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02984806645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- "심혈관 질환 위험 클수록 LDL-C 적극 관리"… 한미 '로수젯' 주목 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81615
+- [특징주] 세니젠, 현대바이오와 글로벌 감염병 진단·치료 협력 소식에... (widedaily.com) https://www.widedaily.com/news/articleView.html?idxno=306262
+- 저녁 밥 대신 2주 먹으면 '똥뱃살' 빠집니다... 매일먹어도 안 질리는 '... (insight.co.kr) https://www.insight.co.kr/news/585415
+- [뉴컬건강] 독감 입원환자 7년만에 최다, 고위험군 증상 가볍더라도 진... (nc.press) https://www.nc.press/news/articleView.html?idxno=633163
+- 충북도, 통합건강증진사업 성과대회…6개 기관 우수사례 공유 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3778960
+- 쿠팡로지스틱스서비스, 위탁배송기사 혹한기 건강보호 활동 강화 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4124241
+- 29세에 파킨슨병 진단받은 ‘백 투 더 퓨처’ 주인공...조기 치료 가능... (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/11/D63UPYG5N5H55HIKJQX4VGHDLY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 정관장 이너제틱, 안은진 앞세워 ' 건강 한 예쁨' 알린다 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=760533
+- 건국대, 보령과 우주의학 공동 연구 ·실증 협력 MOU 체결 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=733641
+- “담배는 폐에만 나쁜 줄”…콩팥 손상 위험 57% 증가 (kormedi.com) https://kormedi.com/?p=2923215
+- HLB 베리스모, 'CD19 CAR-T' ASH서 주목 연구 "선정" (biospectator.com) https://www.biospectator.com/view/news_view.php?varAtcId=30702
+- [지역 리포트] 전남광주통합특별시, " 독감 주의"... 인플루엔자 27% 증가... (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=306349
+- 질병 관리 청, 내년 의료비 지원 희귀질환 1,489개로 확대… 부양의무자 ... (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1109497
+- 쿠팡로지스틱스서비스, '배송기사 건강 지킨다'…차폐식 난방시스템·현... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=154936
+- 독감 환자 7주 연속 증가...입원환자 6년 11개월 만에 최다 (m-economynews.com) https://www.m-economynews.com/news/article.html?no=74308
+- 유전자검사부터 AI 챗봇까지…비만치료제가 연 신시장 [내일의 닥터] (dailian.co.kr) https://www.dailian.co.kr/news/view/1726254/?sc=Naver
+- 서울성모병원, 혈액암 환자에 온기…모자 2년 연속 기부 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=288549
+- 독감 의심환자 7주간 연속 증가…입원환자는 2020년 이후 최다 (busan.com) https://www.busan.com/view/busan/view.php?code=2026121114245468843
+- 뇌파·맥파로 정신 건강 위험 가린다…AI 선별 가능성 확인 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=288548
+- 건강기능식품 제조 전문 비오팜, ‘100만불 수출의 탑’ 수상 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02853606645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 역행성 대동맥 박리, 수술 후 재치료 위험 2배…평생 추적 관리 필요 (kmedinfo.co.kr) http://www.kmedinfo.co.kr/news/articleView.html?idxno=99505
+- 암생존자 3명 중 1명 우울 증상…치료 이후 관리체계 강화 필요 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3018722
+- 인천시교육청, AI시대 미래교육 방향 논의…교육정책 연구 콘퍼런스 개최 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=357202
+- 마운자로로 살 뺐더니 머리카락이 빠진다?…급격한 체중 감량 뒤 탈모 ... (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=142090
+- 반려견 노화, 몸집·성별 따라 차이 (chukkyung.co.kr) https://www.chukkyung.co.kr/news/articleView.html?idxno=84226

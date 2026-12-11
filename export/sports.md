@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-11 11:11 (한국 시간)
+갱신: 2026-12-11 12:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **구자욱** (야구, 기사 116건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
-- **안세영** (기타 종목, 기사 92건) · 많이 다룬 방향: 경기 결과
-- **K리그** (축구, 기사 72건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
-- **손흥민** (축구, 기사 66건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **구자욱** (야구, 기사 114건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
+- **안세영** (기타 종목, 기사 93건) · 많이 다룬 방향: 경기 결과
+- **K리그** (축구, 기사 73건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
+- **손흥민** (축구, 기사 68건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **이강인** (축구, 기사 63건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **김도영** (야구, 기사 51건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **김민재** (축구, 기사 28건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
+- **김민재** (축구, 기사 31건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과
 - **쇼트트랙** (기타 종목, 기사 23건) · 많이 다룬 방향: 부상, 경기 결과, 대표팀
-- **KLPGA** (골프, 기사 13건) · 많이 다룬 방향: 경기 결과
+- **KLPGA** (골프, 기사 14건) · 많이 다룬 방향: 경기 결과
+- **피겨** (기타 종목, 기사 13건)
 - **김주형** (골프, 기사 12건) · 많이 다룬 방향: 경기 결과
-- **피겨** (기타 종목, 기사 12건)
 - **KBO** (야구, 기사 11건) · 많이 다룬 방향: 경기 결과, 이적·계약
+- **최정** (야구, 기사 11건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **유해란** (골프, 기사 10건) · 많이 다룬 방향: 경기 결과
-- **최정** (야구, 기사 10건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **강백호** (야구, 기사 9건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 
 ## 지금 스포츠 이슈
-1. **안세영** (언론사 26곳)
-   - 안세영 의 9개월이 날아가기까지 '불과 2점'이었다…57연승 대기록 중단... https://www.spotvnews.co.kr/news/articleView.html?idxno=1024722
-   - "'대어' 안세영 낚기 직전이었다!" 日 기대감 커진다...무려 10연속 실점... http://www.osen.co.kr/article/G1112922131
-   - 안세영 , 사상 첫 단일 시즌 12승 향해 순항..4강 눈앞 https://www.hg-times.com/news/articleView.html?idxno=307817
-2. **벤투** (언론사 25곳)
+1. **안세영** (언론사 28곳)
+   - 25연패 모르나? 안세영 칭찬에 일본 신났다!…"세계챔피언 무너뜨리기 ... https://www.xportsnews.com/article/2228009
+   - 안세영 왕즈이 배드민턴 오늘 중계 시간 https://www.wikitree.co.kr/articles/1182152
+   - 안세영이 일본 신예에게 0-2 패배? 57연승에도 웃지 못할 이유 https://www.ftimes.kr/news/articleView.html?idxno=41631
+2. **벤투** (언론사 23곳)
+   - 벤투의 귀환을 반기는 한국인 감독 들…K리그 벤치에 불붙는 지략 대결 https://sports.khan.co.kr/article/202612111120003?pt=nv
+   - 명장 벤투·명가 수원 귀환…K리그 ‘1만 관중 시대’ 부활할까 https://ilyo.co.kr/?ac=article_view&entry_id=514040
    - "亞 거함 지휘봉 잡았다" 벤투 감독 의 한국 복귀에 포르투갈도 주목…8... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553776001
-   - '한국 복귀' 벤투, 전북에 '빌드업' 이식할까…"기대에 걸맞은 팀 만들... https://mhnse.com/news/articleView.html?idxno=1733240
-   - 클럽에선 성공하지 못한 벤투, 전북을 다시 정상으로 이끌 수 있을까…... https://www.smartbizn.com/news/articleView.html?idxno=162186
-3. **현대건설** (언론사 17곳)
+3. **테베스 은퇴** (언론사 11곳)
+   - 박지성, 오는 20일 '맨유 절친' 테베스 은퇴 경기 출전 확정… 메시·에... https://www.besteleven.com/news/articleView.html?idxno=314821
+   - 박지성, 메시와 함께 뛴다…'절친' 테베스 은퇴 기념 경기 출전 예정 https://www.news1.kr/sports/overseas-soccer/6383840
+   - 박지성, '축구의 신' 메시와 호흡 맞춘다…테베스 은퇴 경기 에 초청 http://www.stoo.com/article.php?aid=110323974182
+4. **홍창기** (언론사 18곳)
+   - 100억 홍창기가 KIA의 '보험'도 될 수 있다…김호령 놓치면 중견수로? 이... https://mhnse.com/news/articleView.html?idxno=1733350
+   - 홍창기가 ‘100억?’, 4년 80억이 적당…KIA의 ‘무개념’ 투자, FA 시장... https://mhnse.com/news/articleView.html?idxno=1733390
+   - [ 프로야구 ] '4년 100억 KIA 이적 ' 홍창기 "어디에 있든 LG에서 받은 사랑... https://www.newspim.com/news/view/20261211000248
+5. **현대건설** (언론사 15곳)
    - '정지석 없어도' 대한항공, 2연패 탈출 반등…女 GS칼텍스, 현대건설에... https://www.nocutnews.co.kr/news/6620433?utm_source=naver&utm_medium=article&utm_campaign=20261211102124
    - '원포인트 서버→올라운더' 원더독스 이예은 경계령 발동에 현대건설 선... https://swtvnews.com/news/newsview.php?ncode=1065572347602193
    - '조던 맹활약' 현대건설, GS칼텍스 완파…'임재영 폭발' 대한항공 승리 http://www.yonhapnewstv.co.kr/news/MYH202612110924441KJ
-4. **홍창기** (언론사 19곳)
-   - [ 프로야구 ] '4년 100억 KIA 이적 ' 홍창기 "어디에 있든 LG에서 받은 사랑... https://www.newspim.com/news/view/20261211000248
-   - '4년간 9안타→100억 FA ' LG가 기다려준 홍창기, 첫 볼넷까지 잊지 않았... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553776174
-   - ‘100억’ 홍창기 떠난 LG 외야 수비 괜찮나요, 박해민의 솔직 심정…“... http://www.osen.co.kr/article/G1112922115
-5. **대한항공** (언론사 15곳)
-   - '와' 데뷔전부터 한선수의 칭찬까지 받았다…대한항공 루키 세터의 등장... https://www.mydaily.co.kr/page/view/2026121108371423449
-   - '정지석 없어도' 대한항공, 2연패 탈출 반등…女 GS칼텍스, 현대건설에... https://www.nocutnews.co.kr/news/6620433?utm_source=naver&utm_medium=article&utm_campaign=20261211102124
-   - 정지석 공백 메운 대한항공 임재영, 우리카드전 16점 폭발…연패 탈출 ... https://www.topstarnews.net/news/articleView.html?idxno=16298690
-6. **테베스 은퇴** (언론사 9곳)
-   - 박지성, '축구의 신' 메시와 호흡 맞춘다…테베스 은퇴 경기 에 초청 http://www.stoo.com/article.php?aid=110323974182
-   - 레전드 박지성·메시와 함께 그라운드 누빈다… 테베스 은퇴 기념 경기 ... https://www.sportsworldi.com/newsView/20261211506572
-   - '박지성, 메시, 바티스투타, 부폰, 에브라 다 불렀다'…테베스 은퇴 경기 ... https://www.mydaily.co.kr/page/view/2026121110301058469
+6. **우승** (언론사 17곳)
+   - [스포츠 LIVE 초대석] 우승 청부사 최형우 "은퇴 전 3천 안타, 2천 타점은... http://www.mbn.co.kr/pages/vod/programContents.php?progCode=683&menuCode=4385&bcastSeqNo=1435878
+   - [U-17 월드컵] 스페인-이탈리아, 첫 우승 놓고 결승 격돌…준결승서 각... https://www.mediapen.com/news/view/1144121
+   - 데뷔 9년만에 첫 우승 일군 끈기의 아이콘 전면에…휴온스엔, 최예림 프... https://www.thefairnews.co.kr/news/articleView.html?idxno=97340
 
 ## 최근 24시간 스포츠 소식
-- 박지성, '축구의 신' 메시와 호흡 맞춘다…테베스 은퇴 경기 에 초청 (stoo.com) http://www.stoo.com/article.php?aid=110323974182
-- 구자욱 몸값 '308억'…상한액 높이고 제재 낮춘 KBO 샐러리캡[초점] (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6945154
-- ‘28경기 무승’ 꼴찌에서 ‘이달의 감독상’까지…이정규 광주 감독의... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612111109003?pt=nv
-- 레전드 박지성·메시와 함께 그라운드 누빈다… 테베스 은퇴 기념 경기 ... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261211506572
-- '서울 우승' 김기동 감독, 길어지는 재계약 협상…관건은 '적극적 투자... (news1.kr) https://www.news1.kr/sports/soccer/6383754
-- 창단 첫 승격 노리는 서울 이랜드, 광주서 운명의 한판 [ K리그 ] (kukinews.com) https://www.kukinews.com/article/view/kuk202612110064?mtm_campaign=naver
-- 휴온스엔, KLPGA 최예림 프로 광고 모델 발탁 (fetv.co.kr) https://www.fetv.co.kr/news/articleView.html?idxno=315216
-- 공간 싸움이 승부처 … 광주FC, 홈에서 잔류 확정한다 (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1796954400806227008
-- '박지성, 메시, 바티스투타, 부폰, 에브라 다 불렀다'…테베스 은퇴 경기 ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121110301058469
-- 연우, 결국 부상 당했다…대회 3일 전에 악재, "상체 숙이기 어려워" ('... (tenasia.co.kr) https://www.tenasia.co.kr/article/2026121139254
-- 와다·그로저 49점 합작했지만 UYBA, 쿠네오에 풀세트 접전 고개 숙여…... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121110451172084
-- 김도균 감독 "똑같은 입장에서 시작한다"…서울 이랜드, 광주 잡고 창단... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1733282
-- '고개 숙인' 김민재 , 또 독일 언론 표적됐다 "뮌헨 8대 문제 중 하나"...... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/11/2026121110362893894
-- 라일리 결별→원태인·페디 영입 무산…NC 선발진 위기? 그래도 에이스... (xportsnews.com) https://www.xportsnews.com/article/2227987
-- "복지는 수혜자, 돌봄은 이웃을 만든다" 고양 '서로돌봄' 현장이 답했다 (mygoyang.com) http://www.mygoyang.com/news/articleView.html?idxno=91621
-- ‘AI비서’ 차단 당한 박채근… 美 첫 女하원의장 은퇴 펠로시[금주의 ... (munhwa.com) https://www.munhwa.com/article/11637967?ref=naver
-- '단 90분에 모든 게 걸렸다'…서울이랜드 창단 첫 승격 도전, 운명의 광... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102133
-- '같은 날 우승' 유해란·김주형, 혼성 골프 대회서 첫 한국 인 챔피언 도... (spochoo.com) http://www.spochoo.com/news/articleView.html?idxno=132914
-- “뼛가루가 되도록 운동하겠다” 한지현은 강했다 (무쇠소녀단3) (sports.khan.co.kr) https://sports.khan.co.kr/article/202612111047003?pt=nv
-- "亞 거함 지휘봉 잡았다" 벤투 감독 의 한국 복귀에 포르투갈도 주목…8... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553776001
-- 비치발리볼 국대 신지은, SOOP 수퍼스 편파 중계 진행 (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553776750
-- '한국 복귀' 벤투, 전북에 '빌드업' 이식할까…"기대에 걸맞은 팀 만들... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1733240
-- '정부혁신 국민제안' 창구 개설…국민 불편·개선 아이디어 접수 (newsis.com) https://www.newsis.com/view/NISX20261211_0003905059
-- 위덕대 이하은, WK리그 신인 드래프트 전체 1순위 경주한수원 입단 (swtvnews.com) https://swtvnews.com/news/newsview.php?ncode=1065576057361814
-- [공식발표]LA FC 칼바람 대변혁! 손흥민 결국 작별 인사 '굿바이 동료들... (sportschosun.com) https://www.sportschosun.com/football/2026-12-11/202612110100068860005262
-- '와' 데뷔전부터 한선수의 칭찬까지 받았다…대한항공 루키 세터의 등장... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121108371423449
-- '텐즈 합류' T1 부터 젠지까지…SOOP, 발로란트 국제대회 중계 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=326096
-- "앞으로도 시민들의 일상 가까이서 다양한 활동을 이어갈 것"… 안산 그... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=314817
-- '12년 기다림 결정지을 최후의 90분' 창단 첫 승격 노리는 서울E, 광주 원... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=217895
-- [현장인터뷰] SSG 박성한 "구자욱 계약보니 내 FA 계약에 자극받아" (newspim.com) https://www.newspim.com/news/view/20261211000020
+- 한채아, 한강뷰 집 사는데 고기는 1인분만…♥차세찌 "짠하다" (채아뜰... (xportsnews.com) https://www.xportsnews.com/article/2228011
+- 양현준 풀타임 맹활약 시즌 5번째 공격포인트와 셀틱 역전승 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=570526
+- 100억 홍창기가 KIA의 '보험'도 될 수 있다…김호령 놓치면 중견수로? 이... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1733350
+- 25연패 모르나? 안세영 칭찬에 일본 신났다!…"세계챔피언 무너뜨리기 ... (xportsnews.com) https://www.xportsnews.com/article/2228009
+- '대반전' 대한민국 국민적 비난 에릭 다이어...김민재 떠난 후 제3의 전... (sportschosun.com) https://www.sportschosun.com/football/2026-12-11/202612110100068760005257
+- ' 김민재 가 버틴 바이에른 뮌헨 수비 박살냈다'…UEFA 선정 챔피언스리그... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121109513802089
+- " 손흥민 이 정말 잘해줬다" 고마움 전했던 단소, 최악의 밤…치명적인 백... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700467
+- '내 아이가 영재는 아니구나' 한 번쯤 생각한 당신에게 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292816&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+- 김연아도 아사다 마오도 받지 못했던 점수…18세 日 피겨 천재, 세계 역... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1733399
+- 주황빛 꿈나무들의 축구축제...제주SK배 유소년 축구대회, 12~13일 개최 (headlinejeju.co.kr) https://www.headlinejeju.co.kr/news/articleView.html?idxno=603667
+- " 이강인 은 그때 퇴장당했어야 했다"… 아직도 잊지 않는 레알 GK 쿠르투... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=314822
+- 구자욱 이적과 뒤틀린 팬심[뉴스와 시각] (munhwa.com) https://www.munhwa.com/article/11638055?ref=naver
+- tvN 진짜 잘하네…'2.3억 뷰' 달성→동시간대 '1위'로 연일 화제인 韓 예... (tvreport.co.kr) https://www.tvreport.co.kr/broadcast/article/1097883/
+- 홍창기가 ‘100억?’, 4년 80억이 적당…KIA의 ‘무개념’ 투자, FA 시장... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1733390
+- 안세영 왕즈이 배드민턴 오늘 중계 시간 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182152
+- 승강 PO 2차전 나서는 이랜드… 수문장 민성준 “강한 정신력으로!” (sportsworldi.com) https://www.sportsworldi.com/newsView/20261211507655
+- [스포츠 LIVE 초대석] 우승 청부사 최형우 "은퇴 전 3천 안타, 2천 타점은... (mbn.co.kr) http://www.mbn.co.kr/pages/vod/programContents.php?progCode=683&menuCode=4385&bcastSeqNo=1435878
+- 창단 1년 만에 경기 도 대회 3위…시흥시축구협회 SHFC U15 '돌풍' (mt.co.kr) https://www.mt.co.kr/policy/2026/12/11/2026121111315235517
+- [U-17 월드컵] 스페인-이탈리아, 첫 우승 놓고 결승 격돌…준결승서 각... (mediapen.com) https://www.mediapen.com/news/view/1144121
+- [스포츠 LIVE] "네가 가라 2부" 한 경기에 달린 광주와 이랜드의 운명 (mbn.co.kr) http://www.mbn.co.kr/pages/vod/programContents.php?progCode=683&menuCode=4385&bcastSeqNo=1435877
+- 연합뉴스 배진남 기자, 제37회 이길용 체육기자상 수상 (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=162229
+- 휴온스엔, KLPGA 최예림 프로 광고 모델 발탁...건기식 브랜드 인지도 제... (consumernews.co.kr) http://www.consumernews.co.kr/news/articleView.html?idxno=770290
+- '참사 원흉' 김민재 뮌헨서 방출? '역대급 반전' 로마노가 직접 밝혔다... (sportschosun.com) https://www.sportschosun.com/football/2026-12-11/202612110100069140005279
+- ‘제네시스 대상’ 신상훈, PGA 진출 순탄한 출발 (munhwa.com) https://www.munhwa.com/article/11638019?ref=naver
+- 이다현 7득점 분전→장신 벽에 막혔다…NEC, 브라질 오자스코에 역전패... (sportschosun.com) https://www.sportschosun.com/volleyball/2026-12-11/202612110100069150005280
+- 손흥민 에 깜짝 발언! '과감한 손절+충격 방출설' LAFC 새 감독 아직 생각... (xportsnews.com) https://www.xportsnews.com/article/2228004
+- 광주FC·이랜드 승강 PO, 합산 동률이면 광주 홈서 바로 연장…원정 다... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182394
+- 박지성, 오는 20일 '맨유 절친' 테베스 은퇴 경기 출전 확정… 메시·에... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=314821
+- 전북자치도, 2036 하계 올림픽 유치 공감대 확산 (ajunews.com) https://www.ajunews.com/view/20261211113345550
+- 박지성, 메시와 함께 뛴다…'절친' 테베스 은퇴 기념 경기 출전 예정 (news1.kr) https://www.news1.kr/sports/overseas-soccer/6383840

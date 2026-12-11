@@ -66,7 +66,7 @@
     }
    ],
    "first": "00:08",
-   "last": "11:10",
+   "last": "12:10",
    "best": 1,
    "hours": [
     "00:08",
@@ -81,15 +81,16 @@
     "09:00",
     "09:10",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 19,
-    "nate_int": 21
+    "nate_pop": 18,
+    "nate_int": 24
    },
    "count": 2,
    "inrank": true
@@ -167,7 +168,7 @@
     }
    ],
    "first": "00:08",
-   "last": "11:10",
+   "last": "12:10",
    "best": 2,
    "hours": [
     "00:08",
@@ -182,14 +183,16 @@
     "09:00",
     "09:10",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 43
+    "nate_pop": 28,
+    "nate_int": 31
    },
    "count": 9,
    "inrank": true
@@ -334,11 +337,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 47
-   },
+   "now": {},
    "count": 3,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c7",
@@ -371,7 +372,7 @@
     }
    ],
    "first": "00:08",
-   "last": "11:10",
+   "last": "12:10",
    "best": 7,
    "hours": [
     "00:08",
@@ -386,15 +387,16 @@
     "09:00",
     "09:10",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 12
+    "nate_pop": 19,
+    "nate_int": 23
    },
    "count": 3,
    "inrank": true
@@ -448,14 +450,16 @@
     "혜리, 시상식서 한쪽 팔 걸친 자세에 갑론을박…\"시상식 아니야?\" vs \"편...",
     "\"다 변명이고 내 잘못\" 혜리, 시상식 태도 논란에 결국 사과…직접 밝힌 속...",
     "혜리, 시상식 자세 논란에 사과…\"어깨 목 안 좋아, 내 잘못\"",
-    "혜리, '짝다리·턱괴기' 시상식 태도 논란 사과…\"스스로 반성하는 계기 됐..."
+    "혜리, '짝다리·턱괴기' 시상식 태도 논란 사과…\"스스로 반성하는 계기 됐...",
+    "'해명 재밌네…' 태도 논란 혜리 \"다 변명이고 내 잘못\"[MD이슈]"
    ],
    "links": [
     "https://news.nate.com/view/20261210n28166",
     "https://news.nate.com/view/20261211n03903",
     "https://news.nate.com/view/20261211n05011",
     "https://news.nate.com/view/20261211n04576",
-    "https://news.nate.com/view/20261211n08915"
+    "https://news.nate.com/view/20261211n08915",
+    "https://news.nate.com/view/20261211n11198"
    ],
    "articles": [
     {
@@ -482,10 +486,15 @@
      "title": "혜리, '짝다리·턱괴기' 시상식 태도 논란 사과…\"스스로 반성하는 계기 됐...",
      "link": "https://news.nate.com/view/20261211n08915",
      "media": "스포츠조선"
+    },
+    {
+     "title": "'해명 재밌네…' 태도 논란 혜리 \"다 변명이고 내 잘못\"[MD이슈]",
+     "link": "https://news.nate.com/view/20261211n11198",
+     "media": "마이데일리"
     }
    ],
    "first": "00:08",
-   "last": "11:10",
+   "last": "12:10",
    "best": 4,
    "hours": [
     "00:08",
@@ -500,17 +509,18 @@
     "09:00",
     "09:10",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
-    "nate_int": 4
+    "nate_pop": 7,
+    "nate_int": 6
    },
-   "count": 5,
+   "count": 6,
    "inrank": true
   },
   {
@@ -882,11 +892,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 41
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c19",
@@ -926,12 +934,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_pop": 30,
-    "nate_int": 40
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c20",
@@ -1041,7 +1046,7 @@
     }
    ],
    "first": "00:08",
-   "last": "11:10",
+   "last": "12:10",
    "best": 12,
    "hours": [
     "00:08",
@@ -1049,14 +1054,15 @@
     "09:00",
     "09:10",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 36
+    "nate_int": 45
    },
    "count": 4,
    "inrank": true
@@ -1138,7 +1144,7 @@
     }
    ],
    "first": "00:08",
-   "last": "11:10",
+   "last": "12:10",
    "best": 1,
    "hours": [
     "00:08",
@@ -1153,15 +1159,16 @@
     "09:00",
     "09:10",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 7,
-    "nate_int": 6
+    "nate_pop": 15,
+    "nate_int": 7
    },
    "count": 5,
    "inrank": true
@@ -1308,11 +1315,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 44
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c29",
@@ -1566,11 +1571,13 @@
    "title": "34기 영숙, 라방 말미 오열…\"지난주 母 돌아가셔, 악플 나아져 다행\"",
    "titles": [
     "34기 영숙, 라방 말미 오열…\"지난주 母 돌아가셔, 악플 나아져 다행\"",
-    "34기 영숙, 순자 타투 폭로하더니…\"먼저 문신 좋다고 해, 숨길 의지 없는 ..."
+    "34기 영숙, 순자 타투 폭로하더니…\"먼저 문신 좋다고 해, 숨길 의지 없는 ...",
+    "\"술집 출신\" 차희연, '모친상' 34기 영숙 향한 유흥업소 발언에 비난 ..."
    ],
    "links": [
     "https://news.nate.com/view/20261210n22563",
-    "https://news.nate.com/view/20261210n23645"
+    "https://news.nate.com/view/20261210n23645",
+    "https://news.nate.com/view/20261211n11036"
    ],
    "articles": [
     {
@@ -1582,11 +1589,16 @@
      "title": "34기 영숙, 순자 타투 폭로하더니…\"먼저 문신 좋다고 해, 숨길 의지 없는 ...",
      "link": "https://news.nate.com/view/20261210n23645",
      "media": "스포츠조선"
+    },
+    {
+     "title": "\"술집 출신\" 차희연, '모친상' 34기 영숙 향한 유흥업소 발언에 비난 ...",
+     "link": "https://news.nate.com/view/20261211n11036",
+     "media": "스포츠서울"
     }
    ],
    "first": "00:08",
-   "last": "09:00",
-   "best": 20,
+   "last": "12:10",
+   "best": 1,
    "hours": [
     "00:08",
     "01:08",
@@ -1597,15 +1609,19 @@
     "06:08",
     "07:10",
     "08:08",
-    "09:00"
+    "09:00",
+    "12:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
-   "now": {},
-   "count": 2,
-   "inrank": false
+   "now": {
+    "nate_pop": 1,
+    "nate_int": 1
+   },
+   "count": 3,
+   "inrank": true
   },
   {
    "id": "c37",
@@ -1787,7 +1803,7 @@
     }
    ],
    "first": "00:08",
-   "last": "11:10",
+   "last": "12:10",
    "best": 3,
    "hours": [
     "00:08",
@@ -1798,15 +1814,16 @@
     "09:00",
     "09:10",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 24,
-    "nate_int": 18
+    "nate_pop": 29,
+    "nate_int": 25
    },
    "count": 4,
    "inrank": true
@@ -1891,7 +1908,7 @@
     }
    ],
    "first": "01:08",
-   "last": "11:10",
+   "last": "12:10",
    "best": 1,
    "hours": [
     "01:08",
@@ -1905,15 +1922,16 @@
     "09:00",
     "09:10",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 2,
-    "nate_int": 2
+    "nate_pop": 9,
+    "nate_int": 12
    },
    "count": 10,
    "inrank": true
@@ -2062,7 +2080,7 @@
     }
    ],
    "first": "07:10",
-   "last": "11:10",
+   "last": "12:10",
    "best": 1,
    "hours": [
     "07:10",
@@ -2070,15 +2088,16 @@
     "09:00",
     "09:10",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 5
+    "nate_pop": 3,
+    "nate_int": 4
    },
    "count": 4,
    "inrank": true
@@ -2100,7 +2119,7 @@
     }
    ],
    "first": "07:10",
-   "last": "11:10",
+   "last": "12:10",
    "best": 1,
    "hours": [
     "07:10",
@@ -2108,14 +2127,15 @@
     "09:00",
     "09:10",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 15,
+    "nate_pop": 23,
     "nate_int": 11
    },
    "count": 1,
@@ -2138,7 +2158,7 @@
     }
    ],
    "first": "07:10",
-   "last": "11:10",
+   "last": "12:10",
    "best": 4,
    "hours": [
     "07:10",
@@ -2146,15 +2166,15 @@
     "09:00",
     "09:10",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 29,
-    "nate_int": 25
+    "nate_int": 26
    },
    "count": 1,
    "inrank": true
@@ -2190,11 +2210,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 50
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c50",
@@ -2234,11 +2252,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_pop": 5
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c51",
@@ -2368,11 +2384,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 35
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c55",
@@ -2391,22 +2405,23 @@
     }
    ],
    "first": "08:08",
-   "last": "11:10",
+   "last": "12:10",
    "best": 14,
    "hours": [
     "08:08",
     "09:00",
     "09:10",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 17,
-    "nate_int": 27
+    "nate_pop": 27,
+    "nate_int": 30
    },
    "count": 1,
    "inrank": true
@@ -2428,21 +2443,22 @@
     }
    ],
    "first": "08:08",
-   "last": "11:10",
+   "last": "12:10",
    "best": 26,
    "hours": [
     "08:08",
     "09:00",
     "09:10",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 31
+    "nate_int": 40
    },
    "count": 1,
    "inrank": true
@@ -2452,11 +2468,13 @@
    "title": "BTS 진 '몸짱의 멋진 손인사'[포토엔HD]",
    "titles": [
     "BTS 진 '몸짱의 멋진 손인사'[포토엔HD]",
-    "BTS 지민 '카메라 뚫고 들어오는 강렬한 멋짐'[포토엔HD]"
+    "BTS 지민 '카메라 뚫고 들어오는 강렬한 멋짐'[포토엔HD]",
+    "BTS 지민, 주황빛 헤어로 방콕 홀렸다…'폭스 지민' 열풍"
    ],
    "links": [
     "https://news.nate.com/view/20261211n00677",
-    "https://news.nate.com/view/20261211n00731"
+    "https://news.nate.com/view/20261211n00731",
+    "https://news.nate.com/view/20261211n04185"
    ],
    "articles": [
     {
@@ -2468,26 +2486,32 @@
      "title": "BTS 지민 '카메라 뚫고 들어오는 강렬한 멋짐'[포토엔HD]",
      "link": "https://news.nate.com/view/20261211n00731",
      "media": "뉴스엔"
+    },
+    {
+     "title": "BTS 지민, 주황빛 헤어로 방콕 홀렸다…'폭스 지민' 열풍",
+     "link": "https://news.nate.com/view/20261211n04185",
+     "media": "스포츠동아"
     }
    ],
    "first": "08:08",
-   "last": "11:10",
+   "last": "12:10",
    "best": 24,
    "hours": [
     "08:08",
     "09:00",
     "09:10",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 26
+    "nate_int": 34
    },
-   "count": 2,
+   "count": 3,
    "inrank": true
   },
   {
@@ -2536,21 +2560,22 @@
     }
    ],
    "first": "09:00",
-   "last": "11:10",
+   "last": "12:10",
    "best": 5,
    "hours": [
     "09:00",
     "09:10",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 8
+    "nate_pop": 11,
+    "nate_int": 14
    },
    "count": 1,
    "inrank": true
@@ -2572,21 +2597,22 @@
     }
    ],
    "first": "09:00",
-   "last": "11:10",
+   "last": "12:10",
    "best": 7,
    "hours": [
     "09:00",
     "09:10",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 15
+    "nate_pop": 21,
+    "nate_int": 19
    },
    "count": 1,
    "inrank": true
@@ -2608,20 +2634,21 @@
     }
    ],
    "first": "09:00",
-   "last": "11:10",
+   "last": "12:10",
    "best": 4,
    "hours": [
     "09:00",
     "09:10",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
+    "nate_pop": 14,
     "nate_int": 9
    },
    "count": 1,
@@ -2651,21 +2678,22 @@
     }
    ],
    "first": "09:00",
-   "last": "11:10",
+   "last": "12:10",
    "best": 13,
    "hours": [
     "09:00",
     "09:10",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 23
+    "nate_pop": 24,
+    "nate_int": 28
    },
    "count": 2,
    "inrank": true
@@ -2687,19 +2715,20 @@
     }
    ],
    "first": "09:00",
-   "last": "11:10",
+   "last": "12:10",
    "best": 42,
    "hours": [
     "09:00",
     "09:10",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 49
+    "nate_int": 44
    },
    "count": 1,
    "inrank": true
@@ -2721,21 +2750,22 @@
     }
    ],
    "first": "09:00",
-   "last": "11:10",
+   "last": "12:10",
    "best": 14,
    "hours": [
     "09:00",
     "09:10",
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 17
+    "nate_pop": 30,
+    "nate_int": 20
    },
    "count": 1,
    "inrank": true
@@ -2793,19 +2823,20 @@
     }
    ],
    "first": "10:10",
-   "last": "11:10",
+   "last": "12:10",
    "best": 1,
    "hours": [
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3,
-    "nate_int": 1
+    "nate_pop": 4,
+    "nate_int": 3
    },
    "count": 2,
    "inrank": true
@@ -2827,19 +2858,19 @@
     }
    ],
    "first": "10:10",
-   "last": "11:10",
+   "last": "12:10",
    "best": 24,
    "hours": [
     "10:10",
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 28,
-    "nate_int": 24
+    "nate_int": 33
    },
    "count": 1,
    "inrank": true
@@ -2861,18 +2892,19 @@
     }
    ],
    "first": "11:10",
-   "last": "11:10",
+   "last": "12:10",
    "best": 1,
    "hours": [
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 1,
-    "nate_int": 3
+    "nate_pop": 2,
+    "nate_int": 2
    },
    "count": 1,
    "inrank": true
@@ -2894,18 +2926,19 @@
     }
    ],
    "first": "11:10",
-   "last": "11:10",
+   "last": "12:10",
    "best": 6,
    "hours": [
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 6,
-    "nate_int": 7
+    "nate_pop": 8,
+    "nate_int": 10
    },
    "count": 1,
    "inrank": true
@@ -2927,18 +2960,18 @@
     }
    ],
    "first": "11:10",
-   "last": "11:10",
+   "last": "12:10",
    "best": 18,
    "hours": [
-    "11:10"
+    "11:10",
+    "12:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 18,
-    "nate_int": 20
+    "nate_int": 41
    },
    "count": 1,
    "inrank": true
@@ -2968,11 +3001,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 34
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c72",
@@ -2991,10 +3022,205 @@
     }
    ],
    "first": "11:10",
-   "last": "11:10",
+   "last": "12:10",
+   "best": 15,
+   "hours": [
+    "11:10",
+    "12:10"
+   ],
+   "srcs": [
+    "nate_int",
+    "nate_pop"
+   ],
+   "now": {
+    "nate_pop": 20,
+    "nate_int": 15
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c73",
+   "title": "김희선, 연예계 소문난 주당인데 어쩜 안 늙어? 여배우 노화 조롱 비껴...",
+   "titles": [
+    "김희선, 연예계 소문난 주당인데 어쩜 안 늙어? 여배우 노화 조롱 비껴..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261211n03010"
+   ],
+   "articles": [
+    {
+     "title": "김희선, 연예계 소문난 주당인데 어쩜 안 늙어? 여배우 노화 조롱 비껴...",
+     "link": "https://news.nate.com/view/20261211n03010",
+     "media": "헤럴드뮤즈"
+    }
+   ],
+   "first": "12:10",
+   "last": "12:10",
+   "best": 5,
+   "hours": [
+    "12:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 5,
+    "nate_int": 8
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c74",
+   "title": "\"19금 아니면 볼 이유 없다\"며 '웹툰' 취향 공개한 걸그룹 멤버 [MHN:픽]",
+   "titles": [
+    "\"19금 아니면 볼 이유 없다\"며 '웹툰' 취향 공개한 걸그룹 멤버 [MHN:픽]"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261211n12335"
+   ],
+   "articles": [
+    {
+     "title": "\"19금 아니면 볼 이유 없다\"며 '웹툰' 취향 공개한 걸그룹 멤버 [MHN:픽]",
+     "link": "https://news.nate.com/view/20261211n12335",
+     "media": "MHN스포츠"
+    }
+   ],
+   "first": "12:10",
+   "last": "12:10",
+   "best": 5,
+   "hours": [
+    "12:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 6,
+    "nate_int": 5
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c75",
+   "title": "'최정훈♥' 한지민, 미담 또 나왔다…무명 배우 울린 쫑파티 \"쩌리처럼 있...",
+   "titles": [
+    "'최정훈♥' 한지민, 미담 또 나왔다…무명 배우 울린 쫑파티 \"쩌리처럼 있..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261211n11410"
+   ],
+   "articles": [
+    {
+     "title": "'최정훈♥' 한지민, 미담 또 나왔다…무명 배우 울린 쫑파티 \"쩌리처럼 있...",
+     "link": "https://news.nate.com/view/20261211n11410",
+     "media": "MHN스포츠"
+    }
+   ],
+   "first": "12:10",
+   "last": "12:10",
+   "best": 10,
+   "hours": [
+    "12:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 10,
+    "nate_int": 13
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c76",
+   "title": "'감성 트롯돌' 이찬원, '낙엽처럼 떨어진 너와 나' 음원 영상 300만뷰",
+   "titles": [
+    "'감성 트롯돌' 이찬원, '낙엽처럼 떨어진 너와 나' 음원 영상 300만뷰"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261211n03517"
+   ],
+   "articles": [
+    {
+     "title": "'감성 트롯돌' 이찬원, '낙엽처럼 떨어진 너와 나' 음원 영상 300만뷰",
+     "link": "https://news.nate.com/view/20261211n03517",
+     "media": "스타뉴스"
+    }
+   ],
+   "first": "12:10",
+   "last": "12:10",
+   "best": 39,
+   "hours": [
+    "12:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 39
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c77",
+   "title": "'빵꾸똥꾸' 해리 맞아? 진지희, 긴 생머리에 청순 미소 '폭발' [MHN:피드...",
+   "titles": [
+    "'빵꾸똥꾸' 해리 맞아? 진지희, 긴 생머리에 청순 미소 '폭발' [MHN:피드..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261211n09242"
+   ],
+   "articles": [
+    {
+     "title": "'빵꾸똥꾸' 해리 맞아? 진지희, 긴 생머리에 청순 미소 '폭발' [MHN:피드...",
+     "link": "https://news.nate.com/view/20261211n09242",
+     "media": "MHN스포츠"
+    }
+   ],
+   "first": "12:10",
+   "last": "12:10",
+   "best": 43,
+   "hours": [
+    "12:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 43
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c78",
+   "title": "제시, 흰 셔츠는 질끈…짧은 치마엔 옆 지퍼까지 열려 있었다",
+   "titles": [
+    "제시, 흰 셔츠는 질끈…짧은 치마엔 옆 지퍼까지 열려 있었다"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261211n06966"
+   ],
+   "articles": [
+    {
+     "title": "제시, 흰 셔츠는 질끈…짧은 치마엔 옆 지퍼까지 열려 있었다",
+     "link": "https://news.nate.com/view/20261211n06966",
+     "media": "MK스포츠"
+    }
+   ],
+   "first": "12:10",
+   "last": "12:10",
    "best": 46,
    "hours": [
-    "11:10"
+    "12:10"
    ],
    "srcs": [
     "nate_int"
@@ -3110,9 +3336,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "12:10",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-11T11:10:58.603173+09:00",
+ "updated": "2026-12-11T12:10:47.641277+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

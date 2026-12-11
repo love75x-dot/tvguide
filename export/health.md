@@ -1,50 +1,50 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-11 11:11 (한국 시간)
+갱신: 2026-12-11 12:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 에 좋은, 부작용, 먹는 법, 효능
-- **혈당** (질환·증상, 기사 27건) · 많이 다룬 방향: 먹는 법, 부작용, 효능
-- **유산균** (영양제, 기사 17건)
-- **치매** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
+- **독감** (질환·증상, 기사 29건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **혈당** (질환·증상, 기사 26건) · 많이 다룬 방향: 먹는 법, 부작용, 효능
+- **치매** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
 - **폐암** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은
-- **커피** (식품·제철, 기사 13건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
 - **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 에 좋은
-- **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법, 에 좋은
+- **커피** (식품·제철, 기사 12건) · 많이 다룬 방향: 부작용, 효능, 먹는 법, 에 좋은
+- **유산균** (영양제, 기사 11건)
+- **단백질** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **고혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 에 좋은
-- **코로나** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 부작용
-- **감기** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
-- **당뇨** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
-- **지방간** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
-- **염증** (질환·증상, 기사 6건)
+- **염증** (질환·증상, 기사 7건)
+- **코로나** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
+- **감기** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
+- **당뇨** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
+- **지방간** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
 - **콜레스테롤** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 에 좋은
 
 ## 최근 24시간 건강 소식
-- 길리어드 코리아, 질병청과 감염병 예방 ·관리 업무협약 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101070.html
-- 동해시 '전천강변 달빛 운동 교실' 마무리…하반기 만족도 100% (ajunews.com) https://www.ajunews.com/view/20261211110455473
-- [홍콩 특징주] 바오파마, 푸싱제약 자회사와 '면역 질환 신약' 상업화 계... (newspim.com) https://www.newspim.com/news/view/20261211000455
-- 하이원리조트, AI로 스키장 안전관리 강화…리프트 추락 위험 사전 차단 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065578469013320
-- 안경 버튼 누르면 영양 정보 안내… 카카오헬스케어, AI 코치 '파스타' ... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101046.html
-- "연말 건강검진, 간 수치 왜 이래?"... 평소 관리 중요한 간 건강, 'UDCA'... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71297
-- [출판家] 반복되는 통증부터 뇌 피로, 아기 면역까지… 일상의 건강 을 ... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=635379
-- 뉴지엄랩, 몽골 테크포헬스 2026서 임상 영양 AI 소개 (rapportian.com) https://www.rapportian.com/news/articleView.html?idxno=243538
-- [글로컬픽]동해시, 전천강변 '달빛 운동 교실' 성황...'큰 호응' (mtn.co.kr) https://news.mtn.co.kr/article/2026121110541921936
-- [이진호의 영화 속 건강 이야기] 영화 속 혹한이 일상으로… 겨울철 한랭... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261211506187
-- 광주 독감 검출률 5주째 25% 웃돌아…"학령기 40%" (newsis.com) https://www.newsis.com/view/NISX20261211_0003905147
-- 광주 독감 검출률 5주 연속 25% 이상…연말연시 확산 우려 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6620453?utm_source=naver&utm_medium=article&utm_campaign=20261211105324
-- 니즈테크, 신약 연구 기반 탈모 증상 완화 샴푸 개발 (ktnews.com) http://www.ktnews.com/news/articleView.html?idxno=150865
-- 페니트리움바이오, 항암제 특허 기술 도입…"가짜내성 전문기업될 것" (mt.co.kr) https://www.mt.co.kr/stock/2026/12/11/2026121110362971921
-- 쿠팡CLS, 배송기사 혹한기 건강관리 강화…전국 캠프에 난방시설 운영 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612111044281118204ead0791_12
-- 무릎 퇴행성 관절염, 반복되는 통증 방치 말고 조기 치료해야 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630989
-- 폐암 1차 면역항암 병용요법 집중조명...이중항체·ADC 주목 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172510&ref=naverpc
-- [ 건강 365] 겨울철 부츠·두꺼운 양말 속 발톱무좀, 여름에만 생기는 질... (kyosu.net) https://www.kyosu.net/news/articleView.html?idxno=213664
-- 페니트리움바이오, 류마티스관절염 사업권 반환…항암제 개발 전념 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02394406645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 청도군 정신건강복지센터, 직접 키운 배추로 김장 나눔 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261210501388
-- HPV 감염 양성 판정 이후 정기적인 추적검사와 치료의 중요성 (livesnews.com) https://www.livesnews.com/news/article.html?no=66930
-- 학창 시절 운동 한 사람, 20년 뒤 심혈관 질환 위험 줄어 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71219
-- 칼슘 가득하고 혈당 관리에도 좋다… 밥 위에 올려 먹으면 좋은 '이 식재... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182333
-- 쿠팡로지스틱스서비스, 배송기사 혹한기 건강관리 강화···전국 캠프에... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=162208
-- 경희대 황성연 교수 연구 팀, 미생물 활용한 자외선 차단 소재 개발 (srtimes.kr) http://www.srtimes.kr/news/articleView.html?idxno=220043
-- 65세 이상 우유 섭취 늘리면…직접의료비 연 4266억원 절감 추정 (agrinet.co.kr) https://www.agrinet.co.kr/news/articleView.html?idxno=409634
-- 광주 독감 검출률 5주째 25% 넘어…연말연시 확산 '주의보' (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=890382
-- 사찰음식 전문 발우공양, 겨울 메뉴 선봬 (beopbo.com) https://www.beopbo.com/news/articleView.html?idxno=339602
-- “먹으면 살 빠지는 탄수화물”… 의사가 추천한 5가지 식품 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121100926.html
-- 권장량 지켰는데 간손상?…감기약·진통제의 '중복 복용 함정' (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065576231118700
+- RSV 예방 ‘고위험군’서 ‘모든 영아’로…지속형 항체 2종 시대 개막 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510978833
+- 인천시교육청, 미래 방향 논의…정책 연구 콘퍼런스 개최 (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1109461
+- 독감 입원 환자 7년 만에 최다… 10명 중 7명이 65세 이상 (chosun.com) https://www.chosun.com/national/welfare-medical/2026/12/11/NP3GYJ5PNNF5VELKDNEBPIIHXI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 겨울철 질염, 옷차림과 생활 습관에 따른 증상 특징 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=888909
+- 자궁근종, 초음파검사 정기적으로 해야 조기발견 및 큰 위험 예방 할 수... (mediafine.co.kr) https://www.mediafine.co.kr/news/articleView.html?idxno=96753
+- 한미약품 '로수젯', 심혈관 질환 1·2차 예방 치료 전략 조명 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=423962
+- LG생활건강 "오휘 앰플, 비만치료제 사용 후 피부 탄력 개선 효과 확인... (kpinews.kr) https://www.kpinews.kr/newsView/1065581573825169
+- 소시지 등 가공육 많이 먹으면 빨리 늙는다 (dongascience.com) https://www.dongascience.com/news/view/81317
+- 매일 우엉차를 마시면 일어나는 3가지 일 / 찬 바람이 부는 겨울, 따뜻한... (topclass.chosun.com) http://topclass.chosun.com/news/articleView.html?idxno=37179
+- 기침·콧물에 RSV 입원 사흘새 급증…질병청 "고위험군, 지금이라도 백... (dailyt.co.kr) https://www.dailyt.co.kr/newsView/dlt202612110012
+- 인천시교육청, ‘ 연구 실의 성과를 교실의 변화로’…현장 중심 미래교육... (sports.donga.com) https://sports.donga.com/region/article/all/20261211/135182973/1
+- “변비 있으면 치매 위험 크다”… 서울대 교수가 말하는 ‘장 건강 중... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101126.html
+- 독감 입원환자 7년 만에 최다 수준…10명 중 7명은 65세 이상 (kukinews.com) https://www.kukinews.com/article/view/kuk202612110073?mtm_campaign=naver
+- 간헐적 단식, 저녁 4시에 끝내도 8시에 끝내도 체중 감량 차이 뚜렷하지... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630937
+- 같은 식이섬유 보충제에도 혈압·염증 반응 달라…장내 세균이 예측 단... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630941
+- 부모의 유급 병가 보장, 아동 정신 건강 의료서비스 접근성 개선에 도움 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630939
+- 원주시, 생활폐기물 기반 순환경제 ' 연구 '…17일까지 설문 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779202
+- 전립선비대증 수술 부작용 피하려면? 내게 맞는 치료 선택해야 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101141.html
+- 지방간 환자, 혈액검사서 '이 수치' 높으면 사망 위험 45% 높다 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121110020003832?did=NA
+- 제2형 당뇨병 운동 지침 14년 만에 개정…걷기에 근력운동 병행 권고 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=630935
+- 페니트리움바이오, '가짜내성' 극복 항암 전문기업 출범…씨앤팜과 전 ... (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4124172
+- 쿠팡 CLS, 한파 앞두고 배송기사 건강 챙겨…'따뜻한 배송길' 캠페인 (etnews.com) https://www.etnews.com/20261211000163
+- 독감 입원환자 급증하는데...고령층 260만명·어린이 150만명 백신 미접... (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=661837
+- 독감 입원환자 7년 만에 최고 수준…입원환자 10명 중 7명은 65세 이상 (gosiweek.com) https://www.gosiweek.com/article/1065579297973152
+- 광주 독감 검출률 지난해 1.4배…5주 연속 25% 넘어 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612110095
+- 청주자생한방병원, 어르신 건강에 온기를…찾아가는 한방 의료봉사 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=893008
+- 남제천농협, 청풍·수산·덕산·한수면에 유류비 '전달' (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2456111
+- 신라젠, 항암바이러스 'SJ-640' 일본 특허 등록 결정…원천기술 권리 확... (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=156650
+- [ 건강 365]-암세포 제거하는 방사선 치료 (knn.co.kr) https://news.knn.co.kr/news/article/195664
+- [고성소식]통합건강증진사업 주민요구도 설문조사 등 (newsis.com) https://www.newsis.com/view/NISX20261211_0003905219

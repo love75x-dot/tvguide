@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:10:50.184466+09:00",
+ "updated": "2026-12-12T08:10:43.295514+09:00",
  "topics": [
   {
    "name": "독감",
@@ -213,12 +213,18 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 11,
+   "count": 12,
    "angles": [
     "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "산모의 우울증과 항우울제 치료가 태반 단백질 발현에 미치는 영향 분석",
+     "link": "http://www.psychiatricnews.net/news/articleView.html?idxno=36852",
+     "t": "2026-12-12T08:00:00+09:00",
+     "by": "psychiatricnews.net"
+    },
     {
      "title": "“출출할 때 ‘이 음식 ’ 먹었더니?”…근육 건강 까지 챙기는 단백질 간...",
      "link": "https://kormedi.com/?p=2921810",
@@ -242,12 +248,6 @@
      "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6653",
      "t": "2026-12-11T09:06:00+09:00",
      "by": "newsmap.co.kr"
-    },
-    {
-     "title": "테이크핏, '액상 단백질 3년째 1위' 기념 1+1 이벤트",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=788928",
-     "t": "2026-12-11T07:48:00+09:00",
-     "by": "slist.kr"
     }
    ]
   },
@@ -594,6 +594,41 @@
    ]
   },
   {
+   "name": "우울증",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "산모의 우울증과 항우울제 치료가 태반 단백질 발현에 미치는 영향 분석",
+     "link": "http://www.psychiatricnews.net/news/articleView.html?idxno=36852",
+     "t": "2026-12-12T08:00:00+09:00",
+     "by": "psychiatricnews.net"
+    },
+    {
+     "title": "생선 vs 닭고기 vs 소고기…‘이 고기’ 먹으면 우울증 위험 17% 낮아",
+     "link": "https://kormedi.com/?p=2921327",
+     "t": "2026-12-11T16:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "생선 많이 먹을수록 우울증 위험 낮아…육류는 종류별 연관성 달라",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630309",
+     "t": "2026-12-09T19:08:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "[4th- Infra] 고령자 우울증 사각지대…자살 위험 조기 발견 체계 시급",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123820",
+     "t": "2026-12-09T18:24:00+09:00",
+     "by": "4th.kr"
+    }
+   ]
+  },
+  {
    "name": "우유",
    "kind": "식품·제철",
    "count": 4,
@@ -775,35 +810,6 @@
      "link": "http://www.wonyesanup.co.kr/news/articleView.html?idxno=66595",
      "t": "2026-12-09T11:18:00+09:00",
      "by": "wonyesanup.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "우울증",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "생선 vs 닭고기 vs 소고기…‘이 고기’ 먹으면 우울증 위험 17% 낮아",
-     "link": "https://kormedi.com/?p=2921327",
-     "t": "2026-12-11T16:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "생선 많이 먹을수록 우울증 위험 낮아…육류는 종류별 연관성 달라",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630309",
-     "t": "2026-12-09T19:08:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "[4th- Infra] 고령자 우울증 사각지대…자살 위험 조기 발견 체계 시급",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123820",
-     "t": "2026-12-09T18:24:00+09:00",
-     "by": "4th.kr"
     }
    ]
   },

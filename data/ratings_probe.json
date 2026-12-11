@@ -1,10 +1,10 @@
 {
- "at": "2026-12-12T07:10:45.973426+09:00",
+ "at": "2026-12-12T08:10:39.830363+09:00",
  "sample": {
   "1": {
    "success": true,
    "tab": "terrestrial-daily",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "market": "전국",
    "ch_group": 1,
    "precision": 1,
@@ -15,26 +15,26 @@
    "data": [
     {
      "rank": 1,
-     "channel": "KBS1",
-     "program": "KBS1일일드라마(엄마가미쳤어요)",
-     "value": 11.9
+     "channel": "SBS",
+     "program": "SBS금토드라마(굿파트너2)",
+     "value": 14.8
     },
     {
      "rank": 2,
-     "channel": "KBS2",
-     "program": "KBS2일일드라마(욕망의덫)",
-     "value": 9.0
+     "channel": "KBS1",
+     "program": "KBS1일일드라마(엄마가미쳤어요)",
+     "value": 11.7
     }
    ],
-   "latest_daily": "2026-12-10",
+   "latest_daily": "2026-12-11",
    "latest_weekly": "2026-11-30 ~ 2026-12-06",
-   "latest_daily_raw": "20261210",
+   "latest_daily_raw": "20261211",
    "latest_weekly_raw": "20261130-20261206"
   },
   "2": {
    "success": true,
    "tab": "general-daily",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "market": "전국",
    "ch_group": 2,
    "precision": 3,
@@ -45,26 +45,26 @@
    "data": [
     {
      "rank": 1,
-     "channel": "JTBC",
-     "program": "이혼숙려캠프",
-     "value": 4.07
+     "channel": "TV CHOSUN",
+     "program": "미스앤미스터불타는금요일2부",
+     "value": 3.79
     },
     {
      "rank": 2,
      "channel": "JTBC",
      "program": "JTBC뉴스룸",
-     "value": 3.558
+     "value": 3.309
     }
    ],
-   "latest_daily": "2026-12-10",
+   "latest_daily": "2026-12-11",
    "latest_weekly": "2026-11-30 ~ 2026-12-06",
-   "latest_daily_raw": "20261210",
+   "latest_daily_raw": "20261211",
    "latest_weekly_raw": "20261130-20261206"
   },
   "3": {
    "success": true,
    "tab": "cable-daily",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "market": "전국",
    "ch_group": 3,
    "precision": 3,
@@ -76,19 +76,19 @@
     {
      "rank": 1,
      "channel": "tvN",
-     "program": "피땀눈물쇼트트랙도전기무쇠소녀단3<본>",
-     "value": 2.75
+     "program": "그냥사람친구<본>",
+     "value": 4.531
     },
     {
      "rank": 2,
      "channel": "YTN",
-     "program": "뉴스ON",
-     "value": 1.462
+     "program": "뉴스UP",
+     "value": 1.437
     }
    ],
-   "latest_daily": "2026-12-10",
+   "latest_daily": "2026-12-11",
    "latest_weekly": "2026-11-30 ~ 2026-12-06",
-   "latest_daily_raw": "20261210",
+   "latest_daily_raw": "20261211",
    "latest_weekly_raw": "20261130-20261206"
   }
  }

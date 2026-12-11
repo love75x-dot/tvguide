@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-12T07:10:50.184466+09:00",
+ "updated": "2026-12-12T08:10:43.295514+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 312,
+   "count": 310,
    "angles": [
     "주의",
     "방법",
@@ -12,6 +12,18 @@
     "절약"
    ],
    "items": [
+    {
+     "title": "울산교육청 노사, 사랑나눔 김장 봉사…복지시설 11곳에 전달",
+     "link": "https://www.yna.co.kr/view/AKR20261211138400057?input=1195m",
+     "t": "2026-12-12T08:10:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "iM라이프 노사, 중림복지관에 김장 김치 1000kg 후원",
+     "link": "http://www.bulkyo21.com/news/articleView.html?idxno=65833",
+     "t": "2026-12-12T07:28:00+09:00",
+     "by": "bulkyo21.com"
+    },
     {
      "title": "[기자수첩] 김장 나눔 사진을 찍은 뒤, 정치인은 무엇을 했나",
      "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94271",
@@ -29,25 +41,13 @@
      "link": "https://mpmbc.co.kr/NewsArticle/1549899",
      "t": "2026-12-11T21:28:00+09:00",
      "by": "mpmbc.co.kr"
-    },
-    {
-     "title": "18년째 이어온 아름다운 약속… 담양, 사랑의 김장 김치 800포기로 겨울 ...",
-     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3171882",
-     "t": "2026-12-11T20:14:00+09:00",
-     "by": "ttlnews.com"
-    },
-    {
-     "title": "英 기자가 전북 완주까지 찾아간 이유…가디언, 한국 김장 문화 보도",
-     "link": "https://www.munhwa.com/article/11638139?ref=naver",
-     "t": "2026-12-11T19:54:00+09:00",
-     "by": "munhwa.com"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 51,
+   "count": 52,
    "angles": [
     "추천",
     "주의",
@@ -55,6 +55,12 @@
     "절약"
    ],
    "items": [
+    {
+     "title": "겨울캠핑 '불멍' 주의…장작 난방 에 폐 기능 29% 저하",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612120028",
+     "t": "2026-12-12T07:28:00+09:00",
+     "by": "bntnews.co.kr"
+    },
     {
      "title": "겨울철 찬 공기와 난방 이 피부를 건조하게 하는 이유",
      "link": "https://www.vegannews.co.kr/news/article.html?no=420502",
@@ -78,23 +84,23 @@
      "link": "https://www.tjb.co.kr/news05/bodo/view/id/107194",
      "t": "2026-12-11T20:42:00+09:00",
      "by": "tjb.co.kr"
-    },
-    {
-     "title": "\"냉 난방 비는 절반, 딸기 수확량은 30% 증가\"…비결은?",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107194",
-     "t": "2026-12-11T20:42:00+09:00",
-     "by": "tjb.co.kr"
     }
    ]
   },
   {
    "name": "곰팡이",
    "kind": "청소·세탁",
-   "count": 22,
+   "count": 23,
    "angles": [
     "주의"
    ],
    "items": [
+    {
+     "title": "1년 만에 꺼낸 가습기, 속엔 곰팡이 ·세균 배양소?…물부터 채우지 마세...",
+     "link": "https://www.khan.co.kr/article/202612120800011",
+     "t": "2026-12-12T08:00:00+09:00",
+     "by": "khan.co.kr"
+    },
     {
      "title": "겨울 철 원룸 '결로·곰팡이' 분쟁 급증…보증금 공제 막으려면 초기 기...",
      "link": "https://www.widedaily.com/news/articleView.html?idxno=306221",
@@ -118,12 +124,6 @@
      "link": "https://www.dailian.co.kr/news/view/1725876/?sc=Naver",
      "t": "2026-12-10T16:46:00+09:00",
      "by": "dailian.co.kr"
-    },
-    {
-     "title": "‘아까워서’… 곰팡이 귤, 그 부분만 떼고 먹었다간 큰 일",
-     "link": "https://www.munhwa.com/article/11637805?ref=naver",
-     "t": "2026-12-10T15:43:00+09:00",
-     "by": "munhwa.com"
     }
    ]
   },
@@ -168,9 +168,15 @@
   {
    "name": "가습기",
    "kind": "계절 살림",
-   "count": 14,
+   "count": 15,
    "angles": [],
    "items": [
+    {
+     "title": "1년 만에 꺼낸 가습기, 속엔 곰팡이 ·세균 배양소?…물부터 채우지 마세...",
+     "link": "https://www.khan.co.kr/article/202612120800011",
+     "t": "2026-12-12T08:00:00+09:00",
+     "by": "khan.co.kr"
+    },
     {
      "title": "' 가습기 살균제' SK케미칼·애경산업 전 대표, 파기환송심서 무죄",
      "link": "https://www.ppss.kr/news/articleView.html?idxno=326224",
@@ -194,12 +200,6 @@
      "link": "https://www.nocutnews.co.kr/news/6620667?utm_source=naver&utm_medium=article&utm_campaign=20261211172027",
      "t": "2026-12-11T17:21:00+09:00",
      "by": "nocutnews.co.kr"
-    },
-    {
-     "title": "‘ 가습기 살균제 사태’ SK케미칼·애경산업 전 대표, 파기환송심 무죄",
-     "link": "https://www.sedaily.com/article/20125722?ref=naver",
-     "t": "2026-12-11T17:14:00+09:00",
-     "by": "sedaily.com"
     }
    ]
   },
@@ -364,7 +364,7 @@
   {
    "name": "절약",
    "kind": "생활비·절약",
-   "count": 8,
+   "count": 7,
    "angles": [
     "절약"
    ],
@@ -512,38 +512,6 @@
    ]
   },
   {
-   "name": "신혼집",
-   "kind": "인테리어·가구",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "‘한강뷰 신혼집’ 남보라, 대용량 요리하더니…13남매 키운 母와 김치...",
-     "link": "https://www.newsen.com/news_view.php?uid=202612110832380310",
-     "t": "2026-12-11T09:33:00+09:00",
-     "by": "newsen.com"
-    },
-    {
-     "title": "'4월 출산' 박은영, 신혼집 최초 공개 \"롯데타워·63빌딩뷰\"",
-     "link": "http://enews.imbc.com/News/RetrieveNewsInfo/527561",
-     "t": "2026-12-09T10:15:00+09:00",
-     "by": "enews.imbc.com"
-    },
-    {
-     "title": "박은영 셰프, 방배동 신혼집 첫 공개…\"롯데타워·63빌딩 보여\"",
-     "link": "https://www.newsis.com/view/NISX20261209_0003901190",
-     "t": "2026-12-09T08:37:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "또 나온 연예인 집 자랑…박은영, ‘1인 1화장실’ 방배동 신혼집 공개",
-     "link": "https://www.sportsseoul.com/news/read/1655329?ref=naver",
-     "t": "2026-12-09T07:56:00+09:00",
-     "by": "sportsseoul.com"
-    }
-   ]
-  },
-  {
    "name": "결로",
    "kind": "청소·세탁",
    "count": 3,
@@ -565,6 +533,32 @@
      "title": "\"환기 안 한 탓\" vs \"단열 부실\"…원룸 '결로·곰팡이' 분쟁",
      "link": "https://www.newsis.com/view/NISX20261210_0003904509",
      "t": "2026-12-11T06:17:00+09:00",
+     "by": "newsis.com"
+    }
+   ]
+  },
+  {
+   "name": "신혼집",
+   "kind": "인테리어·가구",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "‘한강뷰 신혼집’ 남보라, 대용량 요리하더니…13남매 키운 母와 김치...",
+     "link": "https://www.newsen.com/news_view.php?uid=202612110832380310",
+     "t": "2026-12-11T09:33:00+09:00",
+     "by": "newsen.com"
+    },
+    {
+     "title": "'4월 출산' 박은영, 신혼집 최초 공개 \"롯데타워·63빌딩뷰\"",
+     "link": "http://enews.imbc.com/News/RetrieveNewsInfo/527561",
+     "t": "2026-12-09T10:15:00+09:00",
+     "by": "enews.imbc.com"
+    },
+    {
+     "title": "박은영 셰프, 방배동 신혼집 첫 공개…\"롯데타워·63빌딩 보여\"",
+     "link": "https://www.newsis.com/view/NISX20261209_0003901190",
+     "t": "2026-12-09T08:37:00+09:00",
      "by": "newsis.com"
     }
    ]
@@ -704,29 +698,6 @@
    ]
   },
   {
-   "name": "침대",
-   "kind": "인테리어·가구",
-   "count": 2,
-   "angles": [
-    "절약",
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "소노시즌, 연말 맞아 침대·침구· 생활용품 할인 행사",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612101321243107204ead0791_12",
-     "t": "2026-12-10T13:22:00+09:00",
-     "by": "lawissue.co.kr"
-    },
-    {
-     "title": "[위키 꿀팁 ] '골판지' 접어 천을 감아 보세요…침대 밑 먼지가 딸려 나옵...",
-     "link": "https://www.wikitree.co.kr/articles/1181556",
-     "t": "2026-12-09T07:12:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
    "name": "건조기",
    "kind": "청소·세탁",
    "count": 1,
@@ -751,22 +722,6 @@
      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97125",
      "t": "2026-12-09T16:06:00+09:00",
      "by": "thefairnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "먼지",
-   "kind": "청소·세탁",
-   "count": 1,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "[위키 꿀팁 ] '골판지' 접어 천을 감아 보세요…침대 밑 먼지가 딸려 나옵...",
-     "link": "https://www.wikitree.co.kr/articles/1181556",
-     "t": "2026-12-09T07:12:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -841,6 +796,36 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776267",
      "t": "2026-12-09T08:40:00+09:00",
      "by": "gukjenews.com"
+    }
+   ]
+  },
+  {
+   "name": "전기장판",
+   "kind": "계절 살림",
+   "count": 1,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "[건강꿀팁] 저온화상 응급처치 방법, '전기장판' 온열기 병원 가야 하는...",
+     "link": "https://www.wikitree.co.kr/articles/1182522",
+     "t": "2026-12-11T17:10:00+09:00",
+     "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "제습기",
+   "kind": "계절 살림",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "'노름(nồm)’과의 전쟁, 베트남을 강타한 건조기와 제습기",
+     "link": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=180&CONTENTS_NO=1&bbsGbn=243&bbsSn=243&pNttSn=245556",
+     "t": "2026-12-10T15:26:00+09:00",
+     "by": "dream.kotra.or.kr"
     }
    ]
   }

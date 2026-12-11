@@ -1,12 +1,12 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-12 07:10 (한국 시간)
+갱신: 2026-12-12 08:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 58건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
 - **치매** (질환·증상, 기사 20건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
 - **폐암** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은
 - **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은, 부작용
-- **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법, 에 좋은
+- **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **커피** (식품·제철, 기사 9건) · 많이 다룬 방향: 효능, 부작용, 먹는 법, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
@@ -18,6 +18,16 @@
 - **염증** (질환·증상, 기사 4건)
 
 ## 최근 24시간 건강 소식
+- 2026년 동지 날짜 12월 22일, 음식은 동지팥죽이 유명...동짓날은 애동지... (lecturernews.com) https://www.lecturernews.com/news/articleView.html?idxno=215268
+- 신고 21배 늘었는데 송치는 2명…‘과징금 0원’에 멈춘 암표방지법 100... (dailian.co.kr) https://www.dailian.co.kr/news/view/1726367/?sc=Naver
+- 전력 먹는 AI, 대기오염도 심각…위성으로 AIDC 오염 추적 (news1.kr) https://www.news1.kr/it-science/general-science/6384309
+- 자살 시도 후 재시도 위험, 정신 질환 과 사회적 요인이 큰 영향 (psychiatricnews.net) http://www.psychiatricnews.net/news/articleView.html?idxno=36849
+- 앉아 있는 시간이 길수록 우울 위험 높아진다 (psychiatricnews.net) http://www.psychiatricnews.net/news/articleView.html?idxno=36850
+- 음악치료, 노년층 수면의 질 향상에 효과 입증 (psychiatricnews.net) http://www.psychiatricnews.net/news/articleView.html?idxno=36853
+- 직접·간접 외상, PTSD 위험 높인다 (psychiatricnews.net) http://www.psychiatricnews.net/news/articleView.html?idxno=36854
+- 산모의 우울증과 항우울제 치료가 태반 단백질 발현에 미치는 영향 분석 (psychiatricnews.net) http://www.psychiatricnews.net/news/articleView.html?idxno=36852
+- [김연수의 식탁이야기(110)] 식단이냐 운동이냐, 입원 적었던 사람들의... (news2day.co.kr) https://www.news2day.co.kr/article/20261211500047
+- 옥천군보건소, 스마트 헬스케어·찾아가는 건강상담으로 우수보건소 입... (breaknews.com) http://www.breaknews.com/1259256
 - [회장님의 슈트케이스]회장님의 특별한 운동화 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01508806645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 비만 치료제, 오십견도 치료 가능성…동물실험서 관절 운동 범위 개선 [... (sedaily.com) https://www.sedaily.com/article/20125788?ref=naver
 - [위클리 건강] "충분히 헹궈라" vs "헹구지 마라"…양치 마무리, 정답은... (yna.co.kr) https://www.yna.co.kr/view/AKR20261211101000530?input=1195m
@@ -38,13 +48,3 @@
 - 땅콩버터 vs 아몬드버터, 뭐가 더 좋을까? “비타민·칼슘은 아몬드, 엽... (hani.co.kr) https://www.hani.co.kr/arti/international/international_general/1291690.html
 - 국대 경기력 치트키, ‘치아’ [건강한겨레] (hani.co.kr) https://www.hani.co.kr/arti/hanihealth/medical/1291691.html
 - '20kg 감량' 소유가 운동할 때 절대 안 마시는 음료…"이것만 바꿔도 효... (fnnews.com) https://www.fnnews.com/news/202612111924298717
-- “집에서 근육 키우는 6가지 방법”…김병곤 박사의 운동 처방 (nongmin.com) https://www.nongmin.com/article/20261210500394
-- 열흘째 콧물 훌쩍 김대리, 감기 약 안 먹냐 구박했는데…이럴수가! [김효... (dailian.co.kr) https://www.dailian.co.kr/news/view/1725612/?sc=Naver
-- “살찐 것도 아닌데 배만 볼록”… 건강 에 좋다고 챙겨 먹은 ‘이것’ 때... (sedaily.com) https://www.sedaily.com/article/20125865?ref=naver
-- 살 빼려면 술부터 줄여라?…안보현이 밝힌 다이어트 습관 (newsis.com) https://www.newsis.com/view/NISX20261209_0003902052
-- “췌장암 진단 후 3개월 만 사망”… 처음 겪은 증상, 뭔지 봤더니? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101386.html
-- “몸에 발암물질 쌓일라”… 화학과 교수가 경고한 ‘해산물’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101315.html
-- 번지는 독감 , 환자 7주째 증가-입원 7년새 최다 (donga.com) https://www.donga.com/news/Health/article/all/20261211/135187287/2
-- “한 끼도 안 먹었다” 송가인, 살 빠진 비결일까… 대사 건강에는 독 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101336.html
-- 팔다리에 힘빠지고 발음이 어눌…혹시 이 질환?[몸의경고] (newsis.com) https://www.newsis.com/view/NISX20261211_0003905592
-- [건강꿀팁] '숨 멈춤' 목격하면 병원에 가세요, 수면다원검사로 확진합... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182584

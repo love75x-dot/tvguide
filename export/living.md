@@ -1,12 +1,12 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-11 20:10 (한국 시간)
+갱신: 2026-12-11 21:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 328건) · 많이 다룬 방향: 주의, 방법, 추천, 절약
-- **난방** (계절 살림, 기사 50건) · 많이 다룬 방향: 추천, 절약, 주의, 방법
+- **김장** (계절 살림, 기사 322건) · 많이 다룬 방향: 주의, 방법, 추천, 절약
+- **난방** (계절 살림, 기사 51건) · 많이 다룬 방향: 추천, 절약, 주의, 방법
 - **곰팡이** (청소·세탁, 기사 23건) · 많이 다룬 방향: 주의
 - **보일러** (계절 살림, 기사 18건)
-- **가습기** (계절 살림, 기사 14건) · 많이 다룬 방향: 방법
 - **동파** (계절 살림, 기사 14건)
+- **가습기** (계절 살림, 기사 13건)
 - **전기요금** (생활비·절약, 기사 13건) · 많이 다룬 방향: 절약
 - **조명** (인테리어·가구, 기사 13건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 8건) · 많이 다룬 방향: 절약
@@ -33,6 +33,10 @@
 - 할인행사: 블프, 십일절, 코세페, 쓱데이
 
 ## 최근 리빙 소식
+- [위키꿀팁] 건조대 바깥 봉에 '수건'부터 거세요…빨래 마르는 속도가 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182553
+- (R)"냉 난방 비는 절반, 딸기 수확량은 30% 증가"…비결은? (tjb.co.kr) https://www.tjb.co.kr/news05/bodo/view/id/107194
+- [리포트]버려지던 온실 열로 난방 을⋯ 난방 비 부담 '뚝' (tjmbc.co.kr) https://tjmbc.co.kr/NewsArticle/878507
+- 18년째 이어온 아름다운 약속… 담양, 사랑의 김장 김치 800포기로 겨울 ... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3171882
 - 씨스코 안성 취약계층 난방 비 500만원 기탁 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3086620
 - 英 기자가 전북 완주까지 찾아간 이유…가디언, 한국 김장 문화 보도 (munhwa.com) https://www.munhwa.com/article/11638139?ref=naver
 - 광주국세청, '사랑의 김장 나눔'으로 지역사회에 온기 더해 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6620728?utm_source=naver&utm_medium=article&utm_campaign=20261211193928
@@ -49,7 +53,3 @@
 - 예천군, 2026경북 에너지대상 우수상 수상… 상사업비 2500만 원 확보 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=890455
 - ‘ 가습기 살균제’ SK케미칼·애경 전 대표 파기환송심서 다시 무죄 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736610&ref=A
 - '♥연하와 재혼' 김새롬, 생애 첫 김장 은 엄마에게 선물 "긴 다툼 끝 화... (xportsnews.com) https://www.xportsnews.com/article/2228152
-- 진천 덕산농협, 경로당 난방 비 지원…따뜻한 겨울나기 앞장 (nongmin.com) https://www.nongmin.com/article/20261211500286
-- 집에 있는 소화기 '이 날짜' 넘겼다면 불 앞에서 한 방울도 안 나옵니다 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779649
-- 나주시, 김장 김치 100가구 전달…여성단체 회원 30여 명 참여 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187483
-- 나주시, 빛가람동 봉사회·의용소방대 김장 300여 포기 나눔 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187403

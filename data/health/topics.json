@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-11T20:10:47.657691+09:00",
+ "updated": "2026-12-11T21:08:37.867734+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 55,
+   "count": 54,
    "angles": [
     "부작용",
     "에 좋은",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "독감 입원 환자 7년 만에 최다…고령층은 사망자 늘었다",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889390&plink=ORI&cooper=NAVER",
+     "t": "2026-12-11T21:01:00+09:00",
+     "by": "sbs.co.kr"
+    },
     {
      "title": "질병청 \"지금이라도 접종\"... 독감 입원환자 7년 만에 최다 [자막뉴스]",
      "link": "https://www.ytn.co.kr/_ln/0134_202612111915539531",
@@ -34,23 +40,17 @@
      "link": "https://www.k-health.com/news/articleView.html?idxno=102807",
      "t": "2026-12-11T18:00:00+09:00",
      "by": "k-health.com"
-    },
-    {
-     "title": "광주 독감 검출률 5주 연속 25% 상회…“연말연시 예방접종·위생수칙 철...",
-     "link": "http://www.breaknews.com/1259184",
-     "t": "2026-12-11T17:50:00+09:00",
-     "by": "breaknews.com"
     }
    ]
   },
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 25,
+   "count": 23,
    "angles": [
     "먹는 법",
-    "부작용",
-    "에 좋은"
+    "에 좋은",
+    "부작용"
    ],
    "items": [
     {
@@ -254,10 +254,10 @@
   {
    "name": "커피",
    "kind": "식품·제철",
-   "count": 10,
+   "count": 9,
    "angles": [
-    "부작용",
     "효능",
+    "부작용",
     "먹는 법"
    ],
    "items": [
@@ -338,7 +338,7 @@
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 7,
+   "count": 6,
    "angles": [
     "부작용"
    ],
@@ -378,7 +378,7 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 7,
+   "count": 6,
    "angles": [
     "에 좋은",
     "부작용"
@@ -457,6 +457,46 @@
    ]
   },
   {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "아침 공복에 먼저 먹지 말아야 것들…‘당뇨 전 단계’, 체중에 어떤 변...",
+     "link": "https://kormedi.com/?p=2923318",
+     "t": "2026-12-11T19:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "아침 공복에 먼저 먹지 말아야 할 것들…‘당뇨 전 단계’, 체중에 어떤...",
+     "link": "https://kormedi.com/?p=2923318",
+     "t": "2026-12-11T19:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "늘어나는 2030 당뇨…\"인지조차 못 해\"",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004453",
+     "t": "2026-12-10T17:46:00+09:00",
+     "by": "asiatoday.co.kr"
+    },
+    {
+     "title": "무작정 살빼지 마라?…몸무게 같아도 '이것' 많으면 당뇨·뇌졸중 위험...",
+     "link": "https://www.imaeil.com/page/view/2026120913000838475",
+     "t": "2026-12-10T14:30:00+09:00",
+     "by": "imaeil.com"
+    },
+    {
+     "title": "‘당뇨발 방지 신발’로 시작…18년간 당뇨 환자 지원 확대 [제1회 대한...",
+     "link": "https://www.hani.co.kr/arti/hanihealth/pharm/1291320.html",
+     "t": "2026-12-10T05:02:00+09:00",
+     "by": "hani.co.kr"
+    }
+   ]
+  },
+  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 5,
@@ -523,40 +563,6 @@
      "link": "http://www.bokuennews.com/news/article.html?no=288426",
      "t": "2026-12-09T15:16:00+09:00",
      "by": "bokuennews.com"
-    }
-   ]
-  },
-  {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "아침 공복에 먼저 먹지 말아야 것들…‘당뇨 전 단계’, 체중에 어떤 변...",
-     "link": "https://kormedi.com/?p=2923318",
-     "t": "2026-12-11T19:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "늘어나는 2030 당뇨…\"인지조차 못 해\"",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004453",
-     "t": "2026-12-10T17:46:00+09:00",
-     "by": "asiatoday.co.kr"
-    },
-    {
-     "title": "무작정 살빼지 마라?…몸무게 같아도 '이것' 많으면 당뇨·뇌졸중 위험...",
-     "link": "https://www.imaeil.com/page/view/2026120913000838475",
-     "t": "2026-12-10T14:30:00+09:00",
-     "by": "imaeil.com"
-    },
-    {
-     "title": "‘당뇨발 방지 신발’로 시작…18년간 당뇨 환자 지원 확대 [제1회 대한...",
-     "link": "https://www.hani.co.kr/arti/hanihealth/pharm/1291320.html",
-     "t": "2026-12-10T05:02:00+09:00",
-     "by": "hani.co.kr"
     }
    ]
   },
@@ -793,34 +799,6 @@
    ]
   },
   {
-   "name": "지방간",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "지방간 환자, 혈액검사서 '이 수치' 높으면 사망 위험 45% 높다",
-     "link": "https://www.hankookilbo.com/news/article/A2026121110020003832?did=NA",
-     "t": "2026-12-11T11:31:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "지방간, 간수치만으로 안심할 수 없다…혈액 속 적혈구가 보내는 위험 ...",
-     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/09/20261209500069?wlog_tag3=naver",
-     "t": "2026-12-09T10:50:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "순천향대서울병원 연구 팀, 지방간 환자 사망 예측 지표로 'RDW' 확인...\"지...",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215899",
-     "t": "2026-12-08T20:38:00+09:00",
-     "by": "thefirstmedia.net"
-    }
-   ]
-  },
-  {
    "name": "칼슘",
    "kind": "영양제",
    "count": 3,
@@ -983,6 +961,26 @@
      "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108655",
      "t": "2026-12-09T10:48:00+09:00",
      "by": "womentimes.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "바나나",
+   "kind": "식품·제철",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "“밥 먹고 바나나 한 개쯤이야?”⋯ 혈당 신경 쓰인다면 ‘이렇게’ 드세...",
+     "link": "https://kormedi.com/?p=2921972",
+     "t": "2026-12-10T22:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "고 혈압 환자 '바나나' 드세요... 칼륨이 나트륨 배출 돕는다 (연구)",
+     "link": "https://www.insight.co.kr/news/585499",
+     "t": "2026-12-09T17:51:00+09:00",
+     "by": "insight.co.kr"
     }
    ]
   }

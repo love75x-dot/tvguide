@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T04:10:51.732029+09:00",
+ "updated": "2026-12-12T05:10:38.737144+09:00",
  "topics": [
   {
    "name": "독감",
@@ -596,6 +596,40 @@
    ]
   },
   {
+   "name": "칼슘",
+   "kind": "영양제",
+   "count": 4,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "땅콩버터 vs 아몬드버터, 뭐가 더 좋을까? “비타민·칼슘은 아몬드, 엽...",
+     "link": "https://www.hani.co.kr/arti/international/international_general/1291690.html",
+     "t": "2026-12-12T05:02:00+09:00",
+     "by": "hani.co.kr"
+    },
+    {
+     "title": "다림바이오텍, ‘디카디카 칼디케이’ 출시…비타민D·칼슘·비타민K2 한...",
+     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204300",
+     "t": "2026-12-11T15:54:00+09:00",
+     "by": "thevaluenews.co.kr"
+    },
+    {
+     "title": "칼슘 가득하고 혈당 관리에도 좋다… 밥 위에 올려 먹으면 좋은 '이 식재...",
+     "link": "https://www.wikitree.co.kr/articles/1182333",
+     "t": "2026-12-11T10:34:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "다림바이오텍 ‘디카디카 칼디케이’, 비타민D 2000IU에 칼슘·K2 함께 담...",
+     "link": "https://www.livesnews.com/news/article.html?no=66849",
+     "t": "2026-12-09T11:40:00+09:00",
+     "by": "livesnews.com"
+    }
+   ]
+  },
+  {
    "name": "코로나",
    "kind": "질환·증상",
    "count": 4,
@@ -790,34 +824,6 @@
      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416099",
      "t": "2026-12-09T13:48:00+09:00",
      "by": "monews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "칼슘",
-   "kind": "영양제",
-   "count": 3,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "다림바이오텍, ‘디카디카 칼디케이’ 출시…비타민D·칼슘·비타민K2 한...",
-     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204300",
-     "t": "2026-12-11T15:54:00+09:00",
-     "by": "thevaluenews.co.kr"
-    },
-    {
-     "title": "칼슘 가득하고 혈당 관리에도 좋다… 밥 위에 올려 먹으면 좋은 '이 식재...",
-     "link": "https://www.wikitree.co.kr/articles/1182333",
-     "t": "2026-12-11T10:34:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "다림바이오텍 ‘디카디카 칼디케이’, 비타민D 2000IU에 칼슘·K2 함께 담...",
-     "link": "https://www.livesnews.com/news/article.html?no=66849",
-     "t": "2026-12-09T11:40:00+09:00",
-     "by": "livesnews.com"
     }
    ]
   },

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-12 04:10 (한국 시간)
+갱신: 2026-12-12 05:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '굿파트너2' 지승현, 재혼 아내 김소은 외도 용서했다…장나라에 '소송... (기사 6건) https://news.nate.com/view/20261211n31118
 - 류효영, '싱글대디' 이태성과 만남에 가족 반대 있었다…결국 눈물 ... (기사 5건) https://news.nate.com/view/20261211n30985
@@ -11,20 +11,22 @@
 - 박나래, 또 한 번 '피바람' 부나…'주사 이모' 수사팀 재편→유통 경로까지... (기사 1건) https://news.nate.com/view/20261211n24010
 - 이서진, '25살 나이차' 정연 '장난'에 당황…"한지민에 교육 받았냐" ('그... (기사 2건) https://news.nate.com/view/20261211n30200
 - '김해준♥' 김승혜, 출산 3달 만에 안타까운 소식 전했다…"최근에 단유, ... (기사 1건) https://news.nate.com/view/20261211n25684
-- '수색대 자원' 김수현, 북한 지뢰 폭발로 다친 장병들에 3억 기부 (기사 3건) https://news.nate.com/view/20261211n15128
 - "제시 맞아?" 6개월 만에 SNS 복귀했는데…달라진 눈매에 시선 집중 (기사 1건) https://news.nate.com/view/20261211n03147
 - "비는 결혼해서 애 둘인데 나는 뭘 하고 있지"…성시경, 마흔여덟에 털어... (기사 1건) https://news.nate.com/view/20261211n29434
 - '故서희원 사별' 구준엽, 근황 공개됐다…14kg 빠지더니 눈물만 '강원래... (기사 1건) https://news.nate.com/view/20261211n18344
-- 기안84, 달리다 말고 택시 잡았다…"내가 왜 뛰지" 런태기 고백[나혼산] (기사 2건) https://news.nate.com/view/20261211n31296
-- "중식여신은 개뿔" 윤남노, 박은영 연락처 저장명 공개…현실 남매 케미 (기사 1건) https://news.nate.com/view/20261211n25225
 - 허니제이♥정담, 딸까지 힙함이 남달라…가족 여행이 패션 화보 그 자체 [... (기사 1건) https://news.nate.com/view/20261211n19147
-- "술집 출신" 차희연, '모친상' 34기 영숙 향한 유흥업소 발언에 비난 폭발 (기사 1건) https://news.nate.com/view/20261211n11036
 - 정시아 '183cm 농구선수' 子 준우 "24살에 결혼하고파…이상형은 엄... (기사 1건) https://news.nate.com/view/20261211n29651
-- 주진모♥민혜연, 2세 성별 아들이었다…"벌써 콧대 있어, 두상 잘생겼다" (... (기사 1건) https://news.nate.com/view/20261211n29340
+- 혜리, 시상식 자세 논란에 사과…"어깨 목 안 좋아, 내 잘못" (기사 2건) https://news.nate.com/view/20261211n04576
+- 송혜교·공유, 호칭은 '늙은이'…"연예인 보는 느낌에서 동네 바보 오빠... (기사 1건) https://news.nate.com/view/20261211n30127
+- 에스파 윈터, 팔 타투 지웠나…사라진 강아지 타투 (기사 1건) https://news.nate.com/view/20261211n23855
+- "나는 이걸 입어버려" 권성준, 이순채 다음은 산타 카리나?…직접 패러디 ... (기사 1건) https://news.nate.com/view/20261211n30692
+- 고현정, 더 앙상해진 종아리…"너무 말랐다" 걱정 (기사 1건) https://news.nate.com/view/20261211n31138
 
 ## 최근 연예 기사
+- 김우빈 "이광수와 연기는 처음…섬세하고 현명한 사람" [RE:TV] (뉴스1) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lNHlGUlpoWGhFNVZJRzZlelV1eWVjU0VrdklxUHVpX042WE4zR1ktT1Z1bFFZQWczVGpqMnVhd0NPb2RrVnF5c2hkd1JwbWp1UGJiY1hVeHdaXzBYTGwwdA?oc=5
+- [AI드라마의 역습③] 재벌·복수·회귀, 1분 드라마에 빠진 사람들 (케이트렌디뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE9HeGlLM2tzOEFITlVVOXVRSER5YnRvVF9HS3JIa0VrRU5HU0pOQ1ZycUliaE9LaG9HckhsSWQtZEEwUXUxSWtVLUR0MWpvYUppU0UxQWJPdl9oQVU5WEFHMXlNZ21LX1N5MnFMSnVmdw?oc=5
+- [단독] ‘관상’·‘더킹’ 한재림 감독, 웹툰 ‘현혹’ 드라마로 만든다 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE44UmNId2VWZmZDWGs2MXFyZDlLMWljOTN4VmxBY2VlakdoRGJFLXVaVi03RGF2bmszaERKcW5GQUVNNkNDUDB1bDN1cTAya2VhTjd3NA?oc=5
 - 연예병사 세븐·상추, 복무 논란…안마시술소 실태 ‘충격’ (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBETmN6OXhzOWJSdWJsdk1iU1lIQWQ2aWNuUEdaQjF5REJ0dXZxUWdZQl9ZTlhCYmxrTktRZkh4TXllcUplQ21DeEI5NzA3QW9HT01ndw?oc=5
-- Hearts2Heartsコミュニティの投稿 - 하투하 열애설... 어떡해 신인인데 벌써 열애설이 뜬다고? (Weverse) https://news.google.com/rss/articles/CBMiakFVX3lxTE5ad0V2YXQ0Tk1Zbl92WnZEcmVWbTJ4RkRQSU5pT2NmYUhWbHRmbHV5b3FTYm9YcDZmNjNHMy1XYnBqVzY2TElOSUxlZVd5ZExpQllzNkpkWXJ1ZG9rbVQ4V08tbU5oMFFCS1E?oc=5
 - 굿파트너2 : 장나라, 의뢰인과 상간남의 육탄전 틈타 김혜윤에게 증거 채집 지시! (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcFI5eEVvT2Nhd3pvWFFuYi10VGdzeHhZQlBGUVE2QldIekV3ZEtUSTdXQm1JZ2RKbExWUTFKWVpFbGRQSmZWN3I0ZEZOOHpfclNmQ1RlN0g1UzlXcDJCczY2NzFZejFLMFBDYTg0MGdKbXRRR19NbU1hWUVhTTNJcnBTUGJ6M1NE?oc=5
 - [8회 예고] “자격 없는 부모들 실격시키는 법” 장나라, 부모 책임 저버린 ‘상간자’에게 날 선 일침♨ (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUFdnVUNYUURYTFFTWlVsaVFqcFlRX3ZlQWNWbWQwZXZDOWcxeThBN0RscGdEOUtXUExpU1Z0d3Q1d2RHX3U0R1N1a09CM0I4anJqSWx4SVhVS0NZWF8ybUJWTmM0cmItRkZobzNmbkVnckJUR29Oc3RTNGlSenhmaGFHZi1pc29q?oc=5
 - 이정민 아나, ‘소중한 인연 만나 결혼해요’ (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE93Ul9tZE5xQ3FjVzlpV3VaUWMwU3ZLZTRzUENQR3g4RjlDbElZRnlWV25vMkFwUy1QVS1aZlY1eXFfdWxuQ3VCWGtYLVo3RzdEckZfQw?oc=5
@@ -50,6 +52,4 @@
 - ‘엄마가 미쳤어요’ 53회 전국 11.9%·수도권 10.4%, 닐슨코리아 자체 최고 경신 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE04MW42dUxhbE1vc2JNZ2tCM3Zrc3p2N0Fka1ZqWTg4RnBVY3MtNktUbWRPTEJkN1hPdFRncXFQbXBQX0VzUkpWenFsdV8tSWl6N1d2LVh3?oc=5
 - 황보라 "하정우♥차정원 12월 결혼, 난 알고 있었다" (전현무계획4) (www.xportsnews.com) https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4YkJDaU5nRVgtVTBYaGtWNDRzMmRGaUVhWFgzQ1E0SURGWTQ1SzBScXdiNzZuVGpmOGdLQkZNa01BVkdtM2laUzhpYzBvYUZiOFFhNQ?oc=5
 - 이은성 결혼 소감 "직접 만나게 될 줄은 정말 몰랐는데…" (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KdzRGeFNyVG1OWVdCdERYV09zU0Q3SlBJNVl0TmVWVFNQaVRtTVlhVjlVR0VsOU9kOUstSW9yZF9hRjE5ZFpndnVXV2hFTjNHMENhYg?oc=5
-- 사이버펑크 2077 트라우마 팀: 의상 획득법과 트라우마 드라마 미니게임 공략 및 설정 정리 (games.gg) https://news.google.com/rss/articles/CBMikwNBVV95cUxQdkZuaVl6SDF4WGhMT2ctelhCdGJkUDZVTkZQRXA2WFVaOWplOThYcGczNVAxSXYwcWNmREZGakVjcWtTeXBIdlM4SDRqV2JzUmczLVJ2NTUtSFBxclU5UElRZXJUTlZ3XzhScURhRzFIOGxaUHNYYjlmbHZ0Z1lzZHN4WkRoWmZ3TWhDeHdHRDZpZWJkWjM3WmltcTVMRVYzcTB3Qk5jQmljUEFUVTVPWWJ6T1NQOXdwcFNlVmgtbmUyZF9ZdmxzcWRXbHFQeE5UQkNoYl83WkdobVk1MlN5ckhlblZTV1JybHBsVk4xQ241WVNpTGpEQm50aXZfVVBlWjRGckFKVTdQSHQ1REN5b25FSGpTcWF6OGYwQ2RuZDJmOUVJUFhQclFua1p2ekc0bkR2TkNEc1pSeWc4cjA4TzFrb2JsTUI0LU4yenpkVi10cWkyQzNNUzBWRVlsbVduNVNsTURBYU9fbDlrY1N6RmtPRTZHdDlQdnd0dlJXZ1lmTUJocEhWV2ZMSnZxM2FjZ1ZN?oc=5
-- 허찬미 '가버린 사랑' 선곡해 애절한 무대...처절한 보이스에 감탄 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5feVNaOG9McDNfaTlUdTBJWXU0WlliNDlhZ2xkSnFsNmszdWk3NTgwbVVhOEhCOHI3M2N3Y2RON09TdlBIYzZYd3F1T3cybndzV0dNcGdDREFZYVRHM2phR3JFOHdxQQ?oc=5
-- ‘나혼산’ 이주승 母, 피부 시술부터 음악까지…전현무와 내적 친밀감 UP (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ncHA3R180YWE2a21qbUpwU19xV1FtS2djSEEwWjlaMk1KRUZNczIzMDBjSmlTRk9OdmNUNjJvQ3BwTWxERzJTZkRqOXVocVVCUUhzdXgxS0ZnWTE2eng4cw?oc=5
+- [단독]김래원, SBS 드라마 ‘소방서 옆 경찰서’ 주인공 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE96cXhmaVFGRmZRZHFZWldEXzBpSHdUWm84M3FMXzBhVTdZMlRhMXFqX2w0bWh4UE5JZUljVm1DMUxaWlFYWFVEY2JrVjd1YmIwNFVkRA?oc=5

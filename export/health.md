@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-12 04:10 (한국 시간)
+갱신: 2026-12-12 05:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 56건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
@@ -18,6 +18,9 @@
 - **우유** (식품·제철, 기사 4건) · 많이 다룬 방향: 먹는 법
 
 ## 최근 24시간 건강 소식
+- 땅콩버터 vs 아몬드버터, 뭐가 더 좋을까? “비타민·칼슘은 아몬드, 엽... (hani.co.kr) https://www.hani.co.kr/arti/international/international_general/1291690.html
+- 국대 경기력 치트키, ‘치아’ [건강한겨레] (hani.co.kr) https://www.hani.co.kr/arti/hanihealth/medical/1291691.html
+- '20kg 감량' 소유가 운동할 때 절대 안 마시는 음료…"이것만 바꿔도 효... (fnnews.com) https://www.fnnews.com/news/202612111924298717
 - “집에서 근육 키우는 6가지 방법”…김병곤 박사의 운동 처방 (nongmin.com) https://www.nongmin.com/article/20261210500394
 - 열흘째 콧물 훌쩍 김대리, 감기 약 안 먹냐 구박했는데…이럴수가! [김효... (dailian.co.kr) https://www.dailian.co.kr/news/view/1725612/?sc=Naver
 - “살찐 것도 아닌데 배만 볼록”… 건강 에 좋다고 챙겨 먹은 ‘이것’ 때... (sedaily.com) https://www.sedaily.com/article/20125865?ref=naver
@@ -45,6 +48,3 @@
 - 60대엔 '근육'과 '사람' 챙겨야… 건강하게 나이 드는 비결은? [60+더 건... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71325
 - 국립암센터, 아시아 6개국 암생존자 국제심포지엄 개최 (medigatenews.com) https://www.medigatenews.com/news/3461328218
 - 독감 입원 환자 7년 만에 최다…고령층은 사망자 늘었다 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008889390&plink=ORI&cooper=NAVER
-- [메디컬 인사이트 166회] '협심증'의 증상과 최신 치료법 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612112040016810
-- 체중감량 후 얼굴 변화…볼륨 채우는 것만이 능사 아냐 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=102816
-- '스타틴' 부작용, 어디까지 확인됐나… 66개 항목 분석해보니 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71229

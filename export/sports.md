@@ -1,16 +1,16 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-12 04:10 (한국 시간)
+갱신: 2026-12-12 05:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **안세영** (기타 종목, 기사 159건) · 많이 다룬 방향: 경기 결과
+- **안세영** (기타 종목, 기사 161건) · 많이 다룬 방향: 경기 결과
 - **K리그** (축구, 기사 63건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
+- **손흥민** (축구, 기사 63건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
 - **구자욱** (야구, 기사 61건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
-- **손흥민** (축구, 기사 61건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **이강인** (축구, 기사 39건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
+- **이강인** (축구, 기사 40건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
 - **김민재** (축구, 기사 27건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
 - **KBO** (야구, 기사 14건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
-- **KLPGA** (골프, 기사 13건) · 많이 다룬 방향: 경기 결과
+- **KLPGA** (골프, 기사 14건) · 많이 다룬 방향: 경기 결과
+- **쇼트트랙** (기타 종목, 기사 14건) · 많이 다룬 방향: 부상, 대표팀
 - **김도영** (야구, 기사 13건)
-- **쇼트트랙** (기타 종목, 기사 13건) · 많이 다룬 방향: 부상, 대표팀
 - **V리그** (배구, 기사 9건)
 - **이정현** (농구, 기사 9건) · 많이 다룬 방향: 부상, 대표팀
 - **T1** (기타 종목, 기사 7건)
@@ -19,9 +19,9 @@
 
 ## 지금 스포츠 이슈
 1. **안세영** (언론사 57곳)
+   - ‘시즌 12승 신기록 불발’ 눈물 쏟은 안세영 , 하지만 좌절은 없다…“... http://www.osen.co.kr/article/G1112922348
+   - "15점제에선 왕즈이가 올림픽 金메달!… 안세영 공격이 안 돼"→2-0 완승... https://www.xportsnews.com/article/2228312
    - "믿을 수 있겠는가" 안세영 탈락에 전 세계가 놀랐다! BWF도 佛·中·日·... https://www.spotvnews.co.kr/news/articleView.html?idxno=1024866
-   - '175주 세계 1위' 안세영의 충격 탈락…야마구치-천위페이 맞대결서도 ... https://www.xportsnews.com/article/2228201
-   - 안세영 이 졌다… 57연승 마감 https://www.donga.com/news/Sports/article/all/20261212/135187306/2
 2. **충남아산** (언론사 26곳)
    - 변성환 전 수원 삼성 감독, 충남아산 사령탑으로 새출발…'눈물의 이별... https://www.xportsnews.com/article/2228256
    - 변성환 前 수원 삼성 감독, 충남아산 감독에 취임…“공격적인 축구로 ... https://sports.donga.com/sports/article/all/20261211/135187066/1
@@ -31,19 +31,36 @@
    - '308억' 구자욱 떠나보내고도 ‘300홈런’ 김재환 아닌 통산 6승 투수 지... http://www.osen.co.kr/article/G1112922296
    - 삼성, 구자욱 보상 선수로 좌완 투수 박시후 지명 http://www.yonhapnewstv.co.kr/news/MYH20261211212616NRu
 4. **흥국생명** (언론사 16곳)
+   - [핌in인천] '달라진 표승주' 흥국생명 요시하라 감독 "스스로 잘 컨트롤... https://www.newspim.com/news/view/20261211001097
    - 흥국생명, 외인듀오 41점 맹폭... 2위팀 도로공사에 접전 속 승리 https://www.stnsports.co.kr/news/articleView.html?idxno=326585
    - [ V리그 ] '킨델란·자스티스 41점' 흥국생명, 도로공사에 '진땀' 풀세트勝 https://swtvnews.com/news/newsview.php?ncode=1065622037933763
-   - “천국과 지옥을 오갔다” 대역전패 위기 가까스로 벗어난 흥국생명 [M... https://www.mk.co.kr/article/12232382
 5. **현대캐피탈** (언론사 14곳)
    - 현대캐피탈, 허수봉 20득점 활약 속 3연승 가도 https://www.stnsports.co.kr/news/articleView.html?idxno=326584
    - '허수봉 클러치 맹폭·블로킹 12-4 압도' 현대캐피탈, KB손보 꺾고 3연승... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436611
    - 현대캐피탈, KB손해보험 꺾고 3연승-흥국생명은 도로공사 제압 https://www.mediafine.co.kr/news/articleView.html?idxno=96790
-6. **복귀** (언론사 14곳)
+6. **복귀** (언론사 15곳)
+   - '한국전 1홈런 3타점' 1194억 日 좌타자, '먹튀' 못 피하고 일본 복귀? "... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553778669
    - ‘6경기 만의 복귀’ 황택의, KB손보엔 ‘천군만마’ https://www.munhwa.com/article/11638156?ref=naver
    - ‘부상 복귀’ 톨렌티노·안영준 맹활약…SK, KCC 꺾고 단독 3위 도약 https://isplus.com/article/view/isp202612110137
-   - '톨렌티노 21점·안영준 부상 복귀 맹활약' 서울 SK, 부산 KCC 꺾고 단독... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436607
 
 ## 최근 24시간 스포츠 소식
+- 양의지-강민호 ‘양강 체제’ 무너졌는데…박동원 LG 잔류, 삼성-두산의... (osen.co.kr) http://www.osen.co.kr/article/G1112922394
+- ‘시즌 12승 신기록 불발’ 눈물 쏟은 안세영 , 하지만 좌절은 없다…“... (osen.co.kr) http://www.osen.co.kr/article/G1112922348
+- "경기 중 생리혈 터져" 돌발 사고 접한 어머니 "주체할 수 없이 눈물 흘... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553778729
+- '월드컵 16강' 벤투의 '빌드업 축구', 전북에서도 통할까 (news1.kr) https://www.news1.kr/sports/soccer/6384507
+- 손흥민과 울고 웃었던 요리스, 20년 선수생활 마침표 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261212050737cFw
+- [핌in인천] '달라진 표승주' 흥국생명 요시하라 감독 "스스로 잘 컨트롤... (newspim.com) https://www.newspim.com/news/view/20261211001097
+- '한국전 1홈런 3타점' 1194억 日 좌타자, '먹튀' 못 피하고 일본 복귀? "... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553778669
+- [핌in인천] '또 침묵한 강소휘' 도로공사 김영래 감독 "감정 조절할 줄 ... (newspim.com) https://www.newspim.com/news/view/20261211001095
+- "15점제에선 왕즈이가 올림픽 金메달!… 안세영 공격이 안 돼"→2-0 완승... (xportsnews.com) https://www.xportsnews.com/article/2228312
+- FIFA 초대형 스캔들 터졌다! '트럼프에 평화상' 인판티노, 백악관 지시 ... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024869
+- 창단 첫 승격까지 단 한 걸음! 서울 이랜드, 광주 원정서 운명의 한판…... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102160
+- '고작 2억' 삼성은 어떻게 이 투수 다시 데려왔나…美 분석 떴다 "이닝당... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121122225929691
+- 휴온스엔, 광고 모델로 KLPGA 최예림 프로 선정 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=154942
+- '원조' 전이경·'압도' 진선유·'롱런' 최민정... 쇼트트랙 여왕 중의 여... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121018570002477?did=NA
+- [오피셜] 전격 '공식발표'…' 손흥민 킬러+1등 사냥꾼' 에메리 감독, EPL ... (xportsnews.com) https://www.xportsnews.com/article/2228311
+- "무서워요, 잘 쳐요" 180승 리빙 레전드도 '덜덜'→이제 같은 팀이다!…... (xportsnews.com) https://www.xportsnews.com/article/2228112
+- 이강인 절친에 일본어로 "아리가또" 인사까지…사령탑도 감동했다, 설움... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102159
 - 팬도 울고 선수도 운 308억의 선택… 프로야구 에 '절대'란 없다 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60638
 - '맨유 이적' 현실화 초대박! 강등 위기 속 구원자… 손흥민 과 함께한 '유... (sportschosun.com) https://www.sportschosun.com/football/2026-12-11/202612110100070580005459
 - '치마가 올라가도 유니폼 마음에 들어' 묵살하더니…또 선수들 반발 속... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024859
@@ -57,20 +74,3 @@
 - "이적료? 1억 유로 내놔!"…노르웨이 MF 대체 누구길래? 아스널 제대로... (xportsnews.com) https://www.xportsnews.com/article/2228270
 - '진짜 큰일났다' 김민재 의 바이에른 뮌헨 스쿼드 어떻게 꾸리나...올리세... (goal.com) https://www.goal.com/kr/뉴스/a/blt5264c4c43a8fc673
 - ‘2치킨’ 디플러스 기아, PMGC 첫날 선두… PGC는 지케이 4위 (kmib.co.kr) https://www.kmib.co.kr/article/20261212500020
-- "술집 여자 같다, 노출병 걸렸나?" 댓글 폭력 시달리던 '173cm' 비치발리... (xportsnews.com) https://www.xportsnews.com/article/2228301
-- [오피셜] AT마드리드 '충격' 공식발표, 이강인 어깨 더욱 무거워졌다...... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1734444
-- 이강인 아틀레티코 초비상! 레알 마드리드 더 강력해진다..."'십자인대 ... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700507
-- [오피셜] 터질 것이 터졌다! '5골 먹은' 김민재 , 이런 시련까지…'머리... (xportsnews.com) https://www.xportsnews.com/article/2228308
-- 3전4기 첫 승격 도전 이랜드, 오늘 운명의 일전 (donga.com) https://www.donga.com/news/Sports/article/all/20261211/135187309/2
-- 주장 자청한 최정 “문학구장 마지막 시즌, 우승으로 장식” (donga.com) https://www.donga.com/news/Sports/article/all/20261212/135187311/2
-- 안세영 이 졌다… 57연승 마감 (donga.com) https://www.donga.com/news/Sports/article/all/20261212/135187306/2
-- '충격 예선 탈락' 경악! '세계 최강자' 안세영 이 무너졌다, 또 중국 선수... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121119393616408
-- 깜짝 공식발표! ' 손흥민 대놓고 밀어 주기' 부활 위해 제대로 칼 갈았다... (sportschosun.com) https://www.sportschosun.com/football/2026-12-11/202612110100070620005461
-- '와' 150억 내놨다! "월급 밀렸어?" 회장이 개인 재산 담보로 거액 조달... (xportsnews.com) https://www.xportsnews.com/article/2228162
-- '308억 사나이' 떠난 빈자리, 왜 외야수 아닌 투수였나…삼성 박시후 지... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-11/202612110100071650005526
-- '눈물 폭발' 안세영 "왕즈이가 너무 잘 했다…한순간 모든 게 무너져" (xportsnews.com) https://www.xportsnews.com/article/2228274
-- 아카이빙북 '미궁의 설계자', 출간 직후 알라딘 예술·대중문화 베스트... (abcn.kr) https://www.abcn.kr/news/articleView.html?idxno=95585
-- [오피셜]아틀레티코 마드리드 충격 '공식발표', 이강인 최악의 소식 나... (sportschosun.com) https://www.sportschosun.com/football/2026-12-12/202612120100071750005531
-- 제2의 손흥민 은 양민혁 아닌 윌리엄스 바넷이었다...데 제르비 "팬들과... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700506
-- [오피셜] 깜짝 '공식발표', 이강인 독박축구 또 터지나…7골 5AS 바에나 ... (xportsnews.com) https://www.xportsnews.com/article/2228307
-- 클럽 챔피언도 시도 대표도 보령으로... 셔틀콕 시즌 마지막 승부, 보령... (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326586

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T04:10:51.732029+09:00",
+ "updated": "2026-12-12T05:10:38.737144+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
@@ -58,7 +58,7 @@
   },
   {
    "name": "부동산 호재",
-   "count": 23,
+   "count": 22,
    "pinned": true,
    "items": [
     {
@@ -168,9 +168,15 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 27,
+   "count": 28,
    "pinned": true,
    "items": [
+    {
+     "title": "월급 쓰고 싶다던 딸, 매달 250만원씩 주식에 넣었더니…7년 뒤 6.6억",
+     "link": "https://www.segye.com/newsView/20261212500145?OutUrl=naver",
+     "t": "2026-12-12T05:02:00+09:00",
+     "by": "segye.com"
+    },
     {
      "title": "월급 보다 물가가 더 올랐다…미국 소비자 연말 생활비 부담 가중",
      "link": "https://www.koreadaily.com/article/20261211110341724",
@@ -212,18 +218,12 @@
      "link": "https://www.thebigdata.co.kr/view.php?ud=202612111602433309d0a8833aad_23",
      "t": "2026-12-11T21:38:00+09:00",
      "by": "thebigdata.co.kr"
-    },
-    {
-     "title": "통상임금 기준시간",
-     "link": "https://www.danbinews.com/news/articleView.html?idxno=34303",
-     "t": "2026-12-11T21:34:00+09:00",
-     "by": "danbinews.com"
     }
    ]
   },
   {
    "name": "60원 인하",
-   "count": 17,
+   "count": 16,
    "items": [
     {
      "title": "석유 최고가 반년만에 60원 인하, 휘발유 1724원-경유 1713원",
@@ -259,7 +259,7 @@
   },
   {
    "name": "석유",
-   "count": 25,
+   "count": 24,
    "items": [
     {
      "title": "석유 최고가 반년만에 60원 인하, 휘발유 1724원-경유 1713원",
@@ -295,7 +295,7 @@
   },
   {
    "name": "코스피",
-   "count": 21,
+   "count": 19,
    "items": [
     {
      "title": "[증시 UP&DOWN] '오천피' 위태 코스피 …'실적·로봇' 담고 '밸류 부담·약...",
@@ -366,42 +366,6 @@
    ]
   },
   {
-   "name": "한준호",
-   "count": 15,
-   "items": [
-    {
-     "title": "[사설] 대통령 지지율 최저, 탄핵과 한준호에 돌아선 민심",
-     "link": "https://www.joongang.co.kr/article/25486880",
-     "t": "2026-12-12T00:35:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "李 지지율 ‘취임 후 최저’ 35%… 曺 탄핵·한준호 겹악재",
-     "link": "https://www.kmib.co.kr/article/20261211500623",
-     "t": "2026-12-12T00:00:00+09:00",
-     "by": "kmib.co.kr"
-    },
-    {
-     "title": "[사설]李 지지율 ‘취임 후 최저’… 한준호 인사부터 바로잡아야",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261211/135187296/2",
-     "t": "2026-12-11T23:31:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "쏟아지는 한준호 풍자 \"설거지 알바=수중 세라믹 기술자\"",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04273846645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-11T23:15:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "[김민주의 민심읽기] 李 지지율 35% 최저…한준호 논란에 대법원장 탄핵...",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750604",
-     "t": "2026-12-11T22:40:00+09:00",
-     "by": "polinews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "예산",
    "count": 15,
    "items": [
@@ -434,6 +398,42 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779701",
      "t": "2026-12-11T19:42:00+09:00",
      "by": "gukjenews.com"
+    }
+   ]
+  },
+  {
+   "name": "한준호",
+   "count": 14,
+   "items": [
+    {
+     "title": "이 대통령 지지율 최저치...한준호에 대법원장 사태까지 부담 '가중'",
+     "link": "https://www.ytn.co.kr/_ln/0101_202612120434102445",
+     "t": "2026-12-12T04:34:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "[사설] 대통령 지지율 최저, 탄핵과 한준호에 돌아선 민심",
+     "link": "https://www.joongang.co.kr/article/25486880",
+     "t": "2026-12-12T00:35:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "李 지지율 ‘취임 후 최저’ 35%… 曺 탄핵·한준호 겹악재",
+     "link": "https://www.kmib.co.kr/article/20261211500623",
+     "t": "2026-12-12T00:00:00+09:00",
+     "by": "kmib.co.kr"
+    },
+    {
+     "title": "[사설]李 지지율 ‘취임 후 최저’… 한준호 인사부터 바로잡아야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261211/135187296/2",
+     "t": "2026-12-11T23:31:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "쏟아지는 한준호 풍자 \"설거지 알바=수중 세라믹 기술자\"",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04273846645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-11T23:15:00+09:00",
+     "by": "edaily.co.kr"
     }
    ]
   }

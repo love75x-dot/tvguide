@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-11T10:10:49.839672+09:00",
+ "updated": "2026-12-11T11:11:02.002740+09:00",
  "car": [
   {
    "name": "렉스턴 PHEV",
-   "count": 36,
+   "count": 21,
    "items": [
     {
      "title": "[현장] KGM '렉스턴 PHEV', 중국산 플랫폼 넘어 한국형 SUV로",
@@ -39,8 +39,26 @@
   },
   {
    "name": "전기차",
-   "count": 28,
+   "count": 27,
    "items": [
+    {
+     "title": "빈패스트, 11월까지 전기차 판매량 22만 대 돌파…월간으로는 두 자릿수...",
+     "link": "https://www.insidevina.com/news/articleView.html?idxno=44728",
+     "t": "2026-12-11T11:12:00+09:00",
+     "by": "insidevina.com"
+    },
+    {
+     "title": "전기차 배터리 화재 확산 막는다… TS, 조기 진압 기술 실증",
+     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733277",
+     "t": "2026-12-11T11:06:00+09:00",
+     "by": "the-biz.co.kr"
+    },
+    {
+     "title": "TS, 전기차 배터리 불나면 감지·경고·진압까지…실차로 검증",
+     "link": "https://www.electimes.com/news/articleView.html?idxno=375963",
+     "t": "2026-12-11T10:26:00+09:00",
+     "by": "electimes.com"
+    },
     {
      "title": "양평소방서, 전기차 화재 대응 2차 교육ㆍ훈련",
      "link": "http://fpn119.co.kr/260751",
@@ -52,24 +70,6 @@
      "link": "https://www.news1.kr/realestate/general/6383580",
      "t": "2026-12-11T09:50:00+09:00",
      "by": "news1.kr"
-    },
-    {
-     "title": "TS, 전기차 배터리 화재 감지·경고·진압 절차 시연",
-     "link": "https://www.bizwork.co.kr/news/articleView.html?idxno=421691",
-     "t": "2026-12-11T09:34:00+09:00",
-     "by": "bizwork.co.kr"
-    },
-    {
-     "title": "채비, 완속 충전사업 성장 '목표치 상회'…내년 전기차 보조금 대폭 확...",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=758768",
-     "t": "2026-12-11T08:50:00+09:00",
-     "by": "newsprime.co.kr"
-    },
-    {
-     "title": "전기차 베팅 흔들리고 중국서 밀리고…혼다·벤츠, 경영진 물갈이",
-     "link": "https://zdnet.co.kr/view/?no=20261211082613",
-     "t": "2026-12-11T08:34:00+09:00",
-     "by": "zdnet.co.kr"
     }
    ]
   },
@@ -110,11 +110,65 @@
    ]
   },
   {
-   "name": "현대차",
-   "count": 23,
+   "name": "수출",
+   "count": 26,
    "items": [
     {
+     "title": "12월 초순 수출 377억 달러, 전년 대비 83.4% 급증… 반도체 호조 속 역대...",
+     "link": "https://www.mtnews.net/news/articleView.html?idxno=26802",
+     "t": "2026-12-11T11:08:00+09:00",
+     "by": "mtnews.net"
+    },
+    {
+     "title": "[사설] 中 자동차 수출 1000만대…산업 생태계 혁신 서둘러야",
+     "link": "https://biz.heraldcorp.com/article/10966615?ref=naver",
+     "t": "2026-12-11T11:05:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "12월 초순 수출 377억달러 '역대 최대'…반도체 243.8% 급증하며 견인",
+     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89197",
+     "t": "2026-12-11T10:44:00+09:00",
+     "by": "pointe.co.kr"
+    },
+    {
+     "title": "[수출 잠정치] 12월 1~10일 수출 333억 달러…반도체가 절반 가까이 채웠...",
+     "link": "https://www.tokenpost.kr/news/economy/453226",
+     "t": "2026-12-11T10:42:00+09:00",
+     "by": "tokenpost.kr"
+    },
+    {
+     "title": "반도체 수출 244% 폭증…12월 초 수출 377억달러 '역대 최대'",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=156641",
+     "t": "2026-12-11T10:40:00+09:00",
+     "by": "ziksir.com"
+    }
+   ]
+  },
+  {
+   "name": "현대차",
+   "count": 22,
+   "items": [
+    {
+     "title": "정부·현대차, 미래차 전환 8.5조원 투입…2·3차 협력사까지 '상생'",
+     "link": "https://www.news1.kr/industry/sb-founded/6383441",
+     "t": "2026-12-11T11:00:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "수출 사상 최대 랠리에도 반도체 쏠림…현대차·기아·POSCO홀딩스 온도...",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513271",
+     "t": "2026-12-11T10:16:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
+    {
      "title": "美하원, 중국차 수입·판매·현지 생산 금지법 통과…현대차·기아 반사...",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602960",
+     "t": "2026-12-11T10:10:00+09:00",
+     "by": "autodaily.co.kr"
+    },
+    {
+     "title": "美 중국차 진입 차단 강화…현대차·기아 반사이익 기대, 부품 업계 는 부...",
      "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602960",
      "t": "2026-12-11T10:10:00+09:00",
      "by": "autodaily.co.kr"
@@ -124,96 +178,42 @@
      "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436579",
      "t": "2026-12-11T09:54:00+09:00",
      "by": "dailysportshankook.co.kr"
-    },
-    {
-     "title": "[세 번째 엔진, 정의선] 테슬라와 엔비디아가 사랑한 현대차 사장",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=40941",
-     "t": "2026-12-11T09:00:00+09:00",
-     "by": "globale.co.kr"
-    },
-    {
-     "title": "[R]현대차 손잡은 '안동 대마'..경국대에 연구실 개소",
-     "link": "http://andongmbc.co.kr/adboard/NewsView86197",
-     "t": "2026-12-10T22:04:00+09:00",
-     "by": "andongmbc.co.kr"
-    },
-    {
-     "title": "테슬라와 BYD 사이 현대차…",
-     "link": "https://www.mk.co.kr/article/12226115",
-     "t": "2026-12-10T21:01:00+09:00",
-     "by": "mk.co.kr"
     }
    ]
   },
   {
-   "name": "제네시스",
-   "count": 17,
+   "name": "로봇",
+   "count": 19,
    "items": [
     {
-     "title": "방패 그릴 사라졌다…제네시스 '더 뉴 G90' 디자인 공개",
-     "link": "https://biz.sbs.co.kr/article_hub/20000352137?division=NAVER",
-     "t": "2026-12-11T09:38:00+09:00",
-     "by": "biz.sbs.co.kr"
+     "title": "휴머노이드·사족보행 로봇이 시장 바꾼다…2027년 로봇 매출 71조 원",
+     "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411086",
+     "t": "2026-12-11T11:00:00+09:00",
+     "by": "epnc.co.kr"
     },
     {
-     "title": "제네시스, 5년 만에 G90 부분변경 디자인 공개 … 전면 그릴 없앴다",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003117",
-     "t": "2026-12-10T22:56:00+09:00",
-     "by": "it.chosun.com"
+     "title": "휴머노이드 ‘개발’서 ‘양산’으로…CES 2027서 로봇 패권 경쟁 막 오...",
+     "link": "https://www.sedaily.com/article/20125545?ref=naver",
+     "t": "2026-12-11T11:00:00+09:00",
+     "by": "sedaily.com"
     },
     {
-     "title": "[포토] 제네시스 G90, 5년 만에 부분변경",
-     "link": "https://www.hankyung.com/article/2026121027921",
-     "t": "2026-12-10T18:27:00+09:00",
-     "by": "hankyung.com"
+     "title": "[특징주] 하이젠알앤엠, 로봇 테마 매수세 유입에 급등…서보모터·액추...",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=306191",
+     "t": "2026-12-11T10:50:00+09:00",
+     "by": "widedaily.com"
     },
     {
-     "title": "G90, 그릴 없애고 더 길어졌다…제네시스 최상위급 ‘패밀리룩’ 완성",
-     "link": "https://www.donga.com/news/Economy/article/all/20261210/135177660/1",
-     "t": "2026-12-10T16:42:00+09:00",
-     "by": "donga.com"
+     "title": "인텔리빅스, 로봇ㆍ드론 AI 두뇌 공급 검토…엔비디아와 VSS 협업도 진행...",
+     "link": "https://www.etoday.co.kr/news/view/2659435",
+     "t": "2026-12-11T10:44:00+09:00",
+     "by": "etoday.co.kr"
     },
     {
-     "title": "‘방패형 그릴’ 없앤 제네시스 G90…5년 만에 얼굴 확 바꿨다",
-     "link": "https://www.ekn.kr/web/view.php?key=20261210020421454",
-     "t": "2026-12-10T14:18:00+09:00",
-     "by": "ekn.kr"
-    }
-   ]
-  },
-  {
-   "name": "자율주행",
-   "count": 15,
-   "items": [
-    {
-     "title": "국내 자율주행 기업 에이투지, 일본서 레벨4 무인차 사업 확대",
-     "link": "https://www.nocutnews.co.kr/news/6620414?utm_source=naver&utm_medium=article&utm_campaign=20261211094224",
-     "t": "2026-12-11T09:43:00+09:00",
-     "by": "nocutnews.co.kr"
-    },
-    {
-     "title": "비트센싱, 자율주행 용 이미징 레이다 기술로 신기술 인증 획득",
-     "link": "https://www.newspim.com/news/view/20261211000131",
-     "t": "2026-12-11T09:11:00+09:00",
-     "by": "newspim.com"
-    },
-    {
-     "title": "최정윤, 대구까지 테슬라 자율주행 도전…운전대 놓고 한 말이 \"할 일이...",
-     "link": "http://www.osen.co.kr/article/G1112922051",
-     "t": "2026-12-11T07:42:00+09:00",
-     "by": "osen.co.kr"
-    },
-    {
-     "title": "글로벌 자율주행 지형 재편…현대모비스·HL만도, 수주 확대 신호탄 쏘...",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513187",
-     "t": "2026-12-11T07:28:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "[리포트] 자율주행 이 바꿀 건설산업...한미글로벌, PM으로 새 시장 정조...",
-     "link": "http://www.paxetv.com/news/articleView.html?idxno=289165",
-     "t": "2026-12-11T07:04:00+09:00",
-     "by": "paxetv.com"
+     "title": "현대모비스 내년 영업이익 4조원 전망…전동화·로봇이 이끌까",
+     "link": "https://www.junggi.co.kr/news/articleView.html?idxno=38858",
+     "t": "2026-12-11T10:42:00+09:00",
+     "by": "junggi.co.kr"
     }
    ]
   }
@@ -221,8 +221,20 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 16,
+   "count": 18,
    "items": [
+    {
+     "title": "이란 여성에겐 금지됐던 ‘ 오토바이 ’… 47년만에 면허 발급받는다 [플...",
+     "link": "https://www.khan.co.kr/article/202612111030001",
+     "t": "2026-12-11T10:30:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "멕시코 오토바이 시장의 성장, 다양해지는 제품과 변화하는 안전 기준",
+     "link": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=180&CONTENTS_NO=1&bbsGbn=243&bbsSn=243&pNttSn=245667",
+     "t": "2026-12-11T10:21:00+09:00",
+     "by": "dream.kotra.or.kr"
+    },
     {
      "title": "안산서 신호위반 택시, 교차로서 오토바이 충돌…10대 중상·건물 돌진",
      "link": "https://www.kyeonggi.com/article/20261211580028",
@@ -240,25 +252,25 @@
      "link": "https://www.news1.kr/local/gyeonggi/6383414",
      "t": "2026-12-11T08:34:00+09:00",
      "by": "news1.kr"
-    },
-    {
-     "title": "LA서 심야 오토바이 사고…나무에 기대 선 채 발견",
-     "link": "https://www.koreadaily.com/article/20261210150209691",
-     "t": "2026-12-11T08:04:00+09:00",
-     "by": "koreadaily.com"
-    },
-    {
-     "title": "배달 오토바이 출입 막은 강남 아파트…배달기사 따라가 보니",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736039&ref=A",
-     "t": "2026-12-11T06:44:00+09:00",
-     "by": "kbs.co.kr"
     }
    ]
   },
   {
    "name": "라이더",
-   "count": 12,
+   "count": 14,
    "items": [
+    {
+     "title": "'추위 녹이고 안전 챙기고'…배민, 라이더 위해 '온기충전 커피트럭' 운...",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=581604&class=17&grp=",
+     "t": "2026-12-11T10:47:00+09:00",
+     "by": "joseilbo.com"
+    },
+    {
+     "title": "빗길 배수구 막힌 낙엽 치운 배달 라이더…전주시, 주인공 찾기 나서",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261211010004637",
+     "t": "2026-12-11T10:16:00+09:00",
+     "by": "asiatoday.co.kr"
+    },
     {
      "title": "추위 속 달리는 라이더에 따뜻한 한 잔…배민 커피트럭 운영",
      "link": "https://www.etnews.com/20261211000013",
@@ -276,18 +288,6 @@
      "link": "https://www.ytn.co.kr/_ln/0103_202612110828366989",
      "t": "2026-12-11T08:28:00+09:00",
      "by": "ytn.co.kr"
-    },
-    {
-     "title": "한국교통안전공단, '라이더 도로안전 시민점검단' 시상…위험요인 9,653...",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=731547",
-     "t": "2026-12-11T02:38:00+09:00",
-     "by": "cstimes.com"
-    },
-    {
-     "title": "폭우 속 배수구 뚫은 '라이더'···선행 화제",
-     "link": "https://jtv.co.kr/news/article.php?id=72579",
-     "t": "2026-12-10T21:30:00+09:00",
-     "by": "jtv.co.kr"
     }
    ]
   }

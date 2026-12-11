@@ -1,10 +1,94 @@
 {
- "updated": "2026-12-11T10:10:49.839672+09:00",
+ "updated": "2026-12-11T11:11:02.002740+09:00",
  "all": [
   {
-   "name": "클로드 듀엣",
+   "name": "개인정보 유출",
    "count": 20,
    "items": [
+    {
+     "title": "예탁결제원 ‘증권대행 홈페이지’ 해킹 으로 주주 63명 개인정보 유출",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736422&ref=A",
+     "t": "2026-12-11T11:11:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "예탁결제원, 주주 63명 개인정보 유출 …이름·주소 등",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261211110930kZ5",
+     "t": "2026-12-11T11:10:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "예탁원 해킹 으로 주주 63명 주소 등 개인정보 유출",
+     "link": "https://biz.sbs.co.kr/article_hub/20000352168?division=NAVER",
+     "t": "2026-12-11T10:58:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
+    {
+     "title": "예탁원, 홈페이지 해킹 에 주주 63명 개인정보 유출 …내주 초 운영 재개",
+     "link": "https://www.viva100.com/article/20261211500255",
+     "t": "2026-12-11T10:54:00+09:00",
+     "by": "viva100.com"
+    },
+    {
+     "title": "예탁결제원 “주주 63명 개인정보 유출 …금융거래 정보 는 해당 안돼”",
+     "link": "https://www.g-enews.com/view.php?ud=202612111038196640923c501012_1",
+     "t": "2026-12-11T10:48:00+09:00",
+     "by": "g-enews.com"
+    }
+   ]
+  },
+  {
+   "name": "네이버 페이",
+   "count": 18,
+   "items": [
+    {
+     "title": "스타벅스, 고객 접점 강화… 네이버 페이 QR 결제 도입",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945195",
+     "t": "2026-12-11T11:10:00+09:00",
+     "by": "sports.hankooki.com"
+    },
+    {
+     "title": "\"고객 편의 확대\"…스타벅스, 네이버 페이 QR 결제 도입",
+     "link": "https://www.dailian.co.kr/news/view/1726068/?sc=Naver",
+     "t": "2026-12-11T11:01:00+09:00",
+     "by": "dailian.co.kr"
+    },
+    {
+     "title": "스타벅스, 네이버 페이와 '더블 그린' 맞손…전 매장 Npay QR 결제 도입",
+     "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63716",
+     "t": "2026-12-11T10:44:00+09:00",
+     "by": "the-pr.co.kr"
+    },
+    {
+     "title": "스타벅스, 카카오 페이 '굿딜' 이어 네이버 페이 QR 결제 도입",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306294",
+     "t": "2026-12-11T10:38:00+09:00",
+     "by": "financialpost.co.kr"
+    },
+    {
+     "title": "[테크스냅] 네이버 페이, 스타벅스서 QR 결제…SK주유소 포인트 적립도",
+     "link": "https://www.yna.co.kr/view/AKR20261211061500017?input=1195m",
+     "t": "2026-12-11T10:31:00+09:00",
+     "by": "yna.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "클로드 듀엣",
+   "count": 16,
+   "items": [
+    {
+     "title": "앤트로픽, AI 에이전트 '클로드 듀엣' 한국 등 150개국 개시",
+     "link": "https://www.etnews.com/20261211000135",
+     "t": "2026-12-11T10:57:00+09:00",
+     "by": "etnews.com"
+    },
+    {
+     "title": "앤트로픽, 능동형 AI 에이전트 '클로드 듀엣' 정식 출시",
+     "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/11/2026121180052.html",
+     "t": "2026-12-11T10:44:00+09:00",
+     "by": "dizzotv.com"
+    },
     {
      "title": "'알아서 일한다'…앤트로픽, 업무용 AI '클로드 듀엣' 출시",
      "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110034&t=NN",
@@ -22,198 +106,114 @@
      "link": "https://www.livebiz.today/news/articleView.html?idxno=207498",
      "t": "2026-12-11T09:56:00+09:00",
      "by": "livebiz.today"
-    },
-    {
-     "title": "출근 전 보고서 초안까지 뚝딱…앤트로픽 AI비서 '클로드 듀엣' 韓 출시",
-     "link": "https://www.newsis.com/view/NISX20261211_0003904846",
-     "t": "2026-12-11T09:56:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "앤트로픽, AI 에이전트 '클로드 듀엣' 150개국 출시",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=731590",
-     "t": "2026-12-11T09:52:00+09:00",
-     "by": "cstimes.com"
-    }
-   ]
-  },
-  {
-   "name": "개인정보 유출",
-   "count": 13,
-   "items": [
-    {
-     "title": "숭실대, 클라우드 사업자 해킹 으로 31,718명 개인정보 유출 …추가 피해...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210161",
-     "t": "2026-12-11T09:58:00+09:00",
-     "by": "dailysecu.com"
-    },
-    {
-     "title": "코웨이, 해킹 으로 고객 7만8000명 개인정보 유출",
-     "link": "http://www.babytimes.co.kr/news/articleView.html?idxno=74985",
-     "t": "2026-12-11T09:48:00+09:00",
-     "by": "babytimes.co.kr"
-    },
-    {
-     "title": "싱가포르 창이공항 170만명 여권 정보 등 개인정보 유출",
-     "link": "https://www.news1.kr/world/asia-australia/6383563",
-     "t": "2026-12-11T09:44:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "롯데온 714만 명 개인정보 유출 …공동현관 비번·환불 계좌까지 노출 우...",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190066.html",
-     "t": "2026-12-11T08:18:00+09:00",
-     "by": "tvchosun.com"
-    },
-    {
-     "title": "롯데온도 해킹 …회원 714만명 개인정보 유출",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH202612110756122ge",
-     "t": "2026-12-11T07:57:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "엔키화이트햇 코스닥",
-   "count": 12,
-   "items": [
-    {
-     "title": "[특징주] 엔키화이트햇, 코스닥 상장 첫날 180%대 급등…\"정보보호 공시...",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364168",
-     "t": "2026-12-11T10:12:00+09:00",
-     "by": "biztribune.co.kr"
-    },
-    {
-     "title": "엔키화이트햇, 코스닥 입성...장 초반 공모가 3배 웃돌아",
-     "link": "https://www.techm.kr/news/articleView.html?idxno=158248",
-     "t": "2026-12-11T10:08:00+09:00",
-     "by": "techm.kr"
-    },
-    {
-     "title": "엔키화이트햇, 코스닥 상장 첫날 공모가 대비 197%↑…장중 5만원 돌파",
-     "link": "https://www.newspost.kr/news/articleView.html?idxno=228369",
-     "t": "2026-12-11T10:08:00+09:00",
-     "by": "newspost.kr"
-    },
-    {
-     "title": "엔키화이트햇, 코스닥 상장…AI 보안 사업 확대",
-     "link": "https://www.datanet.co.kr/news/articleView.html?idxno=301147",
-     "t": "2026-12-11T10:08:00+09:00",
-     "by": "datanet.co.kr"
-    },
-    {
-     "title": "엔키화이트햇, 코스닥 상장…AI 모의해킹 자동화·글로벌 시장 공략 본...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210162",
-     "t": "2026-12-11T10:04:00+09:00",
-     "by": "dailysecu.com"
-    }
-   ]
-  },
-  {
-   "name": "네이버 페이",
-   "count": 12,
-   "items": [
-    {
-     "title": "스타벅스, 네이버 페이 QR결제 도입…8000원 이상 결제 시 20% 적립",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612111012509998de3f0aa1be_7",
-     "t": "2026-12-11T10:14:00+09:00",
-     "by": "thepowernews.co.kr"
-    },
-    {
-     "title": "\"전국 매장에서 네이버 페이 쓴다\" 스타벅스, 매장 결제 수단 확대",
-     "link": "https://www.newsis.com/view/NISX20261211_0003904956",
-     "t": "2026-12-11T10:12:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "스타벅스 전 매장서 네이버 페이 결제…31일까지 20% 적립",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=758820",
-     "t": "2026-12-11T10:10:00+09:00",
-     "by": "newsprime.co.kr"
-    },
-    {
-     "title": "스타벅스· 네이버 페이 손잡고 '더블 그린 페스타'…N페이 QR 결제 전 매...",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69338",
-     "t": "2026-12-11T10:00:00+09:00",
-     "by": "newsroad.co.kr"
-    },
-    {
-     "title": "스타벅스, 네이버 페이 QR 결제 도입...연말 결제액 20% 포인트 적립",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=143766",
-     "t": "2026-12-11T09:56:00+09:00",
-     "by": "popcornnews.net"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 23,
+   "count": 28,
    "items": [
     {
-     "title": "엔키화이트햇, 코스닥 상장…AI 보안 사업 확대",
-     "link": "https://www.datanet.co.kr/news/articleView.html?idxno=301147",
-     "t": "2026-12-11T10:08:00+09:00",
-     "by": "datanet.co.kr"
+     "title": "삼성전자·SK하이닉스·LG전자, 보안 공동체 결속...소부장 협력사 지원및...",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95601",
+     "t": "2026-12-11T11:00:00+09:00",
+     "by": "seouleconews.com"
     },
     {
-     "title": "암호화폐 보안 기업 아메리칸포트리스, 비트코인에 양자 기술 무상 제안",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722064",
-     "t": "2026-12-11T09:58:00+09:00",
+     "title": "해외 공장 14곳 멈췄는데 공시는 '국내 본사'만…K제조업 보안 사각지대",
+     "link": "https://view.asiae.co.kr/article/2026121100095768528",
+     "t": "2026-12-11T11:00:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "AI 보안 재평가 바람에 인텔리빅스·휴네시온 폭등랠리… 수급 쏠림 어...",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513295",
+     "t": "2026-12-11T10:54:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
+    {
+     "title": "마이클 델 \"암호체계도 갈아탈 준비해야\"…AI·양자 시대 보안 해법 제시",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722096",
+     "t": "2026-12-11T10:52:00+09:00",
      "by": "digitaltoday.co.kr"
     },
     {
-     "title": "'AI 보안 새내기' 엔키화이트햇, 상장 첫날 180%대 급등[핫종목]",
-     "link": "https://www.news1.kr/finance/market-exr/6383602",
-     "t": "2026-12-11T09:52:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "AI 에이전트, 인간 대신 일하는 시대의 명암…빅테크 격돌 속 보안 비상",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=581589&class=78&grp=",
-     "t": "2026-12-11T09:47:00+09:00",
-     "by": "joseilbo.com"
-    },
-    {
-     "title": "​ [특징주] 엔키화이트햇, 코스닥 첫날 194% '급등'.. AI 보안 기대",
-     "link": "https://www.g-enews.com/view.php?ud=20261211093819615244093b5d4e_1",
-     "t": "2026-12-11T09:46:00+09:00",
-     "by": "g-enews.com"
+     "title": "AI 스페라, 2027년 병역지정업체 선정… AI 보안 전문인력 육성 기반 확대",
+     "link": "https://www.itbiznews.com/news/articleView.html?idxno=234487",
+     "t": "2026-12-11T10:50:00+09:00",
+     "by": "itbiznews.com"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 21,
+   "count": 27,
    "items": [
     {
-     "title": "NHN클라우드 해킹 여파 인크로스도 피해…SK텔레콤 '티딜' 고객 개인정보 ...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210163",
+     "title": "예탁결제원 ‘증권대행 홈페이지’ 해킹 으로 주주 63명 개인정보 유출",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736422&ref=A",
+     "t": "2026-12-11T11:11:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "미 사이버사령부 내부망 2곳 해킹",
+     "link": "https://zdnet.co.kr/view/?no=20261211105707",
+     "t": "2026-12-11T11:08:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "예탁결제원 해킹 으로 주주 63명 정보 유출 …\"금융거래 정보 는 제외\"",
+     "link": "https://www.sisajournal.com/news/articleView.html?idxno=397255",
+     "t": "2026-12-11T11:02:00+09:00",
+     "by": "sisajournal.com"
+    },
+    {
+     "title": "예탁원 해킹 으로 주주 63명 주소 등 개인정보 유출",
+     "link": "https://biz.sbs.co.kr/article_hub/20000352168?division=NAVER",
+     "t": "2026-12-11T10:58:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
+    {
+     "title": "\"中·北 해킹 공조? 증거 없어…같은 AI 쓴다고 협력 아냐\" [2026 간첩보고...",
+     "link": "https://www.sisajournal.com/news/articleView.html?idxno=397210",
+     "t": "2026-12-11T10:57:00+09:00",
+     "by": "sisajournal.com"
+    }
+   ]
+  },
+  {
+   "name": "엔키화이트햇 코스닥",
+   "count": 14,
+   "items": [
+    {
+     "title": "엔키화이트햇, 코스닥 입성… AI 보안 ·글로벌 시장 확대",
+     "link": "https://www.ddaily.co.kr/page/view/2026121110400431471",
+     "t": "2026-12-11T10:41:00+09:00",
+     "by": "ddaily.co.kr"
+    },
+    {
+     "title": "엔키화이트햇, 코스닥 성공 입성…\"AI 기반 보안 기술 혁신 가속화\"",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905084",
+     "t": "2026-12-11T10:35:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "엔키화이트햇, 코스닥 상장으로 AI 보안 사업 확대 추진",
+     "link": "https://www.newspim.com/news/view/20261211000337",
+     "t": "2026-12-11T10:32:00+09:00",
+     "by": "newspim.com"
+    },
+    {
+     "title": "AI 보안업체 뜬다⋯'엔키화이트햇', 코스닥 상장 첫날 180%대 급등",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602962",
+     "t": "2026-12-11T10:22:00+09:00",
+     "by": "autodaily.co.kr"
+    },
+    {
+     "title": "[특징주] 엔키화이트햇, 코스닥 상장 첫날 180%대 급등…\"정보보호 공시...",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364168",
      "t": "2026-12-11T10:12:00+09:00",
-     "by": "dailysecu.com"
-    },
-    {
-     "title": "숭실대, 클라우드 사업자 해킹 으로 31,718명 개인정보 유출 …추가 피해...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210161",
-     "t": "2026-12-11T09:58:00+09:00",
-     "by": "dailysecu.com"
-    },
-    {
-     "title": "코웨이, 해킹 으로 고객 7만8000명 개인정보 유출",
-     "link": "http://www.babytimes.co.kr/news/articleView.html?idxno=74985",
-     "t": "2026-12-11T09:48:00+09:00",
-     "by": "babytimes.co.kr"
-    },
-    {
-     "title": "'해킹 포비아' 공장 멈출라…현대차그룹 5사, 보안 투자 '4배'로",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093774",
-     "t": "2026-12-11T09:10:00+09:00",
-     "by": "shinailbo.co.kr"
-    },
-    {
-     "title": "온투업·전금업 해킹 47건…석 달 새 회사자금 60억 무단이체",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612110016",
-     "t": "2026-12-11T09:08:00+09:00",
-     "by": "sentv.co.kr"
+     "by": "biztribune.co.kr"
     }
    ]
   }

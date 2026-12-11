@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-11T10:08:00.057431+09:00",
+ "generated": "2026-12-11T11:07:53.921917+09:00",
  "channels": [
   {
    "id": "kbs1",
    "name": "KBS1",
    "ok": true,
-   "updated": "2026-12-11T10:08:00.057431+09:00",
+   "updated": "2026-12-11T11:07:53.921917+09:00",
    "programs": [
     {
      "start": "2026-12-11T05:00:00+09:00",
@@ -699,7 +699,7 @@
    "id": "kbs2",
    "name": "KBS2",
    "ok": true,
-   "updated": "2026-12-11T10:08:00.057431+09:00",
+   "updated": "2026-12-11T11:07:53.921917+09:00",
    "programs": [
     {
      "start": "2026-12-11T05:00:00+09:00",
@@ -1113,7 +1113,7 @@
    "id": "mbc",
    "name": "MBC",
    "ok": true,
-   "updated": "2026-12-11T10:08:00.057431+09:00",
+   "updated": "2026-12-11T11:07:53.921917+09:00",
    "programs": [
     {
      "start": "2026-12-11T05:00:00+09:00",
@@ -1190,7 +1190,7 @@
      "end": "2026-12-11T15:55:00+09:00",
      "title": "2시 뉴스 외전",
      "genre": null,
-     "type": "본"
+     "type": "생"
     },
     {
      "start": "2026-12-11T15:55:00+09:00",
@@ -2248,7 +2248,7 @@
    "id": "sbs",
    "name": "SBS",
    "ok": true,
-   "updated": "2026-12-11T10:08:00.057431+09:00",
+   "updated": "2026-12-11T11:07:53.921917+09:00",
    "programs": [
     {
      "start": "2026-12-11T05:00:00+09:00",
@@ -2413,8 +2413,15 @@
     },
     {
      "start": "2026-12-12T05:00:00+09:00",
-     "end": "2026-12-12T06:00:00+09:00",
+     "end": "2026-12-12T05:40:00+09:00",
      "title": "투데이",
+     "genre": null,
+     "type": null
+    },
+    {
+     "start": "2026-12-12T05:40:00+09:00",
+     "end": "2026-12-12T06:00:00+09:00",
+     "title": "생활의 달인 스페셜",
      "genre": null,
      "type": null
     },
@@ -3390,7 +3397,7 @@
    "id": "jtbc",
    "name": "JTBC",
    "ok": true,
-   "updated": "2026-12-11T10:08:00.057431+09:00",
+   "updated": "2026-12-11T11:07:53.921917+09:00",
    "programs": [
     {
      "start": "2026-12-11T01:20:00+09:00",
@@ -3832,7 +3839,7 @@
    "id": "tvchosun",
    "name": "TV조선",
    "ok": true,
-   "updated": "2026-12-11T10:08:00.057431+09:00",
+   "updated": "2026-12-11T11:07:53.921917+09:00",
    "programs": [
     {
      "start": "2026-12-11T00:00:00+09:00",
@@ -3914,7 +3921,7 @@
     {
      "start": "2026-12-11T10:20:00+09:00",
      "end": "2026-12-11T11:10:00+09:00",
-     "title": "[TV CHOSUN 건강다큐] 특별판(5회)",
+     "title": "[TV CHOSUN 건강다큐] 중년 다이어트 보고서(5회)",
      "genre": null,
      "type": "본"
     },
@@ -4351,7 +4358,7 @@
    "id": "channela",
    "name": "채널A",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='ichannela.com', port=443): Max retries exceeded with url: /com/cmm/schedule.do?selectedDate=20261211 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ichannela.com', port=443) at 0x704e869cfa10>, 'Connection to ichannela.com timed out. (connect timeout=20)'))",
+   "error": "HTTPSConnectionPool(host='ichannela.com', port=443): Max retries exceeded with url: /com/cmm/schedule.do?selectedDate=20261211 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ichannela.com', port=443) at 0x7d050e3578c0>, 'Connection to ichannela.com timed out. (connect timeout=20)'))",
    "updated": "2026-12-11T08:07:55.322095+09:00",
    "programs": [
     {
@@ -5494,7 +5501,7 @@
    "id": "mbn",
    "name": "MBN",
    "ok": true,
-   "updated": "2026-12-11T10:08:00.057431+09:00",
+   "updated": "2026-12-11T11:07:53.921917+09:00",
    "programs": [
     {
      "start": "2026-12-11T02:30:00+09:00",
@@ -5985,7 +5992,7 @@
    "id": "tvn",
    "name": "tvN",
    "ok": true,
-   "updated": "2026-12-11T10:08:00.057431+09:00",
+   "updated": "2026-12-11T11:07:53.921917+09:00",
    "programs": [
     {
      "start": "2026-12-08T05:55:00+09:00",
@@ -6791,7 +6798,7 @@
    "id": "ena",
    "name": "ENA",
    "ok": true,
-   "updated": "2026-12-11T10:08:00.057431+09:00",
+   "updated": "2026-12-11T11:07:53.921917+09:00",
    "programs": [
     {
      "start": "2026-12-11T00:06:00+09:00",

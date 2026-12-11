@@ -1,55 +1,55 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-11 10:10 (한국 시간)
+갱신: 2026-12-11 11:11 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
-- '솔로지옥4' 이시안, 랄랄 민폐에 결국 욕설 폭발 "XX 시끄럽네" (기사 1건) https://news.nate.com/view/20261210n38490
 - "프라하에서 단칸방 살이" 배우 김지수, 원룸 집 최초공개 [순간포착] (기사 2건) https://news.nate.com/view/20261210n39074
-- "첫만남에 관계 시도하려 덤벼" 남편 고백에 이동건 혼신의 실드 "인간... (기사 8건) https://news.nate.com/view/20261210n39018
-- 몸통은 XXS, 가슴은 G컵까지…장윤주, 46세 '무보정 핏'의 위엄 (기사 2건) https://news.nate.com/view/20261210n35312
+- "첫만남에 관계 시도하려 덤벼" 남편 고백에 이동건 혼신의 실드 "인간... (기사 9건) https://news.nate.com/view/20261210n39018
 - "거지같은 인생 재밌어졌냐?"…아이들 슈화, '겨드랑이 제모' 지적에 댓글... (기사 3건) https://news.nate.com/view/20261210n38255
 - '♥김우빈' 신민아, 실물 이런 느낌…초근접샷에 '구미호' 시절 소환 (기사 3건) https://news.nate.com/view/20261210n37626
-- 48년간 계좌이체-음식 배달 주문 안 해본 남편 충격, 서장훈 일침 "그냥 하... (기사 1건) https://news.nate.com/view/20261210n39486
-- '겨드랑이 말리나?'…혜리, 시상식서 때아닌 '소파관람' 논란 (기사 3건) https://news.nate.com/view/20261210n28166
-- 남자들 다 눈 감아…에스파 카리나, 난리날 만한 큐트 섹시 산타걸 (기사 3건) https://news.nate.com/view/20261210n19677
-- 혜리, 이젠 시상식 태도까지 논란…너무 편한 자세에 "예의 없다"vs"쉴 수... (기사 2건) https://news.nate.com/view/20261210n20792
+- '겨드랑이 말리나?'…혜리, 시상식서 때아닌 '소파관람' 논란 (기사 5건) https://news.nate.com/view/20261210n28166
 - [TD포토] 티파니 영 '미친 각선미' (기사 1건) https://news.nate.com/view/20261210n26598
 - "쌍커풀 재수술 9일 됐어요"…손담비, 쿨한 민낯 공개 (기사 1건) https://news.nate.com/view/20261210n21571
 - '활동 중단' 조세호, 공백기 심경 고백…"♥아내도 내 불안한 모습 걱정해" (기사 4건) https://news.nate.com/view/20261210n33506
-- '54세' 이윤석, 싹 벗겨진 충격의 탈모 실태…이경규도 깜짝 "가슴 찡해" (... (기사 4건) https://news.nate.com/view/20261210n35355
+- '54세' 이윤석, 싹 벗겨진 충격의 탈모 실태…이경규도 깜짝 "가슴 찡해" (... (기사 5건) https://news.nate.com/view/20261210n35355
 - '회계사' 34기 정숙 맞아? 몰라보게 예뻐졌네…"살 빼라고 해서 운동" (촌... (기사 1건) https://news.nate.com/view/20261210n23908
-- 장동민, 결혼 콘텐츠 시작한 양상국에 "그렇게 돈 빨아먹으려고 하면 누가 ... (기사 2건) https://news.nate.com/view/20261210n39431
 - 차승원, 가난했던 유년시절 떠올리며 울컥 "반지하에 이사만 13번 다녀"(편... (기사 4건) https://news.nate.com/view/20261210n38180
-- 14기 광수♥백합, 커플 탄생…작약 택한 7기 영식 반전에 MC들 '깜짝' ('... (기사 9건) https://news.nate.com/view/20261211n00309
-- '3336만 팔로워' 아이유, 인스타 피드 전격 삭제·팔로잉 '0'…정규 6... (기사 1건) https://news.nate.com/view/20261211n01039
+- 14기 광수♥백합, 커플 탄생…작약 택한 7기 영식 반전에 MC들 '깜짝' ('... (기사 10건) https://news.nate.com/view/20261211n00309
+- '3336만 팔로워' 아이유, 인스타 피드 전격 삭제·팔로잉 '0'…정규 6... (기사 4건) https://news.nate.com/view/20261211n01039
 - '최동석과 분쟁' 박지윤, 왼손 약지 반지에 크롭티 패션…분위기 확 바... (기사 1건) https://news.nate.com/view/20261211n02675
+- "굶어 죽진 않을 거야" 이혜영, 시스루 입고 30년 모은 명품백 공개…... (기사 1건) https://news.nate.com/view/20261211n02271
+- [TVis] "바지에 손 넣지마" 남편 지적 언급했더니 급발진…화해 시도도 ... (기사 1건) https://news.nate.com/view/20261210n39946
+- 아이유, 흔적도 없이 사라졌다…SNS 초기화에 팬들 멘붕, 무슨 일? (기사 2건) https://news.nate.com/view/20261211n02338
+- 2NE1 데뷔 시절 그대로네…산다라박, 공민지와 도쿄 카페서 포착 '최강 동... (기사 1건) https://news.nate.com/view/20261211n02840
+- 강민경, 허리는 한 줌인데 골반이…얼굴 가려도 눈을 못 떼겠네 (기사 1건) https://news.nate.com/view/20261211n00585
+- 이지아, 트랜스젠더 루머 언급 "그래서 과거 안 나온다고" (기사 1건) https://news.nate.com/view/20261211n02378
 
 ## 최근 연예 기사
-- 원스토어, 중국 숏드라마 189편 확보…글로벌 배급 확대 (데일리안) https://news.google.com/rss/articles/CBMigwJBVV95cUxNb0cwNk0taEpUclBhQ2d1dVNBS1pidmJXamJmV2ZYdm1xSl9WSG94SDdZcFBDbGZsdXNMeWhfeG9hSWFhTVB6VVdNSUNXV3hUaVc0cUs5NGc3bHAwS0ozU1Y1Qlo5SGlhU05LeHdkdE01aHBEWk5JQ2J2dzdmWkMxVTVFbDhQRW1NbWtVajNJallTdXVpTE0tVWlCdlBBbl95YlNnVWluMnEwSFBJT0dic01KY2RlaFpjRzBIbmtGUkJOb3Y3Zm55YTRoekdvLUdKRjRHYzkyMGFJbEFzb2ZmejJfWXluVGRURTJDc0l6anZfMUZ5VERxM1RTdGs1d0c2eEVv?oc=5
-- 배우 문짱: 드라마 '지붕 없는 집'에서 그녀가 연기한 뚜이 역은 기대 이상의 파급 효과를 가져왔다. (Vietnam.vn) https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMTF4djB1YjVWYnhJQ1FvNm9ZTFlMNGNxeE10SWZEMjd6cDl2N0gwOXhsanFzMDFiYUQ4VTNKR2ctTk1Md2gtTE5mcC1kTzNpZU1pc0ZSYW1LcGRIeTdtR2ttWEFReFlPNlBMbmd2c283X1Vpb1Y5aE0zU053anA0eWN0UVNEdzN6MWk1NkloMHFOWUhmNkVSM0pua1lwOTQ1bWItR2VoZVMwUQ?oc=5
-- 원스토어, 中 줘위안과 숏드라마 189편 한국·글로벌 배급 협력 (뉴스1) https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MMEtleHJGNlU3SmVoMUZRM0Y2TGpOS28yaEJGZ2dWblhEZVpLVEs1MDhVc0RoUHFVWDJLMFBDVFlFY0dtTHZfcUdNMEUyR2lGRzkwVUZRVmJMd1dlMnQ0cmlyd3ZQMlBC?oc=5
-- 최고 16.4% 찍었다…장나라 파워+지승현 '업보 청산' 서사, 오늘 반환점 향하는 韓 드라마 ('굿파트너2') (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WWk5TRm4tSmdPYkZsYktKZk9rSUVPbkV1VDE0RXZfbjBvOW43eWl4QlkxU0FRRHVHRGpHOU5EVzBNMzd4QWR2eWdDd0sxTW84SlltdDZrRUVoelFpb2UzZ193SQ?oc=5
-- 하정우♥차정원 결혼, 父김용건도 몰랐는데...'제수' 황보라는 알고 있었다 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxQOGdwT0hmcVFxcTN0Vl9RLWhWR0tma1RoWTQ1cFFzckJWVmVBaGw4cm5ORElKTnJhRUlDc1FPc0tlQVltenA4WU1pVFk5NUN5OFV2NHg5MFJfR3JJTVlLZkUtWk1EVEdEMWlNMnBteko4VXRiNEFLa204cDRwMkF6MEdCSWQ?oc=5
-- 원스토어, 중국 줘위안과 원드라마 콘텐츠 공급망 확대 (베타뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xSXVRV1VIUGtHanZYbXlRenpNMjNINndVc2xGcXY3V1pPbHR4RkN6aDVsZUlXNU5BMHR6N2RnSWZocDBxbGp0Rk1YODloSHBJbElRc1lwUkpMV0phMF9lN1ZXNzg?oc=5
-- 박은빈 6년 만의 사극 복귀·송강×김소현 재회…MBC, 2027년 드라마 라인업 공개 (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTFBPY2F4X2ttNGtaU0U2amlNNnFhY3FlV0lTLTJxRDBTNzdiLVZ4Xzk0UkNBVWxpLU9yZ21qN2UtSzBQR2ZOS2JnZ0xtS1Y3LTZ1dXhOOWZBdXNiMXlWSUVwbV9WVXoxTjJuM3pRZWpn?oc=5
-- 원스토어, ‘원드라마’ 콘텐츠 공급망 확대 ··· 中 줘위안과 숏드라마 협력 (데이터넷) https://news.google.com/rss/articles/CBMibEFVX3lxTE5mVzFZR1RRaFlMOGswSzIwZXNzQW84cnkwTkJndEpGdlFuYmF2emNMRFg3YldzNmJIMWgtMnBwb3NSWmhmYkE1LTMya09iRGVacW9YU0JjS0pFODlON2NsSnhLaGxQTi12cGl6OQ?oc=5
-- '신랑수업2' 김요한 연인 오연희 상견례 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE5qQW91WExrRE1RbzR0VUhFNGR4T1RIdkVwRjdKTTAzWi1CY3FkQ0cxczdHbVVEdi1kTkxhLS1ZNFZfYjl6LUxFSXRoaUVqa1d4QWtKTVcybkh5ZFN3UFBuQUpsS2dRelZ1LUNvc1BMdGh3QQ?oc=5
-- 김희선·고수 '더 와이프'→송강·김소현 '하얀 스캔들'까지…MBC, 2027 드라마 라인업 (Chosunbiz) https://news.google.com/rss/articles/CBMihAFBVV95cUxQODFGQ0w5NFBDemljYjE3dEFnN1BEcF9YWFpLMFZZa19ZMjlwazNOUTFuUkYzX3BCY2E2a3VBWTRSVWsxU1hHNklwcllDZTZjNElMZ0dvWGZDRzNmdHhRMzJ3elFiN3huRHBpRzRBeHhPUWxTdjFnSEhUM3lFY2Y4WlhVY2vSAZgBQVVfeXFMTXdydzBiVmdZNldScjg4d3BPMFhlaXlzaWdKRlI3U1NHY19uSVMzQlo4cExMZ2V1XzlYalR1NFpsM1FjYUU5ekNydFRUdloyRkZncF9nak9RWkJBc0V5dmlPWTR6Mi1MM1ZyeEpqa0VfWFh3M2VkMFdMS0dQY2pJc2tFaFA1SEJjU19TOUYzdnFBLWJqR0NPSGo?oc=5
-- 결혼정보회사 듀오, ‘2026년 이상적 배우자상’ 발표… 남녀 모두 일반 사무직 선호 (이로운넷) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mR3NyUHJST0FhNVp5TjY5X01nUmY3RmszT0RVSU1OcGhVQ25GX1BXclE3Umh1V0VVMWhSMWIxM1pqYjZHNndOeDdDYTJ0U1I0V1prU3cwUDlZTjJ1d3RVOHVCamFVZw?oc=5
-- 'AI 걸그룹' 에카 데뷔...첫 싱글 '사인' 발매 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE8xR3BsSExVWjBjWXU1WklSdkR2RmNZc0U1b0hWX2dQdEVWUWtDdFl3NzFqZUFlakJEbnAxWjlYZU1JcnRwNnJiYlVQSW1xaHAzc1FPVDhSRXpJMlRERUNxemtiTU80eTJQVGNBZ2hB?oc=5
-- 강남, 쿠팡플레이 ‘한일 무당전’ 특급 패널부터 ‘밴드왕’ 마스터까지! 한일 소재 예능 종횡무진! (아시아뉴스통신) https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GX2hGUlduVXd0bUZNcVdCMzVMNG5uUXhfYzRoR1JMQ3FlSlg0dUdxRDI1N2lYZjEyTUFaeVM1RDk4OUU5OVBwcEJoR2dfX2RZTmt2WExza2wxa1pr?oc=5
-- [단독]성리, 트롯뮤직어워즈 2026 수상 기대감 고조... 어떤상? (더퍼블릭) https://news.google.com/rss/articles/CBMia0FVX3lxTFBEdDR1TGk3MXFLVENER3RYUl9jMHBuMjFHTFg2bWdXOEtiNEZkVjQ1Ul9WeGdQZTA5TDVZOTVucDdiT01ZbEJLaklpekpIVk5OZUsyNEoweEVSLTNDSDNyMnU0UlJCUF80Q1pV0gFvQVVfeXFMT3BDZVg3cENVQURoZ0kxd3JhVFpCLS1wampJbE9tRXAxSlB0QjRTcGdrazZPOEZUaFZ6alZSTkRSY3ZUbUR4OHc3QThCQ1pOdDRGWmVGLTZIZnlyOUk1Zm1FTHZlM09vV3pxZnFtZ1lv?oc=5
-- 하정우♥차정원 결혼 발표까지 어떻게 참았나‥김용건 며느리 황보라 “미리 알았다” 비하인드 폭로 (전현무계획4) (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iMjZKNWtSZF9XcWFKX2Q0TlFGRGNsajBqUzNUTWRHclVwRks0bmtrY3NzQmQwaXNSQXlEN2d1ZFlrZ0RzVF9Fc25Va00xVkdqYTBoVDNuc3FnUUFsbUxNUVAzLW5XbU5q?oc=5
-- 황보라, 하정우 결혼 발표 전 알고 있었다 "정이랑도 함께 술자리"('전현무계획‘) (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE8zT25zc3ZwczVTZG1DNHRVLW40Yl9jZl9ObGd5V3F6RnhqcFFNb1JWSjNCWFZrVkktLVpNc1JnaU5ZVVFVb3ZPekNEMGpmT0lpbmdhV3ZYMnpsLUlDYm5jN1FmQXplUXVNc0laSlhKbGQ?oc=5
-- 혜리, '스타일 워즈' 종영 소감..."함께할 수 있어 무척 영광" (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE9JZkxoWEx5WUtac0MtMGpxUXo2ZmdkVU1oMHNxX2lyUDVQMnNCbmdoYVc4Z1J3RWlaeTZEcDF2Y19aMkR4NEpCR3B3LWQtVUN3LXJaUGotbVJJRUk1Tk9aell3VjY5dEZNdVpvSU5B?oc=5
-- '美 밀실 모임' 알린 타일러, 외압설 해명…"중단 아닌 채널 개편" > 연예뉴스 (SeattleN) https://news.google.com/rss/articles/CBMicEFVX3lxTE9jVE1oaXVyUVlnNzBvVEM5ampfTGF2SHZWZ2Z6cnZOTTNXTHpjTU9fWGhFSUduWXl2el96ZG16ZGh4YXNaQ3JEMUV6NGhaWTlXWElUcG83dnFXbklYY21WRUNNX1pkdTBacXRIN09SSzk?oc=5
-- 원스토어, 중국 줘위안과 숏드라마 배급 계약 체결 (연합뉴스) https://news.google.com/rss/articles/CBMiW0FVX3lxTE04ZWtOdnlBWVE5TXBlX3J3LTdvV1JKWUZLM0RhUkl5b2gydUV1eWdfRWFONTQzOUFVOW1oZFNpdWkxVVF5WGVwRUY1Z0hyeHE4NWZVOFpVYm1rZWfSAWBBVV95cUxQZjg4LVlLam9sem1Qd0tST2wxaVExck5XZW1ZRFpYWldyXzVHYWFRZ0J3eFE2TGk5emowR1JPRzBSX3BMR0lFMVVSclJ0ejFDVHdWSmRIQlBpbEFfME5hbno?oc=5
-- [넷플릭스] 노희경작가X송혜교X공유 '천천히 강렬하게' 파트1 공개 D-DAY (entersia.net) https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yVEhXMmJDcmRkMG1xSnJ3Skk0VHd4dEdkLV9aZVluOWZKUGlvZWozUFNxZW9wUU12MmtYOGg0NDM3V285YXNkLXE1U3NWRmZZbFJ3?oc=5
-- 예비신부 지예은도 청모했다…‘10살 많은’ 미혼자에 결혼 자랑 (앳스타일) https://news.google.com/rss/articles/CBMiakFVX3lxTE5ITjdJcTI2eWZURTNpV1RmM2JMbGFrN05Rd2VUaWNIQjhSMGg3N3hiQ0lhZUN0Y3hvQ3g1aGoyTXVEaXJxVDhxaFZOQWlocVVKVUpFV2lxYWFZVDJ2QUs2VmtYTlFOczZDWGfSAW5BVV95cUxNbGlnMU1nSC1IZmtBY2JIeG9JTjFqa3VhN3AwaGZERVI4MjE5MlgzZkdIY1V6TzZCQ2NPdEdNTGJwRVdhVGZRU1dJLUNUMWJoU0w1ZGptaFVPdjdfckxZMm1OLXFYaUpBcDRibDNEZw?oc=5
-- ‘우발2’, 우승자 나오기도 전에…전국 11개 도시 간다 (앳스타일) https://news.google.com/rss/articles/CBMiakFVX3lxTE9wNHZ6UzRDaHZvTUxoMUNiU2lySnpHM203YXJ4eXYxOHVOaGU2cWVRU2VsVFAzZlQ1bUxVLW02Vy1HWXlZRUhrNmVXTHVGVWNaY1pvWkowX3oycHktQnB4MWt2TG1SN3RvTXfSAW5BVV95cUxPRG5pNVhaWlVYUm1IUmM3dUJvSXBydkh3Nzh6MzZSWlJDd3BuY2dkM0V5V1Itdmlfa3RGZ0NVT1Fvd2J2QWdZV0V0Z0FpQ1V0anpWeDhORERHbXBCM1ZyOGljd0NRZ2FtVjNEYmNBQQ?oc=5
-- 강남, 한일 예능 접수 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE44LS1HSnRRQ0tNb2pNUjI4SkJMNUU1b3VMcllOczBPMzhUUU1ubktYOUYyYkRLcW1hNW9lNDRxdnZ1aFF3RXFiZlVMclVPcklseGEydE1Lbm9GVXNVU1ZpNjlpOTU?oc=5
-- 딘딘, 본업 컴백..오늘(11일) 신곡 '연애대상' 발표 (스타뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE1zWXRNLVZHMmYxME9zVnQxb1BCLVJaa0Q1OVpiZzA0emkyVUFlNndlUmY1Mk5rQVBVcmplVUR6Xy16REVZcDYxbWF5b1ZTXzFoZ21XRzlSZm02Z3IwNnQ5a3BsYTZlc0J0LW43SUloUW1ILVoz?oc=5
-- '우리들의 발라드2' 박예승→허채민 등 TOP6, 오늘(11일) 전국투어 티켓 예매 시작 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1peGppYzFXeTh4T3RjUEdmbWFKRkZLeFhneFkzbFVWWW13U2tFdk11OUdIdVp1ZGxlUkQzVGd1eTRNYnF3MGpJMFBsR0hmVzloMHBGWmtyVlI5Zk9hTzFlRFNsLVZZZw?oc=5
-- 소개팅 제한 시간이 시계가 아닌 주행거리?…조이서가 만난 이색 연애 예능 (스타패션) https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xZWxFbTBFV0RobUhUS2NmXzlCanVuOTNNc3RmdXZpdjFobFRQUFBrV1hMenhEcXl4RVJoVEw5Y0lpX2Z3dkVUeF8xc3BDN2FPelZDZTdRNWUwVXBvV2Zn?oc=5
-- 송혜교·공유 '천천히 강렬하게', 노희경표 시대극 관전 포인트 셋 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzejFnU290OU90S0QtTFhXaXl4SllYXy0tdDZVSVhkbncxbS1GRHhzY1lTRUctUTN4Rm85YTh3SF9hZ01lc3ktVWdZRE4yR0pwS0M2bFJRRnpPWjdvQ3o2bHhZOUF1dw?oc=5
-- 신민아·송강·김희선까지…MBC, 2027년 드라마 라인업 공개 (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE16UlVCaS1vWi10VWR2czlfenlkN09IUU45b3ZNUERNRGVyYTJDNGFLUkt0MGtaWW5vNHl4Q0RBQkE3bzA5TE9DUDd5UEFsYUdZRkJTNlA1ZWtLTjBUS0VzRWpCcW83U1VsYUNFMkNB?oc=5
-- 송강·김소현 ‘하얀 스캔들’→박은빈·김재원 ‘궁에는 개꽃이 산다’…MBC, 2027 드라마 라인업 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hb1BhYU1PQjZ0ZS16U3kxekdxZmhlZXpBMGpxX2dmOEhMSndhRU9wVXk1MWNjWVRJWUh1ZmthQ1dybjVxWE03emxWWEdSYUNFclZ1YzJBYXFzVGk0aGRNVV9INjNydw?oc=5
-- 원스토어, 중국 숏드라마 189편 확보…'원드라마' 콘텐츠 확대 (디지털투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE9LNFJnZlhDYU9UTEplUjRvblZmVGwwODFxYVNNbGs4V2x6blF1amtEbklIM2dZcm5NbG1ORUZfLUxDd2l1Y2VQaFk0dm85WjZwak1Ma2NWeEdYZmZhM3BGNGJPRjFWeFFOVGhzNWNPS0xwTWc?oc=5
+- 빅뱅 태양, '아레나 옴므 플러스' 1월호 표지 장식...서부극 주인공 무드 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yUVpOeE5vZk9hRVA4bjZITEZMME9rUC03RUVHd0phN3RjM19wT3ZjelBfQk84Qmd3WnRka3RZTXNwMkExT3FqcDZQV283UjROM3lkc2FGTVdYdVM2ajdhNWlpeEN2Zw?oc=5
+- 판타지오, '김부장' 이어 '엄마가 미쳤어요'도 흥행 … 콘텐츠 사업 순항 (머니투데이) https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sYzJfcmxNTUJndi1KWnd3X2xrenBaelRaQ2g3VlFzZ1Q5Q3ctSE5zQVhFZmZmc0dHYzVBeVJZazM0NDJWNXl2OG1NdWswS3FjMkJ2VVdJWklyRHprSVk0ZDRvRVVmN2w00gFuQVVfeXFMT3lpcl9hbkxka3FlLUgxQ0VuM3ZZTFVCR0Y0RnBBMDMtNG1zZDNMYWQxZ0VJLXVDVm51aUk0LUlhYUk5dm55N0FFd3ZKSzdkQUVlWEhxdExnTzVDX0lheXFaRkl5b2hlZ29VcUhKQlE?oc=5
+- MBC, 내년 드라마 라인업 공개⋯신민아ㆍ박은빈ㆍ송강 출격 (이투데이) https://news.google.com/rss/articles/CBMidEFVX3lxTFBGMzdibUt5RGxLaERNb0I0ODNmeXQtQ2VpVDk2NEl2bG1pMXJUWEhBSTVDc0E1QTFYU016V0FEWktUakNvUWlpUG9tWHZSRmlVemRnckZocmNtTk95MEhZRkx1eUN3QjZLc1ZvUmVFYVgtb285?oc=5
+- 원스토어-中 줘위안, 숏드라마 협력...원드라마 콘텐츠 공급망 확대 (지디넷코리아) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rM0FRRE81YXRoYW1PQ2d5N2hoQUc0dUxTUmlJci16MWF6UjR3LWp0alpERFVmdml0Y21kdmw3eWFiblU0NmV1OVlTWktxZkxxQzZkQlRR?oc=5
+- `이상화♥` 강남, 日 대표 마스터였다가 이번엔 韓 마스터…무당 예능도 합류 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MYVZVSGdHYUZ4czBQaV9fWE9oTEFNOV9WZ2h0SWk3MjZ5bHo0cExTeXRjYTRCd0RaOFJfZTFmZm45RUhIbUl4Uk1Qb3dFbk0yZl81Rks3dmN6LXNTYmQtanBwd2F0QQ?oc=5
+- ‘전현무계획4’ 곽튜브·황보라, 원주 노포서 결혼·술 토크 (한국사회복지저널) https://news.google.com/rss/articles/CBMia0FVX3lxTE1IRnBKb2NiN2tPcWNjcVpEMTdsME9aR2FNTG92UXVtTU1BMGRFRHZ0end4SDY2bDAyaVBDVnRodDBBMEt2TTdaU2hsTFFLSlFsOFVNX1JzVFZhOUdBZWlmS28yc1ktdEtkWXBr?oc=5
+- 웨이프 보이즈, 팬덤명 'WAYFY' 공개…뮤트 비디오로 발표 (한국사회복지저널) https://news.google.com/rss/articles/CBMia0FVX3lxTE04aDAwbUx5dnNHNEtCckZ0TldSQlFhRndvY3NlUkY3QTJDZXh1VDFjRkEzaWJJR1F1WjlTT0xsVlA4amc1WGlpV1R6QUlFYnRKdUw3dEdkUUxiT213cGQteG1KQ3pISEJzU05V?oc=5
+- 배우 수지 프레드 브랜드 앰배서더 선정 (뉴스데일리) https://news.google.com/rss/articles/CBMia0FVX3lxTE5SLW1YRkNLUWZMTVA4U21vNWU4Z3gwczZmSGlselNpYkpiVjl2dTN1U0RrTmo1V3BiOHAzYlZabXBJVmZ6cVZXMVd1c25RRENLX29aQkRDMmRVa19TM0owV2U1OHRwWlIzR3pV?oc=5
+- 데이브레이크 이원석, 13일 '미운 우리 새끼' 출연…남다른 예능감 발산 (entersia.net) https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YZkF1T2UtdkZTdm9QVExXenUySmxIcUNDZjlqdEJTaFpoRFRlTEQ3MzhGS2NZSllnYloycXJZN0JhNnplY2VnZ3RCWVViOU5VUGdv?oc=5
+- 믹순, 홍현희와 손잡고 국내 소비자 공략 (한국섬유신문) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51S04wVzAwLUJCQllzMk9QYVJDOHZmeW1EWlhxbWw1aW9zQ3BYQlBURnVuVG9maTZtOHkyYWdKSEc3V2NvU1lxZGJQc2lCUTNCMHFabkd6N2NKdlNfMDJuVTE3OEF4T0U?oc=5
+- '김부장' 23.1%ㆍ'닥터X' 19.5%⋯SBS 연기대상 주인공은 (이투데이) https://news.google.com/rss/articles/CBMid0FVX3lxTE8wcENVMGlaeUhOUEhlWS0taHVuWkd1LXRpa2VoY3FqRFozaGVKMTJDTW9qeTBzQVdjS3dkTERDM2k2Y2pyT2xvY0dtR1RhN2k0RDdUVmRSSGt1QkpXVDJtN1U0dDhhVHI3WjBnS3l0OFJ0WGV1ZE9R?oc=5
+- [공식]지드래곤X김태호PD '굿데이2' JTBC 손잡았다..라인업 확정 (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxQclhNOUV0dC1uLTRuUUZRN2Q4d1NUaGg2U21LcEY3amtZQkZSMDdiNm9pQ3Q2TEhkTDBQUXBYTGlJdjBKc29pN0hTMWNMSzEyZ3lZbFpWajNsbVlaTl90YmhqeDF3bnJhTXJCcUJobzR4QTFrVkx1aHowWGtTX3BpMw?oc=5
+- '나인 투 식스' 박민영·육성재 입맞춤…자체 최고 시청률 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFAzOG5zY2dsTmQxb296Um5VOXpWQzFheVdyczF1Rm1WWXNsZVY3NHF5UE9PZDlHUlFrcnB6cGFEdDhUTGhiZ0ZPVHRaazhrOU1Jb2dQOUdlOFJtWm1WWXhHYVY0UGNyTnJHM1RYVXl2WF92QQ?oc=5
+- 지드래곤X김태호 ‘굿데이2’·고현정 ‘최애로그’...JTBC 예능 라인업 강화 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kaWdBbnYxcmlXakdKRWw4VVNQT1dUSkl2QVpjRUpubFVMSjcwMVg2ck50cGlHQUR2ZC1hSTdyd09keHd0aVhuckN0SnB4VWlpV1JWeW5xcW1Tck5VZ19sOTZOSDVGUQ?oc=5
+- 피원하모니 인탁, '찰나의 스토커'로 첫 드라마 정극도전...박수영·'서울대작전' 감독 연출 (entersia.net) https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVUUdVd29wTU5vTGZhQy1FU0VWRkxlaVdKbjhTWjNNb1YtTzBiZllTaEdGTHVNXzRjWFA2YUVjLUJJWlhvM1JwUTVERjV6eV9xb3pJ?oc=5
+- SBS 새 드라마 '각성' 오프닝 티저 공개⋯내년 1월 첫선 (이투데이) https://news.google.com/rss/articles/CBMidEFVX3lxTFBod3ItemZMeEpIWGN3NnpqN1BEaVk3bzJTR3lBVXJYSEVxcGFyTDAyVkhoSTc3MXQ2ZmZ1QzAxdUZoYUxQOGdLRXRvT1JzYXVpb1ZJa1FpXzdqcFFtTWdnZDVJVGU5NFdCbHRIQl84Ym5tTDZF?oc=5
+- 신민아→송강…MBC, 2027년 드라마 라인업 공개 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0X3dHUkZQWmRkU2xUZjdpb1pQOENLZEJkNV9ZODI0T1pZV2V6b2NTQVRESnlmQko1dE1pNms2cVB2SUJzMEVJMnNURmJaMDRrZGFDemUzNWVscjll0gFXQVVfeXFMUDRGTmtBZmVDYVhPMnozcWd0T215V2tRdzFMYnFXTUIzV3ZpcHVJOFViUVA3QVJQVWdUSk05M1I3RjR1Y3B3WHBlcElsYTlJaVlWMVd0Z2E4?oc=5
+- JTBC 예능, ‘냉부’ 2주년·‘한블리’ 200회 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE5haEoyaWJEUFluZnJ3bF9qWTZKTVdudVZkbmlKODc3TXFpNmJybmdpZ1FvN3VScHpZLXhZZmxRaEpET0dsa3R5MHdGZnhrSnFuYWZBbGIwVUVHWTFfYktDUkNURzIxVlB1T3hyeHBqdkp1QQ?oc=5
+- 박은빈·신민아·이진욱·송강 다 모았네…작정한 MBC, 2027년 드라마 판 벌인다 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFTTZLRUtJLUhYdFh1dUx0YVZPeWpsVUZGZHJ0UmQwUHZ5U242V3hreUlLUHBFcUswS3djZ1l5NFRLcTl6WnZNVTk3OVZPNWxpVE1kR0poYWJXLVBsSWJvem5mSUdRZw?oc=5
+- 류다인, ‘각성’으로 그려낼 위태로운 청춘 (데일리안) https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XS3psNVFBbENEY2hqc2IyVUZGa3hiOVIxcG9wRkZ4NWc4WTdCRktrMVpPMHdHQUtPd211V01mLXl0azJSQ3V3UWVaYm5uNzRBTVlB?oc=5
+- 박은빈 사극에 이도현 액션까지…MBC, 2027년 안방극장 공략 (데일리안) https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdTQxeDNxRG5HdnhCNHExZXpKUEhILVpOYlRiZU9TQ3hVTnYwNURVODZoOGFvWnpjNlhqNDVvUWFXWVNjLVp1Q1hodlFPbE80R0RmelhYa2tqTU9uVi1tY0wxVGdBMm5xYjhFWkFhdUJadXNoWnMyOU5qWEZna1FhekxLWmpEczZlTFJuaW9leGFxZllLd2ZHRVhnblFjZy1naXV6MU96ZjU2cnVVUHA5VG5WTEZRU1ZLVGFwOGthRXBzVlNRRk44bWc5eUpHRzNZNXVtaGt5T3A5ZWY2TnJlaUhGZlA1ZDJfUlFOSjdSYjI1RU02UEI3UA?oc=5
+- ‘바타♥’지예은 청첩장 모임 현장 공개‥기안84 “네가 시집을 가는구나” (나혼산) (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sVlBRQzZ4QjNTNi13YmFCdjVrVXJvektTTXlld2hldHRiLUJNTGFxUFNFRVl5NEZkN2pBOWl3YzlOQ3lnb0tSek9kS2tQY1d1TjdmVjMzMXk5MHEtQ2d2M1kwdGdwZXNq?oc=5
+- 경찰 중령 호앙 콩이 경찰서장 역으로 VTV 드라마에 복귀한다. (Vietnam.vn) https://news.google.com/rss/articles/CBMingFBVV95cUxObE9meWRoeEhfdThTY09mUTlUYlhoeXFka294a1VtU05oY3M0bjctY0pRTU5zZFZSWkhBQkVVZ1dtT0xmbUFySl9nbjRjNXU5U0VwOHdqdVJaa09ydmc2dWhYeTVnM1ZZQ3NBYUVQVGpBbUlRSVhTcV9USTNjTkxqYldBOFppRnhnanhYQVRjM1FuQS1HS1Z0Q0UzMVN4QQ?oc=5
+- 고현정X김원훈→지드래곤… JTBC, 2027년 예능 라인업 공개 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rQzdzUmJlako4R25jV2dXalZWU1ZaOHFDVnI0N1BUcjBRcHVkSXF4anhwakpDQWRRWGt4TXpGaUJYZnBxMmVWS1RrWHhjdWxvY0JXMFpkOGRyZmdRV3dXcHZvdVg?oc=5
+- ‘한일’ 예능에 강남이 빠질 수 없지…‘무당전’·‘밴드왕’ 연이어 합류 (매일경제) https://news.google.com/rss/articles/CBMiV0FVX3lxTFByMUdYdzN1TGc3d3pJSHN6ZE4yQi1rQUo1TTU5TEh1VzY4ZlRLVndkMXJseVdpaEpVSVI3N2VCSS10bUIwUmY1ZUg3OTlxY3YxVDFZcDhVcw?oc=5
+- 원스토어, 1월 中 숏드라마 189편 서비스…줘위안과 전략적 협력 (아주경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BTDktUnVOZ1lVX1hmdnItMkRnTFFNMm5qNkhDS3hteUVKZ0F5QS1OVXMwdU5uMmxCcVZvMm9OVDFTS2lUYngyb3FPOWFqcU1Md3FJcmhHRlJpZ9IBWEFVX3lxTE5qWWQzeTRtQ2Q2Z3BhRkxzSFFXM3VDUmR5OENCWWtHV3hfcEQxR3VWV2ljTkNvdTYxenNKLTNOS0drcDhtWXFOZnpMaXZyQU5mZFZjc2Flejk?oc=5
+- 황보라 "하정우♥차정원 결혼 알고 있었다"…비하인드 공개 [전현무계획4] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UNklGT2o3ZHVBWGtDaW9TNW5rU21nMVpnYkFBQVpVdWp4bF9qN191WnMzdE55WWRLODlKa1RuUG5zVnVTT084SzNlZG43RUpPRGs2dGFlYnRLS1RTbXE4cFBtZENOZw?oc=5
+- 세븐틴 민규, 신곡 MV서 셀프 삭발 장면 공개 (한국사회복지저널) https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kd3UyMFdwQ2R1ZUdFMUw2c09taDFDSTFsVjVTdy1NOWFvaFFjOUFlSnpyMUp1THV3dWVxTk82U1gtVkYwY1NXS1pOZ3lvTFp5TGR3Ul9iNXpLdVloT2ZHZTFfZmZERDRDODZz?oc=5
+- '나솔' 34기 공무원 영철, 옥순과 똑같은 日여행 사진…"몰래 사귀었나" (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE83UEpUNk9Rd183QXktVDV2VmtBc25TYWwzbDYxNGk1X0RCWWU0SzdjV1ZuMlBJQjNDTEUzSzF2RTNIQmM0VnY5YTA2VTF5WXVITUxnX19sUDNsMHVSbmxzSDBUQnpTblgyM3A1Ykl2eHk?oc=5
+- 원스토어, 中 줘위안과 숏드라마 189편 글로벌 배급 계약 (아시아경제) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzOHN1TXJMWkVCbVdiTHhkRDNGLWNXZF9kWUI3UzlkaGRkdVFEamhYTU9WVVFnelp6X3BmQ1p6V2dXMEQ3WmJLQk54ck1leEptaDFaeDh4LWFlc2Rjdk5pUg?oc=5

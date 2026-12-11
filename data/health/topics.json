@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:08:37.867734+09:00",
+ "updated": "2026-12-11T22:08:30.823383+09:00",
  "topics": [
   {
    "name": "독감",
@@ -254,13 +254,20 @@
   {
    "name": "커피",
    "kind": "식품·제철",
-   "count": 9,
+   "count": 10,
    "angles": [
     "효능",
     "부작용",
-    "먹는 법"
+    "먹는 법",
+    "에 좋은"
    ],
    "items": [
+    {
+     "title": "눈 뜨자마자 커피 마셔도 될까? 위 건강에 좋은 아침 습관 3가지",
+     "link": "https://kormedi.com/?p=2921902",
+     "t": "2026-12-11T22:05:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "20kg 뺀 소유 “운동 중 커피 말고 물”…운동 전 카페인, 정말 효과 있...",
      "link": "https://www.donga.com/news/Health/article/all/20261210/135177443/2",
@@ -284,12 +291,6 @@
      "link": "https://biz.heraldcorp.com/article/10965506?ref=naver",
      "t": "2026-12-10T13:06:00+09:00",
      "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "아침 커피에 단백질 더하면 근육 건강까지 챙긴다",
-     "link": "http://www.whosaeng.com/176064",
-     "t": "2026-12-10T09:26:00+09:00",
-     "by": "whosaeng.com"
     }
    ]
   },
@@ -497,44 +498,6 @@
    ]
   },
   {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "임신·수유기 먹은 지방 종류 따라 새끼 생쥐의 장내 미생물·뇌 염증 지...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630954",
-     "t": "2026-12-11T12:40:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "같은 식이섬유 보충제에도 혈압·염증 반응 달라…장내 세균이 예측 단...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630941",
-     "t": "2026-12-11T11:34:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "고 혈압 환자, 싱겁게 먹어야 할 이유 하나 더⋯골수에 남은 ‘염증의 기...",
-     "link": "https://kormedi.com/?p=2922522",
-     "t": "2026-12-10T13:24:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“염증 없앤다” 요리에 넣으면 좋은 향신료 4가지",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120901798.html",
-     "t": "2026-12-09T13:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "아침에 먹는 ‘이 음식 ’, 염증 줄인다? 만성 염증 막는 아침 습관 8가지",
-     "link": "https://kormedi.com/?p=2920296",
-     "t": "2026-12-08T22:06:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
    "name": "관절염",
    "kind": "질환·증상",
    "count": 4,
@@ -563,6 +526,38 @@
      "link": "http://www.bokuennews.com/news/article.html?no=288426",
      "t": "2026-12-09T15:16:00+09:00",
      "by": "bokuennews.com"
+    }
+   ]
+  },
+  {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "임신·수유기 먹은 지방 종류 따라 새끼 생쥐의 장내 미생물·뇌 염증 지...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630954",
+     "t": "2026-12-11T12:40:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "같은 식이섬유 보충제에도 혈압·염증 반응 달라…장내 세균이 예측 단...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630941",
+     "t": "2026-12-11T11:34:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "고 혈압 환자, 싱겁게 먹어야 할 이유 하나 더⋯골수에 남은 ‘염증의 기...",
+     "link": "https://kormedi.com/?p=2922522",
+     "t": "2026-12-10T13:24:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "“염증 없앤다” 요리에 넣으면 좋은 향신료 4가지",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120901798.html",
+     "t": "2026-12-09T13:31:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   },

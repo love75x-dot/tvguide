@@ -1,12 +1,12 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-11 21:08 (한국 시간)
+갱신: 2026-12-11 22:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 322건) · 많이 다룬 방향: 주의, 방법, 추천, 절약
-- **난방** (계절 살림, 기사 51건) · 많이 다룬 방향: 추천, 절약, 주의, 방법
+- **김장** (계절 살림, 기사 315건) · 많이 다룬 방향: 주의, 방법, 추천, 절약
+- **난방** (계절 살림, 기사 50건) · 많이 다룬 방향: 추천, 절약, 주의, 방법
 - **곰팡이** (청소·세탁, 기사 23건) · 많이 다룬 방향: 주의
 - **보일러** (계절 살림, 기사 18건)
+- **가습기** (계절 살림, 기사 14건)
 - **동파** (계절 살림, 기사 14건)
-- **가습기** (계절 살림, 기사 13건)
 - **전기요금** (생활비·절약, 기사 13건) · 많이 다룬 방향: 절약
 - **조명** (인테리어·가구, 기사 13건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 8건) · 많이 다룬 방향: 절약
@@ -33,8 +33,13 @@
 - 할인행사: 블프, 십일절, 코세페, 쓱데이
 
 ## 최근 리빙 소식
+- 영천시, 신재생에너지 설비 1082곳 보급…경북 에너지대상 최우수상 수... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2503708
+- 윤경희 청송군수 "군민 안전 최우선"…생활안전 인프라 확충 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779530
+- ' 가습기 살균제' SK케미칼·애경산업 전 대표, 파기환송심서 무죄 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=326224
+- 목포서 장애인·취약계층 위한 김장 김치 나눔 행사 (mpmbc.co.kr) https://mpmbc.co.kr/NewsArticle/1549899
 - [위키꿀팁] 건조대 바깥 봉에 '수건'부터 거세요…빨래 마르는 속도가 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182553
 - (R)"냉 난방 비는 절반, 딸기 수확량은 30% 증가"…비결은? (tjb.co.kr) https://www.tjb.co.kr/news05/bodo/view/id/107194
+- "냉 난방 비는 절반, 딸기 수확량은 30% 증가"…비결은? (tjb.co.kr) https://www.tjb.co.kr/news05/bodo/view/id/107194
 - [리포트]버려지던 온실 열로 난방 을⋯ 난방 비 부담 '뚝' (tjmbc.co.kr) https://tjmbc.co.kr/NewsArticle/878507
 - 18년째 이어온 아름다운 약속… 담양, 사랑의 김장 김치 800포기로 겨울 ... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3171882
 - 씨스코 안성 취약계층 난방 비 500만원 기탁 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3086620
@@ -48,8 +53,3 @@
 - "저녁까지 축축한 겨울 빨래 살리는 실내 건조 수칙 총정리" (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779693
 - 영천시, 2026 경상북도 에너지대상 공공부문 최우수 등극 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=892866
 - 제주예총, '2026 김장 김치 나눔 행사' 개최…소외이웃에 온정 전달 (headlinejeju.co.kr) https://www.headlinejeju.co.kr/news/articleView.html?idxno=603731
-- '재혼' 김새롬, 행복한 연말 근황 "엄마에 김장 선물" (tvdaily.co.kr) http://www.tvdaily.co.kr/read.php3?aid=17969825631813268002
-- 공주시, 복지시설 516곳 동절기 안전 점검…소방·전기 집중 확인 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779676
-- 예천군, 2026경북 에너지대상 우수상 수상… 상사업비 2500만 원 확보 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=890455
-- ‘ 가습기 살균제’ SK케미칼·애경 전 대표 파기환송심서 다시 무죄 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736610&ref=A
-- '♥연하와 재혼' 김새롬, 생애 첫 김장 은 엄마에게 선물 "긴 다툼 끝 화... (xportsnews.com) https://www.xportsnews.com/article/2228152

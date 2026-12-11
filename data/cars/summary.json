@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:08:37.867734+09:00",
+ "updated": "2026-12-11T22:08:30.823383+09:00",
  "hot": [
   {
    "name": "렉스턴",
@@ -51,14 +51,6 @@
    ]
   },
   {
-   "name": "타스만",
-   "count": 3,
-   "prev": 1,
-   "rise": 7,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "PV5",
    "count": 3,
    "prev": 1,
@@ -87,6 +79,14 @@
    "count": 3,
    "prev": 0,
    "rise": -6,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "타스만",
+   "count": 2,
+   "prev": 2,
+   "rise": 7,
    "moto": false,
    "why": []
   }

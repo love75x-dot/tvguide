@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:08:36.332287+09:00",
+ "updated": "2026-12-11T23:52:48.828543+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
@@ -58,7 +58,7 @@
   },
   {
    "name": "부동산 호재",
-   "count": 24,
+   "count": 23,
    "pinned": true,
    "items": [
     {
@@ -168,7 +168,7 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 27,
+   "count": 25,
    "pinned": true,
    "items": [
     {
@@ -295,8 +295,20 @@
   },
   {
    "name": "금리",
-   "count": 22,
+   "count": 24,
    "items": [
+    {
+     "title": "신현송 금리 인상 속도 조절 시사…한국·미국·일본 기준금리 전망",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299201",
+     "t": "2026-12-11T23:44:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
+     "title": "최태원 ' 금리 인상 속도' 돌발 질문에…신현송 \"집무실에 호미 갖다 놔...",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436610",
+     "t": "2026-12-11T23:08:00+09:00",
+     "by": "dailysportshankook.co.kr"
+    },
     {
      "title": "11월 한달간 한국 국채 금리 -0.24% 내려… 선진국 중 가장 큰 폭 하락",
      "link": "https://www.segye.com/newsView/20261211511201?OutUrl=naver",
@@ -314,18 +326,6 @@
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092563",
      "t": "2026-12-11T20:41:00+09:00",
      "by": "jnilbo.com"
-    },
-    {
-     "title": "최태원 \"주요국 금리 따라가나\" 질문에…신현송 \"기계적 대응 안 해\"",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=581652&class=1&grp=",
-     "t": "2026-12-11T20:01:00+09:00",
-     "by": "joseilbo.com"
-    },
-    {
-     "title": "최태원 “한국도 금리 올리나” 신현송 “선제적 대응했다”",
-     "link": "https://biz.chosun.com/policy/policy_sub/2026/12/11/Z4KVPY3JKVFTHN35GI74BSAMBQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-11T19:18:00+09:00",
-     "by": "biz.chosun.com"
     }
    ]
   },

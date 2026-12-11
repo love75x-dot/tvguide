@@ -1,27 +1,27 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-11 23:08 (한국 시간)
+갱신: 2026-12-11 23:52 (한국 시간)
 ## 지금 화제인 선수·팀
-- **안세영** (기타 종목, 기사 146건) · 많이 다룬 방향: 경기 결과
-- **K리그** (축구, 기사 63건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
-- **구자욱** (야구, 기사 60건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
-- **손흥민** (축구, 기사 55건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **이강인** (축구, 기사 33건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **안세영** (기타 종목, 기사 147건) · 많이 다룬 방향: 경기 결과
+- **K리그** (축구, 기사 62건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
+- **구자욱** (야구, 기사 59건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
+- **손흥민** (축구, 기사 54건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **이강인** (축구, 기사 32건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **김민재** (축구, 기사 23건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과
 - **KBO** (야구, 기사 13건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
 - **KLPGA** (골프, 기사 13건) · 많이 다룬 방향: 경기 결과
-- **김도영** (야구, 기사 13건) · 많이 다룬 방향: 이적·계약
 - **쇼트트랙** (기타 종목, 기사 13건) · 많이 다룬 방향: 부상, 대표팀
+- **김도영** (야구, 기사 12건)
 - **이정현** (농구, 기사 9건) · 많이 다룬 방향: 부상, 대표팀
-- **피겨** (기타 종목, 기사 8건)
 - **T1** (기타 종목, 기사 7건)
+- **V리그** (배구, 기사 7건)
 - **김주형** (골프, 기사 7건) · 많이 다룬 방향: 경기 결과
-- **허훈** (농구, 기사 7건) · 많이 다룬 방향: 경기 결과
+- **피겨** (기타 종목, 기사 7건)
 
 ## 지금 스포츠 이슈
 1. **안세영** (언론사 55곳)
+   - “모든 게 무너진 듯”...눈물 왈칵 쏟은 안세영 이 충격패 후 힘겹게 꺼... https://www.wikitree.co.kr/articles/1182573
+   - '세계 최강' 안세영 눈물 펑펑…누가 뭐래도 '압도적'이었던 2026년, 사상... https://www.sportschosun.com/sports-news/2026-12-11/202612110100071550005521
    - 이럴 수가! 안세영 도 버티지 못하다니…"6-11인데 너무 안정적, 긴 랠리... https://www.spotvnews.co.kr/news/articleView.html?idxno=1024854
-   - ‘아쉬운 탈락’ 안세영 , 대기록 무산에도 찬란했던 2026년 https://www.dailian.co.kr/news/view/1726513/?sc=Naver
-   - ‘신기록 눈앞에서 충격패’ 안세영 의 눈물 “잘 쌓은 기록 무너진 느낌... https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736812&ref=A
 2. **충남아산** (언론사 25곳)
    - 변성환 前 수원 삼성 감독, 충남아산 감독에 취임…“공격적인 축구로 ... https://sports.donga.com/sports/article/all/20261211/135187066/1
    - K리그2 충남아산, 제6대 사령탑에 변성환 전 수원 삼성 감독 선임 http://www.yonhapnewstv.co.kr/news/AKR20261211193810slW
@@ -30,20 +30,27 @@
    - 삼성, 구자욱 보상 선수로 좌완 투수 박시후 지명 http://www.yonhapnewstv.co.kr/news/MYH20261211212616NRu
    - [오피셜] '308억 구자욱' 보낸 삼성, '100순위 25세 좌완' 보상선수로 품... https://www.xportsnews.com/article/2228186
    - 삼성, 구자욱 FA 이적 보상선수로 SSG 좌완 투수 박시후 지명 https://www.mediapen.com/news/view/1144305
-4. **흥국생명** (언론사 14곳)
+4. **흥국생명** (언론사 15곳)
+   - [ V리그 ] '킨델란·자스티스 41점' 흥국생명, 도로공사에 '진땀' 풀세트勝 https://swtvnews.com/news/newsview.php?ncode=1065622037933763
    - “천국과 지옥을 오갔다” 대역전패 위기 가까스로 벗어난 흥국생명 [M... https://www.mk.co.kr/article/12232382
    - 현대캐피탈, KB손해보험 꺾고 3연승-흥국생명은 도로공사 제압 https://www.mediafine.co.kr/news/articleView.html?idxno=96790
-   - 킨델란 21점 정호영·표승주 24점 합작 흥국생명, 한국도로공사 추격 뿌... https://www.mydaily.co.kr/page/view/2026121122282785778
-5. **현대캐피탈** (언론사 13곳)
+5. **현대캐피탈** (언론사 14곳)
+   - 현대캐피탈, 허수봉 20득점 활약 속 3연승 가도 https://www.stnsports.co.kr/news/articleView.html?idxno=326584
    - '허수봉 클러치 맹폭·블로킹 12-4 압도' 현대캐피탈, KB손보 꺾고 3연승... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436611
    - 현대캐피탈, KB손해보험 꺾고 3연승-흥국생명은 도로공사 제압 https://www.mediafine.co.kr/news/articleView.html?idxno=96790
-   - [AI그래픽] 11일 KOVO KB손보-현대캐피탈전, 현대캐피탈 블로킹 8개 우위 https://www.newspim.com/news/view/20261211001094
 6. **벤투** (언론사 15곳)
    - 벤투의 ‘평균 임기’ 1.4년…‘클럽 잔혹사’ 끝낼까? https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736820&ref=A
    - "우승 못하면 바로 끝"…명가 재건 특명 받은 벤투, 16강 영웅의 마지막... https://www.fnnews.com/news/202612111725392652
    - 벤투가 설계할 새로운 전북 '왕조의 부활인가 또 다른 실험인가' 2027년... https://news.monsterzym.com/index.php?mid=sports_asia&type=main&document_srl=10456615
 
 ## 최근 24시간 스포츠 소식
+- “모든 게 무너진 듯”...눈물 왈칵 쏟은 안세영 이 충격패 후 힘겹게 꺼... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182573
+- 현대캐피탈, 허수봉 20득점 활약 속 3연승 가도 (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326584
+- 한국에 0-1로 깨지고 감독 경질했는데...월드컵 4강 명장 놓쳤다, 프랑스... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102154
+- [ V리그 ] '킨델란·자스티스 41점' 흥국생명, 도로공사에 '진땀' 풀세트勝 (swtvnews.com) https://swtvnews.com/news/newsview.php?ncode=1065622037933763
+- '세계 최강' 안세영 눈물 펑펑…누가 뭐래도 '압도적'이었던 2026년, 사상... (sportschosun.com) https://www.sportschosun.com/sports-news/2026-12-11/202612110100071550005521
+- 스켈레톤 간판 정승기, 부상과 재활 이겨내고 월드컵 3차 대회 金 (stoo.com) http://www.stoo.com/article.php?aid=110335049544
+- '한국전 무려 53전 53승' 中 탁구 세계 1위, 1회전서 일본에 무너졌다!…... (xportsnews.com) https://www.xportsnews.com/article/2228247
 - 한국탁구 남자 꿈나무들 4년 만의 동메달! 동아시아 호프스선수권 (thepingpong.co.kr) http://www.thepingpong.co.kr/news/articleView.html?idxno=12917
 - 8강 길목서 또 태국이라니! 韓 베이스볼5, 쿠바·미국에 석패하고도 16강... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/11/2026121116155723854
 - '허수봉 클러치 맹폭·블로킹 12-4 압도' 현대캐피탈, KB손보 꺾고 3연승... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436611
@@ -67,10 +74,3 @@
 - [AI상보] '삼각편대 51점 합작' 현대캐피탈, KB손보 꺾고 3연승 질주 (newspim.com) https://www.newspim.com/news/view/20261211001092
 - '3순위 신인' SK 고찬유, KCC전 데뷔서 4쿼터 승부처 6득점…팀 3연승 견... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16299190
 - 선두 현대캐피탈, 꼴찌 KB손보 꺾고 3연승…흥국생명은 2위 도로공사에... (seoul.co.kr) https://www.seoul.co.kr/news/sport/volleyball/2026/12/11/20261211500312?wlog_tag3=naver
-- 데뷔전 4쿼터 위기의 순간 활약 펼친 고찬유가 매긴 점수 "50점" (rookie.co.kr) http://www.rookie.co.kr/news/articleView.html?idxno=132188
-- ‘6경기 만의 복귀’ 황택의, KB손보엔 ‘천군만마’ (munhwa.com) https://www.munhwa.com/article/11638156?ref=naver
-- 한국 0명, 일본은 8명→심지어 英 유력지 선정 세계 12위, 대체 뭐길래…... (xportsnews.com) https://www.xportsnews.com/article/2228223
-- ‘아쉬운 탈락’ 안세영 , 대기록 무산에도 찬란했던 2026년 (dailian.co.kr) https://www.dailian.co.kr/news/view/1726513/?sc=Naver
-- 늦은 데뷔전서 승부처 활약…SK 고찬유 "동기들 보며 동기부여" (yna.co.kr) https://www.yna.co.kr/view/AKR20261211178100007?input=1195m
-- ‘부상 복귀’ 톨렌티노·안영준 맹활약…SK, KCC 꺾고 단독 3위 도약 (isplus.com) https://isplus.com/article/view/isp202612110137
-- 김영래 도로공사 감독, '5득점' 강소휘 향해 "성장하려면 감정 조절해야... (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6945234

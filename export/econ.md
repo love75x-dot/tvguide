@@ -1,11 +1,11 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-11 23:08 (한국 시간)
+갱신: 2026-12-11 23:52 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 40곳)
    - 충남도의회, 중부권 동서횡단 철도 조기 착공 ‘4대 전략’ 제시 https://www.metroseoul.co.kr/article/20261211500388
    - [충남도의회 브리핑] ‘중부권 동서횡단 철도 ’ 조기 착공 로드맵 확정 https://www.kukinews.com/article/view/kuk202612110128?mtm_campaign=naver
    - 노포에서 양산 북정까지 25분 주파… 도시 철도 양산선 12월 31일 정식 개... https://www.bzeronews.com/news/articleView.html?idxno=826677
-2. **부동산 호재** (언론사 24곳)
+2. **부동산 호재** (언론사 23곳)
    - 현대건설, 평택 고덕국제 신도시 '힐스테이트 고덕엘리스트' 12월 분양 http://www.worktoday.co.kr/news/articleView.html?idxno=93672
    - 한국무역협회, 카자흐스탄 신도시 ‘알라타우 시티’ 개발에 韓 기업 참... https://www.venturesquare.net/1136664/
    - 충남도의회, 중부권 동서횡단철도 조기 착공 ‘4대 전략’ 제시 https://www.metroseoul.co.kr/article/20261211500388
@@ -13,7 +13,7 @@
    - 산림항공본부, 규제합리화 현장지원센터 운영 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793235&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
    - 범부처가 힘을 모아 K-이니셔티브 확산을 수출·수주 성과로 이어나간다 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793231&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=
    - 초·중·고 학생동아리 1000개 지원…'창업 휴학' 법제화 추진 https://www.korea.kr/news/policyNewsView.do?newsId=148977701
-4. **월급·생활 속 경제** (언론사 27곳)
+4. **월급·생활 속 경제** (언론사 25곳)
    - 달서구, 대구 9개 구·군 중 처음 생활 임금 도입 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736865&ref=A
    - 美, H-1B 비자 임금 기준 대폭 높인다… “미국인 근로자 보호” https://www.joongang.co.kr/article/25486841
    - 대신증권, 연말정산 절세 전략 유튜브 라이브 세미나...11월 ' 연말정산 '... https://www.thebigdata.co.kr/view.php?ud=202612111602433309d0a8833aad_23
@@ -25,10 +25,10 @@
    - 석유 최고가격 6개월 만에 리터당 60원 인하, 12일부터 적용 https://www.businesspost.co.kr/BP?command=article_view&num=454345
    - 석유 최고가격 리터당 60원 인하⋯ 적용 기간도 2주로 ‘단축’ https://www.viva100.com/article/20261211500732
    - 석유 최고가 리터당 60원 인하…내년까지 연장할 듯 https://www.sedaily.com/article/20125818?ref=naver
-7. **금리** (언론사 22곳)
+7. **금리** (언론사 24곳)
+   - 신현송 금리 인상 속도 조절 시사…한국·미국·일본 기준금리 전망 https://www.topstarnews.net/news/articleView.html?idxno=16299201
+   - 최태원 ' 금리 인상 속도' 돌발 질문에…신현송 "집무실에 호미 갖다 놔... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436610
    - 11월 한달간 한국 국채 금리 -0.24% 내려… 선진국 중 가장 큰 폭 하락 https://www.segye.com/newsView/20261211511201?OutUrl=naver
-   - 금리 인상에 커진 부담… 美신용평가사 “내년 만기 사모사채 올해 4배... https://biz.chosun.com/international/international_economy/2026/12/11/57LLIOZRSRC2PPNYKEJI2H7X6A/?utm_source=naver&utm_medium=original&utm_campaign=biz
-   - 신현송 한은 총재 " 금리 인상 속도 유연 대응"·최태원 회장 "AI 수요 지... https://www.jnilbo.com/news/articleView.html?idxno=90000092563
 8. **검은 금요일** (언론사 10곳)
    - 또 '검은 금요일'‥AI 센터 '돈 가뭄'에 휘청 https://imnews.imbc.com/replay/2026/nwdesk/article/6872826_37004.html
    - 코스피 5% 급락 '검은 금요일'…원·달러 환율 1327.7원으로 상승 https://www.betanews.net/article/view/beta202612110134
@@ -53,7 +53,24 @@
 - 성주군, 설 앞두고 전 군민에 민생안정 지원금 20만원 지급 추진 (마감 2027-02-05) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091129277680599
 
 ## 최근 24시간 소식
+- [패트롤] 고양시-김포시-남양주시-양주시-파주시 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261211024572288
+- 신현송 금리 인상 속도 조절 시사…한국·미국·일본 기준금리 전망 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16299201
+- 미국증시 장초반 보합…나스닥 소폭 상승, 엔비디아 약세·마이크론 강... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16299202
+- 박찬대 인천시장 "대장홍대선, 계양역 연결 추진" (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04300086645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [에스프레소] 너무 매워서 죽을 맛 (chosun.com) https://www.chosun.com/opinion/espresso/2026/12/11/QYHF7GRE2JGFRAT5GRJQJ74JWM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 이준 “커피 16년 만에 마셔봐” (1박 2일) (sports.khan.co.kr) https://sports.khan.co.kr/article/202612112333003?pt=nv
+- [사설]李 지지율 ‘취임 후 최저’… 한준호 인사부터 바로잡아야 (donga.com) https://www.donga.com/news/Opinion/article/all/20261211/135187296/2
+- [포인트뉴스] 수능 성적표 배부…얼굴공개 만점자 "AI 불신 없애고 싶어... (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261211232437SBJ
+- “최저시급 안 주셔도 됩니다”[횡설수설/김창덕] (donga.com) https://www.donga.com/news/Opinion/article/all/20261211/135187235/2
+- [시사천국] 기관별 신뢰도 조사 "과반 넘는 기관 없어"…최하위는 '국회... (cpbc.co.kr) https://news.cpbc.co.kr/article/1177650?division=NAVER
+- 국민연금 , 내년 10%로 인상..자영업자 절반 지원 대상 넓힌다 (kpenews.com) https://kpenews.com/View.aspx?No=4355097
+- ‘삼전닉스’ 손절 고민에 “장투하면 전원주 씨 같은 행복한 결과 얻으... (sedaily.com) https://www.sedaily.com/article/20125866?ref=naver
+- 강유정, 교통법규 위반 사과…"이유 막론하고 국민께 송구" (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2320140
+- 달러-원, 뉴욕장서 1,320원 중반대 거래 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449262
+- 삼성전자·SK하이닉스 급락에 전문가 투자 조언도 엇갈려 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16299197
+- 울워스·Bunnings 등 2주 새 기업 20곳 공격…호주, 데이터 덜 모으는 법... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182574
 - [패트롤] 장흥군-영광군-신안군-담양군 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261211027142077
+- 최태원 ' 금리 인상 속도' 돌발 질문에…신현송 "집무실에 호미 갖다 놔... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436610
 - 11월 한달간 한국 국채 금리 -0.24% 내려… 선진국 중 가장 큰 폭 하락 (segye.com) https://www.segye.com/newsView/20261211511201?OutUrl=naver
 - 추미애 경기도지사, “국비사업 매칭 부담 가중 재정제도 개선해야” (ekn.kr) https://www.ekn.kr/web/view.php?key=20261211024002011
 - 마포구, 착한가격업소 83곳 이용 권장…업소당 연간 최대 83만 원 지원 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779767
@@ -66,20 +83,3 @@
 - ㈜밀성산업건설 조의환 회장, 강서구에 이웃돕기 성금 5천만 원 기탁 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779763
 - [TOP 이슈 ] 김호중, 발목 재수술설 전말 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16299189
 - [김민주의 민심읽기] 李 지지율 35% 최저…한준호 논란에 대법원장 탄핵... (polinews.co.kr) https://www.polinews.co.kr/news/articleView.html?idxno=750604
-- 국민연금 가입기간과 예상연금액 조회 메뉴는 다르다 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=420367
-- [지방의회 24時] 김윤선 의원 "경강선 연장 또 '추가 검토'…시민과 약속... (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=570685
-- 경실련·참여연대까지 한준호 사퇴 촉구…"거짓말·부정청탁 의혹, 국민... (wemakenews.co.kr) https://wemakenews.co.kr/news/view.php?no=27077
-- 성남시의회, 청년 ‘취업 희망마저 꺾었나’?.. 올패스 예산 37억 전액 ... (sports.donga.com) https://sports.donga.com/region/article/all/20261211/135186354/1
-- 한국무역협회, 카자흐스탄 신도시 ‘알라타우 시티’ 개발 에 韓 기업 참... (venturesquare.net) https://www.venturesquare.net/1136664/
-- “내달부터 국민연금 또 오른다”…월 300만원 벌면 얼마 더 내는지 보... (mk.co.kr) https://www.mk.co.kr/article/12232375
-- '사과 문자' 보낸 한준호...청문회 내내 거짓 논란 추궁 (ytn.co.kr) https://www.ytn.co.kr/_ln/0101_202612112233314737
-- 용인시의회, 제308회 정례회 폐회…2027년도 예산안 의결 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=2026121122093299344c878f8fa1_30
-- [인천 주간행정기상도]옹진 차도선 운항 중단 ‘비’…부평 청소인력 감... (nspna.com) https://www.nspna.com/news/?mode=view&newsid=840369
-- 충남도의회, 중부권 동서횡단 철도 조기 착공 ‘4대 전략’ 제시 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261211500388
-- 휴빅사이언스, 바나나클립 치핵결찰술 건강보험 급여 적용 (medigatenews.com) https://www.medigatenews.com/news/3945833119
-- "모두 제가 운전한 건 아니지만…" 강유정, 거듭 사과 (hankyung.com) https://www.hankyung.com/article/2026121153967
-- 서울 아파트 값 2주 연속 하락…송파 -0.58%, 분당도 1년 9개월 만에 내림... (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=889012
-- "폭락장 뚫었다"…상장 첫날 세 배로 날아오른 새내기주 [종목+] (hankyung.com) https://www.hankyung.com/article/2026121145866
-- 美, H-1B 비자 임금기준 대폭 높인다… “미국인 근로자 보호” (joongang.co.kr) https://www.joongang.co.kr/article/25486841
-- 달서구, 대구 9개 구·군 중 처음 생활임금 도입 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736865&ref=A
-- 상장 첫날부터 일냈다…폭락장 뚫고 239% 폭등 [종목+] (hankyung.com) https://www.hankyung.com/article/2026121145866

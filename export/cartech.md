@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-12 02:08 (한국 시간)
+갱신: 2026-12-12 03:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **현대차그룹** (언론사 67곳)
    - 현대차그룹, 2030년까지 8.5조원 투입… 협력사 미래차 전환 지원 https://it.chosun.com/news/articleView.html?idxno=3000000003226
@@ -9,18 +9,18 @@
    - 그리어 미 무역대표 "한국차, 중국산 부품 세탁"… 관세 압박 강화 https://news.mtn.co.kr/article/2026121200282314530
    - "한국 車업체, 중국산 부품 세탁" https://www.mk.co.kr/article/12232384
    - 미국 무역대표 "한국 기업이 중국산 부품 '세탁'해 수출” https://news.jtbc.co.kr/article/NB12332647?influxDiv=NAVER
-3. **로봇** (언론사 29곳)
+3. **로봇** (언론사 28곳)
    - 로봇이 잡초 제거, 트랙터는 자율주행 … AI, 논밭 갈아엎다 https://www.donga.com/news/Economy/article/all/20261211/135186131/2
    - 가트너, 2027년 스마트 로봇 시장 71조원 전망…2029년 다기능 로봇이 시... https://www.venturesquare.net/1136673/
    - 현대차그룹, 협력사 미래차·로봇 전환에 8.5조원 규모 상생협력…중기... https://www.venturesquare.net/1136629/
-4. **전기차** (언론사 22곳)
+4. **자율주행** (언론사 19곳)
+   - 신상진 성남시장, TV조선 경영대상 스마트도시 분야 수상…AI· 자율주행 ... https://www.gukjenews.com/news/articleView.html?idxno=3779891
+   - 로봇이 잡초 제거, 트랙터는 자율주행 … AI, 논밭 갈아엎다 https://www.donga.com/news/Economy/article/all/20261211/135186131/2
+   - 마이크론, 세계 첫 차량용 LPDDR6 공급… 자율주행 ·휴머노이드 AI 시장 선... https://www.jemin.com/news/articleView.html?idxno=851322
+5. **전기차** (언론사 22곳)
    - "영국, 중국산 전기차 관세 인상으로 가닥"…EU와 발맞추나 https://www.yna.co.kr/view/AKR20261211180700085?input=1195m
    - 영국, 중국산 전기차 관세 인상 검토… EU의 '메이드 인 유럽' 참여 위한... https://www.newspim.com/news/view/20261211001099
    - 영국, 중국산 전기차 관세 인상 추진…비야디·체리 가격 인상 초읽기 https://www.g-enews.com/view.php?ud=2026121121060883022bd56fbc3c_1
-5. **자율주행** (언론사 18곳)
-   - 로봇이 잡초 제거, 트랙터는 자율주행 … AI, 논밭 갈아엎다 https://www.donga.com/news/Economy/article/all/20261211/135186131/2
-   - 마이크론, 세계 첫 차량용 LPDDR6 공급… 자율주행 ·휴머노이드 AI 시장 선... https://www.jemin.com/news/articleView.html?idxno=851322
-   - 도구로보틱스, AI 자율주행 순찰로봇으로 경찰청장상 등 3관왕 https://www.imaeil.com/page/view/2026121121151383651
 6. **마세라티** (언론사 18곳)
    - 마세라티, 2028년 E세그먼트 SUV 시장 복귀... 신형 르반떼 출격 대기 https://it.chosun.com/news/articleView.html?idxno=3000000003228
    - 마세라티, 中 파트너십·럭셔리 영역은 더 확대 '중장기 전략 발표'에 담... https://www.starnewskorea.com/business-life/2026/12/11/2026121120355796141
@@ -44,10 +44,10 @@
 - 렉스턴: out 2026-12-10 — 내달 출시 '렉스턴 PHEV'…KGM '택갈이' 시선에 기술로 답했다
 
 ## 지금 오토바이 이슈
-1. **오토바** (언론사 18곳)
+1. **오토바** (언론사 19곳)
+   - 속초 조양동 도로서 택시와 오토바이 충돌…운전자 강릉아산 https://www.gukjenews.com/news/articleView.html?idxno=3779886
    - 조국 “정말 안전 때문인가”…배달 오토바이 만 막은 청담동 아파트 직... https://biz.heraldcorp.com/article/10967287?ref=naver
    - 조국, ‘배달 오토바이 금지 아파트’ 논란에 “직업에 찍는 낙인” https://www.joongang.co.kr/article/25486837
-   - 조국, 청담 아파트 오토바이 출입제한에 "제도개선 시급" https://www.edaily.co.kr/News/Read?newsId=04109846645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 2. **라이더** (언론사 14곳)
    - '남의 이름' 달고…논란에도 불법 외국인 라이더 여전 http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5235931
    - 폭우 속 배수구 뚫은 배달 라이더..."주인공 찾습니다" [앵커리포트] https://www.ytn.co.kr/_ln/0103_202612111827229562
@@ -80,6 +80,8 @@
    - 좀비 생존 게임 '낙원', 2027년 3월 글로벌 베타 테스트…TGA서 신규 트레... https://www.sportschosun.com/entertainment/2026-12-11/202612110100071510005519
 
 ## 최근 자동차·오토바이 소식
+- 신상진 성남시장, TV조선 경영대상 스마트도시 분야 수상…AI· 자율주행 ... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779891
+- 속초 조양동 도로서 택시와 오토바이 충돌…운전자 강릉아산 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779886
 - 로봇이 잡초 제거, 트랙터는 자율주행 … AI, 논밭 갈아엎다 (donga.com) https://www.donga.com/news/Economy/article/all/20261211/135186131/2
 - 사람보다 생산성 높은 ‘무인 건설기계’, 현장 누빈다 (donga.com) https://www.donga.com/news/Economy/article/all/20261211/135186125/2
 - 마세라티, 2028년 E세그먼트 SUV 시장 복귀... 신형 르반떼 출격 대기 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000003228
@@ -98,10 +100,10 @@
 - [시사천국] '거짓말'과 '개소리'는 어떻게 다른가…문학이 써내려간 인... (cpbc.co.kr) https://news.cpbc.co.kr/article/1177652?division=NAVER
 - “회장 눈밖에 나 지하주차장 근무” “툭하면 폭언”…쏟아지는 ‘이... (hani.co.kr) https://www.hani.co.kr/arti/society/labor/1291688.html
 - ‘이해욱 갑질’ 제보 46건…“지하주차장 책상 놓고 근무” “개XX야” (hani.co.kr) https://www.hani.co.kr/arti/society/labor/1291688.html
-- 美무역대표 "韓, 中부품 세탁해 美서 이익"…'표적 관세' 역설 (newsis.com) https://www.newsis.com/view/NISX20261211_0003906160
-- 도구로보틱스, AI 순찰로봇의 현장 적용 성과 인정…경찰청장상 등 3관... (venturesquare.net) https://www.venturesquare.net/1136708/
 
 ## 최근 IT 소식
+- 뉴섬, AI 긴급 정지 계획 마련 지시했지만…모델을 끌 권한은 아직 캘리... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182591
+- 해리 왕자·마크롱·빌 게이츠 등 개인정보 노출 의혹…英내무부 조사 ... (news1.kr) https://www.news1.kr/world/europe/6384603
 - 샤오미 AI 글래스 프로, 코받침 카메라로 시선 읽고 홍채로 결제…2,799위... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182589
 - 공공 웹사이트 신청 버튼, 색 외 단서도 필요 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=420446
 - 비트코인 빨리 풀려면 양자컴 13대 필요, 이마저도 없는 기술 (joongang.co.kr) https://www.joongang.co.kr/article/25486915
@@ -120,5 +122,3 @@
 - '합종연횡' 나선 K-방산…AI·무인체계· 반도체 동맹 가속 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=357223
 - ‘AI 부채 공포’에 코스피 5% 급락… 외국인 2.7조 팔아치워 (chosun.com) https://www.chosun.com/economy/stock-finance/2026/12/12/INWDM4DWGBFTVEXBAU6UEJVMAE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - AI칩 밀반출 막으려… 엔비디아, 판매 대신 임대 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/12/R4RUZRAL4JHSZH7LI2TTHFAQRE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 두산 오너 5세 박상수·박상우 나란히 상무 승진… 반도체 ·미래사업 담... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779826
-- 美 라스베이거스에서 새해 업무 보고받는 기관장들 (chosun.com) https://www.chosun.com/national/weekend/2026/12/12/PSZAQH6MGJAUJNIBU6BYENDTYE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news

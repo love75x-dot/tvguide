@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-12 02:08 (한국 시간)
+갱신: 2026-12-12 03:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 311건) · 많이 다룬 방향: 주의, 방법, 추천, 절약
+- **김장** (계절 살림, 기사 312건) · 많이 다룬 방향: 주의, 방법, 추천, 절약
 - **난방** (계절 살림, 기사 50건) · 많이 다룬 방향: 추천, 주의, 방법, 절약
 - **곰팡이** (청소·세탁, 기사 22건) · 많이 다룬 방향: 주의
 - **보일러** (계절 살림, 기사 18건)
@@ -33,6 +33,8 @@
 - 할인행사: 블프, 십일절, 코세페, 쓱데이
 
 ## 최근 리빙 소식
+- 한전 태양광 발전량 추정 특허에 관심…에너지공기업 기술 123건 무상 이... (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=420482
+- [기자수첩] 김장 나눔 사진을 찍은 뒤, 정치인은 무엇을 했나 (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94271
 - 12/12~ 12/13 이마트·홈플러스·롯데마트·코스트코, 휴무일·영업하는... (newskr.kr) http://www.newskr.kr/news/articleView.html?idxno=108803
 - 등유·LPG 난방 가구 14만7000원 추가 지원…에너지바우처 신청 마감은? (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=634629
 - 부평구, 성촌의 집에 17kW 태양광 설비 설치 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779766
@@ -51,5 +53,3 @@
 - 씨스코 안성 취약계층 난방 비 500만원 기탁 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3086620
 - 英 기자가 전북 완주까지 찾아간 이유…가디언, 한국 김장 문화 보도 (munhwa.com) https://www.munhwa.com/article/11638139?ref=naver
 - 광주국세청, '사랑의 김장 나눔'으로 지역사회에 온기 더해 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6620728?utm_source=naver&utm_medium=article&utm_campaign=20261211193928
-- 떠나지 못하는 홈플러스 상인들…단전 위기 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736659&ref=A
-- '사랑의 김장 나눔' 광주국세청 봉사·기부 훈훈 (newsis.com) https://www.newsis.com/view/NISX20261211_0003906028

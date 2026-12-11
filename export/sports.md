@@ -1,12 +1,12 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-12 02:08 (한국 시간)
+갱신: 2026-12-12 03:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **안세영** (기타 종목, 기사 157건) · 많이 다룬 방향: 경기 결과
+- **안세영** (기타 종목, 기사 158건) · 많이 다룬 방향: 경기 결과
 - **K리그** (축구, 기사 63건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
 - **구자욱** (야구, 기사 61건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
-- **손흥민** (축구, 기사 57건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **손흥민** (축구, 기사 58건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **이강인** (축구, 기사 37건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **김민재** (축구, 기사 26건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
+- **김민재** (축구, 기사 27건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
 - **KBO** (야구, 기사 14건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
 - **KLPGA** (골프, 기사 13건) · 많이 다룬 방향: 경기 결과
 - **김도영** (야구, 기사 13건)
@@ -19,9 +19,9 @@
 
 ## 지금 스포츠 이슈
 1. **안세영** (언론사 57곳)
+   - '175주 세계 1위' 안세영의 충격 탈락…야마구치-천위페이 맞대결서도 ... https://www.xportsnews.com/article/2228201
    - 안세영 이 졌다… 57연승 마감 https://www.donga.com/news/Sports/article/all/20261212/135187306/2
    - '충격 예선 탈락' 경악! '세계 최강자' 안세영 이 무너졌다, 또 중국 선수... https://www.mydaily.co.kr/page/view/2026121119393616408
-   - '눈물 폭발' 안세영 "왕즈이가 너무 잘 했다…한순간 모든 게 무너져" https://www.xportsnews.com/article/2228274
 2. **충남아산** (언론사 26곳)
    - 변성환 전 수원 삼성 감독, 충남아산 사령탑으로 새출발…'눈물의 이별... https://www.xportsnews.com/article/2228256
    - 변성환 前 수원 삼성 감독, 충남아산 감독에 취임…“공격적인 축구로 ... https://sports.donga.com/sports/article/all/20261211/135187066/1
@@ -44,6 +44,11 @@
    - '톨렌티노 21점·안영준 부상 복귀 맹활약' 서울 SK, 부산 KCC 꺾고 단독... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436607
 
 ## 최근 24시간 스포츠 소식
+- '175주 세계 1위' 안세영의 충격 탈락…야마구치-천위페이 맞대결서도 ... (xportsnews.com) https://www.xportsnews.com/article/2228201
+- MLS 올해의 감독은 뭔가 다르다..." 손흥민 ? 축구는 팀 스포츠..물론 함께... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700508
+- "이적료? 1억 유로 내놔!"…노르웨이 MF 대체 누구길래? 아스널 제대로... (xportsnews.com) https://www.xportsnews.com/article/2228270
+- '진짜 큰일났다' 김민재 의 바이에른 뮌헨 스쿼드 어떻게 꾸리나...올리세... (goal.com) https://www.goal.com/kr/뉴스/a/blt5264c4c43a8fc673
+- ‘2치킨’ 디플러스 기아, PMGC 첫날 선두… PGC는 지케이 4위 (kmib.co.kr) https://www.kmib.co.kr/article/20261212500020
 - "술집 여자 같다, 노출병 걸렸나?" 댓글 폭력 시달리던 '173cm' 비치발리... (xportsnews.com) https://www.xportsnews.com/article/2228301
 - [오피셜] AT마드리드 '충격' 공식발표, 이강인 어깨 더욱 무거워졌다...... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1734444
 - 이강인 아틀레티코 초비상! 레알 마드리드 더 강력해진다..."'십자인대 ... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700507
@@ -69,8 +74,3 @@
 - ‘무적’ 안세영 도 사람이었다 (chosun.com) https://www.chosun.com/sports/sports_general/2026/12/12/V45QXO2N55GR5EXCDCP7WDAICY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - '이럴 수가' 안세영 시즌 두 번째 패배→뜨거운 눈물…의미심장 '여제'... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121117564797575
 - 중국 5-0 대파한 '스페인 U-17 에이스' 툰카라 포부 대단하다..."바르셀로... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700505
-- 흥국생명, 외인듀오 41점 맹폭... 2위팀 도로공사에 접전 속 승리 (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326585
-- 김혜성, 133억 못 받나? LA 다저스 방출설 日도 주목…"입지가 점점 좁아... (xportsnews.com) https://www.xportsnews.com/article/2228035
-- 안세영 , 中왕즈이에 0-2 패… 57연승 행진 끝 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2030146
-- 연봉 '6억6000만원' 인상에 선수도 놀랐다, 김진욱-김건우 무너트린 일본... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-11/202612110100071240005503
-- [IS 목동] ‘ K리그 2 MVP’ 에울레르 “팬들에게 직접 승격을 보여드리고... (isplus.com) https://isplus.com/article/view/isp202612110133

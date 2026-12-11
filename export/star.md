@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-12 02:08 (한국 시간)
+갱신: 2026-12-12 03:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '굿파트너2' 지승현, 재혼 아내 김소은 외도 용서했다…장나라에 '소송... (기사 6건) https://news.nate.com/view/20261211n31118
 - 류효영, '싱글대디' 이태성과 만남에 가족 반대 있었다…결국 눈물 ... (기사 5건) https://news.nate.com/view/20261211n30985
@@ -7,7 +7,7 @@
 - 황광희, 성형 후유증 이 정도였나…"비 오면 얼굴 실리콘 위치 다 느껴... (기사 1건) https://news.nate.com/view/20261211n30902
 - 걸그룹 또 결혼한다…역주행 주인공 유정, ♥금융맨과 웨딩화보 공개 (기사 1건) https://news.nate.com/view/20261211n27857
 - "조커 같아"·"실 리프팅 부작용" 황정음, 180도 달라진 얼굴…어떤가 봤더... (기사 1건) https://news.nate.com/view/20261211n25679
-- "결국 19금 청불 판정, 수위 너무 심하다" 송혜교 주연, 700억 베팅…어떻... (기사 1건) https://news.nate.com/view/20261211n18639
+- "결국 19금 청불 판정, 수위 너무 심하다" 송혜교 주연, 700억 베팅…어떻... (기사 2건) https://news.nate.com/view/20261211n18639
 - 박나래, 또 한 번 '피바람' 부나…'주사 이모' 수사팀 재편→유통 경로까지... (기사 1건) https://news.nate.com/view/20261211n24010
 - 이서진, '25살 나이차' 정연 '장난'에 당황…"한지민에 교육 받았냐" ('그... (기사 2건) https://news.nate.com/view/20261211n30200
 - '김해준♥' 김승혜, 출산 3달 만에 안타까운 소식 전했다…"최근에 단유, ... (기사 1건) https://news.nate.com/view/20261211n25684
@@ -15,14 +15,17 @@
 - "비는 결혼해서 애 둘인데 나는 뭘 하고 있지"…성시경, 마흔여덟에 털어... (기사 1건) https://news.nate.com/view/20261211n29434
 - [단독] 김유정, 알고보니 1억원 기부…"독립기념관+보훈청, 조용히 후원" (기사 1건) https://news.nate.com/view/20261211n10926
 - '故서희원 사별' 구준엽, 근황 공개됐다…14kg 빠지더니 눈물만 '강원래... (기사 1건) https://news.nate.com/view/20261211n18344
-- 기안84, 달리다 말고 택시 잡았다…"내가 왜 뛰지" 런태기 고백[나혼산] (기사 2건) https://news.nate.com/view/20261211n31296
 - "중식여신은 개뿔" 윤남노, 박은영 연락처 저장명 공개…현실 남매 케미 (기사 1건) https://news.nate.com/view/20261211n25225
 - 허니제이♥정담, 딸까지 힙함이 남달라…가족 여행이 패션 화보 그 자체 [... (기사 1건) https://news.nate.com/view/20261211n19147
+- 전현무, 하정우에 연애사도 싹 풀었는데…"결혼식 초대 못 받아" ('전현무... (기사 1건) https://news.nate.com/view/20261211n31030
 - "술집 출신" 차희연, '모친상' 34기 영숙 향한 유흥업소 발언에 비난 폭발 (기사 1건) https://news.nate.com/view/20261211n11036
 - 정시아 '183cm 농구선수' 子 준우 "24살에 결혼하고파…이상형은 엄... (기사 1건) https://news.nate.com/view/20261211n29651
 - 주진모♥민혜연, 2세 성별 아들이었다…"벌써 콧대 있어, 두상 잘생겼다" (... (기사 1건) https://news.nate.com/view/20261211n29340
 
 ## 최근 연예 기사
+- 굿파트너2 : 장나라, 의뢰인과 상간남의 육탄전 틈타 김혜윤에게 증거 채집 지시! (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcFI5eEVvT2Nhd3pvWFFuYi10VGdzeHhZQlBGUVE2QldIekV3ZEtUSTdXQm1JZ2RKbExWUTFKWVpFbGRQSmZWN3I0ZEZOOHpfclNmQ1RlN0g1UzlXcDJCczY2NzFZejFLMFBDYTg0MGdKbXRRR19NbU1hWUVhTTNJcnBTUGJ6M1NE?oc=5
+- [8회 예고] “자격 없는 부모들 실격시키는 법” 장나라, 부모 책임 저버린 ‘상간자’에게 날 선 일침♨ (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUFdnVUNYUURYTFFTWlVsaVFqcFlRX3ZlQWNWbWQwZXZDOWcxeThBN0RscGdEOUtXUExpU1Z0d3Q1d2RHX3U0R1N1a09CM0I4anJqSWx4SVhVS0NZWF8ybUJWTmM0cmItRkZobzNmbkVnckJUR29Oc3RTNGlSenhmaGFHZi1pc29q?oc=5
+- '숏플로우' 비에이블컴퍼니, 연세대 AI 수업서 숏폼드라마 노하우 전수 (머니투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE9sVXZKVlZsT3FtU1g2bFR6WWlxcHRQbEVHN2xuQU9hbXJfTWtlc2NRNFdLbkZpdUlsdDZxSll6cjhWZFNsaVhuQXNzaE1ldV9MdTlsQlZacW5fTDRJVWx5WXlNZUlabUFKOS1yatIBckFVX3lxTE1zZ2pyMURkMWllMjFLVEVWN0pBeENMOEVOWGcwSHdpUWVkZnB0a0d1TExnVVkybWRWeXdaMUFqVmx1VEE1LWNiS2NPRHFrMkFRNWpoM3VnWTdZanFPNTlBUnloUGQwMzVUSThFNXRnYi0zdw?oc=5
 - '런닝맨' 멤버들, MZ세대 '영포티 금지 목록'에 발끈, 월동 준비 레이스 예고 (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE9XYnFITVFfMW9FRWtmcV9LekVEdTFUbXZKOXBHUmNwYXJkdEJOSVU0RUhMQmdIX25YdVptSXlQeTE0NFdJcnNqbWpEUUJUUDF2R1h4SC1iQ1c3TF9zRGZ5cG40UkFUaEFnNDh6d0lB?oc=5
 - "다시 드라마 해달라" 김민정, 36년 배우 활동 중단 속..복귀 요청 눈길 [핫피플] (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mcHowczZha1lEclFGRTRfWDdIcVp2cmR4aFNUMzExSTRpR21WQVhQUVJQSGZ4TldvdHE0clozSnE4OURidllfLUtYZWZfSktMcVBVQg?oc=5
 - 2026 SBS 연기대상 1차 티저 공개, '김부장'부터 '굿파트너2'까지 흥행 9작 집결 (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTFA1T0RDbEhHZ1g3aXREMnNfaGdEaXJ4OWRNamFPa1N0Y2FELXJtbVRWWDBHemxLQ1BabTJfbXdrMlh6S2ltOWNYNGFfVWpNeEI0V2YwVW9RVWRqZHllM3FlTTY1bnpIa3loek5qRW1R?oc=5
@@ -32,6 +35,7 @@
 - 기안84, 지예은과 노래방서 열창...마흔살 아기 현무 사진에 웃음 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uVDk1NzY3czdKd1lxYW1NOE9xTG53TVM0U0ZMOTBQc1VNbFBJaWF1Z1VIMGZ2c0Z4Wlp4MTRKbGxEdUtQV1AwWmpqYVYwR0VZOFJYYndoWnRpR2E2SUJDYXZVLTlqUQ?oc=5
 - SAY MY NAME社区帖子 - 태국 드라마 ost 연습영상 보냈습니당~ (Weverse) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XVVladEpwVjJ4ckg4LVZsMjBtVjBNT01mSlp4c2FVdm4xRHp2M2oyQlVPRG50cFNReW5NYXRiREYwX09paHFPX2FjaHpuV18wcWhOMWdXWUo3UUVGX0sxeDR4TjVSYWc?oc=5
 - SAY MY NAME社群貼文 - 태국 드라마 ost 연습영상 보냈습니당~ (Weverse) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JYVMzMG5QbmM4SDlEVXJQMVFaejZWenZvbldDZ3h0NVFrN0s1OGcyakd5a3RYM3h3d25teWdKVmNvTVhTb1JmUjJzQWU3TjRqUDY0Z1U0YmpOajVNZmtHbmpRSGVWaUk?oc=5
+- 방송 조작 논란 서은수 8년만에 해명 "진짜 꽃 받았다" (뉴시스) https://news.google.com/rss/articles/CBMieEFVX3lxTE1WTnUtcWRMdWNlenZhZWF5eXI5MlBYWkpnakF1c2w1LWZVUUVTQ2NWWUlpNnhwQTBpQ1gyTVA3UDk3LUdGS1JoTXB2VUlxN0s4aWYxMURPOU1mWENfM3dHVE9sbEhyeWVXQ3V4VlMwTWtUX21GdHg1U9IBeEFVX3lxTE1WTnUtcWRMdWNlenZhZWF5eXI5MlBYWkpnakF1c2w1LWZVUUVTQ2NWWUlpNnhwQTBpQ1gyTVA3UDk3LUdGS1JoTXB2VUlxN0s4aWYxMURPOU1mWENfM3dHVE9sbEhyeWVXQ3V4VlMwTWtUX21GdHg1Uw?oc=5
 - 성형 부작용 고백한 황광희 "비 오면 실리콘 느껴져" (뉴시스) https://news.google.com/rss/articles/CBMieEFVX3lxTE5NMEJ0WnFNWmVjWVZuR044SWJEc2RJdXJJUDNEdDluakdaSEFxRnBmaldrSUR6SkE3YVJRTFJhUjI3N3NKSFgxaGQ3ZzVVREhtQlFfbHBwUWt3aThYaWtJYVJ1UkxVNEpfZWZFd3Q3dGVwWW9NN2tESNIBeEFVX3lxTE5NMEJ0WnFNWmVjWVZuR044SWJEc2RJdXJJUDNEdDluakdaSEFxRnBmaldrSUR6SkE3YVJRTFJhUjI3N3NKSFgxaGQ3ZzVVREhtQlFfbHBwUWt3aThYaWtJYVJ1UkxVNEpfZWZFd3Q3dGVwWW9NN2tESA?oc=5
 - 지예은♥바타, 오늘 유재석 사회로 결혼…동갑내기 부부 탄생 [MD투데이] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uODRtbE82MEtneW9icERISVBnQm9UcFhnb0s5MGJweHhkaWdRWTRPRndOd3U4Yk9TWGRCX0hTM2dNcTJjckhxYlEzek9Xa0tiOHBsR3FHbnhTSjIyVUlqQXRCdnBmdw?oc=5
 - 멜로망스 김민석, 어쩌다 KBS 뉴스면에 떴나...연예계 동료들도 폭소 (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxOUUlnc0ROZzduY20tX3dWZ21sNmtxRzN0TzBYTHZmZEZDcnd1OWJ3ZmJTSHpySk5OT0VVZlB2QjE0NXhrSWVfZXdMQnNGMkd1WG9ocUdJYWh2dVdaLWsyZkZZVlRfTmZPVllKNmlPcjBpNmRxYkxXZlo2aGlhQ1lQZW50U2JOQlZiLUFBeE9GQQ?oc=5
@@ -39,17 +43,13 @@
 - [연예리포트] 송혜교·공유 신작 공개, BTS 세계 1위, 진선규 국제상 수상 (강릉뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTFBZNF9ZUzRCekpBNU9mY3RGVE9SYjZwWFV3bjRwNURSR0hjano1Sk5yNUQ1MF9HT3NmV3ZoZElXT01UNVJFSmtFeXl3czRCa09nU1VnaFRMVXBnQ1lKV3NXTzBVVmtSUk9nd3U3M1haRQ?oc=5
 - 김요한·오연희 낚시터 상견례…아버지 “며느리를 잡아놓고 가야지” (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE1QT1VnVjNrUll4Q3ZGSTRsaUQzVTZTMU1MdGdfMlo3ZWRnc3czVUFvcG1qUW05SVN1eFFMQ2p3MHJQOEYwOVRjanFqeHNxZ1JkVUJCaGNZVnZpV2lEbEJMNmpDenAxSDlhNmIxQw?oc=5
 - 굿파트너2 : [배신 엔딩] “배신은 항상 재발합니다” 장나라, 지승현의 이기적인 선택에 반복되는 상처 (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTFBnY3dHZ0t6WGVqOUZ1Qy0xQTNFenltc2RwMzUtTnlmMG9WTjFuM0ZaNjhWdTFuUVNldHNqYURIUk1TZlpmT3RiaUlXRUZoclhTWWkzQm1tVHJMUk5teUxtX2xpZGdDYWNiajQzR3ZuVEcxQ0RuLW5B?oc=5
-- “초대를 해야 가지” 황보라, 시아주버니 하정우 결혼식에 전현무 ‘대리 초대’ (‘전현무계획4’) [종합] (TV리포트) https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rdU1CNDRYVmdFMXFHazFtZFUxRHJMR0dUWGpNTWNMN3JTM3VHcWk0dGp1MmtMR3N1UGlRdDhIX2lsZEdzbWdOYVY5OTdyd1QzY2JWdGY0TXdDMklseVHSAWNBVV95cUxPQVdZZTZmZEh4OTdmZVByRkVsM3pLYmpvM3pSbkNaU25GV2JSR1RleVNJSDJaUmJfLUhfVWRsMzIyd2E5WHFDT053Y1VkbUQ4bV9GZVpVZUMxUjRCZlZUNEdFLW8?oc=5
 - ‘엄마가 미쳤어요’ 53회 전국 11.9%·수도권 10.4%, 닐슨코리아 자체 최고 경신 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE04MW42dUxhbE1vc2JNZ2tCM3Zrc3p2N0Fka1ZqWTg4RnBVY3MtNktUbWRPTEJkN1hPdFRncXFQbXBQX0VzUkpWenFsdV8tSWl6N1d2LVh3?oc=5
 - 황보라 "하정우♥차정원 12월 결혼, 난 알고 있었다" (전현무계획4) (www.xportsnews.com) https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4YkJDaU5nRVgtVTBYaGtWNDRzMmRGaUVhWFgzQ1E0SURGWTQ1SzBScXdiNzZuVGpmOGdLQkZNa01BVkdtM2laUzhpYzBvYUZiOFFhNQ?oc=5
 - 이은성 결혼 소감 "직접 만나게 될 줄은 정말 몰랐는데…" (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KdzRGeFNyVG1OWVdCdERYV09zU0Q3SlBJNVl0TmVWVFNQaVRtTVlhVjlVR0VsOU9kOUstSW9yZF9hRjE5ZFpndnVXV2hFTjNHMENhYg?oc=5
 - 허찬미 '가버린 사랑' 선곡해 애절한 무대...처절한 보이스에 감탄 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5feVNaOG9McDNfaTlUdTBJWXU0WlliNDlhZ2xkSnFsNmszdWk3NTgwbVVhOEhCOHI3M2N3Y2RON09TdlBIYzZYd3F1T3cybndzV0dNcGdDREFZYVRHM2phR3JFOHdxQQ?oc=5
 - ‘나혼산’ 이주승 母, 피부 시술부터 음악까지…전현무와 내적 친밀감 UP (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ncHA3R180YWE2a21qbUpwU19xV1FtS2djSEEwWjlaMk1KRUZNczIzMDBjSmlTRk9OdmNUNjJvQ3BwTWxERzJTZkRqOXVocVVCUUhzdXgxS0ZnWTE2eng4cw?oc=5
 - 지승현, 김소은에 소송 취하..."두번 이혼한 부모 될 순 없어" [굿파트너2] (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jUUZSQkRWY0JURlQxZW11czMtUmJJUU1wUm5QaG1iX3c2TTBTWk1ySVdkeWpXZVNyVFBRYy1SVE5XNk1iVk50ajkwc2lIbjJKa01FbjNfZE5Wb1hvV0c2WDFYZnFUdw?oc=5
-- 황보라, 하정우♥차정원 12월 결혼 언급 "알고 있었다" [전현무계획4][★밤TView] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxONGdqanI5UnoxNHptN0RBc0xQUkFUT2dFR1B4cWw5Y0t3ZExjeFFSSnp5TnNPM2xITE1EOTEzVWtFNHdPLUt3TzRCdC03MkN5b2JBdVdkMU80ODlNNDBOMnREOVI4ZW1CQ0dBVk9tckxzcmgyOVlXdFU3R1RSMm02cg?oc=5
 - 전현무, 하정우에 연애사도 싹 풀었는데…"결혼식 초대 못 받아" ('전현무계획4') (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxQZFRpVFdaNlkwQ19LTGNVQTFXM3NZc3FYelFHdElhTEh6Y18yay1iYlVrUnZUNkVjRElSd2FnNkhFQnZwal8zQWh3ckZNODdaZXYxYjB1MkNyQnE4aTBHSDVoWUtSTEltRDlhckFXaXZEa3d0N1BUTV83SnZPUnVzNzd3UkU?oc=5
 - 정진욱 경남대 교수, 경남도 문화상.··· 60여 년 춤 외길 결실 (https://www.newfilenews.com/) https://news.google.com/rss/articles/CBMibkFVX3lxTE5pLTlXSzRBOXdzNENYallDekZKZG5Sd2g2LVp1S1BPNURjSzNUZDZ2WFhfUjdJVnpkdTB3RkE1RjRuelVJNXdSeDRHNFJWZklwNnhHb24tWExnNlFTUzRoYWttRS1iODJZQUU4bU9n?oc=5
 - '굿파트너2' 권혁, 학원 문 닫고 사라져...김소은, 전화했지만 "없는 번호" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE84Qm9UZkQ5UzNPY3FZNXEzV21xcGZDUFFsY1kzYU16ZGtWMjhiNXViaXZRTm9HZ0U1cFhlWGdyOURUSGJ0a3dWdEc4Yy1Zam15b3BnbWZvVUxJVTVUaHphY2pWck9iZw?oc=5
 - '100일의 거짓말' 김유정, 일본 여행 근황 공개… 드라마 종영 후 근황 눈길 (금강일보) https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rTUN6OUtHMVZQNDNYNTJEWi1mTk5tNzRxZXBoTW9JV1NTUmxGZ3pfMHlrT2I4T0U4WHo2OGtpellaT2UwTUd0TGE0U3hNVUhUYmdHcGU3VnFKRWl5aTdvc2wtWnNEMU0x?oc=5
-- 한준우, 아내 외도 의심해 리봄 찾아와...갓난아기 데리고 모텔 간 아내 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE15N1hNVU5QTmlNaHVod2xrWUFYd1BOT29yczc4S1ViRUp5SC1WOS1ISGlfUkt4R2dLS08xWXM2WVA2djZWTGx3M204U014S3lvdnFaYzB6eUlBZU9jalp3WUIwbk1hZw?oc=5
-- ‘불타는 금요일’ 트롯 유니버스 대통합! 김용빈→이소나 첫 합동 무대 포착 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE02YkczYUlzcGtXOXB2MzlrOGxiUHR3cFhFN0N2eHM2N180eS01Z2k1MGs4Z2xYQ0xUQ1hlbXZpei00VFJCbzBLODN1OHJySXBjRWJEeW91WVA1aXBVS1gxeg?oc=5

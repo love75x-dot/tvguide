@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-12 02:08 (한국 시간)
+갱신: 2026-12-12 03:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 56건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
@@ -9,8 +9,8 @@
 - **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **커피** (식품·제철, 기사 9건) · 많이 다룬 방향: 효능, 부작용, 먹는 법, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 에 좋은
 - **감기** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
-- **다이어트** (운동·생활, 기사 7건) · 많이 다룬 방향: 에 좋은
 - **고혈압** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
 - **당뇨** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 - **관절염** (질환·증상, 기사 4건)
@@ -18,6 +18,8 @@
 - **우유** (식품·제철, 기사 4건) · 많이 다룬 방향: 먹는 법
 
 ## 최근 24시간 건강 소식
+- 살 빼려면 술부터 줄여라?…안보현이 밝힌 다이어트 습관 (newsis.com) https://www.newsis.com/view/NISX20261209_0003902052
+- “췌장암 진단 후 3개월 만 사망”… 처음 겪은 증상, 뭔지 봤더니? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101386.html
 - “몸에 발암물질 쌓일라”… 화학과 교수가 경고한 ‘해산물’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101315.html
 - 번지는 독감 , 환자 7주째 증가-입원 7년새 최다 (donga.com) https://www.donga.com/news/Health/article/all/20261211/135187287/2
 - “한 끼도 안 먹었다” 송가인, 살 빠진 비결일까… 대사 건강에는 독 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101336.html
@@ -46,5 +48,3 @@
 - 인천시교육청, '2026 인천교육정책 연구 콘퍼런스' 개최 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779715
 - “뜻밖의 콜레스테롤 개선 효과”… 운동 후 ‘사우나’ 하면 좋아 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102396.html
 - 기운 없을 때 찾는 '누룽지삼계탕'… 미처 몰랐던 건강 효과 3가지 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71250
-- 하남시, 고혈압·당뇨병 관리체계 2027년부터 전환 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779705
-- 다 쓴 마운자로, 감기약 어디에 버릴까…"폐의약품 수거함에" (mbn.co.kr) http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5235884

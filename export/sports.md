@@ -1,12 +1,12 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-12 01:08 (한국 시간)
+갱신: 2026-12-12 02:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **안세영** (기타 종목, 기사 154건) · 많이 다룬 방향: 경기 결과
+- **안세영** (기타 종목, 기사 157건) · 많이 다룬 방향: 경기 결과
 - **K리그** (축구, 기사 63건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
 - **구자욱** (야구, 기사 61건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
-- **손흥민** (축구, 기사 56건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **이강인** (축구, 기사 35건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **김민재** (축구, 기사 25건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과
+- **손흥민** (축구, 기사 57건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **이강인** (축구, 기사 37건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **김민재** (축구, 기사 26건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
 - **KBO** (야구, 기사 14건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
 - **KLPGA** (골프, 기사 13건) · 많이 다룬 방향: 경기 결과
 - **김도영** (야구, 기사 13건)
@@ -15,18 +15,18 @@
 - **이정현** (농구, 기사 9건) · 많이 다룬 방향: 부상, 대표팀
 - **T1** (기타 종목, 기사 7건)
 - **김주형** (골프, 기사 7건) · 많이 다룬 방향: 경기 결과
-- **피겨** (기타 종목, 기사 7건)
+- **최정** (야구, 기사 7건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 
 ## 지금 스포츠 이슈
 1. **안세영** (언론사 57곳)
-   - ‘무적’ 안세영 도 사람이었다 https://www.chosun.com/sports/sports_general/2026/12/12/V45QXO2N55GR5EXCDCP7WDAICY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - '이럴 수가' 안세영 시즌 두 번째 패배→뜨거운 눈물…의미심장 '여제'... https://www.mydaily.co.kr/page/view/2026121117564797575
-   - 안세영 , 中왕즈이에 0-2 패… 57연승 행진 끝 https://www.m-i.kr/news/articleView.html?idxno=2030146
+   - 안세영 이 졌다… 57연승 마감 https://www.donga.com/news/Sports/article/all/20261212/135187306/2
+   - '충격 예선 탈락' 경악! '세계 최강자' 안세영 이 무너졌다, 또 중국 선수... https://www.mydaily.co.kr/page/view/2026121119393616408
+   - '눈물 폭발' 안세영 "왕즈이가 너무 잘 했다…한순간 모든 게 무너져" https://www.xportsnews.com/article/2228274
 2. **충남아산** (언론사 26곳)
    - 변성환 전 수원 삼성 감독, 충남아산 사령탑으로 새출발…'눈물의 이별... https://www.xportsnews.com/article/2228256
    - 변성환 前 수원 삼성 감독, 충남아산 감독에 취임…“공격적인 축구로 ... https://sports.donga.com/sports/article/all/20261211/135187066/1
    - K리그2 충남아산, 제6대 사령탑에 변성환 전 수원 삼성 감독 선임 http://www.yonhapnewstv.co.kr/news/AKR20261211193810slW
-3. **구자욱** (언론사 21곳)
+3. **구자욱** (언론사 20곳)
    - '구자욱 보상선수' 박시후는 박진만 픽? "잘 쓸 수 있을 듯"…타자보단... https://www.spotvnews.co.kr/news/articleView.html?idxno=1024855
    - '308억' 구자욱 떠나보내고도 ‘300홈런’ 김재환 아닌 통산 6승 투수 지... http://www.osen.co.kr/article/G1112922296
    - 삼성, 구자욱 보상 선수로 좌완 투수 박시후 지명 http://www.yonhapnewstv.co.kr/news/MYH20261211212616NRu
@@ -44,6 +44,19 @@
    - '톨렌티노 21점·안영준 부상 복귀 맹활약' 서울 SK, 부산 KCC 꺾고 단독... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436607
 
 ## 최근 24시간 스포츠 소식
+- "술집 여자 같다, 노출병 걸렸나?" 댓글 폭력 시달리던 '173cm' 비치발리... (xportsnews.com) https://www.xportsnews.com/article/2228301
+- [오피셜] AT마드리드 '충격' 공식발표, 이강인 어깨 더욱 무거워졌다...... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1734444
+- 이강인 아틀레티코 초비상! 레알 마드리드 더 강력해진다..."'십자인대 ... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700507
+- [오피셜] 터질 것이 터졌다! '5골 먹은' 김민재 , 이런 시련까지…'머리... (xportsnews.com) https://www.xportsnews.com/article/2228308
+- 3전4기 첫 승격 도전 이랜드, 오늘 운명의 일전 (donga.com) https://www.donga.com/news/Sports/article/all/20261211/135187309/2
+- 주장 자청한 최정 “문학구장 마지막 시즌, 우승으로 장식” (donga.com) https://www.donga.com/news/Sports/article/all/20261212/135187311/2
+- 안세영 이 졌다… 57연승 마감 (donga.com) https://www.donga.com/news/Sports/article/all/20261212/135187306/2
+- '충격 예선 탈락' 경악! '세계 최강자' 안세영 이 무너졌다, 또 중국 선수... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121119393616408
+- 깜짝 공식발표! ' 손흥민 대놓고 밀어 주기' 부활 위해 제대로 칼 갈았다... (sportschosun.com) https://www.sportschosun.com/football/2026-12-11/202612110100070620005461
+- '와' 150억 내놨다! "월급 밀렸어?" 회장이 개인 재산 담보로 거액 조달... (xportsnews.com) https://www.xportsnews.com/article/2228162
+- '308억 사나이' 떠난 빈자리, 왜 외야수 아닌 투수였나…삼성 박시후 지... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-11/202612110100071650005526
+- '눈물 폭발' 안세영 "왕즈이가 너무 잘 했다…한순간 모든 게 무너져" (xportsnews.com) https://www.xportsnews.com/article/2228274
+- 아카이빙북 '미궁의 설계자', 출간 직후 알라딘 예술·대중문화 베스트... (abcn.kr) https://www.abcn.kr/news/articleView.html?idxno=95585
 - [오피셜]아틀레티코 마드리드 충격 '공식발표', 이강인 최악의 소식 나... (sportschosun.com) https://www.sportschosun.com/football/2026-12-12/202612120100071750005531
 - 제2의 손흥민 은 양민혁 아닌 윌리엄스 바넷이었다...데 제르비 "팬들과... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700506
 - [오피셜] 깜짝 '공식발표', 이강인 독박축구 또 터지나…7골 5AS 바에나 ... (xportsnews.com) https://www.xportsnews.com/article/2228307
@@ -61,16 +74,3 @@
 - 안세영 , 中왕즈이에 0-2 패… 57연승 행진 끝 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2030146
 - 연봉 '6억6000만원' 인상에 선수도 놀랐다, 김진욱-김건우 무너트린 일본... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-11/202612110100071240005503
 - [IS 목동] ‘ K리그 2 MVP’ 에울레르 “팬들에게 직접 승격을 보여드리고... (isplus.com) https://isplus.com/article/view/isp202612110133
-- 독일서 김민재 에 맹비난 쏟아지는데...콤파니 감독은 달랐다 "한두 명 탓... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102156
-- 눈물 흘린 안세영 “한 번에 무너진 느낌…아직 적응 안 된다” (isplus.com) https://isplus.com/article/view/isp202612110138
-- 안세영 결국 울었다, 세계 최강도 버거웠던 대기록의 무게... 외신도 주... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/12/2026121123530437185
-- [오피셜] 이변 없는 공식발표, ‘韓 국가대표 수비수’ 김민재 뛰는 바... (goal.com) https://www.goal.com/kr/뉴스/a/blt640249eb680a423b
-- 이소희·백하나, BWF 파이널스 4강 진출…'왕중왕전' 3연패 도전 이어간... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16299207
-- '구자욱 보상선수' 박시후는 박진만 픽? "잘 쓸 수 있을 듯"…타자보단... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024855
-- [버디 or 보기] LPGA 서 더 잘나가는 일본… K골프 체질 개선해야 (kmib.co.kr) https://www.kmib.co.kr/article/20261211500594
-- ‘ 이강인 에게 왜 이러나’ 스페인 언론도 주목했다…PSV 거친 태클 2번에... (osen.co.kr) http://www.osen.co.kr/article/G1112922352
-- '강한 2번' KIA랑 참 잘 어울리는데…'홍창기→박재현+김도영+카스트로... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553778597
-- KBO 가기 싫었나, 아시아행 거부하고 마이너 계약이라니…직장폐쇄에도... (osen.co.kr) http://www.osen.co.kr/article/G1112922361
-- ‘왕즈이만 만나면 꼬인다’ 안세영 , 또 다시 천적에 발목 잡히고 끝내... (osen.co.kr) http://www.osen.co.kr/article/G1112922334
-- '308억' 구자욱 떠나보내고도 ‘300홈런’ 김재환 아닌 통산 6승 투수 지... (osen.co.kr) http://www.osen.co.kr/article/G1112922296
-- [k1.told] 포옛 이어 벤투까지 품었다...승부수 던진 전북, 성적과 흥행... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102158

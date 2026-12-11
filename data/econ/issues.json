@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-12T01:08:46.568015+09:00",
+ "updated": "2026-12-12T02:08:35.129912+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
-   "count": 40,
+   "count": 37,
    "pinned": true,
    "items": [
+    {
+     "title": "김용민, 국토부에 남양주 종·횡 교통망 확충 촉구…와부농협 건의도 전...",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779871",
+     "t": "2026-12-12T01:40:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "[경기 현안 리포트] 내년 말 입주 경기도 3기 신도시… 교통대책 93% 착...",
      "link": "https://news-s.kr/view.html?id=L2612120007205938",
@@ -47,18 +53,12 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779713",
      "t": "2026-12-11T20:12:00+09:00",
      "by": "gukjenews.com"
-    },
-    {
-     "title": "용인특례시 철도 기금 1조원 조성 추진",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086623",
-     "t": "2026-12-11T19:58:00+09:00",
-     "by": "newsclaim.co.kr"
     }
    ]
   },
   {
    "name": "부동산 호재",
-   "count": 21,
+   "count": 22,
    "pinned": true,
    "items": [
     {
@@ -172,6 +172,12 @@
    "pinned": true,
    "items": [
     {
+     "title": "'와' 150억 내놨다! \" 월급 밀렸어?\" 회장이 개인 재산 담보로 거액 조달...",
+     "link": "https://www.xportsnews.com/article/2228162",
+     "t": "2026-12-12T01:23:00+09:00",
+     "by": "xportsnews.com"
+    },
+    {
      "title": "S대 출신 50세에 9급 공무원…첫 월급 180만원 만족하냐 묻자 \"허허\"",
      "link": "https://www.news1.kr/society/general-society/6383769",
      "t": "2026-12-12T00:01:00+09:00",
@@ -212,19 +218,19 @@
      "link": "https://www.hidomin.com/news/articleView.html?idxno=733421",
      "t": "2026-12-11T21:18:00+09:00",
      "by": "hidomin.com"
-    },
-    {
-     "title": "달서구, 대구 첫 ‘생활 임금 조례' 제정",
-     "link": "https://www.tbc.co.kr/news/view?pno=20261211163010AE00022&id=214476",
-     "t": "2026-12-11T21:16:00+09:00",
-     "by": "tbc.co.kr"
     }
    ]
   },
   {
    "name": "60원 인하",
-   "count": 24,
+   "count": 18,
    "items": [
+    {
+     "title": "석유 최고가 반년만에 60원 인하, 휘발유 1724원-경유 1713원",
+     "link": "https://www.donga.com/news/Economy/article/all/20261211/135187454/2",
+     "t": "2026-12-12T01:43:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "정부, 휘발유·경유·등유 최고가격 L당 60원 인하…12일 0시 적용",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779796",
@@ -248,37 +254,13 @@
      "link": "https://www.sedaily.com/article/20125818?ref=naver",
      "t": "2026-12-11T19:03:00+09:00",
      "by": "sedaily.com"
-    },
-    {
-     "title": "정부, 석유최고가격 60원 인하…주유소 기름값 인하 여지 생겨",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026121118443471645",
-     "t": "2026-12-11T18:47:00+09:00",
-     "by": "busan.com"
     }
    ]
   },
   {
-   "name": "석유",
-   "count": 33,
+   "name": "석유 최고가격",
+   "count": 17,
    "items": [
-    {
-     "title": "[알파분석] 석유에서 반도체로…달러 패권을 지탱하는 힘이 바뀌고 있다",
-     "link": "https://www.tokenpost.kr/news/insights/453539",
-     "t": "2026-12-12T01:10:00+09:00",
-     "by": "tokenpost.kr"
-    },
-    {
-     "title": "6개월 전보다 유가 25% 높은데, 석유 최고가 내린 정부",
-     "link": "https://www.chosun.com/economy/economy_general/2026/12/12/ZET7NLP74RBV7PG3FTXTF5PFWU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-12T00:44:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "[사설] 비상상황 아닌데도 또 연장한 석유 최고가격제",
-     "link": "https://www.hankyung.com/article/2026121151491",
-     "t": "2026-12-12T00:20:00+09:00",
-     "by": "hankyung.com"
-    },
     {
      "title": "정부, 5개월 반 만에 석유 최고가격 인하… 기름값 1700원대 전망",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3456839",
@@ -286,17 +268,47 @@
      "by": "newscj.com"
     },
     {
-     "title": "6개월 만에 석유 최고가 60원 하락…공급가 휘발유 1724원·경유 1713원",
-     "link": "https://www.g-enews.com/view.php?ud=202612112042447677923c501012_1",
-     "t": "2026-12-11T20:48:00+09:00",
-     "by": "g-enews.com"
+     "title": "석유 최고가격 6개월 만에 리터당 60원 인하, 12일부터 적용",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454345",
+     "t": "2026-12-11T20:46:00+09:00",
+     "by": "businesspost.co.kr"
+    },
+    {
+     "title": "석유 최고가격 리터당 60원 인하⋯ 적용 기간도 2주로 ‘단축’",
+     "link": "https://www.viva100.com/article/20261211500732",
+     "t": "2026-12-11T20:02:00+09:00",
+     "by": "viva100.com"
+    },
+    {
+     "title": "석유 최고가격 5개월 만에 내렸다…휘발유·경유·등유 60원씩 인하",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103088",
+     "t": "2026-12-11T19:46:00+09:00",
+     "by": "newsian.co.kr"
+    },
+    {
+     "title": "내일부터 석유 최고가격 리터당 60원 인하…적용 기간 2주로 단축",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124339",
+     "t": "2026-12-11T18:44:00+09:00",
+     "by": "bbsi.co.kr"
     }
    ]
   },
   {
    "name": "코스피",
-   "count": 18,
+   "count": 20,
    "items": [
+    {
+     "title": "AI 데이터센터 자금난 우려… 코스피 5%대 하락",
+     "link": "https://www.donga.com/news/Economy/article/all/20261211/135187452/2",
+     "t": "2026-12-12T01:43:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "코스피 오천피 턱걸이…미국 추가 긴축 우려에 AI 자금난 공포 겹쳐",
+     "link": "https://www.joongang.co.kr/article/25486905",
+     "t": "2026-12-12T01:40:00+09:00",
+     "by": "joongang.co.kr"
+    },
     {
      "title": "‘AI 부채 공포’에 코스피 5% 급락… 외국인 2.7조 팔아치워",
      "link": "https://www.chosun.com/economy/stock-finance/2026/12/12/INWDM4DWGBFTVEXBAU6UEJVMAE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
@@ -314,25 +326,19 @@
      "link": "http://www.kjdaily.com/article.php?aid=1797002881695182276",
      "t": "2026-12-12T00:30:00+09:00",
      "by": "kjdaily.com"
-    },
-    {
-     "title": "코스피 200 상품 거래 4.4조…급락장에도 18.38% 감소",
-     "link": "http://www.kjdaily.com/article.php?aid=1797002492695181276",
-     "t": "2026-12-12T00:24:00+09:00",
-     "by": "kjdaily.com"
-    },
-    {
-     "title": "두산에너빌리티 주가, 코스피 5%대 급락에 약세…새주 흐름 이목",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635608",
-     "t": "2026-12-12T00:06:00+09:00",
-     "by": "cbci.co.kr"
     }
    ]
   },
   {
    "name": "금리",
-   "count": 18,
+   "count": 19,
    "items": [
+    {
+     "title": "\"美 연준 금리 올렸지만 내년엔 인하 전환\"…김영익 교수의 반전 전망",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905242",
+     "t": "2026-12-12T02:00:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "국고채 금리 일제히 하락…3년물 연 3.555%·10년물 3.642%",
      "link": "http://www.kjdaily.com/article.php?aid=1797002582695180276",
@@ -356,12 +362,6 @@
      "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436610",
      "t": "2026-12-11T23:08:00+09:00",
      "by": "dailysportshankook.co.kr"
-    },
-    {
-     "title": "11월 한달간 한국 국채 금리 -0.24% 내려… 선진국 중 가장 큰 폭 하락",
-     "link": "https://www.segye.com/newsView/20261211511201?OutUrl=naver",
-     "t": "2026-12-11T23:06:00+09:00",
-     "by": "segye.com"
     }
    ]
   },

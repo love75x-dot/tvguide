@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-12 01:08 (한국 시간)
+갱신: 2026-12-12 02:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 55건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **독감** (질환·증상, 기사 56건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
 - **치매** (질환·증상, 기사 20건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
 - **폐암** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은
@@ -18,6 +18,8 @@
 - **우유** (식품·제철, 기사 4건) · 많이 다룬 방향: 먹는 법
 
 ## 최근 24시간 건강 소식
+- “몸에 발암물질 쌓일라”… 화학과 교수가 경고한 ‘해산물’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101315.html
+- 번지는 독감 , 환자 7주째 증가-입원 7년새 최다 (donga.com) https://www.donga.com/news/Health/article/all/20261211/135187287/2
 - “한 끼도 안 먹었다” 송가인, 살 빠진 비결일까… 대사 건강에는 독 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101336.html
 - 팔다리에 힘빠지고 발음이 어눌…혹시 이 질환?[몸의경고] (newsis.com) https://www.newsis.com/view/NISX20261211_0003905592
 - [건강꿀팁] '숨 멈춤' 목격하면 병원에 가세요, 수면다원검사로 확진합... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182584
@@ -46,5 +48,3 @@
 - 기운 없을 때 찾는 '누룽지삼계탕'… 미처 몰랐던 건강 효과 3가지 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71250
 - 하남시, 고혈압·당뇨병 관리체계 2027년부터 전환 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779705
 - 다 쓴 마운자로, 감기약 어디에 버릴까…"폐의약품 수거함에" (mbn.co.kr) http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5235884
-- 질병청 "지금이라도 접종"... 독감 입원환자 7년 만에 최다 [자막뉴스] (ytn.co.kr) https://www.ytn.co.kr/_ln/0134_202612111915539531
-- 독감 입원환자 7년 만에 최다...확진 후 사망도 급증 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612111912553902

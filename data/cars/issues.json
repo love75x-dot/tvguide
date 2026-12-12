@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T21:10:48.155185+09:00",
+ "updated": "2026-12-12T22:08:34.265746+09:00",
  "car": [
   {
    "name": "현대차그룹",
-   "count": 57,
+   "count": 55,
    "items": [
     {
      "title": "현대차그룹, 미래차 전환 정조준…8.5조 '상생 드라이브'",
@@ -39,8 +39,14 @@
   },
   {
    "name": "중국산 부품",
-   "count": 26,
+   "count": 27,
    "items": [
+    {
+     "title": "\"한국이 싼 중국산 부품 써서 세탁\"…'콕 집어' 비판 대체 왜",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612120044&t=NN",
+     "t": "2026-12-12T21:15:00+09:00",
+     "by": "wowtv.co.kr"
+    },
     {
      "title": "“싸구려 중국산 부품으로 미국 위협”…美 무역대표부 이번엔 韓 자동...",
      "link": "https://www.mk.co.kr/article/12232713",
@@ -64,12 +70,6 @@
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546917",
      "t": "2026-12-12T19:56:00+09:00",
      "by": "obsnews.co.kr"
-    },
-    {
-     "title": "美무역대표 \"한국, 중국산 부품 세탁…美에 피해\"",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261212152940Ssq",
-     "t": "2026-12-12T15:30:00+09:00",
-     "by": "yonhapnewstv.co.kr"
     }
    ]
   },
@@ -77,6 +77,12 @@
    "name": "전기차",
    "count": 25,
    "items": [
+    {
+     "title": "제주 전기차 보급 국비 지원 확대 요청",
+     "link": "https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026121221462074005?feed=na",
+     "t": "2026-12-12T21:47:00+09:00",
+     "by": "jibs.co.kr"
+    },
     {
      "title": "교통안전공단, 전기차 배터리 화재 감지·경고·조기 진압 절차 시연",
      "link": "https://www.cstimes.com/news/articleView.html?idxno=731724",
@@ -100,12 +106,6 @@
      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503742",
      "t": "2026-12-12T14:14:00+09:00",
      "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "루시드 전기차 2만7,826대 리콜…조수석 에어백 결함",
-     "link": "https://www.radiokorea.com/news/article.php?uid=512427",
-     "t": "2026-12-12T10:56:00+09:00",
-     "by": "radiokorea.com"
     }
    ]
   },
@@ -221,7 +221,7 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 24,
+   "count": 23,
    "items": [
     {
      "title": "이규형, 오토바이 퍼포먼스→엔딩 포즈 '무대 장악'(놀뭐) [TV캡처]",

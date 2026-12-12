@@ -1,14 +1,14 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-12 21:10 (한국 시간)
+갱신: 2026-12-12 22:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 167건) · 많이 다룬 방향: 주의, 방법, 추천
+- **김장** (계절 살림, 기사 166건) · 많이 다룬 방향: 방법, 추천, 주의
 - **난방** (계절 살림, 기사 42건) · 많이 다룬 방향: 추천, 주의, 방법, 절약
-- **곰팡이** (청소·세탁, 기사 15건)
 - **가습기** (계절 살림, 기사 13건)
+- **곰팡이** (청소·세탁, 기사 12건)
 - **전기요금** (생활비·절약, 기사 6건) · 많이 다룬 방향: 절약
-- **관리비** (생활비·절약, 기사 5건)
 - **동파** (계절 살림, 기사 5건)
 - **인테리어** (인테리어·가구, 기사 5건)
+- **관리비** (생활비·절약, 기사 4건)
 - **수납** (정리·수납, 기사 4건)
 - **트리** (인테리어·가구, 기사 4건) · 많이 다룬 방향: 추천
 - **결로** (청소·세탁, 기사 3건)
@@ -33,6 +33,9 @@
 - 할인행사: 블프, 코세페, 십일절
 
 ## 최근 리빙 소식
+- 창원자생한방병원봉사회 김장 김치로 든든한 겨울 선물 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3086677
+- KAI, 사천시·우주항공청과 김장 나눔…김치 1000상자 지원 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=893371
+- 강북구의회 노윤상 의원, '송천동 취약계층 사랑의 집 고쳐주기' 봉사 ... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2503661
 - KAI, 사천시·우주항공청과 '사랑의 김장 나눔' 사회공헌활동 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6620801?utm_source=naver&utm_medium=article&utm_campaign=20261212210241
 - [기획취재② 농촌협약] 보은읍 농촌중심지사업, 62억 교부에도 집행률 ... (bzeronews.com) https://www.bzeronews.com/news/articleView.html?idxno=826717
 - [위키꿀팁] '양말'에 수건을 말아 넣어 보세요…현관 틈바람을 임시로 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182711
@@ -50,6 +53,3 @@
 - 다 먹은 통조림 캔은 욕실에 갖다 두세요... 이미 살림 고수들은 이렇게... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181688
 - 내수 침체에 효자 된 화병·쿠션…소품 강화하는 가구업계 (sedaily.com) https://www.sedaily.com/article/20125791?ref=naver
 - 김장 김치에 연탄·무료급식까지…동국대 WISE캠퍼스, 연말 나눔 봉사 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779986
-- [동정] 권현준 우주청 차장, KAI 등과 "사랑의 김장 나눔" (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261212143415
-- 한컴그룹, 지역 취약계층에 김장 김치 나눔 (yna.co.kr) https://www.yna.co.kr/view/PYH20261212038100371?input=1196m
-- 영암소방서, 월출산 인근 화목보일러 가구 소화설비 설치…산불 예방 강... (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202612120836147238caa2b7671d_7

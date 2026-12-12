@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-12T21:10:48.155185+09:00",
+ "updated": "2026-12-12T22:08:34.265746+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 59,
+   "count": 60,
    "angles": [
     "부작용",
     "에 좋은",
@@ -12,6 +12,12 @@
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "제주 어린이·청소년 독감 급증…예방 접종률 전국 하위",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737169&ref=A",
+     "t": "2026-12-12T21:20:00+09:00",
+     "by": "kbs.co.kr"
+    },
     {
      "title": "불과 일주일 새 1700명 넘게 입원… 심상치 않은 올겨울 독감 유행 상황",
      "link": "https://www.wikitree.co.kr/articles/1182684",
@@ -35,12 +41,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631124",
      "t": "2026-12-12T13:28:00+09:00",
      "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "독감 입원환자 1738명, 2020년 1월 이후 최다..백신 접종률은 감소",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890491",
-     "t": "2026-12-12T13:06:00+09:00",
-     "by": "getnews.co.kr"
     }
    ]
   },
@@ -172,12 +172,19 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 11,
+   "count": 12,
    "angles": [
     "에 좋은",
+    "먹는 법",
     "부작용"
    ],
    "items": [
+    {
+     "title": "아침에 ‘이 음식’ 먹으면 혈압 뚝 떨어진다? 혈압 관리에 좋은 아침 ...",
+     "link": "https://kormedi.com/?p=2922605",
+     "t": "2026-12-12T22:06:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "혈압·콜레스테롤 관리 로 합병증 예방 [헬스]",
      "link": "https://www.mk.co.kr/article/12226289",
@@ -200,12 +207,6 @@
      "title": "파킨슨병약·고 혈압 약 병용하자 방사선에 버티던 종양 줄어",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631000",
      "t": "2026-12-11T13:56:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "같은 식이섬유 보충제에도 혈압·염증 반응 달라…장내 세균이 예측 단...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630941",
-     "t": "2026-12-11T11:34:00+09:00",
      "by": "mdtoday.co.kr"
     }
    ]

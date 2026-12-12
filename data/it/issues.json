@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-12T21:10:48.155185+09:00",
+ "updated": "2026-12-12T22:08:34.265746+09:00",
  "all": [
+  {
+   "name": "해킹",
+   "count": 38,
+   "items": [
+    {
+     "title": "AI 해킹에 일상 마비되면…현금부터 비밀번호까지 '생존법'",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092679",
+     "t": "2026-12-12T21:49:00+09:00",
+     "by": "jnilbo.com"
+    },
+    {
+     "title": "풀무원 온라인몰 '샵풀무원' 해킹 …고객 개인정보 무단 조회",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722249",
+     "t": "2026-12-12T21:16:00+09:00",
+     "by": "digitaltoday.co.kr"
+    },
+    {
+     "title": "글로벌금융판매·나이스 정보 통신 잇단 해킹 … 정보 유출 정황",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323929&inflow=N",
+     "t": "2026-12-12T21:10:00+09:00",
+     "by": "newstomato.com"
+    },
+    {
+     "title": "현대카드도 해킹 당했다... 카드업계 첫 해킹 피해",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1198304",
+     "t": "2026-12-12T20:06:00+09:00",
+     "by": "ggilbo.com"
+    },
+    {
+     "title": "[단독] 굿닥 해킹 데이터 580만 건 다크웹 무료 공개 정황…64개 의료기...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210202",
+     "t": "2026-12-12T20:02:00+09:00",
+     "by": "dailysecu.com"
+    }
+   ]
+  },
   {
    "name": "유출",
    "count": 38,
@@ -38,45 +74,21 @@
    ]
   },
   {
-   "name": "해킹",
-   "count": 36,
-   "items": [
-    {
-     "title": "글로벌금융판매·나이스 정보 통신 잇단 해킹 … 정보 유출 정황",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323929&inflow=N",
-     "t": "2026-12-12T21:10:00+09:00",
-     "by": "newstomato.com"
-    },
-    {
-     "title": "현대카드도 해킹 당했다... 카드업계 첫 해킹 피해",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1198304",
-     "t": "2026-12-12T20:06:00+09:00",
-     "by": "ggilbo.com"
-    },
-    {
-     "title": "[단독] 굿닥 해킹 데이터 580만 건 다크웹 무료 공개 정황…64개 의료기...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210202",
-     "t": "2026-12-12T20:02:00+09:00",
-     "by": "dailysecu.com"
-    },
-    {
-     "title": "보험대리점도 뚫렸다…금융당국 보안 강화 나섰지만 해킹 피해 속출",
-     "link": "https://www.itdaily.kr/news/articleView.html?idxno=243638",
-     "t": "2026-12-12T19:46:00+09:00",
-     "by": "itdaily.kr"
-    },
-    {
-     "title": "중소 금융업체, 두달새 해킹 으로 60억 털려…\"IPO 앞둔 기업들만 노려\"",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/12/2026121290086.html",
-     "t": "2026-12-12T19:25:00+09:00",
-     "by": "tvchosun.com"
-    }
-   ]
-  },
-  {
    "name": "보안",
-   "count": 23,
+   "count": 24,
    "items": [
+    {
+     "title": "한국장학재단, AI 보안 기술 공유로 공공기관 협력 성과",
+     "link": "https://www.kbsm.net/news/view.php?idx=545638",
+     "t": "2026-12-12T21:48:00+09:00",
+     "by": "kbsm.net"
+    },
+    {
+     "title": "티오리 ‘진트’ 팀, 글로벌 클라우드 보안 대회 3위…출전 종목 모두 ...",
+     "link": "https://www.venturesquare.net/1136740/",
+     "t": "2026-12-12T21:32:00+09:00",
+     "by": "venturesquare.net"
+    },
     {
      "title": "보험대리점도 뚫렸다…금융당국 보안 강화 나섰지만 해킹 피해 속출",
      "link": "https://www.itdaily.kr/news/articleView.html?idxno=243638",
@@ -94,18 +106,6 @@
      "link": "https://www.goodkyung.com/news/articleView.html?idxno=294427",
      "t": "2026-12-12T17:08:00+09:00",
      "by": "goodkyung.com"
-    },
-    {
-     "title": "“금융 보안 규제 범위 확대하고 제삼자 리스크 통제 강화해야”",
-     "link": "https://biz.chosun.com/stock/finance/2026/12/12/MVQDHEVBXVGNZHTYCXH4UHNEEY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-12T16:31:00+09:00",
-     "by": "biz.chosun.com"
-    },
-    {
-     "title": "AI에 들킨 암호체계…양자시대 금융 보안 비상",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124045",
-     "t": "2026-12-12T16:08:00+09:00",
-     "by": "4th.kr"
     }
    ]
   },
@@ -113,6 +113,18 @@
    "name": "모두",
    "count": 20,
    "items": [
+    {
+     "title": "티오리 ‘진트’ 팀, 글로벌 클라우드 보안 대회 3위…출전 종목 모두 ...",
+     "link": "https://www.venturesquare.net/1136740/",
+     "t": "2026-12-12T21:32:00+09:00",
+     "by": "venturesquare.net"
+    },
+    {
+     "title": "이 대통령, '모두의 AI ’ 출시 ..\"우리 모두의 아이, 함께 키워가자”",
+     "link": "https://www.ikbc.co.kr/article/view/kbc202612120048",
+     "t": "2026-12-12T21:18:00+09:00",
+     "by": "ikbc.co.kr"
+    },
     {
      "title": "이 대통령 “‘모두의 AI ’는 우리 모두의 아이, 함께 잘 키워가자”",
      "link": "https://www.khan.co.kr/article/202612122101001",
@@ -130,18 +142,6 @@
      "link": "https://view.asiae.co.kr/article/2026121220434407643",
      "t": "2026-12-12T20:49:00+09:00",
      "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "이 대통령, '모두의 AI ' 출시 앞두고 \"우리 모두 잘 키워가자\"",
-     "link": "https://news.tf.co.kr/read/ptoday/2400324.htm",
-     "t": "2026-12-12T20:47:00+09:00",
-     "by": "tf.co.kr"
-    },
-    {
-     "title": "李대통령, '모두의 AI ' 출시 에 “우리 모두의 아이…함께 잘 키워가자”",
-     "link": "https://www.kyeonggi.com/article/20261212580140",
-     "t": "2026-12-12T20:44:00+09:00",
-     "by": "kyeonggi.com"
     }
    ]
   },
@@ -182,38 +182,38 @@
    ]
   },
   {
-   "name": "해리 왕자",
+   "name": "장녀 이원주",
    "count": 10,
    "items": [
     {
-     "title": "마크롱·해리 왕자까지…여권 정보 털렸다",
-     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564246",
-     "t": "2026-12-12T19:02:00+09:00",
-     "by": "ichannela.com"
+     "title": "이재용 삼성전자 회장 장녀 이원주, 구글서 사회 첫발",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306503",
+     "t": "2026-12-12T16:04:00+09:00",
+     "by": "financialpost.co.kr"
     },
     {
-     "title": "마크롱·해리 왕자·올트먼 여권 정보 노출 의혹...6개국 이민 시스템 보...",
-     "link": "https://www.m-economynews.com/news/article.html?no=74325",
-     "t": "2026-12-12T11:00:00+09:00",
-     "by": "m-economynews.com"
+     "title": "이재용 장녀 이원주, 삼성 아닌 구글 입사…오빠 이지호는 UAE 파병 자원",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026121215323571188",
+     "t": "2026-12-12T15:34:00+09:00",
+     "by": "busan.com"
     },
     {
-     "title": "\"마크롱·올트먼·해리 왕자·졸리 등 유명 인사 여권정보 유출\"...영국...",
-     "link": "https://www.womennews.co.kr/news/articleView.html?idxno=285618",
-     "t": "2026-12-12T09:29:00+09:00",
-     "by": "womennews.co.kr"
+     "title": "이재용 장녀 이원주, 삼성 아닌 구글 입사…데이터 과학자로 첫발",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202612121445297476de3f0aa1be_7",
+     "t": "2026-12-12T14:48:00+09:00",
+     "by": "thepowernews.co.kr"
     },
     {
-     "title": "마크롱·해리 왕자·졸리 등…유명 인사 여권 정보 유출 의혹",
-     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5235958",
-     "t": "2026-12-12T09:25:00+09:00",
-     "by": "mbn.mk.co.kr"
+     "title": "이재용 회장 장녀 이원주, 구글 입사…실리콘밸리서 근무",
+     "link": "https://www.sisajournal.com/news/articleView.html?idxno=397353",
+     "t": "2026-12-12T12:28:00+09:00",
+     "by": "sisajournal.com"
     },
     {
-     "title": "해리 왕자 부부도 당했다…여권 노출 의혹",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612120011",
-     "t": "2026-12-12T06:22:00+09:00",
-     "by": "bntnews.co.kr"
+     "title": "이재용 장녀 이원주, 美 구글 본사 입사 … 글로벌 빅테크서 경력 쌓는...",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/12/2026121250038.html",
+     "t": "2026-12-12T11:46:00+09:00",
+     "by": "biz.newdaily.co.kr"
     }
    ]
   }

@@ -1,31 +1,31 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-12 21:10 (한국 시간)
+갱신: 2026-12-12 22:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **안세영** (기타 종목, 기사 141건) · 많이 다룬 방향: 경기 결과, 부상
-- **K리그** (축구, 기사 81건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
-- **구자욱** (야구, 기사 64건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
-- **손흥민** (축구, 기사 58건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **이강인** (축구, 기사 45건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **김민재** (축구, 기사 17건) · 많이 다룬 방향: 대표팀, 이적·계약
-- **황희찬** (축구, 기사 14건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
+- **안세영** (기타 종목, 기사 140건) · 많이 다룬 방향: 경기 결과, 부상
+- **K리그** (축구, 기사 75건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
+- **구자욱** (야구, 기사 63건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
+- **손흥민** (축구, 기사 54건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **이강인** (축구, 기사 46건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **김민재** (축구, 기사 16건) · 많이 다룬 방향: 대표팀, 이적·계약
+- **황희찬** (축구, 기사 15건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **KBO** (야구, 기사 12건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
+- **피겨** (기타 종목, 기사 12건)
 - **KLPGA** (골프, 기사 11건) · 많이 다룬 방향: 경기 결과
-- **피겨** (기타 종목, 기사 11건)
-- **이정현** (농구, 기사 8건) · 많이 다룬 방향: 부상, 대표팀
-- **V리그** (배구, 기사 7건)
-- **쇼트트랙** (기타 종목, 기사 7건) · 많이 다룬 방향: 부상
+- **V리그** (배구, 기사 8건)
+- **쇼트트랙** (기타 종목, 기사 6건) · 많이 다룬 방향: 부상
 - **정지윤** (배구, 기사 6건) · 많이 다룬 방향: 부상, 대표팀
 - **최정** (야구, 기사 6건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **허수봉** (배구, 기사 6건) · 많이 다룬 방향: 경기 결과
 
 ## 지금 스포츠 이슈
 1. **잔류** (언론사 39곳)
+   - 광주FC, 이랜드에 역전승…1부 리그 잔류 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737212&ref=A
+   - 광주, 가까스로 1부 잔류 성공…이랜드는 승격 문턱서 또 좌절 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737182&ref=A
+   - 광주FC, 서울이랜드에 극적 역전승… K리그 1 잔류 확정 https://www.ikbc.co.kr/article/view/kbc202612120040
+2. **광주FC** (언론사 22곳)
+   - 광주FC, 이랜드에 역전승…1부 리그 잔류 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737212&ref=A
+   - 광주FC, 서울이랜드에 극적 역전승… K리그 1 잔류 확정 https://www.ikbc.co.kr/article/view/kbc202612120040
    - “하나의 원이 완성됐다”…광주FC, 기적의 잔류 http://www.kwangju.co.kr/article.php?aid=1797076800806255008
-   - 광주, K리그 1 잔류 확정...연장 혈투 끝 서울E에 역전승 https://www.ytn.co.kr/_ln/0107_202612122056269629
-   - 벼랑 끝서 살아난 광주…서울 이랜드 꺾고 K리그 1 잔류 https://news.jtbc.co.kr/article/NB12332722?influxDiv=NAVER
-2. **광주FC** (언론사 21곳)
-   - “하나의 원이 완성됐다”…광주FC, 기적의 잔류 http://www.kwangju.co.kr/article.php?aid=1797076800806255008
-   - 경기 소감 밝히는 광주FC 아이데일 https://www.newsis.com/view/NISI20261212_0002318017
-   - 광주FC, 서울 이랜드에 승강 PO 2-1 역전승...1부 리그 극적 잔류 https://kjmbc.co.kr/NewsArticle/1549955
 3. **아이데일** (언론사 18곳)
    - 경기 소감 밝히는 광주FC 아이데일 https://www.newsis.com/view/NISI20261212_0002318017
    - ‘친정팀’에 비수 꽂은 광주 아이데일 “만감이 교차. 잔류해 기뻐” https://sports.khan.co.kr/article/202612121923003?pt=nv
@@ -38,12 +38,30 @@
    - [현장 인터뷰] '입스 극복하고 돌아온' 이나연, 흥국생명 변칙 배구의 중... https://www.newspim.com/news/view/20261212000015
    - [ V리그 ] '킨델란·자스티스 41점' 흥국생명, 도로공사에 '진땀' 풀세트勝 https://swtvnews.com/news/newsview.php?ncode=1065622037933763
    - “천국과 지옥을 오갔다” 대역전패 위기 가까스로 벗어난 흥국생명 [M... https://www.mk.co.kr/article/12232382
-6. **서승재 김원호** (언론사 9곳)
-   - 배드민턴 남자복식 서승재-김원호, 왕중왕전 4강서 덴마크 조 완파...2년... https://www.maniareport.com/view.php?ud=202612121359122662dad9f33a29_19
-   - 셔틀콕 세계 1위 서승재·김원호, 왕중왕전 결승행 https://news.tvchosun.com/site/data/html_dir/2026/12/12/2026121290056.html
-   - ‘황금 콤비’ 서승재-김원호, 왕좌까지 한 걸음…월드 투어 파이널스 ... https://www.sportsworldi.com/newsView/20261212504894
+6. **현대캐피탈** (언론사 14곳)
+   - 현대캐피탈, 허수봉 20득점 활약 속 3연승 가도 https://www.stnsports.co.kr/news/articleView.html?idxno=326584
+   - '허수봉 클러치 맹폭·블로킹 12-4 압도' 현대캐피탈, KB손보 꺾고 3연승... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436611
+   - 현대캐피탈, KB손해보험 꺾고 3연승-흥국생명은 도로공사 제압 https://www.mediafine.co.kr/news/articleView.html?idxno=96790
 
 ## 최근 24시간 스포츠 소식
+- 지케이, 치킨 없이 5매치 모두 득점해 38점…PGC 2026 첫날 한국 팀 중 1... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182722
+- 광주FC, 이랜드에 역전승…1부 리그 잔류 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737212&ref=A
+- '애제자' 이강인 상대하는데 제대로 이 갈았다...아기레 감독 비수 꽂을... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102196
+- [ V리그 ] 기업은행, SOOP에 3-1 역전승 '2위'…빅토리아·최정민·이주아... (swtvnews.com) https://swtvnews.com/news/newsview.php?ncode=1065615921725164
+- '유럽 25호골' 황희찬 득점포→"두 번째 기적" 감독도 공식 발언! 강등권... (xportsnews.com) https://www.xportsnews.com/article/2228497
+- 단식·혼복 1회전 탈락+탈락 '대참사' 아쉽네… 신유빈 , SNS엔 곧장 광고... (xportsnews.com) https://www.xportsnews.com/article/2228488
+- 롯데, 로드리게스 30만·비슬리 10만 달러 인상 재계약…9년 연속 가을야... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182718
+- 日 여자 축구 위상 이 정도였나..."의짐할 여지 없는 강팀" 네덜란드 감... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102195
+- FC서울 떠난 선택이 맞았나…'옵션 달성 대실패' 린가드, 브라질 생활도... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024973
+- 스포츠 중계권 판도 바뀐다…넷플릭스, 美 월드컵까지 확보 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121220045655896
+- 최하빈, 4회전 점프 난조에 아쉽게 시상대 불발…주니어 GP 파이널 최종... (isplus.com) https://isplus.com/article/view/isp202612120113
+- 광주, 가까스로 1부 잔류 성공…이랜드는 승격 문턱서 또 좌절 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737182&ref=A
+- 광주FC, 서울이랜드에 극적 역전승… K리그 1 잔류 확정 (ikbc.co.kr) https://www.ikbc.co.kr/article/view/kbc202612120040
+- '삼거동 소각장' 주민수용성 관건…주민들 여전한 불안감 (ikbc.co.kr) https://www.ikbc.co.kr/article/view/kbc202612120037
+- '너무 잘 어울려' 경기 없는 휴식일 망중한 즐긴 사토·와다에 日 배구... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121221202858398
+- [GOAL LIVE] U-17 월드컵 돌아본 아르센 벵거 "일본 활약 깊은 인상"...FI... () https://m.sports.naver.com/kfootball/article/216/0000144349
+- [오피셜]LAFC 깜짝 '공식발표', 끝내 손흥민과 우승 못하고 떠난다, '절... (sportschosun.com) https://www.sportschosun.com/football/2026-12-12/202612120100072510005594
+- 아! 아쉬운 4회전 점프 실수... 피겨 최하빈, 주니어 GP 파이널 최종 4위... (sportschosun.com) https://www.sportschosun.com/sports-news/2026-12-12/202612120100074340005744
 - '박승수 전역모 하나가 결국 후배들 발목 잡았다!' 아시안게임 금메달 ... (osen.co.kr) http://www.osen.co.kr/article/G1112922709
 - ' 안세영 꺾은' 왕즈이, 日 야마구치도 넘었다! 천위페이와 결승전→中 ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121221095670523
 - '두산 레전드' 니퍼트의 확고한 지도 철학! 최윤오 빅드림유소년야구단... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121218123129568
@@ -56,21 +74,3 @@
 - 벼랑 끝서 살아난 광주…서울 이랜드 꺾고 K리그 1 잔류 (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12332722?influxDiv=NAVER
 - SSG행 구자욱에 건넨 강민호 메시지 “생각 못했네…고마웠다 구 캡틴” (dailian.co.kr) https://www.dailian.co.kr/news/view/1726615/?sc=Naver
 - 한국 女축구, 여자월드컵서 독일·노르웨이와 격돌 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=893362
-- ‘아쉬운 점프…’ 최하빈, 주니어 GP 파이널 4위 ‘메달 불발’ (sportsworldi.com) https://www.sportsworldi.com/newsView/20261212506040
-- 경기 소감 밝히는 광주FC 아이데일 (newsis.com) https://www.newsis.com/view/NISI20261212_0002318017
-- '이럴 수가' 14-11→14-16 뒤집히다니, 한국전력 무슨 일이…감독 고개 ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121217253208031
-- ‘韓 축구 에이스’ 이강인 , 충격 일침 받았다→“기록을 봐라, 실제 기... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612122039003?pt=nv
-- 광주FC, 서울 이랜드에 승강 PO 2-1 역전승...1부 리그 극적 잔류 (kjmbc.co.kr) https://kjmbc.co.kr/NewsArticle/1549955
-- [오피셜] '최악의 선수 관리' 깜짝 고백! 김민재 진통제 혹사와 똑같다... (xportsnews.com) https://www.xportsnews.com/article/2228480
-- 이강인 이 해줘야 한다… 부상 참고 세 경기 뛰었던 알바레스마저 발렌시... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=314852
-- '극장골'로 기사회생‥광주, 1부 잔류 성공 (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nwdesk/article/10000111_37004.html
-- "우승 위한 마지막 퍼즐"...'308억의 사나이' 구자욱 영입 효과, SSG 선수... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121216075728536
-- 단일 기술로 역대급 점수…말리닌의 고난도 점프 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008890048&plink=ORI&cooper=NAVER
-- 황희찬, 마침내 데뷔골…샬케, 10 경기 만에 승리 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008890046&plink=ORI&cooper=NAVER
-- '쏘니 나는 유럽에 남아'...'맨체스터 시티 레전드' PSV행 급물살! "선수... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121218445748781
-- 34분 만에 준결승 완승… 2연패까지 1승 남았다! (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008890044&plink=ORI&cooper=NAVER
-- "강등 없으니 압박감 없어" 손흥민 뛰는 MLS 저격했던 뮐러, 결국 해명했... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102193
-- 다시 선발로 돌아온 이현중, 37분 뛰며 3점슛 4방 폭발... 12 경기 평균 1... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/12/2026121219165625767
-- 승격 또 좌절된 서울E…김도균 감독 “고비 넘기 위해선 더 발전해야” (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10967588?ref=naver
-- 손흥민에게 주장 완장 다시 돌아오나…'영원한 캡틴' 요리스 은퇴+낭시... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024969
-- [오늘의 농구 장여신] 삼성 치어리더 '크블몽, 공아지와 함께하는 오늘은... () https://m.sports.naver.com/basketball/article/065/0000306086

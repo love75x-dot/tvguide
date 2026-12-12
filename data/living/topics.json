@@ -1,16 +1,28 @@
 {
- "updated": "2026-12-12T21:10:48.155185+09:00",
+ "updated": "2026-12-12T22:08:34.265746+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 167,
+   "count": 166,
    "angles": [
-    "주의",
     "방법",
-    "추천"
+    "추천",
+    "주의"
    ],
    "items": [
+    {
+     "title": "창원자생한방병원봉사회 김장 김치로 든든한 겨울 선물",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086677",
+     "t": "2026-12-12T22:00:00+09:00",
+     "by": "newsclaim.co.kr"
+    },
+    {
+     "title": "KAI, 사천시·우주항공청과 김장 나눔…김치 1000상자 지원",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893371",
+     "t": "2026-12-12T21:38:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
     {
      "title": "KAI, 사천시·우주항공청과 '사랑의 김장 나눔' 사회공헌활동",
      "link": "https://www.nocutnews.co.kr/news/6620801?utm_source=naver&utm_medium=article&utm_campaign=20261212210241",
@@ -28,18 +40,6 @@
      "link": "https://www.newswhoplus.com/news/articleView.html?idxno=76870",
      "t": "2026-12-12T16:46:00+09:00",
      "by": "newswhoplus.com"
-    },
-    {
-     "title": "김장 김치에 연탄·무료급식까지…동국대 WISE캠퍼스, 연말 나눔 봉사",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779986",
-     "t": "2026-12-12T14:42:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "[동정] 권현준 우주청 차장, KAI 등과 \"사랑의 김장 나눔\"",
-     "link": "https://zdnet.co.kr/view/?no=20261212143415",
-     "t": "2026-12-12T14:35:00+09:00",
-     "by": "zdnet.co.kr"
     }
    ]
   },
@@ -87,44 +87,6 @@
    ]
   },
   {
-   "name": "곰팡이",
-   "kind": "청소·세탁",
-   "count": 15,
-   "angles": [],
-   "items": [
-    {
-     "title": "1년 만에 꺼낸 가습기, 속엔 곰팡이 ·세균 배양소?…물부터 채우지 마세...",
-     "link": "https://www.khan.co.kr/article/202612120800011",
-     "t": "2026-12-12T08:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "겨울 철 원룸 '결로·곰팡이' 분쟁 급증…보증금 공제 막으려면 초기 기...",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=306221",
-     "t": "2026-12-11T13:20:00+09:00",
-     "by": "widedaily.com"
-    },
-    {
-     "title": "\"환기 안 한 탓\" vs \"단열 부실\"…원룸 '결로·곰팡이' 분쟁",
-     "link": "https://www.newsis.com/view/NISX20261210_0003904509",
-     "t": "2026-12-11T06:17:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "매일 밤 얼굴 비비는 베개, 일주일이면 세균·곰팡이 득실",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/10/2026121002866.html",
-     "t": "2026-12-10T22:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "\" 곰팡이 핀 귤, 먹지 마세요...탈 납니다\"",
-     "link": "https://www.dailian.co.kr/news/view/1725876/?sc=Naver",
-     "t": "2026-12-10T16:46:00+09:00",
-     "by": "dailian.co.kr"
-    }
-   ]
-  },
-  {
    "name": "가습기",
    "kind": "계절 살림",
    "count": 13,
@@ -159,6 +121,44 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631142",
      "t": "2026-12-11T17:44:00+09:00",
      "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "곰팡이",
+   "kind": "청소·세탁",
+   "count": 12,
+   "angles": [],
+   "items": [
+    {
+     "title": "1년 만에 꺼낸 가습기, 속엔 곰팡이 ·세균 배양소?…물부터 채우지 마세...",
+     "link": "https://www.khan.co.kr/article/202612120800011",
+     "t": "2026-12-12T08:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "겨울 철 원룸 '결로·곰팡이' 분쟁 급증…보증금 공제 막으려면 초기 기...",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=306221",
+     "t": "2026-12-11T13:20:00+09:00",
+     "by": "widedaily.com"
+    },
+    {
+     "title": "\"환기 안 한 탓\" vs \"단열 부실\"…원룸 '결로·곰팡이' 분쟁",
+     "link": "https://www.newsis.com/view/NISX20261210_0003904509",
+     "t": "2026-12-11T06:17:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "매일 밤 얼굴 비비는 베개, 일주일이면 세균·곰팡이 득실",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/10/2026121002866.html",
+     "t": "2026-12-10T22:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "\" 곰팡이 핀 귤, 먹지 마세요...탈 납니다\"",
+     "link": "https://www.dailian.co.kr/news/view/1725876/?sc=Naver",
+     "t": "2026-12-10T16:46:00+09:00",
+     "by": "dailian.co.kr"
     }
    ]
   },
@@ -199,44 +199,6 @@
      "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723997",
      "t": "2026-12-10T18:02:00+09:00",
      "by": "newsfreezone.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "관리비",
-   "kind": "생활비·절약",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "[단독] 41억 쏟은 인천 9경 ‘빛의 거리’ 내년 불 꺼지나…연간 관리비...",
-     "link": "https://www.kyeonggi.com/article/20261207580347",
-     "t": "2026-12-12T17:02:00+09:00",
-     "by": "kyeonggi.com"
-    },
-    {
-     "title": "\"아파트 관리비 문제, 관심 갖는 게 해결의 출발점\"",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293541&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "t": "2026-12-11T17:21:00+09:00",
-     "by": "ohmynews.com"
-    },
-    {
-     "title": "\"제주 자연자산 관리비 320억.. 수입의 2배 넘어\"",
-     "link": "https://www.jibs.co.kr/news/articles/articlesDetail/68551?feed=na",
-     "t": "2026-12-11T15:54:00+09:00",
-     "by": "jibs.co.kr"
-    },
-    {
-     "title": "체납 관리비 청구, 관리단집회 결의 없이도 가능",
-     "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170247",
-     "t": "2026-12-11T08:14:00+09:00",
-     "by": "hapt.co.kr"
-    },
-    {
-     "title": "계룡시, 노후 아파트 시설 개선부터 관리비 부담 완화까지",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2029168",
-     "t": "2026-12-09T21:48:00+09:00",
-     "by": "m-i.kr"
     }
    ]
   },
@@ -313,6 +275,38 @@
      "link": "https://www.koreatimes.com/article/11634604?utm_source=naver",
      "t": "2026-12-10T00:12:00+09:00",
      "by": "koreatimes.com"
+    }
+   ]
+  },
+  {
+   "name": "관리비",
+   "kind": "생활비·절약",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "[단독] 41억 쏟은 인천 9경 ‘빛의 거리’ 내년 불 꺼지나…연간 관리비...",
+     "link": "https://www.kyeonggi.com/article/20261207580347",
+     "t": "2026-12-12T17:02:00+09:00",
+     "by": "kyeonggi.com"
+    },
+    {
+     "title": "\"아파트 관리비 문제, 관심 갖는 게 해결의 출발점\"",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293541&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "t": "2026-12-11T17:21:00+09:00",
+     "by": "ohmynews.com"
+    },
+    {
+     "title": "\"제주 자연자산 관리비 320억.. 수입의 2배 넘어\"",
+     "link": "https://www.jibs.co.kr/news/articles/articlesDetail/68551?feed=na",
+     "t": "2026-12-11T15:54:00+09:00",
+     "by": "jibs.co.kr"
+    },
+    {
+     "title": "체납 관리비 청구, 관리단집회 결의 없이도 가능",
+     "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170247",
+     "t": "2026-12-11T08:14:00+09:00",
+     "by": "hapt.co.kr"
     }
    ]
   },

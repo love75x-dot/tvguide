@@ -1,9 +1,9 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-12 15:08 (한국 시간)
+갱신: 2026-12-12 16:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 61건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **독감** (질환·증상, 기사 59건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
-- **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법, 에 좋은
+- **단백질** (영양제, 기사 14건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **치매** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
 - **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은, 부작용
 - **커피** (식품·제철, 기사 9건) · 많이 다룬 방향: 효능, 에 좋은, 부작용, 먹는 법
@@ -12,12 +12,18 @@
 - **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 에 좋은
 - **고혈압** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 - **당뇨** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
-- **폐암** (질환·증상, 기사 6건)
 - **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법
-- **관절염** (질환·증상, 기사 4건)
+- **우유** (식품·제철, 기사 5건) · 많이 다룬 방향: 먹는 법, 효능
 - **염증** (질환·증상, 기사 4건)
+- **걷기** (운동·생활, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- “하루 2분만 계단 올라라!”…치매 위험 30% 낮아, 5분이면 50% 감소 (kormedi.com) https://kormedi.com/?p=2922239
+- 안전벨트·우비 등 비유적 표현, 예방 접종에 대한 이해와 의사소통에 도... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631200
+- 문가영, 청바지에 니트만 입어도 남다른 핏…건강 스무디·저당 디저트... (newsis.com) https://www.newsis.com/view/NISX20261212_0003906351
+- 뇌 영역 간 기능적 연결성 강화, 외상후스트레스장애 증상 완화에 도움 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631199
+- 일반 우유와 탈지우유, 지방 함량만으로 건강상 이점 판단하기 어려워 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631198
+- 신경세포 조절 단백질 KCC2, 루게릭병 조기 진단 및 치료 표적으로 주목 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631197
 - 독감 입원 일주일 새 1,738명…65세 이상이 68.4% (jemin.com) https://www.jemin.com/news/articleView.html?idxno=851369
 - 초가공 동물성 식품·음료 많이 먹을수록 노화 지표 높다 (segye.com) https://www.segye.com/newsView/20261212504651?OutUrl=naver
 - 가공육·가당음료 등 일부 초가공식품 섭취 , 생물학적 노화 가속과 연관 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631190
@@ -42,9 +48,3 @@
 - 만성 염증, 우울증과 심혈관 질환 동반 발생의 공통 요인 가능성 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631163
 - 48~72시간 단식, 뇌 신경세포 흥분성 증가 및 일시적 우울·불안 증상 유... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631162
 - 케토제닉 식단, 당뇨병성 신장질환 개선에도 신장결석 위험 높일 가능성 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631158
-- 건강한 성인, 스트레스 높게 평가하기 전 혈당 낮은 경향 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631155
-- 특정 장내 미생물, 고령층 수면의 질과 연관…새로운 수면장애 치료 가... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631153
-- 암 발생 위험 낮추는 식품…전문가들이 추천하는 슈퍼푸드 5가지 (kormedi.com) https://kormedi.com/?p=2923707
-- 한혜진·엄지윤, ‘한 끼에 53만 원’ 썼다… 혈관에 좋은 바다의 별미... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101599.html
-- 운동·식단관리 하는데 '당뇨병 전단계'? 원인 찾아봤더니 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71335
-- ASH 2026 개막… 혈우병 치료, '출혈 예방'에서 '일상의 회복'으로 (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46169

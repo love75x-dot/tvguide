@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-12T15:08:36.698214+09:00",
+ "updated": "2026-12-12T16:08:37.574351+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 231,
+   "count": 218,
    "angles": [
     "주의",
     "방법",
@@ -46,7 +46,7 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 46,
+   "count": 45,
    "angles": [
     "추천",
     "주의",
@@ -89,10 +89,8 @@
   {
    "name": "곰팡이",
    "kind": "청소·세탁",
-   "count": 20,
-   "angles": [
-    "주의"
-   ],
+   "count": 18,
+   "angles": [],
    "items": [
     {
      "title": "1년 만에 꺼낸 가습기, 속엔 곰팡이 ·세균 배양소?…물부터 채우지 마세...",
@@ -167,7 +165,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 11,
+   "count": 10,
    "angles": [
     "절약"
    ],
@@ -207,7 +205,7 @@
   {
    "name": "동파",
    "kind": "계절 살림",
-   "count": 10,
+   "count": 9,
    "angles": [],
    "items": [
     {
@@ -609,20 +607,6 @@
    ]
   },
   {
-   "name": "고물가",
-   "kind": "생활비·절약",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "고물가 겨울나기 돕는 23톤의 온기…새마을금고중앙회, 전국 2300가구에...",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97125",
-     "t": "2026-12-09T16:06:00+09:00",
-     "by": "thefairnews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "난방비",
    "kind": "생활비·절약",
    "count": 1,
@@ -783,6 +767,20 @@
      "link": "https://www.news1.kr/industry/general-industry/6384284",
      "t": "2026-12-12T06:30:00+09:00",
      "by": "news1.kr"
+    }
+   ]
+  },
+  {
+   "name": "프라이팬",
+   "kind": "주방·생활용품",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "보온병 넘어 주방용품 강화한다…써모스, 프라이팬 제품군 확대",
+     "link": "https://www.fnnews.com/news/202612101348166324",
+     "t": "2026-12-10T13:52:00+09:00",
+     "by": "fnnews.com"
     }
    ]
   }

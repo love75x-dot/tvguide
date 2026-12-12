@@ -1,7 +1,6 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-12 15:08 (한국 시간)
+갱신: 2026-12-12 16:08 (한국 시간)
 ## 지금 뜨는 요리
-- **밥차** (편스토랑)
 - **반전** (편스토랑)
 - **만능김치양념** (편스토랑)
 - **닭곰탕**
@@ -20,4 +19,3 @@
 - 차승원, 만능 김치 양념 레시피 …생강 깜빡하고 '머쓱' (news1.kr) https://www.news1.kr/entertain/broadcast-tv/6383232
 - ' 편스토랑 ' 차승원 "요리 너무 신나, 집사람 입이 고급" [TV캡처] (stoo.com) http://www.stoo.com/article.php?aid=110320866648
 - 차승원, ' 편스토랑 - 집밥 프로젝트' 출격… "제가 해서 먹는 요리들로 ... (tvdaily.co.kr) http://www.tvdaily.co.kr/read.php3?aid=17969034311813131019
-- 차승원, 임영웅도 반한 메뉴 뭐길래…여의도서 밥차 오픈('편스토랑') (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024447

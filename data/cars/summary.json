@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-12T23:08:40.440250+09:00",
+ "updated": "2026-12-13T00:08:41.505090+09:00",
  "hot": [
   {
    "name": "렉스턴",
    "count": 47,
-   "prev": 3,
-   "rise": -2,
+   "prev": 2,
+   "rise": -35,
    "moto": false,
    "why": [
     "출시",
@@ -16,7 +16,7 @@
    "name": "G90",
    "count": 15,
    "prev": 0,
-   "rise": 325,
+   "rise": 287,
    "moto": false,
    "why": [
     "출시"
@@ -24,25 +24,25 @@
   },
   {
    "name": "넥쏘",
-   "count": 7,
-   "prev": 4,
-   "rise": 351,
+   "count": 6,
+   "prev": 5,
+   "rise": 66,
    "moto": false,
    "why": []
   },
   {
    "name": "싼타페",
    "count": 6,
-   "prev": 36,
-   "rise": 155,
+   "prev": 21,
+   "rise": -22,
    "moto": false,
    "why": []
   },
   {
    "name": "스타리아",
-   "count": 3,
+   "count": 4,
    "prev": 2,
-   "rise": 2,
+   "rise": -33,
    "moto": false,
    "why": [
     "출시"
@@ -51,8 +51,8 @@
   {
    "name": "PV5",
    "count": 3,
-   "prev": 1,
-   "rise": -4,
+   "prev": 0,
+   "rise": -37,
    "moto": false,
    "why": []
   },
@@ -60,7 +60,7 @@
    "name": "토레스",
    "count": 3,
    "prev": 0,
-   "rise": 4,
+   "rise": -31,
    "moto": false,
    "why": []
   },
@@ -68,7 +68,7 @@
    "name": "액티언",
    "count": 3,
    "prev": 0,
-   "rise": -7,
+   "rise": -36,
    "moto": false,
    "why": []
   },
@@ -76,7 +76,7 @@
    "name": "모델 3",
    "count": 2,
    "prev": 1,
-   "rise": 0,
+   "rise": -32,
    "moto": false,
    "why": []
   },
@@ -84,7 +84,7 @@
    "name": "타스만",
    "count": 2,
    "prev": 2,
-   "rise": 5,
+   "rise": -33,
    "moto": false,
    "why": []
   }
@@ -107,14 +107,6 @@
    "moto": false
   },
   {
-   "name": "스타리아",
-   "status": "out",
-   "date": "2026-12-10",
-   "title": "현대 차, 일본에 전기 스타리아 출시 …560km 주행으로 법인 시장 공략",
-   "link": "https://www.g-enews.com/view.php?ud=202612092014443952bd56fbc3c_1",
-   "moto": false
-  },
-  {
    "name": "G90",
    "status": "out",
    "date": "2026-12-10",
@@ -128,6 +120,14 @@
    "date": "2026-12-10",
    "title": "내달 출시 '렉스턴 PHEV'…KGM '택갈이' 시선에 기술로 답했다",
    "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906272",
+   "moto": false
+  },
+  {
+   "name": "스타리아",
+   "status": "out",
+   "date": "2026-12-13",
+   "title": "현대 차, 일본서 전기 미니밴 ‘스타리아’ 출시 …최대 560㎞ 주행",
+   "link": "https://www.theguru.co.kr/news/article.html?no=110984",
    "moto": false
   }
  ]

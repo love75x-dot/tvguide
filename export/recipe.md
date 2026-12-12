@@ -1,15 +1,15 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-12 23:08 (한국 시간)
+갱신: 2026-12-13 00:08 (한국 시간)
 ## 지금 뜨는 요리
 - **반전** (편스토랑)
 - **만능김치양념** (편스토랑)
 - **닭곰탕**
 
 ## 최근 방송·유튜브 레시피 기사
+- 문가영, 우아하고 귀엽게…달걀·오이 다이어트 샐러드 레시피 (newsis.com) https://www.newsis.com/view/NISX20261208_0003900728
 - 안성탕면에 죽순 통조림을?…대만 SNS서 화제 된 이색 레시피 (kpinews.kr) https://www.kpinews.kr/newsView/1065614674008626
 - 일본 정월 음식 홍백나마스, 무와 당근으로 만드는 법 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=420942
 - 차승원, 닭곰탕이 빨갛다고? 임영웅도 반한 닭곰탕 레시피 공개 ..."해장... (joynews24.com) http://www.joynews24.com/view/2036675
-- 네스프레소, 연말∙홀리데이 분위기 더할 홈파티 커피 레시피 3종 공개 (enetnews.co.kr) https://www.enetnews.co.kr/news/articleView.html?idxno=57394
 - [ㅇㅌㅂ②] 파브리 "'흑백 요리 사' 후 귀여운 이미지 만족…최현석 셰프... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026112923390168421
 - '삼시세끼' 요리 실력 숨은 이유..차승원 "아내 입맛이 고급" 깜짝 고백... (starnewskorea.com) https://www.starnewskorea.com/star/2026/12/11/2026121110263745945
 - “라면 이렇게 먹으면 100배 더 맛있습니다” [위키 레시피 ] (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182341

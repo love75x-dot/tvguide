@@ -1,32 +1,45 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-12 23:08 (한국 시간)
+갱신: 2026-12-13 00:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
-- '굿파트너2' 지승현, 재혼 아내 김소은 외도 용서했다…장나라에 '소송... (기사 8건) https://news.nate.com/view/20261211n31118
-- 걸그룹 또 결혼한다…역주행 주인공 유정, ♥금융맨과 웨딩화보 공개 (기사 14건) https://news.nate.com/view/20261211n27857
-- 이서진, '25살 나이차' 정연 '장난'에 당황…"한지민에 교육 받았냐" ('그... (기사 4건) https://news.nate.com/view/20261211n30200
-- "나는 이걸 입어버려" 권성준, 이순채 다음은 산타 카리나?…직접 패러디 ... (기사 2건) https://news.nate.com/view/20261211n30692
-- '3336만 팔로워' 아이유, 인스타 피드 전격 삭제·팔로잉 '0'…정규 6집 컴... (기사 3건) https://news.nate.com/view/20261211n01039
-- 전도연 인성 빛났다…아역 배우 母 감동 "롱패딩 직접 사줘" [전문] (기사 6건) https://news.nate.com/view/20261211n28846
-- 김선근, KBS 퇴사 후 소속사 공중분해…빚만 7억 '세탁물 수거·배달 알... (기사 2건) https://news.nate.com/view/20261212n01454
-- '75년생' 김소현, 50대 맞아? 난리난 '방부제' 미모…역대급 드레스 자태 (기사 3건) https://news.nate.com/view/20261212n00354
-- 1월 결혼 앞두고 얼굴형 180도 바뀐 30기 옥순…"안면거상 아님" (기사 1건) https://news.nate.com/view/20261212n01232
-- 정지선 셰프, MZ 직원 황당 요구에 분노…"본인 결혼식 날 매장 문 닫... (기사 1건) https://news.nate.com/view/20261212n03480
-- '샤넬 가방 1400만 원대'…박하선, 모자까지 명품으로 꽉 채웠네 (기사 2건) https://news.nate.com/view/20261212n03149
-- 엄마 먼저 된 '1420만 유튜버'…햄지, 12년 열애 오늘(12일) 결혼 (기사 5건) https://news.nate.com/view/20261212n01231
-- 도경완, '가난 코스프레 역풍' 얼마나 됐다고…"전 세계 650개" 한정판 시... (기사 1건) https://news.nate.com/view/20261212n04742
-- '놀면 뭐하니?' '95 서울가요제, 예고된 돈방석인데 수익금 전액 기부 (기사 2건) https://news.nate.com/view/20261212n03266
-- "이게 50대 부부라고? 신혼부부인 줄"…김호진·김지호, 벌써 결혼 25주년 ... (기사 1건) https://news.nate.com/view/20261212n05525
-- 곽동연 맞아? 군입대 4개월 만에 무슨 일 생겼길래…얼굴 만한 팔뚝 사이즈... (기사 1건) https://news.nate.com/view/20261212n05133
-- "뉴진스는 다섯 명"…민희진, 다니엘 응원 계정 직접 공유했다 (기사 1건) https://news.nate.com/view/20261212n05849
-- 손예진, 244억 강남 빌딩 결국 일냈다…반년 공실 끝내고 피부과 통임... (기사 1건) https://news.nate.com/view/20261212n07051
-- 마약 투약 후 이혼 생활고까지…투투 출신 듀크 故 김지훈, 13주기 (기사 1건) https://news.nate.com/view/20261212n03103
-- 김우빈, 서은수 너무 예뻐서 깜짝…"화면이 실물 못 담아" (기사 1건) https://news.nate.com/view/20261212n06501
+- "시청률 30%→4%, 식상한 예능 추락" 궁지에 몰린 나영석 사단 (기사 1건) https://news.nate.com/view/20261212n09095
+- "또 백수 됐다" 톱모델 이기용, 설거지 일자리마저 잃고…안타까운 근... (기사 1건) https://news.nate.com/view/20261212n10416
+- 이승기 폭로 "나 '1박2일' 회식 한번도 안 불러" 강호동 해명 들어보니... (기사 1건) https://news.nate.com/view/20261212n09889
+- 박하선, '명품 패션' 저격이 우스울 정도…머리부터 발끝까지 C사 세... (기사 2건) https://news.nate.com/view/20261212n10158
+- '놀뭐' 투투 재현에…황혜영 "오늘 故 김지훈 기일, 보고 싶다 이눔아... (기사 2건) https://news.nate.com/view/20261212n10148
+- 변우석→유재석·김종국 총출동…지예은♥바타, '연말 시상식' 방불케 한 ... (기사 6건) https://news.nate.com/view/20261212n09731
+- 아시아나 모델만 6년 했는데…고원희, 통합 앞두고 받은 메시지 (기사 1건) https://news.nate.com/view/20261212n09353
+- 다행이다, 아이유 SNS 초기화 사태 홍보 맞았다…다시 활동 재개 [MD이... (기사 1건) https://news.nate.com/view/20261212n10068
+- 장나라·유나 모녀, 지승현에게서 해방 "더 이상 휘둘리지 말자" ('굿파트... (기사 4건) https://news.nate.com/view/20261212n10442
+- 송혜교 '천천히 강렬하게' 아닌 '불쾌하게'…"초딩 아역 흡연, 못 보겠다" ... (기사 2건) https://news.nate.com/view/20261212n07023
+- '이수와 이혼' 린, 아무도 얼굴 못 알아보겠네…"서러워, 밤새 아팠어" (기사 1건) https://news.nate.com/view/20261212n09345
+- 김희선, '95 서울가요제' MC 맡고 긴장…"생방송보다 더 떨려" (놀뭐) (기사 2건) https://news.nate.com/view/20261212n09052
+- 김혜윤 母 상간남, 권해효였다…충격 엔딩(굿파트너2) [종합] (기사 1건) https://news.nate.com/view/20261212n10452
+- 윤민수, 가수 데뷔한 아들 윤후 매니저 됐다 "김연아 손흥민과 똑같아"(전... (기사 1건) https://news.nate.com/view/20261212n10547
+- 쿨 유리, 미국 이민 12년만에 '자식농사 대박'…큰딸 이중 언어 손편지에 ... (기사 1건) https://news.nate.com/view/20261212n08920
+- '나솔' 34기 영자, 쌍꺼풀 수술 후기 사진에 소환…"거꾸로 봐도 영자님" (기사 2건) https://news.nate.com/view/20261212n08701
+- 은가은♥박현호, "10개월 딸 혈관종 투병"…'유난 육아' 이유 있었네 (살림... (기사 1건) https://news.nate.com/view/20261212n10491
+- 이연희, 2살 딸둔 엄마 맞아?…똑 단발+민낯 리즈 미모 갱신 (기사 1건) https://news.nate.com/view/20261212n09248
+- '정숙 파혼' 20기 영호 '나솔사계' 컴백…"첫째날 뽀뽀" 화끈하네[스타이슈... (기사 1건) https://news.nate.com/view/20261212n09888
+- '연하남♥' 김새롬, 재혼 한 달 만에 시어머니에 사과…왜? "죄송합니다" (기사 1건) https://news.nate.com/view/20261212n10070
 
 ## 최근 연예 기사
+- 굿파트너2 : 장나라, 아빠에게 받은 상처에도 단단히 이겨내는 유나의 모습에 울컥한 마음! (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa21ycndYd3MtSUJlc3JXWFBmSUNzRzZtWDdxZFUwZ3BxT1QzSHBidURqd0kxSW9KM3B5Qk14N3RHSk9YYjJVMV91dndFUHUwRmJGaTZ0SXREa2gyam5LTUZ4OFJOVWRnV1ZLdVVsQUZoN3QydFdXVlZCREZ2ZkRXTFN3eXJrd2Js?oc=5
+- 굿파트너2 : [9회 예고] “법 좀 배웠나 봐?” 김혜윤, 이항나와 마주 앉아 던진 돌직구 (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN2pLenlCV21BQ0xpUUFJRk4tcWFDRWNBRnJzVjZvOFFtYjVYZ29PM1VpYUdEazE4VjBfVl9EZTlfLWo5VVZGSjdmSkZ6dWM1WXI3bS1iU2NBdVFoOWtEcEk1X2xuclRZYzNqZmhDWTQ1MnZ2cFVlTVN5SzFpN2g1WHZkRk5mRDNp?oc=5
+- [TF초점] '복면가왕', 장수 예능의 이유 있는 변신 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aSl9SdFVUbEl5QVlCYWtNcVZ2RWtsRnp4MXo2RE16UXNGTUJuUW1kWlVXY2JwdEVNSkxZNm40SThHNnpUMHIycGN1STNIckxJN000dXNQZklSVTd30gFXQVVfeXFMTV82Z2REay0zV1RQd3RXdFhjOXB2Unl4ZE9raTQ5UHpMTmlfNzM4OThOM0JGblZQY0xKREdKR1JhMGtYS0xrYkJWeTl6cXl6R1NoNng4V1Zj?oc=5
+- 산전수전 다 겪은 이승기 "강호동 보호 속 예능, 세상에 착한 사람만 있는 줄…" [MD리뷰] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UZXZYV2dBcTFscFVHMWVzUUN1c0Fsdjh2YW85OGRkVWlCZ1dVYmNRWC1ZSEhQUTUwR0NwWEJIdmpQbzZpb3V3WFJZQ0phb3Zxb292VGwzbGE2dGRhR2ZxX3RkcGVEQQ?oc=5
+- '그알' 처남 사망 사건 재판 중 사라진 매제…10년 뒤 아내는 유기치사 무죄 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HYzNkUE5XZmcwX3F0d2VJYUJINmMxUVYzMGdMWktuamJOVHpjS01sRjdwUXA3ZlpSTHplMU5EbDA5bUQzSldnTVdGLTBCRFNtYTUyMzJmVW9oSkpIcUxKMkx4Y3lEdw?oc=5
+- ‘굿파트너2’ 7회 시청률 14.8%…자체 최고치 기록 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE52R3FZMHcwZXNNYmhRQV92UkhDMVlHdzhKV09XSUFBVXBnOU5UV085TVBTSjdsclRVU0hfaFJYYTNURUZ0RFZrQlpLSQ?oc=5
+- 굿파트너2 : [목격 엔딩] 김혜윤, 엄마 몰래 뒤쫓아 도착한 현장에서 마주한 충격적인 불륜 상대 (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTE14aFpaQlFBSy1oZVpFN1FTNEFGa3k1RkdHX1NVbmJ0bjVZb29DNURHVmhIMVhoMjZ1NzBvUEFVYVlvVXRyRUotekNyN3J5aG54b3ZkMVhKc0ZfUUNxZmV3Z3FQWEwwYTIyWHVid3pSN0dodWxNOTVr?oc=5
+- ‘라인의 법칙’으로 문 연다…MBC, 신민아·박은빈·송강 총출동 2027 라인업 공개 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VLWFhYnYtcVg0YkkzdmlKbDlsYW5iNjRoYnZaRC1FZGVHdUNOdTBvRGNNdE8xSWV1TTQ4V2V5cUtIclRuR3lpY2l0UzBkTVFiTVh0OXZR?oc=5
+- 굿파트너2 : 지승현, 유나의 ‘아빠 실격’이라는 단호한 문자 내용에 충격과 함께 무너지는 마음 (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTE43cF9QelhUNDZGMk1idVIxRWhJWkFVdWQ1aVV0LTdMUWtUWld0TVJXdjd0dnhqRVg5WmMxbks1Z2djRm45UG9HMURBMG1fOWdCX25LYVYtUFI0T1FWNUtzeHF6UFgxNkdGbTJrT2dzMlpTd2NLVG5J?oc=5
+- 유나 "부모와 남남 될 수 있나" 질문에 김혜윤 “언니도 그러고 싶을 때가 있었어” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5cTJweVFKMTdMRDZlOTdkdlpoVW1CbHN2UmFiZ3cwc0J6cVFBaDRCM2dLMTUzNmVsMU8zcEhZOHBRRDV4WTNBNC05bTNLMzRIcEZVMjctb1pseHR3WDgwa3Y5OWY5QQ?oc=5
+- 첫방 나흘 만에 OTT 1위…3회 5.9% 찍은 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JZ0o2dllYYUlkVlQ5OUVMSzAxR1RXekNrYlRFakg1c3ljaGdoTkdna0dRTnYyQ0dsWk5vMm9uS3FNVEJVRjd4M0RwU0VJQm15MmVuTnR3?oc=5
+- 김혜윤, 친부 의혹 꺼내자 의뢰인 발끈…장나라 “며칠 기다려 봅시다” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vbHJTRkJJRkx4MlA5bVJjVi1EYkhDdDhtOWIxdjhJR0d6ek9wc3JpQlludkNMYzJ6dVVELVpKSDNvM2xnRWpDa0t3eG0tQlkzOUVXRVhHeFhybXRlY0hjbDdfbVE0QQ?oc=5
 - 폭탄주 제조하는 '10준수'와 깍듯한 윤후 근황 공개 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE9DRi1YVk5aOThpdm9wbzluaHd2VE41NE9fOVpQYmNtVGRnNkRvQ2c0clAzUmJMcEJrZ29neEQtc0d6aFlpc3pMdUNqR21XYUExZG9MRmNRVk5Zeld5VVFVVWRpWHdBcFlOTmJmRTBR?oc=5
 - 서은수, 김우빈 독설에 야구 배트 들었다 “네 방식은 완전 틀려먹었어” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VSFh1c2JJTFhFQ3J6amx0OTRMVVA4bzJ6enRmd2Q3WHdJcnJJTndkMUJGQ1dpb2RCbUg2b3U2TFdVQVc2eVoxVzFYbG84Z0d4bk03c3p1LUhzRnR0Z3dkVDZxRzlwdw?oc=5
 - 아이브, '리바이브 플러스' 美 빌보드 '2026 최고의 K팝 앨범 25선' 선정 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE5yYzdlNkZXbk1UOWxZYkozT2hZQ1gyRFNMLTNXazJMRE9hSHhzS3JiZjQxMWlWYmJuaXdOWlJGNFpsOHlZS2RmTE0xZF93b0tsUVJrMzhGRzFaVXAzcUFsbmQwd0tkT0w2NDBWVVln?oc=5
 - 넷마블 마구마구 2026, 드라마 기프트와 맞손 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE94Nnh0czN6VDZFRWFPUm9uRDBlc3A0TXRqSTV3VkNxR0c1UHItTDZJdlVEd2xWbnJ4WHpwOW5UZEZMWmtua1hRM1pFOA?oc=5
+- ‘100일의 거짓말’ 속 조선총독부, 1층 빼고 CG였다 (미디어오늘) https://news.google.com/rss/articles/CBMicEFVX3lxTE1xSHl6RHlvQnlyNXFDSlpsZTB5YkRUTklCektiR1FBaW5GMzFIMUljbU5uUXhiUExzMDBWSW95eDhDdXdERk1OdktHUlJ4dk9leGhmMjdKX2hZbHVtek9FS1RPZnprOUZMV2hwUGZMaW0?oc=5
 - “괜찮아지진 않더라” 김혜윤, 유나의 마음 진심으로 다독여주며 쌓아가는 공감대↗ (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTE5kaXNvQWRXSURSODc4TDV0R0xIZHBLQlpmQmJDM2RiYkFmb2gyY0huS21tak1GWGFselg2Q2VBYWxQYnJuRHN4V3JxaDhCMDZPX18wNlJsUlFFb3VTeU16MXZ3TXBTTF93T3phWVZfZDFEOHV5QTF3?oc=5
 - 김우빈, 덕천고 야구부 둘로 갈랐다…“알아서들 해라” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HaEZ1RHRxUmlwTmFoR1ZTT0tBTEZmeHl3dkVWVS1GdWtBZ3pDaFJwQWtsbXFpNndBQmtJT1FpV0h3Z2hPeV9aQ255d3NJYXhYV2JtWG9BVnY2bnpsQmEtaHo1cFRxQQ?oc=5
 - “연락처 필요했거든요” 박해진, 부탁하러 찾아온 김혜윤과 서로 맞바꾼 의뢰인 연락처 (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTE1yUkJnOHR3b0NoRjVPdTExbUh3Q01BeTRzcGRFZ0RmajFxZDQtSG5wYXVUZG1CaU5MMS1fVXJodHNfWTRYOUJKUXlELWdkUlZKX2E5WTM4MnhaODN3UFR4YUFrSjBCc1I4YVpVM2Q4T0hhOTBoQ0M4?oc=5
@@ -37,19 +50,6 @@
 - MBC ‘전참시’ 엄지원, 배현성·차강윤과 ‘대리수능’ 촬영 뒷이야기 (뉴스인스타) https://news.google.com/rss/articles/CBMiY0FVX3lxTE12b0xBeUtqejFPanFKeEFpelpmRFBsU0MwRW5XRTJPdkF5dklwaHRhLVhqM1ZpNWNBYmZvWHNTR25aZFpSV3FlSUQyN0xxQWZ3dGxieENCRmFaYmxpb1dvUVh4NA?oc=5
 - 서은수, 김우빈 퇴부서 즉각 처리 지시에 “여긴 네 야구 교실 아냐” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BMjhwSUk5VWxvcTZMbFBVNmc2NnFvTFp4YTNqSG1QdTM0M1RMOGtPaVRuQXVkMHBQWDNkMXBnOUhtYk5vSm0wTzhMQ0RwUk8zN203NksxMElNMlUyNzBIX3o5akRPZw?oc=5
 - 박현호 "딸 서원이, 태어날 때부터 혈관종 있었다" 고백 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE9TZVhieWtzWk9ZZDl1aV9jTmlBUHZMSVVwY082Z0hDa2VQcUNUR1lnZlEzSE9BT3duQW9aOGtQQ3JKS2YtZDYwLUV2ZFQ5ZzZaT3ZpMUFPVVhySmozci1uOXBUSDJTUkM2M2V1dDRR?oc=5
-- ‘사랑이 온다’ 38회 엔딩 반전, 안희연 앞에 “엄마!” 부르며 나타난 윤하빈 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXTGJYanlwZ0ttMzdjTWFwRDNPcmJlWjlLZkE1ekxyVXBIUUFSRjl5RFE1RXFfWExZQ0dOZTlCY3k5bXZGTFhwcVRuUHotNzZqc3FRLVV3?oc=5
+- 윤유선, 안희연 희생 알아준 쌍둥이에 울컥 “헛산 게 아니네, 우리 규림이” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FcFJsRVI0d1YwbDFWWWpZRmlFRndOeDRYT3JMdWVMZDNfeXFNdTRkZVBTTVU5bjdsWG9XSWJ6VDNBZmNWRjNYNUFSYm4yYXk0M3hoRm5qUkdic2VmeU53SWpNaFJGQQ?oc=5
 - 윤하빈, 안희연 떠나 친부모에게 간 이유 “엄마가 경찰에 잡혀갈까 봐요” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qaWhGOUo2bDFjZDlvU24wdHA5aThlU2ZjOWRoRG83OXp2cFhJQk1qQWdObEs3LVdKdmpHWmdpTlNWSjZBcGNvM2lVRklRdjBraWZvZXAwdjR0WmNmdEVyM3VJWk5SUQ?oc=5
 - ‘기프트’ 차빈·한시현·김용하, 실제 야구선수 출신 배우들이 그라운드 채웠다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE03Zk5qM016TWh3c0NwLTdzTE94Rl94dXdYcW9IWnA2c0ZCbUNSdWkya0hJamNlY1JLSHpKNGdHaTVLRl91UTMxQ1k5OGNBWlM0REVWNmVR?oc=5
-- 육아 신경 쓰는 박현호, 딸 혈관종 투병 첫 고백 (천지일보) https://news.google.com/rss/articles/CBMiakFVX3lxTFBmcE1TOWpvQnByNHBXU2dpRzF6OU1WYi1yR2d3aW45V3lUTG9jbUV3ajd5X0tYTUpTV2hVc1VtVlVGa3EzVkp5SEl4NEw5Z2Y3dkN5Z2hVdkQ1NmxGWjdXaWVhVWx0T1p2Tmc?oc=5
-- 안희연, 두 귀 틀어막고 울먹 “결아, 이러지 마. 자꾸 엄마 부르지 마” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE95WWdVeTM1a0c3amFGUHMtMXR4NDR1RjFXaVdEQTUzNnU3RmdSUUZNQjJRcUxnalVLLWFuT2RCYWlwUUpoelhQRnc5emVTWkFQQlZOOVBLNVE5bV95dDJDenQyTngtZw?oc=5
-- 김조한, 치매 앓다 떠난 아버지 떠올리며 먹먹한 고백 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE1iSzZETHhCRnp4S0ZNMmhxZkRZaWZzRUp2TGI1ZTVZMkZTSkZSQk8tbm5uWnZHWGhqckNoOTdab2J0Mmd3OEZsX2FhdUJKOXJoWWVHamllT3FzVS1aai1WVjJYVmt2WFNoLTI4OTZB?oc=5
-- 김숙, `대만의 변요한`과 핑크빛 "너무 잘생겼다" (`사당귀`) (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SakNOaUZPT09qakhJUW5WTWtrM29QX292ME5CNlBXNnFMa09ZM25FTWtCZDNnMWlhVjFnaTJrMXRjLVNnVXM4TER1cFcyWTFRUnhDcUthZFlfLUVXdTZsbUVzdEFZUQ?oc=5
-- '문무' 이현욱, 왕권 노리는 상대등 이지훈과 정면 격돌 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE1mZHpZX0UycTJMcTlMM21TVlpHUnBtemRfVHVsS0dzTHhUWnBNOUpKeGVTUGZqdTVUM3lMSTUyOTQyazVYR2x1VGRTb0lxM0VNLXQ3UklRMDdfanhrNDE4c09vZFh6azYwSVhUVS13?oc=5
-- '공개 열애' 시작한 고은아, '안 씻는 여배우' 흑역사 청산 "이제 좋은 향기 나" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxNYnpXZGtEcmlFeV9RbG4zZHl4Y01Mb0tVUjkzZy00T1ZkaXhOczFFNGNBQlhacWtnejhXbGFLQi1iRGxKZUpyUl9VMi1EQ1pxR2pKRnc2U0xWVmdOSWJtSTIyOUxuc2l6RF9rd0dadk54NDZhZnE5TnBDSUc0RHdXanpnNGg?oc=5
-- 이주연, 민진웅 고백에 혼란 “나한테 평생 보지 말재” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSaXZrdXNXWURxT2o1b2ROdWFubTNkeDhjR3E5UWxUZ2Q5TnRrejhoREZOZFV3MFdXV1p1djd2QjFFanBfa2JOdEpBQTkxdjkzQ2FSeEd2VnpYVlkwWWswTEhIejkzQQ?oc=5
-- '기프트' 김우빈, 일타강사 변신한 이유 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE8zajRvTHVSbmI5cThKc2YtUUZ4X0tGQlZsVG1YVnZkdHlKR0E5MlNabFBtZU1Zb1FFakVLN2lKSGlNMU9nTUE3X1dGM0FXTXRPSm12UkFhMGRIMjlXVjZ4bVhKY2JFLWNDUGVyZFZR?oc=5
-- '극한직업' 3대째 이어온 횡성 안흥찐빵의 비밀 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE1IcHpDVWozRVh2QjBGaHlzNm9hVUFseXJ3c09iT3lOMnJPbW4xeXpPZkhvV1d3Nm1wMXFDZTQ2ZmgxWV9iYVVaYVdoWDcxcV84TkFhNUxkUWppUWNiTHdOaEEyVUhEN1A1Qm4zbmpB?oc=5
-- 안희연, 아들 데려오자는 하석진에 “막아야 돼, 나를” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DODJYZ0NfY082dVFrc09mZk1ubmtVNVRXcURHNmNYTGtuUGVVVllGZzRZUGEyT1dYTlhxWEtCam1xSkNSMlpGcmUwTkI5TlVnSnEyU0ZzZ2t4c2MtMDI1bzA3MlN2Zw?oc=5
-- '레전드 글래머' 김도아 치어리더 실물 몸매 공개 후 남친 김택형 열애설 재조명..프로필 정보까지 (아티브뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFBXYnQzWEdoWThzLWdIMkJfTnJQUC1iLU5LOFc4SmRzSDdQSDNrRnh3M3lNWUNKZU91Z1JGWTROd05XaUhXUHhfVFVfaVRudW9Eald6MTAyX2JHSXZndU1fSDNjNUl6c2dIMjFUQnFB?oc=5
-- '1230만' 배우 등장할까… 캐스팅 소식만으로 벌써 뜨거운 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sX1RaanBTeUVFd0cwei10clBkOXUzaDdsZzhfN1V2WldoNC1mb0RkZEV6dE9HRVJCNU9DNmlYNFFZdWFlUkhIM3hsQnF5YlVSQWMydDdn?oc=5
-- ‘대탈출 : 도시괴담’ 승관, 결국 ‘홉뿌’ 됐다…유병재 다리 풀린 3·4회 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE42ZFVGRm5JcTV5OVB4d2RfSzhiQkR5TlhrZnVOVFh6cElUbS1TLTgxNEtPdkRaZXBzeVFWOEtUOGt5RWJKVFlpOXJqX0dtY2p1SDA2dktR?oc=5

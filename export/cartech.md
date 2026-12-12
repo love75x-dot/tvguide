@@ -1,7 +1,7 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-13 02:08 (한국 시간)
+갱신: 2026-12-13 03:10 (한국 시간)
 ## 지금 자동차 이슈
-1. **현대차그룹** (언론사 54곳)
+1. **현대차그룹** (언론사 53곳)
    - 현대차그룹, 미래차 전환 정조준…8.5조 '상생 드라이브' http://www.hansbiz.co.kr/news/articleView.html?idxno=893330
    - 현대차그룹, 2030년까지 8.5조원 투입… 협력사 미래차 전환 지원 https://it.chosun.com/news/articleView.html?idxno=3000000003226
    - 현대차그룹, 협력사 미래차·로봇 전환에 8.5조원 규모 상생협력…중기... https://www.venturesquare.net/1136629/
@@ -54,14 +54,14 @@
    - 배민, '온기충전 커피트럭' 운영…혹한기 라이더 현장 안전 지원 https://www.joongangenews.com/news/articleView.html?idxno=570543
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 39곳)
+1. **해킹** (언론사 38곳)
+   - 풀무원 해킹 , 57만 명 개인정보 유출 …공동현관 비밀번호도 5,800건 https://www.dailysecu.com/news/articleView.html?idxno=210207
    - [단독] 언론중재위원회 전자신청시스템 해킹 …OS 취약점 악용해 DB 접근 https://www.dailysecu.com/news/articleView.html?idxno=210204
    - 행복ICT 해킹 피해 확대…세종로컬푸드 농가 개인정보 ·정산계좌 유출 ... https://www.dailysecu.com/news/articleView.html?idxno=210203
-   - NHN와플랫, API 해킹 ...이름·주소·생년월일 등 10종 유출 https://www.nbntv.co.kr/news/articleView.html?idxno=4028902
-2. **유출** (언론사 37곳)
+2. **유출** (언론사 36곳)
+   - 풀무원 해킹 , 57만 명 개인정보 유출 …공동현관 비밀번호도 5,800건 https://www.dailysecu.com/news/articleView.html?idxno=210207
    - 행복ICT 해킹 피해 확대…세종로컬푸드 농가 개인정보 ·정산계좌 유출 ... https://www.dailysecu.com/news/articleView.html?idxno=210203
    - 계단뿌셔클럽, DB 5일간 무단 접근···회원 개인정보 유출 https://www.nbntv.co.kr/news/articleView.html?idxno=4028903
-   - 샵풀무원 57만 명 정보 유출 , 39만 명이 휴면 회원…공동현관 비밀번호... https://www.wikitree.co.kr/articles/1182732
 3. **보안** (언론사 24곳)
    - 한국장학재단, AI 보안 기술 공유로 공공기관 협력 성과 https://www.kbsm.net/news/view.php?idx=545638
    - 티오리 ‘진트’ 팀, 글로벌 클라우드 보안 대회 3위…출전 종목 모두 ... https://www.venturesquare.net/1136740/
@@ -70,16 +70,17 @@
    - 전 국민 무료 '모두의 AI ' 15일 출시 …李 대통령 "우리 모두의 아이, 함... https://www.wolyo.co.kr/news/articleView.html?idxno=322046
    - 티오리 ‘진트’ 팀, 글로벌 클라우드 보안 대회 3위…출전 종목 모두 ... https://www.venturesquare.net/1136740/
    - 이 대통령, '모두의 AI ’ 출시 .."우리 모두의 아이, 함께 키워가자” https://www.ikbc.co.kr/article/view/kbc202612120048
-5. **게임** (언론사 20곳)
-   - 카카오 게임 즈, '아키에이지 S' 공식 홈페이지 개설 https://www.webeconomy.co.kr/news/articleView.html?idxno=2407317
-   - 넥슨 '휙' 국내 시험 운영…메이플스토리 월드에서 AI 로 게임·웹툰 만든... https://www.jemin.com/news/articleView.html?idxno=851412
-   - GTA6, 2026 TGA '올해의 게임 ' 등 8관왕 휩쓸었다 https://www.kado.net/news/articleView.html?idxno=2090885
-6. **장녀 이원주** (언론사 10곳)
+5. **장녀 이원주** (언론사 10곳)
    - 이재용 삼성전자 회장 장녀 이원주, 구글서 사회 첫발 https://www.financialpost.co.kr/news/articleView.html?idxno=306503
    - 이재용 장녀 이원주, 삼성 아닌 구글 입사…오빠 이지호는 UAE 파병 자원 https://www.busan.com/view/busan/view.php?code=2026121215323571188
    - 이재용 장녀 이원주, 삼성 아닌 구글 입사…데이터 과학자로 첫발 https://www.thepowernews.co.kr/view.php?ud=202612121445297476de3f0aa1be_7
+6. **게임** (언론사 19곳)
+   - 카카오 게임 즈, '아키에이지 S' 공식 홈페이지 개설 https://www.webeconomy.co.kr/news/articleView.html?idxno=2407317
+   - 넥슨 '휙' 국내 시험 운영…메이플스토리 월드에서 AI 로 게임·웹툰 만든... https://www.jemin.com/news/articleView.html?idxno=851412
+   - GTA6, 2026 TGA '올해의 게임 ' 등 8관왕 휩쓸었다 https://www.kado.net/news/articleView.html?idxno=2090885
 
 ## 최근 자동차·오토바이 소식
+- 리비안, 자체 AI칩 RAP1에 4년·수억 달러 쏟았지만…R2엔 아직 탑재 안... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182749
 - 中 전기차 보급에 하루 원유 87만배럴 대체 효과 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121300022168109a1f309431_1
 - 12월 12일 모닝 뉴스 헤드라인 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512449
 - '약수역 돌진' 운전자 구속영장 신청...급발진 주장 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612130141505007
@@ -99,9 +100,13 @@
 - 미 무역대표, 한국 자동차 기업 정조준…“중국 부품 세탁” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737149&ref=A
 - 기아·삼성전자·LG전자·포스코, 멕시코 생산기지 새 관세 변수 (sateconomy.co.kr) http://sateconomy.co.kr/news/view/1065614536546277
 - “싸구려 중국산 부품으로 미국 위협”…美 무역대표부 이번엔 韓 자동... (mk.co.kr) https://www.mk.co.kr/article/12232713
-- 미국 과잉생산 관세 예고···대구 '절반 대상', 경북 '전기·기계' 비상 (dgmbc.com) https://dgmbc.com/NewsArticle/877426
 
 ## 최근 IT 소식
+- 삼성전자, 갤럭시 Z 폴드8 53만 원 할인…바형 폰 상위 모델 정가와 겹쳤... (g-enews.com) https://www.g-enews.com/view.php?ud=202612121837327668fbbec65dfb_1
+- 풀무원 해킹 , 57만 명 개인정보 유출 …공동현관 비밀번호도 5,800건 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210207
+- 비트코인 붕괴 대안 양자내성암호 지원 세계 최하위 (ytn.co.kr) https://www.ytn.co.kr/_ln/0105_202612130252157615
+- 명품 플랫폼 머스트잇, 개인 판매자 주민등록번호 4년 6개월간 노출 가... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210206
+- 코인리스트, 센트리퓨즈 토큰화 채권펀드 3종 연동…미 국채·회사채 담... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=851496
 - [단독] 언론중재위원회 전자신청시스템 해킹 …OS 취약점 악용해 DB 접근 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210204
 - 행복ICT 해킹 피해 확대…세종로컬푸드 농가 개인정보 ·정산계좌 유출 ... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210203
 - AI 사이버공격이 ‘새 표준’이 됐다…메릴랜드, 미국 주 가운데 처음 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182746
@@ -117,8 +122,3 @@
 - 1기 신도시 재건축 양극화…분당 '맑음'·일산 '흐림' (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=110849
 - 오픈AI 휘청거리는데 증권가는 왜 "삼전닉스 담아라" 할까 (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=110835
 - 대형마트 휴무일, 이마트·롯데마트·홈플러스·코스트코 '쉬는 날' (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612110252
-- [띠별] 2026년 12월13일 종합운세 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=635748
-- [김대호 인물] 엘리자베스 워런.. 상원 은행위원장 (g-enews.com) https://www.g-enews.com/view.php?ud=202612101324589617906806b77b_1
-- '메이플스토리'에 '디바'가? 겨울 시즌 이벤트와 로드맵 공개 (gameshot.net) https://www.gameshot.net/common/con_view.php?code=GA6b1d4ff59a44a
-- 계단뿌셔클럽, DB 5일간 무단 접근···회원 개인정보 유출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4028903
-- [명일방주 엔드필드] 감사합니다! 앞으로 더 기대해 주세요 (gametoc.co.kr) https://www.gametoc.co.kr/news/articleView.html?idxno=113972

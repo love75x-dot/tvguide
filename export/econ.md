@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-13 02:08 (한국 시간)
+갱신: 2026-12-13 03:10 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 38곳)
    - "GTX 호재 믿고 집 사도 될까"…부동산 전문가가 '신중론' 펼친 이유 https://www.newsis.com/view/NISX20261211_0003904814
@@ -13,40 +13,47 @@
    - 스마트 해양치안 시대 연다...해경청, 인공지능 전환(AX) 성과공유회 개최 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793458&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-12&endDate=2026-12-12&srchWord=&period=
    - 해양경찰청-한국선급 맞손... 현장업무 중심 협력 분야 확대 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793456&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-12&endDate=2026-12-12&srchWord=&period=
    - 해경청, 현장 밀착형 예방활동으로해양 마약범죄 선제 차단 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793455&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-12&endDate=2026-12-12&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 25곳)
+4. **월급·생활 속 경제** (언론사 24곳)
    - 신유진 변호사 “전세금+ 생활비 +차, 부모님 도움 받아 보답하며 살아”... https://www.newsen.com/news_view.php?uid=202612130003541710
    - '더 서울의사포럼 출범'…관리 급여 ·수가협상·지역의료 해법 모색 https://www.doctorsnews.co.kr/news/articleView.html?idxno=200547
    - [단독] ‘여대생 청부살인범 감옥서 뺀 허위진단서’ 밀린 억대 연봉 돌... https://biz.heraldcorp.com/article/10967549?ref=naver
-5. **야간거래** (언론사 16곳)
-   - 美 증시 야간거래 첫 주 53조원…반도체 3배 ETF SOXL 1위 http://www.kjdaily.com/article.php?aid=1797088158695202276
-   - 美 야간거래 첫주 53조원…반도체 레버리지 ETF 몰려 http://www.segyebiz.com/newsView/20261212504650?OutUrl=naver
-   - 美 야간거래 첫주 53조 달성…반도체·레버리지 ETF ‘뭉칫돈’ https://www.dailian.co.kr/news/view/1726584/?sc=Naver
-6. **반도체** (언론사 19곳)
+5. **반도체** (언론사 18곳)
    - 美 증시 야간거래 첫 주 53조원…반도체 3배 ETF SOXL 1위 http://www.kjdaily.com/article.php?aid=1797088158695202276
    - 전쟁 리스크 완화에 반도체 '활짝'…전문가가 짚은 미국 증권시장 현황 https://www.newsis.com/view/NISX20261212_0003906369
    - 美 셧다운 급한 불 껐지만 불확실성 여전···韓 반도체·자동차 영향 ... https://www.sisajournal-e.com/news/articleView.html?idxno=425753
-7. **증시** (언론사 16곳)
+6. **증시** (언론사 15곳)
    - 美 증시 야간거래 첫 주 53조원…반도체 3배 ETF SOXL 1위 http://www.kjdaily.com/article.php?aid=1797088158695202276
    - "마통 뚫어 물타기했다가 수억 날려"…증시 조정에 '빚투족' 이중고 https://www.newsis.com/view/NISX20261207_0003899080
    - 트럼프 관세·통화·AI투자 우려...美증시↓·코스피 5064 추락 http://www.breaknews.com/1259424
-8. **금리** (언론사 15곳)
+7. **금리** (언론사 15곳)
+   - 美 연준, 금리 올린 뒤 단기국채 100억달러 매입 재개 https://www.g-enews.com/view.php?ud=2026121221325517249a1f309431_1
    - 국제 금값, 달러·美 국채 금리 하락에 1.2% 반등 https://www.g-enews.com/view.php?ud=2026121220191316339a1f309431_1
    - 은행 주담대 금리 5% 육박에 아파트 분양 시장 한파 예고 https://www.theguru.co.kr/news/article.html?no=110854
-   - [뉴욕증시 주간전망] 연준 금리 인상 후폭풍…오라클·마이크론 실적 주... https://www.thefairnews.co.kr/news/articleView.html?idxno=97425
-9. **트럼프** (언론사 13곳)
+8. **트럼프** (언론사 13곳)
    - 트럼프 관세·통화·AI투자 우려...美증시↓·코스피 5064 추락 http://www.breaknews.com/1259424
    - 트럼프의 금리 인하 압박에도…연준 이사는 '삭제 버튼' http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612120037&t=NN
    - 美 연준 월러 이사 "트럼프 ' 금리 인하' 이메일 읽고 바로 삭제" https://news.tf.co.kr/read/world/2400308.htm
-10. **비상사태 선포** (언론사 6곳)
+9. **비상사태 선포** (언론사 6곳)
    - 'AI 공격'에 실업 급여 망 마비…美 메릴랜드주 '비상사태' 선포 https://www.mt.co.kr/world/2026/12/12/2026121222021983885
    - 미국 덮친 'AI 공격'‥메릴랜드주 첫 '비상사태' 선포 https://imnews.imbc.com/replay/2026/nwdesk/article/10000108_37004.html
    - 미 AI 해킹 비상…메릴랜드주 '비상사태' 선포 https://www.obsnews.co.kr/news/articleView.html?idxno=1546918
+10. **코스피** (언론사 11곳)
+   - 코스피 한 주 3.38% 조정 5,064…뉴욕증시 2~3%대 약세 https://www.cbci.co.kr/news/articleView.html?idxno=635827
+   - 트럼프 관세·통화·AI투자 우려...美증시↓·코스피 5064 추락 http://www.breaknews.com/1259424
+   - 2주 연속 '검은 금요일'…코스피 반등 열쇠는 https://news.jtbc.co.kr/article/NB12332701?influxDiv=NAVER
 
 ## 신청 마감 임박
 - 중소기업계, 제조기업 AI 전환·기업승계 활성화 추진…군장병 후원활동... (마감 2027-01-06) https://www.webeconomy.co.kr/news/articleView.html?idxno=2413171
 - 성주군, 민생안정 지원금 내달 18일부터 신청 (마감 2027-02-05) https://www.seongjuro.co.kr/news/view.php?idx=61595
 
 ## 최근 24시간 소식
+- 美 주식형 펀드서 한 주 새 209억달러 이탈…AI 투자 우려 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121223211940849a1f309431_1
+- 美 연준, 금리 올린 뒤 단기국채 100억달러 매입 재개 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121221325517249a1f309431_1
+- 美 연준, 자산가격 급락 때 충격 증폭 경로 점검 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121221302984129a1f309431_1
+- 美 국채금리 0.5%p에 금값 10% 출렁…내년 4대 변수 (g-enews.com) https://www.g-enews.com/view.php?ud=202612122058315679a1f309431_1
+- 美 은행주 동반 약세장…실물경제 둔화 경고음 (g-enews.com) https://www.g-enews.com/view.php?ud=202612130040291389a1f309431_1
+- 솔라나 Hylo, 12초 플래시론에 986만 hyUSD 소각…공격자 몫은 519만 달러 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182748
+- 보수가 불평등 외면하면 혁명 온다…밴스의 경고 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01092246645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 12월 12일 모닝 뉴스 헤드라인 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512449
 - 퇴직금 산정에 관한 대법원 판례와 고용노동부 행정해석의 차이 [기업 ... (econovill.com) https://www.econovill.com/news/articleView.html?idxno=760071
 - AI 사이버공격이 ‘새 표준’이 됐다…메릴랜드, 미국 주 가운데 처음 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182746
@@ -70,10 +77,3 @@
 - 은행 주담대 금리 5% 육박에 아파트 분양 시장 한파 예고 (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=110854
 - [크립토리뷰] 아라코어, 루딕과 RWA·정산 인프라 협력(12월2주차) (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=110981
 - 로또 당첨금 번호·지역 1254회 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612120129
-- 쏠퀴즈 정답 12월 13일 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612120134
-- 투쟁 효과도, 정치적 승부수도 미미…군소야당의 돌파구 없는 '딜레마' (tf.co.kr) https://news.tf.co.kr/read/ptoday/2400322.htm
-- [비즈토크<상>] 통신 3사 사활 거는 '6G'…무엇이 달라지나 (tf.co.kr) https://news.tf.co.kr/read/economy/2400192.htm
-- "GTX 호재 믿고 집 사도 될까"… 부동산 전문가가 '신중론' 펼친 이유 (newsis.com) https://www.newsis.com/view/NISX20261211_0003904814
-- 힘 못 쓰는 엔화, 지금 사둬야 할 이유는?…경제 전문가의 분석 (newsis.com) https://www.newsis.com/view/NISX20261211_0003905573
-- 금(금값, 금시세) 주말 금 가격 얼마…순금 '살 때' '팔 때'는? (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=635707
-- "마통 뚫어 물타기했다가 수억 날려"…증시 조정에 '빚투족' 이중고 (newsis.com) https://www.newsis.com/view/NISX20261207_0003899080

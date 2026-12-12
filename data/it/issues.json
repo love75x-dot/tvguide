@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-13T02:08:37.582375+09:00",
+ "updated": "2026-12-13T03:10:49.549219+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 39,
+   "count": 38,
    "items": [
+    {
+     "title": "풀무원 해킹 , 57만 명 개인정보 유출 …공동현관 비밀번호도 5,800건",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210207",
+     "t": "2026-12-13T02:52:00+09:00",
+     "by": "dailysecu.com"
+    },
     {
      "title": "[단독] 언론중재위원회 전자신청시스템 해킹 …OS 취약점 악용해 DB 접근",
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210204",
@@ -28,19 +34,19 @@
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092679",
      "t": "2026-12-12T21:49:00+09:00",
      "by": "jnilbo.com"
-    },
-    {
-     "title": "풀무원 온라인몰 '샵풀무원' 해킹 …고객 개인정보 무단 조회",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722249",
-     "t": "2026-12-12T21:16:00+09:00",
-     "by": "digitaltoday.co.kr"
     }
    ]
   },
   {
    "name": "유출",
-   "count": 37,
+   "count": 36,
    "items": [
+    {
+     "title": "풀무원 해킹 , 57만 명 개인정보 유출 …공동현관 비밀번호도 5,800건",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210207",
+     "t": "2026-12-13T02:52:00+09:00",
+     "by": "dailysecu.com"
+    },
     {
      "title": "행복ICT 해킹 피해 확대…세종로컬푸드 농가 개인정보 ·정산계좌 유출 ...",
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210203",
@@ -64,12 +70,6 @@
      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028902",
      "t": "2026-12-12T22:58:00+09:00",
      "by": "nbntv.co.kr"
-    },
-    {
-     "title": "글로벌금융판매·나이스 정보 통신 잇단 해킹 … 정보 유출 정황",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323929&inflow=N",
-     "t": "2026-12-12T21:10:00+09:00",
-     "by": "newstomato.com"
     }
    ]
   },
@@ -146,42 +146,6 @@
    ]
   },
   {
-   "name": "게임",
-   "count": 20,
-   "items": [
-    {
-     "title": "카카오 게임 즈, '아키에이지 S' 공식 홈페이지 개설",
-     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2407317",
-     "t": "2026-12-12T20:50:00+09:00",
-     "by": "webeconomy.co.kr"
-    },
-    {
-     "title": "넥슨 '휙' 국내 시험 운영…메이플스토리 월드에서 AI 로 게임·웹툰 만든...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851412",
-     "t": "2026-12-12T19:10:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "GTA6, 2026 TGA '올해의 게임 ' 등 8관왕 휩쓸었다",
-     "link": "https://www.kado.net/news/articleView.html?idxno=2090885",
-     "t": "2026-12-12T16:31:00+09:00",
-     "by": "kado.net"
-    },
-    {
-     "title": "NHN테코러스 해킹 피해에…일본 고객사 게임 '우마무스메' 앱마켓 매출...",
-     "link": "https://www.newspost.kr/news/articleView.html?idxno=228401",
-     "t": "2026-12-12T14:56:00+09:00",
-     "by": "newspost.kr"
-    },
-    {
-     "title": "좀비 생존부터 오픈월드 슈팅까지…TGA 수놓은 K 게임 [오늘의 게임 업데...",
-     "link": "https://www.sedaily.com/article/20125893?ref=naver",
-     "t": "2026-12-12T12:01:00+09:00",
-     "by": "sedaily.com"
-    }
-   ]
-  },
-  {
    "name": "장녀 이원주",
    "count": 10,
    "items": [
@@ -214,6 +178,42 @@
      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/12/2026121250038.html",
      "t": "2026-12-12T11:46:00+09:00",
      "by": "biz.newdaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "게임",
+   "count": 19,
+   "items": [
+    {
+     "title": "카카오 게임 즈, '아키에이지 S' 공식 홈페이지 개설",
+     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2407317",
+     "t": "2026-12-12T20:50:00+09:00",
+     "by": "webeconomy.co.kr"
+    },
+    {
+     "title": "넥슨 '휙' 국내 시험 운영…메이플스토리 월드에서 AI 로 게임·웹툰 만든...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851412",
+     "t": "2026-12-12T19:10:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "GTA6, 2026 TGA '올해의 게임 ' 등 8관왕 휩쓸었다",
+     "link": "https://www.kado.net/news/articleView.html?idxno=2090885",
+     "t": "2026-12-12T16:31:00+09:00",
+     "by": "kado.net"
+    },
+    {
+     "title": "NHN테코러스 해킹 피해에…일본 고객사 게임 '우마무스메' 앱마켓 매출...",
+     "link": "https://www.newspost.kr/news/articleView.html?idxno=228401",
+     "t": "2026-12-12T14:56:00+09:00",
+     "by": "newspost.kr"
+    },
+    {
+     "title": "좀비 생존부터 오픈월드 슈팅까지…TGA 수놓은 K 게임 [오늘의 게임 업데...",
+     "link": "https://www.sedaily.com/article/20125893?ref=naver",
+     "t": "2026-12-12T12:01:00+09:00",
+     "by": "sedaily.com"
     }
    ]
   }

@@ -1,11 +1,11 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-13 02:08 (한국 시간)
+갱신: 2026-12-13 03:10 (한국 시간)
 ## 지금 화제인 선수·팀
 - **안세영** (기타 종목, 기사 142건) · 많이 다룬 방향: 경기 결과, 부상
 - **K리그** (축구, 기사 72건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
 - **구자욱** (야구, 기사 65건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
 - **손흥민** (축구, 기사 57건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
-- **이강인** (축구, 기사 48건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **이강인** (축구, 기사 49건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **김민재** (축구, 기사 15건) · 많이 다룬 방향: 대표팀, 이적·계약
 - **피겨** (기타 종목, 기사 13건)
 - **KBO** (야구, 기사 12건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
@@ -27,23 +27,40 @@
    - 광주FC, 이랜드에 역전승…1부 리그 잔류 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737212&ref=A
    - 광주FC, 서울이랜드에 극적 역전승… K리그 1 잔류 확정 https://www.ikbc.co.kr/article/view/kbc202612120040
 3. **아이데일** (언론사 18곳)
+   - '친정팀 울린 잔인한 비수' 아이데일 "쓰러져 우는 이랜드 선수들 보니... https://www.starnewskorea.com/sports/2026/12/13/2026121301351238626
    - 경기 소감 밝히는 광주FC 아이데일 https://www.newsis.com/view/NISI20261212_0002318017
    - ‘친정팀’에 비수 꽂은 광주 아이데일 “만감이 교차. 잔류해 기뻐” https://sports.khan.co.kr/article/202612121923003?pt=nv
-   - '친정팀 울린 결승골' 아이데일, 광주FC K리그 1 잔류 이끌었다 https://www.topstarnews.net/news/articleView.html?idxno=16299677
 4. **삼성화재** (언론사 16곳)
    - '쇼 충격의 5범실→기적의 역전승' 삼성화재, 송명근 "하늘이 도왔다"는... https://www.starnewskorea.com/sports/2026/12/13/2026121300455861413
    - ‘삼성화재 연패 탈출’ 5세트 11-14 대역전극, 믿을 수 없는 한전 쇼의... https://sports.khan.co.kr/article/202612121924003?pt=nv
    - 삼성화재, 한국전력에 풀세트 역전승...5세트 쇼 연속 범실로 뒤집고 연... https://www.maniareport.com/view.php?ud=202612121738322672dad9f33a29_19
-5. **현대캐피탈** (언론사 14곳)
-   - 현대캐피탈, 허수봉 20득점 활약 속 3연승 가도 https://www.stnsports.co.kr/news/articleView.html?idxno=326584
-   - '허수봉 클러치 맹폭·블로킹 12-4 압도' 현대캐피탈, KB손보 꺾고 3연승... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436611
-   - 현대캐피탈, KB손해보험 꺾고 3연승-흥국생명은 도로공사 제압 https://www.mediafine.co.kr/news/articleView.html?idxno=96790
-6. **손흥민** (언론사 16곳)
+5. **손흥민** (언론사 16곳)
    - ' 손흥민 절친' 데브라위너 파격 결단, 끝내 유럽 5대 리그 떠날까...'불... https://www.sportschosun.com/football/2026-12-13/202612130100074630005761
    - '조기 귀국' 손흥민 충격 고백! "올해 되게 힘들었다"→온라인서 큰 화... https://www.xportsnews.com/article/2228543
    - "정확하다" 손흥민 도 동의했는데 갑자기 말 바꿨다…"미국 축구 시스템... https://www.interfootball.co.kr/news/articleView.html?idxno=700555
+6. **주니어 파이널** (언론사 8곳)
+   - 최하빈, 4회전 점프 난조에 아쉽게 시상대 불발…주니어 GP 파이널 최종... https://isplus.com/article/view/isp202612120113
+   - 아! 아쉬운 4회전 점프 실수... 피겨 최하빈, 주니어 GP 파이널 최종 4위... https://www.sportschosun.com/sports-news/2026-12-12/202612120100074340005744
+   - ‘아쉬운 점프…’ 최하빈, 주니어 GP 파이널 4위 ‘메달 불발’ https://www.sportsworldi.com/newsView/20261212506040
 
 ## 최근 24시간 스포츠 소식
+- '한승희 19점·5명 두 자릿수 득점' 선두 정관장, 소노 꺾고 3연승 질주... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436623
+- 메텔키나·베룰라바, 충칭 그랑프리 파이널 페어 프리서 경쟁 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780284
+- 러시아 알렉산드라 이그나토바, 충칭 그랑프리 파이널 여자 프리 출전 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780282
+- 프랑스 푸르니에 보드리·시제론, 그랑프리 파이널 갈라 공연 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780283
+- 미국 징가스·콜레스닉, 그랑프리 파이널 갈라 공연 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780280
+- 캐나다 리아 페레이라·트렌트 미쇼, 그랑프리 파이널 갈라 쇼 연기 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780281
+- "맨체스터 유나이티드 합류 의향 있다" 초대박 소식! 유럽 정상급 골잡... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1734705
+- '미와 부상 공백 지운 빅토리아 28점 폭발' IBK기업은행, 신생팀 SOOP에 ... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436622
+- 일본 치바 모네, 충칭 그랑프리 파이널 갈라서 연기 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780279
+- 프랑스 푸르니에 보드리·시제론, 충칭 그랑프리 파이널 갈라 공연 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780278
+- 일리아 말리닌, 충칭 그랑프리 파이널 갈라 공연 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780277
+- 시마다 마오, 충칭 그랑프리 파이널 갈라쇼서 연기 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780276
+- '최유빈♥' 윤후 "송지아와 어제도 연락했지만…그냥 친구 사이" 선 긋기... (xportsnews.com) https://www.xportsnews.com/article/2228537
+- "술병에 머리 맞고 주먹질" 일본 구단 뒤집어놓은 집단 폭행, "동료 구하... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024985
+- " 이강인 ? 영향력 잃어가고 있다"…'충격' 현지 평가 나왔다→"재능 분명... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700557
+- 일본, 또 일본, 또또 일본! 日 사상 최초 대역사, 한국 김연아 후계자 끝... (xportsnews.com) https://www.xportsnews.com/article/2228541
+- '친정팀 울린 잔인한 비수' 아이데일 "쓰러져 우는 이랜드 선수들 보니... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/13/2026121301351238626
 - " 이강인 , 갈수록 존재감 잃고 있다" 공격 포인트 부족→출전 시간 감소... (goal.com) https://www.goal.com/kr/뉴스/a/blte49a76fc619bd2fa
 - 'NC 복귀 NO!' 한국행 거부한 페디, 빅리그서 여전히 통한다…美 매체 "... (xportsnews.com) https://www.xportsnews.com/article/2228499
 - 맙소사! " 이강인 존재감 없어지면 안 된다"...西 매체의 작심 비판, "출... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121219075032034
@@ -57,20 +74,3 @@
 - 구자욱 308억 영입, 그래도 SSG는 최정·김광현이 해줘야 한다 “스프링... (osen.co.kr) http://www.osen.co.kr/article/G1112922720
 - '쇼 충격의 5범실→기적의 역전승' 삼성화재, 송명근 "하늘이 도왔다"는... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/13/2026121300455861413
 - "재능 자체는 뛰어나지만..." 이강인 '또' 西 매체 냉정 평가 직면! 출전... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1734694
-- "나와 내 가족이 죽길 바라더라" 브라질 女 배구 충격 폭로!…'9경기 1승... (xportsnews.com) https://www.xportsnews.com/article/2228514
-- "너무 대담한 거 아니야?" 日도 주목한 韓 24세 골퍼…순백 수영복 자태... (xportsnews.com) https://www.xportsnews.com/article/2228521
-- PGA Q-스쿨 최종전 2R 성적은?…이경훈·노승열·신상훈·이상희·오승택... (golfhankook.hankooki.com) https://golfhankook.hankooki.com/news/articleView.html?idxno=20022866
-- '전참시' 윤후, 가수 데뷔에 경제적 독립까지⋯父 윤민수는 매니저 변신 (etoday.co.kr) https://www.etoday.co.kr/news/view/2660077
-- [오피셜] 안세영 충격 사과 "진심으로 죄송합니다"…한 경기 졌다고, 이... (xportsnews.com) https://www.xportsnews.com/article/2228536
-- '221억' 강민호 놀랐다, 알짜 3루수 단돈 14억원이라니…"'이것' 없으니... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121113584287386
-- '수원 팬들 열광' 37세 베테랑이 주인공이 될 뻔했는데…적장도 깜짝 놀... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121217151683313
-- "안쓰러운데 너무 귀엽다" 日 14세 피겨 샛별에게 무슨 일이…생애 첫 ... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024984
-- '34분 만의 무결점 완승' 남자복식 세계 1위 서승재·김원호, 왕중왕전 ... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436619
-- "정확하다" 손흥민 도 동의했는데 갑자기 말 바꿨다…"미국 축구 시스템... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700555
-- [공식 발표] 손흥민 향해 "Make the run!" 외칠 때가 엊그제 같은데…요... (goal.com) https://www.goal.com/kr/뉴스/a/blt7e857e906d100bfd
-- 양민혁 날벼락! 2026년 통째로 OUT? '병역 면제' 받고도 소속팀 입지 추... (xportsnews.com) https://www.xportsnews.com/article/2228516
-- 구자욱 이적에 돌아선 삼성 팬심…프랜차이즈 스타에게 팬들이 바라는 ... (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000092104
-- '307억 한화 잔류' 노시환 ML 진출 실패에 이정후 까지 불똥 튀었다...日... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553778924
-- 이강인 절호의 기회 왔다...'바에나·알바레스 동반 이탈' 아틀레티코 초... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102197
-- “ 김하성 , 흥미로운 부활 프로젝트” 디트로이트의 단돈 66억원짜리 승... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121222585867677
-- 한국 떠나 이렇게 불운할 수가…1G 만에 끝, 내년도 강제 시즌 아웃 위기... (osen.co.kr) http://www.osen.co.kr/article/G1112922729

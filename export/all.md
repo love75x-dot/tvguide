@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-13 02:08 (한국 시간)
+갱신: 2026-12-13 03:10 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 38곳)
    - "GTX 호재 믿고 집 사도 될까"…부동산 전문가가 '신중론' 펼친 이유 https://www.newsis.com/view/NISX20261211_0003904814
@@ -13,40 +13,47 @@
    - 스마트 해양치안 시대 연다...해경청, 인공지능 전환(AX) 성과공유회 개최 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793458&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-12&endDate=2026-12-12&srchWord=&period=
    - 해양경찰청-한국선급 맞손... 현장업무 중심 협력 분야 확대 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793456&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-12&endDate=2026-12-12&srchWord=&period=
    - 해경청, 현장 밀착형 예방활동으로해양 마약범죄 선제 차단 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793455&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-12&endDate=2026-12-12&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 25곳)
+4. **월급·생활 속 경제** (언론사 24곳)
    - 신유진 변호사 “전세금+ 생활비 +차, 부모님 도움 받아 보답하며 살아”... https://www.newsen.com/news_view.php?uid=202612130003541710
    - '더 서울의사포럼 출범'…관리 급여 ·수가협상·지역의료 해법 모색 https://www.doctorsnews.co.kr/news/articleView.html?idxno=200547
    - [단독] ‘여대생 청부살인범 감옥서 뺀 허위진단서’ 밀린 억대 연봉 돌... https://biz.heraldcorp.com/article/10967549?ref=naver
-5. **야간거래** (언론사 16곳)
-   - 美 증시 야간거래 첫 주 53조원…반도체 3배 ETF SOXL 1위 http://www.kjdaily.com/article.php?aid=1797088158695202276
-   - 美 야간거래 첫주 53조원…반도체 레버리지 ETF 몰려 http://www.segyebiz.com/newsView/20261212504650?OutUrl=naver
-   - 美 야간거래 첫주 53조 달성…반도체·레버리지 ETF ‘뭉칫돈’ https://www.dailian.co.kr/news/view/1726584/?sc=Naver
-6. **반도체** (언론사 19곳)
+5. **반도체** (언론사 18곳)
    - 美 증시 야간거래 첫 주 53조원…반도체 3배 ETF SOXL 1위 http://www.kjdaily.com/article.php?aid=1797088158695202276
    - 전쟁 리스크 완화에 반도체 '활짝'…전문가가 짚은 미국 증권시장 현황 https://www.newsis.com/view/NISX20261212_0003906369
    - 美 셧다운 급한 불 껐지만 불확실성 여전···韓 반도체·자동차 영향 ... https://www.sisajournal-e.com/news/articleView.html?idxno=425753
-7. **증시** (언론사 16곳)
+6. **증시** (언론사 15곳)
    - 美 증시 야간거래 첫 주 53조원…반도체 3배 ETF SOXL 1위 http://www.kjdaily.com/article.php?aid=1797088158695202276
    - "마통 뚫어 물타기했다가 수억 날려"…증시 조정에 '빚투족' 이중고 https://www.newsis.com/view/NISX20261207_0003899080
    - 트럼프 관세·통화·AI투자 우려...美증시↓·코스피 5064 추락 http://www.breaknews.com/1259424
-8. **금리** (언론사 15곳)
+7. **금리** (언론사 15곳)
+   - 美 연준, 금리 올린 뒤 단기국채 100억달러 매입 재개 https://www.g-enews.com/view.php?ud=2026121221325517249a1f309431_1
    - 국제 금값, 달러·美 국채 금리 하락에 1.2% 반등 https://www.g-enews.com/view.php?ud=2026121220191316339a1f309431_1
    - 은행 주담대 금리 5% 육박에 아파트 분양 시장 한파 예고 https://www.theguru.co.kr/news/article.html?no=110854
-   - [뉴욕증시 주간전망] 연준 금리 인상 후폭풍…오라클·마이크론 실적 주... https://www.thefairnews.co.kr/news/articleView.html?idxno=97425
-9. **트럼프** (언론사 13곳)
+8. **트럼프** (언론사 13곳)
    - 트럼프 관세·통화·AI투자 우려...美증시↓·코스피 5064 추락 http://www.breaknews.com/1259424
    - 트럼프의 금리 인하 압박에도…연준 이사는 '삭제 버튼' http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612120037&t=NN
    - 美 연준 월러 이사 "트럼프 ' 금리 인하' 이메일 읽고 바로 삭제" https://news.tf.co.kr/read/world/2400308.htm
-10. **비상사태 선포** (언론사 6곳)
+9. **비상사태 선포** (언론사 6곳)
    - 'AI 공격'에 실업 급여 망 마비…美 메릴랜드주 '비상사태' 선포 https://www.mt.co.kr/world/2026/12/12/2026121222021983885
    - 미국 덮친 'AI 공격'‥메릴랜드주 첫 '비상사태' 선포 https://imnews.imbc.com/replay/2026/nwdesk/article/10000108_37004.html
    - 미 AI 해킹 비상…메릴랜드주 '비상사태' 선포 https://www.obsnews.co.kr/news/articleView.html?idxno=1546918
+10. **코스피** (언론사 11곳)
+   - 코스피 한 주 3.38% 조정 5,064…뉴욕증시 2~3%대 약세 https://www.cbci.co.kr/news/articleView.html?idxno=635827
+   - 트럼프 관세·통화·AI투자 우려...美증시↓·코스피 5064 추락 http://www.breaknews.com/1259424
+   - 2주 연속 '검은 금요일'…코스피 반등 열쇠는 https://news.jtbc.co.kr/article/NB12332701?influxDiv=NAVER
 
 ## 신청 마감 임박
 - 중소기업계, 제조기업 AI 전환·기업승계 활성화 추진…군장병 후원활동... (마감 2027-01-06) https://www.webeconomy.co.kr/news/articleView.html?idxno=2413171
 - 성주군, 민생안정 지원금 내달 18일부터 신청 (마감 2027-02-05) https://www.seongjuro.co.kr/news/view.php?idx=61595
 
 ## 최근 24시간 소식
+- 美 주식형 펀드서 한 주 새 209억달러 이탈…AI 투자 우려 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121223211940849a1f309431_1
+- 美 연준, 금리 올린 뒤 단기국채 100억달러 매입 재개 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121221325517249a1f309431_1
+- 美 연준, 자산가격 급락 때 충격 증폭 경로 점검 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121221302984129a1f309431_1
+- 美 국채금리 0.5%p에 금값 10% 출렁…내년 4대 변수 (g-enews.com) https://www.g-enews.com/view.php?ud=202612122058315679a1f309431_1
+- 美 은행주 동반 약세장…실물경제 둔화 경고음 (g-enews.com) https://www.g-enews.com/view.php?ud=202612130040291389a1f309431_1
+- 솔라나 Hylo, 12초 플래시론에 986만 hyUSD 소각…공격자 몫은 519만 달러 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182748
+- 보수가 불평등 외면하면 혁명 온다…밴스의 경고 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01092246645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 12월 12일 모닝 뉴스 헤드라인 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512449
 - 퇴직금 산정에 관한 대법원 판례와 고용노동부 행정해석의 차이 [기업 ... (econovill.com) https://www.econovill.com/news/articleView.html?idxno=760071
 - AI 사이버공격이 ‘새 표준’이 됐다…메릴랜드, 미국 주 가운데 처음 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182746
@@ -70,21 +77,14 @@
 - 은행 주담대 금리 5% 육박에 아파트 분양 시장 한파 예고 (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=110854
 - [크립토리뷰] 아라코어, 루딕과 RWA·정산 인프라 협력(12월2주차) (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=110981
 - 로또 당첨금 번호·지역 1254회 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612120129
-- 쏠퀴즈 정답 12월 13일 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612120134
-- 투쟁 효과도, 정치적 승부수도 미미…군소야당의 돌파구 없는 '딜레마' (tf.co.kr) https://news.tf.co.kr/read/ptoday/2400322.htm
-- [비즈토크<상>] 통신 3사 사활 거는 '6G'…무엇이 달라지나 (tf.co.kr) https://news.tf.co.kr/read/economy/2400192.htm
-- "GTX 호재 믿고 집 사도 될까"… 부동산 전문가가 '신중론' 펼친 이유 (newsis.com) https://www.newsis.com/view/NISX20261211_0003904814
-- 힘 못 쓰는 엔화, 지금 사둬야 할 이유는?…경제 전문가의 분석 (newsis.com) https://www.newsis.com/view/NISX20261211_0003905573
-- 금(금값, 금시세) 주말 금 가격 얼마…순금 '살 때' '팔 때'는? (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=635707
-- "마통 뚫어 물타기했다가 수억 날려"…증시 조정에 '빚투족' 이중고 (newsis.com) https://www.newsis.com/view/NISX20261207_0003899080
 
 
 ---
 
 # 오늘의 글감 · 카테크
-갱신: 2026-12-13 02:08 (한국 시간)
+갱신: 2026-12-13 03:10 (한국 시간)
 ## 지금 자동차 이슈
-1. **현대차그룹** (언론사 54곳)
+1. **현대차그룹** (언론사 53곳)
    - 현대차그룹, 미래차 전환 정조준…8.5조 '상생 드라이브' http://www.hansbiz.co.kr/news/articleView.html?idxno=893330
    - 현대차그룹, 2030년까지 8.5조원 투입… 협력사 미래차 전환 지원 https://it.chosun.com/news/articleView.html?idxno=3000000003226
    - 현대차그룹, 협력사 미래차·로봇 전환에 8.5조원 규모 상생협력…중기... https://www.venturesquare.net/1136629/
@@ -137,14 +137,14 @@
    - 배민, '온기충전 커피트럭' 운영…혹한기 라이더 현장 안전 지원 https://www.joongangenews.com/news/articleView.html?idxno=570543
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 39곳)
+1. **해킹** (언론사 38곳)
+   - 풀무원 해킹 , 57만 명 개인정보 유출 …공동현관 비밀번호도 5,800건 https://www.dailysecu.com/news/articleView.html?idxno=210207
    - [단독] 언론중재위원회 전자신청시스템 해킹 …OS 취약점 악용해 DB 접근 https://www.dailysecu.com/news/articleView.html?idxno=210204
    - 행복ICT 해킹 피해 확대…세종로컬푸드 농가 개인정보 ·정산계좌 유출 ... https://www.dailysecu.com/news/articleView.html?idxno=210203
-   - NHN와플랫, API 해킹 ...이름·주소·생년월일 등 10종 유출 https://www.nbntv.co.kr/news/articleView.html?idxno=4028902
-2. **유출** (언론사 37곳)
+2. **유출** (언론사 36곳)
+   - 풀무원 해킹 , 57만 명 개인정보 유출 …공동현관 비밀번호도 5,800건 https://www.dailysecu.com/news/articleView.html?idxno=210207
    - 행복ICT 해킹 피해 확대…세종로컬푸드 농가 개인정보 ·정산계좌 유출 ... https://www.dailysecu.com/news/articleView.html?idxno=210203
    - 계단뿌셔클럽, DB 5일간 무단 접근···회원 개인정보 유출 https://www.nbntv.co.kr/news/articleView.html?idxno=4028903
-   - 샵풀무원 57만 명 정보 유출 , 39만 명이 휴면 회원…공동현관 비밀번호... https://www.wikitree.co.kr/articles/1182732
 3. **보안** (언론사 24곳)
    - 한국장학재단, AI 보안 기술 공유로 공공기관 협력 성과 https://www.kbsm.net/news/view.php?idx=545638
    - 티오리 ‘진트’ 팀, 글로벌 클라우드 보안 대회 3위…출전 종목 모두 ... https://www.venturesquare.net/1136740/
@@ -153,16 +153,17 @@
    - 전 국민 무료 '모두의 AI ' 15일 출시 …李 대통령 "우리 모두의 아이, 함... https://www.wolyo.co.kr/news/articleView.html?idxno=322046
    - 티오리 ‘진트’ 팀, 글로벌 클라우드 보안 대회 3위…출전 종목 모두 ... https://www.venturesquare.net/1136740/
    - 이 대통령, '모두의 AI ’ 출시 .."우리 모두의 아이, 함께 키워가자” https://www.ikbc.co.kr/article/view/kbc202612120048
-5. **게임** (언론사 20곳)
-   - 카카오 게임 즈, '아키에이지 S' 공식 홈페이지 개설 https://www.webeconomy.co.kr/news/articleView.html?idxno=2407317
-   - 넥슨 '휙' 국내 시험 운영…메이플스토리 월드에서 AI 로 게임·웹툰 만든... https://www.jemin.com/news/articleView.html?idxno=851412
-   - GTA6, 2026 TGA '올해의 게임 ' 등 8관왕 휩쓸었다 https://www.kado.net/news/articleView.html?idxno=2090885
-6. **장녀 이원주** (언론사 10곳)
+5. **장녀 이원주** (언론사 10곳)
    - 이재용 삼성전자 회장 장녀 이원주, 구글서 사회 첫발 https://www.financialpost.co.kr/news/articleView.html?idxno=306503
    - 이재용 장녀 이원주, 삼성 아닌 구글 입사…오빠 이지호는 UAE 파병 자원 https://www.busan.com/view/busan/view.php?code=2026121215323571188
    - 이재용 장녀 이원주, 삼성 아닌 구글 입사…데이터 과학자로 첫발 https://www.thepowernews.co.kr/view.php?ud=202612121445297476de3f0aa1be_7
+6. **게임** (언론사 19곳)
+   - 카카오 게임 즈, '아키에이지 S' 공식 홈페이지 개설 https://www.webeconomy.co.kr/news/articleView.html?idxno=2407317
+   - 넥슨 '휙' 국내 시험 운영…메이플스토리 월드에서 AI 로 게임·웹툰 만든... https://www.jemin.com/news/articleView.html?idxno=851412
+   - GTA6, 2026 TGA '올해의 게임 ' 등 8관왕 휩쓸었다 https://www.kado.net/news/articleView.html?idxno=2090885
 
 ## 최근 자동차·오토바이 소식
+- 리비안, 자체 AI칩 RAP1에 4년·수억 달러 쏟았지만…R2엔 아직 탑재 안... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182749
 - 中 전기차 보급에 하루 원유 87만배럴 대체 효과 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121300022168109a1f309431_1
 - 12월 12일 모닝 뉴스 헤드라인 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512449
 - '약수역 돌진' 운전자 구속영장 신청...급발진 주장 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612130141505007
@@ -182,9 +183,13 @@
 - 미 무역대표, 한국 자동차 기업 정조준…“중국 부품 세탁” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737149&ref=A
 - 기아·삼성전자·LG전자·포스코, 멕시코 생산기지 새 관세 변수 (sateconomy.co.kr) http://sateconomy.co.kr/news/view/1065614536546277
 - “싸구려 중국산 부품으로 미국 위협”…美 무역대표부 이번엔 韓 자동... (mk.co.kr) https://www.mk.co.kr/article/12232713
-- 미국 과잉생산 관세 예고···대구 '절반 대상', 경북 '전기·기계' 비상 (dgmbc.com) https://dgmbc.com/NewsArticle/877426
 
 ## 최근 IT 소식
+- 삼성전자, 갤럭시 Z 폴드8 53만 원 할인…바형 폰 상위 모델 정가와 겹쳤... (g-enews.com) https://www.g-enews.com/view.php?ud=202612121837327668fbbec65dfb_1
+- 풀무원 해킹 , 57만 명 개인정보 유출 …공동현관 비밀번호도 5,800건 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210207
+- 비트코인 붕괴 대안 양자내성암호 지원 세계 최하위 (ytn.co.kr) https://www.ytn.co.kr/_ln/0105_202612130252157615
+- 명품 플랫폼 머스트잇, 개인 판매자 주민등록번호 4년 6개월간 노출 가... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210206
+- 코인리스트, 센트리퓨즈 토큰화 채권펀드 3종 연동…미 국채·회사채 담... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=851496
 - [단독] 언론중재위원회 전자신청시스템 해킹 …OS 취약점 악용해 DB 접근 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210204
 - 행복ICT 해킹 피해 확대…세종로컬푸드 농가 개인정보 ·정산계좌 유출 ... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210203
 - AI 사이버공격이 ‘새 표준’이 됐다…메릴랜드, 미국 주 가운데 처음 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182746
@@ -200,24 +205,19 @@
 - 1기 신도시 재건축 양극화…분당 '맑음'·일산 '흐림' (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=110849
 - 오픈AI 휘청거리는데 증권가는 왜 "삼전닉스 담아라" 할까 (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=110835
 - 대형마트 휴무일, 이마트·롯데마트·홈플러스·코스트코 '쉬는 날' (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612110252
-- [띠별] 2026년 12월13일 종합운세 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=635748
-- [김대호 인물] 엘리자베스 워런.. 상원 은행위원장 (g-enews.com) https://www.g-enews.com/view.php?ud=202612101324589617906806b77b_1
-- '메이플스토리'에 '디바'가? 겨울 시즌 이벤트와 로드맵 공개 (gameshot.net) https://www.gameshot.net/common/con_view.php?code=GA6b1d4ff59a44a
-- 계단뿌셔클럽, DB 5일간 무단 접근···회원 개인정보 유출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4028903
-- [명일방주 엔드필드] 감사합니다! 앞으로 더 기대해 주세요 (gametoc.co.kr) https://www.gametoc.co.kr/news/articleView.html?idxno=113972
 
 
 ---
 
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-13 02:08 (한국 시간)
+갱신: 2026-12-13 03:10 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 159건) · 많이 다룬 방향: 방법, 추천
 - **난방** (계절 살림, 기사 42건) · 많이 다룬 방향: 추천, 주의, 방법, 절약
 - **가습기** (계절 살림, 기사 13건)
 - **곰팡이** (청소·세탁, 기사 12건)
-- **전기요금** (생활비·절약, 기사 6건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 5건)
+- **전기요금** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약
 - **트리** (인테리어·가구, 기사 5건) · 많이 다룬 방향: 추천
 - **관리비** (생활비·절약, 기사 4건)
 - **수납** (정리·수납, 기사 4건)
@@ -269,7 +269,7 @@
 ---
 
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-13 02:08 (한국 시간)
+갱신: 2026-12-13 03:10 (한국 시간)
 ## 지금 뜨는 요리
 - **반전** (편스토랑)
 - **만능김치양념** (편스토랑)
@@ -295,17 +295,17 @@
 ---
 
 # 오늘의 글감 · 건강
-갱신: 2026-12-13 02:08 (한국 시간)
+갱신: 2026-12-13 03:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 60건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
-- **혈당** (질환·증상, 기사 22건) · 많이 다룬 방향: 먹는 법, 에 좋은
+- **혈당** (질환·증상, 기사 23건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **단백질** (영양제, 기사 15건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **치매** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 에 좋은, 먹는 법, 부작용
 - **다이어트** (운동·생활, 기사 9건) · 많이 다룬 방향: 효능, 에 좋은
-- **콜레스테롤** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **감기** (질환·증상, 기사 8건)
 - **커피** (식품·제철, 기사 8건) · 많이 다룬 방향: 효능, 에 좋은, 부작용, 먹는 법
+- **콜레스테롤** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **고혈압** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 - **당뇨** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
 - **염증** (질환·증상, 기사 5건)
@@ -314,6 +314,8 @@
 - **변비** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 효능
 
 ## 최근 24시간 건강 소식
+- “위장관 깨끗해진다” 식이섬유로 장 청소 효과 … ‘껍질째 먹는’ 사... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102060.html
+- “케이크 먹고도 혈당 걱정 더는 법”… 최화정 추천한 ‘뒤꿈치 들기’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102090.html
 - “췌장 망가뜨린다”… 내과 의사가 ‘설탕만큼 위험하다’는 음식 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101345.html
 - 모모, 밀착 보디수트에도 군살 없는 몸매…즐겨 하는 운동 은? (newsis.com) https://www.newsis.com/view/NISX20261209_0003902096
 - [ASH 2026] 얀센 라만타미그, 이식 적격 다발골수종 1차 치료 반응률 100... (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=259886
@@ -342,20 +344,18 @@
 - ‘덜덜이’에 서있기만 해도 체지방 빠질까? 국제 연구팀 결과 보니 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102427.html
 - 음주 전에 삼키면 알코올 분해 돕는 캡슐…숙취·발암물질도 없앤다는데... (seoul.co.kr) https://www.seoul.co.kr/news/society/science-news/2026/12/10/20261210500212?wlog_tag3=naver
 - 고령 환자, 보행·수면까지 챙긴 입원 진료서 재원 기간 약 3일 짧아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631258
-- 건선 환자, 동반질환 유형에 따라 주요우울장애 발생 위험 증가 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631256
-- 펩타이드 치료제의 가능성과 위험성…미승인 제품 사용 주의 필요 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631253
 
 
 ---
 
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-13 02:08 (한국 시간)
+갱신: 2026-12-13 03:10 (한국 시간)
 ## 지금 화제인 선수·팀
 - **안세영** (기타 종목, 기사 142건) · 많이 다룬 방향: 경기 결과, 부상
 - **K리그** (축구, 기사 72건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
 - **구자욱** (야구, 기사 65건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
 - **손흥민** (축구, 기사 57건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
-- **이강인** (축구, 기사 48건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **이강인** (축구, 기사 49건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **김민재** (축구, 기사 15건) · 많이 다룬 방향: 대표팀, 이적·계약
 - **피겨** (기타 종목, 기사 13건)
 - **KBO** (야구, 기사 12건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
@@ -377,23 +377,40 @@
    - 광주FC, 이랜드에 역전승…1부 리그 잔류 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737212&ref=A
    - 광주FC, 서울이랜드에 극적 역전승… K리그 1 잔류 확정 https://www.ikbc.co.kr/article/view/kbc202612120040
 3. **아이데일** (언론사 18곳)
+   - '친정팀 울린 잔인한 비수' 아이데일 "쓰러져 우는 이랜드 선수들 보니... https://www.starnewskorea.com/sports/2026/12/13/2026121301351238626
    - 경기 소감 밝히는 광주FC 아이데일 https://www.newsis.com/view/NISI20261212_0002318017
    - ‘친정팀’에 비수 꽂은 광주 아이데일 “만감이 교차. 잔류해 기뻐” https://sports.khan.co.kr/article/202612121923003?pt=nv
-   - '친정팀 울린 결승골' 아이데일, 광주FC K리그 1 잔류 이끌었다 https://www.topstarnews.net/news/articleView.html?idxno=16299677
 4. **삼성화재** (언론사 16곳)
    - '쇼 충격의 5범실→기적의 역전승' 삼성화재, 송명근 "하늘이 도왔다"는... https://www.starnewskorea.com/sports/2026/12/13/2026121300455861413
    - ‘삼성화재 연패 탈출’ 5세트 11-14 대역전극, 믿을 수 없는 한전 쇼의... https://sports.khan.co.kr/article/202612121924003?pt=nv
    - 삼성화재, 한국전력에 풀세트 역전승...5세트 쇼 연속 범실로 뒤집고 연... https://www.maniareport.com/view.php?ud=202612121738322672dad9f33a29_19
-5. **현대캐피탈** (언론사 14곳)
-   - 현대캐피탈, 허수봉 20득점 활약 속 3연승 가도 https://www.stnsports.co.kr/news/articleView.html?idxno=326584
-   - '허수봉 클러치 맹폭·블로킹 12-4 압도' 현대캐피탈, KB손보 꺾고 3연승... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436611
-   - 현대캐피탈, KB손해보험 꺾고 3연승-흥국생명은 도로공사 제압 https://www.mediafine.co.kr/news/articleView.html?idxno=96790
-6. **손흥민** (언론사 16곳)
+5. **손흥민** (언론사 16곳)
    - ' 손흥민 절친' 데브라위너 파격 결단, 끝내 유럽 5대 리그 떠날까...'불... https://www.sportschosun.com/football/2026-12-13/202612130100074630005761
    - '조기 귀국' 손흥민 충격 고백! "올해 되게 힘들었다"→온라인서 큰 화... https://www.xportsnews.com/article/2228543
    - "정확하다" 손흥민 도 동의했는데 갑자기 말 바꿨다…"미국 축구 시스템... https://www.interfootball.co.kr/news/articleView.html?idxno=700555
+6. **주니어 파이널** (언론사 8곳)
+   - 최하빈, 4회전 점프 난조에 아쉽게 시상대 불발…주니어 GP 파이널 최종... https://isplus.com/article/view/isp202612120113
+   - 아! 아쉬운 4회전 점프 실수... 피겨 최하빈, 주니어 GP 파이널 최종 4위... https://www.sportschosun.com/sports-news/2026-12-12/202612120100074340005744
+   - ‘아쉬운 점프…’ 최하빈, 주니어 GP 파이널 4위 ‘메달 불발’ https://www.sportsworldi.com/newsView/20261212506040
 
 ## 최근 24시간 스포츠 소식
+- '한승희 19점·5명 두 자릿수 득점' 선두 정관장, 소노 꺾고 3연승 질주... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436623
+- 메텔키나·베룰라바, 충칭 그랑프리 파이널 페어 프리서 경쟁 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780284
+- 러시아 알렉산드라 이그나토바, 충칭 그랑프리 파이널 여자 프리 출전 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780282
+- 프랑스 푸르니에 보드리·시제론, 그랑프리 파이널 갈라 공연 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780283
+- 미국 징가스·콜레스닉, 그랑프리 파이널 갈라 공연 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780280
+- 캐나다 리아 페레이라·트렌트 미쇼, 그랑프리 파이널 갈라 쇼 연기 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780281
+- "맨체스터 유나이티드 합류 의향 있다" 초대박 소식! 유럽 정상급 골잡... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1734705
+- '미와 부상 공백 지운 빅토리아 28점 폭발' IBK기업은행, 신생팀 SOOP에 ... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436622
+- 일본 치바 모네, 충칭 그랑프리 파이널 갈라서 연기 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780279
+- 프랑스 푸르니에 보드리·시제론, 충칭 그랑프리 파이널 갈라 공연 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780278
+- 일리아 말리닌, 충칭 그랑프리 파이널 갈라 공연 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780277
+- 시마다 마오, 충칭 그랑프리 파이널 갈라쇼서 연기 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780276
+- '최유빈♥' 윤후 "송지아와 어제도 연락했지만…그냥 친구 사이" 선 긋기... (xportsnews.com) https://www.xportsnews.com/article/2228537
+- "술병에 머리 맞고 주먹질" 일본 구단 뒤집어놓은 집단 폭행, "동료 구하... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024985
+- " 이강인 ? 영향력 잃어가고 있다"…'충격' 현지 평가 나왔다→"재능 분명... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700557
+- 일본, 또 일본, 또또 일본! 日 사상 최초 대역사, 한국 김연아 후계자 끝... (xportsnews.com) https://www.xportsnews.com/article/2228541
+- '친정팀 울린 잔인한 비수' 아이데일 "쓰러져 우는 이랜드 선수들 보니... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/13/2026121301351238626
 - " 이강인 , 갈수록 존재감 잃고 있다" 공격 포인트 부족→출전 시간 감소... (goal.com) https://www.goal.com/kr/뉴스/a/blte49a76fc619bd2fa
 - 'NC 복귀 NO!' 한국행 거부한 페디, 빅리그서 여전히 통한다…美 매체 "... (xportsnews.com) https://www.xportsnews.com/article/2228499
 - 맙소사! " 이강인 존재감 없어지면 안 된다"...西 매체의 작심 비판, "출... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121219075032034
@@ -407,29 +424,12 @@
 - 구자욱 308억 영입, 그래도 SSG는 최정·김광현이 해줘야 한다 “스프링... (osen.co.kr) http://www.osen.co.kr/article/G1112922720
 - '쇼 충격의 5범실→기적의 역전승' 삼성화재, 송명근 "하늘이 도왔다"는... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/13/2026121300455861413
 - "재능 자체는 뛰어나지만..." 이강인 '또' 西 매체 냉정 평가 직면! 출전... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1734694
-- "나와 내 가족이 죽길 바라더라" 브라질 女 배구 충격 폭로!…'9경기 1승... (xportsnews.com) https://www.xportsnews.com/article/2228514
-- "너무 대담한 거 아니야?" 日도 주목한 韓 24세 골퍼…순백 수영복 자태... (xportsnews.com) https://www.xportsnews.com/article/2228521
-- PGA Q-스쿨 최종전 2R 성적은?…이경훈·노승열·신상훈·이상희·오승택... (golfhankook.hankooki.com) https://golfhankook.hankooki.com/news/articleView.html?idxno=20022866
-- '전참시' 윤후, 가수 데뷔에 경제적 독립까지⋯父 윤민수는 매니저 변신 (etoday.co.kr) https://www.etoday.co.kr/news/view/2660077
-- [오피셜] 안세영 충격 사과 "진심으로 죄송합니다"…한 경기 졌다고, 이... (xportsnews.com) https://www.xportsnews.com/article/2228536
-- '221억' 강민호 놀랐다, 알짜 3루수 단돈 14억원이라니…"'이것' 없으니... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121113584287386
-- '수원 팬들 열광' 37세 베테랑이 주인공이 될 뻔했는데…적장도 깜짝 놀... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121217151683313
-- "안쓰러운데 너무 귀엽다" 日 14세 피겨 샛별에게 무슨 일이…생애 첫 ... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024984
-- '34분 만의 무결점 완승' 남자복식 세계 1위 서승재·김원호, 왕중왕전 ... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436619
-- "정확하다" 손흥민 도 동의했는데 갑자기 말 바꿨다…"미국 축구 시스템... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700555
-- [공식 발표] 손흥민 향해 "Make the run!" 외칠 때가 엊그제 같은데…요... (goal.com) https://www.goal.com/kr/뉴스/a/blt7e857e906d100bfd
-- 양민혁 날벼락! 2026년 통째로 OUT? '병역 면제' 받고도 소속팀 입지 추... (xportsnews.com) https://www.xportsnews.com/article/2228516
-- 구자욱 이적에 돌아선 삼성 팬심…프랜차이즈 스타에게 팬들이 바라는 ... (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000092104
-- '307억 한화 잔류' 노시환 ML 진출 실패에 이정후 까지 불똥 튀었다...日... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553778924
-- 이강인 절호의 기회 왔다...'바에나·알바레스 동반 이탈' 아틀레티코 초... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102197
-- “ 김하성 , 흥미로운 부활 프로젝트” 디트로이트의 단돈 66억원짜리 승... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121222585867677
-- 한국 떠나 이렇게 불운할 수가…1G 만에 끝, 내년도 강제 시즌 아웃 위기... (osen.co.kr) http://www.osen.co.kr/article/G1112922729
 
 
 ---
 
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-13 02:08 (한국 시간)
+갱신: 2026-12-13 03:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - "시청률 30%→4%, 식상한 예능 추락" 궁지에 몰린 나영석 사단 (기사 1건) https://news.nate.com/view/20261212n09095
 - "또 백수 됐다" 톱모델 이기용, 설거지 일자리마저 잃고…안타까운 근... (기사 1건) https://news.nate.com/view/20261212n10416
@@ -444,7 +444,7 @@
 - '이수와 이혼' 린, 아무도 얼굴 못 알아보겠네…"서러워, 밤새 아팠어" (기사 1건) https://news.nate.com/view/20261212n09345
 - 김희선, '95 서울가요제' MC 맡고 긴장…"생방송보다 더 떨려" (놀뭐) (기사 2건) https://news.nate.com/view/20261212n09052
 - 김혜윤 母 상간남, 권해효였다…충격 엔딩(굿파트너2) [종합] (기사 1건) https://news.nate.com/view/20261212n10452
-- 윤민수, 가수 데뷔한 아들 윤후 매니저 됐다 "김연아 손흥민과 똑같아"(전... (기사 1건) https://news.nate.com/view/20261212n10547
+- 윤민수, 가수 데뷔한 아들 윤후 매니저 됐다 "김연아 손흥민과 똑같아"(전... (기사 2건) https://news.nate.com/view/20261212n10547
 - 쿨 유리, 미국 이민 12년만에 '자식농사 대박'…큰딸 이중 언어 손편지에 ... (기사 1건) https://news.nate.com/view/20261212n08920
 - '나솔' 34기 영자, 쌍꺼풀 수술 후기 사진에 소환…"거꾸로 봐도 영자님" (기사 2건) https://news.nate.com/view/20261212n08701
 - 은가은♥박현호, "10개월 딸 혈관종 투병"…'유난 육아' 이유 있었네 (살림... (기사 1건) https://news.nate.com/view/20261212n10491
@@ -453,13 +453,13 @@
 - '연하남♥' 김새롬, 재혼 한 달 만에 시어머니에 사과…왜? "죄송합니다" (기사 1건) https://news.nate.com/view/20261212n10070
 
 ## 최근 연예 기사
+- 드라마 문무 9회 줄거리 비담과 염종의 반란, 10회 예고 속 새로운 왕좌의 주인은? : 네이버 블로그 (Naver Blog) https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUxld18tbkR5LTEyT1VIbzg5bHM5dk5pNEE1T1ozbXZLaWhhSHl3ZEZhVHkwREVaY2F6ZExfN1hrZU9OajVMU215S1BQN1VnMUx2M3U2SkRSV2FkV2l6cmExRzZXNmdKNFczbEZZUUhXb3NGNmFkYnNuLS00cUdoc01KUUVVVkNYY1VNMUR1c2E?oc=5
 - 지예은 댄서 바타와 12월 결혼 신혼여행 미룬 이유, 결혼 후에도 런닝맨 녹화 참여 : 네이버 블로그 (Naver Blog) https://news.google.com/rss/articles/CBMikAFBVV95cUxPcWxTZk9GVl8wS1hjekhtQ0EzN2tibDlMRDJoQ24wZGpTVnNTMTRTQUluZElaV3BCVUR0Q3h6OHhaN01MNmd4MzB6ZzU2R1g3c1ZnMVZNT1EwMzBQbHpJQ1k0Z3FPdzFGV0RhQVFhM3Y5aUdOYUsyRi1uSFZpUkl1MV8wSW1xSXoxUlNtdGxIRUo?oc=5
 - [유석재의 돌발史전 2.0] 1993년 KBS ‘연개소문 실종 사건’의 전말 (조선일보) https://news.google.com/rss/articles/CBMilAFBVV95cUxQRkJTSXpOcUxsWV9lRm90TlJBbkVWUFE0LW95QjRYZUp0RXlwWmFHSFVsTlQ4WGczSXF2WV93T0w4SVJMdU5SRWdaalJWckxmU0thb1J3QWlTdEZRVjllaXF5RnI2MGZWdnBmOW9pRmUtVDBHM0FfeWMzYlltY3VVMi1wVEZXZWhDTHdCb0ZkM0RUM2lD?oc=5
 - 드라마 '사과 여왕'에서 '사과 여왕' 역을 맡았던 배우 민항은 은퇴 후 많은 사람들이 부러워하는 삶을 살고 있다. (Vietnam.vn) https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRmNjVjNqNl9UdmhYYVE5clNRczN5cGY0dzhtNGpyUjA0MzFUNWZYbHlzLWh5RWlCY2hESjB6VGZxcW9JN2MyNXJFam5JOGNiTDRxdzBhUkpkN3NhQlhQdzM1RGNYVUkzbWlqQ0FCRHVtYTVwRmYtZGg4cko1MmVCTGZ1TzlVTHVYVVIxcXE5SExkX3VxbjhvRG9aME5nekdSMlZ6RS1IcG5SNTQ?oc=5
 - 이승기 “강호동 보호 속 예능 활동… 연예계에 착한 사람들만 있는 줄” (‘아형’)[종합] (TV리포트) https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tZzNFSWY4V1ZOaWtCZDdmeUtNdmpWb21IVTc4c3NLRmdMUGU2ZTh2bGdqVG5JM3ZhUjFxdnVYazZMYTA3QTh4cm5vSnZSMEFHR1ZYMWtGVkk4Rlc0SFHSAWNBVV95cUxOX19PMENkV3NPc2dxdG81UnljNnJiaVJtVl9fOFFLNDhuZUp0NEFpT19yRHQzand0OWEzbzdwXy00YWYyODVTRG5IWGhuUXEyWHhmMkEzZk82aUNObGNVU05RWXc?oc=5
 - 박현호, 박서진과 등산했는데 30분 만에 정상? “여기 아닌 거 같지만” 인증샷 폭소(살림남) (뉴스엔) https://news.google.com/rss/articles/CBMia0FVX3lxTE8tVVd3OExXMm85d2c1MGpOdy1GUkcyOXdJazBUQXZYWTZPR2k1enZWcnNObU5jLUVxRUZaWjFkaUVncG5rQkNRa2ZfdWY1Sk9nVUZuR2RaazlLYlkxVjVEUzhacmtYd0w1MDN3?oc=5
 - 이요원, 담배 냄새 저격 이어 ‘숙제 검사’ 말도 안 듣는 남편 박제 “까먹었다고”(살림남) (뉴스엔) https://news.google.com/rss/articles/CBMia0FVX3lxTE14MWJobm1IWWVSWWFPaFRiUF91TEtZZmRPMkZCMWRrR1VBRmNXbUs3YmF0ZkRIZDdoTWlqem8xRkM3empVNW1ETk5KcnNkeXp2V3Q4T3hMeDVJSmtuQkEtT0F2Q1pORlp0bF9n?oc=5
-- 박현호 “5살 연상 ♥은가은 연애 때도 누나라 안 불러, 지금하면 뭐 사고 싶냐고”(살림남) (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE5zUkdIZDZKaTdndzZhSC0xbFJDOFZhQXhpN0VJODg4QTdacWlpeFlEa0N6VE5FVm9Va1ZwLTdsa2pjOGkzS3pNZHlUam1NOElCZzFTdnhBNmU3Q21JVUVVTHF5UUdvMENVRWxEUDJRbXhnVjkyN3hvb24tVQ?oc=5
 - ‘사랑과 전쟁’ 홍여진, 알고보니 미스코리아 출신? (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zRU9JZ2JqVXNiN2padjdrbzg5LWRVQ2Jld0FVMF9fQVZyczNUamVPQ0E0ZVJhaU5oZW8wUzROSFJuM0tWWWlUY21veXlpNW43enFKRQ?oc=5
 - 윤후, 최예빈과 공개연애 중인데 “송지아랑 친구 사이?” 홍현희 핑크빛 몰이(전참시) (뉴스엔) https://news.google.com/rss/articles/CBMia0FVX3lxTFBZeURJbVhIWGI5V2hsYzZ1RDhRVnA1WEtPRUkxLXVKdHNMQzJ3YzBNOHpKd3ZiUDlHTmd3M19ZaUhoOW5YNXp2dFhXMTRycV8tNmpERU9hbUQwOXNmTFhzb2FlU1JOc2hpZmpr?oc=5
 - 윤민수·윤후 부자, 이종혁 부자와 예능서 재회 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vNVNkdUdxZW15bHNTZzhxcHoybm9tbjVYZVl0OE1NeW4yUFlqdGFlSWVDelhPcndUbGx1a0lqT1VwMjQ3bXh2emx3dw?oc=5
@@ -468,6 +468,7 @@
 - 굿파트너2 : [9회 예고] “법 좀 배웠나 봐?” 김혜윤, 이항나와 마주 앉아 던진 돌직구 (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN2pLenlCV21BQ0xpUUFJRk4tcWFDRWNBRnJzVjZvOFFtYjVYZ29PM1VpYUdEazE4VjBfVl9EZTlfLWo5VVZGSjdmSkZ6dWM1WXI3bS1iU2NBdVFoOWtEcEk1X2xuclRZYzNqZmhDWTQ1MnZ2cFVlTVN5SzFpN2g1WHZkRk5mRDNp?oc=5
 - 전현무, 하정우 결혼식 초대 못 받았다…황보라 “제가 초대하겠다” (iMBC 연예) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YYm12M2k2R1BjT0VCWHh4Y2h6RE85aVBuVlYyWnJLeXBmdS1VdF9sYy1Ram85SnRkUlJ4X2RIaHVVNDhqM0I2MGhVZHV6UG1RMGk2Ug?oc=5
 - [TF초점] '복면가왕', 장수 예능의 이유 있는 변신 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aSl9SdFVUbEl5QVlCYWtNcVZ2RWtsRnp4MXo2RE16UXNGTUJuUW1kWlVXY2JwdEVNSkxZNm40SThHNnpUMHIycGN1STNIckxJN000dXNQZklSVTd30gFXQVVfeXFMTV82Z2REay0zV1RQd3RXdFhjOXB2Unl4ZE9raTQ5UHpMTmlfNzM4OThOM0JGblZQY0xKREdKR1JhMGtYS0xrYkJWeTl6cXl6R1NoNng4V1Zj?oc=5
+- 송혜교 "공유 첫인상? 연예인 보는 느낌" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxaERiWXREc0ZTT1M5dnJUVkptczN6Z1YyX3lKWXlqWEFHWUd3MG1tbTN0RHFOWEtDSW15MDg5WEZFRUJaVXJkZWVYRy1veGgycWVNWi0wWENjeWwyNjhqbdIBeEFVX3lxTE1Ral92Njl1LUdvRkx0Y2NFcXFVZFJGdzI1SnFkNHJvSE45WXFSTU9sV0RXYzB2Slo3RERBNFZBX2lXamlGUmZSSFZXMXlfR2xhOHVuendyeEV6WEdRU0dQYmVmUFczT1FmQTY2dmtWRXBlbWh5T09ncA?oc=5
 - 개리 "연예계 싸움 최강자? 오반·이재윤" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4M2ZoYkswMFFEWXEtOXpScURyYjlyX1JDcUR4YTI3S05nSGZvaXhoam10R28wclg0RWJuZjdHYjRvNXNMdjl0ZDloWC0zYV9SZnRkVWRzSXgxdzZWdW5iZdIBeEFVX3lxTFBCYjYybDZ5eGRva2FLcGREX3RFcWdjeTgyTFh2NWU2Y2d0aFBuellka1VtZGs1T09hOXNHODRYRHVLS2lzSmpTai1ZZXZRZkZHdGFsQ0d6SWZwT3F0cm9jTHQ2SHhlTlJTS1IzSG1RUkJjWWlVdVc3QQ?oc=5
 - 재벌남과의 로맨스 어쩌나…中 숏드라마 20만 건 삭제에 업계 '비상' (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUX0tvMjhNZnBNbkhjeVRIWHBWa094TmdmczFjMGQwLWJKbzg5YXoyTVBqWmRNdFpLTjlaYU9QNWMwYVlSWjVTbDB5VnhCcDktSXNXMTRzRHhKa2wtUENicNIBeEFVX3lxTE1LSVhYUldJSWh5OUF0azhhNW54dkZQY3k1VmtEZ1NhdkZ1RTVkRXFVX3FjdFJEZnRLSnI4VmhxYWpnSnJKaEsxYzhYOHJoeDk2djFYNTB5UUZCajY2R3cxQ3FrbGFIdkY0SF9nYS1wTDBIamtXcGFZUg?oc=5
 - 최미나수, 미니원피스로 뽐낸 각선미…발레·필라테스로 체력 관리 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwWjVKZ3g2SlN3NjV4Yl9lajlUa2kxRDZPTWpLdVp3SjRjV2Fkckk0MG84cVNMU2F2UGM0YkJZTERYWk5lQ0MyZUhIdi1FajZYVWpNU3JFYUhsUFh2bEdwdtIBeEFVX3lxTE05UDNkLXFDanpWSkkybTJPdUdRUThuQ2lDeHg1YmZjQkNZd2w0RnZpYVhNeVotZ2FjNWgxQ0E4WlZQb04zdjNCRlVPZHpzdzR2azN4QlNpdXMyN2Ffdm5HblJjcV81ZEFueXptYmhwUWptLU9rTWFEcw?oc=5
@@ -482,4 +483,3 @@
 - 넷플릭스 ‘천천히 강렬하게’ 파트1 공개…이하늬·송혜교 호흡 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XOWxvWUtiaHFFRHdZNVZJcWxuYldpMGhsbUk1STI5cTJqN1ZfdXNmME9uQzZQUVNueldoUWNiaWdzVFB3RlNmZVdoUQ?oc=5
 - '나 혼자 산다' 기안84, 지예은 청첩장 받았다…"네가 시집을" (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE5DZm52NjdIZGFRWTV5NWNjWllKXzlGcHJkc1JVOUZKN29QRFkzbUphUWxocGFuUGVfZzA0UWJKOE5lZ1RNSkZxeGhYZUF2b3laelVqajFfMElIeFptOXc4SEhSRVVyV3V5OS1zWDhNazdISkXSAXhBVV95cUxPU3BpRDJQR0pYajBmMG5NQ1V1ako3ZFdnMnNMS21fTFIyUDRXOFV2U3NleERRNldhNEJERFQyT2hSaEdOOUVIdjJHZkJhNEVCZnJ6ODE5OXFOUENxdVRLRzdtVzE0V0s3cDZuM1FBNzdpb2Iyc3FJX08?oc=5
 - 유나 "부모와 남남 될 수 있나" 질문에 김혜윤 “언니도 그러고 싶을 때가 있었어” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5cTJweVFKMTdMRDZlOTdkdlpoVW1CbHN2UmFiZ3cwc0J6cVFBaDRCM2dLMTUzNmVsMU8zcEhZOHBRRDV4WTNBNC05bTNLMzRIcEZVMjctb1pseHR3WDgwa3Y5OWY5QQ?oc=5
-- 송혜교가 충격을 안겨줬다. (Vietnam.vn) https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BV0FPaUV2VjZIZVJCRXBTb3JwcEhWWE94RTBnRFBDMlAwSGpHVjdHT3FXZEJOUkdQaUdJZlZJN205T2dHSk5LODN0UXdpRXZfV2lEU3BJX3BaQQ?oc=5

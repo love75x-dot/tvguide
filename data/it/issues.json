@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-13T01:08:32.917060+09:00",
+ "updated": "2026-12-13T02:08:37.582375+09:00",
  "all": [
   {
    "name": "해킹",
    "count": 39,
    "items": [
+    {
+     "title": "[단독] 언론중재위원회 전자신청시스템 해킹 …OS 취약점 악용해 DB 접근",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210204",
+     "t": "2026-12-13T02:02:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "행복ICT 해킹 피해 확대…세종로컬푸드 농가 개인정보 ·정산계좌 유출 ...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210203",
+     "t": "2026-12-13T01:50:00+09:00",
+     "by": "dailysecu.com"
+    },
     {
      "title": "NHN와플랫, API 해킹 ...이름·주소·생년월일 등 10종 유출",
      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028902",
@@ -22,18 +34,6 @@
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722249",
      "t": "2026-12-12T21:16:00+09:00",
      "by": "digitaltoday.co.kr"
-    },
-    {
-     "title": "글로벌금융판매·나이스 정보 통신 잇단 해킹 … 정보 유출 정황",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323929&inflow=N",
-     "t": "2026-12-12T21:10:00+09:00",
-     "by": "newstomato.com"
-    },
-    {
-     "title": "현대카드도 해킹 당했다... 카드업계 첫 해킹 피해",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1198304",
-     "t": "2026-12-12T20:06:00+09:00",
-     "by": "ggilbo.com"
     }
    ]
   },
@@ -41,6 +41,12 @@
    "name": "유출",
    "count": 37,
    "items": [
+    {
+     "title": "행복ICT 해킹 피해 확대…세종로컬푸드 농가 개인정보 ·정산계좌 유출 ...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210203",
+     "t": "2026-12-13T01:50:00+09:00",
+     "by": "dailysecu.com"
+    },
     {
      "title": "계단뿌셔클럽, DB 5일간 무단 접근···회원 개인정보 유출",
      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028903",
@@ -64,12 +70,6 @@
      "link": "http://www.newstomato.com/ReadNews.aspx?no=1323929&inflow=N",
      "t": "2026-12-12T21:10:00+09:00",
      "by": "newstomato.com"
-    },
-    {
-     "title": "풀무원 이용자 57만명 개인정보 유출 …'공동현관 비번'까지 털려",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/12/2026121290084.html",
-     "t": "2026-12-12T19:23:00+09:00",
-     "by": "tvchosun.com"
     }
    ]
   },

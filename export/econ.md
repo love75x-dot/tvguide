@@ -1,7 +1,7 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-13 01:08 (한국 시간)
+갱신: 2026-12-13 02:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 39곳)
+1. **도로·교통·철도 호재** (언론사 38곳)
    - "GTX 호재 믿고 집 사도 될까"…부동산 전문가가 '신중론' 펼친 이유 https://www.newsis.com/view/NISX20261211_0003904814
    - 부산·양산 25분 생활권 열린다…도시 철도 양산선 31일 개통 https://www.industrynews.co.kr/news/articleView.html?idxno=91388
    - 노스웨스트준주 겨울 도로 , 외딴 마을에 연료·생필품 수송 https://www.vegannews.co.kr/news/article.html?no=421033
@@ -17,14 +17,14 @@
    - 신유진 변호사 “전세금+ 생활비 +차, 부모님 도움 받아 보답하며 살아”... https://www.newsen.com/news_view.php?uid=202612130003541710
    - '더 서울의사포럼 출범'…관리 급여 ·수가협상·지역의료 해법 모색 https://www.doctorsnews.co.kr/news/articleView.html?idxno=200547
    - [단독] ‘여대생 청부살인범 감옥서 뺀 허위진단서’ 밀린 억대 연봉 돌... https://biz.heraldcorp.com/article/10967549?ref=naver
-5. **반도체** (언론사 20곳)
+5. **야간거래** (언론사 16곳)
+   - 美 증시 야간거래 첫 주 53조원…반도체 3배 ETF SOXL 1위 http://www.kjdaily.com/article.php?aid=1797088158695202276
+   - 美 야간거래 첫주 53조원…반도체 레버리지 ETF 몰려 http://www.segyebiz.com/newsView/20261212504650?OutUrl=naver
+   - 美 야간거래 첫주 53조 달성…반도체·레버리지 ETF ‘뭉칫돈’ https://www.dailian.co.kr/news/view/1726584/?sc=Naver
+6. **반도체** (언론사 19곳)
    - 美 증시 야간거래 첫 주 53조원…반도체 3배 ETF SOXL 1위 http://www.kjdaily.com/article.php?aid=1797088158695202276
    - 전쟁 리스크 완화에 반도체 '활짝'…전문가가 짚은 미국 증권시장 현황 https://www.newsis.com/view/NISX20261212_0003906369
    - 美 셧다운 급한 불 껐지만 불확실성 여전···韓 반도체·자동차 영향 ... https://www.sisajournal-e.com/news/articleView.html?idxno=425753
-6. **53조원** (언론사 15곳)
-   - 美 증시 야간거래 첫 주 53조원…반도체 3배 ETF SOXL 1위 http://www.kjdaily.com/article.php?aid=1797088158695202276
-   - 美야간장 첫주 거래대금 53조원…반도체·레버리지 ETF 쏠림 https://www.nocutnews.co.kr/news/6620791?utm_source=naver&utm_medium=article&utm_campaign=20261212164939
-   - 美 야간거래 첫주 53조원…반도체 레버리지 ETF 몰려 http://www.segyebiz.com/newsView/20261212504650?OutUrl=naver
 7. **증시** (언론사 16곳)
    - 美 증시 야간거래 첫 주 53조원…반도체 3배 ETF SOXL 1위 http://www.kjdaily.com/article.php?aid=1797088158695202276
    - "마통 뚫어 물타기했다가 수억 날려"…증시 조정에 '빚투족' 이중고 https://www.newsis.com/view/NISX20261207_0003899080
@@ -47,6 +47,13 @@
 - 성주군, 민생안정 지원금 내달 18일부터 신청 (마감 2027-02-05) https://www.seongjuro.co.kr/news/view.php?idx=61595
 
 ## 최근 24시간 소식
+- 12월 12일 모닝 뉴스 헤드라인 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512449
+- 퇴직금 산정에 관한 대법원 판례와 고용노동부 행정해석의 차이 [기업 ... (econovill.com) https://www.econovill.com/news/articleView.html?idxno=760071
+- AI 사이버공격이 ‘새 표준’이 됐다…메릴랜드, 미국 주 가운데 처음 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182746
+- [패트롤] 경기도-동두천시-양주시-연천군-의정부시 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261213024092428
+- [뉴스 이슈 &비즈] 박진영·원이 포토카드 갖고 싶어…두유·도시락에 몰... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82578
+- 환율 위험 누가 떠안나…코인스페이드 ‘보유·이동·전환’ (coinreaders.com) http://coinreaders.com/278285
+- 베를린·파리 직행 ICE, 13일 재개…파리 동역에서 베를린까지 7시간 47분 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=851493
 - 국제 금값, 달러·美 국채 금리 하락에 1.2% 반등 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121220191316339a1f309431_1
 - “싸고 화려했던 시절 끝나”…라스베이거스 위기 (koreadaily.com) https://www.koreadaily.com/article/20261212080028385
 - 몬터레이베이수족관, 표적으로 동물별 먹이 자리 구분 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=421092
@@ -70,10 +77,3 @@
 - 힘 못 쓰는 엔화, 지금 사둬야 할 이유는?…경제 전문가의 분석 (newsis.com) https://www.newsis.com/view/NISX20261211_0003905573
 - 금(금값, 금시세) 주말 금 가격 얼마…순금 '살 때' '팔 때'는? (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=635707
 - "마통 뚫어 물타기했다가 수억 날려"…증시 조정에 '빚투족' 이중고 (newsis.com) https://www.newsis.com/view/NISX20261207_0003899080
-- [뉴욕증시 주간전망] 연준 금리 인상 후폭풍…오라클·마이크론 실적 주... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=97425
-- [김대호 진단] 금본위제 부활?...국제 금값의 비밀 (g-enews.com) https://www.g-enews.com/view.php?ud=202612090908211033906806b77b_1
-- [더페어 돋보기] 수주 잔고 기반 매출 인식 구조 빛난 방산·조선 섹터…... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=97386
-- [띠별] 2026년 12월13일 종합운세 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=635748
-- "나라에 물려줄 재산 남기지 마세요"… 연금 전문가가 꺼낸 노후 전략 (newsis.com) https://www.newsis.com/view/NISX20261209_0003902255
-- '나인투식스' 박민영의 이웃들…BTS 뷔·박서준·차은우·아이유·지드래... (newsis.com) https://www.newsis.com/view/NISX20261212_0003906522
-- "백수라 양육비 절반 깎자"던 전남편…알고 보니 재혼녀 명의 '대박 카페... (newsis.com) https://www.newsis.com/view/NISX20261211_0003904740

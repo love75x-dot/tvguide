@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-13 01:08 (한국 시간)
+갱신: 2026-12-13 02:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **현대차그룹** (언론사 54곳)
    - 현대차그룹, 미래차 전환 정조준…8.5조 '상생 드라이브' http://www.hansbiz.co.kr/news/articleView.html?idxno=893330
@@ -10,9 +10,9 @@
    - “싸구려 중국산 부품으로 미국 위협”…美 무역대표부 이번엔 韓 자동... https://www.mk.co.kr/article/12232713
    - 미국 "한국이 중국산 부품 세탁"…'한국 겨냥' 대체 왜? https://news.sbs.co.kr/news/endPage.do?news_id=N1008890035&plink=ORI&cooper=NAVER
 3. **전기차** (언론사 25곳)
+   - 中 전기차 보급에 하루 원유 87만배럴 대체 효과 https://www.g-enews.com/view.php?ud=2026121300022168109a1f309431_1
    - 제주 전기차 보급 국비 지원 확대 요청 https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026121221462074005?feed=na
    - 교통안전공단, 전기차 배터리 화재 감지·경고·조기 진압 절차 시연 https://www.cstimes.com/news/articleView.html?idxno=731724
-   - 전기차 배터리 이상 감지부터 초기 진압까지···교통안전공단 실제 차... https://dgmbc.com/NewsArticle/878354
 4. **로봇** (언론사 23곳)
    - 삼성전자·SK하이닉스 인버스 ETF 13% 안팎 상승…로봇 ETF 강세 http://www.kjdaily.com/article.php?aid=1797088704695205276
    - 마이크론(MU), 차량용 LPDDR6 샘플 출하… 자율주행 ·로봇 겨냥 https://www.jemin.com/news/articleView.html?idxno=851389
@@ -21,7 +21,7 @@
    - 기아·삼성전자·LG전자·포스코, 멕시코 생산기지 새 관세 변수 http://sateconomy.co.kr/news/view/1065614536546277
    - 미국 과잉생산 관세 예고···대구 '절반 대상', 경북 '전기·기계' 비상 https://dgmbc.com/NewsArticle/877426
    - 중국산 부품 쓴다며 '원산지 세탁'‥美, 25% 관세 카드로 한국에 중국 견... https://imnews.imbc.com/replay/2026/nwdesk/article/10000102_37004.html
-6. **마세라티** (언론사 18곳)
+6. **마세라티** (언론사 17곳)
    - 마세라티, 2028년 E-세그먼트 복귀…성장 전략 가동 http://www.enewstoday.co.kr/news/articleView.html?idxno=2503746
    - 伊 명차 마세라티도 中 기술 수혈…판매 급감에 꺼낸 ‘생존 전략’ https://www.sentv.co.kr/article/view/sentv202612110132
    - 마세라티, 2028년 E세그먼트 SUV 시장 복귀... 신형 르반떼 출격 대기 https://it.chosun.com/news/articleView.html?idxno=3000000003228
@@ -55,13 +55,13 @@
 
 ## 지금 IT 이슈
 1. **해킹** (언론사 39곳)
+   - [단독] 언론중재위원회 전자신청시스템 해킹 …OS 취약점 악용해 DB 접근 https://www.dailysecu.com/news/articleView.html?idxno=210204
+   - 행복ICT 해킹 피해 확대…세종로컬푸드 농가 개인정보 ·정산계좌 유출 ... https://www.dailysecu.com/news/articleView.html?idxno=210203
    - NHN와플랫, API 해킹 ...이름·주소·생년월일 등 10종 유출 https://www.nbntv.co.kr/news/articleView.html?idxno=4028902
-   - AI 해킹에 일상 마비되면…현금부터 비밀번호까지 '생존법' https://www.jnilbo.com/news/articleView.html?idxno=90000092679
-   - 풀무원 온라인몰 '샵풀무원' 해킹 …고객 개인정보 무단 조회 https://www.digitaltoday.co.kr/news/articleView.html?idxno=722249
 2. **유출** (언론사 37곳)
+   - 행복ICT 해킹 피해 확대…세종로컬푸드 농가 개인정보 ·정산계좌 유출 ... https://www.dailysecu.com/news/articleView.html?idxno=210203
    - 계단뿌셔클럽, DB 5일간 무단 접근···회원 개인정보 유출 https://www.nbntv.co.kr/news/articleView.html?idxno=4028903
    - 샵풀무원 57만 명 정보 유출 , 39만 명이 휴면 회원…공동현관 비밀번호... https://www.wikitree.co.kr/articles/1182732
-   - NHN와플랫, API 해킹 ...이름·주소·생년월일 등 10종 유출 https://www.nbntv.co.kr/news/articleView.html?idxno=4028902
 3. **보안** (언론사 24곳)
    - 한국장학재단, AI 보안 기술 공유로 공공기관 협력 성과 https://www.kbsm.net/news/view.php?idx=545638
    - 티오리 ‘진트’ 팀, 글로벌 클라우드 보안 대회 3위…출전 종목 모두 ... https://www.venturesquare.net/1136740/
@@ -80,6 +80,9 @@
    - 이재용 장녀 이원주, 삼성 아닌 구글 입사…데이터 과학자로 첫발 https://www.thepowernews.co.kr/view.php?ud=202612121445297476de3f0aa1be_7
 
 ## 최근 자동차·오토바이 소식
+- 中 전기차 보급에 하루 원유 87만배럴 대체 효과 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121300022168109a1f309431_1
+- 12월 12일 모닝 뉴스 헤드라인 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512449
+- '약수역 돌진' 운전자 구속영장 신청...급발진 주장 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612130141505007
 - 테슬라 사이버캡, 오스틴선 취재진 없이 조용히 데뷔…마이애미선 200대... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182739
 - 삼성전자·SK하이닉스 인버스 ETF 13% 안팎 상승…로봇 ETF 강세 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797088704695205276
 - [한준호의 모시모시] 혼다, 49세 엔지니어에게 미래를 맡기다 (ajunews.com) https://www.ajunews.com/view/20261212181006980
@@ -97,11 +100,13 @@
 - 기아·삼성전자·LG전자·포스코, 멕시코 생산기지 새 관세 변수 (sateconomy.co.kr) http://sateconomy.co.kr/news/view/1065614536546277
 - “싸구려 중국산 부품으로 미국 위협”…美 무역대표부 이번엔 韓 자동... (mk.co.kr) https://www.mk.co.kr/article/12232713
 - 미국 과잉생산 관세 예고···대구 '절반 대상', 경북 '전기·기계' 비상 (dgmbc.com) https://dgmbc.com/NewsArticle/877426
-- '약수역 돌진' 운전자 구속영장 신청...급발진 주장 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612122025364448
-- 이규형, 오토바이 퍼포먼스→엔딩 포즈 '무대 장악'(놀뭐) [TV캡처] (stoo.com) http://www.stoo.com/article.php?aid=110340164084
-- ‘놀면 뭐하니?’ 95 서울가요제 개막, 이규형 오토바이 등장에 객석 부... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182708
 
 ## 최근 IT 소식
+- [단독] 언론중재위원회 전자신청시스템 해킹 …OS 취약점 악용해 DB 접근 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210204
+- 행복ICT 해킹 피해 확대…세종로컬푸드 농가 개인정보 ·정산계좌 유출 ... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210203
+- AI 사이버공격이 ‘새 표준’이 됐다…메릴랜드, 미국 주 가운데 처음 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182746
+- 비트코인 라이트닝 2종 자금 탈취 결함 패치…Eclair는 채널 유지, LDK는... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182745
+- 환율 위험 누가 떠안나…코인스페이드 ‘보유·이동·전환’ (coinreaders.com) http://coinreaders.com/278285
 - 퀄컴·미디어텍 플래그십 칩값 20% 넘게 오르자 삼성 엑시노스 확대론 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182743
 - 테슬라 사이버캡, 오스틴선 취재진 없이 조용히 데뷔…마이애미선 200대... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182739
 - 영국도 잇단 사이버 공격 몸살…원자력청·항공사 피해 속출 (news1.kr) https://www.news1.kr/world/europe/6384866
@@ -117,8 +122,3 @@
 - '메이플스토리'에 '디바'가? 겨울 시즌 이벤트와 로드맵 공개 (gameshot.net) https://www.gameshot.net/common/con_view.php?code=GA6b1d4ff59a44a
 - 계단뿌셔클럽, DB 5일간 무단 접근···회원 개인정보 유출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4028903
 - [명일방주 엔드필드] 감사합니다! 앞으로 더 기대해 주세요 (gametoc.co.kr) https://www.gametoc.co.kr/news/articleView.html?idxno=113972
-- 샵풀무원 57만 명 정보 유출 , 39만 명이 휴면 회원…공동현관 비밀번호... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182732
-- [요즘 테크+/⑯]'뮤즈' 등장에 본격화된 AI 비서 경쟁…승부처는 서비스 ... (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=121369
-- NHN와플랫, API 해킹 ...이름·주소·생년월일 등 10종 유출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4028902
-- 전 국민 무료 '모두의 AI ' 15일 출시 …李 대통령 "우리 모두의 아이, 함... (wolyo.co.kr) https://www.wolyo.co.kr/news/articleView.html?idxno=322046
-- 오픈 AI ·아이브 첫 기기, 소비자 공개 2027년으로 밀렸다…판매 일정은... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182729

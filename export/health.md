@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-13 01:08 (한국 시간)
+갱신: 2026-12-13 02:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 60건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
 - **혈당** (질환·증상, 기사 22건) · 많이 다룬 방향: 먹는 법, 에 좋은
@@ -18,6 +18,9 @@
 - **변비** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 효능
 
 ## 최근 24시간 건강 소식
+- “췌장 망가뜨린다”… 내과 의사가 ‘설탕만큼 위험하다’는 음식 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101345.html
+- 모모, 밀착 보디수트에도 군살 없는 몸매…즐겨 하는 운동 은? (newsis.com) https://www.newsis.com/view/NISX20261209_0003902096
+- [ASH 2026] 얀센 라만타미그, 이식 적격 다발골수종 1차 치료 반응률 100... (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=259886
 - 고혈압에 고 혈당 …대사증후군 막는 '4가지 습관' (newsis.com) https://www.newsis.com/view/NISX20261211_0003905978
 - 술보다 더 위험하다고?…췌장 망치는 습관 1위는 '담배’ (newsis.com) https://www.newsis.com/view/NISX20261211_0003904970
 - 강원 산지 최대 30㎝ 눈·아침 최저 -3도…겨울철 감기 만큼 조심해야 할... (dailian.co.kr) https://www.dailian.co.kr/news/view/1726621/?sc=Naver
@@ -45,6 +48,3 @@
 - 고령 환자, 보행·수면까지 챙긴 입원 진료서 재원 기간 약 3일 짧아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631258
 - 건선 환자, 동반질환 유형에 따라 주요우울장애 발생 위험 증가 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631256
 - 펩타이드 치료제의 가능성과 위험성…미승인 제품 사용 주의 필요 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631253
-- "치매 예방하려면 청력부터 지키세요"... 서울대 의대 교수가 강조한 생... (insight.co.kr) https://www.insight.co.kr/news/585912
-- 美 일리노이주 아동·청소년 정신 건강 응급실 방문·입원 13.4% 감소 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631245
-- 불과 일주일 새 1700명 넘게 입원… 심상치 않은 올겨울 독감 유행 상황 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182684

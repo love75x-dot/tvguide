@@ -112,7 +112,24 @@ nav.main button.on{color:var(--text);border-bottom-color:var(--accent)}
 .ks-chips button small{color:var(--sub);font-size:11px;margin-left:4px;font-variant-numeric:tabular-nums}
 .ks-chips button i{font-style:normal;font-size:10.5px;color:#03a14b;border:1px solid #9be0b8;border-radius:8px;padding:0 5px;margin-right:4px}
 .ks-chips button:hover{border-color:#03c75a}
-.ks-qs a{display:block;padding:7px 0;border-top:1px solid var(--line);font-size:13.5px;color:var(--text);text-decoration:none}
+.ac-go{margin-top:2px;border:1px solid #03c75a;background:#03c75a;color:#fff;border-radius:8px;padding:8px 14px;font-size:13.5px;font-weight:600;cursor:pointer}
+.ac-bar{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--sub);margin-bottom:6px}
+.ac-bar b{color:var(--text)}
+.ac-bar span{flex:1}
+.ac-bar button{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:6px;padding:4px 9px;font-size:12px;cursor:pointer}
+.ac-wrap{max-height:520px;overflow:auto}
+.ac-from{font-size:11px;color:#03a14b;border:1px solid #9be0b8;border-radius:8px;padding:0 5px;white-space:nowrap}
+.ac-low{font-size:11px;color:var(--sub)}
+.ks-qs a{display:block;padding:7px 0;font-size:13.5px;color:var(--text);text-decoration:none}
+.ks-row{display:flex;align-items:center;gap:6px;border-top:1px solid var(--line)}
+.ks-row a{flex:1;min-width:0;border-top:0!important}
+.cp{flex:none;border:1px solid var(--line);background:var(--card);color:var(--sub);border-radius:6px;width:30px;height:28px;font-size:14px;line-height:1;cursor:pointer;padding:0}
+.cp:hover{color:#03a14b;border-color:#03c75a}
+.cpa{float:right;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:6px;padding:3px 9px;font-size:12px;font-weight:500;cursor:pointer;margin-left:8px}
+.ks-chips .ks-chip{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:16px;background:var(--card);overflow:hidden}
+.ks-chips .ks-chip:hover{border-color:#03c75a}
+.ks-chips .ks-chip button{border:0;border-radius:0}
+.ks-chips .ks-chip .cp{width:auto;height:auto;padding:5px 9px 5px 6px;border-left:1px solid var(--line);font-size:12px}
 .ks-qs a:before{content:"Q. ";color:#03a14b;font-weight:700}
 .ks-note{font-size:11.5px;color:var(--sub);margin-top:10px;line-height:1.5}
 /* 황금 키워드 */
@@ -1062,7 +1079,16 @@ function renderEnt(){
 }
 
 /* ---------- 키워드 직접 검색 (/api/kw, 네이버 키는 서버에만) ---------- */
-let ksData = null, ksSort = "q";
+let ksData = null, ksSort = "q", ksCopy = {};
+async function copyText(txt, msg){
+  try{ await navigator.clipboard.writeText(txt); }
+  catch(e){
+    const t = document.createElement("textarea"); t.value = txt; t.style.position = "fixed"; t.style.opacity = "0";
+    document.body.appendChild(t); t.select(); let ok = false; try{ ok = document.execCommand("copy"); }catch(_){}
+    t.remove(); if(!ok){ toast("복사하지 못했어요"); return; }
+  }
+  toast(msg || "복사했어요");
+}
 const COMP = {"높음":"높음","중간":"중간","낮음":"낮음"};
 function ksRecentDraw(){
   const r = store.get("ksRecent", []), box = document.getElementById("ksRecent");
@@ -1100,24 +1126,91 @@ function ksDraw(){
     const mx = Math.max(...d.months.map(x => x.r), 1), top = d.months.reduce((a, b) => b.r > a.r ? b : a);
     h += `<div class="ks-sec"><h4>📈 월별 검색 흐름 <small>최근 12개월 · 가장 많이 찾은 달 = ${+top.m.slice(5)}월</small></h4><div class="ks-bars">${d.months.map(x => `<div class="${x===top?"mx":""}" title="${x.m} 인기도 ${x.r}">${x.est != null ? `<em>${fmtN(x.est)}</em>` : ""}<span style="height:${Math.max(2, x.r / mx * 100)}%"></span><i>${+x.m.slice(5)}월</i></div>`).join("")}</div><div class="ks-note">막대 위 숫자는 네이버 검색어 트렌드 비율로 계산한 <b>추정 검색량</b>이에요 (지난달 = 한 달 검색량 기준).</div></div>`;
   }
-  const chip = x => `<button data-k="${esc(x.k)}">${x.tag ? `<i>${esc(x.tag)}</i>` : ""}${esc(x.k)}${x.q != null ? `<small>${fmtN(x.q)}</small>` : ""}</button>`;
-  if(d.ac && d.ac.length) h += `<div class="ks-sec"><h4>🔤 자동완성 키워드 <small>네이버 검색창에 치면 뜨는 추천어 · 숫자는 한 달 검색량</small></h4><div class="ks-chips">${d.ac.map(chip).join("")}</div></div>`;
-  if(d.ask && d.ask.length) h += `<div class="ks-sec"><h4>❓ 질문형 키워드 <small>추천·방법·가격처럼 묻는 검색어 · AI 브리핑이 잘 뜨는 형태</small></h4><div class="ks-chips">${d.ask.map(chip).join("")}</div></div>`;
+  ksCopy = {ac: (d.ac || []).map(x => x.k), ask: (d.ask || []).map(x => x.k), qs: (d.questions || []).map(x => x.t), posts: (d.posts || []).map(x => x.t), rel: (d.rel || []).map(x => x.k)};
+  const cpAll = sec => `<button class="cpa" data-cs="${sec}">전체 복사</button>`;
+  const cpOne = (sec, i) => `<button class="cp" data-cs="${sec}" data-ci="${i}" title="복사" aria-label="복사">⧉</button>`;
+  const chip = sec => (x, i) => `<span class="ks-chip"><button data-k="${esc(x.k)}">${x.tag ? `<i>${esc(x.tag)}</i>` : ""}${esc(x.k)}${x.q != null ? `<small>${fmtN(x.q)}</small>` : ""}</button>${cpOne(sec, i)}</span>`;
+  if(d.ac && d.ac.length) h += `<div class="ks-sec"><h4>${cpAll("ac")}🔤 자동완성 키워드 <small>네이버 검색창에 치면 뜨는 추천어 · 숫자는 한 달 검색량</small></h4><div class="ks-chips">${d.ac.map(chip("ac")).join("")}</div></div>`;
+  if(d.ask && d.ask.length) h += `<div class="ks-sec"><h4>${cpAll("ask")}❓ 질문형 키워드 <small>추천·방법·가격처럼 묻는 검색어 · AI 브리핑이 잘 뜨는 형태</small></h4><div class="ks-chips">${d.ask.map(chip("ask")).join("")}</div></div>`;
   if(d.acOk === false) h += `<div class="ks-note">자동완성 키워드는 지금 네이버에서 가져오지 못했어요. 잠시 후 다시 조회해 보세요.</div>`;
-  if(d.questions && d.questions.length) h += `<div class="ks-sec"><h4>💬 사람들이 묻는 질문 <small>지식iN · 글 소제목이나 FAQ로 쓰기 좋아요</small></h4><div class="ks-qs">${d.questions.map(x => `<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a>`).join("")}</div></div>`;
+  h += `<div class="ks-sec ks-deep" id="ksDeep">${acDeepHTML(m.k)}</div>`;
+  if(d.questions && d.questions.length) h += `<div class="ks-sec"><h4>${cpAll("qs")}💬 사람들이 묻는 질문 <small>지식iN · 글 소제목이나 FAQ로 쓰기 좋아요</small></h4><div class="ks-qs">${d.questions.map((x, i) => `<div class="ks-row"><a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a>${cpOne("qs", i)}</div>`).join("")}</div></div>`;
   if(d.rel && d.rel.length){
     const rows = d.rel.slice().sort(ksSort === "x" ? (a, b) => (b.ratio ?? -1) - (a.ratio ?? -1) : ksSort === "k" ? (a, b) => a.k.localeCompare(b.k) : (a, b) => b.q - a.q);
     const th = (k, lab) => `<th data-s="${k}" class="${ksSort===k?"on":""}">${lab}</th>`;
-    h += `<div class="ks-sec"><h4>🔗 연관 키워드 <small>${d.rel.length}개 · 이름을 누르면 그 키워드로 조회</small></h4><table class="ks-rel"><thead><tr>${th("k","키워드")}${th("q","검색량")}<th>글 수</th>${th("x","지수")}<th>경쟁</th></tr></thead><tbody>${rows.map(r => `<tr><td><button data-k="${esc(r.k)}">${esc(r.k)}</button></td><td>${fmtN(r.q)}</td><td>${r.blog != null ? fmtN(r.blog) : "·"}</td><td>${r.grade ? `<span class="gd2 ${r.grade}">${r.ratio}</span>` : "·"}</td><td>${esc(r.comp || "-")}</td></tr>`).join("")}</tbody></table><div class="ks-note">글 수·지수는 검색량 상위 키워드만 계산해요. 「·」는 이름을 눌러 따로 조회해 보세요.</div></div>`;
+    h += `<div class="ks-sec"><h4>${cpAll("rel")}🔗 연관 키워드 <small>${d.rel.length}개 · 이름을 누르면 그 키워드로 조회</small></h4><table class="ks-rel"><thead><tr>${th("k","키워드")}${th("q","검색량")}<th>글 수</th>${th("x","지수")}<th>경쟁</th></tr></thead><tbody>${rows.map(r => `<tr><td><button data-k="${esc(r.k)}">${esc(r.k)}</button></td><td>${fmtN(r.q)}</td><td>${r.blog != null ? fmtN(r.blog) : "·"}</td><td>${r.grade ? `<span class="gd2 ${r.grade}">${r.ratio}</span>` : "·"}</td><td>${esc(r.comp || "-")}</td></tr>`).join("")}</tbody></table><div class="ks-note">글 수·지수는 검색량 상위 키워드만 계산해요. 「·」는 이름을 눌러 따로 조회해 보세요.</div></div>`;
   }
   if(d.posts && d.posts.length){
-    h += `<div class="ks-sec"><h4>📝 지금 상위에 보이는 블로그 글</h4><div class="ks-posts">${d.posts.map(p => `<a href="${esc(p.u)}" target="_blank" rel="noopener">${esc(p.t)}<small>${esc(p.n)} · ${p.d ? `${p.d.slice(0,4)}.${p.d.slice(4,6)}.${p.d.slice(6)}` : ""}</small></a>`).join("")}</div></div>`;
+    h += `<div class="ks-sec"><h4>${cpAll("posts")}📝 지금 상위에 보이는 블로그 글 <small>제목 벤치마킹용 · 전체 복사는 제목만 줄바꿈으로 모아 줘요</small></h4><div class="ks-posts">${d.posts.map((p, i) => `<div class="ks-row"><a href="${esc(p.u)}" target="_blank" rel="noopener">${esc(p.t)}<small>${esc(p.n)} · ${p.d ? `${p.d.slice(0,4)}.${p.d.slice(4,6)}.${p.d.slice(6)}` : ""}</small></a>${cpOne("posts", i)}</div>`).join("")}</div></div>`;
   }
   if(d.errors && d.errors.length) h += `<div class="ks-note">⚠ 일부 정보를 못 가져왔어요: ${esc(d.errors.join(" / "))}</div>`;
   h += `<div class="ks-note">출처: 네이버 검색광고(최근 30일 검색량), 네이버 검색 API(글 수·지식iN), 네이버 검색어 트렌드, 네이버 검색창 자동완성. 같은 키워드는 6시간 동안 저장된 결과를 보여줘요.</div>`;
   out.innerHTML = h;
-  out.querySelectorAll(".ks-rel td button, .ks-chips button").forEach(b => b.onclick = () => { ksSearch(b.dataset.k); document.getElementById("ks").scrollIntoView({behavior:"smooth"}); });
+  out.querySelectorAll("button[data-cs]").forEach(b => b.onclick = () => {
+    const list = ksCopy[b.dataset.cs] || [], one = b.dataset.ci != null;
+    copyText(one ? list[+b.dataset.ci] : list.join("\n"), one ? "복사했어요" : `${list.length}개를 복사했어요`);
+  });
+  out.querySelectorAll(".ks-rel td button, .ks-chips button[data-k]").forEach(b => b.onclick = () => { ksSearch(b.dataset.k); document.getElementById("ks").scrollIntoView({behavior:"smooth"}); });
   out.querySelectorAll(".ks-rel th[data-s]").forEach(b => b.onclick = () => { ksSort = b.dataset.s; ksDraw(); });
+  acDeepBind(m.k);
+}
+
+/* ---------- 자동완성 키워드 깊게 수집 (/api/ac?deep=1 → /api/vol 로 검색량) ---------- */
+let acDeep = null, acSort = "q";
+function acDeepHTML(q){
+  const head = `<h4>⛏️ 자동완성 키워드 더 캐기 <small>추천어의 추천어(2차)와 「${esc(q)} ㄱ~ㅎ」까지 네이버 자동완성을 한꺼번에 모아 한 달 검색량과 함께 보여줘요</small></h4>`;
+  if(!acDeep || acDeep.q !== q) return head + `<button class="ac-go" id="acGo">⛏️ 「${esc(q)}」 자동완성 모두 모으기</button>`;
+  const d = acDeep;
+  if(d.loading) return head + `<div class="empty">네이버 자동완성을 모으는 중…</div>`;
+  if(d.error) return head + `<div class="ks-note">${esc(d.error)}</div><button class="ac-go" id="acGo">다시 시도</button>`;
+  const got = d.items.filter(x => x.q != null).length;
+  const rows = d.items.slice().sort(acSort === "k" ? (a, b) => a.k.localeCompare(b.k) : acSort === "o" ? (a, b) => a.i - b.i : (a, b) => (b.q ?? -1) - (a.q ?? -1) || a.i - b.i);
+  const th = (k, lab) => `<th data-s="${k}" class="${acSort===k?"on":""}">${lab}</th>`;
+  return head + `<div class="ac-bar"><b>${d.items.length}개</b> 모음${d.vLoading ? ` · 검색량 불러오는 중 (${got}/${d.items.length})` : ""}<span></span><button id="acCopy">키워드 복사</button><button id="acCsv">CSV 저장</button></div>`
+    + `<div class="ac-wrap"><table class="ks-rel"><thead><tr>${th("k","키워드")}${th("q","검색량")}<th>모바일</th><th>경쟁</th>${th("o","찾은 곳")}</tr></thead><tbody>${rows.map(r => `<tr><td><button data-k="${esc(r.k)}">${esc(r.k)}</button></td><td>${r.q == null ? (d.vLoading ? "…" : "·") : r.q ? fmtN(r.q) : `<span class="ac-low">10 미만</span>`}</td><td>${r.mo != null ? fmtN(r.mo) : "·"}</td><td>${esc(r.comp || "-")}</td><td><span class="ac-from">${esc(r.from)}</span></td></tr>`).join("")}</tbody></table></div>`
+    + `<div class="ks-note">「1차」 = 검색창에 바로 뜨는 추천어, 「2차」 = 그 추천어를 다시 쳤을 때 뜨는 추천어, 「ㄱ」~「ㅎ」 = 키워드 뒤에 자음을 붙였을 때 뜨는 추천어. 「10 미만」은 검색광고에서 한 달 10회 미만이거나 집계가 없는 검색어예요. 키워드를 누르면 그 키워드로 조회해요.</div>`;
+}
+function acDeepDraw(q){ const box = document.getElementById("ksDeep"); if(box){ box.innerHTML = acDeepHTML(q); acDeepBind(q); } }
+function acDeepBind(q){
+  const box = document.getElementById("ksDeep"); if(!box) return;
+  const go = document.getElementById("acGo"); if(go) go.onclick = () => acDeepRun(q);
+  box.querySelectorAll("td button").forEach(b => b.onclick = () => { ksSearch(b.dataset.k); document.getElementById("ks").scrollIntoView({behavior:"smooth"}); });
+  box.querySelectorAll("th[data-s]").forEach(b => b.onclick = () => { acSort = b.dataset.s; acDeepDraw(q); });
+  const cp = document.getElementById("acCopy");
+  if(cp) cp.onclick = async () => {
+    const txt = acDeep.items.map(x => x.k).join("\n");
+    copyText(txt, `키워드 ${acDeep.items.length}개를 복사했어요`);
+  };
+  const cv = document.getElementById("acCsv");
+  if(cv) cv.onclick = () => {
+    const c = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
+    const lines = [["키워드","한 달 검색량","모바일","PC","광고 경쟁도","찾은 곳"].join(",")]
+      .concat(acDeep.items.map(x => [x.k, x.q, x.mo, x.pc, x.comp, x.from].map(c).join(",")));
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob(["\ufeff" + lines.join("\r\n")], {type: "text/csv;charset=utf-8"}));
+    a.download = `자동완성_${q.replace(/[\\/:*?"<>|\s]+/g, "_")}.csv`; a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  };
+}
+async function acDeepRun(q){
+  acDeep = {q, loading: true}; acSort = "q"; acDeepDraw(q);
+  let d;
+  try{ const r = await fetch("/api/ac?deep=1&q=" + encodeURIComponent(q)); d = await r.json(); }
+  catch(e){ d = {error: "서버에 연결하지 못했어요. 잠시 후 다시 해 주세요."}; }
+  if(acDeep.q !== q) return;
+  if(d.error || !d.ok || !d.items.length){ acDeep = {q, error: d.error || (d.ok ? "모을 자동완성 키워드가 없어요." : "지금 네이버 자동완성을 가져오지 못했어요. 잠시 후 다시 해 보세요.")}; acDeepDraw(q); return; }
+  acDeep = {q, items: d.items.map((x, i) => ({...x, i, q: null})), vLoading: true}; acDeepDraw(q);
+  const cur = acDeep;
+  for(let i = 0; i < cur.items.length; i += 25){
+    const part = cur.items.slice(i, i + 25);
+    try{
+      const r = await fetch("/api/vol?k=" + encodeURIComponent(part.map(x => x.k).join("|"))), v = await r.json();
+      if(v.vol) part.forEach(x => Object.assign(x, v.vol[x.k] || {}));
+    }catch(e){ /* 검색량 없이 보여줌 */ }
+    if(acDeep !== cur) return;
+    acDeepDraw(q);
+  }
+  cur.vLoading = false; acDeepDraw(q);
 }
 document.getElementById("ksForm").onsubmit = e => { e.preventDefault(); ksSearch(document.getElementById("ksQ").value); };
 ksRecentDraw();

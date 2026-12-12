@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-12 12:10 (한국 시간)
+갱신: 2026-12-12 13:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **안세영** (기타 종목, 기사 189건) · 많이 다룬 방향: 경기 결과
-- **손흥민** (축구, 기사 96건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **구자욱** (야구, 기사 68건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
-- **K리그** (축구, 기사 67건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
+- **안세영** (기타 종목, 기사 193건) · 많이 다룬 방향: 경기 결과
+- **손흥민** (축구, 기사 102건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **구자욱** (야구, 기사 70건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
+- **K리그** (축구, 기사 68건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
 - **이강인** (축구, 기사 52건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
 - **김민재** (축구, 기사 33건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
 - **KBO** (야구, 기사 17건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
+- **황희찬** (축구, 기사 16건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **KLPGA** (골프, 기사 14건) · 많이 다룬 방향: 경기 결과
+- **김도영** (야구, 기사 14건) · 많이 다룬 방향: 이적·계약
 - **쇼트트랙** (기타 종목, 기사 14건) · 많이 다룬 방향: 부상, 대표팀
-- **황희찬** (축구, 기사 14건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
-- **김도영** (야구, 기사 13건)
 - **V리그** (배구, 기사 10건)
 - **김주형** (골프, 기사 10건) · 많이 다룬 방향: 경기 결과
 - **이정현** (농구, 기사 9건) · 많이 다룬 방향: 부상, 대표팀
 - **KBL** (농구, 기사 8건) · 많이 다룬 방향: 부상
 
 ## 지금 스포츠 이슈
-1. **안세영** (언론사 31곳)
-   - 73번 이기고 단 두 번 졌는데… 안세영 이 결국 눈물을 쏟은 이유 https://www.ftimes.kr/news/articleView.html?idxno=41651
-   - ' 안세영 2번 이겼다!' 中 왕즈이 기세 무섭다…월투파 3연속 결승 진출... https://www.xportsnews.com/article/2228368
-   - 안세영 없는 왕중왕전, 中·日 우승 경쟁 불붙었다... 일본은 자국 선수... https://www.starnewskorea.com/sports/2026/12/12/2026121210552153492
-2. **손흥민** (언론사 27곳)
-   - 토트넘·LAFC서 손흥민과 11년 함께 뛴 GK 요리스 은퇴 https://www.newspim.com/news/view/20261212000041
-   - 손흥민과 함께한 프랑스 전설적 골키퍼 위고 요리스, 현역 은퇴 선언 https://www.chosun.com/sports/world-football/2026/12/12/ONDMINOUWVEITDCZPZUT7KGTBY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - 손흥민 10년 ‘동료’ 요리스, 불혹의 나이에 은퇴 “선수 생활 마무리... https://www.sportsseoul.com/news/read/1656056?ref=naver
-3. **흥국생명** (언론사 21곳)
+1. **손흥민** (언론사 30곳)
+   - ‘손흥민과 오랜 인연’ 요리스, ‘토트넘→LAFC’ 21년 선수 생활 마무... https://sports.donga.com/sports/article/all/20261212/135188186/1
+   - [오피셜] '쏘니 잘 있어…토트넘 이어 LAFC에서도 손흥민 동료' 요리스,... https://www.mydaily.co.kr/page/view/2026121211562578431
+   - 올 시즌 내내 '위기설' 시달렸던 손흥민 , 진짜 위기는 지금부터 https://www.sisajournal.com/news/articleView.html?idxno=396973
+2. **안세영** (언론사 28곳)
+   - ' 안세영 탈락 아픔 씻는다'…서승재-김원호, 파이널스 2연패 정조준 https://sports.hankooki.com/news/articleView.html?idxno=6945241
+   - ' 안세영 울린' 中 왕즈이, 日 야마구치마저 무너뜨렸다! 세계 1·2위 연달... https://www.spotvnews.co.kr/news/articleView.html?idxno=1024908
+   - ‘ 안세영 물리친 왕즈이, 내친김에 야마구치까지 잡았다’ 월드투어 파... http://www.osen.co.kr/article/G1112922499
+3. **독일 노르웨이** (언론사 14곳)
+   - [공식발표] '2027 브라질 WC' 신상우호, 독일·노르웨이와 E조… "월드컵... http://www.footballist.co.kr/news/articleView.html?idxno=217914
+   - [축구] 여자 대표팀 , 2027 월드컵서 유럽 강호 독일·노르웨이와 대결 https://www.newscj.com/news/articleView.html?idxno=3456922
+   - 한국, 내년 FIFA 여자월드컵 본선서 '역대 우승국' 독일·노르웨이와 한... https://swtvnews.com/news/newsview.php?ncode=1065583712636594
+4. **흥국생명** (언론사 22곳)
+   - [배구] 현대캐피탈, KB손보 꺾고 선두 유지… 흥국생명은 도로공사에 진... https://www.newscj.com/news/articleView.html?idxno=3456916
    - 흥국생명, 도로공사와 풀세트 혈투 끝에 3-2 신승 https://www.jbnews.com/news/articleView.html?idxno=1518198
    - '女 배구 중위권 보인다' 흥국생명, 2위 도로공사에 신승…현대캐피탈은... https://www.nocutnews.co.kr/news/6620763?utm_source=naver&utm_medium=article&utm_campaign=20261212094035
-   - '킨델란·자스티스 맹폭' 흥국생명, 풀세트 접전 끝 승전보 http://www.yonhapnewstv.co.kr/news/MYH202612120840038MJ
-4. **현대캐피탈** (언론사 16곳)
+5. **월드컵** (언론사 22곳)
+   - [공식발표] '2027 브라질 WC' 신상우호, 독일·노르웨이와 E조… "월드컵... http://www.footballist.co.kr/news/articleView.html?idxno=217914
+   - 하반신 마비 이겨낸 정승기, 3년 만에 스켈레톤 월드컵 금메달 https://www.edaily.co.kr/News/Read?newsId=01938486645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - '월드컵 우승 경험 국가와 대결'…한국, 여자월드컵서 독일-노르웨이와... https://www.mydaily.co.kr/page/view/2026121212333557461
+6. **현대캐피탈** (언론사 17곳)
+   - "제 임무는 구원투수" 현대캐피탈 승리 조연된 신호진…블랑 감독 '중요... https://www.mydaily.co.kr/page/view/2026121212232948979
+   - [배구] 현대캐피탈, KB손보 꺾고 선두 유지… 흥국생명은 도로공사에 진... https://www.newscj.com/news/articleView.html?idxno=3456916
    - '女 배구 중위권 보인다' 흥국생명, 2위 도로공사에 신승…현대캐피탈은... https://www.nocutnews.co.kr/news/6620763?utm_source=naver&utm_medium=article&utm_campaign=20261212094035
-   - [게임노트] '허수봉 20점 활약' 현대캐피탈, KB손해보험에 3-1 승리로 3연... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378324
-   - 현대캐피탈, 허수봉 20득점 활약 속 3연승 가도 https://www.stnsports.co.kr/news/articleView.html?idxno=326584
-5. **월드컵** (언론사 19곳)
-   - [N2 스포츠] 전북현대, 벤투 감독 영입 승부수…명가 재건 나선 월드컵... https://www.news2day.co.kr/article/20261210500397
-   - 독일-노르웨이와 한 조라니! 2027 여자 월드컵 조추첨 결과 발표...신상... https://www.interfootball.co.kr/news/articleView.html?idxno=700526
-   - 한국 여자축구 험난한 월드컵 도전, 유럽 강호 두 팀 만난다... '세계 3위... https://www.starnewskorea.com/sports/2026/12/12/2026121210043888260
-6. **독일** (언론사 18곳)
-   - 독일-노르웨이와 한 조라니! 2027 여자 월드컵 조추첨 결과 발표...신상... https://www.interfootball.co.kr/news/articleView.html?idxno=700526
-   - 여자 축구, 2027 월드컵서 독일·노르웨이와 한 조... 우승 전력 두 팀과... https://www.chosun.com/sports/football/2026/12/12/TXNLVUKJRNCLPBWKQYQBVT6K4A/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - 여자 축구 대표팀 , 2027 월드컵서 독일·노르웨이 등과 한조 https://news.sbs.co.kr/news/endPage.do?news_id=N1008889785&plink=ORI&cooper=NAVER
 
 ## 최근 24시간 스포츠 소식
-- 토트넘·LAFC서 손흥민과 11년 함께 뛴 GK 요리스 은퇴 (newspim.com) https://www.newspim.com/news/view/20261212000041
-- [ K리그 2 포인트] '변성환 감독 선임'→상위권 도약 위한 충남아산 승부... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700528
-- 류현진· 이정후 와 한솥밥 먹었던 좌완 보루키, 탬파베이와 마이너 계약 (newsis.com) https://www.newsis.com/view/NISX20261212_0003906321
-- 손흥민과 함께한 프랑스 전설적 골키퍼 위고 요리스, 현역 은퇴 선언 (chosun.com) https://www.chosun.com/sports/world-football/2026/12/12/ONDMINOUWVEITDCZPZUT7KGTBY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 308억 구자욱, 몸값 깎은 네일…외국인에게만 가혹한 시장 (dailian.co.kr) https://www.dailian.co.kr/news/view/1726524/?sc=Naver
-- [GOAL 현장] ‘광주 시즌 최다 관중 운집 예상’ 홍보대사 조빈 200장 쾌... (goal.com) https://www.goal.com/kr/뉴스/a/blt649a63f29d80e02e
-- '27억 한화 잔류 도장 쾅' 32세 이 선수 전격 발표! 국대코치에 도전장→... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121208263071565
-- 서승재·김원호, 덴마크조 2-0 완파...배드민턴 왕중왕전 결승행 (newspim.com) https://www.newspim.com/news/view/20261212000040
-- 73번 이기고 단 두 번 졌는데… 안세영 이 결국 눈물을 쏟은 이유 (ftimes.kr) https://www.ftimes.kr/news/articleView.html?idxno=41651
-- ' 안세영 2번 이겼다!' 中 왕즈이 기세 무섭다…월투파 3연속 결승 진출... (xportsnews.com) https://www.xportsnews.com/article/2228368
-- 구자욱 보낸 삼성, 보상선수로 좌완 박시후 선택 ‘+보상금 10억 원’ (sports.donga.com) https://sports.donga.com/sports/article/all/20261212/135188142/1
-- "고마웠다, 구캡틴" 강민호가 꺼낸 9년 전 기억…진짜 다가온 이별의 시... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-12/202612120100072780005609
-- 넘어져도 강한 '쿼드 신' 말리닌, 신기술 앞세워 피겨 GP파이널 4연패 (newsis.com) https://www.newsis.com/view/NISX20261212_0003906326
-- '타이거스' 새 유니폼 공개→'송성문 뛰는' SD팬은 안 사도 되겠네? "응... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-12/202612120100072750005607
-- 손흥민 10년 ‘동료’ 요리스, 불혹의 나이에 은퇴 “선수 생활 마무리... (sportsseoul.com) https://www.sportsseoul.com/news/read/1656056?ref=naver
-- '황금 콤비' 김원호-서승재, 왕중왕전 결승행…2연패까지 단 1승 (newsis.com) https://www.newsis.com/view/NISX20261212_0003906308
-- [N2 스포츠] 전북현대, 벤투 감독 영입 승부수…명가 재건 나선 월드컵... (news2day.co.kr) https://www.news2day.co.kr/article/20261210500397
-- 독일-노르웨이와 한 조라니! 2027 여자 월드컵 조추첨 결과 발표...신상... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700526
-- 구자욱의 마지막 이별 선물, 삼성은 왜 현금 대신 박시후였나 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293712&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-- 국가대표 치어리딩, 2026 하남 국제 트레일런 스타트 열기 달궜다 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16299466
-- 배드민턴 남자 복식 서승재-김원호, '왕중왕전' 결승 진출…2연패 도전 (news1.kr) https://www.news1.kr/sports/general-sport/6384683
-- 김하성. 이정후 .김혜성 어떡해, ‘전화 연락도 못한다’…메이저리그 직... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1734569
-- 서승재·김원호, 배드민턴 왕중왕전 결승행...2연패 도전 (ytn.co.kr) https://www.ytn.co.kr/_ln/0107_202612121132571899
-- [오피셜] 손흥민과 무려 339 경기 함께 뛰었던 동료가 떠난다…토트넘→... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024892
-- 세계 1위 서승재·김원호, BWF 파이널스 결승 진출…왕중왕전 2연패 눈앞 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16299457
-- ' 손흥민 절친' 요리스, 골키퍼 장갑 벗는다…21년 선수 생활 은퇴 (newsis.com) https://www.newsis.com/view/NISX20261212_0003906288
-- '신인감독 김연경2' 단체 기합 무슨 일…다음 상대는 대학부 강팀 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01902406645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- [GOAL 프리뷰] ‘ K리그 승격 or 강등’ 광주 최악의 시즌 결말은? 서울이... (goal.com) https://www.goal.com/kr/뉴스/a/blt06e7a7bf0eadb443
-- 김주형과 유해란, 혼성 팀 대회 1라운드 공동 3위 스타트 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6620773?utm_source=naver&utm_medium=article&utm_campaign=20261212112236
-- '원투펀치 재계약' 롯데, 이 조합으로 가을야구 가능? (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293709&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+- “이제 20분밖에 없어!” 106억 계약 하루 만에 강제 이별…ML 진출한 日... (osen.co.kr) http://www.osen.co.kr/article/G1112922455
+- ‘고작 18살’ 계약금만 16억 챙겼는데, 돌연 고민 털어놓다 “김도영 ... (osen.co.kr) http://www.osen.co.kr/article/G1112922436
+- 베트남 김상식 재계약 조건은 ‘2+1년’ 거론…구체적 계약 기간은 협회... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182653
+- [공식발표] '2027 브라질 WC' 신상우호, 독일·노르웨이와 E조… "월드컵... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=217914
+- ‘운명의 날’ 광주vs이랜드 승강 PO 2차전 최정예 선발 격돌 [MK현장] (mk.co.kr) https://www.mk.co.kr/article/12232596
+- ‘손흥민과 오랜 인연’ 요리스, ‘토트넘→LAFC’ 21년 선수 생활 마무... (sports.donga.com) https://sports.donga.com/sports/article/all/20261212/135188186/1
+- '106일 만에 경질됐던 첼시 前 감독의 대반전!' 로세니어, 파리 FC 이끌고... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700531
+- [축구] 여자 대표팀 , 2027 월드컵서 유럽 강호 독일·노르웨이와 대결 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3456922
+- 마침내! 황희찬, 임대 이적 12 경기 만에 데뷔골…세리머니 자제 (dailian.co.kr) https://www.dailian.co.kr/news/view/1726567/?sc=Naver
+- '한 경기에 모든 것이 달렸다' 서울E의 승격이냐, 광주의 잔류냐...승강... (sportschosun.com) https://www.sportschosun.com/football/2026-12-12/202612120100072860005615
+- [오피셜] '쏘니 잘 있어…토트넘 이어 LAFC에서도 손흥민 동료' 요리스,... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121211562578431
+- 하반신 마비 이겨낸 정승기, 3년 만에 스켈레톤 월드컵 금메달 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01938486645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [오피셜] 1,788억에 사 온 비르츠, 11월 EPL '이달의 선수' 선정됐다… ... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=314840
+- 토트넘 역대 최다 EPL 361 경기 ·A매치 145 경기 대기록 남기고 떠난다…수... (isplus.com) https://isplus.com/article/view/isp202612120017
+- [오피셜] '韓 국가 대표팀 임시 감독' 모레노에 정식 감독직 안겨준 로페... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102177
+- 올 시즌 내내 '위기설' 시달렸던 손흥민 , 진짜 위기는 지금부터 (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=396973
+- “고마웠다, 구 캡틴!” 강민호가 구자욱에게, 애틋한 마지막 인사…“... (sportsseoul.com) https://www.sportsseoul.com/news/read/1656059?ref=naver
+- 조나현 치어리더, 시선강탈 개미허리[O! SPORTS 숏폼] (osen.co.kr) http://www.osen.co.kr/article/G1112922516
+- [SPO 현장] 2027시즌 K리그 1 마지막 한 자리는 누구에게?...'잔류 목표' ... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024910
+- 33분 만에 끝냈다…서승재·김원호, 배드민턴 왕중왕전 2연패까지 1승 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01935206645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- ‘말이야 막걸리야’ KIA, 홍창기는 100억-'에이스' 네일은 20만 달러 삭... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1734596
+- 린가드, 결국 韓 복귀? "이미 한국 구단의 오퍼 받아"...브라질 매체, "... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553779173
+- [사진]조나현 치어리더, 배꼽 피어싱 (osen.co.kr) http://www.osen.co.kr/article/G1112922511
+- [사진]조나현 치어리더, 미소 머금고 (osen.co.kr) http://www.osen.co.kr/article/G1112922513
+- [사진]조나현 치어리더, 화사한 비주얼 (osen.co.kr) http://www.osen.co.kr/article/G1112922514
+- [사진]조나현 치어리더, 개미허리 (osen.co.kr) http://www.osen.co.kr/article/G1112922515
+- [사진]조나현 치어리더, 짝짝짝 응원 (osen.co.kr) http://www.osen.co.kr/article/G1112922512
+- 한국, 내년 FIFA 여자월드컵 본선서 '역대 우승국' 독일·노르웨이와 한... (swtvnews.com) https://swtvnews.com/news/newsview.php?ncode=1065583712636594
+- [골프] 신상훈, PGA 투어 Q스쿨 둘째 날 하위권 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3456920
+- '세계 1위' 서승재·김원호, 배드민턴 왕중왕전 결승행 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=789258

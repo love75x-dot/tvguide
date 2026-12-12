@@ -1,15 +1,15 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-12 12:10 (한국 시간)
+갱신: 2026-12-12 13:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 58건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
-- **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
-- **치매** (질환·증상, 기사 18건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
+- **독감** (질환·증상, 기사 59건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
+- **치매** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
 - **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은, 부작용
 - **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법, 에 좋은
+- **감기** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용
+- **커피** (식품·제철, 기사 9건) · 많이 다룬 방향: 효능, 에 좋은, 부작용, 먹는 법
 - **콜레스테롤** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
-- **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
 - **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 에 좋은
-- **커피** (식품·제철, 기사 8건) · 많이 다룬 방향: 효능, 에 좋은, 부작용, 먹는 법
 - **폐암** (질환·증상, 기사 7건)
 - **고혈압** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
 - **당뇨** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
@@ -18,6 +18,13 @@
 - **관절염** (질환·증상, 기사 4건)
 
 ## 최근 24시간 건강 소식
+- 독감 입원환자 1738명, 2020년 1월 이후 최다..백신 접종률은 감소 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=890491
+- “오후 3시 이후엔 커피 마시지 마라”…의사가 조언한 심장 건강 지키... (kormedi.com) https://kormedi.com/?p=2922255
+- [칼럼] AI 알고리즘으로 기울어진 운동 장, 'LP (증권사 등) 공매도 예외... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779952
+- "비만주사로 똑같이 22kg 뺐는데"…근력 운동 여부가 '근육' 갈랐다 (theopiniontimes.news) https://theopiniontimes.news/%eb%b9%84%eb%a7%8c%ec%a3%bc%ec%82%ac-%ea%b7%bc%eb%a0%a5%ec%9a%b4%eb%8f%99-%ea%b7%bc%ec%9c%a1-%ec%86%90%ec%8b%a4-%eb%a7%88%ec%9a%b4%ec%9e%90%eb%a1%9c-%ec%9e%84%ec%83%81/
+- “감기 끝났는데 밤마다 기침 이어진다면?”…소아 천식 신호 [건강칼럼... (kyeonggi.com) https://www.kyeonggi.com/article/20261207580157
+- 실명 예방 돕는 AI, 당뇨망막병증 검사 100만건 돌파…구글, 의료 AI 연구... (aitimes.kr) https://www.aitimes.kr/news/articleView.html?idxno=43197
+- 美 FDA, 릴리 먹는 GLP-1 치료제 '파운다요' 제2형 당뇨병에 승인 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631184
 - 낮에 심하게 조는 노인, '치매 위험' 높았다… 뇌 '이것' 손상과 관련 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71267
 - 새로운 혈액검사로 대장암 89% 검출…불필요한 대장내시경 검사 줄일 가... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631170
 - 만성 염증, 우울증과 심혈관 질환 동반 발생의 공통 요인 가능성 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631163
@@ -41,10 +48,3 @@
 - "당뇨병도 없는데"... 발에 닿는 자극 못 느끼는 노인, 사망 위험 ↑ (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71313
 - [박명윤의 건강칼럼] 폐렴, 80세 이상 사망원인 2위 ...목 근육 노화에도... (kor.theasian.asia) http://kor.theasian.asia/archives/424884
 - LG생건, '오휘' 앰플 시험 결과 공개… "비만 치료 후 볼 탄력 14% 개선" (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=331029
-- 눈물·콧물도 두통의 증상일 수 있어… 갑작스러운 극심한 통증·시야 이... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01823686645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 피로 풀려고 영양제 먹었는데 '간손상'?…간수치 오르는 이유는 (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/12/2026121110192525351
-- 영국 크롤리, 음식물쓰레기 수거차 5대 도입…첫 8주 615톤 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=420674
-- 과자 달고 사는 아이 어쩌나…초가공식품 많이 먹을수록 불안·공격성 ... (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60676
-- 복부 수술 후 기침·변비가 위험한 이유 (khan.co.kr) https://www.khan.co.kr/article/202612120900045
-- 근력 운동 ‘세트당 10회’의 함정[수피의 헬스 가이드] (khan.co.kr) https://www.khan.co.kr/article/202612120900015
-- 같은 초가공식품인데... '이거' 먹으면 더 빨리 늙는다? (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71330

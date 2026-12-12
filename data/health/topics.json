@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-12T12:10:48.068257+09:00",
+ "updated": "2026-12-12T13:10:41.130585+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 58,
+   "count": 59,
    "angles": [
     "부작용",
     "에 좋은",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "독감 입원환자 1738명, 2020년 1월 이후 최다..백신 접종률은 감소",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890491",
+     "t": "2026-12-12T13:06:00+09:00",
+     "by": "getnews.co.kr"
+    },
     {
      "title": "독감 열 내렸는데 다시 오르면…폐렴 신호일 수 있다",
      "link": "https://www.segye.com/newsView/20261211508162?OutUrl=naver",
@@ -34,19 +40,13 @@
      "link": "https://www.donga.com/news/Health/article/all/20261211/135187287/2",
      "t": "2026-12-12T01:42:00+09:00",
      "by": "donga.com"
-    },
-    {
-     "title": "독감 입원환자 1,738명…지난겨울 유행 정점의 2배 넘어",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631182",
-     "t": "2026-12-11T23:54:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 25,
+   "count": 24,
    "angles": [
     "먹는 법",
     "에 좋은",
@@ -88,7 +88,7 @@
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 18,
+   "count": 17,
    "angles": [
     "부작용",
     "먹는 법",
@@ -211,6 +211,89 @@
    ]
   },
   {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "“감기 끝났는데 밤마다 기침 이어진다면?”…소아 천식 신호 [건강칼럼...",
+     "link": "https://www.kyeonggi.com/article/20261207580157",
+     "t": "2026-12-12T13:02:00+09:00",
+     "by": "kyeonggi.com"
+    },
+    {
+     "title": "열흘째 콧물 훌쩍 김대리, 감기 약 안 먹냐 구박했는데…이럴수가! [김효...",
+     "link": "https://www.dailian.co.kr/news/view/1725612/?sc=Naver",
+     "t": "2026-12-12T04:00:00+09:00",
+     "by": "dailian.co.kr"
+    },
+    {
+     "title": "코 훌쩍훌쩍 우리 아이, 감기 아닐지도 몰라요",
+     "link": "https://www.joongang.co.kr/article/25486882",
+     "t": "2026-12-12T00:40:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "콜대원 연간 캠페인 '감기의 소리', 누적 조회수 1억회 돌파… 디지털 ...",
+     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3171631",
+     "t": "2026-12-11T16:32:00+09:00",
+     "by": "ttlnews.com"
+    },
+    {
+     "title": "[허프 US] ' 독감 '과 '감기' 구분하는 방법 : 급격한 병세 악화, 위장 증...",
+     "link": "https://www.huffingtonpost.kr/article/262844",
+     "t": "2026-12-11T13:20:00+09:00",
+     "by": "huffingtonpost.kr"
+    }
+   ]
+  },
+  {
+   "name": "커피",
+   "kind": "식품·제철",
+   "count": 9,
+   "angles": [
+    "효능",
+    "에 좋은",
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "“오후 3시 이후엔 커피 마시지 마라”…의사가 조언한 심장 건강 지키...",
+     "link": "https://kormedi.com/?p=2922255",
+     "t": "2026-12-12T13:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "눈 뜨자마자 커피 마셔도 될까? 위 건강에 좋은 아침 습관 3가지",
+     "link": "https://kormedi.com/?p=2921902",
+     "t": "2026-12-11T22:05:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "20kg 뺀 소유 “운동 중 커피 말고 물”…운동 전 카페인, 정말 효과 있...",
+     "link": "https://www.donga.com/news/Health/article/all/20261210/135177443/2",
+     "t": "2026-12-11T07:30:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "20kg 뺀 소유 “운동전 커피 한잔”…카페인, 정말 효과 있을까 [바디플...",
+     "link": "https://www.donga.com/news/Health/article/all/20261210/135177443/2",
+     "t": "2026-12-11T07:30:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "튀기고 볶고…감자튀김·커피 속 ‘이 성분’ 고혈압 위험 높인다",
+     "link": "https://www.nongmin.com/article/20261209500137",
+     "t": "2026-12-10T19:10:00+09:00",
+     "by": "nongmin.com"
+    }
+   ]
+  },
+  {
    "name": "콜레스테롤",
    "kind": "질환·증상",
    "count": 9,
@@ -253,46 +336,6 @@
    ]
   },
   {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "열흘째 콧물 훌쩍 김대리, 감기 약 안 먹냐 구박했는데…이럴수가! [김효...",
-     "link": "https://www.dailian.co.kr/news/view/1725612/?sc=Naver",
-     "t": "2026-12-12T04:00:00+09:00",
-     "by": "dailian.co.kr"
-    },
-    {
-     "title": "코 훌쩍훌쩍 우리 아이, 감기 아닐지도 몰라요",
-     "link": "https://www.joongang.co.kr/article/25486882",
-     "t": "2026-12-12T00:40:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "콜대원 연간 캠페인 '감기의 소리', 누적 조회수 1억회 돌파… 디지털 ...",
-     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3171631",
-     "t": "2026-12-11T16:32:00+09:00",
-     "by": "ttlnews.com"
-    },
-    {
-     "title": "[허프 US] ' 독감 '과 '감기' 구분하는 방법 : 급격한 병세 악화, 위장 증...",
-     "link": "https://www.huffingtonpost.kr/article/262844",
-     "t": "2026-12-11T13:20:00+09:00",
-     "by": "huffingtonpost.kr"
-    },
-    {
-     "title": "“ 감기 덜 걸리고 피부도 보호”⋯고소영, 겨울 외출 ‘필수템’ 뭐길래...",
-     "link": "https://kormedi.com/?p=2922506",
-     "t": "2026-12-10T13:31:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
    "name": "다이어트",
    "kind": "운동·생활",
    "count": 8,
@@ -329,49 +372,6 @@
      "link": "http://www.breaknews.com/1258933",
      "t": "2026-12-11T08:42:00+09:00",
      "by": "breaknews.com"
-    }
-   ]
-  },
-  {
-   "name": "커피",
-   "kind": "식품·제철",
-   "count": 8,
-   "angles": [
-    "효능",
-    "에 좋은",
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "눈 뜨자마자 커피 마셔도 될까? 위 건강에 좋은 아침 습관 3가지",
-     "link": "https://kormedi.com/?p=2921902",
-     "t": "2026-12-11T22:05:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "20kg 뺀 소유 “운동 중 커피 말고 물”…운동 전 카페인, 정말 효과 있...",
-     "link": "https://www.donga.com/news/Health/article/all/20261210/135177443/2",
-     "t": "2026-12-11T07:30:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "20kg 뺀 소유 “운동전 커피 한잔”…카페인, 정말 효과 있을까 [바디플...",
-     "link": "https://www.donga.com/news/Health/article/all/20261210/135177443/2",
-     "t": "2026-12-11T07:30:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "튀기고 볶고…감자튀김·커피 속 ‘이 성분’ 고혈압 위험 높인다",
-     "link": "https://www.nongmin.com/article/20261209500137",
-     "t": "2026-12-10T19:10:00+09:00",
-     "by": "nongmin.com"
-    },
-    {
-     "title": "커피와 함께 섭취해 단백질 보충하는 7가지 ‘이것’은?",
-     "link": "https://biz.heraldcorp.com/article/10965506?ref=naver",
-     "t": "2026-12-10T13:06:00+09:00",
-     "by": "biz.heraldcorp.com"
     }
    ]
   },

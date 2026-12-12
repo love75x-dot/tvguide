@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:10:43.295514+09:00",
+ "updated": "2026-12-12T09:08:43.530931+09:00",
  "topics": [
   {
    "name": "독감",
@@ -732,6 +732,35 @@
    ]
   },
   {
+   "name": "변비",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "복부 수술 후 기침·변비가 위험한 이유",
+     "link": "https://www.khan.co.kr/article/202612120900045",
+     "t": "2026-12-12T09:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "“변비 있으면 치매 위험 크다”… 서울대 교수가 말하는 ‘장 건강 중...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101126.html",
+     "t": "2026-12-11T11:40:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "케일의 놀라운 효능 4가지… \"변비 여성, 배변 횟수 10% 늘어\"",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71166",
+     "t": "2026-12-10T20:00:00+09:00",
+     "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
    "name": "불면증",
    "kind": "질환·증상",
    "count": 3,
@@ -972,26 +1001,6 @@
      "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108655",
      "t": "2026-12-09T10:48:00+09:00",
      "by": "womentimes.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "바나나",
-   "kind": "식품·제철",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "“밥 먹고 바나나 한 개쯤이야?”⋯ 혈당 신경 쓰인다면 ‘이렇게’ 드세...",
-     "link": "https://kormedi.com/?p=2921972",
-     "t": "2026-12-10T22:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "고 혈압 환자 '바나나' 드세요... 칼륨이 나트륨 배출 돕는다 (연구)",
-     "link": "https://www.insight.co.kr/news/585499",
-     "t": "2026-12-09T17:51:00+09:00",
-     "by": "insight.co.kr"
     }
    ]
   }

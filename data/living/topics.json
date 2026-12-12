@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-12T08:10:43.295514+09:00",
+ "updated": "2026-12-12T09:08:43.530931+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 310,
+   "count": 303,
    "angles": [
     "주의",
     "방법",
@@ -12,6 +12,18 @@
     "절약"
    ],
    "items": [
+    {
+     "title": "절인 배추 옮기다가 '악'··· 김장 철 엄마·할머니 어깨가 저린다",
+     "link": "https://www.khan.co.kr/article/202612120900035",
+     "t": "2026-12-12T09:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "[북한 영상] 평양 가정의 김장 풍경",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737048&ref=A",
+     "t": "2026-12-12T08:27:00+09:00",
+     "by": "kbs.co.kr"
+    },
     {
      "title": "울산교육청 노사, 사랑나눔 김장 봉사…복지시설 11곳에 전달",
      "link": "https://www.yna.co.kr/view/AKR20261211138400057?input=1195m",
@@ -29,18 +41,6 @@
      "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94271",
      "t": "2026-12-12T02:50:00+09:00",
      "by": "thereport.co.kr"
-    },
-    {
-     "title": "군위 농산물·대구 소비자 정성 한데… 김장 김치 200통 나눔",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093959",
-     "t": "2026-12-11T22:22:00+09:00",
-     "by": "kyongbuk.co.kr"
-    },
-    {
-     "title": "목포서 장애인·취약계층 위한 김장 김치 나눔 행사",
-     "link": "https://mpmbc.co.kr/NewsArticle/1549899",
-     "t": "2026-12-11T21:28:00+09:00",
-     "by": "mpmbc.co.kr"
     }
    ]
   },
@@ -206,7 +206,7 @@
   {
    "name": "동파",
    "kind": "계절 살림",
-   "count": 14,
+   "count": 13,
    "angles": [],
    "items": [
     {
@@ -322,12 +322,50 @@
    ]
   },
   {
-   "name": "관리비",
-   "kind": "생활비·절약",
+   "name": "트리",
+   "kind": "인테리어·가구",
    "count": 8,
    "angles": [
-    "절약"
+    "추천"
    ],
+   "items": [
+    {
+     "title": "거실 차지하던 대형 트리 대신…올겨울 벽트리 거래액 321% 뛰었다",
+     "link": "https://www.segye.com/newsView/20261212502139?OutUrl=naver",
+     "t": "2026-12-12T08:42:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "\"벽에 걸고 펼치면 끝\"…크리스마스 트리도 '미니멀' [강추아이템]",
+     "link": "https://www.news1.kr/industry/general-industry/6384284",
+     "t": "2026-12-12T06:30:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "큰 트리가 부담스럽다면? 나홀로 ‘ 크리스마스 아이템’ 10",
+     "link": "https://www.esquirekorea.co.kr/article/1914667",
+     "t": "2026-12-10T19:56:00+09:00",
+     "by": "esquirekorea.co.kr"
+    },
+    {
+     "title": "핑크빛 트리·빛 조형물로 물든 앞산… 겨울 밤 명소로",
+     "link": "https://www.ksmnews.co.kr/news/view.php?idx=632885",
+     "t": "2026-12-09T21:08:00+09:00",
+     "by": "ksmnews.co.kr"
+    },
+    {
+     "title": "6m 트리에 홀로그램 열차까지… 호텔가, 화려한 크리스마스 장식으로 방...",
+     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/09/2026120980186.html",
+     "t": "2026-12-09T17:44:00+09:00",
+     "by": "digitalchosun.dizzo.com"
+    }
+   ]
+  },
+  {
+   "name": "관리비",
+   "kind": "생활비·절약",
+   "count": 6,
+   "angles": [],
    "items": [
     {
      "title": "\"아파트 관리비 문제, 관심 갖는 게 해결의 출발점\"",
@@ -358,86 +396,6 @@
      "link": "https://www.joongboo.com/news/articleView.html?idxno=363744940",
      "t": "2026-12-09T18:10:00+09:00",
      "by": "joongboo.com"
-    }
-   ]
-  },
-  {
-   "name": "절약",
-   "kind": "생활비·절약",
-   "count": 7,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "\"알뜰 재테크족 잡아라\"… 年 4% 예금· 절약 하면 8% 적금 눈길",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003155",
-     "t": "2026-12-12T06:30:00+09:00",
-     "by": "it.chosun.com"
-    },
-    {
-     "title": "영남대 학생들, 동계 에너지 절약 캠페인 앞장…일상 속 실천으로 대학...",
-     "link": "https://www.etnews.com/20261211000046",
-     "t": "2026-12-11T09:35:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "경기 우수 아파트 '에너지 절약' 실천 활약",
-     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1339033",
-     "t": "2026-12-09T19:40:00+09:00",
-     "by": "incheonilbo.com"
-    },
-    {
-     "title": "경기도, 에너지 절약 참여 아파트 16곳 전력사용량 감소…최대 8.2% 절감",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=733199",
-     "t": "2026-12-09T16:54:00+09:00",
-     "by": "newstnt.com"
-    },
-    {
-     "title": "경기도, 에너지 절약 우수아파트 6곳 선정",
-     "link": "https://www.naeil.com/news/read/611742?ref=naver",
-     "t": "2026-12-09T10:52:00+09:00",
-     "by": "naeil.com"
-    }
-   ]
-  },
-  {
-   "name": "트리",
-   "kind": "인테리어·가구",
-   "count": 7,
-   "angles": [
-    "추천"
-   ],
-   "items": [
-    {
-     "title": "\"벽에 걸고 펼치면 끝\"…크리스마스 트리도 '미니멀' [강추아이템]",
-     "link": "https://www.news1.kr/industry/general-industry/6384284",
-     "t": "2026-12-12T06:30:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "큰 트리가 부담스럽다면? 나홀로 ‘ 크리스마스 아이템’ 10",
-     "link": "https://www.esquirekorea.co.kr/article/1914667",
-     "t": "2026-12-10T19:56:00+09:00",
-     "by": "esquirekorea.co.kr"
-    },
-    {
-     "title": "핑크빛 트리·빛 조형물로 물든 앞산… 겨울 밤 명소로",
-     "link": "https://www.ksmnews.co.kr/news/view.php?idx=632885",
-     "t": "2026-12-09T21:08:00+09:00",
-     "by": "ksmnews.co.kr"
-    },
-    {
-     "title": "6m 트리에 홀로그램 열차까지… 호텔가, 화려한 크리스마스 장식으로 방...",
-     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/09/2026120980186.html",
-     "t": "2026-12-09T17:44:00+09:00",
-     "by": "digitalchosun.dizzo.com"
-    },
-    {
-     "title": "빗방울 떨어지는 ' 겨울 정원' 속 성탄 트리",
-     "link": "https://www.newsis.com/view/NISI20261209_0021561759",
-     "t": "2026-12-09T14:22:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
@@ -476,6 +434,46 @@
      "link": "https://www.koreatimes.com/article/11634604?utm_source=naver",
      "t": "2026-12-10T00:12:00+09:00",
      "by": "koreatimes.com"
+    }
+   ]
+  },
+  {
+   "name": "절약",
+   "kind": "생활비·절약",
+   "count": 5,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "\"알뜰 재테크족 잡아라\"… 年 4% 예금· 절약 하면 8% 적금 눈길",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003155",
+     "t": "2026-12-12T06:30:00+09:00",
+     "by": "it.chosun.com"
+    },
+    {
+     "title": "영남대 학생들, 동계 에너지 절약 캠페인 앞장…일상 속 실천으로 대학...",
+     "link": "https://www.etnews.com/20261211000046",
+     "t": "2026-12-11T09:35:00+09:00",
+     "by": "etnews.com"
+    },
+    {
+     "title": "경기 우수 아파트 '에너지 절약' 실천 활약",
+     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1339033",
+     "t": "2026-12-09T19:40:00+09:00",
+     "by": "incheonilbo.com"
+    },
+    {
+     "title": "경기도, 에너지 절약 참여 아파트 16곳 전력사용량 감소…최대 8.2% 절감",
+     "link": "https://www.newstnt.com/news/articleView.html?idxno=733199",
+     "t": "2026-12-09T16:54:00+09:00",
+     "by": "newstnt.com"
+    },
+    {
+     "title": "경기도, 에너지 절약 우수아파트 6곳 선정",
+     "link": "https://www.naeil.com/news/read/611742?ref=naver",
+     "t": "2026-12-09T10:52:00+09:00",
+     "by": "naeil.com"
     }
    ]
   },
@@ -533,32 +531,6 @@
      "title": "\"환기 안 한 탓\" vs \"단열 부실\"…원룸 '결로·곰팡이' 분쟁",
      "link": "https://www.newsis.com/view/NISX20261210_0003904509",
      "t": "2026-12-11T06:17:00+09:00",
-     "by": "newsis.com"
-    }
-   ]
-  },
-  {
-   "name": "신혼집",
-   "kind": "인테리어·가구",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "‘한강뷰 신혼집’ 남보라, 대용량 요리하더니…13남매 키운 母와 김치...",
-     "link": "https://www.newsen.com/news_view.php?uid=202612110832380310",
-     "t": "2026-12-11T09:33:00+09:00",
-     "by": "newsen.com"
-    },
-    {
-     "title": "'4월 출산' 박은영, 신혼집 최초 공개 \"롯데타워·63빌딩뷰\"",
-     "link": "http://enews.imbc.com/News/RetrieveNewsInfo/527561",
-     "t": "2026-12-09T10:15:00+09:00",
-     "by": "enews.imbc.com"
-    },
-    {
-     "title": "박은영 셰프, 방배동 신혼집 첫 공개…\"롯데타워·63빌딩 보여\"",
-     "link": "https://www.newsis.com/view/NISX20261209_0003901190",
-     "t": "2026-12-09T08:37:00+09:00",
      "by": "newsis.com"
     }
    ]
@@ -678,6 +650,26 @@
    ]
   },
   {
+   "name": "신혼집",
+   "kind": "인테리어·가구",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "‘한강뷰 신혼집’ 남보라, 대용량 요리하더니…13남매 키운 母와 김치...",
+     "link": "https://www.newsen.com/news_view.php?uid=202612110832380310",
+     "t": "2026-12-11T09:33:00+09:00",
+     "by": "newsen.com"
+    },
+    {
+     "title": "'4월 출산' 박은영, 신혼집 최초 공개 \"롯데타워·63빌딩뷰\"",
+     "link": "http://enews.imbc.com/News/RetrieveNewsInfo/527561",
+     "t": "2026-12-09T10:15:00+09:00",
+     "by": "enews.imbc.com"
+    }
+   ]
+  },
+  {
    "name": "원룸",
    "kind": "인테리어·가구",
    "count": 2,
@@ -740,22 +732,6 @@
    ]
   },
   {
-   "name": "수도요금",
-   "kind": "생활비·절약",
-   "count": 1,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "'이달 수도요금 왜 올랐지?'… 관리비 책, 계량기 사진으로 답한다",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=330575",
-     "t": "2026-12-09T09:02:00+09:00",
-     "by": "thepublic.kr"
-    }
-   ]
-  },
-  {
    "name": "얼룩",
    "kind": "청소·세탁",
    "count": 1,
@@ -786,20 +762,6 @@
    ]
   },
   {
-   "name": "온수매트",
-   "kind": "계절 살림",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "단양관광공사, 취약 가구에 온수매트 10개 기탁…176만 원 상당",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776267",
-     "t": "2026-12-09T08:40:00+09:00",
-     "by": "gukjenews.com"
-    }
-   ]
-  },
-  {
    "name": "전기장판",
    "kind": "계절 살림",
    "count": 1,
@@ -826,6 +788,38 @@
      "link": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=180&CONTENTS_NO=1&bbsGbn=243&bbsSn=243&pNttSn=245556",
      "t": "2026-12-10T15:26:00+09:00",
      "by": "dream.kotra.or.kr"
+    }
+   ]
+  },
+  {
+   "name": "침대",
+   "kind": "인테리어·가구",
+   "count": 1,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "소노시즌, 연말 맞아 침대·침구· 생활용품 할인 행사",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612101321243107204ead0791_12",
+     "t": "2026-12-10T13:22:00+09:00",
+     "by": "lawissue.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "크리스마스 트리",
+   "kind": "인테리어·가구",
+   "count": 1,
+   "angles": [
+    "추천"
+   ],
+   "items": [
+    {
+     "title": "\"벽에 걸고 펼치면 끝\"…크리스마스 트리도 '미니멀' [강추아이템]",
+     "link": "https://www.news1.kr/industry/general-industry/6384284",
+     "t": "2026-12-12T06:30:00+09:00",
+     "by": "news1.kr"
     }
    ]
   }

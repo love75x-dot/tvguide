@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-12 08:10 (한국 시간)
+갱신: 2026-12-12 09:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 58건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
@@ -18,6 +18,15 @@
 - **염증** (질환·증상, 기사 4건)
 
 ## 최근 24시간 건강 소식
+- 영국 크롤리, 음식물쓰레기 수거차 5대 도입…첫 8주 615톤 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=420674
+- 과자 달고 사는 아이 어쩌나…초가공식품 많이 먹을수록 불안·공격성 ... (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60676
+- 복부 수술 후 기침·변비가 위험한 이유 (khan.co.kr) https://www.khan.co.kr/article/202612120900045
+- 근력 운동 ‘세트당 10회’의 함정[수피의 헬스 가이드] (khan.co.kr) https://www.khan.co.kr/article/202612120900015
+- 같은 초가공식품인데... '이거' 먹으면 더 빨리 늙는다? (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71330
+- 한국생명존중희망재단, 나만의닥터와 손잡고 '자살 예방 ' 캠페인 확대 (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=245813
+- "빙판길보다 젖은 바닥이 더 위험하다"... 겨울철 골절 막는 생활 속 안전... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779924
+- 먹는 오젬픽은 공복에, 파운다요는 식전·식후 아무 때나⋯왜 복용법 다... (kormedi.com) https://kormedi.com/?p=2923687
+- 어릴 때 축구·농구 즐긴 아이들…20여년 뒤 건강 살펴보니 (nongmin.com) https://www.nongmin.com/article/20261208500206
 - 2026년 동지 날짜 12월 22일, 음식은 동지팥죽이 유명...동짓날은 애동지... (lecturernews.com) https://www.lecturernews.com/news/articleView.html?idxno=215268
 - 신고 21배 늘었는데 송치는 2명…‘과징금 0원’에 멈춘 암표방지법 100... (dailian.co.kr) https://www.dailian.co.kr/news/view/1726367/?sc=Naver
 - 전력 먹는 AI, 대기오염도 심각…위성으로 AIDC 오염 추적 (news1.kr) https://www.news1.kr/it-science/general-science/6384309
@@ -39,12 +48,3 @@
 - "심방세동환자 혈압관리 중요, 120~129mmHg 적정" (dailymedi.com) https://dailymedi.com/news/news_view.php?wr_id=943579
 - [분당서울대병원이 알려주는 의료상식] 초기 식도암, 내시경으로 발견하... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121107570001082?did=NA
 - 조제 넘어 환자 치료 이끄는 美 약사…"낡은 규제가 역량 가로막아" (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551275
-- [영양과 도핑] '마약성 진통제' 왜 도핑 규제를 받나 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551175
-- 비만약 사후관리 논란·먹는 임신중지약 허가… 사회적 관심 고조 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81621
-- 걷기·근력운동보다 ‘즐겁다’…중장년 우울 개선 1위 찍은 의외의 운... (segye.com) https://www.segye.com/newsView/20261207505794?OutUrl=naver
-- “살 덜 찌는 효과”… 내과 의사가 ‘라면에 꼭 넣으라’ 추천한 식품 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101396.html
-- 성형설에 “중안부 축소 운동 ” 해명한 이지아, 실제 얼굴 짧아질까? [헬... (seoul.co.kr) https://www.seoul.co.kr/news/life/health-news/2026/12/10/20261210500213?wlog_tag3=naver
-- 지뉴브, 항암제를 루게릭병 치료제로…신경 회복 단서 찾는다 (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336523
-- 땅콩버터 vs 아몬드버터, 뭐가 더 좋을까? “비타민·칼슘은 아몬드, 엽... (hani.co.kr) https://www.hani.co.kr/arti/international/international_general/1291690.html
-- 국대 경기력 치트키, ‘치아’ [건강한겨레] (hani.co.kr) https://www.hani.co.kr/arti/hanihealth/medical/1291691.html
-- '20kg 감량' 소유가 운동할 때 절대 안 마시는 음료…"이것만 바꿔도 효... (fnnews.com) https://www.fnnews.com/news/202612111924298717

@@ -1,23 +1,29 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-13 07:08 (한국 시간)
+갱신: 2026-12-13 08:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 60건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
 - **혈당** (질환·증상, 기사 22건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
 - **단백질** (영양제, 기사 15건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **치매** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 에 좋은, 먹는 법, 부작용
-- **감기** (질환·증상, 기사 9건)
+- **감기** (질환·증상, 기사 8건)
 - **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능, 에 좋은
 - **커피** (식품·제철, 기사 8건) · 많이 다룬 방향: 효능, 에 좋은, 부작용, 먹는 법
 - **고혈압** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 - **콜레스테롤** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 효능, 부작용
-- **당뇨** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
+- **당뇨** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
 - **염증** (질환·증상, 기사 5건)
 - **우유** (식품·제철, 기사 5건) · 많이 다룬 방향: 먹는 법, 효능
 - **탈모** (질환·증상, 기사 4건)
-- **변비** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 효능
+- **대장암** (질환·증상, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- “밥 먹다 ‘이 증상’ 있으면 당장 병원 가라”…의사가 경고한 질병,... (sedaily.com) https://www.sedaily.com/article/20125951?ref=naver
+- “식이섬유도 종류가 있다?”…영양사가 말하는 ‘수용성·불용성’ 둘... (kormedi.com) https://kormedi.com/?p=2922901
+- [ASH 2026] AZ '수로바타미그', 여포성 림프종 치료 지평 바꿀까 (docdocdoc.co.kr) https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045418
+- “3주간 ‘이 주스’ 마셨을 뿐인데 이런 일이”…대장암 진행 신호가 ... (sedaily.com) https://www.sedaily.com/article/20125948?ref=naver
+- 릭시아나 10년…'심방세동 맞춤형 항응고치료' 주목 (dailymedi.com) https://dailymedi.com/news/news_view.php?wr_id=943617
+- 한국선 주사, 미국선 알약…노보, 고용량 오젬픽으로 당뇨 시장 공략 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026121116014579182
 - "일주일 딱 한 번이면 된다고?"…치매 위험 67% 낮아진 뜻밖의 습관[실험... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121115314742112
 - 중독치료, 인지 개선까지 확장되는 비만치료제 (weekly.donga.com) https://weekly.donga.com/3/all/11/6497512/1
 - "고위험 림프종, CIK 세포치료로 재발 위험 낮춰"[일문일답] (newsis.com) https://www.newsis.com/view/NISX20261211_0003905732
@@ -42,9 +48,3 @@
 - 오래 사는 사람들의 공통점은?… 연구 로 살펴본 장수 습관 5가지 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512441
 - “체중계 숫자에 집착 마세요”…오래 살려면 몸무게보다 ‘이것’ 줄여... (seoul.co.kr) https://www.seoul.co.kr/news/life/health-news/2026/12/10/20261210500218?wlog_tag3=naver
 - 아침에 ‘이 음식’ 먹으면 혈압 뚝 떨어진다? 혈압 관리에 좋은 아침 ... (kormedi.com) https://kormedi.com/?p=2922605
-- 제주 어린이·청소년 독감 급증…예방 접종률 전국 하위 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737169&ref=A
-- 혈압·콜레스테롤 관리 로 합병증 예방 [헬스] (mk.co.kr) https://www.mk.co.kr/article/12226289
-- 울산 남구, 비만 예방 관리 3년 연속 우수기관 선정 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075012
-- 송가인 "배는 없어야 예쁘다"…공복 다이어트 효과 는 (newsis.com) https://www.newsis.com/view/NISX20261212_0003906366
-- 6개월간 빠지던 원형 탈모, ‘이 음식’ 끊었더니 1년 만에 풍성해져 (kormedi.com) https://kormedi.com/?p=2922922
-- "생굴은 초장 찍어 먹으면 괜찮다는 아빠...당장 말리세요" (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182698

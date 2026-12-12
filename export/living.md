@@ -1,10 +1,10 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-13 07:08 (한국 시간)
+갱신: 2026-12-13 08:10 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 158건) · 많이 다룬 방향: 방법, 추천
 - **난방** (계절 살림, 기사 42건) · 많이 다룬 방향: 주의, 추천, 방법, 절약
 - **가습기** (계절 살림, 기사 13건)
-- **곰팡이** (청소·세탁, 기사 10건)
+- **곰팡이** (청소·세탁, 기사 9건)
 - **동파** (계절 살림, 기사 6건)
 - **전기요금** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약
 - **트리** (인테리어·가구, 기사 5건) · 많이 다룬 방향: 추천
@@ -30,9 +30,15 @@
 - **전기요** (디지털·가전) 클릭 ▲36% · 블로그 후기 84151
 
 ## 대형마트소식
-- 할인행사: 블프, 코세페, 십일절
+- 할인행사: 블프, 코세페, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 보성군, 2228명 도운 ‘그냥드림’ 확대… 동절기 위기가구 선제 발굴 (sports.donga.com) https://sports.donga.com/region/article/all/20261213/135188627/1
+- 여수시, 2029년까지 관내 도로조명 100% 고효율 LED 전환 추진 (sports.donga.com) https://sports.donga.com/region/article/all/20261213/135188624/1
+- 인천농업기술센터·생활개선회, '사랑의 순무김치' 나눔…이웃에 따뜻한... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155008
+- “셔츠 깃 파운데이션”…유분감 있으면 주방세제로 애벌 세탁 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=421308
+- 전쟁과 제재에 얼어붙은 이란, 에너지 20% 아끼려 학교·관공서 문 닫았... (g-enews.com) https://www.g-enews.com/view.php?ud=202612130720591880fda4f5ab74_1
+- [위키 꿀팁 ] 버리려던 '랩 상자'를 접어 보세요…서랍 속 칼에 덮개가 생... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182759
 - 히트펌프 보조 난방 전환 온도는 집마다 달라 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=421286
 - “제설· 동파 대응 강화” 서울시·서울시설공단의 한파·폭설 대책은? (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10967596?ref=naver
 - 부안읍 모산마을 주민들, 취약계층에 김장 김치 나눔 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5094130
@@ -47,9 +53,3 @@
 - 제주신화월드 행복공작소, 6년째 김장 나눔 (jejumaeil.net) https://www.jejumaeil.net/news/articleView.html?idxno=407671
 - 군산 곳곳서 취약계층 겨울나기 성금·백미· 김장 김치 이어져 '훈훈' (jeonmin.co.kr) http://www.jeonmin.co.kr/news/articleView.html?idxno=452171
 - [위키 꿀팁 ] 비누 넣을 '양파망'은 냄새부터 맡아 보세요…버릴 망이 걸... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182724
-- 창원자생한방병원봉사회 김장 김치로 든든한 겨울 선물 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3086677
-- KAI, 사천시·우주항공청과 김장 나눔…김치 1000상자 지원 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=893371
-- 강북구의회 노윤상 의원, '송천동 취약계층 사랑의 집 고쳐주기' 봉사 ... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2503661
-- KAI, 사천시·우주항공청과 '사랑의 김장 나눔' 사회공헌활동 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6620801?utm_source=naver&utm_medium=article&utm_campaign=20261212210241
-- [기획취재② 농촌협약] 보은읍 농촌중심지사업, 62억 교부에도 집행률 ... (bzeronews.com) https://www.bzeronews.com/news/articleView.html?idxno=826717
-- [위키꿀팁] '양말'에 수건을 말아 넣어 보세요…현관 틈바람을 임시로 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182711

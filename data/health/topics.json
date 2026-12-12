@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:08:39.015179+09:00",
+ "updated": "2026-12-13T08:10:38.529116+09:00",
  "topics": [
   {
    "name": "독감",
@@ -215,7 +215,7 @@
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 9,
+   "count": 8,
    "angles": [],
    "items": [
     {
@@ -420,11 +420,17 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 5,
+   "count": 6,
    "angles": [
     "부작용"
    ],
    "items": [
+    {
+     "title": "한국선 주사, 미국선 알약…노보, 고용량 오젬픽으로 당뇨 시장 공략",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026121116014579182",
+     "t": "2026-12-13T07:18:00+09:00",
+     "by": "newsway.co.kr"
+    },
     {
      "title": "비만약 넘어 2형 당뇨 무대로 향한 릴리 파운다요, 노보 오젬픽 알약과...",
      "link": "https://www.g-enews.com/view.php?ud=20261212064352191fda4f5ab74_1",
@@ -448,12 +454,6 @@
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004453",
      "t": "2026-12-10T17:46:00+09:00",
      "by": "asiatoday.co.kr"
-    },
-    {
-     "title": "무작정 살빼지 마라?…몸무게 같아도 '이것' 많으면 당뇨·뇌졸중 위험...",
-     "link": "https://www.imaeil.com/page/view/2026120913000838475",
-     "t": "2026-12-10T14:30:00+09:00",
-     "by": "imaeil.com"
     }
    ]
   },
@@ -565,6 +565,32 @@
      "link": "http://www.ktnews.com/news/articleView.html?idxno=150865",
      "t": "2026-12-11T10:54:00+09:00",
      "by": "ktnews.com"
+    }
+   ]
+  },
+  {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "“3주간 ‘이 주스’ 마셨을 뿐인데 이런 일이”…대장암 진행 신호가 ...",
+     "link": "https://www.sedaily.com/article/20125948?ref=naver",
+     "t": "2026-12-13T07:49:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "대장암 진단부터 회복까지, 용인 지역 완결형 의료체계 구축",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293683&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "t": "2026-12-12T14:31:00+09:00",
+     "by": "ohmynews.com"
+    },
+    {
+     "title": "새로운 혈액검사로 대장암 89% 검출…불필요한 대장내시경 검사 줄일 가...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631170",
+     "t": "2026-12-12T11:48:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -801,26 +827,6 @@
      "title": "제2형 당뇨병 운동 지침 14년 만에 개정…걷기에 근력운동 병행 권고",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630935",
      "t": "2026-12-11T11:30:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "대장암 진단부터 회복까지, 용인 지역 완결형 의료체계 구축",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293683&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "t": "2026-12-12T14:31:00+09:00",
-     "by": "ohmynews.com"
-    },
-    {
-     "title": "새로운 혈액검사로 대장암 89% 검출…불필요한 대장내시경 검사 줄일 가...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631170",
-     "t": "2026-12-12T11:48:00+09:00",
      "by": "mdtoday.co.kr"
     }
    ]

@@ -1,15 +1,63 @@
 {
- "updated": "2026-12-13T07:08:39.015179+09:00",
+ "updated": "2026-12-13T08:10:38.529116+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 39,
+   "count": 40,
    "items": [
     {
-     "title": "해킹 에 '쑥쑥' 커진 사이버보험 시장…위험관리는 과제",
-     "link": "https://www.mt.co.kr/finance/2026/12/13/2026121015551957563",
-     "t": "2026-12-13T07:10:00+09:00",
-     "by": "mt.co.kr"
+     "title": "AI가 해킹하고 해킹당하는 시대…생산 설비까지 노린다",
+     "link": "https://www.news1.kr/it-science/security-hacking/6381396",
+     "t": "2026-12-13T08:10:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "美 주정부 실업급여망 ‘AI 해킹’ 의심…사회보장청, 전산 연결 전격 ...",
+     "link": "https://www.joongang.co.kr/article/25487011",
+     "t": "2026-12-13T08:08:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "AI 해킹 위협에 ' 보안 투자' 확대...IT·방산株 '주목'",
+     "link": "https://theviewers.co.kr/View.aspx?No=4354537",
+     "t": "2026-12-13T08:02:00+09:00",
+     "by": "theviewers.co.kr"
+    },
+    {
+     "title": "이아이옵, 양자컴퓨터 해킹 대비 차세대 블록체인 기술 개발",
+     "link": "https://www.yna.co.kr/view/AKR20261210127600051?input=1195m",
+     "t": "2026-12-13T08:00:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "해킹 공포에 보안주 ‘불기둥’…한 달 새 40% 급등",
+     "link": "https://www.metroseoul.co.kr/article/20261211500291",
+     "t": "2026-12-13T07:12:00+09:00",
+     "by": "metroseoul.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "보안",
+   "count": 28,
+   "items": [
+    {
+     "title": "AI 해킹 위협에 ' 보안 투자' 확대...IT·방산株 '주목'",
+     "link": "https://theviewers.co.kr/View.aspx?No=4354537",
+     "t": "2026-12-13T08:02:00+09:00",
+     "by": "theviewers.co.kr"
+    },
+    {
+     "title": "\"보안 전문가도 속을 뻔했다\"... AI 가 바꾼 피싱의 세계",
+     "link": "https://zdnet.co.kr/view/?no=20261211192950",
+     "t": "2026-12-13T08:00:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "레드팀 가동·셧다운 시나리오 마련…제조업 보안 강화 움직임",
+     "link": "https://www.news1.kr/industry/general-industry/6384871",
+     "t": "2026-12-13T07:30:00+09:00",
+     "by": "news1.kr"
     },
     {
      "title": "\"신약엔 수천억, 보안 인력은 한 자릿수\"… K제약바이오 해킹 경고등",
@@ -18,28 +66,16 @@
      "by": "it.chosun.com"
     },
     {
-     "title": "[인공지능 줌인] AI가 허문 해킹의 문턱…기업 넘어 고액 자산가 노린다",
-     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196092",
-     "t": "2026-12-13T06:06:00+09:00",
-     "by": "wikileaks-kr.org"
-    },
-    {
-     "title": "해킹 사고로 국내외 IPO 철회·연기… 기업 자금조달 변수 된 사이버보...",
-     "link": "https://biz.chosun.com/it-science/ict/2026/12/13/OXFVKVX4HFG5ZGMMAF5S562UBM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-13T06:02:00+09:00",
-     "by": "biz.chosun.com"
-    },
-    {
-     "title": "MS 웹서버 노린 고위험 취약점 악용…멈추지 않는 AI 해킹",
-     "link": "https://www.ddaily.co.kr/page/view/2026121116182737879",
-     "t": "2026-12-13T06:00:00+09:00",
-     "by": "ddaily.co.kr"
+     "title": "공장 멈추고 개인정보 털리고...'클라우드' 보안 비상",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612130635493748",
+     "t": "2026-12-13T06:35:00+09:00",
+     "by": "ytn.co.kr"
     }
    ]
   },
   {
    "name": "유출",
-   "count": 31,
+   "count": 27,
    "items": [
     {
      "title": "풀무원 해킹 , 57만 명 개인정보 유출 …공동현관 비밀번호도 5,800건",
@@ -70,42 +106,6 @@
      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028902",
      "t": "2026-12-12T22:58:00+09:00",
      "by": "nbntv.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "보안",
-   "count": 27,
-   "items": [
-    {
-     "title": "\"신약엔 수천억, 보안 인력은 한 자릿수\"… K제약바이오 해킹 경고등",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003129",
-     "t": "2026-12-13T07:00:00+09:00",
-     "by": "it.chosun.com"
-    },
-    {
-     "title": "공장 멈추고 개인정보 털리고...'클라우드' 보안 비상",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612130635493748",
-     "t": "2026-12-13T06:35:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "[AI프리즘] 비밀번호부터 생체인증까지…AI에 흔들리는 보안 장벽",
-     "link": "https://www.yna.co.kr/view/AKR20261211130800017?input=1195m",
-     "t": "2026-12-13T06:30:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "'자산관리 명가' 삼성증권, 계좌 비밀번호까지 털렸다…보안 신뢰 흔들",
-     "link": "https://www.etnews.com/20261213000001",
-     "t": "2026-12-13T06:25:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "한국장학재단, AI 보안 기술 공유로 공공기관 협력 성과",
-     "link": "https://www.kbsm.net/news/view.php?idx=545638",
-     "t": "2026-12-12T21:48:00+09:00",
-     "by": "kbsm.net"
     }
    ]
   },
@@ -182,38 +182,38 @@
    ]
   },
   {
-   "name": "반도체",
-   "count": 19,
+   "name": "구글",
+   "count": 18,
    "items": [
     {
-     "title": "\"문의도 끊겨\" 91주만에 하락 전환 분당... 반도체 머니·전세 상승 변수",
-     "link": "https://www.newspim.com/news/view/20261211000790",
-     "t": "2026-12-13T06:30:00+09:00",
-     "by": "newspim.com"
+     "title": "파이토치로 기운 AI 개발 생태계…구글, 텐서플로 신기능 개발 중단",
+     "link": "https://zdnet.co.kr/view/?no=20261212204516",
+     "t": "2026-12-13T07:20:00+09:00",
+     "by": "zdnet.co.kr"
     },
     {
-     "title": "코스피 5.36% 흔든 AI 데이터센터 자금난…반도체 수급 향방은",
-     "link": "https://www.g-enews.com/view.php?ud=202612130542527342fbbec65dfb_1",
-     "t": "2026-12-13T06:10:00+09:00",
-     "by": "g-enews.com"
+     "title": "구글 AI 판별기, 사진·영상 편집 이력까지 읽는다",
+     "link": "https://zdnet.co.kr/view/?no=20261213064808",
+     "t": "2026-12-13T06:49:00+09:00",
+     "by": "zdnet.co.kr"
     },
     {
-     "title": "[인터뷰] 초평탄 구리 기술로 AI 반도체 패키징 공략하는 CIT… 정승 대표...",
-     "link": "https://biz.chosun.com/it-science/ict/2026/12/13/HAM2MLFTMREA3LNGDMKZDCISUU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-13T06:02:00+09:00",
-     "by": "biz.chosun.com"
+     "title": "화웨이 메이트패드 에어 Z 써보니 555g·5.9mm로 가볍지만 구글 서비스는...",
+     "link": "https://www.wikitree.co.kr/articles/1182755",
+     "t": "2026-12-13T06:08:00+09:00",
+     "by": "wikitree.co.kr"
     },
     {
-     "title": "트럼프 반도체 사업 연 매출 10억 유로 이상 - ②",
-     "link": "https://www.mfgkr.com/news/articleView.html?idxno=28590",
-     "t": "2026-12-12T21:02:00+09:00",
-     "by": "mfgkr.com"
+     "title": "[VS 기획] 스마트폰을 꺼내지 않는 시대…구글은 왜 AI를 안경에 담았나",
+     "link": "https://www.venturesquare.net/1136711/",
+     "t": "2026-12-12T18:00:00+09:00",
+     "by": "venturesquare.net"
     },
     {
-     "title": "김현재 교수팀, 거대 결정립 산화물 개발…“차세대 디스플레이· 반도체 ...",
-     "link": "https://www.etnews.com/20261211000213",
-     "t": "2026-12-12T21:01:00+09:00",
-     "by": "etnews.com"
+     "title": "[데일리안 오늘뉴스 종합] 한준호 '형님 문자' 논란, 이원주 구글 입사...",
+     "link": "https://www.dailian.co.kr/news/view/1726609/?sc=Naver",
+     "t": "2026-12-12T17:59:00+09:00",
+     "by": "dailian.co.kr"
     }
    ]
   }

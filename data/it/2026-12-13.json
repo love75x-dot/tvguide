@@ -1,7 +1,386 @@
 {
  "date": "2026-12-13",
- "updated": "2026-12-13T07:08:39.015179+09:00",
+ "updated": "2026-12-13T08:10:38.529116+09:00",
  "articles": [
+  {
+   "title": "\" AI 로 퀵 서비스 시장 공략...피클 같은 AI 에이전트도 적극 지원\"",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722134",
+   "t": "2026-12-13T08:12:00+09:00",
+   "by": "digitaltoday.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "'요고' 있는데 또 '냅냅'…KT, 새 통신 브랜드 띄우는 이유",
+   "link": "https://www.news1.kr/it-science/cc-newmedia/6378610",
+   "t": "2026-12-13T08:11:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "AI·앱",
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "매틱, 로봇청소기 넘어 팔 달린 가사 로봇 Droid 예고…2027년 봄 전체 공...",
+   "link": "https://www.wikitree.co.kr/articles/1182763",
+   "t": "2026-12-13T08:10:00+09:00",
+   "by": "wikitree.co.kr",
+   "tags": [
+    "가전"
+   ]
+  },
+  {
+   "title": "AI가 해킹하고 해킹당하는 시대…생산 설비까지 노린다",
+   "link": "https://www.news1.kr/it-science/security-hacking/6381396",
+   "t": "2026-12-13T08:10:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "통신·요금",
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "美 주정부 실업급여망 ‘AI 해킹’ 의심…사회보장청, 전산 연결 전격 ...",
+   "link": "https://www.joongang.co.kr/article/25487011",
+   "t": "2026-12-13T08:08:00+09:00",
+   "by": "joongang.co.kr",
+   "tags": [
+    "통신·요금",
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "AI 가 대신 쇼핑하는 시대…유통가, 고객 접점 확보 경쟁",
+   "link": "https://www.sentv.co.kr/article/view/sentv202612110113",
+   "t": "2026-12-13T08:02:00+09:00",
+   "by": "sentv.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "8분기 적자 끊을까…카카오 게임 즈, 연말·연초 신작 승부수",
+   "link": "https://www.sentv.co.kr/article/view/sentv202612110116",
+   "t": "2026-12-13T08:02:00+09:00",
+   "by": "sentv.co.kr",
+   "tags": [
+    "게임"
+   ]
+  },
+  {
+   "title": "AI 해킹 위협에 ' 보안 투자' 확대...IT·방산株 '주목'",
+   "link": "https://theviewers.co.kr/View.aspx?No=4354537",
+   "t": "2026-12-13T08:02:00+09:00",
+   "by": "theviewers.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "두부 사고 커피 마셨을 뿐인데…12월에만 780만 명 털렸다",
+   "link": "https://www.hankyung.com/article/202612125905i",
+   "t": "2026-12-13T08:01:00+09:00",
+   "by": "hankyung.com",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "기관별 엇갈린 정시 합격선… 반도체 학과는 최대 7점 차",
+   "link": "https://www.newsis.com/view/NISX20261211_0003905824",
+   "t": "2026-12-13T08:01:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "[청년 가격표] AI가 삼킨 메모리…노트북 평균값 1년 새 '퀀텀점프'",
+   "link": "https://www.youthdaily.co.kr/news/article.html?no=231089",
+   "t": "2026-12-13T08:00:00+09:00",
+   "by": "youthdaily.co.kr",
+   "tags": [
+    "스마트폰",
+    "노트북·태블릿",
+    "PC·부품",
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "[포커스] 피클·뮤즈·닷츠, AI 비서로 티켓팅 해 봤다",
+   "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821724",
+   "t": "2026-12-13T08:00:00+09:00",
+   "by": "startuptoday.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "\"보안 전문가도 속을 뻔했다\"... AI 가 바꾼 피싱의 세계",
+   "link": "https://zdnet.co.kr/view/?no=20261211192950",
+   "t": "2026-12-13T08:00:00+09:00",
+   "by": "zdnet.co.kr",
+   "tags": [
+    "AI·앱",
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "네이버·카카오, 플랫폼에 유통망 더한다…쿠팡 견제 본격화",
+   "link": "https://www.g-enews.com/view.php?ud=2026121112512795253d7a510102_1",
+   "t": "2026-12-13T08:00:00+09:00",
+   "by": "g-enews.com",
+   "tags": [
+    "AI·앱",
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "[초점] 현대차 정의선, 6년 시행착오 딛고 자율주행 반격한다",
+   "link": "http://www.newswatch.kr/news/articleView.html?idxno=82306",
+   "t": "2026-12-13T08:00:00+09:00",
+   "by": "newswatch.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "넥슨 '메이플스토리', 6년 만에 최고 레벨 350 확장…직업 변경·신규 지...",
+   "link": "https://www.youthdaily.co.kr/news/article.html?no=231147",
+   "t": "2026-12-13T08:00:00+09:00",
+   "by": "youthdaily.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "컴투스홀딩스, '카툰워즈'부터 '놈'까지 추억의 IP 재발굴",
+   "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434759",
+   "t": "2026-12-13T08:00:00+09:00",
+   "by": "daily.hankooki.com",
+   "tags": [
+    "게임",
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "[와이파이] 12월 3주, 연말 갤럭시 체험…SKT 외 2가지 통신 혜택",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094020",
+   "t": "2026-12-13T08:00:00+09:00",
+   "by": "shinailbo.co.kr",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "[공모주달력]연말 한파에도 수요예측 선방…엠디에스코리아 청약",
+   "link": "https://news.bizwatch.co.kr/article/market/2026/12/11/0021",
+   "t": "2026-12-13T08:00:00+09:00",
+   "by": "bizwatch.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "이아이옵, 양자컴퓨터 해킹 대비 차세대 블록체인 기술 개발",
+   "link": "https://www.yna.co.kr/view/AKR20261210127600051?input=1195m",
+   "t": "2026-12-13T08:00:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "[비즈앤피플] 꽁꽁 닫은 지갑 블프 때 열었다",
+   "link": "https://www.busan.com/view/busan/view.php?code=2026121017380048741",
+   "t": "2026-12-13T08:00:00+09:00",
+   "by": "busan.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "만나면 '조 단위 계약' 이재용 글로벌 네트워크의 '힘'…다음 승부처는...",
+   "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906348",
+   "t": "2026-12-13T08:00:00+09:00",
+   "by": "newsworks.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "장기공급 줄선 고객사들…항공엔진 합금부족에 수주대박 카펜터",
+   "link": "https://www.mt.co.kr/stock/2026/12/13/2026121302271456267",
+   "t": "2026-12-13T08:00:00+09:00",
+   "by": "mt.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "2년간 25조 쏟아붓고도 실탄 215조…삼성 M&A, AI 설비·바이오·로봇 '주...",
+   "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306516",
+   "t": "2026-12-13T08:00:00+09:00",
+   "by": "financialpost.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "[오늘의 아시아] G20 트럼프·시진핑 15일 만찬·말레이시아 동해안철도...",
+   "link": "http://kor.theasian.asia/archives/425078",
+   "t": "2026-12-13T07:58:00+09:00",
+   "by": "kor.theasian.asia",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "3년 뒤 기업용 앱 절반은 '바이브 코딩'…비개발자 시대 온다",
+   "link": "https://zdnet.co.kr/view/?no=20261213075121",
+   "t": "2026-12-13T07:57:00+09:00",
+   "by": "zdnet.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "해커는 못 잡고 기업만 때리나…'과징금 만능주의'의 함정 [김현아의 IT...",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01134886645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "t": "2026-12-13T07:46:00+09:00",
+   "by": "edaily.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "아마존, 삼성·SK하이닉스와 차세대 AI 칩용 HBM 공급 협상",
+   "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602981",
+   "t": "2026-12-13T07:44:00+09:00",
+   "by": "autodaily.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "[오늘의 신문·주말판] 대법원장 탄핵 대학가 시국선언 확산·G20 정상회...",
+   "link": "http://kor.theasian.asia/archives/425073",
+   "t": "2026-12-13T07:44:00+09:00",
+   "by": "kor.theasian.asia",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "KAI 자폭무인기 내년 엔진 국산화 착수…2030년 이전 수출 목표",
+   "link": "https://www.mt.co.kr/industry/2026/12/13/2026121113564052210",
+   "t": "2026-12-13T07:40:00+09:00",
+   "by": "mt.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "2027년 양자컴퓨팅 '옥석 가리기' 온다…월가 매체가 꼽은 단 하나의 종...",
+   "link": "https://www.g-enews.com/view.php?ud=20261213073106779e250e8e188_1",
+   "t": "2026-12-13T07:38:00+09:00",
+   "by": "g-enews.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "레드팀 가동·셧다운 시나리오 마련…제조업 보안 강화 움직임",
+   "link": "https://www.news1.kr/industry/general-industry/6384871",
+   "t": "2026-12-13T07:30:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "판 커지는 '로봇' 시장…엔비디아·삼성·LG 셈법 '제각각'",
+   "link": "https://www.news1.kr/industry/general-industry/6376998",
+   "t": "2026-12-13T07:30:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "삼성 갤럭시 , 대한민국 100대 브랜드 16년 연속 1위...2·3위는 카카오톡...",
+   "link": "https://www.livebiz.today/news/articleView.html?idxno=207549",
+   "t": "2026-12-13T07:24:00+09:00",
+   "by": "livebiz.today",
+   "tags": [
+    "스마트폰"
+   ]
+  },
+  {
+   "title": "롯데마트 보틀벙커, ' AI 소믈리에' 서비스 고도화",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=789343",
+   "t": "2026-12-13T07:24:00+09:00",
+   "by": "slist.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "[인사이트 뉴스] 3만달러 경고에도 비트코인 줍는 개미들…스트래티지...",
+   "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9508",
+   "t": "2026-12-13T07:20:00+09:00",
+   "by": "moneystorm.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "파이토치로 기운 AI 개발 생태계…구글, 텐서플로 신기능 개발 중단",
+   "link": "https://zdnet.co.kr/view/?no=20261212204516",
+   "t": "2026-12-13T07:20:00+09:00",
+   "by": "zdnet.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "삼성전자, 살 사람이 없다…‘수급 공백’ 풀 열쇠는 1월 말",
+   "link": "https://www.chosun.com/economy/economy_general/2026/12/13/HADPMZ3XAVDWREQS5OE4JJQHDA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "t": "2026-12-13T07:16:00+09:00",
+   "by": "chosun.com",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "[글로벌 시선] \"본사 방어망 뚫지 않고 외주 계정 노린다\"…해외 매체, ...",
+   "link": "https://www.the-today.com/news/articleView.html?idxno=95002",
+   "t": "2026-12-13T07:16:00+09:00",
+   "by": "the-today.com",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "하루 넘게 혼자 일하는 ‘GPT-6.3’…직접 만든 영상으로 데뷔",
+   "link": "https://www.mk.co.kr/article/12232745",
+   "t": "2026-12-13T07:14:00+09:00",
+   "by": "mk.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "해킹 공포에 보안주 ‘불기둥’…한 달 새 40% 급등",
+   "link": "https://www.metroseoul.co.kr/article/20261211500291",
+   "t": "2026-12-13T07:12:00+09:00",
+   "by": "metroseoul.co.kr",
+   "tags": [
+    "AI·앱",
+    "보안·개인정보"
+   ]
+  },
   {
    "title": "[르포] 대한항공 기내 스타링크, 하늘서 초고화질 유튜브 3편·넷플릭스...",
    "link": "https://www.ekn.kr/web/view.php?key=20261212020492369",
@@ -127,6 +506,15 @@
    "link": "https://www.yna.co.kr/view/AKR20261211134300017?input=1195m",
    "t": "2026-12-13T07:00:00+09:00",
    "by": "yna.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "\"내년 D램값 32% 더 올라\" & \"1년 내 정점\" … '피크론' 확산 속 AI공급망...",
+   "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150056.html",
+   "t": "2026-12-13T07:00:00+09:00",
+   "by": "biz.newdaily.co.kr",
    "tags": [
     "IT 업계"
    ]

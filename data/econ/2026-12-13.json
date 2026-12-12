@@ -1,9 +1,651 @@
 {
  "date": "2026-12-13",
- "updated": "2026-12-13T07:08:39.015179+09:00",
+ "updated": "2026-12-13T08:10:38.529116+09:00",
  "articles": [
   {
+   "title": "집값은 떨어지는데 전셋값은 96주째 상승···서울 아파트 시장 '탈동조...",
+   "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425745",
+   "t": "2026-12-13T08:10:00+09:00",
+   "by": "sisajournal-e.com",
+   "tags": [
+    "금리·물가",
+    "부동산"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "美 주정부 실업급여망 ‘AI 해킹’ 의심…사회보장청, 전산 연결 전격 ...",
+   "link": "https://www.joongang.co.kr/article/25487011",
+   "t": "2026-12-13T08:08:00+09:00",
+   "by": "joongang.co.kr",
+   "tags": [
+    "월급·생활경제",
+    "지원금·복지"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "[오늘의금시세] 금값 바닥 왔나…국제금시세 3700달러 회복",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299756",
+   "t": "2026-12-13T08:08:00+09:00",
+   "by": "topstarnews.net",
+   "tags": [
+    "금리·물가"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "MBC '스트레이트', 항만·대학 비리 의혹 추적",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299759",
+   "t": "2026-12-13T08:08:00+09:00",
+   "by": "topstarnews.net",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "금융위, 회계사시험 AI 부정행위 제재 강화 검토…응시 제한 10년 추진",
+   "link": "https://www.lawissue.co.kr/view.php?ud=202612130751342479204ead0791_12",
+   "t": "2026-12-13T08:06:00+09:00",
+   "by": "lawissue.co.kr",
+   "tags": [
+    "세금·연금"
+   ],
+   "end": null
+  },
+  {
+   "title": "박찬대 인천시장 “인천 가치 높이고 시민 삶도 바꾸겠다” [민선 9기 광...",
+   "link": "https://biz.heraldcorp.com/article/10967605?ref=naver",
+   "t": "2026-12-13T08:06:00+09:00",
+   "by": "biz.heraldcorp.com",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "\"제이홉 고향 찾았다 5·18 연구 꿈꾸게 됐죠\"…이탈리아 유학생 마리",
+   "link": "https://www.news1.kr/local/gwangju-jeonnam/6384127",
+   "t": "2026-12-13T08:05:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "경제 이슈"
+   ],
+   "end": null
+  },
+  {
+   "title": "국내증시 주간 전망, 삼성전자·SK하이닉스 반등에 필요한 조건은",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299749",
+   "t": "2026-12-13T08:02:00+09:00",
+   "by": "topstarnews.net",
+   "tags": [
+    "금리·물가",
+    "주식·환율"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "[청년 머니센스] \"출국 전에 차단하세요\"...해외 원화결제 땐 3~8% 추가 ...",
+   "link": "https://www.youthdaily.co.kr/news/article.html?no=231129",
+   "t": "2026-12-13T08:02:00+09:00",
+   "by": "youthdaily.co.kr",
+   "tags": [
+    "월급·생활경제",
+    "주식·환율"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "<김삼기의 시사펀치> 도로 거리 안내, 철도 엔 왜 없을까",
+   "link": "https://www.ilyosisa.co.kr/news/article.html?no=259525",
+   "t": "2026-12-13T08:02:00+09:00",
+   "by": "ilyosisa.co.kr",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null
+  },
+  {
+   "title": "“100만원대 급여에 번아웃·진로 포기”…20대부터 벌어지는 경기 청년...",
+   "link": "https://www.kyeonggi.com/article/20261212580010",
+   "t": "2026-12-13T08:02:00+09:00",
+   "by": "kyeonggi.com",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "3개월 계약직이라도, 내게 주어진 일을 제대로 [.txt]",
+   "link": "https://www.hani.co.kr/arti/society/labor/1291732.html",
+   "t": "2026-12-13T08:02:00+09:00",
+   "by": "hani.co.kr",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "다시 위태로운 오천피…\"마이크론·오라클 실적 주목\" [주간전망]",
+   "link": "https://www.hankyung.com/article/2026121151896",
+   "t": "2026-12-13T08:01:00+09:00",
+   "by": "hankyung.com",
+   "tags": [
+    "금리·물가",
+    "주식·환율"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "AI 광통신에 커버드콜까지…ETF 4종목 출격",
+   "link": "https://www.dailian.co.kr/news/view/1726582/?sc=Naver",
+   "t": "2026-12-13T08:01:00+09:00",
+   "by": "dailian.co.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "韓 재산 관련 세금 비중 OECD 1위…3년 연속 가장 높았다",
+   "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612130003&t=NN",
+   "t": "2026-12-13T08:01:00+09:00",
+   "by": "wowtv.co.kr",
+   "tags": [
+    "세금·연금",
+    "주식·환율"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "LCC 승객 역대 최대…내년 ‘통합 진에어·아시아나 공백’ 재편 앞두고...",
+   "link": "https://biz.heraldcorp.com/article/10967188?ref=naver",
+   "t": "2026-12-13T08:01:00+09:00",
+   "by": "biz.heraldcorp.com",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "6년 숙원 이룬 조원태…통합 대한항공, 이제부터가 진짜 시험대 [헤비급...",
+   "link": "https://www.ddaily.co.kr/page/view/2026121111233438340",
+   "t": "2026-12-13T08:01:00+09:00",
+   "by": "ddaily.co.kr",
+   "tags": [
+    "경제 이슈"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "[인터뷰] 이동훈 내편컴퍼니 대표 \"부동산 플래너 통해 고객 맞춤형 주...",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093679",
+   "t": "2026-12-13T08:00:00+09:00",
+   "by": "shinailbo.co.kr",
+   "tags": [
+    "부동산"
+   ],
+   "end": null
+  },
+  {
+   "title": "잡히지 않는 전셋값, 줄어드는 입주 물량…내년 세입자들 '비상'[2027 부...",
+   "link": "https://www.newsis.com/view/NISX20261211_0003905826",
+   "t": "2026-12-13T08:00:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "부동산",
+    "부동산 호재"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "저축은행보다 이자 더 주는 시중은행 … 6개월만 맡겨도 연 4%",
+   "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150133.html",
+   "t": "2026-12-13T08:00:00+09:00",
+   "by": "biz.newdaily.co.kr",
+   "tags": [
+    "금리·물가"
+   ],
+   "end": null
+  },
+  {
+   "title": "20대는 줄고 5060은 늘었다…달라지는 간편식 소비 지도",
+   "link": "https://www.dailian.co.kr/news/view/1726288/?sc=Naver",
+   "t": "2026-12-13T08:00:00+09:00",
+   "by": "dailian.co.kr",
+   "tags": [
+    "금리·물가"
+   ],
+   "end": null
+  },
+  {
+   "title": "\"환차손 공포, 물타기냐 손절이냐\"…기로에 선 서학개미[ 환율 대반전②...",
+   "link": "https://www.newsis.com/view/NISX20261211_0003904988",
+   "t": "2026-12-13T08:00:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "장기공급 줄선 고객사들…항공엔진 합금부족에 수주대박 카펜터",
+   "link": "https://www.mt.co.kr/stock/2026/12/13/2026121302271456267",
+   "t": "2026-12-13T08:00:00+09:00",
+   "by": "mt.co.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "[비즈앤피플] 꽁꽁 닫은 지갑 블프 때 열었다",
+   "link": "https://www.busan.com/view/busan/view.php?code=2026121017380048741",
+   "t": "2026-12-13T08:00:00+09:00",
+   "by": "busan.com",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "[여성 칼럼] 여성 이사 의무화제도 시행 5년의 성과와 한계",
+   "link": "http://www.queen.co.kr/news/articleView.html?idxno=467458",
+   "t": "2026-12-13T08:00:00+09:00",
+   "by": "queen.co.kr",
+   "tags": [
+    "경제 이슈",
+    "세금·연금"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "\"직영점 어렵네\"...기업형슈퍼마켓 가맹점 늘려 '돌파구'",
+   "link": "https://www.mt.co.kr/living/2026/12/13/2026121116304823937",
+   "t": "2026-12-13T08:00:00+09:00",
+   "by": "mt.co.kr",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null
+  },
+  {
+   "title": "커피값 5000원 아껴 서울 아파트에 투자한다고? 집주인에게 돈 빌려주면...",
+   "link": "https://biz.heraldcorp.com/article/10967366?ref=naver",
+   "t": "2026-12-13T08:00:00+09:00",
+   "by": "biz.heraldcorp.com",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "2억명 게임 만들고도 빈털터리…연쇄 창업 CEO의 '잘 망하는 법'",
+   "link": "https://www.mt.co.kr/future/2026/12/13/2026120703250220052",
+   "t": "2026-12-13T08:00:00+09:00",
+   "by": "mt.co.kr",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "[人터뷰+] “네덜란드의 생존법... 韓이 가야할 길 보여줘”",
+   "link": "https://www.sedaily.com/article/20125711?ref=naver",
+   "t": "2026-12-13T08:00:00+09:00",
+   "by": "sedaily.com",
+   "tags": [
+    "경제 이슈"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "갑질 논란 이해욱 DL 회장…국세청이 겨눴던 칼끝은 왜 무뎌졌나",
+   "link": "https://weekly.chosun.com/news/articleView.html?idxno=60651",
+   "t": "2026-12-13T08:00:00+09:00",
+   "by": "weekly.chosun.com",
+   "tags": [
+    "경제 이슈"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "비트코인 시세·리플 반등에도 거래대금 급감…상승세 지속될까",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299748",
+   "t": "2026-12-13T07:56:00+09:00",
+   "by": "topstarnews.net",
+   "tags": [
+    "금리·물가"
+   ],
+   "end": null
+  },
+  {
+   "title": "미국증시 주간 전망, 엔비디아 320억달러 약정…마이크론 실적 촉각",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299747",
+   "t": "2026-12-13T07:54:00+09:00",
+   "by": "topstarnews.net",
+   "tags": [
+    "금리·물가"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "\"부모님께 당장 알려드려야겠다\"…임플란트 건강보험부터 치매 무료검진...",
+   "link": "https://view.asiae.co.kr/article/2026121110220237706",
+   "t": "2026-12-13T07:53:00+09:00",
+   "by": "view.asiae.co.kr",
+   "tags": [
+    "월급·생활경제",
+    "지원금·복지"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "\"통장에 25만원 있다더니\"…도경완, 이번엔 400만원대 명품시계 자랑 '눈...",
+   "link": "https://www.mydaily.co.kr/page/view/2026121307484879415",
+   "t": "2026-12-13T07:49:00+09:00",
+   "by": "mydaily.co.kr",
+   "tags": [
+    "경제 이슈",
+    "월급·생활경제"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "베트남 전교 1등 여고생의 부산행…인싸 직장인이 됐다 [유학생 36만, 그...",
+   "link": "https://biz.heraldcorp.com/article/10967298?ref=naver",
+   "t": "2026-12-13T07:46:00+09:00",
+   "by": "biz.heraldcorp.com",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "[ASH 2026] 재발 DLBCL, '케모프리'로 완전반응률 60%…고령서도 효과",
+   "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045417",
+   "t": "2026-12-13T07:46:00+09:00",
+   "by": "docdocdoc.co.kr",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "\"주식으로 6개월치 월급 잃었다면 병원 가라\"…3억 날린 정신과 의사의...",
+   "link": "https://www.mt.co.kr/society/2026/12/13/2026121307330934043",
+   "t": "2026-12-13T07:45:00+09:00",
+   "by": "mt.co.kr",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "비트코인(BTC) ETF 2억 달러 털렸는데 값은 올랐다",
+   "link": "http://coinreaders.com/278296",
+   "t": "2026-12-13T07:44:00+09:00",
+   "by": "coinreaders.com",
+   "tags": [
+    "금리·물가"
+   ],
+   "end": null
+  },
+  {
+   "title": "내년 최저임금 월 223만원…국민연금 더 내고 월세 공제는 늘어난다",
+   "link": "https://biz.heraldcorp.com/article/10967645?ref=naver",
+   "t": "2026-12-13T07:41:00+09:00",
+   "by": "biz.heraldcorp.com",
+   "tags": [
+    "세금·연금",
+    "월급·생활경제"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "'니코틴 파우치' 왜 면세점에서만 팔까…국내 판매 막는 세금",
+   "link": "https://www.news1.kr/industry/distribution/6381500",
+   "t": "2026-12-13T07:40:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "세금·연금"
+   ],
+   "end": null
+  },
+  {
+   "title": "외국인 올해 내내 주식 팔아치웠다…증권자금 10개월째 순유출",
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092685",
+   "t": "2026-12-13T07:30:00+09:00",
+   "by": "jnilbo.com",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "개미들 속 타는 연말 증시…반등 신호 켜졌다",
+   "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612130001&t=NN",
+   "t": "2026-12-13T07:28:00+09:00",
+   "by": "wowtv.co.kr",
+   "tags": [
+    "금리·물가",
+    "주식·환율"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "SK하이닉스 ‘20조 매수’ 끝난다…글로벌 IB도 韓 반도체 ‘신중론’",
+   "link": "https://www.metroseoul.co.kr/article/20261210500812",
+   "t": "2026-12-13T07:28:00+09:00",
+   "by": "metroseoul.co.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "\"퇴직 연금 수익률보다 노후소득 달성확률 관리해야\"",
+   "link": "http://www.fins.co.kr/news/articleView.html?idxno=110926",
+   "t": "2026-12-13T07:28:00+09:00",
+   "by": "fins.co.kr",
+   "tags": [
+    "세금·연금",
+    "월급·생활경제"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "보험연 \"퇴직연금, 평생 받을 수 있는 구조로 바꿔야\"",
+   "link": "http://www.fins.co.kr/news/articleView.html?idxno=110924",
+   "t": "2026-12-13T07:26:00+09:00",
+   "by": "fins.co.kr",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "\"하지 말걸, 답 없다\"…전 재산 주식에 넣은 장현승 근황",
+   "link": "https://www.hankyung.com/article/2026121360797",
+   "t": "2026-12-13T07:23:00+09:00",
+   "by": "hankyung.com",
+   "tags": [
+    "월급·생활경제",
+    "주식·환율"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "'방한객 3000만' 2년 앞당긴다고?… 포화상태 KTX, 오버투어리즘 해법 뭘...",
+   "link": "https://www.economytalk.kr/news/articleView.html?idxno=425842",
+   "t": "2026-12-13T07:20:00+09:00",
+   "by": "economytalk.kr",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "[인사이트 뉴스] 3만달러 경고에도 비트코인 줍는 개미들…스트래티지...",
+   "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9508",
+   "t": "2026-12-13T07:20:00+09:00",
+   "by": "moneystorm.kr",
+   "tags": [
+    "경제 이슈"
+   ],
+   "end": null
+  },
+  {
+   "title": "기아 호주 판매 5% 감소에 출고가 인하 대신 금융 지원 승부수",
+   "link": "https://www.g-enews.com/view.php?ud=202612130709452002bd56fbc3c_1",
+   "t": "2026-12-13T07:16:00+09:00",
+   "by": "g-enews.com",
+   "tags": [
+    "지원금·복지"
+   ],
+   "end": "2027-01-14"
+  },
+  {
+   "title": "삼성전자, 살 사람이 없다…‘수급 공백’ 풀 열쇠는 1월 말",
+   "link": "https://www.chosun.com/economy/economy_general/2026/12/13/HADPMZ3XAVDWREQS5OE4JJQHDA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "t": "2026-12-13T07:16:00+09:00",
+   "by": "chosun.com",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "낮에도 美주식 사고 토요일엔 배당금 받고…서학개미 모시기 '분주'",
+   "link": "https://www.newsway.co.kr/news/view?ud=2026121114324651003",
+   "t": "2026-12-13T07:16:00+09:00",
+   "by": "newsway.co.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "24개월 최고 연 7.00%…케이뱅크 '마이키즈 적금' [이주의 은행 적금금리...",
+   "link": "https://www.fntimes.com/html/view.php?ud=2026121110455375751b5a221379_18",
+   "t": "2026-12-13T07:16:00+09:00",
+   "by": "fntimes.com",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "한국 재산 관련 세금 비중 OECD 1위…부동산 보유세 12위",
+   "link": "https://biz.sbs.co.kr/article_hub/20000352392?division=NAVER",
+   "t": "2026-12-13T07:15:00+09:00",
+   "by": "biz.sbs.co.kr",
+   "tags": [
+    "세금·연금",
+    "주식·환율"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "\"일본은 신입 채용 선호\"…취업난에 눈돌리는 한국 청년들",
+   "link": "https://www.yna.co.kr/view/AKR20261212046600004?input=1195m",
+   "t": "2026-12-13T07:15:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "[서학개미 레이더] 코인베이스(COIN) 2.32% 내린 98.26달러…나스닥 1.60%...",
+   "link": "http://coinreaders.com/278295",
+   "t": "2026-12-13T07:14:00+09:00",
+   "by": "coinreaders.com",
+   "tags": [
+    "금리·물가"
+   ],
+   "end": null
+  },
+  {
+   "title": "해킹 공포에 보안주 ‘불기둥’…한 달 새 40% 급등",
+   "link": "https://www.metroseoul.co.kr/article/20261211500291",
+   "t": "2026-12-13T07:12:00+09:00",
+   "by": "metroseoul.co.kr",
+   "tags": [
+    "경제 이슈"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "[AI 카드뉴스] 증시 책갈피 | AI 돈줄 경고에 코스피 5% 급락",
+   "link": "https://www.metroseoul.co.kr/article/20261212500001",
+   "t": "2026-12-13T07:10:00+09:00",
+   "by": "metroseoul.co.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "조작기소특검 '자금추적 전문가' 영입…'대북송금' 수사 겨냥",
+   "link": "https://www.gokorea.kr/news/articleView.html?idxno=889058",
+   "t": "2026-12-13T07:10:00+09:00",
+   "by": "gokorea.kr",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null
+  },
+  {
+   "title": "12개월 최고 연 7.00%…경남은행 '오면우대! 하면우대! 정기적금' [이주...",
+   "link": "https://www.fntimes.com/html/view.php?ud=2026121110441561281b5a221379_18",
+   "t": "2026-12-13T07:10:00+09:00",
+   "by": "fntimes.com",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
    "title": "[연금술사]내년 국민연금 보험료율 사상 첫 10%…노후연금 얼마나 늘까",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01128326645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "t": "2026-12-13T07:08:00+09:00",
+   "by": "edaily.co.kr",
+   "tags": [
+    "금리·물가",
+    "세금·연금",
+    "월급·생활경제"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "\"월 7700원 더 내면 월 7만원 더 받는다\"…국민연금 내년 첫 10%[연금술사...",
    "link": "https://www.edaily.co.kr/News/Read?newsId=01128326645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
    "t": "2026-12-13T07:08:00+09:00",
    "by": "edaily.co.kr",
@@ -47,7 +689,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "\"세제개편안으로 수도권 임차 가구 부담 연 최대 3천130억 증가\"",
@@ -57,7 +700,8 @@
    "tags": [
     "부동산"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "“내 집 마련해 30년간 살았을 뿐인데…” 재초환 첫 부과에 강남권 긴...",
@@ -67,7 +711,8 @@
    "tags": [
     "부동산"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "한국 국민 부담률 OECD 하위권…고령화 재원 확충 과제",
@@ -77,7 +722,8 @@
    "tags": [
     "세금·연금"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "\"고위험 림프종, CIK 세포치료로 재발 위험 낮춰\"[일문일답]",
@@ -87,7 +733,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[재림교 투자 손실] 교단 자금 70억, 운용사 인수에 쓰였나",
@@ -121,7 +768,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[글로벌 경제지표] 트럼프·시진핑, G20서 또 만나…오라클·마이크론 실...",
@@ -143,7 +791,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "조석구 교수 \"턱 높은 조혈모세포이식 개선시급\"[인터뷰]",
@@ -153,7 +802,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "올해 건설사 폐업 5000곳 육박…20년 만에 최악의 한파",
@@ -175,7 +825,8 @@
    "tags": [
     "부동산"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[주간금융이슈] 美 이어 유럽·영국·일본도 금리 인상 전망…한은 고민...",
@@ -210,7 +861,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "美물가·마이크론 실적 확인… 코스피 낙폭 과대 매력 부각[주간증시전망...",
@@ -255,7 +907,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "\"수수료 면제는 기본\"…트래블카드, 외화통장 묶어 잡는다",
@@ -265,7 +918,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "Vol. 21 12월, 주식을 선물합니다 : 슈퍼리치들의 연말 기부 [THE RARE]",
@@ -286,7 +940,8 @@
    "tags": [
     "세금·연금"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "신한은 '광주', 하나는 '청주'…4대 금융 인사에 드러난 지역 고교 인맥",
@@ -296,7 +951,8 @@
    "tags": [
     "세금·연금"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "합의금·용역비로 받으면 양도세 피한다?… 국세청 84명 세무조사로 본...",
@@ -318,7 +974,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[하늘길] 12월 3주, 크리스'마스'엔 다카'마쓰'로…에어서울 외 2가지 항...",
@@ -328,7 +985,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "고흥군, 관광순환버스 19~20일 시범 운행…내년부터 주말 정기 운영",
@@ -338,7 +996,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "'전북 신임 감독' 벤투, 연봉 36억?…한국 축구 사령탑 연봉 역사는",
@@ -348,7 +1007,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "(이번주 법조 일정) 12월 14일~12월 18일",
@@ -369,7 +1029,8 @@
    "tags": [
     "경제 이슈"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "어느 대학은 A+, 어느 대학은 B+…재수강 성적 상한 '형평성 논쟁' [ 이슈 ...",
@@ -379,7 +1040,8 @@
    "tags": [
     "경제 이슈"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "'자금추적 전문가' 영입 조작기소특검…'대북송금' 뿌리 흔드나",
@@ -389,7 +1051,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "경남교육청 2027년 예산안 52억원 삭감…아이톡톡·민간위탁·학교 지원...",
@@ -399,7 +1062,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "가계대출 금리 5% 돌파에도 빚은 매달 5조씩↑…벼랑 끝 30대·자영업자",
@@ -421,7 +1085,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "트럼프 리조트 G20 정상회담…美中 무역 휴전 연장 주목",
@@ -431,7 +1096,8 @@
    "tags": [
     "경제 이슈"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "美 '두 번 더 인상' 예고에도 엇갈린 월가…'호미' 든 한은도 내년 금리...",
@@ -454,7 +1120,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "웃은 사람은 9%, 한 번쯤 운 사람은 85%…돈 걱정에 아쉬웠던 한 해",
@@ -476,7 +1143,8 @@
    "tags": [
     "세금·연금"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "알트리아, 임페리얼 브랜즈 인수 만지작…JT는 ‘자산 분할’ 저울질",
@@ -486,7 +1154,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "수익률 3배 차이…내 퇴직연금도 국민연금 에 맡길 수 있을까",
@@ -509,7 +1178,8 @@
    "tags": [
     "부동산"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "\"문의도 끊겨\" 91주만에 하락 전환 분당... 반도체 머니· 전세 상승 변수",
@@ -531,7 +1201,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "“이번 역은 OO은행역 입니다”…‘출근길 광고판’ 금융권 역명병기 살...",
@@ -541,7 +1212,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "비트코인 폭락에 저가매수?…'대량보유' 스트래티지 등에 자금유입",
@@ -551,7 +1223,8 @@
    "tags": [
     "경제 이슈"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "조정 장세속 소외업종 '반짝'…K팝·바이오·2차전지 ETF 반등",
@@ -561,7 +1234,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "삼성전자·SK하이닉스 시총 비중 7개월 만에 최저",
@@ -595,7 +1269,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[이주의 상장ETF] 코스피 ·커버드콜·회사채·AI광통신",
@@ -605,7 +1280,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "병원 옮겨도 MRI 이력 확인…24일부터 공유",
@@ -615,7 +1291,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "“자율차 사고영상 봄? 와 충격”…사람들이 통계를 안믿는 이유 [Book]",
@@ -649,7 +1326,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "ETF 최근 주춤했지만…개인, 14개월간 '최단기간 100조' 순매수",
@@ -659,7 +1337,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "5000선 턱걸이 코스피…美 반도체 반등에 되살아날까",
@@ -1380,7 +2059,8 @@
    "tags": [
     "경제 이슈"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[르포]원자로는 멈췄지만 주제어실은 24시간 가동…한빛원전의 기다림",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:10:40.763854+09:00",
+ "updated": "2026-12-12T20:10:53.388131+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
@@ -58,7 +58,7 @@
   },
   {
    "name": "부동산 호재",
-   "count": 19,
+   "count": 18,
    "pinned": true,
    "items": [
     {
@@ -154,7 +154,7 @@
      "by": "doctorsnews.co.kr"
     },
     {
-     "title": "[단독] ‘여대생 청부살인범에 허위진단서’ 밀린 억대 연봉 돌려 받는...",
+     "title": "[단독] ‘여대생 청부살인범 감옥서 뺀 허위진단서’ 밀린 억대 연봉 돌...",
      "link": "https://biz.heraldcorp.com/article/10967549?ref=naver",
      "t": "2026-12-12T17:45:00+09:00",
      "by": "biz.heraldcorp.com"
@@ -199,7 +199,7 @@
   },
   {
    "name": "반도체",
-   "count": 27,
+   "count": 26,
    "items": [
     {
      "title": "전쟁 리스크 완화에 반도체 '활짝'…전문가가 짚은 미국 증권시장 현황",
@@ -235,8 +235,14 @@
   },
   {
    "name": "트럼프",
-   "count": 15,
+   "count": 16,
    "items": [
+    {
+     "title": "트럼프의 금리 인하 압박에도…연준 이사는 '삭제 버튼'",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612120037&t=NN",
+     "t": "2026-12-12T19:22:00+09:00",
+     "by": "wowtv.co.kr"
+    },
     {
      "title": "美 연준 월러 이사 \"트럼프 ' 금리 인하' 이메일 읽고 바로 삭제\"",
      "link": "https://news.tf.co.kr/read/world/2400308.htm",
@@ -260,12 +266,42 @@
      "link": "https://zdnet.co.kr/view/?no=20261212155554",
      "t": "2026-12-12T15:56:00+09:00",
      "by": "zdnet.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "금리",
+   "count": 15,
+   "items": [
+    {
+     "title": "트럼프의 금리 인하 압박에도…연준 이사는 '삭제 버튼'",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612120037&t=NN",
+     "t": "2026-12-12T19:22:00+09:00",
+     "by": "wowtv.co.kr"
     },
     {
-     "title": "AI해킹에 비상사태 선포…트럼프 \"보안 점검\"",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261212150001cPH",
-     "t": "2026-12-12T15:00:00+09:00",
-     "by": "yonhapnewstv.co.kr"
+     "title": "美 연준 월러 이사 \"트럼프 ' 금리 인하' 이메일 읽고 바로 삭제\"",
+     "link": "https://news.tf.co.kr/read/world/2400308.htm",
+     "t": "2026-12-12T17:58:00+09:00",
+     "by": "tf.co.kr"
+    },
+    {
+     "title": "트럼프, \" 금리 내려라\" 메일 보냈지만…미 연준 이사 \"읽자마자 지웠다...",
+     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5236018",
+     "t": "2026-12-12T16:05:00+09:00",
+     "by": "mbn.mk.co.kr"
+    },
+    {
+     "title": "슈카 \"2027년 생각보다 안 어려울 수도\"… 금리 인상에도 긍정 전망",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906282",
+     "t": "2026-12-12T14:49:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "미국은 금리 올리는데 스위스는 0%…작은 나라가 '금융강국'이 된 비결",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293584&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "t": "2026-12-12T14:01:00+09:00",
+     "by": "ohmynews.com"
     }
    ]
   },
@@ -306,45 +342,15 @@
    ]
   },
   {
-   "name": "금리",
-   "count": 14,
-   "items": [
-    {
-     "title": "美 연준 월러 이사 \"트럼프 ' 금리 인하' 이메일 읽고 바로 삭제\"",
-     "link": "https://news.tf.co.kr/read/world/2400308.htm",
-     "t": "2026-12-12T17:58:00+09:00",
-     "by": "tf.co.kr"
-    },
-    {
-     "title": "트럼프, \" 금리 내려라\" 메일 보냈지만…미 연준 이사 \"읽자마자 지웠다...",
-     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5236018",
-     "t": "2026-12-12T16:05:00+09:00",
-     "by": "mbn.mk.co.kr"
-    },
-    {
-     "title": "슈카 \"2027년 생각보다 안 어려울 수도\"… 금리 인상에도 긍정 전망",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906282",
-     "t": "2026-12-12T14:49:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "미국은 금리 올리는데 스위스는 0%…작은 나라가 '금융강국'이 된 비결",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293584&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "t": "2026-12-12T14:01:00+09:00",
-     "by": "ohmynews.com"
-    },
-    {
-     "title": "최태원 금리 인상 질문에 신현송 \"선제 대응으로 정책 여력 확보\"",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198586",
-     "t": "2026-12-12T13:44:00+09:00",
-     "by": "weekly.hankooki.com"
-    }
-   ]
-  },
-  {
    "name": "인하",
-   "count": 12,
+   "count": 13,
    "items": [
+    {
+     "title": "트럼프의 금리 인하 압박에도…연준 이사는 '삭제 버튼'",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612120037&t=NN",
+     "t": "2026-12-12T19:22:00+09:00",
+     "by": "wowtv.co.kr"
+    },
     {
      "title": "美 연준 월러 이사 \"트럼프 ' 금리 인하' 이메일 읽고 바로 삭제\"",
      "link": "https://news.tf.co.kr/read/world/2400308.htm",
@@ -368,47 +374,41 @@
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2030226",
      "t": "2026-12-12T12:54:00+09:00",
      "by": "m-i.kr"
-    },
-    {
-     "title": "美 연준 월러 이사 \"트럼프 금리 인하 촉구 이메일, 읽고 삭제했다\"",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906347",
-     "t": "2026-12-12T12:49:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
   {
-   "name": "비트코인",
-   "count": 10,
+   "name": "연준",
+   "count": 12,
    "items": [
     {
-     "title": "양자컴·AI·긴축 '삼중고'…비트코인 반등 안갯속",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261212183807isf",
-     "t": "2026-12-12T18:39:00+09:00",
-     "by": "yonhapnewstv.co.kr"
+     "title": "[2027 글로벌 시장] 달러와 금, 유가 향방은…연준과 이란이 답하라",
+     "link": "https://www.newspim.com/news/view/20261211000520",
+     "t": "2026-12-12T20:03:00+09:00",
+     "by": "newspim.com"
     },
     {
-     "title": "12월 12일 저녁 팟캐스트 미 ETF 1.97억달러 순유출 속 비트코인 점유율...",
-     "link": "https://www.tokenpost.kr/news/insights/453890",
-     "t": "2026-12-12T16:42:00+09:00",
-     "by": "tokenpost.kr"
+     "title": "트럼프의 금리 인하 압박에도…연준 이사는 '삭제 버튼'",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612120037&t=NN",
+     "t": "2026-12-12T19:22:00+09:00",
+     "by": "wowtv.co.kr"
+    },
+    {
+     "title": "[ 금리 ·물가 예측] 월러 ‘1월 인상’ 지지 속 연준 3연속 인상 39%, 14%p ...",
+     "link": "http://coinreaders.com/278249",
+     "t": "2026-12-12T19:14:00+09:00",
+     "by": "coinreaders.com"
+    },
+    {
+     "title": "美 연준 월러 이사 \"트럼프 ' 금리 인하' 이메일 읽고 바로 삭제\"",
+     "link": "https://news.tf.co.kr/read/world/2400308.htm",
+     "t": "2026-12-12T17:58:00+09:00",
+     "by": "tf.co.kr"
     },
     {
      "title": "비트코인 '공포의 늪'에 빠졌다…연준 긴축에 양자컴퓨터 위협까지, 바...",
      "link": "http://coinreaders.com/278236",
      "t": "2026-12-12T16:32:00+09:00",
-     "by": "coinreaders.com"
-    },
-    {
-     "title": "흔들리는 가상자산, 비트코인 하락 배경 5대 요인 분석",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42214",
-     "t": "2026-12-12T15:40:00+09:00",
-     "by": "globale.co.kr"
-    },
-    {
-     "title": "비트코인(BTC) 62% 털렸다…2018년 판박이일까",
-     "link": "http://coinreaders.com/278219",
-     "t": "2026-12-12T15:14:00+09:00",
      "by": "coinreaders.com"
     }
    ]

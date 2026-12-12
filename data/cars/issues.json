@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T19:10:40.763854+09:00",
+ "updated": "2026-12-12T20:10:53.388131+09:00",
  "car": [
   {
    "name": "현대차그룹",
-   "count": 60,
+   "count": 59,
    "items": [
     {
      "title": "현대차그룹, 미래차 전환 정조준…8.5조 '상생 드라이브'",
@@ -39,8 +39,14 @@
   },
   {
    "name": "중국산 부품",
-   "count": 26,
+   "count": 27,
    "items": [
+    {
+     "title": "미 무역대표, \"한국이 중국산 부품 세탁…해 끼쳐\"",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546917",
+     "t": "2026-12-12T19:56:00+09:00",
+     "by": "obsnews.co.kr"
+    },
     {
      "title": "美무역대표 \"한국, 중국산 부품 세탁…美에 피해\"",
      "link": "http://www.yonhapnewstv.co.kr/news/MYH20261212152940Ssq",
@@ -64,18 +70,12 @@
      "link": "https://biz.sbs.co.kr/article_hub/20000352345?division=NAVER",
      "t": "2026-12-12T08:09:00+09:00",
      "by": "biz.sbs.co.kr"
-    },
-    {
-     "title": "[밤사이 세계는] \"한국이 중국산 부품 세탁…미국에 해 끼쳐\" 外",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306473",
-     "t": "2026-12-12T08:04:00+09:00",
-     "by": "financialpost.co.kr"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 27,
+   "count": 26,
    "items": [
     {
      "title": "교통안전공단, 전기차 배터리 화재 감지·경고·조기 진압 절차 시연",
@@ -221,8 +221,20 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 20,
+   "count": 22,
    "items": [
+    {
+     "title": "오토바이 타고 등장한 북부대공…이규형, '95 서울가요제' 첫 무대 찢었...",
+     "link": "http://www.tvdaily.co.kr/read.php3?aid=17970715191813300002",
+     "t": "2026-12-12T19:35:00+09:00",
+     "by": "tvdaily.co.kr"
+    },
+    {
+     "title": "이규형, 오토바이 타고 가요제 첫 등장..충격 퍼포먼스에 김희선 '입틀...",
+     "link": "http://www.osen.co.kr/article/G1112922687",
+     "t": "2026-12-12T19:28:00+09:00",
+     "by": "osen.co.kr"
+    },
     {
      "title": "조국, 배달 오토바이 막은 청담동 아파트 직격 \"정말 안전 때문인가\"",
      "link": "https://weekly.chosun.com/news/articleView.html?idxno=60686",
@@ -240,18 +252,6 @@
      "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564129",
      "t": "2026-12-12T10:02:00+09:00",
      "by": "ichannela.com"
-    },
-    {
-     "title": "울릉도서 오토바이 단독사고 70대 중상…소방헬기로 포항 긴급 이송",
-     "link": "https://news.tf.co.kr/read/national/2400272.htm",
-     "t": "2026-12-12T09:51:00+09:00",
-     "by": "tf.co.kr"
-    },
-    {
-     "title": "울릉도서 오토바이 단독사고 70대 남성 중상, 소방헬기 이송",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906233",
-     "t": "2026-12-12T08:37:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },

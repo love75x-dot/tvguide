@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-12T19:10:40.763854+09:00",
+ "updated": "2026-12-12T20:10:53.388131+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 172,
+   "count": 168,
    "angles": [
     "주의",
     "방법",
     "추천"
    ],
    "items": [
+    {
+     "title": "영천시 서부동 삼소담봉사단, 김장 250포기 취약계층 60세대 전달",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780115",
+     "t": "2026-12-12T19:16:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "김장 나눔에서 경제적 자립으로…장애인 AI·스마트팜 일자리 추진",
      "link": "https://www.newswhoplus.com/news/articleView.html?idxno=76870",
@@ -34,12 +40,6 @@
      "link": "https://www.yna.co.kr/view/PYH20261212038100371?input=1196m",
      "t": "2026-12-12T14:23:00+09:00",
      "by": "yna.co.kr"
-    },
-    {
-     "title": "포항 용흥동 새마을단체, 어려운 이웃 위해 김장 담가",
-     "link": "https://www.kbsm.net/news/view.php?idx=545591",
-     "t": "2026-12-12T14:16:00+09:00",
-     "by": "kbsm.net"
     }
    ]
   },
@@ -127,9 +127,15 @@
   {
    "name": "가습기",
    "kind": "계절 살림",
-   "count": 12,
+   "count": 13,
    "angles": [],
    "items": [
+    {
+     "title": "\" 가습기 살균제 희생자는 있는데, 책임자는 없다\"",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293720&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "t": "2026-12-12T20:02:00+09:00",
+     "by": "ohmynews.com"
+    },
     {
      "title": "1년 만에 꺼낸 가습기, 속엔 곰팡이 ·세균 배양소?…물부터 채우지 마세...",
      "link": "https://www.khan.co.kr/article/202612120800011",
@@ -153,12 +159,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631142",
      "t": "2026-12-11T17:44:00+09:00",
      "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "' 가습기 살균제' SK케미칼·애경 전 대표 무죄…\"인과관계 입증 부족\"",
-     "link": "https://www.nocutnews.co.kr/news/6620667?utm_source=naver&utm_medium=article&utm_campaign=20261211172027",
-     "t": "2026-12-11T17:21:00+09:00",
-     "by": "nocutnews.co.kr"
     }
    ]
   },
@@ -441,34 +441,6 @@
    ]
   },
   {
-   "name": "절약",
-   "kind": "생활비·절약",
-   "count": 3,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "\"알뜰 재테크족 잡아라\"… 年 4% 예금· 절약 하면 8% 적금 눈길",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003155",
-     "t": "2026-12-12T06:30:00+09:00",
-     "by": "it.chosun.com"
-    },
-    {
-     "title": "영남대 학생들, 동계 에너지 절약 캠페인 앞장…일상 속 실천으로 대학...",
-     "link": "https://www.etnews.com/20261211000046",
-     "t": "2026-12-11T09:35:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "경기 우수 아파트 '에너지 절약' 실천 활약",
-     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1339033",
-     "t": "2026-12-09T19:40:00+09:00",
-     "by": "incheonilbo.com"
-    }
-   ]
-  },
-  {
    "name": "조명",
    "kind": "인테리어·가구",
    "count": 3,
@@ -559,6 +531,28 @@
      "link": "https://www.newsis.com/view/NISX20261210_0003904509",
      "t": "2026-12-11T06:17:00+09:00",
      "by": "newsis.com"
+    }
+   ]
+  },
+  {
+   "name": "절약",
+   "kind": "생활비·절약",
+   "count": 2,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "\"알뜰 재테크족 잡아라\"… 年 4% 예금· 절약 하면 8% 적금 눈길",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003155",
+     "t": "2026-12-12T06:30:00+09:00",
+     "by": "it.chosun.com"
+    },
+    {
+     "title": "영남대 학생들, 동계 에너지 절약 캠페인 앞장…일상 속 실천으로 대학...",
+     "link": "https://www.etnews.com/20261211000046",
+     "t": "2026-12-11T09:35:00+09:00",
+     "by": "etnews.com"
     }
    ]
   },

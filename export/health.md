@@ -1,8 +1,8 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-12 19:10 (한국 시간)
+갱신: 2026-12-12 20:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 60건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
-- **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
+- **혈당** (질환·증상, 기사 22건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **단백질** (영양제, 기사 16건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **치매** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 부작용
@@ -14,10 +14,13 @@
 - **당뇨** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
 - **염증** (질환·증상, 기사 5건)
 - **우유** (식품·제철, 기사 5건) · 많이 다룬 방향: 먹는 법, 효능
+- **탈모** (질환·증상, 기사 4건)
 - **대장암** (질환·증상, 기사 3건)
-- **변비** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 효능
 
 ## 최근 24시간 건강 소식
+- 6개월간 빠지던 원형 탈모, ‘이 음식’ 끊었더니 1년 만에 풍성해져 (kormedi.com) https://kormedi.com/?p=2922922
+- "생굴은 초장 찍어 먹으면 괜찮다는 아빠...당장 말리세요" (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182698
+- 청주자생한방병원, 겨울철 지역 어르신 건강 살피는 의료봉사 진행...한... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216285
 - 뇌 소혈관질환, 혈압· 혈당 함께 관리 하세요 [김태정의 진료실은 오늘도... (segye.com) https://www.segye.com/newsView/20261208520021?OutUrl=naver
 - “간에 좋다”는 영양제 먹었는데, 간수치 되레 상승… 뭐가 문제였나? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102400.html
 - 운동 안해도 된다? 하루 2분만 '이것'하면 치매 위험 28% '뚝' [매일비타... (imaeil.com) https://www.imaeil.com/page/view/2026121112503694207
@@ -45,6 +48,3 @@
 - 셀레늄 함유 단백질, 대식세포가 죽은 세포 치워 장 염증 가라앉히도록... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631210
 - 치매 위험 요인 1위는 '청력 저하'…이어폰 즐겨 쓴다면 주의해야 (newsis.com) https://www.newsis.com/view/NISX20261212_0003906411
 - 울진군, 농기계 안전수칙·재해 예방 법 교육…현장 대응력 강화 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780010
-- 'GTA 6' 속 근육은 보이고 부작용은 보이지 않는다…스테로이드 묘사가... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631209
-- “하루 2분만 계단 올라라!”…치매 위험 30% 낮아, 5분이면 50% 감소 (kormedi.com) https://kormedi.com/?p=2922239
-- 안전벨트·우비 등 비유적 표현, 예방 접종에 대한 이해와 의사소통에 도... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631200

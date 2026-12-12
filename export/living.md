@@ -1,10 +1,10 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-12 19:10 (한국 시간)
+갱신: 2026-12-12 20:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 172건) · 많이 다룬 방향: 주의, 방법, 추천
+- **김장** (계절 살림, 기사 168건) · 많이 다룬 방향: 주의, 방법, 추천
 - **난방** (계절 살림, 기사 42건) · 많이 다룬 방향: 추천, 주의, 방법, 절약
 - **곰팡이** (청소·세탁, 기사 15건)
-- **가습기** (계절 살림, 기사 12건)
+- **가습기** (계절 살림, 기사 13건)
 - **전기요금** (생활비·절약, 기사 6건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 5건)
 - **동파** (계절 살림, 기사 5건)
@@ -13,9 +13,9 @@
 - **수납** (정리·수납, 기사 4건)
 - **결로** (청소·세탁, 기사 3건)
 - **보일러** (계절 살림, 기사 3건)
-- **절약** (생활비·절약, 기사 3건) · 많이 다룬 방향: 절약
 - **조명** (인테리어·가구, 기사 3건)
 - **할인** (생활비·절약, 기사 3건) · 많이 다룬 방향: 절약
+- **단열** (계절 살림, 기사 2건)
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **꽃배달** (여가·생활편의) 클릭 ▲62% · 블로그 후기 340208
@@ -33,6 +33,8 @@
 - 할인행사: 블프, 코세페, 십일절
 
 ## 최근 리빙 소식
+- " 가습기 살균제 희생자는 있는데, 책임자는 없다" (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293720&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+- 영천시 서부동 삼소담봉사단, 김장 250포기 취약계층 60세대 전달 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780115
 - [위키 꿀팁 ] '페트병' 바닥을 잘라 구멍을 내 보세요…비누가 물에 불지... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182699
 - 한파에 수도꼭지 틀어둘 때 '이 양'이 정답…모르면 계량기 터집니다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182206
 - [기경학회 기후&에너지 칼럼(끝)] 전환의 성패, 검증 체계가 가른다 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261212173826
@@ -51,5 +53,3 @@
 - 포항 용흥동 새마을단체, 어려운 이웃 위해 김장 담가 (kbsm.net) https://www.kbsm.net/news/view.php?idx=545591
 - 청리움 김장 행사, 김치에 담은 온정 (yna.co.kr) https://www.yna.co.kr/view/PYH20261212038000371?input=1196m
 - 도드람 자회사, 전국 3개 권역 연탄 배달과 이천 김장 봉사로 온정 나눔 (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=105721
-- 우주항공청·사천시·KAI, '사랑의 김장 나눔' (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/12/2026121290033.html
-- [위키꿀팁] 동지 팥죽 '새알심' 반죽 비율, 찹쌀가루 1컵에 물 2~4큰술 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182649

@@ -1,10 +1,10 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-13 04:10 (한국 시간)
+갱신: 2026-12-13 05:10 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 159건) · 많이 다룬 방향: 방법, 추천
-- **난방** (계절 살림, 기사 42건) · 많이 다룬 방향: 추천, 주의, 방법, 절약
+- **난방** (계절 살림, 기사 41건) · 많이 다룬 방향: 주의, 추천, 방법, 절약
 - **가습기** (계절 살림, 기사 13건)
-- **곰팡이** (청소·세탁, 기사 12건)
+- **곰팡이** (청소·세탁, 기사 11건)
 - **동파** (계절 살림, 기사 5건)
 - **전기요금** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약
 - **트리** (인테리어·가구, 기사 5건) · 많이 다룬 방향: 추천
@@ -33,6 +33,8 @@
 - 할인행사: 블프, 코세페, 십일절
 
 ## 최근 리빙 소식
+- 강남푸드마켓 세제 기부 가능…중고의류는 제외 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=421224
+- 진흙 묻은 바짓단, 마른 뒤 털고 부분 세탁 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=421197
 - LADWP 온라인 요금 납부 다시 열린다…임시 포털 개설, 원래 포털은 아직... (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512447
 - 반짝이는 트리에 연말 감성 가득…전남광주 크리스마스 카페 5곳 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000092196
 - 대림하이퍼스가구, 취약계층에 '사랑의 김장 김치' 전달…따뜻한 겨울나... (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=406448
@@ -51,5 +53,3 @@
 - 영천시 서부동 삼소담봉사단, 김장 250포기 취약계층 60세대 전달 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780115
 - [위키 꿀팁 ] '페트병' 바닥을 잘라 구멍을 내 보세요…비누가 물에 불지... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182699
 - 한파에 수도꼭지 틀어둘 때 '이 양'이 정답…모르면 계량기 터집니다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182206
-- [기경학회 기후&에너지 칼럼(끝)] 전환의 성패, 검증 체계가 가른다 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261212173826
-- 크리스마스 트리인 줄 알았는데…홍현희, 이게 치마라고? (xportsnews.com) https://www.xportsnews.com/article/2228453

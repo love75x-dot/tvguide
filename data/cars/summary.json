@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:10:38.357833+09:00",
+ "updated": "2026-12-13T05:10:51.933836+09:00",
  "hot": [
   {
    "name": "렉스턴",
@@ -14,27 +14,17 @@
   },
   {
    "name": "G90",
-   "count": 15,
-   "prev": 0,
+   "count": 14,
+   "prev": 1,
    "rise": 287,
    "moto": false,
-   "why": [
-    "출시"
-   ]
+   "why": []
   },
   {
    "name": "싼타페",
    "count": 6,
    "prev": 21,
    "rise": -22,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "넥쏘",
-   "count": 4,
-   "prev": 7,
-   "rise": 66,
    "moto": false,
    "why": []
   },
@@ -47,6 +37,14 @@
    "why": [
     "출시"
    ]
+  },
+  {
+   "name": "넥쏘",
+   "count": 3,
+   "prev": 8,
+   "rise": 66,
+   "moto": false,
+   "why": []
   },
   {
    "name": "PV5",

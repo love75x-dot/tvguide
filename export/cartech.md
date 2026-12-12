@@ -1,7 +1,7 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-13 04:10 (한국 시간)
+갱신: 2026-12-13 05:10 (한국 시간)
 ## 지금 자동차 이슈
-1. **현대차그룹** (언론사 52곳)
+1. **현대차그룹** (언론사 51곳)
    - 현대차그룹, 미래차 전환 정조준…8.5조 '상생 드라이브' http://www.hansbiz.co.kr/news/articleView.html?idxno=893330
    - 현대차그룹, 2030년까지 8.5조원 투입… 협력사 미래차 전환 지원 https://it.chosun.com/news/articleView.html?idxno=3000000003226
    - 현대차그룹, 협력사 미래차·로봇 전환에 8.5조원 규모 상생협력…중기... https://www.venturesquare.net/1136629/
@@ -28,10 +28,10 @@
 
 ## 지금 화제인 차
 - **렉스턴** 기사 47건 · 출시, 리콜
-- **G90** 기사 15건 · 출시
+- **G90** 기사 14건
 - **싼타페** 기사 6건
-- **넥쏘** 기사 4건
 - **스타리아** 기사 3건 · 출시
+- **넥쏘** 기사 3건
 - **PV5** 기사 3건
 - **토레스** 기사 3건
 - **액티언** 기사 3건
@@ -70,16 +70,17 @@
    - 전 국민 무료 '모두의 AI ' 15일 출시 …李 대통령 "우리 모두의 아이, 함... https://www.wolyo.co.kr/news/articleView.html?idxno=322046
    - 티오리 ‘진트’ 팀, 글로벌 클라우드 보안 대회 3위…출전 종목 모두 ... https://www.venturesquare.net/1136740/
    - 이 대통령, '모두의 AI ’ 출시 .."우리 모두의 아이, 함께 키워가자” https://www.ikbc.co.kr/article/view/kbc202612120048
-5. **장녀 이원주** (언론사 10곳)
+5. **게임** (언론사 20곳)
+   - 베껴서 번 돈으로 원저작권 인수, 특허 소송 회피…중국 게임 의 '모방 공... https://it.chosun.com/news/articleView.html?idxno=3000000003084
+   - 카카오 게임 즈, '아키에이지 S' 공식 홈페이지 개설 https://www.webeconomy.co.kr/news/articleView.html?idxno=2407317
+   - 넥슨 '휙' 국내 시험 운영…메이플스토리 월드에서 AI 로 게임·웹툰 만든... https://www.jemin.com/news/articleView.html?idxno=851412
+6. **장녀 이원주** (언론사 10곳)
    - 이재용 삼성전자 회장 장녀 이원주, 구글서 사회 첫발 https://www.financialpost.co.kr/news/articleView.html?idxno=306503
    - 이재용 장녀 이원주, 삼성 아닌 구글 입사…오빠 이지호는 UAE 파병 자원 https://www.busan.com/view/busan/view.php?code=2026121215323571188
    - 이재용 장녀 이원주, 삼성 아닌 구글 입사…데이터 과학자로 첫발 https://www.thepowernews.co.kr/view.php?ud=202612121445297476de3f0aa1be_7
-6. **여권 정보** (언론사 10곳)
-   - 마크롱·해리 왕자까지…여권 정보 털렸다 https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564246
-   - 마크롱·해리 왕자·올트먼 여권 정보 노출 의혹...6개국 이민 시스템 보... https://www.m-economynews.com/news/article.html?no=74325
-   - 마크롱·해리 왕자·졸리 등…유명 인사 여권 정보 유출 의혹 http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5235958
 
 ## 최근 자동차·오토바이 소식
+- 수소 연료전지 버스 한일전…연 47% 성장 ‘블루오션’ 승자는 (joongang.co.kr) https://www.joongang.co.kr/article/25486998
 - 기아 셀토스 세계 36만 대 판매 질주 속 인도네시아 전체 실적 871대 그친... (g-enews.com) https://www.g-enews.com/view.php?ud=2026121222465930902bd56fbc3c_1
 - 테슬라 유럽 자율주행 도입 찬성 52%…먼저 도입한 국가서 낮아 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121221543126379a1f309431_1
 - 트럼프 행정부, 37조 원 수입 배터리 조사 착수… 한·중·일 관세 위기 (g-enews.com) https://www.g-enews.com/view.php?ud=202612121848117732bd56fbc3c_1
@@ -99,9 +100,10 @@
 - 中, 미국의 '중국산車 금지법' 추진에 GM 등 美 자동차 업체 면담 (newsis.com) https://www.newsis.com/view/NISX20261212_0003906521
 - 현대차·기아, 주차장 불길 감지하면 차가 스스로 피하는 무인 대피 특... (g-enews.com) https://www.g-enews.com/view.php?ud=2026121221021490882bd56fbc3c_1
 - 美, 배터리·ESS 232조 조사 공식화…K배터리 소재·부품 공급망까지 영... (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065618074615858
-- 마이크론, AI 메모리 시장 영토 확장…데이터센터 넘어 차세대 수요 공... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=851464
 
 ## 최근 IT 소식
+- 프린시펄 파이낸셜, “자산은 안전”이라지만 401(k) 접속 9일째 막혀 잔... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182753
+- 베껴서 번 돈으로 원저작권 인수, 특허 소송 회피…중국 게임 의 '모방 공... (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000003084
 - 오픈 AI , AI 기기 출시 내년으로 연기…中공급망관리 자회사 설립 (yna.co.kr) https://www.yna.co.kr/view/AKR20261213001600091?input=1195m
 - 2나노 칩 부담에도 샤오미 18 시작가 5,499위안…보조금 적용하면 4,999위... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182751
 - 삼성전자, 19조 원 냉각 베팅… 메모리 현금 인공지능 투자 (g-enews.com) https://www.g-enews.com/view.php?ud=202612121841541389fbbec65dfb_1
@@ -120,5 +122,3 @@
 - 영국도 잇단 사이버 공격 몸살…원자력청·항공사 피해 속출 (news1.kr) https://www.news1.kr/world/europe/6384866
 - 게이츠 ‘AI, 비트코인 암호 뚫을 수 있다’…증거는 없다 (coinreaders.com) http://coinreaders.com/278282
 - 아마존, 내년 모바일 AI 기기 시장 진출… AI 안경 내놓을까 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261212073632
-- 태성, 심텍 소캠 기판용 도금장비 첫 공급 (thelec.kr) https://www.thelec.kr/news/articleView.html?idxno=66736
-- [크립토리뷰] 아라코어, 루딕과 RWA·정산 인프라 협력(12월2주차) (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=110981

@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-13T04:10:38.357833+09:00",
+ "updated": "2026-12-13T05:10:51.933836+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
-   "count": 38,
+   "count": 37,
    "pinned": true,
    "items": [
     {
@@ -58,9 +58,15 @@
   },
   {
    "name": "부동산 호재",
-   "count": 21,
+   "count": 20,
    "pinned": true,
    "items": [
+    {
+     "title": "압구정 현대 10억·은마 8.8억 낮게 거래…강남 재건축 에 무슨 일이",
+     "link": "https://www.news1.kr/realestate/general/6384291",
+     "t": "2026-12-13T05:05:00+09:00",
+     "by": "news1.kr"
+    },
     {
      "title": "1기 신도시 재건축 양극화…분당 '맑음'·일산 '흐림'",
      "link": "https://www.theguru.co.kr/news/article.html?no=110849",
@@ -102,12 +108,6 @@
      "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93163",
      "t": "2026-12-12T18:18:00+09:00",
      "by": "woodkorea.co.kr"
-    },
-    {
-     "title": "동대문구, 전농13구역 도시정비형 재개발 사업'의 조합설립인가 10일 최종...",
-     "link": "https://www.cnbizm.com/news/articleView.html?idxno=324701",
-     "t": "2026-12-12T17:28:00+09:00",
-     "by": "cnbizm.com"
     }
    ]
   },
@@ -154,6 +154,12 @@
    "pinned": true,
    "items": [
     {
+     "title": "내년 국민연금 또 오른다… 월급 300만원 직장인, 매달 7500원↑",
+     "link": "https://www.segye.com/newsView/20261212503171?OutUrl=naver",
+     "t": "2026-12-13T05:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
      "title": "신유진 변호사 “전세금+ 생활비 +차, 부모님 도움 받아 보답하며 살아”...",
      "link": "https://www.newsen.com/news_view.php?uid=202612130003541710",
      "t": "2026-12-13T00:05:00+09:00",
@@ -194,12 +200,6 @@
      "link": "https://www.sedaily.com/article/20125906?ref=naver",
      "t": "2026-12-12T14:32:00+09:00",
      "by": "sedaily.com"
-    },
-    {
-     "title": "무료 교육에 생활비 月 50만원+α…1년 반 취준 끝 SK 합격한 비결은",
-     "link": "https://www.newsis.com/view/NISX20261211_0003905735",
-     "t": "2026-12-12T14:00:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
@@ -207,6 +207,12 @@
    "name": "반도체",
    "count": 18,
    "items": [
+    {
+     "title": "美 야간거래 첫주 53조원…반도체·레버리지 ETF 쏠림",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209706",
+     "t": "2026-12-13T05:04:00+09:00",
+     "by": "tfmedia.co.kr"
+    },
     {
      "title": "美 증시 야간거래 첫 주 53조원…반도체 3배 ETF SOXL 1위",
      "link": "http://www.kjdaily.com/article.php?aid=1797088158695202276",
@@ -230,12 +236,6 @@
      "link": "https://www.nocutnews.co.kr/news/6620791?utm_source=naver&utm_medium=article&utm_campaign=20261212164939",
      "t": "2026-12-12T16:50:00+09:00",
      "by": "nocutnews.co.kr"
-    },
-    {
-     "title": "반도체株 반토막, 1998년 숨 고르기일까 2000년 붕괴일까[주末머니]",
-     "link": "https://view.asiae.co.kr/article/2026121015141052634",
-     "t": "2026-12-12T16:34:00+09:00",
-     "by": "view.asiae.co.kr"
     }
    ]
   },
@@ -313,8 +313,20 @@
   },
   {
    "name": "트럼프",
-   "count": 12,
+   "count": 13,
    "items": [
+    {
+     "title": "'빅스텝 언급' 美연준 월러 \"트럼프 이메일 읽고 바로 삭제\"",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209705",
+     "t": "2026-12-13T04:58:00+09:00",
+     "by": "tfmedia.co.kr"
+    },
+    {
+     "title": "트럼프 인플레 대응 불만, 73%…공화당 지지층도 외면",
+     "link": "https://www.fnnews.com/news/202612130402410104",
+     "t": "2026-12-13T04:32:00+09:00",
+     "by": "fnnews.com"
+    },
     {
      "title": "트럼프 관세·통화·AI투자 우려...美증시↓·코스피 5064 추락",
      "link": "http://www.breaknews.com/1259424",
@@ -332,25 +344,19 @@
      "link": "https://news.tf.co.kr/read/world/2400308.htm",
      "t": "2026-12-12T17:58:00+09:00",
      "by": "tf.co.kr"
-    },
-    {
-     "title": "트럼프, \" 금리 내려라\" 메일 보냈지만…미 연준 이사 \"읽자마자 지웠다...",
-     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5236018",
-     "t": "2026-12-12T16:05:00+09:00",
-     "by": "mbn.mk.co.kr"
-    },
-    {
-     "title": "트럼프, 사이버보안 강화 서명...\"연방정부 민간 부처 전반 점검\" 지시",
-     "link": "https://zdnet.co.kr/view/?no=20261212155554",
-     "t": "2026-12-12T15:56:00+09:00",
-     "by": "zdnet.co.kr"
     }
    ]
   },
   {
    "name": "연준",
-   "count": 12,
+   "count": 13,
    "items": [
+    {
+     "title": "'빅스텝 언급' 美연준 월러 \"트럼프 이메일 읽고 바로 삭제\"",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209705",
+     "t": "2026-12-13T04:58:00+09:00",
+     "by": "tfmedia.co.kr"
+    },
     {
      "title": "\"증시, 강세장 끝물 조짐\"…연준, 내년 실적 악화 속 금리 인상 내몰릴...",
      "link": "https://www.fnnews.com/news/202612130335187184",
@@ -374,12 +380,6 @@
      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97425",
      "t": "2026-12-13T00:00:00+09:00",
      "by": "thefairnews.co.kr"
-    },
-    {
-     "title": "[2027 글로벌 시장] 달러와 금, 유가 향방은…연준과 이란이 답하라",
-     "link": "https://www.newspim.com/news/view/20261211000520",
-     "t": "2026-12-12T20:03:00+09:00",
-     "by": "newspim.com"
     }
    ]
   },

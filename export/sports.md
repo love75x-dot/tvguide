@@ -1,11 +1,11 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-13 04:10 (한국 시간)
+갱신: 2026-12-13 05:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **안세영** (기타 종목, 기사 142건) · 많이 다룬 방향: 경기 결과, 부상
-- **K리그** (축구, 기사 72건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
-- **구자욱** (야구, 기사 65건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
-- **손흥민** (축구, 기사 59건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
-- **이강인** (축구, 기사 50건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **안세영** (기타 종목, 기사 143건) · 많이 다룬 방향: 경기 결과, 부상
+- **K리그** (축구, 기사 73건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
+- **구자욱** (야구, 기사 67건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
+- **손흥민** (축구, 기사 60건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
+- **이강인** (축구, 기사 51건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **김민재** (축구, 기사 15건) · 많이 다룬 방향: 대표팀, 이적·계약
 - **피겨** (기타 종목, 기사 13건)
 - **KBO** (야구, 기사 12건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
@@ -35,15 +35,22 @@
    - ‘삼성화재 연패 탈출’ 5세트 11-14 대역전극, 믿을 수 없는 한전 쇼의... https://sports.khan.co.kr/article/202612121924003?pt=nv
    - 삼성화재, 한국전력에 풀세트 역전승...5세트 쇼 연속 범실로 뒤집고 연... https://www.maniareport.com/view.php?ud=202612121738322672dad9f33a29_19
 5. **손흥민** (언론사 16곳)
+   - 손흥민 도 LAFC에서 은퇴할까…계약 연장하면 2029년까지, '토트넘→LAFC'... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102204
    - 손흥민 존경하고, 이름은 지성!…엄지성 EPL 입성 보인다…'SON 닮은' 환... https://www.xportsnews.com/article/2228548
    - '뭐야, 이건 그냥 손흥민 이잖아?' 토트넘 유망주 도대체 얼마나 손흥민 ... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102205
-   - ' 손흥민 절친' 데브라위너 파격 결단, 끝내 유럽 5대 리그 떠날까...'불... https://www.sportschosun.com/football/2026-12-13/202612130100074630005761
 6. **주니어 파이널** (언론사 8곳)
    - 최하빈, 4회전 점프 난조에 아쉽게 시상대 불발…주니어 GP 파이널 최종... https://isplus.com/article/view/isp202612120113
    - 아! 아쉬운 4회전 점프 실수... 피겨 최하빈, 주니어 GP 파이널 최종 4위... https://www.sportschosun.com/sports-news/2026-12-12/202612120100074340005744
    - ‘아쉬운 점프…’ 최하빈, 주니어 GP 파이널 4위 ‘메달 불발’ https://www.sportsworldi.com/newsView/20261212506040
 
 ## 최근 24시간 스포츠 소식
+- 충격! "별로 놀랍지 않았어" 57연승 안세영 0-2로 무너졌는데…中 레전... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553779549
+- "FC서울 영입 관심" 린가드 전격 K리그 복귀? 브라질 현지 보도...하지만... (sportschosun.com) https://www.sportschosun.com/football/2026-12-12/202612120100074500005754
+- 美 매체 지적 날카롭네! "구자욱-페덱 떠난 삼성, 원태인이 이끌어야"…... (xportsnews.com) https://www.xportsnews.com/article/2228456
+- 손흥민 도 LAFC에서 은퇴할까…계약 연장하면 2029년까지, '토트넘→LAFC'... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102204
+- 송성문은 초비상인데…유격수 복귀에 신난 약물 홈런왕 "외야는 지루했... (osen.co.kr) http://www.osen.co.kr/article/G1112922730
+- "GOAT" '308억에 SSG행' 구자욱의 '리스펙'..."자욱아 서로 좋은 동료였다... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121220513568748
+- '韓 대표팀 탈락' 포옛 감독, 이강인 소속팀에 일침…"과거 아틀레티코... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102199
 - '지독한 승격 잔혹사' 서울이랜드, 3년째 좌절했어도 '이번이 가장 잔인... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/13/2026121302321661152
 - "제발 韓 대표팀 서 뛰고 싶어요" 간절했던 한국계 3세 특급 유망주, ML 슈... (xportsnews.com) https://www.xportsnews.com/article/2228472
 - 매일 천안으로 출근한 외국인 감독…한국 축구는 모레노를 믿어도 될까 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60647
@@ -67,10 +74,3 @@
 - '최유빈♥' 윤후 "송지아와 어제도 연락했지만…그냥 친구 사이" 선 긋기... (xportsnews.com) https://www.xportsnews.com/article/2228537
 - "술병에 머리 맞고 주먹질" 일본 구단 뒤집어놓은 집단 폭행, "동료 구하... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024985
 - " 이강인 ? 영향력 잃어가고 있다"…'충격' 현지 평가 나왔다→"재능 분명... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700557
-- 일본, 또 일본, 또또 일본! 日 사상 최초 대역사, 한국 김연아 후계자 끝... (xportsnews.com) https://www.xportsnews.com/article/2228541
-- '친정팀 울린 잔인한 비수' 아이데일 "쓰러져 우는 이랜드 선수들 보니... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/13/2026121301351238626
-- " 이강인 , 갈수록 존재감 잃고 있다" 공격 포인트 부족→출전 시간 감소... (goal.com) https://www.goal.com/kr/뉴스/a/blte49a76fc619bd2fa
-- 'NC 복귀 NO!' 한국행 거부한 페디, 빅리그서 여전히 통한다…美 매체 "... (xportsnews.com) https://www.xportsnews.com/article/2228499
-- 맙소사! " 이강인 존재감 없어지면 안 된다"...西 매체의 작심 비판, "출... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121219075032034
-- [PGC] "끝날 때까지 끝난 건 아니다"…GK, '선두와 26점차' 막판 뒤집기... (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054112
-- ' 손흥민 절친' 데브라위너 파격 결단, 끝내 유럽 5대 리그 떠날까...'불... (sportschosun.com) https://www.sportschosun.com/football/2026-12-13/202612130100074630005761

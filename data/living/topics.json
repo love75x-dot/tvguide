@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:10:38.357833+09:00",
+ "updated": "2026-12-13T05:10:51.933836+09:00",
  "topics": [
   {
    "name": "김장",
@@ -45,10 +45,10 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 42,
+   "count": 41,
    "angles": [
-    "추천",
     "주의",
+    "추천",
     "방법",
     "절약"
    ],
@@ -126,7 +126,7 @@
   {
    "name": "곰팡이",
    "kind": "청소·세탁",
-   "count": 12,
+   "count": 11,
    "angles": [],
    "items": [
     {
@@ -602,6 +602,20 @@
    ]
   },
   {
+   "name": "세제",
+   "kind": "청소·세탁",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "강남푸드마켓 세제 기부 가능…중고의류는 제외",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=421224",
+     "t": "2026-12-13T05:08:00+09:00",
+     "by": "vegannews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "소파",
    "kind": "인테리어·가구",
    "count": 1,
@@ -718,20 +732,6 @@
      "link": "https://www.news1.kr/industry/general-industry/6384284",
      "t": "2026-12-12T06:30:00+09:00",
      "by": "news1.kr"
-    }
-   ]
-  },
-  {
-   "name": "프라이팬",
-   "kind": "주방·생활용품",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "보온병 넘어 주방용품 강화한다…써모스, 프라이팬 제품군 확대",
-     "link": "https://www.fnnews.com/news/202612101348166324",
-     "t": "2026-12-10T13:52:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   }

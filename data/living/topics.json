@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-12T16:37:31.981990+09:00",
+ "updated": "2026-12-12T17:08:29.543252+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 217,
+   "count": 199,
    "angles": [
     "주의",
     "방법",
     "추천"
    ],
    "items": [
+    {
+     "title": "김장 나눔에서 경제적 자립으로…장애인 AI·스마트팜 일자리 추진",
+     "link": "https://www.newswhoplus.com/news/articleView.html?idxno=76870",
+     "t": "2026-12-12T16:46:00+09:00",
+     "by": "newswhoplus.com"
+    },
     {
      "title": "김장 김치에 연탄·무료급식까지…동국대 WISE캠퍼스, 연말 나눔 봉사",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779986",
@@ -34,12 +40,6 @@
      "link": "https://www.kbsm.net/news/view.php?idx=545591",
      "t": "2026-12-12T14:16:00+09:00",
      "by": "kbsm.net"
-    },
-    {
-     "title": "청리움 김장 행사, 김치에 담은 온정",
-     "link": "https://www.yna.co.kr/view/PYH20261212038000371?input=1196m",
-     "t": "2026-12-12T14:12:00+09:00",
-     "by": "yna.co.kr"
     }
    ]
   },
@@ -89,7 +89,7 @@
   {
    "name": "곰팡이",
    "kind": "청소·세탁",
-   "count": 18,
+   "count": 17,
    "angles": [],
    "items": [
     {
@@ -165,7 +165,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 9,
+   "count": 8,
    "angles": [
     "절약"
    ],
@@ -199,44 +199,6 @@
      "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723997",
      "t": "2026-12-10T18:02:00+09:00",
      "by": "newsfreezone.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "조명",
-   "kind": "인테리어·가구",
-   "count": 8,
-   "angles": [],
-   "items": [
-    {
-     "title": "한전KDN, 나주 취약가구 600여 곳 조명 교체…3년간 1,218가구 지원",
-     "link": "http://www.newsmaker.or.kr/news/articleView.html?idxno=187446",
-     "t": "2026-12-11T18:04:00+09:00",
-     "by": "newsmaker.or.kr"
-    },
-    {
-     "title": "한전KDN, 취약계층 600가구 고효율 LED 조명 교체…에너지 복지 확대",
-     "link": "https://www.ekn.kr/web/view.php?key=20261211022202020",
-     "t": "2026-12-11T13:36:00+09:00",
-     "by": "ekn.kr"
-    },
-    {
-     "title": "나주시·한전KDN, 취약계층 600가구 노후 조명 교체",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97390",
-     "t": "2026-12-11T13:32:00+09:00",
-     "by": "thefairnews.co.kr"
-    },
-    {
-     "title": "한전KDN, 에너지 취약계층 600가구 LED 조명 교체",
-     "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230481",
-     "t": "2026-12-09T18:12:00+09:00",
-     "by": "energy-news.co.kr"
-    },
-    {
-     "title": "아산시의회 명노봉 의원, 도로시설과 본예산 심사서 공정·조명 예산 점...",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=518836",
-     "t": "2026-12-09T17:56:00+09:00",
-     "by": "newsworker.co.kr"
     }
    ]
   },
@@ -279,40 +241,78 @@
    ]
   },
   {
-   "name": "보일러",
-   "kind": "계절 살림",
+   "name": "관리비",
+   "kind": "생활비·절약",
    "count": 6,
    "angles": [],
    "items": [
     {
-     "title": "\"10분씩 트는 보일러, 손발 시려요\"…재개발 앞둔 쪽방촌 겨울나기",
-     "link": "https://www.news1.kr/society/general-society/6384304",
-     "t": "2026-12-12T07:00:00+09:00",
-     "by": "news1.kr"
+     "title": "[단독] 41억 쏟은 인천 9경 ‘빛의 거리’ 내년 불 꺼지나…연간 관리비...",
+     "link": "https://www.kyeonggi.com/article/20261207580347",
+     "t": "2026-12-12T17:02:00+09:00",
+     "by": "kyeonggi.com"
     },
     {
-     "title": "보일러 고장난 집까지 챙겨요… S-OIL, 울산에 난방 비 1억원",
-     "link": "https://view.asiae.co.kr/article/2026121117380839840",
-     "t": "2026-12-11T17:38:00+09:00",
-     "by": "view.asiae.co.kr"
+     "title": "\"아파트 관리비 문제, 관심 갖는 게 해결의 출발점\"",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293541&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "t": "2026-12-11T17:21:00+09:00",
+     "by": "ohmynews.com"
     },
     {
-     "title": "경남 의령농협, 보일러 설치 지원으로 따뜻한 겨울나기 앞장",
-     "link": "https://www.nongmin.com/article/20261210500526",
-     "t": "2026-12-11T14:02:00+09:00",
-     "by": "nongmin.com"
+     "title": "\"제주 자연자산 관리비 320억.. 수입의 2배 넘어\"",
+     "link": "https://www.jibs.co.kr/news/articles/articlesDetail/68551?feed=na",
+     "t": "2026-12-11T15:54:00+09:00",
+     "by": "jibs.co.kr"
     },
     {
-     "title": "자생의료재단, 고령·독거노인 9가구 친환경 보일러 교체 지원",
-     "link": "https://www.ajunews.com/view/20261209173221007",
-     "t": "2026-12-09T17:42:00+09:00",
-     "by": "ajunews.com"
+     "title": "체납 관리비 청구, 관리단집회 결의 없이도 가능",
+     "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170247",
+     "t": "2026-12-11T08:14:00+09:00",
+     "by": "hapt.co.kr"
     },
     {
-     "title": "\"고령층 따뜻한 겨울나기\" 자생한방병원, '보일러 무상 교체 지원' 나서",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102913",
-     "t": "2026-12-09T17:32:00+09:00",
-     "by": "newsian.co.kr"
+     "title": "계룡시, 노후 아파트 시설 개선부터 관리비 부담 완화까지",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2029168",
+     "t": "2026-12-09T21:48:00+09:00",
+     "by": "m-i.kr"
+    }
+   ]
+  },
+  {
+   "name": "조명",
+   "kind": "인테리어·가구",
+   "count": 6,
+   "angles": [],
+   "items": [
+    {
+     "title": "한전KDN, 나주 취약가구 600여 곳 조명 교체…3년간 1,218가구 지원",
+     "link": "http://www.newsmaker.or.kr/news/articleView.html?idxno=187446",
+     "t": "2026-12-11T18:04:00+09:00",
+     "by": "newsmaker.or.kr"
+    },
+    {
+     "title": "한전KDN, 취약계층 600가구 고효율 LED 조명 교체…에너지 복지 확대",
+     "link": "https://www.ekn.kr/web/view.php?key=20261211022202020",
+     "t": "2026-12-11T13:36:00+09:00",
+     "by": "ekn.kr"
+    },
+    {
+     "title": "나주시·한전KDN, 취약계층 600가구 노후 조명 교체",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97390",
+     "t": "2026-12-11T13:32:00+09:00",
+     "by": "thefairnews.co.kr"
+    },
+    {
+     "title": "한전KDN, 에너지 취약계층 600가구 LED 조명 교체",
+     "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230481",
+     "t": "2026-12-09T18:12:00+09:00",
+     "by": "energy-news.co.kr"
+    },
+    {
+     "title": "아산시의회 명노봉 의원, 도로시설과 본예산 심사서 공정·조명 예산 점...",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=518836",
+     "t": "2026-12-09T17:56:00+09:00",
+     "by": "newsworker.co.kr"
     }
    ]
   },
@@ -357,40 +357,40 @@
    ]
   },
   {
-   "name": "관리비",
-   "kind": "생활비·절약",
+   "name": "보일러",
+   "kind": "계절 살림",
    "count": 5,
    "angles": [],
    "items": [
     {
-     "title": "\"아파트 관리비 문제, 관심 갖는 게 해결의 출발점\"",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293541&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "t": "2026-12-11T17:21:00+09:00",
-     "by": "ohmynews.com"
+     "title": "\"10분씩 트는 보일러, 손발 시려요\"…재개발 앞둔 쪽방촌 겨울나기",
+     "link": "https://www.news1.kr/society/general-society/6384304",
+     "t": "2026-12-12T07:00:00+09:00",
+     "by": "news1.kr"
     },
     {
-     "title": "\"제주 자연자산 관리비 320억.. 수입의 2배 넘어\"",
-     "link": "https://www.jibs.co.kr/news/articles/articlesDetail/68551?feed=na",
-     "t": "2026-12-11T15:54:00+09:00",
-     "by": "jibs.co.kr"
+     "title": "보일러 고장난 집까지 챙겨요… S-OIL, 울산에 난방 비 1억원",
+     "link": "https://view.asiae.co.kr/article/2026121117380839840",
+     "t": "2026-12-11T17:38:00+09:00",
+     "by": "view.asiae.co.kr"
     },
     {
-     "title": "체납 관리비 청구, 관리단집회 결의 없이도 가능",
-     "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170247",
-     "t": "2026-12-11T08:14:00+09:00",
-     "by": "hapt.co.kr"
+     "title": "경남 의령농협, 보일러 설치 지원으로 따뜻한 겨울나기 앞장",
+     "link": "https://www.nongmin.com/article/20261210500526",
+     "t": "2026-12-11T14:02:00+09:00",
+     "by": "nongmin.com"
     },
     {
-     "title": "계룡시, 노후 아파트 시설 개선부터 관리비 부담 완화까지",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2029168",
-     "t": "2026-12-09T21:48:00+09:00",
-     "by": "m-i.kr"
+     "title": "자생의료재단, 고령·독거노인 9가구 친환경 보일러 교체 지원",
+     "link": "https://www.ajunews.com/view/20261209173221007",
+     "t": "2026-12-09T17:42:00+09:00",
+     "by": "ajunews.com"
     },
     {
-     "title": "수원중수청, 임시로 성남 갈 혈세만 백억원대… 임차· 관리비 도 3배가량...",
-     "link": "https://www.joongboo.com/news/articleView.html?idxno=363744940",
-     "t": "2026-12-09T18:10:00+09:00",
-     "by": "joongboo.com"
+     "title": "\"고령층 따뜻한 겨울나기\" 자생한방병원, '보일러 무상 교체 지원' 나서",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102913",
+     "t": "2026-12-09T17:32:00+09:00",
+     "by": "newsian.co.kr"
     }
    ]
   },
@@ -465,40 +465,6 @@
    ]
   },
   {
-   "name": "절약",
-   "kind": "생활비·절약",
-   "count": 4,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "\"알뜰 재테크족 잡아라\"… 年 4% 예금· 절약 하면 8% 적금 눈길",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003155",
-     "t": "2026-12-12T06:30:00+09:00",
-     "by": "it.chosun.com"
-    },
-    {
-     "title": "영남대 학생들, 동계 에너지 절약 캠페인 앞장…일상 속 실천으로 대학...",
-     "link": "https://www.etnews.com/20261211000046",
-     "t": "2026-12-11T09:35:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "경기 우수 아파트 '에너지 절약' 실천 활약",
-     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1339033",
-     "t": "2026-12-09T19:40:00+09:00",
-     "by": "incheonilbo.com"
-    },
-    {
-     "title": "경기도, 에너지 절약 참여 아파트 16곳 전력사용량 감소…최대 8.2% 절감",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=733199",
-     "t": "2026-12-09T16:54:00+09:00",
-     "by": "newstnt.com"
-    }
-   ]
-  },
-  {
    "name": "결로",
    "kind": "청소·세탁",
    "count": 3,
@@ -521,6 +487,34 @@
      "link": "https://www.newsis.com/view/NISX20261210_0003904509",
      "t": "2026-12-11T06:17:00+09:00",
      "by": "newsis.com"
+    }
+   ]
+  },
+  {
+   "name": "절약",
+   "kind": "생활비·절약",
+   "count": 3,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "\"알뜰 재테크족 잡아라\"… 年 4% 예금· 절약 하면 8% 적금 눈길",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003155",
+     "t": "2026-12-12T06:30:00+09:00",
+     "by": "it.chosun.com"
+    },
+    {
+     "title": "영남대 학생들, 동계 에너지 절약 캠페인 앞장…일상 속 실천으로 대학...",
+     "link": "https://www.etnews.com/20261211000046",
+     "t": "2026-12-11T09:35:00+09:00",
+     "by": "etnews.com"
+    },
+    {
+     "title": "경기 우수 아파트 '에너지 절약' 실천 활약",
+     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1339033",
+     "t": "2026-12-09T19:40:00+09:00",
+     "by": "incheonilbo.com"
     }
    ]
   },

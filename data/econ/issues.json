@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:37:31.981990+09:00",
+ "updated": "2026-12-12T17:08:29.543252+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
@@ -58,7 +58,7 @@
   },
   {
    "name": "부동산 호재",
-   "count": 21,
+   "count": 19,
    "pinned": true,
    "items": [
     {
@@ -144,9 +144,15 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 27,
+   "count": 26,
    "pinned": true,
    "items": [
+    {
+     "title": "3년간 최대 3600만 원 받는 정착지원금, 나도 대상일까?",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780048",
+     "t": "2026-12-12T16:52:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "태안군, 참전유공자 명예 수당 월 50만원으로 인상",
      "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724183",
@@ -188,19 +194,25 @@
      "link": "https://www.imaeil.com/page/view/2026121212154193407",
      "t": "2026-12-12T13:08:00+09:00",
      "by": "imaeil.com"
-    },
-    {
-     "title": "근로장려금, 수령액의 주요 변수는 규모",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635740",
-     "t": "2026-12-12T11:40:00+09:00",
-     "by": "cbci.co.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 24,
+   "count": 26,
    "items": [
+    {
+     "title": "美 셧다운 급한 불 껐지만 불확실성 여전···韓 반도체·자동차 영향 ...",
+     "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425753",
+     "t": "2026-12-12T16:58:00+09:00",
+     "by": "sisajournal-e.com"
+    },
+    {
+     "title": "美야간장 첫주 거래대금 53조원…반도체·레버리지 ETF 쏠림",
+     "link": "https://www.nocutnews.co.kr/news/6620791?utm_source=naver&utm_medium=article&utm_campaign=20261212164939",
+     "t": "2026-12-12T16:50:00+09:00",
+     "by": "nocutnews.co.kr"
+    },
     {
      "title": "반도체株 반토막, 1998년 숨 고르기일까 2000년 붕괴일까[주末머니]",
      "link": "https://view.asiae.co.kr/article/2026121015141052634",
@@ -218,24 +230,12 @@
      "link": "http://www.segyebiz.com/newsView/20261212504650?OutUrl=naver",
      "t": "2026-12-12T15:36:00+09:00",
      "by": "segyebiz.com"
-    },
-    {
-     "title": "美 야간거래 첫주 53조 달성…반도체·레버리지 ETF ‘뭉칫돈’",
-     "link": "https://www.dailian.co.kr/news/view/1726584/?sc=Naver",
-     "t": "2026-12-12T14:44:00+09:00",
-     "by": "dailian.co.kr"
-    },
-    {
-     "title": "미 증시 '야간거래' 첫 주 거래대금 '53조원' 기록…반도체 ETF에 몰렸다",
-     "link": "https://economist.co.kr/article/view/ecn202612120008",
-     "t": "2026-12-12T13:30:00+09:00",
-     "by": "economist.co.kr"
     }
    ]
   },
   {
    "name": "트럼프",
-   "count": 20,
+   "count": 19,
    "items": [
     {
      "title": "트럼프, \" 금리 내려라\" 메일 보냈지만…미 연준 이사 \"읽자마자 지웠다...",
@@ -342,6 +342,42 @@
    ]
   },
   {
+   "name": "국민연금",
+   "count": 11,
+   "items": [
+    {
+     "title": "연말에 국민연금 추납 신청했다가 30만 원 더 낸다?",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780043",
+     "t": "2026-12-12T16:46:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "국민연금 공단, 몽골 국가사회보험청과 ' 국민연금 공적자료 직접 교류 협...",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=731700",
+     "t": "2026-12-12T16:32:00+09:00",
+     "by": "cstimes.com"
+    },
+    {
+     "title": "“새해 국민연금 또 오른다”…2033년 13%까지 단계적 인상 [자막뉴스]",
+     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564212",
+     "t": "2026-12-12T15:46:00+09:00",
+     "by": "ichannela.com"
+    },
+    {
+     "title": "내년 국민연금 또 오른다는데…'월 300만원' 직장인 얼마나 더 내나",
+     "link": "https://www.hankyung.com/article/2026121258297",
+     "t": "2026-12-12T15:36:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "직장인도 자영업자도 부담 커진다… 당장 내년 1월부터 오르는 국민연금...",
+     "link": "https://www.wikitree.co.kr/articles/1182648",
+     "t": "2026-12-12T14:40:00+09:00",
+     "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
    "name": "인하",
    "count": 13,
    "items": [
@@ -374,42 +410,6 @@
      "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131632",
      "t": "2026-12-12T11:10:00+09:00",
      "by": "ntoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "1위",
-   "count": 13,
-   "items": [
-    {
-     "title": "구글 올해의 검색어 1위 '제미나이'…챗GPT·클로드도 상위권",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092645",
-     "t": "2026-12-12T16:33:00+09:00",
-     "by": "jnilbo.com"
-    },
-    {
-     "title": "12월 보이그룹 브랜드평판, 방탄소년단 1위…에이티즈·빅뱅 2·3위",
-     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149570",
-     "t": "2026-12-12T14:42:00+09:00",
-     "by": "gpkorea.com"
-    },
-    {
-     "title": "BTS 7736억 빌보드 연말 투어 1위…음반서 공연으로 재편된 K팝 수익 방...",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065583398031957",
-     "t": "2026-12-12T12:32:00+09:00",
-     "by": "megaeconomy.co.kr"
-    },
-    {
-     "title": "방탄소년단(BTS), 12월 보이그룹 브랜드평판 1위",
-     "link": "http://www.tvdaily.co.kr/read.php3?aid=17970412551813286010",
-     "t": "2026-12-12T11:09:00+09:00",
-     "by": "tvdaily.co.kr"
-    },
-    {
-     "title": "[글로벌 마켓뷰] 밤낮없이 '속슬(SOXL)'에 꽂혔다…美 야간거래 1위·서...",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9501",
-     "t": "2026-12-12T11:06:00+09:00",
-     "by": "moneystorm.kr"
     }
    ]
   }

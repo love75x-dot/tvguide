@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:37:31.981990+09:00",
+ "updated": "2026-12-12T17:08:29.543252+09:00",
  "topics": [
   {
    "name": "독감",
@@ -8,9 +8,16 @@
    "angles": [
     "부작용",
     "에 좋은",
+    "효능",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "美 성인 4명 중 3명, 독감 백신의 중증 질환 예방 효과 인정",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631229",
+     "t": "2026-12-12T16:52:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "독감 입원 일주일 새 1,738명…65세 이상이 68.4%",
      "link": "https://www.jemin.com/news/articleView.html?idxno=851369",
@@ -34,12 +41,6 @@
      "link": "https://www.segye.com/newsView/20261211508162?OutUrl=naver",
      "t": "2026-12-12T10:02:00+09:00",
      "by": "segye.com"
-    },
-    {
-     "title": "[인터뷰] 독감 접종률 80% 넘었지만… 곽경근 회장 \"이젠 백신의 질 따져...",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003128",
-     "t": "2026-12-12T07:00:00+09:00",
-     "by": "it.chosun.com"
     }
    ]
   },
@@ -821,32 +822,6 @@
    ]
   },
   {
-   "name": "폐암",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "폐암 1차 면역항암 병용요법 집중조명...이중항체·ADC 주목",
-     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172510&ref=naverpc",
-     "t": "2026-12-11T10:46:00+09:00",
-     "by": "medicaltimes.com"
-    },
-    {
-     "title": "폐암 막겠다며 환기설비 키웠는데… 정작 급식실선 끄고 조리",
-     "link": "https://pk.newdaily.co.kr/site/data/html/2026/12/09/2026120950394.html",
-     "t": "2026-12-09T17:38:00+09:00",
-     "by": "pk.newdaily.co.kr"
-    },
-    {
-     "title": "폐암 5년 생존 이후에도…끝나지 않은 '암 관리'",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=423789",
-     "t": "2026-12-09T16:46:00+09:00",
-     "by": "medipana.com"
-    }
-   ]
-  },
-  {
    "name": "피로",
    "kind": "질환·증상",
    "count": 3,
@@ -975,6 +950,28 @@
      "link": "http://www.breaknews.com/1258834",
      "t": "2026-12-10T21:24:00+09:00",
      "by": "breaknews.com"
+    }
+   ]
+  },
+  {
+   "name": "요거트",
+   "kind": "식품·제철",
+   "count": 2,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "같은 초가공식품인데… 요거트 먹으면 ‘느리게’ 늙고 소시지 먹으면 ...",
+     "link": "https://www.donga.com/news/Health/article/all/20261211/135180005/2",
+     "t": "2026-12-11T04:36:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "요거트 먹으면 ‘느리게’ 늙고, 소시지 먹으면 ‘빠르게’ 늙는다",
+     "link": "https://www.donga.com/news/Health/article/all/20261211/135180005/2",
+     "t": "2026-12-11T04:36:00+09:00",
+     "by": "donga.com"
     }
    ]
   }

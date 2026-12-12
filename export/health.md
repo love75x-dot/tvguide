@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-12 16:37 (한국 시간)
+갱신: 2026-12-12 17:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 59건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **독감** (질환·증상, 기사 59건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
 - **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
 - **단백질** (영양제, 기사 15건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **치매** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
@@ -18,6 +18,10 @@
 - **걷기** (운동·생활, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- 제값 주고 먹으면 손해…알아둬야 할 '아웃백 할인·꿀팁' (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182679
+- 美 성인 4명 중 3명, 독감 백신의 중증 질환 예방 효과 인정 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631229
+- 음식 먹어도 에너지 제대로 못 만드는 아이들⋯美 FDA, 첫 치료제 승인 (kormedi.com) https://kormedi.com/?p=2923771
+- 카트에 약 쓸어담고 챗GPT에 부작용 물었다…‘약 쇼핑’ 시대의 그늘 ... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10967489?ref=naver
 - 셀레늄 함유 단백질, 대식세포가 죽은 세포 치워 장 염증 가라앉히도록... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631210
 - 치매 위험 요인 1위는 '청력 저하'…이어폰 즐겨 쓴다면 주의해야 (newsis.com) https://www.newsis.com/view/NISX20261212_0003906411
 - 울진군, 농기계 안전수칙·재해 예방 법 교육…현장 대응력 강화 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780010
@@ -44,7 +48,3 @@
 - “오후 3시 이후엔 커피 마시지 마라”…의사가 조언한 심장 건강 지키... (kormedi.com) https://kormedi.com/?p=2922255
 - [칼럼] AI 알고리즘으로 기울어진 운동 장, 'LP (증권사 등) 공매도 예외... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779952
 - "비만주사로 똑같이 22kg 뺐는데"…근력 운동 여부가 '근육' 갈랐다 (theopiniontimes.news) https://theopiniontimes.news/%eb%b9%84%eb%a7%8c%ec%a3%bc%ec%82%ac-%ea%b7%bc%eb%a0%a5%ec%9a%b4%eb%8f%99-%ea%b7%bc%ec%9c%a1-%ec%86%90%ec%8b%a4-%eb%a7%88%ec%9a%b4%ec%9e%90%eb%a1%9c-%ec%9e%84%ec%83%81/
-- “감기 끝났는데 밤마다 기침 이어진다면?”…소아 천식 신호 [건강칼럼... (kyeonggi.com) https://www.kyeonggi.com/article/20261207580157
-- 실명 예방 돕는 AI, 당뇨망막병증 검사 100만건 돌파…구글, 의료 AI 연구... (aitimes.kr) https://www.aitimes.kr/news/articleView.html?idxno=43197
-- 美 FDA, 릴리 먹는 GLP-1 치료제 '파운다요' 제2형 당뇨병에 승인 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631184
-- 낮에 심하게 조는 노인, '치매 위험' 높았다… 뇌 '이것' 손상과 관련 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71267

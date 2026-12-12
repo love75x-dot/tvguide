@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:08:41.505090+09:00",
+ "updated": "2026-12-13T01:08:32.917060+09:00",
  "topics": [
   {
    "name": "독감",
@@ -54,6 +54,12 @@
    ],
    "items": [
     {
+     "title": "고혈압에 고 혈당 …대사증후군 막는 '4가지 습관'",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905978",
+     "t": "2026-12-13T01:01:00+09:00",
+     "by": "newsis.com"
+    },
+    {
      "title": "뇌 소혈관질환, 혈압· 혈당 함께 관리 하세요 [김태정의 진료실은 오늘도...",
      "link": "https://www.segye.com/newsView/20261208520021?OutUrl=naver",
      "t": "2026-12-12T19:02:00+09:00",
@@ -76,12 +82,6 @@
      "link": "https://www.wikitree.co.kr/articles/1181445",
      "t": "2026-12-12T14:00:00+09:00",
      "by": "wikitree.co.kr"
-    },
-    {
-     "title": "건강한 성인, 스트레스 높게 평가하기 전 혈당 낮은 경향",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631155",
-     "t": "2026-12-12T11:08:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -378,12 +378,18 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 6,
+   "count": 7,
    "angles": [
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "고혈압에 고 혈당 …대사증후군 막는 '4가지 습관'",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905978",
+     "t": "2026-12-13T01:01:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "하남시, 내년부터 고혈압·당뇨병 지원 일차의료 지원 전환",
      "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043893",
@@ -407,12 +413,6 @@
      "link": "https://www.nongmin.com/article/20261209500137",
      "t": "2026-12-10T19:10:00+09:00",
      "by": "nongmin.com"
-    },
-    {
-     "title": "“왜, 당뇨병과 고혈압이 동시에”… 국에 밥 말아 먹는 식습관은?",
-     "link": "https://kormedi.com/?p=2922556",
-     "t": "2026-12-10T19:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -564,32 +564,6 @@
      "link": "http://www.ktnews.com/news/articleView.html?idxno=150865",
      "t": "2026-12-11T10:54:00+09:00",
      "by": "ktnews.com"
-    }
-   ]
-  },
-  {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "대장암 진단부터 회복까지, 용인 지역 완결형 의료체계 구축",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293683&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "t": "2026-12-12T14:31:00+09:00",
-     "by": "ohmynews.com"
-    },
-    {
-     "title": "새로운 혈액검사로 대장암 89% 검출…불필요한 대장내시경 검사 줄일 가...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631170",
-     "t": "2026-12-12T11:48:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "50대 이상에선 대장암 줄었는데… 2040은 급증",
-     "link": "https://www.chosun.com/medical/2026/12/10/UWM7FAJW2VCAVCUGZNMONQOCAE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-10T00:40:00+09:00",
-     "by": "chosun.com"
     }
    ]
   },
@@ -851,6 +825,26 @@
    ]
   },
   {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "대장암 진단부터 회복까지, 용인 지역 완결형 의료체계 구축",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293683&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "t": "2026-12-12T14:31:00+09:00",
+     "by": "ohmynews.com"
+    },
+    {
+     "title": "새로운 혈액검사로 대장암 89% 검출…불필요한 대장내시경 검사 줄일 가...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631170",
+     "t": "2026-12-12T11:48:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "마그네슘",
    "kind": "영양제",
    "count": 2,
@@ -867,28 +861,6 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775461",
      "t": "2026-12-11T09:06:00+09:00",
      "by": "gukjenews.com"
-    }
-   ]
-  },
-  {
-   "name": "불면증",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "불면증 고치려다 심부전 위험 90% ↑…'이것' 1년 넘게 먹었더니 [매일비...",
-     "link": "https://www.imaeil.com/page/view/2026120911450120084",
-     "t": "2026-12-10T17:30:00+09:00",
-     "by": "imaeil.com"
-    },
-    {
-     "title": "잠 못 들게 하는 ‘뇌 스위치’만 끈다… 부작용 줄인 불면증 신약 국내...",
-     "link": "https://www.chosun.com/economy/science/2026/12/10/WDPZ66TXQBFTJFVNMKCUPG7ZLI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-10T00:35:00+09:00",
-     "by": "chosun.com"
     }
    ]
   },
@@ -937,18 +909,32 @@
    ]
   },
   {
-   "name": "고구마",
-   "kind": "식품·제철",
+   "name": "고지혈증",
+   "kind": "질환·증상",
    "count": 1,
    "angles": [
-    "에 좋은"
+    "부작용"
    ],
    "items": [
     {
-     "title": "겨울로 가는 계절에 좋은 고구마와 호박",
-     "link": "https://www.koreatimes.com/article/11634602?utm_source=naver",
-     "t": "2026-12-10T00:12:00+09:00",
-     "by": "koreatimes.com"
+     "title": "[고지혈증의 경고 4] 콜레스테롤 높으면 심장이 위험하다",
+     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215292",
+     "t": "2026-12-11T15:16:00+09:00",
+     "by": "100ssd.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "노로바이러스",
+   "kind": "질환·증상",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "'독감·노로바이러스' 기승.. \"개인 위생 철저해야\"",
+     "link": "http://www.jmbc.co.kr/news/view/70493",
+     "t": "2026-12-10T20:11:00+09:00",
+     "by": "jmbc.co.kr"
     }
    ]
   }

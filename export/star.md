@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-13 00:08 (한국 시간)
+갱신: 2026-12-13 01:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - "시청률 30%→4%, 식상한 예능 추락" 궁지에 몰린 나영석 사단 (기사 1건) https://news.nate.com/view/20261212n09095
 - "또 백수 됐다" 톱모델 이기용, 설거지 일자리마저 잃고…안타까운 근... (기사 1건) https://news.nate.com/view/20261212n10416
@@ -9,7 +9,7 @@
 - 변우석→유재석·김종국 총출동…지예은♥바타, '연말 시상식' 방불케 한 ... (기사 6건) https://news.nate.com/view/20261212n09731
 - 아시아나 모델만 6년 했는데…고원희, 통합 앞두고 받은 메시지 (기사 1건) https://news.nate.com/view/20261212n09353
 - 다행이다, 아이유 SNS 초기화 사태 홍보 맞았다…다시 활동 재개 [MD이... (기사 1건) https://news.nate.com/view/20261212n10068
-- 장나라·유나 모녀, 지승현에게서 해방 "더 이상 휘둘리지 말자" ('굿파트... (기사 4건) https://news.nate.com/view/20261212n10442
+- 장나라·유나 모녀, 지승현에게서 해방 "더 이상 휘둘리지 말자" ('굿파트... (기사 6건) https://news.nate.com/view/20261212n10442
 - 송혜교 '천천히 강렬하게' 아닌 '불쾌하게'…"초딩 아역 흡연, 못 보겠다" ... (기사 2건) https://news.nate.com/view/20261212n07023
 - '이수와 이혼' 린, 아무도 얼굴 못 알아보겠네…"서러워, 밤새 아팠어" (기사 1건) https://news.nate.com/view/20261212n09345
 - 김희선, '95 서울가요제' MC 맡고 긴장…"생방송보다 더 떨려" (놀뭐) (기사 2건) https://news.nate.com/view/20261212n09052
@@ -23,16 +23,28 @@
 - '연하남♥' 김새롬, 재혼 한 달 만에 시어머니에 사과…왜? "죄송합니다" (기사 1건) https://news.nate.com/view/20261212n10070
 
 ## 최근 연예 기사
+- 박현호, 박서진과 등산했는데 30분 만에 정상? “여기 아닌 거 같지만” 인증샷 폭소(살림남) (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE15bmxDWFhicl80a3NOY1Ayc3JYaEFHY0IzS2hlZ29xUUdObTdzZERwRWFTZUo1TTJaZ2RpRVVwREo4QzAzUnlUUkZOQ0p6cHhKVHFEZER6Nm9GOE5SdFRWZnFVQ0lhLXV0LW5ObWVGamhnSEU5dDlkeGRnaw?oc=5
+- 이요원, 담배 냄새 저격 이어 ‘숙제 검사’ 말도 안 듣는 남편 박제 “까먹었다고”(살림남) (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE1nTVBlSnRfc0JzcTdodUhpWkRRQ2hwX2dDNnZ0NGpIQ1dBV2lKVFlYU1Bqb3IzTllHbXotbURtVVZHZ2dwbkNZT19EZlU3U2R0UEdCREs3X1h4SjJBNEFueFdaMzQ5bklCMjZzYzUtcUI3am5DamlUYXk0RQ?oc=5
+- 박현호 “5살 연상 ♥은가은 연애 때도 누나라 안 불러, 지금하면 뭐 사고 싶냐고”(살림남) (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE5zUkdIZDZKaTdndzZhSC0xbFJDOFZhQXhpN0VJODg4QTdacWlpeFlEa0N6VE5FVm9Va1ZwLTdsa2pjOGkzS3pNZHlUam1NOElCZzFTdnhBNmU3Q21JVUVVTHF5UUdvMENVRWxEUDJRbXhnVjkyN3hvb24tVQ?oc=5
+- ‘사랑과 전쟁’ 홍여진, 알고보니 미스코리아 출신? (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zRU9JZ2JqVXNiN2padjdrbzg5LWRVQ2Jld0FVMF9fQVZyczNUamVPQ0E0ZVJhaU5oZW8wUzROSFJuM0tWWWlUY21veXlpNW43enFKRQ?oc=5
+- 윤후, 최예빈과 공개연애 중인데 “송지아랑 친구 사이?” 홍현희 핑크빛 몰이(전참시) (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTFBzc3hKWjFlNlF1bk5qTVpKTVNJdFFFd0tHN0lyWEx1V0d1ZzlXdzVZUGVMcFFPNWZQRGQyMkVMSUFMcmZSam9INVRkOVlrUENTa1g4aDdrbUVNZ00wQkJlUTZpZEk1bVdYTksyS3diZlh0c2hvcVBiUVNfRQ?oc=5
+- 윤민수·윤후 부자, 이종혁 부자와 예능서 재회 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vNVNkdUdxZW15bHNTZzhxcHoybm9tbjVYZVl0OE1NeW4yUFlqdGFlSWVDelhPcndUbGx1a0lqT1VwMjQ3bXh2emx3dw?oc=5
+- 윤후, '일일 매니저' 윤민수 립밤에 “조금 당황스러웠어요” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fVTIzTng5VjFRdWVSdnNGVXhMMTRQMm1wQ0h3QnFwSURwZXBQSG9adTlicDMzc3VkckZfSjllYWRNR1cxdi1yMzR4aUJnRHlQTmJNUHhaUUwtcmxTQlQ2MlpaeG9fZw?oc=5
 - 굿파트너2 : 장나라, 아빠에게 받은 상처에도 단단히 이겨내는 유나의 모습에 울컥한 마음! (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa21ycndYd3MtSUJlc3JXWFBmSUNzRzZtWDdxZFUwZ3BxT1QzSHBidURqd0kxSW9KM3B5Qk14N3RHSk9YYjJVMV91dndFUHUwRmJGaTZ0SXREa2gyam5LTUZ4OFJOVWRnV1ZLdVVsQUZoN3QydFdXVlZCREZ2ZkRXTFN3eXJrd2Js?oc=5
 - 굿파트너2 : [9회 예고] “법 좀 배웠나 봐?” 김혜윤, 이항나와 마주 앉아 던진 돌직구 (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN2pLenlCV21BQ0xpUUFJRk4tcWFDRWNBRnJzVjZvOFFtYjVYZ29PM1VpYUdEazE4VjBfVl9EZTlfLWo5VVZGSjdmSkZ6dWM1WXI3bS1iU2NBdVFoOWtEcEk1X2xuclRZYzNqZmhDWTQ1MnZ2cFVlTVN5SzFpN2g1WHZkRk5mRDNp?oc=5
 - [TF초점] '복면가왕', 장수 예능의 이유 있는 변신 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aSl9SdFVUbEl5QVlCYWtNcVZ2RWtsRnp4MXo2RE16UXNGTUJuUW1kWlVXY2JwdEVNSkxZNm40SThHNnpUMHIycGN1STNIckxJN000dXNQZklSVTd30gFXQVVfeXFMTV82Z2REay0zV1RQd3RXdFhjOXB2Unl4ZE9raTQ5UHpMTmlfNzM4OThOM0JGblZQY0xKREdKR1JhMGtYS0xrYkJWeTl6cXl6R1NoNng4V1Zj?oc=5
+- 개리 "연예계 싸움 최강자? 오반·이재윤" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4M2ZoYkswMFFEWXEtOXpScURyYjlyX1JDcUR4YTI3S05nSGZvaXhoam10R28wclg0RWJuZjdHYjRvNXNMdjl0ZDloWC0zYV9SZnRkVWRzSXgxdzZWdW5iZdIBeEFVX3lxTFBCYjYybDZ5eGRva2FLcGREX3RFcWdjeTgyTFh2NWU2Y2d0aFBuellka1VtZGs1T09hOXNHODRYRHVLS2lzSmpTai1ZZXZRZkZHdGFsQ0d6SWZwT3F0cm9jTHQ2SHhlTlJTS1IzSG1RUkJjWWlVdVc3QQ?oc=5
+- 재벌남과의 로맨스 어쩌나…中 숏드라마 20만 건 삭제에 업계 '비상' (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUX0tvMjhNZnBNbkhjeVRIWHBWa094TmdmczFjMGQwLWJKbzg5YXoyTVBqWmRNdFpLTjlaYU9QNWMwYVlSWjVTbDB5VnhCcDktSXNXMTRzRHhKa2wtUENicNIBeEFVX3lxTE1LSVhYUldJSWh5OUF0azhhNW54dkZQY3k1VmtEZ1NhdkZ1RTVkRXFVX3FjdFJEZnRLSnI4VmhxYWpnSnJKaEsxYzhYOHJoeDk2djFYNTB5UUZCajY2R3cxQ3FrbGFIdkY0SF9nYS1wTDBIamtXcGFZUg?oc=5
+- 최미나수, 미니원피스로 뽐낸 각선미…발레·필라테스로 체력 관리 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwWjVKZ3g2SlN3NjV4Yl9lajlUa2kxRDZPTWpLdVp3SjRjV2Fkckk0MG84cVNMU2F2UGM0YkJZTERYWk5lQ0MyZUhIdi1FajZYVWpNU3JFYUhsUFh2bEdwdtIBeEFVX3lxTE05UDNkLXFDanpWSkkybTJPdUdRUThuQ2lDeHg1YmZjQkNZd2w0RnZpYVhNeVotZ2FjNWgxQ0E4WlZQb04zdjNCRlVPZHpzdzR2azN4QlNpdXMyN2Ffdm5HblJjcV81ZEFueXptYmhwUWptLU9rTWFEcw?oc=5
 - 산전수전 다 겪은 이승기 "강호동 보호 속 예능, 세상에 착한 사람만 있는 줄…" [MD리뷰] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UZXZYV2dBcTFscFVHMWVzUUN1c0Fsdjh2YW85OGRkVWlCZ1dVYmNRWC1ZSEhQUTUwR0NwWEJIdmpQbzZpb3V3WFJZQ0phb3Zxb292VGwzbGE2dGRhR2ZxX3RkcGVEQQ?oc=5
 - '그알' 처남 사망 사건 재판 중 사라진 매제…10년 뒤 아내는 유기치사 무죄 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HYzNkUE5XZmcwX3F0d2VJYUJINmMxUVYzMGdMWktuamJOVHpjS01sRjdwUXA3ZlpSTHplMU5EbDA5bUQzSldnTVdGLTBCRFNtYTUyMzJmVW9oSkpIcUxKMkx4Y3lEdw?oc=5
 - ‘굿파트너2’ 7회 시청률 14.8%…자체 최고치 기록 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE52R3FZMHcwZXNNYmhRQV92UkhDMVlHdzhKV09XSUFBVXBnOU5UV085TVBTSjdsclRVU0hfaFJYYTNURUZ0RFZrQlpLSQ?oc=5
 - 굿파트너2 : [목격 엔딩] 김혜윤, 엄마 몰래 뒤쫓아 도착한 현장에서 마주한 충격적인 불륜 상대 (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTE14aFpaQlFBSy1oZVpFN1FTNEFGa3k1RkdHX1NVbmJ0bjVZb29DNURHVmhIMVhoMjZ1NzBvUEFVYVlvVXRyRUotekNyN3J5aG54b3ZkMVhKc0ZfUUNxZmV3Z3FQWEwwYTIyWHVid3pSN0dodWxNOTVr?oc=5
 - ‘라인의 법칙’으로 문 연다…MBC, 신민아·박은빈·송강 총출동 2027 라인업 공개 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VLWFhYnYtcVg0YkkzdmlKbDlsYW5iNjRoYnZaRC1FZGVHdUNOdTBvRGNNdE8xSWV1TTQ4V2V5cUtIclRuR3lpY2l0UzBkTVFiTVh0OXZR?oc=5
-- 굿파트너2 : 지승현, 유나의 ‘아빠 실격’이라는 단호한 문자 내용에 충격과 함께 무너지는 마음 (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTE43cF9QelhUNDZGMk1idVIxRWhJWkFVdWQ1aVV0LTdMUWtUWld0TVJXdjd0dnhqRVg5WmMxbks1Z2djRm45UG9HMURBMG1fOWdCX25LYVYtUFI0T1FWNUtzeHF6UFgxNkdGbTJrT2dzMlpTd2NLVG5J?oc=5
+- 장나라 “두 분은 한 팀이 아닙니다”...의뢰인에 선그어 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vYVY3SFJvRDcwWVgxeURWOVYtUjhHcHZvQktGQVNNZmpDaDMxalVEcHlyUFE0WTU5YTJ0RXBsbWM2d1dBeVZwSVlaSk5NT3lJTmFyNjd6al9HYk1iWEdGSVpScnd3Zw?oc=5
+- '나 혼자 산다' 기안84, 지예은 청첩장 받았다…"네가 시집을" (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE5DZm52NjdIZGFRWTV5NWNjWllKXzlGcHJkc1JVOUZKN29QRFkzbUphUWxocGFuUGVfZzA0UWJKOE5lZ1RNSkZxeGhYZUF2b3laelVqajFfMElIeFptOXc4SEhSRVVyV3V5OS1zWDhNazdISkXSAXhBVV95cUxPU3BpRDJQR0pYajBmMG5NQ1V1ako3ZFdnMnNMS21fTFIyUDRXOFV2U3NleERRNldhNEJERFQyT2hSaEdOOUVIdjJHZkJhNEVCZnJ6ODE5OXFOUENxdVRLRzdtVzE0V0s3cDZuM1FBNzdpb2Iyc3FJX08?oc=5
 - 유나 "부모와 남남 될 수 있나" 질문에 김혜윤 “언니도 그러고 싶을 때가 있었어” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5cTJweVFKMTdMRDZlOTdkdlpoVW1CbHN2UmFiZ3cwc0J6cVFBaDRCM2dLMTUzNmVsMU8zcEhZOHBRRDV4WTNBNC05bTNLMzRIcEZVMjctb1pseHR3WDgwa3Y5OWY5QQ?oc=5
+- 송혜교가 충격을 안겨줬다. (Vietnam.vn) https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BV0FPaUV2VjZIZVJCRXBTb3JwcEhWWE94RTBnRFBDMlAwSGpHVjdHT3FXZEJOUkdQaUdJZlZJN205T2dHSk5LODN0UXdpRXZfV2lEU3BJX3BaQQ?oc=5
 - 첫방 나흘 만에 OTT 1위…3회 5.9% 찍은 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JZ0o2dllYYUlkVlQ5OUVMSzAxR1RXekNrYlRFakg1c3ljaGdoTkdna0dRTnYyQ0dsWk5vMm9uS3FNVEJVRjd4M0RwU0VJQm15MmVuTnR3?oc=5
 - 김혜윤, 친부 의혹 꺼내자 의뢰인 발끈…장나라 “며칠 기다려 봅시다” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vbHJTRkJJRkx4MlA5bVJjVi1EYkhDdDhtOWIxdjhJR0d6ek9wc3JpQlludkNMYzJ6dVVELVpKSDNvM2xnRWpDa0t3eG0tQlkzOUVXRVhHeFhybXRlY0hjbDdfbVE0QQ?oc=5
 - 폭탄주 제조하는 '10준수'와 깍듯한 윤후 근황 공개 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE9DRi1YVk5aOThpdm9wbzluaHd2VE41NE9fOVpQYmNtVGRnNkRvQ2c0clAzUmJMcEJrZ29neEQtc0d6aFlpc3pMdUNqR21XYUExZG9MRmNRVk5Zeld5VVFVVWRpWHdBcFlOTmJmRTBR?oc=5
@@ -41,15 +53,3 @@
 - 넷마블 마구마구 2026, 드라마 기프트와 맞손 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE94Nnh0czN6VDZFRWFPUm9uRDBlc3A0TXRqSTV3VkNxR0c1UHItTDZJdlVEd2xWbnJ4WHpwOW5UZEZMWmtua1hRM1pFOA?oc=5
 - ‘100일의 거짓말’ 속 조선총독부, 1층 빼고 CG였다 (미디어오늘) https://news.google.com/rss/articles/CBMicEFVX3lxTE1xSHl6RHlvQnlyNXFDSlpsZTB5YkRUTklCektiR1FBaW5GMzFIMUljbU5uUXhiUExzMDBWSW95eDhDdXdERk1OdktHUlJ4dk9leGhmMjdKX2hZbHVtek9FS1RPZnprOUZMV2hwUGZMaW0?oc=5
 - “괜찮아지진 않더라” 김혜윤, 유나의 마음 진심으로 다독여주며 쌓아가는 공감대↗ (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTE5kaXNvQWRXSURSODc4TDV0R0xIZHBLQlpmQmJDM2RiYkFmb2gyY0huS21tak1GWGFselg2Q2VBYWxQYnJuRHN4V3JxaDhCMDZPX18wNlJsUlFFb3VTeU16MXZ3TXBTTF93T3phWVZfZDFEOHV5QTF3?oc=5
-- 김우빈, 덕천고 야구부 둘로 갈랐다…“알아서들 해라” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HaEZ1RHRxUmlwTmFoR1ZTT0tBTEZmeHl3dkVWVS1GdWtBZ3pDaFJwQWtsbXFpNndBQmtJT1FpV0h3Z2hPeV9aQ255d3NJYXhYV2JtWG9BVnY2bnpsQmEtaHo1cFRxQQ?oc=5
-- “연락처 필요했거든요” 박해진, 부탁하러 찾아온 김혜윤과 서로 맞바꾼 의뢰인 연락처 (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTE1yUkJnOHR3b0NoRjVPdTExbUh3Q01BeTRzcGRFZ0RmajFxZDQtSG5wYXVUZG1CaU5MMS1fVXJodHNfWTRYOUJKUXlELWdkUlZKX2E5WTM4MnhaODN3UFR4YUFrSjBCc1I4YVpVM2Q4T0hhOTBoQ0M4?oc=5
-- [유석재의 돌발史전 2.0] 1993년 KBS ‘연개소문 실종 사건’의 전말 (조선일보) https://news.google.com/rss/articles/CBMilAFBVV95cUxQRkJTSXpOcUxsWV9lRm90TlJBbkVWUFE0LW95QjRYZUp0RXlwWmFHSFVsTlQ4WGczSXF2WV93T0w4SVJMdU5SRWdaalJWckxmU0thb1J3QWlTdEZRVjllaXF5RnI2MGZWdnBmOW9pRmUtVDBHM0FfeWMzYlltY3VVMi1wVEZXZWhDTHdCb0ZkM0RUM2lD?oc=5
-- '그것이알고싶다(그알)' 대구 보험 사망 사건의 진실 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE9HZ2xQQmVkZDRwQlVOLXBGM1hTamZNRHRxcWVzOEd3OHdCRGNmZzVHVFdtTkZkNmpFUjNtVmYxWWlTTXpDX3B6TjFPSXhuazVScS14ZmtNNExKaU1NTjVLR1NJNFZEOWx4Tk9VNnhR?oc=5
-- 가수 Tang Duy Tan이 Bich Phuong에게 프로포즈했습니다. (Vietnam.vn) https://news.google.com/rss/articles/CBMickFVX3lxTFAxOGpnWDY3WmNRV3dGLU9MWWMzQ3lWeEZHaFR3MVE2eHd6M1dzV2k2MThBZE9lOWF3eGltQ1R3Tmd1eW5KSWhnakNRczRZd1ZWSnY3bnJHZjl6MC1VcXRWb0lKc0RQLUtZWmJYQXZvNHZUUQ?oc=5
-- 김우빈, 20명 중 14명 방출 후보로…“우리 이제 다 같이 야구 못 해요?” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE45aW5XX1VQQ2Q0WkE4Q3J3RGMwaXd5Sl9xRFc5di1YOUJPZ1pJREVkcVYzNUVhZm9oT0pqM2dITHBNc1l1OUNSSVRrc0FVLTF0MjU2MGZTOFY0M19GR2I3eEJnZ3F6dw?oc=5
-- MBC ‘전참시’ 엄지원, 배현성·차강윤과 ‘대리수능’ 촬영 뒷이야기 (뉴스인스타) https://news.google.com/rss/articles/CBMiY0FVX3lxTE12b0xBeUtqejFPanFKeEFpelpmRFBsU0MwRW5XRTJPdkF5dklwaHRhLVhqM1ZpNWNBYmZvWHNTR25aZFpSV3FlSUQyN0xxQWZ3dGxieENCRmFaYmxpb1dvUVh4NA?oc=5
-- 서은수, 김우빈 퇴부서 즉각 처리 지시에 “여긴 네 야구 교실 아냐” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BMjhwSUk5VWxvcTZMbFBVNmc2NnFvTFp4YTNqSG1QdTM0M1RMOGtPaVRuQXVkMHBQWDNkMXBnOUhtYk5vSm0wTzhMQ0RwUk8zN203NksxMElNMlUyNzBIX3o5akRPZw?oc=5
-- 박현호 "딸 서원이, 태어날 때부터 혈관종 있었다" 고백 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE9TZVhieWtzWk9ZZDl1aV9jTmlBUHZMSVVwY082Z0hDa2VQcUNUR1lnZlEzSE9BT3duQW9aOGtQQ3JKS2YtZDYwLUV2ZFQ5ZzZaT3ZpMUFPVVhySmozci1uOXBUSDJTUkM2M2V1dDRR?oc=5
-- 윤유선, 안희연 희생 알아준 쌍둥이에 울컥 “헛산 게 아니네, 우리 규림이” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FcFJsRVI0d1YwbDFWWWpZRmlFRndOeDRYT3JMdWVMZDNfeXFNdTRkZVBTTVU5bjdsWG9XSWJ6VDNBZmNWRjNYNUFSYm4yYXk0M3hoRm5qUkdic2VmeU53SWpNaFJGQQ?oc=5
-- 윤하빈, 안희연 떠나 친부모에게 간 이유 “엄마가 경찰에 잡혀갈까 봐요” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qaWhGOUo2bDFjZDlvU24wdHA5aThlU2ZjOWRoRG83OXp2cFhJQk1qQWdObEs3LVdKdmpHWmdpTlNWSjZBcGNvM2lVRklRdjBraWZvZXAwdjR0WmNmdEVyM3VJWk5SUQ?oc=5
-- ‘기프트’ 차빈·한시현·김용하, 실제 야구선수 출신 배우들이 그라운드 채웠다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE03Zk5qM016TWh3c0NwLTdzTE94Rl94dXdYcW9IWnA2c0ZCbUNSdWkya0hJamNlY1JLSHpKNGdHaTVLRl91UTMxQ1k5OGNBWlM0REVWNmVR?oc=5

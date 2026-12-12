@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-13T00:08:41.505090+09:00",
+ "updated": "2026-12-13T01:08:32.917060+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 158,
+   "count": 159,
    "angles": [
     "방법",
     "추천"
    ],
    "items": [
+    {
+     "title": "대림하이퍼스가구, 취약계층에 '사랑의 김장 김치' 전달…따뜻한 겨울나...",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=406448",
+     "t": "2026-12-13T00:46:00+09:00",
+     "by": "fntoday.co.kr"
+    },
     {
      "title": "제주신화월드 행복공작소, 6년째 김장 나눔",
      "link": "https://www.jejumaeil.net/news/articleView.html?idxno=407671",
@@ -33,12 +39,6 @@
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893371",
      "t": "2026-12-12T21:38:00+09:00",
      "by": "hansbiz.co.kr"
-    },
-    {
-     "title": "KAI, 사천시·우주항공청과 '사랑의 김장 나눔' 사회공헌활동",
-     "link": "https://www.nocutnews.co.kr/news/6620801?utm_source=naver&utm_medium=article&utm_campaign=20261212210241",
-     "t": "2026-12-12T21:03:00+09:00",
-     "by": "nocutnews.co.kr"
     }
    ]
   },
@@ -240,44 +240,6 @@
    ]
   },
   {
-   "name": "인테리어",
-   "kind": "인테리어·가구",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "인테리어 쇼룸 전략 ① 삼익산업의 슈코·파키",
-     "link": "https://www.imwood.co.kr/news/articleView.html?idxno=42569",
-     "t": "2026-12-10T15:00:00+09:00",
-     "by": "imwood.co.kr"
-    },
-    {
-     "title": "시디즈, 모래빛 베이지 더한 'T80 듄그레이' 출시... 의자도 인테리어 취...",
-     "link": "https://www.insight.co.kr/news/585553",
-     "t": "2026-12-10T12:42:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "팬톤 ‘아쿠아 스플래시’, 2027년 패션부터 인테리어 까지 디자인 트렌...",
-     "link": "https://www.segye.com/newsView/20261210504315?OutUrl=naver",
-     "t": "2026-12-10T09:20:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "[유통의 창고화/①] 인테리어 덜어내고 가격 낮추고…창고형 매장의 경제...",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121229",
-     "t": "2026-12-10T09:08:00+09:00",
-     "by": "businessplus.kr"
-    },
-    {
-     "title": "똑똑한 우리집 인테리어",
-     "link": "https://www.koreatimes.com/article/11634604?utm_source=naver",
-     "t": "2026-12-10T00:12:00+09:00",
-     "by": "koreatimes.com"
-    }
-   ]
-  },
-  {
    "name": "관리비",
    "kind": "생활비·절약",
    "count": 4,
@@ -338,6 +300,38 @@
      "link": "http://www.finomy.com/news/articleView.html?idxno=269456",
      "t": "2026-12-10T10:56:00+09:00",
      "by": "finomy.com"
+    }
+   ]
+  },
+  {
+   "name": "인테리어",
+   "kind": "인테리어·가구",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "인테리어 쇼룸 전략 ① 삼익산업의 슈코·파키",
+     "link": "https://www.imwood.co.kr/news/articleView.html?idxno=42569",
+     "t": "2026-12-10T15:00:00+09:00",
+     "by": "imwood.co.kr"
+    },
+    {
+     "title": "시디즈, 모래빛 베이지 더한 'T80 듄그레이' 출시... 의자도 인테리어 취...",
+     "link": "https://www.insight.co.kr/news/585553",
+     "t": "2026-12-10T12:42:00+09:00",
+     "by": "insight.co.kr"
+    },
+    {
+     "title": "팬톤 ‘아쿠아 스플래시’, 2027년 패션부터 인테리어 까지 디자인 트렌...",
+     "link": "https://www.segye.com/newsView/20261210504315?OutUrl=naver",
+     "t": "2026-12-10T09:20:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "[유통의 창고화/①] 인테리어 덜어내고 가격 낮추고…창고형 매장의 경제...",
+     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121229",
+     "t": "2026-12-10T09:08:00+09:00",
+     "by": "businessplus.kr"
     }
    ]
   },

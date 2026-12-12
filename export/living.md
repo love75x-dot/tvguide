@@ -1,15 +1,15 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-13 00:08 (한국 시간)
+갱신: 2026-12-13 01:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 158건) · 많이 다룬 방향: 방법, 추천
+- **김장** (계절 살림, 기사 159건) · 많이 다룬 방향: 방법, 추천
 - **난방** (계절 살림, 기사 42건) · 많이 다룬 방향: 추천, 주의, 방법, 절약
 - **가습기** (계절 살림, 기사 13건)
 - **곰팡이** (청소·세탁, 기사 12건)
 - **전기요금** (생활비·절약, 기사 6건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 5건)
-- **인테리어** (인테리어·가구, 기사 5건)
 - **관리비** (생활비·절약, 기사 4건)
 - **수납** (정리·수납, 기사 4건)
+- **인테리어** (인테리어·가구, 기사 4건)
 - **트리** (인테리어·가구, 기사 4건) · 많이 다룬 방향: 추천
 - **결로** (청소·세탁, 기사 3건)
 - **보일러** (계절 살림, 기사 3건)
@@ -33,6 +33,9 @@
 - 할인행사: 블프, 코세페, 십일절
 
 ## 최근 리빙 소식
+- 대림하이퍼스가구, 취약계층에 '사랑의 김장 김치' 전달…따뜻한 겨울나... (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=406448
+- [위키꿀팁] 남은 절임배추 보관법, '지퍼백'에 소분해 냉동하면 국에 쓰... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182742
+- 한강뷰 펜트하우스 떠난 엄지원, 직접 꾸민 새 집 공개‥화장실 휴지까... (newsen.com) https://www.newsen.com/news_view.php?uid=202612122259056110
 - 제주신화월드 행복공작소, 6년째 김장 나눔 (jejumaeil.net) https://www.jejumaeil.net/news/articleView.html?idxno=407671
 - 군산 곳곳서 취약계층 겨울나기 성금·백미· 김장 김치 이어져 '훈훈' (jeonmin.co.kr) http://www.jeonmin.co.kr/news/articleView.html?idxno=452171
 - [위키 꿀팁 ] 비누 넣을 '양파망'은 냄새부터 맡아 보세요…버릴 망이 걸... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182724
@@ -50,6 +53,3 @@
 - 크리스마스 트리인 줄 알았는데…홍현희, 이게 치마라고? (xportsnews.com) https://www.xportsnews.com/article/2228453
 - [위키 꿀팁 ] '계란판' 칸막이가 젖거나 구겨졌다면 소독하지 말고 버려야... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182686
 - [단독] 41억 쏟은 인천 9경 ‘빛의 거리’ 내년 불 꺼지나…연간 관리비... (kyeonggi.com) https://www.kyeonggi.com/article/20261207580347
-- 김장 나눔에서 경제적 자립으로…장애인 AI·스마트팜 일자리 추진 (newswhoplus.com) https://www.newswhoplus.com/news/articleView.html?idxno=76870
-- 케첩통 버리지 말고 '반으로' 잘라 보세요... 분명 집안 곳곳에서 쓰입... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181825
-- 집에 있는 종이컵을 삼각형 모양으로 잘라 보세요... 살림 난이도 확 낮... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182134

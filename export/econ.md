@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-13 00:08 (한국 시간)
+갱신: 2026-12-13 01:08 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 39곳)
    - "GTX 호재 믿고 집 사도 될까"…부동산 전문가가 '신중론' 펼친 이유 https://www.newsis.com/view/NISX20261211_0003904814
@@ -29,10 +29,10 @@
    - 美 증시 야간거래 첫 주 53조원…반도체 3배 ETF SOXL 1위 http://www.kjdaily.com/article.php?aid=1797088158695202276
    - "마통 뚫어 물타기했다가 수억 날려"…증시 조정에 '빚투족' 이중고 https://www.newsis.com/view/NISX20261207_0003899080
    - 트럼프 관세·통화·AI투자 우려...美증시↓·코스피 5064 추락 http://www.breaknews.com/1259424
-8. **금리** (언론사 14곳)
+8. **금리** (언론사 15곳)
+   - 국제 금값, 달러·美 국채 금리 하락에 1.2% 반등 https://www.g-enews.com/view.php?ud=2026121220191316339a1f309431_1
    - 은행 주담대 금리 5% 육박에 아파트 분양 시장 한파 예고 https://www.theguru.co.kr/news/article.html?no=110854
    - [뉴욕증시 주간전망] 연준 금리 인상 후폭풍…오라클·마이크론 실적 주... https://www.thefairnews.co.kr/news/articleView.html?idxno=97425
-   - ‘19년 집권’ 네타냐후 실각…“유가· 금리 ·증시 나비효과 주목” [투... https://biz.heraldcorp.com/article/10966974?ref=naver
 9. **트럼프** (언론사 13곳)
    - 트럼프 관세·통화·AI투자 우려...美증시↓·코스피 5064 추락 http://www.breaknews.com/1259424
    - 트럼프의 금리 인하 압박에도…연준 이사는 '삭제 버튼' http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612120037&t=NN
@@ -47,6 +47,12 @@
 - 성주군, 민생안정 지원금 내달 18일부터 신청 (마감 2027-02-05) https://www.seongjuro.co.kr/news/view.php?idx=61595
 
 ## 최근 24시간 소식
+- 국제 금값, 달러·美 국채 금리 하락에 1.2% 반등 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121220191316339a1f309431_1
+- “싸고 화려했던 시절 끝나”…라스베이거스 위기 (koreadaily.com) https://www.koreadaily.com/article/20261212080028385
+- 몬터레이베이수족관, 표적으로 동물별 먹이 자리 구분 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=421092
+- 코스피 한 주 3.38% 조정 5,064…뉴욕증시 2~3%대 약세 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=635827
+- 미국 "중국 국방비 1조 달러"...3배 부풀린 이유는? (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612130040132989
+- 서학개미, SOXL 6천696억원 순매수…주가는 33% 급락 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797089098695203276
 - 삼성전자·SK하이닉스 인버스 ETF 13% 안팎 상승…로봇 ETF 강세 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797088704695205276
 - 원전주 일제히 약세…두산에너빌리티 4%대 하락, 애프터마켓선 낙폭 줄... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=635826
 - 美 증시 야간거래 첫 주 53조원…반도체 3배 ETF SOXL 1위 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797088158695202276
@@ -71,9 +77,3 @@
 - "나라에 물려줄 재산 남기지 마세요"… 연금 전문가가 꺼낸 노후 전략 (newsis.com) https://www.newsis.com/view/NISX20261209_0003902255
 - '나인투식스' 박민영의 이웃들…BTS 뷔·박서준·차은우·아이유·지드래... (newsis.com) https://www.newsis.com/view/NISX20261212_0003906522
 - "백수라 양육비 절반 깎자"던 전남편…알고 보니 재혼녀 명의 '대박 카페... (newsis.com) https://www.newsis.com/view/NISX20261211_0003904740
-- 학생 가르치다 50세에 9급 합격…대덕구 '늦깎이 공무원'에 응원 쏟아져 (newsis.com) https://www.newsis.com/view/NISX20261211_0003905564
-- 연금복권 720+ 345회 당첨번호 조회 1등 4조 408182 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3086599
-- 부산·양산 25분 생활권 열린다…도시 철도 양산선 31일 개통 (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=91388
-- 창원시, 국화축제 1215억 소비 효과…첨단소재 산업 '미래 승부수' (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=91387
-- 블랙야크, 미드 다운 신제품 출시 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=893369
-- 화순전남대병원 재지정 탈락 위기... 조국혁신당 "지역 암환자 치료권 ... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=519364

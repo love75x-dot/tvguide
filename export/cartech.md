@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-13 00:08 (한국 시간)
+갱신: 2026-12-13 01:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **현대차그룹** (언론사 54곳)
    - 현대차그룹, 미래차 전환 정조준…8.5조 '상생 드라이브' http://www.hansbiz.co.kr/news/articleView.html?idxno=893330
@@ -29,9 +29,9 @@
 ## 지금 화제인 차
 - **렉스턴** 기사 47건 · 출시, 리콜
 - **G90** 기사 15건 · 출시
-- **넥쏘** 기사 6건
 - **싼타페** 기사 6건
 - **스타리아** 기사 4건 · 출시
+- **넥쏘** 기사 4건
 - **PV5** 기사 3건
 - **토레스** 기사 3건
 - **액티언** 기사 3건
@@ -58,7 +58,7 @@
    - NHN와플랫, API 해킹 ...이름·주소·생년월일 등 10종 유출 https://www.nbntv.co.kr/news/articleView.html?idxno=4028902
    - AI 해킹에 일상 마비되면…현금부터 비밀번호까지 '생존법' https://www.jnilbo.com/news/articleView.html?idxno=90000092679
    - 풀무원 온라인몰 '샵풀무원' 해킹 …고객 개인정보 무단 조회 https://www.digitaltoday.co.kr/news/articleView.html?idxno=722249
-2. **유출** (언론사 38곳)
+2. **유출** (언론사 37곳)
    - 계단뿌셔클럽, DB 5일간 무단 접근···회원 개인정보 유출 https://www.nbntv.co.kr/news/articleView.html?idxno=4028903
    - 샵풀무원 57만 명 정보 유출 , 39만 명이 휴면 회원…공동현관 비밀번호... https://www.wikitree.co.kr/articles/1182732
    - NHN와플랫, API 해킹 ...이름·주소·생년월일 등 10종 유출 https://www.nbntv.co.kr/news/articleView.html?idxno=4028902
@@ -80,6 +80,7 @@
    - 이재용 장녀 이원주, 삼성 아닌 구글 입사…데이터 과학자로 첫발 https://www.thepowernews.co.kr/view.php?ud=202612121445297476de3f0aa1be_7
 
 ## 최근 자동차·오토바이 소식
+- 테슬라 사이버캡, 오스틴선 취재진 없이 조용히 데뷔…마이애미선 200대... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182739
 - 삼성전자·SK하이닉스 인버스 ETF 13% 안팎 상승…로봇 ETF 강세 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797088704695205276
 - [한준호의 모시모시] 혼다, 49세 엔지니어에게 미래를 맡기다 (ajunews.com) https://www.ajunews.com/view/20261212181006980
 - 현대 차, 일본서 전기 미니밴 ‘스타리아’ 출시 …최대 560㎞ 주행 (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=110984
@@ -99,9 +100,11 @@
 - '약수역 돌진' 운전자 구속영장 신청...급발진 주장 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612122025364448
 - 이규형, 오토바이 퍼포먼스→엔딩 포즈 '무대 장악'(놀뭐) [TV캡처] (stoo.com) http://www.stoo.com/article.php?aid=110340164084
 - ‘놀면 뭐하니?’ 95 서울가요제 개막, 이규형 오토바이 등장에 객석 부... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182708
-- 미국 "한국이 중국산 부품 세탁"…'한국 겨냥' 대체 왜? (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008890035&plink=ORI&cooper=NAVER
 
 ## 최근 IT 소식
+- 퀄컴·미디어텍 플래그십 칩값 20% 넘게 오르자 삼성 엑시노스 확대론 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182743
+- 테슬라 사이버캡, 오스틴선 취재진 없이 조용히 데뷔…마이애미선 200대... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182739
+- 영국도 잇단 사이버 공격 몸살…원자력청·항공사 피해 속출 (news1.kr) https://www.news1.kr/world/europe/6384866
 - 게이츠 ‘AI, 비트코인 암호 뚫을 수 있다’…증거는 없다 (coinreaders.com) http://coinreaders.com/278282
 - 아마존, 내년 모바일 AI 기기 시장 진출… AI 안경 내놓을까 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261212073632
 - 태성, 심텍 소캠 기판용 도금장비 첫 공급 (thelec.kr) https://www.thelec.kr/news/articleView.html?idxno=66736
@@ -119,6 +122,3 @@
 - NHN와플랫, API 해킹 ...이름·주소·생년월일 등 10종 유출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4028902
 - 전 국민 무료 '모두의 AI ' 15일 출시 …李 대통령 "우리 모두의 아이, 함... (wolyo.co.kr) https://www.wolyo.co.kr/news/articleView.html?idxno=322046
 - 오픈 AI ·아이브 첫 기기, 소비자 공개 2027년으로 밀렸다…판매 일정은... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182729
-- 코인베이스, 스테이블코인 수익이 3분기 순매출 26%…거래 수익은 44% 줄... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182727
-- 메타 개인 AI 에이전트 '뮤즈', EU 27개국 앱 1위 석권 (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436617
-- AI 에이전트가 바꾼 경쟁 공식…국산 AI 에 기회 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261211172924

@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-12 20:10 (한국 시간)
+갱신: 2026-12-12 21:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 168건) · 많이 다룬 방향: 주의, 방법, 추천
+- **김장** (계절 살림, 기사 167건) · 많이 다룬 방향: 주의, 방법, 추천
 - **난방** (계절 살림, 기사 42건) · 많이 다룬 방향: 추천, 주의, 방법, 절약
 - **곰팡이** (청소·세탁, 기사 15건)
 - **가습기** (계절 살림, 기사 13건)
@@ -9,8 +9,8 @@
 - **관리비** (생활비·절약, 기사 5건)
 - **동파** (계절 살림, 기사 5건)
 - **인테리어** (인테리어·가구, 기사 5건)
-- **트리** (인테리어·가구, 기사 5건) · 많이 다룬 방향: 추천
 - **수납** (정리·수납, 기사 4건)
+- **트리** (인테리어·가구, 기사 4건) · 많이 다룬 방향: 추천
 - **결로** (청소·세탁, 기사 3건)
 - **보일러** (계절 살림, 기사 3건)
 - **조명** (인테리어·가구, 기사 3건)
@@ -33,6 +33,9 @@
 - 할인행사: 블프, 코세페, 십일절
 
 ## 최근 리빙 소식
+- KAI, 사천시·우주항공청과 '사랑의 김장 나눔' 사회공헌활동 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6620801?utm_source=naver&utm_medium=article&utm_campaign=20261212210241
+- [기획취재② 농촌협약] 보은읍 농촌중심지사업, 62억 교부에도 집행률 ... (bzeronews.com) https://www.bzeronews.com/news/articleView.html?idxno=826717
+- [위키꿀팁] '양말'에 수건을 말아 넣어 보세요…현관 틈바람을 임시로 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182711
 - " 가습기 살균제 희생자는 있는데, 책임자는 없다" (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293720&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
 - 영천시 서부동 삼소담봉사단, 김장 250포기 취약계층 60세대 전달 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780115
 - [위키 꿀팁 ] '페트병' 바닥을 잘라 구멍을 내 보세요…비누가 물에 불지... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182699
@@ -50,6 +53,3 @@
 - [동정] 권현준 우주청 차장, KAI 등과 "사랑의 김장 나눔" (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261212143415
 - 한컴그룹, 지역 취약계층에 김장 김치 나눔 (yna.co.kr) https://www.yna.co.kr/view/PYH20261212038100371?input=1196m
 - 영암소방서, 월출산 인근 화목보일러 가구 소화설비 설치…산불 예방 강... (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202612120836147238caa2b7671d_7
-- 포항 용흥동 새마을단체, 어려운 이웃 위해 김장 담가 (kbsm.net) https://www.kbsm.net/news/view.php?idx=545591
-- 청리움 김장 행사, 김치에 담은 온정 (yna.co.kr) https://www.yna.co.kr/view/PYH20261212038000371?input=1196m
-- 도드람 자회사, 전국 3개 권역 연탄 배달과 이천 김장 봉사로 온정 나눔 (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=105721

@@ -1,11 +1,12 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-12 20:10 (한국 시간)
+갱신: 2026-12-12 21:10 (한국 시간)
 ## 지금 뜨는 요리
 - **반전** (편스토랑)
 - **만능김치양념** (편스토랑)
 - **닭곰탕**
 
 ## 최근 방송·유튜브 레시피 기사
+- 안성탕면에 죽순 통조림을?…대만 SNS서 화제 된 이색 레시피 (kpinews.kr) https://www.kpinews.kr/newsView/1065614674008626
 - 일본 정월 음식 홍백나마스, 무와 당근으로 만드는 법 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=420942
 - 차승원, 닭곰탕이 빨갛다고? 임영웅도 반한 닭곰탕 레시피 공개 ..."해장... (joynews24.com) http://www.joynews24.com/view/2036675
 - 네스프레소, 연말∙홀리데이 분위기 더할 홈파티 커피 레시피 3종 공개 (enetnews.co.kr) https://www.enetnews.co.kr/news/articleView.html?idxno=57394

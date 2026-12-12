@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-12T20:10:53.388131+09:00",
+ "updated": "2026-12-12T21:10:48.155185+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 60,
+   "count": 59,
    "angles": [
     "부작용",
     "에 좋은",
@@ -88,7 +88,7 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 16,
+   "count": 15,
    "angles": [
     "에 좋은",
     "먹는 법"
@@ -172,12 +172,18 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 10,
+   "count": 11,
    "angles": [
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "혈압·콜레스테롤 관리 로 합병증 예방 [헬스]",
+     "link": "https://www.mk.co.kr/article/12226289",
+     "t": "2026-12-12T21:01:00+09:00",
+     "by": "mk.co.kr"
+    },
     {
      "title": "뇌 소혈관질환, 혈압· 혈당 함께 관리 하세요 [김태정의 진료실은 오늘도...",
      "link": "https://www.segye.com/newsView/20261208520021?OutUrl=naver",
@@ -201,12 +207,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630941",
      "t": "2026-12-11T11:34:00+09:00",
      "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "관절도 지키고 혈압도 낮추고…고혈압에 좋은 운동 은 [출근길인터뷰]",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261211080250TiR",
-     "t": "2026-12-11T08:04:00+09:00",
-     "by": "yonhapnewstv.co.kr"
     }
    ]
   },
@@ -215,9 +215,16 @@
    "kind": "운동·생활",
    "count": 9,
    "angles": [
+    "효능",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "송가인 \"배는 없어야 예쁘다\"…공복 다이어트 효과 는",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906366",
+     "t": "2026-12-12T20:19:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "다이어트·건강식 ‘누에콩’ 먹은 아이들⋯황달·콜라색 소변 등 증상...",
      "link": "https://kormedi.com/?p=2923727",
@@ -241,12 +248,48 @@
      "link": "https://www.newsis.com/view/NISX20261207_0003897952",
      "t": "2026-12-12T00:00:00+09:00",
      "by": "newsis.com"
+    }
+   ]
+  },
+  {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "에 좋은",
+    "부작용",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "혈압·콜레스테롤 관리 로 합병증 예방 [헬스]",
+     "link": "https://www.mk.co.kr/article/12226289",
+     "t": "2026-12-12T21:01:00+09:00",
+     "by": "mk.co.kr"
     },
     {
-     "title": "싱글벙글 뛰어야 지방 소모…슬로조깅이 다이어트 에 좋은 결정적 이유",
-     "link": "https://www.hankookilbo.com/news/article/A2026121111320001986?did=NA",
-     "t": "2026-12-11T14:01:00+09:00",
-     "by": "hankookilbo.com"
+     "title": "“뜻밖의 콜레스테롤 개선 효과”… 운동 후 ‘사우나’ 하면 좋아",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102396.html",
+     "t": "2026-12-11T20:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "[고지혈증의 경고 4] 콜레스테롤 높으면 심장이 위험하다",
+     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215292",
+     "t": "2026-12-11T15:16:00+09:00",
+     "by": "100ssd.co.kr"
+    },
+    {
+     "title": "겨울에 달라지는 콜레스테롤… 심혈관 질환자, 관리에 더 신경써야",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101289.html",
+     "t": "2026-12-11T13:13:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "중년기에 체중 5% 넘게 줄여 유지한 과체중 성인, 62세 혈압·콜레스테롤...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630566",
+     "t": "2026-12-10T18:18:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -290,48 +333,6 @@
      "link": "https://www.nongmin.com/article/20261209500137",
      "t": "2026-12-10T19:10:00+09:00",
      "by": "nongmin.com"
-    }
-   ]
-  },
-  {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "부작용",
-    "효능",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "“뜻밖의 콜레스테롤 개선 효과”… 운동 후 ‘사우나’ 하면 좋아",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102396.html",
-     "t": "2026-12-11T20:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "[고지혈증의 경고 4] 콜레스테롤 높으면 심장이 위험하다",
-     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215292",
-     "t": "2026-12-11T15:16:00+09:00",
-     "by": "100ssd.co.kr"
-    },
-    {
-     "title": "겨울에 달라지는 콜레스테롤… 심혈관 질환자, 관리에 더 신경써야",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101289.html",
-     "t": "2026-12-11T13:13:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "중년기에 체중 5% 넘게 줄여 유지한 과체중 성인, 62세 혈압·콜레스테롤...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630566",
-     "t": "2026-12-10T18:18:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "콜레스테롤 관리에 특히 좋다… 밥에 꼭 넣어야 하는 '이 곡물'",
-     "link": "https://www.wikitree.co.kr/articles/1182105",
-     "t": "2026-12-10T15:20:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },

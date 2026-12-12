@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T20:10:53.388131+09:00",
+ "updated": "2026-12-12T21:10:48.155185+09:00",
  "car": [
   {
    "name": "현대차그룹",
-   "count": 59,
+   "count": 57,
    "items": [
     {
      "title": "현대차그룹, 미래차 전환 정조준…8.5조 '상생 드라이브'",
@@ -39,8 +39,26 @@
   },
   {
    "name": "중국산 부품",
-   "count": 27,
+   "count": 26,
    "items": [
+    {
+     "title": "“싸구려 중국산 부품으로 미국 위협”…美 무역대표부 이번엔 韓 자동...",
+     "link": "https://www.mk.co.kr/article/12232713",
+     "t": "2026-12-12T20:35:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "미국 \"한국이 중국산 부품 세탁\"…'한국 겨냥' 대체 왜?",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890035&plink=ORI&cooper=NAVER",
+     "t": "2026-12-12T20:14:00+09:00",
+     "by": "sbs.co.kr"
+    },
+    {
+     "title": "중국산 부품 쓴다며 '원산지 세탁'‥美, 25% 관세 카드로 한국에 중국 견...",
+     "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000102_37004.html",
+     "t": "2026-12-12T20:10:00+09:00",
+     "by": "imnews.imbc.com"
+    },
     {
      "title": "미 무역대표, \"한국이 중국산 부품 세탁…해 끼쳐\"",
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546917",
@@ -52,30 +70,12 @@
      "link": "http://www.yonhapnewstv.co.kr/news/MYH20261212152940Ssq",
      "t": "2026-12-12T15:30:00+09:00",
      "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "그리어 美무역대표, \"한국이 중국산 부품 세탁…미국에 해 끼쳐\"",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=209697",
-     "t": "2026-12-12T10:00:00+09:00",
-     "by": "tfmedia.co.kr"
-    },
-    {
-     "title": "미 무역대표 \"한국, 중국산 부품 세탁…미국에 해 끼쳐\"",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261212090951k8B",
-     "t": "2026-12-12T09:10:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "美무역대표, \"한국이 중국산 부품 세탁…미국에 해 끼쳐\"",
-     "link": "https://biz.sbs.co.kr/article_hub/20000352345?division=NAVER",
-     "t": "2026-12-12T08:09:00+09:00",
-     "by": "biz.sbs.co.kr"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 26,
+   "count": 25,
    "items": [
     {
      "title": "교통안전공단, 전기차 배터리 화재 감지·경고·조기 진압 절차 시연",
@@ -146,6 +146,42 @@
    ]
   },
   {
+   "name": "관세",
+   "count": 22,
+   "items": [
+    {
+     "title": "기아·삼성전자·LG전자·포스코, 멕시코 생산기지 새 관세 변수",
+     "link": "http://sateconomy.co.kr/news/view/1065614536546277",
+     "t": "2026-12-12T21:06:00+09:00",
+     "by": "sateconomy.co.kr"
+    },
+    {
+     "title": "미국 과잉생산 관세 예고···대구 '절반 대상', 경북 '전기·기계' 비상",
+     "link": "https://dgmbc.com/NewsArticle/877426",
+     "t": "2026-12-12T20:33:00+09:00",
+     "by": "dgmbc.com"
+    },
+    {
+     "title": "중국산 부품 쓴다며 '원산지 세탁'‥美, 25% 관세 카드로 한국에 중국 견...",
+     "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000102_37004.html",
+     "t": "2026-12-12T20:10:00+09:00",
+     "by": "imnews.imbc.com"
+    },
+    {
+     "title": "[Biz&Law] 한서실업 멕시코 법인, 노동권 침해 의혹… 美 관세 정산 중단",
+     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733325",
+     "t": "2026-12-12T13:30:00+09:00",
+     "by": "the-biz.co.kr"
+    },
+    {
+     "title": "캐나다, 美 관세에 흔들리는 車산업 살리기…스텔란티스에 4400억원",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906344",
+     "t": "2026-12-12T12:24:00+09:00",
+     "by": "newsis.com"
+    }
+   ]
+  },
+  {
    "name": "마세라티",
    "count": 18,
    "items": [
@@ -180,49 +216,25 @@
      "by": "edaily.co.kr"
     }
    ]
-  },
-  {
-   "name": "자율주행",
-   "count": 16,
-   "items": [
-    {
-     "title": "마이크론(MU), 차량용 LPDDR6 샘플 출하… 자율주행 ·로봇 겨냥",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851389",
-     "t": "2026-12-12T15:20:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "자율주행 , 미국·중국은 무인택시 달리는데 한국은 왜 뒤처졌나",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299428",
-     "t": "2026-12-12T10:24:00+09:00",
-     "by": "topstarnews.net"
-    },
-    {
-     "title": "역대 최대 규모 모빌리티 전시… 자율주행·SDV 상용화 시험대 [미리보...",
-     "link": "https://www.newsis.com/view/NISX20261211_0003905773",
-     "t": "2026-12-12T08:00:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "테슬라 FSD 유럽 시장 확대 분수령…자율주행 소프트웨어 공동 승인 여...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851328",
-     "t": "2026-12-12T07:16:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "日 종합상사 韓 '풀스택 자율주행 '에 투자…밸류체인 공략 포석",
-     "link": "https://www.mt.co.kr/future/2026/12/12/2026121116134191968",
-     "t": "2026-12-12T07:00:00+09:00",
-     "by": "mt.co.kr"
-    }
-   ]
   }
  ],
  "moto": [
   {
    "name": "오토바",
-   "count": 22,
+   "count": 24,
    "items": [
+    {
+     "title": "이규형, 오토바이 퍼포먼스→엔딩 포즈 '무대 장악'(놀뭐) [TV캡처]",
+     "link": "http://www.stoo.com/article.php?aid=110340164084",
+     "t": "2026-12-12T20:20:00+09:00",
+     "by": "stoo.com"
+    },
+    {
+     "title": "‘놀면 뭐하니?’ 95 서울가요제 개막, 이규형 오토바이 등장에 객석 부...",
+     "link": "https://www.wikitree.co.kr/articles/1182708",
+     "t": "2026-12-12T20:14:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "오토바이 타고 등장한 북부대공…이규형, '95 서울가요제' 첫 무대 찢었...",
      "link": "http://www.tvdaily.co.kr/read.php3?aid=17970715191813300002",
@@ -240,18 +252,6 @@
      "link": "https://weekly.chosun.com/news/articleView.html?idxno=60686",
      "t": "2026-12-12T15:21:00+09:00",
      "by": "weekly.chosun.com"
-    },
-    {
-     "title": "청담동 아파트 배달 오토바이 통제 논란에…조국 “직업 낙인찍는 차별...",
-     "link": "https://www.mk.co.kr/article/12232551",
-     "t": "2026-12-12T10:58:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "주유소 기름 넣다가 ‘펑’…죽다 살아난 오토바이 운전자 [현장영상]",
-     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564129",
-     "t": "2026-12-12T10:02:00+09:00",
-     "by": "ichannela.com"
     }
    ]
   },

@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-12T20:10:53.388131+09:00",
+ "updated": "2026-12-12T21:10:48.155185+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 168,
+   "count": 167,
    "angles": [
     "주의",
     "방법",
     "추천"
    ],
    "items": [
+    {
+     "title": "KAI, 사천시·우주항공청과 '사랑의 김장 나눔' 사회공헌활동",
+     "link": "https://www.nocutnews.co.kr/news/6620801?utm_source=naver&utm_medium=article&utm_campaign=20261212210241",
+     "t": "2026-12-12T21:03:00+09:00",
+     "by": "nocutnews.co.kr"
+    },
     {
      "title": "영천시 서부동 삼소담봉사단, 김장 250포기 취약계층 60세대 전달",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780115",
@@ -34,12 +40,6 @@
      "link": "https://zdnet.co.kr/view/?no=20261212143415",
      "t": "2026-12-12T14:35:00+09:00",
      "by": "zdnet.co.kr"
-    },
-    {
-     "title": "한컴그룹, 지역 취약계층에 김장 김치 나눔",
-     "link": "https://www.yna.co.kr/view/PYH20261212038100371?input=1196m",
-     "t": "2026-12-12T14:23:00+09:00",
-     "by": "yna.co.kr"
     }
    ]
   },
@@ -317,46 +317,6 @@
    ]
   },
   {
-   "name": "트리",
-   "kind": "인테리어·가구",
-   "count": 5,
-   "angles": [
-    "추천"
-   ],
-   "items": [
-    {
-     "title": "집 얼마나 넓길래…'이병헌♥' 이민정, 단독주택서 대형 트리 설치→\"안...",
-     "link": "https://www.tvreport.co.kr/star/article/1098109/",
-     "t": "2026-12-12T11:31:00+09:00",
-     "by": "tvreport.co.kr"
-    },
-    {
-     "title": "거실 차지하던 대형 트리 대신…올겨울 벽트리 거래액 321% 뛰었다",
-     "link": "https://www.segye.com/newsView/20261212502139?OutUrl=naver",
-     "t": "2026-12-12T08:42:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "\"벽에 걸고 펼치면 끝\"…크리스마스 트리도 '미니멀' [강추아이템]",
-     "link": "https://www.news1.kr/industry/general-industry/6384284",
-     "t": "2026-12-12T06:30:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "큰 트리가 부담스럽다면? 나홀로 ‘ 크리스마스 아이템’ 10",
-     "link": "https://www.esquirekorea.co.kr/article/1914667",
-     "t": "2026-12-10T19:56:00+09:00",
-     "by": "esquirekorea.co.kr"
-    },
-    {
-     "title": "핑크빛 트리·빛 조형물로 물든 앞산… 겨울 밤 명소로",
-     "link": "https://www.ksmnews.co.kr/news/view.php?idx=632885",
-     "t": "2026-12-09T21:08:00+09:00",
-     "by": "ksmnews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "수납",
    "kind": "정리·수납",
    "count": 4,
@@ -385,6 +345,40 @@
      "link": "http://www.finomy.com/news/articleView.html?idxno=269456",
      "t": "2026-12-10T10:56:00+09:00",
      "by": "finomy.com"
+    }
+   ]
+  },
+  {
+   "name": "트리",
+   "kind": "인테리어·가구",
+   "count": 4,
+   "angles": [
+    "추천"
+   ],
+   "items": [
+    {
+     "title": "집 얼마나 넓길래…'이병헌♥' 이민정, 단독주택서 대형 트리 설치→\"안...",
+     "link": "https://www.tvreport.co.kr/star/article/1098109/",
+     "t": "2026-12-12T11:31:00+09:00",
+     "by": "tvreport.co.kr"
+    },
+    {
+     "title": "거실 차지하던 대형 트리 대신…올겨울 벽트리 거래액 321% 뛰었다",
+     "link": "https://www.segye.com/newsView/20261212502139?OutUrl=naver",
+     "t": "2026-12-12T08:42:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "\"벽에 걸고 펼치면 끝\"…크리스마스 트리도 '미니멀' [강추아이템]",
+     "link": "https://www.news1.kr/industry/general-industry/6384284",
+     "t": "2026-12-12T06:30:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "큰 트리가 부담스럽다면? 나홀로 ‘ 크리스마스 아이템’ 10",
+     "link": "https://www.esquirekorea.co.kr/article/1914667",
+     "t": "2026-12-10T19:56:00+09:00",
+     "by": "esquirekorea.co.kr"
     }
    ]
   },

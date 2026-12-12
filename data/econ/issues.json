@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-12T20:10:53.388131+09:00",
+ "updated": "2026-12-12T21:10:48.155185+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
    "count": 36,
    "pinned": true,
    "items": [
+    {
+     "title": "광주 반도체-여수산단 연계...\"공급 전략· 교통망 정비 시급\"",
+     "link": "https://kjmbc.co.kr/NewsArticle/1549956",
+     "t": "2026-12-12T20:40:00+09:00",
+     "by": "kjmbc.co.kr"
+    },
     {
      "title": "남양주시, 제5차 국가 철도 망 계획안 반영 광역 교통망 설명회 개최",
      "link": "https://www.eroun.net/news/articleView.html?idxno=98765",
@@ -47,20 +53,20 @@
      "link": "http://www.yonhapnewstv.co.kr/news/MYH20261212132844QCQ",
      "t": "2026-12-12T13:29:00+09:00",
      "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "남양주시, 6호선 연장 등 광역 교통망 계획안 반영 공유…다산 주민 의견...",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=923427",
-     "t": "2026-12-12T12:10:00+09:00",
-     "by": "kgnews.co.kr"
     }
    ]
   },
   {
    "name": "부동산 호재",
-   "count": 18,
+   "count": 19,
    "pinned": true,
    "items": [
+    {
+     "title": "[LH] 신도시 혁신 아이디어 발굴·AI 전문인재 육성…입원 환아·취약계...",
+     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2413113",
+     "t": "2026-12-12T20:40:00+09:00",
+     "by": "webeconomy.co.kr"
+    },
     {
      "title": "고려인 아이들 배움터, 재건축 에 ‘쫓겨날 위기’",
      "link": "https://www.kyeongin.com/article/1776528",
@@ -102,12 +108,6 @@
      "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926404",
      "t": "2026-12-12T16:08:00+09:00",
      "by": "chungnamilbo.co.kr"
-    },
-    {
-     "title": "대우건설, 목동에 첫 '써밋' 깃발…목동8단지 재건축 수주[기승집땅]",
-     "link": "https://news.mtn.co.kr/article/2026121215554882951",
-     "t": "2026-12-12T16:04:00+09:00",
-     "by": "mtn.co.kr"
     }
    ]
   },
@@ -234,8 +234,44 @@
    ]
   },
   {
+   "name": "금리",
+   "count": 15,
+   "items": [
+    {
+     "title": "‘19년 집권’ 네타냐후 실각…“유가· 금리 ·증시 나비효과 주목” [투...",
+     "link": "https://biz.heraldcorp.com/article/10966974?ref=naver",
+     "t": "2026-12-12T20:40:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "\"차라리 텃밭 가꿀 판\" 치솟는 美 채소·과일값‥ 금리 인상·주가 하락 ...",
+     "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000103_37004.html",
+     "t": "2026-12-12T20:15:00+09:00",
+     "by": "imnews.imbc.com"
+    },
+    {
+     "title": "트럼프의 금리 인하 압박에도…연준 이사는 '삭제 버튼'",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612120037&t=NN",
+     "t": "2026-12-12T19:22:00+09:00",
+     "by": "wowtv.co.kr"
+    },
+    {
+     "title": "美 연준 월러 이사 \"트럼프 ' 금리 인하' 이메일 읽고 바로 삭제\"",
+     "link": "https://news.tf.co.kr/read/world/2400308.htm",
+     "t": "2026-12-12T17:58:00+09:00",
+     "by": "tf.co.kr"
+    },
+    {
+     "title": "트럼프, \" 금리 내려라\" 메일 보냈지만…미 연준 이사 \"읽자마자 지웠다...",
+     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5236018",
+     "t": "2026-12-12T16:05:00+09:00",
+     "by": "mbn.mk.co.kr"
+    }
+   ]
+  },
+  {
    "name": "트럼프",
-   "count": 16,
+   "count": 14,
    "items": [
     {
      "title": "트럼프의 금리 인하 압박에도…연준 이사는 '삭제 버튼'",
@@ -270,45 +306,15 @@
    ]
   },
   {
-   "name": "금리",
-   "count": 15,
-   "items": [
-    {
-     "title": "트럼프의 금리 인하 압박에도…연준 이사는 '삭제 버튼'",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612120037&t=NN",
-     "t": "2026-12-12T19:22:00+09:00",
-     "by": "wowtv.co.kr"
-    },
-    {
-     "title": "美 연준 월러 이사 \"트럼프 ' 금리 인하' 이메일 읽고 바로 삭제\"",
-     "link": "https://news.tf.co.kr/read/world/2400308.htm",
-     "t": "2026-12-12T17:58:00+09:00",
-     "by": "tf.co.kr"
-    },
-    {
-     "title": "트럼프, \" 금리 내려라\" 메일 보냈지만…미 연준 이사 \"읽자마자 지웠다...",
-     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5236018",
-     "t": "2026-12-12T16:05:00+09:00",
-     "by": "mbn.mk.co.kr"
-    },
-    {
-     "title": "슈카 \"2027년 생각보다 안 어려울 수도\"… 금리 인상에도 긍정 전망",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906282",
-     "t": "2026-12-12T14:49:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "미국은 금리 올리는데 스위스는 0%…작은 나라가 '금융강국'이 된 비결",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293584&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "t": "2026-12-12T14:01:00+09:00",
-     "by": "ohmynews.com"
-    }
-   ]
-  },
-  {
    "name": "증시",
    "count": 14,
    "items": [
+    {
+     "title": "‘19년 집권’ 네타냐후 실각…“유가· 금리 ·증시 나비효과 주목” [투...",
+     "link": "https://biz.heraldcorp.com/article/10966974?ref=naver",
+     "t": "2026-12-12T20:40:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
     {
      "title": "개미 자금 빨아들인 종목 봤더니…하루 23시간 열린 美증시 어땠나",
      "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612120020&t=NN",
@@ -332,54 +338,48 @@
      "link": "https://magazine.hankyung.com/business/article/202612125773b",
      "t": "2026-12-12T13:23:00+09:00",
      "by": "magazine.hankyung.com"
-    },
-    {
-     "title": "잠들지 않는 美 증시…첫 주에만 53조원 오갔다",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893340",
-     "t": "2026-12-12T13:20:00+09:00",
-     "by": "hansbiz.co.kr"
     }
    ]
   },
   {
-   "name": "인하",
-   "count": 13,
+   "name": "국민연금",
+   "count": 10,
    "items": [
     {
-     "title": "트럼프의 금리 인하 압박에도…연준 이사는 '삭제 버튼'",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612120037&t=NN",
-     "t": "2026-12-12T19:22:00+09:00",
-     "by": "wowtv.co.kr"
+     "title": "연말에 국민연금 추납 신청했다가 30만 원 더 낸다?",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780043",
+     "t": "2026-12-12T16:46:00+09:00",
+     "by": "gukjenews.com"
     },
     {
-     "title": "美 연준 월러 이사 \"트럼프 ' 금리 인하' 이메일 읽고 바로 삭제\"",
-     "link": "https://news.tf.co.kr/read/world/2400308.htm",
-     "t": "2026-12-12T17:58:00+09:00",
-     "by": "tf.co.kr"
+     "title": "국민연금 공단, 몽골 국가사회보험청과 ' 국민연금 공적자료 직접 교류 협...",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=731700",
+     "t": "2026-12-12T16:32:00+09:00",
+     "by": "cstimes.com"
     },
     {
-     "title": "13차 석유 최고가격 리터당 60원 인하… 수출 허용한도도 확대",
-     "link": "https://www.mtnews.net/news/articleView.html?idxno=26816",
-     "t": "2026-12-12T15:48:00+09:00",
-     "by": "mtnews.net"
+     "title": "“새해 국민연금 또 오른다”…2033년 13%까지 단계적 인상 [자막뉴스]",
+     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564212",
+     "t": "2026-12-12T15:46:00+09:00",
+     "by": "ichannela.com"
     },
     {
-     "title": "유류세 인하 내년 1월까지…휘발유 122원·경유 145원 혜택, 주유비 아끼...",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635738",
-     "t": "2026-12-12T14:10:00+09:00",
-     "by": "cbci.co.kr"
+     "title": "내년 국민연금 또 오른다는데…'월 300만원' 직장인 얼마나 더 내나",
+     "link": "https://www.hankyung.com/article/2026121258297",
+     "t": "2026-12-12T15:36:00+09:00",
+     "by": "hankyung.com"
     },
     {
-     "title": "석유 최고가격 반년만에 인하…2주후 추가 조정 검토",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2030226",
-     "t": "2026-12-12T12:54:00+09:00",
-     "by": "m-i.kr"
+     "title": "직장인도 자영업자도 부담 커진다… 당장 내년 1월부터 오르는 국민연금...",
+     "link": "https://www.wikitree.co.kr/articles/1182648",
+     "t": "2026-12-12T14:40:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },
   {
    "name": "연준",
-   "count": 12,
+   "count": 11,
    "items": [
     {
      "title": "[2027 글로벌 시장] 달러와 금, 유가 향방은…연준과 이란이 답하라",

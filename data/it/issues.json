@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:08:47.055121+09:00",
+ "updated": "2026-12-12T19:10:40.763854+09:00",
  "all": [
   {
    "name": "유출",
@@ -39,8 +39,14 @@
   },
   {
    "name": "해킹",
-   "count": 31,
+   "count": 32,
    "items": [
+    {
+     "title": "미 AI 해킹 비상…메릴랜드주 '비상사태' 선포",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546918",
+     "t": "2026-12-12T18:36:00+09:00",
+     "by": "obsnews.co.kr"
+    },
     {
      "title": "‘20년 일했지만 처음’…사이버국장 지명자의 AI 해킹 경고",
      "link": "http://coinreaders.com/278241",
@@ -64,19 +70,19 @@
      "link": "https://www.newspost.kr/news/articleView.html?idxno=228401",
      "t": "2026-12-12T14:56:00+09:00",
      "by": "newspost.kr"
-    },
-    {
-     "title": "풀무원, 해킹 에 온라인몰 개인정보 유출 …아이디·주소·공동현관 비번...",
-     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89236",
-     "t": "2026-12-12T14:56:00+09:00",
-     "by": "pointe.co.kr"
     }
    ]
   },
   {
    "name": "여권 정보",
-   "count": 12,
+   "count": 13,
    "items": [
+    {
+     "title": "마크롱·해리 왕자까지…여권 정보 털렸다",
+     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564246",
+     "t": "2026-12-12T19:02:00+09:00",
+     "by": "ichannela.com"
+    },
     {
      "title": "마크롱·해리 왕자·올트먼 여권 정보 노출 의혹...6개국 이민 시스템 보...",
      "link": "https://www.m-economynews.com/news/article.html?no=74325",
@@ -100,12 +106,6 @@
      "link": "https://www.aitimes.com/news/articleView.html?idxno=218362",
      "t": "2026-12-12T04:34:00+09:00",
      "by": "aitimes.com"
-    },
-    {
-     "title": "해외여행 다녀왔는데 여권 정보 유출 ?…6개국 출입국 시스템 해킹 의혹",
-     "link": "https://www.radiokorea.com/news/article.php?uid=512319",
-     "t": "2026-12-11T23:46:00+09:00",
-     "by": "radiokorea.com"
     }
    ]
   },
@@ -147,8 +147,14 @@
   },
   {
    "name": "게임",
-   "count": 20,
+   "count": 21,
    "items": [
+    {
+     "title": "넥슨 '휙' 국내 시험 운영…메이플스토리 월드에서 AI 로 게임·웹툰 만든...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851412",
+     "t": "2026-12-12T19:10:00+09:00",
+     "by": "jemin.com"
+    },
     {
      "title": "GTA6, 2026 TGA '올해의 게임 ' 등 8관왕 휩쓸었다",
      "link": "https://www.kado.net/news/articleView.html?idxno=2090885",
@@ -172,12 +178,6 @@
      "link": "https://www.sentv.co.kr/article/view/sentv202612120019",
      "t": "2026-12-12T11:34:00+09:00",
      "by": "sentv.co.kr"
-    },
-    {
-     "title": "디볼버디지털, 첫 한국 게임 퍼블리싱 나선다…1HP 스튜디오 '이나리' 낙...",
-     "link": "https://www.khgames.co.kr/news/articleView.html?idxno=311338",
-     "t": "2026-12-12T11:02:00+09:00",
-     "by": "khgames.co.kr"
     }
    ]
   },

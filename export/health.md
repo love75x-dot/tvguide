@@ -1,23 +1,28 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-12 18:08 (한국 시간)
+갱신: 2026-12-12 19:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 60건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
-- **혈당** (질환·증상, 기사 23건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
+- **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
 - **단백질** (영양제, 기사 16건) · 많이 다룬 방향: 에 좋은, 먹는 법
-- **치매** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
+- **치매** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
+- **혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 부작용
 - **다이어트** (운동·생활, 기사 9건) · 많이 다룬 방향: 에 좋은
-- **혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은, 부작용
 - **커피** (식품·제철, 기사 8건) · 많이 다룬 방향: 효능, 에 좋은, 부작용, 먹는 법
 - **콜레스테롤** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **감기** (질환·증상, 기사 7건)
 - **고혈압** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
 - **당뇨** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
 - **염증** (질환·증상, 기사 5건)
-- **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법
 - **우유** (식품·제철, 기사 5건) · 많이 다룬 방향: 먹는 법, 효능
 - **대장암** (질환·증상, 기사 3건)
+- **변비** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 효능
 
 ## 최근 24시간 건강 소식
+- 뇌 소혈관질환, 혈압· 혈당 함께 관리 하세요 [김태정의 진료실은 오늘도... (segye.com) https://www.segye.com/newsView/20261208520021?OutUrl=naver
+- “간에 좋다”는 영양제 먹었는데, 간수치 되레 상승… 뭐가 문제였나? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102400.html
+- 운동 안해도 된다? 하루 2분만 '이것'하면 치매 위험 28% '뚝' [매일비타... (imaeil.com) https://www.imaeil.com/page/view/2026121112503694207
+- “대형견이 소형견보다 빨리 늙는다”…눈길 끈 국내 연구결과 나왔다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181323
+- 임신중독증·혈관성 발기부전, 심혈관 위험평가에 반영…미국 예방지침... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631168
 - 심장병·뇌졸중 예방 , 어린 시절부터…미국 심장학계 일차 예방 지침 개... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631169
 - 소변 흐름 재현한 신장 칩으로 다낭성 신장질환 초기 이상 발견 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631274
 - 다이어트·건강식 ‘누에콩’ 먹은 아이들⋯황달·콜라색 소변 등 증상... (kormedi.com) https://kormedi.com/?p=2923727
@@ -43,8 +48,3 @@
 - 'GTA 6' 속 근육은 보이고 부작용은 보이지 않는다…스테로이드 묘사가... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631209
 - “하루 2분만 계단 올라라!”…치매 위험 30% 낮아, 5분이면 50% 감소 (kormedi.com) https://kormedi.com/?p=2922239
 - 안전벨트·우비 등 비유적 표현, 예방 접종에 대한 이해와 의사소통에 도... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631200
-- 문가영, 청바지에 니트만 입어도 남다른 핏…건강 스무디·저당 디저트... (newsis.com) https://www.newsis.com/view/NISX20261212_0003906351
-- 뇌 영역 간 기능적 연결성 강화, 외상후스트레스장애 증상 완화에 도움 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631199
-- 일반 우유와 탈지우유, 지방 함량만으로 건강상 이점 판단하기 어려워 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631198
-- 신경세포 조절 단백질 KCC2, 루게릭병 조기 진단 및 치료 표적으로 주목 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631197
-- 독감 입원 일주일 새 1,738명…65세 이상이 68.4% (jemin.com) https://www.jemin.com/news/articleView.html?idxno=851369

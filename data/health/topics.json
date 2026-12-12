@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:08:47.055121+09:00",
+ "updated": "2026-12-12T19:10:40.763854+09:00",
  "topics": [
   {
    "name": "독감",
@@ -47,13 +47,19 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 23,
+   "count": 24,
    "angles": [
     "먹는 법",
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "뇌 소혈관질환, 혈압· 혈당 함께 관리 하세요 [김태정의 진료실은 오늘도...",
+     "link": "https://www.segye.com/newsView/20261208520021?OutUrl=naver",
+     "t": "2026-12-12T19:02:00+09:00",
+     "by": "segye.com"
+    },
     {
      "title": "혈당 25mg/dL까지 떨어진 환자, 의료진 데이터 분석으로 위기 넘겨",
      "link": "https://www.edaily.co.kr/News/Read?newsId=01994246645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
@@ -77,12 +83,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631155",
      "t": "2026-12-12T11:08:00+09:00",
      "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "“전골에 사리 대신 ‘이 음식’ 넣었더니?”…혈당 부담 덜고 단백질까...",
-     "link": "https://kormedi.com/?p=2923294",
-     "t": "2026-12-12T00:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -130,7 +130,7 @@
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 14,
+   "count": 15,
    "angles": [
     "부작용",
     "먹는 법",
@@ -138,6 +138,12 @@
     "효능"
    ],
    "items": [
+    {
+     "title": "운동 안해도 된다? 하루 2분만 '이것'하면 치매 위험 28% '뚝' [매일비타...",
+     "link": "https://www.imaeil.com/page/view/2026121112503694207",
+     "t": "2026-12-12T18:30:00+09:00",
+     "by": "imaeil.com"
+    },
     {
      "title": "\"치매 예방하려면 청력부터 지키세요\"... 서울대 의대 교수가 강조한 생...",
      "link": "https://www.insight.co.kr/news/585912",
@@ -161,12 +167,47 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71267",
      "t": "2026-12-12T12:00:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 10,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "뇌 소혈관질환, 혈압· 혈당 함께 관리 하세요 [김태정의 진료실은 오늘도...",
+     "link": "https://www.segye.com/newsView/20261208520021?OutUrl=naver",
+     "t": "2026-12-12T19:02:00+09:00",
+     "by": "segye.com"
     },
     {
-     "title": "3시간 내리 앉아 있으면 치매 위험… 틈틈이 스쿼트라도 해야",
-     "link": "https://www.chosun.com/culture-life/book/2026/12/12/TDBIWDLK2JCCFHKRJ6UB67RD3I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-12T00:42:00+09:00",
-     "by": "chosun.com"
+     "title": "기온 뚝 떨어지는 겨울, 혈압 관리 신경써야…고혈압부터 기립성 저혈압...",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503411",
+     "t": "2026-12-11T15:30:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
+    {
+     "title": "파킨슨병약·고 혈압 약 병용하자 방사선에 버티던 종양 줄어",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631000",
+     "t": "2026-12-11T13:56:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "같은 식이섬유 보충제에도 혈압·염증 반응 달라…장내 세균이 예측 단...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630941",
+     "t": "2026-12-11T11:34:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "관절도 지키고 혈압도 낮추고…고혈압에 좋은 운동 은 [출근길인터뷰]",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261211080250TiR",
+     "t": "2026-12-11T08:04:00+09:00",
+     "by": "yonhapnewstv.co.kr"
     }
    ]
   },
@@ -207,47 +248,6 @@
      "link": "https://www.hankookilbo.com/news/article/A2026121111320001986?did=NA",
      "t": "2026-12-11T14:01:00+09:00",
      "by": "hankookilbo.com"
-    }
-   ]
-  },
-  {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "기온 뚝 떨어지는 겨울, 혈압 관리 신경써야…고혈압부터 기립성 저혈압...",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503411",
-     "t": "2026-12-11T15:30:00+09:00",
-     "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "파킨슨병약·고 혈압 약 병용하자 방사선에 버티던 종양 줄어",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631000",
-     "t": "2026-12-11T13:56:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "같은 식이섬유 보충제에도 혈압·염증 반응 달라…장내 세균이 예측 단...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630941",
-     "t": "2026-12-11T11:34:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "관절도 지키고 혈압도 낮추고…고혈압에 좋은 운동 은 [출근길인터뷰]",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261211080250TiR",
-     "t": "2026-12-11T08:04:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "[노벨드럭] 세계 첫 선택적 ASI 고 혈압 약 '박스펜디'",
-     "link": "https://www.dailypharm.com/user/news/345609?REFERER=NP",
-     "t": "2026-12-11T06:02:00+09:00",
-     "by": "dailypharm.com"
     }
    ]
   },
@@ -494,47 +494,6 @@
    ]
   },
   {
-   "name": "우울증",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "만성 염증, 우울증과 심혈관 질환 동반 발생의 공통 요인 가능성",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631163",
-     "t": "2026-12-12T11:24:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "산모의 우울증과 항우울제 치료가 태반 단백질 발현에 미치는 영향 분석",
-     "link": "http://www.psychiatricnews.net/news/articleView.html?idxno=36852",
-     "t": "2026-12-12T08:00:00+09:00",
-     "by": "psychiatricnews.net"
-    },
-    {
-     "title": "생선 vs 닭고기 vs 소고기…‘이 고기’ 먹으면 우울증 위험 17% 낮아",
-     "link": "https://kormedi.com/?p=2921327",
-     "t": "2026-12-11T16:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "생선 많이 먹을수록 우울증 위험 낮아…육류는 종류별 연관성 달라",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630309",
-     "t": "2026-12-09T19:08:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "[4th- Infra] 고령자 우울증 사각지대…자살 위험 조기 발견 체계 시급",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123820",
-     "t": "2026-12-09T18:24:00+09:00",
-     "by": "4th.kr"
-    }
-   ]
-  },
-  {
    "name": "우유",
    "kind": "식품·제철",
    "count": 5,
@@ -656,6 +615,35 @@
      "link": "http://www.breaknews.com/1258834",
      "t": "2026-12-10T21:24:00+09:00",
      "by": "breaknews.com"
+    }
+   ]
+  },
+  {
+   "name": "우울증",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "만성 염증, 우울증과 심혈관 질환 동반 발생의 공통 요인 가능성",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631163",
+     "t": "2026-12-12T11:24:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "산모의 우울증과 항우울제 치료가 태반 단백질 발현에 미치는 영향 분석",
+     "link": "http://www.psychiatricnews.net/news/articleView.html?idxno=36852",
+     "t": "2026-12-12T08:00:00+09:00",
+     "by": "psychiatricnews.net"
+    },
+    {
+     "title": "생선 vs 닭고기 vs 소고기…‘이 고기’ 먹으면 우울증 위험 17% 낮아",
+     "link": "https://kormedi.com/?p=2921327",
+     "t": "2026-12-11T16:06:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },

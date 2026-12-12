@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-12T18:08:47.055121+09:00",
+ "updated": "2026-12-12T19:10:40.763854+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 182,
+   "count": 172,
    "angles": [
     "주의",
     "방법",
@@ -46,7 +46,7 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 43,
+   "count": 42,
    "angles": [
     "추천",
     "주의",
@@ -165,7 +165,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 7,
+   "count": 6,
    "angles": [
     "절약"
    ],
@@ -205,7 +205,7 @@
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 6,
+   "count": 5,
    "angles": [],
    "items": [
     {
@@ -389,38 +389,6 @@
    ]
   },
   {
-   "name": "조명",
-   "kind": "인테리어·가구",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "한전KDN, 나주 취약가구 600여 곳 조명 교체…3년간 1,218가구 지원",
-     "link": "http://www.newsmaker.or.kr/news/articleView.html?idxno=187446",
-     "t": "2026-12-11T18:04:00+09:00",
-     "by": "newsmaker.or.kr"
-    },
-    {
-     "title": "한전KDN, 취약계층 600가구 고효율 LED 조명 교체…에너지 복지 확대",
-     "link": "https://www.ekn.kr/web/view.php?key=20261211022202020",
-     "t": "2026-12-11T13:36:00+09:00",
-     "by": "ekn.kr"
-    },
-    {
-     "title": "나주시·한전KDN, 취약계층 600가구 노후 조명 교체",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97390",
-     "t": "2026-12-11T13:32:00+09:00",
-     "by": "thefairnews.co.kr"
-    },
-    {
-     "title": "한전KDN, 에너지 취약계층 600가구 LED 조명 교체",
-     "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230481",
-     "t": "2026-12-09T18:12:00+09:00",
-     "by": "energy-news.co.kr"
-    }
-   ]
-  },
-  {
    "name": "결로",
    "kind": "청소·세탁",
    "count": 3,
@@ -497,6 +465,32 @@
      "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1339033",
      "t": "2026-12-09T19:40:00+09:00",
      "by": "incheonilbo.com"
+    }
+   ]
+  },
+  {
+   "name": "조명",
+   "kind": "인테리어·가구",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "한전KDN, 나주 취약가구 600여 곳 조명 교체…3년간 1,218가구 지원",
+     "link": "http://www.newsmaker.or.kr/news/articleView.html?idxno=187446",
+     "t": "2026-12-11T18:04:00+09:00",
+     "by": "newsmaker.or.kr"
+    },
+    {
+     "title": "한전KDN, 취약계층 600가구 고효율 LED 조명 교체…에너지 복지 확대",
+     "link": "https://www.ekn.kr/web/view.php?key=20261211022202020",
+     "t": "2026-12-11T13:36:00+09:00",
+     "by": "ekn.kr"
+    },
+    {
+     "title": "나주시·한전KDN, 취약계층 600가구 노후 조명 교체",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97390",
+     "t": "2026-12-11T13:32:00+09:00",
+     "by": "thefairnews.co.kr"
     }
    ]
   },

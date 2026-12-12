@@ -1,11 +1,11 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-13 06:10 (한국 시간)
+갱신: 2026-12-13 07:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 157건) · 많이 다룬 방향: 방법, 추천
-- **난방** (계절 살림, 기사 41건) · 많이 다룬 방향: 주의, 추천, 방법, 절약
+- **김장** (계절 살림, 기사 158건) · 많이 다룬 방향: 방법, 추천
+- **난방** (계절 살림, 기사 42건) · 많이 다룬 방향: 주의, 추천, 방법, 절약
 - **가습기** (계절 살림, 기사 13건)
 - **곰팡이** (청소·세탁, 기사 10건)
-- **동파** (계절 살림, 기사 5건)
+- **동파** (계절 살림, 기사 6건)
 - **전기요금** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약
 - **트리** (인테리어·가구, 기사 5건) · 많이 다룬 방향: 추천
 - **관리비** (생활비·절약, 기사 4건)
@@ -33,6 +33,10 @@
 - 할인행사: 블프, 코세페, 십일절
 
 ## 최근 리빙 소식
+- 히트펌프 보조 난방 전환 온도는 집마다 달라 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=421286
+- “제설· 동파 대응 강화” 서울시·서울시설공단의 한파·폭설 대책은? (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10967596?ref=naver
+- 부안읍 모산마을 주민들, 취약계층에 김장 김치 나눔 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5094130
+- 세탁 소 옷걸이 ‘이렇게’ 쭉 늘어트려 보세요…겨울에 돈이 확 굳었어... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182165
 - 강남푸드마켓 세제 기부 가능…중고의류는 제외 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=421224
 - 진흙 묻은 바짓단, 마른 뒤 털고 부분 세탁 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=421197
 - LADWP 온라인 요금 납부 다시 열린다…임시 포털 개설, 원래 포털은 아직... (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512447
@@ -49,7 +53,3 @@
 - KAI, 사천시·우주항공청과 '사랑의 김장 나눔' 사회공헌활동 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6620801?utm_source=naver&utm_medium=article&utm_campaign=20261212210241
 - [기획취재② 농촌협약] 보은읍 농촌중심지사업, 62억 교부에도 집행률 ... (bzeronews.com) https://www.bzeronews.com/news/articleView.html?idxno=826717
 - [위키꿀팁] '양말'에 수건을 말아 넣어 보세요…현관 틈바람을 임시로 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182711
-- " 가습기 살균제 희생자는 있는데, 책임자는 없다" (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293720&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-- 영천시 서부동 삼소담봉사단, 김장 250포기 취약계층 60세대 전달 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780115
-- [위키 꿀팁 ] '페트병' 바닥을 잘라 구멍을 내 보세요…비누가 물에 불지... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182699
-- 한파에 수도꼭지 틀어둘 때 '이 양'이 정답…모르면 계량기 터집니다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182206

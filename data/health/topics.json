@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T06:10:49.640717+09:00",
+ "updated": "2026-12-13T07:08:39.015179+09:00",
  "topics": [
   {
    "name": "독감",
@@ -47,13 +47,19 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 21,
+   "count": 22,
    "angles": [
     "먹는 법",
     "효능",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "야식까지 싹 끊었는데 “왜 혈당이 높지?”…잠잘 때 나타나는 ‘이 증...",
+     "link": "https://www.sedaily.com/article/20125946?ref=naver",
+     "t": "2026-12-13T07:02:00+09:00",
+     "by": "sedaily.com"
+    },
     {
      "title": "“아침 먹고 혈당 덜 올라”… 지난 밤 먹은 ‘보리’의 효과",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102232.html",
@@ -77,12 +83,6 @@
      "link": "https://www.segye.com/newsView/20261208520021?OutUrl=naver",
      "t": "2026-12-12T19:02:00+09:00",
      "by": "segye.com"
-    },
-    {
-     "title": "혈당 25mg/dL까지 떨어진 환자, 의료진 데이터 분석으로 위기 넘겨",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01994246645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-12T14:39:00+09:00",
-     "by": "edaily.co.kr"
     }
    ]
   },
@@ -130,7 +130,7 @@
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 14,
+   "count": 15,
    "angles": [
     "부작용",
     "먹는 법",
@@ -138,6 +138,12 @@
     "효능"
    ],
    "items": [
+    {
+     "title": "\"일주일 딱 한 번이면 된다고?\"…치매 위험 67% 낮아진 뜻밖의 습관[실험...",
+     "link": "https://view.asiae.co.kr/article/2026121115314742112",
+     "t": "2026-12-13T07:03:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
     {
      "title": "운동 안해도 된다? 하루 2분만 '이것'하면 치매 위험 28% '뚝' [매일비타...",
      "link": "https://www.imaeil.com/page/view/2026121112503694207",
@@ -161,12 +167,6 @@
      "link": "https://kormedi.com/?p=2922239",
      "t": "2026-12-12T16:06:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "낮에 심하게 조는 노인, '치매 위험' 높았다… 뇌 '이것' 손상과 관련",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71267",
-     "t": "2026-12-12T12:00:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   },
@@ -215,9 +215,15 @@
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 8,
+   "count": 9,
    "angles": [],
    "items": [
+    {
+     "title": "“감기 걱정 뚝 떨어진다” 영양사가 ‘아침에 한 잔 마시라’는 스무디",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101950.html",
+     "t": "2026-12-13T07:01:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "강원 산지 최대 30㎝ 눈·아침 최저 -3도…겨울철 감기 만큼 조심해야 할...",
      "link": "https://www.dailian.co.kr/news/view/1726621/?sc=Naver",
@@ -241,12 +247,6 @@
      "link": "https://www.joongang.co.kr/article/25486882",
      "t": "2026-12-12T00:40:00+09:00",
      "by": "joongang.co.kr"
-    },
-    {
-     "title": "콜대원 연간 캠페인 '감기의 소리', 누적 조회수 1억회 돌파… 디지털 ...",
-     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3171631",
-     "t": "2026-12-11T16:32:00+09:00",
-     "by": "ttlnews.com"
     }
    ]
   },

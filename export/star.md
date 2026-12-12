@@ -1,10 +1,11 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-13 06:10 (한국 시간)
+갱신: 2026-12-13 07:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - "시청률 30%→4%, 식상한 예능 추락" 궁지에 몰린 나영석 사단 (기사 1건) https://news.nate.com/view/20261212n09095
 - "또 백수 됐다" 톱모델 이기용, 설거지 일자리마저 잃고…안타까운 근... (기사 1건) https://news.nate.com/view/20261212n10416
 - 이승기 폭로 "나 '1박2일' 회식 한번도 안 불러" 강호동 해명 들어보니... (기사 4건) https://news.nate.com/view/20261212n09889
 - 박하선, '명품 패션' 저격이 우스울 정도…머리부터 발끝까지 C사 세... (기사 2건) https://news.nate.com/view/20261212n10158
+- '놀뭐' 투투 재현에…황혜영 "오늘 故 김지훈 기일, 보고 싶다 이눔아... (기사 2건) https://news.nate.com/view/20261212n10148
 - 변우석→유재석·김종국 총출동…지예은♥바타, '연말 시상식' 방불케 한 ... (기사 6건) https://news.nate.com/view/20261212n09731
 - 아시아나 모델만 6년 했는데…고원희, 통합 앞두고 받은 메시지 (기사 1건) https://news.nate.com/view/20261212n09353
 - 다행이다, 아이유 SNS 초기화 사태 홍보 맞았다…다시 활동 재개 [MD이... (기사 1건) https://news.nate.com/view/20261212n10068
@@ -20,36 +21,35 @@
 - 이연희, 2살 딸둔 엄마 맞아?…똑 단발+민낯 리즈 미모 갱신 (기사 1건) https://news.nate.com/view/20261212n09248
 - '정숙 파혼' 20기 영호 '나솔사계' 컴백…"첫째날 뽀뽀" 화끈하네[스타이슈... (기사 1건) https://news.nate.com/view/20261212n09888
 - '연하남♥' 김새롬, 재혼 한 달 만에 시어머니에 사과…왜? "죄송합니다" (기사 1건) https://news.nate.com/view/20261212n10070
-- 눕고, 엎드리고…AOA 지민, 란제리만 입고 침대 위 과감 포즈 (기사 1건) https://news.nate.com/view/20261212n06710
 
 ## 최근 연예 기사
+- [최정아의 연예it수다] 10대도 70대도 떼창…이상한 김장훈의 이상한 전성기 (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HVjA2ZEppTGg4OXlIQzM0TklYdVB2QWtLUVFpR3duN2JYN3BtNHlmc3VMSnN4ZTB3YkJVVG9EQ1kxRVl1SVlscWlEQzBQM0lrY2ZUVW52LUJ1dmhMeGV0UWp3?oc=5
+- 유튜브서 대학로로…‘짧은대본’, 연극 시장서도 통한 티켓 파워 (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSOVR4aGhJa3JGbTNqOGZnZnZ4bTY1RE9HUGNYUk9vX3hsN1ZTUUdoaGNDR3dsdE5ta3c5S1kyVHJYLXU5MlNjYlRkeUdpZjFTN0Y1T3ZQeWpfXzBmYUNPdjFn?oc=5
+- 지예은 바타 결혼식 현장 '울고 또 웃다'-변우석-이광수까지 (미디어파인) https://news.google.com/rss/articles/CBMibkFVX3lxTE5ULXhsYjFNakpHVGtwdmFsM205eFR6MmxoUDhXSTdiRktpaHB6MTd4cGdDemg3N19DelFkX3poam8wMDJJRG8zUHlVNXdXREFEeUtnZG80R0xTMjEwZW1salNLU2NtRmRMcWJfbWNn?oc=5
+- 고현정, 빵 먹는 일상-건강 챙긴다더니 가녀린 다리 (미디어파인) https://news.google.com/rss/articles/CBMibkFVX3lxTFBBN3B5eTdxZG9yQ29BcFNVZ19CRElBcHVkWnJ2bDc5MWRiWGplSTdtS3F2NmRNZjFkWlVMT2VISGJaN2JiZmEtbUdlU1NWWFZocW9OZTFwbHRJZFdaRC1YbUJETjlVaXE3ajMtSzlB?oc=5
+- 하정우, 소원대로 50살 되기전에 장가간다…♥차정원과 오늘(13일) 결혼 (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3SEtYa21TejZmXzNhZFd1SFZFNGJ5Qy0zdjE5THpWdmJNQVM4eW9neEQxQXRZRU1DLTRSblFaNllreGVsbGNtVHVkNTdsNEJZRnZySA?oc=5
+- 은가은♥박현호, 10개월 딸 유별난 육아-혈관종 때문 (미디어파인) https://news.google.com/rss/articles/CBMibkFVX3lxTE9tZm5UdS1nODZET0VNT3B3eTk4WkpKLUxtcFQySFVUUXFSdHVhclJmdEpBUkNJNGk4MTZUa1lad0pDMHZ1bjhHQ1JEM05nR0lZS0JoMXh2b0ZybUNzVTkxNFJoMUtRdlpsUE1FY2tB?oc=5
+- `51kg 종이 인형` 광희, 벌크업 성공했다더니…외투도 못 가린 어깨 프레임 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BaHVXc2VxbFJMYkdGcTBsRVp4X0Q3aFBRNGNBajlqTDJrYkJhLWw1Wk5fMTZCTk1MdWpSZlc3TXo2cTN5MHpwQ2lwQ1ZNVTVDNk1OYzV2U3hJOU5ndm5GNTF1UW9DUQ?oc=5
+- 김수민, 고아성 결혼 발언 반박 "기혼 여성도 주체적 삶" (미디어파인) https://news.google.com/rss/articles/CBMibkFVX3lxTE05UTctei1kTU4tSGppSS01OEhpcHlGcUVtbjc5SDdnTlBvZ3VNdVVDcTFxaXdtN3pnSGVuUHZ5UVI4dmVmV0o5ZnNXX2dKeGtiaC1UNC1ydzJxd3duOVBqSzFwTjRGOWNBVGhlNUNR?oc=5
+- 박현호, 은가은 앞에선 살림하더니 “니가 다 해!” 황혼 육아 떠넘기다 시모 폭발→사과(살림남)[어제TV] (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE9ab1FYNExhWG90bHhvRzlXQlFYRU9xSjJ5LWxIOFB0WmxfajBqZlBhOVRqTGdwUmdPN2w0cU1icWlMa2N2d2xOSW1Odi1vOFBkOXRPeG1xSDRnaE13aGNwb0hsaFJsYVRJektoemc1eURuRDVET21CaFh4OA?oc=5
+- 윤민수 '전지적 참견 시점'서 윤민수+이종석 부자와 한잔 (미디어파인) https://news.google.com/rss/articles/CBMibkFVX3lxTE1jM2M0NEFuN1F0WmhWb0ZjQWNLZVdoQ0NLemxOY3RKajdtSnBxaFhGSnowZWpUWEk3VGVVT2k0UXQyLTZFQzhONWp3RzRDMHVSd3BZQksxUTZweGthbHB1cUFJS0E3cXdRcmdmWERn?oc=5
+- 박효정 K푸드 알릴 때, 박서진 “눈만 3번, 올체인지, K성형” 억대 투자 홍보(살림남) (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE1uUVpCWUJnamdnSGdlWDF4MWZkb0lrY3FkZmRFUVd4ZkVNMDg1VmdScHozb0NCQkVocS1QU3BrbkRaQWJfVFZrdjE3V3lxbGEwQ3hxbmZaUElFaEp5UFROQUxjRnFydUhpX1VKZFBTRXViVzl2MFVGYURnaw?oc=5
+- 송혜교와 공유가 잡혀간 이유 (판다랭크) https://news.google.com/rss/articles/CBMiR0FVX3lxTE9DVTd3U0VvQWJxNjVHVDN0X0d5UW5PVkV2akltZWJ5bFR2OTVKeXcyNXNLbm9fWHJPcE92eGhQcUw5Z0pXOE04?oc=5
+- 굿파트너2 시청률 폭발한 이유 (판다랭크) https://news.google.com/rss/articles/CBMiR0FVX3lxTE45bzQ5TkhHNWZuZV93c1B5Q3NtakR0RG9waHZIdHZ2cHBTb0JtakY4dTVvQ3Rfd2NSR2h1bGFHcVBPbVprOGZB?oc=5
+- 18기 영철 "여름에 여자친구 생겨…내년 5월 결혼" 깜짝 발표 (벙벙튜브) (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lTHVkcHJISDdfUmtSS25JQTFwQTFvUVozUzh1UGRIXzVhSnFZbmxtbnJqYVZuYUJWTk5PM3VVMEwtSmVNVWl0cU9VU3FpRzNiT3dadg?oc=5
+- 45초 만에 도파민 터졌다…SBS서 첫방송하는 '한국 드라마' (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qRjluQTVxX2NUSHJybkhrak42Z2NGM2VUdTlad3A2VTgtYzlKd3lQOTRhM1hGUW1ZTGhLRzg5NWRPZ2MtN2lRcFlOc2VhTGhseFZzMEZB?oc=5
+- 돈 버는 은가은, 저승사자 빙의 “시모가 애 안 봐주면 어쩌려고” ♥박현호에 돌직구(살림남) (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE1RTlczZ0RRTmpDZldiOFZNVTg4NUtRcWFkV2xUU29mdHZpVzJncHRVYjFncTY3Yzg0SlhUX3JtX2w0Q1lBSTBGbzVqeXh6eG1tVzcwS1R5Ykhrcmg2TTRVQU1sUWFxcGRJYXFxU0ZSeG1ZdjJxNnhndVNtRQ?oc=5
+- 삼남매 키운 이요원 “애 안 봐줄 거야” 황혼 육아 칼 같이 선 그어(살림남)[결정적장면] (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE43aXpkY1lUTUtGZ0NiNGFwNVVxbHJ0TTZPVk04c3VieUlXVVdtam1QdjBSRTFjcHRhUmx3R2tadzJ4ZlJIQmpfT2E5dUZKYWEtQUlMSzBiOF9xYmw3YnFTWHdsN0hPSTN4c0VjS3VlelE3ajQ0SjZpMmc2Zw?oc=5
 - 이승기 "나만 빼고 매주 삼겹살에 소주?"…`1박2일` 때 강호동·이수근 왕따(?) 전말 [아형] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwMmthX3lxUVJOY1NfNTBnakFSeHdudUJWbUt3cEdnMkdxQmhtY3RIUXVZRzFmY3VHOGw2TnBhVXhRVjhGV2dGWUpianFHUWFFdV84Rm42MGRUNkkySzZvcG14eXBGdw?oc=5
 - 하정우♥차정원, 장기 연애 끝에 결혼…김남길 사회에 성시경·잔나비 축가 (뉴스1) https://news.google.com/rss/articles/CBMiZEFVX3lxTE80X0J1THA5YXNYc0tmNmM2M3VkdjUzeEp2RmZ4Z0lWbmVRR0VCRVkwbml1SjByQU5wdjBXZWtBUkZPN3lNcGlNSEdQY0RiSkdGd1V4RWVGeklHS2dPRWN6ODNQa2U?oc=5
 - 이승기 "결혼 후 방귀쟁이 됐다"…호감 이미지 벗어던진 `폭탄` 발언 [아형] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE50T1BSd3RpZGE4MktJb25NNzREckpYUXdaUkVQSXlKMXJXamExM2xJZ01iVkFQeXllTEEyOTVTLUx5WVV1U2ZhOFlVN0w0OGdzcWV5RmxRM0pBenlabjNCcTltSVRIZw?oc=5
 - 방송 도중 긴급체포, 초유의 사태… 대타 투입 했지만 결국 조기종영한 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pZnVuMjJSUTJBXzhYbjVyZC1QRFBHUkJrNjJzbVJUSmh6cHdoQktoQjJzRzQ3d2xGSmJZRGtUY0lWTTVoMTR6WXZucEd5SlhGdWhmVkRB?oc=5
-- 하정우♥차정원, 오늘(13일) 세기의 결혼식…김남길·주지훈 사회에 성시경·잔나비 축가 [MD투데이] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WaW1VbExJbkRWR21hTnNlandBMXdsQzVhcGRRS2I4eE1WM2ltSE9LaGxnMkFFR0c2QWZYZmgxOGpWc0ZJRTRldllwdzB5WWYwUFRNUWdMZDlGZEh5Nm12MEVRUWd3dw?oc=5
+- 하정우♥차정원, 오늘(13일) 세기의 결혼식…김남길·주지훈 사회에 성시경·잔나비 축가 [MD투데이] (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsTzZqVlR5NTJKV3pPZTU0NmtzbTR6dWxKQnp1UmNRNFlySk9Cb3JvSDdGMmVXbEEwV1NyeloxdmdRXzRyY1U2TlU4SkIzeVhXaG84M1RzZXRVbi1FZFhSRg?oc=5
 - "열 번째 겨울" 하정우♥차정원 결혼식, 김남길·주지훈 사회→스타 하객 총출동 [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1nTnVDMTNKUWlLX1JSS0FwYXJJRzVWWUpYb19sUW9XMzVHbGlqYzdURFlsNl9tcUJqQUpiZ1N3QlhKRFY3QTZUTklCbHgxeVliR3BpZE1NVGh1T2lTVl9XM1hCWlUxcmNBNEIwbUdaRGhrUzQ?oc=5
 - [유석재의 돌발史전 2.0] 1993년 KBS ‘연개소문 실종 사건’의 전말 (조선일보) https://news.google.com/rss/articles/CBMilAFBVV95cUxQRkJTSXpOcUxsWV9lRm90TlJBbkVWUFE0LW95QjRYZUp0RXlwWmFHSFVsTlQ4WGczSXF2WV93T0w4SVJMdU5SRWdaalJWckxmU0thb1J3QWlTdEZRVjllaXF5RnI2MGZWdnBmOW9pRmUtVDBHM0FfeWMzYlltY3VVMi1wVEZXZWhDTHdCb0ZkM0RUM2lD?oc=5
+- 굿파트너2 : [9회 예고] “법 좀 배웠나 봐?” 김혜윤, 이항나와 마주 앉아 던진 돌직구 (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMimgFBVV95cUxPZVp3MEVpSEZUTUxtbHFvQ0RsMWU4dkxaMEJ1RFFXSE5CRllyN2ExR2c1M2V2bTlNU04xcWNjeUJadkIyOE9WWXI2RGFyOTF2TmlzamJ3NnZjbnQ0b3ZJbUxKYV9FdEJiRU5VUkd0aTcwbVlOalN6TnZiN092LV9NYzRoOXJkcjJDN1JzZ1BVN25ZczhMMUNCSmtR?oc=5
 - 컴백에 실패했더라도 뉴 진스는 여전히 전 세계를 놀라게 했다. (Vietnam.vn) https://news.google.com/rss/articles/CBMihwFBVV95cUxNN3ZBSDhtSUJWMDVEWjQtaFAweldBOERQc3hGcDU4TU5vTmJVY0dfQTAzdHpYMEdzdVRLVTEwTGlNYXhack1Neno1NGJOcFhTUVdyZk1zWGZTeVN1Nm16NEJXVHZuVGVtcGZxNVc5LVNiMFV2c3Q0WnlqY2p6Q3pDNUhGYWpCRTQ?oc=5
 - 비치 푸옹은 자신보다 6살 어린 남자친구에게 청혼받기 전의 모습입니다. (Vietnam.vn) https://news.google.com/rss/articles/CBMihwFBVV95cUxOSGlRU1lnRXFmdjVqcDUwX3lQbExRNzdSaklRb0NfdlF0WjN5ZENqM3JaZkxCTG5hY1V2NldLRnRRTEhnNjVzTndTUTNIQldNaWQzRk9ham55dThMLTNVYkUxZDd3Y0RkVEdscURkZ25FUFNpS094eDljUXlKUlZxNlJvMzRCYXM?oc=5
 - “위장관 깨끗해진다” 식이섬유로 장 청소 효과… ‘껍질째 먹는’ 사과 (헬스조선) https://news.google.com/rss/articles/CBMif0FVX3lxTE1iNnpDOG9HQjBOT1p5dndnQ3FXWkJ5T1h5a3lacG92R3k0M3lDVnF2M0gyNmJ2MU5oZXg1TmFfU0w4MVItNkU4SXVaS3hVM2VjYW95bjM3TnBuRTQtRnp5bG8zMm5FZWw5Skhlc3BtZi1OLVcxU1dzSzNUekx4RE0?oc=5
 - 박형식 음이탈에 매너다리까지, 진격의 예능대세 (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4M1kxb20xMGRoYUp3a01sX1BWX1E3a3VKMDZkekhrbDlKVllqNEh1emNjNTV4c1k0X3c5bW1HTjl1cmJEZzR0NWU0dExjVXNNc3V2Sg?oc=5
 - 드라마 문무 9회 줄거리 비담과 염종의 반란, 10회 예고 속 새로운 왕좌의 주인은? : 네이버 블로그 (Naver Blog) https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUxld18tbkR5LTEyT1VIbzg5bHM5dk5pNEE1T1ozbXZLaWhhSHl3ZEZhVHkwREVaY2F6ZExfN1hrZU9OajVMU215S1BQN1VnMUx2M3U2SkRSV2FkV2l6cmExRzZXNmdKNFczbEZZUUhXb3NGNmFkYnNuLS00cUdoc01KUUVVVkNYY1VNMUR1c2E?oc=5
-- 지예은 댄서 바타와 12월 결혼 신혼여행 미룬 이유, 결혼 후에도 런닝맨 녹화 참여 : 네이버 블로그 (Naver Blog) https://news.google.com/rss/articles/CBMikAFBVV95cUxPcWxTZk9GVl8wS1hjekhtQ0EzN2tibDlMRDJoQ24wZGpTVnNTMTRTQUluZElaV3BCVUR0Q3h6OHhaN01MNmd4MzB6ZzU2R1g3c1ZnMVZNT1EwMzBQbHpJQ1k0Z3FPdzFGV0RhQVFhM3Y5aUdOYUsyRi1uSFZpUkl1MV8wSW1xSXoxUlNtdGxIRUo?oc=5
-- 드라마 '사과 여왕'에서 '사과 여왕' 역을 맡았던 배우 민항은 은퇴 후 많은 사람들이 부러워하는 삶을 살고 있다. (Vietnam.vn) https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRmNjVjNqNl9UdmhYYVE5clNRczN5cGY0dzhtNGpyUjA0MzFUNWZYbHlzLWh5RWlCY2hESjB6VGZxcW9JN2MyNXJFam5JOGNiTDRxdzBhUkpkN3NhQlhQdzM1RGNYVUkzbWlqQ0FCRHVtYTVwRmYtZGg4cko1MmVCTGZ1TzlVTHVYVVIxcXE5SExkX3VxbjhvRG9aME5nekdSMlZ6RS1IcG5SNTQ?oc=5
-- 이승기 “강호동 보호 속 예능 활동… 연예계에 착한 사람들만 있는 줄” (‘아형’)[종합] (TV리포트) https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tZzNFSWY4V1ZOaWtCZDdmeUtNdmpWb21IVTc4c3NLRmdMUGU2ZTh2bGdqVG5JM3ZhUjFxdnVYazZMYTA3QTh4cm5vSnZSMEFHR1ZYMWtGVkk4Rlc0SFHSAWNBVV95cUxOX19PMENkV3NPc2dxdG81UnljNnJiaVJtVl9fOFFLNDhuZUp0NEFpT19yRHQzand0OWEzbzdwXy00YWYyODVTRG5IWGhuUXEyWHhmMkEzZk82aUNObGNVU05RWXc?oc=5
-- ‘사랑과 전쟁’ 홍여진, 알고보니 미스코리아 출신? (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zRU9JZ2JqVXNiN2padjdrbzg5LWRVQ2Jld0FVMF9fQVZyczNUamVPQ0E0ZVJhaU5oZW8wUzROSFJuM0tWWWlUY21veXlpNW43enFKRQ?oc=5
-- 윤후, 최예빈과 공개연애 중인데 “송지아랑 친구 사이?” 홍현희 핑크빛 몰이(전참시) (뉴스엔) https://news.google.com/rss/articles/CBMia0FVX3lxTFBZeURJbVhIWGI5V2hsYzZ1RDhRVnA1WEtPRUkxLXVKdHNMQzJ3YzBNOHpKd3ZiUDlHTmd3M19ZaUhoOW5YNXp2dFhXMTRycV8tNmpERU9hbUQwOXNmTFhzb2FlU1JOc2hpZmpr?oc=5
-- 윤민수·윤후 부자, 이종혁 부자와 예능서 재회 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vNVNkdUdxZW15bHNTZzhxcHoybm9tbjVYZVl0OE1NeW4yUFlqdGFlSWVDelhPcndUbGx1a0lqT1VwMjQ3bXh2emx3dw?oc=5
-- 윤후, '일일 매니저' 윤민수 립밤에 “조금 당황스러웠어요” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fVTIzTng5VjFRdWVSdnNGVXhMMTRQMm1wQ0h3QnFwSURwZXBQSG9adTlicDMzc3VkckZfSjllYWRNR1cxdi1yMzR4aUJnRHlQTmJNUHhaUUwtcmxTQlQ2MlpaeG9fZw?oc=5
-- 굿파트너2 장나라, 시청률 16.4%와 배신의 충격 (판다랭크) https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6bTFmaHIzWU5kVEl0THBRbi1RblBLeld5U2tXSzRZVktFNHFfTGU1MWVrakZLMU11Q1J6SUhlSFZxc1ZvMnVKS0lOblpiYk9CdWJvZ0hQamkyX295OUhmUGRmdzU5Zw?oc=5
-- 이승기 아는 형님 강호동 편애 비화 공개 (판다랭크) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zVXV5Q3JFOTIzXzkyeDFGRVpwcE9pbDNuRTgzWVBVb1R5UkgxTGxWSjI5TFRqTnhQblJxaXR2Z2dFRWFMUGNiV0FjV0dfWFNfOEpiREVmZ2UyUjlsTVFfVld2MkZ0Zw?oc=5
-- 이승기 회식 폭로 강호동 편애 진실 공개 (판다랭크) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1reXNMbzVUQjFERVNYaUp2bWgxYV8yVnU4UEJNLUlwRk93MWVsRTlKZEZEaXBaNDZEZ1VpWXA0dzZRV2NOcFA2REloSGV2VjBUOHJLRV9BNVpja2tDTHdRbkVtcDlNUQ?oc=5
-- 강호동 이승기 편애 재조명 유독 챙긴 이유는 (판다랭크) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JNGE2UVhIMHJzSjlPWUNWZk9RSU5RY242blVBUUxXVFFzNGJDMzBVR184Ni1BZTg1eFlEMHVCUFJtVGd2R1B2RG5UZmJ3Nk1zLTI1Y1R6NFlkbkFYWHBka3ppRDNGdw?oc=5
-- 변진섭 신승훈 왕자 발라드 첫 황제 이야기 (판다랭크) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZLTVvcGVnUTVkQUoyWlg3SE9oTDV0bUZ1R3NRNTBocW1SNk5lNFk3SG92NTlrYTN0WEFMRDR5MUdORTI2VU52VlVpR0tVOHphU3M2aEdXVUM5SnlrUzB3V1hYZG9vZw?oc=5
-- 굿파트너2 지승현 배신 장나라 충격 시청률 14.8% (판다랭크) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MejR0S3hHRnNsanhmMjNwVFE5bnZDUEZHaHVYcXpnRlJBcnFzNkdLT2hRRDlSbEJRM0NmUE9ZbWhEaVM3U1oxWTNheE9udks3ejBGZGRJaURTa2RXMVBJWVlDZUhPZw?oc=5
-- 굿파트너2 : 장나라, 아빠에게 받은 상처에도 단단히 이겨내는 유나의 모습에 울컥한 마음! (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa21ycndYd3MtSUJlc3JXWFBmSUNzRzZtWDdxZFUwZ3BxT1QzSHBidURqd0kxSW9KM3B5Qk14N3RHSk9YYjJVMV91dndFUHUwRmJGaTZ0SXREa2gyam5LTUZ4OFJOVWRnV1ZLdVVsQUZoN3QydFdXVlZCREZ2ZkRXTFN3eXJrd2Js?oc=5
-- 굿파트너2 : [9회 예고] “법 좀 배웠나 봐?” 김혜윤, 이항나와 마주 앉아 던진 돌직구 (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN2pLenlCV21BQ0xpUUFJRk4tcWFDRWNBRnJzVjZvOFFtYjVYZ29PM1VpYUdEazE4VjBfVl9EZTlfLWo5VVZGSjdmSkZ6dWM1WXI3bS1iU2NBdVFoOWtEcEk1X2xuclRZYzNqZmhDWTQ1MnZ2cFVlTVN5SzFpN2g1WHZkRk5mRDNp?oc=5
-- 전현무, 하정우 결혼식 초대 못 받았다…황보라 “제가 초대하겠다” (iMBC 연예) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YYm12M2k2R1BjT0VCWHh4Y2h6RE85aVBuVlYyWnJLeXBmdS1VdF9sYy1Ram85SnRkUlJ4X2RIaHVVNDhqM0I2MGhVZHV6UG1RMGk2Ug?oc=5
-- 변진섭 아는 형님 발라드 황제 비화 공개 (판다랭크) https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wLWxySUNObmdjWHBZLW1vSDJNQlp2eHZ0QkRZLWVfc3pGY0JqVDFWcmdnSUpNeWotUy1tZ2RfRXJOSkZNbXhQVFJzalh4WkRuYVpTQzJrekVwa3VrWW52aHZTR2ctZw?oc=5
-- [TF초점] '복면가왕', 장수 예능의 이유 있는 변신 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aSl9SdFVUbEl5QVlCYWtNcVZ2RWtsRnp4MXo2RE16UXNGTUJuUW1kWlVXY2JwdEVNSkxZNm40SThHNnpUMHIycGN1STNIckxJN000dXNQZklSVTd30gFXQVVfeXFMTV82Z2REay0zV1RQd3RXdFhjOXB2Unl4ZE9raTQ5UHpMTmlfNzM4OThOM0JGblZQY0xKREdKR1JhMGtYS0xrYkJWeTl6cXl6R1NoNng4V1Zj?oc=5

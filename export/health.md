@@ -1,12 +1,12 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-13 06:10 (한국 시간)
+갱신: 2026-12-13 07:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 60건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
-- **혈당** (질환·증상, 기사 21건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
+- **혈당** (질환·증상, 기사 22건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
 - **단백질** (영양제, 기사 15건) · 많이 다룬 방향: 에 좋은, 먹는 법
-- **치매** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
+- **치매** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 에 좋은, 먹는 법, 부작용
-- **감기** (질환·증상, 기사 8건)
+- **감기** (질환·증상, 기사 9건)
 - **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능, 에 좋은
 - **커피** (식품·제철, 기사 8건) · 많이 다룬 방향: 효능, 에 좋은, 부작용, 먹는 법
 - **고혈압** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
@@ -18,6 +18,13 @@
 - **변비** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 효능
 
 ## 최근 24시간 건강 소식
+- "일주일 딱 한 번이면 된다고?"…치매 위험 67% 낮아진 뜻밖의 습관[실험... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121115314742112
+- 중독치료, 인지 개선까지 확장되는 비만치료제 (weekly.donga.com) https://weekly.donga.com/3/all/11/6497512/1
+- "고위험 림프종, CIK 세포치료로 재발 위험 낮춰"[일문일답] (newsis.com) https://www.newsis.com/view/NISX20261211_0003905732
+- 야식까지 싹 끊었는데 “왜 혈당이 높지?”…잠잘 때 나타나는 ‘이 증... (sedaily.com) https://www.sedaily.com/article/20125946?ref=naver
+- “감기 걱정 뚝 떨어진다” 영양사가 ‘아침에 한 잔 마시라’는 스무디 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101950.html
+- '이것' 하루 한두 잔 홀짝…피떡 다시 생길 위험 51% 낮았다 (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/13/2026121300401510327
+- 전주에 3D 푸드프린팅 거점 구축…“미래 식품산업 육성” (segye.com) https://www.segye.com/newsView/20261211513890?OutUrl=naver
 - “아침 먹고 혈당 덜 올라”… 지난 밤 먹은 ‘보리’의 효과 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102232.html
 - 4주간 ‘두 가지’ 음식 늘렸더니…신체 나이 4년 젊어진 노인들 (joongang.co.kr) https://www.joongang.co.kr/article/25487002
 - 혈류 면역 공격 막는 설계…신라젠 항암 바이러스 일본 특허 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121305354695658c1ed9d56c_1
@@ -41,10 +48,3 @@
 - 송가인 "배는 없어야 예쁘다"…공복 다이어트 효과 는 (newsis.com) https://www.newsis.com/view/NISX20261212_0003906366
 - 6개월간 빠지던 원형 탈모, ‘이 음식’ 끊었더니 1년 만에 풍성해져 (kormedi.com) https://kormedi.com/?p=2922922
 - "생굴은 초장 찍어 먹으면 괜찮다는 아빠...당장 말리세요" (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182698
-- 청주자생한방병원, 겨울철 지역 어르신 건강 살피는 의료봉사 진행...한... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216285
-- 뇌 소혈관질환, 혈압· 혈당 함께 관리 하세요 [김태정의 진료실은 오늘도... (segye.com) https://www.segye.com/newsView/20261208520021?OutUrl=naver
-- “간에 좋다”는 영양제 먹었는데, 간수치 되레 상승… 뭐가 문제였나? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102400.html
-- 운동 안해도 된다? 하루 2분만 '이것'하면 치매 위험 28% '뚝' [매일비타... (imaeil.com) https://www.imaeil.com/page/view/2026121112503694207
-- “대형견이 소형견보다 빨리 늙는다”…눈길 끈 국내 연구결과 나왔다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181323
-- 임신중독증·혈관성 발기부전, 심혈관 위험평가에 반영…미국 예방지침... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631168
-- 심장병·뇌졸중 예방 , 어린 시절부터…미국 심장학계 일차 예방 지침 개... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631169

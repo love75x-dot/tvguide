@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-12T22:08:34.265746+09:00",
+ "updated": "2026-12-12T23:08:40.440250+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 38,
+   "count": 39,
    "items": [
+    {
+     "title": "NHN와플랫, API 해킹 ...이름·주소·생년월일 등 10종 유출",
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028902",
+     "t": "2026-12-12T22:58:00+09:00",
+     "by": "nbntv.co.kr"
+    },
     {
      "title": "AI 해킹에 일상 마비되면…현금부터 비밀번호까지 '생존법'",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092679",
@@ -28,19 +34,25 @@
      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1198304",
      "t": "2026-12-12T20:06:00+09:00",
      "by": "ggilbo.com"
-    },
-    {
-     "title": "[단독] 굿닥 해킹 데이터 580만 건 다크웹 무료 공개 정황…64개 의료기...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210202",
-     "t": "2026-12-12T20:02:00+09:00",
-     "by": "dailysecu.com"
     }
    ]
   },
   {
    "name": "유출",
-   "count": 38,
+   "count": 39,
    "items": [
+    {
+     "title": "샵풀무원 57만 명 정보 유출 , 39만 명이 휴면 회원…공동현관 비밀번호...",
+     "link": "https://www.wikitree.co.kr/articles/1182732",
+     "t": "2026-12-12T23:10:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "NHN와플랫, API 해킹 ...이름·주소·생년월일 등 10종 유출",
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028902",
+     "t": "2026-12-12T22:58:00+09:00",
+     "by": "nbntv.co.kr"
+    },
     {
      "title": "글로벌금융판매·나이스 정보 통신 잇단 해킹 … 정보 유출 정황",
      "link": "http://www.newstomato.com/ReadNews.aspx?no=1323929&inflow=N",
@@ -58,18 +70,6 @@
      "link": "https://www.ppss.kr/news/articleView.html?idxno=326287",
      "t": "2026-12-12T17:39:00+09:00",
      "by": "ppss.kr"
-    },
-    {
-     "title": "결제망부터 계정까지 뚫린 유럽 저비용 항공, 승객 57만 5000명 정보 유출",
-     "link": "https://www.g-enews.com/view.php?ud=202612121644033320fda4f5ab74_1",
-     "t": "2026-12-12T17:08:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "풀무원 고객 정보 유출 …\"공동현관 비번 변경해야\"",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261212163431ZIa",
-     "t": "2026-12-12T16:35:00+09:00",
-     "by": "yonhapnewstv.co.kr"
     }
    ]
   },
@@ -111,8 +111,14 @@
   },
   {
    "name": "모두",
-   "count": 20,
+   "count": 21,
    "items": [
+    {
+     "title": "전 국민 무료 '모두의 AI ' 15일 출시 …李 대통령 \"우리 모두의 아이, 함...",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322046",
+     "t": "2026-12-12T22:40:00+09:00",
+     "by": "wolyo.co.kr"
+    },
     {
      "title": "티오리 ‘진트’ 팀, 글로벌 클라우드 보안 대회 3위…출전 종목 모두 ...",
      "link": "https://www.venturesquare.net/1136740/",
@@ -136,12 +142,6 @@
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092675",
      "t": "2026-12-12T20:49:00+09:00",
      "by": "jnilbo.com"
-    },
-    {
-     "title": "李대통령 \"'모두의 AI '는 우리 모두의 아이…함께 잘 키워가자\"",
-     "link": "https://view.asiae.co.kr/article/2026121220434407643",
-     "t": "2026-12-12T20:49:00+09:00",
-     "by": "view.asiae.co.kr"
     }
    ]
   },

@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-12 22:08 (한국 시간)
+갱신: 2026-12-12 23:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 166건) · 많이 다룬 방향: 방법, 추천, 주의
+- **김장** (계절 살림, 기사 161건) · 많이 다룬 방향: 방법, 추천
 - **난방** (계절 살림, 기사 42건) · 많이 다룬 방향: 추천, 주의, 방법, 절약
 - **가습기** (계절 살림, 기사 13건)
 - **곰팡이** (청소·세탁, 기사 12건)
@@ -33,6 +33,9 @@
 - 할인행사: 블프, 코세페, 십일절
 
 ## 최근 리빙 소식
+- 제주신화월드 행복공작소, 6년째 김장 나눔 (jejumaeil.net) https://www.jejumaeil.net/news/articleView.html?idxno=407671
+- 군산 곳곳서 취약계층 겨울나기 성금·백미· 김장 김치 이어져 '훈훈' (jeonmin.co.kr) http://www.jeonmin.co.kr/news/articleView.html?idxno=452171
+- [위키 꿀팁 ] 비누 넣을 '양파망'은 냄새부터 맡아 보세요…버릴 망이 걸... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182724
 - 창원자생한방병원봉사회 김장 김치로 든든한 겨울 선물 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3086677
 - KAI, 사천시·우주항공청과 김장 나눔…김치 1000상자 지원 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=893371
 - 강북구의회 노윤상 의원, '송천동 취약계층 사랑의 집 고쳐주기' 봉사 ... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2503661
@@ -50,6 +53,3 @@
 - 김장 나눔에서 경제적 자립으로…장애인 AI·스마트팜 일자리 추진 (newswhoplus.com) https://www.newswhoplus.com/news/articleView.html?idxno=76870
 - 케첩통 버리지 말고 '반으로' 잘라 보세요... 분명 집안 곳곳에서 쓰입... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181825
 - 집에 있는 종이컵을 삼각형 모양으로 잘라 보세요... 살림 난이도 확 낮... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182134
-- 다 먹은 통조림 캔은 욕실에 갖다 두세요... 이미 살림 고수들은 이렇게... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181688
-- 내수 침체에 효자 된 화병·쿠션…소품 강화하는 가구업계 (sedaily.com) https://www.sedaily.com/article/20125791?ref=naver
-- 김장 김치에 연탄·무료급식까지…동국대 WISE캠퍼스, 연말 나눔 봉사 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779986

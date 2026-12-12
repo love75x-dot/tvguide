@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-12 22:08 (한국 시간)
+갱신: 2026-12-12 23:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 60건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
 - **혈당** (질환·증상, 기사 22건) · 많이 다룬 방향: 먹는 법, 에 좋은
@@ -18,6 +18,7 @@
 - **대장암** (질환·증상, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- “체중계 숫자에 집착 마세요”…오래 살려면 몸무게보다 ‘이것’ 줄여... (seoul.co.kr) https://www.seoul.co.kr/news/life/health-news/2026/12/10/20261210500218?wlog_tag3=naver
 - 아침에 ‘이 음식’ 먹으면 혈압 뚝 떨어진다? 혈압 관리에 좋은 아침 ... (kormedi.com) https://kormedi.com/?p=2922605
 - 제주 어린이·청소년 독감 급증…예방 접종률 전국 하위 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737169&ref=A
 - 혈압·콜레스테롤 관리 로 합병증 예방 [헬스] (mk.co.kr) https://www.mk.co.kr/article/12226289
@@ -47,4 +48,3 @@
 - 소화 속도 느린 탄수화물, 만성 신장 질환 에 따른 근육 손실 완화 가능성 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631220
 - 혈관 재협착 유발하는 단백질 발견…심장 수술 후 합병증 예방 가능성 ... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631214
 - 제값 주고 먹으면 손해…알아둬야 할 '아웃백 할인·꿀팁' (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182679
-- 美 성인 4명 중 3명, 독감 백신의 중증 질환 예방 효과 인정 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631229

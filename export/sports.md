@@ -1,12 +1,12 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-12 22:08 (한국 시간)
+갱신: 2026-12-12 23:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **안세영** (기타 종목, 기사 140건) · 많이 다룬 방향: 경기 결과, 부상
-- **K리그** (축구, 기사 75건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
+- **안세영** (기타 종목, 기사 141건) · 많이 다룬 방향: 경기 결과, 부상
+- **K리그** (축구, 기사 73건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
 - **구자욱** (야구, 기사 63건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
-- **손흥민** (축구, 기사 54건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **이강인** (축구, 기사 46건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **김민재** (축구, 기사 16건) · 많이 다룬 방향: 대표팀, 이적·계약
+- **손흥민** (축구, 기사 51건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
+- **이강인** (축구, 기사 45건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **김민재** (축구, 기사 15건) · 많이 다룬 방향: 대표팀, 이적·계약
 - **황희찬** (축구, 기사 15건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **KBO** (야구, 기사 12건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
 - **피겨** (기타 종목, 기사 12건)
@@ -44,6 +44,15 @@
    - 현대캐피탈, KB손해보험 꺾고 3연승-흥국생명은 도로공사 제압 https://www.mediafine.co.kr/news/articleView.html?idxno=96790
 
 ## 최근 24시간 스포츠 소식
+- 韓 국가대표 캡틴 클래스! 손흥민, 에릭센 역대 동료 베스트11 선정…호... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700554
+- [오피셜] 중국 초대박! 안세영 없자 축제 열렸다…'세계 1·2위 모두 무릎... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024982
+- 19세 전에 벌써 185 경기 ·1만4662분 혹사…바르셀로나 ‘초신성’ 라민 ... (isplus.com) https://isplus.com/article/view/isp202612120114
+- [오피셜]깜짝 '공식발표'! 올 시즌 사실상 '유일' 프리미어리거 김지수... (sportschosun.com) https://www.sportschosun.com/football/2026-12-12/202612120100074440005750
+- '308억 FA ' 구자욱 보상선수 첫인사, 고향팀 떠나 대구행→삼성맨 시작... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121211173079150
+- [오피셜] 이강인 초비상! 아틀레티코 마드리드 공격진 릴레이 부상…"알... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700553
+- 손흥민 날벼락, LAFC '슈퍼스타'→벤치행 가능성 '0%' 아니다...새 감독 ... (sportschosun.com) https://www.sportschosun.com/football/2026-12-12/202612120100074240005738
+- 롯데, 10승 찍고 데이터 좋으면 재계약?…외국인 투수에게 기대하는 건... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1734733
+- [오피셜] 충격 '공식발표', 손흥민도 '좋아요' 눌렀다→11년 인연과 드디... (xportsnews.com) https://www.xportsnews.com/article/2228506
 - 지케이, 치킨 없이 5매치 모두 득점해 38점…PGC 2026 첫날 한국 팀 중 1... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182722
 - 광주FC, 이랜드에 역전승…1부 리그 잔류 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737212&ref=A
 - '애제자' 이강인 상대하는데 제대로 이 갈았다...아기레 감독 비수 꽂을... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102196
@@ -65,12 +74,3 @@
 - '박승수 전역모 하나가 결국 후배들 발목 잡았다!' 아시안게임 금메달 ... (osen.co.kr) http://www.osen.co.kr/article/G1112922709
 - ' 안세영 꺾은' 왕즈이, 日 야마구치도 넘었다! 천위페이와 결승전→中 ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121221095670523
 - '두산 레전드' 니퍼트의 확고한 지도 철학! 최윤오 빅드림유소년야구단... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121218123129568
-- “하나의 원이 완성됐다”…광주FC, 기적의 잔류 (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1797076800806255008
-- "고개 들고 다시 도전하겠다"… MVP 트로피와 바꾸고 싶었던 승격의 꿈... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=314854
-- [오피셜] 이강인 큰일 났다! 아틀레티코 마드리드 초토화 '최악의 소식... (xportsnews.com) https://www.xportsnews.com/article/2228484
-- 이현중 보며 키운 더 큰 꿈…박지현이 꿈꾸는 '다음 단계' (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12332700?influxDiv=NAVER
-- 광주, K리그 1 잔류 확정...연장 혈투 끝 서울E에 역전승 (ytn.co.kr) https://www.ytn.co.kr/_ln/0107_202612122056269629
-- 日 프리미어리거 시대면 뭐하나...31세 역대 최고령 데뷔에도 냉혹한 현... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102194
-- 벼랑 끝서 살아난 광주…서울 이랜드 꺾고 K리그 1 잔류 (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12332722?influxDiv=NAVER
-- SSG행 구자욱에 건넨 강민호 메시지 “생각 못했네…고마웠다 구 캡틴” (dailian.co.kr) https://www.dailian.co.kr/news/view/1726615/?sc=Naver
-- 한국 女축구, 여자월드컵서 독일·노르웨이와 격돌 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=893362

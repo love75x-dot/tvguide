@@ -1,16 +1,16 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-12 11:08 (한국 시간)
+갱신: 2026-12-12 12:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 268건) · 많이 다룬 방향: 주의, 방법, 추천, 절약
-- **난방** (계절 살림, 기사 51건) · 많이 다룬 방향: 추천, 주의, 방법, 절약
-- **곰팡이** (청소·세탁, 기사 21건) · 많이 다룬 방향: 주의
+- **김장** (계절 살림, 기사 257건) · 많이 다룬 방향: 주의, 방법, 추천
+- **난방** (계절 살림, 기사 50건) · 많이 다룬 방향: 추천, 주의, 방법, 절약
+- **곰팡이** (청소·세탁, 기사 20건) · 많이 다룬 방향: 주의
 - **가습기** (계절 살림, 기사 15건)
 - **전기요금** (생활비·절약, 기사 13건) · 많이 다룬 방향: 절약
-- **동파** (계절 살림, 기사 12건)
-- **조명** (인테리어·가구, 기사 12건) · 많이 다룬 방향: 절약
-- **보일러** (계절 살림, 기사 11건)
-- **트리** (인테리어·가구, 기사 8건) · 많이 다룬 방향: 추천
-- **관리비** (생활비·절약, 기사 6건)
+- **동파** (계절 살림, 기사 11건)
+- **조명** (인테리어·가구, 기사 11건) · 많이 다룬 방향: 절약
+- **보일러** (계절 살림, 기사 10건)
+- **트리** (인테리어·가구, 기사 9건) · 많이 다룬 방향: 추천
+- **관리비** (생활비·절약, 기사 5건)
 - **인테리어** (인테리어·가구, 기사 5건)
 - **수납** (정리·수납, 기사 4건)
 - **절약** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약
@@ -33,6 +33,15 @@
 - 할인행사: 블프, 십일절, 코세페
 
 ## 최근 리빙 소식
+- 삼성중공업, 지역사회에 6천500포기 김장 나눔…14년째 지속 (yna.co.kr) https://www.yna.co.kr/view/AKR20261212030000052?input=1195m
+- 나누고 베풀고 봉사하는 그룹, 서울 관악구서 사랑의 김장 김치 나눔 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=326278
+- " 김장 김치 맛 좀 보세요" (newsis.com) https://www.newsis.com/view/NISI20261212_0021565834
+- 한미가 함께 담은 사랑의 김장 김치 (newsis.com) https://www.newsis.com/view/NISI20261212_0021565846
+- 12월의 온정 나누는 한미 김장 봉사 (newsis.com) https://www.newsis.com/view/NISI20261212_0021565850
+- 소외계층 겨울 채우는 한미 김장 봉사 (newsis.com) https://www.newsis.com/view/NISI20261212_0021565831
+- 미군 장병과 봉사자의 '사랑의 김장 ' (newsis.com) https://www.newsis.com/view/NISI20261212_0021565832
+- 집 얼마나 넓길래…'이병헌♥' 이민정, 단독주택서 대형 트리 설치→"안... (tvreport.co.kr) https://www.tvreport.co.kr/star/article/1098109/
+- 광진구, 1인 가구 전월세 안심계약 도움서비스'와 '광진형 청년월세 지... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=324697
 - 세탁소 비닐, 씌워서 보관할까 벗겨서 보관할까?…알고 보니 [위키 꿀팁 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181749
 - 경매 낙찰 아파트, 체납관리비 폭탄 (consumuch.com) https://www.consumuch.com/news/articleView.html?idxno=79553
 - 욕실서 시작된 바이러스, 일상활동 통해 집 안 곳곳으로 퍼진다 (segye.com) https://www.segye.com/newsView/20261212503140?OutUrl=naver
@@ -44,12 +53,3 @@
 - 도드람, 김장 봉사→한국파파존스, 주문마다 기부 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=789225
 - 예측보다 빨리 온 '2도 상승'…대설에 쏟아진 폭우[기후로운 경제생활] (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6620699?utm_source=naver&utm_medium=article&utm_campaign=20261212090835
 - 전남정보문화산업진흥원, '전남콘텐츠기업지원센터' 신규 입주기업 모집 (etnews.com) https://www.etnews.com/20261211000034
-- 절인 배추 옮기다가 '악'··· 김장 철 엄마·할머니 어깨가 저린다 (khan.co.kr) https://www.khan.co.kr/article/202612120900035
-- 거실 차지하던 대형 트리 대신…올겨울 벽트리 거래액 321% 뛰었다 (segye.com) https://www.segye.com/newsView/20261212502139?OutUrl=naver
-- 수전에 비닐장갑을 씌워 보세요... 집안일 난이도 확 낮아졌습니다 [위... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181079
-- [북한 영상] 평양 가정의 김장 풍경 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737048&ref=A
-- 집에 있는 각티슈는 일단 뒤집어 보세요… 이런 쓰임이 있을 줄 몰랐습... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181744
-- 울산교육청 노사, 사랑나눔 김장 봉사…복지시설 11곳에 전달 (yna.co.kr) https://www.yna.co.kr/view/AKR20261211138400057?input=1195m
-- 계란껍질 그냥 버리지 말고 잘게 쪼개 보세요… 살림 난이도 확 낮아졌... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1180988
-- 1년 만에 꺼낸 가습기, 속엔 곰팡이 ·세균 배양소?…물부터 채우지 마세... (khan.co.kr) https://www.khan.co.kr/article/202612120800011
-- 오래된 수건은 일단 현관에 가져가세요...겨울에 '이 방법' 딱이네요 [위... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1180154

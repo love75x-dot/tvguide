@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-12 11:08 (한국 시간)
+갱신: 2026-12-12 12:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 58건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
@@ -10,14 +10,19 @@
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
 - **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 에 좋은
 - **커피** (식품·제철, 기사 8건) · 많이 다룬 방향: 효능, 에 좋은, 부작용, 먹는 법
-- **폐암** (질환·증상, 기사 8건)
+- **폐암** (질환·증상, 기사 7건)
 - **고혈압** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
 - **당뇨** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
+- **염증** (질환·증상, 기사 5건)
+- **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법
 - **관절염** (질환·증상, 기사 4건)
-- **염증** (질환·증상, 기사 4건)
-- **우울증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법
 
 ## 최근 24시간 건강 소식
+- 낮에 심하게 조는 노인, '치매 위험' 높았다… 뇌 '이것' 손상과 관련 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71267
+- 새로운 혈액검사로 대장암 89% 검출…불필요한 대장내시경 검사 줄일 가... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631170
+- 만성 염증, 우울증과 심혈관 질환 동반 발생의 공통 요인 가능성 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631163
+- 48~72시간 단식, 뇌 신경세포 흥분성 증가 및 일시적 우울·불안 증상 유... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631162
+- 케토제닉 식단, 당뇨병성 신장질환 개선에도 신장결석 위험 높일 가능성 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631158
 - 건강한 성인, 스트레스 높게 평가하기 전 혈당 낮은 경향 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631155
 - 특정 장내 미생물, 고령층 수면의 질과 연관…새로운 수면장애 치료 가... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631153
 - 암 발생 위험 낮추는 식품…전문가들이 추천하는 슈퍼푸드 5가지 (kormedi.com) https://kormedi.com/?p=2923707
@@ -27,6 +32,7 @@
 - [더 건강한 나] 겨울철 고령층 ‘골다공증성 골절’ 주의보 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261212104235acc
 - 의성 안심학교 학생 39.2% 알레르기 질환 … 예방 관리 강화 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093978
 - "당뇨발 생겼을 때 어느 병원으로 가야 할까?"... 현명한 병원 선택 요령 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71307
+- 체력 측정과 운동 추천하는 '서울체력장' 호응 (ktv.go.kr) https://www.ktv.go.kr/content/view?content_id=765492
 - 맛있어서 매일 아침 퍼먹었는데 “노화 느려져”…美 연구 진이 발견한... (sedaily.com) https://www.sedaily.com/article/20125881?ref=naver
 - 살이 빠지지 않는 이유…당장 고쳐야 할 5가지 나쁜 습관 (kormedi.com) https://kormedi.com/?p=2923700
 - 독감 열 내렸는데 다시 오르면…폐렴 신호일 수 있다 (segye.com) https://www.segye.com/newsView/20261211508162?OutUrl=naver
@@ -42,9 +48,3 @@
 - 복부 수술 후 기침·변비가 위험한 이유 (khan.co.kr) https://www.khan.co.kr/article/202612120900045
 - 근력 운동 ‘세트당 10회’의 함정[수피의 헬스 가이드] (khan.co.kr) https://www.khan.co.kr/article/202612120900015
 - 같은 초가공식품인데... '이거' 먹으면 더 빨리 늙는다? (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71330
-- 한국생명존중희망재단, 나만의닥터와 손잡고 '자살 예방 ' 캠페인 확대 (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=245813
-- "빙판길보다 젖은 바닥이 더 위험하다"... 겨울철 골절 막는 생활 속 안전... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779924
-- 먹는 오젬픽은 공복에, 파운다요는 식전·식후 아무 때나⋯왜 복용법 다... (kormedi.com) https://kormedi.com/?p=2923687
-- 어릴 때 축구·농구 즐긴 아이들…20여년 뒤 건강 살펴보니 (nongmin.com) https://www.nongmin.com/article/20261208500206
-- 2026년 동지 날짜 12월 22일, 음식은 동지팥죽이 유명...동짓날은 애동지... (lecturernews.com) https://www.lecturernews.com/news/articleView.html?idxno=215268
-- 신고 21배 늘었는데 송치는 2명…‘과징금 0원’에 멈춘 암표방지법 100... (dailian.co.kr) https://www.dailian.co.kr/news/view/1726367/?sc=Naver

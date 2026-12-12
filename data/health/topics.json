@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:08:36.417362+09:00",
+ "updated": "2026-12-12T12:10:48.068257+09:00",
  "topics": [
   {
    "name": "독감",
@@ -97,6 +97,12 @@
    ],
    "items": [
     {
+     "title": "낮에 심하게 조는 노인, '치매 위험' 높았다… 뇌 '이것' 손상과 관련",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71267",
+     "t": "2026-12-12T12:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
      "title": "3시간 내리 앉아 있으면 치매 위험… 틈틈이 스쿼트라도 해야",
      "link": "https://www.chosun.com/culture-life/book/2026/12/12/TDBIWDLK2JCCFHKRJ6UB67RD3I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
      "t": "2026-12-12T00:42:00+09:00",
@@ -119,12 +125,6 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71314",
      "t": "2026-12-11T14:14:00+09:00",
      "by": "hidoc.co.kr"
-    },
-    {
-     "title": "치매 예방 영양제· 음식 은? 초기증상부터 기억력 관리까지 알아두세요",
-     "link": "https://www.christiantoday.co.kr/news/379250",
-     "t": "2026-12-11T13:58:00+09:00",
-     "by": "christiantoday.co.kr"
     }
    ]
   },
@@ -378,7 +378,7 @@
   {
    "name": "폐암",
    "kind": "질환·증상",
-   "count": 8,
+   "count": 7,
    "angles": [],
    "items": [
     {
@@ -495,43 +495,17 @@
    ]
   },
   {
-   "name": "관절염",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "무릎 퇴행성 관절염, 반복되는 통증 방치 말고 조기 치료해야",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630989",
-     "t": "2026-12-11T10:50:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "\"추워서 무릎 시큰한 줄 알았는데\"…관절염 아닌 '이 질환'일 수도",
-     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81209",
-     "t": "2026-12-10T05:00:00+09:00",
-     "by": "mkhealth.co.kr"
-    },
-    {
-     "title": "코오롱티슈진, 설계 바꿔 관절염 치료제 미국 임상 재도전…가짜 약의 ...",
-     "link": "https://www.khan.co.kr/article/202612091714011",
-     "t": "2026-12-09T17:14:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "계단 오를 때 시작된 무릎 통증… 무릎 관절염 단계별 통증과 치료법",
-     "link": "http://www.bokuennews.com/news/article.html?no=288426",
-     "t": "2026-12-09T15:16:00+09:00",
-     "by": "bokuennews.com"
-    }
-   ]
-  },
-  {
    "name": "염증",
    "kind": "질환·증상",
-   "count": 4,
+   "count": 5,
    "angles": [],
    "items": [
+    {
+     "title": "만성 염증, 우울증과 심혈관 질환 동반 발생의 공통 요인 가능성",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631163",
+     "t": "2026-12-12T11:24:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "임신·수유기 먹은 지방 종류 따라 새끼 생쥐의 장내 미생물·뇌 염증 지...",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630954",
@@ -561,12 +535,18 @@
   {
    "name": "우울증",
    "kind": "질환·증상",
-   "count": 4,
+   "count": 5,
    "angles": [
     "부작용",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "만성 염증, 우울증과 심혈관 질환 동반 발생의 공통 요인 가능성",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631163",
+     "t": "2026-12-12T11:24:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "산모의 우울증과 항우울제 치료가 태반 단백질 발현에 미치는 영향 분석",
      "link": "http://www.psychiatricnews.net/news/articleView.html?idxno=36852",
@@ -590,6 +570,38 @@
      "link": "http://www.4th.kr/news/articleView.html?idxno=2123820",
      "t": "2026-12-09T18:24:00+09:00",
      "by": "4th.kr"
+    }
+   ]
+  },
+  {
+   "name": "관절염",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "무릎 퇴행성 관절염, 반복되는 통증 방치 말고 조기 치료해야",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630989",
+     "t": "2026-12-11T10:50:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "\"추워서 무릎 시큰한 줄 알았는데\"…관절염 아닌 '이 질환'일 수도",
+     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81209",
+     "t": "2026-12-10T05:00:00+09:00",
+     "by": "mkhealth.co.kr"
+    },
+    {
+     "title": "코오롱티슈진, 설계 바꿔 관절염 치료제 미국 임상 재도전…가짜 약의 ...",
+     "link": "https://www.khan.co.kr/article/202612091714011",
+     "t": "2026-12-09T17:14:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "계단 오를 때 시작된 무릎 통증… 무릎 관절염 단계별 통증과 치료법",
+     "link": "http://www.bokuennews.com/news/article.html?no=288426",
+     "t": "2026-12-09T15:16:00+09:00",
+     "by": "bokuennews.com"
     }
    ]
   },
@@ -624,40 +636,6 @@
      "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198308",
      "t": "2026-12-10T16:10:00+09:00",
      "by": "weekly.hankooki.com"
-    }
-   ]
-  },
-  {
-   "name": "칼슘",
-   "kind": "영양제",
-   "count": 4,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "땅콩버터 vs 아몬드버터, 뭐가 더 좋을까? “비타민·칼슘은 아몬드, 엽...",
-     "link": "https://www.hani.co.kr/arti/international/international_general/1291690.html",
-     "t": "2026-12-12T05:02:00+09:00",
-     "by": "hani.co.kr"
-    },
-    {
-     "title": "다림바이오텍, ‘디카디카 칼디케이’ 출시…비타민D·칼슘·비타민K2 한...",
-     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204300",
-     "t": "2026-12-11T15:54:00+09:00",
-     "by": "thevaluenews.co.kr"
-    },
-    {
-     "title": "칼슘 가득하고 혈당 관리에도 좋다… 밥 위에 올려 먹으면 좋은 '이 식재...",
-     "link": "https://www.wikitree.co.kr/articles/1182333",
-     "t": "2026-12-11T10:34:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "다림바이오텍 ‘디카디카 칼디케이’, 비타민D 2000IU에 칼슘·K2 함께 담...",
-     "link": "https://www.livesnews.com/news/article.html?no=66849",
-     "t": "2026-12-09T11:40:00+09:00",
-     "by": "livesnews.com"
     }
    ]
   },
@@ -777,60 +755,6 @@
    ]
   },
   {
-   "name": "비타민D",
-   "kind": "영양제",
-   "count": 3,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "다림바이오텍, ‘디카디카 칼디케이’ 출시…비타민D·칼슘·비타민K2 한...",
-     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204300",
-     "t": "2026-12-11T15:54:00+09:00",
-     "by": "thevaluenews.co.kr"
-    },
-    {
-     "title": "잦은 비에 흐린 겨울 날씨, ‘비타민D 결핍·수면 불균형’ 주의해야",
-     "link": "http://www.breaknews.com/1258834",
-     "t": "2026-12-10T21:24:00+09:00",
-     "by": "breaknews.com"
-    },
-    {
-     "title": "다림바이오텍 ‘디카디카 칼디케이’, 비타민D 2000IU에 칼슘·K2 함께 담...",
-     "link": "https://www.livesnews.com/news/article.html?no=66849",
-     "t": "2026-12-09T11:40:00+09:00",
-     "by": "livesnews.com"
-    }
-   ]
-  },
-  {
-   "name": "사과",
-   "kind": "식품·제철",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "“아침 사과가 금이라더니”…먹는 순서 바꿨더니 혈당에 놀라운 변화 ...",
-     "link": "https://www.sedaily.com/article/20124904?ref=naver",
-     "t": "2026-12-10T04:01:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "“살 빠지는 음식 ” 20kg 감량 최희가 아침에 먹는 ‘사과와 달걀’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120901465.html",
-     "t": "2026-12-09T11:33:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "하루 한알, 건강과 맛을 품은 우리 사과",
-     "link": "http://www.wonyesanup.co.kr/news/articleView.html?idxno=66595",
-     "t": "2026-12-09T11:18:00+09:00",
-     "by": "wonyesanup.co.kr"
-    }
-   ]
-  },
-  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 3,
@@ -882,6 +806,34 @@
      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416099",
      "t": "2026-12-09T13:48:00+09:00",
      "by": "monews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "칼슘",
+   "kind": "영양제",
+   "count": 3,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "땅콩버터 vs 아몬드버터, 뭐가 더 좋을까? “비타민·칼슘은 아몬드, 엽...",
+     "link": "https://www.hani.co.kr/arti/international/international_general/1291690.html",
+     "t": "2026-12-12T05:02:00+09:00",
+     "by": "hani.co.kr"
+    },
+    {
+     "title": "다림바이오텍, ‘디카디카 칼디케이’ 출시…비타민D·칼슘·비타민K2 한...",
+     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204300",
+     "t": "2026-12-11T15:54:00+09:00",
+     "by": "thevaluenews.co.kr"
+    },
+    {
+     "title": "칼슘 가득하고 혈당 관리에도 좋다… 밥 위에 올려 먹으면 좋은 '이 식재...",
+     "link": "https://www.wikitree.co.kr/articles/1182333",
+     "t": "2026-12-11T10:34:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -988,6 +940,26 @@
    ]
   },
   {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "새로운 혈액검사로 대장암 89% 검출…불필요한 대장내시경 검사 줄일 가...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631170",
+     "t": "2026-12-12T11:48:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "50대 이상에선 대장암 줄었는데… 2040은 급증",
+     "link": "https://www.chosun.com/medical/2026/12/10/UWM7FAJW2VCAVCUGZNMONQOCAE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-10T00:40:00+09:00",
+     "by": "chosun.com"
+    }
+   ]
+  },
+  {
    "name": "마그네슘",
    "kind": "영양제",
    "count": 2,
@@ -1004,6 +976,26 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775461",
      "t": "2026-12-11T09:06:00+09:00",
      "by": "gukjenews.com"
+    }
+   ]
+  },
+  {
+   "name": "바나나",
+   "kind": "식품·제철",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "“밥 먹고 바나나 한 개쯤이야?”⋯ 혈당 신경 쓰인다면 ‘이렇게’ 드세...",
+     "link": "https://kormedi.com/?p=2921972",
+     "t": "2026-12-10T22:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "고 혈압 환자 '바나나' 드세요... 칼륨이 나트륨 배출 돕는다 (연구)",
+     "link": "https://www.insight.co.kr/news/585499",
+     "t": "2026-12-09T17:51:00+09:00",
+     "by": "insight.co.kr"
     }
    ]
   }

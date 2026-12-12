@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-13 03:10 (한국 시간)
+갱신: 2026-12-13 04:10 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 38곳)
    - "GTX 호재 믿고 집 사도 될까"…부동산 전문가가 '신중론' 펼친 이유 https://www.newsis.com/view/NISX20261211_0003904814
@@ -21,32 +21,37 @@
    - 美 증시 야간거래 첫 주 53조원…반도체 3배 ETF SOXL 1위 http://www.kjdaily.com/article.php?aid=1797088158695202276
    - 전쟁 리스크 완화에 반도체 '활짝'…전문가가 짚은 미국 증권시장 현황 https://www.newsis.com/view/NISX20261212_0003906369
    - 美 셧다운 급한 불 껐지만 불확실성 여전···韓 반도체·자동차 영향 ... https://www.sisajournal-e.com/news/articleView.html?idxno=425753
-6. **증시** (언론사 15곳)
+6. **증시** (언론사 16곳)
+   - "증시, 강세장 끝물 조짐"…연준, 내년 실적 악화 속 금리 인상 내몰릴... https://www.fnnews.com/news/202612130335187184
    - 美 증시 야간거래 첫 주 53조원…반도체 3배 ETF SOXL 1위 http://www.kjdaily.com/article.php?aid=1797088158695202276
    - "마통 뚫어 물타기했다가 수억 날려"…증시 조정에 '빚투족' 이중고 https://www.newsis.com/view/NISX20261207_0003899080
-   - 트럼프 관세·통화·AI투자 우려...美증시↓·코스피 5064 추락 http://www.breaknews.com/1259424
-7. **금리** (언론사 15곳)
+7. **금리** (언론사 16곳)
+   - "증시, 강세장 끝물 조짐"…연준, 내년 실적 악화 속 금리 인상 내몰릴... https://www.fnnews.com/news/202612130335187184
    - 美 연준, 금리 올린 뒤 단기국채 100억달러 매입 재개 https://www.g-enews.com/view.php?ud=2026121221325517249a1f309431_1
    - 국제 금값, 달러·美 국채 금리 하락에 1.2% 반등 https://www.g-enews.com/view.php?ud=2026121220191316339a1f309431_1
-   - 은행 주담대 금리 5% 육박에 아파트 분양 시장 한파 예고 https://www.theguru.co.kr/news/article.html?no=110854
-8. **트럼프** (언론사 13곳)
+8. **트럼프** (언론사 12곳)
    - 트럼프 관세·통화·AI투자 우려...美증시↓·코스피 5064 추락 http://www.breaknews.com/1259424
    - 트럼프의 금리 인하 압박에도…연준 이사는 '삭제 버튼' http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612120037&t=NN
    - 美 연준 월러 이사 "트럼프 ' 금리 인하' 이메일 읽고 바로 삭제" https://news.tf.co.kr/read/world/2400308.htm
-9. **비상사태 선포** (언론사 6곳)
+9. **연준** (언론사 12곳)
+   - "증시, 강세장 끝물 조짐"…연준, 내년 실적 악화 속 금리 인상 내몰릴... https://www.fnnews.com/news/202612130335187184
+   - 美 연준, 금리 올린 뒤 단기국채 100억달러 매입 재개 https://www.g-enews.com/view.php?ud=2026121221325517249a1f309431_1
+   - 美 연준, 자산가격 급락 때 충격 증폭 경로 점검 https://www.g-enews.com/view.php?ud=2026121221302984129a1f309431_1
+10. **비상사태 선포** (언론사 6곳)
    - 'AI 공격'에 실업 급여 망 마비…美 메릴랜드주 '비상사태' 선포 https://www.mt.co.kr/world/2026/12/12/2026121222021983885
    - 미국 덮친 'AI 공격'‥메릴랜드주 첫 '비상사태' 선포 https://imnews.imbc.com/replay/2026/nwdesk/article/10000108_37004.html
    - 미 AI 해킹 비상…메릴랜드주 '비상사태' 선포 https://www.obsnews.co.kr/news/articleView.html?idxno=1546918
-10. **코스피** (언론사 11곳)
-   - 코스피 한 주 3.38% 조정 5,064…뉴욕증시 2~3%대 약세 https://www.cbci.co.kr/news/articleView.html?idxno=635827
-   - 트럼프 관세·통화·AI투자 우려...美증시↓·코스피 5064 추락 http://www.breaknews.com/1259424
-   - 2주 연속 '검은 금요일'…코스피 반등 열쇠는 https://news.jtbc.co.kr/article/NB12332701?influxDiv=NAVER
 
 ## 신청 마감 임박
 - 중소기업계, 제조기업 AI 전환·기업승계 활성화 추진…군장병 후원활동... (마감 2027-01-06) https://www.webeconomy.co.kr/news/articleView.html?idxno=2413171
 - 성주군, 민생안정 지원금 내달 18일부터 신청 (마감 2027-02-05) https://www.seongjuro.co.kr/news/view.php?idx=61595
 
 ## 최근 24시간 소식
+- 노인은 노인을 돌보고 청년은 AI가 대신하고 (thescoop.co.kr) https://www.thescoop.co.kr/news/articleView.html?idxno=312640
+- 빅테크 법인세 쓸어 담았는데…집값 40% 폭등에 신음하는 아일랜드의 민... (sedaily.com) https://www.sedaily.com/article/20125942?ref=naver
+- "증시, 강세장 끝물 조짐"…연준, 내년 실적 악화 속 금리 인상 내몰릴... (fnnews.com) https://www.fnnews.com/news/202612130335187184
+- 80억 벌어놓고 파산이라니!…'슈퍼볼 우승' NFL 스타의 충격 몰락→람보... (xportsnews.com) https://www.xportsnews.com/article/2228515
+- 발주 78% 중국 쏠려도 한국 수주 26% 늘었다…한화오션 LNG선 3조 2222억원... (g-enews.com) https://www.g-enews.com/view.php?ud=202612121839574045fbbec65dfb_1
 - 美 주식형 펀드서 한 주 새 209억달러 이탈…AI 투자 우려 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121223211940849a1f309431_1
 - 美 연준, 금리 올린 뒤 단기국채 100억달러 매입 재개 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121221325517249a1f309431_1
 - 美 연준, 자산가격 급락 때 충격 증폭 경로 점검 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121221302984129a1f309431_1
@@ -72,8 +77,3 @@
 - 美 증시 야간거래 첫 주 53조원…반도체 3배 ETF SOXL 1위 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797088158695202276
 - 한미반도체 공매도 거래대금 82.9%↑…SK하이닉스·삼성전자 ↓ (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797088220695206276
 - 한미반도체·숲(SOOP) 주간 공매도 비중 1위 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797088038695207276
-- 비트버니 퀴즈 12월 13일 정답은 (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=932115
-- 석유 최고가 60원 인하…기름값 1700원대 전망 (e2news.com) http://www.e2news.com/news/articleView.html?idxno=337068
-- 은행 주담대 금리 5% 육박에 아파트 분양 시장 한파 예고 (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=110854
-- [크립토리뷰] 아라코어, 루딕과 RWA·정산 인프라 협력(12월2주차) (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=110981
-- 로또 당첨금 번호·지역 1254회 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612120129

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-13 03:10 (한국 시간)
+갱신: 2026-12-13 04:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - "시청률 30%→4%, 식상한 예능 추락" 궁지에 몰린 나영석 사단 (기사 1건) https://news.nate.com/view/20261212n09095
 - "또 백수 됐다" 톱모델 이기용, 설거지 일자리마저 잃고…안타까운 근... (기사 1건) https://news.nate.com/view/20261212n10416
@@ -23,9 +23,12 @@
 - '연하남♥' 김새롬, 재혼 한 달 만에 시어머니에 사과…왜? "죄송합니다" (기사 1건) https://news.nate.com/view/20261212n10070
 
 ## 최근 연예 기사
+- 컴백에 실패했더라도 뉴 진스는 여전히 전 세계를 놀라게 했다. (Vietnam.vn) https://news.google.com/rss/articles/CBMihwFBVV95cUxNN3ZBSDhtSUJWMDVEWjQtaFAweldBOERQc3hGcDU4TU5vTmJVY0dfQTAzdHpYMEdzdVRLVTEwTGlNYXhack1Neno1NGJOcFhTUVdyZk1zWGZTeVN1Nm16NEJXVHZuVGVtcGZxNVc5LVNiMFV2c3Q0WnlqY2p6Q3pDNUhGYWpCRTQ?oc=5
+- [유석재의 돌발史전 2.0] 1993년 KBS ‘연개소문 실종 사건’의 전말 (조선일보) https://news.google.com/rss/articles/CBMilAFBVV95cUxQRkJTSXpOcUxsWV9lRm90TlJBbkVWUFE0LW95QjRYZUp0RXlwWmFHSFVsTlQ4WGczSXF2WV93T0w4SVJMdU5SRWdaalJWckxmU0thb1J3QWlTdEZRVjllaXF5RnI2MGZWdnBmOW9pRmUtVDBHM0FfeWMzYlltY3VVMi1wVEZXZWhDTHdCb0ZkM0RUM2lD?oc=5
+- “위장관 깨끗해진다” 식이섬유로 장 청소 효과… ‘껍질째 먹는’ 사과 (헬스조선) https://news.google.com/rss/articles/CBMif0FVX3lxTE1iNnpDOG9HQjBOT1p5dndnQ3FXWkJ5T1h5a3lacG92R3k0M3lDVnF2M0gyNmJ2MU5oZXg1TmFfU0w4MVItNkU4SXVaS3hVM2VjYW95bjM3TnBuRTQtRnp5bG8zMm5FZWw5Skhlc3BtZi1OLVcxU1dzSzNUekx4RE0?oc=5
+- 박형식 음이탈에 매너다리까지, 진격의 예능대세 (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4M1kxb20xMGRoYUp3a01sX1BWX1E3a3VKMDZkekhrbDlKVllqNEh1emNjNTV4c1k0X3c5bW1HTjl1cmJEZzR0NWU0dExjVXNNc3V2Sg?oc=5
 - 드라마 문무 9회 줄거리 비담과 염종의 반란, 10회 예고 속 새로운 왕좌의 주인은? : 네이버 블로그 (Naver Blog) https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUxld18tbkR5LTEyT1VIbzg5bHM5dk5pNEE1T1ozbXZLaWhhSHl3ZEZhVHkwREVaY2F6ZExfN1hrZU9OajVMU215S1BQN1VnMUx2M3U2SkRSV2FkV2l6cmExRzZXNmdKNFczbEZZUUhXb3NGNmFkYnNuLS00cUdoc01KUUVVVkNYY1VNMUR1c2E?oc=5
 - 지예은 댄서 바타와 12월 결혼 신혼여행 미룬 이유, 결혼 후에도 런닝맨 녹화 참여 : 네이버 블로그 (Naver Blog) https://news.google.com/rss/articles/CBMikAFBVV95cUxPcWxTZk9GVl8wS1hjekhtQ0EzN2tibDlMRDJoQ24wZGpTVnNTMTRTQUluZElaV3BCVUR0Q3h6OHhaN01MNmd4MzB6ZzU2R1g3c1ZnMVZNT1EwMzBQbHpJQ1k0Z3FPdzFGV0RhQVFhM3Y5aUdOYUsyRi1uSFZpUkl1MV8wSW1xSXoxUlNtdGxIRUo?oc=5
-- [유석재의 돌발史전 2.0] 1993년 KBS ‘연개소문 실종 사건’의 전말 (조선일보) https://news.google.com/rss/articles/CBMilAFBVV95cUxQRkJTSXpOcUxsWV9lRm90TlJBbkVWUFE0LW95QjRYZUp0RXlwWmFHSFVsTlQ4WGczSXF2WV93T0w4SVJMdU5SRWdaalJWckxmU0thb1J3QWlTdEZRVjllaXF5RnI2MGZWdnBmOW9pRmUtVDBHM0FfeWMzYlltY3VVMi1wVEZXZWhDTHdCb0ZkM0RUM2lD?oc=5
 - 드라마 '사과 여왕'에서 '사과 여왕' 역을 맡았던 배우 민항은 은퇴 후 많은 사람들이 부러워하는 삶을 살고 있다. (Vietnam.vn) https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRmNjVjNqNl9UdmhYYVE5clNRczN5cGY0dzhtNGpyUjA0MzFUNWZYbHlzLWh5RWlCY2hESjB6VGZxcW9JN2MyNXJFam5JOGNiTDRxdzBhUkpkN3NhQlhQdzM1RGNYVUkzbWlqQ0FCRHVtYTVwRmYtZGg4cko1MmVCTGZ1TzlVTHVYVVIxcXE5SExkX3VxbjhvRG9aME5nekdSMlZ6RS1IcG5SNTQ?oc=5
 - 이승기 “강호동 보호 속 예능 활동… 연예계에 착한 사람들만 있는 줄” (‘아형’)[종합] (TV리포트) https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tZzNFSWY4V1ZOaWtCZDdmeUtNdmpWb21IVTc4c3NLRmdMUGU2ZTh2bGdqVG5JM3ZhUjFxdnVYazZMYTA3QTh4cm5vSnZSMEFHR1ZYMWtGVkk4Rlc0SFHSAWNBVV95cUxOX19PMENkV3NPc2dxdG81UnljNnJiaVJtVl9fOFFLNDhuZUp0NEFpT19yRHQzand0OWEzbzdwXy00YWYyODVTRG5IWGhuUXEyWHhmMkEzZk82aUNObGNVU05RWXc?oc=5
 - 박현호, 박서진과 등산했는데 30분 만에 정상? “여기 아닌 거 같지만” 인증샷 폭소(살림남) (뉴스엔) https://news.google.com/rss/articles/CBMia0FVX3lxTE8tVVd3OExXMm85d2c1MGpOdy1GUkcyOXdJazBUQXZYWTZPR2k1enZWcnNObU5jLUVxRUZaWjFkaUVncG5rQkNRa2ZfdWY1Sk9nVUZuR2RaazlLYlkxVjVEUzhacmtYd0w1MDN3?oc=5
@@ -49,7 +52,4 @@
 - ‘굿파트너2’ 7회 시청률 14.8%…자체 최고치 기록 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE52R3FZMHcwZXNNYmhRQV92UkhDMVlHdzhKV09XSUFBVXBnOU5UV085TVBTSjdsclRVU0hfaFJYYTNURUZ0RFZrQlpLSQ?oc=5
 - 굿파트너2 : [목격 엔딩] 김혜윤, 엄마 몰래 뒤쫓아 도착한 현장에서 마주한 충격적인 불륜 상대 (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTE14aFpaQlFBSy1oZVpFN1FTNEFGa3k1RkdHX1NVbmJ0bjVZb29DNURHVmhIMVhoMjZ1NzBvUEFVYVlvVXRyRUotekNyN3J5aG54b3ZkMVhKc0ZfUUNxZmV3Z3FQWEwwYTIyWHVid3pSN0dodWxNOTVr?oc=5
 - ‘라인의 법칙’으로 문 연다…MBC, 신민아·박은빈·송강 총출동 2027 라인업 공개 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VLWFhYnYtcVg0YkkzdmlKbDlsYW5iNjRoYnZaRC1FZGVHdUNOdTBvRGNNdE8xSWV1TTQ4V2V5cUtIclRuR3lpY2l0UzBkTVFiTVh0OXZR?oc=5
-- 장나라 “두 분은 한 팀이 아닙니다”...의뢰인에 선그어 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vYVY3SFJvRDcwWVgxeURWOVYtUjhHcHZvQktGQVNNZmpDaDMxalVEcHlyUFE0WTU5YTJ0RXBsbWM2d1dBeVZwSVlaSk5NT3lJTmFyNjd6al9HYk1iWEdGSVpScnd3Zw?oc=5
-- 넷플릭스 ‘천천히 강렬하게’ 파트1 공개…이하늬·송혜교 호흡 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XOWxvWUtiaHFFRHdZNVZJcWxuYldpMGhsbUk1STI5cTJqN1ZfdXNmME9uQzZQUVNueldoUWNiaWdzVFB3RlNmZVdoUQ?oc=5
 - '나 혼자 산다' 기안84, 지예은 청첩장 받았다…"네가 시집을" (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE5DZm52NjdIZGFRWTV5NWNjWllKXzlGcHJkc1JVOUZKN29QRFkzbUphUWxocGFuUGVfZzA0UWJKOE5lZ1RNSkZxeGhYZUF2b3laelVqajFfMElIeFptOXc4SEhSRVVyV3V5OS1zWDhNazdISkXSAXhBVV95cUxPU3BpRDJQR0pYajBmMG5NQ1V1ako3ZFdnMnNMS21fTFIyUDRXOFV2U3NleERRNldhNEJERFQyT2hSaEdOOUVIdjJHZkJhNEVCZnJ6ODE5OXFOUENxdVRLRzdtVzE0V0s3cDZuM1FBNzdpb2Iyc3FJX08?oc=5
-- 유나 "부모와 남남 될 수 있나" 질문에 김혜윤 “언니도 그러고 싶을 때가 있었어” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5cTJweVFKMTdMRDZlOTdkdlpoVW1CbHN2UmFiZ3cwc0J6cVFBaDRCM2dLMTUzNmVsMU8zcEhZOHBRRDV4WTNBNC05bTNLMzRIcEZVMjctb1pseHR3WDgwa3Y5OWY5QQ?oc=5

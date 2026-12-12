@@ -1,8 +1,8 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-13 03:10 (한국 시간)
+갱신: 2026-12-13 04:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 60건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
-- **혈당** (질환·증상, 기사 23건) · 많이 다룬 방향: 먹는 법, 에 좋은
+- **혈당** (질환·증상, 기사 21건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **단백질** (영양제, 기사 15건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **치매** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 에 좋은, 먹는 법, 부작용
@@ -18,6 +18,7 @@
 - **변비** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 효능
 
 ## 최근 24시간 건강 소식
+- “암세포 쌓일라”… 매일 먹는 밥상에서 ‘치워야 하는 음식’ 3가지 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101759.html
 - “위장관 깨끗해진다” 식이섬유로 장 청소 효과 … ‘껍질째 먹는’ 사... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102060.html
 - “케이크 먹고도 혈당 걱정 더는 법”… 최화정 추천한 ‘뒤꿈치 들기’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102090.html
 - “췌장 망가뜨린다”… 내과 의사가 ‘설탕만큼 위험하다’는 음식 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101345.html
@@ -47,4 +48,3 @@
 - 다이어트·건강식 ‘누에콩’ 먹은 아이들⋯황달·콜라색 소변 등 증상... (kormedi.com) https://kormedi.com/?p=2923727
 - ‘덜덜이’에 서있기만 해도 체지방 빠질까? 국제 연구팀 결과 보니 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102427.html
 - 음주 전에 삼키면 알코올 분해 돕는 캡슐…숙취·발암물질도 없앤다는데... (seoul.co.kr) https://www.seoul.co.kr/news/society/science-news/2026/12/10/20261210500212?wlog_tag3=naver
-- 고령 환자, 보행·수면까지 챙긴 입원 진료서 재원 기간 약 3일 짧아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631258

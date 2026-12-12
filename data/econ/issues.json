@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T03:10:49.549219+09:00",
+ "updated": "2026-12-13T04:10:38.357833+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
@@ -241,8 +241,14 @@
   },
   {
    "name": "증시",
-   "count": 15,
+   "count": 16,
    "items": [
+    {
+     "title": "\"증시, 강세장 끝물 조짐\"…연준, 내년 실적 악화 속 금리 인상 내몰릴...",
+     "link": "https://www.fnnews.com/news/202612130335187184",
+     "t": "2026-12-13T04:01:00+09:00",
+     "by": "fnnews.com"
+    },
     {
      "title": "美 증시 야간거래 첫 주 53조원…반도체 3배 ETF SOXL 1위",
      "link": "http://www.kjdaily.com/article.php?aid=1797088158695202276",
@@ -266,19 +272,19 @@
      "link": "https://biz.heraldcorp.com/article/10966974?ref=naver",
      "t": "2026-12-12T20:40:00+09:00",
      "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "개미 자금 빨아들인 종목 봤더니…하루 23시간 열린 美증시 어땠나",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612120020&t=NN",
-     "t": "2026-12-12T15:29:00+09:00",
-     "by": "wowtv.co.kr"
     }
    ]
   },
   {
    "name": "금리",
-   "count": 15,
+   "count": 16,
    "items": [
+    {
+     "title": "\"증시, 강세장 끝물 조짐\"…연준, 내년 실적 악화 속 금리 인상 내몰릴...",
+     "link": "https://www.fnnews.com/news/202612130335187184",
+     "t": "2026-12-13T04:01:00+09:00",
+     "by": "fnnews.com"
+    },
     {
      "title": "美 연준, 금리 올린 뒤 단기국채 100억달러 매입 재개",
      "link": "https://www.g-enews.com/view.php?ud=2026121221325517249a1f309431_1",
@@ -302,18 +308,12 @@
      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97425",
      "t": "2026-12-13T00:00:00+09:00",
      "by": "thefairnews.co.kr"
-    },
-    {
-     "title": "‘19년 집권’ 네타냐후 실각…“유가· 금리 ·증시 나비효과 주목” [투...",
-     "link": "https://biz.heraldcorp.com/article/10966974?ref=naver",
-     "t": "2026-12-12T20:40:00+09:00",
-     "by": "biz.heraldcorp.com"
     }
    ]
   },
   {
    "name": "트럼프",
-   "count": 13,
+   "count": 12,
    "items": [
     {
      "title": "트럼프 관세·통화·AI투자 우려...美증시↓·코스피 5064 추락",
@@ -344,6 +344,42 @@
      "link": "https://zdnet.co.kr/view/?no=20261212155554",
      "t": "2026-12-12T15:56:00+09:00",
      "by": "zdnet.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "연준",
+   "count": 12,
+   "items": [
+    {
+     "title": "\"증시, 강세장 끝물 조짐\"…연준, 내년 실적 악화 속 금리 인상 내몰릴...",
+     "link": "https://www.fnnews.com/news/202612130335187184",
+     "t": "2026-12-13T04:01:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "美 연준, 금리 올린 뒤 단기국채 100억달러 매입 재개",
+     "link": "https://www.g-enews.com/view.php?ud=2026121221325517249a1f309431_1",
+     "t": "2026-12-13T03:02:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "美 연준, 자산가격 급락 때 충격 증폭 경로 점검",
+     "link": "https://www.g-enews.com/view.php?ud=2026121221302984129a1f309431_1",
+     "t": "2026-12-13T03:02:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "[뉴욕증시 주간전망] 연준 금리 인상 후폭풍…오라클·마이크론 실적 주...",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97425",
+     "t": "2026-12-13T00:00:00+09:00",
+     "by": "thefairnews.co.kr"
+    },
+    {
+     "title": "[2027 글로벌 시장] 달러와 금, 유가 향방은…연준과 이란이 답하라",
+     "link": "https://www.newspim.com/news/view/20261211000520",
+     "t": "2026-12-12T20:03:00+09:00",
+     "by": "newspim.com"
     }
    ]
   },
@@ -380,42 +416,6 @@
      "link": "http://www.yonhapnewstv.co.kr/news/MYH20261212150001cPH",
      "t": "2026-12-12T15:00:00+09:00",
      "by": "yonhapnewstv.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "코스피",
-   "count": 11,
-   "items": [
-    {
-     "title": "코스피 한 주 3.38% 조정 5,064…뉴욕증시 2~3%대 약세",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635827",
-     "t": "2026-12-13T00:42:00+09:00",
-     "by": "cbci.co.kr"
-    },
-    {
-     "title": "트럼프 관세·통화·AI투자 우려...美증시↓·코스피 5064 추락",
-     "link": "http://www.breaknews.com/1259424",
-     "t": "2026-12-12T22:34:00+09:00",
-     "by": "breaknews.com"
-    },
-    {
-     "title": "2주 연속 '검은 금요일'…코스피 반등 열쇠는",
-     "link": "https://news.jtbc.co.kr/article/NB12332701?influxDiv=NAVER",
-     "t": "2026-12-12T20:07:00+09:00",
-     "by": "jtbc.co.kr"
-    },
-    {
-     "title": "[서학개미 레이더] 브로드컴 주가 8.7% 반등… 코스피 는 외인 2.7조에 털...",
-     "link": "http://coinreaders.com/278230",
-     "t": "2026-12-12T15:44:00+09:00",
-     "by": "coinreaders.com"
-    },
-    {
-     "title": "[분석]코스피 5% 폭락 개미 2조3천억 받아낸 '검은 금요일' 대출이자까지...",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086669",
-     "t": "2026-12-12T14:50:00+09:00",
-     "by": "newsclaim.co.kr"
     }
    ]
   }

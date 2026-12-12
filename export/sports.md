@@ -1,11 +1,11 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-13 03:10 (한국 시간)
+갱신: 2026-12-13 04:10 (한국 시간)
 ## 지금 화제인 선수·팀
 - **안세영** (기타 종목, 기사 142건) · 많이 다룬 방향: 경기 결과, 부상
 - **K리그** (축구, 기사 72건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
 - **구자욱** (야구, 기사 65건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
-- **손흥민** (축구, 기사 57건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
-- **이강인** (축구, 기사 49건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **손흥민** (축구, 기사 59건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
+- **이강인** (축구, 기사 50건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **김민재** (축구, 기사 15건) · 많이 다룬 방향: 대표팀, 이적·계약
 - **피겨** (기타 종목, 기사 13건)
 - **KBO** (야구, 기사 12건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
@@ -35,15 +35,23 @@
    - ‘삼성화재 연패 탈출’ 5세트 11-14 대역전극, 믿을 수 없는 한전 쇼의... https://sports.khan.co.kr/article/202612121924003?pt=nv
    - 삼성화재, 한국전력에 풀세트 역전승...5세트 쇼 연속 범실로 뒤집고 연... https://www.maniareport.com/view.php?ud=202612121738322672dad9f33a29_19
 5. **손흥민** (언론사 16곳)
+   - 손흥민 존경하고, 이름은 지성!…엄지성 EPL 입성 보인다…'SON 닮은' 환... https://www.xportsnews.com/article/2228548
+   - '뭐야, 이건 그냥 손흥민 이잖아?' 토트넘 유망주 도대체 얼마나 손흥민 ... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102205
    - ' 손흥민 절친' 데브라위너 파격 결단, 끝내 유럽 5대 리그 떠날까...'불... https://www.sportschosun.com/football/2026-12-13/202612130100074630005761
-   - '조기 귀국' 손흥민 충격 고백! "올해 되게 힘들었다"→온라인서 큰 화... https://www.xportsnews.com/article/2228543
-   - "정확하다" 손흥민 도 동의했는데 갑자기 말 바꿨다…"미국 축구 시스템... https://www.interfootball.co.kr/news/articleView.html?idxno=700555
 6. **주니어 파이널** (언론사 8곳)
    - 최하빈, 4회전 점프 난조에 아쉽게 시상대 불발…주니어 GP 파이널 최종... https://isplus.com/article/view/isp202612120113
    - 아! 아쉬운 4회전 점프 실수... 피겨 최하빈, 주니어 GP 파이널 최종 4위... https://www.sportschosun.com/sports-news/2026-12-12/202612120100074340005744
    - ‘아쉬운 점프…’ 최하빈, 주니어 GP 파이널 4위 ‘메달 불발’ https://www.sportsworldi.com/newsView/20261212506040
 
 ## 최근 24시간 스포츠 소식
+- '지독한 승격 잔혹사' 서울이랜드, 3년째 좌절했어도 '이번이 가장 잔인... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/13/2026121302321661152
+- "제발 韓 대표팀 서 뛰고 싶어요" 간절했던 한국계 3세 특급 유망주, ML 슈... (xportsnews.com) https://www.xportsnews.com/article/2228472
+- 매일 천안으로 출근한 외국인 감독…한국 축구는 모레노를 믿어도 될까 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60647
+- 손흥민 존경하고, 이름은 지성!…엄지성 EPL 입성 보인다…'SON 닮은' 환... (xportsnews.com) https://www.xportsnews.com/article/2228548
+- 韓 축구 초대형 비상! '한국 국가대표 ' 카스트로프, 강등 위기 임박했나... (sportschosun.com) https://www.sportschosun.com/football/2026-12-12/202612130100074260005739
+- [오피셜] 이강인 맙소사! '충격' 공식발표 또또 나왔다...바에나 이어 알... (goal.com) https://www.goal.com/kr/뉴스/a/bltf23858c9e8895d6a
+- '뭐야, 이건 그냥 손흥민 이잖아?' 토트넘 유망주 도대체 얼마나 손흥민 ... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102205
+- 호날두 989호골 터졌다!…인생 목표 1000골까지 11골 남았다→알 샤밥전... (xportsnews.com) https://www.xportsnews.com/article/2228550
 - '한승희 19점·5명 두 자릿수 득점' 선두 정관장, 소노 꺾고 3연승 질주... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436623
 - 메텔키나·베룰라바, 충칭 그랑프리 파이널 페어 프리서 경쟁 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780284
 - 러시아 알렉산드라 이그나토바, 충칭 그랑프리 파이널 여자 프리 출전 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780282
@@ -66,11 +74,3 @@
 - 맙소사! " 이강인 존재감 없어지면 안 된다"...西 매체의 작심 비판, "출... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121219075032034
 - [PGC] "끝날 때까지 끝난 건 아니다"…GK, '선두와 26점차' 막판 뒤집기... (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054112
 - ' 손흥민 절친' 데브라위너 파격 결단, 끝내 유럽 5대 리그 떠날까...'불... (sportschosun.com) https://www.sportschosun.com/football/2026-12-13/202612130100074630005761
-- '조기 귀국' 손흥민 충격 고백! "올해 되게 힘들었다"→온라인서 큰 화... (xportsnews.com) https://www.xportsnews.com/article/2228543
-- 어쩜 이런 기구한 운명이…'224cm 농구 천재' 벌써 결승전 7전 전패! 30득... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024990
-- 김상식 감독 연봉 14억설까지 나왔다…'2+1년 재계약' 베트남 현지서 밝... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102200
-- '308억 보상선수'까지 끝났다…여전히 뜨거운 삼성의 겨울, 외부 FA 영입... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-13/202612130100074740005766
-- 한국계 선수인데 태극마크 거부 논란→고작 35세 왜 은퇴 선언했나 “1... (osen.co.kr) http://www.osen.co.kr/article/G1112922654
-- 구자욱 308억 영입, 그래도 SSG는 최정·김광현이 해줘야 한다 “스프링... (osen.co.kr) http://www.osen.co.kr/article/G1112922720
-- '쇼 충격의 5범실→기적의 역전승' 삼성화재, 송명근 "하늘이 도왔다"는... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/13/2026121300455861413
-- "재능 자체는 뛰어나지만..." 이강인 '또' 西 매체 냉정 평가 직면! 출전... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1734694

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T03:10:49.549219+09:00",
+ "updated": "2026-12-13T04:10:38.357833+09:00",
  "hot": [
   {
    "name": "렉스턴",
@@ -31,22 +31,22 @@
    "why": []
   },
   {
-   "name": "스타리아",
-   "count": 4,
-   "prev": 2,
-   "rise": -33,
-   "moto": false,
-   "why": [
-    "출시"
-   ]
-  },
-  {
    "name": "넥쏘",
    "count": 4,
    "prev": 7,
    "rise": 66,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "스타리아",
+   "count": 3,
+   "prev": 3,
+   "rise": -33,
+   "moto": false,
+   "why": [
+    "출시"
+   ]
   },
   {
    "name": "PV5",
@@ -73,18 +73,18 @@
    "why": []
   },
   {
-   "name": "모델 3",
-   "count": 2,
-   "prev": 1,
-   "rise": -32,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "타스만",
    "count": 2,
    "prev": 2,
    "rise": -33,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "GV90",
+   "count": 2,
+   "prev": 1,
+   "rise": -45,
    "moto": false,
    "why": []
   }

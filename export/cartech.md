@@ -1,7 +1,7 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-13 03:10 (한국 시간)
+갱신: 2026-12-13 04:10 (한국 시간)
 ## 지금 자동차 이슈
-1. **현대차그룹** (언론사 53곳)
+1. **현대차그룹** (언론사 52곳)
    - 현대차그룹, 미래차 전환 정조준…8.5조 '상생 드라이브' http://www.hansbiz.co.kr/news/articleView.html?idxno=893330
    - 현대차그룹, 2030년까지 8.5조원 투입… 협력사 미래차 전환 지원 https://it.chosun.com/news/articleView.html?idxno=3000000003226
    - 현대차그룹, 협력사 미래차·로봇 전환에 8.5조원 규모 상생협력…중기... https://www.venturesquare.net/1136629/
@@ -10,17 +10,17 @@
    - “싸구려 중국산 부품으로 미국 위협”…美 무역대표부 이번엔 韓 자동... https://www.mk.co.kr/article/12232713
    - 미국 "한국이 중국산 부품 세탁"…'한국 겨냥' 대체 왜? https://news.sbs.co.kr/news/endPage.do?news_id=N1008890035&plink=ORI&cooper=NAVER
 3. **전기차** (언론사 25곳)
+   - 토요타, 유럽연합 전기차 보조금 빠지면 배출가스 벌금 1593억 원 위기 https://www.g-enews.com/view.php?ud=2026121218273871922bd56fbc3c_1
    - 中 전기차 보급에 하루 원유 87만배럴 대체 효과 https://www.g-enews.com/view.php?ud=2026121300022168109a1f309431_1
    - 제주 전기차 보급 국비 지원 확대 요청 https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026121221462074005?feed=na
-   - 교통안전공단, 전기차 배터리 화재 감지·경고·조기 진압 절차 시연 https://www.cstimes.com/news/articleView.html?idxno=731724
 4. **로봇** (언론사 23곳)
    - 삼성전자·SK하이닉스 인버스 ETF 13% 안팎 상승…로봇 ETF 강세 http://www.kjdaily.com/article.php?aid=1797088704695205276
    - 마이크론(MU), 차량용 LPDDR6 샘플 출하… 자율주행 ·로봇 겨냥 https://www.jemin.com/news/articleView.html?idxno=851389
    - 中 휴머노이드 로봇의 굴욕? [생생中國] https://www.mk.co.kr/article/12226235
 5. **관세** (언론사 22곳)
+   - 트럼프 행정부, 37조 원 수입 배터리 조사 착수… 한·중·일 관세 위기 https://www.g-enews.com/view.php?ud=202612121848117732bd56fbc3c_1
    - 기아·삼성전자·LG전자·포스코, 멕시코 생산기지 새 관세 변수 http://sateconomy.co.kr/news/view/1065614536546277
    - 미국 과잉생산 관세 예고···대구 '절반 대상', 경북 '전기·기계' 비상 https://dgmbc.com/NewsArticle/877426
-   - 중국산 부품 쓴다며 '원산지 세탁'‥美, 25% 관세 카드로 한국에 중국 견... https://imnews.imbc.com/replay/2026/nwdesk/article/10000102_37004.html
 6. **마세라티** (언론사 17곳)
    - 마세라티, 2028년 E-세그먼트 복귀…성장 전략 가동 http://www.enewstoday.co.kr/news/articleView.html?idxno=2503746
    - 伊 명차 마세라티도 中 기술 수혈…판매 급감에 꺼낸 ‘생존 전략’ https://www.sentv.co.kr/article/view/sentv202612110132
@@ -30,8 +30,8 @@
 - **렉스턴** 기사 47건 · 출시, 리콜
 - **G90** 기사 15건 · 출시
 - **싼타페** 기사 6건
-- **스타리아** 기사 4건 · 출시
 - **넥쏘** 기사 4건
+- **스타리아** 기사 3건 · 출시
 - **PV5** 기사 3건
 - **토레스** 기사 3건
 - **액티언** 기사 3건
@@ -74,12 +74,17 @@
    - 이재용 삼성전자 회장 장녀 이원주, 구글서 사회 첫발 https://www.financialpost.co.kr/news/articleView.html?idxno=306503
    - 이재용 장녀 이원주, 삼성 아닌 구글 입사…오빠 이지호는 UAE 파병 자원 https://www.busan.com/view/busan/view.php?code=2026121215323571188
    - 이재용 장녀 이원주, 삼성 아닌 구글 입사…데이터 과학자로 첫발 https://www.thepowernews.co.kr/view.php?ud=202612121445297476de3f0aa1be_7
-6. **게임** (언론사 19곳)
-   - 카카오 게임 즈, '아키에이지 S' 공식 홈페이지 개설 https://www.webeconomy.co.kr/news/articleView.html?idxno=2407317
-   - 넥슨 '휙' 국내 시험 운영…메이플스토리 월드에서 AI 로 게임·웹툰 만든... https://www.jemin.com/news/articleView.html?idxno=851412
-   - GTA6, 2026 TGA '올해의 게임 ' 등 8관왕 휩쓸었다 https://www.kado.net/news/articleView.html?idxno=2090885
+6. **여권 정보** (언론사 10곳)
+   - 마크롱·해리 왕자까지…여권 정보 털렸다 https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564246
+   - 마크롱·해리 왕자·올트먼 여권 정보 노출 의혹...6개국 이민 시스템 보... https://www.m-economynews.com/news/article.html?no=74325
+   - 마크롱·해리 왕자·졸리 등…유명 인사 여권 정보 유출 의혹 http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5235958
 
 ## 최근 자동차·오토바이 소식
+- 기아 셀토스 세계 36만 대 판매 질주 속 인도네시아 전체 실적 871대 그친... (g-enews.com) https://www.g-enews.com/view.php?ud=2026121222465930902bd56fbc3c_1
+- 테슬라 유럽 자율주행 도입 찬성 52%…먼저 도입한 국가서 낮아 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121221543126379a1f309431_1
+- 트럼프 행정부, 37조 원 수입 배터리 조사 착수… 한·중·일 관세 위기 (g-enews.com) https://www.g-enews.com/view.php?ud=202612121848117732bd56fbc3c_1
+- 토요타, 유럽연합 전기차 보조금 빠지면 배출가스 벌금 1593억 원 위기 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121218273871922bd56fbc3c_1
+- 삼성전자, 19조 원 냉각 베팅… 메모리 현금 인공지능 투자 (g-enews.com) https://www.g-enews.com/view.php?ud=202612121841541389fbbec65dfb_1
 - 리비안, 자체 AI칩 RAP1에 4년·수억 달러 쏟았지만…R2엔 아직 탑재 안... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182749
 - 中 전기차 보급에 하루 원유 87만배럴 대체 효과 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121300022168109a1f309431_1
 - 12월 12일 모닝 뉴스 헤드라인 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512449
@@ -95,13 +100,11 @@
 - 현대차·기아, 주차장 불길 감지하면 차가 스스로 피하는 무인 대피 특... (g-enews.com) https://www.g-enews.com/view.php?ud=2026121221021490882bd56fbc3c_1
 - 美, 배터리·ESS 232조 조사 공식화…K배터리 소재·부품 공급망까지 영... (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065618074615858
 - 마이크론, AI 메모리 시장 영토 확장…데이터센터 넘어 차세대 수요 공... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=851464
-- 제주 전기차 보급 국비 지원 확대 요청 (jibs.co.kr) https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026121221462074005?feed=na
-- "한국이 싼 중국산 부품 써서 세탁"…'콕 집어' 비판 대체 왜 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612120044&t=NN
-- 미 무역대표, 한국 자동차 기업 정조준…“중국 부품 세탁” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737149&ref=A
-- 기아·삼성전자·LG전자·포스코, 멕시코 생산기지 새 관세 변수 (sateconomy.co.kr) http://sateconomy.co.kr/news/view/1065614536546277
-- “싸구려 중국산 부품으로 미국 위협”…美 무역대표부 이번엔 韓 자동... (mk.co.kr) https://www.mk.co.kr/article/12232713
 
 ## 최근 IT 소식
+- 오픈 AI , AI 기기 출시 내년으로 연기…中공급망관리 자회사 설립 (yna.co.kr) https://www.yna.co.kr/view/AKR20261213001600091?input=1195m
+- 2나노 칩 부담에도 샤오미 18 시작가 5,499위안…보조금 적용하면 4,999위... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182751
+- 삼성전자, 19조 원 냉각 베팅… 메모리 현금 인공지능 투자 (g-enews.com) https://www.g-enews.com/view.php?ud=202612121841541389fbbec65dfb_1
 - 삼성전자, 갤럭시 Z 폴드8 53만 원 할인…바형 폰 상위 모델 정가와 겹쳤... (g-enews.com) https://www.g-enews.com/view.php?ud=202612121837327668fbbec65dfb_1
 - 풀무원 해킹 , 57만 명 개인정보 유출 …공동현관 비밀번호도 5,800건 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210207
 - 비트코인 붕괴 대안 양자내성암호 지원 세계 최하위 (ytn.co.kr) https://www.ytn.co.kr/_ln/0105_202612130252157615
@@ -119,6 +122,3 @@
 - 아마존, 내년 모바일 AI 기기 시장 진출… AI 안경 내놓을까 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261212073632
 - 태성, 심텍 소캠 기판용 도금장비 첫 공급 (thelec.kr) https://www.thelec.kr/news/articleView.html?idxno=66736
 - [크립토리뷰] 아라코어, 루딕과 RWA·정산 인프라 협력(12월2주차) (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=110981
-- 1기 신도시 재건축 양극화…분당 '맑음'·일산 '흐림' (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=110849
-- 오픈AI 휘청거리는데 증권가는 왜 "삼전닉스 담아라" 할까 (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=110835
-- 대형마트 휴무일, 이마트·롯데마트·홈플러스·코스트코 '쉬는 날' (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612110252

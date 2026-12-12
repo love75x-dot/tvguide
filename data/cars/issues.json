@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:08:29.543252+09:00",
+ "updated": "2026-12-12T18:08:47.055121+09:00",
  "car": [
   {
    "name": "현대차그룹",
@@ -75,8 +75,14 @@
   },
   {
    "name": "전기차",
-   "count": 26,
+   "count": 27,
    "items": [
+    {
+     "title": "교통안전공단, 전기차 배터리 화재 감지·경고·조기 진압 절차 시연",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=731724",
+     "t": "2026-12-12T18:06:00+09:00",
+     "by": "cstimes.com"
+    },
     {
      "title": "전기차 배터리 이상 감지부터 초기 진압까지···교통안전공단 실제 차...",
      "link": "https://dgmbc.com/NewsArticle/878354",
@@ -100,12 +106,6 @@
      "link": "https://www.radiokorea.com/news/article.php?uid=512427",
      "t": "2026-12-12T10:56:00+09:00",
      "by": "radiokorea.com"
-    },
-    {
-     "title": "전기차는 지고 로봇이 뜬다 ...테슬라의 승부수",
-     "link": "https://www.m-economynews.com/news/article.html?no=74043",
-     "t": "2026-12-12T10:54:00+09:00",
-     "by": "m-economynews.com"
     }
    ]
   },
@@ -221,7 +221,7 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 22,
+   "count": 20,
    "items": [
     {
      "title": "조국, 배달 오토바이 막은 청담동 아파트 직격 \"정말 안전 때문인가\"",
@@ -256,38 +256,26 @@
    ]
   },
   {
-   "name": "라이더",
-   "count": 13,
+   "name": "온기충전 커피트럭",
+   "count": 3,
    "items": [
     {
-     "title": "TS·우아한청년들, '라이더 도로안전 시민점검단' 우수자 시상",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503737",
-     "t": "2026-12-12T13:18:00+09:00",
-     "by": "enewstoday.co.kr"
+     "title": "배민, 혹한기 라이더 찾아 '온기충전 커피트럭'…따뜻한 음료·방한용품...",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635473",
+     "t": "2026-12-11T13:26:00+09:00",
+     "by": "cbci.co.kr"
     },
     {
-     "title": "'남의 이름' 달고…논란에도 불법 외국인 라이더 여전",
-     "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5235931",
-     "t": "2026-12-11T19:29:00+09:00",
-     "by": "mbn.co.kr"
+     "title": "우아한청년들, 배달 라이더 대상 '온기충전 커피트럭' 운영",
+     "link": "http://www.newsdream.kr/news/articleView.html?idxno=124246",
+     "t": "2026-12-11T12:56:00+09:00",
+     "by": "newsdream.kr"
     },
     {
-     "title": "폭우 속 배수구 뚫은 배달 라이더...\"주인공 찾습니다\" [앵커리포트]",
-     "link": "https://www.ytn.co.kr/_ln/0103_202612111827229562",
-     "t": "2026-12-11T18:27:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "배민, 겨울철 라이더 안전 챙긴다…현장 휴식 지원부터 방한용품 전달까...",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216236",
-     "t": "2026-12-11T16:30:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "민·관 한마음으로 라이더 안전교육 강화…사고 감소 기대",
-     "link": "https://www.asiatime.co.kr/article/20261211500269",
-     "t": "2026-12-11T15:04:00+09:00",
-     "by": "asiatime.co.kr"
+     "title": "배민, '온기충전 커피트럭' 운영…혹한기 라이더 현장 안전 지원",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570543",
+     "t": "2026-12-11T11:30:00+09:00",
+     "by": "joongangenews.com"
     }
    ]
   }

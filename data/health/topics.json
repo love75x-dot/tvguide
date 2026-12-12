@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-12T17:08:29.543252+09:00",
+ "updated": "2026-12-12T18:08:47.055121+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 59,
+   "count": 60,
    "angles": [
     "부작용",
     "에 좋은",
@@ -12,6 +12,12 @@
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "불과 일주일 새 1700명 넘게 입원… 심상치 않은 올겨울 독감 유행 상황",
+     "link": "https://www.wikitree.co.kr/articles/1182684",
+     "t": "2026-12-12T17:28:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "美 성인 4명 중 3명, 독감 백신의 중증 질환 예방 효과 인정",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631229",
@@ -35,19 +41,13 @@
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890491",
      "t": "2026-12-12T13:06:00+09:00",
      "by": "getnews.co.kr"
-    },
-    {
-     "title": "독감 열 내렸는데 다시 오르면…폐렴 신호일 수 있다",
-     "link": "https://www.segye.com/newsView/20261211508162?OutUrl=naver",
-     "t": "2026-12-12T10:02:00+09:00",
-     "by": "segye.com"
     }
    ]
   },
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 24,
+   "count": 23,
    "angles": [
     "먹는 법",
     "에 좋은",
@@ -89,12 +89,18 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 15,
+   "count": 16,
    "angles": [
-    "먹는 법",
-    "에 좋은"
+    "에 좋은",
+    "먹는 법"
    ],
    "items": [
+    {
+     "title": "혈관 재협착 유발하는 단백질 발견…심장 수술 후 합병증 예방 가능성 ...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631214",
+     "t": "2026-12-12T17:10:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "셀레늄 함유 단백질, 대식세포가 죽은 세포 치워 장 염증 가라앉히도록...",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631210",
@@ -118,12 +124,6 @@
      "link": "http://www.psychiatricnews.net/news/articleView.html?idxno=36852",
      "t": "2026-12-12T08:00:00+09:00",
      "by": "psychiatricnews.net"
-    },
-    {
-     "title": "“출출할 때 ‘이 음식 ’ 먹었더니?”…근육 건강 까지 챙기는 단백질 간...",
-     "link": "https://kormedi.com/?p=2921810",
-     "t": "2026-12-11T17:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -134,10 +134,16 @@
    "angles": [
     "부작용",
     "먹는 법",
-    "효능",
-    "에 좋은"
+    "에 좋은",
+    "효능"
    ],
    "items": [
+    {
+     "title": "\"치매 예방하려면 청력부터 지키세요\"... 서울대 의대 교수가 강조한 생...",
+     "link": "https://www.insight.co.kr/news/585912",
+     "t": "2026-12-12T17:30:00+09:00",
+     "by": "insight.co.kr"
+    },
     {
      "title": "치매 위험 요인 1위는 '청력 저하'…이어폰 즐겨 쓴다면 주의해야",
      "link": "https://www.newsis.com/view/NISX20261212_0003906411",
@@ -161,19 +167,53 @@
      "link": "https://www.chosun.com/culture-life/book/2026/12/12/TDBIWDLK2JCCFHKRJ6UB67RD3I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
      "t": "2026-12-12T00:42:00+09:00",
      "by": "chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 9,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "다이어트·건강식 ‘누에콩’ 먹은 아이들⋯황달·콜라색 소변 등 증상...",
+     "link": "https://kormedi.com/?p=2923727",
+     "t": "2026-12-12T18:01:00+09:00",
+     "by": "kormedi.com"
     },
     {
-     "title": "요리에 서툰 사람이 직접 밥 해 먹었더니…치매 위험 67% 낮았다",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60674",
-     "t": "2026-12-11T23:16:00+09:00",
-     "by": "weekly.chosun.com"
+     "title": "살 빼려면 술부터 줄여라?…안보현이 밝힌 다이어트 습관",
+     "link": "https://www.newsis.com/view/NISX20261209_0003902052",
+     "t": "2026-12-12T03:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "“오래 못 산다”는 말에 다이어트 결심… 40대 남성이 10kg 뺀 방법 ‘두...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101823.html",
+     "t": "2026-12-12T00:02:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "\"3㎏ 감량부터 복근까지\"…'43세' 이현이의 현실 다이어트 비법",
+     "link": "https://www.newsis.com/view/NISX20261207_0003897952",
+     "t": "2026-12-12T00:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "싱글벙글 뛰어야 지방 소모…슬로조깅이 다이어트 에 좋은 결정적 이유",
+     "link": "https://www.hankookilbo.com/news/article/A2026121111320001986?did=NA",
+     "t": "2026-12-11T14:01:00+09:00",
+     "by": "hankookilbo.com"
     }
    ]
   },
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 12,
+   "count": 9,
    "angles": [
     "에 좋은",
     "부작용"
@@ -214,7 +254,7 @@
   {
    "name": "커피",
    "kind": "식품·제철",
-   "count": 9,
+   "count": 8,
    "angles": [
     "효능",
     "에 좋은",
@@ -251,86 +291,6 @@
      "link": "https://www.nongmin.com/article/20261209500137",
      "t": "2026-12-10T19:10:00+09:00",
      "by": "nongmin.com"
-    }
-   ]
-  },
-  {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "“감기 끝났는데 밤마다 기침 이어진다면?”…소아 천식 신호 [건강칼럼...",
-     "link": "https://www.kyeonggi.com/article/20261207580157",
-     "t": "2026-12-12T13:02:00+09:00",
-     "by": "kyeonggi.com"
-    },
-    {
-     "title": "열흘째 콧물 훌쩍 김대리, 감기 약 안 먹냐 구박했는데…이럴수가! [김효...",
-     "link": "https://www.dailian.co.kr/news/view/1725612/?sc=Naver",
-     "t": "2026-12-12T04:00:00+09:00",
-     "by": "dailian.co.kr"
-    },
-    {
-     "title": "코 훌쩍훌쩍 우리 아이, 감기 아닐지도 몰라요",
-     "link": "https://www.joongang.co.kr/article/25486882",
-     "t": "2026-12-12T00:40:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "콜대원 연간 캠페인 '감기의 소리', 누적 조회수 1억회 돌파… 디지털 ...",
-     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3171631",
-     "t": "2026-12-11T16:32:00+09:00",
-     "by": "ttlnews.com"
-    },
-    {
-     "title": "[허프 US] ' 독감 '과 '감기' 구분하는 방법 : 급격한 병세 악화, 위장 증...",
-     "link": "https://www.huffingtonpost.kr/article/262844",
-     "t": "2026-12-11T13:20:00+09:00",
-     "by": "huffingtonpost.kr"
-    }
-   ]
-  },
-  {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 8,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "살 빼려면 술부터 줄여라?…안보현이 밝힌 다이어트 습관",
-     "link": "https://www.newsis.com/view/NISX20261209_0003902052",
-     "t": "2026-12-12T03:00:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "“오래 못 산다”는 말에 다이어트 결심… 40대 남성이 10kg 뺀 방법 ‘두...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101823.html",
-     "t": "2026-12-12T00:02:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "\"3㎏ 감량부터 복근까지\"…'43세' 이현이의 현실 다이어트 비법",
-     "link": "https://www.newsis.com/view/NISX20261207_0003897952",
-     "t": "2026-12-12T00:00:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "싱글벙글 뛰어야 지방 소모…슬로조깅이 다이어트 에 좋은 결정적 이유",
-     "link": "https://www.hankookilbo.com/news/article/A2026121111320001986?did=NA",
-     "t": "2026-12-11T14:01:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "광주 70개 아파트 4만4천여 세대 ‘탄소 다이어트 ’…온실가스 2,028톤 감...",
-     "link": "http://www.breaknews.com/1258933",
-     "t": "2026-12-11T08:42:00+09:00",
-     "by": "breaknews.com"
     }
    ]
   },
@@ -377,9 +337,47 @@
    ]
   },
   {
-   "name": "고혈압",
+   "name": "감기",
    "kind": "질환·증상",
    "count": 7,
+   "angles": [],
+   "items": [
+    {
+     "title": "“감기 끝났는데 밤마다 기침 이어진다면?”…소아 천식 신호 [건강칼럼...",
+     "link": "https://www.kyeonggi.com/article/20261207580157",
+     "t": "2026-12-12T13:02:00+09:00",
+     "by": "kyeonggi.com"
+    },
+    {
+     "title": "열흘째 콧물 훌쩍 김대리, 감기 약 안 먹냐 구박했는데…이럴수가! [김효...",
+     "link": "https://www.dailian.co.kr/news/view/1725612/?sc=Naver",
+     "t": "2026-12-12T04:00:00+09:00",
+     "by": "dailian.co.kr"
+    },
+    {
+     "title": "코 훌쩍훌쩍 우리 아이, 감기 아닐지도 몰라요",
+     "link": "https://www.joongang.co.kr/article/25486882",
+     "t": "2026-12-12T00:40:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "콜대원 연간 캠페인 '감기의 소리', 누적 조회수 1억회 돌파… 디지털 ...",
+     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3171631",
+     "t": "2026-12-11T16:32:00+09:00",
+     "by": "ttlnews.com"
+    },
+    {
+     "title": "[허프 US] ' 독감 '과 '감기' 구분하는 방법 : 급격한 병세 악화, 위장 증...",
+     "link": "https://www.huffingtonpost.kr/article/262844",
+     "t": "2026-12-11T13:20:00+09:00",
+     "by": "huffingtonpost.kr"
+    }
+   ]
+  },
+  {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 6,
    "angles": [
     "에 좋은",
     "부작용"
@@ -574,58 +572,6 @@
      "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198308",
      "t": "2026-12-10T16:10:00+09:00",
      "by": "weekly.hankooki.com"
-    }
-   ]
-  },
-  {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "걷기·근력운동보다 ‘즐겁다’…중장년 우울 개선 1위 찍은 의외의 운...",
-     "link": "https://www.segye.com/newsView/20261207505794?OutUrl=naver",
-     "t": "2026-12-12T06:10:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "제2형 당뇨병 운동 지침 14년 만에 개정…걷기에 근력운동 병행 권고",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630935",
-     "t": "2026-12-11T11:30:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "삼육대 연구팀, 맞춤형 걷기 메시지로 목표 달성 지속성 높였다",
-     "link": "https://www.kyosu.net/news/articleView.html?idxno=213451",
-     "t": "2026-12-09T17:12:00+09:00",
-     "by": "kyosu.net"
-    }
-   ]
-  },
-  {
-   "name": "관절염",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "무릎 퇴행성 관절염, 반복되는 통증 방치 말고 조기 치료해야",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630989",
-     "t": "2026-12-11T10:50:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "\"추워서 무릎 시큰한 줄 알았는데\"…관절염 아닌 '이 질환'일 수도",
-     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81209",
-     "t": "2026-12-10T05:00:00+09:00",
-     "by": "mkhealth.co.kr"
-    },
-    {
-     "title": "코오롱티슈진, 설계 바꿔 관절염 치료제 미국 임상 재도전…가짜 약의 ...",
-     "link": "https://www.khan.co.kr/article/202612091714011",
-     "t": "2026-12-09T17:14:00+09:00",
-     "by": "khan.co.kr"
     }
    ]
   },
@@ -870,6 +816,46 @@
    ]
   },
   {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "걷기·근력운동보다 ‘즐겁다’…중장년 우울 개선 1위 찍은 의외의 운...",
+     "link": "https://www.segye.com/newsView/20261207505794?OutUrl=naver",
+     "t": "2026-12-12T06:10:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "제2형 당뇨병 운동 지침 14년 만에 개정…걷기에 근력운동 병행 권고",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630935",
+     "t": "2026-12-11T11:30:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "관절염",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "무릎 퇴행성 관절염, 반복되는 통증 방치 말고 조기 치료해야",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630989",
+     "t": "2026-12-11T10:50:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "\"추워서 무릎 시큰한 줄 알았는데\"…관절염 아닌 '이 질환'일 수도",
+     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81209",
+     "t": "2026-12-10T05:00:00+09:00",
+     "by": "mkhealth.co.kr"
+    }
+   ]
+  },
+  {
    "name": "마그네슘",
    "kind": "영양제",
    "count": 2,
@@ -886,26 +872,6 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775461",
      "t": "2026-12-11T09:06:00+09:00",
      "by": "gukjenews.com"
-    }
-   ]
-  },
-  {
-   "name": "바나나",
-   "kind": "식품·제철",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "“밥 먹고 바나나 한 개쯤이야?”⋯ 혈당 신경 쓰인다면 ‘이렇게’ 드세...",
-     "link": "https://kormedi.com/?p=2921972",
-     "t": "2026-12-10T22:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "고 혈압 환자 '바나나' 드세요... 칼륨이 나트륨 배출 돕는다 (연구)",
-     "link": "https://www.insight.co.kr/news/585499",
-     "t": "2026-12-09T17:51:00+09:00",
-     "by": "insight.co.kr"
     }
    ]
   },
@@ -972,6 +938,22 @@
      "link": "https://www.donga.com/news/Health/article/all/20261211/135180005/2",
      "t": "2026-12-11T04:36:00+09:00",
      "by": "donga.com"
+    }
+   ]
+  },
+  {
+   "name": "고구마",
+   "kind": "식품·제철",
+   "count": 1,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "겨울로 가는 계절에 좋은 고구마와 호박",
+     "link": "https://www.koreatimes.com/article/11634602?utm_source=naver",
+     "t": "2026-12-10T00:12:00+09:00",
+     "by": "koreatimes.com"
     }
    ]
   }

@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-12T17:08:29.543252+09:00",
+ "updated": "2026-12-12T18:08:47.055121+09:00",
  "all": [
   {
    "name": "유출",
-   "count": 37,
+   "count": 38,
    "items": [
+    {
+     "title": "풀무원 고객 57만 명 개인정보 유출 …공동현관 비밀번호 5800여 건까지 뚫...",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=326287",
+     "t": "2026-12-12T17:39:00+09:00",
+     "by": "ppss.kr"
+    },
     {
      "title": "결제망부터 계정까지 뚫린 유럽 저비용 항공, 승객 57만 5000명 정보 유출",
      "link": "https://www.g-enews.com/view.php?ud=202612121644033320fda4f5ab74_1",
@@ -28,12 +34,6 @@
      "link": "https://www.ibabynews.com/news/articleView.html?idxno=158165",
      "t": "2026-12-12T16:22:00+09:00",
      "by": "ibabynews.com"
-    },
-    {
-     "title": "공동현관 비밀번호까지 유출 … 풀무원, 고객 57만명 개인정보 털렸다",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/12/2026121250059.html",
-     "t": "2026-12-12T16:18:00+09:00",
-     "by": "biz.newdaily.co.kr"
     }
    ]
   },
@@ -41,6 +41,12 @@
    "name": "해킹",
    "count": 31,
    "items": [
+    {
+     "title": "‘20년 일했지만 처음’…사이버국장 지명자의 AI 해킹 경고",
+     "link": "http://coinreaders.com/278241",
+     "t": "2026-12-12T17:14:00+09:00",
+     "by": "coinreaders.com"
+    },
     {
      "title": "암호화폐 거래소 믿고 돈 맡겨도 되나…올해 해킹 피해 88억 달러, 바이...",
      "link": "http://coinreaders.com/278237",
@@ -64,18 +70,12 @@
      "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89236",
      "t": "2026-12-12T14:56:00+09:00",
      "by": "pointe.co.kr"
-    },
-    {
-     "title": "트럼프, AI 해킹 위협에 美 연방기관 보안 강화 지시",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906374",
-     "t": "2026-12-12T14:34:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
   {
    "name": "여권 정보",
-   "count": 13,
+   "count": 12,
    "items": [
     {
      "title": "마크롱·해리 왕자·올트먼 여권 정보 노출 의혹...6개국 이민 시스템 보...",
@@ -102,17 +102,23 @@
      "by": "aitimes.com"
     },
     {
-     "title": "마크롱·해리왕자·올트먼·게이츠 등 여권 정보 털려",
-     "link": "https://www.newsis.com/view/NISX20261211_0003906179",
-     "t": "2026-12-12T00:27:00+09:00",
-     "by": "newsis.com"
+     "title": "해외여행 다녀왔는데 여권 정보 유출 ?…6개국 출입국 시스템 해킹 의혹",
+     "link": "https://www.radiokorea.com/news/article.php?uid=512319",
+     "t": "2026-12-11T23:46:00+09:00",
+     "by": "radiokorea.com"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 21,
+   "count": 22,
    "items": [
+    {
+     "title": "美 래드넷, 보안 사고 3건 공개…환자정보 노출 가능성 조사",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631217",
+     "t": "2026-12-12T17:12:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "AI 암호 해독 위협 현실화…국가 보안 전략 '이원화'로 돌파구 모색",
      "link": "https://www.goodkyung.com/news/articleView.html?idxno=294427",
@@ -136,12 +142,6 @@
      "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906487",
      "t": "2026-12-12T15:52:00+09:00",
      "by": "newsworks.co.kr"
-    },
-    {
-     "title": "한국장학재단, 공공기관 디지털 협력 협의회 정보 보안 소위 우수상 수상",
-     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329731",
-     "t": "2026-12-12T15:04:00+09:00",
-     "by": "pointdaily.co.kr"
     }
    ]
   },

@@ -1,16 +1,34 @@
 {
- "updated": "2026-12-12T13:10:41.130585+09:00",
+ "updated": "2026-12-12T14:10:49.801833+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 248,
+   "count": 238,
    "angles": [
     "주의",
     "방법",
     "추천"
    ],
    "items": [
+    {
+     "title": "청리움 김장 행사, 김치에 담은 온정",
+     "link": "https://www.yna.co.kr/view/PYH20261212038000371?input=1196m",
+     "t": "2026-12-12T14:12:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "도드람 자회사, 전국 3개 권역 연탄 배달과 이천 김장 봉사로 온정 나눔",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105721",
+     "t": "2026-12-12T13:40:00+09:00",
+     "by": "dailypop.kr"
+    },
+    {
+     "title": "우주항공청·사천시·KAI, '사랑의 김장 나눔'",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/12/2026121290033.html",
+     "t": "2026-12-12T13:19:00+09:00",
+     "by": "tvchosun.com"
+    },
     {
      "title": "삼성중공업, 지역사회에 6천500포기 김장 나눔…14년째 지속",
      "link": "https://www.yna.co.kr/view/AKR20261212030000052?input=1195m",
@@ -22,24 +40,6 @@
      "link": "https://www.ppss.kr/news/articleView.html?idxno=326278",
      "t": "2026-12-12T11:58:00+09:00",
      "by": "ppss.kr"
-    },
-    {
-     "title": "\" 김장 김치 맛 좀 보세요\"",
-     "link": "https://www.newsis.com/view/NISI20261212_0021565834",
-     "t": "2026-12-12T11:51:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "한미가 함께 담은 사랑의 김장 김치",
-     "link": "https://www.newsis.com/view/NISI20261212_0021565846",
-     "t": "2026-12-12T11:51:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "12월의 온정 나누는 한미 김장 봉사",
-     "link": "https://www.newsis.com/view/NISI20261212_0021565850",
-     "t": "2026-12-12T11:51:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
@@ -129,7 +129,7 @@
   {
    "name": "가습기",
    "kind": "계절 살림",
-   "count": 14,
+   "count": 13,
    "angles": [],
    "items": [
     {
@@ -207,7 +207,7 @@
   {
    "name": "동파",
    "kind": "계절 살림",
-   "count": 11,
+   "count": 10,
    "angles": [],
    "items": [
     {
@@ -245,7 +245,7 @@
   {
    "name": "보일러",
    "kind": "계절 살림",
-   "count": 10,
+   "count": 9,
    "angles": [],
    "items": [
     {
@@ -575,28 +575,6 @@
    ]
   },
   {
-   "name": "생활용품",
-   "kind": "주방·생활용품",
-   "count": 2,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "소노시즌, 연말 맞아 침대·침구· 생활용품 할인 행사",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612101321243107204ead0791_12",
-     "t": "2026-12-10T13:22:00+09:00",
-     "by": "lawissue.co.kr"
-    },
-    {
-     "title": "강원랜드 테이블게임2팀, 김장 김치와 직접 만든 생활용품 기탁",
-     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1320625",
-     "t": "2026-12-09T13:58:00+09:00",
-     "by": "jeonmae.co.kr"
-    }
-   ]
-  },
-  {
    "name": "원룸",
    "kind": "인테리어·가구",
    "count": 2,
@@ -669,6 +647,22 @@
      "link": "https://www.koreadaily.com/article/20261211110341724",
      "t": "2026-12-12T04:04:00+09:00",
      "by": "koreadaily.com"
+    }
+   ]
+  },
+  {
+   "name": "생활용품",
+   "kind": "주방·생활용품",
+   "count": 1,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "소노시즌, 연말 맞아 침대·침구· 생활용품 할인 행사",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612101321243107204ead0791_12",
+     "t": "2026-12-10T13:22:00+09:00",
+     "by": "lawissue.co.kr"
     }
    ]
   },

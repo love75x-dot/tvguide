@@ -1,13 +1,13 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-12 13:10 (한국 시간)
+갱신: 2026-12-12 14:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 248건) · 많이 다룬 방향: 주의, 방법, 추천
+- **김장** (계절 살림, 기사 238건) · 많이 다룬 방향: 주의, 방법, 추천
 - **난방** (계절 살림, 기사 48건) · 많이 다룬 방향: 추천, 주의, 방법, 절약
 - **곰팡이** (청소·세탁, 기사 20건) · 많이 다룬 방향: 주의
-- **가습기** (계절 살림, 기사 14건)
+- **가습기** (계절 살림, 기사 13건)
 - **전기요금** (생활비·절약, 기사 12건) · 많이 다룬 방향: 절약
-- **동파** (계절 살림, 기사 11건)
-- **보일러** (계절 살림, 기사 10건)
+- **동파** (계절 살림, 기사 10건)
+- **보일러** (계절 살림, 기사 9건)
 - **조명** (인테리어·가구, 기사 9건)
 - **트리** (인테리어·가구, 기사 8건) · 많이 다룬 방향: 추천
 - **관리비** (생활비·절약, 기사 5건)
@@ -33,6 +33,9 @@
 - 할인행사: 블프, 십일절, 코세페
 
 ## 최근 리빙 소식
+- 청리움 김장 행사, 김치에 담은 온정 (yna.co.kr) https://www.yna.co.kr/view/PYH20261212038000371?input=1196m
+- 도드람 자회사, 전국 3개 권역 연탄 배달과 이천 김장 봉사로 온정 나눔 (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=105721
+- 우주항공청·사천시·KAI, '사랑의 김장 나눔' (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/12/2026121290033.html
 - [위키꿀팁] 동지 팥죽 '새알심' 반죽 비율, 찹쌀가루 1컵에 물 2~4큰술 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182649
 - 삼성중공업, 지역사회에 6천500포기 김장 나눔…14년째 지속 (yna.co.kr) https://www.yna.co.kr/view/AKR20261212030000052?input=1195m
 - 나누고 베풀고 봉사하는 그룹, 서울 관악구서 사랑의 김장 김치 나눔 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=326278
@@ -50,6 +53,3 @@
 - 한돈 5.6톤으로 전국에 전한 '온정'… 김장 나눔 401곳 '동참' (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=245824
 - 'AI 해킹 대재앙'이 벌어진다면? … 대비 방법은? (bbc.com) https://www.bbc.com/korean/articles/cm20vyy4nyj4o?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D
 - 쿠팡이츠서비스, 쉼터·안전점검·방한용품 등 겨울철 배달파트너 안전... (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=330973
-- 길따라산악회, 연수구 취약계층 위한 '2026년 사랑의 김장 나눔' 개최...... (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=150297
-- 도드람, 김장 봉사→한국파파존스, 주문마다 기부 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=789225
-- 예측보다 빨리 온 '2도 상승'…대설에 쏟아진 폭우[기후로운 경제생활] (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6620699?utm_source=naver&utm_medium=article&utm_campaign=20261212090835

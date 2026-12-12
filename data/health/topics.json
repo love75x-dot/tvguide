@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-12T13:10:41.130585+09:00",
+ "updated": "2026-12-12T14:10:49.801833+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 59,
+   "count": 60,
    "angles": [
     "부작용",
     "에 좋은",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "독감 입원환자 7년 만에 최다…10명 중 7명은 65세 이상",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631124",
+     "t": "2026-12-12T13:28:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "독감 입원환자 1738명, 2020년 1월 이후 최다..백신 접종률은 감소",
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890491",
@@ -34,12 +40,6 @@
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889574&plink=ORI&cooper=NAVER",
      "t": "2026-12-12T06:36:00+09:00",
      "by": "sbs.co.kr"
-    },
-    {
-     "title": "번지는 독감 , 환자 7주째 증가-입원 7년새 최다",
-     "link": "https://www.donga.com/news/Health/article/all/20261211/135187287/2",
-     "t": "2026-12-12T01:42:00+09:00",
-     "by": "donga.com"
     }
    ]
   },
@@ -53,6 +53,18 @@
     "부작용"
    ],
    "items": [
+    {
+     "title": "“혈당, 체중 관리 위해 단백질 필요”... 많이 먹으면 오히려 당뇨병 ...",
+     "link": "https://kormedi.com/?p=2923725",
+     "t": "2026-12-12T14:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "방울토마토보다 높은 점수 받았다…의사가 혈당 관리 에 추천한 '최고의...",
+     "link": "https://www.wikitree.co.kr/articles/1181445",
+     "t": "2026-12-12T14:00:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "건강한 성인, 스트레스 높게 평가하기 전 혈당 낮은 경향",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631155",
@@ -70,25 +82,13 @@
      "link": "https://kormedi.com/?p=2923340",
      "t": "2026-12-11T17:49:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "건강식인 줄 알았는데 의외로 혈당 높다… 먹을 때 조심해야 하는 '의외...",
-     "link": "https://www.wikitree.co.kr/articles/1182364",
-     "t": "2026-12-11T15:22:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "칼슘 가득하고 혈당 관리에도 좋다… 밥 위에 올려 먹으면 좋은 '이 식재...",
-     "link": "https://www.wikitree.co.kr/articles/1182333",
-     "t": "2026-12-11T10:34:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 17,
+   "count": 15,
    "angles": [
     "부작용",
     "먹는 법",
@@ -125,6 +125,47 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71314",
      "t": "2026-12-11T14:14:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 13,
+   "angles": [
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "“혈당, 체중 관리 위해 단백질 필요”... 많이 먹으면 오히려 당뇨병 ...",
+     "link": "https://kormedi.com/?p=2923725",
+     "t": "2026-12-12T14:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "산모의 우울증과 항우울제 치료가 태반 단백질 발현에 미치는 영향 분석",
+     "link": "http://www.psychiatricnews.net/news/articleView.html?idxno=36852",
+     "t": "2026-12-12T08:00:00+09:00",
+     "by": "psychiatricnews.net"
+    },
+    {
+     "title": "“출출할 때 ‘이 음식 ’ 먹었더니?”…근육 건강 까지 챙기는 단백질 간...",
+     "link": "https://kormedi.com/?p=2921810",
+     "t": "2026-12-11T17:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "남양유업 테이크핏, 액상 단백질 시장 3년 연속 1위…고객 감사 행사",
+     "link": "https://www.newsis.com/view/NISX20261211_0003904816",
+     "t": "2026-12-11T09:16:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "남양유업 테이크핏, 액상 단백질 시장 3년 연속 1위 수성",
+     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283476",
+     "t": "2026-12-11T09:16:00+09:00",
+     "by": "businesskorea.co.kr"
     }
    ]
   },
@@ -166,47 +207,6 @@
      "link": "https://www.dailypharm.com/user/news/345609?REFERER=NP",
      "t": "2026-12-11T06:02:00+09:00",
      "by": "dailypharm.com"
-    }
-   ]
-  },
-  {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 12,
-   "angles": [
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "산모의 우울증과 항우울제 치료가 태반 단백질 발현에 미치는 영향 분석",
-     "link": "http://www.psychiatricnews.net/news/articleView.html?idxno=36852",
-     "t": "2026-12-12T08:00:00+09:00",
-     "by": "psychiatricnews.net"
-    },
-    {
-     "title": "“출출할 때 ‘이 음식 ’ 먹었더니?”…근육 건강 까지 챙기는 단백질 간...",
-     "link": "https://kormedi.com/?p=2921810",
-     "t": "2026-12-11T17:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "남양유업 테이크핏, 액상 단백질 시장 3년 연속 1위…고객 감사 행사",
-     "link": "https://www.newsis.com/view/NISX20261211_0003904816",
-     "t": "2026-12-11T09:16:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "남양유업 테이크핏, 액상 단백질 시장 3년 연속 1위 수성",
-     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283476",
-     "t": "2026-12-11T09:16:00+09:00",
-     "by": "businesskorea.co.kr"
-    },
-    {
-     "title": "남양유업 테이크핏, 액상 단백질 시장 3년 연속 1위… 고객 감사 이벤트",
-     "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6653",
-     "t": "2026-12-11T09:06:00+09:00",
-     "by": "newsmap.co.kr"
     }
    ]
   },
@@ -376,6 +376,47 @@
    ]
   },
   {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "하남시, 내년부터 고혈압·당뇨병 지원 일차의료 지원 전환",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043893",
+     "t": "2026-12-12T13:14:00+09:00",
+     "by": "kihoilbo.co.kr"
+    },
+    {
+     "title": "하남시, 고혈압·당뇨병 관리체계 2027년부터 전환",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779705",
+     "t": "2026-12-11T19:56:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "관절도 지키고 혈압도 낮추고…고혈압에 좋은 운동 은 [출근길인터뷰]",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261211080250TiR",
+     "t": "2026-12-11T08:04:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "튀기고 볶고…감자튀김·커피 속 ‘이 성분’ 고혈압 위험 높인다",
+     "link": "https://www.nongmin.com/article/20261209500137",
+     "t": "2026-12-10T19:10:00+09:00",
+     "by": "nongmin.com"
+    },
+    {
+     "title": "“왜, 당뇨병과 고혈압이 동시에”… 국에 밥 말아 먹는 식습관은?",
+     "link": "https://kormedi.com/?p=2922556",
+     "t": "2026-12-10T19:02:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "폐암",
    "kind": "질환·증상",
    "count": 7,
@@ -410,47 +451,6 @@
      "link": "https://www.k-health.com/news/articleView.html?idxno=102730",
      "t": "2026-12-09T15:44:00+09:00",
      "by": "k-health.com"
-    }
-   ]
-  },
-  {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "하남시, 고혈압·당뇨병 관리체계 2027년부터 전환",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779705",
-     "t": "2026-12-11T19:56:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "관절도 지키고 혈압도 낮추고…고혈압에 좋은 운동 은 [출근길인터뷰]",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261211080250TiR",
-     "t": "2026-12-11T08:04:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "튀기고 볶고…감자튀김·커피 속 ‘이 성분’ 고혈압 위험 높인다",
-     "link": "https://www.nongmin.com/article/20261209500137",
-     "t": "2026-12-10T19:10:00+09:00",
-     "by": "nongmin.com"
-    },
-    {
-     "title": "“왜, 당뇨병과 고혈압이 동시에”… 국에 밥 말아 먹는 식습관은?",
-     "link": "https://kormedi.com/?p=2922556",
-     "t": "2026-12-10T19:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "[롱제비티] 고혈압 예방용 '대시' 식단 콩팥 환자 먹였더니···몸속 '필...",
-     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262166",
-     "t": "2026-12-10T16:26:00+09:00",
-     "by": "womaneconomy.co.kr"
     }
    ]
   },
@@ -491,44 +491,6 @@
      "link": "https://www.imaeil.com/page/view/2026120913000838475",
      "t": "2026-12-10T14:30:00+09:00",
      "by": "imaeil.com"
-    }
-   ]
-  },
-  {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "만성 염증, 우울증과 심혈관 질환 동반 발생의 공통 요인 가능성",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631163",
-     "t": "2026-12-12T11:24:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "임신·수유기 먹은 지방 종류 따라 새끼 생쥐의 장내 미생물·뇌 염증 지...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630954",
-     "t": "2026-12-11T12:40:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "같은 식이섬유 보충제에도 혈압·염증 반응 달라…장내 세균이 예측 단...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630941",
-     "t": "2026-12-11T11:34:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "고 혈압 환자, 싱겁게 먹어야 할 이유 하나 더⋯골수에 남은 ‘염증의 기...",
-     "link": "https://kormedi.com/?p=2922522",
-     "t": "2026-12-10T13:24:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“염증 없앤다” 요리에 넣으면 좋은 향신료 4가지",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/09/2026120901798.html",
-     "t": "2026-12-09T13:31:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -602,6 +564,38 @@
      "link": "http://www.bokuennews.com/news/article.html?no=288426",
      "t": "2026-12-09T15:16:00+09:00",
      "by": "bokuennews.com"
+    }
+   ]
+  },
+  {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "만성 염증, 우울증과 심혈관 질환 동반 발생의 공통 요인 가능성",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631163",
+     "t": "2026-12-12T11:24:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "임신·수유기 먹은 지방 종류 따라 새끼 생쥐의 장내 미생물·뇌 염증 지...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630954",
+     "t": "2026-12-11T12:40:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "같은 식이섬유 보충제에도 혈압·염증 반응 달라…장내 세균이 예측 단...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630941",
+     "t": "2026-12-11T11:34:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "고 혈압 환자, 싱겁게 먹어야 할 이유 하나 더⋯골수에 남은 ‘염증의 기...",
+     "link": "https://kormedi.com/?p=2922522",
+     "t": "2026-12-10T13:24:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },
@@ -780,32 +774,6 @@
      "link": "http://www.breaknews.com/1258834",
      "t": "2026-12-10T21:24:00+09:00",
      "by": "breaknews.com"
-    }
-   ]
-  },
-  {
-   "name": "유방암",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "[지금, 명의] “유방암, 암은 떼고 가슴은 살려…흉터까지 최소화”",
-     "link": "https://www.sedaily.com/article/20125786?ref=naver",
-     "t": "2026-12-11T18:15:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "“폐경 후 불어난 체중, 유방암과도 관련 있다고?”…줄여볼 식품 3가지",
-     "link": "https://kormedi.com/?p=2920861",
-     "t": "2026-12-09T18:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "'환자자기평가도구'가 젊은 유방암 환자 치료 완주 이끌어",
-     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416099",
-     "t": "2026-12-09T13:48:00+09:00",
-     "by": "monews.co.kr"
     }
    ]
   },
@@ -996,6 +964,28 @@
      "link": "https://www.insight.co.kr/news/585499",
      "t": "2026-12-09T17:51:00+09:00",
      "by": "insight.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "비타민D",
+   "kind": "영양제",
+   "count": 2,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "다림바이오텍, ‘디카디카 칼디케이’ 출시…비타민D·칼슘·비타민K2 한...",
+     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204300",
+     "t": "2026-12-11T15:54:00+09:00",
+     "by": "thevaluenews.co.kr"
+    },
+    {
+     "title": "잦은 비에 흐린 겨울 날씨, ‘비타민D 결핍·수면 불균형’ 주의해야",
+     "link": "http://www.breaknews.com/1258834",
+     "t": "2026-12-10T21:24:00+09:00",
+     "by": "breaknews.com"
     }
    ]
   }

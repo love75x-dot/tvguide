@@ -1,23 +1,29 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-12 13:10 (한국 시간)
+갱신: 2026-12-12 14:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 59건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **독감** (질환·증상, 기사 60건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
-- **치매** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
+- **치매** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
+- **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은, 부작용
-- **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **감기** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용
 - **커피** (식품·제철, 기사 9건) · 많이 다룬 방향: 효능, 에 좋은, 부작용, 먹는 법
 - **콜레스테롤** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 에 좋은
+- **고혈압** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 - **폐암** (질환·증상, 기사 7건)
-- **고혈압** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
 - **당뇨** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
-- **염증** (질환·증상, 기사 5건)
 - **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법
 - **관절염** (질환·증상, 기사 4건)
+- **염증** (질환·증상, 기사 4건)
 
 ## 최근 24시간 건강 소식
+- “혈당, 체중 관리 위해 단백질 필요”... 많이 먹으면 오히려 당뇨병 ... (kormedi.com) https://kormedi.com/?p=2923725
+- 방울토마토보다 높은 점수 받았다…의사가 혈당 관리 에 추천한 '최고의... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181445
+- "기침·콧물 심하면 바로 병원에"…한랭 질환 비상, 고령자 사망 두 배로 (dailyt.co.kr) https://www.dailyt.co.kr/newsView/dlt202612120005
+- 독감 입원환자 7년 만에 최다…10명 중 7명은 65세 이상 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631124
+- 최은정 서대문구의원, 구민 건강·안전 관리체계 강화 촉구 (womennews.co.kr) https://www.womennews.co.kr/news/articleView.html?idxno=285621
+- 하남시, 내년부터 고혈압·당뇨병 지원 일차의료 지원 전환 (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043893
 - 독감 입원환자 1738명, 2020년 1월 이후 최다..백신 접종률은 감소 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=890491
 - “오후 3시 이후엔 커피 마시지 마라”…의사가 조언한 심장 건강 지키... (kormedi.com) https://kormedi.com/?p=2922255
 - [칼럼] AI 알고리즘으로 기울어진 운동 장, 'LP (증권사 등) 공매도 예외... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779952
@@ -42,9 +48,3 @@
 - 체력 측정과 운동 추천하는 '서울체력장' 호응 (ktv.go.kr) https://www.ktv.go.kr/content/view?content_id=765492
 - 맛있어서 매일 아침 퍼먹었는데 “노화 느려져”…美 연구 진이 발견한... (sedaily.com) https://www.sedaily.com/article/20125881?ref=naver
 - 살이 빠지지 않는 이유…당장 고쳐야 할 5가지 나쁜 습관 (kormedi.com) https://kormedi.com/?p=2923700
-- 독감 열 내렸는데 다시 오르면…폐렴 신호일 수 있다 (segye.com) https://www.segye.com/newsView/20261211508162?OutUrl=naver
-- 올해도 미루셨나요?…팝핀현준·송지효·이정·윤도현, 건강검진 한 번... (mk.co.kr) https://www.mk.co.kr/article/12228549
-- 대웅제약, 나보타 이후 성장동력 모색···혁신 항암제 승부수 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=724103
-- "당뇨병도 없는데"... 발에 닿는 자극 못 느끼는 노인, 사망 위험 ↑ (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71313
-- [박명윤의 건강칼럼] 폐렴, 80세 이상 사망원인 2위 ...목 근육 노화에도... (kor.theasian.asia) http://kor.theasian.asia/archives/424884
-- LG생건, '오휘' 앰플 시험 결과 공개… "비만 치료 후 볼 탄력 14% 개선" (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=331029

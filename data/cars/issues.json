@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-12T10:08:39.186134+09:00",
+ "updated": "2026-12-12T11:08:36.417362+09:00",
  "car": [
   {
    "name": "현대차그룹",
-   "count": 67,
+   "count": 68,
    "items": [
+    {
+     "title": "현대차그룹, 미래차 전환 정조준…8.5조 '상생 드라이브'",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893330",
+     "t": "2026-12-12T10:44:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
     {
      "title": "현대차그룹, 2030년까지 8.5조원 투입… 협력사 미래차 전환 지원",
      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003226",
@@ -28,12 +34,6 @@
      "link": "https://www.gpkorea.com/news/articleView.html?idxno=149562",
      "t": "2026-12-11T19:48:00+09:00",
      "by": "gpkorea.com"
-    },
-    {
-     "title": "현대차그룹, 8조5000억 투입..미래산업 위한 상생 계획",
-     "link": "http://www.sisacast.kr/news/articleView.html?idxno=103123",
-     "t": "2026-12-11T19:10:00+09:00",
-     "by": "sisacast.kr"
     }
    ]
   },
@@ -75,8 +75,14 @@
   },
   {
    "name": "로봇",
-   "count": 26,
+   "count": 24,
    "items": [
+    {
+     "title": "전기차는 지고 로봇이 뜬다 ...테슬라의 승부수",
+     "link": "https://www.m-economynews.com/news/article.html?no=74043",
+     "t": "2026-12-12T10:54:00+09:00",
+     "by": "m-economynews.com"
+    },
     {
      "title": "[현장] 오목 고수에 경찰에 ‘취직’까지…코엑스서 만난 별별 로봇",
      "link": "https://www.ekn.kr/web/view.php?key=20261211027152197",
@@ -100,12 +106,42 @@
      "link": "https://www.venturesquare.net/1136629/",
      "t": "2026-12-11T22:16:00+09:00",
      "by": "venturesquare.net"
+    }
+   ]
+  },
+  {
+   "name": "전기차",
+   "count": 23,
+   "items": [
+    {
+     "title": "루시드 전기차 2만7,826대 리콜…조수석 에어백 결함",
+     "link": "https://www.radiokorea.com/news/article.php?uid=512427",
+     "t": "2026-12-12T10:56:00+09:00",
+     "by": "radiokorea.com"
     },
     {
-     "title": "[위클리_피지컬AI] 영상이 아닌 물리법칙으로 로봇 학습을 진행하려는 ...",
-     "link": "https://it.donga.com/110120/",
-     "t": "2026-12-11T20:52:00+09:00",
-     "by": "it.donga.com"
+     "title": "전기차는 지고 로봇이 뜬다 ...테슬라의 승부수",
+     "link": "https://www.m-economynews.com/news/article.html?no=74043",
+     "t": "2026-12-12T10:54:00+09:00",
+     "by": "m-economynews.com"
+    },
+    {
+     "title": "기아 유럽산 전기차 EV4·EV2, 영국 수출길 10% 관세 문턱 직면",
+     "link": "https://www.g-enews.com/view.php?ud=2026121208554325792bd56fbc3c_1",
+     "t": "2026-12-12T09:06:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "리비안, 차세대 전기차 ‘R5S’ 상표 등록…보급형 SUV 나오나",
+     "link": "https://www.theguru.co.kr/news/article.html?no=110982",
+     "t": "2026-12-12T08:52:00+09:00",
+     "by": "theguru.co.kr"
+    },
+    {
+     "title": "\"포터·봉고 전기차 5만대 리콜\"…생계형 트럭의 숨은 '운휴 비용'",
+     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149522",
+     "t": "2026-12-12T08:26:00+09:00",
+     "by": "gpkorea.com"
     }
    ]
   },
@@ -150,6 +186,12 @@
    "count": 18,
    "items": [
     {
+     "title": "자율주행 , 미국·중국은 무인택시 달리는데 한국은 왜 뒤처졌나",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299428",
+     "t": "2026-12-12T10:24:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
      "title": "역대 최대 규모 모빌리티 전시… 자율주행·SDV 상용화 시험대 [미리보...",
      "link": "https://www.newsis.com/view/NISX20261211_0003905773",
      "t": "2026-12-12T08:00:00+09:00",
@@ -172,48 +214,6 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779891",
      "t": "2026-12-12T02:22:00+09:00",
      "by": "gukjenews.com"
-    },
-    {
-     "title": "로봇이 잡초 제거, 트랙터는 자율주행 … AI, 논밭 갈아엎다",
-     "link": "https://www.donga.com/news/Economy/article/all/20261211/135186131/2",
-     "t": "2026-12-12T01:43:00+09:00",
-     "by": "donga.com"
-    }
-   ]
-  },
-  {
-   "name": "전기차",
-   "count": 21,
-   "items": [
-    {
-     "title": "기아 유럽산 전기차 EV4·EV2, 영국 수출길 10% 관세 문턱 직면",
-     "link": "https://www.g-enews.com/view.php?ud=2026121208554325792bd56fbc3c_1",
-     "t": "2026-12-12T09:06:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "리비안, 차세대 전기차 ‘R5S’ 상표 등록…보급형 SUV 나오나",
-     "link": "https://www.theguru.co.kr/news/article.html?no=110982",
-     "t": "2026-12-12T08:52:00+09:00",
-     "by": "theguru.co.kr"
-    },
-    {
-     "title": "\"포터·봉고 전기차 5만대 리콜\"…생계형 트럭의 숨은 '운휴 비용'",
-     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149522",
-     "t": "2026-12-12T08:26:00+09:00",
-     "by": "gpkorea.com"
-    },
-    {
-     "title": "英, 중국 전기차 관세 인상하나…현대·기아차 빛 볼까",
-     "link": "https://www.munhwa.com/article/11638177?ref=naver",
-     "t": "2026-12-12T08:00:00+09:00",
-     "by": "munhwa.com"
-    },
-    {
-     "title": "수입 전기차 3사, 3색 매력으로 韓 공략... 테슬라 는 '기술', BYD는 '가격'...",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207520",
-     "t": "2026-12-12T06:00:00+09:00",
-     "by": "livebiz.today"
     }
    ]
   }
@@ -223,6 +223,12 @@
    "name": "오토바",
    "count": 22,
    "items": [
+    {
+     "title": "청담동 아파트 배달 오토바이 통제 논란에…조국 “직업 낙인찍는 차별...",
+     "link": "https://www.mk.co.kr/article/12232551",
+     "t": "2026-12-12T10:58:00+09:00",
+     "by": "mk.co.kr"
+    },
     {
      "title": "주유소 기름 넣다가 ‘펑’…죽다 살아난 오토바이 운전자 [현장영상]",
      "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564129",
@@ -246,12 +252,6 @@
      "link": "https://www.news1.kr/local/daegu-gyeongbuk/6384624",
      "t": "2026-12-12T08:10:00+09:00",
      "by": "news1.kr"
-    },
-    {
-     "title": "외제차 들이받고 냅다 튄 오토바이 …번호판 없어 속수무책",
-     "link": "https://news.jtbc.co.kr/article/NB12332652?influxDiv=NAVER",
-     "t": "2026-12-12T06:00:00+09:00",
-     "by": "jtbc.co.kr"
     }
    ]
   },

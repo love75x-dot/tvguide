@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-12T10:08:39.186134+09:00",
+ "updated": "2026-12-12T11:08:36.417362+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 59,
+   "count": 58,
    "angles": [
     "부작용",
     "에 좋은",
@@ -46,13 +46,19 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 24,
+   "count": 25,
    "angles": [
     "먹는 법",
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "건강한 성인, 스트레스 높게 평가하기 전 혈당 낮은 경향",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631155",
+     "t": "2026-12-12T11:08:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "“전골에 사리 대신 ‘이 음식’ 넣었더니?”…혈당 부담 덜고 단백질까...",
      "link": "https://kormedi.com/?p=2923294",
@@ -76,19 +82,13 @@
      "link": "https://www.wikitree.co.kr/articles/1182333",
      "t": "2026-12-11T10:34:00+09:00",
      "by": "wikitree.co.kr"
-    },
-    {
-     "title": "과자보다 당류 10배로 많은데… 식후 혈당 은 덜 올리는 ‘달콤한 간식’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121100910.html",
-     "t": "2026-12-11T10:26:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 20,
+   "count": 18,
    "angles": [
     "부작용",
     "먹는 법",
@@ -125,47 +125,6 @@
      "link": "https://www.christiantoday.co.kr/news/379250",
      "t": "2026-12-11T13:58:00+09:00",
      "by": "christiantoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "폐암",
-   "kind": "질환·증상",
-   "count": 14,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "폐암 1차 면역항암 병용요법 집중조명...이중항체·ADC 주목",
-     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172510&ref=naverpc",
-     "t": "2026-12-11T10:46:00+09:00",
-     "by": "medicaltimes.com"
-    },
-    {
-     "title": "폐암 막겠다며 환기설비 키웠는데… 정작 급식실선 끄고 조리",
-     "link": "https://pk.newdaily.co.kr/site/data/html/2026/12/09/2026120950394.html",
-     "t": "2026-12-09T17:38:00+09:00",
-     "by": "pk.newdaily.co.kr"
-    },
-    {
-     "title": "폐암 5년 생존 이후에도…끝나지 않은 '암 관리'",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=423789",
-     "t": "2026-12-09T16:46:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "폐암 완치 후에도 정기적으로 CT 검사 받으면··· 사망률 34% 낮아",
-     "link": "https://www.khan.co.kr/article/202612091555011",
-     "t": "2026-12-09T15:55:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "폐암 치료 후 5년, 안심은 일러요…흉부 CT검사 지속 여부 살펴야",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=102730",
-     "t": "2026-12-09T15:44:00+09:00",
-     "by": "k-health.com"
     }
    ]
   },
@@ -248,49 +207,6 @@
      "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6653",
      "t": "2026-12-11T09:06:00+09:00",
      "by": "newsmap.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "커피",
-   "kind": "식품·제철",
-   "count": 9,
-   "angles": [
-    "효능",
-    "부작용",
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "눈 뜨자마자 커피 마셔도 될까? 위 건강에 좋은 아침 습관 3가지",
-     "link": "https://kormedi.com/?p=2921902",
-     "t": "2026-12-11T22:05:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "20kg 뺀 소유 “운동 중 커피 말고 물”…운동 전 카페인, 정말 효과 있...",
-     "link": "https://www.donga.com/news/Health/article/all/20261210/135177443/2",
-     "t": "2026-12-11T07:30:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "20kg 뺀 소유 “운동전 커피 한잔”…카페인, 정말 효과 있을까 [바디플...",
-     "link": "https://www.donga.com/news/Health/article/all/20261210/135177443/2",
-     "t": "2026-12-11T07:30:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "튀기고 볶고…감자튀김·커피 속 ‘이 성분’ 고혈압 위험 높인다",
-     "link": "https://www.nongmin.com/article/20261209500137",
-     "t": "2026-12-10T19:10:00+09:00",
-     "by": "nongmin.com"
-    },
-    {
-     "title": "커피와 함께 섭취해 단백질 보충하는 7가지 ‘이것’은?",
-     "link": "https://biz.heraldcorp.com/article/10965506?ref=naver",
-     "t": "2026-12-10T13:06:00+09:00",
-     "by": "biz.heraldcorp.com"
     }
    ]
   },
@@ -417,6 +333,87 @@
    ]
   },
   {
+   "name": "커피",
+   "kind": "식품·제철",
+   "count": 8,
+   "angles": [
+    "효능",
+    "에 좋은",
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "눈 뜨자마자 커피 마셔도 될까? 위 건강에 좋은 아침 습관 3가지",
+     "link": "https://kormedi.com/?p=2921902",
+     "t": "2026-12-11T22:05:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "20kg 뺀 소유 “운동 중 커피 말고 물”…운동 전 카페인, 정말 효과 있...",
+     "link": "https://www.donga.com/news/Health/article/all/20261210/135177443/2",
+     "t": "2026-12-11T07:30:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "20kg 뺀 소유 “운동전 커피 한잔”…카페인, 정말 효과 있을까 [바디플...",
+     "link": "https://www.donga.com/news/Health/article/all/20261210/135177443/2",
+     "t": "2026-12-11T07:30:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "튀기고 볶고…감자튀김·커피 속 ‘이 성분’ 고혈압 위험 높인다",
+     "link": "https://www.nongmin.com/article/20261209500137",
+     "t": "2026-12-10T19:10:00+09:00",
+     "by": "nongmin.com"
+    },
+    {
+     "title": "커피와 함께 섭취해 단백질 보충하는 7가지 ‘이것’은?",
+     "link": "https://biz.heraldcorp.com/article/10965506?ref=naver",
+     "t": "2026-12-10T13:06:00+09:00",
+     "by": "biz.heraldcorp.com"
+    }
+   ]
+  },
+  {
+   "name": "폐암",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [],
+   "items": [
+    {
+     "title": "폐암 1차 면역항암 병용요법 집중조명...이중항체·ADC 주목",
+     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172510&ref=naverpc",
+     "t": "2026-12-11T10:46:00+09:00",
+     "by": "medicaltimes.com"
+    },
+    {
+     "title": "폐암 막겠다며 환기설비 키웠는데… 정작 급식실선 끄고 조리",
+     "link": "https://pk.newdaily.co.kr/site/data/html/2026/12/09/2026120950394.html",
+     "t": "2026-12-09T17:38:00+09:00",
+     "by": "pk.newdaily.co.kr"
+    },
+    {
+     "title": "폐암 5년 생존 이후에도…끝나지 않은 '암 관리'",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=423789",
+     "t": "2026-12-09T16:46:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "폐암 완치 후에도 정기적으로 CT 검사 받으면··· 사망률 34% 낮아",
+     "link": "https://www.khan.co.kr/article/202612091555011",
+     "t": "2026-12-09T15:55:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "폐암 치료 후 5년, 안심은 일러요…흉부 CT검사 지속 여부 살펴야",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=102730",
+     "t": "2026-12-09T15:44:00+09:00",
+     "by": "k-health.com"
+    }
+   ]
+  },
+  {
    "name": "고혈압",
    "kind": "질환·증상",
    "count": 6,
@@ -494,38 +491,6 @@
      "link": "https://www.imaeil.com/page/view/2026120913000838475",
      "t": "2026-12-10T14:30:00+09:00",
      "by": "imaeil.com"
-    }
-   ]
-  },
-  {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "걷기·근력운동보다 ‘즐겁다’…중장년 우울 개선 1위 찍은 의외의 운...",
-     "link": "https://www.segye.com/newsView/20261207505794?OutUrl=naver",
-     "t": "2026-12-12T06:10:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "제2형 당뇨병 운동 지침 14년 만에 개정…걷기에 근력운동 병행 권고",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630935",
-     "t": "2026-12-11T11:30:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "삼육대 연구팀, 맞춤형 걷기 메시지로 목표 달성 지속성 높였다",
-     "link": "https://www.kyosu.net/news/articleView.html?idxno=213451",
-     "t": "2026-12-09T17:12:00+09:00",
-     "by": "kyosu.net"
-    },
-    {
-     "title": "삼육대 장사랑·손애리 교수팀 연구, 걷기 ‘작심삼일’ 막는 맞춤형 메...",
-     "link": "https://dhnews.co.kr/news/view/1065577066097800",
-     "t": "2026-12-09T10:52:00+09:00",
-     "by": "dhnews.co.kr"
     }
    ]
   },
@@ -697,41 +662,6 @@
    ]
   },
   {
-   "name": "코로나",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "강력 독감·코로나 새 변이 급속 확산… 동시 대유행 우려",
-     "link": "https://www.koreatimes.com/article/11634976?utm_source=naver",
-     "t": "2026-12-11T16:44:00+09:00",
-     "by": "koreatimes.com"
-    },
-    {
-     "title": "노보노디스크, 비만약으로 코로나19 후유증 치료 도전",
-     "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70909",
-     "t": "2026-12-11T09:24:00+09:00",
-     "by": "medicopharma.co.kr"
-    },
-    {
-     "title": "코로나19 백신 배분 시 성별 사망 위험 고려했다면 사망률 격차 줄었을...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630878",
-     "t": "2026-12-11T08:18:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "당진시, 독감 ·코로나19 예방접종 당부",
-     "link": "http://www.djtimes.co.kr/news/articleView.html?idxno=114571",
-     "t": "2026-12-09T11:06:00+09:00",
-     "by": "djtimes.co.kr"
-    }
-   ]
-  },
-  {
    "name": "폐렴",
    "kind": "질환·증상",
    "count": 4,
@@ -760,6 +690,32 @@
      "link": "https://www.segye.com/newsView/20261209510886?OutUrl=naver",
      "t": "2026-12-09T14:55:00+09:00",
      "by": "segye.com"
+    }
+   ]
+  },
+  {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "걷기·근력운동보다 ‘즐겁다’…중장년 우울 개선 1위 찍은 의외의 운...",
+     "link": "https://www.segye.com/newsView/20261207505794?OutUrl=naver",
+     "t": "2026-12-12T06:10:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "제2형 당뇨병 운동 지침 14년 만에 개정…걷기에 근력운동 병행 권고",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630935",
+     "t": "2026-12-11T11:30:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "삼육대 연구팀, 맞춤형 걷기 메시지로 목표 달성 지속성 높였다",
+     "link": "https://www.kyosu.net/news/articleView.html?idxno=213451",
+     "t": "2026-12-09T17:12:00+09:00",
+     "by": "kyosu.net"
     }
    ]
   },
@@ -875,6 +831,35 @@
    ]
   },
   {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 3,
+   "angles": [
+    "효능",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "특정 장내 미생물, 고령층 수면의 질과 연관…새로운 수면장애 치료 가...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631153",
+     "t": "2026-12-12T11:08:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "음악치료, 노년층 수면의 질 향상에 효과 입증",
+     "link": "http://www.psychiatricnews.net/news/articleView.html?idxno=36853",
+     "t": "2026-12-12T08:00:00+09:00",
+     "by": "psychiatricnews.net"
+    },
+    {
+     "title": "잦은 비에 흐린 겨울 날씨, ‘비타민D 결핍·수면 불균형’ 주의해야",
+     "link": "http://www.breaknews.com/1258834",
+     "t": "2026-12-10T21:24:00+09:00",
+     "by": "breaknews.com"
+    }
+   ]
+  },
+  {
    "name": "유방암",
    "kind": "질환·증상",
    "count": 3,
@@ -901,6 +886,34 @@
    ]
   },
   {
+   "name": "코로나",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "강력 독감·코로나 새 변이 급속 확산… 동시 대유행 우려",
+     "link": "https://www.koreatimes.com/article/11634976?utm_source=naver",
+     "t": "2026-12-11T16:44:00+09:00",
+     "by": "koreatimes.com"
+    },
+    {
+     "title": "노보노디스크, 비만약으로 코로나19 후유증 치료 도전",
+     "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70909",
+     "t": "2026-12-11T09:24:00+09:00",
+     "by": "medicopharma.co.kr"
+    },
+    {
+     "title": "코로나19 백신 배분 시 성별 사망 위험 고려했다면 사망률 격차 줄었을...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630878",
+     "t": "2026-12-11T08:18:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "탈모",
    "kind": "질환·증상",
    "count": 3,
@@ -923,34 +936,6 @@
      "link": "http://www.ktnews.com/news/articleView.html?idxno=150865",
      "t": "2026-12-11T10:54:00+09:00",
      "by": "ktnews.com"
-    }
-   ]
-  },
-  {
-   "name": "통풍",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "연말 술자리 잦고 과식 늘고…비만·통풍 위험, 30·40대도 예외 없다",
-     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81231",
-     "t": "2026-12-11T13:00:00+09:00",
-     "by": "mkhealth.co.kr"
-    },
-    {
-     "title": "악사손보, 통풍·대상포진·심뇌혈관 질환 보장…건강보험 특약 소개",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91150",
-     "t": "2026-12-09T15:12:00+09:00",
-     "by": "industrynews.co.kr"
-    },
-    {
-     "title": "국내 통풍 환자 56만명…악사손보, 관련 질환 보장 강화",
-     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329271",
-     "t": "2026-12-09T10:42:00+09:00",
-     "by": "pointdaily.co.kr"
     }
    ]
   },
@@ -1003,22 +988,22 @@
    ]
   },
   {
-   "name": "대장암",
-   "kind": "질환·증상",
+   "name": "마그네슘",
+   "kind": "영양제",
    "count": 2,
    "angles": [],
    "items": [
     {
-     "title": "50대 이상에선 대장암 줄었는데… 2040은 급증",
-     "link": "https://www.chosun.com/medical/2026/12/10/UWM7FAJW2VCAVCUGZNMONQOCAE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-10T00:40:00+09:00",
-     "by": "chosun.com"
+     "title": "메디트리, 액상 활력샷 젖산 마그네슘 영양제 출시",
+     "link": "http://www.e2news.com/news/articleView.html?idxno=336956",
+     "t": "2026-12-11T09:06:00+09:00",
+     "by": "e2news.com"
     },
     {
-     "title": "에스티큐브, 대장암 환자 1년 생존율 62%…비간전이 환자군 82.6%",
-     "link": "https://www.newspim.com/news/view/20261209000464",
-     "t": "2026-12-09T10:45:00+09:00",
-     "by": "newspim.com"
+     "title": "닥터루템 '이시형 박사의 인생 마그네슘 영양제', 누적 판매 1,000만 병 ...",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775461",
+     "t": "2026-12-11T09:06:00+09:00",
+     "by": "gukjenews.com"
     }
    ]
   }

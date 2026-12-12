@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-12T09:08:43.530931+09:00",
+ "updated": "2026-12-12T10:08:39.186134+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 303,
+   "count": 280,
    "angles": [
     "주의",
     "방법",
@@ -12,6 +12,24 @@
     "절약"
    ],
    "items": [
+    {
+     "title": "한돈 5.6톤으로 전국에 전한 '온정'… 김장 나눔 401곳 '동참'",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245824",
+     "t": "2026-12-12T10:10:00+09:00",
+     "by": "ngonews.kr"
+    },
+    {
+     "title": "길따라산악회, 연수구 취약계층 위한 '2026년 사랑의 김장 나눔' 개최......",
+     "link": "https://www.tournews21.com/news/articleView.html?idxno=150297",
+     "t": "2026-12-12T09:34:00+09:00",
+     "by": "tournews21.com"
+    },
+    {
+     "title": "도드람, 김장 봉사→한국파파존스, 주문마다 기부",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789225",
+     "t": "2026-12-12T09:28:00+09:00",
+     "by": "slist.kr"
+    },
     {
      "title": "절인 배추 옮기다가 '악'··· 김장 철 엄마·할머니 어깨가 저린다",
      "link": "https://www.khan.co.kr/article/202612120900035",
@@ -23,31 +41,13 @@
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737048&ref=A",
      "t": "2026-12-12T08:27:00+09:00",
      "by": "kbs.co.kr"
-    },
-    {
-     "title": "울산교육청 노사, 사랑나눔 김장 봉사…복지시설 11곳에 전달",
-     "link": "https://www.yna.co.kr/view/AKR20261211138400057?input=1195m",
-     "t": "2026-12-12T08:10:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "iM라이프 노사, 중림복지관에 김장 김치 1000kg 후원",
-     "link": "http://www.bulkyo21.com/news/articleView.html?idxno=65833",
-     "t": "2026-12-12T07:28:00+09:00",
-     "by": "bulkyo21.com"
-    },
-    {
-     "title": "[기자수첩] 김장 나눔 사진을 찍은 뒤, 정치인은 무엇을 했나",
-     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94271",
-     "t": "2026-12-12T02:50:00+09:00",
-     "by": "thereport.co.kr"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 52,
+   "count": 51,
    "angles": [
     "추천",
     "주의",
@@ -90,7 +90,7 @@
   {
    "name": "곰팡이",
    "kind": "청소·세탁",
-   "count": 23,
+   "count": 21,
    "angles": [
     "주의"
    ],
@@ -124,44 +124,6 @@
      "link": "https://www.dailian.co.kr/news/view/1725876/?sc=Naver",
      "t": "2026-12-10T16:46:00+09:00",
      "by": "dailian.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "보일러",
-   "kind": "계절 살림",
-   "count": 19,
-   "angles": [],
-   "items": [
-    {
-     "title": "\"10분씩 트는 보일러, 손발 시려요\"…재개발 앞둔 쪽방촌 겨울나기",
-     "link": "https://www.news1.kr/society/general-society/6384304",
-     "t": "2026-12-12T07:00:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "보일러 고장난 집까지 챙겨요… S-OIL, 울산에 난방 비 1억원",
-     "link": "https://view.asiae.co.kr/article/2026121117380839840",
-     "t": "2026-12-11T17:38:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "경남 의령농협, 보일러 설치 지원으로 따뜻한 겨울나기 앞장",
-     "link": "https://www.nongmin.com/article/20261210500526",
-     "t": "2026-12-11T14:02:00+09:00",
-     "by": "nongmin.com"
-    },
-    {
-     "title": "자생의료재단, 고령·독거노인 9가구 친환경 보일러 교체 지원",
-     "link": "https://www.ajunews.com/view/20261209173221007",
-     "t": "2026-12-09T17:42:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "\"고령층 따뜻한 겨울나기\" 자생한방병원, '보일러 무상 교체 지원' 나서",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102913",
-     "t": "2026-12-09T17:32:00+09:00",
-     "by": "newsian.co.kr"
     }
    ]
   },
@@ -200,6 +162,44 @@
      "link": "https://www.nocutnews.co.kr/news/6620667?utm_source=naver&utm_medium=article&utm_campaign=20261211172027",
      "t": "2026-12-11T17:21:00+09:00",
      "by": "nocutnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "보일러",
+   "kind": "계절 살림",
+   "count": 15,
+   "angles": [],
+   "items": [
+    {
+     "title": "\"10분씩 트는 보일러, 손발 시려요\"…재개발 앞둔 쪽방촌 겨울나기",
+     "link": "https://www.news1.kr/society/general-society/6384304",
+     "t": "2026-12-12T07:00:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "보일러 고장난 집까지 챙겨요… S-OIL, 울산에 난방 비 1억원",
+     "link": "https://view.asiae.co.kr/article/2026121117380839840",
+     "t": "2026-12-11T17:38:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "경남 의령농협, 보일러 설치 지원으로 따뜻한 겨울나기 앞장",
+     "link": "https://www.nongmin.com/article/20261210500526",
+     "t": "2026-12-11T14:02:00+09:00",
+     "by": "nongmin.com"
+    },
+    {
+     "title": "자생의료재단, 고령·독거노인 9가구 친환경 보일러 교체 지원",
+     "link": "https://www.ajunews.com/view/20261209173221007",
+     "t": "2026-12-09T17:42:00+09:00",
+     "by": "ajunews.com"
+    },
+    {
+     "title": "\"고령층 따뜻한 겨울나기\" 자생한방병원, '보일러 무상 교체 지원' 나서",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102913",
+     "t": "2026-12-09T17:32:00+09:00",
+     "by": "newsian.co.kr"
     }
    ]
   },

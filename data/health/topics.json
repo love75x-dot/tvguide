@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-12T09:08:43.530931+09:00",
+ "updated": "2026-12-12T10:08:39.186134+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 58,
+   "count": 59,
    "angles": [
     "부작용",
     "에 좋은",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "독감 열 내렸는데 다시 오르면…폐렴 신호일 수 있다",
+     "link": "https://www.segye.com/newsView/20261211508162?OutUrl=naver",
+     "t": "2026-12-12T10:02:00+09:00",
+     "by": "segye.com"
+    },
     {
      "title": "[인터뷰] 독감 접종률 80% 넘었지만… 곽경근 회장 \"이젠 백신의 질 따져...",
      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003128",
@@ -34,12 +40,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631182",
      "t": "2026-12-11T23:54:00+09:00",
      "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "독감 입원 환자 7년 만에 최다…고령층은 사망자 늘었다",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889390&plink=ORI&cooper=NAVER",
-     "t": "2026-12-11T21:01:00+09:00",
-     "by": "sbs.co.kr"
     }
    ]
   },
@@ -732,6 +732,38 @@
    ]
   },
   {
+   "name": "폐렴",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "독감 열 내렸는데 다시 오르면…폐렴 신호일 수 있다",
+     "link": "https://www.segye.com/newsView/20261211508162?OutUrl=naver",
+     "t": "2026-12-12T10:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "[박명윤의 건강칼럼] 폐렴, 80세 이상 사망원인 2위 ...목 근육 노화에도...",
+     "link": "http://kor.theasian.asia/archives/424884",
+     "t": "2026-12-12T09:56:00+09:00",
+     "by": "kor.theasian.asia"
+    },
+    {
+     "title": "독감 입원 7년만에 최다…“감염 초기부터 폐렴, 빠르게 중증화”",
+     "link": "https://www.donga.com/news/Society/article/all/20261211/135184736/1",
+     "t": "2026-12-11T18:14:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "한국인 기대수명 84년…사망원인 1위 암 줄고 폐렴 늘어",
+     "link": "https://www.segye.com/newsView/20261209510886?OutUrl=naver",
+     "t": "2026-12-09T14:55:00+09:00",
+     "by": "segye.com"
+    }
+   ]
+  },
+  {
    "name": "변비",
    "kind": "질환·증상",
    "count": 3,
@@ -923,6 +955,34 @@
    ]
   },
   {
+   "name": "피로",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "피로 풀려고 영양제 먹었는데 '간손상'?…간수치 오르는 이유는",
+     "link": "https://www.mt.co.kr/thebio/2026/12/12/2026121110192525351",
+     "t": "2026-12-12T09:30:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "[출판家] 반복되는 통증부터 뇌 피로, 아기 면역까지… 일상의 건강 을 ...",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635379",
+     "t": "2026-12-11T11:00:00+09:00",
+     "by": "cbci.co.kr"
+    },
+    {
+     "title": "\"중년 성인 3주 섭취했더니 주관적 피로도 뚝\"… 국제학술지가 주목한 ...",
+     "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93119",
+     "t": "2026-12-10T23:54:00+09:00",
+     "by": "woodkorea.co.kr"
+    }
+   ]
+  },
+  {
    "name": "갱년기",
    "kind": "질환·증상",
    "count": 2,
@@ -959,48 +1019,6 @@
      "link": "https://www.newspim.com/news/view/20261209000464",
      "t": "2026-12-09T10:45:00+09:00",
      "by": "newspim.com"
-    }
-   ]
-  },
-  {
-   "name": "마그네슘",
-   "kind": "영양제",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "메디트리, 액상 활력샷 젖산 마그네슘 영양제 출시",
-     "link": "http://www.e2news.com/news/articleView.html?idxno=336956",
-     "t": "2026-12-11T09:06:00+09:00",
-     "by": "e2news.com"
-    },
-    {
-     "title": "닥터루템 '이시형 박사의 인생 마그네슘 영양제', 누적 판매 1,000만 병 ...",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775461",
-     "t": "2026-12-11T09:06:00+09:00",
-     "by": "gukjenews.com"
-    }
-   ]
-  },
-  {
-   "name": "미백",
-   "kind": "기타",
-   "count": 2,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "담수식물 ‘대가래’서 미백 효능 확인",
-     "link": "https://www.naeil.com/news/read/611706?ref=naver",
-     "t": "2026-12-09T13:02:00+09:00",
-     "by": "naeil.com"
-    },
-    {
-     "title": "자생 담수식물 '대가래'서 피부 미백 효능 발견",
-     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108655",
-     "t": "2026-12-09T10:48:00+09:00",
-     "by": "womentimes.co.kr"
     }
    ]
   }

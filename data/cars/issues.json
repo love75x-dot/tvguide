@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:08:43.530931+09:00",
+ "updated": "2026-12-12T10:08:39.186134+09:00",
  "car": [
   {
    "name": "현대차그룹",
@@ -39,8 +39,20 @@
   },
   {
    "name": "중국산 부품",
-   "count": 25,
+   "count": 26,
    "items": [
+    {
+     "title": "그리어 美무역대표, \"한국이 중국산 부품 세탁…미국에 해 끼쳐\"",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209697",
+     "t": "2026-12-12T10:00:00+09:00",
+     "by": "tfmedia.co.kr"
+    },
+    {
+     "title": "미 무역대표 \"한국, 중국산 부품 세탁…미국에 해 끼쳐\"",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261212090951k8B",
+     "t": "2026-12-12T09:10:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
     {
      "title": "美무역대표, \"한국이 중국산 부품 세탁…미국에 해 끼쳐\"",
      "link": "https://biz.sbs.co.kr/article_hub/20000352345?division=NAVER",
@@ -58,24 +70,12 @@
      "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10000031_37012.html",
      "t": "2026-12-12T07:16:00+09:00",
      "by": "imnews.imbc.com"
-    },
-    {
-     "title": "美 무역대표, 한국차 겨냥 “중국산 부품 세탁”",
-     "link": "https://www.kbmaeil.com/article/20261212500003",
-     "t": "2026-12-12T05:16:00+09:00",
-     "by": "kbmaeil.com"
-    },
-    {
-     "title": "트럼프 행정부 \"한국이 중국산 부품 세탁...표적 관세 필요\"",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612120507468180",
-     "t": "2026-12-12T05:07:00+09:00",
-     "by": "ytn.co.kr"
     }
    ]
   },
   {
    "name": "로봇",
-   "count": 28,
+   "count": 26,
    "items": [
     {
      "title": "[현장] 오목 고수에 경찰에 ‘취직’까지…코엑스서 만난 별별 로봇",
@@ -106,42 +106,6 @@
      "link": "https://it.donga.com/110120/",
      "t": "2026-12-11T20:52:00+09:00",
      "by": "it.donga.com"
-    }
-   ]
-  },
-  {
-   "name": "자율주행",
-   "count": 21,
-   "items": [
-    {
-     "title": "역대 최대 규모 모빌리티 전시… 자율주행·SDV 상용화 시험대 [미리보...",
-     "link": "https://www.newsis.com/view/NISX20261211_0003905773",
-     "t": "2026-12-12T08:00:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "테슬라 FSD 유럽 시장 확대 분수령…자율주행 소프트웨어 공동 승인 여...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851328",
-     "t": "2026-12-12T07:16:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "日 종합상사 韓 '풀스택 자율주행 '에 투자…밸류체인 공략 포석",
-     "link": "https://www.mt.co.kr/future/2026/12/12/2026121116134191968",
-     "t": "2026-12-12T07:00:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "신상진 성남시장, TV조선 경영대상 스마트도시 분야 수상…AI· 자율주행 ...",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779891",
-     "t": "2026-12-12T02:22:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "로봇이 잡초 제거, 트랙터는 자율주행 … AI, 논밭 갈아엎다",
-     "link": "https://www.donga.com/news/Economy/article/all/20261211/135186131/2",
-     "t": "2026-12-12T01:43:00+09:00",
-     "by": "donga.com"
     }
    ]
   },
@@ -182,8 +146,44 @@
    ]
   },
   {
+   "name": "자율주행",
+   "count": 18,
+   "items": [
+    {
+     "title": "역대 최대 규모 모빌리티 전시… 자율주행·SDV 상용화 시험대 [미리보...",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905773",
+     "t": "2026-12-12T08:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "테슬라 FSD 유럽 시장 확대 분수령…자율주행 소프트웨어 공동 승인 여...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851328",
+     "t": "2026-12-12T07:16:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "日 종합상사 韓 '풀스택 자율주행 '에 투자…밸류체인 공략 포석",
+     "link": "https://www.mt.co.kr/future/2026/12/12/2026121116134191968",
+     "t": "2026-12-12T07:00:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "신상진 성남시장, TV조선 경영대상 스마트도시 분야 수상…AI· 자율주행 ...",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779891",
+     "t": "2026-12-12T02:22:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "로봇이 잡초 제거, 트랙터는 자율주행 … AI, 논밭 갈아엎다",
+     "link": "https://www.donga.com/news/Economy/article/all/20261211/135186131/2",
+     "t": "2026-12-12T01:43:00+09:00",
+     "by": "donga.com"
+    }
+   ]
+  },
+  {
    "name": "전기차",
-   "count": 22,
+   "count": 21,
    "items": [
     {
      "title": "기아 유럽산 전기차 EV4·EV2, 영국 수출길 10% 관세 문턱 직면",
@@ -221,8 +221,20 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 20,
+   "count": 22,
    "items": [
+    {
+     "title": "주유소 기름 넣다가 ‘펑’…죽다 살아난 오토바이 운전자 [현장영상]",
+     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564129",
+     "t": "2026-12-12T10:02:00+09:00",
+     "by": "ichannela.com"
+    },
+    {
+     "title": "울릉도서 오토바이 단독사고 70대 중상…소방헬기로 포항 긴급 이송",
+     "link": "https://news.tf.co.kr/read/national/2400272.htm",
+     "t": "2026-12-12T09:51:00+09:00",
+     "by": "tf.co.kr"
+    },
     {
      "title": "울릉도서 오토바이 단독사고 70대 남성 중상, 소방헬기 이송",
      "link": "https://www.newsis.com/view/NISX20261212_0003906233",
@@ -240,18 +252,6 @@
      "link": "https://news.jtbc.co.kr/article/NB12332652?influxDiv=NAVER",
      "t": "2026-12-12T06:00:00+09:00",
      "by": "jtbc.co.kr"
-    },
-    {
-     "title": "속초 조양동 도로서 택시와 오토바이 충돌…운전자 강릉아산",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779886",
-     "t": "2026-12-12T02:10:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "조국 “정말 안전 때문인가”…배달 오토바이 만 막은 청담동 아파트 직...",
-     "link": "https://biz.heraldcorp.com/article/10967287?ref=naver",
-     "t": "2026-12-11T21:53:00+09:00",
-     "by": "biz.heraldcorp.com"
     }
    ]
   },

@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-12 09:08 (한국 시간)
+갱신: 2026-12-12 10:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 58건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **독감** (질환·증상, 기사 59건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
 - **치매** (질환·증상, 기사 20건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
 - **폐암** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은
@@ -18,6 +18,15 @@
 - **염증** (질환·증상, 기사 4건)
 
 ## 최근 24시간 건강 소식
+- 살이 빠지지 않는 이유…당장 고쳐야 할 5가지 나쁜 습관 (kormedi.com) https://kormedi.com/?p=2923700
+- 독감 열 내렸는데 다시 오르면…폐렴 신호일 수 있다 (segye.com) https://www.segye.com/newsView/20261211508162?OutUrl=naver
+- 올해도 미루셨나요?…팝핀현준·송지효·이정·윤도현, 건강검진 한 번... (mk.co.kr) https://www.mk.co.kr/article/12228549
+- 대웅제약, 나보타 이후 성장동력 모색···혁신 항암제 승부수 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=724103
+- "당뇨병도 없는데"... 발에 닿는 자극 못 느끼는 노인, 사망 위험 ↑ (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71313
+- [박명윤의 건강칼럼] 폐렴, 80세 이상 사망원인 2위 ...목 근육 노화에도... (kor.theasian.asia) http://kor.theasian.asia/archives/424884
+- LG생건, '오휘' 앰플 시험 결과 공개… "비만 치료 후 볼 탄력 14% 개선" (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=331029
+- 눈물·콧물도 두통의 증상일 수 있어… 갑작스러운 극심한 통증·시야 이... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01823686645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 피로 풀려고 영양제 먹었는데 '간손상'?…간수치 오르는 이유는 (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/12/2026121110192525351
 - 영국 크롤리, 음식물쓰레기 수거차 5대 도입…첫 8주 615톤 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=420674
 - 과자 달고 사는 아이 어쩌나…초가공식품 많이 먹을수록 불안·공격성 ... (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60676
 - 복부 수술 후 기침·변비가 위험한 이유 (khan.co.kr) https://www.khan.co.kr/article/202612120900045
@@ -39,12 +48,3 @@
 - 옥천군보건소, 스마트 헬스케어·찾아가는 건강상담으로 우수보건소 입... (breaknews.com) http://www.breaknews.com/1259256
 - [회장님의 슈트케이스]회장님의 특별한 운동화 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01508806645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 비만 치료제, 오십견도 치료 가능성…동물실험서 관절 운동 범위 개선 [... (sedaily.com) https://www.sedaily.com/article/20125788?ref=naver
-- [위클리 건강] "충분히 헹궈라" vs "헹구지 마라"…양치 마무리, 정답은... (yna.co.kr) https://www.yna.co.kr/view/AKR20261211101000530?input=1195m
-- ‘미토콘드리아 이식’으로 유전성 난청 치료 실마리 찾았다 (sedaily.com) https://www.sedaily.com/article/20125787?ref=naver
-- 남성 갱년기, 노화라고 넘기지 마라 [안철우 교수의 호르몬 백과사전] (fnnews.com) https://www.fnnews.com/news/202612111021251891
-- [인터뷰] 독감 접종률 80% 넘었지만… 곽경근 회장 "이젠 백신의 질 따져... (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000003128
-- 비만약 넘어 2형 당뇨 무대로 향한 릴리 파운다요, 노보 오젬픽 알약과... (g-enews.com) https://www.g-enews.com/view.php?ud=20261212064352191fda4f5ab74_1
-- 독감 입원 7년 만에 최다…고령층 사망 늘어 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008889574&plink=ORI&cooper=NAVER
-- "심방세동환자 혈압관리 중요, 120~129mmHg 적정" (dailymedi.com) https://dailymedi.com/news/news_view.php?wr_id=943579
-- [분당서울대병원이 알려주는 의료상식] 초기 식도암, 내시경으로 발견하... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121107570001082?did=NA
-- 조제 넘어 환자 치료 이끄는 美 약사…"낡은 규제가 역량 가로막아" (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551275

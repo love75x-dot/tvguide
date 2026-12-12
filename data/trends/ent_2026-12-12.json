@@ -60,7 +60,7 @@
     }
    ],
    "first": "00:10",
-   "last": "09:08",
+   "last": "10:08",
    "best": 1,
    "hours": [
     "00:10",
@@ -72,7 +72,8 @@
     "06:08",
     "07:10",
     "08:10",
-    "09:08"
+    "09:08",
+    "10:08"
    ],
    "srcs": [
     "nate_pop",
@@ -80,7 +81,7 @@
    ],
    "now": {
     "nate_pop": 7,
-    "nate_int": 15
+    "nate_int": 6
    },
    "count": 7,
    "inrank": true
@@ -130,7 +131,7 @@
     }
    ],
    "first": "00:10",
-   "last": "09:08",
+   "last": "10:08",
    "best": 2,
    "hours": [
     "00:10",
@@ -142,15 +143,16 @@
     "06:08",
     "07:10",
     "08:10",
-    "09:08"
+    "09:08",
+    "10:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 28,
-    "nate_int": 25
+    "nate_pop": 26,
+    "nate_int": 31
    },
    "count": 5,
    "inrank": true
@@ -172,7 +174,7 @@
     }
    ],
    "first": "00:10",
-   "last": "09:08",
+   "last": "10:08",
    "best": 2,
    "hours": [
     "00:10",
@@ -184,15 +186,15 @@
     "06:08",
     "07:10",
     "08:10",
-    "09:08"
+    "09:08",
+    "10:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 30,
-    "nate_int": 28
+    "nate_int": 40
    },
    "count": 1,
    "inrank": true
@@ -214,7 +216,7 @@
     }
    ],
    "first": "00:10",
-   "last": "09:08",
+   "last": "10:08",
    "best": 2,
    "hours": [
     "00:10",
@@ -226,15 +228,16 @@
     "06:08",
     "07:10",
     "08:10",
-    "09:08"
+    "09:08",
+    "10:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 22
+    "nate_pop": 27,
+    "nate_int": 30
    },
    "count": 1,
    "inrank": true
@@ -256,7 +259,7 @@
     }
    ],
    "first": "00:10",
-   "last": "09:08",
+   "last": "10:08",
    "best": 4,
    "hours": [
     "00:10",
@@ -268,15 +271,15 @@
     "06:08",
     "07:10",
     "08:10",
-    "09:08"
+    "09:08",
+    "10:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 29,
-    "nate_int": 32
+    "nate_int": 34
    },
    "count": 1,
    "inrank": true
@@ -286,11 +289,13 @@
    "title": "\"조커 같아\"·\"실 리프팅 부작용\" 황정음, 180도 달라진 얼굴…어떤가 봤더...",
    "titles": [
     "\"조커 같아\"·\"실 리프팅 부작용\" 황정음, 180도 달라진 얼굴…어떤가 봤더...",
-    "고은아, 1400만원 들여 동안 시술 후 확 달라진 얼굴 \"턱 생겼다\""
+    "고은아, 1400만원 들여 동안 시술 후 확 달라진 얼굴 \"턱 생겼다\"",
+    "김고은 못알아보겠네…긴생머리+주근깨로 180도 달라진 비주얼"
    ],
    "links": [
     "https://news.nate.com/view/20261211n25679",
-    "https://news.nate.com/view/20261212n01662"
+    "https://news.nate.com/view/20261212n01662",
+    "https://news.nate.com/view/20261212n00983"
    ],
    "articles": [
     {
@@ -302,10 +307,15 @@
      "title": "고은아, 1400만원 들여 동안 시술 후 확 달라진 얼굴 \"턱 생겼다\"",
      "link": "https://news.nate.com/view/20261212n01662",
      "media": "스포츠조선"
+    },
+    {
+     "title": "김고은 못알아보겠네…긴생머리+주근깨로 180도 달라진 비주얼",
+     "link": "https://news.nate.com/view/20261212n00983",
+     "media": "헤럴드뮤즈"
     }
    ],
    "first": "00:10",
-   "last": "09:08",
+   "last": "10:08",
    "best": 2,
    "hours": [
     "00:10",
@@ -317,17 +327,18 @@
     "06:08",
     "07:10",
     "08:10",
-    "09:08"
+    "09:08",
+    "10:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
-    "nate_int": 2
+    "nate_pop": 5,
+    "nate_int": 4
    },
-   "count": 2,
+   "count": 3,
    "inrank": true
   },
   {
@@ -368,7 +379,7 @@
     }
    ],
    "first": "00:10",
-   "last": "09:08",
+   "last": "10:08",
    "best": 7,
    "hours": [
     "00:10",
@@ -380,15 +391,16 @@
     "06:08",
     "07:10",
     "08:10",
-    "09:08"
+    "09:08",
+    "10:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 18
+    "nate_pop": 13,
+    "nate_int": 14
    },
    "count": 4,
    "inrank": true
@@ -428,11 +440,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 37
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c9",
@@ -476,11 +486,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 47
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c10",
@@ -517,11 +525,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 38
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c11",
@@ -624,7 +630,7 @@
     }
    ],
    "first": "00:10",
-   "last": "09:08",
+   "last": "10:08",
    "best": 11,
    "hours": [
     "00:10",
@@ -636,14 +642,15 @@
     "06:08",
     "07:10",
     "08:10",
-    "09:08"
+    "09:08",
+    "10:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 35
+    "nate_int": 46
    },
    "count": 1,
    "inrank": true
@@ -723,11 +730,15 @@
    "title": "기안84, 달리다 말고 택시 잡았다…\"내가 왜 뛰지\" 런태기 고백[나혼산]",
    "titles": [
     "기안84, 달리다 말고 택시 잡았다…\"내가 왜 뛰지\" 런태기 고백[나혼산]",
-    "러닝 열풍 전파자 기안84 \"러닝 질렸다\" 고백 → 반려묘 공개 ('나 혼자 산..."
+    "러닝 열풍 전파자 기안84 \"러닝 질렸다\" 고백 → 반려묘 공개 ('나 혼자 산...",
+    "\"냄새가 좀 난다\"…나혼산, 기안84 또 위생 논란",
+    "기안84, BTS 진과 노래방 친구 \"진은 뭐 불러?\" 전현무 관심 폭발(나혼산..."
    ],
    "links": [
     "https://news.nate.com/view/20261211n31296",
-    "https://news.nate.com/view/20261211n31356"
+    "https://news.nate.com/view/20261211n31356",
+    "https://news.nate.com/view/20261212n02038",
+    "https://news.nate.com/view/20261211n31554"
    ],
    "articles": [
     {
@@ -739,10 +750,20 @@
      "title": "러닝 열풍 전파자 기안84 \"러닝 질렸다\" 고백 → 반려묘 공개 ('나 혼자 산...",
      "link": "https://news.nate.com/view/20261211n31356",
      "media": "MHN스포츠"
+    },
+    {
+     "title": "\"냄새가 좀 난다\"…나혼산, 기안84 또 위생 논란",
+     "link": "https://news.nate.com/view/20261212n02038",
+     "media": "bnt뉴스"
+    },
+    {
+     "title": "기안84, BTS 진과 노래방 친구 \"진은 뭐 불러?\" 전현무 관심 폭발(나혼산...",
+     "link": "https://news.nate.com/view/20261211n31554",
+     "media": "뉴스엔"
     }
    ],
    "first": "00:10",
-   "last": "07:10",
+   "last": "10:08",
    "best": 16,
    "hours": [
     "00:10",
@@ -750,15 +771,18 @@
     "02:08",
     "04:10",
     "06:08",
-    "07:10"
+    "07:10",
+    "10:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
-   "now": {},
-   "count": 2,
-   "inrank": false
+   "now": {
+    "nate_int": 44
+   },
+   "count": 4,
+   "inrank": true
   },
   {
    "id": "c17",
@@ -814,7 +838,7 @@
     }
    ],
    "first": "00:10",
-   "last": "09:08",
+   "last": "10:08",
    "best": 12,
    "hours": [
     "00:10",
@@ -826,15 +850,16 @@
     "06:08",
     "07:10",
     "08:10",
-    "09:08"
+    "09:08",
+    "10:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 19,
-    "nate_int": 20
+    "nate_pop": 15,
+    "nate_int": 18
    },
    "count": 1,
    "inrank": true
@@ -863,7 +888,7 @@
     }
    ],
    "first": "00:10",
-   "last": "09:08",
+   "last": "10:08",
    "best": 6,
    "hours": [
     "00:10",
@@ -872,15 +897,16 @@
     "06:08",
     "07:10",
     "08:10",
-    "09:08"
+    "09:08",
+    "10:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 6
+    "nate_pop": 12,
+    "nate_int": 12
    },
    "count": 2,
    "inrank": true
@@ -943,7 +969,7 @@
     }
    ],
    "first": "00:10",
-   "last": "09:08",
+   "last": "10:08",
    "best": 13,
    "hours": [
     "00:10",
@@ -955,14 +981,15 @@
     "06:08",
     "07:10",
     "08:10",
-    "09:08"
+    "09:08",
+    "10:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 27
+    "nate_int": 24
    },
    "count": 2,
    "inrank": true
@@ -991,7 +1018,7 @@
     }
    ],
    "first": "00:10",
-   "last": "09:08",
+   "last": "10:08",
    "best": 21,
    "hours": [
     "00:10",
@@ -1000,14 +1027,15 @@
     "03:08",
     "04:10",
     "08:10",
-    "09:08"
+    "09:08",
+    "10:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 26
+    "nate_int": 45
    },
    "count": 2,
    "inrank": true
@@ -1146,7 +1174,7 @@
     }
    ],
    "first": "00:10",
-   "last": "06:08",
+   "last": "10:08",
    "best": 20,
    "hours": [
     "00:10",
@@ -1154,15 +1182,18 @@
     "02:08",
     "03:08",
     "04:10",
-    "06:08"
+    "06:08",
+    "10:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
-   "now": {},
+   "now": {
+    "nate_int": 36
+   },
    "count": 1,
-   "inrank": false
+   "inrank": true
   },
   {
    "id": "c27",
@@ -1250,7 +1281,7 @@
     }
    ],
    "first": "00:10",
-   "last": "09:08",
+   "last": "10:08",
    "best": 15,
    "hours": [
     "00:10",
@@ -1262,15 +1293,15 @@
     "06:08",
     "07:10",
     "08:10",
-    "09:08"
+    "09:08",
+    "10:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 30
+    "nate_int": 35
    },
    "count": 1,
    "inrank": true
@@ -1505,7 +1536,7 @@
     }
    ],
    "first": "00:10",
-   "last": "09:08",
+   "last": "10:08",
    "best": 5,
    "hours": [
     "00:10",
@@ -1517,15 +1548,16 @@
     "06:08",
     "07:10",
     "08:10",
-    "09:08"
+    "09:08",
+    "10:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 25,
-    "nate_int": 23
+    "nate_pop": 22,
+    "nate_int": 28
    },
    "count": 1,
    "inrank": true
@@ -1668,7 +1700,7 @@
     }
    ],
    "first": "00:10",
-   "last": "09:08",
+   "last": "10:08",
    "best": 21,
    "hours": [
     "00:10",
@@ -1678,14 +1710,15 @@
     "06:08",
     "07:10",
     "08:10",
-    "09:08"
+    "09:08",
+    "10:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 24,
+    "nate_pop": 30,
     "nate_int": 33
    },
    "count": 1,
@@ -1699,14 +1732,18 @@
     "기안84, 팬티 위생 논란에 \"기괴해\" 지예은 일침 \"안 갈아입는 게 더 기괴\"...",
     "건물주 기안84 돈도 많은데…지예은 청첩장 받고 현타 \"내게 결혼은 별똥...",
     "지예은♥바타, 암 투병 이겨내고 오늘(12일) 결혼…유재석 앞 사랑의 맹세...",
-    "기안84가 원앙 한 쌍에 그린 지예은♥바타…\"저희 집에 가져다 놓겠다\""
+    "기안84가 원앙 한 쌍에 그린 지예은♥바타…\"저희 집에 가져다 놓겠다\"",
+    "\"BTS 진은 못와\" 지예은♥바타, 오늘(12일) 결혼식…유재석 사회·김...",
+    "바타와 결혼 지예은, 악의 없이 '나혼산' 멤버들 광역 저격 \"순간 다 긁혀\""
    ],
    "links": [
     "https://news.nate.com/view/20261212n00141",
     "https://news.nate.com/view/20261212n01275",
     "https://news.nate.com/view/20261211n31556",
     "https://news.nate.com/view/20261212n01401",
-    "https://news.nate.com/view/20261212n01774"
+    "https://news.nate.com/view/20261212n01774",
+    "https://news.nate.com/view/20261212n01031",
+    "https://news.nate.com/view/20261212n01281"
    ],
    "articles": [
     {
@@ -1733,10 +1770,20 @@
      "title": "기안84가 원앙 한 쌍에 그린 지예은♥바타…\"저희 집에 가져다 놓겠다\"",
      "link": "https://news.nate.com/view/20261212n01774",
      "media": "MK스포츠"
+    },
+    {
+     "title": "\"BTS 진은 못와\" 지예은♥바타, 오늘(12일) 결혼식…유재석 사회·김...",
+     "link": "https://news.nate.com/view/20261212n01031",
+     "media": "스타뉴스"
+    },
+    {
+     "title": "바타와 결혼 지예은, 악의 없이 '나혼산' 멤버들 광역 저격 \"순간 다 긁혀\"",
+     "link": "https://news.nate.com/view/20261212n01281",
+     "media": "뉴스엔"
     }
    ],
    "first": "01:08",
-   "last": "09:08",
+   "last": "10:08",
    "best": 1,
    "hours": [
     "01:08",
@@ -1747,17 +1794,18 @@
     "06:08",
     "07:10",
     "08:10",
-    "09:08"
+    "09:08",
+    "10:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 6,
-    "nate_int": 9
+    "nate_pop": 3,
+    "nate_int": 3
    },
-   "count": 5,
+   "count": 7,
    "inrank": true
   },
   {
@@ -1767,13 +1815,17 @@
     "배지현, ♥류현진과 부부싸움 후 방문까지 '쾅'…\"진짜 열 받아\" [비서진]...",
     "\"사춘기 남학생, 꼴도 보기 싫어\" 이서진, 류현진 모교 방문에 질색 팔색 [...",
     "배지현, ♥류현진 폭로…\"멘탈 세, 부부싸움 후 5분만 코골고 자\" ('비서진...",
-    "류현진, 모교 후배에 350만 원 고기 회식→천만원 상당 기부 플렉스 [비서..."
+    "류현진, 모교 후배에 350만 원 고기 회식→천만원 상당 기부 플렉스 [비서...",
+    "이서진, 배현진♥류현진 소개팅 제안 거절 \"아담한 여자 좋아\"(비서진)",
+    "이서진, 55세에도 이상형 확고하네…\"아담하고 뭐든 다 해주는 여자\" [..."
    ],
    "links": [
     "https://news.nate.com/view/20261212n00198",
     "https://news.nate.com/view/20261211n31340",
     "https://news.nate.com/view/20261212n01716",
-    "https://news.nate.com/view/20261212n01517"
+    "https://news.nate.com/view/20261212n01517",
+    "https://news.nate.com/view/20261212n01295",
+    "https://news.nate.com/view/20261212n00214"
    ],
    "articles": [
     {
@@ -1795,10 +1847,20 @@
      "title": "류현진, 모교 후배에 350만 원 고기 회식→천만원 상당 기부 플렉스 [비서...",
      "link": "https://news.nate.com/view/20261212n01517",
      "media": "스타뉴스"
+    },
+    {
+     "title": "이서진, 배현진♥류현진 소개팅 제안 거절 \"아담한 여자 좋아\"(비서진)",
+     "link": "https://news.nate.com/view/20261212n01295",
+     "media": "뉴스엔"
+    },
+    {
+     "title": "이서진, 55세에도 이상형 확고하네…\"아담하고 뭐든 다 해주는 여자\" [...",
+     "link": "https://news.nate.com/view/20261212n00214",
+     "media": "스타뉴스"
     }
    ],
    "first": "01:08",
-   "last": "09:08",
+   "last": "10:08",
    "best": 5,
    "hours": [
     "01:08",
@@ -1809,17 +1871,18 @@
     "06:08",
     "07:10",
     "08:10",
-    "09:08"
+    "09:08",
+    "10:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
-    "nate_int": 8
+    "nate_pop": 14,
+    "nate_int": 13
    },
-   "count": 4,
+   "count": 6,
    "inrank": true
   },
   {
@@ -1883,12 +1946,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_pop": 3,
-    "nate_int": 4
-   },
+   "now": {},
    "count": 5,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c45",
@@ -1938,7 +1998,7 @@
     }
    ],
    "first": "01:08",
-   "last": "09:08",
+   "last": "10:08",
    "best": 13,
    "hours": [
     "01:08",
@@ -1947,15 +2007,16 @@
     "06:08",
     "07:10",
     "08:10",
-    "09:08"
+    "09:08",
+    "10:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 16,
-    "nate_int": 16
+    "nate_pop": 18,
+    "nate_int": 20
    },
    "count": 1,
    "inrank": true
@@ -2038,19 +2099,22 @@
     }
    ],
    "first": "03:08",
-   "last": "09:08",
-   "best": 34,
+   "last": "10:08",
+   "best": 29,
    "hours": [
     "03:08",
     "07:10",
     "08:10",
-    "09:08"
+    "09:08",
+    "10:08"
    ],
    "srcs": [
-    "nate_int"
+    "nate_int",
+    "nate_pop"
    ],
    "now": {
-    "nate_int": 34
+    "nate_pop": 29,
+    "nate_int": 32
    },
    "count": 1,
    "inrank": true
@@ -2138,11 +2202,12 @@
     }
    ],
    "first": "08:10",
-   "last": "09:08",
+   "last": "10:08",
    "best": 1,
    "hours": [
     "08:10",
-    "09:08"
+    "09:08",
+    "10:08"
    ],
    "srcs": [
     "nate_pop",
@@ -2172,11 +2237,12 @@
     }
    ],
    "first": "08:10",
-   "last": "09:08",
+   "last": "10:08",
    "best": 2,
    "hours": [
     "08:10",
-    "09:08"
+    "09:08",
+    "10:08"
    ],
    "srcs": [
     "nate_pop",
@@ -2184,7 +2250,7 @@
    ],
    "now": {
     "nate_pop": 2,
-    "nate_int": 3
+    "nate_int": 2
    },
    "count": 1,
    "inrank": true
@@ -2206,19 +2272,20 @@
     }
    ],
    "first": "08:10",
-   "last": "09:08",
+   "last": "10:08",
    "best": 7,
    "hours": [
     "08:10",
-    "09:08"
+    "09:08",
+    "10:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 12,
-    "nate_int": 7
+    "nate_pop": 24,
+    "nate_int": 22
    },
    "count": 1,
    "inrank": true
@@ -2240,19 +2307,20 @@
     }
    ],
    "first": "08:10",
-   "last": "09:08",
+   "last": "10:08",
    "best": 5,
    "hours": [
     "08:10",
-    "09:08"
+    "09:08",
+    "10:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 5
+    "nate_pop": 6,
+    "nate_int": 7
    },
    "count": 1,
    "inrank": true
@@ -2274,19 +2342,20 @@
     }
    ],
    "first": "08:10",
-   "last": "09:08",
+   "last": "10:08",
    "best": 10,
    "hours": [
     "08:10",
-    "09:08"
+    "09:08",
+    "10:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 17,
-    "nate_int": 10
+    "nate_pop": 23,
+    "nate_int": 17
    },
    "count": 1,
    "inrank": true
@@ -2337,19 +2406,20 @@
     }
    ],
    "first": "08:10",
-   "last": "09:08",
-   "best": 13,
+   "last": "10:08",
+   "best": 11,
    "hours": [
     "08:10",
-    "09:08"
+    "09:08",
+    "10:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 13
+    "nate_pop": 11,
+    "nate_int": 11
    },
    "count": 1,
    "inrank": true
@@ -2429,18 +2499,19 @@
     }
    ],
    "first": "09:08",
-   "last": "09:08",
-   "best": 10,
+   "last": "10:08",
+   "best": 8,
    "hours": [
-    "09:08"
+    "09:08",
+    "10:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 11
+    "nate_pop": 8,
+    "nate_int": 8
    },
    "count": 1,
    "inrank": true
@@ -2462,18 +2533,19 @@
     }
    ],
    "first": "09:08",
-   "last": "09:08",
-   "best": 12,
+   "last": "10:08",
+   "best": 9,
    "hours": [
-    "09:08"
+    "09:08",
+    "10:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 12
+    "nate_pop": 9,
+    "nate_int": 9
    },
    "count": 1,
    "inrank": true
@@ -2503,11 +2575,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 45
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c64",
@@ -2534,8 +2604,103 @@
    "srcs": [
     "nate_int"
    ],
+   "now": {},
+   "count": 1,
+   "inrank": false
+  },
+  {
+   "id": "c65",
+   "title": "\"에픽하이 왜 괴롭혔냐\" 이하늘, 또 불거진 폭행설…결국 입 열었다",
+   "titles": [
+    "\"에픽하이 왜 괴롭혔냐\" 이하늘, 또 불거진 폭행설…결국 입 열었다"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261212n01402"
+   ],
+   "articles": [
+    {
+     "title": "\"에픽하이 왜 괴롭혔냐\" 이하늘, 또 불거진 폭행설…결국 입 열었다",
+     "link": "https://news.nate.com/view/20261212n01402",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "10:08",
+   "last": "10:08",
+   "best": 10,
+   "hours": [
+    "10:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
    "now": {
-    "nate_int": 46
+    "nate_pop": 10,
+    "nate_int": 10
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c66",
+   "title": "'미나 시누이' 박수지, 8개월 만에 근황…요요 세게 왔나? 프로필엔 \"172...",
+   "titles": [
+    "'미나 시누이' 박수지, 8개월 만에 근황…요요 세게 왔나? 프로필엔 \"172..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261212n01934"
+   ],
+   "articles": [
+    {
+     "title": "'미나 시누이' 박수지, 8개월 만에 근황…요요 세게 왔나? 프로필엔 \"172...",
+     "link": "https://news.nate.com/view/20261212n01934",
+     "media": "마이데일리"
+    }
+   ],
+   "first": "10:08",
+   "last": "10:08",
+   "best": 16,
+   "hours": [
+    "10:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 20,
+    "nate_int": 16
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c67",
+   "title": "\"재닛 잭슨 가슴 노출, 실수 아니었다\"…팀버레이크, 22년 만의 폭탄 고백[...",
+   "titles": [
+    "\"재닛 잭슨 가슴 노출, 실수 아니었다\"…팀버레이크, 22년 만의 폭탄 고백[..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261212n02784"
+   ],
+   "articles": [
+    {
+     "title": "\"재닛 잭슨 가슴 노출, 실수 아니었다\"…팀버레이크, 22년 만의 폭탄 고백[...",
+     "link": "https://news.nate.com/view/20261212n02784",
+     "media": "마이데일리"
+    }
+   ],
+   "first": "10:08",
+   "last": "10:08",
+   "best": 39,
+   "hours": [
+    "10:08"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 39
    },
    "count": 1,
    "inrank": true
@@ -2621,9 +2786,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "10:08",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-12T09:08:40.381574+09:00",
+ "updated": "2026-12-12T10:08:34.822676+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

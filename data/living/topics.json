@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-12T16:08:37.574351+09:00",
+ "updated": "2026-12-12T16:37:31.981990+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 218,
+   "count": 217,
    "angles": [
     "주의",
     "방법",
@@ -46,7 +46,7 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 45,
+   "count": 43,
    "angles": [
     "추천",
     "주의",
@@ -165,7 +165,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 10,
+   "count": 9,
    "angles": [
     "절약"
    ],
@@ -199,44 +199,6 @@
      "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723997",
      "t": "2026-12-10T18:02:00+09:00",
      "by": "newsfreezone.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "동파",
-   "kind": "계절 살림",
-   "count": 9,
-   "angles": [],
-   "items": [
-    {
-     "title": "안전한 겨울 위한 '한파 종합대책'… 동파 막고 취약계층 살핀다",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888632&plink=ORI&cooper=NAVER",
-     "t": "2026-12-11T12:34:00+09:00",
-     "by": "sbs.co.kr"
-    },
-    {
-     "title": "서울시·시설공단 겨울철 종합대책 가동…제설· 동파 대응 강화",
-     "link": "https://www.news1.kr/local/seoul/6383213",
-     "t": "2026-12-11T06:00:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "[독자기고] 한파와 수도 동파 , 사전점검으로 격파",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851145",
-     "t": "2026-12-10T19:24:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "부산시설공단, 도로 결빙·시설물 동파 등 겨울철 재난 선제 대응",
-     "link": "https://www.pressian.com/pages/articles/2026120916303040947?utm_source=naver&utm_medium=search",
-     "t": "2026-12-10T15:36:00+09:00",
-     "by": "pressian.com"
-    },
-    {
-     "title": "한파와 수도 동파 , 사전점검으로 격파!",
-     "link": "https://www.newsjeju.net/news/articleView.html?idxno=429658",
-     "t": "2026-12-10T13:28:00+09:00",
-     "by": "newsjeju.net"
     }
    ]
   },
@@ -279,9 +241,47 @@
    ]
   },
   {
-   "name": "보일러",
+   "name": "동파",
    "kind": "계절 살림",
    "count": 7,
+   "angles": [],
+   "items": [
+    {
+     "title": "안전한 겨울 위한 '한파 종합대책'… 동파 막고 취약계층 살핀다",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888632&plink=ORI&cooper=NAVER",
+     "t": "2026-12-11T12:34:00+09:00",
+     "by": "sbs.co.kr"
+    },
+    {
+     "title": "서울시·시설공단 겨울철 종합대책 가동…제설· 동파 대응 강화",
+     "link": "https://www.news1.kr/local/seoul/6383213",
+     "t": "2026-12-11T06:00:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "[독자기고] 한파와 수도 동파 , 사전점검으로 격파",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851145",
+     "t": "2026-12-10T19:24:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "부산시설공단, 도로 결빙·시설물 동파 등 겨울철 재난 선제 대응",
+     "link": "https://www.pressian.com/pages/articles/2026120916303040947?utm_source=naver&utm_medium=search",
+     "t": "2026-12-10T15:36:00+09:00",
+     "by": "pressian.com"
+    },
+    {
+     "title": "한파와 수도 동파 , 사전점검으로 격파!",
+     "link": "https://www.newsjeju.net/news/articleView.html?idxno=429658",
+     "t": "2026-12-10T13:28:00+09:00",
+     "by": "newsjeju.net"
+    }
+   ]
+  },
+  {
+   "name": "보일러",
+   "kind": "계절 살림",
+   "count": 6,
    "angles": [],
    "items": [
     {

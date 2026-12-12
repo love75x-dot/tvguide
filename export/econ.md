@@ -1,26 +1,26 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-12 16:08 (한국 시간)
+갱신: 2026-12-12 16:37 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 36곳)
+1. **도로·교통·철도 호재** (언론사 35곳)
    - 유경현 경기도의원 “재개발·신도시 교통대책, 구도심까지 연결해야” https://www.betanews.net/article/view/beta202612120004
    - 남양주 GTX-D·E·F부터 6호선 연장까지…다산 주민들과 광역 교통망 논의 https://www.betanews.net/article/view/beta202612120009
    - 이천시 "인프라·교통 다 갖췄다"…준비된 말산업 도시, 경마공원 총력... https://view.asiae.co.kr/article/2026121214115100072
-2. **부동산 호재** (언론사 19곳)
+2. **부동산 호재** (언론사 21곳)
+   - 현대건설, 3조원대 잠실 장미아파트 재건축 에 출사표…한강변 랜드마크... https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065597501023752
+   - 대우건설, 찬성률 약 92%로 목동8단지 재건축 수주 http://www.finomy.com/news/articleView.html?idxno=269757
    - HUG, 신탁사 정비사업 참여 문턱 낮춰 http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926404
-   - 대우건설, 목동에 첫 '써밋' 깃발…목동8단지 재건축 수주[기승집땅] https://news.mtn.co.kr/article/2026121215554882951
-   - “아파트만 늘어나는 도시 안 돼”… 평택 고덕국제 신도시 주민들 거리... https://www.kyeonggi.com/article/20261212580111
 3. **정책브리핑** (언론사 4곳)
    - 스마트 해양치안 시대 연다...해경청, 인공지능 전환(AX) 성과공유회 개최 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793458&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-12&endDate=2026-12-12&srchWord=&period=
    - 해양경찰청-한국선급 맞손... 현장업무 중심 협력 분야 확대 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793456&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-12&endDate=2026-12-12&srchWord=&period=
    - 해경청, 현장 밀착형 예방활동으로해양 마약범죄 선제 차단 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793455&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-12&endDate=2026-12-12&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 26곳)
+4. **월급·생활 속 경제** (언론사 27곳)
+   - 태안군, 참전유공자 명예 수당 월 50만원으로 인상 https://www.newsfreezone.co.kr/news/articleView.html?idxno=724183
    - “6개월치 월급 날렸다면 병원 가라”…정신과 의사의 경고 https://www.mk.co.kr/article/12232642
    - "1월에 하면 늦습니다"···13월의 월급 키우는 12월의 절세 작전 [머니... https://www.fnnews.com/news/202612110825210988
-   - 정신과 의사 “6개월 치 월급 잃었다면 병원 가야”…주가 1% 떨어지면 ... https://www.sedaily.com/article/20125906?ref=naver
 5. **반도체** (언론사 24곳)
+   - 반도체株 반토막, 1998년 숨 고르기일까 2000년 붕괴일까[주末머니] https://view.asiae.co.kr/article/2026121015141052634
    - 현대건설, ‘힐스테이트 고덕엘리스트’ 이달 분양…반도체 배후 주거지 https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065596601629248
    - 美 야간거래 첫주 53조원…반도체 레버리지 ETF 몰려 http://www.segyebiz.com/newsView/20261212504650?OutUrl=naver
-   - 美 야간거래 첫주 53조 달성…반도체·레버리지 ETF ‘뭉칫돈’ https://www.dailian.co.kr/news/view/1726584/?sc=Naver
 6. **트럼프** (언론사 20곳)
    - 트럼프, " 금리 내려라" 메일 보냈지만…미 연준 이사 "읽자마자 지웠다... http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5236018
    - 트럼프, 사이버보안 강화 서명..."연방정부 민간 부처 전반 점검" 지시 https://zdnet.co.kr/view/?no=20261212155554
@@ -37,10 +37,10 @@
    - 13차 석유 최고가격 리터당 60원 인하… 수출 허용한도도 확대 https://www.mtnews.net/news/articleView.html?idxno=26816
    - 유류세 인하 내년 1월까지…휘발유 122원·경유 145원 혜택, 주유비 아끼... https://www.cbci.co.kr/news/articleView.html?idxno=635738
    - 석유 최고가격 반년만에 인하…2주후 추가 조정 검토 https://www.m-i.kr/news/articleView.html?idxno=2030226
-10. **급락** (언론사 13곳)
-   - [경제·증시] 코스피 5.36% 급락…AI 투자 불안에 사이드카 발동 http://coinreaders.com/278209
-   - 美 AI 신용위기 우려에 코스피 5.36% 급락…매도 사이드카 발동 https://www.sedaily.com/article/20125889?ref=naver
-   - [김대호 진단] 국제유가 돌연 급락...왜? https://www.g-enews.com/view.php?ud=202612120937475396906806b77b_1
+10. **1위** (언론사 13곳)
+   - 구글 올해의 검색어 1위 '제미나이'…챗GPT·클로드도 상위권 https://www.jnilbo.com/news/articleView.html?idxno=90000092645
+   - 12월 보이그룹 브랜드평판, 방탄소년단 1위…에이티즈·빅뱅 2·3위 https://www.gpkorea.com/news/articleView.html?idxno=149570
+   - BTS 7736억 빌보드 연말 투어 1위…음반서 공연으로 재편된 K팝 수익 방... https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065583398031957
 
 ## 신청 마감 임박
 - 한국저작권보호원, 해외 저작권 바우처 32건 지원…권리구제 성과 확대 (마감 2027-02-01) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612100058&t=NN
@@ -49,6 +49,23 @@
 - 성주군, 82억원 풀어 민생경제 지원 (마감 2027-02-05) https://www.joongdo.co.kr/web/view.php?key=20261210010003808
 
 ## 최근 24시간 소식
+- 출근길 계단서 넘어져 발목 골절됐는데 회사가 "산재 안 된다"면? (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780040
+- 반도체株 반토막, 1998년 숨 고르기일까 2000년 붕괴일까[주末머니] (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121015141052634
+- 구글 올해의 검색어 1위 '제미나이'…챗GPT·클로드도 상위권 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000092645
+- 비트코인 '공포의 늪'에 빠졌다…연준 긴축에 양자컴퓨터 위협까지, 바... (coinreaders.com) http://coinreaders.com/278236
+- 국민연금 공단, 몽골 국가사회보험청과 ' 국민연금 공적자료 직접 교류 협... (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=731700
+- 먹거리 건넸더니 위기가구 드러났다...제주 '그냥드림' 1년, 숨은 위기가... (jibs.co.kr) https://www.jibs.co.kr/news/articles/articlesDetail/68571?feed=na
+- 언론이 담은 민주당 분위기, "탄핵 인용될 리 없어, 기각되면 지도부 책... (mediatoday.co.kr) https://www.mediatoday.co.kr/news/articleView.html?idxno=339095
+- “금융 보안 규제 범위 확대하고 제삼자 리스크 통제 강화해야” (biz.chosun.com) https://biz.chosun.com/stock/finance/2026/12/12/MVQDHEVBXVGNZHTYCXH4UHNEEY/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- 이강미 아산시의원, '빈집철거 보조사업' 및 '공장·창고 화재안전 실태... (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=733748
+- 병원 퇴원 후 돌봄 공백 줄인다…순천시, 14일부터 통합돌봄 사전 접수 (newswhoplus.com) https://www.newswhoplus.com/news/articleView.html?idxno=76860
+- 자동차는 위층, 열차는 아래층…세토대교의 2층 구조 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=420841
+- 웅진씽크빅, 외부 공격으로 개인정보 유출… 스마트올 등 6개 서비스 영... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158165
+- [여론조사] 李 지지율 35% 최저…'조희대‧한준호 이슈'가 발목 잡았나 (monthly.chosun.com) https://monthly.chosun.com/news/articleView.html?idxno=72246
+- 충남도의회, 행안부 지방의회 경진대회 2개 분야 수상 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779686
+- 전부 무료입니다…빠르게 아는 연말 크리스마스 명소 '4곳' (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182676
+- 하나는 규제 특례를 받았고 하나는 의무화를 기다렸다…기후테크 스타... (platum.kr) https://platum.kr/archives/300960
+- 대우건설, 찬성률 약 92%로 목동8단지 재건축 수주 (finomy.com) http://www.finomy.com/news/articleView.html?idxno=269757
 - 부여 홍산 보부상 시간여행길, 국토부 지역개발 우수사례 선정 (chungnamilbo.co.kr) http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926393
 - 보석은 영원하고 엔저는 잠깐, 지금 일본에서 살 주얼리·시계 7 (gqkorea.co.kr) https://www.gqkorea.co.kr/2026/12/12/%eb%b3%b4%ec%84%9d%ec%9d%80-%ec%98%81%ec%9b%90%ed%95%98%ea%b3%a0-%ec%97%94%ec%a0%80%eb%8a%94-%ec%9e%a0%ea%b9%90-%ec%a7%80%ea%b8%88-%ec%9d%bc%eb%b3%b8%ec%97%90%ec%84%9c-%ec%82%b4-%ec%a3%bc%ec%96%bc/?utm_source=naver&utm_medium=partnership
 - 현대건설, ‘힐스테이트 고덕엘리스트’ 이달 분양…반도체 배후 주거지 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065596601629248
@@ -62,20 +79,3 @@
 - 중국차 39개 브랜드 스페인 진출…내년 전체 브랜드 100개 돌파 전망 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121215460579702bd56fbc3c_1
 - 대학가 ‘조희대 탄핵’ 시국선언 확산… 긴장한 민주 “목소리 새기되... (chosun.com) https://www.chosun.com/politics/politics_general/2026/12/12/XRVO6QQRPBA2RCH4A4QSKI4DFI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 국민의힘 평택갑 당협, 정부·여당 규탄 행동대회… “삼권분립 훼손 중... (kyeonggi.com) https://www.kyeonggi.com/article/20261212580114
-- 비효율 점포 정리하고, 가격은 초저가로…유통가 안간힘[얼어붙은 유통... (newsis.com) https://www.newsis.com/view/NISX20261211_0003906182
-- [더영상] ①이삭 2000만뷰 ②토르 한국 좋아하네 ③원이의 눈물 (mt.co.kr) https://www.mt.co.kr/society/2026/12/12/2026121115132498004
-- 트럼프, 사이버보안 강화 서명..."연방정부 민간 부처 전반 점검" 지시 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261212155554
-- 서울 21개 구 전셋값 전고점 돌파… 매매 시장 얼어도 전세 는 상승 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=513565
-- “아파트만 늘어나는 도시 안 돼”… 평택 고덕국제신도시 주민들 거리... (kyeonggi.com) https://www.kyeonggi.com/article/20261212580111
-- 日소비세 감세법안 상원 특위서 부결…여당, 본회의 가결 추진 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000352380?division=NAVER
-- ‘1만피’는커녕 ‘7천피’도 장담 못 한다?…글로벌 IB들 전망 줄하향 (kyeonggi.com) https://www.kyeonggi.com/article/20261212580099
-- 앵커시설 확보한 내곡2지구… ‘K-글로벌 에듀시티’로 2027년 착공 시동 (viva100.com) https://www.viva100.com/article/20261212500168
-- 캐디도 퇴직금 받을까…골프장 셈법 바꾸는 ‘근로자 추정제’[나유정... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10967438?ref=naver
-- 전남광주시, 20조 통합 지원금 투자사업 발굴 속도 (gjdream.com) http://www.gjdream.com/news/articleView.html?idxno=675099
-- 13차 석유 최고가격 리터당 60원 인하… 수출 허용한도도 확대 (mtnews.net) https://www.mtnews.net/news/articleView.html?idxno=26816
-- “새해 국민연금 또 오른다”…2033년 13%까지 단계적 인상 [자막뉴스] (ichannela.com) https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564212
-- [서학개미 레이더] 브로드컴 주가 8.7% 반등… 코스피 는 외인 2.7조에 털... (coinreaders.com) http://coinreaders.com/278230
-- [경남 주간 스케치] 한눈에 보는 경남 소식 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=570691
-- 흔들리는 가상자산, 비트코인 하락 배경 5대 요인 분석 (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42214
-- 與, 요양병원 간병비 건보 적용 환영...“간병인 처우 개선 병행해야” (m-economynews.com) https://www.m-economynews.com/news/article.html?no=74334
-- 美 야간거래 첫주 53조원…반도체 레버리지 ETF 몰려 (segyebiz.com) http://www.segyebiz.com/newsView/20261212504650?OutUrl=naver

@@ -1,7 +1,7 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-12 16:08 (한국 시간)
+갱신: 2026-12-12 16:37 (한국 시간)
 ## 지금 자동차 이슈
-1. **현대차그룹** (언론사 61곳)
+1. **현대차그룹** (언론사 60곳)
    - 현대차그룹, 미래차 전환 정조준…8.5조 '상생 드라이브' http://www.hansbiz.co.kr/news/articleView.html?idxno=893330
    - 현대차그룹, 2030년까지 8.5조원 투입… 협력사 미래차 전환 지원 https://it.chosun.com/news/articleView.html?idxno=3000000003226
    - 현대차그룹, 협력사 미래차·로봇 전환에 8.5조원 규모 상생협력…중기... https://www.venturesquare.net/1136629/
@@ -31,7 +31,7 @@
 - **G90** 기사 15건 · 출시
 - **싼타페** 기사 13건
 - **넥쏘** 기사 10건 · 판매 1위
-- **스타리아** 기사 4건 · 출시
+- **스타리아** 기사 3건 · 출시
 - **PV5** 기사 3건
 - **토레스** 기사 3건
 - **액티언** 기사 3건
@@ -54,32 +54,33 @@
    - 폭우 속 배수구 뚫은 배달 라이더..."주인공 찾습니다" [앵커리포트] https://www.ytn.co.kr/_ln/0103_202612111827229562
 
 ## 지금 IT 이슈
-1. **유출** (언론사 34곳)
-   - 공동현관 비밀번호까지…유통업계 개인정보 유출 비상 https://www.mediapen.com/news/view/1144374
-   - 풀무원도 고객 개인정보 유출 …공동현관 비밀번호까지 https://www.kyeonggi.com/article/20261212580109
-   - 풀무원 고객정보 유출…주거 보안 까지 파고든다 https://www.newsworks.co.kr/news/articleView.html?idxno=906487
-2. **해킹** (언론사 31곳)
+1. **유출** (언론사 37곳)
+   - 풀무원 고객 정보 유출 …"공동현관 비번 변경해야" http://www.yonhapnewstv.co.kr/news/MYH20261212163431ZIa
+   - 풀무원 57만명 개인정보 유출 …집 주소에 '공동 현관 비밀번호'까지 털... https://www.gukjenews.com/news/articleView.html?idxno=3780036
+   - 웅진씽크빅, 외부 공격으로 개인정보 유출… 스마트올 등 6개 서비스 영... https://www.ibabynews.com/news/articleView.html?idxno=158165
+2. **해킹** (언론사 32곳)
+   - 암호화폐 거래소 믿고 돈 맡겨도 되나…올해 해킹 피해 88억 달러, 바이... http://coinreaders.com/278237
+   - 풀무원 온라인몰, 해킹 으로 57만명 개인정보 유출 http://www.breaknews.com/1259405
    - NHN테코러스 해킹 피해에…일본 고객사 게임 '우마무스메' 앱마켓 매출... https://www.newspost.kr/news/articleView.html?idxno=228401
-   - 풀무원, 해킹 에 온라인몰 개인정보 유출 …아이디·주소·공동현관 비번... https://www.pointe.co.kr/news/articleView.html?idxno=89236
-   - 트럼프, AI 해킹 위협에 美 연방기관 보안 강화 지시 https://www.newsis.com/view/NISX20261212_0003906374
-3. **정보** (언론사 26곳)
+3. **정보** (언론사 27곳)
+   - 풀무원 고객 정보 유출 …"공동현관 비번 변경해야" http://www.yonhapnewstv.co.kr/news/MYH20261212163431ZIa
+   - 공동현관 비번까지 '줄줄'…유통업계 고객 정보 비상 http://www.4th.kr/news/articleView.html?idxno=2124046
    - 한국장학재단, 공공기관 디지털 협력 협의회 정보 보안 소위 우수상 수상 https://www.pointdaily.co.kr/news/articleView.html?idxno=329731
-   - 기아샵 고객 90만명 차량 정보 유출 ... NHN클라우드 해킹 여파 https://www.boannews.com/news/articleView.html?idxno=147960
-   - [단독]나이스 정보 통신 정보 유출 …대형 PG사 또 해킹 https://www.etnews.com/20261212000034
 4. **보안** (언론사 20곳)
+   - “금융 보안 규제 범위 확대하고 제삼자 리스크 통제 강화해야” https://biz.chosun.com/stock/finance/2026/12/12/MVQDHEVBXVGNZHTYCXH4UHNEEY/?utm_source=naver&utm_medium=original&utm_campaign=biz
    - AI에 들킨 암호체계…양자시대 금융 보안 비상 http://www.4th.kr/news/articleView.html?idxno=2124045
    - 풀무원 고객정보 유출…주거 보안 까지 파고든다 https://www.newsworks.co.kr/news/articleView.html?idxno=906487
-   - 한국장학재단, 공공기관 디지털 협력 협의회 정보 보안 소위 우수상 수상 https://www.pointdaily.co.kr/news/articleView.html?idxno=329731
 5. **게임** (언론사 20곳)
+   - GTA6, 2026 TGA '올해의 게임 ' 등 8관왕 휩쓸었다 https://www.kado.net/news/articleView.html?idxno=2090885
    - NHN테코러스 해킹 피해에…일본 고객사 게임 '우마무스메' 앱마켓 매출... https://www.newspost.kr/news/articleView.html?idxno=228401
    - 좀비 생존부터 오픈월드 슈팅까지…TGA 수놓은 K 게임 [오늘의 게임 업데... https://www.sedaily.com/article/20125893?ref=naver
-   - PS5 86만원 시대, 소니·MS 클라우드 게임으로 눈 돌려 https://www.sentv.co.kr/article/view/sentv202612120019
 6. **장녀 이원주** (언론사 10곳)
    - 이재용 삼성전자 회장 장녀 이원주, 구글서 사회 첫발 https://www.financialpost.co.kr/news/articleView.html?idxno=306503
    - 이재용 장녀 이원주, 삼성 아닌 구글 입사…오빠 이지호는 UAE 파병 자원 https://www.busan.com/view/busan/view.php?code=2026121215323571188
    - 이재용 장녀 이원주, 삼성 아닌 구글 입사…데이터 과학자로 첫발 https://www.thepowernews.co.kr/view.php?ud=202612121445297476de3f0aa1be_7
 
 ## 최근 자동차·오토바이 소식
+- [CEO 위클리] 기업 규제 손질부터 한진칼 지분 경쟁까지…재계 수장들의... (seoultimes.news) https://www.seoultimes.news/news/article.html?no=2000103426
 - 전기차 배터리 이상 감지부터 초기 진압까지···교통안전공단 실제 차... (dgmbc.com) https://dgmbc.com/NewsArticle/878354
 - 중국차 39개 브랜드 스페인 진출…내년 전체 브랜드 100개 돌파 전망 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121215460579702bd56fbc3c_1
 - 타이어 원료 도로에 '와르르'...수원에서 음주운전도 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612121602466205
@@ -99,26 +100,25 @@
 - 수원 인계동 음주운전...'약수역 돌진' 급발진 주장 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612121356553129
 - 시진핑 13일 마이애미 방문, 트럼프는 “휴전 연장” 장담했지만 중국은... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182656
 - 챗GPT 클로드 제미나이 그록 딥시크 AI전쟁… 올트먼 아모데이 머스크 ... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3086665
-- [Biz&Law] 한서실업 멕시코 법인, 노동권 침해 의혹… 美 관세 정산 중단 (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=733325
 
 ## 최근 IT 소식
+- “채팅방 이전”…텔레그램 피싱 확산에 경찰·행안부 ‘클릭 주의보’ (mk.co.kr) https://www.mk.co.kr/article/12232676
+- 풀무원 고객 정보 유출 …"공동현관 비번 변경해야" (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261212163431ZIa
+- 암호화폐 거래소 믿고 돈 맡겨도 되나…올해 해킹 피해 88억 달러, 바이... (coinreaders.com) http://coinreaders.com/278237
+- GTA6, 2026 TGA '올해의 게임 ' 등 8관왕 휩쓸었다 (kado.net) https://www.kado.net/news/articleView.html?idxno=2090885
+- “금융 보안 규제 범위 확대하고 제삼자 리스크 통제 강화해야” (biz.chosun.com) https://biz.chosun.com/stock/finance/2026/12/12/MVQDHEVBXVGNZHTYCXH4UHNEEY/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- 풀무원 57만명 개인정보 유출 …집 주소에 '공동 현관 비밀번호'까지 털... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780036
+- [현장] 홍대에 뜬 '실버니아'! 출시 D-2 '실버 팰리스' 팝업 열기 '후끈... (khgames.co.kr) https://www.khgames.co.kr/news/articleView.html?idxno=311340
+- 공동현관 비번까지 '줄줄'…유통업계 고객 정보 비상 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124046
+- 빌게이츠 “공격” 경고 후 LG 공장 15곳 멈췄다…‘87시간 셧다운’의... (seoul.co.kr) https://www.seoul.co.kr/news/international/2026/12/12/20261212500020?wlog_tag3=naver
+- "채팅방 이전합니다" 텔레그램 피싱 확산…경찰·행안부 주의보 (mt.co.kr) https://www.mt.co.kr/society/2026/12/12/2026121216041057044
+- 웅진씽크빅, 외부 공격으로 개인정보 유출… 스마트올 등 6개 서비스 영... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158165
+- 화제작 '쁘띠 플래닛' ... 별바다 속 새 일상 그대로~ (tgdaily.co.kr) https://www.tgdaily.co.kr/news/articleView.html?idxno=408533
+- 공동현관 비밀번호까지 유출 … 풀무원, 고객 57만명 개인정보 털렸다 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/12/2026121250059.html
+- 풀무원 온라인몰, 해킹 으로 57만명 개인정보 유출 (breaknews.com) http://www.breaknews.com/1259405
 - [ 보안 ·암호] 암호 석학 42명 ‘방어용 암호 연구까지 막지 말라’ (coinreaders.com) http://coinreaders.com/278234
 - AI에 들킨 암호체계…양자시대 금융 보안 비상 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124045
 - ‘빈딕투스: 디파잉 페이트’, TGA서 신규 트레일러 공개…내년 1월 OBT ... (kukinews.com) https://www.kukinews.com/article/view/kuk202612120017?mtm_campaign=naver
 - AI 반도체 기업 우후죽순…5년 뒤 줄도산 경고 나왔다 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612120023&t=NN
 - 이재용 삼성전자 회장 장녀 이원주, 구글서 사회 첫발 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=306503
 - GPT-6.2 실패 인정한 오픈 AI , 이번엔 범용 AI 승부수 (fortunekorea.co.kr) https://www.fortunekorea.co.kr/news/articleView.html?idxno=55092
-- 트럼프, 사이버보안 강화 서명..."연방정부 민간 부처 전반 점검" 지시 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261212155554
-- 공동현관 비밀번호까지…유통업계 개인정보 유출 비상 (mediapen.com) https://www.mediapen.com/news/view/1144374
-- 풀무원도 고객 개인정보 유출 …공동현관 비밀번호까지 (kyeonggi.com) https://www.kyeonggi.com/article/20261212580109
-- 풀무원 고객정보 유출…주거 보안 까지 파고든다 (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=906487
-- ‘1만피’는커녕 ‘7천피’도 장담 못 한다?…글로벌 IB들 전망 줄하향 (kyeonggi.com) https://www.kyeonggi.com/article/20261212580099
-- “TSMC와 격차 5년으로 벌어져” 中 반도체 원로의 평가 눈길 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10967525?ref=naver
-- 네이버, AI 에이전트 '버드' 연내 출시 …'피클·뮤즈'와 맞대결 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=889051
-- 월드투어는 팬 데이터로 짜고 음악방송은 직접 운영한다…엔터테크 스... (platum.kr) https://platum.kr/archives/300954
-- 풀무원, 고객 개인정보 유출 ... '공동현관 비밀번호'도 (boannews.com) https://www.boannews.com/news/articleView.html?idxno=147962
-- 흔들리는 가상자산, 비트코인 하락 배경 5대 요인 분석 (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42214
-- 中 반도체 업계 원로 "5년 뒤 AI칩 스타트업 두세곳만 생존할 것" (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000352379?division=NAVER
-- 이재용 장녀 이원주, 삼성 아닌 구글 입사…오빠 이지호는 UAE 파병 자원 (busan.com) https://www.busan.com/view/busan/view.php?code=2026121215323571188
-- 엔비디아 불확실성에 기술주 위험 축소… AI 투자 재원도 압박 (tokenpost.kr) https://www.tokenpost.kr/news/cryptocurrency/453879
-- 스마일게이트, AAA 신작 '크로스파이어' 신규 트레일러 공개…정체불명... (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-12/202612120100073430005679

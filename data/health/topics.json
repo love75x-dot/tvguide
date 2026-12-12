@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:08:37.574351+09:00",
+ "updated": "2026-12-12T16:37:31.981990+09:00",
  "topics": [
   {
    "name": "독감",
@@ -46,7 +46,7 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 25,
+   "count": 24,
    "angles": [
     "먹는 법",
     "에 좋은",
@@ -88,12 +88,18 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 14,
+   "count": 15,
    "angles": [
     "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "셀레늄 함유 단백질, 대식세포가 죽은 세포 치워 장 염증 가라앉히도록...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631210",
+     "t": "2026-12-12T16:32:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "신경세포 조절 단백질 KCC2, 루게릭병 조기 진단 및 치료 표적으로 주목",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631197",
@@ -117,19 +123,13 @@
      "link": "https://kormedi.com/?p=2921810",
      "t": "2026-12-11T17:02:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "남양유업 테이크핏, 액상 단백질 시장 3년 연속 1위…고객 감사 행사",
-     "link": "https://www.newsis.com/view/NISX20261211_0003904816",
-     "t": "2026-12-11T09:16:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 13,
+   "count": 14,
    "angles": [
     "부작용",
     "먹는 법",
@@ -137,6 +137,12 @@
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "치매 위험 요인 1위는 '청력 저하'…이어폰 즐겨 쓴다면 주의해야",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906411",
+     "t": "2026-12-12T16:31:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "“하루 2분만 계단 올라라!”…치매 위험 30% 낮아, 5분이면 50% 감소",
      "link": "https://kormedi.com/?p=2922239",
@@ -160,19 +166,13 @@
      "link": "https://weekly.chosun.com/news/articleView.html?idxno=60674",
      "t": "2026-12-11T23:16:00+09:00",
      "by": "weekly.chosun.com"
-    },
-    {
-     "title": "“치매 위험 83%까지 낮췄다”…‘비만 주사’ 맞았다가 뜻밖의 효과 [헬...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/10/20261210500204?wlog_tag3=naver",
-     "t": "2026-12-11T23:02:00+09:00",
-     "by": "seoul.co.kr"
     }
    ]
   },
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 13,
+   "count": 12,
    "angles": [
     "에 좋은",
     "부작용"
@@ -254,48 +254,6 @@
    ]
   },
   {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [
-    "부작용",
-    "효능",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "“뜻밖의 콜레스테롤 개선 효과”… 운동 후 ‘사우나’ 하면 좋아",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102396.html",
-     "t": "2026-12-11T20:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "[고지혈증의 경고 4] 콜레스테롤 높으면 심장이 위험하다",
-     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215292",
-     "t": "2026-12-11T15:16:00+09:00",
-     "by": "100ssd.co.kr"
-    },
-    {
-     "title": "겨울에 달라지는 콜레스테롤… 심혈관 질환자, 관리에 더 신경써야",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101289.html",
-     "t": "2026-12-11T13:13:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "중년기에 체중 5% 넘게 줄여 유지한 과체중 성인, 62세 혈압·콜레스테롤...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630566",
-     "t": "2026-12-10T18:18:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "콜레스테롤 관리에 특히 좋다… 밥에 꼭 넣어야 하는 '이 곡물'",
-     "link": "https://www.wikitree.co.kr/articles/1182105",
-     "t": "2026-12-10T15:20:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
    "name": "감기",
    "kind": "질환·증상",
    "count": 8,
@@ -372,6 +330,48 @@
      "link": "http://www.breaknews.com/1258933",
      "t": "2026-12-11T08:42:00+09:00",
      "by": "breaknews.com"
+    }
+   ]
+  },
+  {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "부작용",
+    "효능",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "“뜻밖의 콜레스테롤 개선 효과”… 운동 후 ‘사우나’ 하면 좋아",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102396.html",
+     "t": "2026-12-11T20:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "[고지혈증의 경고 4] 콜레스테롤 높으면 심장이 위험하다",
+     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215292",
+     "t": "2026-12-11T15:16:00+09:00",
+     "by": "100ssd.co.kr"
+    },
+    {
+     "title": "겨울에 달라지는 콜레스테롤… 심혈관 질환자, 관리에 더 신경써야",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101289.html",
+     "t": "2026-12-11T13:13:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "중년기에 체중 5% 넘게 줄여 유지한 과체중 성인, 62세 혈압·콜레스테롤...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630566",
+     "t": "2026-12-10T18:18:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "콜레스테롤 관리에 특히 좋다… 밥에 꼭 넣어야 하는 '이 곡물'",
+     "link": "https://www.wikitree.co.kr/articles/1182105",
+     "t": "2026-12-10T15:20:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -457,6 +457,44 @@
    ]
   },
   {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "셀레늄 함유 단백질, 대식세포가 죽은 세포 치워 장 염증 가라앉히도록...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631210",
+     "t": "2026-12-12T16:32:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "만성 염증, 우울증과 심혈관 질환 동반 발생의 공통 요인 가능성",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631163",
+     "t": "2026-12-12T11:24:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "임신·수유기 먹은 지방 종류 따라 새끼 생쥐의 장내 미생물·뇌 염증 지...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630954",
+     "t": "2026-12-11T12:40:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "같은 식이섬유 보충제에도 혈압·염증 반응 달라…장내 세균이 예측 단...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630941",
+     "t": "2026-12-11T11:34:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "고 혈압 환자, 싱겁게 먹어야 할 이유 하나 더⋯골수에 남은 ‘염증의 기...",
+     "link": "https://kormedi.com/?p=2922522",
+     "t": "2026-12-10T13:24:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "우울증",
    "kind": "질환·증상",
    "count": 5,
@@ -535,38 +573,6 @@
      "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198308",
      "t": "2026-12-10T16:10:00+09:00",
      "by": "weekly.hankooki.com"
-    }
-   ]
-  },
-  {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "만성 염증, 우울증과 심혈관 질환 동반 발생의 공통 요인 가능성",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631163",
-     "t": "2026-12-12T11:24:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "임신·수유기 먹은 지방 종류 따라 새끼 생쥐의 장내 미생물·뇌 염증 지...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630954",
-     "t": "2026-12-11T12:40:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "같은 식이섬유 보충제에도 혈압·염증 반응 달라…장내 세균이 예측 단...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630941",
-     "t": "2026-12-11T11:34:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "고 혈압 환자, 싱겁게 먹어야 할 이유 하나 더⋯골수에 남은 ‘염증의 기...",
-     "link": "https://kormedi.com/?p=2922522",
-     "t": "2026-12-10T13:24:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },

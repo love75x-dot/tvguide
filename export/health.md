@@ -1,23 +1,27 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-12 16:08 (한국 시간)
+갱신: 2026-12-12 16:37 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 59건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
-- **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
-- **단백질** (영양제, 기사 14건) · 많이 다룬 방향: 먹는 법, 에 좋은
-- **치매** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
-- **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은, 부작용
+- **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
+- **단백질** (영양제, 기사 15건) · 많이 다룬 방향: 먹는 법, 에 좋은
+- **치매** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
+- **혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 에 좋은, 부작용
 - **커피** (식품·제철, 기사 9건) · 많이 다룬 방향: 효능, 에 좋은, 부작용, 먹는 법
-- **콜레스테롤** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
 - **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 에 좋은
+- **콜레스테롤** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **고혈압** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 - **당뇨** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
+- **염증** (질환·증상, 기사 5건)
 - **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법
 - **우유** (식품·제철, 기사 5건) · 많이 다룬 방향: 먹는 법, 효능
-- **염증** (질환·증상, 기사 4건)
 - **걷기** (운동·생활, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- 셀레늄 함유 단백질, 대식세포가 죽은 세포 치워 장 염증 가라앉히도록... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631210
+- 치매 위험 요인 1위는 '청력 저하'…이어폰 즐겨 쓴다면 주의해야 (newsis.com) https://www.newsis.com/view/NISX20261212_0003906411
+- 울진군, 농기계 안전수칙·재해 예방 법 교육…현장 대응력 강화 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780010
+- 'GTA 6' 속 근육은 보이고 부작용은 보이지 않는다…스테로이드 묘사가... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631209
 - “하루 2분만 계단 올라라!”…치매 위험 30% 낮아, 5분이면 50% 감소 (kormedi.com) https://kormedi.com/?p=2922239
 - 안전벨트·우비 등 비유적 표현, 예방 접종에 대한 이해와 의사소통에 도... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631200
 - 문가영, 청바지에 니트만 입어도 남다른 핏…건강 스무디·저당 디저트... (newsis.com) https://www.newsis.com/view/NISX20261212_0003906351
@@ -44,7 +48,3 @@
 - 실명 예방 돕는 AI, 당뇨망막병증 검사 100만건 돌파…구글, 의료 AI 연구... (aitimes.kr) https://www.aitimes.kr/news/articleView.html?idxno=43197
 - 美 FDA, 릴리 먹는 GLP-1 치료제 '파운다요' 제2형 당뇨병에 승인 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631184
 - 낮에 심하게 조는 노인, '치매 위험' 높았다… 뇌 '이것' 손상과 관련 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71267
-- 새로운 혈액검사로 대장암 89% 검출…불필요한 대장내시경 검사 줄일 가... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631170
-- 만성 염증, 우울증과 심혈관 질환 동반 발생의 공통 요인 가능성 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631163
-- 48~72시간 단식, 뇌 신경세포 흥분성 증가 및 일시적 우울·불안 증상 유... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631162
-- 케토제닉 식단, 당뇨병성 신장질환 개선에도 신장결석 위험 높일 가능성 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631158

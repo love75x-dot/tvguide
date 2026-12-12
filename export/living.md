@@ -1,15 +1,15 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-12 14:10 (한국 시간)
+갱신: 2026-12-12 15:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 238건) · 많이 다룬 방향: 주의, 방법, 추천
-- **난방** (계절 살림, 기사 48건) · 많이 다룬 방향: 추천, 주의, 방법, 절약
+- **김장** (계절 살림, 기사 231건) · 많이 다룬 방향: 주의, 방법, 추천
+- **난방** (계절 살림, 기사 46건) · 많이 다룬 방향: 추천, 주의, 방법, 절약
 - **곰팡이** (청소·세탁, 기사 20건) · 많이 다룬 방향: 주의
 - **가습기** (계절 살림, 기사 13건)
-- **전기요금** (생활비·절약, 기사 12건) · 많이 다룬 방향: 절약
+- **전기요금** (생활비·절약, 기사 11건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 10건)
-- **보일러** (계절 살림, 기사 9건)
-- **조명** (인테리어·가구, 기사 9건)
-- **트리** (인테리어·가구, 기사 8건) · 많이 다룬 방향: 추천
+- **조명** (인테리어·가구, 기사 8건)
+- **보일러** (계절 살림, 기사 7건)
+- **트리** (인테리어·가구, 기사 6건) · 많이 다룬 방향: 추천
 - **관리비** (생활비·절약, 기사 5건)
 - **인테리어** (인테리어·가구, 기사 5건)
 - **수납** (정리·수납, 기사 4건)
@@ -33,6 +33,12 @@
 - 할인행사: 블프, 십일절, 코세페
 
 ## 최근 리빙 소식
+- 내수 침체에 효자 된 화병·쿠션…소품 강화하는 가구업계 (sedaily.com) https://www.sedaily.com/article/20125791?ref=naver
+- 김장 김치에 연탄·무료급식까지…동국대 WISE캠퍼스, 연말 나눔 봉사 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3779986
+- [동정] 권현준 우주청 차장, KAI 등과 "사랑의 김장 나눔" (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261212143415
+- 한컴그룹, 지역 취약계층에 김장 김치 나눔 (yna.co.kr) https://www.yna.co.kr/view/PYH20261212038100371?input=1196m
+- 영암소방서, 월출산 인근 화목보일러 가구 소화설비 설치…산불 예방 강... (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202612120836147238caa2b7671d_7
+- 포항 용흥동 새마을단체, 어려운 이웃 위해 김장 담가 (kbsm.net) https://www.kbsm.net/news/view.php?idx=545591
 - 청리움 김장 행사, 김치에 담은 온정 (yna.co.kr) https://www.yna.co.kr/view/PYH20261212038000371?input=1196m
 - 도드람 자회사, 전국 3개 권역 연탄 배달과 이천 김장 봉사로 온정 나눔 (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=105721
 - 우주항공청·사천시·KAI, '사랑의 김장 나눔' (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/12/2026121290033.html
@@ -47,9 +53,3 @@
 - 집 얼마나 넓길래…'이병헌♥' 이민정, 단독주택서 대형 트리 설치→"안... (tvreport.co.kr) https://www.tvreport.co.kr/star/article/1098109/
 - 광진구, 1인 가구 전월세 안심계약 도움서비스'와 '광진형 청년월세 지... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=324697
 - 세탁소 비닐, 씌워서 보관할까 벗겨서 보관할까?…알고 보니 [위키 꿀팁 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181749
-- 경매 낙찰 아파트, 체납관리비 폭탄 (consumuch.com) https://www.consumuch.com/news/articleView.html?idxno=79553
-- 욕실서 시작된 바이러스, 일상활동 통해 집 안 곳곳으로 퍼진다 (segye.com) https://www.segye.com/newsView/20261212503140?OutUrl=naver
-- 한국거래소, 부산 쪽방촌에 5000만원 지원… 난방 물품 마련 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=154871
-- 한돈 5.6톤으로 전국에 전한 '온정'… 김장 나눔 401곳 '동참' (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=245824
-- 'AI 해킹 대재앙'이 벌어진다면? … 대비 방법은? (bbc.com) https://www.bbc.com/korean/articles/cm20vyy4nyj4o?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D
-- 쿠팡이츠서비스, 쉼터·안전점검·방한용품 등 겨울철 배달파트너 안전... (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=330973

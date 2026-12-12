@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-12T14:10:49.801833+09:00",
+ "updated": "2026-12-12T15:08:36.698214+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 60,
+   "count": 61,
    "angles": [
     "부작용",
     "에 좋은",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "독감 입원 일주일 새 1,738명…65세 이상이 68.4%",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851369",
+     "t": "2026-12-12T14:56:00+09:00",
+     "by": "jemin.com"
+    },
     {
      "title": "독감 입원환자 7년 만에 최다…10명 중 7명은 65세 이상",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631124",
@@ -34,25 +40,25 @@
      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003128",
      "t": "2026-12-12T07:00:00+09:00",
      "by": "it.chosun.com"
-    },
-    {
-     "title": "독감 입원 7년 만에 최다…고령층 사망 늘어",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889574&plink=ORI&cooper=NAVER",
-     "t": "2026-12-12T06:36:00+09:00",
-     "by": "sbs.co.kr"
     }
    ]
   },
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 24,
+   "count": 25,
    "angles": [
     "먹는 법",
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "혈당 25mg/dL까지 떨어진 환자, 의료진 데이터 분석으로 위기 넘겨",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01994246645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-12T14:39:00+09:00",
+     "by": "edaily.co.kr"
+    },
     {
      "title": "“혈당, 체중 관리 위해 단백질 필요”... 많이 먹으면 오히려 당뇨병 ...",
      "link": "https://kormedi.com/?p=2923725",
@@ -76,55 +82,6 @@
      "link": "https://kormedi.com/?p=2923294",
      "t": "2026-12-12T00:02:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "혈당 낮추는 대신 인슐린 만드는 세포 보호⋯당뇨병 악화 늦출 가능성 ...",
-     "link": "https://kormedi.com/?p=2923340",
-     "t": "2026-12-11T17:49:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 15,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "효능",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "낮에 심하게 조는 노인, '치매 위험' 높았다… 뇌 '이것' 손상과 관련",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71267",
-     "t": "2026-12-12T12:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "3시간 내리 앉아 있으면 치매 위험… 틈틈이 스쿼트라도 해야",
-     "link": "https://www.chosun.com/culture-life/book/2026/12/12/TDBIWDLK2JCCFHKRJ6UB67RD3I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-12T00:42:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "요리에 서툰 사람이 직접 밥 해 먹었더니…치매 위험 67% 낮았다",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60674",
-     "t": "2026-12-11T23:16:00+09:00",
-     "by": "weekly.chosun.com"
-    },
-    {
-     "title": "“치매 위험 83%까지 낮췄다”…‘비만 주사’ 맞았다가 뜻밖의 효과 [헬...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/10/20261210500204?wlog_tag3=naver",
-     "t": "2026-12-11T23:02:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "'하루 4.5분'에 치매 위험 50% 뚝… 연구 로 밝혀진 비밀",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71314",
-     "t": "2026-12-11T14:14:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   },
@@ -170,6 +127,49 @@
    ]
   },
   {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 13,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "효능",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "낮에 심하게 조는 노인, '치매 위험' 높았다… 뇌 '이것' 손상과 관련",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71267",
+     "t": "2026-12-12T12:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "3시간 내리 앉아 있으면 치매 위험… 틈틈이 스쿼트라도 해야",
+     "link": "https://www.chosun.com/culture-life/book/2026/12/12/TDBIWDLK2JCCFHKRJ6UB67RD3I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-12T00:42:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "요리에 서툰 사람이 직접 밥 해 먹었더니…치매 위험 67% 낮았다",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60674",
+     "t": "2026-12-11T23:16:00+09:00",
+     "by": "weekly.chosun.com"
+    },
+    {
+     "title": "“치매 위험 83%까지 낮췄다”…‘비만 주사’ 맞았다가 뜻밖의 효과 [헬...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/10/20261210500204?wlog_tag3=naver",
+     "t": "2026-12-11T23:02:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "'하루 4.5분'에 치매 위험 50% 뚝… 연구 로 밝혀진 비밀",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71314",
+     "t": "2026-12-11T14:14:00+09:00",
+     "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
    "name": "혈압",
    "kind": "질환·증상",
    "count": 13,
@@ -207,46 +207,6 @@
      "link": "https://www.dailypharm.com/user/news/345609?REFERER=NP",
      "t": "2026-12-11T06:02:00+09:00",
      "by": "dailypharm.com"
-    }
-   ]
-  },
-  {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "“감기 끝났는데 밤마다 기침 이어진다면?”…소아 천식 신호 [건강칼럼...",
-     "link": "https://www.kyeonggi.com/article/20261207580157",
-     "t": "2026-12-12T13:02:00+09:00",
-     "by": "kyeonggi.com"
-    },
-    {
-     "title": "열흘째 콧물 훌쩍 김대리, 감기 약 안 먹냐 구박했는데…이럴수가! [김효...",
-     "link": "https://www.dailian.co.kr/news/view/1725612/?sc=Naver",
-     "t": "2026-12-12T04:00:00+09:00",
-     "by": "dailian.co.kr"
-    },
-    {
-     "title": "코 훌쩍훌쩍 우리 아이, 감기 아닐지도 몰라요",
-     "link": "https://www.joongang.co.kr/article/25486882",
-     "t": "2026-12-12T00:40:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "콜대원 연간 캠페인 '감기의 소리', 누적 조회수 1억회 돌파… 디지털 ...",
-     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3171631",
-     "t": "2026-12-11T16:32:00+09:00",
-     "by": "ttlnews.com"
-    },
-    {
-     "title": "[허프 US] ' 독감 '과 '감기' 구분하는 방법 : 급격한 병세 악화, 위장 증...",
-     "link": "https://www.huffingtonpost.kr/article/262844",
-     "t": "2026-12-11T13:20:00+09:00",
-     "by": "huffingtonpost.kr"
     }
    ]
   },
@@ -336,6 +296,46 @@
    ]
   },
   {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "“감기 끝났는데 밤마다 기침 이어진다면?”…소아 천식 신호 [건강칼럼...",
+     "link": "https://www.kyeonggi.com/article/20261207580157",
+     "t": "2026-12-12T13:02:00+09:00",
+     "by": "kyeonggi.com"
+    },
+    {
+     "title": "열흘째 콧물 훌쩍 김대리, 감기 약 안 먹냐 구박했는데…이럴수가! [김효...",
+     "link": "https://www.dailian.co.kr/news/view/1725612/?sc=Naver",
+     "t": "2026-12-12T04:00:00+09:00",
+     "by": "dailian.co.kr"
+    },
+    {
+     "title": "코 훌쩍훌쩍 우리 아이, 감기 아닐지도 몰라요",
+     "link": "https://www.joongang.co.kr/article/25486882",
+     "t": "2026-12-12T00:40:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "콜대원 연간 캠페인 '감기의 소리', 누적 조회수 1억회 돌파… 디지털 ...",
+     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3171631",
+     "t": "2026-12-11T16:32:00+09:00",
+     "by": "ttlnews.com"
+    },
+    {
+     "title": "[허프 US] ' 독감 '과 '감기' 구분하는 방법 : 급격한 병세 악화, 위장 증...",
+     "link": "https://www.huffingtonpost.kr/article/262844",
+     "t": "2026-12-11T13:20:00+09:00",
+     "by": "huffingtonpost.kr"
+    }
+   ]
+  },
+  {
    "name": "다이어트",
    "kind": "운동·생활",
    "count": 8,
@@ -417,44 +417,6 @@
    ]
   },
   {
-   "name": "폐암",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [],
-   "items": [
-    {
-     "title": "폐암 1차 면역항암 병용요법 집중조명...이중항체·ADC 주목",
-     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172510&ref=naverpc",
-     "t": "2026-12-11T10:46:00+09:00",
-     "by": "medicaltimes.com"
-    },
-    {
-     "title": "폐암 막겠다며 환기설비 키웠는데… 정작 급식실선 끄고 조리",
-     "link": "https://pk.newdaily.co.kr/site/data/html/2026/12/09/2026120950394.html",
-     "t": "2026-12-09T17:38:00+09:00",
-     "by": "pk.newdaily.co.kr"
-    },
-    {
-     "title": "폐암 5년 생존 이후에도…끝나지 않은 '암 관리'",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=423789",
-     "t": "2026-12-09T16:46:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "폐암 완치 후에도 정기적으로 CT 검사 받으면··· 사망률 34% 낮아",
-     "link": "https://www.khan.co.kr/article/202612091555011",
-     "t": "2026-12-09T15:55:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "폐암 치료 후 5년, 안심은 일러요…흉부 CT검사 지속 여부 살펴야",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=102730",
-     "t": "2026-12-09T15:44:00+09:00",
-     "by": "k-health.com"
-    }
-   ]
-  },
-  {
    "name": "당뇨",
    "kind": "질환·증상",
    "count": 6,
@@ -491,6 +453,44 @@
      "link": "https://www.imaeil.com/page/view/2026120913000838475",
      "t": "2026-12-10T14:30:00+09:00",
      "by": "imaeil.com"
+    }
+   ]
+  },
+  {
+   "name": "폐암",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [],
+   "items": [
+    {
+     "title": "폐암 1차 면역항암 병용요법 집중조명...이중항체·ADC 주목",
+     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172510&ref=naverpc",
+     "t": "2026-12-11T10:46:00+09:00",
+     "by": "medicaltimes.com"
+    },
+    {
+     "title": "폐암 막겠다며 환기설비 키웠는데… 정작 급식실선 끄고 조리",
+     "link": "https://pk.newdaily.co.kr/site/data/html/2026/12/09/2026120950394.html",
+     "t": "2026-12-09T17:38:00+09:00",
+     "by": "pk.newdaily.co.kr"
+    },
+    {
+     "title": "폐암 5년 생존 이후에도…끝나지 않은 '암 관리'",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=423789",
+     "t": "2026-12-09T16:46:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "폐암 완치 후에도 정기적으로 CT 검사 받으면··· 사망률 34% 낮아",
+     "link": "https://www.khan.co.kr/article/202612091555011",
+     "t": "2026-12-09T15:55:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "폐암 치료 후 5년, 안심은 일러요…흉부 CT검사 지속 여부 살펴야",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=102730",
+     "t": "2026-12-09T15:44:00+09:00",
+     "by": "k-health.com"
     }
    ]
   },
@@ -634,38 +634,6 @@
    ]
   },
   {
-   "name": "폐렴",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "독감 열 내렸는데 다시 오르면…폐렴 신호일 수 있다",
-     "link": "https://www.segye.com/newsView/20261211508162?OutUrl=naver",
-     "t": "2026-12-12T10:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "[박명윤의 건강칼럼] 폐렴, 80세 이상 사망원인 2위 ...목 근육 노화에도...",
-     "link": "http://kor.theasian.asia/archives/424884",
-     "t": "2026-12-12T09:56:00+09:00",
-     "by": "kor.theasian.asia"
-    },
-    {
-     "title": "독감 입원 7년만에 최다…“감염 초기부터 폐렴, 빠르게 중증화”",
-     "link": "https://www.donga.com/news/Society/article/all/20261211/135184736/1",
-     "t": "2026-12-11T18:14:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "한국인 기대수명 84년…사망원인 1위 암 줄고 폐렴 늘어",
-     "link": "https://www.segye.com/newsView/20261209510886?OutUrl=naver",
-     "t": "2026-12-09T14:55:00+09:00",
-     "by": "segye.com"
-    }
-   ]
-  },
-  {
    "name": "걷기",
    "kind": "운동·생활",
    "count": 3,
@@ -688,6 +656,32 @@
      "link": "https://www.kyosu.net/news/articleView.html?idxno=213451",
      "t": "2026-12-09T17:12:00+09:00",
      "by": "kyosu.net"
+    }
+   ]
+  },
+  {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "대장암 진단부터 회복까지, 용인 지역 완결형 의료체계 구축",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293683&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "t": "2026-12-12T14:31:00+09:00",
+     "by": "ohmynews.com"
+    },
+    {
+     "title": "새로운 혈액검사로 대장암 89% 검출…불필요한 대장내시경 검사 줄일 가...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631170",
+     "t": "2026-12-12T11:48:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "50대 이상에선 대장암 줄었는데… 2040은 급증",
+     "link": "https://www.chosun.com/medical/2026/12/10/UWM7FAJW2VCAVCUGZNMONQOCAE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-10T00:40:00+09:00",
+     "by": "chosun.com"
     }
    ]
   },
@@ -860,6 +854,32 @@
    ]
   },
   {
+   "name": "폐렴",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "독감 열 내렸는데 다시 오르면…폐렴 신호일 수 있다",
+     "link": "https://www.segye.com/newsView/20261211508162?OutUrl=naver",
+     "t": "2026-12-12T10:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "[박명윤의 건강칼럼] 폐렴, 80세 이상 사망원인 2위 ...목 근육 노화에도...",
+     "link": "http://kor.theasian.asia/archives/424884",
+     "t": "2026-12-12T09:56:00+09:00",
+     "by": "kor.theasian.asia"
+    },
+    {
+     "title": "독감 입원 7년만에 최다…“감염 초기부터 폐렴, 빠르게 중증화”",
+     "link": "https://www.donga.com/news/Society/article/all/20261211/135184736/1",
+     "t": "2026-12-11T18:14:00+09:00",
+     "by": "donga.com"
+    }
+   ]
+  },
+  {
    "name": "피로",
    "kind": "질환·증상",
    "count": 3,
@@ -904,26 +924,6 @@
      "link": "https://www.sidae.com/article/2026121014403262414",
      "t": "2026-12-11T05:30:00+09:00",
      "by": "sidae.com"
-    }
-   ]
-  },
-  {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "새로운 혈액검사로 대장암 89% 검출…불필요한 대장내시경 검사 줄일 가...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631170",
-     "t": "2026-12-12T11:48:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "50대 이상에선 대장암 줄었는데… 2040은 급증",
-     "link": "https://www.chosun.com/medical/2026/12/10/UWM7FAJW2VCAVCUGZNMONQOCAE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-10T00:40:00+09:00",
-     "by": "chosun.com"
     }
    ]
   },

@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T14:10:49.801833+09:00",
+ "updated": "2026-12-12T15:08:36.698214+09:00",
  "car": [
   {
    "name": "현대차그룹",
-   "count": 64,
+   "count": 63,
    "items": [
     {
      "title": "현대차그룹, 미래차 전환 정조준…8.5조 '상생 드라이브'",
@@ -75,7 +75,7 @@
   },
   {
    "name": "로봇",
-   "count": 28,
+   "count": 25,
    "items": [
     {
      "title": "中 휴머노이드 로봇의 굴욕? [생생中國]",
@@ -111,8 +111,14 @@
   },
   {
    "name": "전기차",
-   "count": 23,
+   "count": 24,
    "items": [
+    {
+     "title": "TS, 전기차 배터리팩 화재 진압 실차 검증",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503742",
+     "t": "2026-12-12T14:14:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
     {
      "title": "루시드 전기차 2만7,826대 리콜…조수석 에어백 결함",
      "link": "https://www.radiokorea.com/news/article.php?uid=512427",
@@ -136,19 +142,19 @@
      "link": "https://www.theguru.co.kr/news/article.html?no=110982",
      "t": "2026-12-12T08:52:00+09:00",
      "by": "theguru.co.kr"
-    },
-    {
-     "title": "\"포터·봉고 전기차 5만대 리콜\"…생계형 트럭의 숨은 '운휴 비용'",
-     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149522",
-     "t": "2026-12-12T08:26:00+09:00",
-     "by": "gpkorea.com"
     }
    ]
   },
   {
    "name": "마세라티",
-   "count": 19,
+   "count": 20,
    "items": [
+    {
+     "title": "마세라티, 2028년 E-세그먼트 복귀…성장 전략 가동",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503746",
+     "t": "2026-12-12T14:57:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
     {
      "title": "伊 명차 마세라티도 中 기술 수혈…판매 급감에 꺼낸 ‘생존 전략’",
      "link": "https://www.sentv.co.kr/article/view/sentv202612110132",
@@ -172,18 +178,12 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=04027846645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-11T20:07:00+09:00",
      "by": "edaily.co.kr"
-    },
-    {
-     "title": "마세라티, 2028년 신형 르반떼 출시 ...\"中 화웨이와 손잡고 재도약\"",
-     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149564",
-     "t": "2026-12-11T20:00:00+09:00",
-     "by": "gpkorea.com"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 18,
+   "count": 17,
    "items": [
     {
      "title": "자율주행 , 미국·중국은 무인택시 달리는데 한국은 왜 뒤처졌나",

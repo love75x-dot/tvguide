@@ -1,55 +1,55 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-12 14:10 (한국 시간)
+갱신: 2026-12-12 15:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '굿파트너2' 지승현, 재혼 아내 김소은 외도 용서했다…장나라에 '소송... (기사 7건) https://news.nate.com/view/20261211n31118
 - 류효영, '싱글대디' 이태성과 만남에 가족 반대 있었다…결국 눈물 ... (기사 6건) https://news.nate.com/view/20261211n30985
-- 걸그룹 또 결혼한다…역주행 주인공 유정, ♥금융맨과 웨딩화보 공개 (기사 1건) https://news.nate.com/view/20261211n27857
 - "조커 같아"·"실 리프팅 부작용" 황정음, 180도 달라진 얼굴…어떤가 봤더... (기사 3건) https://news.nate.com/view/20261211n25679
 - "결국 19금 청불 판정, 수위 너무 심하다" 송혜교 주연, 700억 베팅…어떻... (기사 5건) https://news.nate.com/view/20261211n18639
 - '故서희원 사별' 구준엽, 근황 공개됐다…14kg 빠지더니 눈물만 '강원래... (기사 2건) https://news.nate.com/view/20261211n18344
-- 기안84, 달리다 말고 택시 잡았다…"내가 왜 뛰지" 런태기 고백[나혼산] (기사 10건) https://news.nate.com/view/20261211n31296
-- 허니제이♥정담, 딸까지 힙함이 남달라…가족 여행이 패션 화보 그 자체 [... (기사 1건) https://news.nate.com/view/20261211n19147
-- 전현무, 하정우에 연애사도 싹 풀었는데…"결혼식 초대 못 받아" ('전현무... (기사 2건) https://news.nate.com/view/20261211n31030
+- 기안84, 달리다 말고 택시 잡았다…"내가 왜 뛰지" 런태기 고백[나혼산] (기사 11건) https://news.nate.com/view/20261211n31296
+- 주진모♥민혜연, 2세 성별 아들이었다…"벌써 콧대 있어, 두상 잘생겼다" (... (기사 3건) https://news.nate.com/view/20261211n29340
 - 전도연 인성 빛났다…아역 배우 母 감동 "롱패딩 직접 사줘" [전문] (기사 5건) https://news.nate.com/view/20261211n28846
-- 안유진, 파리 사로잡은 '여신 미모'…청순美 물씬 (기사 1건) https://news.nate.com/view/20261211n28620
 - "벗어서 보여줄까" 기안84, '위생' 의심에 결국 뿔났다 (기사 7건) https://news.nate.com/view/20261212n00141
 - 배지현, ♥류현진과 부부싸움 후 방문까지 '쾅'…"진짜 열 받아" [비서진]... (기사 8건) https://news.nate.com/view/20261212n00198
 - "섭식장애 미화" 이영지, 1200만뷰 다이어트 영상 규정위반으로 삭제 ... (기사 1건) https://news.nate.com/view/20261212n01802
 - 차태현 子 뜻밖의 근황…안재욱 "재수하고 올해 대학 시험 봐" ('붕어빵이... (기사 1건) https://news.nate.com/view/20261212n01246
+- "아들·딸에게 집 6채씩 나눠줬다"…윤문식, 재혼 전 재산 칼같이 3등분 (기사 1건) https://news.nate.com/view/20261212n00845
 - 허각 맞아?…'24kg 감량' 후 몰라보게 날렵해진 근황 (기사 1건) https://news.nate.com/view/20261212n01433
 - 1월 결혼 앞두고 얼굴형 180도 바뀐 30기 옥순…"안면거상 아님" (기사 1건) https://news.nate.com/view/20261212n01232
 - 강호동 아니었네…개리, 연예인 싸움 순위 1위 공개 "김동현은 빼야지" (기사 1건) https://news.nate.com/view/20261212n01309
+- 신민아·양조위 투샷 떴다…두 레전드의 만남 (기사 2건) https://news.nate.com/view/20261212n00168
 - "에픽하이 왜 괴롭혔냐" 이하늘, 또 불거진 폭행설…결국 입 열었다 (기사 1건) https://news.nate.com/view/20261212n01402
 - '미나 시누이' 박수지, 8개월 만에 근황…요요 세게 왔나? 프로필엔 "172... (기사 1건) https://news.nate.com/view/20261212n01934
+- "재닛 잭슨 가슴 노출, 실수 아니었다"…팀버레이크, 22년 만의 폭탄 고백[... (기사 2건) https://news.nate.com/view/20261212n02784
 
 ## 최근 연예 기사
+- [포토]있지 예지, 다정하게 손인사 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXVG9OVUZjOFA5VXZpZWdfd2JLZm9TVGl3U3hEMzlGcW1kUzFhRTEzazNuUHRpV0RhdGRfN2dPNU40WjBfd3VZUndCYXVPM21zZUlCSmdvd1RNdUE?oc=5
+- “민자 덕분에 1년간 속 시원하게 살았다” (시사저널) https://news.google.com/rss/articles/CBMib0FVX3lxTE00T0JnclJhN1JUUU40cGlpLUkxY3FpVzJVc3JDdGgzYU9Cb2xhb1JFOEs5VEoyTTdFdElJSjZhaE9zUEVDSGdEbWxQSkpZenV0YVhtNDlhM2JUUzRzNGhmWm0yRmdjVjlublRGcC1aTdIBc0FVX3lxTE9nODN3MGgwdnJXZTV3M3FmS1lOT1JuQUFJMnJaQTFLQjhiODJ4bWhGaUR3MWlNYUJpZUNTbkpSb3J0dUU3aTU0UkFNRENsSVVIaEVYczlsT0wySGExYlhxTktaenNaVFYtNnpIaWNUb0dKaE0?oc=5
+- [공식] 육성재, 겨울 발라드로 컴백…13일 신곡 ‘발걸음’ 발표 (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTFBFZVhYaXNtbXdiT0I5eko2cEdEeVI3Sk90bGhPazNFLUgtMUxsc0xvRGlyWld0N0pOcDdVenVybFBSdFFGY1ZmR0djZkcyenhMVGZhWHBBMmlScFp6M0JLUXJ2Y1NiTDFKRzZVbTF3?oc=5
+- [포토]있지 예지, 미소에 무장해제 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE85RFlkYTdQUmMwb2FjUnE3eGlwaHBCckV6aFVHRUJ1UEJRQklkbFVOb2FsYTZsTzgtSU00NkkxVFRFUldfUzFOMlNsTWpSV3MwTUtlY0xqd1VMaDA?oc=5
+- 이찬원, 하루에게는 달콤한 칭찬·박민수에게는 단호한 한마디…‘불후의 명곡’ 웃음꽃 피운 예능 천재 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE9KcVRGN3dIX2NERl9YY1Q1S3BGcmRKSV9yRFhCZFJEajRoU0daS2YwRUxacFd6a1RYMzBYZmZfOGhfMVRIMHpVLUEtcEJFSTBxVFpqMTZGLWhuc0NubnRPbmNPbHVHU1ItR0d3S1A2VFZNQQ?oc=5
+- 공유X송혜교 '천천히 강렬하게', 전세계 매혹..."시너지 미쳤다" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwblA3a2FkN2tHSV9MQjgzR0RudFVoU0RvYS0weTNKbE00MXRJc0NId0xZZWRSV283WTJ4blNNUzQyNFhWYXIwdEU4RzBmOUtfTHg2Qk5SdnF3QklEcUhpSElOZFdtUQ?oc=5
+- 김민정, 이 얼굴이 45살이라고? 숏컷 미소년 비주얼에 '깜짝'[핫피플] (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxNa3IwTllZQ2tKenVSYXFPWDhMeFBiZEdXYUpxV1FIMFRtRlBid0tuUXhmMVp5ZHh0T2RpZi01TkZFaWc4RGtfUFJLTkZwWThWclhoWWlGODk5SkNMREpFTGx1YWlLT3BIUXdlOFNwNWo4MHF5d3NGd0pYWTZTaThkazJLRlctYmJnMGpuZ1QtRHhHcnPSAacBQVVfeXFMTTVrejR3OTFYVVB6czZaWXlIREdfWUkyako1bGxCcU0yZEM5LTV6RVY3Y2pvOHhOcGNIeDE3UHZNRG9hekozc2RkLTE0VDhnNkxkLVFRNGtvcWpkRFlRSTkxN0NRVzNaMFRNMzNlajBXWW8xZEFOVzEzaVJ2c1VsdGxlb2cxX2p5V3RjZWFJVVB3ZUg5V1QzVU5rN3JrMTExazhLWWFINlU?oc=5
+- [포토]코르티스 건호, 마스크에 더 돋보이는 깊은 눈빛 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jMEFhVEtUWXdBWjdsbmZOaHl4WVNlYlZHYVoxVEsyZDdmVHZYRG1yUDlSYmp5T3JQMk0tM3ltYWxjazlGOFhiZF9sMEt2Q2pPWmtwWHN3RU8yR1E?oc=5
+- [TOP주간이슈] 뉴진스 2인 컴백 등 연예계 뜨거운 소식 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFBnbjJaaUNHeEFJdnMzQnF0c2dtOVlnYm5Qazk0YmJnaTc5UU5heWl2LW8zTTdvRDNwUkVyUlp5TU5IekpjbEx4dWRwSldKZGlwRUZDaHl6LVFpOTdYbHhWdmVadHFZOEhKb1VUMnZ3QzNCZw?oc=5
+- [사진]리센느 원이-미나미, 시크한 공항 런웨이 (Chosunbiz) https://news.google.com/rss/articles/CBMimwFBVV95cUxObTdnejllTjlVeGMwdVVaTGNVN0xzY2h5a3NnZk1SUDB3dG83T2VBLXJ2QWZnWEZKX2luREFKUFphOWdTdy1OMVB2eTRKSEJJWW0zR0RfcmFVSFFSdkxja2N6MWhRUkttTnpWVk42WGZxV2s2MTFNbFB6bWRpRW00V3pnWFpHSFQtRUhtd0duNHFlRlJSWW9JbUl5c9IBrwFBVV95cUxNSDdPdGhDTnVwR0VjdGtmbEVXSTZicmE0UkJuNExLTk0zdDI1Tmc2Z1JDM1otb3dJYnU0cmM5WURCT0w3ZEM3Sl9NblBTamdUb3J1Y3RXUFAyNk1QY2dXXzdLek1ST0xSNnpIRnNyRVMySFd3NTFlcU45c2Z1cjg4LXNXWTItRlV0bmhjTHRqUExZOF96c3BZLWlDVm53aHhZUjU5a3ZXWV9DamhxQ1dz?oc=5
+- 세븐틴 V8 미니1집, 美빌보드 ‘올해 최고의 K-팝 앨범’ 1위 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE80cGVQUWd2WFY2NWpILUM3Y2dBazJTZHBYQ21lTWZ6VnRIMWljOGtncy1yNHlrSU5tVHdlNnU5endEQURFMGhPMFZGMHA4dWdxRmxWR3Z4MTM1VXFOTFVDQXhnRi01UQ?oc=5
+- [포토]코르티스 제임스, 느와르 영화처럼 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE1udFBQU0xpMlFsVlBRcEtqdUZMSDc3Vm91N3VtVTNoTDJldUtGLXQxdHFQanJ0TUZDclVSeXA2ZlVHMXdkYnJ1V1JycG1wbFN5T0dfZGw4MlRVY0k?oc=5
+- "이미 결혼했어요" 사사키 돌발 질문에도 침착하게…"여기서만 말하는 거니까" 비밀 약속까지 (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE5zVC13NS1ZOG5TSVdKZWM4YVNqLXgzUXZmdE4ybWVFejZRWU9oVnZHSTRjU0JxUVNCazV4VndmRW8wVTgxOHpZbjFRamstRjIxTnNzeXo5M0JwcUtuOC16SkZWbXlkbURkTFhTSDNjRDQ?oc=5
+- '놀뭐' 가미디언 유영우, 본격 가수 데뷔...무대서 울컥 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE41dFVnbHFtS2k5eTdtZ0FOVHNYSUx2TEtDSms4RkNYem5sbnc2aUI1OWVGSEhMNkJfRU9MdXpxSlV1THVYQ3lrUHNTdU1nd3hFbEM0Y0hmaFY0X2VmOGxISHE3Wkd0Zw?oc=5
+- '불후' 이찬원, 하루 닮은꼴 플러팅에 "오히려 내가 좋아" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mVWgzcndfVXlPdXlOVFcyZnZuYmVKVVdWSkhlM052TUZYZUljblJlczZlZlhGMTJ1TDg5c0ktY2FXR1NfdnFNZk9mZHpybF9HRkY0SXVQaEJNeXFmUXZ1bGdvaHVLQQ?oc=5
+- [포토]리센느 메이, 미소로 출국인사 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GZ3V3R2hCYWlvc1BxdkhFWmVTaFRpWW1XdE9NcVhzQThBUUh2eHVIZVVNWGJjSTdocTl5S0FqUTZORHMwcTNVNV8yaXVReUVRM0Vhbm9zTElvZzg?oc=5
+- "영자 몰래 사귀나?"…34기 영철·옥순, '일본 동반여행' 의혹 확산 [엑's 이슈] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KZEo3LTlBUFc4U0d3VU9VYmZDRE5ZcmtNNzl3MDBqM1djQ1pSV1B5eVlaNlpqVHhCc0JPdHJhVV9uYW5mWFZENXdwY3BTSnhfYlBVMQ?oc=5
+- [포토]리센느 원이, 입모양만 봐도 알겠네 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBleHNTMGlweVhuM1JLeVBNMDdVTlBLSHp6MFFoWk4wN1RyUG1kSjZVNmQycVU0Tmlvenh2WFVQUnd6SksxbHJYVUcxcFBzRVVFWVRHSG44N1J3WmM?oc=5
+- '동갑내기' 바타♥지예은→라붐 유정·배드키즈 연지·유튜버 햄지…오늘(12일) 결혼 (Chosunbiz) https://news.google.com/rss/articles/CBMihAFBVV95cUxOUWw1OWpBaUpVazBRSzRRZ1ltRzQ1dU51SFQ0OGVMVjltWlp4Mk9OR1Z0MUxHZzNFT1E5OWlxNWdZUkUwbUlrdGc1VU5IYWdCYVFiR045NUE3YmhhcXBHLXNKRWpzTGRQYVNzZm44bVFTZWJxS295bjFaWUJIZXFBZ3NseTnSAZgBQVVfeXFMUHhzcWVHWEtQQTFtakg4NWZOdnhaZHE1elFSdU5EYXg3VE1hLVFuMHhlQndZZ2dsYWFRVUR4aXFKVUJaQVEtanI2YUxwRGdnd091dTliMUEtSVRnUVRuSktrUTJMUjBrVEVvOVlSdWJnZ192eDdpcnJ6cWJULUZ4X0JmdmNfaFN6cTJtVTZFVjZBSW5pcGN6TTA?oc=5
+- ‘눈물의 여왕’ 이후 2년 만에 안방 복귀… 벌써 기대 모으고 있는 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpemx1ZWRMa21STUVoZGszSHNvMXl0Nm1OTzd6b045cHpDSFcxbnhyanhTbUxEZ2w3M3M5QWdPMEpTZS00QUJtc2N5bjJ4b21pcENtVVBn?oc=5
+- [포토]리센느 미나미, 캣워크 같은 출국길 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVZzI5SzFLUGNmZG80VGF3U0V5TXRZaXpKX2xSR04yc2JMbUp3U2RLUHYxaGl6N19PbXAtY2VCbWVLYjc4emw3el9Wc2RTRGEzMVFFc3pMUDNZT2c?oc=5
+- 뉴진스, 해린·혜인 컴백 앞두고 꾸준한 상승세..누적 84억 스트리밍ing (OSEN) https://news.google.com/rss/articles/CBMiU0FVX3lxTE1OVWZkbUc1ai12X1hqSHRIbEs0M3FudWdhTDFCeU14UHY5ZVRNRVRhTlhYVVRNYnVvUDZTYUI2X00zTlFtVnJxQWdsNU93R1ZKWDI4?oc=5
+- 전현무, 하정우♥차정원 결혼식 초대 못 받았다 (전현무계획4) (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE1iUG54YTd2UTBsZl9uem1ZbzJmbThDZzhEQVNSWXktNmowSEY5dmlVeFZOZW9fQU5xdGYzeDctUWtjWEtDN1dUcXdHbkdhbWk5SEtpR3JkWk4zNU8xekJZRlU0bTN4R2JyMmFxU3pB?oc=5
+- 개리 “연예인 싸움 1위는 오반, 이선민은 섀도 복싱만 잘한다고” (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QQVhkNm1wcHBhXzk2b1ZMOW9IdDQyN0k5Nk5Sekg1ckJ1MWRsOTVHMk5hYkMzeWxBV2VwaTFUVDk5Rm9tQmFLeXk1YlRDSjJBZHJzS1FnWmJHYUg0aGfSAWNBVV95cUxQU0Z6MnA3RmZhZ2ltU2VyX0FLeWhnMUVzeXZnZkhuUGEyY2tSSXkzV1VjX09VdUpMUFh2dVE5Z2xoOHgyYWhvaG4ta1VROXpHYnFYajhNMnJsYmU0d3ZNTmpoVjg?oc=5
 - ‘신인감독 김연경2’ 김연경 역대급 분노에 단체 기합까지…경일대전 앞두고 무슨 일 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iZ3hwcmFoWHVTdVRza3dYQnpBXzRMT1VHdzlpUGwyaThYTTRsU3AxUTRHWnUydEo0emVSMkxlWmlud19UVnA4ZEpyR0w4UnBIeHZSQTJR?oc=5
+- [중국드라마]장릉혁·샤오잔도 밀렸다?올해 또우반 평점 1위 중드는? (티스토리) https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRNEhoQ2NSYTZuNGVKd3ZsUUQwVVhYR183R09MR01vYllEeUtoWFJ5Z0xMc0MtWjNVd3VMdlhYeWs0eFZBUFhv?oc=5
 - CEO는 베트남 관객들을 사로잡았다. (Vietnam.vn) https://news.google.com/rss/articles/CBMibkFVX3lxTE05NjZxRlVNWlBfYVpzTFRpWWpReUNTRlozQUJ3bG9EYTRoWm5qc0tEZjc2SUp6SjByMTIwblNXQjRDZ3NyY3FPU3JoX3U0d1U4ZjFwcklYSU14aENmcVBtTnZWcTRCbHVfOGxvTHZB?oc=5
 - ‘1박 2일’ 19년 차 김종민, 대학생 팀원에 초면부터 엄포…“용서하지 않을 것” (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4SGdwOWtTNjllal84aFFhT0pQVnFyWGFITVY1QVhoajdiTGs5OXhhUG80VG9ZckdhMkV1SmNKY21TdG5aYW5RcXUtUjNIVlY3RkRCamNn?oc=5
 - 장혁, ‘문무’서 연개소문 열연…9회서 새 계책 꺼낸다 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE8tbVRNOTBoUEExVkdoNGRRcXN4ejhralo5OVFJeF85eEFrcjluYndoUUlkdzdrblZ4YlM5SXhyWno5OVpjU2gtREtuZw?oc=5
 - 지예은·바타, 오늘(12일) 결혼…유재석 사회·김종국 축가 (대구신문) https://news.google.com/rss/articles/CBMia0FVX3lxTE54Zlg2ZWNVajk2T2tzbUNTa3NWdUJZeGFTVzh2TzhBWnl1UlRveUR4ZW5oQ0ZidEhYRFY4aHNjYWJoU2taWDlNWVloR3BsNnhSTTFmVkVRbXNQZFZjaEphZUgyMEl4QlY0eUVZ?oc=5
-- [포토] 카즈하, 러블리 미모 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxOQlNwdGtpa1NwbnBacDJYTzJPX1RYbnRqbmp6d2hTMDlBUGxUNEUydF9zaExRTGF0VGpqX2tDX2FsbkpXQ2JsSTU4ZGdUYnRPWWhTYTRacWxDcnJOaWxJYVpVbnRvNzJiU2lDUHlNUUJkWlJFVWpGeFdRVDl2SmRxWGNtU1Y?oc=5
-- [포토] 르세라핌 허윤진, 금발의 미녀 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxOMTVHZV9GblAtcEpiSXRuek9yLVVFWHd3X3NlcHJfb2JLRW5zcE5MakZIMlVSbGNaOUM1aXppNG9iREJlbzBJMmZva1RkNGJZSTVUQ0VvV1JGeFFHeElSbG9PcWhQWXFZVUZHWVBnLUtZcEpsZGktNDIwcUxrOGN5YTVscWY?oc=5
-- '굿파트너2' 자체 최고 14.8%⋯장나라, 전남편에 두 번째 배신 당했다 (이투데이) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NTzRxSUVBb0VmaVFFMUhWZDMtNG00Y28zNTktUWdZM1dYTU5kMVhBUlRkSkF2TVNET1dQSjQ2NWJnYTVla2IxRHUxNkNremMwNVhuTA?oc=5
-- 드라마 '나의 해피엔드' 장나라, 잃어버린 기억 되찾고 서재원 향해 던진 질문 (www.famtimes.co.kr) https://news.google.com/rss/articles/CBMibkFVX3lxTE16LXN5QjVQYmJKZ1pZcDhVLWg1elVMc3VvcUtqMG5xMEZDdC1zaEdvTng4UHVlRlhQREhsZzg3Q3UyWXVHTTdKMWNKTzFwc0ZTQXJYTGY3WVo0b09JTGJCcUNoWDhSWWlMQ3ZsdWZ3?oc=5
-- '하정우 제수' 황보라, 10년 열애 끝에 결혼했는데…"아이를 낳는 순간 신혼은 끝" (Chosunbiz) https://news.google.com/rss/articles/CBMihAFBVV95cUxNMFBuYVVlMUdMai1SMDhGQUhHSlhTQmZaU0NGZjlkQThqLUJ1dnE4VnVnYWtlUnpwbV9yRVpMejREWHdsS0R1X2E4cTZSWnFoblJINFB4MnlYRUx1dGdkbFd2eUJjNHBFQjY0TDhRNW9jXzYxb3ZHYzB4Q3dkVXkyT1BSQ1_SAZgBQVVfeXFMUFRwT0NGZ1c4UGt3NDg5bUFoYUZfX1BQMVU1Q1ROOXQ5ZC1JX09FUE05djJDUHpVa1FBRHVhQkxIUlRfb2VqU1A2SmtITmloSVlQZ1Z4MEhJNWJqamRZQmZ4QVc1RjZtWHdzMktlMmUyZHNGbFdvWllDMXhRMW9SV05GakRGWmEyYVllUEd1VWVKaF9EVll5elk?oc=5
-- 아이브·키키, 美빌보드 '2026 올해의 K팝 앨범' 선정 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mVUlVS21aOGZJRkZaSTdlZ2NKdHJOZzVuYzhIQTFZdkNBaDlya0NIdVE4M2oyZmpPOE9qdjI5TG5pUlJuU0lrUFRvVy1PUDFxeHlSSTlPMTJNYXJ5VTRPT1RFSTRXdw?oc=5
-- ‘사랑이 온다’ 양지은, 트로트 벗고 정통 발라드로…OST 가창자 세 번째 낙점 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XUENsTTRSOUxGSDA1RzAtdXhEOFc3VmJyU2FzZ1RoSFN6dDliSWxhaW1KSnI4UXlJaWZBTF9vbkVsYzl0RGtkTjFuSGJXZ1VnSGgzdmR3?oc=5
-- 인기 힙합 3인조 키시히, 월드인플루언서협회 위촉식 무대 선다 (더퍼블릭) https://news.google.com/rss/articles/CBMia0FVX3lxTE02SlVWVDFuMlpEYXROejg3amVvUno4TDF2TDBxNnNGOFlfaW8zM1lEZGRCd3djUlRSWWNFeG9qWUxHLUdmeWV5QnJEMnlNekVDamhMbE1yb08yLXdRV3ZfMGk4Zk9CVG1GRkIw0gFvQVVfeXFMTk14aTY2c2otZWpOR2Z3Nkl6TDYxcUxIUEZ1R0FVYnhJNUNocGtPSGR6WnMzeXhnZi04d0JpVnpncmQ5eDdWNG04cGM1YUlvWnRHVm5BbTlIUFYzdFBpdmhGbG5VUUNpMHM2VlJkNnc4?oc=5
-- 갓난아이 데리고 모텔 향한 아내 외도 목격…'굿파트너2', 충격 사연에 시청률 상승 (Chosunbiz) https://news.google.com/rss/articles/CBMimAFBVV95cUxNNndreEo2UmtwSldMRFNWRmtwODRYclh1QVh0Sk41bXJlSWdtZDhtd1ZBdE94YVROalZlRmZDSnBIa1NTeVY0TjdseGl4bTkzbjlOQ25vM0ZScnpacE40SExQQVpCQzd6MDh3WGVCeGFTNVFNcVRqOU9nRjdMdU5GQmJqWEdyQnZJUm52YWFBTzR0WnF1ZW1scdIBmAFBVV95cUxNNndreEo2UmtwSldMRFNWRmtwODRYclh1QVh0Sk41bXJlSWdtZDhtd1ZBdE94YVROalZlRmZDSnBIa1NTeVY0TjdseGl4bTkzbjlOQ25vM0ZScnpacE40SExQQVpCQzd6MDh3WGVCeGFTNVFNcVRqOU9nRjdMdU5GQmJqWEdyQnZJUm52YWFBTzR0WnF1ZW1scQ?oc=5
-- [사진]뮤직뱅크 출국하는 제로베이스원 (Chosunbiz) https://news.google.com/rss/articles/CBMimwFBVV95cUxOTkRPdDc5dUpyNDFwTTlMeWhBOTBrb1lfLTlBVndKSG1CVDBnd2psbHF6WGlKbXpSSXBNODJsbUFZME02V3EzdnFUTmtjRnRVNmFoeTJxeUkzSnpJX3lQcEhxclJ2UVhSX01rcnM2OUlKc2hpN2Uyay14RmdEcXM5eEg1ZmtBTUk4M3luZW9QdEhfZnBldE1yZ0Ita9IBrwFBVV95cUxQbHpzcjlHLTMyQ2ZWbDdqLUR6S0lRZlE2ODVGeHdwYkxQdTR3SXlsd0RtdHpidlhwTnBvVVlNdTltcWpvVUZIZDcxZkdpSFNPVGtCeUNWLXEyTEtOQjdGWTBGbHZBQlZyUTNnOTZjYWJ0YlA5em1oYmNHTzFaTXdWWkd3SUlVaFFtcXc4MFBmTEdOOTg1Qm9DRDI2ZHpRWlBEN29QWEYxaFdCcUdNaU1B?oc=5
-- [포토] 르세라핌 카즈하, 청순 모먼트 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZeVZRd0JZbTFYeWpNVjVnT2RSQUpTOWpLTVJWRkI0eG5ZSVQ1UGh6UDY0SXF2MG81NXFUSVZ0QXFBcWRJdjJUS0FYLXQwQWV5V1hMTXFMa1pTMUlST1gxbENBN2dlZU9OaXUtUlZ2VUp3eVlI?oc=5
-- [포토]르세라핌 김채원, 걸음걸이부터 상큼 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE90QVRScmtzUTBuTkQwRU1seUVncWhMWnFBVHlCU0VfcUw3bGFIMS1KT2llT0c3UDlfVzMyZ1VEY1Y3Uk1OTVQybW1fVVlZZkRYdURTUDNfNUJCS1k?oc=5
-- 중국 마이크로드라마 ‘와일드 웨스트’ 종말 거론…초장 밀크티 열풍도 SNS 화제로 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE90OE4tbGtyQ2RfRFc2UXV0NFFheWpuczAyMTlNWEZGQjhVOG9lc3RoVGxFUHNicXRSOEQtYy1fZFdlME9VbkplRWdkeW00V0tnNmp6a21R?oc=5
-- [포토] 르세라핌 김채원, 지구 뿌시는 귀여움 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE92RWlod0ppbFB6aktKaEtKRWRDdHZISkluOC1SNWlzWU9PbU9wSEpUYnkxMEhiUS1jTEc5Q2ZfejZEX2w4c1ZKd0JSd0t3bWE0amxiWVdpNl9TN0prTEVnWkZTTHI5aEhxcnk0Zm9Bc0VBdEVy?oc=5
-- [포토]제베원 박건욱, 송충이 눈썹 강조! (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaMFNPQXhqZDhLZzVxZEpUTHNmQUhZSmdXSDNzaE9GZFJTX054ZDNHcDRIc3NsangxbG9ROXZHVFJqVWhROEtqZW9yQmUyZ1NyQ1B6M3RNbUNaUk0?oc=5
-- 지예은 바타 결혼, 두 사람의 나이와 결혼식·러브스토리 확인하세요 > 뉴스 (진해신문) https://news.google.com/rss/articles/CBMifEFVX3lxTE5penFzenBBWTFMZG9NY0JndExiNVIyWHJEdENKNlFPaHpBTGRaSi13cVZKdzZwSzZPeHBNOEFFYWJyTzNTd0hXX3pob1NfZ0VmUHNQTkxFZGdqYllPOTlONm1YYnRPaERZRWJ3ckt2WEJKVERZRnBOV1ZqelY?oc=5
-- 안보현과 이성민이 그려낼 원정대 이야기가 자못 기대되는 까닭(‘신의 구슬’) (엔터미디어) https://news.google.com/rss/articles/CBMib0FVX3lxTFAzUjVTcVNoQmlQZXV3VFNCQlFIdGdCYVJOMDJvWjNJVmJtU01qMThJZDZhS1lROU1rQnNLdFZOdFlFLWd0R2t0SWdTV3ZSWHBvMXg2cGZSSVp3eEZRcFRUUlJCbWpzVDJ0MjZER1lrQQ?oc=5
-- “매튜 페리 없이는 안 돼”…‘프렌즈’ 멤버들, NBC 100주년 특집 불참 [IS해외연예] (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yRDVqMXhHMTJOXzNOWDNCdllrbkc5ckNJamVpZmlWSzBxc3dtMERWd3A5emNVRWJ5WTJwWDNtZGthYmYzeVMxSkJ2OGptUndlV2szajJVOHBia00?oc=5
-- [포토]르세라핌 김채원, 작아도 너무 작은 얼굴 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0UmhYTk5yako2dGZkRFBXRzhHbGRNUG1XeUpIdjNNMEQ4Sjl6TUs2cWhSM0wtQ21LZEdXX3hLS1hjV0lUVmxuUkJhWURPN0tibG4tQXZlakllXzg?oc=5
-- 가장 높은 역, 태백 추전역에 정규열차 다시 선다[함영훈의 멋·맛·쉼] (헤럴드경제) https://news.google.com/rss/articles/CBMiVkFVX3lxTE42Q1RwSXQ4cEdMV3BFUkU5TUxkS0FWZzZLR1JMRkJTSEhkWmZRYjhWN05CQVNLV1ZrMlZlWlRKaXVnSTBOOG41bXlhTFdubFBzR3hkWDZ3?oc=5
-- 이주승 어머니, 유기견 보호소서 밤비 입양…새 가족으로 맞아 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE9TcXU0TTBLdm9iT0xseEhjU3FQRl85czkzYnRxS0dwc0FOVlRNczR0OHlRaHV1c1NhWFhaTklaZjBUdHU1YkNWZm9qX3ZpUzlqMGJOSWhacEdsX1J0S2p2enBjUVhUX0ttVjFtNQ?oc=5
-- [포토]르세라핌 김채원, 눈부신 햇살 더 눈부신 미소 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OOXRVUUdVMEZRUHVTVFpNcl9QbWpFUFNmbVRSX3R5WnlfNWRIRWt1WmFWNnFCWHRfM0VkcGxUc3daTWJfS0VxcmctOVN2SXcxRWtoeUpZX1BtTFk?oc=5
-- [포토]르세라핌 홍은채, 우아하게 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2bE10MnZXVWpEdVBraFo4MHQ3WG1WWlg1Q04wdzM2Qm04SHgzZTVxZzNLUHZpaWdYUFJVSkFiTi11THAwQ3ZFMHJ0Tmk0UXhPTm10RkpyZHJBbTg?oc=5
-- [포토]르세라핌 홍은채, 귀여움이 만렙 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xYzQzYzgxdUpTd3RGZUZja3BoOU9kM21fRUVFemxfQWpGNGgxSm1fbXU1ZXlkZjNCVjhsb2V6SEJVYnplN05UUzJXWG9COTE2VkR5R2hVN1lydzg?oc=5
-- [포토]르세라핌 김채원, 요정의 하트 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uTk5qaHlaRUxHcW9NMmI2a0tLeGVGcjZMbHZZUXgydmw1SmFIMmdGMEFnUzJ4U0w5OHRGcTdJeE1MWjFUR1BhYzlwY2FacjJ4OWhRRGU0c2Nyd3c?oc=5

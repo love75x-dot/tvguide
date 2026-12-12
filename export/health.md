@@ -1,23 +1,29 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-12 14:10 (한국 시간)
+갱신: 2026-12-12 15:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 60건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
-- **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
-- **치매** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
+- **독감** (질환·증상, 기사 61건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
 - **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법, 에 좋은
+- **치매** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
 - **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은, 부작용
-- **감기** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용
 - **커피** (식품·제철, 기사 9건) · 많이 다룬 방향: 효능, 에 좋은, 부작용, 먹는 법
 - **콜레스테롤** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
 - **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 에 좋은
 - **고혈압** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
-- **폐암** (질환·증상, 기사 7건)
 - **당뇨** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
+- **폐암** (질환·증상, 기사 6건)
 - **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법
 - **관절염** (질환·증상, 기사 4건)
 - **염증** (질환·증상, 기사 4건)
 
 ## 최근 24시간 건강 소식
+- 독감 입원 일주일 새 1,738명…65세 이상이 68.4% (jemin.com) https://www.jemin.com/news/articleView.html?idxno=851369
+- 초가공 동물성 식품·음료 많이 먹을수록 노화 지표 높다 (segye.com) https://www.segye.com/newsView/20261212504651?OutUrl=naver
+- 가공육·가당음료 등 일부 초가공식품 섭취 , 생물학적 노화 가속과 연관 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631190
+- 혈당 25mg/dL까지 떨어진 환자, 의료진 데이터 분석으로 위기 넘겨 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01994246645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 대장암 진단부터 회복까지, 용인 지역 완결형 의료체계 구축 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293683&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+- 울진 농업인 90명, 농기계 사고 예방 법·심폐소생술 익혀 (kbsm.net) https://www.kbsm.net/news/view.php?idx=545576
 - “혈당, 체중 관리 위해 단백질 필요”... 많이 먹으면 오히려 당뇨병 ... (kormedi.com) https://kormedi.com/?p=2923725
 - 방울토마토보다 높은 점수 받았다…의사가 혈당 관리 에 추천한 '최고의... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181445
 - "기침·콧물 심하면 바로 병원에"…한랭 질환 비상, 고령자 사망 두 배로 (dailyt.co.kr) https://www.dailyt.co.kr/newsView/dlt202612120005
@@ -42,9 +48,3 @@
 - 한혜진·엄지윤, ‘한 끼에 53만 원’ 썼다… 혈관에 좋은 바다의 별미... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101599.html
 - 운동·식단관리 하는데 '당뇨병 전단계'? 원인 찾아봤더니 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71335
 - ASH 2026 개막… 혈우병 치료, '출혈 예방'에서 '일상의 회복'으로 (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46169
-- [더 건강한 나] 겨울철 고령층 ‘골다공증성 골절’ 주의보 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261212104235acc
-- 의성 안심학교 학생 39.2% 알레르기 질환 … 예방 관리 강화 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093978
-- "당뇨발 생겼을 때 어느 병원으로 가야 할까?"... 현명한 병원 선택 요령 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71307
-- 체력 측정과 운동 추천하는 '서울체력장' 호응 (ktv.go.kr) https://www.ktv.go.kr/content/view?content_id=765492
-- 맛있어서 매일 아침 퍼먹었는데 “노화 느려져”…美 연구 진이 발견한... (sedaily.com) https://www.sedaily.com/article/20125881?ref=naver
-- 살이 빠지지 않는 이유…당장 고쳐야 할 5가지 나쁜 습관 (kormedi.com) https://kormedi.com/?p=2923700

@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-13T05:10:51.933836+09:00",
+ "updated": "2026-12-13T06:10:49.640717+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
-   "count": 37,
+   "count": 38,
    "pinned": true,
    "items": [
+    {
+     "title": "열차 지날 때만 솟는 ‘똘똘한 울타리’…위례트램 안전 지킬까 [강갑생...",
+     "link": "https://www.joongang.co.kr/article/25487004",
+     "t": "2026-12-13T06:01:00+09:00",
+     "by": "joongang.co.kr"
+    },
     {
      "title": "\"GTX 호재 믿고 집 사도 될까\"…부동산 전문가가 '신중론' 펼친 이유",
      "link": "https://www.newsis.com/view/NISX20261211_0003904814",
@@ -47,12 +53,6 @@
      "link": "https://www.eroun.net/news/articleView.html?idxno=98765",
      "t": "2026-12-12T18:58:00+09:00",
      "by": "eroun.net"
-    },
-    {
-     "title": "용인특례시, 최대 1조원 규모 ' 철도 기금' 조성 본격화",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=98760",
-     "t": "2026-12-12T18:38:00+09:00",
-     "by": "eroun.net"
     }
    ]
   },
@@ -61,6 +61,12 @@
    "count": 20,
    "pinned": true,
    "items": [
+    {
+     "title": "\"국평 받으려면 11억 내라\" 망원1구역 재개발 분담금 '논란'",
+     "link": "https://realty.chosun.com/site/data/html_dir/2026/12/11/2026121101121.html",
+     "t": "2026-12-13T06:02:00+09:00",
+     "by": "realty.chosun.com"
+    },
     {
      "title": "압구정 현대 10억·은마 8.8억 낮게 거래…강남 재건축 에 무슨 일이",
      "link": "https://www.news1.kr/realestate/general/6384291",
@@ -102,12 +108,6 @@
      "link": "https://www.kyeongin.com/article/1776528",
      "t": "2026-12-12T18:28:00+09:00",
      "by": "kyeongin.com"
-    },
-    {
-     "title": "\"로그인도 매물 광고도 없이 100% 무료\"… 전국 재개발 ·재건축 2358곳 한...",
-     "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93163",
-     "t": "2026-12-12T18:18:00+09:00",
-     "by": "woodkorea.co.kr"
     }
    ]
   },
@@ -150,9 +150,15 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 24,
+   "count": 23,
    "pinned": true,
    "items": [
+    {
+     "title": "연말정산 앞두고 증권가 ISA·연금저축 '갈아타기' 쟁탈전",
+     "link": "https://www.news1.kr/finance/general-stock/6384485",
+     "t": "2026-12-13T06:00:00+09:00",
+     "by": "news1.kr"
+    },
     {
      "title": "내년 국민연금 또 오른다… 월급 300만원 직장인, 매달 7500원↑",
      "link": "https://www.segye.com/newsView/20261212503171?OutUrl=naver",
@@ -194,19 +200,67 @@
      "link": "https://www.fnnews.com/news/202612110825210988",
      "t": "2026-12-12T15:00:00+09:00",
      "by": "fnnews.com"
+    }
+   ]
+  },
+  {
+   "name": "코스피",
+   "count": 14,
+   "items": [
+    {
+     "title": "코스피 5.36% 흔든 AI 데이터센터 자금난…반도체 수급 향방은",
+     "link": "https://www.g-enews.com/view.php?ud=202612130542527342fbbec65dfb_1",
+     "t": "2026-12-13T06:10:00+09:00",
+     "by": "g-enews.com"
     },
     {
-     "title": "정신과 의사 “6개월 치 월급 잃었다면 병원 가야”…주가 1% 떨어지면 ...",
-     "link": "https://www.sedaily.com/article/20125906?ref=naver",
-     "t": "2026-12-12T14:32:00+09:00",
-     "by": "sedaily.com"
+     "title": "[주간증시전망] ‘AI 자금 조달’ 우려에 주저앉은 코스피… 오라클·마...",
+     "link": "https://biz.chosun.com/stock/stock_general/2026/12/13/ZHTMEQFM3BGK3N75WDHVBNDN6Y/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-13T06:02:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "美 물가·마이크론 실적 변수… 코스피 5000~5900 [주간 증시 전망]",
+     "link": "https://www.dailian.co.kr/news/view/1726468/?sc=Naver",
+     "t": "2026-12-13T06:01:00+09:00",
+     "by": "dailian.co.kr"
+    },
+    {
+     "title": "AI 우려에 5000선 위태로운 코스피 …오라클·마이크론에 쏠린 눈",
+     "link": "https://www.news1.kr/finance/general-stock/6384317",
+     "t": "2026-12-13T06:00:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "[투자전략]코스피, 불확실성 완화에 반등 모색?…外人 수급 주목",
+     "link": "https://www.jasm.co.kr/news/view/328066/?sc=Naver",
+     "t": "2026-12-13T05:46:00+09:00",
+     "by": "jasm.co.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 18,
+   "count": 14,
    "items": [
+    {
+     "title": "코스피 5.36% 흔든 AI 데이터센터 자금난…반도체 수급 향방은",
+     "link": "https://www.g-enews.com/view.php?ud=202612130542527342fbbec65dfb_1",
+     "t": "2026-12-13T06:10:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "삼전닉스 시총 비중, 7개월 만에 최저…반도체 회복 언제?",
+     "link": "https://www.yna.co.kr/view/AKR20261212023700008?input=1195m",
+     "t": "2026-12-13T06:05:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "가계부채 비율 80% 목표 조기 달성…반도체 특수 빼면 88%",
+     "link": "https://www.yna.co.kr/view/AKR20261212042200002?input=1195m",
+     "t": "2026-12-13T05:50:00+09:00",
+     "by": "yna.co.kr"
+    },
     {
      "title": "美 야간거래 첫주 53조원…반도체·레버리지 ETF 쏠림",
      "link": "https://www.tfmedia.co.kr/news/article.html?no=209706",
@@ -218,31 +272,19 @@
      "link": "http://www.kjdaily.com/article.php?aid=1797088158695202276",
      "t": "2026-12-13T00:12:00+09:00",
      "by": "kjdaily.com"
-    },
-    {
-     "title": "전쟁 리스크 완화에 반도체 '활짝'…전문가가 짚은 미국 증권시장 현황",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906369",
-     "t": "2026-12-12T17:48:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "美 셧다운 급한 불 껐지만 불확실성 여전···韓 반도체·자동차 영향 ...",
-     "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425753",
-     "t": "2026-12-12T16:58:00+09:00",
-     "by": "sisajournal-e.com"
-    },
-    {
-     "title": "美야간장 첫주 거래대금 53조원…반도체·레버리지 ETF 쏠림",
-     "link": "https://www.nocutnews.co.kr/news/6620791?utm_source=naver&utm_medium=article&utm_campaign=20261212164939",
-     "t": "2026-12-12T16:50:00+09:00",
-     "by": "nocutnews.co.kr"
     }
    ]
   },
   {
    "name": "증시",
-   "count": 16,
+   "count": 13,
    "items": [
+    {
+     "title": "증시 한파 속 증권사 연말 실적도 '먹구름', 내년 승부처는 '기업금융'",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454317",
+     "t": "2026-12-13T06:02:00+09:00",
+     "by": "businesspost.co.kr"
+    },
     {
      "title": "\"증시, 강세장 끝물 조짐\"…연준, 내년 실적 악화 속 금리 인상 내몰릴...",
      "link": "https://www.fnnews.com/news/202612130335187184",
@@ -266,84 +308,6 @@
      "link": "http://www.breaknews.com/1259424",
      "t": "2026-12-12T22:34:00+09:00",
      "by": "breaknews.com"
-    },
-    {
-     "title": "‘19년 집권’ 네타냐후 실각…“유가· 금리 ·증시 나비효과 주목” [투...",
-     "link": "https://biz.heraldcorp.com/article/10966974?ref=naver",
-     "t": "2026-12-12T20:40:00+09:00",
-     "by": "biz.heraldcorp.com"
-    }
-   ]
-  },
-  {
-   "name": "금리",
-   "count": 16,
-   "items": [
-    {
-     "title": "\"증시, 강세장 끝물 조짐\"…연준, 내년 실적 악화 속 금리 인상 내몰릴...",
-     "link": "https://www.fnnews.com/news/202612130335187184",
-     "t": "2026-12-13T04:01:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "美 연준, 금리 올린 뒤 단기국채 100억달러 매입 재개",
-     "link": "https://www.g-enews.com/view.php?ud=2026121221325517249a1f309431_1",
-     "t": "2026-12-13T03:02:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "국제 금값, 달러·美 국채 금리 하락에 1.2% 반등",
-     "link": "https://www.g-enews.com/view.php?ud=2026121220191316339a1f309431_1",
-     "t": "2026-12-13T01:02:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "은행 주담대 금리 5% 육박에 아파트 분양 시장 한파 예고",
-     "link": "https://www.theguru.co.kr/news/article.html?no=110854",
-     "t": "2026-12-13T00:02:00+09:00",
-     "by": "theguru.co.kr"
-    },
-    {
-     "title": "[뉴욕증시 주간전망] 연준 금리 인상 후폭풍…오라클·마이크론 실적 주...",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97425",
-     "t": "2026-12-13T00:00:00+09:00",
-     "by": "thefairnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "트럼프",
-   "count": 13,
-   "items": [
-    {
-     "title": "'빅스텝 언급' 美연준 월러 \"트럼프 이메일 읽고 바로 삭제\"",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=209705",
-     "t": "2026-12-13T04:58:00+09:00",
-     "by": "tfmedia.co.kr"
-    },
-    {
-     "title": "트럼프 인플레 대응 불만, 73%…공화당 지지층도 외면",
-     "link": "https://www.fnnews.com/news/202612130402410104",
-     "t": "2026-12-13T04:32:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "트럼프 관세·통화·AI투자 우려...美증시↓·코스피 5064 추락",
-     "link": "http://www.breaknews.com/1259424",
-     "t": "2026-12-12T22:34:00+09:00",
-     "by": "breaknews.com"
-    },
-    {
-     "title": "트럼프의 금리 인하 압박에도…연준 이사는 '삭제 버튼'",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612120037&t=NN",
-     "t": "2026-12-12T19:22:00+09:00",
-     "by": "wowtv.co.kr"
-    },
-    {
-     "title": "美 연준 월러 이사 \"트럼프 ' 금리 인하' 이메일 읽고 바로 삭제\"",
-     "link": "https://news.tf.co.kr/read/world/2400308.htm",
-     "t": "2026-12-12T17:58:00+09:00",
-     "by": "tf.co.kr"
     }
    ]
   },
@@ -384,38 +348,74 @@
    ]
   },
   {
-   "name": "비상사태 선포",
-   "count": 6,
+   "name": "금리",
+   "count": 13,
    "items": [
     {
-     "title": "'AI 공격'에 실업 급여 망 마비…美 메릴랜드주 '비상사태' 선포",
-     "link": "https://www.mt.co.kr/world/2026/12/12/2026121222021983885",
-     "t": "2026-12-12T22:21:00+09:00",
-     "by": "mt.co.kr"
+     "title": "미국 유럽 일본 고 금리 기조 2029년까지 장기화 전망, AI 투자 위축 가능...",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454202",
+     "t": "2026-12-13T06:02:00+09:00",
+     "by": "businesspost.co.kr"
     },
     {
-     "title": "미국 덮친 'AI 공격'‥메릴랜드주 첫 '비상사태' 선포",
-     "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000108_37004.html",
-     "t": "2026-12-12T20:25:00+09:00",
-     "by": "imnews.imbc.com"
+     "title": "\"증시, 강세장 끝물 조짐\"…연준, 내년 실적 악화 속 금리 인상 내몰릴...",
+     "link": "https://www.fnnews.com/news/202612130335187184",
+     "t": "2026-12-13T04:01:00+09:00",
+     "by": "fnnews.com"
     },
     {
-     "title": "미 AI 해킹 비상…메릴랜드주 '비상사태' 선포",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546918",
-     "t": "2026-12-12T18:36:00+09:00",
-     "by": "obsnews.co.kr"
+     "title": "美 연준, 금리 올린 뒤 단기국채 100억달러 매입 재개",
+     "link": "https://www.g-enews.com/view.php?ud=2026121221325517249a1f309431_1",
+     "t": "2026-12-13T03:02:00+09:00",
+     "by": "g-enews.com"
     },
     {
-     "title": "미국 17개 주 실업보험 시스템 사이버 공격…메릴랜드 비상사태 선포",
-     "link": "https://www.aitimes.com/news/articleView.html?idxno=218370",
-     "t": "2026-12-12T15:26:00+09:00",
-     "by": "aitimes.com"
+     "title": "국제 금값, 달러·美 국채 금리 하락에 1.2% 반등",
+     "link": "https://www.g-enews.com/view.php?ud=2026121220191316339a1f309431_1",
+     "t": "2026-12-13T01:02:00+09:00",
+     "by": "g-enews.com"
     },
     {
-     "title": "AI해킹에 비상사태 선포…트럼프 \"보안 점검\"",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261212150001cPH",
-     "t": "2026-12-12T15:00:00+09:00",
-     "by": "yonhapnewstv.co.kr"
+     "title": "은행 주담대 금리 5% 육박에 아파트 분양 시장 한파 예고",
+     "link": "https://www.theguru.co.kr/news/article.html?no=110854",
+     "t": "2026-12-13T00:02:00+09:00",
+     "by": "theguru.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "트럼프",
+   "count": 12,
+   "items": [
+    {
+     "title": "트럼프 호화 리조트 모이는 G20 정상…미중 무역휴전 연장 주목",
+     "link": "https://www.yna.co.kr/view/AKR20261212010200071?input=1195m",
+     "t": "2026-12-13T06:00:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "'빅스텝 언급' 美연준 월러 \"트럼프 이메일 읽고 바로 삭제\"",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209705",
+     "t": "2026-12-13T04:58:00+09:00",
+     "by": "tfmedia.co.kr"
+    },
+    {
+     "title": "트럼프 인플레 대응 불만, 73%…공화당 지지층도 외면",
+     "link": "https://www.fnnews.com/news/202612130402410104",
+     "t": "2026-12-13T04:32:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "트럼프 관세·통화·AI투자 우려...美증시↓·코스피 5064 추락",
+     "link": "http://www.breaknews.com/1259424",
+     "t": "2026-12-12T22:34:00+09:00",
+     "by": "breaknews.com"
+    },
+    {
+     "title": "트럼프의 금리 인하 압박에도…연준 이사는 '삭제 버튼'",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612120037&t=NN",
+     "t": "2026-12-12T19:22:00+09:00",
+     "by": "wowtv.co.kr"
     }
    ]
   }

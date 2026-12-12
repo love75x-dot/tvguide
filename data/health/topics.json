@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:10:51.933836+09:00",
+ "updated": "2026-12-13T06:10:49.640717+09:00",
  "topics": [
   {
    "name": "독감",
@@ -47,12 +47,19 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 20,
+   "count": 21,
    "angles": [
     "먹는 법",
+    "효능",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "“아침 먹고 혈당 덜 올라”… 지난 밤 먹은 ‘보리’의 효과",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102232.html",
+     "t": "2026-12-13T06:02:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "“케이크 먹고도 혈당 걱정 더는 법”… 최화정 추천한 ‘뒤꿈치 들기’",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102090.html",
@@ -76,12 +83,6 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=01994246645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-12T14:39:00+09:00",
      "by": "edaily.co.kr"
-    },
-    {
-     "title": "“혈당, 체중 관리 위해 단백질 필요”... 많이 먹으면 오히려 당뇨병 ...",
-     "link": "https://kormedi.com/?p=2923725",
-     "t": "2026-12-12T14:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -129,7 +130,7 @@
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 15,
+   "count": 14,
    "angles": [
     "부작용",
     "먹는 법",
@@ -180,6 +181,12 @@
    ],
    "items": [
     {
+     "title": "자몽주스 마시고 약 먹었다가…근육 손상에 혈압 까지 떨어질 수도",
+     "link": "https://www.segye.com/newsView/20261130510410?OutUrl=naver",
+     "t": "2026-12-13T05:35:00+09:00",
+     "by": "segye.com"
+    },
+    {
      "title": "아침에 ‘이 음식’ 먹으면 혈압 뚝 떨어진다? 혈압 관리에 좋은 아침 ...",
      "link": "https://kormedi.com/?p=2922605",
      "t": "2026-12-12T22:06:00+09:00",
@@ -202,12 +209,6 @@
      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503411",
      "t": "2026-12-11T15:30:00+09:00",
      "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "파킨슨병약·고 혈압 약 병용하자 방사선에 버티던 종양 줄어",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631000",
-     "t": "2026-12-11T13:56:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -334,48 +335,6 @@
    ]
   },
   {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "에 좋은",
-    "부작용",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "혈압·콜레스테롤 관리 로 합병증 예방 [헬스]",
-     "link": "https://www.mk.co.kr/article/12226289",
-     "t": "2026-12-12T21:01:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "“뜻밖의 콜레스테롤 개선 효과”… 운동 후 ‘사우나’ 하면 좋아",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102396.html",
-     "t": "2026-12-11T20:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "[고지혈증의 경고 4] 콜레스테롤 높으면 심장이 위험하다",
-     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215292",
-     "t": "2026-12-11T15:16:00+09:00",
-     "by": "100ssd.co.kr"
-    },
-    {
-     "title": "겨울에 달라지는 콜레스테롤… 심혈관 질환자, 관리에 더 신경써야",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101289.html",
-     "t": "2026-12-11T13:13:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "중년기에 체중 5% 넘게 줄여 유지한 과체중 성인, 62세 혈압·콜레스테롤...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630566",
-     "t": "2026-12-10T18:18:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "고혈압",
    "kind": "질환·증상",
    "count": 7,
@@ -413,6 +372,48 @@
      "link": "https://www.nongmin.com/article/20261209500137",
      "t": "2026-12-10T19:10:00+09:00",
      "by": "nongmin.com"
+    }
+   ]
+  },
+  {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "에 좋은",
+    "효능",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "혈압·콜레스테롤 관리 로 합병증 예방 [헬스]",
+     "link": "https://www.mk.co.kr/article/12226289",
+     "t": "2026-12-12T21:01:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "“뜻밖의 콜레스테롤 개선 효과”… 운동 후 ‘사우나’ 하면 좋아",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102396.html",
+     "t": "2026-12-11T20:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "[고지혈증의 경고 4] 콜레스테롤 높으면 심장이 위험하다",
+     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215292",
+     "t": "2026-12-11T15:16:00+09:00",
+     "by": "100ssd.co.kr"
+    },
+    {
+     "title": "겨울에 달라지는 콜레스테롤… 심혈관 질환자, 관리에 더 신경써야",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101289.html",
+     "t": "2026-12-11T13:13:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "중년기에 체중 5% 넘게 줄여 유지한 과체중 성인, 62세 혈압·콜레스테롤...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630566",
+     "t": "2026-12-10T18:18:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },

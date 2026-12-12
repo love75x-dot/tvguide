@@ -1,45 +1,45 @@
 {
- "updated": "2026-12-13T05:10:51.933836+09:00",
+ "updated": "2026-12-13T06:10:49.640717+09:00",
  "all": [
   {
    "name": "해킹",
    "count": 38,
    "items": [
     {
+     "title": "[인공지능 줌인] AI가 허문 해킹의 문턱…기업 넘어 고액 자산가 노린다",
+     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196092",
+     "t": "2026-12-13T06:06:00+09:00",
+     "by": "wikileaks-kr.org"
+    },
+    {
+     "title": "해킹 사고로 국내외 IPO 철회·연기… 기업 자금조달 변수 된 사이버보...",
+     "link": "https://biz.chosun.com/it-science/ict/2026/12/13/OXFVKVX4HFG5ZGMMAF5S562UBM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-13T06:02:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "MS 웹서버 노린 고위험 취약점 악용…멈추지 않는 AI 해킹",
+     "link": "https://www.ddaily.co.kr/page/view/2026121116182737879",
+     "t": "2026-12-13T06:00:00+09:00",
+     "by": "ddaily.co.kr"
+    },
+    {
+     "title": "[심층] NHN클라우드 광주센터 해킹 , 공공망 직접 점검… 민간 70%·리전 ...",
+     "link": "https://www.economytalk.kr/news/articleView.html?idxno=425843",
+     "t": "2026-12-13T05:30:00+09:00",
+     "by": "economytalk.kr"
+    },
+    {
      "title": "풀무원 해킹 , 57만 명 개인정보 유출 …공동현관 비밀번호도 5,800건",
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210207",
      "t": "2026-12-13T02:52:00+09:00",
      "by": "dailysecu.com"
-    },
-    {
-     "title": "[단독] 언론중재위원회 전자신청시스템 해킹 …OS 취약점 악용해 DB 접근",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210204",
-     "t": "2026-12-13T02:02:00+09:00",
-     "by": "dailysecu.com"
-    },
-    {
-     "title": "행복ICT 해킹 피해 확대…세종로컬푸드 농가 개인정보 ·정산계좌 유출 ...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210203",
-     "t": "2026-12-13T01:50:00+09:00",
-     "by": "dailysecu.com"
-    },
-    {
-     "title": "NHN와플랫, API 해킹 ...이름·주소·생년월일 등 10종 유출",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028902",
-     "t": "2026-12-12T22:58:00+09:00",
-     "by": "nbntv.co.kr"
-    },
-    {
-     "title": "AI 해킹에 일상 마비되면…현금부터 비밀번호까지 '생존법'",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092679",
-     "t": "2026-12-12T21:49:00+09:00",
-     "by": "jnilbo.com"
     }
    ]
   },
   {
    "name": "유출",
-   "count": 36,
+   "count": 32,
    "items": [
     {
      "title": "풀무원 해킹 , 57만 명 개인정보 유출 …공동현관 비밀번호도 5,800건",
@@ -111,8 +111,20 @@
   },
   {
    "name": "모두",
-   "count": 21,
+   "count": 22,
    "items": [
+    {
+     "title": "내주 출시 하는 ‘모두의 AI ’…에이전트 범람 속 무사 안착할까",
+     "link": "https://www.ekn.kr/web/view.php?key=20261212026292361",
+     "t": "2026-12-13T06:00:00+09:00",
+     "by": "ekn.kr"
+    },
+    {
+     "title": "李대통령 “외산 의존 않는 ‘모두의 AI ’, 함께 잘 키워가자”",
+     "link": "https://www.dt.co.kr/article/12100253?ref=naver",
+     "t": "2026-12-13T05:20:00+09:00",
+     "by": "dt.co.kr"
+    },
     {
      "title": "전 국민 무료 '모두의 AI ' 15일 출시 …李 대통령 \"우리 모두의 아이, 함...",
      "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322046",
@@ -130,18 +142,6 @@
      "link": "https://www.ikbc.co.kr/article/view/kbc202612120048",
      "t": "2026-12-12T21:18:00+09:00",
      "by": "ikbc.co.kr"
-    },
-    {
-     "title": "이 대통령 “‘모두의 AI ’는 우리 모두의 아이, 함께 잘 키워가자”",
-     "link": "https://www.khan.co.kr/article/202612122101001",
-     "t": "2026-12-12T21:01:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "이재명 \"모두의 AI , 함께 잘 키워가자\"…15일 국민 서비스 출시",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092675",
-     "t": "2026-12-12T20:49:00+09:00",
-     "by": "jnilbo.com"
     }
    ]
   },

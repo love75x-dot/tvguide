@@ -1,11 +1,10 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-13 05:10 (한국 시간)
+갱신: 2026-12-13 06:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - "시청률 30%→4%, 식상한 예능 추락" 궁지에 몰린 나영석 사단 (기사 1건) https://news.nate.com/view/20261212n09095
 - "또 백수 됐다" 톱모델 이기용, 설거지 일자리마저 잃고…안타까운 근... (기사 1건) https://news.nate.com/view/20261212n10416
-- 이승기 폭로 "나 '1박2일' 회식 한번도 안 불러" 강호동 해명 들어보니... (기사 3건) https://news.nate.com/view/20261212n09889
+- 이승기 폭로 "나 '1박2일' 회식 한번도 안 불러" 강호동 해명 들어보니... (기사 4건) https://news.nate.com/view/20261212n09889
 - 박하선, '명품 패션' 저격이 우스울 정도…머리부터 발끝까지 C사 세... (기사 2건) https://news.nate.com/view/20261212n10158
-- '놀뭐' 투투 재현에…황혜영 "오늘 故 김지훈 기일, 보고 싶다 이눔아... (기사 2건) https://news.nate.com/view/20261212n10148
 - 변우석→유재석·김종국 총출동…지예은♥바타, '연말 시상식' 방불케 한 ... (기사 6건) https://news.nate.com/view/20261212n09731
 - 아시아나 모델만 6년 했는데…고원희, 통합 앞두고 받은 메시지 (기사 1건) https://news.nate.com/view/20261212n09353
 - 다행이다, 아이유 SNS 초기화 사태 홍보 맞았다…다시 활동 재개 [MD이... (기사 1건) https://news.nate.com/view/20261212n10068
@@ -21,8 +20,13 @@
 - 이연희, 2살 딸둔 엄마 맞아?…똑 단발+민낯 리즈 미모 갱신 (기사 1건) https://news.nate.com/view/20261212n09248
 - '정숙 파혼' 20기 영호 '나솔사계' 컴백…"첫째날 뽀뽀" 화끈하네[스타이슈... (기사 1건) https://news.nate.com/view/20261212n09888
 - '연하남♥' 김새롬, 재혼 한 달 만에 시어머니에 사과…왜? "죄송합니다" (기사 1건) https://news.nate.com/view/20261212n10070
+- 눕고, 엎드리고…AOA 지민, 란제리만 입고 침대 위 과감 포즈 (기사 1건) https://news.nate.com/view/20261212n06710
 
 ## 최근 연예 기사
+- 이승기 "나만 빼고 매주 삼겹살에 소주?"…`1박2일` 때 강호동·이수근 왕따(?) 전말 [아형] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwMmthX3lxUVJOY1NfNTBnakFSeHdudUJWbUt3cEdnMkdxQmhtY3RIUXVZRzFmY3VHOGw2TnBhVXhRVjhGV2dGWUpianFHUWFFdV84Rm42MGRUNkkySzZvcG14eXBGdw?oc=5
+- 하정우♥차정원, 장기 연애 끝에 결혼…김남길 사회에 성시경·잔나비 축가 (뉴스1) https://news.google.com/rss/articles/CBMiZEFVX3lxTE80X0J1THA5YXNYc0tmNmM2M3VkdjUzeEp2RmZ4Z0lWbmVRR0VCRVkwbml1SjByQU5wdjBXZWtBUkZPN3lNcGlNSEdQY0RiSkdGd1V4RWVGeklHS2dPRWN6ODNQa2U?oc=5
+- 이승기 "결혼 후 방귀쟁이 됐다"…호감 이미지 벗어던진 `폭탄` 발언 [아형] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE50T1BSd3RpZGE4MktJb25NNzREckpYUXdaUkVQSXlKMXJXamExM2xJZ01iVkFQeXllTEEyOTVTLUx5WVV1U2ZhOFlVN0w0OGdzcWV5RmxRM0pBenlabjNCcTltSVRIZw?oc=5
+- 방송 도중 긴급체포, 초유의 사태… 대타 투입 했지만 결국 조기종영한 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pZnVuMjJSUTJBXzhYbjVyZC1QRFBHUkJrNjJzbVJUSmh6cHdoQktoQjJzRzQ3d2xGSmJZRGtUY0lWTTVoMTR6WXZucEd5SlhGdWhmVkRB?oc=5
 - 하정우♥차정원, 오늘(13일) 세기의 결혼식…김남길·주지훈 사회에 성시경·잔나비 축가 [MD투데이] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WaW1VbExJbkRWR21hTnNlandBMXdsQzVhcGRRS2I4eE1WM2ltSE9LaGxnMkFFR0c2QWZYZmgxOGpWc0ZJRTRldllwdzB5WWYwUFRNUWdMZDlGZEh5Nm12MEVRUWd3dw?oc=5
 - "열 번째 겨울" 하정우♥차정원 결혼식, 김남길·주지훈 사회→스타 하객 총출동 [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1nTnVDMTNKUWlLX1JSS0FwYXJJRzVWWUpYb19sUW9XMzVHbGlqYzdURFlsNl9tcUJqQUpiZ1N3QlhKRFY3QTZUTklCbHgxeVliR3BpZE1NVGh1T2lTVl9XM1hCWlUxcmNBNEIwbUdaRGhrUzQ?oc=5
 - [유석재의 돌발史전 2.0] 1993년 KBS ‘연개소문 실종 사건’의 전말 (조선일보) https://news.google.com/rss/articles/CBMilAFBVV95cUxQRkJTSXpOcUxsWV9lRm90TlJBbkVWUFE0LW95QjRYZUp0RXlwWmFHSFVsTlQ4WGczSXF2WV93T0w4SVJMdU5SRWdaalJWckxmU0thb1J3QWlTdEZRVjllaXF5RnI2MGZWdnBmOW9pRmUtVDBHM0FfeWMzYlltY3VVMi1wVEZXZWhDTHdCb0ZkM0RUM2lD?oc=5
@@ -49,7 +53,3 @@
 - 전현무, 하정우 결혼식 초대 못 받았다…황보라 “제가 초대하겠다” (iMBC 연예) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YYm12M2k2R1BjT0VCWHh4Y2h6RE85aVBuVlYyWnJLeXBmdS1VdF9sYy1Ram85SnRkUlJ4X2RIaHVVNDhqM0I2MGhVZHV6UG1RMGk2Ug?oc=5
 - 변진섭 아는 형님 발라드 황제 비화 공개 (판다랭크) https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wLWxySUNObmdjWHBZLW1vSDJNQlp2eHZ0QkRZLWVfc3pGY0JqVDFWcmdnSUpNeWotUy1tZ2RfRXJOSkZNbXhQVFJzalh4WkRuYVpTQzJrekVwa3VrWW52aHZTR2ctZw?oc=5
 - [TF초점] '복면가왕', 장수 예능의 이유 있는 변신 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aSl9SdFVUbEl5QVlCYWtNcVZ2RWtsRnp4MXo2RE16UXNGTUJuUW1kWlVXY2JwdEVNSkxZNm40SThHNnpUMHIycGN1STNIckxJN000dXNQZklSVTd30gFXQVVfeXFMTV82Z2REay0zV1RQd3RXdFhjOXB2Unl4ZE9raTQ5UHpMTmlfNzM4OThOM0JGblZQY0xKREdKR1JhMGtYS0xrYkJWeTl6cXl6R1NoNng4V1Zj?oc=5
-- 송혜교 "공유 첫인상? 연예인 보는 느낌" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxaERiWXREc0ZTT1M5dnJUVkptczN6Z1YyX3lKWXlqWEFHWUd3MG1tbTN0RHFOWEtDSW15MDg5WEZFRUJaVXJkZWVYRy1veGgycWVNWi0wWENjeWwyNjhqbdIBeEFVX3lxTE1Ral92Njl1LUdvRkx0Y2NFcXFVZFJGdzI1SnFkNHJvSE45WXFSTU9sV0RXYzB2Slo3RERBNFZBX2lXamlGUmZSSFZXMXlfR2xhOHVuendyeEV6WEdRU0dQYmVmUFczT1FmQTY2dmtWRXBlbWh5T09ncA?oc=5
-- 개리 "연예계 싸움 최강자? 오반·이재윤" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4M2ZoYkswMFFEWXEtOXpScURyYjlyX1JDcUR4YTI3S05nSGZvaXhoam10R28wclg0RWJuZjdHYjRvNXNMdjl0ZDloWC0zYV9SZnRkVWRzSXgxdzZWdW5iZdIBeEFVX3lxTFBCYjYybDZ5eGRva2FLcGREX3RFcWdjeTgyTFh2NWU2Y2d0aFBuellka1VtZGs1T09hOXNHODRYRHVLS2lzSmpTai1ZZXZRZkZHdGFsQ0d6SWZwT3F0cm9jTHQ2SHhlTlJTS1IzSG1RUkJjWWlVdVc3QQ?oc=5
-- 재벌남과의 로맨스 어쩌나…中 숏드라마 20만 건 삭제에 업계 '비상' (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUX0tvMjhNZnBNbkhjeVRIWHBWa094TmdmczFjMGQwLWJKbzg5YXoyTVBqWmRNdFpLTjlaYU9QNWMwYVlSWjVTbDB5VnhCcDktSXNXMTRzRHhKa2wtUENicNIBeEFVX3lxTE1LSVhYUldJSWh5OUF0azhhNW54dkZQY3k1VmtEZ1NhdkZ1RTVkRXFVX3FjdFJEZnRLSnI4VmhxYWpnSnJKaEsxYzhYOHJoeDk2djFYNTB5UUZCajY2R3cxQ3FrbGFIdkY0SF9nYS1wTDBIamtXcGFZUg?oc=5
-- 최미나수, 미니원피스로 뽐낸 각선미…발레·필라테스로 체력 관리 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwWjVKZ3g2SlN3NjV4Yl9lajlUa2kxRDZPTWpLdVp3SjRjV2Fkckk0MG84cVNMU2F2UGM0YkJZTERYWk5lQ0MyZUhIdi1FajZYVWpNU3JFYUhsUFh2bEdwdtIBeEFVX3lxTE05UDNkLXFDanpWSkkybTJPdUdRUThuQ2lDeHg1YmZjQkNZd2w0RnZpYVhNeVotZ2FjNWgxQ0E4WlZQb04zdjNCRlVPZHpzdzR2azN4QlNpdXMyN2Ffdm5HblJjcV81ZEFueXptYmhwUWptLU9rTWFEcw?oc=5

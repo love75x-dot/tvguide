@@ -1,20 +1,20 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-13 23:10 (한국 시간)
+갱신: 2026-12-14 00:10 (한국 시간)
 ## 지금 화제인 선수·팀
 - **안세영** (기타 종목, 기사 145건) · 많이 다룬 방향: 경기 결과, 부상
-- **K리그** (축구, 기사 79건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상, 이적·계약
-- **이강인** (축구, 기사 54건) · 많이 다룬 방향: 경기 결과, 부상, 이적·계약, 대표팀
-- **손흥민** (축구, 기사 48건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
-- **김도영** (야구, 기사 42건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
-- **구자욱** (야구, 기사 36건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **K리그** (축구, 기사 78건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상, 이적·계약
+- **이강인** (축구, 기사 70건) · 많이 다룬 방향: 경기 결과, 부상, 이적·계약, 대표팀
+- **손흥민** (축구, 기사 49건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
+- **김도영** (야구, 기사 40건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
+- **구자욱** (야구, 기사 35건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **KBO** (야구, 기사 19건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
-- **이정후** (야구, 기사 16건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **이정후** (야구, 기사 17건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **김민재** (축구, 기사 15건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
 - **황희찬** (축구, 기사 12건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **라건아** (농구, 기사 10건) · 많이 다룬 방향: 경기 결과
 - **김연경** (배구, 기사 8건) · 많이 다룬 방향: 대표팀
+- **피겨** (기타 종목, 기사 8건)
 - **V리그** (배구, 기사 7건)
-- **피겨** (기타 종목, 기사 7건)
 - **허수봉** (배구, 기사 6건) · 많이 다룬 방향: 경기 결과
 
 ## 지금 스포츠 이슈
@@ -22,55 +22,55 @@
    - 서승재-김원호, 배드민턴 왕중왕전 2연패 달성…결승서 중국 조 완파 https://www.mediapen.com/news/view/1144453
    - 서승재·김원호, 배드민턴 왕중왕전 2연패…세계 최강 위용 되찾았다 https://www.mediafine.co.kr/news/articleView.html?idxno=96880
    - '타이틀 방어 성공' 배드민턴 서승재-김원호, 왕중왕전 2연패 https://www.maniareport.com/view.php?ud=202612132004042183dad9f33a29_19
-2. **김도영** (언론사 35곳)
+2. **김도영** (언론사 34곳)
+   - KIA 김도영, 연봉 8억 원 재계약...역대 6년 차 최고액 https://www.ytn.co.kr/_ln/0107_202612132341127556
    - ‘연봉 8억’ 김도영…또 이정후 넘었다 https://sports.khan.co.kr/article/202612132300006?pt=nv
    - “ 이정후 도 넘었다” 김도영, 연봉 220% 폭등…단숨에 8억 원! https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737408&ref=A
-   - KIA 김도영, 연봉 8억 원 계약…역대 6년 차 최고 https://www.ikbc.co.kr/article/view/kbc202612130038
 3. **대한항공** (언론사 23곳)
    - 공격 성공률 73.33%! 케트진스키, 대한항공 2연승 견인 https://www.nocutnews.co.kr/news/6620957?utm_source=naver&utm_medium=article&utm_campaign=20261213205553
    - 대한항공, OK저축은행 3-0 완파하고 2연승...케트진스키 23점, https://www.maniareport.com/view.php?ud=202612131601401699dad9f33a29_19
    - '케트진스키 23점' 대한항공 2연승... 여자 부 정관장은 5연패 탈출 https://www.ytn.co.kr/_ln/0107_202612131946072522
-4. **정관장** (언론사 23곳)
+4. **정관장** (언론사 24곳)
+   - 5연패에 허덕이던 정관장의 반란, 선두 GS칼텍스 무너뜨렸다…부키리치... http://www.osen.co.kr/article/G1112923118
    - '자밀 워니 8,130점 SK 구단 통산 최다 득점자 우뚝' SK, 선두 정관장 꺾... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436648
    - 프로농구 정관장, 소노 꺾고 3연승…5명이 두 자릿수 득점 https://www.yna.co.kr/view/PYH20261212040800007?input=1196m
-   - 정관장, 길었던 5연패 늪 탈출!…블로킹 15개로 실바 제압 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737407&ref=A
-5. **안세영** (언론사 20곳)
+5. **안세영** (언론사 21곳)
+   - 안세영 다시 시작이다 https://www.joongang.co.kr/article/25487126
    - '결승에 없다' 우리도 낯선데 안세영 은 어떨까…"죄송합니다, 쉽게 무너... https://www.spotvnews.co.kr/news/articleView.html?idxno=1025064
    - '시즌 11승 최대 우승 타이·57연승' 대업에도, 안세영 "허무하고 아쉬워... https://www.newspim.com/news/view/20261213000148
-   - 안세영 →야마구치→천위페이 모두 격파! 中 왕즈이, 선배 천웨페이 꺾고... https://www.mydaily.co.kr/page/view/2026121321162694796
-6. **1위** (언론사 19곳)
-   - 라건아, KBL 역대 필드골 성공 1위 대기록 작성 https://www.newsis.com/view/NISI20261213_0021567077
-   - "체력 문제는 핑계" 다시 한 번 강조한 이영택 GS칼텍스 감독…1위 유지... https://www.mydaily.co.kr/page/view/2026121321455876940
-   - 세계 1위의 저력! 서승재·김원호, 배드민턴 왕중왕전 2연패 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737411&ref=A
+6. **이강인** (언론사 20곳)
+   - 이강인 골대 강타·자책골 유도…아틀레티코, 발렌시아와 2-2 무승부로 ... https://www.topstarnews.net/news/articleView.html?idxno=16300132
+   - 아틀레티코 이강인 , 자책골 유도‥팀은 발렌시아와 2-2 무승부 https://imnews.imbc.com/news/2026/sports/article/10000242_36946.html
+   - 이강인 골대 불운…아틀레티코, 발렌시아와 2-2 비겨 4 경기 무승 https://www.yna.co.kr/view/AKR20261214000200007?input=1195m
 
 ## 최근 24시간 스포츠 소식
-- '결승에 없다' 우리도 낯선데 안세영 은 어떨까…"죄송합니다, 쉽게 무너... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025064
-- 동양인 최초 NHL 누빈 백지선 “매년 새로운 도전 즐거워”[이헌재의 인... (donga.com) https://www.donga.com/news/Opinion/article/all/20261213/135192402/2
-- 이강인 , 친정 발렌시아에 골대 강타·자책골 유도…아틀레티코 전반전 ... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=851718
-- ‘연봉 8억’ 김도영…또 이정후 넘었다 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612132300006?pt=nv
-- 'ATM 레전드' 그리즈만이 지켜보는 가운데 존재감 뽐냈다! 이강인 , 친정... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700601
-- 11골 난타전 재현하나…' 이강인 1골대 1자책골 유도' 아틀레티코, 전반... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102246
-- 친정팀에 비수 꽂는 자책골 유도… 韓 에이스 이강인 , 날카로운 킥으로... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=314866
-- '와' 이강인 , '중거리 슛 골대 강타→환상 크로스→자책골 유도' 미쳤다... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121321071910926
-- [속보] 이강인 환상적 왼발 크로스, '친정팀' 발렌시아 자책골 유도...빛... (tf.co.kr) https://news.tf.co.kr/read/soccer/2400454.htm
-- 하나금융, 골프대회 나눔으로 안산에 8천만원 기부 (thedailypost.kr) https://www.thedailypost.kr/news/articleView.html?idxno=117901
-- '라건아, KBL 역사 되다' 승승승승 가스공사, KCC 완파→현대모비스, KT ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121319281436856
-- "뚱뚱하다, 살 좀 빼!" 감독이 대놓고 지적→'스트레스로 은퇴 고민' 女... (xportsnews.com) https://www.xportsnews.com/article/2228597
-- '시즌 11승 최대 우승 타이·57연승' 대업에도, 안세영 "허무하고 아쉬워... (newspim.com) https://www.newspim.com/news/view/20261213000148
-- '미친 왼발' 이강인 골대 불운, 자책골 유도하며 풀었다…옛 스승과 친... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102245
-- 라건아, KBL 역대 필드골 성공 1위 대기록 작성 (newsis.com) https://www.newsis.com/view/NISI20261213_0021567077
-- '자밀 워니 8,130점 SK 구단 통산 최다 득점자 우뚝' SK, 선두 정관장 꺾... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436648
-- 손흥민 초대박, 생애 두 번째 기회 찾아온다...'11년 인연' 요리스 전격... (sportschosun.com) https://www.sportschosun.com/football/2026-12-13/202612130100079020006067
-- 서승재-김원호, 배드민턴 왕중왕전 2연패 달성…결승서 중국 조 완파 (mediapen.com) https://www.mediapen.com/news/view/1144453
-- [라이선스 특집] 박앤파트너스 - 英 스포츠웨어 '카스토어', 의류·신발... (apparelnews.co.kr) http://www.apparelnews.co.kr/news/news_view/?idx=229604
-- 이겼다! (segye.com) https://www.segye.com/newsView/20261213508217?OutUrl=naver
-- 강등 문턱서 살아난 광주… K리그 1 잔류 (segye.com) https://www.segye.com/newsView/20261213508210?OutUrl=naver
-- 승률 97.3%… 땀으로 쓴 ‘셔틀콕 드라마’ (segye.com) https://www.segye.com/newsView/20261213508200?OutUrl=naver
-- 국가 대표팀 제자 김민재 있었는데…클린스만 쓴소리 "뮌헨다운 수비 아... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700599
-- 김호령·박동원은 어디로, 1000억원은 식은 죽 먹기? FA 누적 817억원 돌... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121321104185777
-- "한국 최강자 잡고 일본 에이스도 격파"…천위페이 시대 끝났다 "중국 간... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025066
-- "내년 목표는 국가대표" 서재민, 'K리그1 정상급 MF'는 2027년 태극마크... (sportschosun.com) https://www.sportschosun.com/football/2026-12-13/202612130100067710005156
-- "체력 문제는 핑계" 다시 한 번 강조한 이영택 GS칼텍스 감독…1위 유지... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121321455876940
-- '강강강양양양강양양양강양양강양' GG 독주 23세 한화 선수가 깼다, 강민... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121314435756611
-- 서승재·김원호, 배드민턴 왕중왕전 2연패…세계 최강 위용 되찾았다 (mediafine.co.kr) https://www.mediafine.co.kr/news/articleView.html?idxno=96880
-- '타이틀 방어 성공' 배드민턴 서승재-김원호, 왕중왕전 2연패 (maniareport.com) https://www.maniareport.com/view.php?ud=202612132004042183dad9f33a29_19
+- 이강인 골대 강타·자책골 유도…아틀레티코, 발렌시아와 2-2 무승부로 ... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16300132
+- 일본 1-0 무너뜨렸는데…프랑스 또 침몰했다, U-17 월드컵 3위 결정전서... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102249
+- 대학축구의 든든한 동반자들, 아워스포츠네이션·사커비·스타스포츠·... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780669
+- 아틀레티코 이강인 , 자책골 유도‥팀은 발렌시아와 2-2 무승부 (imnews.imbc.com) https://imnews.imbc.com/news/2026/sports/article/10000242_36946.html
+- 크래프톤 'PGC 2026', TWIS 바툴린스 "우리가 얼마나 강한지 증명했다" (gamevu.co.kr) https://www.gamevu.co.kr/news/articleView.html?idxno=63170
+- 이정후 넘은 8억 슈퍼스타, 유격수 최초 홈런-타율-타점왕 정조준...달성... (osen.co.kr) http://www.osen.co.kr/article/G1112922836
+- 이강인 골대 불운…아틀레티코, 발렌시아와 2-2 비겨 4 경기 무승 (yna.co.kr) https://www.yna.co.kr/view/AKR20261214000200007?input=1195m
+- 이강인 자책골 유도했지만…AT 마드리드, '10명' 발렌시아와 무승부 (news1.kr) https://www.news1.kr/sports/overseas-soccer/6385275
+- '최다 드리블 성공' 이강인 , 골대 맞히는 슛에 자책골 유도까지! 그러나... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=217944
+- 또 한화 출신 'WS 우승자' 나오나, 메츠 FA 폭풍 영입에 기대감 폭발 "구... (osen.co.kr) http://www.osen.co.kr/article/G1112923036
+- 강릉서 30년 일군 화훼농가 잿더미… 피해 확산 (kado.net) https://www.kado.net/news/articleView.html?idxno=2091082
+- 강릉 공직사회 지역 상권 이용 앞장… 온 골목 응원 릴레이 확산 (kado.net) https://www.kado.net/news/articleView.html?idxno=2091080
+- 5연패에 허덕이던 정관장의 반란, 선두 GS칼텍스 무너뜨렸다…부키리치... (osen.co.kr) http://www.osen.co.kr/article/G1112923118
+- '韓 에이스' 이강인 친정팀 발렌시아 울렸다! 날카로운 크로스로 자책골... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1735109
+- "예의와 관련된 부분" 지면서 도발하면 누가 당하나 → 전혀 안 통했다... (sportschosun.com) https://www.sportschosun.com/volleyball/2026-12-13/202612130100077550005959
+- ‘지도자 자질’ 향상…한국야구 발전 위한 첫 번째 과제 [김대호의 야... (tf.co.kr) https://news.tf.co.kr/read/baseball/2400335.htm
+- 안세영 다시 시작이다 (joongang.co.kr) https://www.joongang.co.kr/article/25487126
+- 14개 구단 시대 여는 K리그 1…새 얼굴은 없었다 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261213505954
+- 감독에게만 책임 묻는 K리그 ... 존중도 책임도 사라졌다 [이영규의 비욘... (tf.co.kr) https://news.tf.co.kr/read/soccer/2400384.htm
+- 나서기 싫어하는 과묵남, 최정이 달라졌다 (joongang.co.kr) https://www.joongang.co.kr/article/25487138
+- 누구도 한 적 없는 점프 성공…말리닌, 피겨 그랑프리 4연패 (joongang.co.kr) https://www.joongang.co.kr/article/25487132
+- [공식발표]LA FC 대격변! '손흥민 주장 임명' 현실화, 우승 정조준 시나... (sportschosun.com) https://www.sportschosun.com/football/2026-12-13/202612140100077910005981
+- '통한의 골대 강타+자책골 유도' 이강인 , 아쉬운 침묵...ATM, '7번 레전드... (osen.co.kr) http://www.osen.co.kr/article/G1112923116
+- [라리가 REVIEW] 'ATM 레전드' 그리즈만 앞에서 존재감 뽐낸 이강인 …친... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700605
+- '이럴 수가' 이강인 '자책골 유도+최다 슈팅+최다 드리블 성공'에도 못 ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121323180178262
+- '오랜만에 풀타임' 이강인 , 상대 자책골 유도 활약! 그러나 ' 이강인 더비... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=217943
+- 15경기 만에 '풀타임' 활약했다… 韓 에이스 이강인 , 자책골 유도하며 ... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=314867
+- 친정팀과 은사, 그리고 그리즈만... 이강인 의 특별한 90분 ' 이강인 더비' (tf.co.kr) https://news.tf.co.kr/read/soccer/2400455.htm
+- 이강인 ‘환상적인 크로스→자책골 펑’ 친정 팀에 비수 꽂았다! AT·마... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612132356003?pt=nv
+- [laliga.review] ' 이강인 없었으면 큰일날 뻔' 1골대 1자책골 유도 맹활약... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102248

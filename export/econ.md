@@ -1,79 +1,78 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-13 23:10 (한국 시간)
+갱신: 2026-12-14 00:10 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 17곳)
+   - ‘속초~고성’ 고속도로 반드시 뚫는다⋯3차 건설계획 발표 https://www.kwnews.co.kr/article/20261211500146
+   - [광주 버스 임시터미널 어디로] 대중 교통망 도 손봐야 http://www.gjdream.com/news/articleView.html?idxno=675077
    - 양산도시 철도 31일 개통… 새 교통 시대 http://www.gnmaeil.com/news/articleView.html?idxno=600788
-   - R)청주국제공항 철도 허브로.. 10개 노선 집결 http://news.mbccb.co.kr/home/sub.php?menukey=61&mod=view&RECEIVE_DATE=20261213&SEQUENCE=0112
-   - 원주, 철도망 이어 하늘길 국가계획 반영.. 후속조치 착수 https://www.mbceg.co.kr/post/142909
-2. **부동산 호재** (언론사 22곳)
-   - 유경현 경기도의원, 구도심-신도시 교통격차 해소 교통정책 방향 제안 https://www.m-i.kr/news/articleView.html?idxno=2030372
-   - LH, 광명시흥 신도시 혁신 아이디어 공모… AI 전문인력 육성도 https://www.newscj.com/news/articleView.html?idxno=3457154
-   - 여의도 삼부아파트, 최고 59층 주거•업무단지 재건축 http://www.hansbiz.co.kr/news/articleView.html?idxno=893463
+2. **부동산 호재** (언론사 19곳)
+   - '15년 염원 결실' 속초 중앙동 재개발 탄력 https://www.kado.net/news/articleView.html?idxno=2091077
+   - 정연권 신도시 종합건설 대표 성금 지정 기탁 https://www.kado.net/news/articleView.html?idxno=2091079
+   - 울산 첫 소규모주택정비사업 1년째 지지부진 https://www.ksilbo.co.kr/news/articleView.html?idxno=1075090
 3. **정책브리핑** (언론사 5곳)
    - 스마트 해양치안 시대 연다...해경청, 인공지능 전환(AX) 성과공유회 개최 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793458&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-12&endDate=2026-12-12&srchWord=&period=
    - 해양경찰청-한국선급 맞손... 현장업무 중심 협력 분야 확대 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793456&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-12&endDate=2026-12-12&srchWord=&period=
    - 해경청, 현장 밀착형 예방활동으로해양 마약범죄 선제 차단 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793455&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-12&endDate=2026-12-12&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 21곳)
-   - 中 '로봇 두뇌' 인력난에...2년차 연봉 천정부지 https://www.irobotnews.com/news/articleView.html?idxno=50067
-   - 내년 국민연금 보험료율 10%로 인상 …내 월급서 얼마나 더 빠질까 https://www.kyeonggi.com/article/20261213580435
-   - [사설] 미래대응기금, 생활비 부담 줄이는 데 써야 http://www.gnmaeil.com/news/articleView.html?idxno=600864
-5. **재산 세수** (언론사 7곳)
-   - 한국, 재산 세수 비중 3년 연속 OECD 1위…‘세금 편식’ 여전 https://www.khan.co.kr/article/202612132101005
-   - [사설] 재산 관련 세수 1위, 이동 제약한다는 OECD 지적 https://www.fnnews.com/news/202612131919178029
-   - 韓 재산 세수 비중, 3년째 OECD 1위 https://www.hankyung.com/article/2026121367891
-6. **코스피** (언론사 12곳)
-   - 외국인 다시 떠난 코스피…반도체주 운명 달린 ‘오라클·마이크론’ [... https://biz.heraldcorp.com/article/10967115?ref=naver
-   - "5개월 만에 반토막 난 코스피 , 바닥 지났을 확률 50% 이상"…세무사의... https://www.newsis.com/view/NISX20261213_0003906616
-   - 삼성전기, 코스피 급락 속 8.21% 하락…3분기 영업이익은 165.5% 증가 https://www.cbci.co.kr/news/articleView.html?idxno=635884
-7. **직장인** (언론사 12곳)
-   - 내년 국민연금 더 낸다...소득 300만원 직장인 15만원·자영업자 30만원 https://www.mt.co.kr/economy/2026/12/13/2026121322190546170
-   - 내년 국민연금 보험료율 10%로 인상…월 300만 원 직장인 연 9만 원·자영... https://www.fnnews.com/news/202612132134488981
-   - 직장인 5명 중 1명 "회사 희망퇴직 계획·추진"…경제 성장 전망에도 감... https://www.topstarnews.net/news/articleView.html?idxno=16300078
-8. **부동산** (언론사 12곳)
-   - 서울 아파트값 하락 전환…강원 부동산 시장 ‘영향’ https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737425&ref=A
-   - 李 “ 부동산 투기 전수조사해 처벌-이익 환수” https://www.donga.com/news/Politics/article/all/20261213/135191989/1
-   - 李 “ 부동산 불법 투기 전수조사…전담기구 설치-투기이익 이상 환수” https://www.donga.com/news/Politics/article/all/20261213/135191989/1
-9. **국민연금** (언론사 10곳)
+4. **월급·생활 속 경제** (언론사 22곳)
+   - 춘천 대형카페서 장애인 직원 임금·퇴직금 체불 https://www.kado.net/news/articleView.html?idxno=2091152
+   - 다가오는 2026 연말정산 … 달라진 공제 혜택은 https://www.insnews.co.kr/news/articleView.html?idxno=94347
+   - [최학희의 금융경제 이야기] 부모의 집 한 채, 노후 생활비 로 이어지는... https://www.insnews.co.kr/news/articleView.html?idxno=94282
+5. **투자** (언론사 15곳)
+   - "내수 활성화가 민생"…청와대, 내년 골목상권·지방공항 집중 투자 나... https://www.kado.net/news/articleView.html?idxno=2091111
+   - 비트코인, 양자 공포 덜었지만 반등분 반납…시선은 AI 투자로 https://www.digitaltoday.co.kr/news/articleView.html?idxno=722267
+   - [사설] 美 투자 이어 자동차 압박, G20서 해결 모색을 https://www.asiatoday.co.kr/kn/view.php?key=20261213010005113
+6. **국민연금** (언론사 10곳)
+   - 국민연금만 믿다간 부족하다…50대부터 1억 만드는 노후 준비법 https://www.newsis.com/view/NISX20261211_0003905542
    - 국민연금 공단, 해외 수급자 불편 줄인다… 몽골 국가사회보험청과 MOU http://www.biztribune.co.kr/news/articleView.html?idxno=364286
    - 64세 김장훈, 기부만 200억인데…"재산 없어, 국민연금 나온다" (미우새... https://www.xportsnews.com/article/2228731
-   - 내년 국민연금 더 낸다...소득 300만원 직장인 15만원·자영업자 30만원 https://www.mt.co.kr/economy/2026/12/13/2026121322190546170
-10. **투자** (언론사 11곳)
-   - 전남광주통합특별시, 최대 20조원 통합 지원금 2차 투자 수요조사…27개... http://www.ttlnews.com/news/articleView.html?idxno=3171928
-   - “美 투자, 데이터센터 정책 내놓기 전까지 관망 필요” [투자 고수] https://www.segye.com/newsView/20261213507605?OutUrl=naver
-   - 감정가의 17%까지 추락한 수도권 농지, 규제의 역설인가 새로운 투자 기... https://www.gukjenews.com/news/articleView.html?idxno=3780632
+7. **전담기구 설치** (언론사 6곳)
+   - 이재명 대통령 " 부동산 투기 전담기구 설치, 형사처벌 등 엄벌" http://www.babytimes.co.kr/news/articleView.html?idxno=75011
+   - 이재명 대통령, 불법 부동산 투기 전담기구 설치…이익 이상 환수 https://www.gukjenews.com/news/articleView.html?idxno=3780671
+   - 李 “ 부동산 불법 투기 전수조사…전담기구 설치-투기이익 이상 환수” https://www.donga.com/news/Politics/article/all/20261213/135191989/1
+8. **금리** (언론사 11곳)
+   - 금리 뛰는데 은행주 20% 하락…월가에 뜬 ‘심상찮은 시장 신호’ https://www.joongang.co.kr/article/25487152
+   - 美 연준, 내년 금리 4.6% 전망…저신용 회사채 금리 격차 14%p 돌파 https://www.thefairnews.co.kr/news/articleView.html?idxno=97447
+   - [더페어 돋보기] 美 생산자물가·주택착공 지표 대기…내년 연준 금리 ... https://www.thefairnews.co.kr/news/articleView.html?idxno=97391
+9. **조기 집행** (언론사 4곳)
+   - 청와대, 내년 예산 825조원 조기 집행…내수·골목상권 회복 추진 https://www.gukjenews.com/news/articleView.html?idxno=3780672
+   - 임광현 "내년 예산 825조 상반기 조기 집행"…골목에 돈 돌게 한다 https://www.gokorea.kr/news/articleView.html?idxno=889089
+   - 임광현 "내년 예산, 상반기 조기 집행" https://www.fnnews.com/news/202612131826366856
+10. **재산 세수** (언론사 4곳)
+   - [사설] 재산 세수 비중 OECD 1위인데 보유세 더 늘린 정부 https://www.sedaily.com/article/20126122?ref=naver
+   - 한국, 재산 세수 비중 3년 연속 OECD 1위…‘세금 편식’ 여전 https://www.khan.co.kr/article/202612132101005
+   - [사설] 재산 관련 세수 1위, 이동 제약한다는 OECD 지적 https://www.fnnews.com/news/202612131919178029
 
 ## 신청 마감 임박
 - 중소기업계, 제조기업 AI 전환·기업승계 활성화 추진…군장병 후원활동... (마감 2027-01-06) https://www.webeconomy.co.kr/news/articleView.html?idxno=2413171
-- 성주군, 민생안정 지원금 내달 18일부터 신청 (마감 2027-02-05) https://www.seongjuro.co.kr/news/view.php?idx=61595
 
 ## 최근 24시간 소식
-- 미국 11월 생산자 물가 ·소매판매 15~16일 발표…17일엔 수출입 물가 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=851724
-- 에이브(AAVE), 기관용 GHO 발행 한도 2,500만 개 안건 가결…찬성 약 35만... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=851719
-- [1박 2일] 가죽 재킷 마니아 이기택의 굴욕…! 진짜 가죽 대신 인조 가죽... (kstar.kbs.co.kr) https://kstar.kbs.co.kr/list_view.html?idx=416811
-- 국민연금 공단, 해외 수급자 불편 줄인다… 몽골 국가사회보험청과 MOU (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364286
-- 병력절벽 시대, 여성 인재를 품는 군대로 [장명선의 이슈 와 쟁점] (womennews.co.kr) https://www.womennews.co.kr/news/articleView.html?idxno=285634
-- "증권업 자본 규모 커졌지만, 기업금융·모험자본 공급 불충분" (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=38788
-- 김장훈 소개팅녀 김수정 누구… 직업 나이는? (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182899
-- 용인시 임신 지원금 내년부터 50만원으로 인상 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3086712
-- [2026 광운대학교 산학협력단 스타트업 CEO] 소비자의 일상에 건강하고... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612136981d
-- 안도걸 의원, 국비 2526억원 확보·지역 현안 입법 성과…의정대상 수상 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2030299
-- 하남시, 48개 모든 학교와 시설 개방 협약 마무리…체육공간 확대 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2030343
-- 칠곡군, 제2회 추가경정예산안 8890억원 편성해 군의회 제출 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2030365
-- 인천시, '제5회 제물포웨이브 마켓' 상상플랫폼서 19일 개막 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2030383
-- [2026 광운대학교 산학협력단 스타트업 CEO] AI 청약 판단·입주 지원 플... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612136974d
-- 유경현 경기도의원, 구도심-신도시 교통격차 해소 교통정책 방향 제안 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2030372
-- [이용약관] 9장. 일은 남고 자리는 사라진다 (ilemonde.com) https://www.ilemonde.com/news/articleView.html?idxno=31210
-- 이찬우 NH농협금융 회장 "사회안전망 사각지대 지원 위해 포용금융 확대... (s-journal.co.kr) https://www.s-journal.co.kr/news/articleView.html?idxno=46282
-- 외국인 다시 떠난 코스피…반도체주 운명 달린 ‘오라클·마이크론’ [... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10967115?ref=naver
-- [이슈체크] 삼전닉스 시총 비중 45% 붕괴…반도체주 반등 언제? (tfmedia.co.kr) https://www.tfmedia.co.kr/news/article.html?no=209710
-- 장애 학생들과 춤추는 교사…“느리지만 성장 느낄 수 있죠” (hani.co.kr) https://www.hani.co.kr/arti/area/yeongnam/1291830.html
-- [수원대학교 창업지원단 모두의 창업] “말온트는 AI 기반 말 컨디션·건... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612136962d
-- HD현대1%나눔재단, 성가복지병원·김인권 씨에 제4회 HD현대아너상 수여 (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2407302
-- 64세 김장훈, 기부만 200억인데…"재산 없어, 국민연금 나온다" (미우새... (xportsnews.com) https://www.xportsnews.com/article/2228731
-- [수원대학교 창업지원단 모두의 창업] “가족이 모실 곳을 미리 비교하... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612136960d
-- 내년 국민연금 더 낸다...소득 300만원 직장인 15만원·자영업자 30만원 (mt.co.kr) https://www.mt.co.kr/economy/2026/12/13/2026121322190546170
-- [수원대학교 창업지원단 모두의 창업] “아이 그림 한 장을 올리면 그 ... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612136958d
-- '이재용 딸' 떼고 보니…구글이 채용한 데이터 과학자 이원주의 '취업 ... (bizhankook.com) https://bizhankook.com/articles/lee-won-ju-google-data-scientist.html
-- 시민사회 “6800가구 개발 태릉, 세계유산영향평가 회신 원문 공개해야... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01905686645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 中 '로봇 두뇌' 인력난에...2년차 연봉 천정부지 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50067
-- 김장훈, 42년만 소개팅서…"사람들이 월세 살고 거지라고" ('미우새') (tenasia.co.kr) https://www.tenasia.co.kr/article/2026121368664
+- 코스피 올해도 산타랠리 올까…최근 10년간 12월 상승 6차례 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797175340695214276
+- [2026 강원창조경제혁신센터 투자기업 스타트업 CEO] 반려동물 기능성 영... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612147017d
+- 이해정 강원창조 경제 혁신센터 대표이사, “개소 이후 사업화 지원 2,783... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612147016d
+- 李 대통령 “비정상적 투기 집값 정상화… 서울 내년 종부세 줄어들 것... (kmib.co.kr) https://www.kmib.co.kr/article/20261213501448
+- 하늘길 막히고 유가· 환율 치솟고…'준 코로나'로 뒤집힌 봄 (traveltimes.co.kr) https://www.traveltimes.co.kr/news/articleView.html?idxno=500899
+- 미국 국립공원 입장료 또 악재…미서부 상품 최대 50만 원 인상 불가피 (traveltimes.co.kr) https://www.traveltimes.co.kr/news/articleView.html?idxno=500919
+- 미 중간선거 참패 후 백악관 고위직 엑소더스?…"최소 8명 사임" (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008890910&plink=ORI&cooper=NAVER
+- [광주 버스 임시터미널 어디로] 후보지는? (gjdream.com) http://www.gjdream.com/news/articleView.html?idxno=675081
+- [취재수첩] 도덕적 해이 우려되는 '산재 추정제' (hankyung.com) https://www.hankyung.com/article/2026121367591
+- 저PBR 기업 주가 평균 4.7% 상승…자사주 매입·소각 기업 15.9%↑ (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797174695695218276
+- [사설] 美, 수입 배터리도 국가안보 조사…끝나지 않은 관세 전쟁 (hankyung.com) https://www.hankyung.com/article/2026121367641
+- 李 대통령 "서울 주요지역 내년 종부세 줄고 내후년엔 훨씬 더 줄어들 ... (sejungilbo.com) https://www.sejungilbo.com/news/articleView.html?idxno=61547
+- [노트북을 열며] 빌라 동네에도 사람이 산다 (joongang.co.kr) https://www.joongang.co.kr/article/25487172
+- 이재명 대통령 " 부동산 투기 전담기구 설치, 형사처벌 등 엄벌" (babytimes.co.kr) http://www.babytimes.co.kr/news/articleView.html?idxno=75011
+- 삼성전자·SK하이닉스 시총 비중 44%대로 추락…7개월 만에 최저 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797174431695215276
+- 뉴욕증시 산타 랠리 불씨 살릴까…마이크론 실적에 삼성전자·SK하이닉... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=513577
+- 코스피 28% 하락에도 K팝·바이오·2차전지 ETF 반등 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797174497695219276
+- '완만한 성장' 기대 안고 출발했지만…전쟁이 멈춰 세운 여행시장 (traveltimes.co.kr) https://www.traveltimes.co.kr/news/articleView.html?idxno=500898
+- 부산·청주·양양발 국제선 줄줄이 뜬다 [주간 여행산업 동향] (traveltimes.co.kr) https://www.traveltimes.co.kr/news/articleView.html?idxno=500910
+- 삼현 주가 8만원선 유지…로봇·방산 육성 정책도 살펴볼 대목 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=635895
+- 태백시 건강한 노후·지역 상권 함께 살리는 생활밀착형 복지 확대 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261211500295
+- 이재명 대통령, 불법 부동산 투기 전담기구 설치…이익 이상 환수 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780671
+- 강원·전국 근로자 임금 격차 10년 새 두 배 확대 (kado.net) https://www.kado.net/news/articleView.html?idxno=2091136
+- 한미반도체·NHN KCP 등 18종목 14일 공매도 금지 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797174353695189276
+- [리셋 코리아] 혜택이 일부에 쏠리는 정년연장 해선 안 된다 (joongang.co.kr) https://www.joongang.co.kr/article/25487168
+- 청와대, 내년 예산 825조원 조기 집행…내수·골목상권 회복 추진 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780672
+- ‘속초~고성’ 고속도로 반드시 뚫는다⋯3차 건설계획 발표 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261211500146
+- 춘천 대형카페서 장애인 직원 임금·퇴직금 체불 (kado.net) https://www.kado.net/news/articleView.html?idxno=2091152
+- "내수 활성화가 민생"…청와대, 내년 골목상권·지방공항 집중 투자 나... (kado.net) https://www.kado.net/news/articleView.html?idxno=2091111
+- 美중간선거 참패후 백악관 고위직 엑소더스?…"최소 8명 사임" (yna.co.kr) https://www.yna.co.kr/view/AKR20261214000300071?input=1195m

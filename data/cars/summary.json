@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T23:10:46.091261+09:00",
+ "updated": "2026-12-14T00:10:47.572916+09:00",
  "hot": [
   {
    "name": "넥쏘",
    "count": 8,
    "prev": 9,
-   "rise": 104,
+   "rise": -40,
    "moto": false,
    "why": []
   },
@@ -13,7 +13,7 @@
    "name": "렉스턴",
    "count": 4,
    "prev": 45,
-   "rise": -11,
+   "rise": -48,
    "moto": false,
    "why": [
     "리콜"
@@ -22,16 +22,16 @@
   {
    "name": "GV90",
    "count": 3,
-   "prev": 2,
-   "rise": -17,
+   "prev": 1,
+   "rise": -41,
    "moto": false,
    "why": []
   },
   {
    "name": "모델 3",
    "count": 2,
-   "prev": 2,
-   "rise": -1,
+   "prev": 1,
+   "rise": -34,
    "moto": false,
    "why": []
   },
@@ -39,7 +39,7 @@
    "name": "셀토스",
    "count": 2,
    "prev": 0,
-   "rise": -1,
+   "rise": -33,
    "moto": false,
    "why": []
   },
@@ -47,15 +47,15 @@
    "name": "필랑트",
    "count": 2,
    "prev": 1,
-   "rise": -2,
+   "rise": -35,
    "moto": false,
    "why": []
   },
   {
    "name": "타스만",
    "count": 2,
-   "prev": 2,
-   "rise": -3,
+   "prev": 1,
+   "rise": -36,
    "moto": false,
    "why": []
   },
@@ -63,7 +63,7 @@
    "name": "스타리아",
    "count": 2,
    "prev": 3,
-   "rise": -6,
+   "rise": -41,
    "moto": false,
    "why": []
   },
@@ -71,28 +71,20 @@
    "name": "PV5",
    "count": 2,
    "prev": 1,
-   "rise": -6,
+   "rise": -39,
    "moto": false,
    "why": []
   },
   {
    "name": "싼타페",
    "count": 2,
-   "prev": 25,
-   "rise": 5,
+   "prev": 19,
+   "rise": -41,
    "moto": false,
    "why": []
   }
  ],
  "calendar": [
-  {
-   "name": "싼타페",
-   "status": "out",
-   "date": "2026-12-07",
-   "title": "[ 신차 공개] BMW ‘더 뉴 X5’ 국내 출시 ·현대차 ‘더 뉴 싼타페’ 티저...",
-   "link": "https://it.donga.com/110087/",
-   "moto": false
-  },
   {
    "name": "X5",
    "status": "out",

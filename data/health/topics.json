@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:10:46.091261+09:00",
+ "updated": "2026-12-14T00:10:47.572916+09:00",
  "topics": [
   {
    "name": "독감",
@@ -826,34 +826,6 @@
    ]
   },
   {
-   "name": "피로",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "피로 풀려고 영양제 먹었는데 '간손상'?…간수치 오르는 이유는",
-     "link": "https://www.mt.co.kr/thebio/2026/12/12/2026121110192525351",
-     "t": "2026-12-12T09:30:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "[출판家] 반복되는 통증부터 뇌 피로, 아기 면역까지… 일상의 건강 을 ...",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635379",
-     "t": "2026-12-11T11:00:00+09:00",
-     "by": "cbci.co.kr"
-    },
-    {
-     "title": "\"중년 성인 3주 섭취했더니 주관적 피로도 뚝\"… 국제학술지가 주목한 ...",
-     "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93119",
-     "t": "2026-12-10T23:54:00+09:00",
-     "by": "woodkorea.co.kr"
-    }
-   ]
-  },
-  {
    "name": "변비",
    "kind": "질환·증상",
    "count": 2,
@@ -914,6 +886,26 @@
      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172510&ref=naverpc",
      "t": "2026-12-11T10:46:00+09:00",
      "by": "medicaltimes.com"
+    }
+   ]
+  },
+  {
+   "name": "피로",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "피로 풀려고 영양제 먹었는데 '간손상'?…간수치 오르는 이유는",
+     "link": "https://www.mt.co.kr/thebio/2026/12/12/2026121110192525351",
+     "t": "2026-12-12T09:30:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "[출판家] 반복되는 통증부터 뇌 피로, 아기 면역까지… 일상의 건강 을 ...",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635379",
+     "t": "2026-12-11T11:00:00+09:00",
+     "by": "cbci.co.kr"
     }
    ]
   },

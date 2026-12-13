@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-13T23:10:46.091261+09:00",
+ "updated": "2026-12-14T00:10:47.572916+09:00",
  "car": [
   {
    "name": "자율주행 택시",
    "count": 63,
    "items": [
+    {
+     "title": "[사진] 내일부터 상암동서 볼 자율주행 택시",
+     "link": "https://www.joongang.co.kr/article/25487148",
+     "t": "2026-12-14T00:02:00+09:00",
+     "by": "joongang.co.kr"
+    },
     {
      "title": "현대차·기아, 무인 자율주행 택시에 '셔클' 적용",
      "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588904",
@@ -28,19 +34,19 @@
      "link": "http://www.segyebiz.com/newsView/20261213509297?OutUrl=naver",
      "t": "2026-12-13T19:42:00+09:00",
      "by": "segyebiz.com"
-    },
-    {
-     "title": "‘운전석 비운 자율주행 택시’ 내일 서울 상암서 첫 운행",
-     "link": "https://www.kmib.co.kr/article/20261213501408",
-     "t": "2026-12-13T19:17:00+09:00",
-     "by": "kmib.co.kr"
     }
    ]
   },
   {
    "name": "현대차",
-   "count": 72,
+   "count": 73,
    "items": [
+    {
+     "title": "현대차, 미래차 전환 상생협력 팔 걷어",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075086",
+     "t": "2026-12-14T00:04:00+09:00",
+     "by": "ksilbo.co.kr"
+    },
     {
      "title": "현대차·기아, 무인 자율주행 택시에 '셔클' 적용",
      "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588904",
@@ -64,18 +70,12 @@
      "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134747",
      "t": "2026-12-13T18:58:00+09:00",
      "by": "efnews.co.kr"
-    },
-    {
-     "title": "[비즈+]현대차·기아 '셔클', 서울 무인 자율주행 택시 운영 맡는다",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121380",
-     "t": "2026-12-13T18:48:00+09:00",
-     "by": "businessplus.kr"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 36,
+   "count": 35,
    "items": [
     {
      "title": "전기차 화재 미리 막는다…광명시, 충전시설 과열 조기 감지",
@@ -111,7 +111,7 @@
   },
   {
    "name": "중국산 부품",
-   "count": 18,
+   "count": 16,
    "items": [
     {
      "title": "美, 한국차 중국산 부품 사용 지적... 업계, 추가 관세 ·원산지 규정 강...",
@@ -147,8 +147,14 @@
   },
   {
    "name": "관세",
-   "count": 18,
+   "count": 19,
    "items": [
+    {
+     "title": "[사설] 美, 수입 배터리도 국가안보 조사…끝나지 않은 관세 전쟁",
+     "link": "https://www.hankyung.com/article/2026121367641",
+     "t": "2026-12-14T00:14:00+09:00",
+     "by": "hankyung.com"
+    },
     {
      "title": "미중 무역휴전·엔비디아 칩 규제· 관세 전쟁…G20 정상회의 관전 포인트...",
      "link": "https://biz.heraldcorp.com/article/10967976?ref=naver",
@@ -172,19 +178,25 @@
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890544",
      "t": "2026-12-13T18:00:00+09:00",
      "by": "getnews.co.kr"
-    },
-    {
-     "title": "캐나다ㆍ인도, 외교 갈등 딛고 경제 밀착⋯교역 95% 관세 인하ㆍ철폐",
-     "link": "https://www.etoday.co.kr/news/view/2660185",
-     "t": "2026-12-13T16:24:00+09:00",
-     "by": "etoday.co.kr"
     }
    ]
   },
   {
    "name": "로봇",
-   "count": 16,
+   "count": 18,
    "items": [
+    {
+     "title": "美 AMC 로보틱스, CES 2027서 바퀴형 4족보행 로봇·AI 로봇팔 선보인다",
+     "link": "https://www.irobotnews.com/news/articleView.html?idxno=50084",
+     "t": "2026-12-14T00:18:00+09:00",
+     "by": "irobotnews.com"
+    },
+    {
+     "title": "자율 진단 로봇부터 드론 분석까지…중부발전, 'AX 추진위 성과 공유회'...",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=731740",
+     "t": "2026-12-13T23:58:00+09:00",
+     "by": "cstimes.com"
+    },
     {
      "title": "통신망이 AI 로봇 두뇌로…이통3사 ‘6G’ 핵심기술 성과 공개",
      "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261214.22016004231",
@@ -202,18 +214,6 @@
      "link": "https://www.naeil.com/news/read/612174?ref=naver",
      "t": "2026-12-13T15:10:00+09:00",
      "by": "naeil.com"
-    },
-    {
-     "title": "피지컬 AI 강국 꿈꾸는 韓…'로봇의 감각' 센서 반도체 양산 기반 취약",
-     "link": "https://news.mtn.co.kr/article/2026121221453112269",
-     "t": "2026-12-13T12:02:00+09:00",
-     "by": "mtn.co.kr"
-    },
-    {
-     "title": "[르포] 로봇에 지능 심는 학생들…‘피지컬 AI’ 인재 양성 현장을 가다",
-     "link": "https://www.dailian.co.kr/news/view/1726324/?sc=Naver",
-     "t": "2026-12-13T12:01:00+09:00",
-     "by": "dailian.co.kr"
     }
    ]
   }
@@ -223,6 +223,12 @@
    "name": "오토바",
    "count": 29,
    "items": [
+    {
+     "title": "강릉서 마을버스· 오토바이 충돌",
+     "link": "https://www.kado.net/news/articleView.html?idxno=2091120",
+     "t": "2026-12-14T00:07:00+09:00",
+     "by": "kado.net"
+    },
     {
      "title": "서울 은평구서 버스· 오토바이 충돌…바퀴 깔려 중상",
      "link": "https://www.ajunews.com/view/20261213185443341",
@@ -246,12 +252,6 @@
      "link": "https://www.newsis.com/view/NISX20261213_0003906956",
      "t": "2026-12-13T18:04:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "수색역삼거리서 버스가 좌회전 오토바이 충돌…40대 운전자 버스 바퀴 ...",
-     "link": "https://www.dt.co.kr/article/12100379?ref=naver",
-     "t": "2026-12-13T18:02:00+09:00",
-     "by": "dt.co.kr"
     }
    ]
   }

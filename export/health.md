@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-14 03:10 (한국 시간)
+갱신: 2026-12-14 04:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 65건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈당** (질환·증상, 기사 21건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
@@ -18,6 +18,8 @@
 - **갱년기** (질환·증상, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- “식후혈당 개선 효과” 밥에 넣으면 좋을 ‘완두콩’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102390.html
+- 제시, 대담한 시스루 셔츠 근황…탄탄한 몸매 비결은 하체 운동 (newsis.com) https://www.newsis.com/view/NISX20261211_0003905795
 - “단백질 풍부해 기력 확 살아난다” 이혜정 추천 ‘겨울 보양식’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102408.html
 - 장윤주, "매일 아침의 기록" 식단 공개…아보카도·사과·계란 담은 건강... (newsis.com) https://www.newsis.com/view/NISX20261211_0003905931
 - 지방간 환자, 사망 위험…적혈구 크기 편차 차이 크면 45%↑ (sports.khan.co.kr) https://sports.khan.co.kr/article/202612140106003?pt=nv
@@ -46,5 +48,3 @@
 - 인천광역시교육청, '2026 인천교육정책 연구 콘퍼런스' 개최 (globalepic.co.kr) https://www.globalepic.co.kr/view.php?ud=2026121112174029686e1e092a28_29
 - "위암 조직에 남아 면역항암제 효과 낮춘다 "...분당서울대병원·KAIST 공... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216305
 - [확대경] 함평군 해보면 인구↑...무안군 조암동마을 으뜸마을 선정... ... (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=150328
-- 감기약에 진통제 한번에?…무심코 먹은 약, 간에는 ‘독’ (sports.khan.co.kr) https://sports.khan.co.kr/article/202612131916003?pt=nv
-- 롤러코스터 혈압 잡는 겨울철 생활 수칙 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612131913003?pt=nv

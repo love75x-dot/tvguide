@@ -1,10 +1,10 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-14 03:10 (한국 시간)
+갱신: 2026-12-14 04:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **안세영** (기타 종목, 기사 148건) · 많이 다룬 방향: 경기 결과, 부상
+- **안세영** (기타 종목, 기사 149건) · 많이 다룬 방향: 경기 결과, 부상
 - **K리그** (축구, 기사 79건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상, 이적·계약
-- **이강인** (축구, 기사 76건) · 많이 다룬 방향: 경기 결과, 부상, 이적·계약, 대표팀
-- **손흥민** (축구, 기사 55건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
+- **이강인** (축구, 기사 77건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀, 이적·계약
+- **손흥민** (축구, 기사 57건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
 - **김도영** (야구, 기사 43건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
 - **구자욱** (야구, 기사 35건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **KBO** (야구, 기사 19건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
@@ -35,15 +35,22 @@
    - '자밀 워니 8,130점 SK 구단 통산 최다 득점자 우뚝' SK, 선두 정관장 꺾... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436648
    - 프로농구 정관장, 소노 꺾고 3연승…5명이 두 자릿수 득점 https://www.yna.co.kr/view/PYH20261212040800007?input=1196m
 5. **이강인** (언론사 23곳)
+   - 이강인 맹활약에도…아틀레티코 2경기 8실점 대참사, 시메오네 감독 "입... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102251
    - '韓 축구 에이스' 이강인 , 공격 포인트는 없었지만…발렌시아전 '군계일... https://www.goal.com/kr/뉴스/a/blte4ae6a1512905bff
    - 이강인 자책골 유도했지만...AT 마드리드, 4경기 연속 무승 https://www.newspim.com/news/view/20261214000003
-   - 골대 강타에 자책골 유도까지 했는데… 이강인 , 아쉬움 삼켰다 "우리가 ... https://www.interfootball.co.kr/news/articleView.html?idxno=700607
 6. **안세영** (언론사 21곳)
+   - 안세영·야마구치·천위페이 다 꺾었다... 中 왕즈이의 믿기 힘든 일주... https://www.starnewskorea.com/sports/2026/12/14/2026121400324194328
    - 中 매체 "세계신기록 왕즈이, 이제 안세영 과 동급!"…왕즈이도 환호 "AN... https://www.xportsnews.com/article/2228745
    - [공식발표]안세영 오열한 날 충격 오피셜! 은퇴 선언한 韓 배드민턴 또... https://www.sportschosun.com/sports-news/2026-12-13/202612140100077890005979
-   - 안세영 57연승 끊더니 21세기 최초 대기록까지 세웠다!…中 왕즈이, 세계... https://www.spotvnews.co.kr/news/articleView.html?idxno=1025060
 
 ## 최근 24시간 스포츠 소식
+- 안세영·야마구치·천위페이 다 꺾었다... 中 왕즈이의 믿기 힘든 일주... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/14/2026121400324194328
+- 이강인 맹활약에도…아틀레티코 2경기 8실점 대참사, 시메오네 감독 "입... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102251
+- 마을기업 120곳에 5000만원씩 쏜다 (mt.co.kr) https://www.mt.co.kr/policy/2026/12/14/2026121319433627184
+- 손흥민과 PL 박살 내던 그 시절…'발롱도르 위너' 케인의 고백 "무리뉴 ... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700606
+- " 손흥민 은 내 우상" 토트넘 초신성, 'SON 찰칵 세리머니'로 분데스 멀티... (sportschosun.com) https://www.sportschosun.com/football/2026-12-14/202612140100079490006090
+- 韓 설상 새역사→한국 루지 첫 여자 대표팀 , 사상 최초 월드컵 데뷔전 (xportsnews.com) https://www.xportsnews.com/article/2228743
+- 중국 5-0 무너뜨렸는데…결국 이탈리아에 1-3으로 깨졌다, 스페인 U-17 월... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102253
 - "흥민이 형, 보고 있죠?" 독일에서 '찰칵 세레머니' 터졌다! 토트넘 '200... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1735056
 - [오피셜] 이게 대한민국 국가대표다…김민수 결승전 1골 1도움 원맨쇼, ... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102252
 - [오피셜]" 손흥민 이 그립고 존경스럽다" 역대 최고 선수 공식발표, 토트... (sportschosun.com) https://www.sportschosun.com/football/2026-12-13/202612140100077900005980
@@ -67,10 +74,3 @@
 - '와 252억' KIA, 무려 8명 폭풍 계약 발표했다…'윈나우' 버튼 눌렸다, 그... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-13/202612140100077740005970
 - 한국 복귀 왜 거부했나→이유 밝혀졌다! 韓 20승 MVP, 여전히 미국서 관... (osen.co.kr) http://www.osen.co.kr/article/G1112923131
 - [공식발표]안세영 오열한 날 충격 오피셜! 은퇴 선언한 韓 배드민턴 또... (sportschosun.com) https://www.sportschosun.com/sports-news/2026-12-13/202612140100077890005979
-- "FC서울 복귀보다 유럽 복귀 열망" 브라질 도전기 대실패로 끝났는데…... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102242
-- 역대급 돈잔치… 프로야구 FA 1000억 시대 보인다 (kmib.co.kr) https://www.kmib.co.kr/article/20261213501455
-- 손흥민 의, 손흥민 에 의한, 손흥민 을 위한 대기록, EPL 정복한 유일한 한... (sportschosun.com) https://www.sportschosun.com/football/2026-12-14/202612140100079640006101
-- 김도영의 진정한 이정후 도장깨기는 ML에서…3년간 미치면 1500억원 넘는... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121401043280108
-- 멀티골 뒤 손흥민 '찰칵 세리머니' 선보인 무어…"어릴 적부터 우상이었... (stoo.com) http://www.stoo.com/article.php?aid=110353865418
-- [오피셜] ‘충격’ 실책에 “형편없었어” 거센 비판받은 김민재 , 결국... (goal.com) https://www.goal.com/kr/뉴스/a/blt458d21bf9b8b406c
-- “33살에 커리어 하이”… 성장환의 성장 스토리 (kmib.co.kr) https://www.kmib.co.kr/article/20261214500014

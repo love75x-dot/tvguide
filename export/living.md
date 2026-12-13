@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-14 03:10 (한국 시간)
+갱신: 2026-12-14 04:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 230건) · 많이 다룬 방향: 방법, 추천
-- **난방** (계절 살림, 기사 65건) · 많이 다룬 방향: 주의, 추천, 방법, 절약
+- **김장** (계절 살림, 기사 229건) · 많이 다룬 방향: 방법, 추천
+- **난방** (계절 살림, 기사 64건) · 많이 다룬 방향: 주의, 추천, 방법, 절약
 - **가습기** (계절 살림, 기사 14건)
 - **관리비** (생활비·절약, 기사 5건)
 - **동파** (계절 살림, 기사 5건)
@@ -33,6 +33,7 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- LADWP 임시 온라인 요금 납부 시스템 가동…고객 정보 유출 정황은 없어 (koreadaily.com) https://www.koreadaily.com/article/20261213103347658
 - 연말 여행 떠나기 전 꼭 확인하세요…빈집털이 막는 5가지 방법 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512472
 - S-OIL 울산공장, 취약계층 난방 비 1억 쾌척 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075053
 - 울산 중앙새마을금고 겨울나기 김장 봉사 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075037
@@ -52,4 +53,3 @@
 - 도시가스 절약 캐시백 신청 시작…이사한 집은 작년 고지서부터 확인 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=851706
 - KAI·사천시·우주항공청, 김장 김치 나눔 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600831
 - 창원 구암1동 복지패밀리봉사회, 김장 행사 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600820
-- 삼성중공업, 김장 나눔행사 400여명 동참 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600807

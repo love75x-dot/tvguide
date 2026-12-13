@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-14T03:10:52.606546+09:00",
+ "updated": "2026-12-14T04:10:56.887099+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
-   "count": 17,
+   "count": 18,
    "pinned": true,
    "items": [
+    {
+     "title": "인천시의회, 2027년 예산안 15조9007억원 조정…민생·복지· 교통망 확충 ...",
+     "link": "https://www.ekn.kr/web/view.php?key=20261214024232632",
+     "t": "2026-12-14T03:42:00+09:00",
+     "by": "ekn.kr"
+    },
     {
      "title": "‘속초~고성’ 고속도로 반드시 뚫는다⋯3차 건설계획 발표",
      "link": "https://www.kwnews.co.kr/article/20261211500146",
@@ -47,12 +53,6 @@
      "link": "http://www.kjdaily.com/article.php?aid=1797154979695324005",
      "t": "2026-12-13T18:44:00+09:00",
      "by": "kjdaily.com"
-    },
-    {
-     "title": "새만금 교통망부터 생활교통·주거까지 전방위 확충",
-     "link": "https://sjbnews.com/news/news.php?number=895229",
-     "t": "2026-12-13T18:34:00+09:00",
-     "by": "sjbnews.com"
     }
    ]
   },
@@ -150,9 +150,15 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 19,
+   "count": 20,
    "pinned": true,
    "items": [
+    {
+     "title": "CJ대한통운 美법인, 임금 분쟁 합의로 매듭…법원 최종 승인",
+     "link": "http://sateconomy.co.kr/news/view/1065550353547419",
+     "t": "2026-12-14T03:20:00+09:00",
+     "by": "sateconomy.co.kr"
+    },
     {
      "title": "춘천 대형카페서 장애인 직원 임금·퇴직금 체불",
      "link": "https://www.kado.net/news/articleView.html?idxno=2091152",
@@ -194,12 +200,6 @@
      "link": "https://www.nocutnews.co.kr/news/6620952?utm_source=naver&utm_medium=article&utm_campaign=20261213203953",
      "t": "2026-12-13T20:40:00+09:00",
      "by": "nocutnews.co.kr"
-    },
-    {
-     "title": "고용유지지원금 하루 최대 6만8100원, 유·무급 기준 달라",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=421710",
-     "t": "2026-12-13T20:32:00+09:00",
-     "by": "vegannews.co.kr"
     }
    ]
   },
@@ -276,8 +276,44 @@
    ]
   },
   {
+   "name": "금리",
+   "count": 11,
+   "items": [
+    {
+     "title": "금리 오를수록, 규제 세질수록… 중저가 아파트 거래 더 쏠렸다",
+     "link": "https://www.kmib.co.kr/article/20261213501446",
+     "t": "2026-12-14T02:22:00+09:00",
+     "by": "kmib.co.kr"
+    },
+    {
+     "title": "금리 뛰는데 은행주 20% 하락…월가에 뜬 ‘심상찮은 시장 신호’",
+     "link": "https://www.joongang.co.kr/article/25487152",
+     "t": "2026-12-14T00:02:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "美 연준, 내년 금리 4.6% 전망…저신용 회사채 금리 격차 14%p 돌파",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97447",
+     "t": "2026-12-14T00:02:00+09:00",
+     "by": "thefairnews.co.kr"
+    },
+    {
+     "title": "[더페어 돋보기] 美 생산자물가·주택착공 지표 대기…내년 연준 금리 ...",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97391",
+     "t": "2026-12-14T00:02:00+09:00",
+     "by": "thefairnews.co.kr"
+    },
+    {
+     "title": "비트코인(BTC) 1만7000개 쓸어 담은 소액 투자자들…美 금리 인상에도 역...",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635888",
+     "t": "2026-12-13T21:14:00+09:00",
+     "by": "cbci.co.kr"
+    }
+   ]
+  },
+  {
    "name": "전담기구 설치",
-   "count": 6,
+   "count": 5,
    "items": [
     {
      "title": "이재명 대통령 \" 부동산 투기 전담기구 설치, 형사처벌 등 엄벌\"",
@@ -308,42 +344,6 @@
      "link": "https://www.sedaily.com/article/20126119?ref=naver",
      "t": "2026-12-13T17:57:00+09:00",
      "by": "sedaily.com"
-    }
-   ]
-  },
-  {
-   "name": "금리",
-   "count": 11,
-   "items": [
-    {
-     "title": "금리 오를수록, 규제 세질수록… 중저가 아파트 거래 더 쏠렸다",
-     "link": "https://www.kmib.co.kr/article/20261213501446",
-     "t": "2026-12-14T02:22:00+09:00",
-     "by": "kmib.co.kr"
-    },
-    {
-     "title": "금리 뛰는데 은행주 20% 하락…월가에 뜬 ‘심상찮은 시장 신호’",
-     "link": "https://www.joongang.co.kr/article/25487152",
-     "t": "2026-12-14T00:02:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "[더페어 돋보기] 美 생산자물가·주택착공 지표 대기…내년 연준 금리 ...",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97391",
-     "t": "2026-12-14T00:02:00+09:00",
-     "by": "thefairnews.co.kr"
-    },
-    {
-     "title": "美 연준, 내년 금리 4.6% 전망…저신용 회사채 금리 격차 14%p 돌파",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97447",
-     "t": "2026-12-14T00:02:00+09:00",
-     "by": "thefairnews.co.kr"
-    },
-    {
-     "title": "비트코인(BTC) 1만7000개 쓸어 담은 소액 투자자들…美 금리 인상에도 역...",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635888",
-     "t": "2026-12-13T21:14:00+09:00",
-     "by": "cbci.co.kr"
     }
    ]
   },

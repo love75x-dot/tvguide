@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-13T14:10:54.808404+09:00",
+ "updated": "2026-12-13T15:08:37.685801+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 61,
+   "count": 62,
    "angles": [
     "부작용",
     "에 좋은",
@@ -12,6 +12,12 @@
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "울산 독감 의심환자 한 주 새 40% 급증…예방접종률은 저조",
+     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071597",
+     "t": "2026-12-13T14:36:00+09:00",
+     "by": "iusm.co.kr"
+    },
     {
      "title": "광주 독감 검출률 5주째 25% 웃돌아…'연말연시 감염병 확산 주의보'",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092770",
@@ -35,19 +41,13 @@
      "link": "https://www.wikitree.co.kr/articles/1182684",
      "t": "2026-12-12T17:28:00+09:00",
      "by": "wikitree.co.kr"
-    },
-    {
-     "title": "美 성인 4명 중 3명, 독감 백신의 중증 질환 예방 효과 인정",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631229",
-     "t": "2026-12-12T16:52:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 26,
+   "count": 25,
    "angles": [
     "먹는 법",
     "에 좋은",
@@ -253,49 +253,6 @@
    ]
   },
   {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "에 좋은",
-    "먹는 법",
-    "효능",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "공복에 먼저 먹으면 좋은 음식 들... 혈당, 체중, 콜레스테롤에 어떤 변...",
-     "link": "https://kormedi.com/?p=2923976",
-     "t": "2026-12-13T14:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "혈압·콜레스테롤 관리 로 합병증 예방 [헬스]",
-     "link": "https://www.mk.co.kr/article/12226289",
-     "t": "2026-12-12T21:01:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "“뜻밖의 콜레스테롤 개선 효과”… 운동 후 ‘사우나’ 하면 좋아",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102396.html",
-     "t": "2026-12-11T20:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "[고지혈증의 경고 4] 콜레스테롤 높으면 심장이 위험하다",
-     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215292",
-     "t": "2026-12-11T15:16:00+09:00",
-     "by": "100ssd.co.kr"
-    },
-    {
-     "title": "겨울에 달라지는 콜레스테롤… 심혈관 질환자, 관리에 더 신경써야",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101289.html",
-     "t": "2026-12-11T13:13:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "감기",
    "kind": "질환·증상",
    "count": 7,
@@ -375,12 +332,53 @@
    ]
   },
   {
-   "name": "당뇨",
+   "name": "콜레스테롤",
    "kind": "질환·증상",
    "count": 7,
    "angles": [
+    "에 좋은",
+    "먹는 법",
+    "효능",
     "부작용"
    ],
+   "items": [
+    {
+     "title": "공복에 먼저 먹으면 좋은 음식 들... 혈당, 체중, 콜레스테롤에 어떤 변...",
+     "link": "https://kormedi.com/?p=2923976",
+     "t": "2026-12-13T14:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "혈압·콜레스테롤 관리 로 합병증 예방 [헬스]",
+     "link": "https://www.mk.co.kr/article/12226289",
+     "t": "2026-12-12T21:01:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "“뜻밖의 콜레스테롤 개선 효과”… 운동 후 ‘사우나’ 하면 좋아",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102396.html",
+     "t": "2026-12-11T20:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "[고지혈증의 경고 4] 콜레스테롤 높으면 심장이 위험하다",
+     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215292",
+     "t": "2026-12-11T15:16:00+09:00",
+     "by": "100ssd.co.kr"
+    },
+    {
+     "title": "겨울에 달라지는 콜레스테롤… 심혈관 질환자, 관리에 더 신경써야",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101289.html",
+     "t": "2026-12-11T13:13:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [],
    "items": [
     {
      "title": "먹는 GLP-1 '파운다요' 당뇨 승인…리벨서스 직접 비교서 우위",
@@ -498,6 +496,42 @@
    ]
   },
   {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 4,
+   "angles": [
+    "효능",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "하루 45분 몰아서 걷기 vs 5분씩 나눠 걷기…효과 달랐다",
+     "link": "https://www.ajunews.com/view/20261213134124195",
+     "t": "2026-12-13T15:02:00+09:00",
+     "by": "ajunews.com"
+    },
+    {
+     "title": "삼육대, 맞춤형 메시지로 걷기 ‘작심삼일’ 예방",
+     "link": "https://www.naeil.com/news/read/612160?ref=naver",
+     "t": "2026-12-13T11:36:00+09:00",
+     "by": "naeil.com"
+    },
+    {
+     "title": "걷기·근력운동보다 ‘즐겁다’…중장년 우울 개선 1위 찍은 의외의 운...",
+     "link": "https://www.segye.com/newsView/20261207505794?OutUrl=naver",
+     "t": "2026-12-12T06:10:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "제2형 당뇨병 운동 지침 14년 만에 개정…걷기에 근력운동 병행 권고",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630935",
+     "t": "2026-12-11T11:30:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 4,
@@ -584,34 +618,6 @@
      "link": "https://www.sidae.com/article/2026121014403262414",
      "t": "2026-12-11T05:30:00+09:00",
      "by": "sidae.com"
-    }
-   ]
-  },
-  {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 3,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "삼육대, 맞춤형 메시지로 걷기 ‘작심삼일’ 예방",
-     "link": "https://www.naeil.com/news/read/612160?ref=naver",
-     "t": "2026-12-13T11:36:00+09:00",
-     "by": "naeil.com"
-    },
-    {
-     "title": "걷기·근력운동보다 ‘즐겁다’…중장년 우울 개선 1위 찍은 의외의 운...",
-     "link": "https://www.segye.com/newsView/20261207505794?OutUrl=naver",
-     "t": "2026-12-12T06:10:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "제2형 당뇨병 운동 지침 14년 만에 개정…걷기에 근력운동 병행 권고",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630935",
-     "t": "2026-12-11T11:30:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },

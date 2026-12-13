@@ -1,23 +1,35 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-13 14:10 (한국 시간)
+갱신: 2026-12-13 15:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 61건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
-- **혈당** (질환·증상, 기사 26건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
+- **독감** (질환·증상, 기사 62건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
+- **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
 - **치매** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **단백질** (영양제, 기사 14건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **다이어트** (운동·생활, 기사 9건) · 많이 다룬 방향: 효능, 에 좋은
-- **콜레스테롤** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능, 부작용
 - **감기** (질환·증상, 기사 7건)
 - **고혈압** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
-- **당뇨** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
+- **콜레스테롤** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능, 부작용
+- **당뇨** (질환·증상, 기사 6건)
 - **커피** (식품·제철, 기사 6건) · 많이 다룬 방향: 효능, 에 좋은, 부작용
 - **우유** (식품·제철, 기사 5건) · 많이 다룬 방향: 먹는 법, 효능
+- **걷기** (운동·생활, 기사 4건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 - **염증** (질환·증상, 기사 4건)
 - **탈모** (질환·증상, 기사 4건)
-- **갱년기** (질환·증상, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- 하루 45분 몰아서 걷기 vs 5분씩 나눠 걷기…효과 달랐다 (ajunews.com) https://www.ajunews.com/view/20261213134124195
+- 위고비, 폐경기 '나잇살'에도 효과있다…평균 20% 감량 (news1.kr) https://www.news1.kr/bio/pharmaceutical-bio/6385115
+- 대전 서구, ㈜ 건강 을 향한 지도서 장학기금 1천500만원 기탁받아 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1117123
+- 강원보건환경연구원, 2026년 보건·환경 연구성과 발표 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=329751
+- 포항시, 제4회 대체식품산업 글로벌 포럼 개최…160여 명 참석 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780494
+- 울산 독감 의심환자 한 주 새 40% 급증…예방접종률은 저조 (iusm.co.kr) https://www.iusm.co.kr/news/articleView.html?idxno=1071597
+- 존슨앤드존슨 삼중항체 병용, 다발골수종 초기 임상서 21명 전원 치료 반... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631292
+- 장수에 건강한 식단보다 규칙적인 운동이 더 중요할 가능성 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631291
+- 옥천군보건소, 생활터 298곳 찾아 건강 관리 …통합건강증진사업 4년 연속... (inews365.com) https://www.inews365.com/news/article.html?no=947656
+- "약사가 댁으로 찾아갑니다"…의왕시, 약 봉투 속 '숨은 위험' 솎아낸다 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261213010005029
+- 구미시, 밤 11시까지 시민 건강 지키고...지역 나눔의 온기도 잇는다 (pressian.com) https://www.pressian.com/pages/articles/2026121312002666344?utm_source=naver&utm_medium=search
+- 에프코리타맙·레날리도마이드, 재발·불응성 림프종서 진행·사망 위험... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631290
 - 용인시, 취약계층 건강관리 강화…경기도 보건사업 평가 잇단 수상 (fieldnews.kr) http://www.fieldnews.kr/news/articleView.html?idxno=33857
 - “같이 먹었다가 부작용 위험”…함께 먹지 말아야 할 음식+약 조합 4가... (kormedi.com) https://kormedi.com/?p=2923478
 - 충남 청양군, "청춘은 지금부터!" 어르신들의 건강한 변화를 이끈 노쇠... (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1117068
@@ -36,15 +48,3 @@
 - 다이어트 중 ‘단백질 셰이크’ 먹는다면… 한수민, “탄수화물 함량부... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102414.html
 - 양구군보건소, 찾아가는 건강교육 성과…도 우수기관 선정 (kukinews.com) https://www.kukinews.com/article/view/kuk202612130021?mtm_campaign=naver
 - 진주시, 동절기 대책 본격 추진…재해·재난 예방 등 5개 분야 (newspim.com) https://www.newspim.com/news/view/20261213000050
-- 통합건강증진사업 4년 연속 우수기관 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=941981
-- 왈츠 한 곡의 운동 효과 – 헬스 운동 따로 필요 없다 (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=245909
-- “아침 산책 vs 저녁 산책”… 혈당 잡으려면 언제 걸어야 할까? (kormedi.com) https://kormedi.com/?p=2922839
-- [MI포커스] 정희정 휴먼임상시험센터 대표 " 효능 검증부터 마케팅까지…... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2030229
-- "투석 받는 것도 힘든데, 암 발생률까지 높아진다고?"… 투석 환자 암 발... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71311
-- AI 정밀영양부터 ‘흑백요리사’ 대체식품 시식까지…포항서 미래식품... (kbmaeil.com) https://www.kbmaeil.com/article/20261213500249
-- 뇌파·맥파 AI 분석으로 마음 건강 살핀다…구분 정확도 75% (segye.com) https://www.segye.com/newsView/20261213504503?OutUrl=naver
-- 삼육대, 맞춤형 메시지로 걷기 ‘작심삼일’ 예방 (naeil.com) https://www.naeil.com/news/read/612160?ref=naver
-- 한 끼도 ‘소식’이 대세…식품업계, 100g 안팎 ‘스몰밀’ 주목 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261213500147
-- 비만치료제가 오십견 치료에도?... 동물실험서 어깨 관절 운동 개선 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121310000004987?did=NA
-- 동해시, 전천강변 달빛 운동 교실 성료…하반기 만족도 100% (kwnews.co.kr) https://www.kwnews.co.kr/article/20261212500168
-- 양구군보건소, 도 심뇌혈관 질환 예방 ·관리 사업 평가 2개 부문 석권 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261213500045

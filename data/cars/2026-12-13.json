@@ -1,7 +1,741 @@
 {
  "date": "2026-12-13",
- "updated": "2026-12-13T11:08:32.609529+09:00",
+ "updated": "2026-12-13T12:10:50.630347+09:00",
  "articles": [
+  {
+   "title": "현대차·기아 '셔클', 레벨4 자율주행 택시 호출·배차 맡는다",
+   "link": "https://www.ajunews.com/view/20261213115942146",
+   "t": "2026-12-13T12:10:00+09:00",
+   "by": "ajunews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "국내 최초 무인 자율주행 택시 운행, 15일부터 서울 상암서 무료 이용",
+   "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96875",
+   "t": "2026-12-13T12:10:00+09:00",
+   "by": "mediafine.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "인천항보안공사, 5년 연속 보안 무사고 성과로 해수부 장관 표창",
+   "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043936",
+   "t": "2026-12-13T12:08:00+09:00",
+   "by": "kihoilbo.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "춘천서 만취 역주행 20대 입건… 오토바이 등 차량 3대 충돌",
+   "link": "https://www.newsis.com/view/NISX20261213_0003906750",
+   "t": "2026-12-13T12:07:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "“승객이 호출부터 하차까지 제어”…현대차·기아, 서울시 자율주행 택...",
+   "link": "https://biz.heraldcorp.com/article/10967794?ref=naver",
+   "t": "2026-12-13T12:05:00+09:00",
+   "by": "biz.heraldcorp.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "운전석 비운 자율주행 택시, 서울 상암서 첫 운행",
+   "link": "http://www.4th.kr/news/articleView.html?idxno=2124056",
+   "t": "2026-12-13T12:04:00+09:00",
+   "by": "4th.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차·기아, 서울시 무인 자율주행 택시에 '셔클' 적용",
+   "link": "https://www.etnews.com/20261213000073",
+   "t": "2026-12-13T12:03:00+09:00",
+   "by": "etnews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "기후부, 차량용 승강기만 연결된 지하주차장에 전기차 충전기 설치 제한",
+   "link": "https://www.ajunews.com/view/20261213105603108",
+   "t": "2026-12-13T12:02:00+09:00",
+   "by": "ajunews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "전기설비 안전기준 71건 손질…영농형 태양광· 전기차 충전 안전 강화",
+   "link": "https://www.mediapen.com/news/view/1144407",
+   "t": "2026-12-13T12:02:00+09:00",
+   "by": "mediapen.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "운전석 비운 자율주행 택시 서울서 달린다",
+   "link": "https://www.fnnews.com/news/202612131156096685",
+   "t": "2026-12-13T12:02:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "피지컬 AI 강국 꿈꾸는 韓…'로봇의 감각' 센서 반도체 양산 기반 취약",
+   "link": "https://news.mtn.co.kr/article/2026121221453112269",
+   "t": "2026-12-13T12:02:00+09:00",
+   "by": "mtn.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "\"오피스텔 비상\"…카리프트 지하 전기차 충전 막는다",
+   "link": "https://www.hankyung.com/article/202612136344i",
+   "t": "2026-12-13T12:01:00+09:00",
+   "by": "hankyung.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "차량용 승강기만 있는 지하주차장, 전기차 충전기 설치 제한 추진",
+   "link": "https://www.etnews.com/20261212000036",
+   "t": "2026-12-13T12:01:00+09:00",
+   "by": "etnews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[르포] 로봇에 지능 심는 학생들…‘피지컬 AI’ 인재 양성 현장을 가다",
+   "link": "https://www.dailian.co.kr/news/view/1726324/?sc=Naver",
+   "t": "2026-12-13T12:01:00+09:00",
+   "by": "dailian.co.kr",
+   "tags": [
+    "업계 이슈",
+    "리콜·결함"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차·기아, 인도 진출 30년 만에 첫 90만대 판매 기록",
+   "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126696",
+   "t": "2026-12-13T12:00:00+09:00",
+   "by": "delighti.co.kr",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "전기차",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[주간차차차] '삼지창 100주년' 마세라티, V8 개발 전격 선언",
+   "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733329",
+   "t": "2026-12-13T12:00:00+09:00",
+   "by": "the-biz.co.kr",
+   "tags": [
+    "신차",
+    "전기차",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[주간 재계 나침반] 삼성전자·SK하이닉스 반도체 초호황…LG 보안 비상...",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=570595",
+   "t": "2026-12-13T12:00:00+09:00",
+   "by": "joongangenews.com",
+   "tags": [
+    "현대",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "차량용 승강기로만 진입하는 지하주차장, 전기차 충전기 제한",
+   "link": "https://www.news1.kr/economy/env-policy/6384854",
+   "t": "2026-12-13T12:00:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "차량용승강기 전용주차장 전기차 충전기 설치 제한",
+   "link": "https://www.etoday.co.kr/news/view/2660084",
+   "t": "2026-12-13T12:00:00+09:00",
+   "by": "etoday.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "엘리베이터로만 출입차 지하주차장, 전기차 충전기 설치 제한",
+   "link": "https://www.yna.co.kr/view/AKR20261212029600530?input=1195m",
+   "t": "2026-12-13T12:00:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "기후부, 전기기술기준 제·개정 추진…안전성 강화",
+   "link": "https://www.newsis.com/view/NISX20261212_0003906274",
+   "t": "2026-12-13T12:00:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차·기아, 상암 무인 자율주행 택시에 ‘셔클’ 적용…15일 운행 시작",
+   "link": "https://www.socialvalue.kr/news/view/1065581863642485",
+   "t": "2026-12-13T12:00:00+09:00",
+   "by": "socialvalue.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "폭설·결빙에도 안전 수송지원 자신감",
+   "link": "https://kookbang.dema.mil.kr/newsWeb/20261214/3/ATCE_CTGR_0010050000/view.do",
+   "t": "2026-12-13T12:00:00+09:00",
+   "by": "kookbang.dema.mil.kr",
+   "tags": [
+    "리콜·결함"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "오세훈 “조희대 탄핵, 헌법 유린하는 내란…李정권 몰락 시작”",
+   "link": "https://www.kmib.co.kr/article/20261213500165",
+   "t": "2026-12-13T11:54:00+09:00",
+   "by": "kmib.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "운전석 빈 레벨4 택시⋯ 현대차·기아 앱으로 문 열고 탄다",
+   "link": "https://www.viva100.com/article/20261213500318",
+   "t": "2026-12-13T11:50:00+09:00",
+   "by": "viva100.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "미국 '중국 부품 세탁' 지적에 차 업계 긴장…통상 불확실성↑",
+   "link": "https://www.yna.co.kr/view/AKR20261213024800003?input=1195m",
+   "t": "2026-12-13T11:48:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "다카이치, G20서 EU에 일본 전기차 우대 호소 방침",
+   "link": "https://www.ytn.co.kr/_ln/0104_202612131146296586",
+   "t": "2026-12-13T11:46:00+09:00",
+   "by": "ytn.co.kr",
+   "tags": [
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차·기아, '셔클'로 레벨4 자율주행 택시 운영…모빌리티 플랫폼 사...",
+   "link": "https://www.ziksir.com/news/articleView.html?idxno=156774",
+   "t": "2026-12-13T11:46:00+09:00",
+   "by": "ziksir.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "“ 자율주행 택시에 ‘셔클’ 플랫폼 적용”..현대차·기아, 수요응답교통...",
+   "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63447",
+   "t": "2026-12-13T11:46:00+09:00",
+   "by": "dailycar.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차·기아 인도서 첫 연간 판매 90만 대 돌파, SUV 앞세워 역대 최다...",
+   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454350",
+   "t": "2026-12-13T11:42:00+09:00",
+   "by": "businesspost.co.kr",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "전기차",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차·기아 '셔클', 서울 상암 자율주행 택시 호출·관제 맡는다",
+   "link": "https://www.gpkorea.com/news/articleView.html?idxno=149581",
+   "t": "2026-12-13T11:40:00+09:00",
+   "by": "gpkorea.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "세계 뒤흔드는 중국차의 폭주...경쟁력 강화 시급한 K-전기차",
+   "link": "http://www.segyebiz.com/newsView/20261213504496?OutUrl=naver",
+   "t": "2026-12-13T11:40:00+09:00",
+   "by": "segyebiz.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차·기아, 서울 무인 자율주행 택시 운영…'셔클' 적용",
+   "link": "https://www.news1.kr/industry/general-industry/6385025",
+   "t": "2026-12-13T11:40:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "서울시, 국내 최초 ‘운전석 비운’ 레벨 4 자율주행 택시 15일 상암서 첫...",
+   "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065580504449357",
+   "t": "2026-12-13T11:40:00+09:00",
+   "by": "megaeconomy.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "운전석 비운 자율주행 택시, 국내 첫 상암서 운행",
+   "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612131016078540036",
+   "t": "2026-12-13T11:40:00+09:00",
+   "by": "dnews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차·기아 '셔클', 상암 레벨4 자율주행 택시 통합 운영 맡는다",
+   "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93695",
+   "t": "2026-12-13T11:40:00+09:00",
+   "by": "worktoday.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "만취 역주행하다 오토바이 ·승용차 3대 충돌…20대 입건",
+   "link": "http://www.yonhapnewstv.co.kr/news/AKR20261213113604a1m",
+   "t": "2026-12-13T11:36:00+09:00",
+   "by": "yonhapnewstv.co.kr",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "서강대, 인공지능 활용 종합설계 경진대회 개최",
+   "link": "https://www.naeil.com/news/read/612161?ref=naver",
+   "t": "2026-12-13T11:36:00+09:00",
+   "by": "naeil.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차·기아 '셔클', 자율주행 택시 운영 플랫폼으로 영역 확대",
+   "link": "http://www.press9.kr/news/articleView.html?idxno=88245",
+   "t": "2026-12-13T11:36:00+09:00",
+   "by": "press9.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "심야 역주행한 모닝, 오토바이 등 3대 들이받고 반파…20대 여성 만취운...",
+   "link": "https://www.dt.co.kr/article/12100313?ref=naver",
+   "t": "2026-12-13T11:33:00+09:00",
+   "by": "dt.co.kr",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "현대차 ·기아, 인도서 첫 연간 판매 90만대 돌파…SUV 전략 통했다",
+   "link": "https://www.fnnews.com/news/202612131131196651",
+   "t": "2026-12-13T11:32:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "현대",
+    "기아",
+    "전기차",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차·기아, 무인 자율주행 택시 운영시장 진출…'셔클' 사업 확대",
+   "link": "https://www.fnnews.com/news/202612131127093846",
+   "t": "2026-12-13T11:29:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차 ·기아 올해 인도서 사상 첫 90만대 판매 돌파",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01416966645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "t": "2026-12-13T11:27:00+09:00",
+   "by": "edaily.co.kr",
+   "tags": [
+    "현대",
+    "기아",
+    "전기차",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "춘천서 만취 역주행하다 오토바이 ·승용차 3대 충돌…20대 입건",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890474&plink=ORI&cooper=NAVER",
+   "t": "2026-12-13T11:27:00+09:00",
+   "by": "sbs.co.kr",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "현대차·기아, 서울 무인 택시에 ‘셔클’ 플랫폼 적용…15일부터 운행",
+   "link": "https://www.dailian.co.kr/news/view/1726691/?sc=Naver",
+   "t": "2026-12-13T11:27:00+09:00",
+   "by": "dailian.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "美, 멕시코 제조업 관행 부당 판정…\"무역법 301조 대응 조치\"",
+   "link": "https://www.newsis.com/view/NISX20261213_0003906720",
+   "t": "2026-12-13T11:27:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "서울시 자율주행 택시, 운전석 비우고 달린다…15일부터 상암서 무료 이...",
+   "link": "https://www.kizmom.com/news/articleView.html?idxno=114595",
+   "t": "2026-12-13T11:24:00+09:00",
+   "by": "kizmom.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "춘천서 만취 역주행한 20대… 오토바이 등 차량 3대 들이받아",
+   "link": "https://www.kado.net/news/articleView.html?idxno=2090917",
+   "t": "2026-12-13T11:22:00+09:00",
+   "by": "kado.net",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "현대차·기아, 인도 연간 판매 90만대 돌파…진출 30년 만에 달성",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094396",
+   "t": "2026-12-13T11:20:00+09:00",
+   "by": "shinailbo.co.kr",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "전기차",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "中, G20 앞두고 美 자동차 업체 소환..\"미중 관계 훼손 말라\"",
+   "link": "https://imnews.imbc.com/news/2026/world/article/10000161_36925.html",
+   "t": "2026-12-13T11:18:00+09:00",
+   "by": "imnews.imbc.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "수소 한 번 충전에 1469㎞…현대차 넥쏘, 세계기록 만든 기술은",
+   "link": "https://www.m-i.kr/news/articleView.html?idxno=2030320",
+   "t": "2026-12-13T11:16:00+09:00",
+   "by": "m-i.kr",
+   "tags": [
+    "신차"
+   ],
+   "cars": [
+    "넥쏘"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "국내 최초 운전석 비운 자율주행 택시 운행",
+   "link": "https://www.nocutnews.co.kr/news/6620794?utm_source=naver&utm_medium=article&utm_campaign=20261213111548",
+   "t": "2026-12-13T11:16:00+09:00",
+   "by": "nocutnews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "운전석 비운 택시가 달린다…서울 상암서 '무인택시' 첫선",
+   "link": "https://www.ajunews.com/view/20261212213205996",
+   "t": "2026-12-13T11:16:00+09:00",
+   "by": "ajunews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "‘운전석 비운 자율주행 택시’ 마포 상암서 운행한다",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01397286645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "t": "2026-12-13T11:16:00+09:00",
+   "by": "edaily.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "운전석 비운 '무인 자율주행 택시' 서울 달린다…세계 3번째",
+   "link": "https://www.etnews.com/20261211000377",
+   "t": "2026-12-13T11:16:00+09:00",
+   "by": "etnews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "서울 상암서 '레벨 4 자율주행 택시' 운행⋯미국·중국 이어 세계 세번째",
+   "link": "https://www.etoday.co.kr/news/view/2660017",
+   "t": "2026-12-13T11:16:00+09:00",
+   "by": "etoday.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차 8조 5000억 상생 보따리, 기아 협력사 몫은 얼마나",
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092747",
+   "t": "2026-12-13T11:14:00+09:00",
+   "by": "jnilbo.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "다카이치, G20서 EU·이탈리아 정상에 '일본 전기차 우대' 호소 방침",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890421&plink=ORI&cooper=NAVER",
+   "t": "2026-12-13T11:10:00+09:00",
+   "by": "sbs.co.kr",
+   "tags": [
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[2027 지경학] '차이나쇼크 2.0'에 맞서는 서방의 '경제안보 NATO'",
+   "link": "https://www.newspim.com/news/view/20261210000896",
+   "t": "2026-12-13T11:10:00+09:00",
+   "by": "newspim.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
   {
    "title": "국토부 장관 “중국산 테슬라 FSD 자료받아야 안전성 검토”",
    "link": "https://www.busan.com/view/busan/view.php?code=2026121311045543755",
@@ -20,8 +754,8 @@
    "t": "2026-12-13T11:04:00+09:00",
    "by": "viva100.com",
    "tags": [
-    "현대",
-    "기아"
+    "기아",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -33,10 +767,10 @@
    "t": "2026-12-13T11:03:00+09:00",
    "by": "sportsworldi.com",
    "tags": [
-    "신차",
-    "현대",
     "기아",
-    "판매·순위"
+    "신차",
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -79,15 +813,27 @@
    "moto": false
   },
   {
+   "title": "'중국산' 세탁해 준다며 발작한 트럼프? ' 관세 폭탄' 튈까 두려운 한국...",
+   "link": "https://www.ytn.co.kr/_ln/0134_202612131048254271",
+   "t": "2026-12-13T10:48:00+09:00",
+   "by": "ytn.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
    "title": "거세진 美·EU의 中자동차 견제… 현대차 그룹 기회 잡나",
    "link": "https://m.skyedaily.com/news_view.html?ID=316122",
    "t": "2026-12-13T10:46:00+09:00",
    "by": "skyedaily.com",
    "tags": [
-    "현대",
     "기아",
+    "업계 이슈",
     "전기차",
-    "업계 이슈"
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -187,6 +933,20 @@
    "moto": false
   },
   {
+   "title": "2억 넘는 SUV 내놓더니 이번엔…제네시스가 확 바꾼 '야심작' [최수진의...",
+   "link": "https://www.hankyung.com/article/202612115034g",
+   "t": "2026-12-13T10:31:00+09:00",
+   "by": "hankyung.com",
+   "tags": [
+    "신차",
+    "수입차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
    "title": "집만 잘 지어선 부족하다···대형 건설사, 입주민 일상까지 설계",
    "link": "https://www.seoulfn.com/news/articleView.html?idxno=645617",
    "t": "2026-12-13T10:30:00+09:00",
@@ -219,10 +979,10 @@
    "t": "2026-12-13T10:24:00+09:00",
    "by": "tvchosun.com",
    "tags": [
-    "현대",
     "기아",
     "전기차",
-    "판매·순위"
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -234,9 +994,9 @@
    "t": "2026-12-13T10:23:00+09:00",
    "by": "khan.co.kr",
    "tags": [
-    "현대",
     "기아",
-    "전기차"
+    "전기차",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -326,11 +1086,11 @@
    "t": "2026-12-13T10:04:00+09:00",
    "by": "g-enews.com",
    "tags": [
-    "신차",
-    "현대",
     "기아",
+    "신차",
     "전기차",
-    "판매·순위"
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],

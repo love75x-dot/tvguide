@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T11:08:32.609529+09:00",
+ "updated": "2026-12-13T12:10:50.630347+09:00",
  "topics": [
   {
    "name": "독감",
@@ -47,13 +47,19 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 23,
+   "count": 24,
    "angles": [
     "효능",
     "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "“아침 산책 vs 저녁 산책”… 혈당 잡으려면 언제 걸어야 할까?",
+     "link": "https://kormedi.com/?p=2922839",
+     "t": "2026-12-13T12:05:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "\"혈당 때문에 감자 끊었다면?\"… 다시 보는 감자 효능 4가지",
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71254",
@@ -77,53 +83,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102090.html",
      "t": "2026-12-13T02:31:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "고혈압에 고 혈당 …대사증후군 막는 '4가지 습관'",
-     "link": "https://www.newsis.com/view/NISX20261211_0003905978",
-     "t": "2026-12-13T01:01:00+09:00",
-     "by": "newsis.com"
-    }
-   ]
-  },
-  {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 16,
-   "angles": [
-    "에 좋은",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "아침 커피에 이것 넣으면 단백질 보충… 영양 사가 추천한 7가지",
-     "link": "https://www.segye.com/newsView/20261213502659?OutUrl=naver",
-     "t": "2026-12-13T09:21:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "남양유업 테이크핏, 액상 단백질 시장 3년 연속 1위…1+1 행사 진행",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=331120",
-     "t": "2026-12-13T09:04:00+09:00",
-     "by": "thepublic.kr"
-    },
-    {
-     "title": "혈관 재협착 유발하는 단백질 발견…심장 수술 후 합병증 예방 가능성 ...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631214",
-     "t": "2026-12-12T17:10:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "셀레늄 함유 단백질, 대식세포가 죽은 세포 치워 장 염증 가라앉히도록...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631210",
-     "t": "2026-12-12T16:32:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "신경세포 조절 단백질 KCC2, 루게릭병 조기 진단 및 치료 표적으로 주목",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631197",
-     "t": "2026-12-12T15:20:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -167,6 +126,47 @@
      "link": "https://www.newsis.com/view/NISX20261212_0003906411",
      "t": "2026-12-12T16:31:00+09:00",
      "by": "newsis.com"
+    }
+   ]
+  },
+  {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 15,
+   "angles": [
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "아침 커피에 이것 넣으면 단백질 보충… 영양 사가 추천한 7가지",
+     "link": "https://www.segye.com/newsView/20261213502659?OutUrl=naver",
+     "t": "2026-12-13T09:21:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "남양유업 테이크핏, 액상 단백질 시장 3년 연속 1위…1+1 행사 진행",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=331120",
+     "t": "2026-12-13T09:04:00+09:00",
+     "by": "thepublic.kr"
+    },
+    {
+     "title": "혈관 재협착 유발하는 단백질 발견…심장 수술 후 합병증 예방 가능성 ...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631214",
+     "t": "2026-12-12T17:10:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "셀레늄 함유 단백질, 대식세포가 죽은 세포 치워 장 염증 가라앉히도록...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631210",
+     "t": "2026-12-12T16:32:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "신경세포 조절 단백질 KCC2, 루게릭병 조기 진단 및 치료 표적으로 주목",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631197",
+     "t": "2026-12-12T15:20:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -594,6 +594,34 @@
    ]
   },
   {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 3,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "삼육대, 맞춤형 메시지로 걷기 ‘작심삼일’ 예방",
+     "link": "https://www.naeil.com/news/read/612160?ref=naver",
+     "t": "2026-12-13T11:36:00+09:00",
+     "by": "naeil.com"
+    },
+    {
+     "title": "걷기·근력운동보다 ‘즐겁다’…중장년 우울 개선 1위 찍은 의외의 운...",
+     "link": "https://www.segye.com/newsView/20261207505794?OutUrl=naver",
+     "t": "2026-12-12T06:10:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "제2형 당뇨병 운동 지침 14년 만에 개정…걷기에 근력운동 병행 권고",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630935",
+     "t": "2026-12-11T11:30:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "대장암",
    "kind": "질환·증상",
    "count": 3,
@@ -839,26 +867,6 @@
      "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93119",
      "t": "2026-12-10T23:54:00+09:00",
      "by": "woodkorea.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "걷기·근력운동보다 ‘즐겁다’…중장년 우울 개선 1위 찍은 의외의 운...",
-     "link": "https://www.segye.com/newsView/20261207505794?OutUrl=naver",
-     "t": "2026-12-12T06:10:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "제2형 당뇨병 운동 지침 14년 만에 개정…걷기에 근력운동 병행 권고",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630935",
-     "t": "2026-12-11T11:30:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },

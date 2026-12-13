@@ -50,7 +50,7 @@
    - 서울 은평구서 버스 바퀴에 깔린 40대 오토바이 운전자 중상 https://www.news1.kr/society/incident-accident/6385205
 
 ## 지금 IT 이슈
-1. **삼성전자** (언론사 58곳)
+1. **삼성전자** (언론사 57곳)
    - 삼성전자, K-팹리스 리벨리온에 2억달러 투자 검토 https://zdnet.co.kr/view/?no=20261213201725
    - 삼성전자, K-팹리스 리벨리온에 2억달러 지분 투자 검토 https://zdnet.co.kr/view/?no=20261213201725
    - 쫓기는 하이닉스, 맹추격 삼성전자… HBM 패권경쟁 한자릿수 접전 양상 https://sateconomy.co.kr/news/view/1065610492778726

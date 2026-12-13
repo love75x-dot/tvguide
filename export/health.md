@@ -1,23 +1,28 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-13 18:08 (한국 시간)
+갱신: 2026-12-13 19:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 62건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **독감** (질환·증상, 기사 64건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
 - **치매** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **단백질** (영양제, 기사 14건) · 많이 다룬 방향: 에 좋은, 먹는 법
-- **혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **다이어트** (운동·생활, 기사 9건) · 많이 다룬 방향: 효능, 에 좋은
+- **혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **감기** (질환·증상, 기사 7건)
 - **커피** (식품·제철, 기사 7건) · 많이 다룬 방향: 효능, 에 좋은, 부작용
-- **콜레스테롤** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능, 부작용
-- **고혈압** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
+- **콜레스테롤** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능, 부작용
 - **걷기** (운동·생활, 기사 5건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
+- **고혈압** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 부작용
 - **당뇨** (질환·증상, 기사 5건)
 - **수면** (운동·생활, 기사 4건) · 많이 다룬 방향: 효능, 부작용
 - **염증** (질환·증상, 기사 4건)
 - **우유** (식품·제철, 기사 4건) · 많이 다룬 방향: 먹는 법, 효능
 
 ## 최근 24시간 건강 소식
+- 생명존중희망재단-나만의닥터, 자살 예방 및 생명존중 문화 확산위해 맞... (lifein.news) https://www.lifein.news/news/articleView.html?idxno=20611
+- 독감 입원환자 7년 만에 최다…65세 이상이 10명 중 7명 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510978967
+- 전국 독감 입원·사망 급증…전북도 고령층 건강관리 '초비상' (domin.co.kr) https://www.domin.co.kr/news/articleView.html?idxno=1578643
+- 서경대 환경생태융합 연구 소 "현상 말고 바닷속 작동 원리 본다" (hdhy.co.kr) https://www.hdhy.co.kr/news/articleView.html?idxno=35867
+- 고용노동부 강원지청, 중대재해 예방 …공공부문 안전관리 책임 강화 주... (kado.net) https://www.kado.net/news/articleView.html?idxno=2091044
 - 비만약 쓰는 폐경 여성…체중감소 효과 있을까? (newsis.com) https://www.newsis.com/view/NISX20261211_0003905789
 - [진료실에서] 수면은 왜 중요할까요? (idaegu.com) https://www.idaegu.com/news/articleView.html?idxno=667691
 - 포항서 대체식품 글로벌 포럼…미래식품산업 발전 방향 모색 (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=564287
@@ -43,8 +48,3 @@
 - "카페인 없이도 번쩍"…‘건강한 각성’ 내세운 에너지음료·커피 뜬다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01695766645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 애니머스큐어, 근감소증에서 비만 병용까지…근육 치료제 시장 선도 (g-enews.com) https://www.g-enews.com/view.php?ud=202612131515458072638475ab2b_1
 - 청양군 노쇠 예방 사업 '이정도면 대박일세!' (dynews.co.kr) https://www.dynews.co.kr/news/articleView.html?idxno=878124
-- "똑같은 커피인 줄 알았는데"…콜레스테롤 높이는 성분 15배 차이 (ajunews.com) https://www.ajunews.com/view/20261213140546223
-- 하루 45분 몰아서 걷기 vs 5분씩 나눠 걷기…효과 달랐다 (ajunews.com) https://www.ajunews.com/view/20261213134124195
-- 위고비, 폐경기 '나잇살'에도 효과있다…평균 20% 감량 (news1.kr) https://www.news1.kr/bio/pharmaceutical-bio/6385115
-- 대전 서구, ㈜ 건강 을 향한 지도서 장학기금 1천500만원 기탁받아 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1117123
-- 강원보건환경연구원, 2026년 보건·환경 연구성과 발표 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=329751

@@ -1,16 +1,28 @@
 {
- "updated": "2026-12-13T18:08:35.925850+09:00",
+ "updated": "2026-12-13T19:08:36.843119+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 62,
+   "count": 64,
    "angles": [
     "에 좋은",
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "독감 입원환자 7년 만에 최다…65세 이상이 10명 중 7명",
+     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510978967",
+     "t": "2026-12-13T19:00:00+09:00",
+     "by": "medicalworldnews.co.kr"
+    },
+    {
+     "title": "전국 독감 입원·사망 급증…전북도 고령층 건강관리 '초비상'",
+     "link": "https://www.domin.co.kr/news/articleView.html?idxno=1578643",
+     "t": "2026-12-13T18:30:00+09:00",
+     "by": "domin.co.kr"
+    },
     {
      "title": "[사설] 울산 독감 비상, 예방 접종률 높일 실질적 방안 찾아야",
      "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071630",
@@ -28,18 +40,6 @@
      "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071597",
      "t": "2026-12-13T14:36:00+09:00",
      "by": "iusm.co.kr"
-    },
-    {
-     "title": "광주 독감 검출률 5주째 25% 웃돌아…'연말연시 감염병 확산 주의보'",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092770",
-     "t": "2026-12-13T13:22:00+09:00",
-     "by": "jnilbo.com"
-    },
-    {
-     "title": "12월 첫 주 독감 입원환자 7년 만에 '최다'…65세 이상이 68.4%",
-     "link": "https://www.dongascience.com/news/view/81379",
-     "t": "2026-12-13T10:55:00+09:00",
-     "by": "dongascience.com"
     }
    ]
   },
@@ -170,47 +170,6 @@
    ]
   },
   {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 10,
-   "angles": [
-    "에 좋은",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "자몽주스 마시고 약 먹었다가…근육 손상에 혈압 까지 떨어질 수도",
-     "link": "https://www.segye.com/newsView/20261130510410?OutUrl=naver",
-     "t": "2026-12-13T05:35:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "아침에 ‘이 음식’ 먹으면 혈압 뚝 떨어진다? 혈압 관리에 좋은 아침 ...",
-     "link": "https://kormedi.com/?p=2922605",
-     "t": "2026-12-12T22:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "혈압·콜레스테롤 관리 로 합병증 예방 [헬스]",
-     "link": "https://www.mk.co.kr/article/12226289",
-     "t": "2026-12-12T21:01:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "뇌 소혈관질환, 혈압· 혈당 함께 관리 하세요 [김태정의 진료실은 오늘도...",
-     "link": "https://www.segye.com/newsView/20261208520021?OutUrl=naver",
-     "t": "2026-12-12T19:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "기온 뚝 떨어지는 겨울, 혈압 관리 신경써야…고혈압부터 기립성 저혈압...",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503411",
-     "t": "2026-12-11T15:30:00+09:00",
-     "by": "enewstoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "다이어트",
    "kind": "운동·생활",
    "count": 9,
@@ -248,6 +207,47 @@
      "link": "https://www.newsis.com/view/NISX20261209_0003902052",
      "t": "2026-12-12T03:00:00+09:00",
      "by": "newsis.com"
+    }
+   ]
+  },
+  {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "에 좋은",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "자몽주스 마시고 약 먹었다가…근육 손상에 혈압 까지 떨어질 수도",
+     "link": "https://www.segye.com/newsView/20261130510410?OutUrl=naver",
+     "t": "2026-12-13T05:35:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "아침에 ‘이 음식’ 먹으면 혈압 뚝 떨어진다? 혈압 관리에 좋은 아침 ...",
+     "link": "https://kormedi.com/?p=2922605",
+     "t": "2026-12-12T22:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "혈압·콜레스테롤 관리 로 합병증 예방 [헬스]",
+     "link": "https://www.mk.co.kr/article/12226289",
+     "t": "2026-12-12T21:01:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "뇌 소혈관질환, 혈압· 혈당 함께 관리 하세요 [김태정의 진료실은 오늘도...",
+     "link": "https://www.segye.com/newsView/20261208520021?OutUrl=naver",
+     "t": "2026-12-12T19:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "기온 뚝 떨어지는 겨울, 혈압 관리 신경써야…고혈압부터 기립성 저혈압...",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503411",
+     "t": "2026-12-11T15:30:00+09:00",
+     "by": "enewstoday.co.kr"
     }
    ]
   },
@@ -334,7 +334,7 @@
   {
    "name": "콜레스테롤",
    "kind": "질환·증상",
-   "count": 7,
+   "count": 6,
    "angles": [
     "에 좋은",
     "먹는 법",
@@ -371,47 +371,6 @@
      "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215292",
      "t": "2026-12-11T15:16:00+09:00",
      "by": "100ssd.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "고혈압에 고 혈당 …대사증후군 막는 '4가지 습관'",
-     "link": "https://www.newsis.com/view/NISX20261211_0003905978",
-     "t": "2026-12-13T01:01:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "하남시, 내년부터 고혈압·당뇨병 지원 일차의료 지원 전환",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043893",
-     "t": "2026-12-12T13:14:00+09:00",
-     "by": "kihoilbo.co.kr"
-    },
-    {
-     "title": "하남시, 고혈압·당뇨병 관리체계 2027년부터 전환",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779705",
-     "t": "2026-12-11T19:56:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "관절도 지키고 혈압도 낮추고…고혈압에 좋은 운동 은 [출근길인터뷰]",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261211080250TiR",
-     "t": "2026-12-11T08:04:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "튀기고 볶고…감자튀김·커피 속 ‘이 성분’ 고혈압 위험 높인다",
-     "link": "https://www.nongmin.com/article/20261209500137",
-     "t": "2026-12-10T19:10:00+09:00",
-     "by": "nongmin.com"
     }
    ]
   },
@@ -454,6 +413,47 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630935",
      "t": "2026-12-11T11:30:00+09:00",
      "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "고혈압에 고 혈당 …대사증후군 막는 '4가지 습관'",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905978",
+     "t": "2026-12-13T01:01:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "하남시, 내년부터 고혈압·당뇨병 지원 일차의료 지원 전환",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043893",
+     "t": "2026-12-12T13:14:00+09:00",
+     "by": "kihoilbo.co.kr"
+    },
+    {
+     "title": "하남시, 고혈압·당뇨병 관리체계 2027년부터 전환",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779705",
+     "t": "2026-12-11T19:56:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "관절도 지키고 혈압도 낮추고…고혈압에 좋은 운동 은 [출근길인터뷰]",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261211080250TiR",
+     "t": "2026-12-11T08:04:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "튀기고 볶고…감자튀김·커피 속 ‘이 성분’ 고혈압 위험 높인다",
+     "link": "https://www.nongmin.com/article/20261209500137",
+     "t": "2026-12-10T19:10:00+09:00",
+     "by": "nongmin.com"
     }
    ]
   },

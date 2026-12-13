@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-13 18:08 (한국 시간)
+갱신: 2026-12-13 19:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 226건) · 많이 다룬 방향: 방법, 추천
-- **난방** (계절 살림, 기사 62건) · 많이 다룬 방향: 주의, 추천, 방법, 절약
+- **김장** (계절 살림, 기사 229건) · 많이 다룬 방향: 방법, 추천
+- **난방** (계절 살림, 기사 64건) · 많이 다룬 방향: 주의, 추천, 방법, 절약
 - **가습기** (계절 살림, 기사 14건)
 - **동파** (계절 살림, 기사 6건)
 - **트리** (인테리어·가구, 기사 5건) · 많이 다룬 방향: 추천
@@ -33,6 +33,12 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- [위키 꿀팁 ] '옷걸이' 아래 막대에 가방을 걸어 보세요…현관 바닥이 깔... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182868
+- ' 김장 도전' 김새롬, 재혼 한 달 만에 시모에 사과 "어머님 죄송합니다... (news1.kr) https://www.news1.kr/entertain/broadcast-tv/6385211
+- 우리은행, 금융권과 취약계층에 난방 용품 1억2천만원 기부 (koreareport.co.kr) https://www.koreareport.co.kr/news/articleView.html?idxno=55864
+- 도요타 제친 넥쏘… 초정밀 에너지 제어 덕분 (fnnews.com) https://www.fnnews.com/news/202612131836162484
+- 부안 부안읍 모산마을, 이웃사랑 김장 김치 나눔 실천 (sjbnews.com) https://sjbnews.com/news/news.php?number=895134
+- KAI, 사천시·우주항공청과 김장 나눔…취약계층에 김치 10톤 전달 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=513601
 - 크리스마스트리도 작아졌다…고물가, 1인 가구가 바꾼 연말 풍경 (joongang.co.kr) https://www.joongang.co.kr/article/25487108
 - 고령군 여성단체협의회, 김장 봉사 (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=564307
 - 전북 난방 기기 화재 피해액 4억6천만원...지난해 연간 피해액 77% 초과 (jeonmin.co.kr) http://www.jeonmin.co.kr/news/articleView.html?idxno=452196
@@ -45,11 +51,5 @@
 - 진주진산로타리클럽 사랑으로 버무린 김장 김치 나눔 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=500684
 - 삼성중공업, 14년째 김장 나눔행사... 이왕근 사장 "지역사회와 더불어 ... (ilovepc.co.kr) https://www.ilovepc.co.kr/news/articleView.html?idxno=61668
 - 난방 유 지원부터 고향사랑 캠페인까지…울산 기업, 연말 온정 나눔 (iusm.co.kr) https://www.iusm.co.kr/news/articleView.html?idxno=1071625
+- 난방 유 지원·고향사랑 캠페인…울산 기업, 연말 온정 나눔 (iusm.co.kr) https://www.iusm.co.kr/news/articleView.html?idxno=1071625
 - [건강꿀팁] 가슴 통증에 식은땀 나면 '119'부터 누르세요, 운전은 위험합... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182859
-- 개교 90주년기념 마산고총동창회 김장 나눔행사 (idomin.com) https://www.idomin.com/news/articleView.html?idxno=2022114
-- 따뜻함 뒤에 숨은 위험, 화목보일러와 난로 안전하게 사용하자 (samdailbo.com) http://www.samdailbo.com/news/articleView.html?idxno=273845
-- [돋보기] '지원은 없고 책임은 무겁다'…민간 청소년시설의 '생존 딜레... (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=245912
-- 광주국세청 ‘사랑의 김장 나눔’ 지역사회 온기 더해 (jndn.com) http://www.jndn.com/article.php?aid=1797148843444833004
-- 에너지공기업 기술, 중소기업 성장 디딤돌로…70개사에 123건 무상 이전 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121317035984042
-- 한컴그룹 청리움, 가평 이웃에 김장 김치 1500kg 나눈다 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261213165754
-- 연예인 호화 자랑 또 나왔다…'120억 집 현금 매입' 도경완, 日서 한정판... (tenasia.co.kr) https://www.tenasia.co.kr/article/2026121365204

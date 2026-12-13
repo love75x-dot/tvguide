@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-13T21:10:51.261428+09:00",
+ "updated": "2026-12-13T22:08:36.269527+09:00",
  "car": [
   {
    "name": "자율주행 택시",
-   "count": 62,
+   "count": 63,
    "items": [
+    {
+     "title": "현대차·기아, 무인 자율주행 택시에 '셔클' 적용",
+     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588904",
+     "t": "2026-12-13T21:43:00+09:00",
+     "by": "ulsanpress.net"
+    },
     {
      "title": "‘기사님 없는’ 첫 자율주행 택시, 15일부터 서울 상암 누빈다",
      "link": "https://www.khan.co.kr/article/202612132035005",
@@ -28,12 +34,6 @@
      "link": "https://www.kmib.co.kr/article/20261213501408",
      "t": "2026-12-13T19:17:00+09:00",
      "by": "kmib.co.kr"
-    },
-    {
-     "title": "‘운전석 비운 자율주행 택시’ 15일 서울 상암서 첫 운행",
-     "link": "https://www.kmib.co.kr/article/20261213501408",
-     "t": "2026-12-13T19:17:00+09:00",
-     "by": "kmib.co.kr"
     }
    ]
   },
@@ -41,6 +41,12 @@
    "name": "현대차",
    "count": 72,
    "items": [
+    {
+     "title": "현대차·기아, 무인 자율주행 택시에 '셔클' 적용",
+     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588904",
+     "t": "2026-12-13T21:43:00+09:00",
+     "by": "ulsanpress.net"
+    },
     {
      "title": "현대차·기아, '셔클'로 자율주행 택시 시장 공략…카카오모빌리티와 경...",
      "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364282",
@@ -64,12 +70,6 @@
      "link": "https://www.businessplus.kr/news/articleView.html?idxno=121380",
      "t": "2026-12-13T18:48:00+09:00",
      "by": "businessplus.kr"
-    },
-    {
-     "title": "현대차·기아, 인도서 90만대 벽 넘었다…크레타·셀토스 흥행",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2030378",
-     "t": "2026-12-13T18:34:00+09:00",
-     "by": "m-i.kr"
     }
    ]
   },
@@ -221,7 +221,7 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 31,
+   "count": 29,
    "items": [
     {
      "title": "서울 은평구서 버스· 오토바이 충돌…바퀴 깔려 중상",

@@ -1,20 +1,20 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-13 21:10 (한국 시간)
+갱신: 2026-12-13 22:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 235건) · 많이 다룬 방향: 방법, 추천
-- **난방** (계절 살림, 기사 65건) · 많이 다룬 방향: 주의, 추천, 방법, 절약
+- **난방** (계절 살림, 기사 66건) · 많이 다룬 방향: 주의, 추천, 방법, 절약
 - **가습기** (계절 살림, 기사 14건)
 - **동파** (계절 살림, 기사 5건)
 - **보일러** (계절 살림, 기사 5건) · 많이 다룬 방향: 방법
-- **곰팡이** (청소·세탁, 기사 4건)
 - **관리비** (생활비·절약, 기사 4건)
 - **트리** (인테리어·가구, 기사 4건) · 많이 다룬 방향: 추천
 - **결로** (청소·세탁, 기사 3건)
+- **곰팡이** (청소·세탁, 기사 3건)
 - **전기요금** (생활비·절약, 기사 3건) · 많이 다룬 방향: 절약
+- **절약** (생활비·절약, 기사 3건) · 많이 다룬 방향: 절약
 - **조명** (인테리어·가구, 기사 3건)
 - **수납** (정리·수납, 기사 2건)
 - **원룸** (인테리어·가구, 기사 2건)
-- **절약** (생활비·절약, 기사 2건) · 많이 다룬 방향: 절약
 - **고물가** (생활비·절약, 기사 1건)
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
@@ -33,6 +33,17 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- [위키꿀팁] '철사 옷걸이'를 대어 보세요…찌릿한 정전기가 줄어듭니다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182894
+- 삼성중공업, 지역사회에 6,500포기 김장 나눔 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737443&ref=A
+- 에쓰오일, 울산 취약계층 난방 비 1억 기탁 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=588919
+- 박재용 울산 남울주소방서 청량 남성의용소방대장, 천사의 집에 배추 1... (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=588913
+- 도시가스 절약 캐시백 신청 시작…이사한 집은 작년 고지서부터 확인 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=851706
+- KAI·사천시·우주항공청, 김장 김치 나눔 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600831
+- 창원 구암1동 복지패밀리봉사회, 김장 행사 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600820
+- 삼성중공업, 김장 나눔행사 400여명 동참 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600807
+- 하동 금성면, 14년째 김장 김치 나눔 이어가 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600830
+- 함안군 장애인재활센터, 장애인 가구 김치 전달 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600828
+- 에너지 피말리는 이란, 관공서·대학에 쇼핑몰까지 닫았다 (news1.kr) https://www.news1.kr/world/middleeast-africa/6385246
 - 북서울농협, 취약계층에 김장 김치 900상자 전달 (nongmin.com) https://www.nongmin.com/article/20261213500065
 - [위키꿀팁] 보일러 '외출' 누르기 전 설명서를 펼쳐 보세요… 난방비 가 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182881
 - "이란 최대 쇼핑몰도 가스 끊겼다"… 겨울철 에너지난 심화 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121320361837173
@@ -42,14 +53,3 @@
 - 국제로타리 3630지구 포항은하수RC, 연말 맞이 ‘사랑의 김장 나눔 봉사... (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=633299
 - "에너지난 이란 최대 쇼핑몰 가스 끊겼다"…학교도 온라인 수업 (yna.co.kr) https://www.yna.co.kr/view/AKR20261213047400108?input=1195m
 - 빨아도 누런 베갯잇 '이렇게' 써보세요… 살림살이 여기저기 요긴합니다... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181343
-- 태고보현봉사단, 다문화가족과 김장 나눔…김치 취약계층 전달 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4124443
-- 자생의료재단, 서울 노원·양천구 어르신 겨울나기 지원…노후 보일러 ... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216322
-- S-OIL 울산공장, 난방 비 1억원 쾌척 (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=396841
-- 시교육청, 노사 합동 김장 나눔 (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=396834
-- 남울주소방서 청량지역대, 김장 배추 나눔성금 (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=396836
-- 정읍소방서, 화목보일러 화재 안전관리 대책 추진 (jeonmin.co.kr) http://www.jeonmin.co.kr/news/articleView.html?idxno=452207
-- [위키 꿀팁 ] '옷걸이' 아래 막대에 가방을 걸어 보세요…현관 바닥이 깔... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182868
-- ' 김장 도전' 김새롬, 재혼 한 달 만에 시모에 사과 "어머님 죄송합니다... (news1.kr) https://www.news1.kr/entertain/broadcast-tv/6385211
-- 우리은행, 금융권과 취약계층에 난방 용품 1억2천만원 기부 (koreareport.co.kr) https://www.koreareport.co.kr/news/articleView.html?idxno=55864
-- 도요타 제친 넥쏘… 초정밀 에너지 제어 덕분 (fnnews.com) https://www.fnnews.com/news/202612131836162484
-- 부안 부안읍 모산마을, 이웃사랑 김장 김치 나눔 실천 (sjbnews.com) https://sjbnews.com/news/news.php?number=895134

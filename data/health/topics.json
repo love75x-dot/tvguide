@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-13T21:10:51.261428+09:00",
+ "updated": "2026-12-13T22:08:36.269527+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 64,
+   "count": 65,
    "angles": [
     "에 좋은",
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "급증하는 독감, 예방이 최선이다",
+     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588894",
+     "t": "2026-12-13T21:42:00+09:00",
+     "by": "ulsanpress.net"
+    },
     {
      "title": "독감 의심환자 7주 연속 증가…입원환자 6년여 만에 최다",
      "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2456299",
@@ -34,19 +40,13 @@
      "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071630",
      "t": "2026-12-13T17:36:00+09:00",
      "by": "iusm.co.kr"
-    },
-    {
-     "title": "독감 입원 환자 7년 만에 최다... 사망 신고도 일주일 새 2배 급증",
-     "link": "https://www.insight.co.kr/news/585956",
-     "t": "2026-12-13T15:42:00+09:00",
-     "by": "insight.co.kr"
     }
    ]
   },
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 23,
+   "count": 22,
    "angles": [
     "먹는 법",
     "에 좋은",
@@ -488,41 +488,6 @@
    ]
   },
   {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 4,
-   "angles": [
-    "효능",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "[진료실에서] 수면은 왜 중요할까요?",
-     "link": "https://www.idaegu.com/news/articleView.html?idxno=667691",
-     "t": "2026-12-13T17:56:00+09:00",
-     "by": "idaegu.com"
-    },
-    {
-     "title": "특정 장내 미생물, 고령층 수면의 질과 연관…새로운 수면장애 치료 가...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631153",
-     "t": "2026-12-12T11:08:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "음악치료, 노년층 수면의 질 향상에 효과 입증",
-     "link": "http://www.psychiatricnews.net/news/articleView.html?idxno=36853",
-     "t": "2026-12-12T08:00:00+09:00",
-     "by": "psychiatricnews.net"
-    },
-    {
-     "title": "잦은 비에 흐린 겨울 날씨, ‘비타민D 결핍·수면 불균형’ 주의해야",
-     "link": "http://www.breaknews.com/1258834",
-     "t": "2026-12-10T21:24:00+09:00",
-     "by": "breaknews.com"
-    }
-   ]
-  },
-  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 4,
@@ -661,6 +626,34 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775461",
      "t": "2026-12-11T09:06:00+09:00",
      "by": "gukjenews.com"
+    }
+   ]
+  },
+  {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 3,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "[진료실에서] 수면은 왜 중요할까요?",
+     "link": "https://www.idaegu.com/news/articleView.html?idxno=667691",
+     "t": "2026-12-13T17:56:00+09:00",
+     "by": "idaegu.com"
+    },
+    {
+     "title": "특정 장내 미생물, 고령층 수면의 질과 연관…새로운 수면장애 치료 가...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631153",
+     "t": "2026-12-12T11:08:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "음악치료, 노년층 수면의 질 향상에 효과 입증",
+     "link": "http://www.psychiatricnews.net/news/articleView.html?idxno=36853",
+     "t": "2026-12-12T08:00:00+09:00",
+     "by": "psychiatricnews.net"
     }
    ]
   },
@@ -883,28 +876,6 @@
    ]
   },
   {
-   "name": "비타민D",
-   "kind": "영양제",
-   "count": 2,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "다림바이오텍, ‘디카디카 칼디케이’ 출시…비타민D·칼슘·비타민K2 한...",
-     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204300",
-     "t": "2026-12-11T15:54:00+09:00",
-     "by": "thevaluenews.co.kr"
-    },
-    {
-     "title": "잦은 비에 흐린 겨울 날씨, ‘비타민D 결핍·수면 불균형’ 주의해야",
-     "link": "http://www.breaknews.com/1258834",
-     "t": "2026-12-10T21:24:00+09:00",
-     "by": "breaknews.com"
-    }
-   ]
-  },
-  {
    "name": "요거트",
    "kind": "식품·제철",
    "count": 2,
@@ -923,6 +894,26 @@
      "link": "https://www.donga.com/news/Health/article/all/20261211/135180005/2",
      "t": "2026-12-11T04:36:00+09:00",
      "by": "donga.com"
+    }
+   ]
+  },
+  {
+   "name": "폐암",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "폐암 5년 생존 후에도 CT 검사…사망률 34% 낮아",
+     "link": "http://www.bokuennews.com/news/article.html?no=288605",
+     "t": "2026-12-13T21:38:00+09:00",
+     "by": "bokuennews.com"
+    },
+    {
+     "title": "폐암 1차 면역항암 병용요법 집중조명...이중항체·ADC 주목",
+     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172510&ref=naverpc",
+     "t": "2026-12-11T10:46:00+09:00",
+     "by": "medicaltimes.com"
     }
    ]
   },

@@ -1,14 +1,14 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-13 21:10 (한국 시간)
+갱신: 2026-12-13 22:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **자율주행 택시** (언론사 62곳)
+1. **자율주행 택시** (언론사 63곳)
+   - 현대차·기아, 무인 자율주행 택시에 '셔클' 적용 https://www.ulsanpress.net/news/articleView.html?idxno=588904
    - ‘기사님 없는’ 첫 자율주행 택시, 15일부터 서울 상암 누빈다 https://www.khan.co.kr/article/202612132035005
    - 현대차·기아, '셔클'로 자율주행 택시 시장 공략…카카오모빌리티와 경... http://www.biztribune.co.kr/news/articleView.html?idxno=364282
-   - 상암동 누빌 자율주행 택시에 현대차·기아 모빌리티 플랫폼 ‘셔클’ ... http://www.segyebiz.com/newsView/20261213509297?OutUrl=naver
 2. **현대차** (언론사 72곳)
+   - 현대차·기아, 무인 자율주행 택시에 '셔클' 적용 https://www.ulsanpress.net/news/articleView.html?idxno=588904
    - 현대차·기아, '셔클'로 자율주행 택시 시장 공략…카카오모빌리티와 경... http://www.biztribune.co.kr/news/articleView.html?idxno=364282
    - 상암동 누빌 자율주행 택시에 현대차·기아 모빌리티 플랫폼 ‘셔클’ ... http://www.segyebiz.com/newsView/20261213509297?OutUrl=naver
-   - 현대차·기아, 서울시 상암 무인 자율주행 택시에 '셔클' 플랫폼 적용 http://www.efnews.co.kr/news/articleView.html?idxno=134747
 3. **전기차** (언론사 35곳)
    - 전기설비 안전 강화… 전기차 충전·태양광 규정 손본다 https://www.energy-news.co.kr/news/articleView.html?idxno=230562
    - 전기차 뜯어본 소재업계…경량화·안전 해법 찾는다 http://www.4th.kr/news/articleView.html?idxno=2124066
@@ -44,7 +44,7 @@
 - 스타리아: out 2026-12-13 — 현대 차, 일본서 전기 미니밴 ‘스타리아’ 출시 …최대 560㎞ 주행
 
 ## 지금 오토바이 이슈
-1. **오토바** (언론사 31곳)
+1. **오토바** (언론사 29곳)
    - 서울 은평구서 버스· 오토바이 충돌…바퀴 깔려 중상 https://www.ajunews.com/view/20261213185443341
    - [속보]서울 은평구서 40대 오토바이 운전자 버스 바퀴에 깔려 ‘중상’ https://www.munhwa.com/article/11638320?ref=naver
    - 서울 은평구서 버스 바퀴에 깔린 40대 오토바이 운전자 중상 https://www.news1.kr/society/incident-accident/6385205
@@ -52,30 +52,36 @@
 ## 지금 IT 이슈
 1. **삼성전자** (언론사 58곳)
    - 삼성전자, K-팹리스 리벨리온에 2억달러 투자 검토 https://zdnet.co.kr/view/?no=20261213201725
+   - 삼성전자, K-팹리스 리벨리온에 2억달러 지분 투자 검토 https://zdnet.co.kr/view/?no=20261213201725
    - 쫓기는 하이닉스, 맹추격 삼성전자… HBM 패권경쟁 한자릿수 접전 양상 https://sateconomy.co.kr/news/view/1065610492778726
-   - [분석] 지분 투자 검토…삼성전자·리벨리온, AI 추론 반도체 행보 주목 https://www.financialpost.co.kr/news/articleView.html?idxno=306550
 2. **반도체** (언론사 36곳)
+   - SK하이닉스, 'GSA 어워즈 2026'서 우수 아시아 태평양 반도체 기업상 2년... http://www.ttlnews.com/news/articleView.html?idxno=3171913
    - [분석] 지분 투자 검토…삼성전자·리벨리온, AI 추론 반도체 행보 주목 https://www.financialpost.co.kr/news/articleView.html?idxno=306550
    - 삼성전자, AI 반도체 팹리스 '리벨리온'에 3000억원 투자 검토 https://view.asiae.co.kr/article/2026121318502116945
-   - 삼성전자, 국내 AI 반도체 기업 리벨리온 투자 검토 http://www.yonhapnewstv.co.kr/news/MYH20261213184155tRD
 3. **모두** (언론사 28곳)
    - 국산 AI ‘모두의 AI ’ 3종 오는 15일 출시 https://www.vegannews.co.kr/news/article.html?no=421703
    - ﻿2030.12. 15. 모두의 AI는? - 한국의 인공지능은 망했다 http://www.4th.kr/news/articleView.html?idxno=2124067
    - [사설] '모두의 AI ', 무료보다 신뢰가 먼저다 https://www.joongboo.com/news/articleView.html?idxno=363745215
-4. **SK하이닉스** (언론사 19곳)
+4. **SK하이닉스** (언론사 20곳)
+   - SK하이닉스, 'GSA 어워즈 2026'서 우수 아시아 태평양 반도체 기업상 2년... http://www.ttlnews.com/news/articleView.html?idxno=3171913
+   - SK하이닉스, 'GSA 어워즈' 아시아 태평양 부문 2년 연속 수상 https://www.ngonews.kr/news/articleView.html?idxno=245917
    - SK하이닉스, 'GSA 어워즈' 아시아 태평양 부문 수상 http://www.biztribune.co.kr/news/articleView.html?idxno=364275
-   - SK하이닉스, 'GSA 어워즈' 2년 연속 아태 최우수 기업상 https://www.industrynews.co.kr/news/articleView.html?idxno=91397
-   - 삼성전자·SK하이닉스 시총 비중 44.6%… 7개월 만에 최저 https://biz.chosun.com/stock/stock_general/2026/12/13/CN7F3K7OU5EXHPBFNV2RDYYVRM/?utm_source=naver&utm_medium=original&utm_campaign=biz
 5. **해킹** (언론사 21곳)
    - [사설] 해킹 · 개인정보 유출 잇따르는데 보안 투자는 뒷전 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20261214.22023004266
    - 사망자가 실업급여 신청? 美메릴랜드, AI 해킹 에 비상사태 선포 https://www.donga.com/news/Inter/article/all/20261213/135189885/1
    - “ 해킹 방어 AI로 해야… 에이전트 행위 관리 기준 필요” https://biz.chosun.com/stock/finance/2026/12/13/ZFF7RPGCE5AZZBHUDGVJ5SYDG4/?utm_source=naver&utm_medium=original&utm_campaign=biz
-6. **보안** (언론사 18곳)
-   - 한국장학재단, 디지털 협력 협의회 ‘정보 보안 소위 우수상’ 수상 https://www.ksmnews.co.kr/news/view.php?idx=633290
+6. **유출** (언론사 18곳)
+   - 갤럭시 Z 폴드9·울트라 해외 모델번호 SM-F981B·F986B 유출…2종 체제 ... https://www.wikitree.co.kr/articles/1182895
+   - 나이스 정보 통신, 가맹점·임직원 개인정보 4만5980건 유출 https://www.digitaltoday.co.kr/news/articleView.html?idxno=722282
    - [사설] 해킹 · 개인정보 유출 잇따르는데 보안 투자는 뒷전 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20261214.22023004266
-   - “내년 투자가 궁금해?” 다들 주목하는 키워드…‘보안’도 이젠 옥석... https://biz.heraldcorp.com/article/10966965?ref=naver
 
 ## 최근 자동차·오토바이 소식
+- [KT] 엔비디아와 AI 기반 6G 기술 개발…디지털 통신 브랜드 '냅냅' 본격... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2407319
+- 세종대 김재호 교수팀, 가상 캠퍼스 기반 피지컬 AI ' 자율 트윈' 기술 구... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3171640
+- 글로벌 지게차 시장, 2026년 성장률 전망 7%로 상향…물류 분야 수요 확... (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50073
+- 현대차·기아, 무인 자율주행 택시에 '셔클' 적용 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=588904
+- LG화학, 오산 CS캠퍼스서 제2회 오픈 티어다운 컨퍼런스 개최…차세대 ... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3171925
+- [AI 반도체 바로알기-24] AI 반도체란…인공지능 시대의 핵심 두뇌 (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=932206
 - 미중 무역휴전·엔비디아 칩 규제· 관세 전쟁…G20 정상회의 관전 포인트... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10967976?ref=naver
 - [농정춘추] 다가오는 '붉은 양'의 해, 생명평화농업 원년이 되길 (ikpnews.net) http://www.ikpnews.net/news/articleView.html?idxno=72225
 - ‘기사님 없는’ 첫 자율주행 택시, 15일부터 서울 상암 누빈다 (khan.co.kr) https://www.khan.co.kr/article/202612132035005
@@ -90,14 +96,17 @@
 - 상암동 누빌 자율주행 택시에 현대차·기아 모빌리티 플랫폼 ‘셔클’ ... (segyebiz.com) http://www.segyebiz.com/newsView/20261213509297?OutUrl=naver
 - 현대차그룹, 울산 미래차 전환 힘싣는다 (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=396856
 - "테슬라 독주에 제동 건다"...리비안, 우버 전용 로보택시 'D2' 공개 (gpkorea.com) https://www.gpkorea.com/news/articleView.html?idxno=149586
-- ‘운전석 비운 자율주행 택시’ 내일 서울 상암서 첫 운행 (kmib.co.kr) https://www.kmib.co.kr/article/20261213501408
-- ‘운전석 비운 자율주행 택시’ 15일 서울 상암서 첫 운행 (kmib.co.kr) https://www.kmib.co.kr/article/20261213501408
-- 서울 은평구서 버스· 오토바이 충돌…바퀴 깔려 중상 (ajunews.com) https://www.ajunews.com/view/20261213185443341
-- 현대차·기아, 서울시 상암 무인 자율주행 택시에 '셔클' 플랫폼 적용 (efnews.co.kr) http://www.efnews.co.kr/news/articleView.html?idxno=134747
-- 서울시, 상암서 국내 최초 '운전석 비운' 무인 자율주행 택시 운행 (efnews.co.kr) http://www.efnews.co.kr/news/articleView.html?idxno=134745
-- 통신망이 AI 로봇 두뇌로…이통3사 ‘6G’ 핵심기술 성과 공개 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261214.22016004231
 
 ## 최근 IT 소식
+- 갤럭시 Z 폴드9·울트라 해외 모델번호 SM-F981B·F986B 유출…2종 체제 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182895
+- 티오더, 도입 전 테이블오더 체험하는 ‘메뉴판 생성기’ 베타 출시 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612132209013?pt=nv
+- 디스코드 피닉스, 니트로 회원부터 시험 적용…브라우저판은 제외 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=851713
+- SK하이닉스, 'GSA 어워즈 2026'서 우수 아시아 태평양 반도체 기업상 2년... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3171913
+- [KT] 엔비디아와 AI 기반 6G 기술 개발…디지털 통신 브랜드 '냅냅' 본격... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2407319
+- [헬로즈업] “가장 똑똑한 공장이 가장 먼저 멈춘다”… 2027년 제조 경쟁... (hellot.net) https://www.hellot.net/news/article.html?no=117125
+- [아주경제 오늘의 뉴스 종합] 조희대 퇴임, 탄핵심판 기한보다 사흘 빠... (ajunews.com) https://www.ajunews.com/view/20261213213455352
+- 고려대 캠퍼스타운, 고급 AI 인재 육성 프로그램 ‘X-LLM FOUNDRY LAB’ 성... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612136931d
+- 나이스 정보 통신, 가맹점·임직원 개인정보 4만5980건 유출 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=722282
 - 엑스박스 3,200명 감원 중 1,600명 7월에 정리…헤일로 스튜디오까지 퇴... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182884
 - GPT-6.3 아스트라, 크롬 공격 시험 통과율 60%에서 90%로…오픈AI 제한 강... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182883
 - [헬로즈업] “휴머노이드 쇼는 끝났다”… 2027년 스마트팩토리 바꿀 ‘... (hellot.net) https://www.hellot.net/news/article.html?no=117122
@@ -108,13 +117,4 @@
 - 동남권 지역자율 R&D 착수…UNIST, 산·학·연이 직접 발굴‧연구 (energy-news.co.kr) https://www.energy-news.co.kr/news/articleView.html?idxno=230563
 - 과기정통부, 알뜰폰 업계 정보 보호 민관 합동 긴급 점검 (hellot.net) https://www.hellot.net/news/article.html?no=117120
 - 삼성전자, K-팹리스 리벨리온에 2억달러 투자 검토 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261213201725
-- “미 IT 장애 , 허리케인급 소비 충격”…생필품 사재기·여행 줄취소 (khan.co.kr) https://www.khan.co.kr/article/202612132028025
-- 전쟁에 아들 잃은 시온주의자, 총리 취임 이틀 만에 가자 공습 (khan.co.kr) https://www.khan.co.kr/article/202612132028005
-- ‘일단 까봐!’ 스팀 무료 체험판 올라왔다…정식판 핵심 콘텐츠 담고 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182874
-- 협력과 제한 사이…이커머스 ‘ AI 비서’ 엇갈린 셈법 (khan.co.kr) https://www.khan.co.kr/article/202612132017005
-- 이재용 딸 이원주, 퀄컴 거쳐 구글 입사⋯삼성 아닌 실리콘밸리 택한 이... (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=602988
-- 국산 AI ‘모두의 AI ’ 3종 오는 15일 출시 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=421703
-- 쫓기는 하이닉스, 맹추격 삼성전자… HBM 패권경쟁 한자릿수 접전 양상 (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065610492778726
-- 엔비디아 젠슨 황 사퇴·복귀 파동과 앨리스 황 스파이 의혹 전말 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780566
-- [분석] 지분 투자 검토…삼성전자·리벨리온, AI 추론 반도체 행보 주목 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=306550
-- 삼성전자, 'AI 팹리스' 리벨리온에 3천억 지분 투자 검토 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612130049&t=NN
+- 삼성전자, K-팹리스 리벨리온에 2억달러 지분 투자 검토 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261213201725

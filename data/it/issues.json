@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:10:51.261428+09:00",
+ "updated": "2026-12-13T22:08:36.269527+09:00",
  "all": [
   {
    "name": "삼성전자",
@@ -7,6 +7,12 @@
    "items": [
     {
      "title": "삼성전자, K-팹리스 리벨리온에 2억달러 투자 검토",
+     "link": "https://zdnet.co.kr/view/?no=20261213201725",
+     "t": "2026-12-13T20:29:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "삼성전자, K-팹리스 리벨리온에 2억달러 지분 투자 검토",
      "link": "https://zdnet.co.kr/view/?no=20261213201725",
      "t": "2026-12-13T20:29:00+09:00",
      "by": "zdnet.co.kr"
@@ -28,12 +34,6 @@
      "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612130049&t=NN",
      "t": "2026-12-13T20:13:00+09:00",
      "by": "wowtv.co.kr"
-    },
-    {
-     "title": "삼성전자, 토종 AI칩 '리벨리온'에 2억 달러 베팅…'K-엔비디아·턴키 동...",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9518",
-     "t": "2026-12-13T19:16:00+09:00",
-     "by": "moneystorm.kr"
     }
    ]
   },
@@ -41,6 +41,12 @@
    "name": "반도체",
    "count": 36,
    "items": [
+    {
+     "title": "SK하이닉스, 'GSA 어워즈 2026'서 우수 아시아 태평양 반도체 기업상 2년...",
+     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3171913",
+     "t": "2026-12-13T22:08:00+09:00",
+     "by": "ttlnews.com"
+    },
     {
      "title": "[분석] 지분 투자 검토…삼성전자·리벨리온, AI 추론 반도체 행보 주목",
      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306550",
@@ -64,12 +70,6 @@
      "link": "https://www.fnnews.com/news/202612131830570758",
      "t": "2026-12-13T18:32:00+09:00",
      "by": "fnnews.com"
-    },
-    {
-     "title": "‘미 제재 7년’ 화웨이, 연매출 첫 1조위안 돌파 눈앞…AI 반도체 견인",
-     "link": "https://www.hani.co.kr/arti/international/china/1291786.html",
-     "t": "2026-12-13T17:28:00+09:00",
-     "by": "hani.co.kr"
     }
    ]
   },
@@ -111,8 +111,20 @@
   },
   {
    "name": "SK하이닉스",
-   "count": 19,
+   "count": 20,
    "items": [
+    {
+     "title": "SK하이닉스, 'GSA 어워즈 2026'서 우수 아시아 태평양 반도체 기업상 2년...",
+     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3171913",
+     "t": "2026-12-13T22:08:00+09:00",
+     "by": "ttlnews.com"
+    },
+    {
+     "title": "SK하이닉스, 'GSA 어워즈' 아시아 태평양 부문 2년 연속 수상",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245917",
+     "t": "2026-12-13T19:26:00+09:00",
+     "by": "ngonews.kr"
+    },
     {
      "title": "SK하이닉스, 'GSA 어워즈' 아시아 태평양 부문 수상",
      "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364275",
@@ -130,18 +142,6 @@
      "link": "https://biz.chosun.com/stock/stock_general/2026/12/13/CN7F3K7OU5EXHPBFNV2RDYYVRM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
      "t": "2026-12-13T16:46:00+09:00",
      "by": "biz.chosun.com"
-    },
-    {
-     "title": "SK하이닉스, GSA 아시아·태평양 반도체 기업상 2년 연속 수상",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457107",
-     "t": "2026-12-13T16:24:00+09:00",
-     "by": "newscj.com"
-    },
-    {
-     "title": "삼성전자, SK하이닉스와 HBM 점유율 격차 한 자릿수로 좁혔다 : HBM3E → ...",
-     "link": "https://www.huffingtonpost.kr/article/262880",
-     "t": "2026-12-13T16:06:00+09:00",
-     "by": "huffingtonpost.kr"
     }
    ]
   },
@@ -182,14 +182,20 @@
    ]
   },
   {
-   "name": "보안",
+   "name": "유출",
    "count": 18,
    "items": [
     {
-     "title": "한국장학재단, 디지털 협력 협의회 ‘정보 보안 소위 우수상’ 수상",
-     "link": "https://www.ksmnews.co.kr/news/view.php?idx=633290",
-     "t": "2026-12-13T20:34:00+09:00",
-     "by": "ksmnews.co.kr"
+     "title": "갤럭시 Z 폴드9·울트라 해외 모델번호 SM-F981B·F986B 유출…2종 체제 ...",
+     "link": "https://www.wikitree.co.kr/articles/1182895",
+     "t": "2026-12-13T22:12:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "나이스 정보 통신, 가맹점·임직원 개인정보 4만5980건 유출",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722282",
+     "t": "2026-12-13T21:34:00+09:00",
+     "by": "digitaltoday.co.kr"
     },
     {
      "title": "[사설] 해킹 · 개인정보 유출 잇따르는데 보안 투자는 뒷전",
@@ -198,22 +204,16 @@
      "by": "kookje.co.kr"
     },
     {
-     "title": "“내년 투자가 궁금해?” 다들 주목하는 키워드…‘보안’도 이젠 옥석...",
-     "link": "https://biz.heraldcorp.com/article/10966965?ref=naver",
-     "t": "2026-12-13T18:41:00+09:00",
-     "by": "biz.heraldcorp.com"
+     "title": "풀무원 온라인몰 57만 명 정보 유출 ···피해자 70%가 '휴면 회원'",
+     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94323",
+     "t": "2026-12-13T16:20:00+09:00",
+     "by": "thereport.co.kr"
     },
     {
-     "title": "전담 인력 0명… 구멍 뚫린 협력사 보안, 대기업 위협한다[AI로 무장한 ...",
-     "link": "https://www.fnnews.com/news/202612131836211260",
-     "t": "2026-12-13T18:37:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "빅테크 암호체계 전환 급물살…국내 보안 주 거래 몰렸다",
-     "link": "https://www.fnnews.com/news/202612131830555442",
-     "t": "2026-12-13T18:32:00+09:00",
-     "by": "fnnews.com"
+     "title": "잇따르는 개인정보 유출 사고… 개인정보 위 조사 인력 43% 증원",
+     "link": "https://www.news2day.co.kr/article/20261213500081",
+     "t": "2026-12-13T15:20:00+09:00",
+     "by": "news2day.co.kr"
     }
    ]
   }

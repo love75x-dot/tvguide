@@ -1,8 +1,8 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-13 21:10 (한국 시간)
+갱신: 2026-12-13 22:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 64건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **혈당** (질환·증상, 기사 23건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
+- **독감** (질환·증상, 기사 65건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **혈당** (질환·증상, 기사 22건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
 - **치매** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **단백질** (영양제, 기사 14건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **다이어트** (운동·생활, 기사 10건) · 많이 다룬 방향: 효능, 에 좋은
@@ -13,11 +13,16 @@
 - **걷기** (운동·생활, 기사 5건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 - **당뇨** (질환·증상, 기사 5건)
 - **고혈압** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은
-- **수면** (운동·생활, 기사 4건) · 많이 다룬 방향: 효능, 부작용
 - **염증** (질환·증상, 기사 4건)
 - **탈모** (질환·증상, 기사 4건)
+- **갱년기** (질환·증상, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- 울산 남구, 비만 예방 관리사업 3년 연속 우수 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=588889
+- 급증하는 독감, 예방이 최선이다 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=588894
+- 폐암 5년 생존 후에도 CT 검사…사망률 34% 낮아 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=288605
+- 영양제·진통제도 간손상 원인…약인성 간염 주의 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=288601
+- 전종근 양산부산대병원 교수, 희귀 질환 진단 공로 대통령 표창 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600858
 - 숙명여대, 베트남 대학과 의생명 연구 협력 확대 (naeil.com) https://www.naeil.com/news/read/612216?ref=naver
 - 하루 4분30초 격하게 움직이면 ‘치매 위험’ 50% ‘뚝’ [ 건강 +] (segye.com) https://www.segye.com/newsView/20261213507810?OutUrl=naver
 - [닥터]" 감기 인 줄 알았는데 폐렴까지"…영유아 위협하는 RSV (tjb.co.kr) https://www.tjb.co.kr/news05/bodo/view/id/107210
@@ -43,8 +48,3 @@
 - [진료실에서] 수면은 왜 중요할까요? (idaegu.com) https://www.idaegu.com/news/articleView.html?idxno=667691
 - 포항서 대체식품 글로벌 포럼…미래식품산업 발전 방향 모색 (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=564287
 - [사설] 울산 독감 비상, 예방 접종률 높일 실질적 방안 찾아야 (iusm.co.kr) https://www.iusm.co.kr/news/articleView.html?idxno=1071630
-- 함양군, 백일해 예방 수칙 준수 당부 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=500698
-- 김해시 겨울철 감염병 예방접종·위생수칙 당부 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=500743
-- 매일 먹는 '향신료 4가지'가 건강한 노화에 도움… 뭐길래? (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1198461
-- [ 건강 꿀팁] 가슴 통증에 식은땀 나면 '119'부터 누르세요, 운전은 위험합... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182859
-- 다운증후군 아동 수면무호흡증, 조기 검사 정상이어도 안심 못 하는 이... (womaneconomy.co.kr) https://www.womaneconomy.co.kr/news/articleView.html?idxno=262145

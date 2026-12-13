@@ -1,16 +1,28 @@
 {
- "updated": "2026-12-14T06:10:45.384198+09:00",
+ "updated": "2026-12-14T07:10:49.594718+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 65,
+   "count": 67,
    "angles": [
     "에 좋은",
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "열나고 기침하는데 감기일까, 독감 일까? 다른 점과 대처법 6가지",
+     "link": "https://kormedi.com/?p=2923552",
+     "t": "2026-12-14T07:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "면역 약한 어르신만 맞으면 된다? 건강한 사람도 독감 접종해야 하는 이...",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612140641564130",
+     "t": "2026-12-14T06:41:00+09:00",
+     "by": "ytn.co.kr"
+    },
     {
      "title": "급증하는 독감, 예방이 최선이다",
      "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588894",
@@ -28,18 +40,6 @@
      "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510978967",
      "t": "2026-12-13T19:00:00+09:00",
      "by": "medicalworldnews.co.kr"
-    },
-    {
-     "title": "전국 독감 입원·사망 급증…전북도 고령층 건강관리 '초비상'",
-     "link": "https://www.domin.co.kr/news/articleView.html?idxno=1578643",
-     "t": "2026-12-13T18:30:00+09:00",
-     "by": "domin.co.kr"
-    },
-    {
-     "title": "[사설] 울산 독감 비상, 예방 접종률 높일 실질적 방안 찾아야",
-     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071630",
-     "t": "2026-12-13T17:36:00+09:00",
-     "by": "iusm.co.kr"
     }
    ]
   },
@@ -290,6 +290,44 @@
    ]
   },
   {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [],
+   "items": [
+    {
+     "title": "성동구, 고혈압·당뇨 진료비 지원 모든 연령 지원…연 최대 8만원",
+     "link": "https://view.asiae.co.kr/article/2026121121535206399",
+     "t": "2026-12-14T06:13:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "먹는 GLP-1 '파운다요' 당뇨 승인…리벨서스 직접 비교서 우위",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=102825",
+     "t": "2026-12-13T10:14:00+09:00",
+     "by": "k-health.com"
+    },
+    {
+     "title": "한국선 주사, 미국선 알약…노보, 고용량 오젬픽으로 당뇨 시장 공략",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026121116014579182",
+     "t": "2026-12-13T07:18:00+09:00",
+     "by": "newsway.co.kr"
+    },
+    {
+     "title": "비만약 넘어 2형 당뇨 무대로 향한 릴리 파운다요, 노보 오젬픽 알약과...",
+     "link": "https://www.g-enews.com/view.php?ud=20261212064352191fda4f5ab74_1",
+     "t": "2026-12-12T06:58:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "아침 공복에 먼저 먹지 말아야 것들…‘당뇨 전 단계’, 체중에 어떤 변...",
+     "link": "https://kormedi.com/?p=2923318",
+     "t": "2026-12-11T19:02:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "커피",
    "kind": "식품·제철",
    "count": 6,
@@ -416,40 +454,80 @@
    ]
   },
   {
-   "name": "당뇨",
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "성동구, 고혈압·당뇨 진료비 지원 모든 연령 지원…연 최대 8만원",
+     "link": "https://view.asiae.co.kr/article/2026121121535206399",
+     "t": "2026-12-14T06:13:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "고혈압에 고 혈당 …대사증후군 막는 '4가지 습관'",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905978",
+     "t": "2026-12-13T01:01:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "하남시, 내년부터 고혈압·당뇨병 지원 일차의료 지원 전환",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043893",
+     "t": "2026-12-12T13:14:00+09:00",
+     "by": "kihoilbo.co.kr"
+    },
+    {
+     "title": "하남시, 고혈압·당뇨병 관리체계 2027년부터 전환",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779705",
+     "t": "2026-12-11T19:56:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "관절도 지키고 혈압도 낮추고…고혈압에 좋은 운동 은 [출근길인터뷰]",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261211080250TiR",
+     "t": "2026-12-11T08:04:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "염증",
    "kind": "질환·증상",
    "count": 5,
    "angles": [],
    "items": [
     {
-     "title": "먹는 GLP-1 '파운다요' 당뇨 승인…리벨서스 직접 비교서 우위",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=102825",
-     "t": "2026-12-13T10:14:00+09:00",
-     "by": "k-health.com"
-    },
-    {
-     "title": "한국선 주사, 미국선 알약…노보, 고용량 오젬픽으로 당뇨 시장 공략",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026121116014579182",
-     "t": "2026-12-13T07:18:00+09:00",
-     "by": "newsway.co.kr"
-    },
-    {
-     "title": "비만약 넘어 2형 당뇨 무대로 향한 릴리 파운다요, 노보 오젬픽 알약과...",
-     "link": "https://www.g-enews.com/view.php?ud=20261212064352191fda4f5ab74_1",
-     "t": "2026-12-12T06:58:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "아침 공복에 먼저 먹지 말아야 것들…‘당뇨 전 단계’, 체중에 어떤 변...",
-     "link": "https://kormedi.com/?p=2923318",
-     "t": "2026-12-11T19:02:00+09:00",
+     "title": "염증의 불 끄는⋯‘식탁 위의 소화기’, 들기름 등 3가지",
+     "link": "https://kormedi.com/?p=2924038",
+     "t": "2026-12-14T07:02:00+09:00",
      "by": "kormedi.com"
     },
     {
-     "title": "아침 공복에 먼저 먹지 말아야 할 것들…‘당뇨 전 단계’, 체중에 어떤...",
-     "link": "https://kormedi.com/?p=2923318",
-     "t": "2026-12-11T19:02:00+09:00",
-     "by": "kormedi.com"
+     "title": "셀레늄 함유 단백질, 대식세포가 죽은 세포 치워 장 염증 가라앉히도록...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631210",
+     "t": "2026-12-12T16:32:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "만성 염증, 우울증과 심혈관 질환 동반 발생의 공통 요인 가능성",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631163",
+     "t": "2026-12-12T11:24:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "임신·수유기 먹은 지방 종류 따라 새끼 생쥐의 장내 미생물·뇌 염증 지...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630954",
+     "t": "2026-12-11T12:40:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "같은 식이섬유 보충제에도 혈압·염증 반응 달라…장내 세균이 예측 단...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630941",
+     "t": "2026-12-11T11:34:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -490,72 +568,6 @@
      "link": "http://www.ktnews.com/news/articleView.html?idxno=150865",
      "t": "2026-12-11T10:54:00+09:00",
      "by": "ktnews.com"
-    }
-   ]
-  },
-  {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "고혈압에 고 혈당 …대사증후군 막는 '4가지 습관'",
-     "link": "https://www.newsis.com/view/NISX20261211_0003905978",
-     "t": "2026-12-13T01:01:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "하남시, 내년부터 고혈압·당뇨병 지원 일차의료 지원 전환",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043893",
-     "t": "2026-12-12T13:14:00+09:00",
-     "by": "kihoilbo.co.kr"
-    },
-    {
-     "title": "하남시, 고혈압·당뇨병 관리체계 2027년부터 전환",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779705",
-     "t": "2026-12-11T19:56:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "관절도 지키고 혈압도 낮추고…고혈압에 좋은 운동 은 [출근길인터뷰]",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261211080250TiR",
-     "t": "2026-12-11T08:04:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "셀레늄 함유 단백질, 대식세포가 죽은 세포 치워 장 염증 가라앉히도록...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631210",
-     "t": "2026-12-12T16:32:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "만성 염증, 우울증과 심혈관 질환 동반 발생의 공통 요인 가능성",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631163",
-     "t": "2026-12-12T11:24:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "임신·수유기 먹은 지방 종류 따라 새끼 생쥐의 장내 미생물·뇌 염증 지...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630954",
-     "t": "2026-12-11T12:40:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "같은 식이섬유 보충제에도 혈압·염증 반응 달라…장내 세균이 예측 단...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630941",
-     "t": "2026-12-11T11:34:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },

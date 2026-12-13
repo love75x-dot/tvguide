@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:10:45.384198+09:00",
+ "updated": "2026-12-14T07:10:49.594718+09:00",
  "car": [
   {
    "name": "자율주행 택시",
@@ -42,6 +42,12 @@
    "count": 74,
    "items": [
     {
+     "title": "[Invest]유럽도 뚫는 테슬라 FSD…국토부 규제 명분 '흔들'에 현대차 비...",
+     "link": "https://www.investchosun.com/site/data/html_dir/2026/12/13/2026121380042.html",
+     "t": "2026-12-14T07:02:00+09:00",
+     "by": "investchosun.com"
+    },
+    {
      "title": "현대차·기아, 자율주행 생태계 선점 나서",
      "link": "https://www.segye.com/newsView/20261213508121?OutUrl=naver",
      "t": "2026-12-14T06:03:00+09:00",
@@ -64,19 +70,19 @@
      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075086",
      "t": "2026-12-14T00:04:00+09:00",
      "by": "ksilbo.co.kr"
-    },
-    {
-     "title": "현대차·기아, 무인 자율주행 택시에 '셔클' 적용",
-     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588904",
-     "t": "2026-12-13T21:43:00+09:00",
-     "by": "ulsanpress.net"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 33,
+   "count": 31,
    "items": [
+    {
+     "title": "EU ‘역내 생산’ 우대 추진…일본산 전기차 긴장",
+     "link": "https://www.kbmaeil.com/article/20261214500021",
+     "t": "2026-12-14T06:26:00+09:00",
+     "by": "kbmaeil.com"
+    },
     {
      "title": "벤츠 전기차 3종 시승기…경쾌·정숙·안정, 3색 매력 내달리다",
      "link": "https://www.segye.com/newsView/20261213507880?OutUrl=naver",
@@ -100,18 +106,12 @@
      "link": "http://www.joygm.com/news/articleView.html?idxno=215681",
      "t": "2026-12-13T22:52:00+09:00",
      "by": "joygm.com"
-    },
-    {
-     "title": "전기설비 안전 강화… 전기차 충전·태양광 규정 손본다",
-     "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230562",
-     "t": "2026-12-13T19:46:00+09:00",
-     "by": "energy-news.co.kr"
     }
    ]
   },
   {
    "name": "중국산 부품",
-   "count": 15,
+   "count": 14,
    "items": [
     {
      "title": "美, 한국차 중국산 부품 사용 지적... 업계, 추가 관세 ·원산지 규정 강...",
@@ -147,8 +147,14 @@
   },
   {
    "name": "관세",
-   "count": 17,
+   "count": 16,
    "items": [
+    {
+     "title": "\"돈줄 죄고 관세 덮친다\"… 재계, 2027년 '초격차·AI·수익성' 총력 전략",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306408",
+     "t": "2026-12-14T06:40:00+09:00",
+     "by": "financialpost.co.kr"
+    },
     {
      "title": "\"韓, 中 부품 세탁해 판매\"...美 무역대표, '표적 관세 ' 정조준",
      "link": "https://biz.sbs.co.kr/article_hub/20000352447?division=NAVER",
@@ -162,58 +168,52 @@
      "by": "hankyung.com"
     },
     {
+     "title": "美, 수입 배터리도 국가안보 조사…끝나지 않은 관세 전쟁 [사설]",
+     "link": "https://www.hankyung.com/article/2026121367641",
+     "t": "2026-12-14T00:14:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
      "title": "미중 무역휴전·엔비디아 칩 규제· 관세 전쟁…G20 정상회의 관전 포인트...",
      "link": "https://biz.heraldcorp.com/article/10967976?ref=naver",
      "t": "2026-12-13T20:55:00+09:00",
      "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "삼성전자·LG전자·삼성전기, 베트남 관세 분수령…美 무역협정 서명 예...",
-     "link": "https://sateconomy.co.kr/news/view/1065612111426593",
-     "t": "2026-12-13T20:26:00+09:00",
-     "by": "sateconomy.co.kr"
-    },
-    {
-     "title": "美, 한국차 중국산 부품 사용 지적... 업계, 추가 관세 ·원산지 규정 강...",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890544",
-     "t": "2026-12-13T18:00:00+09:00",
-     "by": "getnews.co.kr"
     }
    ]
   },
   {
-   "name": "로봇",
-   "count": 16,
+   "name": "약수역 돌진",
+   "count": 8,
    "items": [
     {
-     "title": "[스타트UP] 폴라리스쓰리디, 식당서 검증한 로봇 기술…글로벌 생산라인...",
-     "link": "https://biz.chosun.com/industry/business-venture/2026/12/14/QBTWO2Z22BD5ZGR5PXVKO4XMX4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-14T06:01:00+09:00",
-     "by": "biz.chosun.com"
+     "title": "'3명 사상' 약수역 돌진 60대 운전자 구속…\"도주 우려\"",
+     "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5236144",
+     "t": "2026-12-13T19:59:00+09:00",
+     "by": "mbn.co.kr"
     },
     {
-     "title": "美 AMC 로보틱스, CES 2027서 바퀴형 4족보행 로봇·AI 로봇팔 선보인다",
-     "link": "https://www.irobotnews.com/news/articleView.html?idxno=50084",
-     "t": "2026-12-14T00:18:00+09:00",
-     "by": "irobotnews.com"
+     "title": "약수역 돌진 운전자, 급발진 주장 번복…사고 원인은?",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299987",
+     "t": "2026-12-13T18:44:00+09:00",
+     "by": "topstarnews.net"
     },
     {
-     "title": "자율 진단 로봇부터 드론 분석까지…중부발전, 'AX 추진위 성과 공유회'...",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=731740",
-     "t": "2026-12-13T23:58:00+09:00",
-     "by": "cstimes.com"
+     "title": "[속보]“급발진 아닌 것 같다”…2명 숨진 약수역 돌진 사고 운전자, 진...",
+     "link": "https://www.munhwa.com/article/11638314?ref=naver",
+     "t": "2026-12-13T17:17:00+09:00",
+     "by": "munhwa.com"
     },
     {
-     "title": "통신망이 AI 로봇 두뇌로…이통3사 ‘6G’ 핵심기술 성과 공개",
-     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261214.22016004231",
-     "t": "2026-12-13T18:49:00+09:00",
-     "by": "kookje.co.kr"
+     "title": "'3명 사상' 약수역 돌진 60대 운전자 구속…\"도망 염려\"",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01744966645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-13T16:45:00+09:00",
+     "by": "edaily.co.kr"
     },
     {
-     "title": "조현일 경산시장, 로봇·미래차 등 4대 산업에 AI 전환 추진",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094051",
-     "t": "2026-12-13T16:58:00+09:00",
-     "by": "kyongbuk.co.kr"
+     "title": "약수역 차량 돌진 60대, '급발진' 주장 번복…\"아닌 것 같다, 죄송하다\"",
+     "link": "https://www.imaeil.com/page/view/2026121315072835911",
+     "t": "2026-12-13T15:26:00+09:00",
+     "by": "imaeil.com"
     }
    ]
   }
@@ -221,37 +221,37 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 28,
+   "count": 30,
    "items": [
+    {
+     "title": "신호 위반 사고 낸 오토바이 운전자… 법원 “건보급여 환수 부당”",
+     "link": "https://biz.chosun.com/topics/law_firm/2026/12/14/DUGSHACCYJDJNCG3FB3V5JH7BM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-14T07:01:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "'신호위반 사고' 오토바이 운전자 건보급여 환수…법원 \"중대과실 아냐...",
+     "link": "https://news.tf.co.kr/read/life/2400430.htm",
+     "t": "2026-12-14T07:01:00+09:00",
+     "by": "tf.co.kr"
+    },
+    {
+     "title": "신호위반 사고낸 오토바이 운전자, 건보 치료비 환수…법원 \"위법\"",
+     "link": "https://www.yna.co.kr/view/AKR20261213033500004?input=1195m",
+     "t": "2026-12-14T07:00:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "태안서 몽골텐트 천막 화재...4륜전기 오토바이 27대 소실",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724241",
+     "t": "2026-12-14T06:12:00+09:00",
+     "by": "newsfreezone.co.kr"
+    },
     {
      "title": "강릉서 마을버스· 오토바이 충돌",
      "link": "https://www.kado.net/news/articleView.html?idxno=2091120",
      "t": "2026-12-14T00:07:00+09:00",
      "by": "kado.net"
-    },
-    {
-     "title": "서울 은평구서 버스· 오토바이 충돌…바퀴 깔려 중상",
-     "link": "https://www.ajunews.com/view/20261213185443341",
-     "t": "2026-12-13T18:58:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "[속보]서울 은평구서 40대 오토바이 운전자 버스 바퀴에 깔려 ‘중상’",
-     "link": "https://www.munhwa.com/article/11638320?ref=naver",
-     "t": "2026-12-13T18:10:00+09:00",
-     "by": "munhwa.com"
-    },
-    {
-     "title": "서울 은평구서 버스 바퀴에 깔린 40대 오토바이 운전자 중상",
-     "link": "https://www.news1.kr/society/incident-accident/6385205",
-     "t": "2026-12-13T18:09:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "은평구서 버스· 오토바이 충돌… 오토바이 운전자 중상",
-     "link": "https://www.newsis.com/view/NISX20261213_0003906956",
-     "t": "2026-12-13T18:04:00+09:00",
-     "by": "newsis.com"
     }
    ]
   }

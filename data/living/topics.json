@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-14T06:10:45.384198+09:00",
+ "updated": "2026-12-14T07:10:49.594718+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 229,
+   "count": 227,
    "angles": [
     "방법",
     "추천"
@@ -53,6 +53,12 @@
    ],
    "items": [
     {
+     "title": "우리은행, 금융권 11개 기관과 함께 취약계층에 1억2000만원 상당 난방 용...",
+     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212999",
+     "t": "2026-12-14T07:10:00+09:00",
+     "by": "lcnews.co.kr"
+    },
+    {
      "title": "[60초 복지정책] 등유·LPG 난방 비 연 최대 51.4만원 지원…도시가스는 ...",
      "link": "https://www.newspim.com/news/view/20261213000015",
      "t": "2026-12-14T06:00:00+09:00",
@@ -75,12 +81,6 @@
      "link": "http://www.ujeil.com/news/articleView.html?idxno=396841",
      "t": "2026-12-13T19:32:00+09:00",
      "by": "ujeil.com"
-    },
-    {
-     "title": "우리은행, 금융권과 취약계층에 난방 용품 1억2천만원 기부",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55864",
-     "t": "2026-12-13T19:02:00+09:00",
-     "by": "koreareport.co.kr"
     }
    ]
   },
@@ -274,58 +274,6 @@
    ]
   },
   {
-   "name": "결로",
-   "kind": "청소·세탁",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "겨울 철 원룸 '결로·곰팡이' 분쟁 급증…보증금 공제 막으려면 초기 기...",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=306221",
-     "t": "2026-12-11T13:20:00+09:00",
-     "by": "widedaily.com"
-    },
-    {
-     "title": "[겨울엔 이거지] “ 겨울철 집 보러 갈 땐”…결로·외풍까지 잡아내는 ...",
-     "link": "https://www.dailian.co.kr/news/view/1725728/?sc=Naver",
-     "t": "2026-12-11T06:41:00+09:00",
-     "by": "dailian.co.kr"
-    },
-    {
-     "title": "\"환기 안 한 탓\" vs \"단열 부실\"…원룸 '결로·곰팡이' 분쟁",
-     "link": "https://www.newsis.com/view/NISX20261210_0003904509",
-     "t": "2026-12-11T06:17:00+09:00",
-     "by": "newsis.com"
-    }
-   ]
-  },
-  {
-   "name": "곰팡이",
-   "kind": "청소·세탁",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "1년 만에 꺼낸 가습기, 속엔 곰팡이 ·세균 배양소?…물부터 채우지 마세...",
-     "link": "https://www.khan.co.kr/article/202612120800011",
-     "t": "2026-12-12T08:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "겨울 철 원룸 '결로·곰팡이' 분쟁 급증…보증금 공제 막으려면 초기 기...",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=306221",
-     "t": "2026-12-11T13:20:00+09:00",
-     "by": "widedaily.com"
-    },
-    {
-     "title": "\"환기 안 한 탓\" vs \"단열 부실\"…원룸 '결로·곰팡이' 분쟁",
-     "link": "https://www.newsis.com/view/NISX20261210_0003904509",
-     "t": "2026-12-11T06:17:00+09:00",
-     "by": "newsis.com"
-    }
-   ]
-  },
-  {
    "name": "절약",
    "kind": "생활비·절약",
    "count": 3,
@@ -380,6 +328,26 @@
    ]
   },
   {
+   "name": "곰팡이",
+   "kind": "청소·세탁",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "1년 만에 꺼낸 가습기, 속엔 곰팡이 ·세균 배양소?…물부터 채우지 마세...",
+     "link": "https://www.khan.co.kr/article/202612120800011",
+     "t": "2026-12-12T08:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "겨울 철 원룸 '결로·곰팡이' 분쟁 급증…보증금 공제 막으려면 초기 기...",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=306221",
+     "t": "2026-12-11T13:20:00+09:00",
+     "by": "widedaily.com"
+    }
+   ]
+  },
+  {
    "name": "생활비",
    "kind": "생활비·절약",
    "count": 2,
@@ -420,9 +388,9 @@
    ]
   },
   {
-   "name": "원룸",
-   "kind": "인테리어·가구",
-   "count": 2,
+   "name": "결로",
+   "kind": "청소·세탁",
+   "count": 1,
    "angles": [],
    "items": [
     {
@@ -430,12 +398,6 @@
      "link": "https://www.widedaily.com/news/articleView.html?idxno=306221",
      "t": "2026-12-11T13:20:00+09:00",
      "by": "widedaily.com"
-    },
-    {
-     "title": "\"환기 안 한 탓\" vs \"단열 부실\"…원룸 '결로·곰팡이' 분쟁",
-     "link": "https://www.newsis.com/view/NISX20261210_0003904509",
-     "t": "2026-12-11T06:17:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
@@ -466,20 +428,6 @@
      "link": "https://www.wikitree.co.kr/articles/1182881",
      "t": "2026-12-13T20:40:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "단열",
-   "kind": "계절 살림",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "\"환기 안 한 탓\" vs \"단열 부실\"…원룸 '결로·곰팡이' 분쟁",
-     "link": "https://www.newsis.com/view/NISX20261210_0003904509",
-     "t": "2026-12-11T06:17:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
@@ -556,6 +504,20 @@
    ]
   },
   {
+   "name": "원룸",
+   "kind": "인테리어·가구",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "겨울 철 원룸 '결로·곰팡이' 분쟁 급증…보증금 공제 막으려면 초기 기...",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=306221",
+     "t": "2026-12-11T13:20:00+09:00",
+     "by": "widedaily.com"
+    }
+   ]
+  },
+  {
    "name": "전기장판",
    "kind": "계절 살림",
    "count": 1,
@@ -614,20 +576,6 @@
      "link": "https://www.thepublic.kr/news/articleView.html?idxno=331014",
      "t": "2026-12-11T11:32:00+09:00",
      "by": "thepublic.kr"
-    }
-   ]
-  },
-  {
-   "name": "환기",
-   "kind": "계절 살림",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "\"환기 안 한 탓\" vs \"단열 부실\"…원룸 '결로·곰팡이' 분쟁",
-     "link": "https://www.newsis.com/view/NISX20261210_0003904509",
-     "t": "2026-12-11T06:17:00+09:00",
-     "by": "newsis.com"
     }
    ]
   }

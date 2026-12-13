@@ -1,21 +1,21 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-14 06:10 (한국 시간)
+갱신: 2026-12-14 07:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 229건) · 많이 다룬 방향: 방법, 추천
+- **김장** (계절 살림, 기사 227건) · 많이 다룬 방향: 방법, 추천
 - **난방** (계절 살림, 기사 64건) · 많이 다룬 방향: 주의, 추천, 방법
 - **가습기** (계절 살림, 기사 14건)
 - **관리비** (생활비·절약, 기사 5건)
 - **보일러** (계절 살림, 기사 5건) · 많이 다룬 방향: 방법
 - **트리** (인테리어·가구, 기사 5건) · 많이 다룬 방향: 절약, 추천
 - **동파** (계절 살림, 기사 4건)
-- **결로** (청소·세탁, 기사 3건)
-- **곰팡이** (청소·세탁, 기사 3건)
 - **절약** (생활비·절약, 기사 3건) · 많이 다룬 방향: 절약
 - **조명** (인테리어·가구, 기사 3건)
+- **곰팡이** (청소·세탁, 기사 2건)
 - **생활비** (생활비·절약, 기사 2건)
 - **수납** (정리·수납, 기사 2건)
-- **원룸** (인테리어·가구, 기사 2건)
+- **결로** (청소·세탁, 기사 1건)
 - **고물가** (생활비·절약, 기사 1건)
+- **난방비** (생활비·절약, 기사 1건) · 많이 다룬 방향: 방법
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **렌터카** (여가·생활편의) 클릭 ▲286% · 블로그 후기 853811
@@ -33,6 +33,9 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 우리은행, 금융권 11개 기관과 함께 취약계층에 1억2000만원 상당 난방 용... (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=212999
+- [Who Is ?] 박홍진 현대그린푸드 대표이사 부회장 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=452495
+- 강북구, 내년 2월까지 겨울철 복지사각지대 집중 발굴 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121406475776974
 - 강북구, 겨울철 복지사각지대 5700가구 집중 관리…한파 취약계층 보호 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10968046?ref=naver
 - [60초 복지정책] 등유·LPG 난방 비 연 최대 51.4만원 지원…도시가스는 ... (newspim.com) https://www.newspim.com/news/view/20261213000015
 - 김장 쓰레기, 특별대책 아닌 상설대책 필요[최종수의 기후이야기] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01105366645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
@@ -50,6 +53,3 @@
 - 가구장 돌출 없는 '빌트인 룩'에 702L 광활한 수납까지…삼성전자, 키친... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3171906
 - 울산라온로터리클럽, 시각장애인 이웃에 사랑의 김장 김치 60박스 전달 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075102
 - [탐사기획] 관리비 제대로 걷고 제대로 쓰고 있는가 ⑦-2 접속기록 요구... (knpnews.com) http://www.knpnews.com/news/articleView.html?idxno=35003
-- 한컴그룹 청리움, 김장 나눔 행사 개최…지역사회에 김치 1500kg 기부 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=513617
-- [위키꿀팁] '철사 옷걸이'를 대어 보세요…찌릿한 정전기가 줄어듭니다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182894
-- 삼성중공업, 지역사회에 6,500포기 김장 나눔 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737443&ref=A

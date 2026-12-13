@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-13T08:10:38.529116+09:00",
+ "updated": "2026-12-13T09:00:22.519128+09:00",
  "all": [
   {
    "name": "K리그 잔류",
    "count": 21,
    "items": [
+    {
+     "title": "[GOAL 인터뷰] ‘광주 홍보대사’ 조빈의 감격스러운 K리그 1 잔류 소감,...",
+     "link": "https://www.goal.com/kr/뉴스/a/blt020077393faf8d60",
+     "t": "2026-12-13T09:01:00+09:00",
+     "by": "goal.com"
+    },
     {
      "title": "[GOAL 인터뷰] ‘광주 K리그 1 잔류 전도사’ 바 루아, 내 지분이 뭐가 중...",
      "link": "https://www.goal.com/kr/뉴스/a/blt313c42349cf50ee7",
@@ -28,19 +34,25 @@
      "link": "https://www.ytn.co.kr/_ln/0107_202612122056269629",
      "t": "2026-12-12T20:56:00+09:00",
      "by": "ytn.co.kr"
-    },
-    {
-     "title": "벼랑 끝서 살아난 광주…서울 이랜드 꺾고 K리그 1 잔류",
-     "link": "https://news.jtbc.co.kr/article/NB12332722?influxDiv=NAVER",
-     "t": "2026-12-12T20:53:00+09:00",
-     "by": "jtbc.co.kr"
     }
    ]
   },
   {
    "name": "광주",
-   "count": 30,
+   "count": 31,
    "items": [
+    {
+     "title": "[GOAL 인터뷰] ‘광주 홍보대사’ 조빈의 감격스러운 K리그 1 잔류 소감,...",
+     "link": "https://www.goal.com/kr/뉴스/a/blt020077393faf8d60",
+     "t": "2026-12-13T09:01:00+09:00",
+     "by": "goal.com"
+    },
+    {
+     "title": "‘극적 잔류’ 광주·돌아오는 대구…수원 형제도 나란히 1부로",
+     "link": "https://www.dailian.co.kr/news/view/1726632/?sc=Naver",
+     "t": "2026-12-13T08:23:00+09:00",
+     "by": "dailian.co.kr"
+    },
     {
      "title": "추락 거듭한 광주, 결국 시즌 마지막 경기서 웃다",
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893359",
@@ -58,18 +70,6 @@
      "link": "https://sports.khan.co.kr/article/202612130725003?pt=nv",
      "t": "2026-12-13T07:25:00+09:00",
      "by": "sports.khan.co.kr"
-    },
-    {
-     "title": "[GOAL 인터뷰] ‘광주 K리그 1 잔류 전도사’ 바 루아, 내 지분이 뭐가 중...",
-     "link": "https://www.goal.com/kr/뉴스/a/blt313c42349cf50ee7",
-     "t": "2026-12-13T07:01:00+09:00",
-     "by": "goal.com"
-    },
-    {
-     "title": "[GOAL 인터뷰] ‘광주의 구세주→불과 6개월 전 소속 서울이랜드에 비수...",
-     "link": "https://www.goal.com/kr/뉴스/a/bltd79b7a64edf8bd65",
-     "t": "2026-12-13T00:01:00+09:00",
-     "by": "goal.com"
     }
    ]
   },
@@ -146,8 +146,44 @@
    ]
   },
   {
+   "name": "손흥민",
+   "count": 18,
+   "items": [
+    {
+     "title": "독일에서도 이어지는 손흥민 의 의지! '손동생' 무어, 멀티골 넣고 손흥...",
+     "link": "http://www.footballist.co.kr/news/articleView.html?idxno=217933",
+     "t": "2026-12-13T09:00:00+09:00",
+     "by": "footballist.co.kr"
+    },
+    {
+     "title": "' 손흥민 의 추억' 독일서 되살린 마이키 무어…멀티골 폭발에 찰칵 세리...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851520",
+     "t": "2026-12-13T08:48:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "[오피셜] '손흥민 후계자는 나다' 토트넘 행복의 공식발표...\"SON은 내 우...",
+     "link": "https://www.sportschosun.com/football/2026-12-13/202612130100075020005811",
+     "t": "2026-12-13T08:43:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "\" 손흥민 은 축구계의 전설\"...'토트넘 유스' 무어, 멀티골 터뜨린 뒤 'SON...",
+     "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=700567",
+     "t": "2026-12-13T08:09:00+09:00",
+     "by": "interfootball.co.kr"
+    },
+    {
+     "title": "손흥민 질문에 \"기준은 같다\"...새 감독과 내년 부활할까?",
+     "link": "https://www.ytn.co.kr/_ln/0107_202612130640031106",
+     "t": "2026-12-13T06:40:00+09:00",
+     "by": "ytn.co.kr"
+    }
+   ]
+  },
+  {
    "name": "승격",
-   "count": 17,
+   "count": 16,
    "items": [
     {
      "title": "\"올해 초만 해도 이랜드 승격이 목표였는데…\" 친정팀 울린 결승골 주인...",
@@ -178,42 +214,6 @@
      "link": "https://www.starnewskorea.com/sports/2026/12/13/2026121302321661152",
      "t": "2026-12-13T04:08:00+09:00",
      "by": "starnewskorea.com"
-    }
-   ]
-  },
-  {
-   "name": "손흥민",
-   "count": 17,
-   "items": [
-    {
-     "title": "\" 손흥민 은 축구계의 전설\"...'토트넘 유스' 무어, 멀티골 터뜨린 뒤 'SON...",
-     "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=700567",
-     "t": "2026-12-13T08:09:00+09:00",
-     "by": "interfootball.co.kr"
-    },
-    {
-     "title": "손흥민 질문에 \"기준은 같다\"...새 감독과 내년 부활할까?",
-     "link": "https://www.ytn.co.kr/_ln/0107_202612130640031106",
-     "t": "2026-12-13T06:40:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "손흥민 또 주장 되나...LA FC 공식발표, 'SON 절친' 요리스 현역 은퇴 선...",
-     "link": "https://www.mydaily.co.kr/page/view/2026121219192277602",
-     "t": "2026-12-13T05:15:00+09:00",
-     "by": "mydaily.co.kr"
-    },
-    {
-     "title": "손흥민 도 LAFC에서 은퇴할까…계약 연장하면 2029년까지, '토트넘→LAFC'...",
-     "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102204",
-     "t": "2026-12-13T04:55:00+09:00",
-     "by": "fourfourtwo.co.kr"
-    },
-    {
-     "title": "손흥민 존경하고, 이름은 지성!…엄지성 EPL 입성 보인다…'SON 닮은' 환...",
-     "link": "https://www.xportsnews.com/article/2228548",
-     "t": "2026-12-13T04:00:00+09:00",
-     "by": "xportsnews.com"
     }
    ]
   }

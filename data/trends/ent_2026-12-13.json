@@ -18,7 +18,7 @@
     }
    ],
    "first": "00:08",
-   "last": "08:10",
+   "last": "09:00",
    "best": 1,
    "hours": [
     "00:08",
@@ -29,15 +29,16 @@
     "05:10",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 28,
-    "nate_int": 31
+    "nate_pop": 21,
+    "nate_int": 20
    },
    "count": 1,
    "inrank": true
@@ -59,7 +60,7 @@
     }
    ],
    "first": "00:08",
-   "last": "08:10",
+   "last": "09:00",
    "best": 1,
    "hours": [
     "00:08",
@@ -70,15 +71,16 @@
     "05:10",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
-    "nate_int": 7
+    "nate_pop": 10,
+    "nate_int": 12
    },
    "count": 1,
    "inrank": true
@@ -128,7 +130,7 @@
     }
    ],
    "first": "00:08",
-   "last": "08:10",
+   "last": "09:00",
    "best": 2,
    "hours": [
     "00:08",
@@ -139,15 +141,16 @@
     "05:10",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 4
+    "nate_pop": 8,
+    "nate_int": 6
    },
    "count": 5,
    "inrank": true
@@ -176,7 +179,7 @@
     }
    ],
    "first": "00:08",
-   "last": "08:10",
+   "last": "09:00",
    "best": 4,
    "hours": [
     "00:08",
@@ -187,15 +190,16 @@
     "05:10",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 19,
-    "nate_int": 19
+    "nate_pop": 27,
+    "nate_int": 32
    },
    "count": 2,
    "inrank": true
@@ -240,11 +244,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 50
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c6",
@@ -257,7 +259,9 @@
     "'1420만 유튜버' 햄지, 결혼식 현장 공개…사회 김태균·축가 천록담 [★해...",
     "지예은♥바타, 결혼식에서 눈물 펑펑…사회 유재석 \"신랑도 울어요?\"[종합]",
     "변우석 축의금 봉투 다 보이네…지예은 결혼식서 '유캠' 동생 재회",
-    "지예은♥바타, 울고 웃은 결혼식 현장…유재석 사회에 변우석·이광수까지"
+    "지예은♥바타, 울고 웃은 결혼식 현장…유재석 사회에 변우석·이광수까지",
+    "SNL 촬영 아냐? '♥바타' 지예은, 진짜 결혼식서 오열…권혁수 \"모가 그...",
+    "결혼식 끝낸 지예은♥바타, SNS로 지인 사진 공유…레드벨벳 슬기·이바..."
    ],
    "links": [
     "https://news.nate.com/view/20261212n09731",
@@ -267,7 +271,9 @@
     "https://news.nate.com/view/20261212n07155",
     "https://news.nate.com/view/20261212n10026",
     "https://news.nate.com/view/20261213n02589",
-    "https://news.nate.com/view/20261213n00227"
+    "https://news.nate.com/view/20261213n00227",
+    "https://news.nate.com/view/20261213n02520",
+    "https://news.nate.com/view/20261213n02011"
    ],
    "articles": [
     {
@@ -309,11 +315,21 @@
      "title": "지예은♥바타, 울고 웃은 결혼식 현장…유재석 사회에 변우석·이광수까지",
      "link": "https://news.nate.com/view/20261213n00227",
      "media": "스포츠동아"
+    },
+    {
+     "title": "SNL 촬영 아냐? '♥바타' 지예은, 진짜 결혼식서 오열…권혁수 \"모가 그...",
+     "link": "https://news.nate.com/view/20261213n02520",
+     "media": "MK스포츠"
+    },
+    {
+     "title": "결혼식 끝낸 지예은♥바타, SNS로 지인 사진 공유…레드벨벳 슬기·이바...",
+     "link": "https://news.nate.com/view/20261213n02011",
+     "media": "엑스포츠뉴스"
     }
    ],
    "first": "00:08",
-   "last": "08:10",
-   "best": 3,
+   "last": "09:00",
+   "best": 1,
    "hours": [
     "00:08",
     "01:08",
@@ -323,17 +339,18 @@
     "05:10",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 6,
-    "nate_int": 6
+    "nate_pop": 1,
+    "nate_int": 1
    },
-   "count": 8,
+   "count": 10,
    "inrank": true
   },
   {
@@ -353,7 +370,7 @@
     }
    ],
    "first": "00:08",
-   "last": "08:10",
+   "last": "09:00",
    "best": 8,
    "hours": [
     "00:08",
@@ -364,15 +381,16 @@
     "05:10",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 25,
-    "nate_int": 28
+    "nate_pop": 28,
+    "nate_int": 30
    },
    "count": 1,
    "inrank": true
@@ -394,7 +412,7 @@
     }
    ],
    "first": "00:08",
-   "last": "08:10",
+   "last": "09:00",
    "best": 9,
    "hours": [
     "00:08",
@@ -405,15 +423,16 @@
     "05:10",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 24,
-    "nate_int": 27
+    "nate_pop": 25,
+    "nate_int": 34
    },
    "count": 1,
    "inrank": true
@@ -427,7 +446,8 @@
     "'굿파트너2' 유나, 두 번 배신한 지승현에 \"아빠는 실격이야\" [종합]",
     "'굿파트너 2' 장나라, 불륜녀 행태에 분노 \"자격 없는 부모 실격하는 법 필...",
     "장나라 딸, 국민불륜남 父 지승현 버렸다…\"엄마가 내 꿈이야, 이제 아빠한...",
-    "박해진, 전남편 이혼 소송 맡았던 장나라 위로…\"스트레스 많았죠?\"(굿파트..."
+    "박해진, 전남편 이혼 소송 맡았던 장나라 위로…\"스트레스 많았죠?\"(굿파트...",
+    "'굿파트너2' 지승현, 이민 통보하더니…유나에게 버림받고 눈물 \"아빠 실격..."
    ],
    "links": [
     "https://news.nate.com/view/20261212n10442",
@@ -435,7 +455,8 @@
     "https://news.nate.com/view/20261212n10483",
     "https://news.nate.com/view/20261212n10456",
     "https://news.nate.com/view/20261212n10425",
-    "https://news.nate.com/view/20261212n10352"
+    "https://news.nate.com/view/20261212n10352",
+    "https://news.nate.com/view/20261213n00399"
    ],
    "articles": [
     {
@@ -467,10 +488,15 @@
      "title": "박해진, 전남편 이혼 소송 맡았던 장나라 위로…\"스트레스 많았죠?\"(굿파트...",
      "link": "https://news.nate.com/view/20261212n10352",
      "media": "엑스포츠뉴스"
+    },
+    {
+     "title": "'굿파트너2' 지승현, 이민 통보하더니…유나에게 버림받고 눈물 \"아빠 실격...",
+     "link": "https://news.nate.com/view/20261213n00399",
+     "media": "iMBC연예"
     }
    ],
    "first": "00:08",
-   "last": "08:10",
+   "last": "09:00",
    "best": 3,
    "hours": [
     "00:08",
@@ -481,17 +507,18 @@
     "05:10",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
+    "nate_pop": 9,
     "nate_int": 11
    },
-   "count": 6,
+   "count": 7,
    "inrank": true
   },
   {
@@ -518,7 +545,7 @@
     }
    ],
    "first": "00:08",
-   "last": "08:10",
+   "last": "09:00",
    "best": 11,
    "hours": [
     "00:08",
@@ -529,15 +556,16 @@
     "05:10",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 25
+    "nate_pop": 29,
+    "nate_int": 31
    },
    "count": 2,
    "inrank": true
@@ -559,7 +587,7 @@
     }
    ],
    "first": "00:08",
-   "last": "08:10",
+   "last": "09:00",
    "best": 4,
    "hours": [
     "00:08",
@@ -570,15 +598,16 @@
     "05:10",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 15,
-    "nate_int": 15
+    "nate_pop": 20,
+    "nate_int": 22
    },
    "count": 1,
    "inrank": true
@@ -607,7 +636,7 @@
     }
    ],
    "first": "00:08",
-   "last": "08:10",
+   "last": "09:00",
    "best": 8,
    "hours": [
     "00:08",
@@ -618,14 +647,15 @@
     "05:10",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 38
+    "nate_int": 49
    },
    "count": 2,
    "inrank": true
@@ -654,7 +684,7 @@
     }
    ],
    "first": "00:08",
-   "last": "08:10",
+   "last": "09:00",
    "best": 3,
    "hours": [
     "00:08",
@@ -665,15 +695,16 @@
     "05:10",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 7,
-    "nate_int": 8
+    "nate_pop": 5,
+    "nate_int": 4
    },
    "count": 2,
    "inrank": true
@@ -709,7 +740,7 @@
     }
    ],
    "first": "00:08",
-   "last": "08:10",
+   "last": "09:00",
    "best": 4,
    "hours": [
     "00:08",
@@ -720,15 +751,16 @@
     "05:10",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 12,
-    "nate_int": 12
+    "nate_pop": 14,
+    "nate_int": 14
    },
    "count": 3,
    "inrank": true
@@ -750,7 +782,7 @@
     }
    ],
    "first": "00:08",
-   "last": "08:10",
+   "last": "09:00",
    "best": 10,
    "hours": [
     "00:08",
@@ -761,15 +793,15 @@
     "05:10",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 29
+    "nate_int": 37
    },
    "count": 1,
    "inrank": true
@@ -779,11 +811,13 @@
    "title": "'나솔' 34기 영자, 쌍꺼풀 수술 후기 사진에 소환…\"거꾸로 봐도 영자님\"",
    "titles": [
     "'나솔' 34기 영자, 쌍꺼풀 수술 후기 사진에 소환…\"거꾸로 봐도 영자님\"",
-    "\"영자 몰래 사귀나?\"…34기 영철·옥순, '일본 동반여행' 의혹 확산 [엑's..."
+    "\"영자 몰래 사귀나?\"…34기 영철·옥순, '일본 동반여행' 의혹 확산 [엑's...",
+    "34기 영철♥옥순, 몰래 현커 인증? 도쿄 사진 둘다 침묵+삭제 NO[스타이슈..."
    ],
    "links": [
     "https://news.nate.com/view/20261212n08701",
-    "https://news.nate.com/view/20261212n06399"
+    "https://news.nate.com/view/20261212n06399",
+    "https://news.nate.com/view/20261213n01420"
    ],
    "articles": [
     {
@@ -795,11 +829,16 @@
      "title": "\"영자 몰래 사귀나?\"…34기 영철·옥순, '일본 동반여행' 의혹 확산 [엑's...",
      "link": "https://news.nate.com/view/20261212n06399",
      "media": "엑스포츠뉴스"
+    },
+    {
+     "title": "34기 영철♥옥순, 몰래 현커 인증? 도쿄 사진 둘다 침묵+삭제 NO[스타이슈...",
+     "link": "https://news.nate.com/view/20261213n01420",
+     "media": "스타뉴스"
     }
    ],
    "first": "00:08",
-   "last": "08:10",
-   "best": 13,
+   "last": "09:00",
+   "best": 11,
    "hours": [
     "00:08",
     "01:08",
@@ -809,17 +848,18 @@
     "05:10",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 26
+    "nate_pop": 11,
+    "nate_int": 15
    },
-   "count": 2,
+   "count": 3,
    "inrank": true
   },
   {
@@ -839,7 +879,7 @@
     }
    ],
    "first": "00:08",
-   "last": "08:10",
+   "last": "09:00",
    "best": 11,
    "hours": [
     "00:08",
@@ -850,15 +890,15 @@
     "05:10",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 20
+    "nate_int": 24
    },
    "count": 1,
    "inrank": true
@@ -880,7 +920,7 @@
     }
    ],
    "first": "00:08",
-   "last": "08:10",
+   "last": "09:00",
    "best": 14,
    "hours": [
     "00:08",
@@ -891,15 +931,15 @@
     "05:10",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 24
+    "nate_int": 39
    },
    "count": 1,
    "inrank": true
@@ -921,7 +961,7 @@
     }
    ],
    "first": "00:08",
-   "last": "08:10",
+   "last": "09:00",
    "best": 18,
    "hours": [
     "00:08",
@@ -932,15 +972,16 @@
     "05:10",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 30,
-    "nate_int": 32
+    "nate_pop": 19,
+    "nate_int": 21
    },
    "count": 1,
    "inrank": true
@@ -979,11 +1020,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 44
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c21",
@@ -1055,11 +1094,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 47
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c23",
@@ -1094,11 +1131,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 36
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c24",
@@ -1200,11 +1235,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 49
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c27",
@@ -1319,7 +1352,7 @@
     }
    ],
    "first": "00:08",
-   "last": "08:10",
+   "last": "09:00",
    "best": 16,
    "hours": [
     "00:08",
@@ -1330,14 +1363,15 @@
     "05:10",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 34
+    "nate_int": 45
    },
    "count": 1,
    "inrank": true
@@ -1485,7 +1519,7 @@
     }
    ],
    "first": "00:08",
-   "last": "08:10",
+   "last": "09:00",
    "best": 14,
    "hours": [
     "00:08",
@@ -1496,7 +1530,8 @@
     "05:10",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_int",
@@ -1504,7 +1539,7 @@
    ],
    "now": {
     "nate_pop": 16,
-    "nate_int": 16
+    "nate_int": 18
    },
    "count": 1,
    "inrank": true
@@ -1544,20 +1579,27 @@
    "id": "c37",
    "title": "입대 앞둔 윤후, 美 명문대 휴학하고 한국서 두집살림…이혼한 부모님 집 ...",
    "titles": [
-    "입대 앞둔 윤후, 美 명문대 휴학하고 한국서 두집살림…이혼한 부모님 집 ..."
+    "입대 앞둔 윤후, 美 명문대 휴학하고 한국서 두집살림…이혼한 부모님 집 ...",
+    "윤후, 광고로 번 돈 얼마길래…美 명문대 생활에도 경제적 독립"
    ],
    "links": [
-    "https://news.nate.com/view/20261212n10611"
+    "https://news.nate.com/view/20261212n10611",
+    "https://news.nate.com/view/20261213n00169"
    ],
    "articles": [
     {
      "title": "입대 앞둔 윤후, 美 명문대 휴학하고 한국서 두집살림…이혼한 부모님 집 ...",
      "link": "https://news.nate.com/view/20261212n10611",
      "media": "뉴스엔"
+    },
+    {
+     "title": "윤후, 광고로 번 돈 얼마길래…美 명문대 생활에도 경제적 독립",
+     "link": "https://news.nate.com/view/20261213n00169",
+     "media": "스포츠조선"
     }
    ],
    "first": "00:08",
-   "last": "08:10",
+   "last": "09:00",
    "best": 21,
    "hours": [
     "00:08",
@@ -1568,16 +1610,17 @@
     "05:10",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 48
+    "nate_int": 42
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -1631,7 +1674,7 @@
     }
    ],
    "first": "01:08",
-   "last": "08:10",
+   "last": "09:00",
    "best": 22,
    "hours": [
     "01:08",
@@ -1639,7 +1682,8 @@
     "04:10",
     "05:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_int",
@@ -1668,7 +1712,7 @@
     }
    ],
    "first": "01:08",
-   "last": "08:10",
+   "last": "09:00",
    "best": 12,
    "hours": [
     "01:08",
@@ -1678,15 +1722,16 @@
     "05:10",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 18,
-    "nate_int": 18
+    "nate_pop": 17,
+    "nate_int": 19
    },
    "count": 1,
    "inrank": true
@@ -1945,18 +1990,19 @@
     }
    ],
    "first": "08:10",
-   "last": "08:10",
+   "last": "09:00",
    "best": 1,
    "hours": [
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 1,
-    "nate_int": 1
+    "nate_pop": 2,
+    "nate_int": 2
    },
    "count": 1,
    "inrank": true
@@ -1978,18 +2024,19 @@
     }
    ],
    "first": "08:10",
-   "last": "08:10",
+   "last": "09:00",
    "best": 2,
    "hours": [
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 2,
-    "nate_int": 2
+    "nate_pop": 3,
+    "nate_int": 3
    },
    "count": 1,
    "inrank": true
@@ -2011,18 +2058,19 @@
     }
    ],
    "first": "08:10",
-   "last": "08:10",
+   "last": "09:00",
    "best": 3,
    "hours": [
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3,
-    "nate_int": 3
+    "nate_pop": 4,
+    "nate_int": 5
    },
    "count": 1,
    "inrank": true
@@ -2044,18 +2092,19 @@
     }
    ],
    "first": "08:10",
-   "last": "08:10",
+   "last": "09:00",
    "best": 5,
    "hours": [
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 5
+    "nate_pop": 15,
+    "nate_int": 10
    },
    "count": 1,
    "inrank": true
@@ -2077,18 +2126,19 @@
     }
    ],
    "first": "08:10",
-   "last": "08:10",
-   "best": 9,
+   "last": "09:00",
+   "best": 7,
    "hours": [
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 10
+    "nate_pop": 7,
+    "nate_int": 8
    },
    "count": 1,
    "inrank": true
@@ -2110,16 +2160,17 @@
     }
    ],
    "first": "08:10",
-   "last": "08:10",
+   "last": "09:00",
    "best": 23,
    "hours": [
-    "08:10"
+    "08:10",
+    "09:00"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 23
+    "nate_int": 46
    },
    "count": 1,
    "inrank": true
@@ -2149,8 +2200,163 @@
    "srcs": [
     "nate_int"
    ],
+   "now": {},
+   "count": 1,
+   "inrank": false
+  },
+  {
+   "id": "c56",
+   "title": "이요원, 담배 냄새 저격 이어 '숙제 검사' 말도 안 듣는 남편 박제 \"까먹었...",
+   "titles": [
+    "이요원, 담배 냄새 저격 이어 '숙제 검사' 말도 안 듣는 남편 박제 \"까먹었..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261212n10710"
+   ],
+   "articles": [
+    {
+     "title": "이요원, 담배 냄새 저격 이어 '숙제 검사' 말도 안 듣는 남편 박제 \"까먹었...",
+     "link": "https://news.nate.com/view/20261212n10710",
+     "media": "뉴스엔"
+    }
+   ],
+   "first": "09:00",
+   "last": "09:00",
+   "best": 23,
+   "hours": [
+    "09:00"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 24,
+    "nate_int": 23
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c57",
+   "title": "김지상, 완전체 가정 꿈꾸다 딸에게 손절당했다…\"아빠 자격 실격\" (굿파트...",
+   "titles": [
+    "김지상, 완전체 가정 꿈꾸다 딸에게 손절당했다…\"아빠 자격 실격\" (굿파트..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261213n01893"
+   ],
+   "articles": [
+    {
+     "title": "김지상, 완전체 가정 꿈꾸다 딸에게 손절당했다…\"아빠 자격 실격\" (굿파트...",
+     "link": "https://news.nate.com/view/20261213n01893",
+     "media": "스포츠서울"
+    }
+   ],
+   "first": "09:00",
+   "last": "09:00",
+   "best": 27,
+   "hours": [
+    "09:00"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 27
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c58",
+   "title": "'굿파트너2' 한준우·이도윤, 친아빠와 키운아빠가 함께 딸 양육하기로…'...",
+   "titles": [
+    "'굿파트너2' 한준우·이도윤, 친아빠와 키운아빠가 함께 딸 양육하기로…'..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261213n00225"
+   ],
+   "articles": [
+    {
+     "title": "'굿파트너2' 한준우·이도윤, 친아빠와 키운아빠가 함께 딸 양육하기로…'...",
+     "link": "https://news.nate.com/view/20261213n00225",
+     "media": "스포츠경향"
+    }
+   ],
+   "first": "09:00",
+   "last": "09:00",
+   "best": 40,
+   "hours": [
+    "09:00"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 40
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c59",
+   "title": "쌍둥이인 줄…이다해 딸은 생후 12일, 이불 돌돌 만 세븐은 '생후 42년'",
+   "titles": [
+    "쌍둥이인 줄…이다해 딸은 생후 12일, 이불 돌돌 만 세븐은 '생후 42년'"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261213n02412"
+   ],
+   "articles": [
+    {
+     "title": "쌍둥이인 줄…이다해 딸은 생후 12일, 이불 돌돌 만 세븐은 '생후 42년'",
+     "link": "https://news.nate.com/view/20261213n02412",
+     "media": "MK스포츠"
+    }
+   ],
+   "first": "09:00",
+   "last": "09:00",
+   "best": 41,
+   "hours": [
+    "09:00"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
    "now": {
     "nate_int": 41
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c60",
+   "title": "'필러 다 녹인' 제시, 6개월만 다른 사람 됐네…\"가슴 성형 고백은 실수\" [...",
+   "titles": [
+    "'필러 다 녹인' 제시, 6개월만 다른 사람 됐네…\"가슴 성형 고백은 실수\" [..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261213n02515"
+   ],
+   "articles": [
+    {
+     "title": "'필러 다 녹인' 제시, 6개월만 다른 사람 됐네…\"가슴 성형 고백은 실수\" [...",
+     "link": "https://news.nate.com/view/20261213n02515",
+     "media": "OSEN"
+    }
+   ],
+   "first": "09:00",
+   "last": "09:00",
+   "best": 43,
+   "hours": [
+    "09:00"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 43
    },
    "count": 1,
    "inrank": true
@@ -2228,9 +2434,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "09:00",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-13T08:10:34.765462+09:00",
+ "updated": "2026-12-13T09:00:19.365705+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

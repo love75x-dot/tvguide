@@ -1,10 +1,10 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-13 08:10 (한국 시간)
+갱신: 2026-12-13 09:00 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 158건) · 많이 다룬 방향: 방법, 추천
-- **난방** (계절 살림, 기사 42건) · 많이 다룬 방향: 주의, 추천, 방법, 절약
+- **김장** (계절 살림, 기사 164건) · 많이 다룬 방향: 방법, 추천
+- **난방** (계절 살림, 기사 47건) · 많이 다룬 방향: 주의, 추천, 방법, 절약
 - **가습기** (계절 살림, 기사 13건)
-- **곰팡이** (청소·세탁, 기사 9건)
+- **곰팡이** (청소·세탁, 기사 8건)
 - **동파** (계절 살림, 기사 6건)
 - **전기요금** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약
 - **트리** (인테리어·가구, 기사 5건) · 많이 다룬 방향: 추천
@@ -33,23 +33,23 @@
 - 할인행사: 블프, 코세페, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- [울릉도 르네상스] 장작불에서 LPG 배관망까지…울릉도의 에너지 혁명 (tf.co.kr) https://news.tf.co.kr/read/national/2399687.htm
+- 우리은행, '사랑의 온기나눔' 동참…취약계층에 난방 용품 등 지원 (delighti.co.kr) https://www.delighti.co.kr/news/articleView.html?idxno=126691
+- "1억2000만원 난방 온기·불법사금융 차단까지"… 우리은행, 11개 금융기... (dailysmart.co.kr) http://www.dailysmart.co.kr/news/articleView.html?idxno=134048
+- 우리은행, 금융권 '사랑의 온기나눔' 동참… 난방 용품 등 공동 기부 (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=448550
+- 우리은행, 에너지 취약계층 겨울나기 지원…금융권과 난방 용품 기부 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=142147
+- 우리은행, 취약계층 겨울나기 지원…1억2000만원 상당 난방 용품 기부 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1434852
+- 한·미 온정으로 버무리는 김장 (news1.kr) https://www.news1.kr/photos/8260403
+- ' 김장 김치' 맛 좀 보세요 (news1.kr) https://www.news1.kr/photos/8260413
+- 미19지원사령부 '사랑의 김장 ' (news1.kr) https://www.news1.kr/photos/8260401
+- 미19지원사령부-국제피플투피플, 사랑의 김장 나눔 (news1.kr) https://www.news1.kr/photos/8260397
+- 김장 할 때 맛보는 김치가 최고 (news1.kr) https://www.news1.kr/photos/8260409
+- 김장 김치 맛보세요 (news1.kr) https://www.news1.kr/photos/8260408
+- 5000원이면 우리 집도 크리스마스…다이소부터 레고까지 연말 소품 경쟁 (segye.com) https://www.segye.com/newsView/20261213502073?OutUrl=naver
+- 전희정 고양시의원, 생활폐기물 대행비 140억원 감액 요구 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5094285
+- 플라스틱 포장 용기 끝부분을 살짝 잘라 보세요... 살림 고수들도 박수... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181444
 - 보성군, 2228명 도운 ‘그냥드림’ 확대… 동절기 위기가구 선제 발굴 (sports.donga.com) https://sports.donga.com/region/article/all/20261213/135188627/1
 - 여수시, 2029년까지 관내 도로조명 100% 고효율 LED 전환 추진 (sports.donga.com) https://sports.donga.com/region/article/all/20261213/135188624/1
 - 인천농업기술센터·생활개선회, '사랑의 순무김치' 나눔…이웃에 따뜻한... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155008
 - “셔츠 깃 파운데이션”…유분감 있으면 주방세제로 애벌 세탁 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=421308
 - 전쟁과 제재에 얼어붙은 이란, 에너지 20% 아끼려 학교·관공서 문 닫았... (g-enews.com) https://www.g-enews.com/view.php?ud=202612130720591880fda4f5ab74_1
-- [위키 꿀팁 ] 버리려던 '랩 상자'를 접어 보세요…서랍 속 칼에 덮개가 생... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182759
-- 히트펌프 보조 난방 전환 온도는 집마다 달라 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=421286
-- “제설· 동파 대응 강화” 서울시·서울시설공단의 한파·폭설 대책은? (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10967596?ref=naver
-- 부안읍 모산마을 주민들, 취약계층에 김장 김치 나눔 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5094130
-- 세탁 소 옷걸이 ‘이렇게’ 쭉 늘어트려 보세요…겨울에 돈이 확 굳었어... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182165
-- 강남푸드마켓 세제 기부 가능…중고의류는 제외 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=421224
-- 진흙 묻은 바짓단, 마른 뒤 털고 부분 세탁 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=421197
-- LADWP 온라인 요금 납부 다시 열린다…임시 포털 개설, 원래 포털은 아직... (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512447
-- 반짝이는 트리에 연말 감성 가득…전남광주 크리스마스 카페 5곳 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000092196
-- 대림하이퍼스가구, 취약계층에 '사랑의 김장 김치' 전달…따뜻한 겨울나... (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=406448
-- [위키꿀팁] 남은 절임배추 보관법, '지퍼백'에 소분해 냉동하면 국에 쓰... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182742
-- 한강뷰 펜트하우스 떠난 엄지원, 직접 꾸민 새 집 공개‥화장실 휴지까... (newsen.com) https://www.newsen.com/news_view.php?uid=202612122259056110
-- 제주신화월드 행복공작소, 6년째 김장 나눔 (jejumaeil.net) https://www.jejumaeil.net/news/articleView.html?idxno=407671
-- 군산 곳곳서 취약계층 겨울나기 성금·백미· 김장 김치 이어져 '훈훈' (jeonmin.co.kr) http://www.jeonmin.co.kr/news/articleView.html?idxno=452171
-- [위키 꿀팁 ] 비누 넣을 '양파망'은 냄새부터 맡아 보세요…버릴 망이 걸... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182724

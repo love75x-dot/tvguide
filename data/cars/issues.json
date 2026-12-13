@@ -1,42 +1,6 @@
 {
- "updated": "2026-12-13T08:10:38.529116+09:00",
+ "updated": "2026-12-13T09:00:22.519128+09:00",
  "car": [
-  {
-   "name": "현대차그룹",
-   "count": 44,
-   "items": [
-    {
-     "title": "현대차그룹, 미래차 전환 정조준…8.5조 '상생 드라이브'",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893330",
-     "t": "2026-12-12T10:44:00+09:00",
-     "by": "hansbiz.co.kr"
-    },
-    {
-     "title": "현대차그룹, 2030년까지 8.5조원 투입… 협력사 미래차 전환 지원",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003226",
-     "t": "2026-12-12T01:24:00+09:00",
-     "by": "it.chosun.com"
-    },
-    {
-     "title": "현대차그룹, 협력사 미래차·로봇 전환에 8.5조원 규모 상생협력…중기...",
-     "link": "https://www.venturesquare.net/1136629/",
-     "t": "2026-12-11T22:16:00+09:00",
-     "by": "venturesquare.net"
-    },
-    {
-     "title": "현대차그룹, 협력사 미래차·AX 전환에 '8.5조' 규모 상생 지원 나서",
-     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410173",
-     "t": "2026-12-11T21:02:00+09:00",
-     "by": "todaykorea.co.kr"
-    },
-    {
-     "title": "현대차그룹, 협력사에 8조5000억원 지원…\"전동화·AI 전환 가속\"",
-     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149562",
-     "t": "2026-12-11T19:48:00+09:00",
-     "by": "gpkorea.com"
-    }
-   ]
-  },
   {
    "name": "중국산 부품",
    "count": 27,
@@ -70,6 +34,42 @@
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546917",
      "t": "2026-12-12T19:56:00+09:00",
      "by": "obsnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "현대차그룹",
+   "count": 43,
+   "items": [
+    {
+     "title": "현대차그룹, 미래차 전환 정조준…8.5조 '상생 드라이브'",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893330",
+     "t": "2026-12-12T10:44:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
+    {
+     "title": "현대차그룹, 2030년까지 8.5조원 투입… 협력사 미래차 전환 지원",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003226",
+     "t": "2026-12-12T01:24:00+09:00",
+     "by": "it.chosun.com"
+    },
+    {
+     "title": "현대차그룹, 협력사 미래차·로봇 전환에 8.5조원 규모 상생협력…중기...",
+     "link": "https://www.venturesquare.net/1136629/",
+     "t": "2026-12-11T22:16:00+09:00",
+     "by": "venturesquare.net"
+    },
+    {
+     "title": "현대차그룹, 협력사 미래차·AX 전환에 '8.5조' 규모 상생 지원 나서",
+     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410173",
+     "t": "2026-12-11T21:02:00+09:00",
+     "by": "todaykorea.co.kr"
+    },
+    {
+     "title": "현대차그룹, 협력사에 8조5000억원 지원…\"전동화·AI 전환 가속\"",
+     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149562",
+     "t": "2026-12-11T19:48:00+09:00",
+     "by": "gpkorea.com"
     }
    ]
   },
@@ -114,6 +114,12 @@
    "count": 25,
    "items": [
     {
+     "title": "\"직진하세요\"…주차장에 등장한 휴머노이드 로봇",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH202612130851007Qj",
+     "t": "2026-12-13T08:52:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
      "title": "매틱, 로봇청소기 넘어 팔 달린 가사 로봇 Droid 예고…2027년 봄 전체 공...",
      "link": "https://www.wikitree.co.kr/articles/1182763",
      "t": "2026-12-13T08:10:00+09:00",
@@ -136,12 +142,6 @@
      "link": "https://www.the-today.com/news/articleView.html?idxno=94997",
      "t": "2026-12-13T05:26:00+09:00",
      "by": "the-today.com"
-    },
-    {
-     "title": "삼성전자·SK하이닉스 인버스 ETF 13% 안팎 상승…로봇 ETF 강세",
-     "link": "http://www.kjdaily.com/article.php?aid=1797088704695205276",
-     "t": "2026-12-13T00:20:00+09:00",
-     "by": "kjdaily.com"
     }
    ]
   },
@@ -183,7 +183,7 @@
   },
   {
    "name": "자율주행",
-   "count": 16,
+   "count": 15,
    "items": [
     {
      "title": "[초점] 현대 차 정의선, 6년 시행착오 딛고 자율주행 반격한다",
@@ -224,6 +224,12 @@
    "count": 21,
    "items": [
     {
+     "title": "오토바이 통행금지 도로 사고, 손해배상 청구 가능할까",
+     "link": "https://www.consumuch.com/news/articleView.html?idxno=79531",
+     "t": "2026-12-13T08:42:00+09:00",
+     "by": "consumuch.com"
+    },
+    {
      "title": "강릉서 버스- 오토바이 충돌…40대 중상",
      "link": "https://www.newsis.com/view/NISX20261213_0003906565",
      "t": "2026-12-13T07:53:00+09:00",
@@ -246,12 +252,6 @@
      "link": "https://www.wikitree.co.kr/articles/1182708",
      "t": "2026-12-12T20:14:00+09:00",
      "by": "wikitree.co.kr"
-    },
-    {
-     "title": "오토바이 타고 등장한 북부대공…이규형, '95 서울가요제' 첫 무대 찢었...",
-     "link": "http://www.tvdaily.co.kr/read.php3?aid=17970715191813300002",
-     "t": "2026-12-12T19:35:00+09:00",
-     "by": "tvdaily.co.kr"
     }
    ]
   },

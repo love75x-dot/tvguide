@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T08:10:38.529116+09:00",
+ "updated": "2026-12-13T09:00:22.519128+09:00",
  "topics": [
   {
    "name": "독감",
@@ -47,13 +47,19 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 22,
+   "count": 23,
    "angles": [
-    "먹는 법",
     "효능",
+    "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "\"혈당 때문에 감자 끊었다면?\"… 다시 보는 감자 효능 4가지",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71254",
+     "t": "2026-12-13T09:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
     {
      "title": "야식까지 싹 끊었는데 “왜 혈당이 높지?”…잠잘 때 나타나는 ‘이 증...",
      "link": "https://www.sedaily.com/article/20125946?ref=naver",
@@ -77,12 +83,49 @@
      "link": "https://www.newsis.com/view/NISX20261211_0003905978",
      "t": "2026-12-13T01:01:00+09:00",
      "by": "newsis.com"
+    }
+   ]
+  },
+  {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 16,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "\"일주일 딱 한 번이면 된다고?\"…치매 위험 67% 낮아진 뜻밖의 습관[실험...",
+     "link": "https://view.asiae.co.kr/article/2026121115314742112",
+     "t": "2026-12-13T07:03:00+09:00",
+     "by": "view.asiae.co.kr"
     },
     {
-     "title": "뇌 소혈관질환, 혈압· 혈당 함께 관리 하세요 [김태정의 진료실은 오늘도...",
-     "link": "https://www.segye.com/newsView/20261208520021?OutUrl=naver",
-     "t": "2026-12-12T19:02:00+09:00",
-     "by": "segye.com"
+     "title": "\"여보, 일주일에 딱 한 번만 해봐요\"…별일 아닌 줄 알았는데 치매 위험...",
+     "link": "https://view.asiae.co.kr/article/2026121115314742112",
+     "t": "2026-12-13T07:03:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "운동 안해도 된다? 하루 2분만 '이것'하면 치매 위험 28% '뚝' [매일비타...",
+     "link": "https://www.imaeil.com/page/view/2026121112503694207",
+     "t": "2026-12-12T18:30:00+09:00",
+     "by": "imaeil.com"
+    },
+    {
+     "title": "\"치매 예방하려면 청력부터 지키세요\"... 서울대 의대 교수가 강조한 생...",
+     "link": "https://www.insight.co.kr/news/585912",
+     "t": "2026-12-12T17:30:00+09:00",
+     "by": "insight.co.kr"
+    },
+    {
+     "title": "치매 위험 요인 1위는 '청력 저하'…이어폰 즐겨 쓴다면 주의해야",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906411",
+     "t": "2026-12-12T16:31:00+09:00",
+     "by": "newsis.com"
     }
    ]
   },
@@ -124,49 +167,6 @@
      "link": "http://www.psychiatricnews.net/news/articleView.html?idxno=36852",
      "t": "2026-12-12T08:00:00+09:00",
      "by": "psychiatricnews.net"
-    }
-   ]
-  },
-  {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 15,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "\"일주일 딱 한 번이면 된다고?\"…치매 위험 67% 낮아진 뜻밖의 습관[실험...",
-     "link": "https://view.asiae.co.kr/article/2026121115314742112",
-     "t": "2026-12-13T07:03:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "운동 안해도 된다? 하루 2분만 '이것'하면 치매 위험 28% '뚝' [매일비타...",
-     "link": "https://www.imaeil.com/page/view/2026121112503694207",
-     "t": "2026-12-12T18:30:00+09:00",
-     "by": "imaeil.com"
-    },
-    {
-     "title": "\"치매 예방하려면 청력부터 지키세요\"... 서울대 의대 교수가 강조한 생...",
-     "link": "https://www.insight.co.kr/news/585912",
-     "t": "2026-12-12T17:30:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "치매 위험 요인 1위는 '청력 저하'…이어폰 즐겨 쓴다면 주의해야",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906411",
-     "t": "2026-12-12T16:31:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "“하루 2분만 계단 올라라!”…치매 위험 30% 낮아, 5분이면 50% 감소",
-     "link": "https://kormedi.com/?p=2922239",
-     "t": "2026-12-12T16:06:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -896,6 +896,22 @@
    ]
   },
   {
+   "name": "감자",
+   "kind": "기타",
+   "count": 1,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "\"혈당 때문에 감자 끊었다면?\"… 다시 보는 감자 효능 4가지",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71254",
+     "t": "2026-12-13T09:00:00+09:00",
+     "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
    "name": "고지혈증",
    "kind": "질환·증상",
    "count": 1,
@@ -922,20 +938,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630989",
      "t": "2026-12-11T10:50:00+09:00",
      "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "노로바이러스",
-   "kind": "질환·증상",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "'독감·노로바이러스' 기승.. \"개인 위생 철저해야\"",
-     "link": "http://www.jmbc.co.kr/news/view/70493",
-     "t": "2026-12-10T20:11:00+09:00",
-     "by": "jmbc.co.kr"
     }
    ]
   }

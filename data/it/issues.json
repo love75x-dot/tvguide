@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-13T08:10:38.529116+09:00",
+ "updated": "2026-12-13T09:00:22.519128+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 40,
+   "count": 34,
    "items": [
     {
      "title": "AI가 해킹하고 해킹당하는 시대…생산 설비까지 노린다",
@@ -38,9 +38,51 @@
    ]
   },
   {
+   "name": "유출",
+   "count": 30,
+   "items": [
+    {
+     "title": "계좌번호 유출 , 신정법·개보법 '제각각'⋯금융권 '중첩규제' 혼선",
+     "link": "http://www.inews24.com/view/2036426",
+     "t": "2026-12-13T09:01:00+09:00",
+     "by": "inews24.com"
+    },
+    {
+     "title": "꼬리 무는 개인정보 유출 …업종 불문 뚫린 유통가",
+     "link": "https://www.g-enews.com/view.php?ud=20261211152637819056c162803_1",
+     "t": "2026-12-13T09:00:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "[분석] 풀무원 57만명 개인정보 유출 ···메타넷에 제공된 비밀번호 왜...",
+     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262256",
+     "t": "2026-12-13T09:00:00+09:00",
+     "by": "womaneconomy.co.kr"
+    },
+    {
+     "title": "안 쓰던 엄마 계정까지 털렸다…풀무원 57만명 정보 유출 , 현관 비번도",
+     "link": "https://www.segye.com/newsView/20261213501862?OutUrl=naver",
+     "t": "2026-12-13T08:32:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "풀무원 해킹 , 57만 명 개인정보 유출 …공동현관 비밀번호도 5,800건",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210207",
+     "t": "2026-12-13T02:52:00+09:00",
+     "by": "dailysecu.com"
+    }
+   ]
+  },
+  {
    "name": "보안",
    "count": 28,
    "items": [
+    {
+     "title": "[이번주 관심주] 엔키화이트햇, 상장 첫날 240% 폭등...AI 보안 수요 확...",
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148244",
+     "t": "2026-12-13T09:00:00+09:00",
+     "by": "opinionnews.co.kr"
+    },
     {
      "title": "AI 해킹 위협에 ' 보안 투자' 확대...IT·방산株 '주목'",
      "link": "https://theviewers.co.kr/View.aspx?No=4354537",
@@ -64,48 +106,6 @@
      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003129",
      "t": "2026-12-13T07:00:00+09:00",
      "by": "it.chosun.com"
-    },
-    {
-     "title": "공장 멈추고 개인정보 털리고...'클라우드' 보안 비상",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612130635493748",
-     "t": "2026-12-13T06:35:00+09:00",
-     "by": "ytn.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "유출",
-   "count": 27,
-   "items": [
-    {
-     "title": "풀무원 해킹 , 57만 명 개인정보 유출 …공동현관 비밀번호도 5,800건",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210207",
-     "t": "2026-12-13T02:52:00+09:00",
-     "by": "dailysecu.com"
-    },
-    {
-     "title": "행복ICT 해킹 피해 확대…세종로컬푸드 농가 개인정보 ·정산계좌 유출 ...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210203",
-     "t": "2026-12-13T01:50:00+09:00",
-     "by": "dailysecu.com"
-    },
-    {
-     "title": "계단뿌셔클럽, DB 5일간 무단 접근···회원 개인정보 유출",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028903",
-     "t": "2026-12-12T23:18:00+09:00",
-     "by": "nbntv.co.kr"
-    },
-    {
-     "title": "샵풀무원 57만 명 정보 유출 , 39만 명이 휴면 회원…공동현관 비밀번호...",
-     "link": "https://www.wikitree.co.kr/articles/1182732",
-     "t": "2026-12-12T23:10:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "NHN와플랫, API 해킹 ...이름·주소·생년월일 등 10종 유출",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028902",
-     "t": "2026-12-12T22:58:00+09:00",
-     "by": "nbntv.co.kr"
     }
    ]
   },
@@ -182,38 +182,38 @@
    ]
   },
   {
-   "name": "구글",
+   "name": "이재용",
    "count": 18,
    "items": [
     {
-     "title": "파이토치로 기운 AI 개발 생태계…구글, 텐서플로 신기능 개발 중단",
-     "link": "https://zdnet.co.kr/view/?no=20261212204516",
-     "t": "2026-12-13T07:20:00+09:00",
-     "by": "zdnet.co.kr"
+     "title": "이재용 회장 장녀 이원주씨, 구글 본사 데이터 사이언티스트로 입사",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91394",
+     "t": "2026-12-13T08:34:00+09:00",
+     "by": "industrynews.co.kr"
     },
     {
-     "title": "구글 AI 판별기, 사진·영상 편집 이력까지 읽는다",
-     "link": "https://zdnet.co.kr/view/?no=20261213064808",
-     "t": "2026-12-13T06:49:00+09:00",
-     "by": "zdnet.co.kr"
+     "title": "만나면 '조 단위 계약' 이재용 글로벌 네트워크의 '힘'…다음 승부처는...",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906348",
+     "t": "2026-12-13T08:00:00+09:00",
+     "by": "newsworks.co.kr"
     },
     {
-     "title": "화웨이 메이트패드 에어 Z 써보니 555g·5.9mm로 가볍지만 구글 서비스는...",
-     "link": "https://www.wikitree.co.kr/articles/1182755",
-     "t": "2026-12-13T06:08:00+09:00",
-     "by": "wikitree.co.kr"
+     "title": "이재용 삼성전자 회장 장녀 이원주, 구글서 사회 첫발",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306503",
+     "t": "2026-12-12T16:04:00+09:00",
+     "by": "financialpost.co.kr"
     },
     {
-     "title": "[VS 기획] 스마트폰을 꺼내지 않는 시대…구글은 왜 AI를 안경에 담았나",
-     "link": "https://www.venturesquare.net/1136711/",
-     "t": "2026-12-12T18:00:00+09:00",
-     "by": "venturesquare.net"
+     "title": "이재용 장녀 이원주, 삼성 아닌 구글 입사…오빠 이지호는 UAE 파병 자원",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026121215323571188",
+     "t": "2026-12-12T15:34:00+09:00",
+     "by": "busan.com"
     },
     {
-     "title": "[데일리안 오늘뉴스 종합] 한준호 '형님 문자' 논란, 이원주 구글 입사...",
-     "link": "https://www.dailian.co.kr/news/view/1726609/?sc=Naver",
-     "t": "2026-12-12T17:59:00+09:00",
-     "by": "dailian.co.kr"
+     "title": "이재용 장녀 이원주, 삼성 아닌 구글 입사…데이터 과학자로 첫발",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202612121445297476de3f0aa1be_7",
+     "t": "2026-12-12T14:48:00+09:00",
+     "by": "thepowernews.co.kr"
     }
    ]
   }

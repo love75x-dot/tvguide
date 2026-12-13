@@ -1,12 +1,10 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-14 00:10 (한국 시간)
+갱신: 2026-12-14 01:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 지예은 남동생, 결혼식 비하인드 사진 풀었다…가족사진에 변우석·이... (기사 15건) https://news.nate.com/view/20261213n15568
 - '300억 CEO 아내♥' 에스코트하는 윤계상 실존…손 꼭 잡고 하정우 ... (기사 8건) https://news.nate.com/view/20261213n14565
 - 류화영, 결혼 4개월만 깜짝 고백…남편 정체는 다름아닌 "요식업 사업... (기사 1건) https://news.nate.com/view/20261213n13176
 - 고현정 '이 정도면 민폐하객' [MK포토] (기사 1건) https://news.nate.com/view/20261213n13415
-- 차주영, 셀럽 느낌 물씬 나는 하객룩 (하정우+차정원 결혼식)[포토엔H... (기사 2건) https://news.nate.com/view/20261213n13905
-- 하정우♥차정원 결혼식, 유재석·고현정·임영웅까지…시상식급 하객 축하... (기사 2건) https://news.nate.com/view/20261213n13878
 - 김지민, 임신 중에도 놓칠 수 없는 하객 패션 [MK포토] (기사 2건) https://news.nate.com/view/20261213n13796
 - 송혜교, 다비치 콘서트 찾아 애정 과시…'원더우먼'은 결국 원곡대로 [스타... (기사 1건) https://news.nate.com/view/20261213n15086
 - 빽가, 김숙·송은이에 에르메스 쐈다…"누나들한테는 안 아까워"[빽가언니] (기사 1건) https://news.nate.com/view/20261213n15659
@@ -14,19 +12,30 @@
 - 김승현, 딸 결혼 앞두고 전처 언급…"상견례, 친母 불러야 하나 고민" (광... (기사 1건) https://news.nate.com/view/20261213n14660
 - 64세 김장훈, 미모의 '돌싱' 피부샵 원장과 소개팅 도전…"집 없지만 돈 잘... (기사 1건) https://news.nate.com/view/20261213n15651
 - '방송중단' 조세호, 유튜브 넘어 취재진 앞에 섰다…논란 후 첫 공식석상 (기사 1건) https://news.nate.com/view/20261213n15325
-- 미주·허영지, '94년생 동갑' 지예은 결혼식서 오열 "나 왜 이러지?"[스타... (기사 1건) https://news.nate.com/view/20261213n11721
 - "차라리 걸그룹 하지" 발연기 논란 '설현', 왜 하필 여기에 '망연자실'…예... (기사 1건) https://news.nate.com/view/20261213n08426
 - '필러 다 녹인' 제시, 6개월만 다른 사람 됐네…"가슴 성형 고백은 실수" [... (기사 1건) https://news.nate.com/view/20261213n02515
 - 하하, 영포티 금지 목록 언급…MZ들에 분노 "나이 먹어봐" (런닝맨) (기사 1건) https://news.nate.com/view/20261213n13190
 - 염정아, 병원장 아내의 자녀 교육…"고3딸 이번에 수능 봐…열성 뒷바라지... (기사 1건) https://news.nate.com/view/20261213n13636
 - '암 투병' 민지영, 캠핑카서 3년 살더니 건강 적신호…"매일 만취한 느낌" (기사 1건) https://news.nate.com/view/20261213n10930
 - "성매매 안 했다, 노래는 하겠다"…10년 공백 깬 39세 지나 '거침없는 행보... (기사 1건) https://news.nate.com/view/20261213n06257
+- 김새롬, 연하남과 재혼 한 달만 공식 사과 "시어머니 죄송" (기사 1건) https://news.nate.com/view/20261213n10895
+- '재산 1조' 니키 힐튼 나락갔다…"보모가 7만원 랍스타 샐러드 시켜" ... (기사 1건) https://news.nate.com/view/20261213n08554
+- 임신 박은영, 의사 남편 서운하겠네 '퀸카'로 상 받고 "결혼보다 더 기뻐"(... (기사 1건) https://news.nate.com/view/20261213n15010
 
 ## 최근 연예 기사
+- 드라마 기프트 시청률 7.7% 기록 재능을 보는 초능력이 오히려 독이 됐다, 김우빈이 놓친 한 가지 (Naver Blog) https://news.google.com/rss/articles/CBMikAFBVV95cUxQdDJjOEZTNkg0LWdySHJiTTFjZUs1aDBhYzB2SkU3SnpWbTV0dkRwNW1JMEZVeXU4SGJSTEUxWGtEMHJwTnBJWnUwOXNlSThfRzhudkhaME5INlFudVdOM1RhczhqZERYZl9JNi1Bd0pYTlhVRjRuVFRJR2VTeHVqekV1ZnZPQUJSVjYtODcwUGY?oc=5
+- 장한별 귀국길에 팬 300여 명 집결…공항 보안요원 출동 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE56ODNCbmZhbXc1a1NOdEZuWFFpZTZxSFJVZlpnQ2tZX05nRHBOLS1Mbm5JS0JUYW1DY1oyX25lYmlxZjZIZDRQdGRORFYxbW8wbDlKb3czXzUzRlJQMTNlanVBSmFldG9hbzN2MTB3?oc=5
+- 정경호 맞아? 수영과 14년 열애 끝...한층 야윈 듯한 얼굴 포착 (매일경제) https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZNkN2U2FiN2NfSnpFRTJRcjRDd2NGWFBjUVA4X0NPNlplVXBsUG5Bb3V6TENfc1dnUUtjc0ZzZzdnX1o3TTB6Q1dtQU9UcjhMSXRSbjVZNA?oc=5
+- '신의 구슬' 안보현, 몽골군 결전 결심…정진영 호송대 구출 요청 외면 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNRjUwVmVVZEdoRGpOSU16N04tM3lJelZweVJxdE5JSWJFYnJnTXNieUFzeDVkcWpjUkxYbm9zN2c5OU1YQWJlWGgxRXhFdmxsY1Y3bzhPYW8zNXFfQXlnSktRekJqZw?oc=5
+- 김숙, '변요한 닮은꼴' 대만 배우에 직진 플러팅…"싱글이잖아" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsVzJKVzVpQ2ZWWkNhSFhhSFR3cWpXa254R2phSzlUOVZPX05obXZJazUweFdQdE1lalcxRUtDN1lwTTE1NnF3blJaQ3E1RkoxeXFVaEFnRkVoUzRqbGxfQtIBeEFVX3lxTE9lbUFMTVREc29vWVdET0xHVHlMdmQ3SncxM0dwWTZGajlxWUhRVTdwWGJmNVQtTmh3SWFmSWxGNklaazN1RXRiamtGQXUzMkhmWXNFYWE4R3FoaExla0NUYnhMcjRWRUotR2diNGhBWmF1YkZQQV90Mw?oc=5
 - '10년 연애' 하정우·차정원 오늘 결혼...사회는 김남길·주지훈 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFB4TXAtZEZjdFk4dmpOdWF6OXFYSVpsMDJfVWtKd1IwYzVPTVZVMExiVUZJczc0RXVWUXBBUV84M0tLX19YRHVPR2w3TVJ3TlNnaF9fUHNzbXFzcVc1aTJMQzRwSUdQSEtZUzU3ZWRqcWlobDTSAXhBVV95cUxQMnk0QTJDeFVDZS1COTVxUnctbGdpVHNJQU8tWWlIMWJiU2FURXhSZ1RGazh5dElZT1p3d1hOQURkR3hFYWFENG50TTQxWGpNX1VfV2dYWEQxaGVfZG0taU9BRzV2aHB0RVZBQmpwWkpNeHNoMGprY3E?oc=5
+- [브라보 문화 이슈] ‘자식 농사 대박’ 무용 전공하는 연예인 자녀들 (이투데이) https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tVk53UFFucDVnU2ZxVVdTbVozYTJWc05OQ3R3U245VTllY09fWHFBXzk1S01CZlR3V1A0dGRVS0tvOWVCdVd2LTBfQWpJT2JlMjlWWkVIX0YwQQ?oc=5
+- 고아라, 아티스트 떠나 킹콩으로 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xeHVlOEE3T1liVUY1b2JpSmR5VmEzOWZVUGhRZ3FySzljRUNnMFJ4NVR3TV9TX2pSZFAycF9ob2VyVlI5cVlOVVJhUEZfazBzd213Mg?oc=5
 - '신의 구슬' 수현, 정진영 앞 안보현 향한 진심 고백…“백결을 연모하오” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrTkFaY2gyVU5XVHE4ZnNYMHdLQ0xkSzVYZS1kalhrY2NMazc2Ml9yMnVaX2tFM2R0QWZobWZjVHgxaUxBdUVHdTBuYThSMm81ZHBwOWNmWFlMaFNkX1BSbFpfc1RPUQ?oc=5
 - 김연경, 2세트 연속 실점에 호통…"마음대로 할거면 왜 들어가" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2S09GRURBS3lCbzRHYUloU2dMWWRUTnpOSTEyR3hBRnZOZjJSVjgzZjJkZnQxbEJleTlmektVZ3lrMjNhLWdxQW14Q2tZaXRyUzY3ejRtWENYVzZCNkFXaUVtbTJvUQ?oc=5
 - 하정우·차정원, 오늘 백년가약…“과분한 사랑, 평생 뜨겁게 돌려드리겠다” (경기일보) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzQnZyUHpmZjItZUY0ZVMtdEx5OWpqdEhOclMzQ3dPVllILVZfRXVFQnpVYVNUU3pqdHVBWi1INlBXbDNTcUFrcE5tUE00UjduQUN1SVRZQ2RfTUE?oc=5
+- 김우빈, 당당한 열애 인정 후 ‘발망 사건’ 회자…전말은? (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aNkFjeFFDUUJiOEZtTXlzNXM4cXo2V1NTSU1EajZTWlZRVHYzRGxfaEdrdHRNRHYxMV9BOFk5X1FncWpxc1QtcTZJRUUtbWpHQUVmWg?oc=5
+- 드라마 굿파트너 시청률 추이 (네이트) https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fT3ZyQ00tdmVQZDEyejBBRmNrX2had0RwU1FBUXlxdVBxSlRlMWIyXzZZWjVUY21XYTBubm9sVnItU0pDbnpBRkx2RlY?oc=5
 - 원스토어, 중국 줘위안과 숏드라마 189편 배급 계약…출시 당시 120여 편보다 많다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUaDFnTmh2STdBbmNtT0RFbXNmeWVMNWxSRHo3LXo2MU9ENElRc21NOFQxbk9sYlp6a2ZnNlhmNWQweWN1TXVidHRCYnNIbFRQekRhald3?oc=5
 - ‘나인 투 식스’ 김미경, 딸 집 찾아 쏟아낸 속마음…잔소리 뒤에 숨은 진심 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xbm5zTXZGd1Z5YzNqTXRINGFsMXF5Y1NQWWZmUmxuSlZEczVWZ3VXa2x1b1QzV3JXNjItV3FDNHRWODlfc3VycGR4RXctNnNyWmZXbldn?oc=5
 - '미우새' 선우용여 "국내 최초 혼전임신 연예인…22살 임신, 23살 결혼" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NcWR2dGZTUzBNbGFDZHhJZ1Y0V1JJT3lXTGY2ZndPZDlJdFRnNUUxVkRpZ3QtSklEUmE1T1d5SzFCZlNDdXNSVUh6QzQ2amQybzJ6LW5JT1dQRWd6ZEJzbQ?oc=5
@@ -39,17 +48,8 @@
 - 중국에서 가장 독특한 영화. (Vietnam.vn) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BWWZBQVJ4MjgyeTlWWUc0SU9iNnJNcnBMWnBLaVVncUdyRmg0STY3ZlF0V29vaGM4TVpTam1ra2VvbElCdzk0bERCZFBEeU5rTDdEQ3NCNXNOdlJVMEFsRWFublcwZ28?oc=5
 - [중국드라마]환생 복수에 육아 권모까지?고구마 1도 없는 (티스토리) https://news.google.com/rss/articles/CBMiR0FVX3lxTE14eEY0emFwdGtDTlhrTWZfMWRIM0xBbEtRLTVXRV91VVpCdy1NUDkyQTFuOU83ZjdBajhqRU5sRjczeEVDTjlj?oc=5
 - "열 번째 겨울" 하정우♥차정원 신라호텔 결혼식 놀라운 사실 10가지 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVZmhud0gtdXJGZllhWEtTWU1MNVhLSEI2bkxsZ2VOeHNZRnBUdC1ERmJtd1QxVkE1OGN6NzdaMHM1SmhNQWQ5YmVJVQ?oc=5
+- 선우용여, 연예계 최초 혼전임신 "22세에 임신, 23세에 결혼" (미우새) (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvNk5UZ29FTjNXWV9FaTNRdGlvTTlra2xEUzlnakxsUkw4eUpyTGpJZWhhZm5nMmJOcnpqRmRKVklEaXBKNmVXY2ZZN2dxaUN0RklhTA?oc=5
+- 승률 97.3%… 땀으로 쓴 ‘셔틀콕 드라마’ (세계일보) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OSl9FTzdYUU9kQlhPcnZ5VVVKVG1na0c5emEybmFzRHpzYzhpSmZsYXJwQmtfUTNWRnB4bVZzRWUwZzFJdHJITU9majlmbm9XOWFoTdIBVEFVX3lxTE1OSl9FTzdYUU9kQlhPcnZ5VVVKVG1na0c5emEybmFzRHpzYzhpSmZsYXJwQmtfUTNWRnB4bVZzRWUwZzFJdHJITU9majlmbm9XOWFoTQ?oc=5
 - 예천 출신 브레이킹 국가대표 권성희, 아시아선수권 동메달 쾌거 (예천연합뉴스) https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fTXF3X1pMSzZvb0dKTFE0ZDlNZ180dVNIdi1aUXc3dkV4OXAxcUN5TmFxQzQwUlJkTnBsTko4Ym9KY3dVM2VzVVB5bWNJOU9na0s2bHBQeVpkLVU1MXg0c0NIX1FvRmJr?oc=5
 - ‘청춘시대’ 박은빈 "큰맘 먹은 연기 변신…난생처음 단발까지" (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5veTd1RjU0and0aUVfa3AzajRQN1pFNFRxRmNwdmZUR3pQUnpXUFl1dUxhWlU0N2luUUpJcGkyZGxqVEJEUEJKbEk0Z0RsUjFlQVhqRQ?oc=5
 - 드라마 ‘대리수능’ 1회 줄거리 궁금증 폭발한 이유 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE5zSXFLT2pnZmU5MmRCNzRqMTFrTVdTdk5HdzE3Mm05dmdBOF9GTkI0UWVqUTZqQWtDdjhYS1A1LVBjQkZEU1Nzd3g4VFMtVEdYelZmQTdvYTJ4RnNiMnlLYWJ0YldmOW1mSF9uMTFn?oc=5
-- 김풍, 너무 높은 완성도가 패착?…최현석에 2대1 패배 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yMHh2ZjNNTm1TQ2JMZTBYbVlhVXhIVzZpRDdvdHRGZ0kyT2RvR3NNLXFwMVBGUWthZ0o5OFdjazZvVmFlX2hNajZRaVluWFpqejVLcGJUdW1MZ05LZEdDdWhQUGhLQQ?oc=5
-- 최현석, 원작보다 리얼한 ‘똥꾸라지’ 완성…셰프·관객 경악 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4Y2NhSXhFYm5kZm9UQkJ5TXMtbHdJWkdyM0U4M1AzM3UwWFZXZ0VCckNXSzFtc1N5QndRZTRLWWxrUVc2T3R5a3kxTzN5cE5mVzByTV9aYUt4alI4ZGEwU3ItRl8tZw?oc=5
-- 구미시, 사회공헌 파트너스데이 개최 (국제i저널) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zMUR6UnZGdGhoRml3RTAtbHZvSnBXSldwOHdma2pmZEtqazNIcGZjQmI5b1VxbnhOeURZcHBMWDl0VDBfSU5OemV0TFVsTHcza2dyLXRjLURydUlqcFFUYlhpZ2hFQTg?oc=5
-- ‘100일의 거짓말’ 김유정은 작품 전부터, 박진영은 상금까지…독립운동가 후손 위해 쾌척 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EU0RZbk8zWHdFUXZOYnJ5MzQ4UWtBeWpndFhRVl9yOEF0WXl2QzgxMkd0ZW9TczdEX0VMXzhlQlJZeVFxcWlUb3Q4VzQyaF9BM3k2RGxR?oc=5
-- 경상남도, 제65회 문화상 시상식 개최 (국제i저널) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SOGhwdFVsYlpveE9pc1c2b01MRHRMaVVYZG1Kb1lyb1EtNURNemFDTy1hU0lNbnluOXVrdmlXaGpGdzFBX1lTREVONUlFQW54cG9OWXdLeFVlTk1sbmJlZlVZSjFISlU?oc=5
-- 김수민, 고아성 저격 해명 "결혼 인생의 전부 아냐..내 생각 묵살하길"[스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1QX1lDSU1HdXhLcFdtWWphRk45R0tjTTFNMlRLSEZzWTRYNEZnRkZrOHlxS0FMelBNVzN6bjg1R19HXzR2eE5TNENQeXRuTS1NdnpPQ0RHazhvVHlneTRkNW9GN1R2UEpRVlFUUER0cFhyczg?oc=5
-- 김승현, 첫째 딸 내년 12월 결혼 발표…생모 초대 고민에 “왔으면 좋겠다” (광산김씨패밀리) (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uX09oNEJtbkxXYzB2OHZNODJEYTVhVUtxM2ZMSm8tckJPdEdqTGhnM3Voby1YUEFOS0dZSUFGZVItNWJNX2lYbEVOZHU3VlFRY3U0ZHJZem5FY1k?oc=5
-- "국내 최초 혼전임신 연예인"…선우용여 "22살에 임신, 23살에 결혼" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxNdHBXUWVJdXlvOXgwd1NYZV9vempieHdQdVFYZWJyZ3NvTDBCOHN0QXp1TFBaU0cyTFZqTXZNZHVhb2JhSjlBaHFvXzgwNzFETEV1REpmX1dxNmdZNzEwZ1BiS2FyS0QwdEQtZEpOeUtsWU0tREZhSk43NTZTbVlKWUVZb1Y?oc=5
-- 배우 하정우-차정원, 비공개 결혼…“과분한 사랑, 깊은 감사의 마음” (동아일보) https://news.google.com/rss/articles/CBMidkFVX3lxTE9QdWx5dXFadlBYbDNHakI1eVJYTEFhd2ptV3lJbEFwTVhOT0s5OEhWSHNtWUQzbGFfVUFaQk1SeFBxekkzVUxlTzBFTUNpNHhQLXdNWUVON183YjVLN0dSSkdZYmhqN2Z5aXdpdDVKeFNxMFpFd0HSAWZBVV95cUxPX1Ztb1F2U1BUamYtcHRMLWhDckFRU1JNRWZDSHhGS01IMlJrSEpxRUh6cXhLdkRYQ3p6SFhXd2RfRTI0bWdMOUp4Q2hSOFJnRlI0eVQzWVNBZ2VraFlldGFjUGZ4YWc?oc=5
-- '최수영과 14년 결별' 정경호, 입술 꾹..아픔딛고 하정우 결혼식 지킨 '의리' (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxOQlBoUzVVRklCV1FoWlNOV3k5ZVZHdDNGSFVIbkU0c2c3VGJvT2NzcnNoeTNDeFlKcldja1NWZm92ekx1SGV1SDRYbzliV3NvWXduWk1jOGdQRXhhNk9vVFd2TExiUG5vek1FM2NGUHVaeHlYV1lwZDQ0dVlCTFhRNE0zdk1teWRWbDdXeE5SMi1pQ03SAacBQVVfeXFMT2ttU2tNMGRFT0lNWGpJU3owYkozOEE5SU5aWU96eWdVaExCYm1TMUQ5SS1CX1R1ZWpGS0xGTXRCOEx4bFR5TlpnWERKaENXYzNBQ0dwRGltYW1SZzBuVzZEdDJwRXNMWm1LbkVXdE1sU0RMaWx4SzR6TkYxM3VkWUtabEFwc1RxOVhabTZ1Ym9UWngtcnBlZjQ1Ynh3SlBQNmgtVm5vX3c?oc=5
-- [포토] 김성령, 늙지 않는 배우의 하정우 결혼식 나들이 (조선일보) https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUlaa1A5b1R5TW9rbS1DczJ4TG56elRlRXJmVVNwLXVwRnJRMC0wZ1U1cTJBV202SVAzSXQzaU00YjcxcUlubEZkYTBqX0N0REJIVGc0OUVXd08xZHRyTS15OVkwSmVmRnVuTElSNDFvdUJmOWRPbWJHYlYxeG5IWllYM1MyVWxrN2Z5U043X2Y4MjZQRUhF?oc=5

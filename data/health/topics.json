@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:10:47.572916+09:00",
+ "updated": "2026-12-14T01:10:51.539670+09:00",
  "topics": [
   {
    "name": "독감",
@@ -870,6 +870,28 @@
    ]
   },
   {
+   "name": "지방간",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "지방간 환자, 사망 위험…적혈구 크기 편차 차이 크면 45%↑",
+     "link": "https://sports.khan.co.kr/article/202612140106003?pt=nv",
+     "t": "2026-12-14T01:07:00+09:00",
+     "by": "sports.khan.co.kr"
+    },
+    {
+     "title": "지방간 환자, 혈액검사서 '이 수치' 높으면 사망 위험 45% 높다",
+     "link": "https://www.hankookilbo.com/news/article/A2026121110020003832?did=NA",
+     "t": "2026-12-11T11:31:00+09:00",
+     "by": "hankookilbo.com"
+    }
+   ]
+  },
+  {
    "name": "폐암",
    "kind": "질환·증상",
    "count": 2,
@@ -922,22 +944,6 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71254",
      "t": "2026-12-13T09:00:00+09:00",
      "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "고지혈증",
-   "kind": "질환·증상",
-   "count": 1,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "[고지혈증의 경고 4] 콜레스테롤 높으면 심장이 위험하다",
-     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215292",
-     "t": "2026-12-11T15:16:00+09:00",
-     "by": "100ssd.co.kr"
     }
    ]
   }

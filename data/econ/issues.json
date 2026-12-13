@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:10:47.572916+09:00",
+ "updated": "2026-12-14T01:10:51.539670+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
@@ -58,7 +58,7 @@
   },
   {
    "name": "부동산 호재",
-   "count": 19,
+   "count": 18,
    "pinned": true,
    "items": [
     {
@@ -150,7 +150,7 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 22,
+   "count": 20,
    "pinned": true,
    "items": [
     {
@@ -205,8 +205,14 @@
   },
   {
    "name": "투자",
-   "count": 15,
+   "count": 16,
    "items": [
+    {
+     "title": "경기 불투명… 기업 66% “내년 투자 계획 못 세워”",
+     "link": "https://www.chosun.com/economy/industry-company/2026/12/14/QFB6ZQ6IC5EN3EATZPMZT4TN3Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-14T00:34:00+09:00",
+     "by": "chosun.com"
+    },
     {
      "title": "\"내수 활성화가 민생\"…청와대, 내년 골목상권·지방공항 집중 투자 나...",
      "link": "https://www.kado.net/news/articleView.html?idxno=2091111",
@@ -230,12 +236,6 @@
      "link": "http://www.newstown.co.kr/news/articleView.html?idxno=725408",
      "t": "2026-12-13T23:40:00+09:00",
      "by": "newstown.co.kr"
-    },
-    {
-     "title": "PACT, Anagram·Maven 11 포함 4곳서 전략 투자…시리즈A 참여사와 달라",
-     "link": "https://www.wikitree.co.kr/articles/1182898",
-     "t": "2026-12-13T23:14:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -313,7 +313,7 @@
   },
   {
    "name": "금리",
-   "count": 11,
+   "count": 10,
    "items": [
     {
      "title": "금리 뛰는데 은행주 20% 하락…월가에 뜬 ‘심상찮은 시장 신호’",
@@ -348,6 +348,42 @@
    ]
   },
   {
+   "name": "비트코인",
+   "count": 7,
+   "items": [
+    {
+     "title": "루미스 의원 \"미국, 비트코인 100만 개 확보해 달러 기축통화 지위 뒷받...",
+     "link": "https://www.tokenpost.kr/news/cryptocurrency/454321",
+     "t": "2026-12-14T00:32:00+09:00",
+     "by": "tokenpost.kr"
+    },
+    {
+     "title": "비트코인, 양자 공포 덜었지만 반등분 반납…시선은 AI 투자로",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722267",
+     "t": "2026-12-14T00:06:00+09:00",
+     "by": "digitaltoday.co.kr"
+    },
+    {
+     "title": "비트코인 ETF, 6주 만에 5억 7,090만 달러 순유입…FBTC 혼자 6억 달러 담...",
+     "link": "https://www.wikitree.co.kr/articles/1182885",
+     "t": "2026-12-13T21:20:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "비트코인(BTC) 1만7000개 쓸어 담은 소액 투자자들…美 금리 인상에도 역...",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635888",
+     "t": "2026-12-13T21:14:00+09:00",
+     "by": "cbci.co.kr"
+    },
+    {
+     "title": "비트코인 폭락은 저가매수 기회?⋯스트래티지 등 사들인 서학개미",
+     "link": "http://www.inews24.com/view/2036816",
+     "t": "2026-12-13T20:38:00+09:00",
+     "by": "inews24.com"
+    }
+   ]
+  },
+  {
    "name": "조기 집행",
    "count": 4,
    "items": [
@@ -374,36 +410,6 @@
      "link": "https://www.mk.co.kr/article/12233063",
      "t": "2026-12-13T17:36:00+09:00",
      "by": "mk.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "재산 세수",
-   "count": 4,
-   "items": [
-    {
-     "title": "[사설] 재산 세수 비중 OECD 1위인데 보유세 더 늘린 정부",
-     "link": "https://www.sedaily.com/article/20126122?ref=naver",
-     "t": "2026-12-14T00:03:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "한국, 재산 세수 비중 3년 연속 OECD 1위…‘세금 편식’ 여전",
-     "link": "https://www.khan.co.kr/article/202612132101005",
-     "t": "2026-12-13T21:01:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "[사설] 재산 관련 세수 1위, 이동 제약한다는 OECD 지적",
-     "link": "https://www.fnnews.com/news/202612131919178029",
-     "t": "2026-12-13T19:21:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "韓 재산 세수 비중, 3년째 OECD 1위",
-     "link": "https://www.hankyung.com/article/2026121367891",
-     "t": "2026-12-13T18:20:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   }

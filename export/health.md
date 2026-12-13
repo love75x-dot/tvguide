@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-14 00:10 (한국 시간)
+갱신: 2026-12-14 01:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 65건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈당** (질환·증상, 기사 22건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
@@ -18,6 +18,8 @@
 - **갱년기** (질환·증상, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- 지방간 환자, 사망 위험…적혈구 크기 편차 차이 크면 45%↑ (sports.khan.co.kr) https://sports.khan.co.kr/article/202612140106003?pt=nv
+- 겨울철 강아지 산책 온도…몇 도부터 위험할까? (ajunews.com) https://www.ajunews.com/view/20261213144511255
 - 고용노동부 강원지청, 노·사 공동 산재 예방 촉구 (kado.net) https://www.kado.net/news/articleView.html?idxno=2091133
 - 삼성창원병원, “심뇌혈관 질환 최신 치료·협력 어떻게?” (kormedi.com) https://kormedi.com/?p=2924110
 - [ASH 2026] 조스파타, 급성골수성백혈병 1차 치료에서도 성과 (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=259896
@@ -46,5 +48,3 @@
 - 롤러코스터 혈압 잡는 겨울철 생활 수칙 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612131913003?pt=nv
 - 생명존중희망재단-나만의닥터, 자살 예방 및 생명존중 문화 확산위해 맞... (lifein.news) https://www.lifein.news/news/articleView.html?idxno=20611
 - 독감 입원환자 7년 만에 최다…65세 이상이 10명 중 7명 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510978967
-- 전국 독감 입원·사망 급증…전북도 고령층 건강관리 '초비상' (domin.co.kr) https://www.domin.co.kr/news/articleView.html?idxno=1578643
-- 서경대 환경생태융합 연구 소 "현상 말고 바닷속 작동 원리 본다" (hdhy.co.kr) https://www.hdhy.co.kr/news/articleView.html?idxno=35867

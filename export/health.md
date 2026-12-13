@@ -1,8 +1,8 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-13 17:08 (한국 시간)
+갱신: 2026-12-13 18:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 62건) · 많이 다룬 방향: 부작용, 에 좋은, 효능
-- **혈당** (질환·증상, 기사 26건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
+- **독감** (질환·증상, 기사 62건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
 - **치매** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **단백질** (영양제, 기사 14건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
@@ -11,13 +11,24 @@
 - **커피** (식품·제철, 기사 7건) · 많이 다룬 방향: 효능, 에 좋은, 부작용
 - **콜레스테롤** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능, 부작용
 - **고혈압** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
-- **당뇨** (질환·증상, 기사 6건)
 - **걷기** (운동·생활, 기사 5건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
+- **당뇨** (질환·증상, 기사 5건)
+- **수면** (운동·생활, 기사 4건) · 많이 다룬 방향: 효능, 부작용
 - **염증** (질환·증상, 기사 4건)
 - **우유** (식품·제철, 기사 4건) · 많이 다룬 방향: 먹는 법, 효능
-- **탈모** (질환·증상, 기사 4건)
 
 ## 최근 24시간 건강 소식
+- 비만약 쓰는 폐경 여성…체중감소 효과 있을까? (newsis.com) https://www.newsis.com/view/NISX20261211_0003905789
+- [진료실에서] 수면은 왜 중요할까요? (idaegu.com) https://www.idaegu.com/news/articleView.html?idxno=667691
+- 포항서 대체식품 글로벌 포럼…미래식품산업 발전 방향 모색 (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=564287
+- [사설] 울산 독감 비상, 예방 접종률 높일 실질적 방안 찾아야 (iusm.co.kr) https://www.iusm.co.kr/news/articleView.html?idxno=1071630
+- 함양군, 백일해 예방 수칙 준수 당부 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=500698
+- 김해시 겨울철 감염병 예방접종·위생수칙 당부 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=500743
+- 매일 먹는 '향신료 4가지'가 건강한 노화에 도움… 뭐길래? (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1198461
+- [ 건강 꿀팁] 가슴 통증에 식은땀 나면 '119'부터 누르세요, 운전은 위험합... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182859
+- 다운증후군 아동 수면무호흡증, 조기 검사 정상이어도 안심 못 하는 이... (womaneconomy.co.kr) https://www.womaneconomy.co.kr/news/articleView.html?idxno=262145
+- 페니트리움바이오, '가짜내성' 항암 전문기업 출범 (monthly.chosun.com) https://monthly.chosun.com/news/articleView.html?idxno=72250
+- 화순군, 위험·유해요인 개선 농작업 안전컨설팅 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261214010004057
 - “춥다고 이불 속에만?”⋯식후 10분 ‘이것’ 하면 혈당 덜 오른다 (kormedi.com) https://kormedi.com/?p=2922838
 - “망했습니다” 눈물의 폐업 동네약국…비타민 찾던 김여사도 발 길 끊... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10967491?ref=naver
 - '탄핵반대' 여론전 총력...서명 운동 은 '확대', 총사퇴엔 '신중' (mt.co.kr) https://www.mt.co.kr/politics/2026/12/13/2026121316214476397
@@ -37,14 +48,3 @@
 - 위고비, 폐경기 '나잇살'에도 효과있다…평균 20% 감량 (news1.kr) https://www.news1.kr/bio/pharmaceutical-bio/6385115
 - 대전 서구, ㈜ 건강 을 향한 지도서 장학기금 1천500만원 기탁받아 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1117123
 - 강원보건환경연구원, 2026년 보건·환경 연구성과 발표 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=329751
-- 포항시, 제4회 대체식품산업 글로벌 포럼 개최…160여 명 참석 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780494
-- 울산 독감 의심환자 한 주 새 40% 급증…예방접종률은 저조 (iusm.co.kr) https://www.iusm.co.kr/news/articleView.html?idxno=1071597
-- 존슨앤드존슨 삼중항체 병용, 다발골수종 초기 임상서 21명 전원 치료 반... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631292
-- 장수에 건강한 식단보다 규칙적인 운동이 더 중요할 가능성 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631291
-- 옥천군보건소, 생활터 298곳 찾아 건강 관리 …통합건강증진사업 4년 연속... (inews365.com) https://www.inews365.com/news/article.html?no=947656
-- "약사가 댁으로 찾아갑니다"…의왕시, 약 봉투 속 '숨은 위험' 솎아낸다 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261213010005029
-- 구미시, 밤 11시까지 시민 건강 지키고...지역 나눔의 온기도 잇는다 (pressian.com) https://www.pressian.com/pages/articles/2026121312002666344?utm_source=naver&utm_medium=search
-- 에프코리타맙·레날리도마이드, 재발·불응성 림프종서 진행·사망 위험... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631290
-- 용인시, 취약계층 건강관리 강화…경기도 보건사업 평가 잇단 수상 (fieldnews.kr) http://www.fieldnews.kr/news/articleView.html?idxno=33857
-- “같이 먹었다가 부작용 위험”…함께 먹지 말아야 할 음식+약 조합 4가... (kormedi.com) https://kormedi.com/?p=2923478
-- 충남 청양군, "청춘은 지금부터!" 어르신들의 건강한 변화를 이끈 노쇠... (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1117068

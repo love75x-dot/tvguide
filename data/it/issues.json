@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-13T09:10:44.845994+09:00",
+ "updated": "2026-12-13T10:08:34.886854+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 36,
+   "count": 33,
    "items": [
+    {
+     "title": "NHN페이코 해킹 여파 확산…카페24, 간편결제 신규 신청 중단",
+     "link": "https://www.newspim.com/news/view/20261213000012",
+     "t": "2026-12-13T10:08:00+09:00",
+     "by": "newspim.com"
+    },
     {
      "title": "대기업 줄줄이 뚫렸다…AI가 바꾸는 해킹 의 경제학",
      "link": "https://www.betanews.net/article/view/beta202612130001",
@@ -28,18 +34,12 @@
      "link": "https://www.joongang.co.kr/article/25487011",
      "t": "2026-12-13T08:08:00+09:00",
      "by": "joongang.co.kr"
-    },
-    {
-     "title": "AI 해킹 위협에 ' 보안 투자' 확대...IT·방산株 '주목'",
-     "link": "https://theviewers.co.kr/View.aspx?No=4354537",
-     "t": "2026-12-13T08:02:00+09:00",
-     "by": "theviewers.co.kr"
     }
    ]
   },
   {
    "name": "유출",
-   "count": 31,
+   "count": 27,
    "items": [
     {
      "title": "주민번호 유출 한 산은…시중은행과 다른 피해구제 대응",
@@ -74,9 +74,51 @@
    ]
   },
   {
-   "name": "보안",
-   "count": 28,
+   "name": "삼성전자",
+   "count": 21,
    "items": [
+    {
+     "title": "삼성전자, 16일 글로벌 전략협의회…‘에이전틱 AI’로 DX 실적 반등 노...",
+     "link": "https://www.ekn.kr/web/view.php?key=20261213027062468",
+     "t": "2026-12-13T10:14:00+09:00",
+     "by": "ekn.kr"
+    },
+    {
+     "title": "삼성전자 DX, 내년 ‘AI 신제품’으로 실적 반등 꾀한다",
+     "link": "https://www.sedaily.com/article/20125963?ref=naver",
+     "t": "2026-12-13T10:04:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "삼성전자, 반도체 쏠린 이익 구조 바꾼다..16일부터 글로벌 전략협의회",
+     "link": "https://kpenews.com/View.aspx?No=4355763",
+     "t": "2026-12-13T10:02:00+09:00",
+     "by": "kpenews.com"
+    },
+    {
+     "title": "삼성전자, 16일부터 글로벌 전략회의…내년 실적 반등·신사업 육성 모...",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96872",
+     "t": "2026-12-13T10:02:00+09:00",
+     "by": "mediafine.co.kr"
+    },
+    {
+     "title": "삼성전자, 702L '비스포크 AI 키친핏 냉장고' 공개…수납 공간 확대",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=220162",
+     "t": "2026-12-13T10:02:00+09:00",
+     "by": "srtimes.kr"
+    }
+   ]
+  },
+  {
+   "name": "보안",
+   "count": 25,
+   "items": [
+    {
+     "title": "[ AI 위클리] ' AI 비서' 경쟁 가속화… AI 접목 산업·보안으로 확산",
+     "link": "https://www.yna.co.kr/view/AKR20261211080900017?input=1195m",
+     "t": "2026-12-13T09:30:00+09:00",
+     "by": "yna.co.kr"
+    },
     {
      "title": "[이번주 관심주] 엔키화이트햇, 상장 첫날 240% 폭등...AI 보안 수요 확...",
      "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148244",
@@ -100,12 +142,42 @@
      "link": "https://www.news1.kr/industry/general-industry/6384871",
      "t": "2026-12-13T07:30:00+09:00",
      "by": "news1.kr"
+    }
+   ]
+  },
+  {
+   "name": "반도체",
+   "count": 24,
+   "items": [
+    {
+     "title": "[Biz 포커스] SK하이닉스, GSA 아시아·태평양 우수 반도체 기업상 2년 연...",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103114",
+     "t": "2026-12-13T10:12:00+09:00",
+     "by": "newsian.co.kr"
     },
     {
-     "title": "\"신약엔 수천억, 보안 인력은 한 자릿수\"… K제약바이오 해킹 경고등",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003129",
-     "t": "2026-12-13T07:00:00+09:00",
-     "by": "it.chosun.com"
+     "title": "삼성전자, 반도체 쏠린 이익 구조 바꾼다..16일부터 글로벌 전략협의회",
+     "link": "https://kpenews.com/View.aspx?No=4355763",
+     "t": "2026-12-13T10:02:00+09:00",
+     "by": "kpenews.com"
+    },
+    {
+     "title": "SK하이닉스, GSA 아태 우수 반도체 기업상 2년 연속 수상",
+     "link": "https://www.viva100.com/article/20261213500136",
+     "t": "2026-12-13T09:50:00+09:00",
+     "by": "viva100.com"
+    },
+    {
+     "title": "SK하이닉스, GSA 아태 우수 반도체 기업상 2년 연속 수상…HBM4 공급 확대",
+     "link": "https://www.socialvalue.kr/news/view/1065573894060762",
+     "t": "2026-12-13T09:48:00+09:00",
+     "by": "socialvalue.kr"
+    },
+    {
+     "title": "SK하이닉스, GSA 아태 반도체 기업상 2년 연속 수상…AI 메모리 경쟁력 ...",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317587",
+     "t": "2026-12-13T09:46:00+09:00",
+     "by": "straightnews.co.kr"
     }
    ]
   },
@@ -113,6 +185,18 @@
    "name": "모두",
    "count": 22,
    "items": [
+    {
+     "title": "5000만 국민이 키운다…'모두의 AI ' 성공 방정식",
+     "link": "https://zdnet.co.kr/view/?no=20261210115007",
+     "t": "2026-12-13T10:06:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "세계 AI 석학도 지지한 '모두의 AI '…성공 열쇠는",
+     "link": "https://zdnet.co.kr/view/?no=20261210092031",
+     "t": "2026-12-13T10:04:00+09:00",
+     "by": "zdnet.co.kr"
+    },
     {
      "title": "내주 출시 하는 ‘모두의 AI ’…에이전트 범람 속 무사 안착할까",
      "link": "https://www.ekn.kr/web/view.php?key=20261212026292361",
@@ -130,90 +214,6 @@
      "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322046",
      "t": "2026-12-12T22:40:00+09:00",
      "by": "wolyo.co.kr"
-    },
-    {
-     "title": "티오리 ‘진트’ 팀, 글로벌 클라우드 보안 대회 3위…출전 종목 모두 ...",
-     "link": "https://www.venturesquare.net/1136740/",
-     "t": "2026-12-12T21:32:00+09:00",
-     "by": "venturesquare.net"
-    },
-    {
-     "title": "이 대통령, '모두의 AI ’ 출시 ..\"우리 모두의 아이, 함께 키워가자”",
-     "link": "https://www.ikbc.co.kr/article/view/kbc202612120048",
-     "t": "2026-12-12T21:18:00+09:00",
-     "by": "ikbc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "장녀 이원주",
-   "count": 10,
-   "items": [
-    {
-     "title": "이재용 삼성전자 회장 장녀 이원주, 구글서 사회 첫발",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306503",
-     "t": "2026-12-12T16:04:00+09:00",
-     "by": "financialpost.co.kr"
-    },
-    {
-     "title": "이재용 장녀 이원주, 삼성 아닌 구글 입사…오빠 이지호는 UAE 파병 자원",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026121215323571188",
-     "t": "2026-12-12T15:34:00+09:00",
-     "by": "busan.com"
-    },
-    {
-     "title": "이재용 장녀 이원주, 삼성 아닌 구글 입사…데이터 과학자로 첫발",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612121445297476de3f0aa1be_7",
-     "t": "2026-12-12T14:48:00+09:00",
-     "by": "thepowernews.co.kr"
-    },
-    {
-     "title": "이재용 회장 장녀 이원주, 구글 입사…실리콘밸리서 근무",
-     "link": "https://www.sisajournal.com/news/articleView.html?idxno=397353",
-     "t": "2026-12-12T12:28:00+09:00",
-     "by": "sisajournal.com"
-    },
-    {
-     "title": "이재용 장녀 이원주, 美 구글 본사 입사 … 글로벌 빅테크서 경력 쌓는...",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/12/2026121250038.html",
-     "t": "2026-12-12T11:46:00+09:00",
-     "by": "biz.newdaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "반도체",
-   "count": 18,
-   "items": [
-    {
-     "title": "SK하이닉스, GSA 반도체 기업상 2년 연속 수상…AI 메모리 경쟁력 인정",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=220157",
-     "t": "2026-12-13T09:02:00+09:00",
-     "by": "srtimes.kr"
-    },
-    {
-     "title": "SK하이닉스, GSA '우수 아시아 태평양 반도체 기업상' 2년 연속 수상",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448572",
-     "t": "2026-12-13T09:00:00+09:00",
-     "by": "econonews.co.kr"
-    },
-    {
-     "title": "SK하이닉스, 美 세계 반도체 연맹(GSA) 어워즈 2년 연속 수상",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=143871",
-     "t": "2026-12-13T08:50:00+09:00",
-     "by": "popcornnews.net"
-    },
-    {
-     "title": "기관별 엇갈린 정시 합격선… 반도체 학과는 최대 7점 차",
-     "link": "https://www.newsis.com/view/NISX20261211_0003905824",
-     "t": "2026-12-13T08:01:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "\"문의도 끊겨\" 91주만에 하락 전환 분당... 반도체 머니·전세 상승 변수",
-     "link": "https://www.newspim.com/news/view/20261211000790",
-     "t": "2026-12-13T06:30:00+09:00",
-     "by": "newspim.com"
     }
    ]
   }

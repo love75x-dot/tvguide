@@ -1,15 +1,27 @@
 {
- "updated": "2026-12-13T09:10:44.845994+09:00",
+ "updated": "2026-12-13T10:08:34.886854+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 166,
+   "count": 168,
    "angles": [
     "방법",
     "추천"
    ],
    "items": [
+    {
+     "title": "2013년부터 14년째 김장 나눔…삼성重, 올해도 6500포기 전달",
+     "link": "https://www.nocutnews.co.kr/news/6620836?utm_source=naver&utm_medium=article&utm_campaign=20261213100747",
+     "t": "2026-12-13T10:08:00+09:00",
+     "by": "nocutnews.co.kr"
+    },
+    {
+     "title": "KAI, 사천시·우주항공청과 김장 나눔…김치 10톤 전달",
+     "link": "https://www.ddaily.co.kr/page/view/2026121310030597454",
+     "t": "2026-12-13T10:04:00+09:00",
+     "by": "ddaily.co.kr"
+    },
     {
      "title": "KT&G, 연말 취약계층 겨울나기 지원…연탄 5만장· 김장 김치 4만㎏ 나눔",
      "link": "https://www.thepublic.kr/news/articleView.html?idxno=331174",
@@ -25,18 +37,6 @@
     {
      "title": "한·미 온정으로 버무리는 김장",
      "link": "https://www.news1.kr/photos/8260403",
-     "t": "2026-12-13T09:00:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "' 김장 김치' 맛 좀 보세요",
-     "link": "https://www.news1.kr/photos/8260413",
-     "t": "2026-12-13T09:00:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "미19지원사령부 '사랑의 김장 '",
-     "link": "https://www.news1.kr/photos/8260401",
      "t": "2026-12-13T09:00:00+09:00",
      "by": "news1.kr"
     }
@@ -126,7 +126,7 @@
   {
    "name": "곰팡이",
    "kind": "청소·세탁",
-   "count": 8,
+   "count": 7,
    "angles": [],
    "items": [
     {
@@ -396,32 +396,6 @@
    ]
   },
   {
-   "name": "인테리어",
-   "kind": "인테리어·가구",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "인테리어 쇼룸 전략 ① 삼익산업의 슈코·파키",
-     "link": "https://www.imwood.co.kr/news/articleView.html?idxno=42569",
-     "t": "2026-12-10T15:00:00+09:00",
-     "by": "imwood.co.kr"
-    },
-    {
-     "title": "시디즈, 모래빛 베이지 더한 'T80 듄그레이' 출시... 의자도 인테리어 취...",
-     "link": "https://www.insight.co.kr/news/585553",
-     "t": "2026-12-10T12:42:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "팬톤 ‘아쿠아 스플래시’, 2027년 패션부터 인테리어 까지 디자인 트렌...",
-     "link": "https://www.segye.com/newsView/20261210504315?OutUrl=naver",
-     "t": "2026-12-10T09:20:00+09:00",
-     "by": "segye.com"
-    }
-   ]
-  },
-  {
    "name": "조명",
    "kind": "인테리어·가구",
    "count": 3,
@@ -512,6 +486,26 @@
      "link": "https://www.newsis.com/view/NISX20261210_0003904509",
      "t": "2026-12-11T06:17:00+09:00",
      "by": "newsis.com"
+    }
+   ]
+  },
+  {
+   "name": "인테리어",
+   "kind": "인테리어·가구",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "인테리어 쇼룸 전략 ① 삼익산업의 슈코·파키",
+     "link": "https://www.imwood.co.kr/news/articleView.html?idxno=42569",
+     "t": "2026-12-10T15:00:00+09:00",
+     "by": "imwood.co.kr"
+    },
+    {
+     "title": "시디즈, 모래빛 베이지 더한 'T80 듄그레이' 출시... 의자도 인테리어 취...",
+     "link": "https://www.insight.co.kr/news/585553",
+     "t": "2026-12-10T12:42:00+09:00",
+     "by": "insight.co.kr"
     }
    ]
   },

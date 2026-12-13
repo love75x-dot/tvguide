@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-13T09:10:44.845994+09:00",
+ "updated": "2026-12-13T10:08:34.886854+09:00",
  "car": [
   {
    "name": "중국산 부품",
-   "count": 28,
+   "count": 27,
    "items": [
     {
      "title": "美, 한국 자동차 겨냥 \"중국산 부품 세탁\"…25% 관세 카드 꺼냈다",
@@ -39,8 +39,14 @@
   },
   {
    "name": "현대차그룹",
-   "count": 44,
+   "count": 40,
    "items": [
+    {
+     "title": "현대차그룹, 8조5000억원 규모 상생협력 추진…협력사 미래차·AX 전환 돕...",
+     "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411113",
+     "t": "2026-12-13T09:48:00+09:00",
+     "by": "epnc.co.kr"
+    },
     {
      "title": "현대차그룹, 車 산업 생태계에 8조 5천억원 규모 상생 지원…협력사와 ...",
      "link": "https://www.thepublic.kr/news/articleView.html?idxno=331180",
@@ -64,18 +70,48 @@
      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003226",
      "t": "2026-12-12T01:24:00+09:00",
      "by": "it.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "관세",
+   "count": 25,
+   "items": [
+    {
+     "title": "미국, 수입 배터리 대상 안보조사 착수⋯ 관세 ㆍ수량 제한 검토",
+     "link": "https://www.etoday.co.kr/news/view/2660114",
+     "t": "2026-12-13T09:48:00+09:00",
+     "by": "etoday.co.kr"
     },
     {
-     "title": "현대차그룹, 협력사 미래차·로봇 전환에 8.5조원 규모 상생협력…중기...",
-     "link": "https://www.venturesquare.net/1136629/",
-     "t": "2026-12-11T22:16:00+09:00",
-     "by": "venturesquare.net"
+     "title": "美 관세 로 문닫을 車공장에 수천억 지원…스텔란티스에 연 1500억원[아하...",
+     "link": "https://www.munhwa.com/article/11638253?ref=naver",
+     "t": "2026-12-13T09:32:00+09:00",
+     "by": "munhwa.com"
+    },
+    {
+     "title": "\"트럼프 관세 에 공장 못 잃는다\"…캐나다, 스텔란티스에 1천400억 지원",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69428",
+     "t": "2026-12-13T09:10:00+09:00",
+     "by": "newsroad.co.kr"
+    },
+    {
+     "title": "美, 한국 자동차 겨냥 \"중국산 부품 세탁\"…25% 관세 카드 꺼냈다",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=331201",
+     "t": "2026-12-13T09:08:00+09:00",
+     "by": "thepublic.kr"
+    },
+    {
+     "title": "트럼프 행정부, 37조 원 수입 배터리 조사 착수… 한·중·일 관세 위기",
+     "link": "https://www.g-enews.com/view.php?ud=202612121848117732bd56fbc3c_1",
+     "t": "2026-12-13T03:50:00+09:00",
+     "by": "g-enews.com"
     }
    ]
   },
   {
    "name": "로봇",
-   "count": 25,
+   "count": 24,
    "items": [
     {
      "title": "\"직진하세요\"…주차장에 등장한 휴머노이드 로봇",
@@ -111,8 +147,20 @@
   },
   {
    "name": "전기차",
-   "count": 24,
+   "count": 23,
    "items": [
+    {
+     "title": "다카이치, G20서 EU에 '日 전기차 혜택 유지' 요청 방침",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612130015",
+     "t": "2026-12-13T10:10:00+09:00",
+     "by": "sentv.co.kr"
+    },
+    {
+     "title": "다카이치, G20서 EU·伊 정상에 '日 전기차 우대' 호소 방침",
+     "link": "https://www.yna.co.kr/view/AKR20261213015900073?input=1195m",
+     "t": "2026-12-13T09:58:00+09:00",
+     "by": "yna.co.kr"
+    },
     {
      "title": "중국 순수 전기차 , 점유율 41%로 휘발유·하이브리드차 사상 첫 추월",
      "link": "https://www.g-enews.com/view.php?ud=2026121307493820682bd56fbc3c_1",
@@ -130,60 +178,12 @@
      "link": "https://www.g-enews.com/view.php?ud=2026121216382519280c8c1c064d_1",
      "t": "2026-12-13T05:36:00+09:00",
      "by": "g-enews.com"
-    },
-    {
-     "title": "토요타, 유럽연합 전기차 보조금 빠지면 배출가스 벌금 1593억 원 위기",
-     "link": "https://www.g-enews.com/view.php?ud=2026121218273871922bd56fbc3c_1",
-     "t": "2026-12-13T03:40:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "中 전기차 보급에 하루 원유 87만배럴 대체 효과",
-     "link": "https://www.g-enews.com/view.php?ud=2026121300022168109a1f309431_1",
-     "t": "2026-12-13T02:02:00+09:00",
-     "by": "g-enews.com"
-    }
-   ]
-  },
-  {
-   "name": "관세",
-   "count": 24,
-   "items": [
-    {
-     "title": "\"트럼프 관세 에 공장 못 잃는다\"…캐나다, 스텔란티스에 1천400억 지원",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69428",
-     "t": "2026-12-13T09:10:00+09:00",
-     "by": "newsroad.co.kr"
-    },
-    {
-     "title": "美, 한국 자동차 겨냥 \"중국산 부품 세탁\"…25% 관세 카드 꺼냈다",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=331201",
-     "t": "2026-12-13T09:08:00+09:00",
-     "by": "thepublic.kr"
-    },
-    {
-     "title": "트럼프 행정부, 37조 원 수입 배터리 조사 착수… 한·중·일 관세 위기",
-     "link": "https://www.g-enews.com/view.php?ud=202612121848117732bd56fbc3c_1",
-     "t": "2026-12-13T03:50:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "기아·삼성전자·LG전자·포스코, 멕시코 생산기지 새 관세 변수",
-     "link": "http://sateconomy.co.kr/news/view/1065614536546277",
-     "t": "2026-12-12T21:06:00+09:00",
-     "by": "sateconomy.co.kr"
-    },
-    {
-     "title": "미국 과잉생산 관세 예고···대구 '절반 대상', 경북 '전기·기계' 비상",
-     "link": "https://dgmbc.com/NewsArticle/877426",
-     "t": "2026-12-12T20:33:00+09:00",
-     "by": "dgmbc.com"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 15,
+   "count": 14,
    "items": [
     {
      "title": "[초점] 현대 차 정의선, 6년 시행착오 딛고 자율주행 반격한다",

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-13T09:10:44.845994+09:00",
+ "updated": "2026-12-13T10:08:34.886854+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 60,
+   "count": 59,
    "angles": [
     "부작용",
     "에 좋은",
@@ -96,6 +96,12 @@
    ],
    "items": [
     {
+     "title": "아침 커피에 이것 넣으면 단백질 보충… 영양 사가 추천한 7가지",
+     "link": "https://www.segye.com/newsView/20261213502659?OutUrl=naver",
+     "t": "2026-12-13T09:21:00+09:00",
+     "by": "segye.com"
+    },
+    {
      "title": "남양유업 테이크핏, 액상 단백질 시장 3년 연속 1위…1+1 행사 진행",
      "link": "https://www.thepublic.kr/news/articleView.html?idxno=331120",
      "t": "2026-12-13T09:04:00+09:00",
@@ -118,12 +124,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631197",
      "t": "2026-12-12T15:20:00+09:00",
      "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "“혈당, 체중 관리 위해 단백질 필요”... 많이 먹으면 오히려 당뇨병 ...",
-     "link": "https://kormedi.com/?p=2923725",
-     "t": "2026-12-12T14:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -173,11 +173,10 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 12,
+   "count": 11,
    "angles": [
     "에 좋은",
-    "먹는 법",
-    "부작용"
+    "먹는 법"
    ],
    "items": [
     {
@@ -247,49 +246,6 @@
      "link": "https://www.joongang.co.kr/article/25486882",
      "t": "2026-12-12T00:40:00+09:00",
      "by": "joongang.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "커피",
-   "kind": "식품·제철",
-   "count": 8,
-   "angles": [
-    "효능",
-    "에 좋은",
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "“오후 3시 이후엔 커피 마시지 마라”…의사가 조언한 심장 건강 지키...",
-     "link": "https://kormedi.com/?p=2922255",
-     "t": "2026-12-12T13:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "눈 뜨자마자 커피 마셔도 될까? 위 건강에 좋은 아침 습관 3가지",
-     "link": "https://kormedi.com/?p=2921902",
-     "t": "2026-12-11T22:05:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "20kg 뺀 소유 “운동 중 커피 말고 물”…운동 전 카페인, 정말 효과 있...",
-     "link": "https://www.donga.com/news/Health/article/all/20261210/135177443/2",
-     "t": "2026-12-11T07:30:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "20kg 뺀 소유 “운동전 커피 한잔”…카페인, 정말 효과 있을까 [바디플...",
-     "link": "https://www.donga.com/news/Health/article/all/20261210/135177443/2",
-     "t": "2026-12-11T07:30:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "튀기고 볶고…감자튀김·커피 속 ‘이 성분’ 고혈압 위험 높인다",
-     "link": "https://www.nongmin.com/article/20261209500137",
-     "t": "2026-12-10T19:10:00+09:00",
-     "by": "nongmin.com"
     }
    ]
   },
@@ -372,6 +328,49 @@
      "link": "https://www.newsis.com/view/NISX20261207_0003897952",
      "t": "2026-12-12T00:00:00+09:00",
      "by": "newsis.com"
+    }
+   ]
+  },
+  {
+   "name": "커피",
+   "kind": "식품·제철",
+   "count": 7,
+   "angles": [
+    "효능",
+    "에 좋은",
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "아침 커피에 이것 넣으면 단백질 보충… 영양 사가 추천한 7가지",
+     "link": "https://www.segye.com/newsView/20261213502659?OutUrl=naver",
+     "t": "2026-12-13T09:21:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "“오후 3시 이후엔 커피 마시지 마라”…의사가 조언한 심장 건강 지키...",
+     "link": "https://kormedi.com/?p=2922255",
+     "t": "2026-12-12T13:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "눈 뜨자마자 커피 마셔도 될까? 위 건강에 좋은 아침 습관 3가지",
+     "link": "https://kormedi.com/?p=2921902",
+     "t": "2026-12-11T22:05:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "20kg 뺀 소유 “운동 중 커피 말고 물”…운동 전 카페인, 정말 효과 있...",
+     "link": "https://www.donga.com/news/Health/article/all/20261210/135177443/2",
+     "t": "2026-12-11T07:30:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "20kg 뺀 소유 “운동전 커피 한잔”…카페인, 정말 효과 있을까 [바디플...",
+     "link": "https://www.donga.com/news/Health/article/all/20261210/135177443/2",
+     "t": "2026-12-11T07:30:00+09:00",
+     "by": "donga.com"
     }
    ]
   },
@@ -565,6 +564,32 @@
      "link": "http://www.ktnews.com/news/articleView.html?idxno=150865",
      "t": "2026-12-11T10:54:00+09:00",
      "by": "ktnews.com"
+    }
+   ]
+  },
+  {
+   "name": "갱년기",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "[100세건강] 중년 여성 괴롭히는 갱년기…증상 따라 치료 제각각",
+     "link": "https://www.news1.kr/bio/welfare-medical/6383075",
+     "t": "2026-12-13T10:00:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "남성 갱년기, 노화라고 넘기지 마라 [안철우 교수의 호르몬 백과사전]",
+     "link": "https://www.fnnews.com/news/202612111021251891",
+     "t": "2026-12-12T07:00:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "남성 갱년기, 운동으로 늦출 수 있을까 [근거에 기반한 시대건강 120] ⑮",
+     "link": "https://www.sidae.com/article/2026121014403262414",
+     "t": "2026-12-11T05:30:00+09:00",
+     "by": "sidae.com"
     }
    ]
   },
@@ -814,26 +839,6 @@
      "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93119",
      "t": "2026-12-10T23:54:00+09:00",
      "by": "woodkorea.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "갱년기",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "남성 갱년기, 노화라고 넘기지 마라 [안철우 교수의 호르몬 백과사전]",
-     "link": "https://www.fnnews.com/news/202612111021251891",
-     "t": "2026-12-12T07:00:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "남성 갱년기, 운동으로 늦출 수 있을까 [근거에 기반한 시대건강 120] ⑮",
-     "link": "https://www.sidae.com/article/2026121014403262414",
-     "t": "2026-12-11T05:30:00+09:00",
-     "by": "sidae.com"
     }
    ]
   },

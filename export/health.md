@@ -1,23 +1,34 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-13 09:10 (한국 시간)
+갱신: 2026-12-13 10:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 60건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
+- **독감** (질환·증상, 기사 59건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
 - **혈당** (질환·증상, 기사 23건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 - **단백질** (영양제, 기사 16건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **치매** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
-- **혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 에 좋은, 먹는 법, 부작용
+- **혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **감기** (질환·증상, 기사 8건)
-- **커피** (식품·제철, 기사 8건) · 많이 다룬 방향: 효능, 에 좋은, 부작용, 먹는 법
 - **고혈압** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 - **다이어트** (운동·생활, 기사 7건) · 많이 다룬 방향: 효능, 에 좋은
+- **커피** (식품·제철, 기사 7건) · 많이 다룬 방향: 효능, 에 좋은, 부작용, 먹는 법
 - **콜레스테롤** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 효능, 부작용
 - **당뇨** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
 - **염증** (질환·증상, 기사 5건)
 - **우유** (식품·제철, 기사 5건) · 많이 다룬 방향: 먹는 법, 효능
 - **탈모** (질환·증상, 기사 4건)
-- **대장암** (질환·증상, 기사 3건)
+- **갱년기** (질환·증상, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- 남성과는 증상이 다르다…여성이 지켜야 할 심장 건강 원칙 (kormedi.com) https://kormedi.com/?p=2923873
+- “주말이니 늦잠 자볼까?”⋯아침 늦게 먹을수록 살찌고 '사망 위험' 높... (kormedi.com) https://kormedi.com/?p=2923599
+- 하루 걸러 송년회…건강 리듬 유지하려면[e건강~쏙] (etoday.co.kr) https://www.etoday.co.kr/news/view/2659858
+- [100세건강] 중년 여성 괴롭히는 갱년기…증상 따라 치료 제각각 (news1.kr) https://www.news1.kr/bio/welfare-medical/6383075
+- 동해 전천강변 달빛 운동 교실 '호응'…하반기 만족도 100% (kado.net) https://www.kado.net/news/articleView.html?idxno=2090904
+- 릴리 경구용 GLP-1 '파운다요', 美 당뇨병 치료 적응증 추가 승인 (medicopharma.co.kr) https://www.medicopharma.co.kr/news/articleView.html?idxno=70927
+- 소프트웨어융합연구소, 스케일업 팁스 선정…3년간 20억 규모 AI 심혈관... (etnews.com) https://www.etnews.com/20261125000272
+- 겨울철 잦은 소변, 전립선비대증뿐 아니라 전립선암 신호일 수도 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01256246645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [신향식의 365건강칼럼] 하루 15분, 세상에 감탄하며 걸었더니…마음의... (interview365.com) http://www.interview365.com/news/articleView.html?idxno=112489
+- 아침 커피에 이것 넣으면 단백질 보충… 영양 사가 추천한 7가지 (segye.com) https://www.segye.com/newsView/20261213502659?OutUrl=naver
+- 딸기의 효능 4가지 / 매일 한 줌씩 먹으면 젊어진다는데 (topclass.chosun.com) http://topclass.chosun.com/news/articleView.html?idxno=37182
 - 쿠팡CLS, 찾아가는 혹한기 건강 캠페인…안전관리 점검 및 방한용품 전... (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=331181
 - 남양유업 테이크핏, 액상 단백질 시장 3년 연속 1위…1+1 행사 진행 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=331120
 - 철도차량기지 근로자 겨울철 안전사고 예방 앞장 (mygoyang.com) http://www.mygoyang.com/news/articleView.html?idxno=91650
@@ -37,14 +48,3 @@
 - "여보, 일주일에 딱 한 번만 해봐요"…별일 아닌 줄 알았는데 치매 위험... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121115314742112
 - 중독치료, 인지 개선까지 확장되는 비만치료제 (weekly.donga.com) https://weekly.donga.com/3/all/11/6497512/1
 - "고위험 림프종, CIK 세포치료로 재발 위험 낮춰"[일문일답] (newsis.com) https://www.newsis.com/view/NISX20261211_0003905732
-- 야식까지 싹 끊었는데 “왜 혈당이 높지?”…잠잘 때 나타나는 ‘이 증... (sedaily.com) https://www.sedaily.com/article/20125946?ref=naver
-- “감기 걱정 뚝 떨어진다” 영양사가 ‘아침에 한 잔 마시라’는 스무디 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101950.html
-- '이것' 하루 한두 잔 홀짝…피떡 다시 생길 위험 51% 낮았다 (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/13/2026121300401510327
-- 전주에 3D 푸드프린팅 거점 구축…“미래 식품산업 육성” (segye.com) https://www.segye.com/newsView/20261211513890?OutUrl=naver
-- “아침 먹고 혈당 덜 올라”… 지난 밤 먹은 ‘보리’의 효과 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102232.html
-- 4주간 ‘두 가지’ 음식 늘렸더니…신체 나이 4년 젊어진 노인들 (joongang.co.kr) https://www.joongang.co.kr/article/25487002
-- 혈류 면역 공격 막는 설계…신라젠 항암 바이러스 일본 특허 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121305354695658c1ed9d56c_1
-- 자몽주스 마시고 약 먹었다가…근육 손상에 혈압 까지 떨어질 수도 (segye.com) https://www.segye.com/newsView/20261130510410?OutUrl=naver
-- “암세포 쌓일라”… 매일 먹는 밥상에서 ‘치워야 하는 음식’ 3가지 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101759.html
-- “위장관 깨끗해진다” 식이섬유로 장 청소 효과 … ‘껍질째 먹는’ 사... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102060.html
-- “케이크 먹고도 혈당 걱정 더는 법”… 최화정 추천한 ‘뒤꿈치 들기’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102090.html

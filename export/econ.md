@@ -1,46 +1,46 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-13 10:08 (한국 시간)
+갱신: 2026-12-13 11:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 35곳)
-   - 21조원 GTX 2기 추진…A·B·C 전철 밟지 않으려면 https://www.ekn.kr/web/view.php?key=20261213021462210
-   - [기획] "세종에 KTX역" vs "오송 홀대"…충청 철도 망 갈등 https://www.m-i.kr/news/articleView.html?idxno=2030066
-   - [기획] 국가 철도 망 4차 계획 신규 '확정 41%'…이번엔 다를까 https://www.m-i.kr/news/articleView.html?idxno=2030060
+1. **도로·교통·철도 호재** (언론사 37곳)
+   - [기자수첩] 철도 사업, 장밋빛 전망만으론 안 된다 https://www.m-i.kr/news/articleView.html?idxno=2030045
+   - 성남시 도촌·야탑역 신설 재검토 추진…최옥희 의원, 용역비 확보 촉구 https://www.shinailbo.co.kr/news/articleView.html?idxno=5094369
+   - 경기도의회 정책 전환 시험대…교통 불균형 해소와 의정홍보 예산 효율... https://www.joongdo.co.kr/web/view.php?key=20261213010004334
 2. **부동산 호재** (언론사 17곳)
+   - 경기도 3기 신도시 교통대책 93% 착공도 못해 https://www.naeil.com/news/read/612152?ref=naver
    - "잠실까지 25분"… 초등학교·공원 품은 남양주 다산신도시 둘러보니 https://www.hankookilbo.com/news/article/A2026120913280001022?did=NA
-   - [정비사업탐방] 분당 선도지구 재건축 속도…'목련마을' 시공권에 쏠린... https://www.m-i.kr/news/articleView.html?idxno=2029987
    - 제주 이도주공2·3단지 철거 마무리...내년 1월 재건축 공사 본격 착수 https://www.headlinejeju.co.kr/news/articleView.html?idxno=603669
-3. **정책브리핑** (언론사 8곳)
+3. **정책브리핑** (언론사 12곳)
    - 보훈부, 정부혁신 국민제안 창구 14일부터 누리집에서 운영 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793472&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-13&endDate=2026-12-13&srchWord=&period=
    - 유네스코, 태릉 공공주택지구 세계유산영향평가(HIA) 결과에 긍정 검토의견 회신 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793470&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-13&endDate=2026-12-13&srchWord=&period=
    - 데이터로 읽는 우리 교육 제20호 발간 - 한국의 아동, 건강하게 성장하고 있는가? https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793469&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-13&endDate=2026-12-13&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 20곳)
+4. **월급·생활 속 경제** (언론사 18곳)
+   - 월급 300만원 직장인, 내년 국민연금 9만원 더 낸다…노후엔 얼마나 받... https://weekly.chosun.com/news/articleView.html?idxno=60702
    - 어렵게 생각할 필요 없다…딱 3단계면 끝나는 ' 연말정산 미리보기' https://www.wikitree.co.kr/articles/1181035
    - 물가엔 분노, 주식 손실엔 더 큰 상처...돈에 갈린 희로애락 https://www.asiaa.co.kr/news/articleView.html?idxno=275704
-   - 새해부터 국민연금 보험료 또 오른다… 월급 300만원이면 매달 15만원 https://biz.chosun.com/topics/topics_social/2026/12/13/CSE7LZILKNHVNFA2D5VTIT7674/?utm_source=naver&utm_medium=original&utm_campaign=biz
-5. **코스피** (언론사 20곳)
-   - 11월 목표 주가 하향 보고서 올해 상반기보다 많아...해외 IB들도 코스피 ... https://www.chosun.com/economy/money/2026/12/13/QI4LYAXT5FFNLDZ75AFKDX2RFE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - '산타랠리'냐 '베어마켓 랠리'냐…코스피, 연말 기로에 섰다 http://www.newsroad.co.kr/news/articleView.html?idxno=69429
-   - AI 투자 불안에 흔들린 코스피 …반등의 열쇠 쥔 오라클·마이크론 [주간... https://www.ekn.kr/web/view.php?key=20261213022212433
-6. **비중 OECD** (언론사 8곳)
-   - 한국, 재산 관련 세수 비중 OECD 1위…거래세·상속증여세 부담 높아 https://www.ziksir.com/news/articleView.html?idxno=156769
-   - 한국, '거래세·상속세' 비중 OECD 1위…부동산 보유세는 12위 https://www.daejonilbo.com/news/articleView.html?idxno=2320205
-   - 韓 재산 관련 세수 비중 OECD 1위, 3년 연속…부동산 보유세는 12위 https://biz.heraldcorp.com/article/10967683?ref=naver
-7. **마이크론** (언론사 12곳)
-   - [뉴욕증시-주간전망] 산타 랠리 불씨 살리기…소매판매·마이크론 주목 https://news.einfomax.co.kr/news/articleView.html?idxno=4449315
-   - AI 투자 불안에 흔들린 코스피 …반등의 열쇠 쥔 오라클·마이크론 [주간... https://www.ekn.kr/web/view.php?key=20261213022212433
-   - [이번주 증시] 반등 시도할 듯...마이크론 실적 주목해야 http://www.opinionnews.co.kr/news/articleView.html?idxno=148263
-8. **장해 급여** (언론사 7곳)
+5. **비중 OECD** (언론사 11곳)
+   - 韓 거래세 비중 OECD 평균 5배…보유세 강화 속 취득세 개편은 숙제 https://www.ajunews.com/view/20261213105212106
+   - ‘높은 상속·증여’에 韓 재산 관련 세수 비중 OECD 1위 https://www.segye.com/newsView/20261213503533?OutUrl=naver
+   - 한국 재산 세수 비중 OECD 3년 연속 1위…부동산 보유세 12위 https://www.fnnews.com/news/202612130952051643
+6. **코스피** (언론사 19곳)
+   - 5천선 위태로운 코스피 ..."오라클 실적 등이 변수" https://www.ytn.co.kr/_ln/0102_202612131102335637
+   - 美기술주 반등…코스피 저가매수 유입되나 http://www.smedaily.co.kr/news/articleView.html?idxno=367452
+   - 삼전닉스 시총, 코스피 절반 이하로…7개월 만에 최저 https://biz.sbs.co.kr/article_hub/20000352413?division=NAVER
+7. **장해 급여** (언론사 9곳)
+   - 30년 용접하다 폐질환…법원 "장해 급여 최종 근무지 기준 적법" https://news.tvchosun.com/site/data/html_dir/2026/12/13/2026121390043.html
+   - 법원 "직업병 장해 급여 , 마지막 사업지 기준 산정해야" https://www.ytn.co.kr/_ln/0103_202612131038049696
    - 직업병 장해 급여 , 30년 직장 아닌 1년 직장 기준…法 "적법" https://www.edaily.co.kr/News/Read?newsId=01203766645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - 30년 용접하다 폐질환 진단…법원 "마지막 사업장 기준 장해 급여 지급 ... https://news.tf.co.kr/read/life/2400318.htm
-   - 여러 직장서 30년 용접하다 폐질환… 법원 “장해 급여 는 마지막 직장 기... https://biz.chosun.com/topics/law_firm/2026/12/13/BJPGFJ4QARFZPBFXSULKE5BH5Q/?utm_source=naver&utm_medium=original&utm_campaign=biz
-9. **LG유플러스 지역사회공헌** (언론사 7곳)
+8. **반도체** (언론사 17곳)
+   - 반도체에 원화 '나홀로 강세'… 1200원대 환율 전망도 나와 https://www.newscj.com/news/articleView.html?idxno=3457044
+   - 반도체 수출 신기록에도…외국인, 하루에 삼전·닉스 1.8조 던졌다 https://www.sisajournal.com/news/articleView.html?idxno=397367
+   - 가계부채 비율 80%대 진입…반도체 빼면 아직 87.6% https://www.shinailbo.co.kr/news/articleView.html?idxno=5094354
+9. **임신 지원금** (언론사 8곳)
+   - 용인시, 내년 임신 지원금 30→50만 원으로 확대 https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043907
+   - [용인 소식]내년 임신 지원금 30→50만원으로 증액 등 https://www.sidae.com/article/2026121309202541598
+   - ‘아이 낳고 키우기 좋은 도시 용인’, 임신 지원금 30→50만 원 https://www.seoul.co.kr/news/publicnews/local_govern/2026/12/13/20261213500014?wlog_tag3=naver
+10. **LG유플러스 지역사회공헌** (언론사 8곳)
+   - LG유플러스, 6년 연속 지역사회공헌 인정 기관 선정…최고 S등급 https://www.nextdaily.co.kr/news/articleView.html?idxno=255960
    - LG유플러스, 지역사회공헌 평가 최고 등급…6년 연속 인정 기관 선정 https://www.ziksir.com/news/articleView.html?idxno=156765
-   - LG유플러스, 지역사회공헌 인정제 6년 연속 최고등급 … 서울시장 표창... http://www.worktoday.co.kr/news/articleView.html?idxno=93676
-   - LG유플러스, 지역사회공헌 6년 연속 최고 S등급 획득 https://www.businesskorea.co.kr/news/articleView.html?idxno=283573
-10. **반도체** (언론사 13곳)
-   - '반도체의 힘' 달러 강세에도 원화 강세 http://www.smedaily.co.kr/news/articleView.html?idxno=367451
-   - 국민 부담률 3년 만에 반등했지만 OECD 32위…"반도체 세수 착시 경계해야... https://www.edaily.co.kr/News/Read?newsId=01315286645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - GDP 대비 가계부채 비율 80.4%로 하락…반도체 호황 영향 https://www.viva100.com/article/20261213500146
+   - LG유플러스, 지역사회공헌 S등급 달성…'요술통장'으로 서울시장 표창까... https://www.pointe.co.kr/news/articleView.html?idxno=89237
 
 ## 신청 마감 임박
 - 중소기업계, 제조기업 AI 전환·기업승계 활성화 추진…군장병 후원활동... (마감 2027-01-06) https://www.webeconomy.co.kr/news/articleView.html?idxno=2413171
@@ -48,33 +48,33 @@
 - 성주군, 민생안정 지원금 내달 18일부터 신청 (마감 2027-02-05) https://www.seongjuro.co.kr/news/view.php?idx=61595
 
 ## 최근 24시간 소식
-- 울주군, 통합돌봄 전담인력 확충…재택의료·다제약물 관리 강화 (yna.co.kr) https://www.yna.co.kr/view/AKR20261211106700057?input=1195m
-- “먹는 임신중지약, 건보 없으면 최대 100만원”…수술비 수준 (biz.chosun.com) https://biz.chosun.com/science-chosun/medicine-health/2026/12/13/VOKWA57QBVDWPJCHHIAHFRCIBY/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- '반도체의 힘' 달러 강세에도 원화 강세 (smedaily.co.kr) http://www.smedaily.co.kr/news/articleView.html?idxno=367451
-- 어렵게 생각할 필요 없다…딱 3단계면 끝나는 ' 연말정산 미리보기' (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181035
-- '7천억 부채' 전주시의 생존 해법, 호동골-동물원 빅딜(Big Deal)에서 찾자 (domin.co.kr) https://www.domin.co.kr/news/articleView.html?idxno=1578591
-- 24일부터 MRI 촬영이력, 다른 병원서도 조회된다 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612130014
-- 국민 부담률 3년 만에 반등했지만 OECD 32위…"반도체 세수 착시 경계해야... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01315286645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 조희대 대법원장 탄핵 역풍, 이재명 지지율 붕괴 가속화하나? (breaknews.com) http://www.breaknews.com/1259432
-- 조국 "민주진영, 권력싸움·갈라치기 멈추고 간병비부터 해결하자" (news1.kr) https://www.news1.kr/politics/assembly/6384932
-- 5000만 국민이 키운다…'모두의 AI' 성공 방정식 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261210115007
-- 월 300만 원 버는 자영업자, 국민연금만 30만 원… 2033년엔 39만 원 (jibs.co.kr) https://www.jibs.co.kr/news/articles/articlesDetail/68582?feed=na
-- [금시세] 국제 금값 1돈 18k 얼마? (gametoc.co.kr) https://www.gametoc.co.kr/news/articleView.html?idxno=113980
-- [기획] "내 카드론·할부 금리 도 오르나" (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2030131
-- 한국, 재산 관련 세수 비중 OECD 1위…거래세·상속증여세 부담 높아 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=156769
-- 서귀포시, 우박 피해 농가 현장 조사·복구 집중 지원한다 (headlinejeju.co.kr) https://www.headlinejeju.co.kr/news/articleView.html?idxno=603686
-- GDP 대비 가계부채 비율 80.4%로 하락…반도체 호황 영향 (viva100.com) https://www.viva100.com/article/20261213500146
-- [기획] 2금융권, 금리 오르자 은행 대출로 버틴다 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2030118
-- NH농협금융, 포용금융 확대…고령층 20만명 보험 지원 (ajunews.com) https://www.ajunews.com/view/20261213095741057
-- [기획] 우량 기업 대출 좋지만…'양날의 검' 우려 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2030106
-- 11월 목표 주가 하향 보고서 올해 상반기보다 많아...해외 IB들도 코스피 ... (chosun.com) https://www.chosun.com/economy/money/2026/12/13/QI4LYAXT5FFNLDZ75AFKDX2RFE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 달러·엔화 값 내리자…외화예금으로 몰리는 돈 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261208500317
-- [청년발언대] 보험료 인상 시작된 국민연금 , 청년 세대 신뢰 회복이 '과... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231113
-- 은행권 카드·캐피탈 대출 첫 100조 돌파 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2030113
-- 어디에 썼는지도 모르는데…부부 가계부 갉아먹은 연 300만원 '잡비' [재... (thescoop.co.kr) https://www.thescoop.co.kr/news/articleView.html?idxno=312632
-- 역대급 엔저에 달러도 내려…'환테크'에 몰리는 자금[환율 대반전③] (newsis.com) https://www.newsis.com/view/NISX20261211_0003905518
-- 사토 테루아키 ML 보낸 日 한신, 포스팅 이적료 반긴 까닭은 “엔저 현... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612130959003?pt=nv
-- '저출산 비상' 걸린 日 "셋째부터 1000만 엔" (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=396931
-- "잠실까지 25분"… 초등학교·공원 품은 남양주 다산신도시 둘러보니 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026120913280001022?did=NA
-- 3선 이철우 경북지사 "민생·미래성장 함께 챙길 것" (fnnews.com) https://www.fnnews.com/news/202612110737045596
-- 30년 용접일하다 폐질환…법원 “마지막 사업지 기준 급여 산정” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737278&ref=A
+- 추미애호 경기도, 조직개편 확정...고위직 줄이고 민생·미래산업에 힘... (ajunews.com) https://www.ajunews.com/view/20261213000108008
+- 임광현 “내수 활성화가 민생…내년 예산 825조 상반기 최대한 조기 집... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10967762?ref=naver
+- 월급 300만원 직장인, 내년 국민연금 9만원 더 낸다…노후엔 얼마나 받... (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60702
+- '이 직원' 계속 쓰면 1인당 월 30만 원·비수도권은 40만 원 준다고? (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780389
+- 2026년 상주시 주민주도형 마을리빙랩(39) [성과 결산②] 마을의 작은 실... (idaegu.com) https://www.idaegu.com/news/articleView.html?idxno=667662
+- 탈달러 본격화하나...금값 30% 넘게 빠져도 금 쌓는 중앙은행들 (ntoday.co.kr) https://www.ntoday.co.kr/news/articleView.html?idxno=131616
+- 올해 들어 국내 금값 24% '뚝'…역대 최대폭 하락 (newsis.com) https://www.newsis.com/view/NISX20261213_0003906704
+- '전주~김천 철도' 임실로 우회.. 노선 개선 대책 시급 (jmbc.co.kr) http://www.jmbc.co.kr/news/view/70538
+- 반도체에 원화 '나홀로 강세'… 1200원대 환율 전망도 나와 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3457044
+- 정명근 화성시장, 주민자치·통합돌봄 성과 잇따라…시민 중심 공동체 ... (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=150320
+- 태백 추전역 여행길 다시 열린다!...태백시 정책, 행안부 공모 2관왕 달... (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=150321
+- 증시 하락에도 철강 ETF 강세…배당주도 선방[펀드와치] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01380886645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- ETF 최근 주춤했지만…개인, '최단기간 100조원' 순매수 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000352419?division=NAVER
+- 5천선 위태로운 코스피 ..."오라클 실적 등이 변수" (ytn.co.kr) https://www.ytn.co.kr/_ln/0102_202612131102335637
+- KB증권, 12월 둘째주 삼성에스디에스 등 5종목 매수 추천 (bigtanews.co.kr) https://www.bigtanews.co.kr/article/view/big202612130004
+- 대기업 3곳 중 2곳, 내년 투자계획 ‘안갯속’⋯계획 수립 비중 역대 ‘... (viva100.com) https://www.viva100.com/article/20261212500199
+- 불확실성에 투자 주저하는 기업들…3곳 중 2곳 "내년 계획 못 세워“ (etoday.co.kr) https://www.etoday.co.kr/news/view/2659933
+- 대기업 3곳 중 2곳 내년 투자계획 못 짰다…"조사 이래 최대" (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01377606645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 내년 경기 안갯속…500대 기업 3곳 중 2곳 “내년 투자계획 못 세워” (segyebiz.com) http://www.segyebiz.com/newsView/20261213502365?OutUrl=naver
+- 韓 거래세 비중 OECD 평균 5배…보유세 강화 속 취득세 개편은 숙제 (ajunews.com) https://www.ajunews.com/view/20261213105212106
+- 30년 용접하다 폐질환…법원 "장해 급여 최종 근무지 기준 적법" (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/13/2026121390043.html
+- 일가족 비극 막을 사회안전망은 제주 ‘그냥드림’?… 1년간 위기가구 ... (seoul.co.kr) https://www.seoul.co.kr/news/society/accident/2026/12/13/20261213500032?wlog_tag3=naver
+- 기업 투자 활성화 위한 최우선 과제…'세제지원·보조금 확대' (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=581685&class=7&grp=
+- 치솟는 밥상 물가 에…쿠팡, 축산물 170t 직매입 ‘ 물가 안정 승부수’ (etoday.co.kr) https://www.etoday.co.kr/news/view/2660079
+- 지방 주택담보 대출 스트레스 DSR 2단계, 내년 6월까지 유지 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=851528
+- 국내 기업 3곳 중 2곳 "경기 불확실성에 내년 투자계획 미정" (wolyo.co.kr) https://www.wolyo.co.kr/news/articleView.html?idxno=322054
+- "투자 시계가 멈췄다"… 500대 기업 3곳 중 2곳, 내년 계획 아직 '미정' (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=306398
+- 기업 3곳 중 2곳 내년 투자계획 '미정'…2021년 조사 이래 최고 (dailian.co.kr) https://www.dailian.co.kr/news/view/1726410/?sc=Naver
+- 기업 3곳 중 2곳, 내년 투자계획 못 세워…"경기 불확실성 여파" (news1.kr) https://www.news1.kr/industry/general-industry/6384931
+- '2027 전망' 500대 기업 70% "투자계획 없거나 미정" (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5094312

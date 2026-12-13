@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-13 10:08 (한국 시간)
+갱신: 2026-12-13 11:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **안세영** (기타 종목, 기사 153건) · 많이 다룬 방향: 경기 결과, 부상
+- **안세영** (기타 종목, 기사 157건) · 많이 다룬 방향: 경기 결과, 부상
+- **손흥민** (축구, 기사 83건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **K리그** (축구, 기사 79건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상, 이적·계약
-- **손흥민** (축구, 기사 74건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **구자욱** (야구, 기사 71건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
+- **구자욱** (야구, 기사 72건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
 - **이강인** (축구, 기사 68건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀, 이적·계약
+- **김민재** (축구, 기사 16건) · 많이 다룬 방향: 대표팀, 이적·계약
 - **KBO** (야구, 기사 15건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **김민재** (축구, 기사 15건) · 많이 다룬 방향: 대표팀, 이적·계약
 - **피겨** (기타 종목, 기사 13건)
-- **황희찬** (축구, 기사 12건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
+- **황희찬** (축구, 기사 13건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **KLPGA** (골프, 기사 11건) · 많이 다룬 방향: 경기 결과
 - **V리그** (배구, 기사 8건)
 - **엄지성** (축구, 기사 8건) · 많이 다룬 방향: 경기 결과
-- **김주형** (골프, 기사 7건) · 많이 다룬 방향: 경기 결과
 - **원태인** (야구, 기사 7건) · 많이 다룬 방향: 이적·계약
+- **정지윤** (배구, 기사 7건) · 많이 다룬 방향: 부상, 대표팀
 - **최정** (야구, 기사 7건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 
 ## 지금 스포츠 이슈
-1. **잔류** (언론사 39곳)
+1. **손흥민** (언론사 31곳)
+   - 손흥민 '특별한 동료' 위고 요리스 은퇴에 작별 인사 "안녕, 나의 골키퍼... https://www.smartbizn.com/news/articleView.html?idxno=162304
+   - 손흥민 , '11년 동료' 요리스 은퇴에 "함께 할 수 있어 행운" http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00011&news_seq_no=5236075
+   - 손흥민 , 10년 함께한 요리스 은퇴에 작별 인사…“함께해 행운이었다” https://www.g-enews.com/view.php?ud=202612131051259377ea13369bfa_1
+2. **잔류** (언론사 29곳)
+   - 극적 잔류 일군 광주FC, 이제 ‘재정·관중 절벽’ 넘어야 산다 https://sports.khan.co.kr/article/202612131032003?pt=nv
    - 친정팀 울린 아이데일-이정규 감독, 광주FC '기적의 잔류' 어떻게 가능했... https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293872&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
    - [B11 현장] "아이데일이 넣을 거라고 확신했다"… 광주 잔류 결정 짓는 ... https://www.besteleven.com/news/articleView.html?idxno=314856
-   - [GOAL 인터뷰] ‘광주 홍보대사’ 조빈의 감격스러운 K리그 1 잔류 소감,... https://www.goal.com/kr/뉴스/a/blt020077393faf8d60
-2. **광주FC** (언론사 22곳)
+3. **광주FC** (언론사 20곳)
+   - 극적 잔류 일군 광주FC, 이제 ‘재정·관중 절벽’ 넘어야 산다 https://sports.khan.co.kr/article/202612131032003?pt=nv
+   - 지옥 문턱에서 기사회생…광주FC, 서울E 꺾고 1부 생존 http://www.yonhapnewstv.co.kr/news/MYH20261213101846Nwf
    - 친정팀 울린 아이데일-이정규 감독, 광주FC '기적의 잔류' 어떻게 가능했... https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293872&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-   - '극적으로 K리그 1 잔류' 광주FC, '창단 첫 승격 노린' 서울이랜드에 2-1 ... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378332
-   - '120분 혈투 끝에 기적의 생존' 광주FC, 서울 이랜드에 2-1 극적 역전승... https://www.gukjenews.com/news/articleView.html?idxno=3780175
-3. **손흥민** (언론사 24곳)
-   - 손흥민과 애증의 '11년 최장수 팀메이트', 월드컵 우승 골키퍼 요리스 ... https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293870&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-   - “나의 골키퍼, 함께해 행운이었다”… 손흥민 , 10년 동료 요리스에 작별... https://www.edaily.co.kr/News/Read?newsId=01305446645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - 손흥민, 10년 동행 위고 요리스 은퇴에 작별 인사 "함께해서 영광" https://www.globale.co.kr/news/articleView.html?idxno=42219
-4. **삼성화재** (언론사 18곳)
-   - 호키·왕빈 52점 합작… 프로배구 삼성화재, 한국전력에 승리 http://www.hansbiz.co.kr/news/articleView.html?idxno=893378
-   - [게임노트] '극적으로 연패 끊었다' 삼성화재, '매치포인트에서 5연속 범... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378338
-   - "지금 증명 못 하면 끝" 33세 송명근의 절박함, '젊은 삼성화재'가 되새... https://www.starnewskorea.com/sports/2026/12/13/2026121302013662116
-5. **아이데일** (언론사 16곳)
-   - 친정팀 울린 아이데일-이정규 감독, 광주FC '기적의 잔류' 어떻게 가능했... https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293872&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-   - [B11 현장] "아이데일이 넣을 거라고 확신했다"… 광주 잔류 결정 짓는 ... https://www.besteleven.com/news/articleView.html?idxno=314856
-   - "서울E 승격이 목표였는데" 친정팀 울리고 광주 구한 아이데일..."만감이... http://www.osen.co.kr/article/G1112922659
-6. **승격** (언론사 16곳)
-   - "서울E 승격이 목표였는데" 친정팀 울리고 광주 구한 아이데일..."만감이... http://www.osen.co.kr/article/G1112922659
-   - "올해 초만 해도 이랜드 승격이 목표였는데…" 친정팀 울린 결승골 주인... https://www.spotvnews.co.kr/news/articleView.html?idxno=1024956
-   - 韓 축구 대박 소식! 'PL 승격 도전' 엄지성, 챔피언십 10호 골 폭발→역... https://www.interfootball.co.kr/news/articleView.html?idxno=700563
+4. **삼성화재** (언론사 19곳)
+   - 호키·왕빈에 OH +α면 필승, 삼성화재 승리 공식…송명근의 활약이 더 ... https://www.sportsseoul.com/news/read/1656158?ref=naver
+   - 남자 배구 삼성화재, 한국전력 연속 범실에 대역전승 http://www.yonhapnewstv.co.kr/news/MYH20261213104122Qx8
+   - [배구] 삼성화재, 한국전력에 3-2 대역전승… IBK기업은행은 SOOP 꺾고 2위... https://www.newscj.com/news/articleView.html?idxno=3457030
+5. **하나금융 안산** (언론사 10곳)
+   - 하나금융, 안산 고용취약계층 자립 지원에 8000만원 기부 https://www.ekn.kr/web/view.php?key=20261213027502461
+   - 하나금융, 안산 취약계층에 8000만원 기부 … 지역사회 자립 지원 http://www.worktoday.co.kr/news/articleView.html?idxno=93690
+   - 하나금융, 경기도 안산 고용취약계층 자립 지원 8000만원 기부 https://www.dailian.co.kr/news/view/1726668/?sc=Naver
+6. **주니어 파이널** (언론사 8곳)
+   - 최하빈, 4회전 점프 난조에 아쉽게 시상대 불발…주니어 GP 파이널 최종... https://isplus.com/article/view/isp202612120113
+   - 아! 아쉬운 4회전 점프 실수... 피겨 최하빈, 주니어 GP 파이널 최종 4위... https://www.sportschosun.com/sports-news/2026-12-12/202612120100074340005744
+   - ‘아쉬운 점프…’ 최하빈, 주니어 GP 파이널 4위 ‘메달 불발’ https://www.sportsworldi.com/newsView/20261212506040
 
 ## 최근 24시간 스포츠 소식
-- 에릭센 이어 ‘11년 동행’ 요리스도 은퇴 선언…하나하나 떠나는 손흥... (sports.donga.com) https://sports.donga.com/sports/article/all/20261212/135188302/1
-- '신인감독 김연경2' 김다솔 선발 출격, 경일대 상대로 새 승부수 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3457031
-- 손흥민과 애증의 '11년 최장수 팀메이트', 월드컵 우승 골키퍼 요리스 ... (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293870&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-- 친정팀 울린 아이데일-이정규 감독, 광주FC '기적의 잔류' 어떻게 가능했... (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293872&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-- ‘배추 보이’ 이상호, 올림픽 아픔 딛고 월드컵 우승… 통산 6승 (chosun.com) https://www.chosun.com/sports/sports_general/2026/12/13/KT6HND4F3JG7ZEDKRBECZ6SFYQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 한국 스노보드 간판 이상호, 9개월 만에 월드컵 우승…통산 6승 (newspim.com) https://www.newspim.com/news/view/20261213000014
-- 한화의 ‘이상한 FA 계산법’…외부 FA는 78억, 내부 FA는 옵션만 한 가... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1734851
-- 하나금융그룹, 안산 8개 복지기관에 자립 지원금 전달 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=570713
-- 안세영 탈락에 우승·준우승 독식까지 바라봤던 日, 결국 둘 다 무너졌... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/13/2026121309552088080
-- 구자욱, SSG와 8년 308억 FA 계약…계약금 150억에 옵션 29억 더한 구조 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182795
-- [스포츠+] K리그 1 복귀한 대구FC, 사령탑 최성용 감독① '되돌아본 2026시... (dgmbc.com) https://dgmbc.com/NewsArticle/878426
-- 신상훈·이경훈 등 한국 선수 들, PGA Q스쿨 최종전 3R서도 하위권…내년... (kmib.co.kr) https://www.kmib.co.kr/article/20261213500098
-- ‘배드민턴 女복식 핵심’ 이소희, 대표팀 은퇴… “행복한 마음으로 떠... (munhwa.com) https://www.munhwa.com/article/11638264?ref=naver
-- 배드민턴 여자복식 이소희, 태극마크 내려놓는다…왕중왕전 끝으로 은퇴 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/13/2026121390022.html
-- “나의 골키퍼, 함께해 행운이었다”… 손흥민 , 10년 동료 요리스에 작별... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01305446645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- '무려 164.6km/h' 이런 투수가 아시아에 왜 와? 베네수엘라 WBC 국대 투수... (xportsnews.com) https://www.xportsnews.com/article/2228563
-- [B11 현장] "아이데일이 넣을 거라고 확신했다"… 광주 잔류 결정 짓는 ... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=314856
-- 사토 테루아키 ML 보낸 日 한신, 포스팅 이적 료 반긴 까닭은 “엔저 현... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612130959003?pt=nv
-- 수영도 할 줄 모르는데 올림픽에 나갔다고?…'전 세계 울린 수영선수' ... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025001
-- 손흥민, 10년 동행 위고 요리스 은퇴에 작별 인사 "함께해서 영광" (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42219
-- [오피셜] 이강인 , 친정팀에 제대로 한 방 먹일 기회! 바에나 이어 알바... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553779938
-- 정선 출신 '배추보이' 이상호, 9개월 만에 스노보드 월드컵 정상…통산... (kado.net) https://www.kado.net/news/articleView.html?idxno=2090905
-- ‘97.3%’ 역대 최고 승률인데…너무 이기기만 했던 안세영 , 마지막 패배... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612130954003?pt=nv
-- 스완지 엄지성, 절묘한 감아차기로 동점골...시즌 5호 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01282486645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 하나금융, 안산 취약계층에 8000만원 기부 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121309484179123
-- 이강인 첫 시즌 우승 완전히 물 건너갔나...'ATM와 승점 14점 차' 바르셀... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700574
-- [오피셜]아틀레티코 마드리드 충격 '공식발표'! 이강인 '독박축구' 확정... (sportschosun.com) https://www.sportschosun.com/football/2026-12-13/202612130100075330005830
-- 아시아 최고 1억2000만달러 사토의 유산, 日 '엔화 약세'에도 웃는 한신 (isplus.com) https://isplus.com/article/view/isp202612130025
-- “나의 골키퍼, 당신과 특별한 순간 함께해 행운”···SON, 요리스와 감... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612130945003?pt=nv
-- PGA 투어카드에서 멀어진 신상훈…이경훈·이상희·오승택 등 Q-스쿨 최... (golfhankook.hankooki.com) https://golfhankook.hankooki.com/news/articleView.html?idxno=20022873
+- 유럽 여자 핸드볼 선수권, 헝가리가 루마니아 완파하고 메인 라운드 2위... (mk.co.kr) https://www.mk.co.kr/article/12232806
+- 손흥민 '특별한 동료' 위고 요리스 은퇴에 작별 인사 "안녕, 나의 골키퍼... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=162304
+- “상복 대신 골프복 입고 와주세요”…17세 한국계 골프 유망주 떠나보... (sportsseoul.com) https://www.sportsseoul.com/news/read/1656172?ref=naver
+- "진심으로 죄송합니다" 안세영 , 1년간 딱 두 번 졌는데! '승률 97.3%'에도... (osen.co.kr) http://www.osen.co.kr/article/G1112922775
+- "야구 그만할까 고민했는데" 눈물로 전한 박상원의 진심…2027년도 그는... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553779525
+- 안세영이 대체 왜 죄송해! 75경기서 고작 2패+세계 최초 2년 연속 11관왕... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025004
+- [GOAL 현장] ‘서울이랜드 12번째 승격 도전도 좌절’ 4,625일의 ㄱ1다림... (goal.com) https://www.goal.com/kr/뉴스/a/bltf47a7e0900314f97
+- 손흥민 , '11년 동료' 요리스 은퇴에 "함께 할 수 있어 행운" (mbn.mk.co.kr) http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00011&news_seq_no=5236075
+- 손흥민 , 10년 함께한 요리스 은퇴에 작별 인사…“함께해 행운이었다” (g-enews.com) https://www.g-enews.com/view.php?ud=202612131051259377ea13369bfa_1
+- 벵거가 본 아시아 축구 해법…“5~12세부터 제대로 가르쳐야” (sports.khan.co.kr) https://sports.khan.co.kr/article/202612131054013?pt=nv
+- “히데오, 너 때문에” 얼굴 비췄더니 판매량 난리났다…식품업계가 광... (sedaily.com) https://www.sedaily.com/article/20125973?ref=naver
+- 박상하, PGA 투어 Q스쿨 3라운드 공동 59위…신상훈 등 한국 선수 들 하위... (viva100.com) https://www.viva100.com/article/20261213500243
+- 호키·왕빈에 OH +α면 필승, 삼성화재 승리 공식…송명근의 활약이 더 ... (sportsseoul.com) https://www.sportsseoul.com/news/read/1656158?ref=naver
+- 하나금융, 안산 고용취약계층 자립 지원에 8000만원 기부 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261213027502461
+- 대기록 앞에서 결국 눈물, 다시 뛰는 안세영 "무너지지 않는 단단함 만... (isplus.com) https://isplus.com/article/view/isp202612130034
+- 고창청소년드론축구단 ‘하랑’, 대한민국 대표 홍콩 국제대회 출격 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261211010003946
+- [오피셜]LA FC 깜짝 대변혁 공식발표! 결국 현역 은퇴… 손흥민 과 오랜 기... (sportschosun.com) https://www.sportschosun.com/football/2026-12-13/202612130100075570005843
+- 역대급 비난받은 구자욱의 이별…강민호는 참 아름답게 보내줬다, 구자... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1734870
+- 남자 배구 삼성화재, 한국전력 연속 범실에 대역전승 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261213104122Qx8
+- 하나금융, 안산 취약계층에 8000만원 기부 … 지역사회 자립 지원 (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=93690
+- 손흥민, 10년 함께 한 GK 요리스에 작별 인사…"함께 해 행운" (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261213104015Yqu
+- 한국 출신 레프스나이더, 15년 선수 생활 마감…카디널스 타격 분석가로... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436627
+- '음주운전 검사' 현역 국가대표, 람보르기니로 가로등 들이받아 단독 교... (sportschosun.com) https://www.sportschosun.com/football/2026-12-13/202612130100075100005816
+- 한국 대파한 일본 꺾었는데 결승 못 갔다...프랑스 U-17, 3위 결정전서 ... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700576
+- 손흥민, ‘10년 동행’ 요리스에 작별 인사…“나의 골키퍼, 함께 뛸 수... (sedaily.com) https://www.sedaily.com/article/20125969?ref=naver
+- 신상훈, PGA Q스쿨 3R 공동 95위… 한국 선수 들 동반 부진 (newsis.com) https://www.newsis.com/view/NISX20261213_0003906662
+- ‘춘천의 아들’ 황희찬, 12 경기 만에 터진 샬케 데뷔골 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261212500215
+- 극적 잔류 일군 광주FC, 이제 ‘재정·관중 절벽’ 넘어야 산다 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612131032003?pt=nv
+- 이승기 '왕따 의혹' 폭로에 강호동 진땀…"1박2일 때 나만 빼고 회식"('... (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-13/202612130100075530005840
+- ‘신인감독 김연경2’ 필승 원더독스, 경일대와 맞대결…김다솔 선발 세... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261213503514

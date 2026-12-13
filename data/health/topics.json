@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-13T10:08:34.886854+09:00",
+ "updated": "2026-12-13T11:08:32.609529+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 59,
+   "count": 60,
    "angles": [
     "부작용",
     "에 좋은",
@@ -12,6 +12,12 @@
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "12월 첫 주 독감 입원환자 7년 만에 '최다'…65세 이상이 68.4%",
+     "link": "https://www.dongascience.com/news/view/81379",
+     "t": "2026-12-13T10:55:00+09:00",
+     "by": "dongascience.com"
+    },
     {
      "title": "제주 어린이·청소년 독감 급증…예방 접종률 전국 하위",
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737169&ref=A",
@@ -35,12 +41,6 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=851369",
      "t": "2026-12-12T14:56:00+09:00",
      "by": "jemin.com"
-    },
-    {
-     "title": "독감 입원환자 7년 만에 최다…10명 중 7명은 65세 이상",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631124",
-     "t": "2026-12-12T13:28:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -250,6 +250,47 @@
    ]
   },
   {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 8,
+   "angles": [
+    "효능",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "“못 참을 때마다 마셨다”… ‘37kg 감량’ 풍자의 다이어트 비결",
+     "link": "https://kormedi.com/?p=2922553",
+     "t": "2026-12-13T11:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "송가인 \"배는 없어야 예쁘다\"…공복 다이어트 효과 는",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906366",
+     "t": "2026-12-12T20:19:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "다이어트·건강식 ‘누에콩’ 먹은 아이들⋯황달·콜라색 소변 등 증상...",
+     "link": "https://kormedi.com/?p=2923727",
+     "t": "2026-12-12T18:01:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "살 빼려면 술부터 줄여라?…안보현이 밝힌 다이어트 습관",
+     "link": "https://www.newsis.com/view/NISX20261209_0003902052",
+     "t": "2026-12-12T03:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "“오래 못 산다”는 말에 다이어트 결심… 40대 남성이 10kg 뺀 방법 ‘두...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101823.html",
+     "t": "2026-12-12T00:02:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "고혈압",
    "kind": "질환·증상",
    "count": 7,
@@ -291,43 +332,42 @@
    ]
   },
   {
-   "name": "다이어트",
-   "kind": "운동·생활",
+   "name": "당뇨",
+   "kind": "질환·증상",
    "count": 7,
    "angles": [
-    "효능",
-    "에 좋은"
+    "부작용"
    ],
    "items": [
     {
-     "title": "송가인 \"배는 없어야 예쁘다\"…공복 다이어트 효과 는",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906366",
-     "t": "2026-12-12T20:19:00+09:00",
-     "by": "newsis.com"
+     "title": "먹는 GLP-1 '파운다요' 당뇨 승인…리벨서스 직접 비교서 우위",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=102825",
+     "t": "2026-12-13T10:14:00+09:00",
+     "by": "k-health.com"
     },
     {
-     "title": "다이어트·건강식 ‘누에콩’ 먹은 아이들⋯황달·콜라색 소변 등 증상...",
-     "link": "https://kormedi.com/?p=2923727",
-     "t": "2026-12-12T18:01:00+09:00",
+     "title": "한국선 주사, 미국선 알약…노보, 고용량 오젬픽으로 당뇨 시장 공략",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026121116014579182",
+     "t": "2026-12-13T07:18:00+09:00",
+     "by": "newsway.co.kr"
+    },
+    {
+     "title": "비만약 넘어 2형 당뇨 무대로 향한 릴리 파운다요, 노보 오젬픽 알약과...",
+     "link": "https://www.g-enews.com/view.php?ud=20261212064352191fda4f5ab74_1",
+     "t": "2026-12-12T06:58:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "아침 공복에 먼저 먹지 말아야 것들…‘당뇨 전 단계’, 체중에 어떤 변...",
+     "link": "https://kormedi.com/?p=2923318",
+     "t": "2026-12-11T19:02:00+09:00",
      "by": "kormedi.com"
     },
     {
-     "title": "살 빼려면 술부터 줄여라?…안보현이 밝힌 다이어트 습관",
-     "link": "https://www.newsis.com/view/NISX20261209_0003902052",
-     "t": "2026-12-12T03:00:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "“오래 못 산다”는 말에 다이어트 결심… 40대 남성이 10kg 뺀 방법 ‘두...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101823.html",
-     "t": "2026-12-12T00:02:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "\"3㎏ 감량부터 복근까지\"…'43세' 이현이의 현실 다이어트 비법",
-     "link": "https://www.newsis.com/view/NISX20261207_0003897952",
-     "t": "2026-12-12T00:00:00+09:00",
-     "by": "newsis.com"
+     "title": "아침 공복에 먼저 먹지 말아야 할 것들…‘당뇨 전 단계’, 체중에 어떤...",
+     "link": "https://kormedi.com/?p=2923318",
+     "t": "2026-12-11T19:02:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },
@@ -413,46 +453,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630566",
      "t": "2026-12-10T18:18:00+09:00",
      "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "한국선 주사, 미국선 알약…노보, 고용량 오젬픽으로 당뇨 시장 공략",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026121116014579182",
-     "t": "2026-12-13T07:18:00+09:00",
-     "by": "newsway.co.kr"
-    },
-    {
-     "title": "비만약 넘어 2형 당뇨 무대로 향한 릴리 파운다요, 노보 오젬픽 알약과...",
-     "link": "https://www.g-enews.com/view.php?ud=20261212064352191fda4f5ab74_1",
-     "t": "2026-12-12T06:58:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "아침 공복에 먼저 먹지 말아야 것들…‘당뇨 전 단계’, 체중에 어떤 변...",
-     "link": "https://kormedi.com/?p=2923318",
-     "t": "2026-12-11T19:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "아침 공복에 먼저 먹지 말아야 할 것들…‘당뇨 전 단계’, 체중에 어떤...",
-     "link": "https://kormedi.com/?p=2923318",
-     "t": "2026-12-11T19:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "늘어나는 2030 당뇨…\"인지조차 못 해\"",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004453",
-     "t": "2026-12-10T17:46:00+09:00",
-     "by": "asiatoday.co.kr"
     }
    ]
   },

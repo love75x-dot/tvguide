@@ -1,14 +1,541 @@
 {
  "date": "2026-12-13",
- "updated": "2026-12-13T10:08:34.886854+09:00",
+ "updated": "2026-12-13T11:08:32.609529+09:00",
  "articles": [
+  {
+   "title": "보틀벙커, ‘ AI 소믈리에’ 도입 1년 6개월…앱 월평균 방문자 52%↑",
+   "link": "https://www.g-enews.com/view.php?ud=202612131107064208a96f092d0c_1",
+   "t": "2026-12-13T11:10:00+09:00",
+   "by": "g-enews.com",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "SK하이닉스, 2년 연속 GSA 우수 아태 반도체 기업상 수상",
+   "link": "https://www.mt.co.kr/industry/2026/12/13/2026121310500613033",
+   "t": "2026-12-13T11:08:00+09:00",
+   "by": "mt.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "삼성전자 16일부터 글로벌 전략협의회…내년 DX부문 수익성 제고 모색",
+   "link": "https://www.hani.co.kr/arti/economy/marketing/1291746.html",
+   "t": "2026-12-13T11:08:00+09:00",
+   "by": "hani.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "나도 모르게 AI 비서가 세 번 결제했다면?…국회도 ‘에이전틱 커머스’...",
+   "link": "https://biz.heraldcorp.com/article/10967761?ref=naver",
+   "t": "2026-12-13T11:08:00+09:00",
+   "by": "biz.heraldcorp.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "아이폰 듀오 329만원· 갤럭시 Z 폴드8 228만원…구매 희망가와 격차",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=851531",
+   "t": "2026-12-13T11:06:00+09:00",
+   "by": "jemin.com",
+   "tags": [
+    "스마트폰"
+   ]
+  },
+  {
+   "title": "통신사 AI 초개인화 추천 경쟁…이용 이력 적어도 맞춤 제안",
+   "link": "http://www.4th.kr/news/articleView.html?idxno=2124052",
+   "t": "2026-12-13T11:04:00+09:00",
+   "by": "4th.kr",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "현대차 정몽구 재단, 민관학 협력으로 사회복지 인재 30명 양성",
+   "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890502",
+   "t": "2026-12-13T11:04:00+09:00",
+   "by": "getnews.co.kr",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "SK하이닉스, 우수 아태 반도체 기업상 ‘GSA 어워즈’ 2년 연속 수상",
+   "link": "https://www.khan.co.kr/article/202612131104001",
+   "t": "2026-12-13T11:04:00+09:00",
+   "by": "khan.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "재계 오너 3·4세대들의 '특색 행보' … 해외 파병 줄잇고 아버지 기업 ...",
+   "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/13/2026121350036.html",
+   "t": "2026-12-13T11:04:00+09:00",
+   "by": "biz.newdaily.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "네이버·토스, 결제 단말기 보급 확대…'데이터 확보' 겨냥",
+   "link": "https://www.asiatime.co.kr/article/20261210500304",
+   "t": "2026-12-13T11:02:00+09:00",
+   "by": "asiatime.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "KB증권, 12월 둘째주 삼성에스디에스 등 5종목 매수 추천",
+   "link": "https://www.bigtanews.co.kr/article/view/big202612130004",
+   "t": "2026-12-13T11:02:00+09:00",
+   "by": "bigtanews.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "ETF 최근 주춤했지만…개인, '최단기간 100조원' 순매수",
+   "link": "https://biz.sbs.co.kr/article_hub/20000352419?division=NAVER",
+   "t": "2026-12-13T11:02:00+09:00",
+   "by": "biz.sbs.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "HBM 왕좌 흔드는 삼성전자…두 분기 만에 SK하닉과 격차 28%p 축소",
+   "link": "http://www.joseilbo.com/news/news_read.php?uid=581686&class=78&grp=",
+   "t": "2026-12-13T11:01:00+09:00",
+   "by": "joseilbo.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "[챗ICT]인도에서 나온 '가벼운 배그'…무엇이 다를까",
+   "link": "https://news.bizwatch.co.kr/article/mobile/2026/12/11/0028",
+   "t": "2026-12-13T11:00:00+09:00",
+   "by": "bizwatch.co.kr",
+   "tags": [
+    "스마트폰"
+   ]
+  },
+  {
+   "title": "'정보화 앞서가자'의 결기, AI 시대에도 필요하다",
+   "link": "https://zdnet.co.kr/view/?no=20261209230920",
+   "t": "2026-12-13T11:00:00+09:00",
+   "by": "zdnet.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "챗봇으로 리만 가설 푸는 사이···전 세계 CPU 36만개 장악한 아르텍스",
+   "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262255",
+   "t": "2026-12-13T11:00:00+09:00",
+   "by": "womaneconomy.co.kr",
+   "tags": [
+    "통신·요금",
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "AI 신약개발 확산에 커지는 ‘바이오 소부장’⋯K바이오 기회 잡나",
+   "link": "https://www.etoday.co.kr/news/view/2658326",
+   "t": "2026-12-13T11:00:00+09:00",
+   "by": "etoday.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "HBM4·iHBM·375단 낸드 앞세운 SK하이닉스…GSA 2년 연속 수상에 생산기...",
+   "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306524",
+   "t": "2026-12-13T11:00:00+09:00",
+   "by": "financialpost.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "삼성전자, 16일 글로벌 전략협의회…'에이전틱 AI'로 반등 모색",
+   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003247",
+   "t": "2026-12-13T10:58:00+09:00",
+   "by": "it.chosun.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "직장인 선호 기업 ‘네카라쿠배’ 보다 ‘삼전닉스’",
+   "link": "https://m.skyedaily.com/news_view.html?ID=316124",
+   "t": "2026-12-13T10:58:00+09:00",
+   "by": "skyedaily.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "삼성준감위, 15일 박학규 사장과 간담회…노사 현안 논의",
+   "link": "https://www.newsway.co.kr/news/view?ud=2026121310442160821",
+   "t": "2026-12-13T10:54:00+09:00",
+   "by": "newsway.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "삼성전자, 내년 실적 반등 해법 모색…AI·로봇·반도체 전략 재점검",
+   "link": "https://www.g-enews.com/view.php?ud=202612131045574951112616b072_1",
+   "t": "2026-12-13T10:52:00+09:00",
+   "by": "g-enews.com",
+   "tags": [
+    "스마트폰"
+   ]
+  },
+  {
+   "title": "SK하이닉스, GSA ‘우수 아태 반도체 기업상’ 2년 연속 수상",
+   "link": "https://www.etoday.co.kr/news/view/2660127",
+   "t": "2026-12-13T10:52:00+09:00",
+   "by": "etoday.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "삼성전자, 16일부터 글로벌 전략회의…내년 AI 사업 청사진",
+   "link": "https://www.newspim.com/news/view/20261213000020",
+   "t": "2026-12-13T10:52:00+09:00",
+   "by": "newspim.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "SK하이닉스, 글로벌 반도체 기업상 2년 연속 수상 … AI 메모리 리더십...",
+   "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93691",
+   "t": "2026-12-13T10:52:00+09:00",
+   "by": "worktoday.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "삼성 준감위, 박학규 사장과 조직개편 후 첫 간담회…노사 문제·주주환...",
+   "link": "https://view.asiae.co.kr/article/2026121310500197623",
+   "t": "2026-12-13T10:50:00+09:00",
+   "by": "view.asiae.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "\"이 와인에 이 음식 어때요?\"…롯데마트, AI 소믈리에 개편",
+   "link": "https://www.mt.co.kr/living/2026/12/13/2026121310035291839",
+   "t": "2026-12-13T10:48:00+09:00",
+   "by": "mt.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "SK하이닉스, GSA 반도체 기업상 2년 연속 수상… HBM4·AI 메모리 성과",
+   "link": "https://biz.chosun.com/it-science/ict/2026/12/13/KQHQSIRXOVBE5OVLFUAGS3SNJY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "t": "2026-12-13T10:43:00+09:00",
+   "by": "biz.chosun.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "오픈AI, GPT-6.3 아스트라 공개…오디오·영상 직접 인식",
+   "link": "https://www.ajunews.com/view/20261213103717091",
+   "t": "2026-12-13T10:42:00+09:00",
+   "by": "ajunews.com",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "삼성 갤럭시 , 16년 연속 브랜드 가치 1위",
+   "link": "https://www.mk.co.kr/article/12232797",
+   "t": "2026-12-13T10:40:00+09:00",
+   "by": "mk.co.kr",
+   "tags": [
+    "스마트폰"
+   ]
+  },
+  {
+   "title": "SK하이닉스, 'GSA 어워즈' 아시아·태평양 부문 2년 연속 수상",
+   "link": "https://www.businessplus.kr/news/articleView.html?idxno=121377",
+   "t": "2026-12-13T10:40:00+09:00",
+   "by": "businessplus.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "주민이 스스로 살아가는 생활 시뮬, '윈드헤이븐' 출시",
+   "link": "https://www.gamemeca.com/mv.php?inflow=naver&gid=1785471",
+   "t": "2026-12-13T10:39:00+09:00",
+   "by": "gamemeca.com",
+   "tags": [
+    "게임"
+   ]
+  },
+  {
+   "title": "롯데마트 보틀벙커, ' AI 소믈리에' 고도화 … 오프라인 구매 연계 강화",
+   "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/13/2026121350033.html",
+   "t": "2026-12-13T10:38:00+09:00",
+   "by": "biz.newdaily.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "SK하이닉스, HBM 넘어 AI 메모리로…글로벌 기술 경쟁력 인정",
+   "link": "https://www.g-enews.com/view.php?ud=202612131021432917112616b072_1",
+   "t": "2026-12-13T10:38:00+09:00",
+   "by": "g-enews.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "SK하이닉스, 글로벌 메모리 기술력 입증…GSA 아시아 태평양 부문 2년 연...",
+   "link": "https://view.asiae.co.kr/article/2026121310374385194",
+   "t": "2026-12-13T10:37:00+09:00",
+   "by": "view.asiae.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "원스토어, K콘텐츠 유통 창구로 보폭 확대",
+   "link": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408534",
+   "t": "2026-12-13T10:36:00+09:00",
+   "by": "tgdaily.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "SK하이닉스, 美 'GSA 어워즈' 우수 아태 반도체 기업상 수상… 2년 연속...",
+   "link": "https://www.ajunews.com/view/20261213102933081",
+   "t": "2026-12-13T10:36:00+09:00",
+   "by": "ajunews.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "매드 사이언티스트가 되는 시뮬레이터 신작 , 스팀에 출시",
+   "link": "https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785470",
+   "t": "2026-12-13T10:34:00+09:00",
+   "by": "gamemeca.com",
+   "tags": [
+    "게임"
+   ]
+  },
+  {
+   "title": "개인정보 유출 해법 \"데이터 최소화·토큰화\"···뚫려도 무용지물화해...",
+   "link": "https://www.globale.co.kr/news/articleView.html?idxno=42222",
+   "t": "2026-12-13T10:34:00+09:00",
+   "by": "globale.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "삼성 준법감시위, 성과급 갈등·주주환원 논의 전망..15일 사업지원실과...",
+   "link": "https://kpenews.com/View.aspx?No=4355778",
+   "t": "2026-12-13T10:34:00+09:00",
+   "by": "kpenews.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "삼성전자, 16일부터 글로벌 전략회의…\"AI·공조 신사업 육성책\"",
+   "link": "https://www.newsway.co.kr/news/view?ud=2026121310064328487",
+   "t": "2026-12-13T10:32:00+09:00",
+   "by": "newsway.co.kr",
+   "tags": [
+    "스마트폰"
+   ]
+  },
+  {
+   "title": "SK하이닉스, GSA 어워즈 '우수 아시아 태평양 반도체 기업상' 2년 연속 수...",
+   "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255957",
+   "t": "2026-12-13T10:32:00+09:00",
+   "by": "nextdaily.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "SK하이닉스, 'GSA 어워즈' 아시아태평양 기업상 수상…2년 연속",
+   "link": "https://www.it-b.co.kr/news/articleView.html?idxno=91107",
+   "t": "2026-12-13T10:32:00+09:00",
+   "by": "it-b.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "삼성전자, 16일 글로벌 전략회의… 내년 전략·수익성 재편 모색",
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3457028",
+   "t": "2026-12-13T10:30:00+09:00",
+   "by": "newscj.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "무대는 하늘섬, 공장 시뮬 신작 '클라우드라이트' 1월 출시",
+   "link": "https://www.gamemeca.com/mv.php?inflow=naver&gid=1785469",
+   "t": "2026-12-13T10:29:00+09:00",
+   "by": "gamemeca.com",
+   "tags": [
+    "게임"
+   ]
+  },
+  {
+   "title": "냉장고 벽 얇게 해 700리터대…가구장 맞춤 경쟁",
+   "link": "http://www.4th.kr/news/articleView.html?idxno=2124051",
+   "t": "2026-12-13T10:28:00+09:00",
+   "by": "4th.kr",
+   "tags": [
+    "가전"
+   ]
+  },
+  {
+   "title": "오픈AI, 첫 AI 기기 공개 내년으로 연기...\"디자인은 이미 확정\"",
+   "link": "https://www.aitimes.com/news/articleView.html?idxno=218383",
+   "t": "2026-12-13T10:26:00+09:00",
+   "by": "aitimes.com",
+   "tags": [
+    "스마트폰",
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "삼성전자, 16일부터 글로벌 전략회의…'칩플레이션' 해법 모색",
+   "link": "https://www.mt.co.kr/industry/2026/12/13/2026121309224583046",
+   "t": "2026-12-13T10:24:00+09:00",
+   "by": "mt.co.kr",
+   "tags": [
+    "스마트폰",
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "삼성전자, 국내 키친핏 최대 702L ‘비스포크 AI 냉장고’ 공개…CES 2027...",
+   "link": "https://www.sportsseoul.com/news/read/1656167?ref=naver",
+   "t": "2026-12-13T10:24:00+09:00",
+   "by": "sportsseoul.com",
+   "tags": [
+    "가전"
+   ]
+  },
+  {
+   "title": "[단독]뮤즈, 한국선 통장·카드내역 못 본다…금융정보 접근 차단",
+   "link": "https://www.news1.kr/it-science/internet-platform/6384925",
+   "t": "2026-12-13T10:23:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "AI·앱",
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "박천오 피앤피시큐어 대표, 정보보호산업 발전 유공 과기정통부 장관 표...",
+   "link": "https://zdnet.co.kr/view/?no=20261213102232",
+   "t": "2026-12-13T10:23:00+09:00",
+   "by": "zdnet.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "삼성전자, 2027년형 키친핏 냉장고 공개 … 국내 최대 702L 구현",
+   "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93688",
+   "t": "2026-12-13T10:22:00+09:00",
+   "by": "worktoday.co.kr",
+   "tags": [
+    "가전"
+   ]
+  },
+  {
+   "title": "개인정보 유출 왜 반복되나···데이터 집중·AI 저비용 공격·사후 제...",
+   "link": "https://www.globale.co.kr/news/articleView.html?idxno=42221",
+   "t": "2026-12-13T10:22:00+09:00",
+   "by": "globale.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "SK하이닉스, GSA 어워즈 '우수 아태 반도체 기업상' 2년 연속 수상",
+   "link": "http://www.inews24.com/view/2036747",
+   "t": "2026-12-13T10:21:00+09:00",
+   "by": "inews24.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "삼성전자, 글로벌 전략회의 돌입…내년 사업 밑그림 그린다",
+   "link": "https://www.asiatime.co.kr/article/20261213500034",
+   "t": "2026-12-13T10:20:00+09:00",
+   "by": "asiatime.co.kr",
+   "tags": [
+    "스마트폰"
+   ]
+  },
+  {
+   "title": "[뉴스+]현대차 수소전기차 넥쏘 1468.950㎞의 비결…'1W'까지 아낀 기술...",
+   "link": "https://www.businessplus.kr/news/articleView.html?idxno=121374",
+   "t": "2026-12-13T10:20:00+09:00",
+   "by": "businessplus.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "삼성전자, CES 2027서 '비스포크 AI 냉장고' 신제품 공개…용량 더 커진...",
+   "link": "https://view.asiae.co.kr/article/2026121310191547755",
+   "t": "2026-12-13T10:19:00+09:00",
+   "by": "view.asiae.co.kr",
+   "tags": [
+    "가전"
+   ]
+  },
+  {
+   "title": "삼성전자, 16일 글로벌 전략회의…'에이전틱 AI'로 실적 반등 모색",
+   "link": "https://www.news1.kr/industry/general-industry/6384955",
+   "t": "2026-12-13T10:19:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
   {
    "title": "삼성전자, 16일 글로벌 전략협의회…‘에이전틱 AI’로 DX 실적 반등 노...",
    "link": "https://www.ekn.kr/web/view.php?key=20261213027062468",
    "t": "2026-12-13T10:14:00+09:00",
    "by": "ekn.kr",
    "tags": [
-    "IT 업계"
+    "IT 업계",
+    "스마트폰"
    ]
   },
   {
@@ -18,6 +545,15 @@
    "by": "mediapen.com",
    "tags": [
     "IT 업계"
+   ]
+  },
+  {
+   "title": "삼성전자, ‘비상 경영’ 글로벌 전략회의 돌입… 수익성 회복·미래 먹...",
+   "link": "https://www.mediapen.com/news/view/1144415",
+   "t": "2026-12-13T10:14:00+09:00",
+   "by": "mediapen.com",
+   "tags": [
+    "스마트폰"
    ]
   },
   {
@@ -344,8 +880,8 @@
    "t": "2026-12-13T09:42:00+09:00",
    "by": "meconomynews.com",
    "tags": [
-    "스마트폰",
-    "AI·앱"
+    "AI·앱",
+    "스마트폰"
    ]
   },
   {
@@ -409,8 +945,8 @@
    "by": "yna.co.kr",
    "tags": [
     "AI·앱",
-    "보안·개인정보",
-    "IT 업계"
+    "IT 업계",
+    "보안·개인정보"
    ]
   },
   {
@@ -492,8 +1028,8 @@
    "t": "2026-12-13T09:18:00+09:00",
    "by": "biz.chosun.com",
    "tags": [
-    "스마트폰",
-    "IT 업계"
+    "IT 업계",
+    "스마트폰"
    ]
   },
   {
@@ -1822,6 +2358,15 @@
   {
    "title": "같은 연봉인데 성과급 14억 vs 8억…삼성전자 ‘고과 전쟁’",
    "link": "https://www.ekn.kr/web/view.php?key=20261211021391835",
+   "t": "2026-12-13T06:00:00+09:00",
+   "by": "ekn.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "전화·카톡·TV로 만난다…‘모두의 AI’ 15일 출격",
+   "link": "https://www.ekn.kr/web/view.php?key=20261212026292361",
    "t": "2026-12-13T06:00:00+09:00",
    "by": "ekn.kr",
    "tags": [

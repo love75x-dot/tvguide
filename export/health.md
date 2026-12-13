@@ -1,23 +1,34 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-13 10:08 (한국 시간)
+갱신: 2026-12-13 11:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 59건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
+- **독감** (질환·증상, 기사 60건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
 - **혈당** (질환·증상, 기사 23건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 - **단백질** (영양제, 기사 16건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **치매** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **감기** (질환·증상, 기사 8건)
+- **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능, 에 좋은
 - **고혈압** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
-- **다이어트** (운동·생활, 기사 7건) · 많이 다룬 방향: 효능, 에 좋은
+- **당뇨** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 - **커피** (식품·제철, 기사 7건) · 많이 다룬 방향: 효능, 에 좋은, 부작용, 먹는 법
 - **콜레스테롤** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 효능, 부작용
-- **당뇨** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
 - **염증** (질환·증상, 기사 5건)
 - **우유** (식품·제철, 기사 5건) · 많이 다룬 방향: 먹는 법, 효능
 - **탈모** (질환·증상, 기사 4건)
 - **갱년기** (질환·증상, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- 고성군보건소 2027년 통합건강증진사업 주민요구도 설문조사 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261212500301
+- 칼칼한 닭볶음탕은 어때?…살 빼는 데 도움 되는 5가지 음식 조합 (kormedi.com) https://kormedi.com/?p=2923880
+- “못 참을 때마다 마셨다”… ‘37kg 감량’ 풍자의 다이어트 비결 (kormedi.com) https://kormedi.com/?p=2922553
+- 양구군보건소 '2026년 강원특별자치도 심뇌혈관 질환 예방 ·관리 사업 워... (jeonmae.co.kr) https://www.jeonmae.co.kr/news/articleView.html?idxno=1321715
+- 농림분야 안전대책 이행률 91.6%…농식품부, 내년 농업안전정책과 신설 (ajunews.com) https://www.ajunews.com/view/20261213094020037
+- 12월 첫 주 독감 입원환자 7년 만에 '최다'…65세 이상이 68.4% (dongascience.com) https://www.dongascience.com/news/view/81379
+- 양구군보건소, 심뇌혈관 질환 예방 ·관리 사업 2개 부문 우수기관 선정 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5094382
+- 김해시 직장 운동 경기부, 인권과 존중의 스포츠문화 조성 앞장 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=591458
+- 광주 광산구, 비만예방관리·신체활동사업 우수기관 동시 선정 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000092732
+- 인천시교육청, '인천교육정책 연구 콘퍼런스' 성료 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261211010004040
+- 먹는 GLP-1 '파운다요' 당뇨 승인…리벨서스 직접 비교서 우위 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=102825
 - 남성과는 증상이 다르다…여성이 지켜야 할 심장 건강 원칙 (kormedi.com) https://kormedi.com/?p=2923873
 - “주말이니 늦잠 자볼까?”⋯아침 늦게 먹을수록 살찌고 '사망 위험' 높... (kormedi.com) https://kormedi.com/?p=2923599
 - 하루 걸러 송년회…건강 리듬 유지하려면[e건강~쏙] (etoday.co.kr) https://www.etoday.co.kr/news/view/2659858
@@ -37,14 +48,3 @@
 - "혈당 때문에 감자 끊었다면?"… 다시 보는 감자 효능 4가지 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71254
 - 비만치료제가 계속 진화하는 이유 [박민선의 건강톡톡] (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=396839
 - 서대문구의회 최은정 의원, 배달음식점 위생·공공체육시설 안전관리 강... (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5094247
-- 세종대 연구팀, 기존 중력 이론 한계 제시 (naeil.com) https://www.naeil.com/news/read/612141?ref=naver
-- “밥 먹다 ‘이 증상’ 있으면 당장 병원 가라”…의사가 경고한 질병,... (sedaily.com) https://www.sedaily.com/article/20125951?ref=naver
-- “식이섬유도 종류가 있다?”…영양사가 말하는 ‘수용성·불용성’ 둘... (kormedi.com) https://kormedi.com/?p=2922901
-- [ASH 2026] AZ '수로바타미그', 여포성 림프종 치료 지평 바꿀까 (docdocdoc.co.kr) https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045418
-- “3주간 ‘이 주스’ 마셨을 뿐인데 이런 일이”…대장암 진행 신호가 ... (sedaily.com) https://www.sedaily.com/article/20125948?ref=naver
-- 릭시아나 10년…'심방세동 맞춤형 항응고치료' 주목 (dailymedi.com) https://dailymedi.com/news/news_view.php?wr_id=943617
-- 한국선 주사, 미국선 알약…노보, 고용량 오젬픽으로 당뇨 시장 공략 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026121116014579182
-- "일주일 딱 한 번이면 된다고?"…치매 위험 67% 낮아진 뜻밖의 습관[실험... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121115314742112
-- "여보, 일주일에 딱 한 번만 해봐요"…별일 아닌 줄 알았는데 치매 위험... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121115314742112
-- 중독치료, 인지 개선까지 확장되는 비만치료제 (weekly.donga.com) https://weekly.donga.com/3/all/11/6497512/1
-- "고위험 림프종, CIK 세포치료로 재발 위험 낮춰"[일문일답] (newsis.com) https://www.newsis.com/view/NISX20261211_0003905732

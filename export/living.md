@@ -1,17 +1,17 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-13 10:08 (한국 시간)
+갱신: 2026-12-13 11:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 168건) · 많이 다룬 방향: 방법, 추천
-- **난방** (계절 살림, 기사 49건) · 많이 다룬 방향: 주의, 추천, 방법, 절약
+- **김장** (계절 살림, 기사 179건) · 많이 다룬 방향: 방법, 추천
+- **난방** (계절 살림, 기사 52건) · 많이 다룬 방향: 주의, 추천, 방법, 절약
 - **가습기** (계절 살림, 기사 14건)
-- **곰팡이** (청소·세탁, 기사 7건)
+- **곰팡이** (청소·세탁, 기사 6건)
 - **동파** (계절 살림, 기사 6건)
 - **전기요금** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약
 - **트리** (인테리어·가구, 기사 5건) · 많이 다룬 방향: 추천
 - **관리비** (생활비·절약, 기사 4건)
-- **수납** (정리·수납, 기사 4건)
 - **결로** (청소·세탁, 기사 3건)
 - **보일러** (계절 살림, 기사 3건)
+- **수납** (정리·수납, 기사 3건)
 - **조명** (인테리어·가구, 기사 3건)
 - **할인** (생활비·절약, 기사 3건) · 많이 다룬 방향: 절약
 - **단열** (계절 살림, 기사 2건)
@@ -33,23 +33,23 @@
 - 할인행사: 블프, 코세페, 십일절, 쓱데이
 
 ## 최근 리빙 소식
-- 2013년부터 14년째 김장 나눔…삼성重, 올해도 6500포기 전달 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6620836?utm_source=naver&utm_medium=article&utm_campaign=20261213100747
-- 대전소방본부, 내년 2월까지 의용소방대와 겨울철 화재예방·생활안전 ... (chungnamilbo.co.kr) http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926443
-- KAI, 사천시·우주항공청과 김장 나눔…김치 10톤 전달 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121310030597454
-- “월세 인상폭 5%로 제한돼 있는데, 집주인이 한 방에 33% 올려달라네요... (sedaily.com) https://www.sedaily.com/article/20125958?ref=naver
-- 우리은행, 금융권과 '사랑의 온기나눔'…에너지 취약계층 지원 (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=143847
-- 우리은행, 금융권과 1억2000만원 상당 난방 용품 기부 (businesskorea.co.kr) https://www.businesskorea.co.kr/news/articleView.html?idxno=283572
-- 우리은행, 금융권 '사랑의 온기나눔' 동참…에너지 취약계층 지원 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=331143
-- 쿠팡CLS, 찾아가는 혹한기 건강 캠페인…안전관리 점검 및 방한용품 전... (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=331181
-- 우리銀 '사랑의 온기나눔'…1.2억 상당 난방 용품 전해 (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=317581
-- 12월 13일 캐시워크 돈버는퀴즈 정답…픽스 전동 에어펌프·미니 가습기 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=635484
-- KT&G, 연말 취약계층 겨울나기 지원…연탄 5만장· 김장 김치 4만㎏ 나눔 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=331174
-- 한일 LNG 공동조달 시 연평균 1천614억원 절감…에너지 공급 안정성도 높... (kidd.co.kr) https://kidd.co.kr/news/248465
-- [울릉도 르네상스] 장작불에서 LPG 배관망까지…울릉도의 에너지 혁명 (tf.co.kr) https://news.tf.co.kr/read/national/2399687.htm
-- "피클보다 맛있는 김치"…美 19지원사령부 '사랑의 김장 나눔' (news1.kr) https://www.news1.kr/local/daegu-gyeongbuk/6384742
-- 우리은행, '사랑의 온기나눔' 동참…취약계층에 난방 용품 등 지원 (delighti.co.kr) https://www.delighti.co.kr/news/articleView.html?idxno=126691
-- "1억2000만원 난방 온기·불법사금융 차단까지"… 우리은행, 11개 금융기... (dailysmart.co.kr) http://www.dailysmart.co.kr/news/articleView.html?idxno=134048
-- 우리은행, 금융권 '사랑의 온기나눔' 동참… 난방 용품 등 공동 기부 (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=448550
-- 우리은행, 에너지 취약계층 겨울나기 지원…금융권과 난방 용품 기부 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=142147
-- 우리은행, 취약계층 겨울나기 지원…1억2000만원 상당 난방 용품 기부 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1434852
-- 한·미 온정으로 버무리는 김장 (news1.kr) https://www.news1.kr/photos/8260403
+- 이마트 마산점, 마산합포구에 김장 김치 230박스 기탁 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=591527
+- 창원자생한방병원봉사회, 김장 김치로 든든한 겨울 지원 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=591533
+- 창원성민여고 텃밭에서 심은 채소로 김장 김치 나눔 행사 (idomin.com) https://www.idomin.com/news/articleView.html?idxno=2022035
+- 삼성중공업, 지역사회에 김치 6500포기 기부…14년째 김장 나눔 (idomin.com) https://www.idomin.com/news/articleView.html?idxno=2022033
+- 대구농업기술센터, 이주배경학생과 김장 체험...텃밭 수확물로 김치 담... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780380
+- [연재] 상호 만큼 세련된 분위기의 중국집, 부평 '뉴욕반점' (incheontoday.com) https://www.incheontoday.com/news/articleView.html?idxno=327681
+- 딸기 재배 에너지 부담 낮춘다…농진청, 태양에너지 활용 기술 개발 (newsis.com) https://www.newsis.com/view/NISX20261212_0003906295
+- 거창군 가조면, 생활 속 위험 예방 으로 촘촘한 복지안전망 구축 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=591464
+- 거제시 사립유치원연합회, 정성담은 김장 김치 111박스 기탁 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=591474
+- 대구 서구, 사랑의열매 달기 릴레이 동참…취약계층 570가구 지원 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2030314
+- [대구소식]트리니티항공, 국제선 얼리버드 프로모션…최대 14% 등 (newsis.com) https://www.newsis.com/view/NISX20261213_0003906688
+- 장흥소방서, 겨울철 축사 화재 선제 대응…전기· 난방 시설 집중점검 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2030295
+- 새마을운동 의령군지회, 사랑의 김장 김치 나눔 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=591513
+- 하동군 금성면, 14년째 이어온 김장 나눔 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=591523
+- 난방 비 지원받고도 '0원 사용'…전주 취약계층 1237세대 (jeonmin.co.kr) http://www.jeonmin.co.kr/news/articleView.html?idxno=452181
+- 전북 난방 기기 화재 피해액 4억6000만원…지난해보다 77% 증가 (jeonmin.co.kr) http://www.jeonmin.co.kr/news/articleView.html?idxno=452182
+- 김해시 내외동 체육회, 성금 500만 원 기탁으로 저소득 이웃에 김장 김치... (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=591438
+- 공덕향, 2000포기 김장 으로 이웃사랑 실천 (hyunbulnews.com) https://www.hyunbulnews.com/news/articleView.html?idxno=506896
+- KAI, 사천 취약계층 겨울나기 돕는다… 김장 김치 10t 마련 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2030312
+- 영천시, 경북 에너지정책 평가 공공부문 최우수상…상사업비 4천만원 확... (kbsm.net) https://www.kbsm.net/news/view.php?idx=545648

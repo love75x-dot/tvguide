@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-14 02:08 (한국 시간)
+갱신: 2026-12-14 03:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **자율주행 택시** (언론사 63곳)
    - [사진] 내일부터 상암동서 볼 자율주행 택시 https://www.joongang.co.kr/article/25487148
@@ -53,7 +53,7 @@
    - 삼성전자 2년간 M&A에 25조원 투자…추가 빅딜 이어지나 http://www.kjdaily.com/article.php?aid=1797177133695333276
    - 삼성전자, 내년 ‘에이전틱 AI’로 DX 적자 돌파 모색 https://www.kmib.co.kr/article/20261213501450
    - 삼성전자 16일부터 글로벌 전략회의…로봇·AI·반도체 사업 점검 http://www.kjdaily.com/article.php?aid=1797175387695220276
-2. **반도체** (언론사 39곳)
+2. **반도체** (언론사 38곳)
    - 삼성전자 16일부터 글로벌 전략회의…로봇·AI·반도체 사업 점검 http://www.kjdaily.com/article.php?aid=1797175387695220276
    - [부경호의 미래를 묻다] 메모리 반도체 점유율 1위 한국…40년 전 일본처... https://www.joongang.co.kr/article/25487173
    - 마이크론·브로드컴 날았다…폭락장 맞은 국내 반도체 주, 저가 매수 기... https://www.pinpointnews.co.kr/news/articleView.html?idxno=513592
@@ -75,6 +75,7 @@
    - 1.3GW 규모 LNG 열병합발전소 신설 절차 착수…내달 입찰 공고 https://www.sedaily.com/article/20126091?ref=naver
 
 ## 최근 자동차·오토바이 소식
+- 회의실 문 걸어 잠근 김제시의회... 이정자 의장은 입까지 닫았다 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=733818
 - 트럼프 행정부, 이번엔 "바이든 행정부, 한국 반도체 기업들의 중국 생... (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612140157322883
 - [2026 강원창조경제혁신센터 투자기업 스타트업 CEO] 수소 연소엔진과 수... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612147043d
 - [뉴스이슈&비즈] 삼성, HBM서 SK하이닉스 바짝 추격…점유율 격차 33→9%... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82579
@@ -94,9 +95,13 @@
 - 기아, 꺽인 이익률…송호성 ‘유임의 무게’ (fntimes.com) https://www.fntimes.com/html/view.php?ud=20261211230945344dd55077bc2_18
 - [사진] 내일부터 상암동서 볼 자율주행 택시 (joongang.co.kr) https://www.joongang.co.kr/article/25487148
 - [사설] 美 투자 이어 자동차 압박, G20서 해결 모색을 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261213010005113
-- 자율 진단 로봇부터 드론 분석까지…중부발전, 'AX 추진위 성과 공유회'... (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=731740
 
 ## 최근 IT 소식
+- 광고 없는 방치형 RPG '스켈레톤 키우기' 정식 출시 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785492
+- 논리 퍼즐 '액시도쿠' 한국어 공식 지원 시작 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785489
+- LG전자, 580리터 4도어 스마트 냉장고 'Fit&Max' 인도네시아 공개 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121322462814878c1ed9d56c_1
+- 도쿄타워로 후려치기! '랜드마크 브롤' 스팀 페이지 오픈 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785488
+- 엔비디아, AI 칩 ‘판매→ 임대’ 전환… K메모리 ‘대형 변수’ (kmib.co.kr) https://www.kmib.co.kr/article/20261213501449
 - 갤럭시 버즈4, 수면 센서 없이 잠들면 음악 멈춘다…판단은 스마트폰이... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182915
 - “ AI 해킹 100% 방어는 어려워… 신속 복구 회복 탄력성이 중요” (kmib.co.kr) https://www.kmib.co.kr/article/20261213501504
 - [2026 강원창조경제혁신센터 투자기업 스타트업 CEO] 데이터 기반 실내 ... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612147048d
@@ -112,8 +117,3 @@
 - [2026 강원창조경제혁신센터 투자기업 스타트업 CEO] 범용 AI 자동채점 및... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612147035d
 - [2026 강원창조경제혁신센터 투자기업 스타트업 CEO] 환자의 안전한 의약... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612147034d
 - 개인 ETF 14개월간 101조원 순매수…역대 최단기간 100조 돌파 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797176595695221276
-- [2026 강원창조경제혁신센터 투자기업 스타트업 CEO] GPCR 등 막단백질에... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612147033d
-- [2026 강원창조경제혁신센터 투자기업 스타트업 CEO] 강원도 춘천에서 감... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612147032d
-- [2026 강원창조경제혁신센터 투자기업 스타트업 CEO] 근감소증 신약개발... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612147030d
-- [2026 강원창조경제혁신센터 투자기업 스타트업 CEO] 플라즈마 기반 반도... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612147031d
-- 아이돌 카드는 기본, 신검 전 발급땐 경품도… 은행 ‘군심 잡기’ 경쟁 (chosun.com) https://www.chosun.com/economy/stock-finance/2026/12/14/FXDRTJZ7GFGLPBPBAY3CCDMTAY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news

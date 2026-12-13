@@ -1,10 +1,10 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-14 02:08 (한국 시간)
+갱신: 2026-12-14 03:10 (한국 시간)
 ## 지금 화제인 선수·팀
 - **안세영** (기타 종목, 기사 148건) · 많이 다룬 방향: 경기 결과, 부상
 - **K리그** (축구, 기사 79건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상, 이적·계약
 - **이강인** (축구, 기사 76건) · 많이 다룬 방향: 경기 결과, 부상, 이적·계약, 대표팀
-- **손흥민** (축구, 기사 53건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
+- **손흥민** (축구, 기사 55건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
 - **김도영** (야구, 기사 43건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
 - **구자욱** (야구, 기사 35건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **KBO** (야구, 기사 19건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
@@ -44,6 +44,10 @@
    - 안세영 57연승 끊더니 21세기 최초 대기록까지 세웠다!…中 왕즈이, 세계... https://www.spotvnews.co.kr/news/articleView.html?idxno=1025060
 
 ## 최근 24시간 스포츠 소식
+- "흥민이 형, 보고 있죠?" 독일에서 '찰칵 세레머니' 터졌다! 토트넘 '200... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1735056
+- [오피셜] 이게 대한민국 국가대표다…김민수 결승전 1골 1도움 원맨쇼, ... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102252
+- [오피셜]" 손흥민 이 그립고 존경스럽다" 역대 최고 선수 공식발표, 토트... (sportschosun.com) https://www.sportschosun.com/football/2026-12-13/202612140100077900005980
+- 손흥민 도 이 정도는 아니었다…'37세' 뮐러, 2년 연속 MLS컵 결승 진출→... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700603
 - 이런 한국 선수 있었나! 손흥민 떠난 뒤에도 여전한 영향력…토트넘 특... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700600
 - '와 미쳤다' 토트넘 출신 공격수 멀티골 폭발→쏘니 세리머니 '찰칵'…... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121321095184204
 - ' 김하성 엔 15초 만에 SS 내주더니' 페타주에겐 안돼! SD 복잡한 내야 정... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/14/2026121315132159429
@@ -70,7 +74,3 @@
 - 멀티골 뒤 손흥민 '찰칵 세리머니' 선보인 무어…"어릴 적부터 우상이었... (stoo.com) http://www.stoo.com/article.php?aid=110353865418
 - [오피셜] ‘충격’ 실책에 “형편없었어” 거센 비판받은 김민재 , 결국... (goal.com) https://www.goal.com/kr/뉴스/a/blt458d21bf9b8b406c
 - “33살에 커리어 하이”… 성장환의 성장 스토리 (kmib.co.kr) https://www.kmib.co.kr/article/20261214500014
-- “MVP 3연패보다는 K리그 우승이 더 절실” (chosun.com) https://www.chosun.com/sports/football/2026/12/14/CO762JUWXBCEBINWWPXGEGWP7A/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 야구·배구·농구 웃는데 프로축구만 관중 줄었다 (chosun.com) https://www.chosun.com/sports/football/2026/12/14/MZV4ZWTBABHDLH4FCZVJFSNHLU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 광주FC, 가까스로 1부 잔류… 내년 14개 구단 체제로 (chosun.com) https://www.chosun.com/sports/football/2026/12/14/AWBZB5OAWJBERNJE37RGRDJ3XI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 스켈레톤 정승기 ‘완벽 부활’ (chosun.com) https://www.chosun.com/sports/sports_general/2026/12/14/JZC2EQDO5JEA5G7Z74E67ZBL4U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news

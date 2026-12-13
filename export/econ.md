@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-14 02:08 (한국 시간)
+갱신: 2026-12-14 03:10 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 17곳)
    - ‘속초~고성’ 고속도로 반드시 뚫는다⋯3차 건설계획 발표 https://www.kwnews.co.kr/article/20261211500146
@@ -13,7 +13,7 @@
    - 스마트 해양치안 시대 연다...해경청, 인공지능 전환(AX) 성과공유회 개최 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793458&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-12&endDate=2026-12-12&srchWord=&period=
    - 해양경찰청-한국선급 맞손... 현장업무 중심 협력 분야 확대 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793456&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-12&endDate=2026-12-12&srchWord=&period=
    - 해경청, 현장 밀착형 예방활동으로해양 마약범죄 선제 차단 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793455&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-12&endDate=2026-12-12&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 20곳)
+4. **월급·생활 속 경제** (언론사 19곳)
    - 춘천 대형카페서 장애인 직원 임금·퇴직금 체불 https://www.kado.net/news/articleView.html?idxno=2091152
    - 다가오는 2026 연말정산 … 달라진 공제 혜택은 https://www.insnews.co.kr/news/articleView.html?idxno=94347
    - [최학희의 금융경제 이야기] 부모의 집 한 채, 노후 생활비 로 이어지는... https://www.insnews.co.kr/news/articleView.html?idxno=94282
@@ -21,17 +21,17 @@
    - 경기 불투명… 기업 66% “내년 투자 계획 못 세워” https://www.chosun.com/economy/industry-company/2026/12/14/QFB6ZQ6IC5EN3EATZPMZT4TN3Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - "내수 활성화가 민생"…청와대, 내년 골목상권·지방공항 집중 투자 나... https://www.kado.net/news/articleView.html?idxno=2091111
    - 비트코인, 양자 공포 덜었지만 반등분 반납…시선은 AI 투자로 https://www.digitaltoday.co.kr/news/articleView.html?idxno=722267
-6. **국민연금** (언론사 10곳)
+6. **국민연금** (언론사 11곳)
+   - 김장훈, 42년 만에 소개팅 앞두고 재력 걱정 "곧 국민연금 나와" https://www.mt.co.kr/entertainment/2026/12/14/2026121402545597495
+   - 국민연금 , 내년부터 10%로 인상… 보험료 부담 줄일 방법은? https://www.ggilbo.com/news/articleView.html?idxno=1198590
    - 국민연금만 믿다간 부족하다…50대부터 1억 만드는 노후 준비법 https://www.newsis.com/view/NISX20261211_0003905542
-   - 국민연금 공단, 해외 수급자 불편 줄인다… 몽골 국가사회보험청과 MOU http://www.biztribune.co.kr/news/articleView.html?idxno=364286
-   - 64세 김장훈, 기부만 200억인데…"재산 없어, 국민연금 나온다" (미우새... https://www.xportsnews.com/article/2228731
 7. **전담기구 설치** (언론사 6곳)
    - 이재명 대통령 " 부동산 투기 전담기구 설치, 형사처벌 등 엄벌" http://www.babytimes.co.kr/news/articleView.html?idxno=75011
    - 이재명 대통령, 불법 부동산 투기 전담기구 설치…이익 이상 환수 https://www.gukjenews.com/news/articleView.html?idxno=3780671
    - 李 “ 부동산 불법 투기 전수조사…전담기구 설치-투기이익 이상 환수” https://www.donga.com/news/Politics/article/all/20261213/135191989/1
-8. **금리** (언론사 10곳)
+8. **금리** (언론사 11곳)
+   - 금리 오를수록, 규제 세질수록… 중저가 아파트 거래 더 쏠렸다 https://www.kmib.co.kr/article/20261213501446
    - 금리 뛰는데 은행주 20% 하락…월가에 뜬 ‘심상찮은 시장 신호’ https://www.joongang.co.kr/article/25487152
-   - 美 연준, 내년 금리 4.6% 전망…저신용 회사채 금리 격차 14%p 돌파 https://www.thefairnews.co.kr/news/articleView.html?idxno=97447
    - [더페어 돋보기] 美 생산자물가·주택착공 지표 대기…내년 연준 금리 ... https://www.thefairnews.co.kr/news/articleView.html?idxno=97391
 9. **백악관 고위직** (언론사 5곳)
    - “미국 중간선거 참패후 백악관 고위직 최소 8명 사임” https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737486&ref=A
@@ -46,6 +46,13 @@
 - 중소기업계, 제조기업 AI 전환·기업승계 활성화 추진…군장병 후원활동... (마감 2027-01-06) https://www.webeconomy.co.kr/news/articleView.html?idxno=2413171
 
 ## 최근 24시간 소식
+- 김장훈, 42년 만에 소개팅 앞두고 재력 걱정 "곧 국민연금 나와" (mt.co.kr) https://www.mt.co.kr/entertainment/2026/12/14/2026121402545597495
+- AI주 급락에 美 가치주 질주…성장주와 격차 26년 만에 최대 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121320014926489a1f309431_1
+- 美 경기침체 위험 커지나…금융여건 20개월 만에 최악 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121319022163509a1f309431_1
+- 회의실 문 걸어 잠근 김제시의회... 이정자 의장은 입까지 닫았다 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=733818
+- 순천시, 2027년 통합돌봄사업 사전 접수 시작 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000092350
+- 국민연금 , 내년부터 10%로 인상… 보험료 부담 줄일 방법은? (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1198590
+- 금리 오를수록, 규제 세질수록… 중저가 아파트 거래 더 쏠렸다 (kmib.co.kr) https://www.kmib.co.kr/article/20261213501446
 - 시진핑, G20 참석 위해 마이애미 도착…트럼프와 15일 만찬 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737488&ref=A
 - “미국 중간선거 참패후 백악관 고위직 최소 8명 사임” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737486&ref=A
 - 시진핑, G20 참석차 마이애미 도착…트럼프와 15일 만찬 (yna.co.kr) https://www.yna.co.kr/view/AKR20261214001800071?input=1195m
@@ -69,10 +76,3 @@
 - "차없이 고흥 여행하자" 관광순환버스 시범 운행 예고 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000092345
 - 은행에 집 맡기고 평생 연금 … 자녀에 물려준 돈 굴려주기도 (chosun.com) https://www.chosun.com/economy/economy_general/2026/12/14/EJWHQUUY75FQPC3EJVVDG3CBFA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 아이돌 카드는 기본, 신검 전 발급땐 경품도… 은행 ‘군심 잡기’ 경쟁 (chosun.com) https://www.chosun.com/economy/stock-finance/2026/12/14/FXDRTJZ7GFGLPBPBAY3CCDMTAY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 서울 빌라 거래, 30년 넘는 노후 비율 23%로 늘어 (chosun.com) https://www.chosun.com/economy/real_estate/2026/12/14/E2TDJKIAE5EIVEILACLPO4753A/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 서울 아파트 ‘상승 거래’ 5개월째 줄어 (chosun.com) https://www.chosun.com/economy/real_estate/2026/12/14/CUIZFPKSFJA3XBTX57NS5C3GQU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 美 주정부 전산망 AI 해킹… 메릴랜드주, 비상사태 선포 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/14/36WCLWWAKNDURA2YJGM6DCRGMQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 경기 불투명… 기업 66% “내년 투자 계획 못 세워” (chosun.com) https://www.chosun.com/economy/industry-company/2026/12/14/QFB6ZQ6IC5EN3EATZPMZT4TN3Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 기후부, 2년 만에 LNG 열병합발전소 1.3GW 신규 입찰 재개 (chosun.com) https://www.chosun.com/economy/industry-company/2026/12/14/B7YNYUN3UVAWHAVVMXWRLDBKCI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 루미스 의원 "미국, 비트코인 100만 개 확보해 달러 기축통화 지위 뒷받... (tokenpost.kr) https://www.tokenpost.kr/news/cryptocurrency/454321
-- “자동차 담보 잡힐테니…” 불황형 대출 작년보다 31% 늘었다 (donga.com) https://www.donga.com/news/Economy/article/all/20261213/135191799/2

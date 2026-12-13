@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-13T09:00:22.519128+09:00",
+ "updated": "2026-12-13T09:10:44.845994+09:00",
  "car": [
   {
    "name": "중국산 부품",
-   "count": 27,
+   "count": 28,
    "items": [
+    {
+     "title": "美, 한국 자동차 겨냥 \"중국산 부품 세탁\"…25% 관세 카드 꺼냈다",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=331201",
+     "t": "2026-12-13T09:08:00+09:00",
+     "by": "thepublic.kr"
+    },
     {
      "title": "\"한국이 싼 중국산 부품 써서 세탁\"…'콕 집어' 비판 대체 왜",
      "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612120044&t=NN",
@@ -28,19 +34,25 @@
      "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000102_37004.html",
      "t": "2026-12-12T20:10:00+09:00",
      "by": "imnews.imbc.com"
-    },
-    {
-     "title": "미 무역대표, \"한국이 중국산 부품 세탁…해 끼쳐\"",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546917",
-     "t": "2026-12-12T19:56:00+09:00",
-     "by": "obsnews.co.kr"
     }
    ]
   },
   {
    "name": "현대차그룹",
-   "count": 43,
+   "count": 44,
    "items": [
+    {
+     "title": "현대차그룹, 車 산업 생태계에 8조 5천억원 규모 상생 지원…협력사와 ...",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=331180",
+     "t": "2026-12-13T09:06:00+09:00",
+     "by": "thepublic.kr"
+    },
+    {
+     "title": "현대차그룹, 미국에 34조 원 투자…바디 온 프레임 픽업·GV90 등판",
+     "link": "https://www.g-enews.com/view.php?ud=2026121308531838622bd56fbc3c_1",
+     "t": "2026-12-13T09:04:00+09:00",
+     "by": "g-enews.com"
+    },
     {
      "title": "현대차그룹, 미래차 전환 정조준…8.5조 '상생 드라이브'",
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893330",
@@ -58,54 +70,6 @@
      "link": "https://www.venturesquare.net/1136629/",
      "t": "2026-12-11T22:16:00+09:00",
      "by": "venturesquare.net"
-    },
-    {
-     "title": "현대차그룹, 협력사 미래차·AX 전환에 '8.5조' 규모 상생 지원 나서",
-     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410173",
-     "t": "2026-12-11T21:02:00+09:00",
-     "by": "todaykorea.co.kr"
-    },
-    {
-     "title": "현대차그룹, 협력사에 8조5000억원 지원…\"전동화·AI 전환 가속\"",
-     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149562",
-     "t": "2026-12-11T19:48:00+09:00",
-     "by": "gpkorea.com"
-    }
-   ]
-  },
-  {
-   "name": "전기차",
-   "count": 25,
-   "items": [
-    {
-     "title": "중국 순수 전기차 , 점유율 41%로 휘발유·하이브리드차 사상 첫 추월",
-     "link": "https://www.g-enews.com/view.php?ud=2026121307493820682bd56fbc3c_1",
-     "t": "2026-12-13T08:04:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "기아, EV3 앞세워 미국 전기차 판매 62% 늘며 현대차 역전",
-     "link": "https://www.g-enews.com/view.php?ud=2026121306450165992bd56fbc3c_1",
-     "t": "2026-12-13T06:52:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "中 비야디 경형 전기차 ‘라코’, 日 공략 고전… 목표치 4분의 1 수준 ...",
-     "link": "https://www.g-enews.com/view.php?ud=2026121216382519280c8c1c064d_1",
-     "t": "2026-12-13T05:36:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "토요타, 유럽연합 전기차 보조금 빠지면 배출가스 벌금 1593억 원 위기",
-     "link": "https://www.g-enews.com/view.php?ud=2026121218273871922bd56fbc3c_1",
-     "t": "2026-12-13T03:40:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "中 전기차 보급에 하루 원유 87만배럴 대체 효과",
-     "link": "https://www.g-enews.com/view.php?ud=2026121300022168109a1f309431_1",
-     "t": "2026-12-13T02:02:00+09:00",
-     "by": "g-enews.com"
     }
    ]
   },
@@ -146,9 +110,57 @@
    ]
   },
   {
-   "name": "관세",
-   "count": 22,
+   "name": "전기차",
+   "count": 24,
    "items": [
+    {
+     "title": "중국 순수 전기차 , 점유율 41%로 휘발유·하이브리드차 사상 첫 추월",
+     "link": "https://www.g-enews.com/view.php?ud=2026121307493820682bd56fbc3c_1",
+     "t": "2026-12-13T08:04:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "기아, EV3 앞세워 미국 전기차 판매 62% 늘며 현대차 역전",
+     "link": "https://www.g-enews.com/view.php?ud=2026121306450165992bd56fbc3c_1",
+     "t": "2026-12-13T06:52:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "中 비야디 경형 전기차 ‘라코’, 日 공략 고전… 목표치 4분의 1 수준 ...",
+     "link": "https://www.g-enews.com/view.php?ud=2026121216382519280c8c1c064d_1",
+     "t": "2026-12-13T05:36:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "토요타, 유럽연합 전기차 보조금 빠지면 배출가스 벌금 1593억 원 위기",
+     "link": "https://www.g-enews.com/view.php?ud=2026121218273871922bd56fbc3c_1",
+     "t": "2026-12-13T03:40:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "中 전기차 보급에 하루 원유 87만배럴 대체 효과",
+     "link": "https://www.g-enews.com/view.php?ud=2026121300022168109a1f309431_1",
+     "t": "2026-12-13T02:02:00+09:00",
+     "by": "g-enews.com"
+    }
+   ]
+  },
+  {
+   "name": "관세",
+   "count": 24,
+   "items": [
+    {
+     "title": "\"트럼프 관세 에 공장 못 잃는다\"…캐나다, 스텔란티스에 1천400억 지원",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69428",
+     "t": "2026-12-13T09:10:00+09:00",
+     "by": "newsroad.co.kr"
+    },
+    {
+     "title": "美, 한국 자동차 겨냥 \"중국산 부품 세탁\"…25% 관세 카드 꺼냈다",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=331201",
+     "t": "2026-12-13T09:08:00+09:00",
+     "by": "thepublic.kr"
+    },
     {
      "title": "트럼프 행정부, 37조 원 수입 배터리 조사 착수… 한·중·일 관세 위기",
      "link": "https://www.g-enews.com/view.php?ud=202612121848117732bd56fbc3c_1",
@@ -166,18 +178,6 @@
      "link": "https://dgmbc.com/NewsArticle/877426",
      "t": "2026-12-12T20:33:00+09:00",
      "by": "dgmbc.com"
-    },
-    {
-     "title": "중국산 부품 쓴다며 '원산지 세탁'‥美, 25% 관세 카드로 한국에 중국 견...",
-     "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000102_37004.html",
-     "t": "2026-12-12T20:10:00+09:00",
-     "by": "imnews.imbc.com"
-    },
-    {
-     "title": "[Biz&Law] 한서실업 멕시코 법인, 노동권 침해 의혹… 美 관세 정산 중단",
-     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733325",
-     "t": "2026-12-12T13:30:00+09:00",
-     "by": "the-biz.co.kr"
     }
    ]
   },

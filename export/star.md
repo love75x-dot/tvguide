@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-13 09:00 (한국 시간)
+갱신: 2026-12-13 09:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - "시청률 30%→4%, 식상한 예능 추락" 궁지에 몰린 나영석 사단 (기사 1건) https://news.nate.com/view/20261212n09095
 - "또 백수 됐다" 톱모델 이기용, 설거지 일자리마저 잃고…안타까운 근... (기사 1건) https://news.nate.com/view/20261212n10416
@@ -19,11 +19,16 @@
 - 은가은♥박현호, "10개월 딸 혈관종 투병"…'유난 육아' 이유 있었네 (살림... (기사 1건) https://news.nate.com/view/20261212n10491
 - 이연희, 2살 딸둔 엄마 맞아?…똑 단발+민낯 리즈 미모 갱신 (기사 1건) https://news.nate.com/view/20261212n09248
 - '정숙 파혼' 20기 영호 '나솔사계' 컴백…"첫째날 뽀뽀" 화끈하네[스타이슈... (기사 1건) https://news.nate.com/view/20261212n09888
-- "이게 50대 부부라고? 신혼부부인 줄"…김호진·김지호, 벌써 결혼 25주년 ... (기사 1건) https://news.nate.com/view/20261212n05525
+- 김우빈, 서은수 너무 예뻐서 깜짝…"화면이 실물 못 담아" (기사 1건) https://news.nate.com/view/20261212n06501
 - 신민아, 양조위와 투샷…파격 시스루 자태 '깜짝' (기사 1건) https://news.nate.com/view/20261212n10311
 
 ## 최근 연예 기사
+- 심정은 20일 결혼 "협박 NO” 폭소 유발 청첩장 (미디어파인) https://news.google.com/rss/articles/CBMibkFVX3lxTE0tVlFfOXZiQ1lwUmJDaEhLTmhTZG5iQ2ZRbno3aFR4cHNZZDZFWnZNMXdDTS03XzVlYlFrTllNT3NMNENlYk56UVpnS05GbUZmZGJNMUxNVWV1T1UtRXN0ZHk1N0d1MVc0cDFCYzln?oc=5
+- 장한별, 말레이시아 귀국길 인천공항 마비 '대세 입증' (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE03cmxFY1RRVHA2UjdCLU05SEJUeGRfX0hyUXllMzREZl9BdTFpWnFIQlNoQVhNZnVsdm1TMWVIZ1F2MTFoVHlHQllVNk5FUGJIOFR2VTAzNEdzNTl1d0dNYzZxcy1adw?oc=5
+- ‘정도전’ 작가 쓴 ‘신의 구슬’ 실제 역사 바탕으로 만들었다더니 (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE04R2tkRFd0NkI3V005QWpyM09LQUxIc052SmRjUU1Ca3RrLTdiUGtDbW9GMWhfZV9BbEJZY2V6SzF2OGJNVmNOYVVHUmlQU1VHRWVacXJ3ZEhnNnMtUlJmdEdxUWNicU9ObW05Z05tbDF2QjRheGZhbXhpRQ?oc=5
+- 김우빈, ‘독불장군’ 통했다…시청률도 상승세 (기프트) (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE9JalN3SXFjMTJuNGtZaG1mOHpSOHFDWkIwTVJTOXppd2hVMlFWWXNLWDhNd2pvbWVhN1lPY2R4Wkt4U1VZUGFPdGZ4YzNDYWl4bHRWUTJwbDVfa2FxcGhRVXlVYlZqVTY5emdxV0FB?oc=5
 - [오늘결혼] 하정우♥차정원, 10년 열애 결실⋯김남길·주지훈 사회 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE92dnZib2lCRm9JaGZqWFZDTmhhMVVjMWtSckpEUmVLOGw3Sy0wUXZhWjBlSHJwSWJmQnJVdWg4NVMtc1pHT25uVlVfUU81Q28?oc=5
+- '문무' 장혁, 백성 식량 뺏은 귀족 단칼에 참수…시청률 소폭 하락 5.1% [종합] (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE5HRkFBZGphbWRhOWhVTDJRdmlNRVJ1Z0kwOEJld3JUQkJvaDVOWVp0MTdKMDJ1MlBiTm13UXlQaFlwbnE3Zjl1VndjQWdkd1FsMjZEam5CU19GNHh1N0lMMzk3UTBhSDMyNGlGSmV4RUxZaFXSAXhBVV95cUxNMG1BMjlhbW1VZ1lYWUVIZERNUkVJd3pOZWtEVVZ6NDZxcmlGNHVFaEhXTG85YlNfUmlqdVE2OGlwTmVuWWp4aGhJSWhZemItNXhhaXhmU21vQUZPMjdyT1J5SGpIT2JpQ1RMQTlCOGkycU1qMmZRREE?oc=5
 - 대성·허영지, 열애설 부인하더니..강지영 뒤에서 몰래 손잡았다 (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE95aEZ4WDlYcHJKWnJkb0lzcHhZVW5ZT1pMYzA4ZkItaGJQWXVCT2FKNWhfMi00b3VSRHVDSXU0M3psWUM0Mnduc0c3RHh6cEJya1B0QWNQTF9qX3RCQ3ZuZlVDVmhWQ0NMejV1MmNlQ0JROXc?oc=5
 - SBS '굿파트너2' 8회 시청률 18.4% 자체 최고…양육권 분쟁·불륜 반전 (스페셜타임스) https://news.google.com/rss/articles/CBMickFVX3lxTE5WSno1OFhKMXo3Ty1mY0VXZnhYdElPUnJQLW5uVnJTRFcxWmxFc2d4Ym10TWZaakFxQzQtUHYwWDNtYldwc1ExN2pPMmRpdDlPbmhibU9PRWpkU3lzb29scEdrSEtjajE4eF9JeVNWUDk2UQ?oc=5
 - '굿파트너2' 장나라·김혜윤, 시청률 16.0%…시즌1 종영 기록 넘었다 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFBiY0swdDc4Wjl6bTRrVDhPaDZCZkFqU05MNk54VG9MTTg1alpNY0Nwa0FTTm8zU2s1WWV5c0lmVE81MXZiUEV3MlRmdnRXeFk4VFpTTnFWaDdNcG5yLXl0S0o1b0dVMjFQRmF3MUM5ZjM3UQ?oc=5
@@ -39,7 +44,7 @@
 - 소강석 목사 “아프고 아름다운 거짓 이야기” : 오피니언 (크리스천투데이) https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSTFlWZnhOblhLS2RJSWJTZm52M2xKTlViYkxRNFBQMTczaGRfLW9uemdoWjVnd1NGckxDVkM5UVgxRzFGTktQY3R4LVZCRFJnejgwYWNTNA?oc=5
 - ‘세븐♥’ 이다해, 출산 12일 만에 애둘맘 됐다…“생후 42년” (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GSVdheVU4T3h2UzVrVjFJTmQ5MWNMRmRoTGU5RHc2d3NoYlRjbVo2NlRQWk5jdXVKZVRHVFpILWxwMWo5N2J1b1Qyck43YzdRWjkwLWVKNnptSWh3cHU5Rg?oc=5
 - ‘의리남’ 변우석, 지예은♥바타 결혼식 포착…직접 축의금 봉투까지 (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE1tcG04Qi1GR1pqUUFfZWVHLTduR2dVN2s4amR4OEQzMDF4ZzdBRkxjeEZ0akNmeHU2QkFDRHhhWVhxeHFfUW5MekNLY0pWQl9SWlhRa1hZdjlKS3J4b1dYT01EWGltLS1JYno1ODh6QlNxVUhpd0dBX1dGaw?oc=5
-- 하정우-차정원, 10여년 장기 열애 결실…오늘 신라호텔서 웨딩마치 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFB4TXAtZEZjdFk4dmpOdWF6OXFYSVpsMDJfVWtKd1IwYzVPTVZVMExiVUZJczc0RXVWUXBBUV84M0tLX19YRHVPR2w3TVJ3TlNnaF9fUHNzbXFzcVc1aTJMQzRwSUdQSEtZUzU3ZWRqcWlobDTSAXhBVV95cUxQMnk0QTJDeFVDZS1COTVxUnctbGdpVHNJQU8tWWlIMWJiU2FURXhSZ1RGazh5dElZT1p3d1hOQURkR3hFYWFENG50TTQxWGpNX1VfV2dYWEQxaGVfZG0taU9BRzV2aHB0RVZBQmpwWkpNeHNoMGprY3E?oc=5
+- '10년 연애' 하정우·차정원 오늘 결혼...사회는 김남길·주지훈 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFB4TXAtZEZjdFk4dmpOdWF6OXFYSVpsMDJfVWtKd1IwYzVPTVZVMExiVUZJczc0RXVWUXBBUV84M0tLX19YRHVPR2w3TVJ3TlNnaF9fUHNzbXFzcVc1aTJMQzRwSUdQSEtZUzU3ZWRqcWlobDTSAXhBVV95cUxQMnk0QTJDeFVDZS1COTVxUnctbGdpVHNJQU8tWWlIMWJiU2FURXhSZ1RGazh5dElZT1p3d1hOQURkR3hFYWFENG50TTQxWGpNX1VfV2dYWEQxaGVfZG0taU9BRzV2aHB0RVZBQmpwWkpNeHNoMGprY3E?oc=5
 - 이원석, '미우새' 합류...셀프 메이크업에 母벤져스 "나보다 화장품 많아" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFSllabW5nN0ZzM0k5MnlQTlhVeTItaElRLXhTUm9mSWZDNmRHejNaQjdrdnNnNkdQQzhTcE1RemFnRm85ZmxMNkszaURnTTd6RTZXdVA0a1NvdFlHUVU3X2ljcTlLQQ?oc=5
 - '신의 구슬' 호송대, 몽골군 추격 피해 절벽아래 전원 입수 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wbjQ4WmNwXy01Qk82Qmp2YVVVMUNyWjF1S1p1d2ZEVGpEX1RkOUxVLTRtQU12Y1RXd192MXZVUk1XSE43T2UxYUNoWFREODVwWUU3cXRIX0g4dW9FOTFIRzV0RFhSUQ?oc=5
 - '기프트' 서은수와 아이들, 김우빈 '덕천고 리빌딩'에 맞서...찐 팀워크 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sNkxqZnM2aVJ0UFp0Q0d5ZWtnOFM2bWVkMTRlcXI4cV95MzFKZUNTVE0zRWttVWFaOE1nUUhfRXRaNjFwaEkxWTNOUkdXSkJvUWFpR1ZQZHBpcU5wVUxTZmFrbDRSUQ?oc=5
@@ -48,8 +53,3 @@
 - 지승현, 딸에게 손절 당했다…"아빠 실격" [굿파트너2](종합) (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE85bzFrb0ZocWlTM0JYWXRfR09qSk90NEEyREM4dWVQMm5HOWktV3BabzdlaTNhYnZSM1RtcG9Kc1F0dXFwaDRNX005Z1ozWGM3RlhEYjdPemhHc05aM1RRdmpWa0paQQ?oc=5
 - '신인감독 김연경2, 경일대 배구부와 코트 뒤흔들 새로운 승부 시작 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xc3M5OUVsM2ZUX1ZNMmExVEdpTGhZQnFFX0c3b3VmY3RDc1pYVGNYelItUExUeWdvQ0VDNzc2cGZja09ib0JZaTNla1JaZjdtTjJwMnowTGVMeDVacGctQW1aUWFqdw?oc=5
 - 윤민수, 가수 데뷔한 윤후 위해 매니저 변신…아들 향한 남다른 부성애 (제민일보) https://news.google.com/rss/articles/CBMiZkFVX3lxTE00RkRZd19BaUhQcDItakdNRGxzZ09jcXNsRnJMOF9LWlNCR2k1dVh3Y19ZU1dPSS1iVDFTZGJnbGZBMzlTZ3NtOUVqalZpalBCVDFKT2hZOGNkQ0MwYXRxNVY3el9mdw?oc=5
-- 딘딘, 단독콘서트 성료 “꿈같은 시간 감사”…규현 게스트 지원사격 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hdWoyUHhXZ0ZncUxsVDVTRFdIZmhkNURQQkh0WjNac2gwVThZc3RadlRqWHVQZEk2Y1dHWDRLcG9oanRlSVVReEhJcm44cW5DLUZXZk5kNlA1NWdmci1oZUtnVW9JZw?oc=5
-- 청년정책 ‘결혼 페널티’ 손질…특공 문은 어디서, 학자금 눈금은 언제 바뀌나 (유스연합) https://news.google.com/rss/articles/CBMiU0FVX3lxTE8ta0ZVc1pROFhQNGhRdnBreEIyVkFoYU1qUl9vR0NkNWJ0a25ZSE9EbkI3NVJKcG9vSWtaNzl0Z0RzTTZJNnZlanBfNnV0LU1OWTU4?oc=5
-- 육성재, 팬미팅 '파이브 투 세븐' 성료→오늘 신곡 '발걸음' 발매 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1teFA3OHlYZ2I4Vm1GQ2ROSXdIM0pISW01SmsxQkxpX0xSbkdMTWFtMUZmdzJTN01kTzJ6TW1BaWx2TURiQk1VR0lIcjVRb2hmZUdLNDNtcWNobUszcEZ6SldtR1QzUQ?oc=5
-- 딘딘, 단독 콘서트 성료 “꿈같은 시간 선물해 주셔서 감사” (전북제일신문) https://news.google.com/rss/articles/CBMiakFVX3lxTFBsV3hBRWFXNk5zVzNuUGtZeUw2NEM3M0hKWkZ3LUV3NWdqNFMtVDhCY1BRTEt2ZkswaDVzdjlMVzkyTVhTYUM2M29rdnVOX1lDdU9Lb3lVbFJRRkRYblRJc1ZOTjVMaHFPanc?oc=5
-- 엔하이픈, 스핀오프 싱글 제작기 공개…“진심 담았다” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE44bFo4dUptU0E3bGtWdkpqYWExVzN2cDJKd2ZacG9TRlJ6Z1QzN3A5QlBKUkx0bjh1QjNyODBuRmJyclhSWHFPaHFhSHg0Q1BzRzVnRlY3dUNoXzFfOHhqQmYwdEVndw?oc=5

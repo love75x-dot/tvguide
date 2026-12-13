@@ -1,11 +1,11 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-13 09:00 (한국 시간)
+갱신: 2026-12-13 09:10 (한국 시간)
 ## 지금 화제인 선수·팀
 - **안세영** (기타 종목, 기사 149건) · 많이 다룬 방향: 경기 결과, 부상
-- **K리그** (축구, 기사 77건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
-- **구자욱** (야구, 기사 68건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
+- **K리그** (축구, 기사 78건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
+- **구자욱** (야구, 기사 69건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
 - **손흥민** (축구, 기사 66건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **이강인** (축구, 기사 62건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **이강인** (축구, 기사 63건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
 - **김민재** (축구, 기사 15건) · 많이 다룬 방향: 대표팀, 이적·계약
 - **KBO** (야구, 기사 13건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
 - **피겨** (기타 종목, 기사 13건)
@@ -15,7 +15,7 @@
 - **원태인** (야구, 기사 7건) · 많이 다룬 방향: 이적·계약
 - **최정** (야구, 기사 7건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **KBL** (농구, 기사 6건) · 많이 다룬 방향: 부상
-- **쇼트트랙** (기타 종목, 기사 6건) · 많이 다룬 방향: 부상
+- **김주형** (골프, 기사 6건) · 많이 다룬 방향: 경기 결과
 
 ## 지금 스포츠 이슈
 1. **K리그 잔류** (언론사 21곳)
@@ -23,9 +23,9 @@
    - [GOAL 인터뷰] ‘광주 K리그 1 잔류 전도사’ 바 루아, 내 지분이 뭐가 중... https://www.goal.com/kr/뉴스/a/blt313c42349cf50ee7
    - '극적으로 K리그 1 잔류' 광주FC, '창단 첫 승격 노린' 서울이랜드에 2-1 ... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378332
 2. **광주** (언론사 31곳)
+   - "서울E 승격이 목표였는데" 친정팀 울리고 광주 구한 아이데일..."만감이... http://www.osen.co.kr/article/G1112922659
    - [GOAL 인터뷰] ‘광주 홍보대사’ 조빈의 감격스러운 K리그 1 잔류 소감,... https://www.goal.com/kr/뉴스/a/blt020077393faf8d60
    - ‘극적 잔류’ 광주·돌아오는 대구…수원 형제도 나란히 1부로 https://www.dailian.co.kr/news/view/1726632/?sc=Naver
-   - 추락 거듭한 광주, 결국 시즌 마지막 경기서 웃다 http://www.hansbiz.co.kr/news/articleView.html?idxno=893359
 3. **이랜드** (언론사 23곳)
    - "올해 초만 해도 이랜드 승격이 목표였는데…" 친정팀 울린 결승골 주인... https://www.spotvnews.co.kr/news/articleView.html?idxno=1024956
    - '친정팀 울린 잔인한 비수' 아이데일 "쓰러져 우는 이랜드 선수들 보니... https://www.starnewskorea.com/sports/2026/12/13/2026121301351238626
@@ -39,11 +39,19 @@
    - ' 손흥민 의 추억' 독일서 되살린 마이키 무어…멀티골 폭발에 찰칵 세리... https://www.jemin.com/news/articleView.html?idxno=851520
    - [오피셜] '손흥민 후계자는 나다' 토트넘 행복의 공식발표..."SON은 내 우... https://www.sportschosun.com/football/2026-12-13/202612130100075020005811
 6. **승격** (언론사 16곳)
+   - "서울E 승격이 목표였는데" 친정팀 울리고 광주 구한 아이데일..."만감이... http://www.osen.co.kr/article/G1112922659
    - "올해 초만 해도 이랜드 승격이 목표였는데…" 친정팀 울린 결승골 주인... https://www.spotvnews.co.kr/news/articleView.html?idxno=1024956
    - 韓 축구 대박 소식! 'PL 승격 도전' 엄지성, 챔피언십 10호 골 폭발→역... https://www.interfootball.co.kr/news/articleView.html?idxno=700563
-   - '대구전 무승부-3분만 버티기' 중 '하나'라도 했다면...또 승격 문턱서 ... https://sports.hankooki.com/news/articleView.html?idxno=6945255
 
 ## 최근 24시간 스포츠 소식
+- '308억' 구자욱 떠나보낸 삼성, 김지찬마저 놓칠 수는 없다…최지훈 67억... (osen.co.kr) http://www.osen.co.kr/article/G1112922764
+- ‘8년 연속 PS’ 차명석 단장 1기 조합, ‘KIA행 홍창기’로 추억이 되다 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612130906003?pt=nv
+- ' 이강인 살인태클' 일본 차세대 슈퍼스타, 뻔뻔하게 이강인 극찬 "진짜... (sportschosun.com) https://www.sportschosun.com/football/2026-12-12/202612120100074490005753
+- "서울E 승격이 목표였는데" 친정팀 울리고 광주 구한 아이데일..."만감이... (osen.co.kr) http://www.osen.co.kr/article/G1112922659
+- 김주형-유해란 조, 포섬 경기서 단독 7위로 순위 하락 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10967691?ref=naver
+- [K리그1 이슈] 황덕연 위원이 바라본 '전북 부임' 벤투의 과제..."우승 넘... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700572
+- '500만 달러' 김하성 이 신인왕 유격수를 밀어낸다? "2023년 기량 회복한... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1024994
+- 하나금융, 안산 고용취약계층 자립에 8000만원 기부 (etoday.co.kr) https://www.etoday.co.kr/news/view/2660097
 - AT 마드리드 대형 악재! "왼쪽 허벅지 근육 부상" 이강인 과 교체된 바에... (goal.com) https://www.goal.com/kr/뉴스/a/blt1ed3d388c1ec6be9
 - [GOAL 인터뷰] ‘광주 홍보대사’ 조빈의 감격스러운 K리그 1 잔류 소감,... (goal.com) https://www.goal.com/kr/뉴스/a/blt020077393faf8d60
 - 고개 숙인 안세영 “허무하고 아쉬운 모습 보여드려 진심으로 죄송하다... (isplus.com) https://isplus.com/article/view/isp202612130013
@@ -66,11 +74,3 @@
 - [오피셜] '손흥민 후계자는 나다' 토트넘 행복의 공식발표..."SON은 내 우... (sportschosun.com) https://www.sportschosun.com/football/2026-12-13/202612130100075020005811
 - “나눔 가치 확산”…하나금융그룹, 안산 고용취약계층 자립 지원 (dt.co.kr) https://www.dt.co.kr/article/12100268?ref=naver
 - '한국 슈퍼스타' 이강인 유니폼 효과 확실했나...이강인과 유니폼 교환... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102216
-- 하나금융, 경기도 안산 고용취약계층 자립 지원 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=893383
-- 하나금융, 안산 지역 고용취약계층 자립 지원…기부금 8000만원 전달 (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=448571
-- 요리스, 토트넘 PL 361 경기 구단 최다 기록 남기고 LAFC서 선수 생활 마... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182765
-- [ PGA ] 신상훈, Q스쿨 3R 공동 95위... 한국 선수 들 모두 하위권 (newspim.com) https://www.newspim.com/news/view/20261213000007
-- PL 주전으로 뛰는 코리안리거 볼 수 있나...'韓 축구 미래' 배준호, 결승... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700568
-- 배드민턴 여자복식 베테랑 이소희, 16년 지켜온 태극마크 반납 (newspim.com) https://www.newspim.com/news/view/20261213000006
-- ‘극적 잔류’ 광주·돌아오는 대구…수원 형제도 나란히 1부로 (dailian.co.kr) https://www.dailian.co.kr/news/view/1726632/?sc=Naver
-- 신상훈 PGA Q스쿨 3R 공동 95위… 한국 선수 들 상위권 진입 실패 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16299774

@@ -1,15 +1,15 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-13 09:00 (한국 시간)
+갱신: 2026-12-13 09:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 60건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
 - **혈당** (질환·증상, 기사 23건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
+- **단백질** (영양제, 기사 16건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **치매** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
-- **단백질** (영양제, 기사 15건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 에 좋은, 먹는 법, 부작용
 - **감기** (질환·증상, 기사 8건)
-- **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능, 에 좋은
 - **커피** (식품·제철, 기사 8건) · 많이 다룬 방향: 효능, 에 좋은, 부작용, 먹는 법
 - **고혈압** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
+- **다이어트** (운동·생활, 기사 7건) · 많이 다룬 방향: 효능, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 효능, 부작용
 - **당뇨** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
 - **염증** (질환·증상, 기사 5건)
@@ -18,6 +18,11 @@
 - **대장암** (질환·증상, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- 쿠팡CLS, 찾아가는 혹한기 건강 캠페인…안전관리 점검 및 방한용품 전... (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=331181
+- 남양유업 테이크핏, 액상 단백질 시장 3년 연속 1위…1+1 행사 진행 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=331120
+- 철도차량기지 근로자 겨울철 안전사고 예방 앞장 (mygoyang.com) http://www.mygoyang.com/news/articleView.html?idxno=91650
+- 아렌시아, UAE 르투알 ‘블루 프라이데이’ 참여…‘비타민 C 부스터 샷... (segyebiz.com) http://www.segyebiz.com/newsView/20261211509044?OutUrl=naver
+- 닥터루템, ‘이시형 박사의 인생 마그네슘 영양제’ 누적 판매 1000만 병... (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612110034
 - "혈당 때문에 감자 끊었다면?"… 다시 보는 감자 효능 4가지 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71254
 - 비만치료제가 계속 진화하는 이유 [박민선의 건강톡톡] (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=396839
 - 서대문구의회 최은정 의원, 배달음식점 위생·공공체육시설 안전관리 강... (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5094247
@@ -43,8 +48,3 @@
 - “암세포 쌓일라”… 매일 먹는 밥상에서 ‘치워야 하는 음식’ 3가지 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101759.html
 - “위장관 깨끗해진다” 식이섬유로 장 청소 효과 … ‘껍질째 먹는’ 사... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102060.html
 - “케이크 먹고도 혈당 걱정 더는 법”… 최화정 추천한 ‘뒤꿈치 들기’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102090.html
-- “췌장 망가뜨린다”… 내과 의사가 ‘설탕만큼 위험하다’는 음식 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101345.html
-- 모모, 밀착 보디수트에도 군살 없는 몸매…즐겨 하는 운동 은? (newsis.com) https://www.newsis.com/view/NISX20261209_0003902096
-- [ASH 2026] 얀센 라만타미그, 이식 적격 다발골수종 1차 치료 반응률 100... (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=259886
-- 고혈압에 고 혈당 …대사증후군 막는 '4가지 습관' (newsis.com) https://www.newsis.com/view/NISX20261211_0003905978
-- 술보다 더 위험하다고?…췌장 망치는 습관 1위는 '담배’ (newsis.com) https://www.newsis.com/view/NISX20261211_0003904970

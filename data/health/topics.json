@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-13T19:08:36.843119+09:00",
+ "updated": "2026-12-13T20:08:39.126820+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 64,
+   "count": 65,
    "angles": [
     "에 좋은",
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "독감 의심환자 7주 연속 증가…입원환자 6년여 만에 최다",
+     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2456299",
+     "t": "2026-12-13T19:46:00+09:00",
+     "by": "ccdailynews.com"
+    },
     {
      "title": "독감 입원환자 7년 만에 최다…65세 이상이 10명 중 7명",
      "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510978967",
@@ -34,19 +40,13 @@
      "link": "https://www.insight.co.kr/news/585956",
      "t": "2026-12-13T15:42:00+09:00",
      "by": "insight.co.kr"
-    },
-    {
-     "title": "울산 독감 의심환자 한 주 새 40% 급증…예방접종률은 저조",
-     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071597",
-     "t": "2026-12-13T14:36:00+09:00",
-     "by": "iusm.co.kr"
     }
    ]
   },
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 25,
+   "count": 24,
    "angles": [
     "먹는 법",
     "에 좋은",
@@ -88,7 +88,7 @@
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 16,
+   "count": 15,
    "angles": [
     "부작용",
     "먹는 법",
@@ -172,12 +172,18 @@
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 9,
+   "count": 10,
    "angles": [
     "효능",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "송년회·신년회 과식·소화불량 이겨낼 다이어트 해법은?",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780560",
+     "t": "2026-12-13T19:46:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "다이어트 중 ‘단백질 셰이크’ 먹는다면… 한수민, “탄수화물 함량부...",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102414.html",
@@ -201,24 +207,24 @@
      "link": "https://kormedi.com/?p=2923727",
      "t": "2026-12-12T18:01:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "살 빼려면 술부터 줄여라?…안보현이 밝힌 다이어트 습관",
-     "link": "https://www.newsis.com/view/NISX20261209_0003902052",
-     "t": "2026-12-12T03:00:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 9,
+   "count": 10,
    "angles": [
     "에 좋은",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "롤러코스터 혈압 잡는 겨울철 생활 수칙",
+     "link": "https://sports.khan.co.kr/article/202612131913003?pt=nv",
+     "t": "2026-12-13T19:14:00+09:00",
+     "by": "sports.khan.co.kr"
+    },
     {
      "title": "자몽주스 마시고 약 먹었다가…근육 손상에 혈압 까지 떨어질 수도",
      "link": "https://www.segye.com/newsView/20261130510410?OutUrl=naver",
@@ -242,12 +248,6 @@
      "link": "https://www.segye.com/newsView/20261208520021?OutUrl=naver",
      "t": "2026-12-12T19:02:00+09:00",
      "by": "segye.com"
-    },
-    {
-     "title": "기온 뚝 떨어지는 겨울, 혈압 관리 신경써야…고혈압부터 기립성 저혈압...",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503411",
-     "t": "2026-12-11T15:30:00+09:00",
-     "by": "enewstoday.co.kr"
     }
    ]
   },
@@ -292,11 +292,10 @@
   {
    "name": "커피",
    "kind": "식품·제철",
-   "count": 7,
+   "count": 6,
    "angles": [
     "효능",
-    "에 좋은",
-    "부작용"
+    "에 좋은"
    ],
    "items": [
     {
@@ -417,47 +416,6 @@
    ]
   },
   {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "고혈압에 고 혈당 …대사증후군 막는 '4가지 습관'",
-     "link": "https://www.newsis.com/view/NISX20261211_0003905978",
-     "t": "2026-12-13T01:01:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "하남시, 내년부터 고혈압·당뇨병 지원 일차의료 지원 전환",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043893",
-     "t": "2026-12-12T13:14:00+09:00",
-     "by": "kihoilbo.co.kr"
-    },
-    {
-     "title": "하남시, 고혈압·당뇨병 관리체계 2027년부터 전환",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779705",
-     "t": "2026-12-11T19:56:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "관절도 지키고 혈압도 낮추고…고혈압에 좋은 운동 은 [출근길인터뷰]",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261211080250TiR",
-     "t": "2026-12-11T08:04:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "튀기고 볶고…감자튀김·커피 속 ‘이 성분’ 고혈압 위험 높인다",
-     "link": "https://www.nongmin.com/article/20261209500137",
-     "t": "2026-12-10T19:10:00+09:00",
-     "by": "nongmin.com"
-    }
-   ]
-  },
-  {
    "name": "당뇨",
    "kind": "질환·증상",
    "count": 5,
@@ -492,6 +450,40 @@
      "link": "https://kormedi.com/?p=2923318",
      "t": "2026-12-11T19:02:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "고혈압에 고 혈당 …대사증후군 막는 '4가지 습관'",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905978",
+     "t": "2026-12-13T01:01:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "하남시, 내년부터 고혈압·당뇨병 지원 일차의료 지원 전환",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043893",
+     "t": "2026-12-12T13:14:00+09:00",
+     "by": "kihoilbo.co.kr"
+    },
+    {
+     "title": "하남시, 고혈압·당뇨병 관리체계 2027년부터 전환",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779705",
+     "t": "2026-12-11T19:56:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "관절도 지키고 혈압도 낮추고…고혈압에 좋은 운동 은 [출근길인터뷰]",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261211080250TiR",
+     "t": "2026-12-11T08:04:00+09:00",
+     "by": "yonhapnewstv.co.kr"
     }
    ]
   },
@@ -708,35 +700,6 @@
    ]
   },
   {
-   "name": "변비",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "복부 수술 후 기침·변비가 위험한 이유",
-     "link": "https://www.khan.co.kr/article/202612120900045",
-     "t": "2026-12-12T09:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "“변비 있으면 치매 위험 크다”… 서울대 교수가 말하는 ‘장 건강 중...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101126.html",
-     "t": "2026-12-11T11:40:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "케일의 놀라운 효능 4가지… \"변비 여성, 배변 횟수 10% 늘어\"",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71166",
-     "t": "2026-12-10T20:00:00+09:00",
-     "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
    "name": "우울증",
    "kind": "질환·증상",
    "count": 3,
@@ -762,6 +725,34 @@
      "link": "https://kormedi.com/?p=2921327",
      "t": "2026-12-11T16:06:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "위암",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "\"위암 조직에 남아 면역항암제 효과 낮춘다 \"...분당서울대병원·KAIST 공...",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216305",
+     "t": "2026-12-13T19:28:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "위암 조직 속 헬리코박터균, 면역항암제 효과 낮춘다",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010005049",
+     "t": "2026-12-13T13:54:00+09:00",
+     "by": "asiatoday.co.kr"
+    },
+    {
+     "title": "\"위암 일으키는 헬리코박터균, 면역항암제 효과도 낮춘다\"",
+     "link": "https://www.sportschosun.com/life/2026-12-13/202612130100076370005897",
+     "t": "2026-12-13T13:36:00+09:00",
+     "by": "sportschosun.com"
     }
    ]
   },
@@ -876,6 +867,28 @@
    ]
   },
   {
+   "name": "변비",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "복부 수술 후 기침·변비가 위험한 이유",
+     "link": "https://www.khan.co.kr/article/202612120900045",
+     "t": "2026-12-12T09:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "“변비 있으면 치매 위험 크다”… 서울대 교수가 말하는 ‘장 건강 중...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101126.html",
+     "t": "2026-12-11T11:40:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "비타민D",
    "kind": "영양제",
    "count": 2,
@@ -916,28 +929,6 @@
      "link": "https://www.donga.com/news/Health/article/all/20261211/135180005/2",
      "t": "2026-12-11T04:36:00+09:00",
      "by": "donga.com"
-    }
-   ]
-  },
-  {
-   "name": "위암",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "위암 조직 속 헬리코박터균, 면역항암제 효과 낮춘다",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010005049",
-     "t": "2026-12-13T13:54:00+09:00",
-     "by": "asiatoday.co.kr"
-    },
-    {
-     "title": "\"위암 일으키는 헬리코박터균, 면역항암제 효과도 낮춘다\"",
-     "link": "https://www.sportschosun.com/life/2026-12-13/202612130100076370005897",
-     "t": "2026-12-13T13:36:00+09:00",
-     "by": "sportschosun.com"
     }
    ]
   },

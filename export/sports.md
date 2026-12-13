@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-13 19:08 (한국 시간)
+갱신: 2026-12-13 20:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **안세영** (기타 종목, 기사 154건) · 많이 다룬 방향: 경기 결과, 부상
-- **K리그** (축구, 기사 80건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
-- **김도영** (야구, 기사 67건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
-- **손흥민** (축구, 기사 58건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
-- **구자욱** (야구, 기사 42건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **이강인** (축구, 기사 37건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
-- **이정후** (야구, 기사 34건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **KBO** (야구, 기사 25건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
+- **안세영** (기타 종목, 기사 156건) · 많이 다룬 방향: 경기 결과, 부상
+- **K리그** (축구, 기사 79건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상, 이적·계약
+- **김도영** (야구, 기사 71건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
+- **손흥민** (축구, 기사 57건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
+- **이강인** (축구, 기사 41건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **구자욱** (야구, 기사 40건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **이정후** (야구, 기사 35건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **KBO** (야구, 기사 26건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
 - **김민재** (축구, 기사 14건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
 - **황희찬** (축구, 기사 13건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
-- **라건아** (농구, 기사 9건) · 많이 다룬 방향: 경기 결과
+- **라건아** (농구, 기사 11건) · 많이 다룬 방향: 경기 결과
 - **V리그** (배구, 기사 8건)
-- **김연경** (배구, 기사 8건) · 많이 다룬 방향: 대표팀, 경기 결과
 - **피겨** (기타 종목, 기사 8건)
+- **김연경** (배구, 기사 6건) · 많이 다룬 방향: 대표팀
 - **정지윤** (배구, 기사 6건) · 많이 다룬 방향: 부상, 대표팀
 
 ## 지금 스포츠 이슈
-1. **김도영 연봉** (언론사 31곳)
+1. **김도영 연봉** (언론사 33곳)
+   - 45홈런 괴력 KIA 김도영, 연봉도 8억원으로 껑충…6년 차 최고액 https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436645
+   - KIA 김도영 연봉 8억 ‘KBO 신기록’ http://www.kwangju.co.kr/article.php?aid=1797156900806287011
    - 김도영, 연봉 8억 재계약…KBO 6년차 역대 최고 대우 http://www.yonhapnewstv.co.kr/news/MYH20261213184330pOd
-   - [야구] KIA 김도영, 연봉 8억원 계약… 이정후 넘어 6년 차 최고액 https://www.newscj.com/news/articleView.html?idxno=3457136
-   - 김도영, 6년 차 최고 연봉 새 역사...KIA와 8억 원 재계약 https://www.ikbc.co.kr/article/view/kbc202612130026
-2. **서승재 김원호** (언론사 24곳)
-   - '안세영 충격 조기탈락' 아픔, 男 세계 1위가 씻었다! 서승재-김원호 '압... https://www.starnewskorea.com/sports/2026/12/13/2026121317483215903
-   - 서승재·김원호 '왕중왕' 등극, 역시 세계 1위 … 중국 넘었다 https://www.mk.co.kr/article/12233106
-   - [배드민턴] '세계 최강' 서승재·김원호, '왕중왕전' 2연패 https://www.newscj.com/news/articleView.html?idxno=3457135
-3. **KIA** (언론사 35곳)
+2. **서승재 김원호** (언론사 29곳)
+   - '男복식 세계 1위' 서승재-김원호, 왕중왕전 2연패 달성…결승서 중국 ... https://sports.hankooki.com/news/articleView.html?idxno=6945269
+   - 中 안방서 세계 1위 부활…서승재·김원호, 왕중왕전 2연패 https://www.nocutnews.co.kr/news/6620947?utm_source=naver&utm_medium=article&utm_campaign=20261213195052
+   - 배드민턴 왕중왕전 서승재-김원호 2연패… 안세영 충격의 탈락 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261214.22018004258
+3. **KIA** (언론사 37곳)
+   - 45홈런 괴력 KIA 김도영, 연봉도 8억원으로 껑충…6년 차 최고액 https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436645
+   - KIA 김도영 연봉 8억 ‘KBO 신기록’ http://www.kwangju.co.kr/article.php?aid=1797156900806287011
    - '초고속 오피셜' 도대체 어떻게 가능했나, KIA 슈퍼스타 이제 '11억' 그 ... https://www.sportschosun.com/baseball/2026-12-13/202612130100077590005962
+4. **이정후** (언론사 31곳)
+   - 연봉 '2억 5천→8억' 껑충…김도영, 이정후 기록도 깼다 https://news.jtbc.co.kr/article/NB12332763?influxDiv=NAVER
    - [야구] KIA 김도영, 연봉 8억원 계약… 이정후 넘어 6년 차 최고액 https://www.newscj.com/news/articleView.html?idxno=3457136
-   - KIA 김도영, 5억 5천 만원 인상된 연봉 8억 원에 계약…KBO 6년 차 최고액... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378356
-4. **대한항공** (언론사 20곳)
+   - 45홈런 치고 연봉 8억원…김도영, 이정후 넘었지만 10억원 벽은 다음 기... https://www.ftimes.kr/news/articleView.html?idxno=41654
+5. **대한항공** (언론사 21곳)
+   - '케트진스키 23점' 대한항공 2연승... 여자 부 정관장은 5연패 탈출 https://www.ytn.co.kr/_ln/0107_202612131946072522
    - [배구] '케트진스키 23점' 대한항공, OK저축은행 3-0 완파하고 2연승 질... https://www.newscj.com/news/articleView.html?idxno=3457139
    - 셧아웃 '승승' 대한항공, 상위권 탈환 가시권…하지만 사령탑은 경기력... https://www.mydaily.co.kr/page/view/2026121316465165210
-   - '케트진스키 23점·공격성공률 73.3% 폭발' 대한항공, OK저축은행 셧아웃... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436644
-5. **안산 고용취약계층** (언론사 12곳)
-   - '하나금융챔 피언십' 안산 고용취약계층에 8천만원 기부 https://www.koreareport.co.kr/news/articleView.html?idxno=55865
-   - 하나금융, 안산 고용취약계층 자립 지원에 8000만원 기부 https://www.sportsseoul.com/news/read/1656236?ref=naver
-   - 하나금융, 경기도 안산 지역 고용취약계층 위해 기부금 8000만원 전달 https://www.getnews.co.kr/news/articleView.html?idxno=890545
-6. **안세영** (언론사 21곳)
-   - 안세영 , 그럼에도 눈부셨다 http://www.kwangju.co.kr/article.php?aid=1797156000806271008
-   - '안세영 충격 조기탈락' 아픔, 男 세계 1위가 씻었다! 서승재-김원호 '압... https://www.starnewskorea.com/sports/2026/12/13/2026121317483215903
-   - 中 황당 " 안세영 좀 심한 거 아냐? 그냥 죽으라는 이야기" AN 걱정 왜 하... https://www.xportsnews.com/article/2228605
+6. **안세영** (언론사 25곳)
+   - 안세영 눈물 닦아준 서승재-김원호조…월드투어 파이널스 남자복식 2연... https://www.donga.com/news/Inter/article/all/20261213/135190925/1
+   - 배드민턴 왕중왕전 서승재-김원호 2연패… 안세영 충격의 탈락 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261214.22018004258
+   - 57연승인데 "아쉽다"… 안세영 울린 왕즈이 "이긴 건 나뿐" https://news.jtbc.co.kr/article/NB12332761?influxDiv=NAVER
 
 ## 최근 24시간 스포츠 소식
-- '하나금융챔 피언십' 안산 고용취약계층에 8천만원 기부 (koreareport.co.kr) https://www.koreareport.co.kr/news/articleView.html?idxno=55865
-- [배구] '케트진스키 23점' 대한항공, OK저축은행 3-0 완파하고 2연승 질... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3457139
-- 안세영 , 그럼에도 눈부셨다 (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1797156000806271008
-- '안세영 충격 조기탈락' 아픔, 男 세계 1위가 씻었다! 서승재-김원호 '압... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/13/2026121317483215903
-- '초고속 오피셜' 도대체 어떻게 가능했나, KIA 슈퍼스타 이제 '11억' 그 ... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-13/202612130100077590005962
-- 셧아웃 '승승' 대한항공, 상위권 탈환 가시권…하지만 사령탑은 경기력... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121316465165210
-- 中 황당 " 안세영 좀 심한 거 아냐? 그냥 죽으라는 이야기" AN 걱정 왜 하... (xportsnews.com) https://www.xportsnews.com/article/2228605
-- 서승재·김원호 '왕중왕' 등극, 역시 세계 1위 … 중국 넘었다 (mk.co.kr) https://www.mk.co.kr/article/12233106
-- '케트진스키 23점·공격성공률 73.3% 폭발' 대한항공, OK저축은행 셧아웃... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436644
-- FA 반환점도 안 돌았는데… KBO 최초 1000억원 돌파 눈앞 (fnnews.com) https://www.fnnews.com/news/202612131856350552
-- 대기록 무산에도 빛난 안세영 … "더 단단해지겠다" (fnnews.com) https://www.fnnews.com/news/202612131856454518
-- [AI상보] '부키리치 23점' 정관장, 선두 GS칼텍스 꺾고 5연패 탈출 (newspim.com) https://www.newspim.com/news/view/20261213000141
-- [AI그래픽] 13일 KOVO 정관장-GS칼텍스전, 정관장 서브 득점 11-1 압도 (newspim.com) https://www.newspim.com/news/view/20261213000142
-- '11년간' 손흥민 과 싸우기도 웃기도 했다…영원한 캡틴 은퇴 선언에 손... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102236
-- [AI상보] '신인 이주영 23점' 한국가스공사, KCC에 21점 차 역전승…시즌... (newspim.com) https://www.newspim.com/news/view/20261213000143
-- SK·모비스 나란히 웃어…'라건아 새 역사' 가스공사도 승리(종합) (newsis.com) https://www.newsis.com/view/NISX20261213_0003906900
-- '백투백 그리고 40분' 그럼에도 미소 보인 하나은행 정현 "오히려 몸이 ... (rookie.co.kr) http://www.rookie.co.kr/news/articleView.html?idxno=132365
-- '영건들 활약 속 4연승' 한국가스공사 강혁 감독 "이주영, 신인 같지 않... (rookie.co.kr) http://www.rookie.co.kr/news/articleView.html?idxno=132367
-- '신인감독 김연경2' 인쿠시 주장 변신…"막내 아니다" (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16299977
-- 프로 향한 연세대 3인방, 연일 맹활약, 고찬유까지 폭발...고민 깊어지는... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553780620
-- 김도영, 연봉 8억 재계약…KBO 6년차 역대 최고 대우 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261213184330pOd
-- 부키리치 23득점 정관장, 선두 GS칼텍스 꺾고 5연패 탈출 (joongang.co.kr) https://www.joongang.co.kr/article/25487109
-- '역사 쓴 라건아, 역사 쓸 이주영' 한국가스공사, 100득점…더 빛났던 '... (dgmbc.com) https://dgmbc.com/NewsArticle/878557
-- '22일 만에 승리' 부키리치·박혜민 38점 합작 제 몫 정관장, GS칼텍스 2... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121318384026846
-- 프로농구 SK, 선두 정관장 제압…워니 통산 팀 최다 득점자 등극(종합) (news1.kr) https://www.news1.kr/sports/basketball/6385217
-- [오피셜] 韓 국가대표 오현규, 최악의 시나리오 현실로! 끝내 하늘이 준... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553780609
-- ‘뒷심 부족’ 수퍼스, 창단 첫 연승·탈꼴찌 불발 (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1797154200806269008
-- 대한민국 대표팀 무너뜨리더니…"이강인 정말 많이 아낀다" 라리가서 또... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102235
-- [오피셜] 이강인 에게 너무 가혹하다! 바에나 쓰러진 지 얼마나 됐다고 ... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700590
-- ‘슈퍼 루키’ 이주영 23득점 폭발…대구 한국가스공사, KCC 꺾고 파죽의... (yeongnam.com) https://www.yeongnam.com/web/view.php?key=20261213023176492
+- 한국 박살 내고 16강 가더니…이강인과 또 적으로 만나는 아기레 "축구... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700593
+- [오피셜] 깜짝 '공식발표' 韓 축구 초대형 소식…이강인, '아시아 유일'... (xportsnews.com) https://www.xportsnews.com/article/2228681
+- 안세영 눈물 닦아준 서승재-김원호조…월드투어 파이널스 남자복식 2연... (donga.com) https://www.donga.com/news/Inter/article/all/20261213/135190925/1
+- 이강인 합류 ‘최대 피해자’ 결국 이적 결심→유벤투스 ‘최우선 영입... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612132006003?pt=nv
+- 넷플릭스, 2030·2034 남자 월드컵 ‘중계권’ 삼켰다 (khan.co.kr) https://www.khan.co.kr/article/202612132006015
+- '男복식 세계 1위' 서승재-김원호, 왕중왕전 2연패 달성…결승서 중국 ... (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6945269
+- '남은 건 11골' 호날두, 알샤밥전 득점으로 1천골 카운트다운...개인 통... (maniareport.com) https://www.maniareport.com/view.php?ud=202612131314379784dad9f33a29_19
+- 아이데일 결승골…광주FC, 강등 문턱서 뒤집었다 (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1797159600806288008
+- 프로농구 오늘(13일) 경기 결과…워니-라건아 신기록→현재 순위 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16300024
+- 45홈런 괴력 KIA 김도영, 연봉도 8억원으로 껑충…6년 차 최고액 (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436645
+- '레전드 득점 기계' 워니, 기어이 대기록 세웠다 '구단 통산 최다득점'... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/13/2026121319033343932
+- 손흥민 전성기 되살리더니…포체티노 후임으로 미국 임시 감독직 수행,... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102237
+- 中 안방서 세계 1위 부활…서승재·김원호, 왕중왕전 2연패 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6620947?utm_source=naver&utm_medium=article&utm_campaign=20261213195052
+- '진퇴유곡' 박동원…해법은 선수의 '자기 객관화'와 LG의 '명분 있는 퇴... (maniareport.com) https://www.maniareport.com/view.php?ud=20261213194642524991b55a0d56_19
+- 김도영이 피와 땀으로 만든 8억원…정작 본인은 “올해 정말 야구 못한... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121319472020885
+- 라건아 KBL 역대 최다 필드골 성공 1위 등극…한국가스공사, KCC 꺾고 4연... (stoo.com) http://www.stoo.com/article.php?aid=110349623764
+- 새 판 짠다던 롯데, 끝내 선수단 쇄신 없었다 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261214.22018004259
+- K리그1 14개팀 ‘슈퍼매치’ 부활…벤투 사제 대결 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261214.22018004257
+- 연봉 '2억 5천→8억' 껑충…김도영, 이정후 기록도 깼다 (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12332763?influxDiv=NAVER
+- [광주FC 말말말] “2부 찍고 왔다” “내년엔 늦게 안 뛴다” (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1797158400806289008
+- '케트진스키 23점' 대한항공 2연승... 여자 부 정관장은 5연패 탈출 (ytn.co.kr) https://www.ytn.co.kr/_ln/0107_202612131946072522
+- 배드민턴 왕중왕전 서승재-김원호 2연패… 안세영 충격의 탈락 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261214.22018004258
+- 서승재·김원호, 배드민턴 왕중왕전 2연패..."왕의 귀환" (ytn.co.kr) https://www.ytn.co.kr/_ln/0107_202612131946426643
+- 브라질서 처참하게 실패한 린가드, 서울 복귀설 터졌다! 33G 2골 1도움에... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700592
+- 57연승인데 "아쉽다"… 안세영 울린 왕즈이 "이긴 건 나뿐" (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12332761?influxDiv=NAVER
+- 일어서기만 해도 웨이브가 '일상 속에 녹아든 춤선'...서현숙 치어리더... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121311583541965
+- 서울 이랜드, 서진석 선제골로 앞섰지만 연장 3분 실점…2024년 이어 승... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182872
+- '부키리치 23점 부활' 정관장, 선두 GS칼텍스에 세트스코어 3-1 승리...5연... (maniareport.com) https://www.maniareport.com/view.php?ud=2026121319335427736cf2d78c68_19
+- "대한민국 7번에게 많이 배워야 할 것 같습니다" 중국 초신성 말 맞았다... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102239
+- “ 이강인 , 경기력 기대에 못 미쳐” 현지 지적…바에나 부상 OUT→활약 ... (isplus.com) https://isplus.com/article/view/isp202612130079

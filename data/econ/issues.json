@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-13T19:08:36.843119+09:00",
+ "updated": "2026-12-13T20:08:39.126820+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
-   "count": 23,
+   "count": 21,
    "pinned": true,
    "items": [
+    {
+     "title": "\"부산서 양산 25분이면 간다\"…양산선 31일 개통",
+     "link": "https://www.fnnews.com/news/202612131919321085",
+     "t": "2026-12-13T19:21:00+09:00",
+     "by": "fnnews.com"
+    },
     {
      "title": "개통 앞둔 광주-강진 고속도로",
      "link": "http://www.kjdaily.com/article.php?aid=1797154979695324005",
@@ -47,20 +53,20 @@
      "link": "https://www.sedaily.com/article/20126114?ref=naver",
      "t": "2026-12-13T17:55:00+09:00",
      "by": "sedaily.com"
-    },
-    {
-     "title": "전북 1조4,250억 투입 교통망 확충 속도",
-     "link": "http://www.jjn.co.kr/news/articleView.html?idxno=1059946",
-     "t": "2026-12-13T17:52:00+09:00",
-     "by": "jjn.co.kr"
     }
    ]
   },
   {
    "name": "부동산 호재",
-   "count": 18,
+   "count": 17,
    "pinned": true,
    "items": [
+    {
+     "title": "“로또는커녕”…강남 재건축 ‘찬바람’",
+     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564327",
+     "t": "2026-12-13T19:17:00+09:00",
+     "by": "ichannela.com"
+    },
     {
      "title": "안산 ‘자이언 상호문화 대안교육기관’… 재건축 바람 앞의 ‘등불’",
      "link": "https://www.kyeongin.com/article/1776569",
@@ -102,12 +108,6 @@
      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612131529545060075",
      "t": "2026-12-13T17:20:00+09:00",
      "by": "dnews.co.kr"
-    },
-    {
-     "title": "HUG, 신탁사 책임 부담 낮춰…재건축· 재개발 속도 높인다",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91400",
-     "t": "2026-12-13T17:18:00+09:00",
-     "by": "industrynews.co.kr"
     }
    ]
   },
@@ -150,9 +150,21 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 20,
+   "count": 21,
    "pinned": true,
    "items": [
+    {
+     "title": "유재석, 작가 월급 스토리 외면 못했다...\"사회 초년생이라서\" (런닝맨)[...",
+     "link": "https://www.xportsnews.com/article/2228680",
+     "t": "2026-12-13T19:45:00+09:00",
+     "by": "xportsnews.com"
+    },
+    {
+     "title": "국민연금 내년 보험료율 10%… 월급 300만원 직장인 월 15만원 낸다",
+     "link": "https://www.news1.kr/economy/trend/6385223",
+     "t": "2026-12-13T19:09:00+09:00",
+     "by": "news1.kr"
+    },
     {
      "title": "정년 3년 앞두고 은퇴한 63세 공무원…월수입·생활비 공개에 '깜짝'",
      "link": "https://www.wikitree.co.kr/articles/1181424",
@@ -188,24 +200,48 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=851661",
      "t": "2026-12-13T17:36:00+09:00",
      "by": "jemin.com"
+    }
+   ]
+  },
+  {
+   "name": "재산 세수",
+   "count": 8,
+   "items": [
+    {
+     "title": "[사설] 재산 관련 세수 1위, 이동 제약한다는 OECD 지적",
+     "link": "https://www.fnnews.com/news/202612131919178029",
+     "t": "2026-12-13T19:21:00+09:00",
+     "by": "fnnews.com"
     },
     {
-     "title": "월급 으론 못 쫓아갔다…상위 20%, 전체 순자산 3분의 2 독식",
-     "link": "https://economist.co.kr/article/view/ecn202612130013",
-     "t": "2026-12-13T17:33:00+09:00",
-     "by": "economist.co.kr"
+     "title": "韓 재산 세수 비중, 3년째 OECD 1위",
+     "link": "https://www.hankyung.com/article/2026121367891",
+     "t": "2026-12-13T18:20:00+09:00",
+     "by": "hankyung.com"
     },
     {
-     "title": "구미상의, 세무·회계 담당자 200여 명에 연말정산 실무교육",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094076",
-     "t": "2026-12-13T17:12:00+09:00",
-     "by": "kyongbuk.co.kr"
+     "title": "상속증여세 OECD 평균의 6배…韓 재산 관련 세수 비중 3년째 1위",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=581695&class=1&grp=",
+     "t": "2026-12-13T17:01:00+09:00",
+     "by": "joseilbo.com"
+    },
+    {
+     "title": "韓, 재산 관련 세수 비중 3년째 OECD 1위",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457106",
+     "t": "2026-12-13T17:00:00+09:00",
+     "by": "newscj.com"
+    },
+    {
+     "title": "한국 재산 관련 세수 비중 OECD 1위…부동산 보유세는 12위로 나타나",
+     "link": "https://www.kbsm.net/news/view.php?idx=545681",
+     "t": "2026-12-13T16:50:00+09:00",
+     "by": "kbsm.net"
     }
    ]
   },
   {
    "name": "코스피",
-   "count": 16,
+   "count": 15,
    "items": [
     {
      "title": "코스피 5000 지키나… 마이크론 실적 주목[주간 증시 전망]",
@@ -240,8 +276,44 @@
    ]
   },
   {
+   "name": "1위",
+   "count": 14,
+   "items": [
+    {
+     "title": "이준, '에이스' 자신하더니… 연말 고생 정산 서 식사 제외 부문 '1위'",
+     "link": "https://www.news1.kr/entertain/broadcast-tv/6385236",
+     "t": "2026-12-13T20:02:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "[사설] 재산 관련 세수 1위, 이동 제약한다는 OECD 지적",
+     "link": "https://www.fnnews.com/news/202612131919178029",
+     "t": "2026-12-13T19:21:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "韓 재산 세수 비중, 3년째 OECD 1위",
+     "link": "https://www.hankyung.com/article/2026121367891",
+     "t": "2026-12-13T18:20:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "상속증여세 OECD 평균의 6배…韓 재산 관련 세수 비중 3년째 1위",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=581695&class=1&grp=",
+     "t": "2026-12-13T17:01:00+09:00",
+     "by": "joseilbo.com"
+    },
+    {
+     "title": "韓, 재산 관련 세수 비중 3년째 OECD 1위",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457106",
+     "t": "2026-12-13T17:00:00+09:00",
+     "by": "newscj.com"
+    }
+   ]
+  },
+  {
    "name": "전담기구 설치",
-   "count": 8,
+   "count": 7,
    "items": [
     {
      "title": "李 \" 부동산 불법 투기 전담기구 설치… 이익 이상 환수\"",
@@ -276,117 +348,51 @@
    ]
   },
   {
-   "name": "OECD 1위",
-   "count": 8,
+   "name": "투기",
+   "count": 12,
    "items": [
     {
-     "title": "韓 재산 세수 비중, 3년째 OECD 1위",
-     "link": "https://www.hankyung.com/article/2026121367891",
-     "t": "2026-12-13T18:20:00+09:00",
-     "by": "hankyung.com"
+     "title": "李 “ 부동산 투기 전수조사해 처벌-이익 환수”",
+     "link": "https://www.donga.com/news/Politics/article/all/20261213/135191989/1",
+     "t": "2026-12-13T19:46:00+09:00",
+     "by": "donga.com"
     },
     {
-     "title": "韓, 재산 관련 세수 비중 3년째 OECD 1위",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457106",
-     "t": "2026-12-13T17:00:00+09:00",
-     "by": "newscj.com"
-    },
-    {
-     "title": "韓 재산 관련 세수 비중 OECD 1위…부동산 보유세는 12위",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890518",
-     "t": "2026-12-13T16:48:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "집값 폭등에… 韓 취득·상속세 비중 OECD 1위",
-     "link": "https://www.sedaily.com/article/20126040?ref=naver",
-     "t": "2026-12-13T16:18:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "재산 관련 세금 비중, 한국 3년째 OECD 1위···세금·사회보험료 부담...",
-     "link": "https://www.khan.co.kr/article/202612131609001",
-     "t": "2026-12-13T16:09:00+09:00",
-     "by": "khan.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "연말",
-   "count": 11,
-   "items": [
-    {
-     "title": "SK하닉 자사주 매입 마무리… 수급공백 커지는 연말 증시",
-     "link": "https://www.fnnews.com/news/202612131830583774",
-     "t": "2026-12-13T18:32:00+09:00",
+     "title": "李 \" 부동산 불법 투기 전담기구 설치… 이익 이상 환수\"",
+     "link": "https://www.fnnews.com/news/202612131810588875",
+     "t": "2026-12-13T18:11:00+09:00",
      "by": "fnnews.com"
     },
     {
-     "title": "‘曺 탄핵’ 국회 올스톱…여야, 연말 대치 격화",
-     "link": "http://www.jndn.com/article.php?aid=1797151386444853001",
-     "t": "2026-12-13T17:46:00+09:00",
-     "by": "jndn.com"
+     "title": "李대통령 “서울 종부세 줄어들 것...투기 전담기구도 설치”",
+     "link": "https://www.sedaily.com/article/20126119?ref=naver",
+     "t": "2026-12-13T17:57:00+09:00",
+     "by": "sedaily.com"
     },
     {
-     "title": "난방유 지원부터 고향사랑 캠페인까지…울산 기업, 연말 온정 나눔",
-     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071625",
-     "t": "2026-12-13T17:20:00+09:00",
-     "by": "iusm.co.kr"
-    },
-    {
-     "title": "난방유 지원·고향사랑 캠페인…울산 기업, 연말 온정 나눔",
-     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071625",
-     "t": "2026-12-13T17:20:00+09:00",
-     "by": "iusm.co.kr"
-    },
-    {
-     "title": "비트겟 EWY·SOXX 선물 15일 연말 정산 …추정치 적용 땐 차액 미조정",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851654",
-     "t": "2026-12-13T17:14:00+09:00",
-     "by": "jemin.com"
-    }
-   ]
-  },
-  {
-   "name": "집값",
-   "count": 10,
-   "items": [
-    {
-     "title": "홍지선 \"서울 집값, 안정세 정착됐단 판단 일러\"…토허제 재지정에 무게",
-     "link": "https://www.hankyung.com/article/2026121367031",
-     "t": "2026-12-13T17:24:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "李대통령 \"내년 서울 종부세 줄어들 것\"… 집값 하락 확신 드러내",
-     "link": "https://www.mk.co.kr/article/12233004",
-     "t": "2026-12-13T17:16:00+09:00",
+     "title": "李 \"부동산 투기 전담기구 설치\"… 농지 전수조사 전철 밟을까 걱정 [사...",
+     "link": "https://www.mk.co.kr/article/12233070",
+     "t": "2026-12-13T17:36:00+09:00",
      "by": "mk.co.kr"
     },
     {
-     "title": "[집값 변곡점①] 대출·세금·금리 전방위 압박…내년 집값 하락세 이어...",
-     "link": "https://www.viva100.com/article/20261213500230",
-     "t": "2026-12-13T17:08:00+09:00",
-     "by": "viva100.com"
-    },
-    {
-     "title": "[집값변곡점③]전세값 상승세 여전..집값 하락 제한적.",
-     "link": "https://www.viva100.com/article/20261213500410",
-     "t": "2026-12-13T17:02:00+09:00",
-     "by": "viva100.com"
-    },
-    {
-     "title": "정부 집값 하락 추세라는데… 엇갈리는 서울 주간통계",
-     "link": "https://www.mt.co.kr/estate/2026/12/13/2026121310472089926",
-     "t": "2026-12-13T16:53:00+09:00",
-     "by": "mt.co.kr"
+     "title": "李 \"불법 부동산 투기, 이익 이상 환수\" … 전담기구 설치, '엄벌' 예고",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/13/2026121350084.html",
+     "t": "2026-12-13T17:04:00+09:00",
+     "by": "newdaily.co.kr"
     }
    ]
   },
   {
    "name": "조기 집행",
-   "count": 5,
+   "count": 6,
    "items": [
+    {
+     "title": "임광현 \"내년 예산 825조 상반기 조기 집행\"…골목에 돈 돌게 한다",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889089",
+     "t": "2026-12-13T19:48:00+09:00",
+     "by": "gokorea.kr"
+    },
     {
      "title": "임광현 \"내년 예산, 상반기 조기 집행\"",
      "link": "https://www.fnnews.com/news/202612131826366856",
@@ -410,12 +416,6 @@
      "link": "https://www.viva100.com/article/20261213500533",
      "t": "2026-12-13T16:34:00+09:00",
      "by": "viva100.com"
-    },
-    {
-     "title": "임광현 비서실장, 내년 예산 825조원 조기 집행 방침…내수 활성화 주력",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=156781",
-     "t": "2026-12-13T16:16:00+09:00",
-     "by": "ziksir.com"
     }
    ]
   }

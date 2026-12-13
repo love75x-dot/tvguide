@@ -1,16 +1,16 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-13 19:08 (한국 시간)
+갱신: 2026-12-13 20:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 229건) · 많이 다룬 방향: 방법, 추천
-- **난방** (계절 살림, 기사 64건) · 많이 다룬 방향: 주의, 추천, 방법, 절약
+- **김장** (계절 살림, 기사 232건) · 많이 다룬 방향: 방법, 추천
+- **난방** (계절 살림, 기사 65건) · 많이 다룬 방향: 주의, 추천, 방법, 절약
 - **가습기** (계절 살림, 기사 14건)
-- **동파** (계절 살림, 기사 6건)
-- **트리** (인테리어·가구, 기사 5건) · 많이 다룬 방향: 추천
+- **동파** (계절 살림, 기사 5건)
 - **곰팡이** (청소·세탁, 기사 4건)
 - **관리비** (생활비·절약, 기사 4건)
-- **전기요금** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약
+- **보일러** (계절 살림, 기사 4건)
+- **트리** (인테리어·가구, 기사 4건) · 많이 다룬 방향: 추천
 - **결로** (청소·세탁, 기사 3건)
-- **보일러** (계절 살림, 기사 3건)
+- **전기요금** (생활비·절약, 기사 3건) · 많이 다룬 방향: 절약
 - **조명** (인테리어·가구, 기사 3건)
 - **수납** (정리·수납, 기사 2건)
 - **원룸** (인테리어·가구, 기사 2건)
@@ -33,6 +33,13 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 빨아도 누런 베갯잇 '이렇게' 써보세요… 살림살이 여기저기 요긴합니다... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181343
+- 태고보현봉사단, 다문화가족과 김장 나눔…김치 취약계층 전달 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4124443
+- 자생의료재단, 서울 노원·양천구 어르신 겨울나기 지원…노후 보일러 ... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216322
+- S-OIL 울산공장, 난방 비 1억원 쾌척 (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=396841
+- 시교육청, 노사 합동 김장 나눔 (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=396834
+- 남울주소방서 청량지역대, 김장 배추 나눔성금 (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=396836
+- 정읍소방서, 화목보일러 화재 안전관리 대책 추진 (jeonmin.co.kr) http://www.jeonmin.co.kr/news/articleView.html?idxno=452207
 - [위키 꿀팁 ] '옷걸이' 아래 막대에 가방을 걸어 보세요…현관 바닥이 깔... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182868
 - ' 김장 도전' 김새롬, 재혼 한 달 만에 시모에 사과 "어머님 죄송합니다... (news1.kr) https://www.news1.kr/entertain/broadcast-tv/6385211
 - 우리은행, 금융권과 취약계층에 난방 용품 1억2천만원 기부 (koreareport.co.kr) https://www.koreareport.co.kr/news/articleView.html?idxno=55864
@@ -46,10 +53,3 @@
 - 완도군 청산면 ‘사랑의 김장 담가주기’ (jndn.com) http://www.jndn.com/article.php?aid=1797151764444873011
 - 구미도시공사, 겨울철 동파·화재 막기 위해 공동구 집중 점검 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094089
 - 포토- 김장 김치 담그려고 고향에 왔어요 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=500726
-- 자유총연맹 진주시지회 여성회 사랑의 김장 김치 나눔 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=500657
-- KAI, 사천시·우주항공청과 '사랑의 김장 나눔'…김치 10t 지원 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=500809
-- 진주진산로타리클럽 사랑으로 버무린 김장 김치 나눔 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=500684
-- 삼성중공업, 14년째 김장 나눔행사... 이왕근 사장 "지역사회와 더불어 ... (ilovepc.co.kr) https://www.ilovepc.co.kr/news/articleView.html?idxno=61668
-- 난방 유 지원부터 고향사랑 캠페인까지…울산 기업, 연말 온정 나눔 (iusm.co.kr) https://www.iusm.co.kr/news/articleView.html?idxno=1071625
-- 난방 유 지원·고향사랑 캠페인…울산 기업, 연말 온정 나눔 (iusm.co.kr) https://www.iusm.co.kr/news/articleView.html?idxno=1071625
-- [건강꿀팁] 가슴 통증에 식은땀 나면 '119'부터 누르세요, 운전은 위험합... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182859

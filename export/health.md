@@ -1,23 +1,28 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-13 16:08 (한국 시간)
+갱신: 2026-12-13 17:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 63건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
-- **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
+- **독감** (질환·증상, 기사 62건) · 많이 다룬 방향: 부작용, 에 좋은, 효능
+- **혈당** (질환·증상, 기사 26건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
 - **치매** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **단백질** (영양제, 기사 14건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **다이어트** (운동·생활, 기사 9건) · 많이 다룬 방향: 효능, 에 좋은
 - **감기** (질환·증상, 기사 7건)
-- **고혈압** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 - **커피** (식품·제철, 기사 7건) · 많이 다룬 방향: 효능, 에 좋은, 부작용
 - **콜레스테롤** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능, 부작용
+- **고혈압** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
 - **당뇨** (질환·증상, 기사 6건)
-- **우유** (식품·제철, 기사 5건) · 많이 다룬 방향: 먹는 법, 효능
-- **걷기** (운동·생활, 기사 4건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
+- **걷기** (운동·생활, 기사 5건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 - **염증** (질환·증상, 기사 4건)
+- **우유** (식품·제철, 기사 4건) · 많이 다룬 방향: 먹는 법, 효능
 - **탈모** (질환·증상, 기사 4건)
 
 ## 최근 24시간 건강 소식
+- “춥다고 이불 속에만?”⋯식후 10분 ‘이것’ 하면 혈당 덜 오른다 (kormedi.com) https://kormedi.com/?p=2922838
+- “망했습니다” 눈물의 폐업 동네약국…비타민 찾던 김여사도 발 길 끊... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10967491?ref=naver
+- '탄핵반대' 여론전 총력...서명 운동 은 '확대', 총사퇴엔 '신중' (mt.co.kr) https://www.mt.co.kr/politics/2026/12/13/2026121316214476397
+- "만보 걷기? 집에서 '이것' 2분만 하라"…의사가 말하는 노화 방지법 (newsis.com) https://www.newsis.com/view/NISX20261213_0003906871
+- 포항시, AI·바이오 접목한 미래식품산업 육성 나서…대체식품 시장 경... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=98791
 - 발기부전과 조기 폐경, ‘심혈관질환’의 위험 신호 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102354.html
 - 국가암검진 31일까지…치매안심센터 무료 선별검사·치료비 월 최대 3만... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=635850
 - “위고비, 폐경 여성도 체중 감량 효과 …고용량서 최대 22.6%” (biz.chosun.com) https://biz.chosun.com/science-chosun/bio/2026/12/13/CFQOXHL7U5BBHMOZANVZNVVGDE/?utm_source=naver&utm_medium=original&utm_campaign=biz
@@ -43,8 +48,3 @@
 - 용인시, 취약계층 건강관리 강화…경기도 보건사업 평가 잇단 수상 (fieldnews.kr) http://www.fieldnews.kr/news/articleView.html?idxno=33857
 - “같이 먹었다가 부작용 위험”…함께 먹지 말아야 할 음식+약 조합 4가... (kormedi.com) https://kormedi.com/?p=2923478
 - 충남 청양군, "청춘은 지금부터!" 어르신들의 건강한 변화를 이끈 노쇠... (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1117068
-- 공복에 먼저 먹으면 좋은 음식 들... 혈당, 체중, 콜레스테롤에 어떤 변... (kormedi.com) https://kormedi.com/?p=2923976
-- “췌장암 덜 걸렸다” 하루 두 시간 햇빛에 나가야 할 이유 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101741.html
-- 밤길 어둡던 경북 청송군민 운동 장, 태양광 가로등 20개로 환해진다 (imaeil.com) https://www.imaeil.com/page/view/2026121309265605444
-- 위암 조직 속 헬리코박터균, 면역항암제 효과 낮춘다 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261213010005049
-- 옥천군보건소, 통합건강증진사업 4년 연속 우수기관 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1117084

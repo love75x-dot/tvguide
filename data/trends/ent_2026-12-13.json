@@ -135,7 +135,7 @@
     }
    ],
    "first": "00:08",
-   "last": "16:08",
+   "last": "17:08",
    "best": 2,
    "hours": [
     "00:08",
@@ -155,14 +155,15 @@
     "13:10",
     "14:10",
     "15:08",
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 38
+    "nate_int": 44
    },
    "count": 5,
    "inrank": true
@@ -282,7 +283,8 @@
     "'의리남' 강다니엘, 군 복무 중 주말 반납하고 바타♥지예은 결혼식서 포착",
     "\"유쾌한 지예은 어디 가고…\" 결혼식 입장부터 '펑펑' 오열한 사연 [MD이...",
     "조혜련, 지예은 결혼식 뒤집어놨다…신랑 바타와 댄스배틀",
-    "바타♥지예은 결혼식, 조혜련 축가 인증…신랑과 댄스배틀한 가비 [N샷]"
+    "바타♥지예은 결혼식, 조혜련 축가 인증…신랑과 댄스배틀한 가비 [N샷]",
+    "하정우♥차정원, 오늘(13일) 세기의 결혼식…김남길·주지훈 사회에 성시..."
    ],
    "links": [
     "https://news.nate.com/view/20261212n09731",
@@ -303,7 +305,8 @@
     "https://news.nate.com/view/20261213n07177",
     "https://news.nate.com/view/20261213n06974",
     "https://news.nate.com/view/20261213n09491",
-    "https://news.nate.com/view/20261213n03203"
+    "https://news.nate.com/view/20261213n03203",
+    "https://news.nate.com/view/20261213n00700"
    ],
    "articles": [
     {
@@ -400,10 +403,15 @@
      "title": "바타♥지예은 결혼식, 조혜련 축가 인증…신랑과 댄스배틀한 가비 [N샷]",
      "link": "https://news.nate.com/view/20261213n03203",
      "media": "뉴스1"
+    },
+    {
+     "title": "하정우♥차정원, 오늘(13일) 세기의 결혼식…김남길·주지훈 사회에 성시...",
+     "link": "https://news.nate.com/view/20261213n00700",
+     "media": "마이데일리"
     }
    ],
    "first": "00:08",
-   "last": "16:08",
+   "last": "17:08",
    "best": 1,
    "hours": [
     "00:08",
@@ -423,17 +431,18 @@
     "13:10",
     "14:10",
     "15:08",
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3,
+    "nate_pop": 4,
     "nate_int": 3
    },
-   "count": 19,
+   "count": 20,
    "inrank": true
   },
   {
@@ -615,11 +624,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 37
-   },
+   "now": {},
    "count": 8,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c10",
@@ -783,7 +790,7 @@
     }
    ],
    "first": "00:08",
-   "last": "16:08",
+   "last": "17:08",
    "best": 3,
    "hours": [
     "00:08",
@@ -803,15 +810,15 @@
     "13:10",
     "14:10",
     "15:08",
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 30,
-    "nate_int": 22
+    "nate_int": 24
    },
    "count": 2,
    "inrank": true
@@ -861,7 +868,7 @@
     }
    ],
    "first": "00:08",
-   "last": "16:08",
+   "last": "17:08",
    "best": 3,
    "hours": [
     "00:08",
@@ -881,14 +888,15 @@
     "13:10",
     "14:10",
     "15:08",
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 36
+    "nate_int": 42
    },
    "count": 5,
    "inrank": true
@@ -964,7 +972,7 @@
     }
    ],
    "first": "00:08",
-   "last": "16:08",
+   "last": "17:08",
    "best": 2,
    "hours": [
     "00:08",
@@ -984,15 +992,16 @@
     "13:10",
     "14:10",
     "15:08",
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
-    "nate_int": 9
+    "nate_pop": 27,
+    "nate_int": 28
    },
    "count": 3,
    "inrank": true
@@ -1120,11 +1129,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 46
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c20",
@@ -2069,7 +2076,7 @@
     }
    ],
    "first": "05:10",
-   "last": "16:08",
+   "last": "17:08",
    "best": 15,
    "hours": [
     "05:10",
@@ -2078,14 +2085,15 @@
     "13:10",
     "14:10",
     "15:08",
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 24
+    "nate_int": 26
    },
    "count": 2,
    "inrank": true
@@ -2184,13 +2192,21 @@
     "하정우♥차정원, 10년 열애 끝 오늘(13일) 신라호텔서 결혼…주지훈김...",
     "하정우, 소원대로 50살 되기전에 장가간다…♥차정원과 오늘(13일) 결혼",
     "하정우♥차정원, 오늘(13일) 신라호텔서 비공개 결혼…사회 김남길·주지훈",
-    "[단독] 20일 결혼 '무한도전 주모' 심정은, 축가 손헌수·사회 정태호"
+    "[단독] 20일 결혼 '무한도전 주모' 심정은, 축가 손헌수·사회 정태호",
+    "'10년 연애 끝 결혼' 차정원♥하정우, 웨딩 화보 최초 공개…\"과분한 ...",
+    "\"큰아빠 결혼 축하\" 황보라, 하정우♥차정원 결혼식에 공개한 사진",
+    "\"과분한 사랑 평생 돌려드릴 것\"…하정우♥차정원, 오늘(13일) 결혼 직후 ...",
+    "하정우·차정원 웨딩 화보 첫 공개 \"많은 분들의 축하 속, 식 올린다\""
    ],
    "links": [
     "https://news.nate.com/view/20261213n02363",
     "https://news.nate.com/view/20261213n01954",
     "https://news.nate.com/view/20261213n04764",
-    "https://news.nate.com/view/20261213n07061"
+    "https://news.nate.com/view/20261213n07061",
+    "https://news.nate.com/view/20261213n10773",
+    "https://news.nate.com/view/20261213n10716",
+    "https://news.nate.com/view/20261213n10856",
+    "https://news.nate.com/view/20261213n10921"
    ],
    "articles": [
     {
@@ -2212,10 +2228,30 @@
      "title": "[단독] 20일 결혼 '무한도전 주모' 심정은, 축가 손헌수·사회 정태호",
      "link": "https://news.nate.com/view/20261213n07061",
      "media": "OSEN"
+    },
+    {
+     "title": "'10년 연애 끝 결혼' 차정원♥하정우, 웨딩 화보 최초 공개…\"과분한 ...",
+     "link": "https://news.nate.com/view/20261213n10773",
+     "media": "헤럴드뮤즈"
+    },
+    {
+     "title": "\"큰아빠 결혼 축하\" 황보라, 하정우♥차정원 결혼식에 공개한 사진",
+     "link": "https://news.nate.com/view/20261213n10716",
+     "media": "스타뉴스"
+    },
+    {
+     "title": "\"과분한 사랑 평생 돌려드릴 것\"…하정우♥차정원, 오늘(13일) 결혼 직후 ...",
+     "link": "https://news.nate.com/view/20261213n10856",
+     "media": "스포츠서울"
+    },
+    {
+     "title": "하정우·차정원 웨딩 화보 첫 공개 \"많은 분들의 축하 속, 식 올린다\"",
+     "link": "https://news.nate.com/view/20261213n10921",
+     "media": "스포츠월드"
     }
    ],
    "first": "08:10",
-   "last": "16:08",
+   "last": "17:08",
    "best": 1,
    "hours": [
     "08:10",
@@ -2227,17 +2263,18 @@
     "13:10",
     "14:10",
     "15:08",
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 5
+    "nate_pop": 1,
+    "nate_int": 1
    },
-   "count": 4,
+   "count": 8,
    "inrank": true
   },
   {
@@ -2257,7 +2294,7 @@
     }
    ],
    "first": "08:10",
-   "last": "16:08",
+   "last": "17:08",
    "best": 2,
    "hours": [
     "08:10",
@@ -2269,14 +2306,15 @@
     "13:10",
     "14:10",
     "15:08",
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 35
+    "nate_int": 40
    },
    "count": 1,
    "inrank": true
@@ -2305,7 +2343,7 @@
     }
    ],
    "first": "08:10",
-   "last": "16:08",
+   "last": "17:08",
    "best": 1,
    "hours": [
     "08:10",
@@ -2317,15 +2355,15 @@
     "13:10",
     "14:10",
     "15:08",
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 26
+    "nate_int": 46
    },
    "count": 2,
    "inrank": true
@@ -2365,11 +2403,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 42
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c53",
@@ -2409,7 +2445,7 @@
     }
    ],
    "first": "08:10",
-   "last": "16:08",
+   "last": "17:08",
    "best": 7,
    "hours": [
     "08:10",
@@ -2421,14 +2457,15 @@
     "13:10",
     "14:10",
     "15:08",
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 31
+    "nate_int": 38
    },
    "count": 4,
    "inrank": true
@@ -2560,11 +2597,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 50
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c58",
@@ -2597,11 +2632,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 49
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c59",
@@ -2620,7 +2653,7 @@
     }
    ],
    "first": "09:00",
-   "last": "16:08",
+   "last": "17:08",
    "best": 16,
    "hours": [
     "09:00",
@@ -2631,15 +2664,15 @@
     "13:10",
     "14:10",
     "15:08",
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 27,
-    "nate_int": 33
+    "nate_int": 34
    },
    "count": 1,
    "inrank": true
@@ -2661,7 +2694,7 @@
     }
    ],
    "first": "09:00",
-   "last": "16:08",
+   "last": "17:08",
    "best": 5,
    "hours": [
     "09:00",
@@ -2671,15 +2704,16 @@
     "13:10",
     "14:10",
     "15:08",
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 6,
-    "nate_int": 12
+    "nate_pop": 9,
+    "nate_int": 10
    },
    "count": 1,
    "inrank": true
@@ -2717,11 +2751,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 44
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c62",
@@ -2754,7 +2786,7 @@
     }
    ],
    "first": "10:08",
-   "last": "16:08",
+   "last": "17:08",
    "best": 1,
    "hours": [
     "10:08",
@@ -2763,15 +2795,16 @@
     "13:10",
     "14:10",
     "15:08",
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 14
+    "nate_pop": 30,
+    "nate_int": 23
    },
    "count": 3,
    "inrank": true
@@ -2793,7 +2826,7 @@
     }
    ],
    "first": "10:08",
-   "last": "16:08",
+   "last": "17:08",
    "best": 3,
    "hours": [
     "10:08",
@@ -2802,15 +2835,16 @@
     "13:10",
     "14:10",
     "15:08",
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 16
+    "nate_pop": 28,
+    "nate_int": 20
    },
    "count": 1,
    "inrank": true
@@ -2893,7 +2927,7 @@
     }
    ],
    "first": "11:08",
-   "last": "16:08",
+   "last": "17:08",
    "best": 7,
    "hours": [
     "11:08",
@@ -2901,15 +2935,16 @@
     "13:10",
     "14:10",
     "15:08",
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 18,
-    "nate_int": 21
+    "nate_pop": 22,
+    "nate_int": 33
    },
    "count": 1,
    "inrank": true
@@ -2964,7 +2999,7 @@
     }
    ],
    "first": "11:08",
-   "last": "16:08",
+   "last": "17:08",
    "best": 14,
    "hours": [
     "11:08",
@@ -2972,15 +3007,16 @@
     "13:10",
     "14:10",
     "15:08",
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 29,
-    "nate_int": 23
+    "nate_pop": 21,
+    "nate_int": 22
    },
    "count": 1,
    "inrank": true
@@ -3002,7 +3038,7 @@
     }
    ],
    "first": "11:08",
-   "last": "16:08",
+   "last": "17:08",
    "best": 2,
    "hours": [
     "11:08",
@@ -3010,15 +3046,16 @@
     "13:10",
     "14:10",
     "15:08",
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 25,
-    "nate_int": 30
+    "nate_pop": 23,
+    "nate_int": 32
    },
    "count": 1,
    "inrank": true
@@ -3040,22 +3077,22 @@
     }
    ],
    "first": "12:10",
-   "last": "16:08",
+   "last": "17:08",
    "best": 4,
    "hours": [
     "12:10",
     "13:10",
     "14:10",
     "15:08",
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 17
+    "nate_int": 25
    },
    "count": 1,
    "inrank": true
@@ -3077,22 +3114,23 @@
     }
    ],
    "first": "12:10",
-   "last": "16:08",
+   "last": "17:08",
    "best": 22,
    "hours": [
     "12:10",
     "13:10",
     "14:10",
     "15:08",
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 27
+    "nate_pop": 29,
+    "nate_int": 31
    },
    "count": 1,
    "inrank": true
@@ -3114,21 +3152,21 @@
     }
    ],
    "first": "13:10",
-   "last": "16:08",
+   "last": "17:08",
    "best": 10,
    "hours": [
     "13:10",
     "14:10",
     "15:08",
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 28,
-    "nate_int": 29
+    "nate_int": 35
    },
    "count": 1,
    "inrank": true
@@ -3150,21 +3188,22 @@
     }
    ],
    "first": "13:10",
-   "last": "16:08",
+   "last": "17:08",
    "best": 3,
    "hours": [
     "13:10",
     "14:10",
     "15:08",
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 11
+    "nate_pop": 17,
+    "nate_int": 16
    },
    "count": 1,
    "inrank": true
@@ -3186,20 +3225,21 @@
     }
    ],
    "first": "13:10",
-   "last": "16:08",
+   "last": "17:08",
    "best": 15,
    "hours": [
     "13:10",
     "14:10",
     "15:08",
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 32
+    "nate_int": 37
    },
    "count": 1,
    "inrank": true
@@ -3221,21 +3261,22 @@
     }
    ],
    "first": "13:10",
-   "last": "16:08",
+   "last": "17:08",
    "best": 8,
    "hours": [
     "13:10",
     "14:10",
     "15:08",
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 12,
-    "nate_int": 8
+    "nate_pop": 14,
+    "nate_int": 9
    },
    "count": 1,
    "inrank": true
@@ -3244,35 +3285,43 @@
    "id": "c76",
    "title": "\"성매매 안 했다, 노래는 하겠다\"…10년 공백 깬 39세 지나 '거침없는 행보...",
    "titles": [
-    "\"성매매 안 했다, 노래는 하겠다\"…10년 공백 깬 39세 지나 '거침없는 행보..."
+    "\"성매매 안 했다, 노래는 하겠다\"…10년 공백 깬 39세 지나 '거침없는 행보...",
+    "'고속노화' 소리 들은 39세 지나, 성매매 해명 12일 만에 본업 찾았다…소..."
    ],
    "links": [
-    "https://news.nate.com/view/20261213n06257"
+    "https://news.nate.com/view/20261213n06257",
+    "https://news.nate.com/view/20261213n02688"
    ],
    "articles": [
     {
      "title": "\"성매매 안 했다, 노래는 하겠다\"…10년 공백 깬 39세 지나 '거침없는 행보...",
      "link": "https://news.nate.com/view/20261213n06257",
      "media": "스포츠서울"
+    },
+    {
+     "title": "'고속노화' 소리 들은 39세 지나, 성매매 해명 12일 만에 본업 찾았다…소...",
+     "link": "https://news.nate.com/view/20261213n02688",
+     "media": "MK스포츠"
     }
    ],
    "first": "14:10",
-   "last": "16:08",
+   "last": "17:08",
    "best": 2,
    "hours": [
     "14:10",
     "15:08",
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 2,
-    "nate_int": 2
+    "nate_pop": 5,
+    "nate_int": 5
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -3292,20 +3341,21 @@
     }
    ],
    "first": "14:10",
-   "last": "16:08",
+   "last": "17:08",
    "best": 4,
    "hours": [
     "14:10",
     "15:08",
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 7,
-    "nate_int": 6
+    "nate_pop": 15,
+    "nate_int": 11
    },
    "count": 1,
    "inrank": true
@@ -3357,19 +3407,20 @@
     }
    ],
    "first": "15:08",
-   "last": "16:08",
+   "last": "17:08",
    "best": 3,
    "hours": [
     "15:08",
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 4
+    "nate_pop": 6,
+    "nate_int": 6
    },
    "count": 1,
    "inrank": true
@@ -3391,17 +3442,20 @@
     }
    ],
    "first": "15:08",
-   "last": "15:08",
-   "best": 48,
+   "last": "17:08",
+   "best": 45,
    "hours": [
-    "15:08"
+    "15:08",
+    "17:08"
    ],
    "srcs": [
     "nate_int"
    ],
-   "now": {},
+   "now": {
+    "nate_int": 45
+   },
    "count": 1,
-   "inrank": false
+   "inrank": true
   },
   {
    "id": "c81",
@@ -3420,18 +3474,19 @@
     }
    ],
    "first": "16:08",
-   "last": "16:08",
+   "last": "17:08",
    "best": 1,
    "hours": [
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 1,
-    "nate_int": 1
+    "nate_pop": 2,
+    "nate_int": 2
    },
    "count": 1,
    "inrank": true
@@ -3453,18 +3508,19 @@
     }
    ],
    "first": "16:08",
-   "last": "16:08",
-   "best": 9,
+   "last": "17:08",
+   "best": 7,
    "hours": [
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 13
+    "nate_pop": 13,
+    "nate_int": 7
    },
    "count": 1,
    "inrank": true
@@ -3486,18 +3542,19 @@
     }
    ],
    "first": "16:08",
-   "last": "16:08",
+   "last": "17:08",
    "best": 7,
    "hours": [
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
-    "nate_int": 7
+    "nate_pop": 12,
+    "nate_int": 8
    },
    "count": 1,
    "inrank": true
@@ -3519,18 +3576,19 @@
     }
    ],
    "first": "16:08",
-   "last": "16:08",
+   "last": "17:08",
    "best": 14,
    "hours": [
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 18
+    "nate_pop": 16,
+    "nate_int": 27
    },
    "count": 1,
    "inrank": true
@@ -3552,18 +3610,85 @@
     }
    ],
    "first": "16:08",
-   "last": "16:08",
-   "best": 19,
+   "last": "17:08",
+   "best": 18,
    "hours": [
-    "16:08"
+    "16:08",
+    "17:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 19,
-    "nate_int": 25
+    "nate_pop": 18,
+    "nate_int": 30
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c86",
+   "title": "'재산 1조' 니키 힐튼 나락갔다…\"보모가 7만원 랍스타 샐러드 시켜\" ...",
+   "titles": [
+    "'재산 1조' 니키 힐튼 나락갔다…\"보모가 7만원 랍스타 샐러드 시켜\" ..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261213n08554"
+   ],
+   "articles": [
+    {
+     "title": "'재산 1조' 니키 힐튼 나락갔다…\"보모가 7만원 랍스타 샐러드 시켜\" ...",
+     "link": "https://news.nate.com/view/20261213n08554",
+     "media": "OSEN"
+    }
+   ],
+   "first": "17:08",
+   "last": "17:08",
+   "best": 10,
+   "hours": [
+    "17:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 10,
+    "nate_int": 14
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c87",
+   "title": "아이유, '3336만' 인스타 싹 밀더니…이번엔 라방서 무표정에 '입꾹닫' [...",
+   "titles": [
+    "아이유, '3336만' 인스타 싹 밀더니…이번엔 라방서 무표정에 '입꾹닫' [..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261213n05316"
+   ],
+   "articles": [
+    {
+     "title": "아이유, '3336만' 인스타 싹 밀더니…이번엔 라방서 무표정에 '입꾹닫' [...",
+     "link": "https://news.nate.com/view/20261213n05316",
+     "media": "엑스포츠뉴스"
+    }
+   ],
+   "first": "17:08",
+   "last": "17:08",
+   "best": 11,
+   "hours": [
+    "17:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 11,
+    "nate_int": 29
    },
    "count": 1,
    "inrank": true
@@ -3713,9 +3838,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "17:08",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-13T16:08:26.696158+09:00",
+ "updated": "2026-12-13T17:08:33.296102+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

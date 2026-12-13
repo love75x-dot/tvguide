@@ -1,13 +1,13 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-14 05:10 (한국 시간)
+갱신: 2026-12-14 06:10 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 229건) · 많이 다룬 방향: 방법, 추천
-- **난방** (계절 살림, 기사 64건) · 많이 다룬 방향: 주의, 추천, 방법, 절약
+- **난방** (계절 살림, 기사 64건) · 많이 다룬 방향: 주의, 추천, 방법
 - **가습기** (계절 살림, 기사 14건)
 - **관리비** (생활비·절약, 기사 5건)
-- **동파** (계절 살림, 기사 5건)
 - **보일러** (계절 살림, 기사 5건) · 많이 다룬 방향: 방법
 - **트리** (인테리어·가구, 기사 5건) · 많이 다룬 방향: 절약, 추천
+- **동파** (계절 살림, 기사 4건)
 - **결로** (청소·세탁, 기사 3건)
 - **곰팡이** (청소·세탁, 기사 3건)
 - **절약** (생활비·절약, 기사 3건) · 많이 다룬 방향: 절약
@@ -15,7 +15,7 @@
 - **생활비** (생활비·절약, 기사 2건)
 - **수납** (정리·수납, 기사 2건)
 - **원룸** (인테리어·가구, 기사 2건)
-- **전기요금** (생활비·절약, 기사 2건) · 많이 다룬 방향: 절약
+- **고물가** (생활비·절약, 기사 1건)
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **렌터카** (여가·생활편의) 클릭 ▲286% · 블로그 후기 853811
@@ -33,6 +33,8 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 강북구, 겨울철 복지사각지대 5700가구 집중 관리…한파 취약계층 보호 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10968046?ref=naver
+- [60초 복지정책] 등유·LPG 난방 비 연 최대 51.4만원 지원…도시가스는 ... (newspim.com) https://www.newspim.com/news/view/20261213000015
 - 김장 쓰레기, 특별대책 아닌 상설대책 필요[최종수의 기후이야기] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01105366645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 안산 군자농협·고향주부모임·사랑나눔봉사단, ‘사랑의 김장 김치’로... (nongmin.com) https://www.nongmin.com/article/20261211500670
 - 물가 붙잡은 '에너지 3종 세트'…올해 청구서 최소 6조 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01102086645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
@@ -51,5 +53,3 @@
 - 한컴그룹 청리움, 김장 나눔 행사 개최…지역사회에 김치 1500kg 기부 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=513617
 - [위키꿀팁] '철사 옷걸이'를 대어 보세요…찌릿한 정전기가 줄어듭니다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182894
 - 삼성중공업, 지역사회에 6,500포기 김장 나눔 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737443&ref=A
-- 에쓰오일, 울산 취약계층 난방 비 1억 기탁 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=588919
-- 박재용 울산 남울주소방서 청량 남성의용소방대장, 천사의 집에 배추 1... (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=588913

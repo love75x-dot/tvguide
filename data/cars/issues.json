@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-14T05:10:50.607565+09:00",
+ "updated": "2026-12-14T06:10:45.384198+09:00",
  "car": [
   {
    "name": "자율주행 택시",
    "count": 64,
    "items": [
+    {
+     "title": "운전석 비운 ' 자율주행 택시'…서울 상암서 운행",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261214055115iB2",
+     "t": "2026-12-14T05:52:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
     {
      "title": "서울 상암서 운전석 비운 자율주행 택시 달린다… 국내 최초",
      "link": "https://www.donga.com/news/Society/article/all/20261214/135192271/2",
@@ -28,19 +34,19 @@
      "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588904",
      "t": "2026-12-13T21:43:00+09:00",
      "by": "ulsanpress.net"
-    },
-    {
-     "title": "‘기사님 없는’ 첫 자율주행 택시, 15일부터 서울 상암 누빈다",
-     "link": "https://www.khan.co.kr/article/202612132035005",
-     "t": "2026-12-13T20:35:00+09:00",
-     "by": "khan.co.kr"
     }
    ]
   },
   {
    "name": "현대차",
-   "count": 73,
+   "count": 74,
    "items": [
+    {
+     "title": "현대차·기아, 자율주행 생태계 선점 나서",
+     "link": "https://www.segye.com/newsView/20261213508121?OutUrl=naver",
+     "t": "2026-12-14T06:03:00+09:00",
+     "by": "segye.com"
+    },
     {
      "title": "제조 넘어 호출·배차까지… 현대차 ‘무인 로보택시’ 서울 달린다",
      "link": "https://www.seoul.co.kr/news/economy/car/2026/12/14/20261214032001?wlog_tag3=naver",
@@ -64,19 +70,19 @@
      "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588904",
      "t": "2026-12-13T21:43:00+09:00",
      "by": "ulsanpress.net"
-    },
-    {
-     "title": "현대차·기아, '셔클'로 자율주행 택시 시장 공략…카카오모빌리티와 경...",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364282",
-     "t": "2026-12-13T20:12:00+09:00",
-     "by": "biztribune.co.kr"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 34,
+   "count": 33,
    "items": [
+    {
+     "title": "벤츠 전기차 3종 시승기…경쾌·정숙·안정, 3색 매력 내달리다",
+     "link": "https://www.segye.com/newsView/20261213507880?OutUrl=naver",
+     "t": "2026-12-14T06:02:00+09:00",
+     "by": "segye.com"
+    },
     {
      "title": "“50년 한우물 팠는데…” 전기차 시대가 두려운 2만 부품업체들",
      "link": "https://www.joongang.co.kr/article/25487203",
@@ -100,18 +106,12 @@
      "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230562",
      "t": "2026-12-13T19:46:00+09:00",
      "by": "energy-news.co.kr"
-    },
-    {
-     "title": "전기차 뜯어본 소재업계…경량화·안전 해법 찾는다",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124066",
-     "t": "2026-12-13T16:40:00+09:00",
-     "by": "4th.kr"
     }
    ]
   },
   {
    "name": "중국산 부품",
-   "count": 16,
+   "count": 15,
    "items": [
     {
      "title": "美, 한국차 중국산 부품 사용 지적... 업계, 추가 관세 ·원산지 규정 강...",
@@ -146,44 +146,8 @@
    ]
   },
   {
-   "name": "로봇",
-   "count": 18,
-   "items": [
-    {
-     "title": "美 AMC 로보틱스, CES 2027서 바퀴형 4족보행 로봇·AI 로봇팔 선보인다",
-     "link": "https://www.irobotnews.com/news/articleView.html?idxno=50084",
-     "t": "2026-12-14T00:18:00+09:00",
-     "by": "irobotnews.com"
-    },
-    {
-     "title": "자율 진단 로봇부터 드론 분석까지…중부발전, 'AX 추진위 성과 공유회'...",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=731740",
-     "t": "2026-12-13T23:58:00+09:00",
-     "by": "cstimes.com"
-    },
-    {
-     "title": "통신망이 AI 로봇 두뇌로…이통3사 ‘6G’ 핵심기술 성과 공개",
-     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261214.22016004231",
-     "t": "2026-12-13T18:49:00+09:00",
-     "by": "kookje.co.kr"
-    },
-    {
-     "title": "조현일 경산시장, 로봇·미래차 등 4대 산업에 AI 전환 추진",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094051",
-     "t": "2026-12-13T16:58:00+09:00",
-     "by": "kyongbuk.co.kr"
-    },
-    {
-     "title": "한양대, 차세대 통신 기반 지능형 로봇 기술 공개",
-     "link": "https://www.naeil.com/news/read/612174?ref=naver",
-     "t": "2026-12-13T15:10:00+09:00",
-     "by": "naeil.com"
-    }
-   ]
-  },
-  {
    "name": "관세",
-   "count": 18,
+   "count": 17,
    "items": [
     {
      "title": "\"韓, 中 부품 세탁해 판매\"...美 무역대표, '표적 관세 ' 정조준",
@@ -216,12 +180,48 @@
      "by": "getnews.co.kr"
     }
    ]
+  },
+  {
+   "name": "로봇",
+   "count": 16,
+   "items": [
+    {
+     "title": "[스타트UP] 폴라리스쓰리디, 식당서 검증한 로봇 기술…글로벌 생산라인...",
+     "link": "https://biz.chosun.com/industry/business-venture/2026/12/14/QBTWO2Z22BD5ZGR5PXVKO4XMX4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-14T06:01:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "美 AMC 로보틱스, CES 2027서 바퀴형 4족보행 로봇·AI 로봇팔 선보인다",
+     "link": "https://www.irobotnews.com/news/articleView.html?idxno=50084",
+     "t": "2026-12-14T00:18:00+09:00",
+     "by": "irobotnews.com"
+    },
+    {
+     "title": "자율 진단 로봇부터 드론 분석까지…중부발전, 'AX 추진위 성과 공유회'...",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=731740",
+     "t": "2026-12-13T23:58:00+09:00",
+     "by": "cstimes.com"
+    },
+    {
+     "title": "통신망이 AI 로봇 두뇌로…이통3사 ‘6G’ 핵심기술 성과 공개",
+     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261214.22016004231",
+     "t": "2026-12-13T18:49:00+09:00",
+     "by": "kookje.co.kr"
+    },
+    {
+     "title": "조현일 경산시장, 로봇·미래차 등 4대 산업에 AI 전환 추진",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094051",
+     "t": "2026-12-13T16:58:00+09:00",
+     "by": "kyongbuk.co.kr"
+    }
+   ]
   }
  ],
  "moto": [
   {
    "name": "오토바",
-   "count": 29,
+   "count": 28,
    "items": [
     {
      "title": "강릉서 마을버스· 오토바이 충돌",

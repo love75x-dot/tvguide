@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-14 05:10 (한국 시간)
+갱신: 2026-12-14 06:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 지예은 남동생, 결혼식 비하인드 사진 풀었다…가족사진에 변우석·이... (기사 15건) https://news.nate.com/view/20261213n15568
 - '300억 CEO 아내♥' 에스코트하는 윤계상 실존…손 꼭 잡고 하정우 ... (기사 9건) https://news.nate.com/view/20261213n14565
@@ -10,7 +10,7 @@
 - 빽가, 김숙·송은이에 에르메스 쐈다…"누나들한테는 안 아까워"[빽가언니] (기사 1건) https://news.nate.com/view/20261213n15659
 - "베드신 찍어보면 바람둥이 구별 가" 선우용여, 故 신성일 '19금 촬영' 폭... (기사 1건) https://news.nate.com/view/20261213n15314
 - 김승현, 딸 결혼 앞두고 전처 언급…"상견례, 친母 불러야 하나 고민" (광... (기사 1건) https://news.nate.com/view/20261213n14660
-- 64세 김장훈, 미모의 '돌싱' 피부샵 원장과 소개팅 도전…"집 없지만 돈 잘... (기사 1건) https://news.nate.com/view/20261213n15651
+- 64세 김장훈, 미모의 '돌싱' 피부샵 원장과 소개팅 도전…"집 없지만 돈 잘... (기사 2건) https://news.nate.com/view/20261213n15651
 - '방송중단' 조세호, 유튜브 넘어 취재진 앞에 섰다…논란 후 첫 공식석상 (기사 1건) https://news.nate.com/view/20261213n15325
 - "차라리 걸그룹 하지" 발연기 논란 '설현', 왜 하필 여기에 '망연자실'…예... (기사 1건) https://news.nate.com/view/20261213n08426
 - '필러 다 녹인' 제시, 6개월만 다른 사람 됐네…"가슴 성형 고백은 실수" [... (기사 1건) https://news.nate.com/view/20261213n02515
@@ -23,6 +23,10 @@
 - 임신 박은영, 의사 남편 서운하겠네 '퀸카'로 상 받고 "결혼보다 더 기뻐"(... (기사 2건) https://news.nate.com/view/20261213n15010
 
 ## 최근 연예 기사
+- '10년 연애' 하정우·차정원 오늘 결혼...사회는 김남길·주지훈 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFB4TXAtZEZjdFk4dmpOdWF6OXFYSVpsMDJfVWtKd1IwYzVPTVZVMExiVUZJczc0RXVWUXBBUV84M0tLX19YRHVPR2w3TVJ3TlNnaF9fUHNzbXFzcVc1aTJMQzRwSUdQSEtZUzU3ZWRqcWlobDTSAXhBVV95cUxQMnk0QTJDeFVDZS1COTVxUnctbGdpVHNJQU8tWWlIMWJiU2FURXhSZ1RGazh5dElZT1p3d1hOQURkR3hFYWFENG50TTQxWGpNX1VfV2dYWEQxaGVfZG0taU9BRzV2aHB0RVZBQmpwWkpNeHNoMGprY3E?oc=5
+- 선우용여 "22살에 임신, 23살 결혼"…`국내 1호 혼전임신 연예인` 직진 자폭 [미우새] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wOVFvZk5INFZGaVhvYURrQ2hVckszU0FmbUdBOUd3cVdncFZLUzAzRmRfSDV4dWRjVDRkX1NiVF9pcThzMVlfLUhwa0pYdU1RWjdsb0NOM2IydnkwVHpPMk85X1BKZw?oc=5
+- tvN 야심작…20년만 TV 드라마 복귀하는 톱배우 등판 '한국 드라마' (위키트리) https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWFqV2xZYm1oMkFJMVVuLWk3VFdDRG02UVZDQ0RlakM0UjlDbHRBM1lKWEx3bHhpaWtHdjNzSmpiV3Fta1pCLTA3N3lDODVTd25CaHRhSE0xcmF3SjRRVVFuZEoyblhDTjduRkw0QkVWWW9sV1k5MzNfZlJyQnloXzhqdFY2QjRKbXZLbmhqRVJHSzNueEswMDZ1cVd4cGNoNUx0dTln?oc=5
+- "내가 데려다 줄게요"…64세 김장훈, 42년 만의 소개팅서 연하 돌싱녀 홀린 반전 매력 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE95MWJJWlJQUk5lTEJVVWgzVDd5UjFRR0hkbHctbktiQ3pYTlotaTRpWlVXOTUyQTNob1l4aDMyaEU0dXVyR01Ja2lpZDNzSmtmWFl2dFdWSEpfTGRJSEkyTkFhdnktUQ?oc=5
 - 주지훈·박진영 아역이더니…‘대리수능’ 박윤호, 대체불가 신예 입증 [RE스타] (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE84aUpFTy1ZTS1xSFZPd0NPZ3lVbEVlbTdLTEdJbDJsVkhERzhMYjlBOGQzM2FEVnRlRTdFM1h4eXZGeWFqT2dCUHdqdmM5ZEl5RHU4UE1tVjgzOWM?oc=5
 - '천천히 강렬하게' 빛나는 아역들… 흡연·욕설 연기는 불가피했을까 (한국일보) https://news.google.com/rss/articles/CBMibkFVX3lxTFBncWpudEVFeDBYX29kYjdvbDJUY3lKbFhKaHpHMGtSdnBxN3FBc3RQamlld2dWNmNMaVdGcmQ5RUtGRVA1X29XMVhVd1ludUdVRTB6UUp6dDZOaVo5RjdjanZaMnpfNldudmpxMzRR0gFzQVVfeXFMT2oxX2RkMl9lbkZ6Q0JwTTJTVXUtWUY2eGFjUXpIcldrbE1XSnZyQU5vYTA2ZXpEWjFUcUpObEQ5VHdPSThOTGxITTJMRkdSVldWeHA2MHdQVXBBVE9vYThqZnZCMU4wQm00OVUycUR3c1h2MA?oc=5
 - [요즘 넷플 뭐봄] 천천히 강렬하게 타오르는 노희경, 그리고 압도적인 송혜교 (괜찮은 뉴스) https://news.google.com/rss/articles/CBMiZkFVX3lxTFAta0NRTHVhVWk3Z1dMeDJZWXo1NW5kY0V4a0dRd1NIMWRTSVVzb2tJaFduQXM5S0Y2M0ZCcmMzZnRxYk5pbmVXS0lvOFlBbnplTnNFcjh6YlhkQXVEOTJ5Y2NJRXViUQ?oc=5
@@ -31,10 +35,11 @@
 - 태연 '열애설' 상처 고백..."집순이 되고 친구도 없어져" (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBsZ1l0aU1sSzJ2RW9vaWtFN1hNdk5yTFJ6aVh6R3J0SkpSVFBFYXZWbGdieUZQNWhJQW5IbE95UjZnVkdCSFRIaW9ENktEX3FRazM4bGdRdVh1ZllyMko5SU9fekloQjFfOGFlcThyUG1DZ3fSAXhBVV95cUxOajFPNlBIUUR6NFpkaWZaWVRicGNrMlkwVFM1Tk8xYUdDYkFDNm5abnYtMU5JN3RCUUd5TjlodXVYLUZrZEtzcTRyaFF6ZUVIT0dIdHFlaU9pcDJFYk9FakJCbHJ3UWlNNUt1dDRtZ2ZLbjR3X1FkR2o?oc=5
 - 김숙·양밍웨이, 예능서 핑크빛 대화…실제 열애는 미확인 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE5kT1l1NURSWm0wVlI1LWM0bWZhU2IzQWw2RTRsZngxbnd6T1ZoN3R0MkJfTjhadTlXa2FBVDU2aUdSbldfeGhjRExiNA?oc=5
 - 하정우·차정원, 13일 비공개 결혼 "과분한 사랑, 평생 돌려드리겠다" (www.frame-less.co.kr) https://news.google.com/rss/articles/CBMibkFVX3lxTE9DdE5taDdESExXZE0zSGhBMVRaNFNtZy1hYWhjT0NDajhCZ2JiSUZ4c0UyRlhqVnBsX213MmZCN2dJXzFQTTBPV3NxU0RkcXVEWXgyN3ozU0lmMVE0MlowQ2NyX1RDSDVQS1AzRzJB?oc=5
-- "안세영, TV 예능 출연하더니 완패…컨디션 나빴고 준비도 부족했다" 中 매체 '깜짝 쓴소리' (www.xportsnews.com) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qM1AwTWJzREpwd1BURWdlcEZnVGd6MDBlWDZQUjZqbnRkT0ZRLU1wY3JZVTZxTXZONGhycGw3V0JoZE5rWUpiRTNJZU1KOG1yanlZMXRB?oc=5
+- "안세영, TV 예능 출연하더니 완패…컨디션 나빴고 준비도 부족했다" 中 매체 '깜짝 쓴소리' (www.xportsnews.com) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFYUJpWWRHcVZGRUxoZHlSTkZCeVAyZzRlNnIyR3ItUHZCc21pVzNHU2VoOEJIcTBYSTdqUU5yR2pOVXoxem9HX2FwdFRsT1lxUDc4Mg?oc=5
 - [S노트] 임영웅·유재석·고현정·김태리→ 민호, 10년 열애 결실 축하한 하정우·차정원 결혼식 초호화 하객 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ueHlaX3l5aGwxZnN6MXp4TVVIZWExb3o0djBnU2l6ckFlUExCNnlUT3U5bE1RWDRaQUdqbHNFc1U1NmdteUhFNWtNckQ3Mi1GWnc3RmlKVWdqc1MtcExZQlFyNXNNQQ?oc=5
 - 하연수, 연예계 은퇴설‥전 소속사 측 "日 유학 외 아는 바 없다" (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wRHc1SDMwOUJackFpVUZDOVY0NGRVblR0aTBkVjlDckJ0czBtcTI2VEppUkFQdXNKaGstME5nQWhPT1pveXlDZzZIeWFSaE5RVXEtcA?oc=5
 - [연예] QWER 인별 쵸단, 히나 (인벤) https://news.google.com/rss/articles/CBMiX0FVX3lxTE90eWlUSmhseURoYlhNTlp4bUVjYnc2MkdUaUs4akl1ZUxwT0R3VEY0VlI1WFhnUWM5SVlsd1lHSXVwRjl4eXJidG1kZ0Q2WFJpZldfcFZodm9rTjBvY2Vz?oc=5
+- [연예] QWER 마젠타 인별 (인벤) https://news.google.com/rss/articles/CBMiX0FVX3lxTE44NkhkOWlQYmdpUm9mUmJ3aFFJRThCRm8xeFJ1dzdZdWd1eWpMMUFtcU9hcm43MFBnVEtNcjZZUDljMFdtNUZ1cC1EUHJkVUQ2elNzNldzdENrcVRybm8w?oc=5
 - ‘1420만 먹방 유튜버’ 햄지, 오늘(12일) 결혼…임신 발표 3개월 만 (매일경제) https://news.google.com/rss/articles/CBMiWEFVX3lxTE40Vm15U2V0MTJIdWJRQ3JZb3pMdHBYMVFtdGlEbE5rLWc0SGhHNHo3dlJRVDhjM25ZVWpNMmZ3eEtuYWYtTGpxc0NyYUZjV3FCWFlQbWV1cU8?oc=5
 - [연예] 김채연 (트리플에스) (인벤) https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yeHV0UEYzTzFqQXd2VFRRazRaSExvbVRsSjh5MlJEWk8xODJnWFl5VlF4M1c3a3NTazNzVWp6OURYeldiMDJlQktSMnc0UDUwSmI0NUo2WDRmbkx1N3NF?oc=5
 - "충격적 이유 있다" 결혼할 연인 폭행한 미녀 파이터, '또' 폭탄 발언 "네 인생 때문에 내가 참는다, 하지만..." (스타뉴스) https://news.google.com/rss/articles/CBMidkFVX3lxTE9pQWxKZmxXMEFkM0I4THhXTkNBYmpkV0hSV0w4ZVN5ZVpCbTM3VFhjT1JNWnVQYUY0YWhMOExnZmN2TmRDWGVLQy1KQkdUV2x4dzVMNUliS2xKTnkxV1BtbnNFeFRNamVsOFluRzByQndYZDg0VVE?oc=5
@@ -46,10 +51,5 @@
 - 中 헝뎬, 외국인 관광객 사로잡은 숏폼 드라마 촬영 체험 (뉴스아이이에스) https://news.google.com/rss/articles/CBMib0FVX3lxTE9faDlIa29ZcWoySHZEckdrVTRlelpXaG5hUUNhMlIxVjB2WTlCbTF3TVNuV08ySEhOMEZaaHEtS0dRZkQ2LXRXcjliQVNwYzVXdV9vWHhRS19sVmZmRVctekx3NnIzVjlKVWJfTDIxNNIBckFVX3lxTE1ObXctWWp1M1dwanRiZS1ZZi1XNXYwc0NkWk0tOEsxcVZFdFNSSHVQT2dFdjl0QVVuV1Z5V3lNMlFnUjR5dENLdUFWektCcHlvem5DQ0N6Q0M4VDcydktlNGZTdWtQLUVMWnh1cUlZUE1wdw?oc=5
 - '신의 구슬' 안보현, 몽골군 결전 결심…정진영 호송대 구출 요청 외면 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNRjUwVmVVZEdoRGpOSU16N04tM3lJelZweVJxdE5JSWJFYnJnTXNieUFzeDVkcWpjUkxYbm9zN2c5OU1YQWJlWGgxRXhFdmxsY1Y3bzhPYW8zNXFfQXlnSktRekJqZw?oc=5
 - 日드래프트 탈락→자동차 세일즈맨→KBO필승조…10년 대반전 역전 드라마로 선 사직 마운드 "2027년 팀 승리에 보탬 될 것" (스포츠조선) https://news.google.com/rss/articles/CBMifkFVX3lxTE1kRnpqdVQ0Y0wwVHJzX21HaExUWnpFbE55aUhVNDdUNlhMakZyTWlxRlR3RUEtZmlJbkgxeUlMaHkzeDNJSUo1OV9OUDNFbkp1eXoxbWhqS0o5WFZJYmpZa1VwUjZXc1FiN1pWeGlsbWgwcmFVQmM5dkg1SWZRQQ?oc=5
-- 김숙, '변요한 닮은꼴' 대만 배우에 직진 플러팅…"싱글이잖아" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsVzJKVzVpQ2ZWWkNhSFhhSFR3cWpXa254R2phSzlUOVZPX05obXZJazUweFdQdE1lalcxRUtDN1lwTTE1NnF3blJaQ3E1RkoxeXFVaEFnRkVoUzRqbGxfQtIBeEFVX3lxTE9lbUFMTVREc29vWVdET0xHVHlMdmQ3SncxM0dwWTZGajlxWUhRVTdwWGJmNVQtTmh3SWFmSWxGNklaazN1RXRiamtGQXUzMkhmWXNFYWE4R3FoaExla0NUYnhMcjRWRUotR2diNGhBWmF1YkZQQV90Mw?oc=5
+- 김숙, '변요한 닮은꼴' 대만 배우에 직진 플러팅…"싱글이잖아" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsVzJKVzVpQ2ZWWkNhSFhhSFR3cWpXa254R2phSzlUOVZPX05obXZJazUweFdQdE1lalcxRUtDN1lwTTE1NnF3blJaQ3E1RkoxeXFVaEFnRkVoUzRqbGxfQg?oc=5
 - 고아라, 아티스트 떠나 킹콩으로 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xeHVlOEE3T1liVUY1b2JpSmR5VmEzOWZVUGhRZ3FySzljRUNnMFJ4NVR3TV9TX2pSZFAycF9ob2VyVlI5cVlOVVJhUEZfazBzd213Mg?oc=5
-- '신의 구슬' 수현, 정진영 앞 안보현 향한 진심 고백…“백결을 연모하오” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrTkFaY2gyVU5XVHE4ZnNYMHdLQ0xkSzVYZS1kalhrY2NMazc2Ml9yMnVaX2tFM2R0QWZobWZjVHgxaUxBdUVHdTBuYThSMm81ZHBwOWNmWFlMaFNkX1BSbFpfc1RPUQ?oc=5
-- 김연경, 2세트 연속 실점에 호통…"마음대로 할거면 왜 들어가" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2S09GRURBS3lCbzRHYUloU2dMWWRUTnpOSTEyR3hBRnZOZjJSVjgzZjJkZnQxbEJleTlmektVZ3lrMjNhLWdxQW14Q2tZaXRyUzY3ejRtWENYVzZCNkFXaUVtbTJvUQ?oc=5
-- 김우빈, 당당한 열애 인정 후 ‘발망 사건’ 회자…전말은? (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aNkFjeFFDUUJiOEZtTXlzNXM4cXo2V1NTSU1EajZTWlZRVHYzRGxfaEdrdHRNRHYxMV9BOFk5X1FncWpxc1QtcTZJRUUtbWpHQUVmWg?oc=5
-- [연예] 뉴스룸에 출연한 마블 수장 케빈 파이기 (인벤) https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BcFF5U1dwdmM1OXRCMWhJZnJuNDkwcWFieGNhVElaS0JUN0NLYTZ3amJYLXMzX1A2d0NmOVo5ZXlPZ0hIWDRFbHkzQWRNMDk2VHMzRU83Z1c0ZzlE?oc=5
-- 드라마 굿파트너 시청률 추이 (네이트) https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fT3ZyQ00tdmVQZDEyejBBRmNrX2had0RwU1FBUXlxdVBxSlRlMWIyXzZZWjVUY21XYTBubm9sVnItU0pDbnpBRkx2RlY?oc=5

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:10:50.607565+09:00",
+ "updated": "2026-12-14T06:10:45.384198+09:00",
  "topics": [
   {
    "name": "김장",
@@ -49,10 +49,15 @@
    "angles": [
     "주의",
     "추천",
-    "방법",
-    "절약"
+    "방법"
    ],
    "items": [
+    {
+     "title": "[60초 복지정책] 등유·LPG 난방 비 연 최대 51.4만원 지원…도시가스는 ...",
+     "link": "https://www.newspim.com/news/view/20261213000015",
+     "t": "2026-12-14T06:00:00+09:00",
+     "by": "newspim.com"
+    },
     {
      "title": "S-OIL 울산공장, 취약계층 난방 비 1억 쾌척",
      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075053",
@@ -76,12 +81,6 @@
      "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55864",
      "t": "2026-12-13T19:02:00+09:00",
      "by": "koreareport.co.kr"
-    },
-    {
-     "title": "전북 난방 기기 화재 피해액 4억6천만원...지난해 연간 피해액 77% 초과",
-     "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452196",
-     "t": "2026-12-13T17:54:00+09:00",
-     "by": "jeonmin.co.kr"
     }
    ]
   },
@@ -158,44 +157,6 @@
      "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170247",
      "t": "2026-12-11T08:14:00+09:00",
      "by": "hapt.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "동파",
-   "kind": "계절 살림",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "구미도시공사, 겨울철 동파·화재 막기 위해 공동구 집중 점검",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094089",
-     "t": "2026-12-13T17:34:00+09:00",
-     "by": "kyongbuk.co.kr"
-    },
-    {
-     "title": "수도계량기 동파 에 아랫집 누수까지…집주인·세입자 중 누가 수리비 내...",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635851",
-     "t": "2026-12-13T15:46:00+09:00",
-     "by": "cbci.co.kr"
-    },
-    {
-     "title": "“제설· 동파 대응 강화” 서울시·서울시설공단의 한파·폭설 대책은?",
-     "link": "https://biz.heraldcorp.com/article/10967596?ref=naver",
-     "t": "2026-12-13T07:05:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "안전한 겨울 위한 '한파 종합대책'… 동파 막고 취약계층 살핀다",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888632&plink=ORI&cooper=NAVER",
-     "t": "2026-12-11T12:34:00+09:00",
-     "by": "sbs.co.kr"
-    },
-    {
-     "title": "서울시·시설공단 겨울철 종합대책 가동…제설· 동파 대응 강화",
-     "link": "https://www.news1.kr/local/seoul/6383213",
-     "t": "2026-12-11T06:00:00+09:00",
-     "by": "news1.kr"
     }
    ]
   },
@@ -277,6 +238,38 @@
      "link": "https://www.news1.kr/industry/general-industry/6384284",
      "t": "2026-12-12T06:30:00+09:00",
      "by": "news1.kr"
+    }
+   ]
+  },
+  {
+   "name": "동파",
+   "kind": "계절 살림",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "구미도시공사, 겨울철 동파·화재 막기 위해 공동구 집중 점검",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094089",
+     "t": "2026-12-13T17:34:00+09:00",
+     "by": "kyongbuk.co.kr"
+    },
+    {
+     "title": "수도계량기 동파 에 아랫집 누수까지…집주인·세입자 중 누가 수리비 내...",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635851",
+     "t": "2026-12-13T15:46:00+09:00",
+     "by": "cbci.co.kr"
+    },
+    {
+     "title": "“제설· 동파 대응 강화” 서울시·서울시설공단의 한파·폭설 대책은?",
+     "link": "https://biz.heraldcorp.com/article/10967596?ref=naver",
+     "t": "2026-12-13T07:05:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "안전한 겨울 위한 '한파 종합대책'… 동파 막고 취약계층 살핀다",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888632&plink=ORI&cooper=NAVER",
+     "t": "2026-12-11T12:34:00+09:00",
+     "by": "sbs.co.kr"
     }
    ]
   },
@@ -443,28 +436,6 @@
      "link": "https://www.newsis.com/view/NISX20261210_0003904509",
      "t": "2026-12-11T06:17:00+09:00",
      "by": "newsis.com"
-    }
-   ]
-  },
-  {
-   "name": "전기요금",
-   "kind": "생활비·절약",
-   "count": 2,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "‘연내 도입’ 공언했던 ‘산업용 전기요금 지역별 차등제’, 결국 해 ...",
-     "link": "https://biz.chosun.com/industry/company/2026/12/11/Y7RPOOGQSFH2BGGLPIFBSDBSTI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-11T06:02:00+09:00",
-     "by": "biz.chosun.com"
-    },
-    {
-     "title": "美 연말 가계 최대 부담은 난방 ·전기요금…선물·여행 비용보다 앞서",
-     "link": "https://www.news1.kr/world/international-economy/6383326",
-     "t": "2026-12-11T05:54:00+09:00",
-     "by": "news1.kr"
     }
    ]
   },

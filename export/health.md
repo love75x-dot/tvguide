@@ -1,23 +1,34 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-14 05:10 (한국 시간)
+갱신: 2026-12-14 06:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 65건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈당** (질환·증상, 기사 20건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
-- **단백질** (영양제, 기사 16건) · 많이 다룬 방향: 에 좋은, 먹는 법
-- **치매** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
+- **단백질** (영양제, 기사 15건) · 많이 다룬 방향: 에 좋은, 먹는 법
+- **치매** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **다이어트** (운동·생활, 기사 10건) · 많이 다룬 방향: 효능, 에 좋은
-- **혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
-- **감기** (질환·증상, 기사 8건)
+- **감기** (질환·증상, 기사 9건)
+- **혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **커피** (식품·제철, 기사 6건) · 많이 다룬 방향: 효능, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능, 부작용
 - **걷기** (운동·생활, 기사 5건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 - **당뇨** (질환·증상, 기사 5건)
+- **탈모** (질환·증상, 기사 5건) · 많이 다룬 방향: 효능
 - **고혈압** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은
 - **염증** (질환·증상, 기사 4건)
-- **탈모** (질환·증상, 기사 4건)
-- **갱년기** (질환·증상, 기사 3건)
+- **우유** (식품·제철, 기사 4건) · 많이 다룬 방향: 먹는 법, 효능
 
 ## 최근 24시간 건강 소식
+- 신지, 멍투성이 손목 무슨 일? “‘이 질환 ’ 안 좋아져 너무 아파” (kormedi.com) https://kormedi.com/?p=2923213
+- "춥게 입고 다니면 감기 걸린다"는 속설, 진짜일까? (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=581699&class=27&grp=
+- 폐고혈압 치료공백 12년…'아뎀파스' 급여, 투약 문 열렸다 (dailypharm.com) https://www.dailypharm.com/user/news/345659?REFERER=NP
+- "아뎀파스, CTEPH 환자 70%가 필요로 하는 유일한 약물 치료 옵션" (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=259902
+- [삶] "그 폐암말기 여성, 사망전 산재승인 들었다면 얼마나 좋았을까" (yna.co.kr) https://www.yna.co.kr/view/AKR20261213048600546?input=1195m
+- [인터뷰] "우유 넘어 영양을 설계한다"…서울우유 새 성장동력 '한끼식... (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1434268
+- "남성형 탈모 치료, 발모 효과 만큼 가임력·전립선 건강 고려해야" (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416366
+- [동물의약품] 국내 주요 예방약의 성분별 특성과 약학적 관리 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551187
+- 아뎀파스 CTEPH 급여 적용…수술·시술 넘어 약물치료 접근성 확대 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551301
+- 먹는 약으로 넓어진 GLP-1 시장…2027년 화두는 '맞춤 처방'과 '치료 지속... (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551276
+- [기고] 비염 영양제를 묻는 보호자에게 코세척부터 권하자 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551285
 - 단백질, 언제 얼마나 먹어야 할까 [근거에 기반한 시대건강 120] ? (sidae.com) https://www.sidae.com/article/2026121311374131512
 - [김소형의 본초 테라피] 건강 열쇠를 품은 초록빛 보석 ‘피스타치오’ (metroseoul.co.kr) http://www.metroseoul.co.kr/article/20261127500049
 - [단독]“건강 관리 잘하는 국민에 인센티브” (donga.com) https://www.donga.com/news/Health/article/all/20261213/135192388/2
@@ -37,14 +48,3 @@
 - 급증하는 독감, 예방이 최선이다 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=588894
 - 폐암 5년 생존 후에도 CT 검사…사망률 34% 낮아 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=288605
 - 영양제·진통제도 간손상 원인…약인성 간염 주의 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=288601
-- 전종근 양산부산대병원 교수, 희귀 질환 진단 공로 대통령 표창 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600858
-- 숙명여대, 베트남 대학과 의생명 연구 협력 확대 (naeil.com) https://www.naeil.com/news/read/612216?ref=naver
-- 하루 4분30초 격하게 움직이면 ‘치매 위험’ 50% ‘뚝’ [ 건강 +] (segye.com) https://www.segye.com/newsView/20261213507810?OutUrl=naver
-- [닥터]" 감기 인 줄 알았는데 폐렴까지"…영유아 위협하는 RSV (tjb.co.kr) https://www.tjb.co.kr/news05/bodo/view/id/107210
-- 일주일에 한 번 했을 뿐인데…치매 위험 무려 67% 낮았던 ‘이 습관’, ... (sedaily.com) https://www.sedaily.com/article/20126158?ref=naver
-- [의료칼럼] 좋은 목적이 모든 수단을 정당화할 수는 없다 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=568170
-- KBL 역사를 쓴 라건아의 식단 철학 “맛있는 음식 은 대부분 건강에 좋지... () https://m.sports.naver.com/basketball/article/065/0000306144
-- 하루 콜라 5캔 마시고 96세까지 산 버핏… 건강 한 식생활이란 뭘까 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60655
-- 고려대 안산병원, 비만 치료제 리라글루티드의 오십견 개선 가능성 확인 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216316
-- 독감 의심환자 7주 연속 증가…입원환자 6년여 만에 최다 (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2456299
-- 송년회·신년회 과식·소화불량 이겨낼 다이어트 해법은? (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780560

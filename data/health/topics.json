@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:10:50.607565+09:00",
+ "updated": "2026-12-14T06:10:45.384198+09:00",
  "topics": [
   {
    "name": "독감",
@@ -88,7 +88,7 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 16,
+   "count": 15,
    "angles": [
     "에 좋은",
     "먹는 법"
@@ -129,7 +129,7 @@
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 16,
+   "count": 15,
    "angles": [
     "부작용",
     "먹는 법",
@@ -211,9 +211,47 @@
    ]
   },
   {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [],
+   "items": [
+    {
+     "title": "\"춥게 입고 다니면 감기 걸린다\"는 속설, 진짜일까?",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=581699&class=27&grp=",
+     "t": "2026-12-14T06:03:00+09:00",
+     "by": "joseilbo.com"
+    },
+    {
+     "title": "[닥터]\" 감기 인 줄 알았는데 폐렴까지\"…영유아 위협하는 RSV",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107210",
+     "t": "2026-12-13T20:42:00+09:00",
+     "by": "tjb.co.kr"
+    },
+    {
+     "title": "“감기 걱정 뚝 떨어진다” 영양사가 ‘아침에 한 잔 마시라’는 스무디",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101950.html",
+     "t": "2026-12-13T07:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "강원 산지 최대 30㎝ 눈·아침 최저 -3도…겨울철 감기 만큼 조심해야 할...",
+     "link": "https://www.dailian.co.kr/news/view/1726621/?sc=Naver",
+     "t": "2026-12-13T00:00:00+09:00",
+     "by": "dailian.co.kr"
+    },
+    {
+     "title": "“감기 끝났는데 밤마다 기침 이어진다면?”…소아 천식 신호 [건강칼럼...",
+     "link": "https://www.kyeonggi.com/article/20261207580157",
+     "t": "2026-12-12T13:02:00+09:00",
+     "by": "kyeonggi.com"
+    }
+   ]
+  },
+  {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 10,
+   "count": 9,
    "angles": [
     "에 좋은",
     "먹는 법"
@@ -248,44 +286,6 @@
      "link": "https://www.segye.com/newsView/20261208520021?OutUrl=naver",
      "t": "2026-12-12T19:02:00+09:00",
      "by": "segye.com"
-    }
-   ]
-  },
-  {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [],
-   "items": [
-    {
-     "title": "[닥터]\" 감기 인 줄 알았는데 폐렴까지\"…영유아 위협하는 RSV",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107210",
-     "t": "2026-12-13T20:42:00+09:00",
-     "by": "tjb.co.kr"
-    },
-    {
-     "title": "“감기 걱정 뚝 떨어진다” 영양사가 ‘아침에 한 잔 마시라’는 스무디",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101950.html",
-     "t": "2026-12-13T07:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "강원 산지 최대 30㎝ 눈·아침 최저 -3도…겨울철 감기 만큼 조심해야 할...",
-     "link": "https://www.dailian.co.kr/news/view/1726621/?sc=Naver",
-     "t": "2026-12-13T00:00:00+09:00",
-     "by": "dailian.co.kr"
-    },
-    {
-     "title": "“감기 끝났는데 밤마다 기침 이어진다면?”…소아 천식 신호 [건강칼럼...",
-     "link": "https://www.kyeonggi.com/article/20261207580157",
-     "t": "2026-12-12T13:02:00+09:00",
-     "by": "kyeonggi.com"
-    },
-    {
-     "title": "열흘째 콧물 훌쩍 김대리, 감기 약 안 먹냐 구박했는데…이럴수가! [김효...",
-     "link": "https://www.dailian.co.kr/news/view/1725612/?sc=Naver",
-     "t": "2026-12-12T04:00:00+09:00",
-     "by": "dailian.co.kr"
     }
    ]
   },
@@ -454,6 +454,46 @@
    ]
   },
   {
+   "name": "탈모",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "\"남성형 탈모 치료, 발모 효과 만큼 가임력·전립선 건강 고려해야\"",
+     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416366",
+     "t": "2026-12-14T06:00:00+09:00",
+     "by": "monews.co.kr"
+    },
+    {
+     "title": "6개월간 빠지던 원형 탈모, ‘이 음식’ 끊었더니 1년 만에 풍성해져",
+     "link": "https://kormedi.com/?p=2922922",
+     "t": "2026-12-12T20:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "샤페론 자회사 니즈테크, 탈모 증상 완화 샴푸 '보엘브 가르디앙' 출시",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124300",
+     "t": "2026-12-11T16:22:00+09:00",
+     "by": "bbsi.co.kr"
+    },
+    {
+     "title": "마운자로로 살 뺐더니 머리카락이 빠진다?…급격한 체중 감량 뒤 탈모 ...",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142090",
+     "t": "2026-12-11T14:26:00+09:00",
+     "by": "e-science.co.kr"
+    },
+    {
+     "title": "니즈테크, 신약 연구 기반 탈모 증상 완화 샴푸 개발",
+     "link": "http://www.ktnews.com/news/articleView.html?idxno=150865",
+     "t": "2026-12-11T10:54:00+09:00",
+     "by": "ktnews.com"
+    }
+   ]
+  },
+  {
    "name": "고혈압",
    "kind": "질환·증상",
    "count": 4,
@@ -520,60 +560,37 @@
    ]
   },
   {
-   "name": "탈모",
-   "kind": "질환·증상",
+   "name": "우유",
+   "kind": "식품·제철",
    "count": 4,
-   "angles": [],
+   "angles": [
+    "먹는 법",
+    "효능"
+   ],
    "items": [
     {
-     "title": "6개월간 빠지던 원형 탈모, ‘이 음식’ 끊었더니 1년 만에 풍성해져",
-     "link": "https://kormedi.com/?p=2922922",
-     "t": "2026-12-12T20:02:00+09:00",
-     "by": "kormedi.com"
+     "title": "[인터뷰] \"우유 넘어 영양을 설계한다\"…서울우유 새 성장동력 '한끼식...",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434268",
+     "t": "2026-12-14T06:00:00+09:00",
+     "by": "daily.hankooki.com"
     },
     {
-     "title": "샤페론 자회사 니즈테크, 탈모 증상 완화 샴푸 '보엘브 가르디앙' 출시",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124300",
-     "t": "2026-12-11T16:22:00+09:00",
-     "by": "bbsi.co.kr"
+     "title": "일반 우유와 탈지우유, 지방 함량만으로 건강상 이점 판단하기 어려워",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631198",
+     "t": "2026-12-12T15:20:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "마운자로로 살 뺐더니 머리카락이 빠진다?…급격한 체중 감량 뒤 탈모 ...",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142090",
-     "t": "2026-12-11T14:26:00+09:00",
-     "by": "e-science.co.kr"
+     "title": "65세 이상 우유 섭취 늘리면…직접의료비 연 4266억원 절감 추정",
+     "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409634",
+     "t": "2026-12-11T10:32:00+09:00",
+     "by": "agrinet.co.kr"
     },
     {
-     "title": "니즈테크, 신약 연구 기반 탈모 증상 완화 샴푸 개발",
-     "link": "http://www.ktnews.com/news/articleView.html?idxno=150865",
-     "t": "2026-12-11T10:54:00+09:00",
-     "by": "ktnews.com"
-    }
-   ]
-  },
-  {
-   "name": "갱년기",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "[100세건강] 중년 여성 괴롭히는 갱년기…증상 따라 치료 제각각",
-     "link": "https://www.news1.kr/bio/welfare-medical/6383075",
-     "t": "2026-12-13T10:00:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "남성 갱년기, 노화라고 넘기지 마라 [안철우 교수의 호르몬 백과사전]",
-     "link": "https://www.fnnews.com/news/202612111021251891",
-     "t": "2026-12-12T07:00:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "남성 갱년기, 운동으로 늦출 수 있을까 [근거에 기반한 시대건강 120] ⑮",
-     "link": "https://www.sidae.com/article/2026121014403262414",
-     "t": "2026-12-11T05:30:00+09:00",
-     "by": "sidae.com"
+     "title": "\"노년층 우유 섭취 확대 땐 연간 2조원 편익 추정\"",
+     "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409634",
+     "t": "2026-12-11T10:32:00+09:00",
+     "by": "agrinet.co.kr"
     }
    ]
   },
@@ -687,35 +704,6 @@
    ]
   },
   {
-   "name": "우유",
-   "kind": "식품·제철",
-   "count": 3,
-   "angles": [
-    "먹는 법",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "일반 우유와 탈지우유, 지방 함량만으로 건강상 이점 판단하기 어려워",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631198",
-     "t": "2026-12-12T15:20:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "65세 이상 우유 섭취 늘리면…직접의료비 연 4266억원 절감 추정",
-     "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409634",
-     "t": "2026-12-11T10:32:00+09:00",
-     "by": "agrinet.co.kr"
-    },
-    {
-     "title": "\"노년층 우유 섭취 확대 땐 연간 2조원 편익 추정\"",
-     "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409634",
-     "t": "2026-12-11T10:32:00+09:00",
-     "by": "agrinet.co.kr"
-    }
-   ]
-  },
-  {
    "name": "위암",
    "kind": "질환·증상",
    "count": 3,
@@ -822,6 +810,26 @@
      "link": "https://www.donga.com/news/Society/article/all/20261211/135184736/1",
      "t": "2026-12-11T18:14:00+09:00",
      "by": "donga.com"
+    }
+   ]
+  },
+  {
+   "name": "갱년기",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "[100세건강] 중년 여성 괴롭히는 갱년기…증상 따라 치료 제각각",
+     "link": "https://www.news1.kr/bio/welfare-medical/6383075",
+     "t": "2026-12-13T10:00:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "남성 갱년기, 노화라고 넘기지 마라 [안철우 교수의 호르몬 백과사전]",
+     "link": "https://www.fnnews.com/news/202612111021251891",
+     "t": "2026-12-12T07:00:00+09:00",
+     "by": "fnnews.com"
     }
    ]
   },

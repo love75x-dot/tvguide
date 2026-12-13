@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-13T15:08:37.685801+09:00",
+ "updated": "2026-12-13T16:08:30.369095+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 62,
+   "count": 63,
    "angles": [
     "부작용",
     "에 좋은",
@@ -12,6 +12,12 @@
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "독감 입원 환자 7년 만에 최다... 사망 신고도 일주일 새 2배 급증",
+     "link": "https://www.insight.co.kr/news/585956",
+     "t": "2026-12-13T15:42:00+09:00",
+     "by": "insight.co.kr"
+    },
     {
      "title": "울산 독감 의심환자 한 주 새 40% 급증…예방접종률은 저조",
      "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071597",
@@ -35,12 +41,6 @@
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737169&ref=A",
      "t": "2026-12-12T21:20:00+09:00",
      "by": "kbs.co.kr"
-    },
-    {
-     "title": "불과 일주일 새 1700명 넘게 입원… 심상치 않은 올겨울 독감 유행 상황",
-     "link": "https://www.wikitree.co.kr/articles/1182684",
-     "t": "2026-12-12T17:28:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -332,6 +332,48 @@
    ]
   },
   {
+   "name": "커피",
+   "kind": "식품·제철",
+   "count": 7,
+   "angles": [
+    "효능",
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "\"카페인 없이도 번쩍\"…‘건강한 각성’ 내세운 에너지음료·커피 뜬다",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01695766645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-13T15:37:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "아침 커피에 이것 넣으면 단백질 보충… 영양 사가 추천한 7가지",
+     "link": "https://www.segye.com/newsView/20261213502659?OutUrl=naver",
+     "t": "2026-12-13T09:21:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "“오후 3시 이후엔 커피 마시지 마라”…의사가 조언한 심장 건강 지키...",
+     "link": "https://kormedi.com/?p=2922255",
+     "t": "2026-12-12T13:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "눈 뜨자마자 커피 마셔도 될까? 위 건강에 좋은 아침 습관 3가지",
+     "link": "https://kormedi.com/?p=2921902",
+     "t": "2026-12-11T22:05:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "20kg 뺀 소유 “운동 중 커피 말고 물”…운동 전 카페인, 정말 효과 있...",
+     "link": "https://www.donga.com/news/Health/article/all/20261210/135177443/2",
+     "t": "2026-12-11T07:30:00+09:00",
+     "by": "donga.com"
+    }
+   ]
+  },
+  {
    "name": "콜레스테롤",
    "kind": "질환·증상",
    "count": 7,
@@ -342,6 +384,12 @@
     "부작용"
    ],
    "items": [
+    {
+     "title": "\"똑같은 커피인 줄 알았는데\"…콜레스테롤 높이는 성분 15배 차이",
+     "link": "https://www.ajunews.com/view/20261213140546223",
+     "t": "2026-12-13T15:32:00+09:00",
+     "by": "ajunews.com"
+    },
     {
      "title": "공복에 먼저 먹으면 좋은 음식 들... 혈당, 체중, 콜레스테롤에 어떤 변...",
      "link": "https://kormedi.com/?p=2923976",
@@ -365,12 +413,6 @@
      "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215292",
      "t": "2026-12-11T15:16:00+09:00",
      "by": "100ssd.co.kr"
-    },
-    {
-     "title": "겨울에 달라지는 콜레스테롤… 심혈관 질환자, 관리에 더 신경써야",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101289.html",
-     "t": "2026-12-11T13:13:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -409,48 +451,6 @@
      "link": "https://kormedi.com/?p=2923318",
      "t": "2026-12-11T19:02:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "커피",
-   "kind": "식품·제철",
-   "count": 6,
-   "angles": [
-    "효능",
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "아침 커피에 이것 넣으면 단백질 보충… 영양 사가 추천한 7가지",
-     "link": "https://www.segye.com/newsView/20261213502659?OutUrl=naver",
-     "t": "2026-12-13T09:21:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "“오후 3시 이후엔 커피 마시지 마라”…의사가 조언한 심장 건강 지키...",
-     "link": "https://kormedi.com/?p=2922255",
-     "t": "2026-12-12T13:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "눈 뜨자마자 커피 마셔도 될까? 위 건강에 좋은 아침 습관 3가지",
-     "link": "https://kormedi.com/?p=2921902",
-     "t": "2026-12-11T22:05:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "20kg 뺀 소유 “운동 중 커피 말고 물”…운동 전 카페인, 정말 효과 있...",
-     "link": "https://www.donga.com/news/Health/article/all/20261210/135177443/2",
-     "t": "2026-12-11T07:30:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "20kg 뺀 소유 “운동전 커피 한잔”…카페인, 정말 효과 있을까 [바디플...",
-     "link": "https://www.donga.com/news/Health/article/all/20261210/135177443/2",
-     "t": "2026-12-11T07:30:00+09:00",
-     "by": "donga.com"
     }
    ]
   },

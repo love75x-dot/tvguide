@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-13T15:08:37.685801+09:00",
+ "updated": "2026-12-13T16:08:30.369095+09:00",
  "hot": [
   {
    "name": "렉스턴",
-   "count": 10,
-   "prev": 39,
+   "count": 9,
+   "prev": 40,
    "rise": -11,
    "moto": false,
    "why": [
@@ -14,7 +14,7 @@
   },
   {
    "name": "넥쏘",
-   "count": 6,
+   "count": 7,
    "prev": 9,
    "rise": 104,
    "moto": false,
@@ -55,14 +55,6 @@
    "why": []
   },
   {
-   "name": "싼타페",
-   "count": 3,
-   "prev": 24,
-   "rise": 5,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "필랑트",
    "count": 2,
    "prev": 1,
@@ -75,6 +67,14 @@
    "count": 2,
    "prev": 2,
    "rise": -3,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "싼타페",
+   "count": 2,
+   "prev": 25,
+   "rise": 5,
    "moto": false,
    "why": []
   },

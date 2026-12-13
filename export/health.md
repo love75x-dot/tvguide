@@ -1,10 +1,10 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-14 01:10 (한국 시간)
+갱신: 2026-12-14 02:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 65건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈당** (질환·증상, 기사 22건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
 - **치매** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
-- **단백질** (영양제, 기사 14건) · 많이 다룬 방향: 에 좋은, 먹는 법
+- **단백질** (영양제, 기사 15건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **다이어트** (운동·생활, 기사 10건) · 많이 다룬 방향: 효능, 에 좋은
 - **혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **감기** (질환·증상, 기사 8건)
@@ -18,6 +18,8 @@
 - **갱년기** (질환·증상, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- “단백질 풍부해 기력 확 살아난다” 이혜정 추천 ‘겨울 보양식’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102408.html
+- 장윤주, "매일 아침의 기록" 식단 공개…아보카도·사과·계란 담은 건강... (newsis.com) https://www.newsis.com/view/NISX20261211_0003905931
 - 지방간 환자, 사망 위험…적혈구 크기 편차 차이 크면 45%↑ (sports.khan.co.kr) https://sports.khan.co.kr/article/202612140106003?pt=nv
 - 겨울철 강아지 산책 온도…몇 도부터 위험할까? (ajunews.com) https://www.ajunews.com/view/20261213144511255
 - 고용노동부 강원지청, 노·사 공동 산재 예방 촉구 (kado.net) https://www.kado.net/news/articleView.html?idxno=2091133
@@ -46,5 +48,3 @@
 - [확대경] 함평군 해보면 인구↑...무안군 조암동마을 으뜸마을 선정... ... (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=150328
 - 감기약에 진통제 한번에?…무심코 먹은 약, 간에는 ‘독’ (sports.khan.co.kr) https://sports.khan.co.kr/article/202612131916003?pt=nv
 - 롤러코스터 혈압 잡는 겨울철 생활 수칙 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612131913003?pt=nv
-- 생명존중희망재단-나만의닥터, 자살 예방 및 생명존중 문화 확산위해 맞... (lifein.news) https://www.lifein.news/news/articleView.html?idxno=20611
-- 독감 입원환자 7년 만에 최다…65세 이상이 10명 중 7명 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510978967

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-14 01:10 (한국 시간)
+갱신: 2026-12-14 02:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **자율주행 택시** (언론사 63곳)
    - [사진] 내일부터 상암동서 볼 자율주행 택시 https://www.joongang.co.kr/article/25487148
@@ -9,7 +9,7 @@
    - 현대차, 미래차 전환 상생협력 팔 걷어 https://www.ksilbo.co.kr/news/articleView.html?idxno=1075086
    - 현대차·기아, 무인 자율주행 택시에 '셔클' 적용 https://www.ulsanpress.net/news/articleView.html?idxno=588904
    - 현대차·기아, '셔클'로 자율주행 택시 시장 공략…카카오모빌리티와 경... http://www.biztribune.co.kr/news/articleView.html?idxno=364282
-3. **전기차** (언론사 35곳)
+3. **전기차** (언론사 34곳)
    - 전기차 화재 미리 막는다…광명시, 충전시설 과열 조기 감지 http://www.joygm.com/news/articleView.html?idxno=215681
    - 전기설비 안전 강화… 전기차 충전·태양광 규정 손본다 https://www.energy-news.co.kr/news/articleView.html?idxno=230562
    - 전기차 뜯어본 소재업계…경량화·안전 해법 찾는다 http://www.4th.kr/news/articleView.html?idxno=2124066
@@ -57,24 +57,27 @@
    - 삼성전자 16일부터 글로벌 전략회의…로봇·AI·반도체 사업 점검 http://www.kjdaily.com/article.php?aid=1797175387695220276
    - [부경호의 미래를 묻다] 메모리 반도체 점유율 1위 한국…40년 전 일본처... https://www.joongang.co.kr/article/25487173
    - 마이크론·브로드컴 날았다…폭락장 맞은 국내 반도체 주, 저가 매수 기... https://www.pinpointnews.co.kr/news/articleView.html?idxno=513592
-3. **SK하이닉스** (언론사 21곳)
+3. **SK하이닉스** (언론사 22곳)
+   - [뉴스이슈&비즈] 삼성, HBM서 SK하이닉스 바짝 추격…점유율 격차 33→9%... http://www.issuenbiz.com/news/articleView.html?idxno=82579
    - 직장인 이직 관심 '네카라쿠배'서 '삼전닉스'로…SK하이닉스 1위 http://www.kjdaily.com/article.php?aid=1797175641695233276
    - SK하이닉스, 'GSA 어워즈' 우수 아시아 태평양 반도체 기업상…2년 연속 https://www.lcnews.co.kr/news/articleView.html?idxno=212995
-   - SK하이닉스, GSA 아태 반도체 기업상 2년 연속 수상 https://www.thedailypost.kr/news/articleView.html?idxno=117902
 4. **글로벌** (언론사 21곳)
    - 삼성전자 16일부터 글로벌 전략회의…로봇·AI·반도체 사업 점검 http://www.kjdaily.com/article.php?aid=1797175387695220276
    - 삼성전자, 16일부터 글로벌 전략회의 https://zdnet.co.kr/view/?no=20261213223059
    - 티오리 ‘진트(Xint)’ 팀, 글로벌 클라우드 해킹 대회 ‘제로데이 클라... https://sports.khan.co.kr/article/202612132238003?pt=nv
-5. **해킹** (언론사 19곳)
+5. **해킹** (언론사 20곳)
+   - “ AI 해킹 100% 방어는 어려워… 신속 복구 회복 탄력성이 중요” https://www.kmib.co.kr/article/20261213501504
    - [사설] 공동현관 비번도 속속 뚫려... 안전까지 위협하는 해킹 https://www.hankookilbo.com/news/article/A2026121313260002396?did=NA
    - 라이언에어 승객 50만 명 정보 , 결제대행사 APEXX 해킹 으로 노출…카드... https://www.wikitree.co.kr/articles/1182906
-   - NHN클라우드 해킹 여파 확산…페이코·티딜 이어 기아샵도 정보 유출 https://byline.network/?p=9004111222631771
-6. **모두** (언론사 19곳)
-   - 국산 AI ‘모두의 AI ’ 3종 오는 15일 출시 https://www.vegannews.co.kr/news/article.html?no=421703
-   - ﻿2030.12. 15. 모두의 AI는? - 한국의 인공지능은 망했다 http://www.4th.kr/news/articleView.html?idxno=2124067
-   - [사설] '모두의 AI ', 무료보다 신뢰가 먼저다 https://www.joongboo.com/news/articleView.html?idxno=363745215
+6. **LNG 열병합발전소** (언론사 9곳)
+   - 기후부, 2년 만에 LNG 열병합발전소 1.3GW 신규 입찰 재개 https://www.chosun.com/economy/industry-company/2026/12/14/B7YNYUN3UVAWHAVVMXWRLDBKCI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+   - 2년 미룬 LNG 열병합발전소 본입찰 시작 https://www.hankyung.com/article/2026121367771
+   - 1.3GW 규모 LNG 열병합발전소 신설 절차 착수…내달 입찰 공고 https://www.sedaily.com/article/20126091?ref=naver
 
 ## 최근 자동차·오토바이 소식
+- 트럼프 행정부, 이번엔 "바이든 행정부, 한국 반도체 기업들의 중국 생... (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612140157322883
+- [2026 강원창조경제혁신센터 투자기업 스타트업 CEO] 수소 연소엔진과 수... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612147043d
+- [뉴스이슈&비즈] 삼성, HBM서 SK하이닉스 바짝 추격…점유율 격차 33→9%... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82579
 - 올해 4번째 만나는 美中 정상… 무역 휴전 연장하나 (chosun.com) https://www.chosun.com/international/us/2026/12/14/YP6UJMRQQBDETCGZYZARRBMNUU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - [특파원리포트] 서글픈 中 외화벌이 가장들 (segye.com) https://www.segye.com/newsView/20261213508348?OutUrl=naver
 - [2026 강원창조경제혁신센터 투자기업 스타트업 CEO] 디지털트윈이 도시... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612147019d
@@ -92,11 +95,14 @@
 - [사진] 내일부터 상암동서 볼 자율주행 택시 (joongang.co.kr) https://www.joongang.co.kr/article/25487148
 - [사설] 美 투자 이어 자동차 압박, G20서 해결 모색을 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261213010005113
 - 자율 진단 로봇부터 드론 분석까지…중부발전, 'AX 추진위 성과 공유회'... (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=731740
-- 진화하는 스마트농업 솔루션… 국가표준 적용으로 사업화 가속 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=72722
-- 전기차 화재 미리 막는다…광명시, 충전시설 과열 조기 감지 (joygm.com) http://www.joygm.com/news/articleView.html?idxno=215681
-- 美 텐서, 베트남 빈패스트 공장서 엔비디아 기반 자율 차 생산개시 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50075
 
 ## 최근 IT 소식
+- 갤럭시 버즈4, 수면 센서 없이 잠들면 음악 멈춘다…판단은 스마트폰이... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182915
+- “ AI 해킹 100% 방어는 어려워… 신속 복구 회복 탄력성이 중요” (kmib.co.kr) https://www.kmib.co.kr/article/20261213501504
+- [2026 강원창조경제혁신센터 투자기업 스타트업 CEO] 데이터 기반 실내 ... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612147048d
+- 플라우드 원, 겉은 평범한 이어폰인데 4G 케이스가 회의를 녹음·요약하... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182914
+- [뉴스이슈&비즈] 삼성, HBM서 SK하이닉스 바짝 추격…점유율 격차 33→9%... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82579
+- 통치자도 직접 싸운다! 마을 경영과 액션 RPG를 결합한 '우리의 자유: 중... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=228980
 - 피터 토드 “레저 취약점 은 탭루트 아닌 난수 생성기 탓”…결정론적 서... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182912
 - KDE 플라스마 6.9, 내장 화면 자동 밝기 기본값으로…창 타일링 애니메... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182911
 - "생애 첫 가게 홍보물"…사장님 웃게 한 AI 코칭[같이의 가치] (newsis.com) https://www.newsis.com/view/NISX20261211_0003905854
@@ -111,9 +117,3 @@
 - [2026 강원창조경제혁신센터 투자기업 스타트업 CEO] 근감소증 신약개발... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612147030d
 - [2026 강원창조경제혁신센터 투자기업 스타트업 CEO] 플라즈마 기반 반도... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612147031d
 - 아이돌 카드는 기본, 신검 전 발급땐 경품도… 은행 ‘군심 잡기’ 경쟁 (chosun.com) https://www.chosun.com/economy/stock-finance/2026/12/14/FXDRTJZ7GFGLPBPBAY3CCDMTAY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 기후부, 2년 만에 LNG 열병합발전소 1.3GW 신규 입찰 재개 (chosun.com) https://www.chosun.com/economy/industry-company/2026/12/14/B7YNYUN3UVAWHAVVMXWRLDBKCI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- AI 새 모델 흥행 실패·돈줄 비상… 오픈AI ‘사면초가’ (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/14/GR7PJGBGV5FL7F6XBQ2763EDGE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 국내 교수들도 “암호연구에 최신AI 쓰게 해달라” (donga.com) https://www.donga.com/news/Economy/article/all/20261213/135191841/2
-- [설왕설래] 뜨거워진 ‘ AI 비서’ 경쟁 (segye.com) https://www.segye.com/newsView/20261213508353?OutUrl=naver
-- 직장인 이직 관심 '네카라쿠배'서 '삼전닉스'로…SK하이닉스 1위 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797175641695233276
-- 삼성전자, 내년 ‘에이전틱 AI’로 DX 적자 돌파 모색 (kmib.co.kr) https://www.kmib.co.kr/article/20261213501450

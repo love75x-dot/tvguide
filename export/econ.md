@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-14 01:10 (한국 시간)
+갱신: 2026-12-14 02:08 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 17곳)
    - ‘속초~고성’ 고속도로 반드시 뚫는다⋯3차 건설계획 발표 https://www.kwnews.co.kr/article/20261211500146
@@ -17,7 +17,7 @@
    - 춘천 대형카페서 장애인 직원 임금·퇴직금 체불 https://www.kado.net/news/articleView.html?idxno=2091152
    - 다가오는 2026 연말정산 … 달라진 공제 혜택은 https://www.insnews.co.kr/news/articleView.html?idxno=94347
    - [최학희의 금융경제 이야기] 부모의 집 한 채, 노후 생활비 로 이어지는... https://www.insnews.co.kr/news/articleView.html?idxno=94282
-5. **투자** (언론사 16곳)
+5. **투자** (언론사 15곳)
    - 경기 불투명… 기업 66% “내년 투자 계획 못 세워” https://www.chosun.com/economy/industry-company/2026/12/14/QFB6ZQ6IC5EN3EATZPMZT4TN3Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - "내수 활성화가 민생"…청와대, 내년 골목상권·지방공항 집중 투자 나... https://www.kado.net/news/articleView.html?idxno=2091111
    - 비트코인, 양자 공포 덜었지만 반등분 반납…시선은 AI 투자로 https://www.digitaltoday.co.kr/news/articleView.html?idxno=722267
@@ -33,19 +33,29 @@
    - 금리 뛰는데 은행주 20% 하락…월가에 뜬 ‘심상찮은 시장 신호’ https://www.joongang.co.kr/article/25487152
    - 美 연준, 내년 금리 4.6% 전망…저신용 회사채 금리 격차 14%p 돌파 https://www.thefairnews.co.kr/news/articleView.html?idxno=97447
    - [더페어 돋보기] 美 생산자물가·주택착공 지표 대기…내년 연준 금리 ... https://www.thefairnews.co.kr/news/articleView.html?idxno=97391
-9. **비트코인** (언론사 7곳)
+9. **백악관 고위직** (언론사 5곳)
+   - “미국 중간선거 참패후 백악관 고위직 최소 8명 사임” https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737486&ref=A
+   - "미국 중간선거 참패 이후 백악관 고위직 최소 8명 사임" https://www.ytn.co.kr/_ln/0104_202612140122063786
+   - 美 중간선거 참패 뒤 흔들리는 백악관… 고위직 최소 8명 이탈 https://www.newscj.com/news/articleView.html?idxno=3457176
+10. **비트코인** (언론사 7곳)
    - 루미스 의원 "미국, 비트코인 100만 개 확보해 달러 기축통화 지위 뒷받... https://www.tokenpost.kr/news/cryptocurrency/454321
    - 비트코인, 양자 공포 덜었지만 반등분 반납…시선은 AI 투자로 https://www.digitaltoday.co.kr/news/articleView.html?idxno=722267
    - 비트코인 ETF, 6주 만에 5억 7,090만 달러 순유입…FBTC 혼자 6억 달러 담... https://www.wikitree.co.kr/articles/1182885
-10. **조기 집행** (언론사 4곳)
-   - 청와대, 내년 예산 825조원 조기 집행…내수·골목상권 회복 추진 https://www.gukjenews.com/news/articleView.html?idxno=3780672
-   - 임광현 "내년 예산 825조 상반기 조기 집행"…골목에 돈 돌게 한다 https://www.gokorea.kr/news/articleView.html?idxno=889089
-   - 임광현 "내년 예산, 상반기 조기 집행" https://www.fnnews.com/news/202612131826366856
 
 ## 신청 마감 임박
 - 중소기업계, 제조기업 AI 전환·기업승계 활성화 추진…군장병 후원활동... (마감 2027-01-06) https://www.webeconomy.co.kr/news/articleView.html?idxno=2413171
 
 ## 최근 24시간 소식
+- 시진핑, G20 참석 위해 마이애미 도착…트럼프와 15일 만찬 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737488&ref=A
+- “미국 중간선거 참패후 백악관 고위직 최소 8명 사임” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737486&ref=A
+- 시진핑, G20 참석차 마이애미 도착…트럼프와 15일 만찬 (yna.co.kr) https://www.yna.co.kr/view/AKR20261214001800071?input=1195m
+- 5%대 급락한 코스피, 이번 주 반등할까…오라클·마이크론 실적이 반등... (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000092902
+- 美 중간선거 마침표… 민주당, 상·하원 동시 장악 (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=564328
+- [2026 강원창조경제혁신센터 투자기업 스타트업 CEO] 데이터 기반 실내 ... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612147048d
+- 고양시기업애로상담지원센터, 현장 중심 기업지원 성과 빛났다 (mygoyang.com) http://www.mygoyang.com/news/articleView.html?idxno=91661
+- SI 웃고 제약 울었다…지주사는 '희비 교차' [한경우의 돈 되는 데이터... (hankyung.com) https://www.hankyung.com/article/2026121257376
+- [뉴스 이슈 &비즈] 삼성, HBM서 SK하이닉스 바짝 추격…점유율 격차 33→9%... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82579
+- "미국 중간선거 참패 이후 백악관 고위직 최소 8명 사임" (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612140122063786
 - 한국 발레에 독보적 발자취 남긴 반세기… 다음 50년 향해 도약 (kmib.co.kr) https://www.kmib.co.kr/article/20261213501451
 - 쓰레기 주우면 250달러 드립니다 (koreadaily.com) https://www.koreadaily.com/article/20261213080016969
 - 美 중간선거 참패 뒤 흔들리는 백악관… 고위직 최소 8명 이탈 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3457176
@@ -66,13 +76,3 @@
 - 기후부, 2년 만에 LNG 열병합발전소 1.3GW 신규 입찰 재개 (chosun.com) https://www.chosun.com/economy/industry-company/2026/12/14/B7YNYUN3UVAWHAVVMXWRLDBKCI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 루미스 의원 "미국, 비트코인 100만 개 확보해 달러 기축통화 지위 뒷받... (tokenpost.kr) https://www.tokenpost.kr/news/cryptocurrency/454321
 - “자동차 담보 잡힐테니…” 불황형 대출 작년보다 31% 늘었다 (donga.com) https://www.donga.com/news/Economy/article/all/20261213/135191799/2
-- 국산차 판매 부진에 3분기 소매판매 감소세로 (donga.com) https://www.donga.com/news/Economy/article/all/20261213/135191813/2
-- [특파원리포트] 서글픈 中 외화벌이 가장들 (segye.com) https://www.segye.com/newsView/20261213508348?OutUrl=naver
-- [이삼식칼럼] 늙어가는 한국, 좁아지는 청년의 자리 (segye.com) https://www.segye.com/newsView/20261213508089?OutUrl=naver
-- 코스피 올해도 산타랠리 올까…최근 10년간 12월 상승 6차례 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797175340695214276
-- [2026 강원창조경제혁신센터 투자기업 스타트업 CEO] 반려동물 기능성 영... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612147017d
-- 이해정 강원창조 경제 혁신센터 대표이사, “개소 이후 사업화 지원 2,783... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612147016d
-- 李 대통령 “비정상적 투기 집값 정상화… 서울 내년 종부세 줄어들 것... (kmib.co.kr) https://www.kmib.co.kr/article/20261213501448
-- 하늘길 막히고 유가· 환율 치솟고…'준 코로나'로 뒤집힌 봄 (traveltimes.co.kr) https://www.traveltimes.co.kr/news/articleView.html?idxno=500899
-- 미국 국립공원 입장료 또 악재…미서부 상품 최대 50만 원 인상 불가피 (traveltimes.co.kr) https://www.traveltimes.co.kr/news/articleView.html?idxno=500919
-- 미 중간선거 참패 후 백악관 고위직 엑소더스?…"최소 8명 사임" (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008890910&plink=ORI&cooper=NAVER

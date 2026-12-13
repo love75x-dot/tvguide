@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-13 12:10 (한국 시간)
+갱신: 2026-12-13 13:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 188건) · 많이 다룬 방향: 방법, 추천
-- **난방** (계절 살림, 기사 52건) · 많이 다룬 방향: 주의, 추천, 방법, 절약
+- **김장** (계절 살림, 기사 193건) · 많이 다룬 방향: 방법, 추천
+- **난방** (계절 살림, 기사 53건) · 많이 다룬 방향: 주의, 추천, 방법, 절약
 - **가습기** (계절 살림, 기사 14건)
 - **곰팡이** (청소·세탁, 기사 6건)
 - **동파** (계절 살림, 기사 6건)
@@ -33,6 +33,18 @@
 - 할인행사: 블프, 십일절, 쓱데이, 코세페
 
 ## 최근 리빙 소식
+- HS화성, 대구 침산동에 연탄 3천장…취약가구 겨울나기 돕는다 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=889065
+- 경남도 사랑의 김장 나누기…취약계층 800가구에 먹거리 온정 (idomin.com) https://www.idomin.com/news/articleView.html?idxno=2022081
+- 진주시, 시민안전·생활안정 '동절기 종합대책' 가동 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=591703
+- 함양군, 취약계층 11가구에 사랑의 장작 11톤 전달 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5094437
+- “평생 칼국수 팔아 집 한 채 마련한 어머니… 정말 큰 고민거리가 생겼... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181846
+- 우리은행, 취약계층에 1억2000만원 상당 난방 용품 기부·'우리VIP 정기예... (wsobi.com) https://www.wsobi.com/news/articleView.html?idxno=400430
+- 14년째 이어진 삼성중공업 김장 나눔…이왕근 사장 "지역과 더불어 자라... (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=306526
+- 충주시시설관리공단 독거노인 가구 재능기부 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=942025
+- 논산시자원봉사센터, '2026 온기 나눔 김장 행사'… 김장 김치 4.2톤 취약... (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2320332
+- 한컴그룹 청리움, 지역사회와 김장 나눔 … 김치 1.5톤 기부 (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=93700
+- 삼성중공업, 14년째 이어 온 김장 나눔…거제 이웃에 6500포기 전달 (dailian.co.kr) https://www.dailian.co.kr/news/view/1726699/?sc=Naver
+- 혹한기 부산항 근로자 보호 나선 BPA…방한용품 지원·안전점검 (imaeil.com) https://www.imaeil.com/page/view/2026121202490674108
 - 삼성중공업, 14년째 김장 나눔…거제 지역 취약계층에 김치 전달 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=156777
 - 배추는 공무원이 키우고, 사랑의 김장 '나눔 릴레이'… 합천의 특별한 ... (imaeil.com) https://www.imaeil.com/page/view/2026121311132468292
 - “김치라면 향이 솔솔”…‘C콘칲 김장 김치맛’ 흥행할까[신상 언박싱] (sedaily.com) https://www.sedaily.com/article/20125798?ref=naver
@@ -41,15 +53,3 @@
 - 우리은행, 취약계층 난방 용품 기부 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=893387
 - HS화성, 대구 북구 취약가구에 연탄 3천장 전달 (kbsm.net) https://www.kbsm.net/news/view.php?idx=545714
 - 한국항공우주산업(주), 사랑의 김장 1000박스 후원 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=591579
-- 대구시농업기술센터, 이주배경학생과 함께하는 '텃밭· 김장 체험' 운영 (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=772529
-- 삼성중공업, 거제 지역사회에 김장 6500포기 전달…14년째 '따뜻한 나눔... (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103120
-- 청리움, '2026 김장 나눔 행사' 성료…지역 이웃에 김치 1.5톤 전달 (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=143889
-- 경기도, 겨울철 농촌관광시설 4000여 곳 안전점검...바가지요금 예방도 (ajunews.com) https://www.ajunews.com/view/20261213110317117
-- 양산시전문건설협회, 장애인 김장 김치 나눔 (idomin.com) https://www.idomin.com/news/articleView.html?idxno=2022042
-- 이마트 마산점, 마산합포구에 김장 김치 230박스 기탁 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=591527
-- 창원자생한방병원봉사회, 김장 김치로 든든한 겨울 지원 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=591533
-- 창원성민여고 텃밭에서 심은 채소로 김장 김치 나눔 행사 (idomin.com) https://www.idomin.com/news/articleView.html?idxno=2022035
-- 삼성중공업, 지역사회에 김치 6500포기 기부…14년째 김장 나눔 (idomin.com) https://www.idomin.com/news/articleView.html?idxno=2022033
-- 대구농업기술센터, 이주배경학생과 김장 체험...텃밭 수확물로 김치 담... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780380
-- [연재] 상호 만큼 세련된 분위기의 중국집, 부평 '뉴욕반점' (incheontoday.com) https://www.incheontoday.com/news/articleView.html?idxno=327681
-- 딸기 재배 에너지 부담 낮춘다…농진청, 태양에너지 활용 기술 개발 (newsis.com) https://www.newsis.com/view/NISX20261212_0003906295

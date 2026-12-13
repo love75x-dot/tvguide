@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T12:10:50.630347+09:00",
+ "updated": "2026-12-13T13:10:45.303154+09:00",
  "topics": [
   {
    "name": "독감",
@@ -132,12 +132,18 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 15,
+   "count": 14,
    "angles": [
-    "먹는 법",
-    "에 좋은"
+    "에 좋은",
+    "먹는 법"
    ],
    "items": [
+    {
+     "title": "다이어트 중 ‘단백질 셰이크’ 먹는다면… 한수민, “탄수화물 함량부...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102414.html",
+     "t": "2026-12-13T13:01:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "아침 커피에 이것 넣으면 단백질 보충… 영양 사가 추천한 7가지",
      "link": "https://www.segye.com/newsView/20261213502659?OutUrl=naver",
@@ -160,12 +166,6 @@
      "title": "셀레늄 함유 단백질, 대식세포가 죽은 세포 치워 장 염증 가라앉히도록...",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631210",
      "t": "2026-12-12T16:32:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "신경세포 조절 단백질 KCC2, 루게릭병 조기 진단 및 치료 표적으로 주목",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631197",
-     "t": "2026-12-12T15:20:00+09:00",
      "by": "mdtoday.co.kr"
     }
    ]
@@ -212,6 +212,47 @@
    ]
   },
   {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 9,
+   "angles": [
+    "효능",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "다이어트 중 ‘단백질 셰이크’ 먹는다면… 한수민, “탄수화물 함량부...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102414.html",
+     "t": "2026-12-13T13:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "“못 참을 때마다 마셨다”… ‘37kg 감량’ 풍자의 다이어트 비결",
+     "link": "https://kormedi.com/?p=2922553",
+     "t": "2026-12-13T11:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "송가인 \"배는 없어야 예쁘다\"…공복 다이어트 효과 는",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906366",
+     "t": "2026-12-12T20:19:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "다이어트·건강식 ‘누에콩’ 먹은 아이들⋯황달·콜라색 소변 등 증상...",
+     "link": "https://kormedi.com/?p=2923727",
+     "t": "2026-12-12T18:01:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "살 빼려면 술부터 줄여라?…안보현이 밝힌 다이어트 습관",
+     "link": "https://www.newsis.com/view/NISX20261209_0003902052",
+     "t": "2026-12-12T03:00:00+09:00",
+     "by": "newsis.com"
+    }
+   ]
+  },
+  {
    "name": "감기",
    "kind": "질환·증상",
    "count": 8,
@@ -246,47 +287,6 @@
      "link": "https://www.joongang.co.kr/article/25486882",
      "t": "2026-12-12T00:40:00+09:00",
      "by": "joongang.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 8,
-   "angles": [
-    "효능",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "“못 참을 때마다 마셨다”… ‘37kg 감량’ 풍자의 다이어트 비결",
-     "link": "https://kormedi.com/?p=2922553",
-     "t": "2026-12-13T11:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "송가인 \"배는 없어야 예쁘다\"…공복 다이어트 효과 는",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906366",
-     "t": "2026-12-12T20:19:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "다이어트·건강식 ‘누에콩’ 먹은 아이들⋯황달·콜라색 소변 등 증상...",
-     "link": "https://kormedi.com/?p=2923727",
-     "t": "2026-12-12T18:01:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "살 빼려면 술부터 줄여라?…안보현이 밝힌 다이어트 습관",
-     "link": "https://www.newsis.com/view/NISX20261209_0003902052",
-     "t": "2026-12-12T03:00:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "“오래 못 산다”는 말에 다이어트 결심… 40대 남성이 10kg 뺀 방법 ‘두...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101823.html",
-     "t": "2026-12-12T00:02:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -372,49 +372,6 @@
    ]
   },
   {
-   "name": "커피",
-   "kind": "식품·제철",
-   "count": 7,
-   "angles": [
-    "효능",
-    "에 좋은",
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "아침 커피에 이것 넣으면 단백질 보충… 영양 사가 추천한 7가지",
-     "link": "https://www.segye.com/newsView/20261213502659?OutUrl=naver",
-     "t": "2026-12-13T09:21:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "“오후 3시 이후엔 커피 마시지 마라”…의사가 조언한 심장 건강 지키...",
-     "link": "https://kormedi.com/?p=2922255",
-     "t": "2026-12-12T13:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "눈 뜨자마자 커피 마셔도 될까? 위 건강에 좋은 아침 습관 3가지",
-     "link": "https://kormedi.com/?p=2921902",
-     "t": "2026-12-11T22:05:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "20kg 뺀 소유 “운동 중 커피 말고 물”…운동 전 카페인, 정말 효과 있...",
-     "link": "https://www.donga.com/news/Health/article/all/20261210/135177443/2",
-     "t": "2026-12-11T07:30:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "20kg 뺀 소유 “운동전 커피 한잔”…카페인, 정말 효과 있을까 [바디플...",
-     "link": "https://www.donga.com/news/Health/article/all/20261210/135177443/2",
-     "t": "2026-12-11T07:30:00+09:00",
-     "by": "donga.com"
-    }
-   ]
-  },
-  {
    "name": "콜레스테롤",
    "kind": "질환·증상",
    "count": 7,
@@ -453,6 +410,48 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630566",
      "t": "2026-12-10T18:18:00+09:00",
      "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "커피",
+   "kind": "식품·제철",
+   "count": 6,
+   "angles": [
+    "효능",
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "아침 커피에 이것 넣으면 단백질 보충… 영양 사가 추천한 7가지",
+     "link": "https://www.segye.com/newsView/20261213502659?OutUrl=naver",
+     "t": "2026-12-13T09:21:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "“오후 3시 이후엔 커피 마시지 마라”…의사가 조언한 심장 건강 지키...",
+     "link": "https://kormedi.com/?p=2922255",
+     "t": "2026-12-12T13:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "눈 뜨자마자 커피 마셔도 될까? 위 건강에 좋은 아침 습관 3가지",
+     "link": "https://kormedi.com/?p=2921902",
+     "t": "2026-12-11T22:05:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "20kg 뺀 소유 “운동 중 커피 말고 물”…운동 전 카페인, 정말 효과 있...",
+     "link": "https://www.donga.com/news/Health/article/all/20261210/135177443/2",
+     "t": "2026-12-11T07:30:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "20kg 뺀 소유 “운동전 커피 한잔”…카페인, 정말 효과 있을까 [바디플...",
+     "link": "https://www.donga.com/news/Health/article/all/20261210/135177443/2",
+     "t": "2026-12-11T07:30:00+09:00",
+     "by": "donga.com"
     }
    ]
   },

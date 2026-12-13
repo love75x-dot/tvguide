@@ -1,15 +1,26 @@
 {
- "updated": "2026-12-14T07:10:49.594718+09:00",
+ "updated": "2026-12-14T08:10:37.510213+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
    "count": 227,
    "angles": [
-    "방법",
-    "추천"
+    "방법"
    ],
    "items": [
+    {
+     "title": "삼성중공업, 지역사회에 6천5백포기 김장 나눔",
+     "link": "https://news.knn.co.kr/news/article/195730",
+     "t": "2026-12-14T07:50:00+09:00",
+     "by": "knn.co.kr"
+    },
+    {
+     "title": "[통일전망대] 김장 으로 나누고 전하는 '이산가족의 꿈'",
+     "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10000289_37012.html",
+     "t": "2026-12-14T07:38:00+09:00",
+     "by": "imnews.imbc.com"
+    },
     {
      "title": "김장 쓰레기, 특별대책 아닌 상설대책 필요[최종수의 기후이야기]",
      "link": "https://www.edaily.co.kr/News/Read?newsId=01105366645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
@@ -27,18 +38,6 @@
      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075037",
      "t": "2026-12-14T00:04:00+09:00",
      "by": "ksilbo.co.kr"
-    },
-    {
-     "title": "효성, 마포구 취약계층에 쌀 10t· 김장 김치 15t 기탁",
-     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2407197",
-     "t": "2026-12-13T23:50:00+09:00",
-     "by": "webeconomy.co.kr"
-    },
-    {
-     "title": "울산라온로터리클럽, 시각장애인 이웃에 사랑의 김장 김치 60박스 전달",
-     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075102",
-     "t": "2026-12-13T23:16:00+09:00",
-     "by": "ksilbo.co.kr"
     }
    ]
   },
@@ -52,6 +51,12 @@
     "방법"
    ],
    "items": [
+    {
+     "title": "신재생에너지 이용 ‘냉 난방 에너지 절감’, ‘생산성 향상’ 꾀한다",
+     "link": "https://www.newsam.co.kr/news/article.html?no=44694",
+     "t": "2026-12-14T07:16:00+09:00",
+     "by": "newsam.co.kr"
+    },
     {
      "title": "우리은행, 금융권 11개 기관과 함께 취약계층에 1억2000만원 상당 난방 용...",
      "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212999",
@@ -75,12 +80,6 @@
      "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588919",
      "t": "2026-12-13T21:43:00+09:00",
      "by": "ulsanpress.net"
-    },
-    {
-     "title": "S-OIL 울산공장, 난방 비 1억원 쾌척",
-     "link": "http://www.ujeil.com/news/articleView.html?idxno=396841",
-     "t": "2026-12-13T19:32:00+09:00",
-     "by": "ujeil.com"
     }
    ]
   },
@@ -388,6 +387,46 @@
    ]
   },
   {
+   "name": "에너지바우처",
+   "kind": "생활비·절약",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "부산시, 소상공인 에너지바우처 31일까지 연장…고정비 부담 완화",
+     "link": "https://www.newspim.com/news/view/20261214000035",
+     "t": "2026-12-14T07:52:00+09:00",
+     "by": "newspim.com"
+    },
+    {
+     "title": "등유·LPG 난방 가구 14만7000원 추가 지원…에너지바우처 신청 마감은?",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=634629",
+     "t": "2026-12-12T00:00:00+09:00",
+     "by": "cbci.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "정리",
+   "kind": "정리·수납",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "알바생 엄지원, 박보검 친누나처럼 냉장고 정리 까지 “엄블리시네” (보...",
+     "link": "https://www.newsen.com/news_view.php?uid=202612140720451710",
+     "t": "2026-12-14T07:31:00+09:00",
+     "by": "newsen.com"
+    },
+    {
+     "title": "도봉구 ‘나는야 정리 왕’ 옷장·주방 수납 배운다",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=421598",
+     "t": "2026-12-13T16:32:00+09:00",
+     "by": "vegannews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "결로",
    "kind": "청소·세탁",
    "count": 1,
@@ -428,6 +467,20 @@
      "link": "https://www.wikitree.co.kr/articles/1182881",
      "t": "2026-12-13T20:40:00+09:00",
      "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "냉장고 정리",
+   "kind": "정리·수납",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "알바생 엄지원, 박보검 친누나처럼 냉장고 정리 까지 “엄블리시네” (보...",
+     "link": "https://www.newsen.com/news_view.php?uid=202612140720451710",
+     "t": "2026-12-14T07:31:00+09:00",
+     "by": "newsen.com"
     }
    ]
   },
@@ -490,20 +543,6 @@
    ]
   },
   {
-   "name": "에너지바우처",
-   "kind": "생활비·절약",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "등유·LPG 난방 가구 14만7000원 추가 지원…에너지바우처 신청 마감은?",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=634629",
-     "t": "2026-12-12T00:00:00+09:00",
-     "by": "cbci.co.kr"
-    }
-   ]
-  },
-  {
    "name": "원룸",
    "kind": "인테리어·가구",
    "count": 1,
@@ -530,20 +569,6 @@
      "link": "https://www.wikitree.co.kr/articles/1182522",
      "t": "2026-12-11T17:10:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "정리",
-   "kind": "정리·수납",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "도봉구 ‘나는야 정리 왕’ 옷장·주방 수납 배운다",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=421598",
-     "t": "2026-12-13T16:32:00+09:00",
-     "by": "vegannews.co.kr"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T07:10:49.594718+09:00",
+ "updated": "2026-12-14T08:10:37.510213+09:00",
  "topics": [
   {
    "name": "독감",
@@ -86,47 +86,6 @@
    ]
   },
   {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 15,
-   "angles": [
-    "에 좋은",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "단백질, 언제 얼마나 먹어야 할까 [근거에 기반한 시대건강 120] ?",
-     "link": "https://www.sidae.com/article/2026121311374131512",
-     "t": "2026-12-14T05:11:00+09:00",
-     "by": "sidae.com"
-    },
-    {
-     "title": "“단백질 풍부해 기력 확 살아난다” 이혜정 추천 ‘겨울 보양식’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102408.html",
-     "t": "2026-12-14T02:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "다이어트 중 ‘단백질 셰이크’ 먹는다면… 한수민, “탄수화물 함량부...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102414.html",
-     "t": "2026-12-13T13:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "아침 커피에 이것 넣으면 단백질 보충… 영양 사가 추천한 7가지",
-     "link": "https://www.segye.com/newsView/20261213502659?OutUrl=naver",
-     "t": "2026-12-13T09:21:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "남양유업 테이크핏, 액상 단백질 시장 3년 연속 1위…1+1 행사 진행",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=331120",
-     "t": "2026-12-13T09:04:00+09:00",
-     "by": "thepublic.kr"
-    }
-   ]
-  },
-  {
    "name": "치매",
    "kind": "질환·증상",
    "count": 15,
@@ -166,6 +125,47 @@
      "link": "https://www.imaeil.com/page/view/2026121112503694207",
      "t": "2026-12-12T18:30:00+09:00",
      "by": "imaeil.com"
+    }
+   ]
+  },
+  {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 14,
+   "angles": [
+    "에 좋은",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "단백질, 언제 얼마나 먹어야 할까 [근거에 기반한 시대건강 120] ?",
+     "link": "https://www.sidae.com/article/2026121311374131512",
+     "t": "2026-12-14T05:11:00+09:00",
+     "by": "sidae.com"
+    },
+    {
+     "title": "“단백질 풍부해 기력 확 살아난다” 이혜정 추천 ‘겨울 보양식’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102408.html",
+     "t": "2026-12-14T02:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "다이어트 중 ‘단백질 셰이크’ 먹는다면… 한수민, “탄수화물 함량부...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102414.html",
+     "t": "2026-12-13T13:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "아침 커피에 이것 넣으면 단백질 보충… 영양 사가 추천한 7가지",
+     "link": "https://www.segye.com/newsView/20261213502659?OutUrl=naver",
+     "t": "2026-12-13T09:21:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "남양유업 테이크핏, 액상 단백질 시장 3년 연속 1위…1+1 행사 진행",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=331120",
+     "t": "2026-12-13T09:04:00+09:00",
+     "by": "thepublic.kr"
     }
    ]
   },
@@ -258,6 +258,12 @@
    ],
    "items": [
     {
+     "title": "“‘이 음식 ’, 혈압 쭉 올려”… 심장 전문의가 꼽은 의외의 나트륨 폭...",
+     "link": "https://kormedi.com/?p=2922911",
+     "t": "2026-12-14T08:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
      "title": "롤러코스터 혈압 잡는 겨울철 생활 수칙",
      "link": "https://sports.khan.co.kr/article/202612131913003?pt=nv",
      "t": "2026-12-13T19:14:00+09:00",
@@ -280,12 +286,6 @@
      "link": "https://www.mk.co.kr/article/12226289",
      "t": "2026-12-12T21:01:00+09:00",
      "by": "mk.co.kr"
-    },
-    {
-     "title": "뇌 소혈관질환, 혈압· 혈당 함께 관리 하세요 [김태정의 진료실은 오늘도...",
-     "link": "https://www.segye.com/newsView/20261208520021?OutUrl=naver",
-     "t": "2026-12-12T19:02:00+09:00",
-     "by": "segye.com"
     }
    ]
   },
@@ -324,47 +324,6 @@
      "link": "https://kormedi.com/?p=2923318",
      "t": "2026-12-11T19:02:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "커피",
-   "kind": "식품·제철",
-   "count": 6,
-   "angles": [
-    "효능",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "\"카페인 없이도 번쩍\"…‘건강한 각성’ 내세운 에너지음료·커피 뜬다",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01695766645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-13T15:37:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "아침 커피에 이것 넣으면 단백질 보충… 영양 사가 추천한 7가지",
-     "link": "https://www.segye.com/newsView/20261213502659?OutUrl=naver",
-     "t": "2026-12-13T09:21:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "“오후 3시 이후엔 커피 마시지 마라”…의사가 조언한 심장 건강 지키...",
-     "link": "https://kormedi.com/?p=2922255",
-     "t": "2026-12-12T13:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "눈 뜨자마자 커피 마셔도 될까? 위 건강에 좋은 아침 습관 3가지",
-     "link": "https://kormedi.com/?p=2921902",
-     "t": "2026-12-11T22:05:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "20kg 뺀 소유 “운동 중 커피 말고 물”…운동 전 카페인, 정말 효과 있...",
-     "link": "https://www.donga.com/news/Health/article/all/20261210/135177443/2",
-     "t": "2026-12-11T07:30:00+09:00",
-     "by": "donga.com"
     }
    ]
   },
@@ -454,46 +413,6 @@
    ]
   },
   {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "성동구, 고혈압·당뇨 진료비 지원 모든 연령 지원…연 최대 8만원",
-     "link": "https://view.asiae.co.kr/article/2026121121535206399",
-     "t": "2026-12-14T06:13:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "고혈압에 고 혈당 …대사증후군 막는 '4가지 습관'",
-     "link": "https://www.newsis.com/view/NISX20261211_0003905978",
-     "t": "2026-12-13T01:01:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "하남시, 내년부터 고혈압·당뇨병 지원 일차의료 지원 전환",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043893",
-     "t": "2026-12-12T13:14:00+09:00",
-     "by": "kihoilbo.co.kr"
-    },
-    {
-     "title": "하남시, 고혈압·당뇨병 관리체계 2027년부터 전환",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779705",
-     "t": "2026-12-11T19:56:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "관절도 지키고 혈압도 낮추고…고혈압에 좋은 운동 은 [출근길인터뷰]",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261211080250TiR",
-     "t": "2026-12-11T08:04:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    }
-   ]
-  },
-  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 5,
@@ -572,6 +491,38 @@
    ]
   },
   {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "성동구, 고혈압·당뇨 진료비 지원 모든 연령 지원…연 최대 8만원",
+     "link": "https://view.asiae.co.kr/article/2026121121535206399",
+     "t": "2026-12-14T06:13:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "고혈압에 고 혈당 …대사증후군 막는 '4가지 습관'",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905978",
+     "t": "2026-12-13T01:01:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "하남시, 내년부터 고혈압·당뇨병 지원 일차의료 지원 전환",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043893",
+     "t": "2026-12-12T13:14:00+09:00",
+     "by": "kihoilbo.co.kr"
+    },
+    {
+     "title": "하남시, 고혈압·당뇨병 관리체계 2027년부터 전환",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779705",
+     "t": "2026-12-11T19:56:00+09:00",
+     "by": "gukjenews.com"
+    }
+   ]
+  },
+  {
    "name": "우유",
    "kind": "식품·제철",
    "count": 4,
@@ -603,6 +554,40 @@
      "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409634",
      "t": "2026-12-11T10:32:00+09:00",
      "by": "agrinet.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "커피",
+   "kind": "식품·제철",
+   "count": 4,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "\"카페인 없이도 번쩍\"…‘건강한 각성’ 내세운 에너지음료·커피 뜬다",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01695766645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-13T15:37:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "아침 커피에 이것 넣으면 단백질 보충… 영양 사가 추천한 7가지",
+     "link": "https://www.segye.com/newsView/20261213502659?OutUrl=naver",
+     "t": "2026-12-13T09:21:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "“오후 3시 이후엔 커피 마시지 마라”…의사가 조언한 심장 건강 지키...",
+     "link": "https://kormedi.com/?p=2922255",
+     "t": "2026-12-12T13:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "눈 뜨자마자 커피 마셔도 될까? 위 건강에 좋은 아침 습관 3가지",
+     "link": "https://kormedi.com/?p=2921902",
+     "t": "2026-12-11T22:05:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },
@@ -868,6 +853,26 @@
    ]
   },
   {
+   "name": "유방암",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "셀트리온, 유럽서 유방암 치료제 ‘허쥬마’ SC 제형 추가 승인 권고",
+     "link": "https://biz.heraldcorp.com/article/10968092?ref=naver",
+     "t": "2026-12-14T07:48:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "[지금, 명의] “유방암, 암은 떼고 가슴은 살려…흉터까지 최소화”",
+     "link": "https://www.sedaily.com/article/20125786?ref=naver",
+     "t": "2026-12-11T18:15:00+09:00",
+     "by": "sedaily.com"
+    }
+   ]
+  },
+  {
    "name": "지방간",
    "kind": "질환·증상",
    "count": 2,
@@ -942,20 +947,6 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71254",
      "t": "2026-12-13T09:00:00+09:00",
      "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "계란",
-   "kind": "식품·제철",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "장윤주, \"매일 아침의 기록\" 식단 공개…아보카도·사과·계란 담은 건강...",
-     "link": "https://www.newsis.com/view/NISX20261211_0003905931",
-     "t": "2026-12-14T01:30:00+09:00",
-     "by": "newsis.com"
     }
    ]
   }

@@ -1,28 +1,36 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-13 22:08 (한국 시간)
+갱신: 2026-12-13 23:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 변우석→유재석·김종국 총출동…지예은♥바타, '연말 시상식' 방불케 한 ... (기사 24건) https://news.nate.com/view/20261212n09731
 - '나솔' 34기 영자, 쌍꺼풀 수술 후기 사진에 소환…"거꾸로 봐도 영자님" (기사 3건) https://news.nate.com/view/20261212n08701
 - '연하남♥' 김새롬, 재혼 한 달 만에 시어머니에 사과…왜? "죄송합니다" (기사 2건) https://news.nate.com/view/20261212n10070
 - 김우빈, 서은수 너무 예뻐서 깜짝…"화면이 실물 못 담아" (기사 2건) https://news.nate.com/view/20261212n06501
 - 1월 결혼 앞두고 얼굴형 180도 바뀐 30기 옥순…"안면거상 아님" (기사 2건) https://news.nate.com/view/20261212n01232
-- 태혜지만 있나? 김희선, '왕리본'도 굴욕없다…50세 중 제일 예뻐 [★해시... (기사 2건) https://news.nate.com/view/20261212n05707
+- '기프트' 김우빈 말짱 도루묵, 연습경기 승리 후 전학생 전원 돌아가 (종합... (기사 2건) https://news.nate.com/view/20261212n10304
 - 하정우♥차정원, 10년 열애 끝 오늘(13일) 신라호텔서 결혼…주지훈김... (기사 15건) https://news.nate.com/view/20261213n02363
 - 18기 영철 "여름에 여자친구 생겨…내년 5월 결혼" 깜짝 발표 (벙벙튜... (기사 3건) https://news.nate.com/view/20261213n01657
 - '필러 다 녹인' 제시, 6개월만 다른 사람 됐네…"가슴 성형 고백은 실수" [... (기사 1건) https://news.nate.com/view/20261213n02515
 - "남자들 기죽지마, 여자들 비켜라" 다비치 개사에 온라인 '갑론을박'[... (기사 1건) https://news.nate.com/view/20261213n03787
 - 몰라보겠어…홍현희, 49kg까지 감량하더니→'아이돌급 미모' 자랑 [MHN:... (기사 1건) https://news.nate.com/view/20261213n03451
+- 데이브레이크 이원석, 이혼했다…"숨이 안 쉬어져"(미우새) (기사 2건) https://news.nate.com/view/20261213n03074
 - 최미나수, 미니원피스로 뽐낸 각선미…발레·필라테스로 체력 관리 (기사 1건) https://news.nate.com/view/20261213n00047
-- 김지민 임신중인데 금주 금연 약속 못지킨 김준호, 절에 빌었다 "참게 해주... (기사 2건) https://news.nate.com/view/20261213n01225
+- 김지민 임신중인데 금주 금연 약속 못지킨 김준호, 절에 빌었다 "참게 해주... (기사 3건) https://news.nate.com/view/20261213n01225
 - 김희정, 근육질 수영복 몸매…건강미 남달라 (기사 1건) https://news.nate.com/view/20261213n05945
 - "성매매 안 했다, 노래는 하겠다"…10년 공백 깬 39세 지나 '거침없는 행보... (기사 2건) https://news.nate.com/view/20261213n06257
 - 고민영♥이주휘, '환승연애' 커플서 부부 됐다…혼인서약 낭독 중 '울... (기사 1건) https://news.nate.com/view/20261213n08432
 - "차라리 걸그룹 하지" 발연기 논란 '설현', 왜 하필 여기에 '망연자실'... (기사 1건) https://news.nate.com/view/20261213n08426
 - 40세 스윙스, 욕 먹을 각오하고 밝힌 女 결혼 조건 "91년생 이하, 애 3명 ... (기사 1건) https://news.nate.com/view/20261213n01476
 - '재산 1조' 니키 힐튼 나락갔다…"보모가 7만원 랍스타 샐러드 시켜" ... (기사 1건) https://news.nate.com/view/20261213n08554
-- 아이유, '3336만' 인스타 싹 밀더니…이번엔 라방서 무표정에 '입꾹닫' [... (기사 1건) https://news.nate.com/view/20261213n05316
 
 ## 최근 연예 기사
+- ‘공개 열애’ 윤후, 송지아와 근황 공개…“서로 응원하는 친구 사이” (동아일보) https://news.google.com/rss/articles/CBMidkFVX3lxTE5UUWRraWI1d2NLcUU2RWFJbzc1N1NtNlJrTVdoeTVyaW1kUFZ5MTEwYkxoWVJYY09zZnVHZDV5bEIzNzFQY0hUcU5wU0N3dW5GOXVNS0Z5Vmd3N1ZPVWtId0ZpNnJUU29hVktmcmVzS0NJZGFheHfSAWZBVV95cUxQTGUtWVVaM2tnSjF3eF9xR0dMY0RmakxuN29kM19zMGMwX0RsaWh2R2diMkluUUhQTHVtVzZ4QmE4Y05femtTbl9sNHQ4dUxET2lON2pBWjJsRms0Y2pSOVUzemZyTmc?oc=5
+- '신인감독 김연경2', 원더독스 첫 패배에 아쉬움…“기회 왔는데 놓쳤다” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0WUsxNElvSTdTSW9hQ3ZPOTJQc2lya0Q2WVhXWTBJZWg0VTE3UTNIemtkVW8wajVOOXF4MXp5VmhoaUcxYWxUeVJLUDBHa2ZfcmozSFUyZEVPWTFPUGlDVzBHdGpUUQ?oc=5
+- 드라마 대리수능 등장인물 관계도 시작…몇부작·OTT? (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFc1FkcHMwQVc5SjREQmhpcmJHVnNqUDFuQVNDNk9pZ0ExVm04dEVNN3hSMzJGSktuVmtyVmt3TmU1cjBHSVlDNVQtdm94TGQ2TUtWaWZ0SFlEVnMyRzZ6aEx2MUs?oc=5
+- 선우용여, 국내 최초 혼전임신 연예인 "22세 임신, 23세 결혼" 신동엽 '당황'('미우새') (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFBrVmlRMDNvRGJXYlhsMTdEcW1qUFZ3MDU1S2tYWkxVSU9TS1c3elZlWE16d0ZRQkZIREloRUxsbWNqYUwwUlVxb3ZhbkJ5TzhweF83MGcta25fa0JzUEVTeDlCY0RkT3o5d2VJaUc4SDA?oc=5
+- "40대 나이 안 믿겨" 남규리, 뱀파이어 미모에 '화들짝' (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE41cDZMU3NSdmNvNE9UYV9RS2pkdzNVOXQxdlFLNlFkcW84LTlrUU9OZmZwamkyaG5zaF9EOF8xa252U3MyNzZSajY0Z1FUWnV0cTRKNlZQYzc4S3Fpc002QnBCZTU5bE1XTy1rekhR?oc=5
+- 중국에서 가장 독특한 영화. (Vietnam.vn) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BWWZBQVJ4MjgyeTlWWUc0SU9iNnJNcnBMWnBLaVVncUdyRmg0STY3ZlF0V29vaGM4TVpTam1ra2VvbElCdzk0bERCZFBEeU5rTDdEQ3NCNXNOdlJVMEFsRWFublcwZ28?oc=5
+- [중국드라마]환생 복수에 육아 권모까지?고구마 1도 없는 (티스토리) https://news.google.com/rss/articles/CBMiR0FVX3lxTE14eEY0emFwdGtDTlhrTWZfMWRIM0xBbEtRLTVXRV91VVpCdy1NUDkyQTFuOU83ZjdBajhqRU5sRjczeEVDTjlj?oc=5
+- "열 번째 겨울" 하정우♥차정원 신라호텔 결혼식 놀라운 사실 10가지 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVZmhud0gtdXJGZllhWEtTWU1MNVhLSEI2bkxsZ2VOeHNZRnBUdC1ERmJtd1QxVkE1OGN6NzdaMHM1SmhNQWQ5YmVJVQ?oc=5
 - 예천 출신 브레이킹 국가대표 권성희, 아시아선수권 동메달 쾌거 (예천연합뉴스) https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fTXF3X1pMSzZvb0dKTFE0ZDlNZ180dVNIdi1aUXc3dkV4OXAxcUN5TmFxQzQwUlJkTnBsTko4Ym9KY3dVM2VzVVB5bWNJOU9na0s2bHBQeVpkLVU1MXg0c0NIX1FvRmJr?oc=5
 - 드라마 ‘대리수능’ 1회 줄거리 궁금증 폭발한 이유 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE5zSXFLT2pnZmU5MmRCNzRqMTFrTVdTdk5HdzE3Mm05dmdBOF9GTkI0UWVqUTZqQWtDdjhYS1A1LVBjQkZEU1Nzd3g4VFMtVEdYelZmQTdvYTJ4RnNiMnlLYWJ0YldmOW1mSF9uMTFn?oc=5
 - 김풍, 너무 높은 완성도가 패착?…최현석에 2대1 패배 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yMHh2ZjNNTm1TQ2JMZTBYbVlhVXhIVzZpRDdvdHRGZ0kyT2RvR3NNLXFwMVBGUWthZ0o5OFdjazZvVmFlX2hNajZRaVluWFpqejVLcGJUdW1MZ05LZEdDdWhQUGhLQQ?oc=5
@@ -33,21 +41,15 @@
 - "국내 최초 혼전임신 연예인"…선우용여 "22살에 임신, 23살에 결혼" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxNdHBXUWVJdXlvOXgwd1NYZV9vempieHdQdVFYZWJyZ3NvTDBCOHN0QXp1TFBaU0cyTFZqTXZNZHVhb2JhSjlBaHFvXzgwNzFETEV1REpmX1dxNmdZNzEwZ1BiS2FyS0QwdEQtZEpOeUtsWU0tREZhSk43NTZTbVlKWUVZb1Y?oc=5
 - 배우 하정우-차정원, 비공개 결혼…“과분한 사랑, 깊은 감사의 마음” (동아일보) https://news.google.com/rss/articles/CBMidkFVX3lxTE9QdWx5dXFadlBYbDNHakI1eVJYTEFhd2ptV3lJbEFwTVhOT0s5OEhWSHNtWUQzbGFfVUFaQk1SeFBxekkzVUxlTzBFTUNpNHhQLXdNWUVON183YjVLN0dSSkdZYmhqN2Z5aXdpdDVKeFNxMFpFd0HSAWZBVV95cUxPX1Ztb1F2U1BUamYtcHRMLWhDckFRU1JNRWZDSHhGS01IMlJrSEpxRUh6cXhLdkRYQ3p6SFhXd2RfRTI0bWdMOUp4Q2hSOFJnRlI0eVQzWVNBZ2VraFlldGFjUGZ4YWc?oc=5
 - '최수영과 14년 결별' 정경호, 입술 꾹..아픔딛고 하정우 결혼식 지킨 '의리' (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxOQlBoUzVVRklCV1FoWlNOV3k5ZVZHdDNGSFVIbkU0c2c3VGJvT2NzcnNoeTNDeFlKcldja1NWZm92ekx1SGV1SDRYbzliV3NvWXduWk1jOGdQRXhhNk9vVFd2TExiUG5vek1FM2NGUHVaeHlYV1lwZDQ0dVlCTFhRNE0zdk1teWRWbDdXeE5SMi1pQ03SAacBQVVfeXFMT2ttU2tNMGRFT0lNWGpJU3owYkozOEE5SU5aWU96eWdVaExCYm1TMUQ5SS1CX1R1ZWpGS0xGTXRCOEx4bFR5TlpnWERKaENXYzNBQ0dwRGltYW1SZzBuVzZEdDJwRXNMWm1LbkVXdE1sU0RMaWx4SzR6TkYxM3VkWUtabEFwc1RxOVhabTZ1Ym9UWngtcnBlZjQ1Ynh3SlBQNmgtVm5vX3c?oc=5
+- MC 꾸옌 린은 농담 삼아 자신이 50대 후반이라고 말하고, 미땀은 평화로운 순간을 만끽하고 있다. (Vietnam.vn) https://news.google.com/rss/articles/CBMiowFBVV95cUxNenhPVm1pdGVJeEQtZU0wZlA2OGhWMHVGenc4UGRJZXJpNVZOQWlwUFNGbW8zdl9WNzRPY3NRbnNBamNJRWFDRTJTSG9YNTROdUFjSzBYZXpCWHdIa0NmYks3bGQxTG9lTXpKUG5qZnB5S3BYRkJFNWJPM2toQUtuaXA0RzRjZGVDREdMc2l4MTZvOVY1Vnh4VGZpbmN3Vm9kTGJV?oc=5
 - Đám cưới của 'thánh ăn' hơn 14 triệu người theo dõi sau 12 năm hẹn hò (Vietnam.vn) https://news.google.com/rss/articles/CBMimAFBVV95cUxQMW40VUhHNjRXbUJ3S1BBSDFWLWdqckQtWmQzYkJsaTV6VElybE9mMXZHTnZ5VjJfRnBuZFdIeXRFR0lONG1jdzFWdGF0OHFzQnl2UG1pQnpyOHV6OGdkSzRVd09mS0RLeG5Xc2MwTFNGWDMwV2Nja2F3N1NFQW5zM2lPbVNJQktJR1ZkeHZiM21tOWhXaDBOVw?oc=5
 - 데이브레이크 이원석, 전 아내 이혼 후 심경 최초 고백 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE1WUGxRU3ZiWGNzV1Rla0VGNHZndUVTSElKaUhzYWRqTFJpRmFHakR4enR0cTNkRVA2eEdqX3l1SzBvZ2x3M3BFYUJjOUJVb2QyUlNwelBuMHh4WVpjbFZqNWNBanZMTElWcWlWVnJn?oc=5
 - 이쯤되면 '열애설' 정면돌파...대성·허영지, 대놓고 손잡으며 '과감' 스킨십 [핫피플] (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxQR052eXVBY09CcEJtTGRocDJ3allOMVExYm9JVllfZFhHb2x0TUNYT3FDMEJLTHktek5TazlfQldnVkF0cjZCbldyaWQ1Q1A5VkUzdXZBMEJJYUhwaFRVVi1KR0dOYUxOTTR6MjUzVEg1SEpla1h4dldWdXpqWHVrX0F5TlVfVlk5dWdKS2U2ZXUzaWPSAacBQVVfeXFMTzRySHQ5eVdrUEFsWm5BLXl2X0d3TG9FYkVUN1A4UzQ4RTdwVm9uQmQ0NEl6T2R2a2hvSVRXRWdxWEkxLVQtQmQwOVhVX2JvQU9YNUJWWGxUcmhtbUw4c0FyTDhwVllhSGlHSGZHREFhNnFIZTEzS2NjbHZTX3I4NjhoMzZJV0daeU56WUFYdGlnM3NBRlZ2QlJDbGdwa1pndGI2aF9QM3c?oc=5
-- 양준혁, 23개월 딸 손녀 오해에 "내 딸이라고!" (사당귀) (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQdnpmY3haMnRoRDNvN0ctUHFfeFhzVXBkNXlNVGs3VmVSTV9Bcm55ajZlZDF3NWVJTVJReTBzMkljb1M0bF9kbW41NEdJbVY1MXlLc0lqa19hTlhvN1pFNw?oc=5
+- ‘겨울연가’, 영상과 라이브 음악으로 서울 무대에 다시 선다 (세계일보) https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xLWZSU0FQTkNSZ2I5STBkTlFGdEd0b0JyS0Q5cm5icmhzaUpHbjhGeXJMU0ZfTjk2TFRmZjBwNnVFR2Rkdm9yb3c2UWlmajhZ?oc=5
 - 드디어 첫방 날짜 떴다… 국내 팬들 '애타게' 기다린 한국 드라마 정체 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHMzU2THltOWJpV3lxd3pwakpIb19QZkhzTmVKQmJkX2czV3BoREl0X1h6WjFLX0t3RGpDVHBOZ0RZdmhiQTFhQ3E0N0pwd1hBWUh4UzBn?oc=5
 - '보검매직컬2' 박보검, 첫 웨딩 헤어 도전…엄지원 지원사격 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NN19sOUl1UTJnb3NCV2ZmTjE3RGI3WEJGM0dPLXdQZ0dfb0pvR1VtT0MxU0FCdVNxRG1JYUNqM1hFN1hUS1ZaV1l0ZWwwUDlYYlBzVy1zYmdDYkJQRlp0Snh3dGo4UQ?oc=5
 - '굿파트너2' 8회 시청률 16% 자체 최고…장나라 시즌2도 순항 (베타뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZbV9Dd05QbW1OR2ZhNVptZC1WeGY1aGw4eEExRDIwM0NfbE9wWVROS0M1cl9mYnhvMERKWW5vdmlLbWhRSF9BR1ByUURDTi1vMmdhQ2w4al9ackRTSzJ0M2JqRnY?oc=5
 - ♥이상순 살려낸 이효리, '참스승' 이었다.."학생이 자기 자신에게 돌아가게 돕는 선생님" (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxOa3RBZl9NaFVGZ0NmT0ZOWDdETXIyUWVtdUNuR2Y3ajBMTDUtNGRPdmdQMXRqSndSUXdEWVdDWG1JcHZxdDdMWkN1Rnk5THRVVDIyalVvV3VnOGZ3VDlQS05xcFdfaWhZZ0pBVXJfQzJvckxaQ0d4UWFBV21Pc1Z3U1Rya0VWZmpacXJDU2xxZ3dhMzTSAacBQVVfeXFMUFRzanJUQ2lwM1hyNzc2VVhmWDNIZ01Wdm1Cc1NCYWg4Q3A2eElQSEs5Z25xRVQ1dDVQQ2FJMWxhLUVyOVA3TTdiTVFXM0ZxOXhXMDN5SlZRSFp1aHNGMTNGMjF1VEpzSEdjZGlWblNPYTZmZXQ5ek95bGZwbFkxX1J0RXNpUnBST2MtbE9BY3lONnozYndpUVVEdkRXa2w0eVMzb2g0NUU?oc=5
-- 구성환, 예능으로 대박났지만..제2 송강호 꿈꾼다 “배우로서 목말라” (꽃분이 with구성환) (OSEN) https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qekt3VS1nQWZUVlNXZ2RORkxhNm1IYXlkZlVialRBMWdhNmE3aXdieFJ5QkpLX0pEdkdOd2pWOUhLZlJQT1k3OFh2LWdPX1JYMGRn?oc=5
-- ‘아는 형님’ 이승기, ‘1박 2일’ 회식 한 번도 못 갔다…알고 보니 매주 삼겹살 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5Z2JaVVNzRmR6eGRiV3hUWmxKWlNqTlRFZTYzelBCMHR5UWdxaWp6ZmFpa3VReUtmWGhPNG9aSTlheEZ1S3pjUlFYQUxobzNvMjhLZDBB?oc=5
-- 서울 사립대학원 사유화 의혹 전말은? (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE42dGlCcWxtejM4T293amdxcDhKaGlfdW92UFQxcnhlc0xoVU1rOEZYYXdZWVVKMVA0QmZtMnFqWHZlX1lTeW41Q3N4bVNYUVlZMjE0WGJmRDlhZEcxdG5TbDFweGJ5enpvRm5ITE5R?oc=5
-- 하하, 연이은 룰렛 역전에 1위서 4위 추락…결국 벌칙 당첨 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6OWxsYkpHREtxWWRGZVZrYjJyWUktcXlfNHNqVUhmRmZncjBMc284dmlTeF9fZURaVjFvalNqRmFzMlpJel9LWDdybGRmSTBxcm9HLUF0bzB3Y3JZYmU0VWs4Nm1iQQ?oc=5
-- 아일릿, '체포하겠어'로 음악방송 8관왕…활동 종료 후에도 1위 행진 (https://www.ppss.kr/) https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kb0NHeXdscmtGb1JrdWJ5bGR1VFdkdmhIOWhNT2QxaDZUMkpWWVVEckdSLTNERWEya3VLRW9CSDdXMDhTT1ktU1RveWJrN0xoNFFmemEyaW9RNDhDUERpX0dqWHk?oc=5
-- 황보라 아들, 하정우♥차정원 결혼 축하⋯"큰아빠 큰엄마!" (이투데이) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EdkRmbGI4ZHJaRGNvWkJNVHJ3MTdCUFFvVmliQ2Z6bVJaeXczaTJYOV9iSTE2MzBpdUZzdmRIMkRJOGN5eV90NXZtOXhTcHZYU0c5MQ?oc=5
-- [유석재의 돌발史전 2.0] 1993년 KBS ‘연개소문 실종 사건’의 전말 (조선일보) https://news.google.com/rss/articles/CBMilAFBVV95cUxQRkJTSXpOcUxsWV9lRm90TlJBbkVWUFE0LW95QjRYZUp0RXlwWmFHSFVsTlQ4WGczSXF2WV93T0w4SVJMdU5SRWdaalJWckxmU0thb1J3QWlTdEZRVjllaXF5RnI2MGZWdnBmOW9pRmUtVDBHM0FfeWMzYlltY3VVMi1wVEZXZWhDTHdCb0ZkM0RUM2lD?oc=5
-- 송년회·신년회 과식·소화불량 이겨낼 다이어트 해법은? (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE1HeVBoWkMteld3UHlpMWZRT21nZXB5R1dOVmdlWnFvSkZYZnp5TXdyZC12UkxJODRlUGNsQWRyaEZsQ2hLUzNkbE9ycWxqdmFLQTllRmxOQzFSMUtpZDhSSV9Xc2ZUVlhsX2hRQTRn?oc=5
-- [포토] 하정우 결혼식 참석하는 정이랑 김지민 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxOM3dkNVRWNXhfdmpZMVZWcXpLUEMyalV5Q3dvRGdqZnZIdlFOVHJJRDlmd2NKVGp3bFhSUURLaGVUTmstTFZVTk1XLU1PVDd6dW9Na29KMHF1c2RnZU1iWGhvMmdQbVFTT2hrbkpySE9Kb2VVbm9ZT0xvYUVzT3h2c2xwalA?oc=5
-- 딘딘, 의예과 학생 '딘딘은 딘딘' 모닝송 고백에 “기분 썩 좋진 않아” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tVU9TNVJHQ2phbm44d29MSmQ0ei11WnpRSmI2OXJRUEZnUENuLVROZUl3WVdtMDlGSzBGQ0wzaWJsbkJtTzhRV3l2OHJGOVl2ZHoxTFR2NU1kS2U2cWxTTHdPNzBQZw?oc=5
+- [연예] 요즘 카리나가 작정한 이유 (인벤) https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KOWNzVGNZN0JKODFZMlZxZnhrdWtFTTQzT2VfWjVDY09WZmtsZDlmX0xIenNLcDdIdklfbEVmTXREZ3o4b3E1MWw2QkZYWGxBWEJtRk1fVnFjVHF6RFJB?oc=5
+- 류화영 남편 직업 공개… 결혼 3개월 만에 전해졌다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xbDV0REJnYUNMSlI4cUczMV93aGdVOFlSZ0VSamZNeGdiWnA2eWt1MVotZWZfSDZ3emtXRzNpZ19rQ3I4aEcxdG1HOWo0bHZtWVhua1Rn?oc=5
+- 구성환, 예능으로 대박났지만..제2 송강호 꿈꾼다 “배우로서 목말라” (꽃분이 with구성환) (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TVTVISjMtY3luaktOd0o0aW9hSUdYZlcyN2F6eDFKdDJCTnZFeU1BSEFWN1hhNmJzV004cDlybjdZZEJoc1lqdmRKc1JQeE1HTGh2Mw?oc=5

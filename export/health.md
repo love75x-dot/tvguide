@@ -1,9 +1,9 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-13 22:08 (한국 시간)
+갱신: 2026-12-13 23:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 65건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈당** (질환·증상, 기사 22건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
-- **치매** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
+- **치매** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **단백질** (영양제, 기사 14건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **다이어트** (운동·생활, 기사 10건) · 많이 다룬 방향: 효능, 에 좋은
 - **혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
@@ -18,6 +18,8 @@
 - **갱년기** (질환·증상, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- 피부 건강을 위해 덤벨을 들어야 할 이유가 생겼습니다 (elle.co.kr) https://www.elle.co.kr/article/1914793
+- 화성시 만성 질환 집중관리로 심뇌혈관 질환 위험도 18.5% 감소 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3086711
 - 울산 남구, 비만 예방 관리사업 3년 연속 우수 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=588889
 - 급증하는 독감, 예방이 최선이다 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=588894
 - 폐암 5년 생존 후에도 CT 검사…사망률 34% 낮아 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=288605
@@ -46,5 +48,3 @@
 - 고용노동부 강원지청, 중대재해 예방 …공공부문 안전관리 책임 강화 주... (kado.net) https://www.kado.net/news/articleView.html?idxno=2091044
 - 비만약 쓰는 폐경 여성…체중감소 효과 있을까? (newsis.com) https://www.newsis.com/view/NISX20261211_0003905789
 - [진료실에서] 수면은 왜 중요할까요? (idaegu.com) https://www.idaegu.com/news/articleView.html?idxno=667691
-- 포항서 대체식품 글로벌 포럼…미래식품산업 발전 방향 모색 (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=564287
-- [사설] 울산 독감 비상, 예방 접종률 높일 실질적 방안 찾아야 (iusm.co.kr) https://www.iusm.co.kr/news/articleView.html?idxno=1071630

@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-13T22:08:36.269527+09:00",
+ "updated": "2026-12-13T23:10:46.091261+09:00",
  "all": [
   {
    "name": "삼성전자",
-   "count": 57,
+   "count": 55,
    "items": [
+    {
+     "title": "삼성전자, 16일부터 글로벌 전략회의",
+     "link": "https://zdnet.co.kr/view/?no=20261213223059",
+     "t": "2026-12-13T22:50:00+09:00",
+     "by": "zdnet.co.kr"
+    },
     {
      "title": "삼성전자, K-팹리스 리벨리온에 2억달러 투자 검토",
      "link": "https://zdnet.co.kr/view/?no=20261213201725",
@@ -28,12 +34,6 @@
      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306550",
      "t": "2026-12-13T20:14:00+09:00",
      "by": "financialpost.co.kr"
-    },
-    {
-     "title": "삼성전자, 'AI 팹리스' 리벨리온에 3천억 지분 투자 검토",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612130049&t=NN",
-     "t": "2026-12-13T20:13:00+09:00",
-     "by": "wowtv.co.kr"
     }
    ]
   },
@@ -41,6 +41,12 @@
    "name": "반도체",
    "count": 36,
    "items": [
+    {
+     "title": "SK하이닉스, GSA 아태 반도체 기업상 2년 연속 수상",
+     "link": "https://www.thedailypost.kr/news/articleView.html?idxno=117902",
+     "t": "2026-12-13T22:36:00+09:00",
+     "by": "thedailypost.kr"
+    },
     {
      "title": "SK하이닉스, 'GSA 어워즈 2026'서 우수 아시아 태평양 반도체 기업상 2년...",
      "link": "http://www.ttlnews.com/news/articleView.html?idxno=3171913",
@@ -64,18 +70,12 @@
      "link": "http://www.yonhapnewstv.co.kr/news/MYH20261213184155tRD",
      "t": "2026-12-13T18:42:00+09:00",
      "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "반도체 투톱, 대차거래 줄었지만 공매도는 엇갈려",
-     "link": "https://www.fnnews.com/news/202612131830570758",
-     "t": "2026-12-13T18:32:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   },
   {
    "name": "모두",
-   "count": 28,
+   "count": 27,
    "items": [
     {
      "title": "국산 AI ‘모두의 AI ’ 3종 오는 15일 출시",
@@ -114,6 +114,12 @@
    "count": 20,
    "items": [
     {
+     "title": "SK하이닉스, GSA 아태 반도체 기업상 2년 연속 수상",
+     "link": "https://www.thedailypost.kr/news/articleView.html?idxno=117902",
+     "t": "2026-12-13T22:36:00+09:00",
+     "by": "thedailypost.kr"
+    },
+    {
      "title": "SK하이닉스, 'GSA 어워즈 2026'서 우수 아시아 태평양 반도체 기업상 2년...",
      "link": "http://www.ttlnews.com/news/articleView.html?idxno=3171913",
      "t": "2026-12-13T22:08:00+09:00",
@@ -136,19 +142,31 @@
      "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91397",
      "t": "2026-12-13T17:12:00+09:00",
      "by": "industrynews.co.kr"
-    },
-    {
-     "title": "삼성전자·SK하이닉스 시총 비중 44.6%… 7개월 만에 최저",
-     "link": "https://biz.chosun.com/stock/stock_general/2026/12/13/CN7F3K7OU5EXHPBFNV2RDYYVRM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-13T16:46:00+09:00",
-     "by": "biz.chosun.com"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 21,
+   "count": 22,
    "items": [
+    {
+     "title": "티오리 ‘진트(Xint)’ 팀, 글로벌 클라우드 해킹 대회 ‘제로데이 클라...",
+     "link": "https://sports.khan.co.kr/article/202612132238003?pt=nv",
+     "t": "2026-12-13T22:39:00+09:00",
+     "by": "sports.khan.co.kr"
+    },
+    {
+     "title": "그린피스도 메타엠 해킹 피해…위탁업무 종료 2년 지나도록 상담 이력 ...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210214",
+     "t": "2026-12-13T22:34:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "나이스 정보 통신, 해킹 으로 개인정보 4만5,980건 유출 …임직원 ID·비밀번...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210213",
+     "t": "2026-12-13T22:24:00+09:00",
+     "by": "dailysecu.com"
+    },
     {
      "title": "[사설] 해킹 · 개인정보 유출 잇따르는데 보안 투자는 뒷전",
      "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20261214.22023004266",
@@ -160,24 +178,6 @@
      "link": "https://www.donga.com/news/Inter/article/all/20261213/135189885/1",
      "t": "2026-12-13T19:22:00+09:00",
      "by": "donga.com"
-    },
-    {
-     "title": "“ 해킹 방어 AI로 해야… 에이전트 행위 관리 기준 필요”",
-     "link": "https://biz.chosun.com/stock/finance/2026/12/13/ZFF7RPGCE5AZZBHUDGVJ5SYDG4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-13T19:01:00+09:00",
-     "by": "biz.chosun.com"
-    },
-    {
-     "title": "마이크로소프트, AI 해킹 도구 악용한 ASP.NET·IIS 취약점 공격 경고",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722263",
-     "t": "2026-12-13T17:48:00+09:00",
-     "by": "digitaltoday.co.kr"
-    },
-    {
-     "title": "美 공공·금융 덮친 'AI 해킹 공포'…메릴랜드 비상사태에 트럼프 긴급...",
-     "link": "https://www.hankookilbo.com/news/article/A2026121310590000103?did=NA",
-     "t": "2026-12-13T15:04:00+09:00",
-     "by": "hankookilbo.com"
     }
    ]
   },
@@ -185,6 +185,12 @@
    "name": "유출",
    "count": 18,
    "items": [
+    {
+     "title": "나이스 정보 통신, 해킹 으로 개인정보 4만5,980건 유출 …임직원 ID·비밀번...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210213",
+     "t": "2026-12-13T22:24:00+09:00",
+     "by": "dailysecu.com"
+    },
     {
      "title": "갤럭시 Z 폴드9·울트라 해외 모델번호 SM-F981B·F986B 유출…2종 체제 ...",
      "link": "https://www.wikitree.co.kr/articles/1182895",
@@ -208,12 +214,6 @@
      "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94323",
      "t": "2026-12-13T16:20:00+09:00",
      "by": "thereport.co.kr"
-    },
-    {
-     "title": "잇따르는 개인정보 유출 사고… 개인정보 위 조사 인력 43% 증원",
-     "link": "https://www.news2day.co.kr/article/20261213500081",
-     "t": "2026-12-13T15:20:00+09:00",
-     "by": "news2day.co.kr"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:08:36.269527+09:00",
+ "updated": "2026-12-13T23:10:46.091261+09:00",
  "hot": [
   {
    "name": "넥쏘",
@@ -28,28 +28,18 @@
    "why": []
   },
   {
-   "name": "스타리아",
-   "count": 3,
-   "prev": 3,
-   "rise": -6,
+   "name": "모델 3",
+   "count": 2,
+   "prev": 2,
+   "rise": -1,
    "moto": false,
-   "why": [
-    "출시"
-   ]
+   "why": []
   },
   {
    "name": "셀토스",
    "count": 2,
    "prev": 0,
    "rise": -1,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "G90",
-   "count": 2,
-   "prev": 14,
-   "rise": 358,
    "moto": false,
    "why": []
   },
@@ -66,6 +56,14 @@
    "count": 2,
    "prev": 2,
    "rise": -3,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "스타리아",
+   "count": 2,
+   "prev": 3,
+   "rise": -6,
    "moto": false,
    "why": []
   },
@@ -104,6 +102,14 @@
    "moto": false
   },
   {
+   "name": "스타리아",
+   "status": "out",
+   "date": "2026-12-10",
+   "title": "현대 차, 일본에 전기 스타리아 출시 …560km 주행으로 법인 시장 공략",
+   "link": "https://www.g-enews.com/view.php?ud=202612092014443952bd56fbc3c_1",
+   "moto": false
+  },
+  {
    "name": "G90",
    "status": "out",
    "date": "2026-12-10",
@@ -117,14 +123,6 @@
    "date": "2026-12-10",
    "title": "내달 출시 '렉스턴 PHEV'…KGM '택갈이' 시선에 기술로 답했다",
    "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906272",
-   "moto": false
-  },
-  {
-   "name": "스타리아",
-   "status": "out",
-   "date": "2026-12-13",
-   "title": "현대 차, 일본서 전기 미니밴 ‘스타리아’ 출시 …최대 560㎞ 주행",
-   "link": "https://www.theguru.co.kr/news/article.html?no=110984",
    "moto": false
   }
  ]

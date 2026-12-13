@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-13T22:08:36.269527+09:00",
+ "updated": "2026-12-13T23:10:46.091261+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 235,
+   "count": 234,
    "angles": [
     "방법",
     "추천"
    ],
    "items": [
+    {
+     "title": "한컴그룹 청리움, 김장 나눔 행사 개최…지역사회에 김치 1500kg 기부",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513617",
+     "t": "2026-12-13T22:26:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
     {
      "title": "삼성중공업, 지역사회에 6,500포기 김장 나눔",
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737443&ref=A",
@@ -33,19 +39,13 @@
      "link": "http://www.gnmaeil.com/news/articleView.html?idxno=600807",
      "t": "2026-12-13T21:26:00+09:00",
      "by": "gnmaeil.com"
-    },
-    {
-     "title": "하동 금성면, 14년째 김장 김치 나눔 이어가",
-     "link": "http://www.gnmaeil.com/news/articleView.html?idxno=600830",
-     "t": "2026-12-13T21:26:00+09:00",
-     "by": "gnmaeil.com"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 66,
+   "count": 65,
    "angles": [
     "주의",
     "추천",
@@ -124,6 +124,44 @@
    ]
   },
   {
+   "name": "관리비",
+   "kind": "생활비·절약",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "[탐사기획] 관리비 제대로 걷고 제대로 쓰고 있는가 ⑦-2 접속기록 요구...",
+     "link": "http://www.knpnews.com/news/articleView.html?idxno=35003",
+     "t": "2026-12-13T22:38:00+09:00",
+     "by": "knpnews.com"
+    },
+    {
+     "title": "[단독] 41억 쏟은 인천 9경 ‘빛의 거리’ 내년 불 꺼지나…연간 관리비...",
+     "link": "https://www.kyeonggi.com/article/20261207580347",
+     "t": "2026-12-12T17:02:00+09:00",
+     "by": "kyeonggi.com"
+    },
+    {
+     "title": "\"아파트 관리비 문제, 관심 갖는 게 해결의 출발점\"",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293541&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "t": "2026-12-11T17:21:00+09:00",
+     "by": "ohmynews.com"
+    },
+    {
+     "title": "\"제주 자연자산 관리비 320억.. 수입의 2배 넘어\"",
+     "link": "https://www.jibs.co.kr/news/articles/articlesDetail/68551?feed=na",
+     "t": "2026-12-11T15:54:00+09:00",
+     "by": "jibs.co.kr"
+    },
+    {
+     "title": "체납 관리비 청구, 관리단집회 결의 없이도 가능",
+     "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170247",
+     "t": "2026-12-11T08:14:00+09:00",
+     "by": "hapt.co.kr"
+    }
+   ]
+  },
+  {
    "name": "동파",
    "kind": "계절 살림",
    "count": 5,
@@ -198,38 +236,6 @@
      "link": "https://www.nongmin.com/article/20261210500526",
      "t": "2026-12-11T14:02:00+09:00",
      "by": "nongmin.com"
-    }
-   ]
-  },
-  {
-   "name": "관리비",
-   "kind": "생활비·절약",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "[단독] 41억 쏟은 인천 9경 ‘빛의 거리’ 내년 불 꺼지나…연간 관리비...",
-     "link": "https://www.kyeonggi.com/article/20261207580347",
-     "t": "2026-12-12T17:02:00+09:00",
-     "by": "kyeonggi.com"
-    },
-    {
-     "title": "\"아파트 관리비 문제, 관심 갖는 게 해결의 출발점\"",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293541&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "t": "2026-12-11T17:21:00+09:00",
-     "by": "ohmynews.com"
-    },
-    {
-     "title": "\"제주 자연자산 관리비 320억.. 수입의 2배 넘어\"",
-     "link": "https://www.jibs.co.kr/news/articles/articlesDetail/68551?feed=na",
-     "t": "2026-12-11T15:54:00+09:00",
-     "by": "jibs.co.kr"
-    },
-    {
-     "title": "체납 관리비 청구, 관리단집회 결의 없이도 가능",
-     "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170247",
-     "t": "2026-12-11T08:14:00+09:00",
-     "by": "hapt.co.kr"
     }
    ]
   },

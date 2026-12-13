@@ -1,12 +1,12 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-13 22:08 (한국 시간)
+갱신: 2026-12-13 23:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 235건) · 많이 다룬 방향: 방법, 추천
-- **난방** (계절 살림, 기사 66건) · 많이 다룬 방향: 주의, 추천, 방법, 절약
+- **김장** (계절 살림, 기사 234건) · 많이 다룬 방향: 방법, 추천
+- **난방** (계절 살림, 기사 65건) · 많이 다룬 방향: 주의, 추천, 방법, 절약
 - **가습기** (계절 살림, 기사 14건)
+- **관리비** (생활비·절약, 기사 5건)
 - **동파** (계절 살림, 기사 5건)
 - **보일러** (계절 살림, 기사 5건) · 많이 다룬 방향: 방법
-- **관리비** (생활비·절약, 기사 4건)
 - **트리** (인테리어·가구, 기사 4건) · 많이 다룬 방향: 추천
 - **결로** (청소·세탁, 기사 3건)
 - **곰팡이** (청소·세탁, 기사 3건)
@@ -33,6 +33,8 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- [탐사기획] 관리비 제대로 걷고 제대로 쓰고 있는가 ⑦-2 접속기록 요구... (knpnews.com) http://www.knpnews.com/news/articleView.html?idxno=35003
+- 한컴그룹 청리움, 김장 나눔 행사 개최…지역사회에 김치 1500kg 기부 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=513617
 - [위키꿀팁] '철사 옷걸이'를 대어 보세요…찌릿한 정전기가 줄어듭니다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182894
 - 삼성중공업, 지역사회에 6,500포기 김장 나눔 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737443&ref=A
 - 에쓰오일, 울산 취약계층 난방 비 1억 기탁 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=588919
@@ -51,5 +53,3 @@
 - “이란 에너지난…최대 쇼핑몰 가스 중단·학교도 온라인 수업” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737376&ref=A
 - 청구라이온스클럽, 남구 봉덕3동에 김장 김치 160박스 기탁 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=633295
 - 국제로타리 3630지구 포항은하수RC, 연말 맞이 ‘사랑의 김장 나눔 봉사... (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=633299
-- "에너지난 이란 최대 쇼핑몰 가스 끊겼다"…학교도 온라인 수업 (yna.co.kr) https://www.yna.co.kr/view/AKR20261213047400108?input=1195m
-- 빨아도 누런 베갯잇 '이렇게' 써보세요… 살림살이 여기저기 요긴합니다... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181343

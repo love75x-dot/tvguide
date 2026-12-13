@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-13 20:08 (한국 시간)
+갱신: 2026-12-13 21:10 (한국 시간)
 ## 지금 뜨는 요리
 - **반전** (편스토랑)
 - **만능김치양념** (편스토랑)
@@ -21,5 +21,3 @@
 - ' 편스토랑 ' 차승원, 김치 담그다 떠올린 故 장모⋯"밝은 이야기 해!" 울... (etoday.co.kr) https://www.etoday.co.kr/news/view/2659608
 - ' 편스토랑 ' 차승원, 집밥마스터 된 반전 이유 "학생때부터 요리...좋아서... (joynews24.com) http://www.joynews24.com/view/2036289
 - 차승원, 만능 김치 양념 레시피 …생강 깜빡하고 '머쓱' (news1.kr) https://www.news1.kr/entertain/broadcast-tv/6383232
-- ' 편스토랑 ' 차승원 "요리 너무 신나, 집사람 입이 고급" [TV캡처] (stoo.com) http://www.stoo.com/article.php?aid=110320866648
-- 차승원, ' 편스토랑 - 집밥 프로젝트' 출격… "제가 해서 먹는 요리들로 ... (tvdaily.co.kr) http://www.tvdaily.co.kr/read.php3?aid=17969034311813131019

@@ -430,7 +430,7 @@
     }
    ],
    "first": "00:08",
-   "last": "20:08",
+   "last": "21:10",
    "best": 1,
    "hours": [
     "00:08",
@@ -454,7 +454,8 @@
     "17:08",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
@@ -462,7 +463,7 @@
    ],
    "now": {
     "nate_pop": 18,
-    "nate_int": 15
+    "nate_int": 16
    },
    "count": 23,
    "inrank": true
@@ -843,11 +844,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 41
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c14",
@@ -997,7 +996,7 @@
     }
    ],
    "first": "00:08",
-   "last": "20:08",
+   "last": "21:10",
    "best": 2,
    "hours": [
     "00:08",
@@ -1021,15 +1020,16 @@
     "17:08",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 28,
-    "nate_int": 28
+    "nate_pop": 23,
+    "nate_int": 25
    },
    "count": 3,
    "inrank": true
@@ -1185,7 +1185,7 @@
     }
    ],
    "first": "00:08",
-   "last": "20:08",
+   "last": "21:10",
    "best": 4,
    "hours": [
     "00:08",
@@ -1199,7 +1199,8 @@
     "08:10",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
@@ -1207,7 +1208,7 @@
    ],
    "now": {
     "nate_pop": 9,
-    "nate_int": 8
+    "nate_int": 11
    },
    "count": 2,
    "inrank": true
@@ -1542,12 +1543,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_pop": 17,
-    "nate_int": 25
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c30",
@@ -1592,35 +1590,45 @@
    "id": "c31",
    "title": "1월 결혼 앞두고 얼굴형 180도 바뀐 30기 옥순…\"안면거상 아님\"",
    "titles": [
-    "1월 결혼 앞두고 얼굴형 180도 바뀐 30기 옥순…\"안면거상 아님\""
+    "1월 결혼 앞두고 얼굴형 180도 바뀐 30기 옥순…\"안면거상 아님\"",
+    "김승현, 딸 결혼 앞두고 전처 언급…\"상견례, 친母 불러야 하나 고민\" (광..."
    ],
    "links": [
-    "https://news.nate.com/view/20261212n01232"
+    "https://news.nate.com/view/20261212n01232",
+    "https://news.nate.com/view/20261213n14660"
    ],
    "articles": [
     {
      "title": "1월 결혼 앞두고 얼굴형 180도 바뀐 30기 옥순…\"안면거상 아님\"",
      "link": "https://news.nate.com/view/20261212n01232",
      "media": "마이데일리"
+    },
+    {
+     "title": "김승현, 딸 결혼 앞두고 전처 언급…\"상견례, 친母 불러야 하나 고민\" (광...",
+     "link": "https://news.nate.com/view/20261213n14660",
+     "media": "OSEN"
     }
    ],
    "first": "00:08",
-   "last": "05:10",
-   "best": 41,
+   "last": "21:10",
+   "best": 34,
    "hours": [
     "00:08",
     "01:08",
     "02:08",
     "03:10",
     "04:10",
-    "05:10"
+    "05:10",
+    "21:10"
    ],
    "srcs": [
     "nate_int"
    ],
-   "now": {},
-   "count": 1,
-   "inrank": false
+   "now": {
+    "nate_int": 34
+   },
+   "count": 2,
+   "inrank": true
   },
   {
    "id": "c32",
@@ -2130,7 +2138,7 @@
     }
    ],
    "first": "05:10",
-   "last": "20:08",
+   "last": "21:10",
    "best": 15,
    "hours": [
     "05:10",
@@ -2143,15 +2151,15 @@
     "17:08",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 29,
-    "nate_int": 26
+    "nate_int": 38
    },
    "count": 2,
    "inrank": true
@@ -2256,7 +2264,11 @@
     "\"과분한 사랑 평생 돌려드릴 것\"…하정우♥차정원, 오늘(13일) 결혼 직후 ...",
     "하정우·차정원 웨딩 화보 첫 공개 \"많은 분들의 축하 속, 식 올린다\"",
     "하정우♥차정원, 철통 보안 속 비공개 결혼식…유재석·임영웅 하객 ...",
-    "윤계상, 부인 손 꼭 잡고 결혼식 왔어요~ (하정우+차정원 결혼식)[포토엔H..."
+    "윤계상, 부인 손 꼭 잡고 결혼식 왔어요~ (하정우+차정원 결혼식)[포토엔H...",
+    "하정우♥차정원 결혼식, 유재석·고현정·임영웅까지…시상식급 하객 ...",
+    "'300억 CEO 아내♥' 에스코트하는 윤계상 실존…손 꼭 잡고 하정우 결혼...",
+    "[사진]하정우-차정원 결혼식 참석하는 방민아",
+    "[사진]차주영, 하정우-차정원 결혼 축하하러 왔어요"
    ],
    "links": [
     "https://news.nate.com/view/20261213n02363",
@@ -2268,7 +2280,11 @@
     "https://news.nate.com/view/20261213n10856",
     "https://news.nate.com/view/20261213n10921",
     "https://news.nate.com/view/20261213n13198",
-    "https://news.nate.com/view/20261213n13185"
+    "https://news.nate.com/view/20261213n13185",
+    "https://news.nate.com/view/20261213n13878",
+    "https://news.nate.com/view/20261213n14565",
+    "https://news.nate.com/view/20261213n13876",
+    "https://news.nate.com/view/20261213n14108"
    ],
    "articles": [
     {
@@ -2320,10 +2336,30 @@
      "title": "윤계상, 부인 손 꼭 잡고 결혼식 왔어요~ (하정우+차정원 결혼식)[포토엔H...",
      "link": "https://news.nate.com/view/20261213n13185",
      "media": "뉴스엔"
+    },
+    {
+     "title": "하정우♥차정원 결혼식, 유재석·고현정·임영웅까지…시상식급 하객 ...",
+     "link": "https://news.nate.com/view/20261213n13878",
+     "media": "엑스포츠뉴스"
+    },
+    {
+     "title": "'300억 CEO 아내♥' 에스코트하는 윤계상 실존…손 꼭 잡고 하정우 결혼...",
+     "link": "https://news.nate.com/view/20261213n14565",
+     "media": "OSEN"
+    },
+    {
+     "title": "[사진]하정우-차정원 결혼식 참석하는 방민아",
+     "link": "https://news.nate.com/view/20261213n13876",
+     "media": "OSEN"
+    },
+    {
+     "title": "[사진]차주영, 하정우-차정원 결혼 축하하러 왔어요",
+     "link": "https://news.nate.com/view/20261213n14108",
+     "media": "OSEN"
     }
    ],
    "first": "08:10",
-   "last": "20:08",
+   "last": "21:10",
    "best": 1,
    "hours": [
     "08:10",
@@ -2339,7 +2375,8 @@
     "17:08",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
@@ -2349,7 +2386,7 @@
     "nate_pop": 2,
     "nate_int": 2
    },
-   "count": 10,
+   "count": 14,
    "inrank": true
   },
   {
@@ -2425,7 +2462,7 @@
     }
    ],
    "first": "08:10",
-   "last": "20:08",
+   "last": "21:10",
    "best": 1,
    "hours": [
     "08:10",
@@ -2440,7 +2477,8 @@
     "16:08",
     "17:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
@@ -2779,7 +2817,7 @@
     }
    ],
    "first": "09:00",
-   "last": "20:08",
+   "last": "21:10",
    "best": 5,
    "hours": [
     "09:00",
@@ -2793,7 +2831,8 @@
     "17:08",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_int",
@@ -2801,7 +2840,7 @@
    ],
    "now": {
     "nate_pop": 15,
-    "nate_int": 17
+    "nate_int": 19
    },
    "count": 1,
    "inrank": true
@@ -2874,7 +2913,7 @@
     }
    ],
    "first": "10:08",
-   "last": "20:08",
+   "last": "21:10",
    "best": 1,
    "hours": [
     "10:08",
@@ -2887,14 +2926,15 @@
     "17:08",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 40
+    "nate_int": 37
    },
    "count": 3,
    "inrank": true
@@ -2916,7 +2956,7 @@
     }
    ],
    "first": "10:08",
-   "last": "20:08",
+   "last": "21:10",
    "best": 3,
    "hours": [
     "10:08",
@@ -2929,14 +2969,14 @@
     "17:08",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 27,
     "nate_int": 24
    },
    "count": 1,
@@ -3038,11 +3078,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 33
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c67",
@@ -3094,7 +3132,7 @@
     }
    ],
    "first": "11:08",
-   "last": "20:08",
+   "last": "21:10",
    "best": 14,
    "hours": [
     "11:08",
@@ -3106,15 +3144,15 @@
     "17:08",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 31
+    "nate_int": 33
    },
    "count": 1,
    "inrank": true
@@ -3174,7 +3212,7 @@
     }
    ],
    "first": "12:10",
-   "last": "20:08",
+   "last": "21:10",
    "best": 4,
    "hours": [
     "12:10",
@@ -3185,14 +3223,15 @@
     "17:08",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 43
+    "nate_int": 42
    },
    "count": 1,
    "inrank": true
@@ -3214,7 +3253,7 @@
     }
    ],
    "first": "12:10",
-   "last": "20:08",
+   "last": "21:10",
    "best": 22,
    "hours": [
     "12:10",
@@ -3225,14 +3264,16 @@
     "17:08",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 36
+    "nate_pop": 27,
+    "nate_int": 28
    },
    "count": 1,
    "inrank": true
@@ -3290,7 +3331,7 @@
     }
    ],
    "first": "13:10",
-   "last": "20:08",
+   "last": "21:10",
    "best": 3,
    "hours": [
     "13:10",
@@ -3300,14 +3341,15 @@
     "17:08",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 34
+    "nate_int": 41
    },
    "count": 1,
    "inrank": true
@@ -3336,7 +3378,7 @@
     }
    ],
    "first": "13:10",
-   "last": "20:08",
+   "last": "21:10",
    "best": 15,
    "hours": [
     "13:10",
@@ -3344,14 +3386,15 @@
     "15:08",
     "16:08",
     "17:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 44
+    "nate_int": 35
    },
    "count": 2,
    "inrank": true
@@ -3373,7 +3416,7 @@
     }
    ],
    "first": "13:10",
-   "last": "20:08",
+   "last": "21:10",
    "best": 8,
    "hours": [
     "13:10",
@@ -3383,15 +3426,16 @@
     "17:08",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 16
+    "nate_pop": 21,
+    "nate_int": 17
    },
    "count": 1,
    "inrank": true
@@ -3420,7 +3464,7 @@
     }
    ],
    "first": "14:10",
-   "last": "20:08",
+   "last": "21:10",
    "best": 2,
    "hours": [
     "14:10",
@@ -3429,15 +3473,16 @@
     "17:08",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 9
+    "nate_pop": 14,
+    "nate_int": 13
    },
    "count": 2,
    "inrank": true
@@ -3459,7 +3504,7 @@
     }
    ],
    "first": "14:10",
-   "last": "20:08",
+   "last": "21:10",
    "best": 4,
    "hours": [
     "14:10",
@@ -3468,14 +3513,15 @@
     "17:08",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 30
+    "nate_int": 39
    },
    "count": 1,
    "inrank": true
@@ -3527,7 +3573,7 @@
     }
    ],
    "first": "15:08",
-   "last": "20:08",
+   "last": "21:10",
    "best": 3,
    "hours": [
     "15:08",
@@ -3535,15 +3581,16 @@
     "17:08",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 30,
-    "nate_int": 29
+    "nate_pop": 26,
+    "nate_int": 27
    },
    "count": 1,
    "inrank": true
@@ -3595,22 +3642,23 @@
     }
    ],
    "first": "16:08",
-   "last": "20:08",
+   "last": "21:10",
    "best": 1,
    "hours": [
     "16:08",
     "17:08",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 7
+    "nate_pop": 11,
+    "nate_int": 9
    },
    "count": 1,
    "inrank": true
@@ -3678,11 +3726,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 49
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c84",
@@ -3701,14 +3747,15 @@
     }
    ],
    "first": "16:08",
-   "last": "20:08",
+   "last": "21:10",
    "best": 14,
    "hours": [
     "16:08",
     "17:08",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
@@ -3716,7 +3763,7 @@
    ],
    "now": {
     "nate_pop": 25,
-    "nate_int": 27
+    "nate_int": 26
    },
    "count": 1,
    "inrank": true
@@ -3770,21 +3817,22 @@
     }
    ],
    "first": "17:08",
-   "last": "20:08",
+   "last": "21:10",
    "best": 5,
    "hours": [
     "17:08",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 10
+    "nate_pop": 20,
+    "nate_int": 22
    },
    "count": 1,
    "inrank": true
@@ -3806,21 +3854,22 @@
     }
    ],
    "first": "17:08",
-   "last": "20:08",
+   "last": "21:10",
    "best": 8,
    "hours": [
     "17:08",
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 18
+    "nate_pop": 17,
+    "nate_int": 20
    },
    "count": 1,
    "inrank": true
@@ -3842,20 +3891,21 @@
     }
    ],
    "first": "18:08",
-   "last": "20:08",
+   "last": "21:10",
    "best": 2,
    "hours": [
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
-    "nate_int": 4
+    "nate_pop": 7,
+    "nate_int": 7
    },
    "count": 1,
    "inrank": true
@@ -3877,20 +3927,21 @@
     }
    ],
    "first": "18:08",
-   "last": "20:08",
+   "last": "21:10",
    "best": 7,
    "hours": [
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 16,
-    "nate_int": 14
+    "nate_pop": 22,
+    "nate_int": 18
    },
    "count": 1,
    "inrank": true
@@ -3912,20 +3963,20 @@
     }
    ],
    "first": "18:08",
-   "last": "20:08",
+   "last": "21:10",
    "best": 12,
    "hours": [
     "18:08",
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 22
+    "nate_int": 36
    },
    "count": 1,
    "inrank": true
@@ -3947,19 +3998,20 @@
     }
    ],
    "first": "19:08",
-   "last": "20:08",
+   "last": "21:10",
    "best": 10,
    "hours": [
     "19:08",
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 12,
-    "nate_int": 12
+    "nate_pop": 16,
+    "nate_int": 15
    },
    "count": 1,
    "inrank": true
@@ -4010,18 +4062,19 @@
     }
    ],
    "first": "20:08",
-   "last": "20:08",
+   "last": "21:10",
    "best": 3,
    "hours": [
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3,
-    "nate_int": 3
+    "nate_pop": 6,
+    "nate_int": 6
    },
    "count": 1,
    "inrank": true
@@ -4050,18 +4103,19 @@
     }
    ],
    "first": "20:08",
-   "last": "20:08",
-   "best": 11,
+   "last": "21:10",
+   "best": 4,
    "hours": [
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
-    "nate_int": 13
+    "nate_pop": 4,
+    "nate_int": 5
    },
    "count": 2,
    "inrank": true
@@ -4070,31 +4124,39 @@
    "id": "c95",
    "title": "[TD포토] 김태리 '시선잡는 하객룩'",
    "titles": [
-    "[TD포토] 김태리 '시선잡는 하객룩'"
+    "[TD포토] 김태리 '시선잡는 하객룩'",
+    "차주영, 셀럽 느낌 물씬 나는 하객룩 (하정우+차정원 결혼식)[포토엔HD]"
    ],
    "links": [
-    "https://news.nate.com/view/20261213n13423"
+    "https://news.nate.com/view/20261213n13423",
+    "https://news.nate.com/view/20261213n13905"
    ],
    "articles": [
     {
      "title": "[TD포토] 김태리 '시선잡는 하객룩'",
      "link": "https://news.nate.com/view/20261213n13423",
      "media": "티브이데일리"
+    },
+    {
+     "title": "차주영, 셀럽 느낌 물씬 나는 하객룩 (하정우+차정원 결혼식)[포토엔HD]",
+     "link": "https://news.nate.com/view/20261213n13905",
+     "media": "뉴스엔"
     }
    ],
    "first": "20:08",
-   "last": "20:08",
+   "last": "21:10",
    "best": 35,
    "hours": [
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 35
+    "nate_int": 46
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -4114,16 +4176,19 @@
     }
    ],
    "first": "20:08",
-   "last": "20:08",
-   "best": 48,
+   "last": "21:10",
+   "best": 28,
    "hours": [
-    "20:08"
+    "20:08",
+    "21:10"
    ],
    "srcs": [
-    "nate_int"
+    "nate_int",
+    "nate_pop"
    ],
    "now": {
-    "nate_int": 48
+    "nate_pop": 28,
+    "nate_int": 29
    },
    "count": 1,
    "inrank": true
@@ -4153,8 +4218,132 @@
    "srcs": [
     "nate_int"
    ],
+   "now": {},
+   "count": 1,
+   "inrank": false
+  },
+  {
+   "id": "c98",
+   "title": "하하, 영포티 금지 목록 언급…MZ들에 분노 \"나이 먹어봐\" (런닝맨)",
+   "titles": [
+    "하하, 영포티 금지 목록 언급…MZ들에 분노 \"나이 먹어봐\" (런닝맨)"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261213n13190"
+   ],
+   "articles": [
+    {
+     "title": "하하, 영포티 금지 목록 언급…MZ들에 분노 \"나이 먹어봐\" (런닝맨)",
+     "link": "https://news.nate.com/view/20261213n13190",
+     "media": "엑스포츠뉴스"
+    }
+   ],
+   "first": "21:10",
+   "last": "21:10",
+   "best": 12,
+   "hours": [
+    "21:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
    "now": {
-    "nate_int": 50
+    "nate_pop": 12,
+    "nate_int": 12
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c99",
+   "title": "차주영, 조용히 시선 강탈 (하정우+차정원 결혼식)[포토엔HD]",
+   "titles": [
+    "차주영, 조용히 시선 강탈 (하정우+차정원 결혼식)[포토엔HD]"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261213n13906"
+   ],
+   "articles": [
+    {
+     "title": "차주영, 조용히 시선 강탈 (하정우+차정원 결혼식)[포토엔HD]",
+     "link": "https://news.nate.com/view/20261213n13906",
+     "media": "뉴스엔"
+    }
+   ],
+   "first": "21:10",
+   "last": "21:10",
+   "best": 44,
+   "hours": [
+    "21:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 44
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c100",
+   "title": "나빌레라는 이사배였다…판정단 예측 적중('복면가왕')[셀럽캡처]",
+   "titles": [
+    "나빌레라는 이사배였다…판정단 예측 적중('복면가왕')[셀럽캡처]"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261213n14063"
+   ],
+   "articles": [
+    {
+     "title": "나빌레라는 이사배였다…판정단 예측 적중('복면가왕')[셀럽캡처]",
+     "link": "https://news.nate.com/view/20261213n14063",
+     "media": "셀럽미디어"
+    }
+   ],
+   "first": "21:10",
+   "last": "21:10",
+   "best": 47,
+   "hours": [
+    "21:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 47
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c101",
+   "title": "'54세' 염정아, 살 찌고 달라진 얼굴…\"올라갔던 눈매 점점 내려와\"",
+   "titles": [
+    "'54세' 염정아, 살 찌고 달라진 얼굴…\"올라갔던 눈매 점점 내려와\""
+   ],
+   "links": [
+    "https://news.nate.com/view/20261213n12309"
+   ],
+   "articles": [
+    {
+     "title": "'54세' 염정아, 살 찌고 달라진 얼굴…\"올라갔던 눈매 점점 내려와\"",
+     "link": "https://news.nate.com/view/20261213n12309",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "21:10",
+   "last": "21:10",
+   "best": 48,
+   "hours": [
+    "21:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 48
    },
    "count": 1,
    "inrank": true
@@ -4336,9 +4525,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "21:10",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-13T20:08:35.540819+09:00",
+ "updated": "2026-12-13T21:10:47.008763+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

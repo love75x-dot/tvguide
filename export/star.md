@@ -1,18 +1,16 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-13 20:08 (한국 시간)
+갱신: 2026-12-13 21:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 변우석→유재석·김종국 총출동…지예은♥바타, '연말 시상식' 방불케 한 ... (기사 23건) https://news.nate.com/view/20261212n09731
-- 김혜윤 母 상간남, 권해효였다…충격 엔딩(굿파트너2) [종합] (기사 2건) https://news.nate.com/view/20261212n10452
 - '나솔' 34기 영자, 쌍꺼풀 수술 후기 사진에 소환…"거꾸로 봐도 영자님" (기사 3건) https://news.nate.com/view/20261212n08701
 - '연하남♥' 김새롬, 재혼 한 달 만에 시어머니에 사과…왜? "죄송합니다" (기사 2건) https://news.nate.com/view/20261212n10070
-- 손예진, 244억 강남 빌딩 결국 일냈다…반년 공실 끝내고 피부과 통임대 (기사 2건) https://news.nate.com/view/20261212n07051
+- 1월 결혼 앞두고 얼굴형 180도 바뀐 30기 옥순…"안면거상 아님" (기사 2건) https://news.nate.com/view/20261212n01232
 - 태혜지만 있나? 김희선, '왕리본'도 굴욕없다…50세 중 제일 예뻐 [★해시... (기사 2건) https://news.nate.com/view/20261212n05707
-- 하정우♥차정원, 10년 열애 끝 오늘(13일) 신라호텔서 결혼…주지훈김... (기사 10건) https://news.nate.com/view/20261213n02363
+- 하정우♥차정원, 10년 열애 끝 오늘(13일) 신라호텔서 결혼…주지훈김... (기사 14건) https://news.nate.com/view/20261213n02363
 - 18기 영철 "여름에 여자친구 생겨…내년 5월 결혼" 깜짝 발표 (벙벙튜... (기사 3건) https://news.nate.com/view/20261213n01657
 - '필러 다 녹인' 제시, 6개월만 다른 사람 됐네…"가슴 성형 고백은 실수" [... (기사 1건) https://news.nate.com/view/20261213n02515
 - 대성·허영지, 열애설 부인하더니…강지영 뒤에서 몰래 손잡았다 (기사 3건) https://news.nate.com/view/20261213n03261
 - "남자들 기죽지마, 여자들 비켜라" 다비치 개사에 온라인 '갑론을박'[... (기사 1건) https://news.nate.com/view/20261213n03787
-- 태연, 논란의 열애설 12년만 고백 "사람들 앞에 나타나지 않기로 결심" (기사 1건) https://news.nate.com/view/20261213n04467
 - 몰라보겠어…홍현희, 49kg까지 감량하더니→'아이돌급 미모' 자랑 [MHN:... (기사 1건) https://news.nate.com/view/20261213n03451
 - '세 번 이혼' 김혜영, 첫 남편 외도 현장 목격 "결혼사진 아래서 어떤 ... (기사 1건) https://news.nate.com/view/20261213n05864
 - 최미나수, 미니원피스로 뽐낸 각선미…발레·필라테스로 체력 관리 (기사 1건) https://news.nate.com/view/20261213n00047
@@ -21,8 +19,21 @@
 - 김희정, 근육질 수영복 몸매…건강미 남달라 (기사 1건) https://news.nate.com/view/20261213n05945
 - "성매매 안 했다, 노래는 하겠다"…10년 공백 깬 39세 지나 '거침없는 행보... (기사 2건) https://news.nate.com/view/20261213n06257
 - 이상순, ♥이효리와 산 60억 평창동家 스튜디오 최초 공개…천장까지 온통 ... (기사 1건) https://news.nate.com/view/20261213n07160
+- 고민영♥이주휘, '환승연애' 커플서 부부 됐다…혼인서약 낭독 중 '울... (기사 1건) https://news.nate.com/view/20261213n08432
+- "차라리 걸그룹 하지" 발연기 논란 '설현', 왜 하필 여기에 '망연자실'... (기사 1건) https://news.nate.com/view/20261213n08426
 
 ## 최근 연예 기사
+- 배우 하정우-차정원, 비공개 결혼…“과분한 사랑, 깊은 감사의 마음” (동아일보) https://news.google.com/rss/articles/CBMidkFVX3lxTE9QdWx5dXFadlBYbDNHakI1eVJYTEFhd2ptV3lJbEFwTVhOT0s5OEhWSHNtWUQzbGFfVUFaQk1SeFBxekkzVUxlTzBFTUNpNHhQLXdNWUVON183YjVLN0dSSkdZYmhqN2Z5aXdpdDVKeFNxMFpFd0HSAWZBVV95cUxPX1Ztb1F2U1BUamYtcHRMLWhDckFRU1JNRWZDSHhGS01IMlJrSEpxRUh6cXhLdkRYQ3p6SFhXd2RfRTI0bWdMOUp4Q2hSOFJnRlI0eVQzWVNBZ2VraFlldGFjUGZ4YWc?oc=5
+- Đám cưới của 'thánh ăn' hơn 14 triệu người theo dõi sau 12 năm hẹn hò (Vietnam.vn) https://news.google.com/rss/articles/CBMimAFBVV95cUxQMW40VUhHNjRXbUJ3S1BBSDFWLWdqckQtWmQzYkJsaTV6VElybE9mMXZHTnZ5VjJfRnBuZFdIeXRFR0lONG1jdzFWdGF0OHFzQnl2UG1pQnpyOHV6OGdkSzRVd09mS0RLeG5Xc2MwTFNGWDMwV2Nja2F3N1NFQW5zM2lPbVNJQktJR1ZkeHZiM21tOWhXaDBOVw?oc=5
+- 데이브레이크 이원석, 전 아내 이혼 후 심경 최초 고백 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE1WUGxRU3ZiWGNzV1Rla0VGNHZndUVTSElKaUhzYWRqTFJpRmFHakR4enR0cTNkRVA2eEdqX3l1SzBvZ2x3M3BFYUJjOUJVb2QyUlNwelBuMHh4WVpjbFZqNWNBanZMTElWcWlWVnJn?oc=5
+- 이쯤되면 '열애설' 정면돌파...대성·허영지, 대놓고 손잡으며 '과감' 스킨십 [핫피플] (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxQR052eXVBY09CcEJtTGRocDJ3allOMVExYm9JVllfZFhHb2x0TUNYT3FDMEJLTHktek5TazlfQldnVkF0cjZCbldyaWQ1Q1A5VkUzdXZBMEJJYUhwaFRVVi1KR0dOYUxOTTR6MjUzVEg1SEpla1h4dldWdXpqWHVrX0F5TlVfVlk5dWdKS2U2ZXUzaWPSAacBQVVfeXFMTzRySHQ5eVdrUEFsWm5BLXl2X0d3TG9FYkVUN1A4UzQ4RTdwVm9uQmQ0NEl6T2R2a2hvSVRXRWdxWEkxLVQtQmQwOVhVX2JvQU9YNUJWWGxUcmhtbUw4c0FyTDhwVllhSGlHSGZHREFhNnFIZTEzS2NjbHZTX3I4NjhoMzZJV0daeU56WUFYdGlnM3NBRlZ2QlJDbGdwa1pndGI2aF9QM3c?oc=5
+- 드디어 첫방 날짜 떴다… 국내 팬들 '애타게' 기다린 한국 드라마 정체 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHMzU2THltOWJpV3lxd3pwakpIb19QZkhzTmVKQmJkX2czV3BoREl0X1h6WjFLX0t3RGpDVHBOZ0RZdmhiQTFhQ3E0N0pwd1hBWUh4UzBn?oc=5
+- '보검매직컬2' 박보검, 첫 웨딩 헤어 도전…엄지원 지원사격 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NN19sOUl1UTJnb3NCV2ZmTjE3RGI3WEJGM0dPLXdQZ0dfb0pvR1VtT0MxU0FCdVNxRG1JYUNqM1hFN1hUS1ZaV1l0ZWwwUDlYYlBzVy1zYmdDYkJQRlp0Snh3dGo4UQ?oc=5
+- '굿파트너2' 8회 시청률 16% 자체 최고…장나라 시즌2도 순항 (베타뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZbV9Dd05QbW1OR2ZhNVptZC1WeGY1aGw4eEExRDIwM0NfbE9wWVROS0M1cl9mYnhvMERKWW5vdmlLbWhRSF9BR1ByUURDTi1vMmdhQ2w4al9ackRTSzJ0M2JqRnY?oc=5
+- ♥이상순 살려낸 이효리, '참스승' 이었다.."학생이 자기 자신에게 돌아가게 돕는 선생님" (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxOa3RBZl9NaFVGZ0NmT0ZOWDdETXIyUWVtdUNuR2Y3ajBMTDUtNGRPdmdQMXRqSndSUXdEWVdDWG1JcHZxdDdMWkN1Rnk5THRVVDIyalVvV3VnOGZ3VDlQS05xcFdfaWhZZ0pBVXJfQzJvckxaQ0d4UWFBV21Pc1Z3U1Rya0VWZmpacXJDU2xxZ3dhMzTSAacBQVVfeXFMUFRzanJUQ2lwM1hyNzc2VVhmWDNIZ01Wdm1Cc1NCYWg4Q3A2eElQSEs5Z25xRVQ1dDVQQ2FJMWxhLUVyOVA3TTdiTVFXM0ZxOXhXMDN5SlZRSFp1aHNGMTNGMjF1VEpzSEdjZGlWblNPYTZmZXQ5ek95bGZwbFkxX1J0RXNpUnBST2MtbE9BY3lONnozYndpUVVEdkRXa2w0eVMzb2g0NUU?oc=5
+- 류화영 남편 직업 공개… 결혼 3개월 만에 전해졌다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xbDV0REJnYUNMSlI4cUczMV93aGdVOFlSZ0VSamZNeGdiWnA2eWt1MVotZWZfSDZ3emtXRzNpZ19rQ3I4aEcxdG1HOWo0bHZtWVhua1Rn?oc=5
+- 구성환, 예능으로 대박났지만..제2 송강호 꿈꾼다 “배우로서 목말라” (꽃분이 with구성환) (OSEN) https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qekt3VS1nQWZUVlNXZ2RORkxhNm1IYXlkZlVialRBMWdhNmE3aXdieFJ5QkpLX0pEdkdOd2pWOUhLZlJQT1k3OFh2LWdPX1JYMGRn?oc=5
+- ‘아는 형님’ 이승기, ‘1박 2일’ 회식 한 번도 못 갔다…알고 보니 매주 삼겹살 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5Z2JaVVNzRmR6eGRiV3hUWmxKWlNqTlRFZTYzelBCMHR5UWdxaWp6ZmFpa3VReUtmWGhPNG9aSTlheEZ1S3pjUlFYQUxobzNvMjhLZDBB?oc=5
 - 서울 사립대학원 사유화 의혹 전말은? (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE42dGlCcWxtejM4T293amdxcDhKaGlfdW92UFQxcnhlc0xoVU1rOEZYYXdZWVVKMVA0QmZtMnFqWHZlX1lTeW41Q3N4bVNYUVlZMjE0WGJmRDlhZEcxdG5TbDFweGJ5enpvRm5ITE5R?oc=5
 - 하하, 연이은 룰렛 역전에 1위서 4위 추락…결국 벌칙 당첨 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6OWxsYkpHREtxWWRGZVZrYjJyWUktcXlfNHNqVUhmRmZncjBMc284dmlTeF9fZURaVjFvalNqRmFzMlpJel9LWDdybGRmSTBxcm9HLUF0bzB3Y3JZYmU0VWs4Nm1iQQ?oc=5
 - 황보라 아들, 하정우♥차정원 결혼 축하⋯"큰아빠 큰엄마!" (이투데이) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EdkRmbGI4ZHJaRGNvWkJNVHJ3MTdCUFFvVmliQ2Z6bVJaeXczaTJYOV9iSTE2MzBpdUZzdmRIMkRJOGN5eV90NXZtOXhTcHZYU0c5MQ?oc=5
@@ -35,21 +46,10 @@
 - KBS 대박났네…1주년 앞두고 자체 최고 3.8%→1년간 월요일 밤 지킨 '말자 할매' 김영희 예능 ('말자쇼') (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aQXZfU1VCX1pNLU5zQ1dLLTRlcWtIdEtvLTBQSF9meHd0RTRheFIwWVVZZWZCMndDc2tfZWs2VFdScmxWeXNDUnhVUHd2eWR4MFlGUHN4T1FMaWZGUnBFQkp1TQ?oc=5
 - 하객1000명 예식비FLEX 하정우인데..황보라, 시아주버님 결혼 선물도 '궁금UP' (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxPSXFVV3VOdS1WOWsxVjYzWGtfeVhLZW16Mk55OHJXVmdBdl9PeDZ4WEVYdnNlNV91Uy1wTEJzNGZzZldTdmRuSHNLN19WZmxIMHdiUkcwWGVpN2FWWlE0QndlUjV3NENrV1VsVUQ5QW1IUHJHeEZDNjl4LTQySUpnM1cySDFsbjlsVk9TUy16cGVFTzjSAacBQVVfeXFMTzVTVzZwS2lIaGw1OTVmMUlabW5aR2Z0STVfaERuV1MxQzRyWnBsUk1iMnAxQ1dhT1FpWEhIc240SXdEaWRZc0NwUjEtTzBfVzd1ZWhhWWtiZktZbUdPdWxYdVlCRWtjWmk5SlJoTFNlX21qMXEwR0RGaUZtY3puUWNZSURteDV6RC1MNEljcjdlaVhjWU85eUd6c09YYV9YS0gtSkxEazg?oc=5
 - [사진]안보현, 두 분 행복하세요 (Chosunbiz) https://news.google.com/rss/articles/CBMimwFBVV95cUxPeENUeWRwVGplVTN6eWZaSTE5cmRsdFlRX0Z6a1RPT1hxQUZpdzZIOXdhSERNOEFqWkV4LXBjdUtJSjVZVnNTVWRJSV9ORzRvcS05R2J5Tm9NX2U3bmtuTEhkdmY4QTVac20ybjdEQm9QbXVkYnp3SXV1TUs3YnNwc0FsSVRra3p5VjRNdXVuRkpGampMRkF3cnFPRdIBrwFBVV95cUxQRXppTHR4V21HSnNyTWRzRS1IeUF4SFdBdVFlbFZjamJQR05uVGxLajRxU2xzbUZqM0Mzcm51eGNfOXlaRTZ3U0lWMWFMVUl5bkpiWXpiekZtcGhtQThydWw3MkE5RTM3SVpPd2F0STJpYkwzNE5XSTN5Wkc4TGF4dTJZc3hjM2JGbHRXMTd0WjJqQlp3Z2F6WEo0ZjhmRUE2SVJScUZ1RUszNlo2VlBJ?oc=5
-- [포토] 임영웅, 하정우 결혼식에 참석 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxOWG9lenlTTGJzZ0piZXpiVEpERmloOUpFQUdmOW1EYU8xYXpiMnpSQ3B1ajNCU2VmdC1jNEFPSVZPX3ZEV2hWRC1EUnJOVjNDT1NIVkgtX3pNWk1VVkdUZFRXYzBDdFpKNDJRVHNRZnpZRmNJSHl4VWdKM1BNaE1ScTBuMEg?oc=5
 - 이준, 공식 짠돌이의 남다른 각오…“목숨 걸린 게임” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSMkFaUVQ2bUtfSGdISmYxTWJTZ0xCcklmeG43MTdMN01HR200b2RhVHYtWF9CVmI1LVBoZVhKR1h5QWpqN3pUUnJJSFllX1kwUlBMUmlsQ2JCbHNCQU5UWHVHYndGdw?oc=5
+- ‘54세’ 염정아, 15년 전 미모 ‘극찬’에 셀프 팩폭… “못된 여자 같아” (스포츠경향) https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWcEhsUUJfSkd3NDljbWFOekZBekxHdWp5MzdEaTlHVV9tcllDYWtJakdlNmNESnZiZVJuQUdHTzZzdGtWMGlOQlJTZDVCeWV3WUhDcE5VcWNhZktiQWo3Qno1ONIBY0FVX3lxTFBWcEhsUUJfSkd3NDljbWFOekZBekxHdWp5MzdEaTlHVV9tcllDYWtJakdlNmNESnZiZVJuQUdHTzZzdGtWMGlOQlJTZDVCeWV3WUhDcE5VcWNhZktiQWo3Qno1OA?oc=5
 - 열애설 부인 6개월 만…대성♥허영지 '묘한 스킨십'에 GD까지 '좋아요' (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxQRENhcWFaV3g5bThoMmx4cUd3OFhhNGtwX0hPM2RUVXlNRXNRSEpSV0J3YlhKSDZ2dkpOMXc0dDc2WGk0dmtaY0NRcnVmWWk1NDlLdjA1anBPUU9WRUt1VmRqOU1BWlRNNXVNV3VDTTBEZkVGMmdpYml4Nk5IYXJuOGVTRDE?oc=5
+- 박시연, 뭘 해도 섹시해..'입술 동동' (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wdnYxMjNBcGgxU0dTX1V5d1RXUFE2Y1FhMVBSblhmTzJ1Rmhad0N1RDdQdjUxdjh6SGV5RTV0Zi13ZjBHSDROUFpvQmM3bldRMlJJWA?oc=5
 - '톱배우'들 뭉쳤다… 역대급 호흡으로 내년 안방극장 물들일 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uLW1TbDRJeHBTelB0RW9xQUg0dktvSWl6VjhHNmlEaWk5dkhTQXpSSDVIREZreE5DUFVTdkh3OTBQMnlsczBRN1VNelMzSklES25YV0hn?oc=5
-- 예능·음악 다 잡은 존박, ‘파트너 더 돋보이게’ 베테랑의 여유까지 [홍동희 시선] (매일경제) https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mdjB1aS1JZDZlWFJjZ0M3VndwamFSQjNjdDFWVjJYWnNmSzk3ZkNTcTdaMm5QZXljNU1zenlzOUpGSkVyRTFBNVUxZVhYWmtLVzBWVmEtMA?oc=5
+- 예능·음악 다 잡은 존박, ‘파트너 더 돋보이게’ 베테랑의 여유까지 [홍동희 시선] (매일경제) https://news.google.com/rss/articles/CBMiRkFVX3lxTE5sOU1ZTGRFUTF3RzIycTdJSWdEYVFJT3JBNjhWbG5iSkpucndpdGRxYUtaNUdQdWpPOHZyZGhURW9oT0tjdnc?oc=5
 - ‘라인의 법칙’ 연출 김성용·극본 은기백·크리에이터 강은경, 제작진 라인업 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE85OTc5cS15T2RaaEhaZl8yWkYtMzBfYTdaaWs2MlE0ZmdkYXNHRHVJOHpsX0N6YnluODh2UGtxRVlJOEtSaVdiMHJMaGdscm5WUF8zRG5R?oc=5
-- 하정우♥차정원, 마침내 부부 됐다…10여 년 사랑의 결실 (데일리25) https://news.google.com/rss/articles/CBMibkFVX3lxTE5QLWFDbVR6dDlINEF2NHpaRFFCaTl1ekF6aDBtOHRrTE9EYUxfdXpMcTB6cUUyNVBCYXhsa25mb0ViSlJBRkxnZDlaX3BrVFJxRng5Q2RvSU8ycHJ4UjZpMkhRdUY1TTROXzVpdW1B?oc=5
-- 딘딘, "꿈같은 시간 감사"... 연말 단독 콘서트 성료 (한스경제) https://news.google.com/rss/articles/CBMibEFVX3lxTFBfTzdKWks4b2NKRUtRLWNFUXZNa3k4SVlEbzQ4MDZXSGtkeXY5d3RpMjNJRmUybzVYeW5NZ3k1RzZvVGNCSEZadWZGZlFISkhfUFRHNXJvSUUzdXRvelQtVlREVlpJNWJMVDFENg?oc=5
-- “열애설에 세상 무너져” 태연, ‘강제 집순이’ 된 이유…친구도 없어졌다 (스포츠서울) https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZdFh0NGVUZzhYM0drM1Bfd255Y2N5anEtMll6YTAzTGVqb3ZmeG5vMzItM0FzTE56dE9GQVRzeXYwRkVHOGNUaXpzRm9NR2g3X3BMV0RfNGY?oc=5
-- 대성·허영지, 열애설 후 손 잡았다… 지드래곤도 '좋아요' (한국일보) https://news.google.com/rss/articles/CBMibkFVX3lxTFBPamlER1Y0cTNsUXRwTTh1RjAxaFMyaDE2Z3J3Q3pqLVVNMG1IRDc0eXBNZUtnclR3QzZKMnQwUThvS3cyVkt3Wm5jOU0xRWFiQWYyZnVjVWxsZkx4QXB5bTlPNlVwQTBmZ0ROakl30gFzQVVfeXFMTnN3dzBncVVNNmVuUDJmazRNejkyb25GdTAwMHQ2WGg1QmdRQzhQUm1qYlRucGxCZTNHRjd3NC1RdDI1d2R0S2tRQ3ZLaWlmZ1B4VXlEUDNiMGExNTlmc1pLQk1iMzdyQ3BqVldSdjFmZnFaRQ?oc=5
-- 하정우·차정원 결혼, 웨딩 화보 공개 "과분한 사랑 보답" (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTE9NVUZPa1EzNjBwanpVbzNGUHhMQ0lWbVRvZ0xoN2ZoaVpwSjNaRVJYSXhLNUk3OGNITFNpcWtnNkFSVDFaQXdFblJJRVZwQ25HTktvREZOSTFQUnB1V21pNGkwZEptUlBRZkRDUlByTF9wYzA?oc=5
-- ‘혹하는 로맨스’ 정경호·전여빈 곁에 최우진·조민국까지…ENA 라인업 윤곽 잡혔다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zZTlBYTFmbmdpcldCUFl6OTRXaW5DR3B3UDdWWUpkRkFqY1VGd0lUNE9ULXdkcXdHcm9UejlzUHVSQllyWHhvaGtaZE9vb0FMdGx6NmtB?oc=5
-- 하정우·차정원, 오늘 백년가약…“과분한 사랑, 평생 뜨겁게 돌려드리겠다” (경기일보) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzQnZyUHpmZjItZUY0ZVMtdEx5OWpqdEhOclMzQ3dPVllILVZfRXVFQnpVYVNUU3pqdHVBWi1INlBXbDNTcUFrcE5tUE00UjduQUN1SVRZQ2RfTUE?oc=5
-- 프라임 비디오, 북유럽 역사 드라마 '블러드액스' 공식 예고편 공개 (Hypebeast.KR) https://news.google.com/rss/articles/CBMihgFBVV95cUxQbGw5OHVhWXRPbmZvbG93bUZJcFhDS29HaldJNWJTelNhdU1mZFJqZTRYc0hfUEhZMl9yNkJxTDE5R1hram1jcTJyMDdCb3BwVTIwSmdXa2xQZUFrTjBPaDBWeDJNRmxMMVB6NjZtUlFwQ2Z0NW5wSVppeGM5SllHS2pRcGNZZw?oc=5
-- 34기 영자, 영철♥옥순 열애 의혹 속 물오른 미모 자랑…잇몸 시술 후 자신감 [★해시태그] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE0teFZUclVRU1hxWVpGRTBMdjVhSkhBbWhBbzhkQ3o4ZFk2NF9Bay1VSjdSRkFvTnhSanMtQjRlbk81NDVjRkZka1ctcGNPRmkwdXRZNw?oc=5
-- 배우 하정우·차정원 비공개 결혼식…아버지 김용건 '손주 기대' 재조명 (한국사회복지저널) https://news.google.com/rss/articles/CBMia0FVX3lxTE1SZ19uVks3NlRPbU1EY3E1TjVlZmY5RzN2MGl5YmFUSndIUHVkbUFCSGRFa202a2JKVVdZS3hpbVlKM3FTaW0wQ1BNVHBjNEphWmY1WkdwWVRHU1M2VlMwRmhYdzd0b3VGV2I4?oc=5
-- 하정우·차정원, 오늘 비공개 결혼…과분한 사랑, 평생 돌려드리겠다 (아주경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3TjZZZTNVUERxcDNXb3pTbDJYSmxLSVl2ZXBrYTdsY0NraXFicWdMNDY3WE1XYmY2UDhIaWR1LXU4V0RyLURLanlqQkFXQWZPSmtSaG1SOHRqZ9IBWEFVX3lxTE51Q3A3TzBYdHZGMnlTb0p4c3BQWFpiaFRzTXg5ZWtnWGNRd3oxdV81ZDdQSWVodnAtVzNMYlJYd3NHMER6a0c1UXJNN3Rra2F5ck1XSnFLY2g?oc=5
-- 광속탐험대 시즌2 ‘26만뷰’ 돌파…국내 첫 탄광예능 (강원일보) https://news.google.com/rss/articles/CBMiW0FVX3lxTE90MDVmaVZuRzZiMFNGdmlhUlEwZ1JKX2U4TkZVdzRPRVkxX09QRXZLWGNXNUZ6aGgxVnQyTUtlejFvRmY1NU1Ndi1NREpQWm1hb1NNbGJLQUxCSGM?oc=5

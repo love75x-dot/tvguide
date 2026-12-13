@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-13T20:08:39.126820+09:00",
+ "updated": "2026-12-13T21:10:51.261428+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 65,
+   "count": 64,
    "angles": [
     "에 좋은",
     "부작용",
@@ -46,7 +46,7 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 24,
+   "count": 23,
    "angles": [
     "먹는 법",
     "에 좋은",
@@ -88,7 +88,7 @@
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 15,
+   "count": 17,
    "angles": [
     "부작용",
     "먹는 법",
@@ -96,6 +96,18 @@
     "효능"
    ],
    "items": [
+    {
+     "title": "하루 4분30초 격하게 움직이면 ‘치매 위험’ 50% ‘뚝’ [ 건강 +]",
+     "link": "https://www.segye.com/newsView/20261213507810?OutUrl=naver",
+     "t": "2026-12-13T21:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "일주일에 한 번 했을 뿐인데…치매 위험 무려 67% 낮았던 ‘이 습관’, ...",
+     "link": "https://www.sedaily.com/article/20126158?ref=naver",
+     "t": "2026-12-13T20:24:00+09:00",
+     "by": "sedaily.com"
+    },
     {
      "title": "\"일주일 딱 한 번이면 된다고?\"…치매 위험 67% 낮아진 뜻밖의 습관[실험...",
      "link": "https://view.asiae.co.kr/article/2026121115314742112",
@@ -113,18 +125,6 @@
      "link": "https://www.imaeil.com/page/view/2026121112503694207",
      "t": "2026-12-12T18:30:00+09:00",
      "by": "imaeil.com"
-    },
-    {
-     "title": "\"치매 예방하려면 청력부터 지키세요\"... 서울대 의대 교수가 강조한 생...",
-     "link": "https://www.insight.co.kr/news/585912",
-     "t": "2026-12-12T17:30:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "치매 위험 요인 1위는 '청력 저하'…이어폰 즐겨 쓴다면 주의해야",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906411",
-     "t": "2026-12-12T16:31:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
@@ -254,9 +254,15 @@
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 7,
+   "count": 8,
    "angles": [],
    "items": [
+    {
+     "title": "[닥터]\" 감기 인 줄 알았는데 폐렴까지\"…영유아 위협하는 RSV",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107210",
+     "t": "2026-12-13T20:42:00+09:00",
+     "by": "tjb.co.kr"
+    },
     {
      "title": "“감기 걱정 뚝 떨어진다” 영양사가 ‘아침에 한 잔 마시라’는 스무디",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101950.html",
@@ -280,12 +286,6 @@
      "link": "https://www.dailian.co.kr/news/view/1725612/?sc=Naver",
      "t": "2026-12-12T04:00:00+09:00",
      "by": "dailian.co.kr"
-    },
-    {
-     "title": "코 훌쩍훌쩍 우리 아이, 감기 아닐지도 몰라요",
-     "link": "https://www.joongang.co.kr/article/25486882",
-     "t": "2026-12-12T00:40:00+09:00",
-     "by": "joongang.co.kr"
     }
    ]
   },
@@ -555,41 +555,6 @@
    ]
   },
   {
-   "name": "우유",
-   "kind": "식품·제철",
-   "count": 4,
-   "angles": [
-    "먹는 법",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "일반 우유와 탈지우유, 지방 함량만으로 건강상 이점 판단하기 어려워",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631198",
-     "t": "2026-12-12T15:20:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "65세 이상 우유 섭취 늘리면…직접의료비 연 4266억원 절감 추정",
-     "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409634",
-     "t": "2026-12-11T10:32:00+09:00",
-     "by": "agrinet.co.kr"
-    },
-    {
-     "title": "\"노년층 우유 섭취 확대 땐 연간 2조원 편익 추정\"",
-     "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409634",
-     "t": "2026-12-11T10:32:00+09:00",
-     "by": "agrinet.co.kr"
-    },
-    {
-     "title": "우유자조금, 국산 우유 섭취 활성화 필요",
-     "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76135",
-     "t": "2026-12-10T20:40:00+09:00",
-     "by": "amnews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "탈모",
    "kind": "질환·증상",
    "count": 4,
@@ -725,6 +690,35 @@
      "link": "https://kormedi.com/?p=2921327",
      "t": "2026-12-11T16:06:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "우유",
+   "kind": "식품·제철",
+   "count": 3,
+   "angles": [
+    "먹는 법",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "일반 우유와 탈지우유, 지방 함량만으로 건강상 이점 판단하기 어려워",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631198",
+     "t": "2026-12-12T15:20:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "65세 이상 우유 섭취 늘리면…직접의료비 연 4266억원 절감 추정",
+     "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409634",
+     "t": "2026-12-11T10:32:00+09:00",
+     "by": "agrinet.co.kr"
+    },
+    {
+     "title": "\"노년층 우유 섭취 확대 땐 연간 2조원 편익 추정\"",
+     "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409634",
+     "t": "2026-12-11T10:32:00+09:00",
+     "by": "agrinet.co.kr"
     }
    ]
   },

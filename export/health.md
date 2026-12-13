@@ -1,13 +1,13 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-13 20:08 (한국 시간)
+갱신: 2026-12-13 21:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 65건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
-- **치매** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
+- **독감** (질환·증상, 기사 64건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **혈당** (질환·증상, 기사 23건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
+- **치매** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **단백질** (영양제, 기사 14건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **다이어트** (운동·생활, 기사 10건) · 많이 다룬 방향: 효능, 에 좋은
 - **혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
-- **감기** (질환·증상, 기사 7건)
+- **감기** (질환·증상, 기사 8건)
 - **커피** (식품·제철, 기사 6건) · 많이 다룬 방향: 효능, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능, 부작용
 - **걷기** (운동·생활, 기사 5건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
@@ -15,9 +15,14 @@
 - **고혈압** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은
 - **수면** (운동·생활, 기사 4건) · 많이 다룬 방향: 효능, 부작용
 - **염증** (질환·증상, 기사 4건)
-- **우유** (식품·제철, 기사 4건) · 많이 다룬 방향: 먹는 법, 효능
+- **탈모** (질환·증상, 기사 4건)
 
 ## 최근 24시간 건강 소식
+- 숙명여대, 베트남 대학과 의생명 연구 협력 확대 (naeil.com) https://www.naeil.com/news/read/612216?ref=naver
+- 하루 4분30초 격하게 움직이면 ‘치매 위험’ 50% ‘뚝’ [ 건강 +] (segye.com) https://www.segye.com/newsView/20261213507810?OutUrl=naver
+- [닥터]" 감기 인 줄 알았는데 폐렴까지"…영유아 위협하는 RSV (tjb.co.kr) https://www.tjb.co.kr/news05/bodo/view/id/107210
+- 일주일에 한 번 했을 뿐인데…치매 위험 무려 67% 낮았던 ‘이 습관’, ... (sedaily.com) https://www.sedaily.com/article/20126158?ref=naver
+- [의료칼럼] 좋은 목적이 모든 수단을 정당화할 수는 없다 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=568170
 - KBL 역사를 쓴 라건아의 식단 철학 “맛있는 음식 은 대부분 건강에 좋지... () https://m.sports.naver.com/basketball/article/065/0000306144
 - 하루 콜라 5캔 마시고 96세까지 산 버핏… 건강 한 식생활이란 뭘까 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60655
 - 고려대 안산병원, 비만 치료제 리라글루티드의 오십견 개선 가능성 확인 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216316
@@ -43,8 +48,3 @@
 - 매일 먹는 '향신료 4가지'가 건강한 노화에 도움… 뭐길래? (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1198461
 - [ 건강 꿀팁] 가슴 통증에 식은땀 나면 '119'부터 누르세요, 운전은 위험합... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182859
 - 다운증후군 아동 수면무호흡증, 조기 검사 정상이어도 안심 못 하는 이... (womaneconomy.co.kr) https://www.womaneconomy.co.kr/news/articleView.html?idxno=262145
-- 페니트리움바이오, '가짜내성' 항암 전문기업 출범 (monthly.chosun.com) https://monthly.chosun.com/news/articleView.html?idxno=72250
-- 화순군, 위험·유해요인 개선 농작업 안전컨설팅 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261214010004057
-- “춥다고 이불 속에만?”⋯식후 10분 ‘이것’ 하면 혈당 덜 오른다 (kormedi.com) https://kormedi.com/?p=2922838
-- “망했습니다” 눈물의 폐업 동네약국…비타민 찾던 김여사도 발 길 끊... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10967491?ref=naver
-- '탄핵반대' 여론전 총력...서명 운동 은 '확대', 총사퇴엔 '신중' (mt.co.kr) https://www.mt.co.kr/politics/2026/12/13/2026121316214476397

@@ -1,9 +1,8 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-13 13:10 (한국 시간)
+갱신: 2026-12-13 14:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - "시청률 30%→4%, 식상한 예능 추락" 궁지에 몰린 나영석 사단 (기사 1건) https://news.nate.com/view/20261212n09095
 - 이승기 폭로 "나 '1박2일' 회식 한번도 안 불러" 강호동 해명 들어보니... (기사 5건) https://news.nate.com/view/20261212n09889
-- 박하선, '명품 패션' 저격이 우스울 정도…머리부터 발끝까지 C사 세... (기사 2건) https://news.nate.com/view/20261212n10158
 - 변우석→유재석·김종국 총출동…지예은♥바타, '연말 시상식' 방불케 한 ... (기사 15건) https://news.nate.com/view/20261212n09731
 - 아시아나 모델만 6년 했는데…고원희, 통합 앞두고 받은 메시지 (기사 1건) https://news.nate.com/view/20261212n09353
 - 장나라·유나 모녀, 지승현에게서 해방 "더 이상 휘둘리지 말자" ('굿파트... (기사 7건) https://news.nate.com/view/20261212n10442
@@ -11,20 +10,33 @@
 - 윤민수, 가수 데뷔한 아들 윤후 매니저 됐다 "김연아 손흥민과 똑같아"(전... (기사 5건) https://news.nate.com/view/20261212n10547
 - '나솔' 34기 영자, 쌍꺼풀 수술 후기 사진에 소환…"거꾸로 봐도 영자님" (기사 3건) https://news.nate.com/view/20261212n08701
 - 눕고, 엎드리고…AOA 지민, 란제리만 입고 침대 위 과감 포즈 (기사 1건) https://news.nate.com/view/20261212n06710
-- 정지선 셰프, MZ 직원 황당 요구에 분노…"본인 결혼식 날 매장 문 닫아달... (기사 2건) https://news.nate.com/view/20261212n03480
-- '혼전 출산' 안시하, ♥촬영감독과 뒤늦은 결혼식 "이미 가정 이뤘지만"[전... (기사 2건) https://news.nate.com/view/20261212n09817
 - 신민아, 양조위와 투샷…파격 시스루 자태 '깜짝' (기사 1건) https://news.nate.com/view/20261212n10311
 - 입대 앞둔 윤후, 美 명문대 휴학하고 한국서 두집살림…이혼한 부모님 집 ... (기사 2건) https://news.nate.com/view/20261212n10611
 - 리센느 원이 '옅은 화장에도 예쁨은 완벽'[포토엔HD] (기사 1건) https://news.nate.com/view/20261212n09570
-- 효린, 김연경과 해외 여행 다니는 사이 "날 위해 무대도 만들어 줘"('아는 ... (기사 1건) https://news.nate.com/view/20261212n10109
 - 태혜지만 있나? 김희선, '왕리본'도 굴욕없다…50세 중 제일 예뻐 [★해시... (기사 2건) https://news.nate.com/view/20261212n05707
-- 하정우♥차정원, 10년 열애 끝 오늘(13일) 신라호텔서 결혼…주지훈김... (기사 3건) https://news.nate.com/view/20261213n02363
+- 하정우♥차정원, 10년 열애 끝 오늘(13일) 신라호텔서 결혼…주지훈김... (기사 4건) https://news.nate.com/view/20261213n02363
 - 엄지원, 엉덩이 보정 속옷 논란 나올만…24년간 51kg 유지한 드레스 ... (기사 1건) https://news.nate.com/view/20261213n02068
 - 18기 영철 "여름에 여자친구 생겨…내년 5월 결혼" 깜짝 발표 (벙벙튜... (기사 2건) https://news.nate.com/view/20261213n01657
+- 윤문식, 집만 18채 보유 '부동산 부자'…재혼 전 6채씩 아들·딸에 증여 (기사 1건) https://news.nate.com/view/20261213n02337
+- 김수민 前아나, 고아성 저격? "결혼 일찍하면 자격미달? 질투하나"[스타이... (기사 4건) https://news.nate.com/view/20261213n00200
+- 이요원, 담배 냄새 저격 이어 '숙제 검사' 말도 안 듣는 남편 박제 "까먹었... (기사 1건) https://news.nate.com/view/20261212n10710
+- 쌍둥이인 줄…이다해 딸은 생후 12일, 이불 돌돌 만 세븐은 '생후 42년' (기사 1건) https://news.nate.com/view/20261213n02412
 
 ## 최근 연예 기사
+- 태연 "집 밖에 나가고 싶은 집순이"…열애설 상처에 스스로 고립 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBsZ1l0aU1sSzJ2RW9vaWtFN1hNdk5yTFJ6aVh6R3J0SkpSVFBFYXZWbGdieUZQNWhJQW5IbE95UjZnVkdCSFRIaW9ENktEX3FRazM4bGdRdVh1ZllyMko5SU9fekloQjFfOGFlcThyUG1DZ3fSAXhBVV95cUxOajFPNlBIUUR6NFpkaWZaWVRicGNrMlkwVFM1Tk8xYUdDYkFDNm5abnYtMU5JN3RCUUd5TjlodXVYLUZrZEtzcTRyaFF6ZUVIT0dIdHFlaU9pcDJFYk9FakJCbHJ3UWlNNUt1dDRtZ2ZLbjR3X1FkR2o?oc=5
+- K콘텐츠 타고 세계로...K뷰티 알리는 '저스트 메이크업' [엔터그알] (MTN 머니투데이방송) https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NcWptVndKX3JNVU5NYXBJZTV3SmtBYVFJYTAzZlF5RnV0aFRGV2JlQXlJcUZqVHMwWWVnY25qdFFYU2dqeHJndVF3UmMtTzZNX1FsRHFvZHAxOWFLYVJV?oc=5
+- ‘그냥사람친구’ 76만 원 계산서의 반전…이서진 의심 적중, 제작진 음식값까지 포함 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PaC1lRFFSTVMzUDRnRkI3VDBUZU51Qk83bUh2cHFtektPc2V1MzRVV2xpQmpoSUhsZ3QzZmJ3Y09qU3hFZ05EU0RIa0xQd2psbUdhOHpR?oc=5
+- 하정우·차정원 신라호텔서 결혼…10년 열애 결실 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjT1pjN3dnU0NBWVFwQVhXdnNKdGpfMHBPcE5Td2xiQldIRXpab1pvaC1iVEhWRjd0TUpjdjFGc3loTEFGbDFjalNCRQ?oc=5
+- [유석재의 돌발史전 2.0] 1993년 KBS ‘연개소문 실종 사건’의 전말 (조선일보) https://news.google.com/rss/articles/CBMilAFBVV95cUxQRkJTSXpOcUxsWV9lRm90TlJBbkVWUFE0LW95QjRYZUp0RXlwWmFHSFVsTlQ4WGczSXF2WV93T0w4SVJMdU5SRWdaalJWckxmU0thb1J3QWlTdEZRVjllaXF5RnI2MGZWdnBmOW9pRmUtVDBHM0FfeWMzYlltY3VVMi1wVEZXZWhDTHdCb0ZkM0RUM2lD?oc=5
+- 구성환, 예능으로 대박나니 '절친' 배우도 씁쓸 "함께 힘들어한 동료 사라져" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxQbHZ4bFViMDZ2cExTT0ExaE9NdWpMNjlYT2pMQ09sdVBtc05YY3VoVG1jcnh2RWMzb2NwSzZYWTFHNWVZWkZsbV9ZTmNueEFsLVJQVFpSQ2tiZnpKNkNhM1RhMk0yOEhrTVVWUFlXMUdGSmZ4ajh6RWdmMm5MR3pYMElCd0M?oc=5
+- 297명 중 42위로 결승행…악천후에도 끝내 완주한 한국 예능 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE82UjQwV3d0eVE5bGtmUFpOSzdtcjZqUHBKSzUyamdLYnBMRFhHam1XSzJhQ1Qzc21MTzVreW1NNVBiVzlIcEZ5M2FtTnVjUEpaRWlqZXhn?oc=5
+- 신상진 성남시장, 손기정 헤리티지 마라톤 참석…1,589명 탄천 달려 (매일타임즈) https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OX3EtYjFyLW83aVNzbmtnWFdfWnJZcXRaNnB1NXU0UWQ2ZENpay04bmJLSk1abkJveVlMSUZ5eHVKbHBhT05TOVdkVXZGZzV5XzI1UnpxQ0x0UENON0d4a1NzZXo5eW10?oc=5
+- 강지영 이용 당했다..'열애설 부인' 대성·허영지, 몰래 잡은 손 '연예계 또 발칵' [핫피플] (미주중앙일보) https://news.google.com/rss/articles/CBMiYkFVX3lxTE93cnB4NzdVMUNram5wRTJMU0RSSGdjSjlCUGhOODJZaFNCeGlZZXNVa0lReU5hWm5SWnRKUDMwQ2hhQ0VsSG5MMVEyLXJ0YldZWjh6cl85UlFfem9wQlByNXJB?oc=5
+- '신인감독 김연경2' 김연경&원더독스, 이번엔 전승 우승팀과 맞붙 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE14eVE2bjY2S1JJNzY4SFp4YmREeERHenNnREZXSTFLdVJIWWZIZE80bXhNZjJ1eTR2RmZLVmF6TFUwdG1mZGhkOXZmVmEtWHpjTU5zTi03OTZiN1RMQVVLaEx2Q1RBd001NF9wZy15VVNlWjDSAXhBVV95cUxPZVBsdi13Sjg4OEFhcnp2N0ZKTVByNl9ZY2cwVHo5bVVpaDNvdGZ6NEV2QkxZUzZmMmI2dXl3N1NDdlRVajBOdmYyNkhHTkVQSnM5UUJBT2xOTWdRWUpndDhYNG5JVWJla1p3QjIxX0NUVTBOV0VsN0M?oc=5
+- '부시맨2 결말' 사막 횡단 나선 부시맨의 유쾌한 소동극 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE45NEVzM3JQQVBIY25XYXRFN2ZqcmZUdWRWb2pta0FKbEQ4UzROOHdrVmFYaGxLVnQ1NUhuMFV3YzlUbHQtendGWGtsQ0dKTFY4RFRJR0RkM3M5Umw5V3h3ZGY1Q3Q2SlhtR0hGM0Fn?oc=5
+- 연예계 향우회 생겼다..크래비티 형준·허경환·정찬민, 통영 향후회 결성 (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxPa1pmLUtOd05UdWZJY19BMTJNdG1tZmRZZTY2V1Jma3dnR3Z6SWt5bkxDR29TQTZxekloU0xRWUxuNkJ0R2s1U0hFN3k2Zjc2MG1YVkxrNDJXYV9WSkg3S0ZZYjQ1VkJ5SGhFLUdNczJNdWpfZnMycDhlSDNQLWxDbGNVWDhzb2s2RmZIWXQwRHk4YkXSAacBQVVfeXFMT3FucWprSnpIZlJKVHFsaGhNTEJjaW1xOHVFOUFaT0hGMk5ac1lGdTY1c3RQOGRzTXQ4aG1Rbktub0YzOWwxM1NvYzhqU2lQSEdHVkFHS3NyeURNN1A3enM4WVJtSHdvZ0pvTzlxS0Y2dGk2U0ZvMFAtdmJqcmpzdkg0OW1hT3RNbHVJV1FjV19BM0o0TVhCcFZ2OWZpR0FIVFVxang5bU0?oc=5
+- 대성·허영지, 열애설 부인 후에도 장난스러운 스킨십에… “그만해라” 갑론을박 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqQ19IdERQQXg1d3dnYk5PZEpDVnI5ekdDdlVzMUtWbENYd1JRTW9SRHNESHEzd21pd0RNMDJGZGt4dnhjU2UxRVBRTTNLU2FUejlxRHdTai0tWWc?oc=5
 - 하정우 오늘 결혼…"김남길 사회라 예식 안 끝나는 것 아니냐" 폭소 (파이낸셜뉴스) https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzNXppRHR5cXFuQ3RQZjcxeUw0RmNxNGNJT1BYVDI3Z19OTHItdW5xMElGTDdJaDNjSE4xbXA5Z1FYRFZUdjMzUDFJN2s1MWFNM0xsSnE3Wk5Ddw?oc=5
-- 칸 반 씨는 딸을 임신 중입니다. (Vietnam.vn) https://news.google.com/rss/articles/CBMibkFVX3lxTE8wUmlTN1BqVWt2MHpTUnQ0UExtX1I3NjllaE1uSUVOU3lfbG9MbGdaWlRHODdKMklRSlJxVVpSdlVPWGs0cUQzTUVPdzJ2dDFzbXRiUHBMc3JWcC1YUWZSNGZfdDQyRGFYUUxJSHRR?oc=5
 - 딘딘, 단독 콘서트 '연애대상' 개최…내년 1월 EP 수록곡 공개 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE01c0x0SDlpQ2xrVTBMQW9fTVp2RXdpVGJjLXJQTlVCWC1Ecy01Z0ZnTTE1anY4YllVM3dxLVhrZVIzTzVXX3hUWXM2TDl3NnpJWVpWYnBXa1N2RVZLaVVPYmlFMUJDcXdfT0lhVmRB?oc=5
 - "열 번째 겨울, 평생을 약속"…하정우·차정원 오늘 결혼 (한국경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLLUQ3ZG5JOXEzWFF1Rjl6bGVsR2VYUlhBLWpIMFpRNHNNVW03amtuV3VvbnZGWml2TmEydk1lcUhfYzQ3bUtJX0tsTEo5RUhKWWdSWlhqaU4xZw?oc=5
 - 장나라·김혜윤 시너지 터졌다…'굿파트너2' 자체 최고 시청률 16% (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBad2xIOGdadklFWUtVeWthNkhYXzNvSFpudE9PcW9sdTBweW9Hb2x6RTVSdlB5aU9RdGtmTVJHTTByWjhXQllZZ2hrTW9oSVhVaDN2MGNrcnJNRW8wdWVfWtIBeEFVX3lxTE5qNXpVREd3ZWF6dnJRX2NXMWllS0FhTlpPQUo3dXhBRE9FcWJDV1dpaEpyMWt6NkRNTnYzMUZEb1hsVUg3Qkh4NnBRNTRYeHFqeVhoNHV1QTRDdVBNWUdYV050bVVnTHJaUlNtdUhwTEJ4V2M0dlp0QQ?oc=5
@@ -41,15 +53,3 @@
 - 이창동 감독의 '가능한 사랑' BBC '올 최고의 영화' 선정 (동방일보) https://news.google.com/rss/articles/CBMic0FVX3lxTFA2dllUaklOeDVpM0xkTDZCaU9qdjdTNjA5UTY3UnoyRnhySkZoa2JUM3lXRWlvMFdwT0lHNFpLQnJpbTdhbmh3Q002RkZuVXI4Y1hSc2Y5SWFYUzBEYnFnOEhJcDV1X09oMko3cHFBVDdNQUU?oc=5
 - “그 옷은 테무에서 샀느냐?”...조롱과 선입견 이겨낸 주지훈과 임시완 (엔터미디어) https://news.google.com/rss/articles/CBMib0FVX3lxTE5UdTFaaHg3VUpGUWpPM1UzN3Y0cjlJSnlHM3Y1bTRaOGRsN2hIWWc3MzNweXNPYTVJcFg2ZTlZUWNxZDlYTDBJcElfNW9zcUs5U2xOVXA5QVNWWU1wQTRPcXBhX2hzaDZHNGF0WEVNWQ?oc=5
 - "순서가 뒤바뀌었지만"… 안시하, 아들 출산 후 뒤늦은 결혼식 (한국일보) https://news.google.com/rss/articles/CBMibkFVX3lxTE9FbDBYYlN6RHFsMENISGkyakJ1aDAtX09MaThJNFV2ZE5ZMXNoRFJNZ1lKaWRfMlozNFdteE9CNHVRV1pzX1VrQXFKc0NDTnRRRENFNjBldzNxYWp6WnlGVVkzZmRiM1hhN3pzcGh30gFzQVVfeXFMTzNFb3AzNFVNdjdDVEI5M2doQ292eXFxNm5lOUVERmtWVFZsUWxPSHZEd184SHZZdnlZQVJDSmtHaDQ5UlpSMlN4Um1yTDkzWVJLQlJwNkh6OWsyNEtCU0U2QXVNRWVhQ2JOZ05sdnN1MmpYVQ?oc=5
-- "남자들아 기죽지 마" 다비치, '원더우먼' 개사에 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBjWk42WUZFeWVpNlVXZGFYT3IzSnUtNG9UZ2dQMnBqelFYZVc3dERONXV0MjM1VENtZTV6TUJ2cFpCVVF5RmtwcDlyY3JRS0Nna3ZVblNKNkZQVjctc2lwdFVUMl9KWEQxLVlhOEc4aWFvbU5u?oc=5
-- 드라마 '사랑이 온다' 안희연, 재판 앞두고 무진에게 "나를 막아달라" 부탁 (www.famtimes.co.kr) https://news.google.com/rss/articles/CBMibkFVX3lxTE1PRDhWLXRQVDBNSXNHZG5JZzZxcC1EeW55SExkQ0F5MFc4MzZMa0VJb0pBSzhrX0pReURNc3NGRlRXVUVualBpcFAtMFhQMXhpQ3BNdlVEbFFSZHZBTTdfMlJoUzROYjc1QnZVWFRn?oc=5
-- 조혜련, 지예은♥바타 결혼식 '아나까나' 축가 인증 "신랑과 댄스 배틀" (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1IbHdvZEhGTm0xTjlRSGJqVWM2em44eE9XS2w3LUlfUXZXM3BuTlFyTXRqQlIxZWNQSUtqYkxfampNczBJZ3d5d0swRGJrYkpid2NCYndQbWFYUXZNbHp3ZjNseUtOMUUyNTJsaFY3aFMwXzg?oc=5
-- ‘기프트’ 김우빈, 8대 4 승리에도 전학생 전원 철회…정민용 선택 남았다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oY0NKZk40aTNqZEptem11RmkzT2NOOWVSbFZFT19FSVAtTmphWlpHandKODI5RnVIajFXaTZBQ2t2LVQ3SnlKUEpTb0V4eUpzaVRPNVZB?oc=5
-- 1420만 유튜버 햄지, 12년 열애 끝 결혼식 현장…김태균 사회→천록담 축가 (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE1RUlF5S1hCNkRaeDNTWUU2MnBtbDh6WjB5VmVJUHhXcGhSaDlJTkdmSUV0eTlaRnY1OWVRSG9udTBKeGxHQVZ5cUtralpZWklxRW1BXzNvWHJRTkMzVGU5N2F4Q2JIZi1yY2p1SUNXOEUzY1F4anVQc2RVUQ?oc=5
-- ‘나솔’ 18기 영철, 깜짝 결혼 발표 “여름부터 만나, 내년 5월 결혼식”(벙벙튜브) (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE0wZ2w2Q1J6LVFSWXc1bUV6ajQyWTlsVnlLdEZMOHAyUDBidnRBVEtvMVk3UWUteDNESmdfZkVGQ3BmYmlxSlBlV2N5dW90am5lM0lteWxKQy1QTDVta3FMLUVDT01nSFIwaGRoV0tFMTRMZUJ6QUxGX3IySQ?oc=5
-- 3회 4.0%·분당 최고 5.0% 찍고 종편 1위 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zSzNHMndqT25qSDBjWnc5aE42eDAtRzRBQlRzdG9zU1FqR3kxN3JaNThoc09qenhyTllqaDFxb0kwNDlyb3dPSWp1aFdoRWhSTDFwNmNR?oc=5
-- 장나라표 법정물 시즌2도 통했다…'굿파트너2' 15% 돌파 (연합뉴스) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlcjhOdGZGTHJBN1lFWjFZbVdIWEVxUm1OODhUSG10d1NZODNzczRKQU4xa1RIcHFKb3pyRlppN2VnMkFVVDRfX1E3V2p1a08tNzk0ZFN0eHFfWUXSAWBBVV95cUxOa3dMaWlHOHFKRkpZRTVzZkRjRWoteW9pUzFWUnFvVXdCVDV0elNpY1B2SEF3a2pXZncxbkJsNmdobHYwZVo4TGN6dV9DMFpjVTFlUTFONjV4YW5wSC1yN2U?oc=5
-- 챌린지는 거들 뿐…베스티의 ‘이유 있는’ 역주행 (시사저널) https://news.google.com/rss/articles/CBMib0FVX3lxTFBsNjd1cEFhR2FtQjZKaXY0TUx6X1NOWC1LNFQyek85b1VQTEZ6bHQ5WDhucVgzTlRVNFQ4WWxscXlVbTZ0eVZOM0llckJYTUZwelpxOTF6b1c3N1I4UDBMbGpuS0ptbkx5MzFTS19oQdIBc0FVX3lxTE5keXJwa2Fla1dQV3pIdXAxTjFYLUZld0wzN1d4TDI5ejZ5NU4yRFJyUWktQ0NuQVoxenpNcDhXSEpQN2dWdFpYZERtVEJUUFNyaUlaemRrX0FTSHpKangtTDV0dmRTVVdTYVNQU0hBeERqWEE?oc=5
-- 심정은, 20일 결혼한다.."AI 아님·남자 대역 배우 아님" 폭소 (Chosunbiz) https://news.google.com/rss/articles/CBMipwFBVV95cUxNZllOWloxbm5TSlo4UGltdjVBRGFpRGppMEFBelpJWVlNNDFvME9uSWhVNUZWVmtRUHl3eVg4RmRISDJJN3RpWmVNYi1DZnRFbmwyQTJXSlFUS0NmUldTX2tjOG84V2wwQjZVYmpnODQtWU53QmxKOUh2ckFGcWJOeXVIQXItMHBmY2ZvVy10NWREYXAyYVl3bHh4Q09MZTJFYzkzQ2NuWdIBpwFBVV95cUxNZllOWloxbm5TSlo4UGltdjVBRGFpRGppMEFBelpJWVlNNDFvME9uSWhVNUZWVmtRUHl3eVg4RmRISDJJN3RpWmVNYi1DZnRFbmwyQTJXSlFUS0NmUldTX2tjOG84V2wwQjZVYmpnODQtWU53QmxKOUh2ckFGcWJOeXVIQXItMHBmY2ZvVy10NWREYXAyYVl3bHh4Q09MZTJFYzkzQ2NuWQ?oc=5
-- 은가은박현호 딸 혈관종 투병 고백 이찬원이 이어준 부부, 결혼 10개월 만에 얻은 첫딸 (Naver Blog) https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ2NzTWZqS3ExSXlVdUl5Wjk5Nm1aSUlGWE9EdXg1TzRiMk1iVko0RUc1UlIxbUJoQWR3bHdRY2NNdWN4OEphUVUyTTNzV3R1YXc3emZrVUR6aS0xdjNtSElnVTNEX2Z5Qm80Mnp1dzJScjh4ODJuMjFjWW0zc216WTgwRTEwejhkWk1kZF8xMHk?oc=5
-- 엄지원, 최근 부친상 아픔 딛고 눈물 쏟은 이유 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE12SDF3LTJRei10eWpKZTMwS2J2bExSZ3UxUnAxQmlrbU5JR3VlUkV0OXhsbXRVTi1UMXkxRFo2NHZMMUtSSjJhZ0t5NmZTSUsyRFo1OHJIVnYtemNGM21tQnljLXRONV9IZ3pxd05B?oc=5

@@ -1,46 +1,100 @@
 {
- "updated": "2026-12-13T13:10:45.303154+09:00",
+ "updated": "2026-12-13T14:10:54.808404+09:00",
  "car": [
   {
    "name": "자율주행 택시",
-   "count": 30,
+   "count": 40,
    "items": [
     {
-     "title": "서울 상암서 운전석 비운 자율주행 택시 달린다…국내 최초",
-     "link": "https://www.donga.com/news/Society/article/all/20261213/135189646/1",
-     "t": "2026-12-13T13:11:00+09:00",
-     "by": "donga.com"
+     "title": "현대차·기아, 서울시 자율주행 택시에 '셔클' 플랫폼 적용",
+     "link": "http://www.kdfnews.com/news/articleView.html?idxno=192196",
+     "t": "2026-12-13T14:10:00+09:00",
+     "by": "kdfnews.com"
     },
     {
-     "title": "운전석 텅 빈 자율주행 택시…서울 상암서 15일부터 달린다",
-     "link": "https://www.munhwa.com/article/11638285?ref=naver",
-     "t": "2026-12-13T13:03:00+09:00",
-     "by": "munhwa.com"
+     "title": "서울 상암서 무인 ' 자율주행 택시' 운행…세계 3번째",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261213140703YHz",
+     "t": "2026-12-13T14:07:00+09:00",
+     "by": "yonhapnewstv.co.kr"
     },
     {
-     "title": "서울 상암서 국내 첫 무인 자율주행 택시 운행…15일부터 무료 서비스",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893398",
-     "t": "2026-12-13T13:00:00+09:00",
-     "by": "hansbiz.co.kr"
+     "title": "서울 상암 자율주행 택시, 셔클로 부른다…15일 시작·최대 3인 무료",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851582",
+     "t": "2026-12-13T14:00:00+09:00",
+     "by": "jemin.com"
     },
     {
-     "title": "운전석 비운 '레벨4 무인 자율주행 택시', 15일 서울 상암서 국내 첫 운행",
-     "link": "https://www.insight.co.kr/news/585945",
-     "t": "2026-12-13T12:58:00+09:00",
-     "by": "insight.co.kr"
+     "title": "현대차·기아, 자율주행 택시 운영 플랫폼 고도화… 셔클로 무인 이동 ...",
+     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160085",
+     "t": "2026-12-13T13:58:00+09:00",
+     "by": "koreaittimes.com"
     },
     {
-     "title": "현대차 '셔클' 앱으로 서울시 자율주행 택시 부른다",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449331",
-     "t": "2026-12-13T12:54:00+09:00",
-     "by": "einfomax.co.kr"
+     "title": "현대차·기아, 서울 자율주행 택시에 ‘셔클’ 적용…15일 상암서 첫선",
+     "link": "https://www.sportsseoul.com/news/read/1656203?ref=naver",
+     "t": "2026-12-13T13:56:00+09:00",
+     "by": "sportsseoul.com"
+    }
+   ]
+  },
+  {
+   "name": "현대차",
+   "count": 54,
+   "items": [
+    {
+     "title": "현대차·기아, 서울시 자율주행 택시에 '셔클' 플랫폼 적용",
+     "link": "http://www.kdfnews.com/news/articleView.html?idxno=192196",
+     "t": "2026-12-13T14:10:00+09:00",
+     "by": "kdfnews.com"
+    },
+    {
+     "title": "현대차·기아, 자율주행 택시 운영 플랫폼 고도화… 셔클로 무인 이동 ...",
+     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160085",
+     "t": "2026-12-13T13:58:00+09:00",
+     "by": "koreaittimes.com"
+    },
+    {
+     "title": "현대차·기아, 서울 자율주행 택시에 ‘셔클’ 적용…15일 상암서 첫선",
+     "link": "https://www.sportsseoul.com/news/read/1656203?ref=naver",
+     "t": "2026-12-13T13:56:00+09:00",
+     "by": "sportsseoul.com"
+    },
+    {
+     "title": "15일부터 상암 누비는 자율주행 택시…현대차·기아 '셔클' 적용",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/13/2026121390080.html",
+     "t": "2026-12-13T13:55:00+09:00",
+     "by": "tvchosun.com"
+    },
+    {
+     "title": "현대차·기아, 상암 무인 자율주행 택시에 '셔클' 적용…15일 운행",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202612131342102676de3f0aa1be_7",
+     "t": "2026-12-13T13:44:00+09:00",
+     "by": "thepowernews.co.kr"
     }
    ]
   },
   {
    "name": "중국산 부품",
-   "count": 26,
+   "count": 28,
    "items": [
+    {
+     "title": "한국 자동차 공급망 부담 커지나..미국, 중국산 부품 사용 지적",
+     "link": "https://kpenews.com/View.aspx?No=4355889",
+     "t": "2026-12-13T13:50:00+09:00",
+     "by": "kpenews.com"
+    },
+    {
+     "title": "美, 한국차 중국산 부품 겨냥… 업계 긴장",
+     "link": "https://www.kbmaeil.com/article/20261213500398",
+     "t": "2026-12-13T13:38:00+09:00",
+     "by": "kbmaeil.com"
+    },
+    {
+     "title": "美, 한국차 중국산 부품 겨냥",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467382",
+     "t": "2026-12-13T13:28:00+09:00",
+     "by": "goodnews1.com"
+    },
     {
      "title": "美, 한국 자동차 겨냥 \"중국산 부품 세탁\"…25% 관세 카드 꺼냈다",
      "link": "https://www.thepublic.kr/news/articleView.html?idxno=331201",
@@ -52,96 +106,42 @@
      "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612120044&t=NN",
      "t": "2026-12-12T21:15:00+09:00",
      "by": "wowtv.co.kr"
-    },
-    {
-     "title": "“싸구려 중국산 부품으로 미국 위협”…美 무역대표부 이번엔 韓 자동...",
-     "link": "https://www.mk.co.kr/article/12232713",
-     "t": "2026-12-12T20:35:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "미국 \"한국이 중국산 부품 세탁\"…'한국 겨냥' 대체 왜?",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890035&plink=ORI&cooper=NAVER",
-     "t": "2026-12-12T20:14:00+09:00",
-     "by": "sbs.co.kr"
-    },
-    {
-     "title": "중국산 부품 쓴다며 '원산지 세탁'‥美, 25% 관세 카드로 한국에 중국 견...",
-     "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000102_37004.html",
-     "t": "2026-12-12T20:10:00+09:00",
-     "by": "imnews.imbc.com"
-    }
-   ]
-  },
-  {
-   "name": "현대차",
-   "count": 48,
-   "items": [
-    {
-     "title": "현대차·기아, 인도서 90만대 고지 넘었다…SUV 현지화 전략 통했다",
-     "link": "https://www.asiatime.co.kr/article/20261213500041",
-     "t": "2026-12-13T13:16:00+09:00",
-     "by": "asiatime.co.kr"
-    },
-    {
-     "title": "현대차 '셔클' 앱으로 서울시 자율주행 택시 부른다",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449331",
-     "t": "2026-12-13T12:54:00+09:00",
-     "by": "einfomax.co.kr"
-    },
-    {
-     "title": "앱으로 호출부터 하차까지…현대차·기아, 서울시 자율주행 택시에 ‘셔...",
-     "link": "https://www.etoday.co.kr/news/view/2660154",
-     "t": "2026-12-13T12:42:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "서울 상암서 자율주행 택시 달린다…현대차·기아 '셔클'로 호출",
-     "link": "https://www.ddaily.co.kr/page/view/2026121312374212154",
-     "t": "2026-12-13T12:38:00+09:00",
-     "by": "ddaily.co.kr"
-    },
-    {
-     "title": "상암 레벨4 무인택시, '셔클'로 부른다… 현대차·기아, 15일 개시",
-     "link": "https://view.asiae.co.kr/article/2026121312373033716",
-     "t": "2026-12-13T12:37:00+09:00",
-     "by": "view.asiae.co.kr"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 29,
+   "count": 32,
    "items": [
+    {
+     "title": "차량 승강기로만 연결된 지하주차장, 전기차 충전기 설치 제한안 심의",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851587",
+     "t": "2026-12-13T14:04:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "광명시, 전기차 화재 안전교육 실시",
+     "link": "http://www.breaknews.com/1259446",
+     "t": "2026-12-13T13:48:00+09:00",
+     "by": "breaknews.com"
+    },
+    {
+     "title": "기후부 “승강기 출입 지하주차장서 전기차 충전기 설치 안 돼”",
+     "link": "https://www.kyeonggi.com/article/20261213580064",
+     "t": "2026-12-13T13:22:00+09:00",
+     "by": "kyeonggi.com"
+    },
+    {
+     "title": "진천 전기차 1년 새 85% 늘었다…충전기 117기는 군비 '0원'",
+     "link": "https://www.jbnews.com/news/articleView.html?idxno=1518211",
+     "t": "2026-12-13T13:16:00+09:00",
+     "by": "jbnews.com"
+    },
     {
      "title": "차량용 엘리베이터로만 드나드는 지하주차장, 전기차 충전기 설치 제한",
      "link": "https://www.fnnews.com/news/202612131304392954",
      "t": "2026-12-13T13:07:00+09:00",
      "by": "fnnews.com"
-    },
-    {
-     "title": "\"차 승강기 전용 지하주차장… 전기차 충전기 설치 제한\"",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323950&inflow=N",
-     "t": "2026-12-13T12:56:00+09:00",
-     "by": "newstomato.com"
-    },
-    {
-     "title": "차량용 엘리베이터만 있는 지하주차장, 전기차 충전기 설치 제한",
-     "link": "https://www.g-enews.com/view.php?ud=202612131243324300ea13369bfa_1",
-     "t": "2026-12-13T12:48:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "기후부, 차량용 승강기만 연결된 지하주차장에 전기차 충전기 설치 제한",
-     "link": "https://www.ajunews.com/view/20261213105603108",
-     "t": "2026-12-13T12:02:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "전기설비 안전기준 71건 손질…영농형 태양광· 전기차 충전 안전 강화",
-     "link": "https://www.mediapen.com/news/view/1144407",
-     "t": "2026-12-13T12:02:00+09:00",
-     "by": "mediapen.com"
     }
    ]
   },
@@ -183,7 +183,7 @@
   },
   {
    "name": "로봇",
-   "count": 20,
+   "count": 18,
    "items": [
     {
      "title": "피지컬 AI 강국 꿈꾸는 韓…'로봇의 감각' 센서 반도체 양산 기반 취약",
@@ -221,37 +221,37 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 25,
+   "count": 26,
    "items": [
+    {
+     "title": "강릉 입암동서 마을버스· 오토바이 충돌…운전자 중상",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780479",
+     "t": "2026-12-13T14:04:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "강릉서 마을버스· 오토바이 충돌…40대 남성 서울로 이송",
+     "link": "https://www.kado.net/news/articleView.html?idxno=2090937",
+     "t": "2026-12-13T14:00:00+09:00",
+     "by": "kado.net"
+    },
+    {
+     "title": "춘천서 오토바이 ·승용차 등 4대 충돌",
+     "link": "https://www.kwnews.co.kr/article/20261213500764",
+     "t": "2026-12-13T13:43:00+09:00",
+     "by": "kwnews.co.kr"
+    },
+    {
+     "title": "춘천서 만취 역주행 20대, 오토바이 ·승용차 3대 들이받아",
+     "link": "https://www.kyeonggi.com/article/20261213580046",
+     "t": "2026-12-13T13:25:00+09:00",
+     "by": "kyeonggi.com"
+    },
     {
      "title": "춘천서 만취 역주행 20대 입건… 오토바이 등 차량 3대 충돌",
      "link": "https://www.newsis.com/view/NISX20261213_0003906750",
      "t": "2026-12-13T12:07:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "만취 역주행하다 오토바이 ·승용차 3대 충돌…20대 입건",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261213113604a1m",
-     "t": "2026-12-13T11:36:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "심야 역주행한 모닝, 오토바이 등 3대 들이받고 반파…20대 여성 만취운...",
-     "link": "https://www.dt.co.kr/article/12100313?ref=naver",
-     "t": "2026-12-13T11:33:00+09:00",
-     "by": "dt.co.kr"
-    },
-    {
-     "title": "춘천서 만취 역주행하다 오토바이 ·승용차 3대 충돌…20대 입건",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890474&plink=ORI&cooper=NAVER",
-     "t": "2026-12-13T11:27:00+09:00",
-     "by": "sbs.co.kr"
-    },
-    {
-     "title": "춘천서 만취 역주행한 20대… 오토바이 등 차량 3대 들이받아",
-     "link": "https://www.kado.net/news/articleView.html?idxno=2090917",
-     "t": "2026-12-13T11:22:00+09:00",
-     "by": "kado.net"
     }
    ]
   }

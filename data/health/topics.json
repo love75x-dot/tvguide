@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-13T13:10:45.303154+09:00",
+ "updated": "2026-12-13T14:10:54.808404+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 60,
+   "count": 61,
    "angles": [
     "부작용",
     "에 좋은",
@@ -12,6 +12,12 @@
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "광주 독감 검출률 5주째 25% 웃돌아…'연말연시 감염병 확산 주의보'",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092770",
+     "t": "2026-12-13T13:22:00+09:00",
+     "by": "jnilbo.com"
+    },
     {
      "title": "12월 첫 주 독감 입원환자 7년 만에 '최다'…65세 이상이 68.4%",
      "link": "https://www.dongascience.com/news/view/81379",
@@ -35,25 +41,31 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631229",
      "t": "2026-12-12T16:52:00+09:00",
      "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "독감 입원 일주일 새 1,738명…65세 이상이 68.4%",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851369",
-     "t": "2026-12-12T14:56:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 24,
+   "count": 26,
    "angles": [
-    "효능",
     "먹는 법",
-    "에 좋은"
+    "에 좋은",
+    "효능"
    ],
    "items": [
+    {
+     "title": "공복에 먼저 먹으면 좋은 음식 들... 혈당, 체중, 콜레스테롤에 어떤 변...",
+     "link": "https://kormedi.com/?p=2923976",
+     "t": "2026-12-13T14:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "“똑같이 먹었는데 혈당은 왜 다르지?”…밥 먹고 30분 사이에 벌어지는...",
+     "link": "https://www.sedaily.com/article/20125996?ref=naver",
+     "t": "2026-12-13T13:32:00+09:00",
+     "by": "sedaily.com"
+    },
     {
      "title": "“아침 산책 vs 저녁 산책”… 혈당 잡으려면 언제 걸어야 할까?",
      "link": "https://kormedi.com/?p=2922839",
@@ -71,18 +83,6 @@
      "link": "https://www.sedaily.com/article/20125946?ref=naver",
      "t": "2026-12-13T07:02:00+09:00",
      "by": "sedaily.com"
-    },
-    {
-     "title": "“아침 먹고 혈당 덜 올라”… 지난 밤 먹은 ‘보리’의 효과",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102232.html",
-     "t": "2026-12-13T06:02:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "“케이크 먹고도 혈당 걱정 더는 법”… 최화정 추천한 ‘뒤꿈치 들기’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102090.html",
-     "t": "2026-12-13T02:31:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -173,7 +173,7 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 11,
+   "count": 10,
    "angles": [
     "에 좋은",
     "먹는 법"
@@ -253,9 +253,52 @@
    ]
   },
   {
-   "name": "감기",
+   "name": "콜레스테롤",
    "kind": "질환·증상",
    "count": 8,
+   "angles": [
+    "에 좋은",
+    "먹는 법",
+    "효능",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "공복에 먼저 먹으면 좋은 음식 들... 혈당, 체중, 콜레스테롤에 어떤 변...",
+     "link": "https://kormedi.com/?p=2923976",
+     "t": "2026-12-13T14:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "혈압·콜레스테롤 관리 로 합병증 예방 [헬스]",
+     "link": "https://www.mk.co.kr/article/12226289",
+     "t": "2026-12-12T21:01:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "“뜻밖의 콜레스테롤 개선 효과”… 운동 후 ‘사우나’ 하면 좋아",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102396.html",
+     "t": "2026-12-11T20:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "[고지혈증의 경고 4] 콜레스테롤 높으면 심장이 위험하다",
+     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215292",
+     "t": "2026-12-11T15:16:00+09:00",
+     "by": "100ssd.co.kr"
+    },
+    {
+     "title": "겨울에 달라지는 콜레스테롤… 심혈관 질환자, 관리에 더 신경써야",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101289.html",
+     "t": "2026-12-11T13:13:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 7,
    "angles": [],
    "items": [
     {
@@ -372,48 +415,6 @@
    ]
   },
   {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "에 좋은",
-    "효능",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "혈압·콜레스테롤 관리 로 합병증 예방 [헬스]",
-     "link": "https://www.mk.co.kr/article/12226289",
-     "t": "2026-12-12T21:01:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "“뜻밖의 콜레스테롤 개선 효과”… 운동 후 ‘사우나’ 하면 좋아",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102396.html",
-     "t": "2026-12-11T20:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "[고지혈증의 경고 4] 콜레스테롤 높으면 심장이 위험하다",
-     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215292",
-     "t": "2026-12-11T15:16:00+09:00",
-     "by": "100ssd.co.kr"
-    },
-    {
-     "title": "겨울에 달라지는 콜레스테롤… 심혈관 질환자, 관리에 더 신경써야",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101289.html",
-     "t": "2026-12-11T13:13:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "중년기에 체중 5% 넘게 줄여 유지한 과체중 성인, 62세 혈압·콜레스테롤...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630566",
-     "t": "2026-12-10T18:18:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "커피",
    "kind": "식품·제철",
    "count": 6,
@@ -456,44 +457,6 @@
    ]
   },
   {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "셀레늄 함유 단백질, 대식세포가 죽은 세포 치워 장 염증 가라앉히도록...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631210",
-     "t": "2026-12-12T16:32:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "만성 염증, 우울증과 심혈관 질환 동반 발생의 공통 요인 가능성",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631163",
-     "t": "2026-12-12T11:24:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "임신·수유기 먹은 지방 종류 따라 새끼 생쥐의 장내 미생물·뇌 염증 지...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630954",
-     "t": "2026-12-11T12:40:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "같은 식이섬유 보충제에도 혈압·염증 반응 달라…장내 세균이 예측 단...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630941",
-     "t": "2026-12-11T11:34:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "고 혈압 환자, 싱겁게 먹어야 할 이유 하나 더⋯골수에 남은 ‘염증의 기...",
-     "link": "https://kormedi.com/?p=2922522",
-     "t": "2026-12-10T13:24:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
    "name": "우유",
    "kind": "식품·제철",
    "count": 5,
@@ -531,6 +494,38 @@
      "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198308",
      "t": "2026-12-10T16:10:00+09:00",
      "by": "weekly.hankooki.com"
+    }
+   ]
+  },
+  {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "셀레늄 함유 단백질, 대식세포가 죽은 세포 치워 장 염증 가라앉히도록...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631210",
+     "t": "2026-12-12T16:32:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "만성 염증, 우울증과 심혈관 질환 동반 발생의 공통 요인 가능성",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631163",
+     "t": "2026-12-12T11:24:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "임신·수유기 먹은 지방 종류 따라 새끼 생쥐의 장내 미생물·뇌 염증 지...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630954",
+     "t": "2026-12-11T12:40:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "같은 식이섬유 보충제에도 혈압·염증 반응 달라…장내 세균이 예측 단...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630941",
+     "t": "2026-12-11T11:34:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -914,6 +909,28 @@
    ]
   },
   {
+   "name": "위암",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "위암 조직 속 헬리코박터균, 면역항암제 효과 낮춘다",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010005049",
+     "t": "2026-12-13T13:54:00+09:00",
+     "by": "asiatoday.co.kr"
+    },
+    {
+     "title": "\"위암 일으키는 헬리코박터균, 면역항암제 효과도 낮춘다\"",
+     "link": "https://www.sportschosun.com/life/2026-12-13/202612130100076370005897",
+     "t": "2026-12-13T13:36:00+09:00",
+     "by": "sportschosun.com"
+    }
+   ]
+  },
+  {
    "name": "감자",
    "kind": "기타",
    "count": 1,
@@ -942,20 +959,6 @@
      "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215292",
      "t": "2026-12-11T15:16:00+09:00",
      "by": "100ssd.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "관절염",
-   "kind": "질환·증상",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "무릎 퇴행성 관절염, 반복되는 통증 방치 말고 조기 치료해야",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630989",
-     "t": "2026-12-11T10:50:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   }

@@ -1,23 +1,38 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-13 13:10 (한국 시간)
+갱신: 2026-12-13 14:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 60건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
-- **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
+- **독감** (질환·증상, 기사 61건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
+- **혈당** (질환·증상, 기사 26건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
 - **치매** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **단백질** (영양제, 기사 14건) · 많이 다룬 방향: 에 좋은, 먹는 법
-- **혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 에 좋은, 먹는 법
+- **혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **다이어트** (운동·생활, 기사 9건) · 많이 다룬 방향: 효능, 에 좋은
-- **감기** (질환·증상, 기사 8건)
+- **콜레스테롤** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능, 부작용
+- **감기** (질환·증상, 기사 7건)
 - **고혈압** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 - **당뇨** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
-- **콜레스테롤** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 효능, 부작용
 - **커피** (식품·제철, 기사 6건) · 많이 다룬 방향: 효능, 에 좋은, 부작용
-- **염증** (질환·증상, 기사 5건)
 - **우유** (식품·제철, 기사 5건) · 많이 다룬 방향: 먹는 법, 효능
+- **염증** (질환·증상, 기사 4건)
 - **탈모** (질환·증상, 기사 4건)
 - **갱년기** (질환·증상, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- 용인시, 취약계층 건강관리 강화…경기도 보건사업 평가 잇단 수상 (fieldnews.kr) http://www.fieldnews.kr/news/articleView.html?idxno=33857
+- “같이 먹었다가 부작용 위험”…함께 먹지 말아야 할 음식+약 조합 4가... (kormedi.com) https://kormedi.com/?p=2923478
+- 충남 청양군, "청춘은 지금부터!" 어르신들의 건강한 변화를 이끈 노쇠... (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1117068
+- 공복에 먼저 먹으면 좋은 음식 들... 혈당, 체중, 콜레스테롤에 어떤 변... (kormedi.com) https://kormedi.com/?p=2923976
+- “췌장암 덜 걸렸다” 하루 두 시간 햇빛에 나가야 할 이유 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101741.html
+- 밤길 어둡던 경북 청송군민 운동 장, 태양광 가로등 20개로 환해진다 (imaeil.com) https://www.imaeil.com/page/view/2026121309265605444
+- 위암 조직 속 헬리코박터균, 면역항암제 효과 낮춘다 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261213010005049
+- 옥천군보건소, 통합건강증진사업 4년 연속 우수기관 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1117084
+- 부여소방서, 동절기 취약계층 화재예방 및 생활안전 지원활동 본격 추진 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1117073
+- "물 안 마시고 비타민C 고용량 먹으면"…전문의가 알려준 영양제 고르는... (newsis.com) https://www.newsis.com/view/NISX20261213_0003906696
+- 다능성 줄기세포 활용한 근육 재생 기술, 근육 손상 및 난치성 근육질환... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631283
+- "위암 일으키는 헬리코박터균, 면역항암제 효과도 낮춘다" (sportschosun.com) https://www.sportschosun.com/life/2026-12-13/202612130100076370005897
+- “똑같이 먹었는데 혈당은 왜 다르지?”…밥 먹고 30분 사이에 벌어지는... (sedaily.com) https://www.sedaily.com/article/20125996?ref=naver
+- 양구군보건소 심뇌혈관 질환 관리 평가 2개 부문 석권 (kado.net) https://www.kado.net/news/articleView.html?idxno=2090932
+- 광주 독감 검출률 5주째 25% 웃돌아…'연말연시 감염병 확산 주의보' (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000092770
 - 다이어트 중 ‘단백질 셰이크’ 먹는다면… 한수민, “탄수화물 함량부... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102414.html
 - 양구군보건소, 찾아가는 건강교육 성과…도 우수기관 선정 (kukinews.com) https://www.kukinews.com/article/view/kuk202612130021?mtm_campaign=naver
 - 진주시, 동절기 대책 본격 추진…재해·재난 예방 등 5개 분야 (newspim.com) https://www.newspim.com/news/view/20261213000050
@@ -33,18 +48,3 @@
 - 비만치료제가 오십견 치료에도?... 동물실험서 어깨 관절 운동 개선 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121310000004987?did=NA
 - 동해시, 전천강변 달빛 운동 교실 성료…하반기 만족도 100% (kwnews.co.kr) https://www.kwnews.co.kr/article/20261212500168
 - 양구군보건소, 도 심뇌혈관 질환 예방 ·관리 사업 평가 2개 부문 석권 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261213500045
-- 옥천군보건소, 충북 통합건강증진사업 우수사례 평가 4년 연속 우수기관... (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1199078
-- 흑곰 새끼 맡을 어미곰, 건강 ·나이·새끼 수가 기준 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=421424
-- 아침 운동과 저녁 운동, 살 빼는 효과는?⋯체중 감량 차이 평균 70g (kormedi.com) https://kormedi.com/?p=2923955
-- 고성군보건소 2027년 통합건강증진사업 주민요구도 설문조사 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261212500301
-- 칼칼한 닭볶음탕은 어때?…살 빼는 데 도움 되는 5가지 음식 조합 (kormedi.com) https://kormedi.com/?p=2923880
-- “못 참을 때마다 마셨다”… ‘37kg 감량’ 풍자의 다이어트 비결 (kormedi.com) https://kormedi.com/?p=2922553
-- 양구군보건소 '2026년 강원특별자치도 심뇌혈관 질환 예방 ·관리 사업 워... (jeonmae.co.kr) https://www.jeonmae.co.kr/news/articleView.html?idxno=1321715
-- 농림분야 안전대책 이행률 91.6%…농식품부, 내년 농업안전정책과 신설 (ajunews.com) https://www.ajunews.com/view/20261213094020037
-- 12월 첫 주 독감 입원환자 7년 만에 '최다'…65세 이상이 68.4% (dongascience.com) https://www.dongascience.com/news/view/81379
-- 양구군보건소, 심뇌혈관 질환 예방 ·관리 사업 2개 부문 우수기관 선정 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5094382
-- 김해시 직장 운동 경기부, 인권과 존중의 스포츠문화 조성 앞장 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=591458
-- 광주 광산구, 비만예방관리·신체활동사업 우수기관 동시 선정 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000092732
-- 인천시교육청, '인천교육정책 연구 콘퍼런스' 성료 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261211010004040
-- 먹는 GLP-1 '파운다요' 당뇨 승인…리벨서스 직접 비교서 우위 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=102825
-- 남성과는 증상이 다르다…여성이 지켜야 할 심장 건강 원칙 (kormedi.com) https://kormedi.com/?p=2923873

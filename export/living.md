@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-14 04:10 (한국 시간)
+갱신: 2026-12-14 05:10 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 229건) · 많이 다룬 방향: 방법, 추천
 - **난방** (계절 살림, 기사 64건) · 많이 다룬 방향: 주의, 추천, 방법, 절약
@@ -33,6 +33,9 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 김장 쓰레기, 특별대책 아닌 상설대책 필요[최종수의 기후이야기] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01105366645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 안산 군자농협·고향주부모임·사랑나눔봉사단, ‘사랑의 김장 김치’로... (nongmin.com) https://www.nongmin.com/article/20261211500670
+- 물가 붙잡은 '에너지 3종 세트'…올해 청구서 최소 6조 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01102086645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - LADWP 임시 온라인 요금 납부 시스템 가동…고객 정보 유출 정황은 없어 (koreadaily.com) https://www.koreadaily.com/article/20261213103347658
 - 연말 여행 떠나기 전 꼭 확인하세요…빈집털이 막는 5가지 방법 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512472
 - S-OIL 울산공장, 취약계층 난방 비 1억 쾌척 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075053
@@ -50,6 +53,3 @@
 - 삼성중공업, 지역사회에 6,500포기 김장 나눔 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737443&ref=A
 - 에쓰오일, 울산 취약계층 난방 비 1억 기탁 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=588919
 - 박재용 울산 남울주소방서 청량 남성의용소방대장, 천사의 집에 배추 1... (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=588913
-- 도시가스 절약 캐시백 신청 시작…이사한 집은 작년 고지서부터 확인 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=851706
-- KAI·사천시·우주항공청, 김장 김치 나눔 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600831
-- 창원 구암1동 복지패밀리봉사회, 김장 행사 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600820

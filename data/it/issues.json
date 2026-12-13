@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:10:56.887099+09:00",
+ "updated": "2026-12-14T05:10:50.607565+09:00",
  "all": [
   {
    "name": "삼성전자",
@@ -39,8 +39,26 @@
   },
   {
    "name": "반도체",
-   "count": 39,
+   "count": 41,
    "items": [
+    {
+     "title": "USTR 대표 \"中 생산능력 확충 방치\"…韓 자동차 이어 반도체 겨냥",
+     "link": "https://view.asiae.co.kr/article/2026121405085702472",
+     "t": "2026-12-14T05:08:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "\"제조강국 韓, 온디바이스 AI칩 기회…완제품 기업 반도체 기획력 키워...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01141446645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-14T05:03:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "자동차 넘어 반도체 ·물류까지…현대차그룹, 로봇 사업 수익화 공략 [휴...",
+     "link": "https://www.etoday.co.kr/news/view/2659828",
+     "t": "2026-12-14T05:02:00+09:00",
+     "by": "etoday.co.kr"
+    },
     {
      "title": "GPU에 ASIC까지 가세… 반도체 핵심 기판 공급난 2028년까지 간다",
      "link": "https://www.mt.co.kr/industry/2026/12/14/2026121316252368347",
@@ -52,24 +70,6 @@
      "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322071",
      "t": "2026-12-14T03:32:00+09:00",
      "by": "wolyo.co.kr"
-    },
-    {
-     "title": "삼성전자 16일부터 글로벌 전략회의…로봇·AI·반도체 사업 점검",
-     "link": "http://www.kjdaily.com/article.php?aid=1797175387695220276",
-     "t": "2026-12-14T00:26:00+09:00",
-     "by": "kjdaily.com"
-    },
-    {
-     "title": "[부경호의 미래를 묻다] 메모리 반도체 점유율 1위 한국…40년 전 일본처...",
-     "link": "https://www.joongang.co.kr/article/25487173",
-     "t": "2026-12-14T00:14:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "마이크론·브로드컴 날았다…폭락장 맞은 국내 반도체 주, 저가 매수 기...",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513592",
-     "t": "2026-12-14T00:06:00+09:00",
-     "by": "pinpointnews.co.kr"
     }
    ]
   },
@@ -114,6 +114,12 @@
    "count": 21,
    "items": [
     {
+     "title": "“車보다 돈 되는 로봇”…글로벌 완성차, 휴머노이드 패권 경쟁 [휴머...",
+     "link": "https://www.etoday.co.kr/news/view/2659881",
+     "t": "2026-12-14T05:02:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
      "title": "삼성전자 16일부터 글로벌 전략회의…로봇·AI·반도체 사업 점검",
      "link": "http://www.kjdaily.com/article.php?aid=1797175387695220276",
      "t": "2026-12-14T00:26:00+09:00",
@@ -136,19 +142,25 @@
      "link": "https://www.fnnews.com/news/202612131907111087",
      "t": "2026-12-13T19:08:00+09:00",
      "by": "fnnews.com"
-    },
-    {
-     "title": "글로벌 큰손도 러브콜…토종 PEF의 약진[시그널]",
-     "link": "https://www.sedaily.com/article/20126109?ref=naver",
-     "t": "2026-12-13T17:52:00+09:00",
-     "by": "sedaily.com"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 20,
+   "count": 19,
    "items": [
+    {
+     "title": "해킹 사태에 '생체 결제' 비상, 암호화가 관건",
+     "link": "https://www.sidae.com/article/2026121311200997657",
+     "t": "2026-12-14T05:00:00+09:00",
+     "by": "sidae.com"
+    },
+    {
+     "title": "美도 동시다발 ‘AI 해킹 ’… 메릴랜드州 비상사태 선포",
+     "link": "https://www.donga.com/news/Inter/article/all/20261214/135192413/2",
+     "t": "2026-12-14T04:34:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "바이낸스 8조 원 털리고 LG엔솔 일부 멈췄다…인공지능 해킹 공습",
      "link": "https://www.g-enews.com/view.php?ud=202612131706491504fbbec65dfb_1",
@@ -166,18 +178,6 @@
      "link": "https://www.hankookilbo.com/news/article/A2026121313260002396?did=NA",
      "t": "2026-12-14T00:10:00+09:00",
      "by": "hankookilbo.com"
-    },
-    {
-     "title": "라이언에어 승객 50만 명 정보 , 결제대행사 APEXX 해킹 으로 노출…카드...",
-     "link": "https://www.wikitree.co.kr/articles/1182906",
-     "t": "2026-12-14T00:10:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "NHN클라우드 해킹 여파 확산…페이코·티딜 이어 기아샵도 정보 유출",
-     "link": "https://byline.network/?p=9004111222631771",
-     "t": "2026-12-14T00:10:00+09:00",
-     "by": "byline.network"
     }
    ]
   },

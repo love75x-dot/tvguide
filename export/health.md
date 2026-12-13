@@ -1,10 +1,10 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-14 04:10 (한국 시간)
+갱신: 2026-12-14 05:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 65건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **혈당** (질환·증상, 기사 21건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
+- **혈당** (질환·증상, 기사 20건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
+- **단백질** (영양제, 기사 16건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **치매** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
-- **단백질** (영양제, 기사 15건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **다이어트** (운동·생활, 기사 10건) · 많이 다룬 방향: 효능, 에 좋은
 - **혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **감기** (질환·증상, 기사 8건)
@@ -18,6 +18,10 @@
 - **갱년기** (질환·증상, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- 단백질, 언제 얼마나 먹어야 할까 [근거에 기반한 시대건강 120] ? (sidae.com) https://www.sidae.com/article/2026121311374131512
+- [김소형의 본초 테라피] 건강 열쇠를 품은 초록빛 보석 ‘피스타치오’ (metroseoul.co.kr) http://www.metroseoul.co.kr/article/20261127500049
+- [단독]“건강 관리 잘하는 국민에 인센티브” (donga.com) https://www.donga.com/news/Health/article/all/20261213/135192388/2
+- 아시아 6개국 암전문가, 암생존자 ‘치료 이후의 삶’ 어떨까? (sports.khan.co.kr) https://sports.khan.co.kr/article/202612140423003?pt=nv
 - “식후혈당 개선 효과” 밥에 넣으면 좋을 ‘완두콩’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102390.html
 - 제시, 대담한 시스루 셔츠 근황…탄탄한 몸매 비결은 하체 운동 (newsis.com) https://www.newsis.com/view/NISX20261211_0003905795
 - “단백질 풍부해 기력 확 살아난다” 이혜정 추천 ‘겨울 보양식’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102408.html
@@ -44,7 +48,3 @@
 - 고려대 안산병원, 비만 치료제 리라글루티드의 오십견 개선 가능성 확인 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216316
 - 독감 의심환자 7주 연속 증가…입원환자 6년여 만에 최다 (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2456299
 - 송년회·신년회 과식·소화불량 이겨낼 다이어트 해법은? (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780560
-- [연구·신뢰] 난수와 일치한 논문 500편…‘해외 연구’ 광고 믿을까 (coinreaders.com) http://coinreaders.com/278360
-- 인천광역시교육청, '2026 인천교육정책 연구 콘퍼런스' 개최 (globalepic.co.kr) https://www.globalepic.co.kr/view.php?ud=2026121112174029686e1e092a28_29
-- "위암 조직에 남아 면역항암제 효과 낮춘다 "...분당서울대병원·KAIST 공... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216305
-- [확대경] 함평군 해보면 인구↑...무안군 조암동마을 으뜸마을 선정... ... (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=150328

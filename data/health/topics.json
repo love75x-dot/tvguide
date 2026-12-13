@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:10:56.887099+09:00",
+ "updated": "2026-12-14T05:10:50.607565+09:00",
  "topics": [
   {
    "name": "독감",
@@ -46,7 +46,7 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 21,
+   "count": 20,
    "angles": [
     "먹는 법",
     "에 좋은",
@@ -82,6 +82,47 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71254",
      "t": "2026-12-13T09:00:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 16,
+   "angles": [
+    "에 좋은",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "단백질, 언제 얼마나 먹어야 할까 [근거에 기반한 시대건강 120] ?",
+     "link": "https://www.sidae.com/article/2026121311374131512",
+     "t": "2026-12-14T05:11:00+09:00",
+     "by": "sidae.com"
+    },
+    {
+     "title": "“단백질 풍부해 기력 확 살아난다” 이혜정 추천 ‘겨울 보양식’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102408.html",
+     "t": "2026-12-14T02:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "다이어트 중 ‘단백질 셰이크’ 먹는다면… 한수민, “탄수화물 함량부...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102414.html",
+     "t": "2026-12-13T13:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "아침 커피에 이것 넣으면 단백질 보충… 영양 사가 추천한 7가지",
+     "link": "https://www.segye.com/newsView/20261213502659?OutUrl=naver",
+     "t": "2026-12-13T09:21:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "남양유업 테이크핏, 액상 단백질 시장 3년 연속 1위…1+1 행사 진행",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=331120",
+     "t": "2026-12-13T09:04:00+09:00",
+     "by": "thepublic.kr"
     }
    ]
   },
@@ -125,47 +166,6 @@
      "link": "https://www.imaeil.com/page/view/2026121112503694207",
      "t": "2026-12-12T18:30:00+09:00",
      "by": "imaeil.com"
-    }
-   ]
-  },
-  {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 15,
-   "angles": [
-    "에 좋은",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "“단백질 풍부해 기력 확 살아난다” 이혜정 추천 ‘겨울 보양식’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102408.html",
-     "t": "2026-12-14T02:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "다이어트 중 ‘단백질 셰이크’ 먹는다면… 한수민, “탄수화물 함량부...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102414.html",
-     "t": "2026-12-13T13:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "아침 커피에 이것 넣으면 단백질 보충… 영양 사가 추천한 7가지",
-     "link": "https://www.segye.com/newsView/20261213502659?OutUrl=naver",
-     "t": "2026-12-13T09:21:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "남양유업 테이크핏, 액상 단백질 시장 3년 연속 1위…1+1 행사 진행",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=331120",
-     "t": "2026-12-13T09:04:00+09:00",
-     "by": "thepublic.kr"
-    },
-    {
-     "title": "혈관 재협착 유발하는 단백질 발견…심장 수술 후 합병증 예방 가능성 ...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631214",
-     "t": "2026-12-12T17:10:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -848,28 +848,6 @@
    ]
   },
   {
-   "name": "요거트",
-   "kind": "식품·제철",
-   "count": 2,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "같은 초가공식품인데… 요거트 먹으면 ‘느리게’ 늙고 소시지 먹으면 ...",
-     "link": "https://www.donga.com/news/Health/article/all/20261211/135180005/2",
-     "t": "2026-12-11T04:36:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "요거트 먹으면 ‘느리게’ 늙고, 소시지 먹으면 ‘빠르게’ 늙는다",
-     "link": "https://www.donga.com/news/Health/article/all/20261211/135180005/2",
-     "t": "2026-12-11T04:36:00+09:00",
-     "by": "donga.com"
-    }
-   ]
-  },
-  {
    "name": "지방간",
    "kind": "질환·증상",
    "count": 2,
@@ -944,6 +922,20 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71254",
      "t": "2026-12-13T09:00:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "계란",
+   "kind": "식품·제철",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "장윤주, \"매일 아침의 기록\" 식단 공개…아보카도·사과·계란 담은 건강...",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905931",
+     "t": "2026-12-14T01:30:00+09:00",
+     "by": "newsis.com"
     }
    ]
   }

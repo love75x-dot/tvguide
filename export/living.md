@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-15 00:10 (한국 시간)
+갱신: 2026-12-15 01:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 230건)
 - **난방** (계절 살림, 기사 56건) · 많이 다룬 방향: 주의, 절약
@@ -33,6 +33,7 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- [위키꿀팁] 성탄절 스테이크 굽는 온도, '63도'와 3분 휴지 안전 기준 확... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183212
 - 신정2동 온동네봉사단, 취약계층 김장 나눔 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075168
 - "울산 산업용 전기요금 인하땐 年 최대 4561억 절감" (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075194
 - 스마일게이트, '이클립스: 더 어웨이크닝' 100일 기념 김장 나눔 캠페인... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3172291
@@ -52,4 +53,3 @@
 - 백설기 대신 김장 김치…'이클립스', 이용자들과 나눔 실천하며 100일 기... (xportsnews.com) https://www.xportsnews.com/article/2228952
 - 스마일게이트, '이클립스' 이용자 100명 뭉쳤다… 김장 600포기 이웃에 ... (s-journal.co.kr) https://www.s-journal.co.kr/news/articleView.html?idxno=46352
 - 자생한방병원, 취약계층에 친환경 보일러 무상 교체 지원 (sports.donga.com) https://sports.donga.com/life/article/all/20261214/135199694/1
-- 잦은 비에 딸기 잿빛 곰팡이 병·꽃 곰팡이 병 주의… 하우스 습도 관리 중... (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=72598

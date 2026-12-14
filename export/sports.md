@@ -1,10 +1,10 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-15 00:10 (한국 시간)
+갱신: 2026-12-15 01:08 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 95건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
-- **이강인** (축구, 기사 81건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **이강인** (축구, 기사 82건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
 - **안세영** (기타 종목, 기사 76건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
-- **손흥민** (축구, 기사 70건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **손흥민** (축구, 기사 71건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **김도영** (야구, 기사 43건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
 - **이정후** (야구, 기사 19건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **김민재** (축구, 기사 14건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상
@@ -18,7 +18,7 @@
 - **피겨** (기타 종목, 기사 8건)
 
 ## 지금 스포츠 이슈
-1. **안세영** (언론사 34곳)
+1. **안세영** (언론사 33곳)
    - 57연승 끊긴 안세영 , 더 큰 위기가 온다…21점→15점 배드민턴 대격변 “... http://www.osen.co.kr/article/G1112923326
    - '세계 최강' 안세영에 8전 전패 눈물…日 배드민턴 신성 미야자키 토모... https://www.sportschosun.com/sports-news/2026-12-14/202612140100085380006618
    - '안세영 탈락했는데 또 우승 실패' 영원한 2인자 야마구치 아카네 "마지... http://www.osen.co.kr/article/G1112923441
@@ -26,24 +26,38 @@
    - 강원FC 최병찬·모재현, K리그 11월 이달의 선수상 겨룬다 https://www.kado.net/news/articleView.html?idxno=2091412
    - 왜 지금보다 더 강하게 압박해야 하는가...K리그 경쟁력을 높이는 길 [이... https://news.tf.co.kr/read/soccer/2400999.htm
    - 2026 K리그 화제성 만발했지만, 흥행은 뒷걸음 ‘평균 관중’은 1만 붕괴 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738513&ref=A
-3. **1위** (언론사 29곳)
+3. **1위** (언론사 30곳)
+   - 손흥민 , 10년 연속 ‘한국 빛낸 스포츠 스타’ 1위 https://www.joongang.co.kr/article/25487539
    - 손흥민 , 한국을 빛낸 스포츠스타 10년 연속 1위 http://www.yonhapnewstv.co.kr/news/MYH20261214233112ckg
    - 한국을 빛낸 스포츠 스타...손흥민 10년 연속 1위 https://www.idaegu.co.kr/news/articleView.html?idxno=568385
-   - '59.2%' 압도적 지지…손흥민, 10년 연속 '올해의 스포츠 스타' 1위 https://www.mt.co.kr/sports/2026/12/14/2026121420072454280
-4. **손흥민** (언론사 28곳)
+4. **손흥민** (언론사 29곳)
+   - 손흥민 , 10년 연속 ‘한국 빛낸 스포츠 스타’ 1위 https://www.joongang.co.kr/article/25487539
    - 토트넘 떠난 지 1년 넘었는데 여전한 ' 손흥민 효과'…獨 빌트도 주목한... https://www.mydaily.co.kr/page/view/2026121416034964275
    - [오피셜]LA FC 파격 대격변! 동료들과 결별한 손흥민 →젊은 피 수혈 심혈... https://www.sportschosun.com/football/2026-12-14/202612150100085420006620
-   - 손흥민 , 한국을 빛낸 스포츠스타 10년 연속 1위 http://www.yonhapnewstv.co.kr/news/MYH20261214233112ckg
 5. **이강인** (언론사 25곳)
+   - ' 이강인 독박축구 현실화' 핵심 공격수 알바레즈 PSG 타겟...엔리케 감독... https://m.sports.naver.com/wfootball/article/216/0000144386
    - '졸전' 이강인 , 따끔하게 혼 났다 "그리즈만 수준에 한참 못 미쳐!…재능... https://www.xportsnews.com/article/2229014
    - '발렌시아전 골대 강타 후 자책골 유도' 이강인 "무승부에 실망, 개선점... https://www.mydaily.co.kr/page/view/2026121415335971720
-   - 아틀레티코 수뇌부 '오피셜' 공식 인정, '韓 에이스' 이강인 감독 교체... https://www.sportschosun.com/football/2026-12-14/202612140100084160006435
 6. **호샤 선임** (언론사 12곳)
    - 프로축구 전남 드래곤즈, 브라질 출신 호샤 감독 선임 https://www.joongang.co.kr/article/25487447
    - 전남드래곤즈, 브라질 출신 호샤 감독 선임…조직력 재건 시동 http://www.kwangju.co.kr/article.php?aid=1797244800806318008
    - 전남드래곤즈, 새 사령탑 주니오르 호샤 선임…"항상 승리 추구" https://www.pressian.com/pages/articles/2026121417193824044?utm_source=naver&utm_medium=search
 
 ## 최근 24시간 스포츠 소식
+- 100억 대박! 그런데 출혈 어쩌나…KIA, 15일까지 20인 보호명단 작성→'... (xportsnews.com) https://www.xportsnews.com/article/2229001
+- 손흥민 , 10년 연속 ‘한국 빛낸 스포츠 스타’ 1위 (joongang.co.kr) https://www.joongang.co.kr/article/25487539
+- '박지성과 함께 뛰기 위해서라면' 맨유 '레전드 GK' 깜짝 근황! 56세 반 ... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1736267
+- "어릴 때부터 경쟁만 배운 한국인에게 벌어지는 일"…와튼스쿨 교수의 ... (newsis.com) https://www.newsis.com/view/NISX20261214_0003908189
+- KLPGA 드림 윈터 투어, 대만서 개최…타이완 모바일 레이디스 오픈 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121416395374891
+- ' 이강인 독박축구 현실화' 핵심 공격수 알바레즈 PSG 타겟...엔리케 감독... () https://m.sports.naver.com/wfootball/article/216/0000144386
+- NBA 전설도 홀인원은 못 참지 (chosun.com) https://www.chosun.com/international/international_general/2026/12/15/TZ3R4UYXSJDP3BNEFA2RE5B2Q4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 김민수 1골 1도움… 레인저스 3년 만에 우승컵 (chosun.com) https://www.chosun.com/sports/world-football/2026/12/15/A6QQAWGUIZHTJJFSGSF4JJFFZE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 韓 골퍼 7명, PGA 투어 Q스쿨 전원 탈락 (chosun.com) https://www.chosun.com/sports/golf/2026/12/15/FD5NCSZJSRBMZOJDQHGAUUG5JQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- [한마당] 헛물켠 ‘세기의 대결’ (kmib.co.kr) https://www.kmib.co.kr/article/20261214501673
+- 브라질 언론 "파울리뉴, 중국 대표팀 감독 직 제의받았다"...정작 중국축구... (osen.co.kr) http://www.osen.co.kr/article/G1112923446
+- 대구시, 1부 리그 복귀 대구FC에 역대 최대 118억원 지원…상위권 도약 나... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=98979
+- '같은 피' 韓 국가대표 우완의 끝없는 추락! MLB 12승→마이너리그 ERA 7... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553783998
+- '대전 돌아갈걸 그랬나' 와이스, 휴스턴 악몽→샌디에이고에선?…美유력... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-14/202612150100085250006610
 - '졸전' 이강인 , 따끔하게 혼 났다 "그리즈만 수준에 한참 못 미쳐!…재능... (xportsnews.com) https://www.xportsnews.com/article/2229014
 - 308억 보상선수로 떠난 10R 좌완…"내년에 충분히 활용할 수 있겠다" 캠... (xportsnews.com) https://www.xportsnews.com/article/2228830
 - 고찬유 합류 뒤 SK 2연승…21세 신인의 도전이 시작됐다 (isplus.com) https://isplus.com/article/view/isp202612140099
@@ -60,17 +74,3 @@
 - 도루묵·양미리 어획량 반토막에 '금값' (kado.net) https://www.kado.net/news/articleView.html?idxno=2091426
 - [4·7 강릉보선] 최돈익 "강릉보선 출마…정치 세대교체 선언" (kado.net) https://www.kado.net/news/articleView.html?idxno=2091398
 - '195㎝ 대만 유학파→수련선수 출신 주전까지' 2000년대생 세터 6인방이... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/15/2026121420373116526
-- 김민재 초대박 소식! 'PL 디펜딩 챔피언' 아스널 공격수 하베르츠, 케인... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700690
-- "중국에서 개최하지 마라!" 日 피겨, 왜 일장기 못 둘렀나...사상 첫 '금... (osen.co.kr) http://www.osen.co.kr/article/G1112923272
-- 토트넘 떠난 지 1년 넘었는데 여전한 ' 손흥민 효과'…獨 빌트도 주목한... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121416034964275
-- 쏠퀴즈 정답 12월 15일 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612140282
-- 스무살 김민수, 리그컵 우승 일등공신 (joongang.co.kr) https://www.joongang.co.kr/article/25487471
-- 왜 지금보다 더 강하게 압박해야 하는가...K리그 경쟁력을 높이는 길 [이... (tf.co.kr) https://news.tf.co.kr/read/soccer/2400999.htm
-- 3루수로 다 해봤다, 김도영 이젠 유격수 (joongang.co.kr) https://www.joongang.co.kr/article/25487476
-- '대충격' 이정후 , 터질 것이 터졌다!…美 유력지 '2027시즌 SF 개막 로스... (xportsnews.com) https://www.xportsnews.com/article/2229017
-- 프로야구 FA 1000억 시대 열리나 (joongang.co.kr) https://www.joongang.co.kr/article/25487465
-- 이주영·김승우 단숨에 주전… KBL 판도 흔드는 신인 파워 (joongang.co.kr) https://www.joongang.co.kr/article/25487475
-- [오피셜]LA FC 파격 대격변! 동료들과 결별한 손흥민 →젊은 피 수혈 심혈... (sportschosun.com) https://www.sportschosun.com/football/2026-12-14/202612150100085420006620
-- 李만 바라보는 ATM…더 커진 ‘7번의 무게’ (sports.khan.co.kr) https://sports.khan.co.kr/article/202612150000006?pt=nv
-- KIA 슈퍼스타 소원 성취! 100억 FA 도 미소…"내가 출루하고 도영이가 불... (xportsnews.com) https://www.xportsnews.com/article/2228916
-- 왕좌 비운 타이완 오픈... 김우정·청야니, 108명 우승 경쟁 (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326640

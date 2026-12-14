@@ -1,23 +1,28 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-15 00:10 (한국 시간)
+갱신: 2026-12-15 01:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 31건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈당** (질환·증상, 기사 26건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
 - **고혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
-- **감기** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용
 - **다이어트** (운동·생활, 기사 12건) · 많이 다룬 방향: 효능, 에 좋은
-- **치매** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **감기** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용
+- **치매** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **대장암** (질환·증상, 기사 7건)
 - **걷기** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 - **당뇨** (질환·증상, 기사 6건)
 - **우유** (식품·제철, 기사 5건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
 - **위암** (질환·증상, 기사 5건) · 많이 다룬 방향: 효능
+- **유산균** (영양제, 기사 5건)
 - **콜레스테롤** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 먹는 법
-- **탈모** (질환·증상, 기사 5건) · 많이 다룬 방향: 효능
 
 ## 최근 24시간 건강 소식
+- "야식은 정말 못 참겠어요"…'이 질환' 의심할 수도 (newsis.com) https://www.newsis.com/view/NISX20261214_0003908394
+- “온몸 한 번 훑어볼까”… 건강 검진차 전신 MRI, 득 될 것 없다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402445.html
+- 무료 건강검진·흡연 예방 교육 실시 (koreatimes.com) https://www.koreatimes.com/article/11635288?utm_source=naver
+- 백지연 "일찍 일어나는 사람이 돈도 많이 벌까? 연구 결과 살펴보니.." ... (tvreport.co.kr) https://www.tvreport.co.kr/breaking/article/1098676/
+- 유산균 세럼, 콩-참치 재생크림… K뷰티 뛰어드는 식품업계 (donga.com) https://www.donga.com/news/Economy/article/all/20261214/135199311/2
 - 윤수혁 서울시의원, 중구정신건강복지센터 송년행사 참석… 정신 질환 당... (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=407002
 - [윤희영의 News English] 감기엔 비타민 C라는 주장은 틀렸다 (chosun.com) https://www.chosun.com/opinion/specialist_column/2026/12/14/YB3PT7XZ45BDLFUONDB44WUEHI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - “아침 공복에 먹으면 독소 배출”… 의사가 실제로 먹는 식단 보니 (kormedi.com) https://kormedi.com/?p=2924694
@@ -43,8 +48,3 @@
 - 난포 수만으로 설명하기 어려운 난소 노화 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631507
 - 강원특별자치도, 심뇌혈관 질환 예방 관리사업 워크숍 개최…실무자 80여... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3781679
 - 구강유산균 과장광고 제재에 고개 숙인 홈앤쇼핑 등 5개사…"심의 기준... (newslock.co.kr) http://www.newslock.co.kr/news/articleView.html?idxno=142525
-- 횡성 심명규의원, 심뇌혈관 질환 예방 유공 강원도지사 표창 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261214500364
-- [ 건강 꿀팁] 손 씻기와 '환기'를 챙기세요, 요리·샤워·모임 뒤 짧게 열... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183166
-- 고려대 환경의학 연구 소, 우즈베키스탄 카라칼팍스탄 의대와 환경보건 공... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216414
-- 국토연구원 "행정수도 완성 땐 세종에 일자리 2만9천개·인구유입 7만명... (jbnews.com) https://www.jbnews.com/news/articleView.html?idxno=1518365
-- 아침 공복에 시리얼, 빵 먹었더니… 당뇨 전 단계, 체중에 어떤 변화가... (kormedi.com) https://kormedi.com/?p=2924285

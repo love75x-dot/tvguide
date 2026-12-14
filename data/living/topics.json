@@ -1,50 +1,50 @@
 {
- "updated": "2026-12-14T12:10:49.636974+09:00",
+ "updated": "2026-12-14T13:08:38.925664+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 218,
+   "count": 216,
    "angles": [
     "방법"
    ],
    "items": [
     {
+     "title": "중앙새마을금고, 사랑의 김장 김치 1,600kg 취약계층에 전달",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075116",
+     "t": "2026-12-14T13:00:00+09:00",
+     "by": "ksilbo.co.kr"
+    },
+    {
+     "title": "MC에너지, 18년째 김장 나눔···목포 취약계층에 500포기 전달",
+     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94341",
+     "t": "2026-12-14T12:28:00+09:00",
+     "by": "thereport.co.kr"
+    },
+    {
+     "title": "비엔케이(BNK) 경남은행 함안지점(사랑나눔재단), 김장 김치 10kg 100상자 ...",
+     "link": "https://www.newsgn.com/news/articleView.html?idxno=591815",
+     "t": "2026-12-14T12:22:00+09:00",
+     "by": "newsgn.com"
+    },
+    {
+     "title": "남해군 남면 새마을, 사랑의 김장 나눔행사 실시",
+     "link": "https://www.newsgn.com/news/articleView.html?idxno=591795",
+     "t": "2026-12-14T12:16:00+09:00",
+     "by": "newsgn.com"
+    },
+    {
      "title": "경남 아너 소사이어티 회원들 김장 봉사·성금",
      "link": "https://www.idomin.com/news/articleView.html?idxno=2022140",
      "t": "2026-12-14T11:36:00+09:00",
      "by": "idomin.com"
-    },
-    {
-     "title": "제주도공무원노조, 사랑의 김장 김치 후원",
-     "link": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403371",
-     "t": "2026-12-14T11:30:00+09:00",
-     "by": "jejudomin.co.kr"
-    },
-    {
-     "title": "디에스피드, 사랑의 김장 나눔 동참",
-     "link": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84248",
-     "t": "2026-12-14T11:26:00+09:00",
-     "by": "chukkyung.co.kr"
-    },
-    {
-     "title": "창녕 우포농협, \"올해도 지역어르신들 위한 김장 750포기 직접 버무려 전...",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=134294",
-     "t": "2026-12-14T11:22:00+09:00",
-     "by": "pennmike.com"
-    },
-    {
-     "title": "충주 봉사·종교단체, 취약계층·어르신 겨울나기 지원…반찬· 김장 나...",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780605",
-     "t": "2026-12-14T11:16:00+09:00",
-     "by": "gukjenews.com"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 65,
+   "count": 66,
    "angles": [
     "주의",
     "절약",
@@ -52,6 +52,18 @@
     "추천"
    ],
    "items": [
+    {
+     "title": "도봉소방서, 겨울철 난방 용품 안전 사용 당부",
+     "link": "http://fpn119.co.kr/260826",
+     "t": "2026-12-14T13:02:00+09:00",
+     "by": "fpn119.co.kr"
+    },
+    {
+     "title": "르무통, 2년 연속 문경에 ‘사랑의 연탄· 난방 유 나눔’ 봉사 진행",
+     "link": "https://www.fashionbiz.co.kr/article/231854",
+     "t": "2026-12-14T12:44:00+09:00",
+     "by": "fashionbiz.co.kr"
+    },
     {
      "title": "우리은행, '사랑의 온기나눔' 1억 2천만원 상당 난방 지원",
      "link": "http://www.newsbrite.net/news/articleView.html?idxno=202112",
@@ -69,18 +81,6 @@
      "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134064",
      "t": "2026-12-14T11:22:00+09:00",
      "by": "dailysmart.co.kr"
-    },
-    {
-     "title": "정부, 내년 3월까지 전국 한파쉼터 집중 점검… 난방 ·운영실태 전수 확...",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=306323",
-     "t": "2026-12-14T11:20:00+09:00",
-     "by": "widedaily.com"
-    },
-    {
-     "title": "스미스소니언 동물원, 물범·바다사자 바위 난방",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=421935",
-     "t": "2026-12-14T11:00:00+09:00",
-     "by": "vegannews.co.kr"
     }
    ]
   },
@@ -161,6 +161,44 @@
    ]
   },
   {
+   "name": "에너지바우처",
+   "kind": "생활비·절약",
+   "count": 7,
+   "angles": [],
+   "items": [
+    {
+     "title": "부산시, 소상공인 에너지바우처 신청 31일까지 연장…1인당 20만 원 지원",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781170",
+     "t": "2026-12-14T13:00:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "부산시 소상공인 에너지바우처 신청 31일까지 연장",
+     "link": "https://www.nocutnews.co.kr/news/6621035?utm_source=naver&utm_medium=article&utm_campaign=20261214094159",
+     "t": "2026-12-14T09:42:00+09:00",
+     "by": "nocutnews.co.kr"
+    },
+    {
+     "title": "부산 소상공인 에너지바우처 신청 31일까지 연장",
+     "link": "https://www.sedaily.com/article/20126201?ref=naver",
+     "t": "2026-12-14T08:57:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "부산시, 소상공인 20만원 에너지바우처 신청 연말까지 연장",
+     "link": "https://www.news1.kr/local/busan-gyeongnam/6385400",
+     "t": "2026-12-14T08:43:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "[부산소식] 소상공인 에너지바우처 신청기간 31일까지 연장",
+     "link": "https://www.yna.co.kr/view/AKR20261214016200051?input=1195m",
+     "t": "2026-12-14T08:21:00+09:00",
+     "by": "yna.co.kr"
+    }
+   ]
+  },
+  {
    "name": "보일러",
    "kind": "계절 살림",
    "count": 6,
@@ -197,44 +235,6 @@
      "link": "https://view.asiae.co.kr/article/2026121117380839840",
      "t": "2026-12-11T17:38:00+09:00",
      "by": "view.asiae.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "에너지바우처",
-   "kind": "생활비·절약",
-   "count": 6,
-   "angles": [],
-   "items": [
-    {
-     "title": "부산시 소상공인 에너지바우처 신청 31일까지 연장",
-     "link": "https://www.nocutnews.co.kr/news/6621035?utm_source=naver&utm_medium=article&utm_campaign=20261214094159",
-     "t": "2026-12-14T09:42:00+09:00",
-     "by": "nocutnews.co.kr"
-    },
-    {
-     "title": "부산 소상공인 에너지바우처 신청 31일까지 연장",
-     "link": "https://www.sedaily.com/article/20126201?ref=naver",
-     "t": "2026-12-14T08:57:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "부산시, 소상공인 20만원 에너지바우처 신청 연말까지 연장",
-     "link": "https://www.news1.kr/local/busan-gyeongnam/6385400",
-     "t": "2026-12-14T08:43:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "[부산소식] 소상공인 에너지바우처 신청기간 31일까지 연장",
-     "link": "https://www.yna.co.kr/view/AKR20261214016200051?input=1195m",
-     "t": "2026-12-14T08:21:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "부산시, 소상공인 에너지바우처 31일까지 연장…고정비 부담 완화",
-     "link": "https://www.newspim.com/news/view/20261214000035",
-     "t": "2026-12-14T07:52:00+09:00",
-     "by": "newspim.com"
     }
    ]
   },
@@ -282,7 +282,7 @@
   {
    "name": "동파",
    "kind": "계절 살림",
-   "count": 4,
+   "count": 3,
    "angles": [],
    "items": [
     {
@@ -302,12 +302,6 @@
      "link": "https://biz.heraldcorp.com/article/10967596?ref=naver",
      "t": "2026-12-13T07:05:00+09:00",
      "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "안전한 겨울 위한 '한파 종합대책'… 동파 막고 취약계층 살핀다",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888632&plink=ORI&cooper=NAVER",
-     "t": "2026-12-11T12:34:00+09:00",
-     "by": "sbs.co.kr"
     }
    ]
   },
@@ -556,20 +550,6 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=421224",
      "t": "2026-12-13T05:08:00+09:00",
      "by": "vegannews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "소파",
-   "kind": "인테리어·가구",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "옷장 높이부터 소파 착석감까지…에몬스, ‘맞춤형 가구’ 승부수",
-     "link": "https://biz.heraldcorp.com/article/10966804?ref=naver",
-     "t": "2026-12-11T12:48:00+09:00",
-     "by": "biz.heraldcorp.com"
     }
    ]
   },

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-14T12:10:49.636974+09:00",
+ "updated": "2026-12-14T13:08:38.925664+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 57,
+   "count": 53,
    "angles": [
     "에 좋은",
     "부작용",
@@ -46,13 +46,25 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 20,
+   "count": 22,
    "angles": [
     "에 좋은",
     "먹는 법",
     "효능"
    ],
    "items": [
+    {
+     "title": "경북 청송군보건의료원, 주민 스스로 혈압· 혈당 관리 …심뇌혈관질환 예...",
+     "link": "https://www.imaeil.com/page/view/2026121412382506504",
+     "t": "2026-12-14T13:02:00+09:00",
+     "by": "imaeil.com"
+    },
+    {
+     "title": "자주 먹는 외식 메뉴인데… 열량 높고 혈당 치솟는 '이 음식'",
+     "link": "https://www.wikitree.co.kr/articles/1182955",
+     "t": "2026-12-14T12:14:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "\"약 잘 먹는데 왜 높지?\"… 겨울철 혈압·혈당 오르는 이유와 관리법",
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71394",
@@ -70,25 +82,13 @@
      "link": "https://dailymedi.com/news/news_view.php?wr_id=943503",
      "t": "2026-12-14T10:08:00+09:00",
      "by": "dailymedi.com"
-    },
-    {
-     "title": "“춥다고 이불 속에만?”⋯식후 10분 ‘이것’ 하면 혈당 덜 오른다",
-     "link": "https://kormedi.com/?p=2922838",
-     "t": "2026-12-13T17:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "공복에 먼저 먹으면 좋은 음식 들... 혈당, 체중, 콜레스테롤에 어떤 변...",
-     "link": "https://kormedi.com/?p=2923976",
-     "t": "2026-12-13T14:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 15,
+   "count": 16,
    "angles": [
     "부작용",
     "먹는 법",
@@ -96,6 +96,12 @@
     "효능"
    ],
    "items": [
+    {
+     "title": "요리 못하는 사람일수록 주목…주 1회 '이것' 했더니 치매 위험 67% '뚝'...",
+     "link": "https://www.imaeil.com/page/view/2026121408174077926",
+     "t": "2026-12-14T12:24:00+09:00",
+     "by": "imaeil.com"
+    },
     {
      "title": "일주일에 한 번이라도 요리했더니…치매 위험에 나타난 변화",
      "link": "https://zdnet.co.kr/view/?no=20261214083033",
@@ -119,12 +125,85 @@
      "link": "https://view.asiae.co.kr/article/2026121115314742112",
      "t": "2026-12-13T07:03:00+09:00",
      "by": "view.asiae.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 13,
+   "angles": [],
+   "items": [
+    {
+     "title": "고혈압·당뇨병 진료비 걱정 던다",
+     "link": "https://www.naeil.com/news/read/612269?ref=naver",
+     "t": "2026-12-14T13:02:00+09:00",
+     "by": "naeil.com"
     },
     {
-     "title": "\"여보, 일주일에 딱 한 번만 해봐요\"…별일 아닌 줄 알았는데 치매 위험...",
-     "link": "https://view.asiae.co.kr/article/2026121115314742112",
-     "t": "2026-12-13T07:03:00+09:00",
-     "by": "view.asiae.co.kr"
+     "title": "고혈압·당뇨 관리로 심근경색·뇌졸중 발생 줄었지만…뇌졸중 치명률은...",
+     "link": "https://www.fnnews.com/news/202612140850304339",
+     "t": "2026-12-14T12:00:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "성동구, 고혈압·당뇨병 의료비 지원 확대… 연령 제한 없이 지원 ,모든...",
+     "link": "https://www.cnbizm.com/news/articleView.html?idxno=324772",
+     "t": "2026-12-14T11:46:00+09:00",
+     "by": "cnbizm.com"
+    },
+    {
+     "title": "성동구, 고혈압·당뇨병 진료비 지원 연령 제한 없앤다…최대 8만원",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780802",
+     "t": "2026-12-14T10:50:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "성동구, 고혈압·당뇨병 의료비 지원 문턱 낮춘다…전 연령 최대 8만원",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=326387",
+     "t": "2026-12-14T10:09:00+09:00",
+     "by": "ppss.kr"
+    }
+   ]
+  },
+  {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 13,
+   "angles": [
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "건강검진 결과지 ‘단백뇨 의심’…단백질 섭취부터 줄여야 할까? [건강...",
+     "link": "https://www.kyeonggi.com/article/20261214580030",
+     "t": "2026-12-14T13:02:00+09:00",
+     "by": "kyeonggi.com"
+    },
+    {
+     "title": "소진 “즐겨 먹는다” 밝힌 ‘파스타’… 단백질은 많고 혈당 지수 낮다",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121400938.html",
+     "t": "2026-12-14T11:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "단백질, 언제 얼마나 먹어야 할까 [근거에 기반한 시대건강 120] ?",
+     "link": "https://www.sidae.com/article/2026121311374131512",
+     "t": "2026-12-14T05:11:00+09:00",
+     "by": "sidae.com"
+    },
+    {
+     "title": "“단백질 풍부해 기력 확 살아난다” 이혜정 추천 ‘겨울 보양식’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102408.html",
+     "t": "2026-12-14T02:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "다이어트 중 ‘단백질 셰이크’ 먹는다면… 한수민, “탄수화물 함량부...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102414.html",
+     "t": "2026-12-13T13:01:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   },
@@ -165,85 +244,6 @@
      "link": "https://www.tjb.co.kr/news05/bodo/view/id/107210",
      "t": "2026-12-13T20:42:00+09:00",
      "by": "tjb.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 12,
-   "angles": [],
-   "items": [
-    {
-     "title": "고혈압·당뇨 관리로 심근경색·뇌졸중 발생 줄었지만…뇌졸중 치명률은...",
-     "link": "https://www.fnnews.com/news/202612140850304339",
-     "t": "2026-12-14T12:00:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "성동구, 고혈압·당뇨병 의료비 지원 확대… 연령 제한 없이 지원 ,모든...",
-     "link": "https://www.cnbizm.com/news/articleView.html?idxno=324772",
-     "t": "2026-12-14T11:46:00+09:00",
-     "by": "cnbizm.com"
-    },
-    {
-     "title": "성동구, 고혈압·당뇨병 진료비 지원 연령 제한 없앤다…최대 8만원",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780802",
-     "t": "2026-12-14T10:50:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "성동구, 고혈압·당뇨병 의료비 지원 문턱 낮춘다…전 연령 최대 8만원",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=326387",
-     "t": "2026-12-14T10:09:00+09:00",
-     "by": "ppss.kr"
-    },
-    {
-     "title": "성동구, 고혈압ㆍ당뇨병 의료비 지원 확대... '모든 연령, 최대 8만원'",
-     "link": "https://www.hg-times.com/news/articleView.html?idxno=307870",
-     "t": "2026-12-14T10:06:00+09:00",
-     "by": "hg-times.com"
-    }
-   ]
-  },
-  {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 12,
-   "angles": [
-    "에 좋은",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "소진 “즐겨 먹는다” 밝힌 ‘파스타’… 단백질은 많고 혈당 지수 낮다",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121400938.html",
-     "t": "2026-12-14T11:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "단백질, 언제 얼마나 먹어야 할까 [근거에 기반한 시대건강 120] ?",
-     "link": "https://www.sidae.com/article/2026121311374131512",
-     "t": "2026-12-14T05:11:00+09:00",
-     "by": "sidae.com"
-    },
-    {
-     "title": "“단백질 풍부해 기력 확 살아난다” 이혜정 추천 ‘겨울 보양식’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102408.html",
-     "t": "2026-12-14T02:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "다이어트 중 ‘단백질 셰이크’ 먹는다면… 한수민, “탄수화물 함량부...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102414.html",
-     "t": "2026-12-13T13:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "아침 커피에 이것 넣으면 단백질 보충… 영양 사가 추천한 7가지",
-     "link": "https://www.segye.com/newsView/20261213502659?OutUrl=naver",
-     "t": "2026-12-13T09:21:00+09:00",
-     "by": "segye.com"
     }
    ]
   },
@@ -291,12 +291,18 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 9,
+   "count": 10,
    "angles": [
     "에 좋은",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "경북 청송군보건의료원, 주민 스스로 혈압· 혈당 관리 …심뇌혈관질환 예...",
+     "link": "https://www.imaeil.com/page/view/2026121412382506504",
+     "t": "2026-12-14T13:02:00+09:00",
+     "by": "imaeil.com"
+    },
     {
      "title": "\"약 잘 먹는데 왜 높지?\"… 겨울철 혈압·혈당 오르는 이유와 관리법",
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71394",
@@ -320,12 +326,6 @@
      "link": "https://www.segye.com/newsView/20261130510410?OutUrl=naver",
      "t": "2026-12-13T05:35:00+09:00",
      "by": "segye.com"
-    },
-    {
-     "title": "아침에 ‘이 음식’ 먹으면 혈압 뚝 떨어진다? 혈압 관리에 좋은 아침 ...",
-     "link": "https://kormedi.com/?p=2922605",
-     "t": "2026-12-12T22:06:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -447,44 +447,6 @@
      "link": "https://biz.heraldcorp.com/article/10968092?ref=naver",
      "t": "2026-12-14T07:48:00+09:00",
      "by": "biz.heraldcorp.com"
-    }
-   ]
-  },
-  {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "잇몸 염증 심하면 임플란트 못 한다? \"서두르면 오히려 손해\"",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631333",
-     "t": "2026-12-14T10:12:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "염증의 불 끄는⋯‘식탁 위의 소화기’, 들기름 등 3가지",
-     "link": "https://kormedi.com/?p=2924038",
-     "t": "2026-12-14T07:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "셀레늄 함유 단백질, 대식세포가 죽은 세포 치워 장 염증 가라앉히도록...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631210",
-     "t": "2026-12-12T16:32:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "만성 염증, 우울증과 심혈관 질환 동반 발생의 공통 요인 가능성",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631163",
-     "t": "2026-12-12T11:24:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "임신·수유기 먹은 지방 종류 따라 새끼 생쥐의 장내 미생물·뇌 염증 지...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630954",
-     "t": "2026-12-11T12:40:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -637,6 +599,38 @@
    ]
   },
   {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "잇몸 염증 심하면 임플란트 못 한다? \"서두르면 오히려 손해\"",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631333",
+     "t": "2026-12-14T10:12:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "염증의 불 끄는⋯‘식탁 위의 소화기’, 들기름 등 3가지",
+     "link": "https://kormedi.com/?p=2924038",
+     "t": "2026-12-14T07:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "셀레늄 함유 단백질, 대식세포가 죽은 세포 치워 장 염증 가라앉히도록...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631210",
+     "t": "2026-12-12T16:32:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "만성 염증, 우울증과 심혈관 질환 동반 발생의 공통 요인 가능성",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631163",
+     "t": "2026-12-12T11:24:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "우울증",
    "kind": "질환·증상",
    "count": 4,
@@ -770,6 +764,32 @@
    ]
   },
   {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "넘버랩, 올리브오일 유산균 ‘101 다이어트 유산균 겔’ 첫 구매 990원 이...",
+     "link": "https://www.kbsm.net/news/view.php?idx=545790",
+     "t": "2026-12-14T11:00:00+09:00",
+     "by": "kbsm.net"
+    },
+    {
+     "title": "쎌바이오텍, 국제 식품 안전 인증 획득…유산균 수출 확대 추진",
+     "link": "https://www.hankyung.com/article/202612147423i",
+     "t": "2026-12-14T08:49:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "신금주 헥토헬스케어 연구소장 \"체지방 관리+운동 능력까지…유산균 선...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01351366645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-14T08:22:00+09:00",
+     "by": "edaily.co.kr"
+    }
+   ]
+  },
+  {
    "name": "폐렴",
    "kind": "질환·증상",
    "count": 3,
@@ -812,26 +832,6 @@
      "link": "https://www.fnnews.com/news/202612111021251891",
      "t": "2026-12-12T07:00:00+09:00",
      "by": "fnnews.com"
-    }
-   ]
-  },
-  {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "넘버랩, 올리브오일 유산균 ‘101 다이어트 유산균 겔’ 첫 구매 990원 이...",
-     "link": "https://www.kbsm.net/news/view.php?idx=545790",
-     "t": "2026-12-14T11:00:00+09:00",
-     "by": "kbsm.net"
-    },
-    {
-     "title": "쎌바이오텍, 국제 식품 안전 인증 획득…유산균 수출 확대 추진",
-     "link": "https://www.hankyung.com/article/202612147423i",
-     "t": "2026-12-14T08:49:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   },

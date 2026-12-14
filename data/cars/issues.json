@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-14T22:10:56.182359+09:00",
+ "updated": "2026-12-14T23:10:50.000286+09:00",
  "car": [
   {
-   "name": "전기차",
-   "count": 104,
+   "name": "현대차",
+   "count": 103,
    "items": [
+    {
+     "title": "현대차·기아, 산업부·KAMA와 전기차 생태계 강화 MOU…고객 부담 낮추...",
+     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3172292",
+     "t": "2026-12-14T22:44:00+09:00",
+     "by": "ttlnews.com"
+    },
+    {
+     "title": "현대차 와 맞대결서 앞선 기아⋯디자인 경쟁력 앞세워 신차 경쟁 중심으...",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603011",
+     "t": "2026-12-14T22:40:00+09:00",
+     "by": "autodaily.co.kr"
+    },
     {
      "title": "현대차, 생산세액공제 마중물 전기차 경쟁력 UP",
      "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588956",
@@ -18,28 +30,16 @@
      "by": "bizwnews.com"
     },
     {
-     "title": "현대차·기아, '전기차 세액공제 혜택' 소비자·협력사로 확대 추진",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368962",
-     "t": "2026-12-14T21:00:00+09:00",
-     "by": "sisafocus.co.kr"
-    },
-    {
-     "title": "위기의 전기차 산업 돌파구 찾는다",
-     "link": "http://www.ujeil.com/news/articleView.html?idxno=396942",
-     "t": "2026-12-14T20:44:00+09:00",
-     "by": "ujeil.com"
-    },
-    {
-     "title": "현대차·기아 “전기차 혜택 나눌 것”…시점·규모 미정",
-     "link": "https://www.khan.co.kr/article/202612142037005",
-     "t": "2026-12-14T20:37:00+09:00",
-     "by": "khan.co.kr"
+     "title": "현대차 ·기아 양강체제 더 굳어져..기아, 현대차 와 맞대결서 근소한 우...",
+     "link": "http://www.breaknews.com/1259971",
+     "t": "2026-12-14T21:16:00+09:00",
+     "by": "breaknews.com"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 41,
+   "count": 40,
    "items": [
     {
      "title": "현대차·기아, 자율주행 차 넘어 운송 플랫폼 시장 공략",
@@ -75,8 +75,14 @@
   },
   {
    "name": "로봇",
-   "count": 19,
+   "count": 20,
    "items": [
+    {
+     "title": "무논 제초 로봇은 벼 모열과 센서로 길 찾는다",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=422321",
+     "t": "2026-12-14T22:42:00+09:00",
+     "by": "vegannews.co.kr"
+    },
     {
      "title": "항만 넘어 선박까지… KR, 자율주행 로봇 영역 확대",
      "link": "https://www.fnnews.com/news/202612141919013554",
@@ -100,48 +106,42 @@
      "link": "https://www.imaeil.com/page/view/2026121418185628251",
      "t": "2026-12-14T18:50:00+09:00",
      "by": "imaeil.com"
-    },
-    {
-     "title": "한진, GS건설 ‘자이’ 무인 로봇 배송 시연 外 NS홈쇼핑·배달의민족 [...",
-     "link": "https://www.kukinews.com/article/view/kuk202612140213?mtm_campaign=naver",
-     "t": "2026-12-14T17:52:00+09:00",
-     "by": "kukinews.com"
     }
    ]
   },
   {
-   "name": "미래",
+   "name": "배터리",
    "count": 15,
    "items": [
     {
-     "title": "제2회 2026 김해시 AI·로봇 코딩대회 '미래 인재 육성'",
-     "link": "https://www.imaeil.com/page/view/2026121418185628251",
-     "t": "2026-12-14T18:50:00+09:00",
-     "by": "imaeil.com"
+     "title": "아우디, 겨울철 차량 무상점검 실시… 타이어·배터리 등 13개 항목",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364359",
+     "t": "2026-12-14T22:12:00+09:00",
+     "by": "biztribune.co.kr"
     },
     {
-     "title": "대한민국 최초 AI 특화 시범도시 원주, 미래 도시 청사진 그린다",
-     "link": "https://www.kwnews.co.kr/article/20261214501688",
-     "t": "2026-12-14T18:36:00+09:00",
-     "by": "kwnews.co.kr"
+     "title": "(사)한국배터리기술인협회, AI 데이터센터 시대, 실제 배터리 화재 대응...",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=406869",
+     "t": "2026-12-14T17:38:00+09:00",
+     "by": "fntoday.co.kr"
     },
     {
-     "title": "한국의 다음 20년 먹거리는…AI·에너지 융합에 미래 달렸다",
-     "link": "https://www.esgeconomy.com/news/articleView.html?idxno=17765",
-     "t": "2026-12-14T18:16:00+09:00",
-     "by": "esgeconomy.com"
+     "title": "자율주행 ·배터리도 '집중근로' 발등에 불",
+     "link": "https://www.mk.co.kr/article/12233874",
+     "t": "2026-12-14T17:32:00+09:00",
+     "by": "mk.co.kr"
     },
     {
-     "title": "57초마다 SUV 한 대씩…한국GM 부평공장 ‘풀가동‘에도 미래는 불투명",
-     "link": "https://www.viva100.com/article/20261214501353",
-     "t": "2026-12-14T17:58:00+09:00",
-     "by": "viva100.com"
+     "title": "전기차 '중고 헐값' 딱지 떼려면…\"배터리 정보 공유가 해법\"",
+     "link": "https://zdnet.co.kr/view/?no=20261214160108",
+     "t": "2026-12-14T17:14:00+09:00",
+     "by": "zdnet.co.kr"
     },
     {
-     "title": "광주글로벌모터스, 신규 차종·물량 확대 검토…갈등 딛고 미래로",
-     "link": "https://www.newspim.com/news/view/20261214001260",
-     "t": "2026-12-14T17:46:00+09:00",
-     "by": "newspim.com"
+     "title": "[K-배터리 혁신 허브 대전] ①배터리 뚫고 소화액 주입… 전기차 화재 진...",
+     "link": "https://www.joongdo.co.kr/web/view.php?key=20261214010004737",
+     "t": "2026-12-14T16:54:00+09:00",
+     "by": "joongdo.co.kr"
     }
    ]
   },
@@ -156,16 +156,16 @@
      "by": "kidd.co.kr"
     },
     {
-     "title": "살 때는 보조금, 팔 때는 반값… 전기차 130만대 시대의 숙제 [현장+]",
-     "link": "https://www.kukinews.com/article/view/kuk202612140205?mtm_campaign=naver",
-     "t": "2026-12-14T17:46:00+09:00",
-     "by": "kukinews.com"
-    },
-    {
      "title": "한진, GS건설과 손잡고 무인 로봇 배송 시대 연다",
      "link": "https://www.irobotnews.com/news/articleView.html?idxno=50100",
      "t": "2026-12-14T17:46:00+09:00",
      "by": "irobotnews.com"
+    },
+    {
+     "title": "살 때는 보조금, 팔 때는 반값… 전기차 130만대 시대의 숙제 [현장+]",
+     "link": "https://www.kukinews.com/article/view/kuk202612140205?mtm_campaign=naver",
+     "t": "2026-12-14T17:46:00+09:00",
+     "by": "kukinews.com"
     },
     {
      "title": "숙박부터 기차·버스 예약까지 앱 하나로…국토부, '원스톱 여행 시대'...",
@@ -182,38 +182,38 @@
    ]
   },
   {
-   "name": "상생",
+   "name": "관세",
    "count": 14,
    "items": [
     {
-     "title": "힘든 일은 기계, 섬세한 일은 사람…'상생 분업' 서둘러야",
-     "link": "https://www.sidae.com/article/2026120914270993969",
+     "title": "[베트남 주간 이슈] 美 관세 리스크 끝물? '20% 방어' 기대감…95조 북남...",
+     "link": "https://www.insidevina.com/news/articleView.html?idxno=44752",
      "t": "2026-12-14T18:58:00+09:00",
-     "by": "sidae.com"
+     "by": "insidevina.com"
     },
     {
-     "title": "현대차·기아, EV 구매 부담 낮춘다… 8조원대 상생 협력도",
-     "link": "https://www.fnnews.com/news/202612141828123387",
-     "t": "2026-12-14T18:29:00+09:00",
-     "by": "fnnews.com"
+     "title": "트럼프 \"李 만날 것\"… 관세 불확실성·알래스카 LNG 논의 '촉각'",
+     "link": "https://biz.sbs.co.kr/article_hub/20000352705?division=NAVER",
+     "t": "2026-12-14T18:26:00+09:00",
+     "by": "biz.sbs.co.kr"
     },
     {
-     "title": "광주글로벌모터스 상생·미래전략TF 가동…성장대책 마련",
-     "link": "https://www.newsis.com/view/NISX20261214_0003908530",
-     "t": "2026-12-14T17:58:00+09:00",
-     "by": "newsis.com"
+     "title": "“한국 자동차 들, 중국산 부품 세탁…美에 피해” 표적 관세 꺼낸 상황",
+     "link": "https://www.seoul.co.kr/news/international/2026/12/14/20261214500278?wlog_tag3=naver",
+     "t": "2026-12-14T18:22:00+09:00",
+     "by": "seoul.co.kr"
     },
     {
-     "title": "세액공제 혜택 협력사에… 현대차, 車산업 생태계 상생 행보",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261215010005705",
-     "t": "2026-12-14T17:56:00+09:00",
-     "by": "asiatoday.co.kr"
+     "title": "李 \"한·미 관세 합의 잘 지켜질 것…알래스카, 검토 과제\"",
+     "link": "https://www.hankyung.com/article/2026121492571",
+     "t": "2026-12-14T17:50:00+09:00",
+     "by": "hankyung.com"
     },
     {
-     "title": "현대차·기아, 정부와 '전기차 생태계 강화' 맞손⋯2030년까지 8.5조 상생...",
-     "link": "http://www.inews24.com/view/2037141",
-     "t": "2026-12-14T17:48:00+09:00",
-     "by": "inews24.com"
+     "title": "李대통령 \"한·미 관세 합의 잘 지켜질 것…알래스카, 검토 과제\"",
+     "link": "https://www.hankyung.com/article/2026121492571",
+     "t": "2026-12-14T17:50:00+09:00",
+     "by": "hankyung.com"
     }
    ]
   }

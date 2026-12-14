@@ -1,12 +1,12 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-14 22:10 (한국 시간)
+갱신: 2026-12-14 23:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 32건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈당** (질환·증상, 기사 27건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
 - **고혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
-- **치매** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **다이어트** (운동·생활, 기사 14건) · 많이 다룬 방향: 효능, 에 좋은
 - **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
+- **치매** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **감기** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용
 - **혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **대장암** (질환·증상, 기사 7건)
@@ -18,6 +18,9 @@
 - **탈모** (질환·증상, 기사 5건) · 많이 다룬 방향: 효능
 
 ## 최근 24시간 건강 소식
+- “아침 공복에 먹으면 독소 배출”… 의사가 실제로 먹는 식단 보니 (kormedi.com) https://kormedi.com/?p=2924694
+- 조윈 이기숙·유석호의 예방 설계도, 책값은 왜 1만9988원일까 [신간] (sports.donga.com) https://sports.donga.com/life/article/all/20261214/135200234/1
+- 부산진해경제자유구역청, 대형 공사장 8곳 점검…겨울철 위험 요인 확인 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=725519
 - 감기 나았는데 기침 이어지는 이유, 궁금했죠? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402437.html
 - 삼성창원병원, 심뇌혈관 질환 최신 치료기술 공유…지역 의료협력 강화 (kukinews.com) https://www.kukinews.com/article/view/kuk202612140237?mtm_campaign=naver
 - 을지대 임현성 교수팀, AI 스마트안경 실증 연구 주목…우수논문상 3편... (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1028194
@@ -45,6 +48,3 @@
 - 아침 공복에 시리얼, 빵 먹었더니… 당뇨 전 단계, 체중에 어떤 변화가... (kormedi.com) https://kormedi.com/?p=2924285
 - “걷기도 힘들었는데, 48kg 감량” 50대 남성, 비결로 꼽은 ‘혈당 푸드... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401832.html
 - "생리불순 흔할 일?"...젊은여성 '이 증상' 방치했다간, 암까지 번질수... (fnnews.com) https://www.fnnews.com/news/202612100939467700
-- 안전한 겨울 일터 만들기…한랭 질환 예방 캠페인 (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1339348
-- [사설] 독감·코로나 유행 속에 백신 부족이라니 (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044060
-- "생리불순 흔한 일?"...젊은여성 '이 증상' 방치했다간, 암까지 번질수... (fnnews.com) https://www.fnnews.com/news/202612100939467700

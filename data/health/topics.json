@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:10:56.182359+09:00",
+ "updated": "2026-12-14T23:10:50.000286+09:00",
  "topics": [
   {
    "name": "독감",
@@ -128,49 +128,6 @@
    ]
   },
   {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 15,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "주 1회 요리하는 노인, 치매 위험 최대 67% 낮아 (연구)",
-     "link": "https://www.insight.co.kr/news/586088",
-     "t": "2026-12-14T17:40:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "요리 못하는 사람일수록 주목…주 1회 '이것' 했더니 치매 위험 67% '뚝'...",
-     "link": "https://www.imaeil.com/page/view/2026121408174077926",
-     "t": "2026-12-14T12:24:00+09:00",
-     "by": "imaeil.com"
-    },
-    {
-     "title": "일주일에 한 번이라도 요리했더니…치매 위험에 나타난 변화",
-     "link": "https://zdnet.co.kr/view/?no=20261214083033",
-     "t": "2026-12-14T09:00:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "하루 4분30초 격하게 움직이면 ‘치매 위험’ 50% ‘뚝’ [ 건강 +]",
-     "link": "https://www.segye.com/newsView/20261213507810?OutUrl=naver",
-     "t": "2026-12-13T21:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "일주일에 한 번 했을 뿐인데…치매 위험 무려 67% 낮았던 ‘이 습관’, ...",
-     "link": "https://www.sedaily.com/article/20126158?ref=naver",
-     "t": "2026-12-13T20:24:00+09:00",
-     "by": "sedaily.com"
-    }
-   ]
-  },
-  {
    "name": "다이어트",
    "kind": "운동·생활",
    "count": 14,
@@ -250,6 +207,48 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121400938.html",
      "t": "2026-12-14T11:01:00+09:00",
      "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 13,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "주 1회 요리하는 노인, 치매 위험 최대 67% 낮아 (연구)",
+     "link": "https://www.insight.co.kr/news/586088",
+     "t": "2026-12-14T17:40:00+09:00",
+     "by": "insight.co.kr"
+    },
+    {
+     "title": "요리 못하는 사람일수록 주목…주 1회 '이것' 했더니 치매 위험 67% '뚝'...",
+     "link": "https://www.imaeil.com/page/view/2026121408174077926",
+     "t": "2026-12-14T12:24:00+09:00",
+     "by": "imaeil.com"
+    },
+    {
+     "title": "하루 4분30초 격하게 움직이면 ‘치매 위험’ 50% ‘뚝’ [ 건강 +]",
+     "link": "https://www.segye.com/newsView/20261213507810?OutUrl=naver",
+     "t": "2026-12-13T21:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "일주일에 한 번 했을 뿐인데…치매 위험 무려 67% 낮았던 ‘이 습관’, ...",
+     "link": "https://www.sedaily.com/article/20126158?ref=naver",
+     "t": "2026-12-13T20:24:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "\"일주일 딱 한 번이면 된다고?\"…치매 위험 67% 낮아진 뜻밖의 습관[실험...",
+     "link": "https://view.asiae.co.kr/article/2026121115314742112",
+     "t": "2026-12-13T07:03:00+09:00",
+     "by": "view.asiae.co.kr"
     }
    ]
   },

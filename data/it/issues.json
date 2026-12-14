@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-14T22:10:56.182359+09:00",
+ "updated": "2026-12-14T23:10:50.000286+09:00",
  "all": [
   {
    "name": "모두",
-   "count": 53,
+   "count": 54,
    "items": [
+    {
+     "title": "KT컨소시엄, 모두의 AI '이음큐브' 15일부터 서비스",
+     "link": "http://www.newsbrite.net/news/articleView.html?idxno=202131",
+     "t": "2026-12-14T22:50:00+09:00",
+     "by": "newsbrite.net"
+    },
     {
      "title": "전화·카톡으로 AI 이용한다…‘모두의 AI ’ 15일 출시",
      "link": "http://www.joseilbo.com/news/news_read.php?uid=581794&class=33&grp=",
@@ -28,12 +34,6 @@
      "link": "https://www.khan.co.kr/article/202612142116005",
      "t": "2026-12-14T21:16:00+09:00",
      "by": "khan.co.kr"
-    },
-    {
-     "title": "전화·카톡으로 KTX 예매하고 증명서 발급…‘모두의 AI ’ 15일 출범",
-     "link": "https://news-s.kr/view.html?id=L261214205316fe4f",
-     "t": "2026-12-14T21:10:00+09:00",
-     "by": "news-s.kr"
     }
    ]
   },
@@ -41,6 +41,18 @@
    "name": "개인정보 유출",
    "count": 26,
    "items": [
+    {
+     "title": "법무부 'K-ETA 해킹 '에 외국인 1.2만명 개인정보 유출",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457504",
+     "t": "2026-12-14T22:42:00+09:00",
+     "by": "newscj.com"
+    },
+    {
+     "title": "[유교경영리포트] 코웨이 고객 7만8,000명 개인정보 유출 … 정보 보호 투...",
+     "link": "https://www.cfnews.kr/news/article.html?no=114252",
+     "t": "2026-12-14T22:38:00+09:00",
+     "by": "cfnews.kr"
+    },
     {
      "title": "K-ETA 개인정보 유출…수집 항목?",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300875",
@@ -58,18 +70,6 @@
      "link": "https://www.newsway.co.kr/news/view?ud=2026121421192848243",
      "t": "2026-12-14T21:20:00+09:00",
      "by": "newsway.co.kr"
-    },
-    {
-     "title": "법무부 '전자여행허가'서 외국인 1만2천명 개인정보 유출…경찰 수사 의...",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889254",
-     "t": "2026-12-14T21:18:00+09:00",
-     "by": "gokorea.kr"
-    },
-    {
-     "title": "법무부 ‘전자여행허가’ 신청 외국인 1.2만명 개인정보 유출… 유관 홈...",
-     "link": "https://biz.chosun.com/topics/law_firm/2026/12/14/PQ54X43FF5CJVHVDJPOUK6VRJE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-14T21:17:00+09:00",
-     "by": "biz.chosun.com"
     }
    ]
   },
@@ -111,43 +111,43 @@
   },
   {
    "name": "해킹",
-   "count": 33,
+   "count": 35,
    "items": [
     {
-     "title": "한미약품그룹, 해킹 으로 고객·주주·임직원 개인정보 유출",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04214806645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-14T21:56:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "日 스노우피크 해킹 , 韓 회원 데이터 유출 우려",
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029004",
+     "t": "2026-12-14T23:06:00+09:00",
+     "by": "nbntv.co.kr"
     },
     {
-     "title": "한미약품그룹 해킹 …주민번호·건강 정보 까지 유출 가능성",
-     "link": "https://www.donga.com/news/Economy/article/all/20261214/135199760/1",
-     "t": "2026-12-14T21:49:00+09:00",
-     "by": "donga.com"
+     "title": "제약·바이오업계도 해킹 비상…의료 정보 ·연구자산까지 위협",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124162",
+     "t": "2026-12-14T23:04:00+09:00",
+     "by": "4th.kr"
     },
     {
-     "title": "K-ETA 홈페이지 해킹 ... 외국인 개인정보 1만2000건 유출",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893965",
-     "t": "2026-12-14T21:28:00+09:00",
-     "by": "hansbiz.co.kr"
+     "title": "솔트웨어, 핏클라우드 해킹 으로 AWS 키·포털 ID 유출",
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029002",
+     "t": "2026-12-14T22:46:00+09:00",
+     "by": "nbntv.co.kr"
     },
     {
-     "title": "NASA·에너지부까지 뚫렸다…MS 취약점 노린 'AI 해킹' 확산",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04080326645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-14T20:56:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "법무부 'K-ETA 해킹 '에 외국인 1.2만명 개인정보 유출",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457504",
+     "t": "2026-12-14T22:42:00+09:00",
+     "by": "newscj.com"
     },
     {
-     "title": "한미약품 해킹 당해…고객 건강·의료 정보 까지 유출 가능성",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1291997.html",
-     "t": "2026-12-14T20:54:00+09:00",
-     "by": "hani.co.kr"
+     "title": "법무부 홈페이지도 해킹 …외국인 1.2만명 정보 유출",
+     "link": "https://www.hankyung.com/article/2026121495891",
+     "t": "2026-12-14T22:36:00+09:00",
+     "by": "hankyung.com"
     }
    ]
   },
   {
    "name": "카카오",
-   "count": 30,
+   "count": 26,
    "items": [
     {
      "title": "모두의 AI 15일 무료 시작…KTX 예매는 SKT·카카오, KT는 조회만 가능",
@@ -182,26 +182,26 @@
    ]
   },
   {
-   "name": "게임",
-   "count": 19,
+   "name": "투자",
+   "count": 17,
    "items": [
     {
-     "title": "세가 유니버스 투표, 하루 최대 3표지만 같은 게임 엔 1번만…내년 1월 5...",
-     "link": "https://www.wikitree.co.kr/articles/1183196",
-     "t": "2026-12-14T22:10:00+09:00",
-     "by": "wikitree.co.kr"
+     "title": "'네카오·쿠팡' 만난 송경희 위원장 \"개인정보 보호 투자는 기업 경쟁력...",
+     "link": "https://www.ajunews.com/view/20261214153109381",
+     "t": "2026-12-14T19:28:00+09:00",
+     "by": "ajunews.com"
     },
     {
-     "title": "카카오게임즈, 아이즈엔터와 손잡고 챗봇 게임 15종 글로벌 진출",
-     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46354",
-     "t": "2026-12-14T20:06:00+09:00",
-     "by": "s-journal.co.kr"
+     "title": "개보위, 플랫폼 CEO 5인과 회동…개인정보 보호 투자 확대 논의",
+     "link": "https://sateconomy.co.kr/news/view/1065599465671193",
+     "t": "2026-12-14T19:16:00+09:00",
+     "by": "sateconomy.co.kr"
     },
     {
-     "title": "라인 게임 즈, 카카오 게임 즈 대상 270억원 유상증자…PC·콘솔 신작 개발",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722450",
-     "t": "2026-12-14T18:34:00+09:00",
-     "by": "digitaltoday.co.kr"
+     "title": "[2026 충북 결산 - 경제] 투자·수출 '역대급 성장'...골목경제는 '숙제...",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1117555",
+     "t": "2026-12-14T18:36:00+09:00",
+     "by": "ccdn.co.kr"
     },
     {
      "title": "라인 게임 즈, 카카오 게임 즈로부터 270억 원 투자 유치... 주요 IP 활용 사...",
@@ -210,10 +210,10 @@
      "by": "gamefocus.co.kr"
     },
     {
-     "title": "신작 출시 앞둔 라인 게임 즈, 카카오 게임 즈 대상 제3자배정 유상증자 결...",
-     "link": "https://www.xportsnews.com/article/2228973",
-     "t": "2026-12-14T18:26:00+09:00",
-     "by": "xportsnews.com"
+     "title": "라인 게임 즈, 카카오 게임 즈서 270억원 규모 투자 유치…PC·콘솔 사업 협...",
+     "link": "https://www.ddaily.co.kr/page/view/2026121418154563577",
+     "t": "2026-12-14T18:21:00+09:00",
+     "by": "ddaily.co.kr"
     }
    ]
   }

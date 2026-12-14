@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-15T06:08:36.891153+09:00",
+ "updated": "2026-12-15T07:08:38.052645+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 26,
+   "count": 25,
    "items": [
     {
      "title": "법무부 ‘전자여행허가’ 신청 외국인 개인정보 유출",
@@ -38,38 +38,74 @@
    ]
   },
   {
-   "name": "모두",
-   "count": 47,
+   "name": "해킹",
+   "count": 46,
    "items": [
+    {
+     "title": "[2026 결산-금융] 생산적 금융 원년…연쇄 해킹 에 은행장 물갈이까지",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906640",
+     "t": "2026-12-15T07:00:00+09:00",
+     "by": "newsworks.co.kr"
+    },
+    {
+     "title": "해킹 피해금도 보이스피싱처럼 돌려받는다?…금융당국, 환급 방안 검토",
+     "link": "https://www.newsis.com/view/NISX20261214_0003908460",
+     "t": "2026-12-15T07:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "삼성전자·SK하이닉스, 해킹 위협 속 갈린 보안 인력…'외주 확대 vs 동...",
+     "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315332",
+     "t": "2026-12-15T07:00:00+09:00",
+     "by": "fetv.co.kr"
+    },
+    {
+     "title": "美서 MS 소프트웨어 취약점 악용한 AI 해킹 … NASA 등 정부기관 80곳 피...",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550005.html",
+     "t": "2026-12-15T06:58:00+09:00",
+     "by": "newdaily.co.kr"
+    },
+    {
+     "title": "NASA·에너지부 등 美 정부기관 80여 곳 AI 해킹 표적",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/15/2026121590058.html",
+     "t": "2026-12-15T06:56:00+09:00",
+     "by": "tvchosun.com"
+    }
+   ]
+  },
+  {
+   "name": "모두",
+   "count": 44,
+   "items": [
+    {
+     "title": "오늘 '모두의 AI' 첫 선…SKT·KT·카카오 맞대결",
+     "link": "https://biz.sbs.co.kr/article_hub/20000352744?division=NAVER",
+     "t": "2026-12-15T06:59:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
+    {
+     "title": "전화로 기차표 예매·카톡으로 복지혜택 안내.. 오늘부터 '모두의 AI ' 시...",
+     "link": "https://www.jibs.co.kr/news/articles/articlesDetail/68658?feed=na",
+     "t": "2026-12-15T06:55:00+09:00",
+     "by": "jibs.co.kr"
+    },
+    {
+     "title": "'모두의 AI ' 오늘 출시 ‥누구나 쉽게 무료로",
+     "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10000567_37012.html",
+     "t": "2026-12-15T06:48:00+09:00",
+     "by": "imnews.imbc.com"
+    },
+    {
+     "title": "“모두의 AI , 안정·안전 최우선”…대국민 AI 에이전트 시대 개막 [종합]",
+     "link": "https://www.ddaily.co.kr/page/view/2026121417230683071",
+     "t": "2026-12-15T06:29:00+09:00",
+     "by": "ddaily.co.kr"
+    },
     {
      "title": "정부, '모두의 AI' 15일 출범···SKT·KT·카카오 3종 서비스 개시",
      "link": "https://www.globale.co.kr/news/articleView.html?idxno=42253",
      "t": "2026-12-15T06:08:00+09:00",
      "by": "globale.co.kr"
-    },
-    {
-     "title": "'모두의 AI ' 출범…뮤즈·피클의 '벽' 넘어설 수 있을까",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01344806645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-15T06:07:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "모두의 AI 오늘 오전 10시 출격…SKT·KT·카카오, 국민 일상 바꿀 3가지...",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636222",
-     "t": "2026-12-15T06:02:00+09:00",
-     "by": "cbci.co.kr"
-    },
-    {
-     "title": "전화·예약·민원까지 척척…'모두의 AI ' 오늘 서비스 개시",
-     "link": "https://www.yna.co.kr/view/AKR20261214157600017?input=1195m",
-     "t": "2026-12-15T06:01:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "모두의 AI 시대 열렸는데 법은 제자리…네이버·카카오 \"포괄적 동의 허...",
-     "link": "https://www.newsis.com/view/NISX20261214_0003908445",
-     "t": "2026-12-15T06:00:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
@@ -110,45 +146,27 @@
    ]
   },
   {
-   "name": "해킹",
-   "count": 39,
-   "items": [
-    {
-     "title": "정태영의 현대카드, 80만명 정보 털렸다…대표 경질된 롯데카드 해킹 사...",
-     "link": "https://realty.chosun.com/site/data/html_dir/2026/12/14/2026121402333.html",
-     "t": "2026-12-15T06:04:00+09:00",
-     "by": "realty.chosun.com"
-    },
-    {
-     "title": "제약·도매·약국 IT 업체까지 해킹 …의약계 정보 보안 '빨간불'",
-     "link": "https://www.dailypharm.com/user/news/345717?REFERER=NP",
-     "t": "2026-12-15T06:02:00+09:00",
-     "by": "dailypharm.com"
-    },
-    {
-     "title": "인스타 먹통·하늘길 마비에 AI 해킹 공습까지…지구촌 덮친 '디지털 스...",
-     "link": "https://www.newsis.com/view/NISX20261214_0003908437",
-     "t": "2026-12-15T06:00:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "세금계산서에 계좌 정보 까지 해킹 …약국 개인정보 비상",
-     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551367",
-     "t": "2026-12-15T05:56:00+09:00",
-     "by": "kpanews.co.kr"
-    },
-    {
-     "title": "AI가 또…NASA·美 핵실험 구역 등 80여곳 무더기 해킹",
-     "link": "https://biz.heraldcorp.com/article/10969286?ref=naver",
-     "t": "2026-12-15T05:45:00+09:00",
-     "by": "biz.heraldcorp.com"
-    }
-   ]
-  },
-  {
    "name": "에이전트",
-   "count": 20,
+   "count": 21,
    "items": [
+    {
+     "title": "김재섭, AI 에이전트 규제 불확실성 걷어낸다…'최장 3년 시범운영 특례...",
+     "link": "https://www.apnews.kr/news/articleView.html?idxno=3054161",
+     "t": "2026-12-15T07:08:00+09:00",
+     "by": "apnews.kr"
+    },
+    {
+     "title": "SK텔레콤, 일상 업무 대신 처리하는 AI 에이전트 출시 ...공공 증명서 발...",
+     "link": "https://hbnpress.com/news/view/1065563381130377",
+     "t": "2026-12-15T06:56:00+09:00",
+     "by": "hbnpress.com"
+    },
+    {
+     "title": "“모두의 AI , 안정·안전 최우선”…대국민 AI 에이전트 시대 개막 [종합]",
+     "link": "https://www.ddaily.co.kr/page/view/2026121417230683071",
+     "t": "2026-12-15T06:29:00+09:00",
+     "by": "ddaily.co.kr"
+    },
     {
      "title": "구글 개인용 AI 에이전트, 무료로 선보여...한국 미국 캐나다 호주 등 4...",
      "link": "http://www.beyondpost.co.kr/view.php?ud=2026121506013887672aaae0046f_30",
@@ -160,60 +178,42 @@
      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003299",
      "t": "2026-12-15T06:00:00+09:00",
      "by": "it.chosun.com"
-    },
-    {
-     "title": "구글도 개인용 AI 에이전트 출시 …뮤즈·닷츠에 맞불",
-     "link": "https://www.dt.co.kr/article/12100627?ref=naver",
-     "t": "2026-12-15T06:00:00+09:00",
-     "by": "dt.co.kr"
-    },
-    {
-     "title": "구글, 개인용 '제미나이 에이전트' 무료 출시 ...한국 등 4개국 우선 제공",
-     "link": "https://www.aitimes.com/news/articleView.html?idxno=218445",
-     "t": "2026-12-15T05:50:00+09:00",
-     "by": "aitimes.com"
-    },
-    {
-     "title": "오픈 AI ·구글, 말 한마디로 PC 조작·결제까지… ‘ AI 에이전트’ 대전",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/15/LULDVH5JCBFUVDAA6JAX6TMM5I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-15T04:03:00+09:00",
-     "by": "chosun.com"
     }
    ]
   },
   {
-   "name": "전화",
-   "count": 22,
+   "name": "카카오",
+   "count": 20,
    "items": [
     {
-     "title": "전화·카톡으로도 일 척척… 전국민 ‘ AI 비서’ 시대 열렸다",
-     "link": "https://www.segye.com/newsView/20261214515206?OutUrl=naver",
-     "t": "2026-12-15T06:03:00+09:00",
-     "by": "segye.com"
+     "title": "구글 · 애플 에 내준 결제 주도권…넷마블, 카카오 손잡고 되찾나",
+     "link": "https://dealsite.co.kr/articles/174468",
+     "t": "2026-12-15T07:02:00+09:00",
+     "by": "dealsite.co.kr"
     },
     {
-     "title": "전화·예약·민원까지 척척…'모두의 AI ' 오늘 서비스 개시",
-     "link": "https://www.yna.co.kr/view/AKR20261214157600017?input=1195m",
-     "t": "2026-12-15T06:01:00+09:00",
-     "by": "yna.co.kr"
+     "title": "오늘 '모두의 AI' 첫 선…SKT·KT·카카오 맞대결",
+     "link": "https://biz.sbs.co.kr/article_hub/20000352744?division=NAVER",
+     "t": "2026-12-15T06:59:00+09:00",
+     "by": "biz.sbs.co.kr"
     },
     {
-     "title": "“내 번호로 대신 전화 걸고, 카톡으로 한글 편집”…‘모두의 AI ’ 15일...",
-     "link": "https://www.mk.co.kr/article/12234169",
-     "t": "2026-12-15T05:53:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "'모두의 AI ' 오늘 출시 …전화·카톡으로도 이용",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261215054947IV0",
-     "t": "2026-12-15T05:50:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "앱 없이 전화 한 통으로 AI 에 묻는다...SKT, '에이닷올' 15일 출시",
-     "link": "https://www.insight.co.kr/news/586129",
-     "t": "2026-12-15T05:34:00+09:00",
+     "title": "놓치기 쉬운 혜택, AI 가 '선톡'으로 알려준다...카카오 컨소시엄, '톡톡...",
+     "link": "https://www.insight.co.kr/news/586130",
+     "t": "2026-12-15T06:48:00+09:00",
      "by": "insight.co.kr"
+    },
+    {
+     "title": "정부, '모두의 AI' 15일 출범···SKT·KT·카카오 3종 서비스 개시",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42253",
+     "t": "2026-12-15T06:08:00+09:00",
+     "by": "globale.co.kr"
+    },
+    {
+     "title": "모두의 AI 오늘 오전 10시 출격…SKT·KT·카카오, 국민 일상 바꿀 3가지...",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636222",
+     "t": "2026-12-15T06:02:00+09:00",
+     "by": "cbci.co.kr"
     }
    ]
   }

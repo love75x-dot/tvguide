@@ -1,12 +1,18 @@
 {
- "updated": "2026-12-15T06:08:36.891153+09:00",
+ "updated": "2026-12-15T07:08:38.052645+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 230,
+   "count": 231,
    "angles": [],
    "items": [
+    {
+     "title": "강서구, 대한항공씨앤디서비스와 ‘사랑의 김장 나눔’",
+     "link": "https://www.munhwa.com/article/11638670?ref=naver",
+     "t": "2026-12-15T06:37:00+09:00",
+     "by": "munhwa.com"
+    },
     {
      "title": "대구한의대 한방의료체험타운, 윤성요양병원 김장 나눔 행사 참여",
      "link": "https://biz.heraldcorp.com/article/10969284?ref=naver",
@@ -28,12 +34,6 @@
     {
      "title": "울산서부라이온스클럽, 김장 김치 28박스 나눔",
      "link": "https://www.ulsanpress.net/news/articleView.html?idxno=589017",
-     "t": "2026-12-14T21:42:00+09:00",
-     "by": "ulsanpress.net"
-    },
-    {
-     "title": "HD건설기계 이웃사랑회, 울산 동구 취약계층에 김장 김치 전달",
-     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588974",
      "t": "2026-12-14T21:42:00+09:00",
      "by": "ulsanpress.net"
     }
@@ -238,48 +238,6 @@
    ]
   },
   {
-   "name": "보일러",
-   "kind": "계절 살림",
-   "count": 6,
-   "angles": [
-    "주의",
-    "절약",
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "자생한방병원, 취약계층에 친환경 보일러 무상 교체 지원",
-     "link": "https://sports.donga.com/life/article/all/20261214/135199694/1",
-     "t": "2026-12-14T20:07:00+09:00",
-     "by": "sports.donga.com"
-    },
-    {
-     "title": "난방 비 아끼려다 수리비 폭탄... 겨울철 보일러 동파 주의",
-     "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452251",
-     "t": "2026-12-14T16:02:00+09:00",
-     "by": "jeonmin.co.kr"
-    },
-    {
-     "title": "보일러가 100대 브랜드 40위…귀뚜라미, 난방 경쟁의 축을 옮겼다",
-     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294446",
-     "t": "2026-12-14T10:46:00+09:00",
-     "by": "goodkyung.com"
-    },
-    {
-     "title": "[위키꿀팁] 보일러 '외출' 누르기 전 설명서를 펼쳐 보세요… 난방비 가 ...",
-     "link": "https://www.wikitree.co.kr/articles/1182881",
-     "t": "2026-12-13T20:40:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "자생의료재단, 서울 노원·양천구 어르신 겨울나기 지원…노후 보일러 ...",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216322",
-     "t": "2026-12-13T19:54:00+09:00",
-     "by": "thefirstmedia.net"
-    }
-   ]
-  },
-  {
    "name": "조명",
    "kind": "인테리어·가구",
    "count": 6,
@@ -320,43 +278,44 @@
    ]
   },
   {
-   "name": "트리",
-   "kind": "인테리어·가구",
+   "name": "보일러",
+   "kind": "계절 살림",
    "count": 5,
    "angles": [
+    "주의",
     "절약",
-    "추천"
+    "방법"
    ],
    "items": [
     {
-     "title": "주렁주렁 트리보다 탁상 트리…“비용 부담 없이 송년 분위기”",
-     "link": "https://www.joongang.co.kr/article/25487163",
-     "t": "2026-12-14T00:03:00+09:00",
-     "by": "joongang.co.kr"
+     "title": "자생한방병원, 취약계층에 친환경 보일러 무상 교체 지원",
+     "link": "https://sports.donga.com/life/article/all/20261214/135199694/1",
+     "t": "2026-12-14T20:07:00+09:00",
+     "by": "sports.donga.com"
     },
     {
-     "title": "반짝이는 트리에 연말 감성 가득…전남광주 크리스마스 카페 5곳",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092196",
-     "t": "2026-12-13T01:15:00+09:00",
-     "by": "jnilbo.com"
+     "title": "난방 비 아끼려다 수리비 폭탄... 겨울철 보일러 동파 주의",
+     "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452251",
+     "t": "2026-12-14T16:02:00+09:00",
+     "by": "jeonmin.co.kr"
     },
     {
-     "title": "집 얼마나 넓길래…'이병헌♥' 이민정, 단독주택서 대형 트리 설치→\"안...",
-     "link": "https://www.tvreport.co.kr/star/article/1098109/",
-     "t": "2026-12-12T11:31:00+09:00",
-     "by": "tvreport.co.kr"
+     "title": "보일러가 100대 브랜드 40위…귀뚜라미, 난방 경쟁의 축을 옮겼다",
+     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294446",
+     "t": "2026-12-14T10:46:00+09:00",
+     "by": "goodkyung.com"
     },
     {
-     "title": "거실 차지하던 대형 트리 대신…올겨울 벽트리 거래액 321% 뛰었다",
-     "link": "https://www.segye.com/newsView/20261212502139?OutUrl=naver",
-     "t": "2026-12-12T08:42:00+09:00",
-     "by": "segye.com"
+     "title": "[위키꿀팁] 보일러 '외출' 누르기 전 설명서를 펼쳐 보세요… 난방비 가 ...",
+     "link": "https://www.wikitree.co.kr/articles/1182881",
+     "t": "2026-12-13T20:40:00+09:00",
+     "by": "wikitree.co.kr"
     },
     {
-     "title": "\"벽에 걸고 펼치면 끝\"…크리스마스 트리도 '미니멀' [강추아이템]",
-     "link": "https://www.news1.kr/industry/general-industry/6384284",
-     "t": "2026-12-12T06:30:00+09:00",
-     "by": "news1.kr"
+     "title": "자생의료재단, 서울 노원·양천구 어르신 겨울나기 지원…노후 보일러 ...",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216322",
+     "t": "2026-12-13T19:54:00+09:00",
+     "by": "thefirstmedia.net"
     }
    ]
   },
@@ -393,6 +352,40 @@
    ]
   },
   {
+   "name": "트리",
+   "kind": "인테리어·가구",
+   "count": 4,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "주렁주렁 트리보다 탁상 트리…“비용 부담 없이 송년 분위기”",
+     "link": "https://www.joongang.co.kr/article/25487163",
+     "t": "2026-12-14T00:03:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "반짝이는 트리에 연말 감성 가득…전남광주 크리스마스 카페 5곳",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092196",
+     "t": "2026-12-13T01:15:00+09:00",
+     "by": "jnilbo.com"
+    },
+    {
+     "title": "집 얼마나 넓길래…'이병헌♥' 이민정, 단독주택서 대형 트리 설치→\"안...",
+     "link": "https://www.tvreport.co.kr/star/article/1098109/",
+     "t": "2026-12-12T11:31:00+09:00",
+     "by": "tvreport.co.kr"
+    },
+    {
+     "title": "거실 차지하던 대형 트리 대신…올겨울 벽트리 거래액 321% 뛰었다",
+     "link": "https://www.segye.com/newsView/20261212502139?OutUrl=naver",
+     "t": "2026-12-12T08:42:00+09:00",
+     "by": "segye.com"
+    }
+   ]
+  },
+  {
    "name": "곰팡이",
    "kind": "청소·세탁",
    "count": 3,
@@ -421,34 +414,6 @@
    ]
   },
   {
-   "name": "절약",
-   "kind": "생활비·절약",
-   "count": 3,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "경기도, 에너지 절약 우수아파트 6곳 선정",
-     "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170265",
-     "t": "2026-12-14T08:38:00+09:00",
-     "by": "hapt.co.kr"
-    },
-    {
-     "title": "도시가스 절약 캐시백 신청 시작…이사한 집은 작년 고지서부터 확인",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851706",
-     "t": "2026-12-13T21:26:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "\"알뜰 재테크족 잡아라\"… 年 4% 예금· 절약 하면 8% 적금 눈길",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003155",
-     "t": "2026-12-12T06:30:00+09:00",
-     "by": "it.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "수납",
    "kind": "정리·수납",
    "count": 2,
@@ -465,6 +430,28 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=421598",
      "t": "2026-12-13T16:32:00+09:00",
      "by": "vegannews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "절약",
+   "kind": "생활비·절약",
+   "count": 2,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "경기도, 에너지 절약 우수아파트 6곳 선정",
+     "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170265",
+     "t": "2026-12-14T08:38:00+09:00",
+     "by": "hapt.co.kr"
+    },
+    {
+     "title": "도시가스 절약 캐시백 신청 시작…이사한 집은 작년 고지서부터 확인",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851706",
+     "t": "2026-12-13T21:26:00+09:00",
+     "by": "jemin.com"
     }
    ]
   },
@@ -529,6 +516,20 @@
      "link": "https://www.newsen.com/news_view.php?uid=202612140720451710",
      "t": "2026-12-14T07:31:00+09:00",
      "by": "newsen.com"
+    }
+   ]
+  },
+  {
+   "name": "다이소",
+   "kind": "주방·생활용품",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "생활 용품 브랜드평판 순위 공개…다이소·쿠팡·이마트 톱3",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514078",
+     "t": "2026-12-15T07:00:00+09:00",
+     "by": "pinpointnews.co.kr"
     }
    ]
   },
@@ -599,22 +600,6 @@
      "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6763",
      "t": "2026-12-14T09:22:00+09:00",
      "by": "newsmap.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "크리스마스 트리",
-   "kind": "인테리어·가구",
-   "count": 1,
-   "angles": [
-    "추천"
-   ],
-   "items": [
-    {
-     "title": "\"벽에 걸고 펼치면 끝\"…크리스마스 트리도 '미니멀' [강추아이템]",
-     "link": "https://www.news1.kr/industry/general-industry/6384284",
-     "t": "2026-12-12T06:30:00+09:00",
-     "by": "news1.kr"
     }
    ]
   },

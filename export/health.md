@@ -1,23 +1,31 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-15 06:08 (한국 시간)
+갱신: 2026-12-15 07:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 30건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **혈당** (질환·증상, 기사 28건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
+- **혈당** (질환·증상, 기사 29건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
+- **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **고혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
 - **치매** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **다이어트** (운동·생활, 기사 12건) · 많이 다룬 방향: 효능, 에 좋은
 - **감기** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
 - **혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 먹는 법
-- **당뇨** (질환·증상, 기사 7건)
 - **대장암** (질환·증상, 기사 7건)
-- **걷기** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
+- **당뇨** (질환·증상, 기사 6건)
+- **걷기** (운동·생활, 기사 5건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 - **우유** (식품·제철, 기사 5건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
 - **위암** (질환·증상, 기사 5건) · 많이 다룬 방향: 효능
 - **유산균** (영양제, 기사 5건)
 - **콜레스테롤** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 먹는 법
 
 ## 최근 24시간 건강 소식
+- 복합 질환인 반려견 아토피피부염, 약물과 장기 관리 병행해야 (weekly.donga.com) https://weekly.donga.com/3/all/11/6500557/1
+- [더벨]루닛 AI 영상진단 솔루션 건강 보험 급여 등재 채비 (thebell.co.kr) https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612102320077760106524
+- "사찰 음식 먹으러 학교 왔어요"..선재스님, 동국대서 무료 점심 특식 (btnnews.tv) https://www.btnnews.tv/news/articleView.html?idxno=92851
+- 옥수수보다 탄수화물 많은 식품 4가지... 무려 3배인 '이것'은? (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71400
+- 하체 근육 키우고 혈당 관리 까지 돕는 맨몸 운동 (jhealthmedia.joins.com) https://jhealthmedia.joins.com/news/articleView.html?idxno=34276
+- 용산구, 심뇌혈관 질환 예방 관리사업 2년 연속 서울시장 표창 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10969337?ref=naver
+- 병원 밖 예방접종에 기소유예·면허정지까지…法 판단은 달랐다 (docdocdoc.co.kr) https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045464
+- “이러니 날씬하지” 48세 엄지원, 데뷔 후 줄곧 51kg⋯‘이 운동 ’ 덕분... (kormedi.com) https://kormedi.com/?p=2924053
 - EU 최초 골화성 섬유이형성증 치료제 나오나? (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=16&nid=336596
 - ‘젠벡서스’, 다발골수종 무진행생존기간 2배…경구 치료제 경쟁력 입... (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336600
 - "고령층 폐렴 예방 전략, RSV 백신까지 확대해야" (dailypharm.com) https://www.dailypharm.com/user/news/345710?REFERER=NP
@@ -40,11 +48,3 @@
 - “술보다 위험합니다”… 내과 의사가 ‘당장 끊으라’는 습관 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402464.html
 - "야식은 정말 못 참겠어요"…'이 질환' 의심할 수도 (newsis.com) https://www.newsis.com/view/NISX20261214_0003908394
 - “온몸 한 번 훑어볼까”… 건강 검진차 전신 MRI, 득 될 것 없다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402445.html
-- 무료 건강검진·흡연 예방 교육 실시 (koreatimes.com) https://www.koreatimes.com/article/11635288?utm_source=naver
-- 백지연 "일찍 일어나는 사람이 돈도 많이 벌까? 연구 결과 살펴보니.." ... (tvreport.co.kr) https://www.tvreport.co.kr/breaking/article/1098676/
-- 유산균 세럼, 콩-참치 재생크림… K뷰티 뛰어드는 식품업계 (donga.com) https://www.donga.com/news/Economy/article/all/20261214/135199311/2
-- 하루걸러 먹었더니…당뇨 생쥐 혈당, 5주 만에 정상 (voakorea.com) https://www.voakorea.com/a/8234799.html
-- 윤수혁 서울시의원, 중구정신건강복지센터 송년행사 참석… 정신 질환 당... (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=407002
-- [윤희영의 News English] 감기엔 비타민 C라는 주장은 틀렸다 (chosun.com) https://www.chosun.com/opinion/specialist_column/2026/12/14/YB3PT7XZ45BDLFUONDB44WUEHI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- “아침 공복에 먹으면 독소 배출”… 의사가 실제로 먹는 식단 보니 (kormedi.com) https://kormedi.com/?p=2924694
-- 조윈 이기숙·유석호의 예방 설계도, 책값은 왜 1만9988원일까 [신간] (sports.donga.com) https://sports.donga.com/life/article/all/20261214/135200234/1

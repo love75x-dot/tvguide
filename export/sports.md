@@ -1,15 +1,15 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-14 21:10 (한국 시간)
+갱신: 2026-12-14 22:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 99건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
-- **안세영** (기타 종목, 기사 80건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
-- **이강인** (축구, 기사 79건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
-- **손흥민** (축구, 기사 72건) · 많이 다룬 방향: 경기 결과, 대표팀
-- **김도영** (야구, 기사 43건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
+- **K리그** (축구, 기사 95건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상, 이적·계약
+- **이강인** (축구, 기사 78건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **안세영** (기타 종목, 기사 77건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
+- **손흥민** (축구, 기사 68건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **김도영** (야구, 기사 42건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
 - **이정후** (야구, 기사 18건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **구자욱** (야구, 기사 14건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **김민재** (축구, 기사 13건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
-- **라건아** (농구, 기사 12건) · 많이 다룬 방향: 경기 결과
+- **김민재** (축구, 기사 14건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상
+- **구자욱** (야구, 기사 13건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **라건아** (농구, 기사 13건) · 많이 다룬 방향: 경기 결과
 - **황희찬** (축구, 기사 12건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **KBO** (야구, 기사 10건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
 - **KBL** (농구, 기사 9건) · 많이 다룬 방향: 경기 결과
@@ -18,59 +18,59 @@
 - **피겨** (기타 종목, 기사 7건)
 
 ## 지금 스포츠 이슈
-1. **1위** (언론사 39곳)
+1. **1위** (언론사 36곳)
+   - 한국을 빛낸 스포츠 스타...손흥민 10년 연속 1위 https://www.idaegu.co.kr/news/articleView.html?idxno=568385
    - '59.2%' 압도적 지지…손흥민, 10년 연속 '올해의 스포츠 스타' 1위 https://www.mt.co.kr/sports/2026/12/14/2026121420072454280
    - 분당 최고 7.2% 찍고 10주 연속 일요일 1위…한국 예능 https://www.wikitree.co.kr/articles/1183176
-   - ‘이상민-허웅 뒤 이을까’ 유기상, KBL 올스타 팬 투표 3년 연속 1위 도... https://www.sportsworldi.com/newsView/20261214517866
-2. **안세영** (언론사 35곳)
+2. **안세영** (언론사 34곳)
+   - '안세영 탈락했는데 또 우승 실패' 영원한 2인자 야마구치 아카네 "마지... http://www.osen.co.kr/article/G1112923441
    - [화요칼럼] 안세영 의 눈물 앞에서 나를 돌아보다 https://www.idaegu.co.kr/news/articleView.html?idxno=568297
    - '운동으로 아픔 떨친' 안세영, "15점제 대비 시작" https://news.sbs.co.kr/news/endPage.do?news_id=N1008892611&plink=ORI&cooper=NAVER
-   - '73승 2패' 역사상 최고 승률 찍고도…안세영 '고작 90점?' https://news.jtbc.co.kr/article/NB12332950?influxDiv=NAVER
-3. **K리그** (언론사 32곳)
+3. **K리그** (언론사 30곳)
+   - 2026 K리그 화제성 만발했지만, 흥행은 뒷걸음 ‘평균 관중’은 1만 붕괴 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738513&ref=A
+   - 대구시, K리그 1 복귀 대구FC에 118억 지원 https://www.idaegu.co.kr/news/articleView.html?idxno=568362
    - '승격 청부사' 호샤, K리그 2 전남 지휘봉...8년째 2부 머문 전남, 브라질... https://www.maniareport.com/view.php?ud=202612142041547170dad9f33a29_19
-   - ' K리그 2 베스트11' 서재민, 수원FC와 재계약... K리그 1 승격 주역 https://www.maniareport.com/view.php?ud=202612141406392158dad9f33a29_19
-   - 돌아온 ‘슈퍼매치’… 경기 도 구단, K리그 흥행 이끈다 https://www.kyeongin.com/article/1776716
 4. **이강인** (언론사 25곳)
+   - '가장 독보적인 선수' 韓 축구 최고 재능 이강인 , 역대급 극찬에도…LEE... https://www.sportschosun.com/football/2026-12-14/202612140100082800006366
+   - 골망 흔든 조규성…골대 빗겨간 이강인 https://www.idaegu.co.kr/news/articleView.html?idxno=568384
    - 옛 스승 상대 고군분투…골대에 막힌 이강인 https://news.sbs.co.kr/news/endPage.do?news_id=N1008892612&plink=ORI&cooper=NAVER
-   - '韓 국대 에이스' 이강인 이적했는데 역사적인 부진 눈앞..."공식전 5경... https://www.interfootball.co.kr/news/articleView.html?idxno=700675
-   - 더 브라위너 깜짝 이적 현실화! 이강인 에게 악영향 미칠까…나폴리, AT마... https://www.sportschosun.com/football/2026-12-14/202612140100084570006498
-5. **호샤 선임** (언론사 11곳)
+5. **호샤 선임** (언론사 12곳)
+   - 프로축구 전남 드래곤즈, 브라질 출신 호샤 감독 선임 https://www.joongang.co.kr/article/25487447
    - 전남드래곤즈, 브라질 출신 호샤 감독 선임…조직력 재건 시동 http://www.kwangju.co.kr/article.php?aid=1797244800806318008
    - 전남드래곤즈, 새 사령탑 주니오르 호샤 선임…"항상 승리 추구" https://www.pressian.com/pages/articles/2026121417193824044?utm_source=naver&utm_medium=search
-   - K리그 2 전남, 브라질 출신 호샤 감독 선임…두 차례 승격 경험 https://www.news1.kr/sports/soccer/6386409
-6. **대구FC** (언론사 16곳)
+6. **대구FC** (언론사 17곳)
+   - 대구FC, 수비수 홍재석 완전 영입 https://www.idaegu.co.kr/news/articleView.html?idxno=568386
+   - 대구시, K리그 1 복귀 대구FC에 118억 지원 https://www.idaegu.co.kr/news/articleView.html?idxno=568362
    - 대구시, 대구FC에 역대 최대 118억 지원…‘ K리그 1 상위권’ 도약 시동 https://tk.newdaily.co.kr/site/data/html/2026/12/14/2026121450384.html
-   - ' K리그 1 승격' 대구FC, 센터백 홍재석 완전 영입… 3년 계약 http://www.hansbiz.co.kr/news/articleView.html?idxno=893952
-   - 대구FC 내년 지원금 118억원 ‘역대 최대’…홈구장 개선에 국비 35억원 https://www.edaily.co.kr/News/Read?newsId=03739206645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 
 ## 최근 24시간 스포츠 소식
-- '2연속 충격패, 김민재 는 결장' 바이에른 뮌헨, 분데스리가 4위 추락…콤... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121413184752646
-- 흔들리는 삼성, 4연패 늪으로…개막 9연승 후 4승7패 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6621618?utm_source=naver&utm_medium=article&utm_campaign=20261214210905
-- 와다 3점 그쳐 UYBA, 노바라에 완패 3연패…밀라노 4연승 사토 무득점 (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121420594482604
-- 경기 지켜보는 삼성 김상식 감독 (yna.co.kr) https://www.yna.co.kr/view/PYH20261214195400052?input=1196m
-- [화요칼럼] 안세영 의 눈물 앞에서 나를 돌아보다 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=568297
-- ‘ 대표팀 탈락이 오히려 자극됐나’ 조규성, 시즌 7호골로 존재감 과시... (osen.co.kr) http://www.osen.co.kr/article/G1112923375
-- 옛 스승 상대 고군분투…골대에 막힌 이강인 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008892612&plink=ORI&cooper=NAVER
-- '운동으로 아픔 떨친' 안세영, "15점제 대비 시작" (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008892611&plink=ORI&cooper=NAVER
-- ‘천정부지’ FA 몸값… 1000억 시대 열리나 (segye.com) https://www.segye.com/newsView/20261214515479?OutUrl=naver
-- '韓 베이스볼5 최종 11위' 홍콩 2-0 완파하며 월드컵 마무리... 대만은 최... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/14/2026121420185752459
-- [BK 리뷰] ‘제공권의 힘!’ LG 3연승 질주‥삼성 4연패 (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065613020829389
-- [공식발표]' 손흥민 스승' 충격 소신 발언! "제대로 돌아가질 않아"…'맨... (sportschosun.com) https://www.sportschosun.com/football/2026-12-14/202612140100084670006578
-- GS칼텍스, 크리스마스 맞아 ‘민트빛 축제’ …B1A4·QWER 뜬다 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261214518561
-- 예천군, 체류형 스포츠마케팅으로 경제 효과 ‘톡톡’…남은 과제는 (kukinews.com) https://www.kukinews.com/article/view/kuk202612140059?mtm_campaign=naver
-- 돌파하는 최성모 (yna.co.kr) https://www.yna.co.kr/view/PYH20261214193600052?input=1196m
-- '1골 1도움' 원맨쇼로 우승컵‥라커 룸에서도 "김민수!" (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nwdesk/article/10000513_37004.html
-- 배성재♥김다영 득남 “산모와 아이 모두 건강” [공식] (sports.donga.com) https://sports.donga.com/ent/article/all/20261214/135199810/1
-- 돌파하는 이관희 (yna.co.kr) https://www.yna.co.kr/view/PYH20261214193300052?input=1196m
-- '73승 2패' 역사상 최고 승률 찍고도…안세영 '고작 90점?' (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12332950?influxDiv=NAVER
-- '찰칵 세리머니 재현' 무어‥" 손흥민 은 나의 우상!" (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nwdesk/article/10000512_37004.html
-- '승격 청부사' 호샤, K리그 2 전남 지휘봉...8년째 2부 머문 전남, 브라질... (maniareport.com) https://www.maniareport.com/view.php?ud=202612142041547170dad9f33a29_19
-- 슛하는 칸터 (yna.co.kr) https://www.yna.co.kr/view/PYH20261214193200052?input=1196m
-- 황희찬과 단두대 매치 앞둔 '혼혈 국대' 옌스, 5 경기 연속 막판 실점에... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700678
-- 굿윈 '화려한 드리블' (yna.co.kr) https://www.yna.co.kr/view/PYH20261214193100052?input=1196m
-- '눈물 털고 귀국' 안세영‥15점제 맞춰 '변화' 선언 (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nwdesk/article/10000511_37004.html
-- 삼성 구탕 돌파 (yna.co.kr) https://www.yna.co.kr/view/PYH20261214193000052?input=1196m
-- ‘깜짝’ 움직임 계획 중인 獨 명문 바이에른 뮌헨, 손흥민 ‘찰칵’ 세... (goal.com) https://www.goal.com/kr/뉴스/a/blt5bf929b4865c8ad5
-- 지시하는 조상현 감독 (yna.co.kr) https://www.yna.co.kr/view/PYH20261214192800052?input=1196m
-- ' K리그 2 베스트11' 서재민, 수원FC와 재계약... K리그 1 승격 주역 (maniareport.com) https://www.maniareport.com/view.php?ud=202612141406392158dad9f33a29_19
-- 돌아온 ‘슈퍼매치’… 경기 도 구단, K리그 흥행 이끈다 (kyeongin.com) https://www.kyeongin.com/article/1776716
+- '안세영 탈락했는데 또 우승 실패' 영원한 2인자 야마구치 아카네 "마지... (osen.co.kr) http://www.osen.co.kr/article/G1112923441
+- 서장훈보다 1,497개 덜 던지고 5개 더 넣었다…한국가스공사 라건아, 득... (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065617907748263
+- [BK 플레이어] ‘게임 체인저’ LG 양홍석의 새로운 역할 (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065618270174036
+- ‘게임 체인저 역할 충실’ 양홍석, 조상현 감독에게 들은 조언은 희생 () https://m.sports.naver.com/basketball/article/065/0000306195
+- 돌아온 ‘슈퍼 매치’·‘수원 더비’부터 벤투·세르지우 감독 첫 맞대... (sportsseoul.com) https://www.sportsseoul.com/news/read/1656516?ref=naver
+- 포체티노에게 미드필더 하나 사줘야지! 맨유, 2005년생 라이프치히 미드... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102294
+- 배성재·김다영, 득남 소식 알렸다… "다행히 저를 안 닮아" (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1199462
+- 대한민국 주장 영향력 이렇게나 대단하다...' 손흥민 키즈' 무어, 멀티골... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700683
+- 2026 K리그 화제성 만발했지만, 흥행은 뒷걸음 ‘평균 관중’은 1만 붕괴 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738513&ref=A
+- 2026년 KLPGA (한국여자프로골프) 투어 대회 결과 (thegolftimes.co.kr) https://www.thegolftimes.co.kr/news/articleView.html?idxno=82450
+- 챔피언십서 승승장구…EPL 한국인 0명 탈출 기대감 (dailian.co.kr) https://www.dailian.co.kr/news/view/1727155/?sc=Naver
+- '가장 독보적인 선수' 韓 축구 최고 재능 이강인 , 역대급 극찬에도…LEE... (sportschosun.com) https://www.sportschosun.com/football/2026-12-14/202612140100082800006366
+- 프로축구 전남 드래곤즈, 브라질 출신 호샤 감독 선임 (joongang.co.kr) https://www.joongang.co.kr/article/25487447
+- [승리뷰] ‘3연승’ LG 조상현 감독의 고민 “마레이가 쉴 때 템포 푸시... (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065617165552973
+- 닥공? 우리는 ‘닥수’ (segye.com) https://www.segye.com/newsView/20261214515421?OutUrl=naver
+- ‘KCC 엔진은 허훈이었다’ 2라운드 MVP 선정… 개인 통산 네 번째 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261214518614
+- 골망 흔든 조규성…골대 빗겨간 이강인 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=568384
+- 한국을 빛낸 스포츠 스타...손흥민 10년 연속 1위 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=568385
+- 대구FC, 수비수 홍재석 완전 영입 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=568386
+- 프로농구 '올스타전' 누가 뛸까 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=568387
+- 잦은 비에 이모작 농가 울상·축산업은 볏짚 부족 (ikbc.co.kr) https://www.ikbc.co.kr/article/view/kbc202612140079
+- [ 프로농구 ] '마레이 26점 19리바운드' LG, 삼성 꺾고 3연승…단독 5위 도... (newspim.com) https://www.newspim.com/news/view/20261214001342
+- '마레이 26점 19리바운드 괴력' 창원 LG, 2위 삼성에 4연패 안기며 3연승... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436699
+- [오피셜] 한국 축구팬들 설렐 대박 소식! '韓 국가대표 수비수' 김민재... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102293
+- 대구시, K리그 1 복귀 대구FC에 118억 지원 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=568362
+- 김민수 ‘원맨쇼’… 레인저스 우승 안겼다 (segye.com) https://www.segye.com/newsView/20261214515417?OutUrl=naver
+- 서울광장 스케이트장 18일 개장..성탄절 '스노우 버블'·보신각 동시 카... (breaknews.com) http://www.breaknews.com/1259996
+- 배성재·김다영 부부 득남…"산모와 아이 모두 건강" (newsis.com) https://www.newsis.com/view/NISX20261214_0003908653
+- 배성재·김다영 부부 득남…“육아휴직은 없다” (donga.com) https://www.donga.com/news/Society/article/all/20261214/135199992/2
+- 승리 자축하는 창원 LG (yna.co.kr) https://www.yna.co.kr/view/PYH20261214196400052?input=1196m

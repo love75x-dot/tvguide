@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-14T21:10:40.495239+09:00",
+ "updated": "2026-12-14T22:10:56.182359+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 31,
+   "count": 32,
    "angles": [
     "에 좋은",
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "독감 ·코로나 아닌 또 다른 바이러스 확산…손 소독제도 효과 제한적",
+     "link": "https://www.radiokorea.com/news/article.php?uid=512503",
+     "t": "2026-12-14T21:40:00+09:00",
+     "by": "radiokorea.com"
+    },
     {
      "title": "[사설] 독감·코로나 유행 속에 백신 부족이라니",
      "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044060",
@@ -34,12 +40,6 @@
      "link": "https://dgmbc.com/NewsArticle/878402",
      "t": "2026-12-14T17:38:00+09:00",
      "by": "dgmbc.com"
-    },
-    {
-     "title": "광주 독감 유행 지속…학령기 청소년 검출률 40%",
-     "link": "http://www.newsmaker.or.kr/news/articleView.html?idxno=187553",
-     "t": "2026-12-14T14:46:00+09:00",
-     "by": "newsmaker.or.kr"
     }
    ]
   },
@@ -88,7 +88,7 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 18,
+   "count": 17,
    "angles": [
     "부작용",
     "효능",
@@ -256,11 +256,17 @@
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 11,
+   "count": 12,
    "angles": [
     "부작용"
    ],
    "items": [
+    {
+     "title": "감기 나았는데 기침 이어지는 이유, 궁금했죠?",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402437.html",
+     "t": "2026-12-14T22:01:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "겨울철 감기 치료 후 나타난 질 가려움…항생제 복용과 질염의 연관성은...",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631405",
@@ -284,12 +290,6 @@
      "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145490",
      "t": "2026-12-14T11:04:00+09:00",
      "by": "medisobizanews.com"
-    },
-    {
-     "title": "감기· 독감 잦은 겨울, COPD 악화 주의… 숨차면 폐 기능 확인해야",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71272",
-     "t": "2026-12-14T10:30:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   },
@@ -535,46 +535,6 @@
    ]
   },
   {
-   "name": "커피",
-   "kind": "식품·제철",
-   "count": 5,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "커피에 설탕도 시럽도 안 넣었는데… 콜레스테롤 수치 높일 수 있는 '의...",
-     "link": "https://www.wikitree.co.kr/articles/1181995",
-     "t": "2026-12-14T09:30:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "\"카페인 없이도 번쩍\"…‘건강한 각성’ 내세운 에너지음료·커피 뜬다",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01695766645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-13T15:37:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "아침 커피에 이것 넣으면 단백질 보충… 영양 사가 추천한 7가지",
-     "link": "https://www.segye.com/newsView/20261213502659?OutUrl=naver",
-     "t": "2026-12-13T09:21:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "“오후 3시 이후엔 커피 마시지 마라”…의사가 조언한 심장 건강 지키...",
-     "link": "https://kormedi.com/?p=2922255",
-     "t": "2026-12-12T13:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "눈 뜨자마자 커피 마셔도 될까? 위 건강에 좋은 아침 습관 3가지",
-     "link": "https://kormedi.com/?p=2921902",
-     "t": "2026-12-11T22:05:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
    "name": "콜레스테롤",
    "kind": "질환·증상",
    "count": 5,
@@ -716,6 +676,38 @@
      "link": "https://www.kbsm.net/news/view.php?idx=545790",
      "t": "2026-12-14T11:00:00+09:00",
      "by": "kbsm.net"
+    }
+   ]
+  },
+  {
+   "name": "커피",
+   "kind": "식품·제철",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "커피에 설탕도 시럽도 안 넣었는데… 콜레스테롤 수치 높일 수 있는 '의...",
+     "link": "https://www.wikitree.co.kr/articles/1181995",
+     "t": "2026-12-14T09:30:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "\"카페인 없이도 번쩍\"…‘건강한 각성’ 내세운 에너지음료·커피 뜬다",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01695766645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-13T15:37:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "아침 커피에 이것 넣으면 단백질 보충… 영양 사가 추천한 7가지",
+     "link": "https://www.segye.com/newsView/20261213502659?OutUrl=naver",
+     "t": "2026-12-13T09:21:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "“오후 3시 이후엔 커피 마시지 마라”…의사가 조언한 심장 건강 지키...",
+     "link": "https://kormedi.com/?p=2922255",
+     "t": "2026-12-12T13:06:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },
@@ -870,6 +862,28 @@
    ]
   },
   {
+   "name": "코로나",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "독감 ·코로나 아닌 또 다른 바이러스 확산…손 소독제도 효과 제한적",
+     "link": "https://www.radiokorea.com/news/article.php?uid=512503",
+     "t": "2026-12-14T21:40:00+09:00",
+     "by": "radiokorea.com"
+    },
+    {
+     "title": "[사설] 독감·코로나 유행 속에 백신 부족이라니",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044060",
+     "t": "2026-12-14T19:00:00+09:00",
+     "by": "kihoilbo.co.kr"
+    }
+   ]
+  },
+  {
    "name": "피로",
    "kind": "질환·증상",
    "count": 2,
@@ -953,20 +967,6 @@
      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97530",
      "t": "2026-12-14T10:08:00+09:00",
      "by": "thefairnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "두통",
-   "kind": "질환·증상",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "눈물·콧물도 두통의 증상일 수 있어… 갑작스러운 극심한 통증·시야 이...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01823686645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-12T09:36:00+09:00",
-     "by": "edaily.co.kr"
     }
    ]
   }

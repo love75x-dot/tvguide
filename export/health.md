@@ -1,23 +1,29 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-14 21:10 (한국 시간)
+갱신: 2026-12-14 22:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 31건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **독감** (질환·증상, 기사 32건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈당** (질환·증상, 기사 27건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
-- **고혈압** (질환·증상, 기사 18건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **고혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **치매** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **다이어트** (운동·생활, 기사 14건) · 많이 다룬 방향: 효능, 에 좋은
 - **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
-- **감기** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용
+- **감기** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용
 - **혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **대장암** (질환·증상, 기사 7건)
 - **당뇨** (질환·증상, 기사 6건)
 - **걷기** (운동·생활, 기사 5건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 - **우유** (식품·제철, 기사 5건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
 - **위암** (질환·증상, 기사 5건) · 많이 다룬 방향: 효능
-- **커피** (식품·제철, 기사 5건) · 많이 다룬 방향: 에 좋은
 - **콜레스테롤** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 먹는 법
+- **탈모** (질환·증상, 기사 5건) · 많이 다룬 방향: 효능
 
 ## 최근 24시간 건강 소식
+- 감기 나았는데 기침 이어지는 이유, 궁금했죠? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402437.html
+- 삼성창원병원, 심뇌혈관 질환 최신 치료기술 공유…지역 의료협력 강화 (kukinews.com) https://www.kukinews.com/article/view/kuk202612140237?mtm_campaign=naver
+- 을지대 임현성 교수팀, AI 스마트안경 실증 연구 주목…우수논문상 3편... (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1028194
+- 독감 ·코로나 아닌 또 다른 바이러스 확산…손 소독제도 효과 제한적 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512503
+- 심근경색·뇌졸중 발생 감소…뇌졸중 사망 위험 UP (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510978978
+- 단양군, 40∼64세 맞춤형 운동 프로그램 마무리 (breaknews.com) http://www.breaknews.com/1259860
 - [똑똑한유통] 오뚜기 푸드 에세이 88편 시상, 동서 식품 오레오 윈터 에... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261214027153075
 - 70세 이상 2,157명 추적…오메가-3 섭취군 노화 지연 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3781789
 - 파스타 먹으면 빨리 늙는다고? 노화 앞당기는 음식 7가지 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71424
@@ -42,9 +48,3 @@
 - 안전한 겨울 일터 만들기…한랭 질환 예방 캠페인 (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1339348
 - [사설] 독감·코로나 유행 속에 백신 부족이라니 (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044060
 - "생리불순 흔한 일?"...젊은여성 '이 증상' 방치했다간, 암까지 번질수... (fnnews.com) https://www.fnnews.com/news/202612100939467700
-- 대변으로 대장암 징후 찾는다···지노믹트리 '얼리텍-C' 정식 임상 도... (hellodd.com) http://www.hellodd.com/news/articleView.html?idxno=114231
-- “스포츠마케팅 빛났다” 영광군, 올해 146억 경제 효과 창출 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797241008695398008
-- [사설] 독감 , 작은 예방 실천이 확산 막는다 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797240759695385018
-- “혈당지수 낮고, 피로 해소 효과” 이미숙이 ‘겨울에 꼭 먹는다’는 ... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402140.html
-- 성남 중원구보건소, 경기도 통합건강증진사업 2년 연속 표창 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2030947
-- 대구시 서구보건소, 'AI 선도 보건소' 선정...만성질환 관리 사례 공유 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3781639

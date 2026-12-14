@@ -1,19 +1,17 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-14 20:08 (한국 시간)
+갱신: 2026-12-14 21:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 지예은 남동생, 결혼식 비하인드 사진 풀었다…가족사진에 변우석·이... (기사 44건) https://news.nate.com/view/20261213n15568
 - 김지민, 임신 중에도 놓칠 수 없는 하객 패션 [MK포토] (기사 3건) https://news.nate.com/view/20261213n13796
-- 송혜교, 다비치 콘서트 찾아 애정 과시…'원더우먼'은 결국 원곡대로 [스타... (기사 2건) https://news.nate.com/view/20261213n15086
+- 송혜교, 다비치 콘서트 찾아 애정 과시…'원더우먼'은 결국 원곡대로 [스타... (기사 3건) https://news.nate.com/view/20261213n15086
 - 몰라보겠어…홍현희, 49kg까지 감량하더니→'아이돌급 미모' 자랑 [MHN:... (기사 2건) https://news.nate.com/view/20261213n03451
-- "남자들 기죽지마, 여자들 비켜라" 다비치 개사에 온라인 '갑론을박'[이슈... (기사 3건) https://news.nate.com/view/20261213n03787
 - '위고비 요요 극복' 조현아, 17kg 빼고 리즈 경신…긴 머리 휘날리며 ... (기사 1건) https://news.nate.com/view/20261214n02728
-- '이혼 3년 만' 박지윤, 좋은 소식 있나…왼손 네 번째 손가락 '반지' 포착 (기사 2건) https://news.nate.com/view/20261214n04028
-- "무슨 낯으로 대만 오나"···JYP 박진영, 10년 전 쯔위 사과문 '역풍' ... (기사 2건) https://news.nate.com/view/20261214n04961
+- "무슨 낯으로 대만 오나"···JYP 박진영, 10년 전 쯔위 사과문 '역풍' ... (기사 3건) https://news.nate.com/view/20261214n04961
 - 오윤아 발달장애 子, 다이어트후 반쪽됐다 "뱃살 실종"→"훈남 돼" (기사 1건) https://news.nate.com/view/20261214n03922
 - '자연인' 윤택, 청와대 갔다가 "이재명 지지자냐" 봉변…"봉사에 좌우가 어... (기사 2건) https://news.nate.com/view/20261214n06678
 - [단독] 카리나 사진 올렸다 빛삭…한수아, 악플에 댓글창 폐쇄 "상시 ... (기사 2건) https://news.nate.com/view/20261214n11769
 - 노사연, '발음 어눌하다' 지적에 해명…"난청 때문, 베토벤처럼 될까 봐 절... (기사 2건) https://news.nate.com/view/20261214n10927
-- 김종현, 에이프릴 이현주와 열애→동거 의혹 터졌다…커플 잠옷부터 집... (기사 8건) https://news.nate.com/view/20261214n14977
+- 김종현, 에이프릴 이현주와 열애→동거 의혹 터졌다…커플 잠옷부터 집... (기사 9건) https://news.nate.com/view/20261214n14977
 - '사생활 논란' 이이경, '나솔' 女출연자와 의외의 장소서 포착…"먼저... (기사 1건) https://news.nate.com/view/20261214n14120
 - 이다해♥세븐, 생후 13일 딸 공개 "정식으로 소개…본명은 해븐" (기사 6건) https://news.nate.com/view/20261214n13226
 - 장윤주 노 필터+無보정 수영복에 '결혼 12년차' ♥정승민도 입이 떡…"골져... (기사 1건) https://news.nate.com/view/20261214n15148
@@ -21,35 +19,37 @@
 - '천천히 강렬하게' 19금 달고 1위→아역 흡연·욕설 연기는 '논란'[이... (기사 2건) https://news.nate.com/view/20261214n15821
 - 우지원, 둘째 딸 한예종 합격…미코 '진' 첫째 우서윤 이어 자식 농사 ... (기사 3건) https://news.nate.com/view/20261214n17471
 - 이혜영, 이상민과 이혼 후 40억 빚 갚았다…"그쪽이 없다는데 어떡해" (남... (기사 1건) https://news.nate.com/view/20261214n18200
+- "사람 우습게 만드는 것도 아니고" 정지선, 확 달라진 메이크업에 혹평 세... (기사 1건) https://news.nate.com/view/20261214n22151
+- '몰카 논란' 32기 영수 "국화, 실제로 사랑했다…결별 의견 존중" ('촌장엔... (기사 1건) https://news.nate.com/view/20261214n26568
 
 ## 최근 연예 기사
+- '10년 연애' 하정우·차정원 오늘 결혼...사회는 김남길·주지훈 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFB4TXAtZEZjdFk4dmpOdWF6OXFYSVpsMDJfVWtKd1IwYzVPTVZVMExiVUZJczc0RXVWUXBBUV84M0tLX19YRHVPR2w3TVJ3TlNnaF9fUHNzbXFzcVc1aTJMQzRwSUdQSEtZUzU3ZWRqcWlobDTSAXhBVV95cUxQMnk0QTJDeFVDZS1COTVxUnctbGdpVHNJQU8tWWlIMWJiU2FURXhSZ1RGazh5dElZT1p3d1hOQURkR3hFYWFENG50TTQxWGpNX1VfV2dYWEQxaGVfZG0taU9BRzV2aHB0RVZBQmpwWkpNeHNoMGprY3E?oc=5
+- 뉴이스트 김종현 "♥이현주와 좋은 만남중" 열애 인정 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TR0RvWWs3eDhleWJpckNYeHBacGM3MVlJSTN5RElwZ2pwOGUwdklYQWg1TjltWUtDNzlReUVIWTVHRWFtUEdQVXlxX0k5UkE?oc=5
+- ‘14년 열애 종결’ 정경호, 얼마나 살이 빠졌길래…하정우 결혼식 참석 근황 화제 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPNVJJRElFQXNtOTUzNG5peFNzWDlXdE5PUjR5a1ZWRjlHZTRreTNYdXFDWVlrX0dlc19DeDNEdWNsMGQ5aEVNUlNNaUp2dEl4MjJ1ai1NMUpYMWc?oc=5
+- [전문] 김종현♥이현주, 열애 인정 “좋은 만남을 이어가고 있어”···“악의적인 비방, 법적 조치” 의미는? (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE56clh5WWlnNmdLeDFPcHIyemJENDNFdWdScnhlbDZONHNONjhXTTZQWGxpVEVKb0NLWHFCOXpZZnhjelplYVlzTmtFWjFONXRIN0szY1FGQ0JUYVRramfSAWNBVV95cUxNS2ZZMXVUM1RsczhFRUFGblRmd1g5eW1IUVUwbG1tMjVlZE1yc3ptSGFCY3ZmNVZDc2pUbmNHT2l3UDI5bDQ3YTAwaEc5OUVZcVFnZ2xhZlRRWnR4aWNHWGNnSnc?oc=5
+- 김종현, 에이프릴 출신 이현주와 열애 인정…동거설에는 “사실무근” (동아일보) https://news.google.com/rss/articles/CBMifkFVX3lxTE5iVlpMYzg0T3Zod2ZqNVRVcHV6UnJrbU1id0NrbEpZZGphdHRNc0VMeFNLRVN0bjU0cV9Qd0l2TnNzOHoyY2pnY2F1b0pvTnUxODRNNjFJZEdqYTNzbzFoYms2bjlWWHpVNHhHVTVGVERTY3JQUzliVGtmcjZtQdIBZkFVX3lxTE9OYWRjcUhiSHdBQjBWVzhMdl8yVUpjTUJWSFFMSk9DWHR0Zm9qSUI3b09WVm5Ib1RlTVIwaGxrdkpaVTFFdUdjYUFuRGlqZ1dqOXZ0QXI2VGl1WkZUZmhwLUlxNnpJUQ?oc=5
+- [속보] 김종현♥에이프릴 출신 이현주, 열애 인정 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE1QMFJXWWtKU1dzbUhLdF9mZ3U0R3ZTTnVHeFV5T1BUb0dIT2VhRHFxVVBka1JUWnNVV1NRclp1aDJHZzNDSG01aVMwMHM5STFROFhRWkRkU1FKbHVMTU9EYmphelVFWVB0VXppMURR?oc=5
+- 김종현, ♥이현주와 열애 인정했지만…“동거설 사실무근, 법적 조치” [종합] (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UYmRlYWhrNjZ5clFtUEdRMWpEME9zMEFkbzIxY0tzSmgzUkpKNWpXWkJCZWVZaWhzem1lU052MVoyWjJWUS02TmVLak5GZ0htUDFkWk1SUHpKUkU?oc=5
+- '혼전임신 결혼' 정가은, 한의사에게 고백 받았다 "임신 소식 듣고 속상했다고" (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE5hb1c5UWV1cXJPZDZza0ZCaGpHRS1wLUZIYldJYTA3WGNXUmpIc2NHT3NkRnRPSTdDM3ViZGR6VE9uaDFWZkp6LUxfUXdlTjdpVXFHNTc3N0l3YWQ2dVZzeXk4cXpudzlIdGFpbGFuTHc?oc=5
+- 김종현·이현주 열애 인정…"교제 외 의혹은 사실과 달라" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYVjJYTDY5cGFYX0t3N3BhdDV1dkY5N0UyUk4zQUJGdklCRzJDSWZ3aE9jV0MwQ0Y4VUxWS1B5blpWLVpaeHlhYjJyRElWcDdJNC13TFoxbEhEZi1MYzJjYdIBeEFVX3lxTE1BNTZTQlV0UXByMUthZzlJVWF2UVBiZHBqV1JNVWxFV3Q4OEEtd2VPNnZUdkZrclFhOExSWkhSclB5UHRVeXVoRkhrZDlFR05rY09KUmIxSmxzRHBOcldsTWdUbGxuQUhHNHVxSzduVHFkZGphQnpXSw?oc=5
+- 아이돌 커플 탄생…김종현♥이현주, 직접 ‘열애’ 인정 “동거설은 사실 아니야” [공식] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2V1BLYmVDN0xFSlJtb3U2YU5VNFExcmZjV3dYdGhzSVc5ZkJaVWRTVERjZGJUZ1RSMmRyd0FweWd5VUtYV1dTLUZtRFJQWG5SQy1vVGNKQzFsYmN3SE9PTGpjbw?oc=5
+- 김종현 측, 이현주와 열애 인정… 동거설은 부인 (한국일보) https://news.google.com/rss/articles/CBMibkFVX3lxTE96TVlQbWN5ZGl4WFU0S0w2Ymd1TXh3b2IxSGdHU2M2VnAzYkF0OXE3RmVaRnZSazdNdHkwWFlpTVFFUlJEcjBLdVRQczZIMHlFSmVDTHZEc04xQkQ5eFNYT3ExcGlYMEp4a3RDc1ZB0gFzQVVfeXFMTUgwSmVXenFHMkh3czlSM0wtd1lJTXRXcEMyQWRDTG5yWlVtVzNaak1rOUI4OW01MTdBVnhUU1U5MS1sYk43ZmY2OU9DcGtLZFdiREtGcjIxc0hzdjgxMWhlbUdDb0tDenN3SG1qNktFQWNFcw?oc=5
+- [속보] 김종현♥이현주, 소속사 결국 열애 '인정'..아이돌 커플 탄생 ('공식') (OSEN) https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XdE5tUWFYd3hUNlVnSER0aEpXdnA3d1I2RWpZaHQzV2d6Nk90SXBKbmxyaWFJVVgwQ1NiMTViWVdHcm9uMERNeUNyQVdjaXE2R2dR?oc=5
+- 새벽까지 드라마 본 50대, ‘눈 중풍’ 청천벽력…“검은 천 덮인 듯 캄캄” [헬스픽] (서울신문) https://news.google.com/rss/articles/CBMid0FVX3lxTE4wUmhwMGZhUENOd29EMnhaWkw2UC1xVHp6UVpLNnBXYi15c3lxaGhpU1lpTHdUQ05TMXBMRENCcXJkMS10YUVqSFNKWGU5UURqNE1QYlFVRzV2VUJjczFuajRIbFBkODlpaHhZNV9HdjZjbGJ5WE5R?oc=5
+- [공식] 김종현, ♥이현주와 열애 맞지만 동거는 아니다 '법적대응 예고' (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE1zTHNZaDEtblY0ZDk1c0dRLXpCQUhYdG9jejcwTGhxRWhJNDlJbzh3ODJxeGRVOENQNFRibm9XZS1taTBMd2xRUEVCSFpYSDdvZGV1SElLeTNobHNnTWlpbXluaHM3emdmeU9Lb1A0QVk?oc=5
+- 김종현, 이현주와 열애 인정, 동거는 부인 "무분별한 추측·확산 자제 부탁" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDVTBZM1gxSWRRQnU2TUFqMnA0b2RyMElKQ2dYaVozbW1oeFZYdVpzZ3ROX1JVMDQzajZoUjVJX0hnMmRjYzI3aHRHS3BtelN6Q19mSEpEc2xDU2twTWxxUw?oc=5
+- ‘아이돌 출신 배우 커플’ 김종현·이현주, 열애 인정…“교제 외 의혹 사실과 달라” (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE44eWZ0bXV3US00RHdqOUg0V0ZJc3hDb2xhWXpxMjNpY0NLekx1eFJHOC1DM2ZWWjVWUTB5RlI3MXlSd1dNUWo1MDQxb0ZxNDNjQlZLZUJaQU81RG9aTGNWOVZnUUFKXzVKVC0xSEJ3?oc=5
+- 김종현 측, 이현주와 열애 인정 [공식] (비즈엔터) https://news.google.com/rss/articles/CBMicEFVX3lxTE5jZkhoTnhrSnZHQzlnT1B2N1BzamFadnRZUVlmX0NVa3AwQ2wxZ3g4X0R5Wk9tUkYtU1I4Wm9uS2doN1NoajdEa29NX1k2TGJEd192VVJWUHd3bWctLVJhQkswQ0g4VjZOWWNWcWZ1Nnc?oc=5
 - 김종현♥이현주 열애 인정, 동거는 부인…법적 대응 예고 [전문] (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE9Oa09GUWV6M05Fank4aE04MzNhWXp2eFBlUzlxZGh1VWhrZ2lmQi1qWVpGNThBQWJmUWRGZGZ5RWc4bEphOEhkcWROdG1pbkhVYTNveV85T3ZIZE13MVJrb1JQZnduZmd6WTQtMWFR?oc=5
-- [속보] 뉴이스트 출신 김종현, 이현주와 열애 인정 "동거설은 사실 아냐" (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTFBHTmhBbXFjb1hMR0pRbWFSa1kzdkZhTzlMT1FTVDJEWElIY1BxSVRnSVdHTlUzbVhVTEVBYld6TGV3aTZwbnMtd2xWT015SklmM3R1NzhmaVVkc09hVEhaV0lQbEhXVktrUmRmUmx3UXYzdEU?oc=5
+- [공식] 뉴이스트 출신 김종현, 이현주와 열애 인정 "동거설은 사실 아냐" (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTFBHTmhBbXFjb1hMR0pRbWFSa1kzdkZhTzlMT1FTVDJEWElIY1BxSVRnSVdHTlUzbVhVTEVBYld6TGV3aTZwbnMtd2xWT015SklmM3R1NzhmaVVkc09hVEhaV0lQbEhXVktrUmRmUmx3UXYzdEU?oc=5
+- 분당 최고 7.2% 찍고 10주 연속 일요일 1위…한국 예능 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RSEpLQlNYRjN0R3JkWHl5R2dUU0RlRWgtbi1jS2NsM3VRSGF5OHRWaVJHSWZibjQ0N2gyUjVqcF9ZQlNGNlc3dlZJRFd4Q1IzcGQ0eUhn?oc=5
 - '김종현과 열애·동거설' 이현주, 에이프릴 '왕따 논란' 그 멤버 '과거 재조명'[이슈S] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFBIeWlIb0Z4ZmZkcE51NnoyYmtyc192cEVMbzRZaVdaVmtlSlpCYm1oUjVhaEJlMlZIRDRJZVBrT2t0SktLX21hSHFvVVY3X253VFdRaU0zeWQ2R3d6N044OFpDOTdMOUY0MjU4UU9raVc?oc=5
 - 결별 '2년' 넘었는데...이재욱 부상에, '산타걸' 카리나 열애설 또 소환 (OSEN) https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jemsyTnFNY3lURVR5SkhQSlB4b2tKQTBtaWZVRjc5S2NnVlZXWnlJa3VXeXppaF9zai1rMEZpS09uT3c3UEJQeWdhNExTb0phTmZV?oc=5
-- 아이돌 커플 탄생?..김종현·이현주, 동거설 확산..잠옷부터 밥그릇까지[스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5XS1doNEM5bDNMdm5RMG1TWDRkcExJWEs3U214Ukhhc25qemhCaVE1LUtQN2tnQURFOHZDNnVQREUtMTh4QnlYX25kRTByTWhBZnA0UG5mWno4WDBncE9pSEJvWElGak5DeTJ1WUtqTnVQbnc?oc=5
 - 이상엽 “드라마 몸매 관리 포기, 오늘 10km 뛰겠다” 선언… 게장 먹방에 눈빛 돌변 (‘원더픽’) (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tSGpjSGpadXRzandoakx1aGFVUzF4MmVHVmppN2tVMkdOQW1pX3lZTHFUOG1pS3FrY1BSWVVkT001UzlQMTl4VlJ4NVZhRXJ6d3VFZEFEb19vTmM2S2xWUjh6aw?oc=5
 - ‘신의 구슬’ 4회 5.7%…첫 회보다 2.6%p 올라 자체 최고 (www.diarypoint.com) https://news.google.com/rss/articles/CBMia0FVX3lxTE4yOHRYa3JzaXpHbUUxakFYQjNzWGdPaDB2OTdjUHZ5d3NZR1ljLTJXbVNYVXZKVm8zWGxvM3dNNnFyR3V1SGpoYUp6Z3pHNmUzYi16VWYzajNyS0lkRUFtazRWZTdqWFpFaWw4?oc=5
 - [미디어·엔터] AI 숏드라마 앱 급상승…기고 칼럼 12.5%에 AI 흔적 (코인리더스) https://news.google.com/rss/articles/CBMiSkFVX3lxTE9aWXNRRkI2VEtXZExnMkxWUXRBSFFFUktMclJxdkdtRkRrNldSYnNka2FMWFN0YW1GdnZjZFNaV0xZYXB3bno0MlVn?oc=5
 - SBS 런닝맨, 2049 시청률 2.2%로 동시간대 예능 1위 (한국사회복지저널) https://news.google.com/rss/articles/CBMia0FVX3lxTE5DYXIzVzVxQ0l5cmEtSnVNMWw2TnZacEJDdXk0aVZDb29waDl5ZG8zeUZmN1c3b05OQzlWSHY1R0RTTVc5T2V0WEdNd045clEybzdYejA4QkJRcV81NFpEcXlVeFRsOUFnc0pv?oc=5
-- 양평군가족센터, 결혼이민자 한국어교육 종강식 성료 (웹이코노미) https://news.google.com/rss/articles/CBMickFVX3lxTE1wR0dvaEdRTzYzT2VETTRheWNuNVRqT0NMZ3ByOUJ6RmtkSDJYVVIyLXNQX21KYTQ4V25IMndEUS1VeFc3YWp0ZkhpSExUcS1KWHlZaU1PcTV4YWRBR1IzLUFaNHpPdXh5eUtTaXZOQ3NoQQ?oc=5
 - 시청자들이 송혜교 주연 드라마를 건너뛰고 있다. (Vietnam.vn) https://news.google.com/rss/articles/CBMicEFVX3lxTE43eWR5YU41WXI5VTdsemRfaEF6dDUzSXoxNTNVb3Iwc2w0YjVLXzJsMHZEQ0ZRbE9DVDFuTGNnVTk2NWpUS3VjdHo5MlVQZEM0MWRRWVp6LUQ3OXNCeGRDak9Ib2x1QmdGMVh2MkZBakY?oc=5
-- MC 호앙 오안이 골키퍼 레 지앙 파트릭과 결별했다는 소문이 돌고 있다. (Vietnam.vn) https://news.google.com/rss/articles/CBMiigFBVV95cUxPUGJNTE42NjhwYmVBWFFSRGdGVmwxR0hmN0tqX0hfTE9CNjJnT1dsU3ZEWktoeElaUXNLWF96dGNFeDFGcklpaGxtdUo3Tl9yc2xkY3JGQXhGTi1tZlVfUURzWENsSDAtR0xpOGR6UWtDVkJrdm9keTA4WFUwQXpNTlVLTlRrck9VdUE?oc=5
 - TV CHOSUN 불타는 금요일 첫 방송 3.8%, 종편 일일 1위 (한국사회복지저널) https://news.google.com/rss/articles/CBMia0FVX3lxTE5iSjRJVVRJT25xdnhDdjNHMFVlak9LbGpCdHc2OEpFSHZJSE5lOUQtYlRDMVh4dTkyTmZsNkFzVTlxQ2lpcmVHQnZ3Zmd2MTNTWWc5bUF2TFhUd2dtbm5mb2I4RXFnWkMwcWpN?oc=5
 - 하정우가 결혼합니다 (Vietnam.vn) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ldG1wUGN4Q3RSbGRqY2dyMGtrREpHeE5xcTZzNURpc3NsUmZ3RkloTDdSYVBpdDY0ZC1lUEZFVHZ2Y195MUp3RWNGQmlWUGpPSmNaQw?oc=5
 - “정책 홍보 글보다 훨씬 좋다” 150만 뷰 터진 대구시 ‘59초 난임 드라마’ 뭐길래 (서울신문) https://news.google.com/rss/articles/CBMib0FVX3lxTFBFT0ZRRjFBSzRnVU9EcGhrNUJienZmcUs3ZS03RUs4WEgzWW9Xb0hWcFhEbVk1VlhoYzByb0ViX2FBUktERHplZ2tuamZCUGcxYzlCb2lGRmZjYWNXNDJiQmhDdW5IOHF5eWJza3hWUQ?oc=5
-- 종영까지 단 2회…16·17일 연속 방송하는 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4WXlwY3RjdV90OW85SDRxNFZFUWlKdEY3ckwwMGdwWWQ4UTZWNVBOdWxCNzc0WEtjaFVaVmVZNjFCTl9SaWwyclRXNHRZMm96bEN0cWpn?oc=5
-- 1270만명 몰리더니…김우빈·한효주·김래원도 뛰어든 '야구판' (한국경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lMzdBQ3AtMXdMeEloa0g3bFU2THYtSzlTWTI4Rko4VnRrMk5BSG1uYUY2REk4WXo5RV9nTDJmdFY4MVZfbzZlUXhVZk9xaEgyeVI3MmhEVFU4UQ?oc=5
-- 14년 사랑 끝낸 정경호, 10년 사랑 결실 맺은 '하정우 결혼식' 근황 화제 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxONTkxaVk5YV9WaUFXbTJLcV9hLXV3V2hDcndBRUl1REtrOHBZM0MzZWc3blQ3V3M1cENKVEQyMGF0NmVjNkh2QWJscFBMazZTSzNSeVYtYkRQWkN5Y3FKVk1rLTdPV2pFUllyMmotalJPOEIyTmZJSWpyS1F2MUIxVmxDaFQ?oc=5
-- '징역 13년' 전청조, 51조 계좌 자랑하더니..남현희 집 앞서 “제발 한 번만” 절규 ('악인 취재기') (OSEN) https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KYlQ4dDRrVnpkUVJkMlpjRGlielJDVlBvM1lnSEpaYVJLbDlLcXRSd2cxR2IybjN2MjVCT1N4Zlc3QXZDMVlzVGxFX3hsWGNNcnV3?oc=5
-- 아이유 컴백 예고…정규 6집 ‘스트레인저’ 트레일러 영상 공개 (한겨레) https://news.google.com/rss/articles/CBMiZEFVX3lxTE56aFd5RnR1VGIzdmh1by11UGpubTJiRC1iYUpYdXFuTUVBZXNWWXFDdjBkalFVdUVzNnduN3pRZ21XWExXTHBhS1Q2dUI0dU5XRG50T3ZpbE1kbDRmdGZRZDRTVU8?oc=5
-- 120억 갚는데 4년 걸렸다니…연예인 '초고속 채무 청산' 이 정도였나[이슈S] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE9XVEZ4MmFiV3VyQnVFX0pIVG9zRkkzMll6M09yam02dU5pSjVaeDZSdi1UNGw3R3lBV29hcm5Da1ItcURtRVpjUTdlRnFVNnpsTjhRNldrQTEzVG03N2N4Z3dKZGstZW1vWEx2ODE2U1c?oc=5
-- 드라마 '작은 마을' 34화: 트램은 자신이 속았다고 의심하고, 하오 부인은 1억 VND를 요구하며 진실을 폭로하겠다고 협박한다. (Vietnam.vn) https://news.google.com/rss/articles/CBMitAFBVV95cUxQUTltRVBUT1BoWDdBQ0pmcWN5bEVXS1NoSmtqaFUwVjlMVTQ4eFJBUVhBXzVfTHM3bEdtclBhNU8wQndoOGtkQk8tZEVxbkRkWHNUNlVXRngyaHljbzNqQmJRQldZLVk0ZHUxaWl2TTZ0RU9tRmUtN2lrMVVKMk9xalBERFhoaTB4VDh4WXo5ajA4aTROUmF3dkhYMWE4NTVvVlJqZDFmUmlUR0wyZVByVEJ0ZzA?oc=5
-- ‘욕망의 덫’ 장서희 전무 승진 이어 유태웅 빈자리 노린다 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE81WWo2a2I2TXhkTDRwYXA5aUFzUEtvNWtDUk12UmRpMlNvQ2toMGFPQmhNR1FoakhkYTloV0hZLXROR3FMRmUzRkV5eXBwRkUzN1hpemJGQnhrYzlTbFI4UUFSVmtkRkV6R3dmTktn?oc=5
-- 김종현·이현주, 열애설 침묵 속 '동거 의혹'까지…잠옷까지 같다니 "확인 중"[이슈S] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE4tSnRrd1l1ZVFsaUtEeU9acGpnd3Y2MThnYWNjZUpPbkt3ZU04VUZZVldfd0R1SzJ4elQxUEY5SThFLXNNX1dxeHdqdGhDUmUwdFlOY1RZd3doZDItSXhYXy1iZ0RjVDlPdk1aTHJCSko?oc=5
-- '신의 구슬' 안보현·이성민, 절벽으로 몸 던졌다…시청률 하락 4.0% [종합] (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE1vdEJHTnBHemRyczBnM09mNXFhSGd2MWd0TDE3R1pFdXVYU0FkZnB0TWstN01sb1B0dmdPZ1RWUFlwbHB1bFFOYTV0eURNWEZGYTVqN1haNDNERTE0Z2p0aHBJcmFxSTVBbnpVVTVZQXdlSnfSAXhBVV95cUxPc1FYanVLMWcybS1BWENhSDJ2YklweTRrWWM1elliVUlzT0Z0NDItQlRfdkxXQ0JJOHJNMjNHcU04TVM1aUNvejEwOFZMQ292aE91cGRnYjA4UFdFeXFaS1l5UzBNRC1iVFhybFNiME5oQlhOcDgxY1o?oc=5
-- "AI 숏드라마도 웹툰처럼"…비글루, 상시 연재관 신설 (디지털데일리) https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qR2stVGFJeTdsZ242U1I3MW9BN1dqVkxLdFhLZ1BXTzZSLTZ1cU5SandxZjdTdGptVl9Lc0s4Z3pkQXo0UlBKelRJdENhWW9PNFhHWDhIUUFWSDFzMWdjNlBoSGU?oc=5
-- 전 티아라 류화영, 결혼 3개월 만에 남편 직업 첫 공개…“요식업 남편과 결혼하길 잘했다” (Kagit) https://news.google.com/rss/articles/CBMiYEFVX3lxTE95YXZDSHZjUFRZaTBzZWFLNG9QRDNtTzVzUWFjSEh5RS04b19UYWs4LTNlU0RBUUw0SG9VZDB2ZFY4Z2NKU29HVks3M2c0VF9FT05uTGVrMC1jcmdCVEJnNg?oc=5
-- 이창동 '가능한 사랑', 가디언 선정 올해 최고의 영화 5위 (한국사회복지저널) https://news.google.com/rss/articles/CBMia0FVX3lxTE0teVk5bVJyTWw4eGVscXduR014WmY3aGRsWG1tdEJ0TDRkVF9WVjFCVkE1VWNmS2tRZWlWYVdQeURlbWx6TVByQWRLNldvTjdZcGFjYm9JQXhaZ1ZJNFRQVVVrREpaZDFlWmpn?oc=5
-- '사운드:트랙-실록' 경수진X김원해X김형묵, 조선왕조실록 지키기 위해 나선 목숨 건 여정 (entersia.net) https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mOTVFb1Fhd3dSWm41YjZYdUNjbVkzWFd5cC0xV0JOTnJXSm9KS3FIZWt0YXN6cV9OZGJ3UnlSc084ZnlTclV4eVhsT0FxYUJzOWJN?oc=5
-- 뉴이스트 출신 김종현X에이프릴 출신 이현주, 열애설 이어 동거설까지…소속사 "확인 중" (SBS연예뉴스) https://news.google.com/rss/articles/CBMibEFVX3lxTFB5bTFfSlBON29fMXgyQ2hVejlhRkYtTDMxQU1qU1VSVUFwelR1ZGVUVFR2YmxqbG5aTVNZOU04MExJUDFudHhDcWRfYlktSUFHd1hNSk1nM3pIeGxlMGx4MVgyeHFDSDc2WmtQZNIBbEFVX3lxTE40U3BucU5ZTC1QMUJ2UHdUUllSYjI1SE1Qbmp5UGVvbC1QQnl2RFZ6YjhXVU0wNEQ3X0huS2ZwZnB5aDdObU9ZMDRuU3JTZmlnZWhDd2JrejR6SjhqcnA1alhZN052cXRjZUZZVg?oc=5

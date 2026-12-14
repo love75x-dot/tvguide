@@ -1,48 +1,48 @@
 {
- "updated": "2026-12-14T20:08:41.437563+09:00",
+ "updated": "2026-12-14T21:10:40.495239+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 220,
+   "count": 223,
    "angles": [],
    "items": [
+    {
+     "title": "LG화학 청주공장, 보람동산에 '사랑의 김장 김치' 전달",
+     "link": "http://www.cctimes.kr/news/articleView.html?idxno=942308",
+     "t": "2026-12-14T20:48:00+09:00",
+     "by": "cctimes.kr"
+    },
+    {
+     "title": "스마일게이트 '이클립스', 이용자 100명과 김장 600포기 나눔",
+     "link": "https://www.thedailypost.kr/news/articleView.html?idxno=117946",
+     "t": "2026-12-14T20:42:00+09:00",
+     "by": "thedailypost.kr"
+    },
+    {
+     "title": "백설기 대신 김장 김치…'이클립스', 이용자들과 나눔 실천하며 100일 기...",
+     "link": "https://www.xportsnews.com/article/2228952",
+     "t": "2026-12-14T20:16:00+09:00",
+     "by": "xportsnews.com"
+    },
+    {
+     "title": "스마일게이트, '이클립스' 이용자 100명 뭉쳤다… 김장 600포기 이웃에 ...",
+     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46352",
+     "t": "2026-12-14T20:12:00+09:00",
+     "by": "s-journal.co.kr"
+    },
     {
      "title": "\"이게 내 스타일\" 풍자, ' 김장 시어머니' 사전 차단",
      "link": "http://www.osen.co.kr/article/G1112923347",
      "t": "2026-12-14T19:43:00+09:00",
      "by": "osen.co.kr"
-    },
-    {
-     "title": "강서구, 대한항공씨앤디서비스로부터 김장 김치 10kg 220상자 전달 받아...",
-     "link": "https://www.cnbizm.com/news/articleView.html?idxno=324855",
-     "t": "2026-12-14T19:42:00+09:00",
-     "by": "cnbizm.com"
-    },
-    {
-     "title": "포항지청·범죄예방 포항지역협의회, 22년째 사랑의 김장 나눔",
-     "link": "https://www.dkilbo.com/news/articleView.html?idxno=564476",
-     "t": "2026-12-14T19:10:00+09:00",
-     "by": "dkilbo.com"
-    },
-    {
-     "title": "[현장속으로]불경기에 바이러스까지…' 김장 철 대목' 사라진 전통시장",
-     "link": "https://www.namdonews.com/news/articleView.html?idxno=932327",
-     "t": "2026-12-14T19:04:00+09:00",
-     "by": "namdonews.com"
-    },
-    {
-     "title": "완주군, 김장 행사서 저염·저당 식생활 홍보",
-     "link": "https://sjbnews.com/news/news.php?number=895286",
-     "t": "2026-12-14T18:51:00+09:00",
-     "by": "sjbnews.com"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 59,
+   "count": 56,
    "angles": [
     "주의",
     "절약"
@@ -240,6 +240,46 @@
    ]
   },
   {
+   "name": "전기요금",
+   "kind": "생활비·절약",
+   "count": 6,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "울산시, 정부 지역별 전기요금 제 우대 적용 적극대처",
+     "link": "http://www.ujeil.com/news/articleView.html?idxno=396966",
+     "t": "2026-12-14T20:44:00+09:00",
+     "by": "ujeil.com"
+    },
+    {
+     "title": "호주, 재생에너지 보급 지연 시 2036년 전기요금 20% 상승 전망",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218416",
+     "t": "2026-12-14T15:12:00+09:00",
+     "by": "aitimes.com"
+    },
+    {
+     "title": "국민들 쥐어짜 산업계 전기요금 보전? 모순으로 얼룩진 '지역별 차등요...",
+     "link": "http://www.e-platform.net/news/articleView.html?idxno=107872",
+     "t": "2026-12-14T14:14:00+09:00",
+     "by": "e-platform.net"
+    },
+    {
+     "title": "내년 1분기 전기요금 동결 가닥",
+     "link": "https://biz.heraldcorp.com/article/10968689?ref=naver",
+     "t": "2026-12-14T11:31:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "[단독] 내년 1분기 전기요금 동결 가닥…한전 부채 210조 육박에도 물가...",
+     "link": "https://biz.heraldcorp.com/article/10968438?ref=naver",
+     "t": "2026-12-14T10:33:00+09:00",
+     "by": "biz.heraldcorp.com"
+    }
+   ]
+  },
+  {
    "name": "가습기",
    "kind": "계절 살림",
    "count": 5,
@@ -274,46 +314,6 @@
      "link": "https://www.ppss.kr/news/articleView.html?idxno=326224",
      "t": "2026-12-11T21:37:00+09:00",
      "by": "ppss.kr"
-    }
-   ]
-  },
-  {
-   "name": "전기요금",
-   "kind": "생활비·절약",
-   "count": 5,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "호주, 재생에너지 보급 지연 시 2036년 전기요금 20% 상승 전망",
-     "link": "https://www.aitimes.com/news/articleView.html?idxno=218416",
-     "t": "2026-12-14T15:12:00+09:00",
-     "by": "aitimes.com"
-    },
-    {
-     "title": "국민들 쥐어짜 산업계 전기요금 보전? 모순으로 얼룩진 '지역별 차등요...",
-     "link": "http://www.e-platform.net/news/articleView.html?idxno=107872",
-     "t": "2026-12-14T14:14:00+09:00",
-     "by": "e-platform.net"
-    },
-    {
-     "title": "내년 1분기 전기요금 동결 가닥",
-     "link": "https://biz.heraldcorp.com/article/10968689?ref=naver",
-     "t": "2026-12-14T11:31:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "[단독] 내년 1분기 전기요금 동결 가닥…한전 부채 210조 육박에도 물가...",
-     "link": "https://biz.heraldcorp.com/article/10968438?ref=naver",
-     "t": "2026-12-14T10:33:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "미국 AI 데이터센터 전력 확보 비상…PJM 전력망 부담에 전기요금 상승...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851799",
-     "t": "2026-12-14T08:34:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },

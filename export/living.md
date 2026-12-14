@@ -1,14 +1,14 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-14 20:08 (한국 시간)
+갱신: 2026-12-14 21:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 220건)
-- **난방** (계절 살림, 기사 59건) · 많이 다룬 방향: 주의, 절약
+- **김장** (계절 살림, 기사 223건)
+- **난방** (계절 살림, 기사 56건) · 많이 다룬 방향: 주의, 절약
 - **관리비** (생활비·절약, 기사 17건)
 - **에너지바우처** (생활비·절약, 기사 9건)
 - **동파** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의, 절약
 - **보일러** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의, 절약, 방법
+- **전기요금** (생활비·절약, 기사 6건) · 많이 다룬 방향: 절약
 - **가습기** (계절 살림, 기사 5건)
-- **전기요금** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약
 - **조명** (인테리어·가구, 기사 5건)
 - **트리** (인테리어·가구, 기사 5건) · 많이 다룬 방향: 절약, 추천
 - **곰팡이** (청소·세탁, 기사 3건) · 많이 다룬 방향: 주의
@@ -33,6 +33,12 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- LG화학 청주공장, 보람동산에 '사랑의 김장 김치' 전달 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=942308
+- 울산시, 정부 지역별 전기요금 제 우대 적용 적극대처 (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=396966
+- 스마일게이트 '이클립스', 이용자 100명과 김장 600포기 나눔 (thedailypost.kr) https://www.thedailypost.kr/news/articleView.html?idxno=117946
+- [위키 꿀팁 ] 리모컨 뒤집어 '톡톡' 쳐 보세요…물 없이 부스러기가 떨어... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183180
+- 백설기 대신 김장 김치…'이클립스', 이용자들과 나눔 실천하며 100일 기... (xportsnews.com) https://www.xportsnews.com/article/2228952
+- 스마일게이트, '이클립스' 이용자 100명 뭉쳤다… 김장 600포기 이웃에 ... (s-journal.co.kr) https://www.s-journal.co.kr/news/articleView.html?idxno=46352
 - 자생한방병원, 취약계층에 친환경 보일러 무상 교체 지원 (sports.donga.com) https://sports.donga.com/life/article/all/20261214/135199694/1
 - 잦은 비에 딸기 잿빛 곰팡이 병·꽃 곰팡이 병 주의… 하우스 습도 관리 중... (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=72598
 - "이게 내 스타일" 풍자, ' 김장 시어머니' 사전 차단 (osen.co.kr) http://www.osen.co.kr/article/G1112923347
@@ -47,9 +53,3 @@
 - 전북 도민 산후건강 관리비 최대 30만 원 지원 (sjbnews.com) https://sjbnews.com/news/news.php?number=895341
 - 완주군, 김장 행사서 저염·저당 식생활 홍보 (sjbnews.com) https://sjbnews.com/news/news.php?number=895286
 - 학교 빈 교실 동파 예방…취약 공간 예약 난방 ·배관 점검 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=422193
-- 스마일게이트, '이클립스' 이용자 100명과 김장 봉사... 김치 600포기 성... (gamefocus.co.kr) https://gamefocus.co.kr/detail.php?number=181273
-- 스마일게이트 '이클립스', 서비스 100일 기념 이용자와 김장 봉사 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261214170945
-- 스마일게이트, '이클립스' 100일 기념 김장 봉사…이용자 100명 참여 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=722445
-- 스마일게이트 '이클립스', 이용자와 김장 봉사...3분기 '봉사' 관심도 3... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612141817187830d0a8833aad_23
-- LG화학 청주공장, 보람동산에 '사랑의 김장 김치' 300kg 전달 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6621577?utm_source=naver&utm_medium=article&utm_campaign=20261214181704
-- 작은 안전용품으로 지키는 겨울철 화재 예방 (samdailbo.com) http://www.samdailbo.com/news/articleView.html?idxno=273909

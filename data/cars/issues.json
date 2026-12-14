@@ -1,10 +1,28 @@
 {
- "updated": "2026-12-14T20:08:41.437563+09:00",
+ "updated": "2026-12-14T21:10:40.495239+09:00",
  "car": [
   {
-   "name": "현대차",
-   "count": 101,
+   "name": "전기차",
+   "count": 102,
    "items": [
+    {
+     "title": "현대차·기아, '전기차 세액공제 혜택' 소비자·협력사로 확대 추진",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368962",
+     "t": "2026-12-14T21:00:00+09:00",
+     "by": "sisafocus.co.kr"
+    },
+    {
+     "title": "위기의 전기차 산업 돌파구 찾는다",
+     "link": "http://www.ujeil.com/news/articleView.html?idxno=396942",
+     "t": "2026-12-14T20:44:00+09:00",
+     "by": "ujeil.com"
+    },
+    {
+     "title": "현대차·기아 “전기차 혜택 나눌 것”…시점·규모 미정",
+     "link": "https://www.khan.co.kr/article/202612142037005",
+     "t": "2026-12-14T20:37:00+09:00",
+     "by": "khan.co.kr"
+    },
     {
      "title": "[이슈플러스] “2~3년이 골든타임”…정부·현대차, 전기차 경쟁력 맞손",
      "link": "https://www.sentv.co.kr/article/view/sentv202612140127",
@@ -12,28 +30,10 @@
      "by": "sentv.co.kr"
     },
     {
-     "title": "현대차·기아, 자율주행 차 넘어 운송 플랫폼 시장 공략",
-     "link": "https://sateconomy.co.kr/news/view/1065601539513089",
-     "t": "2026-12-14T19:20:00+09:00",
-     "by": "sateconomy.co.kr"
-    },
-    {
-     "title": "현대차, 33년 만에 아르헨티나 경영권 확보 추진…중남미 공략 강화",
-     "link": "https://sateconomy.co.kr/news/view/1065600518466890",
-     "t": "2026-12-14T19:20:00+09:00",
-     "by": "sateconomy.co.kr"
-    },
-    {
-     "title": "[車산업 HOT 뉴스] ' 현대차 ·기아' 쏠림 이면의 균열…생산·매출 꺾이고...",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=155135",
-     "t": "2026-12-14T19:12:00+09:00",
-     "by": "bizwnews.com"
-    },
-    {
-     "title": "현대차·기아, EV 구매 부담 낮춘다… 8조원대 상생 협력도",
-     "link": "https://www.fnnews.com/news/202612141828123387",
-     "t": "2026-12-14T18:29:00+09:00",
-     "by": "fnnews.com"
+     "title": "[세상을 보며] 중국 전기차 공습… 경남 대응 시급- 이명용(경제부 선임...",
+     "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1557476",
+     "t": "2026-12-14T19:46:00+09:00",
+     "by": "knnews.co.kr"
     }
    ]
   },
@@ -146,6 +146,42 @@
    ]
   },
   {
+   "name": "상생",
+   "count": 15,
+   "items": [
+    {
+     "title": "힘든 일은 기계, 섬세한 일은 사람…'상생 분업' 서둘러야",
+     "link": "https://www.sidae.com/article/2026120914270993969",
+     "t": "2026-12-14T18:58:00+09:00",
+     "by": "sidae.com"
+    },
+    {
+     "title": "현대차·기아, EV 구매 부담 낮춘다… 8조원대 상생 협력도",
+     "link": "https://www.fnnews.com/news/202612141828123387",
+     "t": "2026-12-14T18:29:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "광주글로벌모터스 상생·미래전략TF 가동…성장대책 마련",
+     "link": "https://www.newsis.com/view/NISX20261214_0003908530",
+     "t": "2026-12-14T17:58:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "세액공제 혜택 협력사에… 현대차, 車산업 생태계 상생 행보",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261215010005705",
+     "t": "2026-12-14T17:56:00+09:00",
+     "by": "asiatoday.co.kr"
+    },
+    {
+     "title": "현대차·기아, 정부와 '전기차 생태계 강화' 맞손⋯2030년까지 8.5조 상생...",
+     "link": "http://www.inews24.com/view/2037141",
+     "t": "2026-12-14T17:48:00+09:00",
+     "by": "inews24.com"
+    }
+   ]
+  },
+  {
    "name": "시대",
    "count": 14,
    "items": [
@@ -180,60 +216,18 @@
      "by": "fntoday.co.kr"
     }
    ]
-  },
-  {
-   "name": "부품",
-   "count": 14,
-   "items": [
-    {
-     "title": "'부품 세탁 지적'에 완성차 업계 긴장…공급망 경쟁력 숙제",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261214200559a0P",
-     "t": "2026-12-14T20:06:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "“한국 자동차 들, 중국산 부품 세탁…美에 피해” 표적 관세 꺼낸 상황",
-     "link": "https://www.seoul.co.kr/news/international/2026/12/14/20261214500278?wlog_tag3=naver",
-     "t": "2026-12-14T18:22:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "대구시, 2·3차 자동차 부품 협력사와 제조 AI 해법 찾는다",
-     "link": "https://www.dkilbo.com/news/articleView.html?idxno=564356",
-     "t": "2026-12-14T17:21:00+09:00",
-     "by": "dkilbo.com"
-    },
-    {
-     "title": "현대차·기아, 국내 전기차 생태계 강화…부품 업계 로봇·AI 전환 지원",
-     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134786",
-     "t": "2026-12-14T17:12:00+09:00",
-     "by": "efnews.co.kr"
-    },
-    {
-     "title": "[ 이슈 플러스] 美 무역대표 \"한국車, 중국산 부품 세탁\"…관세 압박?",
-     "link": "https://news.dealsitetv.com/articles/180009",
-     "t": "2026-12-14T16:14:00+09:00",
-     "by": "dealsitetv.com"
-    }
-   ]
   }
  ],
  "moto": [
   {
    "name": "오토바",
-   "count": 23,
+   "count": 20,
    "items": [
     {
      "title": "거제서 오토바이 가 승용차 들이받고 도주…번호판 없어 '난감'(영상)",
      "link": "https://www.newsis.com/view/NISX20261214_0003907185",
      "t": "2026-12-14T17:30:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "법원, 신호 위반으로 사고 낸 오토바이 운전자에 건강보험금 환수 안 돼",
-     "link": "https://www.khan.co.kr/article/202612141348011",
-     "t": "2026-12-14T13:48:00+09:00",
-     "by": "khan.co.kr"
     },
     {
      "title": "서울 은평구서 버스· 오토바이 충돌…바퀴 깔려 중상",
@@ -252,6 +246,12 @@
      "link": "https://www.news1.kr/society/incident-accident/6385205",
      "t": "2026-12-13T18:09:00+09:00",
      "by": "news1.kr"
+    },
+    {
+     "title": "은평구서 버스· 오토바이 충돌… 오토바이 운전자 중상",
+     "link": "https://www.newsis.com/view/NISX20261213_0003906956",
+     "t": "2026-12-13T18:04:00+09:00",
+     "by": "newsis.com"
     }
    ]
   },

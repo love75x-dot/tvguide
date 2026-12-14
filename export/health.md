@@ -1,13 +1,13 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-15 03:08 (한국 시간)
+갱신: 2026-12-15 04:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 30건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈당** (질환·증상, 기사 27건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
 - **고혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
 - **다이어트** (운동·생활, 기사 12건) · 많이 다룬 방향: 효능, 에 좋은
-- **감기** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용
 - **치매** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **감기** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
 - **혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **당뇨** (질환·증상, 기사 7건)
 - **대장암** (질환·증상, 기사 7건)
@@ -18,6 +18,10 @@
 - **콜레스테롤** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 먹는 법
 
 ## 최근 24시간 건강 소식
+- “빠른 효과보다 장기적 관리 원하는 ‘스킨 롱제비티’ 시대 왔다” (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102190.html
+- 또 화장실?…감자칩·팝콘 즐겨 먹는 아이 ‘이 질환’ 위험 높다 (nongmin.com) https://www.nongmin.com/article/20261214500232
+- 영양제, 많이 먹으면 좋은 줄 알았는데…이 장기에는 치명적 [김효경의... (dailian.co.kr) https://www.dailian.co.kr/news/view/1726957/?sc=Naver
+- 코스맥스, 로레알그룹과 4년 공동 연구…차세대 안티에이징 소재 'Sweat-... (livesnews.com) https://www.livesnews.com/news/article.html?no=67062
 - “의외의 다이어트 비법”… 70kg 감량 박수지가 실천하는 ‘습관’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402450.html
 - [ASH 2026] 셈블릭스, 만성골수성백혈병 1차 치료에서 뛰어난 내약성 확... (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=259926
 - “체지방 태운다”… 송혜교가 실천하는 ‘식후 운동’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402164.html
@@ -44,7 +48,3 @@
 - [똑똑한유통] 오뚜기 푸드 에세이 88편 시상, 동서 식품 오레오 윈터 에... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261214027153075
 - 70세 이상 2,157명 추적…오메가-3 섭취군 노화 지연 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3781789
 - 파스타 먹으면 빨리 늙는다고? 노화 앞당기는 음식 7가지 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71424
-- [남양주 소식] 남양주풍양보건소, '2026년 경기도 아토피·천식 예방 관리... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2504216
-- 부산진해경자청, 한파 앞둔 대형 공사장 8곳 붕괴·질식 위험 점검 (pointe.co.kr) https://www.pointe.co.kr/news/articleView.html?idxno=89306
-- 병원 대신 집에서, 잠자는 동안 치료 … 소멸 위기 몰렸던 '복막투석'의... (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450382.html
-- 노화와 함께 찾아오는 ‘황반변성’…중심 시력 지키려면 조기 검진 중... (segye.com) https://www.segye.com/newsView/20261214514797?OutUrl=naver

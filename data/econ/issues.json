@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-15T03:08:35.943858+09:00",
+ "updated": "2026-12-15T04:08:42.402645+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
-   "count": 36,
+   "count": 34,
    "pinned": true,
    "items": [
     {
@@ -204,8 +204,14 @@
   },
   {
    "name": "연장",
-   "count": 14,
+   "count": 15,
    "items": [
+    {
+     "title": "인천시, '대장홍대선 청라 연장 타당성조사' 3억원 투입…\"사업 실현 가...",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=731921",
+     "t": "2026-12-15T03:26:00+09:00",
+     "by": "cstimes.com"
+    },
     {
      "title": "이상일 용인시장, ‘경강선 연장’ 국가 철도 망 신규사업 반영 촉구…반...",
      "link": "https://www.ekn.kr/web/view.php?key=20261215021553213",
@@ -229,12 +235,6 @@
      "link": "http://www.kjdaily.com/article.php?aid=1797261064695455276",
      "t": "2026-12-15T00:14:00+09:00",
      "by": "kjdaily.com"
-    },
-    {
-     "title": "인천시, '대장홍대선 청라 연장' 신규사업 반영 위한 타당성조사 추진",
-     "link": "https://www.etnews.com/20261215000001",
-     "t": "2026-12-15T00:10:00+09:00",
-     "by": "etnews.com"
     }
    ]
   },
@@ -275,45 +275,15 @@
    ]
   },
   {
-   "name": "1호선",
+   "name": "코스피",
    "count": 13,
    "items": [
     {
-     "title": "퇴근길 멈췄던 1호선 창동~의정부 구간 운행 재개… 코레일 “일부 열차...",
-     "link": "https://www.wikitree.co.kr/articles/1183191",
-     "t": "2026-12-14T21:48:00+09:00",
-     "by": "wikitree.co.kr"
+     "title": "한국전력 기관 순매수 221억4000만원… 코스피 8위",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=422437",
+     "t": "2026-12-15T03:22:00+09:00",
+     "by": "vegannews.co.kr"
     },
-    {
-     "title": "1호선 창동~의정부 구간 운행 재개…쓰러진 사다리차 복구",
-     "link": "https://www.g-enews.com/view.php?ud=20261214214523678139bf6e4b2_1",
-     "t": "2026-12-14T21:48:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "[속보] 1호선 창동∼의정부 운행 재개…쓰러진 사다리차 복구 완료",
-     "link": "https://www.mk.co.kr/article/12234053",
-     "t": "2026-12-14T21:23:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "서울시, 1호선 사다리차 전도 사고에 무료 셔틀버스 투입",
-     "link": "https://news.tf.co.kr/read/life/2400998.htm",
-     "t": "2026-12-14T21:13:00+09:00",
-     "by": "tf.co.kr"
-    },
-    {
-     "title": "[속보] 1호선 방학역 인근 사다리차 전도… 서울시 비상수송대책 가동",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457489",
-     "t": "2026-12-14T21:10:00+09:00",
-     "by": "newscj.com"
-    }
-   ]
-  },
-  {
-   "name": "코스피",
-   "count": 12,
-   "items": [
     {
      "title": "코스피 1.32% 반등 5,131…삼성전자 0.4% 하락·알테오젠 8.8% 상승",
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636149",
@@ -337,18 +307,48 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=01079126645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-15T00:02:00+09:00",
      "by": "edaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "1호선",
+   "count": 13,
+   "items": [
+    {
+     "title": "1호선 창동~의정부 구간 운행 재개…쓰러진 사다리차 복구",
+     "link": "https://www.g-enews.com/view.php?ud=20261214214523678139bf6e4b2_1",
+     "t": "2026-12-14T21:48:00+09:00",
+     "by": "g-enews.com"
     },
     {
-     "title": "[금융 직썰] '오천피' 방어선도 위태…코스피, AI 거품론에 발목 잡혔다",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=156880",
-     "t": "2026-12-15T00:02:00+09:00",
-     "by": "ziksir.com"
+     "title": "퇴근길 멈췄던 1호선 창동~의정부 구간 운행 재개… 코레일 “일부 열차...",
+     "link": "https://www.wikitree.co.kr/articles/1183191",
+     "t": "2026-12-14T21:48:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[속보] 1호선 창동∼의정부 운행 재개…쓰러진 사다리차 복구 완료",
+     "link": "https://www.mk.co.kr/article/12234053",
+     "t": "2026-12-14T21:23:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "서울시, 1호선 사다리차 전도 사고에 무료 셔틀버스 투입",
+     "link": "https://news.tf.co.kr/read/life/2400998.htm",
+     "t": "2026-12-14T21:13:00+09:00",
+     "by": "tf.co.kr"
+    },
+    {
+     "title": "[속보] 1호선 방학역 인근 사다리차 전도… 서울시 비상수송대책 가동",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457489",
+     "t": "2026-12-14T21:10:00+09:00",
+     "by": "newscj.com"
     }
    ]
   },
   {
    "name": "한준호 임명",
-   "count": 6,
+   "count": 5,
    "items": [
     {
      "title": "용혜인은 낙마, 한준호는 임명…李 정부의 '국민 눈높이'는",

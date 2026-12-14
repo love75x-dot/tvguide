@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-15T03:08:35.943858+09:00",
+ "updated": "2026-12-15T04:08:42.402645+09:00",
  "all": [
+  {
+   "name": "모두",
+   "count": 52,
+   "items": [
+    {
+     "title": "안부 전화부터 KTX 결제까지…'모두의 AI '로 AI 일상화",
+     "link": "https://www.mt.co.kr/tech/2026/12/15/2026121413582887985",
+     "t": "2026-12-15T04:10:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "구글 AI 안경 쓰면…톡 답장·길 찾기, 모두 말로 한다",
+     "link": "https://www.mt.co.kr/tech/2026/12/15/2026121413300878046",
+     "t": "2026-12-15T04:05:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "누구나 무료·무제한…모두의 AI , 15일 오전 10시 출시",
+     "link": "https://www.mt.co.kr/tech/2026/12/15/2026121414452396177",
+     "t": "2026-12-15T04:00:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "전 국민 무료 '모두의 AI' 공개...\"공공서비스 연계 강화\"",
+     "link": "https://www.ytn.co.kr/_ln/0105_202612150337460975",
+     "t": "2026-12-15T03:37:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "전화 한 통이면 AI 가 기차표 예매까지…'모두의 AI ' 시대 열린다",
+     "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88768",
+     "t": "2026-12-15T01:58:00+09:00",
+     "by": "ikoreanspirit.com"
+    }
+   ]
+  },
   {
    "name": "개인정보 유출",
    "count": 27,
@@ -34,42 +70,6 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=04214806645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-14T21:56:00+09:00",
      "by": "edaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "모두",
-   "count": 51,
-   "items": [
-    {
-     "title": "전화 한 통이면 AI 가 기차표 예매까지…'모두의 AI ' 시대 열린다",
-     "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88768",
-     "t": "2026-12-15T01:58:00+09:00",
-     "by": "ikoreanspirit.com"
-    },
-    {
-     "title": "모두의 AI 출시 일 오늘, 사용방법 알아보니",
-     "link": "https://www.wikitree.co.kr/articles/1183097",
-     "t": "2026-12-15T00:38:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "언제까지 무료? 사고 나면 누가 책임? ‘모두의 AI’에 관한 6가지 질문",
-     "link": "https://byline.network/?p=9004111222631976",
-     "t": "2026-12-15T00:04:00+09:00",
-     "by": "byline.network"
-    },
-    {
-     "title": "전 국민 무료 '모두의 AI ' 15일 출범…해외 정부도 AI 행정 서비스 확대",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636179",
-     "t": "2026-12-15T00:02:00+09:00",
-     "by": "cbci.co.kr"
-    },
-    {
-     "title": "모두의 AI 출시 일…사용 방법?",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612140271",
-     "t": "2026-12-15T00:02:00+09:00",
-     "by": "bntnews.co.kr"
     }
    ]
   },
@@ -183,8 +183,14 @@
   },
   {
    "name": "에이전트",
-   "count": 16,
+   "count": 17,
    "items": [
+    {
+     "title": "오픈 AI ·구글, 말 한마디로 PC 조작·결제까지… ‘ AI 에이전트’ 대전",
+     "link": "https://www.chosun.com/economy/tech_it/2026/12/15/LULDVH5JCBFUVDAA6JAX6TMM5I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-15T04:03:00+09:00",
+     "by": "chosun.com"
+    },
     {
      "title": "구글, 일상 대행 AI 에이전트 공개…한국도 1차 출시 국",
      "link": "https://www.newspim.com/news/view/20261215000006",
@@ -208,12 +214,6 @@
      "link": "https://www.thedailypost.kr/news/articleView.html?idxno=117957",
      "t": "2026-12-14T23:30:00+09:00",
      "by": "thedailypost.kr"
-    },
-    {
-     "title": "SKT, AI 에이전트 '에이닷올' 15일 출시 ...공공증명서 발급·KTX 예매 대행",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55929",
-     "t": "2026-12-14T22:08:00+09:00",
-     "by": "koreareport.co.kr"
     }
    ]
   }

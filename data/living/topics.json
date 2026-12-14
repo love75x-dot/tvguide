@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T03:08:35.943858+09:00",
+ "updated": "2026-12-15T04:08:42.402645+09:00",
  "topics": [
   {
    "name": "김장",
@@ -42,7 +42,7 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 56,
+   "count": 55,
    "angles": [
     "주의",
     "절약"
@@ -449,26 +449,6 @@
    ]
   },
   {
-   "name": "생활비",
-   "kind": "생활비·절약",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "[최학희의 금융경제 이야기] 부모의 집 한 채, 노후 생활비로 이어지는...",
-     "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94282",
-     "t": "2026-12-14T00:02:00+09:00",
-     "by": "insnews.co.kr"
-    },
-    {
-     "title": "월급보다 물가가 더 올랐다…미국 소비자 연말 생활비 부담 가중",
-     "link": "https://www.koreadaily.com/article/20261211110341724",
-     "t": "2026-12-12T04:04:00+09:00",
-     "by": "koreadaily.com"
-    }
-   ]
-  },
-  {
    "name": "수납",
    "kind": "정리·수납",
    "count": 2,
@@ -577,6 +557,20 @@
      "link": "https://www.kmaeil.com/news/articleView.html?idxno=662019",
      "t": "2026-12-14T11:20:00+09:00",
      "by": "kmaeil.com"
+    }
+   ]
+  },
+  {
+   "name": "생활비",
+   "kind": "생활비·절약",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "[최학희의 금융경제 이야기] 부모의 집 한 채, 노후 생활비로 이어지는...",
+     "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94282",
+     "t": "2026-12-14T00:02:00+09:00",
+     "by": "insnews.co.kr"
     }
    ]
   },

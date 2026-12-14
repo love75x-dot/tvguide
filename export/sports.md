@@ -1,13 +1,13 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-15 03:08 (한국 시간)
+갱신: 2026-12-15 04:08 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 95건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
 - **이강인** (축구, 기사 82건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
-- **안세영** (기타 종목, 기사 76건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
-- **손흥민** (축구, 기사 74건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **안세영** (기타 종목, 기사 77건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
+- **손흥민** (축구, 기사 75건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **김도영** (야구, 기사 43건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
 - **이정후** (야구, 기사 19건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **김민재** (축구, 기사 15건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상
+- **김민재** (축구, 기사 16건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상
 - **구자욱** (야구, 기사 13건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **라건아** (농구, 기사 12건) · 많이 다룬 방향: 경기 결과
 - **황희찬** (축구, 기사 12건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
@@ -19,17 +19,17 @@
 
 ## 지금 스포츠 이슈
 1. **안세영** (언론사 33곳)
+   - "이건 안세영 죽이기야!" 비판 쏟아진 그 제도→日 배드민턴 아이돌도 ... https://www.xportsnews.com/article/2229025
    - 57연승 끊긴 안세영 , 더 큰 위기가 온다…21점→15점 배드민턴 대격변 “... http://www.osen.co.kr/article/G1112923326
    - '세계 최강' 안세영에 8전 전패 눈물…日 배드민턴 신성 미야자키 토모... https://www.sportschosun.com/sports-news/2026-12-14/202612140100085380006618
-   - '안세영 탈락했는데 또 우승 실패' 영원한 2인자 야마구치 아카네 "마지... http://www.osen.co.kr/article/G1112923441
-2. **K리그** (언론사 31곳)
+2. **K리그** (언론사 30곳)
    - 강원FC 최병찬·모재현, K리그 11월 이달의 선수상 겨룬다 https://www.kado.net/news/articleView.html?idxno=2091412
    - 왜 지금보다 더 강하게 압박해야 하는가...K리그 경쟁력을 높이는 길 [이... https://news.tf.co.kr/read/soccer/2400999.htm
    - 2026 K리그 화제성 만발했지만, 흥행은 뒷걸음 ‘평균 관중’은 1만 붕괴 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738513&ref=A
 3. **손흥민** (언론사 29곳)
+   - ‘59.2% 압도적 지지율’ A매치 최다득점 새역사 쓴 ‘캡틴’ 손흥민 , 1... https://www.goal.com/kr/뉴스/a/bltdf0f6327da2c185b
    - '이럴 수가' 토트넘 초비상! 손흥민 '찰칵 세레머니'에 바이에른 뮌헨이... https://mhnse.com/news/articleView.html?idxno=1736298
    - ' 손흥민 과 PL서 9년 동고동락' 더 브라위너, 말년 행선지는 완전히 달랐... https://www.interfootball.co.kr/news/articleView.html?idxno=700692
-   - [오피셜] ‘캡틴’ 손흥민 얼마나 대단했는지 다시 깨닫는다, 판 더 펜 ... https://www.goal.com/kr/뉴스/a/bltc0d93522b0c378e3
 4. **이강인** (언론사 25곳)
    - ' 이강인 독박축구 현실화' 핵심 공격수 알바레즈 PSG 타겟...엔리케 감독... https://m.sports.naver.com/wfootball/article/216/0000144386
    - '졸전' 이강인 , 따끔하게 혼 났다 "그리즈만 수준에 한참 못 미쳐!…재능... https://www.xportsnews.com/article/2229014
@@ -44,6 +44,13 @@
    - 대구시, K리그 1 복귀 대구FC에 118억 지원 https://www.idaegu.co.kr/news/articleView.html?idxno=568362
 
 ## 최근 24시간 스포츠 소식
+- ‘59.2% 압도적 지지율’ A매치 최다득점 새역사 쓴 ‘캡틴’ 손흥민 , 1... (goal.com) https://www.goal.com/kr/뉴스/a/bltdf0f6327da2c185b
+- 포체티노가 원하는 프로필에 딱 맞는다!...'맨시티 트레블 주역' 스톤스... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700696
+- '충격 사건' 경기 도중 심판 뺨을 때렸다, 퇴장 명령에 이성 잃고 돌발... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1736338
+- 김민재 대신 출전, 바이에른 뮌헨 주장 맡은 요나단 타…분데스리가 원... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121414384694395
+- [오피셜] 월드 베스트11 제외 ‘충격’ 공식발표 한 달여 만에…‘세계... (goal.com) https://www.goal.com/kr/뉴스/a/blt4fef465fce23c7da
+- "이건 안세영 죽이기야!" 비판 쏟아진 그 제도→日 배드민턴 아이돌도 ... (xportsnews.com) https://www.xportsnews.com/article/2229025
+- 성남시, 스케이트장 개장·청중장년 돌봄·자동차세 부과 추진 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=731924
 - [공식발표]' 김민재 파격 제외'에도 대굴욕! "누가 빠졌는지 그만 얘기해... (sportschosun.com) https://www.sportschosun.com/football/2026-12-14/202612140100085440006622
 - [오피셜] 한국은 아직 한 번도 못 했는데...이탈리아, 두 번째 선거에서... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700693
 - [핌 포커스] 같은 최고 대우, 다른 존재감…허수봉과 강소휘의 온도차 (newspim.com) https://www.newspim.com/news/view/20261215000005
@@ -67,10 +74,3 @@
 - 운전중 문자하다 교통사고 낸 ML 투수, 선수생명 잃을 뻔하다 기사회생... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-15/202612150100085650006634
 - 100억 대박! 그런데 출혈 어쩌나…KIA, 15일까지 20인 보호명단 작성→'... (xportsnews.com) https://www.xportsnews.com/article/2229001
 - 손흥민 , 10년 연속 ‘한국 빛낸 스포츠 스타’ 1위 (joongang.co.kr) https://www.joongang.co.kr/article/25487539
-- '박지성과 함께 뛰기 위해서라면' 맨유 '레전드 GK' 깜짝 근황! 56세 반 ... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1736267
-- "어릴 때부터 경쟁만 배운 한국인에게 벌어지는 일"…와튼스쿨 교수의 ... (newsis.com) https://www.newsis.com/view/NISX20261214_0003908189
-- KLPGA 드림 윈터 투어, 대만서 개최…타이완 모바일 레이디스 오픈 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121416395374891
-- ' 이강인 독박축구 현실화' 핵심 공격수 알바레즈 PSG 타겟...엔리케 감독... () https://m.sports.naver.com/wfootball/article/216/0000144386
-- NBA 전설도 홀인원은 못 참지 (chosun.com) https://www.chosun.com/international/international_general/2026/12/15/TZ3R4UYXSJDP3BNEFA2RE5B2Q4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 김민수 1골 1도움… 레인저스 3년 만에 우승컵 (chosun.com) https://www.chosun.com/sports/world-football/2026/12/15/A6QQAWGUIZHTJJFSGSF4JJFFZE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 韓 골퍼 7명, PGA 투어 Q스쿨 전원 탈락 (chosun.com) https://www.chosun.com/sports/golf/2026/12/15/FD5NCSZJSRBMZOJDQHGAUUG5JQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news

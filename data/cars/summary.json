@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T23:10:50.000286+09:00",
+ "updated": "2026-12-15T00:10:49.714427+09:00",
  "hot": [
   {
    "name": "넥쏘",
    "count": 7,
    "prev": 10,
-   "rise": -9,
+   "rise": -46,
    "moto": false,
    "why": []
   },
@@ -13,7 +13,7 @@
    "name": "셀토스",
    "count": 3,
    "prev": 0,
-   "rise": -1,
+   "rise": -33,
    "moto": false,
    "why": []
   },
@@ -21,7 +21,7 @@
    "name": "GV90",
    "count": 3,
    "prev": 2,
-   "rise": -15,
+   "rise": -39,
    "moto": false,
    "why": []
   },
@@ -29,7 +29,7 @@
    "name": "모델 Y",
    "count": 2,
    "prev": 2,
-   "rise": -11,
+   "rise": -39,
    "moto": false,
    "why": [
     "리콜",
@@ -39,16 +39,16 @@
   {
    "name": "스포티지",
    "count": 2,
-   "prev": 2,
-   "rise": -4,
+   "prev": 0,
+   "rise": -34,
    "moto": false,
    "why": []
   },
   {
    "name": "싼타페",
    "count": 2,
-   "prev": 21,
-   "rise": -19,
+   "prev": 19,
+   "rise": -53,
    "moto": false,
    "why": []
   },
@@ -56,7 +56,7 @@
    "name": "필랑트",
    "count": 2,
    "prev": 2,
-   "rise": -4,
+   "rise": -32,
    "moto": false,
    "why": []
   },
@@ -64,15 +64,15 @@
    "name": "모델 3",
    "count": 2,
    "prev": 1,
-   "rise": -2,
+   "rise": -38,
    "moto": false,
    "why": []
   },
   {
    "name": "팰리세이드",
    "count": 1,
-   "prev": 1,
-   "rise": -3,
+   "prev": 0,
+   "rise": -34,
    "moto": false,
    "why": []
   },
@@ -80,20 +80,12 @@
    "name": "5시리즈",
    "count": 1,
    "prev": 0,
-   "rise": -6,
+   "rise": -36,
    "moto": false,
    "why": []
   }
  ],
  "calendar": [
-  {
-   "name": "X5",
-   "status": "out",
-   "date": "2026-12-08",
-   "title": "BMW 코리아, 8년 만에 완전변경 프리미엄 SAV '더 뉴 X5' 국내 출시",
-   "link": "https://www.imaeil.com/page/view/2026120810360863353",
-   "moto": false
-  },
   {
    "name": "스타리아",
    "status": "out",

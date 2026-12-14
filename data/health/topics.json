@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-14T23:10:50.000286+09:00",
+ "updated": "2026-12-15T00:10:49.714427+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 32,
+   "count": 31,
    "angles": [
     "에 좋은",
     "부작용",
@@ -46,7 +46,7 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 27,
+   "count": 26,
    "angles": [
     "에 좋은",
     "먹는 법",
@@ -128,47 +128,6 @@
    ]
   },
   {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 14,
-   "angles": [
-    "효능",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "“6개월 만에 18kg 감량” 황재균이 다이어트 중 즐겨 먹은 ‘밥’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401900.html",
-     "t": "2026-12-14T17:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "2027 다이어트 성공비결/ 서울행복내과 이창현 [내몸에닥터]",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98582",
-     "t": "2026-12-14T15:50:00+09:00",
-     "by": "aftertherain.kr"
-    },
-    {
-     "title": "\"비만약도 다이어트 \"…'월1회' 개발나선 제약사들",
-     "link": "https://www.newsis.com/view/NISX20261214_0003907943",
-     "t": "2026-12-14T14:30:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "다이어트 중 ‘자꾸 먹고 싶은 사람’, 식욕 조절 돕는 ‘3가지 향’ 맡...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401476.html",
-     "t": "2026-12-14T14:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "고구마, 다이어트 뿐 아니라 고혈압·지방간도 예방효과",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612141212055587",
-     "t": "2026-12-14T12:12:00+09:00",
-     "by": "ytn.co.kr"
-    }
-   ]
-  },
-  {
    "name": "단백질",
    "kind": "영양제",
    "count": 13,
@@ -211,48 +170,6 @@
    ]
   },
   {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 13,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "주 1회 요리하는 노인, 치매 위험 최대 67% 낮아 (연구)",
-     "link": "https://www.insight.co.kr/news/586088",
-     "t": "2026-12-14T17:40:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "요리 못하는 사람일수록 주목…주 1회 '이것' 했더니 치매 위험 67% '뚝'...",
-     "link": "https://www.imaeil.com/page/view/2026121408174077926",
-     "t": "2026-12-14T12:24:00+09:00",
-     "by": "imaeil.com"
-    },
-    {
-     "title": "하루 4분30초 격하게 움직이면 ‘치매 위험’ 50% ‘뚝’ [ 건강 +]",
-     "link": "https://www.segye.com/newsView/20261213507810?OutUrl=naver",
-     "t": "2026-12-13T21:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "일주일에 한 번 했을 뿐인데…치매 위험 무려 67% 낮았던 ‘이 습관’, ...",
-     "link": "https://www.sedaily.com/article/20126158?ref=naver",
-     "t": "2026-12-13T20:24:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "\"일주일 딱 한 번이면 된다고?\"…치매 위험 67% 낮아진 뜻밖의 습관[실험...",
-     "link": "https://view.asiae.co.kr/article/2026121115314742112",
-     "t": "2026-12-13T07:03:00+09:00",
-     "by": "view.asiae.co.kr"
-    }
-   ]
-  },
-  {
    "name": "감기",
    "kind": "질환·증상",
    "count": 12,
@@ -289,6 +206,89 @@
      "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145490",
      "t": "2026-12-14T11:04:00+09:00",
      "by": "medisobizanews.com"
+    }
+   ]
+  },
+  {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 12,
+   "angles": [
+    "효능",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "“6개월 만에 18kg 감량” 황재균이 다이어트 중 즐겨 먹은 ‘밥’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401900.html",
+     "t": "2026-12-14T17:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "2027 다이어트 성공비결/ 서울행복내과 이창현 [내몸에닥터]",
+     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98582",
+     "t": "2026-12-14T15:50:00+09:00",
+     "by": "aftertherain.kr"
+    },
+    {
+     "title": "\"비만약도 다이어트 \"…'월1회' 개발나선 제약사들",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907943",
+     "t": "2026-12-14T14:30:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "다이어트 중 ‘자꾸 먹고 싶은 사람’, 식욕 조절 돕는 ‘3가지 향’ 맡...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401476.html",
+     "t": "2026-12-14T14:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "고구마, 다이어트 뿐 아니라 고혈압·지방간도 예방효과",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612141212055587",
+     "t": "2026-12-14T12:12:00+09:00",
+     "by": "ytn.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 12,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "주 1회 요리하는 노인, 치매 위험 최대 67% 낮아 (연구)",
+     "link": "https://www.insight.co.kr/news/586088",
+     "t": "2026-12-14T17:40:00+09:00",
+     "by": "insight.co.kr"
+    },
+    {
+     "title": "요리 못하는 사람일수록 주목…주 1회 '이것' 했더니 치매 위험 67% '뚝'...",
+     "link": "https://www.imaeil.com/page/view/2026121408174077926",
+     "t": "2026-12-14T12:24:00+09:00",
+     "by": "imaeil.com"
+    },
+    {
+     "title": "하루 4분30초 격하게 움직이면 ‘치매 위험’ 50% ‘뚝’ [ 건강 +]",
+     "link": "https://www.segye.com/newsView/20261213507810?OutUrl=naver",
+     "t": "2026-12-13T21:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "일주일에 한 번 했을 뿐인데…치매 위험 무려 67% 낮았던 ‘이 습관’, ...",
+     "link": "https://www.sedaily.com/article/20126158?ref=naver",
+     "t": "2026-12-13T20:24:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "\"일주일 딱 한 번이면 된다고?\"…치매 위험 67% 낮아진 뜻밖의 습관[실험...",
+     "link": "https://view.asiae.co.kr/article/2026121115314742112",
+     "t": "2026-12-13T07:03:00+09:00",
+     "by": "view.asiae.co.kr"
     }
    ]
   },
@@ -372,6 +372,48 @@
    ]
   },
   {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 6,
+   "angles": [
+    "효능",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "“걷기도 힘들었는데, 48kg 감량” 50대 남성, 비결로 꼽은 ‘혈당 푸드...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401832.html",
+     "t": "2026-12-14T19:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "‘갱단의 나라’ 엘살바도르의 대변신…’부켈레 효과 ’로 이제는 걷기 ...",
+     "link": "https://www.chosun.com/international/international_general/2026/12/14/KC65NV4JDVHR5PHVKGSEGMB5XU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-14T14:27:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "\"만보 걷기? 집에서 '이것' 2분만 하라\"…의사가 말하는 노화 방지법",
+     "link": "https://www.newsis.com/view/NISX20261213_0003906871",
+     "t": "2026-12-13T16:28:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "하루 45분 몰아서 걷기 vs 5분씩 나눠 걷기…효과 달랐다",
+     "link": "https://www.ajunews.com/view/20261213134124195",
+     "t": "2026-12-13T15:02:00+09:00",
+     "by": "ajunews.com"
+    },
+    {
+     "title": "삼육대, 맞춤형 메시지로 걷기 ‘작심삼일’ 예방",
+     "link": "https://www.naeil.com/news/read/612160?ref=naver",
+     "t": "2026-12-13T11:36:00+09:00",
+     "by": "naeil.com"
+    }
+   ]
+  },
+  {
    "name": "당뇨",
    "kind": "질환·증상",
    "count": 6,
@@ -406,48 +448,6 @@
      "link": "https://www.newsway.co.kr/news/view?ud=2026121116014579182",
      "t": "2026-12-13T07:18:00+09:00",
      "by": "newsway.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 5,
-   "angles": [
-    "효능",
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "“걷기도 힘들었는데, 48kg 감량” 50대 남성, 비결로 꼽은 ‘혈당 푸드...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401832.html",
-     "t": "2026-12-14T19:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "\"만보 걷기? 집에서 '이것' 2분만 하라\"…의사가 말하는 노화 방지법",
-     "link": "https://www.newsis.com/view/NISX20261213_0003906871",
-     "t": "2026-12-13T16:28:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "하루 45분 몰아서 걷기 vs 5분씩 나눠 걷기…효과 달랐다",
-     "link": "https://www.ajunews.com/view/20261213134124195",
-     "t": "2026-12-13T15:02:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "삼육대, 맞춤형 메시지로 걷기 ‘작심삼일’ 예방",
-     "link": "https://www.naeil.com/news/read/612160?ref=naver",
-     "t": "2026-12-13T11:36:00+09:00",
-     "by": "naeil.com"
-    },
-    {
-     "title": "걷기·근력운동보다 ‘즐겁다’…중장년 우울 개선 1위 찍은 의외의 운...",
-     "link": "https://www.segye.com/newsView/20261207505794?OutUrl=naver",
-     "t": "2026-12-12T06:10:00+09:00",
-     "by": "segye.com"
     }
    ]
   },

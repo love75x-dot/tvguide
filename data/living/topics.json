@@ -1,12 +1,24 @@
 {
- "updated": "2026-12-14T23:10:50.000286+09:00",
+ "updated": "2026-12-15T00:10:49.714427+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 228,
+   "count": 230,
    "angles": [],
    "items": [
+    {
+     "title": "신정2동 온동네봉사단, 취약계층 김장 나눔",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075168",
+     "t": "2026-12-15T00:04:00+09:00",
+     "by": "ksilbo.co.kr"
+    },
+    {
+     "title": "스마일게이트, '이클립스: 더 어웨이크닝' 100일 기념 김장 나눔 캠페인...",
+     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3172291",
+     "t": "2026-12-14T23:20:00+09:00",
+     "by": "ttlnews.com"
+    },
     {
      "title": "울산서부라이온스클럽, 김장 김치 28박스 나눔",
      "link": "https://www.ulsanpress.net/news/articleView.html?idxno=589017",
@@ -24,25 +36,13 @@
      "link": "https://www.ksmnews.co.kr/news/view.php?idx=633540",
      "t": "2026-12-14T21:34:00+09:00",
      "by": "ksmnews.co.kr"
-    },
-    {
-     "title": "학교 수익금 활용 김장 김치 나눔",
-     "link": "http://news.lghellovision.net/news/articleView.html?idxno=565978",
-     "t": "2026-12-14T21:28:00+09:00",
-     "by": "lghellovision.net"
-    },
-    {
-     "title": "HD건설기계 이웃사랑회, 울산동구종합사회복지관에 100만원 상당 김장 김...",
-     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075220",
-     "t": "2026-12-14T21:28:00+09:00",
-     "by": "ksilbo.co.kr"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 57,
+   "count": 56,
    "angles": [
     "주의",
     "절약"
@@ -121,7 +121,7 @@
   {
    "name": "에너지바우처",
    "kind": "생활비·절약",
-   "count": 9,
+   "count": 8,
    "angles": [],
    "items": [
     {
@@ -153,6 +153,46 @@
      "link": "https://www.sedaily.com/article/20126201?ref=naver",
      "t": "2026-12-14T08:57:00+09:00",
      "by": "sedaily.com"
+    }
+   ]
+  },
+  {
+   "name": "전기요금",
+   "kind": "생활비·절약",
+   "count": 7,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "\"울산 산업용 전기요금 인하땐 年 최대 4561억 절감\"",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075194",
+     "t": "2026-12-15T00:04:00+09:00",
+     "by": "ksilbo.co.kr"
+    },
+    {
+     "title": "울산시, 정부 지역별 전기요금 제 우대 적용 적극대처",
+     "link": "http://www.ujeil.com/news/articleView.html?idxno=396966",
+     "t": "2026-12-14T20:44:00+09:00",
+     "by": "ujeil.com"
+    },
+    {
+     "title": "호주, 재생에너지 보급 지연 시 2036년 전기요금 20% 상승 전망",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218416",
+     "t": "2026-12-14T15:12:00+09:00",
+     "by": "aitimes.com"
+    },
+    {
+     "title": "국민들 쥐어짜 산업계 전기요금 보전? 모순으로 얼룩진 '지역별 차등요...",
+     "link": "http://www.e-platform.net/news/articleView.html?idxno=107872",
+     "t": "2026-12-14T14:14:00+09:00",
+     "by": "e-platform.net"
+    },
+    {
+     "title": "내년 1분기 전기요금 동결 가닥",
+     "link": "https://biz.heraldcorp.com/article/10968689?ref=naver",
+     "t": "2026-12-14T11:31:00+09:00",
+     "by": "biz.heraldcorp.com"
     }
    ]
   },
@@ -236,46 +276,6 @@
      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216322",
      "t": "2026-12-13T19:54:00+09:00",
      "by": "thefirstmedia.net"
-    }
-   ]
-  },
-  {
-   "name": "전기요금",
-   "kind": "생활비·절약",
-   "count": 6,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "울산시, 정부 지역별 전기요금 제 우대 적용 적극대처",
-     "link": "http://www.ujeil.com/news/articleView.html?idxno=396966",
-     "t": "2026-12-14T20:44:00+09:00",
-     "by": "ujeil.com"
-    },
-    {
-     "title": "호주, 재생에너지 보급 지연 시 2036년 전기요금 20% 상승 전망",
-     "link": "https://www.aitimes.com/news/articleView.html?idxno=218416",
-     "t": "2026-12-14T15:12:00+09:00",
-     "by": "aitimes.com"
-    },
-    {
-     "title": "국민들 쥐어짜 산업계 전기요금 보전? 모순으로 얼룩진 '지역별 차등요...",
-     "link": "http://www.e-platform.net/news/articleView.html?idxno=107872",
-     "t": "2026-12-14T14:14:00+09:00",
-     "by": "e-platform.net"
-    },
-    {
-     "title": "내년 1분기 전기요금 동결 가닥",
-     "link": "https://biz.heraldcorp.com/article/10968689?ref=naver",
-     "t": "2026-12-14T11:31:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "[단독] 내년 1분기 전기요금 동결 가닥…한전 부채 210조 육박에도 물가...",
-     "link": "https://biz.heraldcorp.com/article/10968438?ref=naver",
-     "t": "2026-12-14T10:33:00+09:00",
-     "by": "biz.heraldcorp.com"
     }
    ]
   },

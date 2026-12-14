@@ -1,82 +1,79 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-14 11:08 (한국 시간)
+갱신: 2026-12-14 12:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 34곳)
-   - 부천시민 선정 10대 뉴스 1위는 '대장∼홍대선 착공' https://www.jasm.co.kr/news/view/328165/?sc=Naver
-   - 숙소 예약 없이 기차표만 산다…여행앱 ‘놀’서 교통 예약까지 https://www.edaily.co.kr/News/Read?newsId=02059846645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - 숙박부터 교통까지 한 번에…놀, 통합교통서비스 연계 https://www.ajunews.com/view/20261214084013459
-2. **부동산 호재** (언론사 27곳)
-   - LX하우시스, 두께 줄이고 단열성능 높인 신제품 앞세워 ' 재개발 ·재건축... https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450124.html
-   - 대우건설, 1조1000억 목동8단지 재건축 수주…분담금 최대 6년 유예 https://realty.chosun.com/site/data/html_dir/2026/12/14/2026121401011.html
-   - 포천시, 공공택지 조성 연계해 역세권 개발 나선다 https://www.kyeongin.com/article/1776619
-3. **정책브리핑** (언론사 33곳)
-   - 훼손된 우리 숲을 되살리는 전문인력, '산림복원기술자' 신설 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793520&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-14&endDate=2026-12-14&srchWord=&period=
-   - 2027년도 병역판정검사 일자 및 장소 본인선택 신청 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793521&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-14&endDate=2026-12-14&srchWord=&period=
-   - 꿀벌 먹이식물 활용 폭 넓힌다…밀원나무 15종 추가 지정 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793518&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-14&endDate=2026-12-14&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 35곳)
-   - 전남광주통합특별시교육청, 학생교육 수당 직접 사용 42.4%…지역 격차는... https://www.thepowernews.co.kr/view.php?ud=202612141047348283caa2b7671d_7
-   - 수원시, 어르신 찾아가는 검진부터 생활 불편 처리까지… 생활비 절감사... https://news-s.kr/view.html?id=L261214110846d7ab
-   - 더존비즈온, ‘Amaranth 10’ 고객 대상 전국 순회 연말정산 집중 교육 https://www.etoday.co.kr/news/view/2660464
-5. **스쿨버스 기증** (언론사 12곳)
-   - LS, 부탄 학생 통학 지원…지그메촐링 중등학교에 스쿨버스 기증 https://www.thebigdata.co.kr/view.php?ud=20261214102721800ecbf9426b_23
-   - LS, 부탄 중등학교에 스쿨버스 기증…학생 통학 지원 https://www.inthenews.co.kr/news/article.html?no=95883
-   - LS, 부탄에 스쿨버스 기증…글로벌 후원 지속 https://news.tf.co.kr/read/economy/2400542.htm
-6. **코스피** (언론사 17곳)
-   - 국채선물 약세 출발…전 거래일 강세 되돌림· 코스피 상승 https://news.einfomax.co.kr/news/articleView.html?idxno=4449422
-   - 코스피 , 1%대 상승하며 5,100선에서 등락…코스닥 3%대↑ https://www.yna.co.kr/view/AKR20261214073700008?input=1195m
-   - 코스피 외국인 매도 공세로 급등세 이어가지 못하고 1% 상승 그쳐 http://www.babytimes.co.kr/news/articleView.html?idxno=75024
-7. **10대** (언론사 16곳)
-   - 부천시민 선정 10대 뉴스 1위는 '대장∼홍대선 착공' https://www.jasm.co.kr/news/view/328165/?sc=Naver
-   - '대장홍대선 착공' 부천시민이 뽑은 10대 뉴스 1위 https://www.edaily.co.kr/News/Read?newsId=02023766645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - "경남 의령군의 올해 10대 뉴스, 군민들께서 뽑아주세요..~♪" https://www.pennmike.com/news/articleView.html?idxno=134290
-8. **소아암 환아** (언론사 8곳)
-   - 롯데웰푸드, 임직원과 10년째 소아암 환아 후원…누적 1억8000만원 https://www.etnews.com/20261214000179
-   - 롯데웰푸드, 10년간 급여 끝전 모아 소아암 환아 돕는다…올해 2000만원... https://www.eroun.net/news/articleView.html?idxno=98847
-   - 월급 끝전 모아 10년째 기부…롯데웰푸드, 소아암 환아 지원 https://www.edaily.co.kr/News/Read?newsId=01938486645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-9. **선원 최저임금** (언론사 7곳)
+1. **도로·교통·철도 호재** (언론사 32곳)
+   - 지방공항 외국인 입국 37%↑…관광 교통망 확충 추진 https://www.dt.co.kr/article/12100457?ref=naver
+   - 박찬대표 경인선 철도 지하화…부평·주안 등 4개 역세권 개발구상 http://www.fieldnews.kr/news/articleView.html?idxno=33879
+   - 여수시, 'SOC 국비 1,875억 확보'... 광역 교통망 확충 가속화 https://www.newsworker.co.kr/news/articleView.html?idxno=519481
+2. **부동산 호재** (언론사 18곳)
+   - 보드람치킨, 남양주 다산 신도시 점 … 25년 후라이드 경쟁력으로 지역 상... https://www.shinailbo.co.kr/news/articleView.html?idxno=5094352
+   - 박찬대표 경인선 철도지하화…부평·주안 등 4개 역세권 개발 구상 http://www.fieldnews.kr/news/articleView.html?idxno=33879
+   - 신림8구역 재개발 조합 토목분야 협력업체 선정 입찰공고 https://www.arunews.com/news/articleView.html?idxno=70688
+3. **월급·생활 속 경제** (언론사 34곳)
+   - "임신 32주부터 하루 6시간 일하고 월급 은 그대로" https://www.gukjenews.com/news/articleView.html?idxno=3781135
+   - [오늘의 질문] ⑩ 월급 만으로, 부자 될 수 있을까?...연말정산 전 알아둘... https://news.skbroadband.com/news/articleView.html?idxno=245874
+   - 월급 끝전 모아 소아암 환아 지원…롯데웰푸드, 10년간 1억8000만원 기부 https://www.segye.com/newsView/20261214507449?OutUrl=naver
+4. **스쿨버스 기증** (언론사 9곳)
+   - LS, 부탄 중등학교에 스쿨버스 기증…통학 환경 개선 https://daily.hankooki.com/news/articleView.html?idxno=1435148
+   - LS, 부탄에 스쿨버스 기증…글로벌 미래세대 후원 지속 https://www.busan.com/view/busan/view.php?code=2026121411495216957
+   - LS, 부탄 미래세대 지원…스쿨버스 기증으로 상생 실천 http://www.snmnews.com/news/articleView.html?idxno=578692
+5. **선원 최저임금** (언론사 8곳)
+   - 내년 선원 최저임금 월 약 280만원 결정…전년比 3.7% 인상 https://www.mt.co.kr/economy/2026/12/14/2026121410380914317
    - 선원 최저임금 3.7%↑…내항선원 비과세 차별은 계속 https://www.dailian.co.kr/news/view/1726928/?sc=Naver
-   - 내년 선원 최저임금 월 279만 4250원…3.7% 인상 https://www.nocutnews.co.kr/news/6621060?utm_source=naver&utm_medium=article&utm_campaign=20261214110100
-   - 내년 선원 최저임금 월 279만4250원… 올해보다 3.7% 인상 https://www.mediapen.com/news/view/1144479
-10. **공공감사 분야** (언론사 7곳)
-   - 한전, 적극행정 활성화와 감사혁신 성과로 공공감사 분야 최고상 연이어... https://www.dailian.co.kr/news/view/1726945/?sc=Naver
-   - 한전, 공공감사 분야 잇단 대상 수상 https://www.pinpointnews.co.kr/news/articleView.html?idxno=513771
-   - 한전, 공공감사 분야 잇단 대상 수상…AI 기반 감사혁신 성과 인정 http://www.efnews.co.kr/news/articleView.html?idxno=134753
+   - 내년 선원 최저임금 3.7%↑…월 279만4250원 확정 https://www.ajunews.com/view/20261214104029698
+6. **코스피** (언론사 14곳)
+   - 삼성 SK하이닉스 반도체 시장 전망... 코스피 5100선 회복, 반도체주 다시... https://www.christiantoday.co.kr/news/379296
+   - 유가 급락에 코스피 5100선 회복…코스닥 3%대 상승폭 확대[장중시황] https://www.news1.kr/finance/market-exr/6385886
+   - 코스피 5,100선 회복부터 모두의 AI까지 이시각 주요뉴스 https://news.einfomax.co.kr/news/articleView.html?idxno=4449433
+7. **고용보험 가입자** (언론사 7곳)
+   - AI 확산·경력직 선호에 청년 고용 위축… 29세 이하 고용보험 가입자 5... https://biz.chosun.com/topics/topics_social/2026/12/14/7BEKYYTVCNFJXGYBUQ6YBQX5MM/?utm_source=naver&utm_medium=original&utm_campaign=biz
+   - AI 확산에 채용시장 '한파'…청년 고용보험 가입자 51개월째 감소 https://www.youthdaily.co.kr/news/article.html?no=231178
+   - “AI 확산에 신입 일감 줄어”…청년 고용보험 가입자 5만2000명 감소 https://www.etnews.com/20261214000217
+8. **오세훈** (언론사 13곳)
+   - 오세훈 도쿄서 밝힌 서울 구상…서울역 '수도 허브'·용산은 '국제 허브... https://www.mt.co.kr/policy/2026/12/14/2026121411171132257
+   - 철도 지하화 없이 부지 확보…오세훈이 주목한 도쿄식 개발 https://www.newsis.com/view/NISX20261214_0003907651
+   - 오세훈 서울시장, 도쿄 철도부지 개발 사례 견학…용산·서울역 재편에... https://www.dailian.co.kr/news/view/1722994/?sc=Naver
+9. **부담** (언론사 13곳)
+   - 조기전형 합격해도 학비 부담 땐 등록 의무 면제 https://www.koreadaily.com/article/20261213190108466
+   - 구글 외부결제 31일 시행·애플 이행계획 주목…게임사 앱 수수료 부담... https://www.xportsnews.com/article/2228810
+   - 고분양가· 금리 부담에 청약도 선별… 입지·브랜드 경쟁력 부각 https://www.rcast.co.kr/news/articleView.html?idxno=32318
 
 ## 신청 마감 임박
 - [14일 성남시] ‘솔로몬의 선택’ 내년 예산 불투명 등 (마감 2026-12-22) https://www.asiatime.co.kr/article/20261214500076
 - 중소기업계, 제조기업 AI 전환·기업승계 활성화 추진…군장병 후원활동... (마감 2027-01-06) https://www.webeconomy.co.kr/news/articleView.html?idxno=2413171
+- 청주시, 폐비닐 없는 농촌 '친환경 농업의 시작' (마감 2027-01-15) https://www.ggilbo.com/news/articleView.html?idxno=1199269
 - "영농 폐비닐 걱정 끝" 청주시, 생분해 필름 70% 지원 (마감 2027-01-15) https://www.goodmorningcc.com/news/articleView.html?idxno=457667
 - 청주시, 생분해성 피복 필름 구매비 70% 지원 …1월 15일까지 신청 (마감 2027-01-15) https://www.newstnt.com/news/articleView.html?idxno=733842
 - '폐비닐 없는 농촌만들기' 청주시, 생분해성 피복 필름 지원 (마감 2027-01-15) https://www.inews365.com/news/article.html?no=947811
 
 ## 최근 24시간 소식
-- 美 장단기 금리 차 ‘역전’ 임박…투자시장 위축 우려 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10968589?ref=naver
-- [포커스] 기준금리 오르자 돌아온 연 4% 예금…연말 '은행권 목돈 잡아... (startuptoday.co.kr) https://www.startuptoday.co.kr/news/articleView.html?idxno=821801
-- 대우건설, 1조1000억 목동8단지 재건축 수주…분담금 최대 6년 유예 (realty.chosun.com) https://realty.chosun.com/site/data/html_dir/2026/12/14/2026121401011.html
-- 남원~순창 '비홍재' 고갯길, 터널 추진 (jeollailbo.com) http://www.jeollailbo.com/news/articleView.html?idxno=819635
-- 포천시, 공공택지 조성 연계해 역세권 개발 나선다 (kyeongin.com) https://www.kyeongin.com/article/1776619
-- 수원교육지원청, 고현초 신설대체이전 확정…행정예고 실시 (news-s.kr) https://news-s.kr/view.html?id=L261214110930f1dd
-- LX하우시스, 두께 줄이고 단열성능 높인 신제품 앞세워 ' 재개발 · 재건축 ... (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450124.html
-- 美 바이오시밀러 상원 만장일치 통과 (smedaily.co.kr) http://www.smedaily.co.kr/news/articleView.html?idxno=367480
-- 한국 조세·공적이전 소득재분배 효과, OECD 29개국 중 28위로 '꼴찌' (sejungilbo.com) https://www.sejungilbo.com/news/articleView.html?idxno=61556
-- 신경성형술 선별 급여 편입·온열치료 목록 삭제되나 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3018809
-- 현대판 쳇바퀴: 쉴 틈 없는 인도의 플랫폼·비공식 가사노동자들 (newscham.net) https://newscham.net/130297/
-- 기업 3곳 중 2곳(66.7%), 경기 불확실성 등에 내년 투자계획 미정-한경연... (ifs.or.kr) http://www.ifs.or.kr/bbs/board.php?bo_table=news_board&wr_id=57636
-- KTL, 2년 연속 한국공공ESG경영대상 수상 (dailian.co.kr) https://www.dailian.co.kr/news/view/1726959/?sc=Naver
-- 박재형 인공지능로봇윤리연구소 대표, 서울시의회 토론회 참석... AI 에이... (sisunnews.co.kr) http://www.sisunnews.co.kr/news/articleView.html?idxno=251573
-- 백악관, 오늘 쿡 이사 청문회…해임 재추진에 워시 선택 기로 (newsis.com) https://www.newsis.com/view/NISX20261214_0003907219
-- 2027년 5가지 경제 문제, 묻고 답하다 [조원경의 경제·산업 답사기] (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10968582?ref=naver
-- 해킹 공포에…내년 투자 키워드 ‘보안’ 급부상 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10968584?ref=naver
-- 벌써 바닥난 이재명 사람들 (ilyosisa.co.kr) https://www.ilyosisa.co.kr/news/article.html?no=259562
-- 12월 31일 지나면 늦는다… 올해 가기 전 무조건 챙겨야 할 '체크리스트... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183016
-- 中 15일 예정 11월 지표, 생산·소비 반등 기대, 투자 부진 (newspim.com) https://www.newspim.com/news/view/20261214000529
-- 신한카드, 카드사 중 홀로 연내 사잇돌대출 낸다…30일 출시 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=357352
-- [사설] 돈 또 풀어 민심 살 생각 말고 청년 일자리부터 늘려라 (esgeconomy.com) https://www.esgeconomy.com/news/articleView.html?idxno=17755
-- 대우건설, 목동8·신월시영 품고 도시정비 8조 수주 목전 (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=602998
-- 국채선물 약세 출발…전 거래일 강세 되돌림· 코스피 상승 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449422
-- 더존비즈온, ‘Amaranth 10’ 고객 대상 전국 순회 연말정산 집중 교육 (etoday.co.kr) https://www.etoday.co.kr/news/view/2660464
-- 숙박부터 KTX·렌터카 예약까지 한 번에…‘원스톱 여행’ 가능해진다 (dailian.co.kr) https://www.dailian.co.kr/news/view/1726889/?sc=Naver
-- 부탄 청소년 교육 지원 나선 LS··· 현지 학교에 스쿨버스 전달 (greenpostkorea.co.kr) https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308346
-- 충북도, 1334개 노인일자리 신설…'어르신 청춘출근' 추진 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3781045
-- LG유플러스, 지역사회공헌 인정기관 6년 연속 선정…최고 S등급 (intn.co.kr) https://www.intn.co.kr/news/articleView.html?idxno=3000939
-- 현대약품, 임신중지약 급여 신청 계획 없어···환자 부담 우려 (koreastocknews.com) http://www.koreastocknews.com/news/articleView.html?idxno=122836
+- AI 확산·경력직 선호에 청년 고용 위축… 29세 이하 고용보험 가입자 5... (biz.chosun.com) https://biz.chosun.com/topics/topics_social/2026/12/14/7BEKYYTVCNFJXGYBUQ6YBQX5MM/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- 성남시 청년 만남사업 지속 여부 갈림길 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261214010004677
+- 미 금리 인상 뒤 국내 은행주 약세…경기 둔화 우려 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=789682
+- 현대차·기아, 日 엔화·中 가격공세…글로벌 수익성 변수 (sateconomy.co.kr) http://sateconomy.co.kr/news/view/1065582501897716
+- 보드람치킨, 남양주 다산 신도시 점 … 25년 후라이드 경쟁력으로 지역 상... (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5094352
+- 마약 중독자 ‘입원 해독부터 사회 복귀까지’…내년부터 건보 수가로 ... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510978944
+- 영월군, 석탄산업전환지역 창업기업 모집…최대 5000만원 지원 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2503971
+- '호키시' FOMC 이후 채권이 달린다…워시가 볼커는 될 수 없는 이유 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449442
+- 국토교통부, 가덕도신공항 설계부터 시공까지 안전·품질 관리 강화 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=306680
+- 정부, 엘리엇에 낼 법률비용 이자 58억 늘어...'이자에 이자' 청구는 기... (fnnews.com) https://www.fnnews.com/news/202612141206150543
+- IBK기업은행, 근로자·소상공인 연말 연주회...'문화 사회공헌' 확산 (choicenews.co.kr) http://www.choicenews.co.kr/news/articleView.html?idxno=174012
+- AI 확산에 채용시장 '한파'…청년 고용보험 가입자 51개월째 감소 (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231178
+- 지방 13곳 중 8곳 집값 하락…충북은 32주 연속 올랐다 (hankyung.com) https://www.hankyung.com/article/202612148291i
+- 일본은행 12월 단칸 대기업 제조업 27…현재는 개선, 3개월 뒤 전망은 2... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=851820
+- '6억~9억' 거래 아파트값 20% 뛰었는데 … 20억 이상은 1.9% 하락 (queen.co.kr) http://www.queen.co.kr/news/articleView.html?idxno=467893
+- 농산물값 8.3% 하락… 물가 상승 률 3개월째 둔화 (dt.co.kr) https://www.dt.co.kr/article/12100456?ref=naver
+- 박찬대표 경인선 철도 지하화…부평·주안 등 4개 역세권 개발구상 (fieldnews.kr) http://www.fieldnews.kr/news/articleView.html?idxno=33879
+- 대학원 인재 양성에 7년간 5조3000억원 투입…학부생부터 박사후연구원... (khan.co.kr) https://www.khan.co.kr/article/202612141205001
+- 이중항체 '엡킨리', B세포림프종서 표준요법 대체 근거 확보 (dailypharm.com) https://www.dailypharm.com/user/news/345689?REFERER=NP
+- 법사위 넘은 공단 특사경...연내 본회의 상정 마지막 관문 (dailypharm.com) https://www.dailypharm.com/user/news/345699?REFERER=NP
+- 고분양가에 깐깐해진 청약…입지·브랜드 단지엔 1000 대 1 넘게 몰려 (hankyung.com) https://www.hankyung.com/article/202612148289i
+- 청년 일자리 한파 51개월째…고용 증가 70%는 60대 몫 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000352577?division=NAVER
+- 디지털자산법 국회 토론회, 스테이블코인 규율 공백도 지적 (newspim.com) https://www.newspim.com/news/view/20261214000693
+- ‘연산역 수자인 센트리오’, 개관 축하 쌀 화환 500kg 연제구청에 기부 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10968733?ref=naver
+- 러시아의 도시 개발 동향, 신도시 조성에서 산업도시 정비까지 (dream.kotra.or.kr) http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=180&CONTENTS_NO=1&bbsGbn=243&bbsSn=243&pNttSn=245452
+- 올해 10대 건설사 브랜드 아파트 평균 경쟁률, 비1군 대비 약 3배 격차 ... (rcast.co.kr) https://www.rcast.co.kr/news/articleView.html?idxno=32319
+- "임신 32주부터 하루 6시간 일하고 월급 은 그대로" (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3781135
+- 李 “北비핵화, 이상적 목표”… 현실론에 제재만 풀릴수도 (munhwa.com) https://www.munhwa.com/article/11638511?ref=naver
+- ‘양극화 대응’ 민생대전환위, 전문가 30명 꾸려 연내 출범 (munhwa.com) https://www.munhwa.com/article/11638506?ref=naver
+- ‘ 세금 폭탄’에 강남 대장주 약세… 원베일리 20억 하락 (munhwa.com) https://www.munhwa.com/article/11638505?ref=naver

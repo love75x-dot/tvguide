@@ -1,78 +1,80 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-14 09:08 (한국 시간)
+갱신: 2026-12-14 10:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 23곳)
-   - 용인 수지 교통 현안, 주민이 사업 담당자에게 직접 묻는다 https://www.kyeonggi.com/article/20261213580279
-   - [확대경] 강진군 또 다른 성장동력 '강광 고속 道' 24일 개통 ...장성군 주... https://www.tournews21.com/news/articleView.html?idxno=150340
-   - 광주~강진 30분 시대 열린다…24일 오전 10시 공식 개통 https://www.betanews.net/article/view/beta202612140024
-2. **부동산 호재** (언론사 15곳)
-   - 이도주공2·3단지 재건축 내년 1월 '첫 삽' https://www.newsjeju.net/news/articleView.html?idxno=429776
-   - 재개발 은 투기해도 된다?… '조합원 지위양도 시점 일원화' 입법 논의 제... https://www.housingherald.co.kr/news/articleView.html?idxno=63666
-   - 대신자산신탁, 문래두산아파트 재건축 MOU https://www.newspost.kr/news/articleView.html?idxno=228410
-3. **정책브리핑** (언론사 13곳)
+1. **도로·교통·철도 호재** (언론사 32곳)
+   - 부천시민이 뽑은 올해 최고 정책은 '대장홍대선 착공' https://www.sidae.com/article/2026121409512573776
+   - 부천 시민이 뽑은 올해의 10대 뉴스…‘대장홍대선 광역철도 착공’ 1위 https://www.kyeonggi.com/article/20261214580057
+   - 지방공항 입국 외국인 37% 늘었다…정부, 국제선 늘리고 교통망 손본다 https://www.fnnews.com/news/202612140814375475
+2. **부동산 호재** (언론사 25곳)
+   - 두산건설, 천호8구역 재개발 시공사 선정…정비사업 수주 6조원 돌파 https://sateconomy.co.kr/news/view/1065573532307125
+   - 한남 제3재정비촉진구역 재개발 정비사업 토양정밀조사 및 토양정화검증... https://www.housingherald.co.kr/news/articleView.html?idxno=63736
+   - 판자촌 넘어 빌라촌까지…공공·민간 안 가리는 재개발 '명도 변수' https://view.asiae.co.kr/article/2026121322060070539
+3. **정책브리핑** (언론사 35곳)
    - 훼손된 우리 숲을 되살리는 전문인력, '산림복원기술자' 신설 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793520&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-14&endDate=2026-12-14&srchWord=&period=
    - 2027년도 병역판정검사 일자 및 장소 본인선택 신청 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793521&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-14&endDate=2026-12-14&srchWord=&period=
    - 꿀벌 먹이식물 활용 폭 넓힌다…밀원나무 15종 추가 지정 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793518&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-14&endDate=2026-12-14&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 26곳)
-   - 아산페이 이용자 94% “ 생활비 부담 줄었다”…가맹점 83% 매출 증가 체... http://www.sisanews24.co.kr/20128
-   - 수원시, 생활비 절감 정책·사업 34개 추진…7대 분야 지원 https://www.gukjenews.com/news/articleView.html?idxno=3780830
-   - 파산기업 근로자의 도산대 지급 금, 체불임금과 지급 대상 범위 확인해야 https://www.lawissue.co.kr/view.php?ud=2026121110005934959aeda69934_12
-5. **취임 최저** (언론사 15곳)
+4. **월급·생활 속 경제** (언론사 27곳)
+   - "관리 급여 ·수가협상 개선하고 일차의료 지역완결형 의료전달체계로 전... http://www.doctorstimes.com/news/articleView.html?idxno=241553
+   - 임직원 월급 끝전 모아 동참…롯데웰푸드, 소아암 환아 치료비 2000만원... https://view.asiae.co.kr/article/2026121409562597479
+   - 아산페이 이용자 89.3% 만족… 생활비 절감·골목상권 활성화 https://www.goodmorningcc.com/news/articleView.html?idxno=457657
+5. **코스피** (언론사 38곳)
+   - 코스피 , 1%대 반등해 5,100선 회복…삼전닉스 1∼3%대 상승 http://www.seouleconews.com/news/articleView.html?idxno=95623
+   - 코스피 , 美기술주 반등에 1%대 상승···5100선 http://www.finomy.com/news/articleView.html?idxno=269809
+   - 美 기술주 훈풍에 코스피 5100선 회복…코스닥도 3%대 상승 https://www.daejonilbo.com/news/articleView.html?idxno=2320469
+6. **스쿨버스 기증** (언론사 16곳)
+   - LS, 부탄 남부 중등학교에 스쿨버스 기증 https://www.cnbnews.com/news/articleView.html?idxno=1027995
+   - LS, 부탄 중학교에 스쿨버스 기증…개도국 미래세대 후원 확대 https://www.sedaily.com/article/20126265?ref=naver
+   - LS, 부탄에 스쿨버스 기증…현지 학생 통학 환경 개선 https://www.econovill.com/news/articleView.html?idxno=760677
+7. **LX하우시스** (언론사 17곳)
+   - 건축 공간 활용도 높였다…LX하우시스, '단열재 프리미엄' 선봬 https://www.newsworks.co.kr/news/articleView.html?idxno=906554
+   - LX하우시스, 두께 10% 줄인 고성능 PF단열재 출시 https://www.sedaily.com/article/20126254?ref=naver
+   - 단열 성능 높이고 두께 줄였다…LX하우시스, 고성능 단열재 출시 https://www.sentv.co.kr/article/view/sentv202612140084
+8. **소아암 환아** (언론사 10곳)
+   - 롯데웰푸드, 소아암 환아 위한 '사랑나눔 끝전기부' 2000만원 전달 https://www.newsis.com/view/NISX20261214_0003907393
+   - 롯데웰푸드, 10년간 소아암 환아 지원…누적 기부액 1억8천만원 돌파 http://www.babytimes.co.kr/news/articleView.html?idxno=75015
+   - 롯데웰푸드, 소아암 환아 지원 '사랑나눔 끝전기부' 10년 연속 진행 http://www.newsdream.kr/news/articleView.html?idxno=124299
+9. **취임 최저** (언론사 9곳)
+   - 李 지지율 33.2% '취임 후 최저'…조희대 탄핵 전후 일간 지지율도 첫 2... https://www.hidomin.com/news/articleView.html?idxno=733641
+   - 조희대 탄핵·한준호 논란 직격탄…李대통령 지지율 취임 후 최저 33.2% ... https://biz.heraldcorp.com/article/10968271?ref=naver
    - 李 지지율 취임 후 최저…조희대 탄핵안 가결 다음 날엔 첫 20%대 https://weekly.chosun.com/news/articleView.html?idxno=60721
-   - 이재명 대통령 지지율 33.2%…취임 후 최저 [리얼미터] https://www.ngonews.kr/news/articleView.html?idxno=245953
-   - [속보] 李 지지율 33.2% 취임 후 최저… ‘조희대 탄핵’ 다음날엔 29.6% https://www.seoul.co.kr/news/politics/2026/12/14/20261214500014?wlog_tag3=naver
-6. **코스피** (언론사 26곳)
-   - [속보] 코스피 1.95% 상승 출발…SK하이닉스·삼성전자 동반 상승 https://www.gukjenews.com/news/articleView.html?idxno=3780827
-   - 코스피 , 1%대 반등해 5,100선 회복…코스닥 2%대↑ https://www.yna.co.kr/view/AKR20261214029800008?input=1195m
-   - " 코스피 반등 시도…연말부터 코스닥과 수익률 격차 축소"<하나證> https://www.news2day.co.kr/article/20261214500038
-7. **지지율** (언론사 26곳)
-   - 李 지지율 취임 후 최저…조희대 탄핵안 가결 다음 날엔 첫 20%대 https://weekly.chosun.com/news/articleView.html?idxno=60721
-   - 이재명 대통령 지지율 33.2%…취임 후 최저 [리얼미터] https://www.ngonews.kr/news/articleView.html?idxno=245953
-   - [속보] 李 지지율 33.2% 취임 후 최저… ‘조희대 탄핵’ 다음날엔 29.6% https://www.seoul.co.kr/news/politics/2026/12/14/20261214500014?wlog_tag3=naver
-8. **반등** (언론사 18곳)
-   - " 코스피 반등 시도…연말부터 코스닥과 수익률 격차 축소"<하나證> https://www.news2day.co.kr/article/20261214500038
-   - 산타랠리 꿈꾸던 개미들 '당혹'…코스피 연말 반등 물 건너가나 https://www.hankyung.com/article/2026121474427
-   - 코스피 반등 모색…美 AI 실적·하이닉스 자사주 매입 이슈 주목 https://www.straightnews.co.kr/news/articleView.html?idxno=317605
-9. **급락** (언론사 18곳)
-   - 曺 탄핵 다음날 李 지지율 일간 29.6%까지 급락[리얼미터] https://www.sedaily.com/article/20126198?ref=naver
-   - 케빈 워시 연준 의장, 뉴욕증시 급락에도 긴축 기조…월가 금리 인하 기... https://www.jemin.com/news/articleView.html?idxno=851802
-   - 李 지지율 33.2% 취임 후 최저…曺 탄핵 다음날 일간서 첫 20%대 급락 https://www.ajunews.com/view/20261214075533408
-10. **오른** (언론사 15곳)
-   - 강남 빼고 다 오른 수도권…‘토허구역’ 1년 추가 연장 유력 https://www.sentv.co.kr/article/view/sentv202612140035
-   - [ 코스피 ] 98.84포인트(1.95%) 오른 5163.16 출발 https://www.sedaily.com/article/20126209?ref=naver
-   - [속보] 코스피 , 98.84p(1.95%) 오른 5163.16 출발 https://www.ajunews.com/view/20261214085247479
+10. **지지율** (언론사 15곳)
+   - 李 지지율 33.2% 최저치…曺 탄핵 다음날 29.6%로 하락 https://www.ekn.kr/web/view.php?key=20261214023582766
+   - [뉴스분석] 2030 등 돌린 李 대통령 지지율…40대도 흔들 https://www.namdonews.com/news/articleView.html?idxno=932216
+   - 李 지지율 33.2% '취임 후 최저'…조희대 탄핵 전후 일간 지지율도 첫 2... https://www.hidomin.com/news/articleView.html?idxno=733641
 
 ## 신청 마감 임박
 - 중소기업계, 제조기업 AI 전환·기업승계 활성화 추진…군장병 후원활동... (마감 2027-01-06) https://www.webeconomy.co.kr/news/articleView.html?idxno=2413171
+- 청주시, 생분해성 피복 필름 구매비 70% 지원 …1월 15일까지 신청 (마감 2027-01-15) https://www.newstnt.com/news/articleView.html?idxno=733842
+- '폐비닐 없는 농촌만들기' 청주시, 생분해성 피복 필름 지원 (마감 2027-01-15) https://www.inews365.com/news/article.html?no=947811
 
 ## 최근 24시간 소식
-- CJ도너스캠프, 2027년 장학생 모집…특기 분야 중2까지 확대 (businesskorea.co.kr) https://www.businesskorea.co.kr/news/articleView.html?idxno=283597
-- 여야 극한 대치에 민생 법안 줄줄이 발목… 청년 내 집 마련도, 기업 구... (chosun.com) https://www.chosun.com/economy/economy_general/2026/12/14/LMNLVPVXZFED3B5ADNWLMTSKPA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- LH 임대료 꼬박꼬박 내면 신용점수 오른다 (fnnews.com) https://www.fnnews.com/news/202612140904516091
-- 정년 65세 시대 눈앞…산업계 복잡해진 셈법 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261214500038
-- [기고] 퇴직금에 관한 법령과 판례의 변화 (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=661995
-- 李 “韓 주식, 지금이 가장 싸게 살 수 있는 시점” (chosun.com) https://www.chosun.com/politics/politics_general/2026/12/14/ZUPXSKFGONCHTCMOPPWSTTHM4E/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 금융 업무에 AI·데이터 입힌다…KB금융, 스타트업 협업 성과 공개 (dt.co.kr) https://www.dt.co.kr/article/12100421?ref=naver
-- [월드앤 이슈 ] 트럼프 호화리조트서 열리는 G20…사익추구 논란 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH202612140906201TV
-- 차바이오텍, 재발성 각막 미란 치료제 국가과제 선정…"글로벌 기술이전... (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=759006
-- 강남 빼고 다 오른 수도권…‘토허구역’ 1년 추가 연장 유력 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612140035
-- 李 지지율 취임 후 최저…조희대 탄핵안 가결 다음 날엔 첫 20%대 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60721
-- [속보] 코스피 1.95% 상승 출발…SK하이닉스·삼성전자 동반 상승 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780827
-- 코스피 , 1%대 반등해 5,100선 회복…코스닥 2%대↑ (yna.co.kr) https://www.yna.co.kr/view/AKR20261214029800008?input=1195m
-- " 코스피 반등 시도…연말부터 코스닥과 수익률 격차 축소"<하나證> (news2day.co.kr) https://www.news2day.co.kr/article/20261214500038
-- 코스피 , 장초반 1.90% 상승한 5160.76…코스닥 2.20%↑(2보) (news1.kr) https://www.news1.kr/finance/market-exr/6385477
-- 코스피 5163.16 출발…삼성전자·SK하이닉스 시총 상위주 일제히 강세 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182952
-- 코스피 , 1%대 상승 출발…5163.16 개장 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=329769
-- 재개발 은 투기해도 된다?… '조합원 지위양도 시점 일원화' 입법 논의 제... (housingherald.co.kr) https://www.housingherald.co.kr/news/articleView.html?idxno=63666
-- '붕세권' 대신 편의점으로… 이마트24, 차별화 붕어빵 냉동분식 매출 1·... (newsmap.co.kr) https://www.newsmap.co.kr/news/articleView.html?idxno=6757
-- KB금융, 스타트업 기술 31건 실증… 금융 현장 적용 확대 (g-enews.com) https://www.g-enews.com/view.php?ud=202612140900292844cd0bfacc1c_1
-- 플리토, AI 모델 실무 능력 평가한다…리더보드 공개 (fnnews.com) https://www.fnnews.com/news/202612140902406540
-- 코스피 , 약 2% 상승한 5163.16 개장…코스닥 2% 상승 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000352489?division=NAVER
-- LS증권 “한국금융지주, 카디프생명 인수 효과 미미” [오늘 나온 보고... (mk.co.kr) https://www.mk.co.kr/article/12233292
-- [ 코스피 ] 98.84포인트(1.95%) 오른 5163.16 출발 (sedaily.com) https://www.sedaily.com/article/20126209?ref=naver
-- 서울·경기 토허구역 재지정 유력…정부, 막바지 시장 상황 점검 (jasm.co.kr) https://www.jasm.co.kr/news/view/328151/?sc=Naver
-- 산타랠리 꿈꾸던 개미들 '당혹'…코스피 연말 반등 물 건너가나 (hankyung.com) https://www.hankyung.com/article/2026121474427
-- [2027 경제전망 포럼] AI 주도주 바뀌고 부동산 양극화…새해 돈의 흐름... (dealsite.co.kr) https://dealsite.co.kr/articles/174465
-- 코스피 , 1.95% 상승한 5,163.16 출발 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449382
-- 코스피 , 1.95%(98.84포인트) 오른 5163.16 출발 (tf.co.kr) https://news.tf.co.kr/read/economy/2400475.htm
-- [속보] 코스피 , 98.84p(1.95%) 오른 5163.16 출발…코스닥은 722.30 (fnnews.com) https://www.fnnews.com/news/202612140901111336
+- MDPI, ‘2026 서울 살롱’ 개최…경영· 경제 분야 학술 교류 확대 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10968385?ref=naver
+- [최봉혁ESG경영칼럼] 장애인가구 임대료 부담 23.3%…자립지원 157억의 조... (welfarenews.net) https://www.welfarenews.net/news/articleView.html?idxno=213489
+- 李 지지율 33.2% 최저치…曺 탄핵 다음날 29.6%로 하락 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261214023582766
+- 오늘 금(금값, 금시세) 12월 14일 순금·18K·14K 등 얼마?, 이번주 이슈... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=635935
+- [N잡 앱테크] 신한 쏠퀴즈,12월 14일 오늘의 퀴즈 정답 (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=244892
+- 부천시민이 뽑은 올해 최고 정책은 '대장홍대선 착공' (sidae.com) https://www.sidae.com/article/2026121409512573776
+- 예산군, 내포 하수처리시설 증설 시운전…계획인구 10만명 대비 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780900
+- LS, 부탄 남부 중등학교에 스쿨버스 기증 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1027995
+- 두산건설, 천호8구역 재개발 시공사 선정…정비사업 수주 6조원 돌파 (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065573532307125
+- 성남시, 일상 돌봄 필요한 청·중장년층 25명 모집 (news1.kr) https://www.news1.kr/local/gyeonggi/6385635
+- [2027 글로벌 시장] 이머징 증시 5대 변수 ② AI 순환매·엘니뇨·선거까... (newspim.com) https://www.newspim.com/news/view/20261210001372
+- LS, 부탄 중학교에 스쿨버스 기증…개도국 미래세대 후원 확대 (sedaily.com) https://www.sedaily.com/article/20126265?ref=naver
+- [식음료브리핑] 대상그룹, '2026 베트남 장학퀴즈쇼' 성료 외 (seoulfn.com) https://www.seoulfn.com/news/articleView.html?idxno=645689
+- [단독] 구조조정 없다던 장현국…원스토어 직원 '250명→100명' 감축 (bloter.net) https://www.bloter.net/news/articleView.html?idxno=681242
+- "집값 띄우기·불법 투기 예외 없이 엄단"…이 대통령, 전수조사·고액... (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=331252
+- 국민 87.2% "장바구니 물가 상승 "…20대 아침은 대용식 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000093036
+- 코스피 , 1%대 반등해 5,100선 회복…삼전닉스 1∼3%대 상승 (seouleconews.com) http://www.seouleconews.com/news/articleView.html?idxno=95623
+- 여수세관, 납기연장·관세환급 확대 속에서도 11월 누적 세수 6조 달성 (intn.co.kr) https://www.intn.co.kr/news/articleView.html?idxno=3000929
+- 한전, 공공감사 분야 최고상 연이어 수상.."적극행정 활성화와 감사혁신... (kpenews.com) https://kpenews.com/View.aspx?No=4356583
+- 건축 공간 활용도 높였다…LX하우시스, '단열재 프리미엄' 선봬 (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=906554
+- “383세대서 627세대로 탈바꿈”…대신자산신탁, 문래두산아파트 재건축 ... (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121409080351470
+- '빚 7억원' 김선근, KBS 아나운서 퇴사…"배달하며 번 3만원, 일주일 식... (tenasia.co.kr) https://www.tenasia.co.kr/article/2026121478054
+- 동대문구, '2026년 서울시 결핵관리사업' 평가대회에서 최우수 자치구 ... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=324733
+- 혈당 조절 넘어 맞춤형 대사관리…'듀글로우' 주목 (dailymedi.com) https://dailymedi.com/news/news_view.php?wr_id=943503
+- ﻿"장애인 자립 위한 후원"…금호석유화학, 임직원 참여로 나눔 지속 (mhj21.com) https://www.mhj21.com/news/articleView.html?idxno=255263
+- 롯데웰푸드, 소아암 환아 위한 '사랑나눔 끝전기부' 2000만원 전달 (newsis.com) https://www.newsis.com/view/NISX20261214_0003907393
+- 롯데웰푸드, 10년간 소아암 환아 지원…누적 기부액 1억8천만원 돌파 (babytimes.co.kr) http://www.babytimes.co.kr/news/articleView.html?idxno=75015
+- KB금융, '2026 KB 오픈이노베이션 성과공유회' 개최...스타트업 기술 실... (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=331250
+- 차바이오텍, 재발성 각막 미란 치료제 국가과제 선정…28년까지 비임상... (mk.co.kr) https://www.mk.co.kr/article/12233379
+- 수능 끝난 고3에게 부동산 가르치면 전세 사기 막을 까…AI의 생각은 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261214092603

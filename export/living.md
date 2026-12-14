@@ -1,15 +1,15 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-14 09:08 (한국 시간)
+갱신: 2026-12-14 10:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 222건) · 많이 다룬 방향: 방법
-- **난방** (계절 살림, 기사 63건) · 많이 다룬 방향: 주의, 방법, 추천
+- **난방** (계절 살림, 기사 59건) · 많이 다룬 방향: 주의, 절약, 방법, 추천
 - **가습기** (계절 살림, 기사 14건)
-- **관리비** (생활비·절약, 기사 5건)
+- **관리비** (생활비·절약, 기사 6건)
+- **에너지바우처** (생활비·절약, 기사 6건)
 - **보일러** (계절 살림, 기사 5건) · 많이 다룬 방향: 방법
-- **에너지바우처** (생활비·절약, 기사 5건)
 - **트리** (인테리어·가구, 기사 5건) · 많이 다룬 방향: 절약, 추천
 - **동파** (계절 살림, 기사 4건)
-- **절약** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약
+- **절약** (생활비·절약, 기사 3건) · 많이 다룬 방향: 절약
 - **조명** (인테리어·가구, 기사 3건)
 - **곰팡이** (청소·세탁, 기사 2건)
 - **생활비** (생활비·절약, 기사 2건)
@@ -18,38 +18,38 @@
 - **고물가** (생활비·절약, 기사 1건)
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
-- **렌터카** (여가·생활편의) 클릭 ▲286% · 블로그 후기 853811
-- **등산화** (스포츠·레저) 클릭 ▲38% · 블로그 후기 731237
-- **여행상품** (여가·생활편의) 클릭 ▲162% · 블로그 후기 4818260
-- **카시트** (출산·육아) 클릭 ▲64% · 블로그 후기 533167
-- **수납장** (가구·인테리어) 클릭 ▲23% · 블로그 후기 1544663
-- **세제** (생활·건강) 클릭 ▲105% · 블로그 후기 2937417
-- **기모바지** (패션의류) 클릭 ▲61% · 블로그 후기 154992
-- **텐트** (스포츠·레저) 클릭 ▲49% · 블로그 후기 1684336
-- **홍삼** (식품) 클릭 ▲42% · 블로그 후기 464167
-- **공연 티켓** (여가·생활편의) 클릭 ▲100% · 블로그 후기 1185448
+- **물티슈** (출산·육아) 클릭 ▲52% · 블로그 후기 2554008
+- **러그** (가구·인테리어) 클릭 ▲60% · 블로그 후기 386802
+- **캠핑의자** (스포츠·레저) 클릭 ▲109% · 블로그 후기 778459
+- **크리스마스** (가구·인테리어) 클릭 ▲264% · 블로그 후기 4557010
+- **칫솔** (생활·건강) 클릭 ▲50% · 블로그 후기 1744142
+- **운동화** (패션잡화) 클릭 ▲45% · 블로그 후기 5636381
+- **향수** (화장품·미용) 클릭 ▲62% · 블로그 후기 2086952
+- **텐트** (스포츠·레저) 클릭 ▲90% · 블로그 후기 1684832
+- **책상** (가구·인테리어) 클릭 ▲31% · 블로그 후기 3907284
+- **에어프라이어** (디지털·가전) 클릭 ▲48% · 블로그 후기 1016377
 
 ## 대형마트소식
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
-- 한컴그룹 청리움, 김장 나눔 행사 개최…지역사회에 김치 기부 (epnc.co.kr) https://www.epnc.co.kr/news/articleView.html?idxno=411125
-- 쇼핑엔티, 건강 이어 살림까지…생활 밀착형 방송 확대 (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82592
-- 쇼핑엔티, 생활 용품 앞세운 ‘해결해 주홍’ 론칭…듀얼 간판 프로그램... (inthenews.co.kr) https://www.inthenews.co.kr/news/article.html?no=95858
-- 겨울철 건조함에 더 깊어 보이는 팔자주름, 생활 속 관리와 시술 기준 (medisobizanews.com) http://www.medisobizanews.com/news/articleView.html?idxno=145374
-- 삼성중공업, 김장 김치 6500포기 거제 이웃에 나눠 (dealsite.co.kr) https://dealsite.co.kr/articles/174584
-- 부산 소상공인 에너지바우처 신청 31일까지 연장 (sedaily.com) https://www.sedaily.com/article/20126201?ref=naver
-- 구례군, 민·관 합동 '사랑의 김장 김치 담그기'… 1,078가구에 온기 전해 (breaknews.com) http://www.breaknews.com/1259534
-- 진안로타리클럽, 보육시설 ‘창조의 집’에 180만 원 상당 후원 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261213500666
-- 한컴그룹 청리움, 김장 나눔 행사 개최...지역사회에 김치 1500kg 지원 (hbnpress.com) https://hbnpress.com/news/view/1065570148275671
-- 사랑의띠복지협회, 27년째 이어온 김장 나눔 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=306587
-- 부산시, 소상공인 20만원 에너지바우처 신청 연말까지 연장 (news1.kr) https://www.news1.kr/local/busan-gyeongnam/6385400
-- 경기도, 에너지 절약 우수아파트 6곳 선정 (hapt.co.kr) https://www.hapt.co.kr/news/articleView.html?idxno=170265
-- 관리비 비리 보도와 정부 대책, 본질을 짚었는가 (hapt.co.kr) https://www.hapt.co.kr/news/articleView.html?idxno=170264
-- 미국 AI 데이터센터 전력 확보 비상…PJM 전력망 부담에 전기요금 상승... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=851799
-- 평창군, 농특산물 직거래장터 참가자 모집 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737660&ref=A
-- 따뜻한 손길 이어집니다..임영웅 팬클럽 '서울 동북부영웅시대', 장애인... (starnewskorea.com) https://www.starnewskorea.com/star/2026/12/14/2026121204134270442
-- [부산소식] 소상공인 에너지바우처 신청기간 31일까지 연장 (yna.co.kr) https://www.yna.co.kr/view/AKR20261214016200051?input=1195m
-- [희망기획:1인가구 800만시대: 더불어사는 사회가 答이다-기업편⑭] GS리... (ilyoseoul.co.kr) https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526328
-- 고양시, 한파 취약계층에 방한용품 지원… 겨울철 안전망 강화 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=326353
-- 농협경제지주, 서울 취약가구에 배추김치 1만3000포기 전달 (nongmin.com) https://www.nongmin.com/article/20261210500188
+- [최봉혁ESG경영칼럼] 장애인가구 임대료 부담 23.3%…자립지원 157억의 조... (welfarenews.net) https://www.welfarenews.net/news/articleView.html?idxno=213489
+- 법무법인 태평양, 에너지 취약계층에 연탄 5000장 후원…17년째 나눔 (biz.chosun.com) https://biz.chosun.com/topics/law_firm/2026/12/14/B6EXGBTWAVDX3MCELJVRL44NRE/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- ㈜엠앤에스코리아, 연말 맞아 구세군희망나누미에 온열·조리 및 생활가... (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=406513
+- '남북희망이음' 김장 김치 담가 , 고향의 맛 이웃에 전달 (mygoyang.com) http://www.mygoyang.com/news/articleView.html?idxno=91656
+- [CES 2027-로봇 격돌下] 두 다리로 돌아온 LG '클로이드', 홈로봇 울타리... (ntoday.co.kr) https://www.ntoday.co.kr/news/articleView.html?idxno=131627
+- 전국 한파쉼터 5만3000여곳 전수점검… 난방 ·운영시간 집중 확인 (news1.kr) https://www.news1.kr/local/moi/6384510
+- 오늘부터 전국 한파쉼터 전수점검…내년 3월까지 집중 관리 (newsis.com) https://www.newsis.com/view/NISX20261214_0003907227
+- [리얼푸드] 고온·겨울비에 늦춰진 김장 …절임 배추는 이렇게 (realfoods.co.kr) https://www.realfoods.co.kr/article/10968346?ref=naver
+- 한컴그룹 청리움, 가평 지역사회에 김장 김치 1500㎏ 기부 (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=733344
+- 연무 청소년들 웃음꽃 활짝…‘꿈·사랑 체험 한마당’ 성료 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261214010004431
+- 장철규 화성시의원 “온실 수목도 자산”…구입가· 관리비 데이터화 제... (viva100.com) https://www.viva100.com/article/20261214500295
+- CJ도너스캠프, 2027년 장학생 모집…특기 분야 대상 중2까지 확대 (fntimes.com) https://www.fntimes.com/html/view.php?ud=202612140951203557923defd0cc_18
+- 뉴욕주민 에너지 사용↓ 비용은↑…전력 사용량 5% 감소에도 요금 25% 상... (koreadaily.com) https://www.koreadaily.com/article/20261213165245231
+- 전진바이오팜, 홈케어 자동화 신규 라인 가동…“연 50∼70억 공급 여력... (mk.co.kr) https://www.mk.co.kr/article/12233366
+- 법무법인 태평양, 에너지 취약계층에 연탄 5000장 기부…17년째 (mt.co.kr) https://www.mt.co.kr/society/2026/12/14/2026121409423612462
+- 겨울 밥상 채우고, 어려운 살림 보듬는 이웃사랑 (mygoyang.com) http://www.mygoyang.com/news/articleView.html?idxno=91658
+- DB하이텍, 연말 나눔 실천…지역 아동 300가구에 식료품 전달 (epnc.co.kr) https://www.epnc.co.kr/news/articleView.html?idxno=411147
+- ㈜쿡스타코리아, 구세군희망나누미에 주방 가전 및 용품 300점 전달…8년... (e2news.com) http://www.e2news.com/news/articleView.html?idxno=337074
+- 농진청, 태양광·열 결합 냉 난방 기술 개발 (amnews.co.kr) http://www.amnews.co.kr/news/articleView.html?idxno=76168
+- 영등포구, 겨울철 위험요소 집중신고기간 운영 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2030513

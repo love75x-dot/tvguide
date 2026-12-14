@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-14 09:08 (한국 시간)
+갱신: 2026-12-14 10:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **안세영** (기타 종목, 기사 155건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
-- **이강인** (축구, 기사 115건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀, 이적·계약
-- **K리그** (축구, 기사 86건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상, 이적·계약
+- **안세영** (기타 종목, 기사 158건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
+- **이강인** (축구, 기사 122건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀, 이적·계약
+- **K리그** (축구, 기사 90건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상, 이적·계약
 - **손흥민** (축구, 기사 74건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
-- **김도영** (야구, 기사 54건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
-- **구자욱** (야구, 기사 37건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **김민재** (축구, 기사 31건) · 많이 다룬 방향: 부상, 경기 결과, 대표팀, 이적·계약
-- **KBO** (야구, 기사 23건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
+- **김도영** (야구, 기사 57건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
+- **김민재** (축구, 기사 39건) · 많이 다룬 방향: 부상, 경기 결과, 대표팀, 이적·계약
+- **구자욱** (야구, 기사 38건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **KBO** (야구, 기사 24건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
 - **이정후** (야구, 기사 23건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **김연경** (배구, 기사 14건) · 많이 다룬 방향: 대표팀, 경기 결과
-- **라건아** (농구, 기사 12건) · 많이 다룬 방향: 경기 결과
+- **라건아** (농구, 기사 13건) · 많이 다룬 방향: 경기 결과
 - **황희찬** (축구, 기사 12건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
-- **KBL** (농구, 기사 8건) · 많이 다룬 방향: 경기 결과
+- **KBL** (농구, 기사 10건) · 많이 다룬 방향: 경기 결과
 - **V리그** (배구, 기사 8건) · 많이 다룬 방향: 부상
-- **피겨** (기타 종목, 기사 8건)
+- **조규성** (축구, 기사 8건) · 많이 다룬 방향: 경기 결과
 
 ## 지금 스포츠 이슈
-1. **서승재 김원호** (언론사 22곳)
-   - 서승재·김원호 조, '배드민턴 왕중왕전' 월드투어 파이널스 男복식 2연... https://swtvnews.com/news/newsview.php?ncode=1065569747485664
-   - 서승재·김원호, ‘죽음의 조’ 3전 전승 뚫고 정상…내년 15점제 대비 ... https://www.wikitree.co.kr/articles/1182926
-   - 세계 1위의 저력! 서승재·김원호, 배드민턴 왕중왕전 2연패 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737528&ref=A
-2. **이강인** (언론사 42곳)
-   - "끔찍한 경기, 이강인 이 가장 많이 시도했다" 西 매체도 인정! 1골대에 ... http://www.osen.co.kr/article/G1112923150
-   - 이강인 '자책골 유도' 맹활약에도 아틀레티코 4G 연속 무승 https://www.asiatoday.co.kr/kn/view.php?key=20261214010005246
-   - ' 이강인 골대 강타' 아틀레티코, 발렌시아와 2-2 무승부 https://www.jnilbo.com/news/articleView.html?idxno=90000092975
-3. **김도영** (언론사 26곳)
-   - KIA 김도영, 6년차에 연봉 8억원… 이정후 넘었다 https://biz.heraldcorp.com/article/10968194?ref=naver
-   - '대만 경악' 홈런왕 김도영 5억→2.5억→8억 미쳤다, KIA 이런 선수 데리... https://www.mydaily.co.kr/page/view/2026121322391223831
-   - " 이정후 기록 넘었다"...KBO '새 역사' 쓴 김도영 연봉, 대체 얼마길래 https://www.insight.co.kr/news/585978
-4. **PGA 투어** (언론사 12곳)
-   - 신상훈 등 한국 선수 7명, PGA 투어 Q스쿨 최종전 전원 탈락 https://www.jnilbo.com/news/articleView.html?idxno=90000092974
-   - 한국 남자 골프, PGA 투어 Q-스쿨 도전 전원 ‘탈락’ https://www.viva100.com/article/20261214500091
-   - 한국선수 들, PGA 투어 Q-스쿨 '폭망'...7명 전원 시드 획득 실패 https://www.g-enews.com/view.php?ud=202612140850076066daecd3dad5_1
-5. **정관장** (언론사 19곳)
-   - [ V리그 ] 부키리치, 복귀 후 최다 '23점'… 정관장, 선두 GS칼텍스 꺾고 ... https://swtvnews.com/news/newsview.php?ncode=1065570163045447
-   - '케트진스키 23점' 대한항공 2연승…정관장은 선두 GS칼텍스 꺾고 5연패... http://www.yonhapnewstv.co.kr/news/MYH20261214061259vsE
-   - 5연패에 허덕이던 정관장의 반란, 선두 GS칼텍스 무너뜨렸다…부키리치... http://www.osen.co.kr/article/G1112923118
-6. **안세영** (언론사 18곳)
-   - 대기록 달성 실패한 안세영 , 2027시즌 '15점 제 도입' 어떻게 대처할까 https://www.newsian.co.kr/news/articleView.html?idxno=103146
-   - 21점제 끝, 15점제 돌입…안세영 앞세운 한국 배드민턴 대표팀 전면 재... https://www.topstarnews.net/news/articleView.html?idxno=16300237
-   - 안세영 , '역대급 오열' 삐끗한 여제, 최대 수혜자는 왕즈이 "내가 무슨 ... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553780896
+1. **자책골 유도** (언론사 24곳)
+   - ‘자책골 유도’ 이강인 활약에도⋯아틀레티코, 4경기 연속 무승 https://www.etoday.co.kr/news/view/2660404
+   - ' 이강인 , 자책골 유도'→공격수 중 최고 평점 '맹활약'...아틀레티코는... https://www.spotvnews.co.kr/news/articleView.html?idxno=1025093
+   - 이강인 , 골대 강타에 자책골 유도-아틀레티코 4경기 연속 무승 https://www.mediafine.co.kr/news/articleView.html?idxno=96903
+2. **이강인** (언론사 46곳)
+   - ‘자책골 유도’ 이강인 활약에도⋯아틀레티코, 4경기 연속 무승 https://www.etoday.co.kr/news/view/2660404
+   - "괴롭고 답답하다"… 시메오네 감싸던 이강인 마저 터뜨린 속내 "무엇을... https://www.fnnews.com/news/202612140912596113
+   - ' 이강인 , 자책골 유도'→공격수 중 최고 평점 '맹활약'...아틀레티코는... https://www.spotvnews.co.kr/news/articleView.html?idxno=1025093
+3. **서승재 김원호** (언론사 18곳)
+   - 서승재-김원호, 왕중왕전 2연패... 세계 1위 위용 되찾았다 https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294026&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+   - 서승재·김원호, 배드민턴 왕중왕전 2연패…중국 조 완파 https://www.etoday.co.kr/news/view/2660358
+   - 안세영 패배, 이번엔 서승재·김원호가 주인공이었다 https://www.newsq.co.kr/news/articleView.html?idxno=501308
+4. **PGA 투어** (언론사 15곳)
+   - PGA 투어 벽 높았다… 한국 선수 7명, Q스쿨 전원 탈락 https://www.edaily.co.kr/News/Read?newsId=01689206645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 신상훈·이경훈 등 한국 선수 7명, PGA 투어 Q스쿨 전원 탈락 https://www.etoday.co.kr/news/view/2660365
+   - 한국 선수 7명, PGA 투어 Q스쿨 최종전 전원 탈락 https://www.ajunews.com/view/20261214092705551
+5. **김민재** (언론사 23곳)
+   - 김민재 대신 나선 타, 독일 매체 평점 최하점 6점…뮌헨 수비 또 흔들렸... https://www.wikitree.co.kr/articles/1182985
+   - '김민재 벤치' 뮌헨, 호펜하임 원정서 1-3 패배…리그 4위 추락 https://www.newsis.com/view/NISX20261214_0003907141
+   - 김민재 만 문제 아니었다...대신 선발 출전했다가 '최악의 평점' 경쟁자... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102272
+6. **김도영** (언론사 22곳)
+   - 이 정도면 KIA에 선물? 김도영 8억 원 계약의 숨은 의미 https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294068&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+   - "韓 홈런왕 8억 도장 찍었다" 日 언론도 주목한 김도영 '역대급 대우' https://www.nocutnews.co.kr/news/6621042?utm_source=naver&utm_medium=article&utm_campaign=20261214094700
+   - 8억원 김도영 몸값 수직상승! 日 언론도 조명할 정도라니 "1년 만에 완벽... https://www.spotvnews.co.kr/news/articleView.html?idxno=1025098
 
 ## 최근 24시간 스포츠 소식
-- 12월 14일 하나원큐 축구퀴즈 정답… K리그 1 우승팀은 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=421876
-- [오피셜] 루빅손-모재현-바 루아-최병찬, K리그 1 12월 이달의 선수상 후... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700624
-- [부천] 시민이 뽑은 올해 최대 뉴스 '대장홍대선 착공'··· 1만2738표 (incheontoday.com) https://www.incheontoday.com/news/articleView.html?idxno=327706
-- 일본 야구 대표팀 , 내년 3월 타이베이 돔서 대만과 14년 만에 평가전 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16300293
-- "14년 만의 원정 설욕전"…日 야구 대표팀 , 내년 3월 타이베이 돔서 대만... (fnnews.com) https://www.fnnews.com/news/202612140904465535
-- [ V리그 ] 부키리치, 복귀 후 최다 '23점'… 정관장, 선두 GS칼텍스 꺾고 ... (swtvnews.com) https://swtvnews.com/news/newsview.php?ncode=1065570163045447
-- [천안-동정 및 행사] 12월 15일 (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2456350
-- KIA 김도영, 6년차에 연봉 8억원… 이정후 넘었다 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10968194?ref=naver
-- ‘1골-1도움 폭발’ 김민수, 레인저스 ‘스코틀랜드 리그컵 우승’ 이끌... (sports.donga.com) https://sports.donga.com/sports/article/all/20261214/135193550/1
-- "끔찍한 경기, 이강인 이 가장 많이 시도했다" 西 매체도 인정! 1골대에 ... (osen.co.kr) http://www.osen.co.kr/article/G1112923150
-- 성남시, 도심에 겨울 놀이터···스케이트장·썰매장 문 연다 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2503854
-- ‘이재성 후반 막판 투입’ 마인츠, 프라이부르크에 1-4 완패···스즈키... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612140903003?pt=nv
-- 이강인 '자책골 유도' 맹활약에도 아틀레티코 4G 연속 무승 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261214010005246
-- 예천군, 육상·양궁 국제교류 확대…스포츠마케팅 성과 (news1.kr) https://www.news1.kr/local/daegu-gyeongbuk/6385470
-- '시즌 7호골 폭발' 조규성, 미트윌란 덴마크컵 4강 견인 (newspim.com) https://www.newspim.com/news/view/20261214000179
-- 김민재의 바이에른 뮌헨, UCL과 리그서 2연패…'리그 4위'로 추락 (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103149
-- 정부, 중남미 AI·디지털정부 사절단 파견…콜롬비아·멕시코와 협력 확... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01505526645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- '수퍼매치'부터 '영호남전'까지…2027 K리그 라이벌 전 퍼레이드 (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103147
-- 수원 승격 이끈 이정효 감독…삼성 이재용 회장, 인재상에 딱 맞네 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612140900006?pt=nv
-- "SON 사랑, 그리고 G.O.A.T 이모티콘"... 손흥민 , 자신 시그니처 세리머니... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700623
-- 하늘 위 드론, 어딜 찍나 땅에서 알아낸다...전남대 연구팀 장관상 (womennews.co.kr) https://www.womennews.co.kr/news/articleView.html?idxno=285630
-- 김민재 벤치 지킨 날 또 3실점…뮌헨, 32경기 원정 무패 행진도 끝났다 (kukinews.com) https://www.kukinews.com/article/view/kuk202612140021?mtm_campaign=naver
-- [만평] K리그 1 복귀 앞둔 대구FC, '시작은 쓰더라도 끝날 땐 단맛' (dgmbc.com) https://dgmbc.com/NewsArticle/878396
-- [AI프리뷰] 14일 KBL 창원 LG-서울 삼성전, LG '삼성전 홈 12연승·통산 ... (newspim.com) https://www.newspim.com/news/view/20261213000065
-- 하나금융그룹, 안산 고용취약계층 자립 지원에 8000만원 전달 (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=105741
-- ' 이강인 골대 강타' 아틀레티코, 발렌시아와 2-2 무승부 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000092975
-- '토종 보호'라더니 '3+1 조삼모사'…외국인 4선발 부추기는 KBO, 제대로 ... (maniareport.com) https://www.maniareport.com/view.php?ud=20261214085156945791b55a0d56_19
-- 일본 야구 대표팀 , 내년 3월 대만서 14년 만에 평가전 (yna.co.kr) https://www.yna.co.kr/view/AKR20261214027400007?input=1195m
-- 서강대 아시아/태평양 가톨릭 대학 게임서 남자축구 은메달 남자농구 동... (veritas-a.com) https://www.veritas-a.com/news/articleView.html?idxno=642855
-- 신상훈 등 한국 선수 7명, PGA 투어 Q스쿨 최종전 전원 탈락 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000092974
+- 대구, ‘승격 주역’ 센터백 홍재석 완전 영입…2029시즌까지 동행 (isplus.com) https://isplus.com/article/view/isp202612140035
+- [게임노트] '연승 탄력 붙인' 대한항공, '국내 선수 득점 실종' OK저축은... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378358
+- 송민규 70분 활약…나시오날, 카사피아 1-0 제압 (etoday.co.kr) https://www.etoday.co.kr/news/view/2660407
+- 부천시민이 뽑은 올해 최고 정책은 '대장홍대선 착공' (sidae.com) https://www.sidae.com/article/2026121409512573776
+- [공식] KT, 김상수와 2+1년 최대 18억원 계약…잠잠하던 KT, 내부 FA 6명 ... (sportsseoul.com) https://www.sportsseoul.com/news/read/1656352?ref=naver
+- KT '내부 FA ' 내야수 김상수와 계약…2+1년에 최대 18억에 도장 (news1.kr) https://www.news1.kr/sports/baseball/6385633
+- ‘유기상 3년 연속 1위 도전’ KBL , 올스타 팬 투표 27일까지 진행 () https://m.sports.naver.com/basketball/article/065/0000306163
+- ‘자책골 유도’ 이강인 활약에도⋯아틀레티코, 4경기 연속 무승 (etoday.co.kr) https://www.etoday.co.kr/news/view/2660404
+- 18억→29억→18억… 김상수, 세 번째 FA는 KT위즈 잔류 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01830246645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 김민재 대신 나선 타, 독일 매체 평점 최하점 6점…뮌헨 수비 또 흔들렸... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1182985
+- 부천 시민이 뽑은 올해의 10대 뉴스…‘대장홍대선 광역철도 착공’ 1위 (kyeonggi.com) https://www.kyeonggi.com/article/20261214580057
+- 광주FC 잔류 응원에 커피차까지…유튜버 '은채이모', 팬들과 함께한 뜨... (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000093022
+- [공식발표] 6명 무더기 FA 신청→드디어 1호 계약 떴다! 김상수 2+1년 18... (osen.co.kr) http://www.osen.co.kr/article/G1112923162
+- '출루율 0.378·통산 2038경기' 건재 과시한 김상수, KT와 2+1년 최대 18억... (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6621071?utm_source=naver&utm_medium=article&utm_campaign=20261214100359
+- 프로배구 주말 경기 확대 놓고 이견…OK저축은행 "구단주들 나서야" (newsis.com) https://www.newsis.com/view/NISX20261214_0003907151
+- 바 루아·루빅손·최병찬·모재현, K리그 11월의 선수 후보 (yna.co.kr) https://www.yna.co.kr/view/AKR20261214052200007?input=1195m
+- ‘7언더파 뒷심’ 김주형-유해란, 혼성 대회 톱10 (hankyung.com) https://www.hankyung.com/article/202612147743i
+- 임성재·황유민 골프존 차이나 오픈, 10억원 놓고 스크린·필드 복합 승... (newspim.com) https://www.newspim.com/news/view/20261214000313
+- 골프존, 총상금 40억원 규모 '2026 골프존 차이나 오픈' 중국 청두서 개... (starnewskorea.com) https://www.starnewskorea.com/business-life/2026/12/14/2026121410010395820
+- "괴롭고 답답하다"… 시메오네 감싸던 이강인 마저 터뜨린 속내 "무엇을... (fnnews.com) https://www.fnnews.com/news/202612140912596113
+- ' 이강인 , 자책골 유도'→공격수 중 최고 평점 '맹활약'...아틀레티코는... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025093
+- '김민재 벤치' 뮌헨, 호펜하임 원정서 1-3 패배…리그 4위 추락 (newsis.com) https://www.newsis.com/view/NISX20261214_0003907141
+- '조규성 결승골' 미트윌란, 코펜하겐 꺾고 덴마크컵 4강행 (imnews.imbc.com) https://imnews.imbc.com/news/2026/sports/article/10000315_36946.html
+- 모레노에게 바라는 것, 아시안컵 우승만이 아니다 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=893360
+- 로봇 AI, 동작 생성 넘어 안전 입증..상용화 인증 경쟁 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124073
+- 일본 야구 대표팀 , 내년 3월 대만서 평가전…14년 만에 현지 맞대결 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000093031
+- “트랙에서 과녁까지”…세계를 향해 달리는 스포츠도시 경북 예천 (kmib.co.kr) https://www.kmib.co.kr/article/20261214500146
+- 부천시민이 뽑은 올해의 ‘10대 뉴스’ 1위는 ‘대장~홍대선 착공’ (khan.co.kr) https://www.khan.co.kr/article/202612140956001
+- [ KBL ] SK, 리그 3호 팀 통산 800승 밟았다..가스공사 4연승 질주 (hg-times.com) https://www.hg-times.com/news/articleView.html?idxno=307868
+- 상대 팀 이강인 은 폭풍 칭찬했는데...日 신성은 또 외면당했다, 11경기 ... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102269

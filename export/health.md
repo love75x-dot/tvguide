@@ -1,50 +1,50 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-14 09:08 (한국 시간)
+갱신: 2026-12-14 10:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 67건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **혈당** (질환·증상, 기사 19건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
+- **독감** (질환·증상, 기사 65건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **혈당** (질환·증상, 기사 20건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
 - **치매** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
-- **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 에 좋은, 먹는 법
+- **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **감기** (질환·증상, 기사 9건)
+- **고혈압** (질환·증상, 기사 9건)
 - **다이어트** (운동·생활, 기사 9건) · 많이 다룬 방향: 효능, 에 좋은
 - **혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은, 먹는 법
-- **고혈압** (질환·증상, 기사 6건)
+- **콜레스테롤** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능, 부작용
 - **당뇨** (질환·증상, 기사 6건)
-- **콜레스테롤** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능, 부작용
+- **염증** (질환·증상, 기사 6건)
+- **우유** (식품·제철, 기사 6건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
+- **탈모** (질환·증상, 기사 6건) · 많이 다룬 방향: 효능
 - **걷기** (운동·생활, 기사 5건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
-- **염증** (질환·증상, 기사 5건)
-- **탈모** (질환·증상, 기사 5건) · 많이 다룬 방향: 효능
-- **우유** (식품·제철, 기사 4건) · 많이 다룬 방향: 먹는 법, 효능
-- **커피** (식품·제철, 기사 4건) · 많이 다룬 방향: 에 좋은
+- **커피** (식품·제철, 기사 5건) · 많이 다룬 방향: 에 좋은
 
 ## 최근 24시간 건강 소식
-- 쇼핑엔티, 건강 이어 살림까지…생활 밀착형 방송 확대 (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82592
-- 빵 먹으면 살찐다고?…오히려 체중 감량 돕는 ‘이 빵’의 비밀 (kormedi.com) https://kormedi.com/?p=2924120
-- 비수술 재생 치료 'PRP 주사', 회전근개 파열·힘줄 손상 대안 활용 (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46143
-- 큐리셀, ‘코어턴 자동 케겔 운동 기구’ 출시 3주 만에 품절…예약 판... (thevaluenews.co.kr) http://www.thevaluenews.co.kr/news/view.php?idx=204293
-- 코스맥스·로레알, 4년 공동연구 결실…안티에이징 신소재 'Sweat-X' 공개 (news1.kr) https://www.news1.kr/industry/distribution/6385467
-- 성동구, 고혈압·당뇨병 의료비 지원 확대…최대 8만원 (yna.co.kr) https://www.yna.co.kr/view/AKR20261214028300004?input=1195m
-- [BP인터뷰] 직업건강협회 정미경 본부장 "보건관리자, 책임만큼 권한도... (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=202612070904514882be44c0aacd_30
-- ‘축덕’ 당뇨병 환자 희소식… 축구 가이드 나왔다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101102.html
-- 도망가는 암세포 잡자…석사 2년 차가 이끈 연구팀 ‘대상’ (womennews.co.kr) https://www.womennews.co.kr/news/articleView.html?idxno=285216
-- 쇼핑엔티, 신규 방송 '해결해 주홍'…' 건강 해 주홍'과 듀얼 간판 체제 구... (ftoday.co.kr) http://www.ftoday.co.kr/news/articleView.html?idxno=371927
-- 영동군보건소, 겨울철 RSV 감염증 예방 수칙 준수 당부 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780774
-- 삼육식품, 두유 넘어 케어푸드 시장 공략…맞춤형 영양식 키운다 (newsquest.co.kr) https://www.newsquest.co.kr/news/articleView.html?idxno=307003
-- [ 건강 라이프] 환절기 마다 늘어나며 빠지는 머리카락, 두피열 점검이 회... (thegolftimes.co.kr) https://www.thegolftimes.co.kr/news/articleView.html?idxno=82445
-- 버핏이 남긴 나눔의 유산, '기빙 플레지'…세계 부호들의 기부 운동 [지... (sisunnews.co.kr) http://www.sisunnews.co.kr/news/articleView.html?idxno=251319
-- 일주일에 한 번이라도 요리했더니…치매 위험에 나타난 변화 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261214083033
-- 신영증권, H감염 질환 재단과 유산기부 활성화 협약 (sedaily.com) https://www.sedaily.com/article/20126204?ref=naver
-- 코스맥스, 로레알과 안티에이징 신소재 개발…글로벌 연구 협력 강화 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2030445
-- 신영증권, H감염 질환 재단과 '유산기부신탁' 협력 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612140030
-- 메디포스트, 주사형 무릎골관절염 치료제 'SUMP-IA-01' 임상2b상 착수 (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/14/2026121408522764847
-- 성동구, 고혈압·당뇨병 환자 진료비 지원 확대…연간 최대 8만원 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5094578
-- 신영증권, 유산기부 저변 넓힌다…H감염 질환 재단 기부자 대상 맞춤형 신... (pointe.co.kr) https://www.pointe.co.kr/news/articleView.html?idxno=89244
-- "비만 치료, 체중계 숫자가 전부 아니다"...비만 기준이 바뀐다 [헬스톡... (fnnews.com) https://www.fnnews.com/news/202612140846051541
-- 쎌바이오텍, 국제 식품 안전 인증 획득…유산균 수출 확대 추진 (hankyung.com) https://www.hankyung.com/article/202612147423i
-- 영양제도 과하면 독…'약인성 간손상' 주의 (jhealthmedia.joins.com) https://jhealthmedia.joins.com/news/articleView.html?idxno=34273
-- 신영증권-H감염 질환 재단, 기부 문화 확산 위한 업무협약 체결 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=731762
-- 에이비엘바이오 ABL103, 유방암 초기 임상서 반응률 75% (hankyung.com) https://www.hankyung.com/article/202612147398i
-- [약식동원] 다당류 성분 이 면역 증진, 아가리쿠스 (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336261
-- 30만 크리에이터와 식품기업의 이너뷰티 합작…동원F&B 뷰틱 '페이스 브... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=97490
-- 보령시, 한파 취약계층 방문건강관리 강화 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3780775
-- "담배 끊길 잘했네"… 8년 이상 금연자, 급성 신손상 위험 43%↓ (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71375
+- 잇몸 염증 심하면 임플란트 못 한다? "서두르면 오히려 손해" (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631333
+- 구미교육지원청, 학교급식 조리사 건강관리 연수 (kbmaeil.com) https://www.kbmaeil.com/article/20261214500143
+- “잘 먹는데 왜 근육이 빠질까” 만성콩팥병 문제, 이렇게 접근하니 (nongmin.com) https://www.nongmin.com/article/20261211500419
+- 성동구, 고혈압·당뇨병 의료비 지원 문턱 낮춘다…전 연령 최대 8만원 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=326387
+- 항암 효과는 지키고 근육 소실은 막았다…온코닉테라퓨틱스, 신약 후보... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=97531
+- 혈당 조절 넘어 맞춤형 대사 관리 …'듀글로우' 주목 (dailymedi.com) https://dailymedi.com/news/news_view.php?wr_id=943503
+- 전남광주 동구, 전남대병원과 협력해 근감소증·관절염 예방 교육 실시 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=97530
+- 성동구, 고혈압ㆍ당뇨병 의료비 지원 확대... '모든 연령, 최대 8만원' (hg-times.com) https://www.hg-times.com/news/articleView.html?idxno=307870
+- 강스템바이오텍, 모낭 오가노이드 특허 확보…탈모 치료제 개발 시장 공... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01787606645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 체중 감량 후 푹 꺼진 눈두덩이, 방치하면 교정 한계… 초기에 '눈꺼풀... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46155
+- 공복 필요 없는 먹는 GLP-1 '파운다요', 비만 이어 당뇨병도 美 승인 (biotimes.co.kr) https://www.biotimes.co.kr/news/articleView.html?idxno=36920
+- 수원시, 건강·주거·생활비 부담 낮춘다…34개 정책 추진 (viva100.com) https://www.viva100.com/article/20261214500273
+- [유통갤러리] 롯데웰푸드, 소아암 환아 위해 2000여만원 전달 外 (theviewers.co.kr) https://theviewers.co.kr/View.aspx?No=4356557
+- 한독, 스테인리스 롤볼 적용 남성형 탈모치료제 '모두나롤' 출시 (rapportian.com) https://www.rapportian.com/news/articleView.html?idxno=243600
+- 소아암 환자·독거노인 지원…식품업계, 취약층 맞춤 사회 공헌 (yna.co.kr) https://www.yna.co.kr/view/AKR20261214031300030?input=1195m
+- 노년층 우유 섭취 시 직접비용 절감 기대 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=288611
+- 차바이오텍, 재발성 각막 미란 치료제 국가과제 선정…"임상진입 목표" (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/14/2026121409483612335
+- 용인특례시, 겨울철 미세먼지 잡는다... 시민 건강 보호 총력 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=329796
+- 군산시의회 의원 연구 단체 연구 활동 결실 ‘가득’ (jjan.kr) https://www.jjan.kr/article/20261214500006
+- 코스맥스, 로레알과 4년 공동 연구…안티에이징 소재 발굴 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449394
+- 농촌 경로당의 변신…AI 건강 관리 부터 식사·이동 지원까지 (yna.co.kr) https://www.yna.co.kr/view/AKR20261214041200063?input=1195m
+- 한독, 롤온 타입 남성형 탈모치료제 '모두나롤' 출시 (etnews.com) https://www.etnews.com/20261214000063
+- 신영증권, H감염 질환 재단과 유산기부 활성화 업무협약 체결 (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3172079
+- 코스맥스·로레알 4년 공동연구 결실… 차세대 안티에이징 신소재 발굴 (newsmap.co.kr) https://www.newsmap.co.kr/news/articleView.html?idxno=6769
+- 대웅제약, 항암 신약 포트폴리오 확대 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=760659
+- 한독, 남성형 탈모치료제 '모두나롤' 출시 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=102837
+- 성동구, ‘고혈압·당뇨병 의료비 지원’ 전 연령 확대…최대 8만원 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10968286?ref=naver
+- 코스맥스, 로레알과 4년 공동 연구 결실…표정 주름 개선 신소재 발굴 (kdfnews.com) http://www.kdfnews.com/news/articleView.html?idxno=192206
+- 영양군, 초등학생 80명과 겨울 스키캠프···도전의식·자립감 '쑥쑥' (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1027924
+- 커피에 설탕도 시럽도 안 넣었는데… 콜레스테롤 수치 높일 수 있는 '의... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1181995

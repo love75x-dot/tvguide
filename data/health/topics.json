@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-14T09:08:38.924655+09:00",
+ "updated": "2026-12-14T10:08:33.263518+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 67,
+   "count": 65,
    "angles": [
     "에 좋은",
     "부작용",
@@ -46,13 +46,19 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 19,
+   "count": 20,
    "angles": [
     "먹는 법",
     "에 좋은",
     "효능"
    ],
    "items": [
+    {
+     "title": "혈당 조절 넘어 맞춤형 대사 관리 …'듀글로우' 주목",
+     "link": "https://dailymedi.com/news/news_view.php?wr_id=943503",
+     "t": "2026-12-14T10:08:00+09:00",
+     "by": "dailymedi.com"
+    },
     {
      "title": "“춥다고 이불 속에만?”⋯식후 10분 ‘이것’ 하면 혈당 덜 오른다",
      "link": "https://kormedi.com/?p=2922838",
@@ -76,12 +82,6 @@
      "link": "https://kormedi.com/?p=2922839",
      "t": "2026-12-13T12:05:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "\"혈당 때문에 감자 끊었다면?\"… 다시 보는 감자 효능 4가지",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71254",
-     "t": "2026-12-13T09:00:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   },
@@ -131,7 +131,7 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 13,
+   "count": 11,
    "angles": [
     "에 좋은",
     "먹는 법"
@@ -204,6 +204,44 @@
      "link": "https://www.kyeonggi.com/article/20261207580157",
      "t": "2026-12-12T13:02:00+09:00",
      "by": "kyeonggi.com"
+    }
+   ]
+  },
+  {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [],
+   "items": [
+    {
+     "title": "성동구, 고혈압·당뇨병 의료비 지원 문턱 낮춘다…전 연령 최대 8만원",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=326387",
+     "t": "2026-12-14T10:09:00+09:00",
+     "by": "ppss.kr"
+    },
+    {
+     "title": "성동구, 고혈압ㆍ당뇨병 의료비 지원 확대... '모든 연령, 최대 8만원'",
+     "link": "https://www.hg-times.com/news/articleView.html?idxno=307870",
+     "t": "2026-12-14T10:06:00+09:00",
+     "by": "hg-times.com"
+    },
+    {
+     "title": "성동구, ‘고혈압·당뇨병 의료비 지원’ 전 연령 확대…최대 8만원",
+     "link": "https://biz.heraldcorp.com/article/10968286?ref=naver",
+     "t": "2026-12-14T09:35:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "성동구, 고혈압·당뇨병 의료비 지원 확대…최대 8만원",
+     "link": "https://www.yna.co.kr/view/AKR20261214028300004?input=1195m",
+     "t": "2026-12-14T09:02:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "성동구, 고혈압·당뇨병 환자 진료비 지원 확대…연간 최대 8만원",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094578",
+     "t": "2026-12-14T08:52:00+09:00",
+     "by": "shinailbo.co.kr"
     }
    ]
   },
@@ -290,40 +328,45 @@
    ]
   },
   {
-   "name": "고혈압",
+   "name": "콜레스테롤",
    "kind": "질환·증상",
-   "count": 6,
-   "angles": [],
+   "count": 7,
+   "angles": [
+    "에 좋은",
+    "먹는 법",
+    "효능",
+    "부작용"
+   ],
    "items": [
     {
-     "title": "성동구, 고혈압·당뇨병 의료비 지원 확대…최대 8만원",
-     "link": "https://www.yna.co.kr/view/AKR20261214028300004?input=1195m",
-     "t": "2026-12-14T09:02:00+09:00",
-     "by": "yna.co.kr"
+     "title": "커피에 설탕도 시럽도 안 넣었는데… 콜레스테롤 수치 높일 수 있는 '의...",
+     "link": "https://www.wikitree.co.kr/articles/1181995",
+     "t": "2026-12-14T09:30:00+09:00",
+     "by": "wikitree.co.kr"
     },
     {
-     "title": "성동구, 고혈압·당뇨병 환자 진료비 지원 확대…연간 최대 8만원",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094578",
-     "t": "2026-12-14T08:52:00+09:00",
-     "by": "shinailbo.co.kr"
+     "title": "\"똑같은 커피인 줄 알았는데\"…콜레스테롤 높이는 성분 15배 차이",
+     "link": "https://www.ajunews.com/view/20261213140546223",
+     "t": "2026-12-13T15:32:00+09:00",
+     "by": "ajunews.com"
     },
     {
-     "title": "성동구, 고혈압·당뇨 진료비 지원 모든 연령 지원…연 최대 8만원",
-     "link": "https://view.asiae.co.kr/article/2026121121535206399",
-     "t": "2026-12-14T06:13:00+09:00",
-     "by": "view.asiae.co.kr"
+     "title": "공복에 먼저 먹으면 좋은 음식 들... 혈당, 체중, 콜레스테롤에 어떤 변...",
+     "link": "https://kormedi.com/?p=2923976",
+     "t": "2026-12-13T14:02:00+09:00",
+     "by": "kormedi.com"
     },
     {
-     "title": "고혈압에 고 혈당 …대사증후군 막는 '4가지 습관'",
-     "link": "https://www.newsis.com/view/NISX20261211_0003905978",
-     "t": "2026-12-13T01:01:00+09:00",
-     "by": "newsis.com"
+     "title": "혈압·콜레스테롤 관리 로 합병증 예방 [헬스]",
+     "link": "https://www.mk.co.kr/article/12226289",
+     "t": "2026-12-12T21:01:00+09:00",
+     "by": "mk.co.kr"
     },
     {
-     "title": "하남시, 내년부터 고혈압·당뇨병 지원 일차의료 지원 전환",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043893",
-     "t": "2026-12-12T13:14:00+09:00",
-     "by": "kihoilbo.co.kr"
+     "title": "“뜻밖의 콜레스테롤 개선 효과”… 운동 후 ‘사우나’ 하면 좋아",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102396.html",
+     "t": "2026-12-11T20:01:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   },
@@ -366,45 +409,122 @@
    ]
   },
   {
-   "name": "콜레스테롤",
+   "name": "염증",
    "kind": "질환·증상",
    "count": 6,
-   "angles": [
-    "에 좋은",
-    "먹는 법",
-    "효능",
-    "부작용"
-   ],
+   "angles": [],
    "items": [
     {
-     "title": "\"똑같은 커피인 줄 알았는데\"…콜레스테롤 높이는 성분 15배 차이",
-     "link": "https://www.ajunews.com/view/20261213140546223",
-     "t": "2026-12-13T15:32:00+09:00",
-     "by": "ajunews.com"
+     "title": "잇몸 염증 심하면 임플란트 못 한다? \"서두르면 오히려 손해\"",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631333",
+     "t": "2026-12-14T10:12:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "공복에 먼저 먹으면 좋은 음식 들... 혈당, 체중, 콜레스테롤에 어떤 변...",
-     "link": "https://kormedi.com/?p=2923976",
-     "t": "2026-12-13T14:02:00+09:00",
+     "title": "염증의 불 끄는⋯‘식탁 위의 소화기’, 들기름 등 3가지",
+     "link": "https://kormedi.com/?p=2924038",
+     "t": "2026-12-14T07:02:00+09:00",
      "by": "kormedi.com"
     },
     {
-     "title": "혈압·콜레스테롤 관리 로 합병증 예방 [헬스]",
-     "link": "https://www.mk.co.kr/article/12226289",
-     "t": "2026-12-12T21:01:00+09:00",
-     "by": "mk.co.kr"
+     "title": "셀레늄 함유 단백질, 대식세포가 죽은 세포 치워 장 염증 가라앉히도록...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631210",
+     "t": "2026-12-12T16:32:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "“뜻밖의 콜레스테롤 개선 효과”… 운동 후 ‘사우나’ 하면 좋아",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102396.html",
-     "t": "2026-12-11T20:01:00+09:00",
-     "by": "health.chosun.com"
+     "title": "만성 염증, 우울증과 심혈관 질환 동반 발생의 공통 요인 가능성",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631163",
+     "t": "2026-12-12T11:24:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "[고지혈증의 경고 4] 콜레스테롤 높으면 심장이 위험하다",
-     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215292",
-     "t": "2026-12-11T15:16:00+09:00",
-     "by": "100ssd.co.kr"
+     "title": "임신·수유기 먹은 지방 종류 따라 새끼 생쥐의 장내 미생물·뇌 염증 지...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630954",
+     "t": "2026-12-11T12:40:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "우유",
+   "kind": "식품·제철",
+   "count": 6,
+   "angles": [
+    "먹는 법",
+    "에 좋은",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "노년층 우유 섭취 시 직접비용 절감 기대",
+     "link": "http://www.bokuennews.com/news/article.html?no=288611",
+     "t": "2026-12-14T09:50:00+09:00",
+     "by": "bokuennews.com"
+    },
+    {
+     "title": "문 앞에 우유 2개 쌓이면 신고…고독사 예방 나선 유통업계",
+     "link": "https://www.segye.com/newsView/20261214503347?OutUrl=naver",
+     "t": "2026-12-14T09:20:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "[인터뷰] \"우유 넘어 영양을 설계한다\"…서울우유 새 성장동력 '한끼식...",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434268",
+     "t": "2026-12-14T06:00:00+09:00",
+     "by": "daily.hankooki.com"
+    },
+    {
+     "title": "일반 우유와 탈지우유, 지방 함량만으로 건강상 이점 판단하기 어려워",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631198",
+     "t": "2026-12-12T15:20:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "65세 이상 우유 섭취 늘리면…직접의료비 연 4266억원 절감 추정",
+     "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409634",
+     "t": "2026-12-11T10:32:00+09:00",
+     "by": "agrinet.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "탈모",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "강스템바이오텍, 모낭 오가노이드 특허 확보…탈모 치료제 개발 시장 공...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01787606645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-14T10:02:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "\"남성형 탈모 치료, 발모 효과 만큼 가임력·전립선 건강 고려해야\"",
+     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416366",
+     "t": "2026-12-14T06:00:00+09:00",
+     "by": "monews.co.kr"
+    },
+    {
+     "title": "6개월간 빠지던 원형 탈모, ‘이 음식’ 끊었더니 1년 만에 풍성해져",
+     "link": "https://kormedi.com/?p=2922922",
+     "t": "2026-12-12T20:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "샤페론 자회사 니즈테크, 탈모 증상 완화 샴푸 '보엘브 가르디앙' 출시",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124300",
+     "t": "2026-12-11T16:22:00+09:00",
+     "by": "bbsi.co.kr"
+    },
+    {
+     "title": "마운자로로 살 뺐더니 머리카락이 빠진다?…급격한 체중 감량 뒤 탈모 ...",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142090",
+     "t": "2026-12-11T14:26:00+09:00",
+     "by": "e-science.co.kr"
     }
    ]
   },
@@ -451,126 +571,19 @@
    ]
   },
   {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "염증의 불 끄는⋯‘식탁 위의 소화기’, 들기름 등 3가지",
-     "link": "https://kormedi.com/?p=2924038",
-     "t": "2026-12-14T07:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "셀레늄 함유 단백질, 대식세포가 죽은 세포 치워 장 염증 가라앉히도록...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631210",
-     "t": "2026-12-12T16:32:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "만성 염증, 우울증과 심혈관 질환 동반 발생의 공통 요인 가능성",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631163",
-     "t": "2026-12-12T11:24:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "임신·수유기 먹은 지방 종류 따라 새끼 생쥐의 장내 미생물·뇌 염증 지...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630954",
-     "t": "2026-12-11T12:40:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "같은 식이섬유 보충제에도 혈압·염증 반응 달라…장내 세균이 예측 단...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630941",
-     "t": "2026-12-11T11:34:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "탈모",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "\"남성형 탈모 치료, 발모 효과 만큼 가임력·전립선 건강 고려해야\"",
-     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416366",
-     "t": "2026-12-14T06:00:00+09:00",
-     "by": "monews.co.kr"
-    },
-    {
-     "title": "6개월간 빠지던 원형 탈모, ‘이 음식’ 끊었더니 1년 만에 풍성해져",
-     "link": "https://kormedi.com/?p=2922922",
-     "t": "2026-12-12T20:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "샤페론 자회사 니즈테크, 탈모 증상 완화 샴푸 '보엘브 가르디앙' 출시",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124300",
-     "t": "2026-12-11T16:22:00+09:00",
-     "by": "bbsi.co.kr"
-    },
-    {
-     "title": "마운자로로 살 뺐더니 머리카락이 빠진다?…급격한 체중 감량 뒤 탈모 ...",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142090",
-     "t": "2026-12-11T14:26:00+09:00",
-     "by": "e-science.co.kr"
-    },
-    {
-     "title": "니즈테크, 신약 연구 기반 탈모 증상 완화 샴푸 개발",
-     "link": "http://www.ktnews.com/news/articleView.html?idxno=150865",
-     "t": "2026-12-11T10:54:00+09:00",
-     "by": "ktnews.com"
-    }
-   ]
-  },
-  {
-   "name": "우유",
-   "kind": "식품·제철",
-   "count": 4,
-   "angles": [
-    "먹는 법",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "[인터뷰] \"우유 넘어 영양을 설계한다\"…서울우유 새 성장동력 '한끼식...",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434268",
-     "t": "2026-12-14T06:00:00+09:00",
-     "by": "daily.hankooki.com"
-    },
-    {
-     "title": "일반 우유와 탈지우유, 지방 함량만으로 건강상 이점 판단하기 어려워",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631198",
-     "t": "2026-12-12T15:20:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "65세 이상 우유 섭취 늘리면…직접의료비 연 4266억원 절감 추정",
-     "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409634",
-     "t": "2026-12-11T10:32:00+09:00",
-     "by": "agrinet.co.kr"
-    },
-    {
-     "title": "\"노년층 우유 섭취 확대 땐 연간 2조원 편익 추정\"",
-     "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409634",
-     "t": "2026-12-11T10:32:00+09:00",
-     "by": "agrinet.co.kr"
-    }
-   ]
-  },
-  {
    "name": "커피",
    "kind": "식품·제철",
-   "count": 4,
+   "count": 5,
    "angles": [
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "커피에 설탕도 시럽도 안 넣었는데… 콜레스테롤 수치 높일 수 있는 '의...",
+     "link": "https://www.wikitree.co.kr/articles/1181995",
+     "t": "2026-12-14T09:30:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "\"카페인 없이도 번쩍\"…‘건강한 각성’ 내세운 에너지음료·커피 뜬다",
      "link": "https://www.edaily.co.kr/News/Read?newsId=01695766645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
@@ -600,9 +613,15 @@
   {
    "name": "대장암",
    "kind": "질환·증상",
-   "count": 3,
+   "count": 4,
    "angles": [],
    "items": [
+    {
+     "title": "온코닉, 근육대사 신약...\"대장암·소세포폐암 모델서 근육량 등 보호\"",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145464",
+     "t": "2026-12-14T09:14:00+09:00",
+     "by": "medisobizanews.com"
+    },
     {
      "title": "“3주간 ‘이 주스’ 마셨을 뿐인데 이런 일이”…대장암 진행 신호가 ...",
      "link": "https://www.sedaily.com/article/20125948?ref=naver",
@@ -620,6 +639,41 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631170",
      "t": "2026-12-12T11:48:00+09:00",
      "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "우울증",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "고령층 앱·우울증 인식 연구 , 엔자임학술상 수상",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424031",
+     "t": "2026-12-14T09:22:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "만성 염증, 우울증과 심혈관 질환 동반 발생의 공통 요인 가능성",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631163",
+     "t": "2026-12-12T11:24:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "산모의 우울증과 항우울제 치료가 태반 단백질 발현에 미치는 영향 분석",
+     "link": "http://www.psychiatricnews.net/news/articleView.html?idxno=36852",
+     "t": "2026-12-12T08:00:00+09:00",
+     "by": "psychiatricnews.net"
+    },
+    {
+     "title": "생선 vs 닭고기 vs 소고기…‘이 고기’ 먹으면 우울증 위험 17% 낮아",
+     "link": "https://kormedi.com/?p=2921327",
+     "t": "2026-12-11T16:06:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },
@@ -648,35 +702,6 @@
      "link": "http://www.psychiatricnews.net/news/articleView.html?idxno=36853",
      "t": "2026-12-12T08:00:00+09:00",
      "by": "psychiatricnews.net"
-    }
-   ]
-  },
-  {
-   "name": "우울증",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "만성 염증, 우울증과 심혈관 질환 동반 발생의 공통 요인 가능성",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631163",
-     "t": "2026-12-12T11:24:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "산모의 우울증과 항우울제 치료가 태반 단백질 발현에 미치는 영향 분석",
-     "link": "http://www.psychiatricnews.net/news/articleView.html?idxno=36852",
-     "t": "2026-12-12T08:00:00+09:00",
-     "by": "psychiatricnews.net"
-    },
-    {
-     "title": "생선 vs 닭고기 vs 소고기…‘이 고기’ 먹으면 우울증 위험 17% 낮아",
-     "link": "https://kormedi.com/?p=2921327",
-     "t": "2026-12-11T16:06:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -809,6 +834,28 @@
    ]
   },
   {
+   "name": "관절염",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "전남광주 동구, 전남대병원과 협력해 근감소증·관절염 예방 교육 실시",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97530",
+     "t": "2026-12-14T10:08:00+09:00",
+     "by": "thefairnews.co.kr"
+    },
+    {
+     "title": "무릎 퇴행성 관절염, 반복되는 통증 방치 말고 조기 치료해야",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630989",
+     "t": "2026-12-11T10:50:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "변비",
    "kind": "질환·증상",
    "count": 2,
@@ -849,26 +896,6 @@
      "link": "https://www.hankookilbo.com/news/article/A2026121110020003832?did=NA",
      "t": "2026-12-11T11:31:00+09:00",
      "by": "hankookilbo.com"
-    }
-   ]
-  },
-  {
-   "name": "코로나",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "강력 독감·코로나 새 변이 급속 확산… 동시 대유행 우려",
-     "link": "https://www.koreatimes.com/article/11634976?utm_source=naver",
-     "t": "2026-12-11T16:44:00+09:00",
-     "by": "koreatimes.com"
-    },
-    {
-     "title": "노보노디스크, 비만약으로 코로나19 후유증 치료 도전",
-     "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70909",
-     "t": "2026-12-11T09:24:00+09:00",
-     "by": "medicopharma.co.kr"
     }
    ]
   },

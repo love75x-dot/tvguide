@@ -1,30 +1,30 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-14 09:08 (한국 시간)
+갱신: 2026-12-14 10:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **자율주행 택시** (언론사 74곳)
-   - 상암동 완전 자율주행 택시, 현대차 '셔클'로 호출한다 https://biz.sbs.co.kr/article_hub/20000352491?division=NAVER
-   - 운전석 비운 자율주행 택시 국내 첫 운행…15일부터 상암 달린다 https://zdnet.co.kr/view/?no=20261214085948
-   - [조간브리핑] 자율주행 택시 서울 달린다···美·中 이어 세계 세 번째 http://www.hellodd.com/news/articleView.html?idxno=114226
-2. **현대차** (언론사 80곳)
-   - 상암동 완전 자율주행 택시, 현대차 '셔클'로 호출한다 https://biz.sbs.co.kr/article_hub/20000352491?division=NAVER
-   - 신차 시장 내 현대차 ·기아 경쟁규모 21.3%로 1위…단독 고려 1위는 기아 https://www.cstimes.com/news/articleView.html?idxno=731759
-   - [CEO인사이트] 삼성·SK는 반도체, 현대차·LG는 로봇…4대 그룹 미래 투... http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005983239
+1. **자율주행 택시** (언론사 72곳)
+   - 현대차·기아, AI 모빌리티 플랫폼 '셔클' 자율주행 택시로 확대 http://www.e-platform.net/news/articleView.html?idxno=107867
+   - 현대차·기아, 서울 상암 자율주행 택시에 ‘셔클’ 적용…15일 서비스 시... https://www.inthenews.co.kr/news/article.html?no=95873
+   - 라이드플럭스, 국내 첫 ‘운전석 비운’ 자율주행 택시 서울 상암서 첫선 https://biz.chosun.com/it-science/ict/2026/12/14/MVIDLQY5B5HB3B4UWB4EICOVRY/?utm_source=naver&utm_medium=original&utm_campaign=biz
+2. **현대차** (언론사 77곳)
+   - 현대차·기아, 인도 판매 90만대 돌파…현지화 전략 성과↑ https://www.wikileaks-kr.org/news/articleView.html?idxno=196260
+   - 국내 최초 운전석 비운 '로보택시' 상암서 달린다…라이드플럭스-현대차... https://www.epnc.co.kr/news/articleView.html?idxno=411140
+   - 현대차·기아, AI 모빌리티 플랫폼 '셔클' 자율주행 택시로 확대 http://www.e-platform.net/news/articleView.html?idxno=107867
 3. **전기차** (언론사 30곳)
+   - 중국산 전기차의 역습…국산 점유율 50% 붕괴 https://www.metroseoul.co.kr/article/20261214500079
+   - 日, EU에 전기차 시장 개방 요구...'유럽산 우대' 법안 수정 압박 https://www.newspim.com/news/view/20261214000196
    - [초점] 직류배전부터 영농형 태양광· 전기차 충전까지…전기안전 기준 ... https://www.energydaily.co.kr/news/articleView.html?idxno=206107
-   - EU ‘역내 생산’ 우대 추진…일본산 전기차 긴장 https://www.kbmaeil.com/article/20261214500021
-   - 벤츠 전기차 3종 시승기…경쾌·정숙·안정, 3색 매력 내달리다 https://www.segye.com/newsView/20261213507880?OutUrl=naver
-4. **중국산 부품** (언론사 10곳)
+4. **로봇** (언론사 21곳)
+   - 한진·GS건설, 공동주택 로봇 배송 협약…2027년 3월 실증 https://www.newsquest.co.kr/news/articleView.html?idxno=307030
+   - 한진, GS건설과 아파트 로봇 배송 추진…내년 3월 실증 https://www.sentv.co.kr/article/view/sentv202612140089
+   - 한진-GS건설, '로봇 배송' 협약…아파트 단지 3개월 시범운영 https://www.yna.co.kr/view/AKR20261214039200030?input=1195m
+5. **중국산 부품** (언론사 10곳)
    - "한국이 중국산 부품 세탁해"...심상치 않은 트럼프 행정부 [자막뉴스] https://www.ytn.co.kr/_ln/0134_202612140752022272
    - 美 USTR 대표, 한국 자동차업계 겨냥 "중국산 부품 세탁"⋯표적 관세 정... https://www.etoday.co.kr/news/view/2659998
-   - 美, 한국차 중국산 부품 사용 지적... 업계, 추가 관세 ·원산지 규정 강... https://www.getnews.co.kr/news/articleView.html?idxno=890544
-5. **반도체** (언론사 15곳)
-   - 미 USTR 대표 '중국 차부품'이어 '중국 반도체 생산' 거론 https://www.koreareport.co.kr/news/articleView.html?idxno=55873
-   - [CEO인사이트] 삼성·SK는 반도체, 현대차·LG는 로봇…4대 그룹 미래 투... http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005983239
-   - 마이애미 도착한 시진핑… 관세 휴전에도 '반도체 전쟁'은 계속? https://www.mt.co.kr/world/2026/12/14/2026121407470327910
-6. **약수역 돌진** (언론사 7곳)
-   - '3명 사상' 약수역 돌진 60대 운전자 구속…"도주 우려" http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5236159
-   - '3명 사상' 약수역 돌진 60대 운전자 구속…"도주 우려" http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5236144
-   - 약수역 돌진 운전자, 급발진 주장 번복…사고 원인은? https://www.topstarnews.net/news/articleView.html?idxno=16299987
+   - 美, 한국차 중국산 부품 사용 '공개 지적'... 추가 관세 ·원산지 규정 강... https://www.getnews.co.kr/news/articleView.html?idxno=890544
+6. **넥센타이어 중앙대** (언론사 10곳)
+   - 넥센타이어, 중앙대와 미래 모빌리티용 콘셉트 타이어 3종 개발 https://www.getnews.co.kr/news/articleView.html?idxno=890576
+   - 넥센타이어·중앙대, 미래 모빌리티 타이어 개발 맞손 https://news.tf.co.kr/read/economy/2400509.htm
+   - 넥센타이어, 중앙대와 미래 모빌리티 타이어 3종 개발 http://www.newslock.co.kr/news/articleView.html?idxno=142416
 
 ## 지금 화제인 차
 - **넥쏘** 기사 8건
@@ -44,76 +44,80 @@
 
 ## 지금 오토바이 이슈
 1. **오토바** (언론사 31곳)
+   - [한·중·일 수소 패권 전쟁]⑥ 하늘엔 드론, 도로엔 수만대 오토바이 …... https://view.asiae.co.kr/article/2026121015210000566
    - 신호위반 사고 오토바이 운전자 치료비 환수는 위법 http://www.fins.co.kr/news/articleView.html?idxno=110944
    - 신호 위반 사고 낸 오토바이 운전자… 법원 “건보급여 환수 부당” https://biz.chosun.com/topics/law_firm/2026/12/14/DUGSHACCYJDJNCG3FB3V5JH7BM/?utm_source=naver&utm_medium=original&utm_campaign=biz
-   - '신호위반 사고' 오토바이 운전자 건보급여 환수…법원 "중대과실 아냐... https://news.tf.co.kr/read/life/2400430.htm
+2. **키트 개발** (언론사 5곳)
+   - 배민, 세스코와 배달통 위생 키트 개발…라이더 500명에 무상 지급 https://www.joongangenews.com/news/articleView.html?idxno=570833
+   - 배민, 세스코와 배달통 위생 키트 개발…라이더 500명 지원 https://www.asiatime.co.kr/article/20261214500063
+   - 배민, 세스코와 '라이더 위생케어 키트' 개발 https://www.pointdaily.co.kr/news/articleView.html?idxno=329797
 
 ## 지금 IT 이슈
-1. **삼성전자** (언론사 25곳)
-   - 33%P에서 9%P로 확 줄었다…삼성전자, SK하이닉스 턱밑까지 추격 https://www.wikitree.co.kr/articles/1182936
-   - 삼성전자, 리벨리온에 2억달러 베팅…AI 반도체 시너지 https://dealsite.co.kr/articles/174587
-   - 삼성전자, 리벨리온에 3000억원 투자 검토 https://it.chosun.com/news/articleView.html?idxno=3000000003261
-2. **반도체** (언론사 26곳)
-   - [모덱서스 M&A] 19조 빅딜에도 두둑한 200조 곳간… 반도체 빅딜 나설까 https://dealsite.co.kr/articles/174505
-   - [CEO인사이트] 삼성·SK는 반도체 , 현대차·LG는 로봇…4대 그룹 미래 투... http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005983239
-   - [CEO인사이트] 반도체 ·배터리는 기회, 관세·에너지는 위험…격변하는... http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005983240
-3. **포켓몬 파이리** (언론사 13곳)
-   - SKT, 포켓몬 '파이리' 입힌 키즈폰 출시 … 전용 액세서리 5종 제공 https://www.koreaittimes.com/news/articleView.html?idxno=160093
-   - SKT 키즈용 'ZEM'폰, 포켓몬 파이리 에디션 15일 출시 https://www.mt.co.kr/tech/2026/12/14/2026121408443472674
-   - SKT, '포켓몬 파이리 에디션' 키즈폰 출시 …출고가 45만원 https://www.ajunews.com/view/20261214084445466
-4. **해킹** (언론사 24곳)
-   - 현대카드, 가맹점주 80만명 정보 뚫렸다…하반기 금융권 해킹 첫 카드사... https://www.job-post.co.kr/news/articleView.html?idxno=244846
-   - 해킹에 노출된 한국 산업…경제안보도 위협 https://www.asiatime.co.kr/article/20261214500033
-   - [2026 더파워 연말결산②] 해킹에 멈춰선 공장…산업 경쟁력의 새 기준... https://www.thepowernews.co.kr/view.php?ud=202612111418017498de3f0aa1be_7
-5. **글로벌** (언론사 14곳)
-   - SK하이닉스, 세계 반도체 연맹 어워즈 수상...글로벌 메모리 기술력 입증 https://www.job-post.co.kr/news/articleView.html?idxno=244828
-   - '붉은사막' 수상으로 성과 거둔 K 게임 …TGA서 글로벌 시장 공략 본격화 https://www.sportschosun.com/entertainment/2026-12-14/202612130100076320005895
-   - [더벨][대형 고객사 계약] 미래컴퍼니, 글로벌 메모리사향 반도체 장비... https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612101356017200103576
-6. **유출** (언론사 13곳)
-   - 삼성증권, 고객 정보 유출 후 피해 보상… 정보 보호 부실 수습 '사후약방... https://www.job-post.co.kr/news/articleView.html?idxno=244855
-   - [취재일기] 개인정보 유출 에도 '뺑소니'가 있다 https://www.sisajournal.com/news/articleView.html?idxno=396986
-   - '이브 온라인' 이용자 정보 유출...일부 실명·생년월일 포함 https://www.financialpost.co.kr/news/articleView.html?idxno=306572
+1. **포켓몬 파이리** (언론사 27곳)
+   - SKT, 'ZEM폰 포켓몬 파이리 에디션' 출시 …독서 플랫폼 '윌라' 기본 탑재 https://www.etnews.com/20261214000109
+   - SKT, 'ZEM폰 포켓몬 파이리 에디션' 15일 출시 https://www.bizwork.co.kr/news/articleView.html?idxno=421741
+   - SKT, 어린이 전용 스마트폰 'ZEM폰 포켓몬 파이리 에디션' 출시 https://www.nextdaily.co.kr/news/articleView.html?idxno=255964
+2. **삼성전자** (언론사 35곳)
+   - 삼성전자 반도체 부문, 스마트안경 반입 금지…기술 유출 우려 https://www.joongang.co.kr/article/25487261
+   - 삼성전자 반도체 부문 "모든 스마트글래스 사내 반입 제한" 보안 강화 https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450077.html
+   - 삼성전자 DS 스마트글래스 반입 전면 제한…사내 반입 규정 마련 https://www.news1.kr/industry/general-industry/6385640
+3. **반도체** (언론사 29곳)
+   - 삼성전자 반도체 부문, 스마트안경 반입 금지…기술 유출 우려 https://www.joongang.co.kr/article/25487261
+   - 삼성전자 반도체 부문 "모든 스마트글래스 사내 반입 제한" 보안 강화 https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450077.html
+   - 공매도 몰린 한미 반도체 …회사·오너는 잇단 주식 매입 https://www.newsis.com/view/NISX20261214_0003907207
+4. **SKT 포켓몬** (언론사 11곳)
+   - SKT, ‘포켓몬 키즈폰’ 15일 출시 …45만1천원 https://sports.khan.co.kr/article/202612141008003?pt=nv
+   - SKT, 포켓몬 테마 키즈폰 15일 출시 …45만1천원 https://www.yna.co.kr/view/AKR20261214037700017?input=1195m
+   - SKT, 포켓몬 '파이리' 키즈폰 출시 …출고가 45만1000원 https://www.news2day.co.kr/article/20261214500030
+5. **보안** (언론사 21곳)
+   - AI , 일·의료·보안 어떻게 바꾸나…MS, ‘2027년 7가지 질문’ 공개 https://www.metroseoul.co.kr/article/20261214500169
+   - 삼성전자 반도체 부문 "모든 스마트글래스 사내 반입 제한" 보안 강화 https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450077.html
+   - 마이크로소프트, 2027년 AI 핵심 과제로 에이전트 보안·의료·사이버범... https://www.lawissue.co.kr/view.php?ud=202612141007599724204ead0791_12
+6. **해킹** (언론사 20곳)
+   - 언론중재위 해킹 공격…주민등록증·여권 등 개인정보 유출 가능성 https://www.kado.net/news/articleView.html?idxno=2091192
+   - 언론중재위 전자신청시스템 해킹 … 개인정보 유출 가능성 https://www.fntoday.co.kr/news/articleView.html?idxno=406515
+   - 언론중재위원회 해킹 공격…조정신청서·신분증 사본 유출 가능성 https://www.ajunews.com/view/20261214093418569
 
 ## 최근 자동차·오토바이 소식
-- 포스텍, '투명 초음파 트랜스듀서' 기술 지도 그렸다… 상용화 표준 제... (etnews.com) https://www.etnews.com/20261214000021
-- 정년 65세 시대 눈앞…산업계 복잡해진 셈법 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261214500038
-- "써본 나라가 더 반대"…테슬라 FSD, EU 표결 앞두고 안전성 논란 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=722301
-- 상암동 완전 자율주행 택시, 현대차 '셔클'로 호출한다 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000352491?division=NAVER
-- BYD '신의 눈' 소프트웨어 무료..테슬라 FSD와 대조 (autotimes.co.kr) http://autotimes.co.kr/detail.php?number=690360&thread=27
-- 미 USTR 대표 '중국 차부품'이어 '중국 반도체 생산' 거론 (koreareport.co.kr) https://www.koreareport.co.kr/news/articleView.html?idxno=55873
-- 한국토요타, 고급 전기 SUV 렉서스 '뉴 RZ 500e' 출시 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1435002
-- 신차 시장 내 현대차 ·기아 경쟁규모 21.3%로 1위…단독 고려 1위는 기아 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=731759
-- [ 현대차 아반떼 리스크] '계기판 유료화' 후폭풍…정의선의 칼끝, 상품... (dealsite.co.kr) https://dealsite.co.kr/articles/174504
-- 【데일리 ESG 정책 브리핑]재생에너지 전기설비 안전기준 강화 (impacton.net) https://www.impacton.net/news/articleView.html?idxno=31101
-- 넥센타이어, 중앙대와 미래 모빌리티 콘셉트 타이어 3종 개발 (etoday.co.kr) https://www.etoday.co.kr/news/view/2660313
-- 렉서스코리아, 454마력 전기 SUV ‘뉴 RZ 500e’ 출시 ⋯ 가격 8240만원 (viva100.com) https://www.viva100.com/article/20261214500099
-- 렉서스코리아, RZ500e 출시 ..8,240만원 (autotimes.co.kr) http://autotimes.co.kr/detail.php?number=690357&thread=27
-- 넥센타이어, 중앙대와 미래 타이어 컨셉 3종 제안해 (autotimes.co.kr) http://autotimes.co.kr/detail.php?number=690358&thread=27
-- 넥센타이어, 중앙대와 협력 미래형 타이어 3종 공개 (businesskorea.co.kr) https://www.businesskorea.co.kr/news/articleView.html?idxno=283594
-- 자비스, 국내 자동차 부품 기업에 3D AXI 검사장비 수주 (handmk.com) https://www.handmk.com/news/articleView.html?idxno=46020
-- 한국 진출 50주년 맞는 3M… “고객 목소리가 혁신의 출발점” (donga.com) https://www.donga.com/news/Economy/article/all/20261214/135193515/2
-- 소송이 돈벌이 되지 않도록…美·유럽의 집단소송법 안전장치는 [집단소... (economist.co.kr) https://economist.co.kr/article/view/ecn202612090043
-- [CEO인사이트] 삼성·SK는 반도체, 현대차·LG는 로봇…4대 그룹 미래 투... (mbnmoney.mbn.co.kr) http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005983239
-- [세 번째 엔진, 정의선] 게임 속 경주차가 출근길 N으로 (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=40921
+- GTX·KTX 철도망 확충 기대감 커지는 영종국제도시…‘영종 SK뷰’ 특별... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10968315?ref=naver
+- 현대차·기아, 인도 판매 90만대 돌파…현지화 전략 성과↑ (wikileaks-kr.org) https://www.wikileaks-kr.org/news/articleView.html?idxno=196260
+- 렉서스, 전기 SUV '뉴 RZ 500e' 출격…한국 시장 '재도전' (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=906547
+- 롤스로이스, 신임 아태지역 총괄에 피터 메달라 전 BMW 인도네시아 대표 (fnnews.com) https://www.fnnews.com/news/202612141006162393
+- 한진·GS건설, 공동주택 로봇 배송 협약…2027년 3월 실증 (newsquest.co.kr) https://www.newsquest.co.kr/news/articleView.html?idxno=307030
+- 다회용기 주문 시 최대 1만원 할인…배민, 연말 행사 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=306596
+- "자이단지 누비는 휴머노이드"⋯한진, GS건설과 배송로봇 도입 본격화 (inews24.com) http://www.inews24.com/view/2036883
+- 롤스로이스모터카, 아태 지역 총괄에 피터 메달라 선임 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10968373?ref=naver
+- 하이브리드 명가 렉서스, 전기차시장서 공세⋯ES 이어 RZ 500e 투입 (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=602993
+- 한진, GS건설과 아파트 로봇 배송 추진…내년 3월 실증 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612140089
+- 글로벌 보호무역 파고, AEO로 넘었다…공인기업 1곳당 연간 11억 경제적... (intn.co.kr) https://www.intn.co.kr/news/articleView.html?idxno=3000928
+- 국내 공작기계 1~9월 누적 수주 3조 250억 원… 9월 수주 올해 첫 4천억... (mtnews.net) https://www.mtnews.net/news/articleView.html?idxno=26822
+- 테슬라·중국은 앞서가는데…한국 자율주행 추격 어디까지 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000092988
+- 한진-GS건설, '로봇 배송' 협약…아파트 단지 3개월 시범운영 (yna.co.kr) https://www.yna.co.kr/view/AKR20261214039200030?input=1195m
+- 중부발전, '2026년 AX 추진위원회 성과 공유회' 개최 (epj.co.kr) http://www.epj.co.kr/news/articleView.html?idxno=40013
+- 한진·GS건설, ‘자이’에 로봇 배송 도입…휴머노이드가 현관 앞까지 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10968364?ref=naver
+- 현대車 , 베트남 신차 판매 두 자릿수 증가…11월 3,800여 대 전월比 12.... (insidevina.com) https://www.insidevina.com/news/articleView.html?idxno=44740
+- 국내 최초 운전석 비운 '로보택시' 상암서 달린다…라이드플럭스-현대차... (epnc.co.kr) https://www.epnc.co.kr/news/articleView.html?idxno=411140
+- [生기업TALK] KB금융, 청년·취약계층에 미래의 희망 불어넣어 상생의 생... (sisacast.kr) http://www.sisacast.kr/news/articleView.html?idxno=102580
+- 현대차·기아, AI 모빌리티 플랫폼 '셔클' 자율주행 택시로 확대 (e-platform.net) http://www.e-platform.net/news/articleView.html?idxno=107867
 
 ## 최근 IT 소식
-- SKT, 포켓몬 '파이리' 입힌 키즈폰 출시 … 전용 액세서리 5종 제공 (koreaittimes.com) https://www.koreaittimes.com/news/articleView.html?idxno=160093
-- 한컴, AI 플랫폼 ‘노마디안’ 美 출격…15일 베타 출시 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612140039
-- 구글 AI 안경에 카톡 탑재…메시지 답장·통화 수신 된다 (jasm.co.kr) https://www.jasm.co.kr/news/view/328152/?sc=Naver
-- '모두의 AI '와 정면 승부…절치부심 이스트소프트, '알비서' 출시 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=213005
-- DB손해보험, 연말 맞아 '2026 프로미 우체통' 고객 참여 캠페인 전개 (pointe.co.kr) https://www.pointe.co.kr/news/articleView.html?idxno=89245
-- 李대통령, 美CNBC 인터뷰서 “지금이 한국 주식 가장 싸게 살 때” (dt.co.kr) https://www.dt.co.kr/article/12100422?ref=naver
-- 삼성 갤럭시 워치 골프 에디션 부활하나…'워치9·울트라2' 개발 정황 포... (kbench.com) https://kbench.com/?q=node/284113
-- 삼성 갤럭시 S27 공개 앞두고 3개월간 소비자 관심도 131%↑..."반도체값... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612120035472663d0a8833aad_23
-- 카카오, 구글과 협력 스마트 안경용 카카오톡 기능 제공 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=722298
-- 구글 AI 안경에 카카오톡 탑재…'인텔리전트 아이웨어" 출시 (livebiz.today) https://www.livebiz.today/news/articleView.html?idxno=207558
-- 주춤하던 전력주 다시 기지개…한국전력·한전KPS·한전산업 오름폭 확... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=513701
-- 여야 극한 대치에 민생 법안 줄줄이 발목… 청년 내 집 마련도, 기업 구... (chosun.com) https://www.chosun.com/economy/economy_general/2026/12/14/LMNLVPVXZFED3B5ADNWLMTSKPA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 카카오, 구글과 협력해 AI 글래스에 카카오톡 기능 제공 (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=93721
-- 귀뚜라미보일러 '대한민국 100대 브랜드' 14년 연속 선정…40위 기록 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=760650
-- 오픈 AI GPT-5.2, 1년 만에 몸집 줄였다…'인스턴트' 빠지고 두 모델만 생... (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=722297
-- 패스트캠퍼스·밀리의서재, 12개월 결합 구독 패키지 출시 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261214090142
-- 아모데이 "AI가 인간의 의사결정권 빼앗아선 안돼" (yna.co.kr) https://www.yna.co.kr/view/AKR20261214026700009?input=1195m
-- AI 캐릭터 채팅 플랫폼 ‘모아리’ 공식 서비스 전환한 뮤팟, 모바일 앱... (dhnews.co.kr) https://dhnews.co.kr/news/view/1065591155338872
-- 구글 AI 안경에 카카오톡 탑재…스마트폰 안 꺼내도 음성으로 답장 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008891198&plink=ORI&cooper=NAVER
-- 삼성증권, 고객 정보 유출 후 피해 보상… 정보 보호 부실 수습 '사후약방... (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=244855
+- 클로저랩스, 독일 엑솔루션과 브레멘 공장 AI 운영 효율화 협약 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=97534
+- 삼성전자 반도체 부문, 스마트안경 반입 금지…기술 유출 우려 (joongang.co.kr) https://www.joongang.co.kr/article/25487261
+- 쿠콘, 창립 20주년…금융 데이터 인프라 넘어 AI ·글로벌 결제 사업 확장 (koit.co.kr) https://www.koit.co.kr/news/articleView.html?idxno=210415
+- AI , 일·의료·보안 어떻게 바꾸나…MS, ‘2027년 7가지 질문’ 공개 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261214500169
+- 언론중재위 해킹 공격…주민등록증·여권 등 개인정보 유출 가능성 (kado.net) https://www.kado.net/news/articleView.html?idxno=2091192
+- 엔화, 19년 만에 가장 싸졌다…"내년 100엔당 700원대" 전망도 (rcast.co.kr) https://www.rcast.co.kr/news/articleView.html?idxno=32314
+- 삼성전자 반도체 부문 "모든 스마트글래스 사내 반입 제한" 보안 강화 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450077.html
+- SK하이닉스, 'AI 메모리 풀 스택' 성과 인정받아…초격차 기술 리더십으... (wikileaks-kr.org) https://www.wikileaks-kr.org/news/articleView.html?idxno=196250
+- 상장 첫날 240% 오른 엔키화이트햇, 상한가 기록 [줍줍 리포트] (sedaily.com) https://www.sedaily.com/article/20126267?ref=naver
+- 공매도 몰린 한미 반도체 …회사·오너는 잇단 주식 매입 (newsis.com) https://www.newsis.com/view/NISX20261214_0003907207
+- 삼성전자 DS 스마트글래스 반입 전면 제한…사내 반입 규정 마련 (news1.kr) https://www.news1.kr/industry/general-industry/6385640
+- '매출 부진' 오픈 AI , 이르면 연초 IPO 추진···기업가치 인정 받을까 (seoulfn.com) https://www.seoulfn.com/news/articleView.html?idxno=645698
+- 마이크로소프트, 2027년 AI 핵심 과제로 에이전트 보안·의료·사이버범... (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612141007599724204ead0791_12
+- 아성다이소, 5회 연속 소비자중심경영 지정사업자 선정 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=513743
+- 화웨이, EMUI 16 베타 프로그램 가동…새로운 UI·AI 기능 으로 변화 예고 (kbench.com) https://kbench.com/?q=node/284128
+- 언론중재위 전자신청시스템 해킹 … 개인정보 유출 가능성 (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=406515
+- SKT, ‘포켓몬 키즈폰’ 15일 출시 …45만1천원 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612141008003?pt=nv
+- 카카오게임즈-아이즈엔터, 신작 챗봇 게임 15종 글로벌 공동 사업 계약 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261214100852
+- 엔키화이트햇, 코스닥 입성 이튿날 상한가…공모가 4배↑ (newsis.com) https://www.newsis.com/view/NISX20261214_0003907406
+- SKT, 'ZEM폰 포켓몬 파이리 에디션' 출시 …독서 플랫폼 '윌라' 기본 탑재 (etnews.com) https://www.etnews.com/20261214000109

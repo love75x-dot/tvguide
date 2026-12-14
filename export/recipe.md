@@ -1,10 +1,11 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-14 16:10 (한국 시간)
+갱신: 2026-12-14 17:10 (한국 시간)
 ## 지금 뜨는 요리
 - **닭곰탕**
 - **오리만두** (알토란)
 
 ## 최근 방송·유튜브 레시피 기사
+- “철판에 굽는 케이크?”…웨일스 전통 간식 만드는 법 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=422140
 - ‘요정식탁’ 최초 직접 밥상 싸 온 염정아 “ 요리 재능, ‘삼시세끼’... (sportsseoul.com) https://www.sportsseoul.com/news/read/1656302?ref=naver
 - “고추참치 요즘에도 먹나” 했더니…틱톡 레시피 로 ‘美친 인기’ (mk.co.kr) https://www.mk.co.kr/article/12233100
 - '알토란' 서산휴게소 맛집·오리만두 레시피 공개 (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/306609

@@ -305,7 +305,7 @@
     }
    ],
    "first": "00:10",
-   "last": "16:10",
+   "last": "17:10",
    "best": 1,
    "hours": [
     "00:10",
@@ -325,7 +325,8 @@
     "14:00",
     "14:08",
     "15:08",
-    "16:10"
+    "16:10",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
@@ -638,7 +639,7 @@
     }
    ],
    "first": "00:10",
-   "last": "16:10",
+   "last": "17:10",
    "best": 2,
    "hours": [
     "00:10",
@@ -658,15 +659,16 @@
     "14:00",
     "14:08",
     "15:08",
-    "16:10"
+    "16:10",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 12,
-    "nate_int": 20
+    "nate_pop": 14,
+    "nate_int": 19
    },
    "count": 3,
    "inrank": true
@@ -1433,7 +1435,7 @@
     }
    ],
    "first": "00:10",
-   "last": "16:10",
+   "last": "17:10",
    "best": 2,
    "hours": [
     "00:10",
@@ -1444,15 +1446,16 @@
     "05:10",
     "06:10",
     "07:10",
-    "16:10"
+    "16:10",
+    "17:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 2,
-    "nate_int": 4
+    "nate_pop": 3,
+    "nate_int": 2
    },
    "count": 2,
    "inrank": true
@@ -1522,7 +1525,7 @@
     }
    ],
    "first": "00:10",
-   "last": "16:10",
+   "last": "17:10",
    "best": 2,
    "hours": [
     "00:10",
@@ -1537,15 +1540,15 @@
     "14:00",
     "14:08",
     "15:08",
-    "16:10"
+    "16:10",
+    "17:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 30,
-    "nate_int": 22
+    "nate_int": 24
    },
    "count": 3,
    "inrank": true
@@ -1662,11 +1665,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 32
-   },
+   "now": {},
    "count": 6,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c31",
@@ -2167,7 +2168,7 @@
     }
    ],
    "first": "07:10",
-   "last": "16:10",
+   "last": "17:10",
    "best": 1,
    "hours": [
     "07:10",
@@ -2180,15 +2181,15 @@
     "14:00",
     "14:08",
     "15:08",
-    "16:10"
+    "16:10",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 27
+    "nate_int": 35
    },
    "count": 1,
    "inrank": true
@@ -2380,7 +2381,7 @@
     }
    ],
    "first": "09:08",
-   "last": "16:10",
+   "last": "17:10",
    "best": 3,
    "hours": [
     "09:08",
@@ -2391,14 +2392,15 @@
     "14:00",
     "14:08",
     "15:08",
-    "16:10"
+    "16:10",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 16,
+    "nate_pop": 22,
     "nate_int": 21
    },
    "count": 2,
@@ -2445,11 +2447,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 44
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c53",
@@ -2468,7 +2468,7 @@
     }
    ],
    "first": "09:08",
-   "last": "16:10",
+   "last": "17:10",
    "best": 14,
    "hours": [
     "09:08",
@@ -2479,15 +2479,16 @@
     "14:00",
     "14:08",
     "15:08",
-    "16:10"
+    "16:10",
+    "17:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 29,
-    "nate_int": 25
+    "nate_pop": 30,
+    "nate_int": 28
    },
    "count": 1,
    "inrank": true
@@ -2509,7 +2510,7 @@
     }
    ],
    "first": "10:08",
-   "last": "16:10",
+   "last": "17:10",
    "best": 2,
    "hours": [
     "10:08",
@@ -2519,15 +2520,16 @@
     "14:00",
     "14:08",
     "15:08",
-    "16:10"
+    "16:10",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 17,
-    "nate_int": 18
+    "nate_pop": 20,
+    "nate_int": 17
    },
    "count": 1,
    "inrank": true
@@ -2549,7 +2551,7 @@
     }
    ],
    "first": "10:08",
-   "last": "16:10",
+   "last": "17:10",
    "best": 3,
    "hours": [
     "10:08",
@@ -2559,14 +2561,15 @@
     "14:00",
     "14:08",
     "15:08",
-    "16:10"
+    "16:10",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 30
+    "nate_int": 29
    },
    "count": 1,
    "inrank": true
@@ -2634,7 +2637,7 @@
     }
    ],
    "first": "10:08",
-   "last": "16:10",
+   "last": "17:10",
    "best": 14,
    "hours": [
     "10:08",
@@ -2644,7 +2647,8 @@
     "14:00",
     "14:08",
     "15:08",
-    "16:10"
+    "16:10",
+    "17:10"
    ],
    "srcs": [
     "nate_int",
@@ -2710,7 +2714,7 @@
     }
    ],
    "first": "11:08",
-   "last": "16:10",
+   "last": "17:10",
    "best": 8,
    "hours": [
     "11:08",
@@ -2719,14 +2723,15 @@
     "14:00",
     "14:08",
     "15:08",
-    "16:10"
+    "16:10",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 23,
+    "nate_pop": 21,
     "nate_int": 13
    },
    "count": 2,
@@ -2736,36 +2741,46 @@
    "id": "c60",
    "title": "'1월 결혼' 30기 옥순, 순백의 웨딩드레스 자태…♥영수 또 반하겠네 [★해...",
    "titles": [
-    "'1월 결혼' 30기 옥순, 순백의 웨딩드레스 자태…♥영수 또 반하겠네 [★해..."
+    "'1월 결혼' 30기 옥순, 순백의 웨딩드레스 자태…♥영수 또 반하겠네 [★해...",
+    "\"北 김정은 결혼 아님\"…'무한도전' 주모 심정은, 웨딩드레스 입었다 [스타..."
    ],
    "links": [
-    "https://news.nate.com/view/20261214n04609"
+    "https://news.nate.com/view/20261214n04609",
+    "https://news.nate.com/view/20261214n25924"
    ],
    "articles": [
     {
      "title": "'1월 결혼' 30기 옥순, 순백의 웨딩드레스 자태…♥영수 또 반하겠네 [★해...",
      "link": "https://news.nate.com/view/20261214n04609",
      "media": "엑스포츠뉴스"
+    },
+    {
+     "title": "\"北 김정은 결혼 아님\"…'무한도전' 주모 심정은, 웨딩드레스 입었다 [스타...",
+     "link": "https://news.nate.com/view/20261214n25924",
+     "media": "스타뉴스"
     }
    ],
    "first": "11:08",
-   "last": "15:08",
-   "best": 19,
+   "last": "17:10",
+   "best": 6,
    "hours": [
     "11:08",
     "12:10",
     "13:08",
     "14:00",
     "14:08",
-    "15:08"
+    "15:08",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
-   "now": {},
-   "count": 1,
-   "inrank": false
+   "now": {
+    "nate_pop": 6
+   },
+   "count": 2,
+   "inrank": true
   },
   {
    "id": "c61",
@@ -2884,7 +2899,7 @@
     }
    ],
    "first": "12:10",
-   "last": "16:10",
+   "last": "17:10",
    "best": 1,
    "hours": [
     "12:10",
@@ -2892,15 +2907,16 @@
     "14:00",
     "14:08",
     "15:08",
-    "16:10"
+    "16:10",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 8
+    "nate_pop": 12,
+    "nate_int": 12
    },
    "count": 2,
    "inrank": true
@@ -2922,7 +2938,7 @@
     }
    ],
    "first": "12:10",
-   "last": "16:10",
+   "last": "17:10",
    "best": 5,
    "hours": [
     "12:10",
@@ -2930,14 +2946,15 @@
     "14:00",
     "14:08",
     "15:08",
-    "16:10"
+    "16:10",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 28
+    "nate_int": 39
    },
    "count": 1,
    "inrank": true
@@ -2946,32 +2963,42 @@
    "id": "c66",
    "title": "노사연, '발음 어눌하다' 지적에 해명…\"난청 때문, 베토벤처럼 될까 봐 절...",
    "titles": [
-    "노사연, '발음 어눌하다' 지적에 해명…\"난청 때문, 베토벤처럼 될까 봐 절..."
+    "노사연, '발음 어눌하다' 지적에 해명…\"난청 때문, 베토벤처럼 될까 봐 절...",
+    "노사연, '발음 어눌하다' 지적에 해명…\"청력 문제, 평소에도 보청기 ..."
    ],
    "links": [
-    "https://news.nate.com/view/20261214n10927"
+    "https://news.nate.com/view/20261214n10927",
+    "https://news.nate.com/view/20261214n25829"
    ],
    "articles": [
     {
      "title": "노사연, '발음 어눌하다' 지적에 해명…\"난청 때문, 베토벤처럼 될까 봐 절...",
      "link": "https://news.nate.com/view/20261214n10927",
      "media": "스포츠경향"
+    },
+    {
+     "title": "노사연, '발음 어눌하다' 지적에 해명…\"청력 문제, 평소에도 보청기 ...",
+     "link": "https://news.nate.com/view/20261214n25829",
+     "media": "스타투데이"
     }
    ],
    "first": "12:10",
-   "last": "13:08",
-   "best": 20,
+   "last": "17:10",
+   "best": 4,
    "hours": [
     "12:10",
-    "13:08"
+    "13:08",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
-   "now": {},
-   "count": 1,
-   "inrank": false
+   "now": {
+    "nate_pop": 4
+   },
+   "count": 2,
+   "inrank": true
   },
   {
    "id": "c67",
@@ -2980,13 +3007,17 @@
     "김종현, 에이프릴 이현주와 열애→동거 의혹 터졌다…커플 잠옷부터 집...",
     "아이돌 출신 커플 탄생? 김종현♥이현주 열애설 일파만파…같은 식기·커플...",
     "아이돌 출신 스타 커플 탄생?…김종현·이현주, 열애+동거설→증거 사...",
-    "김종현 이현주, 열애설→동거설 확산…같은 잠옷·식기·문구에 \"확인 중\""
+    "김종현 이현주, 열애설→동거설 확산…같은 잠옷·식기·문구에 \"확인 중\"",
+    "\"알고보니 같은 작품 출연, 이때부터?\" 동거설 터진 김종현·이현주 투...",
+    "김종현·이현주, 열애설 넘어 동거설까지…소속사는 아직 입장 無"
    ],
    "links": [
     "https://news.nate.com/view/20261214n14977",
     "https://news.nate.com/view/20261214n12834",
     "https://news.nate.com/view/20261214n21337",
-    "https://news.nate.com/view/20261214n18305"
+    "https://news.nate.com/view/20261214n18305",
+    "https://news.nate.com/view/20261214n24530",
+    "https://news.nate.com/view/20261214n23089"
    ],
    "articles": [
     {
@@ -3008,27 +3039,38 @@
      "title": "김종현 이현주, 열애설→동거설 확산…같은 잠옷·식기·문구에 \"확인 중\"",
      "link": "https://news.nate.com/view/20261214n18305",
      "media": "스포츠투데이"
+    },
+    {
+     "title": "\"알고보니 같은 작품 출연, 이때부터?\" 동거설 터진 김종현·이현주 투...",
+     "link": "https://news.nate.com/view/20261214n24530",
+     "media": "헤럴드뮤즈"
+    },
+    {
+     "title": "김종현·이현주, 열애설 넘어 동거설까지…소속사는 아직 입장 無",
+     "link": "https://news.nate.com/view/20261214n23089",
+     "media": "티브이데일리"
     }
    ],
    "first": "13:08",
-   "last": "16:10",
+   "last": "17:10",
    "best": 1,
    "hours": [
     "13:08",
     "14:00",
     "14:08",
     "15:08",
-    "16:10"
+    "16:10",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
-    "nate_int": 3
+    "nate_pop": 2,
+    "nate_int": 5
    },
-   "count": 4,
+   "count": 6,
    "inrank": true
   },
   {
@@ -3048,22 +3090,23 @@
     }
    ],
    "first": "13:08",
-   "last": "16:10",
+   "last": "17:10",
    "best": 2,
    "hours": [
     "13:08",
     "14:00",
     "14:08",
     "15:08",
-    "16:10"
+    "16:10",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 14
+    "nate_pop": 19,
+    "nate_int": 22
    },
    "count": 1,
    "inrank": true
@@ -3153,22 +3196,23 @@
     }
    ],
    "first": "13:08",
-   "last": "16:10",
+   "last": "17:10",
    "best": 1,
    "hours": [
     "13:08",
     "14:00",
     "14:08",
     "15:08",
-    "16:10"
+    "16:10",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3,
-    "nate_int": 2
+    "nate_pop": 7,
+    "nate_int": 3
    },
    "count": 6,
    "inrank": true
@@ -3190,21 +3234,22 @@
     }
    ],
    "first": "13:08",
-   "last": "16:10",
+   "last": "17:10",
    "best": 11,
    "hours": [
     "13:08",
     "14:00",
     "14:08",
     "15:08",
-    "16:10"
+    "16:10",
+    "17:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 15,
+    "nate_pop": 18,
     "nate_int": 15
    },
    "count": 1,
@@ -3227,22 +3272,23 @@
     }
    ],
    "first": "13:08",
-   "last": "16:10",
+   "last": "17:10",
    "best": 21,
    "hours": [
     "13:08",
     "14:00",
     "14:08",
     "15:08",
-    "16:10"
+    "16:10",
+    "17:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 26
+    "nate_pop": 28,
+    "nate_int": 27
    },
    "count": 1,
    "inrank": true
@@ -3271,20 +3317,21 @@
     }
    ],
    "first": "14:00",
-   "last": "16:10",
+   "last": "17:10",
    "best": 4,
    "hours": [
     "14:00",
     "14:08",
     "15:08",
-    "16:10"
+    "16:10",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
+    "nate_pop": 10,
     "nate_int": 7
    },
    "count": 2,
@@ -3338,20 +3385,21 @@
     }
    ],
    "first": "14:00",
-   "last": "16:10",
+   "last": "17:10",
    "best": 14,
    "hours": [
     "14:00",
     "14:08",
     "15:08",
-    "16:10"
+    "16:10",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 41
+    "nate_int": 50
    },
    "count": 1,
    "inrank": true
@@ -3361,11 +3409,13 @@
    "title": "우지원, 둘째 딸 한예종 합격…미코 '진' 첫째 우서윤 이어 자식 농사 ...",
    "titles": [
     "우지원, 둘째 딸 한예종 합격…미코 '진' 첫째 우서윤 이어 자식 농사 ...",
-    "우지원, 둘째 딸 한예종 합격…12년 무용 외길 결실"
+    "우지원, 둘째 딸 한예종 합격…12년 무용 외길 결실",
+    "우지원, 둘째 딸 한예종 무용원 합격했다…첫째 '미코 眞' 이어 겹경사"
    ],
    "links": [
     "https://news.nate.com/view/20261214n17471",
-    "https://news.nate.com/view/20261214n16689"
+    "https://news.nate.com/view/20261214n16689",
+    "https://news.nate.com/view/20261214n14164"
    ],
    "articles": [
     {
@@ -3377,24 +3427,30 @@
      "title": "우지원, 둘째 딸 한예종 합격…12년 무용 외길 결실",
      "link": "https://news.nate.com/view/20261214n16689",
      "media": "뉴시스"
+    },
+    {
+     "title": "우지원, 둘째 딸 한예종 무용원 합격했다…첫째 '미코 眞' 이어 겹경사",
+     "link": "https://news.nate.com/view/20261214n14164",
+     "media": "스포츠조선"
     }
    ],
    "first": "15:08",
-   "last": "16:10",
+   "last": "17:10",
    "best": 4,
    "hours": [
     "15:08",
-    "16:10"
+    "16:10",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
-    "nate_int": 11
+    "nate_pop": 26,
+    "nate_int": 20
    },
-   "count": 2,
+   "count": 3,
    "inrank": true
   },
   {
@@ -3414,19 +3470,20 @@
     }
    ],
    "first": "15:08",
-   "last": "16:10",
-   "best": 11,
+   "last": "17:10",
+   "best": 8,
    "hours": [
     "15:08",
-    "16:10"
+    "16:10",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 12
+    "nate_pop": 15,
+    "nate_int": 8
    },
    "count": 1,
    "inrank": true
@@ -3448,18 +3505,19 @@
     }
    ],
    "first": "15:08",
-   "last": "16:10",
+   "last": "17:10",
    "best": 15,
    "hours": [
     "15:08",
-    "16:10"
+    "16:10",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 33
+    "nate_int": 38
    },
    "count": 1,
    "inrank": true
@@ -3491,11 +3549,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 40
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c80",
@@ -3543,16 +3599,19 @@
     }
    ],
    "first": "16:10",
-   "last": "16:10",
+   "last": "17:10",
    "best": 19,
    "hours": [
-    "16:10"
+    "16:10",
+    "17:10"
    ],
    "srcs": [
-    "nate_pop"
+    "nate_pop",
+    "nate_int"
    ],
    "now": {
-    "nate_pop": 19
+    "nate_pop": 23,
+    "nate_int": 30
    },
    "count": 1,
    "inrank": true
@@ -3574,18 +3633,19 @@
     }
    ],
    "first": "16:10",
-   "last": "16:10",
-   "best": 20,
+   "last": "17:10",
+   "best": 13,
    "hours": [
-    "16:10"
+    "16:10",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 23
+    "nate_pop": 13,
+    "nate_int": 16
    },
    "count": 1,
    "inrank": true
@@ -3607,18 +3667,111 @@
     }
    ],
    "first": "16:10",
-   "last": "16:10",
+   "last": "17:10",
    "best": 17,
    "hours": [
-    "16:10"
+    "16:10",
+    "17:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 25,
-    "nate_int": 17
+    "nate_int": 34
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c84",
+   "title": "'몰카 논란' 32기 영수 \"국화, 실제로 사랑했다…결별 의견 존중\" ('촌장엔...",
+   "titles": [
+    "'몰카 논란' 32기 영수 \"국화, 실제로 사랑했다…결별 의견 존중\" ('촌장엔..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261214n26568"
+   ],
+   "articles": [
+    {
+     "title": "'몰카 논란' 32기 영수 \"국화, 실제로 사랑했다…결별 의견 존중\" ('촌장엔...",
+     "link": "https://news.nate.com/view/20261214n26568",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "17:10",
+   "last": "17:10",
+   "best": 25,
+   "hours": [
+    "17:10"
+   ],
+   "srcs": [
+    "nate_pop"
+   ],
+   "now": {
+    "nate_pop": 25
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c85",
+   "title": "블랙 오프숄더 드레스에 직각 어깨 노출…있지 채령, 골든글러브 빛낸 우아...",
+   "titles": [
+    "블랙 오프숄더 드레스에 직각 어깨 노출…있지 채령, 골든글러브 빛낸 우아..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261214n19785"
+   ],
+   "articles": [
+    {
+     "title": "블랙 오프숄더 드레스에 직각 어깨 노출…있지 채령, 골든글러브 빛낸 우아...",
+     "link": "https://news.nate.com/view/20261214n19785",
+     "media": "스포츠서울"
+    }
+   ],
+   "first": "17:10",
+   "last": "17:10",
+   "best": 42,
+   "hours": [
+    "17:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 42
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c86",
+   "title": "수지, 맨발의 뱀파이어…'현혹' 그 자체",
+   "titles": [
+    "수지, 맨발의 뱀파이어…'현혹' 그 자체"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261214n17275"
+   ],
+   "articles": [
+    {
+     "title": "수지, 맨발의 뱀파이어…'현혹' 그 자체",
+     "link": "https://news.nate.com/view/20261214n17275",
+     "media": "뉴스엔"
+    }
+   ],
+   "first": "17:10",
+   "last": "17:10",
+   "best": 47,
+   "hours": [
+    "17:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 47
    },
    "count": 1,
    "inrank": true
@@ -3768,9 +3921,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "17:10",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-14T16:10:46.287962+09:00",
+ "updated": "2026-12-14T17:10:48.377698+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

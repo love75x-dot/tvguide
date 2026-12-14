@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:10:50.219590+09:00",
+ "updated": "2026-12-14T17:10:53.258180+09:00",
  "hot": [
   {
    "name": "넥쏘",
@@ -54,6 +54,24 @@
    "why": []
   },
   {
+   "name": "프리우스",
+   "count": 1,
+   "prev": 0,
+   "rise": -4,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "모델 Y",
+   "count": 1,
+   "prev": 2,
+   "rise": -11,
+   "moto": false,
+   "why": [
+    "보조금"
+   ]
+  },
+  {
    "name": "PV5",
    "count": 1,
    "prev": 3,
@@ -68,24 +86,6 @@
    "count": 1,
    "prev": 21,
    "rise": -19,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "씰",
-   "count": 1,
-   "prev": 0,
-   "rise": null,
-   "moto": false,
-   "why": [
-    "가격 인하"
-   ]
-  },
-  {
-   "name": "카니발",
-   "count": 1,
-   "prev": 1,
-   "rise": -10,
    "moto": false,
    "why": []
   }

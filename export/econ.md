@@ -1,78 +1,75 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-14 16:10 (한국 시간)
+갱신: 2026-12-14 17:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 32곳)
-   - 이상일 용인시장, 경강선 연장 5차 국가 철도 망 신규사업 반영 촉구 https://www.gukjenews.com/news/articleView.html?idxno=3781506
-   - 용인시, 오는 2030년까지 철도 기금 최대 1조 원 조성 추진 https://www.cnbnews.com/news/articleView.html?idxno=1027873
-   - 구리시, 경기도 교통분야 평가 우수 시군 선정…교통신호 제어율 90.4% https://www.newstnt.com/news/articleView.html?idxno=733953
-2. **부동산 호재** (언론사 20곳)
-   - IPARK현대산업개발, 9375억 규모 신월7동 1구역 재개발 수주 http://www.newslock.co.kr/news/articleView.html?idxno=142471
-   - 산곡6 재개발 정비사업 정비기반시설 협력업체 선정 https://www.housingherald.co.kr/news/articleView.html?idxno=63755
-   - 대우건설, 목동8단지·신월시영 재건축 동시 시공...2조4350억원 규모 https://sateconomy.co.kr/news/view/1065593483658717
-3. **정책브리핑** (언론사 3곳)
-   - 국민 눈높이 행정 실현...해경청, 정부혁신 전담팀(TF) 본격 운영 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793675&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-14&endDate=2026-12-14&srchWord=&period=
-   - 한국산업안전보건공단-한국수력원자력(주), 안전문화 확산으로 안전격차 해소 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793673&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-14&endDate=2026-12-14&srchWord=&period=
-   - 공장은 AI를, AI는 투자를 만나다… 판교서 기술·제조·VC 묶은 M.AX 컨퍼런스 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793640&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-14&endDate=2026-12-14&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 30곳)
-   - 윤종오 의원, 건설노동자 휴일·연차 수당 '사후 정산 의무화' 추진 http://www.newscape.co.kr/news/articleView.html?idxno=126529
-   - 전남학생교육 수당 , 학생 직접 사용 비율 9.8%p 상승 https://www.econovill.com/news/articleView.html?idxno=760751
-   - 근속 수당 500원 인상안에…학교비정규직, 충북교육청서 무기한 농성 https://www.jbnews.com/news/articleView.html?idxno=1518319
-5. **수주** (언론사 29곳)
-   - "주말에만 2.4조" 대우건설, 목동8단지·신월시영 재건축 동시 수주…8조... https://www.econovill.com/news/articleView.html?idxno=760766
-   - 대우건설, 주말 새 2조4350억 수주 달성…'목동8단지 & 신월시영 재건축... http://www.sisacast.kr/news/articleView.html?idxno=103173
-   - 대우건설, 목동·신월 재건축 2.4조원 수주…역대 최대 실적 경신 http://www.sisafocus.co.kr/news/articleView.html?idxno=368946
-6. **코스피** (언론사 21곳)
-   - 코스피 1.32% 상승 마감, 코스닥 3.71% 급등 https://www.thereport.co.kr/news/articleView.html?idxno=94375
-   - 외인 매도에 반등 탄력 떨어진 코스피 1% 상승 마감 http://www.inews24.com/view/2037166
-   - ‘코스피 6월이 고점’ 맞힌 그 연구원 이번엔 “ 금리 차 제로 근접, 증시... https://www.munhwa.com/article/11638597?ref=naver
-7. **연장** (언론사 18곳)
-   - 이상일 용인시장, 경강선 연장 5차 국가 철도 망 신규사업 반영 촉구 https://www.gukjenews.com/news/articleView.html?idxno=3781506
-   - 이상일 용인시장 "JTX 지연 대비해 경강선 연장 먼저 추진해야" http://www.enewstoday.co.kr/news/articleView.html?idxno=2504057
-   - 코어라인소프트, 뇌출혈 AI 비 급여 1년 연장…응급의료 사업 확대 https://www.news1.kr/bio/healthcare/6386293
-8. **모두** (언론사 15곳)
-   - SKT·KT·카카오 '모두의 AI' 출격···접근성 확대·실생활 사용 중점 http://www.whitepaper.co.kr/news/articleView.html?idxno=269730
-   - 베일 벗은 '모두의 AI'…전화·TV·카톡으로 국산 AI 대중화 나선다 https://www.ziksir.com/news/articleView.html?idxno=156945
-   - [현장] '콜키지' 묻자 식당에 전화까지…SKT·KT·카카오 '모두의 AI', 챗... https://www.dailian.co.kr/news/view/1727114/?sc=Naver
-9. **스쿨버스 기증** (언론사 7곳)
-   - [ESG] LS, 부탄 중등학교에 스쿨버스 기증…전력 인프라 사업 연계 상생... https://www.joongangenews.com/news/articleView.html?idxno=570866
-   - LS, 부탄 중등학교에 스쿨버스 기증…글로벌 미래세대 후원 지속 http://www.newswatch.kr/news/articleView.html?idxno=82349
-   - [사회공헌 Pick] LS·GS, 부탄 스쿨버스 기증과 연말 이웃사랑 성금 40억... https://www.lcnews.co.kr/news/articleView.html?idxno=213008
-10. **고속도 개통** (언론사 7곳)
-   - 강진-광주 고속도로 24일 개통 …특별이벤트 운영 http://news.lghellovision.net/news/articleView.html?idxno=565913
-   - 강진~광주 고속도로 개통 특별 이벤트 https://www.shinailbo.co.kr/news/articleView.html?idxno=5094974
-   - 광주권∼강진 ‘30분 생활권’···강진∼광주 고속도로 24일 개통 https://www.segye.com/newsView/20261214512624?OutUrl=naver
+1. **도로·교통·철도 호재** (언론사 36곳)
+   - 정선 도심~문화관광지 잇는 683m 연결 도로 내년 준공 추진 https://www.asiatoday.co.kr/kn/view.php?key=20261214010005238
+   - 1천3백억 들인 함안~창원 도로 , 완전 연결은 언제? http://news.lghellovision.net/news/articleView.html?idxno=565949
+   - 경남도, 국도 60호선 칠북~북면 2.3km 구간 개통 식…왕복 4차로 https://www.gukjenews.com/news/articleView.html?idxno=3781520
+2. **부동산 호재** (언론사 26곳)
+   - 유경현 경기도의원, 원도심-신도시를 연계 '교통정책 방향' 제시 http://news.lghellovision.net/news/articleView.html?idxno=565952
+   - 대우건설, 양천구 정비사업 '2.4조' 잭팟…역대 최고 수주실적 경신 https://daily.hankooki.com/news/articleView.html?idxno=1435327
+   - 성남시의회 국민의힘협의회 "분당 재건축 심의 통과했어도 민주당 책임... https://www.m-i.kr/news/articleView.html?idxno=2030823
+3. **월급·생활 속 경제** (언론사 24곳)
+   - 취업비자 최저임금 문턱 대폭 높아진다 https://www.koreatimes.com/article/11635164?utm_source=naver
+   - 수원시, 의료비부터 주거비까지…시민 생활비 부담 낮춘다 https://www.kgnews.co.kr/news/article.html?no=923589
+   - 학교비정규직연대회의, 근속 수당 500원 인상안 반발 무기한 천막농성 돌... https://vop.co.kr/A00001698057.html
+4. **코스피** (언론사 32곳)
+   - 코스피 1.3% 반등…코스닥 3.7% 급등 https://www.kbmaeil.com/article/20261214500610
+   - 코스피 상승폭 축소에 국고채 금리 장기물은 하락(종합) https://www.yna.co.kr/view/AKR20261214144851008?input=1195m
+   - 코스피 중·소형주, 하락장서 버티고 반등장도 대형주 앞질러…반도체... https://www.etoday.co.kr/news/view/2660660
+5. **대우건설** (언론사 21곳)
+   - 대우건설, 양천구 정비사업 '2.4조' 잭팟…역대 최고 수주실적 경신 https://daily.hankooki.com/news/articleView.html?idxno=1435327
+   - 주말에만 '2조원'...대우건설, 목동 신시가지 재건축 첫 수주 http://www.financialreview.co.kr/news/articleView.html?idxno=47123
+   - 대우건설, 목동8단지·신월시영 시공권 동시 확보… 하루 2조원대 성과 https://www.cnbizm.com/news/articleView.html?idxno=324832
+6. **수주** (언론사 21곳)
+   - '국회대로 인접' IPARK현대산업 개발 , 9375억 신월7동 1구역 재 개발 수주 https://www.catchnews.kr/news/articleView.html?idxno=131690
+   - IPARK현대산업개발, 신월7동1구역 재개발 수주…누적 6조 돌파 https://www.mt.co.kr/estate/2026/12/14/2026121415004694312
+   - IPARK현대산업 개발 , 신월7동 1구역 재 개발 수주 https://www.cnbnews.com/news/articleView.html?idxno=1028146
+7. **연장** (언론사 20곳)
+   - 이상일 용인시장 “제5차 국가 철도 망에 경강선 연장 ‘신규사업’ 반드... https://gg.newdaily.co.kr/site/data/html/2026/12/14/2026121450283.html
+   - 인천시, ‘대장홍대선 청라 연장’ 내년에 자체 타당성 조사 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738081&ref=A
+   - [사설] 계양신도시와 '대장홍대선' 연장 https://www.incheonilbo.com/news/articleView.html?idxno=1339332
+8. **철도** (언론사 16곳)
+   - 이상일 용인시장 “제5차 국가 철도 망에 경강선 연장 ‘신규사업’ 반드... https://gg.newdaily.co.kr/site/data/html/2026/12/14/2026121450283.html
+   - 구리시,'2027~2031년 대중교통 5개년' 청사진 제시…' 철도 ·택지개발' 맞... https://www.joongangenews.com/news/articleView.html?idxno=571048
+   - 문경시, 점촌 도심 동서 잇기 위해 철도 4㎞ 교량화 건의 https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094248
+9. **청년** (언론사 15곳)
+   - "정년 늘리면 청년 채용 문 닫혀"…경제6단체, 65세 연장법 강력 반발 https://www.newsis.com/view/NISX20261214_0003908346
+   - 전월세 안정화 대책 연내 발표…공급 확대·청년 월세 지원 유력 https://www.newspim.com/news/view/20261214000939
+   - 정년연장 입법에 재계 반발 최고조…“청년 취업 절벽 온다” https://biz.heraldcorp.com/article/10969091?ref=naver
 
 ## 신청 마감 임박
+- 광주서 강진까지 65분→30분…24일 고속도로 개통 '반값여행' 쏜다 (마감 2027-01-03) http://www.starnewsk.com/news/articleView.html?idxno=62153
 - 중소기업계, 제조기업 AI 전환·기업승계 활성화 추진…군장병 후원활동... (마감 2027-01-06) https://www.webeconomy.co.kr/news/articleView.html?idxno=2413171
 
 ## 최근 24시간 소식
-- 전기차 120만대 시대…“中 공세·충전 적자·안전 불안 '삼중고' 해결해... (etnews.com) https://www.etnews.com/20261214000440
-- 충남대·공주대 통합 신청 안, 충남대 대평의서 '부결' (cctoday.co.kr) https://www.cctoday.co.kr/news/articleView.html?idxno=2242085
-- [뱅크 NOW] KB금융·국민은행·하나금융·우리금융·우리은행 (wikileaks-kr.org) https://www.wikileaks-kr.org/news/articleView.html?idxno=196301
-- 금리 올랐는데 은행주는 왜 내렸나…연준 긴축 우려·주담대 규제 '이중... (newsquest.co.kr) https://www.newsquest.co.kr/news/articleView.html?idxno=307074
-- 4대금융 카드사 CEO 인선 마무리···'경영 안정' 택했지만 과제 산적 (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=162425
-- 대우건설, 목동8단지·신월시영 재건축 동시 시공...2조4350억원 규모 (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065593483658717
-- 코스피 1.32% 상승 마감, 코스닥 3.71% 급등 (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94375
-- [특징주]삼성SDI, 외국인·기관 동반 매수에 6.84% 올라…ESS 기대 (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=932274
-- 외인 매도에 반등 탄력 떨어진 코스피 1% 상승 마감 (inews24.com) http://www.inews24.com/view/2037166
-- 원·달러 환율 , 5.4원 내린 1322.3원 (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=581776&class=18&grp=
-- SKT, 차세대 AI 에이전트 '에이닷올' 15일 출시…내 번호로 대신 전화하... (widedaily.com) https://www.widedaily.com/news/articleView.html?idxno=306395
-- 윤종오 의원, 건설노동자 휴일·연차수당 '사후 정산 의무화' 추진 (newscape.co.kr) http://www.newscape.co.kr/news/articleView.html?idxno=126529
-- 남원시국도 24호선 대강-대산, 안전한 길로 탈바꿈 (domin.co.kr) https://www.domin.co.kr/news/articleView.html?idxno=1578805
-- 이상일 용인시장, 경강선 연장 5차 국가 철도 망 신규사업 반영 촉구 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3781506
-- 여수시의회, '35일간 의사일정 마무리'... 내년도 본예산 등 15건 안건 처... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=519605
-- "주말에만 2.4조" 대우건설, 목동8단지·신월시영 재건축 동시 수주…8조... (econovill.com) https://www.econovill.com/news/articleView.html?idxno=760766
-- [기자수첩] 청년은 왜 서울일까 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261214501130
-- 인천 부평구의회, 기초의회 독립성 보장 ‘지방의회법’ 제정 촉구 (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=923742
-- 유학생 아르바이트 허가 서류, 앱에서 고용주 서명·대학 확인까지 한 ... (platum.kr) https://platum.kr/archives/301052
-- "첨단소재 입은 손흥민 양말 … 세계 32국 수출하죠" (mk.co.kr) https://www.mk.co.kr/article/12233715
-- 중소기업 2027년 경영환경 전망… 수출 양극화·AI 전환·인력 승계 과제 (viva100.com) https://www.viva100.com/article/20261214500928
-- ‘코스피 6월이 고점’ 맞힌 그 연구원 이번엔 “ 금리 차 제로 근접, 증시... (munhwa.com) https://www.munhwa.com/article/11638597?ref=naver
-- 코스피 , 저가매수에 급락 딛고 1.3% 반등…코스닥 3.7%↑(종합) (yna.co.kr) https://www.yna.co.kr/view/AKR20261214135200008?input=1195m
-- 코스피 , 5100선 마감…코스닥 바이오주 중심 강세 (etnews.com) https://www.etnews.com/20261214000438
-- [ZD SW 투데이] 영림원소프트랩, 우수 파트너사 7곳 시상 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261214093634
-- 대구지역 청년여성 AI 인재로 키운다 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=733745
-- 강달러 시대 개막…삼성전자·기아에는 기회, 항공주는 부담 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=513928
-- 日, 38년만에 소비세 인하법 통과... 다카이치 ‘숙원’ 이뤘다 (chosun.com) https://www.chosun.com/international/international_general/2026/12/14/DSNYMN24SRE4XHTEUQW2EYSNSY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- "부장님, 가지 마세요" 정년 65세로 늘어나면 청년들도 이득 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183105
-- 외국인·기관 교차매매…삼전 0.2%↓, 하이닉스 2.2% (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008892284&plink=ORI&cooper=NAVER
+- [업앤다운]보험주 하락 우세…롯데손보 0.19%↑ (nspna.com) https://www.nspna.com/news/?mode=view&newsid=840516
+- 대우건설, 양천구 정비사업 '2.4조' 잭팟…역대 최고 수주실적 경신 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1435327
+- 유경현 경기도의원, 원도심-신도시를 연계 '교통정책 방향' 제시 (lghellovision.net) http://news.lghellovision.net/news/articleView.html?idxno=565952
+- 반도체·조선이 끌고 구인도 늘었다…제조업 고용 4개월째 '플러스' (m-economynews.com) https://www.m-economynews.com/news/article.html?no=74395
+- [유통 브리핑] 배스킨라빈스·동원F&B·오뚜기·롯데웰푸드 (niceeconomy.co.kr) https://www.niceeconomy.co.kr/news/articleView.html?idxno=92312
+- 지지율 최저치 찍은 李...결국 한준호 임명 강행 ‘무리수’ (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03483366645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- '노동 착취 논란' 딛고 복귀 헤이지니, 우울증 진단 고백 [ST 이슈 ] (stoo.com) http://www.stoo.com/article.php?aid=110361015484
+- 2009년생 첫 국민연금 보험료 4만2천원 지원 …사전 신청 10만명 돌파 (kizmom.com) https://www.kizmom.com/news/articleView.html?idxno=114630
+- 류제명 차관 "데이터·클라우드 역량 결집해 AI 3대 강국 도약" (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261214170346
+- 5대 금융 교육세 1.5조, 2배로 '껑충'… 대출금리 에 불똥 튀나 (mt.co.kr) https://www.mt.co.kr/finance/2026/12/14/2026121416095653410
+- "정년 늘리면 청년 채용 문 닫혀"…경제6단체, 65세 연장법 강력 반발 (newsis.com) https://www.newsis.com/view/NISX20261214_0003908346
+- 70년 상장사 막 내리는 유수홀딩스는 어떤 곳… 韓 해운업 격랑의 축 (biz.chosun.com) https://biz.chosun.com/industry/company/2026/12/14/K34NMW3GLFGP7FFIP2XM7NWHUM/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- 교보증권, 내년 목표 올렸다…개점 한 달 압구정센터 '프리미어골드' 전... (wikileaks-kr.org) https://www.wikileaks-kr.org/news/articleView.html?idxno=196304
+- '65세 정년' 수혜 대상은 12%?…경영계 '재고용' 제안 (wolyo.co.kr) https://www.wolyo.co.kr/news/articleView.html?idxno=322119
+- [산업 뉴스브리핑] LS, 부탄 학생들 통학 지원…글로벌 나눔 이어가 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261214500353
+- 씨어스, 호주에 AI 심전도 분석 솔루션 '모비케어' 공급계약 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612140239
+- 감정평가사협회, 손태락 전 한국 부동산 원장 명예회원 위촉 (newspim.com) https://www.newspim.com/news/view/20261214000961
+- 전월세 안정화 대책 연내 발표…공급 확대·청년 월세 지원 유력 (newspim.com) https://www.newspim.com/news/view/20261214000939
+- “금값 급락” 판 뒤집은 월가 보고서 (magazine.hankyung.com) https://magazine.hankyung.com/business/article/202612149129b
+- 유가 떨어지자 증시 날았다 (magazine.hankyung.com) https://magazine.hankyung.com/business/article/202612149112b
+- 정년연장 입법에 재계 반발 최고조…“청년 취업 절벽 온다” (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10969091?ref=naver
+- 처리 미뤄진 건보 특사경…의협 천막농성에 노조 맞불집회 예고 (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/14/2026121416323248280
+- [르포] 정부가 띄운 ‘모두의 AI’… 전화 지연·오답 넘어 이용자 확보... (biz.chosun.com) https://biz.chosun.com/it-science/ict/2026/12/14/WOEJ37UBSVCAJP67EGXJCJ7O7A/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- [데일리픽] 비트코인, 반등분 반납…테슬라 최고가 모델 Y L, 또 인상 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=722417
+- 제천시의회 제10대 첫 행감… 두 배 뛴 사업비·허술한 협약 관리 질타 (jbnews.com) https://www.jbnews.com/news/articleView.html?idxno=1518336
+- 은행 "증권사가 절반", 증권 "순익 반토막"…증안펀드 청구서 싸움 (todayeconomic.com) https://www.todayeconomic.com/news/article.html?no=33259
+- 미국 물가·오라클 실적 앞두고 차별화 장세…"반등탄력 제한" (mt.co.kr) https://www.mt.co.kr/stock/2026/12/14/2026121416385996221
+- K-보안주 질주...안랩 시총 첫 3조원, 엔키화이트햇 공모가 4배 돌파 (thelec.kr) https://www.thelec.kr/news/articleView.html?idxno=66815
+- ‘외톨이’ 국민연금 ···금융기관 집적화 시너지 ‘기대’ (jjan.kr) https://www.jjan.kr/article/20261214500463
+- LS, 부탄 학교에 스쿨버스 기증…학생 통학환경 개선 지원 (intn.co.kr) https://www.intn.co.kr/news/articleView.html?idxno=3000960

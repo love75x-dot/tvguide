@@ -1,10 +1,58 @@
 {
- "updated": "2026-12-15T07:17:25.026251+09:00",
+ "updated": "2026-12-15T08:08:41.498088+09:00",
  "all": [
+  {
+   "name": "해킹",
+   "count": 56,
+   "items": [
+    {
+     "title": "금감원, '디지털금융보안국' 신설 추진…AI 해킹· 보안 취약점 전담",
+     "link": "https://www.etnews.com/20261215000024",
+     "t": "2026-12-15T08:11:00+09:00",
+     "by": "etnews.com"
+    },
+    {
+     "title": "고삐 풀린 AI 해킹…美 NASA 등 80곳 덮쳤다",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174028",
+     "t": "2026-12-15T08:10:00+09:00",
+     "by": "choicenews.co.kr"
+    },
+    {
+     "title": "메타 페이스북·인스타 3시간 반 장애, 해킹 아닌 내부 시스템 문제…광...",
+     "link": "https://www.wikitree.co.kr/articles/1183262",
+     "t": "2026-12-15T08:08:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "한미약품 해킹 으로 개인정보 유출 …주민등록번호·계좌번호·건강 및 의...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210239",
+     "t": "2026-12-15T08:02:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "법무부 출입국 관련 홈페이지 3곳 해킹 공격…외국인 약 1만2천명 개인 정...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210238",
+     "t": "2026-12-15T07:58:00+09:00",
+     "by": "dailysecu.com"
+    }
+   ]
+  },
   {
    "name": "개인정보 유출",
    "count": 26,
    "items": [
+    {
+     "title": "한미약품 해킹 으로 개인정보 유출 …주민등록번호·계좌번호·건강 및 의...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210239",
+     "t": "2026-12-15T08:02:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "한미약품그룹 해킹 파문…고객·주주·임직원 개인정보 유출",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424126",
+     "t": "2026-12-15T07:48:00+09:00",
+     "by": "medipana.com"
+    },
     {
      "title": "법무부마저 해킹 에 뚫렸다…외국인 1만2000명 개인정보 유출",
      "link": "https://www.geconomy.co.kr/news/article.html?no=326924",
@@ -22,90 +70,42 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3457504",
      "t": "2026-12-14T22:42:00+09:00",
      "by": "newscj.com"
-    },
-    {
-     "title": "[유교경영리포트] 코웨이 고객 7만8,000명 개인정보 유출 … 정보 보호 투...",
-     "link": "https://www.cfnews.kr/news/article.html?no=114252",
-     "t": "2026-12-14T22:38:00+09:00",
-     "by": "cfnews.kr"
-    },
-    {
-     "title": "K-ETA 개인정보 유출…수집 항목?",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300875",
-     "t": "2026-12-14T21:58:00+09:00",
-     "by": "topstarnews.net"
-    }
-   ]
-  },
-  {
-   "name": "해킹",
-   "count": 48,
-   "items": [
-    {
-     "title": "법무부마저 해킹 에 뚫렸다…외국인 1만2000명 개인정보 유출",
-     "link": "https://www.geconomy.co.kr/news/article.html?no=326924",
-     "t": "2026-12-15T07:20:00+09:00",
-     "by": "geconomy.co.kr"
-    },
-    {
-     "title": "美 정부기관 80여곳 무더기 해킹…핵 연구시설도 공격 대상",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124167",
-     "t": "2026-12-15T07:18:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "NASA·에너지부 등 80여곳 'AI 해킹'…\"MS 취약점 악용에 인증정보 탈취...",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889260",
-     "t": "2026-12-15T07:18:00+09:00",
-     "by": "gokorea.kr"
-    },
-    {
-     "title": "금감원, 금융 보안 전담국 신설 추진…해킹 예방 강화",
-     "link": "http://www.fins.co.kr/news/articleView.html?idxno=110961",
-     "t": "2026-12-15T07:14:00+09:00",
-     "by": "fins.co.kr"
-    },
-    {
-     "title": "해커 2명에 뚫린 美 정부망⋯NASA 등 80여곳 AI 해킹",
-     "link": "https://www.etoday.co.kr/news/view/2660766",
-     "t": "2026-12-15T07:14:00+09:00",
-     "by": "etoday.co.kr"
     }
    ]
   },
   {
    "name": "모두",
-   "count": 44,
+   "count": 42,
    "items": [
     {
-     "title": "오늘 '모두의 AI' 첫 선…SKT·KT·카카오 맞대결",
-     "link": "https://biz.sbs.co.kr/article_hub/20000352744?division=NAVER",
-     "t": "2026-12-15T06:59:00+09:00",
-     "by": "biz.sbs.co.kr"
+     "title": "\"노타, '모두의 AI ' 이후 수주 기대감 전망…목표가↑\"-NH",
+     "link": "https://www.hankyung.com/article/2026121598166",
+     "t": "2026-12-15T08:07:00+09:00",
+     "by": "hankyung.com"
     },
     {
-     "title": "전화로 기차표 예매·카톡으로 복지혜택 안내.. 오늘부터 '모두의 AI ' 시...",
-     "link": "https://www.jibs.co.kr/news/articles/articlesDetail/68658?feed=na",
-     "t": "2026-12-15T06:55:00+09:00",
-     "by": "jibs.co.kr"
+     "title": "[키-리포트] NH \"노타, 모두의 AI 로 알려질 경쟁력\"",
+     "link": "http://www.newsdream.kr/news/articleView.html?idxno=124358",
+     "t": "2026-12-15T08:04:00+09:00",
+     "by": "newsdream.kr"
     },
     {
-     "title": "'모두의 AI ' 오늘 출시 ‥누구나 쉽게 무료로",
-     "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10000567_37012.html",
-     "t": "2026-12-15T06:48:00+09:00",
-     "by": "imnews.imbc.com"
+     "title": "[이슈 분석] '모두의 AI ' 시대 개막… 대국민 AI 실험, 관건은 '완결성과...",
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029006",
+     "t": "2026-12-15T08:00:00+09:00",
+     "by": "nbntv.co.kr"
     },
     {
-     "title": "“모두의 AI , 안정·안전 최우선”…대국민 AI 에이전트 시대 개막 [종합]",
-     "link": "https://www.ddaily.co.kr/page/view/2026121417230683071",
-     "t": "2026-12-15T06:29:00+09:00",
-     "by": "ddaily.co.kr"
+     "title": "NH투자증권 \"노타, '모두의 AI ' 출시 로 수주 기대감 확대…목표가↑\"",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=144099",
+     "t": "2026-12-15T07:52:00+09:00",
+     "by": "popcornnews.net"
     },
     {
-     "title": "정부, '모두의 AI' 15일 출범···SKT·KT·카카오 3종 서비스 개시",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42253",
-     "t": "2026-12-15T06:08:00+09:00",
-     "by": "globale.co.kr"
+     "title": "'모두의 AI ' 정식 출시 ...전화·예약·공공민원까지",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789786",
+     "t": "2026-12-15T07:50:00+09:00",
+     "by": "slist.kr"
     }
    ]
   },
@@ -146,9 +146,63 @@
    ]
   },
   {
-   "name": "에이전트",
-   "count": 21,
+   "name": "보안",
+   "count": 26,
    "items": [
+    {
+     "title": "금감원, '디지털금융보안국' 신설 추진…AI 해킹· 보안 취약점 전담",
+     "link": "https://www.etnews.com/20261215000024",
+     "t": "2026-12-15T08:11:00+09:00",
+     "by": "etnews.com"
+    },
+    {
+     "title": "집 주소에 공동현관 비번까지 '줄줄'…유통가 보안 '빨간불'",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=731868",
+     "t": "2026-12-15T08:04:00+09:00",
+     "by": "cstimes.com"
+    },
+    {
+     "title": "월가 덮친 ‘AI 해킹 공포’…은행·연금 뚫리자 보안 비용 ‘눈덩이’",
+     "link": "https://www.g-enews.com/view.php?ud=202612150744498822e250e8e188_1",
+     "t": "2026-12-15T07:56:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "대웅 이어 한미약품그룹도 해킹 피해…제약업계 보안 비상",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612150008",
+     "t": "2026-12-15T07:54:00+09:00",
+     "by": "sentv.co.kr"
+    },
+    {
+     "title": "반도체 떠난 자리…로봇→지주→보안 테마주 '급등'",
+     "link": "https://view.asiae.co.kr/article/2026121416074794938",
+     "t": "2026-12-15T07:43:00+09:00",
+     "by": "view.asiae.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "에이전트",
+   "count": 20,
+   "items": [
+    {
+     "title": "구글, AI '제미나이 에이전트' 무료 출시 …韓 포함 4개국 먼저",
+     "link": "https://www.news1.kr/it-science/internet-platform/6386718",
+     "t": "2026-12-15T08:02:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "안방까지 들어온 글로벌 AI 비서..구글, 국내서 ‘제미나이 에이전트’...",
+     "link": "https://kpenews.com/View.aspx?No=4358366",
+     "t": "2026-12-15T07:46:00+09:00",
+     "by": "kpenews.com"
+    },
+    {
+     "title": "구글, 오픈 AI ·메타 이어 에이전트 출시 …'모두의 AI ' 공개일 상륙",
+     "link": "https://www.etnews.com/20261215000018",
+     "t": "2026-12-15T07:35:00+09:00",
+     "by": "etnews.com"
+    },
     {
      "title": "김재섭, AI 에이전트 규제 불확실성 걷어낸다…'최장 3년 시범운영 특례...",
      "link": "https://www.apnews.kr/news/articleView.html?idxno=3054161",
@@ -160,60 +214,6 @@
      "link": "https://hbnpress.com/news/view/1065563381130377",
      "t": "2026-12-15T06:56:00+09:00",
      "by": "hbnpress.com"
-    },
-    {
-     "title": "“모두의 AI , 안정·안전 최우선”…대국민 AI 에이전트 시대 개막 [종합]",
-     "link": "https://www.ddaily.co.kr/page/view/2026121417230683071",
-     "t": "2026-12-15T06:29:00+09:00",
-     "by": "ddaily.co.kr"
-    },
-    {
-     "title": "구글 개인용 AI 에이전트, 무료로 선보여...한국 미국 캐나다 호주 등 4...",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=2026121506013887672aaae0046f_30",
-     "t": "2026-12-15T06:08:00+09:00",
-     "by": "beyondpost.co.kr"
-    },
-    {
-     "title": "AI 에이전트 대전이 놓치고 있는 선제적 경제의 역설 [이승현의 AI 네이...",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003299",
-     "t": "2026-12-15T06:00:00+09:00",
-     "by": "it.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "보안",
-   "count": 21,
-   "items": [
-    {
-     "title": "금감원, 금융 보안 전담국 신설 추진…해킹 예방 강화",
-     "link": "http://www.fins.co.kr/news/articleView.html?idxno=110961",
-     "t": "2026-12-15T07:14:00+09:00",
-     "by": "fins.co.kr"
-    },
-    {
-     "title": "美 核 연구시설·연방법원까지 뚫렸다… MS 보안 구멍 노린 무더기 AI 공...",
-     "link": "https://biz.chosun.com/international/international_economy/2026/12/15/OGVNT2UP6BHXXKEEK6P5BVXE2Y/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-15T07:13:00+09:00",
-     "by": "biz.chosun.com"
-    },
-    {
-     "title": "BNP파리바카디프생명도 고객 정보 유출 …한국투자금융 인수 앞두고 보안...",
-     "link": "https://www.geconomy.co.kr/news/article.html?no=326923",
-     "t": "2026-12-15T07:06:00+09:00",
-     "by": "geconomy.co.kr"
-    },
-    {
-     "title": "삼성전자·SK하이닉스, 해킹 위협 속 갈린 보안 인력…'외주 확대 vs 동...",
-     "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315332",
-     "t": "2026-12-15T07:00:00+09:00",
-     "by": "fetv.co.kr"
-    },
-    {
-     "title": "“ 해킹 막아야 팔린다”⋯ 삼성 ‘녹스’ vs LG ‘쉴드’, 가전 보안 경...",
-     "link": "https://www.viva100.com/article/20261214500733",
-     "t": "2026-12-15T06:40:00+09:00",
-     "by": "viva100.com"
     }
    ]
   }

@@ -1,17 +1,17 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-15 07:17 (한국 시간)
+갱신: 2026-12-15 08:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 232건)
-- **난방** (계절 살림, 기사 56건) · 많이 다룬 방향: 주의, 절약
+- **난방** (계절 살림, 기사 55건) · 많이 다룬 방향: 주의, 절약
 - **관리비** (생활비·절약, 기사 17건)
 - **에너지바우처** (생활비·절약, 기사 8건)
 - **전기요금** (생활비·절약, 기사 7건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의, 절약
 - **조명** (인테리어·가구, 기사 6건) · 많이 다룬 방향: 방법
 - **보일러** (계절 살림, 기사 5건) · 많이 다룬 방향: 주의, 절약, 방법
-- **가습기** (계절 살림, 기사 4건)
 - **트리** (인테리어·가구, 기사 4건) · 많이 다룬 방향: 절약
-- **곰팡이** (청소·세탁, 기사 3건) · 많이 다룬 방향: 주의
+- **가습기** (계절 살림, 기사 3건)
+- **곰팡이** (청소·세탁, 기사 2건) · 많이 다룬 방향: 주의
 - **수납** (정리·수납, 기사 2건)
 - **절약** (생활비·절약, 기사 2건) · 많이 다룬 방향: 절약
 - **정리** (정리·수납, 기사 2건)
@@ -33,6 +33,10 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 경북도의회 기획경제위, 예산 집행 점검부터 산업현장까지 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3781914
+- 집에서 담그던 김치가 세계인 식탁에…대상 '종가' 40년 도전기 (dailian.co.kr) https://www.dailian.co.kr/news/view/1727055/?sc=Naver
+- 영국 대형 가구매장서 열린 42.195㎞ 이색 마라톤 대회 [잇슈 SNS] (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738781&ref=A
+- 창원 진해서 제5회 장애인 어울림 김장 나눔 성료 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3086928
 - [건강꿀팁] 겨울 '노로바이러스' 구토 설사 탈수 증상과 진료 기준 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183250
 - 김장 으로 전한 한국의 정(情)…베이징 유학생·외국인 청년 함께 김치 ... (dongponews.net) https://www.dongponews.net/news/articleView.html?idxno=62283
 - [택스 트렌드]②다주택자만의 고민? 집 한 채라도 '팔까' (taxwatch.co.kr) https://www.taxwatch.co.kr/article/tax/2026/12/14/0003/naver
@@ -49,7 +53,3 @@
 - [위키꿀팁] 성탄절 스테이크 굽는 온도, '63도'와 3분 휴지 안전 기준 확... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183212
 - 전문가들 “G20 계기로 에너지·AI 협력 넓혀야”…미한 SMR·반도체 협력... (voakorea.com) https://www.voakorea.com/a/8234805.html
 - 신정2동 온동네봉사단, 취약계층 김장 나눔 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075168
-- "울산 산업용 전기요금 인하땐 年 최대 4561억 절감" (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075194
-- 스마일게이트, '이클립스: 더 어웨이크닝' 100일 기념 김장 나눔 캠페인... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3172291
-- [위키 꿀팁 ] '프라이팬'을 조명에 비춰 보세요…새로 사야 할 때가 보입... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183197
-- 울산서부라이온스클럽, 김장 김치 28박스 나눔 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589017

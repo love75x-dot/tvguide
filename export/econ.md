@@ -1,79 +1,79 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-15 07:17 (한국 시간)
+갱신: 2026-12-15 08:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 33곳)
-   - 구자열 시장 “원주의 교통 지도를 바꾸는 뜻깊은 성과” https://www.sportsseoul.com/news/read/1656540?ref=naver
-   - 오세훈 “ 철도 지하화만 답 아냐” 서울역 넓혀 쓰는 법 제안 [집슐랭] https://www.sedaily.com/article/20126631?ref=naver
-   - 관악구, 난곡·신림 교통 불편 해소 역량 집중…“3개 지자체장과 공동... https://www.munhwa.com/article/11638679?ref=naver
-2. **부동산 호재** (언론사 9곳)
-   - 신가동 재개발 , 이달 29일 시공자 총회… 삼성 14조원 돌파 임박 https://www.arunews.com/news/articleView.html?idxno=70748
-   - 부산 공공 재개발 문턱 낮춘다…조례안 상임위 통과 https://www.mhns.co.kr/news/articleView.html?idxno=772686
-   - 동대문구, 용두·신설동 5개 정비사업지 공정 점검...행정 지원 방안 논... https://hbnpress.com/news/view/1065563155480984
-3. **정책브리핑** (언론사 4곳)
-   - 산불 전문교관 120명 양성… 전국 7,700여 명 교육 나선다 소방청, 봄철 산불 대비 이어가기(릴레이) 교육 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793740&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-15&endDate=2026-12-15&srchWord=&period=
-   - 2026 정부 초청 외국인 장학생 송년의 밤 개최 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793739&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-15&endDate=2026-12-15&srchWord=&period=
-   - 인공지능(AI) 기술로 세상을 이롭게, 디지털새싹 문제해결 경진대회 성황리에 마쳐 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793738&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-15&endDate=2026-12-15&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 22곳)
+1. **도로·교통·철도 호재** (언론사 34곳)
+   - 부천시의회 도시교통위, 행정사무감사 마무리 https://www.gukjenews.com/news/articleView.html?idxno=3781957
+   - 놀유니버스, NOL에 K-MaaS 연계… 철도 단독 예매 지원 https://www.pinpointnews.co.kr/news/articleView.html?idxno=514105
+   - 원주시 GTX-D 원주 연결, 제5차 광역 교통계획안 '반영'…신규 사업 포함 https://www.gukjenews.com/news/articleView.html?idxno=3782030
+2. **부동산 호재** (언론사 22곳)
+   - 충정로 사옥 재개발 앞두고…김어준 딴지그룹, 아현동 땅 145억 매입 https://www.hankyung.com/article/2026121598367
+   - 올림픽선수촌 재건축 , '상가 통합 vs 단독' 정비구역 지정 최대 변수 https://www.newsfreezone.co.kr/news/articleView.html?idxno=724445
+   - 재건축· 재개발 , 현대건설·삼성물산·GS건설 3강 체제 굳어지나 https://news.einfomax.co.kr/news/articleView.html?idxno=4449546
+3. **정책브리핑** (언론사 7곳)
+   - [보도참고] 식약처, 소아 희귀질환 환자 가족과 치료의 희망을 이야기하다 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793742&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-15&endDate=2026-12-15&srchWord=&period=
+   - 연결을 넘어, 새로운 가능성으로! 「민관협력 오픈이노베이션 업무협약 및 성과공유회」 개최 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793741&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-15&endDate=2026-12-15&srchWord=&period=
+   - 백년소상공인의 브랜드 강화와 성장을 위한 지원을 강화합니다. https://www.korea.kr/briefing/actuallyView.do?newsId=148977964
+4. **월급·생활 속 경제** (언론사 18곳)
+   - [카드뉴스] '부부 월급 ' 반드시 합쳐야 할까? https://www.asiatoday.co.kr/kn/view.php?key=20261214000929537
    - [겨울엔 이거지] 찬바람 불 땐 배당주?…‘13월의 월급 ’ 제대로 챙기려... https://www.dailian.co.kr/news/view/1727142/?sc=Naver
    - 나이 50에 9급 합격, 첫 월급 150만원…그가 공무원 된 이유 [이슈픽] https://www.seoul.co.kr/news/society/2026/12/15/20261215500006?wlog_tag3=naver
-   - 카톡서 연말정산 부터 KTX 예매까지…‘톡톡박사’ 출시 https://www.sedaily.com/article/20126585?ref=naver
-5. **급락** (언론사 20곳)
-   - 11월 수입물가, 유가 급락에 전월 대비 4.1%↓ https://www.straightnews.co.kr/news/articleView.html?idxno=317691
-   - 뉴욕증시, 은행·기술주 동반 급락 … 나스닥 1.2%↓ https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550010.html
-   - AI 투자 불안에 금융주까지 휘청…뉴욕증시 1%대 급락 https://www.fnnews.com/news/202612150612318271
-6. **금리** (언론사 20곳)
-   - 뉴욕증시, AI 투자·고 금리 우려 지속…3대지수 1%대 하락(종합) https://www.yna.co.kr/view/AKR20261215011151072?input=1195m
-   - 주식은 마이너스, 이자는 눈덩이…7% 뚫은 마통 금리 , 빚투족 ‘절규’ https://www.dailian.co.kr/news/view/1727083/?sc=Naver
-   - 월가, "내년 S&P500 20% 급등"…AI 둔화·고 금리 우려 속 '랠리 재개' 베... http://www.newsroad.co.kr/news/articleView.html?idxno=69510
-7. **수출물량** (언론사 15곳)
+5. **뉴욕증시** (언론사 21곳)
+   - 뉴욕증시 3대 지수 1%대 하락…엔비디아 3.07%·SK하이닉스 ADR 3.66%↓ http://www.kjdaily.com/article.php?aid=1797289529695456276
+   - 'AI 투자 우려 지속' 뉴욕증시 하락…나스닥 1%↓ http://www.smedaily.co.kr/news/articleView.html?idxno=367510
+   - 강달러에 뉴욕증시도 급락…환율 상승 압력[외환브리핑] https://www.edaily.co.kr/News/Read?newsId=01843366645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+6. **금리** (언론사 23곳)
+   - AI·고 금리 공포에 뉴욕증시 3대 지수 1% 넘게 급락 http://www.newsroad.co.kr/news/articleView.html?idxno=69524
+   - 뉴욕증시, AI 투자·고 금리 우려에 하락 마감...오라클 '호실적' 시간외... http://www.joseilbo.com/news/news_read.php?uid=581804&class=53&grp=
+   - 기업들 돈 벌어도 운영자금 빠듯…고 금리 에 투자 여력까지 위축 https://www.straightnews.co.kr/news/articleView.html?idxno=317688
+7. **급락** (언론사 22곳)
+   - 강달러에 뉴욕증시도 급락…환율 상승 압력[외환브리핑] https://www.edaily.co.kr/News/Read?newsId=01843366645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - AI·고 금리 공포에 뉴욕증시 3대 지수 1% 넘게 급락 http://www.newsroad.co.kr/news/articleView.html?idxno=69524
+   - [오늘의 증시]美 기술주 급락에 코스피 도 하락 출발하나…오라클 호실적... https://www.newsis.com/view/NISX20261215_0003908806
+8. **투자** (언론사 20곳)
+   - 'AI 투자 우려 지속' 뉴욕증시 하락…나스닥 1%↓ http://www.smedaily.co.kr/news/articleView.html?idxno=367510
+   - 뉴욕증시, AI 투자·고 금리 우려에 하락 마감...오라클 '호실적' 시간외... http://www.joseilbo.com/news/news_read.php?uid=581804&class=53&grp=
+   - 기업들 돈 벌어도 운영자금 빠듯…고 금리 에 투자 여력까지 위축 https://www.straightnews.co.kr/news/articleView.html?idxno=317688
+9. **수출물량** (언론사 15곳)
    - 국제유가 급락에 수입물가 4.1%↓…수출물량은 역대 최대 45%↑ http://www.segyebiz.com/newsView/20261214516423?OutUrl=naver
    - 국제유가 급락에 수입물가 4.1% '뚝'...수출물량 증가율 역대 최고 https://www.edaily.co.kr/News/Read?newsId=01305446645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
    - 11월 수입 물가 4.1%↓…수출물량 증가율은 '역대 최대' https://www.newsway.co.kr/news/view?ud=2026121416020757142
-8. **투자 불안** (언론사 7곳)
-   - 'AI 투자 불안' 뉴욕증시, 기술·은행주 동반급락…3대지수 1%대↓ https://www.sidae.com/article/2026121507073854233
-   - [뉴욕증시] 연준 긴축·AI 투자 불안, 금융주까지 휘청···오라클 시간... https://www.seoulfn.com/news/articleView.html?idxno=645788
-   - [뉴욕증시] AI 투자 불안에 1%대 하락, 금융주 '휘청'···오라클 시간... https://www.seoulfn.com/news/articleView.html?idxno=645788
-9. **트럼프** (언론사 12곳)
-   - 트럼프 "이란·우크라 전쟁 끝내야"… 시진핑엔 "내 친구" https://www.newscj.com/news/articleView.html?idxno=3457522
-   - 트럼프 관세 자화자찬에 시진핑 반박...미중 G20서 신경전 https://www.ytn.co.kr/_ln/0104_202612150659043445
-   - 트럼프, G20서 이란·우크라 종전 의지…중국과 원유 정제 협력 희망 https://news.mtn.co.kr/article/2026121506423131128
-10. **반등** (언론사 12곳)
-   - 오라클 실적양호 시간외 반등…은행주, 기술주 하락 https://www.koreareport.co.kr/news/articleView.html?idxno=55939
-   - 미국증시, AI 자금난 우려에 하락…엔비디아 3%↓·오라클 시간외 반등 https://www.topstarnews.net/news/articleView.html?idxno=16300962
-   - 뉴욕증시, 기술주·은행주 약세에 반등 실패-[글로벌 마감 시황] http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612150009&t=NN
+10. **코스피** (언론사 15곳)
+   - [오늘의 투자전략] 코스피 , 美 AI주 약세에 상단 제한 전망⋯비반도체 ... https://www.etoday.co.kr/news/view/2660793
+   - 하나證 "코스피 반등 시도…연말 코스닥 수익률 격차 좁힐 것" https://www.newsis.com/view/NISX20261215_0003908833
+   - [오늘 증시 전망] 코스피 5,130선 회복에도 외국인 매도 지속…미국 생... https://www.upkoreanews.kr/news/articleView.html?idxno=101717
 
 ## 신청 마감 임박
 - 청주시, 생분해성 피복 필름 지원 사업 신청 접수 ⋯내년 1월 15일까지 (마감 2027-01-15) http://www.cctimes.kr/news/articleView.html?idxno=942312
 - [단독] 소상공인 바우처 연장한다… 신청 연말·내년 2월까지 사용 (마감 2027-02-26) https://www.news1.kr/industry/sb-founded/6386171
 
 ## 최근 24시간 소식
-- 산불 전문교관 120명 양성… 전국 7,700여 명 교육 나선다 소방청, 봄철 산불 대비 이어가기(릴레이) 교육 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793740&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-15&endDate=2026-12-15&srchWord=&period=
-- 안전벨트 착용부터 사고 후 구조까지⋯르노 필랑트에 담긴 사람 중심 안... (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=603015
-- 日 제조업 체감경기, 35년 만에 최고… AI 인프라 투자 호황이 상승 견인 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121421252459130c8c1c064d_1
-- 서울 집값 2주 연속 하락에도 전셋값은 96주째 상승 ... 정부, 다음 주 ... (queen.co.kr) http://www.queen.co.kr/news/articleView.html?idxno=467946
-- ‘여행사 대표’ 된 김지수, 직접 발로 뛰며 영업하는 근황 “망해도 후... (osen.co.kr) http://www.osen.co.kr/article/G1112923484
-- 반도체·은행주 털썩…S&P 7000선 붕괴[뉴욕마감] (mt.co.kr) https://www.mt.co.kr/world/2026/12/15/2026121507102424119
-- "AI 잘 쓰면 손해" 시대착오적 근로시간제 (sidae.com) https://www.sidae.com/article/2026121410082299262
-- 'AI 투자 불안' 뉴욕증시, 기술·은행주 동반급락…3대지수 1%대↓ (sidae.com) https://www.sidae.com/article/2026121507073854233
-- 기술·금융株 부진에 주요지수↓…오라클, 장 마감 후 실적 '상회' [뉴욕... (hankyung.com) https://www.hankyung.com/article/2026121597406
-- 오라클 실적양호 시간외 반등…은행주, 기술주 하락 (koreareport.co.kr) https://www.koreareport.co.kr/news/articleView.html?idxno=55939
-- 11월 수입물가, 유가 급락에 전월 대비 4.1%↓ (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=317691
-- 구자열 시장 “원주의 교통 지도를 바꾸는 뜻깊은 성과” (sportsseoul.com) https://www.sportsseoul.com/news/read/1656540?ref=naver
-- 시카고 시, 2027 예산 수정안 공개 (koreadaily.com) https://www.koreadaily.com/article/20261214141206699
-- 증시 오늘 '핫 이슈 '…"국고채 '장단기 금리역전', 주식 투자전략은?" (mbnmoney.mbn.co.kr) http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005984006
-- 2026 정부 초청 외국인 장학생 송년의 밤 개최 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793739&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-15&endDate=2026-12-15&srchWord=&period=
-- 인공지능(AI) 기술로 세상을 이롭게, 디지털새싹 문제해결 경진대회 성황리에 마쳐 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793738&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-15&endDate=2026-12-15&srchWord=&period=
-- 화학물질안전원-한국생명공학연구원, 연구실 화학안전 강화위해 손잡는다 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793737&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-15&endDate=2026-12-15&srchWord=&period=
-- “떼부자 소리는 옛말”…‘버티기’ 급급한 동네 목욕탕들 [다시, 목욕... (dailian.co.kr) https://www.dailian.co.kr/news/view/1725039/?sc=Naver
-- 뉴욕증시, AI 투자·고 금리 우려 지속…3대지수 1%대 하락(종합) (yna.co.kr) https://www.yna.co.kr/view/AKR20261215011151072?input=1195m
-- [겨울엔 이거지] 찬바람 불 땐 배당주?…‘13월의 월급’ 제대로 챙기려... (dailian.co.kr) https://www.dailian.co.kr/news/view/1727142/?sc=Naver
-- AI 경계하던 뉴욕시, AI 덕에 세금 잭팟 (fortunekorea.co.kr) https://www.fortunekorea.co.kr/news/articleView.html?idxno=55117
-- 미국증시, AI 자금난 우려에 하락…엔비디아 3%↓·오라클 시간외 반등 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16300962
-- 뉴욕증시, 은행·기술주 동반 급락 … 나스닥 1.2%↓ (newdaily.co.kr) https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550010.html
-- 트럼프 "이란·우크라 전쟁 끝내야"… 시진핑엔 "내 친구" (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3457522
-- [오늘의 주요일정·15일] 권영진 의원, 긴급구조 위치 측위 체계 혁신 토... (safetimes.co.kr) https://www.safetimes.co.kr/news/articleView.html?idxno=248532
-- 식도염 완치 뒤에도 이어지는 처방…P-CAB '저용량' 경쟁 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026121413005727107
-- '3500만뷰' 이삭토스트 알바 영상에…김어준 "저것보다 못하면 잘려야" (fnnews.com) https://www.fnnews.com/news/202612150635164741
-- 주식은 마이너스, 이자는 눈덩이…7% 뚫은 마통 금리 , 빚투족 ‘절규’ (dailian.co.kr) https://www.dailian.co.kr/news/view/1727083/?sc=Naver
-- 삼전닉스 내년 물량 완판이라더니…AI 투자 '돈줄' 괜찮나 (dailian.co.kr) https://www.dailian.co.kr/news/view/1727149/?sc=Naver
-- 오세훈 “ 철도 지하화만 답 아냐” 서울역 넓혀 쓰는 법 제안 [집슐랭] (sedaily.com) https://www.sedaily.com/article/20126631?ref=naver
+- [보도참고] 식약처, 소아 희귀질환 환자 가족과 치료의 희망을 이야기하다 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793742&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-15&endDate=2026-12-15&srchWord=&period=
+- 연결을 넘어, 새로운 가능성으로! 「민관협력 오픈이노베이션 업무협약 및 성과공유회」 개최 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793741&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-15&endDate=2026-12-15&srchWord=&period=
+- 백년소상공인의 브랜드 강화와 성장을 위한 지원을 강화합니다. (정책브리핑) https://www.korea.kr/briefing/actuallyView.do?newsId=148977964
+- 뉴욕증시 3대 지수 1%대 하락…엔비디아 3.07%·SK하이닉스 ADR 3.66%↓ (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797289529695456276
+- 'AI 투자 우려 지속' 뉴욕증시 하락…나스닥 1%↓ (smedaily.co.kr) http://www.smedaily.co.kr/news/articleView.html?idxno=367510
+- 연말 미룬 IPO 내년으로…‘재수생’ 가세에 공모 경쟁 예고 (etoday.co.kr) https://www.etoday.co.kr/news/view/2660578
+- 강달러 압력에 맞서는 수출업체 네고⋯" 환율 상승 압력 우세" [ 환율 전망... (etoday.co.kr) https://www.etoday.co.kr/news/view/2660772
+- 인천시, 대장홍대선 청라 연장 타당성조사에 3억원 편성 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3781958
+- NOL에서 KTX만 따로 예매 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=760810
+- '대장홍대선 청라 연장' 용역… 자체 타당성 조사 (skbroadband.com) https://news.skbroadband.com/news/articleView.html?idxno=245953
+- 부천시의회 도시교통위, 행정사무감사 마무리 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3781957
+- '中요리사 폭행 사망' 10대, 무죄 주장…美내 혐오 논란 확산 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01856486645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 두나무, 수능 끝난 고3 찾아간다…전국 30개교서 미래 금융 특강 (pointe.co.kr) https://www.pointe.co.kr/news/articleView.html?idxno=89311
+- 미래에셋자산운용, 자산운용사 브랜드평판 2026년 12월...1위 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=20261215080430734446a9e4dd7f_30
+- [중국 비즈니스 트렌드&동향] 담보 대신 토큰 사용량 보는 대출, 베이징... (platum.kr) https://platum.kr/archives/301001
+- 강달러에 뉴욕증시도 급락…환율 상승 압력[외환브리핑] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01843366645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 충정로 사옥 재개발 앞두고…김어준 딴지그룹, 아현동 땅 145억 매입 (hankyung.com) https://www.hankyung.com/article/2026121598367
+- 올림픽선수촌 재건축, '상가 통합 vs 단독' 정비구역 지정 최대 변수 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=724445
+- 스무 살 문턱서 배우는 돈 관리..업비트, 수능 마친 고3 대상 금융특강... (kpenews.com) https://kpenews.com/View.aspx?No=4358389
+- "승용차에 쏠린 전기차 보조금 화물차로 돌려야" (e2news.com) http://www.e2news.com/news/articleView.html?idxno=337113
+- AI·고 금리 공포에 뉴욕증시 3대 지수 1% 넘게 급락 (newsroad.co.kr) http://www.newsroad.co.kr/news/articleView.html?idxno=69524
+- [코인 예측] 비트코인(BTC) ‘4만 달러’ 추락 확률 40%…하루 13%p 상승 (coinreaders.com) http://coinreaders.com/278687
+- 엔비디아 19개월 만에 최저…오라클 실적이 AI주 살릴까[뉴스새벽배송] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01826966645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 비트코인(BTC) ETF 피델리티 독식…블랙록은 14분의 1 (coinreaders.com) http://coinreaders.com/278677
+- AI 대리 상담 급증…은행권, 금융정보 보호에 제동 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=731866
+- "증시 하락 출발 예상…반도체 대형주 매도 압력 확대" (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01833526645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [오늘의 투자전략] 코스피 , 美 AI주 약세에 상단 제한 전망⋯비반도체 ... (etoday.co.kr) https://www.etoday.co.kr/news/view/2660793
+- 650억 달러 안전판…연장할까 종료할까[국민연금 외환스와프 1년]① (etoday.co.kr) https://www.etoday.co.kr/news/view/2660215
+- 日, 소비세 첫 인하에도 '선제 가격 인상·재정 청구서'에 국민 실익↓ (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42259
+- 베일에 싸인 사용액…실제 얼마나 썼을까 [국민연금 외환스와프 1년]③ (etoday.co.kr) https://www.etoday.co.kr/news/view/2660217

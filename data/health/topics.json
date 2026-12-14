@@ -1,16 +1,28 @@
 {
- "updated": "2026-12-14T14:08:26.859111+09:00",
+ "updated": "2026-12-14T15:08:35.811034+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 50,
+   "count": 44,
    "angles": [
     "에 좋은",
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "광주 독감 유행 지속…학령기 청소년 검출률 40%",
+     "link": "http://www.newsmaker.or.kr/news/articleView.html?idxno=187553",
+     "t": "2026-12-14T14:46:00+09:00",
+     "by": "newsmaker.or.kr"
+    },
+    {
+     "title": "독감 의사환자 7~12세 1,000명당 125.9명…학령기 아이들 ‘비상’",
+     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510978970",
+     "t": "2026-12-14T14:10:00+09:00",
+     "by": "medicalworldnews.co.kr"
+    },
     {
      "title": "독감 백신 맞기 늦었다고?…“아직 유행 정점 안 왔다”",
      "link": "https://www.edaily.co.kr/News/Read?newsId=02456726645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
@@ -28,31 +40,25 @@
      "link": "https://www.news1.kr/bio/welfare-medical/6385947",
      "t": "2026-12-14T13:10:00+09:00",
      "by": "news1.kr"
-    },
-    {
-     "title": "독감 과 감기, 어떻게 다를까? … 아이의 열과 기침, 독감 의심 증상 알아...",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145490",
-     "t": "2026-12-14T11:04:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "감기· 독감 잦은 겨울, COPD 악화 주의… 숨차면 폐 기능 확인해야",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71272",
-     "t": "2026-12-14T10:30:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   },
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 23,
+   "count": 24,
    "angles": [
     "에 좋은",
     "먹는 법",
     "효능"
    ],
    "items": [
+    {
+     "title": "당뇨병 진료 환자 409만명… 혈당 넘어 심장·신장 합병증 관리 중요",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612141458219711204ead0791_12",
+     "t": "2026-12-14T15:00:00+09:00",
+     "by": "lawissue.co.kr"
+    },
     {
      "title": "혈당만 낮추는 당뇨병 치료는 옛말…심장·신장까지 지킨다",
      "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/14/20261214500106?wlog_tag3=naver",
@@ -76,11 +82,87 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71394",
      "t": "2026-12-14T12:00:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 15,
+   "angles": [
+    "효능",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "성동구, 내년부터 전 연령 고혈압·당뇨 환자 진료비 연 최대 8만원 지원",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=731801",
+     "t": "2026-12-14T14:20:00+09:00",
+     "by": "cstimes.com"
+    },
+    {
+     "title": "고혈압·당뇨병 진료비 걱정 던다",
+     "link": "https://www.naeil.com/news/read/612269?ref=naver",
+     "t": "2026-12-14T13:02:00+09:00",
+     "by": "naeil.com"
+    },
+    {
+     "title": "고구마, 다이어트 뿐 아니라 고혈압·지방간도 예방효과",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612141212055587",
+     "t": "2026-12-14T12:12:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "고혈압·당뇨 관리로 심근경색·뇌졸중 발생 줄었지만…뇌졸중 치명률은...",
+     "link": "https://www.fnnews.com/news/202612140850304339",
+     "t": "2026-12-14T12:00:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "성동구, 고혈압·당뇨병 의료비 지원 확대… 연령 제한 없이 지원 ,모든...",
+     "link": "https://www.cnbizm.com/news/articleView.html?idxno=324772",
+     "t": "2026-12-14T11:46:00+09:00",
+     "by": "cnbizm.com"
+    }
+   ]
+  },
+  {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 14,
+   "angles": [
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "고양이 건식사료, 탄수화물 원료 따라 단백질 소화율 최대 14%p 차이",
+     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94357",
+     "t": "2026-12-14T14:24:00+09:00",
+     "by": "thereport.co.kr"
+    },
+    {
+     "title": "건강검진 결과지 ‘단백뇨 의심’…단백질 섭취부터 줄여야 할까? [건강...",
+     "link": "https://www.kyeonggi.com/article/20261214580030",
+     "t": "2026-12-14T13:02:00+09:00",
+     "by": "kyeonggi.com"
     },
     {
      "title": "소진 “즐겨 먹는다” 밝힌 ‘파스타’… 단백질은 많고 혈당 지수 낮다",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121400938.html",
      "t": "2026-12-14T11:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "단백질, 언제 얼마나 먹어야 할까 [근거에 기반한 시대건강 120] ?",
+     "link": "https://www.sidae.com/article/2026121311374131512",
+     "t": "2026-12-14T05:11:00+09:00",
+     "by": "sidae.com"
+    },
+    {
+     "title": "“단백질 풍부해 기력 확 살아난다” 이혜정 추천 ‘겨울 보양식’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102408.html",
+     "t": "2026-12-14T02:01:00+09:00",
      "by": "health.chosun.com"
     }
    ]
@@ -88,7 +170,7 @@
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 15,
+   "count": 14,
    "angles": [
     "부작용",
     "먹는 법",
@@ -125,47 +207,6 @@
      "link": "https://view.asiae.co.kr/article/2026121115314742112",
      "t": "2026-12-13T07:03:00+09:00",
      "by": "view.asiae.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 14,
-   "angles": [
-    "효능",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "고혈압·당뇨병 진료비 걱정 던다",
-     "link": "https://www.naeil.com/news/read/612269?ref=naver",
-     "t": "2026-12-14T13:02:00+09:00",
-     "by": "naeil.com"
-    },
-    {
-     "title": "고구마, 다이어트 뿐 아니라 고혈압·지방간도 예방효과",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612141212055587",
-     "t": "2026-12-14T12:12:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "고혈압·당뇨 관리로 심근경색·뇌졸중 발생 줄었지만…뇌졸중 치명률은...",
-     "link": "https://www.fnnews.com/news/202612140850304339",
-     "t": "2026-12-14T12:00:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "성동구, 고혈압·당뇨병 의료비 지원 확대… 연령 제한 없이 지원 ,모든...",
-     "link": "https://www.cnbizm.com/news/articleView.html?idxno=324772",
-     "t": "2026-12-14T11:46:00+09:00",
-     "by": "cnbizm.com"
-    },
-    {
-     "title": "성동구, 고혈압·당뇨병 진료비 지원 연령 제한 없앤다…최대 8만원",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780802",
-     "t": "2026-12-14T10:50:00+09:00",
-     "by": "gukjenews.com"
     }
    ]
   },
@@ -210,55 +251,20 @@
    ]
   },
   {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 13,
-   "angles": [
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "건강검진 결과지 ‘단백뇨 의심’…단백질 섭취부터 줄여야 할까? [건강...",
-     "link": "https://www.kyeonggi.com/article/20261214580030",
-     "t": "2026-12-14T13:02:00+09:00",
-     "by": "kyeonggi.com"
-    },
-    {
-     "title": "소진 “즐겨 먹는다” 밝힌 ‘파스타’… 단백질은 많고 혈당 지수 낮다",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121400938.html",
-     "t": "2026-12-14T11:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "단백질, 언제 얼마나 먹어야 할까 [근거에 기반한 시대건강 120] ?",
-     "link": "https://www.sidae.com/article/2026121311374131512",
-     "t": "2026-12-14T05:11:00+09:00",
-     "by": "sidae.com"
-    },
-    {
-     "title": "“단백질 풍부해 기력 확 살아난다” 이혜정 추천 ‘겨울 보양식’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102408.html",
-     "t": "2026-12-14T02:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "다이어트 중 ‘단백질 셰이크’ 먹는다면… 한수민, “탄수화물 함량부...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102414.html",
-     "t": "2026-12-13T13:01:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 11,
+   "count": 12,
    "angles": [
     "효능",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "\"비만약도 다이어트 \"…'월1회' 개발나선 제약사들",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907943",
+     "t": "2026-12-14T14:30:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "다이어트 중 ‘자꾸 먹고 싶은 사람’, 식욕 조절 돕는 ‘3가지 향’ 맡...",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401476.html",
@@ -282,12 +288,6 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780560",
      "t": "2026-12-13T19:46:00+09:00",
      "by": "gukjenews.com"
-    },
-    {
-     "title": "다이어트 중 ‘단백질 셰이크’ 먹는다면… 한수민, “탄수화물 함량부...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102414.html",
-     "t": "2026-12-13T13:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -335,9 +335,15 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 7,
+   "count": 8,
    "angles": [],
    "items": [
+    {
+     "title": "성동구, 내년부터 전 연령 고혈압·당뇨 환자 진료비 연 최대 8만원 지원",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=731801",
+     "t": "2026-12-14T14:20:00+09:00",
+     "by": "cstimes.com"
+    },
     {
      "title": "고혈압·당뇨 관리로 심근경색·뇌졸중 발생 줄었지만…뇌졸중 치명률은...",
      "link": "https://www.fnnews.com/news/202612140850304339",
@@ -361,12 +367,6 @@
      "link": "https://www.newsway.co.kr/news/view?ud=2026121116014579182",
      "t": "2026-12-13T07:18:00+09:00",
      "by": "newsway.co.kr"
-    },
-    {
-     "title": "비만약 넘어 2형 당뇨 무대로 향한 릴리 파운다요, 노보 오젬픽 알약과...",
-     "link": "https://www.g-enews.com/view.php?ud=20261212064352191fda4f5ab74_1",
-     "t": "2026-12-12T06:58:00+09:00",
-     "by": "g-enews.com"
     }
    ]
   },
@@ -454,42 +454,120 @@
    ]
   },
   {
-   "name": "탈모",
+   "name": "대장암",
    "kind": "질환·증상",
-   "count": 6,
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "지노믹트리, 대장암 보조진단 체외진단검사 '얼리텍 -C' 신의료기술평가...",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=759104",
+     "t": "2026-12-14T14:56:00+09:00",
+     "by": "newsprime.co.kr"
+    },
+    {
+     "title": "온코닉, 근육대사 신약...\"대장암·소세포폐암 모델서 근육량 등 보호\"",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145464",
+     "t": "2026-12-14T09:14:00+09:00",
+     "by": "medisobizanews.com"
+    },
+    {
+     "title": "“3주간 ‘이 주스’ 마셨을 뿐인데 이런 일이”…대장암 진행 신호가 ...",
+     "link": "https://www.sedaily.com/article/20125948?ref=naver",
+     "t": "2026-12-13T07:49:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "대장암 진단부터 회복까지, 용인 지역 완결형 의료체계 구축",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293683&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "t": "2026-12-12T14:31:00+09:00",
+     "by": "ohmynews.com"
+    },
+    {
+     "title": "새로운 혈액검사로 대장암 89% 검출…불필요한 대장내시경 검사 줄일 가...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631170",
+     "t": "2026-12-12T11:48:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "우유",
+   "kind": "식품·제철",
+   "count": 5,
    "angles": [
+    "먹는 법",
+    "에 좋은",
     "효능"
    ],
    "items": [
     {
-     "title": "한독, 굴려 바르는 탈모 치료제 '모두나롤' 출시",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2504004",
-     "t": "2026-12-14T13:59:00+09:00",
-     "by": "enewstoday.co.kr"
+     "title": "초고령사회 속 국산 우유의 가치는···어르신 영양지원부터 사회경제...",
+     "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57461",
+     "t": "2026-12-14T14:44:00+09:00",
+     "by": "enetnews.co.kr"
     },
     {
-     "title": "강스템바이오텍, 모낭 오가노이드 특허 확보…탈모 치료제 개발 시장 공...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01787606645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-14T10:02:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "노년층 우유 섭취 시 직접비용 절감 기대",
+     "link": "http://www.bokuennews.com/news/article.html?no=288611",
+     "t": "2026-12-14T09:50:00+09:00",
+     "by": "bokuennews.com"
     },
     {
-     "title": "\"남성형 탈모 치료, 발모 효과 만큼 가임력·전립선 건강 고려해야\"",
-     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416366",
+     "title": "문 앞에 우유 2개 쌓이면 신고…고독사 예방 나선 유통업계",
+     "link": "https://www.segye.com/newsView/20261214503347?OutUrl=naver",
+     "t": "2026-12-14T09:20:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "[인터뷰] \"우유 넘어 영양을 설계한다\"…서울우유 새 성장동력 '한끼식...",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434268",
      "t": "2026-12-14T06:00:00+09:00",
-     "by": "monews.co.kr"
+     "by": "daily.hankooki.com"
     },
     {
-     "title": "6개월간 빠지던 원형 탈모, ‘이 음식’ 끊었더니 1년 만에 풍성해져",
-     "link": "https://kormedi.com/?p=2922922",
-     "t": "2026-12-12T20:02:00+09:00",
-     "by": "kormedi.com"
+     "title": "일반 우유와 탈지우유, 지방 함량만으로 건강상 이점 판단하기 어려워",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631198",
+     "t": "2026-12-12T15:20:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "쎌바이오텍, 국제 식품 안전 인증 'FSSC 22000' 획득…글로벌 유산균 시장...",
+     "link": "https://www.ajunews.com/view/20261214135207875",
+     "t": "2026-12-14T15:04:00+09:00",
+     "by": "ajunews.com"
     },
     {
-     "title": "샤페론 자회사 니즈테크, 탈모 증상 완화 샴푸 '보엘브 가르디앙' 출시",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124300",
-     "t": "2026-12-11T16:22:00+09:00",
-     "by": "bbsi.co.kr"
+     "title": "쎌바이오텍, 국제 식품 안전 인증…2688억 유산균 수출에 날개",
+     "link": "https://www.dailypharm.com/user/news/345705?REFERER=NP",
+     "t": "2026-12-14T14:44:00+09:00",
+     "by": "dailypharm.com"
+    },
+    {
+     "title": "넘버랩, 올리브오일 유산균 ‘101 다이어트 유산균 겔’ 첫 구매 990원 이...",
+     "link": "https://www.kbsm.net/news/view.php?idx=545790",
+     "t": "2026-12-14T11:00:00+09:00",
+     "by": "kbsm.net"
+    },
+    {
+     "title": "쎌바이오텍, 국제 식품 안전 인증 획득…유산균 수출 확대 추진",
+     "link": "https://www.hankyung.com/article/202612147423i",
+     "t": "2026-12-14T08:49:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "신금주 헥토헬스케어 연구소장 \"체지방 관리+운동 능력까지…유산균 선...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01351366645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-14T08:22:00+09:00",
+     "by": "edaily.co.kr"
     }
    ]
   },
@@ -534,6 +612,46 @@
    ]
   },
   {
+   "name": "탈모",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "한독, 굴려 바르는 탈모 치료제 '모두나롤' 출시",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2504004",
+     "t": "2026-12-14T13:59:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
+    {
+     "title": "강스템바이오텍, 모낭 오가노이드 특허 확보…탈모 치료제 개발 시장 공...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01787606645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-14T10:02:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "\"남성형 탈모 치료, 발모 효과 만큼 가임력·전립선 건강 고려해야\"",
+     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416366",
+     "t": "2026-12-14T06:00:00+09:00",
+     "by": "monews.co.kr"
+    },
+    {
+     "title": "6개월간 빠지던 원형 탈모, ‘이 음식’ 끊었더니 1년 만에 풍성해져",
+     "link": "https://kormedi.com/?p=2922922",
+     "t": "2026-12-12T20:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "샤페론 자회사 니즈테크, 탈모 증상 완화 샴푸 '보엘브 가르디앙' 출시",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124300",
+     "t": "2026-12-11T16:22:00+09:00",
+     "by": "bbsi.co.kr"
+    }
+   ]
+  },
+  {
    "name": "걷기",
    "kind": "운동·생활",
    "count": 4,
@@ -566,38 +684,6 @@
      "link": "https://www.segye.com/newsView/20261207505794?OutUrl=naver",
      "t": "2026-12-12T06:10:00+09:00",
      "by": "segye.com"
-    }
-   ]
-  },
-  {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "온코닉, 근육대사 신약...\"대장암·소세포폐암 모델서 근육량 등 보호\"",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145464",
-     "t": "2026-12-14T09:14:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "“3주간 ‘이 주스’ 마셨을 뿐인데 이런 일이”…대장암 진행 신호가 ...",
-     "link": "https://www.sedaily.com/article/20125948?ref=naver",
-     "t": "2026-12-13T07:49:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "대장암 진단부터 회복까지, 용인 지역 완결형 의료체계 구축",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293683&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "t": "2026-12-12T14:31:00+09:00",
-     "by": "ohmynews.com"
-    },
-    {
-     "title": "새로운 혈액검사로 대장암 89% 검출…불필요한 대장내시경 검사 줄일 가...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631170",
-     "t": "2026-12-12T11:48:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -669,42 +755,6 @@
    ]
   },
   {
-   "name": "우유",
-   "kind": "식품·제철",
-   "count": 4,
-   "angles": [
-    "먹는 법",
-    "에 좋은",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "노년층 우유 섭취 시 직접비용 절감 기대",
-     "link": "http://www.bokuennews.com/news/article.html?no=288611",
-     "t": "2026-12-14T09:50:00+09:00",
-     "by": "bokuennews.com"
-    },
-    {
-     "title": "문 앞에 우유 2개 쌓이면 신고…고독사 예방 나선 유통업계",
-     "link": "https://www.segye.com/newsView/20261214503347?OutUrl=naver",
-     "t": "2026-12-14T09:20:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "[인터뷰] \"우유 넘어 영양을 설계한다\"…서울우유 새 성장동력 '한끼식...",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434268",
-     "t": "2026-12-14T06:00:00+09:00",
-     "by": "daily.hankooki.com"
-    },
-    {
-     "title": "일반 우유와 탈지우유, 지방 함량만으로 건강상 이점 판단하기 어려워",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631198",
-     "t": "2026-12-12T15:20:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "위암",
    "kind": "질환·증상",
    "count": 4,
@@ -739,6 +789,40 @@
    ]
   },
   {
+   "name": "폐렴",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "COPD 환자, 중추신경 진통제 복용 시 폐렴 입원 위험↑",
+     "link": "http://www.medical-tribune.co.kr/news/articleView.html?idxno=216326",
+     "t": "2026-12-14T15:10:00+09:00",
+     "by": "medical-tribune.co.kr"
+    },
+    {
+     "title": "독감 열 내렸는데 다시 오르면…폐렴 신호일 수 있다",
+     "link": "https://www.segye.com/newsView/20261211508162?OutUrl=naver",
+     "t": "2026-12-12T10:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "[박명윤의 건강칼럼] 폐렴, 80세 이상 사망원인 2위 ...목 근육 노화에도...",
+     "link": "http://kor.theasian.asia/archives/424884",
+     "t": "2026-12-12T09:56:00+09:00",
+     "by": "kor.theasian.asia"
+    },
+    {
+     "title": "독감 입원 7년만에 최다…“감염 초기부터 폐렴, 빠르게 중증화”",
+     "link": "https://www.donga.com/news/Society/article/all/20261211/135184736/1",
+     "t": "2026-12-11T18:14:00+09:00",
+     "by": "donga.com"
+    }
+   ]
+  },
+  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 3,
@@ -767,32 +851,6 @@
    ]
   },
   {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "넘버랩, 올리브오일 유산균 ‘101 다이어트 유산균 겔’ 첫 구매 990원 이...",
-     "link": "https://www.kbsm.net/news/view.php?idx=545790",
-     "t": "2026-12-14T11:00:00+09:00",
-     "by": "kbsm.net"
-    },
-    {
-     "title": "쎌바이오텍, 국제 식품 안전 인증 획득…유산균 수출 확대 추진",
-     "link": "https://www.hankyung.com/article/202612147423i",
-     "t": "2026-12-14T08:49:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "신금주 헥토헬스케어 연구소장 \"체지방 관리+운동 능력까지…유산균 선...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01351366645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-14T08:22:00+09:00",
-     "by": "edaily.co.kr"
-    }
-   ]
-  },
-  {
    "name": "칼슘",
    "kind": "영양제",
    "count": 3,
@@ -815,32 +873,6 @@
      "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204300",
      "t": "2026-12-11T15:54:00+09:00",
      "by": "thevaluenews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "폐렴",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "독감 열 내렸는데 다시 오르면…폐렴 신호일 수 있다",
-     "link": "https://www.segye.com/newsView/20261211508162?OutUrl=naver",
-     "t": "2026-12-12T10:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "[박명윤의 건강칼럼] 폐렴, 80세 이상 사망원인 2위 ...목 근육 노화에도...",
-     "link": "http://kor.theasian.asia/archives/424884",
-     "t": "2026-12-12T09:56:00+09:00",
-     "by": "kor.theasian.asia"
-    },
-    {
-     "title": "독감 입원 7년만에 최다…“감염 초기부터 폐렴, 빠르게 중증화”",
-     "link": "https://www.donga.com/news/Society/article/all/20261211/135184736/1",
-     "t": "2026-12-11T18:14:00+09:00",
-     "by": "donga.com"
     }
    ]
   },

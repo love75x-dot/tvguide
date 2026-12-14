@@ -1,50 +1,50 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-14 14:08 (한국 시간)
+갱신: 2026-12-14 15:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 50건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **혈당** (질환·증상, 기사 23건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
-- **치매** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
-- **고혈압** (질환·증상, 기사 14건) · 많이 다룬 방향: 효능, 에 좋은
+- **독감** (질환·증상, 기사 44건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
+- **고혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 효능, 에 좋은
+- **단백질** (영양제, 기사 14건) · 많이 다룬 방향: 먹는 법, 에 좋은
+- **치매** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **감기** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용
-- **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법, 에 좋은
-- **다이어트** (운동·생활, 기사 11건) · 많이 다룬 방향: 효능, 에 좋은
+- **다이어트** (운동·생활, 기사 12건) · 많이 다룬 방향: 효능, 에 좋은
 - **혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은, 먹는 법
-- **당뇨** (질환·증상, 기사 7건)
+- **당뇨** (질환·증상, 기사 8건)
 - **유방암** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
 - **콜레스테롤** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능, 부작용
-- **탈모** (질환·증상, 기사 6건) · 많이 다룬 방향: 효능
+- **대장암** (질환·증상, 기사 5건)
+- **우유** (식품·제철, 기사 5건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
+- **유산균** (영양제, 기사 5건)
 - **커피** (식품·제철, 기사 5건) · 많이 다룬 방향: 에 좋은
-- **걷기** (운동·생활, 기사 4건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
-- **대장암** (질환·증상, 기사 4건)
 
 ## 최근 24시간 건강 소식
-- 대구 서구보건소 AI로 만성질환 관리 혁신 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3086832
-- 디에스엠퍼메니쉬, 한국식품영양과학회 참가..."오메가-3, 심혈관 건강 ... (businesskorea.co.kr) https://www.businesskorea.co.kr/news/articleView.html?idxno=283654
-- 겨울철 유독 손발 시리다면 주목! / 손발 시림에 좋은 음식 과 생활습관 (topclass.chosun.com) http://topclass.chosun.com/news/articleView.html?idxno=37189
-- 40대 이후 백내장, 녹내장 발생하는 이유 / 눈건강 지키는 생활습관 3가... (topclass.chosun.com) http://topclass.chosun.com/news/articleView.html?idxno=37188
-- 디에스엠퍼메니쉬, 한국식품영양과학회 참가해 건강수명 위한 오메가-3... (enetnews.co.kr) https://www.enetnews.co.kr/news/articleView.html?idxno=57456
-- 겨울철 감기 치료 후 나타난 질 가려움…항생제 복용과 질염의 연관성은... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631405
-- 온코닉테라퓨틱스 ‘OCN-501’, 동물실험서 항암 효과 유지·근육 소실 ... (digitalchosun.dizzo.com) http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/14/2026121480110.html
-- 디에스엠퍼메니쉬, 한국식품영양과학회서 오메가-3와 노화 연구 발표 (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=20261214135635243937600e7ec7_23
-- 이재준 수원시장 "생활비 줄여 시민 삶 바꾸겠다"… 주거·건강·일상까... (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294209&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-- 다이어트 중 ‘자꾸 먹고 싶은 사람’, 식욕 조절 돕는 ‘3가지 향’ 맡... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401476.html
-- 코스맥스·로레알, 4년 공동연구로 주름 개선 신소재 'Sweat-X' 개발 (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=906629
-- 메디포스트 "무릎 골관절염 치료제 국내 임상 2b상 신청" (ajunews.com) https://www.ajunews.com/view/20261214135458881
-- "메에~ 새해가 오레오"… 동서식품, 양 그림 새긴 한정판 '오레오 윈터 ... (s-journal.co.kr) https://www.s-journal.co.kr/news/articleView.html?idxno=46302
-- 한독, 굴려 바르는 탈모 치료제 '모두나롤' 출시 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2504004
-- 코스맥스, 로레알과 4년 공동연구 결실…주름 개선 신소재 발굴 (kukinews.com) https://www.kukinews.com/article/view/kuk202612140128?mtm_campaign=naver
-- 코오롱생명과학, J&J 퀵파이어 챌린지 선정···항암 유전자치료제 글... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=162382
-- 서울대 기술창업기업 엔바이오셀, 프리A 투자 유치… 경구용 비만 치료... (gosiweek.com) https://www.gosiweek.com/article/1065589034272830
-- 완주군, 심뇌혈관 질환 예방 캠페인…건강한 식습관 강조 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=97572
-- 오목가슴 ‘늑골 돌출’ 교정 효과 , 3D CT로 세계 첫 정량 입증 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612140135
-- 남긴 재산, 감염병 연구에…신영증권, 고객 유산기부 돕는다 (tf.co.kr) https://news.tf.co.kr/read/economy/2400730.htm
-- 온코닉테라퓨틱스, 신약 후보물질 'OCN-501' 항암제 유발 근육 소실 억제... (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=156860
-- 좋은데이, 창원 주남저수지에 '철새 먹이나눔'…18년째 이어와 (fnnews.com) https://www.fnnews.com/news/202612141342362774
-- 대구 서구보건소, AI 만성질환 관리 선도 보건소 선정 (kbsm.net) https://www.kbsm.net/news/view.php?idx=545882
-- [건강뉴스] 한국건강증진개발원, 인공지능 활용한 지역사회 건강 관리 혁... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158243
-- 항산화 성분 2배 국산 검정콩 ‘소만’…고부가 식품시장 공략 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261214500340
-- 온코닉테라퓨틱스, 'OCN-501' 항암 악액질 근육 소실 억제 확인 (the-stock.kr) https://www.the-stock.kr/news/articleView.html?idxno=34079
-- 일차의료 중심 한의학, 경추 질환 진료 전 과정 아우른 학술교류 장 열려 (akomnews.com) https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=69296
-- “초가공식품 많이 먹더라도, ‘채소 위주’면 괜찮다”… 하버드대 연... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401412.html
-- 대구 서구보건소, AI 만성질환 관리 도입… 'AI 선도 보건소' 선정 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4028961
-- [템터뷰] '보상'에서 ' 예방 '으로...볼트테크 코리아, 보험의 새로운 가치... (techm.kr) https://www.techm.kr/news/articleView.html?idxno=158325
+- 광주 378억 규모 AI 노화산업 실증센터…개소 앞서 기업 임상실증 지원... (aitimes.com) https://www.aitimes.com/news/articleView.html?idxno=218397
+- 강원대병원 조은희 교수, 질병관리청장상 '수상'…심뇌혈관 질환 예방 관... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3781196
+- 비만약 복용자, 하루 800kcal도 못 먹어… 영양소 섭취량 계산해야 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401701.html
+- 평택보건소, 통합건강증진사업 우수기관 선정 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261214500753
+- COPD 환자, 중추신경 진통제 복용 시 폐렴 입원 위험↑ (medical-tribune.co.kr) http://www.medical-tribune.co.kr/news/articleView.html?idxno=216326
+- “47세에 시험관 한 방 성공?”… 한다감, 20대부터 ‘이 음식’ 끊은 덕... (kormedi.com) https://kormedi.com/?p=2923410
+- 쎌바이오텍, 국제 식품 안전 인증 'FSSC 22000' 획득…글로벌 유산균 시장... (ajunews.com) https://www.ajunews.com/view/20261214135207875
+- [건강 365] 갑작스러운 허리 통증 '급성 요추 염좌', 올바른 초기 대처법... (kyosu.net) https://www.kyosu.net/news/articleView.html?idxno=213773
+- 당뇨병 진료 환자 409만명… 혈당 넘어 심장·신장 합병증 관리 중요 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612141458219711204ead0791_12
+- 비욘드메디슨, 디지털치의학회서 턱관절 디지털치료기기 '클릭리스' 선... (etnews.com) https://www.etnews.com/20261214000377
+- 한독, 스테인리스 롤볼 적용 탈모치료제 '모두나롤' 출시 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=731818
+- 지노믹트리, 대장암 보조진단 체외진단검사 '얼리텍 -C' 신의료기술평가... (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=759104
+- "구아바 유래소재로 단백질손상없이 '표정주름' 개선" 코스맥스, 로레알... (catchnews.kr) https://www.catchnews.kr/news/articleView.html?idxno=131671
+- 코스맥스 · 로레알, 4년 연구 결실…안티에이징 신소재 공개 (wemakenews.co.kr) https://wemakenews.co.kr/news/view.php?no=27082
+- 엔바이오셀, 프리A 투자 유치...먹는 펩타이드 약물 제형 연구 속도 (hinews.co.kr) https://www.hinews.co.kr/view.php?ud=2026121414491732199284fa285d_48
+- 함양군, 백일해 확진자 2명 발생…감염 예방 주의 당부 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5094876
+- 코스맥스, 로레알과 4년간 공동 연구…천연 주름 개선 소재 개발 (inthenews.co.kr) https://www.inthenews.co.kr/news/article.html?no=95900
+- 광주 독감 유행 지속…학령기 청소년 검출률 40% (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187553
+- 심근경색·뇌졸중 발생 줄었지만 뇌졸중 치명률 상승…만성질환 관리 확... (idsn.co.kr) https://idsn.co.kr/news/view/1065591341315906
+- 반측성 안면경련 논문 세계 2위·9위… 건국대병원 박관 교수팀 연구 국... (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612140165
+- 쎌바이오텍, 국제 식품 안전 인증…2688억 유산균 수출에 날개 (dailypharm.com) https://www.dailypharm.com/user/news/345705?REFERER=NP
+- 영광군, 마음건강 위기군 조기 발굴…417건 사례관리 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612140168
+- 초고령사회 속 국산 우유의 가치는···어르신 영양지원부터 사회경제... (enetnews.co.kr) https://www.enetnews.co.kr/news/articleView.html?idxno=57461
+- '겨울철 항만 사고 예방 하자' BPA·부산해수청, 안전문화주간 운영 (fnnews.com) https://www.fnnews.com/news/202612141440273318
+- 알레르기약·멀미약 등 항콜린성 약물 누적 사용, 심방세동 위험 최대 ... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631417
+- 평택보건소, '경기도 통합건강증진사업' 우수기관 선정 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=570966
+- 떡볶이·치킨에서 봄나물·사찰요리로…박현자 요리연구가 일본에 전하... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10968659?ref=naver
+- "비만약도 다이어트 "…'월1회' 개발나선 제약사들 (newsis.com) https://www.newsis.com/view/NISX20261214_0003907943
+- '비만 탓'만은 아니었다… 수면무호흡증 유전적 위험 요인 147곳 발견 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71407
+- 포천시보건소, 취약계층 25명 대상 '겨울나기 건강꾸러미 배부사업' 추... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2030770

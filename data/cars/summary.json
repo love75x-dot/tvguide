@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:08:26.859111+09:00",
+ "updated": "2026-12-14T15:08:35.811034+09:00",
  "hot": [
   {
    "name": "넥쏘",
@@ -10,9 +10,17 @@
    "why": []
   },
   {
+   "name": "GV90",
+   "count": 3,
+   "prev": 2,
+   "rise": -15,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "렉스턴",
-   "count": 4,
-   "prev": 47,
+   "count": 2,
+   "prev": 48,
    "rise": -24,
    "moto": false,
    "why": [
@@ -38,14 +46,6 @@
    "why": []
   },
   {
-   "name": "EV5",
-   "count": 2,
-   "prev": 0,
-   "rise": -6,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "모델 3",
    "count": 2,
    "prev": 1,
@@ -62,18 +62,10 @@
    "why": []
   },
   {
-   "name": "GV90",
-   "count": 2,
-   "prev": 2,
-   "rise": -15,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "타스만",
-   "count": 2,
-   "prev": 1,
-   "rise": -4,
+   "name": "싼타페",
+   "count": 1,
+   "prev": 21,
+   "rise": -19,
    "moto": false,
    "why": []
   },
@@ -81,11 +73,19 @@
    "name": "씰",
    "count": 1,
    "prev": 0,
-   "rise": -5,
+   "rise": null,
    "moto": false,
    "why": [
     "가격 인하"
    ]
+  },
+  {
+   "name": "카니발",
+   "count": 1,
+   "prev": 1,
+   "rise": -10,
+   "moto": false,
+   "why": []
   }
  ],
  "calendar": [

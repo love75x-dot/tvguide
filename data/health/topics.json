@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:10:37.510213+09:00",
+ "updated": "2026-12-14T09:08:38.924655+09:00",
  "topics": [
   {
    "name": "독감",
@@ -46,7 +46,7 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 20,
+   "count": 19,
    "angles": [
     "먹는 법",
     "에 좋은",
@@ -88,7 +88,7 @@
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 15,
+   "count": 16,
    "angles": [
     "부작용",
     "먹는 법",
@@ -96,6 +96,12 @@
     "효능"
    ],
    "items": [
+    {
+     "title": "일주일에 한 번이라도 요리했더니…치매 위험에 나타난 변화",
+     "link": "https://zdnet.co.kr/view/?no=20261214083033",
+     "t": "2026-12-14T09:00:00+09:00",
+     "by": "zdnet.co.kr"
+    },
     {
      "title": "하루 4분30초 격하게 움직이면 ‘치매 위험’ 50% ‘뚝’ [ 건강 +]",
      "link": "https://www.segye.com/newsView/20261213507810?OutUrl=naver",
@@ -119,19 +125,13 @@
      "link": "https://view.asiae.co.kr/article/2026121115314742112",
      "t": "2026-12-13T07:03:00+09:00",
      "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "운동 안해도 된다? 하루 2분만 '이것'하면 치매 위험 28% '뚝' [매일비타...",
-     "link": "https://www.imaeil.com/page/view/2026121112503694207",
-     "t": "2026-12-12T18:30:00+09:00",
-     "by": "imaeil.com"
     }
    ]
   },
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 14,
+   "count": 13,
    "angles": [
     "에 좋은",
     "먹는 법"
@@ -166,47 +166,6 @@
      "link": "https://www.thepublic.kr/news/articleView.html?idxno=331120",
      "t": "2026-12-13T09:04:00+09:00",
      "by": "thepublic.kr"
-    }
-   ]
-  },
-  {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 10,
-   "angles": [
-    "효능",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "송년회·신년회 과식·소화불량 이겨낼 다이어트 해법은?",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780560",
-     "t": "2026-12-13T19:46:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "다이어트 중 ‘단백질 셰이크’ 먹는다면… 한수민, “탄수화물 함량부...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102414.html",
-     "t": "2026-12-13T13:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "“못 참을 때마다 마셨다”… ‘37kg 감량’ 풍자의 다이어트 비결",
-     "link": "https://kormedi.com/?p=2922553",
-     "t": "2026-12-13T11:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "송가인 \"배는 없어야 예쁘다\"…공복 다이어트 효과 는",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906366",
-     "t": "2026-12-12T20:19:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "다이어트·건강식 ‘누에콩’ 먹은 아이들⋯황달·콜라색 소변 등 증상...",
-     "link": "https://kormedi.com/?p=2923727",
-     "t": "2026-12-12T18:01:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -249,6 +208,47 @@
    ]
   },
   {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 9,
+   "angles": [
+    "효능",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "송년회·신년회 과식·소화불량 이겨낼 다이어트 해법은?",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780560",
+     "t": "2026-12-13T19:46:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "다이어트 중 ‘단백질 셰이크’ 먹는다면… 한수민, “탄수화물 함량부...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102414.html",
+     "t": "2026-12-13T13:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "“못 참을 때마다 마셨다”… ‘37kg 감량’ 풍자의 다이어트 비결",
+     "link": "https://kormedi.com/?p=2922553",
+     "t": "2026-12-13T11:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "송가인 \"배는 없어야 예쁘다\"…공복 다이어트 효과 는",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906366",
+     "t": "2026-12-12T20:19:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "다이어트·건강식 ‘누에콩’ 먹은 아이들⋯황달·콜라색 소변 등 증상...",
+     "link": "https://kormedi.com/?p=2923727",
+     "t": "2026-12-12T18:01:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "혈압",
    "kind": "질환·증상",
    "count": 9,
@@ -286,6 +286,44 @@
      "link": "https://www.mk.co.kr/article/12226289",
      "t": "2026-12-12T21:01:00+09:00",
      "by": "mk.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [],
+   "items": [
+    {
+     "title": "성동구, 고혈압·당뇨병 의료비 지원 확대…최대 8만원",
+     "link": "https://www.yna.co.kr/view/AKR20261214028300004?input=1195m",
+     "t": "2026-12-14T09:02:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "성동구, 고혈압·당뇨병 환자 진료비 지원 확대…연간 최대 8만원",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094578",
+     "t": "2026-12-14T08:52:00+09:00",
+     "by": "shinailbo.co.kr"
+    },
+    {
+     "title": "성동구, 고혈압·당뇨 진료비 지원 모든 연령 지원…연 최대 8만원",
+     "link": "https://view.asiae.co.kr/article/2026121121535206399",
+     "t": "2026-12-14T06:13:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "고혈압에 고 혈당 …대사증후군 막는 '4가지 습관'",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905978",
+     "t": "2026-12-13T01:01:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "하남시, 내년부터 고혈압·당뇨병 지원 일차의료 지원 전환",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043893",
+     "t": "2026-12-12T13:14:00+09:00",
+     "by": "kihoilbo.co.kr"
     }
    ]
   },
@@ -491,38 +529,6 @@
    ]
   },
   {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "성동구, 고혈압·당뇨 진료비 지원 모든 연령 지원…연 최대 8만원",
-     "link": "https://view.asiae.co.kr/article/2026121121535206399",
-     "t": "2026-12-14T06:13:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "고혈압에 고 혈당 …대사증후군 막는 '4가지 습관'",
-     "link": "https://www.newsis.com/view/NISX20261211_0003905978",
-     "t": "2026-12-13T01:01:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "하남시, 내년부터 고혈압·당뇨병 지원 일차의료 지원 전환",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043893",
-     "t": "2026-12-12T13:14:00+09:00",
-     "by": "kihoilbo.co.kr"
-    },
-    {
-     "title": "하남시, 고혈압·당뇨병 관리체계 2027년부터 전환",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779705",
-     "t": "2026-12-11T19:56:00+09:00",
-     "by": "gukjenews.com"
-    }
-   ]
-  },
-  {
    "name": "우유",
    "kind": "식품·제철",
    "count": 4,
@@ -618,32 +624,6 @@
    ]
   },
   {
-   "name": "마그네슘",
-   "kind": "영양제",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "닥터루템, ‘이시형 박사의 인생 마그네슘 영양제’ 누적 판매 1000만 병...",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612110034",
-     "t": "2026-12-13T09:02:00+09:00",
-     "by": "sentv.co.kr"
-    },
-    {
-     "title": "메디트리, 액상 활력샷 젖산 마그네슘 영양제 출시",
-     "link": "http://www.e2news.com/news/articleView.html?idxno=336956",
-     "t": "2026-12-11T09:06:00+09:00",
-     "by": "e2news.com"
-    },
-    {
-     "title": "닥터루템 '이시형 박사의 인생 마그네슘 영양제', 누적 판매 1,000만 병 ...",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775461",
-     "t": "2026-12-11T09:06:00+09:00",
-     "by": "gukjenews.com"
-    }
-   ]
-  },
-  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 3,
@@ -729,6 +709,32 @@
    ]
   },
   {
+   "name": "유방암",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "에이비엘바이오 ABL103, 유방암 초기 임상서 반응률 75%",
+     "link": "https://www.hankyung.com/article/202612147398i",
+     "t": "2026-12-14T08:42:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "셀트리온, 유럽서 유방암 치료제 ‘허쥬마’ SC 제형 추가 승인 권고",
+     "link": "https://biz.heraldcorp.com/article/10968092?ref=naver",
+     "t": "2026-12-14T07:48:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "[지금, 명의] “유방암, 암은 떼고 가슴은 살려…흉터까지 최소화”",
+     "link": "https://www.sedaily.com/article/20125786?ref=naver",
+     "t": "2026-12-11T18:15:00+09:00",
+     "by": "sedaily.com"
+    }
+   ]
+  },
+  {
    "name": "칼슘",
    "kind": "영양제",
    "count": 3,
@@ -753,34 +759,6 @@
      "link": "https://www.wikitree.co.kr/articles/1182333",
      "t": "2026-12-11T10:34:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "코로나",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "강력 독감·코로나 새 변이 급속 확산… 동시 대유행 우려",
-     "link": "https://www.koreatimes.com/article/11634976?utm_source=naver",
-     "t": "2026-12-11T16:44:00+09:00",
-     "by": "koreatimes.com"
-    },
-    {
-     "title": "노보노디스크, 비만약으로 코로나19 후유증 치료 도전",
-     "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70909",
-     "t": "2026-12-11T09:24:00+09:00",
-     "by": "medicopharma.co.kr"
-    },
-    {
-     "title": "코로나19 백신 배분 시 성별 사망 위험 고려했다면 사망률 격차 줄었을...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630878",
-     "t": "2026-12-11T08:18:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -853,26 +831,6 @@
    ]
   },
   {
-   "name": "유방암",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "셀트리온, 유럽서 유방암 치료제 ‘허쥬마’ SC 제형 추가 승인 권고",
-     "link": "https://biz.heraldcorp.com/article/10968092?ref=naver",
-     "t": "2026-12-14T07:48:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "[지금, 명의] “유방암, 암은 떼고 가슴은 살려…흉터까지 최소화”",
-     "link": "https://www.sedaily.com/article/20125786?ref=naver",
-     "t": "2026-12-11T18:15:00+09:00",
-     "by": "sedaily.com"
-    }
-   ]
-  },
-  {
    "name": "지방간",
    "kind": "질환·증상",
    "count": 2,
@@ -891,6 +849,26 @@
      "link": "https://www.hankookilbo.com/news/article/A2026121110020003832?did=NA",
      "t": "2026-12-11T11:31:00+09:00",
      "by": "hankookilbo.com"
+    }
+   ]
+  },
+  {
+   "name": "코로나",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "강력 독감·코로나 새 변이 급속 확산… 동시 대유행 우려",
+     "link": "https://www.koreatimes.com/article/11634976?utm_source=naver",
+     "t": "2026-12-11T16:44:00+09:00",
+     "by": "koreatimes.com"
+    },
+    {
+     "title": "노보노디스크, 비만약으로 코로나19 후유증 치료 도전",
+     "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70909",
+     "t": "2026-12-11T09:24:00+09:00",
+     "by": "medicopharma.co.kr"
     }
    ]
   },
@@ -947,6 +925,20 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71254",
      "t": "2026-12-13T09:00:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "계란",
+   "kind": "식품·제철",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "장윤주, \"매일 아침의 기록\" 식단 공개…아보카도·사과·계란 담은 건강...",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905931",
+     "t": "2026-12-14T01:30:00+09:00",
+     "by": "newsis.com"
     }
    ]
   }

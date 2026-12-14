@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-14 13:08 (한국 시간)
+갱신: 2026-12-14 14:00 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 216건) · 많이 다룬 방향: 방법
-- **난방** (계절 살림, 기사 66건) · 많이 다룬 방향: 주의, 절약, 방법, 추천
+- **김장** (계절 살림, 기사 220건) · 많이 다룬 방향: 방법
+- **난방** (계절 살림, 기사 68건) · 많이 다룬 방향: 주의, 절약, 방법, 추천
 - **가습기** (계절 살림, 기사 15건)
 - **관리비** (생활비·절약, 기사 13건)
 - **에너지바우처** (생활비·절약, 기사 7건)
@@ -11,11 +11,11 @@
 - **동파** (계절 살림, 기사 3건)
 - **전기요금** (생활비·절약, 기사 3건) · 많이 다룬 방향: 절약
 - **절약** (생활비·절약, 기사 3건) · 많이 다룬 방향: 절약
-- **조명** (인테리어·가구, 기사 3건)
 - **곰팡이** (청소·세탁, 기사 2건)
 - **생활비** (생활비·절약, 기사 2건)
 - **수납** (정리·수납, 기사 2건)
 - **정리** (정리·수납, 기사 2건)
+- **조명** (인테리어·가구, 기사 2건)
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **물티슈** (출산·육아) 클릭 ▲52% · 블로그 후기 2554008
@@ -33,23 +33,23 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
-- '장미상가 맛집' 정순함박, 현대백화점 판교점 팝업 성료 (thebilliards.kr) https://www.thebilliards.kr/news/articleView.html?idxno=32771
-- 도봉소방서, 겨울철 난방 용품 안전 사용 당부 (fpn119.co.kr) http://fpn119.co.kr/260826
-- 세종북부소방서, 한국119청소년단 소방안전문화 행사 개최 (fpn119.co.kr) http://fpn119.co.kr/260824
-- 경북 청송신협, 이웃들 겨울 추위 덮어줄 이불 27채 기탁 (imaeil.com) https://www.imaeil.com/page/view/2026121412421459252
-- 중앙새마을금고, 사랑의 김장 김치 1,600kg 취약계층에 전달 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075116
-- 부산시, 소상공인 에너지바우처 신청 31일까지 연장…1인당 20만 원 지원 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3781170
-- 의정부시, 내년 2월까지 겨울철 복지위기가구 집중 발굴 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5094722
-- 르무통, 2년 연속 문경에 ‘사랑의 연탄· 난방 유 나눔’ 봉사 진행 (fashionbiz.co.kr) https://www.fashionbiz.co.kr/article/231854
-- [위키 꿀팁 ] 빈 '세제통'을 비스듬히 잘라 보세요…베란다 쓰레받기 안 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183057
-- DB하이텍, 연말 맞아 취약계층 아동 300가구에 푸드박스 지원 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=513716
-- [이로운 정보] 한파 앞두고 꼭 챙겨야 할 ' 겨울철 에너지 혜택 4종' (eroun.net) https://www.eroun.net/news/articleView.html?idxno=98884
-- MC에너지, 18년째 김장 나눔···목포 취약계층에 500포기 전달 (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94341
-- 비엔케이(BNK) 경남은행 함안지점(사랑나눔재단), 김장 김치 10kg 100상자 ... (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=591815
-- 한국형 KEEP 사업 탄력...에너지 다소비 산업의 탈탄소 실험대 (esgeconomy.com) https://www.esgeconomy.com/news/articleView.html?idxno=17731
-- 의정부시, 겨울철 복지 사각지대 집중 발굴·지원강화 (newspim.com) https://www.newspim.com/news/view/20261214000727
-- 국공립 더샵신문그리니티어린이집, 김해시 장유1동에 이웃돕기 성품 기... (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=591790
-- 남해군 남면 새마을, 사랑의 김장 나눔행사 실시 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=591795
-- 우리은행, '사랑의 온기나눔' 1억 2천만원 상당 난방 지원 (newsbrite.net) http://www.newsbrite.net/news/articleView.html?idxno=202112
-- [의정부 소식] 겨울철 복지 사각지대 집중 발굴·지원 기간 운영 등 (pressian.com) https://www.pressian.com/pages/articles/2026121411501065315?utm_source=naver&utm_medium=search
-- 강북구, 겨울철 복지사각지대 집중 발굴…위기가구 5700여곳 관리 강화 (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=244938
+- 케이뱅크 임직원, 홍제동 개미마을 찾아 겨울철 난방 지원 (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=144034
+- 휴일 건설현장 안전 사각지대 해소 위해 집중점검 (safetynews.co.kr) https://www.safetynews.co.kr/news/articleView.html?idxno=252100
+- “초콜릿 묻었는데 세제부터?” 덩어리 걷고 찬물로 헹구기 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=422034
+- 영등포구, 내년 2월 28일까지 3개월간 '겨울철 재난·안전 위험요소 집중... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=324783
+- 전국 한파쉼터 내년 3월까지 집중점검… 겨울철 이용 불편 최소화 (korea.kr) https://www.korea.kr/news/policyNewsView.do?newsId=148977897&call_from=naver_news
+- LG화학 청주공장, 청원구 장애인복지시설 보람동산에 김장 김치 300㎏ 전... (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4124571
+- AXA손보, 장애인 생활안정·의료 지원 공로로 서울시장 표창 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=142204
+- 한파 취약계층 집중 살핀다…강북구, 겨울철 위기가구 발굴 (babytimes.co.kr) http://www.babytimes.co.kr/news/articleView.html?idxno=75022
+- KT&G, 전국서 '상상나눔 온정' 진행…연탄 5만 장· 김장 김치 4만kg 지원 (nextdaily.co.kr) https://www.nextdaily.co.kr/news/articleView.html?idxno=255998
+- 라우어 시니어타운, 제22회 ‘사랑의 김장 나누기’…지역 이웃에 김치... (gosiweek.com) https://www.gosiweek.com/article/1065588320176353
+- 쇼핑엔티, 생활 밀착형 방송 ‘해결해 주홍’ 선보인다…간판 프로그램... (news2day.co.kr) https://www.news2day.co.kr/article/20261214500149
+- 유방암 이겨낸 박미선, 김장 까지 거뜬하다니…♥이봉원에 통큰 선물 (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025159
+- 강경숙 의원, 익산 당원들과 사랑의 연탄 나눔… 난방 취약계층에 600장... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158248
+- 함양 서하면 자원봉사협의회, 김장 나눔으로 따뜻한 연말 '앞장' (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=591821
+- 장수군, 생활밀착형 한파 쉼터 현장점검 실시 (jeollailbo.com) http://www.jeollailbo.com/news/articleView.html?idxno=819674
+- 성산일출봉농협, 김장 김치 1500상자 나눔 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=333681
+- 곰팡이 에 녹까지⋯발길 돌린 키즈 풀빌라 이용객 (ilyosisa.co.kr) https://www.ilyosisa.co.kr/news/article.html?no=259569
+- 로데오거리 별자리 조명에 전기 료 연 500만원…설재영 "상권과 무관" (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=331345
+- [사설] 에너지시설 확충, 국민신뢰 확보가 먼저 (energy-news.co.kr) https://www.energy-news.co.kr/news/articleView.html?idxno=230588
+- 건강식품 넘어 살림까지…쇼핑엔티, ‘해결해 주홍’ 첫 방송 (smarttoday.co.kr) https://www.smarttoday.co.kr/ko-kr/articles/114561

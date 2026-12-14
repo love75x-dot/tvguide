@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T13:08:38.925664+09:00",
+ "updated": "2026-12-14T14:00:42.051453+09:00",
  "hot": [
   {
    "name": "넥쏘",
@@ -11,7 +11,7 @@
   },
   {
    "name": "렉스턴",
-   "count": 5,
+   "count": 4,
    "prev": 47,
    "rise": -24,
    "moto": false,
@@ -54,14 +54,6 @@
    "why": []
   },
   {
-   "name": "EV3",
-   "count": 2,
-   "prev": 0,
-   "rise": -4,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "모델 3",
    "count": 2,
    "prev": 1,
@@ -82,6 +74,14 @@
    "count": 2,
    "prev": 2,
    "rise": -15,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "타스만",
+   "count": 2,
+   "prev": 1,
+   "rise": -4,
    "moto": false,
    "why": []
   }

@@ -1,78 +1,78 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-14 13:08 (한국 시간)
+갱신: 2026-12-14 14:00 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 30곳)
-   - NOL 앱에서 철도 승차권 단독 예매 가능 … 15일부터 K-MaaS 연계 서비스 http://www.queen.co.kr/news/articleView.html?idxno=467896
-   - 될 때까지 두드리는 구미시…'끈질긴 추진력'으로 사통팔달 교통망 연다 https://www.imaeil.com/page/view/2026121310324213230
-   - 구리시, '2026년도 교통분야 우수 시군 평가' C그룹 우수 시군 선정 https://www.m-i.kr/news/articleView.html?idxno=2030654
-2. **부동산 호재** (언론사 13곳)
-   - 부곡동812-1번지 재건축 정비사업 시공자 선정 https://www.housingherald.co.kr/news/articleView.html?idxno=63746
-   - 광명7구역 공공 재개발 사업 공동사업시행자 선정 https://www.housingherald.co.kr/news/articleView.html?idxno=63745
-   - 외동주공아파트 재건축 정비사업 지장물관리·사업비절감을 위한 기술용... https://www.housingherald.co.kr/news/articleView.html?idxno=63744
-3. **월급·생활 속 경제** (언론사 30곳)
-   - 전남학생교육 수당 , 학생 선택권 키웠다…교육활동 활용 증가 https://www.viva100.com/article/20261214500643
-   - 내년 선원 최저임금 월 279만4250원…올해보다 3.7%↑ https://www.newsworks.co.kr/news/articleView.html?idxno=906609
-   - 수원특례시, 7대 분야 34개 생활비 절감 정책 추진 https://www.metroseoul.co.kr/article/20261214500314
-4. **고용보험 가입자** (언론사 10곳)
+1. **도로·교통·철도 호재** (언론사 32곳)
+   - 이상식 의원 "용인 처인구 철도 해법은 JTX·신분당선 연장" https://www.news1.kr/local/gyeonggi/6386011
+   - 구리시, 경기도 교통분야 평가 우수... "교통신호ㆍ버스운영 등 탁월" https://www.hg-times.com/news/articleView.html?idxno=307890
+   - 횡성~서울 강남 직통 고속 버스 노선 신설… 2027년 1월 운행 https://www.jeonmae.co.kr/news/articleView.html?idxno=1321920
+2. **부동산 호재** (언론사 15곳)
+   - 두산건설, 천호8구역 재개발 사업 수주 https://www.ilyosisa.co.kr/news/article.html?no=259574
+   - 대우건설, 목동8단지·신월시영 재건축 동시 수주…2.4조 규모 https://www.edaily.co.kr/News/Read?newsId=02509206645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 대우건설, 목동8단지·신월시영 재건축 시공사 선정 https://www.news1.kr/realestate/general/6386010
+3. **정책브리핑** (언론사 1곳)
+   - 공장은 AI를, AI는 투자를 만나다… 판교서 기술·제조·VC 묶은 M.AX 컨퍼런스 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793640&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-14&endDate=2026-12-14&srchWord=&period=
+4. **월급·생활 속 경제** (언론사 24곳)
+   - 내년 최저임금 시급 10,700원·월 223만6,300원…올해보다 3.7% 올라 https://www.cbci.co.kr/news/articleView.html?idxno=636068
+   - "엄마 대신 내가 결정"…전남교육 수당 , 자기주도성 키웠다 https://view.asiae.co.kr/article/2026121412242123430
+   - 아산페이 이용자 89.3% 만족… 생활비 절감·지역 소비 활성화 효과 https://www.pointdaily.co.kr/news/articleView.html?idxno=329849
+5. **부정청약** (언론사 16곳)
+   - 경찰, '부정청약' 집중 수사…1호 '집중 수사과제' 지정 https://www.dailian.co.kr/news/view/1727024/?sc=Naver
+   - 경찰, '위장미혼·위장전입 등' 부정청약 집중수사 https://news.sbs.co.kr/news/endPage.do?news_id=N1008891861&plink=ORI&cooper=NAVER
+   - 경찰, 부정청약 117건 집중 수사-위장전입만 114건 https://www.mediafine.co.kr/news/articleView.html?idxno=96925
+6. **고용보험 가입자** (언론사 10곳)
+   - 청년 고용보험 가입자 51개월째 감소…역대 최장 기록 https://www.daejonilbo.com/news/articleView.html?idxno=2320596
+   - 고용보험 가입자 28만명 늘었지만…청년층은 51개월째 감소 https://view.asiae.co.kr/article/2026121413520998411
    - 좁아지는 청년 취업문…고용보험 가입자 51개월째 감소 https://www.goodnews1.com/news/articleView.html?idxno=467410
-   - '고용보험 가입자 늘어도 청년 고용시장은 한파'... 청년 일자리, 51개월... http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926657
-   - 청년 고용보험 가입자 51개월 연속 감소..."경력직 선호·AI 확산 배경" https://theopiniontimes.news/%ec%b2%ad%eb%85%84-%ea%b3%a0%ec%9a%a9%eb%b3%b4%ed%97%98-%ea%b0%80%ec%9e%85%ec%9e%90-51%ea%b0%9c%ec%9b%94-%ec%97%b0%ec%86%8d-%ea%b0%90%ec%86%8c-%ea%b2%bd%eb%a0%a5%ec%a7%81-%ec%84%a0%ed%98%b8-ai/
-5. **부정청약** (언론사 12곳)
-   - 아이 낳고 같이 살면서 혼인신고 안 했다…경찰, '위장미혼' 부정청약 ... https://news.tvchosun.com/site/data/html_dir/2026/12/14/2026121490132.html
-   - 경찰, 부정청약 117건 4개월 집중수사…위장전입 114건 https://www.gukjenews.com/news/articleView.html?idxno=3781150
-   - 청약 앞두고 세 식구가 다섯 식구로… 경찰, 부정청약 집중수사 https://www.seoul.co.kr/news/society/2026/12/14/20261214500054?wlog_tag3=naver
-6. **코스피** (언론사 14곳)
-   - 코스피 , 급락 딛고 1%대 반등…5,100선 회복 http://www.yonhapnewstv.co.kr/news/MYH20261214123536D4E
-   - 美 반도체 훈풍에 코스피 반등…외국인은 '팔자' https://www.mstoday.co.kr/news/articleView.html?idxno=200773
-   - 삼성 SK하이닉스 반도체 시장 전망... 코스피 5100선 회복, 반도체주 다시... https://www.christiantoday.co.kr/news/379296
-7. **청년** (언론사 14곳)
-   - 좁아지는 청년 취업문…고용보험 가입자 51개월째 감소 https://www.goodnews1.com/news/articleView.html?idxno=467410
-   - 국민 70% "'정년 65세' 찬성하지만 청년 고용 정책 우선돼야" https://www.eroun.net/news/articleView.html?idxno=98846
-   - '고용보험 가입자 늘어도 청년 고용시장은 한파'... 청년 일자리, 51개월... http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926657
-8. **철도** (언론사 14곳)
-   - NOL 앱에서 철도 승차권 단독 예매 가능 … 15일부터 K-MaaS 연계 서비스 http://www.queen.co.kr/news/articleView.html?idxno=467896
-   - 이장섭 시장 "철도·민간전용 활주로 국가 계획 반영...청주 도약의 전환... https://www.newspim.com/news/view/20261214000759
-   - 임미애 의원 "역대 최대 국비·철도 기회…TK는 계획으로 말해야" https://news.bbsi.co.kr/news/articleView.html?idxno=4124542
-9. **스쿨버스 기증** (언론사 7곳)
-   - LS, 부탄 중등학교에 스쿨버스 기증…통학 환경 개선 https://daily.hankooki.com/news/articleView.html?idxno=1435148
-   - LS, 부탄에 스쿨버스 기증…글로벌 미래세대 후원 지속 https://www.busan.com/view/busan/view.php?code=2026121411495216957
-   - LS, 부탄 미래세대 지원…스쿨버스 기증으로 상생 실천 http://www.snmnews.com/news/articleView.html?idxno=578692
+7. **청년** (언론사 15곳)
+   - 반도체·조선이 이끈 제조업 고용 회복…청년·건설업은 여전히 한파 https://www.metroseoul.co.kr/article/20261214500632
+   - 청년 고용보험 가입자 51개월째 감소…역대 최장 기록 https://www.daejonilbo.com/news/articleView.html?idxno=2320596
+   - 제조업 고용 넉 달째 증가…청년은 51개월째 감소 https://www.nocutnews.co.kr/news/6621259?utm_source=naver&utm_medium=article&utm_campaign=20261214134801
+8. **금리** (언론사 15곳)
+   - [론오딧 7Y] 한푼이 아까운데…대출 금리 개선 얼마나 https://www.the-today.com/news/articleView.html?idxno=95075
+   - 글로벌 통화정책 다시 긴축으로...美 이어 日·英·유로존도 금리 인상... https://www.thepublic.kr/news/articleView.html?idxno=331357
+   - 음성군 “저 금리 융자·이자 지원, 골목상권 살린다” http://www.inews24.com/view/2036978
+9. **코스피** (언론사 12곳)
+   - 코스피 , 지난주 5% 급락 뒤 반등…5100선 회복 https://www.edaily.co.kr/News/Read?newsId=02486246645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 산타 놓친 코스피 , 새해엔 웃을까…AI·금리가 가른다 https://biz.sbs.co.kr/article_hub/20000352601?division=NAVER
+   - [서울데이터랩] 코스피 거래상위 종목 강세…항공주 급등, 삼성전자·SK하... https://www.seoul.co.kr/news/economy/securities/2026/12/14/20261214500113?wlog_tag3=naver
+10. **모두** (언론사 12곳)
+   - TV·전화·포털서 바로 쓴다…KT 컨소시엄, 모두의 AI '이음큐브' 15일 출... https://www.cstimes.com/news/articleView.html?idxno=731768
+   - KT, '모두의 AI' 실생활에 심는다…국민 삶 잇는 이음큐브 뜬다 https://www.greened.kr/news/articleView.html?idxno=357382
+   - 최종병기 톡톡박사, 모두가 숨 죽이다 https://www.econovill.com/news/articleView.html?idxno=760714
 
 ## 신청 마감 임박
-- [14일 성남시] ‘솔로몬의 선택’ 내년 예산 불투명 등 (마감 2026-12-22) https://www.asiatime.co.kr/article/20261214500076
 - 중소기업계, 제조기업 AI 전환·기업승계 활성화 추진…군장병 후원활동... (마감 2027-01-06) https://www.webeconomy.co.kr/news/articleView.html?idxno=2413171
 - 청주시, 폐비닐 없는 농촌 '친환경 농업의 시작' (마감 2027-01-15) https://www.ggilbo.com/news/articleView.html?idxno=1199269
 - "영농 폐비닐 걱정 끝" 청주시, 생분해 필름 70% 지원 (마감 2027-01-15) https://www.goodmorningcc.com/news/articleView.html?idxno=457667
-- 청주시, 생분해성 피복 필름 구매비 70% 지원 …1월 15일까지 신청 (마감 2027-01-15) https://www.newstnt.com/news/articleView.html?idxno=733842
 
 ## 최근 24시간 소식
-- 오래 사는 국민 , 연금 보험 판매에 소극적인 보험사 (skyedaily.com) https://m.skyedaily.com/news_view.html?ID=316170
-- 좁아지는 청년 취업문…고용보험 가입자 51개월째 감소 (goodnews1.com) https://www.goodnews1.com/news/articleView.html?idxno=467410
-- 정명근 화성특례시장, 대한민국대도시시장협의회 정기회의서 공동 현안... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2030668
-- [14일 화성시]정명근 시장, 전국 17개 대도시와 지방자치 제도 개선 공동... (asiatime.co.kr) https://www.asiatime.co.kr/article/20261214500176
-- 롯데웰푸드, 10년간 소아암 환아 지원…누적 기부금 1억8000만원 (etoday.co.kr) https://www.etoday.co.kr/news/view/2660484
-- 코웨이, '소비자중심경영 3회 연속' 경영혁신 눈길…2026 우수 기업 표창... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155057
-- [문화 트렌드] 서울역사박물관, 건축·조선 유물 활용 문화상품 3종 출시... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158244
-- [나눔 트렌드] 롯데장학재단, 발달장애인 자립 역량 강화에 1억 원 지원... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158232
-- 광주 군공항 무안 이전 ‘주민투표’ 지연 우려 (naeil.com) https://www.naeil.com/news/read/612253?ref=naver
-- 산업인력공단, 행정안전부 장관 표창 (naeil.com) https://www.naeil.com/news/read/612239?ref=naver
-- 조희대 탄핵 정국에 민생·경제 입법 표류… 부동산 법안 처리도 비상 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261214500136
-- 삼성자산운용, 만기매칭형 AA- 이상 우량 회사채 ETF 15일 상장 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=513765
-- 이번 주 증시 전망 (naeil.com) https://www.naeil.com/news/read/612310?ref=naver
-- “민간소비, 시차두고 개선”…“고 금리 로 더 어렵다” (naeil.com) https://www.naeil.com/news/read/612309?ref=naver
-- 국민 70% "'정년 65세' 찬성하지만 청년 고용 정책 우선돼야" (eroun.net) https://www.eroun.net/news/articleView.html?idxno=98846
-- '엘리엇 국제투자분쟁' 패소한 정부…법률이자 58억원 더 내야 (yna.co.kr) https://www.yna.co.kr/view/AKR20261214088500004?input=1195m
-- NOL 앱에서 철도 승차권 단독 예매 가능 … 15일부터 K-MaaS 연계 서비스 (queen.co.kr) http://www.queen.co.kr/news/articleView.html?idxno=467896
-- 송언석 의원 "시민이 버리지 않는 한 김천서 4선 도전하겠다" (idaegu.com) https://www.idaegu.com/news/articleView.html?idxno=667699
-- LX하우시스 고성능 PF단열재 출시 (naeil.com) https://www.naeil.com/news/read/612288?ref=naver
-- 안동시, 생활 안정부터 자립까지… 지역 복지안전망 강화 (kbmaeil.com) https://www.kbmaeil.com/article/20261214500269
-- 전주시정연구원, 연구성과 정책 반영 5년 추적…2027년 연구체계 개편 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=2026121411295319743dfcd109a8_7
-- 경제 회복 성과 중소기업으로 연결해야 (naeil.com) https://www.naeil.com/news/read/612289?ref=naver
-- 李대통령 "韓주가 저평가 분명…지금이 가장 쌀 때 일수도" (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612140026&t=NN
-- 될 때까지 두드리는 구미시…'끈질긴 추진력'으로 사통팔달 교통망 연다 (imaeil.com) https://www.imaeil.com/page/view/2026121310324213230
-- AI 거품·대만 전쟁…내년 8대 뇌관 (naeil.com) https://www.naeil.com/news/read/612324?ref=naver
-- 전남광주 경제계, 신년인사회서 지역경제 도약 다짐 (sidae.com) https://www.sidae.com/article/2026121412024193188
-- [외환] 급한 네고에 1,320원 하회…모처럼 '리스크온' (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449448
-- 한중 항공 여객 '역대 최대' 2000만명 육박 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3457283
-- 에스원-프레데릭, 이사회 의사록 열람 분쟁 (naeil.com) https://www.naeil.com/news/read/612320?ref=naver
-- 영종구, 민선 9기 69개 공약 구체화…공항경제도시 조성 본격화 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=2026121411153731673dfcd109a8_7
+- 공장은 AI를, AI는 투자를 만나다… 판교서 기술·제조·VC 묶은 M.AX 컨퍼런스 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793640&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-14&endDate=2026-12-14&srchWord=&period=
+- KT 컨소시엄, 대국민 AI '이음큐브' 15일 출시… "TV·전화로 디지털 격... (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=329856
+- KT 컨소시엄, 대국민 AI 서비스 '이음큐브' 15일 정식 출시 (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=121395
+- TV·전화·포털서 바로 쓴다…KT 컨소시엄, 모두의 AI '이음큐브' 15일 출... (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=731768
+- [집중분석] 李 '주간 집값통계' 제동… 부동산 원, 신뢰·독립성 시험대 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1434248
+- AI, 국민의 일상으로…'모두아이' 시대 열린다 (koit.co.kr) https://www.koit.co.kr/news/articleView.html?idxno=210421
+- KT, '모두의 AI' 실생활에 심는다…국민 삶 잇는 이음큐브 뜬다 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=357382
+- KT 컨소시엄, 대국민 AI 서비스 '이음큐브' 15일 출시…TV·전화·포털 연... (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=448593
+- 막 오른 美 마이애미 G20… 트럼프, 한미 정상회담 시사 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121410300000458?did=NA
+- 소비자 10명 중 4명 “돈 받으면 개인정보 팔겠다”…기업 연쇄 해킹 속... (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=923581
+- [똑똑한여행] 모두투어, 노랑풍선, 크로아티아관광청, 여기어때, 에버랜... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261214020432809
+- SKT, 전화·문자로 쓰는 AI 에이전트 출시…통화부터 KTX 예매까지 (press9.kr) https://www.press9.kr/news/articleView.html?idxno=90039
+- 최종병기 톡톡박사, 모두가 숨 죽이다 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=760714
+- "5000만 카톡 이용자 AI로"...카카오 컨소시엄, 모두의 AI '톡톡박사' 출... (techm.kr) https://www.techm.kr/news/articleView.html?idxno=158311
+- "특별번호로 누구나 쉽게" SKT, 모두의 AI '에이닷올' 출시 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1435173
+- [현장] 출시 D-1…'모두의 AI'가 바꿀 국민 일상은? (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=893715
+- SKT, 모두의 AI '에이닷올' 출시…"앱 없이 전화·문자로 승인 가능" (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065579520443423
+- [모두의 AI] 카카오 '톡톡박사' "공공 서비스·KTX 예매부터 건강·세무... (inews24.com) http://www.inews24.com/view/2037033
+- 카카오 컨소시엄, 생활 밀착형 AI 서비스 '톡톡박사' 출시 (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6945302
+- 카카오, 카톡서 정부 혜택 찾고 KTX 예매…생활 AI ‘톡톡박사’ 공개 (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121411332511503
+- SKT, 전화·문자로 쓰는 AI 에이전트 '에이닷올' 15일 출시 (nextdaily.co.kr) https://www.nextdaily.co.kr/news/articleView.html?idxno=255991
+- 카톡으로 기차표 예매·세금 상담…카카오 '톡톡박사' 공개 (fnnews.com) https://www.fnnews.com/news/202612141146545768
+- 별도 앱 설치 없이 카카오톡에서 바로 쓰는 토종 AI 에이전트…카카오 ... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=97551
+- SK텔레콤, AI 에이전트 '에이닷올' 15일 출시…전화·문자로도 이용 (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=448611
+- '국민 AI' 시대 개막…전화·카톡·TV로 예약부터 민원까지 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124097
+- SKT 에이닷올에는 뭔가 특별한 것이 있다 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=760715
+- "전화 대신 걸고 카톡 먼저 보내고"…베일 벗은 '모두의 AI' (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=144019
+- KT·SKT·카카오, ‘모두의 AI’ 스타트…생활 속 AI 서비스 나선다 (datanews.co.kr) http://www.datanews.co.kr/news/article.html?no=148159
+- 카톡서 모두의 AI 쓴다…카카오 컨소시엄, '톡톡박사' 출시 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121413444148638
+- 경제 6단체, 정년연장 입법 두고 반대 공동성명 (srtimes.kr) http://www.srtimes.kr/news/articleView.html?idxno=220193

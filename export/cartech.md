@@ -1,40 +1,40 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-14 13:08 (한국 시간)
+갱신: 2026-12-14 14:00 (한국 시간)
 ## 지금 자동차 이슈
-1. **자율주행 택시** (언론사 40곳)
+1. **현대차** (언론사 83곳)
+   - 전기차 생산세액공제 혜택 소비자에게…정부, 현대차에 가격 경쟁력 강... https://www.fnnews.com/news/202612141357028998
+   - 현대차·기아, 전기차 세액공제 혜택 소비자·협력사와 나눈다 https://www.m-i.kr/news/articleView.html?idxno=2030733
+   - 현대차·기아, 전기차 경쟁력 강화 이행 MOU…부품사와 상생 https://www.etnews.com/20261214000293
+2. **자율주행 택시** (언론사 40곳)
+   - 라이드플럭스, 서울 상암서 운전석 비운 자율주행 택시 운행 https://www.getnews.co.kr/news/articleView.html?idxno=890614
+   - 국내 최초 '운전석 비운' 무인 자율주행 택시 달린다…시민 누구나 무료 https://news.jtbc.co.kr/article/NB12332871?influxDiv=NAVER
    - 라이드플럭스, 운전자 없는 ' 자율주행 택시' 서비스 개시 https://www.itdaily.kr/news/articleView.html?idxno=243648
-   - 서울시 '무인 자율주행 택시' 상암서 운행 http://www.newsmaker.or.kr/news/articleView.html?idxno=187615
-   - 국내 최초 운전석 없는 자율주행 택시 뜬다…라이드플럭스, 상암서 일반... https://www.newspim.com/news/view/20261214000433
-2. **현대차** (언론사 75곳)
-   - 차부품사, 로봇·방산 진출⋯ 현대차·기아, 전북 클러스터 지원 https://www.viva100.com/article/20261214500677
-   - 전기차 세액공제 효과 키운다···현대차-정부, 협력 본격화 https://www.seoulfn.com/news/articleView.html?idxno=645724
-   - 현대차·기아, 전기차 구매 문턱 낮춘다…세액공제 혜택 고객·협력사로 https://biz.heraldcorp.com/article/10968759?ref=naver
 3. **로봇** (언론사 27곳)
+   - 문 앞까지 찾아가는 로봇 택배...한진, GS건설과 미래 물류 혁신 맞손 https://www.techm.kr/news/articleView.html?idxno=158329
    - 차부품사, 로봇·방산 진출⋯ 현대차·기아, 전북 클러스터 지원 https://www.viva100.com/article/20261214500677
    - 한진·GS건설, 아파트 로봇 배송 서비스 개발 맞손…내년 3월 실증 http://www.iminju.net/news/articleView.html?idxno=174062
-   - 항만에서 선박 내부까지…KR, 자율주행 로봇 연계 주행 실증 성공 https://www.dailian.co.kr/news/view/1727006/?sc=Naver
-4. **피터 메달라** (언론사 11곳)
+4. **피터 메달라** (언론사 13곳)
+   - 롤스로이스, 아시아 지역 새 수장에 피터 메달라 임명 https://www.viva100.com/article/20261214500782
+   - 한국 포함 10개국 맡는다···롤스로이스 아태 총괄 피터 메달라는 누구 https://magazine.hankyung.com/money/article/202612148336c
    - 롤스로이스, 아시아태평양 지역 신임 총괄에 피터 메달라 선임 https://www.gpkorea.com/news/articleView.html?idxno=149615
-   - 롤스로이스모터카, BMW 출신 피터 메달라 아·태 총괄 선임 https://www.etnews.com/20261214000247
-   - 롤스로이스, 아태 총괄에 피터 메달라 선임…맞춤 제작 시장 공략 https://www.shinailbo.co.kr/news/articleView.html?idxno=5094791
-5. **반도체** (언론사 20곳)
+5. **넥센타이어** (언론사 19곳)
+   - 노면 판단하고 스스로 움직이는 바퀴…넥센타이어, 미래 콘셉트 타이어... https://www.ddaily.co.kr/page/view/2026121412463844094
+   - 넥센타이어, 중앙대와 미래 모빌리티 컨셉 타이어 3종 개발…‘링크’... https://www.globalepic.co.kr/view.php?ud=2026121413174858194ee4ea3d05_29
+   - “노면 읽고 모양까지 바꾼다”⋯ 넥센타이어, 미래 콘셉트 3종 공개 https://www.viva100.com/article/20261214500736
+6. **반도체** (언론사 18곳)
+   - 삼성전자 반도체 사업장, 스마트안경 반입 제한…기술 유출 차단 https://www.financialpost.co.kr/news/articleView.html?idxno=306686
+   - 수은, 피지컬 AI 반도체 기업 '딥엑스' 200억원 직접투자 https://view.asiae.co.kr/article/2026121413460457508
    - 삼성 반도체, 스마트안경도 ‘보안 검사’…자사 제품만 조건부 허용키... https://www.joongang.co.kr/article/25487316
-   - 수출입은행, 온디바이스 AI 반도체 '딥엑스'에 200억원 직접투자 https://www.newsis.com/view/NISX20261214_0003907721
-   - 수은, AI 반도체 기업 ‘딥엑스’에 200억원 투자…“피지컬 AI 지원” https://www.dt.co.kr/article/12100448?ref=naver
-6. **넥센타이어 중앙대** (언론사 10곳)
-   - 넥센타이어, 중앙대와 미래 모빌리티용 콘셉트 타이어 3종 개발 https://www.getnews.co.kr/news/articleView.html?idxno=890576
-   - 넥센타이어·중앙대, 미래 모빌리티 타이어 개발 맞손 https://news.tf.co.kr/read/economy/2400509.htm
-   - 넥센타이어, 중앙대와 미래 모빌리티 타이어 3종 개발 http://www.newslock.co.kr/news/articleView.html?idxno=142416
 
 ## 지금 화제인 차
 - **넥쏘** 기사 7건
-- **렉스턴** 기사 5건 · 리콜
+- **렉스턴** 기사 4건 · 리콜
 - **투싼** 기사 2건 · 판매 1위
 - **모델 Y** 기사 2건
 - **EV5** 기사 2건
 - **G90** 기사 2건
-- **EV3** 기사 2건
 - **모델 3** 기사 2건
+- **셀토스** 기사 2건
 
 ## 출시 달력
 - X5: out 2026-12-08 — BMW 코리아, 8년 만에 완전변경 프리미엄 SAV '더 뉴 X5' 국내 출시
@@ -44,9 +44,9 @@
 
 ## 지금 오토바이 이슈
 1. **오토바** (언론사 34곳)
+   - 법원, 신호 위반으로 사고 낸 오토바이 운전자에 건강보험금 환수 안 돼 https://www.khan.co.kr/article/202612141348011
    - 오토바이 신호위반사고, 건보 치료비 환수 “위법” https://www.naeil.com/news/read/612317?ref=naver
    - 오토바이 타다 신호위반 사고 냈다고 건보 치료비 환수? 법원 "부당" https://www.hankookilbo.com/news/article/A2026121409110002937?did=NA
-   - 화물차가 앞서가던 전동 오토바이 추돌.. 80대 숨져 http://news.mbccb.co.kr/home/sub.php?menukey=61&mod=view&RECEIVE_DATE=20261214&SEQUENCE=0101
 2. **키트 개발** (언론사 7곳)
    - 우아한청년들×세스코, 라이더 위생케어 키트 개발...살균·탈취 스프레... https://www.thepowernews.co.kr/view.php?ud=202612141123225271204ead0791_7
    - 배민, 세스코와 배달통 위생관리 체계 구축…라이더용 키트 개발 https://www.lawissue.co.kr/view.php?ud=202612141123225271204ead0791_12
@@ -57,71 +57,71 @@
    - 배민, 세스코와 배달통 위생 키트 개발…라이더 500명에 무상 지급 https://www.joongangenews.com/news/articleView.html?idxno=570833
 
 ## 지금 IT 이슈
-1. **ICT 수출** (언론사 18곳)
-   - 韓 반도체 수출 비중 사상 첫 50% 돌파…11월 ICT 수출 778억달러 역대 ... https://www.joongangenews.com/news/articleView.html?idxno=570927
-   - 11월 ICT 수출 역대 최대…반도체가 韓수출 절반 이상 https://biz.sbs.co.kr/article_hub/20000352553?division=NAVER
-   - 반도체, 사상 첫 한국 수출 절반 돌파...11월 ICT 수출 779억달러 ‘역대... https://www.m-economynews.com/news/article.html?no=74371
-2. **플랫폼** (언론사 28곳)
-   - 개인정보위원장, 플랫폼 CEO들 간담회 https://www.naeil.com/news/read/612338?ref=naver
-   - 리매치, 인플루언서 플랫폼 '릴라이브' 출시 … AI 로 언어 장벽 낮춘다 https://www.bntnews.co.kr/article/view/bnt202612140211
-   - 한컴, AI 플랫폼 '노마디안' 미국 베타 론칭…긱와이어와 생중계 https://www.etnews.com/20261214000249
+1. **모두** (언론사 34곳)
+   - 카톡이 '모두의 AI ' 관문…카카오 '톡톡박사' 공개 https://www.getnews.co.kr/news/articleView.html?idxno=890626
+   - 카톡으로 KTX 예매 '순식간'…베일 벗은 '모두의 AI ' 보니 https://www.ajunews.com/view/20261214131919834
+   - "전화·문자로 쉽게"…SKT, 모두의 AI '에이닷올' 출시 https://news.einfomax.co.kr/news/articleView.html?idxno=4449454
+2. **SKT** (언론사 33곳)
+   - "전화·문자로 쉽게"…SKT, 모두의 AI '에이닷올' 출시 https://news.einfomax.co.kr/news/articleView.html?idxno=4449454
+   - 정부, ‘모두의 AI ’ 출시 D-1…SKT·KT·카카오 주요 서비스 공개 https://www.kukinews.com/article/view/kuk202612140111?mtm_campaign=naver
+   - 내 번호로 AI 가 통화·약속 조율…SKT '모두의 AI ' 에이닷올 https://www.edaily.co.kr/News/Read?newsId=02551846645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 3. **반도체** (언론사 27곳)
-   - 韓 반도체 수출 비중 사상 첫 50% 돌파…11월 ICT 수출 778억달러 역대 ... https://www.joongangenews.com/news/articleView.html?idxno=570927
-   - SK하이닉스, 우수 아시아 태평양 반도체 기업 2년 연속 선정 https://www.thelec.kr/news/articleView.html?idxno=66754
-   - 미국·중국·대만 패키징, 한국시장 85% 잠식… ‘K 반도체 ’ 후공정 위협 https://www.munhwa.com/article/11638493?ref=naver
-4. **현대차** (언론사 26곳)
-   - 전기차 세액공제 효과 키운다···현대차-정부, 협력 본격화 https://www.seoulfn.com/news/articleView.html?idxno=645724
-   - 현대차·기아, 산업부·KAMA와 '전기차 경쟁력 강화 TF' 가동 http://www.srtimes.kr/news/articleView.html?idxno=220260
-   - 현대차·기아, 전기차 세액공제 화답…“구매 부담 낮추겠다” https://www.dailian.co.kr/news/view/1727007/?sc=Naver
-5. **개인정보** (언론사 21곳)
-   - LG CNS, 클라우드 PC 해킹 에 개인정보 ' 유출 정황' https://www.safetimes.co.kr/news/articleView.html?idxno=248546
-   - 풀무원 고객 57만명 개인정보 유출 https://www.naeil.com/news/read/612341?ref=naver
-   - LG CNS, 전·현직 임직원·협력사 직원 개인정보 유출 가능성 확인 https://byline.network/?p=9004111222631824
-6. **삼성전자** (언론사 20곳)
-   - 삼성전자·LG전자·삼성전기, 베트남 美 공산품 무관세 수용…대미 수출... http://sateconomy.co.kr/news/view/1065582289671764
-   - 삼성전자 반도체 부문 ‘스마트글라스’ 보안 강화 https://www.munhwa.com/article/11638494?ref=naver
-   - [기업家] 삼성전자 ㉖ㅣ 리벨리온 지분 투자 검토…HBM 점유율 추격·전... https://www.cbci.co.kr/news/articleView.html?idxno=635973
+   - 삼성전자 반도체 사업장, 스마트안경 반입 제한…기술 유출 차단 https://www.financialpost.co.kr/news/articleView.html?idxno=306686
+   - SK하이닉스, 세계 반도체 연맹 우수 기업상 2년 연속 수상...분기 매출 100... https://www.koreareport.co.kr/news/articleView.html?idxno=55902
+   - 韓 수출 절반이 반도체…그중 90%는 메모리 https://www.itdaily.kr/news/articleView.html?idxno=243652
+4. **에이전트** (언론사 21곳)
+   - 전국민 AI 에이전트 나왔다…'모두의 AI ' 15일 출시 https://www.ajunews.com/view/20261214094041589
+   - SKT, 전화·문자로 이용하는 국민 AI 에이전트 ‘에이닷올’ 출시 https://www.sentv.co.kr/article/view/sentv202612140130
+   - SKT, 전화 한 통으로 일상 업무 처리하는 AI 에이전트 '에이닷올' 출시 https://www.koreaittimes.com/news/articleView.html?idxno=160115
+5. **현대차 전기차** (언론사 13곳)
+   - 산업부, 현대차에 전기차 가격 경쟁력 주문…"생산세액공제는 시작" http://www.inews24.com/view/2036865
+   - 현대차·기아, 전기차 세액공제 혜택 소비자·협력사와 나눈다 https://www.m-i.kr/news/articleView.html?idxno=2030733
+   - 현대차·기아, 전기차 경쟁력 강화 이행 MOU…부품사와 상생 https://www.etnews.com/20261214000293
+6. **삼성전자** (언론사 18곳)
+   - 삼성전자 반도체 사업장, 스마트안경 반입 제한…기술 유출 차단 https://www.financialpost.co.kr/news/articleView.html?idxno=306686
+   - 삼성전자 'DX 대수술'…AI·공조·로봇 삼각편대 https://www.newsway.co.kr/news/view?ud=2026121411450378866
+   - 삼성전자 글로벌 전략회의 D-2…'역대 최대' 반도체 호황 속 ‘DX 적자’... https://www.mydaily.co.kr/page/view/2026121410114167309
 
 ## 최근 자동차·오토바이 소식
-- 우아한청년들×세스코, 라이더 위생케어 키트 개발...살균·탈취 스프레... (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202612141123225271204ead0791_7
-- 대한민국의 새로운 성장지도… 미래 이끌 8대 산업 (skyedaily.com) https://m.skyedaily.com/news_view.html?ID=316196
-- [르포] ‘덜그럭’ 두 번이면 끝… 中 배터리 스왑 상용화 현장 가보니 (biz.chosun.com) https://biz.chosun.com/international/international_general/2026/12/14/65TCPFTO4RGDVNE7PTRH2LLE6Y/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- NOL 앱에서 철도 승차권 단독 예매 가능 … 15일부터 K-MaaS 연계 서비스 (queen.co.kr) http://www.queen.co.kr/news/articleView.html?idxno=467896
-- 오토바이 신호위반사고, 건보 치료비 환수 “위법” (naeil.com) https://www.naeil.com/news/read/612317?ref=naver
-- 차부품사, 로봇·방산 진출⋯ 현대차·기아, 전북 클러스터 지원 (viva100.com) https://www.viva100.com/article/20261214500677
-- 스페인·소정리역 탈선의 경고…'30% 표본 검사'는 왜 위험을 놓치는가 (redaily.co.kr) https://www.redaily.co.kr/news/articleView.html?idxno=18527
-- "연말 중고차 값 하락세"…벤츠 C클래스·아우디 Q5 3000만원대로 (gpkorea.com) https://www.gpkorea.com/news/articleView.html?idxno=149617
-- [CEO인사이트] 불확실성의 시대...기업은 어디에 베팅하는가 (mbnmoney.mbn.co.kr) http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005983461
-- 와이즈스톤, 한국자동차연구원 운전자 모니터링 데이터 품질 검증…최고... (etnews.com) https://www.etnews.com/20261214000256
-- '안 팔린다'던 PHEV…완성차들이 다시 꺼내 드는 이유 (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376034
-- 美·中 담판 앞두고 유럽부터 만난 시진핑…“다변화가 탈중국화로 이어... (dailian.co.kr) https://www.dailian.co.kr/news/view/1727009/?sc=Naver
-- 한진·GS건설, 아파트 로봇 배송 서비스 개발 맞손…내년 3월 실증 (iminju.net) http://www.iminju.net/news/articleView.html?idxno=174062
-- 삼성 반도체, 스마트안경도 ‘보안 검사’…자사 제품만 조건부 허용키... (joongang.co.kr) https://www.joongang.co.kr/article/25487316
-- 롤스로이스, 아시아태평양 지역 신임 총괄에 피터 메달라 선임 (gpkorea.com) https://www.gpkorea.com/news/articleView.html?idxno=149615
-- 포항시청 사칭 납품 사기 시도 20여건 잇따라 (kbsm.net) https://www.kbsm.net/news/view.php?idx=545809
-- 전기차 세액공제 효과 키운다···현대차-정부, 협력 본격화 (seoulfn.com) https://www.seoulfn.com/news/articleView.html?idxno=645724
-- 롤스로이스모터카, BMW 출신 피터 메달라 아·태 총괄 선임 (etnews.com) https://www.etnews.com/20261214000247
-- 롤스로이스, 아태 총괄에 피터 메달라 선임…맞춤 제작 시장 공략 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5094791
-- 경기도, 제7기 경기도 공동주택 기술자문단 새출발 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261214500209
+- 전기차 생산세액공제 혜택 소비자에게…정부, 현대차에 가격 경쟁력 강... (fnnews.com) https://www.fnnews.com/news/202612141357028998
+- 노면 판단하고 스스로 움직이는 바퀴…넥센타이어, 미래 콘셉트 타이어... (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121412463844094
+- 현대차·기아, 전기차 세액공제 혜택 소비자·협력사와 나눈다 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2030733
+- 넥센타이어, 중앙대와 미래 모빌리티 컨셉 타이어 3종 개발…‘링크’... (globalepic.co.kr) https://www.globalepic.co.kr/view.php?ud=2026121413174858194ee4ea3d05_29
+- 문 앞까지 찾아가는 로봇 택배...한진, GS건설과 미래 물류 혁신 맞손 (techm.kr) https://www.techm.kr/news/articleView.html?idxno=158329
+- 아파트 배송에 ‘피지컬 AI’ 접목…한진·GS건설, 내년 3월 공동 실증 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121413513470478
+- 삼성전자 반도체 사업장, 스마트안경 반입 제한…기술 유출 차단 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=306686
+- 중국산 부품도 문제 삼은 미국…K 자동차 공급망 변수 (newstomato.com) http://www.newstomato.com/ReadNews.aspx?no=1324059&inflow=N
+- 롤스로이스, 아시아 지역 새 수장에 피터 메달라 임명 (viva100.com) https://www.viva100.com/article/20261214500782
+- [산업계 11월 동향] KCC, 해외시장 공략·품질 혁신으로 사업 경쟁력 강... (wsobi.com) https://www.wsobi.com/news/articleView.html?idxno=400462
+- 산업부, 현대車 에 '가격·상생·자율주행' 요청 (etnews.com) https://www.etnews.com/20261214000308
+- “살 때는 좋았는데 팔 때는 눈물” 중고차 가격 뚝 떨어지는 4종 (thedrive.co.kr) https://thedrive.co.kr/news/newsview.php?ncode=1065588470929896
+- 하이트진로, 일본 기린 라거 맥주 '하레카제' 선보여...11월 '맥주' 관심... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612141138122297d0a8833aad_23
+- 포항시 '공무원 사칭 사기 기승'…업체 납품 유도 (newsis.com) https://www.newsis.com/view/NISX20261214_0003907898
+- 연말 비수기 맞은 중고차 시장⋯아우디 Q5·벤츠 C클래스 4000만원 아래로 (inews24.com) http://www.inews24.com/view/2036941
+- 라이드플럭스, 서울 상암서 운전석 비운 자율주행 택시 운행 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=890614
+- 현대차·기아, 전기차 경쟁력 강화 이행 MOU…부품사와 상생 (etnews.com) https://www.etnews.com/20261214000293
+- 현대차·기아 인도 판매 첫 90만 대 돌파 (smedaily.co.kr) http://www.smedaily.co.kr/news/articleView.html?idxno=367488
+- LG에너지솔루션 34만6,000원…3분기 영업익에 북미 세액공제 반영 (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=245014
+- 테슬라, 호재 쏟아지는데 돈은 스페이스X로 몰린 이유 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=722369
 
 ## 최근 IT 소식
-- ' 아이폰 듀오· 아이폰 20 프로' 겨냥…iOS 28 멀티태스킹 개편하나 (kbench.com) https://kbench.com/?q=node/284140
-- 에스투더블유, 국제 보안 학회서 AI 코드 워터마크 기술 발표…탐지율 97... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=636039
-- [문화 트렌드] 서울역사박물관, 건축·조선 유물 활용 문화상품 3종 출시 ... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158244
-- 서울시 디지털 사회권 조례안 2차 토론회…21일 시의회 상임위 심의 (onews.tv) https://www.onews.tv/news/articleView.html?idxno=293868
-- LG CNS, 클라우드 PC 해킹 에 개인정보 ' 유출 정황' (safetimes.co.kr) https://www.safetimes.co.kr/news/articleView.html?idxno=248546
-- 한진 온라인판매지원플랫폼<소상공인 디저털이지오더> ‘일냈다’ (naeil.com) https://www.naeil.com/news/read/612296?ref=naver
-- ‘포켓폰 파이리’ 디자인 스마트폰 나왔다 (naeil.com) https://www.naeil.com/news/read/612290?ref=naver
-- 풀무원 고객 57만명 개인정보 유출 (naeil.com) https://www.naeil.com/news/read/612341?ref=naver
-- AI 거품·대만 전쟁…내년 8대 뇌관 (naeil.com) https://www.naeil.com/news/read/612324?ref=naver
-- 개인정보위원장, 플랫폼 CEO들 간담회 (naeil.com) https://www.naeil.com/news/read/612338?ref=naver
-- SKT, 'ZEM폰 포켓몬 파이리 에디션' 15일 출시 …45만1천원 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=636047
-- 韓 반도체 수출 비중 사상 첫 50% 돌파…11월 ICT 수출 778억달러 역대 ... (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=570927
-- [신상브리핑] 정관장, 크라운제과, 쇼핑엔틱, 동서식품, 동원F&B 뷰틱, 에... (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1435056
-- 엘리멘타, 오픈월드 탐정 ARPG '실버 팰리스' 글로벌 출시 (khgames.co.kr) https://www.khgames.co.kr/news/articleView.html?idxno=311374
-- [증권가 10대 뉴스] 만스피 간다더니 반토막…'극과극' 달린 여의도 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449446
-- 창립 20주년 맞은 쿠콘… AI ·스테이블코인 사업 확대 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261214130006
-- [캐시워크 종합] 12월 14일 월요일 오후 1시 현재 출제되고 있는 모든 문... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155106
-- SKT, '포켓몬 파이리' 키즈폰 15일 출시 …출고가 45만1000원 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=570829
-- [CEO인사이트] 재계 오너가 세대교체…차세대 경영인 '전진 배치' (mbnmoney.mbn.co.kr) http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005983462
-- 토허구역 1년 연장 유력… 강남 빼고 집값 올랐다 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3457220
+- 쿠팡 대표 “정보보호에 하루 3억7000만원 투자…민관 협력 필요” (biz.chosun.com) https://biz.chosun.com/distribution/channel/2026/12/14/TLSP2BX25BHGHODYEZKMYI7RDQ/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- 탑메이크업, 숭실대 디지털 특성화대학 교육 성과… AI 숏폼 조회 수 49... (seoul.co.kr) https://www.seoul.co.kr/news/economy/2026/12/14/20261214500128?wlog_tag3=naver
+- 탑메이크업, 숭실대 디지털 특성화대학 교육으로 1인 뷰티샵의 디지털 ... (etnews.com) https://www.etnews.com/20261214000318
+- 스토킹 가해자 잡고, 매장 난동 막고…‘서울안심벨’ 현장 효과 톡톡 (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141356382820188
+- 샤오미, 70만원대 4K QLED TV 출시… 패널·본체 3년 무상 보증 (biz.chosun.com) https://biz.chosun.com/it-science/ict/2026/12/14/6NP5GQESSVH2PCVDLG46Q75ASA/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- 카톡이 '모두의 AI ' 관문…카카오 '톡톡박사' 공개 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=890626
+- 카톡으로 KTX 예매 '순식간'…베일 벗은 '모두의 AI ' 보니 (ajunews.com) https://www.ajunews.com/view/20261214131919834
+- "전화·문자로 쉽게"…SKT, 모두의 AI '에이닷올' 출시 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449454
+- 카톡서 KTX 예매·세금 안내…카카오 '모두의 AI ' 톡톡박사 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02548566645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 정부, ‘모두의 AI ’ 출시 D-1…SKT·KT·카카오 주요 서비스 공개 (kukinews.com) https://www.kukinews.com/article/view/kuk202612140111?mtm_campaign=naver
+- 전화·카톡으로 쓰는 '모두의 AI '…배경훈 "아이처럼 키워달라" (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02538726645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [테크 NOW] 네이버ㆍ카카오 (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141347365400184
+- 아성다이소, CCM 5회 연속 지정…10년 고객중심 경영 결실 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=889169
+- KT 컨소시엄, 생활형 AI ‘이음큐브’ 출시 ...TV·전화로 서비스 확대 (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=2026121410323499950ecbf9426b_23
+- 내 번호로 AI 가 통화·약속 조율…SKT '모두의 AI ' 에이닷올 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02551846645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 전국민 AI 에이전트 나왔다…'모두의 AI ' 15일 출시 (ajunews.com) https://www.ajunews.com/view/20261214094041589
+- 카카오 컨소시엄, ‘톡톡박사’ 출시 ⋯ “카카오톡과 PC 웹에서 손쉽게... (viva100.com) https://www.viva100.com/article/20261214500531
+- KT, ‘모두의 AI ’ 이음큐브 15일 출시 …TV·전화로 이용 (etoday.co.kr) https://www.etoday.co.kr/news/view/2660380
+- SKT, 전화·문자로 이용하는 국민 AI 에이전트 ‘에이닷올’ 출시 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612140130
+- 모두의 AI 출격…일상 업무 돕는 '국민 비서' 자리 노린다 (dealsite.co.kr) https://dealsite.co.kr/articles/174592

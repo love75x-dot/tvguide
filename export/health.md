@@ -1,28 +1,33 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-15 01:08 (한국 시간)
+갱신: 2026-12-15 02:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 31건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **혈당** (질환·증상, 기사 26건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
+- **독감** (질환·증상, 기사 30건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **혈당** (질환·증상, 기사 27건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
 - **고혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
 - **다이어트** (운동·생활, 기사 12건) · 많이 다룬 방향: 효능, 에 좋은
 - **감기** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용
 - **치매** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 먹는 법
+- **당뇨** (질환·증상, 기사 7건)
 - **대장암** (질환·증상, 기사 7건)
 - **걷기** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
-- **당뇨** (질환·증상, 기사 6건)
 - **우유** (식품·제철, 기사 5건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
 - **위암** (질환·증상, 기사 5건) · 많이 다룬 방향: 효능
 - **유산균** (영양제, 기사 5건)
 - **콜레스테롤** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 먹는 법
 
 ## 최근 24시간 건강 소식
+- “체지방 태운다”… 송혜교가 실천하는 ‘식후 운동’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402164.html
+- 영광군 '스포츠마케팅'으로 웃었다…146억 파급 효과 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000092993
+- [ASH 2026] 카빅티, 다발골수종 5차 이상 치료에서 이중항체 보다 효과적 (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=259925
+- “술보다 위험합니다”… 내과 의사가 ‘당장 끊으라’는 습관 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402464.html
 - "야식은 정말 못 참겠어요"…'이 질환' 의심할 수도 (newsis.com) https://www.newsis.com/view/NISX20261214_0003908394
 - “온몸 한 번 훑어볼까”… 건강 검진차 전신 MRI, 득 될 것 없다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402445.html
 - 무료 건강검진·흡연 예방 교육 실시 (koreatimes.com) https://www.koreatimes.com/article/11635288?utm_source=naver
 - 백지연 "일찍 일어나는 사람이 돈도 많이 벌까? 연구 결과 살펴보니.." ... (tvreport.co.kr) https://www.tvreport.co.kr/breaking/article/1098676/
 - 유산균 세럼, 콩-참치 재생크림… K뷰티 뛰어드는 식품업계 (donga.com) https://www.donga.com/news/Economy/article/all/20261214/135199311/2
+- 하루걸러 먹었더니…당뇨 생쥐 혈당, 5주 만에 정상 (voakorea.com) https://www.voakorea.com/a/8234799.html
 - 윤수혁 서울시의원, 중구정신건강복지센터 송년행사 참석… 정신 질환 당... (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=407002
 - [윤희영의 News English] 감기엔 비타민 C라는 주장은 틀렸다 (chosun.com) https://www.chosun.com/opinion/specialist_column/2026/12/14/YB3PT7XZ45BDLFUONDB44WUEHI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - “아침 공복에 먹으면 독소 배출”… 의사가 실제로 먹는 식단 보니 (kormedi.com) https://kormedi.com/?p=2924694
@@ -43,8 +48,3 @@
 - 노화와 함께 찾아오는 ‘황반변성’…중심 시력 지키려면 조기 검진 중... (segye.com) https://www.segye.com/newsView/20261214514797?OutUrl=naver
 - 피스타치오 vs 땅콩, 단백질·식이섬유 승자는? (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=581792&class=27&grp=
 - “급성 신장 손상 겪을라”… 운동하고 ‘근육통 때문에 못 걷겠을 때’... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402369.html
-- 신영증권, H감염 질환 재단과 유산기부 협약 (koreareport.co.kr) https://www.koreareport.co.kr/news/articleView.html?idxno=55921
-- 기후변화에 커지는 ‘골프공 우박’ 위험 (segye.com) https://www.segye.com/newsView/20261214514922?OutUrl=naver
-- 난포 수만으로 설명하기 어려운 난소 노화 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631507
-- 강원특별자치도, 심뇌혈관 질환 예방 관리사업 워크숍 개최…실무자 80여... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3781679
-- 구강유산균 과장광고 제재에 고개 숙인 홈앤쇼핑 등 5개사…"심의 기준... (newslock.co.kr) http://www.newslock.co.kr/news/articleView.html?idxno=142525

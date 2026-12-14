@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:08:35.881783+09:00",
+ "updated": "2026-12-15T02:08:37.395356+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
@@ -58,9 +58,21 @@
   },
   {
    "name": "부동산 호재",
-   "count": 10,
+   "count": 12,
    "pinned": true,
    "items": [
+    {
+     "title": "대우건설, 양천 재건축 2곳 시공사 선정…공사비 2조4350억원",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=422404",
+     "t": "2026-12-15T01:58:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
+     "title": "오송 역세권 개발 갈등 봉합 국면 … 양 조합 '상생협력' 전격 합의",
+     "link": "https://www.tournews21.com/news/articleView.html?idxno=150417",
+     "t": "2026-12-15T01:40:00+09:00",
+     "by": "tournews21.com"
+    },
     {
      "title": "사직야구장 재건축 추진협의체, 사직야구장 재건축 촉구 7만7106명 서명",
      "link": "https://www.metroseoul.co.kr/article/20261214501389",
@@ -96,18 +108,6 @@
      "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364370",
      "t": "2026-12-14T22:14:00+09:00",
      "by": "biztribune.co.kr"
-    },
-    {
-     "title": "대구 주택 정비사업 활기…“시장 안정 위해 속도 내야”",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738545&ref=A",
-     "t": "2026-12-14T22:00:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "경북도청 신도시 에 의대·500병상 이상 대학병원 모은 메디컬 캠퍼스 추...",
-     "link": "http://www.breaknews.com/1259942",
-     "t": "2026-12-14T21:16:00+09:00",
-     "by": "breaknews.com"
     }
    ]
   },
@@ -168,8 +168,14 @@
   },
   {
    "name": "반등",
-   "count": 16,
+   "count": 17,
    "items": [
+    {
+     "title": "美 반도체주 다시 반등…외국인, 삼성전자 팔고 SK하이닉스 담았다",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=357452",
+     "t": "2026-12-15T01:39:00+09:00",
+     "by": "greened.kr"
+    },
     {
      "title": "국제 금값 1.2% 하락…유가 반등에 추가 금리 인상 우려",
      "link": "https://www.g-enews.com/view.php?ud=202612141810452399a1f309431_1",
@@ -193,48 +199,6 @@
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636149",
      "t": "2026-12-15T00:26:00+09:00",
      "by": "cbci.co.kr"
-    },
-    {
-     "title": "美 증시 산타랠리 기대감 약화…엔비디아 주가 반등이 변수",
-     "link": "http://www.kjdaily.com/article.php?aid=1797261540695352276",
-     "t": "2026-12-15T00:20:00+09:00",
-     "by": "kjdaily.com"
-    }
-   ]
-  },
-  {
-   "name": "코스피",
-   "count": 14,
-   "items": [
-    {
-     "title": "코스피 1.32% 반등 5,131…삼성전자 0.4% 하락·알테오젠 8.8% 상승",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636149",
-     "t": "2026-12-15T00:26:00+09:00",
-     "by": "cbci.co.kr"
-    },
-    {
-     "title": "코스피 ·미국 AI 광통신 등 ETF 4종목 15일 신규 상장",
-     "link": "http://www.kjdaily.com/article.php?aid=1797260678695193276",
-     "t": "2026-12-15T00:06:00+09:00",
-     "by": "kjdaily.com"
-    },
-    {
-     "title": "두산에너빌리티 주가, 코스피 반등에 1.78%↑…애프터마켓선 4만8,250원",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636148",
-     "t": "2026-12-15T00:06:00+09:00",
-     "by": "cbci.co.kr"
-    },
-    {
-     "title": "“반등장에 또 혼자 삽질”…코스피 22% 뛸 때 37% 빠진 한샘[종목e슈]",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01079126645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-15T00:02:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "[금융 직썰] '오천피' 방어선도 위태…코스피, AI 거품론에 발목 잡혔다",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=156880",
-     "t": "2026-12-15T00:02:00+09:00",
-     "by": "ziksir.com"
     }
    ]
   },
@@ -275,81 +239,51 @@
    ]
   },
   {
-   "name": "모두",
+   "name": "코스피",
    "count": 13,
    "items": [
     {
-     "title": "모두의 AI 출시일 오늘, 사용방법 알아보니",
-     "link": "https://www.wikitree.co.kr/articles/1183097",
-     "t": "2026-12-15T00:38:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "국토부 “토허제 37곳 모두 재지정 검토…해제 땐 집값 더 뛸 우려”",
-     "link": "https://www.joongang.co.kr/article/25487527",
-     "t": "2026-12-15T00:25:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "전 국민 무료 '모두의 AI' 15일 출범…해외 정부도 AI 행정서비스 확대",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636179",
-     "t": "2026-12-15T00:02:00+09:00",
+     "title": "코스피 1.32% 반등 5,131…삼성전자 0.4% 하락·알테오젠 8.8% 상승",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636149",
+     "t": "2026-12-15T00:26:00+09:00",
      "by": "cbci.co.kr"
     },
     {
-     "title": "[광화문에서/이유종]청년 떠난 원인 모두 달라… 지역마다 맞춤형 처방...",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261214/135200047/2",
-     "t": "2026-12-14T23:10:00+09:00",
-     "by": "donga.com"
+     "title": "코스피 ·미국 AI 광통신 등 ETF 4종목 15일 신규 상장",
+     "link": "http://www.kjdaily.com/article.php?aid=1797260678695193276",
+     "t": "2026-12-15T00:06:00+09:00",
+     "by": "kjdaily.com"
     },
     {
-     "title": "AI 에이전트 시대, 100만 명 홀린 '피클'에 이어 '모두의 AI' 출격...명암...",
-     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213074",
-     "t": "2026-12-14T21:26:00+09:00",
-     "by": "lcnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "1호선",
-   "count": 13,
-   "items": [
-    {
-     "title": "퇴근길 멈췄던 1호선 창동~의정부 구간 운행 재개… 코레일 “일부 열차...",
-     "link": "https://www.wikitree.co.kr/articles/1183191",
-     "t": "2026-12-14T21:48:00+09:00",
-     "by": "wikitree.co.kr"
+     "title": "두산에너빌리티 주가, 코스피 반등에 1.78%↑…애프터마켓선 4만8,250원",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636148",
+     "t": "2026-12-15T00:06:00+09:00",
+     "by": "cbci.co.kr"
     },
     {
-     "title": "1호선 창동~의정부 구간 운행 재개…쓰러진 사다리차 복구",
-     "link": "https://www.g-enews.com/view.php?ud=20261214214523678139bf6e4b2_1",
-     "t": "2026-12-14T21:48:00+09:00",
-     "by": "g-enews.com"
+     "title": "“반등장에 또 혼자 삽질”…코스피 22% 뛸 때 37% 빠진 한샘[종목e슈]",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01079126645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-15T00:02:00+09:00",
+     "by": "edaily.co.kr"
     },
     {
-     "title": "[속보] 1호선 창동∼의정부 운행 재개…쓰러진 사다리차 복구 완료",
-     "link": "https://www.mk.co.kr/article/12234053",
-     "t": "2026-12-14T21:23:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "서울시, 1호선 사다리차 전도 사고에 무료 셔틀버스 투입",
-     "link": "https://news.tf.co.kr/read/life/2400998.htm",
-     "t": "2026-12-14T21:13:00+09:00",
-     "by": "tf.co.kr"
-    },
-    {
-     "title": "[속보] 1호선 방학역 인근 사다리차 전도… 서울시 비상수송대책 가동",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457489",
-     "t": "2026-12-14T21:10:00+09:00",
-     "by": "newscj.com"
+     "title": "[금융 직썰] '오천피' 방어선도 위태…코스피, AI 거품론에 발목 잡혔다",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=156880",
+     "t": "2026-12-15T00:02:00+09:00",
+     "by": "ziksir.com"
     }
    ]
   },
   {
    "name": "연장",
-   "count": 12,
+   "count": 13,
    "items": [
+    {
+     "title": "[사설] 토지거래허가제 1년 연장 가닥…위헌 여부 다시 따져볼 때",
+     "link": "https://www.hankyung.com/article/2026121493191",
+     "t": "2026-12-15T01:36:00+09:00",
+     "by": "hankyung.com"
+    },
     {
      "title": "G20 정상회의 개막...트럼프·시진핑 무역휴전 연장 주목",
      "link": "https://www.ytn.co.kr/_ln/0104_202612150059004346",
@@ -373,12 +307,78 @@
      "link": "https://www.chosun.com/opinion/contribution/2026/12/14/B6LAFS377RB2TKRFJ76G3XKGIM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
      "t": "2026-12-14T23:38:00+09:00",
      "by": "chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "1호선",
+   "count": 13,
+   "items": [
+    {
+     "title": "1호선 창동~의정부 구간 운행 재개…쓰러진 사다리차 복구",
+     "link": "https://www.g-enews.com/view.php?ud=20261214214523678139bf6e4b2_1",
+     "t": "2026-12-14T21:48:00+09:00",
+     "by": "g-enews.com"
     },
     {
-     "title": "이상일 용인시장 \"경강선 연장, 국가 철도 망 신규사업 반영해야\"",
-     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1028177",
-     "t": "2026-12-14T21:44:00+09:00",
-     "by": "cnbnews.com"
+     "title": "퇴근길 멈췄던 1호선 창동~의정부 구간 운행 재개… 코레일 “일부 열차...",
+     "link": "https://www.wikitree.co.kr/articles/1183191",
+     "t": "2026-12-14T21:48:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[속보] 1호선 창동∼의정부 운행 재개…쓰러진 사다리차 복구 완료",
+     "link": "https://www.mk.co.kr/article/12234053",
+     "t": "2026-12-14T21:23:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "서울시, 1호선 사다리차 전도 사고에 무료 셔틀버스 투입",
+     "link": "https://news.tf.co.kr/read/life/2400998.htm",
+     "t": "2026-12-14T21:13:00+09:00",
+     "by": "tf.co.kr"
+    },
+    {
+     "title": "[속보] 1호선 방학역 인근 사다리차 전도… 서울시 비상수송대책 가동",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457489",
+     "t": "2026-12-14T21:10:00+09:00",
+     "by": "newscj.com"
+    }
+   ]
+  },
+  {
+   "name": "한준호",
+   "count": 12,
+   "items": [
+    {
+     "title": "용혜인은 낙마, 한준호는 임명…李 정부의 '국민 눈높이'는",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=326499",
+     "t": "2026-12-15T01:21:00+09:00",
+     "by": "ppss.kr"
+    },
+    {
+     "title": "[시사천국] 조희대 탄핵·한준호 재가…\"민주 의원들, 비대위 거론하기...",
+     "link": "https://news.cpbc.co.kr/article/1177681?division=NAVER",
+     "t": "2026-12-14T23:52:00+09:00",
+     "by": "cpbc.co.kr"
+    },
+    {
+     "title": "[출연] 논란 끝 행안부 이끄는 한준호...번지는 탄핵반대 시국선언",
+     "link": "https://www.ytn.co.kr/_ln/0101_202612142230540933",
+     "t": "2026-12-14T22:30:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "[ 이슈 ] '속전속결' 한준호 임명 강행에 민주당 역풍불까 전전긍긍...진보...",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750733",
+     "t": "2026-12-14T22:21:00+09:00",
+     "by": "polinews.co.kr"
+    },
+    {
+     "title": "“그렇게 인물이 없나”...한준호 임명 속보에 최욱 '분노' (영상)",
+     "link": "https://www.wikitree.co.kr/articles/1183185",
+     "t": "2026-12-14T21:26:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   }

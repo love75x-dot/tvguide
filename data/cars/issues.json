@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-15T01:08:35.881783+09:00",
+ "updated": "2026-12-15T02:08:37.395356+09:00",
  "car": [
   {
    "name": "전기차",
-   "count": 105,
+   "count": 106,
    "items": [
+    {
+     "title": "추위에 줄어드는 전기차 주행거리…배터리 기술은 어떻게 대응하나?",
+     "link": "https://www.voakorea.com/a/8234806.html",
+     "t": "2026-12-15T00:39:00+09:00",
+     "by": "voakorea.com"
+    },
     {
      "title": "중국산 전기차 비중 44%… 현대차·정부 공동 전선 구축",
      "link": "https://www.kmib.co.kr/article/20261214501817",
@@ -28,18 +34,12 @@
      "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603016",
      "t": "2026-12-14T23:20:00+09:00",
      "by": "autodaily.co.kr"
-    },
-    {
-     "title": "현대차·기아, 산업부·KAMA와 전기차 생태계 강화 MOU…고객 부담 낮추...",
-     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3172292",
-     "t": "2026-12-14T22:44:00+09:00",
-     "by": "ttlnews.com"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 36,
+   "count": 34,
    "items": [
     {
      "title": "쏘카, 카셰어링 2만5000대 경험으로 자율주행 차 운영 사업 추진",
@@ -75,7 +75,7 @@
   },
   {
    "name": "로봇",
-   "count": 20,
+   "count": 19,
    "items": [
     {
      "title": "한진-GS건설, 로봇이 아파트 현관까지 배송",
@@ -106,6 +106,78 @@
      "link": "http://www.hellodd.com/news/articleView.html?idxno=114237",
      "t": "2026-12-14T18:52:00+09:00",
      "by": "hellodd.com"
+    }
+   ]
+  },
+  {
+   "name": "배터리",
+   "count": 15,
+   "items": [
+    {
+     "title": "추위에 줄어드는 전기차 주행거리…배터리 기술은 어떻게 대응하나?",
+     "link": "https://www.voakorea.com/a/8234806.html",
+     "t": "2026-12-15T00:39:00+09:00",
+     "by": "voakorea.com"
+    },
+    {
+     "title": "배터리 화재 예방을 위한 실천적 제안",
+     "link": "http://www.kwangju.co.kr/article.php?aid=1797260700806333131",
+     "t": "2026-12-15T00:10:00+09:00",
+     "by": "kwangju.co.kr"
+    },
+    {
+     "title": "아우디, 겨울철 차량 무상점검 실시… 타이어·배터리 등 13개 항목",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364359",
+     "t": "2026-12-14T22:12:00+09:00",
+     "by": "biztribune.co.kr"
+    },
+    {
+     "title": "(사)한국배터리기술인협회, AI 데이터센터 시대, 실제 배터리 화재 대응...",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=406869",
+     "t": "2026-12-14T17:38:00+09:00",
+     "by": "fntoday.co.kr"
+    },
+    {
+     "title": "자율주행 ·배터리도 '집중근로' 발등에 불",
+     "link": "https://www.mk.co.kr/article/12233874",
+     "t": "2026-12-14T17:32:00+09:00",
+     "by": "mk.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "관세",
+   "count": 15,
+   "items": [
+    {
+     "title": "멕시코, 트럼프에 車 관세 인하 요구…가스 투자 협력 제안",
+     "link": "https://www.g-enews.com/view.php?ud=2026121419444224509a1f309431_1",
+     "t": "2026-12-15T02:00:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "美, 멕시코에 “과잉생산” 추가 관세 압박",
+     "link": "https://www.donga.com/news/Economy/article/all/20261214/135199292/2",
+     "t": "2026-12-15T00:32:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "[베트남 주간 이슈] 美 관세 리스크 끝물? '20% 방어' 기대감…95조 북남...",
+     "link": "https://www.insidevina.com/news/articleView.html?idxno=44752",
+     "t": "2026-12-14T18:58:00+09:00",
+     "by": "insidevina.com"
+    },
+    {
+     "title": "트럼프 \"李 만날 것\"… 관세 불확실성·알래스카 LNG 논의 '촉각'",
+     "link": "https://biz.sbs.co.kr/article_hub/20000352705?division=NAVER",
+     "t": "2026-12-14T18:26:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
+    {
+     "title": "“한국 자동차 들, 중국산 부품 세탁…美에 피해” 표적 관세 꺼낸 상황",
+     "link": "https://www.seoul.co.kr/news/international/2026/12/14/20261214500278?wlog_tag3=naver",
+     "t": "2026-12-14T18:22:00+09:00",
+     "by": "seoul.co.kr"
     }
    ]
   },
@@ -142,78 +214,6 @@
      "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=406869",
      "t": "2026-12-14T17:38:00+09:00",
      "by": "fntoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "상생",
-   "count": 14,
-   "items": [
-    {
-     "title": "힘든 일은 기계, 섬세한 일은 사람…'상생 분업' 서둘러야",
-     "link": "https://www.sidae.com/article/2026120914270993969",
-     "t": "2026-12-14T18:58:00+09:00",
-     "by": "sidae.com"
-    },
-    {
-     "title": "현대차·기아, EV 구매 부담 낮춘다… 8조원대 상생 협력도",
-     "link": "https://www.fnnews.com/news/202612141828123387",
-     "t": "2026-12-14T18:29:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "광주글로벌모터스 상생·미래전략TF 가동…성장대책 마련",
-     "link": "https://www.newsis.com/view/NISX20261214_0003908530",
-     "t": "2026-12-14T17:58:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "세액공제 혜택 협력사에… 현대차, 車산업 생태계 상생 행보",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261215010005705",
-     "t": "2026-12-14T17:56:00+09:00",
-     "by": "asiatoday.co.kr"
-    },
-    {
-     "title": "현대차·기아, 정부와 '전기차 생태계 강화' 맞손⋯2030년까지 8.5조 상생...",
-     "link": "http://www.inews24.com/view/2037141",
-     "t": "2026-12-14T17:48:00+09:00",
-     "by": "inews24.com"
-    }
-   ]
-  },
-  {
-   "name": "배터리",
-   "count": 14,
-   "items": [
-    {
-     "title": "배터리 화재 예방을 위한 실천적 제안",
-     "link": "http://www.kwangju.co.kr/article.php?aid=1797260700806333131",
-     "t": "2026-12-15T00:10:00+09:00",
-     "by": "kwangju.co.kr"
-    },
-    {
-     "title": "아우디, 겨울철 차량 무상점검 실시… 타이어·배터리 등 13개 항목",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364359",
-     "t": "2026-12-14T22:12:00+09:00",
-     "by": "biztribune.co.kr"
-    },
-    {
-     "title": "(사)한국배터리기술인협회, AI 데이터센터 시대, 실제 배터리 화재 대응...",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=406869",
-     "t": "2026-12-14T17:38:00+09:00",
-     "by": "fntoday.co.kr"
-    },
-    {
-     "title": "자율주행 ·배터리도 '집중근로' 발등에 불",
-     "link": "https://www.mk.co.kr/article/12233874",
-     "t": "2026-12-14T17:32:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "전기차 '중고 헐값' 딱지 떼려면…\"배터리 정보 공유가 해법\"",
-     "link": "https://zdnet.co.kr/view/?no=20261214160108",
-     "t": "2026-12-14T17:14:00+09:00",
-     "by": "zdnet.co.kr"
     }
    ]
   }

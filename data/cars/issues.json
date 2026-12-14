@@ -1,46 +1,52 @@
 {
- "updated": "2026-12-15T05:10:38.351586+09:00",
+ "updated": "2026-12-15T06:08:36.891153+09:00",
  "car": [
   {
    "name": "전기차",
-   "count": 107,
+   "count": 110,
    "items": [
+    {
+     "title": "[글로벌 이슈K] 볼보, 전기차 매출 늘고도 '적자'…현대차·기아에 던진...",
+     "link": "https://www.newspim.com/news/view/20261214000768",
+     "t": "2026-12-15T06:04:00+09:00",
+     "by": "newspim.com"
+    },
+    {
+     "title": "韓 전기차 골든타임 2~3년…정부 “소비자 부담 낮춰야” [Pick코노미]",
+     "link": "https://www.sedaily.com/article/20126642?ref=naver",
+     "t": "2026-12-15T06:04:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "전기차 세액공제 계기 경쟁력 제고 박차",
+     "link": "https://www.segye.com/newsView/20261214515210?OutUrl=naver",
+     "t": "2026-12-15T06:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "中 지리자동차 프리미엄 브랜드 ‘지크르’, 韓 럭셔리 전기차 시장 도...",
+     "link": "https://www.g-enews.com/view.php?ud=2026121417321164840c8c1c064d_1",
+     "t": "2026-12-15T05:36:00+09:00",
+     "by": "g-enews.com"
+    },
     {
      "title": "기름값 아끼려 전기차 샀는데…연 2만㎞씩 7년 타야 이득",
      "link": "https://www.joongang.co.kr/article/25487563",
      "t": "2026-12-15T05:00:00+09:00",
      "by": "joongang.co.kr"
-    },
-    {
-     "title": "\"전기차 살 때 부담 확 낮춘다\"… 현대차·기아, '국내생산세액공제' 맞...",
-     "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93193",
-     "t": "2026-12-15T03:14:00+09:00",
-     "by": "woodkorea.co.kr"
-    },
-    {
-     "title": "추위에 줄어드는 전기차 주행거리…배터리 기술은 어떻게 대응하나?",
-     "link": "https://www.voakorea.com/a/8234806.html",
-     "t": "2026-12-15T00:39:00+09:00",
-     "by": "voakorea.com"
-    },
-    {
-     "title": "중국산 전기차 비중 44%… 현대차·정부 공동 전선 구축",
-     "link": "https://www.kmib.co.kr/article/20261214501817",
-     "t": "2026-12-15T00:18:00+09:00",
-     "by": "kmib.co.kr"
-    },
-    {
-     "title": "현대차·기아, 전기차 골든타임 확보 팔걷어",
-     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075203",
-     "t": "2026-12-15T00:04:00+09:00",
-     "by": "ksilbo.co.kr"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 26,
+   "count": 24,
    "items": [
+    {
+     "title": "中 리오토, 美 반도체 통제 돌파 위해 ‘자체 자율주행 칩’ R&D 총력전",
+     "link": "https://www.g-enews.com/view.php?ud=2026121417362069030c8c1c064d_1",
+     "t": "2026-12-15T05:50:00+09:00",
+     "by": "g-enews.com"
+    },
     {
      "title": "[속보]李대통령 \"로봇· 자율주행 ·바이오 등 불합리한 규제 과감히 개선...",
      "link": "https://www.fnnews.com/news/202612150158507538",
@@ -64,19 +70,25 @@
      "link": "https://sateconomy.co.kr/news/view/1065601539513089",
      "t": "2026-12-14T19:20:00+09:00",
      "by": "sateconomy.co.kr"
-    },
-    {
-     "title": "항만 넘어 선박까지… KR, 자율주행 로봇 영역 확대",
-     "link": "https://www.fnnews.com/news/202612141919013554",
-     "t": "2026-12-14T19:20:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   },
   {
    "name": "G20 위대하게",
-   "count": 12,
+   "count": 14,
    "items": [
+    {
+     "title": "李대통령 \"G20을 다시 위대하게\"…구조적 저성장 돌파 3대 해법 제시",
+     "link": "https://view.asiae.co.kr/article/2026121505580849971",
+     "t": "2026-12-15T05:58:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "李대통령, 트럼프 앞 “G20 다시 위대하게”",
+     "link": "https://www.dt.co.kr/article/12100625?ref=naver",
+     "t": "2026-12-15T05:13:00+09:00",
+     "by": "dt.co.kr"
+    },
     {
      "title": "李 대통령 \"G20 다시 위대하게\" … 트럼프 \"매우 멋지다\" 화답",
      "link": "https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550001.html",
@@ -90,16 +102,40 @@
      "by": "etoday.co.kr"
     },
     {
-     "title": "트럼프 MAGA 빌린 李대통령 “G20을 다시 위대하게”…기술혁신으로 저...",
-     "link": "https://www.etoday.co.kr/news/view/2660751",
-     "t": "2026-12-15T02:48:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
      "title": "이 대통령 “구조적 저성장 극복해야…2028년 G20 다시 위대하게”",
      "link": "https://www.hani.co.kr/arti/politics/bluehouse/1292004.html",
      "t": "2026-12-15T02:48:00+09:00",
      "by": "hani.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "트럼프",
+   "count": 18,
+   "items": [
+    {
+     "title": "李대통령, 트럼프 앞 “G20 다시 위대하게”",
+     "link": "https://www.dt.co.kr/article/12100625?ref=naver",
+     "t": "2026-12-15T05:13:00+09:00",
+     "by": "dt.co.kr"
+    },
+    {
+     "title": "李 대통령 \"G20 다시 위대하게\" … 트럼프 \"매우 멋지다\" 화답",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550001.html",
+     "t": "2026-12-15T04:32:00+09:00",
+     "by": "newdaily.co.kr"
+    },
+    {
+     "title": "李대통령 “G20 다시 위대하게”…트럼프 “베리 나이스” [종합]",
+     "link": "https://www.etoday.co.kr/news/view/2660753",
+     "t": "2026-12-15T03:04:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "트럼프 언어로 성장 말한 李대통령…한미 '톱다운' 협상 주목",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449525",
+     "t": "2026-12-15T02:54:00+09:00",
+     "by": "einfomax.co.kr"
     },
     {
      "title": "李대통령 \"G20 다시 위대하게\"…트럼프도 이례적 \"베리 나이스!\"",
@@ -146,74 +182,38 @@
    ]
   },
   {
-   "name": "트럼프",
-   "count": 17,
+   "name": "구조적 저성장",
+   "count": 9,
    "items": [
     {
-     "title": "李 대통령 \"G20 다시 위대하게\" … 트럼프 \"매우 멋지다\" 화답",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550001.html",
-     "t": "2026-12-15T04:32:00+09:00",
-     "by": "newdaily.co.kr"
+     "title": "李대통령 \"G20을 다시 위대하게\"…구조적 저성장 돌파 3대 해법 제시",
+     "link": "https://view.asiae.co.kr/article/2026121505580849971",
+     "t": "2026-12-15T05:58:00+09:00",
+     "by": "view.asiae.co.kr"
     },
     {
-     "title": "李대통령 “G20 다시 위대하게”…트럼프 “베리 나이스” [종합]",
-     "link": "https://www.etoday.co.kr/news/view/2660753",
-     "t": "2026-12-15T03:04:00+09:00",
-     "by": "etoday.co.kr"
+     "title": "李대통령 “G20 구조적 저성장 극복 과제 안아…SI 기술혁신이 열쇠”",
+     "link": "https://www.kukinews.com/article/view/kuk202612150002?mtm_campaign=naver",
+     "t": "2026-12-15T05:28:00+09:00",
+     "by": "kukinews.com"
     },
     {
-     "title": "트럼프 언어로 성장 말한 李대통령…한미 '톱다운' 협상 주목",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449525",
-     "t": "2026-12-15T02:54:00+09:00",
-     "by": "einfomax.co.kr"
+     "title": "李대통령 “G20 구조적 저성장 극복이 과제…열쇠는 SI 기술혁신”",
+     "link": "https://www.ekn.kr/web/view.php?key=20261215028563261",
+     "t": "2026-12-15T04:34:00+09:00",
+     "by": "ekn.kr"
     },
     {
-     "title": "李대통령 \"G20 다시 위대하게\"…트럼프도 이례적 \"베리 나이스!\"",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449524",
-     "t": "2026-12-15T02:48:00+09:00",
-     "by": "einfomax.co.kr"
+     "title": "[전문] 李대통령 \"기술 혁신으로 구조적 저성장 반전\"…G20 정상회의 1세...",
+     "link": "https://www.newspim.com/news/view/20261215000004",
+     "t": "2026-12-15T02:52:00+09:00",
+     "by": "newspim.com"
     },
     {
-     "title": "트럼프 MAGA 빌린 李대통령 “G20을 다시 위대하게”…기술혁신으로 저...",
-     "link": "https://www.etoday.co.kr/news/view/2660751",
-     "t": "2026-12-15T02:48:00+09:00",
-     "by": "etoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "피터 메달라",
-   "count": 8,
-   "items": [
-    {
-     "title": "롤스로이스모터카, 아태지역 새 총괄에 '피터 메달라' 선임",
-     "link": "http://www.newsbrite.net/news/articleView.html?idxno=202133",
-     "t": "2026-12-15T03:14:00+09:00",
-     "by": "newsbrite.net"
-    },
-    {
-     "title": "롤스로이스, 신임 아태 총괄로 전 BMW 인니 대표 피터 메달라 임명",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2504287",
-     "t": "2026-12-14T21:34:00+09:00",
-     "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "롤스로이스, BMW 인니 대표 출신 피터 메달라 아태 총괄 선임",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=269888",
-     "t": "2026-12-14T17:02:00+09:00",
-     "by": "finomy.com"
-    },
-    {
-     "title": "BMW 인도네시아 이끈 피터 메달라, 롤스로이스 아태 총괄로",
-     "link": "https://www.dailian.co.kr/news/view/1727100/?sc=Naver",
-     "t": "2026-12-14T15:23:00+09:00",
-     "by": "dailian.co.kr"
-    },
-    {
-     "title": "롤스로이스모터카, 신임 아시아 태평양 지역 총괄 피터 메달라 선임",
-     "link": "https://sports.khan.co.kr/article/202612141511013?pt=nv",
-     "t": "2026-12-14T15:12:00+09:00",
-     "by": "sports.khan.co.kr"
+     "title": "이 대통령, \"G20 구조적 저성장 극복 과제 안아…AI 넘어 SI 기술혁신이...",
+     "link": "https://www.newsis.com/view/NISX20261215_0003908731",
+     "t": "2026-12-15T02:51:00+09:00",
+     "by": "newsis.com"
     }
    ]
   }
@@ -221,8 +221,14 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 20,
+   "count": 19,
    "items": [
+    {
+     "title": "' 오토바이 제한' 청담르엘, 배달 기사들 출입 '통제' 초소까지 설치했다",
+     "link": "https://www.news1.kr/society/general-society/6385708",
+     "t": "2026-12-15T05:26:00+09:00",
+     "by": "news1.kr"
+    },
     {
      "title": "거제서 오토바이 가 승용차 들이받고 도주…번호판 없어 '난감'(영상)",
      "link": "https://www.newsis.com/view/NISX20261214_0003907185",
@@ -246,12 +252,6 @@
      "link": "https://www.news1.kr/society/incident-accident/6385205",
      "t": "2026-12-13T18:09:00+09:00",
      "by": "news1.kr"
-    },
-    {
-     "title": "은평구서 버스· 오토바이 충돌… 오토바이 운전자 중상",
-     "link": "https://www.newsis.com/view/NISX20261213_0003906956",
-     "t": "2026-12-13T18:04:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },

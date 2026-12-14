@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-15 05:10 (한국 시간)
+갱신: 2026-12-15 06:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 229건)
-- **난방** (계절 살림, 기사 55건) · 많이 다룬 방향: 주의, 절약
+- **김장** (계절 살림, 기사 230건)
+- **난방** (계절 살림, 기사 56건) · 많이 다룬 방향: 주의, 절약
 - **관리비** (생활비·절약, 기사 17건)
 - **에너지바우처** (생활비·절약, 기사 8건)
 - **전기요금** (생활비·절약, 기사 7건) · 많이 다룬 방향: 절약
@@ -33,6 +33,9 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- [겨울엔 이거지] 겨울철 난방 비 지원 확대·한파쉼터 확대…방한 대책 ... (dailian.co.kr) https://www.dailian.co.kr/news/view/1727124/?sc=Naver
+- [박종면칼럼] BNK금융 독립이사들의 '독립경영' 실험 (bloter.net) https://www.bloter.net/news/articleView.html?idxno=681276
+- 대구한의대 한방의료체험타운, 윤성요양병원 김장 나눔 행사 참여 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10969284?ref=naver
 - 강북, 인적 안전망 총출동해 한파 위기가구 발굴 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/seoul_local/news_seoul/2026/12/15/20261215019001?wlog_tag3=naver
 - 경북도의회 기획경제위, 제2회 추경안 원안 가결…예산 감액·이월 집중... (ajunews.com) https://www.ajunews.com/view/20261215012714494
 - LADWP 미납 요금 단전·단수 유예, 오는 31일 만료 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512520
@@ -50,6 +53,3 @@
 - “ 난방 이 없으니까 이렇게 어렵게 살어”... 한파 속 연탄봉사 (chosun.com) https://www.chosun.com/national/national_general/2026/12/14/RXWKALRNA5C7PJC3DOT3ZNIK34/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 대구한의대 한방의료체험타운, 윤성요양병원과 김장 나눔 행사…환우 겨... (breaknews.com) http://www.breaknews.com/1259823
 - 컴닥터, 겨울철 난방 취약계층 위해 연탄 1만장 기탁 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=20261201102710928746a9e4dd7f_30
-- LG화학 청주공장, 보람동산에 '사랑의 김장 김치' 전달 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=942308
-- 울산시, 정부 지역별 전기요금 제 우대 적용 적극대처 (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=396966
-- 스마일게이트 '이클립스', 이용자 100명과 김장 600포기 나눔 (thedailypost.kr) https://www.thedailypost.kr/news/articleView.html?idxno=117946

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:10:38.351586+09:00",
+ "updated": "2026-12-15T06:08:36.891153+09:00",
  "topics": [
   {
    "name": "독감",
@@ -46,13 +46,19 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 27,
+   "count": 28,
    "angles": [
     "에 좋은",
     "먹는 법",
     "효능"
    ],
    "items": [
+    {
+     "title": "“ 혈당 높다면 지금 확인해 보세요”…매일 쓰는 칫솔에 ‘이것’ 있으...",
+     "link": "https://www.sedaily.com/article/20126641?ref=naver",
+     "t": "2026-12-15T06:02:00+09:00",
+     "by": "sedaily.com"
+    },
     {
      "title": "하루걸러 먹었더니…당뇨 생쥐 혈당, 5주 만에 정상",
      "link": "https://www.voakorea.com/a/8234799.html",
@@ -76,12 +82,6 @@
      "link": "https://kormedi.com/?p=2924138",
      "t": "2026-12-14T17:06:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "혈당 만 잡으면 끝? 당뇨병 맞춤 치료로 심장·신장까지 지킨다",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612140194",
-     "t": "2026-12-14T16:44:00+09:00",
-     "by": "sentv.co.kr"
     }
    ]
   },
@@ -170,6 +170,48 @@
    ]
   },
   {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 13,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "치매 상병자 104만명 시대…경도인지장애 조기 관리, 치료 선택지는",
+     "link": "https://www.kukinews.com/article/view/kuk202612140101?mtm_campaign=naver",
+     "t": "2026-12-15T06:02:00+09:00",
+     "by": "kukinews.com"
+    },
+    {
+     "title": "건강해지려 매일 먹은 달걀이 '독' 된다?...치매·심장병 부르는 최악의...",
+     "link": "https://www.fnnews.com/news/202612141909497368",
+     "t": "2026-12-15T05:20:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "주 1회 요리하는 노인, 치매 위험 최대 67% 낮아 (연구)",
+     "link": "https://www.insight.co.kr/news/586088",
+     "t": "2026-12-14T17:40:00+09:00",
+     "by": "insight.co.kr"
+    },
+    {
+     "title": "요리 못하는 사람일수록 주목…주 1회 '이것' 했더니 치매 위험 67% '뚝'...",
+     "link": "https://www.imaeil.com/page/view/2026121408174077926",
+     "t": "2026-12-14T12:24:00+09:00",
+     "by": "imaeil.com"
+    },
+    {
+     "title": "하루 4분30초 격하게 움직이면 ‘치매 위험’ 50% ‘뚝’ [ 건강 +]",
+     "link": "https://www.segye.com/newsView/20261213507810?OutUrl=naver",
+     "t": "2026-12-13T21:02:00+09:00",
+     "by": "segye.com"
+    }
+   ]
+  },
+  {
    "name": "다이어트",
    "kind": "운동·생활",
    "count": 12,
@@ -207,48 +249,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401476.html",
      "t": "2026-12-14T14:01:00+09:00",
      "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 11,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "주 1회 요리하는 노인, 치매 위험 최대 67% 낮아 (연구)",
-     "link": "https://www.insight.co.kr/news/586088",
-     "t": "2026-12-14T17:40:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "요리 못하는 사람일수록 주목…주 1회 '이것' 했더니 치매 위험 67% '뚝'...",
-     "link": "https://www.imaeil.com/page/view/2026121408174077926",
-     "t": "2026-12-14T12:24:00+09:00",
-     "by": "imaeil.com"
-    },
-    {
-     "title": "하루 4분30초 격하게 움직이면 ‘치매 위험’ 50% ‘뚝’ [ 건강 +]",
-     "link": "https://www.segye.com/newsView/20261213507810?OutUrl=naver",
-     "t": "2026-12-13T21:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "일주일에 한 번 했을 뿐인데…치매 위험 무려 67% 낮았던 ‘이 습관’, ...",
-     "link": "https://www.sedaily.com/article/20126158?ref=naver",
-     "t": "2026-12-13T20:24:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "\"일주일 딱 한 번이면 된다고?\"…치매 위험 67% 낮아진 뜻밖의 습관[실험...",
-     "link": "https://view.asiae.co.kr/article/2026121115314742112",
-     "t": "2026-12-13T07:03:00+09:00",
-     "by": "view.asiae.co.kr"
     }
    ]
   },
@@ -717,6 +717,41 @@
    ]
   },
   {
+   "name": "폐렴",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "\"고령층 폐렴 예방 전략, RSV 백신까지 확대해야\"",
+     "link": "https://www.dailypharm.com/user/news/345710?REFERER=NP",
+     "t": "2026-12-15T06:02:00+09:00",
+     "by": "dailypharm.com"
+    },
+    {
+     "title": "COPD 환자, 중추신경 진통제 복용 시 폐렴 입원 위험↑",
+     "link": "http://www.medical-tribune.co.kr/news/articleView.html?idxno=216326",
+     "t": "2026-12-14T15:10:00+09:00",
+     "by": "medical-tribune.co.kr"
+    },
+    {
+     "title": "독감 열 내렸는데 다시 오르면…폐렴 신호일 수 있다",
+     "link": "https://www.segye.com/newsView/20261211508162?OutUrl=naver",
+     "t": "2026-12-12T10:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "[박명윤의 건강칼럼] 폐렴, 80세 이상 사망원인 2위 ...목 근육 노화에도...",
+     "link": "http://kor.theasian.asia/archives/424884",
+     "t": "2026-12-12T09:56:00+09:00",
+     "by": "kor.theasian.asia"
+    }
+   ]
+  },
+  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 3,
@@ -795,34 +830,6 @@
      "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108777",
      "t": "2026-12-14T10:26:00+09:00",
      "by": "womentimes.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "폐렴",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "COPD 환자, 중추신경 진통제 복용 시 폐렴 입원 위험↑",
-     "link": "http://www.medical-tribune.co.kr/news/articleView.html?idxno=216326",
-     "t": "2026-12-14T15:10:00+09:00",
-     "by": "medical-tribune.co.kr"
-    },
-    {
-     "title": "독감 열 내렸는데 다시 오르면…폐렴 신호일 수 있다",
-     "link": "https://www.segye.com/newsView/20261211508162?OutUrl=naver",
-     "t": "2026-12-12T10:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "[박명윤의 건강칼럼] 폐렴, 80세 이상 사망원인 2위 ...목 근육 노화에도...",
-     "link": "http://kor.theasian.asia/archives/424884",
-     "t": "2026-12-12T09:56:00+09:00",
-     "by": "kor.theasian.asia"
     }
    ]
   },

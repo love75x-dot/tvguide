@@ -1,30 +1,30 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-15 05:10 (한국 시간)
+갱신: 2026-12-15 06:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **전기차** (언론사 107곳)
-   - 기름값 아끼려 전기차 샀는데…연 2만㎞씩 7년 타야 이득 https://www.joongang.co.kr/article/25487563
-   - "전기차 살 때 부담 확 낮춘다"… 현대차·기아, '국내생산세액공제' 맞... https://www.woodkorea.co.kr/news/articleView.html?idxno=93193
-   - 추위에 줄어드는 전기차 주행거리…배터리 기술은 어떻게 대응하나? https://www.voakorea.com/a/8234806.html
-2. **자율주행** (언론사 26곳)
+1. **전기차** (언론사 110곳)
+   - [글로벌 이슈K] 볼보, 전기차 매출 늘고도 '적자'…현대차·기아에 던진... https://www.newspim.com/news/view/20261214000768
+   - 韓 전기차 골든타임 2~3년…정부 “소비자 부담 낮춰야” [Pick코노미] https://www.sedaily.com/article/20126642?ref=naver
+   - 전기차 세액공제 계기 경쟁력 제고 박차 https://www.segye.com/newsView/20261214515210?OutUrl=naver
+2. **자율주행** (언론사 24곳)
+   - 中 리오토, 美 반도체 통제 돌파 위해 ‘자체 자율주행 칩’ R&D 총력전 https://www.g-enews.com/view.php?ud=2026121417362069030c8c1c064d_1
    - [속보]李대통령 "로봇· 자율주행 ·바이오 등 불합리한 규제 과감히 개선... https://www.fnnews.com/news/202612150158507538
    - 쏘카, 카셰어링 2만5000대 경험으로 자율주행 차 운영 사업 추진 https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612142339103020267
-   - 라이드플럭스, 15일부터 상암서 운전석 비운 자율주행 택시 공개 운행 https://www.thedailypost.kr/news/articleView.html?idxno=117960
-3. **G20 위대하게** (언론사 12곳)
+3. **G20 위대하게** (언론사 14곳)
+   - 李대통령 "G20을 다시 위대하게"…구조적 저성장 돌파 3대 해법 제시 https://view.asiae.co.kr/article/2026121505580849971
+   - 李대통령, 트럼프 앞 “G20 다시 위대하게” https://www.dt.co.kr/article/12100625?ref=naver
+   - 李 대통령 "G20 다시 위대하게" … 트럼프 "매우 멋지다" 화답 https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550001.html
+4. **트럼프** (언론사 18곳)
+   - 李대통령, 트럼프 앞 “G20 다시 위대하게” https://www.dt.co.kr/article/12100625?ref=naver
    - 李 대통령 "G20 다시 위대하게" … 트럼프 "매우 멋지다" 화답 https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550001.html
    - 李대통령 “G20 다시 위대하게”…트럼프 “베리 나이스” [종합] https://www.etoday.co.kr/news/view/2660753
-   - 트럼프 MAGA 빌린 李대통령 “G20을 다시 위대하게”…기술혁신으로 저... https://www.etoday.co.kr/news/view/2660751
-4. **로봇** (언론사 18곳)
+5. **로봇** (언론사 18곳)
    - 패러데이퓨처, 5조 3044억원 쏟고 차 20대 판매…완성차 매각하고 로봇... https://www.g-enews.com/view.php?ud=2026121421560188032bd56fbc3c_1
    - 독일 연방군, 외골격 로봇 최대 2500대 도입 추진 https://www.g-enews.com/view.php?ud=20261215025825144820990b2dc5_1
    - [속보]李대통령 "로봇· 자율주행 ·바이오 등 불합리한 규제 과감히 개선... https://www.fnnews.com/news/202612150158507538
-5. **트럼프** (언론사 17곳)
-   - 李 대통령 "G20 다시 위대하게" … 트럼프 "매우 멋지다" 화답 https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550001.html
-   - 李대통령 “G20 다시 위대하게”…트럼프 “베리 나이스” [종합] https://www.etoday.co.kr/news/view/2660753
-   - 트럼프 언어로 성장 말한 李대통령…한미 '톱다운' 협상 주목 https://news.einfomax.co.kr/news/articleView.html?idxno=4449525
-6. **피터 메달라** (언론사 8곳)
-   - 롤스로이스모터카, 아태지역 새 총괄에 '피터 메달라' 선임 http://www.newsbrite.net/news/articleView.html?idxno=202133
-   - 롤스로이스, 신임 아태 총괄로 전 BMW 인니 대표 피터 메달라 임명 http://www.enewstoday.co.kr/news/articleView.html?idxno=2504287
-   - 롤스로이스, BMW 인니 대표 출신 피터 메달라 아태 총괄 선임 http://www.finomy.com/news/articleView.html?idxno=269888
+6. **구조적 저성장** (언론사 9곳)
+   - 李대통령 "G20을 다시 위대하게"…구조적 저성장 돌파 3대 해법 제시 https://view.asiae.co.kr/article/2026121505580849971
+   - 李대통령 “G20 구조적 저성장 극복 과제 안아…SI 기술혁신이 열쇠” https://www.kukinews.com/article/view/kuk202612150002?mtm_campaign=naver
+   - 李대통령 “G20 구조적 저성장 극복이 과제…열쇠는 SI 기술혁신” https://www.ekn.kr/web/view.php?key=20261215028563261
 
 ## 지금 화제인 차
 - **넥쏘** 기사 7건
@@ -42,81 +42,81 @@
 - 렉스턴: out 2026-12-10 — 내달 출시 '렉스턴 PHEV'…KGM '택갈이' 시선에 기술로 답했다
 
 ## 지금 오토바이 이슈
-1. **오토바** (언론사 20곳)
+1. **오토바** (언론사 19곳)
+   - ' 오토바이 제한' 청담르엘, 배달 기사들 출입 '통제' 초소까지 설치했다 https://www.news1.kr/society/general-society/6385708
    - 거제서 오토바이 가 승용차 들이받고 도주…번호판 없어 '난감'(영상) https://www.newsis.com/view/NISX20261214_0003907185
    - 서울 은평구서 버스· 오토바이 충돌…바퀴 깔려 중상 https://www.ajunews.com/view/20261213185443341
-   - [속보]서울 은평구서 40대 오토바이 운전자 버스 바퀴에 깔려 ‘중상’ https://www.munhwa.com/article/11638320?ref=naver
 2. **세스코 배달통** (언론사 3곳)
    - 배민, 세스코와 배달통 위생 관리 나선다…라이더 500명에 키트 지원 https://zdnet.co.kr/view/?no=20261214195727
    - 배민, 세스코와 업계 최초 배달통 위생관리 키트 개발…라이더 500명 무... https://www.todayeconomic.com/news/article.html?no=33257
    - 배민-세스코, 배달통 위생 키트 개발…라이더 500명 선정 무상 지원 https://hbnpress.com/news/view/1065594515498606
 
 ## 지금 IT 이슈
-1. **모두** (언론사 53곳)
-   - 온 국민 비서 '모두의 AI '가 온다…SKT·KT·카카오 '3색 대결' https://www.jasm.co.kr/news/view/328230/?sc=Naver
-   - 'SKT·KT·카카오' 주도, 모두의 AI 오늘 출시 …나에게 맞는 AI 는 https://www.nocutnews.co.kr/news/6621562?utm_source=naver&utm_medium=article&utm_campaign=20261215050110
-   - "모두의 아이처럼, 국민 참여 필수"…'모두의 AI ', 피클, 뮤즈 제치려면 https://www.mt.co.kr/tech/2026/12/15/2026121416003638345
-2. **개인정보 유출** (언론사 27곳)
+1. **개인정보 유출** (언론사 26곳)
    - 법무부 ‘전자여행허가’ 신청 외국인 개인정보 유출 https://www.kmib.co.kr/article/20261214501942
    - 법무부 'K-ETA 해킹 '에 외국인 1.2만명 개인정보 유출 https://www.newscj.com/news/articleView.html?idxno=3457504
    - [유교경영리포트] 코웨이 고객 7만8,000명 개인정보 유출 … 정보 보호 투... https://www.cfnews.kr/news/article.html?no=114252
+2. **모두** (언론사 47곳)
+   - 정부, '모두의 AI' 15일 출범···SKT·KT·카카오 3종 서비스 개시 https://www.globale.co.kr/news/articleView.html?idxno=42253
+   - '모두의 AI ' 출범…뮤즈·피클의 '벽' 넘어설 수 있을까 https://www.edaily.co.kr/News/Read?newsId=01344806645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 모두의 AI 오늘 오전 10시 출격…SKT·KT·카카오, 국민 일상 바꿀 3가지... https://www.cbci.co.kr/news/articleView.html?idxno=636222
 3. **법무부 전자여행허** (언론사 21곳)
    - 법무부 ‘전자여행허가’ 신청 외국인 개인정보 유출 https://www.kmib.co.kr/article/20261214501942
    - ‘이번엔 외국인’…법무부 ‘전자여행허가’ 홈페이지서 개인정보 유... https://www.seoul.co.kr/news/society/2026/12/14/20261214500295?wlog_tag3=naver
    - 개인정보 또 털렸다…이번엔 법무부 ‘전자여행허가’ 사이트 https://www.khan.co.kr/article/202612142149005
-4. **해킹** (언론사 33곳)
-   - 연말 대목 덮친 연쇄 해킹에 약 1500억 원 날려…호주 총리, G20서 AI 빅테... https://www.g-enews.com/view.php?ud=202612142126565698fda4f5ab74_1
-   - 나사까지 노린 AI 해킹…미 정부기관 80곳 당해 http://www.yonhapnewstv.co.kr/news/AKR20261215044929Q1Z
-   - 법무부 해킹 당해 외국인 1만2000명 정보 유출 https://www.donga.com/news/Society/article/all/20261215/135200020/2
-5. **카카오** (언론사 27곳)
-   - 온 국민 비서 '모두의 AI '가 온다…SKT·KT·카카오 '3색 대결' https://www.jasm.co.kr/news/view/328230/?sc=Naver
-   - 'SKT·KT·카카오' 주도, 모두의 AI 오늘 출시 …나에게 맞는 AI 는 https://www.nocutnews.co.kr/news/6621562?utm_source=naver&utm_medium=article&utm_campaign=20261215050110
-   - [카카오그룹] 카카오, 국산 AI 모델 기반 '톡톡박사' 공개…카카오페이... https://www.webeconomy.co.kr/news/articleView.html?idxno=2414772
-6. **에이전트** (언론사 17곳)
-   - 오픈 AI ·구글, 말 한마디로 PC 조작·결제까지… ‘ AI 에이전트’ 대전 https://www.chosun.com/economy/tech_it/2026/12/15/LULDVH5JCBFUVDAA6JAX6TMM5I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - 구글, 일상 대행 AI 에이전트 공개…한국도 1차 출시 국 https://www.newspim.com/news/view/20261215000006
-   - [시론] 에이전트 시대 승자의 조건 https://www.hankyung.com/article/2026121493171
+4. **해킹** (언론사 39곳)
+   - 정태영의 현대카드, 80만명 정보 털렸다…대표 경질된 롯데카드 해킹 사... https://realty.chosun.com/site/data/html_dir/2026/12/14/2026121402333.html
+   - 제약·도매·약국 IT 업체까지 해킹 …의약계 정보 보안 '빨간불' https://www.dailypharm.com/user/news/345717?REFERER=NP
+   - 인스타 먹통·하늘길 마비에 AI 해킹 공습까지…지구촌 덮친 '디지털 스... https://www.newsis.com/view/NISX20261214_0003908437
+5. **에이전트** (언론사 20곳)
+   - 구글 개인용 AI 에이전트, 무료로 선보여...한국 미국 캐나다 호주 등 4... http://www.beyondpost.co.kr/view.php?ud=2026121506013887672aaae0046f_30
+   - AI 에이전트 대전이 놓치고 있는 선제적 경제의 역설 [이승현의 AI 네이... https://it.chosun.com/news/articleView.html?idxno=3000000003299
+   - 구글도 개인용 AI 에이전트 출시 …뮤즈·닷츠에 맞불 https://www.dt.co.kr/article/12100627?ref=naver
+6. **전화** (언론사 22곳)
+   - 전화·카톡으로도 일 척척… 전국민 ‘ AI 비서’ 시대 열렸다 https://www.segye.com/newsView/20261214515206?OutUrl=naver
+   - 전화·예약·민원까지 척척…'모두의 AI ' 오늘 서비스 개시 https://www.yna.co.kr/view/AKR20261214157600017?input=1195m
+   - “내 번호로 대신 전화 걸고, 카톡으로 한글 편집”…‘모두의 AI ’ 15일... https://www.mk.co.kr/article/12234169
 
 ## 최근 자동차·오토바이 소식
-- LG전자, 美 티모바일 상용망서 차량 통신 실증…전송속도 20% 개선 (the-today.com) https://www.the-today.com/news/articleView.html?idxno=95095
-- 젠슨 황 스캔들 불똥?… 美, 중국 내 한국 반도체 공장 ‘정조준’ (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2026/12/15/20261215006006?wlog_tag3=naver
-- 내연기관 풀가동 뒤 가려진 ‘2028년 절벽’…한국GM 부평공장의 불안 ... (kyeonggi.com) https://www.kyeonggi.com/article/20261214580524
-- “배터리 교체” 충전 3분컷 중국…한국은 “기기 먹통” 입구컷 [르포... (joongang.co.kr) https://www.joongang.co.kr/article/25487562
-- 기름값 아끼려 전기차 샀는데…연 2만㎞씩 7년 타야 이득 (joongang.co.kr) https://www.joongang.co.kr/article/25487563
-- '속 보이는' 투명 초음파…동시에 더 정확히 본다 [헬스LAB] (fnnews.com) https://www.fnnews.com/news/202612141442412123
-- 과학은 놀이터에서, 영어는 요리하며 배운다 (donga.com) https://www.donga.com/news/Society/article/all/20261215/135199476/2
-- 李대통령 “G20 구조적 저성장 극복이 과제…열쇠는 SI 기술혁신” (ekn.kr) https://www.ekn.kr/web/view.php?key=20261215028563261
-- 李 대통령 "G20 다시 위대하게" … 트럼프 "매우 멋지다" 화답 (newdaily.co.kr) https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550001.html
-- 더 강해지는 美 NDAA… ‘안보우산’ 고리로 동맹국 경제·안보주권까지... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121414080003238?did=NA
-- K배터리의 위기, 캐즘인가 경쟁력 상실인가...반전 전략은 (newsverse.kr) https://www.newsverse.kr/news/articleView.html?idxno=12251
-- [단독] 삼성SDI 헝가리법인 "제3생산동 2028년 가동 가능…니켈계부터 생... (the-today.com) https://www.the-today.com/news/articleView.html?idxno=95093
-- 패러데이퓨처, 5조 3044억원 쏟고 차 20대 판매…완성차 매각하고 로봇... (g-enews.com) https://www.g-enews.com/view.php?ud=2026121421560188032bd56fbc3c_1
-- 테슬라 로보택시 등록 2295대…사이버캡 공급 확대 (g-enews.com) https://www.g-enews.com/view.php?ud=202612141904369379a1f309431_1
-- 엔비디아 피지컬 AI 매출 33조 전망…데이터센터에 수요 집중 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121421221667959a1f309431_1
-- 영국 버넘 총리, 시진핑과 첫 정상회담…“AI·사이버 안보 논의할 것” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738697&ref=A
-- 중국, 내수 진작 위해 2027년 자동차 소비세 소매 과세 전환 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121419522051992bd56fbc3c_1
-- 페달 오조작 방지장치, 고령자 보급 늘린다 (mt.co.kr) https://www.mt.co.kr/estate/2026/12/15/2026121419480176968
-- 중국 희토류 수출 통제…미중 정상 회담 계기로 돌파구 마련되나 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738690&ref=A
-- 李대통령, G20서 "'슈퍼 AI' 혁신은 세계 경제 반전시킬 열쇠" (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5095067
+- [글로벌 이슈K] 볼보, 전기차 매출 늘고도 '적자'…현대차·기아에 던진... (newspim.com) https://www.newspim.com/news/view/20261214000768
+- 韓 전기차 골든타임 2~3년…정부 “소비자 부담 낮춰야” [Pick코노미] (sedaily.com) https://www.sedaily.com/article/20126642?ref=naver
+- 전기차 세액공제 계기 경쟁력 제고 박차 (segye.com) https://www.segye.com/newsView/20261214515210?OutUrl=naver
+- 연말 앞두고 '하브' 잘 팔리는 이유…"100만원 더 내기 전에 막차 타자" (hankyung.com) https://www.hankyung.com/article/202612148965g
+- 세수 35조 구멍나는데...다카이치, 37년 만에 소비세 %→1% 내린 배경은... (sedaily.com) https://www.sedaily.com/article/20126620?ref=naver
+- [2027 생생 車산업 전망] ① 국내 車생산 2022년 이후 최저...해외생산 늘... (livebiz.today) https://www.livebiz.today/news/articleView.html?idxno=207586
+- '고령 운전자' 사고도 늘고 사망자는 더 늘고…"적성검사만으로 안돼" (newsis.com) https://www.newsis.com/view/NISX20261214_0003908134
+- [유효상 칼럼] 왜 테슬라와 스페이스X 합병은 7주 만에 좌초됐나 (mt.co.kr) https://www.mt.co.kr/opinion/2026/12/15/2026121014231181831
+- [직썰 2026 결산] AI에 미래 건 통신 3사…신성장동력 확보 경쟁 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=156968
+- 中 희토류 빗장에 AI 반도체까지 ‘흔들’…미중 정상회담서 돌파구 찾... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10969296?ref=naver
+- 삼전하닉에 밀린 만년 3등의 반전…‘세계최초’ 들고나온 마이크론 (mk.co.kr) https://www.mk.co.kr/article/12234175
+- 李대통령 "G20을 다시 위대하게"…구조적 저성장 돌파 3대 해법 제시 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121505580849971
+- 中 리오토, 美 반도체 통제 돌파 위해 ‘자체 자율주행 칩’ R&D 총력전 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121417362069030c8c1c064d_1
+- 기아 美 조지아 공장 도장 라인 지키는 로봇개 스팟, 아틀라스까지 온다 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121505353396612bd56fbc3c_1
+- 한국산 車부품에도 '유럽산' 도장…관련법 유럽의회 상임위 통과 (news1.kr) https://www.news1.kr/world/international-economy/6386676
+- 中 지리자동차 프리미엄 브랜드 ‘지크르’, 韓 럭셔리 전기차 시장 도... (g-enews.com) https://www.g-enews.com/view.php?ud=2026121417321164840c8c1c064d_1
+- [데스크칼럼] AI 다음은 '시니어'…새로운 기회, 청년일자리도 해결 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5094981
+- 李대통령 “G20 구조적 저성장 극복 과제 안아…SI 기술혁신이 열쇠” (kukinews.com) https://www.kukinews.com/article/view/kuk202612150002?mtm_campaign=naver
+- ' 오토바이 제한' 청담르엘, 배달 기사들 출입 '통제' 초소까지 설치했다 (news1.kr) https://www.news1.kr/society/general-society/6385708
+- 李대통령, 트럼프 앞 “G20 다시 위대하게” (dt.co.kr) https://www.dt.co.kr/article/12100625?ref=naver
 
 ## 최근 IT 소식
-- 마우스·키보드 사라지나… 오픈 AI , 컴퓨터 조종 AI 승부수 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514059
-- 온 국민 비서 '모두의 AI '가 온다…SKT·KT·카카오 '3색 대결' (jasm.co.kr) https://www.jasm.co.kr/news/view/328230/?sc=Naver
-- 클로드 아이폰 위젯, 말로 만들지만 앱 닫아도 사용량 차감…하루 30회... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183240
-- 내가 가는 길이 보여, 너의 메시지가 들려…안경 기능 어디까지 가나 (segye.com) https://www.segye.com/newsView/20261214505649?OutUrl=naver
-- 메타 인스타·페북, 전세계 접속 장애 (seoul.co.kr) https://www.seoul.co.kr/news/economy/IT/2026/12/15/20261215030005?wlog_tag3=naver
-- 전국민 무료 AI 비서 ‘모두아이’ 나왔다 (seoul.co.kr) https://www.seoul.co.kr/news/economy/2026/12/15/20261215001005?wlog_tag3=naver
-- 젠슨 황 스캔들 불똥?… 美, 중국 내 한국 반도체 공장 ‘정조준’ (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2026/12/15/20261215006006?wlog_tag3=naver
-- "깜빡한 일까지 알아서 챙긴다"…구글, 새 AI 비서 韓 출시 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01226726645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 'SKT·KT·카카오' 주도, 모두의 AI 오늘 출시 …나에게 맞는 AI 는 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6621562?utm_source=naver&utm_medium=article&utm_campaign=20261215050110
-- MS 클라우드 장애 에 멈춰 선 인도 하늘길…인디고 230편 결항 (g-enews.com) https://www.g-enews.com/view.php?ud=202612141524561251fda4f5ab74_1
-- [인터뷰] “AI가 키운 보안 비용 비대칭성…1초마다 접속 주소 바꾸는 ‘... (etoday.co.kr) https://www.etoday.co.kr/news/view/2660219
-- 관세 문턱에 中 장비 허가까지…삼성·SK, G20 통상 담판 '예의주시' (ajunews.com) https://www.ajunews.com/view/20261214150719272
-- 애플워치 AI 기능 출시 무기한 연기…특허소송도 최종 패배 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01203766645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- ‘공짜 AI비서’ 푸는 구글…“보안에 집중” 시리 키우는 애플 [팩플] (joongang.co.kr) https://www.joongang.co.kr/article/25487564
-- 연말 대목 덮친 연쇄 해킹에 약 1500억 원 날려…호주 총리, G20서 AI 빅테... (g-enews.com) https://www.g-enews.com/view.php?ud=202612142126565698fda4f5ab74_1
-- '두산 5세' 박상수 상무, 실트론 통합 지원 조직서 첫 임원 행보…"웨이... (newsis.com) https://www.newsis.com/view/NISX20261214_0003908446
-- [단독] 고졸이지만 노조 출신…폴리텍 학장 6명 낙하산 논란 (joongang.co.kr) https://www.joongang.co.kr/article/25487569
-- 걷기보다 일하기가 먼저다 : 갤럭시제너럴, 1992년생 베이징대 교수가 ... (fntimes.com) https://www.fntimes.com/html/view.php?ud=202612141602015842c1c16452b0_18
-- “구로역 3분? 도보 10분”… AI 뮤즈, 전세 허위 매물도 걸렀다 (joongang.co.kr) https://www.joongang.co.kr/article/25487552
-- 나사까지 노린 AI 해킹…미 정부기관 80곳 당해 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261215044929Q1Z
+- 삼성전자 DX, 공조·로봇·메드텍에 승부수…B2B 영토 공격적 확장 (consumernews.co.kr) https://www.consumernews.co.kr/news/articleView.html?idxno=770455
+- 오픈AI 스카이다이브, 맥 조작 17배 빨라졌지만 월 100달러 요금제 는 주... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183244
+- [차가운 강남언니①]'사진 유출 이 대수?' 172만명 유출 뒤에도 10대↑ (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=893332
+- NASA·에너지부 등 美 정부기관 80여곳 AI해킹 피해 (dt.co.kr) https://www.dt.co.kr/article/12100628?ref=naver
+- 구글 개인용 AI 에이전트, 무료로 선보여...한국 미국 캐나다 호주 등 4... (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=2026121506013887672aaae0046f_30
+- 정부, '모두의 AI' 15일 출범···SKT·KT·카카오 3종 서비스 개시 (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42253
+- '모두의 AI ' 출범…뮤즈·피클의 '벽' 넘어설 수 있을까 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01344806645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 글로벌 반도체 장비, 2028년 ‘사상 최고치’ 경신 전망… AI 2나노·HBM ... (g-enews.com) https://www.g-enews.com/view.php?ud=2026121420485751300c8c1c064d_1
+- 정태영의 현대카드, 80만명 정보 털렸다…대표 경질된 롯데카드 해킹 사... (realty.chosun.com) https://realty.chosun.com/site/data/html_dir/2026/12/14/2026121402333.html
+- 전화·카톡으로도 일 척척… 전국민 ‘ AI 비서’ 시대 열렸다 (segye.com) https://www.segye.com/newsView/20261214515206?OutUrl=naver
+- 광고 매출 80% 성장에도 넷플릭스는 왜 아쉬울까 [엔터코노미] (mtn.co.kr) https://news.mtn.co.kr/article/2026121410010373040
+- MS·메타 서비스 잇단 장애… 인스타 먹통에 항공편 결항 (segye.com) https://www.segye.com/newsView/20261214518349?OutUrl=naver
+- 모두의 AI 오늘 오전 10시 출격…SKT·KT·카카오, 국민 일상 바꿀 3가지... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=636222
+- [논현광장-김대종의 경제진단] 기업 보안투자는 생존 문제다 (etoday.co.kr) https://www.etoday.co.kr/news/view/2660723
+- 법무부 홈피서 외국인 1.2만명 정보 유출 (segye.com) https://www.segye.com/newsView/20261214519121?OutUrl=naver
+- 제약·도매·약국 IT 업체까지 해킹 …의약계 정보 보안 '빨간불' (dailypharm.com) https://www.dailypharm.com/user/news/345717?REFERER=NP
+- 삼성전자, 평택 P4·P5 양대 ‘메가팹’ 가동 속도… 2028년 D램 공급 과... (biz.chosun.com) https://biz.chosun.com/it-science/ict/2026/12/15/NKWN5ATU7JAEBLMWKKIASLM7LY/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- [노트북 너머] 물려받고 싶지 않은 일 (etoday.co.kr) https://www.etoday.co.kr/news/view/2660379
+- [박원재의 경제가 답이다] 서민을 위한 정부? 약자부터 밀려난다 (ajunews.com) https://www.ajunews.com/view/20261211162521301
+- 130조 ‘큰 장’ 선다…기금 운용시장 판도 바뀌나① (kukinews.com) https://www.kukinews.com/article/view/kuk202612140078?mtm_campaign=naver

@@ -1,12 +1,12 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-15 05:10 (한국 시간)
+갱신: 2026-12-15 06:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 30건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **혈당** (질환·증상, 기사 27건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
+- **혈당** (질환·증상, 기사 28건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
 - **고혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
+- **치매** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **다이어트** (운동·생활, 기사 12건) · 많이 다룬 방향: 효능, 에 좋은
-- **치매** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **감기** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
 - **혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **당뇨** (질환·증상, 기사 7건)
@@ -18,6 +18,15 @@
 - **콜레스테롤** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 먹는 법
 
 ## 최근 24시간 건강 소식
+- EU 최초 골화성 섬유이형성증 치료제 나오나? (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=16&nid=336596
+- ‘젠벡서스’, 다발골수종 무진행생존기간 2배…경구 치료제 경쟁력 입... (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336600
+- "고령층 폐렴 예방 전략, RSV 백신까지 확대해야" (dailypharm.com) https://www.dailypharm.com/user/news/345710?REFERER=NP
+- “ 혈당 높다면 지금 확인해 보세요”…매일 쓰는 칫솔에 ‘이것’ 있으... (sedaily.com) https://www.sedaily.com/article/20126641?ref=naver
+- 치매 상병자 104만명 시대…경도인지장애 조기 관리, 치료 선택지는 (kukinews.com) https://www.kukinews.com/article/view/kuk202612140101?mtm_campaign=naver
+- 더글라스 그라함, 『산 음식 , 죽은 음식 』 (abcn.kr) https://www.abcn.kr/news/articleView.html?idxno=95652
+- 교사 전보부터 고교학점제까지…서울교육청, 정책 연구 심포지엄 (news1.kr) https://www.news1.kr/society/education/6386258
+- 건강해지려 매일 먹은 달걀이 '독' 된다?...치매·심장병 부르는 최악의... (fnnews.com) https://www.fnnews.com/news/202612141909497368
+- 운동 돕던 재활로봇…인지재활에 낙상 예방까지 넘본다 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172543&ref=naverpc
 - 현대는 특화매장, 신세계는 상표 출원…백화점들, ‘ 건강 소비’ 시장 ... (etoday.co.kr) https://www.etoday.co.kr/news/view/2660611
 - “빠른 효과보다 장기적 관리 원하는 ‘스킨 롱제비티’ 시대 왔다” (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102190.html
 - 또 화장실?…감자칩·팝콘 즐겨 먹는 아이 ‘이 질환’ 위험 높다 (nongmin.com) https://www.nongmin.com/article/20261214500232
@@ -39,12 +48,3 @@
 - [윤희영의 News English] 감기엔 비타민 C라는 주장은 틀렸다 (chosun.com) https://www.chosun.com/opinion/specialist_column/2026/12/14/YB3PT7XZ45BDLFUONDB44WUEHI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - “아침 공복에 먹으면 독소 배출”… 의사가 실제로 먹는 식단 보니 (kormedi.com) https://kormedi.com/?p=2924694
 - 조윈 이기숙·유석호의 예방 설계도, 책값은 왜 1만9988원일까 [신간] (sports.donga.com) https://sports.donga.com/life/article/all/20261214/135200234/1
-- 부산진해경제자유구역청, 대형 공사장 8곳 점검…겨울철 위험 요인 확인 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=725519
-- 감기 나았는데 기침 이어지는 이유, 궁금했죠? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402437.html
-- 삼성창원병원, 심뇌혈관 질환 최신 치료기술 공유…지역 의료협력 강화 (kukinews.com) https://www.kukinews.com/article/view/kuk202612140237?mtm_campaign=naver
-- 을지대 임현성 교수팀, AI 스마트안경 실증 연구 주목…우수논문상 3편... (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1028194
-- 독감 ·코로나 아닌 또 다른 바이러스 확산…손 소독제도 효과 제한적 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512503
-- 심근경색·뇌졸중 발생 감소…뇌졸중 사망 위험 UP (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510978978
-- 단양군, 40∼64세 맞춤형 운동 프로그램 마무리 (breaknews.com) http://www.breaknews.com/1259860
-- [똑똑한유통] 오뚜기 푸드 에세이 88편 시상, 동서 식품 오레오 윈터 에... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261214027153075
-- 70세 이상 2,157명 추적…오메가-3 섭취군 노화 지연 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3781789

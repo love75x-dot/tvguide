@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-15 05:10 (한국 시간)
+갱신: 2026-12-15 06:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 소녀시대 태연 "사람답게 살고 싶다"…결혼·연애 고민 고백 (기사 5건) https://news.nate.com/view/20261214n33726
 - '우리들의 발라드2' 문근영, 코로나 확진…결승전 불참 (기사 2건) https://news.nate.com/view/20261214n33734
@@ -23,18 +23,18 @@
 - 박주호♥안나 셋째 子 진우, 아이돌급 미모…폭풍성장 근황 [마데핫리뷰] (기사 1건) https://news.nate.com/view/20261214n20407
 
 ## 최근 연예 기사
+- 16% ‘굿파트너2’마저 제쳤다…750억 쏟아붓더니 ‘넷플릭스 1위’ 휩쓴 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE05VmgtVHkzYlZiTEFVbmdVaGRtMXkyRnFVNDVhaGdWZGt2TkFuRmh2cUdPRlozRjBRMlZpUHNPa2JsRVRsS3FQWmhaS2syUlJHT1FVYTR3?oc=5
+- 2026년 콘텐츠 업계 AI 활용 결산: 음악부터 드라마·출판까지 📺📚 (뉴닉) https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NdGUzS3RNc0xOa053WjhROTVTTWFOQnZfN2RZenIxVzczTll5cDEteVlBdTNMemlWMVpwSVAyODJqWVd5b0ptc0VFMlItZmctZVZ2bkRVRQ?oc=5
 - '김종현과 열애' 이현주 누구?…'에이프릴 왕따' 폭로한 멤버 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFA3bktXczBCRlpLLTZYZEkxMTdfekFWS1Zfc091d0RpbkZNSUNJY1U0Y1JiSmRnUUNVWkk3bjkxaXJUUXMxRXE4QWdmNUJ4cUZOTGxnNlc4R2lUdnJVamtFZ1Q1UEx0T3BKc2lHb0d4dnR1ODDSAXhBVV95cUxQRTVqSkQxZ2dOc09vanFKZlI5NHJVODhsTFNJOTJXTmY3T0lWV0tHTnFvSXhsM2hINTVVMmY3QTRwZGlPZnRpNmFOX1hLb19PV2pubi1pMWlaQ01kcFBld3Jfb3RPVWFscUNaTUFHUUJhMGltcUkyR2Y?oc=5
 - [단독]차은우, 현 소속사 판타지오와 재계약 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xbTJkTnVjZWdXZUVTbmpyNXpSWTdycVJXMG1EdjczLW90UXpZNTRXNlhKSTlDdXdyNFMtUUMzOVhkS3gySV9sVE1kcVlTWjhORmlqSw?oc=5
 - [연예리포트] 어벤져스·듄 예매 182만 장 돌파…연말 극장가 대격돌 (강릉뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTFA2SWVmd0VHY3h2eGwwcWZ2RWJFTU93Zmp4U0hobUwzWWhFd1hyZ1VXLVdMb0JHeU9ZekI4YTA0ajNXNm9uR2pDSjBnZUF0ZmFmdl9hQzdRZWl0OFdnQnJuWmtfZzZTdXhGWUVrTTVOOA?oc=5
 - '틈만나면,' 한효주·유연석 10년 만 재회, 공명, 재출연 여유에 소탈 먹방까지 (www.frame-less.co.kr) https://news.google.com/rss/articles/CBMibkFVX3lxTE5iZHpDZmxoelAwcV82TTNNNHpFQktfa2o1ei10UFZWZk9zUFVmZm9iNDIzOGQ3LXFhV29XdkpmXzdFU3d0UEhORy1iam1ITTIteFN1S3N2dno2OGdvYm9Qdjg3V2w0Nkc4OVVsNERB?oc=5
 - ‘틈만나면,’ 70회 한효주·공명 출연…북촌서 시민들과 미션 (www.diarypoint.com) https://news.google.com/rss/articles/CBMia0FVX3lxTE5uYW9OS2xVb0p6VmNmRXRhSUVHVFFZdWg5VE5pNWNvb0xleGQ2cmo2S1FHeXg2RjFJa2NHOW52RlpzSXA2SHI3aTR6bGxGbHExdjBBSnZHd2xuc2FMS2dqMUhEVGhDdFp0bUx3?oc=5
 - 기안84, 지예은 결혼 소식에 각성… “내 나이가 확 느껴졌다” (‘나혼산’) (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Jbnl4ZVZ2dDBsTzZkTzk4ZDZzaWN4MXJhX1BpUXB1Yk4tbWZDWjY2Vmw2UVh5NGFhaER4eTBUM2IxLUw0VG1PdU5BOUEya0hzSGRpY1ZHYjhZNUxZWVMxbXMzaw?oc=5
-- 장나라표 법정물 시즌2도 통했다…"굿파트너2" 15% 돌파 (라디오코리아) https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsSE90X1AtOU5zX3luQWJSUXhnX2Frb3hWYkpiQ0dPNjd5VGZFU3dMWFFON0REMFJ2THVacTZ1LWx5YnVlVGdDLXFEenUxVWQ1elcxN3Z4RkNCRm9XOVRB?oc=5
 - 이현주 김종현 열애 인정, 전역 후 3년 만의 팬콘서트 바로 다음 날 전해진 소식 : 네이버 블로그 (Naver Blog) https://news.google.com/rss/articles/CBMikAFBVV95cUxNWmZyRnF2YVBxc3BmeXM0S1JvckNPU0FBZkpPc0RVOUhkVlc1QlIxcldoOVlNZk5fd3NtTFRKd0xMbm9EZEpvMzNMNlBEZlN6bDlJMFVIX1pDZVUyNE1JNHJWRzhMTG5zY2NwU3VjX0d4Z3lGNEg5aXEwOEtTM3U1bFQ4NzRFWVhjdWZzUW9XNDc?oc=5
 - 본업 잘하는 전소민, 시청률 3배 견인 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Rdlh2UkdueXBSTmIwUUhyUGF3WExLVENmZGRIdkRIQVZfLV9nYXdUWF8zd1J5T3ZDU0MyMms0c1JsNmdGQ3M2OWt0WW8xU2JMRlAtag?oc=5
 - 양상국 천이슬 열애 "교제한 지 한 달…예쁘게 봐주세요" (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxaWJsV0NNRU40VnpUOUNvTGRHUzE4SXlyVzd3aFVsWUI1cFhTdHhJanB3dFBOQmlIXzdlZjVHdUpqRlVJQTZsdzRQbU9NOFJrV0hsdw?oc=5
 - '놀면 뭐하니?' '95 서울가요제 1부 효과에 자체 최고 시청률 경신, 분당 최고 8.9% (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTFBRLUJvcXJrU2tGWl9QaGdEZXFtRnhXZllCdmlxazU0c19zV0IxaWVFWGVNTWZNT1NHS3YtQnFtWjlIcEFES3lHOXFCZzZ5aG8zYzJVT21nYWM3ZDB6cXVhd0dkcHdDMmZyVENaSDJB?oc=5
-- 코난 성우 “드라마 출연할 때마다 살인사건 일어날 거 같다고..” [RE:뷰] (TV리포트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KUHVrVHRhQTBYMWotRzlpQldteXN3WFFCb1hiMWpHTU5pMTFkek1MT0plVVJmMUdzUGhtZmdOMUg2aEpWUl81TkdINkRTd1JYT0VNTVZuVmxlUjRf0gFiQVVfeXFMT2QxOWdBZFJwYjRUVWs5cGFGVFdBT3FXTkxFUFE0Q2M2WldlYkRtOWstNXp5eUdKMldKVGNVLVhmR0pTUFFDX3VZNWMwVTFhaVprLU5tUlVPenhMUFVOd0k4Q0E?oc=5
 - 고경표 지우기 통했다…첫방부터 ‘1위’ 싹쓸이하더니 구독 기여 2주 연속 ‘정상’ 휩쓴 韓 예능 (TV리포트) https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tUkh6amE2emxMOHhWSlZwZUNyeURZaHJyQThUSWpJdWlsOXJIS0hZOFpPNmVtNWhXZW9tLTVjVFRoQXZHbWk1eExtcDM1cVpaenpERjV5bGVpb1cwQXfSAWNBVV95cUxQal9DVkphaldFdjZvVVRHMTFFeklqWmlDeGNyaXpBZ1BxR0k2d280dmkwRENsWHdhM3hBS1FNV3hVdFY3QlNHY3ZJS1lFMjRKZXN6SlFOVXU5T0tMQTMyNFJQLWM?oc=5
 - ‘아이돌 커플 탄생’ 김종현♥이현주, 열애 인정.. 동거 의혹엔 “사실무근” 선 긋기 [공식] (TV리포트) https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FaTlTSjJCdlhDVjQxRW9ma0tVU3dsZDVYZjdXME1iSVYwU21tWTdfYWlNRkVqaUxEcFJqbVNURHRhbjJOSHhkODFCSDJCN2djaW1aSDNuONIBXEFVX3lxTE16WkFITTVLTUpLVzJlcUR0N3R1VW4xT2hXVjA1QjVrVE8ydVlWcUxlYjE4OXR1TXFFQVMwWXBPTlNHOXFBbVMzUGNRQ0VWN254SWxuTXZrb0tkM19Q?oc=5
 - '우발2' 최종 우승자 김소연, 울컥해 눈물...박예승, 2위로 준우승 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RM3I2VnZCTkd5TS16OVFVdFMwWnd5bUkwME5lRkh0ME9qTDRSMkpxcWtBR0lYZWRFbGp4cUltOU1rY1JCTFJQa2VGdU00aHhOYldjc19rVGhfSnBzSWtDTU5oSU1tUQ?oc=5

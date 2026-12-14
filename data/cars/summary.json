@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:08:33.263518+09:00",
+ "updated": "2026-12-14T11:08:30.851854+09:00",
  "hot": [
   {
    "name": "넥쏘",
@@ -24,6 +24,14 @@
    "count": 3,
    "prev": 1,
    "rise": -15,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "모델 Y",
+   "count": 2,
+   "prev": 1,
+   "rise": -11,
    "moto": false,
    "why": []
   },
@@ -69,14 +77,6 @@
   },
   {
    "name": "필랑트",
-   "count": 2,
-   "prev": 1,
-   "rise": -4,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "타스만",
    "count": 2,
    "prev": 1,
    "rise": -4,

@@ -1,16 +1,28 @@
 {
- "updated": "2026-12-14T10:08:33.263518+09:00",
+ "updated": "2026-12-14T11:08:30.851854+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 65,
+   "count": 62,
    "angles": [
     "에 좋은",
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "독감 과 감기, 어떻게 다를까? … 아이의 열과 기침, 독감 의심 증상 알아...",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145490",
+     "t": "2026-12-14T11:04:00+09:00",
+     "by": "medisobizanews.com"
+    },
+    {
+     "title": "감기· 독감 잦은 겨울, COPD 악화 주의… 숨차면 폐 기능 확인해야",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71272",
+     "t": "2026-12-14T10:30:00+09:00",
+     "by": "hidoc.co.kr"
+    },
     {
      "title": "열나고 기침하는데 감기일까, 독감 일까? 다른 점과 대처법 6가지",
      "link": "https://kormedi.com/?p=2923552",
@@ -28,31 +40,25 @@
      "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588894",
      "t": "2026-12-13T21:42:00+09:00",
      "by": "ulsanpress.net"
-    },
-    {
-     "title": "독감 의심환자 7주 연속 증가…입원환자 6년여 만에 최다",
-     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2456299",
-     "t": "2026-12-13T19:46:00+09:00",
-     "by": "ccdailynews.com"
-    },
-    {
-     "title": "독감 입원환자 7년 만에 최다…65세 이상이 10명 중 7명",
-     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510978967",
-     "t": "2026-12-13T19:00:00+09:00",
-     "by": "medicalworldnews.co.kr"
     }
    ]
   },
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 20,
+   "count": 19,
    "angles": [
-    "먹는 법",
     "에 좋은",
+    "먹는 법",
     "효능"
    ],
    "items": [
+    {
+     "title": "소진 “즐겨 먹는다” 밝힌 ‘파스타’… 단백질은 많고 혈당 지수 낮다",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121400938.html",
+     "t": "2026-12-14T11:01:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "혈당 조절 넘어 맞춤형 대사 관리 …'듀글로우' 주목",
      "link": "https://dailymedi.com/news/news_view.php?wr_id=943503",
@@ -76,12 +82,6 @@
      "link": "https://www.sedaily.com/article/20125996?ref=naver",
      "t": "2026-12-13T13:32:00+09:00",
      "by": "sedaily.com"
-    },
-    {
-     "title": "“아침 산책 vs 저녁 산책”… 혈당 잡으려면 언제 걸어야 할까?",
-     "link": "https://kormedi.com/?p=2922839",
-     "t": "2026-12-13T12:05:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -131,12 +131,18 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 11,
+   "count": 12,
    "angles": [
     "에 좋은",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "소진 “즐겨 먹는다” 밝힌 ‘파스타’… 단백질은 많고 혈당 지수 낮다",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121400938.html",
+     "t": "2026-12-14T11:01:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "단백질, 언제 얼마나 먹어야 할까 [근거에 기반한 시대건강 120] ?",
      "link": "https://www.sidae.com/article/2026121311374131512",
@@ -160,21 +166,29 @@
      "link": "https://www.segye.com/newsView/20261213502659?OutUrl=naver",
      "t": "2026-12-13T09:21:00+09:00",
      "by": "segye.com"
-    },
-    {
-     "title": "남양유업 테이크핏, 액상 단백질 시장 3년 연속 1위…1+1 행사 진행",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=331120",
-     "t": "2026-12-13T09:04:00+09:00",
-     "by": "thepublic.kr"
     }
    ]
   },
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 9,
-   "angles": [],
+   "count": 11,
+   "angles": [
+    "부작용"
+   ],
    "items": [
+    {
+     "title": "독감 과 감기, 어떻게 다를까? … 아이의 열과 기침, 독감 의심 증상 알아...",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145490",
+     "t": "2026-12-14T11:04:00+09:00",
+     "by": "medisobizanews.com"
+    },
+    {
+     "title": "감기· 독감 잦은 겨울, COPD 악화 주의… 숨차면 폐 기능 확인해야",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71272",
+     "t": "2026-12-14T10:30:00+09:00",
+     "by": "hidoc.co.kr"
+    },
     {
      "title": "\"춥게 입고 다니면 감기 걸린다\"는 속설, 진짜일까?",
      "link": "http://www.joseilbo.com/news/news_read.php?uid=581699&class=27&grp=",
@@ -192,27 +206,21 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101950.html",
      "t": "2026-12-13T07:01:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "강원 산지 최대 30㎝ 눈·아침 최저 -3도…겨울철 감기 만큼 조심해야 할...",
-     "link": "https://www.dailian.co.kr/news/view/1726621/?sc=Naver",
-     "t": "2026-12-13T00:00:00+09:00",
-     "by": "dailian.co.kr"
-    },
-    {
-     "title": "“감기 끝났는데 밤마다 기침 이어진다면?”…소아 천식 신호 [건강칼럼...",
-     "link": "https://www.kyeonggi.com/article/20261207580157",
-     "t": "2026-12-12T13:02:00+09:00",
-     "by": "kyeonggi.com"
     }
    ]
   },
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 9,
+   "count": 10,
    "angles": [],
    "items": [
+    {
+     "title": "성동구, 고혈압·당뇨병 진료비 지원 연령 제한 없앤다…최대 8만원",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780802",
+     "t": "2026-12-14T10:50:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "성동구, 고혈압·당뇨병 의료비 지원 문턱 낮춘다…전 연령 최대 8만원",
      "link": "https://www.ppss.kr/news/articleView.html?idxno=326387",
@@ -236,24 +244,24 @@
      "link": "https://www.yna.co.kr/view/AKR20261214028300004?input=1195m",
      "t": "2026-12-14T09:02:00+09:00",
      "by": "yna.co.kr"
-    },
-    {
-     "title": "성동구, 고혈압·당뇨병 환자 진료비 지원 확대…연간 최대 8만원",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094578",
-     "t": "2026-12-14T08:52:00+09:00",
-     "by": "shinailbo.co.kr"
     }
    ]
   },
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 9,
+   "count": 10,
    "angles": [
     "효능",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "넘버랩, 올리브오일 유산균 ‘101 다이어트 유산균 겔’ 첫 구매 990원 이...",
+     "link": "https://www.kbsm.net/news/view.php?idx=545790",
+     "t": "2026-12-14T11:00:00+09:00",
+     "by": "kbsm.net"
+    },
     {
      "title": "송년회·신년회 과식·소화불량 이겨낼 다이어트 해법은?",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780560",
@@ -277,12 +285,6 @@
      "link": "https://www.newsis.com/view/NISX20261212_0003906366",
      "t": "2026-12-12T20:19:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "다이어트·건강식 ‘누에콩’ 먹은 아이들⋯황달·콜라색 소변 등 증상...",
-     "link": "https://kormedi.com/?p=2923727",
-     "t": "2026-12-12T18:01:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -447,88 +449,6 @@
    ]
   },
   {
-   "name": "우유",
-   "kind": "식품·제철",
-   "count": 6,
-   "angles": [
-    "먹는 법",
-    "에 좋은",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "노년층 우유 섭취 시 직접비용 절감 기대",
-     "link": "http://www.bokuennews.com/news/article.html?no=288611",
-     "t": "2026-12-14T09:50:00+09:00",
-     "by": "bokuennews.com"
-    },
-    {
-     "title": "문 앞에 우유 2개 쌓이면 신고…고독사 예방 나선 유통업계",
-     "link": "https://www.segye.com/newsView/20261214503347?OutUrl=naver",
-     "t": "2026-12-14T09:20:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "[인터뷰] \"우유 넘어 영양을 설계한다\"…서울우유 새 성장동력 '한끼식...",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434268",
-     "t": "2026-12-14T06:00:00+09:00",
-     "by": "daily.hankooki.com"
-    },
-    {
-     "title": "일반 우유와 탈지우유, 지방 함량만으로 건강상 이점 판단하기 어려워",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631198",
-     "t": "2026-12-12T15:20:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "65세 이상 우유 섭취 늘리면…직접의료비 연 4266억원 절감 추정",
-     "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409634",
-     "t": "2026-12-11T10:32:00+09:00",
-     "by": "agrinet.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "탈모",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "강스템바이오텍, 모낭 오가노이드 특허 확보…탈모 치료제 개발 시장 공...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01787606645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-14T10:02:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "\"남성형 탈모 치료, 발모 효과 만큼 가임력·전립선 건강 고려해야\"",
-     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416366",
-     "t": "2026-12-14T06:00:00+09:00",
-     "by": "monews.co.kr"
-    },
-    {
-     "title": "6개월간 빠지던 원형 탈모, ‘이 음식’ 끊었더니 1년 만에 풍성해져",
-     "link": "https://kormedi.com/?p=2922922",
-     "t": "2026-12-12T20:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "샤페론 자회사 니즈테크, 탈모 증상 완화 샴푸 '보엘브 가르디앙' 출시",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124300",
-     "t": "2026-12-11T16:22:00+09:00",
-     "by": "bbsi.co.kr"
-    },
-    {
-     "title": "마운자로로 살 뺐더니 머리카락이 빠진다?…급격한 체중 감량 뒤 탈모 ...",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142090",
-     "t": "2026-12-11T14:26:00+09:00",
-     "by": "e-science.co.kr"
-    }
-   ]
-  },
-  {
    "name": "걷기",
    "kind": "운동·생활",
    "count": 5,
@@ -611,6 +531,46 @@
    ]
   },
   {
+   "name": "탈모",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "강스템바이오텍, 모낭 오가노이드 특허 확보…탈모 치료제 개발 시장 공...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01787606645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-14T10:02:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "\"남성형 탈모 치료, 발모 효과 만큼 가임력·전립선 건강 고려해야\"",
+     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416366",
+     "t": "2026-12-14T06:00:00+09:00",
+     "by": "monews.co.kr"
+    },
+    {
+     "title": "6개월간 빠지던 원형 탈모, ‘이 음식’ 끊었더니 1년 만에 풍성해져",
+     "link": "https://kormedi.com/?p=2922922",
+     "t": "2026-12-12T20:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "샤페론 자회사 니즈테크, 탈모 증상 완화 샴푸 '보엘브 가르디앙' 출시",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124300",
+     "t": "2026-12-11T16:22:00+09:00",
+     "by": "bbsi.co.kr"
+    },
+    {
+     "title": "마운자로로 살 뺐더니 머리카락이 빠진다?…급격한 체중 감량 뒤 탈모 ...",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142090",
+     "t": "2026-12-11T14:26:00+09:00",
+     "by": "e-science.co.kr"
+    }
+   ]
+  },
+  {
    "name": "대장암",
    "kind": "질환·증상",
    "count": 4,
@@ -678,6 +638,108 @@
    ]
   },
   {
+   "name": "우유",
+   "kind": "식품·제철",
+   "count": 4,
+   "angles": [
+    "먹는 법",
+    "에 좋은",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "노년층 우유 섭취 시 직접비용 절감 기대",
+     "link": "http://www.bokuennews.com/news/article.html?no=288611",
+     "t": "2026-12-14T09:50:00+09:00",
+     "by": "bokuennews.com"
+    },
+    {
+     "title": "문 앞에 우유 2개 쌓이면 신고…고독사 예방 나선 유통업계",
+     "link": "https://www.segye.com/newsView/20261214503347?OutUrl=naver",
+     "t": "2026-12-14T09:20:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "[인터뷰] \"우유 넘어 영양을 설계한다\"…서울우유 새 성장동력 '한끼식...",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434268",
+     "t": "2026-12-14T06:00:00+09:00",
+     "by": "daily.hankooki.com"
+    },
+    {
+     "title": "일반 우유와 탈지우유, 지방 함량만으로 건강상 이점 판단하기 어려워",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631198",
+     "t": "2026-12-12T15:20:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "위암",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "위암 일으키는 헬리코박터균, 면역항암제 효과도 낮춘다",
+     "link": "http://www.doctorstimes.com/news/articleView.html?idxno=241559",
+     "t": "2026-12-14T10:38:00+09:00",
+     "by": "doctorstimes.com"
+    },
+    {
+     "title": "\"위암 조직에 남아 면역항암제 효과 낮춘다 \"...분당서울대병원·KAIST 공...",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216305",
+     "t": "2026-12-13T19:28:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "위암 조직 속 헬리코박터균, 면역항암제 효과 낮춘다",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010005049",
+     "t": "2026-12-13T13:54:00+09:00",
+     "by": "asiatoday.co.kr"
+    },
+    {
+     "title": "\"위암 일으키는 헬리코박터균, 면역항암제 효과도 낮춘다\"",
+     "link": "https://www.sportschosun.com/life/2026-12-13/202612130100076370005897",
+     "t": "2026-12-13T13:36:00+09:00",
+     "by": "sportschosun.com"
+    }
+   ]
+  },
+  {
+   "name": "유방암",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "셀트리온, 유방암 치료제 '허쥬마SC' 유럽 승인 권고",
+     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108777",
+     "t": "2026-12-14T10:26:00+09:00",
+     "by": "womentimes.co.kr"
+    },
+    {
+     "title": "에이비엘바이오 ABL103, 유방암 초기 임상서 반응률 75%",
+     "link": "https://www.hankyung.com/article/202612147398i",
+     "t": "2026-12-14T08:42:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "셀트리온, 유럽서 유방암 치료제 ‘허쥬마’ SC 제형 추가 승인 권고",
+     "link": "https://biz.heraldcorp.com/article/10968092?ref=naver",
+     "t": "2026-12-14T07:48:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "[지금, 명의] “유방암, 암은 떼고 가슴은 살려…흉터까지 최소화”",
+     "link": "https://www.sedaily.com/article/20125786?ref=naver",
+     "t": "2026-12-11T18:15:00+09:00",
+     "by": "sedaily.com"
+    }
+   ]
+  },
+  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 3,
@@ -702,88 +764,6 @@
      "link": "http://www.psychiatricnews.net/news/articleView.html?idxno=36853",
      "t": "2026-12-12T08:00:00+09:00",
      "by": "psychiatricnews.net"
-    }
-   ]
-  },
-  {
-   "name": "위암",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "\"위암 조직에 남아 면역항암제 효과 낮춘다 \"...분당서울대병원·KAIST 공...",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216305",
-     "t": "2026-12-13T19:28:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "위암 조직 속 헬리코박터균, 면역항암제 효과 낮춘다",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010005049",
-     "t": "2026-12-13T13:54:00+09:00",
-     "by": "asiatoday.co.kr"
-    },
-    {
-     "title": "\"위암 일으키는 헬리코박터균, 면역항암제 효과도 낮춘다\"",
-     "link": "https://www.sportschosun.com/life/2026-12-13/202612130100076370005897",
-     "t": "2026-12-13T13:36:00+09:00",
-     "by": "sportschosun.com"
-    }
-   ]
-  },
-  {
-   "name": "유방암",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "에이비엘바이오 ABL103, 유방암 초기 임상서 반응률 75%",
-     "link": "https://www.hankyung.com/article/202612147398i",
-     "t": "2026-12-14T08:42:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "셀트리온, 유럽서 유방암 치료제 ‘허쥬마’ SC 제형 추가 승인 권고",
-     "link": "https://biz.heraldcorp.com/article/10968092?ref=naver",
-     "t": "2026-12-14T07:48:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "[지금, 명의] “유방암, 암은 떼고 가슴은 살려…흉터까지 최소화”",
-     "link": "https://www.sedaily.com/article/20125786?ref=naver",
-     "t": "2026-12-11T18:15:00+09:00",
-     "by": "sedaily.com"
-    }
-   ]
-  },
-  {
-   "name": "칼슘",
-   "kind": "영양제",
-   "count": 3,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "땅콩버터 vs 아몬드버터, 뭐가 더 좋을까? “비타민·칼슘은 아몬드, 엽...",
-     "link": "https://www.hani.co.kr/arti/international/international_general/1291690.html",
-     "t": "2026-12-12T05:02:00+09:00",
-     "by": "hani.co.kr"
-    },
-    {
-     "title": "다림바이오텍, ‘디카디카 칼디케이’ 출시…비타민D·칼슘·비타민K2 한...",
-     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204300",
-     "t": "2026-12-11T15:54:00+09:00",
-     "by": "thevaluenews.co.kr"
-    },
-    {
-     "title": "칼슘 가득하고 혈당 관리에도 좋다… 밥 위에 올려 먹으면 좋은 '이 식재...",
-     "link": "https://www.wikitree.co.kr/articles/1182333",
-     "t": "2026-12-11T10:34:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -834,28 +814,6 @@
    ]
   },
   {
-   "name": "관절염",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "전남광주 동구, 전남대병원과 협력해 근감소증·관절염 예방 교육 실시",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97530",
-     "t": "2026-12-14T10:08:00+09:00",
-     "by": "thefairnews.co.kr"
-    },
-    {
-     "title": "무릎 퇴행성 관절염, 반복되는 통증 방치 말고 조기 치료해야",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630989",
-     "t": "2026-12-11T10:50:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "변비",
    "kind": "질환·증상",
    "count": 2,
@@ -874,6 +832,26 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101126.html",
      "t": "2026-12-11T11:40:00+09:00",
      "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "넘버랩, 올리브오일 유산균 ‘101 다이어트 유산균 겔’ 첫 구매 990원 이...",
+     "link": "https://www.kbsm.net/news/view.php?idx=545790",
+     "t": "2026-12-14T11:00:00+09:00",
+     "by": "kbsm.net"
+    },
+    {
+     "title": "쎌바이오텍, 국제 식품 안전 인증 획득…유산균 수출 확대 추진",
+     "link": "https://www.hankyung.com/article/202612147423i",
+     "t": "2026-12-14T08:49:00+09:00",
+     "by": "hankyung.com"
     }
    ]
   },
@@ -900,42 +878,22 @@
    ]
   },
   {
-   "name": "폐암",
-   "kind": "질환·증상",
+   "name": "칼슘",
+   "kind": "영양제",
    "count": 2,
    "angles": [],
    "items": [
     {
-     "title": "폐암 5년 생존 후에도 CT 검사…사망률 34% 낮아",
-     "link": "http://www.bokuennews.com/news/article.html?no=288605",
-     "t": "2026-12-13T21:38:00+09:00",
-     "by": "bokuennews.com"
+     "title": "땅콩버터 vs 아몬드버터, 뭐가 더 좋을까? “비타민·칼슘은 아몬드, 엽...",
+     "link": "https://www.hani.co.kr/arti/international/international_general/1291690.html",
+     "t": "2026-12-12T05:02:00+09:00",
+     "by": "hani.co.kr"
     },
     {
-     "title": "폐암 1차 면역항암 병용요법 집중조명...이중항체·ADC 주목",
-     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172510&ref=naverpc",
-     "t": "2026-12-11T10:46:00+09:00",
-     "by": "medicaltimes.com"
-    }
-   ]
-  },
-  {
-   "name": "피로",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "피로 풀려고 영양제 먹었는데 '간손상'?…간수치 오르는 이유는",
-     "link": "https://www.mt.co.kr/thebio/2026/12/12/2026121110192525351",
-     "t": "2026-12-12T09:30:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "[출판家] 반복되는 통증부터 뇌 피로, 아기 면역까지… 일상의 건강 을 ...",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635379",
-     "t": "2026-12-11T11:00:00+09:00",
-     "by": "cbci.co.kr"
+     "title": "다림바이오텍, ‘디카디카 칼디케이’ 출시…비타민D·칼슘·비타민K2 한...",
+     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204300",
+     "t": "2026-12-11T15:54:00+09:00",
+     "by": "thevaluenews.co.kr"
     }
    ]
   },
@@ -966,6 +924,38 @@
      "link": "https://www.newsis.com/view/NISX20261211_0003905931",
      "t": "2026-12-14T01:30:00+09:00",
      "by": "newsis.com"
+    }
+   ]
+  },
+  {
+   "name": "고지혈증",
+   "kind": "질환·증상",
+   "count": 1,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "[고지혈증의 경고 4] 콜레스테롤 높으면 심장이 위험하다",
+     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215292",
+     "t": "2026-12-11T15:16:00+09:00",
+     "by": "100ssd.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "관절염",
+   "kind": "질환·증상",
+   "count": 1,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "전남광주 동구, 전남대병원과 협력해 근감소증·관절염 예방 교육 실시",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97530",
+     "t": "2026-12-14T10:08:00+09:00",
+     "by": "thefairnews.co.kr"
     }
    ]
   }

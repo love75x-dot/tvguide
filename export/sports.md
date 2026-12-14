@@ -1,5 +1,5 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-15 02:08 (한국 시간)
+갱신: 2026-12-15 03:08 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 95건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
 - **이강인** (축구, 기사 82건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
@@ -7,7 +7,7 @@
 - **손흥민** (축구, 기사 74건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **김도영** (야구, 기사 43건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
 - **이정후** (야구, 기사 19건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **김민재** (축구, 기사 14건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상
+- **김민재** (축구, 기사 15건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상
 - **구자욱** (야구, 기사 13건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **라건아** (농구, 기사 12건) · 많이 다룬 방향: 경기 결과
 - **황희찬** (축구, 기사 12건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
@@ -44,6 +44,12 @@
    - 대구시, K리그 1 복귀 대구FC에 118억 지원 https://www.idaegu.co.kr/news/articleView.html?idxno=568362
 
 ## 최근 24시간 스포츠 소식
+- [공식발표]' 김민재 파격 제외'에도 대굴욕! "누가 빠졌는지 그만 얘기해... (sportschosun.com) https://www.sportschosun.com/football/2026-12-14/202612140100085440006622
+- [오피셜] 한국은 아직 한 번도 못 했는데...이탈리아, 두 번째 선거에서... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700693
+- [핌 포커스] 같은 최고 대우, 다른 존재감…허수봉과 강소휘의 온도차 (newspim.com) https://www.newspim.com/news/view/20261215000005
+- [오피셜] U-20 아시안컵 조별리그서 북한과 격돌하는 韓축구, SBS컵 친선... (goal.com) https://www.goal.com/kr/뉴스/a/bltec59950f3be1a0f6
+- [패트롤] 여주시-용인시-이천시-경기광주시-성남시 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261215024423215
+- “내 출생증명서에도 적혀 있다”…커리가 CAV 원정 승리 후 르브론과 ... (isplus.com) https://isplus.com/article/view/isp202612140102
 - '갈 곳도 없으면서 버티기는' 삼성, 후라도와 디아즈 협상 늦어지는 진... (maniareport.com) https://www.maniareport.com/view.php?ud=20261215020236754191b55a0d56_19
 - '이럴 수가' 토트넘 초비상! 손흥민 '찰칵 세레머니'에 바이에른 뮌헨이... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1736298
 - 골골 대는 형들 대신 골!골! 터지는 영건들 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612150200016?pt=nv
@@ -68,9 +74,3 @@
 - NBA 전설도 홀인원은 못 참지 (chosun.com) https://www.chosun.com/international/international_general/2026/12/15/TZ3R4UYXSJDP3BNEFA2RE5B2Q4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 김민수 1골 1도움… 레인저스 3년 만에 우승컵 (chosun.com) https://www.chosun.com/sports/world-football/2026/12/15/A6QQAWGUIZHTJJFSGSF4JJFFZE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 韓 골퍼 7명, PGA 투어 Q스쿨 전원 탈락 (chosun.com) https://www.chosun.com/sports/golf/2026/12/15/FD5NCSZJSRBMZOJDQHGAUUG5JQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- [한마당] 헛물켠 ‘세기의 대결’ (kmib.co.kr) https://www.kmib.co.kr/article/20261214501673
-- 브라질 언론 "파울리뉴, 중국 대표팀 감독 직 제의받았다"...정작 중국축구... (osen.co.kr) http://www.osen.co.kr/article/G1112923446
-- 대구시, 1부 리그 복귀 대구FC에 역대 최대 118억원 지원…상위권 도약 나... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=98979
-- '같은 피' 韓 국가대표 우완의 끝없는 추락! MLB 12승→마이너리그 ERA 7... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553783998
-- '대전 돌아갈걸 그랬나' 와이스, 휴스턴 악몽→샌디에이고에선?…美유력... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-14/202612150100085250006610
-- '졸전' 이강인 , 따끔하게 혼 났다 "그리즈만 수준에 한참 못 미쳐!…재능... (xportsnews.com) https://www.xportsnews.com/article/2229014

@@ -1,30 +1,30 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-15 02:08 (한국 시간)
+갱신: 2026-12-15 03:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **전기차** (언론사 106곳)
    - 추위에 줄어드는 전기차 주행거리…배터리 기술은 어떻게 대응하나? https://www.voakorea.com/a/8234806.html
    - 중국산 전기차 비중 44%… 현대차·정부 공동 전선 구축 https://www.kmib.co.kr/article/20261214501817
    - 현대차·기아, 전기차 골든타임 확보 팔걷어 https://www.ksilbo.co.kr/news/articleView.html?idxno=1075203
-2. **자율주행** (언론사 34곳)
+2. **자율주행** (언론사 31곳)
+   - [속보]李대통령 "로봇· 자율주행 ·바이오 등 불합리한 규제 과감히 개선... https://www.fnnews.com/news/202612150158507538
    - 쏘카, 카셰어링 2만5000대 경험으로 자율주행 차 운영 사업 추진 https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612142339103020267
    - 라이드플럭스, 15일부터 상암서 운전석 비운 자율주행 택시 공개 운행 https://www.thedailypost.kr/news/articleView.html?idxno=117960
-   - 현대차·기아, 자율주행 차 넘어 운송 플랫폼 시장 공략 https://sateconomy.co.kr/news/view/1065601539513089
-3. **로봇** (언론사 19곳)
+3. **G20 위대하게** (언론사 11곳)
+   - 李대통령 “G20 다시 위대하게”…트럼프 “베리 나이스” [종합] https://www.etoday.co.kr/news/view/2660753
+   - 이 대통령 “구조적 저성장 극복해야…2028년 G20 다시 위대하게” https://www.hani.co.kr/arti/politics/bluehouse/1292004.html
+   - 李대통령 "G20 다시 위대하게"…트럼프도 이례적 "베리 나이스!" https://news.einfomax.co.kr/news/articleView.html?idxno=4449524
+4. **로봇** (언론사 19곳)
+   - 독일 연방군, 외골격 로봇 최대 2500대 도입 추진 https://www.g-enews.com/view.php?ud=20261215025825144820990b2dc5_1
+   - [속보]李대통령 "로봇· 자율주행 ·바이오 등 불합리한 규제 과감히 개선... https://www.fnnews.com/news/202612150158507538
    - 한진-GS건설, 로봇이 아파트 현관까지 배송 https://www.donga.com/news/Economy/article/all/20261214/135199290/2
-   - 무논 제초 로봇은 벼 모열과 센서로 길 찾는다 https://www.vegannews.co.kr/news/article.html?no=422321
-   - 항만 넘어 선박까지… KR, 자율주행 로봇 영역 확대 https://www.fnnews.com/news/202612141919013554
-4. **배터리** (언론사 15곳)
-   - 추위에 줄어드는 전기차 주행거리…배터리 기술은 어떻게 대응하나? https://www.voakorea.com/a/8234806.html
-   - 배터리 화재 예방을 위한 실천적 제안 http://www.kwangju.co.kr/article.php?aid=1797260700806333131
-   - 아우디, 겨울철 차량 무상점검 실시… 타이어·배터리 등 13개 항목 http://www.biztribune.co.kr/news/articleView.html?idxno=364359
-5. **관세** (언론사 15곳)
-   - 멕시코, 트럼프에 車 관세 인하 요구…가스 투자 협력 제안 https://www.g-enews.com/view.php?ud=2026121419444224509a1f309431_1
-   - 美, 멕시코에 “과잉생산” 추가 관세 압박 https://www.donga.com/news/Economy/article/all/20261214/135199292/2
-   - [베트남 주간 이슈] 美 관세 리스크 끝물? '20% 방어' 기대감…95조 북남... https://www.insidevina.com/news/articleView.html?idxno=44752
-6. **시대** (언론사 14곳)
-   - 전기차 130만 대 시대, 구매 지원 넘어 충전 서비스 개선 https://kidd.co.kr/news/248484
-   - 살 때는 보조금, 팔 때는 반값… 전기차 130만대 시대의 숙제 [현장+] https://www.kukinews.com/article/view/kuk202612140205?mtm_campaign=naver
-   - 한진, GS건설과 손잡고 무인 로봇 배송 시대 연다 https://www.irobotnews.com/news/articleView.html?idxno=50100
+5. **트럼프** (언론사 16곳)
+   - 李대통령 “G20 다시 위대하게”…트럼프 “베리 나이스” [종합] https://www.etoday.co.kr/news/view/2660753
+   - 트럼프 언어로 성장 말한 李대통령…한미 '톱다운' 협상 주목 https://news.einfomax.co.kr/news/articleView.html?idxno=4449525
+   - 李대통령 "G20 다시 위대하게"…트럼프도 이례적 "베리 나이스!" https://news.einfomax.co.kr/news/articleView.html?idxno=4449524
+6. **피터 메달라** (언론사 8곳)
+   - 롤스로이스모터카, 아태지역 새 총괄에 '피터 메달라' 선임 http://www.newsbrite.net/news/articleView.html?idxno=202133
+   - 롤스로이스, 신임 아태 총괄로 전 BMW 인니 대표 피터 메달라 임명 http://www.enewstoday.co.kr/news/articleView.html?idxno=2504287
+   - 롤스로이스, BMW 인니 대표 출신 피터 메달라 아태 총괄 선임 http://www.finomy.com/news/articleView.html?idxno=269888
 
 ## 지금 화제인 차
 - **넥쏘** 기사 7건
@@ -72,34 +72,42 @@
    - [카카오그룹] 카카오, 국산 AI 모델 기반 '톡톡박사' 공개…카카오페이... https://www.webeconomy.co.kr/news/articleView.html?idxno=2414772
    - 모두의 AI 15일 무료 시작…KTX 예매는 SKT·카카오, KT는 조회만 가능 https://www.wikitree.co.kr/articles/1183186
    - ‘모두의 AI ’ 3사 뭐가 다를까…SKT 업무 대행·KT 복지 안내·카카오 ... https://www.khan.co.kr/article/202612142054015
-6. **전화** (언론사 18곳)
-   - 전화 한 통이면 AI 가 기차표 예매까지…'모두의 AI ' 시대 열린다 http://www.ikoreanspirit.com/news/articleView.html?idxno=88768
-   - 전화-카톡-TV로 부르는 AI 비서, 열차 예매도 척척 https://www.donga.com/news/Economy/article/all/20261214/135199374/2
-   - AI 상담 전화 한 달 새 33배 폭증… 셔터 내리는 은행들 https://www.kmib.co.kr/article/20261214501764
+6. **에이전트** (언론사 16곳)
+   - 구글, 일상 대행 AI 에이전트 공개…한국도 1차 출시 국 https://www.newspim.com/news/view/20261215000006
+   - [시론] 에이전트 시대 승자의 조건 https://www.hankyung.com/article/2026121493171
+   - SK텔레콤, 전화·문자로 이용하는 AI 에이전트 '에이닷올' 출시 https://www.webeconomy.co.kr/news/articleView.html?idxno=2414732
 
 ## 최근 자동차·오토바이 소식
-- [시승기] 경제성 돋보이는 플래그십 세단.. 현대차 ‘그랜저 3.5 LPG’ (dailycar.co.kr) https://www.dailycar.co.kr/content/news.html?type=view&autoId=63452
-- 넥센타이어, ‘링크’ 테마 미래 모빌리티 컨셉 타이어 3종 공개..특징은... (dailycar.co.kr) https://www.dailycar.co.kr/content/news.html?type=view&autoId=63457
-- 멕시코, 트럼프에 車 관세 인하 요구…가스 투자 협력 제안 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121419444224509a1f309431_1
-- 버넘, 시진핑과 첫 정상회담…"AI·사이버안보 논의할 것" (yna.co.kr) https://www.yna.co.kr/view/AKR20261215003400085?input=1195m
-- 전차·전투기 팔던 K-방산의 진화... 드론·AI·우주 등 미래 전장 선점 (newsverse.kr) https://www.newsverse.kr/news/articleView.html?idxno=12213
-- 인천, 대한민국 피지컬 AI 산업 핵심 거점으로 도약한다 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50102
-- [이심기 칼럼] 보호주의로는 중국을 이길 수 없다 (hankyung.com) https://www.hankyung.com/article/2026121493121
-- [최영운의 소갈머리] DL 이해욱의 교훈, '기업'은 물려받아도 '존경'은 ... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82611
-- G20 정상회의 개막…美와 동맹국·경쟁국 간 경제 갈등 부각 (newspim.com) https://www.newspim.com/news/view/20261215000002
-- 엔비디아칩 위협하는 中희토류…미중정상, 수출통제 논의 주목 (yna.co.kr) https://www.yna.co.kr/view/AKR20261215000600071?input=1195m
-- “수능 끝나면 면허부터 딴다” 옛말⋯줄어든 강원 신규면허 발급 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261214500574
-- 추위에 줄어드는 전기차 주행거리…배터리 기술은 어떻게 대응하나? (voakorea.com) https://www.voakorea.com/a/8234806.html
-- 中 지리차와 협업 실패… 최대 위기 몰린 볼보 (chosun.com) https://www.chosun.com/economy/auto/2026/12/15/FK3HEQLXBZFQPI4Z7DY7LCBK6Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- '니가 사람이야?' 무면허로 운전한 축구선수, 뺑소니 범죄까지…72세 할... (osen.co.kr) http://www.osen.co.kr/article/G1112923472
-- 한진-GS건설, 로봇이 아파트 현관까지 배송 (donga.com) https://www.donga.com/news/Economy/article/all/20261214/135199290/2
-- 美, 멕시코에 “과잉생산” 추가 관세 압박 (donga.com) https://www.donga.com/news/Economy/article/all/20261214/135199292/2
-- G20 도럴 정상회의 앞두고 지정학 갈등에 경제 현안 진전 난망 (tokenpost.kr) https://www.tokenpost.kr/news/economy/454896
-- ‘AI 안경’ 출시 한 삼성전자 “보안앱 설치해야 반입 허용” (kmib.co.kr) https://www.kmib.co.kr/article/20261214501818
-- 중국산 전기차 비중 44%… 현대차·정부 공동 전선 구축 (kmib.co.kr) https://www.kmib.co.kr/article/20261214501817
-- 배터리 화재 예방을 위한 실천적 제안 (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1797260700806333131
+- 롤스로이스모터카, 아태지역 새 총괄에 '피터 메달라' 선임 (newsbrite.net) http://www.newsbrite.net/news/articleView.html?idxno=202133
+- 李대통령 “G20 다시 위대하게”…트럼프 “베리 나이스” [종합] (etoday.co.kr) https://www.etoday.co.kr/news/view/2660753
+- 독일 연방군, 외골격 로봇 최대 2500대 도입 추진 (g-enews.com) https://www.g-enews.com/view.php?ud=20261215025825144820990b2dc5_1
+- BMW 3.4% 상승…바클레이스, 투자의견 두 단계 상향 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121420145768279a1f309431_1
+- 트럼프 언어로 성장 말한 李대통령…한미 '톱다운' 협상 주목 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449525
+- [전문] 李대통령 "기술 혁신으로 구조적 저성장 반전"…G20 정상회의 1세... (newspim.com) https://www.newspim.com/news/view/20261215000004
+- 이 대통령, "G20 구조적 저성장 극복 과제 안아…AI 넘어 SI 기술혁신이... (newsis.com) https://www.newsis.com/view/NISX20261215_0003908731
+- 이 대통령 “구조적 저성장 극복해야…2028년 G20 다시 위대하게” (hani.co.kr) https://www.hani.co.kr/arti/politics/bluehouse/1292004.html
+- 李대통령 "G20 다시 위대하게"…트럼프도 이례적 "베리 나이스!" (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449524
+- 트럼프 MAGA 빌린 李대통령 “G20을 다시 위대하게”…기술혁신으로 저... (etoday.co.kr) https://www.etoday.co.kr/news/view/2660751
+- 李대통령, 트럼프 'MAGA' 빗대어 "G20을 다시 위대하게" (newspim.com) https://www.newspim.com/news/view/20261215000003
+- 李대통령 “한국 성장률 반등…기술혁신이 구조적 저성장 추세 반전시킨... (seoul.co.kr) https://www.seoul.co.kr/news/politics/2026/12/15/20261215500002?wlog_tag3=naver
+- 李대통령 "2028년 의장국, G20 다시 위대하게"…트럼프 "베리 나이스" (fnnews.com) https://www.fnnews.com/news/202612150231338890
+- [전문] 李대통령 "기술혁신, 슈퍼 인공지능으로 진화…저성장 반전시킬... (ajunews.com) https://www.ajunews.com/view/20261215023708513
+- [Books] 머스크에게 철학을 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50104
+- 이 대통령 "3대메가 과감히 투자…규제 혁신으로 도전 문턱 낮춰야" (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008892817&plink=ORI&cooper=NAVER
+- 李 “G20을 다시 위대하게” 발언에…美 트럼프 “매우 멋지다” (joongang.co.kr) https://www.joongang.co.kr/article/25487545
+- "슈퍼 인공지능" "G20 다시 위대하게"...李, 트럼프 맞춤형 표현 눈길 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121407020002027?did=NA
+- [속보] 李대통령 “G20을 다시 위대하게 만드는데 韓이 앞장서겠다” (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10969275?ref=naver
+- 李대통령 "슈퍼인공지능, 구조적 저성장 반전시킬 열쇠" (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6621637?utm_source=naver&utm_medium=article&utm_campaign=20261215022807
 
 ## 최근 IT 소식
+- "전기차 살 때 부담 확 낮춘다"… 현대차·기아, '국내생산세액공제' 맞... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93193
+- 바이트댄스 더우바오폰, 앱 170개 넘게 거부하자 출시 3개월 만에 AI 에... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183218
+- 'HBM 왕좌' 노린다… 삼성, SK 맹추격 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/15/2026121419224242804
+- 구글, 일상 대행 AI 에이전트 공개…한국도 1차 출시 국 (newspim.com) https://www.newspim.com/news/view/20261215000006
+- 라리안 차기작 '디비니티', 2027년 4월 PAX 이스트서 첫 공개 (inven.co.kr) https://www.inven.co.kr/webzine/news/?news=324563
+- "슈퍼 인공지능" "G20 다시 위대하게"...李, 트럼프 맞춤형 표현 눈길 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121407020002027?did=NA
+- 메타클, '전 국민 AI 경진대회' 전문가 부문 2위…독자 3D 설계 생성형 ... (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50103
+- "러 드론·미사일 사용 급증…내년 NATO 사보타주 강화할 듯" (news1.kr) https://www.news1.kr/world/europe/6386661
 - “엔비디아 AI칩 주문 대기 쌓인다”..게이밍 GPU RTX 60도 늦어지나(?) (dailycar.co.kr) https://www.dailycar.co.kr/content/news.html?type=view&autoId=63455
 - “이 직원은 시키지않아도 알아서 일합니다”…구글의 AI 비서 무료공개 (mk.co.kr) https://www.mk.co.kr/article/12233573
 - 전화 한 통이면 AI 가 기차표 예매까지…'모두의 AI ' 시대 열린다 (ikoreanspirit.com) http://www.ikoreanspirit.com/news/articleView.html?idxno=88768
@@ -110,13 +118,5 @@
 - 기차표 예매·식당 예약까지…달아오르는 AI 비서 대전 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008892759&plink=ORI&cooper=NAVER
 - K-기술의 쇼케이스된 CES…전 세계에 신뢰의 명함 건넸다 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216443
 - [한국은 지금] [한국은 지금] 한국 언론들, G20서 한미 정상회담 개최 여... (voakorea.com) https://www.voakorea.com/a/8234810.html
+- [한국은 지금] 한국 언론들, G20서 미한 정상회담 개최 여부에 촉각…대... (voakorea.com) https://www.voakorea.com/a/8234810.html
 - 진도군, 광주기독병원과 원격협진 체계 사전 점검 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000093129
-- 모두의 AI 출시 일 오늘, 사용방법 알아보니 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183097
-- “내년 성장률 높은데 금리 내리겠나… 환율은 박스권서 변동성 클 것” (chosun.com) https://www.chosun.com/economy/money/2026/12/15/ZFUFKK5VGVGS7HT23J5LDXUW24/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- [돋을새김] AI 해킹 시대, ‘복원력’이 생존이다 (kmib.co.kr) https://www.kmib.co.kr/article/20261214501671
-- AI로 해킹 규모 키워… 거대 산업 된 사이버 범죄 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/15/HM2ZRP2MMBETTEVAYM72QILGFM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- [기고] AI 랜섬웨어, 국가가 나서라 (kmib.co.kr) https://www.kmib.co.kr/article/20261214501664
-- 파운드리 몸집 더 키운 TSMC… 삼성, 내년 美팹으로 반격 기대 (donga.com) https://www.donga.com/news/Economy/article/all/20261214/135199298/2
-- [신(新)인물탐구(80)] 한진그룹 조원태 회장③ 경영 철학 - 수송수단의 ... (news2day.co.kr) https://www.news2day.co.kr/article/20261214500198
-- 공공·민간 또 털렸다… 법무부·한미약품 해킹 에 식약처는 '5년 방치' (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3457515
-- 삼성전자 DS부문, 스마트글래스 사내 반입 금지… 반도체 기술 보호 강화 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797262092695337276

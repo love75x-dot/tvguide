@@ -1,12 +1,12 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-15 02:08 (한국 시간)
+갱신: 2026-12-15 03:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 소녀시대 태연 "사람답게 살고 싶다"…결혼·연애 고민 고백 (기사 5건) https://news.nate.com/view/20261214n33726
 - '우리들의 발라드2' 문근영, 코로나 확진…결승전 불참 (기사 2건) https://news.nate.com/view/20261214n33734
 - 황재균 18kg 뺀 독기 "현미밥 180g까지 줄여, 하루 세 끼 정해진 패... (기사 1건) https://news.nate.com/view/20261214n32809
 - [속보] 김종현♥이현주, 아이돌 출신 커플 탄생…동거 의혹엔 "사실 아... (기사 5건) https://news.nate.com/view/20261214n32009
 - '박위♥' 송지은, 방송 복귀 후 전한 소신…"도대체 뭘 위해서 증명하지?" ... (기사 1건) https://news.nate.com/view/20261214n29409
-- 김지수, 프라하서 떼돈 벌어 한국 못 온다? "영세한 회사…현장서 직접 뛰... (기사 2건) https://news.nate.com/view/20261214n32873
+- 김지수, 프라하서 떼돈 벌어 한국 못 온다? "영세한 회사…현장서 직접 뛰... (기사 3건) https://news.nate.com/view/20261214n32873
 - 김원효, '안 돼~'로 월 5억 벌더니 세금만 1억…"깎아주시면 안 돼요? 물어... (기사 1건) https://news.nate.com/view/20261214n34356
 - 니엘, '입술 수술 의혹'에 결국 성형외과行…"해명할 수 있겠다" 전문의 분... (기사 1건) https://news.nate.com/view/20261214n32596
 - 전청조, "다이아몬드 수저"라더니 남현희에 절규…'악인취재기' 30억 사기... (기사 1건) https://news.nate.com/view/20261214n26698
@@ -17,16 +17,17 @@
 - 이다해♥세븐, '생후 13일' 딸 계정 오픈…비주얼에 랜선삼촌들 난리났다 (기사 2건) https://news.nate.com/view/20261214n31988
 - 윤도현 "5년 수익 없던 YB, 멤버 불화에 한우 먹었다고 혼나…결국 해체" ... (기사 1건) https://news.nate.com/view/20261214n32790
 - "피는 못 속인다" 졸리 딸 샤일로, 20살 되자마자 터진 '슈퍼 DNA'[해외... (기사 1건) https://news.nate.com/view/20261214n25253
-- 지예은 남동생, 연예인 해도 될 비주얼…변우석·이광수와 훈훈한 쓰리샷 [... (기사 1건) https://news.nate.com/view/20261214n13474
 - 이혜영, 방송중 '니트 훌렁' 돌발행동 "갱년기까지 같이 와서…" (기사 1건) https://news.nate.com/view/20261214n32313
 - '신세계家' 애니, 파격 화보…겨우 가린 상체에 나른 눈빛 [N화보] (기사 1건) https://news.nate.com/view/20261214n25591
 - 47세 공유, 쩍 갈라진 근육에 팔자주름…'천천히 강렬하게' 똥구 만나 달라... (기사 2건) https://news.nate.com/view/20261214n17412
+- 박주호♥안나 셋째 子 진우, 아이돌급 미모…폭풍성장 근황 [마데핫리뷰] (기사 1건) https://news.nate.com/view/20261214n20407
 
 ## 최근 연예 기사
+- 장나라표 법정물 시즌2도 통했다…"굿파트너2" 15% 돌파 (라디오코리아) https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsSE90X1AtOU5zX3luQWJSUXhnX2Frb3hWYkpiQ0dPNjd5VGZFU3dMWFFON0REMFJ2THVacTZ1LWx5YnVlVGdDLXFEenUxVWQ1elcxN3Z4RkNCRm9XOVRB?oc=5
 - 이현주 김종현 열애 인정, 전역 후 3년 만의 팬콘서트 바로 다음 날 전해진 소식 : 네이버 블로그 (Naver Blog) https://news.google.com/rss/articles/CBMikAFBVV95cUxNWmZyRnF2YVBxc3BmeXM0S1JvckNPU0FBZkpPc0RVOUhkVlc1QlIxcldoOVlNZk5fd3NtTFRKd0xMbm9EZEpvMzNMNlBEZlN6bDlJMFVIX1pDZVUyNE1JNHJWRzhMTG5zY2NwU3VjX0d4Z3lGNEg5aXEwOEtTM3U1bFQ4NzRFWVhjdWZzUW9XNDc?oc=5
+- 양상국 천이슬 열애 "교제한 지 한 달…예쁘게 봐주세요" (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxaWJsV0NNRU40VnpUOUNvTGRHUzE4SXlyVzd3aFVsWUI1cFhTdHhJanB3dFBOQmlIXzdlZjVHdUpqRlVJQTZsdzRQbU9NOFJrV0hsdw?oc=5
 - '놀면 뭐하니?' '95 서울가요제 1부 효과에 자체 최고 시청률 경신, 분당 최고 8.9% (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTFBRLUJvcXJrU2tGWl9QaGdEZXFtRnhXZllCdmlxazU0c19zV0IxaWVFWGVNTWZNT1NHS3YtQnFtWjlIcEFES3lHOXFCZzZ5aG8zYzJVT21nYWM3ZDB6cXVhd0dkcHdDMmZyVENaSDJB?oc=5
 - '틈만나면,' 한효주·유연석 10년 만 재회, 공명, 재출연 여유에 소탈 먹방까지 (www.frame-less.co.kr) https://news.google.com/rss/articles/CBMibkFVX3lxTFBIN0xPMU1tN05lZVN5X1hrNnJLZFl3NU1WOVBqbEpFUEZyVU11Qm1KYzVpdFA4ZGV3TmgxdFVEM1VHMXM5TTJJWlVPLVYwbjl5cTBWMXB4dldUTU5PTDFISlc0RVZiUm44X054bHRn?oc=5
-- 코난 성우 “드라마 출연할 때마다 살인사건 일어날 거 같다고..” [RE:뷰] (TV리포트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KUHVrVHRhQTBYMWotRzlpQldteXN3WFFCb1hiMWpHTU5pMTFkek1MT0plVVJmMUdzUGhtZmdOMUg2aEpWUl81TkdINkRTd1JYT0VNTVZuVmxlUjRf0gFiQVVfeXFMT2QxOWdBZFJwYjRUVWs5cGFGVFdBT3FXTkxFUFE0Q2M2WldlYkRtOWstNXp5eUdKMldKVGNVLVhmR0pTUFFDX3VZNWMwVTFhaVprLU5tUlVPenhMUFVOd0k4Q0E?oc=5
 - 고경표 지우기 통했다…첫방부터 ‘1위’ 싹쓸이하더니 구독 기여 2주 연속 ‘정상’ 휩쓴 韓 예능 (TV리포트) https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tUkh6amE2emxMOHhWSlZwZUNyeURZaHJyQThUSWpJdWlsOXJIS0hZOFpPNmVtNWhXZW9tLTVjVFRoQXZHbWk1eExtcDM1cVpaenpERjV5bGVpb1cwQXfSAWNBVV95cUxQal9DVkphaldFdjZvVVRHMTFFeklqWmlDeGNyaXpBZ1BxR0k2d280dmkwRENsWHdhM3hBS1FNV3hVdFY3QlNHY3ZJS1lFMjRKZXN6SlFOVXU5T0tMQTMyNFJQLWM?oc=5
 - ‘아이돌 커플 탄생’ 김종현♥이현주, 열애 인정.. 동거 의혹엔 “사실무근” 선 긋기 [공식] (TV리포트) https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FaTlTSjJCdlhDVjQxRW9ma0tVU3dsZDVYZjdXME1iSVYwU21tWTdfYWlNRkVqaUxEcFJqbVNURHRhbjJOSHhkODFCSDJCN2djaW1aSDNuONIBXEFVX3lxTE16WkFITTVLTUpLVzJlcUR0N3R1VW4xT2hXVjA1QjVrVE8ydVlWcUxlYjE4OXR1TXFFQVMwWXBPTlNHOXFBbVMzUGNRQ0VWN254SWxuTXZrb0tkM19Q?oc=5
 - '우발2' 최종 우승자 김소연, 울컥해 눈물...박예승, 2위로 준우승 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RM3I2VnZCTkd5TS16OVFVdFMwWnd5bUkwME5lRkh0ME9qTDRSMkpxcWtBR0lYZWRFbGp4cUltOU1rY1JCTFJQa2VGdU00aHhOYldjc19rVGhfSnBzSWtDTU5oSU1tUQ?oc=5
@@ -44,7 +45,7 @@
 - 김지수, 프라하서 여행사 운영…“아직 작은 회사” (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE56Umo2TkJ1QzVLZTNTZWY2VzhKeUZPNmhtVGJBRmtHcVdyTy1ROExwSkl6czlQWnpKRWE5T0FGS2NmRFRWYmhURUpDYnlIOVVNaC1HQ0YzajVjZDJYWmtEWlg5RXZzZFB2LU83Vg?oc=5
 - 상금 1억원 걸고 ‘버거전쟁’… 요리 예능에 스포츠 입힌다 (이데일리) https://news.google.com/rss/articles/CBMigAFBVV95cUxQM2FTT3dZWE9YQnVQQ012MWhZOFdxeU05NFpaUXA1WjRJZE9rbEJhLTlTT1lWalU4MWRrVXU4aVB5NXhEc2gza2F3dDBwejBKUDRXbnZmWmxPa1c3X0FHNXlSdzZQZUdkYzlBZHY0ZExSY3loVWNHWUVRTVhFcXBvaQ?oc=5
 - 임바다, 파이널서 '서른즈음에' 선곡...부드러운 음색에 쏟아진 환호 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GS1Z2TUhTSEVvMEpNMlN6a2pLblJMalRVR1FiVmlRSV92ZDJodE5BdlBFNFRjY0pDV19IcDg4U3lqZ25hYnNTNjcyWEdwVFl0Z3diZzFvelFlZkpyTEw2YzI4QkkxUQ?oc=5
-- 예능에서 다시 만나는 한효주와 유연석…공명까지 합류해 북촌에서 특별한 하루 (애니멀플래닛) https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QdXhLTlJXSk0tMWtrdGkzclJYTmlmRnFsUC1hZ3RHZUhQSmRIY2UzaFJrUUU1aWtBMFMxNnFYVFU4SHQyUlpJcVdVaFplcUhMVXlsVmNLejhzeFVHSTVR?oc=5
+- 예능에서 다시 만나는 한효주와 유연석…공명까지 합류해 북촌에서 특별한 하루 (애니멀플래닛) https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rRm9RRFdBMnJEN3FFZkt3T3BxWFA0U1RYUzBGR2k3VE9VSG1BNnFGYi1rTXR0dE1vNzNvcGdsSVRwd0hmdUpIWTVBamFERE83emt2WV9HTWlFamF6Q0FZVE1n?oc=5
 - [달라지는 것] 출산하면 청약 기회 한 번 더…정부, 결혼 페널티 2차 대책 발표 (베이비뉴스) https://news.google.com/rss/articles/CBMibEFVX3lxTE9CMGJMOU9qcDBseVp3UHFzTFJiQjYtT055bUwweDluRjZSUWVMZVByZzZBT0llVEFiMlFRcWNOMUY0SS1qeUFIRTVCYmdrbkVZT3l3U0JRZUNPa3lBNXpERjIyaHBVeWNVZ3E2MQ?oc=5
 - 김종현 이현주 열애 공식 인정 에이프릴 유니티 거쳐 배우로 변신한 이현주, 올해 새 소속사까지 : 네이버 블로그 (Naver Blog) https://news.google.com/rss/articles/CBMikAFBVV95cUxNVmw3Z1dxa0hkb2ZBOW5aN0F2OUtFVXdYd3RIbVYyUHRUT3RQS3BENV9RX2NzY3IzaVR5MVBuMW8tYnIwVXpCSnZMYVlkaTJLejhUWFRxeWJUVDdJNHh2Z2RUQTR4WjdfQmZYY3lSYlNMdjlTakpqR2huck5LSjdFbDY0SmJkQUJTeUdnSHZGQm0?oc=5
 - 무전기 정체 밝힌 이제훈...조진웅 "무전기 어딨냐고" [두번째 시그널] (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4RVY2TWs3SEpycHlhYkJ6Z25xRC00X1NrTEhfVlROQ21Sd0xBODZOeHgyc0NNdlV0bXRVMTV6UVhWUFFXcG9JM3FlYWMwMVZ4NEkzcnFSLWJxYXYwRkVMS1ZaeGk2QQ?oc=5
@@ -52,4 +53,3 @@
 - 문근영 ‘우리들의 발라드2’ 결승 생방송 불참 이유는? (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE9sTFJrcGgzTVNXYXhmcnFCVktkNGNydG4zRjl6dkdRclF3RFZrRlE1aFhoVkNzdVVwTC1PZXFiSjAwbkprcnlNMXRnRzNJcEtleUo2WHplci1PbE1jbkZ1ak5sazZNaHZoV1JobkR3?oc=5
 - 임화영 찾으려 은행 맴돈 안재홍...이제훈, 청장 자료 속 안재홍 발견 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mVk5ycmYzYnVVNnRPS0VkOUhnVktJbTlyemFOdWdEVHFBQjRlUzg4U2tsVXUtSGdsRG15U3BvQ1JtZnhYa05xWF8wZ1dsSkpLaFRKYVdYcm9Fa0QxckZNcHYyS1Fudw?oc=5
 - 김종현·이현주 열애 인정…소속사, 동거설 등은 부인 (www.diarypoint.com) https://news.google.com/rss/articles/CBMia0FVX3lxTE8ybWh5LVhJTHduZDdqSzhXQXhYNFR5QlZUTmRyUHBWOV9BNUZ3dzJDXzQxa0E5TTFfUFNGOXUxdGdrUGw4Y044RGVEcVRHOGxTTm5iZG1VS3hNSnBLZWlUYnRWU0wxQl9UWGZZ?oc=5
-- 김종현·이현주 열애 인정…교제 외 의혹 부인 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zS0JfclF3b056YXdfSU5UWE9MZkpmaTVqOXhoMVcwOEtRUjJCYnBkSmR4bkx6Vkk5bGY0R0pxRmhjQS1hOENZOVRyVQ?oc=5

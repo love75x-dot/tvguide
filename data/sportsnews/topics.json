@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T02:08:37.395356+09:00",
+ "updated": "2026-12-15T03:08:35.943858+09:00",
  "topics": [
   {
    "name": "K리그",
@@ -256,13 +256,19 @@
   {
    "name": "김민재",
    "kind": "축구",
-   "count": 14,
+   "count": 15,
    "angles": [
     "대표팀",
     "경기 결과",
     "부상"
    ],
    "items": [
+    {
+     "title": "[공식발표]' 김민재 파격 제외'에도 대굴욕! \"누가 빠졌는지 그만 얘기해...",
+     "link": "https://www.sportschosun.com/football/2026-12-14/202612140100085440006622",
+     "t": "2026-12-15T02:50:00+09:00",
+     "by": "sportschosun.com"
+    },
     {
      "title": "김민재 초대박 소식! 'PL 디펜딩 챔피언' 아스널 공격수 하베르츠, 케인...",
      "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=700690",
@@ -286,12 +292,6 @@
      "link": "https://www.ftimes.kr/news/articleView.html?idxno=41666",
      "t": "2026-12-14T20:02:00+09:00",
      "by": "ftimes.kr"
-    },
-    {
-     "title": "뮌헨, 김민재 결장 속 호펜하임에 1-3 패배, 개막 12경기 무패 종료",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571079",
-     "t": "2026-12-14T18:06:00+09:00",
-     "by": "joongangenews.com"
     }
    ]
   },
@@ -909,6 +909,20 @@
    ]
   },
   {
+   "name": "강소휘",
+   "kind": "배구",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "[핌 포커스] 같은 최고 대우, 다른 존재감…허수봉과 강소휘의 온도차",
+     "link": "https://www.newspim.com/news/view/20261215000005",
+     "t": "2026-12-15T02:44:00+09:00",
+     "by": "newspim.com"
+    }
+   ]
+  },
+  {
    "name": "김시우",
    "kind": "골프",
    "count": 1,
@@ -947,20 +961,6 @@
      "link": "https://www.mydaily.co.kr/page/view/2026121315182494870",
      "t": "2026-12-13T17:30:00+09:00",
      "by": "mydaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "박지현",
-   "kind": "농구",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "이현중 보며 키운 더 큰 꿈…박지현이 꿈꾸는 '다음 단계'",
-     "link": "https://news.jtbc.co.kr/article/NB12332700?influxDiv=NAVER",
-     "t": "2026-12-12T20:59:00+09:00",
-     "by": "jtbc.co.kr"
     }
    ]
   }

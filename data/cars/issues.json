@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T02:08:37.395356+09:00",
+ "updated": "2026-12-15T03:08:35.943858+09:00",
  "car": [
   {
    "name": "전기차",
@@ -39,8 +39,14 @@
   },
   {
    "name": "자율주행",
-   "count": 34,
+   "count": 31,
    "items": [
+    {
+     "title": "[속보]李대통령 \"로봇· 자율주행 ·바이오 등 불합리한 규제 과감히 개선...",
+     "link": "https://www.fnnews.com/news/202612150158507538",
+     "t": "2026-12-15T02:11:00+09:00",
+     "by": "fnnews.com"
+    },
     {
      "title": "쏘카, 카셰어링 2만5000대 경험으로 자율주행 차 운영 사업 추진",
      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612142339103020267",
@@ -64,12 +70,42 @@
      "link": "https://www.fnnews.com/news/202612141919013554",
      "t": "2026-12-14T19:20:00+09:00",
      "by": "fnnews.com"
+    }
+   ]
+  },
+  {
+   "name": "G20 위대하게",
+   "count": 11,
+   "items": [
+    {
+     "title": "李대통령 “G20 다시 위대하게”…트럼프 “베리 나이스” [종합]",
+     "link": "https://www.etoday.co.kr/news/view/2660753",
+     "t": "2026-12-15T03:04:00+09:00",
+     "by": "etoday.co.kr"
     },
     {
-     "title": "AI 학습 인프라에만 100억 원… 자율주행 기술개발의 ‘입장료’",
-     "link": "https://kidd.co.kr/news/248485",
-     "t": "2026-12-14T18:40:00+09:00",
-     "by": "kidd.co.kr"
+     "title": "이 대통령 “구조적 저성장 극복해야…2028년 G20 다시 위대하게”",
+     "link": "https://www.hani.co.kr/arti/politics/bluehouse/1292004.html",
+     "t": "2026-12-15T02:48:00+09:00",
+     "by": "hani.co.kr"
+    },
+    {
+     "title": "李대통령 \"G20 다시 위대하게\"…트럼프도 이례적 \"베리 나이스!\"",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449524",
+     "t": "2026-12-15T02:48:00+09:00",
+     "by": "einfomax.co.kr"
+    },
+    {
+     "title": "트럼프 MAGA 빌린 李대통령 “G20을 다시 위대하게”…기술혁신으로 저...",
+     "link": "https://www.etoday.co.kr/news/view/2660751",
+     "t": "2026-12-15T02:48:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "李대통령, 트럼프 'MAGA' 빗대어 \"G20을 다시 위대하게\"",
+     "link": "https://www.newspim.com/news/view/20261215000003",
+     "t": "2026-12-15T02:45:00+09:00",
+     "by": "newspim.com"
     }
    ]
   },
@@ -77,6 +113,18 @@
    "name": "로봇",
    "count": 19,
    "items": [
+    {
+     "title": "독일 연방군, 외골격 로봇 최대 2500대 도입 추진",
+     "link": "https://www.g-enews.com/view.php?ud=20261215025825144820990b2dc5_1",
+     "t": "2026-12-15T03:02:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "[속보]李대통령 \"로봇· 자율주행 ·바이오 등 불합리한 규제 과감히 개선...",
+     "link": "https://www.fnnews.com/news/202612150158507538",
+     "t": "2026-12-15T02:11:00+09:00",
+     "by": "fnnews.com"
+    },
     {
      "title": "한진-GS건설, 로봇이 아파트 현관까지 배송",
      "link": "https://www.donga.com/news/Economy/article/all/20261214/135199290/2",
@@ -94,126 +142,78 @@
      "link": "https://www.fnnews.com/news/202612141919013554",
      "t": "2026-12-14T19:20:00+09:00",
      "by": "fnnews.com"
-    },
-    {
-     "title": "LG전자, 산업용 로봇 AI 안전 인증 획득…미국 세탁기 공장 실증",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448621",
-     "t": "2026-12-14T19:00:00+09:00",
-     "by": "econonews.co.kr"
-    },
-    {
-     "title": "中 로봇 핵심기술 수출통제··세계 휴머노이드 97% 점유",
-     "link": "http://www.hellodd.com/news/articleView.html?idxno=114237",
-     "t": "2026-12-14T18:52:00+09:00",
-     "by": "hellodd.com"
     }
    ]
   },
   {
-   "name": "배터리",
-   "count": 15,
+   "name": "트럼프",
+   "count": 16,
    "items": [
     {
-     "title": "추위에 줄어드는 전기차 주행거리…배터리 기술은 어떻게 대응하나?",
-     "link": "https://www.voakorea.com/a/8234806.html",
-     "t": "2026-12-15T00:39:00+09:00",
-     "by": "voakorea.com"
+     "title": "李대통령 “G20 다시 위대하게”…트럼프 “베리 나이스” [종합]",
+     "link": "https://www.etoday.co.kr/news/view/2660753",
+     "t": "2026-12-15T03:04:00+09:00",
+     "by": "etoday.co.kr"
     },
     {
-     "title": "배터리 화재 예방을 위한 실천적 제안",
-     "link": "http://www.kwangju.co.kr/article.php?aid=1797260700806333131",
-     "t": "2026-12-15T00:10:00+09:00",
-     "by": "kwangju.co.kr"
+     "title": "트럼프 언어로 성장 말한 李대통령…한미 '톱다운' 협상 주목",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449525",
+     "t": "2026-12-15T02:54:00+09:00",
+     "by": "einfomax.co.kr"
     },
     {
-     "title": "아우디, 겨울철 차량 무상점검 실시… 타이어·배터리 등 13개 항목",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364359",
-     "t": "2026-12-14T22:12:00+09:00",
-     "by": "biztribune.co.kr"
+     "title": "李대통령 \"G20 다시 위대하게\"…트럼프도 이례적 \"베리 나이스!\"",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449524",
+     "t": "2026-12-15T02:48:00+09:00",
+     "by": "einfomax.co.kr"
     },
     {
-     "title": "(사)한국배터리기술인협회, AI 데이터센터 시대, 실제 배터리 화재 대응...",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=406869",
-     "t": "2026-12-14T17:38:00+09:00",
-     "by": "fntoday.co.kr"
+     "title": "트럼프 MAGA 빌린 李대통령 “G20을 다시 위대하게”…기술혁신으로 저...",
+     "link": "https://www.etoday.co.kr/news/view/2660751",
+     "t": "2026-12-15T02:48:00+09:00",
+     "by": "etoday.co.kr"
     },
     {
-     "title": "자율주행 ·배터리도 '집중근로' 발등에 불",
-     "link": "https://www.mk.co.kr/article/12233874",
-     "t": "2026-12-14T17:32:00+09:00",
-     "by": "mk.co.kr"
+     "title": "李대통령, 트럼프 'MAGA' 빗대어 \"G20을 다시 위대하게\"",
+     "link": "https://www.newspim.com/news/view/20261215000003",
+     "t": "2026-12-15T02:45:00+09:00",
+     "by": "newspim.com"
     }
    ]
   },
   {
-   "name": "관세",
-   "count": 15,
+   "name": "피터 메달라",
+   "count": 8,
    "items": [
     {
-     "title": "멕시코, 트럼프에 車 관세 인하 요구…가스 투자 협력 제안",
-     "link": "https://www.g-enews.com/view.php?ud=2026121419444224509a1f309431_1",
-     "t": "2026-12-15T02:00:00+09:00",
-     "by": "g-enews.com"
+     "title": "롤스로이스모터카, 아태지역 새 총괄에 '피터 메달라' 선임",
+     "link": "http://www.newsbrite.net/news/articleView.html?idxno=202133",
+     "t": "2026-12-15T03:14:00+09:00",
+     "by": "newsbrite.net"
     },
     {
-     "title": "美, 멕시코에 “과잉생산” 추가 관세 압박",
-     "link": "https://www.donga.com/news/Economy/article/all/20261214/135199292/2",
-     "t": "2026-12-15T00:32:00+09:00",
-     "by": "donga.com"
+     "title": "롤스로이스, 신임 아태 총괄로 전 BMW 인니 대표 피터 메달라 임명",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2504287",
+     "t": "2026-12-14T21:34:00+09:00",
+     "by": "enewstoday.co.kr"
     },
     {
-     "title": "[베트남 주간 이슈] 美 관세 리스크 끝물? '20% 방어' 기대감…95조 북남...",
-     "link": "https://www.insidevina.com/news/articleView.html?idxno=44752",
-     "t": "2026-12-14T18:58:00+09:00",
-     "by": "insidevina.com"
+     "title": "롤스로이스, BMW 인니 대표 출신 피터 메달라 아태 총괄 선임",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=269888",
+     "t": "2026-12-14T17:02:00+09:00",
+     "by": "finomy.com"
     },
     {
-     "title": "트럼프 \"李 만날 것\"… 관세 불확실성·알래스카 LNG 논의 '촉각'",
-     "link": "https://biz.sbs.co.kr/article_hub/20000352705?division=NAVER",
-     "t": "2026-12-14T18:26:00+09:00",
-     "by": "biz.sbs.co.kr"
+     "title": "BMW 인도네시아 이끈 피터 메달라, 롤스로이스 아태 총괄로",
+     "link": "https://www.dailian.co.kr/news/view/1727100/?sc=Naver",
+     "t": "2026-12-14T15:23:00+09:00",
+     "by": "dailian.co.kr"
     },
     {
-     "title": "“한국 자동차 들, 중국산 부품 세탁…美에 피해” 표적 관세 꺼낸 상황",
-     "link": "https://www.seoul.co.kr/news/international/2026/12/14/20261214500278?wlog_tag3=naver",
-     "t": "2026-12-14T18:22:00+09:00",
-     "by": "seoul.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "시대",
-   "count": 14,
-   "items": [
-    {
-     "title": "전기차 130만 대 시대, 구매 지원 넘어 충전 서비스 개선",
-     "link": "https://kidd.co.kr/news/248484",
-     "t": "2026-12-14T18:40:00+09:00",
-     "by": "kidd.co.kr"
-    },
-    {
-     "title": "살 때는 보조금, 팔 때는 반값… 전기차 130만대 시대의 숙제 [현장+]",
-     "link": "https://www.kukinews.com/article/view/kuk202612140205?mtm_campaign=naver",
-     "t": "2026-12-14T17:46:00+09:00",
-     "by": "kukinews.com"
-    },
-    {
-     "title": "한진, GS건설과 손잡고 무인 로봇 배송 시대 연다",
-     "link": "https://www.irobotnews.com/news/articleView.html?idxno=50100",
-     "t": "2026-12-14T17:46:00+09:00",
-     "by": "irobotnews.com"
-    },
-    {
-     "title": "숙박부터 기차·버스 예약까지 앱 하나로…국토부, '원스톱 여행 시대'...",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103200",
-     "t": "2026-12-14T17:44:00+09:00",
-     "by": "newsian.co.kr"
-    },
-    {
-     "title": "(사)한국배터리기술인협회, AI 데이터센터 시대, 실제 배터리 화재 대응...",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=406869",
-     "t": "2026-12-14T17:38:00+09:00",
-     "by": "fntoday.co.kr"
+     "title": "롤스로이스모터카, 신임 아시아 태평양 지역 총괄 피터 메달라 선임",
+     "link": "https://sports.khan.co.kr/article/202612141511013?pt=nv",
+     "t": "2026-12-14T15:12:00+09:00",
+     "by": "sports.khan.co.kr"
     }
    ]
   }

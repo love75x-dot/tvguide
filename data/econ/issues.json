@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-15T02:08:37.395356+09:00",
+ "updated": "2026-12-15T03:08:35.943858+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
-   "count": 38,
+   "count": 36,
    "pinned": true,
    "items": [
+    {
+     "title": "이상일 용인시장, ‘경강선 연장’ 국가 철도 망 신규사업 반영 촉구…반...",
+     "link": "https://www.ekn.kr/web/view.php?key=20261215021553213",
+     "t": "2026-12-15T02:24:00+09:00",
+     "by": "ekn.kr"
+    },
     {
      "title": "광주 BRT 건설은 속도전, 운영비 대책은 없다",
      "link": "http://www.gjdream.com/news/articleView.html?idxno=675128",
@@ -47,18 +53,12 @@
      "link": "https://www.kukinews.com/article/view/kuk202612140240?mtm_campaign=naver",
      "t": "2026-12-14T23:00:00+09:00",
      "by": "kukinews.com"
-    },
-    {
-     "title": "여수 도서·광역 교통망 재편 본궤도, \"2027년 핵심 SOC 국비 1,875억 확보...",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246042",
-     "t": "2026-12-14T22:38:00+09:00",
-     "by": "ngonews.kr"
     }
    ]
   },
   {
    "name": "부동산 호재",
-   "count": 12,
+   "count": 11,
    "pinned": true,
    "items": [
     {
@@ -168,7 +168,7 @@
   },
   {
    "name": "반등",
-   "count": 17,
+   "count": 16,
    "items": [
     {
      "title": "美 반도체주 다시 반등…외국인, 삼성전자 팔고 SK하이닉스 담았다",
@@ -199,6 +199,42 @@
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636149",
      "t": "2026-12-15T00:26:00+09:00",
      "by": "cbci.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "연장",
+   "count": 14,
+   "items": [
+    {
+     "title": "이상일 용인시장, ‘경강선 연장’ 국가 철도 망 신규사업 반영 촉구…반...",
+     "link": "https://www.ekn.kr/web/view.php?key=20261215021553213",
+     "t": "2026-12-15T02:24:00+09:00",
+     "by": "ekn.kr"
+    },
+    {
+     "title": "[사설] 토지거래허가제 1년 연장 가닥…위헌 여부 다시 따져볼 때",
+     "link": "https://www.hankyung.com/article/2026121493191",
+     "t": "2026-12-15T01:36:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "G20 정상회의 개막...트럼프·시진핑 무역휴전 연장 주목",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612150059004346",
+     "t": "2026-12-15T00:59:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "에이디테크놀로지 공매도 과열종목 지정…큐리언트 거래 제한 연장",
+     "link": "http://www.kjdaily.com/article.php?aid=1797261064695455276",
+     "t": "2026-12-15T00:14:00+09:00",
+     "by": "kjdaily.com"
+    },
+    {
+     "title": "인천시, '대장홍대선 청라 연장' 신규사업 반영 위한 타당성조사 추진",
+     "link": "https://www.etnews.com/20261215000001",
+     "t": "2026-12-15T00:10:00+09:00",
+     "by": "etnews.com"
     }
    ]
   },
@@ -239,8 +275,44 @@
    ]
   },
   {
-   "name": "코스피",
+   "name": "1호선",
    "count": 13,
+   "items": [
+    {
+     "title": "퇴근길 멈췄던 1호선 창동~의정부 구간 운행 재개… 코레일 “일부 열차...",
+     "link": "https://www.wikitree.co.kr/articles/1183191",
+     "t": "2026-12-14T21:48:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "1호선 창동~의정부 구간 운행 재개…쓰러진 사다리차 복구",
+     "link": "https://www.g-enews.com/view.php?ud=20261214214523678139bf6e4b2_1",
+     "t": "2026-12-14T21:48:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "[속보] 1호선 창동∼의정부 운행 재개…쓰러진 사다리차 복구 완료",
+     "link": "https://www.mk.co.kr/article/12234053",
+     "t": "2026-12-14T21:23:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "서울시, 1호선 사다리차 전도 사고에 무료 셔틀버스 투입",
+     "link": "https://news.tf.co.kr/read/life/2400998.htm",
+     "t": "2026-12-14T21:13:00+09:00",
+     "by": "tf.co.kr"
+    },
+    {
+     "title": "[속보] 1호선 방학역 인근 사다리차 전도… 서울시 비상수송대책 가동",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457489",
+     "t": "2026-12-14T21:10:00+09:00",
+     "by": "newscj.com"
+    }
+   ]
+  },
+  {
+   "name": "코스피",
+   "count": 12,
    "items": [
     {
      "title": "코스피 1.32% 반등 5,131…삼성전자 0.4% 하락·알테오젠 8.8% 상승",
@@ -275,98 +347,14 @@
    ]
   },
   {
-   "name": "연장",
-   "count": 13,
-   "items": [
-    {
-     "title": "[사설] 토지거래허가제 1년 연장 가닥…위헌 여부 다시 따져볼 때",
-     "link": "https://www.hankyung.com/article/2026121493191",
-     "t": "2026-12-15T01:36:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "G20 정상회의 개막...트럼프·시진핑 무역휴전 연장 주목",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612150059004346",
-     "t": "2026-12-15T00:59:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "에이디테크놀로지 공매도 과열종목 지정…큐리언트 거래 제한 연장",
-     "link": "http://www.kjdaily.com/article.php?aid=1797261064695455276",
-     "t": "2026-12-15T00:14:00+09:00",
-     "by": "kjdaily.com"
-    },
-    {
-     "title": "인천시, '대장홍대선 청라 연장' 신규사업 반영 위한 타당성조사 추진",
-     "link": "https://www.etnews.com/20261215000001",
-     "t": "2026-12-15T00:10:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "[기고] 정년 연장 서두르기 전에 청년 채용 계획부터 내놔야",
-     "link": "https://www.chosun.com/opinion/contribution/2026/12/14/B6LAFS377RB2TKRFJ76G3XKGIM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-14T23:38:00+09:00",
-     "by": "chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "1호선",
-   "count": 13,
-   "items": [
-    {
-     "title": "1호선 창동~의정부 구간 운행 재개…쓰러진 사다리차 복구",
-     "link": "https://www.g-enews.com/view.php?ud=20261214214523678139bf6e4b2_1",
-     "t": "2026-12-14T21:48:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "퇴근길 멈췄던 1호선 창동~의정부 구간 운행 재개… 코레일 “일부 열차...",
-     "link": "https://www.wikitree.co.kr/articles/1183191",
-     "t": "2026-12-14T21:48:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[속보] 1호선 창동∼의정부 운행 재개…쓰러진 사다리차 복구 완료",
-     "link": "https://www.mk.co.kr/article/12234053",
-     "t": "2026-12-14T21:23:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "서울시, 1호선 사다리차 전도 사고에 무료 셔틀버스 투입",
-     "link": "https://news.tf.co.kr/read/life/2400998.htm",
-     "t": "2026-12-14T21:13:00+09:00",
-     "by": "tf.co.kr"
-    },
-    {
-     "title": "[속보] 1호선 방학역 인근 사다리차 전도… 서울시 비상수송대책 가동",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457489",
-     "t": "2026-12-14T21:10:00+09:00",
-     "by": "newscj.com"
-    }
-   ]
-  },
-  {
-   "name": "한준호",
-   "count": 12,
+   "name": "한준호 임명",
+   "count": 6,
    "items": [
     {
      "title": "용혜인은 낙마, 한준호는 임명…李 정부의 '국민 눈높이'는",
      "link": "https://www.ppss.kr/news/articleView.html?idxno=326499",
      "t": "2026-12-15T01:21:00+09:00",
      "by": "ppss.kr"
-    },
-    {
-     "title": "[시사천국] 조희대 탄핵·한준호 재가…\"민주 의원들, 비대위 거론하기...",
-     "link": "https://news.cpbc.co.kr/article/1177681?division=NAVER",
-     "t": "2026-12-14T23:52:00+09:00",
-     "by": "cpbc.co.kr"
-    },
-    {
-     "title": "[출연] 논란 끝 행안부 이끄는 한준호...번지는 탄핵반대 시국선언",
-     "link": "https://www.ytn.co.kr/_ln/0101_202612142230540933",
-     "t": "2026-12-14T22:30:00+09:00",
-     "by": "ytn.co.kr"
     },
     {
      "title": "[ 이슈 ] '속전속결' 한준호 임명 강행에 민주당 역풍불까 전전긍긍...진보...",
@@ -379,6 +367,18 @@
      "link": "https://www.wikitree.co.kr/articles/1183185",
      "t": "2026-12-14T21:26:00+09:00",
      "by": "wikitree.co.kr"
+    },
+    {
+     "title": "홍익표 청문회 덮친 '한준호 임명' 후폭풍",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=568369",
+     "t": "2026-12-14T21:24:00+09:00",
+     "by": "idaegu.co.kr"
+    },
+    {
+     "title": "한준호 임명에…국힘 \"막가파 정권\", 조국혁신당도 \"국민 눈높이 못미쳐...",
+     "link": "https://www.pressian.com/pages/articles/2026121417125392950?utm_source=naver&utm_medium=search",
+     "t": "2026-12-14T19:41:00+09:00",
+     "by": "pressian.com"
     }
    ]
   }

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-15 02:08 (한국 시간)
+갱신: 2026-12-15 03:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 30건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈당** (질환·증상, 기사 27건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
@@ -18,6 +18,8 @@
 - **콜레스테롤** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 먹는 법
 
 ## 최근 24시간 건강 소식
+- “의외의 다이어트 비법”… 70kg 감량 박수지가 실천하는 ‘습관’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402450.html
+- [ASH 2026] 셈블릭스, 만성골수성백혈병 1차 치료에서 뛰어난 내약성 확... (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=259926
 - “체지방 태운다”… 송혜교가 실천하는 ‘식후 운동’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402164.html
 - 영광군 '스포츠마케팅'으로 웃었다…146억 파급 효과 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000092993
 - [ASH 2026] 카빅티, 다발골수종 5차 이상 치료에서 이중항체 보다 효과적 (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=259925
@@ -46,5 +48,3 @@
 - 부산진해경자청, 한파 앞둔 대형 공사장 8곳 붕괴·질식 위험 점검 (pointe.co.kr) https://www.pointe.co.kr/news/articleView.html?idxno=89306
 - 병원 대신 집에서, 잠자는 동안 치료 … 소멸 위기 몰렸던 '복막투석'의... (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450382.html
 - 노화와 함께 찾아오는 ‘황반변성’…중심 시력 지키려면 조기 검진 중... (segye.com) https://www.segye.com/newsView/20261214514797?OutUrl=naver
-- 피스타치오 vs 땅콩, 단백질·식이섬유 승자는? (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=581792&class=27&grp=
-- “급성 신장 손상 겪을라”… 운동하고 ‘근육통 때문에 못 걷겠을 때’... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402369.html

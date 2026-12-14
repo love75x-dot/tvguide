@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-15 07:08 (한국 시간)
+갱신: 2026-12-15 07:17 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 29건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
 - **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
@@ -18,6 +18,7 @@
 - **콜레스테롤** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 먹는 법
 
 ## 최근 24시간 건강 소식
+- [건강꿀팁] 겨울 '노로바이러스' 구토 설사 탈수 증상과 진료 기준 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183250
 - 복합 질환인 반려견 아토피피부염, 약물과 장기 관리 병행해야 (weekly.donga.com) https://weekly.donga.com/3/all/11/6500557/1
 - [더벨]루닛 AI 영상진단 솔루션 건강 보험 급여 등재 채비 (thebell.co.kr) https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612102320077760106524
 - "사찰 음식 먹으러 학교 왔어요"..선재스님, 동국대서 무료 점심 특식 (btnnews.tv) https://www.btnnews.tv/news/articleView.html?idxno=92851
@@ -47,4 +48,3 @@
 - [ASH 2026] 카빅티, 다발골수종 5차 이상 치료에서 이중항체 보다 효과적 (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=259925
 - “술보다 위험합니다”… 내과 의사가 ‘당장 끊으라’는 습관 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402464.html
 - "야식은 정말 못 참겠어요"…'이 질환' 의심할 수도 (newsis.com) https://www.newsis.com/view/NISX20261214_0003908394
-- “온몸 한 번 훑어볼까”… 건강 검진차 전신 MRI, 득 될 것 없다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402445.html

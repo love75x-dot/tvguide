@@ -1,7 +1,7 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-15 07:08 (한국 시간)
+갱신: 2026-12-15 07:17 (한국 시간)
 ## 지금 자동차 이슈
-1. **전기차** (언론사 99곳)
+1. **전기차** (언론사 98곳)
    - [초점] 전기차 120만대 시대, 보급 넘어 산업 경쟁력·안전·에너지 융합... https://www.energydaily.co.kr/news/articleView.html?idxno=206138
    - 현대차그룹, 산업부·KAMA 맞손... 전기차 경쟁력 강화 MOU 체결 https://www.mk.co.kr/article/12234245
    - 현대차·산업부 '전기차 생태계 경쟁력 강화' MOU 체결 https://www.labortoday.co.kr/news/articleView.html?idxno=238246
@@ -9,10 +9,10 @@
    - 李대통령 "G20을 다시 위대하게"…반도체·AI 투자 확대 제시 https://www.straightnews.co.kr/news/articleView.html?idxno=317690
    - 이 대통령 "2028년 의장국으로 'G20 다시 위대하게'"…AI 규제 완화 기조... https://www.ddaily.co.kr/page/view/2026121506440160632
    - 李대통령 "G20을 다시 위대하게"…구조적 저성장 돌파 3대 해법 제시 https://view.asiae.co.kr/article/2026121505580849971
-3. **자율주행** (언론사 22곳)
+3. **자율주행** (언론사 23곳)
+   - 테슬라 시총 1조4331억달러…자율주행이 다음 성장동력 될까 https://www.pinpointnews.co.kr/news/articleView.html?idxno=514081
    - 中 리오토, 美 반도체 통제 돌파 위해 ‘자체 자율주행 칩’ R&D 총력전 https://www.g-enews.com/view.php?ud=2026121417362069030c8c1c064d_1
    - [속보]李대통령 "로봇· 자율주행 ·바이오 등 불합리한 규제 과감히 개선... https://www.fnnews.com/news/202612150158507538
-   - 쏘카, 카셰어링 2만5000대 경험으로 자율주행 차 운영 사업 추진 https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612142339103020267
 4. **투자** (언론사 22곳)
    - [밤사이 세계는] "한국, 반도체·AI 등 3대 메가프로젝트 과감히 투자 중... https://www.financialpost.co.kr/news/articleView.html?idxno=306784
    - G20 저성장 해법으로 AI·SI 꺼낸 이 대통령…투자·규제혁신 강조 https://www.newsian.co.kr/news/articleView.html?idxno=103217
@@ -52,14 +52,14 @@
    - 배민-세스코, 배달통 위생 키트 개발…라이더 500명 선정 무상 지원 https://hbnpress.com/news/view/1065594515498606
 
 ## 지금 IT 이슈
-1. **개인정보 유출** (언론사 25곳)
+1. **개인정보 유출** (언론사 26곳)
+   - 법무부마저 해킹 에 뚫렸다…외국인 1만2000명 개인정보 유출 https://www.geconomy.co.kr/news/article.html?no=326924
    - 법무부 ‘전자여행허가’ 신청 외국인 개인정보 유출 https://www.kmib.co.kr/article/20261214501942
    - 법무부 'K-ETA 해킹 '에 외국인 1.2만명 개인정보 유출 https://www.newscj.com/news/articleView.html?idxno=3457504
-   - [유교경영리포트] 코웨이 고객 7만8,000명 개인정보 유출 … 정보 보호 투... https://www.cfnews.kr/news/article.html?no=114252
-2. **해킹** (언론사 46곳)
-   - [2026 결산-금융] 생산적 금융 원년…연쇄 해킹 에 은행장 물갈이까지 https://www.newsworks.co.kr/news/articleView.html?idxno=906640
-   - 해킹 피해금도 보이스피싱처럼 돌려받는다?…금융당국, 환급 방안 검토 https://www.newsis.com/view/NISX20261214_0003908460
-   - 삼성전자·SK하이닉스, 해킹 위협 속 갈린 보안 인력…'외주 확대 vs 동... https://www.fetv.co.kr/news/articleView.html?idxno=315332
+2. **해킹** (언론사 48곳)
+   - 법무부마저 해킹 에 뚫렸다…외국인 1만2000명 개인정보 유출 https://www.geconomy.co.kr/news/article.html?no=326924
+   - 美 정부기관 80여곳 무더기 해킹…핵 연구시설도 공격 대상 http://www.4th.kr/news/articleView.html?idxno=2124167
+   - NASA·에너지부 등 80여곳 'AI 해킹'…"MS 취약점 악용에 인증정보 탈취... https://www.gokorea.kr/news/articleView.html?idxno=889260
 3. **모두** (언론사 44곳)
    - 오늘 '모두의 AI' 첫 선…SKT·KT·카카오 맞대결 https://biz.sbs.co.kr/article_hub/20000352744?division=NAVER
    - 전화로 기차표 예매·카톡으로 복지혜택 안내.. 오늘부터 '모두의 AI ' 시... https://www.jibs.co.kr/news/articles/articlesDetail/68658?feed=na
@@ -72,12 +72,13 @@
    - 김재섭, AI 에이전트 규제 불확실성 걷어낸다…'최장 3년 시범운영 특례... https://www.apnews.kr/news/articleView.html?idxno=3054161
    - SK텔레콤, 일상 업무 대신 처리하는 AI 에이전트 출시 ...공공 증명서 발... https://hbnpress.com/news/view/1065563381130377
    - “모두의 AI , 안정·안전 최우선”…대국민 AI 에이전트 시대 개막 [종합] https://www.ddaily.co.kr/page/view/2026121417230683071
-6. **카카오** (언론사 20곳)
-   - 구글 · 애플 에 내준 결제 주도권…넷마블, 카카오 손잡고 되찾나 https://dealsite.co.kr/articles/174468
-   - 오늘 '모두의 AI' 첫 선…SKT·KT·카카오 맞대결 https://biz.sbs.co.kr/article_hub/20000352744?division=NAVER
-   - 놓치기 쉬운 혜택, AI 가 '선톡'으로 알려준다...카카오 컨소시엄, '톡톡... https://www.insight.co.kr/news/586130
+6. **보안** (언론사 21곳)
+   - 금감원, 금융 보안 전담국 신설 추진…해킹 예방 강화 http://www.fins.co.kr/news/articleView.html?idxno=110961
+   - 美 核 연구시설·연방법원까지 뚫렸다… MS 보안 구멍 노린 무더기 AI 공... https://biz.chosun.com/international/international_economy/2026/12/15/OGVNT2UP6BHXXKEEK6P5BVXE2Y/?utm_source=naver&utm_medium=original&utm_campaign=biz
+   - BNP파리바카디프생명도 고객 정보 유출 …한국투자금융 인수 앞두고 보안... https://www.geconomy.co.kr/news/article.html?no=326923
 
 ## 최근 자동차·오토바이 소식
+- 테슬라 시총 1조4331억달러…자율주행이 다음 성장동력 될까 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514081
 - 현대차, 3561억 원 들인 튀르키예 공장서 신형 바이온 양산 돌입 (g-enews.com) https://www.g-enews.com/view.php?ud=202612150659536452bd56fbc3c_1
 - ' 오토바이 출입 제한' 청담르엘, 정문에 경비 초소까지 세웠다 [어떻게... (fnnews.com) https://www.fnnews.com/news/202612150632140998
 - 5G 혜택 체감도 어려운데…벌써 6G 청사진 내놓은 통신 3사 (dealsite.co.kr) https://dealsite.co.kr/articles/174556
@@ -97,9 +98,16 @@
 - 현대차그룹, 산업부·KAMA 맞손... 전기차 경쟁력 강화 MOU 체결 (mk.co.kr) https://www.mk.co.kr/article/12234245
 - 현대 차 제네시스 9개 모델, 튀니지 시장에 동시 공개 (kpinews.kr) https://www.kpinews.kr/newsView/1065563310578326
 - 李대통령 "G20을 다시 위대하게"…반도체·AI 투자 확대 제시 (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=317690
-- 이 대통령 "2028년 의장국으로 'G20 다시 위대하게'"…AI 규제 완화 기조... (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121506440160632
 
 ## 최근 IT 소식
+- 법무부마저 해킹 에 뚫렸다…외국인 1만2000명 개인정보 유출 (geconomy.co.kr) https://www.geconomy.co.kr/news/article.html?no=326924
+- 美 정부기관 80여곳 무더기 해킹…핵 연구시설도 공격 대상 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124167
+- NASA·에너지부 등 80여곳 'AI 해킹'…"MS 취약점 악용에 인증정보 탈취... (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=889260
+- 안전벨트 착용부터 사고 후 구조까지⋯르노 필랑트에 담긴 사람 중심 안... (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=603015
+- 금감원, 금융 보안 전담국 신설 추진…해킹 예방 강화 (fins.co.kr) http://www.fins.co.kr/news/articleView.html?idxno=110961
+- 해커 2명에 뚫린 美 정부망⋯NASA 등 80여곳 AI 해킹 (etoday.co.kr) https://www.etoday.co.kr/news/view/2660766
+- 美 核 연구시설·연방법원까지 뚫렸다… MS 보안 구멍 노린 무더기 AI 공... (biz.chosun.com) https://biz.chosun.com/international/international_economy/2026/12/15/OGVNT2UP6BHXXKEEK6P5BVXE2Y/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- ‘AI 종말론’ 반박한 앤트로픽 CEO “인류 멸종 확률 10% 훨씬 밑돌아” (sedaily.com) https://www.sedaily.com/article/20126649?ref=naver
 - 구직자·직장인 선정 '올해의 기업' 삼성전자… 반도체 호황 속 첫 1위 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=789766
 - 애플, 애플워치 상시 청취 AI 대중 공개 연기…iOS 27.3 배포에도 워치는... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183248
 - 김재섭, AI 에이전트 규제 불확실성 걷어낸다…'최장 3년 시범운영 특례... (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054161
@@ -112,11 +120,3 @@
 - SKT·KT 이어 삼성전자까지…리벨리온에 베팅, 왜? (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026121415213155035
 - [오늘의 주요일정·15일] 권영진 의원, 긴급구조 위치 측위 체계 혁신 토... (safetimes.co.kr) https://www.safetimes.co.kr/news/articleView.html?idxno=248532
 - 삼성, 'Z 플렉스' 상표 출원…늘어나는 갤럭시 나오나[모닝폰] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01567846645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- AI 입은 이커머스 4사…네이버는 키우고 G마켓은 열고, 쿠팡은 지킨다 (news2day.co.kr) https://www.news2day.co.kr/article/20261214500203
-- [더벨]이지스, 위성 이어 발사체로 디지털 트윈 적용 확대 (thebell.co.kr) https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612141036388000108019
-- 비트코인(BTC) ETF, 6주 연속 유출 끊고 5.7억 달러 유입....가격은 왜 안... (coinreaders.com) http://coinreaders.com/278657
-- [Invest]크레센도·VIG에 맥쿼리도 채비…내년 PEF 펀드레이징은 '중대형... (investchosun.com) https://www.investchosun.com/site/data/html_dir/2026/12/14/2026121480170.html
-- 삼성, ‘HBM 1등’ SK와 시장 점유율 격차 ‘한 자릿수’로 좁혔다…AI ... (ceoscoredaily.com) https://www.ceoscoredaily.com/page/view/2026121412455545155
-- 구글 · 애플 에 내준 결제 주도권…넷마블, 카카오 손잡고 되찾나 (dealsite.co.kr) https://dealsite.co.kr/articles/174468
-- “우리가 만든 AI 안경도 안돼” 삼성, 출시 나흘 만에 사업장 반입 제... (sedaily.com) https://www.sedaily.com/article/20126593?ref=naver
-- '몸집' 줄이는 대기업…매각 기업엔 성장 기회일까 (newsis.com) https://www.newsis.com/view/NISX20261214_0003908584

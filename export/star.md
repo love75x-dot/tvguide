@@ -1,7 +1,7 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-15 07:08 (한국 시간)
+갱신: 2026-12-15 07:17 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
-- 소녀시대 태연 "사람답게 살고 싶다"…결혼·연애 고민 고백 (기사 6건) https://news.nate.com/view/20261214n33726
+- 소녀시대 태연 "사람답게 살고 싶다"…결혼·연애 고민 고백 (기사 7건) https://news.nate.com/view/20261214n33726
 - '우리들의 발라드2' 문근영, 코로나 확진…결승전 불참 (기사 2건) https://news.nate.com/view/20261214n33734
 - 황재균 18kg 뺀 독기 "현미밥 180g까지 줄여, 하루 세 끼 정해진 패... (기사 1건) https://news.nate.com/view/20261214n32809
 - [속보] 김종현♥이현주, 아이돌 출신 커플 탄생…동거 의혹엔 "사실 아... (기사 6건) https://news.nate.com/view/20261214n32009
@@ -23,11 +23,16 @@
 - 박주호♥안나 셋째 子 진우, 아이돌급 미모…폭풍성장 근황 [마데핫리뷰] (기사 1건) https://news.nate.com/view/20261214n20407
 
 ## 최근 연예 기사
+- '아이돌 출신' 김종현·이현주, 열애 인정…동거설엔 "사실 아냐" (한국경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTE91Z0UxSmxkMFpuTWI0eTBab1I2NkthREF2ME9CZTBnVmY0azJyRWhHNXREZE1wbFV0RUF2NHNHUnZ3ZWtoWnJHNGNTcVlCX21RLVFYYWIzWUJVdw?oc=5
+- 앤더블, 미니 2집 수록곡 'Haunted' 안무 영상 공개 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WX2NRaWpoUFRmUVplQzNvb01SM2Zyd1NlSXdrWUxnbHZGY2MwVHNpb2J2bGxLRFpiZlFWb09zTFZmdGR5b0l1Tjg5SnpBdmlqX3VqWl9jSjM4dTNWWjRiMUJWc2EtQQ?oc=5
+- 박진영, 신민아·김현주 제치고 드라마 배우 브랜드평판 1위 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NRGFiR2xwZU9tQktMX3FOWE40VkdoM1RhZ3lQU2NUckVZeFR6T2doQzlWVW91bVhmb0NkYW5FMUk0bG5Wb1cyQjFoLW84Y0xfc1V5ZHZjamJnUGtHbmZVWDZOR0VOUQ?oc=5
+- ‘100일의 거짓말’ 본 일본 나오키상 작가 “빈틈 거의 없다”…구로사와 영화급 극찬 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WLUMwRHJLUGpyTWZ2VElFMGJQS01DMU51b2U3Y1F6Y0V0Rk5MZnBLNVFqTzdvQ3VPQ0ZPTGZuS3pJekgyV1I0UWtFZFdtRHBtUkY5Z0dn?oc=5
 - 풍선 609개로 집이 하늘에…美 유튜버의 기상천외한 도전 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LNWZVT0ZNQUNXTVdrRU5uUFFzcEJsQktYeEhGRTFVMjBnSXRieUoxWUQ1R09GTVdNOWJGdGZnOVpwbnI0enFqVmxCYU51OFpfUEpTd0RQeG90akwtNnVYLWNtUWU?oc=5
 - [빅데이터로본다] 드라마 배우 2026년 12월 브랜드평판... 1위 박진영, 2위 신민아, 3위 김현주 (일간투데이) https://news.google.com/rss/articles/CBMia0FVX3lxTE05eUhQaWQzSGx4SkxQbVJuU1NBN25uZU1pSmtob0loeWU3SE9vVkItaEV1bjJ5TkY4OFIzc09lRGkwdkNHZ0dhQ24xRUJiTVZUcVFiRXFmUEUzLXBUTzR1ZFRpLXFGc2MyNXFN?oc=5
 - 김종현 이현주 열애 인정-그 외 자극적 내용 모두 거짓 (미디어파인) https://news.google.com/rss/articles/CBMibkFVX3lxTE5RaHBLc19HdzZwNVI0bVdyTC1FNUktWnlvVW1zQWxZWFBMNWNpalhrQXJ5OWJuenJLdGt5aGpGUWV6bUlVVm43c3BMU29GMzMxU1hGNEQ4S2hpTjNLUUhCbmQyVXdxcmpWRFhDWnVR?oc=5
 - '그룹 탈퇴+공개 열애 결별' 유정, 자가 마련 성공했는데.."스트레스 지수 높아" [솔로라서2][★밤TV] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxNanBEaG83VGprQ1dhSlc3WFg4LWhfcWtxdWY1ZDdrWjhvRkFLUENNbVRINzJTdDIwODNjRk5YVFJ4MVNjcWFUdE5OdU9hRUM4aTB2OXU3MUhwRGk4OTJOMnVMa0d0YUtPTXlzZHNPcmZtWktnN3pHd2ZMLXFfeHBSWQ?oc=5
 - '38세' 유이, 두 차례 공개열애 후 반전 근황…"5년간 2고백 2차임" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxOYnM5QTQycjlvS0RTaDdlZGRLVTViQUN5cHB0Rmd1QzNuQVg2VXEzZXJjc0k0VUw1b0ladHRGajlzZkhIWHNvYW5DWjl2ZVNmU1dqbHU0ejlyZ252dExiZ0lkbnE4MW5Db19NcWhTYTVwTURuUW8yWUpVR1ZOZnhQN3hnZ3U?oc=5
+- "법적 대응" 꺼낸 김종현♥이현주, 팬콘서트 다음 날 공개 열애…술렁이는 팬심 [엑's 이슈] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE94ZlozMjRTNFVBc1RhYW1JaTlWc0Z2ZktINlFTYm1POHIyempmRFA2aDZtbUhQVFZrTVV2VTNfb2E4MUJWVHhSb05fVmxtdFhDUXRIWA?oc=5
 - 엔플라잉, 겨울 스페셜 싱글 '스노우볼' 발매 (내외뉴스통신) https://news.google.com/rss/articles/CBMibEFVX3lxTE85bjJiQThIOVBxa1Y3Uk9ZTW1YYVlHcjBvaHBhc1NTaEM2Rkd4TFEzS1VfVXpJcFc5bzRxQVVzcUZjdjVBaTZYdmx5bzNxRHlabWtHVVRTRGZHODFnRzB2WU9ZY2JwS0RPbUtDRdIBcEFVX3lxTFBNOW5aRm10QXNtbXo1bDhfQ0VLS2JXUndBRW9BMXJXLUFUcHJoQWtHdm1Wek1RSTZhZ0tYWDM5UmNmNjBNb3M0WTM0NjRVV3otRHJBdEE0N2pCMnEyQUxpNXVJME41WDNSWTJ3R2Y4NFA?oc=5
 - 김건모, 자작곡 ‘솔파미레도시라솔’ 가사 공개 (내외뉴스통신) https://news.google.com/rss/articles/CBMibEFVX3lxTE5OUVh6Slpqcnlva0VTSzVnYjIzM1duRm9XOHNEZE42ODd3eUlWWDBPaHg2UzVMekYzaWwxTUo1QmxsdDZjMEx2OUYzcndVck1EbnNWN3luX1Jtd0d1SWUxeDFlOEZVd2tQakhWVNIBcEFVX3lxTE1kWEt4QmRMS1BxYzB5dW9jXzJZS0FWUmhTRzJ4SHVxbWpqRUFvcjc4QmpVRWRHUFlINFNRWWNWOGZmcDl0ekFWVUI1eW5GOFo3d3REOU9YMFAwbWlPbVdpX1ZUTUZzTHMwNFZoWURaMVk?oc=5
 - 황건우, 라이브러리컴퍼니와 전속 계약 체결 (내외뉴스통신) https://news.google.com/rss/articles/CBMibEFVX3lxTE5yeFg3N3R1Ykd3ZndkMUdaVmZaemZtVEVBbDJva0czVlNsSjc0TTZGc1lLV2VzNXJlUkVMeXFoeHRRcmFYUEVqOG5OM2x3MnBzMGFpeWtHS0o3ZXNuMkdvR1NsSk1TRTFOVHlUOdIBcEFVX3lxTFA3VzFtYWtWb3M1bDFQSVdnWENUV0labDBEV2NXWF9xOGRXb0VjZEtCamgxRnNzZENuNEQyaWs4MTB5b2gtR2Fmd1p1Y1BxSGEtUWNUdkZxbW5OWEtkenJyanZZNDF1QWdlTG1aZ0RoZ3M?oc=5
@@ -40,7 +45,6 @@
 - '틈만나면,' 한효주·유연석 10년 만 재회, 공명, 재출연 여유에 소탈 먹방까지 (www.frame-less.co.kr) https://news.google.com/rss/articles/CBMibkFVX3lxTE5iZHpDZmxoelAwcV82TTNNNHpFQktfa2o1ei10UFZWZk9zUFVmZm9iNDIzOGQ3LXFhV29XdkpmXzdFU3d0UEhORy1iam1ITTIteFN1S3N2dno2OGdvYm9Qdjg3V2w0Nkc4OVVsNERB?oc=5
 - ‘틈만나면,’ 70회 한효주·공명 출연…북촌서 시민들과 미션 (www.diarypoint.com) https://news.google.com/rss/articles/CBMia0FVX3lxTE5uYW9OS2xVb0p6VmNmRXRhSUVHVFFZdWg5VE5pNWNvb0xleGQ2cmo2S1FHeXg2RjFJa2NHOW52RlpzSXA2SHI3aTR6bGxGbHExdjBBSnZHd2xuc2FMS2dqMUhEVGhDdFp0bUx3?oc=5
 - 기안84, 지예은 결혼 소식에 각성… “내 나이가 확 느껴졌다” (‘나혼산’) (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Jbnl4ZVZ2dDBsTzZkTzk4ZDZzaWN4MXJhX1BpUXB1Yk4tbWZDWjY2Vmw2UVh5NGFhaER4eTBUM2IxLUw0VG1PdU5BOUEya0hzSGRpY1ZHYjhZNUxZWVMxbXMzaw?oc=5
-- 보아 드라마 데뷔, 연애 허당으로 변신…‘벌써부터 두근두근’ (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xX1NsUU5SYTNqblgwcHM4T0NKN1h0NU9kMXV3ZGVUNExsYzRtMVk0UHlvNGRUNjdFMHozRkJncml1MUNuTUZDcU1vTkhVeDJ0SHdVMQ?oc=5
 - 이현주 김종현 열애 인정, 전역 후 3년 만의 팬콘서트 바로 다음 날 전해진 소식 : 네이버 블로그 (Naver Blog) https://news.google.com/rss/articles/CBMikAFBVV95cUxNWmZyRnF2YVBxc3BmeXM0S1JvckNPU0FBZkpPc0RVOUhkVlc1QlIxcldoOVlNZk5fd3NtTFRKd0xMbm9EZEpvMzNMNlBEZlN6bDlJMFVIX1pDZVUyNE1JNHJWRzhMTG5zY2NwU3VjX0d4Z3lGNEg5aXEwOEtTM3U1bFQ4NzRFWVhjdWZzUW9XNDc?oc=5
 - 본업 잘하는 전소민, 시청률 3배 견인 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Rdlh2UkdueXBSTmIwUUhyUGF3WExLVENmZGRIdkRIQVZfLV9nYXdUWF8zd1J5T3ZDU0MyMms0c1JsNmdGQ3M2OWt0WW8xU2JMRlAtag?oc=5
 - 양상국 천이슬 열애 "교제한 지 한 달…예쁘게 봐주세요" (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxaWJsV0NNRU40VnpUOUNvTGRHUzE4SXlyVzd3aFVsWUI1cFhTdHhJanB3dFBOQmlIXzdlZjVHdUpqRlVJQTZsdzRQbU9NOFJrV0hsdw?oc=5
@@ -49,7 +53,3 @@
 - ‘아이돌 커플 탄생’ 김종현♥이현주, 열애 인정.. 동거 의혹엔 “사실무근” 선 긋기 [공식] (TV리포트) https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FaTlTSjJCdlhDVjQxRW9ma0tVU3dsZDVYZjdXME1iSVYwU21tWTdfYWlNRkVqaUxEcFJqbVNURHRhbjJOSHhkODFCSDJCN2djaW1aSDNuONIBXEFVX3lxTE16WkFITTVLTUpLVzJlcUR0N3R1VW4xT2hXVjA1QjVrVE8ydVlWcUxlYjE4OXR1TXFFQVMwWXBPTlNHOXFBbVMzUGNRQ0VWN254SWxuTXZrb0tkM19Q?oc=5
 - '우발2' 최종 우승자 김소연, 울컥해 눈물...박예승, 2위로 준우승 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RM3I2VnZCTkd5TS16OVFVdFMwWnd5bUkwME5lRkh0ME9qTDRSMkpxcWtBR0lYZWRFbGp4cUltOU1rY1JCTFJQa2VGdU00aHhOYldjc19rVGhfSnBzSWtDTU5oSU1tUQ?oc=5
 - 현아♥용준형·탑♥나나→김종현♥이현주도 공개 '열애'..또 아이돌 커플 탄생 [핫피플] (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxNeFhVRmdTOE11dHhEWVFqcGNCc3hiY0x2NHQ5NFRPR1JxYXNJci0zc0lRSG1aYks1b2hULV9FeFVEa1Q2VkEyQVBBNV9kZFJzT1Zwemk4NGtzeUtWakgwRDNhY0lIQWlHb2Z3SXRTV0Etd2xYS0prZ3hhanFvRmtqQkNKS2JQV2NzMXJRNmZEOA?oc=5
-- 문근영, 코로나 확진에 ‘우리들의 발라드2’ 파이널 불참 (알파경제) https://news.google.com/rss/articles/CBMibkFVX3lxTE8wTDVxX2F2elNkVVF5VUp3bzNZZ0VIM243Y3A4WDRxaVltQ080WlBQSlhfU1M0am1jejlnN256N3c0c3NKbnd1a0dhc0hPaWl4VzNxanhJNE9SLU9rNUZVVUI3QmlDcHlZSjF6WHVR?oc=5
-- 박대희·정다은·유혜리·한로이...스페셜 스테이지 겨울 발라드 메들리 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFByLTc1anZRSmVKRElwY0NabVd4TmhCSDFQZHBPNnVULUpweVNCajY4U3lEWlI3bDg5dlViOXpRWENjaUhNRW9vSHpCb3B0R0ZiM29tbllaXzkyb2JWR1NuU3FxTlBUUQ?oc=5
-- ‘범죄도시5’ 2027년 개봉 확정…마동석·김재영 대결 예고 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE1ISHZBWVdkM0I4ZlcxejFicWtkSldyaUlZamdWOVVmVDRkRDVQbmp2NWoxSkxGYXdRdDFmQ2xuM0E5RVdYOUZkQTkzdk81NWpXb1dWSmlVaFA0ZHRsQ1ZHbEdUVVRlZ1BadE5HSQ?oc=5
-- 결혼식은 늘었는데 아기방은 비어 있다…초혼 신혼부부 절반이 무자녀 (용인신문) https://news.google.com/rss/articles/CBMiZEFVX3lxTE91QXROX1RZcXRibkdqTVRfdkNISVNCZVpzdDM2bFE4OHlHai1PdThnaXRSYmlHSl9talBxT0RRVlFmek5CZkNjQl92ZGcteFB0UDhKN2dpRlJsQXcxancybmdxTTQ?oc=5

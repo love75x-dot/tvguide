@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-15 07:08 (한국 시간)
+갱신: 2026-12-15 07:17 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 231건)
+- **김장** (계절 살림, 기사 232건)
 - **난방** (계절 살림, 기사 56건) · 많이 다룬 방향: 주의, 절약
 - **관리비** (생활비·절약, 기사 17건)
 - **에너지바우처** (생활비·절약, 기사 8건)
@@ -33,6 +33,8 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- [건강꿀팁] 겨울 '노로바이러스' 구토 설사 탈수 증상과 진료 기준 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183250
+- 김장 으로 전한 한국의 정(情)…베이징 유학생·외국인 청년 함께 김치 ... (dongponews.net) https://www.dongponews.net/news/articleView.html?idxno=62283
 - [택스 트렌드]②다주택자만의 고민? 집 한 채라도 '팔까' (taxwatch.co.kr) https://www.taxwatch.co.kr/article/tax/2026/12/14/0003/naver
 - 생활 용품 브랜드평판 순위 공개…다이소·쿠팡·이마트 톱3 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514078
 - 강서구, 대한항공씨앤디서비스와 ‘사랑의 김장 나눔’ (munhwa.com) https://www.munhwa.com/article/11638670?ref=naver
@@ -51,5 +53,3 @@
 - 스마일게이트, '이클립스: 더 어웨이크닝' 100일 기념 김장 나눔 캠페인... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3172291
 - [위키 꿀팁 ] '프라이팬'을 조명에 비춰 보세요…새로 사야 할 때가 보입... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183197
 - 울산서부라이온스클럽, 김장 김치 28박스 나눔 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589017
-- HD건설기계 이웃사랑회, 울산 동구 취약계층에 김장 김치 전달 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=588974
-- 김천 대신동·대덕면, 참전용사·취약계층에 사랑의 김장 나눔 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=633540

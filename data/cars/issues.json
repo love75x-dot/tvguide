@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-15T07:08:38.052645+09:00",
+ "updated": "2026-12-15T07:17:25.026251+09:00",
  "car": [
   {
    "name": "전기차",
-   "count": 99,
+   "count": 98,
    "items": [
     {
      "title": "[초점] 전기차 120만대 시대, 보급 넘어 산업 경쟁력·안전·에너지 융합...",
@@ -75,8 +75,14 @@
   },
   {
    "name": "자율주행",
-   "count": 22,
+   "count": 23,
    "items": [
+    {
+     "title": "테슬라 시총 1조4331억달러…자율주행이 다음 성장동력 될까",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514081",
+     "t": "2026-12-15T07:12:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
     {
      "title": "中 리오토, 美 반도체 통제 돌파 위해 ‘자체 자율주행 칩’ R&D 총력전",
      "link": "https://www.g-enews.com/view.php?ud=2026121417362069030c8c1c064d_1",
@@ -100,12 +106,6 @@
      "link": "https://www.thedailypost.kr/news/articleView.html?idxno=117960",
      "t": "2026-12-14T23:42:00+09:00",
      "by": "thedailypost.kr"
-    },
-    {
-     "title": "현대차·기아, 자율주행 차 넘어 운송 플랫폼 시장 공략",
-     "link": "https://sateconomy.co.kr/news/view/1065601539513089",
-     "t": "2026-12-14T19:20:00+09:00",
-     "by": "sateconomy.co.kr"
     }
    ]
   },

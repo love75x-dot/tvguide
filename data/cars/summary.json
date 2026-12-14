@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:10:53.258180+09:00",
+ "updated": "2026-12-14T18:08:28.969013+09:00",
  "hot": [
   {
    "name": "넥쏘",
@@ -10,16 +10,6 @@
    "why": []
   },
   {
-   "name": "투싼",
-   "count": 3,
-   "prev": 1,
-   "rise": -7,
-   "moto": false,
-   "why": [
-    "판매 1위"
-   ]
-  },
-  {
    "name": "GV90",
    "count": 3,
    "prev": 2,
@@ -28,14 +18,12 @@
    "why": []
   },
   {
-   "name": "렉스턴",
+   "name": "필랑트",
    "count": 2,
-   "prev": 48,
-   "rise": -24,
+   "prev": 2,
+   "rise": -4,
    "moto": false,
-   "why": [
-    "리콜"
-   ]
+   "why": []
   },
   {
    "name": "모델 3",
@@ -50,6 +38,22 @@
    "count": 2,
    "prev": 0,
    "rise": -1,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "팰리세이드",
+   "count": 1,
+   "prev": 1,
+   "rise": -3,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "5시리즈",
+   "count": 1,
+   "prev": 0,
+   "rise": -6,
    "moto": false,
    "why": []
   },
@@ -72,22 +76,14 @@
    ]
   },
   {
-   "name": "PV5",
+   "name": "투싼",
    "count": 1,
-   "prev": 3,
-   "rise": -11,
+   "prev": 1,
+   "rise": -7,
    "moto": false,
    "why": [
     "판매 1위"
    ]
-  },
-  {
-   "name": "싼타페",
-   "count": 1,
-   "prev": 21,
-   "rise": -19,
-   "moto": false,
-   "why": []
   }
  ],
  "calendar": [

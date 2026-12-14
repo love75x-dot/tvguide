@@ -1,7 +1,8 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-14 14:00 (한국 시간)
+갱신: 2026-12-14 14:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 지예은 남동생, 결혼식 비하인드 사진 풀었다…가족사진에 변우석·이... (기사 37건) https://news.nate.com/view/20261213n15568
+- 류화영, 결혼 4개월만 깜짝 고백…남편 정체는 다름아닌 "요식업 사업... (기사 3건) https://news.nate.com/view/20261213n13176
 - 김지민, 임신 중에도 놓칠 수 없는 하객 패션 [MK포토] (기사 3건) https://news.nate.com/view/20261213n13796
 - 64세 김장훈, 미모의 '돌싱' 피부샵 원장과 소개팅 도전…"집 없지만 돈 잘... (기사 4건) https://news.nate.com/view/20261213n15651
 - "차라리 걸그룹 하지" 발연기 논란 '설현', 왜 하필 여기에 '망연자실'…예... (기사 1건) https://news.nate.com/view/20261213n08426
@@ -10,7 +11,7 @@
 - 정경호 맞아? 수영과 14년 열애 끝…한층 야윈 듯한 얼굴 포착 (기사 1건) https://news.nate.com/view/20261214n00201
 - 'SBS 최연소 아나, 검사와 결혼' 김수민, 고아성 저격 '화들짝' 해명... (기사 3건) https://news.nate.com/view/20261214n02165
 - '위고비 요요 극복' 조현아, 17kg 빼고 리즈 경신…긴 머리 휘날리며 ... (기사 1건) https://news.nate.com/view/20261214n02728
-- '건강 이상' 차주영, 하정우 하객석 빛낸 미모…유연석과 안방 복귀 기대감... (기사 1건) https://news.nate.com/view/20261214n02167
+- 김희정, '성난 어깨' 이 정도였어?…운동선수 같은 반전 피지컬 (기사 1건) https://news.nate.com/view/20261214n02170
 - '이혼 3년 만' 박지윤, 좋은 소식 있나…왼손 네 번째 손가락 '반지' 포착 (기사 2건) https://news.nate.com/view/20261214n04028
 - "무슨 낯으로 대만 오나"···JYP 박진영, 10년 전 쯔위 사과문 '역풍' ... (기사 2건) https://news.nate.com/view/20261214n04961
 - 송혜교, 공유가 찍어준 사진 공유 "들키기 직전이네 동구야?" [★해시태그] (기사 1건) https://news.nate.com/view/20261214n03127
@@ -20,9 +21,11 @@
 - '자연인' 윤택, 청와대 갔다가 "이재명 지지자냐" 봉변…"봉사에 좌우가 어... (기사 1건) https://news.nate.com/view/20261214n06678
 - '1월 결혼' 30기 옥순, 순백의 웨딩드레스 자태…♥영수 또 반하겠네 [★해... (기사 1건) https://news.nate.com/view/20261214n04609
 - 소녀시대 효연, 베트남서 뽐낸 비키니 자태…허리가 한줌 (기사 1건) https://news.nate.com/view/20261213n11197
-- [단독] 카리나 사진 올렸다 빛삭…한수아, 악플에 댓글창 폐쇄 "상시 ... (기사 1건) https://news.nate.com/view/20261214n11769
 
 ## 최근 연예 기사
+- 열애설 아니라더니…대성·허영지, 뒤에서 두 손 꼭 잡았다 (www.ftimes.kr) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jSjU0SG5yaEdBUE94RXBjcmZyaHR1OGN1RFhqQUtweGh6VC1idUJaNlhJZEd6UHRfUzNZc3NhTlNha0FoX1RuZ04yY0dibXptN0w5VjBFRWwtaUJPeDJNc01VckM?oc=5
+- [공식] 신동엽·성시경·나연, 40주년 KBS 연예대상 MC 확정 (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE42emFiZnpxOU8zOHdoYmhQSzBzQlcyV1FTTGRJOTZMNVRncmNKZTRxLXNuYm5yLV96enhKbngzWVNFU2NXWVFjeTJxc0JwcG9BY3U3UEt5YlVaVkY3aTM0Z0dIc1EtWUNLX1ZGcGl3?oc=5
+- 단막극 맞아? 김원해·김형묵·경수진 초호화 라인업..마지막 장식할 '실록' (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Jb0V0N1ljTTZKR1lXbS13RS1fRGlYMU1KYUs0eHBzZ2ZZcFY1aWRrSjdCTjk0dGhyVVFNSFVoclBFbmtSTE9XV3l6NDdrNUppTjhReA?oc=5
 - '신의 구슬' 안보현·이성민, 몽골군과 정면 승부…자체 최고 시청률 (이투데이) https://news.google.com/rss/articles/CBMibkFVX3lxTE5kMERBc1U1N1F6Q3ZHWS0tUUE5Q211Y2dGY01YS05TYmRlTm1pdDFyVnZGaUoxSGRDU0hPVGZyQ2tPTDVKX1ZSbFR5ejNSZDJOdDBtdmlQTWhHLUJWbXM3aFZtU2xMYnBvN1dIMkpn?oc=5
 - 안성훈·진해성, 합동 콘서트 마무리…15년 우정 빛났다 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ndmp6YUxBS0VvaDFCVWpwanZmZGlzMVQ3OWxmNzlzZjhvcFpTb1ROMXRfS2FZV1Bra3lmR2w2MzVrODduc09tS1htZGpuU1hvRU45ZG5KN0hiQ3N50gFXQVVfeXFMTmwyVFJyc0lFc0oxanZMejdhM21NcjlxcHhwWVZILWxRa2VSYjhnbzF2Z1VqMmJkR2gtdWhseWk0QW1yeThVb3FIS0ptUXRpaFUtdl9Qb3JR?oc=5
 - 누에라, 내년 1월 6일 컴백…새 미니앨범 '토스트' 발표 (뉴스1) https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZUzY0ajBzQ25PNnl1Z0FqQ3A5V2M1YU16YkFlRmFvZjBFdXBQX2dYSWFtbjNObEVOXzlXMXdJbWZmYng5XzUzRE1SMzFUdkhhOXFfZHF5UQ?oc=5
@@ -39,6 +42,7 @@
 - AI로 만든 숏드라마, 글로벌 시청자 250만 명 만난다… 비글루 쇼케이스 공개 (뉴스탭) https://news.google.com/rss/articles/CBMibEFVX3lxTE5RRDFIaGppRlBrcThDRjZhV1F4bC1EejNuTUpCTS10ajZMNWdwZWx4c21MQlpDZ29yd2pma2NMeXVKTVRDcTlrVHAydWtSMFU0b1RrYVhlaTBUcW93bzMxd1Fud0gwTTNJRHYtMQ?oc=5
 - 박지현, 송가인·임영웅 제치고 위클리스타 1위 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxb1NJS2hpUndTaFRueXBCZjlMSHl1V1dySDVEOGUxOEk1WHRfUjYwTFIxUTNkM2RCRkd5N2JKMThJWFRsa1pNZ3h6MkY3WkphM1NwMzh6Z25JRndNaGNEZXVkT25RUQ?oc=5
 - ‘옥문아’ 김종국, 아내와 재산 공개 “결혼 후 은행 앱 쓰기 시작했다” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yUWtCcDBPM083Z0o0SEhmTzI3UjNOdlZ4bHdTWktGY0xMOGZRSjhOM1M2ZUs4QXBrN21HWG5VQnhSZG1LRVF2M2s1UTc0dzY4bFhrM2hwaWFOZVFfZTlQWlJNWjVBUQ?oc=5
+- 코르티스, 美 버라이어티 ‘2026년 라이징 스타’ 선정…아시아 가수 유일 (이머니뉴스) https://news.google.com/rss/articles/CBMicEFVX3lxTE10bTFPS1E3UEVOZnRJZVFUaWtsMWlidEZNLVpmVXZ2U1UybF9MUWZpVnJKWTg1OTdpVktvUDh4TjRMamJ4TF9Sa1FXVWl2aFltOEptbk4xYWUwbl9FYXNzRTExRnFZN0ZScEphcHp2T2U?oc=5
 - 4년 열애 끝낸 이종석, 무려 11년만에 지킨 약속‥“너무 오래 걸렸네요” (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pVGpMNjE2NGJ6Y0FBQjZ1dUM3NHBDTkFwVGU3d2Z2UjV0NFotdGNwQlNLSzhBR0xDNGFTOTVTWnNhbm13WVFfeGZlRDlFWUVPUDI1VHdiVlFST3h2Y2gtRHNjOVVoTGJi?oc=5
 - EBS ‘2026 헬로루키’ 본선 6자리 경쟁, 팀별 전략 공개 (한국사회복지저널) https://news.google.com/rss/articles/CBMibEFVX3lxTE5rV1A0S1c3TzBSUEdhVS1NRUg5QnRfYVc2S2k5WUhUNTFIWEdXMi0wX0x6OWp3eHVwTHhoYVpPOWJKV2V6UERIZVBKNW1YM3VJY2kzSFJuWFFvRDY3MHk2a1ZuYl9TNFQ4M0RVVw?oc=5
 - ‘열애 포착’ 21세 아이돌, 결국 활동 중단…”경솔한 행동” 눈물의 ‘사과’ [MHN:글로벌] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFM3lMNFZPbVJ1MGtaT1Q4VFhwTHBNMllvNDd6bDk5N3NMQ3FiSnhLNXVZY2dRUk5VVnJnU1ptekN0azBfMDh5Q3libmF1RjZYZ1ZRZVVyb3FnMVVOaG9rTkR2VQ?oc=5
@@ -49,7 +53,3 @@
 - ‘현역가왕3’ 홍지윤, 데뷔 첫 단독 콘서트…내년 1월 ‘복 띄워라’ 개최 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DNzRYbzBlaGRtSTlBRVFjT3J3YjIzWkNORUQxcldhaG42UlNPWHN1a2Jtd0cwYk01RXJkMFl4cDBnLWktV1hMMlM5MkdnWFF3a2w3SlltSlludzNheHJ2YWViUHJiUQ?oc=5
 - 태연 '열애설' 상처 고백..."집순이 되고 친구도 없어져" (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBsZ1l0aU1sSzJ2RW9vaWtFN1hNdk5yTFJ6aVh6R3J0SkpSVFBFYXZWbGdieUZQNWhJQW5IbE95UjZnVkdCSFRIaW9ENktEX3FRazM4bGdRdVh1ZllyMko5SU9fekloQjFfOGFlcThyUG1DZ3fSAXhBVV95cUxOajFPNlBIUUR6NFpkaWZaWVRicGNrMlkwVFM1Tk8xYUdDYkFDNm5abnYtMU5JN3RCUUd5TjlodXVYLUZrZEtzcTRyaFF6ZUVIT0dIdHFlaU9pcDJFYk9FakJCbHJ3UWlNNUt1dDRtZ2ZLbjR3X1FkR2o?oc=5
 - 일드 ‘LOST10’ 타즈 싱, 최신 회차서 핵심 단서 제시… 리암의 증언에 주목 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE53dzB2bmZRMldJWFRlWFExOGhBYS1vTFRGZWhlaFV4ZFE0Qjk2eUVGb09VMGo1eXNfMVpYdjFlTHNYSW1MRXZZOWl2Umd1TTY3anE2TXF0WmJfZFhuMmfSAWNBVV95cUxQWUgtWDdjWFV4bkwtZVlfU3NzMngwc3diYmN0cTZtT3F5cEhBRUtCSkdFc3pkN3NkbE1qcjNEV0kzWEV1QkJXRzRPTUd1UFNKajVVUTlCWExrQkhZbFA0bUwtYTg?oc=5
-- "실력 아닌 친분?" 이경규 가요제 심사 기준에 유재석도 '당황' > 연예뉴스 (SeattleN) https://news.google.com/rss/articles/CBMicEFVX3lxTE90YnRocjFXc0ZQYUprRF9Nb1hNaEZwOGRWYW5jRlg2ZjFNY19sMHF0WUxyV0lHNjllakZhQkhIOFZaclBDYTB2RGxFZWpULW9UNTU4RWk1VW5qSVBPR2g0ZTVQblVtVlQ3cFE3QlRkVmo?oc=5
-- 뉴출신 김종현·에이프릴 출신 이현주, 느닷없는 '열애설·동거' 의혹… 5가지 증거는? (Kagit) https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wNVh4YUZzdlBfWVlVY3loUU0xdkp6dHJJMVVnQ3VjMlpXV1l0OHhZWkhvU0t6RVUzUVpFcFM1M2owNG9NanJsVkxvZGNvMXBUZDFkaGpYbnUyVHhkbHdZclgyVQ?oc=5
-- 전현무, 또 예능 새 시즌 론칭…곽튜브와 손잡고 '전현무계획5' 출격 (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE1NWnFkRkFuRjFFMmpxR3kwNlpodUxIUzZiXzdFZmVOejM0aC1XaXBXaEZBZlRpZHVfUEdwS1JBNGpmbHhMWHRhaTI1NExJTVRMNlZONEE5VF9KM25LbmhoVU1BMnVjUm5wVHlKVVItbmI?oc=5
-- 김태리, 하정우 결혼식에 이렇게 입고 왔다고? 핫팬츠에 민트 양말 ‘파격’ (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hb3hzTHlYQ1p3TUxlSUpnWmVkZkVUR1lHTFNGdmlSSkdiTWNFbWNPSEF6NXktS0FfekJkQlEtVV9qM0phSXE2NEozNTV2X0VpMWFyVExLa0ROMkJmLTlGcDBRdnkxUE9t?oc=5

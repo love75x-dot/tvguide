@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:00:42.051453+09:00",
+ "updated": "2026-12-14T14:08:26.859111+09:00",
  "hot": [
   {
    "name": "넥쏘",
@@ -46,14 +46,6 @@
    "why": []
   },
   {
-   "name": "G90",
-   "count": 2,
-   "prev": 15,
-   "rise": 34,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "모델 3",
    "count": 2,
    "prev": 1,
@@ -84,6 +76,16 @@
    "rise": -4,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "씰",
+   "count": 1,
+   "prev": 0,
+   "rise": -5,
+   "moto": false,
+   "why": [
+    "가격 인하"
+   ]
   }
  ],
  "calendar": [

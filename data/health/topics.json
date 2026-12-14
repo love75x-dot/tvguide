@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:00:42.051453+09:00",
+ "updated": "2026-12-14T14:08:26.859111+09:00",
  "topics": [
   {
    "name": "독감",
@@ -170,6 +170,46 @@
    ]
   },
   {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 13,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "겨울철 감기 치료 후 나타난 질 가려움…항생제 복용과 질염의 연관성은...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631405",
+     "t": "2026-12-14T14:04:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "[분당제생병원과 건강상식] 독감 , 단순한 감기가 아니다",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=923645",
+     "t": "2026-12-14T13:14:00+09:00",
+     "by": "kgnews.co.kr"
+    },
+    {
+     "title": "겨울철 감기 앓은 뒤 귀가 먹먹…'이 질환' 의심을",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907398",
+     "t": "2026-12-14T11:22:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "독감 과 감기, 어떻게 다를까? … 아이의 열과 기침, 독감 의심 증상 알아...",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145490",
+     "t": "2026-12-14T11:04:00+09:00",
+     "by": "medisobizanews.com"
+    },
+    {
+     "title": "감기· 독감 잦은 겨울, COPD 악화 주의… 숨차면 폐 기능 확인해야",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71272",
+     "t": "2026-12-14T10:30:00+09:00",
+     "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
    "name": "단백질",
    "kind": "영양제",
    "count": 13,
@@ -211,49 +251,9 @@
    ]
   },
   {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 12,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "[분당제생병원과 건강상식] 독감 , 단순한 감기가 아니다",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=923645",
-     "t": "2026-12-14T13:14:00+09:00",
-     "by": "kgnews.co.kr"
-    },
-    {
-     "title": "겨울철 감기 앓은 뒤 귀가 먹먹…'이 질환' 의심을",
-     "link": "https://www.newsis.com/view/NISX20261214_0003907398",
-     "t": "2026-12-14T11:22:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "독감 과 감기, 어떻게 다를까? … 아이의 열과 기침, 독감 의심 증상 알아...",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145490",
-     "t": "2026-12-14T11:04:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "감기· 독감 잦은 겨울, COPD 악화 주의… 숨차면 폐 기능 확인해야",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71272",
-     "t": "2026-12-14T10:30:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "\"춥게 입고 다니면 감기 걸린다\"는 속설, 진짜일까?",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=581699&class=27&grp=",
-     "t": "2026-12-14T06:03:00+09:00",
-     "by": "joseilbo.com"
-    }
-   ]
-  },
-  {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 12,
+   "count": 11,
    "angles": [
     "효능",
     "에 좋은"

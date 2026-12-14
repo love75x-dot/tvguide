@@ -1,13 +1,13 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-14 14:00 (한국 시간)
+갱신: 2026-12-14 14:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 50건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈당** (질환·증상, 기사 23건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
 - **치매** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **고혈압** (질환·증상, 기사 14건) · 많이 다룬 방향: 효능, 에 좋은
+- **감기** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용
 - **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법, 에 좋은
-- **감기** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용
-- **다이어트** (운동·생활, 기사 12건) · 많이 다룬 방향: 효능, 에 좋은
+- **다이어트** (운동·생활, 기사 11건) · 많이 다룬 방향: 효능, 에 좋은
 - **혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **당뇨** (질환·증상, 기사 7건)
 - **유방암** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
@@ -18,6 +18,14 @@
 - **대장암** (질환·증상, 기사 4건)
 
 ## 최근 24시간 건강 소식
+- 대구 서구보건소 AI로 만성질환 관리 혁신 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3086832
+- 디에스엠퍼메니쉬, 한국식품영양과학회 참가..."오메가-3, 심혈관 건강 ... (businesskorea.co.kr) https://www.businesskorea.co.kr/news/articleView.html?idxno=283654
+- 겨울철 유독 손발 시리다면 주목! / 손발 시림에 좋은 음식 과 생활습관 (topclass.chosun.com) http://topclass.chosun.com/news/articleView.html?idxno=37189
+- 40대 이후 백내장, 녹내장 발생하는 이유 / 눈건강 지키는 생활습관 3가... (topclass.chosun.com) http://topclass.chosun.com/news/articleView.html?idxno=37188
+- 디에스엠퍼메니쉬, 한국식품영양과학회 참가해 건강수명 위한 오메가-3... (enetnews.co.kr) https://www.enetnews.co.kr/news/articleView.html?idxno=57456
+- 겨울철 감기 치료 후 나타난 질 가려움…항생제 복용과 질염의 연관성은... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631405
+- 온코닉테라퓨틱스 ‘OCN-501’, 동물실험서 항암 효과 유지·근육 소실 ... (digitalchosun.dizzo.com) http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/14/2026121480110.html
+- 디에스엠퍼메니쉬, 한국식품영양과학회서 오메가-3와 노화 연구 발표 (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=20261214135635243937600e7ec7_23
 - 이재준 수원시장 "생활비 줄여 시민 삶 바꾸겠다"… 주거·건강·일상까... (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294209&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
 - 다이어트 중 ‘자꾸 먹고 싶은 사람’, 식욕 조절 돕는 ‘3가지 향’ 맡... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401476.html
 - 코스맥스·로레알, 4년 공동연구로 주름 개선 신소재 'Sweat-X' 개발 (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=906629
@@ -40,11 +48,3 @@
 - “초가공식품 많이 먹더라도, ‘채소 위주’면 괜찮다”… 하버드대 연... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401412.html
 - 대구 서구보건소, AI 만성질환 관리 도입… 'AI 선도 보건소' 선정 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4028961
 - [템터뷰] '보상'에서 ' 예방 '으로...볼트테크 코리아, 보험의 새로운 가치... (techm.kr) https://www.techm.kr/news/articleView.html?idxno=158325
-- 독감 백신 맞기 늦었다고?…“아직 유행 정점 안 왔다” (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02456726645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- JW신약, 13개국 1676명 모발 케어 연구 공개…'모두모아 심포지엄' 개최 (etnews.com) https://www.etnews.com/20261214000284
-- 디에스엠퍼메니쉬, 오메가-3와 생물학적 노화 관련 연구 결과 발표 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612141332165988204ead0791_12
-- 엔바이오셀, 프리A 투자 유치…먹는 비만치료제 개발 속도 (etnews.com) https://www.etnews.com/20261214000281
-- 금산군건강생활지원센터, 올해 하반기 프로그램 만족도 98% (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1199320
-- 다림바이오텍, 비타민D·칼슘·비타민K2 복합 건기식 출시 (theviewers.co.kr) https://theviewers.co.kr/View.aspx?No=4357235
-- 삼천당제약, '먹는 바이오의약품' 속도…유럽 특허 절차 진입 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=893688
-- 청송보건의료원, 심뇌혈관 질환 예방 관리 우수기관 선정 (kbmaeil.com) https://www.kbmaeil.com/article/20261214500309

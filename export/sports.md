@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-14 15:08 (한국 시간)
+갱신: 2026-12-14 16:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **안세영** (기타 종목, 기사 185건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
-- **K리그** (축구, 기사 112건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
-- **이강인** (축구, 기사 73건) · 많이 다룬 방향: 경기 결과, 부상, 이적·계약, 대표팀
-- **손흥민** (축구, 기사 52건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
-- **김도영** (야구, 기사 47건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
-- **구자욱** (야구, 기사 36건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **김민재** (축구, 기사 23건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
-- **KBL** (농구, 기사 21건) · 많이 다룬 방향: 경기 결과
-- **KBO** (야구, 기사 20건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
-- **이정후** (야구, 기사 19건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **허훈** (농구, 기사 17건) · 많이 다룬 방향: 경기 결과
-- **라건아** (농구, 기사 12건) · 많이 다룬 방향: 경기 결과
+- **안세영** (기타 종목, 기사 173건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
+- **K리그** (축구, 기사 114건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
+- **이강인** (축구, 기사 75건) · 많이 다룬 방향: 경기 결과, 부상, 이적·계약, 대표팀
+- **손흥민** (축구, 기사 64건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
+- **김도영** (야구, 기사 48건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
+- **구자욱** (야구, 기사 35건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **허훈** (농구, 기사 25건) · 많이 다룬 방향: 경기 결과
+- **김민재** (축구, 기사 20건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **이정후** (야구, 기사 18건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **KBO** (야구, 기사 17건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
+- **KBL** (농구, 기사 15건) · 많이 다룬 방향: 경기 결과
+- **라건아** (농구, 기사 13건) · 많이 다룬 방향: 경기 결과
 - **황희찬** (축구, 기사 12건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
-- **김연경** (배구, 기사 11건) · 많이 다룬 방향: 대표팀, 경기 결과
-- **V리그** (배구, 기사 9건) · 많이 다룬 방향: 대표팀
+- **김연경** (배구, 기사 10건) · 많이 다룬 방향: 대표팀, 경기 결과
+- **V리그** (배구, 기사 9건) · 많이 다룬 방향: 부상, 대표팀
 
 ## 지금 스포츠 이슈
-1. **함덕주** (언론사 35곳)
-   - 원주 출신 함덕주, 2년 총액 12억원에 키움행 https://www.kwnews.co.kr/article/20261214500535
-   - 함덕주 영입 성공한 키움 히어로즈…"마운드 운용 폭 넓혀" https://www.asiatoday.co.kr/kn/view.php?key=20261214010005540
-   - ‘옵트아웃’ 함덕주, 2년 총액 12억원에 키움행 https://www.dailian.co.kr/news/view/1727080/?sc=Naver
-2. **K리그** (언론사 26곳)
-   - 1부 승격한 수원FC, K리그 2 베스트11 왼쪽 수비수 서재민과 재계약 http://www.stoo.com/article.php?aid=110358897041
-   - K리그 2 천안시티·충남아산, U18 출신 우선지명 명단 발표 https://www.newsis.com/view/NISX20261214_0003908113
-   - '울산·부천 11명 최다' K리그 2027시즌 우선지명 총 204명 '프로 직행은... http://www.footballist.co.kr/news/articleView.html?idxno=217955
-3. **1위** (언론사 25곳)
-   - 손흥민, 갤럽 선정 2026년 올해를 빛낸 스포츠 선수 1위 선정 https://www.mk.co.kr/article/12233624
-   - 김도영, 이정후·류현진 제쳤다…올해를 빛낸 야구 선수 ‘1위’ https://www.hani.co.kr/arti/sports/baseball/1291906.html
-   - 유기상 ‘3년 연속 1위’ 도전, KBL 올스타전 팬 투표 27일까지 진행 https://www.sportsseoul.com/news/read/1656429?ref=naver
-4. **서울광장 스케이트장** (언론사 13곳)
-   - 빙판 위 화이트 크리스마스…서울광장 스케이트장 18일 개장 https://news.tvchosun.com/site/data/html_dir/2026/12/14/2026121490154.html
-   - 서울시, 서울광장 스케이트장 개장…오는 18일 개장식 https://www.pennmike.com/news/articleView.html?idxno=134299
-   - 빙판 위 새해 카운트다운…서울광장 스케이트장 18일 개장 https://view.asiae.co.kr/article/2026121411393406775
-5. **안세영** (언론사 24곳)
-   - 안세영 입국하며 전한 내년 시즌 각오는 https://www.seoul.co.kr/news/sport/badminton/2026/12/14/20261214500168?wlog_tag3=naver
-   - "올 한 해 잘했다고 생각해요" 왕중왕전 조기탈락에 눈물 쏟은 안세영 ,... https://news.jtbc.co.kr/article/NB12332888?influxDiv=NAVER
-   - “한순간에 무너진 것 같다” 눈물 쏟았던 안세영 , 귀국길서 심경 고백... https://www.wikitree.co.kr/articles/1183062
+1. **안세영** (언론사 30곳)
+   - ‘57연승에서 끝났다’ 천하의 안세영도 부담감에 눈물, 레전드 감독은... http://www.osen.co.kr/article/G1112923258
+   - 60연승 대기록 무산된 안세영 웃으며 귀국 https://www.kyeonggi.com/article/20261214580358
+   - “더 단단한 선수 될게요!”… 눈물 씻은 안세영 의 다짐 https://www.munhwa.com/article/11638596?ref=naver
+2. **함덕주** (언론사 28곳)
+   - 프로야구 키움, LG 떠난 함덕주 영입…2년 총액 12억원 https://www.ajunews.com/view/20261214152116331
+   - 두산·LG 거친 왼손 함덕주, 이번엔 키움으로 https://www.sedaily.com/article/20126451?ref=naver
+   - 키움, 투수 함덕주와 2년 총액 12억원에 FA 계약 https://news.tvchosun.com/site/data/html_dir/2026/12/14/2026121490175.html
+3. **1위** (언론사 28곳)
+   - 역시 올해도 ‘SON’…손흥민, 10년 연속 한국 빛낸 스포츠 선수 1위 쾌... https://www.kukinews.com/article/view/kuk202612140162?mtm_campaign=naver
+   - 손흥민, 10년 연속 한국을 빛낸 스포츠 스타 1위…이강인·안세영 2·3위 http://www.yonhapnewstv.co.kr/news/AKR20261214155459JgF
+   - 손흥민, 한국갤럽 '한국을 빛낸 스포츠 스타' 10년 연속 1위…이강인 2위... https://swtvnews.com/news/newsview.php?ncode=1065595327377442
+4. **MVP** (언론사 27곳)
+   - KCC 허훈, 6시즌 만에 2라운드 MVP…팀 어시스트 53.4% 혼자 책임졌다 https://www.wikitree.co.kr/articles/1183128
+   - 허훈, 프로농구 2라운드 MVP…개인 통산 4번째 https://www.hani.co.kr/arti/sports/basketball/1291922.html
+   - KCC 허훈, 6시즌 만에 프로농구 라운드 MVP https://news.tvchosun.com/site/data/html_dir/2026/12/14/2026121490199.html
+5. **K리그** (언론사 27곳)
+   - 대구시, K리그 1 복귀 '대구FC' 지원 확대…"상위권 도약 목표" http://www.yonhapnewstv.co.kr/news/AKR20261214161006gUO
+   - K리그 , 2027시즌 우선지명 선수 204명 발표⋯11명 프로 직행 https://www.etoday.co.kr/news/view/2660630
+   - [대구소식] 시, K리그 1 복귀 대구FC에 118억 지원 등 https://www.newsis.com/view/NISX20261214_0003908190
 6. **서승재 김원호** (언론사 11곳)
    - '왕중왕전' 아쉬움 안고 귀국한 안세영 …서승재-김원호는 2연패 금의환... https://www.ppss.kr/news/articleView.html?idxno=326475
    - BWF 월드투어 파이널스 탈락 안세영 귀국…서승재-김원호는 남자복식 2... https://www.topstarnews.net/news/articleView.html?idxno=16300499
    - 서승재-김원호, 배드민턴 왕중왕전 2연패 달성…결승서 중국 조 완파 https://www.mediapen.com/news/view/1144453
 
 ## 최근 24시간 스포츠 소식
-- 원주 출신 함덕주, 2년 총액 12억원에 키움행 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261214500535
-- '병역 특례 논란' 양민혁 날벼락! 결국 한국 돌아왔다…녹록지 않은 임... (sportschosun.com) https://www.sportschosun.com/football/2026-12-14/202612140100082400006351
-- 대구시, 대구FC에 118억원 지원…역대 최대 규모 (imaeil.com) https://www.imaeil.com/page/view/2026121415130921754
-- 학교 안에서 골프 배운다…안성 양진초, '양진골프장' 준공 (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=923715
-- 체육행사/ 2027충청유니버시아드대회 2차 위원총회 (dynews.co.kr) https://www.dynews.co.kr/news/articleView.html?idxno=878366
-- 2027 VCT 퍼시픽 본격 시작…킥오프 태국 방콕서 12개팀 ‘열전’ (mk.co.kr) https://www.mk.co.kr/article/12233638
-- 홍명보장학재단, 제25회 장학금 수여식 개최…축구 꿈나무 20명 선발 (xportsnews.com) https://www.xportsnews.com/article/2228918
-- '1부 승격' 수원FC, 측면 수비수 서재민과 재계약 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008892122&plink=ORI&cooper=NAVER
-- 하나금융그룹, 안산 지역 고용취약계층 자립 지원 위해 8천만 원 기부 (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=406661
-- 1부 승격한 수원FC, K리그 2 베스트11 왼쪽 수비수 서재민과 재계약 (stoo.com) http://www.stoo.com/article.php?aid=110358897041
-- 인쿠시·츠바키·이예림 V리그 행?…종영 다가오는 '신인감독 김연경2', ... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=519564
-- 3연승 현대캐피탈, 우리카드·KB손해보험과 천안 홈 2연전...프로 배구 남... (maniareport.com) https://www.maniareport.com/view.php?ud=202612141354472417dad9f33a29_19
-- “상복 대신 골프복 착용해달라” 美 17세 골프 유망주 라이언 리 사망... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10968911?ref=naver
-- K리그 2 천안시티·충남아산, U18 출신 우선지명 명단 발표 (newsis.com) https://www.newsis.com/view/NISX20261214_0003908113
-- 홍창기는 4년 100억, 김상수는 3년 최대 18억…이 정도면 너무한 거 아닌... (ftimes.kr) https://www.ftimes.kr/news/articleView.html?idxno=41662
-- 안세영 입국하며 전한 내년 시즌 각오는 (seoul.co.kr) https://www.seoul.co.kr/news/sport/badminton/2026/12/14/20261214500168?wlog_tag3=naver
-- 내년 대구FC에 118억 쏟는다 역대 최대 지원 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3086845
-- 손흥민, 갤럽 선정 2026년 올해를 빛낸 스포츠 선수 1위 선정 (mk.co.kr) https://www.mk.co.kr/article/12233624
-- 기대주서 우승청부사로…韓축구 보물 김민수 원맨쇼로 유럽 첫 트로피 ... (sedaily.com) https://www.sedaily.com/article/20126431?ref=naver
-- '찰칵 세리머니는 행운의 부적'…토트넘 신예 공격수, 바이에른 뮌헨이... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121413011127175
-- 지역경제 살리는 '마을기업' 육성…신규 기업에 5000만 원 지원 (korea.kr) https://www.korea.kr/news/policyNewsView.do?newsId=148977895&call_from=naver_news
-- '울산·부천 11명 최다' K리그 2027시즌 우선지명 총 204명 '프로 직행은... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=217955
-- 함덕주 영입 성공한 키움 히어로즈…"마운드 운용 폭 넓혀" (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261214010005540
-- "올 한 해 잘했다고 생각해요" 왕중왕전 조기탈락에 눈물 쏟은 안세영 ,... (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12332888?influxDiv=NAVER
-- ‘추춘제’ 전환 염두? K리그, 내년 7월 이례적 3주 휴식기…40도 넘나드... (sportsseoul.com) https://www.sportsseoul.com/news/read/1656436?ref=naver
-- 허훈, 6시즌 만에 프로농구 라운드 MVP...통산 4번째 수상 (ytn.co.kr) https://www.ytn.co.kr/_ln/0107_202612141459552050
-- 대구시, 대구FC K리그 1 복귀 맞춰 내년 지원금 118억 원 확대…홈구장 시... (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4124623
-- 추경호 대구광역시장, 대구FC에 2027년 118억원 지원...역대 최대 규모 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3781315
-- ' K리그 아카데미' 2026 제3차 마케팅·PR 과정 개최…프로축구연맹 및 K... (mediapen.com) https://www.mediapen.com/news/view/1144619
-- 올해 K리그 마지막 이달의 선수는? 루빅손·바 루아 등 경쟁 (news1.kr) https://www.news1.kr/sports/soccer/6386113
+- "다 저 잘되라고 하시는 말씀" 이상범 감독의 호통, 오히려 긍정적으로... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553783237
+- ‘57연승에서 끝났다’ 천하의 안세영도 부담감에 눈물, 레전드 감독은... (osen.co.kr) http://www.osen.co.kr/article/G1112923258
+- 대구시, K리그 1 복귀 '대구FC' 지원 확대…"상위권 도약 목표" (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261214161006gUO
+- "첨단소재 입은 손흥민 양말 … 세계 32국 수출하죠" (mk.co.kr) https://www.mk.co.kr/article/12233715
+- 베테랑 내야수 김상수, kt와 '최대 18억원' FA 계약 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2030862
+- FC 온라인 아시아 최강 가린다…한국 대표 3인 베트남서 초대 챔피언 도... (econovill.com) https://www.econovill.com/news/articleView.html?idxno=760767
+- 전남, 브라질 ‘승격 청부사’ 주니오르 호샤 감독 선임 “스쿼드 잠재... (monsterzym.com) https://news.monsterzym.com/index.php?mid=sports_asia&type=main&document_srl=10456628
+- KCC 허훈, 6시즌 만에 2라운드 MVP…팀 어시스트 53.4% 혼자 책임졌다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183128
+- 프로농구 오늘(14일) 경기 일정…LG VS 삼성, 중계 채널→현재 순위 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16300616
+- V리그 코트 폭격하는 아시아쿼터 공격수들… ‘예견된 미래’가 현실이... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612141604003?pt=nv
+- 60연승 대기록 무산된 안세영 웃으며 귀국 (kyeonggi.com) https://www.kyeonggi.com/article/20261214580358
+- “더 단단한 선수 될게요!”… 눈물 씻은 안세영 의 다짐 (munhwa.com) https://www.munhwa.com/article/11638596?ref=naver
+- 배드민턴 박주봉 감독 "압박·부담 심했을 안세영…빨리 아쉬움 털길" (newsis.com) https://www.newsis.com/view/NISX20261214_0003907855
+- 42년 전 ‘모래판’에서 찾은 해답…한라급 천하장사 김무호 “이만기 ... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612141602003?pt=nv
+- '광주FC 1부 잔류 이끈 해결사' 바 루아, 2개월 연속 '이달의 선수' 도전 (ikbc.co.kr) https://www.ikbc.co.kr/article/view/kbc202612140047
+- 허훈, 프로농구 2라운드 MVP…개인 통산 4번째 (hani.co.kr) https://www.hani.co.kr/arti/sports/basketball/1291922.html
+- 이강인 정신 차려! 573억 주고 데려왔는데 어쩌나…DF 그리말도 '8골 2도... (xportsnews.com) https://www.xportsnews.com/article/2228937
+- 역시 올해도 ‘SON’…손흥민, 10년 연속 한국 빛낸 스포츠 선수 1위 쾌... (kukinews.com) https://www.kukinews.com/article/view/kuk202612140162?mtm_campaign=naver
+- 잡아먹을 듯 싸우다 '찰칵'... 낯선 V - 리그 에서 빛난 중국 듀오의 '반전... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121415450786873
+- '73승 2패' 안세영 "올 시즌 점수는 90점…더 단단해지겠다" (stoo.com) http://www.stoo.com/article.php?aid=110359724348
+- 타이완 레이디스 오픈 16일 개막…김우정 등 KLPGA 선수 50명 출격 (news1.kr) https://www.news1.kr/sports/golf/6386276
+- 위키백과에 먼저 뜬 포항 스틸러스 차기 감독 '멜빈 보엘', 공식 발표는... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=519604
+- 박슬옹 기자의 스포츠 잡지식-극적으로 잔류에 성공한 광주FC (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=591968
+- 결승골 '쾅', 팀 승리 견인한 유럽파 (busan.com) https://www.busan.com/view/busan/view.php?code=2026121414005319588
+- KCC 허훈, 6시즌 만에 프로농구 라운드 MVP (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/14/2026121490199.html
+- 치킨 '간판 얼굴' 누굴 세울까…연말 치킨 모델 본사·점주 동상이몽 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026121415224380232
+- “설마 들어간 거야?”…‘농구 킹’ 르브론, 생애 첫 홀인원 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03086486645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- K리그 , 2027시즌 우선지명 선수 204명 발표⋯11명 프로 직행 (etoday.co.kr) https://www.etoday.co.kr/news/view/2660630
+- 하나금융, 발달장애인 예술 담은 '이디야카드' 출시 (s-journal.co.kr) https://www.s-journal.co.kr/news/articleView.html?idxno=46330
+- 손흥민, 10년 연속 한국을 빛낸 스포츠 스타 1위…이강인·안세영 2·3위 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261214155459JgF

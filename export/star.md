@@ -1,14 +1,11 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-14 15:08 (한국 시간)
+갱신: 2026-12-14 16:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
-- 지예은 남동생, 결혼식 비하인드 사진 풀었다…가족사진에 변우석·이... (기사 37건) https://news.nate.com/view/20261213n15568
-- 류화영, 결혼 4개월만 깜짝 고백…남편 정체는 다름아닌 "요식업 사업... (기사 3건) https://news.nate.com/view/20261213n13176
+- 지예은 남동생, 결혼식 비하인드 사진 풀었다…가족사진에 변우석·이... (기사 42건) https://news.nate.com/view/20261213n15568
 - 김지민, 임신 중에도 놓칠 수 없는 하객 패션 [MK포토] (기사 3건) https://news.nate.com/view/20261213n13796
-- 64세 김장훈, 미모의 '돌싱' 피부샵 원장과 소개팅 도전…"집 없지만 돈 잘... (기사 4건) https://news.nate.com/view/20261213n15651
+- 몰라보겠어…홍현희, 49kg까지 감량하더니→'아이돌급 미모' 자랑 [MHN:... (기사 2건) https://news.nate.com/view/20261213n03451
 - "남자들 기죽지마, 여자들 비켜라" 다비치 개사에 온라인 '갑론을박'[이슈... (기사 3건) https://news.nate.com/view/20261213n03787
 - 이원석, 94명 대가족 공개…이혼 5년 차 아픔 "당시 숨도 안 쉬어져"[미... (기사 6건) https://news.nate.com/view/20261213n15684
-- 정경호 맞아? 수영과 14년 열애 끝…한층 야윈 듯한 얼굴 포착 (기사 1건) https://news.nate.com/view/20261214n00201
-- 'SBS 최연소 아나, 검사와 결혼' 김수민, 고아성 저격 '화들짝' 해명... (기사 3건) https://news.nate.com/view/20261214n02165
 - '위고비 요요 극복' 조현아, 17kg 빼고 리즈 경신…긴 머리 휘날리며 ... (기사 1건) https://news.nate.com/view/20261214n02728
 - '이혼 3년 만' 박지윤, 좋은 소식 있나…왼손 네 번째 손가락 '반지' 포착 (기사 2건) https://news.nate.com/view/20261214n04028
 - "무슨 낯으로 대만 오나"···JYP 박진영, 10년 전 쯔위 사과문 '역풍' ... (기사 2건) https://news.nate.com/view/20261214n04961
@@ -16,40 +13,43 @@
 - 오윤아 발달장애 子, 다이어트후 반쪽됐다 "뱃살 실종"→"훈남 돼" (기사 1건) https://news.nate.com/view/20261214n03922
 - 연예인 수입 정말 어마어마…스윙스 "120억 빚, 4년 만에 갚았다" [마데핫... (기사 1건) https://news.nate.com/view/20261214n03972
 - 4회만 시청률 7% 찍었다…김우빈 '기프트', 자체 최고 경신 (기사 1건) https://news.nate.com/view/20261214n06546
-- '자연인' 윤택, 청와대 갔다가 "이재명 지지자냐" 봉변…"봉사에 좌우가 어... (기사 1건) https://news.nate.com/view/20261214n06678
-- '1월 결혼' 30기 옥순, 순백의 웨딩드레스 자태…♥영수 또 반하겠네 [★해... (기사 1건) https://news.nate.com/view/20261214n04609
+- '자연인' 윤택, 청와대 갔다가 "이재명 지지자냐" 봉변…"봉사에 좌우가 어... (기사 2건) https://news.nate.com/view/20261214n06678
 - [단독] 카리나 사진 올렸다 빛삭…한수아, 악플에 댓글창 폐쇄 "상시 ... (기사 2건) https://news.nate.com/view/20261214n11769
 - 브브걸 민영, 잠든 사이 벌어진 아찔한 사고…수납장 추락에 화장실 아... (기사 1건) https://news.nate.com/view/20261214n11786
-- 김종현, 에이프릴 이현주와 열애→동거 의혹 터졌다…커플 잠옷부터 집... (기사 2건) https://news.nate.com/view/20261214n14977
+- 김종현, 에이프릴 이현주와 열애→동거 의혹 터졌다…커플 잠옷부터 집... (기사 4건) https://news.nate.com/view/20261214n14977
+- '사생활 논란' 이이경, '나솔' 女출연자와 의외의 장소서 포착…"먼저... (기사 1건) https://news.nate.com/view/20261214n14120
+- 이다해♥세븐, 생후 13일 딸 공개 "정식으로 소개…본명은 해븐" (기사 6건) https://news.nate.com/view/20261214n13226
+- 장윤주 노 필터+無보정 수영복에 '결혼 12년차' ♥정승민도 입이 떡…"골져... (기사 1건) https://news.nate.com/view/20261214n15148
+- 장원영, 언더웨어 드러낸 파격 니트 패션…나른한 표정으로 뽐낸 섹시미 [... (기사 1건) https://news.nate.com/view/20261214n13578
 
 ## 최근 연예 기사
+- 이태빈, 숏폼 드라마 ‘왕따, 모두의 최애가 되다’ 주인공 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Ka1paX3dNc1dfaEhIa2tIcmNZZkFmZkdTeU9QbGdlQk1GamQ2ZWxyaGhaWGxQdXllYng1UTRVdVZTNkUyUHR2Y296MDlhcEh2T3hNakxn?oc=5
+- 신민아·이진욱 '수목금' 출연…2027 드라마 라인업 발표 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE43NnpQLWNhZ3VXbjhmT3VaSjd1SzZpMHFUNjdGRUZTMkNKZFMzcUlKX3VmV0pHZjNtNzJodEFUdmVrdnQ2Z2hTSWRpdw?oc=5
+- 태연 '열애설' 상처 고백..."집순이 되고 친구도 없어져" (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBsZ1l0aU1sSzJ2RW9vaWtFN1hNdk5yTFJ6aVh6R3J0SkpSVFBFYXZWbGdieUZQNWhJQW5IbE95UjZnVkdCSFRIaW9ENktEX3FRazM4bGdRdVh1ZllyMko5SU9fekloQjFfOGFlcThyUG1DZ3fSAXhBVV95cUxOajFPNlBIUUR6NFpkaWZaWVRicGNrMlkwVFM1Tk8xYUdDYkFDNm5abnYtMU5JN3RCUUd5TjlodXVYLUZrZEtzcTRyaFF6ZUVIT0dIdHFlaU9pcDJFYk9FakJCbHJ3UWlNNUt1dDRtZ2ZLbjR3X1FkR2o?oc=5
+- 김나은, KBS 드라마스페셜 ‘실록’ 출연…임진왜란 속 민초의 삶 그린다 (뷰티트래블뉴스) https://news.google.com/rss/articles/CBMihwFBVV95cUxQT3lnWEZJUTR2QTZudDhJMGxhM2VlVlB0X29qb0htR3Z2QnVCcEsxTVRaYmYzYXhPa2owa1ZWMzlub1FyMV9fczVkQlMwT0h6VDRmVTc4NURFNURSUXRKV1c0c0pQWEJDNHd5VmpVRi1qQ1hicW92VGlORVpHa2RqMFRiVjRWdEk?oc=5
+- 드라마 끝난 지 5년, ‘이상한 변호사 우영우’ 여전히 통했다…뮤지컬 넘버 200만 뷰·예매 1위 (스포츠서울) https://news.google.com/rss/articles/CBMiWEFVX3lxTE83ejZrQjBNTkxIRERRM0Z1WE1oUmpGVWJTa2ZPWm0wMkh5cHhZaFBmOWdkekM3TWwzQ09saThQTVhKU2E4Nm5Pb2FNSWNTYmE2Q2xSaFFCNUs?oc=5
+- ‘20년 야구 사랑’이 드라마로…황해연 작가가 밝힌 ‘너의 그라운드’ 탄생기 (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTFAyVEp5eUxHZjU2ZkRUdDJnYV9rMlFMekxEZUNxTS1UMlgtUmo2V3JmbGRpZ01nN2RBbGktRzRMOXRnRHhTMTF6WE1HbGptR2NTTG9qYXNEaHRCcFFQdmRZa2dR?oc=5
+- ‘두번째 시그널’ 김혜수·이제훈, 결국 마주 섰다…10년 만의 재회에 무전기까지 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kdGpVelB6QlN5UmtDTmVfQWNXeHVHeXlPQUllamcyTEMyMHZ1eG1DRHlqZVhvM0xXSWstUGsxUDM1YUtscVVpQmxvR2E3V21BUnNIMDJn?oc=5
+- '아내 사진 0장' 김종국이 새삼 대단..하정우♥차정원 결혼식, 철통보안 뚫렸다 [Oh!쎈 이슈] (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxOUkdPVU9QaFRaZUkwSFdfNU0tLTlSck1kZ2dkVXY4MGNyQVc4cmNERW5lbzRzanJ3cTU3YlhMdW5uLVVqNEZkTWFVMTIyYzBxTTQxTEVtSDcxY3hzYXQyLS1sX25sOVBVOF91S1J3a2RSOFBPWVYyREpMdlo5UXdXa1FDb2RLd1otTF9MU2hvNA?oc=5
+- 킥플립, 첫 단독 콘서트 투어 '킥 오프 더 월'…서울 등 아시아 6개 지역 순회 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jeGtWLVJVTVZoZzdPbUEtSkRqUHNUN2hmRS1oV3BCQVlWTzAwTFJwYUpDWFpPUkdtV0tZRHRkcF9ISmoyRGdRNjR4TzZqSkdUOUNVRHdtRFc5clRSRndKR2M5dnVIZw?oc=5
+- 양평군가족센터, 결혼이민자 한국어교육 초·중급과정 종강식 개최 (매일일보) https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wX1VTR0w2eV9EQkM2aWpwT0xVeTFTUzdBZ3dOQXJ2TDRvY21kRlF1akNhdDhTLWxiZnpjWEVGMmRZVU40RzVxSXpqV1pIU1hqNUtnRDduRkZ0Qzg4SjZoZllCdzM?oc=5
+- 두호코퍼레이션, 임직원·크리에이터 42명 유기견 보호소 봉사활동 (한국사회복지저널) https://news.google.com/rss/articles/CBMia0FVX3lxTFBkV1JYSnlyZkNqcXl6SE03UldBWFhOdGx2TFpUWHpKVTEtaDNvcDZ1MHhTLTdlMHJBLXVzamJWMmhONmYybDBGcjRWRHlqeFNiQ25EQjR4RXlHTXd4b21LTXNZLWdxX1F2Q2R3?oc=5
+- [AI드라마의 역습⑤] AI 배우의 탄생, 얼굴과 목소리의 경제학 (케이트렌디뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE5TSTBlaG9icGJ5OFdoT0NmanRDMTNWM0x1RW9WbGRTa1YwX213QU1EZWY4MDFFUkpUdFVtYjlFLWdTdDFYTzd0Uzh4S2VEc1N5ZGFkOWpNNnlZYnJKRmNQY0FXV2lnWE5Gajg1WDNpaw?oc=5
+- 중국 영화관 11월 매출 80% 급감…AI 숏폼드라마에 관객 뺏겼나 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsVUo1S0J1YzFRdmVQUFQ3cWtpdjJ0NnRfMWJndldXa2c2TGRzVENzVmYtc1NxWTFLajZJUktZSVhxVDd4THpVdHUySQ?oc=5
+- 김종현-이현주, 열애설 불거진 이유 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE1fM2hvSEplRkROVnhid1FLZm1HRVpMUXpnT1R0Y1NPZFVoLUpRanhIbU4yZjZid1MwbXhzOTJybkFfNi1sQWE0Y1k3R2tqYTJpYUtLUVAwWDZ1U1ExTTlaZVFaLXVQUk8xOGdGdW9wa1pUdw?oc=5
+- '신의구슬' 안보현, 성장형 영웅 완성 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VdkphTlNiUVB0T2hXRmc3eHpKeTd5LTlBbXVNa2t1ODhVMnpqc0R0VGMzenhGOThDUEtqTGhtRUtyWnNGY0F3OHVaMTVLNzloVkRndkI2aWxET2xiNjViX0FaUnY?oc=5
+- ‘너의 그라운드’ 황해연 작가, 20년 야구팬이 그라운드 밖 사람들을 택한 이유 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qa0RjU3VtelIxSGtTcS1OaXZuVEdNSVRuc3hMaWhXWWxrcXI1SFQ4TmxjdFhKVjFSMUx1VVJtSnJGQ0JwaGprbFNBREhKZ0FJM2pFUGh3?oc=5
+- 中 지난달 박스오피스 매출 80% 급감…"AI 숏폼드라마가 잠식" (연합뉴스) https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JUVBFd1BwazQtYjFReTRsajRZMGpMZHRNUmtkcGpfR1ppUzQtdk9SWVd6aVpIZ3NzeGtleTVORUZNZ3JtM3BYcFZRckM1UFRpZjdNcHVPakUyYUXSAWBBVV95cUxQYnJZY1VnRHRuNTJMcVFCTEZfQU5oX2pEVmpfVTJWSG9GQjYtZjA1NjY1RTE5S3FIdmFibkljM2UzRnlDRlBZdzNOc25Sc19uYTJ4ZUhPWG9FQTNsYU5lV3c?oc=5
+- 김종현♥이현주 열애·동거설 확산 중... 소속사 입장 밝혔다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPUXdPR2lyQ0dieUdrbTV1UWxJX292dkZUUThpeVpWTFEzVTFpRGhpT3FwMmNFTkFVWVM3M1hfN3ZDODNUVGFUdVBDTUhJOWY2YUNZMnZR?oc=5
 - '10년 연애' 하정우·차정원 오늘 결혼...사회는 김남길·주지훈 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFB4TXAtZEZjdFk4dmpOdWF6OXFYSVpsMDJfVWtKd1IwYzVPTVZVMExiVUZJczc0RXVWUXBBUV84M0tLX19YRHVPR2w3TVJ3TlNnaF9fUHNzbXFzcVc1aTJMQzRwSUdQSEtZUzU3ZWRqcWlobDTSAXhBVV95cUxQMnk0QTJDeFVDZS1COTVxUnctbGdpVHNJQU8tWWlIMWJiU2FURXhSZ1RGazh5dElZT1p3d1hOQURkR3hFYWFENG50TTQxWGpNX1VfV2dYWEQxaGVfZG0taU9BRzV2aHB0RVZBQmpwWkpNeHNoMGprY3E?oc=5
-- 김종현·이현주, 열애설 확정도 전에 동거설까지 확산…소속사는 "확인 중" [MD이슈] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xYjBoZGZNS1VrcUxLN3czTUZfZHhtclNBTnJ6dV9VcFdUMHRDYVlUX0dueUlsV0gwZkM5ZjlZNGZoRXFBMkZVUDg1Y0FsTGdsTWFLRzBMdUxpOWNxR25iODZkT2lTQQ?oc=5
+- 엔하이픈, 아부다비서 첫 중동 단독 공연…월드투어 개최지 추가 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE85SWIzNmh1Vlc2WHg0NDRqdW9QNGF3My1DM1NTOVYwaThzZ1Q0dnoxYVFRaUV1cEwzakM2ZVd5enphM0t5ZS1JSXpIdFJZZG5lTlVFdHRlWUNtYUxZUW1TMUdaa2o1UQ?oc=5
+- 김종현·이현주, 열애설 확정도 전에 동거설까지 확산…소속사는 "확인 중" [MD이슈] (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwZlVkQk96QzJGSkljUGY1THNZMzQ3OHdnaUc1MnhaNlpsLV9yMG82MmlFQVhLcU5VUmZXT0JaYkhJWEZnMllCbEJXdVRiVmhBYm1TZHNGM293aFZWUDJjOA?oc=5
+- [달라지는 것] 출산하면 청약 기회 한 번 더…정부, 결혼 페널티 2차 대책 발표 (베이비뉴스) https://news.google.com/rss/articles/CBMibEFVX3lxTE9CMGJMOU9qcDBseVp3UHFzTFJiQjYtT055bUwweDluRjZSUWVMZVByZzZBT0llVEFiMlFRcWNOMUY0SS1qeUFIRTVCYmdrbkVZT3l3U0JRZUNPa3lBNXpERjIyaHBVeWNVZ3E2MQ?oc=5
 - '신의 구슬' 안보현, 자체 최고 시청률 경신…빛나는 백결의 성장기 (entersia.net) https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fM05ieHpkMDg3V0QtSWZhQTJSZFhuOTFoZDdJaEgzSHJDVzNHVDV6Vm9hRldkRUcyRkh1dkdpVGRGa2dWNkV0ZW1VZzRxck9Na2p3?oc=5
-- 한수아, 카리나 사진 삭제, '친한 게 죄는 아닌데' (미디어파인) https://news.google.com/rss/articles/CBMibkFVX3lxTFBVQkFsd2xYcjlOb2V4YXZqREItTmxKazBqek01ck1YaS1JUFpvT2NrYXYxOUxjTVhITjdOMFFYd1BNZ0RpNkpETFZiZU9GcHJRRDU0cVplNmRCR2FkSHRjVzhHOEU3MnJJeFFLbTlB?oc=5
 - ‘굿파트너2’ 이도윤, 해맑던 상간남 지목 청년의 오열…알고 보니 피해자였다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FeGItcWp5WXAtQkFtOWdQTjlzZm1WYlptQnZBcFh3Q1hBNEkxQjkwTDhhYTUzMExCd2tOTlZ3M1hFZl9WSWV0THdHampRTW9abUlfTEV3?oc=5
 - 김종현·이현주, 열애 넘어 동거설 제기…소속사 "확인 중" (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xYm52bFlnZndCZWlFYkh6RTQyMEhtVDdqRmNlVjhidVN4YlZSakFuNjc2NloyeU9GT2FITV9CcGFQamdVN2FxRWx0UUVSdG8?oc=5
 - 뉴이스트 김종현·에이프릴 이현주, 온라인발 열애설 확산…소속사 “확인 중” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIX3NkM25mWDdXTGZOa2QwUG42RzdNaG1EbVpLcXpTVWlaazB6alBlWXRKNzliS3Vtc0ZVWnU1ZXdVSm5aUURSWEhuYTBPMUhDdjNfVmFyb0lXZWhLakNxUTh6SzRxdw?oc=5
 - '열애설' 대성·허영지 또 밀착 스킨십...강지영이 공개한 사진 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBQVTJUenRpTWxjU0lZMWNrMjB2cURhaXhJY015VTM2VVp0QnpIb0FwQmNadm94SUtfcHZEVHM1YmU4djl6M25WRjBLX2premxwUGg4d015MTNZMkJYaWNPUUM4WkV2SzZ2V1dxV0twdU42QXPSAXhBVV95cUxQNXo5RGFMQ1dKaWpwdEEzR3lvaFllT0FlalhrcXFNUHlzMDlRQzBmZVJsZWZOSXU1b0hLUjJxMmNnd1VULURCaFVMY01UVlFLaUdoNHFDZGFqd2F5VWtZYmYzbi1qZlg5UkgtbzB4UmVWRmxEaDZJQUY?oc=5
+- [단독] 지예은, 신혼여행 대신 ‘야구 레전드’ 만났다…“오늘(14일) ‘런닝맨’ 특집 녹화” (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZSmdpZkxmdW5wSDVvUG9CV0NVT0NxeHBGMmdLWXBjMm81Z3pMRDlKMWdJZ3ZSS2NBaHlhbEJoa2xWbnJ0TTBwLVdWRTJzTVMxNWZBdWU4OGNRSmc?oc=5
 - 뉴이스트 종현-에이프릴 이현주 열애설, 집 인테리어→커플 잠옷까지 같다고? (조선일보) https://news.google.com/rss/articles/CBMilAFBVV95cUxQd25HNk1hQzhOTk52alBGQ1gwSjNMN1Rsc2gxU0NCbWFrd2ZteXB5dW45TmRyN1pmUENCVGxrS1c4amY1cXBqSnljQm45Q2ZNb0x2clhGbk1tVFpvR0RzajhoRzVfT3NHV2pEWTlfV3R6XzlTNUVCQTRaYjZtUTk0eTl3aEVwNU1pcmMyeU02N1FVbXFT?oc=5
 - '틈만나면,' 유재석, 공명 맨손 닭볶음탕 먹방에 깜짝…"얼굴 빠지겠다" (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE95TXJJTi13cFVCekRTU3BHVDNUYTl1OFpwNGhTY05XYTEzdWFWWWd6bmJMR210RVFtS1JyN2JHeEhjMG9BSDVIUU8zLVBFQWdJT3lsaUxBNDREVXpzVWZHcDJUQWdZWDVVYjA3NFlJNGE3N0XSAXhBVV95cUxOTjRvSWJZV0FNa181Y0Y2ZVNROURkcDQ1dkhyQlpvdmdrdFRJNmNXTGRRZnNOYlNsQ1ZYb3hoeG1sTmU5N25tNlBBVFpTV1hod21IU2FBRFVQRmVJV1VvaGlILXNMTmlKZlV1N1pPMFhXZFlLTzBTU3g?oc=5
-- 비글루, AI 크리에이터 정식 연재 공간 ‘비글루 쇼케이스’ 공개 (지디넷코리아) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iQlNYS2hZYk0yTGVqeVZ2Qm4xYWp6eVYwbWVFMU52R2ZIZllpbjA5allKVG1GMHdxVnB5SWhISVJPNm9KbDhhVUMtY28xTURYWDRmNjBn?oc=5
-- 뉴이스트 김종현, 에이프릴 출신 이현주와 '동거설' 일파만파..소속사는 "확인 중" [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE8zYWdSc2dxREtYaTJSazhxR3JyN2hFRzVJbmdpblVIaVRYRUl0Q3QyekVjcTlqWldxUU91T1V6eXhxMER1Nkt5bnlqNTBBYkFNbGp0b0Etb1I5cFJFOVFmZDVqRWtCYlJGUENZVmIxMk1yTmc?oc=5
-- 산청군청소년수련관, 동아리·자치기구 연합 해단식 (https://www.newfilenews.com/) https://news.google.com/rss/articles/CBMibkFVX3lxTE9RY19HaGhXOURBRXlweDI1eHBfejk2NGJqWUJUV19aLWc3TGtqVDFOUkwyWEE1eDdZZWVRWmRnZUNfbmRWdXR4U2E0X0phcDJTS0JQZWM4c3NpblRWYVF4YXpTUEprNFFuNVJzbll3?oc=5
-- AI 아이돌 이터니티, 미니앨범 '프롬 제로' 발매 (한국사회복지저널) https://news.google.com/rss/articles/CBMia0FVX3lxTE43WTd6U29za3NmOHBYb2UtTUxNS0JETWJtc3B2MWZxN3pmdXNpazZJYng2MV9MOUh1UmpqTGFPWHBXbWZjRklCMTk2S1ZNTFN0a0REbFhZQkgwYkpKRkN0MUxTbEVDSWo3bms4?oc=5
-- 주우재, 첫 미니앨범 '마이 시트' 발매…가수 데뷔 (대구신문) https://news.google.com/rss/articles/CBMia0FVX3lxTE01Nmo1d2pTS0tBRzhZdGV2MUVwOTBmc2NXbk9qdlVzQ0tsOEpFM2JYaVcwMlAtRkxWenNKZ0pjZ04zTkV3M3NnZjdmUzBuYV8xRlVWdlF6NzFmTUk4NGhqLUdnVXJBdGFTenhB?oc=5
-- 김종현, 어제는 팬 사랑 오늘은 동거설…"확인 중" (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE1Ra0pjM0JpSS15LXJjYUdJNkJ4amk1TzlmMHFPWERaVGR4ZnRzSXJNSDNmQ3FJRkEzRTA4MzdpWW5Jc3lIUkI3MUNhQTBsRjZZLVBIVWR4MDhvZ0RvN1otdmxwWmJrQ21KM2N2R0JxNUdGbkZm?oc=5
-- 마크리, 한터차트 2주 연속 2관왕…스트레이 키즈·엔하이픈 상위권 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE02dEhKeXN6UWdxd3NSampSbXB5STVHS0I1cXh0dzJtLTRqZTR2V2tpaTlkd0tKMmJabDZqcGhjazdmdTVlUEZ4X0U4a01VYXowd05Kc2Y2bDRwZUpKQU12SWZzVFV0UQ?oc=5
-- [단독]김다현 '사랑님', 868만 조회수 돌파…'역주행 신화' (더퍼블릭) https://news.google.com/rss/articles/CBMia0FVX3lxTFBtYmVzZklwbWdWYXZheUpOX3FLUUZtZHI1RWtVTkZ4cEpyYk9aRW9vbFVUejdTQ0xRckgxVEd5RFFnb1NLWFpOUU5CMjZtbzJfQk5lcFlQSUVVY0t6Umx6My1XeVlua0U1S3lZ0gFvQVVfeXFMUDZUYWtkSVlOMlk3UlJqLWdTbWlvN2dMWXBwSjhtZHV2SUFyRmcxMGltcVhpU3VuWVczaGMyT3ktRHdDY2VvUzdhTXRLT1VTSXhwMHpQd1A1bUpWVUlWSjJVVmZnUW1kVU9rMWNGYXVn?oc=5
-- 개그맨 조래훈, 아나운서 MC 방송부터 축제까지 척척 (더퍼블릭) https://news.google.com/rss/articles/CBMia0FVX3lxTFB6Q054WnZZaHpMZDhWQTFKZGc0a1dfcXR6V0VBSzNGLWhoYzFxajZ1WW8wRWk0b1ppbkIyQ1ZJUXY3eGxiekdSV003NmxJQ2tuYll0aGx0UThKdE5fQk5BdHdaalE5UkMzUDcw0gFvQVVfeXFMUHN2R1c3ZFFuTUVvSmdUcG1TWFN4b2lHYjFPelNZOEstN3NaaTZKQkEzVVJzekZMTWlYTFoyT1JKRVN2anNBV04wX3c0ZWNZLXY1R1VwQi1rN1N1TzR6dkdDRDFIb0hmWkljZ1h4aU44?oc=5
-- [단독]하루, 대만 출국 현장 포착…"역시 탑스타 비주얼" (더퍼블릭) https://news.google.com/rss/articles/CBMia0FVX3lxTFBxV2R0Yk85MVhKazhMbmkyUHpldWUxNlZEZHQ2UEVmRXMxZEs2UEJsSUJabEl4aUw3bEY1aDNKYWJGMGFKcjFFbG5KR2tzVjFjRktJSW5ZbjFZVThuRmxfbWUybVZYU0k1RDE4?oc=5
-- 아이유, 컴백 예고편 공개…약 6년 만의 정규 앨범 (비즈엔터) https://news.google.com/rss/articles/CBMicEFVX3lxTE8xWWVNU0R6WlZWc2lUTndkVVVKWi1LX0lWbW1rYzFTTi13bFN3a0FQa3FPSjNQWGtQb0ExZGVqVlY1eWZ3bUFiMVRWYWJGRjhXLWVQV0YyNEVQX2dtSlE1Nl9XQktyanZMMEZhRXRwTUs?oc=5
-- K드라마 명가의 K팝 도전…에이스토리, 보이드태그 론칭 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tTHlzT2R3MjRXby0zQm1uSUlDM2k0VjdpYnltTjZ1VGpjUU5qUzh5Mlo4VU53eVVxc0lwd0xZTGk5YW1lZWd2dGJhR1otb2xONll5c0NMZFlzdlVMZmoyMQ?oc=5
-- 유재석, 20년 넘게 ‘유느님’인데도 진땀…“날 놀리네” (앳스타일) https://news.google.com/rss/articles/CBMiakFVX3lxTE9wMUdYcy10NFVha1RJOEhyZkViS0xGSU5RWFNNUWpfNVVrYS1jNmNJNldDQjVDTG93WWdPYWZvWGN1T1ZpV2h1bjRZdDEzMjJpMHFjUHR0bE1YWmp2b3M3V19jaUtxdGNZdnfSAW5BVV95cUxOMFlBNm9STnd2SWRLQmhrZ3RMaDhTaXJaaVRSVlRPTFJzMGtMX0c0Qkc2b0V5YW9vd2xUQlBFY3lBQ0hmbUxjbUNhRk5NS3VOVlI1bWl4OTR5eEh3dDIwVEwzeG83aWJ5Mmo4THI2QQ?oc=5
-- 앤더블, 서울부터 요코하마까지…뜨거웠던 첫 팬 콘서트 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Zelpwd2dIU2tVSzBuM3VveXRqeVZkcjVkT3R3N3A5aS1YSDJjS1J6ZGJFSVhNQ1ZiVk05QmFLT2tIRkJYc21iZEFjdWVKUm5zNHBRR0FKWDMtbWoy0gFXQVVfeXFMTURMZzBSdFJmVVJvNmlqNVZIbUVEcnZOTzJNRzNxTVdtVjRMTm1zclNBLXNiZ0lITUFuRFJ0NGw4TTUxOVFqbnFaMGJMZUF0RlZCSFRGWHJn?oc=5
-- ‘천천히 강렬하게’ 공유, 투박함 속 빛난 순정 (뉴스인사이드) https://news.google.com/rss/articles/CBMibkFVX3lxTE8wRTZVSV9Wd2dPT0lGblh6VVFPdDBYeEdKWW1vTmkxVWNETnBDQnlFMXlWdGJENWFGOXg0eHhELTFLazR3OV84Z041ZE14SC10MHNMM2VyT3pHOFoxMXFvWnZJeWdZazJpWHZUeERR?oc=5
-- 진마케팅, 고객 고민을 90초 드라마로 옮기는 AI 영상 상품 안내 (유스연합) https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RdjdQT3cyd2hjT0RrSlRFZmV6U1ZZNkE4WTNrR2FkZUtoS2pVSlFLZTI4ZHBTYWtSNW96eDJMaWFxN3diZVdQcDZaVDJveGZ1UE80?oc=5
-- 열애설 아니라더니…대성·허영지, 뒤에서 두 손 꼭 잡았다 (파이트타임즈) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uS19iYkNkRUtkYTFEYnZQU2lPdTZTemxTUXpNWnNGZkZyV1EtTjAxa1Nia2VINVpTV0dsT0JjdVgwODhyUy1VQnozYjN0VWlJWG9XaVF3VmlZcDRzYndmUnlEZ0pHQQ?oc=5
-- [오늘가요] 보이프렌드, 오래도록 남을 겨울…'겨울의 속도' 발표 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WY0g1aE5OcERJQXBsd2Vha2UtbXVtRFhvUnpacFVwZHhnaE9sMFNfNjNfMzlVTXlyYXhsRWtYZVV0OFdaN2x5b0E5RnlKWmM?oc=5
-- [공식] 신동엽·성시경·나연, 40주년 KBS 연예대상 MC 확정 (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE42emFiZnpxOU8zOHdoYmhQSzBzQlcyV1FTTGRJOTZMNVRncmNKZTRxLXNuYm5yLV96enhKbngzWVNFU2NXWVFjeTJxc0JwcG9BY3U3UEt5YlVaVkY3aTM0Z0dIc1EtWUNLX1ZGcGl3?oc=5
-- ‘연예특종’ 김승우-김남주 등 톱스타 자녀 입학식 현장 포착 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MTHRaeW1Bd2s2VmJSN0tGcS12T2JKSi02YkdIZEQ5NkNEdVlncmoySENCd29IVXNHNUc1RmFpLVhRbTZ5LXhaUGJDN2lIWFFaa3Fjbw?oc=5

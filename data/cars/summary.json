@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T15:08:35.811034+09:00",
+ "updated": "2026-12-14T16:10:50.219590+09:00",
  "hot": [
   {
    "name": "넥쏘",
@@ -8,6 +8,16 @@
    "rise": -9,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "투싼",
+   "count": 3,
+   "prev": 1,
+   "rise": -7,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
   },
   {
    "name": "GV90",
@@ -28,24 +38,6 @@
    ]
   },
   {
-   "name": "투싼",
-   "count": 2,
-   "prev": 1,
-   "rise": -7,
-   "moto": false,
-   "why": [
-    "판매 1위"
-   ]
-  },
-  {
-   "name": "모델 Y",
-   "count": 2,
-   "prev": 1,
-   "rise": -11,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "모델 3",
    "count": 2,
    "prev": 1,
@@ -60,6 +52,16 @@
    "rise": -1,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "PV5",
+   "count": 1,
+   "prev": 3,
+   "rise": -11,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
   },
   {
    "name": "싼타페",

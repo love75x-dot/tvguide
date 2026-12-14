@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-15T04:08:42.402645+09:00",
+ "updated": "2026-12-15T05:10:38.351586+09:00",
  "car": [
   {
    "name": "전기차",
    "count": 107,
    "items": [
+    {
+     "title": "기름값 아끼려 전기차 샀는데…연 2만㎞씩 7년 타야 이득",
+     "link": "https://www.joongang.co.kr/article/25487563",
+     "t": "2026-12-15T05:00:00+09:00",
+     "by": "joongang.co.kr"
+    },
     {
      "title": "\"전기차 살 때 부담 확 낮춘다\"… 현대차·기아, '국내생산세액공제' 맞...",
      "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93193",
@@ -28,18 +34,12 @@
      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075203",
      "t": "2026-12-15T00:04:00+09:00",
      "by": "ksilbo.co.kr"
-    },
-    {
-     "title": "[성유창 직썰] 전기차 구매 혜택은 늘리고 충전 불편은 외면",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=156932",
-     "t": "2026-12-15T00:02:00+09:00",
-     "by": "ziksir.com"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 30,
+   "count": 26,
    "items": [
     {
      "title": "[속보]李대통령 \"로봇· 자율주행 ·바이오 등 불합리한 규제 과감히 개선...",
@@ -75,12 +75,24 @@
   },
   {
    "name": "G20 위대하게",
-   "count": 11,
+   "count": 12,
    "items": [
+    {
+     "title": "李 대통령 \"G20 다시 위대하게\" … 트럼프 \"매우 멋지다\" 화답",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550001.html",
+     "t": "2026-12-15T04:32:00+09:00",
+     "by": "newdaily.co.kr"
+    },
     {
      "title": "李대통령 “G20 다시 위대하게”…트럼프 “베리 나이스” [종합]",
      "link": "https://www.etoday.co.kr/news/view/2660753",
      "t": "2026-12-15T03:04:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "트럼프 MAGA 빌린 李대통령 “G20을 다시 위대하게”…기술혁신으로 저...",
+     "link": "https://www.etoday.co.kr/news/view/2660751",
+     "t": "2026-12-15T02:48:00+09:00",
      "by": "etoday.co.kr"
     },
     {
@@ -94,25 +106,19 @@
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449524",
      "t": "2026-12-15T02:48:00+09:00",
      "by": "einfomax.co.kr"
-    },
-    {
-     "title": "트럼프 MAGA 빌린 李대통령 “G20을 다시 위대하게”…기술혁신으로 저...",
-     "link": "https://www.etoday.co.kr/news/view/2660751",
-     "t": "2026-12-15T02:48:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "李대통령, 트럼프 'MAGA' 빗대어 \"G20을 다시 위대하게\"",
-     "link": "https://www.newspim.com/news/view/20261215000003",
-     "t": "2026-12-15T02:45:00+09:00",
-     "by": "newspim.com"
     }
    ]
   },
   {
    "name": "로봇",
-   "count": 19,
+   "count": 18,
    "items": [
+    {
+     "title": "패러데이퓨처, 5조 3044억원 쏟고 차 20대 판매…완성차 매각하고 로봇...",
+     "link": "https://www.g-enews.com/view.php?ud=2026121421560188032bd56fbc3c_1",
+     "t": "2026-12-15T04:10:00+09:00",
+     "by": "g-enews.com"
+    },
     {
      "title": "독일 연방군, 외골격 로봇 최대 2500대 도입 추진",
      "link": "https://www.g-enews.com/view.php?ud=20261215025825144820990b2dc5_1",
@@ -136,19 +142,19 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=422321",
      "t": "2026-12-14T22:42:00+09:00",
      "by": "vegannews.co.kr"
-    },
-    {
-     "title": "항만 넘어 선박까지… KR, 자율주행 로봇 영역 확대",
-     "link": "https://www.fnnews.com/news/202612141919013554",
-     "t": "2026-12-14T19:20:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   },
   {
    "name": "트럼프",
-   "count": 16,
+   "count": 17,
    "items": [
+    {
+     "title": "李 대통령 \"G20 다시 위대하게\" … 트럼프 \"매우 멋지다\" 화답",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550001.html",
+     "t": "2026-12-15T04:32:00+09:00",
+     "by": "newdaily.co.kr"
+    },
     {
      "title": "李대통령 “G20 다시 위대하게”…트럼프 “베리 나이스” [종합]",
      "link": "https://www.etoday.co.kr/news/view/2660753",
@@ -172,12 +178,6 @@
      "link": "https://www.etoday.co.kr/news/view/2660751",
      "t": "2026-12-15T02:48:00+09:00",
      "by": "etoday.co.kr"
-    },
-    {
-     "title": "李대통령, 트럼프 'MAGA' 빗대어 \"G20을 다시 위대하게\"",
-     "link": "https://www.newspim.com/news/view/20261215000003",
-     "t": "2026-12-15T02:45:00+09:00",
-     "by": "newspim.com"
     }
    ]
   },

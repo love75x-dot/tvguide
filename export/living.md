@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-15 04:08 (한국 시간)
+갱신: 2026-12-15 05:10 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 229건)
 - **난방** (계절 살림, 기사 55건) · 많이 다룬 방향: 주의, 절약
@@ -33,6 +33,8 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 강북, 인적 안전망 총출동해 한파 위기가구 발굴 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/seoul_local/news_seoul/2026/12/15/20261215019001?wlog_tag3=naver
+- 경북도의회 기획경제위, 제2회 추경안 원안 가결…예산 감액·이월 집중... (ajunews.com) https://www.ajunews.com/view/20261215012714494
 - LADWP 미납 요금 단전·단수 유예, 오는 31일 만료 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512520
 - [위키꿀팁] 성탄절 스테이크 굽는 온도, '63도'와 3분 휴지 안전 기준 확... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183212
 - 전문가들 “G20 계기로 에너지·AI 협력 넓혀야”…미한 SMR·반도체 협력... (voakorea.com) https://www.voakorea.com/a/8234805.html
@@ -51,5 +53,3 @@
 - LG화학 청주공장, 보람동산에 '사랑의 김장 김치' 전달 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=942308
 - 울산시, 정부 지역별 전기요금 제 우대 적용 적극대처 (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=396966
 - 스마일게이트 '이클립스', 이용자 100명과 김장 600포기 나눔 (thedailypost.kr) https://www.thedailypost.kr/news/articleView.html?idxno=117946
-- [위키 꿀팁 ] 리모컨 뒤집어 '톡톡' 쳐 보세요…물 없이 부스러기가 떨어... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183180
-- 백설기 대신 김장 김치…'이클립스', 이용자들과 나눔 실천하며 100일 기... (xportsnews.com) https://www.xportsnews.com/article/2228952

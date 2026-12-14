@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-15 04:08 (한국 시간)
+갱신: 2026-12-15 05:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 소녀시대 태연 "사람답게 살고 싶다"…결혼·연애 고민 고백 (기사 5건) https://news.nate.com/view/20261214n33726
 - '우리들의 발라드2' 문근영, 코로나 확진…결승전 불참 (기사 2건) https://news.nate.com/view/20261214n33734
@@ -23,10 +23,15 @@
 - 박주호♥안나 셋째 子 진우, 아이돌급 미모…폭풍성장 근황 [마데핫리뷰] (기사 1건) https://news.nate.com/view/20261214n20407
 
 ## 최근 연예 기사
+- '김종현과 열애' 이현주 누구?…'에이프릴 왕따' 폭로한 멤버 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFA3bktXczBCRlpLLTZYZEkxMTdfekFWS1Zfc091d0RpbkZNSUNJY1U0Y1JiSmRnUUNVWkk3bjkxaXJUUXMxRXE4QWdmNUJ4cUZOTGxnNlc4R2lUdnJVamtFZ1Q1UEx0T3BKc2lHb0d4dnR1ODDSAXhBVV95cUxQRTVqSkQxZ2dOc09vanFKZlI5NHJVODhsTFNJOTJXTmY3T0lWV0tHTnFvSXhsM2hINTVVMmY3QTRwZGlPZnRpNmFOX1hLb19PV2pubi1pMWlaQ01kcFBld3Jfb3RPVWFscUNaTUFHUUJhMGltcUkyR2Y?oc=5
+- [단독]차은우, 현 소속사 판타지오와 재계약 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xbTJkTnVjZWdXZUVTbmpyNXpSWTdycVJXMG1EdjczLW90UXpZNTRXNlhKSTlDdXdyNFMtUUMzOVhkS3gySV9sVE1kcVlTWjhORmlqSw?oc=5
 - [연예리포트] 어벤져스·듄 예매 182만 장 돌파…연말 극장가 대격돌 (강릉뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTFA2SWVmd0VHY3h2eGwwcWZ2RWJFTU93Zmp4U0hobUwzWWhFd1hyZ1VXLVdMb0JHeU9ZekI4YTA0ajNXNm9uR2pDSjBnZUF0ZmFmdl9hQzdRZWl0OFdnQnJuWmtfZzZTdXhGWUVrTTVOOA?oc=5
 - '틈만나면,' 한효주·유연석 10년 만 재회, 공명, 재출연 여유에 소탈 먹방까지 (www.frame-less.co.kr) https://news.google.com/rss/articles/CBMibkFVX3lxTE5iZHpDZmxoelAwcV82TTNNNHpFQktfa2o1ei10UFZWZk9zUFVmZm9iNDIzOGQ3LXFhV29XdkpmXzdFU3d0UEhORy1iam1ITTIteFN1S3N2dno2OGdvYm9Qdjg3V2w0Nkc4OVVsNERB?oc=5
+- ‘틈만나면,’ 70회 한효주·공명 출연…북촌서 시민들과 미션 (www.diarypoint.com) https://news.google.com/rss/articles/CBMia0FVX3lxTE5uYW9OS2xVb0p6VmNmRXRhSUVHVFFZdWg5VE5pNWNvb0xleGQ2cmo2S1FHeXg2RjFJa2NHOW52RlpzSXA2SHI3aTR6bGxGbHExdjBBSnZHd2xuc2FMS2dqMUhEVGhDdFp0bUx3?oc=5
+- 기안84, 지예은 결혼 소식에 각성… “내 나이가 확 느껴졌다” (‘나혼산’) (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Jbnl4ZVZ2dDBsTzZkTzk4ZDZzaWN4MXJhX1BpUXB1Yk4tbWZDWjY2Vmw2UVh5NGFhaER4eTBUM2IxLUw0VG1PdU5BOUEya0hzSGRpY1ZHYjhZNUxZWVMxbXMzaw?oc=5
 - 장나라표 법정물 시즌2도 통했다…"굿파트너2" 15% 돌파 (라디오코리아) https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsSE90X1AtOU5zX3luQWJSUXhnX2Frb3hWYkpiQ0dPNjd5VGZFU3dMWFFON0REMFJ2THVacTZ1LWx5YnVlVGdDLXFEenUxVWQ1elcxN3Z4RkNCRm9XOVRB?oc=5
 - 이현주 김종현 열애 인정, 전역 후 3년 만의 팬콘서트 바로 다음 날 전해진 소식 : 네이버 블로그 (Naver Blog) https://news.google.com/rss/articles/CBMikAFBVV95cUxNWmZyRnF2YVBxc3BmeXM0S1JvckNPU0FBZkpPc0RVOUhkVlc1QlIxcldoOVlNZk5fd3NtTFRKd0xMbm9EZEpvMzNMNlBEZlN6bDlJMFVIX1pDZVUyNE1JNHJWRzhMTG5zY2NwU3VjX0d4Z3lGNEg5aXEwOEtTM3U1bFQ4NzRFWVhjdWZzUW9XNDc?oc=5
+- 본업 잘하는 전소민, 시청률 3배 견인 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Rdlh2UkdueXBSTmIwUUhyUGF3WExLVENmZGRIdkRIQVZfLV9nYXdUWF8zd1J5T3ZDU0MyMms0c1JsNmdGQ3M2OWt0WW8xU2JMRlAtag?oc=5
 - 양상국 천이슬 열애 "교제한 지 한 달…예쁘게 봐주세요" (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxaWJsV0NNRU40VnpUOUNvTGRHUzE4SXlyVzd3aFVsWUI1cFhTdHhJanB3dFBOQmlIXzdlZjVHdUpqRlVJQTZsdzRQbU9NOFJrV0hsdw?oc=5
 - '놀면 뭐하니?' '95 서울가요제 1부 효과에 자체 최고 시청률 경신, 분당 최고 8.9% (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTFBRLUJvcXJrU2tGWl9QaGdEZXFtRnhXZllCdmlxazU0c19zV0IxaWVFWGVNTWZNT1NHS3YtQnFtWjlIcEFES3lHOXFCZzZ5aG8zYzJVT21nYWM3ZDB6cXVhd0dkcHdDMmZyVENaSDJB?oc=5
 - 코난 성우 “드라마 출연할 때마다 살인사건 일어날 거 같다고..” [RE:뷰] (TV리포트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KUHVrVHRhQTBYMWotRzlpQldteXN3WFFCb1hiMWpHTU5pMTFkek1MT0plVVJmMUdzUGhtZmdOMUg2aEpWUl81TkdINkRTd1JYT0VNTVZuVmxlUjRf0gFiQVVfeXFMT2QxOWdBZFJwYjRUVWs5cGFGVFdBT3FXTkxFUFE0Q2M2WldlYkRtOWstNXp5eUdKMldKVGNVLVhmR0pTUFFDX3VZNWMwVTFhaVprLU5tUlVPenhMUFVOd0k4Q0E?oc=5
@@ -48,8 +53,3 @@
 - 김지수, 프라하서 여행사 운영…“아직 작은 회사” (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE56Umo2TkJ1QzVLZTNTZWY2VzhKeUZPNmhtVGJBRmtHcVdyTy1ROExwSkl6czlQWnpKRWE5T0FGS2NmRFRWYmhURUpDYnlIOVVNaC1HQ0YzajVjZDJYWmtEWlg5RXZzZFB2LU83Vg?oc=5
 - 상금 1억원 걸고 ‘버거전쟁’… 요리 예능에 스포츠 입힌다 (이데일리) https://news.google.com/rss/articles/CBMigAFBVV95cUxQM2FTT3dZWE9YQnVQQ012MWhZOFdxeU05NFpaUXA1WjRJZE9rbEJhLTlTT1lWalU4MWRrVXU4aVB5NXhEc2gza2F3dDBwejBKUDRXbnZmWmxPa1c3X0FHNXlSdzZQZUdkYzlBZHY0ZExSY3loVWNHWUVRTVhFcXBvaQ?oc=5
 - 임바다, 파이널서 '서른즈음에' 선곡...부드러운 음색에 쏟아진 환호 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GS1Z2TUhTSEVvMEpNMlN6a2pLblJMalRVR1FiVmlRSV92ZDJodE5BdlBFNFRjY0pDV19IcDg4U3lqZ25hYnNTNjcyWEdwVFl0Z3diZzFvelFlZkpyTEw2YzI4QkkxUQ?oc=5
-- 예능에서 다시 만나는 한효주와 유연석…공명까지 합류해 북촌에서 특별한 하루 (애니멀플래닛) https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rRm9RRFdBMnJEN3FFZkt3T3BxWFA0U1RYUzBGR2k3VE9VSG1BNnFGYi1rTXR0dE1vNzNvcGdsSVRwd0hmdUpIWTVBamFERE83emt2WV9HTWlFamF6Q0FZVE1n?oc=5
-- [달라지는 것] 출산하면 청약 기회 한 번 더…정부, 결혼 페널티 2차 대책 발표 (베이비뉴스) https://news.google.com/rss/articles/CBMibEFVX3lxTE9CMGJMOU9qcDBseVp3UHFzTFJiQjYtT055bUwweDluRjZSUWVMZVByZzZBT0llVEFiMlFRcWNOMUY0SS1qeUFIRTVCYmdrbkVZT3l3U0JRZUNPa3lBNXpERjIyaHBVeWNVZ3E2MQ?oc=5
-- 김종현 이현주 열애 공식 인정 에이프릴 유니티 거쳐 배우로 변신한 이현주, 올해 새 소속사까지 : 네이버 블로그 (Naver Blog) https://news.google.com/rss/articles/CBMikAFBVV95cUxNVmw3Z1dxa0hkb2ZBOW5aN0F2OUtFVXdYd3RIbVYyUHRUT3RQS3BENV9RX2NzY3IzaVR5MVBuMW8tYnIwVXpCSnZMYVlkaTJLejhUWFRxeWJUVDdJNHh2Z2RUQTR4WjdfQmZYY3lSYlNMdjlTakpqR2huck5LSjdFbDY0SmJkQUJTeUdnSHZGQm0?oc=5
-- 무전기 정체 밝힌 이제훈...조진웅 "무전기 어딨냐고" [두번째 시그널] (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4RVY2TWs3SEpycHlhYkJ6Z25xRC00X1NrTEhfVlROQ21Sd0xBODZOeHgyc0NNdlV0bXRVMTV6UVhWUFFXcG9JM3FlYWMwMVZ4NEkzcnFSLWJxYXYwRkVMS1ZaeGk2QQ?oc=5
-- '두번째 시그널' 김혜수, 임화영 죽음에 충격...서주희 "다 너 때문이야" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnSk42aDNhc3RQRkZ0a3U3NnhfTnM3S1A5bFhSOV9iY3hkZ1VBVmlDUTM0VlZaMFBrNmxIMVJlckhmUzJpQTdWY0d4QjZNakd6UnIzdUN4QUZBTVZHYVBna3pDcGV3Zw?oc=5

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-15 04:08 (한국 시간)
+갱신: 2026-12-15 05:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 30건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈당** (질환·증상, 기사 27건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
@@ -18,6 +18,7 @@
 - **콜레스테롤** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 먹는 법
 
 ## 최근 24시간 건강 소식
+- 현대는 특화매장, 신세계는 상표 출원…백화점들, ‘ 건강 소비’ 시장 ... (etoday.co.kr) https://www.etoday.co.kr/news/view/2660611
 - “빠른 효과보다 장기적 관리 원하는 ‘스킨 롱제비티’ 시대 왔다” (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102190.html
 - 또 화장실?…감자칩·팝콘 즐겨 먹는 아이 ‘이 질환’ 위험 높다 (nongmin.com) https://www.nongmin.com/article/20261214500232
 - 영양제, 많이 먹으면 좋은 줄 알았는데…이 장기에는 치명적 [김효경의... (dailian.co.kr) https://www.dailian.co.kr/news/view/1726957/?sc=Naver
@@ -47,4 +48,3 @@
 - 단양군, 40∼64세 맞춤형 운동 프로그램 마무리 (breaknews.com) http://www.breaknews.com/1259860
 - [똑똑한유통] 오뚜기 푸드 에세이 88편 시상, 동서 식품 오레오 윈터 에... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261214027153075
 - 70세 이상 2,157명 추적…오메가-3 섭취군 노화 지연 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3781789
-- 파스타 먹으면 빨리 늙는다고? 노화 앞당기는 음식 7가지 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71424

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:08:27.892995+09:00",
+ "updated": "2026-12-14T20:08:41.437563+09:00",
  "topics": [
   {
    "name": "김장",
@@ -7,6 +7,24 @@
    "count": 220,
    "angles": [],
    "items": [
+    {
+     "title": "\"이게 내 스타일\" 풍자, ' 김장 시어머니' 사전 차단",
+     "link": "http://www.osen.co.kr/article/G1112923347",
+     "t": "2026-12-14T19:43:00+09:00",
+     "by": "osen.co.kr"
+    },
+    {
+     "title": "강서구, 대한항공씨앤디서비스로부터 김장 김치 10kg 220상자 전달 받아...",
+     "link": "https://www.cnbizm.com/news/articleView.html?idxno=324855",
+     "t": "2026-12-14T19:42:00+09:00",
+     "by": "cnbizm.com"
+    },
+    {
+     "title": "포항지청·범죄예방 포항지역협의회, 22년째 사랑의 김장 나눔",
+     "link": "https://www.dkilbo.com/news/articleView.html?idxno=564476",
+     "t": "2026-12-14T19:10:00+09:00",
+     "by": "dkilbo.com"
+    },
     {
      "title": "[현장속으로]불경기에 바이러스까지…' 김장 철 대목' 사라진 전통시장",
      "link": "https://www.namdonews.com/news/articleView.html?idxno=932327",
@@ -18,31 +36,13 @@
      "link": "https://sjbnews.com/news/news.php?number=895286",
      "t": "2026-12-14T18:51:00+09:00",
      "by": "sjbnews.com"
-    },
-    {
-     "title": "스마일게이트, '이클립스' 이용자 100명과 김장 봉사... 김치 600포기 성...",
-     "link": "https://gamefocus.co.kr/detail.php?number=181273",
-     "t": "2026-12-14T18:34:00+09:00",
-     "by": "gamefocus.co.kr"
-    },
-    {
-     "title": "스마일게이트 '이클립스', 서비스 100일 기념 이용자와 김장 봉사",
-     "link": "https://zdnet.co.kr/view/?no=20261214170945",
-     "t": "2026-12-14T18:30:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "스마일게이트, '이클립스' 100일 기념 김장 봉사…이용자 100명 참여",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722445",
-     "t": "2026-12-14T18:28:00+09:00",
-     "by": "digitaltoday.co.kr"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 60,
+   "count": 59,
    "angles": [
     "주의",
     "절약"
@@ -198,6 +198,48 @@
    ]
   },
   {
+   "name": "보일러",
+   "kind": "계절 살림",
+   "count": 6,
+   "angles": [
+    "주의",
+    "절약",
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "자생한방병원, 취약계층에 친환경 보일러 무상 교체 지원",
+     "link": "https://sports.donga.com/life/article/all/20261214/135199694/1",
+     "t": "2026-12-14T20:07:00+09:00",
+     "by": "sports.donga.com"
+    },
+    {
+     "title": "난방 비 아끼려다 수리비 폭탄... 겨울철 보일러 동파 주의",
+     "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452251",
+     "t": "2026-12-14T16:02:00+09:00",
+     "by": "jeonmin.co.kr"
+    },
+    {
+     "title": "보일러가 100대 브랜드 40위…귀뚜라미, 난방 경쟁의 축을 옮겼다",
+     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294446",
+     "t": "2026-12-14T10:46:00+09:00",
+     "by": "goodkyung.com"
+    },
+    {
+     "title": "[위키꿀팁] 보일러 '외출' 누르기 전 설명서를 펼쳐 보세요… 난방비 가 ...",
+     "link": "https://www.wikitree.co.kr/articles/1182881",
+     "t": "2026-12-13T20:40:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "자생의료재단, 서울 노원·양천구 어르신 겨울나기 지원…노후 보일러 ...",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216322",
+     "t": "2026-12-13T19:54:00+09:00",
+     "by": "thefirstmedia.net"
+    }
+   ]
+  },
+  {
    "name": "가습기",
    "kind": "계절 살림",
    "count": 5,
@@ -232,48 +274,6 @@
      "link": "https://www.ppss.kr/news/articleView.html?idxno=326224",
      "t": "2026-12-11T21:37:00+09:00",
      "by": "ppss.kr"
-    }
-   ]
-  },
-  {
-   "name": "보일러",
-   "kind": "계절 살림",
-   "count": 5,
-   "angles": [
-    "주의",
-    "절약",
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "난방 비 아끼려다 수리비 폭탄... 겨울철 보일러 동파 주의",
-     "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452251",
-     "t": "2026-12-14T16:02:00+09:00",
-     "by": "jeonmin.co.kr"
-    },
-    {
-     "title": "보일러가 100대 브랜드 40위…귀뚜라미, 난방 경쟁의 축을 옮겼다",
-     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294446",
-     "t": "2026-12-14T10:46:00+09:00",
-     "by": "goodkyung.com"
-    },
-    {
-     "title": "[위키꿀팁] 보일러 '외출' 누르기 전 설명서를 펼쳐 보세요… 난방비 가 ...",
-     "link": "https://www.wikitree.co.kr/articles/1182881",
-     "t": "2026-12-13T20:40:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "자생의료재단, 서울 노원·양천구 어르신 겨울나기 지원…노후 보일러 ...",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216322",
-     "t": "2026-12-13T19:54:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "\"10분씩 트는 보일러, 손발 시려요\"…재개발 앞둔 쪽방촌 겨울나기",
-     "link": "https://www.news1.kr/society/general-society/6384304",
-     "t": "2026-12-12T07:00:00+09:00",
-     "by": "news1.kr"
     }
    ]
   },
@@ -397,6 +397,34 @@
    ]
   },
   {
+   "name": "곰팡이",
+   "kind": "청소·세탁",
+   "count": 3,
+   "angles": [
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "잦은 비에 딸기 잿빛 곰팡이 병·꽃 곰팡이 병 주의… 하우스 습도 관리 중...",
+     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72598",
+     "t": "2026-12-14T19:48:00+09:00",
+     "by": "youngnong.co.kr"
+    },
+    {
+     "title": "곰팡이 에 녹까지⋯발길 돌린 키즈 풀빌라 이용객",
+     "link": "https://www.ilyosisa.co.kr/news/article.html?no=259569",
+     "t": "2026-12-14T13:24:00+09:00",
+     "by": "ilyosisa.co.kr"
+    },
+    {
+     "title": "1년 만에 꺼낸 가습기, 속엔 곰팡이 ·세균 배양소?…물부터 채우지 마세...",
+     "link": "https://www.khan.co.kr/article/202612120800011",
+     "t": "2026-12-12T08:00:00+09:00",
+     "by": "khan.co.kr"
+    }
+   ]
+  },
+  {
    "name": "절약",
    "kind": "생활비·절약",
    "count": 3,
@@ -421,26 +449,6 @@
      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003155",
      "t": "2026-12-12T06:30:00+09:00",
      "by": "it.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "곰팡이",
-   "kind": "청소·세탁",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "곰팡이 에 녹까지⋯발길 돌린 키즈 풀빌라 이용객",
-     "link": "https://www.ilyosisa.co.kr/news/article.html?no=259569",
-     "t": "2026-12-14T13:24:00+09:00",
-     "by": "ilyosisa.co.kr"
-    },
-    {
-     "title": "1년 만에 꺼낸 가습기, 속엔 곰팡이 ·세균 배양소?…물부터 채우지 마세...",
-     "link": "https://www.khan.co.kr/article/202612120800011",
-     "t": "2026-12-12T08:00:00+09:00",
-     "by": "khan.co.kr"
     }
    ]
   },
@@ -617,6 +625,22 @@
      "link": "https://www.news1.kr/industry/general-industry/6384284",
      "t": "2026-12-12T06:30:00+09:00",
      "by": "news1.kr"
+    }
+   ]
+  },
+  {
+   "name": "환기",
+   "kind": "계절 살림",
+   "count": 1,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "[건강꿀팁] 손 씻기와 '환기'를 챙기세요, 요리·샤워·모임 뒤 짧게 열...",
+     "link": "https://www.wikitree.co.kr/articles/1183166",
+     "t": "2026-12-14T19:12:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   }

@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-15T16:08:34.050868+09:00",
+ "updated": "2026-12-15T17:08:27.755215+09:00",
  "hot": [
-  {
-   "name": "셀토스",
-   "count": 6,
-   "prev": 0,
-   "rise": 1,
-   "moto": false,
-   "why": []
-  },
   {
    "name": "넥쏘",
    "count": 6,
@@ -18,14 +10,38 @@
    "why": []
   },
   {
+   "name": "셀토스",
+   "count": 5,
+   "prev": 0,
+   "rise": 1,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "CBR",
-   "count": 3,
+   "count": 4,
    "prev": 0,
    "rise": -28,
    "moto": true,
    "why": [
     "출시"
    ]
+  },
+  {
+   "name": "GV80",
+   "count": 3,
+   "prev": 0,
+   "rise": 2,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "EX30",
+   "count": 3,
+   "prev": 0,
+   "rise": -4,
+   "moto": false,
+   "why": []
   },
   {
    "name": "GV90",
@@ -36,26 +52,10 @@
    "why": []
   },
   {
-   "name": "EX30",
-   "count": 2,
-   "prev": 0,
-   "rise": -4,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "아이오닉 5",
    "count": 2,
    "prev": 1,
    "rise": -5,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "A6",
-   "count": 2,
-   "prev": 1,
-   "rise": 2,
    "moto": false,
    "why": []
   },

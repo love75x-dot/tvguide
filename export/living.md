@@ -1,9 +1,9 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-15 16:08 (한국 시간)
+갱신: 2026-12-15 17:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 273건)
-- **난방** (계절 살림, 기사 72건) · 많이 다룬 방향: 주의, 절약, 추천
-- **전기요금** (생활비·절약, 기사 25건) · 많이 다룬 방향: 절약
+- **김장** (계절 살림, 기사 283건)
+- **난방** (계절 살림, 기사 75건) · 많이 다룬 방향: 주의, 절약, 추천
+- **전기요금** (생활비·절약, 기사 26건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 19건)
 - **에너지바우처** (생활비·절약, 기사 8건)
 - **동파** (계절 살림, 기사 7건) · 많이 다룬 방향: 주의, 절약
@@ -33,23 +33,23 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
-- 전기안전공사, 전북 취약계층 650가구에 김치 3.25톤 전달 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514390
-- 의정부시 '통일 김장 담그기'…북한이탈주민 100가구에 김치 전달 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3782809
-- 경기도교육청, 전기요금 부과체계 개선해 연간 17억4000만원 절감 추진... (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612151444496697d94aa4ada6_12
-- 구리시, 상·하수도 요금 인상 확정 (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=245462
-- 삼성전자, 한파에도 빨래 걱정 끝…AI 가전으로 겨울 옷 깨끗하게 관리 (hankyung.com) https://www.hankyung.com/article/2026121501891
-- 경남은행, 울산시에 6000만원 상당 김장 김치 기탁 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=571239
-- 신세계디에프, 임직원 김장 봉사…지역 복지기관에 김치 3055포기 기부 (dailysmart.co.kr) http://www.dailysmart.co.kr/news/articleView.html?idxno=134160
-- 구리시, 22년 동결 수도요금 손질…가계 부담 월 7130원 늘어 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7198907
-- 고려아연 온산제련소, 울산 장애인복지시설서 김장 봉사 실시 (fetv.co.kr) https://www.fetv.co.kr/news/articleView.html?idxno=315402
-- 고려아연 온산제련소, 수연재활원서 울산시와 김장 봉사활동 나서 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3782771
-- 홍천군, 숲 가꾸기 부산물로 취약계층 겨울 난방 지원 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612150201
-- 대구 북구 어르신 400가구에 떡국떡·김·달걀 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1028366
-- 살림시대, 섬유 얼룩 관리 제품 '얼룩싹 폼브러쉬' 출시…살균·탈취·케... (thebilliards.kr) https://www.thebilliards.kr/news/articleView.html?idxno=32790
-- 경기 1인가구 182만3천 가구 전국 최다…비중은 최저 (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044236
-- 세탁 바구니 안에 숨겨둔 뜻밖의 물건…국세청도 '깜짝' (wowtv.co.kr) https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612150083&t=NNv
-- 日 연말소비 양극화…젊은 부자는 명품, 중산층은 생활비 (mk.co.kr) https://www.mk.co.kr/article/12234695
-- 전기차 사용후 배터리, ESS로 재사용...제주 일반 가정 난방 에 활용 (m-economynews.com) https://www.m-economynews.com/news/article.html?no=74437
-- [월드 플러스] 가구 매장서 열린 이색 마라톤 대회 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739281&ref=A
-- FIU, 내년 자금 세탁 방지 위험기반감독 강화 (seoulfn.com) https://www.seoulfn.com/news/articleView.html?idxno=645873
-- 구리시, 수도·하수도 요금 내년부터 오른다 (mt.co.kr) https://www.mt.co.kr/policy/2026/12/15/2026121515165388124
+- [취재기사] 아산시, 482억원 투입 배방 침수 예방사업 완료…생활안전 ... (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=333798
+- [포토 직썰] 김장 으로 전하는 겨울 온기…고려아연, 장애인 복지시설 봉... (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=157099
+- 18일까지…알리익스프레스에서 최대 '60%' 싸게 사는 방법 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183477
+- 신세계디에프 김장 봉사 김치 3055포기 기부 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3087095
+- 경기도교육청, 학교 전기요금 줄인다…연간 17억원 절감 추진 (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=923812
+- 양주시, 10만 가구 공동주택 현장 실태감사 확대 …‘감사 전담팀’도 ... (kukinews.com) https://www.kukinews.com/article/view/kuk202612150168?mtm_campaign=naver
+- 도루코, 주방 용품 색상 다변화…‘웨이브온 크림라떼’ 출시 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612150239
+- 한화이글스, 지역사회와 온기 나눠…'수어교육· 김장 봉사' (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2320942
+- 과수 보호부터 건물 단열· 난방 까지… 온도 관리 기술 고도화 (pressman.kr) https://www.pressman.kr/news/articleView.html?idxno=104988
+- 화순지역자활센터, 참전유공자 60가구에 김장 김치 전달…9개 기업 후원 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=2026121516423864546d16d784a7_7
+- 가구당 차량 늘지만 아파트 주차공간 부족…지방 주차난 심화 우려 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=20261215165152297167191f6c6e_12
+- 영암 삼호농협, ‘사랑의 김장 나눔 행사’ 실시 (nongmin.com) https://www.nongmin.com/article/20261215500434
+- 여수농협, ‘2026년 사랑의 김장 김치·쌀 나눔 행사’ (nongmin.com) https://www.nongmin.com/article/20261215500430
+- 전북도 산후건강 관리비 20만→30만 원…정신건강의학과도 사용 (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158305
+- [게시판] 신세계디에프, 지역사회에 김장 김치 3천여포기 전달 (yna.co.kr) https://www.yna.co.kr/view/AKR20261215156700030?input=1195m
+- 한국전력 경남본부, 에너지절약 우수 아파트 시상식 (newsis.com) https://www.newsis.com/view/NISX20261215_0003910089
+- 대구경북양돈농협, 도농상생 김장 나눔 (chukkyung.co.kr) https://www.chukkyung.co.kr/news/articleView.html?idxno=84256
+- 화순군, ' 김장 김치에 담은 겨울 온정'... 이양면 민관이 건넨 따뜻한 손... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=519886
+- 전남광주 냉· 난방 비 지원금 3년간 353억 미사용 (mdilbo.com) http://www.mdilbo.com/detail/c3QycN/761414
+- 대구 수성2·3가동 김장 330㎏···66가구에 한 상자씩 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1028382

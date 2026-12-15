@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-16T05:08:38.539215+09:00",
- "ended": [],
+ "updated": "2026-12-16T06:10:54.337429+09:00",
+ "ended": [
+  "오늘N"
+ ],
  "articles": [
+  {
+   "title": "오늘N 맛집 소개, 간장게장·양념게장·꽃게탕 '꽃게 삼총사'…주요 특...",
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636420",
+   "t": "2026-12-15T17:56:00+09:00",
+   "show": "오늘N",
+   "by": "cbci.co.kr"
+  },
+  {
+   "title": "' 오늘N ' 강화도 간장게장·양념게장·꽃게탕 맛집",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301314",
+   "t": "2026-12-15T13:50:00+09:00",
+   "show": "오늘N",
+   "by": "topstarnews.net"
+  },
   {
    "title": "오세득 셰프, 연말 홈파티 \"대하 감바스\" 레시피 공개",
    "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251570",
@@ -25,6 +41,16 @@
   }
  ],
  "dishes": [
+  {
+   "name": "꽃게탕",
+   "count": 2,
+   "shows": [
+    "오늘N"
+   ],
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636420",
+   "title": "오늘N 맛집 소개, 간장게장·양념게장·꽃게탕 '꽃게 삼총사'…주요 특...",
+   "t": "2026-12-15T17:56:00+09:00"
+  },
   {
    "name": "오리만두",
    "count": 1,

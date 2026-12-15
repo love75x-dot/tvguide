@@ -1,16 +1,28 @@
 {
- "updated": "2026-12-16T05:08:38.539215+09:00",
+ "updated": "2026-12-16T06:10:54.337429+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 35,
+   "count": 37,
    "angles": [
     "에 좋은",
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "‘단순 감기인 줄 알았는데…’ 영유아엔 독감 보다 위험한 ‘RSV’",
+     "link": "https://www.kukinews.com/article/view/kuk202612150231?mtm_campaign=naver",
+     "t": "2026-12-16T06:02:00+09:00",
+     "by": "kukinews.com"
+    },
+    {
+     "title": "[헬스&라이프] 독감 이어 RSV 입원환자 폭증…겨울철 호흡기 감염병 동...",
+     "link": "https://www.ddaily.co.kr/page/view/2026121514420601697",
+     "t": "2026-12-16T06:01:00+09:00",
+     "by": "ddaily.co.kr"
+    },
     {
      "title": "강원 겨울철 독감·코로나 유행 여전한데⋯일반인 백신접종 수급 일부 ...",
      "link": "https://www.kwnews.co.kr/article/20261215501492",
@@ -28,29 +40,17 @@
      "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1557615",
      "t": "2026-12-15T19:32:00+09:00",
      "by": "knnews.co.kr"
-    },
-    {
-     "title": "대전 독감 의심환자 전 연령층 전국 평균 상회…고령층도 확산",
-     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2321024",
-     "t": "2026-12-15T18:46:00+09:00",
-     "by": "daejonilbo.com"
-    },
-    {
-     "title": "대구 독감 의심 환자 비율 5주 새 두 배 넘어",
-     "link": "https://news.skbroadband.com/news/articleView.html?idxno=246077",
-     "t": "2026-12-15T18:00:00+09:00",
-     "by": "skbroadband.com"
     }
    ]
   },
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 33,
+   "count": 32,
    "angles": [
-    "효능",
     "에 좋은",
     "부작용",
+    "효능",
     "먹는 법"
    ],
    "items": [
@@ -334,44 +334,6 @@
    ]
   },
   {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 10,
-   "angles": [],
-   "items": [
-    {
-     "title": "[건강칼럼] 당신의 '혈압'은 안녕하십니까?",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1435739",
-     "t": "2026-12-15T16:14:00+09:00",
-     "by": "daily.hankooki.com"
-    },
-    {
-     "title": "[메디컬금강]\"당신의 혈압은 안녕하십니까\"… 고혈압 아는 만큼 보인다",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199663",
-     "t": "2026-12-15T15:08:00+09:00",
-     "by": "ggilbo.com"
-    },
-    {
-     "title": "[의학칼럼] 추위에 오르는 혈압…겨울철 뇌졸중 증상 놓치지 말아야",
-     "link": "https://gg.newdaily.co.kr/site/data/html/2026/12/15/2026121550245.html",
-     "t": "2026-12-15T14:44:00+09:00",
-     "by": "gg.newdaily.co.kr"
-    },
-    {
-     "title": "임신 후기 전쟁 겪은 산모의 자녀, 17세 때 이완기 혈압 평균 3.16㎜Hg 높...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631628",
-     "t": "2026-12-15T14:00:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "겨울철 높아지는 혈압, 정기적인 건강검진 통한 고혈압 조기 발견 중요",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145541",
-     "t": "2026-12-15T10:44:00+09:00",
-     "by": "medisobizanews.com"
-    }
-   ]
-  },
-  {
    "name": "당뇨",
    "kind": "질환·증상",
    "count": 9,
@@ -406,6 +368,44 @@
      "link": "https://kormedi.com/?p=2924285",
      "t": "2026-12-14T19:02:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [],
+   "items": [
+    {
+     "title": "[건강칼럼] 당신의 '혈압'은 안녕하십니까?",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1435739",
+     "t": "2026-12-15T16:14:00+09:00",
+     "by": "daily.hankooki.com"
+    },
+    {
+     "title": "[메디컬금강]\"당신의 혈압은 안녕하십니까\"… 고혈압 아는 만큼 보인다",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199663",
+     "t": "2026-12-15T15:08:00+09:00",
+     "by": "ggilbo.com"
+    },
+    {
+     "title": "[의학칼럼] 추위에 오르는 혈압…겨울철 뇌졸중 증상 놓치지 말아야",
+     "link": "https://gg.newdaily.co.kr/site/data/html/2026/12/15/2026121550245.html",
+     "t": "2026-12-15T14:44:00+09:00",
+     "by": "gg.newdaily.co.kr"
+    },
+    {
+     "title": "임신 후기 전쟁 겪은 산모의 자녀, 17세 때 이완기 혈압 평균 3.16㎜Hg 높...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631628",
+     "t": "2026-12-15T14:00:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "겨울철 높아지는 혈압, 정기적인 건강검진 통한 고혈압 조기 발견 중요",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145541",
+     "t": "2026-12-15T10:44:00+09:00",
+     "by": "medisobizanews.com"
     }
    ]
   },
@@ -653,6 +653,46 @@
    ]
   },
   {
+   "name": "탈모",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "GLP-1 체중 감량 시대, 탈모 연관성 및 올바른 모발 관리법은",
+     "link": "https://www.pharmnews.com/news/articleView.html?idxno=308857",
+     "t": "2026-12-16T06:00:00+09:00",
+     "by": "pharmnews.com"
+    },
+    {
+     "title": "한독, 굴려 바르는 남성형 탈모 치료제 '모두나롤' 출시",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612140243",
+     "t": "2026-12-14T17:36:00+09:00",
+     "by": "sentv.co.kr"
+    },
+    {
+     "title": "제약업계 '탈모 화장품' 경쟁…효과 검증은 '글쎄요'",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124105",
+     "t": "2026-12-14T15:20:00+09:00",
+     "by": "4th.kr"
+    },
+    {
+     "title": "한독, 굴려 바르는 탈모 치료제 '모두나롤' 출시",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2504004",
+     "t": "2026-12-14T13:59:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
+    {
+     "title": "강스템바이오텍, 모낭 오가노이드 특허 확보…탈모 치료제 개발 시장 공...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01787606645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-14T10:02:00+09:00",
+     "by": "edaily.co.kr"
+    }
+   ]
+  },
+  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 4,
@@ -747,40 +787,6 @@
      "link": "https://www.segye.com/newsView/20261213502659?OutUrl=naver",
      "t": "2026-12-13T09:21:00+09:00",
      "by": "segye.com"
-    }
-   ]
-  },
-  {
-   "name": "탈모",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "한독, 굴려 바르는 남성형 탈모 치료제 '모두나롤' 출시",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612140243",
-     "t": "2026-12-14T17:36:00+09:00",
-     "by": "sentv.co.kr"
-    },
-    {
-     "title": "제약업계 '탈모 화장품' 경쟁…효과 검증은 '글쎄요'",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124105",
-     "t": "2026-12-14T15:20:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "한독, 굴려 바르는 탈모 치료제 '모두나롤' 출시",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2504004",
-     "t": "2026-12-14T13:59:00+09:00",
-     "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "강스템바이오텍, 모낭 오가노이드 특허 확보…탈모 치료제 개발 시장 공...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01787606645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-14T10:02:00+09:00",
-     "by": "edaily.co.kr"
     }
    ]
   },
@@ -895,6 +901,34 @@
    ]
   },
   {
+   "name": "폐암",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "[굿클리닉] 초기 폐암, 무증상으로 넘어가…고령층·흡연자 꾸준히 검진...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01239846645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-16T05:42:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "류마티스관절염 환자, 폐암 진단 후 항류마티스제 사용과 3년 사망 위험...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631664",
+     "t": "2026-12-15T13:10:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "폐암 5년 생존 후에도 CT 검사…사망률 34% 낮아",
+     "link": "http://www.bokuennews.com/news/article.html?no=288605",
+     "t": "2026-12-13T21:38:00+09:00",
+     "by": "bokuennews.com"
+    }
+   ]
+  },
+  {
    "name": "피로",
    "kind": "질환·증상",
    "count": 3,
@@ -919,6 +953,29 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402140.html",
      "t": "2026-12-14T18:31:00+09:00",
      "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "결핵",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "기침·가래 없이 찾아오는 노년 결핵… 생로병사의 비밀, 숨겨진 위험과...",
+     "link": "https://www.lecturernews.com/news/articleView.html?idxno=215458",
+     "t": "2026-12-16T05:56:00+09:00",
+     "by": "lecturernews.com"
+    },
+    {
+     "title": "포천시보건소, 겨울철 결핵 예방 위해 정기검진과 생활수칙 실천 당부",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2031263",
+     "t": "2026-12-15T14:10:00+09:00",
+     "by": "m-i.kr"
     }
    ]
   },
@@ -983,48 +1040,6 @@
      "link": "http://www.medical-tribune.co.kr/news/articleView.html?idxno=216326",
      "t": "2026-12-14T15:10:00+09:00",
      "by": "medical-tribune.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "폐암",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "류마티스관절염 환자, 폐암 진단 후 항류마티스제 사용과 3년 사망 위험...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631664",
-     "t": "2026-12-15T13:10:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "폐암 5년 생존 후에도 CT 검사…사망률 34% 낮아",
-     "link": "http://www.bokuennews.com/news/article.html?no=288605",
-     "t": "2026-12-13T21:38:00+09:00",
-     "by": "bokuennews.com"
-    }
-   ]
-  },
-  {
-   "name": "홍삼",
-   "kind": "영양제",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "[요즘신상] 홍삼은 통째로 갈아 넣고 액상 단백질은 요리로 변신… 겨울...",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457847",
-     "t": "2026-12-16T00:26:00+09:00",
-     "by": "newscj.com"
-    },
-    {
-     "title": "간편하게 챙기는 겨울철 건강 관리…정관장, 홍삼 100% 스틱 출시",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142165",
-     "t": "2026-12-14T10:22:00+09:00",
-     "by": "e-science.co.kr"
     }
    ]
   }

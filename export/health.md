@@ -1,16 +1,16 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-16 05:08 (한국 시간)
+갱신: 2026-12-16 06:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 35건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **혈당** (질환·증상, 기사 33건) · 많이 다룬 방향: 효능, 에 좋은, 부작용, 먹는 법
+- **독감** (질환·증상, 기사 37건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **혈당** (질환·증상, 기사 32건) · 많이 다룬 방향: 에 좋은, 부작용, 효능, 먹는 법
 - **고혈압** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **유방암** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용
 - **감기** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용
 - **단백질** (영양제, 기사 14건) · 많이 다룬 방향: 효능, 먹는 법
 - **치매** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **다이어트** (운동·생활, 기사 11건) · 많이 다룬 방향: 효능, 에 좋은
-- **혈압** (질환·증상, 기사 10건)
 - **당뇨** (질환·증상, 기사 9건)
+- **혈압** (질환·증상, 기사 9건)
 - **우유** (식품·제철, 기사 8건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
 - **허리디스크** (질환·증상, 기사 8건) · 많이 다룬 방향: 효능
 - **대장암** (질환·증상, 기사 6건)
@@ -18,6 +18,19 @@
 - **걷기** (운동·생활, 기사 5건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 
 ## 최근 24시간 건강 소식
+- ‘단순 감기인 줄 알았는데…’ 영유아엔 독감 보다 위험한 ‘RSV’ (kukinews.com) https://www.kukinews.com/article/view/kuk202612150231?mtm_campaign=naver
+- [헬스&라이프] 독감 이어 RSV 입원환자 폭증…겨울철 호흡기 감염병 동... (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121514420601697
+- 기술 있으면 뭐하나, 만들 공장이 없는데 [K암백신 골든타임②] (dailian.co.kr) https://www.dailian.co.kr/news/view/1727653/?sc=Naver
+- GLP-1 체중 감량 시대, 탈모 연관성 및 올바른 모발 관리법은 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=308857
+- 한국에자이 알츠하이머병 치료제 레켐비(上) (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3018981
+- 건강실천지원금 약국 사용은 추후 검토…공단 특사경 31명 수사체계 구... (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551473
+- 기침·가래 없이 찾아오는 노년 결핵… 생로병사의 비밀, 숨겨진 위험과... (lecturernews.com) https://www.lecturernews.com/news/articleView.html?idxno=215458
+- 국산 CAR-T 급여 시대...소아 급성골수성백혈병 치료제 개발 과제 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=308972
+- 운동 후 사우나·냉수욕, 몸속 변화는?…2030 셀럽들의 떠오르는 관리 법 (segye.com) https://www.segye.com/newsView/20261210516531?OutUrl=naver
+- 뇌졸중 고령화·동반 질환 증가 불구 '사망률 감소' (dailymedi.com) https://dailymedi.com/news/news_view.php?wr_id=943699
+- 건보공단, 다제약물관리 급여화·건강생활실천지원금 약국 사용 검토 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3018933
+- 에너지드링크 속 '타우린', 운동 할 때 도움 될까? (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551442
+- [굿클리닉] 초기 폐암, 무증상으로 넘어가…고령층·흡연자 꾸준히 검진... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01239846645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 목둘레로 보는 치매 위험…‘이런’ 노년 남성, 발병 가능성 4배 높다 (nongmin.com) https://www.nongmin.com/article/20261214500696
 - '3세대 치료제' 디지털 치료기기, 효과 다음 관문은[핫쿨기술] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01167686645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - "합병증 위험 큰 비만 환자에겐 건강보험으로 비만치료제 지원을" (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121116460003758?did=NA
@@ -35,16 +48,3 @@
 - 강원 겨울철 독감·코로나 유행 여전한데⋯일반인 백신접종 수급 일부 ... (kwnews.co.kr) https://www.kwnews.co.kr/article/20261215501492
 - 권역심뇌혈관 질환 센터 '15→17곳' 확대 추진…강릉아산병원 지정 여부 ... (kado.net) https://www.kado.net/news/articleView.html?idxno=2091746
 - 청소년 중독·복지분야 위법행위 대응 연구 …대구시의회 ‘리셋랩’ 착... (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612160001
-- 광진구, 겨울철 이동노동자의 건강 과 안전을 지키기 위해 쉼터 운영시간... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=324971
-- 치료 목표가 달라진다…패러다임 바꾸는 신약·복합제 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3018988
-- “한국인들 너무 안 마신다”…WHO 권장량 한참 못 미치는 ‘물 섭취량... (sedaily.com) https://www.sedaily.com/article/20127162?ref=naver
-- 소비기한 지난 식품 , QR로 걸러낸다…박용갑 '푸드QR' 법제화 추진 (betanews.net) https://www.betanews.net/article/view/beta202612150187
-- 근골격계 질환 예방 , 맞춤형 관리 확대 (fsnews.co.kr) http://www.fsnews.co.kr/news/articleView.html?idxno=62957
-- 부산시, 문화·건강·데이터 혁신…미래도시 경쟁력 높인다 (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=91570
-- 릴리 '파운다요', 美 당뇨병 적응증 확대…경구용 GLP-1 시장 공략 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=308980
-- 식후 혈당 올렸으니 무조건 나쁜 음식? 연속 혈당 측정기 수치에 휘둘리지... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/15/2026121502604.html
-- 남해군, 건강증진사업 표창 수상 '3관왕' (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601038
-- “살과 부기 쏙쏙 빠진다”… 의사가 극찬한 ‘최고의 음식 조합’ (kormedi.com) https://kormedi.com/?p=2925401
-- 셀트리온, 글로벌 두드러기 포럼서 '옴리클로' 연구 결과 발표 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364438
-- “치매 위험 낮추는 과일 따로 있다”…전문가가 권장한 일주일 섭취 량 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512617
-- 충남연구원, 실내공기질 기준 재설정 제안…실측 자료·시설 특성 반영 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3783183

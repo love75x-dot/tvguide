@@ -1,26 +1,26 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-15 19:08 (한국 시간)
+갱신: 2026-12-15 20:10 (한국 시간)
 ## 지금 자동차 이슈
-1. **전기차** (언론사 66곳)
-   - 수입 전기차 주력층 '수도권 40대'···10명 중 8명 재구매 의향 http://www.enewstoday.co.kr/news/articleView.html?idxno=2504762
-   - 전기차 130만대 눈앞…정부, 보급 넘어 '산업기반'도 챙긴다 https://www.electimes.com/news/articleView.html?idxno=376100
-   - "한번 전기차 타면 다음 차도 전기차 "…재구입 의향 70%대 https://www.news2day.co.kr/article/20261215500271
+1. **전기차** (언론사 61곳)
+   - 차량용 승강기로만 연결된 지하주차장, 전기차 충전기 설치 제한 추진 https://www.electimes.com/news/articleView.html?idxno=376102
+   - 한국앤컴퍼니, 전기차 보조 배터리로 북미 신차 시장 공략 http://www.biztribune.co.kr/news/articleView.html?idxno=364420
+   - 전기차 배터리 갈아끼우는 中…韓은 '구독'으로 부담 낮춘다 https://www.edaily.co.kr/News/Read?newsId=04565766645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 2. **현대차** (언론사 42곳)
    - 현대차, 광주 빛그린산단에 자율주행 연구개발 거점 마련 http://www.kwangju.co.kr/article.php?aid=1797327900806353279
    - 무뇨스 현대차 사장 " 신차 ·개선 모델 100종 이상 출시 " https://www.econovill.com/news/articleView.html?idxno=760967
    - [이코노픽] 현대차, 세계기록까지 갈아치웠지만…대중화 위해선? https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739368&ref=A
-3. **자율주행** (언론사 29곳)
-   - 현대차, 광주 빛그린산단에 자율주행 연구개발 거점 마련 http://www.kwangju.co.kr/article.php?aid=1797327900806353279
-   - 자율주행 운송의 경제성…화물은 연료비, 여객은 관제 효율 https://kidd.co.kr/news/248500
-   - 운전석 빈 자율주행 택시 타봤더니…생각보다 '능숙' https://biz.sbs.co.kr/article_hub/20000352972?division=NAVER
-4. **투자** (언론사 30곳)
+3. **자율주행** (언론사 32곳)
+   - 카카오모빌리티, 엔비디아·뉴립스 자율주행 AI 대회서 우승 https://www.sentv.co.kr/article/view/sentv202612150254
+   - 돌발 상황 읽는 자율주행 AI…카카오모빌리티, 글로벌 대회 1위 https://www.ddaily.co.kr/page/view/2026121517464247538
+   - 집 앞엔 자율주행 차, 병원에선 장기 출력…미리 가본 AI 도시 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739513&ref=A
+4. **배터리** (언론사 30곳)
+   - 한국앤컴퍼니, 美 슬레이트 오토 첫 12V 배터리 공급 https://www.donga.com/news/Economy/article/all/20261215/135207056/2
+   - 한국앤컴퍼니, 전기차 보조 배터리로 북미 신차 시장 공략 http://www.biztribune.co.kr/news/articleView.html?idxno=364420
+   - 전기차 배터리 갈아끼우는 中…韓은 '구독'으로 부담 낮춘다 https://www.edaily.co.kr/News/Read?newsId=04565766645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+5. **투자** (언론사 29곳)
    - LG이노텍, 반도체 기판에 3조원 투자… AI 시대 새 성장축 키운다 http://www.biztribune.co.kr/news/articleView.html?idxno=364463
    - 李 “G20 다시 위대하게, 3대 메가 과감 투자”… 트럼프 “베리 나이스... https://www.kmib.co.kr/article/20261215501839
    - LG이노텍 문혁수號, 반도체 기판에 3조원 투자…국내·베트남 생산 확대 https://www.seoultimes.news/news/article.html?no=2000103568
-5. **배터리** (언론사 30곳)
-   - 한국앤컴퍼니, 美 슬레이트 전기 픽업트럭에 배터리 공급 http://autotimes.co.kr/detail.php?number=690395&thread=27
-   - [인터뷰] 연순화 책임연구원 "폭발 위험 없는 장주기 배터리로 재생에너... https://www.ajunews.com/view/20261214231106364
-   - 한국산 부품 한숨 돌렸지만… EU 배터리 현지화 고민 큰 현대차 https://www.asiatoday.co.kr/kn/view.php?key=20261216010006385
 6. **로봇** (언론사 18곳)
    - 로봇 스스로 이동하며 촬영 ‘토마토’ 수확과 출하 의사결정 돕는다 https://sjbnews.com/news/news.php?number=895508
    - 상인 떠난 전통시장, AI 로봇이 밤 지킨다 http://www.4th.kr/news/articleView.html?idxno=2124245
@@ -43,89 +43,89 @@
 - CBR: out 2026-12-15 — "500cc급 직렬 4기통 매력"… 혼다 , 'CB500·CBR500R' 국내 출시
 
 ## 지금 오토바이 이슈
-1. **분신 시도** (언론사 23곳)
+1. **분신 시도** (언론사 19곳)
    - ‘배달 오토바이 출입 제한’ 청담동 아파트서 50대 노동자 분신 시도 https://www.segye.com/newsView/20261215517135?OutUrl=naver
    - 오토바이 막으려 통제 초소 설치...결국 항의 분신 시도까지 [앵커리포... https://www.ytn.co.kr/_ln/0103_202612151828560232
    - 배달 오토바이 출입 갈등 빚은 청담동 아파트 앞서 배달기사 분신 시도 http://www.starnewsk.com/news/articleView.html?idxno=62242
-2. **오토바** (언론사 39곳)
-   - 영등포 시내버스 8중 추돌… 오토바이 운전자 숨지고 2명 부상 https://www.gokorea.kr/news/articleView.html?idxno=889366
-   - ‘배달 오토바이 출입 제한’ 청담동 아파트서 50대 노동자 분신 시도 https://www.segye.com/newsView/20261215517135?OutUrl=naver
-   - 오토바이 막으려 통제 초소 설치...결국 항의 분신 시도까지 [앵커리포... https://www.ytn.co.kr/_ln/0103_202612151828560232
-3. **라이더** (언론사 14곳)
-   - 청담동 아파트서 라이더 분신 시도…"출입통제 항의" http://www.yonhapnewstv.co.kr/news/MYH20261215165903Gtl
-   - 라이더 분신 시도 논란 속 청담동 아파트 출입 통제 https://www.newspim.com/news/view/20261215001094
-   - 배달 오토바이 막은 청담르엘 … 출입 제한 항의하던 50대 라이더 분신... https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550301.html
+2. **오토바** (언론사 33곳)
+   - 아유미, ♥남편 생일선물로 ‘ 오토바이 ’ 플렉스..“딸 태어나고 다 팔... http://www.osen.co.kr/article/G1112923739
+   - '배달 오토바이 출입 제한' 서울 청담동 아파트 앞 50대 배달기사 분신... https://news.tvchosun.com/site/data/html_dir/2026/12/15/2026121590244.html
+   - ‘배달 오토바이 ’ 감시 초소?…아파트 측 “방한용” https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564655
+3. **세스코 배달통** (언론사 3곳)
+   - 배민, 세스코와 배달통 위생 관리 나선다…라이더 500명에 키트 지원 https://zdnet.co.kr/view/?no=20261214195727
+   - 배민, 세스코와 업계 최초 배달통 위생관리 키트 개발…라이더 500명 무... https://www.todayeconomic.com/news/article.html?no=33257
+   - 배민-세스코, 배달통 위생 키트 개발…라이더 500명 선정 무상 지원 https://hbnpress.com/news/view/1065594515498606
 4. **CBR500R** (언론사 3곳)
    - 혼다코리아, CB500·CBR500R로 미들급 공략 본격화 https://www.sisaon.co.kr/news/articleView.html?idxno=206955
    - [현장] 전설의 'CB400' 500㏄로 귀환··· 혼다 CB500 슈퍼 포·CBR500R 포 ... http://www.enewstoday.co.kr/news/articleView.html?idxno=2504577
    - "500cc급 직렬 4기통 매력"… 혼다 , 'CB500·CBR500R' 국내 출시 https://weekly.hankooki.com/news/articleView.html?idxno=7198941
 
 ## 지금 IT 이슈
-1. **모두** (언론사 46곳)
-   - "안부전화부터 극장 예약까지"…일상 파고든 '모두의 AI ' 써보니 https://www.namdonews.com/news/articleView.html?idxno=932441
-   - "TV·전화로 만나는 AI "…KT 컨소시엄, 모두의 AI '이음큐브' 정식 출시 https://www.thepublic.kr/news/articleView.html?idxno=331675
-   - "심부름은 척척, 눈치는 아직"…'모두의 AI' 3종 직접 써보니(종합) https://www.newsis.com/view/NISX20261215_0003910091
-2. **개인정보 유출** (언론사 16곳)
+1. **모두** (언론사 50곳)
+   - 이재명·최태원 묻자 “답변 어렵다”?…‘모두의 AI ’ 첫날 후기 보니 https://www.edaily.co.kr/News/Read?newsId=04611686645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - “문제발생” “사용량 제한” 첫날부터 헤맨 모두의 AI http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261216.22002005171
+   - [이슈5] '모두의 AI '라더니…최태원 이혼 검열 논란 外 http://www.yonhapnewstv.co.kr/news/MYH20261215193553HaI
+2. **보안** (언론사 27곳)
+   - 은행권 해킹 악몽…금융당국, 보안 전담 부서 신설 https://www.obsnews.co.kr/news/articleView.html?idxno=1547217
+   - 자율주행차부터 무인공장까지…보안 시장 넓히는 아우토크립트 https://www.pinpointnews.co.kr/news/articleView.html?idxno=514506
+   - 스패로우, 중동 디지털 전환 특수 겨냥… 보안 영토 확장 http://www.hansbiz.co.kr/news/articleView.html?idxno=894544
+3. **개인정보 유출** (언론사 14곳)
    - 아트박스도 뚫렸다…온라인몰 회원 4만6000명 개인정보 유출 http://www.hansbiz.co.kr/news/articleView.html?idxno=894549
    - 웅진씽크빅 개인정보 유출 항목 단순합산 5441건…첫 공지서 이메일 제... https://www.thepublic.kr/news/articleView.html?idxno=331639
    - 언중위 '전자신청시스템', 해킹 공격 정황… 개인정보 유출 가능성 https://www.news1.kr/life-culture/press/6387753
-3. **보안** (언론사 30곳)
-   - 네이버, 티오리와 AI 보안 협력 확대… 스타트업 투자서 기술 동맹으로 http://www.biztribune.co.kr/news/articleView.html?idxno=364403
-   - 배송지까지 털려… 비상 걸린 유통업계 보안 강화 총력 https://www.fnnews.com/news/202612151850217646
-   - 레드햇, AI 기반 보안 솔루션 '라이트웰'로 미공개 취약점 1000건 이상 발... https://www.aitimes.kr/news/articleView.html?idxno=43236
-4. **해킹** (언론사 22곳)
-   - [단독] 해킹 유출 개인정보 5000만건 육박… 올해 과징금 4배 뛴 ‘5489억... https://www.kmib.co.kr/article/20261215501408
-   - ‘스테로이드 맞은 기술’ AI의 공급… MS 사장 “국가급 해킹을 개인이... https://www.kmib.co.kr/article/20261215501507
-   - "3일치 식량·식수 쟁여라"…호주 울워스 해킹 에 유통망 마비 후폭풍 https://www.mt.co.kr/world/2026/12/15/2026121517463531536
-5. **카카오 게임** (언론사 11곳)
-   - 카카오 게임 즈, 라인 게임 즈 슈퍼어썸 공동 개발 '드래곤 플라이트 키우기... https://gamefocus.co.kr/detail.php?number=181310
-   - 합병 선 그은 카카오 게임 즈, '자본잠식' 라인 게임 즈 지분 40% 품는 이유 https://www.bloter.net/news/articleView.html?idxno=681424
-   - 3천만 명이 즐긴 국민 슈팅 게임 , 이번엔 방치형으로! 카카오 게임 즈 '드... https://www.gamechosun.co.kr/webzine/article/view.php?no=229066
-6. **반도체** (언론사 20곳)
+4. **반도체** (언론사 21곳)
+   - SK에코플랜트 용인 반도체 팹 현장 전력 공급 점검 시급..정전에 작업 중... https://kpenews.com/View.aspx?No=4359882
+   - AI·HBM 훈풍 이제 여기로 분다… 케이씨텍 등 반도체 소재주 '불기둥' https://www.pinpointnews.co.kr/news/articleView.html?idxno=514516
+   - “ 반도체 비중 큰 대만, 한국보다 수요확대 초기반응 커” https://www.dt.co.kr/article/12100831?ref=naver
+5. **SK하이닉스** (언론사 16곳)
+   - 마이크론·삼성전자·SK하이닉스, 메모리 호황 2027년 정점 찍나…2028년... https://www.jemin.com/news/articleView.html?idxno=852085
    - [종합] SK하이닉스, 日 패키징 공장 신설 추진...韓 반도체 첫 생산거점... https://www.ajunews.com/view/20261215155830752
-   - AI 반도체 기판 시장 정조준…LG이노텍, 국내·베트남에 3조원 투자 https://www.donga.com/news/Economy/article/all/20261215/135206609/1
-   - 용인 SK하이닉스 반도체 팹 건설 현장서 정전…근로자 8명 구조 https://www.dailian.co.kr/news/view/1727766/?sc=Naver
+   - '첨단 패키징 경쟁' 삼성 국내 주력, SK하이닉스 美日 분산...엇갈린 행... https://www.ajunews.com/view/20261215153847610
+6. **해킹** (언론사 19곳)
+   - 은행권 해킹 악몽…금융당국, 보안 전담 부서 신설 https://www.obsnews.co.kr/news/articleView.html?idxno=1547217
+   - 'MS 발' 인도 공항 마비·NASA 해킹…MS 사장 "60일 내 식량·전기 마비될... http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5236513
+   - MS, AI 해킹 경고..."60일 내 식량·수도·전력망 마비될 수도" http://www.hansbiz.co.kr/news/articleView.html?idxno=894566
 
 ## 최근 자동차·오토바이 소식
-- 韓 자동차 부품도 ‘유럽산’ 인정…EU 산업가속화법 상임위 통과 (sedaily.com) https://www.sedaily.com/article/20127120?ref=naver
-- 포켓메모리 “3D 데이터 최적화 및 품질 검증 도구로 디지털 트윈 기술... (it.donga.com) https://it.donga.com/110145/
-- 공학한림원 미래모빌리티포럼…“농업은 피지컬 AI 실증 무대” (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612151856450020469
-- 고영삼의 인생 이모작…한 번 더 현역 <89> 강병중 넥센그룹 회장(下) (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261216.22011005136
-- 대기업 R&D 거점 중심 산업 생태계 재편… 송파·위례 일대 직주근접 주... (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054192
-- 조준희 KOSA 회장 “내년 상반기 K-AI 풀스택 수출 성과 낼 것” (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121518012501838
-- 인도·베트남 시장 개방… 美와 무역협상 마무리 [G20 정상회의] (segye.com) https://www.segye.com/newsView/20261215516120?OutUrl=naver
-- 수입 전기차 주력층 '수도권 40대'···10명 중 8명 재구매 의향 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2504762
-- 영등포 시내버스 8중 추돌… 오토바이 운전자 숨지고 2명 부상 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=889366
-- 현대차, 광주 빛그린산단에 자율주행 연구개발 거점 마련 (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1797327900806353279
-- LG이노텍, 반도체 기판에 3조원 투자… AI 시대 새 성장축 키운다 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364463
-- 李 “G20 다시 위대하게, 3대 메가 과감 투자”… 트럼프 “베리 나이스... (kmib.co.kr) https://www.kmib.co.kr/article/20261215501839
-- 송영길 "용인 완공 전 광주 반도체 착공해야" (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=932437
-- 한국앤컴퍼니, 美 슬레이트 전기 픽업트럭에 배터리 공급 (autotimes.co.kr) http://autotimes.co.kr/detail.php?number=690395&thread=27
-- 로봇 스스로 이동하며 촬영 ‘토마토’ 수확과 출하 의사결정 돕는다 (sjbnews.com) https://sjbnews.com/news/news.php?number=895508
-- 기계류·정밀기기 힘입어 전북 수출 크게 증가 (sjbnews.com) https://sjbnews.com/news/news.php?number=895514
-- [2026 고창군정 기획] (중) 전국 최대 외국인계절노동자 유치하고, 고품... (sjbnews.com) https://sjbnews.com/news/news.php?number=895264
-- BMW iX3·셀토스·A6, 정부 안전도 평가 '최고 1등급' (m-economynews.com) https://www.m-economynews.com/news/article.html?no=74420
-- K-반도체·자동차 정조준한 미 ‘과잉생산 관세’…어떻게 맞설 것인가 (hani.co.kr) https://www.hani.co.kr/arti/economy/economy_general/1292165.html
-- 상인 떠난 전통시장, AI 로봇이 밤 지킨다 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124245
+- 차량용 승강기로만 연결된 지하주차장, 전기차 충전기 설치 제한 추진 (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376102
+- 감자튀김 발상지서 감자튀기던 노동자들 해고 위기…유럽 ‘제2의 차이... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10970320?ref=naver
+- 트럼프, G20 무대서 ‘세일즈 외교’…베트남·인도 시장 활짝 열어 (dailian.co.kr) https://www.dailian.co.kr/news/view/1727777/?sc=Naver
+- 영남대 앞 대법원장 탄핵 규탄 집회…"탄핵은 최후의 수단" (newsmin.co.kr) https://www.newsmin.co.kr/news/139867/
+- 조준희 KOSA 회장 "AI 산업 성장 기반 마련…내년은 성과로 연결" (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000003442
+- 아유미, ♥남편 생일선물로 ‘ 오토바이 ’ 플렉스..“딸 태어나고 다 팔... (osen.co.kr) http://www.osen.co.kr/article/G1112923739
+- 카카오모빌리티, 엔비디아·뉴립스 자율주행 AI 대회서 우승 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612150254
+- 돌발 상황 읽는 자율주행 AI…카카오모빌리티, 글로벌 대회 1위 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121517464247538
+- 한국앤컴퍼니, 美 슬레이트 오토 첫 12V 배터리 공급 (donga.com) https://www.donga.com/news/Economy/article/all/20261215/135207056/2
+- 이 대통령 “G20 다시 위대하게” 띄우자…트럼프 “베리 나이스” 화답 (hani.co.kr) https://www.hani.co.kr/arti/politics/bluehouse/1292183.html
+- '배달 오토바이 출입 제한' 서울 청담동 아파트 앞 50대 배달기사 분신... (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/15/2026121590244.html
+- ‘배달 오토바이 ’ 감시 초소?…아파트 측 “방한용” (ichannela.com) https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564655
+- 집 앞엔 자율주행 차, 병원에선 장기 출력…미리 가본 AI 도시 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739513&ref=A
+- 한국앤컴퍼니, 전기차 보조 배터리로 북미 신차 시장 공략 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364420
+- [르포]소방차 진입 막힌 백운지하차도 수막·소화전으로 차량 화염 잡았... (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797330203695565005
+- 자율주행 차부터 무인공장까지…보안 시장 넓히는 아우토크립트 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514506
+- EU, 탈중국 공급망 재편에 속도… 한국산 車부품 '유럽산' 인정 추진 (mk.co.kr) https://www.mk.co.kr/article/12234984
+- 수입차 전성기 중국산이 다 했다… 한국은 ‘봉’ (dt.co.kr) https://www.dt.co.kr/article/12100826?ref=naver
+- 전기차 배터리 갈아끼우는 中…韓은 '구독'으로 부담 낮춘다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04565766645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 수입 전기차 만족도↑ 10명 중 8명 “다음 차도 EV” (donga.com) https://www.donga.com/news/Economy/article/all/20261215/135206980/2
 
 ## 최근 IT 소식
-- '2026 도봉구 청년창업센터 홈커밍데이' 행사 성황리에 마쳐 (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=324938
-- 데이터브릭스, 금융 특화 AI 출시 …리스크 관리부터 투자 분석까지 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=894555
-- 카카오페이 품은 메타 '뮤즈'… AI 쇼핑 주도권 공략 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=894561
-- 슬리퍼와 김치통이 무기가 된다! 3분 동물 배틀로얄 '리스폰' iOS 출시 (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229080
-- "안부전화부터 극장 예약까지"…일상 파고든 '모두의 AI ' 써보니 (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=932441
-- "TV·전화로 만나는 AI "…KT 컨소시엄, 모두의 AI '이음큐브' 정식 출시 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=331675
-- [수원 특집] 수원 '도시 대전환' 올인…2026년 경쟁력·삶의 질 UP (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1339473
-- 김지훈 LG헬로비전 CEO, 현장서 첫 경영 행보… 케이블TV 재도약 추진 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364414
-- [단독] 해킹 유출 개인정보 5000만건 육박… 올해 과징금 4배 뛴 ‘5489억... (kmib.co.kr) https://www.kmib.co.kr/article/20261215501408
-- 네이버, 티오리와 AI 보안 협력 확대… 스타트업 투자서 기술 동맹으로 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364403
-- 마이크론·삼성전자·SK하이닉스, 메모리 호황 2027년 정점 찍나…2028년... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=852085
-- SKT·카카오페이 과징금 소송 '열린 법정'서 공방…재판장 "기록 수천 쪽... (newspim.com) https://www.newspim.com/news/view/20261215001189
-- 국민 AI 비서 시대…무엇이 달라지나 (ebs.co.kr) http://news.ebs.co.kr/ebsnews/allView/60800657/N
-- 카카오페이, 메타 AI 결제 파트너 낙점…애프터마켓서 11% 급등 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04555926645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 가상기업 '대한화학' 주총 열렸다…미리 본 전자주총, 시차는 과제 (news1.kr) https://www.news1.kr/finance/general-stock/6388005
-- " AI 시대, 법제 간 경계 허물어야"… 방성현·윤주호 변호사 '제1회 정보... (lawtimes.co.kr) https://www.lawtimes.co.kr/news/articleView.html?idxno=231184
-- 포켓메모리 “3D 데이터 최적화 및 품질 검증 도구로 디지털 트윈 기술... (it.donga.com) https://it.donga.com/110145/
-- [2026 유통 입법 결산②] 대형마트 새벽배송, 내년엔 허용될까 (polinews.co.kr) https://www.polinews.co.kr/news/articleView.html?idxno=750814
-- "심부름은 척척, 눈치는 아직"…'모두의 AI' 3종 직접 써보니(종합) (newsis.com) https://www.newsis.com/view/NISX20261215_0003910091
-- 창립 20주년 쿠콘, 금융 데이터 넘어 글로벌 결제시장 공략 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=894541
+- 경기도 ‘내년도 본예산안’ 의결도 법정기한 넘길듯 (kyeongin.com) https://www.kyeongin.com/article/1776802
+- AI 가 소비자 대신 상품 찾는다…카카오페이·전자결제주 '정조준' (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514519
+- 은행권 해킹 악몽…금융당국, 보안 전담 부서 신설 (obsnews.co.kr) https://www.obsnews.co.kr/news/articleView.html?idxno=1547217
+- 이재명·최태원 묻자 “답변 어렵다”?…‘모두의 AI ’ 첫날 후기 보니 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04611686645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 묻고 답하던 AI , 이제는 행동하는 비서로 (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1797332400806382006
+- DB하이텍, 강남 ‘AI 데이터센터’ 추진…투자재원 ‘안갯속’ (kyeonggi.com) https://www.kyeonggi.com/article/20261215580555
+- "올해 정시, 대학 이름보다 자신의 성적 구조부터 봐야"[와이드이슈] (ikbc.co.kr) https://www.ikbc.co.kr/article/view/kbc202612150045
+- '5천피' 간신히 지켜냈는데…개미들 술렁이게 한 보고서 [분석+] (hankyung.com) https://www.hankyung.com/article/2026121515366
+- 한소희 앞세워도 밀렸다…10대들 꽉 잡은 '이 앱' [손안의 패권전쟁②] (hankyung.com) https://www.hankyung.com/article/202612150502g
+- 전자주총 시범운영서 영상 지연 발생… 통신장애 대응 숙제 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=894578
+- 특허 패소에 AI 신기능 출시 연기까지…애플워치 '혁신' 제동 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=894576
+- 'MS 발' 인도 공항 마비·NASA 해킹…MS 사장 "60일 내 식량·전기 마비될... (mbn.co.kr) http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5236513
+- SK에코플랜트 용인 반도체 팹 현장 전력 공급 점검 시급..정전에 작업 중... (kpenews.com) https://kpenews.com/View.aspx?No=4359882
+- KT, 생활밀착형 AI '이음큐브' 출시 … TV·전화로 이용 문턱 낮춘다 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364406
+- AI·HBM 훈풍 이제 여기로 분다… 케이씨텍 등 반도체 소재주 '불기둥' (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514516
+- [특파원 칼럼]‘개방 국가’ 중국의 VPN 딜레마 (khan.co.kr) https://www.khan.co.kr/article/202612151949005
+- “문제발생” “사용량 제한” 첫날부터 헤맨 모두의 AI (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261216.22002005171
+- 금난새, 인도네시아 한인회 송년 무대에 서다 (dongponews.net) https://www.dongponews.net/news/articleView.html?idxno=62312
+- 요즘 난리 난 ‘피클 AI ’…정부까지 뛰어든 ‘ AI 비서’ 전쟁, 뭘 써볼... (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000352597?division=NAVER
+- 1200억 원 규모 '특파모' 연계 사업 문 열린다 (itdaily.kr) https://www.itdaily.kr/news/articleView.html?idxno=243698

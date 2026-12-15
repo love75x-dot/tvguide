@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-15T19:08:38.535765+09:00",
+ "updated": "2026-12-15T20:10:42.001204+09:00",
  "ended": [
   "6시 내고향",
   "생방송 투데이",
+  "생생정보",
   "오늘N"
  ],
  "articles": [
@@ -12,6 +13,13 @@
    "t": "2026-12-15T17:56:00+09:00",
    "show": "오늘N",
    "by": "cbci.co.kr"
+  },
+  {
+   "title": "' 생생정보 ' 화성 가볼 만한 곳, 딸기농장·낙지칼국수·전곡항 요트",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=571318",
+   "t": "2026-12-15T17:10:00+09:00",
+   "show": "생생정보",
+   "by": "joongangenews.com"
   },
   {
    "title": "' 오늘N ' 강화도 간장게장·양념게장·꽃게탕 맛집",
@@ -83,6 +91,16 @@
    "link": "https://enter.etoday.co.kr/news/view/306609",
    "title": "'알토란' 서산휴게소 맛집·오리만두 레시피 공개",
    "t": "2026-12-13T17:02:00+09:00"
+  },
+  {
+   "name": "낙지칼국수",
+   "count": 1,
+   "shows": [
+    "생생정보"
+   ],
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=571318",
+   "title": "' 생생정보 ' 화성 가볼 만한 곳, 딸기농장·낙지칼국수·전곡항 요트",
+   "t": "2026-12-15T17:10:00+09:00"
   }
  ]
 }

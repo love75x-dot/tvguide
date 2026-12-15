@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-15T19:08:38.535765+09:00",
+ "updated": "2026-12-15T20:10:42.001204+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 34,
+   "count": 35,
    "angles": [
     "에 좋은",
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "[사설] 독감 ·RSV 급증, 방역수칙 철저히 지키자",
+     "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1557615",
+     "t": "2026-12-15T19:32:00+09:00",
+     "by": "knnews.co.kr"
+    },
     {
      "title": "대전 독감 의심환자 전 연령층 전국 평균 상회…고령층도 확산",
      "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2321024",
@@ -34,12 +40,6 @@
      "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094371",
      "t": "2026-12-15T16:38:00+09:00",
      "by": "kyongbuk.co.kr"
-    },
-    {
-     "title": "대구 독감 의심환자 비율 5주 새 2.6배",
-     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1028357",
-     "t": "2026-12-15T14:38:00+09:00",
-     "by": "cnbnews.com"
     }
    ]
   },
@@ -414,7 +414,7 @@
   {
    "name": "허리디스크",
    "kind": "질환·증상",
-   "count": 9,
+   "count": 8,
    "angles": [
     "효능"
    ],
@@ -535,6 +535,44 @@
    ]
   },
   {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [],
+   "items": [
+    {
+     "title": "키트루다도 고전한 MSS 대장암…넥스아이 ‘NXI-201’ 더했더니",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336673",
+     "t": "2026-12-15T20:02:00+09:00",
+     "by": "yakup.com"
+    },
+    {
+     "title": "대변으로 대장암 징후 찾는다···지노믹트리 '얼리텍-C' 정식 임상 도...",
+     "link": "http://www.hellodd.com/news/articleView.html?idxno=114231",
+     "t": "2026-12-14T18:54:00+09:00",
+     "by": "hellodd.com"
+    },
+    {
+     "title": "대장암 혈액검사의 진화⋯DNA 대신 ‘당 구조’로 암 89% 찾아냈다",
+     "link": "https://kormedi.com/?p=2924214",
+     "t": "2026-12-14T15:39:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "지노믹트리, 대장암 보조진단 체외진단검사 '얼리텍 -C' 신의료기술평가...",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=759104",
+     "t": "2026-12-14T14:56:00+09:00",
+     "by": "newsprime.co.kr"
+    },
+    {
+     "title": "온코닉, 근육대사 신약...\"대장암·소세포폐암 모델서 근육량 등 보호\"",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145464",
+     "t": "2026-12-14T09:14:00+09:00",
+     "by": "medisobizanews.com"
+    }
+   ]
+  },
+  {
    "name": "걷기",
    "kind": "운동·생활",
    "count": 5,
@@ -577,44 +615,6 @@
    ]
   },
   {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "대변으로 대장암 징후 찾는다···지노믹트리 '얼리텍-C' 정식 임상 도...",
-     "link": "http://www.hellodd.com/news/articleView.html?idxno=114231",
-     "t": "2026-12-14T18:54:00+09:00",
-     "by": "hellodd.com"
-    },
-    {
-     "title": "대장암 혈액검사의 진화⋯DNA 대신 ‘당 구조’로 암 89% 찾아냈다",
-     "link": "https://kormedi.com/?p=2924214",
-     "t": "2026-12-14T15:39:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "지노믹트리, 대장암 보조진단 체외진단검사 '얼리텍 -C' 신의료기술평가...",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=759104",
-     "t": "2026-12-14T14:56:00+09:00",
-     "by": "newsprime.co.kr"
-    },
-    {
-     "title": "온코닉, 근육대사 신약...\"대장암·소세포폐암 모델서 근육량 등 보호\"",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145464",
-     "t": "2026-12-14T09:14:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "“3주간 ‘이 주스’ 마셨을 뿐인데 이런 일이”…대장암 진행 신호가 ...",
-     "link": "https://www.sedaily.com/article/20125948?ref=naver",
-     "t": "2026-12-13T07:49:00+09:00",
-     "by": "sedaily.com"
-    }
-   ]
-  },
-  {
    "name": "위암",
    "kind": "질환·증상",
    "count": 5,
@@ -651,46 +651,6 @@
      "link": "https://www.sportschosun.com/life/2026-12-13/202612130100076370005897",
      "t": "2026-12-13T13:36:00+09:00",
      "by": "sportschosun.com"
-    }
-   ]
-  },
-  {
-   "name": "탈모",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "한독, 굴려 바르는 남성형 탈모 치료제 '모두나롤' 출시",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612140243",
-     "t": "2026-12-14T17:36:00+09:00",
-     "by": "sentv.co.kr"
-    },
-    {
-     "title": "제약업계 '탈모 화장품' 경쟁…효과 검증은 '글쎄요'",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124105",
-     "t": "2026-12-14T15:20:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "한독, 굴려 바르는 탈모 치료제 '모두나롤' 출시",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2504004",
-     "t": "2026-12-14T13:59:00+09:00",
-     "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "강스템바이오텍, 모낭 오가노이드 특허 확보…탈모 치료제 개발 시장 공...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01787606645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-14T10:02:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "6개월간 빠지던 원형 탈모, ‘이 음식’ 끊었더니 1년 만에 풍성해져",
-     "link": "https://kormedi.com/?p=2922922",
-     "t": "2026-12-12T20:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -789,6 +749,40 @@
      "link": "https://www.segye.com/newsView/20261213502659?OutUrl=naver",
      "t": "2026-12-13T09:21:00+09:00",
      "by": "segye.com"
+    }
+   ]
+  },
+  {
+   "name": "탈모",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "한독, 굴려 바르는 남성형 탈모 치료제 '모두나롤' 출시",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612140243",
+     "t": "2026-12-14T17:36:00+09:00",
+     "by": "sentv.co.kr"
+    },
+    {
+     "title": "제약업계 '탈모 화장품' 경쟁…효과 검증은 '글쎄요'",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124105",
+     "t": "2026-12-14T15:20:00+09:00",
+     "by": "4th.kr"
+    },
+    {
+     "title": "한독, 굴려 바르는 탈모 치료제 '모두나롤' 출시",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2504004",
+     "t": "2026-12-14T13:59:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
+    {
+     "title": "강스템바이오텍, 모낭 오가노이드 특허 확보…탈모 치료제 개발 시장 공...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01787606645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-14T10:02:00+09:00",
+     "by": "edaily.co.kr"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:10:57.343422+09:00",
+ "updated": "2026-12-15T19:08:38.535765+09:00",
  "hot": [
   {
    "name": "셀토스",
@@ -14,14 +14,6 @@
    "count": 6,
    "prev": 11,
    "rise": -23,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "GV80",
-   "count": 3,
-   "prev": 0,
-   "rise": 2,
    "moto": false,
    "why": []
   },
@@ -55,6 +47,14 @@
    "name": "A6",
    "count": 2,
    "prev": 1,
+   "rise": 2,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "GV80",
+   "count": 2,
+   "prev": 0,
    "rise": 2,
    "moto": false,
    "why": []

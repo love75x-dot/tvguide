@@ -1,79 +1,78 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-15 18:10 (한국 시간)
+갱신: 2026-12-15 19:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 46곳)
-   - 함안군, 칠북~북면간 도로 2.3km 구간 개통 http://www.gndomin.com/news/articleView.html?idxno=501182
-   - [리포트] 춘원선은 국가 계획에 반영됐는데.. GTX -B는 돈이 '관건' https://chmbc.co.kr/article/14187765
-   - "동두천 75년 안보 희생… GTX -C 연장 국비 지원 촉구" https://www.obsnews.co.kr/news/articleView.html?idxno=1547206
-2. **부동산 호재** (언론사 17곳)
-   - LX하우시스, 단열재 두께 줄여 공간 넓힌다…정비사업 시장 공략 https://www.wikileaks-kr.org/news/articleView.html?idxno=196369
-   - 성남시, 분당 재건축 심의 통과…1만 3천여 호 확보 https://www.obsnews.co.kr/news/articleView.html?idxno=1547203
-   - 광주시, 역세권 3만 호 개발 대비 하수도정비기본계획 전면 개편 https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294668&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-3. **월급·생활 속 경제** (언론사 29곳)
-   - [크랩] 물가는 똑같이 다 올랐는데 왜 햄버거 인기는 여전할까? https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739362&ref=A
-   - [단독] GS엔텍, 고용 유지 내세워 휴업 수당 감액 신청하더니…결국 희망... https://www.dailian.co.kr/news/view/1727745/?sc=Naver
-   - 업비트, 수능 마친 고3에 금융특강…첫 월급 관리·학자금 대출 다룬다 http://www.dailypop.kr/news/articleView.html?idxno=105832
-4. **남부 연장** (언론사 15곳)
-   - GTX-C 남부 연장 속도 내나…천안·아산 등 5개 지자체, 국비 지원 공동... https://www.goodmorningcc.com/news/articleView.html?idxno=457808
-   - "GTX-C 남부 연장 국비 지원·조속 추진해야"…평택 등 5개 지자체 공동... http://www.inews24.com/view/2037776
-   - 정명근“ GTX -C 남부 연장 정부의 신속한 후속 절차 뒷받침 돼야” https://www.sportsseoul.com/news/read/1656774?ref=naver
-5. **금리** (언론사 27곳)
-   - 금통위 2명 금리 동결 소수의견…“내수 회복 더 지켜봐야” https://www.dt.co.kr/article/12100799?ref=naver
-   - 신한은행, 고 금리 대출 이자환급 확대…176억원 금융지원 https://www.industrynews.co.kr/news/articleView.html?idxno=91565
-   - 대형은행 高 금리 경쟁 격화…길어지는 조정장에 적금 매력 부각 https://www.hankyung.com/article/2026121519391
-6. **GTX** (언론사 24곳)
-   - [리포트] 춘원선은 국가 계획에 반영됐는데..GTX-B는 돈이 '관건' https://chmbc.co.kr/article/14187765
-   - GTX-C 남부 연장 속도 내나…천안·아산 등 5개 지자체, 국비 지원 공동... https://www.goodmorningcc.com/news/articleView.html?idxno=457808
-   - "GTX-C 남부 연장 국비 지원·조속 추진해야"…평택 등 5개 지자체 공동... http://www.inews24.com/view/2037776
-7. **코스피** (언론사 19곳)
-   - 코스피 , 2.36% 하락해 5000선 턱걸이…은행주 7%대 급락 http://www.whitepaper.co.kr/news/articleView.html?idxno=269769
-   - 커버드콜 ‘3세대 액티브’ 대전…KB·삼성, 코스피 ·코스닥 교차 진격 https://www.sedaily.com/article/20127092?ref=naver
-   - ‘조·방·원’ 61조 증발, 삼성전기 27계단 질주… 코스피 시총 톱10 물갈... https://www.etoday.co.kr/news/view/2661231
-8. **촉구** (언론사 17곳)
-   - 추미애, “노인복지는 국가의 책무”…장기요양 급여 국비 80% 촉구 http://www.beyondpost.co.kr/view.php?ud=2026121517514439954c878f8fa1_30
-   - 전북 기업인들, 인력난·인건비 부담에 규제개선 촉구 https://www.domin.co.kr/news/articleView.html?idxno=1578993
-   - 최현덕 남양주시장, 장기요양 급여 국비 80% 지원 촉구...내년 시비 부담... https://www.ajunews.com/view/20261215175004350
-9. **장기요양 급여** (언론사 8곳)
+1. **도로·교통·철도 호재** (언론사 40곳)
+   - 옛 진주역 일원, 국립진주박물관 이전 착공 으로 도시재생 본격화 http://www.lak.co.kr/news/boardview.php?id=24555
+   - 세종 3대 광역 교통 거점 구축…"고운동 터미널 신설·순환 BRT 도입해야... https://www.daejonilbo.com/news/articleView.html?idxno=2321036
+   - 천안·아산 등 5개 지자체, GTX-C 남부 연장 국비 지원 촉구 https://www.daejonilbo.com/news/articleView.html?idxno=2320904
+2. **부동산 호재** (언론사 14곳)
+   - '무산 위기' 광주 역세권 2단계 공익감사 청구 추진 https://www.fnnews.com/news/202612151852353373
+   - 인천 ‘ 재개발 후보지’ 65% 4년째 제자리…원도심, 구역 지정에 낡은채... https://www.kyeonggi.com/article/20261215580453
+   - 종로구, 창신9구역 재개발 사업시행자 지정 승인 https://news.tf.co.kr/read/life/2401522.htm
+3. **월급·생활 속 경제** (언론사 27곳)
+   - 한은 "내년 수요 압력 확대…물가상승률 상당 기간 2% 웃돌 것" https://www.econovill.com/news/articleView.html?idxno=760940
+   - 2026 연말정산 환급금 조회 기간·신청 방법 https://www.bntnews.co.kr/article/view/bnt202612150248
+   - 고물가·민생 고통 분담에 앞장선 순천시의회… 2027년도 의원 월정 수당 ... http://www.bizwnews.com/news/articleView.html?idxno=155357
+4. **금리** (언론사 29곳)
+   - [포커스] 5대 은행 마진 뒷걸음질…기업銀, 금리 오르기 전 자금조달 눈... https://www.startuptoday.co.kr/news/articleView.html?idxno=822019
+   - 또 오르는 주담대 금리 …지난달 코픽스 2년 11개월 만 최고 수준 https://weekly.hankooki.com/news/articleView.html?idxno=7199021
+   - AI 의심·금리 인상 우려...장중 한때 5천선 붕괴 https://www.ytn.co.kr/_ln/0102_202612151838188966
+5. **연장** (언론사 22곳)
+   - 천안·아산 등 5개 지자체, GTX-C 남부 연장 국비 지원 촉구 https://www.daejonilbo.com/news/articleView.html?idxno=2320904
+   - 조용호 오산시장 “ GTX -C 오산 연장, 국비 지원·신속 추진해야” https://www.kyeonggi.com/article/20261215580437
+   - 경기도의회, ' 철도 연장' 지자체 운영비 분담 개선 연구 https://www.obsnews.co.kr/news/articleView.html?idxno=1547208
+6. **국민연금** (언론사 17곳)
+   - 소득공제 못 받은 국민연금 보험료…연금소득세 산정 시 자동 차감 https://weekly.hankooki.com/news/articleView.html?idxno=7199022
+   - "미래기금 일부, 국민연금에 넣자" 국고 지원안 꺼낸 김성주 이사장 https://www.fnnews.com/news/202612151841283867
+   - 김성주 취임 1년… 국민연금 , 청년·AI·퇴직연금 혁신 본격화 http://www.biztribune.co.kr/news/articleView.html?idxno=364456
+7. **물가** (언론사 19곳)
+   - '물가 복합충격' 경계한 신현송 "선제 대응"… 기준금리 3.75%도 시야에 https://www.news1.kr/economy/trend/6387939
+   - 신현송 " 물가 상승 률, 상당 기간 2% 목표치 웃돌 것" https://www.fnnews.com/news/202612151843406737
+   - 한은 "소비자 물가 상승 률, 상당 기간 2% 웃돌 것" http://www.yonhapnewstv.co.kr/news/MYH202612151842257yE
+8. **장기요양 급여** (언론사 9곳)
+   - 장기요양 급여 시비 부담 633억'…최현덕 남양주시장 "국가 책임 강화해... https://www.wikitree.co.kr/articles/1183522
+   - 경기도·31개 시군, "장기요양 급여 80% 이상 국가가 부담해야" https://news.skbroadband.com/news/articleView.html?idxno=246085
    - 정명근 화성시장, 장기요양 급여 부담금 4년 새 2.4배 전망...국비 분담 ... https://www.ajunews.com/view/20261215180255393
-   - 추미애, “노인복지는 국가의 책무”…장기요양 급여 국비 80% 촉구 http://www.beyondpost.co.kr/view.php?ud=2026121517514439954c878f8fa1_30
-   - 추미애 "장기요양 급여 국가가 80% 부담해야"…내년 1조 원 https://news.tf.co.kr/read/national/2401516.htm
+9. **코스피** (언론사 17곳)
+   - [채권-마감] 코스피 '5천선'·외국인 강한 순매수…국고 10년 3.5%대 진입 https://news.einfomax.co.kr/news/articleView.html?idxno=4449736
+   - 코스피 , 2.36% 하락…5천선 턱걸이 마감 http://www.yonhapnewstv.co.kr/news/MYH2026121518520585X
+   - 외국인 2.8조 투매에도 코스피 5천선 겨우 사수…지금 사도 될까? [집중... https://biz.sbs.co.kr/article_hub/20000352879?division=NAVER
 
 ## 신청 마감 임박
-- 나주시, 으뜸마을 대상... 내년 노인일자리 4,737명 모집 (마감 2026-12-21) https://www.newsworker.co.kr/news/articleView.html?idxno=519860
+- 2026 연말정산 환급금 조회 기간·신청 방법 (마감 2026-12-31) https://www.bntnews.co.kr/article/view/bnt202612150248
 - [중소기업중앙회] 내년 중소·벤처기업 10대 이슈 제시…중소기업 유공... (마감 2026-12-31) https://www.webeconomy.co.kr/news/articleView.html?idxno=2417038
 - AI 보안 데이터 사업…정부, 특혜·자산 유출 우려 불식 나서 (마감 2027-01-04) https://www.etnews.com/20261215000415
 - 청주시, 생분해성 피복 필름 지원 사업 신청 접수 ⋯내년 1월 15일까지 (마감 2027-01-15) http://www.cctimes.kr/news/articleView.html?idxno=942312
 - 천만문화재단, 청년 미술인재에 창작 지원금 1억2100만원 (마감 2027-01-18) http://www.hansbiz.co.kr/news/articleView.html?idxno=894508
-- 천만문화재단, 차세대 미술인재 발굴·육성 앞장 (마감 2027-01-18) http://amenews.kr/news/view.php?idx=69149
 
 ## 최근 24시간 소식
-- 듣지 않아도 TBS를 켜놓았는데.... 위로를 받았다 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294442&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-- 사설-경남소방본부 사칭 사기 각별한 주의를 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501128
-- 코스피 , 2.36% 하락해 5000선 턱걸이…은행주 7%대 급락 (whitepaper.co.kr) http://www.whitepaper.co.kr/news/articleView.html?idxno=269769
-- 이용자 몰리자 접속오류·답변지연… ‘ 국민 AI비서’ 갈 길 멀었다 [뉴... (segye.com) https://www.segye.com/newsView/20261215516248?OutUrl=naver
-- 톡톡박사, 생활 속 AI 통로 확대…웹으로도 이용 가능 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=636437
-- [현장] '중앙을 중앙답게'…교정 걸으며 두산 재단 사퇴 외친 동문들 (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231241
-- 中, 지방정부 재정난에 소비세 개편 …대형 요트 세율 인상 (newsis.com) https://www.newsis.com/view/NISX20261215_0003909933
-- 복지부, 기획조사 통해 의료기관 69곳 부당청구 적발 (rapportian.com) https://www.rapportian.com/news/articleView.html?idxno=243698
-- [하재근의 족집게로 문화집기] AI 번역 사태, 그 이면의 공포심 (dt.co.kr) https://www.dt.co.kr/article/12100806?ref=naver
-- 간신히 5천피 턱걸이…외인 2.8조 '폭탄' (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000352962?division=NAVER
-- 채권 영업 힘주는 '증권사'···판매수익 넘어 고객자산 확보 (finomy.com) http://www.finomy.com/news/articleView.html?idxno=270053
-- [포커스] 한은 "물가 상당기간 목표 웃돈다"…고유가·수요압력 겹쳐 (polinews.co.kr) https://www.polinews.co.kr/news/articleView.html?idxno=750806
-- 삼성전자, 한때 시총 1천조 아래로…SK하이닉스도 '수급 공백' (g-enews.com) https://www.g-enews.com/view.php?ud=202612151555106659923c501012_1
-- 딥서치, AI 금융 서비스 ‘금융 코치 DIO’ 출시…금융 데이터 무료 개방 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=20261215180416466204ead0791_12
-- [행정통합, 유럽에서 배운다 ④] 상시적 대화…‘런던식 정책 검증·공론... (yeongnam.com) https://www.yeongnam.com/web/view.php?key=20261215022456763
-- 한화오션, 한전기술과 부유식 원자력 발전선 공동개발…2028년 기본설계... (kukinews.com) https://www.kukinews.com/article/view/kuk202612150205?mtm_campaign=naver
-- "핵심 관문 넘었다"...롯데건설, 베트남 호찌민 넌득빌라 1차 토지할당 ... (fnnews.com) https://www.fnnews.com/news/202612151756105011
-- 고속 철도 통합 100일…좌석 1.6만석 늘고 교통비 851억원 줄였다 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1435789
-- 정명근 화성시장, 장기요양 급여 부담금 4년 새 2.4배 전망...국비 분담 ... (ajunews.com) https://www.ajunews.com/view/20261215180255393
-- 2026 지역 경제 계 결산소비문화 (jndn.com) http://www.jndn.com/article.php?aid=1797325527445027004
-- [크랩] 물가는 똑같이 다 올랐는데 왜 햄버거 인기는 여전할까? (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739362&ref=A
-- [리포트] 춘원선은 국가 계획에 반영됐는데..GTX-B는 돈이 '관건' (chmbc.co.kr) https://chmbc.co.kr/article/14187765
-- LX하우시스, 단열재 두께 줄여 공간 넓힌다…정비사업 시장 공략 (wikileaks-kr.org) https://www.wikileaks-kr.org/news/articleView.html?idxno=196369
-- 일감 줄고 비용 부담 여전…중소기업 ‘혹독한 겨울나기’ (jndn.com) http://www.jndn.com/article.php?aid=1797325380445025004
-- 추미애, “노인복지는 국가의 책무”…장기요양 급여 국비 80% 촉구 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=2026121517514439954c878f8fa1_30
-- 탄핵·인사 역풍에 ‘지갑’ 꺼낸 김민석…李 닮은 ‘돈풀기’ 통할까 (joongang.co.kr) https://www.joongang.co.kr/article/25487785
-- 치솟던 금값 급락하자…투자자들 '저가 매수' 기회 엿본다 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261215010006099
-- 커버드콜 ‘3세대 액티브’ 대전…KB·삼성, 코스피 ·코스닥 교차 진격 (sedaily.com) https://www.sedaily.com/article/20127092?ref=naver
-- [사설] 정년 연장 입법, 숙의 필요하지만 계속 미룰 순 없어 (hani.co.kr) https://www.hani.co.kr/arti/opinion/editorial/1292139.html
-- 금호석유화학, 19년째 장애인 지원…지역사회 나눔 지속 (ajunews.com) https://www.ajunews.com/view/20261215133724935
+- 김성주 "모두가 누리는 연금 만들기 최선" (jjn.co.kr) http://www.jjn.co.kr/news/articleView.html?idxno=1060212
+- 문재인 국민참여재판 취소…법원 “배심원 공정한 판단 어려울 수도” (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=581886&class=32&grp=
+- [포럼] 근로기준법의 확대 적용 유예를 (fnnews.com) https://www.fnnews.com/news/202612151907046249
+- “2027시즌 기도합니다” 다저스 4892억원 만능스타의 진심, 유격수 아카... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121519065486008
+- 마이크론·삼성전자·SK하이닉스, 메모리 호황 2027년 정점 찍나…2028년... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=852085
+- "안부전화부터 극장 예약까지"…일상 파고든 '모두의 AI' 써보니 (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=932441
+- 세종 3대 광역 교통 거점 구축…"고운동 터미널 신설·순환 BRT 도입해야... (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2321036
+- 與 '국민지갑수호TF' 구성…단장 민병덕·간사 모경종(종합) (news1.kr) https://www.news1.kr/politics/assembly/6388002
+- 남양주시, ‘주소 정책 ’ 행안부 장관상…밤길 통학로 밝히고 천년 고찰... (kyeonggi.com) https://www.kyeonggi.com/article/20261215580483
+- [코인 예측] 비트코인(BTC) 3만 5,000달러 터치 확률 18%…6억 달러 청산... (coinreaders.com) http://coinreaders.com/278867
+- [매일 금리·환율 브리핑] 12월 15일, 원/달러 환율 22.1원 상승 (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=105860
+- 박상용 검사 8개월 직무정지 끝 면직…朴"목표는 대통령 면죄부"(종합) (yna.co.kr) https://www.yna.co.kr/view/AKR20261215159852004?input=1195m
+- 기업 3곳 중 1곳, 자금 충당 어려워...61%, 지난해와 자금사정 비슷 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1199763
+- 시교육청 무상급식 단가 인상하고 고3 석식비도 지원 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1199745
+- 광명시, 5만석 돔구장 막판 유치전 총력···박승원 시장 릴레이 챌린지... (finomy.com) http://www.finomy.com/news/articleView.html?idxno=270092
+- '인간 샤넬' 제니도 엄마 옷장 뒤졌다…30년 전 옷 찾는 이유 (hankyung.com) https://www.hankyung.com/article/202612151908H
+- [포커스] 5대 은행 마진 뒷걸음질…기업銀, 금리 오르기 전 자금조달 눈... (startuptoday.co.kr) https://www.startuptoday.co.kr/news/articleView.html?idxno=822019
+- [사설] 반도체 호황에 취할 때 아니다 (joongboo.com) https://www.joongboo.com/news/articleView.html?idxno=363745388
+- 폭설로 중국 중부 일부 마비…항공편 830여편 취소 (newsis.com) https://www.newsis.com/view/NISX20261215_0003910347
+- 文 '2억1700만원 뇌물수수' 국민참여재판 무산 (fnnews.com) https://www.fnnews.com/news/202612151858292542
+- 소득공제 못 받은 국민연금 보험료…연금소득세 산정 시 자동 차감 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7199022
+- 도민주권위, 핵심 공공기관 전북 배치 촉구 "정치권 뭐하나" (jjn.co.kr) http://www.jjn.co.kr/news/articleView.html?idxno=1060183
+- '이기적 개발 ' 넘는 시민공간…'512건' 의미는 (bizwatch.co.kr) https://news.bizwatch.co.kr/article/real_estate/2026/12/15/0039
+- "북극항로 시대 대비해 극지환경 적응력 갖춘 인재 육성" [혁신 지역대학... (fnnews.com) https://www.fnnews.com/news/202612151856517275
+- 이명희 자택 최고가…서울 단독주택 공시가 5%↑ (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261215185630k1k
+- [채권-마감] 코스피 '5천선'·외국인 강한 순매수…국고 10년 3.5%대 진입 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449736
+- 대기업 R&D 거점 중심 산업 생태계 재편… 송파·위례 일대 직주근접 주... (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054192
+- 기기 수출 넘어 AI 서비스 수출로…씨어스, 글로벌 '수익모델' 확장 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065606785599712
+- 청년·신혼부부 공공임대주택 임대료 지원 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=942490
+- 매매 묶인 경기 5곳 폭등세… 서울 전세는 집값보다 더 뛰었다 [ 부동산 ... (fnnews.com) https://www.fnnews.com/news/202612151852319949

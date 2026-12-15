@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-15T18:10:57.343422+09:00",
- "ended": [],
+ "updated": "2026-12-15T19:08:38.535765+09:00",
+ "ended": [
+  "6시 내고향",
+  "생방송 투데이",
+  "오늘N"
+ ],
  "articles": [
+  {
+   "title": "오늘N 맛집 소개, 간장게장·양념게장·꽃게탕 '꽃게 삼총사'…주요 특...",
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636420",
+   "t": "2026-12-15T17:56:00+09:00",
+   "show": "오늘N",
+   "by": "cbci.co.kr"
+  },
+  {
+   "title": "' 오늘N ' 강화도 간장게장·양념게장·꽃게탕 맛집",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301314",
+   "t": "2026-12-15T13:50:00+09:00",
+   "show": "오늘N",
+   "by": "topstarnews.net"
+  },
   {
    "title": "남양유업, '테이크핏 맥스' 활용한 겨울철 레시피 제안",
    "link": "http://www.finomy.com/news/articleView.html?idxno=269979",
@@ -15,13 +33,6 @@
    "t": "2026-12-15T09:50:00+09:00",
    "show": null,
    "by": "sisunnews.co.kr"
-  },
-  {
-   "title": "남양유업 테이크핏, 겨울 간식과 만났다...단백질 더한 이색 레시피 공...",
-   "link": "http://www.popcornnews.net/news/articleView.html?idxno=144115",
-   "t": "2026-12-15T08:34:00+09:00",
-   "show": null,
-   "by": "popcornnews.net"
   },
   {
    "title": "“고추참치 요즘에도 먹나” 했더니…틱톡 레시피 로 ‘美친 인기’",
@@ -53,6 +64,16 @@
   }
  ],
  "dishes": [
+  {
+   "name": "꽃게탕",
+   "count": 2,
+   "shows": [
+    "오늘N"
+   ],
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636420",
+   "title": "오늘N 맛집 소개, 간장게장·양념게장·꽃게탕 '꽃게 삼총사'…주요 특...",
+   "t": "2026-12-15T17:56:00+09:00"
+  },
   {
    "name": "오리만두",
    "count": 1,

@@ -1,44 +1,46 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-16 07:08 (한국 시간)
+갱신: 2026-12-16 08:10 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 28곳)
-   - [토목 점검] 철도 136조·공항 16조 계획…'선별 수주' 가능성 https://www.fetv.co.kr/news/articleView.html?idxno=315410
-   - [연무대] 안양 철도 지하화, 재정 파고 넘을까 http://www.kgnews.co.kr/news/article.html?no=923784
-   - 고속도로 뚫린 강진서 새해 첫 질주…'러닝페스타' 모집 https://www.jnilbo.com/news/articleView.html?idxno=90000093468
-2. **부동산 호재** (언론사 13곳)
+   - 최원용 평택시장, GTX-C 남부 연장 본선 동시 개통 위한 정부 역할 촉구 https://www.m-i.kr/news/articleView.html?idxno=2031498
+   - 화성특례시, 동탄트램 1단계 실시설계 착수보고회서 추진 일정 점검 https://www.m-i.kr/news/articleView.html?idxno=2031494
+   - 금천 독산~관악 신림 잇는 광역철도 추진…4개 지자체, 국가철도망 신규... https://biz.heraldcorp.com/article/10970673?ref=naver
+2. **부동산 호재** (언론사 11곳)
+   - 상계주공1단지 재건축 추진위 승인…최고 37층·2427가구 추진 https://www.edaily.co.kr/News/Read?newsId=01836806645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
    - [2026 건설실록②] 압구정에 승부 건 현대건설…강남 재건축 강자 입증 http://www.inews24.com/view/2036817
    - 노원 재건축 속도 낸다…상계주공1단지 추진위 14일 만에 승인 https://biz.heraldcorp.com/article/10970612?ref=naver
-   - 내년 인테리어 업계 격전지는 ‘재건축ㆍ리모델링’ https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141347479160185
-3. **정책브리핑** (언론사 1곳)
-   - 행정안전부 장관, 서울 서대문구 주택 화재 관련 긴급 지시 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793934&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 28곳)
-   - 삼성증권, 신규 계좌에 국내주식 투자지원금 2만 원 지급 外 https://www.rcast.co.kr/news/articleView.html?idxno=32342
-   - “88% 잃어도 월급 만 받으면 물타기”…한국인만 유독 왜? [잇슈 머니] https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739903&ref=A
-   - '여성은 시급제, 남성은 월급 제' OKF 성차별 의혹 https://www.labortoday.co.kr/news/articleView.html?idxno=238261
-5. **추가** (언론사 23곳)
-   - 김정관 “관세율 15% 유지가 대미 투자의 전제”…추가 납입 요구 근거... https://www.hani.co.kr/arti/international/america/1292205.html
-   - [BS모닝] 코픽스 최고치·한은 추가 긴축 시사…주담대 금리 아직 ‘정... http://www.segyebiz.com/newsView/20261215517184?OutUrl=naver
-   - 美 76억불 추가 송금 요구에...김정관 “근거·타당성 논의” https://www.sedaily.com/article/20127178?ref=naver
-6. **투자** (언론사 20곳)
-   - 180년 전 철도 투자 열풍의 경고… AI 증시도 역사 반복하나 https://www.newscj.com/news/articleView.html?idxno=3457889
-   - 김정관 “관세율 15% 유지가 대미 투자의 전제”…추가 납입 요구 근거... https://www.hani.co.kr/arti/international/america/1292205.html
-   - 이경수 코스맥스 회장이 6번 찬성한 美지주사 투자...장부가 다시 '0원' https://www.insight.co.kr/news/586282
-7. **물가** (언론사 17곳)
-   - 고유가에 반도체 호황까지…고 물가 장기화 우려 [한강로 경제브리핑] https://www.segye.com/newsView/20261215516500?OutUrl=naver
-   - '물가 안정' 고삐 죄는 한은 "물가목표 확신 들 때까지 대응" https://biz.sbs.co.kr/article_hub/20000353019?division=NAVER
-   - 뉴욕증시, 물가 쇼크·AI 수익성 회의론에 동반 하락…다우 1.62% 급락 https://www.ziksir.com/news/articleView.html?idxno=157126
-8. **금리** (언론사 17곳)
-   - [BS모닝] 코픽스 최고치·한은 추가 긴축 시사…주담대 금리 아직 ‘정... http://www.segyebiz.com/newsView/20261215517184?OutUrl=naver
-   - [DQN] 이환주號 국민은행, 차주별 금리 '온도차'…701~750점 부담 '확대'... https://www.fntimes.com/html/view.php?ud=202612151914319986b4a7c6999c_18
-   - “금 한 돈에 58만 원”…내년 금리 인상 전 ‘줍줍’ 기회? [잇슈 머니... https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739904&ref=A
-9. **코스피** (언론사 14곳)
-   - 널뛰는 코스피 , 전세계 증시 변동성 '최고'…연말까지 살얼음판 https://www.news1.kr/finance/general-stock/6388011
-   - 美 증시 연이틀 급락…코스피 5000선 방어 위태 https://www.ebn.co.kr/news/articleView.html?idxno=1734615
-   - 코스피 ·코스닥 전 거래일(15일) 주요공시는... 올릭스, 450억원 규모 제... https://www.pinpointnews.co.kr/news/articleView.html?idxno=514539
-10. **파생결합증권 사채** (언론사 7곳)
-   - 파생결합증권·사채 잔액 100조 육박…1년 사이 11% 증가 https://biz.sbs.co.kr/article_hub/20000353030?division=NAVER
-   - 파생결합증권·사채 잔액 100조 육박…전년 동기 대비 11% 증가 https://www.jnilbo.com/news/articleView.html?idxno=90000093876
-   - 3분기 파생결합증권·사채 잔액 100조 육박…1년 새 11%↑ https://www.edaily.co.kr/News/Read?newsId=01305446645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+3. **정책브리핑** (언론사 5곳)
+   - [보도참고] 식약처, K-푸드 수출 지원을 위한 '미국 식품첨가물 신청 가이드' 배포 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793938&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=
+   - 식품안전담보사업, 중소 K-푸드 수출 경쟁력 높였다 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793937&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=
+   - 소방 관련 법 위반 수사, 역량과 신뢰 함께 높인다. 소방특사경 수사 전문성 강화 대책 본격 추진 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793936&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=
+4. **월급·생활 속 경제** (언론사 25곳)
+   - 생활비에 등록금까지…겨울방학 알바 구직 학생 29.8% “일자리 두 개 이... https://www.gosiweek.com/article/1065567819889446
+   - 고물가에 ' 생활비 카드' 뜬다…카드업계, '맞춤형 혜택' 통해 고객 유치... https://www.youthdaily.co.kr/news/article.html?no=231226
+   - 아메리카 쇼크, 연봉 1억에도 생계난 https://www.bntnews.co.kr/article/view/bnt202612160049
+5. **엔비디아** (언론사 20곳)
+   - 커지는 미국 물가상승 우려…엔비디아 '또' 52주 최저가[뉴스새벽배송] https://www.edaily.co.kr/News/Read?newsId=01866326645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - [오늘의 투자전략] 엔비디아 악재·긴축 경계…" 코스피 저가 매수 유입... https://www.etoday.co.kr/news/view/2661370
+   - [3분증시] 뉴욕증시, 긴축우려에 하락…엔비디아 '반토막' http://www.yonhapnewstv.co.kr/news/MYH20261216080301GQv
+6. **금리** (언론사 22곳)
+   - 저축은행, 중 금리 상한보다 3%p 낮게 빌려주면 영업구역 실적 2배 인정 https://www.newsway.co.kr/news/view?ud=2026121517203060781
+   - 美 장단기 금리 차 '제로' 임박…역전되면 증시엔 기회? https://view.asiae.co.kr/article/2026121515280904069
+   - 中 10년물 국채 금리 1.5%…디플레 우려에 사상 최저 https://www.g-enews.com/view.php?ud=2026121607434375279a1f309431_1
+7. **뉴욕증시** (언론사 18곳)
+   - [3분증시] 뉴욕증시, 긴축우려에 하락…엔비디아 '반토막' http://www.yonhapnewstv.co.kr/news/MYH20261216080301GQv
+   - [마켓무버]뉴욕증시, 오라클 호실적에도 일제히 하락…근원 물가 ·연준 ... https://www.edaily.co.kr/News/Read?newsId=01787606645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 엔비디아 두 달여 만에 반토막·다우 1.62% 급락…뉴욕증시, 오라클 9.86... https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065566505020749
+8. **투자** (언론사 21곳)
+   - 고려아연, 몸값 재평가 열쇠는 '희소금속·美 투자 수익률' https://www.fnnews.com/news/202612160755473473
+   - "합의서 도장 찍기 전 1분만 투자"…법무법인 대건, 교통사고 합의금 계... http://www.e2news.com/news/articleView.html?idxno=337127
+   - 뉴욕증시, 추가 긴축·AI 투자 우려에 일제히 하락...엔비디아 두 달 만... https://www.m-economynews.com/news/article.html?no=74458
+9. **추가 긴축** (언론사 10곳)
+   - 뉴욕 연은 총재 "인플레이션 너무 높아...내년 추가 긴축 가능성↑" http://www.opinionnews.co.kr/news/articleView.html?idxno=148415
+   - 美 증시, 추가 긴축 우려에 일제히 하락…엔비디아 두 달 만에 ‘반 토... https://biz.heraldcorp.com/article/10970681?ref=naver
+   - 뉴욕증시, 추가 긴축·AI 투자 우려에 일제히 하락...엔비디아 두 달 만... https://www.m-economynews.com/news/article.html?no=74458
+10. **저축은행** (언론사 13곳)
+   - 저축은행, 중 금리 상한보다 3%p 낮게 빌려주면 영업구역 실적 2배 인정 https://www.newsway.co.kr/news/view?ud=2026121517203060781
+   - 대형 저축은행 주식 투자한도 2배로…비수도권 기업 대출 한도 상향 https://view.asiae.co.kr/article/2026121601390901155
+   - 저축은행 규제 두 갈래 손질…지역 대출 문턱 낮추고 레버리지 위험 더 ... http://www.joseilbo.com/news/news_read.php?uid=581896&class=18&grp=
 
 ## 신청 마감 임박
 - 2026 연말정산 환급금 조회 기간·신청 방법 (마감 2026-12-31) https://www.bntnews.co.kr/article/view/bnt202612150248
@@ -47,33 +49,33 @@
 - 청주시, 생분해성 피복 필름 지원 사업 신청 접수 ⋯내년 1월 15일까지 (마감 2027-01-15) http://www.cctimes.kr/news/articleView.html?idxno=942312
 
 ## 최근 24시간 소식
-- 행정안전부 장관, 서울 서대문구 주택 화재 관련 긴급 지시 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793934&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=
-- [동북아 정세 브리핑] 北 김정은 핵무기기지 방문·G20 도럴 선언 채택·... (kor.theasian.asia) http://kor.theasian.asia/archives/425871
-- 180년 전 철도 투자 열풍의 경고… AI 증시도 역사 반복하나 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3457889
-- 의료 AI, 임상 성과 기반 '기관 단위 보상' 제언 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3018977
-- 식품 상장사 평판 1위 삼양식품…CJ제일제당·오뚜기 순위는? (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514552
-- 김정관 “관세율 15% 유지가 대미 투자의 전제”…추가 납입 요구 근거... (hani.co.kr) https://www.hani.co.kr/arti/international/america/1292205.html
-- 현대·삼성 이어 GS도 ‘10조 클럽’ 눈 앞…‘압여목성’이 판 키웠다... (sedaily.com) https://www.sedaily.com/article/20127112?ref=naver
-- 현대차, 파업·관세·원자재 '직격타'…연간 판매 400만대 사수 ‘빨간불... (socialvalue.kr) https://www.socialvalue.kr/news/view/1065595398462840
-- 리센느, BTS 제치고 12월 브랜드평판 1위…에이티즈 3위 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514551
-- [2026 바이오 10대 뉴스] 글로벌 기술수출 가속…CDMO 영토 확장·신약 경... (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=307005
-- 광주비엔날레 잔혹사 (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1797372000806359085
-- [MUST KNOW5]마이크로소프트, JP모건 최선호주 편입·테슬라 FSD 유럽 승인 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01561286645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 뉴욕증시, 추가긴축 우려와 AI투자 경계감 등 영향 하락⋯엔비디아 3%대... (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=448708
-- 이경수 코스맥스 회장이 6번 찬성한 美지주사 투자...장부가 다시 '0원' (insight.co.kr) https://www.insight.co.kr/news/586282
-- 클래시스, 中서 '볼뉴머' 2000대 승부수…써마지와 정면 승부 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026121513083454127
-- [오늘의 주요일정·16일] 서울중앙지법, 엄성환 정종철 '쿠팡 퇴직금 미... (safetimes.co.kr) https://www.safetimes.co.kr/news/articleView.html?idxno=248582
-- LG이노텍, 반도체 기판 ‘3조 승부수’ 띄운다…韓·베트남에 생산거점 (mk.co.kr) https://www.mk.co.kr/article/12235208
-- 박형덕 동두천시장 “75년 안보희생, 이제는 국가가 책임져야” (munhwa.com) https://www.munhwa.com/article/11638974?ref=naver
-- [Who Is ?] 최진일 이마트24 대표이사 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=454545
-- [Who Is ?] 이현빈 한국남동발전 사장 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=454456
-- [더벨][Korean Paper] 사모로 물꼬 튼 쏘카, 공모 외화채 문턱 넘을까 (thebell.co.kr) https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612141403465880109542
-- [BS모닝] 코픽스 최고치·한은 추가 긴축 시사…주담대 금리 아직 ‘정... (segyebiz.com) http://www.segyebiz.com/newsView/20261215517184?OutUrl=naver
-- [DQN] 이환주號 국민은행, 차주별 금리 '온도차'…701~750점 부담 '확대'... (fntimes.com) https://www.fntimes.com/html/view.php?ud=202612151914319986b4a7c6999c_18
-- [Invest]회사채 시장 회복 기대에도…증권사 DCM은 영구채·구조화 영업... (investchosun.com) https://www.investchosun.com/site/data/html_dir/2026/12/15/2026121580082.html
-- 고유가에 반도체 호황까지…고 물가 장기화 우려 [한강로 경제브리핑] (segye.com) https://www.segye.com/newsView/20261215516500?OutUrl=naver
-- [더벨][IPO 모니터] 리벨리온, 예심 청구 연기…상장시장 논의 해 넘긴다 (thebell.co.kr) https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612141210015440102369
-- 반도체 호황에도 내수 침체… 고소득층 지갑은 해외에서 열렸다 (weekly.donga.com) https://weekly.donga.com/3/all/11/6502558/1
-- [천지일보 이슈종합] 조희대 대법원장 탄핵소추·법관 반발·대학가 시... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3457876
-- [더벨]리벨리온, 삼성전자 투자 유치 추진 'SK그룹 동의 관건' (thebell.co.kr) https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612151626026000108548
-- 이 대통령, K-디스카운트 극복 외치지만…시장 신뢰 회복은 ‘공염불’ (dailian.co.kr) https://www.dailian.co.kr/news/view/1727658/?sc=Naver
+- “중국 여행 취소해야 하나”…학교까지 문 닫고 비행기 830여편 결항, ... (sedaily.com) https://www.sedaily.com/article/20127192?ref=naver
+- [보도참고] 식약처, K-푸드 수출 지원을 위한 '미국 식품첨가물 신청 가이드' 배포 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793938&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=
+- 식품안전담보사업, 중소 K-푸드 수출 경쟁력 높였다 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793937&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=
+- 소방 관련 법 위반 수사, 역량과 신뢰 함께 높인다. 소방특사경 수사 전문성 강화 대책 본격 추진 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793936&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=
+- 주한아세안대사단 초청 한반도 정세 간담회 개최 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793935&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=
+- 뉴욕 연은 총재 "인플레이션 너무 높아...내년 추가 긴축 가능성↑" (opinionnews.co.kr) http://www.opinionnews.co.kr/news/articleView.html?idxno=148415
+- [대한항공, 더 큰 하늘로/③끝]38년 유산 이어 새 항로로…고객·직원이... (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=121518
+- 커지는 미국 물가상승 우려…엔비디아 '또' 52주 최저가[뉴스새벽배송] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01866326645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 신한카드, 쿠팡·유튜브부터 챗GPT·클로드까지…연말 디지털·AI 구독 캐... (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065567961245449
+- 창원시, CTX-진해선 국가 계획 반영 후속 행보···사비선 철거 공약 이... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2504799
+- 힐스테이트, 12월 아파트 브랜드평판 빅데이터 1위…롯데캐슬 2위·래미... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612160758361274d0a8833aad_23
+- 국제 금값, 저가 매수세에 상승⋯금 선물 1.31%↑ (etoday.co.kr) https://www.etoday.co.kr/news/view/2661374
+- [증시키워드] 반도체 약세…레인보우로보틱스·안랩 등 로봇·보안주 급... (etoday.co.kr) https://www.etoday.co.kr/news/view/2661373
+- [AI MY 증시전망] 코스피 , 美 긴축 우려에 하락 출발 전망 (newspim.com) https://www.newspim.com/news/view/20261216000086
+- 신한투자證 "고려아연, 4분기 실적 부진에도 3월 주총 모멘텀 주목" (etoday.co.kr) https://www.etoday.co.kr/news/view/2661375
+- [오늘의 운세] 2026년 12월 16일 수요일 띠별 운세… 소띠 '대길' 말띠·... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3087145
+- “한국 지방도시 무너진다” 외국인 영상 속 광주 상권 ‘민낯’ (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1797375600806395006
+- [마켓뷰] 긴축 우려·AI투자 경계감 지속…'5천피' 지켜낼까 (yna.co.kr) https://www.yna.co.kr/view/AKR20261216024600008?input=1195m
+- 하루 새 22원 뛴 환율…외국인 매도에 상승 압력 여전[외환브리핑] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01846646645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 생활비에 등록금까지…겨울방학 알바 구직 학생 29.8% “일자리 두 개 이... (gosiweek.com) https://www.gosiweek.com/article/1065567819889446
+- [해외실적 딥다이브] [우리은행] 美서 성과 낸 기업금융, 유럽으로 확대 (dealsitetv.com) https://news.dealsitetv.com/articles/179844
+- 힐스테이트, 아파트 브랜드평판 2026년 12월...1위 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=20261216080251371146a9e4dd7f_30
+- '소득 크레바스'는 소득 공백기, '올인클루시브'는 모두 포함…쉬운 우... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121608054301056
+- [오늘의 투자전략] 엔비디아 악재·긴축 경계…" 코스피 저가 매수 유입... (etoday.co.kr) https://www.etoday.co.kr/news/view/2661370
+- [3분증시] 뉴욕증시, 긴축우려에 하락…엔비디아 '반토막' (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261216080301GQv
+- <김삼기의 시사펀치> 한국은 정년 연장, 프랑스는 왜 반대했나 (ilyosisa.co.kr) https://www.ilyosisa.co.kr/news/article.html?no=259625
+- 고 물가 에 '생활비 카드' 뜬다…카드업계, '맞춤형 혜택' 통해 고객 유치... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231226
+- 지노믹트리 급여 도전…넥스아이·ABL바이오 기술수출 기대감[바이오맥... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01813846645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 청년 생애 첫 국민연금 보험료 지원(18세) (korea.kr) https://www.korea.kr/multi/visualNewsView.do?newsId=148978038&call_from=naver_news
+- [르포]"모교의 추락, 더 이상은 안돼"...두산그룹에 경고장 날린 중앙대... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231242

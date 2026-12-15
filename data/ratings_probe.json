@@ -1,10 +1,10 @@
 {
- "at": "2026-12-16T07:08:30.706975+09:00",
+ "at": "2026-12-16T08:10:39.777013+09:00",
  "sample": {
   "1": {
    "success": true,
    "tab": "terrestrial-daily",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "market": "전국",
    "ch_group": 1,
    "precision": 1,
@@ -17,24 +17,24 @@
      "rank": 1,
      "channel": "KBS1",
      "program": "KBS1일일드라마(엄마가미쳤어요)",
-     "value": 11.7
+     "value": 11.6
     },
     {
      "rank": 2,
      "channel": "KBS2",
      "program": "KBS2일일드라마(욕망의덫)",
-     "value": 9.2
+     "value": 9.1
     }
    ],
-   "latest_daily": "2026-12-14",
+   "latest_daily": "2026-12-15",
    "latest_weekly": "2026-12-07 ~ 2026-12-13",
-   "latest_daily_raw": "20261214",
+   "latest_daily_raw": "20261215",
    "latest_weekly_raw": "20261207-20261213"
   },
   "2": {
    "success": true,
    "tab": "general-daily",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "market": "전국",
    "ch_group": 2,
    "precision": 3,
@@ -47,24 +47,24 @@
      "rank": 1,
      "channel": "JTBC",
      "program": "JTBC뉴스룸",
-     "value": 3.223
+     "value": 3.142
     },
     {
      "rank": 2,
-     "channel": "채널A",
-     "program": "탐정들의영업비밀",
-     "value": 2.253
+     "channel": "TV CHOSUN",
+     "program": "TV조선뉴스9",
+     "value": 2.403
     }
    ],
-   "latest_daily": "2026-12-14",
+   "latest_daily": "2026-12-15",
    "latest_weekly": "2026-12-07 ~ 2026-12-13",
-   "latest_daily_raw": "20261214",
+   "latest_daily_raw": "20261215",
    "latest_weekly_raw": "20261207-20261213"
   },
   "3": {
    "success": true,
    "tab": "cable-daily",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "market": "전국",
    "ch_group": 3,
    "precision": 3,
@@ -77,18 +77,18 @@
      "rank": 1,
      "channel": "tvN",
      "program": "두번째시그널<본>",
-     "value": 4.926
+     "value": 5.986
     },
     {
      "rank": 2,
      "channel": "ENA",
      "program": "크래시2<본>",
-     "value": 3.736
+     "value": 4.28
     }
    ],
-   "latest_daily": "2026-12-14",
+   "latest_daily": "2026-12-15",
    "latest_weekly": "2026-12-07 ~ 2026-12-13",
-   "latest_daily_raw": "20261214",
+   "latest_daily_raw": "20261215",
    "latest_weekly_raw": "20261207-20261213"
   }
  }

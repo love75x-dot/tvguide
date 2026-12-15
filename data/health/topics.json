@@ -1,16 +1,28 @@
 {
- "updated": "2026-12-16T07:08:34.028553+09:00",
+ "updated": "2026-12-16T08:10:43.621032+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 37,
+   "count": 39,
    "angles": [
     "에 좋은",
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "성남시 독감 접종률 45.6%…감염 이력 있어도 접종 권고",
+     "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1109884",
+     "t": "2026-12-16T08:10:00+09:00",
+     "by": "discoverynews.kr"
+    },
+    {
+     "title": "성남시, 독감 회복 뒤에도 예방접종 권고…다른 유형 재감염 우려",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2031518",
+     "t": "2026-12-16T07:46:00+09:00",
+     "by": "m-i.kr"
+    },
     {
      "title": "‘단순 감기인 줄 알았는데…’ 영유아엔 독감 보다 위험한 ‘RSV’",
      "link": "https://www.kukinews.com/article/view/kuk202612150231?mtm_campaign=naver",
@@ -28,18 +40,6 @@
      "link": "https://www.kwnews.co.kr/article/20261215501492",
      "t": "2026-12-16T00:25:00+09:00",
      "by": "kwnews.co.kr"
-    },
-    {
-     "title": "독감 환자 최다 찍었는데…\"아직 정점 안 왔다\" 백신 권고",
-     "link": "https://news.jtbc.co.kr/article/NB12333128?influxDiv=NAVER",
-     "t": "2026-12-15T21:04:00+09:00",
-     "by": "jtbc.co.kr"
-    },
-    {
-     "title": "[사설] 독감 ·RSV 급증, 방역수칙 철저히 지키자",
-     "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1557615",
-     "t": "2026-12-15T19:32:00+09:00",
-     "by": "knnews.co.kr"
     }
    ]
   },
@@ -251,6 +251,48 @@
    ]
   },
   {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 12,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "하루 4.5분 '숨찬 일상 움직임'이면 치매 위험 절반 낮아져",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=102875",
+     "t": "2026-12-16T08:00:00+09:00",
+     "by": "k-health.com"
+    },
+    {
+     "title": "목둘레로 보는 치매 위험…‘이런’ 노년 남성, 발병 가능성 4배 높다",
+     "link": "https://www.nongmin.com/article/20261214500696",
+     "t": "2026-12-16T05:03:00+09:00",
+     "by": "nongmin.com"
+    },
+    {
+     "title": "“치매 위험 낮추는 과일 따로 있다”…전문가가 권장한 일주일 섭취 량",
+     "link": "https://www.radiokorea.com/news/article.php?uid=512617",
+     "t": "2026-12-15T22:40:00+09:00",
+     "by": "radiokorea.com"
+    },
+    {
+     "title": "한국인 10명 중 7명 감염이라는데…치매 위험 높이는 이 바이러스",
+     "link": "https://www.hankyung.com/article/2026121521807",
+     "t": "2026-12-15T21:09:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "대구한의대 간호학과 학생들, 어르신 치매·삼킴장애 예방 돕는다",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094345",
+     "t": "2026-12-15T16:20:00+09:00",
+     "by": "kyongbuk.co.kr"
+    }
+   ]
+  },
+  {
    "name": "다이어트",
    "kind": "운동·생활",
    "count": 11,
@@ -288,86 +330,6 @@
      "link": "https://www.newsis.com/view/NISX20261214_0003907943",
      "t": "2026-12-14T14:30:00+09:00",
      "by": "newsis.com"
-    }
-   ]
-  },
-  {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 11,
-   "angles": [
-    "부작용",
-    "에 좋은",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "목둘레로 보는 치매 위험…‘이런’ 노년 남성, 발병 가능성 4배 높다",
-     "link": "https://www.nongmin.com/article/20261214500696",
-     "t": "2026-12-16T05:03:00+09:00",
-     "by": "nongmin.com"
-    },
-    {
-     "title": "“치매 위험 낮추는 과일 따로 있다”…전문가가 권장한 일주일 섭취 량",
-     "link": "https://www.radiokorea.com/news/article.php?uid=512617",
-     "t": "2026-12-15T22:40:00+09:00",
-     "by": "radiokorea.com"
-    },
-    {
-     "title": "한국인 10명 중 7명 감염이라는데…치매 위험 높이는 이 바이러스",
-     "link": "https://www.hankyung.com/article/2026121521807",
-     "t": "2026-12-15T21:09:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "대구한의대 간호학과 학생들, 어르신 치매·삼킴장애 예방 돕는다",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094345",
-     "t": "2026-12-15T16:20:00+09:00",
-     "by": "kyongbuk.co.kr"
-    },
-    {
-     "title": "AI가 계산한 '뇌 나이', 치매 위험 예측 지표로 활용",
-     "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99567",
-     "t": "2026-12-15T16:16:00+09:00",
-     "by": "kmedinfo.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [],
-   "items": [
-    {
-     "title": "“아차, 나는 당뇨 전 단계인데”… 단감, 곶감 어떻게 먹을까?",
-     "link": "https://kormedi.com/?p=2925081",
-     "t": "2026-12-15T19:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "[의학바이오게시판] \"비만약으로 소비되는 마운자로, 당뇨 급여화가 우...",
-     "link": "https://www.dongascience.com/news/view/81415",
-     "t": "2026-12-15T18:12:00+09:00",
-     "by": "dongascience.com"
-    },
-    {
-     "title": "고혈압·당뇨 관리 지역 넓힌다…내년 센터 20곳 추가",
-     "link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/15/RQAQJPQ4PJD6HFCICXI4RQPQOM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-15T14:42:00+09:00",
-     "by": "biz.chosun.com"
-    },
-    {
-     "title": "당뇨에 살쪘다면 5~7% 감량부터⋯70kg이면 몇 kg?",
-     "link": "https://kormedi.com/?p=2924829",
-     "t": "2026-12-15T11:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "아침 공복에 시리얼, 빵 먹었더니… 당뇨 전 단계, 체중에 어떤 변화가...",
-     "link": "https://kormedi.com/?p=2924285",
-     "t": "2026-12-14T19:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -450,6 +412,44 @@
    ]
   },
   {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [],
+   "items": [
+    {
+     "title": "“아차, 나는 당뇨 전 단계인데”… 단감, 곶감 어떻게 먹을까?",
+     "link": "https://kormedi.com/?p=2925081",
+     "t": "2026-12-15T19:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "[의학바이오게시판] \"비만약으로 소비되는 마운자로, 당뇨 급여화가 우...",
+     "link": "https://www.dongascience.com/news/view/81415",
+     "t": "2026-12-15T18:12:00+09:00",
+     "by": "dongascience.com"
+    },
+    {
+     "title": "고혈압·당뇨 관리 지역 넓힌다…내년 센터 20곳 추가",
+     "link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/15/RQAQJPQ4PJD6HFCICXI4RQPQOM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-15T14:42:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "당뇨에 살쪘다면 5~7% 감량부터⋯70kg이면 몇 kg?",
+     "link": "https://kormedi.com/?p=2924829",
+     "t": "2026-12-15T11:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "아침 공복에 시리얼, 빵 먹었더니… 당뇨 전 단계, 체중에 어떤 변화가...",
+     "link": "https://kormedi.com/?p=2924285",
+     "t": "2026-12-14T19:02:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "우유",
    "kind": "식품·제철",
    "count": 8,
@@ -492,40 +492,40 @@
    ]
   },
   {
-   "name": "대장암",
-   "kind": "질환·증상",
+   "name": "유산균",
+   "kind": "영양제",
    "count": 6,
    "angles": [],
    "items": [
     {
-     "title": "키트루다도 고전한 MSS 대장암…넥스아이 ‘NXI-201’ 더했더니",
-     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336673",
-     "t": "2026-12-15T20:02:00+09:00",
-     "by": "yakup.com"
+     "title": "웰링잇, CJ온스타일 '브티나는 생활'서 신제품 '노르딕 유산균 3' 선봬",
+     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=36987",
+     "t": "2026-12-16T08:00:00+09:00",
+     "by": "biotimes.co.kr"
     },
     {
-     "title": "대변으로 대장암 징후 찾는다···지노믹트리 '얼리텍-C' 정식 임상 도...",
-     "link": "http://www.hellodd.com/news/articleView.html?idxno=114231",
-     "t": "2026-12-14T18:54:00+09:00",
-     "by": "hellodd.com"
+     "title": "웰링잇, 12월 16일 CJ온스타일 모바일 라이브 첫 론칭…'노르딕 유산균...",
+     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251703",
+     "t": "2026-12-16T08:00:00+09:00",
+     "by": "sisunnews.co.kr"
     },
     {
-     "title": "대장암 혈액검사의 진화⋯DNA 대신 ‘당 구조’로 암 89% 찾아냈다",
-     "link": "https://kormedi.com/?p=2924214",
-     "t": "2026-12-14T15:39:00+09:00",
-     "by": "kormedi.com"
+     "title": "유산균은 화장품으로, 콩은 피부 재생 원료로…K뷰티 뛰어든 식품업계",
+     "link": "https://www.donga.com/news/Economy/article/all/20261214/135197084/1",
+     "t": "2026-12-14T16:41:00+09:00",
+     "by": "donga.com"
     },
     {
-     "title": "지노믹트리, 대장암 보조진단 체외진단검사 '얼리텍 -C' 신의료기술평가...",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=759104",
-     "t": "2026-12-14T14:56:00+09:00",
-     "by": "newsprime.co.kr"
+     "title": "쎌바이오텍, 국제 식품 안전 인증 'FSSC 22000' 획득…글로벌 유산균 시장...",
+     "link": "https://www.ajunews.com/view/20261214135207875",
+     "t": "2026-12-14T15:04:00+09:00",
+     "by": "ajunews.com"
     },
     {
-     "title": "온코닉, 근육대사 신약...\"대장암·소세포폐암 모델서 근육량 등 보호\"",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145464",
-     "t": "2026-12-14T09:14:00+09:00",
-     "by": "medisobizanews.com"
+     "title": "쎌바이오텍, 국제 식품 안전 인증…2688억 유산균 수출에 날개",
+     "link": "https://www.dailypharm.com/user/news/345705?REFERER=NP",
+     "t": "2026-12-14T14:44:00+09:00",
+     "by": "dailypharm.com"
     }
    ]
   },
@@ -609,6 +609,44 @@
      "link": "https://www.naeil.com/news/read/612160?ref=naver",
      "t": "2026-12-13T11:36:00+09:00",
      "by": "naeil.com"
+    }
+   ]
+  },
+  {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "키트루다도 고전한 MSS 대장암…넥스아이 ‘NXI-201’ 더했더니",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336673",
+     "t": "2026-12-15T20:02:00+09:00",
+     "by": "yakup.com"
+    },
+    {
+     "title": "대변으로 대장암 징후 찾는다···지노믹트리 '얼리텍-C' 정식 임상 도...",
+     "link": "http://www.hellodd.com/news/articleView.html?idxno=114231",
+     "t": "2026-12-14T18:54:00+09:00",
+     "by": "hellodd.com"
+    },
+    {
+     "title": "대장암 혈액검사의 진화⋯DNA 대신 ‘당 구조’로 암 89% 찾아냈다",
+     "link": "https://kormedi.com/?p=2924214",
+     "t": "2026-12-14T15:39:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "지노믹트리, 대장암 보조진단 체외진단검사 '얼리텍 -C' 신의료기술평가...",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=759104",
+     "t": "2026-12-14T14:56:00+09:00",
+     "by": "newsprime.co.kr"
+    },
+    {
+     "title": "온코닉, 근육대사 신약...\"대장암·소세포폐암 모델서 근육량 등 보호\"",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145464",
+     "t": "2026-12-14T09:14:00+09:00",
+     "by": "medisobizanews.com"
     }
    ]
   },
@@ -723,38 +761,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631333",
      "t": "2026-12-14T10:12:00+09:00",
      "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "유산균은 화장품으로, 콩은 피부 재생 원료로…K뷰티 뛰어든 식품업계",
-     "link": "https://www.donga.com/news/Economy/article/all/20261214/135197084/1",
-     "t": "2026-12-14T16:41:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "쎌바이오텍, 국제 식품 안전 인증 'FSSC 22000' 획득…글로벌 유산균 시장...",
-     "link": "https://www.ajunews.com/view/20261214135207875",
-     "t": "2026-12-14T15:04:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "쎌바이오텍, 국제 식품 안전 인증…2688억 유산균 수출에 날개",
-     "link": "https://www.dailypharm.com/user/news/345705?REFERER=NP",
-     "t": "2026-12-14T14:44:00+09:00",
-     "by": "dailypharm.com"
-    },
-    {
-     "title": "넘버랩, 올리브오일 유산균 ‘101 다이어트 유산균 겔’ 첫 구매 990원 이...",
-     "link": "https://www.kbsm.net/news/view.php?idx=545790",
-     "t": "2026-12-14T11:00:00+09:00",
-     "by": "kbsm.net"
     }
    ]
   },

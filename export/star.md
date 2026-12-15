@@ -1,55 +1,55 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-15 21:10 (한국 시간)
+갱신: 2026-12-15 22:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 소녀시대 태연 "사람답게 살고 싶다"…결혼·연애 고민 고백 (기사 11건) https://news.nate.com/view/20261214n33726
 - [속보] 김종현♥이현주, 아이돌 출신 커플 탄생…동거 의혹엔 "사실 아... (기사 10건) https://news.nate.com/view/20261214n32009
 - 황보라 아들, '큰아빠' 하정우♥차정원 결혼식서 제대로 멋냈네…핑크 슈트... (기사 11건) https://news.nate.com/view/20261214n29287
 - 이다해♥세븐, '생후 13일' 딸 계정 오픈…비주얼에 랜선삼촌들 난리났다 (기사 3건) https://news.nate.com/view/20261214n31988
 - '신세계家' 애니, 파격 화보…겨우 가린 상체에 나른 눈빛 [N화보] (기사 2건) https://news.nate.com/view/20261214n25591
+- 47세 공유, 쩍 갈라진 근육에 팔자주름…'천천히 강렬하게' 똥구 만나 달라... (기사 4건) https://news.nate.com/view/20261214n17412
 - 신민아, 블랙 드레스+레드립의 정석…미국 시상식 빛낸 우아한 자태 [스타... (기사 2건) https://news.nate.com/view/20261214n33167
 - 이혜영, 이상민과 이혼 후 40억 빚 갚았다…"그쪽이 없다는데 어떡해" (남... (기사 19건) https://news.nate.com/view/20261214n18200
 - 야옹이, '여신강림' 실사판 비주얼…둘째 출산 해도 화사한 미모 [MHN:피... (기사 2건) https://news.nate.com/view/20261214n32386
+- '결혼지옥' 오은영, 남편 외도 의심·연락 수백 통 아내에 "치매 초기"[... (기사 5건) https://news.nate.com/view/20261214n34243
 - 박경혜, 성북구 새집 공개하자마자 비난 쏟아져…"임대인 양심도 없네"... (기사 1건) https://news.nate.com/view/20261215n01598
-- 20기 정숙, 지인 결혼식서 소개팅을?…'민폐 하객' 지적에 "소리 켜고 들어... (기사 2건) https://news.nate.com/view/20261215n01670
 - 김희애, 때아닌 '주름 논란'에 업계 관계자도 안타까움 "관리 잘한 누... (기사 1건) https://news.nate.com/view/20261215n09056
 - 김혜윤 '하이힐로 뽐낸 각선미'[엑's HD포토] (기사 2건) https://news.nate.com/view/20261215n13378
 - 31기 옥순, 마운자로 부작용에도 다이어트 대성공…프로필 사진 공개에 '연... (기사 1건) https://news.nate.com/view/20261215n16429
-- '미스트롯' 윤태화, 결혼 1년 만에 파경→싱글 특집서 당황…"이런 덴지 몰... (기사 1건) https://news.nate.com/view/20261215n14328
-- '1억 성형' 이세영, 재력 이 정도였어?…"대출 없는 집에 통장 여러 개" 천... (기사 2건) https://news.nate.com/view/20261215n12652
-- '오징어 게임' 이정재 딸이었네…'천강' 송혜교 곁 지킨 순경이 정체 [엑'... (기사 1건) https://news.nate.com/view/20261215n09915
 - "독일 여성 고소는 어떻게 됐나요"…이이경, 활동 재개에도 사생활 의혹 후... (기사 1건) https://news.nate.com/view/20261215n23395
 - '국민MC' 유재석, 45.7% 지지 받았다…'올해의 예능방송인' 15년 연속 1위 (기사 1건) https://news.nate.com/view/20261215n23126
 - 투애니원 막내 맞아? 공민지, 몰라보게 달라진 얼굴…노화 vs 성숙 '갑론... (기사 3건) https://news.nate.com/view/20261215n13488
 - 이효리, 지드래곤에 '러브콜' 통했나…한정판 신발 선물받고 "고마워" (기사 1건) https://news.nate.com/view/20261215n25172
+- [TD포토] 이연희 '애엄마 맞아? 변치않는 미모' (기사 3건) https://news.nate.com/view/20261215n23119
+- "두 가슴 살포시 부여잡고…" 리사, 풍만한 드레스 실루엣과 고혹적 포즈 '... (기사 1건) https://news.nate.com/view/20261215n26101
 
 ## 최근 연예 기사
+- ‘올해의 예능인’ 1위 유재석 2위 신동엽, 싹 다 남잔데… 5위에 이름 올린 ‘개그우먼’ (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EcjBMMlNqc0c1S1FfbW1GR0ZWMVlnM2JSXzdOdTcwREF3bkR3SzBSXzNMalpzOHVLSjFlV2xUcmJ2c0IxM196LTlKQ1AtYl82TUdob1Rn?oc=5
+- 공명, 밥값 내라는 유재석에 못 들은 척…결국 밥값 당첨 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SM1dITmpFRDRIaGI1WFh4YTRQbkJvZzJKTUM1MEtpS3JOSzBxX1VKYVQzVmtoZURBRnh0UXRFWERpNFp1YTZvVWxKY1ltTTB4bnZMYzNWT2Zfb0l5T25Md09BWWRVUQ?oc=5
+- 유재석 15년 연속 올해의 예능인 1위…절반이 뽑았다 (한국경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTFBROWw4UkxLQlhFck9BS1BxQVU2ejFLNFB6T0RtS3ZYdnhHTEhOUXF2ckxqc25relQtUzFNdzNvUnRNbmk1RW83a09ndUNLNHhIQ1NLbC00bEY2Zw?oc=5
+- 유재석, 사상 최초 3GO 어필에도 결국 STOP…"주식도 이렇게 해야" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zN0kwd3VWMl9fVHFweFhTZ1lIcngtY3FueWFISWZDZ3h3ZXY4eF90ajNROVoyRU8yRkcxd3FpU0lNNVBvWkEyUWFtUWo4S0hUdnBKTXhUbWFIRDA4dXhPazYwX20zZw?oc=5
+- ‘기프트’ 차승우, 외야수 출신인데 사이드암 투수로…고영표 폼 3개월 파고들었다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BWXA1SzhvcmpVbERiQzBHcTRKbjRySnp6R0stRWJ1VXphSmFnVkFlTW1QUXhvSkY3N04tbHFudk1VbmhPaVRiblRhLThRX0dMTHh1TEVB?oc=5
+- ‘틈만나면’ 음정 불협화음에도 웃음꽃…유재석에 “너무 잘생겼어" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXQVJMSFcxS2RYajhDVVFMUHNDZENWbHdJVnRLY0dFVmxvaFBSQnd0Mm0zNmFHT2pNcUlkQWpXUkJTUVZfT2RiNkxNd3NiSzIxUHZXVUsxNm9YdHQxODVYM1Iwc3h0UQ?oc=5
+- 박진영 드라마 배우 브랜드평판 1위…‘100일의 거짓말’ 흥행 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nNGNQbGpGWDQ3cVNDRVVUT21vS2tLLUgyX1lrUWgyN0RwZXEycFMzaW9KX2I3b05IUzhEanlQUWxZZ0NSNHFhdVBOSQ?oc=5
+- 고소영 뺑소니 피해...잠옷 위 드라마 의상 걸치고 경찰서행 (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE9CWlRLRTdtNHFPNW9QblRBTkRxM1NXYWlqS29HeXRRcWdXSnl2VXJpRTNXZzQ3RVFWZk9vQnoxVWxKSEJhUUhTTFpxa29mWTVkUUdTVWJjVUZlakxGeUpIZUNIZGhzUkJMYzVhSkNDZw?oc=5
+- 조정석·이정은·조여정, 특선영화 ‘좀비딸’ 결말은? (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE41QVI4cXZmVE83Y0RhZFBiUUJCTVdpN2Mwcmhpb3dhcEdvT2VaSFJNbS13aXBqaTc3V3FReUg3V29mUWczSkxsNGp6MXRYUHJYWFpXeG1GaHBUTXZwV1lacXNidU9jSXAwNlFwMzFn?oc=5
+- 김종국, 결혼 후 달라졌다…"나도 은행 앱 써" 깜짝 (뉴스1) https://news.google.com/rss/articles/CBMiYEFVX3lxTE95S0N0bWs4ck56Y1ZwT2J2dGwyWEhNZERkQ3Z2OGw0UnRvY3BvZ3FEUUh1MExYNjZNcEFSZjlWYlJiY2ZtOUpjXzFrdHU0WTQ1anFwakdjaldCOG1hMDBFag?oc=5
+- 김종국, ♥아내에 재산 오픈..결혼 후 달라진 근황 “은행어플도 사용” (‘옥문아’) (OSEN) https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wLWJ4dU5uc3BVdFpkWFZhT1lhLU01SS1mNlhSVDVMU0xYSzB0d0JPVnVrSzg5Q0k0QjVzTDU0YXRrdjR5N1JWZjd2TmZpQ0ZHZVFJ?oc=5
 - '가족관계증명서' 임지은-윤희석, 이혼할까…정소영, 돌아왔다 (MBC) https://news.google.com/rss/articles/CBMiTEFVX3lxTE1jUllhRjlJbXQwQ3JOQW4yWXpoUnltcHRqSHNjNFFNOS1IYkw1NE5McTJpNEk4c3JZamVUM0NiMkpJalJ1YV9EczVBVks?oc=5
+- 열린TV 시청자 세상 1449회 다시보기 : 2026 예능 프로그램을 돌아보다 (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ic2pSQlF0S0tIdFZnTmthaFducUhhaVZzby14SnpEMWcwSi1uV0lTOHNsdXl2N3I5b2xrYzFxZUIwY09EZmxJc1o4eEtQckNnNno3R0tnT2w1LWxwTkc2eFlQZ1dfSU9FV1hmajl1U3I?oc=5
 - 박진영, 12월 드라마 배우 브랜드평판 1위 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE14Q3dqOGhBVlZQanVyM0VlcUtoTnN1S250ZHFfN2tsNGdhX01nRWRVRDNvM1VNRVVQM0lFLW5IU0MxWkZWcWxJT0tTSQ?oc=5
 - '15년 만 이혼' 개코, 궁합 보다 '결혼' 언급 당황.."인생의 동반자" 외친 상대는? (미주중앙일보) https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjUUY5Ny0yRkc1WjlfVDVLdS0xTlltQWxlQ1doWEhfaWJvMmdFTXdmSXc1VmhjQndtb2pMbWNLYmlDMzBFa2NXaW5NT3Nwa2Fia1dINUpxbkV6bVdXTXhpd3dn?oc=5
 - 장서희, 윤해영 위기 속 집까지 다시 찾아와 적반하장 “네가 나가” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmWkRDUzRMT1lZUGpwa0FCU2dWcnpFVTg0aE1mbmthNG5Wc0tnZnJYM3pqeV9zdm1JcWkyeG9hZnRnYXdOWTZqb1Zqem9BWUtjaDh1S2s1N1BFRUhTX1NwcXdxZTFjZw?oc=5
 - 30대 여성 시청률 전 채널 1위…2.1% 기록한 상극 부부 한국 예능 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWdXFkaUtvcjRramduR0o4cnVOaTNhM0J2UVVDSTBrRHhOOW8wUmdiZEVmYVVSakhlUE8tMFVmUlozNmQ4NGYtSnJxM2g1MXh6MDQ5NjlR?oc=5
 - 시속 80km 역주행 보행자 사망 뺑소니 사건 전말은? (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFBBUGQxNm9NSE9wbW5RVGNHaFpobUplNlBmWTh5eDJjYWowU3dkRHowRHozVzBEYXNOUG4xcDRaWERzUUFjWWFpaDYzd1VxUGJKTGpVLWs4YzJJTTF5YlhxLXBRUEtnSjZGaVd4RFdB?oc=5
+- ’49세’ 전현무, 설레는 새출발 소식 전했다…서적 판매 1위→작품상까지 거머쥐며 다시 돌라온 韓 예능 (‘전현무계획5’) (TV리포트) https://news.google.com/rss/articles/CBMiY0FVX3lxTE53S2w4VmVkWEUtWl82ZmNtTlBZRVdWbFZiZEtsb05kdjNsZVZENXRYbmd4ak9obVplc2RrZzJxblhIT0Iydm5VY3NXSERLMzREWUEzeWZXWnlpQ0NKdjc2a0xMY9IBaEFVX3lxTE9NUmtMc0tTbFFjdmlaVHNUSEJ3VW93dkpaTWFYaGxjbXdfdWlncTRXeXpXTVVUSFR6bGxxeE9KNlpiRENxZ2FJbTJMem1oMnFXVzJnaVlTQWRGSFI4ZW4zNERDSlpsaU10?oc=5
 - ‘욕망의 덫’ 전혜원, 사람 죽인 유태웅 향한 원망…"진짜 모습을 보여줘" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE55M0RmTWNWbmJPLWt1d2tiS3FiQU9TdkVOVUtLY2FDWkloOEk3VWlWbC04dDFEUzVNV0ZqVGl3TEVyMEhIOGVtdTdKdXNlck95dWhoVHFLS09CN0c3cmNDczdlSWdtZw?oc=5
 - ‘런닝맨’ 월동용품 경매 1000원 차 승부…룰렛 한 방에 송지효 10배 우승 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zRzBCWnFQTGdtNWdBbHRMY0U5Mzk5OTNlMmtxTnFIV2RRUFVRaUowUTRwVUFJQVVFQ0QyMTQwSkQyZHlpeTdJSHIzQm0yLXU0ZWgyMl9n?oc=5
 - ‘욕망의 덫’ 설정환, 부친 죽음의 진실 고백…친부 숨긴 전혜원 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE83OUZzLVpsbWswWUJ3MVdzYkNrSE9waDA0cHdBbExYbTFtWkpfRHAzeVZFYjd3MnNaZ0ZwdHM1alRNNnhFUE96ejVJQ3RadS14STVmUTBYUGx4ZXdfNGZ5a0I1bnZHdw?oc=5
+- ‘이현주와 공개 열애’ 김종현, 감사 아닌 사과 전했다…”실망감 안겨 드린 것 같아” (TV리포트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LZjRMMG5NY2NBeWlfWTZxbFZrb0JHMjQxeUVvenh0cUtRRzR4ZzQxNmpQcWxPRENZWjQwZlR2ZXVEckdsT2xGWFUzSS1zbFgtTHIzalhDOG9YLVlW0gFiQVVfeXFMTUlFTXhBN1k2bEdiWjByMmozd0FJeGtudXJaYTZZVHJ5eUxMSGVHWDBfZDljLVFKRk45Yy1jRmFQcWpBSGp6c0ZHWmZMcXNmMVdMcXBJMHNuRzJTUVhYUHRZcHc?oc=5
 - 공명, 유연석·한효주 10년 만의 재회 견제한 이유 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE5tbUhESi0zelo0dkFMeUhoWnJNYl9NTGRINkxmX2VhaUo3bks0aElmcG5TZlpacVA5N0w5R1VrUEFiMWdZZHBpX2JkRXJQaXJNQ3JEUUlLNXhsS3dfamUzZlVpNHN2dkY5NFVCS2xR?oc=5
 - 김종현, 이현주와 열애 인정 후 팬들에 사과…"실망감 안겨 죄송" (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE4zTFNySmQwaThzSmN5OHhURHU3aDcyS1JSdlFOZ3RlZGZ0OUFCS0tMc1NSZTA0LUtDN09aUmF5UTVDeGd6QnJvVllUQjZlUkY1RERSbGhKaC1DRDE2QU1QWWZBUnBGLWNFcXNuZ3Aya0ZldU3SAXhBVV95cUxPOFprR04ybkp4akItelFRWTFhNEpJSjFSV2p0Y0lsMGRLUXlXenNBaXJfandBaG9XdXRhYkNsTEJlMk96cW4tTS1tQzNYS2p6bktrUTFBbVJYRFVickhKYVhJS2NSNHpiZGJUQTdrVWVGX3RyWmtVckg?oc=5
 - ‘이현주와 열애’ 뉴이스트 출신 김종현 “팬들께 죄송” (동아일보) https://news.google.com/rss/articles/CBMifkFVX3lxTFBqelFHNjAyanFYcDJabTFzTjNjVU82TjhHWkVpb3lweHBkd2RIMmljWnJQMDNVaWRqRmZTYk5fekVOOUVhdGpMeWxraUduRHE3LVk4VVJKYVd3dXNuWlpNd3FSUHFRZTI5Ul9Vc0dvUF9ORDBVVVA3V0dBLUluUdIBZkFVX3lxTE0wZE96TVREbkt3S29Pa1NlQnZNMWhyZzVvUjNYNjNKWWczQXZrSmZma2llb2xudG9qOVNYUkxfdEh4cGVnNHpocno5bzdTemM4SExMcTRqM3R5N0ZUV29Ta2M0Mjd1QQ?oc=5
 - “강연 대신 비트박스·드라마로 소통”…김제 청소년 범죄예방 공감콘서트 호응 (전북중앙) https://news.google.com/rss/articles/CBMiaEFVX3lxTE93YUxBR0NDYmJWanNzQkVzMXdVc1ZkLWQ5azlyQlRvSFdqcXo2bzFMTFRlSjRrRlZKRFozZmpoV1V6OUlPRXZ0dTQ2VzRRSkRJa1h6TE1uM2IzYjFoUzhkcHRTZVRxV0Ja0gFrQVVfeXFMUHgtSFV4amNjbEdwZjNVTHNwSGNIbzMtTjBMUjB5dklid3htTXNsNHFxdUV1cUhGSmtmMUw4V1I2WmJ4Ylc0RlVLaEJrQ1JldEJqbm83YjlER0hsQzdiYm5qeTlocm9uTl9uVzQ?oc=5
 - 사유리 "비혼주의 아냐…결혼할 마음 항상 있다" (뉴스1) https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xYkI1ZE5PQ05US1BNRS1oQVZTMjBHQk1BbUdHMGk1Mk9pOExyOHlEWks5YW5wVmhhVWdsMldLRkdNNlhCTE1HeWZ5TU1JY3NsRUc4bE1QVzZRRmJzWWtQVQ?oc=5
 - 영화 '눈으로 보는 사람'에 나오는 여교사 홍 씨가 자신보다 어린 남자친구와 결혼한다. (Vietnam.vn) https://news.google.com/rss/articles/CBMiigFBVV95cUxPVjF6bVYxODhTLUlwQUMxMWdqcmJ5cVZfRmd3UDVvTXhOM25CU2wtUWhqX0RkX3NNclpWWmxjMmVBZ1JjMFNQUHF1LVJrcmhvM3cyRDVqVDNHRWtNb0NJU0xCQzNBWTVvTXBDQ0xQVzhFZjlVOFhPRlVoMTA0dFZMOUEwaDdydG93OXc?oc=5
-- ‘금지된 여자’ 오윤아 차유경 가면 뒤 친딸 안솔빈, 혜성 패션 계약직 MD로 접근 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE44S1BwSVV1b09ZNTYtY2RuX2p2dmlqamg2VUZpUi02bS1VV1lubUNXd2luX3lzS3M1a1UwbGVGYVU1UkFJaUNubkxqbC1xdWoxZFRfVm9n?oc=5
-- 공유 “지나고 보니 ‘도깨비’ 영어 제목 아쉬워‥캐릭터가 달라” (살롱드립) (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE1xR3pMMmxKcENIUmtyb1QtUDNhZmtrM3RXakZVVnVSSzh3aWxpZmhFa01ib01fUkQ2YVZpRVh2X3l3S1ZrdlkzN212WkszU2pyWlYwVndkOElLYS0wRlNWZmNxU3Y4WmhVME80bzFDR0xKR1FWZEROeTc0MA?oc=5
-- 빠니보틀, '10세 연하' 여친과 결혼 계획 '전격 발표'…"내후년 할 것 같아" (인생84) (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzckxJYWtkQjZXWmllMDZXSHZxc2ltUUh6Z0xWZ3VMeW44VkdTREhQaUdsZjVzdjlpWERpTjc1MHB0ZVRnTnFOUUl0c0s1LVByUGZZTw?oc=5
-- 러블리즈 진, 결혼식 전 혼인신고부터…“식은 천천히 올릴 것” (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE12SmhCd3QtUTNDQzZxQzBuUVJjbWZYVFZEZUJ0MVYxdEwtNG90cFpjZHRtbktPZ0pNS0tuSl9IOUs0NVNONjNCdlVYY2JvTmNtS2xiUkF4SGJFamM?oc=5
-- 유재석, 갤럽 올해의 예능인 1위…15년 연속 정상 지켜 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wYXNrX2gzSWJoYlNudlBrWm5JNjE3NWpMcnZUamRfSFNneWw2MHRGUGNqNlN4emp4Rnlsa3FSam1HaHdpUTBOWU54TQ?oc=5
-- 시청률 TOP3 싹쓸이…’100일의 거짓말’·’미쓰홍’·’취사병, 세대 통합 이룬 올해 tvN 드라마 (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ITmMzV1VUM2pZaGs1TWd0S3p1WWdJWTJVM3JKUHViZ1I4LXZpUXA2UjQ5Zk55eENkTGpLUUNGc1BhMlZ0UHQ4ZlZpMjY4ZDkwMFo5ZXV1SUZmRFFMRHFuOGJxYw?oc=5
-- 유재석, 올해의 예능방송인 1위…15년 연속 (연합뉴스TV) https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByRkFXT0Q3NWxRQWVSMkJ6RGNVVXZyN0RHckotbmctLUxpM3A5ZGl6WU9kMjEzeWp4UGJVamFSazJRN1AzWmViWnVLVVh1SVp5YWlOczVIVno2ZTY1eGFQR2dXYzJNM1U?oc=5
-- 빠니보틀, '10살 연하' 여친과 내후년 결혼..기안84·이시언에 직접 발표 ('인생84') (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aRzlNQ1dyZmtoVERNcVdvTGNEWUNYZnphLXUtOXBEZzd1X2g2RTQxMHhHaWlpVUdHdW1xZk5WaGpISS1sclUwLURzVkgyam5ZWWV1Zw?oc=5
-- 권익위, 다문화가족 결혼·출산 지원금 지급 요건 완화 권고 (미디어생활) https://news.google.com/rss/articles/CBMib0FVX3lxTFBLRlh6cExIM0dHSW9UZEpTM1Fkamg0elZXa2lEMzBoOFFpZUdMM1lBSDIzeWRNV3dBZ1V2OEI0UnV1N0k4cWM3dlNReTBia2ZnLUVHRUNXdUhIYlIxelgyakxadHpVQVkyamRkU1NXYw?oc=5
-- 유재석, 2026년 빛낸 예능인 1위...15년 연속 정상 지켰다 (www.ppss.kr) https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPS210NGdFTHNIMnNEdkc5Y1pLMmw1R2JkYXhkUGZuQ1A4c1hHc2ZBdi1mQTh1cmZBT3JjZm1lZnF5aENOcjl0WGN0NkhtTy0xVGpSQjNLdmVEbEtBRE9lY0dOcnM?oc=5
-- '100일의 거짓말' 최고 시청률 찍고..박진영, 차기작은 데뷔 첫 판타지 사극 '해시의 신루' 전격 발표 [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1iVy1DeFFWU1ZmOUF5Y1F2WTB3NjZrZ2RWakp4Z1I0dmNnQ2xYd0NOeXlzUHc0RVBGZ3dDMWo2VzRBeTRjbUtVaEt4bE9NS2FJVmRPcDBicEN3ZVJvYkFXbkFsNm52QzRTLTZBWXlNcTE3blE?oc=5
-- 강릉시향, 바그너 대작 '라인의 황금' 선보인다…국내 최초 순수 '한국산 오페라' (노컷뉴스) https://news.google.com/rss/articles/CBMiUkFVX3lxTE93c2Z5SU9mcnd3RjR6d3FhQmc0UVJTVk1JLXU1OGk2ZnBZR2ZTS0FERGthRjhLSDJrRDZHSkpuNGFBS0lmNElXb1RZaG1vcVRqZXc?oc=5
-- 강지영 이용 당했다..'열애설 부인' 대성·허영지, 몰래 잡은 손 '연예계 또 발칵' [핫피플] (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxPWDNqTnR4U0FDZHhOZHJfbWtOV1R0QUloZGxmMXhIN1JFb1g2dnRFb1dkUm1Rbl9RVFlvZFJBeGJFRUZZOHhfWFVuQWFOdV9USTVjenYwY1hfaVFTVTU3aFBfTy1UQW13Q0duSmRQR01mU1p6dGdBbVpuN2h5QUpibFVFcFZxbWV1ZG81RGprQQ?oc=5
-- 러블리즈 진, 결혼식 안 올리고 혼인신고 먼저 했다.."자녀 계획은"[핫피플] (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5eWl6TFBNTWNLSEpBZGVVQzlFaGNDeU0wZjJBUDNhWFRRRnktazE4dGdZdU9ZbHppbFVpdXM2d29Jb09VaGI5MjNMTnk3LTg1NGVxVQ?oc=5
-- 스푼랩스 '비글루', AI 숏드라마 전용 연재관 신설 (머니투데이) https://news.google.com/rss/articles/CBMiakFVX3lxTE1HcVp3MGUzY3dVaE1wY1pfaGc3R1ljY2Y0LXhobElVR0VnX25BUFpJNm1KLVV3UlVTVm1LcmZCS3lobmhaT3Z2Q2hhdUdqZ1dzU3M4UHdEc3k0bHVaRC10b3UzeWd0eHZkcXfSAW9BVV95cUxNZzdVemxScEZEeFNPWnI5V1AxZkR0bFlMekp2azl2TW83S0NHWjNza01XN194a1BpTDRoWi1kY0ZyZEZTUWZZZGx2bDd1TTRXRnBySGlHam1aWUxscmY2X2NxSFViNlNzSjE5ODRSX2c?oc=5
+- '엄마가 미쳤어요' 정민아·동하에 배지완까지 인물관계도 갈등 점화 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE9VWktvcHM2VkE5TVdXeHdBQnptelRmWVA3bTY0S2RBLTdITXR4ZjQ5QVlWUFd2MlcxZWRmWEgwX08xbVZmMDBVYWJrQlJzN0ppbnUyMEttX3U1aW1oRm1WRmk0UmN1bWVNQW4tTVJR?oc=5

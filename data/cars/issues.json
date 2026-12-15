@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-15T21:10:43.344896+09:00",
+ "updated": "2026-12-15T22:08:33.932174+09:00",
  "car": [
   {
    "name": "전기차",
-   "count": 58,
+   "count": 56,
    "items": [
+    {
+     "title": "수입 전기차 만족도 국산보다 26점 높아…재구매 의향도 79%",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2031475",
+     "t": "2026-12-15T22:06:00+09:00",
+     "by": "m-i.kr"
+    },
     {
      "title": "수입 전기차 산 소비자 10명 중 8명 \"다음 차도 전기차 \"",
      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003445",
@@ -28,18 +34,48 @@
      "link": "https://www.electimes.com/news/articleView.html?idxno=376102",
      "t": "2026-12-15T20:10:00+09:00",
      "by": "electimes.com"
+    }
+   ]
+  },
+  {
+   "name": "자율주행",
+   "count": 34,
+   "items": [
+    {
+     "title": "테슬라, 유럽 자율주행 서비스 확대…EU 회원국 표결 통과",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04808486645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-15T21:47:00+09:00",
+     "by": "edaily.co.kr"
     },
     {
-     "title": "한국앤컴퍼니, 전기차 보조 배터리로 북미 신차 시장 공략",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364420",
-     "t": "2026-12-15T19:28:00+09:00",
-     "by": "biztribune.co.kr"
+     "title": "테슬라, 유럽 자율주행 시장 공략 본격화…EU 승인안 가결",
+     "link": "https://www.sedaily.com/article/20127149?ref=naver",
+     "t": "2026-12-15T21:02:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "테슬라 , 자율주행 EU 승인 문턱 넘었다⋯ FSD 유럽 전역 확대되나",
+     "link": "https://www.viva100.com/article/20261215501317",
+     "t": "2026-12-15T20:58:00+09:00",
+     "by": "viva100.com"
+    },
+    {
+     "title": "EU, 테슬라 자율주행 사용 승인…유럽 전역으로 확대",
+     "link": "https://www.news1.kr/world/europe/6388035",
+     "t": "2026-12-15T20:47:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "유럽 자율주행 시장 빗장 풀었다…테슬라 FSD 승인",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124259",
+     "t": "2026-12-15T20:30:00+09:00",
+     "by": "4th.kr"
     }
    ]
   },
   {
    "name": "현대차",
-   "count": 43,
+   "count": 40,
    "items": [
     {
      "title": "현대차 호세 무뇨스 \"美 투자 절반 진행…2030년 신차 100종 이상\"",
@@ -74,45 +110,15 @@
    ]
   },
   {
-   "name": "자율주행",
-   "count": 34,
-   "items": [
-    {
-     "title": "테슬라, 유럽 자율주행 시장 공략 본격화…EU 승인안 가결",
-     "link": "https://www.sedaily.com/article/20127149?ref=naver",
-     "t": "2026-12-15T21:02:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "테슬라 , 자율주행 EU 승인 문턱 넘었다⋯ FSD 유럽 전역 확대되나",
-     "link": "https://www.viva100.com/article/20261215501317",
-     "t": "2026-12-15T20:58:00+09:00",
-     "by": "viva100.com"
-    },
-    {
-     "title": "EU, 테슬라 자율주행 사용 승인…유럽 전역으로 확대",
-     "link": "https://www.news1.kr/world/europe/6388035",
-     "t": "2026-12-15T20:47:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "유럽 자율주행 시장 빗장 풀었다…테슬라 FSD 승인",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124259",
-     "t": "2026-12-15T20:30:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "지오봇, 컴업 2026서 지상·지하 통합 자율주행 탐사로봇 시연",
-     "link": "https://byline.network/?p=9004111222632193",
-     "t": "2026-12-15T20:12:00+09:00",
-     "by": "byline.network"
-    }
-   ]
-  },
-  {
    "name": "투자",
-   "count": 31,
+   "count": 32,
    "items": [
+    {
+     "title": "LG이노텍, 반도체 기판 사업에 3조 투자",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722779",
+     "t": "2026-12-15T21:56:00+09:00",
+     "by": "digitaltoday.co.kr"
+    },
     {
      "title": "이재명, G20서 3대 메가프로젝트 투자 약속…반도체·AI·피지컬 AI 육성",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783106",
@@ -136,12 +142,6 @@
      "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364463",
      "t": "2026-12-15T18:50:00+09:00",
      "by": "biztribune.co.kr"
-    },
-    {
-     "title": "李 “G20 다시 위대하게, 3대 메가 과감 투자”… 트럼프 “베리 나이스...",
-     "link": "https://www.kmib.co.kr/article/20261215501839",
-     "t": "2026-12-15T18:48:00+09:00",
-     "by": "kmib.co.kr"
     }
    ]
   },
@@ -149,6 +149,12 @@
    "name": "배터리",
    "count": 29,
    "items": [
+    {
+     "title": "한국앤컴퍼니, 미국 전기 픽업트럭에 '12V 배터리' 공급…북미 시장 공...",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=155313",
+     "t": "2026-12-15T21:46:00+09:00",
+     "by": "bizwnews.com"
+    },
     {
      "title": "한국앤컴퍼니, 美 슬레이트 오토 첫 12V 배터리 공급",
      "link": "https://www.donga.com/news/Economy/article/all/20261215/135207056/2",
@@ -172,19 +178,19 @@
      "link": "http://autotimes.co.kr/detail.php?number=690395&thread=27",
      "t": "2026-12-15T18:46:00+09:00",
      "by": "autotimes.co.kr"
-    },
-    {
-     "title": "[인터뷰] 연순화 책임연구원 \"폭발 위험 없는 장주기 배터리로 재생에너...",
-     "link": "https://www.ajunews.com/view/20261214231106364",
-     "t": "2026-12-15T18:32:00+09:00",
-     "by": "ajunews.com"
     }
    ]
   },
   {
    "name": "로봇",
-   "count": 18,
+   "count": 17,
    "items": [
+    {
+     "title": "[봇규가 간다] 로봇, 씨앗을 찾아라 ⑤-① | 로봇 잘 만드는 인재 vs 잘 ...",
+     "link": "https://www.hellot.net/news/article.html?no=117195",
+     "t": "2026-12-15T21:48:00+09:00",
+     "by": "hellot.net"
+    },
     {
      "title": "로봇 산업 성장 기대에 러브콜 쏟아지네…완제품부터 핵심 부품까지 확...",
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514520",
@@ -208,12 +214,6 @@
      "link": "https://www.hankyung.com/article/2026121518601",
      "t": "2026-12-15T18:27:00+09:00",
      "by": "hankyung.com"
-    },
-    {
-     "title": "[포토] AI 자율주행 로봇 '수풀로버' 현장 점검",
-     "link": "http://www.ikld.kr/news/articleView.html?idxno=345953",
-     "t": "2026-12-15T17:58:00+09:00",
-     "by": "ikld.kr"
     }
    ]
   }
@@ -221,8 +221,14 @@
  "moto": [
   {
    "name": "분신 시도",
-   "count": 18,
+   "count": 17,
    "items": [
+    {
+     "title": "‘경비 초소’에 ‘분신 시도’까지…‘ 오토바이 배달’ 갈등 고조",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739608&ref=A",
+     "t": "2026-12-15T21:20:00+09:00",
+     "by": "kbs.co.kr"
+    },
     {
      "title": "\" 오토바이 허용하라!\" 라이더 '분신 시도'‥난리 난 청담동",
      "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000809_37004.html",
@@ -246,19 +252,19 @@
      "link": "http://www.starnewsk.com/news/articleView.html?idxno=62242",
      "t": "2026-12-15T18:26:00+09:00",
      "by": "starnewsk.com"
-    },
-    {
-     "title": "‘배달 오토바이 출입 제한’ 청담르엘 앞서 기사 분신 시도",
-     "link": "https://www.ekn.kr/web/view.php?key=20261215021393692",
-     "t": "2026-12-15T17:54:00+09:00",
-     "by": "ekn.kr"
     }
    ]
   },
   {
    "name": "오토바",
-   "count": 31,
+   "count": 30,
    "items": [
+    {
+     "title": "‘경비 초소’에 ‘분신 시도’까지…‘ 오토바이 배달’ 갈등 고조",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739608&ref=A",
+     "t": "2026-12-15T21:20:00+09:00",
+     "by": "kbs.co.kr"
+    },
     {
      "title": "\" 오토바이 허용하라!\" 라이더 '분신 시도'‥난리 난 청담동",
      "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000809_37004.html",
@@ -282,12 +288,6 @@
      "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564655",
      "t": "2026-12-15T19:34:00+09:00",
      "by": "ichannela.com"
-    },
-    {
-     "title": "영등포 시내버스 8중 추돌… 오토바이 운전자 숨지고 2명 부상",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889366",
-     "t": "2026-12-15T18:50:00+09:00",
-     "by": "gokorea.kr"
     }
    ]
   },
@@ -312,30 +312,6 @@
      "link": "https://hbnpress.com/news/view/1065594515498606",
      "t": "2026-12-14T15:32:00+09:00",
      "by": "hbnpress.com"
-    }
-   ]
-  },
-  {
-   "name": "CBR500R",
-   "count": 3,
-   "items": [
-    {
-     "title": "혼다코리아, CB500·CBR500R로 미들급 공략 본격화",
-     "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=206955",
-     "t": "2026-12-15T16:26:00+09:00",
-     "by": "sisaon.co.kr"
-    },
-    {
-     "title": "[현장] 전설의 'CB400' 500㏄로 귀환··· 혼다 CB500 슈퍼 포·CBR500R 포 ...",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2504577",
-     "t": "2026-12-15T16:18:00+09:00",
-     "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "\"500cc급 직렬 4기통 매력\"… 혼다 , 'CB500·CBR500R' 국내 출시",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198941",
-     "t": "2026-12-15T15:16:00+09:00",
-     "by": "weekly.hankooki.com"
     }
    ]
   }

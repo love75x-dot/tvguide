@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-15T21:10:43.344896+09:00",
+ "updated": "2026-12-15T22:08:33.932174+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 36,
+   "count": 35,
    "angles": [
     "에 좋은",
     "부작용",
@@ -46,14 +46,20 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 32,
+   "count": 33,
    "angles": [
+    "효능",
     "에 좋은",
     "먹는 법",
-    "효능",
     "부작용"
    ],
    "items": [
+    {
+     "title": "\"혈당 잡고 발암물질 배출 돕고\"… 방울양배추의 건강 효능 4가지",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71477",
+     "t": "2026-12-15T22:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
     {
      "title": "\" 혈당 관리 , 체중보다 내장지방이 관건\"... 당뇨병 위험 최대 10배까지 ...",
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71480",
@@ -77,12 +83,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121502729.html",
      "t": "2026-12-15T18:31:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "\" 혈당 만 낮추는 치료는 옛말\" 당뇨병 치료법이 달라졌다",
-     "link": "https://www.mt.co.kr/thebio/2026/12/15/2026121515061629223",
-     "t": "2026-12-15T17:19:00+09:00",
-     "by": "mt.co.kr"
     }
    ]
   },
@@ -336,11 +336,8 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 11,
-   "angles": [
-    "에 좋은",
-    "먹는 법"
-   ],
+   "count": 10,
+   "angles": [],
    "items": [
     {
      "title": "[건강칼럼] 당신의 '혈압'은 안녕하십니까?",
@@ -844,32 +841,6 @@
    ]
   },
   {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "수면 주기 늦어진 청년, 잠들고 깨는 시각도 더 불규칙",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631742",
-     "t": "2026-12-15T18:28:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "음주·흡연은 낮은 NK세포 활성도와 연관…운동·양질의 수면은 높은 활...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02233686645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-15T09:38:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "[진료실에서] 수면은 왜 중요할까요?",
-     "link": "https://www.idaegu.com/news/articleView.html?idxno=667691",
-     "t": "2026-12-13T17:56:00+09:00",
-     "by": "idaegu.com"
-    }
-   ]
-  },
-  {
    "name": "피로",
    "kind": "질환·증상",
    "count": 3,
@@ -916,6 +887,26 @@
      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97530",
      "t": "2026-12-14T10:08:00+09:00",
      "by": "thefairnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "수면 주기 늦어진 청년, 잠들고 깨는 시각도 더 불규칙",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631742",
+     "t": "2026-12-15T18:28:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "[진료실에서] 수면은 왜 중요할까요?",
+     "link": "https://www.idaegu.com/news/articleView.html?idxno=667691",
+     "t": "2026-12-13T17:56:00+09:00",
+     "by": "idaegu.com"
     }
    ]
   },

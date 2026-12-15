@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-15 21:10 (한국 시간)
+갱신: 2026-12-15 22:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 312건) · 많이 다룬 방향: 주의
+- **김장** (계절 살림, 기사 316건) · 많이 다룬 방향: 주의
 - **난방** (계절 살림, 기사 77건) · 많이 다룬 방향: 주의, 절약, 추천
 - **전기요금** (생활비·절약, 기사 27건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 20건)
@@ -33,6 +33,18 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- [위키 꿀팁 ] 소파 눌린 자리에 '얼음'을 놓아 보세요…카펫 결이 살아납... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183558
+- 김병진 의원, 전기공사기업인 사회공헌 행사 참석… 김장 나눔 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3783152
+- 새마을지도자아라동부녀회 '사랑의 김장 김치 나눔' 펼쳐 (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=429866
+- BNK경남은행, 김장김치 1500세대 나눔 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589132
+- 서부라이온스클럽, 취약계층에 김장 김치 29상자 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589090
+- 하리수, 김치명인도 인정한 솜씨.. "가족들과 500포기 김장 " [RE:뷰] (tvreport.co.kr) https://www.tvreport.co.kr/breaking/article/1098948/
+- 리슬립, 세탁 후 남은 잔류세제에 주목…4X 초고농축 섬유청결제 초도 ... (venturesquare.net) https://www.venturesquare.net/1137450/
+- 김장 김치 숙성 시간은 냉장고마다 달라…완료 뒤 보관 모드 확인 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=422954
+- 부산 북구 "봉사자 격려 커피는 행안부 규칙 따른 적법 집행"…유튜버 ... (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=734274
+- 한국전력 경남본부, 에너지절약 우수 아파트 시상 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6622362?utm_source=naver&utm_medium=article&utm_campaign=20261215212117
+- "집 보러 오는 사람도 없다"…김구라 일산 아파트 가격이 안 오른 이유 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183543
+- 인천 미추홀구, 인천동행MJF라이온스클럽으로부터 김장 김치 100상자 전달... (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1028326
 - [위키 꿀팁 ] 변기 경첩의 누런 때는 '면봉'으로 닦아보세요, 락스 안 써도... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183542
 - '이병헌♥' 이민정, 김장 최초 도전 "80kg 금방, 다음엔 150kg 도전할 것... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025354
 - LX공사, 전북혁신도시 공공기관과 '사랑의 김장 나눔' 개최 (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=144270
@@ -41,15 +53,3 @@
 - “ 세탁 기 문 아래 물이 왜?” 고무 패킹에 남는 이유 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=422911
 - 전주시, 수도계량기 동파 신고 대응 상황실 운영 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739567&ref=A
 - 전북혁신도시 3개 공공기관, ‘사랑의 김장 나눔’ 열어 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739551&ref=A
-- 수원시, 안전 예산 '부적절 집행' 논란 (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1339484
-- 신세계디에프, 임직원 김장 김치 3055포기 서울 중구 복지기관에 전달 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=20261215193948838204ead0791_12
-- 이민정, 엄마는 김장 48년·딸은 인생 처음…“수육 먹으러 온 거 아닌가... (sportsseoul.com) https://www.sportsseoul.com/news/read/1656809?ref=naver
-- 사랑의 김장 성탄선물 배달 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797330302695570005
-- 지역 난방 공사, AI 기반 '스마트 열관리 플랫폼' 시범 가동 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1435815
-- 가루세제 쓸 땐 액체세제 컵 빼세요 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=422888
-- 이민정, ‘집밥 이선생’ 맞네..인생 첫 김장 인데 80kg 성공 “다음엔 1... (osen.co.kr) http://www.osen.co.kr/article/G1112923705
-- [위키 꿀팁 ] 고무장갑 손목 부분을 잘라 보세요…손잡이 미끄럼 방지 띠... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183527
-- 한국청과(주) 도내 위탁가정 겨울나기 김장 김치 후원 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261215501639
-- 미추홀구, 김장 나눔 행사 후원금으로 취약계층 지원 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=725639
-- 남은 김장 배추 800g 한 번에 해결…물만 붓고 10분 끓이는 배추 된장국... (insight.co.kr) https://www.insight.co.kr/news/586259
-- 이민정, 인생 첫 김장 인데 80kg 버무렸다…"다음엔 150kg 도전" (MJ) (xportsnews.com) https://www.xportsnews.com/article/2229277

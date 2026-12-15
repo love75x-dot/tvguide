@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-16T01:40:42.764638+09:00",
+ "updated": "2026-12-16T02:10:53.444703+09:00",
  "car": [
   {
    "name": "전기차",
-   "count": 47,
+   "count": 45,
    "items": [
+    {
+     "title": "[글로벌 특징주] 中 전기차 시장에서 입지 좁아진 '아우디'…현지 경영...",
+     "link": "https://www.newspim.com/news/view/20261216000023",
+     "t": "2026-12-16T01:50:00+09:00",
+     "by": "newspim.com"
+    },
     {
      "title": "수입 전기차 구입자 79% \"다음 차도 전기차 \"…충성도 높아져",
      "link": "https://www.electimes.com/news/articleView.html?idxno=376110",
@@ -28,12 +34,6 @@
      "link": "http://www.sisacast.kr/news/articleView.html?idxno=103139",
      "t": "2026-12-15T22:18:00+09:00",
      "by": "sisacast.kr"
-    },
-    {
-     "title": "수입 전기차 만족도 국산보다 26점 높아…재구매 의향도 79%",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2031475",
-     "t": "2026-12-15T22:06:00+09:00",
-     "by": "m-i.kr"
     }
    ]
   },
@@ -41,6 +41,12 @@
    "name": "자율주행",
    "count": 36,
    "items": [
+    {
+     "title": "농진청, 토마토 숙도 판별 ‘ 자율주행 감시 로봇’ 개발⋯ 현장 적용성...",
+     "link": "https://www.viva100.com/article/20261216500006",
+     "t": "2026-12-16T01:58:00+09:00",
+     "by": "viva100.com"
+    },
     {
      "title": "' 자율주행 ' 테슬라, 유럽 전역 달린다",
      "link": "https://www.hankyung.com/article/2026121522141",
@@ -64,19 +70,19 @@
      "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603044",
      "t": "2026-12-15T22:40:00+09:00",
      "by": "autodaily.co.kr"
-    },
-    {
-     "title": "테슬라, EU서 자율주행 돌파구…27개 회원국서 핸즈프리 승인",
-     "link": "https://www.hankyung.com/article/202612152207i",
-     "t": "2026-12-15T22:22:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   },
   {
    "name": "투자",
-   "count": 36,
+   "count": 37,
    "items": [
+    {
+     "title": "방미 김정관 “美 76억달러 추가 투자 요구 타당성 논의…15% 관세 유지...",
+     "link": "https://www.segye.com/newsView/20261216500651?OutUrl=naver",
+     "t": "2026-12-16T01:53:00+09:00",
+     "by": "segye.com"
+    },
     {
      "title": "무뇨스 현대차 사장 \"2030년까지 신차 100종 투입\"… 피지컬 AI 투자도 확...",
      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003451",
@@ -100,18 +106,12 @@
      "link": "https://www.donga.com/news/Economy/article/all/20261215/135205588/2",
      "t": "2026-12-16T00:31:00+09:00",
      "by": "donga.com"
-    },
-    {
-     "title": "LG이노텍, 반도체 기판 생산에 3조 투자… “AI수요 급증에 발맞춰 중장...",
-     "link": "https://www.donga.com/news/Economy/article/all/20261215/135206536/2",
-     "t": "2026-12-16T00:31:00+09:00",
-     "by": "donga.com"
     }
    ]
   },
   {
    "name": "현대차",
-   "count": 33,
+   "count": 31,
    "items": [
     {
      "title": "무뇨스 현대차 사장 \"2030년까지 신차 100종 투입\"… 피지컬 AI 투자도 확...",
@@ -147,7 +147,7 @@
   },
   {
    "name": "배터리",
-   "count": 26,
+   "count": 25,
    "items": [
     {
      "title": "中 빗장 강화하는 美·EU…추격 시간 확보한 K-車·배터리",
@@ -183,8 +183,20 @@
   },
   {
    "name": "로봇",
-   "count": 17,
+   "count": 19,
    "items": [
+    {
+     "title": "인천과학예술영재학교, 전국 로봇·과학탐구 대회 잇달아 석권하며 ‘겹...",
+     "link": "https://www.ekn.kr/web/view.php?key=20261216021143833",
+     "t": "2026-12-16T02:08:00+09:00",
+     "by": "ekn.kr"
+    },
+    {
+     "title": "농진청, 토마토 숙도 판별 ‘ 자율주행 감시 로봇’ 개발⋯ 현장 적용성...",
+     "link": "https://www.viva100.com/article/20261216500006",
+     "t": "2026-12-16T01:58:00+09:00",
+     "by": "viva100.com"
+    },
     {
      "title": "[봇규가 간다] 로봇, 씨앗을 찾아라 ⑤-① | 로봇 잘 만드는 인재 vs 잘 ...",
      "link": "https://www.hellot.net/news/article.html?no=117195",
@@ -202,18 +214,6 @@
      "link": "https://sjbnews.com/news/news.php?number=895508",
      "t": "2026-12-15T18:45:00+09:00",
      "by": "sjbnews.com"
-    },
-    {
-     "title": "상인 떠난 전통시장, AI 로봇이 밤 지킨다",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124245",
-     "t": "2026-12-15T18:34:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "\"완두콩 기분은 어떨까?\"…덴마크 로봇이 들려준 안데르센 동화",
-     "link": "https://www.hankyung.com/article/2026121518601",
-     "t": "2026-12-15T18:27:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   }

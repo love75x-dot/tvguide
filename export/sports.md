@@ -1,10 +1,10 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-16 01:40 (한국 시간)
+갱신: 2026-12-16 02:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **이강인** (축구, 기사 78건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
+- **이강인** (축구, 기사 79건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **안세영** (기타 종목, 기사 73건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **K리그** (축구, 기사 71건) · 많이 다룬 방향: 대표팀, 이적·계약, 부상, 경기 결과
-- **손흥민** (축구, 기사 67건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
+- **손흥민** (축구, 기사 68건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
 - **김도영** (야구, 기사 42건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
 - **이정후** (야구, 기사 21건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **라건아** (농구, 기사 15건) · 많이 다룬 방향: 경기 결과
@@ -12,9 +12,9 @@
 - **김민재** (축구, 기사 13건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
 - **KBL** (농구, 기사 11건) · 많이 다룬 방향: 경기 결과
 - **김연경** (배구, 기사 9건) · 많이 다룬 방향: 대표팀
+- **오현규** (축구, 기사 9건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **허훈** (농구, 기사 9건) · 많이 다룬 방향: 경기 결과
 - **V리그** (배구, 기사 8건) · 많이 다룬 방향: 경기 결과, 부상
-- **오현규** (축구, 기사 8건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **김하성** (야구, 기사 5건) · 많이 다룬 방향: 경기 결과, 이적·계약
 
 ## 지금 스포츠 이슈
@@ -44,6 +44,14 @@
    - ‘송종국 딸’ 송지아, 호주 WPGA 투어 조건부 시드 획득…Q스쿨 5위 https://www.joongang.co.kr/article/25487773
 
 ## 최근 24시간 스포츠 소식
+- “좋다 말았네”…광주 팬들 설레게 한 신세계그룹 인수설, 결국 해프닝... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612160206006?pt=nv
+- 생태계 교란종 다시 등장, KT, 베스 앞세워 SK 격파 (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553786372
+- "왜 선발로 안 쓰는 거야?"...'韓 국가대표 ' 오현규 멀티골에 튀르키예... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1737743
+- 이강인 , 우승 꿈 접어야 하나? 흔들리는 아틀레티코, 라리가 1위 바르셀... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121521142336435
+- "어쩐지 엄청 못하더라..." 국가대표 발탁 과정 논란→협회 해명에도 中... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/16/2026121523211668533
+- "정말 아름답다, 대체 어느 걸그룹 아이돌이야" 엄청난 미모에 일본 열... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025312
+- "덕분에 완벽한 스트라이커 됐다" 손흥민 과 찰떡 호흡→끝내 발롱도르 ... (xportsnews.com) https://www.xportsnews.com/article/2229352
+- 옛 동료 '100억' 초대박 터졌는데 아직 '감감무소식'…박동원, 결국 잔류... (xportsnews.com) https://www.xportsnews.com/article/2229332
 - 한국인 빅리거 ‘멸종 위기’ (kmib.co.kr) https://www.kmib.co.kr/article/20261215502103
 - [오피셜]충격 '공식발표', 손흥민 경쟁조차 못하고 탈락 날벼락→MLS 역... (sportschosun.com) https://www.sportschosun.com/football/2026-12-16/202612160100092720007181
 - "콤파니 구해야 한다!" 김민재 에게 내려진 특명…독일 매체 "위기에서 ... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700768
@@ -66,11 +74,3 @@
 - '9경기 17실점&4경기 무승' 최악 부진 이강인 의 ATM 회장 입 열었다, "시... (goal.com) https://www.goal.com/kr/뉴스/a/blta141a5d4cea36890
 - "나는 레즈비언" 깜짝 고백 '日 배구 스타', 국대 출신 女 선수와 다정한... (xportsnews.com) https://www.xportsnews.com/article/2229368
 - [오피셜] ' 손흥민 과 차원 달랐다' MLS 역사상 최초 공식발표, GOAT 메시 '... (sportschosun.com) https://www.sportschosun.com/football/2026-12-16/202612160100092490007166
-- "우리 창기는요 볼넷을 좋아하고요.." 이범호 감독에게 드리는 LG팬들의... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-15/202612150100088830006893
-- 이정후·김하성, 락아웃 ML 대신 멕시코리그에서 뛰라고? 그럴 바엔 키움... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-15/202612160100092320007156
-- '100억 홍창기' KIA 보호선수 명단 나왔다...LG, 또 투수를 지명 할까, 깜... (osen.co.kr) http://www.osen.co.kr/article/G1112923609
-- 김병지 "도민구단 한계 딛고 유망주 육성 시스템 완성 목표" (kado.net) https://www.kado.net/news/articleView.html?idxno=2091756
-- 메가 이탈→조던이 또 채웠지만…연승 멈춘 뒤 사령탑의 한숨, "기본적... (sportschosun.com) https://www.sportschosun.com/volleyball/2026-12-15/202612160100092370007159
-- [새의자] 이제영 한국정치커뮤니케이션학회장 (kado.net) https://www.kado.net/news/articleView.html?idxno=2091755
-- 양양군청 오민재 발탁 사이클 대표팀 현충원서 올림픽 선전 다짐 (kado.net) https://www.kado.net/news/articleView.html?idxno=2091750
-- 강원FC, 강릉제일고 졸업 예정자 10명 우선 지명 (kado.net) https://www.kado.net/news/articleView.html?idxno=2091748

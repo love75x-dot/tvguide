@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-16 01:40 (한국 시간)
+갱신: 2026-12-16 02:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 35건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈당** (질환·증상, 기사 33건) · 많이 다룬 방향: 효능, 에 좋은, 부작용, 먹는 법
@@ -18,6 +18,7 @@
 - **걷기** (운동·생활, 기사 5건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 
 ## 최근 24시간 건강 소식
+- “심장 기능 떨어졌다는 신호”… 잠잘 때 나타나는 ‘의외의 수면 습관... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/15/2026121502164.html
 - 2027년 식탁의 화두, '건강과 실속' (fsnews.co.kr) http://www.fsnews.co.kr/news/articleView.html?idxno=62966
 - “잠을 아무리 자도 피곤하다면?”…그냥 넘기면 안 되는 위험 신호 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512627
 - 연구실 식품 기술, 기업 경쟁력으로 (fsnews.co.kr) http://www.fsnews.co.kr/news/articleView.html?idxno=62964
@@ -47,4 +48,3 @@
 - [건강칼럼] 소화제로 버티다 놓치는 맹장염, 통증 위치가 옮겨가면 의심... (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=633585
 - 한국인 10명 중 7명 감염이라는데…치매 위험 높이는 이 바이러스 (hankyung.com) https://www.hankyung.com/article/2026121521807
 - 독감 환자 최다 찍었는데…"아직 정점 안 왔다" 백신 권고 (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12333128?influxDiv=NAVER
-- " 혈당 관리 , 체중보다 내장지방이 관건"... 당뇨병 위험 최대 10배까지 ... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71480

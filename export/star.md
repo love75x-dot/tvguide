@@ -1,8 +1,8 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-16 01:40 (한국 시간)
+갱신: 2026-12-16 02:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 'NEON' 챌린지 대박났는데…제이블랙, 저작권료에 아쉬움 "안무비만 ... (기사 1건) https://news.nate.com/view/20261215n36134
-- [속보] 이상민, 이혜영 '40억 대신 갚아' 발언에 강력 부인…"70억 나 ... (기사 10건) https://news.nate.com/view/20261215n19939
+- [속보] 이상민, 이혜영 '40억 대신 갚아' 발언에 강력 부인…"70억 나 ... (기사 11건) https://news.nate.com/view/20261215n19939
 - 제이블랙, 이국적 외모에 국적 의심 "혼혈 아냐, 父 피부 어둡다"(동상... (기사 1건) https://news.nate.com/view/20261215n36237
 - '모범 납세자' 유재석, '청렴결백' 극찬에 고개 푹…"그렇게 살아야 되는데... (기사 1건) https://news.nate.com/view/20261215n35756
 - 김혜수, 동생 임화영 살릴 수 있을까…무전기 존재 알았다('두번째 시그널'... (기사 3건) https://news.nate.com/view/20261215n36266
@@ -20,12 +20,13 @@
 - "두 가슴 살포시 부여잡고…" 리사, 풍만한 드레스 실루엣과 고혹적 포즈 '... (기사 1건) https://news.nate.com/view/20261215n26101
 - 공유, 카메라 앞 엉덩이 벅벅 "나도 모르게 그 행동 나와"(살롱드립) (기사 1건) https://news.nate.com/view/20261215n32201
 - "만났다고 하면 14~15시간" 정려원, 1년 동안 어떻게 안 들켰나…비밀 모임... (기사 1건) https://news.nate.com/view/20261215n35063
-- [단독] 김종현·이현주, 4년째 이어온 사랑…군 복무도 함께한 장기 연애 (기사 1건) https://news.nate.com/view/20261215n26787
+- [단독] 김종현·이현주, 4년째 이어온 사랑…군 복무도 함께한 장기 연애 (기사 2건) https://news.nate.com/view/20261215n26787
 
 ## 최근 연예 기사
 - [연예리포트] 어벤져스·듄 동시 개봉…송혜교·공유까지 연말 흥행 대전 (강릉뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE9rNHBtMXdGX3NkZVBoUngxRlRJUUphRXl0azF5alBnNjBzTUMwSUNVeWx2WUpsb19lWjRYeGUzN3NJLVFvbHQwMGdJSnVHWWtHc0YxOXJLWE5qVXg4OG9KZWNMMDduWGdqTWYwbFp3WQ?oc=5
 - 홍진영, 한밤중 아파트서 폭식 현장 포착?..알고 보니 '반전' 컴백 예고 (OSEN) https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zNVBfbm9wVGxvdVhTMmszXzR2TGtVcjM5NkVqUEp6c2hMbGplZm9IalgzVVNTRFNHZE5DRUJRRmF6ejMyOGo5NHNJQWgwcVItTWE4?oc=5
 - 권익위, 다문화가족 결혼·출산 지원금 지급 요건 완화 권고 (미디어생활) https://news.google.com/rss/articles/CBMib0FVX3lxTFBLRlh6cExIM0dHSW9UZEpTM1Fkamg0elZXa2lEMzBoOFFpZUdMM1lBSDIzeWRNV3dBZ1V2OEI0UnV1N0k4cWM3dlNReTBia2ZnLUVHRUNXdUhIYlIxelgyakxadHpVQVkyamRkU1NXYw?oc=5
+- 드라마 출연하고 독립유공자 후손에게 5100만원 기부했던 박진영, 종영 후에도 이어진 인기 (www.animalplanet.co.kr) https://news.google.com/rss/articles/CBMiYkFVX3lxTFBDZFZTVi1ZNmRBZFp0ZzlhamdfY3hmOE9lWE5nYkJWZGUxd1lRNkRhV1Bha3Rpa2RNc2lNaDlscFotTWtFRFFDYXdkZ2hWTk1nMVN4OEVXUmJxZC1uYmpfczVn?oc=5
 - ‘프듀48’ 출연한 AKB48 아이돌, 결혼 발표…신랑은 유명 야구선수 (중앙일보) https://news.google.com/rss/articles/CBMiVkFVX3lxTE12bjk0X1o2X1U0bXdwNl9BU1IyWlhsRVZheVFIYjJ3cGVBUjFod0RSMEhXcUttM053NzZ1NTgxWXdRaC1rcEtyWHhkMDk5aGxHMF9lUzZR?oc=5
 - ‘동상이몽2’ 이지혜·태리, 리센느와 합동무대 위해 제이블랙 찾아 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aS0pRMnduSWdYbkxyMFFUYl9uS3VwRm1CLVBCRU1tRGp5YWlGZ0EzcEJweHFLdWcxcnJIcTF0Y3FWYjBxSmYzRWFlSHAyMnFkYmNyMzYyUWd4N0QwWWd4VGN4S0ExUQ?oc=5
 - [포토] 박희정 ‘신인이지만 연기는 베테랑처럼’ (천지일보) https://news.google.com/rss/articles/CBMiakFVX3lxTE16eGstN3VocXZUaEZrWEptYkVGZE9rZHp2WDZuOEprajNHb2laQlNsaWNTLVVXM29UNGxHWUtVLXZOa01EV3B4cmZaN19CM2VyUXJKcTM0SjAxOU1IaGNZblROeV9JQjBEV3c?oc=5
@@ -37,6 +38,7 @@
 - 결혼 5년 차 부부 10쌍 중 약 3쌍은 자녀 없어…10년 전의 2배 넘어 (웨딩TV) https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WWHBINmtrQ0FrZTNnQk1qR1ZVZXJoTmpnM3I5bXlnLVZJaG13RmRQSldrZ0Iyc09jVUoxUTh0T3c5MHpHNjE1MlNWUncxdTd5dTIxbFh1eEh5MWQyS2Fmcmlhaw?oc=5
 - "이현주와 열애" 김종현, 팬들에 사과 "실망감 안긴 것 같아" (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sR1AzdTFiTUVFMjBVd3dfSzgyUWI2a0N5OVJWNUhUTGxfbm9KcE1yQ3RhZEVEZFFtZnczNE1jSXp4UGFxRndTVXpxUmYtQVhFVHRtY1M4YUxIcGtOdmdaZG9n?oc=5
 - 닌빈은 한국 드라마에서 숨 막힐 정도로 아름다운 모습을 보여줍니다. (Vietnam.vn) https://news.google.com/rss/articles/CBMic0FVX3lxTE5iZWdscjZPOW5MVEV4bWVWZklGX1hmX1B4N1puajFmVGllNVpySEVYejFBM3hUQlFBa0ExelJuS0xrbGdTQmFiWHctejg5dWVIbWNoeDFRYlVJb2NkMm90STVEd2pqNXBOa0dFb2JQT3dLTFk?oc=5
+- ‘욕망의 덫’ 79회, 김정선 강영훈과 이혼 못 했다…깨어나면 고은설 정체 밝힌다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfM0dvTFZPRkRWbWUwYi1rLVVremhpRFVTSFktaUdINm94dWVua2ZyaXFVMnlmelY2d09lZnB4cW15aXJKZjdUdlZMQUZ6ZHJidndmQUN3?oc=5
 - 19화 노희경은 노희경이다 (브런치) https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sNkdxajZLbW9BclhIRjlhWmdoNk9yaWhPT1lmeDV0Z1FYSDdjM2dJSWpyS2t5Q3dWVlUzSVVXeDl0MGxYbGtZSklMZjR1QjA?oc=5
 - 한효주 근황, ‘틈만나면’ 예능 출격 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE5ITFQ1VWpGRzJ6cUVoNVk5MWhBSGVHWlZGWkc3eklodlBJcktFaG5vekVUem1KU3lCbnUzRGhfRVlmRDNFNGF4R1BPdnZwaHdHSlFxOUNWS0otVFpCYTQ1a0Zvc0l6UVp1TERuemxKLUFKdw?oc=5
 - 김혜수, 조진웅과 과거 인연 궁금…"우리 어떤 사이였나요" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9weWllc2FMNTRkQ2ZzU21ZV1A4R0xjNEFHeEJfUks0bVFib3BHY2lpQTd6OFNtRHRBYl9FMG5BdExYLTlTT1BMM0FnY3pOal93RnVxVGtvTEhUMHFVazZGbFViTTBsQQ?oc=5
@@ -51,5 +53,3 @@
 - 굿파트너2, 방송 3주 만에 화제성 1위에 올랐다. 이혼 법정에서 '가족의 집'으로 무대를 넓혔다 (포커스타임즈) https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aUk1HenNIaXhmLVEydG1Damc2NERGOFZUNDhtYW5DUDhYMHZoRHczbDhHT0JDcGdVajlSSk1WWlMzcGY0dnRKeGdzY1dLWXpwQllwRGx2eUk?oc=5
 - 화제성 1위·시청률 4.9%…10년 기다린 `시그널`이 `선방`이라니 [MD포커스] (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xbFRGRlRyX0dTZUp2eUczdFdtNTljRVhKYmRiZlUzMzBtaDlIU09Zam5GMnhVdEJFWVFUN1hEcE9yZkdvcWx3VzVjUTh0WU03SzdwdkpWdF94bzNTRUY1Mg?oc=5
 - 시청자미디어재단·공영홈쇼핑, ‘2026 청소년 K-창작학교 우수콘텐츠 시상식’ 성료 (서프라이즈뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE5iLVd5YXZET0NhMWlkNmp4YUxiMGZmV1VrU1JURTFWdEhSM0pkc0pkMkxqOHZ5SDlFcVR2MUJEenpaMUpuWnVLbFB2cDk4QUNPVlA1Nzc0eDJfY3JVaUd0SVZZQ1ZUeVJYWkFtdUhsTQ?oc=5
-- ‘올해의 예능인’ 1위 유재석 2위 신동엽, 싹 다 남잔데… 5위에 이름 올린 ‘개그우먼’ (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EcjBMMlNqc0c1S1FfbW1GR0ZWMVlnM2JSXzdOdTcwREF3bkR3SzBSXzNMalpzOHVLSjFlV2xUcmJ2c0IxM196LTlKQ1AtYl82TUdob1Rn?oc=5
-- 유재석 15년 연속 올해의 예능인 1위…절반이 뽑았다 (한국경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTFBROWw4UkxLQlhFck9BS1BxQVU2ejFLNFB6T0RtS3ZYdnhHTEhOUXF2ckxqc25relQtUzFNdzNvUnRNbmk1RW83a09ndUNLNHhIQ1NLbC00bEY2Zw?oc=5

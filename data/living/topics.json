@@ -1,14 +1,20 @@
 {
- "updated": "2026-12-15T23:08:37.428932+09:00",
+ "updated": "2026-12-16T00:08:33.746084+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 316,
+   "count": 317,
    "angles": [
     "주의"
    ],
    "items": [
+    {
+     "title": "CJ 김장 나눔 20년…올겨울 돌봄·복지시설 2,300곳에 4만 1천 포기 지원",
+     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72684",
+     "t": "2026-12-15T23:44:00+09:00",
+     "by": "youngnong.co.kr"
+    },
     {
      "title": "애월고 4-H 학생회·교직원, 사제동행 김장 나눔",
      "link": "https://www.newsjeju.net/news/articleView.html?idxno=429888",
@@ -32,25 +38,25 @@
      "link": "https://www.newsjeju.net/news/articleView.html?idxno=429866",
      "t": "2026-12-15T21:50:00+09:00",
      "by": "newsjeju.net"
-    },
-    {
-     "title": "서부라이온스클럽, 취약계층에 김장 김치 29상자",
-     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=589090",
-     "t": "2026-12-15T21:42:00+09:00",
-     "by": "ulsanpress.net"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 77,
+   "count": 78,
    "angles": [
-    "주의",
     "절약",
+    "주의",
     "추천"
    ],
    "items": [
+    {
+     "title": "광주 남구, 공공기관 난방 기준 완화 속 ‘에너지 절약’ 나선다",
+     "link": "https://www.geconomy.co.kr/news/article.html?no=326968",
+     "t": "2026-12-15T23:30:00+09:00",
+     "by": "geconomy.co.kr"
+    },
     {
      "title": "지역 난방 공사, AI 기반 '스마트 열관리 플랫폼' 시범 가동",
      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1435815",
@@ -74,12 +80,6 @@
      "link": "http://www.mdilbo.com/detail/c3QycN/761414",
      "t": "2026-12-15T16:30:00+09:00",
      "by": "mdilbo.com"
-    },
-    {
-     "title": "경기북부소방, 난방 취약가구 '온(溫) 회복지원' 추진",
-     "link": "https://www.newsis.com/view/NISX20261215_0003910061",
-     "t": "2026-12-15T16:22:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
@@ -323,6 +323,40 @@
    ]
   },
   {
+   "name": "절약",
+   "kind": "생활비·절약",
+   "count": 4,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "광주 남구, 공공기관 난방 기준 완화 속 ‘에너지 절약’ 나선다",
+     "link": "https://www.geconomy.co.kr/news/article.html?no=326968",
+     "t": "2026-12-15T23:30:00+09:00",
+     "by": "geconomy.co.kr"
+    },
+    {
+     "title": "광주 남구, 겨울철 에너지 절약 추진…공공기관 난방 20℃ 이하",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890750",
+     "t": "2026-12-15T12:52:00+09:00",
+     "by": "getnews.co.kr"
+    },
+    {
+     "title": "경기도, 에너지 절약 우수아파트 6곳 선정",
+     "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170265",
+     "t": "2026-12-14T08:38:00+09:00",
+     "by": "hapt.co.kr"
+    },
+    {
+     "title": "도시가스 절약 캐시백 신청 시작…이사한 집은 작년 고지서부터 확인",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851706",
+     "t": "2026-12-13T21:26:00+09:00",
+     "by": "jemin.com"
+    }
+   ]
+  },
+  {
    "name": "곰팡이",
    "kind": "청소·세탁",
    "count": 3,
@@ -373,34 +407,6 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=421224",
      "t": "2026-12-13T05:08:00+09:00",
      "by": "vegannews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "절약",
-   "kind": "생활비·절약",
-   "count": 3,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "광주 남구, 겨울철 에너지 절약 추진…공공기관 난방 20℃ 이하",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890750",
-     "t": "2026-12-15T12:52:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "경기도, 에너지 절약 우수아파트 6곳 선정",
-     "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170265",
-     "t": "2026-12-14T08:38:00+09:00",
-     "by": "hapt.co.kr"
-    },
-    {
-     "title": "도시가스 절약 캐시백 신청 시작…이사한 집은 작년 고지서부터 확인",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851706",
-     "t": "2026-12-13T21:26:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },

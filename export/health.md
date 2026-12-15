@@ -1,11 +1,11 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-15 23:08 (한국 시간)
+갱신: 2026-12-16 00:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 35건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **독감** (질환·증상, 기사 34건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈당** (질환·증상, 기사 34건) · 많이 다룬 방향: 효능, 에 좋은, 부작용, 먹는 법
 - **고혈압** (질환·증상, 기사 29건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
-- **유방암** (질환·증상, 기사 18건) · 많이 다룬 방향: 부작용
-- **감기** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용
+- **유방암** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용
+- **감기** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용
 - **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 효능, 먹는 법
 - **치매** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **다이어트** (운동·생활, 기사 11건) · 많이 다룬 방향: 효능, 에 좋은
@@ -18,6 +18,13 @@
 - **걷기** (운동·생활, 기사 5건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 
 ## 최근 24시간 건강 소식
+- 권역심뇌혈관 질환 센터 '15→17곳' 확대 추진…강릉아산병원 지정 여부 ... (kado.net) https://www.kado.net/news/articleView.html?idxno=2091746
+- 청소년 중독·복지분야 위법행위 대응 연구 …대구시의회 ‘리셋랩’ 착... (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612160001
+- 광진구, 겨울철 이동노동자의 건강 과 안전을 지키기 위해 쉼터 운영시간... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=324971
+- 치료 목표가 달라진다…패러다임 바꾸는 신약·복합제 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3018988
+- “한국인들 너무 안 마신다”…WHO 권장량 한참 못 미치는 ‘물 섭취량... (sedaily.com) https://www.sedaily.com/article/20127162?ref=naver
+- 소비기한 지난 식품 , QR로 걸러낸다…박용갑 '푸드QR' 법제화 추진 (betanews.net) https://www.betanews.net/article/view/beta202612150187
+- 근골격계 질환 예방 , 맞춤형 관리 확대 (fsnews.co.kr) http://www.fsnews.co.kr/news/articleView.html?idxno=62957
 - 부산시, 문화·건강·데이터 혁신…미래도시 경쟁력 높인다 (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=91570
 - 릴리 '파운다요', 美 당뇨병 적응증 확대…경구용 GLP-1 시장 공략 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=308980
 - 식후 혈당 올렸으니 무조건 나쁜 음식? 연속 혈당 측정기 수치에 휘둘리지... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/15/2026121502604.html
@@ -41,10 +48,3 @@
 - 국힘, '의원직 총사퇴' 논쟁 계속…"장외투쟁 효과 없어" (pressian.com) https://www.pressian.com/pages/articles/2026121515152775769?utm_source=naver&utm_medium=search
 - 매일 아침 ‘달걀’ 먹었다가 병원행…단백질 식단, 이런 사람들은 특히... (sedaily.com) https://www.sedaily.com/article/20127139?ref=naver
 - 만성질환 통합 관리 센터 내년 39개소 운영…2028년 기존 센터 전환 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3018967
-- 통증 잡는 ‘1대 1 운동 처방’, 충남교육청 본청까지 확대 (breaknews.com) http://www.breaknews.com/1260376
-- 보은군, '27년부터 정신건강복지센터 운영 체계 전환… 군민 마음건강 ... (breaknews.com) http://www.breaknews.com/1260413
-- 러닝 다음은? 2027년 주목해야 할 운동 트렌드 5 (harpersbazaar.co.kr) https://www.harpersbazaar.co.kr/article/1914910
-- 70세 이상 4명 중 1명 COPD…노화로 오인하는 호흡곤란 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424227
-- 키트루다도 고전한 MSS 대장암…넥스아이 ‘NXI-201’ 더했더니 (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336673
-- [경일칼럼]운동에 대한 엉뚱한 걱정들 (김혜란 방송인 현 TBN경남교통방... (gnnews.co.kr) https://www.gnnews.co.kr/news/articleView.html?idxno=651693
-- 오츠카, 유전자 변이 루게릭병 치료제 美 혁신치료제 지정 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424222

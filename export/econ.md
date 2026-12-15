@@ -1,42 +1,42 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-15 23:08 (한국 시간)
+갱신: 2026-12-16 00:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 33곳)
-   - 박형덕 동두천시장, GTX-C 연장 국비 지원·미군공여지 반환 촉구 http://www.newstown.co.kr/news/articleView.html?idxno=725733
-   - "양산도시 철도 , 광역 교통 핵심 될 것" http://www.gnmaeil.com/news/articleView.html?idxno=600982
-   - 시흥·광명·금천·관악, 신천신림선 국가 철도 망 신규사업 반영 촉구 http://www.newstown.co.kr/news/articleView.html?idxno=725718
+1. **도로·교통·철도 호재** (언론사 37곳)
+   - GTX-D 원주 연결 가시화… 광역 교통시행계획안 반영 https://www.kado.net/news/articleView.html?idxno=2091713
+   - 327번 버스 부활…혼잡 노선 배차간격 6분 단축 https://www.ksilbo.co.kr/news/articleView.html?idxno=1075304
+   - [르포]태봉터널 개통 보름 호평일색 “시간 줄고 안전” https://www.kwnews.co.kr/article/20261215500955
 2. **부동산 호재** (언론사 16곳)
+   - 박승원 광명시장, 광명시흥 3기 신도시 돔구장 유치 챌린지 http://www.newstown.co.kr/news/articleView.html?idxno=725734
    - 종로 창신9구역 재개발 사업시행자 지정 승인…2667가구 조성 본격화 https://biz.heraldcorp.com/article/10970517?ref=naver
    - 울산 명촌지구 풍수해 종합정비 내년 초 착공 한다 https://www.ulsanpress.net/news/articleView.html?idxno=589050
-   - 1기 신도시 정비부터 AI 스마트도시까지…20개 키워드로 읽는 도시의 미... https://www.segye.com/newsView/20261215517908?OutUrl=naver
-3. **월급·생활 속 경제** (언론사 29곳)
+3. **월급·생활 속 경제** (언론사 30곳)
+   - 전남학생교육 수당 직접 사용 늘었지만 절반 미달 http://www.gjdream.com/news/articleView.html?idxno=675166
+   - 월급 없지만 권력…‘중기 대통령’ 난장판 선거 https://www.joongang.co.kr/article/25487849
    - 에코프로 임직원 1382명의 급여 1%, '1억4600만원' 온기로 https://www.bzeronews.com/news/articleView.html?idxno=826846
-   - 與 "국민지갑수호 TF 구성… 생활비 부담 완화" http://www.yonhapnewstv.co.kr/news/MYH20261215220644eyg
-   - 오오극장, 20일까지 '대구독립영화 연말정산 ' https://www.idaegu.co.kr/news/articleView.html?idxno=568508
-4. **랜섬웨어 감염** (언론사 13곳)
+4. **랜섬웨어 감염** (언론사 14곳)
+   - 인천공항 보안 자회사 서버 '랜섬웨어' 감염…더존비즈온과 피해 파악중 https://www.livebiz.today/news/articleView.html?idxno=207658
    - 인천공항 자회사 랜섬웨어 감염…“임직원 개인정보 유출 가능성” https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739755&ref=A
    - 인천공항 보안 자회사 '인천국제공항보안' 랜섬웨어 감염... 개인정보도... https://www.ggilbo.com/news/articleView.html?idxno=1199785
-   - '임직원 정보 유출 됐나'…인천공항보안 서버 랜섬웨어 감염 https://www.wolyo.co.kr/news/articleView.html?idxno=322193
-5. **장기요양 급여** (언론사 11곳)
+5. **장기요양 급여** (언론사 10곳)
    - 추미애 경기지사·31개 시장군수 "장기요양 급여 국가 부담률 80% 법제화... https://www.kpinews.kr/newsView/1065618497289627
    - [포토] 추미애 경기도지사, 의료 급여 장기요양 급여 국가책임 강화 건의... https://www.gukjenews.com/news/articleView.html?idxno=3783144
    - [포토] 추미애 경기도지사, 의료 급여 수급자 장기요양 급여 정책토론회 참... https://www.gukjenews.com/news/articleView.html?idxno=3783142
-6. **박상용 검사** (언론사 8곳)
+6. **박상용 검사** (언론사 7곳)
    - 박상용 검사, 직무정지 8개월 만에 면직 의결… 朴 "징계 목적은 대통령... https://www.newscj.com/news/articleView.html?idxno=3457835
    - '진술회유 의혹' 박상용 검사 면직 처분..."끝까지 싸울 것" https://www.ytn.co.kr/_ln/0103_202612152212288360
    - 박상용 검사 면직…면직이란? 파면·해임과 다른 점 https://www.topstarnews.net/news/articleView.html?idxno=16301600
-7. **금리** (언론사 15곳)
-   - [속보] 미국 11월 PPI 전년比 5.7%↑ 근원 PPI 4.9%↑…연준 금리 인상 이... https://www.cbci.co.kr/news/articleView.html?idxno=636363
-   - 코픽스 3.74%…변동형 주담대 금리 상승 압력 https://www.koreareport.co.kr/news/articleView.html?idxno=55993
-   - 美 장단기 금리 차 2년래 최소 수준…추가 긴축에 경기 둔화 경고음 https://www.newspim.com/news/view/20261215001248
-8. **촉구** (언론사 14곳)
+7. **금리** (언론사 13곳)
+   - NH농협캐피탈, 금리 인하요구권 비대면 신청 개선 https://www.koreareport.co.kr/news/articleView.html?idxno=56010
+   - [안중열 직썰] 고환율 착시에 금리 역풍, 수출 기업 방정식이 깨졌다 https://www.ziksir.com/news/articleView.html?idxno=156708
+   - "17번 연속 금리 올릴 때도 금값 40% 상승"…전문가가 짚은 반전 공식 https://www.newsis.com/view/NISX20261215_0003909059
+8. **코스피** (언론사 12곳)
+   - 연말 '산타랠리' 기대해도 될까… 코스피 45% 조정 뒤 반등의 조건은 https://www.jnilbo.com/news/articleView.html?idxno=90000093816
+   - 두산에너빌리티 주가, 코스피 급락 속 1.6%↓…향후 흐름은? https://www.cbci.co.kr/news/articleView.html?idxno=636476
+   - 20조 자사주 매입도 끝나… 코스피 5000 사수 위태위태 https://www.joongang.co.kr/article/25487854
+9. **촉구** (언론사 12곳)
    - 박형덕 동두천시장, GTX-C 연장 국비 지원·미군공여지 반환 촉구 http://www.newstown.co.kr/news/articleView.html?idxno=725733
    - 시흥·광명·금천·관악, 신천신림선 국가 철도 망 신규사업 반영 촉구 http://www.newstown.co.kr/news/articleView.html?idxno=725718
    - 양주시·경기도, 의료 급여 장기요양비 국비 80% 법제화 촉구 http://www.newstown.co.kr/news/articleView.html?idxno=725690
-9. **국가** (언론사 13곳)
-   - 추미애 경기지사·31개 시장군수 "장기요양 급여 국가 부담률 80% 법제화... https://www.kpinews.kr/newsView/1065618497289627
-   - 시흥·광명·금천·관악, 신천신림선 국가 철도 망 신규사업 반영 촉구 http://www.newstown.co.kr/news/articleView.html?idxno=725718
-   - 아산시, GTX-C 연장 사업 신속 추진 및 국가 재정지원 촉구 http://www.newstown.co.kr/news/articleView.html?idxno=725743
 
 ## 신청 마감 임박
 - 2026 연말정산 환급금 조회 기간·신청 방법 (마감 2026-12-31) https://www.bntnews.co.kr/article/view/bnt202612150248
@@ -45,33 +45,33 @@
 - 청주시, 생분해성 피복 필름 지원 사업 신청 접수 ⋯내년 1월 15일까지 (마감 2027-01-15) http://www.cctimes.kr/news/articleView.html?idxno=942312
 
 ## 최근 24시간 소식
-- 코스피 , 외인 순매도세에 하락마감 (betanews.net) https://www.betanews.net/article/view/beta202612150197
-- 크라켄, EURC 맡기면 연 최대 3.5% 변동 수익…일부는 중단될 수 있는 인... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183562
-- 민심 못 읽는 황당한 여당… 대학가 시국선언에 “경위 의심” (kmib.co.kr) https://www.kmib.co.kr/article/20261215502097
-- 공무원연금공단, 위탁운용 국내주식 SRI 펀드 설정 10주년…기금 운용수... (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=732066
-- 창원시 사비선 철거와 CTX-진해선 조기 추진 위해 군과 협력 강화 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3087133
-- 공무원연금공단, 제주안전문화대상 우수상·소방관 현장 상담 성료 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=732067
-- 릴리 '파운다요', 美 당뇨병 적응증 확대…경구용 GLP-1 시장 공략 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=308980
-- [AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...오라클 호실적에 반도체주 반... (newspim.com) https://www.newspim.com/news/view/20261215001254
-- 조국 사태·조 탄핵·한준호 임명까지… 양당, 청년층 이탈 자초 (kmib.co.kr) https://www.kmib.co.kr/article/20261215501970
-- 박형덕 동두천시장, GTX-C 연장 국비 지원·미군공여지 반환 촉구 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=725733
-- 창원시, 사비선 철거·CTX진해선 조속 추진 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601045
-- 남해 자립 기반 다지고 지역 가치·성장 더 키운다 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601059
-- 지하철에서 공격당할 걱정 없이 다닌다는 것[콜린 마샬 한국 블로그] (donga.com) https://www.donga.com/news/Opinion/article/all/20261215/135207298/2
-- 추미애 경기지사·31개 시장군수 "장기요양 급여 국가 부담률 80% 법제화... (kpinews.kr) https://www.kpinews.kr/newsView/1065618497289627
-- "주식으로 대박은커녕"…개미들 결국 눈 돌린 곳 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612150202&t=NN
-- 美 생산자물가 하락에도 근원물가 전망치 두 배 (fnnews.com) https://www.fnnews.com/news/202612152258115292
-- 박상용 검사, 직무정지 8개월 만에 면직 의결… 朴 "징계 목적은 대통령... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3457835
-- 올해 경남 소방기관 사칭 피해 2억4125만원 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600986
-- "양산도시 철도 , 광역 교통 핵심 될 것" (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600982
-- 내년 예산 도 14조7368억·교육청 6조9790억 확정 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600981
-- 의령군체육회장, 보조금 부정 집행 수사 의뢰 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=600984
-- 시흥·광명·금천·관악, 신천신림선 국가 철도 망 신규사업 반영 촉구 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=725718
-- [종합] 美 11월 생산자물가 0.1% 하락에도 근원 물가 '꿈틀'…추가 긴축... (newspim.com) https://www.newspim.com/news/view/20261215001253
-- 20여년간 8억 기부..이적, 착한 기부대상 대통령표창 [스타 이슈 ] (starnewskorea.com) https://www.starnewskorea.com/star/2026/12/15/2026121522332368274
-- [속보] 美 11월 생산자 물가 전년대비 5.7%↑…시장 예상치 하회 (hankyung.com) https://www.hankyung.com/article/2026121522257
-- [패트롤] 구리시-동두천시-양주시-연천군-의정부시 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261215020523790
-- 현대이지웰, 대중소협력재단과 협약...중소기업 근로자까지 휴가비 지원 (koreareport.co.kr) https://www.koreareport.co.kr/news/articleView.html?idxno=56000
-- 뉴욕증시 선물, 오라클 호실적에 반등…美 생산자 물가 0.1% 하락 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=97748
-- 美 11월 생산자 물가 5.7%↑…시장 예상치 하회 (news1.kr) https://www.news1.kr/world/usa-canada/6388069
-- 의왕시, 올해의 10대 뉴스 시민 손으로 뽑는다 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=725708
+- 테슬라의 새로운 성장 동력…스페이스X의 주가 반등 분수령은?[박신영의... (hankyung.com) https://www.hankyung.com/article/202612162246i
+- 비트코인 시세 6000만원 위협…반등 꺾인 이유는? (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16301701
+- 하마스 가자지구 장악력 확대…아이젠코트·트럼프에 평화계획 수정 제... (tokenpost.kr) https://www.tokenpost.kr/news/economy/455733
+- 최현덕 남양주시장, 16개 읍면동 두 차례씩 방문…주민 건의사항 후속 ... (fieldnews.kr) http://www.fieldnews.kr/news/articleView.html?idxno=33943
+- 테슬라 주가 2.84% 상승…유럽 FSD 승인이 호재 인 이유는? (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16301698
+- 인천공항 보안 자회사 서버 '랜섬웨어' 감염…더존비즈온과 피해 파악중 (livebiz.today) https://www.livebiz.today/news/articleView.html?idxno=207658
+- 마통·주담대 8%·7% 뚫나 (kmib.co.kr) https://www.kmib.co.kr/article/20261215501933
+- 집 사려고 퇴직연금 깼다…주택 구입 목적 중도 인출액 2조2000억원 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000093845
+- RISE AI플랫폼 21.20% 상승…에너지화학·조선·우주항공 ETF 강세 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797347693695485276
+- 마이크론 주가 상승·SK하이닉스 ADR 하락…엇갈린 이유는? (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16301696
+- 성장률 4% 본다는데…채권시장은 경기 둔화 경고 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160001&t=NN
+- 연말 '산타랠리' 기대해도 될까… 코스피 45% 조정 뒤 반등의 조건은 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000093816
+- 비트코인, 15일 새벽 4만 3,628달러 급락…IBIT 옵션 시장은 닫혀 있었다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183567
+- [조민근의 경제를 묻다] “반도체 잭팟, 왜 현 세대만 나눠 쓰려 하나” (joongang.co.kr) https://www.joongang.co.kr/article/25487880
+- 고유가 부담, 결국 소비자에게… 기업들 제품 가격 조금씩 자주 올렸다 (kmib.co.kr) https://www.kmib.co.kr/article/20261215501934
+- ‘국민지갑 TF’까지 꾸린 여당…국힘 “여론도 돈으로 사려 해” (joongang.co.kr) https://www.joongang.co.kr/article/25487877
+- 2년 만에 다시 삼거동…광주 소각장 주민 반대 극복 과제 (gjdream.com) http://www.gjdream.com/news/articleView.html?idxno=675164
+- [사설] 늘어나는 아파트 '생존 매수', 가볍게 볼 일 아니다 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121513400003180?did=NA
+- 2027년, 승객 51억 명 태우고도 1인당 2.7달러 남는다 (traveltimes.co.kr) https://www.traveltimes.co.kr/news/articleView.html?idxno=500897
+- 007과 자하 하디드를 따라…2027년엔 오스트리아 알프스로 (traveltimes.co.kr) https://www.traveltimes.co.kr/news/articleView.html?idxno=500940
+- 퇴장방지의약품 부담금 면제 2년 더…2028년 12월까지 연장 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979005
+- 춘천도시공사 '100일 경영혁신' 돌입 (kado.net) https://www.kado.net/news/articleView.html?idxno=2091720
+- 태백시, 노인 생활 복지 촘촘히 챙긴다 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261215500466
+- GTX-D 원주 연결 가시화… 광역 교통시행계획안 반영 (kado.net) https://www.kado.net/news/articleView.html?idxno=2091713
+- 영월군지역사회보장협의체, 제11기 대표위원 25명 위촉 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261215500652
+- 비트코인 '산타랠리' 물 건너갔나…반등 가를 3대 변수 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=722650
+- 두산에너빌리티 주가, 코스피 급락 속 1.6%↓…향후 흐름은? (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=636476
+- 비트버니 퀴즈 12월 16일 정답은 (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=932132
+- [단독] 현대로템 제작 전동차 뉴질랜드서 충돌…6개월째 사고 원인 조사... (wolyo.co.kr) https://www.wolyo.co.kr/news/articleView.html?idxno=322175
+- 정선 지역사회 교정시설 유치 염원 '한뜻' (kado.net) https://www.kado.net/news/articleView.html?idxno=2091677

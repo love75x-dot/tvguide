@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-15T23:08:37.428932+09:00",
+ "updated": "2026-12-16T00:08:33.746084+09:00",
  "car": [
   {
    "name": "전기차",
    "count": 51,
    "items": [
+    {
+     "title": "AMG 전기차 CLA 신발 맡았다…콘티넨탈, '스포츠콘택트 7' 공급",
+     "link": "https://www.betanews.net/article/view/beta202612150108",
+     "t": "2026-12-15T23:28:00+09:00",
+     "by": "betanews.net"
+    },
     {
      "title": "전기차 타본 10명 중 8명 \"다음 차도 전기차 \"…충전비·신기술 장점",
      "link": "https://www.gpkorea.com/news/articleView.html?idxno=149664",
@@ -28,12 +34,6 @@
      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003445",
      "t": "2026-12-15T21:10:00+09:00",
      "by": "it.chosun.com"
-    },
-    {
-     "title": "서울 신규 등록차 4대 중 1대 전기차 ..접수 41.9% 증가",
-     "link": "http://www.breaknews.com/1260445",
-     "t": "2026-12-15T20:20:00+09:00",
-     "by": "breaknews.com"
     }
    ]
   },
@@ -75,7 +75,7 @@
   },
   {
    "name": "현대차",
-   "count": 37,
+   "count": 36,
    "items": [
     {
      "title": "현대차 호세 무뇨스 \"美 투자 절반 진행…2030년 신차 100종 이상\"",
@@ -111,8 +111,20 @@
   },
   {
    "name": "투자",
-   "count": 35,
+   "count": 36,
    "items": [
+    {
+     "title": "이재명, G20서 '다시 위대하게'…3대 메가프로젝트 투자 제시",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783218",
+     "t": "2026-12-16T00:16:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "LG이노텍, 반도체 기판사업에 사상 최대 3조원 투자",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000093837",
+     "t": "2026-12-16T00:02:00+09:00",
+     "by": "jnilbo.com"
+    },
     {
      "title": "이 대통령, G20 제1세션서 반도체·AI 등 '3대 메가프로젝트' 투자 계획...",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894643&plink=ORI&cooper=NAVER",
@@ -130,18 +142,6 @@
      "link": "https://www.yna.co.kr/view/AKR20261214177751001?input=1195m",
      "t": "2026-12-15T22:36:00+09:00",
      "by": "yna.co.kr"
-    },
-    {
-     "title": "LG이노텍, 반도체 기판 사업에 3조 투자",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722779",
-     "t": "2026-12-15T21:56:00+09:00",
-     "by": "digitaltoday.co.kr"
-    },
-    {
-     "title": "이재명, G20서 3대 메가프로젝트 투자 약속…반도체·AI·피지컬 AI 육성",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783106",
-     "t": "2026-12-15T20:52:00+09:00",
-     "by": "gukjenews.com"
     }
    ]
   },
@@ -149,6 +149,12 @@
    "name": "배터리",
    "count": 27,
    "items": [
+    {
+     "title": "中 빗장 강화하는 美·EU…추격 시간 확보한 K-車·배터리",
+     "link": "https://news.tf.co.kr/read/economy/2401438.htm",
+     "t": "2026-12-16T00:01:00+09:00",
+     "by": "tf.co.kr"
+    },
     {
      "title": "[트렌드 포커스] 배터리 빼고 파는 전기차 , 중국 공세 막을까",
      "link": "http://www.sisacast.kr/news/articleView.html?idxno=103139",
@@ -172,12 +178,6 @@
      "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364420",
      "t": "2026-12-15T19:28:00+09:00",
      "by": "biztribune.co.kr"
-    },
-    {
-     "title": "전기차 배터리 갈아끼우는 中…韓은 '구독'으로 부담 낮춘다",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04565766645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-15T19:17:00+09:00",
-     "by": "edaily.co.kr"
     }
    ]
   },
@@ -312,6 +312,30 @@
      "link": "https://hbnpress.com/news/view/1065594515498606",
      "t": "2026-12-14T15:32:00+09:00",
      "by": "hbnpress.com"
+    }
+   ]
+  },
+  {
+   "name": "혼다코리아",
+   "count": 3,
+   "items": [
+    {
+     "title": "혼다코리아, 500cc급 4기통 모터사이클 2종 출시 ⋯ 1068만원부터",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603047",
+     "t": "2026-12-15T23:26:00+09:00",
+     "by": "autodaily.co.kr"
+    },
+    {
+     "title": "혼다코리아, 이륜차 판매망 재건 속도 낸다",
+     "link": "http://autotimes.co.kr/detail.php?number=690403&thread=27",
+     "t": "2026-12-15T22:06:00+09:00",
+     "by": "autotimes.co.kr"
+    },
+    {
+     "title": "혼다코리아, CB500·CBR500R로 미들급 공략 본격화",
+     "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=206955",
+     "t": "2026-12-15T16:26:00+09:00",
+     "by": "sisaon.co.kr"
     }
    ]
   }

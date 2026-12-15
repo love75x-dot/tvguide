@@ -1,39 +1,39 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-15 17:08 (한국 시간)
+갱신: 2026-12-15 18:10 (한국 시간)
 ## 지금 자동차 이슈
-1. **전기차** (언론사 75곳)
-   - 수입 전기차 구매자 10명 중 8명 "다음 차도 전기차 "...유지비·신기술에... https://www.joongangenews.com/news/articleView.html?idxno=571181
-   - [천자춘추] 전기차 화재 , 진압보다 예방이 먼저다 https://www.kyeonggi.com/article/20261215580319
-   - 전기차 화재 가정해 견인 훈련하는 소방대원들 https://www.yna.co.kr/view/PYH20261215198200054?input=1196m
-2. **현대차** (언론사 46곳)
-   - 현대차, 2030년까지 신차 100종 이상 출시 …피지컬 AI 투자 확대 https://www.newspim.com/news/view/20261215001151
-   - 무뇨스 현대차 사장 “車 사업 성과로 피지컬 AI 투자 확대”…2030년까... https://www.ddaily.co.kr/page/view/2026121516450589871
-   - 현대차 사내벤처 '포엔', 구글 자율주행차에 배터리 공급 https://www.thelec.kr/news/articleView.html?idxno=66863
-3. **배터리** (언론사 36곳)
-   - 현대차그룹 美 배터리 합작사 부품 공급계약 해지…북미 전동화 생산 전... https://www.g-enews.com/view.php?ud=202612151410211851112616b072_1
-   - 현대차 사내벤처 '포엔', 구글 자율주행차에 배터리 공급 https://www.thelec.kr/news/articleView.html?idxno=66863
-   - 졸음운전 감지·배터리 충돌까지 봤다…올해 안전도 '1등급' 차종은 https://www.newswhoplus.com/news/articleView.html?idxno=77152
-4. **자율주행** (언론사 29곳)
-   - 카카오모빌리티, 뉴립스 연계 자율주행 AI 대회 우승…돌발상황 검색 기... https://www.dailian.co.kr/news/view/1727677/?sc=Naver
-   - 고려대, 납·수은 없는 '투시 카메라 센서' 국산화… 자율주행 ·AI 로봇... https://www.fnnews.com/news/202612151656051287
-   - 잘 익은 토마토 골라볼까…농진청, 자율주행 형 로봇 개발 https://www.yna.co.kr/view/AKR20261215161600055?input=1195m
-5. **인증 중고차** (언론사 13곳)
+1. **전기차** (언론사 72곳)
+   - 전기차 130만대 눈앞…정부, 보급 넘어 '산업기반'도 챙긴다 https://www.electimes.com/news/articleView.html?idxno=376100
+   - "한번 전기차 타면 다음 차도 전기차 "…재구입 의향 70%대 https://www.news2day.co.kr/article/20261215500271
+   - [車산업 HOT 뉴스] "한 번 타보니 못 바꾼다" 수입 전기차 79% "다음 차도... http://www.bizwnews.com/news/articleView.html?idxno=155256
+2. **현대차** (언론사 41곳)
+   - EU ‘유럽산’ 빗장에 韓 부품 예외…현대차·기아 한숨 돌리나 https://www.sentv.co.kr/article/view/sentv202612150142
+   - 한국산 부품 한숨 돌렸지만… EU 배터리 현지화 고민 큰 현대차 https://www.asiatoday.co.kr/kn/view.php?key=20261216010006385
+   - (수정중) 현대차 ·기아, 인증중고차 진출 3년…'신뢰' 입증했지만 '문턱... http://www.srtimes.kr/news/articleView.html?idxno=220449
+3. **자율주행** (언론사 29곳)
+   - [포토] 완전 자율주행 택시 첫 운행 https://www.hankyung.com/article/2026121519161
+   - [포토] AI 자율주행 로봇 '수풀로버' 현장 점검 http://www.ikld.kr/news/articleView.html?idxno=345953
+   - 카카오모빌리티, 엔비디아 주최 자율주행 AI 챌린지 우승 https://www.lawissue.co.kr/view.php?ud=2026121517513060539817d053b9_12
+4. **배터리** (언론사 32곳)
+   - 한국산 부품 한숨 돌렸지만… EU 배터리 현지화 고민 큰 현대차 https://www.asiatoday.co.kr/kn/view.php?key=20261216010006385
+   - 伊코마우, 배터리 제조·사내 물류 등에 산업용 AI 선제적 적용 https://www.irobotnews.com/news/articleView.html?idxno=50123
+   - 美 배터리 관세 검토…K배터리 소재 공급망이 변수 http://www.dailypop.kr/news/articleView.html?idxno=105801
+5. **투자** (언론사 27곳)
+   - LG이노텍, 반도체기판에 역대 최대 투자 https://www.hankyung.com/article/2026121519811
+   - LG이노텍, 기판 추격전에 3조 승부수…한·베트남 동시 투자 https://www.bloter.net/news/articleView.html?idxno=681463
+   - 현대차 호세 무뇨스 "피지컬AI 투자 확대⋯2030년까지 신차 100종 선보일... http://www.inews24.com/view/2037772
+6. **인증 중고차** (언론사 9곳)
+   - 르노코리아 , 인증 중고차 시장 진출…내년 판매 거점 5곳 추가 https://www.industrynews.co.kr/news/articleView.html?idxno=91556
+   - 르노코리아 , 인증 중고차 브랜드 ‘리뉴’ 출범 https://www.sedaily.com/article/20127074?ref=naver
    - 르노코리아 , 인증 중고차 사업 '리뉴' 출범…내년 판매 거점 5곳 추가 https://www.ziksir.com/news/articleView.html?idxno=157096
-   - 타 브랜드 차량까지 판매… 르노코리아 , 인증 중고차 사업 출범 https://www.news2day.co.kr/article/20261215500196
-   - 르노도 인증 중고차 시장 진출…완성차업계 ‘중고차 가격 방어’ 경쟁 https://www.donga.com/news/Economy/article/all/20261215/135204459/1
-6. **투자** (언론사 22곳)
-   - LG이노텍, 반도체 기판에 3조원 투자…AI·서버 시장 공략 https://www.metroseoul.co.kr/article/20261215501125
-   - LG이노텍, 3조원 들여 AI 반도체 기판 키운다…국내·베트남 쌍끌이 투자 https://biz.chosun.com/it-science/ict/2026/12/15/QMC2F2OAFZH2BPZQNWT3NQLNXE/?utm_source=naver&utm_medium=original&utm_campaign=biz
-   - 현대차, 2030년까지 신차 100종 이상 출시 …피지컬 AI 투자 확대 https://www.newspim.com/news/view/20261215001151
 
 ## 지금 화제인 차
+- **셀토스** 기사 6건
 - **넥쏘** 기사 6건
-- **셀토스** 기사 5건
-- **CBR** 기사 4건 · 출시
 - **GV80** 기사 3건
 - **EX30** 기사 3건
+- **CBR** 기사 3건 · 출시
 - **GV90** 기사 3건
-- **아이오닉 5** 기사 2건
+- **A6** 기사 2건
 - **모델 Y** 기사 2건 · 리콜, 보조금
 
 ## 출시 달력
@@ -43,89 +43,89 @@
 - CBR: out 2026-12-15 — "500cc급 직렬 4기통 매력"… 혼다 , 'CB500·CBR500R' 국내 출시
 
 ## 지금 오토바이 이슈
-1. **분신 시도** (언론사 23곳)
-   - 청담동 아파트서 라이더 분신 시도…"출입통제 항의" http://www.yonhapnewstv.co.kr/news/MYH20261215165903Gtl
-   - '천룡인 아파트' 청담르엘 앞, 배달라이더 분신 시도 https://www.pressian.com/pages/articles/2026121515375831739?utm_source=naver&utm_medium=search
-   - [속보] ' 오토바이 출입제한' 청담 아파트서 50대 배달 기사 분신 시도 http://www.inews24.com/view/2037714
-2. **오토바** (언론사 43곳)
-   - [속보] ' 오토바이 출입제한' 청담 아파트서 50대 배달 기사 분신 시도 http://www.inews24.com/view/2037714
-   - 영등포서 시내버스 8중 추돌사고… 오토바이 운전자 사망 https://www.yna.co.kr/view/PYH20261215197600013?input=1196m
-   - 오토바이 는 막고 음식은 받는 아파트, 배달료는 그대로 https://newscham.net/130309/
-3. **라이더** (언론사 18곳)
+1. **분신 시도** (언론사 21곳)
+   - ‘배달 오토바이 출입 제한’ 청담르엘 앞서 기사 분신 시도 https://www.ekn.kr/web/view.php?key=20261215021393692
+   - 청담동 아파트 앞 배달기사 분신 시도… 오토바이 출입제한에 항의 추정 https://www.seoul.co.kr/news/society/2026/12/15/20261215500213?wlog_tag3=naver
+   - ‘배달 오토바이 출입 통제’ 항의 분신 시도 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739334&ref=A
+2. **오토바** (언론사 37곳)
+   - ‘배달 오토바이 출입 제한’ 청담르엘 앞서 기사 분신 시도 https://www.ekn.kr/web/view.php?key=20261215021393692
+   - 청담동 아파트 앞 배달기사 분신 시도… 오토바이 출입제한에 항의 추정 https://www.seoul.co.kr/news/society/2026/12/15/20261215500213?wlog_tag3=naver
+   - 영등포청과시장 사거리 8중 추돌… 오토바이 운전자 사망 https://news.tf.co.kr/read/life/2401349.htm
+3. **라이더** (언론사 16곳)
    - 청담동 아파트서 라이더 분신 시도…"출입통제 항의" http://www.yonhapnewstv.co.kr/news/MYH20261215165903Gtl
    - 라이더 분신 시도 논란 속 청담동 아파트 출입 통제 https://www.newspim.com/news/view/20261215001094
    - 배달 오토바이 막은 청담르엘 … 출입 제한 항의하던 50대 라이더 분신... https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550301.html
-4. **혼다 CB500** (언론사 3곳)
+4. **CBR500R** (언론사 3곳)
+   - 혼다코리아, CB500·CBR500R로 미들급 공략 본격화 https://www.sisaon.co.kr/news/articleView.html?idxno=206955
    - [현장] 전설의 'CB400' 500㏄로 귀환··· 혼다 CB500 슈퍼 포·CBR500R 포 ... http://www.enewstoday.co.kr/news/articleView.html?idxno=2504577
    - "500cc급 직렬 4기통 매력"… 혼다 , 'CB500·CBR500R' 국내 출시 https://weekly.hankooki.com/news/articleView.html?idxno=7198941
-   - 500cc 직렬 4기통 엔진에 E-클러치, 혼다 ‘CB500 SUPER FOUR’ ‘CBR500R F... http://www.osen.co.kr/article/G1112923606
 
 ## 지금 IT 이슈
-1. **모두** (언론사 47곳)
-   - "이재명, 시진핑 물으면 답 안해"…野 '모두의 AI ' 검열 의혹 제기 https://news.tvchosun.com/site/data/html_dir/2026/12/15/2026121590224.html
-   - '모두의 AI ' 출시 첫날 접속 장애…정치적 편향 논란까지 https://www.jeonmae.co.kr/news/articleView.html?idxno=1322860
-   - 인공지능 비서 '모두의 AI ' 서비스 시작…이 대통령 "국민 소중한 경험... https://www.kado.net/news/articleView.html?idxno=2091615
-2. **카카오 게임** (언론사 21곳)
-   - 라인 게임 즈-카카오 게임 즈, '드래곤 플라이트' IP 신작 퍼블리싱 계약 http://game.dailyesports.com/view.php?ud=20261215164826727443da15d9d2_26
-   - 카카오 게임 즈, ‘드래곤 플라이트 키우기’ 퍼블리싱 계약…슈팅 원작... https://www.wikitree.co.kr/articles/1183504
-   - 카카오 게임 즈, 라인 게임 즈 2대 주주 등극 눈앞...IP 협력 확대 모색 https://sateconomy.co.kr/news/view/1065595122566469
-3. **개인정보 유출** (언론사 16곳)
+1. **모두** (언론사 42곳)
+   - 野 "'이재명' 들어가면 답변 거부…모두의 AI , 중립성 재검증해야" https://biz.sbs.co.kr/article_hub/20000352980?division=NAVER
+   - KTX 예매는 척척, 수학 문제는 오답…모두의 AI 직접 써보니 https://www.kukinews.com/article/view/kuk202612150204?mtm_campaign=naver
+   - 기업 자율에 맡긴 '모두의 AI ' 답변 제한…정보 통제 논란 https://it.chosun.com/news/articleView.html?idxno=3000000003422
+2. **보안** (언론사 32곳)
+   - 삼성전자 DS부문, AI 스마트안경 보안 기준 마련 착수…"보안앱 설치된... https://www.wikileaks-kr.org/news/articleView.html?idxno=196354
+   - "AI 해킹엔 수천원, 방어엔 수억원"… 보안 팬데믹 경고 https://www.yna.co.kr/view/AKR20261215171900017?input=1195m
+   - 네이버(NAVER)·네이버페이, 티오리와 AI 보안 동맹…해킹 위협 선제 차... https://www.jemin.com/news/articleView.html?idxno=852074
+3. **개인정보 유출** (언론사 15곳)
+   - 웅진씽크빅 개인정보 유출 항목 단순합산 5441건…첫 공지서 이메일 제... https://www.thepublic.kr/news/articleView.html?idxno=331639
    - 언중위 '전자신청시스템', 해킹 공격 정황… 개인정보 유출 가능성 https://www.news1.kr/life-culture/press/6387753
    - 무료 앞세운 '모두의 AI '…정보 편향·개인정보 유출 우려 확산 https://www.straightnews.co.kr/news/articleView.html?idxno=317783
-   - 부산디자인진흥원 플랫폼도 털렸다…1만 5000명 개인정보 유출 https://www.news1.kr/local/busan-gyeongnam/6387575
-4. **해킹** (언론사 27곳)
-   - 한미사이언스 이어 온라인팜도 해킹 피해… 유출 범위·추가 피해 여부 ... https://www.mdtoday.co.kr/news/articleView.html?idxno=631715
-   - 언중위 '전자신청시스템', 해킹 공격 정황… 개인정보 유출 가능성 https://www.news1.kr/life-culture/press/6387753
-   - AI 해킹 늦출 뜻밖의 무기?…‘테트리스’ 넣으니 공격 시간 2.7배↑ https://www.donga.com/news/It/article/all/20261215/135204734/2
-5. **보안** (언론사 25곳)
-   - 모두의 AI 본격 가동…빅테크 에이전트 공세 뚫고 '범용·보안' 잡을까 http://www.ftoday.co.kr/news/articleView.html?idxno=372096
-   - 사이버공격 막는 토종AI, 내년 실전 투입… 보안 인력 없는 中企 지원 https://www.news1.kr/it-science/general-it/6387798
-   - 로봇· 보안 주에 돈 몰렸다…에이엘로봇 급등 속 종목별 '희비' https://www.pinpointnews.co.kr/news/articleView.html?idxno=514421
-6. **컴투스** (언론사 21곳)
-   - 컴투스, 신작 '도원암귀'로 日 열도 공략 나서 http://game.dailyesports.com/view.php?ud=20261215165324149543da15d9d2_26
-   - 컴투스, '도원암귀 크림슨 인페르노' 일본 선 출시 …글로벌 시장 순차 공... https://zdnet.co.kr/view/?no=20261215160200
-   - [게임 NOW] 네오위즈·스마일게이트·넥슨·컴투스·카카오게임즈·넷마... https://www.wikileaks-kr.org/news/articleView.html?idxno=196340
+4. **카카오 게임** (언론사 13곳)
+   - 합병 선 그은 카카오 게임 즈, '자본잠식' 라인 게임 즈 지분 40% 품는 이유 https://www.bloter.net/news/articleView.html?idxno=681424
+   - 3천만 명이 즐긴 국민 슈팅 게임 , 이번엔 방치형으로! 카카오 게임 즈 '드... https://www.gamechosun.co.kr/webzine/article/view.php?no=229066
+   - 카카오 게임 즈, ‘드래곤 플라이트 키우기’ 퍼블리싱 맡는다…라인 게임 ... https://www.metroseoul.co.kr/article/20261215501162
+5. **해킹** (언론사 23곳)
+   - MS 약점 파고들었다…美 정부기관 80곳, 무더기 해킹 피해 https://www.hankyung.com/article/2026121519091
+   - 네이버(NAVER)·네이버페이, 티오리와 AI 보안 동맹…해킹 위협 선제 차... https://www.jemin.com/news/articleView.html?idxno=852074
+   - NASA·美 에너지부까지…AI 해킹 위협 확산 https://www.mstoday.co.kr/news/articleView.html?idxno=200796
+6. **반도체** (언론사 22곳)
+   - 경상국립대 박준홍 교수 연구팀 망막 모사 인공신경망 반도체 기술 개발 http://www.gndomin.com/news/articleView.html?idxno=501140
+   - AP시스템, 삼성 반도체 협력사 1300억에 인수 https://www.hankyung.com/article/2026121519181
+   - LG이노텍, 반도체 기판에 역대 최대 투자 https://www.hankyung.com/article/2026121519811
 
 ## 최근 자동차·오토바이 소식
-- 김정관, 美 관세 인상 압박에 "오해 풀 것"… '중국 견제 유탄'도 과제 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121515330005909?did=NA
-- LG이노텍, 반도체 기판에 3조원 투자…AI·서버 시장 공략 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261215501125
-- LG이노텍, 3조원 들여 AI 반도체 기판 키운다…국내·베트남 쌍끌이 투자 (biz.chosun.com) https://biz.chosun.com/it-science/ict/2026/12/15/QMC2F2OAFZH2BPZQNWT3NQLNXE/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 현대차, 2030년까지 신차 100종 이상 출시 …피지컬 AI 투자 확대 (newspim.com) https://www.newspim.com/news/view/20261215001151
-- 미 의회 '중국 자동차 금지'에 비야디 캘리포니아 공장 기로..."직원 1천... (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612151707341532
-- 인도·미국, 무역협정 1단계 타결… 2030년 교역액 5000억 달러 목표 (fnnews.com) https://www.fnnews.com/news/202612151513523908
-- 무뇨스 현대차 사장 “車 사업 성과로 피지컬 AI 투자 확대”…2030년까... (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121516450589871
-- [데일리픽] 비트코인, 2022년 폭락장 재현 경고…오픈AI '스카이다이브... (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=722678
-- 수입 전기차 구매자 10명 중 8명 "다음 차도 전기차 "...유지비·신기술에... (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=571181
-- LG이노텍, 반도체 기판에 3조원 투자…AI 시장 공략 가속 (etoday.co.kr) https://www.etoday.co.kr/news/view/2661273
-- [천자춘추] 전기차 화재 , 진압보다 예방이 먼저다 (kyeonggi.com) https://www.kyeonggi.com/article/20261215580319
-- 팬스타엔터프라이즈, 해운·물류 공급망 'AI 에이전트' 상용화 이끈다 (busan.com) https://www.busan.com/view/busan/view.php?code=2026121516065089155
-- LG이노텍, FC-BGA 기판에 3조원 대규모 베팅… 국내·베트남 이원화 생산... (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121517003670480
-- "기술 혁신 가로막는 규제 허물고 민간 주도의 길 연다"…김용훈 상명대... (dailysmart.co.kr) http://www.dailysmart.co.kr/news/articleView.html?idxno=134170
-- 테슬라 FSD, 유럽 전역으로 확대되나…EU 승인 논의 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2031415
-- “예산에 맞는 차 찾아줘”…차봇, AI 카파인더 출시 (hankyung.com) https://www.hankyung.com/article/202612151724i
-- 카카오모빌리티, 뉴립스 연계 자율주행 AI 대회 우승…돌발상황 검색 기... (dailian.co.kr) https://www.dailian.co.kr/news/view/1727677/?sc=Naver
-- 현대차그룹 美 배터리 합작사 부품 공급계약 해지…북미 전동화 생산 전... (g-enews.com) https://www.g-enews.com/view.php?ud=202612151410211851112616b072_1
-- 현대차 사내벤처 '포엔', 구글 자율주행차에 배터리 공급 (thelec.kr) https://www.thelec.kr/news/articleView.html?idxno=66863
-- 내년 수출 18% 넘게 늘어난다는데…2년 연속 1조 달러 가능할까 (mtn.co.kr) https://news.mtn.co.kr/article/2026121516565743093
+- EU ‘유럽산’ 빗장에 韓 부품 예외…현대차·기아 한숨 돌리나 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612150142
+- EU, 한국 車부품 ‘유럽산’ 인정 추진 (seoul.co.kr) https://www.seoul.co.kr/news/economy/car/2026/12/15/20261215500221?wlog_tag3=naver
+- 아침을 열며-고령운전자 교통사고와 고령운전대 딜레마…(2)고령운전자... (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501127
+- "미래모빌리티 생태계부터 에너지 자립 공기업까지"… 김정희 의원, 통... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155356
+- [포토] 완전 자율주행 택시 첫 운행 (hankyung.com) https://www.hankyung.com/article/2026121519161
+- 학생 아이디어부터 교수 연구기술까지…한경대, 창업 성과 한자리에 (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=923965
+- LG이노텍, 반도체기판에 역대 최대 투자 (hankyung.com) https://www.hankyung.com/article/2026121519811
+- LG이노텍, 반도체 기판에 3조원 '승부수'⋯AI 시대 신성장 동력 확보 (inews24.com) http://www.inews24.com/view/2037781
+- 삼성SDS, 앤트로픽 '클로드' 공식 리셀러로 참여…LG유플러스, 일본 로밍... (sisaon.co.kr) https://www.sisaon.co.kr/news/articleView.html?idxno=206969
+- 상명대 김용훈 교수, 민간 기반 기술진흥 유공 부총리 표창 수상 (kyosu.net) https://www.kyosu.net/news/articleView.html?idxno=213832
+- LG이노텍, 기판 추격전에 3조 승부수…한·베트남 동시 투자 (bloter.net) https://www.bloter.net/news/articleView.html?idxno=681463
+- 르노코리아 , 인증 중고차 시장 진출…내년 판매 거점 5곳 추가 (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=91556
+- 한국산 부품 한숨 돌렸지만… EU 배터리 현지화 고민 큰 현대차 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261216010006385
+- 웨이모·바이두 로보택시 질주하는데…韓, 핵심기술 격차 18개월 (ajunews.com) https://www.ajunews.com/view/20261215134944978
+- 국내 로보택시 시대 개막…"상암서 운전자 없이 승객 싣고 달린다" (ajunews.com) https://www.ajunews.com/view/20261215143527261
+- '메이드 인 유럽'에 한국산 車부품 포함…완성차는 제외 (newsis.com) https://www.newsis.com/view/NISX20261215_0003909997
+- 재고 쌓인 스텔란티스, 북미 공장 올스톱 (hankyung.com) https://www.hankyung.com/article/2026121519021
+- 美, 중국산 우회수출 틈 막는다 (hankyung.com) https://www.hankyung.com/article/2026121519041
+- 전기차 130만대 눈앞…정부, 보급 넘어 '산업기반'도 챙긴다 (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376100
+- LG이노텍, 반도체 기판에 3조원 베팅···AI 시장 정조준 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330142
 
 ## 최근 IT 소식
-- "게임 제작 시간·비용 10분의 1로"… 'GPT6.3 아스트라'에 업계 술렁 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000003416
-- 이노스페이스원, AI 에이전트 탑재한 이북리더기 ‘주피터(JUPITER)’ 와디... (gosiweek.com) https://www.gosiweek.com/article/1065600518586805
-- 컴투스, 신작 '도원암귀'로 日 열도 공략 나서 (game.dailyesports.com) http://game.dailyesports.com/view.php?ud=20261215165324149543da15d9d2_26
-- 라인 게임 즈-카카오 게임 즈, '드래곤 플라이트' IP 신작 퍼블리싱 계약 (game.dailyesports.com) http://game.dailyesports.com/view.php?ud=20261215164826727443da15d9d2_26
-- 삼성전기, 5년 만에 특별 격려금 300% 지급… AI 호황에 실적 보상 (biz.chosun.com) https://biz.chosun.com/it-science/ict/2026/12/15/3IB36ADR4ZFNBOLNTRXUFZD5GM/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 용인 SK하이닉스 반도체 건설현장 정전…일부 작업 중단 (sidae.com) https://www.sidae.com/article/2026121516431467420
-- AI 신기술 테스트베드 韓…구글, ‘제미나이 에이전트’우선 출시 (dt.co.kr) https://www.dt.co.kr/article/12100778?ref=naver
-- "이재명, 시진핑 물으면 답 안해"…野 '모두의 AI ' 검열 의혹 제기 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/15/2026121590224.html
-- 카카오 게임 즈, ‘드래곤 플라이트 키우기’ 퍼블리싱 계약…슈팅 원작... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183504
-- SK텔레콤, 1347억 과징금 취소소송 변론 종결… 개보위와 막판 공방 (mediawatch.kr) https://www.mediawatch.kr/news/article.html?no=262143
-- [KT클라우드 리스크] 고객사 292곳 데이터 소실… 김봉균, AIDC 확장 부담 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3086995
-- [카카오엔터프라이즈 리스크] 이재한 체제, 잇단 클라우드 장애 … 인프... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3086992
-- 삼성전자, 평택 P5 '트리플팹'되나…용적률 상향 앞서 확보한 '용수' (fetv.co.kr) https://www.fetv.co.kr/news/articleView.html?idxno=315393
-- 현대차, 2030년까지 신차 100종 이상 출시 …피지컬 AI 투자 확대 (newspim.com) https://www.newspim.com/news/view/20261215001151
-- 미중 회담 앞두고 새 AI 공개한 딥시크…“훈련에 엔비디아 칩 활용” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739328&ref=A
-- [데일리픽] 비트코인, 2022년 폭락장 재현 경고…오픈 AI '스카이다이브... (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=722678
-- '모두의 AI ' 출시 첫날 접속 장애…정치적 편향 논란까지 (jeonmae.co.kr) https://www.jeonmae.co.kr/news/articleView.html?idxno=1322860
-- 카카오 게임 즈, 라인 게임 즈 2대 주주 등극 눈앞...IP 협력 확대 모색 (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065595122566469
-- 스토리타코, 실사형 FMV 신작 잇딴 출시 (tgdaily.co.kr) https://www.tgdaily.co.kr/news/articleView.html?idxno=408578
-- 지난해 이동 통신 3사 피해구제 접수 69.7% 급증…" 통신 서비스 평가법 필... (goodkyung.com) https://www.goodkyung.com/news/articleView.html?idxno=294506
+- 野 "'이재명' 들어가면 답변 거부…모두의 AI , 중립성 재검증해야" (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000352980?division=NAVER
+- 호남 팹 앞두고 일본 후공정 카드?…SK하닉 "확정 아냐" (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000352964?division=NAVER
+- KTX 예매는 척척, 수학 문제는 오답…모두의 AI 직접 써보니 (kukinews.com) https://www.kukinews.com/article/view/kuk202612150204?mtm_campaign=naver
+- '아스오라' 출시 전 팬덤 원동력, 캐릭터 만화 (gameple.co.kr) https://www.gameple.co.kr/news/articleView.html?idxno=217266
+- AI 인기 식었나… 샐러드 제조사에 IPO 흥행 밀렸다 (fnnews.com) https://www.fnnews.com/news/202612151811209001
+- '전 국민 무료 AI 나왔다' 들썩…기차표 예매 시켜봤더니 (hankyung.com) https://www.hankyung.com/article/2026121519121
+- 삼성전기·E&A 등 6개사, ‘기본급 최대 300%’ 격려금 (sedaily.com) https://www.sedaily.com/article/20127100?ref=naver
+- 톡톡박사, 생활 속 AI 통로 확대…웹으로도 이용 가능 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=636437
+- 기업 자율에 맡긴 '모두의 AI ' 답변 제한…정보 통제 논란 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000003422
+- 외국산 GPU가 휩쓴 공공시장…리벨리온, K- AI 칩으로 도전장 (hankyung.com) https://www.hankyung.com/article/2026121519141
+- 생활영역 AI 서비스 시연 (segye.com) https://www.segye.com/newsView/20261215516239?OutUrl=naver
+- 이용자 몰리자 접속오류·답변지연… ‘국민 AI 비서’ 갈 길 멀었다 [뉴... (segye.com) https://www.segye.com/newsView/20261215516248?OutUrl=naver
+- 동화 같은 그림체로 그려낸 인류 멸망! '노 휴먼스 레프트' 1월 데모 공... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229069
+- 경상국립대 박준홍 교수 연구팀 망막 모사 인공신경망 반도체 기술 개발 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501140
+- AP시스템, 삼성 반도체 협력사 1300억에 인수 (hankyung.com) https://www.hankyung.com/article/2026121519181
+- 가로 카메라 적용되는 갤럭시 S27 프로·울트라... 꼭 알아야 할 정보 6가... (betanews.net) https://www.betanews.net/article/view/beta202612150196
+- 딥서치, AI 금융 서비스 ‘금융 코치 DIO’ 출시 …금융 데이터 무료 개방 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=20261215180416466204ead0791_12
+- [ 게임 뉴스] 컴투스 및 에픽 게임 즈 소식 외 (gamevu.co.kr) https://www.gamevu.co.kr/news/articleView.html?idxno=63222
+- 주총장 안 가도 수정안 제안·표결까지…미리 본 전자주총 현장 (sedaily.com) https://www.sedaily.com/article/20127097?ref=naver
+- 삼성전자, 한때 시총 1천조 아래로…SK하이닉스도 '수급 공백' (g-enews.com) https://www.g-enews.com/view.php?ud=202612151555106659923c501012_1

@@ -1,23 +1,38 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-15 20:10 (한국 시간)
+갱신: 2026-12-15 21:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 35건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **혈당** (질환·증상, 기사 31건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
-- **고혈압** (질환·증상, 기사 30건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
-- **유방암** (질환·증상, 기사 20건) · 많이 다룬 방향: 부작용
+- **독감** (질환·증상, 기사 36건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **혈당** (질환·증상, 기사 32건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능, 부작용
+- **고혈압** (질환·증상, 기사 29건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
+- **유방암** (질환·증상, 기사 19건) · 많이 다룬 방향: 부작용
 - **감기** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용
-- **다이어트** (운동·생활, 기사 13건) · 많이 다룬 방향: 효능, 에 좋은
-- **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 효능, 먹는 법
-- **혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 에 좋은, 먹는 법
-- **치매** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 효능, 먹는 법
+- **다이어트** (운동·생활, 기사 12건) · 많이 다룬 방향: 효능, 에 좋은
+- **치매** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **당뇨** (질환·증상, 기사 9건)
 - **허리디스크** (질환·증상, 기사 8건) · 많이 다룬 방향: 효능
 - **우유** (식품·제철, 기사 7건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
-- **콜레스테롤** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **대장암** (질환·증상, 기사 6건)
+- **콜레스테롤** (질환·증상, 기사 6건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **걷기** (운동·생활, 기사 5건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 
 ## 최근 24시간 건강 소식
+- 경기 광주시 문형3통, 주민이 만드는 '되치미건강마을' 출범 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1028553
+- [건강칼럼] 소화제로 버티다 놓치는 맹장염, 통증 위치가 옮겨가면 의심... (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=633585
+- 한국인 10명 중 7명 감염이라는데…치매 위험 높이는 이 바이러스 (hankyung.com) https://www.hankyung.com/article/2026121521807
+- 독감 환자 최다 찍었는데…"아직 정점 안 왔다" 백신 권고 (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12333128?influxDiv=NAVER
+- " 혈당 관리 , 체중보다 내장지방이 관건"... 당뇨병 위험 최대 10배까지 ... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71480
+- [건강뉴스] 은성의료재단 좋은병원들 3곳, 협업으로 환자경험 향상 이끌... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158268
+- 비만약으로 뜬 '마운자로'…정작 당뇨병 환자는 급여 밖 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424236
+- 한 달에 150㎞ 뛰는 기안84도 “질렸다”는데…하버드대가 밝혀낸 운동... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10970319?ref=naver
+- 국힘, '의원직 총사퇴' 논쟁 계속…"장외투쟁 효과 없어" (pressian.com) https://www.pressian.com/pages/articles/2026121515152775769?utm_source=naver&utm_medium=search
+- 매일 아침 ‘달걀’ 먹었다가 병원행…단백질 식단, 이런 사람들은 특히... (sedaily.com) https://www.sedaily.com/article/20127139?ref=naver
+- 만성질환 통합 관리 센터 내년 39개소 운영…2028년 기존 센터 전환 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3018967
+- 통증 잡는 ‘1대 1 운동 처방’, 충남교육청 본청까지 확대 (breaknews.com) http://www.breaknews.com/1260376
+- 보은군, '27년부터 정신건강복지센터 운영 체계 전환… 군민 마음건강 ... (breaknews.com) http://www.breaknews.com/1260413
+- 러닝 다음은? 2027년 주목해야 할 운동 트렌드 5 (harpersbazaar.co.kr) https://www.harpersbazaar.co.kr/article/1914910
+- 70세 이상 4명 중 1명 COPD…노화로 오인하는 호흡곤란 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424227
 - 키트루다도 고전한 MSS 대장암…넥스아이 ‘NXI-201’ 더했더니 (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336673
 - [경일칼럼]운동에 대한 엉뚱한 걱정들 (김혜란 방송인 현 TBN경남교통방... (gnnews.co.kr) https://www.gnnews.co.kr/news/articleView.html?idxno=651693
 - 오츠카, 유전자 변이 루게릭병 치료제 美 혁신치료제 지정 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424222
@@ -33,18 +48,3 @@
 - “아차, 나는 당뇨 전 단계인데”… 단감, 곶감 어떻게 먹을까? (kormedi.com) https://kormedi.com/?p=2925081
 - “아픈 곳 없었는데 담관암 4기”… 52세 여성이 종양 발견한 계기는 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/15/2026121502300.html
 - 동의대 특허로 서목태 루테인 개발…올해 식품 기술 183건, 기업으로 이... (busan.com) https://www.busan.com/view/busan/view.php?code=2026121518560602958
-- 뇌졸중 환자 고령화에도 치료 성과 개선…재발 예방 치료 중요 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631746
-- 임성기재단, 희귀질환 피부근염 연구 에 6억원 지원...조은정 성균관대 ... (koreareport.co.kr) https://www.koreareport.co.kr/news/articleView.html?idxno=55971
-- 대전 독감 의심환자 전 연령층 전국 평균 상회…고령층도 확산 (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2321024
-- 소리 없이 진행되는 고혈압…겨울철 더 세심한 관리 필요 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424216
-- ‘똑같은’ 아침밥 먹었는데 “혈당은 왜 다르지?”…전날 저녁에 먹은... (sedaily.com) https://www.sedaily.com/article/20127117?ref=naver
-- 뜨겁지 않아 더 위험한 '저온화상'… 겨울철 온열용품 주의보 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424212
-- “살 빠지고, 혈당 안정” 30kg 감량 지연수 매일 한다는 ‘운동 루틴’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/15/2026121502729.html
-- 수술 전 위험 평가의 새 단서…PET/CT 속 관상동맥 석회화 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424208
-- 수면 주기 늦어진 청년, 잠들고 깨는 시각도 더 불규칙 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631742
-- 리가켐바이오 혈액암 신약 후보, 환자 10명 중 6명서 항암 효과 (hellodd.com) http://www.hellodd.com/news/articleView.html?idxno=114242
-- 축성척추관절염 치료의 변화…'목표 설정'과 '관해 유지' (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424206
-- 효소 채우고 세포 기능 보완…희귀질환 신약에 도전한다 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124233
-- 유방암 치료 후 달라진 체성분…재발·사망 위험의 단서 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424202
-- [의학바이오게시판] "비만약으로 소비되는 마운자로, 당뇨 급여화가 우... (dongascience.com) https://www.dongascience.com/news/view/81415
-- 경남도, 건강증진사업 성과 공유·우수사례 확산 한자리에 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501136

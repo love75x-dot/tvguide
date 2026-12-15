@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-15T20:10:42.001204+09:00",
+ "updated": "2026-12-15T21:10:43.344896+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 35,
+   "count": 36,
    "angles": [
     "에 좋은",
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "독감 환자 최다 찍었는데…\"아직 정점 안 왔다\" 백신 권고",
+     "link": "https://news.jtbc.co.kr/article/NB12333128?influxDiv=NAVER",
+     "t": "2026-12-15T21:04:00+09:00",
+     "by": "jtbc.co.kr"
+    },
     {
      "title": "[사설] 독감 ·RSV 급증, 방역수칙 철저히 지키자",
      "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1557615",
@@ -34,25 +40,26 @@
      "link": "https://www.domin.co.kr/news/articleView.html?idxno=1578966",
      "t": "2026-12-15T16:54:00+09:00",
      "by": "domin.co.kr"
-    },
-    {
-     "title": "대구 독감 의심환자 5주 새 2.6배…외래환자 1000명당 55.3명",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094371",
-     "t": "2026-12-15T16:38:00+09:00",
-     "by": "kyongbuk.co.kr"
     }
    ]
   },
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 31,
+   "count": 32,
    "angles": [
     "에 좋은",
     "먹는 법",
-    "효능"
+    "효능",
+    "부작용"
    ],
    "items": [
+    {
+     "title": "\" 혈당 관리 , 체중보다 내장지방이 관건\"... 당뇨병 위험 최대 10배까지 ...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71480",
+     "t": "2026-12-15T21:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
     {
      "title": "이 닦았을 뿐인데 혈당 오를 수도…매일 쓰는 칫솔에 이런 '비밀'이?",
      "link": "https://view.asiae.co.kr/article/2026121517591476016",
@@ -76,19 +83,13 @@
      "link": "https://www.mt.co.kr/thebio/2026/12/15/2026121515061629223",
      "t": "2026-12-15T17:19:00+09:00",
      "by": "mt.co.kr"
-    },
-    {
-     "title": "시험 중 혈당 어쩌죠…당뇨병 학생들, AI 커닝 대책에 노심초사 [건강한...",
-     "link": "https://www.hani.co.kr/arti/hanihealth/medical/1292112.html",
-     "t": "2026-12-15T17:18:00+09:00",
-     "by": "hani.co.kr"
     }
    ]
   },
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 30,
+   "count": 29,
    "angles": [
     "부작용",
     "먹는 법",
@@ -131,7 +132,7 @@
   {
    "name": "유방암",
    "kind": "질환·증상",
-   "count": 20,
+   "count": 19,
    "angles": [
     "부작용"
    ],
@@ -209,9 +210,50 @@
    ]
   },
   {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 13,
+   "angles": [
+    "효능",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "매일 아침 ‘달걀’ 먹었다가 병원행…단백질 식단, 이런 사람들은 특히...",
+     "link": "https://www.sedaily.com/article/20127139?ref=naver",
+     "t": "2026-12-15T20:26:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "남양유업, 커피 이어 찐빵·수프까지…단백질 음료 활용 범위 넓혀",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216456",
+     "t": "2026-12-15T16:42:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "겨울 간식도 단백질 시대…남양유업, 찐빵·수프에 영양 더한다",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065597768235115",
+     "t": "2026-12-15T16:26:00+09:00",
+     "by": "megaeconomy.co.kr"
+    },
+    {
+     "title": "단백질 가득하고 혈관 건강에 좋다… 겨울에 꼭 먹어야 하는 '제철 생선...",
+     "link": "https://www.wikitree.co.kr/articles/1183276",
+     "t": "2026-12-15T10:32:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "남양유업, 단백질 음료 활용한 겨울 간식 레시피 제안",
+     "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1109778",
+     "t": "2026-12-15T10:32:00+09:00",
+     "by": "discoverynews.kr"
+    }
+   ]
+  },
+  {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 13,
+   "count": 12,
    "angles": [
     "효능",
     "에 좋은"
@@ -250,50 +292,51 @@
    ]
   },
   {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 12,
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 11,
    "angles": [
-    "효능",
+    "부작용",
+    "에 좋은",
     "먹는 법"
    ],
    "items": [
     {
-     "title": "남양유업, 커피 이어 찐빵·수프까지…단백질 음료 활용 범위 넓혀",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216456",
-     "t": "2026-12-15T16:42:00+09:00",
-     "by": "thefirstmedia.net"
+     "title": "한국인 10명 중 7명 감염이라는데…치매 위험 높이는 이 바이러스",
+     "link": "https://www.hankyung.com/article/2026121521807",
+     "t": "2026-12-15T21:09:00+09:00",
+     "by": "hankyung.com"
     },
     {
-     "title": "겨울 간식도 단백질 시대…남양유업, 찐빵·수프에 영양 더한다",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065597768235115",
-     "t": "2026-12-15T16:26:00+09:00",
-     "by": "megaeconomy.co.kr"
+     "title": "대구한의대 간호학과 학생들, 어르신 치매·삼킴장애 예방 돕는다",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094345",
+     "t": "2026-12-15T16:20:00+09:00",
+     "by": "kyongbuk.co.kr"
     },
     {
-     "title": "단백질 가득하고 혈관 건강에 좋다… 겨울에 꼭 먹어야 하는 '제철 생선...",
-     "link": "https://www.wikitree.co.kr/articles/1183276",
-     "t": "2026-12-15T10:32:00+09:00",
-     "by": "wikitree.co.kr"
+     "title": "AI가 계산한 '뇌 나이', 치매 위험 예측 지표로 활용",
+     "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99567",
+     "t": "2026-12-15T16:16:00+09:00",
+     "by": "kmedinfo.co.kr"
     },
     {
-     "title": "남양유업, 단백질 음료 활용한 겨울 간식 레시피 제안",
-     "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1109778",
-     "t": "2026-12-15T10:32:00+09:00",
-     "by": "discoverynews.kr"
+     "title": "치매 환자, 침습성 암 발생률 낮고… 암 생존 기간 길어",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121501241.html",
+     "t": "2026-12-15T15:01:00+09:00",
+     "by": "health.chosun.com"
     },
     {
-     "title": "피스타치오 vs 땅콩, 단백질·식이섬유 승자는?",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=581792&class=27&grp=",
-     "t": "2026-12-14T20:01:00+09:00",
-     "by": "joseilbo.com"
+     "title": "MRI로 3분 만에 ‘뇌 나이’ 측정…아주대병원, 치매 위험 예측 AI 개발",
+     "link": "https://www.mk.co.kr/article/12234453",
+     "t": "2026-12-15T11:12:00+09:00",
+     "by": "mk.co.kr"
     }
    ]
   },
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 12,
+   "count": 11,
    "angles": [
     "에 좋은",
     "먹는 법"
@@ -328,48 +371,6 @@
      "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145541",
      "t": "2026-12-15T10:44:00+09:00",
      "by": "medisobizanews.com"
-    }
-   ]
-  },
-  {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 10,
-   "angles": [
-    "부작용",
-    "에 좋은",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "대구한의대 간호학과 학생들, 어르신 치매·삼킴장애 예방 돕는다",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094345",
-     "t": "2026-12-15T16:20:00+09:00",
-     "by": "kyongbuk.co.kr"
-    },
-    {
-     "title": "AI가 계산한 '뇌 나이', 치매 위험 예측 지표로 활용",
-     "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99567",
-     "t": "2026-12-15T16:16:00+09:00",
-     "by": "kmedinfo.co.kr"
-    },
-    {
-     "title": "치매 환자, 침습성 암 발생률 낮고… 암 생존 기간 길어",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121501241.html",
-     "t": "2026-12-15T15:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "MRI로 3분 만에 ‘뇌 나이’ 측정…아주대병원, 치매 위험 예측 AI 개발",
-     "link": "https://www.mk.co.kr/article/12234453",
-     "t": "2026-12-15T11:12:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "주 1회 요리하는 노인, 치매 위험 최대 67% 낮아 (연구)",
-     "link": "https://www.insight.co.kr/news/586088",
-     "t": "2026-12-14T17:40:00+09:00",
-     "by": "insight.co.kr"
     }
    ]
   },
@@ -494,47 +495,6 @@
    ]
   },
   {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "에 좋은",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "붉은 고기 섭취 줄이면 체중· 혈당 ·콜레스테롤 개선",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631588",
-     "t": "2026-12-15T16:22:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "고지혈증 걱정 된다면?…음식에 ‘이 향신료’ 넣으면 콜레스테롤 관리...",
-     "link": "https://kormedi.com/?p=2924394",
-     "t": "2026-12-15T10:05:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "30년 전부터 신호 온다… 심근경색·뇌졸중 막는 ‘혈압·콜레스테롤’...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401808.html",
-     "t": "2026-12-14T16:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "커피에 설탕도 시럽도 안 넣었는데… 콜레스테롤 수치 높일 수 있는 '의...",
-     "link": "https://www.wikitree.co.kr/articles/1181995",
-     "t": "2026-12-14T09:30:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "\"똑같은 커피인 줄 알았는데\"…콜레스테롤 높이는 성분 15배 차이",
-     "link": "https://www.ajunews.com/view/20261213140546223",
-     "t": "2026-12-13T15:32:00+09:00",
-     "by": "ajunews.com"
-    }
-   ]
-  },
-  {
    "name": "대장암",
    "kind": "질환·증상",
    "count": 6,
@@ -569,6 +529,47 @@
      "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145464",
      "t": "2026-12-14T09:14:00+09:00",
      "by": "medisobizanews.com"
+    }
+   ]
+  },
+  {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "붉은 고기 섭취 줄이면 체중· 혈당 ·콜레스테롤 개선",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631588",
+     "t": "2026-12-15T16:22:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "고지혈증 걱정 된다면?…음식에 ‘이 향신료’ 넣으면 콜레스테롤 관리...",
+     "link": "https://kormedi.com/?p=2924394",
+     "t": "2026-12-15T10:05:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "30년 전부터 신호 온다… 심근경색·뇌졸중 막는 ‘혈압·콜레스테롤’...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401808.html",
+     "t": "2026-12-14T16:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "커피에 설탕도 시럽도 안 넣었는데… 콜레스테롤 수치 높일 수 있는 '의...",
+     "link": "https://www.wikitree.co.kr/articles/1181995",
+     "t": "2026-12-14T09:30:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "\"똑같은 커피인 줄 알았는데\"…콜레스테롤 높이는 성분 15배 차이",
+     "link": "https://www.ajunews.com/view/20261213140546223",
+     "t": "2026-12-13T15:32:00+09:00",
+     "by": "ajunews.com"
     }
    ]
   },

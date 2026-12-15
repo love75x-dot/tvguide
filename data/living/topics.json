@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-15T20:10:42.001204+09:00",
+ "updated": "2026-12-15T21:10:43.344896+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 309,
+   "count": 312,
    "angles": [
     "주의"
    ],
    "items": [
     {
+     "title": "'이병헌♥' 이민정, 김장 최초 도전 \"80kg 금방, 다음엔 150kg 도전할 것...",
+     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025354",
+     "t": "2026-12-15T20:35:00+09:00",
+     "by": "spotvnews.co.kr"
+    },
+    {
+     "title": "LX공사, 전북혁신도시 공공기관과 '사랑의 김장 나눔' 개최",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=144270",
+     "t": "2026-12-15T20:26:00+09:00",
+     "by": "popcornnews.net"
+    },
+    {
+     "title": "부산 사상구, 1만 세대 김장 나눔…취약계층 겨울나기 지원",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783089",
+     "t": "2026-12-15T20:20:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "전북혁신도시 3개 공공기관, ‘사랑의 김장 나눔’ 열어",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739551&ref=A",
+     "t": "2026-12-15T19:49:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
      "title": "신세계디에프, 임직원 김장 김치 3055포기 서울 중구 복지기관에 전달",
      "link": "https://www.lawissue.co.kr/view.php?ud=20261215193948838204ead0791_12",
      "t": "2026-12-15T19:42:00+09:00",
      "by": "lawissue.co.kr"
-    },
-    {
-     "title": "이민정, 엄마는 김장 48년·딸은 인생 처음…“수육 먹으러 온 거 아닌가...",
-     "link": "https://www.sportsseoul.com/news/read/1656809?ref=naver",
-     "t": "2026-12-15T19:32:00+09:00",
-     "by": "sportsseoul.com"
-    },
-    {
-     "title": "사랑의 김장 성탄선물 배달",
-     "link": "http://www.kjdaily.com/article.php?aid=1797330302695570005",
-     "t": "2026-12-15T19:26:00+09:00",
-     "by": "kjdaily.com"
-    },
-    {
-     "title": "이민정, ‘집밥 이선생’ 맞네..인생 첫 김장 인데 80kg 성공 “다음엔 1...",
-     "link": "http://www.osen.co.kr/article/G1112923705",
-     "t": "2026-12-15T19:18:00+09:00",
-     "by": "osen.co.kr"
-    },
-    {
-     "title": "한국청과(주) 도내 위탁가정 겨울나기 김장 김치 후원",
-     "link": "https://www.kwnews.co.kr/article/20261215501639",
-     "t": "2026-12-15T19:10:00+09:00",
-     "by": "kwnews.co.kr"
     }
    ]
   },
@@ -162,6 +162,47 @@
    ]
   },
   {
+   "name": "동파",
+   "kind": "계절 살림",
+   "count": 8,
+   "angles": [
+    "주의",
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "전주시, 수도계량기 동파 신고 대응 상황실 운영",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739567&ref=A",
+     "t": "2026-12-15T19:58:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "보은교육지원청, 폭설·동파·화재 예방 총력… 재해취약시설 합동점검",
+     "link": "https://www.inews365.com/news/article.html?no=948069",
+     "t": "2026-12-15T13:58:00+09:00",
+     "by": "inews365.com"
+    },
+    {
+     "title": "학교 빈 교실 동파 예방…취약 공간 예약 난방 ·배관 점검",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=422193",
+     "t": "2026-12-14T18:36:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
+     "title": "겨울철 일상의 작은 관심, 수도계량기 동파 예방",
+     "link": "http://www.jjn.co.kr/news/articleView.html?idxno=1060090",
+     "t": "2026-12-14T17:26:00+09:00",
+     "by": "jjn.co.kr"
+    },
+    {
+     "title": "난방 비 아끼려다 수리비 폭탄... 겨울철 보일러 동파 주의",
+     "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452251",
+     "t": "2026-12-14T16:02:00+09:00",
+     "by": "jeonmin.co.kr"
+    }
+   ]
+  },
+  {
    "name": "에너지바우처",
    "kind": "생활비·절약",
    "count": 8,
@@ -196,47 +237,6 @@
      "link": "https://www.sedaily.com/article/20126201?ref=naver",
      "t": "2026-12-14T08:57:00+09:00",
      "by": "sedaily.com"
-    }
-   ]
-  },
-  {
-   "name": "동파",
-   "kind": "계절 살림",
-   "count": 7,
-   "angles": [
-    "주의",
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "보은교육지원청, 폭설·동파·화재 예방 총력… 재해취약시설 합동점검",
-     "link": "https://www.inews365.com/news/article.html?no=948069",
-     "t": "2026-12-15T13:58:00+09:00",
-     "by": "inews365.com"
-    },
-    {
-     "title": "학교 빈 교실 동파 예방…취약 공간 예약 난방 ·배관 점검",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=422193",
-     "t": "2026-12-14T18:36:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "겨울철 일상의 작은 관심, 수도계량기 동파 예방",
-     "link": "http://www.jjn.co.kr/news/articleView.html?idxno=1060090",
-     "t": "2026-12-14T17:26:00+09:00",
-     "by": "jjn.co.kr"
-    },
-    {
-     "title": "난방 비 아끼려다 수리비 폭탄... 겨울철 보일러 동파 주의",
-     "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452251",
-     "t": "2026-12-14T16:02:00+09:00",
-     "by": "jeonmin.co.kr"
-    },
-    {
-     "title": "구미도시공사, 겨울철 동파·화재 막기 위해 공동구 집중 점검",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094089",
-     "t": "2026-12-13T17:34:00+09:00",
-     "by": "kyongbuk.co.kr"
     }
    ]
   },
@@ -619,6 +619,22 @@
    ]
   },
   {
+   "name": "락스",
+   "kind": "청소·세탁",
+   "count": 1,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "[위키 꿀팁 ] 변기 경첩의 누런 때는 '면봉'으로 닦아보세요, 락스 안 써도...",
+     "link": "https://www.wikitree.co.kr/articles/1183542",
+     "t": "2026-12-15T20:42:00+09:00",
+     "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
    "name": "매트리스",
    "kind": "인테리어·가구",
    "count": 1,
@@ -703,20 +719,6 @@
      "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32790",
      "t": "2026-12-15T15:52:00+09:00",
      "by": "thebilliards.kr"
-    }
-   ]
-  },
-  {
-   "name": "장보기",
-   "kind": "생활비·절약",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "[2026 유통 결산] 홈플러스 '울상' 백화점 '호호'…장보기는 배송 경쟁,...",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003395",
-     "t": "2026-12-15T14:38:00+09:00",
-     "by": "it.chosun.com"
     }
    ]
   }

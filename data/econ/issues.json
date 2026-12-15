@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-16T02:10:53.444703+09:00",
+ "updated": "2026-12-16T03:08:42.127139+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
-   "count": 38,
+   "count": 39,
    "pinned": true,
    "items": [
+    {
+     "title": "뉴욕주지사 \"지하철 개찰구 현대화 4700억 투입\"…'中 이민자 피살' 후속",
+     "link": "https://www.news1.kr/world/usa-canada/6388092",
+     "t": "2026-12-16T03:07:00+09:00",
+     "by": "news1.kr"
+    },
     {
      "title": "아산시, GTX-C 남부 연장 본선 동시 개통 공동기자회견",
      "link": "http://www.ccnnews.co.kr/news/articleView.html?idxno=419544",
@@ -46,12 +52,6 @@
      "title": "[르포]태봉터널 개통 보름 호평일색 “시간 줄고 안전”",
      "link": "https://www.kwnews.co.kr/article/20261215500955",
      "t": "2026-12-16T00:03:00+09:00",
-     "by": "kwnews.co.kr"
-    },
-    {
-     "title": "[권혁순칼럼]강원 철도 르네상스, ‘희망 고문’ 돼선 안 된다",
-     "link": "https://www.kwnews.co.kr/article/20261215501371",
-     "t": "2026-12-16T00:02:00+09:00",
      "by": "kwnews.co.kr"
     }
    ]
@@ -204,8 +204,14 @@
   },
   {
    "name": "급여",
-   "count": 15,
+   "count": 16,
    "items": [
+    {
+     "title": "2027년 장기요양 급여 지방비 1조 돌파…추미애 “국비 80% 부담해야”",
+     "link": "https://www.segye.com/newsView/20261216500492?OutUrl=naver",
+     "t": "2026-12-16T03:02:00+09:00",
+     "by": "segye.com"
+    },
     {
      "title": "실업 급여 시스템 중단에 대체 서비스 마련 착수",
      "link": "https://www.koreatimes.com/article/11635446?utm_source=naver",
@@ -229,91 +235,19 @@
      "link": "http://www.newstown.co.kr/news/articleView.html?idxno=725690",
      "t": "2026-12-15T22:35:00+09:00",
      "by": "newstown.co.kr"
-    },
-    {
-     "title": "에코프로 임직원 1382명의 급여 1%, '1억4600만원' 온기로",
-     "link": "https://www.bzeronews.com/news/articleView.html?idxno=826846",
-     "t": "2026-12-15T22:10:00+09:00",
-     "by": "bzeronews.com"
-    }
-   ]
-  },
-  {
-   "name": "코스피",
-   "count": 14,
-   "items": [
-    {
-     "title": "삼성화재 외국인 순매수 549억 원으로 코스피 1위",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=423067",
-     "t": "2026-12-16T02:00:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "코스피 2%대 하락에도 반도체기판주 강보합…이수페타시스 1%대",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636470",
-     "t": "2026-12-16T00:56:00+09:00",
-     "by": "cbci.co.kr"
-    },
-    {
-     "title": "20조원 ‘하이닉스 방파제’ 소진… ‘ 코스피 5000’ 살얼음판",
-     "link": "https://www.kmib.co.kr/article/20261215501983",
-     "t": "2026-12-16T00:53:00+09:00",
-     "by": "kmib.co.kr"
-    },
-    {
-     "title": "맥쿼리증권 “내년 코스피 5,000~10,000”…삼성전자·SK하이닉스 주목",
-     "link": "http://www.kjdaily.com/article.php?aid=1797349217695494276",
-     "t": "2026-12-16T00:42:00+09:00",
-     "by": "kjdaily.com"
-    },
-    {
-     "title": "2조8200억 팔아치운 외국인, 코스피 장중 4900 무너져",
-     "link": "https://www.donga.com/news/Economy/article/all/20261215/135206548/2",
-     "t": "2026-12-16T00:31:00+09:00",
-     "by": "donga.com"
-    }
-   ]
-  },
-  {
-   "name": "금리",
-   "count": 14,
-   "items": [
-    {
-     "title": "英 실업률 올해 첫 상승…추가 금리 인상 전망 흔들",
-     "link": "https://www.g-enews.com/view.php?ud=2026121521210797149a1f309431_1",
-     "t": "2026-12-16T02:02:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "연속으로 금리 올렸던 캐나다, 물가 진정에 긴축 숨 고를 듯",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449745",
-     "t": "2026-12-16T02:00:00+09:00",
-     "by": "einfomax.co.kr"
-    },
-    {
-     "title": "코픽스 석달 연속 상승, 주담대 금리 또 오른다",
-     "link": "https://www.donga.com/news/Economy/article/all/20261215/135206546/2",
-     "t": "2026-12-16T00:31:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "국고채 금리 일제히 하락…10년물 10개월 만에 최저",
-     "link": "http://www.kjdaily.com/article.php?aid=1797348092695493276",
-     "t": "2026-12-16T00:24:00+09:00",
-     "by": "kjdaily.com"
-    },
-    {
-     "title": "NH농협캐피탈, 금리 인하요구권 비대면 신청 개선",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56010",
-     "t": "2026-12-16T00:04:00+09:00",
-     "by": "koreareport.co.kr"
     }
    ]
   },
   {
    "name": "요구 타당성",
-   "count": 7,
+   "count": 8,
    "items": [
+    {
+     "title": "김정관 장관 방미, 76억 달러 추가 투자 요구에 \"타당성 따져볼 것\"",
+     "link": "https://www.hankookilbo.com/news/article/A2026121602090003139?did=NA",
+     "t": "2026-12-16T02:16:00+09:00",
+     "by": "hankookilbo.com"
+    },
     {
      "title": "김정관, 美 76억불 추가 투자금 요구에 \"타당성 있는지 논의\"",
      "link": "https://www.nocutnews.co.kr/news/6622388?utm_source=naver&utm_medium=article&utm_campaign=20261216020019",
@@ -337,12 +271,42 @@
      "link": "http://www.yonhapnewstv.co.kr/news/AKR20261216012338bW8",
      "t": "2026-12-16T01:24:00+09:00",
      "by": "yonhapnewstv.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "코스피",
+   "count": 13,
+   "items": [
+    {
+     "title": "S-Oil 기관 순매수 743억원… 코스피 2위",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=423081",
+     "t": "2026-12-16T02:38:00+09:00",
+     "by": "vegannews.co.kr"
     },
     {
-     "title": "방미 김정관 \"美 76억 달러 추가 투자 요구, 타당성 논의…韓차 '원산지...",
-     "link": "https://www.fnnews.com/news/202612160118523938",
-     "t": "2026-12-16T01:22:00+09:00",
-     "by": "fnnews.com"
+     "title": "삼성화재 외국인 순매수 549억 원으로 코스피 1위",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=423067",
+     "t": "2026-12-16T02:00:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
+     "title": "코스피 2%대 하락에도 반도체기판주 강보합…이수페타시스 1%대",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636470",
+     "t": "2026-12-16T00:56:00+09:00",
+     "by": "cbci.co.kr"
+    },
+    {
+     "title": "20조원 ‘하이닉스 방파제’ 소진… ‘ 코스피 5000’ 살얼음판",
+     "link": "https://www.kmib.co.kr/article/20261215501983",
+     "t": "2026-12-16T00:53:00+09:00",
+     "by": "kmib.co.kr"
+    },
+    {
+     "title": "맥쿼리증권 “내년 코스피 5,000~10,000”…삼성전자·SK하이닉스 주목",
+     "link": "http://www.kjdaily.com/article.php?aid=1797349217695494276",
+     "t": "2026-12-16T00:42:00+09:00",
+     "by": "kjdaily.com"
     }
    ]
   },
@@ -379,6 +343,42 @@
      "link": "https://www.ytn.co.kr/_ln/0104_202612152346149881",
      "t": "2026-12-15T23:46:00+09:00",
      "by": "ytn.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "금리",
+   "count": 13,
+   "items": [
+    {
+     "title": "英 실업률 올해 첫 상승…추가 금리 인상 전망 흔들",
+     "link": "https://www.g-enews.com/view.php?ud=2026121521210797149a1f309431_1",
+     "t": "2026-12-16T02:02:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "연속으로 금리 올렸던 캐나다, 물가 진정에 긴축 숨 고를 듯",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449745",
+     "t": "2026-12-16T02:00:00+09:00",
+     "by": "einfomax.co.kr"
+    },
+    {
+     "title": "코픽스 석달 연속 상승, 주담대 금리 또 오른다",
+     "link": "https://www.donga.com/news/Economy/article/all/20261215/135206546/2",
+     "t": "2026-12-16T00:31:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "국고채 금리 일제히 하락…10년물 10개월 만에 최저",
+     "link": "http://www.kjdaily.com/article.php?aid=1797348092695493276",
+     "t": "2026-12-16T00:24:00+09:00",
+     "by": "kjdaily.com"
+    },
+    {
+     "title": "NH농협캐피탈, 금리 인하요구권 비대면 신청 개선",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56010",
+     "t": "2026-12-16T00:04:00+09:00",
+     "by": "koreareport.co.kr"
     }
    ]
   }

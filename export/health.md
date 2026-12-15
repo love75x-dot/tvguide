@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-16 02:10 (한국 시간)
+갱신: 2026-12-16 03:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 35건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈당** (질환·증상, 기사 33건) · 많이 다룬 방향: 효능, 에 좋은, 부작용, 먹는 법
@@ -18,6 +18,10 @@
 - **걷기** (운동·생활, 기사 5건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 
 ## 최근 24시간 건강 소식
+- 이천시보건소, 어르신 ‘튼튼한 다리’로 건강도시 입증…2년 연속 우수... (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612160004
+- 매일 만 보 걸어도 소용없다?…전문가가 짚은 골다공증· 혈당 관리 법 (newsis.com) https://www.newsis.com/view/NISX20261215_0003909061
+- 보성군, 제암산 풍경 품은 사계절 '야외족욕장' 새 단장 운영 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000093601
+- “독하게 뺐다”… 20kg 감량한 심진화가 끊은 ‘두 가지 음식’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/15/2026121502513.html
 - “심장 기능 떨어졌다는 신호”… 잠잘 때 나타나는 ‘의외의 수면 습관... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/15/2026121502164.html
 - 2027년 식탁의 화두, '건강과 실속' (fsnews.co.kr) http://www.fsnews.co.kr/news/articleView.html?idxno=62966
 - “잠을 아무리 자도 피곤하다면?”…그냥 넘기면 안 되는 위험 신호 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512627
@@ -44,7 +48,3 @@
 - "혈당 잡고 발암물질 배출 돕고"… 방울양배추의 건강 효능 4가지 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71477
 - 추위 앞두고 한랭 질환 주의.. 작업자 예방 강화 (andongmbc.co.kr) http://andongmbc.co.kr/adboard/NewsView86272
 - 청송군보건의료원, 심뇌혈관 질환 예방 '우수기관' (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=568465
-- 경기 광주시 문형3통, 주민이 만드는 '되치미건강마을' 출범 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1028553
-- [건강칼럼] 소화제로 버티다 놓치는 맹장염, 통증 위치가 옮겨가면 의심... (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=633585
-- 한국인 10명 중 7명 감염이라는데…치매 위험 높이는 이 바이러스 (hankyung.com) https://www.hankyung.com/article/2026121521807
-- 독감 환자 최다 찍었는데…"아직 정점 안 왔다" 백신 권고 (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12333128?influxDiv=NAVER

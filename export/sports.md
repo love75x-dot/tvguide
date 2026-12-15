@@ -1,9 +1,9 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-16 02:10 (한국 시간)
+갱신: 2026-12-16 03:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **이강인** (축구, 기사 79건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
+- **이강인** (축구, 기사 80건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **안세영** (기타 종목, 기사 73건) · 많이 다룬 방향: 경기 결과, 대표팀
-- **K리그** (축구, 기사 71건) · 많이 다룬 방향: 대표팀, 이적·계약, 부상, 경기 결과
+- **K리그** (축구, 기사 72건) · 많이 다룬 방향: 대표팀, 이적·계약, 부상, 경기 결과
 - **손흥민** (축구, 기사 68건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
 - **김도영** (야구, 기사 42건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
 - **이정후** (야구, 기사 21건) · 많이 다룬 방향: 이적·계약, 경기 결과
@@ -30,10 +30,10 @@
    - '신인 박우영 통했다' 우리카드, 선두 현대캐피탈 3-1 제압…도로공사는... https://www.nocutnews.co.kr/news/6622385?utm_source=naver&utm_medium=article&utm_campaign=20261215233718
    - 모마 27점 폭발…한국도로공사, 현대건설 꺾고 여자배구 선두 탈환 https://www.jemin.com/news/articleView.html?idxno=852147
    - [SD 천안 인터뷰] 선두 현대캐피탈전서 빛난 신인 박우영의 데뷔전, 우리... https://sports.donga.com/sports/article/all/20261215/135207608/1
-4. **K리그** (언론사 15곳)
+4. **K리그** (언론사 16곳)
+   - '한국 안 갑니다! K리그 NO'…日 축구사 최초 유럽 1부리그 감독 나온다... https://www.xportsnews.com/article/2229266
    - K리그 2 이랜드, 김도균 감독과 결별 https://www.chosun.com/sports/football/2026/12/16/GMED3YMJRNB57MVLGJ2F5YV67Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - [사커토픽] J리그에 MLS까지 거스를 수 없는 세계적 흐름… K리그 , 추춘제... https://sports.donga.com/sports/article/all/20261215/135203708/1
-   - 횡령에 임금 체불까지… K리그 ‘양적 팽창’이 부른 부작용 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739703&ref=A
 5. **신인** (언론사 14곳)
    - 진영고 김건 ‘이영민 타격상’...프로 신인 최대어 하현승은 우수선수... https://www.chosun.com/sports/baseball/2026/12/16/2Y3UH2PN5VBB3AJRBT4DE2GLSY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - '신인 박우영 통했다' 우리카드, 선두 현대캐피탈 3-1 제압…도로공사는... https://www.nocutnews.co.kr/news/6622385?utm_source=naver&utm_medium=article&utm_campaign=20261215233718
@@ -44,6 +44,8 @@
    - ‘송종국 딸’ 송지아, 호주 WPGA 투어 조건부 시드 획득…Q스쿨 5위 https://www.joongang.co.kr/article/25487773
 
 ## 최근 24시간 스포츠 소식
+- "이보다 이해할 수 없는 이별은 없었다" 이강인 성공에 속 쓰린 발렌시... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1737803
+- '한국 안 갑니다! K리그 NO'…日 축구사 최초 유럽 1부리그 감독 나온다... (xportsnews.com) https://www.xportsnews.com/article/2229266
 - “좋다 말았네”…광주 팬들 설레게 한 신세계그룹 인수설, 결국 해프닝... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612160206006?pt=nv
 - 생태계 교란종 다시 등장, KT, 베스 앞세워 SK 격파 (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553786372
 - "왜 선발로 안 쓰는 거야?"...'韓 국가대표 ' 오현규 멀티골에 튀르키예... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1737743
@@ -72,5 +74,3 @@
 - K리그 2 이랜드, 김도균 감독과 결별 (chosun.com) https://www.chosun.com/sports/football/2026/12/16/GMED3YMJRNB57MVLGJ2F5YV67Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - '와 진짜 한국 온다!' 160㎞ 파이어볼러 KBO 계약 임박…"메디컬 테스트... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-15/202612160100091060007053
 - '9경기 17실점&4경기 무승' 최악 부진 이강인 의 ATM 회장 입 열었다, "시... (goal.com) https://www.goal.com/kr/뉴스/a/blta141a5d4cea36890
-- "나는 레즈비언" 깜짝 고백 '日 배구 스타', 국대 출신 女 선수와 다정한... (xportsnews.com) https://www.xportsnews.com/article/2229368
-- [오피셜] ' 손흥민 과 차원 달랐다' MLS 역사상 최초 공식발표, GOAT 메시 '... (sportschosun.com) https://www.sportschosun.com/football/2026-12-16/202612160100092490007166

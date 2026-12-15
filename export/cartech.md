@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-16 02:10 (한국 시간)
+갱신: 2026-12-16 03:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **전기차** (언론사 45곳)
    - [글로벌 특징주] 中 전기차 시장에서 입지 좁아진 '아우디'…현지 경영... https://www.newspim.com/news/view/20261216000023
@@ -10,9 +10,9 @@
    - ' 자율주행 ' 테슬라, 유럽 전역 달린다 https://www.hankyung.com/article/2026121522141
    - GM 테슬라 자율주행 개발 책임자 출신 앤더슨 사장 선임 : 차기 CEO 승계... https://www.huffingtonpost.kr/article/262949
 3. **투자** (언론사 37곳)
+   - 김정관 장관 방미, 76억 달러 추가 투자 요구에 "타당성 따져볼 것" https://www.hankookilbo.com/news/article/A2026121602090003139?did=NA
    - 방미 김정관 “美 76억달러 추가 투자 요구 타당성 논의…15% 관세 유지... https://www.segye.com/newsView/20261216500651?OutUrl=naver
    - 무뇨스 현대차 사장 "2030년까지 신차 100종 투입"… 피지컬 AI 투자도 확... https://it.chosun.com/news/articleView.html?idxno=3000000003451
-   - 방미 김정관 "美 76억 달러 추가 투자 요구, 타당성 논의…韓차 '원산지... https://www.fnnews.com/news/202612160118523938
 4. **현대차** (언론사 31곳)
    - 무뇨스 현대차 사장 "2030년까지 신차 100종 투입"… 피지컬 AI 투자도 확... https://it.chosun.com/news/articleView.html?idxno=3000000003451
    - 현대차 호세 무뇨스 "美 투자 절반 진행…2030년 신차 100종 이상" http://www.hansbiz.co.kr/news/articleView.html?idxno=894577
@@ -60,14 +60,14 @@
    - 혼다코리아, CB500·CBR500R로 미들급 공략 본격화 https://www.sisaon.co.kr/news/articleView.html?idxno=206955
 
 ## 지금 IT 이슈
-1. **모두** (언론사 51곳)
+1. **모두** (언론사 52곳)
+   - 이 대통령, ‘모두의 에이아이’ 비판에 “인공지능도 배워가는 과정” https://www.hani.co.kr/arti/politics/bluehouse/1292192.html
+   - KT 박윤영 "이음큐브, 국민 모두가 익숙한 방식으로 AI 활용" https://www.apnews.kr/news/articleView.html?idxno=3054201
    - KT '모두의 AI ' 이음큐브 출범…"TV·전화로도 간단히 사용" http://www.newswatch.kr/news/articleView.html?idxno=82368
-   - 李대통령, '모두의 AI ' 성능 논란에 "백일 안 된 아이…같이 잘 키워보자... https://www.ajunews.com/view/20261216011616602
-   - 李대통령 “잘 키운 ‘모두의 AI ’, 열 끌로드 안 부럽다” https://www.seoul.co.kr/news/politics/2026/12/16/20261216500004?wlog_tag3=naver
-2. **보안** (언론사 28곳)
+2. **보안** (언론사 29곳)
+   - 네이버, 8년 전 투자한 스타트업 '티오리'와 AI 보안 경쟁력 키운다 https://www.apnews.kr/news/articleView.html?idxno=3054203
    - 산림청, AI 시대 사이버 위협 선제 대응…개인정보보호 및 보안 관리 역... https://www.woodkorea.co.kr/news/articleView.html?idxno=93211
    - "1200억 사이버 보안 모델 연계 사업 발진"...내년 1월 '데이터 공급 컨소... https://zdnet.co.kr/view/?no=20261215235131
-   - 인천공항 자회사 잇단 해킹 피해…더존비즈온 클라우드 보안 도마 위 https://www.dailysecu.com/news/articleView.html?idxno=210265
 3. **해킹** (언론사 22곳)
    - 미국 정부기관 대거 해킹, "2달 내 인프라 마비 우려" https://news.sbs.co.kr/news/endPage.do?news_id=N1008894668&plink=ORI&cooper=NAVER
    - NASA·핵시설 등 美기관 80여곳 무더기 해킹 https://www.kmib.co.kr/article/20261215502161
@@ -86,6 +86,10 @@
    - SK에코플랜트 용인 반도체 팹 현장 전력 공급 점검 시급..정전에 작업 중... https://kpenews.com/View.aspx?No=4359882
 
 ## 최근 자동차·오토바이 소식
+- '트럼프 10조원 추가 청구서'에 산업장관 긴급 방미…"타당성 따질 것" (mt.co.kr) https://www.mt.co.kr/world/2026/12/16/2026121602175111209
+- 美·中 너머의 성장 방정식…李대통령, 믹타에서 찾는 '경제 영토' (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449747
+- 하늘엔 에란겔·바다엔 배그 선단… 이스탄불 달군 ‘펍지 유나이티드’ (kmib.co.kr) https://www.kmib.co.kr/article/20261215501910
+- 김정관 장관 방미, 76억 달러 추가 투자 요구에 "타당성 따져볼 것" (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121602090003139?did=NA
 - 인천과학예술영재학교, 전국 로봇·과학탐구 대회 잇달아 석권하며 ‘겹... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261216021143833
 - 트럼프의 G20, 외교보다 비즈니스…무역협정·전투기 판매 협상 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261216010006419
 - 테슬라, EU서 첨단 주행 보조 시스템 승인 확보…사업 확대 청신호 (bloter.net) https://www.bloter.net/news/articleView.html?idxno=681483
@@ -102,12 +106,15 @@
 - 방미 김정관 "美 76억 달러 추가 투자 요구, 타당성 논의…韓차 '원산지... (fnnews.com) https://www.fnnews.com/news/202612160118523938
 - '방미' 김정관 "美 76억달러 타당성 논의할 것"…알래스카도 협의(종합... (news1.kr) https://www.news1.kr/world/usa-canada/6388085
 - 김정관, 美 76억불 추가 투자금 납입 요구에 "타당성 논의" (yna.co.kr) https://www.yna.co.kr/view/AKR20261216000900071?input=1195m
-- 방미 김정관 "76억달러 추가 투자금 요구, 타당성 논의할것" (newsis.com) https://www.newsis.com/view/NISX20261216_0003910468
-- '방미' 김정관 "韓차에 중국산 부품 미미"…美 '원산지 세탁' 주장 반박 (news1.kr) https://www.news1.kr/world/usa-canada/6388083
-- 수입 전기차 구입자 79% "다음 차도 전기차 "…충성도 높아져 (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376110
-- 차량 8대 연쇄추돌 1명 사망…"브레이크 안 들어" (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008894663&plink=ORI&cooper=NAVER
 
 ## 최근 IT 소식
+- 갤럭시 S26 One UI 9.5 베타서 AI 유료 구독 코드 사라졌다 (g-enews.com) https://www.g-enews.com/view.php?ud=202612151937124868fbbec65dfb_1
+- K-AI 풀스택 수출 승부수 던진 KOSA, 내년 상반기 첫 결실 예고 (goodkyung.com) https://www.goodkyung.com/news/articleView.html?idxno=294520
+- 이 대통령, ‘모두의 에이아이’ 비판에 “인공지능도 배워가는 과정” (hani.co.kr) https://www.hani.co.kr/arti/politics/bluehouse/1292192.html
+- 네이버, 8년 전 투자한 스타트업 '티오리'와 AI 보안 경쟁력 키운다 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054203
+- KT 박윤영 "이음큐브, 국민 모두가 익숙한 방식으로 AI 활용" (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054201
+- 李대통령 "잘 키운 모두아이, 열 끌로드 안부럽다" (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449748
+- 美·中 너머의 성장 방정식…李대통령, 믹타에서 찾는 '경제 영토' (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449747
 - [2027 해외 유망주] 에어비앤비 ① AI 공포에도 흔들리지 않는 독점 숙소... (newspim.com) https://www.newspim.com/news/view/20261216000032
 - [2027 해외 유망주] 에어비앤비 ② JP모간이 짚은 2027년 상승 촉매 3가지 (newspim.com) https://www.newspim.com/news/view/20261216000033
 - 클로드 위젯은 건강·금융 앱 연결 불가…위치도 못 읽고 친구 공유도 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183574
@@ -121,10 +128,3 @@
 - 李대통령 “모두아이, 우리 아이 키우듯 사랑하며 잘 키워보자” (joongang.co.kr) https://www.joongang.co.kr/article/25487891
 - 제미나이 노트북 ‘몰입형’ 오디오 오버뷰, 이미 있던 형식에 샘플 선... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183570
 - 바닥 대체 어디길래…삼전닉스 물린 개미들 반색할 파격 분석 [주식R] (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612150203&t=NN
-- 산림청, AI 시대 사이버 위협 선제 대응…개인정보보호 및 보안 관리 역... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93211
-- 李대통령 “잘 키운 ‘모두의 AI ’, 열 끌로드 안 부럽다” (seoul.co.kr) https://www.seoul.co.kr/news/politics/2026/12/16/20261216500004?wlog_tag3=naver
-- 용인 SK하이닉스 바로 앞 '라온프라이빗 파크원' 오늘 1순위…84㎡ 5.55억... (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=317793
-- ‘모두의 AI ’ 성능 논란에 李대통령, “잘 키운 모두아이, 열 끌로드 안... (dt.co.kr) https://www.dt.co.kr/article/12100845?ref=naver
-- 이 대통령 "민간 AI , 언제까지 공짜겠나"...'모두의 AI '에 관심 당부 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121600460000632?did=NA
-- 2040년 온실가스 80% 감축한다는 정부 (chosun.com) https://www.chosun.com/national/transport-environment/2026/12/16/HS7L4TD6PZHQ7KWHKTY253CLKM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 미국 정부기관 대거 해킹, "2달 내 인프라 마비 우려" (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008894668&plink=ORI&cooper=NAVER

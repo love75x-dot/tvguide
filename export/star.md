@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-16 01:10 (한국 시간)
+갱신: 2026-12-16 01:40 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 'NEON' 챌린지 대박났는데…제이블랙, 저작권료에 아쉬움 "안무비만 ... (기사 1건) https://news.nate.com/view/20261215n36134
 - [속보] 이상민, 이혜영 '40억 대신 갚아' 발언에 강력 부인…"70억 나 ... (기사 10건) https://news.nate.com/view/20261215n19939
@@ -24,18 +24,18 @@
 
 ## 최근 연예 기사
 - [연예리포트] 어벤져스·듄 동시 개봉…송혜교·공유까지 연말 흥행 대전 (강릉뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE9rNHBtMXdGX3NkZVBoUngxRlRJUUphRXl0azF5alBnNjBzTUMwSUNVeWx2WUpsb19lWjRYeGUzN3NJLVFvbHQwMGdJSnVHWWtHc0YxOXJLWE5qVXg4OG9KZWNMMDduWGdqTWYwbFp3WQ?oc=5
+- 홍진영, 한밤중 아파트서 폭식 현장 포착?..알고 보니 '반전' 컴백 예고 (OSEN) https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zNVBfbm9wVGxvdVhTMmszXzR2TGtVcjM5NkVqUEp6c2hMbGplZm9IalgzVVNTRFNHZE5DRUJRRmF6ejMyOGo5NHNJQWgwcVItTWE4?oc=5
 - 권익위, 다문화가족 결혼·출산 지원금 지급 요건 완화 권고 (미디어생활) https://news.google.com/rss/articles/CBMib0FVX3lxTFBLRlh6cExIM0dHSW9UZEpTM1Fkamg0elZXa2lEMzBoOFFpZUdMM1lBSDIzeWRNV3dBZ1V2OEI0UnV1N0k4cWM3dlNReTBia2ZnLUVHRUNXdUhIYlIxelgyakxadHpVQVkyamRkU1NXYw?oc=5
-- [포토] 기대되는 연극 ‘리턴 투 햄릿’ (천지일보) https://news.google.com/rss/articles/CBMiakFVX3lxTFBRRm5ndjkwU2lULVp3ZW0zSkQxRVVScGVwMzg5Zl9waDl6MEFIdmRpTXh2NDdBZGlXZU54d0F6XzNzcEhtNnA4SVE3ZXhYbmNROEI1VkRqejFvREJMSlFVeXVaM3pERTNDMkE?oc=5
 - ‘프듀48’ 출연한 AKB48 아이돌, 결혼 발표…신랑은 유명 야구선수 (중앙일보) https://news.google.com/rss/articles/CBMiVkFVX3lxTE12bjk0X1o2X1U0bXdwNl9BU1IyWlhsRVZheVFIYjJ3cGVBUjFod0RSMEhXcUttM053NzZ1NTgxWXdRaC1rcEtyWHhkMDk5aGxHMF9lUzZR?oc=5
-- [포토] 질문에 답하는 배우 김한결 (천지일보) https://news.google.com/rss/articles/CBMiakFVX3lxTE9mR01WNmo3N0t2bHN2aXI2eGdCcXdDWHRLd0hGVGhWbVZwZFYwZ1N5Qy1xNkQwd0l5cUx2bUk4blNEWGpGMjhpUm9fdTRVVzNOMUQ2b2piRlpYM0tuRzIwWmN4TkpTOUdGaEE?oc=5
 - ‘동상이몽2’ 이지혜·태리, 리센느와 합동무대 위해 제이블랙 찾아 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aS0pRMnduSWdYbkxyMFFUYl9uS3VwRm1CLVBCRU1tRGp5YWlGZ0EzcEJweHFLdWcxcnJIcTF0Y3FWYjBxSmYzRWFlSHAyMnFkYmNyMzYyUWd4N0QwWWd4VGN4S0ExUQ?oc=5
+- [포토] 박희정 ‘신인이지만 연기는 베테랑처럼’ (천지일보) https://news.google.com/rss/articles/CBMiakFVX3lxTE16eGstN3VocXZUaEZrWEptYkVGZE9rZHp2WDZuOEprajNHb2laQlNsaWNTLVVXM29UNGxHWUtVLXZOa01EV3B4cmZaN19CM2VyUXJKcTM0SjAxOU1IaGNZblROeV9JQjBEV3c?oc=5
 - 박진영, 12월 드라마 배우 브랜드평판 1위! (아시아뉴스통신) https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2Nm5mbEtjTnFfTS1UZnc0enFkS3RJVXJDZ3U3eTJpc2x3alZyWHdhWFNueEI5Z1pGVkJ6SWE1WDZRTmsweEc0M3hlb241U19vc3BtVEY0TldtNjFr?oc=5
+- '두번째 시그널', 조진웅이 '죗값'을 말할 때 [IZE 진단] (아이즈(ize)) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ub2J0UzlTanA5d3pZb09WdnM0b3pDR0N2czlwdnVKR0xJZVhLYVRPSXBYMm5zWTNVeWhZY190LU1ZbjhpbnNzeFBqZDBQak9tNHphRGM3SGpjYWJIclBuUi1yX292QdIBakFVX3lxTE1XNmNIT1RXamtBdWRRcHVOa2pvY2hRbFVScnptN2V0a052SWI5MXlyVWxzSzh0UHE3aGRDVmxJWUk5TWhSNEtsZmVlT1IwT0ZyZzl4b19NOVY3ZXRTREo4RExjaUdYQzJGRmc?oc=5
 - '동상이몽2' 제이블랙, 결혼 13년차에도 신혼 느낌..."아내 딸 같아" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hWVdqaGtmY2RCRGZBMUNkR01SWnpBamt6MHdBUHd0MUZBbFVDQmJQVm1PMFNRTnd3aGNxdWQxTlY3YTNGYVZNQkZ0cTJNYm52UHFuaHNVV203V3pZcHFmTU1PRFdGZw?oc=5
 - ‘뜨거운 안녕’ 조현철 “휴지를 옆에 두시는 것을 추천”…종영 2회 앞둔 최종화 관전법 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BeFFXRHhHUGtyeFZ6SnFWRENVVHpvdTZFZllnQlFDeFp0U21aX205Y1FzcXdSTnNodkRaRzhWXzhZTFFBeXRjU1ZURDV4TGlQY1VOT0Vn?oc=5
 - 안재홍, 조우진 찾아가 무전기 공개…이제훈 "한패였어" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pRFdDWTFhZ2hMaFNVNFhfR2hFb1Q1Rk4tOG9HUW5LTWJOd0ZhUUhENmR1NTc0djFsNDRDSVNDdFJ2dFpXa2xuQ1d4MEpyOTY0cUJ5OUp3aFdCczJ6T0gtMWpHWnFSZw?oc=5
 - 결혼 5년 차 부부 10쌍 중 약 3쌍은 자녀 없어…10년 전의 2배 넘어 (웨딩TV) https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WWHBINmtrQ0FrZTNnQk1qR1ZVZXJoTmpnM3I5bXlnLVZJaG13RmRQSldrZ0Iyc09jVUoxUTh0T3c5MHpHNjE1MlNWUncxdTd5dTIxbFh1eEh5MWQyS2Fmcmlhaw?oc=5
 - "이현주와 열애" 김종현, 팬들에 사과 "실망감 안긴 것 같아" (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sR1AzdTFiTUVFMjBVd3dfSzgyUWI2a0N5OVJWNUhUTGxfbm9KcE1yQ3RhZEVEZFFtZnczNE1jSXp4UGFxRndTVXpxUmYtQVhFVHRtY1M4YUxIcGtOdmdaZG9n?oc=5
-- '이별 리콜' 아이돌 전 여친, 첫사랑 소환 "팬들도 저를 알았다" (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UWks3RVE4dHRJMTZsMDFfUGZKTGt5ZUZod0JhQk0wc3EtM3o1bWFON1FyMW5aV1BKbHJkWEZDem9oejBaZ2R0SWpKeHhncUE?oc=5
 - 닌빈은 한국 드라마에서 숨 막힐 정도로 아름다운 모습을 보여줍니다. (Vietnam.vn) https://news.google.com/rss/articles/CBMic0FVX3lxTE5iZWdscjZPOW5MVEV4bWVWZklGX1hmX1B4N1puajFmVGllNVpySEVYejFBM3hUQlFBa0ExelJuS0xrbGdTQmFiWHctejg5dWVIbWNoeDFRYlVJb2NkMm90STVEd2pqNXBOa0dFb2JQT3dLTFk?oc=5
 - 19화 노희경은 노희경이다 (브런치) https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sNkdxajZLbW9BclhIRjlhWmdoNk9yaWhPT1lmeDV0Z1FYSDdjM2dJSWpyS2t5Q3dWVlUzSVVXeDl0MGxYbGtZSklMZjR1QjA?oc=5
 - 한효주 근황, ‘틈만나면’ 예능 출격 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE5ITFQ1VWpGRzJ6cUVoNVk5MWhBSGVHWlZGWkc3eklodlBJcktFaG5vekVUem1KU3lCbnUzRGhfRVlmRDNFNGF4R1BPdnZwaHdHSlFxOUNWS0otVFpCYTQ1a0Zvc0l6UVp1TERuemxKLUFKdw?oc=5
@@ -49,7 +49,7 @@
 - Lee Kyung-won · Park Sang-ha confirmed to star in BL drama ‘Hanhoo's Manager’ (스포츠경향) https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fR2JkZjh3WTNabjhXX3drNkp5a1lrbzRYU2tzWXNDWk1QaGx3aU9pQjhDZXdVdUhWQ2wzZ1lPN1pGdkdRUUY2OXpqM2Jub29mampEemc2MEJYMUttaHZEa3ZB?oc=5
 - 이경원·박상하, BL 드라마 ‘박한후의 매니저’ 주연 확정 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yN3JTUmNjTjBwWXZvU1htSEdKLXBjRHd0eTNHejQxNVFKbUVRTWxhTGRJQndHWmdORDFTVkRqZDc1eHdhaWJvZHV1WFBtMGdvVWtELXB3dFV3eTN0cXfSAWNBVV95cUxQWHJYdHh2ZWtVR0E5RnFmU3RLSFNTYURjSWpZcFpjWkhiVGFodjdqajFFX1VfUnA1WEgzY0JPZXltai01Rm9DZFVYcTNDQ2luQllVYWRUMjllRWpoRFFjV2ZkM2M?oc=5
 - 굿파트너2, 방송 3주 만에 화제성 1위에 올랐다. 이혼 법정에서 '가족의 집'으로 무대를 넓혔다 (포커스타임즈) https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aUk1HenNIaXhmLVEydG1Damc2NERGOFZUNDhtYW5DUDhYMHZoRHczbDhHT0JDcGdVajlSSk1WWlMzcGY0dnRKeGdzY1dLWXpwQllwRGx2eUk?oc=5
-- 화제성 1위·시청률 4.9%…10년 기다린 `시그널`이 `선방`이라니 [MD포커스] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE55UnpUUDEwZk1HYm92Mmh1MjhXbm5zeERKblR1UU8xbnhhZEI5Zld2QTdzZ3pDUE94T214SUc3TTE4OEFycEs5ZVhFUDVkQndUTjVpOGJyc0dmbVJXQW5aWHpYd1o1UQ?oc=5
-- 시청자미디어재단·공영홈쇼핑, ‘2026 청소년 K-창작학교 우수콘텐츠 시상식’ 성료 (도민연합뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE9kY3FTTEtjM0Z3ZHlEUTNvSEo3NG1oZk9OanBlNGNMWGtSWkJVdE54TTQxVjkzRTNNanFKUTdBQW9Cd3hBeGZMcWh4XzBPS0lVMl9UV1dkcDNTUzR2VXMzZVdDQ05VR3MwcGc?oc=5
+- 화제성 1위·시청률 4.9%…10년 기다린 `시그널`이 `선방`이라니 [MD포커스] (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xbFRGRlRyX0dTZUp2eUczdFdtNTljRVhKYmRiZlUzMzBtaDlIU09Zam5GMnhVdEJFWVFUN1hEcE9yZkdvcWx3VzVjUTh0WU03SzdwdkpWdF94bzNTRUY1Mg?oc=5
+- 시청자미디어재단·공영홈쇼핑, ‘2026 청소년 K-창작학교 우수콘텐츠 시상식’ 성료 (서프라이즈뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE5iLVd5YXZET0NhMWlkNmp4YUxiMGZmV1VrU1JURTFWdEhSM0pkc0pkMkxqOHZ5SDlFcVR2MUJEenpaMUpuWnVLbFB2cDk4QUNPVlA1Nzc0eDJfY3JVaUd0SVZZQ1ZUeVJYWkFtdUhsTQ?oc=5
 - ‘올해의 예능인’ 1위 유재석 2위 신동엽, 싹 다 남잔데… 5위에 이름 올린 ‘개그우먼’ (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EcjBMMlNqc0c1S1FfbW1GR0ZWMVlnM2JSXzdOdTcwREF3bkR3SzBSXzNMalpzOHVLSjFlV2xUcmJ2c0IxM196LTlKQ1AtYl82TUdob1Rn?oc=5
-- 공명, 밥값 내라는 유재석에 못 들은 척…결국 밥값 당첨 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SM1dITmpFRDRIaGI1WFh4YTRQbkJvZzJKTUM1MEtpS3JOSzBxX1VKYVQzVmtoZURBRnh0UXRFWERpNFp1YTZvVWxKY1ltTTB4bnZMYzNWT2Zfb0l5T25Md09BWWRVUQ?oc=5
+- 유재석 15년 연속 올해의 예능인 1위…절반이 뽑았다 (한국경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTFBROWw4UkxLQlhFck9BS1BxQVU2ejFLNFB6T0RtS3ZYdnhHTEhOUXF2ckxqc25relQtUzFNdzNvUnRNbmk1RW83a09ndUNLNHhIQ1NLbC00bEY2Zw?oc=5

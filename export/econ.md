@@ -1,14 +1,14 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-16 01:10 (한국 시간)
+갱신: 2026-12-16 01:40 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 38곳)
    - 아산시, GTX-C 남부 연장 본선 동시 개통 공동기자회견 http://www.ccnnews.co.kr/news/articleView.html?idxno=419544
    - 부천시 10대 뉴스 1위는 대장홍대선 착공 https://www.gukjenews.com/news/articleView.html?idxno=3783244
    - “GTX-D 실현성 가장 높아”… 개통 땐 부천~강남 18분 https://www.chosun.com/economy/2026/12/16/ZJQGFTQ6DRH2BMB4MVAPDK3NOI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-2. **부동산 호재** (언론사 17곳)
+2. **부동산 호재** (언론사 18곳)
+   - 이상근 충남도의원, 내포 신도시 중심 핵심 공공기관 유치 강조 https://www.newstnt.com/news/articleView.html?idxno=734290
    - 트럼프, 링컨기념관 뒤편 대규모 재개발 추진 https://www.koreatimes.com/article/11635450?utm_source=naver
    - 부천시 10대 뉴스 1위는 대장홍대선 착공 https://www.gukjenews.com/news/articleView.html?idxno=3783244
-   - 박승원 광명시장, 광명시흥 3기 신도시 돔구장 유치 챌린지 http://www.newstown.co.kr/news/articleView.html?idxno=725734
 3. **월급·생활 속 경제** (언론사 31곳)
    - 수능 시험실 감독관은 17만원, 복도 감독관 ' 수당 0월'..한 달이나 수당 ... https://www.jibs.co.kr/news/articles/articlesDetail/68716?feed=na
    - 전남학생교육 수당 직접 사용 늘었지만 절반 미달 http://www.gjdream.com/news/articleView.html?idxno=675166
@@ -33,10 +33,10 @@
    - 코픽스 석달 연속 상승, 주담대 금리 또 오른다 https://www.donga.com/news/Economy/article/all/20261215/135206546/2
    - 국고채 금리 일제히 하락…10년물 10개월 만에 최저 http://www.kjdaily.com/article.php?aid=1797348092695493276
    - NH농협캐피탈, 금리 인하요구권 비대면 신청 개선 https://www.koreareport.co.kr/news/articleView.html?idxno=56010
-9. **박상용 검사** (언론사 6곳)
-   - ‘면직’ 박상용 검사, “대통령 범죄 면죄부 시도, 절대 굴하지 않을 ... https://www.dt.co.kr/article/12100843?ref=naver
-   - 박상용 검사, 직무정지 8개월 만에 면직 의결… 朴 "징계 목적은 대통령... https://www.newscj.com/news/articleView.html?idxno=3457835
-   - '진술회유 의혹' 박상용 검사 면직 처분..."끝까지 싸울 것" https://www.ytn.co.kr/_ln/0103_202612152212288360
+9. **물가** (언론사 11곳)
+   - 한은 “내년 6월까지 물가 상승, 먹거리 인상 속도 더 빨라질것” https://www.donga.com/news/Economy/article/all/20261215/135206555/2
+   - "산타도 딸기도 없다"…日 고 물가 에 생크림만 바른 크리스마스 케이크 ... https://www.newsis.com/view/NISX20261215_0003910033
+   - 미 11월 생산자 물가 전월 대비 0.1%↓...예상치 부합 https://www.ytn.co.kr/_ln/0104_202612152346149881
 
 ## 신청 마감 임박
 - 2026 연말정산 환급금 조회 기간·신청 방법 (마감 2026-12-31) https://www.bntnews.co.kr/article/view/bnt202612150248
@@ -45,6 +45,18 @@
 - 청주시, 생분해성 피복 필름 지원 사업 신청 접수 ⋯내년 1월 15일까지 (마감 2027-01-15) http://www.cctimes.kr/news/articleView.html?idxno=942312
 
 ## 최근 24시간 소식
+- [ 이슈 프리즘] 한국 기업인은 존중받고 있는가 (hankyung.com) https://www.hankyung.com/article/2026121518901
+- [다산칼럼] 민간부채 빼고 재정건전성 논할 수 없다 (hankyung.com) https://www.hankyung.com/article/2026121518711
+- 농협미래전략연구소 '2027년 농업·농촌 10대 이슈 ' 발표… 농어촌기본... (farminsight.net) https://www.farminsight.net/news/articleView.html?idxno=17378
+- 완도 살면 매달 17만 원씩 준다…내년 2월 말 첫 기본소득 지급 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000093697
+- 비트코인 ETF, 하루 2억 9,300만 달러 빠졌다…사흘 연속 유출로 순유입... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183572
+- [뉴스이슈&비즈] 외국인 '팔자'에 한때 5,000선 붕괴… 삼전닉스 등 대형... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82680
+- 김정관, 美 76억불 추가 투자금 요구에 "타당성 논의" (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261216012338bW8
+- 방미 김정관 "美 76억 달러 추가 투자 요구, 타당성 논의…韓차 '원산지... (fnnews.com) https://www.fnnews.com/news/202612160118523938
+- "2028년 하늘길 열릴 때 승객 어디서 탈까"… 간삼건축, 미래형 'UAM 버티... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93218
+- 고흥군, 2027년 '농어촌 기본소득' 군민 1인당 월 15만원 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000093600
+- '방미' 김정관 "美 76억달러 타당성 논의할 것"…알래스카도 협의(종합... (news1.kr) https://www.news1.kr/world/usa-canada/6388085
+- 美 11월 PPI 전월 대비 0.1% ↓…근원 PPI는 예상치 두 배 상승 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121601115893020
 - 김정관, 美 76억불 추가 투자금 납입 요구에 "타당성 논의" (yna.co.kr) https://www.yna.co.kr/view/AKR20261216000900071?input=1195m
 - 국제 금값 0.9% 반등…美 물가지표에 촉각 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121521424033459a1f309431_1
 - 바닥 대체 어디길래…삼전닉스 물린 개미들 반색할 파격 분석 [주식R] (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612150203&t=NN
@@ -63,15 +75,3 @@
 - 文 ‘뇌물수수’ 국민참여재판 한달 앞두고 돌연 취소 결정 (chosun.com) https://www.chosun.com/national/court_law/2026/12/16/JCKLLV5NYFGY5E4X6TZN7POVEQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 대전 학교급식 식품비 15% 오른다 (fsnews.co.kr) http://www.fsnews.co.kr/news/articleView.html?idxno=62965
 - 저출생·사별… ‘나혼자 산다’ 60대가 청년보다 많아졌다 (chosun.com) https://www.chosun.com/economy/economy_general/2026/12/16/I6D7DJO4MNB3HNTIRGT5RNOK6Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- ‘면직’ 박상용 검사, “대통령 범죄 면죄부 시도, 절대 굴하지 않을 ... (dt.co.kr) https://www.dt.co.kr/article/12100843?ref=naver
-- '방미' 김정관 "韓차에 중국산 부품 미미"…美 '원산지 세탁' 주장 반박 (news1.kr) https://www.news1.kr/world/usa-canada/6388083
-- 맥쿼리증권 “내년 코스피 5,000~10,000”…삼성전자·SK하이닉스 주목 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797349217695494276
-- [일사일언] 우리집 ‘생색’정보통 나가신다 (chosun.com) https://www.chosun.com/culture-life/culture_general/2026/12/16/XJT4IDSFVJAT3KXNAZ4KGJBFUA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 나주시, 노인일자리 4737명 모집 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000093738
-- MLCC 관련주 혼조…대주전자재료 2%대, 한울반도체는 1%대 약세 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=636469
-- “GTX-D 실현성 가장 높아”… 개통 땐 부천~강남 18분 (chosun.com) https://www.chosun.com/economy/2026/12/16/ZJQGFTQ6DRH2BMB4MVAPDK3NOI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 불황에도 강한 시니어 돌봄 시설 창업 노하우 소개 (chosun.com) https://www.chosun.com/economy/2026/12/16/5VHB6S6TDJD5ZPO2XTD4DAS2GM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 비트코인 1만 달러 회귀 전망…구리·은 하락에 증시도 경고 (tokenpost.kr) https://www.tokenpost.kr/news/cryptocurrency/455743
-- 국내복귀계좌 잔고, 5개월 새 1조원 증발 (chosun.com) https://www.chosun.com/economy/money/2026/12/16/UH2UFJSFHJFNJKUNCAYMYQ3GYM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 코스닥 ‘홀짝 공식’ 내년에도 통할까 (chosun.com) https://www.chosun.com/economy/stock-finance/2026/12/16/3PKWK4W4YJE3BIH3QXVLQD4AGI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- [주식 매매 상위 종목 및 환율 ] 2026년 12월 15일자 (chosun.com) https://www.chosun.com/economy/stock-finance/2026/12/16/XO77LUZQJBH2FN3UBXV2DSKJ5E/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news

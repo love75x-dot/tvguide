@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:10:54.036611+09:00",
+ "updated": "2026-12-16T01:40:42.764638+09:00",
  "topics": [
   {
    "name": "김장",
@@ -439,6 +439,28 @@
    ]
   },
   {
+   "name": "단열",
+   "kind": "계절 살림",
+   "count": 2,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "건물 에너지 비용 줄이는 실무 전문가 양성…단열·냉난방·AI 에너지 관...",
+     "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93220",
+     "t": "2026-12-16T01:28:00+09:00",
+     "by": "woodkorea.co.kr"
+    },
+    {
+     "title": "과수 보호부터 건물 단열· 난방 까지… 온도 관리 기술 고도화",
+     "link": "https://www.pressman.kr/news/articleView.html?idxno=104988",
+     "t": "2026-12-15T16:54:00+09:00",
+     "by": "pressman.kr"
+    }
+   ]
+  },
+  {
    "name": "생활비",
    "kind": "생활비·절약",
    "count": 2,
@@ -539,28 +561,6 @@
    ]
   },
   {
-   "name": "트리",
-   "kind": "인테리어·가구",
-   "count": 2,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "주렁주렁 트리보다 탁상 트리…“비용 부담 없이 송년 분위기”",
-     "link": "https://www.joongang.co.kr/article/25487163",
-     "t": "2026-12-14T00:03:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "반짝이는 트리에 연말 감성 가득…전남광주 크리스마스 카페 5곳",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092196",
-     "t": "2026-12-13T01:15:00+09:00",
-     "by": "jnilbo.com"
-    }
-   ]
-  },
-  {
    "name": "고물가",
    "kind": "생활비·절약",
    "count": 1,
@@ -615,20 +615,6 @@
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514078",
      "t": "2026-12-15T07:00:00+09:00",
      "by": "pinpointnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "단열",
-   "kind": "계절 살림",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "과수 보호부터 건물 단열· 난방 까지… 온도 관리 기술 고도화",
-     "link": "https://www.pressman.kr/news/articleView.html?idxno=104988",
-     "t": "2026-12-15T16:54:00+09:00",
-     "by": "pressman.kr"
     }
    ]
   },
@@ -735,6 +721,20 @@
      "link": "https://www.dailian.co.kr/news/view/1727055/?sc=Naver",
      "t": "2026-12-15T07:44:00+09:00",
      "by": "dailian.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "얼룩",
+   "kind": "청소·세탁",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "살림시대, 섬유 얼룩 관리 제품 '얼룩싹 폼브러쉬' 출시…살균·탈취·케...",
+     "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32790",
+     "t": "2026-12-15T15:52:00+09:00",
+     "by": "thebilliards.kr"
     }
    ]
   }

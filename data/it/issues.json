@@ -1,219 +1,219 @@
 {
- "updated": "2026-12-15T13:10:50.103393+09:00",
+ "updated": "2026-12-15T14:10:44.074385+09:00",
  "all": [
   {
    "name": "모두",
-   "count": 57,
+   "count": 59,
    "items": [
     {
-     "title": "대국민 서비스 '모두의 AI ' 출시 첫날부터 진통…KT·카카오·SKT 3사 서비...",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=732022",
-     "t": "2026-12-15T13:12:00+09:00",
-     "by": "cstimes.com"
+     "title": "모두의 AI 출시 첫날 '정보 검열' 논란",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124219",
+     "t": "2026-12-15T14:12:00+09:00",
+     "by": "4th.kr"
     },
     {
-     "title": "‘모두의 AI ’에 주간경향 팩트체크를 물어봤다…세 곳 모두 오답",
-     "link": "https://weekly.khan.co.kr/article/202612151311001",
-     "t": "2026-12-15T13:11:00+09:00",
-     "by": "weekly.khan.co.kr"
+     "title": "TV 리모컨으로 AI 호출한다…KT, '모두의 AI ' 이음큐브 출시",
+     "link": "https://www.ddaily.co.kr/page/view/2026121512012120717",
+     "t": "2026-12-15T14:07:00+09:00",
+     "by": "ddaily.co.kr"
     },
     {
-     "title": "李대통령 \"모두의 AI , 중요한 이정표...함께 키우자\" 강조",
-     "link": "https://sateconomy.co.kr/news/view/1065584952911742",
-     "t": "2026-12-15T12:56:00+09:00",
-     "by": "sateconomy.co.kr"
+     "title": "'모두의 AI ' 출범 첫날부터 진통… SKT·KT·카카오 한때 차질",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457655",
+     "t": "2026-12-15T14:04:00+09:00",
+     "by": "newscj.com"
     },
     {
-     "title": "'모두의 AI ' 홍보대사 나선 대통령·총리·부총리…\"함께 키우자\"",
-     "link": "https://www.news1.kr/it-science/internet-platform/6387331",
-     "t": "2026-12-15T12:49:00+09:00",
-     "by": "news1.kr"
+     "title": "전 국민 무료 ‘모두의 AI ’ 15일 출시 … 배경훈 부총리 “아이처럼 키...",
+     "link": "https://biz.chosun.com/it-science/ict/2026/12/15/OFUJ44BWBBAIFNXAEFAISA5HVI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-15T14:01:00+09:00",
+     "by": "biz.chosun.com"
     },
     {
-     "title": "[모두의 AI ] 박윤영 KT 대표 \"국민 모두 쉽게 쓰는 '이음큐브' 구현\"",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306898",
-     "t": "2026-12-15T12:48:00+09:00",
-     "by": "financialpost.co.kr"
+     "title": "'모두의 AI ' 서비스 개시…한 때 오류 현상",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547161",
+     "t": "2026-12-15T14:00:00+09:00",
+     "by": "obsnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "개인정보 유출",
+   "count": 18,
+   "items": [
+    {
+     "title": "한미약품 등 3개사 해킹 으로 개인정보 유출 …주민번호·의료 정보 포함 ...",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=519772",
+     "t": "2026-12-15T14:08:00+09:00",
+     "by": "newsworker.co.kr"
+    },
+    {
+     "title": "아트박스 온라인몰 ‘품’서 4만6천명 개인정보 유출",
+     "link": "https://www.viva100.com/article/20261215500823",
+     "t": "2026-12-15T14:08:00+09:00",
+     "by": "viva100.com"
+    },
+    {
+     "title": "아트박스, 회원 4만6천여 명 개인정보 유출",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612151405373492",
+     "t": "2026-12-15T14:05:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "아트박스 온라인몰 '품' 해킹 …회원 4.6만명 개인정보 유출",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734586",
+     "t": "2026-12-15T14:00:00+09:00",
+     "by": "ebn.co.kr"
+    },
+    {
+     "title": "법무부, 전자여행허가 홈페이지 개인정보 유출...신고 및 수사 의뢰 예...",
+     "link": "http://www.breaknews.com/1260223",
+     "t": "2026-12-15T13:58:00+09:00",
+     "by": "breaknews.com"
+    }
+   ]
+  },
+  {
+   "name": "보안",
+   "count": 33,
+   "items": [
+    {
+     "title": "NHN클라우드, 광주 리전 해킹사고 이후 보안 조치…22일 판교 리전 SSL V...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210256",
+     "t": "2026-12-15T14:12:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "레드햇, 미공개 보안 취약점 1000건 이상 수정…AI 위협 대응 강화",
+     "link": "https://zdnet.co.kr/view/?no=20261215140315",
+     "t": "2026-12-15T14:04:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "78리서치랩, 시리즈 A 투자 유치…AI 보안 ·CTEM 기술로 글로벌 시장 공...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210254",
+     "t": "2026-12-15T13:42:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "팀네이버, AI 보안 기업 '티오리'와 보안 기술 협력 소식 외",
+     "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63223",
+     "t": "2026-12-15T13:42:00+09:00",
+     "by": "gamevu.co.kr"
+    },
+    {
+     "title": "잇따른 금융권 해킹에…금감원, ‘디지털금융 보안 국’ 신설 추진",
+     "link": "https://www.ddaily.co.kr/page/view/2026121513355292399",
+     "t": "2026-12-15T13:36:00+09:00",
+     "by": "ddaily.co.kr"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 38,
+   "count": 29,
    "items": [
     {
-     "title": "먹거리 업계 위협하는 해킹 · 유출",
-     "link": "https://www.naeil.com/news/read/612447?ref=naver",
-     "t": "2026-12-15T13:06:00+09:00",
-     "by": "naeil.com"
+     "title": "해킹 막으려다 오히려 해킹 돕는다… DGIST, 차세대 암호기술 허점 발견",
+     "link": "https://www.imaeil.com/page/view/2026121514035115380",
+     "t": "2026-12-15T14:09:00+09:00",
+     "by": "imaeil.com"
     },
     {
-     "title": "대웅제약 이어 한미약품도 해킹 공격",
-     "link": "https://www.naeil.com/news/read/612445?ref=naver",
-     "t": "2026-12-15T13:06:00+09:00",
-     "by": "naeil.com"
+     "title": "한미약품 등 3개사 해킹 으로 개인정보 유출 …주민번호·의료 정보 포함 ...",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=519772",
+     "t": "2026-12-15T14:08:00+09:00",
+     "by": "newsworker.co.kr"
+    },
+    {
+     "title": "아트박스 온라인몰 '품' 해킹 …회원 4.6만명 개인정보 유출",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734586",
+     "t": "2026-12-15T14:00:00+09:00",
+     "by": "ebn.co.kr"
+    },
+    {
+     "title": "잇따른 금융권 해킹에…금감원, ‘디지털금융 보안 국’ 신설 추진",
+     "link": "https://www.ddaily.co.kr/page/view/2026121513355292399",
+     "t": "2026-12-15T13:36:00+09:00",
+     "by": "ddaily.co.kr"
+    },
+    {
+     "title": "금감원, 잇단 금융권 해킹에 보안 전담국 신설 추진…금융 보안 원도 인력...",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198921",
+     "t": "2026-12-15T13:20:00+09:00",
+     "by": "weekly.hankooki.com"
+    }
+   ]
+  },
+  {
+   "name": "카카오",
+   "count": 20,
+   "items": [
+    {
+     "title": "카카오 게임 즈, '드래곤 플라이트 키우기' 퍼블리싱 계약",
+     "link": "https://www.yna.co.kr/view/AKR20261215110300017?input=1195m",
+     "t": "2026-12-15T14:08:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "‘드래곤 플라이트’가 방치형으로... 카카오 게임 즈, 신작 글로벌 퍼블...",
+     "link": "https://game.donga.com/125601/",
+     "t": "2026-12-15T14:08:00+09:00",
+     "by": "game.donga.com"
+    },
+    {
+     "title": "'모두의 AI ' 출범 첫날부터 진통… SKT·KT·카카오 한때 차질",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457655",
+     "t": "2026-12-15T14:04:00+09:00",
+     "by": "newscj.com"
+    },
+    {
+     "title": "카카오 게임 즈, ‘드래곤 플라이트 키우기’ 퍼블리싱 계약…내년 출시 ...",
+     "link": "https://www.kukinews.com/article/view/kuk202612150109?mtm_campaign=naver",
+     "t": "2026-12-15T14:04:00+09:00",
+     "by": "kukinews.com"
+    },
+    {
+     "title": "카카오 게임 즈, ‘드래곤 플라이트’ IP 신작 퍼블리싱 맡는다",
+     "link": "https://www.sportsworldi.com/newsView/20261215510545",
+     "t": "2026-12-15T14:01:00+09:00",
+     "by": "sportsworldi.com"
+    }
+   ]
+  },
+  {
+   "name": "장애",
+   "count": 15,
+   "items": [
+    {
+     "title": "\"무 장애 관광데이터 32만건 구축\"…인천시·인천관광공사, 한국데이터산...",
+     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/15/2026121580018.html",
+     "t": "2026-12-15T13:22:00+09:00",
+     "by": "digitalchosun.dizzo.com"
+    },
+    {
+     "title": "“이거 왜 안 들려?” NFL, 코치진 헤드셋 통신 장애 조사 착수",
+     "link": "https://www.mk.co.kr/article/12234539",
+     "t": "2026-12-15T13:17:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "[안랩 리스크] EPP 취약점 에 V3 장애… 강석균의 AI 보안 전환",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086953",
+     "t": "2026-12-15T13:16:00+09:00",
+     "by": "newsclaim.co.kr"
+    },
+    {
+     "title": "전북대 바이오메디컬공학부 학부생팀, 시각 장애 인 복약 돕는 AI 시스템으...",
+     "link": "https://news.unn.net/news/articleView.html?idxno=602547",
+     "t": "2026-12-15T12:56:00+09:00",
+     "by": "unn.net"
     },
     {
      "title": "MS 애저 장애 이어 AI 해킹까지···美 정부기관 80여곳 공격",
      "link": "https://www.seoulfn.com/news/articleView.html?idxno=645837",
      "t": "2026-12-15T12:49:00+09:00",
      "by": "seoulfn.com"
-    },
-    {
-     "title": "AI끼리 해킹 셀프 학습…쿤텍, 가상 사이버전장 구축",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=923802",
-     "t": "2026-12-15T12:40:00+09:00",
-     "by": "kgnews.co.kr"
-    },
-    {
-     "title": "보안원도 해킹 당했다…보안 전담국 만들어진다",
-     "link": "http://www.newskr.kr/news/articleView.html?idxno=108895",
-     "t": "2026-12-15T12:28:00+09:00",
-     "by": "newskr.kr"
-    }
-   ]
-  },
-  {
-   "name": "보안",
-   "count": 36,
-   "items": [
-    {
-     "title": "산림청, '2026년 사이버 보안 및 개인정보보호 담당자 워크숍' 개최",
-     "link": "https://www.imwood.co.kr/news/articleView.html?idxno=42700",
-     "t": "2026-12-15T13:10:00+09:00",
-     "by": "imwood.co.kr"
-    },
-    {
-     "title": "티오리-네이버·네이버페이, 보안 협력 강화",
-     "link": "https://www.etnews.com/20261215000209",
-     "t": "2026-12-15T12:46:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "보안원도 해킹 당했다…보안 전담국 만들어진다",
-     "link": "http://www.newskr.kr/news/articleView.html?idxno=108895",
-     "t": "2026-12-15T12:28:00+09:00",
-     "by": "newskr.kr"
-    },
-    {
-     "title": "네이버가 해커와 손잡았다 \"팀네이버 티오리와 AI 공격형 보안 동맹\"",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=760842",
-     "t": "2026-12-15T12:20:00+09:00",
-     "by": "econovill.com"
-    },
-    {
-     "title": "산림청, 사이버 보안 ·개인정보보호 담당자 워크숍 열어",
-     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926877",
-     "t": "2026-12-15T12:00:00+09:00",
-     "by": "chungnamilbo.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "개인정보 유출",
-   "count": 14,
-   "items": [
-    {
-     "title": "법무부, 전자여행허가 홈페이지서 개인정보 유출",
-     "link": "https://www.naeil.com/news/read/612443?ref=naver",
-     "t": "2026-12-15T13:06:00+09:00",
-     "by": "naeil.com"
-    },
-    {
-     "title": "아트박스 온라인몰 해킹 …회원 4만6000명 개인정보 유출",
-     "link": "https://www.etnews.com/20261215000191",
-     "t": "2026-12-15T11:48:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "한미약품그룹, 해킹 으로 고객·주주 개인정보 유출",
-     "link": "https://www.boannews.com/news/articleView.html?idxno=148014",
-     "t": "2026-12-15T11:00:00+09:00",
-     "by": "boannews.com"
-    },
-    {
-     "title": "한미약품그룹 해킹 … 고객·주주 개인정보 유출",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121500939.html",
-     "t": "2026-12-15T10:18:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "법무부 'K-ETA 해킹 '에 외국인 1.2만명 개인정보 유출",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457504",
-     "t": "2026-12-14T22:42:00+09:00",
-     "by": "newscj.com"
-    }
-   ]
-  },
-  {
-   "name": "카카오",
-   "count": 18,
-   "items": [
-    {
-     "title": "대국민 서비스 '모두의 AI ' 출시 첫날부터 진통…KT·카카오·SKT 3사 서비...",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=732022",
-     "t": "2026-12-15T13:12:00+09:00",
-     "by": "cstimes.com"
-    },
-    {
-     "title": "[BDN MZ지수] 카카오 뱅크, 인터넷은행중 11월 'MZ지수' 1위...일상금융 편...",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=202612151121223242d0a8833aad_23",
-     "t": "2026-12-15T12:32:00+09:00",
-     "by": "thebigdata.co.kr"
-    },
-    {
-     "title": "3분기 죽 쑨 카카오 게임 즈...'무설치 챗봇 게임 '으로 활로 찾을까",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306866",
-     "t": "2026-12-15T11:22:00+09:00",
-     "by": "financialpost.co.kr"
-    },
-    {
-     "title": "'모두의 AI' 출시 첫날부터 한때 서비스 장애 …KT·카카오 \"접속 몰려\"",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=733861",
-     "t": "2026-12-15T11:22:00+09:00",
-     "by": "hidomin.com"
-    },
-    {
-     "title": "골라 쓰는 '모두의 AI'…SKT·KT·카카오 차별점은",
-     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131678",
-     "t": "2026-12-15T11:16:00+09:00",
-     "by": "ntoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "무료",
-   "count": 17,
-   "items": [
-    {
-     "title": "'모두의 AI ' 오늘 출시 …전화·카톡으로 누구나 무료 이용",
-     "link": "http://news.ebs.co.kr/ebsnews/allView/60800652/N",
-     "t": "2026-12-15T12:46:00+09:00",
-     "by": "ebs.co.kr"
-    },
-    {
-     "title": "고양이의 방해를 뚫고 집안일, 웹 게임 신작 무료 배포",
-     "link": "https://www.gamemeca.com/mv.php?inflow=naver&gid=1785588",
-     "t": "2026-12-15T12:41:00+09:00",
-     "by": "gamemeca.com"
-    },
-    {
-     "title": "챗GPT 대신 쓸 만할까…전 국민 무료 '모두의 AI ' 써보니",
-     "link": "https://news.tf.co.kr/read/economy/2401225.htm",
-     "t": "2026-12-15T12:10:00+09:00",
-     "by": "tf.co.kr"
-    },
-    {
-     "title": "전화·카톡·TV로 무료 AI …'모두의 AI ' 오늘 출시",
-     "link": "https://biz.sbs.co.kr/article_hub/20000352837?division=NAVER",
-     "t": "2026-12-15T12:06:00+09:00",
-     "by": "biz.sbs.co.kr"
-    },
-    {
-     "title": "질문 12개로 가게 디지털 수준 확인…중기부 무료 진단",
-     "link": "https://biz.chosun.com/industry/business-venture/2026/12/15/MVQGF23YCZCVHAXNGHHXQUG67E/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-15T12:01:00+09:00",
-     "by": "biz.chosun.com"
     }
    ]
   }

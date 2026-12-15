@@ -1,50 +1,50 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-15 13:10 (한국 시간)
+갱신: 2026-12-15 14:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 31건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
-- **독감** (질환·증상, 기사 30건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **고혈압** (질환·증상, 기사 19건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **독감** (질환·증상, 기사 31건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **혈당** (질환·증상, 기사 29건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법
+- **고혈압** (질환·증상, 기사 20건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **다이어트** (운동·생활, 기사 15건) · 많이 다룬 방향: 효능, 에 좋은
-- **단백질** (영양제, 기사 15건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
+- **유방암** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용
+- **단백질** (영양제, 기사 14건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 - **치매** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **유방암** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용
-- **감기** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
-- **혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은, 먹는 법
+- **감기** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용
+- **혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **당뇨** (질환·증상, 기사 7건)
 - **대장암** (질환·증상, 기사 6건)
 - **우유** (식품·제철, 기사 6건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
 - **콜레스테롤** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 먹는 법
+- **허리디스크** (질환·증상, 기사 6건) · 많이 다룬 방향: 효능
 - **걷기** (운동·생활, 기사 5건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
-- **위암** (질환·증상, 기사 5건) · 많이 다룬 방향: 효능
 
 ## 최근 24시간 건강 소식
-- 건강 보험 의료행위 8,551개 중 재평가 대상 고른다…이달 말 수요조사 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=851968
-- 류마티스관절염 환자, 폐암 진단 후 항류마티스제 사용과 3년 사망 위험... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631664
-- '비만 주사'로만 불리는 마운자로, 당뇨병 환자에게 먼저 급여화해야 (jhealthmedia.joins.com) https://jhealthmedia.joins.com/news/articleView.html?idxno=34285
-- 보성군, 제암산 야외족욕장 시설 개선…연 8000명 이용객 기대 (newspim.com) https://www.newspim.com/news/view/20261215000669
-- 암세포만 골라 공격하는 맞춤형 mRNA 백신…암 치료 패러다임 바꿀까 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631671
-- [미세먼지 이해와 대응] 미세먼지, 전신에 염증반응 유발…기저 질환 자... (naeil.com) https://www.naeil.com/news/read/612411?ref=naver
-- “항산화 효과 여덟 배 끌어올리는 법” 채소에 ‘이것’ 곁들여라 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/15/2026121501151.html
-- 어르신의 건강한 노후를 위한 국산 우유… 영양복지의 새로운 가능성 (dt.co.kr) https://www.dt.co.kr/article/12100702?ref=naver
-- 스마트워치 걸음 수 목표, 운동 동기 되지만 놓치면 죄책감도 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631678
-- 구례군, '암 관리사업 평가대회' 우수상... 2년 연속 우수기관 선정 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=519749
-- “소형견, 대형견 축소판 아냐..건강관리도 달라야” 소형견의 세계 보... (dailyvet.co.kr) https://www.dailyvet.co.kr/news/companion-animal/308279
-- 보성군, 제암산 숲속 족욕장 새 단장…사계절 산림 치유 관광 확대 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=97700
-- “밥 먹고 10분만 걸어도”… 혈당 급상승 막는 돈 안 드는 생활습관 5가... (kormedi.com) https://kormedi.com/?p=2924668
-- 자생한방병원, 초음파 유도 약침 치료 급성 허리디스크 증례 발표 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4124856
-- '당뇨약' 마운자로, 정작 당뇨병 환자 건보 혜택은 아직 (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=397553
-- 뇌졸중 퇴원 환자에 스타틴 처방률 상승, 뇌졸중 치료성적 향상에 기여 (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60417
-- [패트롤]경북도-경북교육청-경북연구원-경북문화재단 콘텐츠진흥원-경... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261215023573342
-- 논문에서 신약으로…국가신약개발사업, 연구 성과 사업화 가속 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424164
-- 항암제부터 희귀질환까지…국산 신약 개발 어디까지 왔나 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172555&ref=naverpc
-- 용산구, 심뇌혈관 질환 예방 관리사업 ‘우수기관’ 선정 (munhwa.com) https://www.munhwa.com/article/11638844?ref=naver
-- 학계, 신속등재 제외 '헴제닉스' 단계적 급여·위험분담제 적용 촉구 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3018880
-- 유방암 치료 후 근육.지방 비율 ↓ 사망 위험 ↑ (whosaeng.com) http://www.whosaeng.com/sub_read.html?uid=176193&section=sc4
-- 주석 더한 '삼국유사' 첫 영어 완역본…학술연구지원사업 우수성과 선정 (newsis.com) https://www.newsis.com/view/NISX20261215_0003909243
-- 삼국유사 영문 번역부터 뇌 기억 연구까지…교육부 우수성과 50선 (news1.kr) https://www.news1.kr/society/education/6386859
-- '집에서는 돌봄을, 마을에서는 건강을' 남해군보건소, 건강증진사업 전... (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=592076
-- 축성척추관절염 새 치료 기준 제시…건선 동반 시 인터루킨-17억제제를 (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60416
-- [ 건강 365] 계단 내려갈 때 무릎이 시큰, 나이 탓만은 아니다? 퇴행성 관... (kyosu.net) https://www.kyosu.net/news/articleView.html?idxno=213803
-- 살만 빼다 근육까지 잃으면…유방암 치료 후 예후에 악영향 (news1.kr) https://www.news1.kr/bio/welfare-medical/6387299
-- 효과 없는 검사·시술 퇴출한다…건보 의료행위 대대적 정비 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02847046645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 용산구, 심뇌혈관 질환 예방 관리사업 2년 연속 우수기관 선정 (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=245263
+- "겨울 제암산 바라보며 따뜻한 족욕"…보성 숲속테라피 야외족욕장 개장 (pressian.com) https://www.pressian.com/pages/articles/2026121514011703344?utm_source=naver&utm_medium=search
+- 포천시보건소, 겨울철 결핵 예방 위해 정기검진과 생활수칙 실천 당부 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2031263
+- [ 건강 정보] 노로바이러스, 손 소독제보다 '비누 손 씻기'로 예방 (doctorstimes.com) http://www.doctorstimes.com/news/articleView.html?idxno=241581
+- 겨울철 성대 건강 지키는 4가지 방법 / 감기에 걸려 목소리가 안 나온다... (topclass.chosun.com) http://topclass.chosun.com/news/articleView.html?idxno=37194
+- 허리 뻣뻣해지는 축성척추관절염, 새 치료 기준 나왔다 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612150133
+- 폭염 속 야외 근로자 급성 신손상 위험, 피부 부착형 AI 패치로 감지 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631615
+- 자생한방병원, 족하수 동반 허리디스크 치료 새 가능성 확인 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=894100
+- 차움·차의과학대 공동 연구 팀, 건강 검진 데이터로 면역기능 저하 위험 ... (doctorstimes.com) http://www.doctorstimes.com/news/articleView.html?idxno=241580
+- 영국·아일랜드 민간 검진 수검자 58% 총콜레스테롤 높아…20%는 고혈압... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631617
+- "기다리다 기회 잃어"…혈우병 환자들, 유전자치료제 급여 촉구 (yna.co.kr) https://www.yna.co.kr/view/AKR20261215099800017?input=1195m
+- "연구실 언어를 소비자 언어로"…젠유랩 김희정 대표, AI로 '연구자에서... (newspim.com) https://www.newspim.com/news/view/20261207000921
+- 현대百 식품관 찾는 2030…프리미엄 식재료 수요 늘어 (ngetnews.com) https://www.ngetnews.com/news/articleView.html?idxno=557075
+- [의학칼럼] 급격한 체중 감량 후 무리한 운동…무릎 건강 주의해야 (gg.newdaily.co.kr) https://gg.newdaily.co.kr/site/data/html/2026/12/15/2026121550116.html
+- "GLP-1 계열 비만 치료제 처방 확대, 감량 이후 장기 관리 중요" (doctorstimes.com) http://www.doctorstimes.com/news/articleView.html?idxno=241576
+- 임신 후기 전쟁 겪은 산모의 자녀, 17세 때 이완기 혈압 평균 3.16㎜Hg 높... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631628
+- 이천시보건소, 방문건강관리 2년 연속 우수 (breaknews.com) http://www.breaknews.com/1260222
+- [식품·음료업계 소식]CJ제일제당, 동아오츠카, 롯데칠성음료 (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=246106
+- CAR-T 치료 실패 환자서도 반응 … 리가켐바이오 기술수출 ADC, 임상 1상... (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550209.html
+- 고혈압·당뇨병 통합관리 확대…내년 7월 신규 센터 20곳 운영 (yna.co.kr) https://www.yna.co.kr/view/AKR20261215104600530?input=1195m
+- 기존 항암치료 실패 환자 절반서 종양 감소 … 지씨셀, CAR-NK 치료제 임... (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550207.html
+- 남해군, 지역 건강정책 '3관왕'…재가의료·만성 질환 ·신체활동 분야 수... (tf.co.kr) https://news.tf.co.kr/read/national/2401264.htm
+- 유방암 치료 후 예후, 체중보다 '체성분 관리'가 가른다 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3018924
+- 화성시가족센터, '공감(共感) 중년기 부부교실' 성료…건강과 소통으로... (lecturernews.com) https://www.lecturernews.com/news/articleView.html?idxno=215303
+- 건선성 관절염 환자, 표적치료 받아도 10명 중 8명 치료 목표 미달 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631642
+- 정상 체중이라도 안심 못 해…유방암 환자 2709명이 보여준 ‘체성분 균... (seoul.co.kr) https://www.seoul.co.kr/news/life/health-news/2026/12/15/20261215500092?wlog_tag3=naver
+- K바이오, ASH 2026서 혈액암 신약 성적표 공개 (etnews.com) https://www.etnews.com/20261215000237
+- 전주시, 독감 의심환자 6주 새 2.6배 급증…고위험군 접종 당부 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=2026121510324611583dfcd109a8_7
+- <전남광주포커스> 여수 금오도 방풍_‘건강 먹거리’, 섬의 특화작물서... (mdilbo.com) http://www.mdilbo.com/detail/DDAuq0/761408
+- 군살 개선 '지방분해주사' 신체 특성 고려한 맞춤형 치료 중요 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=288716
+- 환자 고령화와 동반 질환 증가 불구 뇌졸중 치료 성과 개선돼 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424172

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:10:50.103393+09:00",
+ "updated": "2026-12-15T14:10:44.074385+09:00",
  "hot": [
   {
    "name": "셀토스",
@@ -45,18 +45,18 @@
    ]
   },
   {
-   "name": "모델 3",
-   "count": 3,
-   "prev": 1,
-   "rise": -8,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "GV90",
    "count": 3,
    "prev": 2,
    "rise": -11,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "아이오닉 5",
+   "count": 2,
+   "prev": 1,
+   "rise": -5,
    "moto": false,
    "why": []
   },
@@ -81,10 +81,10 @@
    ]
   },
   {
-   "name": "싼타페",
+   "name": "모델 3",
    "count": 2,
-   "prev": 19,
-   "rise": -29,
+   "prev": 2,
+   "rise": -8,
    "moto": false,
    "why": []
   }

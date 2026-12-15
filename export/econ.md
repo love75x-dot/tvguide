@@ -1,79 +1,78 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-15 09:10 (한국 시간)
+갱신: 2026-12-15 10:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 40곳)
-   - 놀유니버스, 숙박 넘어 교통까지…K-MaaS 연계 국내 여행 접근성↑ http://www.hansbiz.co.kr/news/articleView.html?idxno=894008
-   - 경기도 특별교통수단 120% 확보에도 2~3시간 대기, "장애인 이동권 개선... https://www.ablenews.co.kr/news/articleView.html?idxno=235297
-   - 'K-MaaS 연계' NOL "숙박상관없이 KTX 등 국내 철도 티켓만 예매가능" https://www.catchnews.kr/news/articleView.html?idxno=131696
-2. **부동산 호재** (언론사 20곳)
-   - 동대문구, 정비사업 속도전…내년 1월 '신속추진단' 출범 https://view.asiae.co.kr/article/2026121509100422138
-   - "공공·신탁방식 재개발 사업 주민대표 교체규정 절실" https://www.housingherald.co.kr/news/articleView.html?idxno=63663
-   - 법정관리 졸업 1년, 정비사업 6700억 수주…신동아건설, 공개채용 재개 https://www.sportsseoul.com/news/read/1656570?ref=naver
-3. **정책브리핑** (언론사 16곳)
+1. **도로·교통·철도 호재** (언론사 48곳)
+   - 광명·시흥 3기 신도시 교통수요 대비... 4개 지자체, 신천신림선 신규... https://www.kmaeil.com/news/articleView.html?idxno=662177
+   - ‘원주에서 강남·삼성 한 번에 간다’…GTX-D 원주 연결, 국가계획 반영 https://www.asiatoday.co.kr/kn/view.php?key=20261215010005850
+   - 함안군, 칠북~북면 연결 도로 2.3㎞ 조기 개통 ···주민 교통편의 개선 https://www.smartbizn.com/news/articleView.html?idxno=162482
+2. **부동산 호재** (언론사 21곳)
+   - 광명·시흥 3기 신도시 교통수요 대비... 4개 지자체, 신천신림선 신규... https://www.kmaeil.com/news/articleView.html?idxno=662177
+   - 성남동 2020번지 소규모 재개발 사업 용역업체 8종 선정 https://www.housingherald.co.kr/news/articleView.html?idxno=63759
+   - 익산시, 재개발 ·재건축 활성화 나선다 https://www.arunews.com/news/articleView.html?idxno=70689
+3. **정책브리핑** (언론사 32곳)
+   - [방사청·산업부 공동] 국방과 민간의 기술협력, 미래 성장동력으로 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793760&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-15&endDate=2026-12-15&srchWord=&period=
    - 이 대통령 "기술혁신이 구조적 저성장 반전 열쇠…G20과 새 성장의 길 열 것" https://www.korea.kr/news/policyNewsView.do?newsId=148977963
    - 2027년 2월 공식 개원 앞둔 '국립역사문화권진흥원' 출범 기반 마련 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793753&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-15&endDate=2026-12-15&srchWord=&period=
-   - 2027년도 근현대문화유산지구 지정지원 사업 대상지 5곳 최종 선정 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793751&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-15&endDate=2026-12-15&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 18곳)
-   - 전남학생교육 수당 , 학생 주도 배움 확대…지역 간 교육격차 해소는 과제 https://www.m-i.kr/news/articleView.html?idxno=2031039
-   - 첫 월급 관리부터 투자까지…업비트, 고3 대상 금융특강 https://www.ajunews.com/view/20261215081903751
-   - 월급 300만원 직장인, 내년부터 '이 세금' 9만원 더 떼인다...500만원이면... https://www.insight.co.kr/news/586136
-5. **뉴욕증시** (언론사 23곳)
-   - 뉴욕증시, AI 투자·고 금리 우려에 3대 지수 1%대 하락 https://www.sentv.co.kr/article/view/sentv202612150023
-   - [김대호 진단] 2027년 뉴욕증시 대예측... 5가지관전포인트 https://www.g-enews.com/view.php?ud=202612150843381876906806b77b_1
-   - AI 투자·고 금리 장기화 우려에 뉴욕증시 3대 지수 1%대 하락 https://www.mediafine.co.kr/news/articleView.html?idxno=96963
-6. **코스피** (언론사 27곳)
-   - 코스피 , AI 불안·금리인상 우려에 장 초반 5000선 사수 안간힘 https://www.hankyung.com/article/2026121500606
-   - 코스피 , 내림세 출발..코스닥 상승 개장 https://www.hg-times.com/news/articleView.html?idxno=307911
-   - [개장시황] 美 반도체주 약세에 코스피 1%대 하락…외국인 ‘팔자’ https://www.viva100.com/article/20261215500161
-7. **투자** (언론사 26곳)
-   - 미국 AI 투자 ‘빚 경고등’⋯한국 반도체ㆍ금융시장 파장 우려 https://www.etoday.co.kr/news/view/2660863
-   - 하나證 "삼성SDS, AI발 보안 투자 확대 수혜…목표가 10.3%↑" https://www.news1.kr/finance/general-stock/6386783
-   - [속보] 코스피 , AI 투자 불안에 0.51% 하락…코스닥 0.16%↑ https://www.edaily.co.kr/News/Read?newsId=02063126645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-8. **금리** (언론사 21곳)
-   - NH농협캐피탈, 금리 인하요구권 비대면 신청 절차 전면 개선 https://www.pointe.co.kr/news/articleView.html?idxno=89317
-   - [김대호 인물] 라가르드 ECB 총재... 마지막 금리 인상 https://www.g-enews.com/view.php?ud=20261214160101487906806b77b_1
-   - 美 달러, 21개월 만에 최고치 … 연준 추가 금리 인상 전망에 강세 https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550036.html
-9. **가벼운 장난** (언론사 7곳)
-   - "가벼운 장난"…이민자 폭행 사망에 무죄 주장한 10대 https://www.hankyung.com/article/2026121598097
-   - 뉴욕 지하철 폭행범 측, 재판서 "가벼운 장난" 궤변 http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5236419
-   - 중국계 폭행치사에 "가벼운 장난"…미국 17살 주범 무죄 주장 https://news.sbs.co.kr/news/endPage.do?news_id=N1008893068&plink=ORI&cooper=NAVER
-10. **롯데쇼핑** (언론사 11곳)
-   - 하나證 "롯데쇼핑, 업황부진 목표가 19% 하향…4Q 영업익 42%↓" https://www.news1.kr/finance/general-stock/6386784
-   - 하나증권 "롯데쇼핑, 업황ㆍ소비심리 하락세로 내년 실적 개선 어려워"... https://www.etoday.co.kr/news/view/2660845
-   - "롯데쇼핑, 목표가↓…가계소득 모멘텀 전까지 인내"-하나 https://www.mt.co.kr/stock/2026/12/15/2026121508543556764
+4. **월급·생활 속 경제** (언론사 17곳)
+   - 한국 최저임금 3.7% 오르는데…외국계 기업 임금 인상 률 3.6% 인상 전망 https://biz.heraldcorp.com/article/10969602?ref=naver
+   - 요양병원 간병비 급여 화…장기입원 환자 부담은 여전 http://www.dailypop.kr/news/articleView.html?idxno=105713
+   - 고물가 속 달라지는 필리핀 크리스마스 소비 트렌드 http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=180&CONTENTS_NO=1&bbsGbn=243&bbsSn=243&pNttSn=245651
+5. **코스피** (언론사 39곳)
+   - [증시 오늘(15일) 주요 특징주] 대형 반도체 약세에 코스피 5,000선 턱걸... https://www.thefairnews.co.kr/news/articleView.html?idxno=97676
+   - KB자산운용, 코스피 상승 참여 높인 월분배 ETF 상장…커버드콜 라인업... https://www.socialvalue.kr/news/view/1065575062197498
+   - 코스피 , 美 기술주 약세에 2%대↓···5100선 하회 http://www.finomy.com/news/articleView.html?idxno=269950
+6. **투자** (언론사 28곳)
+   - 프랭클린템플턴 "내년도 주식 투자, AI 투자 비중 유지하되 쏠림 리스크... http://www.efnews.co.kr/news/articleView.html?idxno=134789
+   - 증권업계, 국내주식 투자 지원금 이벤트 실시·'깨비증권 크리스마스 행... https://www.wsobi.com/news/articleView.html?idxno=400494
+   - [특징주] 삼성SDS, AI발 보안 투자 확대 수혜 기대에 강세…증권가 목표... https://www.etoday.co.kr/news/view/2660956
+7. **수능 마친** (언론사 7곳)
+   - 업비트, 수능 마친 고3 금융교육 확대…생활금융부터 투자까지 http://www.issuenbiz.com/news/articleView.html?idxno=82651
+   - [코인 Pick] 업비트, 수능 마친 30개 고교서 금융특강…빗썸나눔, 연말 ... https://www.lcnews.co.kr/news/articleView.html?idxno=213086
+   - [디지털자산 거래소 소식] 업비트, 수능 마친 고3 대상 전국 30개교서 ‘... https://www.viva100.com/article/20261215500303
+8. **MaaS 연계** (언론사 7곳)
+   - 놀유니버스 'NOL', 대광위와 K-MaaS 연계 협력…국내 철도 티켓 단독 예... https://www.thedailypost.kr/news/articleView.html?idxno=117965
+   - ﻿놀유니버스, 한국형 통합교통서비스 '﻿K-MaaS' 연계 https://www.pointdaily.co.kr/news/articleView.html?idxno=330000
+   - 놀유니버스 NOL, 국토교통부 'K-MaaS' 연계...KTX 승차권 단독 예매 http://www.ftoday.co.kr/news/articleView.html?idxno=372043
+9. **금리** (언론사 13곳)
+   - [AMRO 진단 ①금융] 금리 올려도 가계부채 증가…금융시장 숨은 뇌관 http://www.ftoday.co.kr/news/articleView.html?idxno=372045
+   - 세인트루이스 연은 총재 “내년 봄까지 금리 추가 인상” https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738971&ref=A
+   - 기업 3곳 중 1곳 “자체 자금으로 경영 어려워”…고 금리 에 차입 부담 ... https://economist.co.kr/article/view/ecn202612150007
+10. **도시 주택** (언론사 6곳)
+   - 서울시, 올해 도시·주택 분야 512건 심의...2026 도시주택 성과 공유회 https://news.bbsi.co.kr/news/articleView.html?idxno=4124770
+   - 서울시, 1년간 도시·주택 512건 심의…'직주락' 도시 조성 https://view.asiae.co.kr/article/2026121417514117376
+   - 서울시, 올해 도시·주택 4개 위원회서 512건 심의 https://www.newsis.com/view/NISX20261215_0003908977
 
 ## 신청 마감 임박
 - 청주시, 생분해성 피복 필름 지원 사업 신청 접수 ⋯내년 1월 15일까지 (마감 2027-01-15) http://www.cctimes.kr/news/articleView.html?idxno=942312
-- [단독] 소상공인 바우처 연장한다… 신청 연말·내년 2월까지 사용 (마감 2027-02-26) https://www.news1.kr/industry/sb-founded/6386171
 
 ## 최근 24시간 소식
-- 현대이지웰, 중소기업 근로자까지 휴가비 지원 확대...상생사업 강화 (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=144135
-- "최대 연 3,000만 원 지원… '암환자 의료비 지원' 대상·소득 기준·신... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3782135
-- 금시세·금값 15일 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612150059
-- "2027년에는 판도 뒤집힐 것"…서학개미에 전해진 월가의 전망 (fnnews.com) https://www.fnnews.com/news/202612150902556783
-- “아, 주식 괜히 팔았나”…월가 “20% 오른다” 파격 전망에 개미들 두... (sedaily.com) https://www.sedaily.com/article/20126689?ref=naver
-- 현대百, 식품관 고객층 젊어진다…2030 매출 21.8% 증가 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1435473
-- NH농협캐피탈, 금리 인하요구권 비대면 신청 절차 전면 개선 (pointe.co.kr) https://www.pointe.co.kr/news/articleView.html?idxno=89317
-- [속보] AI 챗봇 관련주 장초반 강세…폴라리스AI·이노테나 두자릿수 상... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=636262
-- 코스피 , AI 불안·금리인상 우려에 장 초반 5000선 사수 안간힘 (hankyung.com) https://www.hankyung.com/article/2026121500606
-- 코스피 , 내림세 출발..코스닥 상승 개장 (hg-times.com) https://www.hg-times.com/news/articleView.html?idxno=307911
-- [개장시황] 美 반도체주 약세에 코스피 1%대 하락…외국인 ‘팔자’ (viva100.com) https://www.viva100.com/article/20261215500161
-- 유가 급락에 11월 수입물가 4.1%↓…수출물량 45%↑ (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=731967
-- 차봇, 'AI 카파인더' 출시…신차 추천부터 할부·리스·렌트 비교 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=789852
-- 놀유니버스, 숙박 넘어 교통까지…K-MaaS 연계 국내 여행 접근성↑ (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=894008
-- LS, 해외 현지 사업지 부탄 사르팡주 학교에 스쿨버스 기증 (handmk.com) https://www.handmk.com/news/articleView.html?idxno=46055
-- 동대문구, 정비사업 속도전…내년 1월 '신속추진단' 출범 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121509100422138
-- [분석] 10년 넘게 쉰 여성 41만명···50대 초반 77.5% (womaneconomy.co.kr) https://www.womaneconomy.co.kr/news/articleView.html?idxno=262352
-- 쿠팡, 12월 간편식 평판 1259만 점 1위 '독주'…CU 41% 폭등 '2위 굳히기... (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=144134
-- 호안그룹, 부산시와 숙박시설 현대화 협력 (newspim.com) https://www.newspim.com/news/view/20261215000203
-- 코스피 외국인 매도세에 1%대 하락 (mt.co.kr) https://www.mt.co.kr/stock/2026/12/15/2026121509082362546
-- [속보] 코스피 , 0.51% 내린 5,105.12 개장 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH202612150909042PY
-- 국힘, 강남역 출근길 투쟁…“李, 탈옥 위해 쿠데타 사주” (biz.chosun.com) https://biz.chosun.com/policy/politics/assembly/2026/12/15/5UG6B5CLVREAVJZLZ6XH5UVZIU/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 전화·예약·민원까지 척척…국민 비서 ‘모두의 AI’ 오늘 10시 출격 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612150034
-- [칼럼] 정완 경희대 명예교수 "시공간을 잃어버린 탁상공론" (lawleader.co.kr) https://www.lawleader.co.kr/news/articleView.html?idxno=20628
-- 호주 소비심리 4년 만에 최저서 반등…경기 회복 기대 아직 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02089366645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 美 3대 지수 1%대 동반 하락…긴축 장기화·AI 우려 [뉴욕증시] (mk.co.kr) https://www.mk.co.kr/article/12234330
-- [미르의 머니무브]세계가 다시 ‘돈줄’ 조인다…2027년 돈의 흐름이 바... (mediapen.com) https://www.mediapen.com/news/view/1144760
-- 코스피 . 0.51% 내린 5100선 출발 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612150033
-- 나우즈, 글로벌 팬심 잡는다…2027년 해외 활동 본격화 (sports.donga.com) https://sports.donga.com/ent/article/all/20261215/135201274/1
-- iM證 “내년 국제유가 추가 하락 전망…글로벌 긴축 종료 앞당길 수도” (biz.chosun.com) https://biz.chosun.com/stock/stock_general/2026/12/15/UIOVA63HIFFGPOPK4K7YCH2QIE/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- 프랭클린템플턴 "내년도 주식 투자, AI 투자 비중 유지하되 쏠림 리스크... (efnews.co.kr) http://www.efnews.co.kr/news/articleView.html?idxno=134789
+- 우리銀 신용대출 한도 1억원→1천만원…은행들 연말 대출 문턱 더 높아... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10969623?ref=naver
+- 광명·시흥 3기 신도시 교통수요 대비... 4개 지자체, 신천신림선 신규... (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=662177
+- 롯데웰푸드 '사랑나눔 끝전기부' 10년 연속 진행 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=288700
+- [증시 오늘(15일) 주요 특징주] 대형 반도체 약세에 코스피 5,000선 턱걸... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=97676
+- [방사청·산업부 공동] 국방과 민간의 기술협력, 미래 성장동력으로 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793760&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-15&endDate=2026-12-15&srchWord=&period=
+- 삼성증권, 신규 고객 1만5000명에 국내주식 투자금 2만원 지급 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=157002
+- 증권업계, 국내주식 투자 지원금 이벤트 실시·'깨비증권 크리스마스 행... (wsobi.com) https://www.wsobi.com/news/articleView.html?idxno=400494
+- 모두의 AI 출시일 12월 15일…관련주·실험실 사용방법 총정리 (christiantoday.co.kr) https://www.christiantoday.co.kr/news/379318
+- 에이스침대 내년 1월 가격 인상 추진 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121416365455541
+- [특징주] 삼성SDS, AI발 보안 투자 확대 수혜 기대에 강세…증권가 목표... (etoday.co.kr) https://www.etoday.co.kr/news/view/2660956
+- SK하이닉스 자사주 매입 종료 D-1···연말 증시 '수급 공백' 우려 (sisajournal-e.com) https://www.sisajournal-e.com/news/articleView.html?idxno=425783
+- KB자산운용, 'RISE 200커버드콜액티브 ETF' 출시 (smarttimes.co.kr) http://www.smarttimes.co.kr/news/articleView.html?idxno=51463
+- 11월 수입물가 4.1% 하락···수출물량 45% 늘며 역대 최대폭 증가 (todaykorea.co.kr) https://www.todaykorea.co.kr/news/articleView.html?idxno=410308
+- CEO 평가 1위 이끈 본업 성장…HD현대중공업, 3분기 순익은 환율 에 '반토... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231202
+- 국제유가 하락에 11월 수입물가 4.1%↓…두 달 연속 하락 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5095128
+- "이 대통령, 본인 탈옥 위해 민주당의 의회 쿠데타 사주" (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183322
+- 광명시, 하안동 숙원 신천~하안~신림선 조기 실현 나서 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155196
+- ‘원주에서 강남·삼성 한 번에 간다’…GTX-D 원주 연결, 국가계획 반영 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261215010005850
+- 종로구, 창신 9구역 동의서 재징구 75% 충족... 사업시행자 최종 승인 (hg-times.com) https://www.hg-times.com/news/articleView.html?idxno=307915
+- 홍천군 드림스타트, 공직자 30년 나눔으로 아동의 꿈 응원 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5095155
+- 이혜영, 전 남편 이상민 40억 빚 대신 갚았다…"사과하라" 시청자 비판 ... (stoo.com) http://www.stoo.com/article.php?aid=110367477902
+- [Biz&Law] 지누스, 美 반덤핑 항소심 승소… 덤핑마진율 0% 유지 (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=733447
+- 삼성증권, 비대면 신규 고객에 국내주식 투자 지원금 2만원 준다 (newsis.com) https://www.newsis.com/view/NISX20261215_0003909156
+- 공개매수 응하는 개인주주 세금 부담 덜어준다 (mt.co.kr) https://www.mt.co.kr/politics/2026/12/15/2026121508421566065
+- AI 성장 기대보다 수익성 우려…증시 경계심리 확산 (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=581817&class=53&grp=
+- 전기안전공사, 혁신도시 이전 공공기관과 사랑의 김치 나눔 (dailian.co.kr) https://www.dailian.co.kr/news/view/1727391/?sc=Naver
+- 증권업계 '개인연금 로보Wrap' 출시...비대면 종합계좌 신규개설 고객 대... (wsobi.com) https://www.wsobi.com/news/articleView.html?idxno=400496
+- [AMRO 진단 ⑤ 부동산 ] 수도권 공급 부족·지방 미분양… 부동산 PF 뇌관 (ftoday.co.kr) http://www.ftoday.co.kr/news/articleView.html?idxno=372051
+- [AMRO 진단 ①금융] 금리 올려도 가계부채 증가…금융시장 숨은 뇌관 (ftoday.co.kr) http://www.ftoday.co.kr/news/articleView.html?idxno=372045

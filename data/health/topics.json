@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T09:10:50.569956+09:00",
+ "updated": "2026-12-15T10:08:32.868978+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -54,6 +54,12 @@
    ],
    "items": [
     {
+     "title": "대구 독감 환자 5주 새 2.6배 급증…초등학생 감염 확산 ‘비상’",
+     "link": "http://www.inews24.com/view/2037336",
+     "t": "2026-12-15T09:48:00+09:00",
+     "by": "inews24.com"
+    },
+    {
      "title": "독감 입원환자 7년 만에 최다…10명 중 7명은 65세 이상",
      "link": "https://www.ikunkang.com/news/articleView.html?idxno=52006",
      "t": "2026-12-15T08:48:00+09:00",
@@ -76,25 +82,25 @@
      "link": "http://www.kjdaily.com/article.php?aid=1797240759695385018",
      "t": "2026-12-14T18:36:00+09:00",
      "by": "kjdaily.com"
-    },
-    {
-     "title": "독감 확산세, 건강관리에 각별한 주의를",
-     "link": "https://www.domin.co.kr/news/articleView.html?idxno=1578748",
-     "t": "2026-12-14T18:10:00+09:00",
-     "by": "domin.co.kr"
     }
    ]
   },
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 17,
+   "count": 18,
    "angles": [
     "부작용",
     "효능",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "난치성 고혈압 환자 치료 환경 개선…16일 정책 토론회",
+     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172548&ref=naverpc",
+     "t": "2026-12-15T09:20:00+09:00",
+     "by": "medicaltimes.com"
+    },
     {
      "title": "한지아 의원, 고혈압 환자별 위험도∙치료 특성 반영한 관리체계 모색",
      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81670",
@@ -118,12 +124,47 @@
      "link": "https://www.sedaily.com/article/20126475?ref=naver",
      "t": "2026-12-14T15:56:00+09:00",
      "by": "sedaily.com"
+    }
+   ]
+  },
+  {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 14,
+   "angles": [
+    "효능",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "빼는 것보다 지키는 것: 마운자로와 한의 다이어트, 내 몸에 맞는 길은...",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124762",
+     "t": "2026-12-15T09:40:00+09:00",
+     "by": "bbsi.co.kr"
     },
     {
-     "title": "[서울&] 성동구, 고혈압·당뇨병 환자 진료비 전 연령으로 지원 확대",
-     "link": "http://www.seouland.com/arti/society/society_general/25120.html",
-     "t": "2026-12-14T15:38:00+09:00",
-     "by": "seouland.com"
+     "title": "\"일찍 먹는 게 다이어트 에 유리할까?\"… 간헐적 단식, 시간대 비교해 보...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71410",
+     "t": "2026-12-15T08:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "“의외의 다이어트 비법”… 70kg 감량 박수지가 실천하는 ‘습관’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402450.html",
+     "t": "2026-12-15T03:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "“6개월 만에 18kg 감량” 황재균이 다이어트 중 즐겨 먹은 ‘밥’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401900.html",
+     "t": "2026-12-14T17:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "2027 다이어트 성공비결/ 서울행복내과 이창현 [내몸에닥터]",
+     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98582",
+     "t": "2026-12-14T15:50:00+09:00",
+     "by": "aftertherain.kr"
     }
    ]
   },
@@ -166,47 +207,6 @@
      "link": "https://www.imaeil.com/page/view/2026121408174077926",
      "t": "2026-12-14T12:24:00+09:00",
      "by": "imaeil.com"
-    }
-   ]
-  },
-  {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 13,
-   "angles": [
-    "효능",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "\"일찍 먹는 게 다이어트 에 유리할까?\"… 간헐적 단식, 시간대 비교해 보...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71410",
-     "t": "2026-12-15T08:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "“의외의 다이어트 비법”… 70kg 감량 박수지가 실천하는 ‘습관’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402450.html",
-     "t": "2026-12-15T03:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "“6개월 만에 18kg 감량” 황재균이 다이어트 중 즐겨 먹은 ‘밥’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401900.html",
-     "t": "2026-12-14T17:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "2027 다이어트 성공비결/ 서울행복내과 이창현 [내몸에닥터]",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98582",
-     "t": "2026-12-14T15:50:00+09:00",
-     "by": "aftertherain.kr"
-    },
-    {
-     "title": "\"비만약도 다이어트 \"…'월1회' 개발나선 제약사들",
-     "link": "https://www.newsis.com/view/NISX20261214_0003907943",
-     "t": "2026-12-14T14:30:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
@@ -372,6 +372,46 @@
    ]
   },
   {
+   "name": "유방암",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "비만과 관련 있는 '유방암', 치료 후 체중보다 '체성분 관리' 더 중요하...",
+     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60412",
+     "t": "2026-12-15T10:10:00+09:00",
+     "by": "koreahealthlog.com"
+    },
+    {
+     "title": "유방암 치료 후 근육 줄면 재발·사망 위험 최대 1.7배",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121500845.html",
+     "t": "2026-12-15T09:49:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "체중 감량보다 근육 보존…유방암 관리 새 기준",
+     "link": "http://www.bokuennews.com/news/article.html?no=288689",
+     "t": "2026-12-15T09:48:00+09:00",
+     "by": "bokuennews.com"
+    },
+    {
+     "title": "유방암 치료 후 체중보다 '근육 유지'가 예후 좌우",
+     "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99542",
+     "t": "2026-12-15T09:20:00+09:00",
+     "by": "kmedinfo.co.kr"
+    },
+    {
+     "title": "비만치료제, 유방암 위험도 낮출까⋯체중 10% 넘게 줄인 여성 살펴보니",
+     "link": "https://kormedi.com/?p=2924286",
+     "t": "2026-12-14T11:58:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "당뇨",
    "kind": "질환·증상",
    "count": 6,
@@ -406,6 +446,47 @@
      "link": "https://www.k-health.com/news/articleView.html?idxno=102825",
      "t": "2026-12-13T10:14:00+09:00",
      "by": "k-health.com"
+    }
+   ]
+  },
+  {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "에 좋은",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "고지혈증 걱정 된다면?…음식에 ‘이 향신료’ 넣으면 콜레스테롤 관리...",
+     "link": "https://kormedi.com/?p=2924394",
+     "t": "2026-12-15T10:05:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "30년 전부터 신호 온다… 심근경색·뇌졸중 막는 ‘혈압·콜레스테롤’...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401808.html",
+     "t": "2026-12-14T16:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "커피에 설탕도 시럽도 안 넣었는데… 콜레스테롤 수치 높일 수 있는 '의...",
+     "link": "https://www.wikitree.co.kr/articles/1181995",
+     "t": "2026-12-14T09:30:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "\"똑같은 커피인 줄 알았는데\"…콜레스테롤 높이는 성분 15배 차이",
+     "link": "https://www.ajunews.com/view/20261213140546223",
+     "t": "2026-12-13T15:32:00+09:00",
+     "by": "ajunews.com"
+    },
+    {
+     "title": "공복에 먼저 먹으면 좋은 음식 들... 혈당, 체중, 콜레스테롤에 어떤 변...",
+     "link": "https://kormedi.com/?p=2923976",
+     "t": "2026-12-13T14:02:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },
@@ -612,47 +693,6 @@
    ]
   },
   {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "에 좋은",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "30년 전부터 신호 온다… 심근경색·뇌졸중 막는 ‘혈압·콜레스테롤’...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401808.html",
-     "t": "2026-12-14T16:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "커피에 설탕도 시럽도 안 넣었는데… 콜레스테롤 수치 높일 수 있는 '의...",
-     "link": "https://www.wikitree.co.kr/articles/1181995",
-     "t": "2026-12-14T09:30:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "\"똑같은 커피인 줄 알았는데\"…콜레스테롤 높이는 성분 15배 차이",
-     "link": "https://www.ajunews.com/view/20261213140546223",
-     "t": "2026-12-13T15:32:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "공복에 먼저 먹으면 좋은 음식 들... 혈당, 체중, 콜레스테롤에 어떤 변...",
-     "link": "https://kormedi.com/?p=2923976",
-     "t": "2026-12-13T14:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "혈압·콜레스테롤 관리 로 합병증 예방 [헬스]",
-     "link": "https://www.mk.co.kr/article/12226289",
-     "t": "2026-12-12T21:01:00+09:00",
-     "by": "mk.co.kr"
-    }
-   ]
-  },
-  {
    "name": "탈모",
    "kind": "질환·증상",
    "count": 5,
@@ -725,65 +765,28 @@
    ]
   },
   {
-   "name": "폐렴",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "\"고령층 폐렴 예방 전략, RSV 백신까지 확대해야\"",
-     "link": "https://www.dailypharm.com/user/news/345710?REFERER=NP",
-     "t": "2026-12-15T06:02:00+09:00",
-     "by": "dailypharm.com"
-    },
-    {
-     "title": "COPD 환자, 중추신경 진통제 복용 시 폐렴 입원 위험↑",
-     "link": "http://www.medical-tribune.co.kr/news/articleView.html?idxno=216326",
-     "t": "2026-12-14T15:10:00+09:00",
-     "by": "medical-tribune.co.kr"
-    },
-    {
-     "title": "독감 열 내렸는데 다시 오르면…폐렴 신호일 수 있다",
-     "link": "https://www.segye.com/newsView/20261211508162?OutUrl=naver",
-     "t": "2026-12-12T10:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "[박명윤의 건강칼럼] 폐렴, 80세 이상 사망원인 2위 ...목 근육 노화에도...",
-     "link": "http://kor.theasian.asia/archives/424884",
-     "t": "2026-12-12T09:56:00+09:00",
-     "by": "kor.theasian.asia"
-    }
-   ]
-  },
-  {
-   "name": "유방암",
-   "kind": "질환·증상",
+   "name": "수면",
+   "kind": "운동·생활",
    "count": 3,
-   "angles": [
-    "부작용"
-   ],
+   "angles": [],
    "items": [
     {
-     "title": "비만치료제, 유방암 위험도 낮출까⋯체중 10% 넘게 줄인 여성 살펴보니",
-     "link": "https://kormedi.com/?p=2924286",
-     "t": "2026-12-14T11:58:00+09:00",
-     "by": "kormedi.com"
+     "title": "음주·흡연은 낮은 NK세포 활성도와 연관…운동·양질의 수면은 높은 활...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02233686645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-15T09:38:00+09:00",
+     "by": "edaily.co.kr"
     },
     {
-     "title": "투약시간 90→5분 … 셀트리온, 4.6조 유방암 치료제 시장 공략 확대",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450144.html",
-     "t": "2026-12-14T11:24:00+09:00",
-     "by": "biz.newdaily.co.kr"
+     "title": "[진료실에서] 수면은 왜 중요할까요?",
+     "link": "https://www.idaegu.com/news/articleView.html?idxno=667691",
+     "t": "2026-12-13T17:56:00+09:00",
+     "by": "idaegu.com"
     },
     {
-     "title": "셀트리온, 유방암 치료제 '허쥬마SC' 유럽 승인 권고",
-     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108777",
-     "t": "2026-12-14T10:26:00+09:00",
-     "by": "womentimes.co.kr"
+     "title": "특정 장내 미생물, 고령층 수면의 질과 연관…새로운 수면장애 치료 가...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631153",
+     "t": "2026-12-12T11:08:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -862,26 +865,6 @@
    ]
   },
   {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "[진료실에서] 수면은 왜 중요할까요?",
-     "link": "https://www.idaegu.com/news/articleView.html?idxno=667691",
-     "t": "2026-12-13T17:56:00+09:00",
-     "by": "idaegu.com"
-    },
-    {
-     "title": "특정 장내 미생물, 고령층 수면의 질과 연관…새로운 수면장애 치료 가...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631153",
-     "t": "2026-12-12T11:08:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "우울증",
    "kind": "질환·증상",
    "count": 2,
@@ -902,24 +885,25 @@
    ]
   },
   {
-   "name": "피로",
+   "name": "폐렴",
    "kind": "질환·증상",
    "count": 2,
    "angles": [
-    "효능"
+    "에 좋은",
+    "부작용"
    ],
    "items": [
     {
-     "title": "“혈당지수 낮고, 피로 해소 효과” 이미숙이 ‘겨울에 꼭 먹는다’는 ...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402140.html",
-     "t": "2026-12-14T18:31:00+09:00",
-     "by": "health.chosun.com"
+     "title": "\"고령층 폐렴 예방 전략, RSV 백신까지 확대해야\"",
+     "link": "https://www.dailypharm.com/user/news/345710?REFERER=NP",
+     "t": "2026-12-15T06:02:00+09:00",
+     "by": "dailypharm.com"
     },
     {
-     "title": "피로 풀려고 영양제 먹었는데 '간손상'?…간수치 오르는 이유는",
-     "link": "https://www.mt.co.kr/thebio/2026/12/12/2026121110192525351",
-     "t": "2026-12-12T09:30:00+09:00",
-     "by": "mt.co.kr"
+     "title": "COPD 환자, 중추신경 진통제 복용 시 폐렴 입원 위험↑",
+     "link": "http://www.medical-tribune.co.kr/news/articleView.html?idxno=216326",
+     "t": "2026-12-14T15:10:00+09:00",
+     "by": "medical-tribune.co.kr"
     }
    ]
   },
@@ -936,6 +920,20 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71254",
      "t": "2026-12-13T09:00:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "갑상선",
+   "kind": "질환·증상",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "건강 검진서 찾은 갑상선 결절, ‘크기’보다 초음파 소견과 변화 확인해...",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141642475260249",
+     "t": "2026-12-15T09:20:00+09:00",
+     "by": "dnews.co.kr"
     }
    ]
   },
@@ -970,18 +968,16 @@
    ]
   },
   {
-   "name": "관절염",
+   "name": "고지혈증",
    "kind": "질환·증상",
    "count": 1,
-   "angles": [
-    "에 좋은"
-   ],
+   "angles": [],
    "items": [
     {
-     "title": "전남광주 동구, 전남대병원과 협력해 근감소증·관절염 예방 교육 실시",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97530",
-     "t": "2026-12-14T10:08:00+09:00",
-     "by": "thefairnews.co.kr"
+     "title": "고지혈증 걱정 된다면?…음식에 ‘이 향신료’ 넣으면 콜레스테롤 관리...",
+     "link": "https://kormedi.com/?p=2924394",
+     "t": "2026-12-15T10:05:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   }

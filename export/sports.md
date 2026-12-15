@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-15 08:08 (한국 시간)
+갱신: 2026-12-15 09:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 109건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **안세영** (기타 종목, 기사 88건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
-- **이강인** (축구, 기사 88건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
-- **손흥민** (축구, 기사 81건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **K리그** (축구, 기사 112건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **안세영** (기타 종목, 기사 91건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
+- **이강인** (축구, 기사 90건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **손흥민** (축구, 기사 84건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **김도영** (야구, 기사 46건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
-- **이정후** (야구, 기사 19건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **김민재** (축구, 기사 17건) · 많이 다룬 방향: 부상, 대표팀, 경기 결과
+- **이정후** (야구, 기사 21건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **김민재** (축구, 기사 18건) · 많이 다룬 방향: 대표팀, 부상, 경기 결과
+- **오현규** (축구, 기사 18건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **구자욱** (야구, 기사 14건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **피겨** (기타 종목, 기사 14건)
 - **라건아** (농구, 기사 12건) · 많이 다룬 방향: 경기 결과
 - **황희찬** (축구, 기사 12건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **KBL** (농구, 기사 10건) · 많이 다룬 방향: 경기 결과
-- **KBO** (야구, 기사 10건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
-- **피겨** (기타 종목, 기사 10건)
+- **KBL** (농구, 기사 11건) · 많이 다룬 방향: 경기 결과
+- **KBO** (야구, 기사 11건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
 - **김연경** (배구, 기사 9건) · 많이 다룬 방향: 대표팀
-- **허훈** (농구, 기사 9건) · 많이 다룬 방향: 경기 결과
 
 ## 지금 스포츠 이슈
-1. **K리그** (언론사 32곳)
-   - ‘ K리그 MVP’ 이동경, 기내 플래시 논란에 사과 “부끄럽고 죄송스럽다... https://sports.donga.com/sports/article/all/20261215/135200884/1
-   - [오피셜] '브라질 승격 전도사' K리그 왔다! 전남드래곤즈, 주니오르 호... https://www.goal.com/kr/뉴스/a/blt4e2da7b1b62e1132
-   - 고승범 ② " K리그 2는 너무 좋은 경험이었고, 이제 K리그 1 우승이다" [202... http://www.footballist.co.kr/news/articleView.html?idxno=217962
-2. **안세영** (언론사 28곳)
+1. **K리그** (언론사 27곳)
+   - 서재민, 수원FC와 재계약… K리그 2 30경기 1골 3도움으로 1부 자동 승격에... https://www.wikitree.co.kr/articles/1183270
+   - 대구FC K리그 1 복귀 맞춰 118억 원 지원 https://www.tbc.co.kr/news/view?pno=20261214151750AE00117&id=214558
+   - '일본 국대 감독 →K리그 지휘?' 역대급 루머 종결...모리야스, 이승우 망... https://www.sportschosun.com/football/2026-12-15/202612150100086020006652
+2. **안세영** (언론사 25곳)
+   - "안세영 독주 막으려는 20년 만의 대격변?"… 韓 배드민턴, '15점제 쇼크... https://www.fnnews.com/news/202612150848139833
+   - '57연승' 안세영 웃으며 귀국…"15점제 대비" http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5236406
    - '운동으로 아픔 떨친' 안세영, "15점제 대비 시작" https://news.sbs.co.kr/news/endPage.do?news_id=N1008892611&plink=ORI&cooper=NAVER
-   - AI “ 안세영 , 15점제 패전 최대 400% 증가” [데이터 비키니] https://www.donga.com/news/Sports/article/all/20261215/135200588/1
-   - '세계 최강' 안세영 앞세운 韓 배드민턴 '황금세대', 2027년 '도전' 직면... https://www.sportschosun.com/sports-news/2026-12-15/202612140100082210006337
-3. **손흥민** (언론사 28곳)
-   - 손흥민, 10년 연속 한국을 빛낸 스포츠 스타 1위…2위 이강인 https://www.thesportstimes.co.kr/news/articleView.html?idxno=378377
-   - 대단하다, 역시 손흥민 이라는 말밖에…59.2% 경이로운 지지율 https://www.sportsseoul.com/news/read/1656539?ref=naver
-   - 분데스리가에서 찰칵 세리머니 " 손흥민 위해 세리머니 더 많이 하고 싶... https://www.mydaily.co.kr/page/view/2026121322033178901
-4. **대구FC** (언론사 17곳)
-   - “내년엔 20경기 출전 목표” 대구FC, 중앙 수비수 홍재석 완전 영입…... https://www.sportsworldi.com/newsView/20261215502615
-   - 중앙 수비수 홍재석 완전 영입한 대구FC… K리그 1 대비, 젊고 경쟁력 있... https://dgmbc.com/NewsArticle/878699
-   - 대구시, 대구FC K리그 1 복귀에 118억 지원…역대 최대 규모 https://biz.heraldcorp.com/article/10969321?ref=naver
-5. **호샤 선임** (언론사 10곳)
-   - 프로축구 전남 드래곤즈, 브라질 출신 호샤 감독 선임 https://www.joongang.co.kr/article/25487447
-   - 전남드래곤즈, 브라질 출신 호샤 감독 선임…조직력 재건 시동 http://www.kwangju.co.kr/article.php?aid=1797244800806318008
-   - 전남드래곤즈, 새 사령탑 주니오르 호샤 선임…"항상 승리 추구" https://www.pressian.com/pages/articles/2026121417193824044?utm_source=naver&utm_medium=search
-6. **이강인** (언론사 19곳)
+3. **손흥민** (언론사 25곳)
+   - 득점 줄어도 인기는 철옹성… LA FC 손흥민 , 10년 연속 '한국을 빛낸 스... https://www.fnnews.com/news/202612150908049221
+   - 손흥민 , 10년 연속 ‘한국 빛낸 스포츠스타’ 1위… 이강인 2위 https://www.sportsworldi.com/newsView/20261215503995
+   - 손흥민 이 독일에서 왜 나와?…19세 특급 유망주, 멀티골 터뜨리고 ‘찰... https://sports.khan.co.kr/article/202612150836003?pt=nv
+4. **한다감 출산** (언론사 9곳)
+   - ‘자기관리 끝판왕’ 한다감, 출산 3주 만에 7㎏ 감량(‘슈돌’) https://www.sportsseoul.com/news/read/1656577?ref=naver
+   - '46세에 득남' 한다감, 출산 3주 만에 무려 7kg 감량…산후 관리 비법 뭐... https://www.tenasia.co.kr/article/2026121598644
+   - 한다감, 출산 3주 만에 7kg 감량…"운동·식단·왕쑥뜸 관리" [슈돌] https://www.mydaily.co.kr/page/view/2026121508150549923
+5. **축구** (언론사 17곳)
+   - 일본 축구 난리 났다! 모리야스, 日 최초 유럽 1부리그 감독 부임 임박... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553784655
+   - 세계 축구 '최다 골 1위'는 호날두...국내 선수 최다 골은 지소연 https://www.newsian.co.kr/news/articleView.html?idxno=103221
+   - "축구 인생에서 자만은 금물" 선수협, 승격 수원삼성 선수단 방문 https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102312
+6. **이강인** (언론사 16곳)
+   - 손흥민 , 10년 연속 ‘한국 빛낸 스포츠스타’ 1위… 이강인 2위 https://www.sportsworldi.com/newsView/20261215503995
+   - '7번' 이강인 에게 물려줬지만…여전히 그리즈만이 그리운 아틀레티코 "... https://www.interfootball.co.kr/news/articleView.html?idxno=700702
    - [오피셜] 현지 혹평 받았는데... 이강인 , 글로브 사커 어워즈 '최고의 영... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102307
-   - 이강인도 답답한 마음 숨기지 못했다 "홈에서 이기지 못해 속상"... 그래... https://www.starnewskorea.com/sports/2026/12/15/2026121506465193046
-   - 손흥민, 10년 연속 한국을 빛낸 스포츠 스타 1위…2위 이강인 https://www.thesportstimes.co.kr/news/articleView.html?idxno=378377
 
 ## 최근 24시간 스포츠 소식
-- "최고의 컨디션이라면 김민재 는 국제적인 수준인데…" 부상 핑계도 댈 ... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700704
-- 한다감, 출산 3주 만에 7kg 감량…44일 만에 운동 재개 (슈돌) (sports.donga.com) https://sports.donga.com/ent/article/all/20261215/135200877/1
-- ‘ K리그 MVP’ 이동경, 기내 플래시 논란에 사과 “부끄럽고 죄송스럽다... (sports.donga.com) https://sports.donga.com/sports/article/all/20261215/135200884/1
-- 교체 투입 오현규, 2 경기 연속 멀티골…베식타시 3-1 승리 (yna.co.kr) https://www.yna.co.kr/view/AKR20261215025600007?input=1195m
-- 베트남·태국서 펼쳐지는 국제 대항전..넥슨·라이엇, e스포츠 열기 확... (kpenews.com) https://kpenews.com/View.aspx?No=4358390
-- 규정타석 채우면 MVP…'연봉 8억' 김도영의 다음 과제는 연속성 (newsis.com) https://www.newsis.com/view/NISX20261214_0003908535
-- '연예계 최고령 산모' 한다감, 출산 후 7kg 다이어트 비결 공개(슈돌) (enews.imbc.com) http://enews.imbc.com/News/RetrieveNewsInfo/528123
-- 김우정·황정미·김하은2·정지현 등 이번주 청야니와 샷 대결 [KLPGA] (golfhankook.hankooki.com) https://golfhankook.hankooki.com/news/articleView.html?idxno=20022889
-- 울산 이동경, 기내 플래시 촬영 논란에 고개 숙였다... "부끄럽고 죄송... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/15/2026121507384471343
-- 18년 원클럽맨에게 들이댄 '가두리 시장 논리'…두산, 페어플레이어 정... (maniareport.com) https://www.maniareport.com/view.php?ud=20261215080034577691b55a0d56_19
-- [오피셜] '브라질 승격 전도사' K리그 왔다! 전남드래곤즈, 주니오르 호... (goal.com) https://www.goal.com/kr/뉴스/a/blt4e2da7b1b62e1132
-- 토종 골잡이 씨가 말랐다 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612150800006?pt=nv
-- 도봉구, 아동·청소년 윈터파크 24일 개장…39일간 운영 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3782041
-- ‘3연승 동안 3점슛 53.3%’ 양준석, 유기상보다 더 정확하다 () https://m.sports.naver.com/basketball/article/065/0000306205
-- '조커' 오현규, 4분 만에 멀티골…3대 1 승리 견인 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008892978&plink=ORI&cooper=NAVER
-- 어두운 기내서 플래시만 7번 넘게?…이동경 "진심으로 사과" (hankyung.com) https://www.hankyung.com/article/202612159771H
-- '운동으로 아픔 떨친' 안세영, "15점제 대비 시작" (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008892611&plink=ORI&cooper=NAVER
-- 사복이 공연복보다 섹시해...조나현 치어리더의 현실 패션 [치얼UP영상] (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121215105348278
-- [오피셜] 현지 혹평 받았는데... 이강인 , 글로브 사커 어워즈 '최고의 영... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102307
-- 마침내 132억 에이스 이것 해냈다, 욕심도 더 커졌다…"다승왕도 한번" (xportsnews.com) https://www.xportsnews.com/article/2229036
-- 이강인도 답답한 마음 숨기지 못했다 "홈에서 이기지 못해 속상"... 그래... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/15/2026121506465193046
-- 한국 0명, 일본 10명 현실화되나…'이재성 동료' 사노, 몸값 285억 원 하... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700701
-- 작년과 올해의 '8위'는 다르다...성장과 아쉬움 동시에 느낀 안양, 또 성... (sportschosun.com) https://www.sportschosun.com/football/2026-12-14/202612060100036650002632
-- 고승범 ② " K리그 2는 너무 좋은 경험이었고, 이제 K리그 1 우승이다" [202... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=217962
-- “내년엔 20경기 출전 목표” 대구FC, 중앙 수비수 홍재석 완전 영입…... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261215502615
-- 일본 선수들의 유럽 진출 전초기지, 이번엔 감독이다… 日 모리야스 감... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=314902
-- K리그 유스 204명, 2027시즌 우선지명… 박도훈·김지혁 등 11명 프로 직... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261215502555
-- 중앙 수비수 홍재석 완전 영입한 대구FC… K리그 1 대비, 젊고 경쟁력 있... (dgmbc.com) https://dgmbc.com/NewsArticle/878699
-- [단독] '충남아산 역대 최고 외인' 데니손, 전남 이적 마무리...호샤 감... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700703
-- 손흥민, 10년 연속 한국을 빛낸 스포츠 스타 1위…2위 이강인 (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378377
+- 득점 줄어도 인기는 철옹성… LA FC 손흥민 , 10년 연속 '한국을 빛낸 스... (fnnews.com) https://www.fnnews.com/news/202612150908049221
+- 손흥민 , 10년 연속 ‘한국 빛낸 스포츠스타’ 1위… 이강인 2위 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261215503995
+- [공식발표] 김도균 감독, 서울이랜드와 결별 "12년의 염원, 끝내 못 이뤄... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=217963
+- ‘자기관리 끝판왕’ 한다감, 출산 3주 만에 7㎏ 감량(‘슈돌’) (sportsseoul.com) https://www.sportsseoul.com/news/read/1656577?ref=naver
+- '2년 연속 MVP' 이동경, 기내 플래시 촬영 논란 사과…"아이와 첫 해외여... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1736836
+- '승격 무산' 서울 이랜드, 김도균 감독과 3년간의 동행 마무리 (news1.kr) https://www.news1.kr/sports/soccer/6386908
+- ‘4년 만에 10억 넘게 썼다’ 함덕주 영입한 키움, FA 시장 뛰어들까 “... (osen.co.kr) http://www.osen.co.kr/article/G1112923491
+- 파이널A 문턱에서 멈춘 제주SK…세르지우호 첫 시즌, 희망과 과제 남겼... (headlinejeju.co.kr) https://www.headlinejeju.co.kr/news/articleView.html?idxno=603854
+- 서울광장 스케이트 18일부터…31일 빙판에서 보신각 새해맞이 본다 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=851938
+- LPGA 3승 이미향·SSG 김광현, 미즈노 브랜드 앰배서더 (seoul.co.kr) https://www.seoul.co.kr/news/sport/golf/2026/12/15/20261215500016?wlog_tag3=naver
+- 일본 축구 난리 났다! 모리야스, 日 최초 유럽 1부리그 감독 부임 임박... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553784655
+- 오현규, 후반 24분 투입 뒤 멀티골…베식타시 승리 견인 (hani.co.kr) https://www.hani.co.kr/arti/sports/soccer/1292020.html
+- 피겨 알리사 리우, AP통신 '올해의 여자 선수'…밀라노 동계올림픽 2관... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16301073
+- [오피셜] "승격 실패, 모두에게 죄송"...김도균 감독, 자필 편지와 함께... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700709
+- 교체 투입 9분 만에 2골...오현규, 2 경기 연속 '멀티골' (ytn.co.kr) https://www.ytn.co.kr/_ln/0107_202612150903238516
+- '밀라노 2관왕' 피겨 리우, AP 선정 '올해의 여자 선수' (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008893132&plink=ORI&cooper=NAVER
+- 오현규 두 경기 연속 멀티골… 대표팀 세대교체 시계 더 빨라진다 (seoul.co.kr) https://www.seoul.co.kr/news/sport/soccer/soccer-global/2026/12/15/20261215500015?wlog_tag3=naver
+- '46세에 득남' 한다감, 출산 3주 만에 무려 7kg 감량…산후 관리 비법 뭐... (tenasia.co.kr) https://www.tenasia.co.kr/article/2026121598644
+- "항상 포디움에 오르는 선수가 되고파" 첫 홀드 잡은 지 1년 만에 세계 ... (sportschosun.com) https://www.sportschosun.com/sports-news/2026-12-14/202612140100084590006540
+- 美직장폐쇄에 멕시코 '특별 엔트리' 움직임→이정후·김하성·김혜성·송... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/15/2026121508062850109
+- '7번' 이강인 에게 물려줬지만…여전히 그리즈만이 그리운 아틀레티코 "... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700702
+- “조기 달성 ‘천하장사 꿈’ 두세 번은 더 해봐야죠!” (sports.khan.co.kr) https://sports.khan.co.kr/article/202612150900006?pt=nv
+- [AI프리뷰] 15일 KOVO 한국도로공사-현대건설전…모마의 도로공사 vs 조... (newspim.com) https://www.newspim.com/news/view/20261214001106
+- [AI프리뷰] 15일 KOVO 천안 현대캐피탈-우리카드전, 허수봉·레오의 현대... (newspim.com) https://www.newspim.com/news/view/20261214001083
+- [AI프리뷰] 15일 KBL 서울 SK-수원 KT전, '39점 폭발' 배스 SK전 원정 7연... (newspim.com) https://www.newspim.com/news/view/20261214001066
+- 1000억 돈 잔치 뒤편의 400만 달러 족쇄… 네일 '페이컷'이 던진 KBO 외인... (fnnews.com) https://www.fnnews.com/news/202612150853594257
+- 무려 7조 원 쏟아붓고도 파산…결국 258억 원 못 받은 한국 골프 선수 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183279
+- 음성군, 질병관리청장 표창 4관왕··· 생애주기별 맞춤형 보건행정 성... (bzeronews.com) https://www.bzeronews.com/news/articleView.html?idxno=826810
+- 교체 투입 21분 소화→2슈팅 2골! '원샷원킬' 오현규, 평점 8.5점+MOM 등극... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102310
+- 오현규, 2 경기 연속 멀티골 폭발…베식타시 3-1 승리 견인 (mediafine.co.kr) https://www.mediafine.co.kr/news/articleView.html?idxno=96965

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:08:41.498088+09:00",
+ "updated": "2026-12-15T09:10:50.569956+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -46,13 +46,19 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 28,
+   "count": 29,
    "angles": [
     "에 좋은",
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "독감 입원환자 7년 만에 최다…10명 중 7명은 65세 이상",
+     "link": "https://www.ikunkang.com/news/articleView.html?idxno=52006",
+     "t": "2026-12-15T08:48:00+09:00",
+     "by": "ikunkang.com"
+    },
     {
      "title": "독감 ·코로나 아닌 또 다른 바이러스 확산…손 소독제도 효과 제한적",
      "link": "https://www.radiokorea.com/news/article.php?uid=512503",
@@ -76,12 +82,6 @@
      "link": "https://www.domin.co.kr/news/articleView.html?idxno=1578748",
      "t": "2026-12-14T18:10:00+09:00",
      "by": "domin.co.kr"
-    },
-    {
-     "title": "독감 주간 입원 1,738명···2020년 1월 이후 가장 많아",
-     "link": "https://dgmbc.com/NewsArticle/878402",
-     "t": "2026-12-14T17:38:00+09:00",
-     "by": "dgmbc.com"
     }
    ]
   },
@@ -128,6 +128,48 @@
    ]
   },
   {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 14,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "치매 진단 3년 전부터 급성 신손상 위험 높아…진단 직후 2주간 대조군...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631544",
+     "t": "2026-12-15T08:40:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "치매 상병자 104만명 시대…경도인지장애 조기 관리, 치료 선택지는",
+     "link": "https://www.kukinews.com/article/view/kuk202612140101?mtm_campaign=naver",
+     "t": "2026-12-15T06:02:00+09:00",
+     "by": "kukinews.com"
+    },
+    {
+     "title": "건강해지려 매일 먹은 달걀이 '독' 된다?...치매·심장병 부르는 최악의...",
+     "link": "https://www.fnnews.com/news/202612141909497368",
+     "t": "2026-12-15T05:20:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "주 1회 요리하는 노인, 치매 위험 최대 67% 낮아 (연구)",
+     "link": "https://www.insight.co.kr/news/586088",
+     "t": "2026-12-14T17:40:00+09:00",
+     "by": "insight.co.kr"
+    },
+    {
+     "title": "요리 못하는 사람일수록 주목…주 1회 '이것' 했더니 치매 위험 67% '뚝'...",
+     "link": "https://www.imaeil.com/page/view/2026121408174077926",
+     "t": "2026-12-14T12:24:00+09:00",
+     "by": "imaeil.com"
+    }
+   ]
+  },
+  {
    "name": "다이어트",
    "kind": "운동·생활",
    "count": 13,
@@ -169,57 +211,21 @@
    ]
   },
   {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 13,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "치매 상병자 104만명 시대…경도인지장애 조기 관리, 치료 선택지는",
-     "link": "https://www.kukinews.com/article/view/kuk202612140101?mtm_campaign=naver",
-     "t": "2026-12-15T06:02:00+09:00",
-     "by": "kukinews.com"
-    },
-    {
-     "title": "건강해지려 매일 먹은 달걀이 '독' 된다?...치매·심장병 부르는 최악의...",
-     "link": "https://www.fnnews.com/news/202612141909497368",
-     "t": "2026-12-15T05:20:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "주 1회 요리하는 노인, 치매 위험 최대 67% 낮아 (연구)",
-     "link": "https://www.insight.co.kr/news/586088",
-     "t": "2026-12-14T17:40:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "요리 못하는 사람일수록 주목…주 1회 '이것' 했더니 치매 위험 67% '뚝'...",
-     "link": "https://www.imaeil.com/page/view/2026121408174077926",
-     "t": "2026-12-14T12:24:00+09:00",
-     "by": "imaeil.com"
-    },
-    {
-     "title": "하루 4분30초 격하게 움직이면 ‘치매 위험’ 50% ‘뚝’ [ 건강 +]",
-     "link": "https://www.segye.com/newsView/20261213507810?OutUrl=naver",
-     "t": "2026-12-13T21:02:00+09:00",
-     "by": "segye.com"
-    }
-   ]
-  },
-  {
    "name": "단백질",
    "kind": "영양제",
-   "count": 12,
+   "count": 13,
    "angles": [
     "먹는 법",
     "효능",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "남양유업 테이크핏, 겨울 간식과 만났다...단백질 더한 이색 레시피 공...",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=144115",
+     "t": "2026-12-15T08:34:00+09:00",
+     "by": "popcornnews.net"
+    },
     {
      "title": "피스타치오 vs 땅콩, 단백질·식이섬유 승자는?",
      "link": "http://www.joseilbo.com/news/news_read.php?uid=581792&class=27&grp=",
@@ -243,12 +249,6 @@
      "link": "https://www.kyeonggi.com/article/20261214580030",
      "t": "2026-12-14T13:02:00+09:00",
      "by": "kyeonggi.com"
-    },
-    {
-     "title": "소진 “즐겨 먹는다” 밝힌 ‘파스타’… 단백질은 많고 혈당 지수 낮다",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121400938.html",
-     "t": "2026-12-14T11:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -788,6 +788,80 @@
    ]
   },
   {
+   "name": "코로나",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "코로나19 감염 후 자가면역성 류마티스질환 발생 위험 1.95배 높아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631537",
+     "t": "2026-12-15T08:36:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "독감 ·코로나 아닌 또 다른 바이러스 확산…손 소독제도 효과 제한적",
+     "link": "https://www.radiokorea.com/news/article.php?uid=512503",
+     "t": "2026-12-14T21:40:00+09:00",
+     "by": "radiokorea.com"
+    },
+    {
+     "title": "[사설] 독감·코로나 유행 속에 백신 부족이라니",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044060",
+     "t": "2026-12-14T19:00:00+09:00",
+     "by": "kihoilbo.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "고구마",
+   "kind": "식품·제철",
+   "count": 2,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "효능",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "겨울철 투석환자 간식, 고구마와 제철 과일 섭취 시 주의할 점은?",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145514",
+     "t": "2026-12-15T09:00:00+09:00",
+     "by": "medisobizanews.com"
+    },
+    {
+     "title": "고구마, 다이어트 뿐 아니라 고혈압·지방간도 예방효과",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612141212055587",
+     "t": "2026-12-14T12:12:00+09:00",
+     "by": "ytn.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "마그네슘",
+   "kind": "영양제",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "닥터루템, ‘이시형 박사의 인생 마그네슘 영양제’ 출시 6개월 만에 1,...",
+     "link": "https://www.dt.co.kr/article/12100174?ref=naver",
+     "t": "2026-12-15T09:00:00+09:00",
+     "by": "dt.co.kr"
+    },
+    {
+     "title": "닥터루템, ‘이시형 박사의 인생 마그네슘 영양제’ 누적 판매 1000만 병...",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612110034",
+     "t": "2026-12-13T09:02:00+09:00",
+     "by": "sentv.co.kr"
+    }
+   ]
+  },
+  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 2,
@@ -824,28 +898,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631163",
      "t": "2026-12-12T11:24:00+09:00",
      "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "코로나",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "독감 ·코로나 아닌 또 다른 바이러스 확산…손 소독제도 효과 제한적",
-     "link": "https://www.radiokorea.com/news/article.php?uid=512503",
-     "t": "2026-12-14T21:40:00+09:00",
-     "by": "radiokorea.com"
-    },
-    {
-     "title": "[사설] 독감·코로나 유행 속에 백신 부족이라니",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044060",
-     "t": "2026-12-14T19:00:00+09:00",
-     "by": "kihoilbo.co.kr"
     }
    ]
   },
@@ -918,23 +970,6 @@
    ]
   },
   {
-   "name": "고구마",
-   "kind": "식품·제철",
-   "count": 1,
-   "angles": [
-    "효능",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "고구마, 다이어트 뿐 아니라 고혈압·지방간도 예방효과",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612141212055587",
-     "t": "2026-12-14T12:12:00+09:00",
-     "by": "ytn.co.kr"
-    }
-   ]
-  },
-  {
    "name": "관절염",
    "kind": "질환·증상",
    "count": 1,
@@ -947,20 +982,6 @@
      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97530",
      "t": "2026-12-14T10:08:00+09:00",
      "by": "thefairnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "노로바이러스",
-   "kind": "질환·증상",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "[건강꿀팁] 겨울 '노로바이러스' 구토 설사 탈수 증상과 진료 기준",
-     "link": "https://www.wikitree.co.kr/articles/1183250",
-     "t": "2026-12-15T07:14:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   }

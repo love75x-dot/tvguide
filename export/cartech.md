@@ -1,30 +1,30 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-15 08:08 (한국 시간)
+갱신: 2026-12-15 09:10 (한국 시간)
 ## 지금 자동차 이슈
-1. **전기차** (언론사 94곳)
-   - "승용차에 쏠린 전기차 보조금 화물차로 돌려야" http://www.e2news.com/news/articleView.html?idxno=337113
-   - "향후 2~3년, 전기차 골든타임"…산업부·현대차·KAMA '맞손' https://www.itbiznews.com/news/articleView.html?idxno=234748
-   - [현장] 전기차 130만대 눈앞…정부 3개 부처 머리 맞댄 이유 https://www.news2day.co.kr/article/20261215500009
-2. **G20 위대하게** (언론사 16곳)
+1. **전기차** (언론사 93곳)
+   - 수입 전기차 구매자 10명 중 8명 "다음 차도 전기차" https://www.ajunews.com/view/20261215085835905
+   - 수입 전기차 구매자 10명 중 8명 “다음 차도 전기차 ” [여車저車] https://biz.heraldcorp.com/article/10969457?ref=naver
+   - 수입 전기차 구입자 79% “다음에도 전기차 살 것” https://www.sedaily.com/article/20126686?ref=naver
+2. **인증 중고차** (언론사 20곳)
+   - 르노코리아 , 공식 인증 중고차 브랜드 '리뉴' 출범하며 중고차 사업 본... https://www.pinpointnews.co.kr/news/articleView.html?idxno=514140
+   - "중고차도 르노 가 직접 보증"… 르노코리아 , 인증 중고차 시장 출사표 https://www.newsquest.co.kr/news/articleView.html?idxno=307094
+   - 르노코리아 , 인증 중고차 사업 '리뉴' 출범 http://autotimes.co.kr/detail.php?number=690372&thread=27
+3. **G20 위대하게** (언론사 16곳)
    - 李대통령 "G20을 다시 위대하게"…트럼프 "베리 나이스" 화답 (종합) https://view.asiae.co.kr/article/2026121507310862222
    - 李대통령 "G20을 다시 위대하게"…반도체·AI 투자 확대 제시 https://www.straightnews.co.kr/news/articleView.html?idxno=317690
    - 이 대통령 "2028년 의장국으로 'G20 다시 위대하게'"…AI 규제 완화 기조... https://www.ddaily.co.kr/page/view/2026121506440160632
-3. **투자** (언론사 27곳)
+4. **투자** (언론사 25곳)
    - 李대통령 "3대 메가프로젝트에 과감히 투자" G20 회의서 기술혁신 통한... http://www.smedaily.co.kr/news/articleView.html?idxno=367511
    - 이 대통령 “3대 메가프로젝트 과감히 투자…신산업 도전 문턱 낮춰야” https://www.viva100.com/article/20261215500044
    - 李 대통령, G20서 "투자와 혁신 추진, 도전 문턱 낮춰야" https://www.daejonilbo.com/news/articleView.html?idxno=2320740
-4. **자율주행** (언론사 22곳)
-   - 리비안 최고경영자, 5년 내 자율주행 이 차량 구매 기준 좌우 예고 https://www.g-enews.com/view.php?ud=2026121507285580942bd56fbc3c_1
-   - 반도체부터 자율주행 까지 전주기 인프라 속속···‘인재·기업 선순환... http://www.mdilbo.com/detail/0kIA7d/761399
-   - 테슬라 시총 1조4331억달러…자율주행이 다음 성장동력 될까 https://www.pinpointnews.co.kr/news/articleView.html?idxno=514081
-5. **트럼프** (언론사 20곳)
-   - 中 관세 휴전 연장 즉답 피한 트럼프...긴장 다시 고조되나[이태규의 워... https://www.sedaily.com/article/20126654?ref=naver
-   - 李대통령 "G20을 다시 위대하게"…트럼프 "베리 나이스" 화답 (종합) https://view.asiae.co.kr/article/2026121507310862222
-   - 다카이치의 ‘뒤끝?’…시진핑 면전에서 트럼프 편들며 中 비판 https://www.munhwa.com/article/11638685?ref=naver
-6. **로봇** (언론사 20곳)
-   - [만나봤더니] 우선범 네오오토 연구소장 "로봇 관절 핵심은 기어"…투트... https://dealsite.co.kr/articles/173813
-   - 한국AX산업협회, ‘로봇 산업전문인력 AI역량강화’ 지원사업 마무리 https://www.donga.com/news/Economy/article/all/20261214/135194749/1
-   - 로봇부터 배터리까지…CES 2027 'K피지컬 AI' 공급망 보인다 https://www.digitaltoday.co.kr/news/articleView.html?idxno=722446
+5. **자율주행** (언론사 20곳)
+   - 카카오모빌리티, 엔비디아 주최 자율주행 AI 대회 1위 https://www.fnnews.com/news/202612150857544527
+   - 카카오모빌리티, 엔비디아 자율주행 AI 챌린지 우승 https://www.edaily.co.kr/News/Read?newsId=02020486645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 카카오모빌리티, '뉴립스 2026' 연계 자율주행 AI 챌린지 우승 http://www.worktoday.co.kr/news/articleView.html?idxno=93782
+6. **구조적 저성장** (언론사 12곳)
+   - 李 “기술 혁신, 세계 경제 구조적 저성장 반전시킬 열쇠” https://biz.chosun.com/policy/politics/president_office/2026/12/15/PMPFWZXPTFFSRBTTQFJN4PTTOU/?utm_source=naver&utm_medium=original&utm_campaign=biz
+   - 李 "AI 넘어 SI 기술혁신, 구조적 저성장 반전 열쇠" http://www.inews24.com/view/2037332
+   - 李대통령 "기술혁신으로 구조적 저성장 돌파…G20과 새 성장동력 모색" https://www.youthdaily.co.kr/news/article.html?no=231200
 
 ## 지금 화제인 차
 - **넥쏘** 기사 6건
@@ -42,7 +42,7 @@
 - 렉스턴: out 2026-12-10 — 내달 출시 '렉스턴 PHEV'…KGM '택갈이' 시선에 기술로 답했다
 
 ## 지금 오토바이 이슈
-1. **오토바** (언론사 20곳)
+1. **오토바** (언론사 19곳)
    - "불법 배달 아니냐" 외국인 기사 오토바이 붙잡은 배달원[사건실화] https://www.fnnews.com/news/202612141543479302
    - ' 오토바이 출입 제한' 청담르엘, 정문에 경비 초소까지 세웠다 [어떻게... https://www.fnnews.com/news/202612150632140998
    - ' 오토바이 제한' 청담르엘, 배달 기사들 출입 '통제' 초소까지 설치했다 https://www.news1.kr/society/general-society/6385708
@@ -52,71 +52,71 @@
    - 배민-세스코, 배달통 위생 키트 개발…라이더 500명 선정 무상 지원 https://hbnpress.com/news/view/1065594515498606
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 56곳)
-   - 금감원, '디지털금융보안국' 신설 추진…AI 해킹· 보안 취약점 전담 https://www.etnews.com/20261215000024
-   - 고삐 풀린 AI 해킹…美 NASA 등 80곳 덮쳤다 http://www.choicenews.co.kr/news/articleView.html?idxno=174028
-   - 메타 페이스북·인스타 3시간 반 장애, 해킹 아닌 내부 시스템 문제…광... https://www.wikitree.co.kr/articles/1183262
-2. **개인정보 유출** (언론사 26곳)
-   - 한미약품 해킹 으로 개인정보 유출 …주민등록번호·계좌번호·건강 및 의... https://www.dailysecu.com/news/articleView.html?idxno=210239
-   - 한미약품그룹 해킹 파문…고객·주주·임직원 개인정보 유출 https://www.medipana.com/news/articleView.html?idxno=424126
-   - 법무부마저 해킹 에 뚫렸다…외국인 1만2000명 개인정보 유출 https://www.geconomy.co.kr/news/article.html?no=326924
-3. **모두** (언론사 42곳)
-   - "노타, '모두의 AI ' 이후 수주 기대감 전망…목표가↑"-NH https://www.hankyung.com/article/2026121598166
-   - [키-리포트] NH "노타, 모두의 AI 로 알려질 경쟁력" http://www.newsdream.kr/news/articleView.html?idxno=124358
-   - [이슈 분석] '모두의 AI ' 시대 개막… 대국민 AI 실험, 관건은 '완결성과... https://www.nbntv.co.kr/news/articleView.html?idxno=4029006
-4. **법무부 전자여행허** (언론사 21곳)
-   - 법무부 ‘전자여행허가’ 신청 외국인 개인정보 유출 https://www.kmib.co.kr/article/20261214501942
-   - ‘이번엔 외국인’…법무부 ‘전자여행허가’ 홈페이지서 개인정보 유... https://www.seoul.co.kr/news/society/2026/12/14/20261214500295?wlog_tag3=naver
-   - 개인정보 또 털렸다…이번엔 법무부 ‘전자여행허가’ 사이트 https://www.khan.co.kr/article/202612142149005
-5. **보안** (언론사 26곳)
-   - 금감원, '디지털금융보안국' 신설 추진…AI 해킹· 보안 취약점 전담 https://www.etnews.com/20261215000024
-   - 집 주소에 공동현관 비번까지 '줄줄'…유통가 보안 '빨간불' https://www.cstimes.com/news/articleView.html?idxno=731868
-   - 월가 덮친 ‘AI 해킹 공포’…은행·연금 뚫리자 보안 비용 ‘눈덩이’ https://www.g-enews.com/view.php?ud=202612150744498822e250e8e188_1
-6. **에이전트** (언론사 20곳)
-   - 구글, AI '제미나이 에이전트' 무료 출시 …韓 포함 4개국 먼저 https://www.news1.kr/it-science/internet-platform/6386718
-   - 안방까지 들어온 글로벌 AI 비서..구글, 국내서 ‘제미나이 에이전트’... https://kpenews.com/View.aspx?No=4358366
-   - 구글, 오픈 AI ·메타 이어 에이전트 출시 …'모두의 AI ' 공개일 상륙 https://www.etnews.com/20261215000018
+1. **해킹** (언론사 52곳)
+   - 러, 성탄절 앞 '6일 휴전' 발표…AI 해킹에 뚫린 NASA·핵 연구시설 http://www.yonhapnewstv.co.kr/news/MYH20261215090834LUj
+   - "NASA·에너지부 등 美정부기관 80여곳 AI 해킹…MS 취약점 악용" https://www.newspim.com/news/view/20261215000173
+   - 금감원, 잇단 해킹에 ‘디지털금융 보안 국’ 신설 추진 https://www.sentv.co.kr/article/view/sentv202612150014
+2. **모두** (언론사 41곳)
+   - 노타 '모두의 AI '로 경쟁력 입증…NH證 "목표가 2만2000원" https://www.newsworks.co.kr/news/articleView.html?idxno=906700
+   - 약국 찾고 기차표 예매하고…'모두의 AI ' 오늘 출시 https://news.jtbc.co.kr/article/NB12332985?influxDiv=NAVER
+   - KT, '모두의 AI ' 서비스 '이음큐브' 출시 … AI 대중화 나선다 http://www.econonews.co.kr/news/articleView.html?idxno=448648
+3. **보안** (언론사 36곳)
+   - 시드 투자 스타트업에서 전략적 보안 동반자로…팀네이버, AI 보안 기업... https://www.thefairnews.co.kr/news/articleView.html?idxno=97656
+   - 클라우드 보안 경각심 확산… 이노테나, '데이터 중심 보안'으로 인프라... https://www.edaily.co.kr/News/Read?newsId=02079526645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 하나證 "삼성SDS, AI발 보안 투자 확대 수혜…목표가 10.3%↑" https://www.news1.kr/finance/general-stock/6386783
+4. **개인정보 유출** (언론사 18곳)
+   - 제주도시가스 " 개인정보 유출 가능성…고객별 확인 어려워" https://www.newsis.com/view/NISX20261215_0003908995
+   - 한미약품그룹 해킹 , 고객·주주·임직원 개인정보 유출 http://www.whitepaper.co.kr/news/articleView.html?idxno=269740
+   - 온라인팜도 개인정보 유출 …한미사이언스 동일 시스템 https://new.dailypharm.com/user/news/345723?REFERER=NP
+5. **에이전트** (언론사 23곳)
+   - 구글, 무료 AI 에이전트 한국 출시 …오픈 AI ·앤트로픽에 맞불 https://www.joongangenews.com/news/articleView.html?idxno=571112
+   - 구글, 개인용 '제미나이 에이전트' 국내 출시 ···글로벌 격전지 된 韓 https://www.seoulfn.com/news/articleView.html?idxno=645796
+   - 구글 "개인용 AI 에이전트 무료로 푼다"…메타·오픈 AI 와 경쟁 https://www.itbiznews.com/news/articleView.html?idxno=234751
+6. **삼성전자** (언론사 18곳)
+   - 입사하고픈 기업 1위 '삼성전자'...하이닉스·현대차 순 https://zdnet.co.kr/view/?no=20261215084609
+   - 삼성전자, TV 접근성 개선 성과 인정…‘2026 가디 어워즈’ 수상 https://www.etoday.co.kr/news/view/2660818
+   - 삼성전자, '2026 올해의 기업' 첫 1위…SK하이닉스와 반도체 투톱 https://www.newsian.co.kr/news/articleView.html?idxno=103224
 
 ## 최근 자동차·오토바이 소식
-- [디깅노트] 기약 없는 FSD, 등잔 밑 어두운 국토부 (bloter.net) https://www.bloter.net/news/articleView.html?idxno=681228
-- 李대통령 "3대 메가프로젝트에 과감히 투자" G20 회의서 기술혁신 통한... (smedaily.co.kr) http://www.smedaily.co.kr/news/articleView.html?idxno=367511
-- 이 대통령 “3대 메가프로젝트 과감히 투자…신산업 도전 문턱 낮춰야” (viva100.com) https://www.viva100.com/article/20261215500044
-- "승용차에 쏠린 전기차 보조금 화물차로 돌려야" (e2news.com) http://www.e2news.com/news/articleView.html?idxno=337113
-- [중국 비즈니스 트렌드&동향] 담보 대신 토큰 사용량 보는 대출, 베이징... (platum.kr) https://platum.kr/archives/301001
-- 美中 정상회담 앞두고 반도체-희토류 파워 게임 다시 주목 (inews24.com) http://www.inews24.com/view/2037310
-- 中 관세 휴전 연장 즉답 피한 트럼프...긴장 다시 고조되나[이태규의 워... (sedaily.com) https://www.sedaily.com/article/20126654?ref=naver
-- [핀포인트] [포티투닷] 송창현 독립…현대차와 피지컬 AI 사업 맞불 (dealsitetv.com) https://news.dealsitetv.com/articles/179790
-- [만나봤더니] 우선범 네오오토 연구소장 "로봇 관절 핵심은 기어"…투트... (dealsite.co.kr) https://dealsite.co.kr/articles/173813
-- [삼성vsLG 로봇 전쟁] 가정·산업·상업 3각축 전략…휴머노이드 승부처 (dealsitetv.com) https://news.dealsitetv.com/articles/179867
-- 한국AX산업협회, ‘로봇 산업전문인력 AI역량강화’ 지원사업 마무리 (donga.com) https://www.donga.com/news/Economy/article/all/20261214/135194749/1
-- [TECH한주]"라이다부터 위성통신까지 AIDV 감각을 깨우다…융·복합 전장... (epnc.co.kr) https://www.epnc.co.kr/news/articleView.html?idxno=411128
-- "불법 배달 아니냐" 외국인 기사 오토바이 붙잡은 배달원[사건실화] (fnnews.com) https://www.fnnews.com/news/202612141543479302
-- "향후 2~3년, 전기차 골든타임"…산업부·현대차·KAMA '맞손' (itbiznews.com) https://www.itbiznews.com/news/articleView.html?idxno=234748
-- 로봇부터 배터리까지…CES 2027 'K피지컬 AI' 공급망 보인다 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=722446
-- 한국AX산업협회, 로봇·AI 전문인력 106명 양성… 교육 목표 초과 달성 (digitalchosun.dizzo.com) http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/14/2026121480105.html
-- SK증권 "아우토크립트, 로봇 해킹 위협에 '피지컬 AI 보안 대표' 수혜주... (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=144103
-- 李 대통령, G20서 "투자와 혁신 추진, 도전 문턱 낮춰야" (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2320740
-- 운전석 텅 빈 상암 무인택시, 오늘 오후 2시부터 공짜로 탄다 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3782039
-- 12월 15일 오늘의뉴스 아침 브리핑 - G20 관세 충돌에서 기업 자금난까지 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16300996
+- 수입 전기차 구매자 10명 중 8명 "다음 차도 전기차" (ajunews.com) https://www.ajunews.com/view/20261215085835905
+- 차봇, 'AI 카파인더' 출시 … 신차 추천부터 할부·리스·렌트 비교 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=789852
+- 수입 전기차 구매자 10명 중 8명 “다음 차도 전기차 ” [여車저車] (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10969457?ref=naver
+- 70대 운전자 숨지고 초등생 2명 중경상…평창 초등학교서 벌어진 사고 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183268
+- 수입 전기차 구입자 79% “다음에도 전기차 살 것” (sedaily.com) https://www.sedaily.com/article/20126686?ref=naver
+- 르노코리아 , 공식 인증 중고차 브랜드 '리뉴' 출범하며 중고차 사업 본... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514140
+- 수입 전기차 구매자 79% “다음 차도 전기차 ”…충성도 상승 (etoday.co.kr) https://www.etoday.co.kr/news/view/2660865
+- 수입 전기차 , '신기술'로 소비자 잡았다…79% 전기차 재구매 의향 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5095122
+- 카카오모빌리티, 엔비디아 주최 자율주행 AI 대회 1위 (fnnews.com) https://www.fnnews.com/news/202612150857544527
+- "중고차도 르노 가 직접 보증"… 르노코리아 , 인증 중고차 시장 출사표 (newsquest.co.kr) https://www.newsquest.co.kr/news/articleView.html?idxno=307094
+- 李대통령 "AI 넘어 SI로 진화하는 기술..글로벌 AI기본사회 실현" (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=894056
+- 르노코리아 , 인증 중고차 사업 '리뉴' 출범 (autotimes.co.kr) http://autotimes.co.kr/detail.php?number=690372&thread=27
+- 르노코리아 , 인증 중고차 '리뉴' 출범 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1435455
+- 한국AX산업협회, 로봇·AI 실무 인재 양성 목표 초과 달성… 현장 투입형... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02050006645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- "할부·리스·렌트 뭐가 유리할까"…차봇, AI로 신차 구매 돕는다 (news1.kr) https://www.news1.kr/industry/auto-industry/6386885
+- 한국AX산업협회, '로봇·AI 실무형 인재 양성' 목표 인원 초과 달성 (dailian.co.kr) https://www.dailian.co.kr/news/view/1726968/?sc=Naver
+- 르노코리아 , 인증 중고차 '리뉴' 출범…잔존가치 방어 주목 (ajunews.com) https://www.ajunews.com/view/20261215085416885
+- 전남광주통합특별시, GGM 미래 성장 청사진 마련…제2의 광주형 일자리... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2031026
+- 페로타임즈 손바닥뉴스 12월15일(화) (ferrotimes.com) http://www.ferrotimes.com/news/articleView.html?idxno=52081
+- 산업부-현대차, 전기차 경쟁력 강화…부품기업 신산업 전환 지원 (ferrotimes.com) http://www.ferrotimes.com/news/articleView.html?idxno=52072
 
 ## 최근 IT 소식
-- 금감원, '디지털금융보안국' 신설 추진…AI 해킹· 보안 취약점 전담 (etnews.com) https://www.etnews.com/20261215000024
-- 고삐 풀린 AI 해킹…美 NASA 등 80곳 덮쳤다 (choicenews.co.kr) http://www.choicenews.co.kr/news/articleView.html?idxno=174028
-- 메타 페이스북·인스타 3시간 반 장애, 해킹 아닌 내부 시스템 문제…광... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183262
-- 트럼프 "中에 반도체 안 팔면, 곧 스스로 더 잘 만들 것" (newsroad.co.kr) http://www.newsroad.co.kr/news/articleView.html?idxno=69525
-- 역대급 실적 앞둔 美 마이크론, ‘메모리 가격 고점론’·‘中 CXMT 거센... (g-enews.com) https://www.g-enews.com/view.php?ud=2026121508060344280c8c1c064d_1
-- [투데이 라인업] '내란 혐의' 한덕수 전 총리 파기환송심 시작 / '여고생... (mbn.co.kr) http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5236398
-- "노타, '모두의 AI ' 이후 수주 기대감 전망…목표가↑"-NH (hankyung.com) https://www.hankyung.com/article/2026121598166
-- [산업의 미래를 비추다, 디스플레이①] 올해 주춤한 K-디스플레이…삼성... (wolyo.co.kr) https://www.wolyo.co.kr/news/articleView.html?idxno=322077
-- [중국 비즈니스 트렌드&동향] 담보 대신 토큰 사용량 보는 대출, 베이징... (platum.kr) https://platum.kr/archives/301001
-- 플랜비보험, 홈페이지 첫 화면 개편…AI 보험 진단 서비스 소개 추가 (gosiweek.com) https://www.gosiweek.com/article/1065576754905583
-- 삼성 702L 냉장고·LG 로봇 얼굴…CES 신제품 공개 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=731856
-- 엔비디아 19개월 만에 최저…오라클 실적이 AI 주 살릴까[뉴스새벽배송] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01826966645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- [키-리포트] NH "노타, 모두의 AI 로 알려질 경쟁력" (newsdream.kr) http://www.newsdream.kr/news/articleView.html?idxno=124358
-- 집 주소에 공동현관 비번까지 '줄줄'…유통가 보안 '빨간불' (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=731868
-- 구글, AI '제미나이 에이전트' 무료 출시 …韓 포함 4개국 먼저 (news1.kr) https://www.news1.kr/it-science/internet-platform/6386718
-- 한미약품 해킹 으로 개인정보 유출 …주민등록번호·계좌번호·건강 및 의... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210239
-- 로봇부터 배터리까지…CES 2027 'K피지컬 AI' 공급망 보인다 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=722446
-- [이슈 분석] '모두의 AI ' 시대 개막… 대국민 AI 실험, 관건은 '완결성과... (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029006
-- [GAM]'클로드 효과' 입증한 인튜이트 ① 'SaaS 종말론' 공포 뚫고 반전 (newspim.com) https://www.newspim.com/news/view/20261214000726
-- "향후 2~3년, 전기차 골든타임"…산업부·현대차·KAMA '맞손' (itbiznews.com) https://www.itbiznews.com/news/articleView.html?idxno=234748
+- 제네시스네스트, 내부 구축형 기업용 AI 지식 솔루션 ‘앤서픽’ 출시 (economist.co.kr) https://economist.co.kr/article/view/ecn202612150001
+- 노타 '모두의 AI '로 경쟁력 입증…NH證 "목표가 2만2000원" (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=906700
+- 약국 찾고 기차표 예매하고…'모두의 AI ' 오늘 출시 (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12332985?influxDiv=NAVER
+- [디지털포스트 모닝픽] 키보드·마우스 버릴 판... 스카이다이브, 음성... (ilovepc.co.kr) https://www.ilovepc.co.kr/news/articleView.html?idxno=61689
+- 차봇, ' AI 카파인더' 출시 …신차 추천부터 할부·리스·렌트 비교 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=789852
+- KT, '모두의 AI ' 서비스 '이음큐브' 출시 … AI 대중화 나선다 (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=448648
+- TV 보다가 묻고 전화로도 대화…KT, 전 국민 AI '이음큐브' 출시 (newsis.com) https://www.newsis.com/view/NISX20261215_0003908961
+- 제주도시가스 " 개인정보 유출 가능성…고객별 확인 어려워" (newsis.com) https://www.newsis.com/view/NISX20261215_0003908995
+- 러, 성탄절 앞 '6일 휴전' 발표…AI 해킹에 뚫린 NASA·핵 연구시설 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261215090834LUj
+- "NASA·에너지부 등 美정부기관 80여곳 AI 해킹…MS 취약점 악용" (newspim.com) https://www.newspim.com/news/view/20261215000173
+- 전화·예약·민원까지 척척…국민 비서 ‘모두의 AI ’ 오늘 10시 출격 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612150034
+- 시드 투자 스타트업에서 전략적 보안 동반자로…팀네이버, AI 보안 기업... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=97656
+- 한화비전, 국내 협력사 73곳과 ‘파트너스 데이’ 개최…동반 성장 강화 (dailian.co.kr) https://www.dailian.co.kr/news/view/1727330/?sc=Naver
+- 배터와이, 협업형 업무용 AI 서비스 '마루온 AI ' 공개 및 도입 지원 프로... (newspim.com) https://www.newspim.com/news/view/20261215000205
+- 클라우드 보안 경각심 확산… 이노테나, '데이터 중심 보안'으로 인프라... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02079526645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 전자화폐 선구자 '데이비드 차움', 비트코인 양자 대응책 공개…방법은... (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=722492
+- 위축되는 B2B PC 시장에서 점유율 키우는 애플 맥 (itworld.co.kr) https://www.itworld.co.kr/article/4260684/위축되는-b2b-pc-시장에서-점유율-키우는-애플-맥.html
+- 하나證 "삼성SDS, AI발 보안 투자 확대 수혜…목표가 10.3%↑" (news1.kr) https://www.news1.kr/finance/general-stock/6386783
+- 이재명 대통령, '모두의 AI '…"인공지능은 가까이, 기회는 모두에게" (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=636260
+- 방송 자막 제작 60분에서 5분으로…CJ온스타일, 기업혁신대상 국무총리... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514139

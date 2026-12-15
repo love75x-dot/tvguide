@@ -1,78 +1,80 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-15 15:10 (한국 시간)
+갱신: 2026-12-15 16:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 48곳)
-   - GTX-C, 경기 동두천까지 연장 요구 https://www.incheonilbo.com/news/articleView.html?idxno=1339422
-   - 김학홍 문경시장 '점촌 도심 철도 교량화' 국토부에 건의 https://www.cnbnews.com/news/articleView.html?idxno=1028284
-   - 대구 서구 평리동에 새 도로 ...3854가구 통행 편의 https://www.cnbnews.com/news/articleView.html?idxno=1028358
-2. **부동산 호재** (언론사 21곳)
-   - 고척동 253번지 일대, 이달 23일 재개발 시공자 현설 https://www.arunews.com/news/articleView.html?idxno=70812
-   - 청주종합사격장 370억 들여 재건축 …국제대회 유치 발판 https://www.jbnews.com/news/articleView.html?idxno=1518393
-   - 신도시 가 가린 지방소멸… 도청 이전 10년, 두 개의 예천 https://www.imaeil.com/page/view/2026121511540904670
+1. **도로·교통·철도 호재** (언론사 43곳)
+   - 천안·아산 등 5개 시·정치권 '원팀' 뭉쳤다 "GTX-C 남부연장 동시 개통... https://www.gukjenews.com/news/articleView.html?idxno=3782300
+   - 아산시, GTX -C 남부 연장 본선 동시 개통·국비 지원 촉구 https://daily.hankooki.com/news/articleView.html?idxno=1435710
+   - "김포한강로 바로 탄다"…한강시네폴리스 관문 '풍곡IC' 30일 0시 개통 https://www.greened.kr/news/articleView.html?idxno=357580
+2. **부동산 호재** (언론사 14곳)
+   - IPARK현대산업개발, 9375억 신월7동 1구역 재개발 수주 https://www.fetv.co.kr/news/articleView.html?idxno=315406
+   - 재초환 부과 임박…전국 재건축 조합장들 청와대 앞 삭발 예고 https://www.ekn.kr/web/view.php?key=20261215026503592
+   - 1기신도시 재건축 첫 타자 산본 11구역, 경쟁 없이 'XI' 가닥 https://www.wikileaks-kr.org/news/articleView.html?idxno=196356
 3. **정책브리핑** (언론사 1곳)
    - [보도자료] 2026 청년친화도시 성과공유회 개최 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793858&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-15&endDate=2026-12-15&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 35곳)
-   - 한은, 에너지 대책이 소비자물가 0.8%p 낮춰…내년 상반기 전망은 2.8% https://www.jemin.com/news/articleView.html?idxno=852016
-   - 양주시, 저소득 3세대에 생활비 보조금 290만 원 지급…지난 10일 https://www.gukjenews.com/news/articleView.html?idxno=3782668
-   - 한은 "물가상승률 상당 기간 목표치 2% 상회…내년 수요측 압력 확대" https://www.nocutnews.co.kr/news/6622038?utm_source=naver&utm_medium=article&utm_campaign=20261215150114
-5. **한은** (언론사 30곳)
-   - 한은, 에너지 대책이 소비자물가 0.8%p 낮춰…내년 상반기 전망은 2.8% https://www.jemin.com/news/articleView.html?idxno=852016
-   - 한은, 물가목표 2% 유지…신현송 총재 "상당 기간 목표 웃돌 것" https://www.pointdaily.co.kr/news/articleView.html?idxno=330086
-   - 한은, 소비자 물가 2% 목표 유지…신현송 "목표 수렴 확신 때까지 대응" https://www.m-i.kr/news/articleView.html?idxno=2031295
-6. **국민연금** (언론사 16곳)
-   - 김성주 국민연금 이사장, 노후소득보장 강화·AI 혁신 추진 https://www.thefairnews.co.kr/news/articleView.html?idxno=97732
-   - 김성주 국민연금 이사장 “리밸런싱 논쟁 끝낼 때”…내년 AI·에너지 투... https://www.metroseoul.co.kr/article/20261215500735
-   - 국민연금 , 기금형 퇴직연금 참여 추진…김성주 "시장 혁신 이끌 것" http://www.hansbiz.co.kr/news/articleView.html?idxno=894364
-7. **아파트** (언론사 15곳)
-   - “무주택자, 지금이라도 사라” 6억대 영끌할 서울 아파트 5곳 https://www.joongang.co.kr/article/25487703
-   - 경기 아파트 값 상승률, 서울의 3.6배 ... 서울 집값은 4개월째 상승 둔화 http://www.queen.co.kr/news/articleView.html?idxno=467986
-   - 인천 효성동, '계양 서해그랑블 뉴어반'으로 새 아파트 수요 집중되나 http://www.newsroad.co.kr/news/articleView.html?idxno=69571
-8. **집값** (언론사 14곳)
-   - 소비·공급 모두 '찬바람'…집값 상승 기대 꺾이고 주택사업 전망도 악... https://www.mt.co.kr/estate/2026/12/15/2026121511471599721
-   - 서울 집값 부담에 '탈서울' 가속…GTX-C 덕정역 일대 분양 단지 주목 https://www.pinpointnews.co.kr/news/articleView.html?idxno=514321
-   - 대구경북 집값 동반 하락…대구 전·월세는 상승세 https://www.kbmaeil.com/article/20261215500492
-9. **수출** (언론사 14곳)
-   - 내년 한국 수출 18.6% 성장하지만…“미 관세·EU 역내산 우대 대비해야... https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102777
-   - AI발 반도체·선박 호조에 내년 수출 18.6% 뛴다…2년 연속 '1조 달러' 시... https://www.ajunews.com/view/20261214170847844
-   - 무협 “내년 수출 18.6% 증가 전망…2년 연속 1조 달러 달성” https://www.edaily.co.kr/News/Read?newsId=03473526645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-10. **목표** (언론사 14곳)
-   - 한은, 물가목표 2% 유지…신현송 총재 "상당 기간 목표 웃돌 것" https://www.pointdaily.co.kr/news/articleView.html?idxno=330086
-   - 한은, 소비자 물가 2% 목표 유지…신현송 "목표 수렴 확신 때까지 대응" https://www.m-i.kr/news/articleView.html?idxno=2031295
-   - 한은, 물가 목표 2% 상당 기간 상회 전망…내년 물가 압력 더 커지나 https://www.cbci.co.kr/news/articleView.html?idxno=636382
+4. **월급·생활 속 경제** (언론사 33곳)
+   - 수능 추가 복도감독관 101명 수당 지급 지연 http://www.samdailbo.com/news/articleView.html?idxno=273934
+   - 한은 "물가상승률, 당분간 2% 웃돌 것"…이유 보니 http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5236493
+   - 한은 중동발 비용에 반도체發 수요까지…물가 상당 기간 2% 상회 https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436728
+5. **국민연금** (언론사 21곳)
+   - 김성주 국민연금 이사장 "미래대응기금 일부 기금으로 편입…미래세대... https://www.fnnews.com/news/202612151539352179
+   - 김성주 이사장 “국민연금 리밸런싱 유예, 소모적 논쟁 끝낼 때” https://www.kukinews.com/article/view/kuk202612150134?mtm_campaign=naver
+   - 국민연금 , 기금형 퇴직연금 참여 구상…“공공기관 340곳부터 검토” https://www.asiatoday.co.kr/kn/view.php?key=20261215010006157
+6. **물가** (언론사 25곳)
+   - 한은, 물가목표 2% 유지…신현송 "물가 안정 확신 들 때까지 대응" http://www.newsfc.co.kr/news/articleView.html?idxno=83198
+   - 신현송 한은 총재 " 물가 상승 률 2% 목표 유지"...정부 지출, 선별·표적... https://www.g-enews.com/view.php?ud=202612151533241924bb91c46fcd_1
+   - 국제유가 급락에 11월 수입 물가 4.1% 하락 https://www.businesskorea.co.kr/news/articleView.html?idxno=283799
+7. **코스피** (언론사 21곳)
+   - 5000선 간신히 지킨 코스피 [포토] https://www.etoday.co.kr/news/view/2661227
+   - 코스피 , 외인 2.8조 매도에 5010선 후퇴 https://www.kfenews.co.kr/news/articleView.html?idxno=670065
+   - 코스피 , 2.4% 내린 5,010 마감…간신히 '5천피' 사수(종합) https://www.yna.co.kr/view/AKR20261215140351008?input=1195m
+8. **금리** (언론사 21곳)
+   - 금리 인상 멈춰도 차주 부담 커진다…변동형 주담대 1년 상승 1%p 육박 https://www.g-enews.com/view.php?ud=202612151517016428cd0bfacc1c_1
+   - [ 이슈 분석] 금리 인상에도 은행주 급락…수익성 기대보다 커진 건전성 ... https://www.pinpointnews.co.kr/news/articleView.html?idxno=514370
+   - 코픽스 3.74% 돌파에 주담대 금리 또 오른다…상단 연 6.45% https://www.jnilbo.com/news/articleView.html?idxno=90000093761
+9. **부담** (언론사 19곳)
+   - 금리 인상 멈춰도 차주 부담 커진다…변동형 주담대 1년 상승 1%p 육박 https://www.g-enews.com/view.php?ud=202612151517016428cd0bfacc1c_1
+   - 고유가 여파에 생필품값 줄인상…가공식품도 부담 https://www.mediaus.co.kr/news/articleView.html?idxno=319586
+   - 수익성 낮은 필수치료약, 생산 부담 덜어준다 … 퇴장방지의약품 피해구... https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550295.html
+10. **투자 지원금** (언론사 7곳)
+   - 삼성증권, 비대면 계좌 신규 개설 고객 대상 투자 지원금 이벤트 http://www.ftoday.co.kr/news/articleView.html?idxno=372104
+   - [증권UP+] 투자 지원금 부터 금융 인재 육성까지··· 증권업계 사업 다각... https://www.smartbizn.com/news/articleView.html?idxno=162542
+   - 삼성증권, 비대면 신규 계좌 개설 고객 대상 투자 지원금 이벤트 진행 https://www.s-journal.co.kr/news/articleView.html?idxno=46379
 
 ## 신청 마감 임박
+- 나주시, 으뜸마을 대상... 내년 노인일자리 4,737명 모집 (마감 2026-12-21) https://www.newsworker.co.kr/news/articleView.html?idxno=519860
 - "투자 지원금 2만원 즉시지급" 삼성증권, 12월31일까지 비대면 신규고객... (마감 2026-12-31) https://www.catchnews.kr/news/articleView.html?idxno=131723
 - 청주시, 생분해성 피복 필름 지원 사업 신청 접수 ⋯내년 1월 15일까지 (마감 2027-01-15) http://www.cctimes.kr/news/articleView.html?idxno=942312
+- 천만문화재단, 차세대 미술인재 발굴·육성 앞장 (마감 2027-01-18) http://amenews.kr/news/view.php?idx=69149
 - 천만문화재단, 차세대 미술인재 뽑는다… ‘2027 천만아트포영’ 공모 (마감 2027-01-18) https://www.seoul.co.kr/news/life/2026/12/15/20261215500113?wlog_tag3=naver
 
 ## 최근 24시간 소식
-- 완도군, 농어촌 기본소득 월 17만 원 내년 2월 첫 지급 (lghellovision.net) http://news.lghellovision.net/news/articleView.html?idxno=566073
-- 정부, ' 부동산 감독원' 설치 속도전…풀지 못한 '실효성·권한남용' 논란 (opinionnews.co.kr) http://www.opinionnews.co.kr/news/articleView.html?idxno=148381
-- 한은, 에너지 대책이 소비자물가 0.8%p 낮춰…내년 상반기 전망은 2.8% (jemin.com) https://www.jemin.com/news/articleView.html?idxno=852016
-- 한은, 물가목표 2% 유지…신현송 총재 "상당 기간 목표 웃돌 것" (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330086
-- 日 2026 올해의 음식 ‘배덕 구르메’ (cooknchefnews.com) https://cooknchefnews.com/news/view/1065586677321071
-- iM뱅크, 기업 해외송금 '현지통화송금' 서비스 출시…34개국 통화 직접... (queen.co.kr) http://www.queen.co.kr/news/articleView.html?idxno=467976
-- [금융권 이모저모]신한자산운용, 미국 AI 광통신 핵심 기업 투자 ETF 상장... (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=121491
-- 김성주 국민연금 이사장, 노후소득보장 강화·AI 혁신 추진 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=97732
-- GTX-C, 경기 동두천까지 연장 요구 (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1339422
-- 서울시, 서울역 광장 두 배로 넓히고 2031년까지 환승 체계 개편 (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=105803
-- 김학홍 문경시장 '점촌 도심 철도 교량화' 국토부에 건의 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1028284
-- 美 '우려 바이오기업' 첫 명단에 中우시 포함될까… K-바이오 '촉각' (ajunews.com) https://www.ajunews.com/view/20261214153856419
-- [PPSS 칼럼]국민이 위임한 권력과 엇갈린 민심…변질된 국민주권, 그 책... (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=326772
-- 5000피 깨졌는데…맥쿼리 “내년 1만선 가능, 매력적 진입 구간” (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03529286645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- S대 출신 50세 늦깎이 9급 신규 공무원의 하루, 유튜브 128만뷰 돌파 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6622044?utm_source=naver&utm_medium=article&utm_campaign=20261215150814
-- 연금저축 수익률·수수료 한눈에⋯금감원, 통합연금포털 개편 (inews24.com) http://www.inews24.com/view/2037533
-- 삼성증권, 비대면 신규 고객에 국내주식 투자 지원금 2만원 지급 (techholic.co.kr) http://www.techholic.co.kr/news/articleView.html?idxno=224075
-- 저축은행 연체율 6.2%, 2조4000억원 털어내고도 연초보다 높아졌다 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=357530
-- 한은, 소비자 물가 2% 목표 유지…신현송 "목표 수렴 확신 때까지 대응" (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2031295
-- 당진발전본부, 취약계층 120가구에 빛드림 상자..이웃사랑 모금액 3600만... (idjnews.kr) https://www.idjnews.kr/news/articleView.html?idxno=304637
-- 스리랑카 "2주 내 IMF에 새 구제금융 요청 결정...중동 전쟁 충격 때문" (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612151508292540
-- [포토] 신현송 한은 총재 "소비자 물가 상승 률 2% 유지...안정될 때까지... (meconomynews.com) https://www.meconomynews.com/news/articleView.html?idxno=204927
-- "한·일·대만, 보유 美주식 역대 최대…달러화에 잠재적 위험" (yna.co.kr) https://www.yna.co.kr/view/AKR20261215130100009?input=1195m
-- 구미시·대경경자청, 구미 경제자유구역 지정 위해 손 맞잡아 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=894362
-- 건보 등재 의료행위 8551개 재평가⋯수가 조정 추진 (etoday.co.kr) https://www.etoday.co.kr/news/view/2661167
-- [카드업계 동향] 하나카드ㆍBC카드 (12.15) (weeklytoday.com) http://www.weeklytoday.com/news/articleView.html?idxno=805594
-- 소비·공급 모두 '찬바람'…집값 상승 기대 꺾이고 주택사업 전망도 악... (mt.co.kr) https://www.mt.co.kr/estate/2026/12/15/2026121511471599721
-- 김동빈 세종시의원 "대평동 종합운동장 부지 복합개발…중앙공원 이전... (tf.co.kr) https://news.tf.co.kr/read/national/2401332.htm
-- 창원시, 사비선 철거·CTX-진해선 조기 추진…군과 협력 강화 (newsis.com) https://www.newsis.com/view/NISX20261215_0003909849
-- 남양주시, 주소 정책 업무유공 우수 지자체 선정…행안부 장관 표창 수상 (newspim.com) https://www.newspim.com/news/view/20261215000843
+- 금리 인상 멈춰도 차주 부담 커진다…변동형 주담대 1년 상승 1%p 육박 (g-enews.com) https://www.g-enews.com/view.php?ud=202612151517016428cd0bfacc1c_1
+- 5000선 간신히 지킨 코스피 [포토] (etoday.co.kr) https://www.etoday.co.kr/news/view/2661227
+- 천안·아산 등 5개 시·정치권 '원팀' 뭉쳤다 "GTX-C 남부연장 동시 개통... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3782300
+- 아산시, GTX -C 남부 연장 본선 동시 개통·국비 지원 촉구 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1435710
+- IPARK현대산업개발, 9375억 신월7동 1구역 재개발 수주 (fetv.co.kr) https://www.fetv.co.kr/news/articleView.html?idxno=315406
+- [똑똑한패션&케어] 무신사, 형지엘리트, 쉬인, 지그재그, 에이블리, 유니... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261215026363574
+- '헴제닉스' 급여 해법 제안…"연 10명부터 시작하자" (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424189
+- 안진숙 제주시 통합돌봄과장 "돌봄 사각지대 없도록 의료·요양 통합지... (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4124981
+- "주주환원 빛바래나…KB금융, 2년 만에 성장률 4분의 1 토막·손실흡수력... (newsquest.co.kr) https://www.newsquest.co.kr/news/articleView.html?idxno=307173
+- '혈우병 유전자치료제 급여 한 목소리' 이인영 의원과 혈우병 연구회, ... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46256
+- [ 이슈 분석] 금리 인상에도 은행주 급락…수익성 기대보다 커진 건전성 ... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514370
+- 삼다일보 현대성 기자 "제주 우박 피해 농가 지원·특별재난지역 선포 ... (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4124984
+- 코픽스 3.74% 돌파에 주담대 금리 또 오른다…상단 연 6.45% (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000093761
+- 연말 증권가, 고객 유치·투자정보 경쟁 (pressman.kr) https://www.pressman.kr/news/articleView.html?idxno=104987
+- 한국식품진흥원, '친환경 포장 전환' 지원 신설 (domin.co.kr) https://www.domin.co.kr/news/articleView.html?idxno=1578883
+- 정점식, 대학가 설득나선 與에 "의회 쿠데타 주역이 무슨 염치로" (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2320950
+- 재초환 부과 임박…전국 재건축 조합장들 청와대 앞 삭발 예고 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261215026503592
+- 제주 주택시장 매매 와 전세 ·월세 나란히 하락 (jejumaeil.net) https://www.jejumaeil.net/news/articleView.html?idxno=407788
+- 한국은행, 물가목표 2% 유지한다…신현송 "확신이 들 때까지 대응" (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026121515312732052
+- 한은, 물가목표 2% 유지…신현송 "물가 안정 확신 들 때까지 대응" (newsfc.co.kr) http://www.newsfc.co.kr/news/articleView.html?idxno=83198
+- 코픽스 3.74%까지 치솟았다…변동형 주담대 금리 또 올라 (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=906809
+- 신현송 한은 총재 " 물가 상승 률 2% 목표 유지"...정부 지출, 선별·표적... (g-enews.com) https://www.g-enews.com/view.php?ud=202612151533241924bb91c46fcd_1
+- 고유가 여파에 생필품값 줄인상…가공식품도 부담 (mediaus.co.kr) https://www.mediaus.co.kr/news/articleView.html?idxno=319586
+- 2027년 사라져야 할 자동차 트렌드 5가지…오히려 불편한 첨단 기술 (thedrive.co.kr) https://thedrive.co.kr/news/newsview.php?ncode=1065596257091052
+- 은행 주담대 변동 금리 코픽스 3.74%…2년 11개월만에 최고 (g-enews.com) https://www.g-enews.com/view.php?ud=202612151546352138bb91c46fcd_1
+- 코스피 , 외인 2.8조 매도에 5010선 후퇴 (kfenews.co.kr) https://www.kfenews.co.kr/news/articleView.html?idxno=670065
+- 코스피 , 2.4% 내린 5,010 마감…간신히 '5천피' 사수(종합) (yna.co.kr) https://www.yna.co.kr/view/AKR20261215140351008?input=1195m
+- 코스피 2.4% 내린 5010…막판 반등에 5000선 턱걸이 (kado.net) https://www.kado.net/news/articleView.html?idxno=2091556
+- 외인 대규모 매도에 코스피 5000선 '턱걸이' (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5095506
+- 김성주 국민연금 이사장 "미래대응기금 일부 기금으로 편입…미래세대... (fnnews.com) https://www.fnnews.com/news/202612151539352179

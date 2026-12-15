@@ -1,21 +1,21 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-15 15:10 (한국 시간)
+갱신: 2026-12-15 16:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 268건)
-- **난방** (계절 살림, 기사 70건) · 많이 다룬 방향: 주의, 절약, 추천
-- **전기요금** (생활비·절약, 기사 24건) · 많이 다룬 방향: 절약
+- **김장** (계절 살림, 기사 273건)
+- **난방** (계절 살림, 기사 72건) · 많이 다룬 방향: 주의, 절약, 추천
+- **전기요금** (생활비·절약, 기사 25건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 19건)
 - **에너지바우처** (생활비·절약, 기사 8건)
 - **동파** (계절 살림, 기사 7건) · 많이 다룬 방향: 주의, 절약
+- **보일러** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의, 절약, 방법
 - **조명** (인테리어·가구, 기사 6건) · 많이 다룬 방향: 방법
-- **보일러** (계절 살림, 기사 5건) · 많이 다룬 방향: 주의, 절약, 방법
 - **가습기** (계절 살림, 기사 3건)
 - **곰팡이** (청소·세탁, 기사 3건) · 많이 다룬 방향: 주의
 - **세제** (청소·세탁, 기사 3건)
 - **절약** (생활비·절약, 기사 3건) · 많이 다룬 방향: 절약
+- **생활비** (생활비·절약, 기사 2건)
 - **수납** (정리·수납, 기사 2건)
 - **정리** (정리·수납, 기사 2건)
-- **트리** (인테리어·가구, 기사 2건) · 많이 다룬 방향: 절약
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **핸드크림** (화장품·미용) 클릭 ▲51% · 블로그 후기 1388743
@@ -33,23 +33,23 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
-- BNK경남은행, 울산 취약계층 1500세대에 김장 김치 6000만원어치 지원 (breaknews.com) http://www.breaknews.com/1260282
-- 경기도교육청, 학교 전기요금 연 17억 절감 가능···60억 추가 부담 확... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=162526
-- 한은, 에너지 대책이 소비자물가 0.8%p 낮춰…내년 상반기 전망은 2.8% (jemin.com) https://www.jemin.com/news/articleView.html?idxno=852016
-- 풍산라이온스클럽, 풍천면 취약계층에 김장 김치·생필품 기탁 (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=564543
-- 헌 스웨터를 벙어리장갑 한 쌍으로 바꾸는 방법 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=422761
-- 신세계디에프, 김장 김치 3055포기 중구 복지기관 4곳에 전달 (newsquest.co.kr) https://www.newsquest.co.kr/news/articleView.html?idxno=307163
-- BNK경남은행, 울산에 6000만 원 상당 김장 김치 기탁 (sedaily.com) https://www.sedaily.com/article/20126909?ref=naver
-- BNK경남은행, 울산시에 ‘6000만원 상당 김장 김치’ 기탁 (hbnpress.com) https://hbnpress.com/news/view/1065592795829190
-- [초점] 원가 뛰어도 값은 그대로…하이트진로, 세제 개편 앞두고 소주 ... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514165
-- 자금 세탁 위험 높은 금융사 집중 검사…금융당국, 내년 감독 강화 (etoday.co.kr) https://www.etoday.co.kr/news/view/2661034
-- 자금 세탁 방지 검사, 횟수보다 실효성…FIU, 내년 감독방식 개편 (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=906719
-- BNK경남은행, 연말 맞아 울산 취약계층에 김장 김치 지원 (newsdream.kr) http://www.newsdream.kr/news/articleView.html?idxno=124461
-- 대구 수성구 곳곳에 번지는 이웃사랑...장학금부터 김장 김치·따뜻한 한... (pressian.com) https://www.pressian.com/pages/articles/2026121514115206480?utm_source=naver&utm_medium=search
-- 귀뚜라미보일러, 카본매트 세탁·관리 편의 강화 (newspim.com) https://www.newspim.com/news/view/20261215000862
-- 진천군 사회복지협의회·한국도로공사 충북본부, 경로당에 김장 나눔 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1117757
-- 영덕군, 산림부산물 수거해 땔감 지원… 난방 비 부담 완화·산불 예방 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3782624
-- 한국국토정보공사, 전북혁신도시 공공기관과 김장 나눔 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514323
-- 적십자 진안성수봉사회, 김장 김치 나눔 행사 (newsis.com) https://www.newsis.com/view/NISX20261215_0003909800
-- 진천 사회복지협·도로공사 충북본부, 김장 나눔 귀감 (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2456712
-- 한국국토정보공사, 소외된 이웃 위한 김장 나눔 행사 개최 (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612151422356320377
+- 전기안전공사, 전북 취약계층 650가구에 김치 3.25톤 전달 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514390
+- 의정부시 '통일 김장 담그기'…북한이탈주민 100가구에 김치 전달 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3782809
+- 경기도교육청, 전기요금 부과체계 개선해 연간 17억4000만원 절감 추진... (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612151444496697d94aa4ada6_12
+- 구리시, 상·하수도 요금 인상 확정 (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=245462
+- 삼성전자, 한파에도 빨래 걱정 끝…AI 가전으로 겨울 옷 깨끗하게 관리 (hankyung.com) https://www.hankyung.com/article/2026121501891
+- 경남은행, 울산시에 6000만원 상당 김장 김치 기탁 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=571239
+- 신세계디에프, 임직원 김장 봉사…지역 복지기관에 김치 3055포기 기부 (dailysmart.co.kr) http://www.dailysmart.co.kr/news/articleView.html?idxno=134160
+- 구리시, 22년 동결 수도요금 손질…가계 부담 월 7130원 늘어 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7198907
+- 고려아연 온산제련소, 울산 장애인복지시설서 김장 봉사 실시 (fetv.co.kr) https://www.fetv.co.kr/news/articleView.html?idxno=315402
+- 고려아연 온산제련소, 수연재활원서 울산시와 김장 봉사활동 나서 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3782771
+- 홍천군, 숲 가꾸기 부산물로 취약계층 겨울 난방 지원 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612150201
+- 대구 북구 어르신 400가구에 떡국떡·김·달걀 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1028366
+- 살림시대, 섬유 얼룩 관리 제품 '얼룩싹 폼브러쉬' 출시…살균·탈취·케... (thebilliards.kr) https://www.thebilliards.kr/news/articleView.html?idxno=32790
+- 경기 1인가구 182만3천 가구 전국 최다…비중은 최저 (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044236
+- 세탁 바구니 안에 숨겨둔 뜻밖의 물건…국세청도 '깜짝' (wowtv.co.kr) https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612150083&t=NNv
+- 日 연말소비 양극화…젊은 부자는 명품, 중산층은 생활비 (mk.co.kr) https://www.mk.co.kr/article/12234695
+- 전기차 사용후 배터리, ESS로 재사용...제주 일반 가정 난방 에 활용 (m-economynews.com) https://www.m-economynews.com/news/article.html?no=74437
+- [월드 플러스] 가구 매장서 열린 이색 마라톤 대회 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739281&ref=A
+- FIU, 내년 자금 세탁 방지 위험기반감독 강화 (seoulfn.com) https://www.seoulfn.com/news/articleView.html?idxno=645873
+- 구리시, 수도·하수도 요금 내년부터 오른다 (mt.co.kr) https://www.mt.co.kr/policy/2026/12/15/2026121515165388124

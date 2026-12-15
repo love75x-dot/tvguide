@@ -1,19 +1,11 @@
 {
- "updated": "2026-12-15T15:10:52.580326+09:00",
+ "updated": "2026-12-15T16:08:34.050868+09:00",
  "hot": [
   {
    "name": "셀토스",
-   "count": 15,
+   "count": 6,
    "prev": 0,
    "rise": 1,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "A6",
-   "count": 9,
-   "prev": 1,
-   "rise": 2,
    "moto": false,
    "why": []
   },
@@ -26,22 +18,13 @@
    "why": []
   },
   {
-   "name": "스포티지",
+   "name": "CBR",
    "count": 3,
    "prev": 0,
-   "rise": 1,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "모델 Y",
-   "count": 3,
-   "prev": 2,
-   "rise": -5,
-   "moto": false,
+   "rise": -28,
+   "moto": true,
    "why": [
-    "리콜",
-    "보조금"
+    "출시"
    ]
   },
   {
@@ -53,14 +36,12 @@
    "why": []
   },
   {
-   "name": "CBR",
+   "name": "EX30",
    "count": 2,
    "prev": 0,
-   "rise": null,
-   "moto": true,
-   "why": [
-    "출시"
-   ]
+   "rise": -4,
+   "moto": false,
+   "why": []
   },
   {
    "name": "아이오닉 5",
@@ -71,24 +52,39 @@
    "why": []
   },
   {
-   "name": "투싼",
+   "name": "A6",
    "count": 2,
    "prev": 1,
-   "rise": -4,
+   "rise": 2,
    "moto": false,
-   "why": [
-    "판매 1위"
-   ]
+   "why": []
   },
   {
-   "name": "5시리즈",
+   "name": "모델 Y",
    "count": 2,
-   "prev": 0,
+   "prev": 2,
    "rise": -5,
    "moto": false,
    "why": [
-    "판매 1위"
+    "리콜",
+    "보조금"
    ]
+  },
+  {
+   "name": "스포티지",
+   "count": 2,
+   "prev": 0,
+   "rise": 1,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "싼타페",
+   "count": 2,
+   "prev": 19,
+   "rise": -29,
+   "moto": false,
+   "why": []
   }
  ],
  "calendar": [
@@ -120,8 +116,8 @@
    "name": "CBR",
    "status": "out",
    "date": "2026-12-15",
-   "title": "'4기통·E클러치' 혼다코리아, CB500·CBR500R 출시 …1068만원부터",
-   "link": "https://www.gpkorea.com/news/articleView.html?idxno=149653",
+   "title": "\"500cc급 직렬 4기통 매력\"… 혼다 , 'CB500·CBR500R' 국내 출시",
+   "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198941",
    "moto": true
   }
  ]

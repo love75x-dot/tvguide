@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-15 15:10 (한국 시간)
+갱신: 2026-12-15 16:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 113건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상, 이적·계약
-- **이강인** (축구, 기사 92건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
-- **손흥민** (축구, 기사 88건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
-- **안세영** (기타 종목, 기사 84건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
-- **김도영** (야구, 기사 44건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
-- **이정후** (야구, 기사 28건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **김민재** (축구, 기사 19건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상
-- **피겨** (기타 종목, 기사 19건) · 많이 다룬 방향: 경기 결과
-- **오현규** (축구, 기사 17건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
-- **구자욱** (야구, 기사 14건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **K리그** (축구, 기사 110건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
+- **이강인** (축구, 기사 91건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **손흥민** (축구, 기사 86건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
+- **안세영** (기타 종목, 기사 82건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
+- **김도영** (야구, 기사 45건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
+- **이정후** (야구, 기사 27건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **김민재** (축구, 기사 18건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상
+- **피겨** (기타 종목, 기사 17건) · 많이 다룬 방향: 경기 결과
 - **KBO** (야구, 기사 12건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
+- **구자욱** (야구, 기사 12건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **라건아** (농구, 기사 12건) · 많이 다룬 방향: 경기 결과
-- **KBL** (농구, 기사 11건) · 많이 다룬 방향: 경기 결과
+- **오현규** (축구, 기사 12건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
+- **KBL** (농구, 기사 10건) · 많이 다룬 방향: 경기 결과
 - **김연경** (배구, 기사 10건) · 많이 다룬 방향: 대표팀
 - **허훈** (농구, 기사 10건) · 많이 다룬 방향: 경기 결과
 
 ## 지금 스포츠 이슈
-1. **이랜드 김도균** (언론사 26곳)
+1. **이랜드 김도균** (언론사 17곳)
    - 프로축구 서울 이랜드, 김도균 감독과 3년 동행 마무리 https://www.joongang.co.kr/article/25487694
    - 서울 이랜드, 김도균 감독과 결별…세 시즌 연속 승격 도전 끝에 지휘봉... https://www.jemin.com/news/articleView.html?idxno=851995
    - [축구] K리그 2 이랜드, 김도균 감독과 3년 동행 마무리… 승강 PO 대구에... https://www.newscj.com/news/articleView.html?idxno=3457637
-2. **손흥민** (언론사 24곳)
-   - 손흥민 우승 도전 또 악재…'14골 8도움' 월드클래스도 새 감독 체제, '... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102326
-   - " 손흥민 -케인 활약 이후 득점력 실종"...토트넘, 맨유보다 못한 공격력... https://www.interfootball.co.kr/news/articleView.html?idxno=700738
-   - ‘캡틴’ 손흥민, 10년 연속 한국을 빛낸 스포츠 스타 1위 https://www.busan.com/view/busan/view.php?code=2026121422530630846
-3. **K리그** (언론사 23곳)
-   - "많이 부끄럽고 죄송스럽다"...'韓 국가대표+ K리그 MVP' 이동경, 기내 플... https://www.spotvnews.co.kr/news/articleView.html?idxno=1025259
-   - ' K리그 1 잔류 확정 동점골' 부천 박정인, 11·12월의 RED PLAYER 선정..."더... http://www.osen.co.kr/article/G1112923612
-   - 15년 만에 사라지는 스플릿… K리그 의 순위 경쟁도 달라진다 https://sports.khan.co.kr/article/202612151333003?pt=nv
-4. **플래시** (언론사 20곳)
-   - ‘기내 플래시 논란’ 축구선수 이동경 “불편끼쳐 진심으로 사과” https://www.hani.co.kr/arti/sports/soccer/1292065.html
-   - 어두운 기내서 플래시 '번쩍 번쩍'…이동경 "진심으로 사과" http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5236474
-   - "승무원 제지 없었다"…이동경, 기내 플래시 촬영 논란 해명 https://www.ikbc.co.kr/article/view/kbc202612150035
-5. **축구** (언론사 18곳)
-   - 중국 축구 대표팀 日 감독, 32강 탈락에 비난 쇄도→악성 루머까지…협회... https://mhnse.com/news/articleView.html?idxno=1737391
-   - " 손흥민 참전!" 실제 축구로 확장되는 ‘프리스타일 풋볼2’ https://game.donga.com/125600/
-   - 손흥민 될 가능성 있어! '韓 축구 미래' 김민수 인기 심상치 않다…한국... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553785900
-6. **우승** (언론사 18곳)
-   - 수원FC 위민, 수비 핵심 이유진·김경희 재계약…내년 리그 우승 정조준 https://www.topstarnews.net/news/articleView.html?idxno=16301375
-   - 원태인, 고향 대구에 우승 기쁨 나눴다… 1억원 기부하며 아너 소사이어... https://www.dkilbo.com/news/articleView.html?idxno=564538
-   - 손흥민 우승 도전 또 악재…'14골 8도움' 월드클래스도 새 감독 체제, '... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102326
+2. **승격** (언론사 23곳)
+   - 이랜드, 후임 감독 선임 착수…김도균 떠난 자리서 2027시즌 K리그 1 승격... https://www.wikitree.co.kr/articles/1183485
+   - [공식발표] “12년 염원의 승격, 마지막 문턱을 넘지 못해 죄송”…이랜... https://www.mk.co.kr/article/12234692
+   - '1부 승격 실패' 서울이랜드, 김도균 감독과 결별 https://www.m-i.kr/news/articleView.html?idxno=2031317
+3. **손흥민** (언론사 21곳)
+   - 손흥민 성공 당연한 게 아니었다...'은사' 포체티노 뼈아픈 실패작 유망... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102330
+   - 손흥민 은 이런 적 없는데...'0-2 충격패' 토트넘 새 주장 분노 폭발+씩씩... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102327
+   - [오피셜] 손흥민도 너무 행복할 공식발표, '찰칵 세리머니 재현' 토트넘... https://www.sportschosun.com/football/2026-12-15/202612150100088440006832
+4. **우승** (언론사 19곳)
+   - [리뷰 2026, 프리뷰 2027 ②] 프로야구 삼성 라이온즈 12년 만의 KS 우승... https://www.yeongnam.com/web/view.php?key=20261215023136317
+   - 광주 맨투맨 U9, 전북 추계 대회 우승...'2026년 유종의 미'와 '세대 교체... https://m.sports.naver.com/basketball/article/065/0000306226
+   - [세리에 POINT] '가투소 매직' 라치오, 27년 만에 리그 우승 도전...유럽... https://www.interfootball.co.kr/news/articleView.html?idxno=700739
+5. **K리그** (언론사 19곳)
+   - 이랜드, 후임 감독 선임 착수…김도균 떠난 자리서 2027시즌 K리그 1 승격... https://www.wikitree.co.kr/articles/1183485
+   - '은퇴 후 새로운 도전 돕는다' K리그 어시스트, '넥스트 플레이' 2기 수료... http://www.osen.co.kr/article/G1112923652
+   - [오피셜] 수원 FC, ' K리그 2 베스트 LB' 서재민과 재계약! " K리그 1에서도... https://www.besteleven.com/news/articleView.html?idxno=314913
+6. **시지바이오** (언론사 15곳)
+   - 32개국 수출-글로벌 생산액 2위 … 시지바이오, CaHA 제품 마케팅 확대 https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550302.html
+   - 시지바이오, 디클래시 학술∙스포츠 마케팅 병행…의료진 접점 확대 http://www.kdfnews.com/news/articleView.html?idxno=192297
+   - 시지바이오, '코리아더마 2026' 참가…디클래시 브랜드 마케팅 강화 http://www.dailysmart.co.kr/news/articleView.html?idxno=134164
 
 ## 최근 24시간 스포츠 소식
-- 음성군, 전 세대 아우르는 의료 복지 성과...질병관리청장 표창 4관왕 달... (breaknews.com) http://www.breaknews.com/1260259
-- 수원FC 위민, 수비 핵심 이유진·김경희 재계약…내년 리그 우승 정조준 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16301375
-- 원태인, 고향 대구에 우승 기쁨 나눴다… 1억원 기부하며 아너 소사이어... (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=564538
-- [오늘의 제약리뷰] 한미약품·대웅제약·시지바이오·셀트리온·현대약... (financialreview.co.kr) http://www.financialreview.co.kr/news/articleView.html?idxno=47149
-- [ K리그 2 이슈] '서울E 역대 최고 감독' 김도균의 씁쓸한 마무리...구단 ... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700740
-- "금액 보면 동기 부여 되죠" FA 시장 나가면 초대박? SSG의 마지막 미션... (spochoo.com) http://www.spochoo.com/news/articleView.html?idxno=132993
-- 개막 9연승 신바람은 옛 이야기, 4연패 위기 빠진 삼성 김상식 감독 "최... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=162538
-- 시지바이오, 박혜준 프로 초청 퍼팅 레슨 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10970137?ref=naver
-- '박항서 매직' 또 성공신화 쓴다, 태국축구 신기록 경신... '무려 10 경기 ... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/15/2026121514314615372
-- 김도영, 빅리거 타이틀 없이 국민 스포츠 스타로 [올해의 인물] (newsq.co.kr) https://www.newsq.co.kr/news/articleView.html?idxno=501335
-- '깜짝' 초대형 다년 계약 소문까지...' FA 최대어' 박성한, '308억' 구자욱... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121512242986668
-- [MD여행레저] 하나투어, 또래 여행 ‘밍글링 투어’ 20~60대 전 세대로 ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121515013897042
-- "많이 부끄럽고 죄송스럽다"...'韓 국가대표+ K리그 MVP' 이동경, 기내 플... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025259
-- 오현규 멀티골, 김민수·조규성 결승골…모레노의 다음 선택은? (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261215010006084
-- 부산 KCC 허훈, 6시즌 만에 라운드 MVP (busan.com) https://www.busan.com/view/busan/view.php?code=2026121423014923674
-- 시지바이오, 박혜준 프로와 특별한 퍼팅 레슨…의료진과 접점 확대 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=306958
-- 故 최동원, 야구 최초 대한민국 스포츠영웅 헌액…"불굴의 투지, 귀감 되... (newsis.com) https://www.newsis.com/view/NISX20261215_0003909657
-- 중국 축구 대표팀 日 감독, 32강 탈락에 비난 쇄도→악성 루머까지…협회... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1737391
-- 美 피겨 스타 리우, AP 선정 '올해의 여자 선수' (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2031323
-- 대구FC·포항스틸러스, 유망주 9명씩 우선지명 (tbc.co.kr) https://www.tbc.co.kr/news/view?pno=20261215091646AE00164&id=214581
-- 손흥민 우승 도전 또 악재…'14골 8도움' 월드클래스도 새 감독 체제, '... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102326
-- “야구만 잘한 선수 아니다” 최동원, 불멸의 에이스에서 ‘대한민국 스... (sportsseoul.com) https://www.sportsseoul.com/news/read/1656720?ref=naver
-- '박항서 매직' 태국에서도 뜨겁다…리그 역대 최다 관중·10 경기 무패 질... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=217973
-- 음성군, 올해 질병관리청장 표창 4관왕 달성···전 세대 맞춤 보건행정... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2504561
-- 여자축구 수원FC 위민, 수비 핵심 이유진·김경희와 재계약 (yna.co.kr) https://www.yna.co.kr/view/AKR20261215127700007?input=1195m
-- 달라진 삼성화재, ‘디펜딩 챔피언’ 대한항공 또 넘을까 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612151450003?pt=nv
-- " 손흥민 -케인 활약 이후 득점력 실종"...토트넘, 맨유보다 못한 공격력... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700738
-- 한국 미즈노, 이미향‧김광현과 2027 미즈노 브랜드 앰배서더 후원 협약... (viva100.com) https://www.viva100.com/article/20261215500947
-- '1부 승격 실패' 서울이랜드, 김도균 감독과 결별 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2031317
-- 음성군, 질병관리청장 표창 4건 수상 (ccreview.co.kr) https://www.ccreview.co.kr/news/articleView.html?idxno=365249
+- 정관장 레드스파크스, 홈경기서 '메리루스 브랜드데이' 개최···팬 소통... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=162558
+- 이랜드, 후임 감독 선임 착수…김도균 떠난 자리서 2027시즌 K리그 1 승격... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183485
+- 32개국 수출-글로벌 생산액 2위 … 시지바이오, CaHA 제품 마케팅 확대 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550302.html
+- 지난해 1위 사키도 제쳤다, 日 사쿠라 인기 이 정도였나... WKBL 올스타 팬... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/15/2026121515324813785
+- WK리그 수원FC 위민, 주전 수비수 이유진·골키퍼 김경희와 재계약 (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=923894
+- 시지바이오, 디클래시 학술∙스포츠 마케팅 병행…의료진 접점 확대 (kdfnews.com) http://www.kdfnews.com/news/articleView.html?idxno=192297
+- 임성재, 황유민 그리고 40억 원…골프존 차이나 오픈 결선 ‘빅 매치’ (munhwa.com) https://www.munhwa.com/article/11638909?ref=naver
+- ‘밀라노 2관왕’ 피겨 알리사 리우, AP통신 선정 ‘올해의 여자선수’ (joongang.co.kr) https://www.joongang.co.kr/article/25487729
+- '무쇠팔' 최동원, 야구인 최초 대한민국 스포츠영웅 헌액 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16301406
+- 전설이 된 최동원-선동열 맞대결...그 뒤를 이을 ‘안-빈 대결’ 개봉박... (seoul.co.kr) https://www.seoul.co.kr/news/sport/baseball/2026/12/15/20261215500157?wlog_tag3=naver
+- [리뷰 2026, 프리뷰 2027 ②] 프로야구 삼성 라이온즈 12년 만의 KS 우승... (yeongnam.com) https://www.yeongnam.com/web/view.php?key=20261215023136317
+- 시지바이오, '코리아더마 2026' 참가…디클래시 브랜드 마케팅 강화 (dailysmart.co.kr) http://www.dailysmart.co.kr/news/articleView.html?idxno=134164
+- ‘실제 외야수 출신’ 차승우, 김우빈 만나 투수로…3개월간 고영표 투... (sportsseoul.com) https://www.sportsseoul.com/news/read/1656741?ref=naver
+- KIA 김도영, 연봉 220% 수직 상승…6년 차 역대 최고 대우 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261213010005115
+- 광주 맨투맨 U9, 전북 추계 대회 우승...'2026년 유종의 미'와 '세대 교체... () https://m.sports.naver.com/basketball/article/065/0000306226
+- 故 최동원 눈물의 대한민국 스포츠영웅 헌액식…"불굴의 투지, 귀감 되... (newsis.com) https://www.newsis.com/view/NISX20261215_0003909913
+- "K-팝 룰, 세계 시장 표준으로"…비마이프렌즈, '예비유니콘' 선정 (news1.kr) https://www.news1.kr/industry/sb-founded/6387685
+- 손흥민 성공 당연한 게 아니었다...'은사' 포체티노 뼈아픈 실패작 유망... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102330
+- '무쇠팔' 최동원, 스포츠영웅 헌액…"선수 권익 보호 앞장" (yna.co.kr) https://www.yna.co.kr/view/AKR20261215138100007?input=1195m
+- “한의치료가 잘 듣는다며 선수들이 계속 찾아올 때 가장 큰 보람 느껴... (akomnews.com) https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=69323
+- 오산대, 패션스타일리스트과 해외전공연수 조사 바탕으로 연구…포스터... (unn.net) https://news.unn.net/news/articleView.html?idxno=602601
+- 서울E, 승강PO 아쉬움 컸나... 결국 김도균 감독과 '결별' (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326667
+- "탈락하더라도 안세영 은 이기고 싶었다" 왕즈이의 솔직 고백! AN 57연승 ... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553786580
+- [공식발표] '호샤 체제 1호' 전남, 성남 출신 수비수 양태양 FA 영입 (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=217974
+- "한국 대표해 메달 획득 얼마나 자랑스러운 일인지 느껴" 사이클 대표팀 ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121515454399519
+- 남양주 NSBC 초등부 대표팀 합류한 방지원, 개편된 팀에 날개 달아줄까... () https://m.sports.naver.com/basketball/article/065/0000306225
+- 경기 도체육 이끌 차기 수장은 누구...16일 운명의 선택 (joongboo.com) https://www.joongboo.com/news/articleView.html?idxno=363745376
+- '은퇴 후 새로운 도전 돕는다' K리그 어시스트, '넥스트 플레이' 2기 수료... (osen.co.kr) http://www.osen.co.kr/article/G1112923652
+- OK저축은행, ‘제1회 부산 OK 읏맨컵’ 개최…부울경 생활체육 배구 인 ... (sportsseoul.com) https://www.sportsseoul.com/news/read/1656736?ref=naver
+- 농구 토토 승5패 1등 또 불발… 적중금 2억4000만원 다음 회차로 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261215513721

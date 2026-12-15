@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-15T10:08:32.868978+09:00",
+ "updated": "2026-12-15T11:08:30.271315+09:00",
  "hot": [
+  {
+   "name": "셀토스",
+   "count": 12,
+   "prev": 0,
+   "rise": 1,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "A6",
+   "count": 7,
+   "prev": 1,
+   "rise": 2,
+   "moto": false,
+   "why": []
+  },
   {
    "name": "넥쏘",
    "count": 6,
@@ -10,10 +26,29 @@
    "why": []
   },
   {
-   "name": "셀토스",
+   "name": "스포티지",
    "count": 3,
    "prev": 0,
    "rise": 1,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "모델 Y",
+   "count": 3,
+   "prev": 2,
+   "rise": -5,
+   "moto": false,
+   "why": [
+    "리콜",
+    "보조금"
+   ]
+  },
+  {
+   "name": "모델 3",
+   "count": 3,
+   "prev": 1,
+   "rise": -8,
    "moto": false,
    "why": []
   },
@@ -26,61 +61,30 @@
    "why": []
   },
   {
-   "name": "모델 Y",
+   "name": "투싼",
    "count": 2,
-   "prev": 2,
-   "rise": -5,
+   "prev": 1,
+   "rise": -4,
    "moto": false,
    "why": [
-    "리콜",
-    "보조금"
+    "판매 1위"
    ]
   },
   {
-   "name": "스포티지",
+   "name": "5시리즈",
    "count": 2,
    "prev": 0,
-   "rise": 1,
+   "rise": -5,
    "moto": false,
-   "why": []
+   "why": [
+    "판매 1위"
+   ]
   },
   {
    "name": "싼타페",
    "count": 2,
    "prev": 19,
    "rise": -29,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "필랑트",
-   "count": 2,
-   "prev": 2,
-   "rise": 1,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "모델 3",
-   "count": 2,
-   "prev": 1,
-   "rise": -8,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "아이오닉 5",
-   "count": 1,
-   "prev": 1,
-   "rise": -5,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "그랜저",
-   "count": 1,
-   "prev": 2,
-   "rise": -5,
    "moto": false,
    "why": []
   }

@@ -1,10 +1,10 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-15 10:08 (한국 시간)
+갱신: 2026-12-15 11:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 234건)
-- **난방** (계절 살림, 기사 56건) · 많이 다룬 방향: 주의, 절약, 추천
-- **관리비** (생활비·절약, 기사 17건)
-- **전기요금** (생활비·절약, 기사 12건) · 많이 다룬 방향: 절약
+- **김장** (계절 살림, 기사 246건)
+- **난방** (계절 살림, 기사 58건) · 많이 다룬 방향: 주의, 절약, 추천
+- **관리비** (생활비·절약, 기사 18건)
+- **전기요금** (생활비·절약, 기사 15건) · 많이 다룬 방향: 절약
 - **에너지바우처** (생활비·절약, 기사 8건)
 - **동파** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의, 절약
 - **조명** (인테리어·가구, 기사 6건) · 많이 다룬 방향: 방법
@@ -33,23 +33,23 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
-- [기획] 지속가능한 주방 문화 제안, 쿠파 (weekly.donga.com) https://weekly.donga.com/3/all/11/6500239/1
-- 경기도교육청, 학교 전기요금 부담 낮춘다…연 17억 절감 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3782212
-- 홈앤쇼핑, '제6회 대한민국 착한기부대상' 행정안전부 장관 표창 수상 (widedaily.com) https://www.widedaily.com/news/articleView.html?idxno=306430
-- 호주 에너지 분야 공과금 앱 공격받아...무단 접근 확인하고 시스템 닫... (boannews.com) https://www.boannews.com/news/articleView.html?idxno=148006
-- 스마일게이트, ‘이클립스’ 100일 맞아 이용자들과 김장 나눔 (seoultimes.news) https://www.seoultimes.news/news/article.html?no=2000103527
-- 김장 ·연말 집안일 후 손목 통증… 손목건초염 의심해야 (biotimes.co.kr) https://www.biotimes.co.kr/news/articleView.html?idxno=36950
-- 생활용품 도 취향의 시대···오호이(ohoy), 디자인·실용성 갖춘 신제품 ... (enetnews.co.kr) https://www.enetnews.co.kr/news/articleView.html?idxno=57471
-- 경기교육청, 학교 전기요금 전수진단통해 연간 17억원 아낀다 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121509540494836
-- 객실 문을 닫는 순간까지… 반얀트리 부산 해운대가 완성한 프라이빗 공... (rcast.co.kr) https://www.rcast.co.kr/news/articleView.html?idxno=32326
-- 차분한 크림라떼 컬러로 주방 선택지 넓힌다… 도루코, 쿡웨어 '웨이브... (kr.aving.net) https://kr.aving.net/news/articleView.html?idxno=1818195
-- 물류센터 천장에서 새는 전기요금 스마트 센서 조명으로 잡는다 (klnews.co.kr) https://www.klnews.co.kr/news/articleView.html?idxno=324019
-- 의성군, '2026 경상북도 에너지대상' 2년 연속 최우수상 쾌거… 친환경... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2504272
-- 경기도교육청, 학교 전기요금 연간 17억 4천만 원 절감 추진 (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1109744
-- 도루코, 세라믹 코팅 적용한 주방 용품 신제품 선봬 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=20261215092857237546a9e4dd7f_30
-- 인구감소·고령화에 흔들리는 지방…빈집 위험 커지고 소규모 공동주택... (aptn.co.kr) https://www.aptn.co.kr/news/articleView.html?idxno=113500
-- 경기도교육청, 학교 전기요금 연 17억 원 아낀다 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=571122
-- 도려내고 먹는다? 곰팡이 피면 통째로 버려야 할 식재료 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294221&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-- 브리타, 겨울철 '숨은 탈수' 주의보 속 생활 맞춤형 수분 섭취 솔루션 제... (ftoday.co.kr) http://www.ftoday.co.kr/news/articleView.html?idxno=372041
-- [윤준의 부동산수첩] 똘똘한 한 채 집중의 역설 (nbntv.kr) https://www.nbntv.kr/news/articleView.html?idxno=341230
-- 홈앤쇼핑, '착한기부대상' 행안부장관 표창 수상 (newsis.com) https://www.newsis.com/view/NISX20261215_0003908936
+- JP모건 "유럽의 최대 지정학적 약점은 에너지 수입 의존"…AI·방산 투자... (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111039
+- 봉화산 정토원, 김해 진영읍에 김장 김치 50상자 기탁 (idomin.com) https://www.idomin.com/news/articleView.html?idxno=2022218
+- 충주시, 출산지원 확대…2027년 산후 관리비 최대 50만원 추가 지원 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=734072
+- 구리시, 22년 만에 상수도 요금 인상... 상수도 요금 22%·하수도 사용료... (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=662199
+- 구리시, '상·하수도 요금 2027년 1월 사용분부터 인상' (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3782339
+- 경기도교육청, 학교 전기요금 연 17억 아낀다 (newsroad.co.kr) http://www.newsroad.co.kr/news/articleView.html?idxno=69551
+- LX공사, 혁신도시 공공기관과 '사랑의 김장 나눔' (bizwork.co.kr) https://www.bizwork.co.kr/news/articleView.html?idxno=421790
+- 경기교육청, ‘새는 전기요금 잡는다’…학교 전기요금 진단연간 17억원... (seoul.co.kr) https://www.seoul.co.kr/news/society/education-news/2026/12/15/20261215500042?wlog_tag3=naver
+- 서산시, 가로·보안등 확충·스마트 조명관리 강화 (jeonmae.co.kr) https://www.jeonmae.co.kr/news/articleView.html?idxno=1322498
+- 대구축협, ‘사랑의 김장 나눔’…이웃사랑 실천 (nongmin.com) https://www.nongmin.com/article/20261215500106
+- 김장 부터 환경정화까지…고려아연 온산제련소·울산시 합동 봉사 (yna.co.kr) https://www.yna.co.kr/view/AKR20261215069100057?input=1195m
+- 부천 원미2동, 겨울철 복지위기가구 선제 발굴 나서…민관 합동 안전망... (viva100.com) https://www.viva100.com/article/20261215500461
+- BNK경남은행 창녕지점, 이웃사랑 김장 김치 100상자 전달 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=592062
+- [나눔] 한국마즈, 초록우산과 7년째 아동 심리·정서 및 식생활 지원 外 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=789896
+- [1인가구 지자체 동향] 고독사 위험가구 발굴, 신고에서 현장 방문까지 (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=105777
+- [K스토리] 보리산 자락에 펼친 김장 나눔…청리움, 이웃에 김치 1.5t 기부 (yna.co.kr) https://www.yna.co.kr/view/MYH20261215007900371?input=1197m
+- 도드람, 2026년 이천 설성면 사랑의 김장 나눔 행사 참여 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=333767
+- 대구축협, 대구 동구 이웃들에 김장 김치 1천50kg 전달 (imaeil.com) https://www.imaeil.com/page/view/2026121510331854276
+- 고성 하이면 새마을지도자협의회·부녀회, 사랑의 김장 나눔 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=592042
+- 전북 혁신도시 공공기관 11년째 ' 김장 나눔'…공동예산에 식재료도 지역... (pressian.com) https://www.pressian.com/pages/articles/2026121510115646173?utm_source=naver&utm_medium=search

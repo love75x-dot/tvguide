@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:10:54.337429+09:00",
+ "updated": "2026-12-16T07:08:34.028553+09:00",
  "topics": [
   {
    "name": "김장",
@@ -9,6 +9,12 @@
     "주의"
    ],
    "items": [
+    {
+     "title": "제주 태고보현봉사단, 자비실천 김장 나눔의 날 행사",
+     "link": "https://www.btnnews.tv/news/articleView.html?idxno=92860",
+     "t": "2026-12-16T07:00:00+09:00",
+     "by": "btnnews.tv"
+    },
     {
      "title": "제약바이오, 김장·연탄·성금으로 녹이는 겨울 이웃사랑",
      "link": "https://www.pharmnews.com/news/articleView.html?idxno=308971",
@@ -32,19 +38,13 @@
      "link": "https://www.nongmin.com/article/20261214500662",
      "t": "2026-12-16T05:03:00+09:00",
      "by": "nongmin.com"
-    },
-    {
-     "title": "서울 북서울농협, 김장 김치 나누며 온정 전해",
-     "link": "https://www.nongmin.com/article/20261214500754",
-     "t": "2026-12-16T05:01:00+09:00",
-     "by": "nongmin.com"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 80,
+   "count": 79,
    "angles": [
     "절약",
     "주의",
@@ -126,9 +126,15 @@
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 21,
+   "count": 22,
    "angles": [],
    "items": [
+    {
+     "title": "\"아파트 관리비 , 횡령 감시 넘어 '내가 낸 돈 어디에 쓰이나' 관심 갖는...",
+     "link": "http://www.jbsori.com/news/articleView.html?idxno=18369",
+     "t": "2026-12-16T06:24:00+09:00",
+     "by": "jbsori.com"
+    },
     {
      "title": "치매 환자 연 관리비 1734만원…돌봄 부담 속 조기 관리 과제",
      "link": "https://www.kukinews.com/article/view/kuk202612150084?mtm_campaign=naver",
@@ -152,53 +158,6 @@
      "link": "http://www.newstomato.com/ReadNews.aspx?no=1324219&inflow=N",
      "t": "2026-12-15T13:30:00+09:00",
      "by": "newstomato.com"
-    },
-    {
-     "title": "충주시, 출산지원 확대…2027년 산후 관리비 최대 50만원 추가 지원",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=734072",
-     "t": "2026-12-15T11:00:00+09:00",
-     "by": "newstnt.com"
-    }
-   ]
-  },
-  {
-   "name": "동파",
-   "kind": "계절 살림",
-   "count": 8,
-   "angles": [
-    "주의",
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "전주시, 수도계량기 동파 신고 대응 상황실 운영",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739567&ref=A",
-     "t": "2026-12-15T19:58:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "보은교육지원청, 폭설·동파·화재 예방 총력… 재해취약시설 합동점검",
-     "link": "https://www.inews365.com/news/article.html?no=948069",
-     "t": "2026-12-15T13:58:00+09:00",
-     "by": "inews365.com"
-    },
-    {
-     "title": "학교 빈 교실 동파 예방…취약 공간 예약 난방 ·배관 점검",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=422193",
-     "t": "2026-12-14T18:36:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "겨울철 일상의 작은 관심, 수도계량기 동파 예방",
-     "link": "http://www.jjn.co.kr/news/articleView.html?idxno=1060090",
-     "t": "2026-12-14T17:26:00+09:00",
-     "by": "jjn.co.kr"
-    },
-    {
-     "title": "난방 비 아끼려다 수리비 폭탄... 겨울철 보일러 동파 주의",
-     "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452251",
-     "t": "2026-12-14T16:02:00+09:00",
-     "by": "jeonmin.co.kr"
     }
    ]
   },
@@ -237,6 +196,47 @@
      "link": "https://www.sedaily.com/article/20126201?ref=naver",
      "t": "2026-12-14T08:57:00+09:00",
      "by": "sedaily.com"
+    }
+   ]
+  },
+  {
+   "name": "동파",
+   "kind": "계절 살림",
+   "count": 7,
+   "angles": [
+    "주의",
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "전주시, 수도계량기 동파 신고 대응 상황실 운영",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739567&ref=A",
+     "t": "2026-12-15T19:58:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "보은교육지원청, 폭설·동파·화재 예방 총력… 재해취약시설 합동점검",
+     "link": "https://www.inews365.com/news/article.html?no=948069",
+     "t": "2026-12-15T13:58:00+09:00",
+     "by": "inews365.com"
+    },
+    {
+     "title": "학교 빈 교실 동파 예방…취약 공간 예약 난방 ·배관 점검",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=422193",
+     "t": "2026-12-14T18:36:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
+     "title": "겨울철 일상의 작은 관심, 수도계량기 동파 예방",
+     "link": "http://www.jjn.co.kr/news/articleView.html?idxno=1060090",
+     "t": "2026-12-14T17:26:00+09:00",
+     "by": "jjn.co.kr"
+    },
+    {
+     "title": "난방 비 아끼려다 수리비 폭탄... 겨울철 보일러 동파 주의",
+     "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452251",
+     "t": "2026-12-14T16:02:00+09:00",
+     "by": "jeonmin.co.kr"
     }
    ]
   },
@@ -413,6 +413,32 @@
    ]
   },
   {
+   "name": "인테리어",
+   "kind": "인테리어·가구",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "내년 인테리어 업계 격전지는 ‘재건축ㆍ리모델링’",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141347479160185",
+     "t": "2026-12-16T06:22:00+09:00",
+     "by": "dnews.co.kr"
+    },
+    {
+     "title": "아카라라이프, '홈테이블데코페어'서 스마트홈 인테리어 전시",
+     "link": "https://www.mt.co.kr/future/2026/12/15/2026121516572625651",
+     "t": "2026-12-15T17:53:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "인테리어 넘어 선물 시장까지… 오늘의집, 연말 캠페인 '오늘의고백' 전...",
+     "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6763",
+     "t": "2026-12-14T09:22:00+09:00",
+     "by": "newsmap.co.kr"
+    }
+   ]
+  },
+  {
    "name": "가습기",
    "kind": "계절 살림",
    "count": 2,
@@ -515,26 +541,6 @@
    ]
   },
   {
-   "name": "인테리어",
-   "kind": "인테리어·가구",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "아카라라이프, '홈테이블데코페어'서 스마트홈 인테리어 전시",
-     "link": "https://www.mt.co.kr/future/2026/12/15/2026121516572625651",
-     "t": "2026-12-15T17:53:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "인테리어 넘어 선물 시장까지… 오늘의집, 연말 캠페인 '오늘의고백' 전...",
-     "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6763",
-     "t": "2026-12-14T09:22:00+09:00",
-     "by": "newsmap.co.kr"
-    }
-   ]
-  },
-  {
    "name": "정리",
    "kind": "정리·수납",
    "count": 2,
@@ -629,6 +635,20 @@
    ]
   },
   {
+   "name": "리모델링",
+   "kind": "인테리어·가구",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "내년 인테리어 업계 격전지는 ‘재건축ㆍ리모델링’",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141347479160185",
+     "t": "2026-12-16T06:22:00+09:00",
+     "by": "dnews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "매트리스",
    "kind": "인테리어·가구",
    "count": 1,
@@ -715,20 +735,6 @@
      "link": "https://www.dailian.co.kr/news/view/1727055/?sc=Naver",
      "t": "2026-12-15T07:44:00+09:00",
      "by": "dailian.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "얼룩",
-   "kind": "청소·세탁",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "살림시대, 섬유 얼룩 관리 제품 '얼룩싹 폼브러쉬' 출시…살균·탈취·케...",
-     "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32790",
-     "t": "2026-12-15T15:52:00+09:00",
-     "by": "thebilliards.kr"
     }
    ]
   }

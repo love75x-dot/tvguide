@@ -1,28 +1,31 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-16 06:10 (한국 시간)
+갱신: 2026-12-16 07:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 'NEON' 챌린지 대박났는데…제이블랙, 저작권료에 아쉬움 "안무비만 ... (기사 1건) https://news.nate.com/view/20261215n36134
-- [속보] 이상민, 이혜영 '40억 대신 갚아' 발언에 강력 부인…"70억 나 ... (기사 12건) https://news.nate.com/view/20261215n19939
+- [속보] 이상민, 이혜영 '40억 대신 갚아' 발언에 강력 부인…"70억 나 ... (기사 14건) https://news.nate.com/view/20261215n19939
 - 제이블랙, 이국적 외모에 국적 의심 "혼혈 아냐, 父 피부 어둡다"(동상... (기사 1건) https://news.nate.com/view/20261215n36237
-- '모범 납세자' 유재석, '청렴결백' 극찬에 고개 푹…"그렇게 살아야 되는데... (기사 1건) https://news.nate.com/view/20261215n35756
 - 김혜수, 동생 임화영 살릴 수 있을까…무전기 존재 알았다('두번째 시그널'... (기사 3건) https://news.nate.com/view/20261215n36266
 - [단독]나영희, 오늘(15일) 모친상…슬픔 속 조문객 맞이 (기사 1건) https://news.nate.com/view/20261215n23058
-- 'PD수첩' 국악계 성폭력 피해자 "기혼자 스승 B 씨, 신체 깨물고 뽀뽀까... (기사 1건) https://news.nate.com/view/20261215n35925
-- "불륜 사건에 휘말려" 송은이…'157억 사옥' 카페 CCTV, 법원에 제출 ('... (기사 1건) https://news.nate.com/view/20261215n35514
+- 'PD수첩' 국악계 성폭력 피해자 "기혼자 스승 B 씨, 신체 깨물고 뽀뽀까... (기사 2건) https://news.nate.com/view/20261215n35925
+- "불륜 사건에 휘말려" 송은이…'157억 사옥' 카페 CCTV, 법원에 제출 ('... (기사 2건) https://news.nate.com/view/20261215n35514
 - 70대 남자, 40대 여친에 7억 보내고 아내에 이혼 통보…알고보니 로맨스 스... (기사 1건) https://news.nate.com/view/20261215n35035
 - 조우진, '마약·집단 성폭행' 속 살아난 피해자 직접 살해…소름 돋는 민정... (기사 1건) https://news.nate.com/view/20261215n36329
-- 빠니보틀, 여친과 신혼여행 크루즈 떠나더니 "내후년에 결혼"(인생84) (기사 1건) https://news.nate.com/view/20261215n33899
+- 빠니보틀, 여친과 신혼여행 크루즈 떠나더니 "내후년에 결혼"(인생84) (기사 2건) https://news.nate.com/view/20261215n33899
 - 한효주, 유연석 보자마자 "오빠!" 외치며 뜨거운 포옹…옆자리 공명 눈치 ... (기사 1건) https://news.nate.com/view/20261215n35487
 - 공유, 장도연에 은밀히 다가가 번호 요청…"더 예뻐졌다" 플러팅까지(살롱... (기사 1건) https://news.nate.com/view/20261215n32514
 - [TD포토] 이연희 '애엄마 맞아? 변치않는 미모' (기사 2건) https://news.nate.com/view/20261215n23119
 - 베스티 다혜, 몸무게 '52.4kg' 공개…"너무 앙상해서 찌워" (다혜가다했다... (기사 1건) https://news.nate.com/view/20261215n36436
 - 얼굴 확 달라진 유재환, 강제추행 유죄→복귀 선언 "파산·정신적 고통 겪... (기사 1건) https://news.nate.com/view/20261215n23482
 - "두 가슴 살포시 부여잡고…" 리사, 풍만한 드레스 실루엣과 고혹적 포즈 '... (기사 1건) https://news.nate.com/view/20261215n26101
-- 공유, 카메라 앞 엉덩이 벅벅 "나도 모르게 그 행동 나와"(살롱드립) (기사 1건) https://news.nate.com/view/20261215n32201
 - "만났다고 하면 14~15시간" 정려원, 1년 동안 어떻게 안 들켰나…비밀 모임... (기사 1건) https://news.nate.com/view/20261215n35063
 - [단독] 김종현·이현주, 4년째 이어온 사랑…군 복무도 함께한 장기 연애 (기사 2건) https://news.nate.com/view/20261215n26787
+- 31기 옥순, 마운자로 부작용에도 다이어트 대성공…프로필 사진 공개에 '연... (기사 1건) https://news.nate.com/view/20261215n16429
+- 종영 '키드냅게임' 이준기, 납치범 저격 후 딸 구했다…아내 잃은 사카구치... (기사 1건) https://news.nate.com/view/20261215n36142
 
 ## 최근 연예 기사
+- ‘나혼산’ 하차 후 3년 만 주연 복귀…0%대 시청률에도 63개국 1위 찍은 ‘한국 드라마’ (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE50NGo0ellQc3VJZ3FxbEtWc2pVbDBsemdoZTBQVWY2MjA5Vmx6aGFMaV9iQkFzRGlwTEN6NS1UQ2UzcERCUzFGR1hVX0hfTG5wRkdoRzlR?oc=5
+- 복수 이야기에서 로맨스까지 2027년 시청 목록에 들어갈 가치가 있는 6개의 중국 드라마 (VOI.ID) https://news.google.com/rss/articles/CBMiSkFVX3lxTE9tZnJsQmNXaGNNQ1J3NUplOEl3MjhmWXFseXhIeVQzcEFReWZoVXNMZDd6ZkVGOEdraVNHSzJWV090SHBqWWtTeVF3?oc=5
+- 제작비 450억 쏟았다…호화 캐스팅 투입한 디즈니+ 초대작 '한국 드라마' (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zZnFieE1naC1kYkFqMFVNbWhqckUxU3lyZFR3MjN1WVpKbHdRUnY0ZlNLbk9kMWFYbkRIXy05MmJXZUFhcEVZb21KTTZjMWV3djlZTVZB?oc=5
 - 빠니보틀 "'10세 연하' 여친과 내후년 결혼" 전격 발표 [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1nTUgzQXpNN2ZQZ2VnTEZWWVhoQW5PUmgzZXRkLVFZRFVRQmZFV1dNVkd5Y243aUd0VzEybDg3ZGp0QlhYemtFS1RBOVJKa0ZSMk1hV0ZnOVdrSnRURUk2RE54amRZSDdZdndDSS15OGRFV3M?oc=5
 - 김종현, 이현주와 열애 인정 후 팬들에 사과…"실망감 안겨 죄송" (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE4zTFNySmQwaThzSmN5OHhURHU3aDcyS1JSdlFOZ3RlZGZ0OUFCS0tMc1NSZTA0LUtDN09aUmF5UTVDeGd6QnJvVllUQjZlUkY1RERSbGhKaC1DRDE2QU1QWWZBUnBGLWNFcXNuZ3Aya0ZldU3SAXhBVV95cUxPOFprR04ybkp4akItelFRWTFhNEpJSjFSV2p0Y0lsMGRLUXlXenNBaXJfandBaG9XdXRhYkNsTEJlMk96cW4tTS1tQzNYS2p6bktrUTFBbVJYRFVickhKYVhJS2NSNHpiZGJUQTdrVWVGX3RyWmtVckg?oc=5
 - ‘문무’ 백성현, 현장 스틸 사진 공개 (내외뉴스통신) https://news.google.com/rss/articles/CBMibEFVX3lxTE1UYVE3S0V6SmNoMHpQbS1WLXpncEtoT0xpTFBGWlNHVXJrRVZNc0JSNUdDUnZrX2Zqd01wMW9mYXBTTlJ2SmRTU3ItS3dXMElYT2NabHp5anQ5S1JvbjNPWi1paTduVGNmTDZ3Z9IBcEFVX3lxTE5iYmU4RnBnekktQzR4SlYtVW9NNFZiRUNLcDJfamN5cGxLVFNFdXVDVUFFNlQ5QjAza0tTX0JlQ2FSeWhfamtIM2VMMWM2S1NLdW1VbS1TV3l6cENsdmhsRzZKTVNlRXExVE5GOC1mOFU?oc=5
@@ -30,9 +33,11 @@
 - 서은광, 27년 1월 단독 콘서트 개최 (내외뉴스통신) https://news.google.com/rss/articles/CBMibEFVX3lxTE13dlNJUDVEWkZnZkJhQkhIUDN4eDJKak84RkN3eU1vQ05iM3dGRVVSUU5tS0Q0MXFiY3U5bVRQVTd1R2xOYmdtc3Uyc1kweVhHSF9ybnpYbXg5dDRvVTJDM1BjQkZUZ1BINWtUNNIBcEFVX3lxTE5aLWo1RDNPcVBrSktoMl9hQVlNeFl0Wnpua25aZC1aTGctbXJNU0ZYOVJKWnhQTnZwc2VrODRBSVRPWTNWSWhvQ1owUjZaWkR1cGdZQXVUTDlLUzdrbFNfNGw5LTBzckxHRzU4Z0Z0cjA?oc=5
 - 6회 만에 시청률 4% 찍더니… 3주 연속 '1위' 찍어버린 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WeEQ2QU1ObmpNS20tVC1xelN6c3JKaVREbFBZaGtyU2N1QzdnM2V1d2EtbTVrejNIbFVoRjhKZVRoWjNzWUNDb0dQMGFmVy1na0JEYUJn?oc=5
 - JTBC 진짜 일 내나… 첫방도 전에 반응 터진 ‘초호화’ 캐스팅 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1td2tvZEVqRXRzdUtKT0p2cS10TTJENGVxYm1SSVRPUmFQSzNWaG5CZV9XUkJLTTBrMlZHTEc2dEtEUlZibVBtZ3FMWk51Vi1vUk5VOVhB?oc=5
+- 대한럭비협회, ‘2026 럭비 꿈나무선수 동계합숙훈련’ 성료 (씨원뉴스) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vXzhYeVhqYXZpcjlTUFNnUUltUlY0bzR2X2dDVnNPVmhTUmxlT3UxQnItR0xiX0s4S3o3bFpKalBpdkJaclRFS2lNZnlMdmtfdWQ5S3ZpeVpGSFozVVFYNUtiLUdGLTQ?oc=5
 - 신민아·김희선·박은빈 뜬다... MBC, 2027년 드라마 라인업 공개 (금강일보) https://news.google.com/rss/articles/CBMiakFVX3lxTE5Qb0ptU2trQTVJZEkwMTVlLUs4QjJNVlZKQ25YTnBhSmthQWpfSmlxLThXblpiNnh3bnJIWFp4WElpZFNiVGZIU0ZCQURlSU1FU2dmc1JMMWhPNVptbVQzQ2FweklaeUxPaWc?oc=5
 - KBS 연예대상 방청 신청 15일 시작…손태진·성리 트롯 5인 무대는 26일 (유스연합) https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LU0x3cUJ6Zk96akpyRDhuZnFxdHY3cF9sSG5QODJHRVo3WU1qZm56MWZQWDZIYnEtQzhONEpyWDJXbHJ6aVJYaVpiOVpjQmwtamJr?oc=5
 - 호아이 람은 결혼 2개월 만에 아내와 별거한다고 발표했습니다. (Vietnam.vn) https://news.google.com/rss/articles/CBMifkFVX3lxTE9weWdwcmZfRHJ6UlFxaGVHMzhKVXVnRnZzRUZkNFBwVWVJbmNLVzNqSnJTdGFaMWt5WHhvUWlKVnRraF82V2drbDFZcm5tc18yalJXR2JOcXE2dldsRy1La25qWXl3d0xjTmpOVmp1ZVJ6RGlJdlI5M1l0OEhhZw?oc=5
+- '두번째 시그널' 김혜수, 조진웅X이제훈과 한팀 됐다...시청률은 삐끗 4.9% [종합] (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE5VVVctS0VCMVF6UTNFeWNsQkRVN2hrOWxsU1NSODJnR3daT1BHdE5lTmJzRTBMeXlWY202MXlMOWllUU5FaG9ILVA2VmRaa2VRSnVzYXFwVkNoRXJ0TkFZQ3pQVktFaDRGTkhhWlFHN1ZieDDSAXhBVV95cUxPQnpLYzhpYVNMdFhoM0NqVjJPek1sR0tMQmVUUHFHaGJhcnJFMTR0RkcxYVV2TEpXdlNyWDhJWEZpS2xDNjFTbE50QjFJZVZTYkxxbFRXN1E2OW5pdGQwMXFycWJxVGJrMjZ4Wjd3U3RXQWxpa2VydUo?oc=5
 - 호아이 람은 결혼 2개월 만에 응옥 찐과의 관계를 끝냈다고 발표했다. (Vietnam.vn) https://news.google.com/rss/articles/CBMijgFBVV95cUxQVkl2ekxlYlpTV0pEdFZzNWVmd2o0YnN6bUt3MWxsM2tIVDA2MlNJcC1IcmlmajlUcTRMelBWU2ZXM2JtSVcwSVZaa1pibmRxRWw4RFlSRks4aS1ETjV2SnNMb2xLYWJOZmFLMzlMdFgyUHkwWWNRcFUwQ2J2ZV9yY0JzWnFPWmozZTltZEh3?oc=5
 - 드라마로 터진 '재혼 황후'…라인웹툰 유료 회원 8배 키웠다 (글로벌이코노믹) https://news.google.com/rss/articles/CBMiggFBVV95cUxPTUV4MmhNV0NUcXhCQko0VkgyVkZmTENwMlJKZGpGZWlQSzBGeUF5Um9hTnQ1eE05d2xjNlNNaHlfTWs0QURPN3FuNEN1X2tRY19UNmhDSjk4czFkV2RVdmoxR0Q1RF9lWTNHeE1yT1BKUzBwZFJoN0hVM1hWdFhDTmRn?oc=5
 - "영화·드라마로 보는 장애와 자립의 의미 변화" (중도일보) https://news.google.com/rss/articles/CBMibEFVX3lxTE1pRzZlWmVQQ2V5N0RKQ1BPZzhsWkM5SlR1eENwVDF3Rldwbld0ZTJ2MFE1aXpHMEtrOGdQTUdoRDAwZDVzRUtuZUE1d0VFdGVlRlpwdDh3WWp6ZUZuVHBHUWtYQlhydXEzcHJQOQ?oc=5
@@ -41,15 +46,10 @@
 - [연예리포트] 어벤져스·듄 동시 개봉…송혜교·공유까지 연말 흥행 대전 (강릉뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE9rNHBtMXdGX3NkZVBoUngxRlRJUUphRXl0azF5alBnNjBzTUMwSUNVeWx2WUpsb19lWjRYeGUzN3NJLVFvbHQwMGdJSnVHWWtHc0YxOXJLWE5qVXg4OG9KZWNMMDduWGdqTWYwbFp3WQ?oc=5
 - 홍진영, 한밤중 아파트서 폭식 현장 포착?..알고 보니 '반전' 컴백 예고 (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VRDhDcFhwQVYxWnlsVDcyc0kxZHZvMkdMSi1XVmVIbUw0alNSWEhOeTRtWlE5cVZvWDBsRFYtRlpuRDJoMTFSbzJIcF9wMW4zTG5ZbQ?oc=5
 - 권익위, 다문화가족 결혼·출산 지원금 지급 요건 완화 권고 (미디어생활) https://news.google.com/rss/articles/CBMib0FVX3lxTFBLRlh6cExIM0dHSW9UZEpTM1Fkamg0elZXa2lEMzBoOFFpZUdMM1lBSDIzeWRNV3dBZ1V2OEI0UnV1N0k4cWM3dlNReTBia2ZnLUVHRUNXdUhIYlIxelgyakxadHpVQVkyamRkU1NXYw?oc=5
-- 드라마 출연하고 독립유공자 후손에게 5100만원 기부했던 박진영, 종영 후에도 이어진 인기 (www.animalplanet.co.kr) https://news.google.com/rss/articles/CBMiYkFVX3lxTFBDZFZTVi1ZNmRBZFp0ZzlhamdfY3hmOE9lWE5nYkJWZGUxd1lRNkRhV1Bha3Rpa2RNc2lNaDlscFotTWtFRFFDYXdkZ2hWTk1nMVN4OEVXUmJxZC1uYmpfczVn?oc=5
+- 드라마 출연하고 독립유공자 후손에게 5100만원 기부했던 박진영, 종영 후에도 이어진 인기 (애니멀플래닛) https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JNXFVLVBuWHBDeF8ycU9WSzhyRWtzTzF1R2xQRjEyLWE5dEQxQm5wYnBVNXpkNU9xMWFIMWE0ZjBhU1VvZzVoX1I3OWN3VjMxRGprUU9nTXEtM3ZFWUVJ?oc=5
 - 성리, KBS 연예대상 40주년 파티 초대 공연 펼친다 (전남일보|진일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE5NVUdjMTZqWmRsZHZxNlJWU21fcFFfMVc2WkZBMXRrMnZTT1RHUXFSMkI4WjNSaGd5RFF0c1ZWa0lQX1JNQ1VzelRwQndSb25wYmxLTGRLQlVnck1YVGdQcDZYRVpDWHprNTc3c3JEdw?oc=5
 - ‘천국보다 낯선’ 시청률 2.8%, ‘이럴수가’ (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oZ0xQb2VhVmF5SXowdFRGN0tDeXFQbThGWEVnT01zSTV0Z2Z0N2FxS0N5WEV0em5OWmtYY1RFYW1WTVBRMFltU3RvM09aalhsUmJ5Xw?oc=5
 - [포토] 기대되는 연극 ‘리턴 투 햄릿’ (천지일보) https://news.google.com/rss/articles/CBMiakFVX3lxTFBRRm5ndjkwU2lULVp3ZW0zSkQxRVVScGVwMzg5Zl9waDl6MEFIdmRpTXh2NDdBZGlXZU54d0F6XzNzcEhtNnA4SVE3ZXhYbmNROEI1VkRqejFvREJMSlFVeXVaM3pERTNDMkE?oc=5
-- ‘프듀48’ 출연한 AKB48 아이돌, 결혼 발표…신랑은 유명 야구선수 (중앙일보) https://news.google.com/rss/articles/CBMiVkFVX3lxTE12bjk0X1o2X1U0bXdwNl9BU1IyWlhsRVZheVFIYjJ3cGVBUjFod0RSMEhXcUttM053NzZ1NTgxWXdRaC1rcEtyWHhkMDk5aGxHMF9lUzZR?oc=5
+- ‘프듀48’ 출연한 AKB48 아이돌, 결혼 발표…신랑은 유명 야구선수 (미주중앙일보) https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rN0VMWWJVX3doY29WbU1LeTdUR3k3VUJFMDFmZTJ6Vm1nS1NJTS10bzNpRVlXcV9DYjBPQ1Z1Z1l3SEpDc0dMNWxvdi1Za0hXWExFQU1RRzRfX1lqRHp4SzV3?oc=5
+- [포토] 질문에 답하는 배우 김한결 (천지일보) https://news.google.com/rss/articles/CBMiakFVX3lxTE9mR01WNmo3N0t2bHN2aXI2eGdCcXdDWHRLd0hGVGhWbVZwZFYwZ1N5Qy1xNkQwd0l5cUx2bUk4blNEWGpGMjhpUm9fdTRVVzNOMUQ2b2piRlpYM0tuRzIwWmN4TkpTOUdGaEE?oc=5
 - ‘동상이몽2’ 이지혜·태리, 리센느와 합동무대 위해 제이블랙 찾아 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aS0pRMnduSWdYbkxyMFFUYl9uS3VwRm1CLVBCRU1tRGp5YWlGZ0EzcEJweHFLdWcxcnJIcTF0Y3FWYjBxSmYzRWFlSHAyMnFkYmNyMzYyUWd4N0QwWWd4VGN4S0ExUQ?oc=5
-- [포토] 박희정 ‘신인이지만 연기는 베테랑처럼’ (천지일보) https://news.google.com/rss/articles/CBMiakFVX3lxTE16eGstN3VocXZUaEZrWEptYkVGZE9rZHp2WDZuOEprajNHb2laQlNsaWNTLVVXM29UNGxHWUtVLXZOa01EV3B4cmZaN19CM2VyUXJKcTM0SjAxOU1IaGNZblROeV9JQjBEV3c?oc=5
-- 박진영, 12월 드라마 배우 브랜드평판 1위! (아시아뉴스통신) https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2Nm5mbEtjTnFfTS1UZnc0enFkS3RJVXJDZ3U3eTJpc2x3alZyWHdhWFNueEI5Z1pGVkJ6SWE1WDZRTmsweEc0M3hlb241U19vc3BtVEY0TldtNjFr?oc=5
-- '두번째 시그널', 조진웅이 '죗값'을 말할 때 [IZE 진단] (아이즈(ize)) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ub2J0UzlTanA5d3pZb09WdnM0b3pDR0N2czlwdnVKR0xJZVhLYVRPSXBYMm5zWTNVeWhZY190LU1ZbjhpbnNzeFBqZDBQak9tNHphRGM3SGpjYWJIclBuUi1yX292QdIBakFVX3lxTE1XNmNIT1RXamtBdWRRcHVOa2pvY2hRbFVScnptN2V0a052SWI5MXlyVWxzSzh0UHE3aGRDVmxJWUk5TWhSNEtsZmVlT1IwT0ZyZzl4b19NOVY3ZXRTREo4RExjaUdYQzJGRmc?oc=5
-- ‘뜨거운 안녕’ 조현철 “휴지를 옆에 두시는 것을 추천”…종영 2회 앞둔 최종화 관전법 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BeFFXRHhHUGtyeFZ6SnFWRENVVHpvdTZFZllnQlFDeFp0U21aX205Y1FzcXdSTnNodkRaRzhWXzhZTFFBeXRjU1ZURDV4TGlQY1VOT0Vn?oc=5
-- 안재홍, 조우진 찾아가 무전기 공개…이제훈 "한패였어" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pRFdDWTFhZ2hMaFNVNFhfR2hFb1Q1Rk4tOG9HUW5LTWJOd0ZhUUhENmR1NTc0djFsNDRDSVNDdFJ2dFpXa2xuQ1d4MEpyOTY0cUJ5OUp3aFdCczJ6T0gtMWpHWnFSZw?oc=5
-- 결혼 5년 차 부부 10쌍 중 약 3쌍은 자녀 없어…10년 전의 2배 넘어 (웨딩TV) https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WWHBINmtrQ0FrZTNnQk1qR1ZVZXJoTmpnM3I5bXlnLVZJaG13RmRQSldrZ0Iyc09jVUoxUTh0T3c5MHpHNjE1MlNWUncxdTd5dTIxbFh1eEh5MWQyS2Fmcmlhaw?oc=5

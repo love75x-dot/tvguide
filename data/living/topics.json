@@ -1,12 +1,18 @@
 {
- "updated": "2026-12-15T12:08:40.869729+09:00",
+ "updated": "2026-12-15T13:10:50.103393+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 245,
+   "count": 246,
    "angles": [],
    "items": [
+    {
+     "title": "지지율 위기 민주당, ' 김장 물가 방어전' 성과 홍보…\"올해는 '금치' 없...",
+     "link": "https://www.pressian.com/pages/articles/2026121510405473921?utm_source=naver&utm_medium=search",
+     "t": "2026-12-15T12:28:00+09:00",
+     "by": "pressian.com"
+    },
     {
      "title": "남해군 고현면 새마을지도자 협의회 및 부녀회, 김장 나눔 행사",
      "link": "https://www.newsgn.com/news/articleView.html?idxno=592080",
@@ -30,25 +36,25 @@
      "link": "https://www.idomin.com/news/articleView.html?idxno=2022245",
      "t": "2026-12-15T11:32:00+09:00",
      "by": "idomin.com"
-    },
-    {
-     "title": "인천시, 김장 철 식품 집중 단속…제조업체 18곳 점검",
-     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=725584",
-     "t": "2026-12-15T11:29:00+09:00",
-     "by": "newstown.co.kr"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 62,
+   "count": 63,
    "angles": [
-    "주의",
     "절약",
+    "주의",
     "추천"
    ],
    "items": [
+    {
+     "title": "광주 남구, 겨울철 에너지 절약 추진…공공기관 난방 20℃ 이하",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890750",
+     "t": "2026-12-15T12:52:00+09:00",
+     "by": "getnews.co.kr"
+    },
     {
      "title": "전남광주 남구, 가로수 12곳 정비... 공공기관 난방 20℃ 이하로 관리",
      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=519762",
@@ -72,12 +78,6 @@
      "link": "https://www.news1.kr/local/jeju/6387194",
      "t": "2026-12-15T11:13:00+09:00",
      "by": "news1.kr"
-    },
-    {
-     "title": "낮엔 태양광 저장하고 밤엔 난방 …제주서 전기차 배터리 실증",
-     "link": "https://www.yna.co.kr/view/AKR20261215069800056?input=1195m",
-     "t": "2026-12-15T10:27:00+09:00",
-     "by": "yna.co.kr"
     }
    ]
   },
@@ -375,6 +375,34 @@
    ]
   },
   {
+   "name": "절약",
+   "kind": "생활비·절약",
+   "count": 3,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "광주 남구, 겨울철 에너지 절약 추진…공공기관 난방 20℃ 이하",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890750",
+     "t": "2026-12-15T12:52:00+09:00",
+     "by": "getnews.co.kr"
+    },
+    {
+     "title": "경기도, 에너지 절약 우수아파트 6곳 선정",
+     "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170265",
+     "t": "2026-12-14T08:38:00+09:00",
+     "by": "hapt.co.kr"
+    },
+    {
+     "title": "도시가스 절약 캐시백 신청 시작…이사한 집은 작년 고지서부터 확인",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851706",
+     "t": "2026-12-13T21:26:00+09:00",
+     "by": "jemin.com"
+    }
+   ]
+  },
+  {
    "name": "수납",
    "kind": "정리·수납",
    "count": 2,
@@ -391,28 +419,6 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=421598",
      "t": "2026-12-13T16:32:00+09:00",
      "by": "vegannews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "절약",
-   "kind": "생활비·절약",
-   "count": 2,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "경기도, 에너지 절약 우수아파트 6곳 선정",
-     "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170265",
-     "t": "2026-12-14T08:38:00+09:00",
-     "by": "hapt.co.kr"
-    },
-    {
-     "title": "도시가스 절약 캐시백 신청 시작…이사한 집은 작년 고지서부터 확인",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851706",
-     "t": "2026-12-13T21:26:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },
@@ -527,6 +533,22 @@
      "link": "https://www.mk.co.kr/article/12233723",
      "t": "2026-12-14T16:11:00+09:00",
      "by": "mk.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "먼지",
+   "kind": "청소·세탁",
+   "count": 1,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "[위키 꿀팁 ] '면장갑'을 뒤집어 끼고, 히터 먼지는 플러그를 뽑은 뒤 닦으...",
+     "link": "https://www.wikitree.co.kr/articles/1183389",
+     "t": "2026-12-15T12:44:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -656,6 +678,22 @@
      "title": "[건강꿀팁] 손 씻기와 '환기'를 챙기세요, 요리·샤워·모임 뒤 짧게 열...",
      "link": "https://www.wikitree.co.kr/articles/1183166",
      "t": "2026-12-14T19:12:00+09:00",
+     "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "히터",
+   "kind": "계절 살림",
+   "count": 1,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "[위키 꿀팁 ] '면장갑'을 뒤집어 끼고, 히터 먼지는 플러그를 뽑은 뒤 닦으...",
+     "link": "https://www.wikitree.co.kr/articles/1183389",
+     "t": "2026-12-15T12:44:00+09:00",
      "by": "wikitree.co.kr"
     }
    ]

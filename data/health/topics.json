@@ -1,10 +1,52 @@
 {
- "updated": "2026-12-15T12:08:40.869729+09:00",
+ "updated": "2026-12-15T13:10:50.103393+09:00",
  "topics": [
+  {
+   "name": "혈당",
+   "kind": "질환·증상",
+   "count": 31,
+   "angles": [
+    "에 좋은",
+    "먹는 법",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "“밥 먹고 10분만 걸어도”… 혈당 급상승 막는 돈 안 드는 생활습관 5가...",
+     "link": "https://kormedi.com/?p=2924668",
+     "t": "2026-12-15T12:49:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "한국인들 자주 먹는 건데… 의사가 경고한 '혈당 오르고 살찌는 음식'",
+     "link": "https://www.wikitree.co.kr/articles/1183292",
+     "t": "2026-12-15T11:02:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "“혈당 관리에 도움”… 내분비내과 의사가 매주 먹는 음식 4가지",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402456.html",
+     "t": "2026-12-15T08:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "하체 근육 키우고 혈당 관리 까지 돕는 맨몸 운동",
+     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34276",
+     "t": "2026-12-15T06:56:00+09:00",
+     "by": "jhealthmedia.joins.com"
+    },
+    {
+     "title": "“ 혈당 높다면 지금 확인해 보세요”…매일 쓰는 칫솔에 ‘이것’ 있으...",
+     "link": "https://www.sedaily.com/article/20126641?ref=naver",
+     "t": "2026-12-15T06:02:00+09:00",
+     "by": "sedaily.com"
+    }
+   ]
+  },
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 31,
+   "count": 30,
    "angles": [
     "에 좋은",
     "부작용",
@@ -40,48 +82,6 @@
      "link": "https://www.radiokorea.com/news/article.php?uid=512503",
      "t": "2026-12-14T21:40:00+09:00",
      "by": "radiokorea.com"
-    }
-   ]
-  },
-  {
-   "name": "혈당",
-   "kind": "질환·증상",
-   "count": 30,
-   "angles": [
-    "에 좋은",
-    "먹는 법",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "한국인들 자주 먹는 건데… 의사가 경고한 '혈당 오르고 살찌는 음식'",
-     "link": "https://www.wikitree.co.kr/articles/1183292",
-     "t": "2026-12-15T11:02:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "“혈당 관리에 도움”… 내분비내과 의사가 매주 먹는 음식 4가지",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402456.html",
-     "t": "2026-12-15T08:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "하체 근육 키우고 혈당 관리 까지 돕는 맨몸 운동",
-     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34276",
-     "t": "2026-12-15T06:56:00+09:00",
-     "by": "jhealthmedia.joins.com"
-    },
-    {
-     "title": "“ 혈당 높다면 지금 확인해 보세요”…매일 쓰는 칫솔에 ‘이것’ 있으...",
-     "link": "https://www.sedaily.com/article/20126641?ref=naver",
-     "t": "2026-12-15T06:02:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "하루걸러 먹었더니…당뇨 생쥐 혈당, 5주 만에 정상",
-     "link": "https://www.voakorea.com/a/8234799.html",
-     "t": "2026-12-15T00:25:00+09:00",
-     "by": "voakorea.com"
     }
    ]
   },
@@ -295,7 +295,7 @@
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 11,
+   "count": 10,
    "angles": [
     "부작용"
    ],
@@ -450,6 +450,48 @@
    ]
   },
   {
+   "name": "우유",
+   "kind": "식품·제철",
+   "count": 6,
+   "angles": [
+    "먹는 법",
+    "에 좋은",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "어르신의 건강한 노후를 위한 국산 우유… 영양복지의 새로운 가능성",
+     "link": "https://www.dt.co.kr/article/12100702?ref=naver",
+     "t": "2026-12-15T12:58:00+09:00",
+     "by": "dt.co.kr"
+    },
+    {
+     "title": "\"어르신, 매일 우유 한 잔 마시면 연간 2조원 아낀다\" 새 연구 결과",
+     "link": "https://www.mt.co.kr/thebio/2026/12/14/2026121414174995705",
+     "t": "2026-12-14T15:15:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "초고령사회 속 국산 우유의 가치는···어르신 영양지원부터 사회경제...",
+     "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57461",
+     "t": "2026-12-14T14:44:00+09:00",
+     "by": "enetnews.co.kr"
+    },
+    {
+     "title": "노년층 우유 섭취 시 직접비용 절감 기대",
+     "link": "http://www.bokuennews.com/news/article.html?no=288611",
+     "t": "2026-12-14T09:50:00+09:00",
+     "by": "bokuennews.com"
+    },
+    {
+     "title": "문 앞에 우유 2개 쌓이면 신고…고독사 예방 나선 유통업계",
+     "link": "https://www.segye.com/newsView/20261214503347?OutUrl=naver",
+     "t": "2026-12-14T09:20:00+09:00",
+     "by": "segye.com"
+    }
+   ]
+  },
+  {
    "name": "콜레스테롤",
    "kind": "질환·증상",
    "count": 6,
@@ -533,48 +575,6 @@
    ]
   },
   {
-   "name": "우유",
-   "kind": "식품·제철",
-   "count": 5,
-   "angles": [
-    "먹는 법",
-    "에 좋은",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "\"어르신, 매일 우유 한 잔 마시면 연간 2조원 아낀다\" 새 연구 결과",
-     "link": "https://www.mt.co.kr/thebio/2026/12/14/2026121414174995705",
-     "t": "2026-12-14T15:15:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "초고령사회 속 국산 우유의 가치는···어르신 영양지원부터 사회경제...",
-     "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57461",
-     "t": "2026-12-14T14:44:00+09:00",
-     "by": "enetnews.co.kr"
-    },
-    {
-     "title": "노년층 우유 섭취 시 직접비용 절감 기대",
-     "link": "http://www.bokuennews.com/news/article.html?no=288611",
-     "t": "2026-12-14T09:50:00+09:00",
-     "by": "bokuennews.com"
-    },
-    {
-     "title": "문 앞에 우유 2개 쌓이면 신고…고독사 예방 나선 유통업계",
-     "link": "https://www.segye.com/newsView/20261214503347?OutUrl=naver",
-     "t": "2026-12-14T09:20:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "일반 우유와 탈지우유, 지방 함량만으로 건강상 이점 판단하기 어려워",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631198",
-     "t": "2026-12-12T15:20:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "위암",
    "kind": "질환·증상",
    "count": 5,
@@ -653,46 +653,6 @@
    ]
   },
   {
-   "name": "커피",
-   "kind": "식품·제철",
-   "count": 5,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "커피, 하루 몇 잔이 뇌졸중 위험 가장 낮출까? 연구가 찾은 '황금 비율'",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=581806&class=27&grp=",
-     "t": "2026-12-15T08:02:00+09:00",
-     "by": "joseilbo.com"
-    },
-    {
-     "title": "커피에 설탕도 시럽도 안 넣었는데… 콜레스테롤 수치 높일 수 있는 '의...",
-     "link": "https://www.wikitree.co.kr/articles/1181995",
-     "t": "2026-12-14T09:30:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "\"카페인 없이도 번쩍\"…‘건강한 각성’ 내세운 에너지음료·커피 뜬다",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01695766645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-13T15:37:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "아침 커피에 이것 넣으면 단백질 보충… 영양 사가 추천한 7가지",
-     "link": "https://www.segye.com/newsView/20261213502659?OutUrl=naver",
-     "t": "2026-12-13T09:21:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "“오후 3시 이후엔 커피 마시지 마라”…의사가 조언한 심장 건강 지키...",
-     "link": "https://kormedi.com/?p=2922255",
-     "t": "2026-12-12T13:06:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
    "name": "탈모",
    "kind": "질환·증상",
    "count": 5,
@@ -733,6 +693,46 @@
    ]
   },
   {
+   "name": "허리디스크",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "자생한방병원, 초음파 유도 약침 치료 급성 허리디스크 증례 발표",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124856",
+     "t": "2026-12-15T12:42:00+09:00",
+     "by": "bbsi.co.kr"
+    },
+    {
+     "title": "초음파 유도 약침 중심 치료 후 족하수 동반 급성 허리디스크 환자 근력...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02788006645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-15T11:22:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "허리에서 다리까지 이어지는 통증… 만성 허리디스크 증상과 비수술 치...",
+     "link": "http://www.bokuennews.com/news/article.html?no=288712",
+     "t": "2026-12-15T10:50:00+09:00",
+     "by": "bokuennews.com"
+    },
+    {
+     "title": "“초음파 한의통합치료, 족하수 동반 허리디스크 통증 개선 효과 확인”",
+     "link": "https://news.mtn.co.kr/article/2026121510310780938",
+     "t": "2026-12-15T10:32:00+09:00",
+     "by": "mtn.co.kr"
+    },
+    {
+     "title": "자생한방병원, 족하수 동반 허리디스크 환자 '초음파 유도 약침' 치료 증...",
+     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372034",
+     "t": "2026-12-15T09:08:00+09:00",
+     "by": "ftoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 4,
@@ -767,36 +767,36 @@
    ]
   },
   {
-   "name": "허리디스크",
-   "kind": "질환·증상",
+   "name": "커피",
+   "kind": "식품·제철",
    "count": 4,
    "angles": [
-    "효능"
+    "부작용"
    ],
    "items": [
     {
-     "title": "초음파 유도 약침 중심 치료 후 족하수 동반 급성 허리디스크 환자 근력...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02788006645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-15T11:22:00+09:00",
+     "title": "커피, 하루 몇 잔이 뇌졸중 위험 가장 낮출까? 연구가 찾은 '황금 비율'",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=581806&class=27&grp=",
+     "t": "2026-12-15T08:02:00+09:00",
+     "by": "joseilbo.com"
+    },
+    {
+     "title": "커피에 설탕도 시럽도 안 넣었는데… 콜레스테롤 수치 높일 수 있는 '의...",
+     "link": "https://www.wikitree.co.kr/articles/1181995",
+     "t": "2026-12-14T09:30:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "\"카페인 없이도 번쩍\"…‘건강한 각성’ 내세운 에너지음료·커피 뜬다",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01695766645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-13T15:37:00+09:00",
      "by": "edaily.co.kr"
     },
     {
-     "title": "허리에서 다리까지 이어지는 통증… 만성 허리디스크 증상과 비수술 치...",
-     "link": "http://www.bokuennews.com/news/article.html?no=288712",
-     "t": "2026-12-15T10:50:00+09:00",
-     "by": "bokuennews.com"
-    },
-    {
-     "title": "“초음파 한의통합치료, 족하수 동반 허리디스크 통증 개선 효과 확인”",
-     "link": "https://news.mtn.co.kr/article/2026121510310780938",
-     "t": "2026-12-15T10:32:00+09:00",
-     "by": "mtn.co.kr"
-    },
-    {
-     "title": "자생한방병원, 족하수 동반 허리디스크 환자 '초음파 유도 약침' 치료 증...",
-     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372034",
-     "t": "2026-12-15T09:08:00+09:00",
-     "by": "ftoday.co.kr"
+     "title": "아침 커피에 이것 넣으면 단백질 보충… 영양 사가 추천한 7가지",
+     "link": "https://www.segye.com/newsView/20261213502659?OutUrl=naver",
+     "t": "2026-12-13T09:21:00+09:00",
+     "by": "segye.com"
     }
    ]
   },
@@ -938,6 +938,28 @@
    ]
   },
   {
+   "name": "폐암",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "류마티스관절염 환자, 폐암 진단 후 항류마티스제 사용과 3년 사망 위험...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631664",
+     "t": "2026-12-15T13:10:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "폐암 5년 생존 후에도 CT 검사…사망률 34% 낮아",
+     "link": "http://www.bokuennews.com/news/article.html?no=288605",
+     "t": "2026-12-13T21:38:00+09:00",
+     "by": "bokuennews.com"
+    }
+   ]
+  },
+  {
    "name": "피로",
    "kind": "질환·증상",
    "count": 2,
@@ -986,20 +1008,6 @@
      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141642475260249",
      "t": "2026-12-15T09:20:00+09:00",
      "by": "dnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "갱년기",
-   "kind": "질환·증상",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "[100세건강] 중년 여성 괴롭히는 갱년기…증상 따라 치료 제각각",
-     "link": "https://www.news1.kr/bio/welfare-medical/6383075",
-     "t": "2026-12-13T10:00:00+09:00",
-     "by": "news1.kr"
     }
    ]
   }

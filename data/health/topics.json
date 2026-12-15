@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:08:33.932174+09:00",
+ "updated": "2026-12-15T23:08:37.428932+09:00",
  "topics": [
   {
    "name": "독감",
@@ -46,14 +46,20 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 33,
+   "count": 34,
    "angles": [
     "효능",
     "에 좋은",
-    "먹는 법",
-    "부작용"
+    "부작용",
+    "먹는 법"
    ],
    "items": [
+    {
+     "title": "식후 혈당 올렸으니 무조건 나쁜 음식? 연속 혈당 측정기 수치에 휘둘리지...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121502604.html",
+     "t": "2026-12-15T23:01:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "\"혈당 잡고 발암물질 배출 돕고\"… 방울양배추의 건강 효능 4가지",
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71477",
@@ -77,12 +83,6 @@
      "link": "https://www.sedaily.com/article/20127117?ref=naver",
      "t": "2026-12-15T18:43:00+09:00",
      "by": "sedaily.com"
-    },
-    {
-     "title": "“살 빠지고, 혈당 안정” 30kg 감량 지연수 매일 한다는 ‘운동 루틴’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121502729.html",
-     "t": "2026-12-15T18:31:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -132,7 +132,7 @@
   {
    "name": "유방암",
    "kind": "질환·증상",
-   "count": 19,
+   "count": 18,
    "angles": [
     "부작용"
    ],
@@ -251,56 +251,21 @@
    ]
   },
   {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 12,
-   "angles": [
-    "효능",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "마운자로가 ‘다이어트 주사’로만 불려선 안 되는 이유",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121501895.html",
-     "t": "2026-12-15T14:55:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "“ 음식 을 돌 보듯 본다” 태연 다이어트 비결… 배고플 때만 먹기",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121501046.html",
-     "t": "2026-12-15T10:48:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "빼는 것보다 지키는 것: 마운자로와 한의 다이어트, 내 몸에 맞는 길은...",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124762",
-     "t": "2026-12-15T09:40:00+09:00",
-     "by": "bbsi.co.kr"
-    },
-    {
-     "title": "“6개월 만에 18kg 감량” 황재균이 다이어트 중 즐겨 먹은 ‘밥’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401900.html",
-     "t": "2026-12-14T17:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "2027 다이어트 성공비결/ 서울행복내과 이창현 [내몸에닥터]",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98582",
-     "t": "2026-12-14T15:50:00+09:00",
-     "by": "aftertherain.kr"
-    }
-   ]
-  },
-  {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 11,
+   "count": 12,
    "angles": [
     "부작용",
     "에 좋은",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "“치매 위험 낮추는 과일 따로 있다”…전문가가 권장한 일주일 섭취 량",
+     "link": "https://www.radiokorea.com/news/article.php?uid=512617",
+     "t": "2026-12-15T22:40:00+09:00",
+     "by": "radiokorea.com"
+    },
     {
      "title": "한국인 10명 중 7명 감염이라는데…치매 위험 높이는 이 바이러스",
      "link": "https://www.hankyung.com/article/2026121521807",
@@ -324,12 +289,47 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121501241.html",
      "t": "2026-12-15T15:01:00+09:00",
      "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 11,
+   "angles": [
+    "효능",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "마운자로가 ‘다이어트 주사’로만 불려선 안 되는 이유",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121501895.html",
+     "t": "2026-12-15T14:55:00+09:00",
+     "by": "health.chosun.com"
     },
     {
-     "title": "MRI로 3분 만에 ‘뇌 나이’ 측정…아주대병원, 치매 위험 예측 AI 개발",
-     "link": "https://www.mk.co.kr/article/12234453",
-     "t": "2026-12-15T11:12:00+09:00",
-     "by": "mk.co.kr"
+     "title": "“ 음식 을 돌 보듯 본다” 태연 다이어트 비결… 배고플 때만 먹기",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121501046.html",
+     "t": "2026-12-15T10:48:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "“6개월 만에 18kg 감량” 황재균이 다이어트 중 즐겨 먹은 ‘밥’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401900.html",
+     "t": "2026-12-14T17:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "2027 다이어트 성공비결/ 서울행복내과 이창현 [내몸에닥터]",
+     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98582",
+     "t": "2026-12-14T15:50:00+09:00",
+     "by": "aftertherain.kr"
+    },
+    {
+     "title": "\"비만약도 다이어트 \"…'월1회' 개발나선 제약사들",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907943",
+     "t": "2026-12-14T14:30:00+09:00",
+     "by": "newsis.com"
     }
    ]
   },

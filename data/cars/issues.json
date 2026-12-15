@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-15T22:08:33.932174+09:00",
+ "updated": "2026-12-15T23:08:37.428932+09:00",
  "car": [
   {
    "name": "전기차",
-   "count": 56,
+   "count": 51,
    "items": [
+    {
+     "title": "전기차 타본 10명 중 8명 \"다음 차도 전기차 \"…충전비·신기술 장점",
+     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149664",
+     "t": "2026-12-15T22:38:00+09:00",
+     "by": "gpkorea.com"
+    },
+    {
+     "title": "[트렌드 포커스] 배터리 빼고 파는 전기차 , 중국 공세 막을까",
+     "link": "http://www.sisacast.kr/news/articleView.html?idxno=103139",
+     "t": "2026-12-15T22:18:00+09:00",
+     "by": "sisacast.kr"
+    },
     {
      "title": "수입 전기차 만족도 국산보다 26점 높아…재구매 의향도 79%",
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2031475",
@@ -22,60 +34,48 @@
      "link": "http://www.breaknews.com/1260445",
      "t": "2026-12-15T20:20:00+09:00",
      "by": "breaknews.com"
-    },
-    {
-     "title": "수입 전기차 주 79% “또 전기차 사겠다”",
-     "link": "https://www.khan.co.kr/article/202612152020005",
-     "t": "2026-12-15T20:20:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "차량용 승강기로만 연결된 지하주차장, 전기차 충전기 설치 제한 추진",
-     "link": "https://www.electimes.com/news/articleView.html?idxno=376102",
-     "t": "2026-12-15T20:10:00+09:00",
-     "by": "electimes.com"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 34,
+   "count": 38,
    "items": [
     {
-     "title": "테슬라, 유럽 자율주행 서비스 확대…EU 회원국 표결 통과",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04808486645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-15T21:47:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "GM 테슬라 자율주행 개발 책임자 출신 앤더슨 사장 선임 : 차기 CEO 승계...",
+     "link": "https://www.huffingtonpost.kr/article/262949",
+     "t": "2026-12-15T22:56:00+09:00",
+     "by": "huffingtonpost.kr"
     },
     {
-     "title": "테슬라, 유럽 자율주행 시장 공략 본격화…EU 승인안 가결",
-     "link": "https://www.sedaily.com/article/20127149?ref=naver",
-     "t": "2026-12-15T21:02:00+09:00",
-     "by": "sedaily.com"
+     "title": "EU, 테슬라 자율주행 승인안 통과…27개 회원국 전역 확대",
+     "link": "https://www.joongang.co.kr/article/25487813",
+     "t": "2026-12-15T22:49:00+09:00",
+     "by": "joongang.co.kr"
     },
     {
-     "title": "테슬라 , 자율주행 EU 승인 문턱 넘었다⋯ FSD 유럽 전역 확대되나",
-     "link": "https://www.viva100.com/article/20261215501317",
-     "t": "2026-12-15T20:58:00+09:00",
-     "by": "viva100.com"
+     "title": "오토노머스에이투지, AI 자율주행 모델 공개⋯ 라이다·고정밀지도 의존...",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603044",
+     "t": "2026-12-15T22:40:00+09:00",
+     "by": "autodaily.co.kr"
     },
     {
-     "title": "EU, 테슬라 자율주행 사용 승인…유럽 전역으로 확대",
-     "link": "https://www.news1.kr/world/europe/6388035",
-     "t": "2026-12-15T20:47:00+09:00",
-     "by": "news1.kr"
+     "title": "테슬라, EU서 자율주행 돌파구…27개 회원국서 핸즈프리 승인",
+     "link": "https://www.hankyung.com/article/202612152207i",
+     "t": "2026-12-15T22:22:00+09:00",
+     "by": "hankyung.com"
     },
     {
-     "title": "유럽 자율주행 시장 빗장 풀었다…테슬라 FSD 승인",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124259",
-     "t": "2026-12-15T20:30:00+09:00",
-     "by": "4th.kr"
+     "title": "유럽에서도 테슬라 ' 자율주행 ' 이용할 수 있다",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894601",
+     "t": "2026-12-15T22:18:00+09:00",
+     "by": "hansbiz.co.kr"
     }
    ]
   },
   {
    "name": "현대차",
-   "count": 40,
+   "count": 37,
    "items": [
     {
      "title": "현대차 호세 무뇨스 \"美 투자 절반 진행…2030년 신차 100종 이상\"",
@@ -111,8 +111,26 @@
   },
   {
    "name": "투자",
-   "count": 32,
+   "count": 35,
    "items": [
+    {
+     "title": "이 대통령, G20 제1세션서 반도체·AI 등 '3대 메가프로젝트' 투자 계획...",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894643&plink=ORI&cooper=NAVER",
+     "t": "2026-12-15T23:12:00+09:00",
+     "by": "sbs.co.kr"
+    },
+    {
+     "title": "李 대통령 \"3대 메가프로젝트 과감히 투자…도전 문턱 낮춰야\"",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=95176",
+     "t": "2026-12-15T23:04:00+09:00",
+     "by": "the-today.com"
+    },
+    {
+     "title": "李대통령 \"3대메가 과감히 투자…규제혁신으로 도전문턱 낮춰야\"(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261214177751001?input=1195m",
+     "t": "2026-12-15T22:36:00+09:00",
+     "by": "yna.co.kr"
+    },
     {
      "title": "LG이노텍, 반도체 기판 사업에 3조 투자",
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722779",
@@ -124,31 +142,19 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783106",
      "t": "2026-12-15T20:52:00+09:00",
      "by": "gukjenews.com"
-    },
-    {
-     "title": "현대차 호세 무뇨스 \"美 투자 절반 진행…2030년 신차 100종 이상\"",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894577",
-     "t": "2026-12-15T20:30:00+09:00",
-     "by": "hansbiz.co.kr"
-    },
-    {
-     "title": "[종합] 李대통령, G20서 투자·규제혁신 제안…트럼프 만찬·유럽 정상 ...",
-     "link": "https://www.newspim.com/news/view/20261215001218",
-     "t": "2026-12-15T20:14:00+09:00",
-     "by": "newspim.com"
-    },
-    {
-     "title": "LG이노텍, 반도체 기판에 3조원 투자… AI 시대 새 성장축 키운다",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364463",
-     "t": "2026-12-15T18:50:00+09:00",
-     "by": "biztribune.co.kr"
     }
    ]
   },
   {
    "name": "배터리",
-   "count": 29,
+   "count": 27,
    "items": [
+    {
+     "title": "[트렌드 포커스] 배터리 빼고 파는 전기차 , 중국 공세 막을까",
+     "link": "http://www.sisacast.kr/news/articleView.html?idxno=103139",
+     "t": "2026-12-15T22:18:00+09:00",
+     "by": "sisacast.kr"
+    },
     {
      "title": "한국앤컴퍼니, 미국 전기 픽업트럭에 '12V 배터리' 공급…북미 시장 공...",
      "link": "http://www.bizwnews.com/news/articleView.html?idxno=155313",
@@ -172,12 +178,6 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=04565766645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-15T19:17:00+09:00",
      "by": "edaily.co.kr"
-    },
-    {
-     "title": "한국앤컴퍼니, 美 슬레이트 전기 픽업트럭에 배터리 공급",
-     "link": "http://autotimes.co.kr/detail.php?number=690395&thread=27",
-     "t": "2026-12-15T18:46:00+09:00",
-     "by": "autotimes.co.kr"
     }
    ]
   },
@@ -221,7 +221,7 @@
  "moto": [
   {
    "name": "분신 시도",
-   "count": 17,
+   "count": 15,
    "items": [
     {
      "title": "‘경비 초소’에 ‘분신 시도’까지…‘ 오토바이 배달’ 갈등 고조",
@@ -257,7 +257,7 @@
   },
   {
    "name": "오토바",
-   "count": 30,
+   "count": 28,
    "items": [
     {
      "title": "‘경비 초소’에 ‘분신 시도’까지…‘ 오토바이 배달’ 갈등 고조",

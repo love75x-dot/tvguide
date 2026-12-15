@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-15 22:08 (한국 시간)
+갱신: 2026-12-15 23:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 316건) · 많이 다룬 방향: 주의
 - **난방** (계절 살림, 기사 77건) · 많이 다룬 방향: 주의, 절약, 추천
@@ -33,6 +33,8 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 애월고 4-H 학생회·교직원, 사제동행 김장 나눔 (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=429888
+- 함양읍 자원봉사협의회, 400포기 김장 나눔 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601026
 - [위키 꿀팁 ] 소파 눌린 자리에 '얼음'을 놓아 보세요…카펫 결이 살아납... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183558
 - 김병진 의원, 전기공사기업인 사회공헌 행사 참석… 김장 나눔 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3783152
 - 새마을지도자아라동부녀회 '사랑의 김장 김치 나눔' 펼쳐 (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=429866
@@ -51,5 +53,3 @@
 - 부산 사상구, 1만 세대 김장 나눔…취약계층 겨울나기 지원 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3783089
 - 진주시, 육상부 감독 훈련비 초과집행 환수 (gnnews.co.kr) https://www.gnnews.co.kr/news/articleView.html?idxno=651707
 - “ 세탁 기 문 아래 물이 왜?” 고무 패킹에 남는 이유 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=422911
-- 전주시, 수도계량기 동파 신고 대응 상황실 운영 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739567&ref=A
-- 전북혁신도시 3개 공공기관, ‘사랑의 김장 나눔’ 열어 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739551&ref=A

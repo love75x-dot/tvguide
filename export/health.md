@@ -1,14 +1,14 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-15 22:08 (한국 시간)
+갱신: 2026-12-15 23:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 35건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **혈당** (질환·증상, 기사 33건) · 많이 다룬 방향: 효능, 에 좋은, 먹는 법, 부작용
+- **혈당** (질환·증상, 기사 34건) · 많이 다룬 방향: 효능, 에 좋은, 부작용, 먹는 법
 - **고혈압** (질환·증상, 기사 29건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
-- **유방암** (질환·증상, 기사 19건) · 많이 다룬 방향: 부작용
+- **유방암** (질환·증상, 기사 18건) · 많이 다룬 방향: 부작용
 - **감기** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용
 - **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 효능, 먹는 법
-- **다이어트** (운동·생활, 기사 12건) · 많이 다룬 방향: 효능, 에 좋은
-- **치매** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **치매** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **다이어트** (운동·생활, 기사 11건) · 많이 다룬 방향: 효능, 에 좋은
 - **혈압** (질환·증상, 기사 10건)
 - **당뇨** (질환·증상, 기사 9건)
 - **허리디스크** (질환·증상, 기사 8건) · 많이 다룬 방향: 효능
@@ -18,6 +18,14 @@
 - **걷기** (운동·생활, 기사 5건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 
 ## 최근 24시간 건강 소식
+- 부산시, 문화·건강·데이터 혁신…미래도시 경쟁력 높인다 (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=91570
+- 릴리 '파운다요', 美 당뇨병 적응증 확대…경구용 GLP-1 시장 공략 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=308980
+- 식후 혈당 올렸으니 무조건 나쁜 음식? 연속 혈당 측정기 수치에 휘둘리지... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/15/2026121502604.html
+- 남해군, 건강증진사업 표창 수상 '3관왕' (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601038
+- “살과 부기 쏙쏙 빠진다”… 의사가 극찬한 ‘최고의 음식 조합’ (kormedi.com) https://kormedi.com/?p=2925401
+- 셀트리온, 글로벌 두드러기 포럼서 '옴리클로' 연구 결과 발표 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364438
+- “치매 위험 낮추는 과일 따로 있다”…전문가가 권장한 일주일 섭취 량 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512617
+- 충남연구원, 실내공기질 기준 재설정 제안…실측 자료·시설 특성 반영 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3783183
 - 메디스비, 환자가 있는 곳으로 찾아가는 재활로봇…‘로보암’ 의료기... (venturesquare.net) https://www.venturesquare.net/1137518/
 - "혈당 잡고 발암물질 배출 돕고"… 방울양배추의 건강 효능 4가지 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71477
 - 추위 앞두고 한랭 질환 주의.. 작업자 예방 강화 (andongmbc.co.kr) http://andongmbc.co.kr/adboard/NewsView86272
@@ -40,11 +48,3 @@
 - 키트루다도 고전한 MSS 대장암…넥스아이 ‘NXI-201’ 더했더니 (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336673
 - [경일칼럼]운동에 대한 엉뚱한 걱정들 (김혜란 방송인 현 TBN경남교통방... (gnnews.co.kr) https://www.gnnews.co.kr/news/articleView.html?idxno=651693
 - 오츠카, 유전자 변이 루게릭병 치료제 美 혁신치료제 지정 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424222
-- [사설] 독감 ·RSV 급증, 방역수칙 철저히 지키자 (knnews.co.kr) https://www.knnews.co.kr/news/articleView.php?idxno=1557615
-- 신영증권, H감염 질환 재단과 협약…기부신탁으로 유산기부 지원 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155159
-- "AI가 어르신 건강 살펴드려요" 市 디지털 돌봄 확대 (fnnews.com) https://www.fnnews.com/news/202612151917437386
-- 내시경서 '대장용종' 나왔다면 주목…암 전단계 되돌리는 방법 (insight.co.kr) https://www.insight.co.kr/news/586222
-- 용산구, 2026년 서울시 심뇌혈관 질환 예방 관리사업에서 우수기관으로 선... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=324941
-- 고혈압·당뇨병 등록 관리 개편…내년 7월 통합센터 20곳 추가 목표 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=852090
-- 이 닦았을 뿐인데 혈당 오를 수도…매일 쓰는 칫솔에 이런 '비밀'이? (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121517591476016
-- [CEO 칼럼] 기후 변화 시대, 건강을 지키는 생활 원칙 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20261216.22019005146

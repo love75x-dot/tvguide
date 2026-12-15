@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-16T04:08:32.925771+09:00",
+ "updated": "2026-12-16T05:08:38.539215+09:00",
  "car": [
   {
    "name": "자율주행",
-   "count": 37,
+   "count": 36,
    "items": [
+    {
+     "title": "'테슬라 자율주행 ' 유럽서 확대…EU, 27개국 전역 허용",
+     "link": "https://biz.sbs.co.kr/article_hub/20000352996?division=NAVER",
+     "t": "2026-12-16T04:17:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
     {
      "title": "EU, ‘테슬라 자율주행 ’ 27개국 전역 허용…머스크 “지지 감사”",
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739852&ref=A",
@@ -28,19 +34,19 @@
      "link": "https://www.viva100.com/article/20261216500006",
      "t": "2026-12-16T01:58:00+09:00",
      "by": "viva100.com"
-    },
-    {
-     "title": "' 자율주행 ' 테슬라, 유럽 전역 달린다",
-     "link": "https://www.hankyung.com/article/2026121522141",
-     "t": "2026-12-16T01:24:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 42,
+   "count": 41,
    "items": [
+    {
+     "title": "서울 신규 등록 자동차 4대 중 1대는 전기차",
+     "link": "https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/16/20261216018002?wlog_tag3=naver",
+     "t": "2026-12-16T05:03:00+09:00",
+     "by": "seoul.co.kr"
+    },
     {
      "title": "[글로벌 특징주] 中 전기차 시장에서 입지 좁아진 '아우디'…현지 경영...",
      "link": "https://www.newspim.com/news/view/20261216000023",
@@ -64,18 +70,12 @@
      "link": "https://www.gpkorea.com/news/articleView.html?idxno=149664",
      "t": "2026-12-15T22:38:00+09:00",
      "by": "gpkorea.com"
-    },
-    {
-     "title": "[트렌드 포커스] 배터리 빼고 파는 전기차 , 중국 공세 막을까",
-     "link": "http://www.sisacast.kr/news/articleView.html?idxno=103139",
-     "t": "2026-12-15T22:18:00+09:00",
-     "by": "sisacast.kr"
     }
    ]
   },
   {
    "name": "투자",
-   "count": 37,
+   "count": 35,
    "items": [
     {
      "title": "김정관 장관 방미, 76억 달러 추가 투자 요구에 \"타당성 따져볼 것\"",
@@ -111,7 +111,7 @@
   },
   {
    "name": "현대차",
-   "count": 31,
+   "count": 29,
    "items": [
     {
      "title": "무뇨스 사장 연말메시지 \"새 모델 100종\" 현대차 야심찬 공세 예고",
@@ -183,8 +183,14 @@
   },
   {
    "name": "요구 타당성",
-   "count": 10,
+   "count": 11,
    "items": [
+    {
+     "title": "방미 김정관 “미 76억 달러 추가 투자금 납입 요구, 타당성 논의할 것...",
+     "link": "https://www.khan.co.kr/article/202612160440001",
+     "t": "2026-12-16T04:40:00+09:00",
+     "by": "khan.co.kr"
+    },
     {
      "title": "김정관, 미국 76억불 추가 투자금 납입 요구에 “타당성 논의”",
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739846&ref=A",
@@ -208,12 +214,6 @@
      "link": "https://www.nocutnews.co.kr/news/6622388?utm_source=naver&utm_medium=article&utm_campaign=20261216020019",
      "t": "2026-12-16T02:01:00+09:00",
      "by": "nocutnews.co.kr"
-    },
-    {
-     "title": "방미 김정관 “美 76억달러 추가 투자 요구 타당성 논의…15% 관세 유지...",
-     "link": "https://www.segye.com/newsView/20261216500651?OutUrl=naver",
-     "t": "2026-12-16T01:53:00+09:00",
-     "by": "segye.com"
     }
    ]
   }
@@ -221,8 +221,14 @@
  "moto": [
   {
    "name": "분신 시도",
-   "count": 15,
+   "count": 16,
    "items": [
+    {
+     "title": "‘배달 오토바이 금지’ 청담동 아파트서 50대 라이더 분신 시도",
+     "link": "https://www.donga.com/news/Society/article/all/20261216/135207694/2",
+     "t": "2026-12-16T04:31:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "‘경비 초소’에 ‘분신 시도’까지…‘ 오토바이 배달’ 갈등 고조",
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739608&ref=A",
@@ -246,19 +252,19 @@
      "link": "https://www.ytn.co.kr/_ln/0103_202612151828560232",
      "t": "2026-12-15T18:28:00+09:00",
      "by": "ytn.co.kr"
-    },
-    {
-     "title": "배달 오토바이 출입 갈등 빚은 청담동 아파트 앞서 배달기사 분신 시도",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62242",
-     "t": "2026-12-15T18:26:00+09:00",
-     "by": "starnewsk.com"
     }
    ]
   },
   {
    "name": "오토바",
-   "count": 28,
+   "count": 29,
    "items": [
+    {
+     "title": "‘배달 오토바이 금지’ 청담동 아파트서 50대 라이더 분신 시도",
+     "link": "https://www.donga.com/news/Society/article/all/20261216/135207694/2",
+     "t": "2026-12-16T04:31:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "‘경비 초소’에 ‘분신 시도’까지…‘ 오토바이 배달’ 갈등 고조",
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739608&ref=A",
@@ -282,12 +288,6 @@
      "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/15/2026121590244.html",
      "t": "2026-12-15T19:41:00+09:00",
      "by": "tvchosun.com"
-    },
-    {
-     "title": "‘배달 오토바이 ’ 감시 초소?…아파트 측 “방한용”",
-     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564655",
-     "t": "2026-12-15T19:34:00+09:00",
-     "by": "ichannela.com"
     }
    ]
   },

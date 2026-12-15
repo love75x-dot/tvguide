@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:08:32.925771+09:00",
+ "updated": "2026-12-16T05:08:38.539215+09:00",
  "topics": [
   {
    "name": "이강인",
@@ -131,13 +131,31 @@
   {
    "name": "손흥민",
    "kind": "축구",
-   "count": 68,
+   "count": 71,
    "angles": [
     "경기 결과",
     "대표팀",
     "부상"
    ],
    "items": [
+    {
+     "title": "손흥민 도, 뮐러도 갔는데…MLS행 거절하고 나폴리행 후회 막심, 결국 유...",
+     "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102346",
+     "t": "2026-12-16T05:00:00+09:00",
+     "by": "fourfourtwo.co.kr"
+    },
+    {
+     "title": "[오피셜] 손흥민 은 후보에도 없었다...'신' 메시 26골 17도움 미친 독주...",
+     "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102348",
+     "t": "2026-12-16T04:35:00+09:00",
+     "by": "fourfourtwo.co.kr"
+    },
+    {
+     "title": "[오피셜] ‘깜짝’ 공식발표 없이 전망대로 수상했다… 손흥민 도 존경하...",
+     "link": "https://www.goal.com/kr/뉴스/a/blt4a7b1fb078d3baa4",
+     "t": "2026-12-16T04:28:00+09:00",
+     "by": "goal.com"
+    },
     {
      "title": "\"덕분에 완벽한 스트라이커 됐다\" 손흥민 과 찰떡 호흡→끝내 발롱도르 ...",
      "link": "https://www.xportsnews.com/article/2229352",
@@ -149,24 +167,6 @@
      "link": "https://www.sportschosun.com/football/2026-12-16/202612160100092720007181",
      "t": "2026-12-16T01:25:00+09:00",
      "by": "sportschosun.com"
-    },
-    {
-     "title": "[오피셜] ' 손흥민 과 차원 달랐다' MLS 역사상 최초 공식발표, GOAT 메시 '...",
-     "link": "https://www.sportschosun.com/football/2026-12-16/202612160100092490007166",
-     "t": "2026-12-16T00:17:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "[공식발표] 손흥민 과 함께 뛰는 '18세 韓 특급 유망주' 탄생한다…LAFC, 2...",
-     "link": "https://www.sportschosun.com/football/2026-12-15/202612160100090330006998",
-     "t": "2026-12-16T00:00:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "\"토트넘이 SON 활용했던 것처럼\"…제2의 손흥민 등장? \"김민수가 막대한...",
-     "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=700765",
-     "t": "2026-12-15T23:22:00+09:00",
-     "by": "interfootball.co.kr"
     }
    ]
   },
@@ -419,6 +419,47 @@
    ]
   },
   {
+   "name": "오현규",
+   "kind": "축구",
+   "count": 10,
+   "angles": [
+    "경기 결과",
+    "대표팀"
+   ],
+   "items": [
+    {
+     "title": "오현규, 교체 투입 9분만에 두 골",
+     "link": "https://www.donga.com/news/Sports/article/all/20261215/135207374/2",
+     "t": "2026-12-16T04:32:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "\"왜 선발로 안 쓰는 거야?\"...'韓 국가대표 ' 오현규 멀티골에 튀르키예...",
+     "link": "https://mhnse.com/news/articleView.html?idxno=1737743",
+     "t": "2026-12-16T02:01:00+09:00",
+     "by": "mhnse.com"
+    },
+    {
+     "title": "오현규, 4분 만에 멀티골 폭발…튀르키예 현지 언론 극찬, 베식타시 11년...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=852144",
+     "t": "2026-12-15T22:36:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "'해결사' 오현규, 2 경기 연속 '멀티골'…교체 투입 9분만에 2골",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/15/2026121590293.html",
+     "t": "2026-12-15T21:47:00+09:00",
+     "by": "tvchosun.com"
+    },
+    {
+     "title": "교체 투입 오현규, 2 경기 연속 멀티골…베식타시 3-1 승리",
+     "link": "http://www.gndomin.com/news/articleView.html?idxno=501044",
+     "t": "2026-12-15T18:10:00+09:00",
+     "by": "gndomin.com"
+    }
+   ]
+  },
+  {
    "name": "김연경",
    "kind": "배구",
    "count": 9,
@@ -455,47 +496,6 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780575",
      "t": "2026-12-13T21:10:00+09:00",
      "by": "gukjenews.com"
-    }
-   ]
-  },
-  {
-   "name": "오현규",
-   "kind": "축구",
-   "count": 9,
-   "angles": [
-    "경기 결과",
-    "대표팀"
-   ],
-   "items": [
-    {
-     "title": "\"왜 선발로 안 쓰는 거야?\"...'韓 국가대표 ' 오현규 멀티골에 튀르키예...",
-     "link": "https://mhnse.com/news/articleView.html?idxno=1737743",
-     "t": "2026-12-16T02:01:00+09:00",
-     "by": "mhnse.com"
-    },
-    {
-     "title": "오현규, 4분 만에 멀티골 폭발…튀르키예 현지 언론 극찬, 베식타시 11년...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=852144",
-     "t": "2026-12-15T22:36:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "'해결사' 오현규, 2 경기 연속 '멀티골'…교체 투입 9분만에 2골",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/15/2026121590293.html",
-     "t": "2026-12-15T21:47:00+09:00",
-     "by": "tvchosun.com"
-    },
-    {
-     "title": "교체 투입 오현규, 2 경기 연속 멀티골…베식타시 3-1 승리",
-     "link": "http://www.gndomin.com/news/articleView.html?idxno=501044",
-     "t": "2026-12-15T18:10:00+09:00",
-     "by": "gndomin.com"
-    },
-    {
-     "title": "오현규·김민수·엄지성, 유럽서 '펄펄'... 모레노호에 쏟아진 단비",
-     "link": "https://www.hankookilbo.com/news/article/A2026121515350003063?did=NA",
-     "t": "2026-12-15T17:16:00+09:00",
-     "by": "hankookilbo.com"
     }
    ]
   },

@@ -1,18 +1,18 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-16 04:08 (한국 시간)
+갱신: 2026-12-16 05:08 (한국 시간)
 ## 지금 화제인 선수·팀
 - **이강인** (축구, 기사 81건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **안세영** (기타 종목, 기사 73건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **K리그** (축구, 기사 72건) · 많이 다룬 방향: 대표팀, 이적·계약, 부상, 경기 결과
-- **손흥민** (축구, 기사 68건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
+- **손흥민** (축구, 기사 71건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
 - **김도영** (야구, 기사 42건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
 - **이정후** (야구, 기사 22건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **김민재** (축구, 기사 15건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
 - **라건아** (농구, 기사 15건) · 많이 다룬 방향: 경기 결과
 - **KBO** (야구, 기사 13건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
 - **KBL** (농구, 기사 11건) · 많이 다룬 방향: 경기 결과
+- **오현규** (축구, 기사 10건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **김연경** (배구, 기사 9건) · 많이 다룬 방향: 대표팀
-- **오현규** (축구, 기사 9건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **허훈** (농구, 기사 9건) · 많이 다룬 방향: 경기 결과
 - **V리그** (배구, 기사 8건) · 많이 다룬 방향: 경기 결과, 부상
 - **김하성** (야구, 기사 6건) · 많이 다룬 방향: 경기 결과, 이적·계약
@@ -34,16 +34,30 @@
    - '한국 안 갑니다! K리그 NO'…日 축구사 최초 유럽 1부리그 감독 나온다... https://www.xportsnews.com/article/2229266
    - K리그 2 이랜드, 김도균 감독과 결별 https://www.chosun.com/sports/football/2026/12/16/GMED3YMJRNB57MVLGJ2F5YV67Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - [사커토픽] J리그에 MLS까지 거스를 수 없는 세계적 흐름… K리그 , 추춘제... https://sports.donga.com/sports/article/all/20261215/135203708/1
-5. **신인** (언론사 14곳)
+5. **우승** (언론사 14곳)
+   - 메시도 제쳤다…뉴욕에 53년 만의 우승 안긴 브런슨, AP 올해의 남자선... https://sports.khan.co.kr/article/202612160452003?pt=nv
+   - '관중석에 태극기 펄럭인다!' 데뷔골 이어 컵대회 우승까지 이끈 김민수... https://www.interfootball.co.kr/news/articleView.html?idxno=700776
+   - [오피셜] 이강인에 UCL 우승 내주고 대표팀 차출 거부했었는데…이탈리... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102347
+6. **신인** (언론사 14곳)
    - 진영고 김건 ‘이영민 타격상’...프로 신인 최대어 하현승은 우수선수... https://www.chosun.com/sports/baseball/2026/12/16/2Y3UH2PN5VBB3AJRBT4DE2GLSY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - '신인 박우영 통했다' 우리카드, 선두 현대캐피탈 3-1 제압…도로공사는... https://www.nocutnews.co.kr/news/6622385?utm_source=naver&utm_medium=article&utm_campaign=20261215233718
    - 우리카드, 신인 박우영 알토란 활약 속 현대캐피탈에 승리 https://www.stnsports.co.kr/news/articleView.html?idxno=326690
-6. **송종국 송지아** (언론사 7곳)
-   - ‘송종국 딸’ 송지아, 모두를 놀라게 한 근황 봤더니…호주 프로골프 ... https://www.segye.com/newsView/20261215518605?OutUrl=naver
-   - '송종국 딸' 송지아, 골프선수로 훌쩍 컸다…호주 투어 5위 쾌거 https://www.mt.co.kr/sports/2026/12/15/2026121518240254636
-   - ‘송종국 딸’ 송지아, 호주 WPGA 투어 조건부 시드 획득…Q스쿨 5위 https://www.joongang.co.kr/article/25487773
 
 ## 최근 24시간 스포츠 소식
+- 자고 나면 1등 바뀐다… ‘춘추전국’ 여자농구 (seoul.co.kr) https://www.seoul.co.kr/news/sport/basketball/2026/12/16/20261216035002?wlog_tag3=naver
+- “모레노, 내 골 좀 보소” (seoul.co.kr) https://www.seoul.co.kr/news/sport/soccer/soccer-global/2026/12/16/20261216034001?wlog_tag3=naver
+- 손흥민 도, 뮐러도 갔는데…MLS행 거절하고 나폴리행 후회 막심, 결국 유... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102346
+- 골프의 지옥문, Q스쿨이 닫혔다 [성호준의 골프 인사이드] (joongang.co.kr) https://www.joongang.co.kr/article/25487914
+- 일본 이 정도였나…모리야스 감독 벨기에 이어 英 2부 팀도 감독 후보 ... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102349
+- 메시도 제쳤다…뉴욕에 53년 만의 우승 안긴 브런슨, AP 올해의 남자선... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612160452003?pt=nv
+- 잉글랜드 진출설까지 떴다! 日 축구 사상 최초의 역사 쓰나..."145년 전통... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025375
+- '관중석에 태극기 펄럭인다!' 데뷔골 이어 컵대회 우승까지 이끈 김민수... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700776
+- [오피셜] 손흥민 은 후보에도 없었다...'신' 메시 26골 17도움 미친 독주... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102348
+- 오현규, 교체 투입 9분만에 두 골 (donga.com) https://www.donga.com/news/Sports/article/all/20261215/135207374/2
+- '250억' 미쳤다, 전상현·김태군 81억→홍창기 100억→외인 3인방 61억→... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121520291424272
+- 얼리사 류, AP선정 올해의 여자선수 (donga.com) https://www.donga.com/news/Sports/article/all/20261215/135207376/2
+- '8억 초대박' KIA 슈퍼스타의 도전, GG 유격수도 벌써 경계 모드…정작 ... (xportsnews.com) https://www.xportsnews.com/article/2229223
+- [오피셜] ‘깜짝’ 공식발표 없이 전망대로 수상했다… 손흥민 도 존경하... (goal.com) https://www.goal.com/kr/뉴스/a/blt4a7b1fb078d3baa4
 - [오피셜]'국대 수비 핵심' 김민재와 설영우 강하게 충돌…독일 포칼 8강... (sportschosun.com) https://www.sportschosun.com/football/2026-12-15/202612160100090340006999
 - 삼성 빅뉴스 떴다! 160km 괴물 외인 KBO행 임박→왜 페덱 대체자 거론되... (osen.co.kr) http://www.osen.co.kr/article/G1112923936
 - 이종열 단장이 왜 저기에? 구자욱 보상선수 발표날, 바로 날아갔다…배... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025373
@@ -60,17 +74,3 @@
 - "왜 선발로 안 쓰는 거야?"...'韓 국가대표 ' 오현규 멀티골에 튀르키예... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1737743
 - 이강인 , 우승 꿈 접어야 하나? 흔들리는 아틀레티코, 라리가 1위 바르셀... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121521142336435
 - "어쩐지 엄청 못하더라..." 국가대표 발탁 과정 논란→협회 해명에도 中... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/16/2026121523211668533
-- "정말 아름답다, 대체 어느 걸그룹 아이돌이야" 엄청난 미모에 일본 열... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025312
-- "덕분에 완벽한 스트라이커 됐다" 손흥민 과 찰떡 호흡→끝내 발롱도르 ... (xportsnews.com) https://www.xportsnews.com/article/2229352
-- 옛 동료 '100억' 초대박 터졌는데 아직 '감감무소식'…박동원, 결국 잔류... (xportsnews.com) https://www.xportsnews.com/article/2229332
-- 한국인 빅리거 ‘멸종 위기’ (kmib.co.kr) https://www.kmib.co.kr/article/20261215502103
-- [오피셜]충격 '공식발표', 손흥민 경쟁조차 못하고 탈락 날벼락→MLS 역... (sportschosun.com) https://www.sportschosun.com/football/2026-12-16/202612160100092720007181
-- "콤파니 구해야 한다!" 김민재 에게 내려진 특명…독일 매체 "위기에서 ... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700768
-- "최선 다해 묶었다" KIA, 100억짜리 고민 LG에 넘겼다…실패-실패-실패,... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-15/202612160100091860007125
-- ' 이강인 날벼락' 결국 터질게 터졌다! 총체적 난국에 스멀스멀 고개 드... (sportschosun.com) https://www.sportschosun.com/football/2026-12-15/202612160100090350007000
-- 진영고 김건 ‘이영민 타격상’...프로 신인 최대어 하현승은 우수선수... (chosun.com) https://www.chosun.com/sports/baseball/2026/12/16/2Y3UH2PN5VBB3AJRBT4DE2GLSY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- [오피셜] 역사상 최초의 공식발표, '제2의 메시' 야말 몸값 3600억 달성 ... (sportschosun.com) https://www.sportschosun.com/football/2026-12-16/202612160100092420007161
-- '모델 아내 두고 문어발 불륜' 인도 테니스 전설, 충격 고백...'51억 빚더... (osen.co.kr) http://www.osen.co.kr/article/G1112923666
-- "돈 못 벌어도 멕시코가 좋아" KBO 행 포기! 류현진한테 또 연락할 일 없... (osen.co.kr) http://www.osen.co.kr/article/G1112923869
-- '한화 조동욱도 깜짝 전화' 2번 미지명→LG 3R 인생 역전에 김동주 마침... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/16/2026121516260330413
-- ‘4년 연속 꼴찌’ 키움도 12억 썼다…조용한 9위 한화·7위 롯데, 이대... (osen.co.kr) http://www.osen.co.kr/article/G1112923691

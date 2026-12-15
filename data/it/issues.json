@@ -1,10 +1,28 @@
 {
- "updated": "2026-12-16T04:08:32.925771+09:00",
+ "updated": "2026-12-16T05:08:38.539215+09:00",
  "all": [
   {
    "name": "모두",
-   "count": 51,
+   "count": 50,
    "items": [
+    {
+     "title": "검색 막히고 답변엔 시간 걸리고… ‘모두의 AI ’ 불안한 출발",
+     "link": "https://www.seoul.co.kr/news/economy/IT/2026/12/16/20261216031006?wlog_tag3=naver",
+     "t": "2026-12-16T05:05:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "건기식 질문에…수입금지 식품 알려준 '모두의 AI'",
+     "link": "https://www.newsis.com/view/NISX20261215_0003909802",
+     "t": "2026-12-16T05:02:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "‘모두의 AI ’ 전화-톡으로 손쉽게 등본 발급… 식당예약은 ‘진땀’",
+     "link": "https://www.donga.com/news/Economy/article/all/20261216/135207424/2",
+     "t": "2026-12-16T04:33:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "이 대통령, ‘모두의 에이아이’ 비판에 “인공지능도 배워가는 과정”",
      "link": "https://www.hani.co.kr/arti/politics/bluehouse/1292192.html",
@@ -16,31 +34,31 @@
      "link": "https://www.apnews.kr/news/articleView.html?idxno=3054201",
      "t": "2026-12-16T02:28:00+09:00",
      "by": "apnews.kr"
-    },
-    {
-     "title": "KT '모두의 AI ' 이음큐브 출범…\"TV·전화로도 간단히 사용\"",
-     "link": "http://www.newswatch.kr/news/articleView.html?idxno=82368",
-     "t": "2026-12-16T01:20:00+09:00",
-     "by": "newswatch.kr"
-    },
-    {
-     "title": "李대통령, '모두의 AI ' 성능 논란에 \"백일 안 된 아이…같이 잘 키워보자...",
-     "link": "https://www.ajunews.com/view/20261216011616602",
-     "t": "2026-12-16T01:18:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "李대통령 “잘 키운 ‘모두의 AI ’, 열 끌로드 안 부럽다”",
-     "link": "https://www.seoul.co.kr/news/politics/2026/12/16/20261216500004?wlog_tag3=naver",
-     "t": "2026-12-16T00:56:00+09:00",
-     "by": "seoul.co.kr"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 29,
+   "count": 30,
    "items": [
+    {
+     "title": "[전문가 기고] 냉장고도 해킹되는 시대… '보안'이 곧 가전 경쟁력",
+     "link": "https://www.ajunews.com/view/20261215094817136",
+     "t": "2026-12-16T05:02:00+09:00",
+     "by": "ajunews.com"
+    },
+    {
+     "title": "[N2 포커스] 공격도 방어도 AI…증권업계 보안 전략 전환점",
+     "link": "https://www.news2day.co.kr/article/20261214500261",
+     "t": "2026-12-16T04:52:00+09:00",
+     "by": "news2day.co.kr"
+    },
+    {
+     "title": "AI 자율규제에서 정부 감독으로…국내 보안· AI 주 영향은?",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514523",
+     "t": "2026-12-16T04:14:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
     {
      "title": "네이버, 8년 전 투자한 스타트업 '티오리'와 AI 보안 경쟁력 키운다",
      "link": "https://www.apnews.kr/news/articleView.html?idxno=3054203",
@@ -52,31 +70,19 @@
      "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93211",
      "t": "2026-12-16T00:58:00+09:00",
      "by": "woodkorea.co.kr"
-    },
-    {
-     "title": "\"1200억 사이버 보안 모델 연계 사업 발진\"...내년 1월 '데이터 공급 컨소...",
-     "link": "https://zdnet.co.kr/view/?no=20261215235131",
-     "t": "2026-12-15T23:52:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "인천공항 자회사 잇단 해킹 피해…더존비즈온 클라우드 보안 도마 위",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210265",
-     "t": "2026-12-15T22:40:00+09:00",
-     "by": "dailysecu.com"
-    },
-    {
-     "title": "양자컴퓨터 위협에 비트코인(BTC) 60만개 대이동…업비트·바이낸스 보안 ...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=852145",
-     "t": "2026-12-15T22:40:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 21,
+   "count": 19,
    "items": [
+    {
+     "title": "미국 정부기관 80여곳 ‘AI 해킹’에 뚫렸다",
+     "link": "https://www.seoul.co.kr/news/international/USA-amrica/2026/12/16/20261216012002?wlog_tag3=naver",
+     "t": "2026-12-16T05:03:00+09:00",
+     "by": "seoul.co.kr"
+    },
     {
      "title": "미국 정부기관 대거 해킹, \"2달 내 인프라 마비 우려\"",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894668&plink=ORI&cooper=NAVER",
@@ -100,12 +106,42 @@
      "link": "https://www.etoday.co.kr/news/view/2661325",
      "t": "2026-12-15T20:32:00+09:00",
      "by": "etoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "투자",
+   "count": 17,
+   "items": [
+    {
+     "title": "[목멱칼럼]악화하는 통상환경, 지혜로운 대미 투자 전략",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01174246645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-16T05:03:00+09:00",
+     "by": "edaily.co.kr"
     },
     {
-     "title": "NASA 까지…전 세계·전방위 해킹 “AI 퍼펙트 스톰”",
-     "link": "https://www.khan.co.kr/article/202612152024025",
-     "t": "2026-12-15T20:24:00+09:00",
-     "by": "khan.co.kr"
+     "title": "[단독]알토스벤처스, AI 비서 '피클' 리드투자자로 700억 투자 추진",
+     "link": "https://www.mt.co.kr/future/2026/12/16/2026121515575388175",
+     "t": "2026-12-16T05:00:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "무뇨스 현대차 사장 \"2030년까지 신차 100종 투입\"… 피지컬 AI 투자도 확...",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003451",
+     "t": "2026-12-16T01:40:00+09:00",
+     "by": "it.chosun.com"
+    },
+    {
+     "title": "LG이노텍, 반도체 기판사업에 사상 최대 3조원 투자",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000093837",
+     "t": "2026-12-16T00:02:00+09:00",
+     "by": "jnilbo.com"
+    },
+    {
+     "title": "李 대통령 \"3대 메가프로젝트 과감히 투자…도전 문턱 낮춰야\"",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=95176",
+     "t": "2026-12-15T23:04:00+09:00",
+     "by": "the-today.com"
     }
    ]
   },
@@ -178,42 +214,6 @@
      "link": "https://www.wikitree.co.kr/articles/1183545",
      "t": "2026-12-15T21:08:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "에이전트",
-   "count": 13,
-   "items": [
-    {
-     "title": "[핫 게임 ] 펄어비스, 검은사막 모바일 신규 클래스 '에이전트' 및 최상위...",
-     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2416900",
-     "t": "2026-12-16T00:22:00+09:00",
-     "by": "webeconomy.co.kr"
-    },
-    {
-     "title": "대화하다 맡긴 일도 처리, 구글 '제미나이 에이전트' 한국 등 4개국 무료...",
-     "link": "https://platum.kr/archives/301210",
-     "t": "2026-12-15T23:12:00+09:00",
-     "by": "platum.kr"
-    },
-    {
-     "title": "메타, AI 에이전트 '뮤즈'에 카카오페이 연동…상품 추천부터 결제까지",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2031483",
-     "t": "2026-12-15T22:28:00+09:00",
-     "by": "m-i.kr"
-    },
-    {
-     "title": "한국서 먹히면 세계서 통한다... AI 에이전트 총집결 격전",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124261",
-     "t": "2026-12-15T22:24:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "이스트소프트, PC·웹 넘나드는 '알비서' 출시 … AI 에이전트 시장 공략",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894554",
-     "t": "2026-12-15T19:30:00+09:00",
-     "by": "hansbiz.co.kr"
     }
    ]
   }

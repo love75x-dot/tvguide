@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-16 04:08 (한국 시간)
+갱신: 2026-12-16 05:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 35건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈당** (질환·증상, 기사 33건) · 많이 다룬 방향: 효능, 에 좋은, 부작용, 먹는 법
@@ -7,7 +7,7 @@
 - **유방암** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용
 - **감기** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용
 - **단백질** (영양제, 기사 14건) · 많이 다룬 방향: 효능, 먹는 법
-- **치매** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **치매** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **다이어트** (운동·생활, 기사 11건) · 많이 다룬 방향: 효능, 에 좋은
 - **혈압** (질환·증상, 기사 10건)
 - **당뇨** (질환·증상, 기사 9건)
@@ -18,6 +18,9 @@
 - **걷기** (운동·생활, 기사 5건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 
 ## 최근 24시간 건강 소식
+- 목둘레로 보는 치매 위험…‘이런’ 노년 남성, 발병 가능성 4배 높다 (nongmin.com) https://www.nongmin.com/article/20261214500696
+- '3세대 치료제' 디지털 치료기기, 효과 다음 관문은[핫쿨기술] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01167686645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- "합병증 위험 큰 비만 환자에겐 건강보험으로 비만치료제 지원을" (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121116460003758?did=NA
 - “우유에 넣어 아침으로 먹는다” … 황신혜가 추천한 ‘살 빠지는 씨앗... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/15/2026121502645.html
 - 이천시보건소, 어르신 ‘튼튼한 다리’로 건강도시 입증…2년 연속 우수... (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612160004
 - 매일 만 보 걸어도 소용없다?…전문가가 짚은 골다공증· 혈당 관리 법 (newsis.com) https://www.newsis.com/view/NISX20261215_0003909061
@@ -45,6 +48,3 @@
 - 셀트리온, 글로벌 두드러기 포럼서 '옴리클로' 연구 결과 발표 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364438
 - “치매 위험 낮추는 과일 따로 있다”…전문가가 권장한 일주일 섭취 량 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512617
 - 충남연구원, 실내공기질 기준 재설정 제안…실측 자료·시설 특성 반영 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3783183
-- 메디스비, 환자가 있는 곳으로 찾아가는 재활로봇…‘로보암’ 의료기... (venturesquare.net) https://www.venturesquare.net/1137518/
-- "혈당 잡고 발암물질 배출 돕고"… 방울양배추의 건강 효능 4가지 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71477
-- 추위 앞두고 한랭 질환 주의.. 작업자 예방 강화 (andongmbc.co.kr) http://andongmbc.co.kr/adboard/NewsView86272

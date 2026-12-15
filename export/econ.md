@@ -1,10 +1,10 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-16 03:08 (한국 시간)
+갱신: 2026-12-16 04:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 39곳)
+1. **도로·교통·철도 호재** (언론사 36곳)
+   - 고속도로 뚫린 강진서 새해 첫 질주…'러닝페스타' 모집 https://www.jnilbo.com/news/articleView.html?idxno=90000093468
    - 뉴욕주지사 "지하철 개찰구 현대화 4700억 투입"…'中 이민자 피살' 후속 https://www.news1.kr/world/usa-canada/6388092
    - 아산시, GTX-C 남부 연장 본선 동시 개통 공동기자회견 http://www.ccnnews.co.kr/news/articleView.html?idxno=419544
-   - 부천시 10대 뉴스 1위는 대장홍대선 착공 https://www.gukjenews.com/news/articleView.html?idxno=3783244
 2. **부동산 호재** (언론사 18곳)
    - 이상근 충남도의원, 내포 신도시 중심 핵심 공공기관 유치 강조 https://www.newstnt.com/news/articleView.html?idxno=734290
    - 트럼프, 링컨기념관 뒤편 대규모 재개발 추진 https://www.koreatimes.com/article/11635450?utm_source=naver
@@ -17,26 +17,26 @@
    - 인천공항 보안 자회사 서버 '랜섬웨어' 감염…더존비즈온과 피해 파악중 https://www.livebiz.today/news/articleView.html?idxno=207658
    - 인천공항 자회사 랜섬웨어 감염…“임직원 개인정보 유출 가능성” https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739755&ref=A
    - 인천공항 보안 자회사 '인천국제공항보안' 랜섬웨어 감염... 개인정보도... https://www.ggilbo.com/news/articleView.html?idxno=1199785
-5. **급여** (언론사 16곳)
+5. **요구 타당성** (언론사 10곳)
+   - 김정관, 미국 76억불 추가 투자금 납입 요구에 “타당성 논의” https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739846&ref=A
+   - 김정관 "美 76억 달러 추가 투자금 요구, 타당성 논의할 것" https://www.newspim.com/news/view/20261216000040
+   - 김정관 장관 방미, 76억 달러 추가 투자 요구에 "타당성 따져볼 것" https://www.hankookilbo.com/news/article/A2026121602090003139?did=NA
+6. **급여** (언론사 15곳)
    - 2027년 장기요양 급여 지방비 1조 돌파…추미애 “국비 80% 부담해야” https://www.segye.com/newsView/20261216500492?OutUrl=naver
    - 실업 급여 시스템 중단에 대체 서비스 마련 착수 https://www.koreatimes.com/article/11635446?utm_source=naver
    - 추미애 경기도지사, 노인장기요양 급여 국비 지원 법제화 요구…31개 시... http://www.fieldnews.kr/news/articleView.html?idxno=33942
-6. **요구 타당성** (언론사 8곳)
-   - 김정관 장관 방미, 76억 달러 추가 투자 요구에 "타당성 따져볼 것" https://www.hankookilbo.com/news/article/A2026121602090003139?did=NA
-   - 김정관, 美 76억불 추가 투자금 요구에 "타당성 있는지 논의" https://www.nocutnews.co.kr/news/6622388?utm_source=naver&utm_medium=article&utm_campaign=20261216020019
-   - 방미 김정관 “美 76억달러 추가 투자 요구 타당성 논의…15% 관세 유지... https://www.segye.com/newsView/20261216500651?OutUrl=naver
-7. **코스피** (언론사 13곳)
+7. **금리** (언론사 14곳)
+   - 연말 카드채 만기 5.2조 폭탄…고 금리 ·북클로징 이중고 https://www.pointdaily.co.kr/news/articleView.html?idxno=330115
+   - 英 실업률 올해 첫 상승…추가 금리 인상 전망 흔들 https://www.g-enews.com/view.php?ud=2026121521210797149a1f309431_1
+   - 연속으로 금리 올렸던 캐나다, 물가 진정에 긴축 숨 고를 듯 https://news.einfomax.co.kr/news/articleView.html?idxno=4449745
+8. **코스피** (언론사 13곳)
    - S-Oil 기관 순매수 743억원… 코스피 2위 https://www.vegannews.co.kr/news/article.html?no=423081
    - 삼성화재 외국인 순매수 549억 원으로 코스피 1위 https://www.vegannews.co.kr/news/article.html?no=423067
    - 코스피 2%대 하락에도 반도체기판주 강보합…이수페타시스 1%대 https://www.cbci.co.kr/news/articleView.html?idxno=636470
-8. **물가** (언론사 13곳)
+9. **물가** (언론사 13곳)
+   - 식지 않는 물가..."2% 수렴 확신까지 대응" https://www.ytn.co.kr/_ln/0102_202612160332316236
    - 연속으로 금리 올렸던 캐나다, 물가 진정에 긴축 숨 고를 듯 https://news.einfomax.co.kr/news/articleView.html?idxno=4449745
    - 미국 생산자물가 0.1% 하락에도 물가 압력 여전…AI 부품값 급등, 연준 ... https://www.asiatoday.co.kr/kn/view.php?key=20261216010006418
-   - 한은 “내년 6월까지 물가 상승, 먹거리 인상 속도 더 빨라질것” https://www.donga.com/news/Economy/article/all/20261215/135206555/2
-9. **금리** (언론사 13곳)
-   - 英 실업률 올해 첫 상승…추가 금리 인상 전망 흔들 https://www.g-enews.com/view.php?ud=2026121521210797149a1f309431_1
-   - 연속으로 금리 올렸던 캐나다, 물가 진정에 긴축 숨 고를 듯 https://news.einfomax.co.kr/news/articleView.html?idxno=4449745
-   - 코픽스 석달 연속 상승, 주담대 금리 또 오른다 https://www.donga.com/news/Economy/article/all/20261215/135206546/2
 
 ## 신청 마감 임박
 - 2026 연말정산 환급금 조회 기간·신청 방법 (마감 2026-12-31) https://www.bntnews.co.kr/article/view/bnt202612150248
@@ -45,6 +45,19 @@
 - 청주시, 생분해성 피복 필름 지원 사업 신청 접수 ⋯내년 1월 15일까지 (마감 2027-01-15) http://www.cctimes.kr/news/articleView.html?idxno=942312
 
 ## 최근 24시간 소식
+- [패트롤] 군포시의회-동두천시의회-안양시의회-의왕시의회 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261216029433813
+- 미국의 76억 달러 추가 투자금 납입 요구에…김정관 "타당성 논의" (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008894741&plink=ORI&cooper=NAVER
+- AI가 대신 쓴 ‘국민 의견’...경품 응모장 된 공공기관 설문 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01154566645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 이형덕 광명시의장 “5만석 돔구장 유치, 여야 '한목소리'로 힘 모을 것... (etnews.com) https://www.etnews.com/20261215000457
+- 자기 이름 딴 무역로 확대에 트럼프 "큰 영광…내가 요청한 것 아냐" (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008894738&plink=ORI&cooper=NAVER
+- 머니투데이 오프라인 헤드라인-16일 (mt.co.kr) https://www.mt.co.kr/society/2026/12/16/2026121522080989910
+- 연말 카드채 만기 5.2조 폭탄…고 금리 ·북클로징 이중고 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330115
+- 김정관, 미국 76억불 추가 투자금 납입 요구에 “타당성 논의” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739846&ref=A
+- 식지 않는 물가..."2% 수렴 확신까지 대응" (ytn.co.kr) https://www.ytn.co.kr/_ln/0102_202612160332316236
+- 중앙亞 무역로 '트럼프 루트' 참여국 확대…트럼프 "큰 영광" (yna.co.kr) https://www.yna.co.kr/view/AKR20261216004300071?input=1195m
+- HD한국조선해양 기관 641억원 매수…외국인은 598억원 매도 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=423104
+- 고속도로 뚫린 강진서 새해 첫 질주…'러닝페스타' 모집 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000093468
+- 김정관 "美 76억 달러 추가 투자금 요구, 타당성 논의할 것" (newspim.com) https://www.newspim.com/news/view/20261216000040
 - 뉴욕주지사 "지하철 개찰구 현대화 4700억 투입"…'中 이민자 피살' 후속 (news1.kr) https://www.news1.kr/world/usa-canada/6388092
 - 두산, SK실트론 인수·차환에 1.5조 금융약정…에너빌리티 주식 담보 (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065616743271735
 - 2027년 장기요양 급여 지방비 1조 돌파…추미애 “국비 80% 부담해야” (segye.com) https://www.segye.com/newsView/20261216500492?OutUrl=naver
@@ -62,16 +75,3 @@
 - 테슬라, EU서 첨단 주행 보조 시스템 승인 확보…사업 확대 청신호 (bloter.net) https://www.bloter.net/news/articleView.html?idxno=681483
 - 김정관, 美 76억불 추가 투자금 요구에 "타당성 있는지 논의" (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6622388?utm_source=naver&utm_medium=article&utm_campaign=20261216020019
 - 연속으로 금리 올렸던 캐나다, 물가 진정에 긴축 숨 고를 듯 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449745
-- 삼성화재 외국인 순매수 549억 원으로 코스피 1위 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=423067
-- 비트코인보다 덜 떨어진 알트코인 '이유는' (khgames.co.kr) https://www.khgames.co.kr/news/articleView.html?idxno=311426
-- 방미 김정관 “美 76억달러 추가 투자 요구 타당성 논의…15% 관세 유지... (segye.com) https://www.segye.com/newsView/20261216500651?OutUrl=naver
-- 미국 생산자물가 0.1% 하락에도 물가 압력 여전…AI 부품값 급등, 연준 ... (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261216010006418
-- 낙수효과·동반성장·소득주도성장, 무엇을 놓쳤나 (newsverse.kr) https://www.newsverse.kr/news/articleView.html?idxno=12089
-- 김정관, 미 76억불 추가 투자금 납입 요구에 "타당성 논의" (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612160149271084
-- [ 이슈 프리즘] 한국 기업인은 존중받고 있는가 (hankyung.com) https://www.hankyung.com/article/2026121518901
-- [다산칼럼] 민간부채 빼고 재정건전성 논할 수 없다 (hankyung.com) https://www.hankyung.com/article/2026121518711
-- 농협미래전략연구소 '2027년 농업·농촌 10대 이슈 ' 발표… 농어촌기본... (farminsight.net) https://www.farminsight.net/news/articleView.html?idxno=17378
-- 완도 살면 매달 17만 원씩 준다…내년 2월 말 첫 기본소득 지급 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000093697
-- 비트코인 ETF, 하루 2억 9,300만 달러 빠졌다…사흘 연속 유출로 순유입... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183572
-- [뉴스이슈&비즈] 외국인 '팔자'에 한때 5,000선 붕괴… 삼전닉스 등 대형... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82680
-- 김정관, 美 76억불 추가 투자금 요구에 "타당성 논의" (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261216012338bW8

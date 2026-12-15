@@ -1,9 +1,45 @@
 {
- "updated": "2026-12-16T03:08:42.127139+09:00",
+ "updated": "2026-12-16T04:08:32.925771+09:00",
  "car": [
   {
+   "name": "자율주행",
+   "count": 37,
+   "items": [
+    {
+     "title": "EU, ‘테슬라 자율주행 ’ 27개국 전역 허용…머스크 “지지 감사”",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739852&ref=A",
+     "t": "2026-12-16T03:55:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "니오, 대형 전기 SUV ‘ES9’으로 시속 120km 레벨3 자율주행 시험 돌입",
+     "link": "https://www.g-enews.com/view.php?ud=2026121520174988382bd56fbc3c_1",
+     "t": "2026-12-16T03:50:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "EU, ' 테슬라 자율주행' 27개국 전역 허용…머스크 \"지지 감사\"(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261215118351009?input=1195m",
+     "t": "2026-12-16T03:34:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "농진청, 토마토 숙도 판별 ‘ 자율주행 감시 로봇’ 개발⋯ 현장 적용성...",
+     "link": "https://www.viva100.com/article/20261216500006",
+     "t": "2026-12-16T01:58:00+09:00",
+     "by": "viva100.com"
+    },
+    {
+     "title": "' 자율주행 ' 테슬라, 유럽 전역 달린다",
+     "link": "https://www.hankyung.com/article/2026121522141",
+     "t": "2026-12-16T01:24:00+09:00",
+     "by": "hankyung.com"
+    }
+   ]
+  },
+  {
    "name": "전기차",
-   "count": 45,
+   "count": 42,
    "items": [
     {
      "title": "[글로벌 특징주] 中 전기차 시장에서 입지 좁아진 '아우디'…현지 경영...",
@@ -34,42 +70,6 @@
      "link": "http://www.sisacast.kr/news/articleView.html?idxno=103139",
      "t": "2026-12-15T22:18:00+09:00",
      "by": "sisacast.kr"
-    }
-   ]
-  },
-  {
-   "name": "자율주행",
-   "count": 36,
-   "items": [
-    {
-     "title": "농진청, 토마토 숙도 판별 ‘ 자율주행 감시 로봇’ 개발⋯ 현장 적용성...",
-     "link": "https://www.viva100.com/article/20261216500006",
-     "t": "2026-12-16T01:58:00+09:00",
-     "by": "viva100.com"
-    },
-    {
-     "title": "' 자율주행 ' 테슬라, 유럽 전역 달린다",
-     "link": "https://www.hankyung.com/article/2026121522141",
-     "t": "2026-12-16T01:24:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "GM 테슬라 자율주행 개발 책임자 출신 앤더슨 사장 선임 : 차기 CEO 승계...",
-     "link": "https://www.huffingtonpost.kr/article/262949",
-     "t": "2026-12-15T22:56:00+09:00",
-     "by": "huffingtonpost.kr"
-    },
-    {
-     "title": "EU, 테슬라 자율주행 승인안 통과…27개 회원국 전역 확대",
-     "link": "https://www.joongang.co.kr/article/25487813",
-     "t": "2026-12-15T22:49:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "오토노머스에이투지, AI 자율주행 모델 공개⋯ 라이다·고정밀지도 의존...",
-     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603044",
-     "t": "2026-12-15T22:40:00+09:00",
-     "by": "autodaily.co.kr"
     }
    ]
   },
@@ -114,6 +114,12 @@
    "count": 31,
    "items": [
     {
+     "title": "무뇨스 사장 연말메시지 \"새 모델 100종\" 현대차 야심찬 공세 예고",
+     "link": "https://www.mt.co.kr/industry/2026/12/16/2026121519403382429",
+     "t": "2026-12-16T03:41:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
      "title": "무뇨스 현대차 사장 \"2030년까지 신차 100종 투입\"… 피지컬 AI 투자도 확...",
      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003451",
      "t": "2026-12-16T01:40:00+09:00",
@@ -136,12 +142,6 @@
      "link": "https://www.econovill.com/news/articleView.html?idxno=760967",
      "t": "2026-12-15T18:32:00+09:00",
      "by": "econovill.com"
-    },
-    {
-     "title": "[이코노픽] 현대차, 세계기록까지 갈아치웠지만…대중화 위해선?",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739368&ref=A",
-     "t": "2026-12-15T18:17:00+09:00",
-     "by": "kbs.co.kr"
     }
    ]
   },
@@ -182,38 +182,38 @@
    ]
   },
   {
-   "name": "로봇",
-   "count": 19,
+   "name": "요구 타당성",
+   "count": 10,
    "items": [
     {
-     "title": "인천과학예술영재학교, 전국 로봇·과학탐구 대회 잇달아 석권하며 ‘겹...",
-     "link": "https://www.ekn.kr/web/view.php?key=20261216021143833",
-     "t": "2026-12-16T02:08:00+09:00",
-     "by": "ekn.kr"
+     "title": "김정관, 미국 76억불 추가 투자금 납입 요구에 “타당성 논의”",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739846&ref=A",
+     "t": "2026-12-16T03:37:00+09:00",
+     "by": "kbs.co.kr"
     },
     {
-     "title": "농진청, 토마토 숙도 판별 ‘ 자율주행 감시 로봇’ 개발⋯ 현장 적용성...",
-     "link": "https://www.viva100.com/article/20261216500006",
-     "t": "2026-12-16T01:58:00+09:00",
-     "by": "viva100.com"
+     "title": "김정관 \"美 76억 달러 추가 투자금 요구, 타당성 논의할 것\"",
+     "link": "https://www.newspim.com/news/view/20261216000040",
+     "t": "2026-12-16T03:11:00+09:00",
+     "by": "newspim.com"
     },
     {
-     "title": "[봇규가 간다] 로봇, 씨앗을 찾아라 ⑤-① | 로봇 잘 만드는 인재 vs 잘 ...",
-     "link": "https://www.hellot.net/news/article.html?no=117195",
-     "t": "2026-12-15T21:48:00+09:00",
-     "by": "hellot.net"
+     "title": "김정관 장관 방미, 76억 달러 추가 투자 요구에 \"타당성 따져볼 것\"",
+     "link": "https://www.hankookilbo.com/news/article/A2026121602090003139?did=NA",
+     "t": "2026-12-16T02:16:00+09:00",
+     "by": "hankookilbo.com"
     },
     {
-     "title": "로봇 산업 성장 기대에 러브콜 쏟아지네…완제품부터 핵심 부품까지 확...",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514520",
-     "t": "2026-12-15T20:14:00+09:00",
-     "by": "pinpointnews.co.kr"
+     "title": "김정관, 美 76억불 추가 투자금 요구에 \"타당성 있는지 논의\"",
+     "link": "https://www.nocutnews.co.kr/news/6622388?utm_source=naver&utm_medium=article&utm_campaign=20261216020019",
+     "t": "2026-12-16T02:01:00+09:00",
+     "by": "nocutnews.co.kr"
     },
     {
-     "title": "로봇 스스로 이동하며 촬영 ‘토마토’ 수확과 출하 의사결정 돕는다",
-     "link": "https://sjbnews.com/news/news.php?number=895508",
-     "t": "2026-12-15T18:45:00+09:00",
-     "by": "sjbnews.com"
+     "title": "방미 김정관 “美 76억달러 추가 투자 요구 타당성 논의…15% 관세 유지...",
+     "link": "https://www.segye.com/newsView/20261216500651?OutUrl=naver",
+     "t": "2026-12-16T01:53:00+09:00",
+     "by": "segye.com"
     }
    ]
   }

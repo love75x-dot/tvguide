@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T03:08:42.127139+09:00",
+ "updated": "2026-12-16T04:08:32.925771+09:00",
  "topics": [
   {
    "name": "독감",
@@ -410,6 +410,48 @@
    ]
   },
   {
+   "name": "우유",
+   "kind": "식품·제철",
+   "count": 8,
+   "angles": [
+    "먹는 법",
+    "효능",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "“우유에 넣어 아침으로 먹는다” … 황신혜가 추천한 ‘살 빠지는 씨앗...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121502645.html",
+     "t": "2026-12-16T03:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "'우유' 체내 수분 유지 영양 보충 효과 적 식품",
+     "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76188",
+     "t": "2026-12-15T16:32:00+09:00",
+     "by": "amnews.co.kr"
+    },
+    {
+     "title": "노년층 식습관 바꾼 국산 우유…10명 중 8명 섭취 늘어",
+     "link": "https://www.sidae.com/article/2026121516112278663",
+     "t": "2026-12-15T16:17:00+09:00",
+     "by": "sidae.com"
+    },
+    {
+     "title": "어르신의 건강한 노후를 위한 국산 우유… 영양복지의 새로운 가능성",
+     "link": "https://www.dt.co.kr/article/12100702?ref=naver",
+     "t": "2026-12-15T12:58:00+09:00",
+     "by": "dt.co.kr"
+    },
+    {
+     "title": "\"어르신, 매일 우유 한 잔 마시면 연간 2조원 아낀다\" 새 연구 결과",
+     "link": "https://www.mt.co.kr/thebio/2026/12/14/2026121414174995705",
+     "t": "2026-12-14T15:15:00+09:00",
+     "by": "mt.co.kr"
+    }
+   ]
+  },
+  {
    "name": "허리디스크",
    "kind": "질환·증상",
    "count": 8,
@@ -446,48 +488,6 @@
      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124856",
      "t": "2026-12-15T12:42:00+09:00",
      "by": "bbsi.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "우유",
-   "kind": "식품·제철",
-   "count": 7,
-   "angles": [
-    "먹는 법",
-    "효능",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "'우유' 체내 수분 유지 영양 보충 효과 적 식품",
-     "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76188",
-     "t": "2026-12-15T16:32:00+09:00",
-     "by": "amnews.co.kr"
-    },
-    {
-     "title": "노년층 식습관 바꾼 국산 우유…10명 중 8명 섭취 늘어",
-     "link": "https://www.sidae.com/article/2026121516112278663",
-     "t": "2026-12-15T16:17:00+09:00",
-     "by": "sidae.com"
-    },
-    {
-     "title": "어르신의 건강한 노후를 위한 국산 우유… 영양복지의 새로운 가능성",
-     "link": "https://www.dt.co.kr/article/12100702?ref=naver",
-     "t": "2026-12-15T12:58:00+09:00",
-     "by": "dt.co.kr"
-    },
-    {
-     "title": "\"어르신, 매일 우유 한 잔 마시면 연간 2조원 아낀다\" 새 연구 결과",
-     "link": "https://www.mt.co.kr/thebio/2026/12/14/2026121414174995705",
-     "t": "2026-12-14T15:15:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "초고령사회 속 국산 우유의 가치는···어르신 영양지원부터 사회경제...",
-     "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57461",
-     "t": "2026-12-14T14:44:00+09:00",
-     "by": "enetnews.co.kr"
     }
    ]
   },

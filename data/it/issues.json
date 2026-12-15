@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-16T03:08:42.127139+09:00",
+ "updated": "2026-12-16T04:08:32.925771+09:00",
  "all": [
   {
    "name": "모두",
-   "count": 52,
+   "count": 51,
    "items": [
     {
      "title": "이 대통령, ‘모두의 에이아이’ 비판에 “인공지능도 배워가는 과정”",
@@ -75,7 +75,7 @@
   },
   {
    "name": "해킹",
-   "count": 22,
+   "count": 21,
    "items": [
     {
      "title": "미국 정부기관 대거 해킹, \"2달 내 인프라 마비 우려\"",
@@ -110,44 +110,80 @@
    ]
   },
   {
-   "name": "개인정보 유출",
-   "count": 10,
+   "name": "반도체",
+   "count": 17,
    "items": [
     {
-     "title": "[단독] 올해 개인정보 유출 제재 89건… 지난해보다 2배 늘어",
-     "link": "https://www.kmib.co.kr/article/20261215502159",
-     "t": "2026-12-16T00:24:00+09:00",
-     "by": "kmib.co.kr"
+     "title": "LG이노텍, 반도체 기판에 3조 쏟는다",
+     "link": "https://www.mt.co.kr/industry/2026/12/16/2026121519443595627",
+     "t": "2026-12-16T04:00:00+09:00",
+     "by": "mt.co.kr"
     },
     {
-     "title": "인천공항 보안 자회사 랜섬웨어 감염…\" 개인정보 유출 가능성\"",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261215210232Dj0",
-     "t": "2026-12-15T21:03:00+09:00",
-     "by": "yonhapnewstv.co.kr"
+     "title": "LG이노텍, 반도체 기판사업에 사상 최대 3조원 투자",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000093837",
+     "t": "2026-12-16T00:02:00+09:00",
+     "by": "jnilbo.com"
     },
     {
-     "title": "부산디자인진흥원 온라인 플랫폼 해킹 …회원 1만5117명 개인정보 유출",
-     "link": "https://www.etoday.co.kr/news/view/2661325",
-     "t": "2026-12-15T20:32:00+09:00",
-     "by": "etoday.co.kr"
+     "title": "SK하이닉스, 일본 반도체 생산기지 물색…글로벌 메모리 공급망 확대 주...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=852133",
+     "t": "2026-12-15T21:10:00+09:00",
+     "by": "jemin.com"
     },
     {
-     "title": "아트박스도 뚫렸다…온라인몰 회원 4만6000명 개인정보 유출",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894549",
-     "t": "2026-12-15T18:24:00+09:00",
-     "by": "hansbiz.co.kr"
+     "title": "SK에코플랜트 용인 반도체 팹 현장 전력 공급 점검 시급..정전에 작업 중...",
+     "link": "https://kpenews.com/View.aspx?No=4359882",
+     "t": "2026-12-15T19:56:00+09:00",
+     "by": "kpenews.com"
     },
     {
-     "title": "웅진씽크빅 개인정보 유출 항목 단순합산 5441건…첫 공지서 이메일 제...",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=331639",
-     "t": "2026-12-15T17:20:00+09:00",
-     "by": "thepublic.kr"
+     "title": "AI·HBM 훈풍 이제 여기로 분다… 케이씨텍 등 반도체 소재주 '불기둥'",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514516",
+     "t": "2026-12-15T19:52:00+09:00",
+     "by": "pinpointnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "게임",
+   "count": 16,
+   "items": [
+    {
+     "title": "[점프업G] 개발자 단 두 명, ‘이펙트웨이브’의 글로벌 게임 도전기",
+     "link": "https://byline.network/?p=9004111222632092",
+     "t": "2026-12-16T00:10:00+09:00",
+     "by": "byline.network"
+    },
+    {
+     "title": "아이폰 을 접었더니 포신이 움직인다! 국산 1인 개발 게임 '파이어 디렉...",
+     "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229095",
+     "t": "2026-12-15T23:32:00+09:00",
+     "by": "gamechosun.co.kr"
+    },
+    {
+     "title": "[핫 게임 ] 카카오 게임 즈, '드래곤 플라이트 키우기' 퍼블리싱…넷마블문...",
+     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2416944",
+     "t": "2026-12-15T22:22:00+09:00",
+     "by": "webeconomy.co.kr"
+    },
+    {
+     "title": "K-GAMES·경콘진, 게임의 사회적 가치 알린다...'게임, 사회를 잇다' 공개",
+     "link": "https://www.onews.tv/news/articleView.html?idxno=294050",
+     "t": "2026-12-15T21:28:00+09:00",
+     "by": "onews.tv"
+    },
+    {
+     "title": "닌텐도 e숍, 2027년 1월 6일부터 모방·저품질 게임 퇴출…심사 통과작도...",
+     "link": "https://www.wikitree.co.kr/articles/1183545",
+     "t": "2026-12-15T21:08:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },
   {
    "name": "에이전트",
-   "count": 14,
+   "count": 13,
    "items": [
     {
      "title": "[핫 게임 ] 펄어비스, 검은사막 모바일 신규 클래스 '에이전트' 및 최상위...",
@@ -178,42 +214,6 @@
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894554",
      "t": "2026-12-15T19:30:00+09:00",
      "by": "hansbiz.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "반도체",
-   "count": 16,
-   "items": [
-    {
-     "title": "LG이노텍, 반도체 기판사업에 사상 최대 3조원 투자",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000093837",
-     "t": "2026-12-16T00:02:00+09:00",
-     "by": "jnilbo.com"
-    },
-    {
-     "title": "SK하이닉스, 일본 반도체 생산기지 물색…글로벌 메모리 공급망 확대 주...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=852133",
-     "t": "2026-12-15T21:10:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "SK에코플랜트 용인 반도체 팹 현장 전력 공급 점검 시급..정전에 작업 중...",
-     "link": "https://kpenews.com/View.aspx?No=4359882",
-     "t": "2026-12-15T19:56:00+09:00",
-     "by": "kpenews.com"
-    },
-    {
-     "title": "AI·HBM 훈풍 이제 여기로 분다… 케이씨텍 등 반도체 소재주 '불기둥'",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514516",
-     "t": "2026-12-15T19:52:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "“ 반도체 비중 큰 대만, 한국보다 수요확대 초기반응 커”",
-     "link": "https://www.dt.co.kr/article/12100831?ref=naver",
-     "t": "2026-12-15T19:28:00+09:00",
-     "by": "dt.co.kr"
     }
    ]
   }

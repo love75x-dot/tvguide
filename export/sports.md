@@ -1,21 +1,21 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-16 03:08 (한국 시간)
+갱신: 2026-12-16 04:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **이강인** (축구, 기사 80건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
+- **이강인** (축구, 기사 81건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **안세영** (기타 종목, 기사 73건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **K리그** (축구, 기사 72건) · 많이 다룬 방향: 대표팀, 이적·계약, 부상, 경기 결과
 - **손흥민** (축구, 기사 68건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
 - **김도영** (야구, 기사 42건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
-- **이정후** (야구, 기사 21건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **이정후** (야구, 기사 22건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **김민재** (축구, 기사 15건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
 - **라건아** (농구, 기사 15건) · 많이 다룬 방향: 경기 결과
 - **KBO** (야구, 기사 13건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
-- **김민재** (축구, 기사 13건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
 - **KBL** (농구, 기사 11건) · 많이 다룬 방향: 경기 결과
 - **김연경** (배구, 기사 9건) · 많이 다룬 방향: 대표팀
 - **오현규** (축구, 기사 9건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **허훈** (농구, 기사 9건) · 많이 다룬 방향: 경기 결과
 - **V리그** (배구, 기사 8건) · 많이 다룬 방향: 경기 결과, 부상
-- **김하성** (야구, 기사 5건) · 많이 다룬 방향: 경기 결과, 이적·계약
+- **김하성** (야구, 기사 6건) · 많이 다룬 방향: 경기 결과, 이적·계약
 
 ## 지금 스포츠 이슈
 1. **스포츠영웅 헌액** (언론사 14곳)
@@ -30,7 +30,7 @@
    - '신인 박우영 통했다' 우리카드, 선두 현대캐피탈 3-1 제압…도로공사는... https://www.nocutnews.co.kr/news/6622385?utm_source=naver&utm_medium=article&utm_campaign=20261215233718
    - 모마 27점 폭발…한국도로공사, 현대건설 꺾고 여자배구 선두 탈환 https://www.jemin.com/news/articleView.html?idxno=852147
    - [SD 천안 인터뷰] 선두 현대캐피탈전서 빛난 신인 박우영의 데뷔전, 우리... https://sports.donga.com/sports/article/all/20261215/135207608/1
-4. **K리그** (언론사 16곳)
+4. **K리그** (언론사 15곳)
    - '한국 안 갑니다! K리그 NO'…日 축구사 최초 유럽 1부리그 감독 나온다... https://www.xportsnews.com/article/2229266
    - K리그 2 이랜드, 김도균 감독과 결별 https://www.chosun.com/sports/football/2026/12/16/GMED3YMJRNB57MVLGJ2F5YV67Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - [사커토픽] J리그에 MLS까지 거스를 수 없는 세계적 흐름… K리그 , 추춘제... https://sports.donga.com/sports/article/all/20261215/135203708/1
@@ -44,6 +44,15 @@
    - ‘송종국 딸’ 송지아, 호주 WPGA 투어 조건부 시드 획득…Q스쿨 5위 https://www.joongang.co.kr/article/25487773
 
 ## 최근 24시간 스포츠 소식
+- [오피셜]'국대 수비 핵심' 김민재와 설영우 강하게 충돌…독일 포칼 8강... (sportschosun.com) https://www.sportschosun.com/football/2026-12-15/202612160100090340006999
+- 삼성 빅뉴스 떴다! 160km 괴물 외인 KBO행 임박→왜 페덱 대체자 거론되... (osen.co.kr) http://www.osen.co.kr/article/G1112923936
+- 이종열 단장이 왜 저기에? 구자욱 보상선수 발표날, 바로 날아갔다…배... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025373
+- [오피셜] 이강인에 UCL 우승 내주고 대표팀 차출 거부했었는데…이탈리... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102347
+- 김민재 '충격 5실점' 원흉 지목하더니 또 지적…獨 빌트 "콤파니 말 무겁... (xportsnews.com) https://www.xportsnews.com/article/2229380
+- 대구FC, 2027년 상위권 도약 기대 (pressian.com) https://www.pressian.com/pages/articles/2026121600564502615?utm_source=naver&utm_medium=search
+- 이정후 ML 외야수 탑100 포함됐다…72위, 애버리지형 히터, 김하성 밀어... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121523130289942
+- '올 시즌 0경기 출전' 前 일본 캡틴의 대굴욕! "사실상 벤치 인원수 채우... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700770
+- "돈은 삼성이 더 적었죠...KIA에 조금 서운했어" 한국시리즈 우승 이끈 ... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553787733
 - "이보다 이해할 수 없는 이별은 없었다" 이강인 성공에 속 쓰린 발렌시... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1737803
 - '한국 안 갑니다! K리그 NO'…日 축구사 최초 유럽 1부리그 감독 나온다... (xportsnews.com) https://www.xportsnews.com/article/2229266
 - “좋다 말았네”…광주 팬들 설레게 한 신세계그룹 인수설, 결국 해프닝... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612160206006?pt=nv
@@ -65,12 +74,3 @@
 - "돈 못 벌어도 멕시코가 좋아" KBO 행 포기! 류현진한테 또 연락할 일 없... (osen.co.kr) http://www.osen.co.kr/article/G1112923869
 - '한화 조동욱도 깜짝 전화' 2번 미지명→LG 3R 인생 역전에 김동주 마침... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/16/2026121516260330413
 - ‘4년 연속 꼴찌’ 키움도 12억 썼다…조용한 9위 한화·7위 롯데, 이대... (osen.co.kr) http://www.osen.co.kr/article/G1112923691
-- " 안세영 죽이기"라더니...일본도 망했다! 日 배드민턴 요정, 15점제 도입... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553787635
-- '아빠 어디 가' 그 송지아, 골퍼로 해외서 빛났다!…'2002 레전드' 송종... (xportsnews.com) https://www.xportsnews.com/article/2229383
-- [오피셜] '항저우 대참사' 안세영 , 터질 것이 터졌다!…무려 3000점 '싹둑... (xportsnews.com) https://www.xportsnews.com/article/2229376
-- 부천시 10대 뉴스 1위는 대장홍대선 착공 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3783244
-- 투타겸업 하현승, 야구소프트볼인의 밤 고교 우수선수상 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000093854
-- 몰빵 대신 쌍포… 달라진 V리그 (chosun.com) https://www.chosun.com/sports/volleyball/2026/12/16/GCYUGGFEA5FCZAVMNQGKLD77EM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- K리그 2 이랜드, 김도균 감독과 결별 (chosun.com) https://www.chosun.com/sports/football/2026/12/16/GMED3YMJRNB57MVLGJ2F5YV67Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- '와 진짜 한국 온다!' 160㎞ 파이어볼러 KBO 계약 임박…"메디컬 테스트... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-15/202612160100091060007053
-- '9경기 17실점&4경기 무승' 최악 부진 이강인 의 ATM 회장 입 열었다, "시... (goal.com) https://www.goal.com/kr/뉴스/a/blta141a5d4cea36890

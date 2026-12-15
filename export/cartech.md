@@ -1,33 +1,33 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-16 03:08 (한국 시간)
+갱신: 2026-12-16 04:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **전기차** (언론사 45곳)
+1. **자율주행** (언론사 37곳)
+   - EU, ‘테슬라 자율주행 ’ 27개국 전역 허용…머스크 “지지 감사” https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739852&ref=A
+   - 니오, 대형 전기 SUV ‘ES9’으로 시속 120km 레벨3 자율주행 시험 돌입 https://www.g-enews.com/view.php?ud=2026121520174988382bd56fbc3c_1
+   - EU, ' 테슬라 자율주행' 27개국 전역 허용…머스크 "지지 감사"(종합) https://www.yna.co.kr/view/AKR20261215118351009?input=1195m
+2. **전기차** (언론사 42곳)
    - [글로벌 특징주] 中 전기차 시장에서 입지 좁아진 '아우디'…현지 경영... https://www.newspim.com/news/view/20261216000023
    - 수입 전기차 구입자 79% "다음 차도 전기차 "…충성도 높아져 https://www.electimes.com/news/articleView.html?idxno=376110
    - AMG 전기차 CLA 신발 맡았다…콘티넨탈, '스포츠콘택트 7' 공급 https://www.betanews.net/article/view/beta202612150108
-2. **자율주행** (언론사 36곳)
-   - 농진청, 토마토 숙도 판별 ‘ 자율주행 감시 로봇’ 개발⋯ 현장 적용성... https://www.viva100.com/article/20261216500006
-   - ' 자율주행 ' 테슬라, 유럽 전역 달린다 https://www.hankyung.com/article/2026121522141
-   - GM 테슬라 자율주행 개발 책임자 출신 앤더슨 사장 선임 : 차기 CEO 승계... https://www.huffingtonpost.kr/article/262949
 3. **투자** (언론사 37곳)
    - 김정관 장관 방미, 76억 달러 추가 투자 요구에 "타당성 따져볼 것" https://www.hankookilbo.com/news/article/A2026121602090003139?did=NA
    - 방미 김정관 “美 76억달러 추가 투자 요구 타당성 논의…15% 관세 유지... https://www.segye.com/newsView/20261216500651?OutUrl=naver
    - 무뇨스 현대차 사장 "2030년까지 신차 100종 투입"… 피지컬 AI 투자도 확... https://it.chosun.com/news/articleView.html?idxno=3000000003451
 4. **현대차** (언론사 31곳)
+   - 무뇨스 사장 연말메시지 "새 모델 100종" 현대차 야심찬 공세 예고 https://www.mt.co.kr/industry/2026/12/16/2026121519403382429
    - 무뇨스 현대차 사장 "2030년까지 신차 100종 투입"… 피지컬 AI 투자도 확... https://it.chosun.com/news/articleView.html?idxno=3000000003451
    - 현대차 호세 무뇨스 "美 투자 절반 진행…2030년 신차 100종 이상" http://www.hansbiz.co.kr/news/articleView.html?idxno=894577
-   - 현대차, 광주 빛그린산단에 자율주행 연구개발 거점 마련 http://www.kwangju.co.kr/article.php?aid=1797327900806353279
 5. **배터리** (언론사 25곳)
    - 中 빗장 강화하는 美·EU…추격 시간 확보한 K-車·배터리 https://news.tf.co.kr/read/economy/2401438.htm
    - [트렌드 포커스] 배터리 빼고 파는 전기차 , 중국 공세 막을까 http://www.sisacast.kr/news/articleView.html?idxno=103139
    - 한국앤컴퍼니, 미국 전기 픽업트럭에 '12V 배터리' 공급…북미 시장 공... http://www.bizwnews.com/news/articleView.html?idxno=155313
-6. **로봇** (언론사 19곳)
-   - 인천과학예술영재학교, 전국 로봇·과학탐구 대회 잇달아 석권하며 ‘겹... https://www.ekn.kr/web/view.php?key=20261216021143833
-   - 농진청, 토마토 숙도 판별 ‘ 자율주행 감시 로봇’ 개발⋯ 현장 적용성... https://www.viva100.com/article/20261216500006
-   - [봇규가 간다] 로봇, 씨앗을 찾아라 ⑤-① | 로봇 잘 만드는 인재 vs 잘 ... https://www.hellot.net/news/article.html?no=117195
+6. **요구 타당성** (언론사 10곳)
+   - 김정관, 미국 76억불 추가 투자금 납입 요구에 “타당성 논의” https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739846&ref=A
+   - 김정관 "美 76억 달러 추가 투자금 요구, 타당성 논의할 것" https://www.newspim.com/news/view/20261216000040
+   - 김정관 장관 방미, 76억 달러 추가 투자 요구에 "타당성 따져볼 것" https://www.hankookilbo.com/news/article/A2026121602090003139?did=NA
 
 ## 지금 화제인 차
-- **셀토스** 기사 7건
+- **셀토스** 기사 6건
 - **넥쏘** 기사 6건
 - **A6** 기사 3건
 - **EX30** 기사 3건
@@ -60,7 +60,7 @@
    - 혼다코리아, CB500·CBR500R로 미들급 공략 본격화 https://www.sisaon.co.kr/news/articleView.html?idxno=206955
 
 ## 지금 IT 이슈
-1. **모두** (언론사 52곳)
+1. **모두** (언론사 51곳)
    - 이 대통령, ‘모두의 에이아이’ 비판에 “인공지능도 배워가는 과정” https://www.hani.co.kr/arti/politics/bluehouse/1292192.html
    - KT 박윤영 "이음큐브, 국민 모두가 익숙한 방식으로 AI 활용" https://www.apnews.kr/news/articleView.html?idxno=3054201
    - KT '모두의 AI ' 이음큐브 출범…"TV·전화로도 간단히 사용" http://www.newswatch.kr/news/articleView.html?idxno=82368
@@ -68,24 +68,34 @@
    - 네이버, 8년 전 투자한 스타트업 '티오리'와 AI 보안 경쟁력 키운다 https://www.apnews.kr/news/articleView.html?idxno=3054203
    - 산림청, AI 시대 사이버 위협 선제 대응…개인정보보호 및 보안 관리 역... https://www.woodkorea.co.kr/news/articleView.html?idxno=93211
    - "1200억 사이버 보안 모델 연계 사업 발진"...내년 1월 '데이터 공급 컨소... https://zdnet.co.kr/view/?no=20261215235131
-3. **해킹** (언론사 22곳)
+3. **해킹** (언론사 21곳)
    - 미국 정부기관 대거 해킹, "2달 내 인프라 마비 우려" https://news.sbs.co.kr/news/endPage.do?news_id=N1008894668&plink=ORI&cooper=NAVER
    - NASA·핵시설 등 美기관 80여곳 무더기 해킹 https://www.kmib.co.kr/article/20261215502161
    - 인천공항 자회사 잇단 해킹 피해…더존비즈온 클라우드 보안 도마 위 https://www.dailysecu.com/news/articleView.html?idxno=210265
-4. **개인정보 유출** (언론사 10곳)
-   - [단독] 올해 개인정보 유출 제재 89건… 지난해보다 2배 늘어 https://www.kmib.co.kr/article/20261215502159
-   - 인천공항 보안 자회사 랜섬웨어 감염…" 개인정보 유출 가능성" http://www.yonhapnewstv.co.kr/news/AKR20261215210232Dj0
-   - 부산디자인진흥원 온라인 플랫폼 해킹 …회원 1만5117명 개인정보 유출 https://www.etoday.co.kr/news/view/2661325
-5. **에이전트** (언론사 14곳)
+4. **반도체** (언론사 17곳)
+   - LG이노텍, 반도체 기판에 3조 쏟는다 https://www.mt.co.kr/industry/2026/12/16/2026121519443595627
+   - LG이노텍, 반도체 기판사업에 사상 최대 3조원 투자 https://www.jnilbo.com/news/articleView.html?idxno=90000093837
+   - SK하이닉스, 일본 반도체 생산기지 물색…글로벌 메모리 공급망 확대 주... https://www.jemin.com/news/articleView.html?idxno=852133
+5. **게임** (언론사 16곳)
+   - [점프업G] 개발자 단 두 명, ‘이펙트웨이브’의 글로벌 게임 도전기 https://byline.network/?p=9004111222632092
+   - 아이폰 을 접었더니 포신이 움직인다! 국산 1인 개발 게임 '파이어 디렉... https://www.gamechosun.co.kr/webzine/article/view.php?no=229095
+   - [핫 게임 ] 카카오 게임 즈, '드래곤 플라이트 키우기' 퍼블리싱…넷마블문... https://www.webeconomy.co.kr/news/articleView.html?idxno=2416944
+6. **에이전트** (언론사 13곳)
    - [핫 게임 ] 펄어비스, 검은사막 모바일 신규 클래스 '에이전트' 및 최상위... https://www.webeconomy.co.kr/news/articleView.html?idxno=2416900
    - 대화하다 맡긴 일도 처리, 구글 '제미나이 에이전트' 한국 등 4개국 무료... https://platum.kr/archives/301210
    - 메타, AI 에이전트 '뮤즈'에 카카오페이 연동…상품 추천부터 결제까지 https://www.m-i.kr/news/articleView.html?idxno=2031483
-6. **반도체** (언론사 16곳)
-   - LG이노텍, 반도체 기판사업에 사상 최대 3조원 투자 https://www.jnilbo.com/news/articleView.html?idxno=90000093837
-   - SK하이닉스, 일본 반도체 생산기지 물색…글로벌 메모리 공급망 확대 주... https://www.jemin.com/news/articleView.html?idxno=852133
-   - SK에코플랜트 용인 반도체 팹 현장 전력 공급 점검 시급..정전에 작업 중... https://kpenews.com/View.aspx?No=4359882
 
 ## 최근 자동차·오토바이 소식
+- 미국의 76억 달러 추가 투자금 납입 요구에…김정관 "타당성 논의" (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008894741&plink=ORI&cooper=NAVER
+- 머스크 "압도적 찬성 감사"… 테슬라 운전자 보조 TAD, EU 표결 통과 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008894740&plink=ORI&cooper=NAVER
+- 비야디, 운전자 보조 탑재 441만대 돌파…시속 120km 레벨3 주행 시험 가... (g-enews.com) https://www.g-enews.com/view.php?ud=202612152052263372bd56fbc3c_1
+- EU, ‘테슬라 자율주행 ’ 27개국 전역 허용…머스크 “지지 감사” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739852&ref=A
+- 니오, 대형 전기 SUV ‘ES9’으로 시속 120km 레벨3 자율주행 시험 돌입 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121520174988382bd56fbc3c_1
+- "하이브리드차, 비켜~" R&D지원 3년째 0원 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/16/2026121519455310034
+- 무뇨스 사장 연말메시지 "새 모델 100종" 현대차 야심찬 공세 예고 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/16/2026121519403382429
+- 김정관, 미국 76억불 추가 투자금 납입 요구에 “타당성 논의” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739846&ref=A
+- EU, ' 테슬라 자율주행' 27개국 전역 허용…머스크 "지지 감사"(종합) (yna.co.kr) https://www.yna.co.kr/view/AKR20261215118351009?input=1195m
+- 김정관 "美 76억 달러 추가 투자금 요구, 타당성 논의할 것" (newspim.com) https://www.newspim.com/news/view/20261216000040
 - '트럼프 10조원 추가 청구서'에 산업장관 긴급 방미…"타당성 따질 것" (mt.co.kr) https://www.mt.co.kr/world/2026/12/16/2026121602175111209
 - 美·中 너머의 성장 방정식…李대통령, 믹타에서 찾는 '경제 영토' (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449747
 - 하늘엔 에란겔·바다엔 배그 선단… 이스탄불 달군 ‘펍지 유나이티드’ (kmib.co.kr) https://www.kmib.co.kr/article/20261215501910
@@ -96,35 +106,25 @@
 - 김정관, 美 76억불 추가 투자금 요구에 "타당성 있는지 논의" (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6622388?utm_source=naver&utm_medium=article&utm_campaign=20261216020019
 - 농진청, 토마토 숙도 판별 ‘ 자율주행 감시 로봇’ 개발⋯ 현장 적용성... (viva100.com) https://www.viva100.com/article/20261216500006
 - 방미 김정관 “美 76억달러 추가 투자 요구 타당성 논의…15% 관세 유지... (segye.com) https://www.segye.com/newsView/20261216500651?OutUrl=naver
-- [글로벌 특징주] 中 전기차 시장에서 입지 좁아진 '아우디'…현지 경영... (newspim.com) https://www.newspim.com/news/view/20261216000023
-- 김정관, 미 76억불 추가 투자금 납입 요구에 "타당성 논의" (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612160149271084
-- [홍콩 특징주] 中 란투, 홍콩서 2억원대 고가 MPV 출시 …우핸들 시장 공... (newspim.com) https://www.newspim.com/news/view/20261216000017
-- 무뇨스 현대차 사장 "2030년까지 신차 100종 투입"… 피지컬 AI 투자도 확... (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000003451
-- 또 중국산 전기버스 돌진‥8충 추돌 3명 사상 (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nw2500/article/10000839_36989.html
-- ' 자율주행 ' 테슬라, 유럽 전역 달린다 (hankyung.com) https://www.hankyung.com/article/2026121522141
-- 김정관, 美 76억불 추가 투자금 요구에 "타당성 논의" (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261216012338bW8
-- 방미 김정관 "美 76억 달러 추가 투자 요구, 타당성 논의…韓차 '원산지... (fnnews.com) https://www.fnnews.com/news/202612160118523938
-- '방미' 김정관 "美 76억달러 타당성 논의할 것"…알래스카도 협의(종합... (news1.kr) https://www.news1.kr/world/usa-canada/6388085
-- 김정관, 美 76억불 추가 투자금 납입 요구에 "타당성 논의" (yna.co.kr) https://www.yna.co.kr/view/AKR20261216000900071?input=1195m
 
 ## 최근 IT 소식
+- 중국 전기차 세레스, 피지컬 AI 브랜드 AIROB 출범…17일 사족보행 로봇... (g-enews.com) https://www.g-enews.com/view.php?ud=2026121521182978102bd56fbc3c_1
+- 티오리, AI 모의해킹 플랫폼 ‘진트(Xint)’···네이버·네이버페이 공... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612160406003?pt=nv
+- 표결중 접속 끊길라… 첫 안건도 ' 통신장애 대비'로 바꿨다 (mt.co.kr) https://www.mt.co.kr/stock/2026/12/16/2026121520025127772
+- AI 가 대신 쓴 ‘국민 의견’...경품 응모장 된 공공기관 설문 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01154566645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 머니투데이 오프라인 헤드라인-16일 (mt.co.kr) https://www.mt.co.kr/society/2026/12/16/2026121522080989910
+- LG이노텍, 반도체 기판에 3조 쏟는다 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/16/2026121519443595627
+- "하이브리드차, 비켜~" R&D지원 3년째 0원 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/16/2026121519455310034
+- 미국 소기업 86% AI 쓰지만 업무 통합은 18%…한컴, 틈새시장 공략 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261216033631
+- 홍성군, 복지 사각지대 ZERO 도전…AI·현장·민관 협력으로 촘촘한 복지... (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=150515
+- 박채근 피클 대표 "내 편인 AI , 카톡 같은 국민 서비스 목표" (mt.co.kr) https://www.mt.co.kr/future/2026/12/16/2026121519384259351
+- 버라이즌, 아이폰 핸드오프 지원 시작…월 10달러로 T모바일의 두 배 요... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183578
+- ' AI 비서' 쇼핑 현실화, 생존 불안한 카드사 (mt.co.kr) https://www.mt.co.kr/finance/2026/12/16/2026121519365876774
+- “극장부터 면세점까지” 더핑크퐁컴퍼니, 연말·크리스마스 맞아 오프... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612160321003?pt=nv
+- 드라마로 터진 '재혼 황후'…라인웹툰 유료 회원 8배 키웠다 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121523044531138c1ed9d56c_1
+- 바이낸스 해커, 이더리움 3,807만 달러 팔았다…2억 1,900만 달러 더 남... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183577
 - 갤럭시 S26 One UI 9.5 베타서 AI 유료 구독 코드 사라졌다 (g-enews.com) https://www.g-enews.com/view.php?ud=202612151937124868fbbec65dfb_1
 - K-AI 풀스택 수출 승부수 던진 KOSA, 내년 상반기 첫 결실 예고 (goodkyung.com) https://www.goodkyung.com/news/articleView.html?idxno=294520
 - 이 대통령, ‘모두의 에이아이’ 비판에 “인공지능도 배워가는 과정” (hani.co.kr) https://www.hani.co.kr/arti/politics/bluehouse/1292192.html
 - 네이버, 8년 전 투자한 스타트업 '티오리'와 AI 보안 경쟁력 키운다 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054203
 - KT 박윤영 "이음큐브, 국민 모두가 익숙한 방식으로 AI 활용" (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054201
-- 李대통령 "잘 키운 모두아이, 열 끌로드 안부럽다" (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449748
-- 美·中 너머의 성장 방정식…李대통령, 믹타에서 찾는 '경제 영토' (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449747
-- [2027 해외 유망주] 에어비앤비 ① AI 공포에도 흔들리지 않는 독점 숙소... (newspim.com) https://www.newspim.com/news/view/20261216000032
-- [2027 해외 유망주] 에어비앤비 ② JP모간이 짚은 2027년 상승 촉매 3가지 (newspim.com) https://www.newspim.com/news/view/20261216000033
-- 클로드 위젯은 건강·금융 앱 연결 불가…위치도 못 읽고 친구 공유도 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183574
-- [패트롤] 인천시-인천시의회-인천시교육청-인천관광공사-인천도시공사 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261216027063821
-- '메트로이드 래버너스' 닌텐도 다이렉트, 1월 7일 공개 (inven.co.kr) https://www.inven.co.kr/webzine/news/?news=324603
-- 무뇨스 현대차 사장 "2030년까지 신차 100종 투입"… 피지컬 AI 투자도 확... (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000003451
-- [취재수첩] '전기 먹는 하마' 반발에 멈춰서는 데이터센터 (hankyung.com) https://www.hankyung.com/article/2026121518701
-- [뉴스이슈&비즈] 외국인 '팔자'에 한때 5,000선 붕괴… 삼전닉스 등 대형... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82680
-- KT '모두의 AI ' 이음큐브 출범…"TV·전화로도 간단히 사용" (newswatch.kr) http://www.newswatch.kr/news/articleView.html?idxno=82368
-- 李대통령, '모두의 AI ' 성능 논란에 "백일 안 된 아이…같이 잘 키워보자... (ajunews.com) https://www.ajunews.com/view/20261216011616602
-- 李대통령 “모두아이, 우리 아이 키우듯 사랑하며 잘 키워보자” (joongang.co.kr) https://www.joongang.co.kr/article/25487891
-- 제미나이 노트북 ‘몰입형’ 오디오 오버뷰, 이미 있던 형식에 샘플 선... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183570
-- 바닥 대체 어디길래…삼전닉스 물린 개미들 반색할 파격 분석 [주식R] (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612150203&t=NN

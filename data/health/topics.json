@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-16T00:08:33.746084+09:00",
+ "updated": "2026-12-16T01:10:54.036611+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 34,
+   "count": 35,
    "angles": [
     "에 좋은",
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "강원 겨울철 독감·코로나 유행 여전한데⋯일반인 백신접종 수급 일부 ...",
+     "link": "https://www.kwnews.co.kr/article/20261215501492",
+     "t": "2026-12-16T00:25:00+09:00",
+     "by": "kwnews.co.kr"
+    },
     {
      "title": "독감 환자 최다 찍었는데…\"아직 정점 안 왔다\" 백신 권고",
      "link": "https://news.jtbc.co.kr/article/NB12333128?influxDiv=NAVER",
@@ -34,19 +40,13 @@
      "link": "https://news.skbroadband.com/news/articleView.html?idxno=246077",
      "t": "2026-12-15T18:00:00+09:00",
      "by": "skbroadband.com"
-    },
-    {
-     "title": "전주 독감 의사환자 6주 새 2.6배⋯ 예방접종 당부",
-     "link": "https://www.domin.co.kr/news/articleView.html?idxno=1578966",
-     "t": "2026-12-15T16:54:00+09:00",
-     "by": "domin.co.kr"
     }
    ]
   },
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 34,
+   "count": 33,
    "angles": [
     "효능",
     "에 좋은",
@@ -89,7 +89,7 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 29,
+   "count": 28,
    "angles": [
     "부작용",
     "먹는 법",
@@ -212,12 +212,18 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 13,
+   "count": 14,
    "angles": [
     "효능",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "[요즘신상] 홍삼은 통째로 갈아 넣고 액상 단백질은 요리로 변신… 겨울...",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457847",
+     "t": "2026-12-16T00:26:00+09:00",
+     "by": "newscj.com"
+    },
     {
      "title": "매일 아침 ‘달걀’ 먹었다가 병원행…단백질 식단, 이런 사람들은 특히...",
      "link": "https://www.sedaily.com/article/20127139?ref=naver",
@@ -241,12 +247,6 @@
      "link": "https://www.wikitree.co.kr/articles/1183276",
      "t": "2026-12-15T10:32:00+09:00",
      "by": "wikitree.co.kr"
-    },
-    {
-     "title": "남양유업, 단백질 음료 활용한 겨울 간식 레시피 제안",
-     "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1109778",
-     "t": "2026-12-15T10:32:00+09:00",
-     "by": "discoverynews.kr"
     }
    ]
   },
@@ -841,6 +841,34 @@
    ]
   },
   {
+   "name": "코로나",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "강원 겨울철 독감·코로나 유행 여전한데⋯일반인 백신접종 수급 일부 ...",
+     "link": "https://www.kwnews.co.kr/article/20261215501492",
+     "t": "2026-12-16T00:25:00+09:00",
+     "by": "kwnews.co.kr"
+    },
+    {
+     "title": "독감 ·코로나 아닌 또 다른 바이러스 확산…손 소독제도 효과 제한적",
+     "link": "https://www.radiokorea.com/news/article.php?uid=512503",
+     "t": "2026-12-14T21:40:00+09:00",
+     "by": "radiokorea.com"
+    },
+    {
+     "title": "[사설] 독감·코로나 유행 속에 백신 부족이라니",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044060",
+     "t": "2026-12-14T19:00:00+09:00",
+     "by": "kihoilbo.co.kr"
+    }
+   ]
+  },
+  {
    "name": "피로",
    "kind": "질환·증상",
    "count": 3,
@@ -931,28 +959,6 @@
    ]
   },
   {
-   "name": "코로나",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "독감 ·코로나 아닌 또 다른 바이러스 확산…손 소독제도 효과 제한적",
-     "link": "https://www.radiokorea.com/news/article.php?uid=512503",
-     "t": "2026-12-14T21:40:00+09:00",
-     "by": "radiokorea.com"
-    },
-    {
-     "title": "[사설] 독감·코로나 유행 속에 백신 부족이라니",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044060",
-     "t": "2026-12-14T19:00:00+09:00",
-     "by": "kihoilbo.co.kr"
-    }
-   ]
-  },
-  {
    "name": "폐렴",
    "kind": "질환·증상",
    "count": 2,
@@ -997,18 +1003,22 @@
    ]
   },
   {
-   "name": "감자",
-   "kind": "기타",
-   "count": 1,
-   "angles": [
-    "효능"
-   ],
+   "name": "홍삼",
+   "kind": "영양제",
+   "count": 2,
+   "angles": [],
    "items": [
     {
-     "title": "\"혈당 때문에 감자 끊었다면?\"… 다시 보는 감자 효능 4가지",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71254",
-     "t": "2026-12-13T09:00:00+09:00",
-     "by": "hidoc.co.kr"
+     "title": "[요즘신상] 홍삼은 통째로 갈아 넣고 액상 단백질은 요리로 변신… 겨울...",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457847",
+     "t": "2026-12-16T00:26:00+09:00",
+     "by": "newscj.com"
+    },
+    {
+     "title": "간편하게 챙기는 겨울철 건강 관리…정관장, 홍삼 100% 스틱 출시",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142165",
+     "t": "2026-12-14T10:22:00+09:00",
+     "by": "e-science.co.kr"
     }
    ]
   }

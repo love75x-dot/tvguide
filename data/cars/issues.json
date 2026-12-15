@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-16T00:08:33.746084+09:00",
+ "updated": "2026-12-16T01:10:54.036611+09:00",
  "car": [
   {
    "name": "전기차",
-   "count": 51,
+   "count": 48,
    "items": [
+    {
+     "title": "수입 전기차 구입자 79% \"다음 차도 전기차 \"…충성도 높아져",
+     "link": "https://www.electimes.com/news/articleView.html?idxno=376110",
+     "t": "2026-12-16T00:40:00+09:00",
+     "by": "electimes.com"
+    },
     {
      "title": "AMG 전기차 CLA 신발 맡았다…콘티넨탈, '스포츠콘택트 7' 공급",
      "link": "https://www.betanews.net/article/view/beta202612150108",
@@ -28,18 +34,12 @@
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2031475",
      "t": "2026-12-15T22:06:00+09:00",
      "by": "m-i.kr"
-    },
-    {
-     "title": "수입 전기차 산 소비자 10명 중 8명 \"다음 차도 전기차 \"",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003445",
-     "t": "2026-12-15T21:10:00+09:00",
-     "by": "it.chosun.com"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 38,
+   "count": 37,
    "items": [
     {
      "title": "GM 테슬라 자율주행 개발 책임자 출신 앤더슨 사장 선임 : 차기 CEO 승계...",
@@ -74,8 +74,44 @@
    ]
   },
   {
-   "name": "현대차",
+   "name": "투자",
    "count": 36,
+   "items": [
+    {
+     "title": "李대통령 “투자·도전·기회로 저성장 돌파… G20 다시 위대하게”",
+     "link": "https://www.dt.co.kr/article/12100842?ref=naver",
+     "t": "2026-12-16T00:35:00+09:00",
+     "by": "dt.co.kr"
+    },
+    {
+     "title": "“규제 특례-애로 해소로 73조 원 투자 뒷받침”",
+     "link": "https://www.donga.com/news/Economy/article/all/20261215/135205588/2",
+     "t": "2026-12-16T00:31:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "LG이노텍, 반도체 기판 생산에 3조 투자… “AI수요 급증에 발맞춰 중장...",
+     "link": "https://www.donga.com/news/Economy/article/all/20261215/135206536/2",
+     "t": "2026-12-16T00:31:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "이재명, G20서 '다시 위대하게'…3대 메가프로젝트 투자 제시",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783218",
+     "t": "2026-12-16T00:16:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "LG이노텍, 반도체 기판사업에 사상 최대 3조원 투자",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000093837",
+     "t": "2026-12-16T00:02:00+09:00",
+     "by": "jnilbo.com"
+    }
+   ]
+  },
+  {
+   "name": "현대차",
+   "count": 33,
    "items": [
     {
      "title": "현대차 호세 무뇨스 \"美 투자 절반 진행…2030년 신차 100종 이상\"",
@@ -110,44 +146,8 @@
    ]
   },
   {
-   "name": "투자",
-   "count": 36,
-   "items": [
-    {
-     "title": "이재명, G20서 '다시 위대하게'…3대 메가프로젝트 투자 제시",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783218",
-     "t": "2026-12-16T00:16:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "LG이노텍, 반도체 기판사업에 사상 최대 3조원 투자",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000093837",
-     "t": "2026-12-16T00:02:00+09:00",
-     "by": "jnilbo.com"
-    },
-    {
-     "title": "이 대통령, G20 제1세션서 반도체·AI 등 '3대 메가프로젝트' 투자 계획...",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894643&plink=ORI&cooper=NAVER",
-     "t": "2026-12-15T23:12:00+09:00",
-     "by": "sbs.co.kr"
-    },
-    {
-     "title": "李 대통령 \"3대 메가프로젝트 과감히 투자…도전 문턱 낮춰야\"",
-     "link": "https://www.the-today.com/news/articleView.html?idxno=95176",
-     "t": "2026-12-15T23:04:00+09:00",
-     "by": "the-today.com"
-    },
-    {
-     "title": "李대통령 \"3대메가 과감히 투자…규제혁신으로 도전문턱 낮춰야\"(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261214177751001?input=1195m",
-     "t": "2026-12-15T22:36:00+09:00",
-     "by": "yna.co.kr"
-    }
-   ]
-  },
-  {
    "name": "배터리",
-   "count": 27,
+   "count": 26,
    "items": [
     {
      "title": "中 빗장 강화하는 美·EU…추격 시간 확보한 K-車·배터리",

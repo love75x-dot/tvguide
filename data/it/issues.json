@@ -1,45 +1,117 @@
 {
- "updated": "2026-12-16T00:08:33.746084+09:00",
+ "updated": "2026-12-16T01:10:54.036611+09:00",
  "all": [
   {
    "name": "모두",
-   "count": 49,
+   "count": 51,
    "items": [
     {
-     "title": "챗GPT 대신 '모두의 AI ' 써볼까…\"차별성 부족\" vs \"국산 AI 육성 기대\"",
-     "link": "https://www.newsis.com/view/NISX20261215_0003909839",
-     "t": "2026-12-16T00:20:00+09:00",
-     "by": "newsis.com"
+     "title": "李대통령 “잘 키운 ‘모두의 AI ’, 열 끌로드 안 부럽다”",
+     "link": "https://www.seoul.co.kr/news/politics/2026/12/16/20261216500004?wlog_tag3=naver",
+     "t": "2026-12-16T00:56:00+09:00",
+     "by": "seoul.co.kr"
     },
     {
-     "title": "\"모두의 AI 첫걸음…인공지능 강국 향한 중요한 이정표\"",
-     "link": "https://www.kado.net/news/articleView.html?idxno=2091728",
-     "t": "2026-12-16T00:08:00+09:00",
-     "by": "kado.net"
+     "title": "‘모두의 AI ’ 성능 논란에 李대통령, “잘 키운 모두아이, 열 끌로드 안...",
+     "link": "https://www.dt.co.kr/article/12100845?ref=naver",
+     "t": "2026-12-16T00:55:00+09:00",
+     "by": "dt.co.kr"
     },
     {
-     "title": "이 대통령, '모두의 AI ' 성능 지적에 \"성장하는 어린아이…같이 잘 키우...",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261215235649j0t",
-     "t": "2026-12-15T23:57:00+09:00",
-     "by": "yonhapnewstv.co.kr"
+     "title": "이 대통령 \"민간 AI , 언제까지 공짜겠나\"...'모두의 AI '에 관심 당부",
+     "link": "https://www.hankookilbo.com/news/article/A2026121600460000632?did=NA",
+     "t": "2026-12-16T00:54:00+09:00",
+     "by": "hankookilbo.com"
     },
     {
-     "title": "李, ‘모두의 AI ’ 성능 비판에 “갓 태어난 아이 흉보면 진짜 바보 돼”",
-     "link": "https://www.donga.com/news/Politics/article/all/20261215/135207869/1",
-     "t": "2026-12-15T23:50:00+09:00",
-     "by": "donga.com"
+     "title": "'모두의 AI ' 첫날부터 일부 차질…책임 소재 불분명",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894667&plink=ORI&cooper=NAVER",
+     "t": "2026-12-16T00:50:00+09:00",
+     "by": "sbs.co.kr"
     },
     {
-     "title": "모두의 AI, 출시 일부터 오류…해결법?",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301675",
-     "t": "2026-12-15T23:46:00+09:00",
-     "by": "topstarnews.net"
+     "title": "李대통령, 모두의 AI 에 \"우리 아이 키우듯 잘 키워보자\"",
+     "link": "https://www.mt.co.kr/politics/2026/12/16/2026121600451766617",
+     "t": "2026-12-16T00:49:00+09:00",
+     "by": "mt.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "보안",
+   "count": 28,
+   "items": [
+    {
+     "title": "산림청, AI 시대 사이버 위협 선제 대응…개인정보보호 및 보안 관리 역...",
+     "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93211",
+     "t": "2026-12-16T00:58:00+09:00",
+     "by": "woodkorea.co.kr"
+    },
+    {
+     "title": "\"1200억 사이버 보안 모델 연계 사업 발진\"...내년 1월 '데이터 공급 컨소...",
+     "link": "https://zdnet.co.kr/view/?no=20261215235131",
+     "t": "2026-12-15T23:52:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "인천공항 자회사 잇단 해킹 피해…더존비즈온 클라우드 보안 도마 위",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210265",
+     "t": "2026-12-15T22:40:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "양자컴퓨터 위협에 비트코인(BTC) 60만개 대이동…업비트·바이낸스 보안 ...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=852145",
+     "t": "2026-12-15T22:40:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "[최우현의 IT 칼럼] AI와 AI가 싸우는 시대, 인간 보안 전문가는 무엇을 ...",
+     "link": "https://www.dailyt.co.kr/article/view/dlt202612150001",
+     "t": "2026-12-15T21:42:00+09:00",
+     "by": "dailyt.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "해킹",
+   "count": 22,
+   "items": [
+    {
+     "title": "미국 정부기관 대거 해킹, \"2달 내 인프라 마비 우려\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894668&plink=ORI&cooper=NAVER",
+     "t": "2026-12-16T00:53:00+09:00",
+     "by": "sbs.co.kr"
+    },
+    {
+     "title": "NASA·핵시설 등 美기관 80여곳 무더기 해킹",
+     "link": "https://www.kmib.co.kr/article/20261215502161",
+     "t": "2026-12-16T00:24:00+09:00",
+     "by": "kmib.co.kr"
+    },
+    {
+     "title": "인천공항 자회사 잇단 해킹 피해…더존비즈온 클라우드 보안 도마 위",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210265",
+     "t": "2026-12-15T22:40:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "부산디자인진흥원 온라인 플랫폼 해킹 …회원 1만5117명 개인정보 유출",
+     "link": "https://www.etoday.co.kr/news/view/2661325",
+     "t": "2026-12-15T20:32:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "NASA 까지…전 세계·전방위 해킹 “AI 퍼펙트 스톰”",
+     "link": "https://www.khan.co.kr/article/202612152024025",
+     "t": "2026-12-15T20:24:00+09:00",
+     "by": "khan.co.kr"
     }
    ]
   },
   {
    "name": "개인정보 유출",
-   "count": 16,
+   "count": 11,
    "items": [
     {
      "title": "[단독] 올해 개인정보 유출 제재 89건… 지난해보다 2배 늘어",
@@ -70,78 +142,6 @@
      "link": "https://www.thepublic.kr/news/articleView.html?idxno=331639",
      "t": "2026-12-15T17:20:00+09:00",
      "by": "thepublic.kr"
-    }
-   ]
-  },
-  {
-   "name": "보안",
-   "count": 27,
-   "items": [
-    {
-     "title": "\"1200억 사이버 보안 모델 연계 사업 발진\"...내년 1월 '데이터 공급 컨소...",
-     "link": "https://zdnet.co.kr/view/?no=20261215235131",
-     "t": "2026-12-15T23:52:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "인천공항 자회사 잇단 해킹 피해…더존비즈온 클라우드 보안 도마 위",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210265",
-     "t": "2026-12-15T22:40:00+09:00",
-     "by": "dailysecu.com"
-    },
-    {
-     "title": "양자컴퓨터 위협에 비트코인(BTC) 60만개 대이동…업비트·바이낸스 보안 ...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=852145",
-     "t": "2026-12-15T22:40:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "[최우현의 IT 칼럼] AI와 AI가 싸우는 시대, 인간 보안 전문가는 무엇을 ...",
-     "link": "https://www.dailyt.co.kr/article/view/dlt202612150001",
-     "t": "2026-12-15T21:42:00+09:00",
-     "by": "dailyt.co.kr"
-    },
-    {
-     "title": "인천공항 보안 자회사 랜섬웨어 감염…\" 개인정보 유출 가능성\"",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261215210232Dj0",
-     "t": "2026-12-15T21:03:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "해킹",
-   "count": 21,
-   "items": [
-    {
-     "title": "NASA·핵시설 등 美기관 80여곳 무더기 해킹",
-     "link": "https://www.kmib.co.kr/article/20261215502161",
-     "t": "2026-12-16T00:24:00+09:00",
-     "by": "kmib.co.kr"
-    },
-    {
-     "title": "인천공항 자회사 잇단 해킹 피해…더존비즈온 클라우드 보안 도마 위",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210265",
-     "t": "2026-12-15T22:40:00+09:00",
-     "by": "dailysecu.com"
-    },
-    {
-     "title": "부산디자인진흥원 온라인 플랫폼 해킹 …회원 1만5117명 개인정보 유출",
-     "link": "https://www.etoday.co.kr/news/view/2661325",
-     "t": "2026-12-15T20:32:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "NASA 까지…전 세계·전방위 해킹 “AI 퍼펙트 스톰”",
-     "link": "https://www.khan.co.kr/article/202612152024025",
-     "t": "2026-12-15T20:24:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "은행권 해킹 악몽…금융당국, 보안 전담 부서 신설",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547217",
-     "t": "2026-12-15T20:10:00+09:00",
-     "by": "obsnews.co.kr"
     }
    ]
   },

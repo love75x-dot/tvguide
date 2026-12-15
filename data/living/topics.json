@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:08:33.746084+09:00",
+ "updated": "2026-12-16T01:10:54.036611+09:00",
  "topics": [
   {
    "name": "김장",
@@ -9,6 +9,12 @@
     "주의"
    ],
    "items": [
+    {
+     "title": "새마을금고중앙회, 소외계층 2300가구에 김장 김치 지원",
+     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2416130",
+     "t": "2026-12-16T00:56:00+09:00",
+     "by": "webeconomy.co.kr"
+    },
     {
      "title": "CJ 김장 나눔 20년…올겨울 돌봄·복지시설 2,300곳에 4만 1천 포기 지원",
      "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72684",
@@ -32,12 +38,6 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783152",
      "t": "2026-12-15T21:50:00+09:00",
      "by": "gukjenews.com"
-    },
-    {
-     "title": "새마을지도자아라동부녀회 '사랑의 김장 김치 나눔' 펼쳐",
-     "link": "https://www.newsjeju.net/news/articleView.html?idxno=429866",
-     "t": "2026-12-15T21:50:00+09:00",
-     "by": "newsjeju.net"
     }
    ]
   },
@@ -323,6 +323,40 @@
    ]
   },
   {
+   "name": "세제",
+   "kind": "청소·세탁",
+   "count": 4,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "[위키 꿀팁 ] '클리어파일' 모서리를 잘라 보세요…리필 세제를 쏟는 일이...",
+     "link": "https://www.wikitree.co.kr/articles/1183569",
+     "t": "2026-12-16T00:42:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[초점] 원가 뛰어도 값은 그대로…하이트진로, 세제 개편 앞두고 소주 ...",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514165",
+     "t": "2026-12-15T15:02:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
+    {
+     "title": "굴 껍데기로 과일 세척제 만든 자연그램… 주방 세제 거쳐 무소금 해초김...",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724384",
+     "t": "2026-12-15T13:22:00+09:00",
+     "by": "newsfreezone.co.kr"
+    },
+    {
+     "title": "강남푸드마켓 세제 기부 가능…중고의류는 제외",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=421224",
+     "t": "2026-12-13T05:08:00+09:00",
+     "by": "vegannews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "절약",
    "kind": "생활비·절약",
    "count": 4,
@@ -381,32 +415,6 @@
      "link": "https://www.ilyosisa.co.kr/news/article.html?no=259569",
      "t": "2026-12-14T13:24:00+09:00",
      "by": "ilyosisa.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "세제",
-   "kind": "청소·세탁",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "[초점] 원가 뛰어도 값은 그대로…하이트진로, 세제 개편 앞두고 소주 ...",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514165",
-     "t": "2026-12-15T15:02:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "굴 껍데기로 과일 세척제 만든 자연그램… 주방 세제 거쳐 무소금 해초김...",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724384",
-     "t": "2026-12-15T13:22:00+09:00",
-     "by": "newsfreezone.co.kr"
-    },
-    {
-     "title": "강남푸드마켓 세제 기부 가능…중고의류는 제외",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=421224",
-     "t": "2026-12-13T05:08:00+09:00",
-     "by": "vegannews.co.kr"
     }
    ]
   },

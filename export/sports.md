@@ -1,20 +1,20 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-16 00:08 (한국 시간)
+갱신: 2026-12-16 01:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **이강인** (축구, 기사 76건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
-- **안세영** (기타 종목, 기사 71건) · 많이 다룬 방향: 경기 결과, 대표팀
-- **K리그** (축구, 기사 70건) · 많이 다룬 방향: 대표팀, 이적·계약, 부상, 경기 결과
+- **이강인** (축구, 기사 77건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
+- **안세영** (기타 종목, 기사 73건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **K리그** (축구, 기사 71건) · 많이 다룬 방향: 대표팀, 이적·계약, 부상, 경기 결과
 - **손흥민** (축구, 기사 66건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
 - **김도영** (야구, 기사 42건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
 - **이정후** (야구, 기사 21건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **라건아** (농구, 기사 15건) · 많이 다룬 방향: 경기 결과
+- **KBO** (야구, 기사 13건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
 - **김민재** (축구, 기사 12건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
 - **KBL** (농구, 기사 11건) · 많이 다룬 방향: 경기 결과
-- **KBO** (야구, 기사 11건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
 - **김연경** (배구, 기사 9건) · 많이 다룬 방향: 대표팀
 - **허훈** (농구, 기사 9건) · 많이 다룬 방향: 경기 결과
+- **V리그** (배구, 기사 8건) · 많이 다룬 방향: 경기 결과, 부상
 - **오현규** (축구, 기사 8건) · 많이 다룬 방향: 경기 결과, 대표팀
-- **V리그** (배구, 기사 7건) · 많이 다룬 방향: 경기 결과, 부상
 - **김하성** (야구, 기사 5건) · 많이 다룬 방향: 경기 결과, 이적·계약
 
 ## 지금 스포츠 이슈
@@ -31,9 +31,9 @@
    - 모마 27점 폭발…한국도로공사, 현대건설 꺾고 여자배구 선두 탈환 https://www.jemin.com/news/articleView.html?idxno=852147
    - [SD 천안 인터뷰] 선두 현대캐피탈전서 빛난 신인 박우영의 데뷔전, 우리... https://sports.donga.com/sports/article/all/20261215/135207608/1
 4. **K리그** (언론사 15곳)
+   - K리그 2 이랜드, 김도균 감독과 결별 https://www.chosun.com/sports/football/2026/12/16/GMED3YMJRNB57MVLGJ2F5YV67Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - [사커토픽] J리그에 MLS까지 거스를 수 없는 세계적 흐름… K리그 , 추춘제... https://sports.donga.com/sports/article/all/20261215/135203708/1
    - 횡령에 임금 체불까지… K리그 ‘양적 팽창’이 부른 부작용 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739703&ref=A
-   - K리그 평점 1위 전북 GK 송범근, 글로벌 축구통계매체 소파스코어 시즌... https://sports.donga.com/sports/article/all/20261215/135207202/1
 5. **송종국 송지아** (언론사 7곳)
    - ‘송종국 딸’ 송지아, 모두를 놀라게 한 근황 봤더니…호주 프로골프 ... https://www.segye.com/newsView/20261215518605?OutUrl=naver
    - '송종국 딸' 송지아, 골프선수로 훌쩍 컸다…호주 투어 5위 쾌거 https://www.mt.co.kr/sports/2026/12/15/2026121518240254636
@@ -44,6 +44,20 @@
    - 도로공사, 현대건설 꺾고 2연패 탈출로 선두 탈환 https://www.ytn.co.kr/_ln/0107_202612152127050855
 
 ## 최근 24시간 스포츠 소식
+- '모델 아내 두고 문어발 불륜' 인도 테니스 전설, 충격 고백...'51억 빚더... (osen.co.kr) http://www.osen.co.kr/article/G1112923666
+- "돈 못 벌어도 멕시코가 좋아" KBO 행 포기! 류현진한테 또 연락할 일 없... (osen.co.kr) http://www.osen.co.kr/article/G1112923869
+- '한화 조동욱도 깜짝 전화' 2번 미지명→LG 3R 인생 역전에 김동주 마침... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/16/2026121516260330413
+- ‘4년 연속 꼴찌’ 키움도 12억 썼다…조용한 9위 한화·7위 롯데, 이대... (osen.co.kr) http://www.osen.co.kr/article/G1112923691
+- " 안세영 죽이기"라더니...일본도 망했다! 日 배드민턴 요정, 15점제 도입... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553787635
+- '아빠 어디 가' 그 송지아, 골퍼로 해외서 빛났다!…'2002 레전드' 송종... (xportsnews.com) https://www.xportsnews.com/article/2229383
+- [오피셜] '항저우 대참사' 안세영 , 터질 것이 터졌다!…무려 3000점 '싹둑... (xportsnews.com) https://www.xportsnews.com/article/2229376
+- 부천시 10대 뉴스 1위는 대장홍대선 착공 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3783244
+- 투타겸업 하현승, 야구소프트볼인의 밤 고교 우수선수상 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000093854
+- 몰빵 대신 쌍포… 달라진 V리그 (chosun.com) https://www.chosun.com/sports/volleyball/2026/12/16/GCYUGGFEA5FCZAVMNQGKLD77EM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- K리그 2 이랜드, 김도균 감독과 결별 (chosun.com) https://www.chosun.com/sports/football/2026/12/16/GMED3YMJRNB57MVLGJ2F5YV67Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- '와 진짜 한국 온다!' 160㎞ 파이어볼러 KBO 계약 임박…"메디컬 테스트... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-15/202612160100091060007053
+- '9경기 17실점&4경기 무승' 최악 부진 이강인 의 ATM 회장 입 열었다, "시... (goal.com) https://www.goal.com/kr/뉴스/a/blta141a5d4cea36890
+- "나는 레즈비언" 깜짝 고백 '日 배구 스타', 국대 출신 女 선수와 다정한... (xportsnews.com) https://www.xportsnews.com/article/2229368
 - [오피셜] ' 손흥민 과 차원 달랐다' MLS 역사상 최초 공식발표, GOAT 메시 '... (sportschosun.com) https://www.sportschosun.com/football/2026-12-16/202612160100092490007166
 - "우리 창기는요 볼넷을 좋아하고요.." 이범호 감독에게 드리는 LG팬들의... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-15/202612150100088830006893
 - 이정후·김하성, 락아웃 ML 대신 멕시코리그에서 뛰라고? 그럴 바엔 키움... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-15/202612160100092320007156
@@ -60,17 +74,3 @@
 - '대충격' 이정후 , SF 결별 트레이드 진짜 터지나…美 매체 또 이적 주장... (xportsnews.com) https://www.xportsnews.com/article/2229349
 - 30범실 와장창! '미스터리 졸전' 얼마나 기가 막혔으면.. → 극대노도 아... (sportschosun.com) https://www.sportschosun.com/volleyball/2026-12-15/202612150100092120007143
 - “전술 열공하며 코치로 10년…인생에 갑자기란 건 없더라” (joongang.co.kr) https://www.joongang.co.kr/article/25487833
-- 조상현 감독 쓴소리 통했다…양준석·양홍석 살아난 LG, 3연승 반등 시동 (isplus.com) https://isplus.com/article/view/isp202612150057
-- [사커토픽] J리그에 MLS까지 거스를 수 없는 세계적 흐름… K리그 , 추춘제... (sports.donga.com) https://sports.donga.com/sports/article/all/20261215/135203708/1
-- 日 역사상 최초! '독일·스페인 격파 명장' 모리야스 감독 새 역사 쓴다... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1737687
-- '亞 사상 최초' 일본 축구, 이제는 감독도 유럽파다! 모리야스, 벨기에... (osen.co.kr) http://www.osen.co.kr/article/G1112923660
-- [공식발표] 손흥민 과 함께 뛰는 '18세 韓 특급 유망주' 탄생한다…LAFC, 2... (sportschosun.com) https://www.sportschosun.com/football/2026-12-15/202612160100090330006998
-- 'ATM 7번'은 이강인 인데…시메오네는 "그리즈만이 그립다, 그가 남긴 유... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700766
-- 6선발도 가능하다고?…'꼴찌 불명예' SSG의 큰 그림, 이래서 ML 42G 외인 ... (xportsnews.com) https://www.xportsnews.com/article/2229167
-- 'Ma City'로 빚은 'My Team'의 낭만…스포츠 팬들의 이유 있는 '에딧' 열... (isplus.com) https://isplus.com/article/view/isp202612150150
-- 김세빈 16점·유다은 11점 든든하게 높이 지킨 한국도로공사, 현대건설... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121523331889329
-- '신인 박우영 통했다' 우리카드, 선두 현대캐피탈 3-1 제압…도로공사는... (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6622385?utm_source=naver&utm_medium=article&utm_campaign=20261215233718
-- '무쇠팔' 최동원, 대한민국 스포츠영웅 헌액…야구인 최초 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261215233311z9v
-- 김천상무·김천농협, 득점 연계 사회공헌으로 지역 쌀 1톤 기부 (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=217987
-- 우리카드 비예나 29점 폭발…현대캐피탈 3연승 저지 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261215233202AuG
-- 도로공사, '중앙 장악' 김세빈 활약 속 선두탈환 성공 (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326688

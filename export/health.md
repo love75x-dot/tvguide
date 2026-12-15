@@ -1,12 +1,12 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-16 00:08 (한국 시간)
+갱신: 2026-12-16 01:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 34건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **혈당** (질환·증상, 기사 34건) · 많이 다룬 방향: 효능, 에 좋은, 부작용, 먹는 법
-- **고혈압** (질환·증상, 기사 29건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
+- **독감** (질환·증상, 기사 35건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **혈당** (질환·증상, 기사 33건) · 많이 다룬 방향: 효능, 에 좋은, 부작용, 먹는 법
+- **고혈압** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **유방암** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용
 - **감기** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용
-- **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 효능, 먹는 법
+- **단백질** (영양제, 기사 14건) · 많이 다룬 방향: 효능, 먹는 법
 - **치매** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **다이어트** (운동·생활, 기사 11건) · 많이 다룬 방향: 효능, 에 좋은
 - **혈압** (질환·증상, 기사 10건)
@@ -18,6 +18,10 @@
 - **걷기** (운동·생활, 기사 5건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 
 ## 최근 24시간 건강 소식
+- 연구실 식품 기술, 기업 경쟁력으로 (fsnews.co.kr) http://www.fsnews.co.kr/news/articleView.html?idxno=62964
+- 영종구, 생애주기별 무료 예방접종 추진 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3783233
+- [요즘신상] 홍삼은 통째로 갈아 넣고 액상 단백질은 요리로 변신… 겨울... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3457847
+- 강원 겨울철 독감·코로나 유행 여전한데⋯일반인 백신접종 수급 일부 ... (kwnews.co.kr) https://www.kwnews.co.kr/article/20261215501492
 - 권역심뇌혈관 질환 센터 '15→17곳' 확대 추진…강릉아산병원 지정 여부 ... (kado.net) https://www.kado.net/news/articleView.html?idxno=2091746
 - 청소년 중독·복지분야 위법행위 대응 연구 …대구시의회 ‘리셋랩’ 착... (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612160001
 - 광진구, 겨울철 이동노동자의 건강 과 안전을 지키기 위해 쉼터 운영시간... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=324971
@@ -44,7 +48,3 @@
 - " 혈당 관리 , 체중보다 내장지방이 관건"... 당뇨병 위험 최대 10배까지 ... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71480
 - [건강뉴스] 은성의료재단 좋은병원들 3곳, 협업으로 환자경험 향상 이끌... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158268
 - 비만약으로 뜬 '마운자로'…정작 당뇨병 환자는 급여 밖 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424236
-- 한 달에 150㎞ 뛰는 기안84도 “질렸다”는데…하버드대가 밝혀낸 운동... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10970319?ref=naver
-- 국힘, '의원직 총사퇴' 논쟁 계속…"장외투쟁 효과 없어" (pressian.com) https://www.pressian.com/pages/articles/2026121515152775769?utm_source=naver&utm_medium=search
-- 매일 아침 ‘달걀’ 먹었다가 병원행…단백질 식단, 이런 사람들은 특히... (sedaily.com) https://www.sedaily.com/article/20127139?ref=naver
-- 만성질환 통합 관리 센터 내년 39개소 운영…2028년 기존 센터 전환 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3018967

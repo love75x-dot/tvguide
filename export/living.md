@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-16 00:08 (한국 시간)
+갱신: 2026-12-16 01:10 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 317건) · 많이 다룬 방향: 주의
 - **난방** (계절 살림, 기사 78건) · 많이 다룬 방향: 절약, 주의, 추천
@@ -9,9 +9,9 @@
 - **에너지바우처** (생활비·절약, 기사 8건)
 - **보일러** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의, 절약, 방법
 - **조명** (인테리어·가구, 기사 6건) · 많이 다룬 방향: 방법
+- **세제** (청소·세탁, 기사 4건) · 많이 다룬 방향: 방법
 - **절약** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약
 - **곰팡이** (청소·세탁, 기사 3건) · 많이 다룬 방향: 주의
-- **세제** (청소·세탁, 기사 3건)
 - **가습기** (계절 살림, 기사 2건)
 - **생활비** (생활비·절약, 기사 2건)
 - **생활용품** (주방·생활용품, 기사 2건)
@@ -33,6 +33,9 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 빨래 아무렇게나 널지 마세요…마르는 속도가 달라집니다 (ajunews.com) https://www.ajunews.com/view/20261215154902691
+- 새마을금고중앙회, 소외계층 2300가구에 김장 김치 지원 (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2416130
+- [위키 꿀팁 ] '클리어파일' 모서리를 잘라 보세요…리필 세제를 쏟는 일이... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183569
 - 횡성군, 사랑의 땔감 나누기 36가구에 72톤 공급 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261215500615
 - CJ 김장 나눔 20년…올겨울 돌봄·복지시설 2,300곳에 4만 1천 포기 지원 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=72684
 - 광주 남구, 공공기관 난방 기준 완화 속 ‘에너지 절약’ 나선다 (geconomy.co.kr) https://www.geconomy.co.kr/news/article.html?no=326968
@@ -50,6 +53,3 @@
 - 한국전력 경남본부, 에너지절약 우수 아파트 시상 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6622362?utm_source=naver&utm_medium=article&utm_campaign=20261215212117
 - "집 보러 오는 사람도 없다"…김구라 일산 아파트 가격이 안 오른 이유 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183543
 - 인천 미추홀구, 인천동행MJF라이온스클럽으로부터 김장 김치 100상자 전달... (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1028326
-- [위키 꿀팁 ] 변기 경첩의 누런 때는 '면봉'으로 닦아보세요, 락스 안 써도... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183542
-- '이병헌♥' 이민정, 김장 최초 도전 "80kg 금방, 다음엔 150kg 도전할 것... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025354
-- LX공사, 전북혁신도시 공공기관과 '사랑의 김장 나눔' 개최 (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=144270

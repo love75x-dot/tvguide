@@ -1,50 +1,50 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-15 14:10 (한국 시간)
+갱신: 2026-12-15 15:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 31건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **혈당** (질환·증상, 기사 29건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법
-- **고혈압** (질환·증상, 기사 20건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
-- **다이어트** (운동·생활, 기사 15건) · 많이 다룬 방향: 효능, 에 좋은
-- **유방암** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용
+- **독감** (질환·증상, 기사 33건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **혈당** (질환·증상, 기사 28건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법
+- **고혈압** (질환·증상, 기사 25건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **유방암** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용
+- **다이어트** (운동·생활, 기사 16건) · 많이 다룬 방향: 효능, 에 좋은
+- **치매** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **단백질** (영양제, 기사 14건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
-- **치매** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **감기** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용
-- **혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
-- **당뇨** (질환·증상, 기사 7건)
-- **대장암** (질환·증상, 기사 6건)
+- **감기** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용
+- **혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 에 좋은, 먹는 법
+- **당뇨** (질환·증상, 기사 8건)
+- **허리디스크** (질환·증상, 기사 7건) · 많이 다룬 방향: 효능
 - **우유** (식품·제철, 기사 6건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
 - **콜레스테롤** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 먹는 법
-- **허리디스크** (질환·증상, 기사 6건) · 많이 다룬 방향: 효능
 - **걷기** (운동·생활, 기사 5건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
+- **대장암** (질환·증상, 기사 5건)
 
 ## 최근 24시간 건강 소식
-- "겨울 제암산 바라보며 따뜻한 족욕"…보성 숲속테라피 야외족욕장 개장 (pressian.com) https://www.pressian.com/pages/articles/2026121514011703344?utm_source=naver&utm_medium=search
-- 포천시보건소, 겨울철 결핵 예방 위해 정기검진과 생활수칙 실천 당부 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2031263
-- [ 건강 정보] 노로바이러스, 손 소독제보다 '비누 손 씻기'로 예방 (doctorstimes.com) http://www.doctorstimes.com/news/articleView.html?idxno=241581
-- 겨울철 성대 건강 지키는 4가지 방법 / 감기에 걸려 목소리가 안 나온다... (topclass.chosun.com) http://topclass.chosun.com/news/articleView.html?idxno=37194
-- 허리 뻣뻣해지는 축성척추관절염, 새 치료 기준 나왔다 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612150133
-- 폭염 속 야외 근로자 급성 신손상 위험, 피부 부착형 AI 패치로 감지 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631615
-- 자생한방병원, 족하수 동반 허리디스크 치료 새 가능성 확인 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=894100
-- 차움·차의과학대 공동 연구 팀, 건강 검진 데이터로 면역기능 저하 위험 ... (doctorstimes.com) http://www.doctorstimes.com/news/articleView.html?idxno=241580
-- 영국·아일랜드 민간 검진 수검자 58% 총콜레스테롤 높아…20%는 고혈압... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631617
-- "기다리다 기회 잃어"…혈우병 환자들, 유전자치료제 급여 촉구 (yna.co.kr) https://www.yna.co.kr/view/AKR20261215099800017?input=1195m
-- "연구실 언어를 소비자 언어로"…젠유랩 김희정 대표, AI로 '연구자에서... (newspim.com) https://www.newspim.com/news/view/20261207000921
-- 현대百 식품관 찾는 2030…프리미엄 식재료 수요 늘어 (ngetnews.com) https://www.ngetnews.com/news/articleView.html?idxno=557075
-- [의학칼럼] 급격한 체중 감량 후 무리한 운동…무릎 건강 주의해야 (gg.newdaily.co.kr) https://gg.newdaily.co.kr/site/data/html/2026/12/15/2026121550116.html
-- "GLP-1 계열 비만 치료제 처방 확대, 감량 이후 장기 관리 중요" (doctorstimes.com) http://www.doctorstimes.com/news/articleView.html?idxno=241576
-- 임신 후기 전쟁 겪은 산모의 자녀, 17세 때 이완기 혈압 평균 3.16㎜Hg 높... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631628
-- 이천시보건소, 방문건강관리 2년 연속 우수 (breaknews.com) http://www.breaknews.com/1260222
-- [식품·음료업계 소식]CJ제일제당, 동아오츠카, 롯데칠성음료 (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=246106
-- CAR-T 치료 실패 환자서도 반응 … 리가켐바이오 기술수출 ADC, 임상 1상... (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550209.html
-- 고혈압·당뇨병 통합관리 확대…내년 7월 신규 센터 20곳 운영 (yna.co.kr) https://www.yna.co.kr/view/AKR20261215104600530?input=1195m
-- 기존 항암치료 실패 환자 절반서 종양 감소 … 지씨셀, CAR-NK 치료제 임... (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550207.html
-- 남해군, 지역 건강정책 '3관왕'…재가의료·만성 질환 ·신체활동 분야 수... (tf.co.kr) https://news.tf.co.kr/read/national/2401264.htm
-- 유방암 치료 후 예후, 체중보다 '체성분 관리'가 가른다 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3018924
-- 화성시가족센터, '공감(共感) 중년기 부부교실' 성료…건강과 소통으로... (lecturernews.com) https://www.lecturernews.com/news/articleView.html?idxno=215303
-- 건선성 관절염 환자, 표적치료 받아도 10명 중 8명 치료 목표 미달 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631642
-- 정상 체중이라도 안심 못 해…유방암 환자 2709명이 보여준 ‘체성분 균... (seoul.co.kr) https://www.seoul.co.kr/news/life/health-news/2026/12/15/20261215500092?wlog_tag3=naver
-- K바이오, ASH 2026서 혈액암 신약 성적표 공개 (etnews.com) https://www.etnews.com/20261215000237
-- 전주시, 독감 의심환자 6주 새 2.6배 급증…고위험군 접종 당부 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=2026121510324611583dfcd109a8_7
-- <전남광주포커스> 여수 금오도 방풍_‘건강 먹거리’, 섬의 특화작물서... (mdilbo.com) http://www.mdilbo.com/detail/DDAuq0/761408
-- 군살 개선 '지방분해주사' 신체 특성 고려한 맞춤형 치료 중요 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=288716
-- 환자 고령화와 동반 질환 증가 불구 뇌졸중 치료 성과 개선돼 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424172
+- 차움-차의과학대 공동 연구 팀, 건강 검진 데이터로 면역세포 활성도 저하... (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1028296
+- 양주시 보건소 아토피·천식 예방 관리사업 평가 경기도지사상 수상 (kyeonggi.com) https://www.kyeonggi.com/article/20261215580260
+- [메디컬금강]"당신의 혈압은 안녕하십니까"… 고혈압 아는 만큼 보인다 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1199663
+- 머스트바이오 "셀트리온과 난치성 고형암 공략…종양 안에서 T세포 늘린... (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336659
+- 엄지원, 아침마다 물에 ‘소금’ 섞어 마셔…건강 영향은? (kormedi.com) https://kormedi.com/?p=2924205
+- 자생한방병원, 족하수 동반 허리디스크 약침 치료 증례 발표 (kpinews.kr) https://www.kpinews.kr/newsView/1065592151140015
+- 셀트리온, 獨 '2026 글로벌 두드러기 포럼'서 '옴리클로' 임상 연구 결과... (techholic.co.kr) http://www.techholic.co.kr/news/articleView.html?idxno=224073
+- 치매 환자, 침습성 암 발생률 낮고… 암 생존 기간 길어 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/15/2026121501241.html
+- 고혈압ㆍ당뇨병 관리 전국 확대⋯내년 통합 관리 센터 39곳 운영 (etoday.co.kr) https://www.etoday.co.kr/news/view/2661155
+- 디저트를 포기하지 않는 건강 관리 법 (withinnews.co.kr) https://www.withinnews.co.kr/news/view.html?section=1&category=97&item=&no=41288
+- [ASH 2026] 중증 혈우병 환우들의 운동과 출혈 위험…유럽 19개국 실제 활... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46240
+- 뇌졸중 치료 성적 18년 새 뚜렷한 향상…고령화에도 회복률 높아졌다 (seoul.co.kr) https://www.seoul.co.kr/news/society/health-medical/2026/12/15/20261215500117?wlog_tag3=naver
+- 몸에 더 좋을 줄 알았는데··· 건강 식품 '프리미엄'의 함정 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2504477
+- 마운자로가 ‘다이어트 주사’로만 불려선 안 되는 이유 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/15/2026121501895.html
+- 보성군, 제암산 야외족욕장 새 단장···사계절 웰니스 관광 강화 (seoulfn.com) https://www.seoulfn.com/news/articleView.html?idxno=645855
+- 유방암 치료 후 체지방 대비 근육량 줄면⋯재발 또는 사망 위험 68% 높아 (kormedi.com) https://kormedi.com/?p=2924881
+- 김천시, 시민 건강부터 어린이 과학체험까지...생활밀착 행정 성과 잇따... (pressian.com) https://www.pressian.com/pages/articles/2026121511445670047?utm_source=naver&utm_medium=search
+- 양구군농협 농업인 건강 챙긴다…조합원 건강검진 실시 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261215500763
+- 충남교육청, '1대1 맞춤형 운동 지도' 운영 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1199650
+- 임성기재단, 희귀질환 '피부근염' 연구 에 3년간 6억원 지원 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=890776
+- 교사 전보부터 학생 AI 활용까지…서울교육 현안 연구 한자리에 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261215500622
+- 한국동물건강분석 연구 원, 반려동물 모발 분석 정밀도 연구 결과 '벳케어... (biotimes.co.kr) https://www.biotimes.co.kr/news/articleView.html?idxno=36984
+- 안전을 담보로 한 의약품 쇼핑... '요즘 약국'의 위험한 현실 (civicnews.com) http://www.civicnews.com/news/articleView.html?idxno=40657
+- 에이스바이옴, 건강 의 가치 넓힌다…치유농업 접목한 ESG 경영 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=894294
+- 괴산군, 옥외 근로자 한랭 질환 예방 총력… 방한용품 445개 배부 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1117675
+- 김해시 올해 스포츠마케팅 경제 효과 88억 원…내년 전략 '체류형' (idomin.com) https://www.idomin.com/news/articleView.html?idxno=2022270
+- 아침 식사는 '이렇게'만 드세요…한의학 박사가 매일 먹는다는 '이 음식... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183411
+- [의학칼럼] 추위에 오르는 혈압…겨울철 뇌졸중 증상 놓치지 말아야 (gg.newdaily.co.kr) https://gg.newdaily.co.kr/site/data/html/2026/12/15/2026121550245.html
+- 허가 2년 넘긴 '헴제닉스'…혈우병 유전자치료 접근성 개선 요구 확대 (medicopharma.co.kr) https://www.medicopharma.co.kr/news/articleView.html?idxno=70958
+- 고혈압·당뇨 관리 지역 넓힌다…내년 센터 20곳 추가 (biz.chosun.com) https://biz.chosun.com/science-chosun/medicine-health/2026/12/15/RQAQJPQ4PJD6HFCICXI4RQPQOM/?utm_source=naver&utm_medium=original&utm_campaign=biz

@@ -1,16 +1,34 @@
 {
- "updated": "2026-12-15T14:10:44.074385+09:00",
+ "updated": "2026-12-15T15:10:52.580326+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 31,
+   "count": 33,
    "angles": [
     "에 좋은",
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "대구 독감 의심환자 비율 5주 새 2.6배",
+     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1028357",
+     "t": "2026-12-15T14:38:00+09:00",
+     "by": "cnbnews.com"
+    },
+    {
+     "title": "전주 독감 환자 2.6배 급증…\"예방접종 서두르세요\"",
+     "link": "https://www.news1.kr/local/jeonbuk/6387459",
+     "t": "2026-12-15T14:33:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "\"열흘 지나면 감기 가 비염 된다\"⋯'이곳' 건강 지키면 폐렴·독감 걱정 ...",
+     "link": "http://www.inews24.com/view/2037564",
+     "t": "2026-12-15T14:30:00+09:00",
+     "by": "inews24.com"
+    },
     {
      "title": "전주시, 독감 의심환자 6주 새 2.6배 급증…고위험군 접종 당부",
      "link": "https://www.thepowernews.co.kr/view.php?ud=2026121510324611583dfcd109a8_7",
@@ -22,31 +40,13 @@
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2031214",
      "t": "2026-12-15T13:28:00+09:00",
      "by": "m-i.kr"
-    },
-    {
-     "title": "전주 독감 2.6배 급증…고위험군 비상",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724523",
-     "t": "2026-12-15T11:24:00+09:00",
-     "by": "newsfreezone.co.kr"
-    },
-    {
-     "title": "인플루엔자 A형 B형 NOS 뜻은? A형·B형 독감 차이부터 예방접종까지",
-     "link": "https://www.christiantoday.co.kr/news/379319",
-     "t": "2026-12-15T10:20:00+09:00",
-     "by": "christiantoday.co.kr"
-    },
-    {
-     "title": "대구 독감 환자 5주 새 2.6배 급증…초등학생 감염 확산 ‘비상’",
-     "link": "http://www.inews24.com/view/2037336",
-     "t": "2026-12-15T09:48:00+09:00",
-     "by": "inews24.com"
     }
    ]
   },
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 29,
+   "count": 28,
    "angles": [
     "에 좋은",
     "효능",
@@ -88,7 +88,7 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 20,
+   "count": 25,
    "angles": [
     "부작용",
     "효능",
@@ -96,46 +96,92 @@
    ],
    "items": [
     {
-     "title": "영국·아일랜드 민간 검진 수검자 58% 총콜레스테롤 높아…20%는 고혈압...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631617",
-     "t": "2026-12-15T14:06:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "[메디컬금강]\"당신의 혈압은 안녕하십니까\"… 고혈압 아는 만큼 보인다",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199663",
+     "t": "2026-12-15T15:08:00+09:00",
+     "by": "ggilbo.com"
     },
     {
-     "title": "고혈압·당뇨병 통합관리 확대…내년 7월 신규 센터 20곳 운영",
-     "link": "https://www.yna.co.kr/view/AKR20261215104600530?input=1195m",
-     "t": "2026-12-15T13:56:00+09:00",
-     "by": "yna.co.kr"
+     "title": "고혈압ㆍ당뇨병 관리 전국 확대⋯내년 통합 관리 센터 39곳 운영",
+     "link": "https://www.etoday.co.kr/news/view/2661155",
+     "t": "2026-12-15T15:00:00+09:00",
+     "by": "etoday.co.kr"
     },
     {
-     "title": "겨울철 높아지는 혈압, 정기적인 건강검진 통한 고혈압 조기 발견 중요",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145541",
-     "t": "2026-12-15T10:44:00+09:00",
-     "by": "medisobizanews.com"
+     "title": "고혈압·당뇨 관리 지역 넓힌다…내년 센터 20곳 추가",
+     "link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/15/RQAQJPQ4PJD6HFCICXI4RQPQOM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-15T14:42:00+09:00",
+     "by": "biz.chosun.com"
     },
     {
-     "title": "난치성 고혈압 환자 치료 환경 개선…16일 정책 토론회",
-     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172548&ref=naverpc",
-     "t": "2026-12-15T09:20:00+09:00",
-     "by": "medicaltimes.com"
+     "title": "고혈압·당뇨병 관리 거점 39곳으로 확대…내년 20곳 신설",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000093649",
+     "t": "2026-12-15T14:37:00+09:00",
+     "by": "jnilbo.com"
     },
     {
-     "title": "한지아 의원, 고혈압 환자별 위험도∙치료 특성 반영한 관리체계 모색",
-     "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81670",
-     "t": "2026-12-14T17:36:00+09:00",
-     "by": "hitnews.co.kr"
+     "title": "[의료칼럼] 고혈압, 증상 없어도 안심할 수 없는 이유",
+     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926979",
+     "t": "2026-12-15T14:32:00+09:00",
+     "by": "chungnamilbo.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "유방암",
+   "kind": "질환·증상",
+   "count": 17,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "유방암 치료 후 체지방 대비 근육량 줄면⋯재발 또는 사망 위험 68% 높아",
+     "link": "https://kormedi.com/?p=2924881",
+     "t": "2026-12-15T14:54:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "유방암 치료 후 ‘체중계 숫자’의 함정…예후 가르는 진짜 열쇠는 ‘체...",
+     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/15/20261215500105?wlog_tag3=naver",
+     "t": "2026-12-15T14:35:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "유방암 치료 후 예후, 체중보다 '체성분 관리'가 가른다",
+     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018924",
+     "t": "2026-12-15T13:50:00+09:00",
+     "by": "bosa.co.kr"
+    },
+    {
+     "title": "정상 체중이라도 안심 못 해…유방암 환자 2709명이 보여준 ‘체성분 균...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/15/20261215500092?wlog_tag3=naver",
+     "t": "2026-12-15T13:46:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "유방암 치료 후 근육.지방 비율 ↓ 사망 위험 ↑",
+     "link": "http://www.whosaeng.com/sub_read.html?uid=176193&section=sc4",
+     "t": "2026-12-15T12:02:00+09:00",
+     "by": "whosaeng.com"
     }
    ]
   },
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 15,
+   "count": 16,
    "angles": [
     "효능",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "마운자로가 ‘다이어트 주사’로만 불려선 안 되는 이유",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121501895.html",
+     "t": "2026-12-15T14:55:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "“ 음식 을 돌 보듯 본다” 태연 다이어트 비결… 배고플 때만 먹기",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121501046.html",
@@ -159,52 +205,48 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402450.html",
      "t": "2026-12-15T03:01:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "“6개월 만에 18kg 감량” 황재균이 다이어트 중 즐겨 먹은 ‘밥’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401900.html",
-     "t": "2026-12-14T17:31:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
   {
-   "name": "유방암",
+   "name": "치매",
    "kind": "질환·증상",
    "count": 15,
    "angles": [
-    "부작용"
+    "부작용",
+    "먹는 법",
+    "에 좋은"
    ],
    "items": [
     {
-     "title": "유방암 치료 후 예후, 체중보다 '체성분 관리'가 가른다",
-     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018924",
-     "t": "2026-12-15T13:50:00+09:00",
-     "by": "bosa.co.kr"
+     "title": "치매 환자, 침습성 암 발생률 낮고… 암 생존 기간 길어",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121501241.html",
+     "t": "2026-12-15T15:01:00+09:00",
+     "by": "health.chosun.com"
     },
     {
-     "title": "정상 체중이라도 안심 못 해…유방암 환자 2709명이 보여준 ‘체성분 균...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/15/20261215500092?wlog_tag3=naver",
-     "t": "2026-12-15T13:46:00+09:00",
-     "by": "seoul.co.kr"
+     "title": "MRI로 3분 만에 ‘뇌 나이’ 측정…아주대병원, 치매 위험 예측 AI 개발",
+     "link": "https://www.mk.co.kr/article/12234453",
+     "t": "2026-12-15T11:12:00+09:00",
+     "by": "mk.co.kr"
     },
     {
-     "title": "유방암 치료 후 근육.지방 비율 ↓ 사망 위험 ↑",
-     "link": "http://www.whosaeng.com/sub_read.html?uid=176193&section=sc4",
-     "t": "2026-12-15T12:02:00+09:00",
-     "by": "whosaeng.com"
+     "title": "치매 진단 3년 전부터 급성 신손상 위험 높아…진단 직후 2주간 대조군...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631544",
+     "t": "2026-12-15T08:40:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "살만 빼다 근육까지 잃으면…유방암 치료 후 예후에 악영향",
-     "link": "https://www.news1.kr/bio/welfare-medical/6387299",
-     "t": "2026-12-15T11:46:00+09:00",
-     "by": "news1.kr"
+     "title": "치매 상병자 104만명 시대…경도인지장애 조기 관리, 치료 선택지는",
+     "link": "https://www.kukinews.com/article/view/kuk202612140101?mtm_campaign=naver",
+     "t": "2026-12-15T06:02:00+09:00",
+     "by": "kukinews.com"
     },
     {
-     "title": "유방암 치료 후 근육·지방 균형 깨지면…재발 또는 사망 위험 최대 1.7...",
-     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/15/2026121580072.html",
-     "t": "2026-12-15T11:44:00+09:00",
-     "by": "digitalchosun.dizzo.com"
+     "title": "건강해지려 매일 먹은 달걀이 '독' 된다?...치매·심장병 부르는 최악의...",
+     "link": "https://www.fnnews.com/news/202612141909497368",
+     "t": "2026-12-15T05:20:00+09:00",
+     "by": "fnnews.com"
     }
    ]
   },
@@ -251,55 +293,19 @@
    ]
   },
   {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 14,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "MRI로 3분 만에 ‘뇌 나이’ 측정…아주대병원, 치매 위험 예측 AI 개발",
-     "link": "https://www.mk.co.kr/article/12234453",
-     "t": "2026-12-15T11:12:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "치매 진단 3년 전부터 급성 신손상 위험 높아…진단 직후 2주간 대조군...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631544",
-     "t": "2026-12-15T08:40:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "치매 상병자 104만명 시대…경도인지장애 조기 관리, 치료 선택지는",
-     "link": "https://www.kukinews.com/article/view/kuk202612140101?mtm_campaign=naver",
-     "t": "2026-12-15T06:02:00+09:00",
-     "by": "kukinews.com"
-    },
-    {
-     "title": "건강해지려 매일 먹은 달걀이 '독' 된다?...치매·심장병 부르는 최악의...",
-     "link": "https://www.fnnews.com/news/202612141909497368",
-     "t": "2026-12-15T05:20:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "주 1회 요리하는 노인, 치매 위험 최대 67% 낮아 (연구)",
-     "link": "https://www.insight.co.kr/news/586088",
-     "t": "2026-12-14T17:40:00+09:00",
-     "by": "insight.co.kr"
-    }
-   ]
-  },
-  {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 12,
+   "count": 13,
    "angles": [
     "부작용"
    ],
    "items": [
+    {
+     "title": "\"열흘 지나면 감기 가 비염 된다\"⋯'이곳' 건강 지키면 폐렴·독감 걱정 ...",
+     "link": "http://www.inews24.com/view/2037564",
+     "t": "2026-12-15T14:30:00+09:00",
+     "by": "inews24.com"
+    },
     {
      "title": "겨울철 성대 건강 지키는 4가지 방법 / 감기에 걸려 목소리가 안 나온다...",
      "link": "http://topclass.chosun.com/news/articleView.html?idxno=37194",
@@ -323,24 +329,30 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402437.html",
      "t": "2026-12-14T22:01:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "겨울철 감기 치료 후 나타난 질 가려움…항생제 복용과 질염의 연관성은...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631405",
-     "t": "2026-12-14T14:04:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 10,
+   "count": 12,
    "angles": [
     "에 좋은",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "[메디컬금강]\"당신의 혈압은 안녕하십니까\"… 고혈압 아는 만큼 보인다",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199663",
+     "t": "2026-12-15T15:08:00+09:00",
+     "by": "ggilbo.com"
+    },
+    {
+     "title": "[의학칼럼] 추위에 오르는 혈압…겨울철 뇌졸중 증상 놓치지 말아야",
+     "link": "https://gg.newdaily.co.kr/site/data/html/2026/12/15/2026121550245.html",
+     "t": "2026-12-15T14:44:00+09:00",
+     "by": "gg.newdaily.co.kr"
+    },
     {
      "title": "임신 후기 전쟁 겪은 산모의 자녀, 17세 때 이완기 혈압 평균 3.16㎜Hg 높...",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631628",
@@ -358,27 +370,21 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401808.html",
      "t": "2026-12-14T16:01:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "경북 청송군보건의료원, 주민 스스로 혈압· 혈당 관리 …심뇌혈관질환 예...",
-     "link": "https://www.imaeil.com/page/view/2026121412382506504",
-     "t": "2026-12-14T13:02:00+09:00",
-     "by": "imaeil.com"
-    },
-    {
-     "title": "\"약 잘 먹는데 왜 높지?\"… 겨울철 혈압·혈당 오르는 이유와 관리법",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71394",
-     "t": "2026-12-14T12:00:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   },
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 7,
+   "count": 8,
    "angles": [],
    "items": [
+    {
+     "title": "고혈압·당뇨 관리 지역 넓힌다…내년 센터 20곳 추가",
+     "link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/15/RQAQJPQ4PJD6HFCICXI4RQPQOM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-15T14:42:00+09:00",
+     "by": "biz.chosun.com"
+    },
     {
      "title": "당뇨에 살쪘다면 5~7% 감량부터⋯70kg이면 몇 kg?",
      "link": "https://kormedi.com/?p=2924829",
@@ -402,50 +408,46 @@
      "link": "https://www.cstimes.com/news/articleView.html?idxno=731801",
      "t": "2026-12-14T14:20:00+09:00",
      "by": "cstimes.com"
-    },
-    {
-     "title": "고혈압·당뇨 관리로 심근경색·뇌졸중 발생 줄었지만…뇌졸중 치명률은...",
-     "link": "https://www.fnnews.com/news/202612140850304339",
-     "t": "2026-12-14T12:00:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   },
   {
-   "name": "대장암",
+   "name": "허리디스크",
    "kind": "질환·증상",
-   "count": 6,
-   "angles": [],
+   "count": 7,
+   "angles": [
+    "효능"
+   ],
    "items": [
     {
-     "title": "대변으로 대장암 징후 찾는다···지노믹트리 '얼리텍-C' 정식 임상 도...",
-     "link": "http://www.hellodd.com/news/articleView.html?idxno=114231",
-     "t": "2026-12-14T18:54:00+09:00",
-     "by": "hellodd.com"
+     "title": "자생한방병원, 족하수 동반 허리디스크 약침 치료 증례 발표",
+     "link": "https://www.kpinews.kr/newsView/1065592151140015",
+     "t": "2026-12-15T15:05:00+09:00",
+     "by": "kpinews.kr"
     },
     {
-     "title": "대장암 혈액검사의 진화⋯DNA 대신 ‘당 구조’로 암 89% 찾아냈다",
-     "link": "https://kormedi.com/?p=2924214",
-     "t": "2026-12-14T15:39:00+09:00",
-     "by": "kormedi.com"
+     "title": "자생한방병원, 족하수 동반 허리디스크 치료 새 가능성 확인",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894100",
+     "t": "2026-12-15T14:06:00+09:00",
+     "by": "hansbiz.co.kr"
     },
     {
-     "title": "지노믹트리, 대장암 보조진단 체외진단검사 '얼리텍 -C' 신의료기술평가...",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=759104",
-     "t": "2026-12-14T14:56:00+09:00",
-     "by": "newsprime.co.kr"
+     "title": "자생한방병원, 초음파 유도 약침 치료 급성 허리디스크 증례 발표",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124856",
+     "t": "2026-12-15T12:42:00+09:00",
+     "by": "bbsi.co.kr"
     },
     {
-     "title": "온코닉, 근육대사 신약...\"대장암·소세포폐암 모델서 근육량 등 보호\"",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145464",
-     "t": "2026-12-14T09:14:00+09:00",
-     "by": "medisobizanews.com"
+     "title": "초음파 유도 약침 중심 치료 후 족하수 동반 급성 허리디스크 환자 근력...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02788006645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-15T11:22:00+09:00",
+     "by": "edaily.co.kr"
     },
     {
-     "title": "“3주간 ‘이 주스’ 마셨을 뿐인데 이런 일이”…대장암 진행 신호가 ...",
-     "link": "https://www.sedaily.com/article/20125948?ref=naver",
-     "t": "2026-12-13T07:49:00+09:00",
-     "by": "sedaily.com"
+     "title": "허리에서 다리까지 이어지는 통증… 만성 허리디스크 증상과 비수술 치...",
+     "link": "http://www.bokuennews.com/news/article.html?no=288712",
+     "t": "2026-12-15T10:50:00+09:00",
+     "by": "bokuennews.com"
     }
    ]
   },
@@ -533,46 +535,6 @@
    ]
   },
   {
-   "name": "허리디스크",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "자생한방병원, 족하수 동반 허리디스크 치료 새 가능성 확인",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894100",
-     "t": "2026-12-15T14:06:00+09:00",
-     "by": "hansbiz.co.kr"
-    },
-    {
-     "title": "자생한방병원, 초음파 유도 약침 치료 급성 허리디스크 증례 발표",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124856",
-     "t": "2026-12-15T12:42:00+09:00",
-     "by": "bbsi.co.kr"
-    },
-    {
-     "title": "초음파 유도 약침 중심 치료 후 족하수 동반 급성 허리디스크 환자 근력...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02788006645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-15T11:22:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "허리에서 다리까지 이어지는 통증… 만성 허리디스크 증상과 비수술 치...",
-     "link": "http://www.bokuennews.com/news/article.html?no=288712",
-     "t": "2026-12-15T10:50:00+09:00",
-     "by": "bokuennews.com"
-    },
-    {
-     "title": "“초음파 한의통합치료, 족하수 동반 허리디스크 통증 개선 효과 확인”",
-     "link": "https://news.mtn.co.kr/article/2026121510310780938",
-     "t": "2026-12-15T10:32:00+09:00",
-     "by": "mtn.co.kr"
-    }
-   ]
-  },
-  {
    "name": "걷기",
    "kind": "운동·생활",
    "count": 5,
@@ -611,6 +573,44 @@
      "link": "https://www.naeil.com/news/read/612160?ref=naver",
      "t": "2026-12-13T11:36:00+09:00",
      "by": "naeil.com"
+    }
+   ]
+  },
+  {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "대변으로 대장암 징후 찾는다···지노믹트리 '얼리텍-C' 정식 임상 도...",
+     "link": "http://www.hellodd.com/news/articleView.html?idxno=114231",
+     "t": "2026-12-14T18:54:00+09:00",
+     "by": "hellodd.com"
+    },
+    {
+     "title": "대장암 혈액검사의 진화⋯DNA 대신 ‘당 구조’로 암 89% 찾아냈다",
+     "link": "https://kormedi.com/?p=2924214",
+     "t": "2026-12-14T15:39:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "지노믹트리, 대장암 보조진단 체외진단검사 '얼리텍 -C' 신의료기술평가...",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=759104",
+     "t": "2026-12-14T14:56:00+09:00",
+     "by": "newsprime.co.kr"
+    },
+    {
+     "title": "온코닉, 근육대사 신약...\"대장암·소세포폐암 모델서 근육량 등 보호\"",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145464",
+     "t": "2026-12-14T09:14:00+09:00",
+     "by": "medisobizanews.com"
+    },
+    {
+     "title": "“3주간 ‘이 주스’ 마셨을 뿐인데 이런 일이”…대장암 진행 신호가 ...",
+     "link": "https://www.sedaily.com/article/20125948?ref=naver",
+     "t": "2026-12-13T07:49:00+09:00",
+     "by": "sedaily.com"
     }
    ]
   },
@@ -830,6 +830,35 @@
    ]
   },
   {
+   "name": "폐렴",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "\"열흘 지나면 감기 가 비염 된다\"⋯'이곳' 건강 지키면 폐렴·독감 걱정 ...",
+     "link": "http://www.inews24.com/view/2037564",
+     "t": "2026-12-15T14:30:00+09:00",
+     "by": "inews24.com"
+    },
+    {
+     "title": "\"고령층 폐렴 예방 전략, RSV 백신까지 확대해야\"",
+     "link": "https://www.dailypharm.com/user/news/345710?REFERER=NP",
+     "t": "2026-12-15T06:02:00+09:00",
+     "by": "dailypharm.com"
+    },
+    {
+     "title": "COPD 환자, 중추신경 진통제 복용 시 폐렴 입원 위험↑",
+     "link": "http://www.medical-tribune.co.kr/news/articleView.html?idxno=216326",
+     "t": "2026-12-14T15:10:00+09:00",
+     "by": "medical-tribune.co.kr"
+    }
+   ]
+  },
+  {
    "name": "고구마",
    "kind": "식품·제철",
    "count": 2,
@@ -977,29 +1006,6 @@
      "link": "https://www.idaegu.com/news/articleView.html?idxno=667691",
      "t": "2026-12-13T17:56:00+09:00",
      "by": "idaegu.com"
-    }
-   ]
-  },
-  {
-   "name": "폐렴",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "\"고령층 폐렴 예방 전략, RSV 백신까지 확대해야\"",
-     "link": "https://www.dailypharm.com/user/news/345710?REFERER=NP",
-     "t": "2026-12-15T06:02:00+09:00",
-     "by": "dailypharm.com"
-    },
-    {
-     "title": "COPD 환자, 중추신경 진통제 복용 시 폐렴 입원 위험↑",
-     "link": "http://www.medical-tribune.co.kr/news/articleView.html?idxno=216326",
-     "t": "2026-12-14T15:10:00+09:00",
-     "by": "medical-tribune.co.kr"
     }
    ]
   },

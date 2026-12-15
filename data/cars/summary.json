@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-15T14:10:44.074385+09:00",
+ "updated": "2026-12-15T15:10:52.580326+09:00",
  "hot": [
   {
    "name": "셀토스",
-   "count": 14,
+   "count": 15,
    "prev": 0,
    "rise": 1,
    "moto": false,
@@ -53,6 +53,16 @@
    "why": []
   },
   {
+   "name": "CBR",
+   "count": 2,
+   "prev": 0,
+   "rise": null,
+   "moto": true,
+   "why": [
+    "출시"
+   ]
+  },
+  {
    "name": "아이오닉 5",
    "count": 2,
    "prev": 1,
@@ -79,14 +89,6 @@
    "why": [
     "판매 1위"
    ]
-  },
-  {
-   "name": "모델 3",
-   "count": 2,
-   "prev": 2,
-   "rise": -8,
-   "moto": false,
-   "why": []
   }
  ],
  "calendar": [

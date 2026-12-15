@@ -1,40 +1,40 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-15 14:10 (한국 시간)
+갱신: 2026-12-15 15:10 (한국 시간)
 ## 지금 자동차 이슈
-1. **인증 중고차** (언론사 38곳)
-   - 르노코리아 , 인증 중고차 시장 진출…'리뉴' 출범 https://www.m-i.kr/news/articleView.html?idxno=2031128
-   - 르노코리아 , '리뉴' 출범…인증 중고차 시장 참전 https://www.econovill.com/news/articleView.html?idxno=760900
-   - “인증 중고차 시장 진출”..르노코리아 오토플렉스 개장, 현대차 등 타... https://www.dailycar.co.kr/content/news.html?type=view&autoId=63460
-2. **전기차** (언론사 68곳)
-   - 서울 신규 등록차 4대 중 1대 전기차 …지난해보다 41.9% 늘어 https://www.mt.co.kr/policy/2026/12/15/2026121510442887585
-   - 한국앤컴퍼니, 美 전기차 스타트업 슬레이트에 배터리 공급 https://news.einfomax.co.kr/news/articleView.html?idxno=4449665
-   - 관세 폭탄도 부족했나…포드 CEO "中 전기차, 美 시장 진입 막아야" https://www.digitaltoday.co.kr/news/articleView.html?idxno=722625
-3. **현대차** (언론사 31곳)
+1. **전기차** (언론사 70곳)
+   - 日다카이치, EU엔 전기차 세일즈…이탈리아엔 생햄 빗장 풀었다 https://www.edaily.co.kr/News/Read?newsId=03526006645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 서울시, 전기차 보급 접수 역대 최대 경신 https://www.pennmike.com/news/articleView.html?idxno=134422
+   - 배터리 따로 사는 전기차 , 초기 부담 덜지만 … '배터리 건강기록'부터... https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550121.html
+2. **인증 중고차** (언론사 21곳)
+   - 르노코리아 , 인증 중고차 사업 ‘RENEW’ 출범 https://www.todayeconomic.com/news/article.html?no=33266
+   - 르노코리아 인증 중고차 시장 진출, '리뉴' 브랜드 출범 https://www.businesspost.co.kr/BP?command=article_view&num=454500
+   - 르노코리아 , 인증 중고차 브랜드 ‘리뉴’ 출범…“150개 항목 검증” https://www.mydaily.co.kr/page/view/2026121514093443441
+3. **자율주행** (언론사 27곳)
+   - 에이투지 카메라로 보고 판단하는 E2E 자율주행 공개 "라이다·HD맵 의존... https://www.econovill.com/news/articleView.html?idxno=760899
+   - 테슬라 '완전 자율주행 (FSD)' EU 전역에서 허용될까?...오늘 표결 추진 https://www.ytn.co.kr/_ln/0104_202612151508386723
+   - 테슬라 자율주행 유럽 전역 확대 여부…오늘 브뤼셀서 승인안 심의 https://www.jnilbo.com/news/articleView.html?idxno=90000093716
+4. **현대차** (언론사 32곳)
+   - 무뇨스 현대차 사장 "260억달러 美투자 절반 왔다"…2030년까지 車 100종... https://www.fnnews.com/news/202612151417040588
    - “인증 중고차 시장 진출”..르노코리아 오토플렉스 개장, 현대차 등 타... https://www.dailycar.co.kr/content/news.html?type=view&autoId=63460
    - 현대차 '아이오닉 5', 웨이모 中 로보택시 대안 급부상 https://www.ebn.co.kr/news/articleView.html?idxno=1734583
-   - 전기차 다음은 피지컬 AI…현대차·BMW·볼보, 자동차 공장 혁신 경쟁 https://www.gpkorea.com/news/articleView.html?idxno=149652
-4. **자율주행** (언론사 25곳)
-   - 땅 위와 땅속 함께 본다, 지오봇 싱크홀 잡는 자율주행 탐사로봇 시연 https://www.econovill.com/news/articleView.html?idxno=760898
-   - 테슬라(Tesla·TSLA) 3.84% 상승…스페이스X 합병 불발 딛고 자율주행 기... https://www.jemin.com/news/articleView.html?idxno=851990
-   - 카카오모빌리티, '뉴립스 2026' 엔비디아 자율주행 AI 챌린지 종합 1위 ... https://www.ziksir.com/news/articleView.html?idxno=157034
-5. **관세** (언론사 24곳)
-   - 美 G20서 무역협정…베트남 관세 0%·튀르키예 F-35 승인 https://biz.sbs.co.kr/article_hub/20000352884?division=NAVER
-   - 관세 폭탄도 부족했나…포드 CEO "中 전기차, 美 시장 진입 막아야" https://www.digitaltoday.co.kr/news/articleView.html?idxno=722625
-   - [유럽 특징주] 폭스바겐, 인도 관세 소송 패소…사업 재건 '빨간불' https://www.newspim.com/news/view/20261215000671
-6. **BMW iX3** (언론사 12곳)
+5. **배터리** (언론사 32곳)
+   - 한국앤컴퍼니, 美 슬레이트 오토에 12V 배터리 공급…북미 시장 공략 https://www.sentv.co.kr/article/view/sentv202612150167
+   - 배터리 따로 사는 전기차 , 초기 부담 덜지만 … '배터리 건강기록'부터... https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550121.html
+   - 美 전기 픽업 '슬레이트 트럭'에 한국앤컴퍼니 12V 배터리...첫 공급사 ... https://www.livebiz.today/news/articleView.html?idxno=207647
+6. **BMW iX3** (언론사 13곳)
+   - BMW iX3·셀토스·A6 안전도 1등급…2026 자동차안전도평가 결과 공개 https://www.sedaily.com/article/20126875?ref=naver
    - 가장 안전한 차 ‘ 기아 셀토스·BMW iX3·아우디 A6’ https://www.munhwa.com/article/11638804?ref=naver
    - BMW iX3만 배터리 안전성 1등급… 현대 ST1·BYD 돌핀 등 5등급 https://www.hankookilbo.com/news/article/A2026121510170001311?did=NA
-   - BMW iX3·기아 셀토스·아우디 A6, 안전도 1등급…현대 ST1·BYD 돌핀 5등... https://www.shinailbo.co.kr/news/articleView.html?idxno=5095261
 
 ## 지금 화제인 차
-- **셀토스** 기사 14건
+- **셀토스** 기사 15건
 - **A6** 기사 9건
 - **넥쏘** 기사 6건
 - **스포티지** 기사 3건
 - **모델 Y** 기사 3건 · 리콜, 보조금
 - **GV90** 기사 3건
+- **CBR** 기사 2건 · 출시
 - **아이오닉 5** 기사 2건
-- **투싼** 기사 2건 · 판매 1위
 
 ## 출시 달력
 - 스타리아: out 2026-12-10 — 현대 차, 일본에 전기 스타리아 출시 …560km 주행으로 법인 시장 공략
@@ -43,81 +43,81 @@
 - CBR: out 2026-12-15 — '4기통·E클러치' 혼다코리아, CB500·CBR500R 출시 …1068만원부터
 
 ## 지금 오토바이 이슈
-1. **오토바** (언론사 22곳)
-   - 청담르엘서 50대 남성 라이더 분신 시도...‘ 오토바이 출입 제한’ 항의 https://www.khan.co.kr/article/202612151409011
-   - “20분이나 걸었다”…배달 오토바이 막더니 경비 초소까지 세운 청담르... https://www.ddaily.co.kr/page/view/2026121513510358543
-   - 배달 오토바이 출입 제한 갈등…청담동 아파트 앞 분신 소동 http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612150105&t=NN
-2. **세스코 배달통** (언론사 3곳)
-   - 배민, 세스코와 배달통 위생 관리 나선다…라이더 500명에 키트 지원 https://zdnet.co.kr/view/?no=20261214195727
-   - 배민, 세스코와 업계 최초 배달통 위생관리 키트 개발…라이더 500명 무... https://www.todayeconomic.com/news/article.html?no=33257
-   - 배민-세스코, 배달통 위생 키트 개발…라이더 500명 선정 무상 지원 https://hbnpress.com/news/view/1065594515498606
+1. **오토바** (언론사 31곳)
+   - 영등포서 시내버스 8중 추돌사고… 오토바이 운전자 사망(종합) https://www.yna.co.kr/view/AKR20261215115151004?input=1195m
+   - [속보]영등포청과시장 사거리서 8중 추돌…60대 오토바이 운전자 심정지 https://www.fnnews.com/news/202612151503336660
+   - 영등포 사거리서 버스 다중 추돌… 오토바이 운전자 중태 http://www.segyebiz.com/newsView/20261215512772?OutUrl=naver
+2. **라이더** (언론사 13곳)
+   - [속보] '배달 갑질 논란' 아파트서 50대 라이더 분신시도 https://www.cjb.co.kr/home/sub.php?menukey=61&mod=view&P_NO=261215504&PRO_CODE=99
+   - "배달 오토바이 출입 허용하라"… 청담 아파트 앞 라이더 분신 시도 https://www.hankookilbo.com/news/article/A2026121514330001756?did=NA
+   - [포착] 청담르엘 앞 분신 시도… 라이더 무엇 요구했나 https://www.newsclaim.co.kr/news/articleView.html?idxno=3087052
 
 ## 지금 IT 이슈
-1. **모두** (언론사 59곳)
-   - 모두의 AI 출시 첫날 '정보 검열' 논란 http://www.4th.kr/news/articleView.html?idxno=2124219
-   - TV 리모컨으로 AI 호출한다…KT, '모두의 AI ' 이음큐브 출시 https://www.ddaily.co.kr/page/view/2026121512012120717
-   - '모두의 AI ' 출범 첫날부터 진통… SKT·KT·카카오 한때 차질 https://www.newscj.com/news/articleView.html?idxno=3457655
-2. **개인정보 유출** (언론사 18곳)
+1. **모두** (언론사 52곳)
+   - 전 국민 AI 시대 연 '모두의 AI'...통신3사, 덤파이프 설움 씻을까 https://www.insightkorea.co.kr/news/articleView.html?idxno=261416
+   - 모두의 AI ,이음큐브,kt, AI ,kt플라자, https://ilyo.co.kr/?ac=article_view&entry_id=514086
+   - 모두의 AI 이음큐브'무엇을 도와 드릴까요?' https://ilyo.co.kr/?ac=article_view&entry_id=514085
+2. **카카오 게임** (언론사 19곳)
+   - 카카오 게임 즈 김태환 '올드보이' 남궁훈과 손잡는 이유, '카톡'으로 이용... https://www.businesspost.co.kr/BP?command=article_view&num=454503
+   - ‘한지붕 두가족’ 카카오 게임 즈·라인 게임 즈… 완전자본잠식인데 주식... https://biz.chosun.com/it-science/ict/2026/12/15/DAIXQMCAK5HMXC5UURWRQKB2UQ/?utm_source=naver&utm_medium=original&utm_campaign=biz
+   - 카카오 게임 즈, 라인 게임 즈와 '드래곤 플라이트' 신작 퍼블리싱 계약 http://www.enewstoday.co.kr/news/articleView.html?idxno=2504544
+3. **개인정보 유출** (언론사 17곳)
+   - 아트박스 온라인몰 '품(POOM)' 해킹 …회원 약 4만6천명 개인정보 유출 https://www.dailysecu.com/news/articleView.html?idxno=210262
    - 한미약품 등 3개사 해킹 으로 개인정보 유출 …주민번호·의료 정보 포함 ... https://www.newsworker.co.kr/news/articleView.html?idxno=519772
    - 아트박스 온라인몰 ‘품’서 4만6천명 개인정보 유출 https://www.viva100.com/article/20261215500823
-   - 아트박스, 회원 4만6천여 명 개인정보 유출 https://www.ytn.co.kr/_ln/0102_202612151405373492
-3. **보안** (언론사 33곳)
-   - NHN클라우드, 광주 리전 해킹사고 이후 보안 조치…22일 판교 리전 SSL V... https://www.dailysecu.com/news/articleView.html?idxno=210256
-   - 레드햇, 미공개 보안 취약점 1000건 이상 수정…AI 위협 대응 강화 https://zdnet.co.kr/view/?no=20261215140315
-   - 78리서치랩, 시리즈 A 투자 유치…AI 보안 ·CTEM 기술로 글로벌 시장 공... https://www.dailysecu.com/news/articleView.html?idxno=210254
-4. **해킹** (언론사 29곳)
-   - 해킹 막으려다 오히려 해킹 돕는다… DGIST, 차세대 암호기술 허점 발견 https://www.imaeil.com/page/view/2026121514035115380
-   - 한미약품 등 3개사 해킹 으로 개인정보 유출 …주민번호·의료 정보 포함 ... https://www.newsworker.co.kr/news/articleView.html?idxno=519772
-   - 아트박스 온라인몰 '품' 해킹 …회원 4.6만명 개인정보 유출 https://www.ebn.co.kr/news/articleView.html?idxno=1734586
-5. **카카오** (언론사 20곳)
-   - 카카오 게임 즈, '드래곤 플라이트 키우기' 퍼블리싱 계약 https://www.yna.co.kr/view/AKR20261215110300017?input=1195m
-   - ‘드래곤 플라이트’가 방치형으로... 카카오 게임 즈, 신작 글로벌 퍼블... https://game.donga.com/125601/
-   - '모두의 AI ' 출범 첫날부터 진통… SKT·KT·카카오 한때 차질 https://www.newscj.com/news/articleView.html?idxno=3457655
-6. **장애** (언론사 15곳)
-   - "무 장애 관광데이터 32만건 구축"…인천시·인천관광공사, 한국데이터산... http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/15/2026121580018.html
-   - “이거 왜 안 들려?” NFL, 코치진 헤드셋 통신 장애 조사 착수 https://www.mk.co.kr/article/12234539
-   - [안랩 리스크] EPP 취약점 에 V3 장애… 강석균의 AI 보안 전환 https://www.newsclaim.co.kr/news/articleView.html?idxno=3086953
+4. **보안** (언론사 30곳)
+   - [현장] 정부, 사이버 보안 AI에 1200억 투입… 보안 데이터 공공재화 추진 http://www.popcornnews.net/news/articleView.html?idxno=144225
+   - 금감원, 금융권 해킹 예방 전담할 '디지털금융 보안 국' 신설 추진 https://www.greened.kr/news/articleView.html?idxno=357542
+   - [WACON 2026]부산정보산업진흥원, 중소기업 사이버 보안 안전망 강화로 동... https://www.etnews.com/20261214000507
+5. **해킹** (언론사 28곳)
+   - 삼성·LG·SK 계열사도 쓰는 엠로클라우드 해킹 …고객사 정보 유출 정황 https://www.thelec.kr/news/articleView.html?idxno=66852
+   - 아트박스 온라인몰 '품(POOM)' 해킹 …회원 약 4만6천명 개인정보 유출 https://www.dailysecu.com/news/articleView.html?idxno=210262
+   - 비트코인 해킹 공포 과했나…익명 엔지니어 "암호 구조 다르다" https://www.digitaltoday.co.kr/news/articleView.html?idxno=722665
+6. **도원암귀** (언론사 19곳)
+   - 컴투스, 애니메이션 IP 신작 '도원암귀' 일본 선 출시 ···글로벌 시장 ... http://www.enewstoday.co.kr/news/articleView.html?idxno=2504520
+   - 컴투스, 신작 '도원암귀' 일본 상륙 https://www.getnews.co.kr/news/articleView.html?idxno=890778
+   - 컴투스, 신작 턴제 RPG '도원암귀 Crimson Inferno' 일본 출시 https://www.newsmap.co.kr/news/articleView.html?idxno=6874
 
 ## 최근 자동차·오토바이 소식
-- 청담르엘서 50대 남성 라이더 분신 시도...‘ 오토바이 출입 제한’ 항의 (khan.co.kr) https://www.khan.co.kr/article/202612151409011
-- “20분이나 걸었다”…배달 오토바이 막더니 경비 초소까지 세운 청담르... (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121513510358543
-- 배달 오토바이 출입 제한 갈등…청담동 아파트 앞 분신 소동 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612150105&t=NN
-- 현장부터 찾은 '건축통' 나태준, 현대ENG 건축 매출 되살리나 [오늘의 리... (sisaon.co.kr) https://www.sisaon.co.kr/news/articleView.html?idxno=206944
-- 서울 신규 등록차 4대 중 1대 전기차 …지난해보다 41.9% 늘어 (mt.co.kr) https://www.mt.co.kr/policy/2026/12/15/2026121510442887585
-- 美 G20서 무역협정…베트남 관세 0%·튀르키예 F-35 승인 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000352884?division=NAVER
-- 책 한 권에 '입덕'하고 앱까지 직접 만든다…내년 소비 이끌 '취향의 힘... (fnnews.com) https://www.fnnews.com/news/202612151345094354
-- [속보] 오토바이 막은 청담아파트서 배달기사 분신 시도 (munhwa.com) https://www.munhwa.com/article/11638872?ref=naver
-- [AI 신뢰성 혁신 실증 전북(전주)형 사업] 퍼블릭에이, AI 도입 전 과정... (etnews.com) https://www.etnews.com/20261214000229
-- 르노코리아 , 인증 중고차 시장 진출…'리뉴' 출범 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2031128
-- 한국앤컴퍼니, 美 전기차 스타트업 슬레이트에 배터리 공급 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449665
-- 관세 폭탄도 부족했나…포드 CEO "中 전기차, 美 시장 진입 막아야" (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=722625
-- 앱으로 호출하자 '세상에'...도심에 등장한 원격운전 차량 [자막뉴스] (ytn.co.kr) https://www.ytn.co.kr/_ln/0134_202612151400117638
-- 물은 아끼고 생산성은 높인다, 남아공 농장에 스며드는 스마트팜 기술 (dream.kotra.or.kr) http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=180&CONTENTS_NO=1&bbsGbn=243&bbsSn=243&pNttSn=245529
-- 르노코리아 , '리뉴' 출범…인증 중고차 시장 참전 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=760900
-- ‘배달 오토바이 출입 불가’ 청담동 아파트 앞 배달기사 분신 소동 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261215.99099004863
-- 땅 위와 땅속 함께 본다, 지오봇 싱크홀 잡는 자율주행 탐사로봇 시연 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=760898
-- '글로벌 100만대 판매' 지커, 한국선 7X 한대로 랜드로버·지프 앞섰다 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=357473
-- 수입 전기차 구입자 79% '다음 차도 전기차 로'⋯ 경제성. 신기술 '만족도... (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=603031
-- 청담동 아파트 앞 배달기사 분신 소동…이륜차 출입 제한 갈등 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=789965
+- 영등포서 시내버스 8중 추돌사고… 오토바이 운전자 사망(종합) (yna.co.kr) https://www.yna.co.kr/view/AKR20261215115151004?input=1195m
+- 서울시의회 민주당 민생실천위·서울시당 을지로위·소상공인위, 민생현... (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1109827
+- 에이투지 카메라로 보고 판단하는 E2E 자율주행 공개 "라이다·HD맵 의존... (econovill.com) https://www.econovill.com/news/articleView.html?idxno=760899
+- 日다카이치, EU엔 전기차 세일즈…이탈리아엔 생햄 빗장 풀었다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03526006645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [속보]영등포청과시장 사거리서 8중 추돌…60대 오토바이 운전자 심정지 (fnnews.com) https://www.fnnews.com/news/202612151503336660
+- 한국앤컴퍼니, 美 슬레이트 오토에 12V 배터리 공급…북미 시장 공략 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612150167
+- 영등포 사거리서 버스 다중 추돌… 오토바이 운전자 중태 (segyebiz.com) http://www.segyebiz.com/newsView/20261215512772?OutUrl=naver
+- 테슬라 '완전 자율주행 (FSD)' EU 전역에서 허용될까?...오늘 표결 추진 (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612151508386723
+- 트럼프·시진핑, 올해 네 번째 정상회담…미중 관세 전쟁 재점화 막을까 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=852013
+- 테슬라 자율주행 유럽 전역 확대 여부…오늘 브뤼셀서 승인안 심의 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000093716
+- [속보] '배달 갑질 논란' 아파트서 50대 라이더 분신시도 (cjb.co.kr) https://www.cjb.co.kr/home/sub.php?menukey=61&mod=view&P_NO=261215504&PRO_CODE=99
+- "배달 오토바이 출입 허용하라"… 청담 아파트 앞 라이더 분신 시도 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121514330001756?did=NA
+- 최대 150개 항목 꼼꼼히 점검... 르노코리아 가 직접 관리하는 인증 중고... (insight.co.kr) https://www.insight.co.kr/news/586256
+- [중앙아시아 투자 A to Z] 키르기스 산업화·CKU 철도가 열 통로 (bloter.net) https://www.bloter.net/news/articleView.html?idxno=681398
+- 서울시, 전기차 보급 접수 역대 최대 경신 (pennmike.com) https://www.pennmike.com/news/articleView.html?idxno=134422
+- '배달 오토바이 금지' 청담동 아파트서 50대 기사 분신 시도 (tf.co.kr) https://news.tf.co.kr/read/life/2401324.htm
+- 서울시의회 민생실천위원회·민주당 서울시당 을지로·소상공인위, 공동... (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/smc_movement/2026/12/15/20261215500118?wlog_tag3=naver
+- 볼보자동차, 2027년 벨기에 겐트 공장에 휴머노이드 로봇 '에이온' 도입 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514334
+- 변기영 KEIT 스마트전자PD "LED 단독 성장 한계, ICT·AI 기술 연계로 돌... (electimes.com) https://www.electimes.com/news/articleView.html?idxno=375742
+- "엔비디아, 데이터센터 직접 운영할 수도" 대만 언론 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000352900?division=NAVER
 
 ## 최근 IT 소식
-- 신학기 앞두고 키즈폰 경쟁…'첫 휴대폰' 선점 나선 이통3사 (newstomato.com) http://www.newstomato.com/ReadNews.aspx?no=1324221&inflow=N
-- 모두의 AI 출시 첫날 '정보 검열' 논란 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124219
-- NHN클라우드, 광주 리전 해킹사고 이후 보안 조치…22일 판교 리전 SSL V... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210256
-- 컴투스, '도원암귀 Crimson Inferno' 일본 출시 …글로벌시장 순차 확대 (100ssd.co.kr) https://www.100ssd.co.kr/news/articleView.html?idxno=215376
-- OCI홀딩스, 연말 맞이 ‘행복상자’ 전달…지역사회 나눔 실천 (g-enews.com) https://www.g-enews.com/view.php?ud=20261215140043153024debea800_1
-- [단독] ‘최태원 이혼’ 한국어로는 차단, 영어로는 상세 답변…SKT 국민... (koreaherald.com) https://www.koreaherald.com/article/10970052?ref=naver
-- 해킹 막으려다 오히려 해킹 돕는다… DGIST, 차세대 암호기술 허점 발견 (imaeil.com) https://www.imaeil.com/page/view/2026121514035115380
-- 부실前 구조조정 새 역사…석화發 산업재편 확산되나 (hankyung.com) https://www.hankyung.com/article/202612150525r
-- 업비트, 전국 30개교 고3 대상 금융특강…한화생명, '사람 살리는 금융... (sisaon.co.kr) https://www.sisaon.co.kr/news/articleView.html?idxno=206939
-- 카카오 게임 즈, '드래곤 플라이트 키우기' 퍼블리싱 계약 (yna.co.kr) https://www.yna.co.kr/view/AKR20261215110300017?input=1195m
-- ‘드래곤 플라이트’가 방치형으로... 카카오 게임 즈, 신작 글로벌 퍼블... (game.donga.com) https://game.donga.com/125601/
-- 한미약품 등 3개사 해킹 으로 개인정보 유출 …주민번호·의료 정보 포함 ... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=519772
-- 아트박스 온라인몰 ‘품’서 4만6천명 개인정보 유출 (viva100.com) https://www.viva100.com/article/20261215500823
-- 패치 다음 날 13시간도 안 돼 정부 서버 81대 뚫려... 미국 특허청도 피... (boannews.com) https://www.boannews.com/news/articleView.html?idxno=148011
-- [프리뷰] 한국형 좀비 온다! ‘낙원’ 베타 앞두고 달라진 점 총정리 (inven.co.kr) https://www.inven.co.kr/webzine/news/?news=324583
-- TV 리모컨으로 AI 호출한다…KT, '모두의 AI ' 이음큐브 출시 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121512012120717
-- [MTN NOW] AI 신기능 빠진 애플 iOS 27.3…후속 개편은? (mtn.co.kr) https://news.mtn.co.kr/article/2026121509132115823
-- 구글마저 무료로 풀었다… '모두아이' 빅테크 공세 넘을까 (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=733463
-- 컴투스, 신작 '도원암귀' 일본 출시 …한국 등 순차 확대 (yna.co.kr) https://www.yna.co.kr/view/AKR20261215109100017?input=1195m
-- 누적 3,000만 명 '드래곤 플라이트', 방치형으로 돌아온다 (thisisgame.com) https://www.thisisgame.com/articles/434340
+- 전 국민 AI 시대 연 '모두의 AI'...통신3사, 덤파이프 설움 씻을까 (insightkorea.co.kr) https://www.insightkorea.co.kr/news/articleView.html?idxno=261416
+- 모두의 AI ,이음큐브,kt, AI ,kt플라자, (ilyo.co.kr) https://ilyo.co.kr/?ac=article_view&entry_id=514086
+- '외국인 쇼핑 성지' 명동…유통업계, 플래그십 스토어 대형화 바람 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2031324
+- 신현영 민주당 대변인, AI 민생·국회법·탄핵에 대한 입장 밝혀 (breaknews.com) http://www.breaknews.com/1260280
+- 모두의 AI 이음큐브'무엇을 도와 드릴까요?' (ilyo.co.kr) https://ilyo.co.kr/?ac=article_view&entry_id=514085
+- 모두의 AI 이음큐브 시연하는 모델들 (ilyo.co.kr) https://ilyo.co.kr/?ac=article_view&entry_id=514084
+- MS, 엑스박스 PC 앱 실행 1.7초로 단축…메모리 사용량 70% 줄였다 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=722687
+- 붉은사막이 보여준 K- 게임 의 위상 … 해외 전문지 보도량 5년 새 92% 증가 (khgames.co.kr) https://www.khgames.co.kr/news/articleView.html?idxno=311416
+- 삼성·LG·SK 계열사도 쓰는 엠로클라우드 해킹 …고객사 정보 유출 정황 (thelec.kr) https://www.thelec.kr/news/articleView.html?idxno=66852
+- 아트박스 온라인몰 '품(POOM)' 해킹 …회원 약 4만6천명 개인정보 유출 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210262
+- GA 의존도 커진 보험사⋯고객 정보 관리 책임 어디까지 (etoday.co.kr) https://www.etoday.co.kr/news/view/2661112
+- 오라클, AI 클라우드 확장 가속…2030년까지 투자재원 확보 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=852018
+- 위버스브레인, AI 튜터 캐릭터 적용에 말하기 학습량 27% 증가…산타메... (kdfnews.com) http://www.kdfnews.com/news/articleView.html?idxno=192283
+- [금융권 이모저모]신한자산운용, 미국 AI 광통신 핵심 기업 투자 ETF 상장... (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=121491
+- 귀뚜라미, AI 통했다…14년 연속 100대 브랜드 선정 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330088
+- 구글 AI 비서 韓 상륙했지만 '대신 결제'는 美만…금융권 17곳 'K-에이전... (greened.kr) https://www.greened.kr/news/articleView.html?idxno=357492
+- 비트코인 해킹 공포 과했나…익명 엔지니어 "암호 구조 다르다" (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=722665
+- 한 총리, ‘국무회의 첫 참석’ 한준호에 폭풍주문…내용 보니 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03522726645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 5000피 깨졌는데…맥쿼리 “내년 1만선 가능, 매력적 진입 구간” (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03529286645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 금융권 '하나 나라사랑카드 G-DRAGON 에디션' 출시 ...2026 동반조합 워크... (wsobi.com) https://www.wsobi.com/news/articleView.html?idxno=400525

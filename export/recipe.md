@@ -1,10 +1,11 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-15 11:08 (한국 시간)
+갱신: 2026-12-15 12:08 (한국 시간)
 ## 지금 뜨는 요리
 - **오리만두** (알토란)
 - **찐빵**
 
 ## 최근 방송·유튜브 레시피 기사
+- 남양유업, '테이크핏 맥스' 활용한 겨울철 레시피 제안 (finomy.com) http://www.finomy.com/news/articleView.html?idxno=269979
 - 오세득 셰프, 연말 홈파티 "대하 감바스" 레시피 공개 (sisunnews.co.kr) http://www.sisunnews.co.kr/news/articleView.html?idxno=251570
 - 남양유업 테이크핏, 겨울 간식과 만났다...단백질 더한 이색 레시피 공... (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=144115
 - 남양유업, '테이크핏 맥스' 활용 겨울 간식 레시피 선봬…초코 찐빵·호... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514095

@@ -1,78 +1,76 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-15 11:08 (한국 시간)
+갱신: 2026-12-15 12:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 41곳)
-   - 놀유니버스, NOL에 한국형 통합교통서비스 연계 https://news.bbsi.co.kr/news/articleView.html?idxno=4124818
-   - [위클리오늘] 국가 철도 망 구축계획에 위례·김포·부천 광역 교통 거점으... http://www.weeklytoday.com/news/articleView.html?idxno=805541
-   - 써리~랭리 스카이트레인 공사, 내년에도 교통 통제 https://www.koreadaily.com/article/20261214180451100
-2. **부동산 호재** (언론사 21곳)
-   - 종로구, 창신 9구역 재개발 사업시행자 지정 승인 https://www.housingherald.co.kr/news/articleView.html?idxno=63765
-   - 재건축· 재개발 소형주택 3분의 2 이상 지으면 녹지 의무 33% 완화 https://www.edaily.co.kr/News/Read?newsId=02683046645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - 강남 재건축 ‘급매물’ 속출…압구정 현대3차 호가 22억 뚝 https://www.sedaily.com/article/20126789?ref=naver
-3. **정책브리핑** (언론사 41곳)
+1. **도로·교통·철도 호재** (언론사 44곳)
+   - 시흥·광명·금천·관악, 신천신림선 국가 철도 망 신규사업 반영 촉구 https://www.shinailbo.co.kr/news/articleView.html?idxno=5095194
+   - 파주시, 지하철 3호선 연장 실현 위한 사업성 확보 전략 마련 착수 https://weekly.hankooki.com/news/articleView.html?idxno=7198854
+   - KDI "지역 산업 키우려면 보조금 줄여 전력·용수· 교통망 확충 해야" https://www.news1.kr/economy/trend/6387053
+2. **부동산 호재** (언론사 19곳)
+   - 경기도, 3기 신도시 공사장 환경 불법행위 11건 적발 https://news-s.kr/view.html?id=L2612151156197db4
+   - 금천 무지개, 재건축 시공자 선정 다음 기회에 https://www.arunews.com/news/articleView.html?idxno=70766
+   - 경기 광주시, 하수도 정비계획 전면 개편…" 역세권 3만 가구 개발 대비... https://www.news1.kr/local/gyeonggi/6387310
+3. **정책브리핑** (언론사 1곳)
    - [방사청·산업부 공동] 국방과 민간의 기술협력, 미래 성장동력으로 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793760&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-15&endDate=2026-12-15&srchWord=&period=
-   - 이 대통령 "기술혁신이 구조적 저성장 반전 열쇠…G20과 새 성장의 길 열 것" https://www.korea.kr/news/policyNewsView.do?newsId=148977963
-   - 2027년 2월 공식 개원 앞둔 '국립역사문화권진흥원' 출범 기반 마련 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793753&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-15&endDate=2026-12-15&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 22곳)
-   - 괴산군 연말정산 맞이 고향사랑 기부제 이벤트 https://www.dynews.co.kr/news/articleView.html?idxno=878553
-   - [사설]수입물가 두 달째 하락, 생활물가 안정으로 이어지길 https://view.asiae.co.kr/article/2026121509411454753
-   - 구리시, 22년 만에 상수도 요금 인상... 상수도 요금 22%·하수도 사용료... https://www.kmaeil.com/news/articleView.html?idxno=662199
-5. **금리** (언론사 27곳)
-   - “6개월 예금이 1년보다 이자 더 준다”…저축은행 금리 역전 10곳으로 ... https://www.mk.co.kr/article/12234447
-   - 신한은행, 중소·소상공인 대상 고 금리 대출 이자환급 확대 https://www.yna.co.kr/view/AKR20261215080200002?input=1195m
-   - 금리 상승·미분양 장기화에 주택사업 ‘먹구름’⋯공급 여건도 악화 https://www.etoday.co.kr/news/view/2660927
-6. **코스피** (언론사 25곳)
-   - 미국發 AI 투자 불안에 코스피 장중 3% 넘게 급락…5000선 붕괴 https://www.shinailbo.co.kr/news/articleView.html?idxno=5095250
-   - 코스피 , AI·반도체 약세에 하락 출발…환율 1320원대 https://www.pointdaily.co.kr/news/articleView.html?idxno=330034
-   - 코스피 , 外人 1조원대 매도에 5000선 붕괴…장중 2.8%↓ https://www.newsis.com/view/NISX20261215_0003909320
-7. **투자** (언론사 24곳)
-   - 미국發 AI 투자 불안에 코스피 장중 3% 넘게 급락…5000선 붕괴 https://www.shinailbo.co.kr/news/articleView.html?idxno=5095250
-   - '양의 해' 투자 길잡이는 'SHEEP'…한투운용, 내년 ETF 전략 제시 http://www.popcornnews.net/news/articleView.html?idxno=144184
-   - 골드만, 내년 美 성장률 2.3→2%로 하향⋯AI 투자 둔화 경고 https://www.etoday.co.kr/news/view/2661013
-8. **대출** (언론사 15곳)
-   - 신한은행, 중소·소상공인 대상 고 금리 대출 이자환급 확대 https://www.yna.co.kr/view/AKR20261215080200002?input=1195m
-   - 신한은행, 중소기업·개인사업자 고 금리 대출 부담 완화 나선다 http://www.issuenbiz.com/news/articleView.html?idxno=82660
-   - 세금·대출 부담에 수도권 매수심리 4개월째 하락…강남3구도 주춤 https://www.newspim.com/news/view/20261215000398
-9. **업비트 수능** (언론사 7곳)
-   - 업비트, 수능 마친 고3 대상 금융교육…전국 30개교 순회 http://www.joseilbo.com/news/news_read.php?uid=581830&class=53&grp=
-   - [ESG] 업비트 수능 끝난 고3 금융교육·KB證 보호아동 성탄 캠프 https://weekly.hankooki.com/news/articleView.html?idxno=7198885
-   - 업비트, 수능 끝난 고3에 '실전 금융' 교육…만족도 97.2% https://www.thepowernews.co.kr/view.php?ud=202612151032113564de3f0aa1be_7
-10. **공원 녹지** (언론사 7곳)
-   - 재개발 · 재건축 소형주택 공급 늘리면 공원·녹지 확보 기준 완화 https://www.etoday.co.kr/news/view/2660844
-   - 소형주택 많이 지으면 공원·녹지 기준 완화…정비 사업 규제 푼다 https://www.hani.co.kr/arti/economy/property/1292035.html
-   - 소형주택 늘리면 공원·녹지 기준 완화…李정부, 정비사업 속도 https://news.tf.co.kr/read/economy/2401033.htm
+4. **월급·생활 속 경제** (언론사 17곳)
+   - 민주당, ‘국민 지갑 수호 TF’ 띄운다…“가처분소득 증대· 생활비 부... https://biz.heraldcorp.com/article/10969911?ref=naver
+   - 내년도 선원 최저임금 월 279만4250원 https://www.aflnews.co.kr/news/articleView.html?idxno=333783
+   - 9개월치 급여에 70% 수당까지…의회 예산 축소로 드러난 경기도 재정의... https://www.kyeonggi.com/article/20261215580097
+5. **코스피** (언론사 31곳)
+   - SK하이닉스 20조원 자사주 매입 종료 임박… 코스피 수급 공백 우려 https://www.mediapen.com/news/view/1144823
+   - 코스피 장중 5000 깨졌다… 하닉 자사주 매입종료 임박 등 겹쳐 https://www.munhwa.com/article/11638852?ref=naver
+   - 코스피 3%대 급락 5000선 붕괴...美 증시 약세에 외국인 1조원 넘게 순매... https://www.wikileaks-kr.org/news/articleView.html?idxno=196336
+6. **금리** (언론사 31곳)
+   - 주택사업경기 전망 하락… 금리 상승에 수요 위축 우려 여파 https://www.jasm.co.kr/news/view/328274/?sc=Naver
+   - 고 금리 에 신음하는 중소기업…신한은행, 176억원 규모 이자환급 추진 https://www.pointe.co.kr/news/articleView.html?idxno=89353
+   - NH농협캐피탈, 금리 인하요구권 비대면 신청 개선 https://www.ddaily.co.kr/page/view/2026121511564352710
+7. **신한은행** (언론사 20곳)
+   - 고 금리 에 신음하는 중소기업…신한은행, 176억원 규모 이자환급 추진 https://www.pointe.co.kr/news/articleView.html?idxno=89353
+   - 신한은행, 고 금리 대출 이자환급 프로그램 확대···생산적 금융 활성... https://www.cnbnews.com/news/articleView.html?idxno=1028311
+   - 신한은행, 중소기업·개인사업자 부담 낮춘다…이자환급 확대 시행 http://datanews.co.kr/news/article.html?no=148185
+8. **4대 1대** (언론사 11곳)
+   - 서울 신차 4대 중 1대가 전기차…전기차 보급 신청 수입이 국산 추월 https://theopiniontimes.news/%ec%84%9c%ec%9a%b8-%ec%a0%84%ea%b8%b0%ec%b0%a8-%eb%b3%b4%ea%b8%89-%ec%8b%a0%ec%b2%ad-%ec%97%ad%eb%8c%80-%ec%b5%9c%eb%8c%80-%ec%8b%a0%ec%b0%a8-4%eb%8c%80-%ec%a4%91-1%eb%8c%80/
+   - 서울서 새로 등록된 차량 4대 중 1대는 전기차…올해 2만7000여대 접수 https://www.dailian.co.kr/news/view/1727482/?sc=Naver
+   - 서울 신규 등록차 4대 중 1대 전기차…보급사업 2만7082대 접수 https://www.kizmom.com/news/articleView.html?idxno=114650
+9. **공원 녹지** (언론사 10곳)
+   - 소형 주택 공급 늘리면 공원·녹지 확보 부담 줄여준다 https://www.hankookilbo.com/news/article/A2026121511040002610?did=NA
+   - 소형주택 3분의 2 공급하면 재건축 공원·녹지 기준 완화 https://www.dt.co.kr/article/12100691?ref=naver
+   - 재건축 · 재개발 , 공원-녹지 의무면적 완화…세입자 등 입주 쉬워져 http://www.newsfc.co.kr/news/articleView.html?idxno=83180
+10. **연금** (언론사 17곳)
+   - 연금 상품 최대 3개 한 화면 비교…통합 연금 포털 11개 기능 손질 http://www.joseilbo.com/news/news_read.php?uid=581845&class=18&grp=
+   - 퇴직 연금 500조 돌파…급등장때 "직접 투자" DC·IRP 54%로 급증 https://www.news1.kr/economy/trend/6387141
+   - 집 사려고 퇴직 연금 중도인출 17% 급증…‘원금 대신 투자’ 비중 늘어 https://www.hani.co.kr/arti/economy/economy_general/1292047.html
 
 ## 신청 마감 임박
 - 청주시, 생분해성 피복 필름 지원 사업 신청 접수 ⋯내년 1월 15일까지 (마감 2027-01-15) http://www.cctimes.kr/news/articleView.html?idxno=942312
 
 ## 최근 24시간 소식
-- 놀유니버스, NOL에 한국형 통합교통서비스 연계 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4124818
-- [위클리오늘] 파주시, 민통선·통일대교 검문소 북상 요청 (weeklytoday.com) http://www.weeklytoday.com/news/articleView.html?idxno=805531
-- 종로구, 창신 9구역 재개발 사업시행자 지정 승인 (housingherald.co.kr) https://www.housingherald.co.kr/news/articleView.html?idxno=63765
-- 빅테크 연쇄 먹통에 AI 해킹 공습까지…전 세계 덮친 '디지털 재난' 공포 (widedaily.com) https://www.widedaily.com/news/articleView.html?idxno=306475
-- “6개월 예금이 1년보다 이자 더 준다”…저축은행 금리 역전 10곳으로 ... (mk.co.kr) https://www.mk.co.kr/article/12234447
-- 'KBS 최초 보도국장' 송현정, 인피니트 김성규와 관계 재조명…"제 사촌... (xportsnews.com) https://www.xportsnews.com/article/2229097
-- 현대이지웰, 소상공인·중소기업 근로자 여가 지원…'상생 휴가지원사업... (100ssd.co.kr) https://www.100ssd.co.kr/news/articleView.html?idxno=215365
-- 황성엽 금투협회장, "믿고 투자할 수 있는 자본시장 만들 것" (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=317725
-- 중도금 없는 '서초 롯데캐슬 아트팰리스' 내년 2월 입주 예정 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=202612151103585215205868f676_30
-- 미국發 AI 투자 불안에 코스피 장중 3% 넘게 급락…5000선 붕괴 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5095250
-- 코스피 , AI·반도체 약세에 하락 출발…환율 1320원대 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330034
-- 정년은 65세로, 연금 가입은 59세에 멈춘다…'정년연장 따로, 연금 개혁... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=98390
-- [위클리오늘] 국가 철도 망 구축계획에 위례·김포·부천 광역 교통 거점으... (weeklytoday.com) http://www.weeklytoday.com/news/articleView.html?idxno=805541
-- 전남광주시, 백운~매곡 간선급행버스체계 추진… 주민설명회 개최 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1028307
-- 의왕역 한신더휴, 특별공급 평균 경쟁률 26대 1 기록…15일 일반공급 시... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=99056
-- 정선군, 교정시설 유치 향한 지역사회 열기 확산 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4124813
-- 써리~랭리 스카이트레인 공사, 내년에도 교통 통제 (koreadaily.com) https://www.koreadaily.com/article/20261214180451100
-- 도쿄 방문한 오세훈, 용산국제업무지구·서울역 일대 등 개편 방안 모색 (mk.co.kr) https://www.mk.co.kr/article/12234446
-- 국가신약개발사업 609개 과제 중 빛난 9개 신약개발 성과 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551408
-- 김어준, ‘이순채’에 숙련도 지적…“저것보다 못하면 잘려야. 노동 익... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10969750?ref=naver
-- 농협 미래전략연구소, '2027년 주목해야 할 농업·농촌 10대 이슈 ' 선정 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1028292
-- 당정, 납품대금 지급기한 단축 논의…" 산업 별 차등 적용은 쉽지 않아" (newsis.com) https://www.newsis.com/view/NISX20261215_0003909369
-- [양산 24시] 양산시, 주소정책 우수기관 선정…특교세 4000만원 (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=397543
-- 금융투자협회, '국내 부동산 개발·금융 실무' 집합 과정 교육생 모집 (newspim.com) https://www.newspim.com/news/view/20261215000510
-- 세종, 챔버스 아시아태평양 11개 분야 Band 1…IP·형사 등급 상승 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7198875
-- KT, 국민 생활형 AI 서비스 '이음큐브' 출시 … TV·전화로 누구나 이용 (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=93813
-- 국제유가 18% 급락에 11월 수입 물가 4.1%↓…두 달 연속 하락 (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103242
-- 신한은행, 중소·소상공인 대상 고 금리 대출 이자환급 확대 (yna.co.kr) https://www.yna.co.kr/view/AKR20261215080200002?input=1195m
-- 백화점 3사 '추운 겨울'…영업익 29% 늘었지만 증가율 1%로 '급브레이크... (newspim.com) https://www.newspim.com/news/view/20261215000418
-- '양의 해' 투자 길잡이는 'SHEEP'…한투운용, 내년 ETF 전략 제시 (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=144184
+- 주택사업경기 전망 하락… 금리 상승에 수요 위축 우려 여파 (jasm.co.kr) https://www.jasm.co.kr/news/view/328274/?sc=Naver
+- 딸기 뺀 '맨빵' vs 62만원 호텔 케이크…日 성탄절도 극과 극 (hankyung.com) https://www.hankyung.com/article/2026121506727
+- 김성주 국민연금 이사장 "국내 주식 리벨런싱 소모적 논쟁 끝낼 때" (fnnews.com) https://www.fnnews.com/news/202612151206302822
+- SK하이닉스 20조원 자사주 매입 종료 임박… 코스피 수급 공백 우려 (mediapen.com) https://www.mediapen.com/news/view/1144823
+- "신한금융 새 CEO 절반이 일본 근무 인연"…'믿을맨' 찾는 진옥동, 인사... (techm.kr) https://www.techm.kr/news/articleView.html?idxno=158357
+- [입찰 정보] 12월 15일자 (todayenergy.kr) https://www.todayenergy.kr/news/articleView.html?idxno=306967
+- 논문에서 신약으로…국가신약개발사업, 연구성과 사업화 가속 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424164
+- 복지부, 거짓청구 의심 기관 100개소 중 69개소 부당청구 확인 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424165
+- 中 11월 생산 4.6%↑, 수출 첨단산업 호조, 소비·투자 부진 (newspim.com) https://www.newspim.com/news/view/20261215000600
+- 코스피 장중 5000 깨졌다… 하닉 자사주 매입종료 임박 등 겹쳐 (munhwa.com) https://www.munhwa.com/article/11638852?ref=naver
+- 전북도민주권위, 李대통령에 "국가균형발전 성공 모델 전북에서" (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6621890?utm_source=naver&utm_medium=article&utm_campaign=20261215120612
+- 삼성증권 투자 지원금 , 선착순 1만5000명에 2만원 (newskr.kr) http://www.newskr.kr/news/articleView.html?idxno=108889
+- [오늘의금시세] 12월 15일 금값시세…순금 한 돈 매매차 9만5000원 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16301248
+- 코스피 3%대 급락 5000선 붕괴...美 증시 약세에 외국인 1조원 넘게 순매... (wikileaks-kr.org) https://www.wikileaks-kr.org/news/articleView.html?idxno=196336
+- [오전시황] 코스피 5000선 내줘...상한가 4종목, 은행주 약세 (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=38902
+- 항암제부터 희귀질환까지…국산 신약 개발 어디까지 왔나 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172555&ref=naverpc
+- 엑스레이 횟수 부풀리고 비 급여 이중청구…병의원 69곳 덜미 (docdocdoc.co.kr) https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045475
+- 퇴직연금 500조 시대…근로자 610만명은 미가입 (newspim.com) https://www.newspim.com/news/view/20261215000572
+- 20대도 ' 전세 ' 대신 '내 집'…퇴직연금 깨 집 산 돈 2조 넘었다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02945446645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 코스피 급락한 달에 개미들 우르르…가계 통화 증가폭 7분의 1로 '뚝' (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02955286645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 국민연금 이 찍은 내년 투자처는 AI·에너지…퇴직연금에도 출사표 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02952006645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 연금 상품 최대 3개 한 화면 비교…통합 연금 포털 11개 기능 손질 (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=581845&class=18&grp=
+- [집중분석] 전주 산업지형 대전환…피지컬AI·푸드테크 양대 성장축 세... (viva100.com) https://www.viva100.com/article/20261215500608
+- 계룡시, '그냥드림 사업' 전국 우수 지자체 선정 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=734100
+- 월가 "美 증시, AI 불안 딛고 2027년 20% 상승"…S&P500 내년 8500선 전망 (newspim.com) https://www.newspim.com/news/view/20261215000594
+- 금감원, 통합연금포털 개편…55~90세 예상 연금수령액 한눈에 (dailian.co.kr) https://www.dailian.co.kr/news/view/1727492/?sc=Naver
+- 나 홀로 가구 824만 '역대 최대'…60세 이상이 증가분 84% 차지 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02929046645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 저소득층 임산부에 2만8000불 지원 (koreadaily.com) https://www.koreadaily.com/article/20261214190030554
+- 이스타항공, 20년 만에 ‘푸른 별’ 달고 매출 1조원 도전 (smarttoday.co.kr) https://www.smarttoday.co.kr/ko-kr/articles/114631
+- 퇴직 연금 500조 돌파…중도인출액 70%는 내 집 마련 (ajunews.com) https://www.ajunews.com/view/20261215113114674

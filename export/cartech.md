@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-17 01:10 (한국 시간)
+갱신: 2026-12-17 02:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **자율주행** (언론사 46곳)
    - 유럽도 테슬라 자율주행 허용…한국은 검토 중 https://news.sbs.co.kr/news/endPage.do?news_id=N1008896657&plink=ORI&cooper=NAVER
@@ -21,7 +21,7 @@
    - BMW iX3, '2026 올해의 안전한 차' 선정⋯ 전기차 안전성도 최고 등급 https://www.autodaily.co.kr/news/articleView.html?idxno=603085
    - BMW iX3, 자동차안전도평가 10개 차종 중 1위… 전기차 안전성도 유일한... http://www.biztribune.co.kr/news/articleView.html?idxno=364545
    - BMW iX3, 2026년 자동차안전도평가 ‘올해의 안전한 차’ 선정 https://www.lawissue.co.kr/view.php?ud=202612161825285866204ead0791_12
-6. **로봇** (언론사 24곳)
+6. **로봇** (언론사 23곳)
    - 伊 코마우·핀칸티에리, 조선소용 자율 이동형 용접 로봇 개발 https://www.irobotnews.com/news/articleView.html?idxno=50153
    - 中 하이 로보틱스, 로봇 계약대수 3개월 만에 2배 돌파 비결 https://www.irobotnews.com/news/articleView.html?idxno=50149
    - 中 유니트리, 휴머노이드 로봇 스킬 라이브러리 공개 https://www.irobotnews.com/news/articleView.html?idxno=50143
@@ -58,14 +58,14 @@
    - 혼다코리아, CB500·CBR500R로 미들급 공략 본격화 https://www.sisaon.co.kr/news/articleView.html?idxno=206955
 
 ## 지금 IT 이슈
-1. **모두** (언론사 35곳)
+1. **모두** (언론사 34곳)
    - “해외 AI 성능의 90%”라더니… 실망 안긴 ‘모두의 AI ’ https://www.chosun.com/economy/tech_it/2026/12/17/6HYGZVCO5ZB7ZHTPHCUVZV6ICU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - “모두의 AI , 정략적 반대 말라”…이 대통령, 순방 중에도 반박 https://www.joongang.co.kr/article/25488288
    - [취재수첩] '모두의 AI '에 스타트업 자리는 있나 https://www.hankyung.com/article/2026121645671
-2. **해킹** (언론사 26곳)
+2. **해킹** (언론사 27곳)
+   - 북한 바이낸스 해킹 63억 6,000만 달러 중 27억 달러 동결…소유권 반환... https://www.wikitree.co.kr/articles/1183903
    - 네슬레 본사 이어 네슬레코리아 해킹 ···입사지원 정보 포함 https://www.nbntv.co.kr/news/articleView.html?idxno=4029171
    - [경제포커스] 해킹 보다 무서운 ‘Q데이’ 닥친다 https://www.chosun.com/opinion/economic_focus/2026/12/17/7YYNXVW7VBHFJP6HE3R2SUEX3Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - 해킹 당한 OK·웰컴저축은행…피해 고객에게 보상안 내놔 https://www.hankyung.com/article/202612164569i
 3. **네이버** (언론사 23곳)
    - 미용실 예약할때 됐죠?… 네이버 AI 비서 띄웠다 https://www.donga.com/news/Economy/article/all/20261216/135213787/2
    - “쿠폰가 비교 8배 빨라”… 네이버 AI 비서 ‘버드’ 등판 https://www.kmib.co.kr/article/20261216502461
@@ -75,15 +75,19 @@
    - 정보 유출 넘어 '안방' 내주는 AI 에이전트 침해 사고 "실행 권한 뚫린다... https://www.globale.co.kr/news/articleView.html?idxno=42303
    - 피클·뮤즈와 맞대결, 네이버 일상 AI 에이전트 '버드' 출격 https://www.globale.co.kr/news/articleView.html?idxno=42298
 5. **유출** (언론사 21곳)
+   - 웅진씽크빅 '딸기콩', 개인정보 유출은 없었지만 단독 앱 서비스 종료 https://www.globale.co.kr/news/articleView.html?idxno=42304
    - 웅진씽크빅, "개인정보 유출 없다"던 딸기콩 결국 접는다 https://www.nbntv.co.kr/news/articleView.html?idxno=4029175
    - 정보 유출 넘어 '안방' 내주는 AI 에이전트 침해 사고 "실행 권한 뚫린다... https://www.globale.co.kr/news/articleView.html?idxno=42303
-   - 중국 ‘삼성 반도체 기술 유출’ 알린 한국인에 징역 8년형 https://www.joongang.co.kr/article/25488250
 6. **보안** (언론사 21곳)
    - AI 시대 암호 보안 의 약한 고리…기업 94%, 외부업체 서버에 취약점 http://www.newsroad.co.kr/news/articleView.html?idxno=69686
    - 산림청, 지방산림청·산하기관 보안 협력 강화… 취약점 상시 점검에 초... https://www.youngnong.co.kr/news/articleView.html?idxno=72837
    - 中 AI, 해킹하랬더니 게임에 빠져… 보안 실험 성과 21%↓ https://www.segye.com/newsView/20261216514967?OutUrl=naver
 
 ## 최근 자동차·오토바이 소식
+- 美·멕시코, G20서 車 관세 인하 합의 불발…美, 중국산 제품·투자 규제... (g-enews.com) https://www.g-enews.com/view.php?ud=2026121618432663099a1f309431_1
+- [뉴스이슈&비즈] 초등 저학년 학원비까지 공제…연말정산 혜택 어디까지 (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82745
+- 텅 빈 운전석, 핸들이 저절로 움직였다 (kmib.co.kr) https://www.kmib.co.kr/article/20261216502250
+- 아우디 미국 공장 신설 현실화...모회사 폭스바겐, 만장일치 승인 (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612170119237435
 - 유럽도 테슬라 자율주행 허용…한국은 검토 중 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008896657&plink=ORI&cooper=NAVER
 - 벤틀리, 뮬리너 신임 총괄에 크리스토프 피오숑 선임 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000003579
 - 중국차 몰다 눈물 흘린 독일 자동차 전문가…"더 이상 베낄 게 없다" (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60803
@@ -100,12 +104,16 @@
 - [구수진의 생활과 화학(11·끝)]전기와 화학의 만남 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075409
 - 울산 스마트시티 준비 착착…내년부터 일상속으로 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075457
 - 中 하이 로보틱스, 로봇 계약대수 3개월 만에 2배 돌파 비결 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50149
-- 아우디 美 공장 신설 현실화…모회사 폭스바겐, 만장일치 승인 (yna.co.kr) https://www.yna.co.kr/view/AKR20261216190900098?input=1195m
-- “이제 독일차 끝난 건가”…中 전기차 몰다 눈물 흘린 독일 유튜버 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01079126645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 아우디 A6, 자동차안전도평가 1등급⋯ 충돌·사고예방 전 분야 별 5개 (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=603086
-- [패트롤] 송기헌 국회의원-정선군의회-횡성군의회 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261216029434328
 
 ## 최근 IT 소식
+- 갤럭시 Z 폴드9, 배터리 100~250mAh 키우고 얇아진다…카메라는 폴드8 그... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183902
+- 북한 바이낸스 해킹 63억 6,000만 달러 중 27억 달러 동결…소유권 반환... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183903
+- 사이버펑크 의족 의수 파는 ‘크롬 샵 시뮬레이터’ 공개 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785405
+- 스도쿠의 숫자 대신 용의자를 배치한다! 추리 퍼즐 '라이도쿠' 무료 데... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229146
+- [뉴스이슈&비즈] 초등 저학년 학원비까지 공제…연말정산 혜택 어디까지 (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82745
+- 한투·한화운용 내년 공통 키워드 'SHEEP'…세부 전략은 달라 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=895171
+- [PV 디코드#6] 5년 만에 돌아온 '도깨비', 공중전화 너머엔 어떤 세상이... (inven.co.kr) https://www.inven.co.kr/webzine/news/?news=324659
+- 웅진씽크빅 '딸기콩', 개인정보 유출은 없었지만 단독 앱 서비스 종료 (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42304
 - 고점서 '반토막' 삼전 17만원대인데…"지금이 기회"라는 고수의 조언 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160097&t=NN
 - 로블록스 '라이벌즈', e스포츠 네이션스컵 공식 종목 합류 (yna.co.kr) https://www.yna.co.kr/view/AKR20261216165500017?input=1195m
 - 대자보 추천 모아 라이브 방송 안건으로…카카오게임즈 '도깨비의세계'... (xportsnews.com) https://www.xportsnews.com/article/2229432
@@ -118,11 +126,3 @@
 - 정보 유출 넘어 '안방' 내주는 AI 에이전트 침해 사고 "실행 권한 뚫린다... (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42303
 - D램 현물 가격 하락… 메모리 초호황기 정점 오나 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/17/IFZ5NL3GXRC6TP3TNB6YG5TNA4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - “해외 AI 성능의 90%”라더니… 실망 안긴 ‘모두의 AI ’ (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/17/6HYGZVCO5ZB7ZHTPHCUVZV6ICU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 미용실 예약할때 됐죠?… 네이버 AI 비서 띄웠다 (donga.com) https://www.donga.com/news/Economy/article/all/20261216/135213787/2
-- 갤럭시 Z 플립9 SM-F786BZKAEUX, 해외용 블랙으로 풀이되나 해석은 전부... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183894
-- “쿠폰가 비교 8배 빨라”… 네이버 AI 비서 ‘버드’ 등판 (kmib.co.kr) https://www.kmib.co.kr/article/20261216502461
-- “모두의 AI , 정략적 반대 말라”…이 대통령, 순방 중에도 반박 (joongang.co.kr) https://www.joongang.co.kr/article/25488288
-- 펄어비스 〈도깨비〉, 실제 게임 플레이 영상 공개···2028년 출격 목표 (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42301
-- AI 전력수요 느는데…석탄발전 60기 다 없앤다는 정부 (joongang.co.kr) https://www.joongang.co.kr/article/25488282
-- [취재수첩] '모두의 AI '에 스타트업 자리는 있나 (hankyung.com) https://www.hankyung.com/article/2026121645671
-- [강원창조경제혁신센터 입주기업] AI ·IoT 기술 기반으로 플랜테리어 산... (kwnews.co.kr) https://www.kwnews.co.kr/article/20261216500410

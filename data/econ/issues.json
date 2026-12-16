@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:10:53.370556+09:00",
+ "updated": "2026-12-17T02:08:35.545248+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
@@ -113,9 +113,15 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 38,
+   "count": 39,
    "pinned": true,
    "items": [
+    {
+     "title": "[뉴스이슈&비즈] 초등 저학년 학원비까지 공제… 연말정산 혜택 어디까지",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82745",
+     "t": "2026-12-17T01:30:00+09:00",
+     "by": "issuenbiz.com"
+    },
     {
      "title": "[전남광주 청년정책 헛돈다] 같은 월급 , 다른 출발선",
      "link": "http://www.gjdream.com/news/articleView.html?idxno=675187",
@@ -157,12 +163,6 @@
      "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160191&t=NN",
      "t": "2026-12-16T22:04:00+09:00",
      "by": "wowtv.co.kr"
-    },
-    {
-     "title": "“13월의 월급 꼼꼼히 챙기세요”… 국세청, 2026년 귀속 연말정산 안내",
-     "link": "https://news-s.kr/view.html?id=L261216214448b35f",
-     "t": "2026-12-16T21:58:00+09:00",
-     "by": "news-s.kr"
     }
    ]
   },
@@ -347,38 +347,38 @@
    ]
   },
   {
-   "name": "코스피",
+   "name": "시대",
    "count": 12,
    "items": [
     {
-     "title": "코스피 0.59% 반등 5,039…삼성전기 5.0% 상승·레인보우로보틱스 7.9% 하...",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636855",
-     "t": "2026-12-17T00:26:00+09:00",
-     "by": "cbci.co.kr"
+     "title": "‘흔들리는 수능’ 진단, 시의적절… ‘AI 시대 교육’ 점검으로 확대를",
+     "link": "https://www.chosun.com/special/ombusman/2026/12/17/DUJGLXYT2NBHJCICRBHOTY667E/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-17T00:40:00+09:00",
+     "by": "chosun.com"
     },
     {
-     "title": "코스피 반등 속 두산에너빌리티도 상승…17일 주가 향방은?",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636845",
+     "title": "[하현옥의 시시각각] 어쩌다 모두 ‘월세’ 내는 시대",
+     "link": "https://www.joongang.co.kr/article/25488293",
+     "t": "2026-12-17T00:20:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "[천자칼럼] 돌아온 저축의 시대",
+     "link": "https://www.hankyung.com/article/2026121646001",
+     "t": "2026-12-17T00:13:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "인제군, 사상 첫 본예산 7,000억원 시대 열었다",
+     "link": "https://www.kwnews.co.kr/article/20261216500674",
      "t": "2026-12-17T00:06:00+09:00",
-     "by": "cbci.co.kr"
+     "by": "kwnews.co.kr"
     },
     {
-     "title": "김영익 교수 \"코스피 여전히 고평가…적극적 매수는 내년 상반기 이후\"",
-     "link": "https://www.newsis.com/view/NISX20261216_0003911376",
-     "t": "2026-12-17T00:00:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "\"코스피 PBR 0.85배 '역대급 저평가'…5~10% 더 빠지면 1997년 IMF 수준\"",
-     "link": "https://www.newsis.com/view/NISX20261216_0003911473",
-     "t": "2026-12-17T00:00:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "[공시] 12월 17일, 코스피 상장사 51개 종목 자사주 매수 신청",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=734554",
-     "t": "2026-12-16T23:26:00+09:00",
-     "by": "newstnt.com"
+     "title": "인제군 사상 첫 본예산 7000억원 시대",
+     "link": "https://www.kado.net/news/articleView.html?idxno=2091983",
+     "t": "2026-12-17T00:05:00+09:00",
+     "by": "kado.net"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:10:53.370556+09:00",
+ "updated": "2026-12-17T02:08:35.545248+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -299,12 +299,18 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 12,
+   "count": 13,
    "angles": [
     "먹는 법",
     "효능"
    ],
    "items": [
+    {
+     "title": "“살 빠지는 단백질 식품”… 8kg 뺀 박지윤이 즐긴 ‘생선회’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121602233.html",
+     "t": "2026-12-17T01:31:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "혈당 관리에 특히 좋다… 단백질 풍부해서 챙겨 먹으면 좋은 '의외의 콩...",
      "link": "https://www.wikitree.co.kr/articles/1183678",
@@ -328,12 +334,6 @@
      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216456",
      "t": "2026-12-15T16:42:00+09:00",
      "by": "thefirstmedia.net"
-    },
-    {
-     "title": "겨울 간식도 단백질 시대…남양유업, 찐빵·수프에 영양 더한다",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065597768235115",
-     "t": "2026-12-15T16:26:00+09:00",
-     "by": "megaeconomy.co.kr"
     }
    ]
   },
@@ -992,6 +992,34 @@
    ]
   },
   {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 3,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "“조용히 살찌우고 있었다”… 내과 의사 경고한 ‘수면 습관’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601905.html",
+     "t": "2026-12-17T02:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "하루 1만 보 걷지만 수면 점수는 평균 이하…가민 스마트워치로 본 한국",
+     "link": "https://www.donga.com/news/Health/article/all/20261216/135210011/2",
+     "t": "2026-12-16T11:45:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "수면 주기 늦어진 청년, 잠들고 깨는 시각도 더 불규칙",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631742",
+     "t": "2026-12-15T18:28:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "피로",
    "kind": "질환·증상",
    "count": 3,
@@ -1058,29 +1086,6 @@
      "link": "https://kormedi.com/?p=2924394",
      "t": "2026-12-15T10:05:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "땅콩",
-   "kind": "식품·제철",
-   "count": 2,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "견과류 먹으면 당뇨병 위험 낮아진다… \"땅콩은 연관성 없다?\"",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71506",
-     "t": "2026-12-16T16:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "피스타치오 vs 땅콩, 단백질·식이섬유 승자는?",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=581792&class=27&grp=",
-     "t": "2026-12-14T20:01:00+09:00",
-     "by": "joseilbo.com"
     }
    ]
   }

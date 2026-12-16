@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:10:54.686513+09:00",
+ "updated": "2026-12-16T23:10:49.216630+09:00",
  "hot": [
   {
    "name": "싼타페",
@@ -13,7 +13,7 @@
   },
   {
    "name": "A6",
-   "count": 6,
+   "count": 5,
    "prev": 1,
    "rise": 10,
    "moto": false,
@@ -57,14 +57,6 @@
    ]
   },
   {
-   "name": "팰리세이드",
-   "count": 2,
-   "prev": 0,
-   "rise": 3,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "GV80",
    "count": 2,
    "prev": 0,
@@ -85,6 +77,14 @@
    "count": 2,
    "prev": 0,
    "rise": 2,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "아반떼",
+   "count": 1,
+   "prev": 0,
+   "rise": -6,
    "moto": false,
    "why": []
   }

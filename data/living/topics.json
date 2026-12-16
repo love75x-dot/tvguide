@@ -1,14 +1,26 @@
 {
- "updated": "2026-12-16T22:10:54.686513+09:00",
+ "updated": "2026-12-16T23:10:49.216630+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 300,
+   "count": 301,
    "angles": [
     "주의"
    ],
    "items": [
+    {
+     "title": "도드람 디에스피드, 김장 600포기 담그고 한돈 80kg 기부",
+     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72868",
+     "t": "2026-12-16T23:10:00+09:00",
+     "by": "youngnong.co.kr"
+    },
+    {
+     "title": "표선농협, 이웃돕기 물품 김장 김치 기탁",
+     "link": "https://www.newsjeju.net/news/articleView.html?idxno=429965",
+     "t": "2026-12-16T22:32:00+09:00",
+     "by": "newsjeju.net"
+    },
     {
      "title": "하동 악양면, 김장 김치 700포기 이웃 전달",
      "link": "http://www.gnmaeil.com/news/articleView.html?idxno=601125",
@@ -26,18 +38,6 @@
      "link": "https://www.ksmnews.co.kr/news/view.php?idx=633774",
      "t": "2026-12-16T21:12:00+09:00",
      "by": "ksmnews.co.kr"
-    },
-    {
-     "title": "새마을지도자봉개동부녀회, 70가구에 사랑의 김장 김치 전달",
-     "link": "https://www.newsjeju.net/news/articleView.html?idxno=429947",
-     "t": "2026-12-16T19:38:00+09:00",
-     "by": "newsjeju.net"
-    },
-    {
-     "title": "제주올레라이온스클럽, 이웃사랑 김장 김치 40박스 기탁",
-     "link": "https://www.newsjeju.net/news/articleView.html?idxno=429944",
-     "t": "2026-12-16T19:32:00+09:00",
-     "by": "newsjeju.net"
     }
    ]
   },
@@ -126,7 +126,7 @@
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 25,
+   "count": 24,
    "angles": [],
    "items": [
     {
@@ -756,6 +756,22 @@
    ]
   },
   {
+   "name": "가스요금",
+   "kind": "생활비·절약",
+   "count": 1,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "가스요금 고지서, 왜 겨울에 뛰는가 -- SoCalGas 읽는 법",
+     "link": "https://www.radiokorea.com/news/article.php?uid=512697",
+     "t": "2026-12-16T23:10:00+09:00",
+     "by": "radiokorea.com"
+    }
+   ]
+  },
+  {
    "name": "난방비",
    "kind": "생활비·절약",
    "count": 1,
@@ -838,22 +854,6 @@
      "link": "https://www.mk.co.kr/article/12233723",
      "t": "2026-12-14T16:11:00+09:00",
      "by": "mk.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "먼지",
-   "kind": "청소·세탁",
-   "count": 1,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "[위키 꿀팁 ] '면장갑'을 뒤집어 끼고, 히터 먼지는 플러그를 뽑은 뒤 닦으...",
-     "link": "https://www.wikitree.co.kr/articles/1183389",
-     "t": "2026-12-15T12:44:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   }

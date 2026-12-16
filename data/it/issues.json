@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-16T22:10:54.686513+09:00",
+ "updated": "2026-12-16T23:10:49.216630+09:00",
  "all": [
   {
    "name": "모두",
-   "count": 35,
+   "count": 34,
    "items": [
+    {
+     "title": "피클·모두의 AI 로 '에이전틱 AI 시대' 성큼…韓반도체에도 영향 미치나",
+     "link": "https://www.newsis.com/view/NISX20261216_0003911819",
+     "t": "2026-12-16T22:15:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "‘ AI 비서’ 시장을 잡아라…“모두의 AI 에 피클 연동 검토”",
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740774&ref=A",
@@ -28,19 +34,19 @@
      "link": "https://www.mt.co.kr/tech/2026/12/16/2026121619293050236",
      "t": "2026-12-16T19:39:00+09:00",
      "by": "mt.co.kr"
-    },
-    {
-     "title": "국민 세금 투입되는 '모두의 AI '…한국 역사·문화 답변 40% '오류'",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246231",
-     "t": "2026-12-16T19:32:00+09:00",
-     "by": "ngonews.kr"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 31,
+   "count": 29,
    "items": [
+    {
+     "title": "' 해킹 여파' 호주 최대 슈퍼마켓 체인 연말까지 '온라인 쇼핑' 중단...농...",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612162242349194",
+     "t": "2026-12-16T22:42:00+09:00",
+     "by": "ytn.co.kr"
+    },
     {
      "title": "한 주 새 1,560억 날렸다…단 2차례 해킹 에 피해 '일파만파'",
      "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160185&t=NN",
@@ -64,18 +70,12 @@
      "link": "https://biz.heraldcorp.com/article/10971870?ref=naver",
      "t": "2026-12-16T20:20:00+09:00",
      "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "[집중인터뷰] ‘온통대전’ 결제 대행사 해킹 … 유출 파장과 대책은?",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740701&ref=A",
-     "t": "2026-12-16T20:00:00+09:00",
-     "by": "kbs.co.kr"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 25,
+   "count": 24,
    "items": [
     {
      "title": "AI 시대 암호 보안 의 약한 고리…기업 94%, 외부업체 서버에 취약점",
@@ -111,8 +111,14 @@
   },
   {
    "name": "에이전트",
-   "count": 19,
+   "count": 18,
    "items": [
+    {
+     "title": "[네이버 물류전략] AI 에이전트가 판매자 재고 부족 알리고 입고 요청",
+     "link": "https://www.bloter.net/news/articleView.html?idxno=681604",
+     "t": "2026-12-16T22:32:00+09:00",
+     "by": "bloter.net"
+    },
     {
      "title": "'피클' 하루 이용자 150만명 돌파…국내외 AI 에이전트 경쟁 가열",
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2032006",
@@ -136,18 +142,48 @@
      "link": "http://www.bizwnews.com/news/articleView.html?idxno=155360",
      "t": "2026-12-16T19:04:00+09:00",
      "by": "bizwnews.com"
+    }
+   ]
+  },
+  {
+   "name": "반도체",
+   "count": 20,
+   "items": [
+    {
+     "title": "‘ 반도체 기술 유출 제보’ 구금 韓기술자에…中, 징역 8년 선고",
+     "link": "https://www.joongang.co.kr/article/25488222",
+     "t": "2026-12-16T22:33:00+09:00",
+     "by": "joongang.co.kr"
     },
     {
-     "title": "네이버 AI 에이전트 '버드' 출시 …쇼핑부터 예약·일정 관리까지 대화로",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000094339",
-     "t": "2026-12-16T18:50:00+09:00",
-     "by": "jnilbo.com"
+     "title": "피클·모두의 AI 로 '에이전틱 AI 시대' 성큼…韓반도체에도 영향 미치나",
+     "link": "https://www.newsis.com/view/NISX20261216_0003911819",
+     "t": "2026-12-16T22:15:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "지식재산처·매그나칩 반도체 , '전력 반도체 특허 경쟁력' 현장 간담회 열...",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=155418",
+     "t": "2026-12-16T20:04:00+09:00",
+     "by": "bizwnews.com"
+    },
+    {
+     "title": "옴디아 \"D램값 2028년부터 하락\"... 반도체 낙관론과 엇갈려",
+     "link": "http://www.inews24.com/view/2038227",
+     "t": "2026-12-16T19:26:00+09:00",
+     "by": "inews24.com"
+    },
+    {
+     "title": "반도체 로 맞서던 미·중, ‘협력’ 급선회… 美의회 제동 변수",
+     "link": "https://www.kmib.co.kr/article/20261216502258",
+     "t": "2026-12-16T19:13:00+09:00",
+     "by": "kmib.co.kr"
     }
    ]
   },
   {
    "name": "네이버",
-   "count": 21,
+   "count": 20,
    "items": [
     {
      "title": "[법안돋보기] \" AI 야, 예약하고 결제해 줘\"···네이버·카카오 규제 완...",
@@ -178,42 +214,6 @@
      "link": "https://www.hani.co.kr/arti/economy/it/1292348.html",
      "t": "2026-12-16T18:52:00+09:00",
      "by": "hani.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "유출",
-   "count": 19,
-   "items": [
-    {
-     "title": "[리포트]\"온통대전 뚫렸나?\" 외부 유출 정황은 없어",
-     "link": "https://tjmbc.co.kr/NewsArticle/879352",
-     "t": "2026-12-16T20:45:00+09:00",
-     "by": "tjmbc.co.kr"
-    },
-    {
-     "title": "[집중인터뷰] ‘온통대전’ 결제 대행사 해킹 … 유출 파장과 대책은?",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740701&ref=A",
-     "t": "2026-12-16T20:00:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "골프존클라우드, 서버 비정상 접근으로 고객 정보 유출 가능성 공지",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42296",
-     "t": "2026-12-16T18:44:00+09:00",
-     "by": "globale.co.kr"
-    },
-    {
-     "title": "골프존클라우드, 해킹 당해 이름·휴대전화·스코어 유출 가능성",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029169",
-     "t": "2026-12-16T18:40:00+09:00",
-     "by": "nbntv.co.kr"
-    },
-    {
-     "title": "김제사랑상품권 카드 정보 유출 의심 사고 발생",
-     "link": "https://sjbnews.com/news/news.php?number=895536",
-     "t": "2026-12-16T18:38:00+09:00",
-     "by": "sjbnews.com"
     }
    ]
   }

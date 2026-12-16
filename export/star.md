@@ -1,8 +1,8 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-16 22:10 (한국 시간)
+갱신: 2026-12-16 23:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
-- [속보] 이상민, 이혜영 '40억 대신 갚아' 발언에 강력 부인…"70억 나 ... (기사 30건) https://news.nate.com/view/20261215n19939
-- 빠니보틀, 여친과 신혼여행 크루즈 떠나더니 "내후년에 결혼"(인생84) (기사 7건) https://news.nate.com/view/20261215n33899
+- [속보] 이상민, 이혜영 '40억 대신 갚아' 발언에 강력 부인…"70억 나 ... (기사 31건) https://news.nate.com/view/20261215n19939
+- 빠니보틀, 여친과 신혼여행 크루즈 떠나더니 "내후년에 결혼"(인생84) (기사 8건) https://news.nate.com/view/20261215n33899
 - 공유, 장도연에 은밀히 다가가 번호 요청…"더 예뻐졌다" 플러팅까지(살롱... (기사 4건) https://news.nate.com/view/20261215n32514
 - '새신랑' 바타, 결혼식 중 삐진 지예은 풀어주느라 '진땀'…애교 춤까지? (기사 2건) https://news.nate.com/view/20261215n03341
 - 못 알아볼 뻔…야옹이, 출산 8개월 만 30kg 감량→시술까지 감행 "피곤해... (기사 2건) https://news.nate.com/view/20261215n19412
@@ -15,24 +15,33 @@
 - 김유정·박진영 허탈할 듯…"진짜 질린다" 넷플릭스 서비스도 안되는 ... (기사 1건) https://news.nate.com/view/20261216n13198
 - 수지, 지창욱→덱스까지…후궁 줄줄이 거느린 황제 된다 '하렘의 남자... (기사 1건) https://news.nate.com/view/20261216n10240
 - 김희애 또 난리 났다…시청률 '61.1%' 저력→23세 연하 男과 후끈 로맨스 ... (기사 1건) https://news.nate.com/view/20261216n17118
-- SBS 베스트 커플상 후보 공개되자마자 54% 몰표…대체 어느 커플? (... (기사 1건) https://news.nate.com/view/20261216n15582
 - '물어보살' 의식불명 아내, 결국 세상 떠났다…남편이 전한 비보 (기사 1건) https://news.nate.com/view/20261216n21754
 - 없던 쌍커풀이 생겼네?…박하선, 확 달라진 비주얼 "어마어마해" (기사 1건) https://news.nate.com/view/20261216n20600
 - '장나라 친오빠' 장성원, 운전 중 도로변 불길 발견하고 직접 진화…"... (기사 1건) https://news.nate.com/view/20261216n19325
-- 로다주, 붕어빵 33살 아들과 귀한 투샷…'아들 어깨'에 기댄 아빠... (기사 1건) https://news.nate.com/view/20261216n26419
-- 강수지, 6개월만 근황…"침대서 떨어져 고관절 치료" (살며사랑하며배... (기사 1건) https://news.nate.com/view/20261216n28174
+- 'MZ 무당' 노슬비, 살해 협박 피해 "제가 죽지 않도록 도와달라" (기사 2건) https://news.nate.com/view/20261216n29677
+- "저축해 본 적 없어" 34기 영숙, 명품 착장만 1억 5000만원? (기사 1건) https://news.nate.com/view/20261216n32694
+- 이승기, 미정산금 전액 기부 결정에 주변서 만류…♥이다인은 달랐다 "얼마... (기사 3건) https://news.nate.com/view/20261216n32226
 
 ## 최근 연예 기사
-- ‘2026년 일본 최고의 스포츠 스타’ 리쿠류, 깜짝 결혼 발표 "친구에서 연인으로...만화 같은 결혼 스토리 터졌다!" (Chosunbiz) https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSFBmdldGMjJudUJKWFlIZm15czMxbnFOclkyZFNIaUp3TVdlc1pjRGhtaV9QQzM0Tzc2c0NmbWFJdnc4Njc5eVZpcEs5UUxEV1UzV290bzVabEhLaDktRVBxSTFSTkRPTF9KelF3ZTdseHZrNzduOXRIdFFPWURIVTdYVVFjUVdSbkpr0gGfAUFVX3lxTE9xUXNIdFlhcmE5UUtsRUpGZTFfWDBBRzBlQTgxUzh3d3IyekdLTHpoVDJaUDV2dmQwU1l5c1A1aUJEOFF2RFF4TFc1dkZSN3BTMXVoV1RqcFMtSjZqbUE4cUYtU3gwbXFkZ1AzRU05aVlUTGNKRG9zc3JYcmxoM05oWGk0TmVSN3d2N3lsZkRNOEVUaS1fa05OYWVGYTQ0bw?oc=5
+- 배두나 예능서 밝힌 상처…할리우드 진출 전 일화 고백 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BLXJfV1ZZUXpLYkg1RUthTFEzUzZhaUJ3dUU5eWFNZ2lSSDNJRXlNZ0FRYnJWLUQ0aEoyV3lUWXNHalZqWVJDMkx4OA?oc=5
+- 양현종, 김구라 웹예능 나갔다가 상처 “1시간 반 동안 혼나기만” 폭로(라스) (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Bc2JKUnRBcTJ1ZVgta01zSjJ0NVhzQldsZENoQXpYNVY5aWV2dFNmblROYndNYWh1QTZ3NlBmMVZXbElTVGt4SnhQd0psbUtvTlFvMDBJVTZCUkt4QUJ1Ynh2YnF2OF9G?oc=5
+- 크리스 햄스워스, 동생 리암이 토르할 뻔...합류 비하인드 공개 [유퀴즈] (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CMmxPWjRvYjlHMjZNT2NYVENqbHAwYUxQX0Q4VjZHYXRHbXJVYms3bi1tUUVabVhNZ0Y1NFJ1dU1ra3ZzcHh2MDNoemJ2NnE5OUxOaXBMRHM2WmFEZWk4QzZZRUVSdw?oc=5
+- '스피드퀸' 박윤정, 일반부 1500m 결승...선두였지만 체력 떨어져 7위 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Cel9IeFB4dHVrcEtTZmpJUGZFdkN2UjhvWDc0NENZRnN2MzRqV0M0NThncG13UzJVNU5oM1owV3ZaVkxaQTFNeG9PdmhTYkg0a0ZGd0F3NksxVEY0YVFyeWdMMGNlUQ?oc=5
+- 한화 구단 발표! 정원일 디지털마케팅팀 프로, 4년의 열애→19일 결혼 골인한다 "항상 밝은 에너지로 힘이 돼 준 아내 고맙다" (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ETkloQW9yWU1fMm1CS0NJOUZFdHVkV1RPYmdUbFlCeU5wSzlLLTJDN2stZml0ZWtzalRYb1I0dG1CV1RmaW5mZUU3MEVhbWkycklwOWhWQ0JtY21NY00yclNOSGJhQQ?oc=5
+- '사운드:트랙 - 실록' 김원해X김형묵, 실록 옮기다 경수진 사당패에 뺐겨 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CSlJqRHkxZmhwMnRQQVdObkVKWTlGUk1IMG1xWWFnbk9hNkplWlg0UE9lNUVYYTEzNFJtUmtEWktQdFdkU0pvQ0FFWUhoLWtfTF80NG5ZaVl4eTQ0VHJETUwyeEtRQQ?oc=5
+- 나는솔로 35기 ‘김사랑 닮은꼴’ 출연자 옥순일까? (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFBZbTAxTEIxWTJmNVQ1WWlwV1plUnF0OTl1dkYzV3ZONkE5Y1NRem8xalFqZWJUVV9udHR5VXIydWV2NzF0WjNrZHhLTWdod3VqSkdUNXlxQnM1RV90Mjd2bU9CbjNwSExMWmpOSkNB?oc=5
+- '결혼' MC몽, 미모의 예비신부 누구?.."미대 출신 여친" 언급 재조명 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPcV9FZDIxUUFfM05CUEtJci1sTUZGc3V4ZnBFTTdsNU5TdnJhUWVobzNLblI3MW9DRUNJbHg0b2VMOURxM2dtb0p6NnE5SHlzejY0LTk3T0VRZEJ3d05sX0dPSkxTdUVDZ3ZFR2x6NUNacjRTOXgxQTFEYVlUNmFZRk9hVG4?oc=5
 - ‘굿파트너2’ 지승현 재혼 가족, 촬영장에선 활짝 웃었다…순간 최고 18.4% 뒤 반전 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zSmJUTzV6aDZBeUxuSG5JZW95RW9ZcDE3c2FDU1VlWGNPQW8wV1FXaE0yLVZPbjZpU0gzN2N4LVJ2TmVrbGh0M2JHdXFza2JDVU5WOHln?oc=5
+- ‘2026년 일본 최고의 스포츠 스타’ 리쿠류, 깜짝 결혼 발표 "친구에서 연인으로...만화 같은 결혼 스토리 터졌다!" (머니투데이) https://news.google.com/rss/articles/CBMiakFVX3lxTE0zSUk5SjhJbUZQcXczWldhTS1aeUx0VXJ5TThKU1VnbmktbVlQOWNKUEFRa21CM1NKVU5lSldCMFY2bDZTQ3ZtX1NBXzNXRTRYT1F3OEFZR1B5YmlwQ3BkWGF4ci1PWU42THfSAW9BVV95cUxPWENRS3NJczJMMVlDUElBUGpYSnRLZGFZZUhMUU5Ba2xmRTI2SXVpaXdwSEhnVEdzcjJGVzN0NHZRd0c4ZnNfX1N3WFNNc3AwbldXNExRVmNYOG1jZ3BleHhlNmh0dUdvbHNBNWVkZzA?oc=5
 - MC몽 결혼 근황 & 부인 정체 공개 후 인스타 댓글창 실제 분위기..프로필 정보까지 (www.artivenews.co.kr) https://news.google.com/rss/articles/CBMibkFVX3lxTFBTMlppaTFob0RHcUdjTWhNaU1oNzlzT3k5MlhSVlhwbjZpTGItdkpHOTN5a0oxQTNSWmQ3ZEtXbUlmR1otcVVMeUVmaHViNEZVLTQybXBUbHVTRklaVk56aEpxby1OVDQ1V0MyclBB?oc=5
-- MC몽, 내년 1월 미모의 ♥비연예인과 결혼.."새로운 삶의 의미 만들어줘"[Oh!쎈 이슈] (미주중앙일보) https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0S0Vic3ZaU1BoSDBHd0N1R2NhbDNIclZBX21XVWdoY0tjUkQzcGQ3bXVrNUg1SjR6WDJZVHBPV21sX2JjZ3BTYWRJdGN1QWJ4LUJ2MndPVDllVDBBNnBvajd3?oc=5
+- MC몽, 내년 1월 미모의 ♥비연예인과 결혼.."새로운 삶의 의미 만들어줘"[Oh!쎈 이슈] (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxNQjFhdE0tYjhLMkQxUHBVYU1QbW1rUldFUWdBTUtVMXNlQzNpVUxYQ3Y1cVhvUlBYbTh3UEI0Szl5MUl2WnpYTDd6SVlzQXBScTFqdHU0LVp4eW5OdDcxVllfYzNRS3A1M2dnam5UVXljenIyWHVwWVBiYUVSVVNMZURYU1Zqclh5OXNZYnRSbTliR03SAacBQVVfeXFMT2FSYTRCVkVOOG9fNnE5SDBSME9SaEZzU1dxZGRKODB1WThRelFPaU5uWG1qS2JtWXhycmNCUzJsc21STWpRTTRSa2ZxUndlUmJZSTVlNGkwWmpCWDJad0xBVGo3NzB2cnFsZ3JyMmVHZzIzMTFmT3BYZV8xVndmbkp2SWVFWWVvckRjUkhjZWVYdGpCU3pvVGt3b2djWWY5cFp4LTUzVTA?oc=5
 - 박민영&육성재, 할머니와 친분 쌓아...인심 가득한 밥상까지 [나인투식스] (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sRUs0QlJvb2tYSndwM2hrRWNrc0NzWm01ZkJRQUtCZUhRaFRlVHdQaHd4b3dSTWViNlJtSjBFclNmZ3RaRFRMQkZpamFmT05SOF8xYWJuNG9lQ0ZrUHBrZ2QyeWZRZw?oc=5
 - 이혜영 측, 이상민 사과 수용…“금전 보상 원한 것 아냐" (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFAwX2YzUFU5RW1GRDhVUFNLYm5UY0JPXzhsT3RCa3RlT3ZTbTlfNVlpRjlJcEIxOGpBNFV0aVNzbFBPbFpfVVlWT3JVMnAtVnM0WklXU1cza3h5cnE2NW9vMk5RT1UxWmQ4X2hNSDZ3?oc=5
+- '나인투식스' 육성재X박민영, 강원도 출장..."휴게소 꼭 가야될 것 같아요" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LRDNfbFpQdzNfUkdDWUEwOV8ybFUwd3J4QTF3eU5Rc3hQQ1Zza3NsVHF2ZHdGc0hDVlIwcDhVNTgwaXZlYjBzZ1BvRlRWRGF6ZzJnY2NtRFRtemt0RzZkR2U3UjhCUQ?oc=5
 - '♥바타' 지예은 "인생에서 가장 행복한 하루" 결혼 소감 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5nUjlsNUFZU1ZDMGJGMk9EdzNGVEN4MWMyNmNPRVJlbXhLb1AtTm1zbzZFWnIzSGNjQUszdWllM0pMaFgtX3ZHZ1NvaVYtc1BGUGRQeGU5X0w0ZUNhcHIzaU1oQ21EWXFkU210S1BvZWF1aWlk?oc=5
 - 송혜교·공유까지 제쳤는데 시청률은 4%대…조진웅의 ‘두번째 시그널’, 엇갈린 성적표 (데일리25) https://news.google.com/rss/articles/CBMibkFVX3lxTE9wenExLWxDRjdsU1VqOS1XM2RXWllocG5UUEk5OEI0YWxvX1VrSFRTN0xqbDk2RmUzYnV6bS1HbHVjZzRrM3BzTmxwVGtEQ25aZWJELWFlNUFJaUNJR2l6d01ITnh0QVl3VUExZkZn?oc=5
 - 이승기, 이다인과 결혼 택한 이유 “이미지만 지킬 순 없었다” (매일경제) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zV01OQ0EyR2N0Y1RjYlVROFFnTGppalNvVUpjWks5RjlZTjhCb1p6emVZc2xDSGZhcFZoTnA3SENMMG56dWU3VzBFLUwwa0c5NElEbUZYajFkQXR5Smc4bW5mZmlMZw?oc=5
-- 이승기 "♥이다인과 결혼 위해 전 소속사와 결별…이미지보다 사랑" (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBLNXZadXBnazM2MFVyd1BTMkppTUpBQlpjeDFvZjBVVEx5c055SEJCOFExaGZvNnNlQzAwQ0pOeXM2Zzh0MXdtV2dLVE1YQ1hMUUhrUXh2NHJjU3I4Z2l6QllBMV95aW1NZTN5M2RsRmNCeDJQ?oc=5
+- 이승기 "♥이다인과 결혼 위해 전 소속사와 결별…이미지보다 사랑" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZanBMcTY2T3J3X2l4bXN4b0RtZGZ3VjhoWEJ4LV9wSjA0QmJwX1ZfOUd4eXVNOEJHelBUaHVObFFGWUc4Q3YycHp2Z0FUX3RzVk9FRGhNX1ItNVc2eFpoRw?oc=5
 - '내 새끼의 연애3' 준수, 심야 미니 데이트권 획득...지우에 데이트 신청 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PSlZNMnFkVVR0Uk9NM1ZLNElkSkpWOHJmd0xjdjl6U3gzeDZDV0dNMlhkN0tNNnpZZmtDc2RuV2Y4R1EtaVFOWWR1Mnd5bWlKZEJTa0hZdnltVDdEdVFrLUVIUjNMdw?oc=5
 - '시청률 여왕' 탕옌이 돌아왔다. 그녀의 새 드라마는 수많은 경쟁작들을 제치고 최고 시청률을 기록하고 있다. (Vietnam.vn) https://news.google.com/rss/articles/CBMikwFBVV95cUxONTNPY2txUlhueWk2UUJJTmxmWXM1akFjRzdibEdoMG5FcE1wcmhWNTlXWW9RZmZWekdOTkthQjRvcjNKQnFwbS1EWGVkU1VWaDJLOE5GbHpLZWNLOXRVXy1iMmhFUHl3VHVBbHlvemJ0aTJsVjhiQjh4eTNpNWhuR0dTU0ZOOW56V00zTjJBU2pKQ00?oc=5
 - [2026 SBS 연기대상] 12월 31일 방송 확정! 신동엽-표지훈-전소영 3MC 출격 7년 연속 2049 시청률 1위 SBS! (누리일보) https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xbFN5NlRoRXlLMV92TEhMYTNjQnhkU3IwYUlnaW1fR0w2LUt1bU5tdWdWaEpBSVhaMTZHc1Bzbkk5WU1YUnZJNkFQQzhvcGpMOW50bEZXUFM1dVU?oc=5
@@ -40,16 +49,7 @@
 - 김종현, 이현주와 열애 인정 후 팬들에 사과…"실망감 안겨 죄송" (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE4zTFNySmQwaThzSmN5OHhURHU3aDcyS1JSdlFOZ3RlZGZ0OUFCS0tMc1NSZTA0LUtDN09aUmF5UTVDeGd6QnJvVllUQjZlUkY1RERSbGhKaC1DRDE2QU1QWWZBUnBGLWNFcXNuZ3Aya0ZldU3SAXhBVV95cUxPOFprR04ybkp4akItelFRWTFhNEpJSjFSV2p0Y0lsMGRLUXlXenNBaXJfandBaG9XdXRhYkNsTEJlMk96cW4tTS1tQzNYS2p6bktrUTFBbVJYRFVickhKYVhJS2NSNHpiZGJUQTdrVWVGX3RyWmtVckg?oc=5
 - MC몽, 결혼 발표 "힘든 시기 위로와 힘이 되어준 사람" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PMFBxNlA0bjRGaXZBamdFckpLWUtOaDYtUy1ucnVfZldhdXYySjYwNzVndi1ZSklPeVFidGU0Q3VDQnA0dzA3Q0tHUUlwNUxmeUdTQ3FOaUx5ZnN2Wng1aw?oc=5
 - '최수린 아들' 이승훈, 초유의 2대 1 데이트..女 3인 얽힌 러브라인 "가시방석 같아" [내새연3][★밤TView] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxQMVhteWNBTkpTcVByMkRWVlB6MS1oRjgtZnJ4ZFFpNGRQbVo4a3FNcVRHVzVENHV1QncyWTE1dTJDSGhoNmdLWEJxaHY5NmdoQ1p0QVhpYlR5ZTFEMnBxbmNKQm1Mb2h0dWUtaVA5OWxjSk9yM002NmFKMFlBcEI1Tw?oc=5
+- 변요한, KCA 문화연예 시상식 올해의 배우 "나아가는 배우 될 것" (JTBC) https://news.google.com/rss/articles/CBMibEFVX3lxTFBzSmhGT1dhYkdlM3FsRWlVZ2luZG1XVHpCWklJYWd4ZjlEaEVxbzVHdkZOaEpoUHowclNRdjcyYy1XLXVvMUFnTHozLWVUdzQzVzFIeDVkUXZsUjFtQzZwZUVGQ0M1LW5KZUZHZA?oc=5
 - 카카오엔터, 드라마 ‘기프트’ 흥행에 원작 웹툰 매출 27배… IP 확장 효과 (비즈트리뷴) https://news.google.com/rss/articles/CBMicEFVX3lxTE9MdDN0RllOeDZWZnFxdG02VmVrM19HTmY3cFctXzJQTzNkZjFHZ3FXSzJOeGhIcGpMc2t1akh6bm95TXVLNmFISzlCWXZDWlNTUnFlTDhJVXBqVXNrMVdpeWdyMGZNTG1QOVN2dnFUODE?oc=5
 - 한국연예협회 동두천지회, 애향장학기금 기탁 (일간투데이) https://news.google.com/rss/articles/CBMia0FVX3lxTFBtcHdpT1ZMc2trVzFRclFSYkhEemllSTJZemdLMXVlZlVtc2hWVmQ3X2RZcUhWa0dpd3dGRk93b0RJT0hRVVhrY0l6T1VGWGIzVVdsQlBpYTczc0pMS1VuZDZNLWJBRnNOc3Nj?oc=5
 - 최대철 子, 데이트 중 女 두고 혼자 도망..임혁필 "아들 교육 어떻게 시켰냐" 버럭 [내새연3][별별TV] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxQaG5idnNzMGJ3YnVLSldDVG5MYmMzSXdjX3RWMkVnbWF2NVlrQlZxNThzdTJ2UGUyQXVIQTZmc3BrYmdld05qTUJFUEJnU0FjVEdQVEYwaEJNWUVBMVZGNWRzbkhnTmZGVVVOWEJCcXRaR1NHZXp2Z2FzYzhOUUpycA?oc=5
-- MC몽, 결혼 발표 "소중한 사람 만나…예쁘게 살 것" (이데일리) https://news.google.com/rss/articles/CBMigAFBVV95cUxOYjdFeHdIZ1hPYlZuM21WQ19ZZkJJeE5NODI5SFJWVG51Rkd4OG9KQzFzbGszNERiTGh6Mnc1WE5GZnJkZFAtUS1NS3BJTnFJN0JnY2hSSHpXQjl1T1RFbVpMMjV0YjJocS02VnRNTk5uWGlVNnFEdmpORHFxcTk5Yg?oc=5
-- MC몽, 깜짝 결혼 발표…웨딩 사진 공개 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KZlpsbXZFa1ZjZzE1Q01uMjlLWkk3akhJR29JelhNN3NQaENXbk85MjdpTUxXcGdsNWhLSXNqd2hjRFRWdjItb25hbjg3czZvMERaa0VWa2JxTmh40gFXQVVfeXFMUGtWbEFhWGtURzMwWVN4c0Y1TmlSVnlGSFEzZ2V4SnQ5cEtyNllvZmw5WERrcnVybEtsR2FkWERwQ2ZJWnZvZEV6QmVjMFA2QS1lQ2RsbS0w?oc=5
-- 배두나, “한물갔으니 결혼이나 해라” 상처 고백 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFBRQ2ZMVTVyODJGVldvZTQyZlA4WHNrNzdyQ2pQbXdidko4WWRqOHg5MVhHZXhmdkxRbWJzNl9kalV6Z0JiZ3A4OEZaOGhnVU9qUjlyZ0NJM0N1Wk9zbzhBeEVGWHdaeE5sbWxaOTln?oc=5
-- MC몽 결혼 발표, 신부는 누구? (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE1aUl8yYXpXU0J3cnczdV9CQXdGam56MDM5MTZvYUFXLU9zcFJmWDZtWk95TGdzZFg4SWYxUGswOVNkWFVnajVjX2xMVlJmaUVubkZXMzZNbjUxSkplSE5ORHZja2VvQnNGcHh2YzFVVQ?oc=5
-- MC몽 "♥예비신부, 힘든 시기 많은 위로"…차가원→김민종 논란 후 내년 1월 결혼[종합] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFBmcDVVT3NIa0w3eVNpTWk5RXhWdTJxNEZ2UzlsdmhSbnM5UlBUNHhyRHNlYUZIeG9nZ2V5TnQ1ekNtU09pMHdna25lYWZTanBSc0lRT0x2MFdkTEJxQU9ROXgyLWNDMGc4bjh0aF82c1E?oc=5
-- 윤해영, 돌아온 장서희에 뒷목 잡아..."불편하면 네가 나가" 뻔뻔 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yUHh1dVlUdzR6N1BlcEN3ZDduRnlwaG1qV1RvSUNUMDBJRG1ZS1gtcW5EdW5xeVl1V0FpclRVLU5WYWRjdkFsbDlhWUJ4UDhHclBPSjBrWW56dS1vT19vWW80eUpLQQ?oc=5
-- 김희정, 실신 후 수액만 맞고 가게 복귀한 이유 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE1jb3NMbm9qN0RJWmtOUk1RVlNMSWFLUXhVWmlsd2pMSEFvLTlCaF85d2xBbHZfeDhMZWZMY0VoSXFFQ085ZHJRSGx6MG1PMGVobngtWE1mSDRTbXdXaTRQZ2s3UGRSUlJSaEdDRzNB?oc=5
-- 광주시체육회, 2026년 하반기 대학부 우수선수 133명 선정 (무등뉴스) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wYkRZXzg1Qld5cUVUb0RObGF2XzF0YmdhQ1BHODlkcTNQUVRqVEE5M1otYjFKbW5WSUdpemJRbU9VUVNzWHBxdy1NamNqVW9ZR2g5WXJDT090cEFpUXVjclNmajVnVDg?oc=5
-- [움짤] 장민호, 순백의 트롯 챔피언 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE43LTN5MEpqTzkxNnE2NnMxdDJuTVRJZTZZaEVHZ2hpYmphX0pMU211QjBCRHZ3VUtOTlVnOGhKTG5SQVFjVGpuU3F4MkxCXzBMZVdWLVJhT1ZMb1h1eHRjQjE4ei16RHlMZ3Myekh6MXp6NE83?oc=5
-- 47살 MC몽, 내년 1월 결혼…예비신부 미모 비공개 속 소감 전해 (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTE9xa2t5ZWhJQTByT2I3TEtkVW9QajY3Q0wwSzNmckhsSWV3ME5DeEF2dGhsT19qWUk0WFZYYnFqV05NN0czRWVDWXpzNHNnSDhsSGxZell1UUR4MUNidkVISFI2VW9oX2RtOFV1anJRQlpLelE?oc=5

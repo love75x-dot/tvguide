@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-16 22:10 (한국 시간)
+갱신: 2026-12-16 23:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 39건) · 많이 다룬 방향: 부작용, 효능, 먹는 법, 에 좋은
 - **고혈압** (질환·증상, 기사 36건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
@@ -11,13 +11,18 @@
 - **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법, 효능
 - **우유** (식품·제철, 기사 12건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
 - **혈압** (질환·증상, 기사 10건)
+- **견과류** (식품·제철, 기사 8건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **당뇨** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
 - **대장암** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 부작용
 - **허리디스크** (질환·증상, 기사 8건) · 많이 다룬 방향: 효능
-- **견과류** (식품·제철, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **노로바이러스** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- 나무 견과류 먹으면 장내 미생물 달라져…당뇨병 위험 감소에도 영향 (hankyung.com) https://www.hankyung.com/article/2026121649037
+- 70세 이상 4명 중 1명 '만성폐쇄폐질환'…조기 진단 중요 (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60444
+- 단순 복통으로 여겨 버티다 놓치는 '맹장염'…치료 늦으면 천공‧복막염 (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60443
+- 셀트리온, 자가면역질환 신약 'CT-P77' 비임상 첫 공개…"유효성·안전성... (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309018
+- 서울시의회 김호진 의원,'서울시 당뇨병 학생 시험제도 환경 개선과 학... (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=150591
 - 이장걸 울산시의원, 퇴직소방공무원 특수건강진단 지원 조례 제정 기여... (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589238
 - 김해시 올해 스포츠마케팅 경제 효과 88억원 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601161
 - [건강칼럼] '불명열'의 정체와 현명한 대처법 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=568586
@@ -43,8 +48,3 @@
 - [사설]심상찮은 독감 확산세…예방접종 더 미뤄선 안 된다 (gnnews.co.kr) https://www.gnnews.co.kr/news/articleView.html?idxno=651722
 - 보성군, 제암산 산림자원 활용 ‘웰니스 관광명소’ 도약 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797415386695627008
 - "고구마, 삶아 먹을까 구워 먹을까?"…혈당 차이와 고구마 효능 5가지 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71428
-- 영국인이 먹으면 기분 좋아질 것 같다고 꼽은 음식 1위는 아이스크림…... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632058
-- 폐경 앞둔 여성, 일주일에 두 번만 근력운동해도 근력·제지방량 증가 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632057
-- 'AI 주치의' 맹신하다 건강 해칠라…오진·약물 오남용 우려 (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2321324
-- 서구의회 '정신건강 안전망 구축 촉구 건의안' 채택 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1200061
-- 완주군, 겨울철 식중독 주범 ‘노로바이러스’ 예방 총력 (sjbnews.com) https://sjbnews.com/news/news.php?number=895564

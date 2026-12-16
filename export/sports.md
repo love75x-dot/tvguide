@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-16 16:08 (한국 시간)
+갱신: 2026-12-16 16:58 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 91건) · 많이 다룬 방향: 대표팀, 이적·계약, 부상, 경기 결과
-- **이강인** (축구, 기사 77건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
-- **안세영** (기타 종목, 기사 76건) · 많이 다룬 방향: 경기 결과, 대표팀
-- **손흥민** (축구, 기사 72건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **KLPGA** (골프, 기사 35건) · 많이 다룬 방향: 경기 결과
-- **김도영** (야구, 기사 34건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **박현경** (골프, 기사 22건) · 많이 다룬 방향: 경기 결과
-- **이정후** (야구, 기사 19건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **김민재** (축구, 기사 17건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
+- **K리그** (축구, 기사 88건) · 많이 다룬 방향: 대표팀, 이적·계약, 부상, 경기 결과
+- **이강인** (축구, 기사 78건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
+- **안세영** (기타 종목, 기사 72건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **손흥민** (축구, 기사 66건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **김도영** (야구, 기사 28건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **KLPGA** (골프, 기사 21건) · 많이 다룬 방향: 경기 결과
+- **이정후** (야구, 기사 18건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **김민재** (축구, 기사 16건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
+- **김길리** (기타 종목, 기사 15건)
 - **라건아** (농구, 기사 15건) · 많이 다룬 방향: 경기 결과
 - **KBL** (농구, 기사 14건) · 많이 다룬 방향: 경기 결과
-- **김길리** (기타 종목, 기사 14건)
 - **오현규** (축구, 기사 12건) · 많이 다룬 방향: 경기 결과, 대표팀
-- **KBO** (야구, 기사 11건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **축구 대표팀** (축구, 기사 12건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
 - **V리그** (배구, 기사 10건) · 많이 다룬 방향: 경기 결과, 부상
+- **KBO** (야구, 기사 9건) · 많이 다룬 방향: 이적·계약, 경기 결과
 
 ## 지금 스포츠 이슈
-1. **KLPGA 홍보모델** (언론사 19곳)
+1. **축구** (언론사 24곳)
+   - 일본 축구 부럽다…전 대표팀 감독 모리야스 유력 행선지 '대박' https://www.wikitree.co.kr/articles/1183826
+   - 남자 U-16 축구 대표팀 , 베트남 친선 교류전 3연승 무패 행진 http://www.yonhapnewstv.co.kr/news/AKR20261216164223NNg
+   - ‘임시 감독’ 꼬리표 뗀 모레노 입국, 한국 축구 정식 사령탑 행보 시... https://www.sedaily.com/article/20127504?ref=naver
+2. **우리카드** (언론사 19곳)
+   - '공격 최하위·서브도 꼴찌' 우리카드에 희망 떴다! 2R 신인 데뷔전 8득... https://www.starnewskorea.com/sports/2026/12/16/2026121614481584726
+   - “우리카드 박우영이 누구야?” 대학 최고의 공수겸장 아웃사이드 히터... https://www.segye.com/newsView/20261216513515?OutUrl=naver
+   - 우리카드 반등 이끄는 돌아온 득점왕 비예나 [ V리그 ] https://www.newsq.co.kr/news/articleView.html?idxno=501361
+3. **KLPGA 홍보모델** (언론사 11곳)
+   - KLPGA , 2027 제19대 KLPGA 홍보모델 12인 발표…올해 상금왕 김민솔은 자... https://www.viva100.com/article/20261216501243
+   - 박결, KLPGA 홍보모델 9차례 선정…역대 최다 기록 https://www.asiatoday.co.kr/kn/view.php?key=20261216010006879
    - KLPGA 홍보모델 12인 발표…박현경·임희정 8년 연속 http://www.yonhapnewstv.co.kr/news/AKR20261216150804M3l
-   - 2027 제19대 KLPGA 홍보모델 12인 발표 http://www.chungnamilbo.co.kr/news/articleView.html?idxno=927260
-   - KLPGA 홍보모델 12명 선정… 박결 역대 최다 9회 http://www.hansbiz.co.kr/news/articleView.html?idxno=894959
-2. **현대캐피탈** (언론사 19곳)
-   - '21년째 천안 배구 꿈나무 키운다' 현대캐피탈, 6개 학교에 발전기금 22... https://www.starnewskorea.com/sports/2026/12/16/2026121611292354049
-   - 우리카드, 현대캐피탈 3-1 격파로 중위권 점화...신인 박우영 8점 데뷔 ... https://www.maniareport.com/view.php?ud=2026121610011388096cf2d78c68_19
-   - '신인 박우영 통했다' 우리카드, 선두 현대캐피탈 3-1 제압…도로공사는... https://www.nocutnews.co.kr/news/6622385?utm_source=naver&utm_medium=article&utm_campaign=20261215233718
-3. **명예 전당** (언론사 11곳)
-   - '2026 이 스포츠 명예의 전당 헌액식' 개최… 페이커 등 스타즈 6명· 히어... https://gamefocus.co.kr/detail.php?number=181346
-   - '페이커' 이상혁 5년 연속 '스타즈' 선정… '2026 이 스포츠 명예의 전당... https://www.xportsnews.com/article/2229428
-   - T1 , 3년 연속 이 스포츠 올해의 팀상 수상…'명예의 전당' 헌액식 개최 http://www.efnews.co.kr/news/articleView.html?idxno=134834
-4. **축구** (언론사 21곳)
-   - 모레노 축구 대표팀 감독, 16일 입국…18일 정식 부임 기자회견 https://www.slist.kr/news/articleView.html?idxno=790285
-   - '정식 사령탑' 모레노 감독 입국…18일 천안서 한국 축구 대표팀 취임 기... https://www.topstarnews.net/news/articleView.html?idxno=16302262
-   - '3전 전승 13골' U-16 축구 대표팀 , 베트남 원정 완벽 마무리 https://www.maniareport.com/view.php?ud=2026121615410945226cf2d78c68_19
-5. **선두** (언론사 20곳)
-   - ‘신인답지 않은 패기’ 유다은, 첫 선발서 11득점…도로공사 선두 탈환 https://www.donga.com/news/Sports/article/all/20261216/135210446/1
-   - 한국도로공사, 모마 27점 앞세워 현대건설 꺾고 선두 등극 https://www.jbnews.com/news/articleView.html?idxno=1518450
-   - 여자배구 한국도로공사 다시 선두 복귀… 19일 김천 홈에서 흥국생명전 https://www.idaegu.com/news/articleView.html?idxno=667758
-6. **K리그** (언론사 20곳)
-   - 포항, 김영완 신임 단장 선임…“ K리그 선도 구단 도약 위해 힘 쏟겠다... https://isplus.com/article/view/isp202612160074
-   - K리그 1 포항 새 단장에 김영완 전력강화실장 https://www.yna.co.kr/view/AKR20261216146300007?input=1195m
-   - K리그 , 추춘제 앞두고 일본 J리그 동절기 대응책 벤치마킹 https://www.kgnews.co.kr/news/article.html?no=924011
+4. **K리그** (언론사 20곳)
+   - K리그 1 포항, 신임 단장에 김영완 전력강화실장 선임 https://news.tvchosun.com/site/data/html_dir/2026/12/16/2026121690223.html
+   - K리그 1 포항, 신임 단장으로 김영완 전력강화실장 선임 https://www.newsis.com/view/NISX20261216_0003911783
+   - K리그 1 울산, 울산농협과 '사랑의 골 웨이브' 통해 쌀 1700㎏ 기부 https://www.news1.kr/sports/soccer/6389136
+5. **왕피천공원 빙상장** (언론사 10곳)
+   - 겨울 낭만 품은 울진 왕피천공원 빙상장, 오는 19일 문 연다 https://www.getnews.co.kr/news/articleView.html?idxno=890962
+   - 울진 왕피천공원 빙상장 19일 개장…내년 3월 7일까지 매일 운영 https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094520
+   - 울진군, 왕피천공원 빙상장 오는 19일 전면 개장 https://www.nocutnews.co.kr/news/6622864?utm_source=naver&utm_medium=article&utm_campaign=20261216160726
+6. **모리야스** (언론사 16곳)
+   - 일본 축구 부럽다…전 대표팀 감독 모리야스 유력 행선지 '대박' https://www.wikitree.co.kr/articles/1183826
+   - 일본 축구 대표팀 이끌었던 모리야스, ‘유럽 진출’ 가시화…벨기에 이... https://sports.khan.co.kr/article/202612161554003?pt=nv
+   - ‘日 전성기 이끈’ 모리야스 감독 , 유럽으로 간다 ‘英 2부 사령탑 물망... https://sports.donga.com/sports/article/all/20261216/135211693/1
 
 ## 최근 24시간 스포츠 소식
-- 모레노 축구 대표팀 감독, 16일 입국…18일 정식 부임 기자회견 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=790285
-- '임시 꼬리표 뗀' 모레노 감독 입국…아시안컵 우승 향한 본격 행보 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03985206645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 쇼핑했더니 영화가 덤…OTT 품은 멤버십 뜬다 (hankyung.com) https://www.hankyung.com/article/2026121627471
-- '정식 사령탑' 모레노 감독 입국…18일 천안서 한국 축구 대표팀 취임 기... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16302262
-- 컵대회 우승 이끈 레인저스 김민수, 스코틀랜드 '이주의 팀' 선정 겹경사 (isplus.com) https://isplus.com/article/view/isp202612160079
-- 김보영 기획조정본부장, 대한체육회 역사상 첫 여성 부총장 임명…1980년... (sportsseoul.com) https://www.sportsseoul.com/news/read/1657038?ref=naver
-- '3전 전승 13골' U-16 축구 대표팀 , 베트남 원정 완벽 마무리 (maniareport.com) https://www.maniareport.com/view.php?ud=2026121615410945226cf2d78c68_19
-- 충남도·제천시 '한국관광의 샛별' 대상…13곳 특교세 61억원 (fnnews.com) https://www.fnnews.com/news/202612161604375065
-- ‘2026시즌 타격 1위’가 이끈 통산 타율 0.322…SSG 구자욱, 현역 1위 기... (sports.donga.com) https://sports.donga.com/sports/article/all/20261216/135212240/1
-- 진짜야? 이정후 트레이드설, '공신력 최강' 디애슬레틱이 썼다 → "연쇄... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-16/202612160100096700007471
-- U-16 대표팀 , 베트남 친선 교류전 3전 전승⋯13골 폭발 (etoday.co.kr) https://www.etoday.co.kr/news/view/2661818
-- "7일이내 갓 만든 테라만 팝니다"… 용리단길 핫플로 (mk.co.kr) https://www.mk.co.kr/article/12235679
-- 포항, 김영완 신임 단장 선임…“ K리그 선도 구단 도약 위해 힘 쏟겠다... (isplus.com) https://isplus.com/article/view/isp202612160074
-- 울진군, 왕피천공원 빙상장 오는 19일 전면 개장 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6622864?utm_source=naver&utm_medium=article&utm_campaign=20261216160726
-- 'WBC 韓전 3이닝 3실점 부진' 日베테랑의 고백 " 대표팀 욕심나지만, 후배... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/16/2026121615493522249
-- [단독] ‘급여 8억 체불’ 파주 프런티어 FC, 7억 대금 미지급 추가 의혹 (kyeonggi.com) https://www.kyeonggi.com/article/20261216580414
-- 포항, 김영완 신임 단장 선임 "전력강화실장 경험·전문성 살릴 것" (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/16/2026121616034097308
-- K리그 1 포항 새 단장에 김영완 전력강화실장 (yna.co.kr) https://www.yna.co.kr/view/AKR20261216146300007?input=1195m
-- ‘일단’ 2026년은 모두 샐러리캡 ‘준수’→2027년은 모른다?…그리고... (sportsseoul.com) https://www.sportsseoul.com/news/read/1657036?ref=naver
-- 안세영 , 이제 올림픽 금배지도 단다…승률 97.33% BWF도 주목…다음 일정... (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12333302?influxDiv=NAVER
-- ‘2026년 한국관광의 별’ …불밝히고 불지르고 붙잡혀 ‘별’ 달았다 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612161602003?pt=nv
-- '한국 축구 사령탑' 모레노 감독 입국…18일 취임 기자회견 준비 (yna.co.kr) https://www.yna.co.kr/view/AKR20261216145100007?input=1195m
-- 구자욱 8년 연봉 절반도 안 되는 키움 연봉 상위 40명 총합···2027년 샐... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612161601003?pt=nv
-- '재계약 오리무중' 하베르츠, 김민재 동료는 어때? 바이에른 예의주시,... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218006
-- ‘신인답지 않은 패기’ 유다은, 첫 선발서 11득점…도로공사 선두 탈환 (donga.com) https://www.donga.com/news/Sports/article/all/20261216/135210446/1
-- U-16 남자 축구, 베트남 친선전 3전 전승…아시안컵 대비 계속 (newsis.com) https://www.newsis.com/view/NISX20261216_0003911700
-- 지역관광 혁신으로 골목경제 살린다 (naeil.com) https://www.naeil.com/news/read/612658?ref=naver
-- 일본 축구 대표팀 이끌었던 모리야스, ‘유럽 진출’ 가시화…벨기에 이... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612161554003?pt=nv
-- 박결, 내년도 KLPGA 의 얼굴…역대 최다 9회 홍보모델 선정 (sedaily.com) https://www.sedaily.com/article/20127481?ref=naver
-- "돈은 KIA가 더 많았지만…" 최형우, 삼성 택한 '진짜 이유' 들어보니 (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12333300?influxDiv=NAVER
+- 김태엽호 U-16 대표팀 , 베트남 원정서 3전 전승…U-17 아시안컵 준비 순... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700847
+- [금주의 금융 톡톡] 4대 금융그룹 ‘온기 릴레이’… KB국민·하나·우리... (mediawatch.kr) https://www.mediawatch.kr/news/article.html?no=262148
+- KLPGA , 2027 제19대 KLPGA 홍보모델 12인 발표…올해 상금왕 김민솔은 자... (viva100.com) https://www.viva100.com/article/20261216501243
+- 김연아, 운동 안 한다더니…니트로도 못 숨긴 ‘명품 허리 라인’ 감탄 (sportsseoul.com) https://www.sportsseoul.com/news/read/1657051?ref=naver
+- 김길리 “금메달 따고 나니 쇼트트랙이 더 재밌어요” (mk.co.kr) https://www.mk.co.kr/article/12235722
+- 16억 계약금 안긴 ‘키움의 오타니’ 하현승…“내년 신인왕 목표” (donga.com) https://www.donga.com/news/Sports/article/all/20261216/135211129/1
+- 포항 입사 21년 만에 단장으로…김영완 전력강화실장 내부 승진 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04218086645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 배트 스피드 ‘꼴찌’ 콴은 증명했다… 이정후에게도 길은 있다 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612161652003?pt=nv
+- K리그 1 포항, 신임 단장에 김영완 전력강화실장 선임 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/16/2026121690223.html
+- ‘정식 사령탑’ 모레노 감독 오늘 입국⋯18일 취임 기자회견 (etoday.co.kr) https://www.etoday.co.kr/news/view/2661836
+- '쌀 1700kg 기부' 울산HD, 울산농협과 '사랑의 골 웨이브'… 최다 득점 3... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218008
+- ‘승격 실패 2부 기업구단’ 감독 교체 바람···이랜드 김도균 감독과... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612161651003?pt=nv
+- 충격 또 충격! 박승수, 전역모 쓰고 대한민국 우롱하더니…英 소속팀선... (xportsnews.com) https://www.xportsnews.com/article/2229542
+- 하나금융그룹, 경기도 안산 지역 고용취약계층 자립 지원 위한 기부금 ... (sisacast.kr) http://www.sisacast.kr/news/articleView.html?idxno=103142
+- 박결, KLPGA 홍보모델 9차례 선정…역대 최다 기록 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261216010006879
+- 김보영, 체육회 창립 이래 첫 여성 부총장…80년대생 중용 (newsis.com) https://www.newsis.com/view/NISX20261216_0003911620
+- 'U17 월드컵 정조준' 16세 이하 대표팀 , 베트남 교류전 '3전 전승' (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/16/2026121616065173885
+- 일본 축구 부럽다…전 대표팀 감독 모리야스 유력 행선지 '대박' (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183826
+- "돈은 KIA가 더 많이 줬는데"…최형우가 삼성으로 돌아온 이유 (newsis.com) https://www.newsis.com/view/NISX20261216_0003911919
+- 이유정, 호주 WPGA 풀시드 확보해 LET 나선다…송지아는 부분시드, 백카... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1738939
+- 포항 새 단장으로 김영완 전력강화실장 선임 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008896233&plink=ORI&cooper=NAVER
+- 모레노, 본격 감독직 수행…첫 업무는 '숙소 마련·유럽파 점검' (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261216010006876
+- [오피셜] '20년 포항맨' 김영완, 제9대 단장 선임…구단 재도약 이끈다 (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1738935
+- 겨울 낭만 품은 울진 왕피천공원 빙상장, 오는 19일 문 연다 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=890962
+- 정식 사령탑 된 모레노 감독 입국…18일 취임 기자회견 (kyeonggi.com) https://www.kyeonggi.com/article/20261216580484
+- 남자 U-16 축구 대표팀 , 베트남 친선 교류전 3연승 무패 행진 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261216164223NNg
+- 하나금융, 골프장서 모은 8000만원 안산에... 통합축구 잇는 스포츠 ESG (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326711
+- ‘임시 감독’ 꼬리표 뗀 모레노 입국, 한국 축구 정식 사령탑 행보 시... (sedaily.com) https://www.sedaily.com/article/20127504?ref=naver
+- 부산 광안리, 올해 최고의 관광지…‘한국관광의 별’ 첫 국무총리상 (newsis.com) https://www.newsis.com/view/NISX20261216_0003911668
+- NBA 30개 팀 앞에서 ‘쇼케이스’…한국 역사 위해 日 고액 연봉 뿌리치... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025495

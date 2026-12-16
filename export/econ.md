@@ -1,45 +1,42 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-16 16:08 (한국 시간)
+갱신: 2026-12-16 16:58 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 52곳)
-   - 군위 동부리~용대리 4차로 확장…대구 편입 후 첫 시비 투입 도로 준공 https://www.imaeil.com/page/view/2026121616105934442
-   - 충남 보령→대전 40분대로…고속도로 국가계획 반영 https://www.ggilbo.com/news/articleView.html?idxno=1200028
-   - [현장] 은마아파트 비켜간 GTX-C, 이번엔 대치우성·쌍용2차 주민 반발 https://bizhankook.com/articles/gtx-c-route-opposition-daechi.html
-2. **부동산 호재** (언론사 14곳)
-   - 인구 5만 돌파한 충남 내포 신도시 , 문화·의료 인프라 확충 속 주거 가치... https://www.fnnews.com/news/202612161559476063
-   - 한국내셔널트러스트, 내자·필운 일대 재개발 반대…“역사문화경관 보... http://www.lak.co.kr/news/boardview.php?id=24566
-   - 만수2구역, 최고 34층 아파트 1,650세대로 재개발 https://www.arunews.com/news/articleView.html?idxno=70888
-3. **정책브리핑** (언론사 2곳)
-   - 부산항 연간 컨테이너 물동량 2,500만 TEU 최초 달성 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794053&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=
-   - '제각각 바이오' 바꾼다 데이터 한 곳에 모으고, 거점 클러스터 지정 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794052&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 43곳)
-   - 무주택 주말부부 월세 따로 공제…올해 연말정산 달라진 점은? https://www.kmib.co.kr/article/20261216501399
-   - 내년 의료 급여 예산 12.3조… 환자 식대 건강보험 수준으로 높여 https://www.viva100.com/article/20261216501057
-   - 주말부부 월세, 초등생 예체능비 세액공제… 연말정산 혜택 확대 http://www.newsfc.co.kr/news/articleView.html?idxno=83228
-5. **코스피** (언론사 31곳)
-   - [마감시황] 코스피 , 장중 2%대 급락 딛고 ‘V자 반등’…4860선 찍고 5030... https://www.metroseoul.co.kr/article/20261216500962
-   - 코스피 5039.69 마감, AI 반도체 매수세에 힘입은 상승 [포토] https://www.etoday.co.kr/news/view/2661819
-   - 코스피, 반도체 투톱 오름세 5,030선 상승 마감… 환율 1,350원 http://www.hansbiz.co.kr/news/articleView.html?idxno=895034
+1. **도로·교통·철도 호재** (언론사 46곳)
+   - 전북 도로 망 16개 사업 확정…동부권 교통혁신 시동 https://www.newsfreezone.co.kr/news/articleView.html?idxno=724818
+   - "전주~부산 2시간·대전 31분"…13조원 규모 전주 중심 교통망 국가계획... https://www.pressian.com/pages/articles/2026121616224422141?utm_source=naver&utm_medium=search
+   - 전국으로 뻗는 세종 행정수도 교통 대동맥 '윤곽' https://www.joongdo.co.kr/web/view.php?key=20261216010005836
+2. **부동산 호재** (언론사 16곳)
+   - 부산 원도심 재개발 '마지막 퍼즐'…대신 해모로 클래시움 견본주택 18일... http://www.newsprime.co.kr/news/article.html?no=759560
+   - 호남 반도체, 부지·용수·전력 확보…투자· 착공 속도 내야 http://www.newsprime.co.kr/news/article.html?no=759562
+   - 재건축 조합장들 청와대 앞마당서 삭발까지 한 까닭은 https://www.hankyung.com/article/202612164364i
+3. **월급·생활 속 경제** (언론사 44곳)
+   - 전공의 임금 현실화 시급…평균 시급 1만2716원 http://www.bokuennews.com/news/article.html?no=288826
+   - 대치정국 속 의원 연봉은 사이좋게 ‘셀프 인상 ’…1억6540만원 https://www.joongang.co.kr/article/25488144
+   - 연말정산, 초등 저학년 예체능 학원비도 15% 세액공제 https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094535
+4. **코스피** (언론사 47곳)
+   - 코스피 , 0.59% 오른 5,039…소폭 상승 마감 http://www.yonhapnewstv.co.kr/news/MYH20261216165609CHP
+   - [마켓펄스] '롤러 코스피 ' 장세 끝에 5000선 사수...삼전닉스 반등 https://www.ntoday.co.kr/news/articleView.html?idxno=131727
+   - 코스피 , 4860선 추락 뒤 반전···5000선 지켜 http://www.enewstoday.co.kr/news/articleView.html?idxno=2505214
+5. **국가계획 반영** (언론사 14곳)
+   - [경남 24시] 경남 도로망 18개 사업 국가계획 반영…'1시간 생활권' 가시... https://www.sisajournal.com/news/articleView.html?idxno=397764
+   - 대전~괴산~제천 고속도로 건설 국가계획 반영…충북 동부 내륙권 관통 https://www.inews365.com/news/article.html?no=948367
+   - 전북 고속도로 3개 노선 국가계획 반영…완주~무주 20분 단축 전망 https://www.thepowernews.co.kr/view.php?ud=2026121614383397713dfcd109a8_7
 6. **고속도** (언론사 26곳)
-   - 충남 보령→대전 40분대로…고속도로 국가계획 반영 https://www.ggilbo.com/news/articleView.html?idxno=1200028
-   - "금정 구서~사하 강변대로 잇는다"…부산 대심도 고속도로 국가계획 반... http://news.lghellovision.net/news/articleView.html?idxno=566282
-   - "대전~보령 40분"··· 충남 동서 횡단 고속도로 건설 가시화 https://www.hankookilbo.com/news/article/A2026121614520001031?did=NA
-7. **연말정산** (언론사 16곳)
-   - 무주택 주말부부 월세 따로 공제…올해 연말정산 달라진 점은? https://www.kmib.co.kr/article/20261216501399
-   - 주말부부 월세, 초등생 예체능비 세액공제… 연말정산 혜택 확대 http://www.newsfc.co.kr/news/articleView.html?idxno=83228
-   - 주말부부 월세·초등 저학년 학원비도…달라진 연말정산 챙기세요 http://www.4th.kr/news/articleView.html?idxno=2124325
-8. **반영** (언론사 18곳)
-   - 충남 보령→대전 40분대로…고속도로 국가계획 반영 https://www.ggilbo.com/news/articleView.html?idxno=1200028
-   - 전북 3개 고속도, 13개 국도·국지도 국가계획 반영…12.5조 규모 https://www.news1.kr/local/jeonbuk/6389123
-   - 충북NGO "고속 철도 세종연결선 국가계획 반영 철회해야" https://www.nocutnews.co.kr/news/6622861?utm_source=naver&utm_medium=article&utm_campaign=20261216160626
-9. **금리** (언론사 17곳)
-   - 골드만삭스 달라진 전망…美 마지막 금리 인상 1월로 https://www.econovill.com/news/articleView.html?idxno=761128
-   - 저축은행 소상공인 대출 문턱 낮춘다…중 금리 대출 활성화 https://www.econovill.com/news/articleView.html?idxno=761123
-   - 플랫팜, 토스뱅크와 약국 금융지원 제휴… 금리 우대 혜택 https://new.dailypharm.com/user/news/345825?REFERER=NP
-10. **공모 1차** (언론사 7곳)
-   - 인천 문학경기장, 정부 '복합돔 건립 공모' 1차 관문 통과 https://news.ifm.kr/news/articleView.html?idxno=487479
-   - 인천시, 문학경기장 돔구장 공모 1차 통과… 최종 선정 도전 https://www.m-i.kr/news/articleView.html?idxno=2031881
-   - 인천 문학경기장, 정부 '복합형 돔구장' 공모 1차 관문 통과 https://www.ngonews.kr/news/articleView.html?idxno=246229
+   - 대전~괴산~제천 고속도로 건설 국가계획 반영…충북 동부 내륙권 관통 https://www.inews365.com/news/article.html?no=948367
+   - 3개 고속도로 11조 4000억 투자, 전북 교통 대전환 주역은 누구? https://www.jjan.kr/article/20261216500470
+   - 세종~호남 고속도로 12.7조 반영…세종 국가교통 거점으로 https://www.goodmorningcc.com/news/articleView.html?idxno=457874
+7. **반도체** (언론사 19곳)
+   - “반도체株 이상 와르르” 금융株... AI發 조정 넘어 경기침체 우려 확... https://www.mediawatch.kr/news/article.html?no=262150
+   - [증시in&put] 코스피 , 미중 반도체 협력 소식에 반등···5030선 마감 http://www.finomy.com/news/articleView.html?idxno=270205
+   - 한투운용은 방어, 한화운용은 반도체…‘SHEEP’에 담은 2027년 ETF 전략 http://www.thevaluenews.co.kr/news/view.php?idx=204471
+8. **금리** (언론사 15곳)
+   - [이슈분석] 'AA+' 여전채 금리 석달 새 내려도 내년 이자비용 느는 이유... https://www.pinpointnews.co.kr/news/articleView.html?idxno=514861
+   - ‘고성장·고 금리 시대’ 세계 경제 뉴노멀 되나. https://slownews.kr/171264
+   - "美 금리 인상 내년 1월이 마지막"…골드만삭스 새 전망 https://www.delighti.co.kr/news/articleView.html?idxno=126917
+9. **도로** (언론사 14곳)
+   - 전북 도로 망 16개 사업 확정…동부권 교통혁신 시동 https://www.newsfreezone.co.kr/news/articleView.html?idxno=724818
+   - 전주시, 6531억원 광역 도로·12조4000억원 철도 사업 국가계획안 반영 https://www.thepowernews.co.kr/view.php?ud=2026121612155097343dfcd109a8_7
+   - 전남광주 도로 망 23조 반영…60분 생활권 속도 https://www.econovill.com/news/articleView.html?idxno=761137
 
 ## 신청 마감 임박
 - 2026 연말정산 환급금 조회 기간·신청 방법 (마감 2026-12-31) https://www.bntnews.co.kr/article/view/bnt202612150248
@@ -48,33 +45,33 @@
 - 청주시, 생분해성 피복 필름 지원 사업 신청 접수 ⋯내년 1월 15일까지 (마감 2027-01-15) http://www.cctimes.kr/news/articleView.html?idxno=942312
 
 ## 최근 24시간 소식
-- [오늘의 키워드] '안전'｜12월 16일 B tv 전주뉴스 (skbroadband.com) https://news.skbroadband.com/news/articleView.html?idxno=246182
-- 남동발전, 기후리스크 대응전략 고도화…에너지전환 실행력 제고 (dailian.co.kr) https://www.dailian.co.kr/news/view/1728195/?sc=Naver
-- 사회복지사 기본급 16만원 인상…월 5만원씩 저축하면 3년 뒤 540만원 지... (dailian.co.kr) https://www.dailian.co.kr/news/view/1728194/?sc=Naver
-- 부동산 PF 부실의 연쇄효과…은행권도 안심할 수 없다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514812
-- "연말 이자 0원으로 신차 살 기회"...현대차, '그랜저·포터·싼타페' 최... (g-enews.com) https://www.g-enews.com/view.php?ud=20261216154918543531a5c2dd38_1
-- 동국대 교수들 "처우 개선·총장 선출 제도 개선" (hyunbulnews.com) https://www.hyunbulnews.com/news/articleView.html?idxno=506951
-- [마감시황] 코스피 , 장중 2%대 급락 딛고 ‘V자 반등’…4860선 찍고 5030... (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261216500962
-- 日증시, 美 AI 우려에 이틀째 하락…미중 반도체 협력에 낙폭 만회 (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=907012
-- 코스피 5039.69 마감, AI 반도체 매수세에 힘입은 상승 [포토] (etoday.co.kr) https://www.etoday.co.kr/news/view/2661819
-- LG이노텍, 반도체 기판 '조 단위' 투자로 경쟁사와 정면 승부 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761127
-- 코스피, 반도체 투톱 오름세 5,030선 상승 마감… 환율 1,350원 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=895034
-- 코스피, 외국인 순매도에도 5000선 지켜내…코스닥은 하락 [마감시황] (ekn.kr) https://www.ekn.kr/web/view.php?key=20261216029224249
-- 수주 목표 초과했지만…현대건설 주가는 왜 62% 빠졌나 (srtimes.kr) http://www.srtimes.kr/news/articleView.html?idxno=220546
-- 김교흥, 올해 국정감사 우수의원 3관왕 달성 (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044385
-- 인천 문학경기장, 정부 복합돔 건립 공모 현장평가 대상지 선정 (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044384
-- 인천 서해구, 지방자치경쟁력 전국 1위...인구·도시기반 두각 (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044381
-- 거창군, 키스트론(주)와 투자협약 체결로 미래전력산업 기업유치 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=592629
-- iM사회공헌재단, 아이들의 크리스마스 소원 이룬다 (kbmaeil.com) https://www.kbmaeil.com/article/20261216500454
-- 보성군, 내년 본예산 7505억원 역대 최대…민생 안정·미래 성장 집중 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261216010006609
-- 무주택 주말부부 월세 따로 공제…올해 연말정산 달라진 점은? (kmib.co.kr) https://www.kmib.co.kr/article/20261216501399
-- 비자 받고 일하는 외국인 노동자도… 43% “안전교육 받은 적 없다” (kmib.co.kr) https://www.kmib.co.kr/article/20261216501462
-- 中 시온교회 에즈라 진 목사, 美 랜토스 인권상 수상 (christiantoday.co.kr) https://www.christiantoday.co.kr/news/379366
-- 비아파트 공급 10년 새 85% 넘게 급감…업계·학계 "세제·금융·건축 규... (widedaily.com) https://www.widedaily.com/news/articleView.html?idxno=306536
-- 금감원, 디지털금융보안국·포용금융실 신설…부서장 22명 신규 승진 (mtn.co.kr) https://news.mtn.co.kr/article/2026121616070991841
-- 카디안운용 "AI 투자 옥석 가리기 시작…현금창출력 '주목'" (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=895032
-- 골드만삭스 달라진 전망…美 마지막 금리 인상 1월로 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761128
-- 저축은행 소상공인 대출 문턱 낮춘다…중 금리 대출 활성화 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761123
-- 플랫팜, 토스뱅크와 약국 금융지원 제휴… 금리 우대 혜택 (new.dailypharm.com) https://new.dailypharm.com/user/news/345825?REFERER=NP
-- 코스피 , 장중 4,800선까지 밀렸다 '반등'…5,000선 '사수' (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231293
-- [마감시황] 삼전·닉스 반등에 코스피 소폭 상승…5000선 사수 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5096013
+- 전북 도로 망 16개 사업 확정…동부권 교통혁신 시동 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=724818
+- 전공의 임금 현실화 시급…평균 시급 1만2716원 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=288826
+- AI 고민 깊어진 2026년...'올해의 단어'로 들여다본 AI 이슈 (ekoreanews.co.kr) https://www.ekoreanews.co.kr/news/articleView.html?idxno=89755
+- 코스피 , 0.59% 오른 5,039…소폭 상승 마감 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261216165609CHP
+- "전주~부산 2시간·대전 31분"…13조원 규모 전주 중심 교통망 국가계획... (pressian.com) https://www.pressian.com/pages/articles/2026121616224422141?utm_source=naver&utm_medium=search
+- 대치정국 속 의원 연봉은 사이좋게 ‘셀프 인상’…1억6540만원 (joongang.co.kr) https://www.joongang.co.kr/article/25488144
+- 허영, 7년연속 ‘2026년 더불어민주당 국정감사 우수의원상’ 수상 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261216501446
+- 한국 부동산 원, 공공데이터 개방·프롭테크 지원 공로로 국무총리 표창 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7199231
+- [마켓펄스] '롤러 코스피 ' 장세 끝에 5000선 사수...삼전닉스 반등 (ntoday.co.kr) https://www.ntoday.co.kr/news/articleView.html?idxno=131727
+- AI도 옥석 가린다…운용사서 본 내년 투자처는 (kbanker.co.kr) https://www.kbanker.co.kr/news/articleView.html?idxno=226694
+- 미래에셋자산운용, ‘2027년 투자전략 세미나’ 개최 (todayeconomic.com) https://www.todayeconomic.com/news/article.html?no=33302
+- 연말정산 , 초등 저학년 예체능 학원비도 15% 세액공제 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094535
+- 전국으로 뻗는 세종 행정수도 교통 대동맥 '윤곽' (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261216010005836
+- 광명·시흥·금천·관악, 신천하안신림선 신규사업 반영 촉구 (skbroadband.com) https://news.skbroadband.com/news/articleView.html?idxno=246183
+- [현장] 충남도 15개 시군, 지방정부회의서 박수현 지사에 어떤 현안 건의... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458069
+- 심평원, AI 활용 가능한 심사기준 첫 공개…17개 항목부터 (akomnews.com) https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=69337
+- 코스피 , 4860선 추락 뒤 반전···5000선 지켜 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2505214
+- [경남 24시] 경남 도로망 18개 사업 국가계획 반영…'1시간 생활권' 가시... (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=397764
+- 인천 문학경기장 복합돔 유치 '청신호'...정부 공모 1차 관문 통과 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=357700
+- [이슈분석] 'AA+' 여전채 금리 석달 새 내려도 내년 이자비용 느는 이유... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514861
+- “반도체株 이상 와르르” 금융株... AI發 조정 넘어 경기침체 우려 확... (mediawatch.kr) https://www.mediawatch.kr/news/article.html?no=262150
+- [증시in&put] 코스피 , 미중 반도체 협력 소식에 반등···5030선 마감 (finomy.com) http://www.finomy.com/news/articleView.html?idxno=270205
+- 16억 계약금 안긴 ‘키움의 오타니’ 하현승…“내년 신인왕 목표” (donga.com) https://www.donga.com/news/Sports/article/all/20261216/135211129/1
+- 수원발 KTX 연내 개통 사실상 무산…내년 2∼3월 전망 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261214010005503
+- 정현미 경기도의원, 남양주 와부지구 선교통 후입주 촉구 (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1110017
+- 대전→서해안 40분대 '꿈의 길' 튼다 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=942761
+- GTX-C 연장, 5개 도시 공동 추진…내년 1월 중앙투자심사 신청 (skbroadband.com) https://news.skbroadband.com/news/articleView.html?idxno=246180
+- 대전시 충청 메가시티 광역교통망 중심 급부상 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261216010005786
+- 대전~괴산~제천 고속도로 건설 국가계획 반영…충북 동부 내륙권 관통 (inews365.com) https://www.inews365.com/news/article.html?no=948367
+- 전남광주 보성군, 내년 역대 최대 예산 확정…기본소득에 방점 (hankyung.com) https://www.hankyung.com/article/202612163884h

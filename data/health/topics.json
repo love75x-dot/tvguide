@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:08:34.634922+09:00",
+ "updated": "2026-12-16T16:58:19.744284+09:00",
  "topics": [
   {
    "name": "독감",
@@ -44,16 +44,65 @@
    ]
   },
   {
-   "name": "혈당",
+   "name": "고혈압",
    "kind": "질환·증상",
-   "count": 35,
+   "count": 36,
    "angles": [
     "부작용",
+    "먹는 법",
     "에 좋은",
-    "효능",
-    "먹는 법"
+    "효능"
    ],
    "items": [
+    {
+     "title": "고혈압 관리 세계 최고 수준이라지만…난치성 환자 치료 선택지 넓혀야",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631964",
+     "t": "2026-12-16T16:36:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "세계가 인정한 韓 고혈압 관리…검체·영상검사 수가 인하에 ‘우려’",
+     "link": "https://www.medigatenews.com/news/2023156153",
+     "t": "2026-12-16T16:31:00+09:00",
+     "by": "medigatenews.com"
+    },
+    {
+     "title": "고혈압, 고지혈증, 당뇨병 등 만성질환, 정기검진과 생활습관 관리 중요",
+     "link": "http://www.cancerline.co.kr/html/27471.html",
+     "t": "2026-12-16T15:52:00+09:00",
+     "by": "cancerline.co.kr"
+    },
+    {
+     "title": "고혈압 관리 모범국의 이면…'선별과 집중 치료'의 과제",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424334",
+     "t": "2026-12-16T15:14:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "조기 발병 알츠하이머병, '고혈압과 상관없다'",
+     "link": "http://www.whosaeng.com/176231",
+     "t": "2026-12-16T11:20:00+09:00",
+     "by": "whosaeng.com"
+    }
+   ]
+  },
+  {
+   "name": "혈당",
+   "kind": "질환·증상",
+   "count": 36,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "혈당 관리에 특히 좋다… 단백질 풍부해서 챙겨 먹으면 좋은 '의외의 콩...",
+     "link": "https://www.wikitree.co.kr/articles/1183678",
+     "t": "2026-12-16T16:22:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "“호떡 고구마 먹고 싶은데 혈당 걱정?”…함께 먹기 좋은 ‘이 음식 ’",
      "link": "https://kormedi.com/?p=2925781",
@@ -77,55 +126,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631942",
      "t": "2026-12-16T14:26:00+09:00",
      "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "건강검진 이후 혈당 까지 관리 … 대웅 관계사 엠서클, 기업 헬스케어 시...",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650227.html",
-     "t": "2026-12-16T14:04:00+09:00",
-     "by": "biz.newdaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 34,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "고혈압, 고지혈증, 당뇨병 등 만성질환, 정기검진과 생활습관 관리 중요",
-     "link": "http://www.cancerline.co.kr/html/27471.html",
-     "t": "2026-12-16T15:52:00+09:00",
-     "by": "cancerline.co.kr"
-    },
-    {
-     "title": "고혈압 관리 모범국의 이면…'선별과 집중 치료'의 과제",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424334",
-     "t": "2026-12-16T15:14:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "조기 발병 알츠하이머병, '고혈압과 상관없다'",
-     "link": "http://www.whosaeng.com/176231",
-     "t": "2026-12-16T11:20:00+09:00",
-     "by": "whosaeng.com"
-    },
-    {
-     "title": "질병관리청, 고혈압·당뇨병 등록관리사업 개편 추진위 출범",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145594",
-     "t": "2026-12-16T09:38:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "고혈압·당뇨병 등록 관리 사업, 내년 19곳서 39곳으로 확대 추진",
-     "link": "https://www.ikunkang.com/news/articleView.html?idxno=52009",
-     "t": "2026-12-16T08:44:00+09:00",
-     "by": "ikunkang.com"
     }
    ]
   },
@@ -216,14 +216,26 @@
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 15,
+   "count": 17,
    "angles": [
     "부작용",
     "에 좋은"
    ],
    "items": [
     {
+     "title": "비타민 C, 감기 예방은 어렵고 앓는 기간만 ‘소폭 단축’… 증상 시작 ...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601358.html",
+     "t": "2026-12-16T16:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
      "title": "김기찬, 대륙까지 뚫었다...베이징 약국서 ' 감기 2026' 라이브",
+     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62274",
+     "t": "2026-12-16T15:48:00+09:00",
+     "by": "starnewsk.com"
+    },
+    {
+     "title": "이기찬, 대륙까지 뚫었다...베이징 약국서 ' 감기 2026' 라이브",
      "link": "http://www.starnewsk.com/news/articleView.html?idxno=62274",
      "t": "2026-12-16T15:48:00+09:00",
      "by": "starnewsk.com"
@@ -239,18 +251,6 @@
      "link": "https://kormedi.com/?p=2924658",
      "t": "2026-12-15T17:03:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "[메디컬 live] 감기 인 줄 알았는데 폐렴까지…겨울철 RSV 감염증 주의",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216518",
-     "t": "2026-12-15T16:42:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "\"열흘 지나면 감기 가 비염 된다\"⋯'이곳' 건강 지키면 폐렴·독감 걱정 ...",
-     "link": "http://www.inews24.com/view/2037564",
-     "t": "2026-12-15T14:30:00+09:00",
-     "by": "inews24.com"
     }
    ]
   },
@@ -297,6 +297,47 @@
    ]
   },
   {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 13,
+   "angles": [
+    "먹는 법",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "혈당 관리에 특히 좋다… 단백질 풍부해서 챙겨 먹으면 좋은 '의외의 콩...",
+     "link": "https://www.wikitree.co.kr/articles/1183678",
+     "t": "2026-12-16T16:22:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "“ 다이어트 때 먹어야” 18kg 감량 한그루 챙겨 먹는 ‘단백질 고기’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601216.html",
+     "t": "2026-12-16T11:02:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "[요즘신상] 홍삼은 통째로 갈아 넣고 액상 단백질은 요리로 변신… 겨울...",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457847",
+     "t": "2026-12-16T00:26:00+09:00",
+     "by": "newscj.com"
+    },
+    {
+     "title": "매일 아침 ‘달걀’ 먹었다가 병원행…단백질 식단, 이런 사람들은 특히...",
+     "link": "https://www.sedaily.com/article/20127139?ref=naver",
+     "t": "2026-12-15T20:26:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "남양유업, 커피 이어 찐빵·수프까지…단백질 음료 활용 범위 넓혀",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216456",
+     "t": "2026-12-15T16:42:00+09:00",
+     "by": "thefirstmedia.net"
+    }
+   ]
+  },
+  {
    "name": "우유",
    "kind": "식품·제철",
    "count": 13,
@@ -335,47 +376,6 @@
      "link": "https://kormedi.com/?p=2922752",
      "t": "2026-12-16T09:02:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 12,
-   "angles": [
-    "효능",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "“ 다이어트 때 먹어야” 18kg 감량 한그루 챙겨 먹는 ‘단백질 고기’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601216.html",
-     "t": "2026-12-16T11:02:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "[요즘신상] 홍삼은 통째로 갈아 넣고 액상 단백질은 요리로 변신… 겨울...",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457847",
-     "t": "2026-12-16T00:26:00+09:00",
-     "by": "newscj.com"
-    },
-    {
-     "title": "매일 아침 ‘달걀’ 먹었다가 병원행…단백질 식단, 이런 사람들은 특히...",
-     "link": "https://www.sedaily.com/article/20127139?ref=naver",
-     "t": "2026-12-15T20:26:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "남양유업, 커피 이어 찐빵·수프까지…단백질 음료 활용 범위 넓혀",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216456",
-     "t": "2026-12-15T16:42:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "겨울 간식도 단백질 시대…남양유업, 찐빵·수프에 영양 더한다",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065597768235115",
-     "t": "2026-12-15T16:26:00+09:00",
-     "by": "megaeconomy.co.kr"
     }
    ]
   },
@@ -498,6 +498,44 @@
    ]
   },
   {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 8,
+   "angles": [],
+   "items": [
+    {
+     "title": "건강 프로 끝나자마자 홈쇼핑서 '유산균·콜라겐' 판매…7월 한 달간 10...",
+     "link": "http://www.foodnews.co.kr/news/articleView.html?idxno=121453",
+     "t": "2026-12-16T16:44:00+09:00",
+     "by": "foodnews.co.kr"
+    },
+    {
+     "title": "50년 유산균 기술 축적 … 먹고 바르는 스킨케어",
+     "link": "https://www.mk.co.kr/article/12235680",
+     "t": "2026-12-16T16:09:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "웰링잇, CJ온스타일 '브티나는 생활'서 신제품 '노르딕 유산균 3' 선봬",
+     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=36987",
+     "t": "2026-12-16T08:00:00+09:00",
+     "by": "biotimes.co.kr"
+    },
+    {
+     "title": "웰링잇, 12월 16일 CJ온스타일 모바일 라이브 첫 론칭…'노르딕 유산균...",
+     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251703",
+     "t": "2026-12-16T08:00:00+09:00",
+     "by": "sisunnews.co.kr"
+    },
+    {
+     "title": "유산균은 화장품으로, 콩은 피부 재생 원료로…K뷰티 뛰어든 식품업계",
+     "link": "https://www.donga.com/news/Economy/article/all/20261214/135197084/1",
+     "t": "2026-12-14T16:41:00+09:00",
+     "by": "donga.com"
+    }
+   ]
+  },
+  {
    "name": "대장암",
    "kind": "질환·증상",
    "count": 7,
@@ -538,40 +576,83 @@
    ]
   },
   {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 7,
-   "angles": [],
+   "name": "노로바이러스",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
    "items": [
     {
-     "title": "50년 유산균 기술 축적 … 먹고 바르는 스킨케어",
-     "link": "https://www.mk.co.kr/article/12235680",
-     "t": "2026-12-16T16:09:00+09:00",
-     "by": "mk.co.kr"
+     "title": "완주군, 겨울철 노로바이러스 감염 주의보…급식소·음식점 위생점검 강...",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=2026121612112531463dfcd109a8_7",
+     "t": "2026-12-16T16:52:00+09:00",
+     "by": "thepowernews.co.kr"
     },
     {
-     "title": "웰링잇, CJ온스타일 '브티나는 생활'서 신제품 '노르딕 유산균 3' 선봬",
-     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=36987",
-     "t": "2026-12-16T08:00:00+09:00",
-     "by": "biotimes.co.kr"
+     "title": "[매일건강] 추워도 안심 못 해…노로바이러스 주의보",
+     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071737",
+     "t": "2026-12-16T16:20:00+09:00",
+     "by": "iusm.co.kr"
     },
     {
-     "title": "웰링잇, 12월 16일 CJ온스타일 모바일 라이브 첫 론칭…'노르딕 유산균...",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251703",
-     "t": "2026-12-16T08:00:00+09:00",
-     "by": "sisunnews.co.kr"
+     "title": "완주군, 겨울철 노로바이러스 식중독 예방 총력",
+     "link": "http://www.jeollailbo.com/news/articleView.html?idxno=820003",
+     "t": "2026-12-16T14:16:00+09:00",
+     "by": "jeollailbo.com"
     },
     {
-     "title": "유산균은 화장품으로, 콩은 피부 재생 원료로…K뷰티 뛰어든 식품업계",
-     "link": "https://www.donga.com/news/Economy/article/all/20261214/135197084/1",
-     "t": "2026-12-14T16:41:00+09:00",
-     "by": "donga.com"
+     "title": "완주군, 겨울철 노로바이러스 확산 주의보…예방수칙 강화",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724733",
+     "t": "2026-12-16T12:58:00+09:00",
+     "by": "newsfreezone.co.kr"
     },
     {
-     "title": "쎌바이오텍, 국제 식품 안전 인증 'FSSC 22000' 획득…글로벌 유산균 시장...",
-     "link": "https://www.ajunews.com/view/20261214135207875",
-     "t": "2026-12-14T15:04:00+09:00",
-     "by": "ajunews.com"
+     "title": "완주군, 겨울철 노로바이러스 주의 당부…급식소·음식점 위생 점검 강...",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97836",
+     "t": "2026-12-16T12:42:00+09:00",
+     "by": "thefairnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "“고기 대신 ‘이 음식’ 자주 먹었더니?”…콜레스테롤 관리에 유리하...",
+     "link": "https://kormedi.com/?p=2925725",
+     "t": "2026-12-16T16:56:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "“콜레스테롤 관리에 좋아” 이은지 즐긴 ‘제철 방어회’… 오메가3 풍...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601137.html",
+     "t": "2026-12-16T11:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "붉은 고기 섭취 줄이면 체중· 혈당 ·콜레스테롤 개선",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631588",
+     "t": "2026-12-15T16:22:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "고지혈증 걱정 된다면?…음식에 ‘이 향신료’ 넣으면 콜레스테롤 관리...",
+     "link": "https://kormedi.com/?p=2924394",
+     "t": "2026-12-15T10:05:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "30년 전부터 신호 온다… 심근경색·뇌졸중 막는 ‘혈압·콜레스테롤’...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401808.html",
+     "t": "2026-12-14T16:01:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   },
@@ -698,46 +779,6 @@
    ]
   },
   {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "“콜레스테롤 관리에 좋아” 이은지 즐긴 ‘제철 방어회’… 오메가3 풍...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601137.html",
-     "t": "2026-12-16T11:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "붉은 고기 섭취 줄이면 체중· 혈당 ·콜레스테롤 개선",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631588",
-     "t": "2026-12-15T16:22:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "고지혈증 걱정 된다면?…음식에 ‘이 향신료’ 넣으면 콜레스테롤 관리...",
-     "link": "https://kormedi.com/?p=2924394",
-     "t": "2026-12-15T10:05:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "30년 전부터 신호 온다… 심근경색·뇌졸중 막는 ‘혈압·콜레스테롤’...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401808.html",
-     "t": "2026-12-14T16:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "커피에 설탕도 시럽도 안 넣었는데… 콜레스테롤 수치 높일 수 있는 '의...",
-     "link": "https://www.wikitree.co.kr/articles/1181995",
-     "t": "2026-12-14T09:30:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
    "name": "탈모",
    "kind": "질환·증상",
    "count": 5,
@@ -774,41 +815,6 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=01787606645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-14T10:02:00+09:00",
      "by": "edaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "노로바이러스",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "완주군, 겨울철 노로바이러스 식중독 예방 총력",
-     "link": "http://www.jeollailbo.com/news/articleView.html?idxno=820003",
-     "t": "2026-12-16T14:16:00+09:00",
-     "by": "jeollailbo.com"
-    },
-    {
-     "title": "완주군, 겨울철 노로바이러스 확산 주의보…예방수칙 강화",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724733",
-     "t": "2026-12-16T12:58:00+09:00",
-     "by": "newsfreezone.co.kr"
-    },
-    {
-     "title": "완주군, 겨울철 노로바이러스 주의 당부…급식소·음식점 위생 점검 강...",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97836",
-     "t": "2026-12-16T12:42:00+09:00",
-     "by": "thefairnews.co.kr"
-    },
-    {
-     "title": "[ 건강 정보] 노로바이러스, 손 소독제보다 '비누 손 씻기'로 예방",
-     "link": "http://www.doctorstimes.com/news/articleView.html?idxno=241581",
-     "t": "2026-12-15T14:08:00+09:00",
-     "by": "doctorstimes.com"
     }
    ]
   },
@@ -878,34 +884,6 @@
      "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044060",
      "t": "2026-12-14T19:00:00+09:00",
      "by": "kihoilbo.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 3,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "“걷기도 힘들었는데, 48kg 감량” 50대 남성, 비결로 꼽은 ‘혈당 푸드...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401832.html",
-     "t": "2026-12-14T19:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "‘갱단의 나라’ 엘살바도르의 대변신…’부켈레 효과 ’로 이제는 걷기 ...",
-     "link": "https://www.chosun.com/international/international_general/2026/12/14/KC65NV4JDVHR5PHVKGSEGMB5XU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-14T14:27:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "\"만보 걷기? 집에서 '이것' 2분만 하라\"…의사가 말하는 노화 방지법",
-     "link": "https://www.newsis.com/view/NISX20261213_0003906871",
-     "t": "2026-12-13T16:28:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
@@ -1072,6 +1050,28 @@
      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142165",
      "t": "2026-12-14T10:22:00+09:00",
      "by": "e-science.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 2,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "“걷기도 힘들었는데, 48kg 감량” 50대 남성, 비결로 꼽은 ‘혈당 푸드...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401832.html",
+     "t": "2026-12-14T19:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "‘갱단의 나라’ 엘살바도르의 대변신…’부켈레 효과 ’로 이제는 걷기 ...",
+     "link": "https://www.chosun.com/international/international_general/2026/12/14/KC65NV4JDVHR5PHVKGSEGMB5XU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-14T14:27:00+09:00",
+     "by": "chosun.com"
     }
    ]
   },

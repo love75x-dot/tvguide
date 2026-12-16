@@ -1,14 +1,20 @@
 {
- "updated": "2026-12-16T16:08:34.634922+09:00",
+ "updated": "2026-12-16T16:58:19.744284+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 317,
+   "count": 314,
    "angles": [
     "주의"
    ],
    "items": [
+    {
+     "title": "‘국산 김치종균’으로 담근 김치…세계김치硏, 김장 김치 1.9톤 전달",
+     "link": "https://biz.heraldcorp.com/article/10971660?ref=naver",
+     "t": "2026-12-16T16:37:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
     {
      "title": "‘한국인의 밥상’, 법주사 김장 울력..오신채·젓갈 없는 사찰 김치 비...",
      "link": "http://www.breaknews.com/1260763",
@@ -32,25 +38,31 @@
      "link": "http://www.ikld.kr/news/articleView.html?idxno=345998",
      "t": "2026-12-16T15:06:00+09:00",
      "by": "ikld.kr"
-    },
-    {
-     "title": "낭산농협, 김장 김치 400포기로 이웃사랑 나눔",
-     "link": "https://www.domin.co.kr/news/articleView.html?idxno=1579052",
-     "t": "2026-12-16T14:56:00+09:00",
-     "by": "domin.co.kr"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 98,
+   "count": 99,
    "angles": [
     "절약",
     "주의",
     "추천"
    ],
    "items": [
+    {
+     "title": "시몬스, 이천 난방 취약계층에 연탄 1000장 전달…'따뜻한' 지역 상생",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103345",
+     "t": "2026-12-16T16:56:00+09:00",
+     "by": "newsian.co.kr"
+    },
+    {
+     "title": "[ESG] 영풍 석포제련소, 난방 취약계층에 연탄 1만5000장 지원",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571514",
+     "t": "2026-12-16T16:30:00+09:00",
+     "by": "joongangenews.com"
+    },
     {
      "title": "영풍 석포제련소, 난방 취약계층에 연탄 1만5000장 지원",
      "link": "https://www.g-enews.com/view.php?ud=202612161606344492112616b072_1",
@@ -68,29 +80,23 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=423432",
      "t": "2026-12-16T14:58:00+09:00",
      "by": "vegannews.co.kr"
-    },
-    {
-     "title": "시몬스 임직원 봉사단, 이천시 난방 취약계층에 연탄 1000장 전달",
-     "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=770639",
-     "t": "2026-12-16T14:56:00+09:00",
-     "by": "consumernews.co.kr"
-    },
-    {
-     "title": "시몬스, 연말 맞아 이천 지역 난방 취약계층에 연탄 1000장 전달",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322249",
-     "t": "2026-12-16T14:54:00+09:00",
-     "by": "wolyo.co.kr"
     }
    ]
   },
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 30,
+   "count": 31,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "경남도, 과수단지 전기요금 개선 건의…“양곡 생산시설 수준으로”",
+     "link": "https://www.seoul.co.kr/news/publicnews/local_govern/2026/12/16/20261216500238?wlog_tag3=naver",
+     "t": "2026-12-16T16:15:00+09:00",
+     "by": "seoul.co.kr"
+    },
     {
      "title": "전기차 사용후 배터리로 가정 전기요금 절반 줄인다… 제주, 가정용 ESS...",
      "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91632",
@@ -114,12 +120,6 @@
      "link": "http://www.newstown.co.kr/news/articleView.html?idxno=725675",
      "t": "2026-12-15T18:34:00+09:00",
      "by": "newstown.co.kr"
-    },
-    {
-     "title": "경기도교육청, 학교 전기요금 줄인다…연간 17억원 절감 추진",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=923812",
-     "t": "2026-12-15T17:02:00+09:00",
-     "by": "kgnews.co.kr"
     }
    ]
   },
@@ -323,6 +323,46 @@
    ]
   },
   {
+   "name": "곰팡이",
+   "kind": "청소·세탁",
+   "count": 5,
+   "angles": [
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "털 곰팡이 독소에 손상되는 호중구…면역세포 보호하자 동물 생존율 개선",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631969",
+     "t": "2026-12-16T16:42:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "\"한 달 만에 곰팡이 \"…'친환경' 대나무칫솔, 우리 아이 입에 괜찮을까",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69579",
+     "t": "2026-12-16T09:00:00+09:00",
+     "by": "newsroad.co.kr"
+    },
+    {
+     "title": "도려내고 먹는다? 곰팡이 피면 통째로 버려야 할 식재료",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294221&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "t": "2026-12-15T09:21:00+09:00",
+     "by": "ohmynews.com"
+    },
+    {
+     "title": "잦은 비에 딸기 잿빛 곰팡이 병·꽃 곰팡이 병 주의… 하우스 습도 관리 중...",
+     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72598",
+     "t": "2026-12-14T19:48:00+09:00",
+     "by": "youngnong.co.kr"
+    },
+    {
+     "title": "곰팡이 에 녹까지⋯발길 돌린 키즈 풀빌라 이용객",
+     "link": "https://www.ilyosisa.co.kr/news/article.html?no=259569",
+     "t": "2026-12-14T13:24:00+09:00",
+     "by": "ilyosisa.co.kr"
+    }
+   ]
+  },
+  {
    "name": "인테리어",
    "kind": "인테리어·가구",
    "count": 5,
@@ -433,36 +473,66 @@
    ]
   },
   {
-   "name": "곰팡이",
-   "kind": "청소·세탁",
+   "name": "생활용품",
+   "kind": "주방·생활용품",
    "count": 4,
-   "angles": [
-    "주의"
-   ],
+   "angles": [],
    "items": [
     {
-     "title": "\"한 달 만에 곰팡이 \"…'친환경' 대나무칫솔, 우리 아이 입에 괜찮을까",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69579",
-     "t": "2026-12-16T09:00:00+09:00",
-     "by": "newsroad.co.kr"
+     "title": "스웨덴 생활용품 시장, 1인 가구와 미니멀 라이프스타일 공략해야",
+     "link": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=180&CONTENTS_NO=1&bbsGbn=243&bbsSn=243&pNttSn=245660",
+     "t": "2026-12-16T16:10:00+09:00",
+     "by": "dream.kotra.or.kr"
     },
     {
-     "title": "도려내고 먹는다? 곰팡이 피면 통째로 버려야 할 식재료",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294221&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "t": "2026-12-15T09:21:00+09:00",
-     "by": "ohmynews.com"
+     "title": "생활용품 도 취향따라 픽 … 유한킴벌리, 크리넥스 소비 저변 확대",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650079.html",
+     "t": "2026-12-16T09:44:00+09:00",
+     "by": "biz.newdaily.co.kr"
     },
     {
-     "title": "잦은 비에 딸기 잿빛 곰팡이 병·꽃 곰팡이 병 주의… 하우스 습도 관리 중...",
-     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72598",
-     "t": "2026-12-14T19:48:00+09:00",
-     "by": "youngnong.co.kr"
+     "title": "충북경제포럼, 청주 새생명지원센터에사랑의 반찬·생활용품 전달",
+     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=878642",
+     "t": "2026-12-15T17:18:00+09:00",
+     "by": "dynews.co.kr"
     },
     {
-     "title": "곰팡이 에 녹까지⋯발길 돌린 키즈 풀빌라 이용객",
-     "link": "https://www.ilyosisa.co.kr/news/article.html?no=259569",
-     "t": "2026-12-14T13:24:00+09:00",
-     "by": "ilyosisa.co.kr"
+     "title": "생활용품 도 취향의 시대···오호이(ohoy), 디자인·실용성 갖춘 신제품 ...",
+     "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57471",
+     "t": "2026-12-15T09:58:00+09:00",
+     "by": "enetnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "식탁",
+   "kind": "인테리어·가구",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "신세계백화점 강남점, 주방 ·식탁 용품 브랜드 팝업스토어 운영",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125311",
+     "t": "2026-12-16T16:36:00+09:00",
+     "by": "bbsi.co.kr"
+    },
+    {
+     "title": "신세계百, 헤리터·토우메이 팝업... 주방 ·식탁 용품 눈길",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=790274",
+     "t": "2026-12-16T15:30:00+09:00",
+     "by": "slist.kr"
+    },
+    {
+     "title": "신세계백화점, 강남점 주방 ·식탁 용품 팝업…연말 선물 수요 공략",
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142706",
+     "t": "2026-12-16T11:32:00+09:00",
+     "by": "newslock.co.kr"
+    },
+    {
+     "title": "집에서 담그던 김치가 세계인 식탁에…대상 '종가' 40년 도전기",
+     "link": "https://www.dailian.co.kr/news/view/1727055/?sc=Naver",
+     "t": "2026-12-15T07:44:00+09:00",
+     "by": "dailian.co.kr"
     }
    ]
   },
@@ -519,32 +589,6 @@
    ]
   },
   {
-   "name": "생활용품",
-   "kind": "주방·생활용품",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "생활용품 도 취향따라 픽 … 유한킴벌리, 크리넥스 소비 저변 확대",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650079.html",
-     "t": "2026-12-16T09:44:00+09:00",
-     "by": "biz.newdaily.co.kr"
-    },
-    {
-     "title": "충북경제포럼, 청주 새생명지원센터에사랑의 반찬·생활용품 전달",
-     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=878642",
-     "t": "2026-12-15T17:18:00+09:00",
-     "by": "dynews.co.kr"
-    },
-    {
-     "title": "생활용품 도 취향의 시대···오호이(ohoy), 디자인·실용성 갖춘 신제품 ...",
-     "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57471",
-     "t": "2026-12-15T09:58:00+09:00",
-     "by": "enetnews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "세제",
    "kind": "청소·세탁",
    "count": 3,
@@ -573,58 +617,6 @@
    ]
   },
   {
-   "name": "식탁",
-   "kind": "인테리어·가구",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "신세계百, 헤리터·토우메이 팝업... 주방 ·식탁 용품 눈길",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=790274",
-     "t": "2026-12-16T15:30:00+09:00",
-     "by": "slist.kr"
-    },
-    {
-     "title": "신세계백화점, 강남점 주방 ·식탁 용품 팝업…연말 선물 수요 공략",
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142706",
-     "t": "2026-12-16T11:32:00+09:00",
-     "by": "newslock.co.kr"
-    },
-    {
-     "title": "집에서 담그던 김치가 세계인 식탁에…대상 '종가' 40년 도전기",
-     "link": "https://www.dailian.co.kr/news/view/1727055/?sc=Naver",
-     "t": "2026-12-15T07:44:00+09:00",
-     "by": "dailian.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "정리",
-   "kind": "정리·수납",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "“물건 버려야 웰빙 수준 오른다” 집 정리 는 12월이 적기",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121502703.html",
-     "t": "2026-12-16T09:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "알바생 엄지원, 박보검 친누나처럼 냉장고 정리 까지 “엄블리시네” (보...",
-     "link": "https://www.newsen.com/news_view.php?uid=202612140720451710",
-     "t": "2026-12-14T07:31:00+09:00",
-     "by": "newsen.com"
-    },
-    {
-     "title": "도봉구 ‘나는야 정리 왕’ 옷장·주방 수납 배운다",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=421598",
-     "t": "2026-12-13T16:32:00+09:00",
-     "by": "vegannews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "할인",
    "kind": "생활비·절약",
    "count": 3,
@@ -649,6 +641,28 @@
      "link": "http://www.beyondpost.co.kr/view.php?ud=20261216091155373546a9e4dd7f_30",
      "t": "2026-12-16T09:14:00+09:00",
      "by": "beyondpost.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "난방비",
+   "kind": "생활비·절약",
+   "count": 2,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "한전KDN, 지역아동센터 24곳 난방비 지원…청년 자립 돕는다",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514857",
+     "t": "2026-12-16T16:18:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
+    {
+     "title": "[위키꿀팁] 보일러 '외출' 누르기 전 설명서를 펼쳐 보세요… 난방비 가 ...",
+     "link": "https://www.wikitree.co.kr/articles/1182881",
+     "t": "2026-12-13T20:40:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -695,22 +709,22 @@
    ]
   },
   {
-   "name": "수납",
+   "name": "정리",
    "kind": "정리·수납",
    "count": 2,
    "angles": [],
    "items": [
     {
-     "title": "브랜든, 겨울 여행·수납 수요 겨냥 연말 기획전",
-     "link": "http://www.ktnews.com/news/articleView.html?idxno=150897",
-     "t": "2026-12-14T11:34:00+09:00",
-     "by": "ktnews.com"
+     "title": "“물건 버려야 웰빙 수준 오른다” 집 정리 는 12월이 적기",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121502703.html",
+     "t": "2026-12-16T09:31:00+09:00",
+     "by": "health.chosun.com"
     },
     {
-     "title": "도봉구 ‘나는야 정리 왕’ 옷장·주방 수납 배운다",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=421598",
-     "t": "2026-12-13T16:32:00+09:00",
-     "by": "vegannews.co.kr"
+     "title": "알바생 엄지원, 박보검 친누나처럼 냉장고 정리 까지 “엄블리시네” (보...",
+     "link": "https://www.newsen.com/news_view.php?uid=202612140720451710",
+     "t": "2026-12-14T07:31:00+09:00",
+     "by": "newsen.com"
     }
    ]
   },
@@ -731,22 +745,6 @@
      "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32790",
      "t": "2026-12-15T15:52:00+09:00",
      "by": "thebilliards.kr"
-    }
-   ]
-  },
-  {
-   "name": "난방비",
-   "kind": "생활비·절약",
-   "count": 1,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "[위키꿀팁] 보일러 '외출' 누르기 전 설명서를 펼쳐 보세요… 난방비 가 ...",
-     "link": "https://www.wikitree.co.kr/articles/1182881",
-     "t": "2026-12-13T20:40:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -835,6 +833,20 @@
      "link": "https://www.wikitree.co.kr/articles/1183389",
      "t": "2026-12-15T12:44:00+09:00",
      "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "미세먼지",
+   "kind": "계절 살림",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "용인특례시, 내년 3월까지 미세먼지 집중 관리···시민 건강 보호 강화",
+     "link": "https://www.kmaeil.com/news/articleView.html?idxno=662019",
+     "t": "2026-12-14T11:20:00+09:00",
+     "by": "kmaeil.com"
     }
    ]
   }

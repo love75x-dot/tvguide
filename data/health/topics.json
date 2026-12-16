@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T18:10:50.271743+09:00",
+ "updated": "2026-12-16T19:08:36.283120+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 43,
+   "count": 39,
    "angles": [
     "에 좋은",
     "부작용",
@@ -44,9 +44,52 @@
    ]
   },
   {
-   "name": "고혈압",
+   "name": "혈당",
    "kind": "질환·증상",
    "count": 37,
+   "angles": [
+    "부작용",
+    "효능",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "\"고구마, 삶아 먹을까 구워 먹을까?\"…혈당 차이와 고구마 효능 5가지",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71428",
+     "t": "2026-12-16T19:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "혈당 이 높으면 왜 근육과 관절이 아플까?",
+     "link": "https://www.kbmaeil.com/article/20261215500605",
+     "t": "2026-12-16T17:50:00+09:00",
+     "by": "kbmaeil.com"
+    },
+    {
+     "title": "김호진 서울시의원, 당뇨병 학생 시험 불이익 개선 추진… 혈당 측정기 지...",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202612161727519763de3f0aa1be_7",
+     "t": "2026-12-16T17:30:00+09:00",
+     "by": "thepowernews.co.kr"
+    },
+    {
+     "title": "혈당 관리에 특히 좋다… 단백질 풍부해서 챙겨 먹으면 좋은 '의외의 콩...",
+     "link": "https://www.wikitree.co.kr/articles/1183678",
+     "t": "2026-12-16T16:22:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "“호떡 고구마 먹고 싶은데 혈당 걱정?”…함께 먹기 좋은 ‘이 음식 ’",
+     "link": "https://kormedi.com/?p=2925781",
+     "t": "2026-12-16T16:09:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 36,
    "angles": [
     "부작용",
     "먹는 법",
@@ -83,49 +126,6 @@
      "link": "https://www.medipana.com/news/articleView.html?idxno=424334",
      "t": "2026-12-16T15:14:00+09:00",
      "by": "medipana.com"
-    }
-   ]
-  },
-  {
-   "name": "혈당",
-   "kind": "질환·증상",
-   "count": 36,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "혈당 이 높으면 왜 근육과 관절이 아플까?",
-     "link": "https://www.kbmaeil.com/article/20261215500605",
-     "t": "2026-12-16T17:50:00+09:00",
-     "by": "kbmaeil.com"
-    },
-    {
-     "title": "김호진 서울시의원, 당뇨병 학생 시험 불이익 개선 추진… 혈당 측정기 지...",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612161727519763de3f0aa1be_7",
-     "t": "2026-12-16T17:30:00+09:00",
-     "by": "thepowernews.co.kr"
-    },
-    {
-     "title": "혈당 관리에 특히 좋다… 단백질 풍부해서 챙겨 먹으면 좋은 '의외의 콩...",
-     "link": "https://www.wikitree.co.kr/articles/1183678",
-     "t": "2026-12-16T16:22:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "“호떡 고구마 먹고 싶은데 혈당 걱정?”…함께 먹기 좋은 ‘이 음식 ’",
-     "link": "https://kormedi.com/?p=2925781",
-     "t": "2026-12-16T16:09:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "엠서클 '웰다', 한국가스기술공사 혈당 관리 완주율 96.8%…위험군 66.7%...",
-     "link": "https://www.etnews.com/20261216000354",
-     "t": "2026-12-16T15:37:00+09:00",
-     "by": "etnews.com"
     }
    ]
   },
@@ -456,46 +456,6 @@
    ]
   },
   {
-   "name": "허리디스크",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "자생한방병원, 초음파 유도 약침으로 허리디스크 비수술 치료 가능성 넓...",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065563941171449",
-     "t": "2026-12-16T07:02:00+09:00",
-     "by": "megaeconomy.co.kr"
-    },
-    {
-     "title": "자생한방병원, 초음파 유도 약침 활용한 허리디스크 치료 사례 국제학술...",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216537",
-     "t": "2026-12-15T17:48:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "[건강 칼럼] 허리디스크, 허리 통증보다 다리 저림이 심하다면?",
-     "link": "https://idsn.co.kr/news/view/1065585236391168",
-     "t": "2026-12-15T16:08:00+09:00",
-     "by": "idsn.co.kr"
-    },
-    {
-     "title": "자생한방병원, 족하수 동반 허리디스크 약침 치료 증례 발표",
-     "link": "https://www.kpinews.kr/newsView/1065592151140015",
-     "t": "2026-12-15T15:05:00+09:00",
-     "by": "kpinews.kr"
-    },
-    {
-     "title": "자생한방병원, 족하수 동반 허리디스크 치료 새 가능성 확인",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894100",
-     "t": "2026-12-15T14:06:00+09:00",
-     "by": "hansbiz.co.kr"
-    }
-   ]
-  },
-  {
    "name": "당뇨",
    "kind": "질환·증상",
    "count": 8,
@@ -577,6 +537,46 @@
    ]
   },
   {
+   "name": "허리디스크",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "자생한방병원, 초음파 유도 약침 활용한 허리디스크 치료 사례 국제학술...",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216537",
+     "t": "2026-12-15T17:48:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "[건강 칼럼] 허리디스크, 허리 통증보다 다리 저림이 심하다면?",
+     "link": "https://idsn.co.kr/news/view/1065585236391168",
+     "t": "2026-12-15T16:08:00+09:00",
+     "by": "idsn.co.kr"
+    },
+    {
+     "title": "자생한방병원, 족하수 동반 허리디스크 약침 치료 증례 발표",
+     "link": "https://www.kpinews.kr/newsView/1065592151140015",
+     "t": "2026-12-15T15:05:00+09:00",
+     "by": "kpinews.kr"
+    },
+    {
+     "title": "자생한방병원, 족하수 동반 허리디스크 치료 새 가능성 확인",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894100",
+     "t": "2026-12-15T14:06:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
+    {
+     "title": "자생한방병원, 초음파 유도 약침 치료 급성 허리디스크 증례 발표",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124856",
+     "t": "2026-12-15T12:42:00+09:00",
+     "by": "bbsi.co.kr"
+    }
+   ]
+  },
+  {
    "name": "견과류",
    "kind": "식품·제철",
    "count": 7,
@@ -621,12 +621,18 @@
   {
    "name": "노로바이러스",
    "kind": "질환·증상",
-   "count": 6,
+   "count": 7,
    "angles": [
-    "부작용",
-    "에 좋은"
+    "에 좋은",
+    "부작용"
    ],
    "items": [
+    {
+     "title": "완주군, 겨울철 식중독 주범 ‘노로바이러스’ 예방 총력",
+     "link": "https://sjbnews.com/news/news.php?number=895564",
+     "t": "2026-12-16T18:39:00+09:00",
+     "by": "sjbnews.com"
+    },
     {
      "title": "완주군, 겨울철 노로바이러스 감염 주의보…급식소·음식점 위생점검 강...",
      "link": "https://www.thepowernews.co.kr/view.php?ud=2026121612112531463dfcd109a8_7",
@@ -650,12 +656,6 @@
      "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724733",
      "t": "2026-12-16T12:58:00+09:00",
      "by": "newsfreezone.co.kr"
-    },
-    {
-     "title": "완주군, 겨울철 노로바이러스 주의 당부…급식소·음식점 위생 점검 강...",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97836",
-     "t": "2026-12-16T12:42:00+09:00",
-     "by": "thefairnews.co.kr"
     }
    ]
   },
@@ -849,6 +849,35 @@
    ]
   },
   {
+   "name": "고구마",
+   "kind": "식품·제철",
+   "count": 3,
+   "angles": [
+    "효능",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "\"고구마, 삶아 먹을까 구워 먹을까?\"…혈당 차이와 고구마 효능 5가지",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71428",
+     "t": "2026-12-16T19:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "“호떡 고구마 먹고 싶은데 혈당 걱정?”…함께 먹기 좋은 ‘이 음식 ’",
+     "link": "https://kormedi.com/?p=2925781",
+     "t": "2026-12-16T16:09:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "고구마, 다이어트 뿐 아니라 고혈압·지방간도 예방효과",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612141212055587",
+     "t": "2026-12-14T12:12:00+09:00",
+     "by": "ytn.co.kr"
+    }
+   ]
+  },
+  {
    "name": "관절염",
    "kind": "질환·증상",
    "count": 3,
@@ -1008,29 +1037,6 @@
      "link": "https://www.chosun.com/international/international_general/2026/12/14/KC65NV4JDVHR5PHVKGSEGMB5XU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
      "t": "2026-12-14T14:27:00+09:00",
      "by": "chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "고구마",
-   "kind": "식품·제철",
-   "count": 2,
-   "angles": [
-    "효능",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "“호떡 고구마 먹고 싶은데 혈당 걱정?”…함께 먹기 좋은 ‘이 음식 ’",
-     "link": "https://kormedi.com/?p=2925781",
-     "t": "2026-12-16T16:09:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "고구마, 다이어트 뿐 아니라 고혈압·지방간도 예방효과",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612141212055587",
-     "t": "2026-12-14T12:12:00+09:00",
-     "by": "ytn.co.kr"
     }
    ]
   },

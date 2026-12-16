@@ -1,11 +1,11 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-17 00:08 (한국 시간)
+갱신: 2026-12-17 01:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 39건) · 많이 다룬 방향: 부작용, 효능, 먹는 법, 에 좋은
-- **독감** (질환·증상, 기사 37건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **독감** (질환·증상, 기사 38건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **고혈압** (질환·증상, 기사 36건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **유방암** (질환·증상, 기사 20건) · 많이 다룬 방향: 부작용, 에 좋은
-- **감기** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 에 좋은
+- **감기** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 에 좋은
 - **치매** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
 - **다이어트** (운동·생활, 기사 13건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
 - **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법, 효능
@@ -18,6 +18,15 @@
 - **노로바이러스** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- 두 손바닥 맞대보세요… ‘당뇨병’ 드러나는 의외의 1초 동작 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601974.html
+- 오픈AI 재단, 결핵·신생아 사망 연구에 2억 달러 지원 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=852392
+- 김설향 교수의 건강 하게 오래 살기 (koreatimes.com) https://www.koreatimes.com/article/11635605?utm_source=naver
+- [건강꿀팁] 감기와 ' 독감 '의 차이· 증상 비교, 겨울철 병원에 가야 할 때... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183897
+- 김호진 서울시의회 교육위원장, 당뇨병 학생 시험 응시환경 개선 토론회... (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=408175
+- 주말에 몰아서 하기… 운동은 ‘OK’, 잠은 ‘NO’ (chosun.com) https://www.chosun.com/medical/2026/12/17/VMNXS3FZTBCS5NIGJH6BBHW6AA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- [Dr.이은봉의 의학 연구 다이제스트] ‘마운자로’ 맞을 땐 근력 운동 해... (chosun.com) https://www.chosun.com/medical/2026/12/17/UE5RQHPKPFBHRLAESBBEY2ITVQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 정보 출처 확인하고 식품 포장지 성분표 읽기… 건강정보 문해력이 건강... (chosun.com) https://www.chosun.com/medical/2026/12/17/5LV7XURRMZCL7HLVOOBH5ILTGQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 운동 과하면 오히려 몸 더 늙는다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601831.html
 - 태백시, 독감 환자 급증에 65세 이상 노인 등 무료 예방접종 당부 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261216500632
 - 핫팩 쥐고 마라톤 뛴 오윤아 아들…"심혈관질환 위험 낮추고 우울감도 ... (newsis.com) https://www.newsis.com/view/NISX20261216_0003911755
 - 온병원 "소파에서 깜빡 잠들었다가…체온 떨어지고 척추 건강 위협" (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=91665
@@ -39,12 +48,3 @@
 - "원도심 주민 건강 지킬 새 거점 문 연다"… 손훈모 순천시장, '원도심건... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155527
 - 차의학연구원, 세포·유전자치료제 글로벌 상용화 전략 수립 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612162035566839204ead0791_12
 - 평창 그린바이오 농공단지 탄력, 강원특별법 효과 (mbceg.co.kr) https://www.mbceg.co.kr/post/143023
-- 아침 걷기 vs 저녁 걷기, 혈당 관리엔 언제가 더 나을까? (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=581986&class=27&grp=
-- 눈 치우다 쓰러진다? 삽질이 심장에 위험한 이유 (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=581984&class=27&grp=
-- 운동 후 사우나, 나쁜 콜레스테롤 더 줄인다… '이 경우'엔 금물 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71332
-- 독감 입원 7년 만에 최다…송년회 가도 될까? (ichannela.com) https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564848
-- ‘ 혈당 변화’ 췌장 위험 신호일 수도 (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1797417600806416128
-- “해 넘길라” 미뤄둔 건강검진에 의료기관 ‘북새통’ (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797417339695669005
-- 만성 질환 부터 치매 예방 까지…성북구 동선보건지소 '건강 강좌' 성료 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3784321
-- 심장병 증상 없었는데…목·다리 5분 검사로 위험 신호 포착 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261216192823
-- [의학칼럼]패혈증 치료 성패는 시간에 달려있다 (gnnews.co.kr) https://www.gnnews.co.kr/news/articleView.html?idxno=651773

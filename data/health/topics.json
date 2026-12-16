@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:08:30.862717+09:00",
+ "updated": "2026-12-17T01:10:53.370556+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -47,13 +47,19 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 37,
+   "count": 38,
    "angles": [
     "에 좋은",
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "[건강꿀팁] 감기와 ' 독감 '의 차이· 증상 비교, 겨울철 병원에 가야 할 때...",
+     "link": "https://www.wikitree.co.kr/articles/1183897",
+     "t": "2026-12-17T00:40:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "태백시, 독감 환자 급증에 65세 이상 노인 등 무료 예방접종 당부",
      "link": "https://www.kwnews.co.kr/article/20261216500632",
@@ -77,12 +83,6 @@
      "link": "https://www.kbmaeil.com/article/20261216500097",
      "t": "2026-12-16T18:04:00+09:00",
      "by": "kbmaeil.com"
-    },
-    {
-     "title": "[성남시 정책 브리핑] 성남시, 겨울철 독감 재감염 주의보…회복 후에도...",
-     "link": "https://www.nspna.com/news/?mode=view&newsid=840993",
-     "t": "2026-12-16T17:34:00+09:00",
-     "by": "nspna.com"
     }
    ]
   },
@@ -173,12 +173,18 @@
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 16,
+   "count": 17,
    "angles": [
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "[건강꿀팁] 감기와 ' 독감 '의 차이· 증상 비교, 겨울철 병원에 가야 할 때...",
+     "link": "https://www.wikitree.co.kr/articles/1183897",
+     "t": "2026-12-17T00:40:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "비타민 C, 감기 예방은 어렵고 앓는 기간만 ‘소폭 단축’… 증상 시작 ...",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601358.html",
@@ -202,12 +208,6 @@
      "link": "https://www.jasm.co.kr/news/view/328366/?sc=Naver",
      "t": "2026-12-16T15:28:00+09:00",
      "by": "jasm.co.kr"
-    },
-    {
-     "title": "“감기 다 나았는데 콜록콜록”…기침은 왜 8주까지 이어질까",
-     "link": "https://kormedi.com/?p=2924658",
-     "t": "2026-12-15T17:03:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -1020,6 +1020,28 @@
    ]
   },
   {
+   "name": "결핵",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "오픈AI 재단, 결핵·신생아 사망 연구에 2억 달러 지원",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=852392",
+     "t": "2026-12-17T00:56:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "포천시보건소, 겨울철 결핵 예방 위해 정기검진과 생활수칙 실천 당부",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2031263",
+     "t": "2026-12-15T14:10:00+09:00",
+     "by": "m-i.kr"
+    }
+   ]
+  },
+  {
    "name": "고지혈증",
    "kind": "질환·증상",
    "count": 2,
@@ -1059,28 +1081,6 @@
      "link": "http://www.joseilbo.com/news/news_read.php?uid=581792&class=27&grp=",
      "t": "2026-12-14T20:01:00+09:00",
      "by": "joseilbo.com"
-    }
-   ]
-  },
-  {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 2,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "하루 1만 보 걷지만 수면 점수는 평균 이하…가민 스마트워치로 본 한국",
-     "link": "https://www.donga.com/news/Health/article/all/20261216/135210011/2",
-     "t": "2026-12-16T11:45:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "수면 주기 늦어진 청년, 잠들고 깨는 시각도 더 불규칙",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631742",
-     "t": "2026-12-15T18:28:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   }

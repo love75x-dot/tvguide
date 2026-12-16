@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:08:48.617409+09:00",
+ "updated": "2026-12-16T11:08:29.868982+09:00",
  "topics": [
   {
    "name": "독감",
@@ -11,6 +11,12 @@
     "효능"
    ],
    "items": [
+    {
+     "title": "[건강 365] 독감 열 내린 지 며칠 만에 또 고열? 기침과 누런 가래 동반...",
+     "link": "https://www.kyosu.net/news/articleView.html?idxno=213862",
+     "t": "2026-12-16T10:42:00+09:00",
+     "by": "kyosu.net"
+    },
     {
      "title": "전국 독감 입원 2020년 이후 최다…성남시 \"회복 후에도 접종 필요\"",
      "link": "https://www.news1.kr/local/gyeonggi/6388342",
@@ -34,12 +40,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631770",
      "t": "2026-12-16T08:20:00+09:00",
      "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "성남시 독감 접종률 45.6%…감염 이력 있어도 접종 권고",
-     "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1109884",
-     "t": "2026-12-16T08:10:00+09:00",
-     "by": "discoverynews.kr"
     }
    ]
   },
@@ -172,13 +172,19 @@
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 16,
+   "count": 17,
    "angles": [
     "부작용",
     "에 좋은",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "[허프 US] 노년층 잦은 낮잠, 치매 위험 '신호'일 수 있다 : 의사 권장 '...",
+     "link": "https://www.huffingtonpost.kr/article/262958",
+     "t": "2026-12-16T10:46:00+09:00",
+     "by": "huffingtonpost.kr"
+    },
     {
      "title": "치매 위험 높이는 'ADHD'",
      "link": "http://www.whosaeng.com/176221",
@@ -202,12 +208,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631822",
      "t": "2026-12-16T08:54:00+09:00",
      "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "하루 4.5분 '숨찬 일상 움직임'이면 치매 위험 절반 낮아져",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=102875",
-     "t": "2026-12-16T08:00:00+09:00",
-     "by": "k-health.com"
     }
    ]
   },
@@ -262,6 +262,12 @@
    ],
    "items": [
     {
+     "title": "“ 다이어트 때 먹어야” 18kg 감량 한그루 챙겨 먹는 ‘단백질 고기’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601216.html",
+     "t": "2026-12-16T11:02:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
      "title": "다이어트 중 우유 마시면 살찐다?… 과체중·비만 성인 74명 연구 결과 는",
      "link": "https://kormedi.com/?p=2922752",
      "t": "2026-12-16T09:02:00+09:00",
@@ -284,24 +290,24 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121501046.html",
      "t": "2026-12-15T10:48:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "“6개월 만에 18kg 감량” 황재균이 다이어트 중 즐겨 먹은 ‘밥’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401900.html",
-     "t": "2026-12-14T17:31:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 12,
+   "count": 13,
    "angles": [
     "효능",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "“ 다이어트 때 먹어야” 18kg 감량 한그루 챙겨 먹는 ‘단백질 고기’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601216.html",
+     "t": "2026-12-16T11:02:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "[요즘신상] 홍삼은 통째로 갈아 넣고 액상 단백질은 요리로 변신… 겨울...",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3457847",
@@ -325,12 +331,6 @@
      "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065597768235115",
      "t": "2026-12-15T16:26:00+09:00",
      "by": "megaeconomy.co.kr"
-    },
-    {
-     "title": "단백질 가득하고 혈관 건강에 좋다… 겨울에 꼭 먹어야 하는 '제철 생선...",
-     "link": "https://www.wikitree.co.kr/articles/1183276",
-     "t": "2026-12-15T10:32:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -457,7 +457,7 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 8,
+   "count": 7,
    "angles": [],
    "items": [
     {
@@ -533,6 +533,47 @@
    ]
   },
   {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "“콜레스테롤 관리에 좋아” 이은지 즐긴 ‘제철 방어회’… 오메가3 풍...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601137.html",
+     "t": "2026-12-16T11:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "붉은 고기 섭취 줄이면 체중· 혈당 ·콜레스테롤 개선",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631588",
+     "t": "2026-12-15T16:22:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "고지혈증 걱정 된다면?…음식에 ‘이 향신료’ 넣으면 콜레스테롤 관리...",
+     "link": "https://kormedi.com/?p=2924394",
+     "t": "2026-12-15T10:05:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "30년 전부터 신호 온다… 심근경색·뇌졸중 막는 ‘혈압·콜레스테롤’...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401808.html",
+     "t": "2026-12-14T16:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "커피에 설탕도 시럽도 안 넣었는데… 콜레스테롤 수치 높일 수 있는 '의...",
+     "link": "https://www.wikitree.co.kr/articles/1181995",
+     "t": "2026-12-14T09:30:00+09:00",
+     "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
    "name": "유산균",
    "kind": "영양제",
    "count": 6,
@@ -567,47 +608,6 @@
      "link": "https://www.dailypharm.com/user/news/345705?REFERER=NP",
      "t": "2026-12-14T14:44:00+09:00",
      "by": "dailypharm.com"
-    }
-   ]
-  },
-  {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "붉은 고기 섭취 줄이면 체중· 혈당 ·콜레스테롤 개선",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631588",
-     "t": "2026-12-15T16:22:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "고지혈증 걱정 된다면?…음식에 ‘이 향신료’ 넣으면 콜레스테롤 관리...",
-     "link": "https://kormedi.com/?p=2924394",
-     "t": "2026-12-15T10:05:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "30년 전부터 신호 온다… 심근경색·뇌졸중 막는 ‘혈압·콜레스테롤’...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401808.html",
-     "t": "2026-12-14T16:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "커피에 설탕도 시럽도 안 넣었는데… 콜레스테롤 수치 높일 수 있는 '의...",
-     "link": "https://www.wikitree.co.kr/articles/1181995",
-     "t": "2026-12-14T09:30:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "\"똑같은 커피인 줄 알았는데\"…콜레스테롤 높이는 성분 15배 차이",
-     "link": "https://www.ajunews.com/view/20261213140546223",
-     "t": "2026-12-13T15:32:00+09:00",
-     "by": "ajunews.com"
     }
    ]
   },
@@ -734,6 +734,42 @@
    ]
   },
   {
+   "name": "견과류",
+   "kind": "식품·제철",
+   "count": 4,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "\"견과류 먹으면 당뇨병 위험 낮아져…장내 세균 구성도 변화\"",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353088?division=NAVER",
+     "t": "2026-12-16T10:19:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
+    {
+     "title": "\"견과류 먹으면 장내 세균 달라진다...당뇨병 위험도 낮아\"",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612160952480393",
+     "t": "2026-12-16T09:52:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "[건강포커스] \"견과류 먹으면 장내 세균 달라진다…당뇨병 위험도 낮아...",
+     "link": "https://www.yna.co.kr/view/AKR20261215186700009?input=1195m",
+     "t": "2026-12-16T09:17:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "요로결석 예방 , 시금치·견과류도 줄여야 할까",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=421963",
+     "t": "2026-12-14T11:52:00+09:00",
+     "by": "vegannews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 4,
@@ -799,36 +835,6 @@
      "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044060",
      "t": "2026-12-14T19:00:00+09:00",
      "by": "kihoilbo.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "견과류",
-   "kind": "식품·제철",
-   "count": 3,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "\"견과류 먹으면 장내 세균 달라진다...당뇨병 위험도 낮아\"",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612160952480393",
-     "t": "2026-12-16T09:52:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "[건강포커스] \"견과류 먹으면 장내 세균 달라진다…당뇨병 위험도 낮아...",
-     "link": "https://www.yna.co.kr/view/AKR20261215186700009?input=1195m",
-     "t": "2026-12-16T09:17:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "요로결석 예방 , 시금치·견과류도 줄여야 할까",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=421963",
-     "t": "2026-12-14T11:52:00+09:00",
-     "by": "vegannews.co.kr"
     }
    ]
   },

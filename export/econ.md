@@ -1,46 +1,46 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-16 10:08 (한국 시간)
+갱신: 2026-12-16 11:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 29곳)
-   - 박찬대 시장, 7호선 청라연장 2027년 개통 지연에 유감 표명... 2028년 9월... http://www.incheonnews.com/news/articleView.html?idxno=444453
-   - 인천시, 7호선 청라연장선 '조기 개통' 승부수…공기 단축·서울 전동차... https://www.ngonews.kr/news/articleView.html?idxno=246176
-   - 박찬대 "7호선 청라 연장 지연 유감…모든 역량 동원 2029년 7월 개통" https://www.news1.kr/local/incheon/6388444
-2. **부동산 호재** (언론사 15곳)
-   - 원당 6·7구역 공공 재개발 , 동의서 확보 나서 http://www.mygoyang.com/news/articleView.html?idxno=91687
-   - 강남구, 은마·개포주공6·7단지 재건축 이주 시기 분산…"은마아파트 ... http://www.srtimes.kr/news/articleView.html?idxno=220494
-   - 수성지구2차우방타운 재건축 정비사업 법무사·금융기관·이주관리·범죄... https://www.housingherald.co.kr/news/articleView.html?idxno=63779
-3. **정책브리핑** (언론사 17곳)
+1. **도로·교통·철도 호재** (언론사 39곳)
+   - 경기 남부·충남 북부 5개 지자체·정치권, GTX-C 남부 연장 조기 추진·... https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612151711201520448
+   - 조용호 오산시장 “GTX-C 오산 연장 국비 지원·국가 예산 반영 절실” https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612151813303250461
+   - 모경종, 국감 우수의원 선정…LH 예산 낭비 지적·검단 철도 예산 확보 https://biz.heraldcorp.com/article/10971065?ref=naver
+2. **부동산 호재** (언론사 11곳)
+   - 석관4구역 재개발 조합 추진위원회 설계자 선정 입찰공고 https://www.arunews.com/news/articleView.html?idxno=70834
+   - 강남구 “은마아파트 이주 기간 10개월 확보…대규모 재건축 이주 수요... https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612161057060430537
+   - 강남구, 재건축 이주 수요 분산 나선다…은마아파트 이주 기간 10개월 확... https://www.m-i.kr/news/articleView.html?idxno=2031654
+3. **정책브리핑** (언론사 32곳)
+   - 농업은 지키고, 에너지는 더하고, 수익은 농촌에 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793998&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=
    - 이 대통령, 시진핑 주석과 회동…"한중관계 더 높은 수준으로 발전" https://www.korea.kr/news/policyNewsView.do?newsId=148978060
    - [정책 바로보기] 생산적 금융, 대기업엔 '콸콸?' 사실은 https://www.korea.kr/news/policyNewsView.do?newsId=148978061
-   - 이 대통령, 믹타 정상들과 회동…다자주의·AI 격차 해소 등 협력 강화 https://www.korea.kr/news/policyNewsView.do?newsId=148978042
-4. **월급·생활 속 경제** (언론사 26곳)
-   - 크리스마스 출근 수당 150%, 대체공휴일 250% 받는 이유는? https://www.gukjenews.com/news/articleView.html?idxno=3783481
-   - 전공의 통상시급 간호사의 73%···비수도권 절반은 최저임금 110% 미만 http://www.doctorstimes.com/news/articleView.html?idxno=241591
-   - 전남광주시, 내년부터 부부당 최대 100만 원 혼인지원금 지급... 소득·연... https://www.newsworker.co.kr/news/articleView.html?idxno=519971
-5. **코스피** (언론사 47곳)
-   - 코스피 출렁이자 정기적금 48조 ‘사상 최대’… 역머니무브에 은행 NIM... https://www.sportsseoul.com/news/read/1656931?ref=naver
-   - [증시 프리즘] " 코스피 오천피 사수가 그렇게 힘드나" , 개인 코스피 , 코... https://www.moneystorm.kr/news/articleView.html?idxno=9641
-   - 코스피 흔든 EWY 분배금···국민연금이 놓친 '리밸런싱 과실'이었다 https://www.sisajournal-e.com/news/articleView.html?idxno=425805
-6. **화이트해커** (언론사 14곳)
-   - 신한금융, 화이트해커 기업 스틸리언과 보안 협약 https://www.seoultimes.news/news/article.html?no=2000103581
-   - 신한금융, 스틸리언과 '맞손'…화이트해커 양성·보안 점검 https://www.newsian.co.kr/news/articleView.html?idxno=103305
-   - 신한금융, 화이트해커와 손잡고 금융 보안 강화…"공격자의 눈으로 취약... https://www.getnews.co.kr/news/articleView.html?idxno=890882
-7. **혼인 지원금** (언론사 8곳)
-   - 전남광주시, 내년부터 부부당 최대 100만 원 혼인 지원금 지급... 소득·연... https://www.newsworker.co.kr/news/articleView.html?idxno=519971
-   - 전남광주통합특별시, 부부 모두 요건 충족 시 혼인 지원금 100만원 https://www.m-i.kr/news/articleView.html?idxno=2031633
-   - 전남광주특별시, 내년 7월 혼인 지원금 지급…부부 최대 100만원 https://www.getnews.co.kr/news/articleView.html?idxno=890884
-8. **정상회담** (언론사 12곳)
-   - 이 대통령, 19일 마이애미서 트럼프와 정상회담, 핵잠 등 안보협의 주목 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261216.99099005221
-   - [속보]이 대통령, 19일 마러라고서 트럼프와 정상회담…취임後 네번째 https://www.munhwa.com/article/11639061?ref=naver
-   - 李대통령, 19일 마이애미서 트럼프와 정상회담…취임後 네번째 https://www.m-i.kr/news/articleView.html?idxno=2031650
-9. **저축은행** (언론사 11곳)
-   - 저축은행 레버리지 투자 규제 강화…대형사 주식 보유 한도 2배 확대 https://www.viva100.com/article/20261216500370
-   - 중·대형 저축은행, 비수도권 법인 대출한도 150억원으로 상향 추진 https://www.news2day.co.kr/article/20261216500153
-   - 저축은행 서민·소상공인 대출 여력 키운다…차주 한도 25% 상향 https://news.tf.co.kr/read/economy/2401610.htm
-10. **비트코인** (언론사 10곳)
-   - “비트코인 해킹하려면 279조3500억년 걸릴 것” https://www.edaily.co.kr/News/Read?newsId=02460006645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - 비트코인 급락에 위험자산 '경고등'…연말 추가 하락 가능성 https://www.newspim.com/news/view/20261216000366
-   - [코인 Pick] 업비트, 비트코인 안전성 보고서 발간…빗썸, '휴면 자산 찾... https://www.lcnews.co.kr/news/articleView.html?idxno=213169
+4. **월급·생활 속 경제** (언론사 27곳)
+   - 2027년 선원 최저임금 3.7% 인상…월 279만 4,250원 https://www.klnews.co.kr/news/articleView.html?idxno=324072
+   - 삼표그룹, 학대피해아동 지원에 2300만원 후원…심리치료· 생활비 지원 https://sports.hankooki.com/news/articleView.html?idxno=6945412
+   - 손주 돌보고 月 최대 60만 원 '호응'.. 손주돌봄 수당 참여 가구 '곱절' https://www.jibs.co.kr/news/articles/articlesDetail/68735?feed=na
+5. **코스피** (언론사 21곳)
+   - [장중시황] 코스피 , 외국인 매도세에 4940선 약세…코스닥도 1%대 하락 https://www.viva100.com/article/20261216500482
+   - [오늘증시] 코스피 , AI·금리·수급 '삼중고'…외인 매도세 지속 https://www.startuptoday.co.kr/news/articleView.html?idxno=822061
+   - 코스피 장중 1%대 하락 5천선 무너져, 미국 긴축 우려와 AI 투자 불안에... https://www.businesspost.co.kr/BP?command=article_view&num=454572
+6. **혼인 지원금** (언론사 8곳)
+   - 전남광주시, 2027년부터 혼인 지원금 부부당 최대 100만원 지급 https://www.segye.com/newsView/20261216507430?OutUrl=naver
+   - 전남광주통합특별시, 2027년 7월 혼인 지원금 지급…부부 최대 100만원 https://www.thepowernews.co.kr/view.php?ud=202612160937194472caa2b7671d_7
+   - 전남광주특별시, 혼인 지원금 최대 100만원 지급 https://www.sportsseoul.com/news/read/1656944?ref=naver
+7. **신한금융 화이트해커** (언론사 8곳)
+   - 신한금융, 화이트해커 스틸리언과 손잡고 '공격자의 눈'으로 취약점 점... https://www.cbci.co.kr/news/articleView.html?idxno=636657
+   - 신한금융, 화이트해커 키워 금융 보안 강화…우수 인재 채용까지 연계 https://www.g-enews.com/view.php?ud=202612160930256799cd0bfacc1c_1
+   - 신한금융, 화이트해커와 '금융보안' 강화..금융권, 사이버 대응 총력 http://www.choicenews.co.kr/news/articleView.html?idxno=174073
+8. **저축은행** (언론사 12곳)
+   - ‘기업 대출 한도’ 늘리고 주식 투자 2배로...저축은행 규제 개편 https://www.ekn.kr/web/view.php?key=20261216020513997
+   - 저축은행 규제 손질…소상공인 대출 부담 낮추고 투자 한도 확대 https://www.pointdaily.co.kr/news/articleView.html?idxno=330208
+   - 금융위, 저축은행 레버리지 투자 규제 강화…대형사 주식 보유 한도는 ... https://www.polinews.co.kr/news/articleView.html?idxno=750837
+9. **공사** (언론사 14곳)
+   - 인천 7호선 청라연장 공사 5개월 앞당긴다…2028년 9월 완료 목표 https://www.hankookilbo.com/news/article/A2026121610130000597?did=NA
+   - 원화 약세에 공공조달 국제입찰 문턱 높아진다…정부 공사 88억→97억원 https://biz.heraldcorp.com/article/10971048?ref=naver
+   - 내년 정부 공사 국제입찰 기준 97억 원으로 상향…공공기관은 291억 원 http://www.iminju.net/news/articleView.html?idxno=174178
+10. **전공 통상시급** (언론사 7곳)
+   - 전공의 통상시급 평균 1만2,716원…간호사의 73% 수준 https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172577&ref=naverpc
+   - 전공의단체 "전공의 통상시급 1만2천716원…간호사의 73% 수준" https://www.yna.co.kr/view/AKR20261216071200530?input=1195m
+   - 전공의 통상시급 1만2716원…간호사의 73% 수준 https://magazine.hankyung.com/business/article/202612163185b
 
 ## 신청 마감 임박
 - 2026 연말정산 환급금 조회 기간·신청 방법 (마감 2026-12-31) https://www.bntnews.co.kr/article/view/bnt202612150248
@@ -49,33 +49,33 @@
 - 청주시, 생분해성 피복 필름 지원 사업 신청 접수 ⋯내년 1월 15일까지 (마감 2027-01-15) http://www.cctimes.kr/news/articleView.html?idxno=942312
 
 ## 최근 24시간 소식
-- 코스피 출렁이자 정기적금 48조 ‘사상 최대’… 역머니무브에 은행 NIM... (sportsseoul.com) https://www.sportsseoul.com/news/read/1656931?ref=naver
-- 박찬대 시장, 7호선 청라연장 2027년 개통 지연에 유감 표명... 2028년 9월... (incheonnews.com) http://www.incheonnews.com/news/articleView.html?idxno=444453
-- ‘30년 대우맨’ 이강석, 취임 두 달만에 도시정비 8조 눈앞…데이터센... (g-enews.com) https://www.g-enews.com/view.php?ud=202612161002224386d6c92cbcc5_1
-- 박찬대 인천시장, 인천 7호선 청라 연장 1단계 빠르면 '28년 7월까지 마... (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1109909
-- 우리자산신탁, 구리 수택A구역 전국 첫 민간 도심복합 개발 추진 (inthenews.co.kr) https://www.inthenews.co.kr/news/article.html?no=95983
-- 우리자산신탁, 전국 첫 민간 도심복합 개발 추진…"대표 성공 사례 만들... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=97789
-- [서울in] 양천구, '명예사회복지공무원' 확대 위촉…생활 속 복지안전망... (ifm.kr) https://news.ifm.kr/news/articleView.html?idxno=487413
-- 이 대통령, 19일 마이애미서 트럼프와 정상회담, 핵잠 등 안보협의 주목 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261216.99099005221
-- 식품 상장기업 2026년 12월 브랜드평판...삼양식품, 농심, 오리온 順 (energy-news.co.kr) https://www.energy-news.co.kr/news/articleView.html?idxno=230651
-- 日 대주주 상폐 제동 걸린 에스텍…美 터톤, 제3자 인수 카드 꺼냈다 [f... (fnnews.com) https://www.fnnews.com/news/202612161013416553
-- [의견서] '초광역특구법안', 지역 살리자며 실제는 재벌특혜 몰아주기 (nongaek.com) http://www.nongaek.com/news/articleView.html?idxno=97881
-- [여의도단신] KB증권·한국투자신탁운용·마스턴투자운용 (imaeil.com) https://www.imaeil.com/page/view/2026121609345199672
-- AI 칩 담보 대출 309조 돌파...SPV 세워 반도체 매입 후 장기 리스 (sedaily.com) https://www.sedaily.com/article/20127275?ref=naver
-- 참치부터 횟감·가공품까지 주문 폭증…동원산업·사조씨푸드 재평가 '... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514670
-- 양주시, 장기요양 급여 국가 부담률 80% 이상 법제화 촉구 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3783500
-- [금융권 이모저모]신한자산운용, 마이크론 커버드콜 ETF 첫 월분배금 지... (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=121531
-- 지방비부담 4조원 시대 정성호 의원, 장기요양 급여 국가책임 강화 모색... (intn.co.kr) https://www.intn.co.kr/news/articleView.html?idxno=3001002
-- 기름값 내려도 못 쉬는 美연준…AI가 근원 생산자물가 밀어올렸다 (newsis.com) https://www.newsis.com/view/NISX20261216_0003911011
-- 원화 약세에 국제입찰 기준 상향…정부 발주 공사 88억→97억원 (newspim.com) https://www.newspim.com/news/view/20261216000327
-- 전국 알바생 2340명도 “고마워요, 순채씨”…3500만뷰 대박에 이삭토스... (sedaily.com) https://www.sedaily.com/article/20127271?ref=naver
-- 직원 97.5%가 여성인 강릉 사회적협동조합 마음별…일·가정 양립 우수... (kukinews.com) https://www.kukinews.com/article/view/kuk202612160050?mtm_campaign=naver
-- 월드비전·이노션, '안전목욕탕' 사업 3년 결실 공개… 지역사회 건강·... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02473126645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- [이승헌의 통화&시장] 경상흑자가 줄어도 반가울 때 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449832
-- 제주항공 주가 장중 6%대 상승, 항공유 가격 급락에 실적 개선 기대감 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=454568
-- 마이크론 실적 경계감…삼전닉스 약세 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=732152
-- 인천시, 7호선 청라연장선 '조기 개통' 승부수…공기 단축·서울 전동차... (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=246176
-- 아파트 닮아가는 주거형 오피스텔…'롯데캐슬 넥스티엘Ⅱ' 중대형 평면... (edu.donga.com) https://edu.donga.com/news/articleView.html?idxno=114447
-- 크리스마스 출근 수당 150%, 대체공휴일 250% 받는 이유는? (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3783481
-- AI가 읽는 건강보험 심사기준…심평원, 17개 항목 첫 공개 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424277
-- 시흥시, 내년 생계 급여 9개월분만 편성…지원 공백 우려 (kukinews.com) https://www.kukinews.com/article/view/kuk202612160009?mtm_campaign=naver
+- 농업은 지키고, 에너지는 더하고, 수익은 농촌에 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793998&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=
+- 5억 빌렸다면 이자만 연 420만원 더 낸다 … 영끌족 덮친 변동 금리 쇼크 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650147.html
+- 고속철도 세종연결선 반영 충북 시민사회 반발 (mbccb.co.kr) http://news.mbccb.co.kr/home/sub.php?menukey=61&mod=view&RECEIVE_DATE=20261216&SEQUENCE=0106
+- 연말 미뤄둔 임플란트 치료, 치과 방문 전 건강 보험 적용 조건 확인해... (medisobizanews.com) http://www.medisobizanews.com/news/articleView.html?idxno=145604
+- 2027년 선원 최저임금 3.7% 인상…월 279만 4,250원 (klnews.co.kr) https://www.klnews.co.kr/news/articleView.html?idxno=324072
+- 퍼시픽 인바이러먼트, 탄소중립항만 구축 위한 후속 정책 제안 (klnews.co.kr) https://www.klnews.co.kr/news/articleView.html?idxno=324071
+- 17만원대 삼성전자…증권사가 목표주가 60만원 고수한 이유 [칩칩폭폭] (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=581936&class=17&grp=
+- 철도연·교통연, '중장기 철도운영계획' 전문가 세미나 개최 (etnews.com) https://www.etnews.com/20261216000167
+- 전남광주특별시, 내년부터 결혼하면 최대 100만원…나이·소득 제한 없다 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4125146
+- 김상호 국립금오공대 총장, '천원의 아침밥' 배식 봉사 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1436017
+- CJ올리브영, 수출입은행과 맞손···K-뷰티 수출 지원 (finomy.com) http://www.finomy.com/news/articleView.html?idxno=270095
+- 삼성전자 '배당 서프라이즈' 올까…결산배당 40조원 시나리오 (tf.co.kr) https://news.tf.co.kr/read/economy/2401717.htm
+- 인천공항 보안업체 서버 해킹, 랜섬웨어 감염에 피해 우려 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02801126645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 남해군, 보건복지부 '그냥드림' 우수 지자체 선정 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=592395
+- 스시 식당 약 40곳 운영 장병하·이영준, 1,400만 달러 세금·보험 사기... (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512678
+- 이 대통령, 19일 트럼프 만난다…취임 후 4번째 한미 정상회담 (mbn.mk.co.kr) http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5236658
+- 애경 산업 랩신, 코튼향 섬유유연제·탈취제…삼양사, '상쾌환 플러스' ... (newspost.kr) https://www.newspost.kr/news/articleView.html?idxno=228531
+- '온건 비둘기' 존 윌리엄스의 변신…"연준의 매파적 선회 보여줘" (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449852
+- [외환] 9시 이전 마(MAR) '파' 거래…픽싱 스퀘어 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449855
+- 파주시, 3호선 연장에 시민 124명 뭉쳤다…국민청원·서명운동 돌입 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155364
+- 지태훈 과천시의원 “지식정보타운 주택단지 인근 위례-과천선 역사 확... (kyeonggi.com) https://www.kyeonggi.com/article/20261216580102
+- 우리자산신탁, 구리 수택A구역 3647세대 복합 개발 …민간 제안 첫 수용 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065578405025350
+- 李대통령, 19일 트럼프와 마러라고 정상회담…"안보협의 가속화" (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=890893
+- 靑 "한미 정상회담, 조선 협력에 방점…반도체 등 대미투자 종합적으로... (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449854
+- [르포] 광주 반도체 온다며 월세 30% 인상… 공실 넘치는 상권은 한숨 (biz.chosun.com) https://biz.chosun.com/topics/topics_social/2026/12/16/N2BMFNTPDNGRFGXDICO373QOOY/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- 경주시, NH농협은행과 손잡고 300억원 규모 중소기업 금융지원 (nongmin.com) https://www.nongmin.com/article/20261216500125
+- 제주경찰 "교통과태료 납부 사기 문자 클릭 안 돼"…주의 당부 (yna.co.kr) https://www.yna.co.kr/view/AKR20261216080600056?input=1195m
+- 성남시 청년정책 ‘올패스(ALL-Pass)’ 예산 전액 삭감 위기…취업준비... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612151820146460463
+- 주담대 금리 6% 중반 진입…고 금리 대출 부담 (mediapen.com) https://www.mediapen.com/news/view/1145063
+- 리츠株, 주가 하락에 재무 부담까지 ‘이중고’ (kukinews.com) https://www.kukinews.com/article/view/kuk202612150173?mtm_campaign=naver

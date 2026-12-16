@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-16T10:08:48.617409+09:00",
+ "updated": "2026-12-16T11:08:29.868982+09:00",
  "hot": [
   {
    "name": "싼타페",
-   "count": 80,
+   "count": 99,
    "prev": 6,
    "rise": -32,
    "moto": false,
@@ -16,14 +16,6 @@
    "count": 7,
    "prev": 1,
    "rise": 5,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "넥쏘",
-   "count": 6,
-   "prev": 6,
-   "rise": -26,
    "moto": false,
    "why": []
   },
@@ -52,6 +44,22 @@
    "why": []
   },
   {
+   "name": "넥쏘",
+   "count": 3,
+   "prev": 9,
+   "rise": -26,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "코나",
+   "count": 2,
+   "prev": 0,
+   "rise": 4,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "아토 3",
    "count": 2,
    "prev": 0,
@@ -74,14 +82,6 @@
    "count": 2,
    "prev": 2,
    "rise": -9,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "GV80",
-   "count": 2,
-   "prev": 0,
-   "rise": -3,
    "moto": false,
    "why": []
   }

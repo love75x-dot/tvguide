@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-17 03:08 (한국 시간)
+갱신: 2026-12-17 03:51 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 39건) · 많이 다룬 방향: 부작용, 효능, 먹는 법, 에 좋은
 - **독감** (질환·증상, 기사 38건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
@@ -7,7 +7,7 @@
 - **유방암** (질환·증상, 기사 20건) · 많이 다룬 방향: 부작용, 에 좋은
 - **감기** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 에 좋은
 - **치매** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
-- **다이어트** (운동·생활, 기사 13건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
+- **다이어트** (운동·생활, 기사 14건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
 - **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법, 효능
 - **우유** (식품·제철, 기사 12건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
 - **혈압** (질환·증상, 기사 10건)
@@ -18,6 +18,9 @@
 - **노로바이러스** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- 한국애보트, 폐경기 여성 건강 관리 조사 결과 공개 (medigatenews.com) https://www.medigatenews.com/news/3101355316
+- 동네서 평생 건강 관리, 응급·중증은 지역 안에서…'의료혁신 2045' 청사... (medigatenews.com) https://www.medigatenews.com/news/2028357131
+- “아침으로 먹었더니 빠졌다”… 6kg 감량 진서연이 택한 ‘다이어트 식... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121602216.html
 - “몸에 염증 퍼질라”… 암 위험도 높인다는 ‘소스류’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121602090.html
 - “조용히 살찌우고 있었다”… 내과 의사 경고한 ‘수면 습관’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601905.html
 - “살 빠지는 단백질 식품”… 8kg 뺀 박지윤이 즐긴 ‘생선회’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121602233.html
@@ -45,6 +48,3 @@
 - "여보 '목 둘레' 좀 재봐"…치매 위험 알 수 있다, 어떻게? (inews24.com) http://www.inews24.com/view/2038298
 - 음성군보건소, 충북 심뇌혈관 질환 예방 관리 최우수기관 선정 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=942823
 - “난임 남성, 고환암·전립선암 위험도 크다” (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601689.html
-- 연말 술자리 가진 다음날, 심장 두근거림… 숙취 아닌 '이 질환'일 수도 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71404
-- 김용필, 1년 전 父 방광암 사망..母 그리움 고백 "옆에 있을 땐 몰라"[퍼... (starnewskorea.com) https://www.starnewskorea.com/star/2026/12/16/2026121620445761277
-- 살 빠져서 좋았는데…위고비·마운자로 맞고 '영양결핍' 수두룩 [매일비... (imaeil.com) https://www.imaeil.com/page/view/2026121408174077970

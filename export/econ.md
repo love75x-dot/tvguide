@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-17 03:08 (한국 시간)
+갱신: 2026-12-17 03:51 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 36곳)
    - [사설] GTX 청학역 인천이 전액 부담, 너무 과하다 https://www.kyeonggi.com/article/20261216580660
@@ -9,34 +9,34 @@
    - 광양시, 봉강 부암지구 전원마을 조성공사 착공 https://www.jnilbo.com/news/articleView.html?idxno=90000094255
    - “재초환 폐지하라” 들고일어난 전국 재건축 조합 https://www.chosun.com/economy/real_estate/2026/12/17/YZMD3QBX3RCQPK5VKTR2GYEBIQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - “춘천-철원-화천 교통 대전환” 고속·국도 건설 반영 ‘호재’ https://www.kwnews.co.kr/article/20261216501044
-3. **월급·생활 속 경제** (언론사 38곳)
+3. **월급·생활 속 경제** (언론사 39곳)
+   - 의료 급여 입원 식대 수가 13.7% 인상 …1식 4230원→4810원 https://www.medigatenews.com/news/360011009
+   - "결혼이 숨 막힌다"며 집 나간 남편...두 아들 생활비 까지 '뚝' https://www.ytn.co.kr/_ln/0103_202612170230146640
    - 오늘 2026 근로장려금 상반기 지급일 https://www.topstarnews.net/news/articleView.html?idxno=16302690
-   - [뉴스이슈&비즈] 초등 저학년 학원비까지 공제… 연말정산 혜택 어디까지 http://www.issuenbiz.com/news/articleView.html?idxno=82745
-   - [전남광주 청년정책 헛돈다] 같은 월급 , 다른 출발선 http://www.gjdream.com/news/articleView.html?idxno=675187
-4. **반영** (언론사 23곳)
+4. **반영** (언론사 22곳)
    - 대구권 고속도로 ·국도 6개 사업 국가계획 반영…2조 2364억 투입 https://www.kukinews.com/article/view/kuk202612160217?mtm_campaign=naver
    - 도 건설교통국, 국가계획 13조원 반영 '주역' https://www.kado.net/news/articleView.html?idxno=2092053
    - “춘천-철원-화천 교통 대전환” 고속·국도 건설 반영 ‘ 호재 ’ https://www.kwnews.co.kr/article/20261216501044
-5. **고속도** (언론사 23곳)
+5. **고속도** (언론사 22곳)
    - 대구권 고속도로 ·국도 6개 사업 국가계획 반영…2조 2364억 투입 https://www.kukinews.com/article/view/kuk202612160217?mtm_campaign=naver
    - '울산~경산 30분' 고속도로 속도낸다 https://www.ksilbo.co.kr/news/articleView.html?idxno=1075474
    - “강원 교통지도 바뀐다”…고속도로·국도망 반영에 지역 의원들 일제... https://www.kwnews.co.kr/article/20261216501431
-6. **도로** (언론사 15곳)
+6. **급여** (언론사 15곳)
+   - 복잡한 급여 기준, AI로 쉽게 찾도록…심평원, 심사·청구 AI 지원 https://www.medigatenews.com/news/1072177081
+   - 의료 급여 입원 식대 수가 13.7% 인상…1식 4230원→4810원 https://www.medigatenews.com/news/360011009
+   - [단독] 외국인 건보 무임승차?… 실제론 공단 급여 비보다 1조 더 냈다 https://www.kmib.co.kr/article/20261216502320
+7. **도로** (언론사 14곳)
    - 강원특별자치도 건설교통국 국가 도로 신규 사업 13조원 담았다⋯또 한... https://www.kwnews.co.kr/article/20261216501743
    - 전남광주 , 도로 망 확충 사업에 23조 반영…고흥~광주 우주 고속도로 등 ... https://www.getnews.co.kr/news/articleView.html?idxno=890996
    - 충청 광역 연합의회, 의료· 철도 ·도로 '초 광역 협력' 속도 https://www.bzeronews.com/news/articleView.html?idxno=826904
-7. **급여** (언론사 14곳)
-   - [단독] 외국인 건보 무임승차?… 실제론 공단 급여 비보다 1조 더 냈다 https://www.kmib.co.kr/article/20261216502320
-   - 4세대 실손보험, 100만원이 분기점…비 급여 특약 보험료 최대 4배 되는 ... https://www.cbci.co.kr/news/articleView.html?idxno=636865
-   - 최은석 의원, 보훈 급여 기초생활 급여 산정서 제외 추진…"헌신에 따른 ... https://www.fntoday.co.kr/news/articleView.html?idxno=408151
-8. **시대** (언론사 12곳)
+8. **코스피** (언론사 12곳)
+   - 한미반도체, 외국인·기관 코스피 순매수 각각 6위 https://www.vegannews.co.kr/news/article.html?no=423791
+   - 코스피 0.59% 반등 5,039…삼성전기 5.0% 상승·레인보우로보틱스 7.9% 하... https://www.cbci.co.kr/news/articleView.html?idxno=636855
+   - 코스피 반등 속 두산에너빌리티도 상승…17일 주가 향방은? https://www.cbci.co.kr/news/articleView.html?idxno=636845
+9. **시대** (언론사 12곳)
    - ‘흔들리는 수능’ 진단, 시의적절… ‘AI 시대 교육’ 점검으로 확대를 https://www.chosun.com/special/ombusman/2026/12/17/DUJGLXYT2NBHJCICRBHOTY667E/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - [하현옥의 시시각각] 어쩌다 모두 ‘월세’ 내는 시대 https://www.joongang.co.kr/article/25488293
    - [천자칼럼] 돌아온 저축의 시대 https://www.hankyung.com/article/2026121646001
-9. **교통** (언론사 12곳)
-   - 강원도 '격자형 광역 교통 허브' 도약…조기 추진 총력전 https://www.kado.net/news/articleView.html?idxno=2092051
-   - 강원 초당적 원팀 활약 빛났다…교통 인프라 확충 견인 https://www.kado.net/news/articleView.html?idxno=2092050
-   - “춘천-철원-화천 교통 대전환” 고속·국도 건설 반영 ‘ 호재 ’ https://www.kwnews.co.kr/article/20261216501044
 
 ## 신청 마감 임박
 - 2026 연말정산 환급금 조회 기간·신청 방법 (마감 2026-12-31) https://www.bntnews.co.kr/article/view/bnt202612150248
@@ -44,6 +44,18 @@
 - AI 보안 데이터 사업…정부, 특혜·자산 유출 우려 불식 나서 (마감 2027-01-04) https://www.etnews.com/20261215000415
 
 ## 최근 24시간 소식
+- 엘앤에프, 해외 전환사채 2억달러 발행 완료 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=423799
+- 한국노바티스, 셈블릭스 ASC4START 96주 분석 결과 ASH 발표 (medigatenews.com) https://www.medigatenews.com/news/745104561
+- 서영석 의원, 민주당 국정감사 우수의원상 4년 연속 수상 (medigatenews.com) https://www.medigatenews.com/news/2544536331
+- 복잡한 급여 기준, AI로 쉽게 찾도록…심평원, 심사·청구 AI 지원 (medigatenews.com) https://www.medigatenews.com/news/1072177081
+- 제네릭 약가인하에 양도·양수 약가 승계까지 제한…"정상 거래까지 위... (medigatenews.com) https://www.medigatenews.com/news/2539740832
+- 동네서 평생 건강관리, 응급·중증은 지역 안에서…'의료혁신 2045' 청사... (medigatenews.com) https://www.medigatenews.com/news/2028357131
+- 미 상의, 한국 독과점 규제 강화안 철회 촉구…"미 기업 불균형 부담" (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008896728&plink=ORI&cooper=NAVER
+- 의료 급여 입원 식대 수가 13.7% 인상…1식 4230원→4810원 (medigatenews.com) https://www.medigatenews.com/news/360011009
+- 한미반도체, 외국인·기관 코스피 순매수 각각 6위 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=423791
+- 유럽증시, ECB·영란은행 금리 결정 하루 앞두고 약세…유로존 PMI 6개월... (newspim.com) https://www.newspim.com/news/view/20261217000040
+- 지갑수호TF 띄운 與… 민생 밀착 (mt.co.kr) https://www.mt.co.kr/politics/2026/12/17/2026121620114557882
+- 하이스틸, 미국 자회사 강관 계약액 30억원 낮춰 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=423784
 - [사설] GTX 청학역 인천이 전액 부담, 너무 과하다 (kyeonggi.com) https://www.kyeonggi.com/article/20261216580660
 - 비트코인 채굴 수익성 사상 최악 기록 (khgames.co.kr) https://www.khgames.co.kr/news/articleView.html?idxno=311470
 - 골드만삭스, 美 마지막 금리 인상 전망 3월서 1월로 앞당겨 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121617191895979a1f309431_1
@@ -62,15 +74,3 @@
 - 사회적 대화, 대타협이 전부 아니다[청계광장/이정식] (mt.co.kr) https://www.mt.co.kr/opinion/2026/12/17/2026121609493120674
 - "전세 빠지지 않으면 진정한 하락장 아냐"…내년 서울 집값·전세 전망 (newsis.com) https://www.newsis.com/view/NISX20261216_0003911432
 - [패트롤] 구리시-남양주시-양평군-연천군-하남시 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261217029254385
-- 美상의, 韓독과점 규제 강화에 반발…“시행령 개정안 철회해야” (joongang.co.kr) https://www.joongang.co.kr/article/25488306
-- [미국 특징주] 유나이티드헬스, PBM 독립 부문으로 재편…"사업 투명성... (newspim.com) https://www.newspim.com/news/view/20261217000028
-- 비트코인 하락, 레버리지 청산보다 거시 위험 축소 탓…공포지수 올해 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183900
-- [뉴스이슈&비즈] 초등 저학년 학원비까지 공제… 연말정산 혜택 어디까지 (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82745
-- 반도체주 반등에도 뉴욕증시 혼조…나스닥 하락 전환 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=97900
-- '고작 8억?' KIA 슈퍼스타, 최소 1619억이다…"최고 영입" 일본 김도영 ... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-16/202612170100096970007488
-- 미국 상공회의소, 한국 공정위 독과점 규제 강화안 철회 촉구..."미국 기... (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612170115414821
-- 고점서 '반토막' 삼전 17만원대인데…"지금이 기회"라는 고수의 조언 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160097&t=NN
-- ‘K-돔구장’ 최종 승자는?…광명·수원, 전국 4개 도시와 ‘진검승부’... (segye.com) https://www.segye.com/newsView/20261217500398?OutUrl=naver
-- 달러당 162엔 돌파…日 무역적자 예상치 두 배 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121617095483649a1f309431_1
-- 국제 금값, 하루 만에 하락…美 1월 금리 인상 확률 82% (g-enews.com) https://www.g-enews.com/view.php?ud=2026121617081117889a1f309431_1
-- 한화오션 1%대 상승…조선주 혼조, HD한국조선해양은 3%대 내림 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=636842

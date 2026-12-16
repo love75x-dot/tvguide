@@ -1,12 +1,12 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-17 03:08 (한국 시간)
+갱신: 2026-12-17 03:51 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 68건) · 많이 다룬 방향: 대표팀, 이적·계약, 부상, 경기 결과
 - **손흥민** (축구, 기사 58건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **안세영** (기타 종목, 기사 52건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **이강인** (축구, 기사 47건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **김민재** (축구, 기사 14건) · 많이 다룬 방향: 대표팀, 부상, 경기 결과, 이적·계약
-- **이정후** (야구, 기사 13건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **김민재** (축구, 기사 15건) · 많이 다룬 방향: 대표팀, 부상, 경기 결과, 이적·계약
+- **이정후** (야구, 기사 14건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **KLPGA** (골프, 기사 11건) · 많이 다룬 방향: 경기 결과
 - **V리그** (배구, 기사 11건) · 많이 다룬 방향: 경기 결과, 부상
 - **KBL** (농구, 기사 10건) · 많이 다룬 방향: 경기 결과
@@ -31,9 +31,9 @@
    - '부키리치 28점' 정관장, 흥국생명 잡고 2연승…OK저축, KB손보 격파 http://www.stoo.com/article.php?aid=110406467463
    - 삼각편대 64점 폭발...정관장, 흥국생명 꺾고 2연 https://www.edaily.co.kr/News/Read?newsId=04959366645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 4. **축구** (언론사 20곳)
+   - 일본 축구 역사상 최초! 英 구단 인수→'日 국대 출신' 모리야스 감독 ... https://www.sportschosun.com/football/2026-12-17/202612170100099420007657
    - 손흥민 이을 '韓 축구 에이스' 오현규, 토트넘 이적→PL 무대 입성 끝내... https://www.goal.com/kr/뉴스/a/blt244671eb6171645f
    - [442.interview] "일본 축구 위상 많이 올라왔다"…'日 선수들과 한솥밥... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102381
-   - "내 아이에게 심판을 권하겠습니까?"...한국 축구 심판의 자화상 [이영규... https://news.tf.co.kr/read/soccer/2402069.htm
 5. **신임 단장** (언론사 10곳)
    - 프로축구 포항, '20년 스틸러스맨' 김영완 신임 단장 선임 https://sports.hankooki.com/news/articleView.html?idxno=6945453
    - "구단 경험과 전문성 겸비" 포항스틸러스, 김영완 신임 단장 선임 https://www.hidomin.com/news/articleView.html?idxno=734223
@@ -44,6 +44,12 @@
    - ‘유도 전설’ 정훈 용인대 학장, 제37대 경기 도체육회장 당선 https://view.asiae.co.kr/article/2026121619142350965
 
 ## 최근 24시간 스포츠 소식
+- 한국에 갈 생각은 없나, 일본판 역수출 신화였는데…은퇴 위기에 파격 ... (osen.co.kr) http://www.osen.co.kr/article/G1112924369
+- [김포FC] 화성FC에 0-1 석패…시즌 최종전 아쉬운 패배로 마무리 (stardailynews.co.kr) https://www.stardailynews.co.kr/news/articleView.html?idxno=604645
+- 극적으로 돌아온 모레노 첫 구상은?...세대교체 절실 (ytn.co.kr) https://www.ytn.co.kr/_ln/0107_202612170328377074
+- " 김민재 가 위기 탈출의 열쇠"...바이에른 뮌헨 7경기 중 단 2승, 獨 유력... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121619030207763
+- 일본 축구 역사상 최초! 英 구단 인수→'日 국대 출신' 모리야스 감독 ... (sportschosun.com) https://www.sportschosun.com/football/2026-12-17/202612170100099420007657
+- KBO행 전격 확정? 구단 오피셜 떴다!…'이정후 전 동료' 비벤스, 진짜 잠... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025554
 - " 김민재 , 콤파니 감독을 위기에서 구해야 한다" 獨 매체 바이에른 뮌헨... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1739211
 - KIA는 1차지명 특급 유망주 데려갔다…LG도 보상선수 역습 가능? 100억 F... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025559
 - '2032 올림픽에서도 안세영 본다?' BWF 반가운 발표 직접 공유...배드민... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025449
@@ -68,9 +74,3 @@
 - ENC, 로블록스와 손잡고 신규 종목 '라이벌' 채택 (inven.co.kr) https://www.inven.co.kr/webzine/news/?news=324650
 - '이럴 수가' 이강인 에게는 달갑지 않은 소식...아스날, 이미 AT마드리드... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1739135
 - ' FA 인데 에이전트도 없이' 해외여행 다녀온 김호령의 배짱…믿는 구석 ... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-17/202612170100099450007659
-- "사귈 생각 전혀 없다"→"우리 관계? 상상에" 日 열도 놀라게 한 10살 차... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025447
-- '흥국생명 어떡하나' 쿠바특급 제자리로 가야 하나…고작 5점→2점→1점... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121621480861831
-- 올해의 선수에 3년 연속 정규 MVP까지…'쵸비' 정지훈, LCK 어워드 5관왕... (xportsnews.com) https://www.xportsnews.com/article/2229668
-- [442.interview] "일본 축구 위상 많이 올라왔다"…'日 선수들과 한솥밥... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102381
-- 깜짝 고백! "저는 레즈비언입니다" 배구 스타, 국가대표 출신 동료와 다... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553789578
-- '해외여행 끝' 김호령, 키움이 변수? 16일 KIA 첫 대면 협상→곧 잔류 결... (xportsnews.com) https://www.xportsnews.com/article/2229691

@@ -1,7 +1,7 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-17 03:08 (한국 시간)
+갱신: 2026-12-17 03:51 (한국 시간)
 ## 지금 자동차 이슈
-1. **자율주행** (언론사 45곳)
+1. **자율주행** (언론사 44곳)
    - 유럽도 테슬라 자율주행 허용…한국은 검토 중 https://news.sbs.co.kr/news/endPage.do?news_id=N1008896657&plink=ORI&cooper=NAVER
    - 머스크 설득 2년만에… EU, 테슬라 자율주행 허용 https://www.chosun.com/economy/auto/2026/12/17/Q2NOV2R6EBCMHGJSD7PS7OEJ4Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - EU 27개국 문턱 넘는 테슬라 자율주행 …국토부 "안전성 검증 우선" https://www.nocutnews.co.kr/news/6623077?utm_source=naver&utm_medium=article&utm_campaign=20261216232030
@@ -84,6 +84,8 @@
    - 산림청, 지방산림청·산하기관 보안 협력 강화… 취약점 상시 점검에 초... https://www.youngnong.co.kr/news/articleView.html?idxno=72837
 
 ## 최근 자동차·오토바이 소식
+- EU·인도, FTA 서명…전세계 GDP ¼·20억명 거대시장 탄생 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740971&ref=A
+- EU '메이드 인 유럽'서 韓·日부품 제외 추진…17일 회원국 표결 (news1.kr) https://www.news1.kr/world/europe/6389510
 - 테슬라, 캘리포니아 무인 시험 주행 허가 신청…DMV 심사 착수 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=852400
 - 스마트레이더시스템 상한가…3거래일 37.48% 올라 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=423772
 - '자유 투사' 영 김 미국 하원의원의 목멘 고별 연설…"영원히 젊다...저... (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261217010006995
@@ -102,10 +104,12 @@
 - [취재일기] 촉박한 전기차 골든타임, 이젠 ‘간극’ 메울 시간 (joongang.co.kr) https://www.joongang.co.kr/article/25488283
 - 고찬양 서울시의원, 제18회 우수의정대상 수상 (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=408170
 - ‘아빠차’ 싼타페의 변신… 디자인 혹평 씻어낼까 (kmib.co.kr) https://www.kmib.co.kr/article/20261216502469
-- 우려가 현실이 된 백운광장 지하차도 안전대책 (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1797433200806419074
-- 현대차, 2035년까지 전기차 충전기 '25만기' 확대 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075456
 
 ## 최근 IT 소식
+- 복잡한 급여기준, AI 로 쉽게 찾도록…심평원, 심사·청구 AI 지원 (medigatenews.com) https://www.medigatenews.com/news/1072177081
+- 삼성전자, 텍사스 투자 370억→1,330억 달러로 확대…2나노 이하 팹 3곳... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183906
+- 스토어링크, AI 검색 최적화 플랫폼 ‘GEO링크’ 공식 출시 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612170332003?pt=nv
+- 지향성 에너지 무기는 어디까지 왔나?...실전 배치 원년과 K-방산 기회 (g-enews.com) https://www.g-enews.com/view.php?ud=20261217032235132820990b2dc5_1
 - 비트코인 보안 100비트로 약해져도 개인키 하나 깨는 데 전기료 520조 달... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183905
 - 구글 제미나이 티타늄, 이틀 만에 제로데이 100건 찾았지만 심사 통과한... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183904
 - 앱 없이 문자· AI 로 호출… '돈택시' 시동 (mt.co.kr) https://www.mt.co.kr/future/2026/12/17/2026121619454697003
@@ -122,7 +126,3 @@
 - 스도쿠의 숫자 대신 용의자를 배치한다! 추리 퍼즐 '라이도쿠' 무료 데... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229146
 - [뉴스이슈&비즈] 초등 저학년 학원비까지 공제…연말정산 혜택 어디까지 (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82745
 - 한투·한화운용 내년 공통 키워드 'SHEEP'…세부 전략은 달라 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=895171
-- [PV 디코드#6] 5년 만에 돌아온 '도깨비', 공중전화 너머엔 어떤 세상이... (inven.co.kr) https://www.inven.co.kr/webzine/news/?news=324659
-- 웅진씽크빅 '딸기콩', 개인정보 유출은 없었지만 단독 앱 서비스 종료 (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42304
-- 고점서 '반토막' 삼전 17만원대인데…"지금이 기회"라는 고수의 조언 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160097&t=NN
-- 로블록스 '라이벌즈', e스포츠 네이션스컵 공식 종목 합류 (yna.co.kr) https://www.yna.co.kr/view/AKR20261216165500017?input=1195m

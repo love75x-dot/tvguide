@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:08:50.800313+09:00",
+ "updated": "2026-12-17T06:10:44.182919+09:00",
  "topics": [
   {
    "name": "독감",
@@ -89,7 +89,7 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 36,
+   "count": 38,
    "angles": [
     "부작용",
     "먹는 법",
@@ -97,6 +97,18 @@
     "효능"
    ],
    "items": [
+    {
+     "title": "고혈압은 중증인데 제도는 '경증'…난치성 환자의 사각지대",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424345",
+     "t": "2026-12-17T06:06:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "사각지대에 놓인 '난치성 고혈압', 진단·치료 체계 확립해야",
+     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416486",
+     "t": "2026-12-17T05:58:00+09:00",
+     "by": "monews.co.kr"
+    },
     {
      "title": "난치성 고혈압 환자 40만명 추산...고혈압학회, 신규 치료제 급여 요구",
      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019090",
@@ -114,18 +126,6 @@
      "link": "https://www.medigatenews.com/news/2023156153",
      "t": "2026-12-16T16:31:00+09:00",
      "by": "medigatenews.com"
-    },
-    {
-     "title": "고혈압, 고지혈증, 당뇨병 등 만성질환, 정기검진과 생활습관 관리 중요",
-     "link": "http://www.cancerline.co.kr/html/27471.html",
-     "t": "2026-12-16T15:52:00+09:00",
-     "by": "cancerline.co.kr"
-    },
-    {
-     "title": "고혈압 관리 모범국의 이면…'선별과 집중 치료'의 과제",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424334",
-     "t": "2026-12-16T15:14:00+09:00",
-     "by": "medipana.com"
     }
    ]
   },
@@ -420,13 +420,19 @@
   {
    "name": "견과류",
    "kind": "식품·제철",
-   "count": 8,
+   "count": 9,
    "angles": [
     "부작용",
     "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "당뇨 위험 낮추는 견과류, 비밀은 장 속에 있다",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551534",
+     "t": "2026-12-17T05:52:00+09:00",
+     "by": "kpanews.co.kr"
+    },
     {
      "title": "나무 견과류 먹으면 장내 미생물 달라져…당뇨병 위험 감소에도 영향",
      "link": "https://www.hankyung.com/article/2026121649037",
@@ -450,23 +456,24 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71506",
      "t": "2026-12-16T16:00:00+09:00",
      "by": "hidoc.co.kr"
-    },
-    {
-     "title": "\"견과류 먹으면 당뇨병 위험 낮아져…장내 세균 구성도 변화\"",
-     "link": "https://biz.sbs.co.kr/article_hub/20000353088?division=NAVER",
-     "t": "2026-12-16T10:19:00+09:00",
-     "by": "biz.sbs.co.kr"
     }
    ]
   },
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 8,
+   "count": 9,
    "angles": [
-    "부작용"
+    "부작용",
+    "에 좋은"
    ],
    "items": [
+    {
+     "title": "당뇨 위험 낮추는 견과류, 비밀은 장 속에 있다",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551534",
+     "t": "2026-12-17T05:52:00+09:00",
+     "by": "kpanews.co.kr"
+    },
     {
      "title": "꾸준히 먹었을 뿐인데 “당뇨 위험 뚝 떨어져”…장내 세균 바꾼다는 ‘...",
      "link": "https://www.sedaily.com/article/20127339?ref=naver",
@@ -490,12 +497,6 @@
      "link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/15/RQAQJPQ4PJD6HFCICXI4RQPQOM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
      "t": "2026-12-15T14:42:00+09:00",
      "by": "biz.chosun.com"
-    },
-    {
-     "title": "당뇨에 살쪘다면 5~7% 감량부터⋯70kg이면 몇 kg?",
-     "link": "https://kormedi.com/?p=2924829",
-     "t": "2026-12-15T11:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },

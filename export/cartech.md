@@ -1,14 +1,14 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-17 05:08 (한국 시간)
+갱신: 2026-12-17 06:10 (한국 시간)
 ## 지금 자동차 이슈
-1. **자율주행** (언론사 45곳)
+1. **자율주행** (언론사 43곳)
+   - 테슬라 자율주행 , EU 27개국 문 열렸다…레벨2 첫 승인[글로벌 모닝 브리... https://www.sedaily.com/article/20127659?ref=naver
    - 美-中 이어 유럽, 테슬라 자율주행 빗장 푼다 https://www.donga.com/news/Economy/article/all/20261217/135214767/2
    - 우회전 일시정지-유턴 척척 ‘K무인택시’, 상암동에 1대뿐… 자율주행 ... https://www.donga.com/news/Economy/article/all/20261217/135215073/2
-   - EU는 ' 테슬라 자율주행' 허용하는데…한국은? https://biz.sbs.co.kr/article_hub/20000353288?division=NAVER
-2. **전기차** (언론사 37곳)
-   - [취재일기] 촉박한 전기차 골든타임, 이젠 ‘간극’ 메울 시간 https://www.joongang.co.kr/article/25488283
-   - 현대차, 2035년까지 전기차 충전기 '25만기' 확대 https://www.ksilbo.co.kr/news/articleView.html?idxno=1075456
-   - “이제 독일차 끝난 건가”…中 전기차 몰다 눈물 흘린 독일 유튜버 https://www.edaily.co.kr/News/Read?newsId=01079126645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+2. **전기차** (언론사 38곳)
+   - 현대 차그룹, 전기차 충전기 25만기 구축 https://www.segye.com/newsView/20261216516728?OutUrl=naver
+   - 유럽이 키운 ‘中 전기차 괴물’, 부메랑 돼 안방 잠식… “미·일·EU 공... https://www.g-enews.com/view.php?ud=2026121615534319750c8c1c064d_1
+   - 중국 전기차 소매 1% 증가 그쳐…출고 물량 17% 급증에 딜러 재고 비상 https://www.g-enews.com/view.php?ud=2026121705403931622bd56fbc3c_1
 3. **현대차** (언론사 27곳)
    - " 신차 급 환골탈태로 돌아왔다"… 현대차, 차세대 하이브리드·AI 품은 '더... https://www.woodkorea.co.kr/news/articleView.html?idxno=93243
    - 현대차 싼타페 ‘ 신차 급 변신’… 판매 부진 뚫는다 https://www.chosun.com/economy/auto/2026/12/17/AGFR4V43PJF27AQQ5AO64U2E4I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -58,71 +58,71 @@
    - 혼다코리아, CB500·CBR500R로 미들급 공략 본격화 https://www.sisaon.co.kr/news/articleView.html?idxno=206955
 
 ## 지금 IT 이슈
-1. **모두** (언론사 32곳)
-   - [사설]품질 한계 드러낸 '모두의 AI ', 신뢰 확보가 급선무 https://www.edaily.co.kr/News/Read?newsId=01164406645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - [출근길 포인트] 외인 반도체 ETF 매수·MBK 제재 해 넘긴다…'모두의 A... https://www.pointdaily.co.kr/news/articleView.html?idxno=330303
-   - “해외 AI 성능의 90%”라더니… 실망 안긴 ‘모두의 AI ’ https://www.chosun.com/economy/tech_it/2026/12/17/6HYGZVCO5ZB7ZHTPHCUVZV6ICU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+1. **통합 대한항공** (언론사 18곳)
+   - 통합 대한항공 출범, 전 세계 41개국 126개 도시 연결…조원태, "핵심가... https://www.consumernews.co.kr/news/articleView.html?idxno=770640
+   - 하늘길 새 역사 시작됐다 … 조원태 회장 “통합 대한항공, 세계 항공산... https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650276.html
+   - 조원태 “퍼스트 무버 항공사로”…통합 대한항공 오늘 출범 http://www.newstomato.com/ReadNews.aspx?no=1324416&inflow=N
 2. **해킹** (언론사 27곳)
+   - [2026 패스트팩트 취재 보고서] 은행 문턱부터 해킹 공지까지…금융소비... https://www.shinailbo.co.kr/news/articleView.html?idxno=5094988
    - 구글, 해킹 막는 AI '제미나이 티타늄' 공개…크롬 결함 140개 적발 https://www.jemin.com/news/articleView.html?idxno=852415
    - ‘ 해킹 공격 여파’ 호주 최대 슈퍼마켓, 연말까지 온라인 쇼핑 중단 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740975&ref=A
-   - 북한 바이낸스 해킹 63억 6,000만 달러 중 27억 달러 동결…소유권 반환... https://www.wikitree.co.kr/articles/1183903
-3. **네이버** (언론사 25곳)
-   - 네이버 AI 에이전트 ‘버드’ 띄웠다 https://www.seoul.co.kr/news/economy/industry/2026/12/17/20261217030001?wlog_tag3=naver
-   - 네이버 AI 에이전트 '버드'… 취향 기억해 예약, 쇼핑·출장준비도 척척 https://www.mt.co.kr/tech/2026/12/17/2026121619465161971
-   - 미용실 예약할때 됐죠?… 네이버 AI 비서 띄웠다 https://www.donga.com/news/Economy/article/all/20261216/135213787/2
-4. **에이전트** (언론사 20곳)
-   - 네이버 AI 에이전트 ‘버드’ 띄웠다 https://www.seoul.co.kr/news/economy/industry/2026/12/17/20261217030001?wlog_tag3=naver
-   - 네이버 AI 에이전트 '버드'… 취향 기억해 예약, 쇼핑·출장준비도 척척 https://www.mt.co.kr/tech/2026/12/17/2026121619465161971
-   - [미국 특징주] 어도비, ' AI 쇼핑 에이전트' 공략 나섰다…브랜드용 AI 에... https://www.newspim.com/news/view/20261217000024
-5. **유출** (언론사 20곳)
-   - 웅진씽크빅 '딸기콩', 개인정보 유출은 없었지만 단독 앱 서비스 종료 https://www.globale.co.kr/news/articleView.html?idxno=42304
-   - 웅진씽크빅, "개인정보 유출 없다"던 딸기콩 결국 접는다 https://www.nbntv.co.kr/news/articleView.html?idxno=4029175
-   - 정보 유출 넘어 '안방' 내주는 AI 에이전트 침해 사고 "실행 권한 뚫린다... https://www.globale.co.kr/news/articleView.html?idxno=42303
-6. **반도체** (언론사 20곳)
-   - 양자 산업 시대 성큼···"韓, 반도체 제조 기술과 접목 필요" https://www.edaily.co.kr/News/Read?newsId=01157846645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - 반도체 ·AI 수요에 석탄발전 폐쇄 늦춘다… 비상용은 최대 9기 https://www.seoul.co.kr/news/society/2026/12/17/20261217006003?wlog_tag3=naver
-   - [출근길 포인트] 외인 반도체 ETF 매수·MBK 제재 해 넘긴다…'모두의 A... https://www.pointdaily.co.kr/news/articleView.html?idxno=330303
+3. **모두** (언론사 26곳)
+   - ‘K-개인 비서’ 잡아라⋯ ‘버드·모두의 AI ' 출격, 불붙은 초기 이용자... https://www.viva100.com/article/20261216500923
+   - ‘모두의 AI ’에 건강 상담 해보니…챗GPT·제미나이와 차이는 https://www.kukinews.com/article/view/kuk202612160205?mtm_campaign=naver
+   - “카카오 평판 해치면 법적 책임”… ‘모두의 AI ’ 톡톡박사 약관 논란... https://biz.chosun.com/it-science/ict/2026/12/17/YSOGVMEEMZEOZEO2LILZ2AROTE/?utm_source=naver&utm_medium=original&utm_campaign=biz
+4. **네이버** (언론사 24곳)
+   - 네이버도 ‘버드’ 출격… AI 에이전트 경쟁 https://www.segye.com/newsView/20261216516512?OutUrl=naver
+   - "예약 변경에 장보기까지"…네이버 '버드' 일 시켜보니[잇:써봐] https://www.edaily.co.kr/News/Read?newsId=01282486645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 자전거 타는 펠리컨, 네이버 '버드'로 그려봤더니…챗GPT급이네 [IT썰] https://www.mt.co.kr/tech/2026/12/17/2026121622191351347
+5. **에이전트** (언론사 19곳)
+   - 네이버도 ‘버드’ 출격… AI 에이전트 경쟁 https://www.segye.com/newsView/20261216516512?OutUrl=naver
+   - 플랫폼 주권 VS 이용자 기반...에이전트 등장에 여행·예약 업계 '셈법 ... https://news.mtn.co.kr/article/2026121616145090990
+   - 쫓겨나고 쫓아내는 ‘땅따먹기’ AI 에이전트 전쟁 https://www.chosun.com/economy/tech_it/2026/12/17/Q4ZKCAFS3FERHORR6S7YEMCY2E/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+6. **보안** (언론사 22곳)
+   - AIDC 구축 본격화, 물리 보안 기준 정립할 때 [기고] https://it.chosun.com/news/articleView.html?idxno=3000000003486
+   - "AI 맹목적으로 믿다간 당한다"…노드 VPN, 내년 보안 위협 6가지 경고 https://www.newsis.com/view/NISX20261216_0003911961
+   - 구글, 사이버 보안 모델 '제미나이 티타늄' 출시...미소스도 앞서 https://www.aitimes.com/news/articleView.html?idxno=218530
 
 ## 최근 자동차·오토바이 소식
+- 한국산 자동차 부품, EU산 인정 '빨간불' (yna.co.kr) https://www.yna.co.kr/view/AKR20261217008200098?input=1195m
+- [2026 보험업 결산] ③실손·간병보험 구조개편…손보사 수익성 관리 고... (fins.co.kr) http://www.fins.co.kr/news/articleView.html?idxno=110996
+- 현대 차그룹, 전기차 충전기 25만기 구축 (segye.com) https://www.segye.com/newsView/20261216516728?OutUrl=naver
+- 럭셔리 SUV는 조용해야 한다?…X5는 '운전의 맛' 택했다 [타봤어요] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01272646645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [목요일 아침에] 구성의 오류와 ‘인작대전’ (sedaily.com) https://www.sedaily.com/article/20127608?ref=naver
+- [2026 모빌리티 10대 뉴스] 현대차그룹, '피지컬 AI' 기업 도약…통합 대... (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=307159
+- [직썰 2026 결산] 관세·중국차 파고 넘은 K자동차…수출 호조 속 내수 ... (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=157209
+- [2027 생생 車산업 전망] ② 금융위기 이후 최악의 2026년...내년 국산차... (livebiz.today) https://www.livebiz.today/news/articleView.html?idxno=207691
+- 기아 텔루라이드 HEV, 데뷔 첫해 美 '베스트10' 등극 '쾌거' (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111147
+- 싱가포르 제친 서울, 이젠 파리 정조준…'글로벌 톱3' 도전 (yna.co.kr) https://www.yna.co.kr/view/AKR20261216165000004?input=1195m
+- 유럽이 키운 ‘中 전기차 괴물’, 부메랑 돼 안방 잠식… “미·일·EU 공... (g-enews.com) https://www.g-enews.com/view.php?ud=2026121615534319750c8c1c064d_1
+- 중국 전기차 소매 1% 증가 그쳐…출고 물량 17% 급증에 딜러 재고 비상 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121705403931622bd56fbc3c_1
+- 테슬라 자율주행 , EU 27개국 문 열렸다…레벨2 첫 승인[글로벌 모닝 브리... (sedaily.com) https://www.sedaily.com/article/20127659?ref=naver
+- "트럼프·시진핑 회담, 성과 적고 관계 치중…中압박기회 놓쳐" (newsis.com) https://www.newsis.com/view/NISX20261217_0003912293
+- 내년에도 주택시장 위축…건설사 새 먹거리는 데이터센터 (newsis.com) https://www.newsis.com/view/NISX20261216_0003912149
+- 롯데케미칼 인니 법인, 수출 100만t 돌파…인니 보호정책 수혜 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121705052317568c1ed9d56c_1
+- [사설] 李·트럼프 ‘마러라고 회담’… 안보·통상 현안 매듭 풀어야 (seoul.co.kr) https://www.seoul.co.kr/news/editOpinion/editorial/2026/12/17/20261217027008?wlog_tag3=naver
+- 테슬라 그록, 계정 없이 길 안내·문자 되지만 식당 예약은 프리미엄 구... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183908
+- 세레브라스 급등이 던진 신호…한미반도체·이오테크닉스 매수 움직일까 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514982
 - 현대 차 싼타페, H자 후미등 바꿔…세계 첫 트렁크 문 충돌 예방 기능 (seoul.co.kr) https://www.seoul.co.kr/news/economy/car/2026/12/17/20261217030002?wlog_tag3=naver
-- 인천공항 착륙한 ‘벤츠의 유혹’ (seoul.co.kr) https://www.seoul.co.kr/news/economy/car/2026/12/17/20261217032004?wlog_tag3=naver
-- “서울은 세계가 배우는 도시혁신의 실험실” (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/17/20261217018010?wlog_tag3=naver
-- AI발 컴퓨터 혁명 온다…칩 없는 양자컴 승부 걸 때 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01170966645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- [경제 단신] 한화오션, 중형 가스운반선 2척 수주 외 (segye.com) https://www.segye.com/newsView/20261216516739?OutUrl=naver
-- 오토바이 금지, 집회도 안 돼… 배달라이더만 찍어 장벽 높였다 (seoul.co.kr) https://www.seoul.co.kr/news/society/2026/12/17/20261217008004?wlog_tag3=naver
-- 굴뚝산업의 AI 대전환…혁신과 생존의 갈림길에 서다 [2026결산/총론 中... (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026120708342901655
-- “내 정보는 공공재” 자조까지…전국민 올해 1번 이상 털렸다 [팩플] (joongang.co.kr) https://www.joongang.co.kr/article/25488323
-- 골든타임 지킬 ‘넓은 구급차’ 법 만들어도…도입할 차량이 없다 (joongang.co.kr) https://www.joongang.co.kr/article/25488328
-- “중국 두 달만 오가도 월 2000만원”…교수·포닥에 수상한 메일 (joongang.co.kr) https://www.joongang.co.kr/article/25488315
-- EU·인도, FTA 서명...세계 GDP 25% 차지하는 거대시장 탄생 (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612170454175115
-- 美-中 이어 유럽, 테슬라 자율주행 빗장 푼다 (donga.com) https://www.donga.com/news/Economy/article/all/20261217/135214767/2
-- 우회전 일시정지-유턴 척척 ‘K무인택시’, 상암동에 1대뿐… 자율주행 ... (donga.com) https://www.donga.com/news/Economy/article/all/20261217/135215073/2
-- 풀스택 로봇 솔루션… 보안-검사-제조물류 혁신 (donga.com) https://www.donga.com/news/Economy/article/all/20261216/135206191/2
-- EU·인도, 20년 만에 역사적 FTA 서명…인구 20억 거대 시장 탄생 (goodnews1.com) https://www.goodnews1.com/news/articleView.html?idxno=467591
-- 20억명 거대 시장 탄생…EU·인도, FTA 서명 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000353294?division=NAVER
-- [시론] 2027년 10대 전략 기술 트렌드 전망 (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612130037478430031
-- EU는 ' 테슬라 자율주행' 허용하는데…한국은? (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000353288?division=NAVER
-- 테슬라 주행 보조, EU 27개국서 승인…프랑스는 내년 1월 가동 전망 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121617331968349a1f309431_1
-- " 신차 급 환골탈태로 돌아왔다"… 현대차, 차세대 하이브리드·AI 품은 '더... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93243
 
 ## 최근 IT 소식
-- 구글, 해킹 막는 AI '제미나이 티타늄' 공개…크롬 결함 140개 적발 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=852415
-- 4색 광원·컬러 필터 합쳤다… LG 프리미엄 ‘청록색 TV’ (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2026/12/17/20261217032005?wlog_tag3=naver
-- 네이버 AI 에이전트 ‘버드’ 띄웠다 (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2026/12/17/20261217030001?wlog_tag3=naver
-- 내년 116조원 규모로 성장 '사이버 보안' 새 먹거리로 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01190646645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- [사설]품질 한계 드러낸 '모두의 AI ', 신뢰 확보가 급선무 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01164406645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 양자 산업 시대 성큼···"韓, 반도체 제조 기술과 접목 필요" (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01157846645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 3분기 107조 벌고도 ‘연봉 동결’…삼성전자 임원 600명에 무슨 일이 (segye.com) https://www.segye.com/newsView/20261217501189?OutUrl=naver
-- 반도체 ·AI 수요에 석탄발전 폐쇄 늦춘다… 비상용은 최대 9기 (seoul.co.kr) https://www.seoul.co.kr/news/society/2026/12/17/20261217006003?wlog_tag3=naver
-- 카톡서 주문·결제까지…카카오, 사업자용 AI 연동 플랫폼 출시 (sedaily.com) https://www.sedaily.com/article/20127524?ref=naver
-- "작고 귀여운 건 우리도 있다"…먼작귀 열풍에 자체 IP 앞세우는 식품업... (newsis.com) https://www.newsis.com/view/NISX20261216_0003911589
-- [출근길 포인트] 외인 반도체 ETF 매수·MBK 제재 해 넘긴다…'모두의 A... (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330303
-- “내 정보는 공공재” 자조까지…전국민 올해 1번 이상 털렸다 [팩플] (joongang.co.kr) https://www.joongang.co.kr/article/25488323
-- [글로벌 비즈 브리핑] "트럼프 행정부, 삼성 지분 15% 달라"..."가짜뉴스... (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000353306?division=NAVER
-- 라인플러스, ‘액트엔진 AI ’ SaaS 오픈 베타 출시 ···코딩 없이 10분 ... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612170444003?pt=nv
-- ‘ 해킹 공격 여파’ 호주 최대 슈퍼마켓, 연말까지 온라인 쇼핑 중단 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740975&ref=A
-- 공정위 칼 빼들자 미국 재계 반발…이마트·롯데쇼핑 수혜 볼까 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514977
-- 고립가구 지키는 똑똑안부확인, AI 기술로 짓는 돌봄 (donga.com) https://www.donga.com/news/Economy/article/all/20261216/135206201/2
-- 꿈도 사치인 가족돌봄 청년에 ‘생활비 버팀목’ 받친다 (donga.com) https://www.donga.com/news/Society/article/all/20261217/135214126/2
-- ‘디지털 유산 정리’ 커지는 관심… 폰 열어줄 업체 찾는 유족들 (donga.com) https://www.donga.com/news/Society/article/all/20261217/135215143/2
-- 사각, AI 다음 진화 ‘초개인화’로 글로벌 시장 선도 (donga.com) https://www.donga.com/news/Economy/article/all/20261216/135206138/2
+- [상품백서] 홈캠 뭐 쓸까?...LG유플러스 'Lite'-QHD 화질·피해 보상, KT ... (consumernews.co.kr) https://www.consumernews.co.kr/news/articleView.html?idxno=768779
+- 연말 비수기에도 1380억 '통 큰 발주'…K-소부장, 삼성전자發 '훈풍' (news1.kr) https://www.news1.kr/industry/sb-founded/6388707
+- 대한항공 '메가 캐리어' 탄생…독과점·소비자 보호 과제 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124313
+- 통합 대한항공 출범, 전 세계 41개국 126개 도시 연결…조원태, "핵심가... (consumernews.co.kr) https://www.consumernews.co.kr/news/articleView.html?idxno=770640
+- 네이버도 ‘버드’ 출격… AI 에이전트 경쟁 (segye.com) https://www.segye.com/newsView/20261216516512?OutUrl=naver
+- ‘K-개인 비서’ 잡아라⋯ ‘버드·모두의 AI ' 출격, 불붙은 초기 이용자... (viva100.com) https://www.viva100.com/article/20261216500923
+- 오픈 AI ·메타에 맞선 네카오·통신3사⋯ ‘토종 AI 비서’의 게임 체인저... (viva100.com) https://www.viva100.com/article/20261216501065
+- 아이폰 잇겠다던 애플 비전 프로…3년도 안 돼 단종되나[모닝폰] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01285766645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- "예약 변경에 장보기까지"…네이버 '버드' 일 시켜보니[잇:써봐] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01282486645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 현대차그룹, 전기차 충전기 25만기 구축 (segye.com) https://www.segye.com/newsView/20261216516728?OutUrl=naver
+- 삼전 DX ‘임원 전원 연봉 동결’ 배수진 (segye.com) https://www.segye.com/newsView/20261216516741?OutUrl=naver
+- ‘모두의 AI ’에 건강 상담 해보니…챗GPT·제미나이와 차이는 (kukinews.com) https://www.kukinews.com/article/view/kuk202612160205?mtm_campaign=naver
+- 플랫폼 주권 VS 이용자 기반...에이전트 등장에 여행·예약 업계 '셈법 ... (mtn.co.kr) https://news.mtn.co.kr/article/2026121616145090990
+- [기자평] 흔들리는 보건의료 전산망 신뢰, 이대로 괜찮은가 (dailypharm.com) https://www.dailypharm.com/user/news/345833?REFERER=NP
+- "알리코제약 팀장입니다"…CSO에 금융상품 권유한 사칭범 (dailypharm.com) https://www.dailypharm.com/user/news/345826?REFERER=NP
+- 하늘길 새 역사 시작됐다 … 조원태 회장 “통합 대한항공, 세계 항공산... (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650276.html
+- 조원태 “퍼스트 무버 항공사로”…통합 대한항공 오늘 출범 (newstomato.com) http://www.newstomato.com/ReadNews.aspx?no=1324416&inflow=N
+- 백화점株 급락… 근거있는 우려인가 과도한 비관인가 (viva100.com) https://www.viva100.com/article/20261216500839
+- 대한항공, 아시아나 통합 마무리…‘통합 대한항공’ 날아 오른다 (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=2026121617025894300ecbf9426b_23
+- SK하이닉스, 2028년 'AAA' 입성 눈앞…메모리 첫 등극 예고 (newstopkorea.com) https://www.newstopkorea.com/ko-kr/articles/49754

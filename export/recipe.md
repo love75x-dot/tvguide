@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-16 17:09 (한국 시간)
+갱신: 2026-12-16 18:10 (한국 시간)
 ## 최근 방송·유튜브 레시피 기사
 - 전인화, 남편 유동근 사로잡은 집밥 레시피 공개 …시어머니 비법까지 (queen.co.kr) http://www.queen.co.kr/news/articleView.html?idxno=468054
 - "시모 레시피 물려받았다" 전인화, 남편 유동근 입맛 사로잡은 집밥 공... (news1.kr) https://www.news1.kr/entertain/broadcast-tv/6388540

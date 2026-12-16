@@ -1,40 +1,40 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-16 17:09 (한국 시간)
+갱신: 2026-12-16 18:10 (한국 시간)
 ## 지금 자동차 이슈
-1. **자율주행** (언론사 45곳)
-   - 현대 차, 전남광주 자율주행 AI 경로 보정… 내년 초 라이다 추가 https://www.bloter.net/news/articleView.html?idxno=681528
-   - 대구경북 자율주행 지정 권한 확대…운영 내실화는 과제 https://www.kbmaeil.com/article/20261216500391
-   - [급등락주 짚어보기] 테슬라 EU 승인 기대에 자율주행 주 '불기둥'…깨끗... https://www.etoday.co.kr/news/view/2661842
-2. **전기차** (언론사 42곳)
-   - 전기차 배터리의 두 번째 삶…가정용 ESS로 전기료 절반 줄여 http://www.4th.kr/news/articleView.html?idxno=2124330
-   - 전기차 화재 잡는 대학생들 떴다, 경남대·창신대 팀 대상 http://www.hansbiz.co.kr/news/articleView.html?idxno=895033
-   - "독일 자동차는 끝났다" 유튜버 오열...中 전기차 시승 영상 화제 https://www.ytn.co.kr/_ln/0104_202612161648319227
-3. **현대차** (언론사 37곳)
-   - [리포트] 현대차, 아반떼·투싼 이어 싼타페도 ' 신차 급' 재단장 http://www.paxetv.com/news/articleView.html?idxno=289585
-   - 현대차, 싼타페 확 바꿨다… 차세대 하이브리드·플레오스 첫 적용 https://it.chosun.com/news/articleView.html?idxno=3000000003539
-   - 송호성 기아 사장, 인도서 형님 현대차 'SUV 왕좌' 넘본다 https://www.insightkorea.co.kr/news/articleView.html?idxno=261543
-4. **싼타페** (언론사 37곳)
-   - [리포트] 현대차, 아반떼·투싼 이어 싼타페도 ' 신차 급' 재단장 http://www.paxetv.com/news/articleView.html?idxno=289585
-   - 현대차, 싼타페 확 바꿨다… 차세대 하이브리드·플레오스 첫 적용 https://it.chosun.com/news/articleView.html?idxno=3000000003539
-   - 3년여만에 확 달라진 싼타페… 외장도, 심장도 바꿨다 https://www.kmib.co.kr/article/20261216501332
-5. **로봇** (언론사 23곳)
-   - 美반도체에 中로봇 '맞불'…미·중 AI 패권 전선 확대 https://www.newsis.com/view/NISX20261216_0003911697
-   - 퀄컴 "드래곤윙으로 피지컬 AI 시대 '로봇 두뇌' 주도" https://zdnet.co.kr/view/?no=20261216110719
-   - 전주, 신뢰·안전 기반 피지컬AI 산업 육성…로봇 검·인증 지원 확대 https://view.asiae.co.kr/article/2026121616262581514
-6. **투자** (언론사 20곳)
-   - LG이노텍, 반도체 기판 '조 단위' 투자로 경쟁사와 정면 승부 https://www.econovill.com/news/articleView.html?idxno=761127
-   - LG이노텍, AI 기판에 3조 투자하는 이유 https://news.bizwatch.co.kr/article/industry/2026/12/16/0017
-   - 산업장관, 美 76억 달러 추가 투자 요구에 타당성 검토 https://www.newscj.com/news/articleView.html?idxno=3458067
+1. **자율주행** (언론사 46곳)
+   - '테슬라 자율주행 ' 유럽 전역 허용 눈앞...한국은 인증 필요 https://www.ytn.co.kr/_ln/0104_202612161809005434
+   - 테슬라 자율주행 독주…3대 시장 다 뚫었다 https://www.sedaily.com/article/20127599?ref=naver
+   - 유럽 뚫었지만 한국은 외면…테슬라 자율주행 기약 없다 https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160085&t=NNv
+2. **전기차** (언론사 41곳)
+   - BMW iX3, 안전 평가서 종합 최고점· 전기차 유일 '1등급' https://www.m-i.kr/news/articleView.html?idxno=2031963
+   - 韓부품은 되고 완성차는 안된다…현대차 유럽 전기차 70% '역외산' https://www.mt.co.kr/industry/2026/12/16/2026121614154866894
+   - [단독] 삼성SDI, 미국서 전기차 LFP 배터리 만든다 https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160083&t=NNv
+3. **싼타페** (언론사 33곳)
+   - AI 품고 컴백 '더 뉴 싼타페'…중형SUV 첫 차세대 하이브리드 장착 https://www.asiatoday.co.kr/kn/view.php?key=20261217010006911
+   - 현대 차, 3년 만에 싼타페 부분변경 모델 공개…차세대 하이브리드 적용 http://www.kdfnews.com/news/articleView.html?idxno=192366
+   - 내수 한파 속 싼타페 새 단장…현대차, 안방·북미 투트랙 https://www.sentv.co.kr/article/view/sentv202612160082
+4. **현대차** (언론사 32곳)
+   - [단독] 현대차 , R&D본부에 원가 혁신 조직 신설 https://www.hankyung.com/article/2026121646421
+   - [단독] '차값 비싼데 중국차 살까?'…현대차 결국 '중대 결단' https://www.hankyung.com/article/2026121646421
+   - 韓부품은 되고 완성차는 안된다…현대차 유럽 전기차 70% '역외산' https://www.mt.co.kr/industry/2026/12/16/2026121614154866894
+5. **로봇** (언론사 24곳)
+   - 보스턴다이나믹스, 내년 하반기 택배 배송 현장에 로봇 '스팟' 투입 http://www.kdfnews.com/news/articleView.html?idxno=192367
+   - 현대차그룹 로봇 스팟, 내년 하반기부터 미국서 택배 배달 https://thedrive.co.kr/news/newsview.php?ncode=1065603043254987
+   - SK인텔릭스, 웰니스 로봇에 AI 경쟁력 입증…나무엑스 기술력 인정받았... https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065602851003417
+6. **BMW iX3** (언론사 12곳)
+   - BMW iX3, 안전 평가서 종합 최고점· 전기차 유일 '1등급' https://www.m-i.kr/news/articleView.html?idxno=2031963
+   - 더 뉴 BMW iX3, 올해 가장 안전한 차 선정···종합 89.3점 최고점 http://www.enewstoday.co.kr/news/articleView.html?idxno=2505264
+   - BMW iX3, 국내 '올해의 안전한 차' 등극 https://www.econovill.com/news/articleView.html?idxno=761148
 
 ## 지금 화제인 차
-- **싼타페** 기사 40건 · 출시
-- **A6** 기사 6건
+- **싼타페** 기사 36건 · 출시
+- **A6** 기사 7건
 - **셀토스** 기사 6건
+- **모델 Y** 기사 3건 · 리콜, 보조금
 - **투싼** 기사 3건 · 판매 1위
 - **EX30** 기사 3건
 - **팰리세이드** 기사 2건
 - **GV80** 기사 2건
-- **CBR** 기사 2건
 
 ## 출시 달력
 - 스타리아: out 2026-12-10 — 현대 차, 일본에 전기 스타리아 출시 …560km 주행으로 법인 시장 공략
@@ -43,93 +43,97 @@
 - 싼타페: out 2026-12-16 — [신아일보 tv] 현대 차 '싼타페' 페이스 리프트 출시
 
 ## 지금 오토바이 이슈
-1. **오토바** (언론사 41곳)
-   - 아파트 "배달 오토바이 출입금지"…배민·쿠팡이츠·요기요 속앓이 https://zdnet.co.kr/view/?no=20261216160926
-   - “시위 막아달라”…배달 오토바이 막은 청담 아파트 ‘집회 제한’ 공... https://www.mk.co.kr/article/12235711
-   - '배달 오토바이 출입금지' 청담 아파트…라이더유니온 인권위 진정, 입... https://www.eroun.net/news/articleView.html?idxno=99288
-2. **청담르엘** (언론사 8곳)
-   - “배달노동자만 출입 제한은 차별”…라이더유니온, 청담르엘 인권위 진... https://www.hani.co.kr/arti/society/labor/1292310.html
-   - '배달 오토바이 는 NO'..특권층 논란 부른 청담르엘 인권위로 https://realty.chosun.com/site/data/html_dir/2026/12/16/2026121602131.html
-   - 청담르엘 집회 금지 요청에 라이더유니온 "목소리 막나" https://www.newsclaim.co.kr/news/articleView.html?idxno=3087261
-3. **라이더 분신** (언론사 4곳)
+1. **배달 오토바** (언론사 24곳)
+   - 배달 오토바이 막은 청담 아파트, 이번엔 집회 제한 요청…라이더들 반... https://www.kukinews.com/article/view/kuk202612160214?mtm_campaign=naver
+   - 배달 오토바이 막았던 강남 아파트… 이번엔 경찰에 '이런 요청'까지 했... https://www.wikitree.co.kr/articles/1183835
+   - ‘배달 오토바이 금지’ 청담 아파트, 집회 금지 요청…“입주민 안전 ... https://www.donga.com/news/Society/article/all/20261216/135212612/1
+2. **분신 시도** (언론사 16곳)
+   - 배달기사 분신 시도에 “집회 막아달라”…청담르엘에 라이더들 반발 https://biz.heraldcorp.com/article/10971549?ref=naver
+   - ‘경비 초소’에 ‘분신 시도’까지…‘ 오토바이 배달’ 갈등 고조 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739608&ref=A
    - " 오토바이 허용하라!" 라이더 '분신 시도'‥난리 난 청담동 https://imnews.imbc.com/replay/2026/nwdesk/article/10000809_37004.html
-   - 청담동 아파트서 라이더 분신 시도…"출입통제 항의" http://www.yonhapnewstv.co.kr/news/MYH20261215165903Gtl
-   - 라이더 분신 시도 논란 속 청담동 아파트 출입 통제 https://www.newspim.com/news/view/20261215001094
-4. **출입 갈등** (언론사 3곳)
+3. **오토바 운전자** (언론사 7곳)
+   - 영등포 시내버스 8중 추돌… 오토바이 운전자 숨져 https://www.gokorea.kr/news/articleView.html?idxno=889473
+   - 영등포 시내버스 8중 추돌… 오토바이 운전자 숨지고 2명 부상 https://www.gokorea.kr/news/articleView.html?idxno=889366
+   - 영등포청과시장 사거리 8중 추돌… 오토바이 운전자 사망 https://news.tf.co.kr/read/life/2401349.htm
+4. **아파트 출입** (언론사 4곳)
+   - ‘아파트 출입 제한’에 라이더 vs 주민 갈등 폭발…배달앱은 뒷짐졌다 https://www.joongang.co.kr/article/25488164
    - 입주민 안전 vs 라이더 노동권…인권위로 간 아파트 출입 갈등 https://www.sedaily.com/article/20127490?ref=naver
-   - [종합] 청담 아파트 배달 이륜차 출입 갈등↑…인권위 진정·집회 제한 https://www.newspim.com/news/view/20261216000945
-   - 배달 오토바이 출입 갈등 빚은 청담동 아파트 앞서 배달기사 분신 시도 http://www.starnewsk.com/news/articleView.html?idxno=62242
-5. **혼다코리아** (언론사 3곳)
+   - 라이더 분신 시도 논란 속 청담동 아파트 출입 통제 https://www.newspim.com/news/view/20261215001094
+5. **라이더유니온** (언론사 4곳)
+   - “배달노동자만 출입 제한은 차별”…라이더유니온, 청담르엘 인권위 진... https://www.hani.co.kr/arti/society/labor/1292310.html
+   - '배달 오토바이 출입금지' 청담 아파트…라이더유니온 인권위 진정, 입... https://www.eroun.net/news/articleView.html?idxno=99288
+   - 청담르엘 집회 금지 요청에 라이더유니온 "목소리 막나" https://www.newsclaim.co.kr/news/articleView.html?idxno=3087261
+6. **혼다코리아** (언론사 3곳)
    - 혼다코리아, 500cc급 4기통 모터사이클 2종 출시 ⋯ 1068만원부터 https://www.autodaily.co.kr/news/articleView.html?idxno=603047
    - 혼다코리아, 이륜차 판매망 재건 속도 낸다 http://autotimes.co.kr/detail.php?number=690403&thread=27
    - 혼다코리아, CB500·CBR500R로 미들급 공략 본격화 https://www.sisaon.co.kr/news/articleView.html?idxno=206955
 
 ## 지금 IT 이슈
-1. **보안** (언론사 40곳)
-   - 신한금융, 스틸리언과 금융 보안 협약...그룹사 취약점 선제 점검 https://www.womentimes.co.kr/news/articleView.html?idxno=108894
-   - AI 해킹 위협 커지자… 신한금융, 화이트해커와 손잡고 보안 강화 http://www.biztribune.co.kr/news/articleView.html?idxno=364521
-   - 오라클 DB에 24년간 숨은 치명적 취약점…韓 보안 기업이 찾아냈다 https://www.donga.com/news/It/article/all/20261216/135212309/2
+1. **보안** (언론사 35곳)
+   - 금융 보안 원, 중소금융사 380곳 보안 지원 … 20여 곳 24시간 무상 관제 https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650272.html
+   - 롯데 이어 현대카드도 뚫렸다...카드업계 '보안 사각지대' 재점검 시급 https://www.wikileaks-kr.org/news/articleView.html?idxno=196404
+   - 금융 보안 원, 전자금융업자 20여곳 24시간 해킹 감시…내년 확대 https://www.dailian.co.kr/news/view/1728274/?sc=Naver
 2. **모두** (언론사 32곳)
-   - 솔트룩스, '모두의 AI ' 서비스 '이음큐브' 공공 에이전트 구축 https://www.ziksir.com/news/articleView.html?idxno=157232
-   - 배경훈 부총리 "모두의 AI , 피클과 연동 고민…미팅 요청 중" https://www.aitimes.com/news/articleView.html?idxno=218527
-   - 우려와 기대 사이… '모두의 AI ' 가능성은 https://www.sisaweek.com/news/articleView.html?idxno=239577
-3. **유출** (언론사 27곳)
-   - 바이버, 외부 해킹 침해사고로 고객 615명 개인정보 유출 https://www.globale.co.kr/news/articleView.html?idxno=42293
-   - 김제사랑상품권 카드 정보 유출 의심…18건 긴급 정지 https://www.newsfreezone.co.kr/news/articleView.html?idxno=724820
-   - 김제사랑상품권 정보 유출 의심에 긴급 대응 http://www.jjn.co.kr/news/articleView.html?idxno=1060289
-4. **에이전트** (언론사 22곳)
-   - [IT 투데이] 네이버, 개인형 AI 에이전트 '버드' 선봬 外 https://news.dealsitetv.com/articles/180154
-   - 카카오, AI 에이전트 연동 플랫폼 ‘카나나 비즈니스 커넥트’ 출시 https://ditoday.com/%ec%b9%b4%ec%b9%b4%ec%98%a4-ai-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8a%b8-%ec%97%b0%eb%8f%99-%ed%94%8c%eb%9e%ab%ed%8f%bc-%ec%b9%b4%eb%82%98%eb%82%98-%eb%b9%84%ec%a6%88%eb%8b%88%ec%8a%a4-%ec%bb%a4/
-   - 사람인, AI 기반 기업용 '인재풀 에이전트' 출시 https://www.ziksir.com/news/articleView.html?idxno=157225
-5. **해킹** (언론사 25곳)
-   - 바이버, 외부 해킹 침해사고로 고객 615명 개인정보 유출 https://www.globale.co.kr/news/articleView.html?idxno=42293
-   - 증권사, 해킹 대응해 해외 IP 접속 제한 확산 https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612161418126850608
-   - AI 해킹 위협 커지자… 신한금융, 화이트해커와 손잡고 보안 강화 http://www.biztribune.co.kr/news/articleView.html?idxno=364521
-6. **네이버** (언론사 20곳)
-   - [IT 투데이] 네이버, 개인형 AI 에이전트 '버드' 선봬 外 https://news.dealsitetv.com/articles/180154
-   - 네이버 버드 출시 ...검색부터 쇼핑·예약까지 대신하는 AI 에이전트 비서 https://www.christiantoday.co.kr/news/379370
-   - 네이버, 개인형 AI 에이전트 앱 '버드' 출시 https://www.ziksir.com/news/articleView.html?idxno=157227
+   - 정부는 '모두의 AI ' 출시 , 교육부는 유료 AI 구독 지원…정책 엇박자 https://www.joongboo.com/news/articleView.html?idxno=363745532
+   - '피클' 150만 독주에 추격전 나선 '모두의 AI …'에이닷올' 첫날 41만명 몰... https://www.newsis.com/view/NISX20261216_0003912099
+   - 2040년까지 석탄발전 60기 모두 폐지…최대 9기는 안보 전원으로 남긴다 https://news.sbs.co.kr/news/endPage.do?news_id=N1008896393&plink=ORI&cooper=NAVER
+3. **에이전트** (언론사 22곳)
+   - [이슈플러스] 네이버 ‘버드’도 가세… AI 에이전트 경쟁 격화 https://www.sentv.co.kr/article/view/sentv202612160093
+   - 네이버, AI 에이전트 ‘버드’ 출시 https://www.sedaily.com/article/20127583?ref=naver
+   - [카드 뉴스브리핑] 카카오페이, AI 에이전트 결제 서비스 제공 https://www.asiatime.co.kr/article/20261216500405
+4. **해킹** (언론사 25곳)
+   - '차관급 교장체제 13년이 만든 폐쇄운영' 한국영재 해킹 파문까지..'과기... https://www.veritas-a.com/news/articleView.html?idxno=643132
+   - 금융 보안 원, 전자금융업자 20여곳 24시간 해킹 감시…내년 확대 https://www.dailian.co.kr/news/view/1728274/?sc=Naver
+   - NHN 일본 클라우드 법인도 해킹 …고객사 34곳 데이터 유출 https://news.mtn.co.kr/article/2026121617434592680
+5. **유출** (언론사 25곳)
+   - OK저축은행, 개인정보 유출 고객 전원에 명의보호 서비스 1년 제공 https://daily.hankooki.com/news/articleView.html?idxno=1436245
+   - 제약·바이오업계, 개인정보 잇따라 유출 ‘적신호’…연구개발·건강·... http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/16/2026121680172.html
+   - 삼성바이오 영업비밀 유출 직원 2심…국가핵심기술 인정·집유 http://www.4th.kr/news/articleView.html?idxno=2124345
+6. **네이버** (언론사 24곳)
+   - [이슈플러스] 네이버 ‘버드’도 가세… AI 에이전트 경쟁 격화 https://www.sentv.co.kr/article/view/sentv202612160093
+   - 네이버, AI 에이전트 ‘버드’ 출시 https://www.sedaily.com/article/20127583?ref=naver
+   - SK텔레콤, AI 비서 오류 피해 보험 검토…네이버는 사안별 대응 https://sateconomy.co.kr/news/view/1065602913455098
 
 ## 최근 자동차·오토바이 소식
-- [하성용의 스마트카‘톡’] 해외 생산이 늘수록 국내 자동차 부품 생태계... (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261216501133
-- “도시가 스스로 이해하고 움직인다”…대한민국 최초 원주 ‘AI 특화 시... (kwnews.co.kr) https://www.kwnews.co.kr/article/20261216501294
-- 코스피, 장 초반 급락 후 반등…5000선은 지켰다 (sisafocus.co.kr) http://www.sisafocus.co.kr/news/articleView.html?idxno=369085
-- 전기차 배터리의 두 번째 삶…가정용 ESS로 전기료 절반 줄여 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124330
-- 현대 차, 전남광주 자율주행 AI 경로 보정… 내년 초 라이다 추가 (bloter.net) https://www.bloter.net/news/articleView.html?idxno=681528
-- A6·Q5로 부활한 아우디…내년 대형 SUV 'Q9' 띄운다 (news2day.co.kr) https://www.news2day.co.kr/article/20261215500295
-- 대구경북 자율주행 지정 권한 확대…운영 내실화는 과제 (kbmaeil.com) https://www.kbmaeil.com/article/20261216500391
-- [리포트] 현대차, 아반떼·투싼 이어 싼타페도 ' 신차 급' 재단장 (paxetv.com) http://www.paxetv.com/news/articleView.html?idxno=289585
-- 현대 차그룹, 충전 사업 엔지니어링으로 통합…2035년 25만기 확대 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=307217
-- [게임월드] 크래프톤ㆍ스마일게이트ㆍ엔씨ㆍ넷마블ㆍ펄어비스ㆍ카카오... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612161656189930665
-- [급등락주 짚어보기] 테슬라 EU 승인 기대에 자율주행 주 '불기둥'…깨끗... (etoday.co.kr) https://www.etoday.co.kr/news/view/2661842
-- 국토부 "中산 테슬라 FSD, 국내 도로 맞춰 안전성 검증" (fnnews.com) https://www.fnnews.com/news/202612161656406806
-- 렉서스 NX·볼보 XC60, 수입 내연기관 톱10… 인기 비결은? (sisaweek.com) https://www.sisaweek.com/news/articleView.html?idxno=239576
-- 낸드 고점론에…삼성전자 "온디바이스 시장에서 낸드 수요 증가" (mtn.co.kr) https://news.mtn.co.kr/article/2026121616514381769
-- 전기차 화재 잡는 대학생들 떴다, 경남대·창신대 팀 대상 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=895033
-- 옵트론텍, 90억 원 규모 전환사채 발행… 자율주행 렌즈 생산라인 구축 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4125336
-- 중국차 시승하다 눈물 흘린 독일차 전문가…“일자리 잃을 노동자 생각... (donga.com) https://www.donga.com/news/Economy/article/all/20261216/135212077/2
-- “차량이 생활공간으로”…오토앤, SDV 시대 새 판 짠다[코스닥人] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04214806645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 아마존에 파트너 뺏긴 美 택배사⋯ 현대 차그룹 ‘스팟’ 택했다 (viva100.com) https://www.viva100.com/article/20261216501237
-- 美반도체에 中로봇 '맞불'…미·중 AI 패권 전선 확대 (newsis.com) https://www.newsis.com/view/NISX20261216_0003911697
+- BMW iX3, 안전 평가서 종합 최고점· 전기차 유일 '1등급' (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2031963
+- [단독] 현대차 , R&D본부에 원가 혁신 조직 신설 (hankyung.com) https://www.hankyung.com/article/2026121646421
+- [단독] '차값 비싼데 중국차 살까?'…현대차 결국 '중대 결단' (hankyung.com) https://www.hankyung.com/article/2026121646421
+- [여적]EU의 ‘탈중국’ 선언 (khan.co.kr) https://www.khan.co.kr/article/202612161810001
+- 韓부품은 되고 완성차는 안된다…현대차 유럽 전기차 70% '역외산' (mt.co.kr) https://www.mt.co.kr/industry/2026/12/16/2026121614154866894
+- '테슬라 자율주행 ' 유럽 전역 허용 눈앞...한국은 인증 필요 (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612161809005434
+- 뷰런, 美 CES서 ‘AI 파운드리’ 본격화 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10971809?ref=naver
+- 테슬라 자율주행 독주…3대 시장 다 뚫었다 (sedaily.com) https://www.sedaily.com/article/20127599?ref=naver
+- 트럼프, 또 韓·日에 알래스카 LNG 압박…“아시아 긴밀한 파트너들과 ... (segye.com) https://www.segye.com/newsView/20261216516356?OutUrl=naver
+- 보스턴다이나믹스, 내년 하반기 택배 배송 현장에 로봇 '스팟' 투입 (kdfnews.com) http://www.kdfnews.com/news/articleView.html?idxno=192367
+- [단독] 삼성SDI, 미국서 전기차 LFP 배터리 만든다 (wowtv.co.kr) https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160083&t=NNv
+- 유럽 문 연 테슬라 FSD, 한국은?...중국산 18만대 빗장 열릴까? (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000353271?division=NAVER
+- 현대차, 주력 SUV 상품성 높이고 전동화 경쟁력 강화한다 (wikileaks-kr.org) https://www.wikileaks-kr.org/news/articleView.html?idxno=196388
+- 국토부 "테슬라 FSD, 국내 도로서 안전성 검증 후 허용" (newsis.com) https://www.newsis.com/view/NISX20261216_0003912051
+- [아듀! 2026] 'ESG 경영 내실화' 넷마블, 게임의 문화적 가치 입증하고 ... (todaykorea.co.kr) https://www.todaykorea.co.kr/news/articleView.html?idxno=408804
+- AI 품고 컴백 '더 뉴 싼타페'…중형SUV 첫 차세대 하이브리드 장착 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261217010006911
+- 현대 차, 3년 만에 싼타페 부분변경 모델 공개…차세대 하이브리드 적용 (kdfnews.com) http://www.kdfnews.com/news/articleView.html?idxno=192366
+- 더 뉴 BMW iX3, 올해 가장 안전한 차 선정···종합 89.3점 최고점 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2505264
+- 제조강국 한국, 피지컬AI 산업 새 판 짜야 (sidae.com) https://www.sidae.com/article/2026121514245686470
+- 내수 한파 속 싼타페 새 단장…현대차, 안방·북미 투트랙 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612160082
 
 ## 최근 IT 소식
-- 우아한형제들, 16년 만에 '배민'으로 사명 변경 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124332
-- [게임업계 소식] 연말 맞아 대규모 업데이트 잇따라...새해 준비도 분주 (ekoreanews.co.kr) https://www.ekoreanews.co.kr/news/articleView.html?idxno=89756
-- [IT 투데이] 네이버, 개인형 AI 에이전트 '버드' 선봬 外 (dealsitetv.com) https://news.dealsitetv.com/articles/180154
-- 김민전·이종호·이영훈·이영돈 등 6명 … '2026 알바트로스상' 수상 영... (newdaily.co.kr) https://www.newdaily.co.kr/site/data/html/2026/12/16/2026121650327.html
-- 삼성전자 "4F² D램 상용화 열어둬"···SK하이닉스·마이크론와 다른 ... (sisajournal-e.com) https://www.sisajournal-e.com/news/articleView.html?idxno=425821
-- 서버 한 대로 구글 따라잡았다…서울대 연구진, 날씨 예측 AI 모델 개발 (mk.co.kr) https://www.mk.co.kr/article/12235776
-- 호남 간 이소영 "메가프로젝트 예산 1.8조 확보" (mk.co.kr) https://www.mk.co.kr/article/12235781
-- 스토어링크, AI 검색 최적화 플랫폼 'GEO링크' 공식 출시 (sisunnews.co.kr) http://www.sisunnews.co.kr/news/articleView.html?idxno=251794
-- 고독사 전국 최다 경기도, 4년 키운 ' AI 고독사 예방 서비스 ' 이달 종료 (kyeonggi.com) https://www.kyeonggi.com/article/20261216580468
-- 카카오, AI 에이전트 연동 플랫폼 ‘카나나 비즈니스 커넥트’ 출시 (ditoday.com) https://ditoday.com/%ec%b9%b4%ec%b9%b4%ec%98%a4-ai-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8a%b8-%ec%97%b0%eb%8f%99-%ed%94%8c%eb%9e%ab%ed%8f%bc-%ec%b9%b4%eb%82%98%eb%82%98-%eb%b9%84%ec%a6%88%eb%8b%88%ec%8a%a4-%ec%bb%a4/
-- 스토어링크, AI 검색 최적화 플랫폼 ‘GEO링크’ 출시 …7개 AI 서비스 노... (gosiweek.com) https://www.gosiweek.com/article/1065600425735832
-- 메이플스토리 월드, 2027년 4월 3D 제작 도입…공포·소울라이크·슈팅까... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183838
-- 그라비티, '라그나로크 온라인 PLUS+' 사전예약…내년 2월25일 출시 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=157293
-- "특별한 날 더 크게 축하"…해태제과, '오예스 빅위시케이크' 출시 (pointe.co.kr) https://www.pointe.co.kr/news/articleView.html?idxno=89417
-- 사람인, AI 기반 기업용 '인재풀 에이전트' 출시 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=157225
-- 네이버 버드 출시 ...검색부터 쇼핑·예약까지 대신하는 AI 에이전트 비서 (christiantoday.co.kr) https://www.christiantoday.co.kr/news/379370
-- 메이플스토리 월드, 3D· AI 창작 도구 '휙' 공개…내년 출시 계획 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=213218
-- 솔트룩스, '모두의 AI ' 서비스 '이음큐브' 공공 에이전트 구축 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=157232
-- KT, 기업 AI 비용·운영 효율화 전략 세미나 개최 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=157230
-- 배경훈 부총리 "모두의 AI , 피클과 연동 고민…미팅 요청 중" (aitimes.com) https://www.aitimes.com/news/articleView.html?idxno=218527
+- [ICT 종합] 엔에이치엔링크 및 IPX 소식 외 (gamevu.co.kr) https://www.gamevu.co.kr/news/articleView.html?idxno=63243
+- 오라클, ‘클라우드 유니버설 크레딧’ 발표…단일 계약으로 기업 AI 도... (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261216500243
+- "택시 기사마다 AI 비서"…엠블, 수수료 없는 '돈택시' 공개 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121618115961278
+- 삼성DX 임원 연봉 동결…노태문 “흑자전환 최우선” (sedaily.com) https://www.sedaily.com/article/20127602?ref=naver
+- [게임뉴스] 펄어비스 및 쿠카게임즈 소식 외 (gamevu.co.kr) https://www.gamevu.co.kr/news/articleView.html?idxno=63256
+- 정부는 '모두의 AI ' 출시 , 교육부는 유료 AI 구독 지원…정책 엇박자 (joongboo.com) https://www.joongboo.com/news/articleView.html?idxno=363745532
+- '차관급 교장체제 13년이 만든 폐쇄운영' 한국영재 해킹 파문까지..'과기... (veritas-a.com) https://www.veritas-a.com/news/articleView.html?idxno=643132
+- 휴게소 비싼 밥값 내린다… 내년 설부터 전국 8곳서 시범운영 (fnnews.com) https://www.fnnews.com/news/202612161808134381
+- 기적기획 ‘차트패스’, 마약류 보고·DUR 점검 연계… 치과 진정진료 ... (donga.com) https://www.donga.com/news/Economy/article/all/20261216/135213361/1
+- "광주를 '한국의 시칠리아'로…호남에 반도체 산단 만들어야 하는 이유 (kpinews.kr) https://www.kpinews.kr/newsView/1065600469362638
+- OK저축은행, 개인정보 유출 고객 전원에 명의보호 서비스 1년 제공 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1436245
+- 금융 보안 원, 중소금융사 380곳 보안 지원 … 20여 곳 24시간 무상 관제 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650272.html
+- 페인트 뜯어 청소하는 신작 '이 벽을 벗겨라' 21일 출시 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785754
+- 최원준號 삼성 MX 첫 전략회의…수익성 회복에 '프리미엄' 승부수 걸까 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261216010006755
+- SK인텔릭스, 나무엑스 AI 플랫폼 최우수상…"독자 개발한 에이전틱 AI 오... (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=105900
+- [뱅크 NOW] 신한금융·신한은행·하나금융·우리은행 (wikileaks-kr.org) https://www.wikileaks-kr.org/news/articleView.html?idxno=196420
+- " 반도체 보다 이것 챙겨라"… 운용사가 꼽은 2027년 투자 전략 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000003564
+- 김해시, 12월 자동차세 158,185건·241억 원 부과…납부기한 31일 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3784247
+- 임원 연봉 동결한 삼성전자 완제품부문, 실적 부진 내년엔 극복할까 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121615160000704?did=NA
+- 커먼 카드도 합성으로 반전, 로그라이크 디펜스 '팩스톰' 공개 (thisisgame.com) https://www.thisisgame.com/articles/434417

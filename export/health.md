@@ -1,50 +1,50 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-16 17:09 (한국 시간)
+갱신: 2026-12-16 18:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 43건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **고혈압** (질환·증상, 기사 36건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
-- **혈당** (질환·증상, 기사 35건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
+- **고혈압** (질환·증상, 기사 37건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
+- **혈당** (질환·증상, 기사 36건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **유방암** (질환·증상, 기사 20건) · 많이 다룬 방향: 부작용, 에 좋은
-- **치매** (질환·증상, 기사 18건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법, 효능
 - **감기** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 에 좋은
+- **치매** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법, 효능
 - **다이어트** (운동·생활, 기사 14건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
-- **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법, 효능
-- **우유** (식품·제철, 기사 13건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
+- **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법, 효능
+- **우유** (식품·제철, 기사 12건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
 - **혈압** (질환·증상, 기사 11건)
+- **유산균** (영양제, 기사 9건)
 - **허리디스크** (질환·증상, 기사 9건) · 많이 다룬 방향: 효능
 - **당뇨** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
-- **유산균** (영양제, 기사 8건)
-- **대장암** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
-- **견과류** (식품·제철, 기사 6건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **대장암** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 부작용
+- **견과류** (식품·제철, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 
 ## 최근 24시간 건강 소식
-- 동아참메드, 의료시설 표면 소독 효능 인정…살생물제품 승인 획득 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202612161708015015de3f0aa1be_7
-- 베름, R&D연구·생산 부문 정부·유관기관 잇단 표창 수상…"포스트바이... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216642
-- 글로벌세아, 임직원 건강·문화·성장 챙긴다…상생경영 강화 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065599943894081
-- 견과류 먹으면 장내 미생물 달라진다…당뇨병 위험도↓ (segye.com) https://www.segye.com/newsView/20261216509863?OutUrl=naver
-- 좋은병원들, 겨울철 건강 캠페인 진행...한랭 질환 ·낙상 예방 앞장 (pennmike.com) https://www.pennmike.com/news/articleView.html?idxno=134564
-- 대웅, 혈당관리 플랫폼 '웰다' 기업 적용 성과…프로그램 완주율 96.8% (dailysmart.co.kr) http://www.dailysmart.co.kr/news/articleView.html?idxno=134237
-- 한인 대상‘겨울 건강세미나’ 열린다 (koreatimes.com) https://www.koreatimes.com/article/11635520?utm_source=naver
-- [ASH2026]혈우병 치료제 데네시미그 2.5년, 출혈률 낮게 유지되고 치료부... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46272
-- 비피도, 비피더스균 'BGN4' 활용 구취·잇몸 건강 조성물 국내 특허 등록 (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=759568
-- 최혜연 서구의원 "정신 질환 치료지원 예산 확대" 촉구 (dtnews24.com) http://www.dtnews24.com/news/articleView.html?idxno=818607
-- “몸에 좋대서 매일 먹었는데···” 브로콜리 자주 먹으면 안 되는 사... (lady.khan.co.kr) https://lady.khan.co.kr/khlady.html?mode=view&artid=202612161655001&code=9
-- [건강뉴스] 취학통지서와 함께 챙기는 첫 등교 준비, 마포구 예방접종 ... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158370
-- 글로벌세아그룹, 건강·교육·문화 아우르는 임직원 복지 프로그램 운영 (siminilbo.co.kr) https://www.siminilbo.co.kr/news/newsview.php?ncode=1160290471397368
-- “고기 대신 ‘이 음식’ 자주 먹었더니?”…콜레스테롤 관리에 유리하... (kormedi.com) https://kormedi.com/?p=2925725
-- 건강 정보 방송 맞춰 홈쇼핑서 판매...한 달간 연계편성 1091회 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261216165300
-- 완주군, 겨울철 노로바이러스 감염 주의보…급식소·음식점 위생점검 강... (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=2026121612112531463dfcd109a8_7
-- 헌팅턴병 진행 속도 75% 늦췄다…뇌에 직접 투여하는 유전자치료제 주목 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631977
-- 건강 프로 끝나자마자 홈쇼핑서 '유산균·콜라겐' 판매…7월 한 달간 10... (foodnews.co.kr) http://www.foodnews.co.kr/news/articleView.html?idxno=121453
-- 경북권질병대응센터, 감염병·만성 질환 대응 역량 강화 모색 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=568562
-- '지구건강식단'서 멀어지는 한국인의 밥상…비만과 연결돼 (kbsm.net) https://www.kbsm.net/news/view.php?idx=546227
-- 퇴직소방관 건강권 보장 앞장…소방통합노조, 구본환 의원에 감사패 (cctoday.co.kr) https://www.cctoday.co.kr/news/articleView.html?idxno=2242255
-- 방미통위 "연계편성 시청자 피해 예방⋯사업자 자율규제 강화" (inews24.com) http://www.inews24.com/view/2038177
-- '보약먹는강아지' 노아펫바이오, 전북임상수의사회에 관절보감 120개 후... (jeonmin.co.kr) http://www.jeonmin.co.kr/news/articleView.html?idxno=452430
-- 고혈압 관리 세계 최고 수준이라지만…난치성 환자 치료 선택지 넓혀야 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631964
-- [의학칼럼] "금세 숨차네"…겨울철 심근경색·심부전 위험 (news1.kr) https://www.news1.kr/local/daejeon-chungnam/6389168
-- 폐경 빨리 찾아온 여성, 노년기 뇌 건강 도 취약…기억력 담당 해마 부피... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631958
-- 비케이바이오, ‘다이어트엔 락티스컷 CAB701’ 출시…“보장균수 1000억... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261216516022
-- 비타민 C, 감기 예방은 어렵고 앓는 기간만 ‘소폭 단축’… 증상 시작 ... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601358.html
-- 세계가 인정한 韓 고혈압 관리…검체·영상검사 수가 인하에 ‘우려’ (medigatenews.com) https://www.medigatenews.com/news/2023156153
-- 고관표 교수 '마운자로' 당뇨병 환자에 급여 적용해야 (jejunews.com) http://www.jejunews.com/news/articleView.html?idxno=2229485
+- [의학바이오게시판] 셀트리온, 주사형 자가면역 신약후보 비임상 결과 ... (dongascience.com) https://www.dongascience.com/news/view/81443
+- 제주 양배추에서 발견한 유산균의 가능성… 비케이바이오, ‘다이어트엔... (gosiweek.com) https://www.gosiweek.com/article/1065604044245765
+- 모래 퍼올려 바다 메우는 몰디브...뜻밖의 '위험'은? (newspenguin.com) https://www.newspenguin.com/news/articleView.html?idxno=22591
+- 대구 ‘어린이 독감 ’ 비상, 예방접종 서두르길 (kbmaeil.com) https://www.kbmaeil.com/article/20261216500097
+- 대학 교육, 현재 흡연 확률 10.8%p 낮추고 대장암 검진 12.9%p 높여 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632048
+- 연말 건강관리 수요 잡는다…세라젬, 세대별 맞춤 웰니스 전략 주목 (wikileaks-kr.org) https://www.wikileaks-kr.org/news/articleView.html?idxno=196384
+- 주량 늘었다고 안심 금물…하이볼·폭탄주도 과음 위험 (segye.com) https://www.segye.com/newsView/20261216516599?OutUrl=naver
+- “체지방 줄어드는 효과 ” 강예원이 실천 중인 ‘식사법’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601885.html
+- '다이어트엔 락티스컷 CAB701' 출시… "보장균수 1,000억" (sisunnews.co.kr) http://www.sisunnews.co.kr/news/articleView.html?idxno=251804
+- ADHD 성향 여성, 임신 중부터 출산 후까지 우울 증상 위험 높아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632032
+- 포화지방·나트륨 많은 치즈, 하루 28g 먹어도 심장병 위험 안 높아져 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632029
+- 보성 제암산 환경성 질환 관리센터 숲속 족욕장 새단장 (jndn.com) http://www.jndn.com/article.php?aid=1797411338445084107
+- 건강 정보 프로그램·홈쇼핑 연계편성 698회…전년보다 2.2%↓ (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740492&ref=A
+- 혈액 속 미세플라스틱 많을수록 크론병 악화 위험 높아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632049
+- 혈당 이 높으면 왜 근육과 관절이 아플까? (kbmaeil.com) https://www.kbmaeil.com/article/20261215500605
+- 김종수 구의원 "국립치의학연구원 유치, 강서구가 앞장서야" (pointe.co.kr) https://www.pointe.co.kr/news/articleView.html?idxno=89423
+- 충북도, 심뇌혈관 질환 예방 관리 성과대회…음성군보건소 '최우수' (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3783489
+- 최혜연 의원 "정신건강 치료비 예산 반 토막…안전망에도 빈틈" (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2321250
+- 도봉구, '2026년 서울시 보건의료·건강 통합돌봄, 방문건강관리사업 우... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=325069
+- 심근경색 후 신장 기능 급격히 떨어지면 심혈관 사망 위험 최대 2배 가까... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632026
+- [성남시 정책 브리핑] 성남시, 겨울철 독감 재감염 주의보…회복 후에도... (nspna.com) https://www.nspna.com/news/?mode=view&newsid=840993
+- 짠 음식보다 과일 부족이 더 문제?⋯세계 204개 국가·지역 식단 분석했... (kormedi.com) https://kormedi.com/?p=2926031
+- 비 오는 날 ‘파전에 막걸리’… 건강 생각한다면, 피해야 할 조합 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10971491?ref=naver
+- 김호진 서울시의원, 당뇨병 학생 시험 불이익 개선 추진… 혈당 측정기 지... (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202612161727519763de3f0aa1be_7
+- 우울증·불면증 유전적 소인 높을수록 코로나19 때 보고한 증상 더 많아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632012
+- 발 관절염 깔창 효과 크지 않다?… "오히려 새 통증 유발할 수도" (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71525
+- 대전 서구의회, '치료비 예산 2,030만 원 급감'... 국비·시비 증액 촉구 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=520158
+- 난치성 고혈압 환자 40만명 추산...고혈압학회, 신규 치료제 급여 요구 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3019090
+- 호두 등 견과류 꾸준히 먹으면 제2형 당뇨병 위험 낮아져 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632004
+- 어릴 때 몸이 빨리 자란 아이, 중년기 생물학적 노화도 빨랐다 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632002

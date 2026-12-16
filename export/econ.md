@@ -1,42 +1,42 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-16 17:09 (한국 시간)
+갱신: 2026-12-16 18:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 45곳)
-   - 세종시, 세종~완주·보령~대전 고속도로 계획 반영 환영 논평 https://www.gukjenews.com/news/articleView.html?idxno=3784057
-   - 오산시, 특교세 34억 확보…교통 숙원사업 속도 https://www.sentv.co.kr/article/view/sentv202612160195
-   - 춘천∼철원 고속도로 , 국가 도로 망 건설계획 반영…철원까지 38분 https://www.yna.co.kr/view/AKR20261216156100062?input=1195m
-2. **부동산 호재** (언론사 14곳)
-   - 반포현대 1인당 2.2억 부담금 부과 임박…전국 재건축 조합장들 '삭발 투... https://www.thepublic.kr/news/articleView.html?idxno=331867
-   - 노량진4구역 '1+1 분양' 논란에…현대건설 "착공·분양 후 공사 중단 없... https://www.newspim.com/news/view/20261216001094
-   - 노원 상계주공1단지 최고 37층·2427가구 재건축 본격화 https://www.seoul.co.kr/news/publicnews/2026/12/16/20261216500273?wlog_tag3=naver
-3. **월급·생활 속 경제** (언론사 42곳)
-   - 같은 공무직인데 월급 165만원 차이…임금체계 개선 필요성 제기 https://www.shinailbo.co.kr/news/articleView.html?idxno=5096048
-   - 초2 피아노 학원비도 공제될까?…올해 달라진 연말정산 혜택 https://www.korea.kr/news/policyNewsView.do?newsId=148978036&call_from=naver_news
-   - 국회의원 ‘ 수당 인상’엔 與野 한마음…내년 3.9% 셀프로 올린다 https://www.donga.com/news/Politics/article/all/20261216/135212097/1
-4. **코스피** (언론사 49곳)
-   - 코스피 반등 '쌍바닥' 확인했나…마이크론 실적·美 추가 긴축 '변수' https://www.news1.kr/finance/market-exr/6389198
-   - 코스피 , 장 초반 급락 후 반등…5000선은 지켰다 http://www.sisafocus.co.kr/news/articleView.html?idxno=369085
-   - 원-달러 환율 1350원, 이틀새 장중 30원대 폭등… 코스피 는 간신히 5천선 https://www.hani.co.kr/arti/economy/finance/1292317.html
-5. **반영** (언론사 26곳)
-   - 세종시, 세종~완주·보령~대전 고속도로 계획 반영 환영 논평 https://www.gukjenews.com/news/articleView.html?idxno=3784057
-   - 춘천∼철원 고속도로 , 국가 도로 망 건설계획 반영…철원까지 38분 https://www.yna.co.kr/view/AKR20261216156100062?input=1195m
-   - 충북 동부 내륙권 도로 국가정책 최종 반영…지역교통망 확충 본궤도 https://www.ccreview.co.kr/news/articleView.html?idxno=365402
-6. **고속도** (언론사 25곳)
-   - 세종시, 세종~완주·보령~대전 고속도로 계획 반영 환영 논평 https://www.gukjenews.com/news/articleView.html?idxno=3784057
-   - 춘천∼철원 고속도로 , 국가 도로 망 건설계획 반영…철원까지 38분 https://www.yna.co.kr/view/AKR20261216156100062?input=1195m
-   - 울산~경산 고속도로 뚫린다…3조7485억원 규모 도로 사업 국가계획 반영 http://www.newsprime.co.kr/news/article.html?no=759565
-7. **반도체** (언론사 20곳)
-   - 삼성전자 한 지붕 두 살림…반도체는 초호황, 완제품 임원은 연봉 동결 http://www.inews24.com/view/2038161
-   - “반도체株 이상 와르르” 금융株... AI發 조정 넘어 경기침체 우려 확... https://www.mediawatch.kr/news/article.html?no=262150
-   - [증시in&put] 코스피 , 미중 반도체 협력 소식에 반등···5030선 마감 http://www.finomy.com/news/articleView.html?idxno=270205
-8. **1심 무죄** (언론사 8곳)
-   - 노동청 지시 때문? ‘퇴직금 리셋’ 쿠팡, 고의성 인정 안돼 1심 ‘무죄... https://www.munhwa.com/article/11639234?ref=naver
-   - ‘퇴직금 미지급’ 쿠팡CFS 전현직 대표 1심 무죄…특검 무용론 재점화 https://www.seoul.co.kr/news/society/2026/12/16/20261216500262?wlog_tag3=naver
-   - ‘퇴직금 미지급’ 쿠팡풀필먼트 전·현 대표 1심 무죄…法 “계속근로... https://www.donga.com/news/Society/article/all/20261216/135212605/1
-9. **금리** (언론사 15곳)
-   - 세금 폭탄에 이자 폭탄까지...내 지갑 털어가는 ‘나쁜 고 금리 ’[손진석... https://www.chosun.com/economy/economy_general/2026/12/16/NABBGCYVERATLJ7MKI3OFWNLHM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - 증시 반등에 국고채 금리 혼조세…3년물 연 3.475%(종합) https://www.yna.co.kr/view/AKR20261216153051008?input=1195m
-   - [이슈분석] 'AA+' 여전채 금리 석달 새 내려도 내년 이자비용 느는 이유... https://www.pinpointnews.co.kr/news/articleView.html?idxno=514861
+1. **도로·교통·철도 호재** (언론사 46곳)
+   - [심층] 충남 34조 교통망의 두 얼굴…길은 뚫리는데 지역은 살아날까 https://www.newsworker.co.kr/news/articleView.html?idxno=520177
+   - '남북 종단' 넘어 '격자·방사형'으로…충청 초 광역 경제권 시동 https://www.daejonilbo.com/news/articleView.html?idxno=2321322
+   - 추경호 대구광역시장, 군위 동부리~용대리 도로 4차로 확장...2.5km 구간... https://www.gukjenews.com/news/articleView.html?idxno=3783987
+2. **부동산 호재** (언론사 12곳)
+   - 대구 정비사업, 지역업체 참여 시 최대 43%p 용적률 혜택 '원스톱' 적용 https://www.dkilbo.com/news/articleView.html?idxno=564779
+   - 서울 노후 하수관로 정비 확대···업계 "봄철 착공 위해 발주 앞당겨야... https://www.koscaj.com/news/articleView.html?idxno=328016
+   - 포스코이앤씨, 도시정비 5조원대 수주···내년 목동 재건축 공략 https://www.polinews.co.kr/news/articleView.html?idxno=750887
+3. **월급·생활 속 경제** (언론사 40곳)
+   - 내년 의료 급여 식대, 건강보험 수준 지원…13.7% 인상 https://www.korea.kr/news/policyNewsView.do?newsId=148978155&call_from=naver_news
+   - "수련 명분에 가려진 전공의 저 임금 …시급 고작 1만 2716원" https://www.news1.kr/bio/welfare-medical/6389341
+   - 같은 환경미화원인데 월급 165만원 차이…공무직 ‘소속 따라 천차만별... https://www.joongang.co.kr/article/25488177
+4. **반영** (언론사 28곳)
+   - 내년 사회복지사 1호봉 월 244만원...기본급 권고기준 100% 반영 https://news.tf.co.kr/read/life/2402029.htm
+   - 울진~영덕 고속도로와 울진~봉화 철도 계획에 반영…동해안 교통 거점 ... https://www.dkilbo.com/news/articleView.html?idxno=564758
+   - 대전~괴산~제천 고속도로 국가계획 반영… 단양~보은·제천~보은 40분 감... https://news.bbsi.co.kr/news/articleView.html?idxno=4125282
+5. **고속도** (언론사 23곳)
+   - 원주∼가평 고속도로 건설 탄력 붙는다 https://www.jasm.co.kr/news/view/328433/?sc=Naver
+   - 통행료 지원받으려면 서류부터?···도로공사, 고속도로 데이터로 행정... https://www.smartbizn.com/news/articleView.html?idxno=162678
+   - 대전~괴산~제천 고속도로 국가계획 반영… 단양~보은·제천~보은 40분 감... https://news.bbsi.co.kr/news/articleView.html?idxno=4125282
+6. **코스피** (언론사 21곳)
+   - 엇갈린 코스피 ·코스닥…하반기엔 코스닥만 오른 날 더 많았다 https://www.etoday.co.kr/news/view/2661810
+   - 코스피 , 장초반 우려 딛고 반등 성공하며 5000선 사수 마감 https://www.todaykorea.co.kr/news/articleView.html?idxno=410481
+   - [위클리오늘] 코스피 장중 4860 밀렸다 5039 마감···기타법인 9244억·... http://www.weeklytoday.com/news/articleView.html?idxno=805831
+7. **1심 무죄** (언론사 8곳)
+   - ﻿쿠팡CFS 전·현 대표 '퇴직금 미지급' 1심 무죄...법원 "고의 없었다" https://www.mdtoday.co.kr/news/articleView.html?idxno=632019
+   - 쿠팡풀필먼트서비스 전·현직 대표 1심 무죄, 법원 퇴직금 미지급 고의... https://www.businesspost.co.kr/BP?command=article_view&num=454633
+   - '퇴직금 미지급' 쿠팡CFS 前·現대표 1심 무죄 https://www.hankyung.com/article/2026121645711
+8. **돔구장** (언론사 15곳)
+   - 돔구장 문 여는데 지하철은 2029년 7월?…1단계 공기 단축 승부수에도 인... https://www.kyeonggi.com/article/20261216580554
+   - 광명시, 문체부 5만석 규모 돔구장 서면평가 통과 https://www.khan.co.kr/article/202612161806001
+   - 정부 '돔구장 유치전' 수원·광명 나란히 1차전 통과 https://www.edaily.co.kr/News/Read?newsId=04516566645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+9. **반등** (언론사 14곳)
+   - 5천피 무너졌다가 또 간신히 회복…삼전닉스 반등 https://biz.sbs.co.kr/article_hub/20000353256?division=NAVER
+   - 코스피 , 장초반 우려 딛고 반등 성공하며 5000선 사수 마감 https://www.todaykorea.co.kr/news/articleView.html?idxno=410481
+   - 증시 반등에도 백화점株 주춤···내년 소비 회복 '관건' http://www.finomy.com/news/articleView.html?idxno=270209
 
 ## 신청 마감 임박
 - 2026 연말정산 환급금 조회 기간·신청 방법 (마감 2026-12-31) https://www.bntnews.co.kr/article/view/bnt202612150248
@@ -45,33 +45,33 @@
 - 청주시, 생분해성 피복 필름 지원 사업 신청 접수 ⋯내년 1월 15일까지 (마감 2027-01-15) http://www.cctimes.kr/news/articleView.html?idxno=942312
 
 ## 최근 24시간 소식
-- “100만 원 싸요”… 엔저에 명품부터 옷·가방까지 日서 사는 한국인들 (donga.com) https://www.donga.com/news/Economy/article/all/20261216/135212556/1
-- 조배숙 "무자격자 대리 수술은 환자·건보공단 속인 사기 범죄" (mbn.mk.co.kr) http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5236749
-- 솔트룩스, '모두의 AI' 서비스 '이음큐브' 공공 에이전트 구축 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=157232
-- 반포현대 1인당 2.2억 부담금 부과 임박…전국 재건축 조합장들 '삭발 투... (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=331867
-- [바이오 마감 브리핑] 신약개발주 약세…리가켐바이오·펩트론 8% 안팎 ... (medicopharma.co.kr) https://www.medicopharma.co.kr/news/articleView.html?idxno=70979
-- 국민연금 공단, '사랑의 PC 나눔'…전산장비 220대 기증 (jeollailbo.com) http://www.jeollailbo.com/news/articleView.html?idxno=820055
-- DB자산운용 전주사무소 개소... 전북 금융 거점 마련 (jeollailbo.com) http://www.jeollailbo.com/news/articleView.html?idxno=820051
-- '지역경제 성장 해법 모색' 전북도, 전북경제 리더스포럼 개최 (jeollailbo.com) http://www.jeollailbo.com/news/articleView.html?idxno=820049
-- [돔구장 유치 大戰] 돔구장 최종 승부…광명·수원·인천의 결정적 변수 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7199225
-- "3호선 파주 연장은 파주 시민의 염원이다!" (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3784168
-- 같은 공무직인데 월급 165만원 차이…임금체계 개선 필요성 제기 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5096048
-- [속보] ‘尹 멘토’ 신평 “한준호 거짓말이 이재명의 얼굴…정치인생... (kyeonggi.com) https://www.kyeonggi.com/article/20261216580504
-- 천안시, 의료 급여 과다이용 개선사업 운영해 8억5000만원 절감 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2031936
-- Y병원 대리수술 의혹, '의료법 위반' 넘어 '최대 375억 특경법 사기'로 ... (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=11&nid=336742
-- 코스피 반등 '쌍바닥' 확인했나…마이크론 실적·美 추가 긴축 '변수' (news1.kr) https://www.news1.kr/finance/market-exr/6389198
-- [매경춘추] 코스닥, 묘목장이 아니다 (mk.co.kr) https://www.mk.co.kr/article/12235752
-- 정부는 '주 4.5일제' 외치는데…직장인 71% "보상 있으면 더 일한다" (news1.kr) https://www.news1.kr/economy/employment-labor/6389083
-- 피해생존인, 역사의 증언자, 사회적 돌봄과 연대 (beminor.com) https://www.beminor.com/news/articleView.html?idxno=30860
-- 허영 의원, 민주당 국정감사 우수의원상 7년 연속 수상 (yna.co.kr) https://www.yna.co.kr/view/AKR20261216157900062?input=1195m
-- 코스피 , 장 초반 급락 후 반등…5000선은 지켰다 (sisafocus.co.kr) http://www.sisafocus.co.kr/news/articleView.html?idxno=369085
-- 세종시, 세종~완주·보령~대전 고속도로 계획 반영 환영 논평 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3784057
-- 충북도, 주요 SOC 후속조치 TF '가동'…27조 규모 사업 실행력 높인다 (inews365.com) https://www.inews365.com/news/article.html?no=948388
-- 김포시, 고령화에 커지는 복지재정 부담…국비 지원 촉구 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612160197
-- 조배숙 "연세사랑병원 대리수술 건보 청구는 사기"…병원장 등 고발 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6622929?utm_source=naver&utm_medium=article&utm_campaign=20261216170527
-- 광주특별시, 내년부터 부부당 최대 100만 원 혼인 지원금 (kjmbc.co.kr) https://kjmbc.co.kr/NewsArticle/1550542
-- 남해안 섬 연결 ‘한산대첩교’ 닻 올랐다…경남 1시간 생활권 가시화 (busan.com) https://www.busan.com/view/busan/view.php?code=2026121610122681075
-- 복합 돔구장 후보지 1차 압축…대규모·중규모 각각 3곳 선정 (yna.co.kr) https://www.yna.co.kr/view/AKR20261216158900007?input=1195m
-- 춘천∼철원 고속도로 , 국가 도로 망 건설계획 반영…철원까지 38분 (yna.co.kr) https://www.yna.co.kr/view/AKR20261216156100062?input=1195m
-- [한진 인사추적] 백광호 입사 31년 만에 전무 승진…최종석 부사장 복귀 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3087252
-- "블록체인으로 항만 혁신…매출 확 늘었죠" (mk.co.kr) https://www.mk.co.kr/article/12235742
+- 규제 딛고 AI·바이오로 도약… 남양주, 자족도시 전환 속도 [경기포커... (fnnews.com) https://www.fnnews.com/news/202612161810142478
+- 우박 피해 감귤 산지폐기 지원단가 낮아..."현실화 필요" (samdailbo.com) http://www.samdailbo.com/news/articleView.html?idxno=274005
+- [게임뉴스] 펄어비스 및 쿠카게임즈 소식 외 (gamevu.co.kr) https://www.gamevu.co.kr/news/articleView.html?idxno=63256
+- 2026년 삼다일보 10대 뉴스 (samdailbo.com) http://www.samdailbo.com/news/articleView.html?idxno=273997
+- 에너지공단, 취약계층 대상 현장 밀착형 복지 사업 전국 확대 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1436247
+- 장동혁 "李, 2자 달더니 'K보너스'... 돈 풀어서 지지율 사겠다는 소리" (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121616450001231?did=NA
+- 불안한 5천피 줄다리기…연말 3천피 vs. 5천피 바닥론 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000353257?division=NAVER
+- [심층] 충남 34조 교통망의 두 얼굴…길은 뚫리는데 지역은 살아날까 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=520177
+- 권칠승이 뛰었다…화성이 움직였다 (kyeongin.com) https://www.kyeongin.com/article/1776871
+- '남북 종단' 넘어 '격자·방사형'으로…충청 초 광역 경제권 시동 (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2321322
+- 돔구장 문 여는데 지하철은 2029년 7월?…1단계 공기 단축 승부수에도 인... (kyeonggi.com) https://www.kyeonggi.com/article/20261216580554
+- 참여연대 “초광역특구법, 기업 특혜 치중돼…노동자·주민 참여 보장해... (hani.co.kr) https://www.hani.co.kr/arti/society/labor/1292327.html
+- 대구 집값 한 달 만에 하락 전환… 전세 는 6개월째 상승 (skbroadband.com) https://news.skbroadband.com/news/articleView.html?idxno=246154
+- [업앤다운]보험주 상승 우세…인카금융 4.33%↓ (nspna.com) https://www.nspna.com/news/?mode=view&newsid=840959
+- [지역 프로젝트 점검]손배찬 시장 “3호선 파주 연장 완수”…경제성 확... (nspna.com) https://www.nspna.com/news/?mode=view&newsid=840988
+- [안양시 정책 브리핑] 안양시, 지역사회보장협의체 사례 보고…민관 협... (nspna.com) https://www.nspna.com/news/?mode=view&newsid=841011
+- 5천피 무너졌다가 또 간신히 회복…삼전닉스 반등 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000353256?division=NAVER
+- 김포시의회, 해양관광 활성화 촉구·본예산 편성 비판 동시 제기 (kyeonggi.com) https://www.kyeonggi.com/article/20261216580581
+- [국민투자상품 ETF의 몰락] 117원짜리 ETF에 거래 214조…투기판 되는 '동... (ajunews.com) https://www.ajunews.com/view/20261216145838469
+- "반도체보다 이것 챙겨라"… 운용사가 꼽은 2027년 투자 전략 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000003564
+- 수출업체 弗 매도 줄자 이틀 새 30원 오른 환율 (hankyung.com) https://www.hankyung.com/article/2026121646031
+- [특징주] 셀트리온(068270), 신약 개발·생산 거점 확대…글로벌 성장세... (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1339565
+- [뱅크 NOW] 신한금융·신한은행·하나금융·우리은행 (wikileaks-kr.org) https://www.wikileaks-kr.org/news/articleView.html?idxno=196420
+- 광명시, 문체부 5만석 규모 돔구장 서면평가 통과 (khan.co.kr) https://www.khan.co.kr/article/202612161806001
+- 내년 사회복지사 1호봉 월 244만원...기본급 권고기준 100% 반영 (tf.co.kr) https://news.tf.co.kr/read/life/2402029.htm
+- 진주시, '햇살마을' 주거복지 모델 국토부장관 표창 (newspim.com) https://www.newspim.com/news/view/20261216001160
+- 이자수익 포기에 원금 감면까지…은행권, 손실 감내하며 포용금융 강화 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261216010006813
+- 주말부부 각자 월세·초2 피아노 학원비도 공제받는다 (hankyung.com) https://www.hankyung.com/article/2026121646211
+- 원주∼가평 고속도로 건설 탄력 붙는다 (jasm.co.kr) https://www.jasm.co.kr/news/view/328433/?sc=Naver
+- 7호선 청라 연장 선 지연 책임 규명보다 ‘조기 개통’ 택한 박찬대 인천... (kyeongin.com) https://www.kyeongin.com/article/1776870

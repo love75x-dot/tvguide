@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-17 06:10 (한국 시간)
+갱신: 2026-12-17 07:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 300건) · 많이 다룬 방향: 주의
 - **난방** (계절 살림, 기사 102건) · 많이 다룬 방향: 절약, 주의, 추천
@@ -33,6 +33,7 @@
 - 할인행사: 블프(~2026-12-24), 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 송학면 취약계층 3가구에 연탄 1,110장 나눔…성금 100만 원도 기탁 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3784426
 - [Why] 에너지그룹 삼천리, BMW 거쳐 BYD까지…자동차에 꽂힌 이유 (biz.chosun.com) https://biz.chosun.com/industry/business-venture/2026/12/17/Z2UY2ZUG7VBCTIBBTGOV5MTNPU/?utm_source=naver&utm_medium=original&utm_campaign=biz
 - 법주사 1,400포기 김장 울력부터 예천 시래기 밥상과 안동 종가의 전통... (lecturernews.com) https://www.lecturernews.com/news/articleView.html?idxno=215530
 - [클리프] 하늘에는 기후위기, 땅에는 에너지위기 (joongang.co.kr) https://www.joongang.co.kr/article/25488338
@@ -52,4 +53,3 @@
 - 산림 인접지 화목보일러 안전점검…내년 1월 30일까지 개선 여부 확인 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=72780
 - 영풍 석포제련소, 취약계층 30가구에 '사랑의 연탄'...11월 '석포' 관심... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612161402564752d0a8833aad_23
 - [구리시의회 소식] 구리시의회, 청소년재단 대표이사 후보 대상 인사청... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2505331
-- 청도군 매전면 지역사회보장협의체, 취약계층 50가구에 김장 김치·식료... (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=633774

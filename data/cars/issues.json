@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-17T06:10:44.182919+09:00",
+ "updated": "2026-12-17T07:08:37.753318+09:00",
  "car": [
   {
    "name": "자율주행",
-   "count": 43,
+   "count": 37,
    "items": [
+    {
+     "title": "“내년 완성차 사업재편· 자율주행 상용화 등 주목”",
+     "link": "https://www.sedaily.com/article/20127581?ref=naver",
+     "t": "2026-12-17T06:56:00+09:00",
+     "by": "sedaily.com"
+    },
     {
      "title": "테슬라 자율주행 , EU 27개국 문 열렸다…레벨2 첫 승인[글로벌 모닝 브리...",
      "link": "https://www.sedaily.com/article/20127659?ref=naver",
@@ -28,54 +34,84 @@
      "link": "https://biz.sbs.co.kr/article_hub/20000353288?division=NAVER",
      "t": "2026-12-17T04:06:00+09:00",
      "by": "biz.sbs.co.kr"
-    },
-    {
-     "title": "유럽도 테슬라 자율주행 허용…한국은 검토 중",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896657&plink=ORI&cooper=NAVER",
-     "t": "2026-12-17T00:51:00+09:00",
-     "by": "sbs.co.kr"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 38,
+   "count": 40,
    "items": [
     {
-     "title": "현대 차그룹, 전기차 충전기 25만기 구축",
-     "link": "https://www.segye.com/newsView/20261216516728?OutUrl=naver",
-     "t": "2026-12-17T06:03:00+09:00",
-     "by": "segye.com"
+     "title": "[기자수첩] 전기차 지원책, 가격 인하로 이어질까",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3458106",
+     "t": "2026-12-17T07:02:00+09:00",
+     "by": "newscj.com"
     },
     {
-     "title": "유럽이 키운 ‘中 전기차 괴물’, 부메랑 돼 안방 잠식… “미·일·EU 공...",
-     "link": "https://www.g-enews.com/view.php?ud=2026121615534319750c8c1c064d_1",
-     "t": "2026-12-17T05:50:00+09:00",
+     "title": "[아듀 2026] 전기차 부진에 ESS 승부수…K배터리 체질 전환",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003258",
+     "t": "2026-12-17T07:00:00+09:00",
+     "by": "it.chosun.com"
+    },
+    {
+     "title": "EU 전기차 우대 수정안서 한국산 부품 빠져",
+     "link": "https://www.kbmaeil.com/article/20261217500006",
+     "t": "2026-12-17T06:54:00+09:00",
+     "by": "kbmaeil.com"
+    },
+    {
+     "title": "[송년기획-2026 되돌아본 울산시] ② 샤힌 준공에서 전기차 신공장까지...",
+     "link": "https://www.ajunews.com/view/20261216182244444",
+     "t": "2026-12-17T06:32:00+09:00",
+     "by": "ajunews.com"
+    },
+    {
+     "title": "중국 전기차 신차 20% 출시 연기…‘겨울 2번·여름 1번’ 시험 의무화",
+     "link": "https://www.g-enews.com/view.php?ud=2026121706223145112bd56fbc3c_1",
+     "t": "2026-12-17T06:30:00+09:00",
      "by": "g-enews.com"
+    }
+   ]
+  },
+  {
+   "name": "싼타페",
+   "count": 28,
+   "items": [
+    {
+     "title": "“그냥 쏘렌토 살걸, 괜히 기다렸나”…‘혹평 탈출’ 싼타페, 아빠는 ...",
+     "link": "https://www.mk.co.kr/article/12235940",
+     "t": "2026-12-17T06:46:00+09:00",
+     "by": "mk.co.kr"
     },
     {
-     "title": "중국 전기차 소매 1% 증가 그쳐…출고 물량 17% 급증에 딜러 재고 비상",
-     "link": "https://www.g-enews.com/view.php?ud=2026121705403931622bd56fbc3c_1",
-     "t": "2026-12-17T05:46:00+09:00",
-     "by": "g-enews.com"
+     "title": "현대 차 싼타페, H자 후미등 바꿔…세계 첫 트렁크 문 충돌 예방 기능",
+     "link": "https://www.seoul.co.kr/news/economy/car/2026/12/17/20261217030002?wlog_tag3=naver",
+     "t": "2026-12-17T05:05:00+09:00",
+     "by": "seoul.co.kr"
     },
     {
-     "title": "[취재일기] 촉박한 전기차 골든타임, 이젠 ‘간극’ 메울 시간",
-     "link": "https://www.joongang.co.kr/article/25488283",
-     "t": "2026-12-17T00:12:00+09:00",
-     "by": "joongang.co.kr"
+     "title": "현대차 싼타페 ‘ 신차 급 변신’… 판매 부진 뚫는다",
+     "link": "https://www.chosun.com/economy/auto/2026/12/17/AGFR4V43PJF27AQQ5AO64U2E4I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-17T00:34:00+09:00",
+     "by": "chosun.com"
     },
     {
-     "title": "현대차, 2035년까지 전기차 충전기 '25만기' 확대",
-     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075456",
-     "t": "2026-12-17T00:04:00+09:00",
-     "by": "ksilbo.co.kr"
+     "title": "‘아빠차’ 싼타페의 변신… 디자인 혹평 씻어낼까",
+     "link": "https://www.kmib.co.kr/article/20261216502469",
+     "t": "2026-12-17T00:09:00+09:00",
+     "by": "kmib.co.kr"
+    },
+    {
+     "title": "현대 차, 후면부 싹 바꾼 '더 뉴 싼타페' 공개",
+     "link": "http://www.ujeil.com/news/articleView.html?idxno=397115",
+     "t": "2026-12-16T22:00:00+09:00",
+     "by": "ujeil.com"
     }
    ]
   },
   {
    "name": "현대차",
-   "count": 27,
+   "count": 26,
    "items": [
     {
      "title": "\" 신차 급 환골탈태로 돌아왔다\"… 현대차, 차세대 하이브리드·AI 품은 '더...",
@@ -106,42 +142,6 @@
      "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001110_37004.html",
      "t": "2026-12-16T20:17:00+09:00",
      "by": "imnews.imbc.com"
-    }
-   ]
-  },
-  {
-   "name": "싼타페",
-   "count": 27,
-   "items": [
-    {
-     "title": "현대 차 싼타페, H자 후미등 바꿔…세계 첫 트렁크 문 충돌 예방 기능",
-     "link": "https://www.seoul.co.kr/news/economy/car/2026/12/17/20261217030002?wlog_tag3=naver",
-     "t": "2026-12-17T05:05:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "현대차 싼타페 ‘ 신차 급 변신’… 판매 부진 뚫는다",
-     "link": "https://www.chosun.com/economy/auto/2026/12/17/AGFR4V43PJF27AQQ5AO64U2E4I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-17T00:34:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "‘아빠차’ 싼타페의 변신… 디자인 혹평 씻어낼까",
-     "link": "https://www.kmib.co.kr/article/20261216502469",
-     "t": "2026-12-17T00:09:00+09:00",
-     "by": "kmib.co.kr"
-    },
-    {
-     "title": "현대 차, 후면부 싹 바꾼 '더 뉴 싼타페' 공개",
-     "link": "http://www.ujeil.com/news/articleView.html?idxno=397115",
-     "t": "2026-12-16T22:00:00+09:00",
-     "by": "ujeil.com"
-    },
-    {
-     "title": "3년만에 확 바뀐 '더 뉴 싼타페'",
-     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=589145",
-     "t": "2026-12-16T21:42:00+09:00",
-     "by": "ulsanpress.net"
     }
    ]
   },
@@ -186,6 +186,18 @@
    "count": 22,
    "items": [
     {
+     "title": "[신간] AI와 함께 한 1년의 실험…'로봇이 아닙니다'",
+     "link": "https://www.yna.co.kr/view/AKR20261216174100005?input=1195m",
+     "t": "2026-12-17T07:01:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "[아듀 2026] 車 제조 넘어 로봇으로… 완성차 업계 의 새 패권 전쟁",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003503",
+     "t": "2026-12-17T06:30:00+09:00",
+     "by": "it.chosun.com"
+    },
+    {
      "title": "풀스택 로봇 솔루션… 보안-검사-제조물류 혁신",
      "link": "https://www.donga.com/news/Economy/article/all/20261216/135206191/2",
      "t": "2026-12-17T04:35:00+09:00",
@@ -202,18 +214,6 @@
      "link": "https://www.irobotnews.com/news/articleView.html?idxno=50149",
      "t": "2026-12-17T00:04:00+09:00",
      "by": "irobotnews.com"
-    },
-    {
-     "title": "中 유니트리, 휴머노이드 로봇 스킬 라이브러리 공개",
-     "link": "https://www.irobotnews.com/news/articleView.html?idxno=50143",
-     "t": "2026-12-16T23:18:00+09:00",
-     "by": "irobotnews.com"
-    },
-    {
-     "title": "디즈니, 정해진 대본대로 움직이던 로봇에 AI를 입히다…AWS와 ‘안젤란...",
-     "link": "https://www.venturesquare.net/1137930/",
-     "t": "2026-12-16T22:58:00+09:00",
-     "by": "venturesquare.net"
     }
    ]
   }

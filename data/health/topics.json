@@ -1,6 +1,49 @@
 {
- "updated": "2026-12-17T06:10:44.182919+09:00",
+ "updated": "2026-12-17T07:08:37.753318+09:00",
  "topics": [
+  {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 39,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "\"검체검사 위수탁 수가인하 정책, 고혈압 관리 악영향\"",
+     "link": "https://dailymedi.com/news/news_view.php?wr_id=943764",
+     "t": "2026-12-17T06:54:00+09:00",
+     "by": "dailymedi.com"
+    },
+    {
+     "title": "고혈압은 중증인데 제도는 '경증'…난치성 환자의 사각지대",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424345",
+     "t": "2026-12-17T06:06:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "사각지대에 놓인 '난치성 고혈압', 진단·치료 체계 확립해야",
+     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416486",
+     "t": "2026-12-17T05:58:00+09:00",
+     "by": "monews.co.kr"
+    },
+    {
+     "title": "난치성 고혈압 환자 40만명 추산...고혈압학회, 신규 치료제 급여 요구",
+     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019090",
+     "t": "2026-12-16T17:24:00+09:00",
+     "by": "bosa.co.kr"
+    },
+    {
+     "title": "고혈압 관리 세계 최고 수준이라지만…난치성 환자 치료 선택지 넓혀야",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631964",
+     "t": "2026-12-16T16:36:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
   {
    "name": "독감",
    "kind": "질환·증상",
@@ -83,49 +126,6 @@
      "link": "https://www.thepowernews.co.kr/view.php?ud=202612161727519763de3f0aa1be_7",
      "t": "2026-12-16T17:30:00+09:00",
      "by": "thepowernews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 38,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "고혈압은 중증인데 제도는 '경증'…난치성 환자의 사각지대",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424345",
-     "t": "2026-12-17T06:06:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "사각지대에 놓인 '난치성 고혈압', 진단·치료 체계 확립해야",
-     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416486",
-     "t": "2026-12-17T05:58:00+09:00",
-     "by": "monews.co.kr"
-    },
-    {
-     "title": "난치성 고혈압 환자 40만명 추산...고혈압학회, 신규 치료제 급여 요구",
-     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019090",
-     "t": "2026-12-16T17:24:00+09:00",
-     "by": "bosa.co.kr"
-    },
-    {
-     "title": "고혈압 관리 세계 최고 수준이라지만…난치성 환자 치료 선택지 넓혀야",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631964",
-     "t": "2026-12-16T16:36:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "세계가 인정한 韓 고혈압 관리…검체·영상검사 수가 인하에 ‘우려’",
-     "link": "https://www.medigatenews.com/news/2023156153",
-     "t": "2026-12-16T16:31:00+09:00",
-     "by": "medigatenews.com"
     }
    ]
   },
@@ -382,9 +382,15 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 10,
+   "count": 11,
    "angles": [],
    "items": [
+    {
+     "title": "저항성 고 혈압 최대 97만명…\"20년 전 급여기준 바꿔야\"",
+     "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045520",
+     "t": "2026-12-17T06:28:00+09:00",
+     "by": "docdocdoc.co.kr"
+    },
     {
      "title": "평택시, 모바일 헬스케어로 허리둘레·혈압 등 건강지표 개선",
      "link": "http://www.queen.co.kr/news/articleView.html?idxno=468057",
@@ -408,12 +414,6 @@
      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199663",
      "t": "2026-12-15T15:08:00+09:00",
      "by": "ggilbo.com"
-    },
-    {
-     "title": "[의학칼럼] 추위에 오르는 혈압…겨울철 뇌졸중 증상 놓치지 말아야",
-     "link": "https://gg.newdaily.co.kr/site/data/html/2026/12/15/2026121550245.html",
-     "t": "2026-12-15T14:44:00+09:00",
-     "by": "gg.newdaily.co.kr"
     }
    ]
   },

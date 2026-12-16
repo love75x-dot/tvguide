@@ -1,10 +1,53 @@
 {
- "updated": "2026-12-16T20:10:47.505993+09:00",
+ "updated": "2026-12-16T21:08:36.092825+09:00",
  "topics": [
+  {
+   "name": "혈당",
+   "kind": "질환·증상",
+   "count": 39,
+   "angles": [
+    "부작용",
+    "효능",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "아침 걷기 vs 저녁 걷기, 혈당 관리엔 언제가 더 나을까?",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=581986&class=27&grp=",
+     "t": "2026-12-16T20:32:00+09:00",
+     "by": "joseilbo.com"
+    },
+    {
+     "title": "‘ 혈당 변화’ 췌장 위험 신호일 수도",
+     "link": "http://www.kwangju.co.kr/article.php?aid=1797417600806416128",
+     "t": "2026-12-16T19:44:00+09:00",
+     "by": "kwangju.co.kr"
+    },
+    {
+     "title": "\"고구마, 삶아 먹을까 구워 먹을까?\"…혈당 차이와 고구마 효능 5가지",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71428",
+     "t": "2026-12-16T19:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "혈당 이 높으면 왜 근육과 관절이 아플까?",
+     "link": "https://www.kbmaeil.com/article/20261215500605",
+     "t": "2026-12-16T17:50:00+09:00",
+     "by": "kbmaeil.com"
+    },
+    {
+     "title": "김호진 서울시의원, 당뇨병 학생 시험 불이익 개선 추진… 혈당 측정기 지...",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202612161727519763de3f0aa1be_7",
+     "t": "2026-12-16T17:30:00+09:00",
+     "by": "thepowernews.co.kr"
+    }
+   ]
+  },
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 39,
+   "count": 37,
    "angles": [
     "에 좋은",
     "부작용",
@@ -40,49 +83,6 @@
      "link": "https://www.kmaeil.com/news/articleView.html?idxno=662462",
      "t": "2026-12-16T15:16:00+09:00",
      "by": "kmaeil.com"
-    }
-   ]
-  },
-  {
-   "name": "혈당",
-   "kind": "질환·증상",
-   "count": 38,
-   "angles": [
-    "부작용",
-    "효능",
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "‘ 혈당 변화’ 췌장 위험 신호일 수도",
-     "link": "http://www.kwangju.co.kr/article.php?aid=1797417600806416128",
-     "t": "2026-12-16T19:44:00+09:00",
-     "by": "kwangju.co.kr"
-    },
-    {
-     "title": "\"고구마, 삶아 먹을까 구워 먹을까?\"…혈당 차이와 고구마 효능 5가지",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71428",
-     "t": "2026-12-16T19:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "혈당 이 높으면 왜 근육과 관절이 아플까?",
-     "link": "https://www.kbmaeil.com/article/20261215500605",
-     "t": "2026-12-16T17:50:00+09:00",
-     "by": "kbmaeil.com"
-    },
-    {
-     "title": "김호진 서울시의원, 당뇨병 학생 시험 불이익 개선 추진… 혈당 측정기 지...",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612161727519763de3f0aa1be_7",
-     "t": "2026-12-16T17:30:00+09:00",
-     "by": "thepowernews.co.kr"
-    },
-    {
-     "title": "혈당 관리에 특히 좋다… 단백질 풍부해서 챙겨 먹으면 좋은 '의외의 콩...",
-     "link": "https://www.wikitree.co.kr/articles/1183678",
-     "t": "2026-12-16T16:22:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -173,7 +173,7 @@
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 17,
+   "count": 16,
    "angles": [
     "부작용",
     "에 좋은"
@@ -214,12 +214,12 @@
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 17,
+   "count": 15,
    "angles": [
     "부작용",
     "에 좋은",
-    "먹는 법",
-    "효능"
+    "효능",
+    "먹는 법"
    ],
    "items": [
     {
@@ -850,6 +850,34 @@
    ]
   },
   {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 3,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "아침 걷기 vs 저녁 걷기, 혈당 관리엔 언제가 더 나을까?",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=581986&class=27&grp=",
+     "t": "2026-12-16T20:32:00+09:00",
+     "by": "joseilbo.com"
+    },
+    {
+     "title": "“걷기도 힘들었는데, 48kg 감량” 50대 남성, 비결로 꼽은 ‘혈당 푸드...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401832.html",
+     "t": "2026-12-14T19:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "‘갱단의 나라’ 엘살바도르의 대변신…’부켈레 효과 ’로 이제는 걷기 ...",
+     "link": "https://www.chosun.com/international/international_general/2026/12/14/KC65NV4JDVHR5PHVKGSEGMB5XU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-14T14:27:00+09:00",
+     "by": "chosun.com"
+    }
+   ]
+  },
+  {
    "name": "고구마",
    "kind": "식품·제철",
    "count": 3,
@@ -988,28 +1016,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402140.html",
      "t": "2026-12-14T18:31:00+09:00",
      "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 2,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "“걷기도 힘들었는데, 48kg 감량” 50대 남성, 비결로 꼽은 ‘혈당 푸드...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401832.html",
-     "t": "2026-12-14T19:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "‘갱단의 나라’ 엘살바도르의 대변신…’부켈레 효과 ’로 이제는 걷기 ...",
-     "link": "https://www.chosun.com/international/international_general/2026/12/14/KC65NV4JDVHR5PHVKGSEGMB5XU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-14T14:27:00+09:00",
-     "by": "chosun.com"
     }
    ]
   },

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T20:10:47.505993+09:00",
+ "updated": "2026-12-16T21:08:36.092825+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 306,
+   "count": 302,
    "angles": [
     "주의"
    ],
@@ -279,6 +279,46 @@
    ]
   },
   {
+   "name": "곰팡이",
+   "kind": "청소·세탁",
+   "count": 6,
+   "angles": [
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "카메라 렌즈 거미줄 무늬, 곰팡이 신호일까",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=423599",
+     "t": "2026-12-16T20:30:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
+     "title": "털 곰팡이 독소에 손상되는 호중구…면역세포 보호하자 동물 생존율 개선",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631969",
+     "t": "2026-12-16T16:42:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "\"한 달 만에 곰팡이 \"…'친환경' 대나무칫솔, 우리 아이 입에 괜찮을까",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69579",
+     "t": "2026-12-16T09:00:00+09:00",
+     "by": "newsroad.co.kr"
+    },
+    {
+     "title": "도려내고 먹는다? 곰팡이 피면 통째로 버려야 할 식재료",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294221&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "t": "2026-12-15T09:21:00+09:00",
+     "by": "ohmynews.com"
+    },
+    {
+     "title": "잦은 비에 딸기 잿빛 곰팡이 병·꽃 곰팡이 병 주의… 하우스 습도 관리 중...",
+     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72598",
+     "t": "2026-12-14T19:48:00+09:00",
+     "by": "youngnong.co.kr"
+    }
+   ]
+  },
+  {
    "name": "인테리어",
    "kind": "인테리어·가구",
    "count": 6,
@@ -397,53 +437,12 @@
    ]
   },
   {
-   "name": "곰팡이",
-   "kind": "청소·세탁",
-   "count": 5,
-   "angles": [
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "털 곰팡이 독소에 손상되는 호중구…면역세포 보호하자 동물 생존율 개선",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631969",
-     "t": "2026-12-16T16:42:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "\"한 달 만에 곰팡이 \"…'친환경' 대나무칫솔, 우리 아이 입에 괜찮을까",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69579",
-     "t": "2026-12-16T09:00:00+09:00",
-     "by": "newsroad.co.kr"
-    },
-    {
-     "title": "도려내고 먹는다? 곰팡이 피면 통째로 버려야 할 식재료",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294221&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "t": "2026-12-15T09:21:00+09:00",
-     "by": "ohmynews.com"
-    },
-    {
-     "title": "잦은 비에 딸기 잿빛 곰팡이 병·꽃 곰팡이 병 주의… 하우스 습도 관리 중...",
-     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72598",
-     "t": "2026-12-14T19:48:00+09:00",
-     "by": "youngnong.co.kr"
-    },
-    {
-     "title": "곰팡이 에 녹까지⋯발길 돌린 키즈 풀빌라 이용객",
-     "link": "https://www.ilyosisa.co.kr/news/article.html?no=259569",
-     "t": "2026-12-14T13:24:00+09:00",
-     "by": "ilyosisa.co.kr"
-    }
-   ]
-  },
-  {
    "name": "보일러",
    "kind": "계절 살림",
-   "count": 5,
+   "count": 4,
    "angles": [
     "주의",
-    "절약",
-    "방법"
+    "절약"
    ],
    "items": [
     {
@@ -469,12 +468,6 @@
      "link": "https://www.goodkyung.com/news/articleView.html?idxno=294446",
      "t": "2026-12-14T10:46:00+09:00",
      "by": "goodkyung.com"
-    },
-    {
-     "title": "[위키꿀팁] 보일러 '외출' 누르기 전 설명서를 펼쳐 보세요… 난방비 가 ...",
-     "link": "https://www.wikitree.co.kr/articles/1182881",
-     "t": "2026-12-13T20:40:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -651,28 +644,6 @@
    ]
   },
   {
-   "name": "난방비",
-   "kind": "생활비·절약",
-   "count": 2,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "한전KDN, 지역아동센터 24곳 난방비 지원…청년 자립 돕는다",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514857",
-     "t": "2026-12-16T16:18:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "[위키꿀팁] 보일러 '외출' 누르기 전 설명서를 펼쳐 보세요… 난방비 가 ...",
-     "link": "https://www.wikitree.co.kr/articles/1182881",
-     "t": "2026-12-13T20:40:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
    "name": "단열",
    "kind": "계절 살림",
    "count": 2,
@@ -715,6 +686,28 @@
    ]
   },
   {
+   "name": "얼룩",
+   "kind": "청소·세탁",
+   "count": 2,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "[위키 꿀팁 ] '수건' 한 장을 얼룩에 눌러 보세요…문질러 번지는 일이 줄...",
+     "link": "https://www.wikitree.co.kr/articles/1183871",
+     "t": "2026-12-16T20:40:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "살림시대, 섬유 얼룩 관리 제품 '얼룩싹 폼브러쉬' 출시…살균·탈취·케...",
+     "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32790",
+     "t": "2026-12-15T15:52:00+09:00",
+     "by": "thebilliards.kr"
+    }
+   ]
+  },
+  {
    "name": "정리",
    "kind": "정리·수납",
    "count": 2,
@@ -751,6 +744,20 @@
      "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32790",
      "t": "2026-12-15T15:52:00+09:00",
      "by": "thebilliards.kr"
+    }
+   ]
+  },
+  {
+   "name": "난방비",
+   "kind": "생활비·절약",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "한전KDN, 지역아동센터 24곳 난방비 지원…청년 자립 돕는다",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514857",
+     "t": "2026-12-16T16:18:00+09:00",
+     "by": "pinpointnews.co.kr"
     }
    ]
   },
@@ -839,20 +846,6 @@
      "link": "https://www.wikitree.co.kr/articles/1183389",
      "t": "2026-12-15T12:44:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "미세먼지",
-   "kind": "계절 살림",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "용인특례시, 내년 3월까지 미세먼지 집중 관리···시민 건강 보호 강화",
-     "link": "https://www.kmaeil.com/news/articleView.html?idxno=662019",
-     "t": "2026-12-14T11:20:00+09:00",
-     "by": "kmaeil.com"
     }
    ]
   }

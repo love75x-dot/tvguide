@@ -1,46 +1,52 @@
 {
- "updated": "2026-12-16T20:10:47.505993+09:00",
+ "updated": "2026-12-16T21:08:36.092825+09:00",
  "car": [
   {
    "name": "자율주행",
-   "count": 47,
+   "count": 46,
    "items": [
     {
-     "title": "자율주행 사고 책임은?…선보상·후구상 원칙",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547366",
-     "t": "2026-12-16T20:10:00+09:00",
+     "title": "테슬라 자율주행 , EU '전역 허용'…한국은?",
+     "link": "http://www.inews24.com/view/2038295",
+     "t": "2026-12-16T20:57:00+09:00",
+     "by": "inews24.com"
+    },
+    {
+     "title": "EU 테슬라 자율주행 승인…안전성 우려는 여전",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547388",
+     "t": "2026-12-16T20:46:00+09:00",
      "by": "obsnews.co.kr"
     },
     {
-     "title": "[주식마감] ' 테슬라 감독형 자율주행 EU 승인안 가결'에 퓨런티어 상한...",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200048",
-     "t": "2026-12-16T19:40:00+09:00",
-     "by": "ggilbo.com"
+     "title": "EU서 테슬라 자율주행 길 열렸지만…국토부 “中차량 안전성 검증 필요...",
+     "link": "https://www.joongang.co.kr/article/25488209",
+     "t": "2026-12-16T20:38:00+09:00",
+     "by": "joongang.co.kr"
     },
     {
-     "title": "EU 자율주행 뚫은 테슬라… ‘C레벨 인재요람’으로",
-     "link": "https://www.dt.co.kr/article/12101050?ref=naver",
-     "t": "2026-12-16T18:53:00+09:00",
-     "by": "dt.co.kr"
+     "title": "서울 자율주행 택시도 달린다…상암에서 딱 1대",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896485&plink=ORI&cooper=NAVER",
+     "t": "2026-12-16T20:32:00+09:00",
+     "by": "sbs.co.kr"
     },
     {
-     "title": "울산 심야·새벽 교통 공백, 자율주행 버스로 메우나",
-     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071758",
-     "t": "2026-12-16T18:26:00+09:00",
-     "by": "iusm.co.kr"
-    },
-    {
-     "title": "EU, ‘테슬라 자율주행 ’ 27개국 전역 허용…머스크 “지지 감사”",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740508&ref=A",
-     "t": "2026-12-16T18:18:00+09:00",
-     "by": "kbs.co.kr"
+     "title": "유럽도 테슬라 자율주행 허용…한국은 검토 중",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896484&plink=ORI&cooper=NAVER",
+     "t": "2026-12-16T20:32:00+09:00",
+     "by": "sbs.co.kr"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 39,
+   "count": 37,
    "items": [
+    {
+     "title": "현대 차·기아 전기차, 내년부터 충전 케이블 꽂으면 바로 결제",
+     "link": "https://www.khan.co.kr/article/202612162040015",
+     "t": "2026-12-16T20:40:00+09:00",
+     "by": "khan.co.kr"
+    },
     {
      "title": "BMW iX3, 자동차안전도평가 10개 차종 중 1위… 전기차 안전성도 유일한...",
      "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364545",
@@ -64,19 +70,25 @@
      "link": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160083&t=NNv",
      "t": "2026-12-16T18:05:00+09:00",
      "by": "wowtv.co.kr"
-    },
-    {
-     "title": "현대 차그룹, 차량·충전 연계 경쟁력 강화 … 전기차 이용 편의성 제고",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005985635",
-     "t": "2026-12-16T17:54:00+09:00",
-     "by": "mbnmoney.mbn.co.kr"
     }
    ]
   },
   {
    "name": "현대차",
-   "count": 28,
+   "count": 29,
    "items": [
+    {
+     "title": "앞서가는 테슬라…국토부, 현대차 때문에 FSD 막는다?",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896488&plink=ORI&cooper=NAVER",
+     "t": "2026-12-16T20:40:00+09:00",
+     "by": "sbs.co.kr"
+    },
+    {
+     "title": "EU도 승인했는데 현대차는 2년 뒤‥핵심 변수는 '주행 데이터'",
+     "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001110_37004.html",
+     "t": "2026-12-16T20:17:00+09:00",
+     "by": "imnews.imbc.com"
+    },
     {
      "title": "[비즈투데이] 현대차, '더 뉴 싼타페' 공개…RV 반등 주목",
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547378",
@@ -94,25 +106,19 @@
      "link": "https://www.hankyung.com/article/2026121646421",
      "t": "2026-12-16T18:10:00+09:00",
      "by": "hankyung.com"
-    },
-    {
-     "title": "[단독] '차값 비싼데 중국차 살까?'…현대차 결국 '중대 결단'",
-     "link": "https://www.hankyung.com/article/2026121646421",
-     "t": "2026-12-16T18:10:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "韓부품은 되고 완성차는 안된다…현대차 유럽 전기차 70% '역외산'",
-     "link": "https://www.mt.co.kr/industry/2026/12/16/2026121614154866894",
-     "t": "2026-12-16T18:10:00+09:00",
-     "by": "mt.co.kr"
     }
    ]
   },
   {
    "name": "싼타페",
-   "count": 28,
+   "count": 27,
    "items": [
+    {
+     "title": "현대자동차 , 차세대 하이브리드 적용한 '더 뉴 싼타페' 공개",
+     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3172826",
+     "t": "2026-12-16T20:26:00+09:00",
+     "by": "ttlnews.com"
+    },
     {
      "title": "[비즈투데이] 현대차, '더 뉴 싼타페' 공개…RV 반등 주목",
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547378",
@@ -136,12 +142,6 @@
      "link": "https://www.maxmovie.com/news/articleView.html?idxno=503504",
      "t": "2026-12-16T18:24:00+09:00",
      "by": "maxmovie.com"
-    },
-    {
-     "title": "AI 품고 컴백 '더 뉴 싼타페'…중형SUV 첫 차세대 하이브리드 장착",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010006911",
-     "t": "2026-12-16T17:58:00+09:00",
-     "by": "asiatoday.co.kr"
     }
    ]
   },
@@ -186,6 +186,12 @@
    "count": 24,
    "items": [
     {
+     "title": "퀄컴, 로봇 두뇌 '드래곤윙'으로 피지컬 AI 공략",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=852375",
+     "t": "2026-12-16T21:02:00+09:00",
+     "by": "jemin.com"
+    },
+    {
      "title": "두뇌부터 눈·신경까지 정교하게…‘똑똑한 로봇’ 빚는 시스템반도체...",
      "link": "https://www.sedaily.com/article/20127623?ref=naver",
      "t": "2026-12-16T18:32:00+09:00",
@@ -208,12 +214,6 @@
      "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065602851003417",
      "t": "2026-12-16T17:52:00+09:00",
      "by": "megaeconomy.co.kr"
-    },
-    {
-     "title": "현대차그룹 보스턴다이나믹스, 미국 현관 앞 배송 시장에 사족 로봇 투...",
-     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294564",
-     "t": "2026-12-16T17:44:00+09:00",
-     "by": "goodkyung.com"
     }
    ]
   }
@@ -221,7 +221,7 @@
  "moto": [
   {
    "name": "배달 오토바",
-   "count": 25,
+   "count": 23,
    "items": [
     {
      "title": "청담동 아파트 배달 오토바이 갈등 격화…인권위·경찰로 번져",
@@ -356,10 +356,10 @@
      "by": "inews24.com"
     },
     {
-     "title": "'배달 오토바이 금지' 청담동 아파트, 경찰에 집회 제한 공문 발송",
-     "link": "https://www.news1.kr/society/incident-accident/6388818",
-     "t": "2026-12-16T13:55:00+09:00",
-     "by": "news1.kr"
+     "title": "청담동 아파트서 배달 기사 분신 시도…‘걸어와, 오토바이 금지’ 갑질",
+     "link": "https://www.hani.co.kr/arti/society/society_general/1292089.html",
+     "t": "2026-12-15T15:58:00+09:00",
+     "by": "hani.co.kr"
     }
    ]
   },

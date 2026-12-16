@@ -1,12 +1,12 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-16 20:10 (한국 시간)
+갱신: 2026-12-16 21:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 39건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **혈당** (질환·증상, 기사 38건) · 많이 다룬 방향: 부작용, 효능, 먹는 법, 에 좋은
+- **혈당** (질환·증상, 기사 39건) · 많이 다룬 방향: 부작용, 효능, 먹는 법, 에 좋은
+- **독감** (질환·증상, 기사 37건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **고혈압** (질환·증상, 기사 36건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **유방암** (질환·증상, 기사 20건) · 많이 다룬 방향: 부작용, 에 좋은
-- **감기** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 에 좋은
-- **치매** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법, 효능
+- **감기** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 에 좋은
+- **치매** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
 - **다이어트** (운동·생활, 기사 13건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
 - **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법, 효능
 - **우유** (식품·제철, 기사 12건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
@@ -18,6 +18,15 @@
 - **노로바이러스** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- 음성군보건소, 충북 심뇌혈관 질환 예방 관리 최우수기관 선정 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=942823
+- “난임 남성, 고환암·전립선암 위험도 크다” (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601689.html
+- 연말 술자리 가진 다음날, 심장 두근거림… 숙취 아닌 '이 질환'일 수도 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71404
+- 김용필, 1년 전 父 방광암 사망..母 그리움 고백 "옆에 있을 땐 몰라"[퍼... (starnewskorea.com) https://www.starnewskorea.com/star/2026/12/16/2026121620445761277
+- 살 빠져서 좋았는데…위고비·마운자로 맞고 '영양결핍' 수두룩 [매일비... (imaeil.com) https://www.imaeil.com/page/view/2026121408174077970
+- "원도심 주민 건강 지킬 새 거점 문 연다"… 손훈모 순천시장, '원도심건... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155527
+- 차의학연구원, 세포·유전자치료제 글로벌 상용화 전략 수립 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612162035566839204ead0791_12
+- 평창 그린바이오 농공단지 탄력, 강원특별법 효과 (mbceg.co.kr) https://www.mbceg.co.kr/post/143023
+- 아침 걷기 vs 저녁 걷기, 혈당 관리엔 언제가 더 나을까? (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=581986&class=27&grp=
 - 눈 치우다 쓰러진다? 삽질이 심장에 위험한 이유 (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=581984&class=27&grp=
 - 운동 후 사우나, 나쁜 콜레스테롤 더 줄인다… '이 경우'엔 금물 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71332
 - 독감 입원 7년 만에 최다…송년회 가도 될까? (ichannela.com) https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564848
@@ -39,12 +48,3 @@
 - “양껏 먹으면서 살 뺀다” 베스티 다혜, 170cm·52kg 유지 비결 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601860.html
 - [K-뷰티 약국의 명암 下] 치열해진 화장품 판매 경쟁…시험대 오른 약사... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121618211948234
 - 직업건강협회, KR산업 건설현장서 한랭·뇌심혈관질환 예방교육 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=202612161812049193be44c0aacd_30
-- 약사는 원가로 살 수 있어도 절대 안 사 먹는 영양제 6가지…대체 성분... (insight.co.kr) https://www.insight.co.kr/news/586449
-- 엠서클 웰다, 한국가스기술공사 임직원 혈당관리 지원…고위험군 66.7% ... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216649
-- "추워지면 심장 부담 커져"…심장판막 질환 , 약물로 판막 손상 회복 어려... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216646
-- 중앙대병원·광명병원 연구팀, 수술 후 하이드로겔로 진통 효과 지속시... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216652
-- [의학바이오게시판] 셀트리온, 주사형 자가면역 신약후보 비임상 결과 ... (dongascience.com) https://www.dongascience.com/news/view/81443
-- 제주 양배추에서 발견한 유산균의 가능성… 비케이바이오, ‘다이어트엔... (gosiweek.com) https://www.gosiweek.com/article/1065604044245765
-- 모래 퍼올려 바다 메우는 몰디브...뜻밖의 '위험'은? (newspenguin.com) https://www.newspenguin.com/news/articleView.html?idxno=22591
-- 대구 ‘어린이 독감 ’ 비상, 예방접종 서두르길 (kbmaeil.com) https://www.kbmaeil.com/article/20261216500097
-- 대학 교육, 현재 흡연 확률 10.8%p 낮추고 대장암 검진 12.9%p 높여 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632048

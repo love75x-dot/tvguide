@@ -1,13 +1,13 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-17 04:08 (한국 시간)
+갱신: 2026-12-17 05:08 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 68건) · 많이 다룬 방향: 대표팀, 이적·계약, 부상, 경기 결과
 - **손흥민** (축구, 기사 58건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **안세영** (기타 종목, 기사 53건) · 많이 다룬 방향: 경기 결과, 대표팀
-- **이강인** (축구, 기사 47건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **김민재** (축구, 기사 16건) · 많이 다룬 방향: 대표팀, 부상, 경기 결과, 이적·계약
+- **안세영** (기타 종목, 기사 54건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **이강인** (축구, 기사 48건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **김민재** (축구, 기사 17건) · 많이 다룬 방향: 대표팀, 부상, 경기 결과, 이적·계약
+- **KLPGA** (골프, 기사 14건) · 많이 다룬 방향: 경기 결과, 부상
 - **이정후** (야구, 기사 14건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **KLPGA** (골프, 기사 11건) · 많이 다룬 방향: 경기 결과
 - **V리그** (배구, 기사 11건) · 많이 다룬 방향: 경기 결과, 부상
 - **KBL** (농구, 기사 10건) · 많이 다룬 방향: 경기 결과
 - **축구 대표팀** (축구, 기사 10건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
@@ -31,9 +31,9 @@
    - '부키리치 28점' 정관장, 흥국생명 잡고 2연승…OK저축, KB손보 격파 http://www.stoo.com/article.php?aid=110406467463
    - 삼각편대 64점 폭발...정관장, 흥국생명 꺾고 2연 https://www.edaily.co.kr/News/Read?newsId=04959366645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 4. **축구** (언론사 20곳)
+   - 일본 축구 대박 소식! 日 국대 감독 출신 모리야스, 왓포드 차기 사령탑... https://www.interfootball.co.kr/news/articleView.html?idxno=700869
    - 일본 축구 역사상 최초! 英 구단 인수→'日 국대 출신' 모리야스 감독 ... https://www.sportschosun.com/football/2026-12-17/202612170100099420007657
    - 손흥민 이을 '韓 축구 에이스' 오현규, 토트넘 이적→PL 무대 입성 끝내... https://www.goal.com/kr/뉴스/a/blt244671eb6171645f
-   - [442.interview] "일본 축구 위상 많이 올라왔다"…'日 선수들과 한솥밥... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102381
 5. **신임 단장** (언론사 10곳)
    - 프로축구 포항, '20년 스틸러스맨' 김영완 신임 단장 선임 https://sports.hankooki.com/news/articleView.html?idxno=6945453
    - "구단 경험과 전문성 겸비" 포항스틸러스, 김영완 신임 단장 선임 https://www.hidomin.com/news/articleView.html?idxno=734223
@@ -44,6 +44,19 @@
    - ‘유도 전설’ 정훈 용인대 학장, 제37대 경기 도체육회장 당선 https://view.asiae.co.kr/article/2026121619142350965
 
 ## 최근 24시간 스포츠 소식
+- KLPGA 복귀하는 장하나 “20대 초반 대세 속 30대의 반란” [권훈의 골프... (seoul.co.kr) https://www.seoul.co.kr/news/plan/kh-golf/2026/12/17/20261217035001?wlog_tag3=naver
+- 상금왕 김민솔, KLPGA 홍보모델 됐다 (seoul.co.kr) https://www.seoul.co.kr/news/sport/golf/2026/12/17/20261217023004?wlog_tag3=naver
+- '이럴 수가' 포체티노 체제 '1호 이탈' 결국 나오나...맨체스터 유나이... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1739248
+- '이제는 정식 감독' 모레노, 한국 돌아왔다...국내 거처 마련→김민재·... (osen.co.kr) http://www.osen.co.kr/article/G1112924142
+- [442.interview] 기성용의 조언부터 짬뽕 이야기까지…이호재가 들려준 ... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102387
+- 일본 축구 대박 소식! 日 국대 감독 출신 모리야스, 왓포드 차기 사령탑... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700869
+- '강등 위기' 맨유, 잔류 포기? 2부리그 공격수 낙점→1216억 정조준…토... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025445
+- 이강인 ‘선발 출전’ 확정![국왕컵·라인업] (sports.khan.co.kr) https://sports.khan.co.kr/article/202612170440003?pt=nv
+- [오피셜] 충격 또 충격! 안세영 , '수직 하락' 조기 탈락 여파 매섭구나... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553790827
+- 도로공사 ‘복덩이 신인’ 유다은, 첫 선발 경기 서 11득점 활약 (donga.com) https://www.donga.com/news/Sports/article/all/20261217/135214644/2
+- ‘키움 오타니’ 꿈꾸는 하현승… “10년만의 ‘키움 신인왕’ 도전” (donga.com) https://www.donga.com/news/Sports/article/all/20261217/135214650/2
+- 연속 꼴찌에도 몸값 줄이던 키움... 연봉 하한선 걱정까지 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121613380002168?did=NA
+- 유지나, KLPGA 타이완 모바일 오픈 첫날 2위…송지윤·김하은2 상위권 (golfhankook.hankooki.com) https://golfhankook.hankooki.com/news/articleView.html?idxno=20022892
 - '프리미어리그 공공재' 감독의 확신! "모든 것을 갖추고 있다"…맨체스... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121616022145087
 - " 김민재 68분 만에 퇴장" 독일이 놀랐다!…스카이스포츠도 KIM 거론→'X-... (xportsnews.com) https://www.xportsnews.com/article/2229708
 - [오피셜] 깜짝 '공식발표', 안세영 초대박!…배드민턴 2032 올림픽 정식... (xportsnews.com) https://www.xportsnews.com/article/2229709
@@ -61,16 +74,3 @@
 - '임시' 뗀 모레노 입국... 천안서 3월 A매치 청사진 밝힌다 (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326737
 - [오피셜] 안세영이 1위, 안세영이 또 2위!…'73승 2패' 린단도 리총웨이... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025555
 - 'NO.7' 이강인 공식 발언! '4G 무승' 아틀레티코 선수단에 분발 촉구..."... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121618452503052
-- "생리 때문에 포기를 왜 하지?" 피 보고도 완주한 박서연, 솔직 심경 고... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025466
-- [if.column] 레알도 유망주는 잘 키운다…그런데 왜 '라 마시아'일까? (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102390
-- 한화 복귀 왜 거절했나? '최대 121억 계약' 대전 예수, 충격 혹평 듣다…... (xportsnews.com) https://www.xportsnews.com/article/2229673
-- 손흥민 이을 '韓 축구 에이스' 오현규, 토트넘 이적→PL 무대 입성 끝내... (goal.com) https://www.goal.com/kr/뉴스/a/blt244671eb6171645f
-- "돌고 돌아 페라자인가, 아니면 하이 리스크 아웃맨?"… 한화 외인 타자... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-17/202612170100099600007668
-- '고작 8억?' KIA 슈퍼스타, 최소 1619억이다…"최고 영입" 일본 김도영 ... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-16/202612170100096970007488
-- "야구 말고 다른 일도 하는데…" KBO 최초! 한화 방출 투수 제2의 인생,... (osen.co.kr) http://www.osen.co.kr/article/G1112924353
-- "앞으로 여성 스포츠계에 기여할 것" 김길리, 대상 거머쥔 후 감동 소감... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553790527
-- [오피셜]토트넘 최악의 '공식발표', 데 제르비 정말 울고 싶다...선수단... (sportschosun.com) https://www.sportschosun.com/football/2026-12-17/202612170100099380007655
-- 박동원, LG 단독 입찰 중론 맞지만... 업계의 다른 시선 "진심을 보는 선... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/17/2026121618114252808
-- 4년 동안 2차례 우승 주역 포수였는데…FA 박동원, 4년 계약 제안도 못 ... (osen.co.kr) http://www.osen.co.kr/article/G1112924418
-- 류현진 "LA다저스 계약 당시, 20초만에 65억 벌었다" (라스) (xportsnews.com) https://www.xportsnews.com/article/2229694
-- "린단 이겼고 안세영을 이겼다!"…'中 배드민턴 히딩크'에 14억 대륙 열... (xportsnews.com) https://www.xportsnews.com/article/2229695

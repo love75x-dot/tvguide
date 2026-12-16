@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-17T04:08:36.887598+09:00",
+ "updated": "2026-12-17T05:08:50.800313+09:00",
  "car": [
   {
    "name": "자율주행",
    "count": 45,
    "items": [
+    {
+     "title": "美-中 이어 유럽, 테슬라 자율주행 빗장 푼다",
+     "link": "https://www.donga.com/news/Economy/article/all/20261217/135214767/2",
+     "t": "2026-12-17T04:35:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "우회전 일시정지-유턴 척척 ‘K무인택시’, 상암동에 1대뿐… 자율주행 ...",
+     "link": "https://www.donga.com/news/Economy/article/all/20261217/135215073/2",
+     "t": "2026-12-17T04:35:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "EU는 ' 테슬라 자율주행' 허용하는데…한국은?",
      "link": "https://biz.sbs.co.kr/article_hub/20000353288?division=NAVER",
@@ -22,24 +34,12 @@
      "link": "https://www.chosun.com/economy/auto/2026/12/17/Q2NOV2R6EBCMHGJSD7PS7OEJ4Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
      "t": "2026-12-17T00:33:00+09:00",
      "by": "chosun.com"
-    },
-    {
-     "title": "EU 27개국 문턱 넘는 테슬라 자율주행 …국토부 \"안전성 검증 우선\"",
-     "link": "https://www.nocutnews.co.kr/news/6623077?utm_source=naver&utm_medium=article&utm_campaign=20261216232030",
-     "t": "2026-12-16T23:21:00+09:00",
-     "by": "nocutnews.co.kr"
-    },
-    {
-     "title": "긴트, 인도네시아 농업 현장에 자율주행 트랙터·스마트팜 구축",
-     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72870",
-     "t": "2026-12-16T23:16:00+09:00",
-     "by": "youngnong.co.kr"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 38,
+   "count": 37,
    "items": [
     {
      "title": "[취재일기] 촉박한 전기차 골든타임, 이젠 ‘간극’ 메울 시간",
@@ -75,7 +75,7 @@
   },
   {
    "name": "현대차",
-   "count": 29,
+   "count": 27,
    "items": [
     {
      "title": "\" 신차 급 환골탈태로 돌아왔다\"… 현대차, 차세대 하이브리드·AI 품은 '더...",
@@ -114,6 +114,12 @@
    "count": 27,
    "items": [
     {
+     "title": "현대 차 싼타페, H자 후미등 바꿔…세계 첫 트렁크 문 충돌 예방 기능",
+     "link": "https://www.seoul.co.kr/news/economy/car/2026/12/17/20261217030002?wlog_tag3=naver",
+     "t": "2026-12-17T05:05:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
      "title": "현대차 싼타페 ‘ 신차 급 변신’… 판매 부진 뚫는다",
      "link": "https://www.chosun.com/economy/auto/2026/12/17/AGFR4V43PJF27AQQ5AO64U2E4I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
      "t": "2026-12-17T00:34:00+09:00",
@@ -136,18 +142,12 @@
      "link": "https://www.ulsanpress.net/news/articleView.html?idxno=589145",
      "t": "2026-12-16T21:42:00+09:00",
      "by": "ulsanpress.net"
-    },
-    {
-     "title": "현대자동차 , 차세대 하이브리드 적용한 '더 뉴 싼타페' 공개",
-     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3172826",
-     "t": "2026-12-16T20:26:00+09:00",
-     "by": "ttlnews.com"
     }
    ]
   },
   {
    "name": "BMW iX3",
-   "count": 13,
+   "count": 12,
    "items": [
     {
      "title": "BMW iX3, '2026 올해의 안전한 차' 선정⋯ 전기차 안전성도 최고 등급",
@@ -183,8 +183,14 @@
   },
   {
    "name": "로봇",
-   "count": 23,
+   "count": 22,
    "items": [
+    {
+     "title": "풀스택 로봇 솔루션… 보안-검사-제조물류 혁신",
+     "link": "https://www.donga.com/news/Economy/article/all/20261216/135206191/2",
+     "t": "2026-12-17T04:35:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "伊 코마우·핀칸티에리, 조선소용 자율 이동형 용접 로봇 개발",
      "link": "https://www.irobotnews.com/news/articleView.html?idxno=50153",
@@ -208,12 +214,6 @@
      "link": "https://www.venturesquare.net/1137930/",
      "t": "2026-12-16T22:58:00+09:00",
      "by": "venturesquare.net"
-    },
-    {
-     "title": "온실 도는 로봇이 토마토 숙도 6단계 판별…수확·출하 계획 돕는다",
-     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72829",
-     "t": "2026-12-16T21:14:00+09:00",
-     "by": "youngnong.co.kr"
     }
    ]
   }
@@ -223,6 +223,12 @@
    "name": "오토바",
    "count": 42,
    "items": [
+    {
+     "title": "오토바이 금지, 집회도 안 돼… 배달라이더만 찍어 장벽 높였다",
+     "link": "https://www.seoul.co.kr/news/society/2026/12/17/20261217008004?wlog_tag3=naver",
+     "t": "2026-12-17T05:02:00+09:00",
+     "by": "seoul.co.kr"
+    },
     {
      "title": "배달 오토바이 막은 청담동 아파트, 배민·쿠팡에 공문 보내 사태 해결...",
      "link": "https://weekly.chosun.com/news/articleView.html?idxno=60801",
@@ -246,12 +252,6 @@
      "link": "https://www.hani.co.kr/arti/society/society_general/1292353.html",
      "t": "2026-12-16T19:28:00+09:00",
      "by": "hani.co.kr"
-    },
-    {
-     "title": "' 오토바이 출입금지 고수' 청담동 아파트, 배민·쿠팡에 공문",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04703526645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-16T19:22:00+09:00",
-     "by": "edaily.co.kr"
     }
    ]
   },

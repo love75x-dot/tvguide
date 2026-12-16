@@ -1,8 +1,8 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-17 04:08 (한국 시간)
+갱신: 2026-12-17 05:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
+- **독감** (질환·증상, 기사 39건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈당** (질환·증상, 기사 39건) · 많이 다룬 방향: 부작용, 효능, 먹는 법, 에 좋은
-- **독감** (질환·증상, 기사 38건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **고혈압** (질환·증상, 기사 36건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **유방암** (질환·증상, 기사 20건) · 많이 다룬 방향: 부작용, 에 좋은
 - **감기** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 에 좋은
@@ -18,6 +18,13 @@
 - **노로바이러스** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- GLP-1 이용자 식비 줄여도 영양제엔 지갑 연다…약국서도 문의↑ (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551508
+- 위장약 먹어도 계속 메스껍다면…하루 24명 숨지는 췌장암의 경고 (segye.com) https://www.segye.com/newsView/20261217501178?OutUrl=naver
+- 비만약 열풍 잇는 항암제, 2027년 국내 바이오 기술이전 촉각 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551530
+- “열량 낮은데 영양 알차다” 지금 딱 맛있는 ‘매생이’, 이렇게 드세... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121602306.html
+- [헬스&라이프] 연말 건강검진 미뤘다면…C형간염 검사도 챙겨야 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121616103293958
+- 성남시, 독감 예방접종 권고 및 ㈜모백스 나눔명문기업 가입식 개최 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=732292
+- 글로벌세아그룹, 임직원 건강·역량·문화 아우르는 사내 복지·교육 프... (livesnews.com) https://www.livesnews.com/news/article.html?no=67160
 - 한국애보트, 폐경기 여성 건강 관리 조사 결과 공개 (medigatenews.com) https://www.medigatenews.com/news/3101355316
 - 동네서 평생 건강 관리, 응급·중증은 지역 안에서…'의료혁신 2045' 청사... (medigatenews.com) https://www.medigatenews.com/news/2028357131
 - “아침으로 먹었더니 빠졌다”… 6kg 감량 진서연이 택한 ‘다이어트 식... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121602216.html
@@ -41,10 +48,3 @@
 - 단순 복통으로 여겨 버티다 놓치는 '맹장염'…치료 늦으면 천공‧복막염 (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60443
 - 셀트리온, 자가면역질환 신약 'CT-P77' 비임상 첫 공개…"유효성·안전성... (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309018
 - 서울시의회 김호진 의원,'서울시 당뇨병 학생 시험제도 환경 개선과 학... (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=150591
-- 이장걸 울산시의원, 퇴직소방공무원 특수건강진단 지원 조례 제정 기여... (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589238
-- 김해시 올해 스포츠마케팅 경제 효과 88억원 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601161
-- [건강칼럼] '불명열'의 정체와 현명한 대처법 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=568586
-- "마운자로는 당뇨약…급여화 서둘러야" (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=568581
-- "여보 '목 둘레' 좀 재봐"…치매 위험 알 수 있다, 어떻게? (inews24.com) http://www.inews24.com/view/2038298
-- 음성군보건소, 충북 심뇌혈관 질환 예방 관리 최우수기관 선정 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=942823
-- “난임 남성, 고환암·전립선암 위험도 크다” (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601689.html

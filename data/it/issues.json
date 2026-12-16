@@ -1,45 +1,45 @@
 {
- "updated": "2026-12-16T19:08:36.283120+09:00",
+ "updated": "2026-12-16T20:10:47.505993+09:00",
  "all": [
   {
    "name": "모두",
-   "count": 35,
+   "count": 37,
    "items": [
+    {
+     "title": "이 대통령, 순방 중 모두의 AI 홍보 네 차례... \"국가운명 달린 핵심 정...",
+     "link": "https://www.hankookilbo.com/news/article/A2026121615490000945?did=NA",
+     "t": "2026-12-16T19:40:00+09:00",
+     "by": "hankookilbo.com"
+    },
+    {
+     "title": "하정우 \"모두의 AI , 국민 AI 접근권 보장 위한 것…실제 성과로 답해야...",
+     "link": "https://www.mt.co.kr/tech/2026/12/16/2026121619293050236",
+     "t": "2026-12-16T19:39:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "국민 세금 투입되는 '모두의 AI '…한국 역사·문화 답변 40% '오류'",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246231",
+     "t": "2026-12-16T19:32:00+09:00",
+     "by": "ngonews.kr"
+    },
+    {
+     "title": "하정우, ‘모두의 AI ’ 논란에 “ 출시 가 완성 아냐…국민 평가 반영할 ...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04700246645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-16T19:20:00+09:00",
+     "by": "edaily.co.kr"
+    },
     {
      "title": "배경훈, 모두의 AI 오류에 “보완하겠다”",
      "link": "https://www.segye.com/newsView/20261216518847?OutUrl=naver",
      "t": "2026-12-16T19:07:00+09:00",
      "by": "segye.com"
-    },
-    {
-     "title": "모두의 AI 비판, 엇갈린 평가…국산과 무료라는 점이?",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636826",
-     "t": "2026-12-16T19:00:00+09:00",
-     "by": "cbci.co.kr"
-    },
-    {
-     "title": "하정우 \"모두의 AI , 국민 AI 접근권 출발점\"",
-     "link": "https://www.news1.kr/it-science/internet-platform/6389389",
-     "t": "2026-12-16T19:00:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "하나의 지시, 세가지 결과…기업들 자존심 건 ‘모두의 AI ’ 써보니",
-     "link": "https://www.mk.co.kr/article/12235981",
-     "t": "2026-12-16T18:49:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "배경훈 \"'모두의 AI '에 피클 연동 검토\"…민간 AI 로 생태계 확장",
-     "link": "https://www.fnnews.com/news/202612161821025161",
-     "t": "2026-12-16T18:34:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 34,
+   "count": 29,
    "items": [
     {
      "title": "세정아이앤씨, 슬소프트와 공공기관 정보 보안 강화",
@@ -75,44 +75,50 @@
   },
   {
    "name": "해킹",
-   "count": 29,
+   "count": 28,
    "items": [
     {
-     "title": "지역화폐 노린 해킹 공격 잇따라...보안관리 '비상'",
-     "link": "https://www.ytn.co.kr/_ln/0115_202612161903473951",
-     "t": "2026-12-16T19:03:00+09:00",
-     "by": "ytn.co.kr"
+     "title": "[집중인터뷰] ‘온통대전’ 결제 대행사 해킹 … 유출 파장과 대책은?",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740701&ref=A",
+     "t": "2026-12-16T20:00:00+09:00",
+     "by": "kbs.co.kr"
     },
     {
-     "title": "“16만→33만원까지 오를 수” 아직 늦지 않았다…해킹 공포에 ‘금 투...",
-     "link": "https://biz.heraldcorp.com/article/10970945?ref=naver",
-     "t": "2026-12-16T18:41:00+09:00",
-     "by": "biz.heraldcorp.com"
+     "title": "해킹 피해 산업은행, 100억 들여 사이버 보안관제 용역",
+     "link": "https://www.segye.com/newsView/20261216516445?OutUrl=naver",
+     "t": "2026-12-16T19:32:00+09:00",
+     "by": "segye.com"
     },
     {
-     "title": "골프존클라우드, 해킹 당해 이름·휴대전화·스코어 유출 가능성",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029169",
-     "t": "2026-12-16T18:40:00+09:00",
-     "by": "nbntv.co.kr"
+     "title": "공공·민간 안 가렸다… 경기남부 3년 새 해킹 55%↑",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044414",
+     "t": "2026-12-16T19:24:00+09:00",
+     "by": "kihoilbo.co.kr"
     },
     {
-     "title": "금감원, 조직개편·인사 단행… 해킹 부터 불법사금융까지 감독망 촘촘히",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=209817",
-     "t": "2026-12-16T18:32:00+09:00",
-     "by": "tfmedia.co.kr"
+     "title": "NASA도 뚫렸다 … 미 정부기관 AI '해킹'",
+     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248670",
+     "t": "2026-12-16T19:22:00+09:00",
+     "by": "safetimes.co.kr"
     },
     {
-     "title": "OK저축은행, 해킹 피해자 전원 보상안 마련",
-     "link": "https://www.fnnews.com/news/202612161826134206",
-     "t": "2026-12-16T18:27:00+09:00",
-     "by": "fnnews.com"
+     "title": "영국 총리 \"AI 해킹에 은행 인출 막힐 수도\"",
+     "link": "https://zdnet.co.kr/view/?no=20261216191653",
+     "t": "2026-12-16T19:17:00+09:00",
+     "by": "zdnet.co.kr"
     }
    ]
   },
   {
    "name": "에이전트",
-   "count": 20,
+   "count": 19,
    "items": [
+    {
+     "title": "라인플러스, 노코드 AI 에이전트 플랫폼 ‘액트엔진 AI ’ 공개 베타 출시",
+     "link": "https://www.lawissue.co.kr/view.php?ud=20261216193058975204ead0791_12",
+     "t": "2026-12-16T19:32:00+09:00",
+     "by": "lawissue.co.kr"
+    },
     {
      "title": "네이버, AI 일상 에이전트 '버드(Bird)' 출시",
      "link": "https://www.betanews.net/article/view/beta202612160151",
@@ -136,19 +142,19 @@
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636796",
      "t": "2026-12-16T18:16:00+09:00",
      "by": "cbci.co.kr"
-    },
-    {
-     "title": "[이슈플러스] 네이버 ‘버드’도 가세… AI 에이전트 경쟁 격화",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612160093",
-     "t": "2026-12-16T17:58:00+09:00",
-     "by": "sentv.co.kr"
     }
    ]
   },
   {
    "name": "네이버",
-   "count": 22,
+   "count": 21,
    "items": [
+    {
+     "title": "검색부터 예약·구매·길찾기까지…네이버, AI '버드' 출시",
+     "link": "https://www.thedailypost.kr/news/articleView.html?idxno=117996",
+     "t": "2026-12-16T19:58:00+09:00",
+     "by": "thedailypost.kr"
+    },
     {
      "title": "네이버, AI 일상 에이전트 '버드(Bird)' 출시",
      "link": "https://www.betanews.net/article/view/beta202612160151",
@@ -172,12 +178,6 @@
      "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196439",
      "t": "2026-12-16T18:50:00+09:00",
      "by": "wikileaks-kr.org"
-    },
-    {
-     "title": "배송으로 묶고 AI로 연결… 네이버 · 카카오 페이 결제 경쟁",
-     "link": "https://www.dt.co.kr/article/12101040?ref=naver",
-     "t": "2026-12-16T18:24:00+09:00",
-     "by": "dt.co.kr"
     }
    ]
   },
@@ -185,6 +185,12 @@
    "name": "유출",
    "count": 20,
    "items": [
+    {
+     "title": "[집중인터뷰] ‘온통대전’ 결제 대행사 해킹 … 유출 파장과 대책은?",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740701&ref=A",
+     "t": "2026-12-16T20:00:00+09:00",
+     "by": "kbs.co.kr"
+    },
     {
      "title": "골프존클라우드, 서버 비정상 접근으로 고객 정보 유출 가능성 공지",
      "link": "https://www.globale.co.kr/news/articleView.html?idxno=42296",
@@ -208,12 +214,6 @@
      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1436245",
      "t": "2026-12-16T18:08:00+09:00",
      "by": "daily.hankooki.com"
-    },
-    {
-     "title": "제약·바이오업계, 개인정보 잇따라 유출 ‘적신호’…연구개발·건강·...",
-     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/16/2026121680172.html",
-     "t": "2026-12-16T17:56:00+09:00",
-     "by": "digitalchosun.dizzo.com"
     }
    ]
   }

@@ -1,14 +1,26 @@
 {
- "updated": "2026-12-16T19:08:36.283120+09:00",
+ "updated": "2026-12-16T20:10:47.505993+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 307,
+   "count": 306,
    "angles": [
     "주의"
    ],
    "items": [
+    {
+     "title": "새마을지도자봉개동부녀회, 70가구에 사랑의 김장 김치 전달",
+     "link": "https://www.newsjeju.net/news/articleView.html?idxno=429947",
+     "t": "2026-12-16T19:38:00+09:00",
+     "by": "newsjeju.net"
+    },
+    {
+     "title": "제주올레라이온스클럽, 이웃사랑 김장 김치 40박스 기탁",
+     "link": "https://www.newsjeju.net/news/articleView.html?idxno=429944",
+     "t": "2026-12-16T19:32:00+09:00",
+     "by": "newsjeju.net"
+    },
     {
      "title": "동구 동명·서남동 ‘사랑의 김장 김치’",
      "link": "http://www.jndn.com/article.php?aid=1797412255445108068",
@@ -26,31 +38,31 @@
      "link": "https://www.kwnews.co.kr/article/20261216501564",
      "t": "2026-12-16T17:32:00+09:00",
      "by": "kwnews.co.kr"
-    },
-    {
-     "title": "경북개발공사·적십자 경북지사, 김장 나눔으로 이웃사랑 실천",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094545",
-     "t": "2026-12-16T17:20:00+09:00",
-     "by": "kyongbuk.co.kr"
-    },
-    {
-     "title": "대구농협, 일손돕기부터 김장 나눔까지…‘농심천심’ 실천하는 상생 행...",
-     "link": "https://www.yeongnam.com/web/view.php?key=20261216029046089",
-     "t": "2026-12-16T17:14:00+09:00",
-     "by": "yeongnam.com"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 103,
+   "count": 104,
    "angles": [
     "절약",
     "주의",
     "추천"
    ],
    "items": [
+    {
+     "title": "생성형 AI가 꼽은 겨울철 브랜드…노트북 레노버· 난방 기구 신일",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065609755481841",
+     "t": "2026-12-16T19:46:00+09:00",
+     "by": "megaeconomy.co.kr"
+    },
+    {
+     "title": "울산중구노인돌봄지원플랫폼·한울산로타리클럽, 독거노인 난방 유 지원",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075392",
+     "t": "2026-12-16T19:28:00+09:00",
+     "by": "ksilbo.co.kr"
+    },
     {
      "title": "순창군·산림조합, 취약계층에 난방 용 땔감 50톤 지원",
      "link": "https://www.domin.co.kr/news/articleView.html?idxno=1579081",
@@ -68,29 +80,23 @@
      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=520117",
      "t": "2026-12-16T18:10:00+09:00",
      "by": "newsworker.co.kr"
-    },
-    {
-     "title": "시몬스, 이천 난방 취약계층에 연탄 1000장 지원",
-     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=670175",
-     "t": "2026-12-16T18:10:00+09:00",
-     "by": "kfenews.co.kr"
-    },
-    {
-     "title": "한전KDN, 방한 생활용품 자립준비청년에 쾌척…지역아동센터 난방 비 지...",
-     "link": "http://www.e-platform.net/news/articleView.html?idxno=107972",
-     "t": "2026-12-16T17:50:00+09:00",
-     "by": "e-platform.net"
     }
    ]
   },
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 33,
+   "count": 34,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "LED로 80% 바꿨는데 전기요금 은 상승… 청주시 보안등 예산 논란",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=331899",
+     "t": "2026-12-16T19:54:00+09:00",
+     "by": "thepublic.kr"
+    },
     {
      "title": "경남도 과수농가 전기요금 부담 낮춘다",
      "link": "http://www.gndomin.com/news/articleView.html?idxno=501353",
@@ -114,12 +120,6 @@
      "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91632",
      "t": "2026-12-16T15:58:00+09:00",
      "by": "industrynews.co.kr"
-    },
-    {
-     "title": "쌀·보리 시설과 '요금 차별'…경남도, 과수단지 전기요금 인하 건의",
-     "link": "https://www.nocutnews.co.kr/news/6622766?utm_source=naver&utm_medium=article&utm_campaign=20261216150325",
-     "t": "2026-12-16T15:04:00+09:00",
-     "by": "nocutnews.co.kr"
     }
    ]
   },
@@ -241,53 +241,17 @@
    ]
   },
   {
-   "name": "보일러",
-   "kind": "계절 살림",
-   "count": 6,
-   "angles": [
-    "주의",
-    "절약",
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "자생한방병원, 취약 어르신에 '친환경 보일러' 선물…따뜻한 ESG 나눔 실...",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69575",
-     "t": "2026-12-15T15:22:00+09:00",
-     "by": "newsroad.co.kr"
-    },
-    {
-     "title": "자생한방병원, 취약계층에 친환경 보일러 무상 교체 지원",
-     "link": "https://sports.donga.com/life/article/all/20261214/135199694/1",
-     "t": "2026-12-14T20:07:00+09:00",
-     "by": "sports.donga.com"
-    },
-    {
-     "title": "난방 비 아끼려다 수리비 폭탄... 겨울철 보일러 동파 주의",
-     "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452251",
-     "t": "2026-12-14T16:02:00+09:00",
-     "by": "jeonmin.co.kr"
-    },
-    {
-     "title": "보일러가 100대 브랜드 40위…귀뚜라미, 난방 경쟁의 축을 옮겼다",
-     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294446",
-     "t": "2026-12-14T10:46:00+09:00",
-     "by": "goodkyung.com"
-    },
-    {
-     "title": "[위키꿀팁] 보일러 '외출' 누르기 전 설명서를 펼쳐 보세요… 난방비 가 ...",
-     "link": "https://www.wikitree.co.kr/articles/1182881",
-     "t": "2026-12-13T20:40:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
    "name": "생활용품",
    "kind": "주방·생활용품",
-   "count": 6,
+   "count": 7,
    "angles": [],
    "items": [
+    {
+     "title": "유한킴벌리, 생활용품 에 디자인 입힌다… 크리넥스 소비 접점 확대",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364539",
+     "t": "2026-12-16T19:44:00+09:00",
+     "by": "biztribune.co.kr"
+    },
     {
      "title": "세븐일레븐 경영주 봉사단, 쪽방촌 취약계층에 식료품·생활용품 전달",
      "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215421",
@@ -311,12 +275,6 @@
      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650079.html",
      "t": "2026-12-16T09:44:00+09:00",
      "by": "biz.newdaily.co.kr"
-    },
-    {
-     "title": "충북경제포럼, 청주 새생명지원센터에사랑의 반찬·생활용품 전달",
-     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=878642",
-     "t": "2026-12-15T17:18:00+09:00",
-     "by": "dynews.co.kr"
     }
    ]
   },
@@ -475,6 +433,48 @@
      "link": "https://www.ilyosisa.co.kr/news/article.html?no=259569",
      "t": "2026-12-14T13:24:00+09:00",
      "by": "ilyosisa.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "보일러",
+   "kind": "계절 살림",
+   "count": 5,
+   "angles": [
+    "주의",
+    "절약",
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "자생한방병원, 취약 어르신에 '친환경 보일러' 선물…따뜻한 ESG 나눔 실...",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69575",
+     "t": "2026-12-15T15:22:00+09:00",
+     "by": "newsroad.co.kr"
+    },
+    {
+     "title": "자생한방병원, 취약계층에 친환경 보일러 무상 교체 지원",
+     "link": "https://sports.donga.com/life/article/all/20261214/135199694/1",
+     "t": "2026-12-14T20:07:00+09:00",
+     "by": "sports.donga.com"
+    },
+    {
+     "title": "난방 비 아끼려다 수리비 폭탄... 겨울철 보일러 동파 주의",
+     "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452251",
+     "t": "2026-12-14T16:02:00+09:00",
+     "by": "jeonmin.co.kr"
+    },
+    {
+     "title": "보일러가 100대 브랜드 40위…귀뚜라미, 난방 경쟁의 축을 옮겼다",
+     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294446",
+     "t": "2026-12-14T10:46:00+09:00",
+     "by": "goodkyung.com"
+    },
+    {
+     "title": "[위키꿀팁] 보일러 '외출' 누르기 전 설명서를 펼쳐 보세요… 난방비 가 ...",
+     "link": "https://www.wikitree.co.kr/articles/1182881",
+     "t": "2026-12-13T20:40:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },

@@ -1,9 +1,326 @@
 {
  "date": "2026-12-16",
- "updated": "2026-12-16T19:08:36.283120+09:00",
+ "updated": "2026-12-16T20:10:47.505993+09:00",
  "articles": [
   {
+   "title": "[비즈투데이] 현대차, '더 뉴 싼타페' 공개…RV 반등 주목",
+   "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547378",
+   "t": "2026-12-16T20:10:00+09:00",
+   "by": "obsnews.co.kr",
+   "tags": [
+    "신차",
+    "현대"
+   ],
+   "cars": [
+    "싼타페"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "아우디 A6, 자동차 안전도평가 1등급… 수입 프리미엄 세단 경쟁력 강화",
+   "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364546",
+   "t": "2026-12-16T20:10:00+09:00",
+   "by": "biztribune.co.kr",
+   "tags": [
+    "신차",
+    "기아",
+    "수입차"
+   ],
+   "cars": [
+    "A6"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차 그룹 설계 단계부터 긴축 재정..연구개발본부 원가·아키텍처 조...",
+   "link": "https://kpenews.com/View.aspx?No=4361960",
+   "t": "2026-12-16T20:10:00+09:00",
+   "by": "kpenews.com",
+   "tags": [
+    "현대",
+    "기아",
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "BMW iX3, 자동차안전도평가 10개 차종 중 1위… 전기차 안전성도 유일한...",
+   "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364545",
+   "t": "2026-12-16T20:10:00+09:00",
+   "by": "biztribune.co.kr",
+   "tags": [
+    "기아",
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [
+    "판매 1위"
+   ],
+   "moto": false
+  },
+  {
+   "title": "자율주행 사고 책임은?…선보상·후구상 원칙",
+   "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547366",
+   "t": "2026-12-16T20:10:00+09:00",
+   "by": "obsnews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "운전석에 사람 없다…이케아 가구 싣고 달리는 무인 트럭, 텍사스서 상...",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723066",
+   "t": "2026-12-16T20:06:00+09:00",
+   "by": "digitaltoday.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "서울에 등장한 무인 택시…도심 달려보니",
+   "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564851",
+   "t": "2026-12-16T20:06:00+09:00",
+   "by": "ichannela.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "가짜 번호판 달고 배달하는 외국인 라이더",
+   "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564850",
+   "t": "2026-12-16T20:05:00+09:00",
+   "by": "ichannela.com",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "뷰런테크놀로지, CES 2027서 인지 AI 개발 파이프라인 ‘AI 파운더리’ ...",
+   "link": "https://zdnet.co.kr/view/?no=20261216174350",
+   "t": "2026-12-16T20:00:00+09:00",
+   "by": "zdnet.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "이름 빼고 다 바꾼 '싼타페'...테슬라 발 중국차 공세 '정조준'",
+   "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5236751",
+   "t": "2026-12-16T19:59:00+09:00",
+   "by": "mbn.co.kr",
+   "tags": [
+    "현대",
+    "기아",
+    "전기차"
+   ],
+   "cars": [
+    "싼타페"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "전남광주 車산업 ‘삼각축’ 구축…상생발전 밑그림",
+   "link": "http://www.kjdaily.com/article.php?aid=1797417680695682002",
+   "t": "2026-12-16T19:52:00+09:00",
+   "by": "kjdaily.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "벤틀리, 뮬리너 신임 총괄에 크리스토프 피오숑 선임",
+   "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505312",
+   "t": "2026-12-16T19:42:00+09:00",
+   "by": "enewstoday.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[주식마감] ' 테슬라 감독형 자율주행 EU 승인안 가결'에 퓨런티어 상한...",
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200048",
+   "t": "2026-12-16T19:40:00+09:00",
+   "by": "ggilbo.com",
+   "tags": [
+    "수입차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "포르쉐 60만 위안짜리가 13만 위안에도 안 팔린다…웨이보 논쟁, 출발은...",
+   "link": "https://www.wikitree.co.kr/articles/1183860",
+   "t": "2026-12-16T19:36:00+09:00",
+   "by": "wikitree.co.kr",
+   "tags": [
+    "중고차·시세"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "운전사 없는 택시 서울 달린다…미국, 중국 이어 세계 3번째",
+   "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5236730",
+   "t": "2026-12-16T19:33:00+09:00",
+   "by": "mbn.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "공장 넘어 주거지역·전장까지…두산로보틱스·레인보우로보틱스에 눈...",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514965",
+   "t": "2026-12-16T19:32:00+09:00",
+   "by": "pinpointnews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "“20분 걸어 배달”…강남 아파트 ‘ 오토바이 금지’ 이어 ‘집회도 말...",
+   "link": "https://www.hani.co.kr/arti/society/society_general/1292353.html",
+   "t": "2026-12-16T19:28:00+09:00",
+   "by": "hani.co.kr",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "\"유럽은 허용했는데 한국은?\"…국토부 \"국내 도로 안전성 검증 후 허용...",
+   "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/16/2026121690241.html",
+   "t": "2026-12-16T19:24:00+09:00",
+   "by": "tvchosun.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "대구서 수소전기택시 달릴 수 있을까…“응답하라 현대 차”",
+   "link": "https://www.yeongnam.com/web/view.php?key=20261216027317134",
+   "t": "2026-12-16T19:22:00+09:00",
+   "by": "yeongnam.com",
+   "tags": [
+    "현대"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "' 오토바이 출입금지 고수' 청담동 아파트, 배민·쿠팡에 공문",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04703526645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "t": "2026-12-16T19:22:00+09:00",
+   "by": "edaily.co.kr",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "울산 공동주택 2,600세대 건축심의 '조건부 통과'",
+   "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071772",
+   "t": "2026-12-16T19:22:00+09:00",
+   "by": "iusm.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "텅 빈 운전석엔 ‘AI 기사님’… 차선 변경도 척척 국내 첫 ‘무인 택시...",
+   "link": "https://www.seoul.co.kr/news/society/2026/12/17/20261217006002?wlog_tag3=naver",
+   "t": "2026-12-16T19:14:00+09:00",
+   "by": "seoul.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "청담동 아파트 배달 오토바이 갈등 격화…인권위·경찰로 번져",
+   "link": "https://view.asiae.co.kr/article/2026121619134847254",
+   "t": "2026-12-16T19:13:00+09:00",
+   "by": "view.asiae.co.kr",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "대구 섬유업계, 중동전쟁·한-방글라데시 CEPA까지 ‘악화일로’",
+   "link": "https://www.yeongnam.com/web/view.php?key=20261216020546752",
+   "t": "2026-12-16T19:12:00+09:00",
+   "by": "yeongnam.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
    "title": "G20도 빠진 젠슨 황, 내년 CES서 재기 승부수",
+   "link": "https://www.dt.co.kr/article/12101056?ref=naver",
+   "t": "2026-12-16T19:09:00+09:00",
+   "by": "dt.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "G20도 빠진 젠슨 황, 내년 초 CES서 재기 승부수",
    "link": "https://www.dt.co.kr/article/12101056?ref=naver",
    "t": "2026-12-16T19:09:00+09:00",
    "by": "dt.co.kr",
@@ -264,8 +581,8 @@
    "by": "maxmovie.com",
    "tags": [
     "신차",
-    "현대",
-    "전기차"
+    "전기차",
+    "현대"
    ],
    "cars": [
     "싼타페"
@@ -363,8 +680,8 @@
    "t": "2026-12-16T18:12:00+09:00",
    "by": "dream.kotra.or.kr",
    "tags": [
-    "전기차",
     "업계 이슈",
+    "전기차",
     "판매·순위"
    ],
    "cars": [],
@@ -452,6 +769,8 @@
    "t": "2026-12-16T18:08:00+09:00",
    "by": "sedaily.com",
    "tags": [
+    "리콜·결함",
+    "수입차",
     "업계 이슈"
    ],
    "cars": [],
@@ -2725,6 +3044,18 @@
    "moto": false
   },
   {
+   "title": "'우린 문 닫았는데'…\"너무 잘 만들어 무섭다\" 중국차 시승하다 오열한...",
+   "link": "https://view.asiae.co.kr/article/2026121615543264455",
+   "t": "2026-12-16T15:58:00+09:00",
+   "by": "view.asiae.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
    "title": "[위기의 K-전기차①] '중국산 공습'…\"안방서 밀리고 수출 쫓긴다\"",
    "link": "https://www.mediapen.com/news/view/1145108",
    "t": "2026-12-16T15:56:00+09:00",
@@ -4773,339 +5104,6 @@
    "tags": [
     "업계 이슈",
     "전기차"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "[특징주] 스트라드비젼, 테슬라 FSD 유럽 승인안 통과 속 자율주행 주 강...",
-   "link": "https://www.widedaily.com/news/articleView.html?idxno=306508",
-   "t": "2026-12-16T13:50:00+09:00",
-   "by": "widedaily.com",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "“차세대 하이브리드로 15.6km/ℓ 찍었다”.. 현대 차, ‘더 뉴 싼타페’ ...",
-   "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63471",
-   "t": "2026-12-16T13:48:00+09:00",
-   "by": "dailycar.co.kr",
-   "tags": [
-    "현대"
-   ],
-   "cars": [
-    "싼타페"
-   ],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "“전고체 배터리 전환 빨라지나”..중국, 배터리 안전기준 대폭 강화!",
-   "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63466",
-   "t": "2026-12-16T13:48:00+09:00",
-   "by": "dailycar.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "에브리봇모빌리티, 스트럿 자율주행 모빌리티 ev1 국내 출시",
-   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894925",
-   "t": "2026-12-16T13:48:00+09:00",
-   "by": "hansbiz.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [
-    "출시"
-   ],
-   "moto": false
-  },
-  {
-   "title": "브라질·캐나다·멕시코, 2027년부터 매년 만난다…미국 의존 낮출 6개 ...",
-   "link": "https://www.wikitree.co.kr/articles/1183754",
-   "t": "2026-12-16T13:48:00+09:00",
-   "by": "wikitree.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "테슬라 주행 보조, EU 전역 허용… 머스크 “압도적 찬성 감사”",
-   "link": "https://biz.chosun.com/industry/car/2026/12/16/IZYH6NNVRBHF5PL74IXIKEUI7Y/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-   "t": "2026-12-16T13:46:00+09:00",
-   "by": "biz.chosun.com",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "‘못생긴 뒤태’ 논란에 결국 칼 댔다…현대차, 신형 싼타페 공개",
-   "link": "https://www.ekn.kr/web/view.php?key=20261216021334106",
-   "t": "2026-12-16T13:44:00+09:00",
-   "by": "ekn.kr",
-   "tags": [
-    "신차",
-    "현대"
-   ],
-   "cars": [
-    "싼타페"
-   ],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "보스턴다이나믹스 스팟, 내년 하반기부터 미국서 택배 나른다",
-   "link": "http://www.srtimes.kr/news/articleView.html?idxno=220522",
-   "t": "2026-12-16T13:42:00+09:00",
-   "by": "srtimes.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "유럽서 열린 테슬라 FSD…한국서도 달릴 수 있을까",
-   "link": "https://www.newsway.co.kr/news/view?ud=2026121613334260741",
-   "t": "2026-12-16T13:42:00+09:00",
-   "by": "newsway.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "\"中 인민해방군, 美 수출 통제에도 엔비디아 반도체 확보 총력\"",
-   "link": "https://www.newspim.com/news/view/20261216000742",
-   "t": "2026-12-16T13:42:00+09:00",
-   "by": "newspim.com",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "벤츠, 세계 첫 '공항 스튜디오' 한국에 열었다",
-   "link": "https://news.mtn.co.kr/article/2026121612400294130",
-   "t": "2026-12-16T13:42:00+09:00",
-   "by": "mtn.co.kr",
-   "tags": [
-    "판매·순위"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "정의경 차관 \"모빌리티 상용화 앞으로 1∼2년이 골든타임\"",
-   "link": "https://www.fnnews.com/news/202612161332216984",
-   "t": "2026-12-16T13:41:00+09:00",
-   "by": "fnnews.com",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "보스턴다이나믹스, 사족보행 로봇 '스팟' 택배 배송에 투입…내년 하반...",
-   "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411313",
-   "t": "2026-12-16T13:40:00+09:00",
-   "by": "epnc.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "테슬라 감독형 자율주행 EU 전역 확대…안전성 우려는 '여전'",
-   "link": "https://www.ajunews.com/view/20261216111918770",
-   "t": "2026-12-16T13:40:00+09:00",
-   "by": "ajunews.com",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "황운하·모경종, 자율주행 보조기술 안전기준 토론회 개최",
-   "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330236",
-   "t": "2026-12-16T13:40:00+09:00",
-   "by": "pointdaily.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "국토부, 올해 자동차안전도평가 공개···iX3·셀토스·A6 종합 1등급",
-   "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505072",
-   "t": "2026-12-16T13:38:00+09:00",
-   "by": "enewstoday.co.kr",
-   "tags": [
-    "기아",
-    "업계 이슈",
-    "전기차",
-    "현대"
-   ],
-   "cars": [
-    "셀토스"
-   ],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "디자인 확 바꾼 더뉴 싼타페... 편의기능도 대폭 강화",
-   "link": "https://www.mk.co.kr/article/12235504",
-   "t": "2026-12-16T13:37:00+09:00",
-   "by": "mk.co.kr",
-   "tags": [
-    "현대"
-   ],
-   "cars": [
-    "싼타페"
-   ],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "“뼈다귀 버리고 투싼 잡아먹었네”…더뉴 싼타페, 17인치 화면 달았다",
-   "link": "https://www.mk.co.kr/article/12235504",
-   "t": "2026-12-16T13:37:00+09:00",
-   "by": "mk.co.kr",
-   "tags": [
-    "현대"
-   ],
-   "cars": [
-    "투싼",
-    "싼타페"
-   ],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "현대자동차 '더 뉴 싼타페' 최초 공개…현대자동차 '더 뉴 싼타페' 최초...",
-   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514750",
-   "t": "2026-12-16T13:36:00+09:00",
-   "by": "pinpointnews.co.kr",
-   "tags": [
-    "신차",
-    "현대"
-   ],
-   "cars": [
-    "싼타페"
-   ],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "[르포]“ 벤츠 타는 게 부러워졌다”…공항에서도 누리는 오너의 특권",
-   "link": "https://biz.heraldcorp.com/article/10971328?ref=naver",
-   "t": "2026-12-16T13:33:00+09:00",
-   "by": "biz.heraldcorp.com",
-   "tags": [
-    "수입차",
-    "판매·순위"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "고양시, 내년 친환경자동차 6105대 보급 추진…352억3100만원 투입",
-   "link": "https://www.newstnt.com/news/articleView.html?idxno=734435",
-   "t": "2026-12-16T13:28:00+09:00",
-   "by": "newstnt.com",
-   "tags": [
-    "전기차"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "한국환경공단, 포항에 'LFP배터리 재활용 실증센터' 착공",
-   "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108876",
-   "t": "2026-12-16T13:26:00+09:00",
-   "by": "womentimes.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "[특징주] 테슬라 자율주행 EU 승인 기대감…스마트레이더시스템 '上'",
-   "link": "https://www.etoday.co.kr/news/view/2661642",
-   "t": "2026-12-16T13:26:00+09:00",
-   "by": "etoday.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "거창일반산업단지 기업 '코션' 152만 달러 수출 달성",
-   "link": "https://www.news1.kr/local/busan-gyeongnam/6388789",
-   "t": "2026-12-16T13:26:00+09:00",
-   "by": "news1.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "SK인텔릭스, 대한민국 AI·SW기업 경쟁력 대상 최우수상…나무엑스 기술...",
-   "link": "https://www.job-post.co.kr/news/articleView.html?idxno=245579",
-   "t": "2026-12-16T13:26:00+09:00",
-   "by": "job-post.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
-  },
-  {
-   "title": "딥엑스, NPU 개발자 생태계 키운다···대학생 경진대회 참가자 모집",
-   "link": "https://www.greened.kr/news/articleView.html?idxno=357615",
-   "t": "2026-12-16T13:25:00+09:00",
-   "by": "greened.kr",
-   "tags": [
-    "업계 이슈"
    ],
    "cars": [],
    "flags": [],

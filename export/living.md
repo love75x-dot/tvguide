@@ -1,18 +1,18 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-16 19:08 (한국 시간)
+갱신: 2026-12-16 20:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 307건) · 많이 다룬 방향: 주의
-- **난방** (계절 살림, 기사 103건) · 많이 다룬 방향: 절약, 주의, 추천
-- **전기요금** (생활비·절약, 기사 33건) · 많이 다룬 방향: 절약
+- **김장** (계절 살림, 기사 306건) · 많이 다룬 방향: 주의
+- **난방** (계절 살림, 기사 104건) · 많이 다룬 방향: 절약, 주의, 추천
+- **전기요금** (생활비·절약, 기사 34건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 25건)
 - **에너지바우처** (생활비·절약, 기사 10건)
 - **동파** (계절 살림, 기사 8건) · 많이 다룬 방향: 주의, 절약
-- **보일러** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의, 절약, 방법
-- **생활용품** (주방·생활용품, 기사 6건)
+- **생활용품** (주방·생활용품, 기사 7건)
 - **인테리어** (인테리어·가구, 기사 6건)
 - **절약** (생활비·절약, 기사 6건) · 많이 다룬 방향: 절약
 - **조명** (인테리어·가구, 기사 6건) · 많이 다룬 방향: 방법
 - **곰팡이** (청소·세탁, 기사 5건) · 많이 다룬 방향: 주의
+- **보일러** (계절 살림, 기사 5건) · 많이 다룬 방향: 주의, 절약, 방법
 - **생활비** (생활비·절약, 기사 4건)
 - **식탁** (인테리어·가구, 기사 4건)
 - **가습기** (계절 살림, 기사 3건)
@@ -33,6 +33,14 @@
 - 할인행사: 블프(~2026-12-24), 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 쌍용C&B, 생활위생용품 차별화 속도… 디자인 강화·유통망 확대 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364543
+- LED로 80% 바꿨는데 전기요금 은 상승… 청주시 보안등 예산 논란 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=331899
+- 생성형 AI가 꼽은 겨울철 브랜드…노트북 레노버· 난방 기구 신일 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065609755481841
+- 유한킴벌리, 생활용품 에 디자인 입힌다… 크리넥스 소비 접점 확대 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364539
+- 새마을지도자봉개동부녀회, 70가구에 사랑의 김장 김치 전달 (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=429947
+- 최재관 에너지공단 이사장, 에너지 취약계층 직접 살펴 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364555
+- 제주올레라이온스클럽, 이웃사랑 김장 김치 40박스 기탁 (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=429944
+- 울산중구노인돌봄지원플랫폼·한울산로타리클럽, 독거노인 난방 유 지원 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075392
 - 인천 옹진군 연평면, 취약계층 62가구에 전기요 지원…한파 대비 방문 ... (nspna.com) https://www.nspna.com/news/?mode=view&newsid=841051
 - 대한주택건설협회, 에너지 취약계층에 8600만원 지원···건설업계 나눔... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=162688
 - 식비부터 생필품까지…커지는 생활비 부담 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1200053
@@ -45,11 +53,3 @@
 - 세븐일레븐 경영주 봉사단, 돈의동 쪽방촌에 1300만원 상당 식료품·생활... (koreareport.co.kr) https://www.koreareport.co.kr/news/articleView.html?idxno=56036
 - 임이자 "숙의 핑계로 12차 전기 본 미뤄선 안 돼…원전·에너지 정책 점... (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=568568
 - 한수원, 2026년 에너지 취약계층 주거개선 사업 마무리 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1436254
-- 에너지공단, '찾아가는 에너지복지' 전국 2.4만세대로 확대 (energy-news.co.kr) https://www.energy-news.co.kr/news/articleView.html?idxno=230678
-- 남구, 공공기관 겨울철 에너지 절약 추진 (jndn.com) http://www.jndn.com/article.php?aid=1797412228445105068
-- 동구 동명·서남동 ‘사랑의 김장 김치’ (jndn.com) http://www.jndn.com/article.php?aid=1797412255445108068
-- 한전MCS 신안지점, 아이사랑 후원금 (jndn.com) http://www.jndn.com/article.php?aid=1797412274445112011
-- 영풍 석포제련소, 난방 취약계층에 연탄 1만5000장 전달 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2505228
-- 에너지공단, 취약계층 대상 현장 밀착형 복지 사업 전국 확대 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1436247
-- 아산시, 동절기 한파 취약 위기가구 50곳에 이불· 난방 용품 지원 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=520117
-- 시몬스, 이천 난방 취약계층에 연탄 1000장 지원 (kfenews.co.kr) https://www.kfenews.co.kr/news/articleView.html?idxno=670175

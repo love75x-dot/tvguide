@@ -1,9 +1,9 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-16 23:10 (한국 시간)
+갱신: 2026-12-17 00:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 39건) · 많이 다룬 방향: 부작용, 효능, 먹는 법, 에 좋은
+- **독감** (질환·증상, 기사 37건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **고혈압** (질환·증상, 기사 36건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
-- **독감** (질환·증상, 기사 36건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **유방암** (질환·증상, 기사 20건) · 많이 다룬 방향: 부작용, 에 좋은
 - **감기** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 에 좋은
 - **치매** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
@@ -18,6 +18,9 @@
 - **노로바이러스** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- 태백시, 독감 환자 급증에 65세 이상 노인 등 무료 예방접종 당부 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261216500632
+- 핫팩 쥐고 마라톤 뛴 오윤아 아들…"심혈관질환 위험 낮추고 우울감도 ... (newsis.com) https://www.newsis.com/view/NISX20261216_0003911755
+- 온병원 "소파에서 깜빡 잠들었다가…체온 떨어지고 척추 건강 위협" (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=91665
 - 나무 견과류 먹으면 장내 미생물 달라져…당뇨병 위험 감소에도 영향 (hankyung.com) https://www.hankyung.com/article/2026121649037
 - 70세 이상 4명 중 1명 '만성폐쇄폐질환'…조기 진단 중요 (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60444
 - 단순 복통으로 여겨 버티다 놓치는 '맹장염'…치료 늦으면 천공‧복막염 (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60443
@@ -45,6 +48,3 @@
 - 만성 질환 부터 치매 예방 까지…성북구 동선보건지소 '건강 강좌' 성료 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3784321
 - 심장병 증상 없었는데…목·다리 5분 검사로 위험 신호 포착 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261216192823
 - [의학칼럼]패혈증 치료 성패는 시간에 달려있다 (gnnews.co.kr) https://www.gnnews.co.kr/news/articleView.html?idxno=651773
-- [사설]심상찮은 독감 확산세…예방접종 더 미뤄선 안 된다 (gnnews.co.kr) https://www.gnnews.co.kr/news/articleView.html?idxno=651722
-- 보성군, 제암산 산림자원 활용 ‘웰니스 관광명소’ 도약 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797415386695627008
-- "고구마, 삶아 먹을까 구워 먹을까?"…혈당 차이와 고구마 효능 5가지 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71428

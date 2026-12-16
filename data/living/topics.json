@@ -1,14 +1,20 @@
 {
- "updated": "2026-12-16T23:10:49.216630+09:00",
+ "updated": "2026-12-17T00:08:30.862717+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 301,
+   "count": 299,
    "angles": [
     "주의"
    ],
    "items": [
+    {
+     "title": "한국동서발전, 취약층 김치 나눔·노사 합동 김장",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075429",
+     "t": "2026-12-17T00:04:00+09:00",
+     "by": "ksilbo.co.kr"
+    },
     {
      "title": "도드람 디에스피드, 김장 600포기 담그고 한돈 80kg 기부",
      "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72868",
@@ -32,19 +38,13 @@
      "link": "http://www.gnmaeil.com/news/articleView.html?idxno=601108",
      "t": "2026-12-16T21:36:00+09:00",
      "by": "gnmaeil.com"
-    },
-    {
-     "title": "청도군 매전면 지역사회보장협의체, 취약계층 50가구에 김장 김치·식료...",
-     "link": "https://www.ksmnews.co.kr/news/view.php?idx=633774",
-     "t": "2026-12-16T21:12:00+09:00",
-     "by": "ksmnews.co.kr"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 103,
+   "count": 102,
    "angles": [
     "절약",
     "주의",
@@ -506,38 +506,6 @@
    ]
   },
   {
-   "name": "생활비",
-   "kind": "생활비·절약",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "식비부터 생필품까지…커지는 생활비 부담",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200053",
-     "t": "2026-12-16T18:46:00+09:00",
-     "by": "ggilbo.com"
-    },
-    {
-     "title": "고물가에 '생활비 카드' 뜬다…카드업계, '맞춤형 혜택' 통해 고객 유치...",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231226",
-     "t": "2026-12-16T08:02:00+09:00",
-     "by": "youthdaily.co.kr"
-    },
-    {
-     "title": "日 연말소비 양극화…젊은 부자는 명품, 중산층은 생활비",
-     "link": "https://www.mk.co.kr/article/12234695",
-     "t": "2026-12-15T15:44:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "[최학희의 금융경제 이야기] 부모의 집 한 채, 노후 생활비로 이어지는...",
-     "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94282",
-     "t": "2026-12-14T00:02:00+09:00",
-     "by": "insnews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "식탁",
    "kind": "인테리어·가구",
    "count": 4,
@@ -592,6 +560,32 @@
      "link": "https://www.youthdaily.co.kr/news/article.html?no=231226",
      "t": "2026-12-16T08:02:00+09:00",
      "by": "youthdaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "생활비",
+   "kind": "생활비·절약",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "식비부터 생필품까지…커지는 생활비 부담",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200053",
+     "t": "2026-12-16T18:46:00+09:00",
+     "by": "ggilbo.com"
+    },
+    {
+     "title": "고물가에 '생활비 카드' 뜬다…카드업계, '맞춤형 혜택' 통해 고객 유치...",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231226",
+     "t": "2026-12-16T08:02:00+09:00",
+     "by": "youthdaily.co.kr"
+    },
+    {
+     "title": "日 연말소비 양극화…젊은 부자는 명품, 중산층은 생활비",
+     "link": "https://www.mk.co.kr/article/12234695",
+     "t": "2026-12-15T15:44:00+09:00",
+     "by": "mk.co.kr"
     }
    ]
   },

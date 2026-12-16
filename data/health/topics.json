@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:10:49.216630+09:00",
+ "updated": "2026-12-17T00:08:30.862717+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -45,6 +45,48 @@
    ]
   },
   {
+   "name": "독감",
+   "kind": "질환·증상",
+   "count": 37,
+   "angles": [
+    "에 좋은",
+    "부작용",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "태백시, 독감 환자 급증에 65세 이상 노인 등 무료 예방접종 당부",
+     "link": "https://www.kwnews.co.kr/article/20261216500632",
+     "t": "2026-12-17T00:07:00+09:00",
+     "by": "kwnews.co.kr"
+    },
+    {
+     "title": "독감 입원 7년 만에 최다…송년회 가도 될까?",
+     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564848",
+     "t": "2026-12-16T19:55:00+09:00",
+     "by": "ichannela.com"
+    },
+    {
+     "title": "[사설]심상찮은 독감 확산세…예방접종 더 미뤄선 안 된다",
+     "link": "https://www.gnnews.co.kr/news/articleView.html?idxno=651722",
+     "t": "2026-12-16T19:18:00+09:00",
+     "by": "gnnews.co.kr"
+    },
+    {
+     "title": "대구 ‘어린이 독감 ’ 비상, 예방접종 서두르길",
+     "link": "https://www.kbmaeil.com/article/20261216500097",
+     "t": "2026-12-16T18:04:00+09:00",
+     "by": "kbmaeil.com"
+    },
+    {
+     "title": "[성남시 정책 브리핑] 성남시, 겨울철 독감 재감염 주의보…회복 후에도...",
+     "link": "https://www.nspna.com/news/?mode=view&newsid=840993",
+     "t": "2026-12-16T17:34:00+09:00",
+     "by": "nspna.com"
+    }
+   ]
+  },
+  {
    "name": "고혈압",
    "kind": "질환·증상",
    "count": 36,
@@ -84,48 +126,6 @@
      "link": "https://www.medipana.com/news/articleView.html?idxno=424334",
      "t": "2026-12-16T15:14:00+09:00",
      "by": "medipana.com"
-    }
-   ]
-  },
-  {
-   "name": "독감",
-   "kind": "질환·증상",
-   "count": 36,
-   "angles": [
-    "에 좋은",
-    "부작용",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "독감 입원 7년 만에 최다…송년회 가도 될까?",
-     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564848",
-     "t": "2026-12-16T19:55:00+09:00",
-     "by": "ichannela.com"
-    },
-    {
-     "title": "[사설]심상찮은 독감 확산세…예방접종 더 미뤄선 안 된다",
-     "link": "https://www.gnnews.co.kr/news/articleView.html?idxno=651722",
-     "t": "2026-12-16T19:18:00+09:00",
-     "by": "gnnews.co.kr"
-    },
-    {
-     "title": "대구 ‘어린이 독감 ’ 비상, 예방접종 서두르길",
-     "link": "https://www.kbmaeil.com/article/20261216500097",
-     "t": "2026-12-16T18:04:00+09:00",
-     "by": "kbmaeil.com"
-    },
-    {
-     "title": "[성남시 정책 브리핑] 성남시, 겨울철 독감 재감염 주의보…회복 후에도...",
-     "link": "https://www.nspna.com/news/?mode=view&newsid=840993",
-     "t": "2026-12-16T17:34:00+09:00",
-     "by": "nspna.com"
-    },
-    {
-     "title": "성남시 \" 독감 걸렸어도 회복 후 예방접종 받으세요\"",
-     "link": "https://www.kmaeil.com/news/articleView.html?idxno=662462",
-     "t": "2026-12-16T15:16:00+09:00",
-     "by": "kmaeil.com"
     }
    ]
   },

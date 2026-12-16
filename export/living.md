@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-16 13:10 (한국 시간)
+갱신: 2026-12-16 14:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 321건) · 많이 다룬 방향: 주의
+- **김장** (계절 살림, 기사 320건) · 많이 다룬 방향: 주의
 - **난방** (계절 살림, 기사 91건) · 많이 다룬 방향: 절약, 주의, 추천
 - **전기요금** (생활비·절약, 기사 28건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 24건)
@@ -33,23 +33,23 @@
 - 할인행사: 블프(~2026-12-24), 십일절
 
 ## 최근 리빙 소식
+- ‘신랑수업2’ 김요한·오연희, 18일 커플 김장 데이트…양가 부모님께... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183758
+- 서울 중구, 겨울철 복지위기가구 981곳 집중 조사…생계· 난방 비 지원 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=734455
+- 성동구, 생활밀착형 한파 대응 강화…한준호 행안부 장관 현장 방문 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=734465
+- LS엠트론(주) 전주공장, 완주군에 김장 김치 기탁 (domin.co.kr) https://www.domin.co.kr/news/articleView.html?idxno=1579031
+- 삼성전자, 북미 건설사 B2B 가전 영토 확장···'메리티지 홈즈' 공급계... (koreastocknews.com) http://www.koreastocknews.com/news/articleView.html?idxno=122897
+- 신성에스티, ' 김장 김치' 200박스 기탁했다…1천만원 상당 (newsis.com) https://www.newsis.com/view/NISX20261216_0003911443
+- 스마일게이트, ‘이클립스’ 서비스 100일...취약계층 210가구 김장 지원 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=20261215163205763cecffa9387_7
+- 삼성 가전, 美 5위 건설사 ‘메리티지 홈즈’에 독점 공급…북미 공략 ... (swtvnews.com) https://swtvnews.com/news/newsview.php?ncode=1065582383954930
+- 삼성전자, 美 주택건설사 '메리티지 홈즈'에 가전 독점 공급 계약 (1conomynews.co.kr) https://www.1conomynews.co.kr/news/articleView.html?idxno=52133
+- 영풍 석포제련소, 봉화군 난방 취약계층에 연탄 1만5000장 전달 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514749
+- 교육부, 대학 AI 교육 지원 40곳으로 확대…20곳 추가 모집 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121613273812014
+- 청주 지웰시티어린이집, 플리마켓 수익금 월드비전 기탁 (dynews.co.kr) https://www.dynews.co.kr/news/articleView.html?idxno=878792
+- 가정·상업 난방 에 가스 80% 쏠린 이란, 산업단지 주 3일 멈춰 섰다 (g-enews.com) https://www.g-enews.com/view.php?ud=202612161311236016fda4f5ab74_1
+- 연말연시 온정 나누는 기업들…기부에 김장 ·봉사까지 ‘러시’ (newstree.kr) https://www.newstree.kr/article/view/ntr202612160009
+- 삼성전자, 미국 주택건설사 '메리티지 홈즈'에 2029년까지 생활가전 독... (womentimes.co.kr) https://www.womentimes.co.kr/news/articleView.html?idxno=108875
 - 충주시, 산모 1인당 산후건강 관리비 최대 50만원 지원…2027년 시행 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3783568
 - 영풍 석포제련소, "연탄 1만5000장으로 취약계층 겨울 난방 지원…지역상... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155391
 - 서초구, 한파·폭설 생활안전 시설물 938곳 집중 순찰 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3783468
 - 라우어 시니어타운, 세대와 국적 잇는 김장 봉사… 지역 이웃 위한 나눔... (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=407200
 - 해운대구 여성자원봉사회 '사랑의 김장 나눔' 훈훈 (fnnews.com) https://www.fnnews.com/news/202612161243150405
-- [위키꿀팁] 잡채 '당면' 안 붇게 하는 법, 삶는 시간부터 재가열 요령까... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183741
-- ㈜나람, 연탄 3000장 기부, 음성지부, 취약가구에 배달 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=942642
-- 웰크론그룹, 17년째 연탄 나눔…인천 취약가구에 2000장 기부 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216541
-- 한국도로공사 충북본부, 진천 취약계층에 '사랑의 김장 김치' 550kg 전달 (breaknews.com) http://www.breaknews.com/1260617
-- '싱글맘' 이시영, 살림 걱정 없겠네…크리스마스 선물이 무려 300만원대... (xportsnews.com) https://www.xportsnews.com/article/2229482
-- 크린랩, 공식몰서 연말 빅세일…생활 용품 최대 70% 할인 (etnews.com) https://www.etnews.com/20261216000198
-- 홍천군, 난방 취약계층에 사랑의 땔감 나눔 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5095787
-- 최명희, 시집온 지 50년… "팥으로 메주를 쑨다 해도 곧이듣는다" ('한국... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1738464
-- 인천 옹진군 연평면지역사회보장협의체, 취약계층 62가구에 전기요 전달 (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=662391
-- 신세계백화점, 전통 공예 상품화 확대…나전칠기·한지로 생활 소품 개발 (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065580056935673
-- 신재생에너지 이용 '냉 난방 에너지 절감' (wonyesanup.co.kr) http://www.wonyesanup.co.kr/news/articleView.html?idxno=66631
-- 삼성전자, 2029년까지 美 메리티지 홈즈와 가전 독점 공급 계약…B2B 확... (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=331760
-- 크린랩, 주방 ·생활 용품 150여 종 연말 마지막 빅세일 진행 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=894835
-- 고성군, 겨울철 한파 대비 동파 방지 기간 운영 (mbceg.co.kr) https://www.mbceg.co.kr/post/143011
-- 크린랩몰, 31일까지 연말 할인전… 주방 ·생활 용품 150여 품목 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612161146017242204ead0791_12

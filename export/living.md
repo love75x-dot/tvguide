@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-16 09:10 (한국 시간)
+갱신: 2026-12-16 10:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 323건) · 많이 다룬 방향: 주의
-- **난방** (계절 살림, 기사 73건) · 많이 다룬 방향: 절약, 주의, 추천
+- **난방** (계절 살림, 기사 80건) · 많이 다룬 방향: 절약, 주의, 추천
 - **전기요금** (생활비·절약, 기사 28건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 22건)
 - **에너지바우처** (생활비·절약, 기사 8건)
@@ -11,45 +11,45 @@
 - **조명** (인테리어·가구, 기사 6건) · 많이 다룬 방향: 방법
 - **절약** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약
 - **곰팡이** (청소·세탁, 기사 4건) · 많이 다룬 방향: 주의
+- **고물가** (생활비·절약, 기사 3건)
 - **생활비** (생활비·절약, 기사 3건)
+- **생활용품** (주방·생활용품, 기사 3건)
 - **세제** (청소·세탁, 기사 3건) · 많이 다룬 방향: 방법
 - **인테리어** (인테리어·가구, 기사 3건)
-- **가습기** (계절 살림, 기사 2건)
-- **고물가** (생활비·절약, 기사 2건)
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
-- **핸드크림** (화장품·미용) 클릭 ▲51% · 블로그 후기 1388073
-- **마스크** (생활·건강) 클릭 ▲55% · 블로그 후기 3796316
-- **세제** (생활·건강) 클릭 ▲192% · 블로그 후기 2940684
-- **닭가슴살** (식품) 클릭 ▲52% · 블로그 후기 1827708
-- **호텔** (여가·생활편의) 클릭 ▲286% · 블로그 후기 12986935
-- **골프공** (스포츠·레저) 클릭 ▲87% · 블로그 후기 128137
-- **사과** (식품) 클릭 ▲42% · 블로그 후기 3693977
-- **꽃배달** (여가·생활편의) 클릭 ▲25% · 블로그 후기 341264
-- **커튼** (가구·인테리어) 클릭 ▲33% · 블로그 후기 2998623
-- **물티슈** (출산·육아) 클릭 ▲22% · 블로그 후기 2556609
+- **아기 내복** (출산·육아) 클릭 ▲56% · 블로그 후기 115114
+- **호텔** (여가·생활편의) 클릭 ▲286% · 블로그 후기 12986087
+- **자전거** (스포츠·레저) 클릭 ▲47% · 블로그 후기 2975090
+- **후드티** (패션의류) 클릭 ▲31% · 블로그 후기 517620
+- **단백질쉐이크** (식품) 클릭 ▲22% · 블로그 후기 472652
+- **크리스마스** (가구·인테리어) 클릭 ▲67% · 블로그 후기 4588601
+- **조명** (가구·인테리어) 클릭 ▲30% · 블로그 후기 13154318
+- **쿠션** (화장품·미용) 클릭 ▲15% · 블로그 후기 2824062
+- **아이패드** (디지털·가전) 클릭 ▲20% · 블로그 후기 1154417
+- **백팩** (패션잡화) 클릭 ▲6% · 블로그 후기 684438
 
 ## 대형마트소식
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
-- 대구축협, 축산물프라자 동대구IC점서 '사랑의 김장 나눔 행사' 실시 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=333801
-- 삼성전자, 美 신규 주택 시장 파고든다…메리티지 홈즈와 독점 계약 (epnc.co.kr) https://www.epnc.co.kr/news/articleView.html?idxno=411277
-- 삼성전자, 美 주택시장서 B2B 가전 영토 확장···메리티지 홈즈와 독점... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=162584
-- 괴산군 올해 10대 뉴스… '생활은 가볍게, 미래는 탄탄하게' (goodmorningcc.com) https://www.goodmorningcc.com/news/articleView.html?idxno=457822
-- '이병헌♥' 이민정, 인생 첫 김장 도전…"사실 수육 먹으러" [마데핫리뷰... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121608280387335
-- "한 달 만에 곰팡이 "…'친환경' 대나무칫솔, 우리 아이 입에 괜찮을까 (newsroad.co.kr) http://www.newsroad.co.kr/news/articleView.html?idxno=69579
-- 금융기업 밀집에 핀테크 산업 성장까지…'더클라브60 워크앤 스테이 여... (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=406608
-- 솔벤텀코리아 임직원 30여 명, 김장 250포기 나눔 봉사 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3783367
-- 서울 중구, 겨울철 복지위기가구 981곳 집중 발굴…생계· 난방 지원 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5095605
-- 삼성전자, 美 5위 주택 건설사 메리티지 홈즈에 가전 독점 공급 (seoultimes.news) https://www.seoultimes.news/news/article.html?no=2000103571
-- 삼성전자, 美 5위 건설사 메리티지 홈즈와 '가전 단독 공급' 계약 (newsdream.kr) http://www.newsdream.kr/news/articleView.html?idxno=124480
-- LX, 혁신도시 공공기관과 ‘사랑의 김장 나눔’ (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10970724?ref=naver
-- 삼성전자, 美 주택 건설사 메리티지 홈즈에 가전 8종 독점 공급 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=790147
-- 삼성전자, 美 대형 건설사 ‘메리티지 홈즈’와 가전 독점 계약 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121608430632203
-- 정선경, 신분 세탁 한 교포 사업가로 변신…상류사회 진입 야심가 ('금지... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1738199
-- 경기도, 축산분야 안전관리 종합대책 추진…취약시설 집중점검·방역 강... (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=448713
-- 삼성전자, 美 대형 주택건설사 메리티지 홈즈에 가전 독점 공급 (g-enews.com) https://www.g-enews.com/view.php?ud=20261216083223661727fa31d75c_1
-- 삼성전자, '유지비 절약'으로 북미 건설 시장 돌파..메리티지 홈즈에 독... (kpenews.com) https://kpenews.com/View.aspx?No=4360323
-- 건강 위해 튼 가습기, 잘못 쓰면 오히려 악영향? (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=157157
-- [오늘의신상] 애경산업 랩신, 겨울 철 빨래 쉰내 잡는 섬유유연제·탈취... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121608230503183
+- 성동구, 생활밀착형 한파 대응 주목... 행안부 장관 '성동책마루' 방문 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=326899
+- 다대포 해상풍력, 사하구 주민들과 김장 나눔 동참 (busan.com) https://www.busan.com/view/busan/view.php?code=2026121609515054382
+- 시몬스, 임직원 참여형 사회공헌 확대…난방 취약계층 겨울나기 지원 (socialvalue.kr) https://www.socialvalue.kr/news/view/1065575575784140
+- 김요한♥오연희, 달달한 집 데이트…“아침 8시에 가” (신랑수업2) (sports.donga.com) https://sports.donga.com/ent/article/all/20261216/135209361/1
+- 시몬스 임직원, 이천 백사면 난방 취약계층에 연탄 1000장 배달 (digitalchosun.dizzo.com) http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/16/2026121680033.html
+- 순창군, 취약계층 33가구에 땔감 50톤 전달…겨울 난방 지원 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3783485
+- 에어프레미아, 난방 취약계층에 온기 전달…연탄 기부·배달 봉사 (g-enews.com) https://www.g-enews.com/view.php?ud=202612161002109260ea14faf6f5_1
+- 새마을지도자석문면협의회·부녀회, 당진 석문면 200여 가구에 김장 김치 (idjnews.kr) https://www.idjnews.kr/news/articleView.html?idxno=304654
+- 홈·테이블데코페어, 고물가 시대 4대 홈스타일링 트렌드 제시 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=20261216095421513146a9e4dd7f_30
+- 부산해상풍력발전, 주민 밀착형 상생활동 확대 (epj.co.kr) http://www.epj.co.kr/news/articleView.html?idxno=40032
+- 시몬스, 이천 난방 취약계층에 연탄 1000장 전달 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2031628
+- 삼성전자, 美 주택 건설사 메리티지 홈즈에 가전 독점 공급 (itdaily.kr) https://www.itdaily.kr/news/articleView.html?idxno=243703
+- 직접 기른 배추로 담근 김치, 석문면 200여 가구에 (djtimes.co.kr) http://www.djtimes.co.kr/news/articleView.html?idxno=114677
+- 삼성전자, 美 메리티지 홈즈에 가전 독점 공급…북미 B2B 시장 공략 강화 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=142368
+- 삼성전자, 美 메리티지 홈즈에 가전 독점 공급…2029년까지 신규주택에... (nextdaily.co.kr) https://www.nextdaily.co.kr/news/articleView.html?idxno=256057
+- 생활용품 도 취향따라 픽 … 유한킴벌리, 크리넥스 소비 저변 확대 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650079.html
+- 에어프레미아 객실승무원, 겨울철 난방 취약계층에 연탄 나눔 봉사 (etoday.co.kr) https://www.etoday.co.kr/news/view/2661499
+- 삼성전자, 美 5위 주택건설사 '메리티지 홈즈'와 가전 독점 공급 계약 (wolyo.co.kr) https://www.wolyo.co.kr/news/articleView.html?idxno=322206
+- 주방 싹 뜯어고치지 않고 후드만 바꾼다…가전업계, 교체 수요 공략 (segye.com) https://www.segye.com/newsView/20261216504938?OutUrl=naver
+- 에어프레미아 객실승무원 30여명, 난방 취약계층에 연탄 1500장 전달 (kdfnews.com) http://www.kdfnews.com/news/articleView.html?idxno=192318

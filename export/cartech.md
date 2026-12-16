@@ -1,40 +1,40 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-16 09:10 (한국 시간)
+갱신: 2026-12-16 10:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **자율주행** (언론사 49곳)
-   - 테슬라 자율주행, 유럽 뚫었다…현대차 '판매량 압박’ 현실화 https://www.asiatime.co.kr/article/20261216500054
-   - EU, ‘테슬라 자율주행’ 27개국 전역 허용…내년부터 달린다 https://www.dt.co.kr/article/12100858?ref=naver
-   - 유럽 자율주행 시장 공략 날개 단 테슬라 ...EU, FSD 27개국 전역 허용 https://www.livebiz.today/news/articleView.html?idxno=207661
-2. **싼타페** (언론사 49곳)
-   - 말 많았던 디자인 이슈 그 이상을 쏟아부은 현대차 '더 뉴 싼타페' http://www.osen.co.kr/article/G1112923977
-   - 현대 차 '더 뉴 싼타페' 공개…3년 만의 부분변경, 하이브리드도 바꿨다 https://www.newsinside.kr/news/articleView.html?idxno=5072847
-   - 현대 차, '더 뉴 싼타페' 공개…차세대 하이브리드 탑재 https://www.fetv.co.kr/news/articleView.html?idxno=315438
-3. **현대차** (언론사 46곳)
-   - 말 많았던 디자인 이슈 그 이상을 쏟아부은 현대차 '더 뉴 싼타페' http://www.osen.co.kr/article/G1112923977
-   - 테슬라 자율주행, 유럽 뚫었다…현대차 '판매량 압박’ 현실화 https://www.asiatime.co.kr/article/20261216500054
-   - 현대차 '더 뉴 싼타페' 공개…시동 꺼도 차 안에서 일하고 쉰다 https://www.newsquest.co.kr/news/articleView.html?idxno=307187
-4. **투자** (언론사 28곳)
-   - LG이노텍, 국내·베트남서 반도체 기판에 3조원 투자…역대최대 규모 https://www.moneystorm.kr/news/articleView.html?idxno=9624
-   - 현대차, 피지컬 인공지능 투자..무뇨스 "2030년 신차 100종 이상" 출시 예... https://kpenews.com/View.aspx?No=4360260
-   - [속보] 트럼프 “G20서 6250억달러 투자·구매 약속…계산대 직원 된 기... https://biz.heraldcorp.com/article/10970658?ref=naver
-5. **전기차** (언론사 27곳)
-   - 현대차그룹, 전기차 충전 서비스 'E-pit' 통합…충전기 25만기로 늘린다 https://www.dailian.co.kr/news/view/1727861/?sc=Naver
-   - 현대 차그룹, 2035년까지 전기차 충전기 25만기 깐다 http://autotimes.co.kr/detail.php?number=690405&thread=27
-   - 김정관 장관 "한국차, 중국산 부품 비중 미미⋯전기차는 복잡한 공급망... https://www.autodaily.co.kr/news/articleView.html?idxno=603055
-6. **요구 타당성** (언론사 13곳)
-   - 김정관, 美 76억달러 추가 투자금 요구 타당성 검토… 관세 15% 유지 전망 https://www.ziksir.com/news/articleView.html?idxno=157138
-   - 김정관 산업장관 "美 76억불 추가 투자금 납입 요구, 타당성 논의할 것... https://www.tfmedia.co.kr/news/article.html?no=209794
-   - 방미 김정관 “미 76억 달러 추가 투자금 납입 요구, 타당성 논의할 것... https://www.khan.co.kr/article/202612160440001
+1. **싼타페** (언론사 70곳)
+   - 'HEV·편의사양·디지털' 기능 강화... 현대차 , '더 뉴 싼타페' 공개 https://www.asiaa.co.kr/news/articleView.html?idxno=276213
+   - 현대차 ‘더 뉴 싼타페’ 출격…242마력 하이브리드·연비 15.6km/ℓ https://www.inthenews.co.kr/news/article.html?no=95980
+   - 현대 차, '더 뉴 싼타페' 공개…242마력·연비 15.6㎞ http://www.newscape.co.kr/news/articleView.html?idxno=126578
+2. **자율주행** (언론사 51곳)
+   - 국립금오공대 학생 창업팀, 자율주행 지게차 기술로 글로벌 창업대회 1... https://www.hidomin.com/news/articleView.html?idxno=734033
+   - 테슬라 자율주행 보조운전, EU 전역 허용 눈앞…안전 논란·한국 적용 여... https://www.kado.net/news/articleView.html?idxno=2091788
+   - 현대차, 광주 실증 3사 합류..케이시티 자율주행 재평가 통과 https://kpenews.com/View.aspx?No=4360514
+3. **전기차** (언론사 34곳)
+   - '큰 차의 반란' 볼보차, 프리미엄 전기차 시장 1위 https://daily.hankooki.com/news/articleView.html?idxno=1435921
+   - 현대 차그룹, 국내 전기차 충전 인프라 확대…2035년까지 25만 기 http://www.iminju.net/news/articleView.html?idxno=174171
+   - 현대차그룹, 2035년까지 전기차 충전 인프라 25만기로 확대 https://www.yna.co.kr/view/AKR20261216054600003?input=1195m
+4. **BMW iX3** (언론사 12곳)
+   - BMW iX3, KNCAP '2026 올해의 안전한 차'…전 분야 별 5개 http://www.inews24.com/view/2037898
+   - “전 평가서 별 5개”…BMW iX3, KNCAP ‘올해의 안전한 차’ 선정 https://www.mk.co.kr/article/12235328
+   - BMW iX3, '2026 올해의 안전한 차' 선정 http://autotimes.co.kr/detail.php?number=690410&thread=27
+5. **승인** (언론사 23곳)
+   - [특징주]테슬라 FSD 유럽 승인에 자율주행 강세…스마트레이더 30%·팅크... https://www.ajunews.com/view/20261216094313296
+   - EU, 안전성 논란 테슬라 주행 보조 시스템 승인 https://www.fnnews.com/news/202612160645132084
+   - 테슬라 'TAD' EU 전역 승인…독일차 레벨2++ 경쟁 촉발· 국내 도입은 '별... https://www.etnews.com/20261216000091
+6. **투자** (언론사 19곳)
+   - LG이노텍, 반도체 기판에 3조원 투자···고부가가치 시장 공략 https://www.the-today.com/news/articleView.html?idxno=95200
+   - 현대차그룹, 충전기 개발·운영·관리 역량 결집..."전기차 생태계 투자... http://www.paxetv.com/news/articleView.html?idxno=289559
+   - 김정관, 美 76억달러 추가 투자 요구에..."논리와 근거 살펴볼 것" https://www.joongangenews.com/news/articleView.html?idxno=571400
 
 ## 지금 화제인 차
-- **싼타페** 기사 58건 · 출시
-- **셀토스** 기사 8건
+- **싼타페** 기사 80건 · 출시
+- **셀토스** 기사 7건
 - **넥쏘** 기사 6건
 - **A6** 기사 4건
 - **GV90** 기사 3건
 - **EX30** 기사 3건
+- **아토 3** 기사 2건
 - **투싼** 기사 2건 · 판매 1위
-- **모델 3** 기사 2건
 
 ## 출시 달력
 - 스타리아: out 2026-12-10 — 현대 차, 일본에 전기 스타리아 출시 …560km 주행으로 법인 시장 공략
@@ -44,9 +44,9 @@
 
 ## 지금 오토바이 이슈
 1. **분신 시도** (언론사 17곳)
+   - 분신 시도까지 부른 청담르엘 배달 이륜차 갈등…인권위 진정 https://www.newspim.com/news/view/20261216000328
    - ‘경비 초소’에 ‘분신 시도’까지…‘ 오토바이 배달’ 갈등 고조 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739884&ref=A
    - 배달 오토바이 출입 제한 항의 강남 아파트서 50대 배달기사 분신 시도 https://www.jnilbo.com/news/articleView.html?idxno=90000093869
-   - ‘배달 오토바이 금지’ 청담동 아파트서 50대 라이더 분신 시도 https://www.donga.com/news/Society/article/all/20261216/135207694/2
 2. **오토바** (언론사 31곳)
    - “배달 음식은 받고 오토바이 는 안 된다?”… 청담르엘, 갈등 고조 http://www.joseilbo.com/news/news_read.php?uid=581903&class=33&grp=
    - 커브 돌았는데 ‘펑’ 불붙은 채로 도망…죽다 살아 난 오토바이 운전자... https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564650
@@ -61,71 +61,71 @@
    - 혼다코리아, CB500·CBR500R로 미들급 공략 본격화 https://www.sisaon.co.kr/news/articleView.html?idxno=206955
 
 ## 지금 IT 이슈
-1. **모두** (언론사 37곳)
-   - 등본도 나 대신 떼준다…'모두의 AI ' 사용해보니 https://news.jtbc.co.kr/article/NB12333185?influxDiv=NAVER
-   - [디깅노트] SKT·KT·카카오 '모두의 AI', 모두가 알아야 쓴다 https://www.bloter.net/news/articleView.html?idxno=681486
-   - 솔트룩스, '모두의 AI ' KT 이음큐브 공공 AI 개발·운영…"공공 AX 사업 ... http://www.newsprime.co.kr/news/article.html?no=759401
-2. **현대차 싼타페** (언론사 16곳)
-   - 말 많았던 디자인 이슈 그 이상을 쏟아부은 현대차 '더 뉴 싼타페' http://www.osen.co.kr/article/G1112923977
-   - 현대차 '더 뉴 싼타페' 공개…3년 만의 부분변경, 하이브리드도 바꿨다 https://www.newsinside.kr/news/articleView.html?idxno=5072847
-   - 현대차, '더 뉴 싼타페' 공개…차세대 하이브리드 탑재 https://www.fetv.co.kr/news/articleView.html?idxno=315438
-3. **에이전트** (언론사 18곳)
-   - 네이버, AI 에이전트 ‘버드’ 출시 ⋯예약·쇼핑·일정 관리까지 https://www.etoday.co.kr/news/view/2661455
-   - 네이버, AI 에이전트 '버드' 앱 출시 …강점은 '네이버 생태계' https://www.mt.co.kr/tech/2026/12/16/2026121608542431889
-   - 사람인, AI '인재풀 에이전트' 출시 …탐색부터 영입 제안까지 https://www.yna.co.kr/view/AKR20261216042300003?input=1195m
-4. **보안** (언론사 19곳)
-   - 로그프레소, 국내 보안 기업 모아 'AI 자율 보안 ' 방어막 짠다 https://www.boannews.com/news/articleView.html?idxno=148023
-   - 세정아이앤씨, 부산·경남 IT 보안 사업 강화 https://www.naeil.com/news/read/612521?ref=naver
-   - AI발 보안 위협에 암호체계 교체 가속… 국내 양자 보안 주 실적 연결 고... https://www.pinpointnews.co.kr/news/articleView.html?idxno=514580
-5. **엔비디아** (언론사 12곳)
-   - 젠슨 황, CES 2027서 대외 활동 재개 전망…엔비디아 미래 전략 공개 https://www.joongangenews.com/news/articleView.html?idxno=571399
-   - [분석] 리벨리온을 둘러싼 삼성·SKT·KT·엔비디아의 셈법 https://www.datasom.co.kr/news/articleView.html?idxno=211306
-   - 젠슨 황, 내년 CES서 공식무대 복귀⋯엔비디아 AI 전략 공개 주목 https://www.viva100.com/article/20261216500092
-6. **해킹** (언론사 14곳)
-   - 캐나다, AI 해킹 대비 '현금 보관' 권고 https://zdnet.co.kr/view/?no=20261216090027
-   - 솔트웨어 핏클라우드 해킹 …고객사 AWS 계정 무단 접근· 개인정보 유출 ... https://www.dailysecu.com/news/articleView.html?idxno=210267
-   - [테크인사이드] 무더기 집단 공격까지...진화하는 AI 해킹 툴의 세계 https://www.digitaltoday.co.kr/news/articleView.html?idxno=722874
+1. **현대차 싼타페** (언론사 27곳)
+   - 'HEV·편의사양·디지털' 기능 강화...현대차, '더 뉴 싼타페' 공개 https://www.asiaa.co.kr/news/articleView.html?idxno=276213
+   - 현대차 ‘더 뉴 싼타페’ 출격…242마력 하이브리드·연비 15.6km/ℓ https://www.inthenews.co.kr/news/article.html?no=95980
+   - 현대차, '더 뉴 싼타페' 공개…242마력·연비 15.6㎞ http://www.newscape.co.kr/news/articleView.html?idxno=126578
+2. **에이전트** (언론사 31곳)
+   - 사람인, AI 기반 '인재풀 에이전트' 출시 … 인재 발굴부터 영입 제안까... http://www.worktoday.co.kr/news/articleView.html?idxno=93882
+   - "말하지 않아도 알아서 척척"...네이버, 개인형 AI 에이전트 '버드' 출격 https://www.techm.kr/news/articleView.html?idxno=158388
+   - 플랫폼 연동으로 승부…네이버, AI 에이전트 '버드' 출시 http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160035&t=NN
+3. **네이버** (언론사 35곳)
+   - "말하지 않아도 알아서 척척"...네이버, 개인형 AI 에이전트 '버드' 출격 https://www.techm.kr/news/articleView.html?idxno=158388
+   - 플랫폼 연동으로 승부…네이버, AI 에이전트 '버드' 출시 http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160035&t=NN
+   - 탐색·구매·예약·길찾기까지...네이버, AI 에이전트 '버드' 공식 출시 https://www.jasm.co.kr/news/view/328359/?sc=Naver
+4. **보안** (언론사 26곳)
+   - 화이트해커 키워 직접 뽑는다…신한금융, 보안 인재 육성 https://sports.hankooki.com/news/articleView.html?idxno=6945405
+   - 신한금융, 화이트해커와 ' 보안 경쟁력' 강화한다 https://view.asiae.co.kr/article/2026121610164140098
+   - 신한금융, 화이트해커 기업 스틸리언과 보안 협약 https://www.seoultimes.news/news/article.html?no=2000103581
+5. **모두** (언론사 26곳)
+   - 김민석 "모두의 AI 환영…기술 도약·정보주권 수호 전환점" https://www.yna.co.kr/view/AKR20261216068700001?input=1195m
+   - 김민석 "모두의 AI 출시 적극 환영…정보 주권 수호 전환점" https://www.news1.kr/politics/assembly/6388429
+   - 모두의 AI 출시 다음 날…네이버 ‘버드’로 맞불 https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612160928034220494
+6. **개인정보 유출** (언론사 12곳)
+   - OK저축은행, 개인정보 유출 고객에 금융명의보호 서비스 제공… 최대 10... http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/16/2026121680039.html
+   - 개보위, 대학 개인정보 유출 예방·대응 강화 https://news.bbsi.co.kr/news/articleView.html?idxno=4125128
+   - OK저축은행, 개인정보 유출 고객 전원에 금융명의보호 서비스 제공 https://www.edaily.co.kr/News/Read?newsId=02437046645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 
 ## 최근 자동차·오토바이 소식
-- 젠슨 황, CES 2027서 대외 활동 재개 전망…엔비디아 미래 전략 공개 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=571399
-- [스타트업 법률 가이드] 보유한 고객 데이터, AI 개발에 활용하려면 (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=759399
-- [역사속 오늘리뷰] 12월 16일, WTO 가입 비준 (financialreview.co.kr) http://www.financialreview.co.kr/news/articleView.html?idxno=47180
-- 말 많았던 디자인 이슈 그 이상을 쏟아부은 현대차 '더 뉴 싼타페' (osen.co.kr) http://www.osen.co.kr/article/G1112923977
-- 현대차그룹, 전기차 충전 서비스 'E-pit' 통합…충전기 25만기로 늘린다 (dailian.co.kr) https://www.dailian.co.kr/news/view/1727861/?sc=Naver
-- 현대 차 '더 뉴 싼타페' 공개…3년 만의 부분변경, 하이브리드도 바꿨다 (newsinside.kr) https://www.newsinside.kr/news/articleView.html?idxno=5072847
-- LG이노텍, 국내·베트남서 반도체 기판에 3조원 투자…역대최대 규모 (moneystorm.kr) https://www.moneystorm.kr/news/articleView.html?idxno=9624
-- 김정관, 美 76억달러 추가 투자금 요구 타당성 검토… 관세 15% 유지 전망 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=157138
-- 테슬라 자율주행, 유럽 뚫었다…현대차 '판매량 압박’ 현실화 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261216500054
-- 젠슨 황, 스캔들 파문 딛고 CES 2027서 공식 활동 재개 (m-economynews.com) https://www.m-economynews.com/news/article.html?no=74467
-- 현대 차, '더 뉴 싼타페' 공개…차세대 하이브리드 탑재 (fetv.co.kr) https://www.fetv.co.kr/news/articleView.html?idxno=315438
-- 현대자동차 , '더 뉴 싼타페' 최초 공개 (news1.kr) https://www.news1.kr/photos/8265631
-- 현대 차, '더 뉴 싼타페' 최초 공개 (news1.kr) https://www.news1.kr/photos/8265632
-- 현대차 '더 뉴 싼타페' 공개…시동 꺼도 차 안에서 일하고 쉰다 (newsquest.co.kr) https://www.newsquest.co.kr/news/articleView.html?idxno=307187
-- 현대 차그룹, 2035년까지 전기차 충전기 25만기 깐다 (autotimes.co.kr) http://autotimes.co.kr/detail.php?number=690405&thread=27
-- 현대 차그룹, 통합 E-pit 가입자 5만명 돌파…2035년 충전기 25만기 구축 (etoday.co.kr) https://www.etoday.co.kr/news/view/2661434
-- 한국기술교육대 연구팀, 차세대 ‘젤 배터리 전해질’ 개발 (seoul.co.kr) https://www.seoul.co.kr/news/society/2026/12/16/20261216500026?wlog_tag3=naver
-- 포르쉐코리아, 고성능 시장 고도화… 전동화·개인맞춤 집중 (donga.com) https://www.donga.com/news/Economy/article/all/20261216/135208560/2
-- 연비·힘 키우고 주차 걱정↓…3년 만에 '확' 달라진 더 뉴 싼타페 (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82702
-- [세 번째 엔진, 정의선] 도로 위 오답노트, 계속 배우는 자동차 (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=40942
+- 국산차 고집하다 멈춰 선 119구급차 도입…응급의료법 시행도 '흔들' (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=331731
+- 'HEV·편의사양·디지털' 기능 강화... 현대차 , '더 뉴 싼타페' 공개 (asiaa.co.kr) https://www.asiaa.co.kr/news/articleView.html?idxno=276213
+- '고객 불편'에서 찾은 해답… 현대 차, 디자인·성능 새로 쓴 '더 뉴 싼타... (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111077
+- 국립금오공대 학생 창업팀, 자율주행 지게차 기술로 글로벌 창업대회 1... (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=734033
+- 테슬라 자율주행 보조운전, EU 전역 허용 눈앞…안전 논란·한국 적용 여... (kado.net) https://www.kado.net/news/articleView.html?idxno=2091788
+- “자동차용 철강 10% 저탄소철강으로 대체하면 연 37만 톤 수요 창출” (magazine.hankyung.com) https://magazine.hankyung.com/business/article/202612163058b
+- 현대차 ‘더 뉴 싼타페’ 출격…242마력 하이브리드·연비 15.6km/ℓ (inthenews.co.kr) https://www.inthenews.co.kr/news/article.html?no=95980
+- '큰 차의 반란' 볼보차, 프리미엄 전기차 시장 1위 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1435921
+- SK인텔릭스, 나무엑스 AI 플랫폼으로 대한민국 AI·SW기업 경쟁력 대상 ... (newsquest.co.kr) https://www.newsquest.co.kr/news/articleView.html?idxno=307205
+- 과기정통부·K-DATA, 코엑스서 데이터안심구역 우수 지정기관 시상… 제... (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075351
+- 현대 차, '더 뉴 싼타페' 공개…242마력·연비 15.6㎞ (newscape.co.kr) http://www.newscape.co.kr/news/articleView.html?idxno=126578
+- 현대차, 광주 실증 3사 합류..케이시티 자율주행 재평가 통과 (kpenews.com) https://kpenews.com/View.aspx?No=4360514
+- 에스오에스랩, UNIST 자율주행 우승팀에 라이다 공급 (hankyung.com) https://www.hankyung.com/article/202612163085i
+- 다중 AI 에이전트 협업 구현…SK인텔릭스 웰니스 로봇 '나무엑스' 상용... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3172820
+- SK인텔릭스, AI·SW기업 경쟁력 대상 최우수상…웰니스 로봇 기술력 인정 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=889419
+- 더 강해진 대표 중형 SUV 싼타페… 신차 급 변신으로 귀환 (dizzotv.com) https://www.dizzotv.com/site/data/html_dir/2026/12/16/2026121680036.html
+- 트렁크 충돌도 알아서 방지… 현대 차, '더 뉴 싼타페' 공개 (news2day.co.kr) https://www.news2day.co.kr/article/20261216500172
+- 2027 에이전트 시대 본격화...UX·UI 새 트렌드 3선 (etnews.com) https://www.etnews.com/20261216000119
+- 에스오에스랩, 세계 자율주행 대회 우승팀 'UNIST 유니콘 레이싱'과 맞손 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=307090
+- '반도체 불량'의 역발상…미세한 틈으로 4배 정보 담는다 (news1.kr) https://www.news1.kr/local/daejeon-chungnam/6388469
 
 ## 최근 IT 소식
-- KT, 기업 AI 운영비 줄인다…'토큰팩토리'로 비용 최적화 지원 (eroun.net) https://www.eroun.net/news/articleView.html?idxno=99172
-- KT, '토큰팩토리'로 기업 AI 비용 최적화 해법 제시 (mt.co.kr) https://www.mt.co.kr/tech/2026/12/16/2026121608580794286
-- 네이버, AI 에이전트 ‘버드’ 출시 ⋯예약·쇼핑·일정 관리까지 (etoday.co.kr) https://www.etoday.co.kr/news/view/2661455
-- 에임인텔리전스, 韓 유일 프랑스 AI 스타트업 육성사업 선정 (sedaily.com) https://www.sedaily.com/article/20127220?ref=naver
-- 코스피, 외인·기관 동반 매도에 2.4% 급락…4800대로 밀려 (etoday.co.kr) https://www.etoday.co.kr/news/view/2661452
-- 등본도 나 대신 떼준다…'모두의 AI ' 사용해보니 (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12333185?influxDiv=NAVER
-- 네이버, AI 에이전트 '버드' 앱 출시 …강점은 '네이버 생태계' (mt.co.kr) https://www.mt.co.kr/tech/2026/12/16/2026121608542431889
-- 고양종합운동장 휠체어 관람석 시야 개선… 장애 인 접근성 높여 (kmib.co.kr) https://www.kmib.co.kr/article/20261216500108
-- 젠슨 황, CES 2027서 대외 활동 재개…피지컬 AI 전략 공개 (dt.co.kr) https://www.dt.co.kr/article/12100863?ref=naver
-- 美는 장비, 中은 특허…삼성·SK하이닉스 낸드에 미중 규제 협공 (newspim.com) https://www.newspim.com/news/view/20261215000579
-- 사람인, AI '인재풀 에이전트' 출시 …탐색부터 영입 제안까지 (yna.co.kr) https://www.yna.co.kr/view/AKR20261216042300003?input=1195m
-- 네이버, AI 에이전트 '버드' 출시 …자체 생태계 앞세워 시장 공략 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026121608590622286
-- [이슈PICK+] 카카오 게임 즈, '도깨비의세계' 흥행 이어 POE2·오딘Q 출격·... (todaykorea.co.kr) https://www.todaykorea.co.kr/news/articleView.html?idxno=410399
-- 노션, 'AI 커맨드 센터'로 기업 AI 사용·비용 관리 지원 (epnc.co.kr) https://www.epnc.co.kr/news/articleView.html?idxno=411272
-- 캐나다, AI 해킹 대비 '현금 보관' 권고 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261216090027
-- 젠슨 황, CES 2027서 대외 활동 재개 전망…엔비디아 미래 전략 공개 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=571399
-- 말 많았던 디자인 이슈 그 이상을 쏟아부은 현대차 '더 뉴 싼타페' (osen.co.kr) http://www.osen.co.kr/article/G1112923977
-- 네이버도 ‘ AI 비서’ 경쟁 참전⋯쇼핑·예약 아우르는 ‘버드’ 출시 (viva100.com) https://www.viva100.com/article/20261216500208
-- 예약·구매·길찾기까지…네이버 개인 AI 비서 '버드' 나왔다 (newsis.com) https://www.newsis.com/view/NISX20261216_0003910783
-- 네이버, AI 에이전트 '버드' 출시 …쇼핑·예약부터 자녀 준비물까지 챙... (kizmom.com) https://www.kizmom.com/news/articleView.html?idxno=114669
+- 노래 부르는 모습 찍고 공유한다…애플뮤직 '셀피싱' 출시 (ajunews.com) https://www.ajunews.com/view/20261216101624451
+- 사람인, AI 기반 '인재풀 에이전트' 출시 … 인재 발굴부터 영입 제안까... (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=93882
+- CJ ENM, 광고주 설명회 '밋 앤 그로우 2027' 마무리 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7199083
+- 현대자동차, 3년여 만에 더 뉴 싼타페 공개...하이브리드 242ps (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=142367
+- ‘차세대 HEV’ 탑재 싼타페, 현대차 RV 판매 반등 노린다 (fntimes.com) https://www.fntimes.com/html/view.php?ud=2026121609591033027492587736_18
+- 현대차그룹, 전기차 충전기 25만기로 확대…국내 인프라 투자 지속 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761030
+- OK저축은행, 정보유출 고객에 금융명의보호 1년 이용권 제공 (yna.co.kr) https://www.yna.co.kr/view/AKR20261216064000002?input=1195m
+- [속보] 온통대전 카드 정보 1만 2259건 유출 가능성… 대전시 긴급 대응 (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2321135
+- 외인 8거래일 새 10.5조 매도 폭탄…코스피 ‘수급 공백’ 비명 (sedaily.com) https://www.sedaily.com/article/20127280?ref=naver
+- 내년 국고채 3년물 4.1% 전망…금융권, 고금리發 수익성·건전성 '이중고... (fnnews.com) https://www.fnnews.com/news/202612160926253134
+- 삼성 갤럭시 S27 울트라, AP 가격만 최대 47만 원⋯자체 개발 엑시노스가... (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=603058
+- '고객 불편'에서 찾은 해답…현대차, 디자인·성능 새로 쓴 '더 뉴 싼타... (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111077
+- "말하지 않아도 알아서 척척"...네이버, 개인형 AI 에이전트 '버드' 출격 (techm.kr) https://www.techm.kr/news/articleView.html?idxno=158388
+- 카드 비교부터 맞춤 혜택 검색까지…누적 방문자 1억명 돌파 (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=759446
+- Oil 다음 AI 에 꽂힌 에너지업계…SK·HD현대·GS '新 먹거리' 낙점 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065573681396000
+- 김민석 "모두의 AI 환영…기술 도약·정보주권 수호 전환점" (yna.co.kr) https://www.yna.co.kr/view/AKR20261216068700001?input=1195m
+- 'HEV·편의사양·디지털' 기능 강화...현대차, '더 뉴 싼타페' 공개 (asiaa.co.kr) https://www.asiaa.co.kr/news/articleView.html?idxno=276213
+- 화이트해커 키워 직접 뽑는다…신한금융, 보안 인재 육성 (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6945405
+- 신한금융, 화이트해커와 ' 보안 경쟁력' 강화한다 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121610164140098
+- LG이노텍, 반도체 기판에 3조 베팅…AI 가속기 시장 진출 (sedaily.com) https://www.sedaily.com/article/20127278?ref=naver

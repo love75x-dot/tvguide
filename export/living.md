@@ -1,19 +1,19 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-16 15:08 (한국 시간)
+갱신: 2026-12-16 16:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 318건) · 많이 다룬 방향: 주의
-- **난방** (계절 살림, 기사 99건) · 많이 다룬 방향: 절약, 주의, 추천
-- **전기요금** (생활비·절약, 기사 29건) · 많이 다룬 방향: 절약
+- **김장** (계절 살림, 기사 317건) · 많이 다룬 방향: 주의
+- **난방** (계절 살림, 기사 98건) · 많이 다룬 방향: 절약, 주의, 추천
+- **전기요금** (생활비·절약, 기사 30건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 24건)
-- **동파** (계절 살림, 기사 10건) · 많이 다룬 방향: 주의, 절약
-- **에너지바우처** (생활비·절약, 기사 8건)
+- **동파** (계절 살림, 기사 9건) · 많이 다룬 방향: 주의, 절약
+- **에너지바우처** (생활비·절약, 기사 9건)
 - **보일러** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의, 절약, 방법
 - **조명** (인테리어·가구, 기사 6건) · 많이 다룬 방향: 방법
+- **인테리어** (인테리어·가구, 기사 5건)
 - **절약** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약
+- **고물가** (생활비·절약, 기사 4건)
 - **곰팡이** (청소·세탁, 기사 4건) · 많이 다룬 방향: 주의
-- **인테리어** (인테리어·가구, 기사 4건)
 - **가습기** (계절 살림, 기사 3건)
-- **고물가** (생활비·절약, 기사 3건)
 - **생활비** (생활비·절약, 기사 3건)
 - **생활용품** (주방·생활용품, 기사 3건)
 
@@ -33,23 +33,23 @@
 - 할인행사: 블프(~2026-12-24), 십일절
 
 ## 최근 리빙 소식
-- 한전MCS, 임직원 기부로 김장 나눔 지속 (ikld.kr) http://www.ikld.kr/news/articleView.html?idxno=345998
-- 쌀·보리 시설과 '요금 차별'…경남도, 과수단지 전기요금 인하 건의 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6622766?utm_source=naver&utm_medium=article&utm_campaign=20261216150325
-- 난방 비 지원 넘어 보일러까지 고친다…에너지공단, 복지 사각지대 '정조... (g-enews.com) https://www.g-enews.com/view.php?ud=202612161458458902ea13369bfa_1
-- 성북구, 1인 가구 손으로 직접 담근 김치 80박스 이웃에 쾌척 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3783992
-- “화초에 물 뿌리면 습도 유지될까”…난방 거실에선 오래 못 간다 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=423432
-- 시몬스 임직원 봉사단, 이천시 난방 취약계층에 연탄 1000장 전달 (consumernews.co.kr) https://www.consumernews.co.kr/news/articleView.html?idxno=770639
-- 낭산농협, 김장 김치 400포기로 이웃사랑 나눔 (domin.co.kr) https://www.domin.co.kr/news/articleView.html?idxno=1579052
-- 시몬스, 연말 맞아 이천 지역 난방 취약계층에 연탄 1000장 전달 (wolyo.co.kr) https://www.wolyo.co.kr/news/articleView.html?idxno=322249
-- 한국도로공사 충북본부, 김장 김치 550kg로 이웃사랑 실천 (ccreview.co.kr) https://www.ccreview.co.kr/news/articleView.html?idxno=365355
-- 성북구, '1인 가구 김장 나눔데이' 개최…취약계층에 김치 80박스 전달 (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=245726
-- 트럼프 '화석연료 집착' 포기가 글로벌 에너지 산업 지형 바꿀까, G20 회... (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=454598
-- 영풍 석포제련소, 지역 난방 취약계층 지원 (ikld.kr) http://www.ikld.kr/news/articleView.html?idxno=345994
-- 부산신용보증재단, 겨울철 에너지 취약계층에 연탄 나눔 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029136
-- 서울 중구, 겨울철 복지위기가구 981가구 집중 발굴…생계· 난방 비 지원... (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=245723
-- 서울 중구, 한파 앞두고 복지 사각지대 발굴…생계· 난방 비 지원 (dailian.co.kr) https://www.dailian.co.kr/news/view/1728117/?sc=Naver
-- 에너지공단, 겨울철 에너지 취약계층 대상 '찾아가는 에너지복지'로 사... (dailian.co.kr) https://www.dailian.co.kr/news/view/1728110/?sc=Naver
-- 시몬스, 연말 나눔 활동…이천 난방 취약계층에 연탄 1000장 전달 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=732219
-- 붇다클럽 영주회, 사랑의 김장 김치 기탁 (jejumaeil.net) https://www.jejumaeil.net/news/articleView.html?idxno=407824
-- 시몬스 자원봉사단, 이천 난방 취약계층에 연탄 1,000장 전달 (globalepic.co.kr) https://www.globalepic.co.kr/view.php?ud=20261216143921134ee4ea3d05_29
-- 장흥군, 37억 투입해 재생에너지 설비 441개소 보급 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2031845
+- [거래소 기관] 삼성전자·삼성 전기 집중 매수…SK하이닉스 NAVER는 팔았다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514854
+- 영풍 석포제련소, 난방 취약계층에 연탄 1만5000장 지원 (g-enews.com) https://www.g-enews.com/view.php?ud=202612161606344492112616b072_1
+- 한국P&G, 임직원 가족과 함께한 연탄 배달…달터마을 집집마다 온기 나... (hankyung.com) https://www.hankyung.com/article/2026121627571
+- 세븐일레븐, 경영주 자발적 기부 이어져...쪽방촌 어르신 생활 지원 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=142436
+- 장흥군, 재생에너지 융복합지원사업 공모 선정…국비 13억 5천만 원 확보 (pressian.com) https://www.pressian.com/pages/articles/2026121615282982924?utm_source=naver&utm_medium=search
+- 미국 5위 건설사 새집 가전 8종, 삼성전자가 도맡는다 (the-pr.co.kr) https://www.the-pr.co.kr/news/articleView.html?idxno=63791
+- 대한주택건설협회, 에너지 취약계층에 8600만원 지원 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514843
+- ‘한국인의 밥상’, 법주사 김장 울력..오신채·젓갈 없는 사찰 김치 비... (breaknews.com) http://www.breaknews.com/1260763
+- 신세계백화점 강남점, 헤리터·토우메이 팝업... 주방용품 부터 금박 아크... (updownnews.co.kr) https://www.updownnews.co.kr/news/articleView.html?idxno=320059
+- 대한주택건설협회, 한파 취약계층에 성금·용품 전달 (tf.co.kr) https://news.tf.co.kr/read/economy/2401837.htm
+- 성동구, 15일 오후 한준호 신임 행정안전부 장관이 성동구의 생활밀착형... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=325045
+- SGC에너지, 지역 인재 육성 앞장…나눔경영 실천 (jjn.co.kr) http://www.jjn.co.kr/news/articleView.html?idxno=1060320
+- 에너지공단, 겨울철 에너지복지 사각지대 해소 나서 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514838
+- 전기차 사용후 배터리로 가정 전기요금 절반 줄인다… 제주, 가정용 ESS... (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=91632
+- ﻿히트펌프 중심으로 재편되는 독일 난방시장, 원산지 요건이 새 변수로 (dream.kotra.or.kr) http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=180&CONTENTS_NO=1&bbsGbn=243&bbsSn=243&pNttSn=245570
+- 성동구, 생활밀착형 한파 대응…행안부 장관 ‘성동책마루’ 방문 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/2026/12/16/20261216500223?wlog_tag3=naver
+- 한국청과, 강원도내 위탁가정에 따뜻한 겨울나기 위한 김장 김치 후원 (kado.net) https://www.kado.net/news/articleView.html?idxno=2091874
+- 아산시, 지역먹거리 정책 2년 연속 최우수…농촌 건강·생활복지 강화 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=333864
+- '화재로 무너진 일상, 12년의 손길'…희망브리지·한화손보 240가구 지원 (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=246227
+- 대전관광공사, 정동·원동 13가구에 연탄 5000장 전달 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=734415

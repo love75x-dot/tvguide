@@ -1,50 +1,50 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-16 15:08 (한국 시간)
+갱신: 2026-12-16 16:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 43건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **혈당** (질환·증상, 기사 33건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
-- **고혈압** (질환·증상, 기사 32건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
+- **혈당** (질환·증상, 기사 35건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
+- **고혈압** (질환·증상, 기사 34건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **유방암** (질환·증상, 기사 20건) · 많이 다룬 방향: 부작용, 에 좋은
 - **치매** (질환·증상, 기사 18건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법, 효능
-- **감기** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용
-- **다이어트** (운동·생활, 기사 12건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
+- **감기** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 에 좋은
+- **다이어트** (운동·생활, 기사 14건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
+- **우유** (식품·제철, 기사 13건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
 - **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 효능, 먹는 법
-- **우유** (식품·제철, 기사 12건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
 - **혈압** (질환·증상, 기사 11건)
 - **허리디스크** (질환·증상, 기사 9건) · 많이 다룬 방향: 효능
 - **당뇨** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
 - **대장암** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
-- **유산균** (영양제, 기사 6건)
-- **콜레스테롤** (질환·증상, 기사 6건) · 많이 다룬 방향: 먹는 법, 에 좋은
+- **유산균** (영양제, 기사 7건)
+- **견과류** (식품·제철, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 
 ## 최근 24시간 건강 소식
+- 충주시당뇨교육센터, ' 운동 교실' 3기 수료식 개최 (ccreview.co.kr) https://www.ccreview.co.kr/news/articleView.html?idxno=365381
+- “호떡 고구마 먹고 싶은데 혈당 걱정?”…함께 먹기 좋은 ‘이 음식 ’ (kormedi.com) https://kormedi.com/?p=2925781
+- 50년 유산균 기술 축적 … 먹고 바르는 스킨케어 (mk.co.kr) https://www.mk.co.kr/article/12235680
+- 양산국유림관리소, 한랭 질환 예방 ·안전수칙 강조 (newsis.com) https://www.newsis.com/view/NISX20261216_0003911831
+- 제주신화월드, 코웨이에 이어 힐러비와 맞손… 숙면 넘어 뷰티· 건강 기... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612161604013?pt=nv
+- AI 부정행위 예방과 학교 시험관리 지침 '논란' (ccreview.co.kr) https://www.ccreview.co.kr/news/articleView.html?idxno=365375
+- 뉴온, 롯데중앙연구소와 기능 성 표시 식품 개발 협력 MOU (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514837
+- 견과류 먹으면 당뇨병 위험 낮아진다… "땅콩은 연관성 없다?" (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71506
+- 충주시당뇨교육센터, '혈관튼튼 근육탄탄 운동 교실' 3기 수료 (dynews.co.kr) https://www.dynews.co.kr/news/articleView.html?idxno=878857
+- 대웅 관계사 엠서클 웰다, 한국가스기술공사 임직원 혈당관리 프로그램... (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612161554352155204ead0791_12
+- 고혈압, 고지혈증, 당뇨병 등 만성질환, 정기검진과 생활습관 관리 중요 (cancerline.co.kr) http://www.cancerline.co.kr/html/27471.html
+- 아산시, 지역먹거리 정책 2년 연속 최우수…농촌 건강·생활복지 강화 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=333864
+- 차의학연구원, AI 기반 신약개발·난치 질환 치료제 등 연구역량 강화 (whosaeng.com) http://www.whosaeng.com/176251
+- 김기찬, 대륙까지 뚫었다...베이징 약국서 ' 감기 2026' 라이브 (starnewsk.com) http://www.starnewsk.com/news/articleView.html?idxno=62274
+- 베스티 다혜, 성형 의혹에 입 열었다... "최고의 성형은 다이어트 " (insight.co.kr) https://www.insight.co.kr/news/586386
+- [따뜻한 진료실] 노년기의 올바른 운동법 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094470
+- 엠서클 '웰다', 한국가스기술공사 혈당 관리 완주율 96.8%…위험군 66.7%... (etnews.com) https://www.etnews.com/20261216000354
+- 최혜연 대전 서구의원, 정신 질환 자 치료비 지원 예산 확대 촉구 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1118120
+- 초고령사회, 어르신에게 우유가 필요한 이유…건강 증진 넘어 사회경제... (seoul.co.kr) https://www.seoul.co.kr/news/economy/2026/12/16/20261216500210?wlog_tag3=naver
+- 글로벌세아그룹, 임직원 건강·문화 프로그램 확대 (munhwa.com) https://www.munhwa.com/article/11639209?ref=naver
+- 감기 환자 7주 연속 증가…"호흡기 감염병 예방 수칙 준수해요" (jasm.co.kr) https://www.jasm.co.kr/news/view/328366/?sc=Naver
+- 포도테라퓨틱스, 셀트리온 항암 후보물질 평가 맡는다…환자 유래 오가... (biotimes.co.kr) https://www.biotimes.co.kr/news/articleView.html?idxno=37021
+- [메디컬금강]겨울철 심근경색 위험 높아져… 심부전으로 이어질 수 있어 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1199997
+- 응급환자 이송병원 미리 정하고 만성 질환 은 동네서…2045년 의료 청사진 (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/16/2026121614055834602
+- 성남시 " 독감 걸렸어도 회복 후 예방접종 받으세요" (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=662462
+- 고혈압 관리 모범국의 이면…'선별과 집중 치료'의 과제 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424334
+- 다이어트 도중 떡볶이 먹고 싶다면… 열량 낮아 떡 대신 넣으면 좋은 '이... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183695
+- [의학칼럼] 의학유전학(Medical genetics) 154-건강의 새로운 상식 (16) (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094465
+- 의왕도시공사, 월암공영차고지 겨울철 안전관리 강화 (siminilbo.co.kr) https://www.siminilbo.co.kr/news/newsview.php?ncode=1160271497434705
 - 순천시, 원도심건강생활지원센터 내년 1월 4일 개소 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5095959
-- 차의학연구원 내년 전략은?…AI신약·세포치료제 (newsis.com) https://www.newsis.com/view/NISX20261216_0003911632
-- 충남 아산시 탕정보건지소, 찾아가는 건강 관리 로 농촌 어르신 건강 지킨... (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1118086
-- CGM으로 혈당관리 …'웰다', 한국가스기술공사서 완주율 96.8% (docdocdoc.co.kr) https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045506
-- 천안서북소방서, 겨울철 한랭 질환 주의보…시민 안전관리 당부 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1118082
-- 혈당 이 높으면 스트레스를 덜 느낀다… 초콜릿 당겼던 이유 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601282.html
-- 의료계, '마운자로' 당뇨병 건강보험 적용 촉구…"진료 현장서도 뚜렷한... (widedaily.com) https://www.widedaily.com/news/articleView.html?idxno=306520
-- 성남시, 독감 환자 급증에 예방접종 권고 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2505062
-- 중랑구, '2026년 서울시 건강증진사업 성과대회' 통합건강증진사업 우수... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=325032
-- 노바티스, 美 첫 쇼그렌병 표적약 허가∙∙∙암젠·얀센은 중등도까지 ... (biotimes.co.kr) https://www.biotimes.co.kr/news/articleView.html?idxno=37003
-- 원도심건강생활지원센터 내년 개소...손훈모 순천시장, 현장 점검 (hg-times.com) https://www.hg-times.com/news/articleView.html?idxno=307975
-- 글로벌세아, 힐링 연주회 등 마음건강까지 챙기는 복지 확대 (fnnews.com) https://www.fnnews.com/news/202612161428576087
-- 어르신 우유 지원, 건강한 노후 돕고 사회경제적 부담 줄인다. (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=407795
-- [건강의료칼럼]AI에게 털어놓는 고민, 어디까지 기대할 수 있을까 (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=932488
-- 우유자조금관리위원회, 초고령사회 영양복지... 우유 지원이 중요한 이... (etoday.co.kr) https://www.etoday.co.kr/news/view/2661724
-- 서울시의회, '서울시 당뇨병 학생 시험제도 환경 개선' 정책토론회 개최 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2031853
-- 포도테라퓨틱스, 셀트리온 항암신약 검증 연구계약 (etoday.co.kr) https://www.etoday.co.kr/news/view/2661712
-- 폐경 건강 관리 필요성 공감 69%…준비는 15% (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424332
-- [진단] 마운자로 열풍, 본질 흐렸다?… "당뇨병 환자 여전히 '방치'" (economytalk.kr) https://www.economytalk.kr/news/articleView.html?idxno=425915
-- 양극화된 소비 지형도… 마트 '가성비' 뚜렷·백화점 식품 관 2030 '북적' (economytalk.kr) https://www.economytalk.kr/news/articleView.html?idxno=425902
-- 병원 밖으로 넓어지는 ' 건강 산업'…대전보건대 1월 4일부터 정시모집 (news1.kr) https://www.news1.kr/local/daejeon-chungnam/6388889
-- 어릴 때 키 쑥쑥 컸던 사람, 40년 추적해보니… “노화도 빨라” (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601381.html
-- 엠서클 '웰다', 한국가스기술공사 임직원 혈당관리 지원 (meconomynews.com) https://www.meconomynews.com/news/articleView.html?idxno=204939
-- 동아참메드 '이디와입스에이치피', 효능 ·안전성 인정 승인 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=732194
-- 건강·성장·문화생활까지…글로벌세아, 일하기 좋은 기업문화 조성 (dailian.co.kr) https://www.dailian.co.kr/news/view/1728086/?sc=Naver
-- 성남시 " 독감 앓았어도 예방접종해야"... 겨울철 재감염 주의보 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330188
-- 엠서클 '웰다', 기업 건강검진 사후 관리 성과… 혈당 위험군 66.7% 개선 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631942
-- 충주시당뇨교육센터 '혈관튼튼 근육탄탄 운동 교실' 수료 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=942734
-- 홍성군보건소, 복지부 건강증진사업 종합 최우수…올해 수상·선정 13건 (ccnnews.co.kr) http://www.ccnnews.co.kr/news/articleView.html?idxno=419579
-- [단독] 하이트진로음료, 2030 여성 겨냥 건강 음료 시장 진출...'오늘의... (consumernews.co.kr) https://www.consumernews.co.kr/news/articleView.html?idxno=770613

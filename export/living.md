@@ -1,16 +1,16 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-16 08:10 (한국 시간)
+갱신: 2026-12-16 09:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 326건) · 많이 다룬 방향: 주의
-- **난방** (계절 살림, 기사 79건) · 많이 다룬 방향: 절약, 주의, 추천
+- **김장** (계절 살림, 기사 323건) · 많이 다룬 방향: 주의
+- **난방** (계절 살림, 기사 73건) · 많이 다룬 방향: 절약, 주의, 추천
 - **전기요금** (생활비·절약, 기사 28건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 22건)
 - **에너지바우처** (생활비·절약, 기사 8건)
 - **동파** (계절 살림, 기사 7건) · 많이 다룬 방향: 주의, 절약
 - **보일러** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의, 절약, 방법
 - **조명** (인테리어·가구, 기사 6건) · 많이 다룬 방향: 방법
-- **절약** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약
-- **곰팡이** (청소·세탁, 기사 3건) · 많이 다룬 방향: 주의
+- **절약** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약
+- **곰팡이** (청소·세탁, 기사 4건) · 많이 다룬 방향: 주의
 - **생활비** (생활비·절약, 기사 3건)
 - **세제** (청소·세탁, 기사 3건) · 많이 다룬 방향: 방법
 - **인테리어** (인테리어·가구, 기사 3건)
@@ -33,23 +33,23 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
-- 영암 도포초, 사랑과 정성 버무린 김장 체험…"담근 김치 가족과 나눠" (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158332
-- 고물가에 '생활비 카드' 뜬다…카드업계, '맞춤형 혜택' 통해 고객 유치... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231226
-- 가구 구경하다 42㎞ 달린다? 영국 이케아 매장서 마라톤 대회! (kids.donga.com) https://kids.donga.com/news/articleView.html?idxno=170574
-- "밭에서 식탁까지" 김장 절임배추 안심 구매법 (ysmbc.co.kr) https://ysmbc.co.kr/NewsArticle/1550452
-- 군내북초, 사랑의 김장 나눔…"담근 김치 마을 어르신께" (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158352
-- 경기도교육청, 학교 전기요금 진단해 연간 17억4000만원 절감 추진 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2031470
-- 구리시, 상∙하수도 요금 인상... 내년 1월 사용분부터 적용 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1435814
-- '한국인의 밥상' 겨울 곳간에 쌓인 시간의 맛...법주사 김장 , 예천 시래... (nc.press) https://www.nc.press/news/articleView.html?idxno=633401
-- 양천구 나눔가게 253곳 위기가구 발굴…‘동네 복지안전망’ 넓힌다 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10970647?ref=naver
-- [위키 꿀팁 ] 버린 '아이스팩' 윗단을 잘라 보세요…현관 우산 밑이 달라... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183589
-- 서초구, 한파·폭설 대비 서리풀 이글루 등 938곳 집중 점검 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10970640?ref=naver
-- 서초구, 한파·폭설 대비 생활안전 시설물 938곳 집중 점검 (munhwa.com) https://www.munhwa.com/article/11638975?ref=naver
-- [Who Is ?] 최진일 이마트24 대표이사 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=454545
-- [비바100] 연말 파티, 우리 집으로 초대합니다 (viva100.com) https://www.viva100.com/article/20261214501045
-- 제주 태고보현봉사단, 자비실천 김장 나눔의 날 행사 (btnnews.tv) https://www.btnnews.tv/news/articleView.html?idxno=92860
-- 창원시의회, 복지∙돌봄∙청소년∙안전 아우르는 민생 조례 '상임위' 통... (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=724657
-- 한준호 행안부 장관, 성동구 ‘성동책마루’ 방문…생활밀착형 한파 대... (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065561806769084
-- "아파트 관리비 , 횡령 감시 넘어 '내가 낸 돈 어디에 쓰이나' 관심 갖는... (jbsori.com) http://www.jbsori.com/news/articleView.html?idxno=18369
-- 내년 인테리어 업계 격전지는 ‘재건축ㆍ리모델링’ (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141347479160185
-- 이사 날짜 안 맞아 막막하다면…광진구 아파트 방 3개 단기임대 (realty.chosun.com) https://realty.chosun.com/site/data/html_dir/2026/12/15/2026121502662.html
+- 대구축협, 축산물프라자 동대구IC점서 '사랑의 김장 나눔 행사' 실시 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=333801
+- 삼성전자, 美 신규 주택 시장 파고든다…메리티지 홈즈와 독점 계약 (epnc.co.kr) https://www.epnc.co.kr/news/articleView.html?idxno=411277
+- 삼성전자, 美 주택시장서 B2B 가전 영토 확장···메리티지 홈즈와 독점... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=162584
+- 괴산군 올해 10대 뉴스… '생활은 가볍게, 미래는 탄탄하게' (goodmorningcc.com) https://www.goodmorningcc.com/news/articleView.html?idxno=457822
+- '이병헌♥' 이민정, 인생 첫 김장 도전…"사실 수육 먹으러" [마데핫리뷰... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121608280387335
+- "한 달 만에 곰팡이 "…'친환경' 대나무칫솔, 우리 아이 입에 괜찮을까 (newsroad.co.kr) http://www.newsroad.co.kr/news/articleView.html?idxno=69579
+- 금융기업 밀집에 핀테크 산업 성장까지…'더클라브60 워크앤 스테이 여... (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=406608
+- 솔벤텀코리아 임직원 30여 명, 김장 250포기 나눔 봉사 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3783367
+- 서울 중구, 겨울철 복지위기가구 981곳 집중 발굴…생계· 난방 지원 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5095605
+- 삼성전자, 美 5위 주택 건설사 메리티지 홈즈에 가전 독점 공급 (seoultimes.news) https://www.seoultimes.news/news/article.html?no=2000103571
+- 삼성전자, 美 5위 건설사 메리티지 홈즈와 '가전 단독 공급' 계약 (newsdream.kr) http://www.newsdream.kr/news/articleView.html?idxno=124480
+- LX, 혁신도시 공공기관과 ‘사랑의 김장 나눔’ (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10970724?ref=naver
+- 삼성전자, 美 주택 건설사 메리티지 홈즈에 가전 8종 독점 공급 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=790147
+- 삼성전자, 美 대형 건설사 ‘메리티지 홈즈’와 가전 독점 계약 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121608430632203
+- 정선경, 신분 세탁 한 교포 사업가로 변신…상류사회 진입 야심가 ('금지... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1738199
+- 경기도, 축산분야 안전관리 종합대책 추진…취약시설 집중점검·방역 강... (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=448713
+- 삼성전자, 美 대형 주택건설사 메리티지 홈즈에 가전 독점 공급 (g-enews.com) https://www.g-enews.com/view.php?ud=20261216083223661727fa31d75c_1
+- 삼성전자, '유지비 절약'으로 북미 건설 시장 돌파..메리티지 홈즈에 독... (kpenews.com) https://kpenews.com/View.aspx?No=4360323
+- 건강 위해 튼 가습기, 잘못 쓰면 오히려 악영향? (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=157157
+- [오늘의신상] 애경산업 랩신, 겨울 철 빨래 쉰내 잡는 섬유유연제·탈취... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121608230503183

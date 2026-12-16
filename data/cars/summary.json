@@ -1,9 +1,19 @@
 {
- "updated": "2026-12-16T08:10:43.621032+09:00",
+ "updated": "2026-12-16T09:10:38.047146+09:00",
  "hot": [
   {
+   "name": "싼타페",
+   "count": 58,
+   "prev": 6,
+   "rise": -32,
+   "moto": false,
+   "why": [
+    "출시"
+   ]
+  },
+  {
    "name": "셀토스",
-   "count": 7,
+   "count": 8,
    "prev": 1,
    "rise": -34,
    "moto": false,
@@ -18,18 +28,18 @@
    "why": []
   },
   {
-   "name": "GV90",
+   "name": "A6",
    "count": 4,
-   "prev": 2,
-   "rise": -40,
+   "prev": 1,
+   "rise": -28,
    "moto": false,
    "why": []
   },
   {
-   "name": "A6",
+   "name": "GV90",
    "count": 3,
-   "prev": 1,
-   "rise": -28,
+   "prev": 3,
+   "rise": -40,
    "moto": false,
    "why": []
   },
@@ -40,6 +50,16 @@
    "rise": -34,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "투싼",
+   "count": 2,
+   "prev": 1,
+   "rise": -7,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
   },
   {
    "name": "모델 3",
@@ -61,27 +81,8 @@
    "name": "CBR",
    "count": 2,
    "prev": 0,
-   "rise": -45,
+   "rise": null,
    "moto": true,
-   "why": []
-  },
-  {
-   "name": "모델 Y",
-   "count": 2,
-   "prev": 2,
-   "rise": -33,
-   "moto": false,
-   "why": [
-    "리콜",
-    "보조금"
-   ]
-  },
-  {
-   "name": "스포티지",
-   "count": 2,
-   "prev": 0,
-   "rise": -32,
-   "moto": false,
    "why": []
   }
  ],
@@ -108,6 +109,14 @@
    "date": "2026-12-10",
    "title": "내달 출시 '렉스턴 PHEV'…KGM '택갈이' 시선에 기술로 답했다",
    "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906272",
+   "moto": false
+  },
+  {
+   "name": "싼타페",
+   "status": "out",
+   "date": "2026-12-16",
+   "title": "현대차, ‘더 뉴 싼타페’ 부분변경 출시…디자인·성능 개선",
+   "link": "https://www.busan.com/view/busan/view.php?code=2026121417160733602",
    "moto": false
   }
  ]

@@ -1,46 +1,46 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-16 08:10 (한국 시간)
+갱신: 2026-12-16 09:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 28곳)
-   - 최원용 평택시장, GTX-C 남부 연장 본선 동시 개통 위한 정부 역할 촉구 https://www.m-i.kr/news/articleView.html?idxno=2031498
-   - 화성특례시, 동탄트램 1단계 실시설계 착수보고회서 추진 일정 점검 https://www.m-i.kr/news/articleView.html?idxno=2031494
-   - 금천 독산~관악 신림 잇는 광역철도 추진…4개 지자체, 국가철도망 신규... https://biz.heraldcorp.com/article/10970673?ref=naver
-2. **부동산 호재** (언론사 11곳)
-   - 상계주공1단지 재건축 추진위 승인…최고 37층·2427가구 추진 https://www.edaily.co.kr/News/Read?newsId=01836806645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - [2026 건설실록②] 압구정에 승부 건 현대건설…강남 재건축 강자 입증 http://www.inews24.com/view/2036817
-   - 노원 재건축 속도 낸다…상계주공1단지 추진위 14일 만에 승인 https://biz.heraldcorp.com/article/10970612?ref=naver
-3. **정책브리핑** (언론사 5곳)
-   - [보도참고] 식약처, K-푸드 수출 지원을 위한 '미국 식품첨가물 신청 가이드' 배포 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793938&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=
-   - 식품안전담보사업, 중소 K-푸드 수출 경쟁력 높였다 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793937&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=
-   - 소방 관련 법 위반 수사, 역량과 신뢰 함께 높인다. 소방특사경 수사 전문성 강화 대책 본격 추진 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793936&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=
+1. **도로·교통·철도 호재** (언론사 34곳)
+   - 울산시, 버스 노선개편 앞두고 3개 지역 순회 주민설명회 https://www.news1.kr/local/ulsan/6388307
+   - 조용호 오산시장 “ GTX -C 오산 연장, 국비 지원·신속 추진해야” https://www.kyeonggi.com/article/20261215580437
+   - 양산 철도 망의 꿈, 예타 기다림 길어져 http://www.yangsanilbo.com/news/articleView.html?idxno=129602
+2. **부동산 호재** (언론사 14곳)
+   - 재건축 반대 동 제적…동별·소유자·토지면적 동의율 꼼꼼히 따져봐야 https://www.housingherald.co.kr/news/articleView.html?idxno=63672
+   - 대우건설, 목동 첫 입성…정비사업 확대와 비주택 육성 나선다 http://www.lkp.news/news/articleView.html?idxno=87146
+   - "1,469세대" 고척동253 재개발 시공자 찾는다 https://www.rcast.co.kr/news/articleView.html?idxno=32334
+3. **정책브리핑** (언론사 17곳)
+   - 이 대통령, 시진핑 주석과 회동…"한중관계 더 높은 수준으로 발전" https://www.korea.kr/news/policyNewsView.do?newsId=148978060
+   - [정책 바로보기] 생산적 금융, 대기업엔 '콸콸?' 사실은 https://www.korea.kr/news/policyNewsView.do?newsId=148978061
+   - 이 대통령, 믹타 정상들과 회동…다자주의·AI 격차 해소 등 협력 강화 https://www.korea.kr/news/policyNewsView.do?newsId=148978042
 4. **월급·생활 속 경제** (언론사 25곳)
-   - 생활비에 등록금까지…겨울방학 알바 구직 학생 29.8% “일자리 두 개 이... https://www.gosiweek.com/article/1065567819889446
-   - 고물가에 ' 생활비 카드' 뜬다…카드업계, '맞춤형 혜택' 통해 고객 유치... https://www.youthdaily.co.kr/news/article.html?no=231226
-   - 아메리카 쇼크, 연봉 1억에도 생계난 https://www.bntnews.co.kr/article/view/bnt202612160049
-5. **엔비디아** (언론사 20곳)
-   - 커지는 미국 물가상승 우려…엔비디아 '또' 52주 최저가[뉴스새벽배송] https://www.edaily.co.kr/News/Read?newsId=01866326645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - [오늘의 투자전략] 엔비디아 악재·긴축 경계…" 코스피 저가 매수 유입... https://www.etoday.co.kr/news/view/2661370
-   - [3분증시] 뉴욕증시, 긴축우려에 하락…엔비디아 '반토막' http://www.yonhapnewstv.co.kr/news/MYH20261216080301GQv
-6. **금리** (언론사 22곳)
-   - 저축은행, 중 금리 상한보다 3%p 낮게 빌려주면 영업구역 실적 2배 인정 https://www.newsway.co.kr/news/view?ud=2026121517203060781
-   - 美 장단기 금리 차 '제로' 임박…역전되면 증시엔 기회? https://view.asiae.co.kr/article/2026121515280904069
-   - 中 10년물 국채 금리 1.5%…디플레 우려에 사상 최저 https://www.g-enews.com/view.php?ud=2026121607434375279a1f309431_1
-7. **뉴욕증시** (언론사 18곳)
-   - [3분증시] 뉴욕증시, 긴축우려에 하락…엔비디아 '반토막' http://www.yonhapnewstv.co.kr/news/MYH20261216080301GQv
-   - [마켓무버]뉴욕증시, 오라클 호실적에도 일제히 하락…근원 물가 ·연준 ... https://www.edaily.co.kr/News/Read?newsId=01787606645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - 엔비디아 두 달여 만에 반토막·다우 1.62% 급락…뉴욕증시, 오라클 9.86... https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065566505020749
-8. **투자** (언론사 21곳)
-   - 고려아연, 몸값 재평가 열쇠는 '희소금속·美 투자 수익률' https://www.fnnews.com/news/202612160755473473
-   - "합의서 도장 찍기 전 1분만 투자"…법무법인 대건, 교통사고 합의금 계... http://www.e2news.com/news/articleView.html?idxno=337127
-   - 뉴욕증시, 추가 긴축·AI 투자 우려에 일제히 하락...엔비디아 두 달 만... https://www.m-economynews.com/news/article.html?no=74458
-9. **추가 긴축** (언론사 10곳)
-   - 뉴욕 연은 총재 "인플레이션 너무 높아...내년 추가 긴축 가능성↑" http://www.opinionnews.co.kr/news/articleView.html?idxno=148415
-   - 美 증시, 추가 긴축 우려에 일제히 하락…엔비디아 두 달 만에 ‘반 토... https://biz.heraldcorp.com/article/10970681?ref=naver
-   - 뉴욕증시, 추가 긴축·AI 투자 우려에 일제히 하락...엔비디아 두 달 만... https://www.m-economynews.com/news/article.html?no=74458
-10. **저축은행** (언론사 13곳)
-   - 저축은행, 중 금리 상한보다 3%p 낮게 빌려주면 영업구역 실적 2배 인정 https://www.newsway.co.kr/news/view?ud=2026121517203060781
-   - 대형 저축은행 주식 투자한도 2배로…비수도권 기업 대출 한도 상향 https://view.asiae.co.kr/article/2026121601390901155
-   - 저축은행 규제 두 갈래 손질…지역 대출 문턱 낮추고 레버리지 위험 더 ... http://www.joseilbo.com/news/news_read.php?uid=581896&class=18&grp=
+   - 최저임금 1만700원·국민연금 10%…내년 월급 명세서 이렇게 바뀐다 https://www.rcast.co.kr/news/articleView.html?idxno=32336
+   - 삼표그룹, 학대피해아동 4명에 교육·치료· 생활비 지원 https://www.newsis.com/view/NISX20261216_0003910686
+   - 최저임금 '35% 인상' 파격…기준금리 12% '이 나라' https://www.edaily.co.kr/News/Read?newsId=02036886645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+5. **코스피** (언론사 34곳)
+   - [속보] 코스피 , 2.5% 급락...4880선 출발 https://www.metroseoul.co.kr/article/20261216500049
+   - 코스피 , 미 금리인상 우려에 장 초반 2.6%↓…코스닥도 1% 하락 https://www.hankyung.com/article/2026121626766
+   - [속보] 코스피 , 2%대 하락 출발…다시 '5천피' 아래로 https://www.nocutnews.co.kr/news/6622423?utm_source=naver&utm_medium=article&utm_campaign=20261216090623
+6. **긴축** (언론사 21곳)
+   - [오늘의 비트코인] 美 긴축 우려에 하락…4만5000달러 아래로 https://news.dealsitetv.com/articles/180094
+   - 윌리엄스 뉴욕 연은 총재 "내년 추가 긴축 필요"…물가 안정 지연 경고 https://www.econovill.com/news/articleView.html?idxno=760999
+   - [마켓 프리뷰] 美 긴축·AI 불확실성에 반도체주 약세…코스피 5000선 방... https://www.ajunews.com/view/20261216083817974
+7. **엔비디아** (언론사 16곳)
+   - 엔비디아 두 달여 만에 반토막… 다우지수, 올해 상승 분 모두 반납 https://www.chosun.com/economy/int_economy/2026/12/16/UTZV5KHYSJAAJMVC76IKD5K7DU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+   - 미국 증시 3대 지수 동반 하락…엔비디아 약세 속 강세 보이는 '이곳' https://www.wikitree.co.kr/articles/1183601
+   - 엔비디아, 中수출 가능 저사양 AI칩 中 출하 중단 [굿모닝 마켓] https://biz.sbs.co.kr/article_hub/20000353045?division=NAVER
+8. **투자** (언론사 19곳)
+   - LG이노텍, 고부가 기판으로 체질 전환..국내·베트남에 3조원 투자 https://kpenews.com/View.aspx?No=4360361
+   - [뉴욕증시] 오라클 급등에도 3대 지수 하락…AI 투자·소비 불안 확산 https://www.shinailbo.co.kr/news/articleView.html?idxno=5095580
+   - AI 투자 붐이 물가 밀어 올린다…"미, 내년 추가 금리 인상 적절" https://zdnet.co.kr/view/?no=20261216082612
+9. **금리** (언론사 19곳)
+   - "산타랠리 이후가 관건…내년 초 달러·소비재· 금리 주목"<iM證> https://www.news2day.co.kr/article/20261216500035
+   - 고 금리 기조 속 금융 혜택 강화… '푸르지오 스타셀라49' 중도금 무이자... https://www.apnews.kr/news/articleView.html?idxno=3054191
+   - " 물가 잡기 전 금융사고 오면 연준 금리 인하할 것" https://www.tokenpost.kr/news/cryptocurrency/456023
+10. **비트코인** (언론사 13곳)
+   - 비트코인 급락세, 대부분 위험자산에 경고 신호될 것 https://news.einfomax.co.kr/news/articleView.html?idxno=4449800
+   - 업비트 "현재 수준 기술로는 비트코인 개인키 해독하는 것은 사실상 불... http://www.babytimes.co.kr/news/articleView.html?idxno=75049
+   - 업비트 "비트코인 개인키 해독, 현재 기술로 사실상 불가능" https://www.joongangenews.com/news/articleView.html?idxno=571384
 
 ## 신청 마감 임박
 - 2026 연말정산 환급금 조회 기간·신청 방법 (마감 2026-12-31) https://www.bntnews.co.kr/article/view/bnt202612150248
@@ -49,33 +49,33 @@
 - 청주시, 생분해성 피복 필름 지원 사업 신청 접수 ⋯내년 1월 15일까지 (마감 2027-01-15) http://www.cctimes.kr/news/articleView.html?idxno=942312
 
 ## 최근 24시간 소식
-- “중국 여행 취소해야 하나”…학교까지 문 닫고 비행기 830여편 결항, ... (sedaily.com) https://www.sedaily.com/article/20127192?ref=naver
-- [보도참고] 식약처, K-푸드 수출 지원을 위한 '미국 식품첨가물 신청 가이드' 배포 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793938&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=
-- 식품안전담보사업, 중소 K-푸드 수출 경쟁력 높였다 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793937&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=
-- 소방 관련 법 위반 수사, 역량과 신뢰 함께 높인다. 소방특사경 수사 전문성 강화 대책 본격 추진 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793936&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=
-- 주한아세안대사단 초청 한반도 정세 간담회 개최 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793935&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=
-- 뉴욕 연은 총재 "인플레이션 너무 높아...내년 추가 긴축 가능성↑" (opinionnews.co.kr) http://www.opinionnews.co.kr/news/articleView.html?idxno=148415
-- [대한항공, 더 큰 하늘로/③끝]38년 유산 이어 새 항로로…고객·직원이... (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=121518
-- 커지는 미국 물가상승 우려…엔비디아 '또' 52주 최저가[뉴스새벽배송] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01866326645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 신한카드, 쿠팡·유튜브부터 챗GPT·클로드까지…연말 디지털·AI 구독 캐... (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065567961245449
-- 창원시, CTX-진해선 국가 계획 반영 후속 행보···사비선 철거 공약 이... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2504799
-- 힐스테이트, 12월 아파트 브랜드평판 빅데이터 1위…롯데캐슬 2위·래미... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612160758361274d0a8833aad_23
-- 국제 금값, 저가 매수세에 상승⋯금 선물 1.31%↑ (etoday.co.kr) https://www.etoday.co.kr/news/view/2661374
-- [증시키워드] 반도체 약세…레인보우로보틱스·안랩 등 로봇·보안주 급... (etoday.co.kr) https://www.etoday.co.kr/news/view/2661373
-- [AI MY 증시전망] 코스피 , 美 긴축 우려에 하락 출발 전망 (newspim.com) https://www.newspim.com/news/view/20261216000086
-- 신한투자證 "고려아연, 4분기 실적 부진에도 3월 주총 모멘텀 주목" (etoday.co.kr) https://www.etoday.co.kr/news/view/2661375
-- [오늘의 운세] 2026년 12월 16일 수요일 띠별 운세… 소띠 '대길' 말띠·... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3087145
-- “한국 지방도시 무너진다” 외국인 영상 속 광주 상권 ‘민낯’ (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1797375600806395006
-- [마켓뷰] 긴축 우려·AI투자 경계감 지속…'5천피' 지켜낼까 (yna.co.kr) https://www.yna.co.kr/view/AKR20261216024600008?input=1195m
-- 하루 새 22원 뛴 환율…외국인 매도에 상승 압력 여전[외환브리핑] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01846646645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 생활비에 등록금까지…겨울방학 알바 구직 학생 29.8% “일자리 두 개 이... (gosiweek.com) https://www.gosiweek.com/article/1065567819889446
-- [해외실적 딥다이브] [우리은행] 美서 성과 낸 기업금융, 유럽으로 확대 (dealsitetv.com) https://news.dealsitetv.com/articles/179844
-- 힐스테이트, 아파트 브랜드평판 2026년 12월...1위 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=20261216080251371146a9e4dd7f_30
-- '소득 크레바스'는 소득 공백기, '올인클루시브'는 모두 포함…쉬운 우... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121608054301056
-- [오늘의 투자전략] 엔비디아 악재·긴축 경계…" 코스피 저가 매수 유입... (etoday.co.kr) https://www.etoday.co.kr/news/view/2661370
-- [3분증시] 뉴욕증시, 긴축우려에 하락…엔비디아 '반토막' (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261216080301GQv
-- <김삼기의 시사펀치> 한국은 정년 연장, 프랑스는 왜 반대했나 (ilyosisa.co.kr) https://www.ilyosisa.co.kr/news/article.html?no=259625
-- 고 물가 에 '생활비 카드' 뜬다…카드업계, '맞춤형 혜택' 통해 고객 유치... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231226
-- 지노믹트리 급여 도전…넥스아이·ABL바이오 기술수출 기대감[바이오맥... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01813846645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 청년 생애 첫 국민연금 보험료 지원(18세) (korea.kr) https://www.korea.kr/multi/visualNewsView.do?newsId=148978038&call_from=naver_news
-- [르포]"모교의 추락, 더 이상은 안돼"...두산그룹에 경고장 날린 중앙대... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231242
+- 시민이 뽑는'2026 의왕시 10대 뉴스'…23일까지 온라인 투표 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2504868
+- [칼럼] 염증성장질환 앓는 아이 스테로이드, 꼭 써야 하나요? (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60391
+- 가장 예후 나쁜 'BRAF 양성 대장암', 치료 성적 올릴 수 있는데‥ (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60386
+- 자산 1조원 이상 중·대형 저축은행, 지방 기업 대출 한도 120억→150억원... (chosun.com) https://www.chosun.com/economy/economy_general/2026/12/16/L3GJASGRIFABVPQWCD63CRBJ74/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 울산시, 버스 노선개편 앞두고 3개 지역 순회 주민설명회 (news1.kr) https://www.news1.kr/local/ulsan/6388307
+- [포커스] 은행주 덮친 신용위험 공포…호실적에도 매도 이어진 이유는? (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761000
+- 가계부채 80% 눈앞에…금융당국, SSyRB 발동 기준 재검토 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449803
+- [속보] 코스피 , 2.5% 급락...4880선 출발 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261216500049
+- 카카오페이 주가 3거래일째 상승 이유는? 메타 AI 결제 제휴에 쏠린 눈 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16301957
+- ‘원주 구자열 2위 vs 강릉 김중남 3위’...K-브랜드지수 강원도 지자체... (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065571170251986
+- 조용호 오산시장 “ GTX -C 오산 연장, 국비 지원·신속 추진해야” (kyeonggi.com) https://www.kyeonggi.com/article/20261215580437
+- 코스피 , 미 금리인상 우려에 장 초반 2.6%↓…코스닥도 1% 하락 (hankyung.com) https://www.hankyung.com/article/2026121626766
+- [속보] 코스피 , 2%대 하락 출발…다시 '5천피' 아래로 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6622423?utm_source=naver&utm_medium=article&utm_campaign=20261216090623
+- 코스피 , 장초반 2.68% 하락한 4875.73…코스닥 1.62%↓(2보) (news1.kr) https://www.news1.kr/finance/market-exr/6388313
+- 코스피 , 2.5%(126.73포인트) 내린 4883.31 출발 (tf.co.kr) https://news.tf.co.kr/read/economy/2401571.htm
+- [속보] 코스피 , 2.53% 내린 4883.31 출발 (chosun.com) https://www.chosun.com/economy/money/2026/12/16/4NLU46HQH5ASRLGOWOQ2B2XO7I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 서울 매매 · 전세 식어도 월세는 '뜀박질'…순수 월세가 상승 주도 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449801
+- 비트코인 급락세, 대부분 위험자산에 경고 신호될 것 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449800
+- 2027년 韓 수출, 2년 연속 1조 달러 달성 기대 (snmnews.com) http://www.snmnews.com/news/articleView.html?idxno=578797
+- "산타랠리 이후가 관건…내년 초 달러·소비재· 금리 주목"<iM證> (news2day.co.kr) https://www.news2day.co.kr/article/20261216500035
+- 민주당 지도부, 내란 판결·대법원장 탄핵·민생 법안 현안 입장 표명 (breaknews.com) http://www.breaknews.com/1260544
+- [속보] 코스피 , 126.73포인트 내린 4883.31 출발 (todaykorea.co.kr) https://www.todaykorea.co.kr/news/articleView.html?idxno=410402
+- [속보] 코스피 , 2%대 하락 출발…'5천피' 아래로 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008895084&plink=ORI&cooper=NAVER
+- 코스피 2.53% 급락 출발…삼성전자·SK하이닉스 시총 상위주 일제히 파란... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3783360
+- 코스피 4883.31 출발…시총 상위주 일제히 약세 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183621
+- 분양가 대비 공간 효율성 높은 '서비스 면적', 주택 선택 기준 될까? (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761003
+- "분양가는 같은데 공간은 더 넓게"…서비스 면적 특화설계 눈길 (fnnews.com) https://www.fnnews.com/news/202612160834158769
+- 업비트 "현재 수준 기술로는 비트코인 개인키 해독하는 것은 사실상 불... (babytimes.co.kr) http://www.babytimes.co.kr/news/articleView.html?idxno=75049
+- '아메리카 쇼크' 美 중산층 몰락…피 팔고 차에서 잠드는 사람들 (enews.imbc.com) http://enews.imbc.com/News/RetrieveNewsInfo/528254
+- 코스피 , 장 초반 3% 가까이 하락…이틀 연속 4900선 밑돌아 (newsis.com) https://www.newsis.com/view/NISX20261216_0003910777

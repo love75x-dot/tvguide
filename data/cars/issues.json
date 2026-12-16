@@ -1,46 +1,124 @@
 {
- "updated": "2026-12-16T08:10:43.621032+09:00",
+ "updated": "2026-12-16T09:10:38.047146+09:00",
  "car": [
   {
    "name": "자율주행",
-   "count": 48,
+   "count": 49,
    "items": [
     {
-     "title": "[포토] 국내 최초 '운전석 비운 자율주행 택시'",
-     "link": "https://www.jasm.co.kr/news/view/328336/?sc=Naver",
-     "t": "2026-12-16T08:02:00+09:00",
-     "by": "jasm.co.kr"
+     "title": "테슬라 자율주행, 유럽 뚫었다…현대차 '판매량 압박’ 현실화",
+     "link": "https://www.asiatime.co.kr/article/20261216500054",
+     "t": "2026-12-16T09:06:00+09:00",
+     "by": "asiatime.co.kr"
     },
     {
-     "title": "테슬라, EU 27개국서 자율주행 승인",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612160045",
-     "t": "2026-12-16T07:48:00+09:00",
-     "by": "bntnews.co.kr"
+     "title": "EU, ‘테슬라 자율주행’ 27개국 전역 허용…내년부터 달린다",
+     "link": "https://www.dt.co.kr/article/12100858?ref=naver",
+     "t": "2026-12-16T08:52:00+09:00",
+     "by": "dt.co.kr"
     },
     {
-     "title": "오토노머스에이투지, 카메라 기반 자율주행 AI 개발…라이다 의존도 낮...",
-     "link": "https://www.news2day.co.kr/article/20261215500250",
-     "t": "2026-12-16T07:44:00+09:00",
-     "by": "news2day.co.kr"
+     "title": "유럽 자율주행 시장 공략 날개 단 테슬라 ...EU, FSD 27개국 전역 허용",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=207661",
+     "t": "2026-12-16T08:38:00+09:00",
+     "by": "livebiz.today"
     },
     {
-     "title": "핸들에서 손 놔도 돼…테슬라 ' 자율주행 ' EU 전역에서 허용",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005984856",
-     "t": "2026-12-16T07:44:00+09:00",
-     "by": "mbnmoney.mbn.co.kr"
+     "title": "[단독] 현대차, 자율주행 차량 주행평가 재도전에선 성공…적합 판정 받...",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740029&ref=A",
+     "t": "2026-12-16T08:37:00+09:00",
+     "by": "kbs.co.kr"
     },
     {
-     "title": "운전자 없는 ' 자율주행 택시'…'레벨4' 서울서 첫 운행",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894761&plink=ORI&cooper=NAVER",
-     "t": "2026-12-16T07:43:00+09:00",
-     "by": "sbs.co.kr"
+     "title": "[현장] 현대차 '더 뉴 싼타페' 하이브리드 승부…EV·자율주행은 숙제",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124125",
+     "t": "2026-12-16T08:30:00+09:00",
+     "by": "4th.kr"
+    }
+   ]
+  },
+  {
+   "name": "싼타페",
+   "count": 49,
+   "items": [
+    {
+     "title": "말 많았던 디자인 이슈 그 이상을 쏟아부은 현대차 '더 뉴 싼타페'",
+     "link": "http://www.osen.co.kr/article/G1112923977",
+     "t": "2026-12-16T09:09:00+09:00",
+     "by": "osen.co.kr"
+    },
+    {
+     "title": "현대 차 '더 뉴 싼타페' 공개…3년 만의 부분변경, 하이브리드도 바꿨다",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5072847",
+     "t": "2026-12-16T09:08:00+09:00",
+     "by": "newsinside.kr"
+    },
+    {
+     "title": "현대 차, '더 뉴 싼타페' 공개…차세대 하이브리드 탑재",
+     "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315438",
+     "t": "2026-12-16T09:04:00+09:00",
+     "by": "fetv.co.kr"
+    },
+    {
+     "title": "현대자동차 , '더 뉴 싼타페' 최초 공개",
+     "link": "https://www.news1.kr/photos/8265631",
+     "t": "2026-12-16T09:03:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "현대 차, '더 뉴 싼타페' 최초 공개",
+     "link": "https://www.news1.kr/photos/8265632",
+     "t": "2026-12-16T09:03:00+09:00",
+     "by": "news1.kr"
+    }
+   ]
+  },
+  {
+   "name": "현대차",
+   "count": 46,
+   "items": [
+    {
+     "title": "말 많았던 디자인 이슈 그 이상을 쏟아부은 현대차 '더 뉴 싼타페'",
+     "link": "http://www.osen.co.kr/article/G1112923977",
+     "t": "2026-12-16T09:09:00+09:00",
+     "by": "osen.co.kr"
+    },
+    {
+     "title": "테슬라 자율주행, 유럽 뚫었다…현대차 '판매량 압박’ 현실화",
+     "link": "https://www.asiatime.co.kr/article/20261216500054",
+     "t": "2026-12-16T09:06:00+09:00",
+     "by": "asiatime.co.kr"
+    },
+    {
+     "title": "현대차 '더 뉴 싼타페' 공개…시동 꺼도 차 안에서 일하고 쉰다",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307187",
+     "t": "2026-12-16T09:02:00+09:00",
+     "by": "newsquest.co.kr"
+    },
+    {
+     "title": "[현장] 얼굴부터 심장까지 '싹' 바꿨다…현대차 '더 뉴 싼타페'의 대변...",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91451",
+     "t": "2026-12-16T08:58:00+09:00",
+     "by": "industrynews.co.kr"
+    },
+    {
+     "title": "H-엣지 라이팅에 '스테이 모드'까지…현대차, 더 뉴 싼타페 첫 공개",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=732129",
+     "t": "2026-12-16T08:56:00+09:00",
+     "by": "cstimes.com"
     }
    ]
   },
   {
    "name": "투자",
-   "count": 37,
+   "count": 28,
    "items": [
+    {
+     "title": "LG이노텍, 국내·베트남서 반도체 기판에 3조원 투자…역대최대 규모",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9624",
+     "t": "2026-12-16T09:08:00+09:00",
+     "by": "moneystorm.kr"
+    },
     {
      "title": "현대차, 피지컬 인공지능 투자..무뇨스 \"2030년 신차 100종 이상\" 출시 예...",
      "link": "https://kpenews.com/View.aspx?No=4360260",
@@ -64,127 +142,61 @@
      "link": "https://www.hani.co.kr/arti/international/america/1292205.html",
      "t": "2026-12-16T07:08:00+09:00",
      "by": "hani.co.kr"
-    },
-    {
-     "title": "[2026 아듀] 美 관세 에 뒤집힌 車 생산 지도… 생존 위한 투자, 수익성은...",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003410",
-     "t": "2026-12-16T06:30:00+09:00",
-     "by": "it.chosun.com"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 33,
+   "count": 27,
    "items": [
     {
-     "title": "영국 정부, 2030년 전기차 의무 판매 목표 80%서 53%로 낮추는 속도 조절...",
-     "link": "https://www.g-enews.com/view.php?ud=2026121607451038172bd56fbc3c_1",
-     "t": "2026-12-16T07:50:00+09:00",
-     "by": "g-enews.com"
+     "title": "현대차그룹, 전기차 충전 서비스 'E-pit' 통합…충전기 25만기로 늘린다",
+     "link": "https://www.dailian.co.kr/news/view/1727861/?sc=Naver",
+     "t": "2026-12-16T09:09:00+09:00",
+     "by": "dailian.co.kr"
     },
     {
-     "title": "국산 전기차 점유율 49% 하락…현대차·기아 세액공제 앞세워 가격 인하...",
-     "link": "https://www.g-enews.com/view.php?ud=2026121606584217012bd56fbc3c_1",
-     "t": "2026-12-16T07:12:00+09:00",
-     "by": "g-enews.com"
+     "title": "현대 차그룹, 2035년까지 전기차 충전기 25만기 깐다",
+     "link": "http://autotimes.co.kr/detail.php?number=690405&thread=27",
+     "t": "2026-12-16T09:02:00+09:00",
+     "by": "autotimes.co.kr"
     },
     {
-     "title": "‘메이드 인 유럽’ 우대서 韓 전기차 ·배터리 빠지나",
-     "link": "https://www.segye.com/newsView/20261215519018?OutUrl=naver",
-     "t": "2026-12-16T06:05:00+09:00",
-     "by": "segye.com"
+     "title": "김정관 장관 \"한국차, 중국산 부품 비중 미미⋯전기차는 복잡한 공급망...",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603055",
+     "t": "2026-12-16T09:00:00+09:00",
+     "by": "autodaily.co.kr"
     },
     {
-     "title": "中 전기차에 밀린 GM·포드…韓·中 업체 손잡고 저가 배터리 개발 승부...",
-     "link": "https://www.sedaily.com/article/20127000?ref=naver",
-     "t": "2026-12-16T06:00:00+09:00",
-     "by": "sedaily.com"
+     "title": "전기차 충전기 15배 늘리는 현대 차그룹…2035년까지 25만기 구축",
+     "link": "https://www.fnnews.com/news/202612160852415954",
+     "t": "2026-12-16T08:54:00+09:00",
+     "by": "fnnews.com"
     },
     {
-     "title": "﻿중고 전기차 배터리 '건강도 90%'는 누가 증명하나 ﻿[박지민의 중국...",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003301",
-     "t": "2026-12-16T06:00:00+09:00",
-     "by": "it.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "배터리",
-   "count": 25,
-   "items": [
-    {
-     "title": "한국앤컴퍼니, 美 슬레이트 오토 첫 12V 배터리 공급사 선정",
-     "link": "https://www.news2day.co.kr/article/20261215500292",
-     "t": "2026-12-16T07:56:00+09:00",
-     "by": "news2day.co.kr"
-    },
-    {
-     "title": "NH證 \"테슬라, 배터리 내재화 전략 변화…LG에너지솔루션·삼성SDI 수혜\"",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=144285",
-     "t": "2026-12-16T07:52:00+09:00",
-     "by": "popcornnews.net"
-    },
-    {
-     "title": "한기대·생기원, 배터리 화재 위험 낮추고 성능 높인 ‘젤 전해질’ 개...",
-     "link": "https://www.munhwa.com/article/11638986?ref=naver",
-     "t": "2026-12-16T07:16:00+09:00",
-     "by": "munhwa.com"
-    },
-    {
-     "title": "‘메이드 인 유럽’ 우대서 韓 전기차 ·배터리 빠지나",
-     "link": "https://www.segye.com/newsView/20261215519018?OutUrl=naver",
-     "t": "2026-12-16T06:05:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "中 전기차에 밀린 GM·포드…韓·中 업체 손잡고 저가 배터리 개발 승부...",
-     "link": "https://www.sedaily.com/article/20127000?ref=naver",
-     "t": "2026-12-16T06:00:00+09:00",
-     "by": "sedaily.com"
-    }
-   ]
-  },
-  {
-   "name": "현대차",
-   "count": 24,
-   "items": [
-    {
-     "title": "현대차, 피지컬 인공지능 투자..무뇨스 \"2030년 신차 100종 이상\" 출시 예...",
-     "link": "https://kpenews.com/View.aspx?No=4360260",
-     "t": "2026-12-16T07:56:00+09:00",
-     "by": "kpenews.com"
-    },
-    {
-     "title": "국산 전기차 점유율 49% 하락…현대차·기아 세액공제 앞세워 가격 인하...",
-     "link": "https://www.g-enews.com/view.php?ud=2026121606584217012bd56fbc3c_1",
-     "t": "2026-12-16T07:12:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "현대차 로보택시는 무인인데 내 차는 왜 손 못 떼나…레벨 4와 레벨 2 차...",
-     "link": "https://www.g-enews.com/view.php?ud=2026121606263384072bd56fbc3c_1",
-     "t": "2026-12-16T06:32:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "GM·현대차 공동 플랫폼 개발 중단, 빈자리 노리는 중국 SAIC",
-     "link": "https://www.g-enews.com/view.php?ud=2026121606041018882bd56fbc3c_1",
-     "t": "2026-12-16T06:08:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "[퀄컴 날개 펴다 中] 아두이노로 문턱 낮추고 현대차·TYM과 양산 길 열...",
-     "link": "https://www.ddaily.co.kr/page/view/2026121416400167732",
-     "t": "2026-12-16T06:00:00+09:00",
-     "by": "ddaily.co.kr"
+     "title": "현대 차그룹, 전기차 충전기 15배 늘린다…2035년까지 25만기",
+     "link": "https://zdnet.co.kr/view/?no=20261216084940",
+     "t": "2026-12-16T08:50:00+09:00",
+     "by": "zdnet.co.kr"
     }
    ]
   },
   {
    "name": "요구 타당성",
-   "count": 11,
+   "count": 13,
    "items": [
+    {
+     "title": "김정관, 美 76억달러 추가 투자금 요구 타당성 검토… 관세 15% 유지 전망",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=157138",
+     "t": "2026-12-16T09:08:00+09:00",
+     "by": "ziksir.com"
+    },
+    {
+     "title": "김정관 산업장관 \"美 76억불 추가 투자금 납입 요구, 타당성 논의할 것...",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209794",
+     "t": "2026-12-16T08:42:00+09:00",
+     "by": "tfmedia.co.kr"
+    },
     {
      "title": "방미 김정관 “미 76억 달러 추가 투자금 납입 요구, 타당성 논의할 것...",
      "link": "https://www.khan.co.kr/article/202612160440001",
@@ -202,18 +214,6 @@
      "link": "https://www.newspim.com/news/view/20261216000040",
      "t": "2026-12-16T03:11:00+09:00",
      "by": "newspim.com"
-    },
-    {
-     "title": "김정관 장관 방미, 76억 달러 추가 투자 요구에 \"타당성 따져볼 것\"",
-     "link": "https://www.hankookilbo.com/news/article/A2026121602090003139?did=NA",
-     "t": "2026-12-16T02:16:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "김정관, 美 76억불 추가 투자금 요구에 \"타당성 있는지 논의\"",
-     "link": "https://www.nocutnews.co.kr/news/6622388?utm_source=naver&utm_medium=article&utm_campaign=20261216020019",
-     "t": "2026-12-16T02:01:00+09:00",
-     "by": "nocutnews.co.kr"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:58:19.744284+09:00",
+ "updated": "2026-12-16T17:09:48.482263+09:00",
  "topics": [
   {
    "name": "독감",
@@ -89,7 +89,7 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 36,
+   "count": 35,
    "angles": [
     "부작용",
     "먹는 법",
@@ -576,6 +576,48 @@
    ]
   },
   {
+   "name": "견과류",
+   "kind": "식품·제철",
+   "count": 6,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "견과류 먹으면 장내 미생물 달라진다…당뇨병 위험도↓",
+     "link": "https://www.segye.com/newsView/20261216509863?OutUrl=naver",
+     "t": "2026-12-16T17:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "견과류 먹으면 당뇨병 위험 낮아진다… \"땅콩은 연관성 없다?\"",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71506",
+     "t": "2026-12-16T16:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "\"견과류 먹으면 당뇨병 위험 낮아져…장내 세균 구성도 변화\"",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353088?division=NAVER",
+     "t": "2026-12-16T10:19:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
+    {
+     "title": "\"견과류 먹으면 장내 세균 달라진다...당뇨병 위험도 낮아\"",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612160952480393",
+     "t": "2026-12-16T09:52:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "[건강포커스] \"견과류 먹으면 장내 세균 달라진다…당뇨병 위험도 낮아...",
+     "link": "https://www.yna.co.kr/view/AKR20261215186700009?input=1195m",
+     "t": "2026-12-16T09:17:00+09:00",
+     "by": "yna.co.kr"
+    }
+   ]
+  },
+  {
    "name": "노로바이러스",
    "kind": "질환·증상",
    "count": 6,
@@ -653,48 +695,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401808.html",
      "t": "2026-12-14T16:01:00+09:00",
      "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "견과류",
-   "kind": "식품·제철",
-   "count": 5,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "견과류 먹으면 당뇨병 위험 낮아진다… \"땅콩은 연관성 없다?\"",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71506",
-     "t": "2026-12-16T16:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "\"견과류 먹으면 당뇨병 위험 낮아져…장내 세균 구성도 변화\"",
-     "link": "https://biz.sbs.co.kr/article_hub/20000353088?division=NAVER",
-     "t": "2026-12-16T10:19:00+09:00",
-     "by": "biz.sbs.co.kr"
-    },
-    {
-     "title": "\"견과류 먹으면 장내 세균 달라진다...당뇨병 위험도 낮아\"",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612160952480393",
-     "t": "2026-12-16T09:52:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "[건강포커스] \"견과류 먹으면 장내 세균 달라진다…당뇨병 위험도 낮아...",
-     "link": "https://www.yna.co.kr/view/AKR20261215186700009?input=1195m",
-     "t": "2026-12-16T09:17:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "요로결석 예방 , 시금치·견과류도 줄여야 할까",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=421963",
-     "t": "2026-12-14T11:52:00+09:00",
-     "by": "vegannews.co.kr"
     }
    ]
   },

@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-16 16:58 (한국 시간)
+갱신: 2026-12-16 17:09 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 314건) · 많이 다룬 방향: 주의
-- **난방** (계절 살림, 기사 99건) · 많이 다룬 방향: 절약, 주의, 추천
+- **난방** (계절 살림, 기사 102건) · 많이 다룬 방향: 절약, 주의, 추천
 - **전기요금** (생활비·절약, 기사 31건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 24건)
 - **동파** (계절 살림, 기사 9건) · 많이 다룬 방향: 주의, 절약
@@ -33,7 +33,13 @@
 - 할인행사: 블프(~2026-12-24), 십일절
 
 ## 최근 리빙 소식
+- [건강 꿀팁 ] 코막힘 '스프레이' 계속 쓰지 마세요, 밤잠 설치면 진료가 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183837
+- 시몬스, 이천 난방 취약계층에 연탄 1000장…임직원 나눔 동참 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202612161707027157de3f0aa1be_7
+- 삼성전자 한 지붕 두 살림 …반도체는 초호황, 완제품 임원은 연봉 동결 (inews24.com) http://www.inews24.com/view/2038161
+- 어머니가 요즘도 김장 300포기 하는 이유 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294566&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+- 인천신용보증재단, 겨울철 난방 취약가구 사랑의 연탄봉사 (incheonin.com) http://www.incheonin.com/news/articleView.html?idxno=123093
 - 시몬스, 이천 난방 취약계층에 연탄 1000장 전달…'따뜻한' 지역 상생 (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103345
+- 시몬스, 이천 난방 지역 이웃에 연탄 1000장 전달…'따뜻한' 지역 상생 (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103345
 - [재계 투데이] 삼성전자, 美 메리티지 홈즈에 가전 독점 공급 外 (dealsitetv.com) https://news.dealsitetv.com/articles/180115
 - 에너지공단, '찾아가는 에너지복지'… 겨울철 취약계층 지원 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1028728
 - 한수원, 에너지 취약계층 230가구 'e-안심하우스' 준공 (businesskorea.co.kr) https://www.businesskorea.co.kr/news/articleView.html?idxno=283928
@@ -47,9 +53,3 @@
 - [ESG] 영풍 석포제련소, 난방 취약계층에 연탄 1만5000장 지원 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=571514
 - SGC에너지, 군산·서천 학생 74명에 장학금 6,850만원 전달 (jeollailbo.com) http://www.jeollailbo.com/news/articleView.html?idxno=820021
 - 한전KDN, 지역아동센터 24곳 난방비 지원…청년 자립 돕는다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514857
-- 경남도, 과수단지 전기요금 개선 건의…“양곡 생산시설 수준으로” (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/2026/12/16/20261216500238?wlog_tag3=naver
-- [거래소 기관] 삼성전자·삼성 전기 집중 매수…SK하이닉스 NAVER는 팔았다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514854
-- 스웨덴 생활용품 시장, 1인 가구와 미니멀 라이프스타일 공략해야 (dream.kotra.or.kr) http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=180&CONTENTS_NO=1&bbsGbn=243&bbsSn=243&pNttSn=245660
-- 영풍 석포제련소, 난방 취약계층에 연탄 1만5000장 지원 (g-enews.com) https://www.g-enews.com/view.php?ud=202612161606344492112616b072_1
-- 한국P&G, 임직원 가족과 함께한 연탄 배달…달터마을 집집마다 온기 나... (hankyung.com) https://www.hankyung.com/article/2026121627571
-- 세븐일레븐, 경영주 자발적 기부 이어져...쪽방촌 어르신 생활 지원 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=142436

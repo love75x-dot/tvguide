@@ -1,16 +1,14 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-16 16:58 (한국 시간)
+갱신: 2026-12-16 17:09 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 'NEON' 챌린지 대박났는데…제이블랙, 저작권료에 아쉬움 "안무비만 ... (기사 4건) https://news.nate.com/view/20261215n36134
 - [속보] 이상민, 이혜영 '40억 대신 갚아' 발언에 강력 부인…"70억 나 ... (기사 27건) https://news.nate.com/view/20261215n19939
 - 제이블랙, 이국적 외모에 국적 의심 "혼혈 아냐, 父 피부 어둡다"(동상... (기사 3건) https://news.nate.com/view/20261215n36237
-- 빠니보틀, 여친과 신혼여행 크루즈 떠나더니 "내후년에 결혼"(인생84) (기사 3건) https://news.nate.com/view/20261215n33899
 - 공유, 장도연에 은밀히 다가가 번호 요청…"더 예뻐졌다" 플러팅까지(살롱... (기사 3건) https://news.nate.com/view/20261215n32514
 - 베스티 다혜, 몸무게 '52.4kg' 공개…"너무 앙상해서 찌워" (다혜가다했다... (기사 4건) https://news.nate.com/view/20261215n36436
 - 31기 옥순, 마운자로 부작용에도 다이어트 대성공…프로필 사진 공개에 '연... (기사 2건) https://news.nate.com/view/20261215n16429
 - "둘이 왜 10년 만나고 결혼했는지 알겠다"…하정우♥차정원, 답례품 문구에... (기사 6건) https://news.nate.com/view/20261215n10982
 - 아이유♥허남준 돌발 키스, 그걸 지켜보는 이동진 평론가…'이왜진?'(... (기사 2건) https://news.nate.com/view/20261216n01829
-- '♥박성광과 이혼설 부인' 이솔이, 새벽에 또 의미심장 "탄탄한 가정 이루... (기사 1건) https://news.nate.com/view/20261216n02246
 - "'정관수술했다'며 강간, 생각 회로 멈췄다"…'전 서울대 교수' 국악계... (기사 1건) https://news.nate.com/view/20261216n02334
 - [단독]MBC, '코미디 3대장'에 예능 통째로 맡겼다…곽범·김원훈·이... (기사 1건) https://news.nate.com/view/20261216n04766
 - '1억 결혼식' 했던 서인영, ♥재혼은 다르다…"축가 생략·드레스 비즈... (기사 1건) https://news.nate.com/view/20261216n08942
@@ -21,21 +19,28 @@
 - 날씬했던 배윤정, 방심했다가 67kg 돌파…뱃살이 임신한 줄 알았네 '깜짝'... (기사 1건) https://news.nate.com/view/20261216n11152
 - "건강 괜찮나"…김건모, 6년 침묵 끝 드러난 얼굴→몰라보게 야윈 근황... (기사 3건) https://news.nate.com/view/20261216n13184
 - 김희애 또 난리 났다…시청률 '61.1%' 저력→23세 연하 男과 후끈 로맨스 ... (기사 1건) https://news.nate.com/view/20261216n17118
+- "한국 ♥하는 로다주 입니다"…'마블민국' 국민에 직접 전한 인사 (기사 2건) https://news.nate.com/view/20261216n17087
+- '말자할매' 김영희, 결혼 전 뼈말라 비주얼 소환…"옷은 그대로인데 내 몸... (기사 1건) https://news.nate.com/view/20261216n10664
 
 ## 최근 연예 기사
+- 임실군 웹예능 ‘수상한 공무원’ 누적 조회수 200만뷰 돌파…배우 박량우에 감사패 전달 (프레시안) https://news.google.com/rss/articles/CBMia0FVX3lxTE9PLWdPV1dfZzJ2YkNoVWpoY3ZYMzROVnVheTdDM2RKMWZQNGo2UzctdHRGZENEM1BRNTY4MG5wVTZMT2xpYk03dkQ2M0tfdmJ2ZzZOSUJxcGtFTVY2RmR0UUpkU004SS1mLU5J?oc=5
+- 日 국대 외야수, '9살 연상' 前 AKB48 아이돌과 깜짝 결혼 발표!…NPB 아이돌 결혼 대열 합류 (www.xportsnews.com) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fQWNrNG5ZYXZwempWd1pOd1JkSTF6RU8xNzgweF80U1NQaWl1MGM4SUllaU12Vk1VOXlvMEpDdm5WS2FmNTJpemxfb1ZaNUREWDFVMg?oc=5
+- 임실군 웹예능 '수상한 공무원' 200만뷰 돌파…배우 박량우에 감사패 (더파워) https://news.google.com/rss/articles/CBMifkFVX3lxTFBmMkFkSjNPOHkzX3E5d2FtNG4xWEs2cUJBbXQxTG5BUHZoQU1YTjdnUndSeEQySUowQUxrT3d0aEEtTGxMb1Buc3NQb2htN0lyV29CSk5WVkN3eHRlSDV1QzRvdi1SZDJZTHR3ekxLbGZYcTVvOUJILUM5QVJJQQ?oc=5
+- 러블리즈 출신 진, 결혼 2주 됐는데…남편 없이 독수공방 “얼굴 공개 NO” (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZQjA1Y2NHUG5ZR2pjQ3ZIVU83Y0ZlRWZhbzRaVXNpSVl0d0ZLQm5QQlV5eVZpOXVtaGdmRmVzdWNHbXVZdkhVZEV0LXlSRDFBaGV2eFNqbW9IUERtVlBhM1Bmc0Fkc0FSN2VGUXhwam1HN1U5SHg5S3VEaw?oc=5
 - [포토] 강예슬, 예쁜 미모 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pcHFOcmp6b0JIWmhGQ2E5YXVLMWFKcnZQT1RqQ29GX05ESndQd1FiM2E0REtPb2ROX2lNQ1FUSUNjNjJ2bTdSMjljNEJacmY3T3JGdXE2RHhZLUE?oc=5
 - 드라마 흥행에 원작도 인기…카카오엔터 웹툰 ‘기프트’ 매출 27배 뛰어 (Chosunbiz) https://news.google.com/rss/articles/CBMiggFBVV95cUxPSUtaMHdCajZ6SGZrMEdZdzVSQnU2VnZJZ2tDSUR3eEg3SXhXdXpuUWo4Q014bW11YTZDNFpWX18weFJMSFJOOXZlS0kxREpFeEtFSW9Dci1oOTVNWkxxb0lmTmpaR2daMzBMM1l5cXVmWUZPRUdFRlNZcEdTYl9zcTJB0gGWAUFVX3lxTE00Z21BZFFkekJYUFEyRV9RTmp0d2ZFSDFldV9ycHFfQUJTelp6RkNzRnBrcEpFZ3huVzNZMVZGX29od0VSNDJzdGFaY3A0Z3Y4b0NWM2VzYUdrenVDbkcxTFAxU1Q1WlItbXFPN2JFNFROd3NRRnZ4dXVZcWNmQWVUUlBVU0l3TVFpdk5tSGpjS2RXQnNIZw?oc=5
+- ‘장나라 오빠’ 장성원, 운전 중 도로변 화재 발견…직접 진화 나서 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE84YkNXNGgwN1JKekduTmFHNTRuR2JoNTd0RVVBblBSUUwzLXFSOTljSFg4d05ETDZCa2FkSFdCN3BsLUpUNFBRVTV4c2wteWpMY3BFOXpJbGdidmNUNFpYMmktUlI3QQ?oc=5
 - 김윤석X김선호에…tvN ‘의원님이 보우하사’ 캐릭터 포스터 공개 (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE1ManFOTm5pZ1BDbTJ0Um50SkVLbkU2Z0pwUlk1eHFua2t2MWpwYXZJZ3hac3pGMU9vU1I1T243RDlqRE1aby01aUlGZEgteWFfVnMzWThJeF9CMWVDQlJEVllQUHJodkVYS1pQTHZB?oc=5
 - "익명에 숨은 XX들"…박은지, 악플러 법적 대응 예고 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBBT3JuR3cxWVNQNlVGTnlBS1BZTUZGMlM2S0RYb3ZGd1hnUmkyUVlaV2dvdVRFdFNJZENFR0dQN2VIMGlnclk3bkQxOFJ3eDFwVnJrYmRrOWp3ZjljblozQmJjMWdqNndPSGJ6QndGUldwMmlu?oc=5
 - 김종국, 박원 협업 '마음문' 발매...KJK Original Series 두번째 프로젝트 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LYWlzTFNTTU1NeS04OFlSaXhmakwyMlQ1VTBhb3ktWDh0MHhqNzk0Q0VGWF9HaE9fQzRBeTJWOGxac0JKMHdyNFRTSFRIMS1aU2VJSkhINUw3b21ocUhsMkYxckwydw?oc=5
 - 강타♥정유미, 7년째 열애에 결혼설만 두 번째…`칠현 마누라`는 아직? [MD이슈] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UM2VnMXJ6RUVYVUo2bk1CMC1iRW5QUXFjS20yVlhkMVNJOFQxd2hma1ZqanRCYXlnMEVEZVJremZCNHkyWmlXWmpudjBkNTYzdVJPNlRGaC0tMXlDYThMX3ZrZzUxdw?oc=5
+- 정유미, 왼손 약지 반지 ♥강타와 '커플링'이었다.."7년 열애, 결혼설 사실무근" [공식입장] (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxPWWU3T182dDNBVkZZal9rS1MxSjJGSXVCWUk5YnJJZGNLMWRBUXlLMUU1TkJyYVpOOUFSX250NUlMYS1FTWJWZ3BIa21ieC1rWDBoNC1fZWNXWUN6WG9zeVlTaDdnLVhYclZVLXRjdzUyNUNqQy04blNoU1I1OTZjQWR5RFVxNER4bmJ0eVI1T0JaTFXSAacBQVVfeXFMT1NSYlkteEk0Ri16MkFKUUhWMEh3aDlidzdzSTVQeGJmRlF1X2JkYWgzLU9Jd0IzSTdTU3c1SWpabDF0NnhMWFR0X0tZX29PX3FUT3AwUGhxYkE4N3Nnc3Ewb0dMZ2pFSEh1VG1leEtkM3NXc3VROTVkNXVqc3YtTDhhZE05YUV3c3lvQTJpUUhpUnJqdnZFbllkR29Bdl9tN2Znb3dfT3c?oc=5
 - 카카오페이지 웹툰 '기프트' 원작 드라마 인기에 매출 27배 급증 (아이뉴스24) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZeTFsLXdzZ0UwclRlLWRLU1N3RFFIbW9tdi1ZOUZwdmYtdjI5TXJqTHg5MW1Wc2tvai1ScHZIYjJiVENnNjFCRjNERQ?oc=5
 - 정유미, '7년 열애' 강타와 결혼설 부인…"구체적 계획 없어" (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DTmNtaGpuajRzcVhYVW9CWkhxRWlUaGpncUVWb0RZQUJZQnItbXI2YXY1WmJBeXRFaFlYRkdBdS1CbjZzY2RrRnFBYTRWR2oyalVKWmhMR2NkWjN60gFXQVVfeXFMUDRiZnRxa05fTlVZc1R5bWVWSXJmV29YRTZ0YXpyc0FwZ1VjcmV4T2dYSkYtbEdsQzZ3WDc5Mjh2WTVvb3JfRzNjTU90TXhvVHVhS2NjQVh3?oc=5
 - 젠데이아·로버트 패틴슨 주연 ‘더 드라마’, 넷플릭스 공개 (뉴스플릭스) https://news.google.com/rss/articles/CBMibEFVX3lxTE1oSHNmWnM1S1g3TjdjSGc1RElDSk1TQ1FuUXdSdFBEX0o4UWNWTUtZblpONmxLTzhWVkdSa3Z4MTdFVlg3VGYwdGtSd1NoUmhkNlhJZ2RGUXBnakw1NzJjQng1UU9ubnpWOEVkRQ?oc=5
 - 클로즈 유어 아이즈, '하이프 스테이지' 두 번째 이야기…숨겨둔 예능감 폭발 (entersia.net) https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jWEg2Sm9oUHF6UEdSdERmMnNZSGRycmJ5bS1VOGdULWNoa25pc3I3LVUzX1Y1TVNNcGR5TTB2M21lTzF3WktydU9OOTkxU3RiRERF?oc=5
 - 인민예술가 린 후에, 띠엔 록, 전국 항전 80주년 기념 연극 "하노이 사람" 출연 (Laodong.vn) https://news.google.com/rss/articles/CBMixAFBVV95cUxNbWludU96eXVsOXlHU1U5Q2ZZQjhZckNncXZMVWJzX2tUQ014STdSZzd1UXRGbkZDQlVoSG9ZUWRwRWlmR2JmUU1mZ2lDRFNOVHdKY21NRldXUzNTZDJSNU84S2IzQlVwc2tlVnNvUU1nVG13T1hwNlpzbjV1eHpraDVYUk9uYUF4a055YTdRTi10RF9GZmtuOXdOMlpmQi1ZTTZ5QzJDdmNzNzM1UEV0RXlZelZ3Zzl2OHBIVHFFUGdUTGZK?oc=5
 - “고환 이식까지 받았다” 전청조, “나 좀 사기꾼 같은데…” 실체 폭로[MD이슈] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3RjJPNFlOUGF4ek5nUTJpNzVSVTQtdmpxMXJpOWEwS0RFSG56VGxkU1BDXzFlUlVMWnBKMW9LZ1ZQU2dnR0g1emhqdjV4dXh0VFRJemFrTUU5V1RGbkI4c1hHcmlydw?oc=5
-- "7년 열애 결실 맺나"…정유미,왼손 약지 금반지 포착 (entersia.net) https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtX1pEb21EcFVSeDhiMG9IenJBU00wTjR5Q3QtZ1dzdDRScloyM3JWa1RsNUM0OUxLOFdKUXdfb2FBMUVwUDdkaEdhQUtRSnVjYnMw?oc=5
 - 곽튜브 "전현무 결혼 소식보다 좋은 게 어딨나"…결혼 공격 (전현무계획5) (Chosunbiz) https://news.google.com/rss/articles/CBMihAFBVV95cUxNV2lYNnk4a1JCS1JWT1d1bGJ5aVVzRHR2UzBoN1dvWDEyM21EU0QyQ2VCRjhoSUlJTlJNdWYwNUZSRnJ2bFJrTmI4XzAyM01KcFlVQk5GM1VTRG9RbjM3UkRfV2lJVFVPTnhETC1CS19ILTRlemNMUVJYei1iTjE4WnZpdlXSAZgBQVVfeXFMTk5IeVo4T3JKSVFkS2lSVzRLYld1ekt4cm95VllfRDNYYW5FdHdmRnBfbW1iMzl4VmREVExnYmpDUGZaaXpwRW1teGt6S20zVnltTzJ5bEx5dVRITTRHemdyYlBfOTdWZ3hOb204RndjWUtuUGl0cmZ1TWJHVHZFS1dZV2dxZFdlYW5mOGhoMlhWOWxvQXdybWI?oc=5
 - 류현진·이대호, 6년 만에 예능 동반 등판… 27일 '런닝맨' 뜬다 (저스트 이코노믹스) https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ieUo0TUtWM1ZqOVBrOUxYQzlmcVdHdHgwdXZabExCYllIei1lSEg1Y2liQUItcklDX2xXaFlHQXVFTmpoQl92QjB3aE14cmRPbGJZYXYtVFQ4MFVfaFZN?oc=5
 - 호아이 람의 아내(9살 연하)가 그의 '이상한' 발표에 대해 입장을 밝혔다. (Vietnam.vn) https://news.google.com/rss/articles/CBMijAFBVV95cUxPTkFrT0NYOEt2aXBGeFdqTkhQMm14dHZnYmRucjZuTUluekY5MUVBakJOOXNGaUVGeFdveDBNX1o0dWRMM1pkVUk0ME1fOG1rQ2xfUVJSS2NZaC01TFh4M0prVENnVWQ0NGZMMmNoTHR1TzZwTnA5LW5MRFVYUEtsT29Pb2tQa2VwTmNGUQ?oc=5
@@ -46,10 +51,5 @@
 - 가수 호아이 람은 자신보다 9살 어린 아내와의 이혼을 발표해 화제를 모았다. (Vietnam.vn) https://news.google.com/rss/articles/CBMipAFBVV95cUxNeWVNTVp6VHUwUmpyeGJxRjFWRHhjZzdzYU45WTg0clR1VnJpeGtqMHJDeUotUWtWeU45YXFia2VuWmVITEVySXhOSlhZVzZjaWlsYTJmblc4czJqaFlMSmRHNEdwWWs4dG1keWkwNWhHbkxybmV4bUdOQWEzR004QXVtUUt2OE1vT0NuQkFPa01EanAwQU5Sa3hQcVZ5V3hWNUxCVQ?oc=5
 - 걸그룹 출신 女가수, 연예계 뒷거래 의혹 제기…"기자에게 열애설 제보" [MHN:글로벌] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzV3RYczJiV0daNnVnUXZOYW9VUkIxcTUxQWNMQVh5eEpENWpjcm91ci1ld0VxQWd2LUctVE82U2l1eG1EQ29zZWxxLVdydXZ4eGdLSk5QNnZjS0ZiYVlvMlNaVQ?oc=5
 - 2026년 올해를 빛낸 예능방송인·코미디언 유재석 (푸른한국닷컴) https://news.google.com/rss/articles/CBMibkFVX3lxTE5Val9mOTdIa0gzSU9KMGJrTHB1QzY3X0tzdVRodFNoRzJDMVprMm9OclNBQWxfeUd1c25QaUtnbTVSVXk5MERIckFqVkptN24wWE5lcmo5eWFLMzU5Mkhwb2tuOE82S1hMZ0k4VFln?oc=5
+- 박규리, 급성 뇌출혈 후 근황…“14년 지나도 후유증 남아” (앳스타일) https://news.google.com/rss/articles/CBMia0FVX3lxTE5xYzFUeWJSay15QUpwRzItNnVsc1M0OVNoTVREa0tvWHRTWDVQMHgzeF9Qamh6eVlWSEpVSGlBdHc1cS0wN0hhdkpzVXFycUVoR0ZtVjJJR1FXMDNjTXBsM0Y1R1ZLcGlzb0c40gFuQVVfeXFMTmtCNTNoUXNaSDRjWE1MSVNmbzlYUDlpWGZqbWVkclc1d2NZb1IwSmJWWHhIZ1hNcllBNWMzcUtmN0piclAtaS1tSy1wSGZsWnN2XzBTUGhLMzV2d2VVY0dDVU1lMFNNVTl1dEt0cmc?oc=5
 - 장나라 "6살 연하 남편 불륜 드라마 'VIP' 촬영 감독…이상형에 부합" (뉴스1) https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uTjdTUS1xRjRwUDVNNGhYUUJFdm1Za2JHS1g1ckJFS1VTaHhTLUxNdFJMekZMR2RkZ2EyYzVfdmpPcDYwWWpYaDlCMW15NkFOMHRNRnRKNEdZVjU1akM4S2JCemQ?oc=5
-- 정유미, '7년 열애' 강타와 결혼설…"정해진 것 없어" (이데일리) https://news.google.com/rss/articles/CBMigAFBVV95cUxPT2NQVndTbGpCMUZVUDdMd2xjY24xWEMzNkVPZUs1VURyb2FldF9RQ0tyZlNGNHBqdk51c1ZCUWI3bkg4NWFBRXV4Tm5Tam5KZVc1ZHZaajRvMWxjRHZsenlEVVgzQU4yS2d5NEVHN2FxVUdKcl9pVlAxbFJBZFAzaw?oc=5
-- 성훈, 드라마 촬영 마지막 주 현장 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE1lUkxXQktXd3FWTDVxX2JTN1R3anJhaFlLSzAxUG5zNHEtcFFzVVlqN1YtQTBxbzk1SGpuUk96bm51MU1Zd1lxbUIwUHRMbDFPY1RlZ3VrRjFhYVpMeE93ejZzTUp5U2RfOTZ6eDN6TDNEQQ?oc=5
-- 오래 사랑받은 '런닝맨'과 새로운 예능 '비서진'…올해 시청자의 선택은 어디로 향할까 (m.animalplanet.co.kr) https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KSnhTT1dVNC1FTURGY280UHcwOXE3WEtMSDY2SWZpSUlwcnhNRW1NRmltZFdhbUZyT2tMQWVHaW5MUnBoZnFMdkxOS1poMnZ5b1M4RjEyNFJ4UjRmYU1R?oc=5
-- 정유미, ♥강타와 7년째 열애 중 ‘왼손 약지 반지’ 포착... 결혼설 확산에 소속사 입장까지 (인사이트) https://news.google.com/rss/articles/CBMiTkFVX3lxTE1FdEJaUDJRYXdsOTJfVUZIY1RRMGVMTTlkOU5CelV3TlN4N05pbW1ZWEJSZVpTU1BhTXlWaGlkczRBRDgzdzR4Tm5ldURaQQ?oc=5
-- [IS포커스] KBS 일일극의 반격… ‘엄마가 미쳤어요’, 시청률 11% 넘기고 연기대상 유력 후보로 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZZ3k4eW01dEdtREVEV2I4STZDUUtUU3lyYnpzVEcwdlg1bWJmRjZHU1NGY0NHTFRjWnFROHdaRFlHTkdkUDFwdlVHX015RWtqN2thOW9RdnBuTUE?oc=5
-- 야옹이 작가, SNS에 겨울 패션 공개…독보적 비주얼 눈길 (스페셜타임스) https://news.google.com/rss/articles/CBMickFVX3lxTFBIRXgyNEFEemswWWVfcWVoR255WHFkZk1uSFcyZ3BybUxPVzFucWxKSHlvUE9icDNGWnVSWmk5emIxUGdpaUE5aVhITWV6R1JRdXdtYVNzMlVfT05oeThxTmJCajduenlVWkFQTlBnQXhFQQ?oc=5

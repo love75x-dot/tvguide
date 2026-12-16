@@ -1,9 +1,9 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-16 16:58 (한국 시간)
+갱신: 2026-12-16 17:09 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 43건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **고혈압** (질환·증상, 기사 36건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
-- **혈당** (질환·증상, 기사 36건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
+- **혈당** (질환·증상, 기사 35건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **유방암** (질환·증상, 기사 20건) · 많이 다룬 방향: 부작용, 에 좋은
 - **치매** (질환·증상, 기사 18건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법, 효능
 - **감기** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 에 좋은
@@ -15,9 +15,16 @@
 - **당뇨** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
 - **유산균** (영양제, 기사 8건)
 - **대장암** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
-- **노로바이러스** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 에 좋은
+- **견과류** (식품·제철, 기사 6건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 
 ## 최근 24시간 건강 소식
+- 동아참메드, 의료시설 표면 소독 효능 인정…살생물제품 승인 획득 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202612161708015015de3f0aa1be_7
+- 베름, R&D연구·생산 부문 정부·유관기관 잇단 표창 수상…"포스트바이... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216642
+- 글로벌세아, 임직원 건강·문화·성장 챙긴다…상생경영 강화 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065599943894081
+- 견과류 먹으면 장내 미생물 달라진다…당뇨병 위험도↓ (segye.com) https://www.segye.com/newsView/20261216509863?OutUrl=naver
+- 좋은병원들, 겨울철 건강 캠페인 진행...한랭 질환 ·낙상 예방 앞장 (pennmike.com) https://www.pennmike.com/news/articleView.html?idxno=134564
+- 대웅, 혈당관리 플랫폼 '웰다' 기업 적용 성과…프로그램 완주율 96.8% (dailysmart.co.kr) http://www.dailysmart.co.kr/news/articleView.html?idxno=134237
+- 한인 대상‘겨울 건강세미나’ 열린다 (koreatimes.com) https://www.koreatimes.com/article/11635520?utm_source=naver
 - [ASH2026]혈우병 치료제 데네시미그 2.5년, 출혈률 낮게 유지되고 치료부... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46272
 - 비피도, 비피더스균 'BGN4' 활용 구취·잇몸 건강 조성물 국내 특허 등록 (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=759568
 - 최혜연 서구의원 "정신 질환 치료지원 예산 확대" 촉구 (dtnews24.com) http://www.dtnews24.com/news/articleView.html?idxno=818607
@@ -41,10 +48,3 @@
 - 비타민 C, 감기 예방은 어렵고 앓는 기간만 ‘소폭 단축’… 증상 시작 ... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601358.html
 - 세계가 인정한 韓 고혈압 관리…검체·영상검사 수가 인하에 ‘우려’ (medigatenews.com) https://www.medigatenews.com/news/2023156153
 - 고관표 교수 '마운자로' 당뇨병 환자에 급여 적용해야 (jejunews.com) http://www.jejunews.com/news/articleView.html?idxno=2229485
-- 심장판막 질환 , 증상 없어도 심장 기능 변화 살펴 치료 시기 판단해야 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612161624159055204ead0791_12
-- [전북 24시] 전북교육청, 피해교원 치료·회복 지원…비용 부담부터 회... (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=397749
-- 혈당 관리에 특히 좋다… 단백질 풍부해서 챙겨 먹으면 좋은 '의외의 콩... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183678
-- 당진환경 운동 연합 "송산2산단 AI 데이터센터 착공 규탄" (idjnews.kr) https://www.idjnews.kr/news/articleView.html?idxno=304676
-- 하이, 범불안장애 DTx '엥자이랙스' 시판 후 임상 결과 발표…"초기 치료... (medigatenews.com) https://www.medigatenews.com/news/1464813637
-- 내년 1월 19일 '서울시 당뇨병 학생 안전망 구축' 정책토론회 (public25.com) https://www.public25.com/news/articleView.html?idxno=60368
-- [매일건강] 추워도 안심 못 해…노로바이러스 주의보 (iusm.co.kr) https://www.iusm.co.kr/news/articleView.html?idxno=1071737

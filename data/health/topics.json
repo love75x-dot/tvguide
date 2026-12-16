@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:08:29.868982+09:00",
+ "updated": "2026-12-16T12:08:39.234911+09:00",
  "topics": [
   {
    "name": "독감",
@@ -46,7 +46,7 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 31,
+   "count": 32,
    "angles": [
     "부작용",
     "먹는 법",
@@ -54,6 +54,12 @@
     "효능"
    ],
    "items": [
+    {
+     "title": "조기 발병 알츠하이머병, '고혈압과 상관없다'",
+     "link": "http://www.whosaeng.com/176231",
+     "t": "2026-12-16T11:20:00+09:00",
+     "by": "whosaeng.com"
+    },
     {
      "title": "질병관리청, 고혈압·당뇨병 등록관리사업 개편 추진위 출범",
      "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145594",
@@ -77,19 +83,13 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=852090",
      "t": "2026-12-15T19:08:00+09:00",
      "by": "jemin.com"
-    },
-    {
-     "title": "소리 없이 진행되는 고혈압…겨울철 더 세심한 관리 필요",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424216",
-     "t": "2026-12-15T18:46:00+09:00",
-     "by": "medipana.com"
     }
    ]
   },
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 30,
+   "count": 29,
    "angles": [
     "에 좋은",
     "부작용",
@@ -132,11 +132,24 @@
   {
    "name": "유방암",
    "kind": "질환·증상",
-   "count": 17,
+   "count": 19,
    "angles": [
-    "부작용"
+    "부작용",
+    "에 좋은"
    ],
    "items": [
+    {
+     "title": "유방암이 뼈로 전이되면…'엑스지바'로 골격계 합병증 예방",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424287",
+     "t": "2026-12-16T11:50:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "유방암 치료 후 재발 피하기 위해 체중보다 중요한 것은",
+     "link": "https://www.hankookilbo.com/news/article/A2026121608040005448?did=NA",
+     "t": "2026-12-16T11:31:00+09:00",
+     "by": "hankookilbo.com"
+    },
     {
      "title": "유방암 치료 후 달라진 체성분…재발·사망 위험의 단서",
      "link": "https://www.medipana.com/news/articleView.html?idxno=424202",
@@ -154,18 +167,6 @@
      "link": "https://www.newsis.com/view/NISX20261215_0003909898",
      "t": "2026-12-15T16:12:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "유방암 치료 후 체지방 대비 근육량 줄면⋯재발 또는 사망 위험 68% 높아",
-     "link": "https://kormedi.com/?p=2924881",
-     "t": "2026-12-15T14:54:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "유방암 치료 후 ‘체중계 숫자’의 함정…예후 가르는 진짜 열쇠는 ‘체...",
-     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/15/20261215500105?wlog_tag3=naver",
-     "t": "2026-12-15T14:35:00+09:00",
-     "by": "seoul.co.kr"
     }
    ]
   },
@@ -612,48 +613,6 @@
    ]
   },
   {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 5,
-   "angles": [
-    "효능",
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "“걷기도 힘들었는데, 48kg 감량” 50대 남성, 비결로 꼽은 ‘혈당 푸드...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401832.html",
-     "t": "2026-12-14T19:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "‘갱단의 나라’ 엘살바도르의 대변신…’부켈레 효과 ’로 이제는 걷기 ...",
-     "link": "https://www.chosun.com/international/international_general/2026/12/14/KC65NV4JDVHR5PHVKGSEGMB5XU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-14T14:27:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "\"만보 걷기? 집에서 '이것' 2분만 하라\"…의사가 말하는 노화 방지법",
-     "link": "https://www.newsis.com/view/NISX20261213_0003906871",
-     "t": "2026-12-13T16:28:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "하루 45분 몰아서 걷기 vs 5분씩 나눠 걷기…효과 달랐다",
-     "link": "https://www.ajunews.com/view/20261213134124195",
-     "t": "2026-12-13T15:02:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "삼육대, 맞춤형 메시지로 걷기 ‘작심삼일’ 예방",
-     "link": "https://www.naeil.com/news/read/612160?ref=naver",
-     "t": "2026-12-13T11:36:00+09:00",
-     "by": "naeil.com"
-    }
-   ]
-  },
-  {
    "name": "위암",
    "kind": "질환·증상",
    "count": 5,
@@ -734,6 +693,41 @@
    ]
   },
   {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 4,
+   "angles": [
+    "효능",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "“걷기도 힘들었는데, 48kg 감량” 50대 남성, 비결로 꼽은 ‘혈당 푸드...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401832.html",
+     "t": "2026-12-14T19:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "‘갱단의 나라’ 엘살바도르의 대변신…’부켈레 효과 ’로 이제는 걷기 ...",
+     "link": "https://www.chosun.com/international/international_general/2026/12/14/KC65NV4JDVHR5PHVKGSEGMB5XU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-14T14:27:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "\"만보 걷기? 집에서 '이것' 2분만 하라\"…의사가 말하는 노화 방지법",
+     "link": "https://www.newsis.com/view/NISX20261213_0003906871",
+     "t": "2026-12-13T16:28:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "하루 45분 몰아서 걷기 vs 5분씩 나눠 걷기…효과 달랐다",
+     "link": "https://www.ajunews.com/view/20261213134124195",
+     "t": "2026-12-13T15:02:00+09:00",
+     "by": "ajunews.com"
+    }
+   ]
+  },
+  {
    "name": "견과류",
    "kind": "식품·제철",
    "count": 4,
@@ -766,6 +760,74 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=421963",
      "t": "2026-12-14T11:52:00+09:00",
      "by": "vegannews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 4,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "하루 1만 보 걷지만 수면 점수는 평균 이하…가민 스마트워치로 본 한국",
+     "link": "https://www.donga.com/news/Health/article/all/20261216/135210011/2",
+     "t": "2026-12-16T11:45:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "“심장 기능 떨어졌다는 신호”… 잠잘 때 나타나는 ‘의외의 수면 습관...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121502164.html",
+     "t": "2026-12-16T02:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "수면 주기 늦어진 청년, 잠들고 깨는 시각도 더 불규칙",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631742",
+     "t": "2026-12-15T18:28:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "[진료실에서] 수면은 왜 중요할까요?",
+     "link": "https://www.idaegu.com/news/articleView.html?idxno=667691",
+     "t": "2026-12-13T17:56:00+09:00",
+     "by": "idaegu.com"
+    }
+   ]
+  },
+  {
+   "name": "신약",
+   "kind": "기타",
+   "count": 4,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "포도테라퓨틱스-셀트리온, 항암 신약 효능 연구 위탁계약 체결",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424300",
+     "t": "2026-12-16T11:42:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "셀트리온, 중증근무력증 신약 효능 확인···피하주사 제형 개발 박차",
+     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=37011",
+     "t": "2026-12-16T11:18:00+09:00",
+     "by": "biotimes.co.kr"
+    },
+    {
+     "title": "포도테라퓨틱스, 셀트리온 항암 신약 효능 평가 맡는다",
+     "link": "https://www.hankyung.com/article/202612163329i",
+     "t": "2026-12-16T11:13:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "포도테라퓨틱스-셀트리온, 항암 신약 효능 평가 계약…오가노이드 활용",
+     "link": "https://biz.chosun.com/science-chosun/bio/2026/12/16/LZ3S3VKHWBGGZCS6LLXJ6XTD2Q/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-16T09:38:00+09:00",
+     "by": "biz.chosun.com"
     }
    ]
   },
@@ -891,32 +953,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121500967.html",
      "t": "2026-12-15T10:28:00+09:00",
      "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "“심장 기능 떨어졌다는 신호”… 잠잘 때 나타나는 ‘의외의 수면 습관...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121502164.html",
-     "t": "2026-12-16T02:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "수면 주기 늦어진 청년, 잠들고 깨는 시각도 더 불규칙",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631742",
-     "t": "2026-12-15T18:28:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "[진료실에서] 수면은 왜 중요할까요?",
-     "link": "https://www.idaegu.com/news/articleView.html?idxno=667691",
-     "t": "2026-12-13T17:56:00+09:00",
-     "by": "idaegu.com"
     }
    ]
   },
@@ -1048,28 +1084,6 @@
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2031263",
      "t": "2026-12-15T14:10:00+09:00",
      "by": "m-i.kr"
-    }
-   ]
-  },
-  {
-   "name": "관절염",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "건선성 관절염 환자, 표적치료 받아도 10명 중 8명 치료 목표 미달",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631642",
-     "t": "2026-12-15T13:46:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "전남광주 동구, 전남대병원과 협력해 근감소증·관절염 예방 교육 실시",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97530",
-     "t": "2026-12-14T10:08:00+09:00",
-     "by": "thefairnews.co.kr"
     }
    ]
   }

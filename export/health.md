@@ -1,10 +1,10 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-16 11:08 (한국 시간)
+갱신: 2026-12-16 12:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 43건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **고혈압** (질환·증상, 기사 31건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
-- **혈당** (질환·증상, 기사 30건) · 많이 다룬 방향: 에 좋은, 부작용, 먹는 법, 효능
-- **유방암** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용
+- **고혈압** (질환·증상, 기사 32건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
+- **혈당** (질환·증상, 기사 29건) · 많이 다룬 방향: 에 좋은, 부작용, 먹는 법, 효능
+- **유방암** (질환·증상, 기사 19건) · 많이 다룬 방향: 부작용, 에 좋은
 - **치매** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **감기** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용
 - **다이어트** (운동·생활, 기사 13건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
@@ -18,33 +18,33 @@
 - **유산균** (영양제, 기사 6건)
 
 ## 최근 24시간 건강 소식
-- 건강에서 문화까지…글로벌세아 다채로운 복지프로그램 (koreareport.co.kr) https://www.koreareport.co.kr/news/articleView.html?idxno=56018
-- 비만약 다음 다시 ‘항암제’ 뜬다…내년 K바이오 기술이전 기회 기대 (kukinews.com) https://www.kukinews.com/article/view/kuk202612160082?mtm_campaign=naver
-- 시몬스 자원봉사단, 이천 취약계층에 연탄 1000장·간편 영양식 전달 (newsdream.kr) http://www.newsdream.kr/news/articleView.html?idxno=124530
-- 안재현, 1년 넘게 ‘이 음식’ 안 먹어…맵고 짠 국물, 체중 관리 방해... (kormedi.com) https://kormedi.com/?p=2924854
-- “ 다이어트 때 먹어야” 18kg 감량 한그루 챙겨 먹는 ‘단백질 고기’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601216.html
-- “콜레스테롤 관리에 좋아” 이은지 즐긴 ‘제철 방어회’… 오메가3 풍... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601137.html
-- 서울대·고려대 연구 팀, 고온 응급실 입원 진료비 2035~2039년 연간 531억... (unn.net) https://news.unn.net/news/articleView.html?idxno=602627
-- 숙면에서 뷰티· 건강 식품 까지…호텔업계, 웰니스 콘텐츠 영역 넓힌다 (digitalchosun.dizzo.com) http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/16/2026121680061.html
-- 글로벌세아그룹, 건강부터 문화까지 임직원 프로그램 운영 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=732167
-- 김해시, 스포츠대회 유치로 88억 경제 효과 …'체류형 스포츠도시' 도약 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=894355
-- 뉴온, 롯데중앙연구소와 기능 성 표시 식품 공동개발 협력 (dealsite.co.kr) https://dealsite.co.kr/articles/174759
-- 차병원 "세포·유전자치료제 개발부터 글로벌 사업화까지 잇는다" (news1.kr) https://www.news1.kr/bio/welfare-medical/6388579
-- "임직원 건강이 경쟁력"…글로벌세아, 마음 채우는 문화 복지 확대 (news1.kr) https://www.news1.kr/industry/sb-founded/6388565
-- 겨울철 활동량 감소로 관절 주변 근력 약화…하루 10~15분 실내 운동 도... (rapportian.com) https://www.rapportian.com/news/articleView.html?idxno=243713
-- [허프 US] 노년층 잦은 낮잠, 치매 위험 '신호'일 수 있다 : 의사 권장 '... (huffingtonpost.kr) https://www.huffingtonpost.kr/article/262958
-- 베스레미, 진성적혈구증가증 치료 중단 후 12개월 관해율 70.1% (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551505
-- [건강365]-박출률이 정상인데 심부전? (knn.co.kr) https://news.knn.co.kr/news/article/195876
-- [건강 365] 독감 열 내린 지 며칠 만에 또 고열? 기침과 누런 가래 동반... (kyosu.net) https://www.kyosu.net/news/articleView.html?idxno=213862
-- 한국인 밥상 '지구건강식단'에서 멀어졌다…비만 위험↑ (goodnews1.com) https://www.goodnews1.com/news/articleView.html?idxno=467530
-- 평생 수천 번 주사 맞는 혈우병 환자들…부담 줄일 치료는 ‘급여 문턱... (medigatenews.com) https://www.medigatenews.com/news/3457661712
-- 손주에게 장난감·용돈 공세보다… ‘좋은 할머니·할아버지’가 되는 ... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601119.html
-- 무주군, 찾아가는 치매예방 교실 운영 (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=150538
-- 회춘 영양제 라던 타우린의 반전…'사이언스' 최신 논문이 뒤집은 항노화... (insight.co.kr) https://www.insight.co.kr/news/586255
-- 김호진 서울시의회 교육위원장, '당뇨병 학생 시험제도 개선 및 학교 안... (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1109921
-- 제주신화월드, 코웨이·힐러비와 협약…뷰티· 건강기능식품 으로 제휴 확... (slist.kr) https://www.slist.kr/news/articleView.html?idxno=790202
-- 겨울철 심장 건강 …맥박·호흡 변화에 귀 기울이세요 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=102903
-- 글로벌세아그룹, 격주 스트레칭부터 전국 사업장 18회 건강교육까지 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=142361
-- [기고]추워질수록 심장 부담 커진다… 심장판막 질환 , 수술 필요한 시기... (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=13&nid=336703
-- 겨울철 이상기온에 뽕나무 동해 우려…강원도 예방 당부 (yna.co.kr) https://www.yna.co.kr/view/AKR20261216071000062?input=1195m
-- 글로벌세아그룹, 건강한 기업문화 조성 앞장 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761041
+- 2형 당뇨병, 염증성 장질환 발생 위험과 연관성 없어 (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416316
+- 스마트폰 막힌 시험장, 당뇨병 학생 혈당관리 대책 모색 (swtvnews.com) https://www.swtvnews.com/news/newsview.php?ncode=1065574775117962
+- 2025년생 30세땐, 번 돈 19% 건강 ·요양보험료로 낸다 (munhwa.com) https://www.munhwa.com/article/11639150?ref=naver
+- 지노믹트리, 암 조기진단 넘어 mRNA 신약 도전 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424209
+- 도봉구, 방문건강관리사업 우수기관 선정…서울시장 표창 수상 (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=245562
+- 인천 영종구, 어르신 건강검사부터 사후관리까지 원스톱 지원 (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=662390
+- 방문건강관리 우수기관 선정… 도봉구, 서울시장 표창 수상 (munhwa.com) https://www.munhwa.com/article/11639140?ref=naver
+- 한미약품·지씨셀·셀트리온, 美서 신약 개발 성과…치료 대상 넓히고 ... (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065581004707414
+- 하이, 범불안장애 디지털치료기기 임상서 증상 개선 확인 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=894845
+- 유방암이 뼈로 전이되면…'엑스지바'로 골격계 합병증 예방 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424287
+- 하루 1만 보 걷지만 수면 점수는 평균 이하…가민 스마트워치로 본 한국 (donga.com) https://www.donga.com/news/Health/article/all/20261216/135210011/2
+- 포도테라퓨틱스-셀트리온, 항암 신약 효능 연구 위탁계약 체결 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424300
+- 찬바람 불자 감기약 시장 '후끈'…판콜·판피린·콜대원 겨울 삼국지 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=307119
+- 글로벌세아그룹, '다양한 사내 복지 및 교육 프로그램' 운영…건강한 기... (sisacast.kr) http://www.sisacast.kr/news/articleView.html?idxno=103251
+- 박규리 “34세에 급성 뇌출혈 진단… 생명 잃을 뻔해” (기분 좋은 날) (isplus.com) https://isplus.com/article/view/isp202612160045
+- 진주시, 농작업 안전재해 예방 교육 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=592455
+- 합천 청덕면, 12월 이장회의 및 산불예방 캠페인 진행 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=592467
+- 대웅 관계사 엠서클 웰다, 공기업 혈당관리 지원…31명 중 30명 완주 (newslock.co.kr) http://www.newslock.co.kr/news/articleView.html?idxno=142709
+- 숙취해소제 시장, 효능 입증 넘어 제품 차별화 경쟁... 삼양사 상쾌환,... (greened.kr) https://www.greened.kr/news/articleView.html?idxno=357628
+- 유방암 치료 후 재발 피하기 위해 체중보다 중요한 것은 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121608040005448?did=NA
+- 국가인재경영 연구 원, ‘장관 역량검증 지표 체계’ 한국행정학회서 검... (mk.co.kr) https://www.mk.co.kr/article/12235451
+- 운동 도 지나치면 ‘노화 촉진’…일주일에 얼마나 하면 과할까 [노화설... (donga.com) https://www.donga.com/news/Health/article/all/20261216/135209706/2
+- 포도테라퓨틱스, 셀트리온 항암제 개발에 오가노이드 기술 적용 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=631904
+- '기분 좋은 날' 박규리, 34세 뇌출혈로 생사 고비 고백 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3457971
+- 노안 치료 점안제, 국내 첫 선 보인다 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81745
+- 함안군 법수면, '뚝방길 따라 행복 끌고 사랑 덮고' 사업 추진 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=592430
+- 겨울철 관절 '동면', 봄철 '통증 청구서'로 날라와…하루 10분 실내운동... (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60433
+- ‘지구건강식단’ 실천 수준 높을수록 비만 위험↓…한국인 식생활은 ‘... (segye.com) https://www.segye.com/newsView/20261216505339?OutUrl=naver
+- 예후 나쁜 TP53 변이에도 72.7% 관해…한미 '투스페티닙' 3제 주목 (docdocdoc.co.kr) https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045493
+- 친구 만나 얻은 활력 다음 날까지⋯온라인 교류선 같은 효과 확인 안 돼 (kormedi.com) https://kormedi.com/?p=2925596

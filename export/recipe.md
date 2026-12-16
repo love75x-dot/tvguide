@@ -1,9 +1,11 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-16 11:08 (한국 시간)
+갱신: 2026-12-16 12:08 (한국 시간)
 ## 지금 뜨는 요리
 - **오리만두** (알토란)
 
 ## 최근 방송·유튜브 레시피 기사
+- 전인화, 남편 유동근 사로잡은 집밥 레시피 공개 …시어머니 비법까지 (queen.co.kr) http://www.queen.co.kr/news/articleView.html?idxno=468054
+- "시모 레시피 물려받았다" 전인화, 남편 유동근 입맛 사로잡은 집밥 공... (news1.kr) https://www.news1.kr/entertain/broadcast-tv/6388540
 - 전인화 "♥유동근, 집밥 좋아해…시어머니 레시피 물려받아" (편스토랑... (enews.imbc.com) http://enews.imbc.com/News/RetrieveNewsInfo/528288
 - 전인화, ♥유동근 사로잡은 집밥 공개 "외식 안 해…시어머니 레시피 받... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025402
 - 전인화, ♥유동근 사로잡은 집밥…시어머니 비법까지 (편스토랑) (sports.donga.com) https://sports.donga.com/ent/article/all/20261216/135209316/1

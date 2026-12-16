@@ -1,46 +1,44 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-16 11:08 (한국 시간)
+갱신: 2026-12-16 12:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 39곳)
-   - 경기 남부·충남 북부 5개 지자체·정치권, GTX-C 남부 연장 조기 추진·... https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612151711201520448
-   - 조용호 오산시장 “GTX-C 오산 연장 국비 지원·국가 예산 반영 절실” https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612151813303250461
-   - 모경종, 국감 우수의원 선정…LH 예산 낭비 지적·검단 철도 예산 확보 https://biz.heraldcorp.com/article/10971065?ref=naver
-2. **부동산 호재** (언론사 11곳)
-   - 석관4구역 재개발 조합 추진위원회 설계자 선정 입찰공고 https://www.arunews.com/news/articleView.html?idxno=70834
-   - 강남구 “은마아파트 이주 기간 10개월 확보…대규모 재건축 이주 수요... https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612161057060430537
-   - 강남구, 재건축 이주 수요 분산 나선다…은마아파트 이주 기간 10개월 확... https://www.m-i.kr/news/articleView.html?idxno=2031654
-3. **정책브리핑** (언론사 32곳)
+1. **도로·교통·철도 호재** (언론사 38곳)
+   - 화성·오산·평택·천안·아산, GTX-C 남부 연장 사업 신속 추진 촉구 https://www.fntoday.co.kr/news/articleView.html?idxno=407734
+   - 충남 SOC 20개 사업 34조 반영…교통 대혁명 시동 https://www.kukinews.com/article/view/kuk202612160101?mtm_campaign=naver
+   - 경남도, 5조 6000억원 규모 도로사업 국가계획 반영… 1시간 생활권 성큼 https://www.newscj.com/news/articleView.html?idxno=3457947
+2. **부동산 호재** (언론사 13곳)
+   - "재초환법 폐지하라"…청와대 향한 재건축 조합원들 https://www.shinailbo.co.kr/news/articleView.html?idxno=5095811
+   - [뉴스줌인] 경쟁 안 하면 담합인가…재건축 단독 응찰로 본 건설시장의... http://www.dailypop.kr/news/articleView.html?idxno=105880
+   - 노원구, 상계주공1단지 추진위 14일 만에 승인...재건축 본격화 https://www.hg-times.com/news/articleView.html?idxno=307968
+3. **정책브리핑** (언론사 1곳)
    - 농업은 지키고, 에너지는 더하고, 수익은 농촌에 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793998&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=
-   - 이 대통령, 시진핑 주석과 회동…"한중관계 더 높은 수준으로 발전" https://www.korea.kr/news/policyNewsView.do?newsId=148978060
-   - [정책 바로보기] 생산적 금융, 대기업엔 '콸콸?' 사실은 https://www.korea.kr/news/policyNewsView.do?newsId=148978061
-4. **월급·생활 속 경제** (언론사 27곳)
-   - 2027년 선원 최저임금 3.7% 인상…월 279만 4,250원 https://www.klnews.co.kr/news/articleView.html?idxno=324072
-   - 삼표그룹, 학대피해아동 지원에 2300만원 후원…심리치료· 생활비 지원 https://sports.hankooki.com/news/articleView.html?idxno=6945412
-   - 손주 돌보고 月 최대 60만 원 '호응'.. 손주돌봄 수당 참여 가구 '곱절' https://www.jibs.co.kr/news/articles/articlesDetail/68735?feed=na
-5. **코스피** (언론사 21곳)
-   - [장중시황] 코스피 , 외국인 매도세에 4940선 약세…코스닥도 1%대 하락 https://www.viva100.com/article/20261216500482
-   - [오늘증시] 코스피 , AI·금리·수급 '삼중고'…외인 매도세 지속 https://www.startuptoday.co.kr/news/articleView.html?idxno=822061
-   - 코스피 장중 1%대 하락 5천선 무너져, 미국 긴축 우려와 AI 투자 불안에... https://www.businesspost.co.kr/BP?command=article_view&num=454572
-6. **혼인 지원금** (언론사 8곳)
-   - 전남광주시, 2027년부터 혼인 지원금 부부당 최대 100만원 지급 https://www.segye.com/newsView/20261216507430?OutUrl=naver
-   - 전남광주통합특별시, 2027년 7월 혼인 지원금 지급…부부 최대 100만원 https://www.thepowernews.co.kr/view.php?ud=202612160937194472caa2b7671d_7
-   - 전남광주특별시, 혼인 지원금 최대 100만원 지급 https://www.sportsseoul.com/news/read/1656944?ref=naver
-7. **신한금융 화이트해커** (언론사 8곳)
-   - 신한금융, 화이트해커 스틸리언과 손잡고 '공격자의 눈'으로 취약점 점... https://www.cbci.co.kr/news/articleView.html?idxno=636657
-   - 신한금융, 화이트해커 키워 금융 보안 강화…우수 인재 채용까지 연계 https://www.g-enews.com/view.php?ud=202612160930256799cd0bfacc1c_1
-   - 신한금융, 화이트해커와 '금융보안' 강화..금융권, 사이버 대응 총력 http://www.choicenews.co.kr/news/articleView.html?idxno=174073
-8. **저축은행** (언론사 12곳)
-   - ‘기업 대출 한도’ 늘리고 주식 투자 2배로...저축은행 규제 개편 https://www.ekn.kr/web/view.php?key=20261216020513997
-   - 저축은행 규제 손질…소상공인 대출 부담 낮추고 투자 한도 확대 https://www.pointdaily.co.kr/news/articleView.html?idxno=330208
-   - 금융위, 저축은행 레버리지 투자 규제 강화…대형사 주식 보유 한도는 ... https://www.polinews.co.kr/news/articleView.html?idxno=750837
-9. **공사** (언론사 14곳)
-   - 인천 7호선 청라연장 공사 5개월 앞당긴다…2028년 9월 완료 목표 https://www.hankookilbo.com/news/article/A2026121610130000597?did=NA
-   - 원화 약세에 공공조달 국제입찰 문턱 높아진다…정부 공사 88억→97억원 https://biz.heraldcorp.com/article/10971048?ref=naver
-   - 내년 정부 공사 국제입찰 기준 97억 원으로 상향…공공기관은 291억 원 http://www.iminju.net/news/articleView.html?idxno=174178
-10. **전공 통상시급** (언론사 7곳)
-   - 전공의 통상시급 평균 1만2,716원…간호사의 73% 수준 https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172577&ref=naverpc
-   - 전공의단체 "전공의 통상시급 1만2천716원…간호사의 73% 수준" https://www.yna.co.kr/view/AKR20261216071200530?input=1195m
-   - 전공의 통상시급 1만2716원…간호사의 73% 수준 https://magazine.hankyung.com/business/article/202612163185b
+4. **월급·생활 속 경제** (언론사 36곳)
+   - [단독]巨與국회 ‘몰염치’… 국회의원 월급 3.9% 올렸다 https://www.munhwa.com/article/11639168?ref=naver
+   - 민주주의 위기 불러놓고… 금배지들 ‘ 월급 밀실 인상’ https://www.munhwa.com/article/11639161?ref=naver
+   - 희귀질환 약제 26품목 적기 급여 , 내년 신속등재 시범사업 연계해 '30일... http://www.newsmp.com/news/articleView.html?idxno=259966
+5. **연말정산** (언론사 16곳)
+   - "아이 많을수록 세금 혜택 많다"…국세청, 카톡으로 연말정산 혜택 안내 https://www.sejungilbo.com/news/articleView.html?idxno=61585
+   - “13월의 월급 놓치지 마세요”…국세청, 2026년 귀속 연말정산 안내 https://www.dt.co.kr/article/12100919?ref=naver
+   - 맞벌이부부 월세·자녀학원비… 연말정산 더 돌려받는 법 https://www.edaily.co.kr/News/Read?newsId=03027446645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+6. **국가계획 반영** (언론사 9곳)
+   - 경남도, 5조 6000억원 규모 도로사업 국가계획 반영… 1시간 생활권 성큼 https://www.newscj.com/news/articleView.html?idxno=3457947
+   - 대전~괴산~제천 고속도로 국가계획 반영…충북 동부 교통망 바뀐다 https://www.newspim.com/news/view/20261216000594
+   - 대전~보령 1시간 당겨 40분대…"충남 SOC, 국가계획 반영" https://www.newsis.com/view/NISX20261216_0003911285
+7. **코스피** (언론사 16곳)
+   - 코스피 , 장중 강보합 전환 5,000선 회복…코스닥 1%대↓(종합) https://www.yna.co.kr/view/AKR20261216087351008?input=1195m
+   - 코스피, 장중 4860선 추락 딛고 상승 전환...5000선 회복 https://www.pinpointnews.co.kr/news/articleView.html?idxno=514724
+   - [속보] 코스피 상승 전환해 5000선 회복…SK하이닉스 1%대↑ https://www.seoul.co.kr/news/economy/securities/2026/12/16/20261216500107?wlog_tag3=naver
+8. **역대** (언론사 15곳)
+   - 3분기 기업 영업이익률 18.2% '역대 최고'…반도체 호황 지속 https://www.ajunews.com/view/20261216110928730
+   - 반도체 캐리 진행중…3분기 기업 성장성·수익성 '또' 역대 최고 https://www.nocutnews.co.kr/news/6622648?utm_source=naver&utm_medium=article&utm_campaign=20261216120124
+   - "반도체의 힘"…3분기 기업 매출·이익률 역대 최고 https://www.asiatime.co.kr/article/20261216500070
+9. **반도체** (언론사 15곳)
+   - 반도체 호황에 제조업 영업이익률 25.9%…삼전·닉스 빼면 5%대 https://www.edaily.co.kr/News/Read?newsId=03034006645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 3분기 기업 영업이익률 18.2% '역대 최고'…반도체 호황 지속 https://www.ajunews.com/view/20261216110928730
+   - 반도체 캐리 진행중…3분기 기업 성장성·수익성 '또' 역대 최고 https://www.nocutnews.co.kr/news/6622648?utm_source=naver&utm_medium=article&utm_campaign=20261216120124
+10. **금리** (언론사 12곳)
+   - 대형 저축은행 주식 투자 여력 2배로…중 금리 대출 확대 유도 https://biz.sbs.co.kr/article_hub/20000353130?division=NAVER
+   - 국고채 금리 , 증시 약세에 하락…3년물 최종 금리 컨센 3.5% 하회 https://www.yna.co.kr/view/AKR20261216096500008?input=1195m
+   - 중앙-이랜드-QCP-애경-OK-대방건설 등 계열사간 8% 넘는 고 금리 거래 '수... http://www.newsfc.co.kr/news/articleView.html?idxno=83212
 
 ## 신청 마감 임박
 - 2026 연말정산 환급금 조회 기간·신청 방법 (마감 2026-12-31) https://www.bntnews.co.kr/article/view/bnt202612150248
@@ -49,33 +47,33 @@
 - 청주시, 생분해성 피복 필름 지원 사업 신청 접수 ⋯내년 1월 15일까지 (마감 2027-01-15) http://www.cctimes.kr/news/articleView.html?idxno=942312
 
 ## 최근 24시간 소식
-- 농업은 지키고, 에너지는 더하고, 수익은 농촌에 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793998&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=
-- 5억 빌렸다면 이자만 연 420만원 더 낸다 … 영끌족 덮친 변동 금리 쇼크 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650147.html
-- 고속철도 세종연결선 반영 충북 시민사회 반발 (mbccb.co.kr) http://news.mbccb.co.kr/home/sub.php?menukey=61&mod=view&RECEIVE_DATE=20261216&SEQUENCE=0106
-- 연말 미뤄둔 임플란트 치료, 치과 방문 전 건강 보험 적용 조건 확인해... (medisobizanews.com) http://www.medisobizanews.com/news/articleView.html?idxno=145604
-- 2027년 선원 최저임금 3.7% 인상…월 279만 4,250원 (klnews.co.kr) https://www.klnews.co.kr/news/articleView.html?idxno=324072
-- 퍼시픽 인바이러먼트, 탄소중립항만 구축 위한 후속 정책 제안 (klnews.co.kr) https://www.klnews.co.kr/news/articleView.html?idxno=324071
-- 17만원대 삼성전자…증권사가 목표주가 60만원 고수한 이유 [칩칩폭폭] (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=581936&class=17&grp=
-- 철도연·교통연, '중장기 철도운영계획' 전문가 세미나 개최 (etnews.com) https://www.etnews.com/20261216000167
-- 전남광주특별시, 내년부터 결혼하면 최대 100만원…나이·소득 제한 없다 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4125146
-- 김상호 국립금오공대 총장, '천원의 아침밥' 배식 봉사 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1436017
-- CJ올리브영, 수출입은행과 맞손···K-뷰티 수출 지원 (finomy.com) http://www.finomy.com/news/articleView.html?idxno=270095
-- 삼성전자 '배당 서프라이즈' 올까…결산배당 40조원 시나리오 (tf.co.kr) https://news.tf.co.kr/read/economy/2401717.htm
-- 인천공항 보안업체 서버 해킹, 랜섬웨어 감염에 피해 우려 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02801126645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 남해군, 보건복지부 '그냥드림' 우수 지자체 선정 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=592395
-- 스시 식당 약 40곳 운영 장병하·이영준, 1,400만 달러 세금·보험 사기... (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512678
-- 이 대통령, 19일 트럼프 만난다…취임 후 4번째 한미 정상회담 (mbn.mk.co.kr) http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5236658
-- 애경 산업 랩신, 코튼향 섬유유연제·탈취제…삼양사, '상쾌환 플러스' ... (newspost.kr) https://www.newspost.kr/news/articleView.html?idxno=228531
-- '온건 비둘기' 존 윌리엄스의 변신…"연준의 매파적 선회 보여줘" (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449852
-- [외환] 9시 이전 마(MAR) '파' 거래…픽싱 스퀘어 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449855
-- 파주시, 3호선 연장에 시민 124명 뭉쳤다…국민청원·서명운동 돌입 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155364
-- 지태훈 과천시의원 “지식정보타운 주택단지 인근 위례-과천선 역사 확... (kyeonggi.com) https://www.kyeonggi.com/article/20261216580102
-- 우리자산신탁, 구리 수택A구역 3647세대 복합 개발 …민간 제안 첫 수용 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065578405025350
-- 李대통령, 19일 트럼프와 마러라고 정상회담…"안보협의 가속화" (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=890893
-- 靑 "한미 정상회담, 조선 협력에 방점…반도체 등 대미투자 종합적으로... (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449854
-- [르포] 광주 반도체 온다며 월세 30% 인상… 공실 넘치는 상권은 한숨 (biz.chosun.com) https://biz.chosun.com/topics/topics_social/2026/12/16/N2BMFNTPDNGRFGXDICO373QOOY/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 경주시, NH농협은행과 손잡고 300억원 규모 중소기업 금융지원 (nongmin.com) https://www.nongmin.com/article/20261216500125
-- 제주경찰 "교통과태료 납부 사기 문자 클릭 안 돼"…주의 당부 (yna.co.kr) https://www.yna.co.kr/view/AKR20261216080600056?input=1195m
-- 성남시 청년정책 ‘올패스(ALL-Pass)’ 예산 전액 삭감 위기…취업준비... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612151820146460463
-- 주담대 금리 6% 중반 진입…고 금리 대출 부담 (mediapen.com) https://www.mediapen.com/news/view/1145063
-- 리츠株, 주가 하락에 재무 부담까지 ‘이중고’ (kukinews.com) https://www.kukinews.com/article/view/kuk202612150173?mtm_campaign=naver
+- [단독]巨與국회 ‘몰염치’… 국회의원 월급 3.9% 올렸다 (munhwa.com) https://www.munhwa.com/article/11639168?ref=naver
+- 충북범도민비대위 "세종연결선 설치 절대 반대…대정부투쟁 나설 것" (ccreview.co.kr) https://www.ccreview.co.kr/news/articleView.html?idxno=365343
+- 김어준 "조그마한 땅"이라더니…마포 땅 145억원에 사들여 사옥 이전? (imaeil.com) https://www.imaeil.com/page/view/2026121609051394489
+- 민주주의 위기 불러놓고… 금배지들 ‘ 월급 밀실 인상’ (munhwa.com) https://www.munhwa.com/article/11639161?ref=naver
+- 희귀질환 약제 26품목 적기 급여 , 내년 신속등재 시범사업 연계해 '30일... (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=259966
+- [위클리오늘] 김원기 의정부시장, 장기요양 급여 국가 부담 확대 촉구 (weeklytoday.com) http://www.weeklytoday.com/news/articleView.html?idxno=805733
+- [WIKI 이슈 ] 美日 정상, 北 완전한 비핵화 재확인…韓美 정상회담 앞두... (wikileaks-kr.org) https://www.wikileaks-kr.org/news/articleView.html?idxno=196402
+- 안 팔린 제품도 매출로…상폐 위기 기업 ‘실적 뻥튀기’ 경고 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261216500306
+- 롯데카드 매각 불발에 사법·징계 리스크까지…사면초가 빠진 MBK (kyeonggi.com) https://www.kyeonggi.com/article/20261216580182
+- 화성·오산·평택·천안·아산, GTX-C 남부 연장 사업 신속 추진 촉구 (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=407734
+- 자리 바뀌니 의사에게 겨눈 칼끝 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172570&ref=naverpc
+- 앤스로픽·오픈AI·메타, 러시아군의 외국인 위장 모집 적발해 차단 (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=407577
+- 화성특례시, 의료 급여 수급자 장기요양 급여 국비 지원 법제화 촉구 (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=407739
+- 궤양성대장염 치료 선택지 넓어진다…새 기전 신약 성큼 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172574&ref=naverpc
+- 세일즈포스 "AI 하나로는 기업 혁신의 반만 가능하다" (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761060
+- KG모빌리티, 내수 부진에 SUV 전략 재정비···PHEV로 반등 모색 (polinews.co.kr) https://www.polinews.co.kr/news/articleView.html?idxno=750847
+- 비트코인(BTC) 4만 5,000달러 깨졌다…범인은 달러? (coinreaders.com) http://coinreaders.com/279066
+- 일본 12월 제조업 PMI 54.8…고용 증가세 20년래 최고(상보) (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4449877
+- 코스피 , 장중 강보합 전환 5,000선 회복…코스닥 1%대↓(종합) (yna.co.kr) https://www.yna.co.kr/view/AKR20261216087351008?input=1195m
+- 오리온, 중국·베트남·러시아 생산기반 확충···해외 성장축 다진다 (polinews.co.kr) https://www.polinews.co.kr/news/articleView.html?idxno=750860
+- [ 연말정산 ] 공제･감면 적용할 때 자주 실수하는 사례 (sejungilbo.com) https://www.sejungilbo.com/news/articleView.html?idxno=61579
+- "아이 많을수록 세금 혜택 많다"…국세청, 카톡으로 연말정산 혜택 안내 (sejungilbo.com) https://www.sejungilbo.com/news/articleView.html?idxno=61585
+- [ 연말정산 ] 2026년 귀속분부터 적용되는 세법 개정사항 (sejungilbo.com) https://www.sejungilbo.com/news/articleView.html?idxno=61580
+- 국토부, 건설현장 안전관리 357곳 평가…호반산업 3년 연속 최고등급·2... (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103321
+- 충남 SOC 20개 사업 34조 반영…교통 대혁명 시동 (kukinews.com) https://www.kukinews.com/article/view/kuk202612160101?mtm_campaign=naver
+- 현대제철, 건설용 철강 부진 돌파구···고부가 판재·해외 생산 확대 (polinews.co.kr) https://www.polinews.co.kr/news/articleView.html?idxno=750859
+- 제주 월급 쟁이 1년 새 만명 줄었다...코로나 이후 최대폭 감소 (headlinejeju.co.kr) https://www.headlinejeju.co.kr/news/articleView.html?idxno=603953
+- 靑 "美 관세 협의, 15% 틀 안에서 진행…76억 달러 투자금 납입 가능성 ... (ajunews.com) https://www.ajunews.com/view/20261216120118861
+- 상장폐지 피하려 매출 '뻥튀기'…금감원, 회계부정 4건 공개 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03050406645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- “13월의 월급 놓치지 마세요”…국세청, 2026년 귀속 연말정산 안내 (dt.co.kr) https://www.dt.co.kr/article/12100919?ref=naver

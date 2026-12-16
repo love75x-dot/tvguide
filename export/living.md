@@ -1,11 +1,11 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-16 11:08 (한국 시간)
+갱신: 2026-12-16 12:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 326건) · 많이 다룬 방향: 주의
-- **난방** (계절 살림, 기사 85건) · 많이 다룬 방향: 절약, 주의, 추천
+- **김장** (계절 살림, 기사 322건) · 많이 다룬 방향: 주의
+- **난방** (계절 살림, 기사 91건) · 많이 다룬 방향: 절약, 주의, 추천
 - **전기요금** (생활비·절약, 기사 28건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 23건)
-- **동파** (계절 살림, 기사 8건) · 많이 다룬 방향: 주의, 절약
+- **동파** (계절 살림, 기사 9건) · 많이 다룬 방향: 주의, 절약
 - **에너지바우처** (생활비·절약, 기사 8건)
 - **보일러** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의, 절약, 방법
 - **조명** (인테리어·가구, 기사 6건) · 많이 다룬 방향: 방법
@@ -30,26 +30,26 @@
 - **백팩** (패션잡화) 클릭 ▲6% · 블로그 후기 684438
 
 ## 대형마트소식
-- 할인행사: 블프, 십일절
+- 할인행사: 블프(~2026-12-24), 십일절
 
 ## 최근 리빙 소식
-- 시몬스, 난방 취약계층부터 환아 지원까지 기부 행렬 이어가 (todaykorea.co.kr) https://www.todaykorea.co.kr/news/articleView.html?idxno=410427
-- 정관장, 11년째 이어지는 '사랑의 김장 나눔'...올해 5개 지역 21톤 전달 (updownnews.co.kr) https://www.updownnews.co.kr/news/articleView.html?idxno=319857
-- 1~2인 가구 증가에 중소형 평형 주목… '힐스테이트 고덕엘리스트' 12월... (edu.donga.com) https://edu.donga.com/news/articleView.html?idxno=114457
-- 대구축협 축산물프라자 동대구IC점, '사랑의 김장 나눔' (chukkyung.co.kr) https://www.chukkyung.co.kr/news/articleView.html?idxno=84259
-- 부산해상풍력, 사하구 취약계층에 김장 나눔 (todayenergy.kr) https://www.todayenergy.kr/news/articleView.html?idxno=307026
-- 남해군 설천면 새마을, 사랑담은 김장 김치로 이웃사랑 실천 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=592406
-- BNK 경남은행 남해지점, 김장 김치 100박스 기탁 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=592403
-- 비젠트로, 독거 어르신 대상 김장 김치 나눔 봉사활동 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=894732
-- 남해읍 새마을 남녀지도자, 사랑의 김장 나눔 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=592405
-- 삼성전자, 美 주택 건설사 '메리티지 홈즈'에 가전 독점 공급…B2B 공략... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02797846645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 시몬스 임직원 봉사단, 이천 난방 취약계층에 연탄 1000장 전달 (seoultimes.news) https://www.seoultimes.news/news/article.html?no=2000103599
-- 진주소방서, 겨울철 난방 용품 화재 주의 당부 (fpn119.co.kr) http://fpn119.co.kr/260948
-- 삼성전자, 美 5위 주택건설사에 생활가전 독점 공급…2029년까지 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=889425
-- 연말 인테리어 ‘큰 장식’ 대신 소품 하나로 분위기 바꾼다 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261216500238
-- 영풍 석포제련소, 난방 취약계층에 연탄 1만5000장 나눔 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=894714
-- 골드홈, '2026 사진 콘테스트' 수상자 23명 선정 (imwood.co.kr) https://www.imwood.co.kr/news/articleView.html?idxno=42712
-- 주상복합 오피스텔 관리비 징수한 아파트 입대의…법원 "정당" (aptn.co.kr) https://www.aptn.co.kr/news/articleView.html?idxno=113502
-- 백석학원, 김장 ·생필품으로 이웃사랑 실천 (cts.tv) http://www.cts.tv/news/view?ncate=&dpid=344661
-- 시몬스 임직원 자원봉사단, 연말 맞아 이천 난방 취약계층에 연탄 나눔 (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6945408
-- [뉴스워커_시몬스] 이천 난방 취약계층에 연탄 1000장 전달…지역사회 ... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=519972
+- 홍천군, 난방 취약계층에 사랑의 땔감 나눔 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5095787
+- 최명희, 시집온 지 50년… "팥으로 메주를 쑨다 해도 곧이듣는다" ('한국... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1738464
+- 인천 옹진군 연평면지역사회보장협의체, 취약계층 62가구에 전기요 전달 (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=662391
+- 신세계백화점, 전통 공예 상품화 확대…나전칠기·한지로 생활 소품 개발 (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065580056935673
+- 신재생에너지 이용 '냉 난방 에너지 절감' (wonyesanup.co.kr) http://www.wonyesanup.co.kr/news/articleView.html?idxno=66631
+- 삼성전자, 2029년까지 美 메리티지 홈즈와 가전 독점 공급 계약…B2B 확... (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=331760
+- 크린랩, 주방 ·생활 용품 150여 종 연말 마지막 빅세일 진행 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=894835
+- 고성군, 겨울철 한파 대비 동파 방지 기간 운영 (mbceg.co.kr) https://www.mbceg.co.kr/post/143011
+- 크린랩몰, 31일까지 연말 할인전… 주방 ·생활 용품 150여 품목 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612161146017242204ead0791_12
+- 거창덕유중학교 김장 김치 나눔 (idomin.com) https://www.idomin.com/news/articleView.html?idxno=2022355
+- 한국도로공사 충북본부, 진천 취약계층에 '사랑의 김장 김치' 전달 (dynews.co.kr) https://www.dynews.co.kr/news/articleView.html?idxno=878764
+- 영풍 석포제련소, 관내 난방 취약계층 30가구에 '사랑의 연탄' 1만5000장... (epnc.co.kr) https://www.epnc.co.kr/news/articleView.html?idxno=411306
+- 한전산업개발(주) 고성사업처, 하이면 김장 나눔행사 지원 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=592463
+- 신세계백화점, 강남점 주방 ·식탁 용품 팝업…연말 선물 수요 공략 (newslock.co.kr) http://www.newslock.co.kr/news/articleView.html?idxno=142706
+- 시몬스, 경기 이천 난방 취약계층에 연탄 1000장 전달…간편 영양식도 ... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514721
+- 미국 새집에 삼성 가전 깔린다… 삼성전자, 메리티지 홈즈와 2029년까지... (kr.aving.net) https://kr.aving.net/news/articleView.html?idxno=1818244
+- 대구 군위군 첫 5천억 예산 시대···내년 살림 19% 늘었다 (kbsm.net) https://www.kbsm.net/news/view.php?idx=546216
+- 이민정, 인생 첫 김장 도전…"' 김장 48년' 엄마가 하니까 내가 안 해" (news1.kr) https://www.news1.kr/entertain/celebrity-topic/6388655
+- 이천시 백사면 난방 취약가구에 연탄 1000장…시몬스도 나눔 동참 (cfnews.kr) https://www.cfnews.kr/news/article.html?no=114374
+- 시몬스 임직원, 이천 난방 취약계층에 연탄 1000장 전달 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1028652

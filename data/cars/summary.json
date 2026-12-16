@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-16T11:08:29.868982+09:00",
+ "updated": "2026-12-16T12:08:39.234911+09:00",
  "hot": [
   {
    "name": "싼타페",
-   "count": 99,
+   "count": 106,
    "prev": 6,
    "rise": -32,
    "moto": false,
@@ -13,7 +13,7 @@
   },
   {
    "name": "셀토스",
-   "count": 7,
+   "count": 6,
    "prev": 1,
    "rise": 5,
    "moto": false,
@@ -28,26 +28,10 @@
    "why": []
   },
   {
-   "name": "GV90",
-   "count": 3,
-   "prev": 3,
-   "rise": -8,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "EX30",
    "count": 3,
    "prev": 0,
    "rise": 2,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "넥쏘",
-   "count": 3,
-   "prev": 9,
-   "rise": -26,
    "moto": false,
    "why": []
   },
@@ -78,12 +62,31 @@
    ]
   },
   {
-   "name": "모델 3",
+   "name": "GV80",
    "count": 2,
-   "prev": 2,
-   "rise": -9,
+   "prev": 0,
+   "rise": -3,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "CBR",
+   "count": 2,
+   "prev": 0,
+   "rise": null,
+   "moto": true,
+   "why": []
+  },
+  {
+   "name": "모델 Y",
+   "count": 2,
+   "prev": 2,
+   "rise": 1,
+   "moto": false,
+   "why": [
+    "리콜",
+    "보조금"
+   ]
   }
  ],
  "calendar": [

@@ -1,82 +1,166 @@
 {
- "updated": "2026-12-16T12:08:39.234911+09:00",
+ "updated": "2026-12-16T13:10:51.743257+09:00",
  "all": [
   {
    "name": "보안",
-   "count": 36,
+   "count": 35,
    "items": [
     {
-     "title": "신한금융, 화이트해커 기업 스틸리언과 맞손... 보안 취약점 선제 점검",
-     "link": "https://www.lawtv.kr/news/articleView.html?idxno=61730",
-     "t": "2026-12-16T12:10:00+09:00",
-     "by": "lawtv.kr"
+     "title": "금융 보안 원, 중소금융사 380곳 보안 지원...24시간 관제 착수",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723014",
+     "t": "2026-12-16T13:10:00+09:00",
+     "by": "digitaltoday.co.kr"
     },
     {
-     "title": "해킹 에 뚫리는 대학가 개인정보 … 개인정보 위·교육부 '철통 보안' 주문",
-     "link": "https://www.newsis.com/view/NISX20261216_0003910965",
-     "t": "2026-12-16T12:00:00+09:00",
-     "by": "newsis.com"
+     "title": "금보원, 중소금융사 380곳 보안 지원...24시간 관제는 전금업 20여곳부터",
+     "link": "https://www.newspim.com/news/view/20261216000655",
+     "t": "2026-12-16T12:57:00+09:00",
+     "by": "newspim.com"
     },
     {
-     "title": "금융 보안 원, 중소금융사 380곳 보안 지원…24시간 보안 관제도",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02994646645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-16T11:58:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "세정그룹 세정아이앤씨, IT 보안 슬소프트와 파트너십",
+     "link": "https://www.seoul.co.kr/news/society/2026/12/16/20261216500125?wlog_tag3=naver",
+     "t": "2026-12-16T12:54:00+09:00",
+     "by": "seoul.co.kr"
     },
     {
-     "title": "중소금융사 380곳 보안 지원…금융 보안 원, 이달 24시간 관제 착수",
-     "link": "https://www.ddaily.co.kr/page/view/2026121611133143557",
-     "t": "2026-12-16T11:55:00+09:00",
-     "by": "ddaily.co.kr"
+     "title": "AI 해킹 에 '미끼' 던져 주목받는 보안 방식 확산",
+     "link": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89750",
+     "t": "2026-12-16T12:52:00+09:00",
+     "by": "ekoreanews.co.kr"
     },
     {
-     "title": "신한금융-스틸리언, 금융 보안 경쟁력 강화 위해 '맞손'",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=144361",
-     "t": "2026-12-16T11:52:00+09:00",
-     "by": "popcornnews.net"
+     "title": "금융 보안 원, 중소금융사 380곳 보안 지원 본격화…이달부터 24시간 관제...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210274",
+     "t": "2026-12-16T12:34:00+09:00",
+     "by": "dailysecu.com"
     }
    ]
   },
   {
    "name": "에이전트",
+   "count": 23,
+   "items": [
+    {
+     "title": "네이버 API로 '일사천리'·PC 버전은 언제?… AI 에이전트 '버드' 써보니",
+     "link": "https://www.mt.co.kr/tech/2026/12/16/2026121610211537043",
+     "t": "2026-12-16T13:07:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "네이버, 개인형 AI 에이전트 '버드' 출격…검색부터 예약·일정 관리까지",
+     "link": "https://theviewers.co.kr/View.aspx?No=4361052",
+     "t": "2026-12-16T13:00:00+09:00",
+     "by": "theviewers.co.kr"
+    },
+    {
+     "title": "네이버, 일상 AI 에이전트 '버드' 출시 …예약·쇼핑·길찾기까지 한 대화...",
+     "link": "https://platum.kr/archives/301281",
+     "t": "2026-12-16T12:48:00+09:00",
+     "by": "platum.kr"
+    },
+    {
+     "title": "에이전트 판, 사업자 쪽부터 깐다..카카오, ‘카나나 비즈니스 커넥트’...",
+     "link": "https://kpenews.com/View.aspx?No=4361031",
+     "t": "2026-12-16T12:30:00+09:00",
+     "by": "kpenews.com"
+    },
+    {
+     "title": "예약 취소하고 기밀 빼내고…AI 에이전트의 ‘그늘’",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=03086486645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-16T12:23:00+09:00",
+     "by": "edaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "해킹",
+   "count": 26,
+   "items": [
+    {
+     "title": "AI 해킹 에 '미끼' 던져 주목받는 보안 방식 확산",
+     "link": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89750",
+     "t": "2026-12-16T12:52:00+09:00",
+     "by": "ekoreanews.co.kr"
+    },
+    {
+     "title": "AI가 해킹 도 자동화…전 세계 기업·정부기관 사이버 공격 급증",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=03109446645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-16T12:48:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "북한 올해 가상자산 '74억달러' 해킹으로 탈취",
+     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248648",
+     "t": "2026-12-16T12:40:00+09:00",
+     "by": "safetimes.co.kr"
+    },
+    {
+     "title": "AI 앞세운 초고속 해킹 '네메스IIS', NASA·미 에너지부 등 정부기관 80곳...",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=99161",
+     "t": "2026-12-16T12:14:00+09:00",
+     "by": "eroun.net"
+    },
+    {
+     "title": "거버넌스 내홍· 해킹 겹친 한미약품…차기 수장 ‘신약·신뢰’ 과제",
+     "link": "https://www.fntimes.com/html/view.php?ud=202612161054417777fd637f543_18",
+     "t": "2026-12-16T12:02:00+09:00",
+     "by": "fntimes.com"
+    }
+   ]
+  },
+  {
+   "name": "모두",
    "count": 25,
    "items": [
     {
-     "title": "\"플랫폼 아닌 AI 에이전트로 이동 확대\"...엠블, 수수료 없는 모빌리티...",
-     "link": "https://www.techm.kr/news/articleView.html?idxno=158396",
-     "t": "2026-12-16T12:08:00+09:00",
-     "by": "techm.kr"
+     "title": "정부, '모두의 AI ' 서비스 품질과 신뢰도 제고 향상 추진",
+     "link": "https://www.kdpress.co.kr/news/articleView.html?idxno=210370",
+     "t": "2026-12-16T13:10:00+09:00",
+     "by": "kdpress.co.kr"
     },
     {
-     "title": "네이버, AI 에 일상 맡긴다...개인형 에이전트 '버드' 출시",
-     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108870",
-     "t": "2026-12-16T12:04:00+09:00",
-     "by": "womentimes.co.kr"
+     "title": "배경훈 부총리, '모두의 AI ' 첫날 장애 사과…\"안정적으로 쓸 수 있게 보...",
+     "link": "https://www.newsis.com/view/NISX20261216_0003911312",
+     "t": "2026-12-16T13:05:00+09:00",
+     "by": "newsis.com"
     },
     {
-     "title": "'피클' 일간 이용자 150만명 돌파...빅테크 AI 에이전트 홍수에도 '승승...",
-     "link": "https://www.techm.kr/news/articleView.html?idxno=158391",
-     "t": "2026-12-16T12:00:00+09:00",
-     "by": "techm.kr"
+     "title": "김민석 \"'모두의 AI ' 환영…정보주권 수호 전환점\"",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547306",
+     "t": "2026-12-16T12:56:00+09:00",
+     "by": "obsnews.co.kr"
     },
     {
-     "title": "네이버, AI 에이전트 '버드' 출시 ...생태계 앞세워 에이전트 대전 참전",
-     "link": "https://www.aitimes.com/news/articleView.html?idxno=218501",
-     "t": "2026-12-16T11:56:00+09:00",
-     "by": "aitimes.com"
+     "title": "‘모두의 AI ’ 본격 출시 했는데…첫날부터 ‘삐걱’",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740347&ref=A",
+     "t": "2026-12-16T12:50:00+09:00",
+     "by": "kbs.co.kr"
     },
     {
-     "title": "네이버, AI 비서 '버드' 출시 ... 에이전트 경쟁전 출사표",
-     "link": "https://ditoday.com/%eb%84%a4%ec%9d%b4%eb%b2%84-ai-%eb%b9%84%ec%84%9c-%eb%b2%84%eb%93%9c-%ec%b6%9c%ec%8b%9c-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8a%b8-%ea%b2%bd%ec%9f%81%ec%a0%84-%ec%b6%9c%ec%82%ac%ed%91%9c/",
-     "t": "2026-12-16T11:54:00+09:00",
-     "by": "ditoday.com"
+     "title": "배경훈 \"모두의 AI , 단계별 기능 확대\"…안전한 연동 우선",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783805",
+     "t": "2026-12-16T12:44:00+09:00",
+     "by": "gukjenews.com"
     }
    ]
   },
   {
    "name": "개인정보 유출",
-   "count": 14,
+   "count": 13,
    "items": [
+    {
+     "title": "[사사모] 설마 내 정보 까지? 학력, 경력까지 다 털린 개인정보 유출",
+     "link": "http://news.lghellovision.net/news/articleView.html?idxno=566221",
+     "t": "2026-12-16T13:10:00+09:00",
+     "by": "lghellovision.net"
+    },
+    {
+     "title": "대학 개인정보 유출 3년 만에 6.6배 증가",
+     "link": "https://www.naeil.com/news/read/612625?ref=naver",
+     "t": "2026-12-16T13:02:00+09:00",
+     "by": "naeil.com"
+    },
     {
      "title": "서강대 찾은 송경희 위원장…\" 개인정보 유출 , 대학 선제 대응 중요\"",
      "link": "https://www.edaily.co.kr/News/Read?newsId=03047126645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
@@ -94,24 +178,12 @@
      "link": "https://www.ekn.kr/web/view.php?key=20261216026554046",
      "t": "2026-12-16T11:30:00+09:00",
      "by": "ekn.kr"
-    },
-    {
-     "title": "OK저축은행, 개인정보 유출 고객에 최대 1000만원 보상 보험 제공",
-     "link": "https://biz.heraldcorp.com/article/10971099?ref=naver",
-     "t": "2026-12-16T11:12:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "OK저축은행, 개인정보 유출 고객 2차 피해 예방 나서",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=761012",
-     "t": "2026-12-16T11:00:00+09:00",
-     "by": "econovill.com"
     }
    ]
   },
   {
    "name": "OK저축은행",
-   "count": 21,
+   "count": 16,
    "items": [
     {
      "title": "OK저축은행, 해킹 고객 2차 피해 막는다…최대 1000만원 보상 보험",
@@ -142,78 +214,6 @@
      "link": "https://www.news1.kr/finance/general-finance/6388615",
      "t": "2026-12-16T11:13:00+09:00",
      "by": "news1.kr"
-    }
-   ]
-  },
-  {
-   "name": "해킹",
-   "count": 25,
-   "items": [
-    {
-     "title": "거버넌스 내홍· 해킹 겹친 한미약품…차기 수장 ‘신약·신뢰’ 과제",
-     "link": "https://www.fntimes.com/html/view.php?ud=202612161054417777fd637f543_18",
-     "t": "2026-12-16T12:02:00+09:00",
-     "by": "fntimes.com"
-    },
-    {
-     "title": "핵 시설까지 AI 해킹 뚫렸는데... G20 '도럴 선언'은 외면",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294824&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "t": "2026-12-16T12:01:00+09:00",
-     "by": "ohmynews.com"
-    },
-    {
-     "title": "잇따르는 대학가 해킹 사고… 개인정보 위, 대학 만나 정보 보호 당부",
-     "link": "https://www.news1.kr/it-science/security-hacking/6388538",
-     "t": "2026-12-16T12:00:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "해킹 에 뚫리는 대학가 개인정보 … 개인정보 위·교육부 '철통 보안' 주문",
-     "link": "https://www.newsis.com/view/NISX20261216_0003910965",
-     "t": "2026-12-16T12:00:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "몇천 원에 가능한 AI 해킹 …로그프레소, '에이전틱 XDR'로 승부수",
-     "link": "https://www.itdaily.kr/news/articleView.html?idxno=243710",
-     "t": "2026-12-16T11:48:00+09:00",
-     "by": "itdaily.kr"
-    }
-   ]
-  },
-  {
-   "name": "버드",
-   "count": 25,
-   "items": [
-    {
-     "title": "네이버, 개인형 AI 서비스 '버드' 출시 소식 외",
-     "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63261",
-     "t": "2026-12-16T12:10:00+09:00",
-     "by": "gamevu.co.kr"
-    },
-    {
-     "title": "네이버 '버드' 출격…무신사·올리브영, 패션·뷰티업계 ' AI 합종연횡' 본...",
-     "link": "https://www.techm.kr/news/articleView.html?idxno=158397",
-     "t": "2026-12-16T12:06:00+09:00",
-     "by": "techm.kr"
-    },
-    {
-     "title": "네이버, AI 에 일상 맡긴다...개인형 에이전트 '버드' 출시",
-     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108870",
-     "t": "2026-12-16T12:04:00+09:00",
-     "by": "womentimes.co.kr"
-    },
-    {
-     "title": "구글·메타 공세에 네이버 맞불...'버드'로 한국형 AI 플랫폼 승부",
-     "link": "https://www.techm.kr/news/articleView.html?idxno=158394",
-     "t": "2026-12-16T11:58:00+09:00",
-     "by": "techm.kr"
-    },
-    {
-     "title": "네이버, AI 에이전트 '버드' 출시 ...생태계 앞세워 에이전트 대전 참전",
-     "link": "https://www.aitimes.com/news/articleView.html?idxno=218501",
-     "t": "2026-12-16T11:56:00+09:00",
-     "by": "aitimes.com"
     }
    ]
   }

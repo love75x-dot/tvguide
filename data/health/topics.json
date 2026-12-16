@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:08:39.234911+09:00",
+ "updated": "2026-12-16T13:10:51.743257+09:00",
  "topics": [
   {
    "name": "독감",
@@ -89,7 +89,7 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 29,
+   "count": 30,
    "angles": [
     "에 좋은",
     "부작용",
@@ -97,6 +97,12 @@
     "효능"
    ],
    "items": [
+    {
+     "title": "' 혈당 뚝' 당뇨환자 공통점…\"마운자로 맞았어요\"",
+     "link": "https://www.newsis.com/view/NISX20261216_0003911236",
+     "t": "2026-12-16T12:44:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "매일 만 보 걸어도 소용없다?…전문가가 짚은 골다공증· 혈당 관리 법",
      "link": "https://www.newsis.com/view/NISX20261215_0003909061",
@@ -120,24 +126,24 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71480",
      "t": "2026-12-15T21:00:00+09:00",
      "by": "hidoc.co.kr"
-    },
-    {
-     "title": "이 닦았을 뿐인데 혈당 오를 수도…매일 쓰는 칫솔에 이런 '비밀'이?",
-     "link": "https://view.asiae.co.kr/article/2026121517591476016",
-     "t": "2026-12-15T19:04:00+09:00",
-     "by": "view.asiae.co.kr"
     }
    ]
   },
   {
    "name": "유방암",
    "kind": "질환·증상",
-   "count": 19,
+   "count": 20,
    "angles": [
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "유방암 치료 후 근육 비율 줄면 재발·사망 위험 높아",
+     "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045498",
+     "t": "2026-12-16T12:36:00+09:00",
+     "by": "docdocdoc.co.kr"
+    },
     {
      "title": "유방암이 뼈로 전이되면…'엑스지바'로 골격계 합병증 예방",
      "link": "https://www.medipana.com/news/articleView.html?idxno=424287",
@@ -161,12 +167,6 @@
      "link": "https://www.etnews.com/20261215000379",
      "t": "2026-12-15T16:31:00+09:00",
      "by": "etnews.com"
-    },
-    {
-     "title": "“유방암 치료 후에도 근육·지방량 꾸준 관리 필요”",
-     "link": "https://www.newsis.com/view/NISX20261215_0003909898",
-     "t": "2026-12-15T16:12:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
@@ -255,7 +255,7 @@
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 13,
+   "count": 12,
    "angles": [
     "먹는 법",
     "효능",
@@ -297,7 +297,7 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 13,
+   "count": 12,
    "angles": [
     "효능",
     "먹는 법"
@@ -458,9 +458,17 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 7,
-   "angles": [],
+   "count": 8,
+   "angles": [
+    "부작용"
+   ],
    "items": [
+    {
+     "title": "꾸준히 먹었을 뿐인데 “당뇨 위험 뚝 떨어져”…장내 세균 바꾼다는 ‘...",
+     "link": "https://www.sedaily.com/article/20127339?ref=naver",
+     "t": "2026-12-16T12:14:00+09:00",
+     "by": "sedaily.com"
+    },
     {
      "title": "“아차, 나는 당뇨 전 단계인데”… 단감, 곶감 어떻게 먹을까?",
      "link": "https://kormedi.com/?p=2925081",
@@ -483,12 +491,6 @@
      "title": "당뇨에 살쪘다면 5~7% 감량부터⋯70kg이면 몇 kg?",
      "link": "https://kormedi.com/?p=2924829",
      "t": "2026-12-15T11:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "아침 공복에 시리얼, 빵 먹었더니… 당뇨 전 단계, 체중에 어떤 변화가...",
-     "link": "https://kormedi.com/?p=2924285",
-     "t": "2026-12-14T19:02:00+09:00",
      "by": "kormedi.com"
     }
    ]
@@ -901,6 +903,35 @@
    ]
   },
   {
+   "name": "노로바이러스",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "완주군, 겨울철 노로바이러스 확산 주의보…예방수칙 강화",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724733",
+     "t": "2026-12-16T12:58:00+09:00",
+     "by": "newsfreezone.co.kr"
+    },
+    {
+     "title": "완주군, 겨울철 노로바이러스 주의 당부…급식소·음식점 위생 점검 강...",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97836",
+     "t": "2026-12-16T12:42:00+09:00",
+     "by": "thefairnews.co.kr"
+    },
+    {
+     "title": "[ 건강 정보] 노로바이러스, 손 소독제보다 '비누 손 씻기'로 예방",
+     "link": "http://www.doctorstimes.com/news/articleView.html?idxno=241581",
+     "t": "2026-12-15T14:08:00+09:00",
+     "by": "doctorstimes.com"
+    }
+   ]
+  },
+  {
    "name": "루테인",
    "kind": "영양제",
    "count": 3,
@@ -1061,29 +1092,6 @@
      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142165",
      "t": "2026-12-14T10:22:00+09:00",
      "by": "e-science.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "결핵",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "기침·가래 없이 찾아오는 노년 결핵… 생로병사의 비밀, 숨겨진 위험과...",
-     "link": "https://www.lecturernews.com/news/articleView.html?idxno=215458",
-     "t": "2026-12-16T05:56:00+09:00",
-     "by": "lecturernews.com"
-    },
-    {
-     "title": "포천시보건소, 겨울철 결핵 예방 위해 정기검진과 생활수칙 실천 당부",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2031263",
-     "t": "2026-12-15T14:10:00+09:00",
-     "by": "m-i.kr"
     }
    ]
   }

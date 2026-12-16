@@ -1,51 +1,52 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-16 14:08 (한국 시간)
+갱신: 2026-12-16 15:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **싼타페** (언론사 67곳)
-   - 현대 차 '더 뉴 싼타페' 첫 공개, 3년 만에 부분변경 모델 선보여 https://www.businesspost.co.kr/BP?command=article_view&num=454600
-   - 현대 차, 3년 만에 달라진 '더 뉴 싼타페'…하이브리드·디지털 경험 강... https://www.wolyo.co.kr/news/articleView.html?idxno=322238
-   - “차세대 하이브리드로 15.6km/ℓ 찍었다”.. 현대 차, ‘더 뉴 싼타페’ ... https://www.dailycar.co.kr/content/news.html?type=view&autoId=63471
-2. **자율주행** (언론사 45곳)
-   - [더벨][i-point] 옵트론텍, 90억 CB 발행… 자율주행 렌즈 국내 전용 라인... https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612161117569440105696
-   - 에브리봇모빌리티, 싱가포르 자율주행 모빌리티 'ev1' 국내 출시…"AI 모... http://www.newsprime.co.kr/news/article.html?no=759501
-   - [특징주] 유니퀘스트, 자율주행 차·온디바이스 AI 테마 동반 강세에 11%... https://www.widedaily.com/news/articleView.html?idxno=306509
-3. **전기차** (언론사 40곳)
-   - 현대 차그룹, 전기차 충전 서비스 일원화…E-pit 가입자 10일 만에 5만명 https://www.metroseoul.co.kr/article/20261216500457
-   - [심층] 車값은 깎고 부품값은 나중에…中 전기차 의 숨은 장부 https://www.ekn.kr/web/view.php?key=20261216022434093
-   - 전기차만 팔아선 안 된다… 현대 차그룹, 충전 생태계 확장 https://www.dt.co.kr/article/12100935?ref=naver
-4. **BMW iX3** (언론사 14곳)
-   - 더 뉴 BMW iX3, '올해의 안전한 차' 선정…KNCAP 전 분야 별 5개 획득 http://www.bizwnews.com/news/articleView.html?idxno=155382
-   - 더 뉴 BMW iX3가 우리나라 자동차안전도평가에서도 전 분야 별 5개 http://www.osen.co.kr/article/G1112924020
-   - 더 뉴 BMW iX3, 자동차안전도평가 ‘올해의 안전한 차’ 선정 https://biz.heraldcorp.com/article/10970962?ref=naver
-5. **충전기 25만기** (언론사 12곳)
-   - 현대차그룹, 전기차 충전사업 통합…2035년까지 충전기 25만기 구축 https://www.mediafine.co.kr/news/articleView.html?idxno=97031
-   - 현대차그룹, 2035년까지 충전기 25만기 구축…'E-pit' 출시 열흘만 가입... https://www.cstimes.com/news/articleView.html?idxno=732179
-   - 현대 차그룹, 2035년까지 충전기 25만기 구축…“고객 편의 강화” https://www.kukinews.com/article/view/kuk202612160073?mtm_campaign=naver
-6. **투자** (언론사 20곳)
+1. **자율주행** (언론사 51곳)
+   - 황운하 의원 " 자율주행 보조기술, 기업 아닌 안전기준으로 판단해야" https://www.ccdn.co.kr/news/articleView.html?idxno=1118064
+   - 에스오에스랩, 자율주행 레이스팀 '유니콘 레이싱'과 협업 http://www.hansbiz.co.kr/news/articleView.html?idxno=894976
+   - 자율주행 데이터 라벨링을 AI로, 뷰런테크놀로지 CES 2027서 개발 파이프... https://platum.kr/archives/301377
+2. **싼타페** (언론사 54곳)
+   - 3년 4개월 만의 부분변경… '더 뉴 싼타페' 공개 242마력 차세대 하브 등... https://www.starnewskorea.com/business-life/2026/12/16/2026121615010173142
+   - [신아일보 tv] 현대 차 '싼타페' 페이스 리프트 출시 https://www.shinailbo.co.kr/news/articleView.html?idxno=5095953
+   - 현대차, 신차 급 변화 담은 '더 뉴 싼타페' 최초 공개 https://news.bbsi.co.kr/news/articleView.html?idxno=4125236
+3. **전기차** (언론사 36곳)
+   - BMW iX3, 국내 자동차안전도평가 최고점... 전기차 안전성도 유일한 1등급 https://www.joongangenews.com/news/articleView.html?idxno=571476
+   - BMW 더 뉴 iX3…전 분야 별 5개에 전기차 안전성 99.2점 '유일 1등급' https://www.starnewskorea.com/business-life/2026/12/16/2026121614442529249
+   - EU 전기차 전환 또 '브레이크'…유럽의회, 탄소규제 추가 완화 https://www.news1.kr/world/europe/6388927
+4. **로봇** (언론사 23곳)
+   - 한국피아이엠, 로봇 사업 확대 속 무상증자 추진 http://www.hansbiz.co.kr/news/articleView.html?idxno=894996
+   - [뉴스워커_SK인텔릭스] 스스로 판단하고 움직이는 웰니스 로봇…AI·SW기... https://www.newsworker.co.kr/news/articleView.html?idxno=520087
+   - 현관 앞까지 택배 배달하는 로봇…보스턴다이나믹스, 내년 상용화 https://www.wolyo.co.kr/news/articleView.html?idxno=322246
+5. **SW기업 경쟁력** (언론사 11곳)
+   - SK인텔릭스, ‘나무엑스’로 AI·SW기업 경쟁력 대상 최우수상 수상 https://www.sentv.co.kr/article/view/sentv202612160153
+   - SK인텔릭스, 대한민국 AI·SW기업 경쟁력 대상 최우수상…나무엑스 기술... https://www.job-post.co.kr/news/articleView.html?idxno=245579
+   - SK인텔릭스 '나무엑스', '대한민국 AI·SW기업 경쟁력 대상' 최우수상 https://www.thepublic.kr/news/articleView.html?idxno=331773
+6. **투자** (언론사 18곳)
    - 김정관 "76억불 추가 투자, 타당성 논의"… 관세 15% 유지 자신 https://www.asiatime.co.kr/article/20261216500201
    - 경북도, 141억원 출자로 1조5453억원 사업 유치…지방경제 투자 방식 바... https://www.eroun.net/news/articleView.html?idxno=99208
    - [Epic Why] LG이노텍, 반도체 기판에 3조원 투자 왜? https://www.globalepic.co.kr/view.php?ud=20261216115851969048439a4874_29
 
 ## 지금 화제인 차
-- **싼타페** 기사 72건
+- **싼타페** 기사 58건 · 출시
 - **셀토스** 기사 6건
-- **A6** 기사 4건
+- **A6** 기사 5건
 - **EX30** 기사 3건
+- **팰리세이드** 기사 2건
+- **투싼** 기사 2건 · 판매 1위
 - **코나** 기사 2건
-- **아토 3** 기사 2건
 - **GV80** 기사 2건
-- **CBR** 기사 2건
 
 ## 출시 달력
 - 스타리아: out 2026-12-10 — 현대 차, 일본에 전기 스타리아 출시 …560km 주행으로 법인 시장 공략
 - G90: out 2026-12-10 — 대형 세단 'G90' 페이스리프트 출시 임박…”제네시스 신차 슈퍼사이클...
 - 렉스턴: out 2026-12-10 — 내달 출시 '렉스턴 PHEV'…KGM '택갈이' 시선에 기술로 답했다
+- 싼타페: out 2026-12-16 — [신아일보 tv] 현대 차 '싼타페' 페이스 리프트 출시
 
 ## 지금 오토바이 이슈
-1. **오토바** (언론사 31곳)
-   - 배달 오토바이 '출입 불허' 인권위 진정…아파트 입주민들은 '집회 제한... https://www.newsis.com/view/NISX20261216_0003911486
-   - '배달 오토바이 금지' 청담동 아파트, 경찰에 집회 제한 공문 발송 https://www.news1.kr/society/incident-accident/6388818
-   - '배달 오토바이 출입 제한' 청담동 아파트, 경찰에 집회 금지·제한 요청 https://www.slist.kr/news/articleView.html?idxno=790228
+1. **오토바** (언론사 35곳)
+   - 배달 오토바이 막아 갈등 빚던 강남 그 아파트…경찰에 집회 제한 요청 https://www.sedaily.com/article/20127432?ref=naver
+   - 영등포 시내버스 8중 추돌… 오토바이 운전자 숨져 https://www.gokorea.kr/news/articleView.html?idxno=889473
+   - 배달 오토바이 막은 강남 아파트, 이번엔 "집회·시위 막아달라" https://www.ikbc.co.kr/article/view/kbc202612160046
 2. **라이더 분신** (언론사 5곳)
    - "배달원 못 들어와야 명품 아파트?" 왜 라이더는 분신 시도했나? https://www.nocutnews.co.kr/news/6622542?utm_source=naver&utm_medium=article&utm_campaign=20261216104523
    - " 오토바이 허용하라!" 라이더 '분신 시도'‥난리 난 청담동 https://imnews.imbc.com/replay/2026/nwdesk/article/10000809_37004.html
@@ -64,71 +65,71 @@
    - 혼다코리아, CB500·CBR500R로 미들급 공략 본격화 https://www.sisaon.co.kr/news/articleView.html?idxno=206955
 
 ## 지금 IT 이슈
-1. **보안** (언론사 39곳)
-   - 금융 보안 원, 중소금융사 380곳에 보안 서비스 지원한다 https://www.boannews.com/news/articleView.html?idxno=148040
-   - 신한금융그룹, 스틸리언과 금융 보안 강화·화이트해커 양성 협력 https://www.intn.co.kr/news/articleView.html?idxno=3001024
-   - 세정아이앤씨, 슬소프트와 IT 보안 솔루션 공급 협력 https://www.donga.com/news/Economy/article/all/20261216/135209277/1
-2. **개인정보 유출** (언론사 15곳)
-   - OK저축은행, 개인정보 유출 고객 보호 강화…최대 1000만원 피해 보상 https://www.ziksir.com/news/articleView.html?idxno=157222
-   - OK저축은행, 개인정보 유출 고객 전원에 금융명의보호 서비스 제공…저... https://www.newstnt.com/news/articleView.html?idxno=734451
-   - 아트박스, 해킹 사고 발생…회원 4만6000명 개인정보 유출 http://www.srtimes.kr/news/articleView.html?idxno=220528
-3. **모두** (언론사 27곳)
-   - 배경훈 "모두의 AI , 피클 연동 방안 모색"…양자내성암호 도입 앞당긴다 https://www.slist.kr/news/articleView.html?idxno=790253
-   - 배경훈 "모두의 AI 에 피클 연동 검토…양자내성암호 앞당길 것" https://www.yna.co.kr/view/AKR20261216104300017?input=1195m
-   - ‘모두의 AI ’ 시작부터 차질…李대통령 “갓 태어난 아기” http://journal.kobeta.com/?post_type=post&p=64785
-4. **해킹** (언론사 24곳)
-   - 티오리 "패치 공개 7일 전부터 공격 시작"…AI 해킹 대비책 제안 https://zdnet.co.kr/view/?no=20261216141047
-   - "클라우드 자산, 이미 뚫렸다고 가정하고 방어해야"…AI 자율 해킹도 온... https://www.newsis.com/view/NISX20261216_0003911383
-   - AI 해킹 잇따르자…전자금융업자 20여곳 24시간 무상 관제 https://www.yna.co.kr/view/AKR20261216099200002?input=1195m
+1. **보안** (언론사 45곳)
+   - 금감원 조직개편·인사 단행…디지털 보안 ·민생특사경·회계감리 등 신... https://www.newsis.com/view/NISX20261216_0003911630
+   - 금감원, 디지털금융 보안 국 신설…금소처엔 집행력 강화 https://www.kbanker.co.kr/news/articleView.html?idxno=226691
+   - 신한금융, 화이트해커 전문기업과 맞손… AI 시대 보안 경쟁력 강화 나... https://www.s-journal.co.kr/news/articleView.html?idxno=46423
+2. **개인정보 유출** (언론사 17곳)
+   - OK저축은행, 개인정보 유출 보상안···명의보호 서비스 1년 지원 http://www.koreastocknews.com/news/articleView.html?idxno=122900
+   - OK저축은행, 개인정보 유출 2차 피해 막는다…피해보상 보험 제공 https://www.mediapen.com/news/view/1145144
+   - [뉴스워커_OK저축은행] 개인정보 유출 고객 전원에 명의보호 서비스…금... https://www.newsworker.co.kr/news/articleView.html?idxno=520076
+3. **모두** (언론사 30곳)
+   - 배경훈 부총리 ‘모두의 AI ’ 첫날 장애 사과…“피클과 서비스 연동도 ... https://www.ddaily.co.kr/page/view/2026121614543164934
+   - 빅테크에 네이버까지 참전…‘모두의 AI ’ 경쟁력 시험대 https://www.ekn.kr/web/view.php?key=20261216026234128
+   - 배경훈 부총리, '모두의 AI ' 출시 첫날 접속 장애 공식 사과…"안정성 보... https://www.widedaily.com/news/articleView.html?idxno=306518
+4. **해킹** (언론사 25곳)
+   - AI 해킹 우려에 보안주 '쑥'…안랩 또 신고가 https://www.m-i.kr/news/articleView.html?idxno=2031841
+   - 저축은행 연쇄 해킹 그 후…명의보호·피해보상 온도차 https://www.newsworks.co.kr/news/articleView.html?idxno=906975
+   - 금감원, 66→69개 부서로 확대… 해킹 ·민생범죄 대응 강화 https://www.dailian.co.kr/news/view/1728118/?sc=Naver
 5. **에이전트** (언론사 20곳)
-   - 네이버, 개인형 AI 에이전트 '버드' 출시 …검색부터 예약·구매까지 지원 https://www.epnc.co.kr/news/articleView.html?idxno=411315
-   - 네이버 API로 '일사천리'·PC 버전은 언제?… AI 에이전트 '버드' 써보니 https://www.mt.co.kr/tech/2026/12/16/2026121610211537043
-   - 네이버, 개인형 AI 에이전트 '버드' 출격…검색부터 예약·일정 관리까지 https://theviewers.co.kr/View.aspx?No=4361052
-6. **네이버** (언론사 20곳)
-   - VC와 첫 맞손 네이버 페이·AI 대화창에 결제 심은 카카오 페이 [핀테크 톡... https://www.m-i.kr/news/articleView.html?idxno=2031769
-   - 네이버, 개인형 AI 에이전트 '버드' 출시 …검색부터 예약·구매까지 지원 https://www.epnc.co.kr/news/articleView.html?idxno=411315
-   - 카카오 톡, 외부 쇼핑몰 개방…오픈 쇼핑으로 네이버 ·쿠팡에 도전장 https://www.thelec.kr/news/articleView.html?idxno=66917
+   - 카톡서 상품 추천·결제까지…카카오 AI 에이전트 플랫폼 출시 https://www.yna.co.kr/view/AKR20261216127000017?input=1195m
+   - MS, AI 에이전트 실행·운영 체계 고도화 ··· 기업 AX 확산 지원 https://www.datanet.co.kr/news/articleView.html?idxno=301324
+   - 구글까지 뛰어들었다…일상형 AI 에이전트 시장 '4파전' 본격화 https://www.digitaltoday.co.kr/news/articleView.html?idxno=723051
+6. **삼성전자** (언론사 15곳)
+   - 삼성전자 DX 임원 600명 내년 연봉 동결 https://www.ekn.kr/web/view.php?key=20261216024004150
+   - 삼성전자 DX 임원 600여명 연봉 동결···노태문 "시장 환경 탓할 수만... https://www.smartbizn.com/news/articleView.html?idxno=162650
+   - [TOP's Pick] [전자·IT] 삼성전자 DX부문, 모든 임원 연봉 동결 外 https://www.topdaily.kr/articles/113498
 
 ## 최근 자동차·오토바이 소식
-- BMW M, 국내 고성능차 시장 3년 연속 1위 굳혀…2위와 격차 6배 확대 (wemakenews.co.kr) https://wemakenews.co.kr/news/view.php?no=27100
-- 오토원, 2026년 연말맞이 신차 장기렌트·리스 특별 프로모션 실시 (hortitimes.com) http://www.hortitimes.com/news/articleView.html?idxno=34561
-- 긴트, 인도네시아에 'K-스마트 농업' 기술 전파…현지 정부 감사장 수상 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029141
-- AI가 내민 편리한 선택, 평범한 일상이 흔들릴 때 드러나는 진짜 모습 |... (ch.yes24.com) https://ch.yes24.com/Article/View/83440
-- 긴트, 인도네시아 스마트농업 전파…정부 감사장 수상 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=790252
-- "AI·전파 융합이 미래 경쟁력"…국립전파연구원, 성과 공유한다 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121612215046589
-- 배달 오토바이 '출입 불허' 인권위 진정…아파트 입주민들은 '집회 제한... (newsis.com) https://www.newsis.com/view/NISX20261216_0003911486
-- 현대차 스팟, 택배도 나른다…美 주거지역 배송 로봇 도전 (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=581953&class=17&grp=
-- 정의경 국토2차관 "모빌리티 상용화 향후 1~2년 골든타임…민관 협력 강... (tf.co.kr) https://news.tf.co.kr/read/economy/2401794.htm
-- 아우디 A6, 자동차안전도평가 최고 등급 ‘1등급’ 획득 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261216500167
-- 국토 2차관 "모빌리티 상용화 1~2년이 골든타임…적극 지원" (newsis.com) https://www.newsis.com/view/NISX20261216_0003911435
-- [더벨][A&M의 밸류업 리포트] 테슬라 따라 하다 쓴맛 본 글로벌 완성차... (thebell.co.kr) https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612101523107920105494
-- [더벨][i-point] 옵트론텍, 90억 CB 발행… 자율주행 렌즈 국내 전용 라인... (thebell.co.kr) https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612161117569440105696
-- 인텔렉투스, ‘2026 벤처창업진흥 유공’ 대통령 표창 수상 (mk.co.kr) https://www.mk.co.kr/article/12235527
-- 에브리봇, 싱가포르 스트럿과 AI 모빌리티 맞손 (newspim.com) https://www.newspim.com/news/view/20261216000779
-- 현대 차 '더 뉴 싼타페' 첫 공개, 3년 만에 부분변경 모델 선보여 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=454600
-- 보스턴다이내믹스 신임 CEO "아틀라스, 리스 서비스 도입 검토" (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111101
-- 긴트, 인도네시아에 'K-스마트 농업' 기술 전파… 정부 감사장 수상 (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93228
-- 에브리봇모빌리티, 싱가포르 자율주행 모빌리티 'ev1' 국내 출시…"AI 모... (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=759501
-- '배달 오토바이 금지' 청담동 아파트, 경찰에 집회 제한 공문 발송 (news1.kr) https://www.news1.kr/society/incident-accident/6388818
+- 한국 화재 보험협회 등 3개 기관 위험관리포럼 출범… 화재 예방 기술 보험... (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065590896447560
+- 3년 4개월 만의 부분변경… '더 뉴 싼타페' 공개 242마력 차세대 하브 등... (starnewskorea.com) https://www.starnewskorea.com/business-life/2026/12/16/2026121615010173142
+- BMW iX3, 국내 자동차안전도평가 최고점... 전기차 안전성도 유일한 1등급 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=571476
+- AI 에이전트 기반 도시 운영, ‘AI 시티’가 온다 (kidd.co.kr) https://kidd.co.kr/news/248515
+- 테슬라 '오토파일럿' 이끈 앤더슨, GM 합류 1년 반 만에 사장 발탁 (newsis.com) https://www.newsis.com/view/NISX20261216_0003911627
+- 한국피아이엠, 로봇 사업 확대 속 무상증자 추진 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=894996
+- 정부, 내년 AI반도체에 4천256억 투입…국산 칩 공인인증 출범 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=889477
+- EU, 테슬라 ‘ 자율 주행 ’ 전역 승인…일반 도로 핸즈프리 첫 허용 (dailian.co.kr) https://www.dailian.co.kr/news/view/1728131/?sc=Naver
+- 충주시, 2026 자랑스러운 교통·운수종사자 표창패 수여 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1118088
+- 고양시, 2027년 전기·수소차 6105대 보급 (pressian.com) https://www.pressian.com/pages/articles/2026121614590434772?utm_source=naver&utm_medium=search
+- 배달 오토바이 막아 갈등 빚던 강남 그 아파트…경찰에 집회 제한 요청 (sedaily.com) https://www.sedaily.com/article/20127432?ref=naver
+- 벤틀리, 뮬리너 신임 총괄에 크리스토프 피오숑 선임⋯ 부가티 리막 COO... (viva100.com) https://www.viva100.com/article/20261216500874
+- [뉴스워커_SK인텔릭스] 스스로 판단하고 움직이는 웰니스 로봇…AI·SW기... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=520087
+- 황운하 의원 " 자율주행 보조기술, 기업 아닌 안전기준으로 판단해야" (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1118064
+- 젠슨 황, 내년 CES 선다…트럼프 “홀대하면 중국 갈 수도” (joongang.co.kr) https://www.joongang.co.kr/article/25488089
+- BMW 더 뉴 iX3…전 분야 별 5개에 전기차 안전성 99.2점 '유일 1등급' (starnewskorea.com) https://www.starnewskorea.com/business-life/2026/12/16/2026121614442529249
+- 폴스타 4, 올해 국내 판매 4000대 돌파⋯ 김우빈 앞세워 연말 시장 공략 (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=603072
+- " 신차 한 번 팔고 끝내던 시대 저문다"…완성차업계, '중고차'로 수익 다... (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=91613
+- [신아일보 tv] 현대 차 '싼타페' 페이스 리프트 출시 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5095953
+- EU 전기차 전환 또 '브레이크'…유럽의회, 탄소규제 추가 완화 (news1.kr) https://www.news1.kr/world/europe/6388927
 
 ## 최근 IT 소식
-- 티오리 "패치 공개 7일 전부터 공격 시작"…AI 해킹 대비책 제안 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261216141047
-- 갤럭시 Z 플립9 단종설 무색…삼성 서버에 SKU 등록, 생산 계획 230만 대 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183763
-- 넵튠 '총잡이 고양이' 글로벌 흥행 질주...' AI 기술' 활용한 캐주얼 퍼블... (techm.kr) https://www.techm.kr/news/articleView.html?idxno=158403
-- OK저축은행, 개인정보 유출 고객 보호 강화…최대 1000만원 피해 보상 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=157222
-- [카드뉴스] "등기우편 반송·주소지 불명 확인하세요"… 이름·주소 털린... (boannews.com) https://www.boannews.com/news/articleView.html?idxno=148041
-- 금융 보안 원, 중소금융사 380곳에 보안 서비스 지원한다 (boannews.com) https://www.boannews.com/news/articleView.html?idxno=148040
-- 삼성전자·SK하이닉스발 훈풍 탄 시스템 반도체 주…상승 탄력 결정할 핵... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514773
-- "클라우드 자산, 이미 뚫렸다고 가정하고 방어해야"…AI 자율 해킹도 온... (newsis.com) https://www.newsis.com/view/NISX20261216_0003911383
-- 2040년 탈석탄에도 석탄발전 최대9기 유지…안보 전원 차원 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10971396?ref=naver
-- 배경훈 "모두의 AI , 피클 연동 방안 모색"…양자내성암호 도입 앞당긴다 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=790253
-- 삼성전자 DX부문 임원 600여명 내년 연봉 동결 (newstopkorea.com) https://www.newstopkorea.com/ko-kr/articles/49755
-- VC와 첫 맞손 네이버 페이·AI 대화창에 결제 심은 카카오 페이 [핀테크 톡... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2031769
-- 허리띠 졸라맨 삼성전자…DX 임원 600여 명 내년 연봉 동결 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121614070061163
-- 삼성전자 최광표·이석준, IEEE 펠로우 선정… 갤럭시 영상·카메라 기술... (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065588908397884
-- 곰앤컴퍼니, '곰플레이어+10' 출시 ··· AI 자동 더빙·4K 업스케일링 지... (enetnews.co.kr) https://www.enetnews.co.kr/news/articleView.html?idxno=57556
-- 신한금융그룹, 스틸리언과 금융 보안 강화·화이트해커 양성 협력 (intn.co.kr) https://www.intn.co.kr/news/articleView.html?idxno=3001024
-- 카카오페이손해보험, 올해의 CIO상 금융 부문 수상… AI 보험 혁신 성과 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065589304514240
-- [통신 레이더] LG유플러스·KT, AI 경쟁력 강화…고객추천 1위·토큰팩토... (thevaluenews.co.kr) http://www.thevaluenews.co.kr/news/view.php?idx=204457
-- OK저축은행, 개인정보 유출 고객 전원에 금융명의보호 서비스 제공…저... (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=734451
-- AI 해킹 잇따르자…전자금융업자 20여곳 24시간 무상 관제 (yna.co.kr) https://www.yna.co.kr/view/AKR20261216099200002?input=1195m
+- FPT, AI 플랫폼 ‘플레지피티’로 한국의 경영대상 ‘올해의 혁신 기술... (joongang.co.kr) https://www.joongang.co.kr/article/25488094
+- 게임 사들, 외부 개발사와 맞손… 신작 라인업 확충 (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6945422
+- AI 해킹 우려에 보안주 '쑥'…안랩 또 신고가 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2031841
+- OK저축은행, 정보 유출 고객에 명의보호 1년 지원...금융사기 최대 1000만... (womentimes.co.kr) https://www.womentimes.co.kr/news/articleView.html?idxno=108880
+- 금감원, 69개 부서로 확대… 선제 감독·제재 힘 싣는다 (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=733570
+- 젠슨 황, 공개 일정 줄이다 내년 1월 CES 2027 무대 선다…서버 임대 구... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183792
+- LG화학·HD현대일렉트릭 상승랠리…밸류업 투자심리 살아나나 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514807
+- 카톡서 상품 추천·결제까지…카카오 AI 에이전트 플랫폼 출시 (yna.co.kr) https://www.yna.co.kr/view/AKR20261216127000017?input=1195m
+- MS, AI 에이전트 실행·운영 체계 고도화 ··· 기업 AX 확산 지원 (datanet.co.kr) https://www.datanet.co.kr/news/articleView.html?idxno=301324
+- 금감원 조직개편·인사 단행…디지털 보안 ·민생특사경·회계감리 등 신... (newsis.com) https://www.newsis.com/view/NISX20261216_0003911630
+- 자취 감춘 '연말 특수'...신세계·롯데·현대百, 연말 실적 '먹구름' (opinionnews.co.kr) http://www.opinionnews.co.kr/news/articleView.html?idxno=148457
+- 사이버네틱스, AI 사주 데이터로 읽은 2026년…크리스마스 100일 전 연애... (venturesquare.net) https://www.venturesquare.net/1137614/
+- 해태제과, 오예스 ‘빅위시케이크’ (cooknchefnews.com) https://cooknchefnews.com/news/view/1065575682195250
+- 구글까지 뛰어들었다…일상형 AI 에이전트 시장 '4파전' 본격화 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=723051
+- 3년 4개월 만의 부분변경… '더 뉴 싼타페' 공개 242마력 차세대 하브 등... (starnewskorea.com) https://www.starnewskorea.com/business-life/2026/12/16/2026121615010173142
+- 컴투스홀딩스, 신작 MMORPG ‘아스발드: 잔영’ 글로벌 사전예약 시작 (dizzotv.com) https://www.dizzotv.com/site/data/html_dir/2026/12/16/2026121680115.html
+- 대전시, '온통대전 카드 정보 유출 가능성'... 328명 카드 재발급 권고 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=520078
+- OK저축은행, 정보 유출 고객 전원에 1년간 명의보호 서비스 (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103331
+- [금융 브리핑] 신한금융·하나금융·iM금융·BNK금융 (niceeconomy.co.kr) https://www.niceeconomy.co.kr/news/articleView.html?idxno=92346
+- 금감원, 디지털금융 보안 국 신설…금소처엔 집행력 강화 (kbanker.co.kr) https://www.kbanker.co.kr/news/articleView.html?idxno=226691

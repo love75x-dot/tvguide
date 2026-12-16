@@ -1,16 +1,28 @@
 {
- "updated": "2026-12-16T14:08:36.765788+09:00",
+ "updated": "2026-12-16T15:08:40.427302+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 42,
+   "count": 43,
    "angles": [
     "에 좋은",
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "성남시, 독감 환자 급증에 예방접종 권고",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505062",
+     "t": "2026-12-16T14:57:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
+    {
+     "title": "성남시 \" 독감 앓았어도 예방접종해야\"... 겨울철 재감염 주의보",
+     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330188",
+     "t": "2026-12-16T14:26:00+09:00",
+     "by": "pointdaily.co.kr"
+    },
     {
      "title": "[건강 365] 독감 열 내린 지 며칠 만에 또 고열? 기침과 누런 가래 동반...",
      "link": "https://www.kyosu.net/news/articleView.html?idxno=213862",
@@ -28,18 +40,49 @@
      "link": "https://news.jtbc.co.kr/article/NB12333184?influxDiv=NAVER",
      "t": "2026-12-16T09:15:00+09:00",
      "by": "jtbc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "혈당",
+   "kind": "질환·증상",
+   "count": 33,
+   "angles": [
+    "부작용",
+    "에 좋은",
+    "효능",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "혈당 이 높으면 스트레스를 덜 느낀다… 초콜릿 당겼던 이유",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601282.html",
+     "t": "2026-12-16T15:01:00+09:00",
+     "by": "health.chosun.com"
     },
     {
-     "title": "성남시, 독감 앓은 뒤에도 백신 권고",
-     "link": "http://www.breaknews.com/1260535",
-     "t": "2026-12-16T08:56:00+09:00",
-     "by": "breaknews.com"
-    },
-    {
-     "title": "유럽 15개국 독감 양성률 10% 넘어…ECDC, 연말 모임 앞두고 예방접종 당...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631770",
-     "t": "2026-12-16T08:20:00+09:00",
+     "title": "엠서클 '웰다', 기업 건강검진 사후 관리 성과… 혈당 위험군 66.7% 개선",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631942",
+     "t": "2026-12-16T14:26:00+09:00",
      "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "건강검진 이후 혈당 까지 관리 … 대웅 관계사 엠서클, 기업 헬스케어 시...",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650227.html",
+     "t": "2026-12-16T14:04:00+09:00",
+     "by": "biz.newdaily.co.kr"
+    },
+    {
+     "title": "웰다, 연속 혈당 측정 활용한 임직원 건강 관리 프로그램 완주율 96.8%",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142403",
+     "t": "2026-12-16T14:04:00+09:00",
+     "by": "e-science.co.kr"
+    },
+    {
+     "title": "美 당뇨병학회, “인슐린 안 써도 연속 혈당 측정기 사용” 권고",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601624.html",
+     "t": "2026-12-16T13:25:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   },
@@ -83,49 +126,6 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=852090",
      "t": "2026-12-15T19:08:00+09:00",
      "by": "jemin.com"
-    }
-   ]
-  },
-  {
-   "name": "혈당",
-   "kind": "질환·증상",
-   "count": 31,
-   "angles": [
-    "부작용",
-    "에 좋은",
-    "효능",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "건강검진 이후 혈당 까지 관리 … 대웅 관계사 엠서클, 기업 헬스케어 시...",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650227.html",
-     "t": "2026-12-16T14:04:00+09:00",
-     "by": "biz.newdaily.co.kr"
-    },
-    {
-     "title": "웰다, 연속 혈당 측정 활용한 임직원 건강 관리 프로그램 완주율 96.8%",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142403",
-     "t": "2026-12-16T14:04:00+09:00",
-     "by": "e-science.co.kr"
-    },
-    {
-     "title": "美 당뇨병학회, “인슐린 안 써도 연속 혈당 측정기 사용” 권고",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601624.html",
-     "t": "2026-12-16T13:25:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "' 혈당 뚝' 당뇨환자 공통점…\"마운자로 맞았어요\"",
-     "link": "https://www.newsis.com/view/NISX20261216_0003911236",
-     "t": "2026-12-16T12:44:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "매일 만 보 걸어도 소용없다?…전문가가 짚은 골다공증· 혈당 관리 법",
-     "link": "https://www.newsis.com/view/NISX20261215_0003909061",
-     "t": "2026-12-16T03:00:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
@@ -337,6 +337,48 @@
    ]
   },
   {
+   "name": "우유",
+   "kind": "식품·제철",
+   "count": 12,
+   "angles": [
+    "먹는 법",
+    "효능",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "어르신 우유 지원, 건강한 노후 돕고 사회경제적 부담 줄인다.",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=407795",
+     "t": "2026-12-16T14:48:00+09:00",
+     "by": "fntoday.co.kr"
+    },
+    {
+     "title": "우유자조금관리위원회, 초고령사회 영양복지... 우유 지원이 중요한 이...",
+     "link": "https://www.etoday.co.kr/news/view/2661724",
+     "t": "2026-12-16T14:40:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "다이어트 중 우유 마시면 살찐다?… 과체중·비만 성인 74명 연구 결과 는",
+     "link": "https://kormedi.com/?p=2922752",
+     "t": "2026-12-16T09:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "다이어트 중 우유 마시면 살찐다?… 과체중 비만 성인 연구 결과 보니",
+     "link": "https://kormedi.com/?p=2922752",
+     "t": "2026-12-16T09:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "“우유에 넣어 아침으로 먹는다” … 황신혜가 추천한 ‘살 빠지는 씨앗...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121502645.html",
+     "t": "2026-12-16T03:31:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "혈압",
    "kind": "질환·증상",
    "count": 11,
@@ -371,48 +413,6 @@
      "link": "https://gg.newdaily.co.kr/site/data/html/2026/12/15/2026121550245.html",
      "t": "2026-12-15T14:44:00+09:00",
      "by": "gg.newdaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "우유",
-   "kind": "식품·제철",
-   "count": 10,
-   "angles": [
-    "먹는 법",
-    "효능",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "다이어트 중 우유 마시면 살찐다?… 과체중·비만 성인 74명 연구 결과 는",
-     "link": "https://kormedi.com/?p=2922752",
-     "t": "2026-12-16T09:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "다이어트 중 우유 마시면 살찐다?… 과체중 비만 성인 연구 결과 보니",
-     "link": "https://kormedi.com/?p=2922752",
-     "t": "2026-12-16T09:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“우유에 넣어 아침으로 먹는다” … 황신혜가 추천한 ‘살 빠지는 씨앗...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121502645.html",
-     "t": "2026-12-16T03:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "'우유' 체내 수분 유지 영양 보충 효과 적 식품",
-     "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76188",
-     "t": "2026-12-15T16:32:00+09:00",
-     "by": "amnews.co.kr"
-    },
-    {
-     "title": "노년층 식습관 바꾼 국산 우유…10명 중 8명 섭취 늘어",
-     "link": "https://www.sidae.com/article/2026121516112278663",
-     "t": "2026-12-15T16:17:00+09:00",
-     "by": "sidae.com"
     }
    ]
   },
@@ -736,41 +736,6 @@
    ]
   },
   {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 4,
-   "angles": [
-    "효능",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "“걷기도 힘들었는데, 48kg 감량” 50대 남성, 비결로 꼽은 ‘혈당 푸드...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401832.html",
-     "t": "2026-12-14T19:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "‘갱단의 나라’ 엘살바도르의 대변신…’부켈레 효과 ’로 이제는 걷기 ...",
-     "link": "https://www.chosun.com/international/international_general/2026/12/14/KC65NV4JDVHR5PHVKGSEGMB5XU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-14T14:27:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "\"만보 걷기? 집에서 '이것' 2분만 하라\"…의사가 말하는 노화 방지법",
-     "link": "https://www.newsis.com/view/NISX20261213_0003906871",
-     "t": "2026-12-13T16:28:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "하루 45분 몰아서 걷기 vs 5분씩 나눠 걷기…효과 달랐다",
-     "link": "https://www.ajunews.com/view/20261213134124195",
-     "t": "2026-12-13T15:02:00+09:00",
-     "by": "ajunews.com"
-    }
-   ]
-  },
-  {
    "name": "견과류",
    "kind": "식품·제철",
    "count": 4,
@@ -803,6 +768,41 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=421963",
      "t": "2026-12-14T11:52:00+09:00",
      "by": "vegannews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "노로바이러스",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "완주군, 겨울철 노로바이러스 식중독 예방 총력",
+     "link": "http://www.jeollailbo.com/news/articleView.html?idxno=820003",
+     "t": "2026-12-16T14:16:00+09:00",
+     "by": "jeollailbo.com"
+    },
+    {
+     "title": "완주군, 겨울철 노로바이러스 확산 주의보…예방수칙 강화",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724733",
+     "t": "2026-12-16T12:58:00+09:00",
+     "by": "newsfreezone.co.kr"
+    },
+    {
+     "title": "완주군, 겨울철 노로바이러스 주의 당부…급식소·음식점 위생 점검 강...",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97836",
+     "t": "2026-12-16T12:42:00+09:00",
+     "by": "thefairnews.co.kr"
+    },
+    {
+     "title": "[ 건강 정보] 노로바이러스, 손 소독제보다 '비누 손 씻기'로 예방",
+     "link": "http://www.doctorstimes.com/news/articleView.html?idxno=241581",
+     "t": "2026-12-15T14:08:00+09:00",
+     "by": "doctorstimes.com"
     }
    ]
   },
@@ -876,31 +876,30 @@
    ]
   },
   {
-   "name": "노로바이러스",
-   "kind": "질환·증상",
+   "name": "걷기",
+   "kind": "운동·생활",
    "count": 3,
    "angles": [
-    "부작용",
-    "에 좋은"
+    "효능"
    ],
    "items": [
     {
-     "title": "완주군, 겨울철 노로바이러스 확산 주의보…예방수칙 강화",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724733",
-     "t": "2026-12-16T12:58:00+09:00",
-     "by": "newsfreezone.co.kr"
+     "title": "“걷기도 힘들었는데, 48kg 감량” 50대 남성, 비결로 꼽은 ‘혈당 푸드...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401832.html",
+     "t": "2026-12-14T19:01:00+09:00",
+     "by": "health.chosun.com"
     },
     {
-     "title": "완주군, 겨울철 노로바이러스 주의 당부…급식소·음식점 위생 점검 강...",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97836",
-     "t": "2026-12-16T12:42:00+09:00",
-     "by": "thefairnews.co.kr"
+     "title": "‘갱단의 나라’ 엘살바도르의 대변신…’부켈레 효과 ’로 이제는 걷기 ...",
+     "link": "https://www.chosun.com/international/international_general/2026/12/14/KC65NV4JDVHR5PHVKGSEGMB5XU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-14T14:27:00+09:00",
+     "by": "chosun.com"
     },
     {
-     "title": "[ 건강 정보] 노로바이러스, 손 소독제보다 '비누 손 씻기'로 예방",
-     "link": "http://www.doctorstimes.com/news/articleView.html?idxno=241581",
-     "t": "2026-12-15T14:08:00+09:00",
-     "by": "doctorstimes.com"
+     "title": "\"만보 걷기? 집에서 '이것' 2분만 하라\"…의사가 말하는 노화 방지법",
+     "link": "https://www.newsis.com/view/NISX20261213_0003906871",
+     "t": "2026-12-13T16:28:00+09:00",
+     "by": "newsis.com"
     }
    ]
   },

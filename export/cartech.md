@@ -1,18 +1,18 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-17 03:51 (한국 시간)
+갱신: 2026-12-17 04:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **자율주행** (언론사 44곳)
+1. **자율주행** (언론사 45곳)
+   - EU는 ' 테슬라 자율주행' 허용하는데…한국은? https://biz.sbs.co.kr/article_hub/20000353288?division=NAVER
    - 유럽도 테슬라 자율주행 허용…한국은 검토 중 https://news.sbs.co.kr/news/endPage.do?news_id=N1008896657&plink=ORI&cooper=NAVER
    - 머스크 설득 2년만에… EU, 테슬라 자율주행 허용 https://www.chosun.com/economy/auto/2026/12/17/Q2NOV2R6EBCMHGJSD7PS7OEJ4Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - EU 27개국 문턱 넘는 테슬라 자율주행 …국토부 "안전성 검증 우선" https://www.nocutnews.co.kr/news/6623077?utm_source=naver&utm_medium=article&utm_campaign=20261216232030
 2. **전기차** (언론사 38곳)
    - [취재일기] 촉박한 전기차 골든타임, 이젠 ‘간극’ 메울 시간 https://www.joongang.co.kr/article/25488283
    - 현대차, 2035년까지 전기차 충전기 '25만기' 확대 https://www.ksilbo.co.kr/news/articleView.html?idxno=1075456
    - “이제 독일차 끝난 건가”…中 전기차 몰다 눈물 흘린 독일 유튜버 https://www.edaily.co.kr/News/Read?newsId=01079126645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-3. **현대차** (언론사 28곳)
+3. **현대차** (언론사 29곳)
+   - " 신차 급 환골탈태로 돌아왔다"… 현대차, 차세대 하이브리드·AI 품은 '더... https://www.woodkorea.co.kr/news/articleView.html?idxno=93243
    - 현대차 싼타페 ‘ 신차 급 변신’… 판매 부진 뚫는다 https://www.chosun.com/economy/auto/2026/12/17/AGFR4V43PJF27AQQ5AO64U2E4I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 현대차, 2035년까지 전기차 충전기 '25만기' 확대 https://www.ksilbo.co.kr/news/articleView.html?idxno=1075456
-   - 앞서가는 테슬라…국토부, 현대차 때문에 FSD 막는다? https://news.sbs.co.kr/news/endPage.do?news_id=N1008896488&plink=ORI&cooper=NAVER
 4. **싼타페** (언론사 27곳)
    - 현대차 싼타페 ‘ 신차 급 변신’… 판매 부진 뚫는다 https://www.chosun.com/economy/auto/2026/12/17/AGFR4V43PJF27AQQ5AO64U2E4I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - ‘아빠차’ 싼타페의 변신… 디자인 혹평 씻어낼까 https://www.kmib.co.kr/article/20261216502469
@@ -58,7 +58,7 @@
    - 혼다코리아, CB500·CBR500R로 미들급 공략 본격화 https://www.sisaon.co.kr/news/articleView.html?idxno=206955
 
 ## 지금 IT 이슈
-1. **모두** (언론사 34곳)
+1. **모두** (언론사 32곳)
    - “해외 AI 성능의 90%”라더니… 실망 안긴 ‘모두의 AI ’ https://www.chosun.com/economy/tech_it/2026/12/17/6HYGZVCO5ZB7ZHTPHCUVZV6ICU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - “모두의 AI , 정략적 반대 말라”…이 대통령, 순방 중에도 반박 https://www.joongang.co.kr/article/25488288
    - [취재수첩] '모두의 AI '에 스타트업 자리는 있나 https://www.hankyung.com/article/2026121645671
@@ -66,14 +66,14 @@
    - 북한 바이낸스 해킹 63억 6,000만 달러 중 27억 달러 동결…소유권 반환... https://www.wikitree.co.kr/articles/1183903
    - 네슬레 본사 이어 네슬레코리아 해킹 ···입사지원 정보 포함 https://www.nbntv.co.kr/news/articleView.html?idxno=4029171
    - [경제포커스] 해킹 보다 무서운 ‘Q데이’ 닥친다 https://www.chosun.com/opinion/economic_focus/2026/12/17/7YYNXVW7VBHFJP6HE3R2SUEX3Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-3. **네이버** (언론사 23곳)
-   - 미용실 예약할때 됐죠?… 네이버 AI 비서 띄웠다 https://www.donga.com/news/Economy/article/all/20261216/135213787/2
-   - “쿠폰가 비교 8배 빨라”… 네이버 AI 비서 ‘버드’ 등판 https://www.kmib.co.kr/article/20261216502461
-   - 네이버 '버드' 참전으로 완성된 韓 AI 에이전트시장 대진표···핵심은? https://www.globale.co.kr/news/articleView.html?idxno=42299
-4. **에이전트** (언론사 19곳)
+3. **에이전트** (언론사 20곳)
+   - 네이버 AI 에이전트 '버드'… 취향 기억해 예약, 쇼핑·출장준비도 척척 https://www.mt.co.kr/tech/2026/12/17/2026121619465161971
    - [미국 특징주] 어도비, ' AI 쇼핑 에이전트' 공략 나섰다…브랜드용 AI 에... https://www.newspim.com/news/view/20261217000024
    - 정보 유출 넘어 '안방' 내주는 AI 에이전트 침해 사고 "실행 권한 뚫린다... https://www.globale.co.kr/news/articleView.html?idxno=42303
-   - 피클·뮤즈와 맞대결, 네이버 일상 AI 에이전트 '버드' 출격 https://www.globale.co.kr/news/articleView.html?idxno=42298
+4. **네이버** (언론사 24곳)
+   - 네이버 AI 에이전트 '버드'… 취향 기억해 예약, 쇼핑·출장준비도 척척 https://www.mt.co.kr/tech/2026/12/17/2026121619465161971
+   - 미용실 예약할때 됐죠?… 네이버 AI 비서 띄웠다 https://www.donga.com/news/Economy/article/all/20261216/135213787/2
+   - “쿠폰가 비교 8배 빨라”… 네이버 AI 비서 ‘버드’ 등판 https://www.kmib.co.kr/article/20261216502461
 5. **유출** (언론사 20곳)
    - 웅진씽크빅 '딸기콩', 개인정보 유출은 없었지만 단독 앱 서비스 종료 https://www.globale.co.kr/news/articleView.html?idxno=42304
    - 웅진씽크빅, "개인정보 유출 없다"던 딸기콩 결국 접는다 https://www.nbntv.co.kr/news/articleView.html?idxno=4029175
@@ -84,6 +84,9 @@
    - 산림청, 지방산림청·산하기관 보안 협력 강화… 취약점 상시 점검에 초... https://www.youngnong.co.kr/news/articleView.html?idxno=72837
 
 ## 최근 자동차·오토바이 소식
+- EU는 ' 테슬라 자율주행' 허용하는데…한국은? (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000353288?division=NAVER
+- 테슬라 주행 보조, EU 27개국서 승인…프랑스는 내년 1월 가동 전망 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121617331968349a1f309431_1
+- " 신차 급 환골탈태로 돌아왔다"… 현대차, 차세대 하이브리드·AI 품은 '더... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93243
 - EU·인도, FTA 서명…전세계 GDP ¼·20억명 거대시장 탄생 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740971&ref=A
 - EU '메이드 인 유럽'서 韓·日부품 제외 추진…17일 회원국 표결 (news1.kr) https://www.news1.kr/world/europe/6389510
 - 테슬라, 캘리포니아 무인 시험 주행 허가 신청…DMV 심사 착수 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=852400
@@ -101,11 +104,15 @@
 - 배달 오토바이 막은 청담동 아파트, 배민·쿠팡에 공문 보내 사태 해결... (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60801
 - 伊 코마우·핀칸티에리, 조선소용 자율 이동형 용접 로봇 개발 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50153
 - 국산차 최고가 GV90, 최대 몸집에 편의는 일등석 (donga.com) https://www.donga.com/news/Economy/article/all/20261216/135213865/2
-- [취재일기] 촉박한 전기차 골든타임, 이젠 ‘간극’ 메울 시간 (joongang.co.kr) https://www.joongang.co.kr/article/25488283
-- 고찬양 서울시의원, 제18회 우수의정대상 수상 (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=408170
-- ‘아빠차’ 싼타페의 변신… 디자인 혹평 씻어낼까 (kmib.co.kr) https://www.kmib.co.kr/article/20261216502469
 
 ## 최근 IT 소식
+- 전자업계, 소비자 접점 강화하는 체험단 프로그램 확산 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612170409003?pt=nv
+- 미 징병 등록제 대전환… 연방정부가 자동 등록 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512767
+- 젤렌스키, 전쟁 멈추면 사임...러시아 회담 거부·중립국 협상 역제안 (g-enews.com) https://www.g-enews.com/view.php?ud=20261217040329528920990b2dc5_1
+- 블록체인 베팅한 공대생, 과일 팔던 의대생…이젠 ' AI 비서' 판 키운다 (mt.co.kr) https://www.mt.co.kr/future/2026/12/17/2026121613583438366
+- "신차급 환골탈태로 돌아왔다"… 현대차, 차세대 하이브리드·AI 품은 '더... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93243
+- 헬리녹스, 공식 앱 ‘Helinox Garage’ 출시 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612170355003?pt=nv
+- 네이버 AI 에이전트 '버드'… 취향 기억해 예약, 쇼핑·출장준비도 척척 (mt.co.kr) https://www.mt.co.kr/tech/2026/12/17/2026121619465161971
 - 복잡한 급여기준, AI 로 쉽게 찾도록…심평원, 심사·청구 AI 지원 (medigatenews.com) https://www.medigatenews.com/news/1072177081
 - 삼성전자, 텍사스 투자 370억→1,330억 달러로 확대…2나노 이하 팹 3곳... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183906
 - 스토어링크, AI 검색 최적화 플랫폼 ‘GEO링크’ 공식 출시 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612170332003?pt=nv
@@ -119,10 +126,3 @@
 - “출근룩 골라줘” 한마디에 상품 추천… AI 비서 주목하는 유통업체 (kmib.co.kr) https://www.kmib.co.kr/article/20261216502305
 - “그날 마신 와인, 이제 AI 가 기억해 준다”···캐치테이블, AI 기반 ‘... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612170229003?pt=nv
 - 피즈글리 스튜디오 '체이싱: 칼레이도라이더', 17일 오전 11시 '두근두근... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229150
-- 포커 족보가 곧 타워가 된다! 로그라이크 신작 '시왕: 저승 포커 디펜스... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229149
-- 갤럭시 Z 폴드9, 배터리 100~250mAh 키우고 얇아진다…카메라는 폴드8 그... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183902
-- 북한 바이낸스 해킹 63억 6,000만 달러 중 27억 달러 동결…소유권 반환... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183903
-- 사이버펑크 의족 의수 파는 ‘크롬 샵 시뮬레이터’ 공개 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785405
-- 스도쿠의 숫자 대신 용의자를 배치한다! 추리 퍼즐 '라이도쿠' 무료 데... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229146
-- [뉴스이슈&비즈] 초등 저학년 학원비까지 공제…연말정산 혜택 어디까지 (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82745
-- 한투·한화운용 내년 공통 키워드 'SHEEP'…세부 전략은 달라 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=895171

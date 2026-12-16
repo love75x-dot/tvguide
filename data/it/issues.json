@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-17T03:51:07.910297+09:00",
+ "updated": "2026-12-17T04:08:36.887598+09:00",
  "all": [
   {
    "name": "모두",
-   "count": 34,
+   "count": 32,
    "items": [
     {
      "title": "“해외 AI 성능의 90%”라더니… 실망 안긴 ‘모두의 AI ’",
@@ -74,45 +74,15 @@
    ]
   },
   {
-   "name": "네이버",
-   "count": 23,
-   "items": [
-    {
-     "title": "미용실 예약할때 됐죠?… 네이버 AI 비서 띄웠다",
-     "link": "https://www.donga.com/news/Economy/article/all/20261216/135213787/2",
-     "t": "2026-12-17T00:31:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "“쿠폰가 비교 8배 빨라”… 네이버 AI 비서 ‘버드’ 등판",
-     "link": "https://www.kmib.co.kr/article/20261216502461",
-     "t": "2026-12-17T00:17:00+09:00",
-     "by": "kmib.co.kr"
-    },
-    {
-     "title": "네이버 '버드' 참전으로 완성된 韓 AI 에이전트시장 대진표···핵심은?",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42299",
-     "t": "2026-12-16T23:42:00+09:00",
-     "by": "globale.co.kr"
-    },
-    {
-     "title": "피클·뮤즈와 맞대결, 네이버 일상 AI 에이전트 '버드' 출격",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42298",
-     "t": "2026-12-16T23:20:00+09:00",
-     "by": "globale.co.kr"
-    },
-    {
-     "title": "[법안돋보기] \" AI 야, 예약하고 결제해 줘\"···네이버·카카오 규제 완...",
-     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262447",
-     "t": "2026-12-16T21:54:00+09:00",
-     "by": "womaneconomy.co.kr"
-    }
-   ]
-  },
-  {
    "name": "에이전트",
-   "count": 19,
+   "count": 20,
    "items": [
+    {
+     "title": "네이버 AI 에이전트 '버드'… 취향 기억해 예약, 쇼핑·출장준비도 척척",
+     "link": "https://www.mt.co.kr/tech/2026/12/17/2026121619465161971",
+     "t": "2026-12-17T03:55:00+09:00",
+     "by": "mt.co.kr"
+    },
     {
      "title": "[미국 특징주] 어도비, ' AI 쇼핑 에이전트' 공략 나섰다…브랜드용 AI 에...",
      "link": "https://www.newspim.com/news/view/20261217000024",
@@ -136,12 +106,42 @@
      "link": "https://www.bloter.net/news/articleView.html?idxno=681604",
      "t": "2026-12-16T22:32:00+09:00",
      "by": "bloter.net"
+    }
+   ]
+  },
+  {
+   "name": "네이버",
+   "count": 24,
+   "items": [
+    {
+     "title": "네이버 AI 에이전트 '버드'… 취향 기억해 예약, 쇼핑·출장준비도 척척",
+     "link": "https://www.mt.co.kr/tech/2026/12/17/2026121619465161971",
+     "t": "2026-12-17T03:55:00+09:00",
+     "by": "mt.co.kr"
     },
     {
-     "title": "'피클' 하루 이용자 150만명 돌파…국내외 AI 에이전트 경쟁 가열",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2032006",
-     "t": "2026-12-16T22:12:00+09:00",
-     "by": "m-i.kr"
+     "title": "미용실 예약할때 됐죠?… 네이버 AI 비서 띄웠다",
+     "link": "https://www.donga.com/news/Economy/article/all/20261216/135213787/2",
+     "t": "2026-12-17T00:31:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "“쿠폰가 비교 8배 빨라”… 네이버 AI 비서 ‘버드’ 등판",
+     "link": "https://www.kmib.co.kr/article/20261216502461",
+     "t": "2026-12-17T00:17:00+09:00",
+     "by": "kmib.co.kr"
+    },
+    {
+     "title": "네이버 '버드' 참전으로 완성된 韓 AI 에이전트시장 대진표···핵심은?",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42299",
+     "t": "2026-12-16T23:42:00+09:00",
+     "by": "globale.co.kr"
+    },
+    {
+     "title": "피클·뮤즈와 맞대결, 네이버 일상 AI 에이전트 '버드' 출격",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42298",
+     "t": "2026-12-16T23:20:00+09:00",
+     "by": "globale.co.kr"
     }
    ]
   },

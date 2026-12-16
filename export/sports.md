@@ -1,11 +1,11 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-17 03:51 (한국 시간)
+갱신: 2026-12-17 04:08 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 68건) · 많이 다룬 방향: 대표팀, 이적·계약, 부상, 경기 결과
 - **손흥민** (축구, 기사 58건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **안세영** (기타 종목, 기사 52건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **안세영** (기타 종목, 기사 53건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **이강인** (축구, 기사 47건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **김민재** (축구, 기사 15건) · 많이 다룬 방향: 대표팀, 부상, 경기 결과, 이적·계약
+- **김민재** (축구, 기사 16건) · 많이 다룬 방향: 대표팀, 부상, 경기 결과, 이적·계약
 - **이정후** (야구, 기사 14건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **KLPGA** (골프, 기사 11건) · 많이 다룬 방향: 경기 결과
 - **V리그** (배구, 기사 11건) · 많이 다룬 방향: 경기 결과, 부상
@@ -44,6 +44,9 @@
    - ‘유도 전설’ 정훈 용인대 학장, 제37대 경기 도체육회장 당선 https://view.asiae.co.kr/article/2026121619142350965
 
 ## 최근 24시간 스포츠 소식
+- '프리미어리그 공공재' 감독의 확신! "모든 것을 갖추고 있다"…맨체스... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121616022145087
+- " 김민재 68분 만에 퇴장" 독일이 놀랐다!…스카이스포츠도 KIM 거론→'X-... (xportsnews.com) https://www.xportsnews.com/article/2229708
+- [오피셜] 깜짝 '공식발표', 안세영 초대박!…배드민턴 2032 올림픽 정식... (xportsnews.com) https://www.xportsnews.com/article/2229709
 - 한국에 갈 생각은 없나, 일본판 역수출 신화였는데…은퇴 위기에 파격 ... (osen.co.kr) http://www.osen.co.kr/article/G1112924369
 - [김포FC] 화성FC에 0-1 석패…시즌 최종전 아쉬운 패배로 마무리 (stardailynews.co.kr) https://www.stardailynews.co.kr/news/articleView.html?idxno=604645
 - 극적으로 돌아온 모레노 첫 구상은?...세대교체 절실 (ytn.co.kr) https://www.ytn.co.kr/_ln/0107_202612170328377074
@@ -71,6 +74,3 @@
 - 4년 동안 2차례 우승 주역 포수였는데…FA 박동원, 4년 계약 제안도 못 ... (osen.co.kr) http://www.osen.co.kr/article/G1112924418
 - 류현진 "LA다저스 계약 당시, 20초만에 65억 벌었다" (라스) (xportsnews.com) https://www.xportsnews.com/article/2229694
 - "린단 이겼고 안세영을 이겼다!"…'中 배드민턴 히딩크'에 14억 대륙 열... (xportsnews.com) https://www.xportsnews.com/article/2229695
-- ENC, 로블록스와 손잡고 신규 종목 '라이벌' 채택 (inven.co.kr) https://www.inven.co.kr/webzine/news/?news=324650
-- '이럴 수가' 이강인 에게는 달갑지 않은 소식...아스날, 이미 AT마드리드... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1739135
-- ' FA 인데 에이전트도 없이' 해외여행 다녀온 김호령의 배짱…믿는 구석 ... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-17/202612170100099450007659

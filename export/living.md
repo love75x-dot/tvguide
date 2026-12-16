@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-17 03:51 (한국 시간)
+갱신: 2026-12-17 04:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 301건) · 많이 다룬 방향: 주의
-- **난방** (계절 살림, 기사 102건) · 많이 다룬 방향: 절약, 주의, 추천
+- **난방** (계절 살림, 기사 103건) · 많이 다룬 방향: 절약, 주의, 추천
 - **전기요금** (생활비·절약, 기사 34건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 24건)
 - **에너지바우처** (생활비·절약, 기사 10건)
@@ -33,6 +33,7 @@
 - 할인행사: 블프(~2026-12-24), 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 석포제련소, 지역 난방 취약계층에 '사랑의 연탄' 1만5000장 지원 (newsbrite.net) http://www.newsbrite.net/news/articleView.html?idxno=202177
 - ‘절이고, 삭히고, 말리고’, 겨울을 채우는 맛··· 김장 의 계절 (한국... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612170329003?pt=nv
 - 순복음노원교회 ‘사랑의 김장 ’… 이웃에 4006상자 전달 (kmib.co.kr) https://www.kmib.co.kr/article/20261216502275
 - 한국동서발전, 취약층 김치 나눔·노사 합동 김장 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075429
@@ -52,4 +53,3 @@
 - 한수원, 영덕 에너지 취약계층 주거환경 개선 … 전국 230가구 지원 (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=93909
 - 괴산군, 2년 연속 생활인구 충북 군 단위 1위·생활 만족도 도내 정상 등... (breaknews.com) http://www.breaknews.com/1260924
 - [위키 꿀팁 ] '수건' 한 장을 얼룩에 눌러 보세요…문질러 번지는 일이 줄... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183871
-- 카메라 렌즈 거미줄 무늬, 곰팡이 신호일까 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=423599

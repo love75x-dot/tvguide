@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-17 07:08 (한국 시간)
+갱신: 2026-12-17 08:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **고혈압** (질환·증상, 기사 39건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
+- **고혈압** (질환·증상, 기사 40건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **독감** (질환·증상, 기사 39건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈당** (질환·증상, 기사 39건) · 많이 다룬 방향: 부작용, 효능, 먹는 법, 에 좋은
 - **유방암** (질환·증상, 기사 20건) · 많이 다룬 방향: 부작용, 에 좋은
@@ -10,7 +10,7 @@
 - **다이어트** (운동·생활, 기사 14건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
 - **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법, 효능
 - **우유** (식품·제철, 기사 12건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
-- **혈압** (질환·증상, 기사 11건)
+- **혈압** (질환·증상, 기사 12건)
 - **견과류** (식품·제철, 기사 9건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **당뇨** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 에 좋은
 - **대장암** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 부작용
@@ -18,11 +18,25 @@
 - **노로바이러스** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- 서울시의회, 1월 19일 '당뇨병 학생 시험제도 개선·학교 안전망' 토론회 (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158392
+- “사무실에서 꺼억, 뿡”⋯시도 때도 없는 생리현상, 건강에 무슨 문제... (kormedi.com) https://kormedi.com/?p=2926037
+- "비만치료제 효과 , 체중계 숫자보다 '내장지방' 감소에 주목해야" (jhealthmedia.joins.com) https://jhealthmedia.joins.com/news/articleView.html?idxno=34290
+- “힘 주다가 혈압 상승” 변비 있을 때, 심장도 살펴야 할 이유 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121602010.html
+- "자주 먹었는데"…심장 기능 떨어트리는 '이 음식' (newsis.com) https://www.newsis.com/view/NISX20261216_0003912023
+- NS홈쇼핑, 건강기능식품 표시·광고 실무교육 진행 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=213228
+- 통풍약 콜히친, 복잡 관상동맥 환자 심혈관 예방 검증…삼성서울병원 6... (medicopharma.co.kr) https://www.medicopharma.co.kr/news/articleView.html?idxno=70986
+- 과장·오인 표현 차단해 신뢰 높인다…NS홈쇼핑, 건강기능식품 방송 실... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=97909
+- 남해군, 지역 맞춤형 건강증진사업 성과 인정…정부·기관 표창 3건 수상 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187775
+- 보성군, 제암산 조망 갖춘 야외 족욕장 사계절 운영 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187732
+- [닫힌 문 뒤의 사투]④"환자가 치료받을 권리…정신 건강 복지법 다시 손... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121408050084912
+- 대웅제약, JAK3 저해 물질 美 특허…자가면역 신약 개발 선택지 확대 (medicopharma.co.kr) https://www.medicopharma.co.kr/news/articleView.html?idxno=70983
 - "34세에 급성 뇌출혈"…박규리, 외사시 증세 후유증 고백 ('기분 좋은 날... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1738909
 - 대구경북혈액 김기헌 공급팀장 "겨울철 혈액 수급 비상… 건강한 헌혈 ... (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4124034
 - [바디프랜드 신성장②] 일상 건강 관리 영역 넓힌다… 임상·의료기기 개... (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=733454
 - 운동 따로 안했는데 근력 좋아졌다…'이것' 매일 10g씩 먹었더니 [매일... (imaeil.com) https://www.imaeil.com/page/view/2026121408173903177
+- “생선 많이 먹는 사람, 우울증 위험 17% 낮아” (voakorea.com) https://www.voakorea.com/a/8236842.html
 - "검체검사 위수탁 수가인하 정책, 고혈압 관리 악영향" (dailymedi.com) https://dailymedi.com/news/news_view.php?wr_id=943764
+- "검체검사 위수탁 수가인하, 고혈압 관리 악영향" (dailymedi.com) https://dailymedi.com/news/news_view.php?wr_id=943764
 - 순천 신청사 문화스테이션에 '원도심 건강 거점' 문 연다, 21일 시범운영... (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=246293
 - 저항성 고 혈압 최대 97만명…"20년 전 급여기준 바꿔야" (docdocdoc.co.kr) https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045520
 - 제천시보건소, 충북 심뇌혈관 질환 예방 관리사업 특별상 수상…지역 건강... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3784422
@@ -34,17 +48,3 @@
 - “피 눈물 흘려”…건강했던 18세, ‘이 병’ 발병 38시간 만에 숨져, 무... (kormedi.com) https://kormedi.com/?p=2925374
 - [Why] 정부가 항암 특허 낸 검정콩… 대상은 건기식 접고 풀무원은 나또... (biz.chosun.com) https://biz.chosun.com/distribution/food/2026/12/17/XPP3SXTFPRD4FA7PG3VEGO5IS4/?utm_source=naver&utm_medium=original&utm_campaign=biz
 - 월 1회 비만약ㆍ유전자편집ㆍ맞춤 항암제…내년 임상 '핫 이슈' (medisobizanews.com) http://www.medisobizanews.com/news/articleView.html?idxno=145632
-- 암 치료 넘어 치료제 개발로…'암백신'이 바꿀 의료 현장 [K암백신 골든... (dailian.co.kr) https://www.dailian.co.kr/news/view/1728115/?sc=Naver
-- 지구 지키고 나도 지키는 식단?... 비만 위험 15% 낮춘 '이 식단'은 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71514
-- 사각지대에 놓인 '난치성 고혈압', 진단·치료 체계 확립해야 (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416486
-- 오래 사는 젊은 암 생존자, 치료 후 '체중 관리'가 예후 결정 (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416249
-- 제약사들 잇따라 노안 치료제 도전, 2027년 경쟁 원년 되나 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551568
-- 뇌 오가노이드부터 실로시빈 진통까지…2026년 주목할 전임상 연구 10선 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551572
-- 당뇨 위험 낮추는 견과류, 비밀은 장 속에 있다 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551534
-- 손대지 않는 초음파 소독, 절제 없는 자궁경부 치료 도전 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172584&ref=naverpc
-- 췌장암부터 고형암 CAR-T까지…항암 치료 질서 바뀐다 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172586&ref=naverpc
-- GLP-1 이용자 식비 줄여도 영양제엔 지갑 연다…약국서도 문의↑ (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551508
-- 위장약 먹어도 계속 메스껍다면…하루 24명 숨지는 췌장암의 경고 (segye.com) https://www.segye.com/newsView/20261217501178?OutUrl=naver
-- 비만약 열풍 잇는 항암제, 2027년 국내 바이오 기술이전 촉각 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551530
-- “열량 낮은데 영양 알차다” 지금 딱 맛있는 ‘매생이’, 이렇게 드세... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121602306.html
-- [헬스&라이프] 연말 건강검진 미뤘다면…C형간염 검사도 챙겨야 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121616103293958

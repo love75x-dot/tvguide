@@ -1,8 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-17 07:08 (한국 시간)
-## 지금 뜨는 요리
-- **꽃게탕** (오늘N)
-
+갱신: 2026-12-17 08:10 (한국 시간)
 ## 최근 방송·유튜브 레시피 기사
 - 황신혜 “친구가 유명 냉면 맛집 며느리‥시모가 레시피 안 가르쳐줘”... (newsen.com) https://www.newsen.com/news_view.php?uid=202612170559481710
 - 전인화, 남편 유동근 사로잡은 집밥 레시피 공개…시어머니 비법까지 (queen.co.kr) http://www.queen.co.kr/news/articleView.html?idxno=468054
@@ -13,6 +10,4 @@
 - 전인화, ♥유동근 해주는 집밥 공개…"외식 안 해, 시어머니 레시피 받... (atstar1.com) http://www.atstar1.com/news/articleView.html?idxno=6041991
 - 편스토랑 전인화, 시어머니 레시피 공개 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16302023
 - ' 편스토랑 ' 전인화 "유동근 집밥 선호, 외식도 잘 안 해"…요리 내공 공... (slist.kr) https://www.slist.kr/news/articleView.html?idxno=790187
-- 오늘N 맛집 소개, 간장게장·양념게장·꽃게탕 '꽃게 삼총사'…주요 특... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=636420
-- ' 오늘N ' 강화도 간장게장·양념게장·꽃게탕 맛집 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16301314
 - 오세득 셰프, 연말 홈파티 "대하 감바스" 레시피 공개 (sisunnews.co.kr) http://www.sisunnews.co.kr/news/articleView.html?idxno=251570

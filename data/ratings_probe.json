@@ -1,10 +1,10 @@
 {
- "at": "2026-12-17T07:08:33.142887+09:00",
+ "at": "2026-12-17T08:10:45.820816+09:00",
  "sample": {
   "1": {
    "success": true,
    "tab": "terrestrial-daily",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "market": "전국",
    "ch_group": 1,
    "precision": 1,
@@ -17,24 +17,24 @@
      "rank": 1,
      "channel": "KBS1",
      "program": "KBS1일일드라마(엄마가미쳤어요)",
-     "value": 11.6
+     "value": 11.7
     },
     {
      "rank": 2,
      "channel": "KBS2",
      "program": "KBS2일일드라마(욕망의덫)",
-     "value": 9.1
+     "value": 8.4
     }
    ],
-   "latest_daily": "2026-12-15",
+   "latest_daily": "2026-12-16",
    "latest_weekly": "2026-12-07 ~ 2026-12-13",
-   "latest_daily_raw": "20261215",
+   "latest_daily_raw": "20261216",
    "latest_weekly_raw": "20261207-20261213"
   },
   "2": {
    "success": true,
    "tab": "general-daily",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "market": "전국",
    "ch_group": 2,
    "precision": 3,
@@ -47,24 +47,24 @@
      "rank": 1,
      "channel": "JTBC",
      "program": "JTBC뉴스룸",
-     "value": 3.142
+     "value": 2.784
     },
     {
      "rank": 2,
-     "channel": "TV CHOSUN",
-     "program": "TV조선뉴스9",
-     "value": 2.403
+     "channel": "JTBC",
+     "program": "악인취재기",
+     "value": 2.612
     }
    ],
-   "latest_daily": "2026-12-15",
+   "latest_daily": "2026-12-16",
    "latest_weekly": "2026-12-07 ~ 2026-12-13",
-   "latest_daily_raw": "20261215",
+   "latest_daily_raw": "20261216",
    "latest_weekly_raw": "20261207-20261213"
   },
   "3": {
    "success": true,
    "tab": "cable-daily",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "market": "전국",
    "ch_group": 3,
    "precision": 3,
@@ -76,19 +76,19 @@
     {
      "rank": 1,
      "channel": "tvN",
-     "program": "두번째시그널<본>",
-     "value": 5.986
+     "program": "유퀴즈온더블럭<본>",
+     "value": 3.737
     },
     {
      "rank": 2,
      "channel": "ENA",
-     "program": "크래시2<본>",
-     "value": 4.28
+     "program": "나는SOLO<본>",
+     "value": 2.123
     }
    ],
-   "latest_daily": "2026-12-15",
+   "latest_daily": "2026-12-16",
    "latest_weekly": "2026-12-07 ~ 2026-12-13",
-   "latest_daily_raw": "20261215",
+   "latest_daily_raw": "20261216",
    "latest_weekly_raw": "20261207-20261213"
   }
  }

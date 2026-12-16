@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-17 02:08 (한국 시간)
+갱신: 2026-12-17 03:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 39건) · 많이 다룬 방향: 부작용, 효능, 먹는 법, 에 좋은
 - **독감** (질환·증상, 기사 38건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
@@ -18,6 +18,7 @@
 - **노로바이러스** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- “몸에 염증 퍼질라”… 암 위험도 높인다는 ‘소스류’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121602090.html
 - “조용히 살찌우고 있었다”… 내과 의사 경고한 ‘수면 습관’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601905.html
 - “살 빠지는 단백질 식품”… 8kg 뺀 박지윤이 즐긴 ‘생선회’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121602233.html
 - 두 손바닥 맞대보세요… ‘당뇨병’ 드러나는 의외의 1초 동작 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601974.html
@@ -47,4 +48,3 @@
 - 연말 술자리 가진 다음날, 심장 두근거림… 숙취 아닌 '이 질환'일 수도 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71404
 - 김용필, 1년 전 父 방광암 사망..母 그리움 고백 "옆에 있을 땐 몰라"[퍼... (starnewskorea.com) https://www.starnewskorea.com/star/2026/12/16/2026121620445761277
 - 살 빠져서 좋았는데…위고비·마운자로 맞고 '영양결핍' 수두룩 [매일비... (imaeil.com) https://www.imaeil.com/page/view/2026121408174077970
-- "원도심 주민 건강 지킬 새 거점 문 연다"… 손훈모 순천시장, '원도심건... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155527

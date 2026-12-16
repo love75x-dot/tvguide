@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:08:35.545248+09:00",
+ "updated": "2026-12-17T03:08:40.981652+09:00",
  "all": [
   {
    "name": "모두",
@@ -147,7 +147,7 @@
   },
   {
    "name": "유출",
-   "count": 21,
+   "count": 20,
    "items": [
     {
      "title": "웅진씽크빅 '딸기콩', 개인정보 유출은 없었지만 단독 앱 서비스 종료",
@@ -183,8 +183,14 @@
   },
   {
    "name": "보안",
-   "count": 21,
+   "count": 20,
    "items": [
+    {
+     "title": "비트코인 보안 100비트로 약해져도 개인키 하나 깨는 데 전기료 520조 달...",
+     "link": "https://www.wikitree.co.kr/articles/1183905",
+     "t": "2026-12-17T03:10:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "AI 시대 암호 보안 의 약한 고리…기업 94%, 외부업체 서버에 취약점",
      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69686",
@@ -208,12 +214,6 @@
      "link": "http://www.breaknews.com/1260967",
      "t": "2026-12-16T20:58:00+09:00",
      "by": "breaknews.com"
-    },
-    {
-     "title": "세정아이앤씨, 슬소프트와 공공기관 정보 보안 강화",
-     "link": "https://www.fnnews.com/news/202612161839438702",
-     "t": "2026-12-16T18:41:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   }

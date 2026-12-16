@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:08:35.545248+09:00",
+ "updated": "2026-12-17T03:08:40.981652+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -701,6 +701,46 @@
    ]
   },
   {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "“몸에 염증 퍼질라”… 암 위험도 높인다는 ‘소스류’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121602090.html",
+     "t": "2026-12-17T03:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "만성 염증은 왜 심장병을 질투할까?",
+     "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63778",
+     "t": "2026-12-16T14:02:00+09:00",
+     "by": "the-pr.co.kr"
+    },
+    {
+     "title": "라임병균은 어떻게 면역 방어를 피할까…염증 치료의 단서도 찾는다",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631600",
+     "t": "2026-12-15T16:38:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "\"눈 속 염증에 실명까지?\"…주의해야 할 '이 질환 '",
+     "link": "https://www.newsis.com/view/NISX20261215_0003909299",
+     "t": "2026-12-15T11:09:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "임플란트 재수술, 인공치근 재식립 전 골 소실·염증 원인부터 살펴야",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142240",
+     "t": "2026-12-14T16:06:00+09:00",
+     "by": "e-science.co.kr"
+    }
+   ]
+  },
+  {
    "name": "신약",
    "kind": "기타",
    "count": 5,
@@ -737,46 +777,6 @@
      "link": "https://biz.chosun.com/science-chosun/bio/2026/12/16/LZ3S3VKHWBGGZCS6LLXJ6XTD2Q/?utm_source=naver&utm_medium=original&utm_campaign=biz",
      "t": "2026-12-16T09:38:00+09:00",
      "by": "biz.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "만성 염증은 왜 심장병을 질투할까?",
-     "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63778",
-     "t": "2026-12-16T14:02:00+09:00",
-     "by": "the-pr.co.kr"
-    },
-    {
-     "title": "라임병균은 어떻게 면역 방어를 피할까…염증 치료의 단서도 찾는다",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631600",
-     "t": "2026-12-15T16:38:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "\"눈 속 염증에 실명까지?\"…주의해야 할 '이 질환 '",
-     "link": "https://www.newsis.com/view/NISX20261215_0003909299",
-     "t": "2026-12-15T11:09:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "임플란트 재수술, 인공치근 재식립 전 골 소실·염증 원인부터 살펴야",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142240",
-     "t": "2026-12-14T16:06:00+09:00",
-     "by": "e-science.co.kr"
-    },
-    {
-     "title": "잇몸 염증 심하면 임플란트 못 한다? \"서두르면 오히려 손해\"",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631333",
-     "t": "2026-12-14T10:12:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },

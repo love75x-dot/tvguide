@@ -1,7 +1,7 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-17 02:08 (한국 시간)
+갱신: 2026-12-17 03:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **자율주행** (언론사 46곳)
+1. **자율주행** (언론사 45곳)
    - 유럽도 테슬라 자율주행 허용…한국은 검토 중 https://news.sbs.co.kr/news/endPage.do?news_id=N1008896657&plink=ORI&cooper=NAVER
    - 머스크 설득 2년만에… EU, 테슬라 자율주행 허용 https://www.chosun.com/economy/auto/2026/12/17/Q2NOV2R6EBCMHGJSD7PS7OEJ4Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - EU 27개국 문턱 넘는 테슬라 자율주행 …국토부 "안전성 검증 우선" https://www.nocutnews.co.kr/news/6623077?utm_source=naver&utm_medium=article&utm_campaign=20261216232030
@@ -74,16 +74,19 @@
    - [미국 특징주] 어도비, ' AI 쇼핑 에이전트' 공략 나섰다…브랜드용 AI 에... https://www.newspim.com/news/view/20261217000024
    - 정보 유출 넘어 '안방' 내주는 AI 에이전트 침해 사고 "실행 권한 뚫린다... https://www.globale.co.kr/news/articleView.html?idxno=42303
    - 피클·뮤즈와 맞대결, 네이버 일상 AI 에이전트 '버드' 출격 https://www.globale.co.kr/news/articleView.html?idxno=42298
-5. **유출** (언론사 21곳)
+5. **유출** (언론사 20곳)
    - 웅진씽크빅 '딸기콩', 개인정보 유출은 없었지만 단독 앱 서비스 종료 https://www.globale.co.kr/news/articleView.html?idxno=42304
    - 웅진씽크빅, "개인정보 유출 없다"던 딸기콩 결국 접는다 https://www.nbntv.co.kr/news/articleView.html?idxno=4029175
    - 정보 유출 넘어 '안방' 내주는 AI 에이전트 침해 사고 "실행 권한 뚫린다... https://www.globale.co.kr/news/articleView.html?idxno=42303
-6. **보안** (언론사 21곳)
+6. **보안** (언론사 20곳)
+   - 비트코인 보안 100비트로 약해져도 개인키 하나 깨는 데 전기료 520조 달... https://www.wikitree.co.kr/articles/1183905
    - AI 시대 암호 보안 의 약한 고리…기업 94%, 외부업체 서버에 취약점 http://www.newsroad.co.kr/news/articleView.html?idxno=69686
    - 산림청, 지방산림청·산하기관 보안 협력 강화… 취약점 상시 점검에 초... https://www.youngnong.co.kr/news/articleView.html?idxno=72837
-   - 中 AI, 해킹하랬더니 게임에 빠져… 보안 실험 성과 21%↓ https://www.segye.com/newsView/20261216514967?OutUrl=naver
 
 ## 최근 자동차·오토바이 소식
+- 테슬라, 캘리포니아 무인 시험 주행 허가 신청…DMV 심사 착수 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=852400
+- 스마트레이더시스템 상한가…3거래일 37.48% 올라 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=423772
+- '자유 투사' 영 김 미국 하원의원의 목멘 고별 연설…"영원히 젊다...저... (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261217010006995
 - 美·멕시코, G20서 車 관세 인하 합의 불발…美, 중국산 제품·투자 규제... (g-enews.com) https://www.g-enews.com/view.php?ud=2026121618432663099a1f309431_1
 - [뉴스이슈&비즈] 초등 저학년 학원비까지 공제…연말정산 혜택 어디까지 (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82745
 - 텅 빈 운전석, 핸들이 저절로 움직였다 (kmib.co.kr) https://www.kmib.co.kr/article/20261216502250
@@ -101,11 +104,18 @@
 - ‘아빠차’ 싼타페의 변신… 디자인 혹평 씻어낼까 (kmib.co.kr) https://www.kmib.co.kr/article/20261216502469
 - 우려가 현실이 된 백운광장 지하차도 안전대책 (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1797433200806419074
 - 현대차, 2035년까지 전기차 충전기 '25만기' 확대 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075456
-- [구수진의 생활과 화학(11·끝)]전기와 화학의 만남 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075409
-- 울산 스마트시티 준비 착착…내년부터 일상속으로 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075457
-- 中 하이 로보틱스, 로봇 계약대수 3개월 만에 2배 돌파 비결 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50149
 
 ## 최근 IT 소식
+- 비트코인 보안 100비트로 약해져도 개인키 하나 깨는 데 전기료 520조 달... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183905
+- 구글 제미나이 티타늄, 이틀 만에 제로데이 100건 찾았지만 심사 통과한... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183904
+- 앱 없이 문자· AI 로 호출… '돈택시' 시동 (mt.co.kr) https://www.mt.co.kr/future/2026/12/17/2026121619454697003
+- SSD까지 '귀한 몸'… 장밋빛 삼전닉스 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/17/2026121619453754098
+- [2027 해외 유망주] 로블록스 ① 월가 '연쇄 상향'에 GTA 6 고비 넘고 한... (newspim.com) https://www.newspim.com/news/view/20261217000038
+- 티오리 ‘진트(Xint)’ 팀, 24년 간 잠복한 오라클 DB 치명적 제로데이 ... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612170244003?pt=nv
+- “출근룩 골라줘” 한마디에 상품 추천… AI 비서 주목하는 유통업체 (kmib.co.kr) https://www.kmib.co.kr/article/20261216502305
+- “그날 마신 와인, 이제 AI 가 기억해 준다”···캐치테이블, AI 기반 ‘... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612170229003?pt=nv
+- 피즈글리 스튜디오 '체이싱: 칼레이도라이더', 17일 오전 11시 '두근두근... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229150
+- 포커 족보가 곧 타워가 된다! 로그라이크 신작 '시왕: 저승 포커 디펜스... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229149
 - 갤럭시 Z 폴드9, 배터리 100~250mAh 키우고 얇아진다…카메라는 폴드8 그... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183902
 - 북한 바이낸스 해킹 63억 6,000만 달러 중 27억 달러 동결…소유권 반환... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183903
 - 사이버펑크 의족 의수 파는 ‘크롬 샵 시뮬레이터’ 공개 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785405
@@ -116,13 +126,3 @@
 - 웅진씽크빅 '딸기콩', 개인정보 유출은 없었지만 단독 앱 서비스 종료 (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42304
 - 고점서 '반토막' 삼전 17만원대인데…"지금이 기회"라는 고수의 조언 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160097&t=NN
 - 로블록스 '라이벌즈', e스포츠 네이션스컵 공식 종목 합류 (yna.co.kr) https://www.yna.co.kr/view/AKR20261216165500017?input=1195m
-- 대자보 추천 모아 라이브 방송 안건으로…카카오게임즈 '도깨비의세계'... (xportsnews.com) https://www.xportsnews.com/article/2229432
-- 웅진씽크빅, "개인정보 유출 없다"던 딸기콩 결국 접는다 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029175
-- 어른들은 볼 수 없는 세계, 펄어비스 '도깨비' 신규 게임 플레이 공개…... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229143
-- 브로드컴, AI 가 파헤친 오픈소스 DB 구멍 겨냥…패치 자동화 내놨다 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=852396
-- [미국 특징주] 어도비, ' AI 쇼핑 에이전트' 공략 나섰다…브랜드용 AI 에... (newspim.com) https://www.newspim.com/news/view/20261217000024
-- "코 막고라도 엔비디아 보유해야"…메모리는 여전히 불안[박신영의 개장... (hankyung.com) https://www.hankyung.com/article/202612174948i
-- 농진청, ‘2026년 AI 이삭이·애즈티스(ASTIS) 활용 경진대회’ 개최 (newsam.co.kr) https://www.newsam.co.kr/news/article.html?no=44744
-- 정보 유출 넘어 '안방' 내주는 AI 에이전트 침해 사고 "실행 권한 뚫린다... (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42303
-- D램 현물 가격 하락… 메모리 초호황기 정점 오나 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/17/IFZ5NL3GXRC6TP3TNB6YG5TNA4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- “해외 AI 성능의 90%”라더니… 실망 안긴 ‘모두의 AI ’ (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/17/6HYGZVCO5ZB7ZHTPHCUVZV6ICU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news

@@ -1,11 +1,11 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-17 02:08 (한국 시간)
+갱신: 2026-12-17 03:08 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 68건) · 많이 다룬 방향: 대표팀, 이적·계약, 부상, 경기 결과
 - **손흥민** (축구, 기사 58건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **안세영** (기타 종목, 기사 51건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **안세영** (기타 종목, 기사 52건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **이강인** (축구, 기사 47건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **김민재** (축구, 기사 13건) · 많이 다룬 방향: 부상, 경기 결과, 이적·계약, 대표팀
+- **김민재** (축구, 기사 14건) · 많이 다룬 방향: 대표팀, 부상, 경기 결과, 이적·계약
 - **이정후** (야구, 기사 13건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **KLPGA** (골프, 기사 11건) · 많이 다룬 방향: 경기 결과
 - **V리그** (배구, 기사 11건) · 많이 다룬 방향: 경기 결과, 부상
@@ -44,6 +44,11 @@
    - ‘유도 전설’ 정훈 용인대 학장, 제37대 경기 도체육회장 당선 https://view.asiae.co.kr/article/2026121619142350965
 
 ## 최근 24시간 스포츠 소식
+- " 김민재 , 콤파니 감독을 위기에서 구해야 한다" 獨 매체 바이에른 뮌헨... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1739211
+- KIA는 1차지명 특급 유망주 데려갔다…LG도 보상선수 역습 가능? 100억 F... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025559
+- '2032 올림픽에서도 안세영 본다?' BWF 반가운 발표 직접 공유...배드민... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025449
+- [프로배구] 부키리치 살아나자 무서워진 삼각편대…정관장, 여자부 순위... (newspim.com) https://www.newspim.com/news/view/20261217000037
+- "솔직히 속상하고 분했다" 도쿄까지 가서 '유일 미출전', KIA 김태형은 독... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/17/2026121620115435683
 - '임시' 뗀 모레노 입국... 천안서 3월 A매치 청사진 밝힌다 (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326737
 - [오피셜] 안세영이 1위, 안세영이 또 2위!…'73승 2패' 린단도 리총웨이... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025555
 - 'NO.7' 이강인 공식 발언! '4G 무승' 아틀레티코 선수단에 분발 촉구..."... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121618452503052
@@ -69,8 +74,3 @@
 - [442.interview] "일본 축구 위상 많이 올라왔다"…'日 선수들과 한솥밥... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102381
 - 깜짝 고백! "저는 레즈비언입니다" 배구 스타, 국가대표 출신 동료와 다... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553789578
 - '해외여행 끝' 김호령, 키움이 변수? 16일 KIA 첫 대면 협상→곧 잔류 결... (xportsnews.com) https://www.xportsnews.com/article/2229691
-- '미쳤다!' 부키리치+종휘+박혜민 삼각편대 64점 합작, 정관장 봄배구 정... (osen.co.kr) http://www.osen.co.kr/article/G1112924409
-- "속상하고 분하기도"…최원호 감독 '황당' 투수 운용→APBC 등판 'X', 김태... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553791052
-- “토종이 잘해야 팬들도 즐겁다” 195억의 사나이, 삼성 원태인이 ‘레... (sports.donga.com) https://sports.donga.com/sports/article/all/20261216/135210890/1
-- 세계 관광정책 리더 강릉 결집… 국제협력 확대 결의 (kado.net) https://www.kado.net/news/articleView.html?idxno=2092080
-- 임희정·김민별 KLPGA 홍보모델 발탁 (kado.net) https://www.kado.net/news/articleView.html?idxno=2092042

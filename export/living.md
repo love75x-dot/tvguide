@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-17 02:08 (한국 시간)
+갱신: 2026-12-17 03:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 299건) · 많이 다룬 방향: 주의
+- **김장** (계절 살림, 기사 300건) · 많이 다룬 방향: 주의
 - **난방** (계절 살림, 기사 102건) · 많이 다룬 방향: 절약, 주의, 추천
 - **전기요금** (생활비·절약, 기사 34건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 24건)
@@ -33,6 +33,7 @@
 - 할인행사: 블프(~2026-12-24), 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 순복음노원교회 ‘사랑의 김장 ’… 이웃에 4006상자 전달 (kmib.co.kr) https://www.kmib.co.kr/article/20261216502275
 - 한국동서발전, 취약층 김치 나눔·노사 합동 김장 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075429
 - [나눔] 세븐일레븐 경영주 봉사단, 쪽방촌 생활 안정 물품 후원 外 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=790374
 - 가스요금 고지서, 왜 겨울에 뛰는가 -- SoCalGas 읽는 법 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512697
@@ -52,4 +53,3 @@
 - [위키 꿀팁 ] '수건' 한 장을 얼룩에 눌러 보세요…문질러 번지는 일이 줄... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183871
 - 카메라 렌즈 거미줄 무늬, 곰팡이 신호일까 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=423599
 - 쌍용C&B, 생활위생용품 차별화 속도… 디자인 강화·유통망 확대 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364543
-- LED로 80% 바꿨는데 전기요금 은 상승… 청주시 보안등 예산 논란 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=331899

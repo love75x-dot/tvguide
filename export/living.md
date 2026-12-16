@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-16 21:08 (한국 시간)
+갱신: 2026-12-16 22:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 302건) · 많이 다룬 방향: 주의
-- **난방** (계절 살림, 기사 104건) · 많이 다룬 방향: 절약, 주의, 추천
+- **김장** (계절 살림, 기사 300건) · 많이 다룬 방향: 주의
+- **난방** (계절 살림, 기사 103건) · 많이 다룬 방향: 절약, 주의, 추천
 - **전기요금** (생활비·절약, 기사 34건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 25건)
 - **에너지바우처** (생활비·절약, 기사 10건)
@@ -10,12 +10,12 @@
 - **생활용품** (주방·생활용품, 기사 7건)
 - **곰팡이** (청소·세탁, 기사 6건) · 많이 다룬 방향: 주의
 - **인테리어** (인테리어·가구, 기사 6건)
-- **절약** (생활비·절약, 기사 6건) · 많이 다룬 방향: 절약
 - **조명** (인테리어·가구, 기사 6건) · 많이 다룬 방향: 방법
+- **절약** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약
+- **가습기** (계절 살림, 기사 4건) · 많이 다룬 방향: 방법
 - **보일러** (계절 살림, 기사 4건) · 많이 다룬 방향: 주의, 절약
 - **생활비** (생활비·절약, 기사 4건)
 - **식탁** (인테리어·가구, 기사 4건)
-- **가습기** (계절 살림, 기사 3건)
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **아기 내복** (출산·육아) 클릭 ▲56% · 블로그 후기 115114
@@ -33,6 +33,14 @@
 - 할인행사: 블프(~2026-12-24), 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- [위키꿀팁] '습도계' 숫자부터 확인해 보세요…가습기를 켤지 말지 답이... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183883
+- 하동 악양면, 김장 김치 700포기 이웃 전달 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601125
+- 창원 합성2동 자생단체, 김장 김치 120박스 전달 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601108
+- 중구, 겨울철 한파 대비 981가구 집중 조사 (tf.co.kr) https://news.tf.co.kr/read/life/2402042.htm
+- 산림 인접지 화목보일러 안전점검…내년 1월 30일까지 개선 여부 확인 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=72780
+- 영풍 석포제련소, 취약계층 30가구에 '사랑의 연탄'...11월 '석포' 관심... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612161402564752d0a8833aad_23
+- [구리시의회 소식] 구리시의회, 청소년재단 대표이사 후보 대상 인사청... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2505331
+- 청도군 매전면 지역사회보장협의체, 취약계층 50가구에 김장 김치·식료... (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=633774
 - 한수원, 영덕 에너지 취약계층 주거환경 개선 … 전국 230가구 지원 (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=93909
 - 괴산군, 2년 연속 생활인구 충북 군 단위 1위·생활 만족도 도내 정상 등... (breaknews.com) http://www.breaknews.com/1260924
 - [위키 꿀팁 ] '수건' 한 장을 얼룩에 눌러 보세요…문질러 번지는 일이 줄... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183871
@@ -45,11 +53,3 @@
 - 최재관 에너지공단 이사장, 에너지 취약계층 직접 살펴 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364555
 - 제주올레라이온스클럽, 이웃사랑 김장 김치 40박스 기탁 (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=429944
 - 울산중구노인돌봄지원플랫폼·한울산로타리클럽, 독거노인 난방 유 지원 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075392
-- 인천 옹진군 연평면, 취약계층 62가구에 전기요 지원…한파 대비 방문 ... (nspna.com) https://www.nspna.com/news/?mode=view&newsid=841051
-- 대한주택건설협회, 에너지 취약계층에 8600만원 지원···건설업계 나눔... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=162688
-- 식비부터 생필품까지…커지는 생활비 부담 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1200053
-- 세븐일레븐 경영주 봉사단, 쪽방촌 취약계층에 식료품·생활용품 전달 (100ssd.co.kr) https://www.100ssd.co.kr/news/articleView.html?idxno=215421
-- 경남도 과수농가 전기요금 부담 낮춘다 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501353
-- 순창군·산림조합, 취약계층에 난방 용 땔감 50톤 지원 (domin.co.kr) https://www.domin.co.kr/news/articleView.html?idxno=1579081
-- 에너지공단, 에너지바우처 찾아드림 서비스 전국 확대 (e2news.com) http://www.e2news.com/news/articleView.html?idxno=337198
-- 장흥군, 재생에너지 융복합지원사업 공모 선정 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=514922

@@ -1,42 +1,42 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-16 21:08 (한국 시간)
+갱신: 2026-12-16 22:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 47곳)
-   - 보령~대전 100분→40분대…정부 고속도로 건설계획 반영 https://www.nocutnews.co.kr/news/6623051?utm_source=naver&utm_medium=article&utm_campaign=20261216210728
-   - 충북 동부 내륙에 고속도로 대동맥 뚫린다 http://www.cctimes.kr/news/articleView.html?idxno=942770
-   - 춘천시 핵심 도로 사업 3건, 국가 도로 망 계획 최종 반영 http://www.breaknews.com/1260828
+1. **도로·교통·철도 호재** (언론사 45곳)
+   - 충청 광역 연합의회, 의료· 철도 ·도로 '초 광역 협력' 속도 https://www.bzeronews.com/news/articleView.html?idxno=826904
+   - 울산 광역 ·간선도로, 속도감 있는 실행을 http://www.ujeil.com/news/articleView.html?idxno=397076
+   - 市, 시내버스 노선개편 앞두고 주민의견 청취 http://www.ujeil.com/news/articleView.html?idxno=397142
 2. **부동산 호재** (언론사 14곳)
-   - 사직야구장 재건축 촉구, 시민 7만 7천여 명 서명부 전달 https://news.knn.co.kr/news/article/195916
-   - 부산 재개발 *재건축 거물 업체, 수상한 선정 정황 https://news.knn.co.kr/news/article/195918
-   - 노후 신도시 재건축 주민 참여 확대…갈등 줄일까 https://www.obsnews.co.kr/news/articleView.html?idxno=1547372
-3. **월급·생활 속 경제** (언론사 38곳)
-   - [대전시교육청-브레이크뉴스 공동캠페인] "급여는 교육청이, 학교는 교... http://www.breaknews.com/1260888
-   - 2027 수능 감독교사 수당 17만 원, 교육청 간부 수백만 원대 https://www.womennews.co.kr/news/articleView.html?idxno=285789
-   - 해수부, 내년 선원 최저임금 월 279만4250원 결정 https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102808
-4. **반영** (언론사 28곳)
-   - 보령~대전 100분→40분대…정부 고속도로 건설계획 반영 https://www.nocutnews.co.kr/news/6623051?utm_source=naver&utm_medium=article&utm_campaign=20261216210728
-   - "고속철도 세종연결선 국가 계획 반영 철회를" http://www.cctimes.kr/news/articleView.html?idxno=942774
-   - 춘천시 핵심 도로 사업 3건, 국가 도로 망 계획 최종 반영 http://www.breaknews.com/1260828
-5. **고속도** (언론사 22곳)
-   - 보령~대전 100분→40분대…정부 고속도로 건설계획 반영 https://www.nocutnews.co.kr/news/6623051?utm_source=naver&utm_medium=article&utm_campaign=20261216210728
-   - 충북 동부 내륙에 고속도로 대동맥 뚫린다 http://www.cctimes.kr/news/articleView.html?idxno=942770
-   - 속초~고성 고속도로 , 27년 만에 국가계획 확정…2조3431억 투입 http://www.breaknews.com/1260822
-6. **도로** (언론사 16곳)
-   - 춘천시 핵심 도로 사업 3건, 국가 도로 망 계획 최종 반영 http://www.breaknews.com/1260828
-   - 복기왕 의원 "아산 지나는 도로 3곳 국가계획 반영, 1조 3397억 규모" http://www.breaknews.com/1260886
-   - R)"도로 세종역" 거센 후폭풍.. CTX 차질 우려도 http://news.mbccb.co.kr/home/sub.php?menukey=61&mod=view&RECEIVE_DATE=20261216&SEQUENCE=0121
-7. **금리** (언론사 14곳)
-   - 싸다고 변동 금리 택했는데…고정 금리 추월 https://news.sbs.co.kr/news/endPage.do?news_id=N1008896493&plink=ORI&cooper=NAVER
-   - iM증권 "연말 산타 랠리, 달러·소비재· 금리 지켜봐야" http://www.breaknews.com/1260990
-   - 미국 금리 인상 언제 멈출까…골드만삭스 “내년 1월” 전망 앞당겨 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740731&ref=A
-8. **교통** (언론사 13곳)
-   - 충남도 "대전서 보령까지 40분", 교통 대혁명 시동 http://www.breaknews.com/1260887
-   - 비음산터널·대심도 반영..교통 숨통 https://news.knn.co.kr/news/article/195912
-   - 서산공항 속도 붙는다... 충남 34조 원 규모 '교통 대혁명' 닻 올렸다 https://www.ngonews.kr/news/articleView.html?idxno=246270
-9. **코스피** (언론사 12곳)
-   - 코스피 , 장중 '5천선' 이탈…5040으로 반등 https://www.koreareport.co.kr/news/articleView.html?idxno=56037
-   - 이익 전망 22% 올랐는데 시총 55% 증발…맥쿼리, 코스피 내년 1만 전망 https://www.econovill.com/news/articleView.html?idxno=761064
-   - 코스피 5,000선 간신히 사수…코스닥 1% 하락 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740552&ref=A
+   - 울산 남구 B-08 재개발 공사 '갈등 고조' http://www.ujeil.com/news/articleView.html?idxno=397126
+   - 양산 신도시 공인중개사회, 200만원 기탁 https://www.ulsanpress.net/news/articleView.html?idxno=589204
+   - 재건축 조합장들 청와대 앞 삭발식…"집 팔아 재초환 부담금 낼 판" https://news.tvchosun.com/site/data/html_dir/2026/12/16/2026121690268.html
+3. **월급·생활 속 경제** (언론사 40곳)
+   - '13월의 월급 ' 더 받으려면…올해부터 달라지는 공제 혜택 http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160191&t=NN
+   - “13월의 월급 꼼꼼히 챙기세요”… 국세청, 2026년 귀속 연말정산 안내 https://news-s.kr/view.html?id=L261216214448b35f
+   - 2027년 의료 급여 12조 2,977억 국회 확정…식대 4,810원 https://www.globalepic.co.kr/view.php?ud=202612162143073747edd3090936_29
+4. **반영** (언론사 27곳)
+   - 교통 허브 익산, 국가 철도 ·교통망 계획에 핵심 노선 반영 https://www.youngnong.co.kr/news/articleView.html?idxno=72701
+   - ′만성 정체′ 비음산 터널 등 반영.. 경남 도로 망 어떻게 달라지나? https://mbcgn.kr/01_new/new01_view.asp?idx=412983
+   - 경남 핵심 도로망사업 18건 국가계획 반영 https://www.ulsanpress.net/news/articleView.html?idxno=589194
+5. **고속도** (언론사 21곳)
+   - 울주군, 고속도로 통행료 지원 신청 절차 간소화 http://www.ujeil.com/news/articleView.html?idxno=397122
+   - 엄승용 보령시장, 4조 2628억 고속도로 숙원사업 해결에 한발 더 https://www.m-i.kr/news/articleView.html?idxno=2031994
+   - 속초~고성 고속도로 등 도로 망 확충 https://www.g1tv.co.kr/news?mid=1_207_6&newsid=352521
+6. **도로** (언론사 19곳)
+   - 충청 광역 연합의회, 의료· 철도 ·도로 '초 광역 협력' 속도 https://www.bzeronews.com/news/articleView.html?idxno=826904
+   - 울산 미래성장 견인 3개 도로 망 확충 http://www.ujeil.com/news/articleView.html?idxno=397145
+   - ′만성 정체′ 비음산 터널 등 반영.. 경남 도로 망 어떻게 달라지나? https://mbcgn.kr/01_new/new01_view.asp?idx=412983
+7. **교통** (언론사 15곳)
+   - 교통 허브 익산, 국가 철도 ·교통망 계획에 핵심 노선 반영 https://www.youngnong.co.kr/news/articleView.html?idxno=72701
+   - 광역경제권 키우고 혼잡 물류·교통 숨통 기대감 https://www.ulsanpress.net/news/articleView.html?idxno=589153
+   - 충청권 교통 중심지 도약…정부 도로망 계획에 핵심 노선 대거 포함 https://www.pressian.com/pages/articles/2026121618412686592?utm_source=naver&utm_medium=search
+8. **의원** (언론사 13곳)
+   - 아산시의회 김민규 의원, 성과 검증 없는 악취방지 시설개선 예산 증액... https://www.newsworker.co.kr/news/articleView.html?idxno=520197
+   - 순천시의회 운영위, 의원 월정수당 동결 조례안 원안 가결 https://www.m-i.kr/news/articleView.html?idxno=2031979
+   - 성남시의회 이군수 의원, 민간·가정어린이집 보육예산 지원 확대 촉구 https://www.m-i.kr/news/articleView.html?idxno=2031962
+9. **광역** (언론사 12곳)
+   - 충청 광역 연합의회, 의료· 철도 ·도로 '초 광역 협력' 속도 https://www.bzeronews.com/news/articleView.html?idxno=826904
+   - 울산 광역 ·간선도로, 속도감 있는 실행을 http://www.ujeil.com/news/articleView.html?idxno=397076
+   - 대전서 서해안까지 40분…"충청권 광역 교통망 새 길 열린다" https://www.gukjenews.com/news/articleView.html?idxno=3784371
 
 ## 신청 마감 임박
 - 2026 연말정산 환급금 조회 기간·신청 방법 (마감 2026-12-31) https://www.bntnews.co.kr/article/view/bnt202612150248
@@ -45,33 +45,33 @@
 - 청주시, 생분해성 피복 필름 지원 사업 신청 접수 ⋯내년 1월 15일까지 (마감 2027-01-15) http://www.cctimes.kr/news/articleView.html?idxno=942312
 
 ## 최근 24시간 소식
-- 보령~대전 100분→40분대…정부 고속도로 건설계획 반영 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6623051?utm_source=naver&utm_medium=article&utm_campaign=20261216210728
-- 남기헌 국립청주해양과학관장, 국수집 일일 점장 변신 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=942813
-- 한은 지방 이전설 발칵…총재·노조 한목소리 반발 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261216210646dII
-- "고속철도 세종연결선 국가 계획 반영 철회를" (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=942774
-- 충북 동부 내륙에 고속도로 대동맥 뚫린다 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=942770
-- 오늘의 운세 12월17일 목요일 띠별 운세 | 연월일시 (ilyosisa.co.kr) https://www.ilyosisa.co.kr/news/article.html?no=259536
-- 국힘 이만희, 영천.청도 주요 현안사업 국비 1426억 원 확보 (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=246275
-- 속초~고성 고속도로 , 27년 만에 국가계획 확정…2조3431억 투입 (breaknews.com) http://www.breaknews.com/1260822
-- 춘천시 핵심 도로 사업 3건, 국가 도로 망 계획 최종 반영 (breaknews.com) http://www.breaknews.com/1260828
-- ‘리서치 왕좌’ 되찾은 하나증권…신한투자증권 아쉬운 박빙 2위 (mk.co.kr) https://www.mk.co.kr/article/12231886
-- 소비층 230만명 떠났지만 이건 '불티'…확 달라진 와인 지도 [현장+] (hankyung.com) https://www.hankyung.com/article/202612163761g
-- 조사 기업 34% “영업으로 번 돈만으론 부족”…은행 기업대출 99조원 늘... (dailyt.co.kr) https://www.dailyt.co.kr/article/view/dlt202612160023
-- [사설]한은 총재의 '3T' 고언… 언제까지 '국민 배당'만 되뇌나 (sidae.com) https://www.sidae.com/article/2026121613193988395
-- 충남도 "대전서 보령까지 40분", 교통 대혁명 시동 (breaknews.com) http://www.breaknews.com/1260887
-- 복기왕 의원 "아산 지나는 도로 3곳 국가계획 반영, 1조 3397억 규모" (breaknews.com) http://www.breaknews.com/1260886
-- [기고] 기업 유치도 중요하지만, 근로자·가족이 머무는 고성을 만들어... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2505327
-- [대전시교육청-브레이크뉴스 공동캠페인] " 급여 는 교육청이, 학교는 교... (breaknews.com) http://www.breaknews.com/1260888
-- 싸다고 변동 금리 택했는데…고정 금리 추월 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008896493&plink=ORI&cooper=NAVER
-- 기업은행, 부실채권 2.4조 털어도 잔액 증가…산은 KDB생명 1조 증자 추... (greened.kr) https://www.greened.kr/news/articleView.html?idxno=357717
-- '전북경제 리더스포럼' 개최 (breaknews.com) http://www.breaknews.com/1260937
-- '서울 영테크', 올해 청년 2만명 금융 길잡이 됐다 (breaknews.com) http://www.breaknews.com/1260968
-- DB그룹 종합자산운용사 '전주사무소' 개소 (breaknews.com) http://www.breaknews.com/1260938
-- 괴산군, 2년 연속 생활인구 충북 군 단위 1위·생활 만족도 도내 정상 등... (breaknews.com) http://www.breaknews.com/1260924
-- 충북도의회, 제13대 개원 6개월 맞아 종합청렴도 전국 유일 1등급·의안... (breaknews.com) http://www.breaknews.com/1260906
-- 서울시, 도시공간정책 국제컨퍼런스..보행도시 서울 모색 (breaknews.com) http://www.breaknews.com/1260966
-- 농협사료, 2026년 연구과제 최종보고회 개최 (amnews.co.kr) http://www.amnews.co.kr/news/articleView.html?idxno=76193
-- 충주시, 보건복지부 우수지자체 포상금 이웃돕기 기탁… 따뜻한 지역사... (breaknews.com) http://www.breaknews.com/1260908
-- “부산시가 징계 미룬 성폭행 공무원, 형 확정 前까지 급여 챙겨” (donga.com) https://www.donga.com/news/Politics/article/all/20261216/135212778/1
-- 서울시, 민원서비스 우수사례 9건 선정..최우수 '서울온 앱 감면' (breaknews.com) http://www.breaknews.com/1260975
-- iM증권 "연말 산타 랠리, 달러·소비재· 금리 지켜봐야" (breaknews.com) http://www.breaknews.com/1260990
+- [패트롤] 광명시-군포시-부천시-시흥시-안양시 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261216029434337
+- '13월의 월급' 더 받으려면…올해부터 달라지는 공제 혜택 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160191&t=NN
+- 충청 광역 연합의회, 의료· 철도 ·도로 '초 광역 협력' 속도 (bzeronews.com) https://www.bzeronews.com/news/articleView.html?idxno=826904
+- 알바천국, 겨울방학에도 일자리 두 개 찾는 학생들…29.8% ‘N잡’ 계획... (venturesquare.net) https://www.venturesquare.net/1137776/
+- [아주경제 오늘의 뉴스 종합] 與 메가성장특위 본격 가동…내년 1월부터... (ajunews.com) https://www.ajunews.com/view/20261216213135565
+- 3분기 제조업 영업이익률 '역대 최대' 25.9%…삼전닉스 빼면 5.4% (pressian.com) https://www.pressian.com/pages/articles/2026121617084930772?utm_source=naver&utm_medium=search
+- 울주군, 고속도로 통행료 지원 신청 절차 간소화 (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=397122
+- [심층] IPO 한파에 증권사도 속앓이…'투자금 회수' 비상 (startuptoday.co.kr) https://www.startuptoday.co.kr/news/articleView.html?idxno=822155
+- 울산 광역 ·간선도로, 속도감 있는 실행을 (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=397076
+- 市, 시내버스 노선개편 앞두고 주민의견 청취 (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=397142
+- 울산 미래성장 견인 3개 도로 망 확충 (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=397145
+- 울산 남구 B-08 재개발 공사 '갈등 고조' (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=397126
+- 울산대병원 노조, 투쟁수위 높여 (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=397125
+- "하루빨리 건강 되찾길 진심으로 응원해요" (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=397092
+- 학교 달라도 통학버스 같이, 재혼집 등본엔 ‘세대원’만… 혁신 빛났다 (seoul.co.kr) https://www.seoul.co.kr/news/society/2026/12/16/20261216500354?wlog_tag3=naver
+- “13월의 월급 꼼꼼히 챙기세요”… 국세청, 2026년 귀속 연말정산 안내 (news-s.kr) https://news-s.kr/view.html?id=L261216214448b35f
+- “조국 땐 분노, 한준호에겐 조롱…韓, 35일 못 버틸 수도”[정치를 부... (donga.com) https://www.donga.com/news/Politics/article/all/20261216/135213759/1
+- "대경선, 압도적 가성비로 기대 이상 성과…열차 점차 늘려야" (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6623057?utm_source=naver&utm_medium=article&utm_campaign=20261216215529
+- 아산시의회 김민규 의원, 성과 검증 없는 악취방지 시설개선 예산 증액... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=520197
+- 건보공단 약가협상 품질경영시스템 국제인증 16년째 유지 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3019106
+- 좋은 주식도 소용없다…주가 끌어내리는 진짜 범인은 따로 있다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183764
+- 인천 문학경기장, 스포츠·공연 복합돔 건립 1차 관문 통과… '문학 K-컬... (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326731
+- 교통 허브 익산, 국가 철도 ·교통망 계획에 핵심 노선 반영 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=72701
+- “고속철도 세종 연결선, KTX세종역 명분…강력 반대” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740821&ref=A
+- 비음산터널 뚫고 서마산IC 지하화…경남 도로교통 지도가 바뀐다 (kukinews.com) https://www.kukinews.com/article/view/kuk202612160252?mtm_campaign=naver
+- 월세 20만~30만 원 청년주택 확대…민주당, 2030년까지 청년·신혼부부 ... (dailyt.co.kr) https://www.dailyt.co.kr/article/view/dlt202612160026
+- ′만성 정체′ 비음산 터널 등 반영.. 경남 도로 망 어떻게 달라지나? (mbcgn.kr) https://mbcgn.kr/01_new/new01_view.asp?idx=412983
+- 2027년 의료 급여 12조 2,977억 국회 확정…식대 4,810원 (globalepic.co.kr) https://www.globalepic.co.kr/view.php?ud=202612162143073747edd3090936_29
+- 울산시의회, 부산·경남銀 합병 반대 결의안 가결 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589236
+- 울산 울주군, 고속道 통행료 지원 신청 간소화 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589234

@@ -1,14 +1,32 @@
 {
- "updated": "2026-12-16T21:08:36.092825+09:00",
+ "updated": "2026-12-16T22:10:54.686513+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 302,
+   "count": 300,
    "angles": [
     "주의"
    ],
    "items": [
+    {
+     "title": "하동 악양면, 김장 김치 700포기 이웃 전달",
+     "link": "http://www.gnmaeil.com/news/articleView.html?idxno=601125",
+     "t": "2026-12-16T21:36:00+09:00",
+     "by": "gnmaeil.com"
+    },
+    {
+     "title": "창원 합성2동 자생단체, 김장 김치 120박스 전달",
+     "link": "http://www.gnmaeil.com/news/articleView.html?idxno=601108",
+     "t": "2026-12-16T21:36:00+09:00",
+     "by": "gnmaeil.com"
+    },
+    {
+     "title": "청도군 매전면 지역사회보장협의체, 취약계층 50가구에 김장 김치·식료...",
+     "link": "https://www.ksmnews.co.kr/news/view.php?idx=633774",
+     "t": "2026-12-16T21:12:00+09:00",
+     "by": "ksmnews.co.kr"
+    },
     {
      "title": "새마을지도자봉개동부녀회, 70가구에 사랑의 김장 김치 전달",
      "link": "https://www.newsjeju.net/news/articleView.html?idxno=429947",
@@ -20,31 +38,13 @@
      "link": "https://www.newsjeju.net/news/articleView.html?idxno=429944",
      "t": "2026-12-16T19:32:00+09:00",
      "by": "newsjeju.net"
-    },
-    {
-     "title": "동구 동명·서남동 ‘사랑의 김장 김치’",
-     "link": "http://www.jndn.com/article.php?aid=1797412255445108068",
-     "t": "2026-12-16T18:14:00+09:00",
-     "by": "jndn.com"
-    },
-    {
-     "title": "'이병헌♥' 이민정, 44년 만에 김장 도전…\"친구들도 처음이라고\" [MHN:픽...",
-     "link": "https://mhnse.com/news/articleView.html?idxno=1739052",
-     "t": "2026-12-16T17:50:00+09:00",
-     "by": "mhnse.com"
-    },
-    {
-     "title": "[포토뉴스]‘존경을 담아, 사랑을 나눔’ 김장 김치 전달식 개최",
-     "link": "https://www.kwnews.co.kr/article/20261216501564",
-     "t": "2026-12-16T17:32:00+09:00",
-     "by": "kwnews.co.kr"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 104,
+   "count": 103,
    "angles": [
     "절약",
     "주의",
@@ -357,9 +357,49 @@
    ]
   },
   {
+   "name": "조명",
+   "kind": "인테리어·가구",
+   "count": 6,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "[위키 꿀팁 ] '프라이팬'을 조명에 비춰 보세요…새로 사야 할 때가 보입...",
+     "link": "https://www.wikitree.co.kr/articles/1183197",
+     "t": "2026-12-14T22:10:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "나주시-한전KDN, 취약계층 노후 조명 교체",
+     "link": "http://www.jndn.com/article.php?aid=1797237693444905109",
+     "t": "2026-12-14T17:44:00+09:00",
+     "by": "jndn.com"
+    },
+    {
+     "title": "대전 월평3동 새마을지도자협의회, 취약계층 5가구 노후 조명 교체",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1117494",
+     "t": "2026-12-14T15:46:00+09:00",
+     "by": "ccdn.co.kr"
+    },
+    {
+     "title": "나주시, LED 조명 교체로 취약계층 600가구 에너지 부담 덜어",
+     "link": "http://www.newsmaker.or.kr/news/articleView.html?idxno=187555",
+     "t": "2026-12-14T14:46:00+09:00",
+     "by": "newsmaker.or.kr"
+    },
+    {
+     "title": "대전 서구 월평3동, 취약계층 5가구 노후 조명 LED로 교체",
+     "link": "https://www.newstnt.com/news/articleView.html?idxno=733927",
+     "t": "2026-12-14T14:36:00+09:00",
+     "by": "newstnt.com"
+    }
+   ]
+  },
+  {
    "name": "절약",
    "kind": "생활비·절약",
-   "count": 6,
+   "count": 5,
    "angles": [
     "절약"
    ],
@@ -397,42 +437,36 @@
    ]
   },
   {
-   "name": "조명",
-   "kind": "인테리어·가구",
-   "count": 6,
+   "name": "가습기",
+   "kind": "계절 살림",
+   "count": 4,
    "angles": [
     "방법"
    ],
    "items": [
     {
-     "title": "[위키 꿀팁 ] '프라이팬'을 조명에 비춰 보세요…새로 사야 할 때가 보입...",
-     "link": "https://www.wikitree.co.kr/articles/1183197",
-     "t": "2026-12-14T22:10:00+09:00",
+     "title": "[위키꿀팁] '습도계' 숫자부터 확인해 보세요…가습기를 켤지 말지 답이...",
+     "link": "https://www.wikitree.co.kr/articles/1183883",
+     "t": "2026-12-16T22:10:00+09:00",
      "by": "wikitree.co.kr"
     },
     {
-     "title": "나주시-한전KDN, 취약계층 노후 조명 교체",
-     "link": "http://www.jndn.com/article.php?aid=1797237693444905109",
-     "t": "2026-12-14T17:44:00+09:00",
-     "by": "jndn.com"
+     "title": "[세상 읽는 법] 가습기 살균제 무죄 판결과 우리 법의 빈틈",
+     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131671",
+     "t": "2026-12-16T10:46:00+09:00",
+     "by": "ntoday.co.kr"
     },
     {
-     "title": "대전 월평3동 새마을지도자협의회, 취약계층 5가구 노후 조명 교체",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1117494",
-     "t": "2026-12-14T15:46:00+09:00",
-     "by": "ccdn.co.kr"
+     "title": "건강 위해 튼 가습기, 잘못 쓰면 오히려 악영향?",
+     "link": "https://www.ibabynews.com/news/articleView.html?idxno=157157",
+     "t": "2026-12-16T08:32:00+09:00",
+     "by": "ibabynews.com"
     },
     {
-     "title": "나주시, LED 조명 교체로 취약계층 600가구 에너지 부담 덜어",
-     "link": "http://www.newsmaker.or.kr/news/articleView.html?idxno=187555",
-     "t": "2026-12-14T14:46:00+09:00",
-     "by": "newsmaker.or.kr"
-    },
-    {
-     "title": "대전 서구 월평3동, 취약계층 5가구 노후 조명 LED로 교체",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=733927",
-     "t": "2026-12-14T14:36:00+09:00",
-     "by": "newstnt.com"
+     "title": "전기료 대폭 감소…프롬비, 물 전체를 끓이지 않는 부분가열식 가습기 ...",
+     "link": "https://www.etnews.com/20261214000170",
+     "t": "2026-12-14T10:45:00+09:00",
+     "by": "etnews.com"
     }
    ]
   },
@@ -532,32 +566,6 @@
      "link": "https://www.dailian.co.kr/news/view/1727055/?sc=Naver",
      "t": "2026-12-15T07:44:00+09:00",
      "by": "dailian.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "가습기",
-   "kind": "계절 살림",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "[세상 읽는 법] 가습기 살균제 무죄 판결과 우리 법의 빈틈",
-     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131671",
-     "t": "2026-12-16T10:46:00+09:00",
-     "by": "ntoday.co.kr"
-    },
-    {
-     "title": "건강 위해 튼 가습기, 잘못 쓰면 오히려 악영향?",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=157157",
-     "t": "2026-12-16T08:32:00+09:00",
-     "by": "ibabynews.com"
-    },
-    {
-     "title": "전기료 대폭 감소…프롬비, 물 전체를 끓이지 않는 부분가열식 가습기 ...",
-     "link": "https://www.etnews.com/20261214000170",
-     "t": "2026-12-14T10:45:00+09:00",
-     "by": "etnews.com"
     }
    ]
   },

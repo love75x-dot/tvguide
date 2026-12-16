@@ -1,10 +1,6 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-16 21:08 (한국 시간)
-## 지금 뜨는 요리
-- **낙지칼국수** (생생정보)
-
+갱신: 2026-12-16 22:10 (한국 시간)
 ## 최근 방송·유튜브 레시피 기사
-- 편스토랑 전인화, 집밥 레시피 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612160161
 - 전인화, 남편 유동근 사로잡은 집밥 레시피 공개…시어머니 비법까지 (queen.co.kr) http://www.queen.co.kr/news/articleView.html?idxno=468054
 - "시모 레시피 물려받았다" 전인화, 남편 유동근 입맛 사로잡은 집밥 공... (news1.kr) https://www.news1.kr/entertain/broadcast-tv/6388540
 - 전인화 "♥유동근, 집밥 좋아해…시어머니 레시피 물려받아" (편스토랑... (enews.imbc.com) http://enews.imbc.com/News/RetrieveNewsInfo/528288
@@ -13,5 +9,4 @@
 - 전인화, ♥유동근 해주는 집밥 공개…"외식 안 해, 시어머니 레시피 받... (atstar1.com) http://www.atstar1.com/news/articleView.html?idxno=6041991
 - 편스토랑 전인화, 시어머니 레시피 공개 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16302023
 - ' 편스토랑 ' 전인화 "유동근 집밥 선호, 외식도 잘 안 해"…요리 내공 공... (slist.kr) https://www.slist.kr/news/articleView.html?idxno=790187
-- ' 생생정보 ' 화성 가볼 만한 곳, 딸기농장·낙지칼국수·전곡항 요트 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=571318
 - 오세득 셰프, 연말 홈파티 "대하 감바스" 레시피 공개 (sisunnews.co.kr) http://www.sisunnews.co.kr/news/articleView.html?idxno=251570

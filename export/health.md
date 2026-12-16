@@ -1,12 +1,12 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-16 21:08 (한국 시간)
+갱신: 2026-12-16 22:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 39건) · 많이 다룬 방향: 부작용, 효능, 먹는 법, 에 좋은
-- **독감** (질환·증상, 기사 37건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **고혈압** (질환·증상, 기사 36건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
+- **독감** (질환·증상, 기사 36건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **유방암** (질환·증상, 기사 20건) · 많이 다룬 방향: 부작용, 에 좋은
 - **감기** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 에 좋은
-- **치매** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
+- **치매** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
 - **다이어트** (운동·생활, 기사 13건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
 - **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법, 효능
 - **우유** (식품·제철, 기사 12건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
@@ -18,6 +18,11 @@
 - **노로바이러스** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- 이장걸 울산시의원, 퇴직소방공무원 특수건강진단 지원 조례 제정 기여... (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589238
+- 김해시 올해 스포츠마케팅 경제 효과 88억원 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601161
+- [건강칼럼] '불명열'의 정체와 현명한 대처법 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=568586
+- "마운자로는 당뇨약…급여화 서둘러야" (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=568581
+- "여보 '목 둘레' 좀 재봐"…치매 위험 알 수 있다, 어떻게? (inews24.com) http://www.inews24.com/view/2038298
 - 음성군보건소, 충북 심뇌혈관 질환 예방 관리 최우수기관 선정 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=942823
 - “난임 남성, 고환암·전립선암 위험도 크다” (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601689.html
 - 연말 술자리 가진 다음날, 심장 두근거림… 숙취 아닌 '이 질환'일 수도 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71404
@@ -43,8 +48,3 @@
 - 'AI 주치의' 맹신하다 건강 해칠라…오진·약물 오남용 우려 (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2321324
 - 서구의회 '정신건강 안전망 구축 촉구 건의안' 채택 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1200061
 - 완주군, 겨울철 식중독 주범 ‘노로바이러스’ 예방 총력 (sjbnews.com) https://sjbnews.com/news/news.php?number=895564
-- 사설-겨울철 호흡기 감염병 예방 각별한 주의를 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501316
-- 건강 칼럼- 겨울철 빙판길 낙상 후 지속되는 허리 통증 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501310
-- “양껏 먹으면서 살 뺀다” 베스티 다혜, 170cm·52kg 유지 비결 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601860.html
-- [K-뷰티 약국의 명암 下] 치열해진 화장품 판매 경쟁…시험대 오른 약사... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121618211948234
-- 직업건강협회, KR산업 건설현장서 한랭·뇌심혈관질환 예방교육 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=202612161812049193be44c0aacd_30

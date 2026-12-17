@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-18T00:10:48.693493+09:00",
+ "updated": "2026-12-18T01:08:34.380653+09:00",
  "car": [
   {
    "name": "자율주행",
-   "count": 62,
+   "count": 63,
    "items": [
+    {
+     "title": "광주에 자율주행 차 1000대 달린다…2027년 '운전석 없는 도시' 도전",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000094745",
+     "t": "2026-12-18T01:00:00+09:00",
+     "by": "jnilbo.com"
+    },
+    {
+     "title": "자율주행 격차-中 저가에 EU 규제까지… K자동차 덮친 삼중고",
+     "link": "https://www.donga.com/news/Inter/article/all/20261217/135221540/2",
+     "t": "2026-12-18T00:31:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "현대차그룹, R&D 리더 전진배치…' 자율주행 지각' 만회 나선다",
      "link": "https://www.electimes.com/news/articleView.html?idxno=376248",
@@ -22,18 +34,6 @@
      "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56114",
      "t": "2026-12-17T22:28:00+09:00",
      "by": "koreareport.co.kr"
-    },
-    {
-     "title": "전남광주 자율주행 차 내년 1월 200대 실증 운행… 택시업계와 협력",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3458534",
-     "t": "2026-12-17T21:44:00+09:00",
-     "by": "newscj.com"
-    },
-    {
-     "title": "[현대차·기아] 광주 자율주행 실증차 200대 공급…2차 교통사고 예방체...",
-     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2420917",
-     "t": "2026-12-17T20:42:00+09:00",
-     "by": "webeconomy.co.kr"
     }
    ]
   },
@@ -182,14 +182,26 @@
    ]
   },
   {
-   "name": "셀토스 인도",
-   "count": 9,
+   "name": "인도",
+   "count": 18,
    "items": [
+    {
+     "title": "EU-인도 FTA 서명… 세계경제 25% 거대 시장 탄생",
+     "link": "https://www.donga.com/news/Inter/article/all/20261217/135221471/2",
+     "t": "2026-12-18T00:31:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "기아 셀토스, '2027 인도 올해의 차' 수상…현지 시장 입지 강화",
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2032603",
      "t": "2026-12-17T22:36:00+09:00",
      "by": "m-i.kr"
+    },
+    {
+     "title": "[월드 e 브리핑] EU·인도, FTA 서명…20억 명 거대시장 탄생",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547533",
+     "t": "2026-12-17T20:50:00+09:00",
+     "by": "obsnews.co.kr"
     },
     {
      "title": "기아 셀토스, ‘2027 인도 올해의 차’ 선정…쏘렌토는 3위",
@@ -198,22 +210,10 @@
      "by": "inthenews.co.kr"
     },
     {
-     "title": "기아 ‘디 올 뉴 셀토스’, ‘2027 인도 올해의 차’ 선정..시장 경쟁력...",
-     "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63487",
-     "t": "2026-12-17T18:52:00+09:00",
-     "by": "dailycar.co.kr"
-    },
-    {
-     "title": "기아 디 올 뉴 셀토스, '2027 인도 올해의 차'… 출시 후 12만5천대 판매",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637129",
-     "t": "2026-12-17T18:36:00+09:00",
-     "by": "cbci.co.kr"
-    },
-    {
-     "title": "기아 셀토스, 인도 올해의 차 선정…현지 경쟁차 압도",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=761346",
-     "t": "2026-12-17T18:02:00+09:00",
-     "by": "econovill.com"
+     "title": "EU·인도 FTA 서명… 전 세계 GDP 25% 경제권 탄생",
+     "link": "https://www.segye.com/newsView/20261217516504?OutUrl=naver",
+     "t": "2026-12-17T19:35:00+09:00",
+     "by": "segye.com"
     }
    ]
   }

@@ -1,10 +1,10 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-18 00:10 (한국 시간)
+갱신: 2026-12-18 01:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **자율주행** (언론사 62곳)
+1. **자율주행** (언론사 63곳)
+   - 광주에 자율주행 차 1000대 달린다…2027년 '운전석 없는 도시' 도전 https://www.jnilbo.com/news/articleView.html?idxno=90000094745
+   - 자율주행 격차-中 저가에 EU 규제까지… K자동차 덮친 삼중고 https://www.donga.com/news/Inter/article/all/20261217/135221540/2
    - 현대차그룹, R&D 리더 전진배치…' 자율주행 지각' 만회 나선다 https://www.electimes.com/news/articleView.html?idxno=376248
-   - [사설] 자율주행 골든타임 2년, 규제 혁파에 전력 쏟아야 https://www.sedaily.com/article/20128184?ref=naver
-   - 현대차·기아, 광주 자율주행 실증 민관협약 체결...실증차 200대 공급 https://www.koreareport.co.kr/news/articleView.html?idxno=56114
 2. **현대차** (언론사 63곳)
    - 현대차·기아 해외 진출 협력사에 최대 4000억 지원 https://www.ksilbo.co.kr/news/articleView.html?idxno=1075573
    - 현대차·기아, 광주 자율주행 실증 민관협약 체결...실증차 200대 공급 https://www.koreareport.co.kr/news/articleView.html?idxno=56114
@@ -21,10 +21,10 @@
    - [김대호 진단] 미국의 중국차 수입금지... 한국 자동차 이해득실? https://www.g-enews.com/view.php?ud=202612171531469198906806b77b_1
    - 美, 2042년까지 중국차 진입 차단…상원 만장일치 가결 https://www.m-i.kr/news/articleView.html?idxno=2032612
    - ‘중국차 미 판매금지’ 하원 표결 앞두고 중국 강력 반발 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741944&ref=A
-6. **셀토스 인도** (언론사 9곳)
+6. **인도** (언론사 18곳)
+   - EU-인도 FTA 서명… 세계경제 25% 거대 시장 탄생 https://www.donga.com/news/Inter/article/all/20261217/135221471/2
    - 기아 셀토스, '2027 인도 올해의 차' 수상…현지 시장 입지 강화 https://www.m-i.kr/news/articleView.html?idxno=2032603
-   - 기아 셀토스, ‘2027 인도 올해의 차’ 선정…쏘렌토는 3위 https://www.inthenews.co.kr/news/article.html?no=96088
-   - 기아 ‘디 올 뉴 셀토스’, ‘2027 인도 올해의 차’ 선정..시장 경쟁력... https://www.dailycar.co.kr/content/news.html?type=view&autoId=63487
+   - [월드 e 브리핑] EU·인도, FTA 서명…20억 명 거대시장 탄생 https://www.obsnews.co.kr/news/articleView.html?idxno=1547533
 
 ## 지금 화제인 차
 - **싼타페** 기사 28건 · 출시
@@ -64,14 +64,14 @@
    - 법무부, 외국인 불법 배달라이더 집중 단속·점검 실시 https://www.newspim.com/news/view/20261217001058
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 46곳)
+1. **해킹** (언론사 48곳)
+   - 잇단 은행권 해킹 사고에 금융당국, 5대 금융 소집 https://www.newscj.com/news/articleView.html?idxno=3458568
+   - SC제일은행 해킹 비상…236명 계좌 정보 노출, 고객 2명 자금 이체 시도까... https://www.jemin.com/news/articleView.html?idxno=852625
    - 우리은행도 AI 해킹 에 뚫렸다… 두 달 새 4대 은행 모두 당해 https://www.kmib.co.kr/article/20261217502149
-   - 마트페이, 해킹 으로 모바일카드 CVC·회원 정보 일부 유출 https://www.nbntv.co.kr/news/articleView.html?idxno=4029285
-   - 금융위, 22일 5대 금융지주·은행 소집…잇단 해킹 사고 점검 https://www.delighti.co.kr/news/articleView.html?idxno=127012
-2. **보안** (언론사 35곳)
+2. **보안** (언론사 34곳)
+   - AI해킹 전면전 나선 오픈AI “한국 보안 인력 1000명 양성” https://www.donga.com/news/Economy/article/all/20261217/135221469/2
    - 삼기·E8 상한가…반도체·정보 보안 주 강세 http://www.kjdaily.com/article.php?aid=1797519931695801276
    - MS 윈도우 서버 'IIS2Bleed' 취약점 실제 공격에 악용… 보안 패치 서둘러... https://www.dailysecu.com/news/articleView.html?idxno=210327
-   - AI 보안 도입 시급성 96%… 현장 활용은 26%에 그쳐 https://www.newscj.com/news/articleView.html?idxno=3458557
 3. **유출** (언론사 27곳)
    - 마트페이, 해킹 으로 모바일카드 CVC·회원 정보 일부 유출 https://www.nbntv.co.kr/news/articleView.html?idxno=4029285
    - 티머니모빌리티 해킹 으로 개인정보 유출 , 결제 내역 8만6천여 건 포함 https://www.businesspost.co.kr/BP?command=article_view&num=454790
@@ -80,16 +80,23 @@
    - 삼기·E8 상한가…반도체·정보 보안 주 강세 http://www.kjdaily.com/article.php?aid=1797519931695801276
    - 日은 LCD 공장 인수, 韓은 생산라인 증설… AI 전력 반도체 확보전 https://www.s-journal.co.kr/news/articleView.html?idxno=46498
    - 금융권도 얽힌 AI· 반도체 … 투자 꺾이면 韓 경제 도미노 타격 https://www.kmib.co.kr/article/20261217502062
-5. **모두** (언론사 19곳)
+5. **모두** (언론사 20곳)
+   - 모두의 AI , 민간 AI ‘피클’과 연동 검토 https://www.chosun.com/economy/tech_it/2026/12/18/QAGR36EBEZB5TFBYG5OX2XJ6WI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 우리은행도 AI 해킹 에 뚫렸다… 두 달 새 4대 은행 모두 당해 https://www.kmib.co.kr/article/20261217502149
    - 대국민 AI '모두의 AI '에 민간 에이전트 '피클' 붙이나…배경훈 부총리... https://platum.kr/archives/301564
-   - "4대 시중은행 모두 털렸다"… 금융위, ' 해킹 비상'에 5대 지주·은행 소... https://www.ikbc.co.kr/article/view/kbc202612170098
-6. **시대** (언론사 13곳)
-   - [사설] 국민 AI 시대, 강원도민 소외되면 안돼 https://www.kado.net/news/articleView.html?idxno=2092372
-   - AI 에이전트 홍수 시대, 당신에게 필요한 AI 는? https://byline.network/?p=9004111222632392
-   - [광화문에서/김재형] AI 꺼지면 사람도 멈추나… ‘네버 스킬링’ 시대의... https://www.donga.com/news/Opinion/article/all/20261217/135222155/2
+6. **투자** (언론사 13곳)
+   - 삼성·TSMC 투자 업은 美, AI 칩 설계 이어 생산까지 움켜쥔다 https://www.chosun.com/economy/tech_it/2026/12/18/SS7W5UPQPZAITGRRACCAJISWUA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+   - 1시간 거리 TSMC 두고… 삼성, 텍사스 180조로 투자 확대 https://www.kmib.co.kr/article/20261217502063
+   - 내년 AI 투자 어디에 주목할까 https://www.newsclaim.co.kr/news/articleView.html?idxno=3087475
 
 ## 최근 자동차·오토바이 소식
+- 광주에 자율주행 차 1000대 달린다…2027년 '운전석 없는 도시' 도전 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000094745
+- 문경시, 810억 케이블카 원점 재검증…3대 관광 현안사업 해법 내놨다 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261218026205014
+- [시사천국] "실제 쓰는 데이터 사용량 봐야"…새는 통신비 아끼는 법 (cpbc.co.kr) https://news.cpbc.co.kr/article/1177789?division=NAVER
+- [12월 17일] 넥슨 '마비노기 모바일', 시즌3 '용의 피' 업데이트 등 게임... (gameple.co.kr) https://www.gameple.co.kr/news/articleView.html?idxno=217288
+- 자율주행 격차-中 저가에 EU 규제까지… K자동차 덮친 삼중고 (donga.com) https://www.donga.com/news/Inter/article/all/20261217/135221540/2
+- EU-인도 FTA 서명… 세계경제 25% 거대 시장 탄생 (donga.com) https://www.donga.com/news/Inter/article/all/20261217/135221471/2
+- 테슬라 사이버캡, 마이애미비치 보행자 전용 산책로 진입…자전거가 막... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184237
 - 현대차그룹, R&D 리더 전진배치…' 자율주행 지각' 만회 나선다 (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376248
 - 벤츠코리아, 3억2730만원 'AMG G 63 다크 나이트 에디션' 출시 … 고급차... (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364615
 - 현대차·기아 해외 진출 협력사에 최대 4000억 지원 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075573
@@ -103,32 +110,25 @@
 - [ 현대차 그룹 인사추적]② 신계영 현대오토에버 대표 발탁… 이재규·정... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3087476
 - [김대호 진단] 미국의 중국차 수입금지... 한국 자동차 이해득실? (g-enews.com) https://www.g-enews.com/view.php?ud=202612171531469198906806b77b_1
 - EU 산업가속화법 수정안서 한국산 車부품 제외…업계 긴장 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2032615
-- 美, 2042년까지 중국차 진입 차단…상원 만장일치 가결 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2032612
-- [마켓인사이드] 마이크론, 사상 최대 실적 앞두고 월가 촉각 (news2day.co.kr) https://www.news2day.co.kr/article/20261217500389
-- 정의선의 2027년 승부수…현대차그룹, 車 원가혁신에 제조 AI 결합 (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065601260205460
-- 정의선의 232명 인사…경영진 두텁게, 미래사업은 AI 전문가 수혈 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054284
-- 정부, 자율주행차 3000대 투입…2028년 로보택시 전환 본격화 (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=94000
-- 한국물류학회, 인천대서 동계학술대회 열어 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3785747
-- “연준, 백미러만 보고 운전중” 베선트 일침…긴축에 흔들리는 美경기 (mk.co.kr) https://www.mk.co.kr/article/12237232
 
 ## 최근 IT 소식
+- [미국 특징주] 마이크론 실적 앞두고 엇갈린 시선..."AI 줄다리기서 약... (newspim.com) https://www.newspim.com/news/view/20261218000021
+- 잇단 은행권 해킹 사고에 금융당국, 5대 금융 소집 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458568
+- SC제일은행 해킹 비상…236명 계좌 정보 노출, 고객 2명 자금 이체 시도까... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=852625
+- 글로벌 큰손들,190조원 산타랠리 되살리나…나스닥 2.9% 급등 (hankyung.com) https://www.hankyung.com/article/202612187539i
+- [시사천국] "실제 쓰는 데이터 사용량 봐야"…새는 통신비 아끼는 법 (cpbc.co.kr) https://news.cpbc.co.kr/article/1177789?division=NAVER
+- 원작 명성 게임 에서도 이어나간다... 컴투스 신작 '도원암귀' 日 인기 게... (gamefocus.co.kr) https://gamefocus.co.kr/detail.php?number=181400
+- ‘공론화’ 뒤에 숨은 정부… 업계 는 “하나 마나 한 결론” (chosun.com) https://www.chosun.com/economy/industry-company/2026/12/18/VRDP6XY7L5DFNALZRJBLLYTKQU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- [12월 17일] 넥슨 '마비노기 모바일', 시즌3 '용의 피' 업데이트 등 게임 ... (gameple.co.kr) https://www.gameple.co.kr/news/articleView.html?idxno=217288
+- 삼성·TSMC 투자 업은 美, AI 칩 설계 이어 생산까지 움켜쥔다 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/18/SS7W5UPQPZAITGRRACCAJISWUA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 마이크론, 실적 발표 앞두고 AI 메모리 성장 주목…HBM 수익성이 핵심 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=852619
+- BNK금융, MSCI ‘AAA’…세계 은행 상위 14% 들었다 (kukinews.com) https://www.kukinews.com/article/view/kuk202612180004?mtm_campaign=naver
+- 엔비디아, 외상으로 칩 팔고 직접 대출까지 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/18/RHFLBCZ46RD4DHY7E4U5RHSNHU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 쫓아내고 쫓겨나고… AI 비서 플랫폼 쟁탈전 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/18/Y5K6ZKEUXNGF7BOEPJMD6DQUZQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 모두의 AI , 민간 AI ‘피클’과 연동 검토 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/18/QAGR36EBEZB5TFBYG5OX2XJ6WI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 다크웹에 국내 대형 이커머스 S사 관련 대량 개인정보 판매 게시물 올라... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210333
+- [신(新)인물탐구(81)] 한진그룹 조원태 회장④ 리더십 - 결단의 순간에... (news2day.co.kr) https://www.news2day.co.kr/article/20261217500223
+- AI해킹 전면전 나선 오픈AI “한국 보안 인력 1000명 양성” (donga.com) https://www.donga.com/news/Economy/article/all/20261217/135221469/2
+- 트럼프의 엔비디아 구출작전…마이크론 실적 앞두고 월가 긴장[박신영의... (hankyung.com) https://www.hankyung.com/article/202612187536i
 - 우리은행도 AI 해킹 에 뚫렸다… 두 달 새 4대 은행 모두 당해 (kmib.co.kr) https://www.kmib.co.kr/article/20261217502149
 - 마트페이, 해킹 으로 모바일카드 CVC·회원 정보 일부 유출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029285
-- 1시간 거리 TSMC 두고… 삼성, 텍사스 180조로 투자 확대 (kmib.co.kr) https://www.kmib.co.kr/article/20261217502063
-- 충남 AI에 3조4436억원…새벽 첫차로 병원 가는 노인의 하루가 달라질까 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=520448
-- [한경에세이] 작은 것이 바꾸는 세상 (hankyung.com) https://www.hankyung.com/article/2026121771191
-- 금융위, 22일 5대 금융지주·은행 소집…잇단 해킹 사고 점검 (delighti.co.kr) https://www.delighti.co.kr/news/articleView.html?idxno=127012
-- 교원 빨간펜, 국립자연휴양림관리소와 맞손… 체험형 교육 콘텐츠 확대 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364619
-- [박유성의 이코노믹스] 대중용 챗봇에 자원 낭비 말고 개발자용 플랫폼... (joongang.co.kr) https://www.joongang.co.kr/article/25488664
-- 스포티파이, 내 오디오 올려 폰·노트북·TV서 듣는다…10명 공유돼도 수... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184235
-- [사설] 국민 AI 시대, 강원도민 소외되면 안돼 (kado.net) https://www.kado.net/news/articleView.html?idxno=2092372
-- 체이널리시스 "2026년 암호화폐 도난액 100억 달러 돌파…역대 최대" (tokenpost.kr) https://www.tokenpost.kr/news/blockchain/457063
-- 삼기·E8 상한가…반도체·정보 보안 주 강세 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797519931695801276
-- 귀뚜라미, AI 숏폼 챌린지 900여 편 접수… AI 난방 기술로 브랜드 경쟁... (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364616
-- [심재훈의 마켓 나우] 제조물 책임(PL) 확대와 수출 시장의 변화 (joongang.co.kr) https://www.joongang.co.kr/article/25488658
-- 해킹 피해 입은 노원장애인센터···경황없는 공지 속 대응 총력 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029284
-- [사설] 시급한 ‘서비스산업 발전 기본법’ 제정 (skyedaily.com) https://m.skyedaily.com/news_view.html?ID=316387
-- "1GW AIDC(인공지능 데이터센터) 건설 동남권 19조5천억 생산유발" (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075576
-- AI 까지 뛰어든 ‘예약 전쟁’…고령층 설 자리 점점 좁아져 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261217501205
-- 대국민 AI '모두의 AI '에 민간 에이전트 '피클' 붙이나…배경훈 부총리... (platum.kr) https://platum.kr/archives/301564
-- AI 에이전트 홍수 시대, 당신에게 필요한 AI 는? (byline.network) https://byline.network/?p=9004111222632392

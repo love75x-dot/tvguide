@@ -1,10 +1,10 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-18 00:10 (한국 시간)
+갱신: 2026-12-18 01:08 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 74건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
-- **이강인** (축구, 기사 55건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
+- **이강인** (축구, 기사 56건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
 - **손흥민** (축구, 기사 36건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **안세영** (기타 종목, 기사 19건) · 많이 다룬 방향: 경기 결과
+- **안세영** (기타 종목, 기사 20건) · 많이 다룬 방향: 경기 결과
 - **김연경** (배구, 기사 17건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **KLPGA** (골프, 기사 15건) · 많이 다룬 방향: 경기 결과
 - **페이커** (기타 종목, 기사 15건) · 많이 다룬 방향: 경기 결과
@@ -22,11 +22,11 @@
    - 수원FC 승격 이끈 서재민, 재계약 체결… K리그 1서도 동행 https://www.ggilbo.com/news/articleView.html?idxno=1199349
    - 아시아 무대서 만난 서울… K리그 자존심 건 맞대결 https://www.kado.net/news/articleView.html?idxno=2092375
    - [사커토픽] 감독 이 시장을 움직인다…선수보다 뜨거운 K리그 겨울, ‘사... https://sports.donga.com/sports/article/all/20261217/135217821/1
-2. **이강인** (언론사 23곳)
+2. **이강인** (언론사 24곳)
+   - 이강인 한 경기 2도움 https://www.chosun.com/sports/world-football/2026/12/18/EI36UFUM7JCEPN6ESXWSJ6GLQA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - '멀티 도움 대폭발!' 이강인 , 스페인 언론서 극찬 받았다…"아틀레티코... http://www.osen.co.kr/article/G1112924840
    - 아틀레티코 파격 결정, 이강인 벤치로 밀려나나…'15년 집권' 시메오네... https://www.mydaily.co.kr/page/view/2026121720475510434
-   - 오르티스의 4골, 이강인 에겐 악재인가 호재인가 [박순규의 창] https://news.tf.co.kr/read/soccer/2402286.htm
-3. **축구** (언론사 19곳)
+3. **축구** (언론사 17곳)
    - 한국 U-18 축구 대표팀 , 일본에 3-1 완승…SBS컵 산뜻한 출발 http://www.stoo.com/article.php?aid=110424574789
    - U-18 축구 대표팀 , 일본 3-1 제압…SBS컵 국제청소년축구대회 첫 승 https://www.newspim.com/news/view/20261217001389
    - '형님들 한일전 완패' 아우들이 대신 갚았다...U18 축구 대표팀 , 일본에 ... http://www.osen.co.kr/article/G1112924851
@@ -44,6 +44,14 @@
    - 'AG 금3·동1 역대급 신화 결산' 아시아 제패한 한국 농구, 연말 기념행... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436843
 
 ## 최근 24시간 스포츠 소식
+- '노시환 307억 계약 발동→풀지 못한 한화 중견수 고민', 2년차 오재원 ... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/18/2026121716525266543
+- 소신 발언! "한국은 아시아 3위도 못 하고 있어"...韓 국가대표, 이다현... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553795041
+- 2m 인어 등장! 중국에서 나타났다…"이런 아름다움이 있다니"→'女 샤킬... (xportsnews.com) https://www.xportsnews.com/article/2229997
+- 이강인 한 경기 2도움 (chosun.com) https://www.chosun.com/sports/world-football/2026/12/18/EI36UFUM7JCEPN6ESXWSJ6GLQA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 라켓 무게 3g 줄인다고? “테니스 인생 건 도전” (chosun.com) https://www.chosun.com/sports/sports_general/2026/12/18/W3MVAZPFMNFGTE2JAYN4V6FDYA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 암 투병, 러 귀화… 시련 딛고 다시 빙판에 선 전설들 (chosun.com) https://www.chosun.com/culture-life/culture_general/2026/12/18/H4PIFJKUQ5D4DEDKAUCOTXM2VU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 21점제 마지막 챔피언, 안세영 →야마구치→천위페이까지 "3명 모두 이긴... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025691
+- 현장은 아우성인데 오심이 57%나 줄었다?…‘오심 82건→35건’ 자화자찬... (sports.donga.com) https://sports.donga.com/sports/article/all/20261217/135222111/1
 - '멀티 도움 대폭발!' 이강인 , 스페인 언론서 극찬 받았다…"아틀레티코... (osen.co.kr) http://www.osen.co.kr/article/G1112924840
 - 수원FC 승격 이끈 서재민, 재계약 체결… K리그 1서도 동행 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1199349
 - 1000억원 시대 (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1797520200806471087
@@ -66,11 +74,3 @@
 - [사커토픽] 감독 이 시장을 움직인다…선수보다 뜨거운 K리그 겨울, ‘사... (sports.donga.com) https://sports.donga.com/sports/article/all/20261217/135217821/1
 - 웜업존 설움 날린 ‘687일 만의 선발’… 김미연 12점 폭발, GS칼텍스 선... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261217520765
 - '이럴 수가' 외인 공격수가 단 '2점'→공격 효율 0%, MB 변화도 효과 없... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121721070449211
-- 119개 대회 연속 기권 無…"'포기하지 않는 습관'이 우승보다 값져" (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01079126645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- '초대박이다' 맨체스터 유나이티드 '월드클래스 수비수' 영입 청신호! '... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1740651
-- 오르티스의 4골, 이강인 에겐 악재인가 호재인가 [박순규의 창] (tf.co.kr) https://news.tf.co.kr/read/soccer/2402286.htm
-- 토론토, 올해도 한국 유망주 투수 2명 데려갔다 (joongang.co.kr) https://www.joongang.co.kr/article/25488626
-- "여배우 같아, 이영애 닮았네" 韓 여자배구 국대에 일본 열도 푹 빠졌다... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025687
-- '19위' 포체티노의 맨유 파격 결정 내렸다...최초의 '여성 코치' 합류시... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102439
-- [오피셜]구단 대격변! 손흥민 탈락했는데 '결국 계약 만료'…FA 시장 나... (sportschosun.com) https://www.sportschosun.com/football/2026-12-17/202612170100106070008157
-- "포기를 왜 해"…생리에도 완주한 마라토너, 어머니는 결승선서 눈물 (newsis.com) https://www.newsis.com/view/NISX20261217_0003912483

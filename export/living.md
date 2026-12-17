@@ -1,9 +1,9 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-18 00:10 (한국 시간)
+갱신: 2026-12-18 01:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 267건) · 많이 다룬 방향: 추천, 주의
 - **난방** (계절 살림, 기사 102건) · 많이 다룬 방향: 주의, 절약, 추천
-- **전기요금** (생활비·절약, 기사 34건) · 많이 다룬 방향: 절약
+- **전기요금** (생활비·절약, 기사 35건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 16건)
 - **동파** (계절 살림, 기사 11건)
 - **생활용품** (주방·생활용품, 기사 9건)
@@ -33,6 +33,9 @@
 - 할인행사: 블프(~2026-12-24), 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 현대제철·韓 정부, 美 전기요금 보조금 소송 패소…세 번의 환송 끝에... (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065541387526740
+- 새해엔 우리집 꾸며 볼까 (donga.com) https://www.donga.com/news/Economy/article/all/20261217/135221473/2
+- “ 세탁 끝나는 시간 놓치지 않으려면”…아이폰 타이머 이름 붙여 재사... (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=424439
 - 경북도, 신규 원전 2기 유치·햇빛소득마을 64곳 추진…에너지산업 기반... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=99391
 - 한화솔루션 울산공장, 3200만원 상당 김장 전달 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075557
 - [생활법률]구축 아파트 매매계약서 작성 시 주의사항 (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=932349
@@ -50,6 +53,3 @@
 - 12조 원전 유치부터 지역별 전기요금 까지…경북도, 에너지 대전환 결실 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3784798
 - 한화솔루션 울산공장, 25년째 사랑의 김장 나눔 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589342
 - 유출지하수 10%만 활용…냉난방·공원 용수로 재사용 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=424356
-- 장윤정, 집 팔아 3년만 70억 벌었는데…"배달 최소금액 아까워" ('장공장... (tenasia.co.kr) https://www.tenasia.co.kr/article/2026121774274
-- 경주시의회, 황성지하차도 평면화 타당성 연구용역 최종보고회…생활권... (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261217501164
-- 쿠팡풀필먼트서비스, 인천 취약가구에 연탄 3만 장 전달 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612172107111383204ead0791_12

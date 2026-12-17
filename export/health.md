@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-18 00:10 (한국 시간)
+갱신: 2026-12-18 01:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 39건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **독감** (질환·증상, 기사 29건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
@@ -18,6 +18,8 @@
 - **염증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- “60대 이상이면 꼭 먹어라”… 눈·뇌·근육 모두에 좋은 ‘식재료’ ... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/17/2026121702692.html
+- 차의학연구원, '2026 Progress Workshop'서 글로벌 세포·유전자치료제 상... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216777
 - 와 이 선수가 진짜 두산으로? 당뇨 극복하고 메이저리거까지 '인간 승리... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-17/202612180100106090008158
 - “10kg 감량” 류승룡, 7개월간 ‘절대 안 먹은’ 음식 있다… 뭐지? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/17/2026121702768.html
 - EU, 틱톡에 2.8조 원 과징금..."중독적 설계로 건강 해쳐" (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612172356082995
@@ -46,5 +48,3 @@
 - 추울 때 술 마시면 몸 뜨뜻해질까… 되레 저체온증 위험 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/17/2026121701840.html
 - "칫솔질 어떻게 하고 계세요?"… 치아에 '이것' 있는 사람, 치매 위험 높... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71431
 - 하루 한 번은 꼭 먹는데 “심장 다 망가진다”…섬뜩한 경고 나온 ‘이... (sedaily.com) https://www.sedaily.com/article/20128194?ref=naver
-- 남원시보건소, 에이즈·성매개감염병 예방 수칙 준수 당부…익명검사 가... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3785639
-- 히드로퀴논 2% 기미 치료제…일동제약, '멜로덤크림' 출시 (docdocdoc.co.kr) https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045579

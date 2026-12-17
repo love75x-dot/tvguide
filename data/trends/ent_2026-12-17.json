@@ -95,7 +95,7 @@
     }
    ],
    "first": "00:08",
-   "last": "12:10",
+   "last": "13:08",
    "best": 1,
    "hours": [
     "00:08",
@@ -112,15 +112,16 @@
     "09:52",
     "10:08",
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3,
-    "nate_int": 6
+    "nate_pop": 4,
+    "nate_int": 5
    },
    "count": 12,
    "inrank": true
@@ -214,11 +215,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 48
-   },
+   "now": {},
    "count": 8,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c3",
@@ -300,7 +299,7 @@
     }
    ],
    "first": "00:08",
-   "last": "12:10",
+   "last": "13:08",
    "best": 1,
    "hours": [
     "00:08",
@@ -317,7 +316,8 @@
     "09:52",
     "10:08",
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_pop",
@@ -436,7 +436,7 @@
     }
    ],
    "first": "00:08",
-   "last": "12:10",
+   "last": "13:08",
    "best": 1,
    "hours": [
     "00:08",
@@ -453,7 +453,8 @@
     "09:52",
     "10:08",
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_pop",
@@ -461,7 +462,7 @@
    ],
    "now": {
     "nate_pop": 27,
-    "nate_int": 30
+    "nate_int": 33
    },
    "count": 2,
    "inrank": true
@@ -660,7 +661,7 @@
     }
    ],
    "first": "00:08",
-   "last": "12:10",
+   "last": "13:08",
    "best": 6,
    "hours": [
     "00:08",
@@ -677,14 +678,15 @@
     "09:52",
     "10:08",
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 37
+    "nate_int": 42
    },
    "count": 4,
    "inrank": true
@@ -748,7 +750,7 @@
     }
    ],
    "first": "00:08",
-   "last": "12:10",
+   "last": "13:08",
    "best": 4,
    "hours": [
     "00:08",
@@ -765,15 +767,15 @@
     "09:52",
     "10:08",
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 30,
-    "nate_int": 32
+    "nate_int": 37
    },
    "count": 7,
    "inrank": true
@@ -835,7 +837,7 @@
     }
    ],
    "first": "00:08",
-   "last": "12:10",
+   "last": "13:08",
    "best": 11,
    "hours": [
     "00:08",
@@ -852,14 +854,15 @@
     "09:52",
     "10:08",
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 42
+    "nate_int": 47
    },
    "count": 1,
    "inrank": true
@@ -1478,7 +1481,7 @@
     }
    ],
    "first": "00:08",
-   "last": "12:10",
+   "last": "13:08",
    "best": 4,
    "hours": [
     "00:08",
@@ -1488,14 +1491,15 @@
     "09:52",
     "10:08",
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 39
+    "nate_int": 43
    },
    "count": 2,
    "inrank": true
@@ -1540,11 +1544,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 41
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c33",
@@ -1780,7 +1782,7 @@
     }
    ],
    "first": "01:10",
-   "last": "12:10",
+   "last": "13:08",
    "best": 1,
    "hours": [
     "01:10",
@@ -1796,7 +1798,8 @@
     "09:52",
     "10:08",
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_pop",
@@ -2066,22 +2069,22 @@
     }
    ],
    "first": "03:08",
-   "last": "12:10",
+   "last": "13:08",
    "best": 19,
    "hours": [
     "03:08",
     "09:52",
     "10:08",
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 28,
-    "nate_int": 31
+    "nate_int": 38
    },
    "count": 2,
    "inrank": true
@@ -2259,22 +2262,23 @@
     }
    ],
    "first": "04:08",
-   "last": "12:10",
+   "last": "13:08",
    "best": 8,
    "hours": [
     "04:08",
     "05:08",
     "06:10",
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 14
+    "nate_pop": 19,
+    "nate_int": 20
    },
    "count": 2,
    "inrank": true
@@ -2303,7 +2307,7 @@
     }
    ],
    "first": "05:08",
-   "last": "12:10",
+   "last": "13:08",
    "best": 6,
    "hours": [
     "05:08",
@@ -2314,14 +2318,15 @@
     "09:52",
     "10:08",
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 24
+    "nate_int": 31
    },
    "count": 2,
    "inrank": true
@@ -2408,7 +2413,7 @@
     }
    ],
    "first": "07:08",
-   "last": "12:10",
+   "last": "13:08",
    "best": 1,
    "hours": [
     "07:08",
@@ -2417,15 +2422,15 @@
     "09:52",
     "10:08",
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 19,
-    "nate_int": 19
+    "nate_int": 29
    },
    "count": 2,
    "inrank": true
@@ -2434,20 +2439,27 @@
    "id": "c57",
    "title": "'전진♥' 류이서, 16년 청춘 바친 아시아나 사라진다…\"생각만 해도 눈물\"",
    "titles": [
-    "'전진♥' 류이서, 16년 청춘 바친 아시아나 사라진다…\"생각만 해도 눈물\""
+    "'전진♥' 류이서, 16년 청춘 바친 아시아나 사라진다…\"생각만 해도 눈물\"",
+    "아시아나, 38년 만에 역사 속으로…류이서·고원희도 작별 인사 '애틋'"
    ],
    "links": [
-    "https://news.nate.com/view/20261217n01378"
+    "https://news.nate.com/view/20261217n01378",
+    "https://news.nate.com/view/20261217n10502"
    ],
    "articles": [
     {
      "title": "'전진♥' 류이서, 16년 청춘 바친 아시아나 사라진다…\"생각만 해도 눈물\"",
      "link": "https://news.nate.com/view/20261217n01378",
      "media": "마이데일리"
+    },
+    {
+     "title": "아시아나, 38년 만에 역사 속으로…류이서·고원희도 작별 인사 '애틋'",
+     "link": "https://news.nate.com/view/20261217n10502",
+     "media": "스포츠월드"
     }
    ],
    "first": "07:08",
-   "last": "12:10",
+   "last": "13:08",
    "best": 3,
    "hours": [
     "07:08",
@@ -2456,17 +2468,18 @@
     "09:52",
     "10:08",
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 22
+    "nate_pop": 28,
+    "nate_int": 26
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -2486,7 +2499,7 @@
     }
    ],
    "first": "07:08",
-   "last": "12:10",
+   "last": "13:08",
    "best": 8,
    "hours": [
     "07:08",
@@ -2495,14 +2508,15 @@
     "09:52",
     "10:08",
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 40
+    "nate_int": 41
    },
    "count": 1,
    "inrank": true
@@ -2592,7 +2606,7 @@
     }
    ],
    "first": "08:10",
-   "last": "12:10",
+   "last": "13:08",
    "best": 4,
    "hours": [
     "08:10",
@@ -2600,15 +2614,16 @@
     "09:52",
     "10:08",
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 11
+    "nate_pop": 22,
+    "nate_int": 15
    },
    "count": 1,
    "inrank": true
@@ -2663,7 +2678,7 @@
     }
    ],
    "first": "08:10",
-   "last": "12:10",
+   "last": "13:08",
    "best": 15,
    "hours": [
     "08:10",
@@ -2671,15 +2686,16 @@
     "09:52",
     "10:08",
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 20
+    "nate_pop": 26,
+    "nate_int": 25
    },
    "count": 1,
    "inrank": true
@@ -2708,7 +2724,7 @@
     }
    ],
    "first": "08:10",
-   "last": "12:10",
+   "last": "13:08",
    "best": 17,
    "hours": [
     "08:10",
@@ -2716,14 +2732,15 @@
     "09:52",
     "10:08",
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 33
+    "nate_int": 28
    },
    "count": 2,
    "inrank": true
@@ -2745,7 +2762,7 @@
     }
    ],
    "first": "08:10",
-   "last": "12:10",
+   "last": "13:08",
    "best": 22,
    "hours": [
     "08:10",
@@ -2753,14 +2770,15 @@
     "09:52",
     "10:08",
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 38
+    "nate_int": 40
    },
    "count": 1,
    "inrank": true
@@ -2840,22 +2858,23 @@
     }
    ],
    "first": "09:08",
-   "last": "12:10",
+   "last": "13:08",
    "best": 1,
    "hours": [
     "09:08",
     "09:52",
     "10:08",
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 12
+    "nate_pop": 14,
+    "nate_int": 14
    },
    "count": 1,
    "inrank": true
@@ -2877,22 +2896,23 @@
     }
    ],
    "first": "09:08",
-   "last": "12:10",
+   "last": "13:08",
    "best": 5,
    "hours": [
     "09:08",
     "09:52",
     "10:08",
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 21
+    "nate_pop": 23,
+    "nate_int": 23
    },
    "count": 1,
    "inrank": true
@@ -2914,22 +2934,23 @@
     }
    ],
    "first": "09:08",
-   "last": "12:10",
+   "last": "13:08",
    "best": 7,
    "hours": [
     "09:08",
     "09:52",
     "10:08",
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 17,
-    "nate_int": 16
+    "nate_pop": 15,
+    "nate_int": 18
    },
    "count": 1,
    "inrank": true
@@ -2964,11 +2985,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 43
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c72",
@@ -3006,11 +3025,13 @@
    "title": "이광수♥이선빈, 지예은 결혼식서 '껌딱지' 포착…장수커플 애정 과시",
    "titles": [
     "이광수♥이선빈, 지예은 결혼식서 '껌딱지' 포착…장수커플 애정 과시",
-    "하하 딸, 지예은 결혼식서 시선 싹쓸이 한 춤사위…'런닝맨' 멤버들 반했다"
+    "하하 딸, 지예은 결혼식서 시선 싹쓸이 한 춤사위…'런닝맨' 멤버들 반했다",
+    "이광수♥이선빈, 지예은 결혼식 동반 참석…9년째 핑크빛"
    ],
    "links": [
     "https://news.nate.com/view/20261217n07680",
-    "https://news.nate.com/view/20261217n03937"
+    "https://news.nate.com/view/20261217n03937",
+    "https://news.nate.com/view/20261217n14125"
    ],
    "articles": [
     {
@@ -3022,26 +3043,32 @@
      "title": "하하 딸, 지예은 결혼식서 시선 싹쓸이 한 춤사위…'런닝맨' 멤버들 반했다",
      "link": "https://news.nate.com/view/20261217n03937",
      "media": "뉴스엔"
+    },
+    {
+     "title": "이광수♥이선빈, 지예은 결혼식 동반 참석…9년째 핑크빛",
+     "link": "https://news.nate.com/view/20261217n14125",
+     "media": "셀럽미디어"
     }
    ],
    "first": "09:52",
-   "last": "12:10",
+   "last": "13:08",
    "best": 1,
    "hours": [
     "09:52",
     "10:08",
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 2,
-    "nate_int": 2
+    "nate_pop": 5,
+    "nate_int": 6
    },
-   "count": 2,
+   "count": 3,
    "inrank": true
   },
   {
@@ -3068,21 +3095,22 @@
     }
    ],
    "first": "09:52",
-   "last": "12:10",
+   "last": "13:08",
    "best": 3,
    "hours": [
     "09:52",
     "10:08",
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 4
+    "nate_pop": 11,
+    "nate_int": 7
    },
    "count": 2,
    "inrank": true
@@ -3104,20 +3132,21 @@
     }
    ],
    "first": "09:52",
-   "last": "12:10",
+   "last": "13:08",
    "best": 13,
    "hours": [
     "09:52",
     "10:08",
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 25
+    "nate_int": 30
    },
    "count": 1,
    "inrank": true
@@ -3139,20 +3168,22 @@
     }
    ],
    "first": "09:52",
-   "last": "12:10",
+   "last": "13:08",
    "best": 16,
    "hours": [
     "09:52",
     "10:08",
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 35
+    "nate_pop": 30,
+    "nate_int": 34
    },
    "count": 1,
    "inrank": true
@@ -3174,21 +3205,21 @@
     }
    ],
    "first": "09:52",
-   "last": "12:10",
+   "last": "13:08",
    "best": 23,
    "hours": [
     "09:52",
     "10:08",
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 24,
-    "nate_int": 27
+    "nate_int": 35
    },
    "count": 1,
    "inrank": true
@@ -3210,19 +3241,20 @@
     }
    ],
    "first": "11:10",
-   "last": "12:10",
+   "last": "13:08",
    "best": 4,
    "hours": [
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 18,
-    "nate_int": 18
+    "nate_pop": 29,
+    "nate_int": 27
    },
    "count": 1,
    "inrank": true
@@ -3244,19 +3276,20 @@
     }
    ],
    "first": "11:10",
-   "last": "12:10",
+   "last": "13:08",
    "best": 5,
    "hours": [
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 8
+    "nate_pop": 12,
+    "nate_int": 12
    },
    "count": 1,
    "inrank": true
@@ -3278,19 +3311,20 @@
     }
    ],
    "first": "11:10",
-   "last": "12:10",
+   "last": "13:08",
    "best": 5,
    "hours": [
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 5
+    "nate_pop": 9,
+    "nate_int": 9
    },
    "count": 1,
    "inrank": true
@@ -3312,11 +3346,12 @@
     }
    ],
    "first": "11:10",
-   "last": "12:10",
+   "last": "13:08",
    "best": 6,
    "hours": [
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_pop",
@@ -3324,7 +3359,7 @@
    ],
    "now": {
     "nate_pop": 6,
-    "nate_int": 9
+    "nate_int": 8
    },
    "count": 1,
    "inrank": true
@@ -3346,17 +3381,18 @@
     }
    ],
    "first": "11:10",
-   "last": "12:10",
+   "last": "13:08",
    "best": 34,
    "hours": [
     "11:10",
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 34
+    "nate_int": 39
    },
    "count": 1,
    "inrank": true
@@ -3378,18 +3414,19 @@
     }
    ],
    "first": "12:10",
-   "last": "12:10",
+   "last": "13:08",
    "best": 12,
    "hours": [
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 12,
-    "nate_int": 13
+    "nate_pop": 25,
+    "nate_int": 32
    },
    "count": 1,
    "inrank": true
@@ -3411,18 +3448,19 @@
     }
    ],
    "first": "12:10",
-   "last": "12:10",
-   "best": 16,
+   "last": "13:08",
+   "best": 8,
    "hours": [
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 16,
-    "nate_int": 17
+    "nate_pop": 8,
+    "nate_int": 11
    },
    "count": 1,
    "inrank": true
@@ -3444,18 +3482,19 @@
     }
    ],
    "first": "12:10",
-   "last": "12:10",
-   "best": 21,
+   "last": "13:08",
+   "best": 3,
    "hours": [
-    "12:10"
+    "12:10",
+    "13:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 26
+    "nate_pop": 3,
+    "nate_int": 3
    },
    "count": 1,
    "inrank": true
@@ -3485,8 +3524,119 @@
    "srcs": [
     "nate_int"
    ],
+   "now": {},
+   "count": 1,
+   "inrank": false
+  },
+  {
+   "id": "c87",
+   "title": "[단독] 김우석·강나언, 공개 연애 2년 만에 결별",
+   "titles": [
+    "[단독] 김우석·강나언, 공개 연애 2년 만에 결별",
+    "[공식입장] 김우석·강나언, 2년만 결별…\"서로 응원하는 동료로\"",
+    "강나언 김우석, 공개 열애 2년만 결별 \"좋은 동료로 남기로\"[공식]"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261217n16419",
+    "https://news.nate.com/view/20261217n16706",
+    "https://news.nate.com/view/20261217n16764"
+   ],
+   "articles": [
+    {
+     "title": "[단독] 김우석·강나언, 공개 연애 2년 만에 결별",
+     "link": "https://news.nate.com/view/20261217n16419",
+     "media": "더팩트"
+    },
+    {
+     "title": "[공식입장] 김우석·강나언, 2년만 결별…\"서로 응원하는 동료로\"",
+     "link": "https://news.nate.com/view/20261217n16706",
+     "media": "스포츠서울"
+    },
+    {
+     "title": "강나언 김우석, 공개 열애 2년만 결별 \"좋은 동료로 남기로\"[공식]",
+     "link": "https://news.nate.com/view/20261217n16764",
+     "media": "뉴스엔"
+    }
+   ],
+   "first": "13:08",
+   "last": "13:08",
+   "best": 2,
+   "hours": [
+    "13:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
    "now": {
-    "nate_int": 47
+    "nate_pop": 2,
+    "nate_int": 2
+   },
+   "count": 3,
+   "inrank": true
+  },
+  {
+   "id": "c88",
+   "title": "강호동, 조혜련 母 칠순에 1020만원 냈지만…10만원 3장 내려다 실수 \"돌려...",
+   "titles": [
+    "강호동, 조혜련 母 칠순에 1020만원 냈지만…10만원 3장 내려다 실수 \"돌려..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261217n16842"
+   ],
+   "articles": [
+    {
+     "title": "강호동, 조혜련 母 칠순에 1020만원 냈지만…10만원 3장 내려다 실수 \"돌려...",
+     "link": "https://news.nate.com/view/20261217n16842",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "13:08",
+   "last": "13:08",
+   "best": 10,
+   "hours": [
+    "13:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 10,
+    "nate_int": 13
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c89",
+   "title": "하도권 \"재혼황후 꽃미남 코샤르 돌려내라 원성 알아…일부러 살 찌웠다\"(...",
+   "titles": [
+    "하도권 \"재혼황후 꽃미남 코샤르 돌려내라 원성 알아…일부러 살 찌웠다\"(..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261217n17081"
+   ],
+   "articles": [
+    {
+     "title": "하도권 \"재혼황후 꽃미남 코샤르 돌려내라 원성 알아…일부러 살 찌웠다\"(...",
+     "link": "https://news.nate.com/view/20261217n17081",
+     "media": "뉴스엔"
+    }
+   ],
+   "first": "13:08",
+   "last": "13:08",
+   "best": 21,
+   "hours": [
+    "13:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 21,
+    "nate_int": 22
    },
    "count": 1,
    "inrank": true
@@ -3612,9 +3762,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "13:08",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-17T12:10:43.548057+09:00",
+ "updated": "2026-12-17T13:08:33.648944+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

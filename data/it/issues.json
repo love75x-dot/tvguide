@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:08:34.380653+09:00",
+ "updated": "2026-12-18T02:08:44.931298+09:00",
  "all": [
   {
    "name": "해킹",
@@ -39,8 +39,14 @@
   },
   {
    "name": "보안",
-   "count": 34,
+   "count": 33,
    "items": [
+    {
+     "title": "“공격자 대비할 시간 빠르게 줄어… 한국서 AI 보안 인재 1천명 양성”",
+     "link": "https://www.kmib.co.kr/article/20261217502108",
+     "t": "2026-12-18T01:35:00+09:00",
+     "by": "kmib.co.kr"
+    },
     {
      "title": "AI해킹 전면전 나선 오픈AI “한국 보안 인력 1000명 양성”",
      "link": "https://www.donga.com/news/Economy/article/all/20261217/135221469/2",
@@ -64,19 +70,19 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3458557",
      "t": "2026-12-17T23:18:00+09:00",
      "by": "newscj.com"
-    },
-    {
-     "title": "KISA, 시스코 방화벽 취약점 2종 보안 업데이트 권고…실제 공격 악용 확...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210325",
-     "t": "2026-12-17T23:02:00+09:00",
-     "by": "dailysecu.com"
     }
    ]
   },
   {
    "name": "유출",
-   "count": 27,
+   "count": 28,
    "items": [
+    {
+     "title": "[뉴스이슈&비즈] 4대 은행 다 뚫렸다…고객·직원 정보 줄줄이 유출",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82795",
+     "t": "2026-12-18T01:30:00+09:00",
+     "by": "issuenbiz.com"
+    },
     {
      "title": "마트페이, 해킹 으로 모바일카드 CVC·회원 정보 일부 유출",
      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029285",
@@ -100,12 +106,6 @@
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547541",
      "t": "2026-12-17T20:06:00+09:00",
      "by": "obsnews.co.kr"
-    },
-    {
-     "title": "탑커머스, 스페셜오퍼·레디몰 회원정보 유출 가능성",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029282",
-     "t": "2026-12-17T19:54:00+09:00",
-     "by": "nbntv.co.kr"
     }
    ]
   },
@@ -147,8 +147,14 @@
   },
   {
    "name": "모두",
-   "count": 20,
+   "count": 18,
    "items": [
+    {
+     "title": "[사설] 시작부터 혼선 ‘모두의 AI ’, 신뢰·경쟁력 확보 우선돼야",
+     "link": "https://www.kmib.co.kr/article/20261217502069",
+     "t": "2026-12-18T01:12:00+09:00",
+     "by": "kmib.co.kr"
+    },
     {
      "title": "모두의 AI , 민간 AI ‘피클’과 연동 검토",
      "link": "https://www.chosun.com/economy/tech_it/2026/12/18/QAGR36EBEZB5TFBYG5OX2XJ6WI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
@@ -172,12 +178,6 @@
      "link": "https://www.ikbc.co.kr/article/view/kbc202612170098",
      "t": "2026-12-17T23:17:00+09:00",
      "by": "ikbc.co.kr"
-    },
-    {
-     "title": "'모두의 AI '로 세금 상담부터 신고까지…전국 1만8천명 세무사 연계",
-     "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61628",
-     "t": "2026-12-17T22:48:00+09:00",
-     "by": "sejungilbo.com"
     }
    ]
   },

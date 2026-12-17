@@ -1,13 +1,13 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-18 01:08 (한국 시간)
+갱신: 2026-12-18 02:08 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 74건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
-- **이강인** (축구, 기사 56건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
-- **손흥민** (축구, 기사 36건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **이강인** (축구, 기사 60건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
+- **손흥민** (축구, 기사 37건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **안세영** (기타 종목, 기사 20건) · 많이 다룬 방향: 경기 결과
 - **김연경** (배구, 기사 17건) · 많이 다룬 방향: 이적·계약, 대표팀
+- **페이커** (기타 종목, 기사 16건) · 많이 다룬 방향: 경기 결과
 - **KLPGA** (골프, 기사 15건) · 많이 다룬 방향: 경기 결과
-- **페이커** (기타 종목, 기사 15건) · 많이 다룬 방향: 경기 결과
 - **V리그** (배구, 기사 13건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **김민재** (축구, 기사 13건) · 많이 다룬 방향: 대표팀, 이적·계약
 - **축구 대표팀** (축구, 기사 13건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
@@ -23,13 +23,13 @@
    - 아시아 무대서 만난 서울… K리그 자존심 건 맞대결 https://www.kado.net/news/articleView.html?idxno=2092375
    - [사커토픽] 감독 이 시장을 움직인다…선수보다 뜨거운 K리그 겨울, ‘사... https://sports.donga.com/sports/article/all/20261217/135217821/1
 2. **이강인** (언론사 24곳)
-   - 이강인 한 경기 2도움 https://www.chosun.com/sports/world-football/2026/12/18/EI36UFUM7JCEPN6ESXWSJ6GLQA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - '멀티 도움 대폭발!' 이강인 , 스페인 언론서 극찬 받았다…"아틀레티코... http://www.osen.co.kr/article/G1112924840
-   - 아틀레티코 파격 결정, 이강인 벤치로 밀려나나…'15년 집권' 시메오네... https://www.mydaily.co.kr/page/view/2026121720475510434
+   - '아틀레티코 마드리드 떠나고 싶다'… 이강인 동료 쇠를로트, 유벤투스가... https://www.mydaily.co.kr/page/view/2026121718191751749
+   - ‘마가 꼈나’ 韓 축구 에이스 이강인 어떡하나, 또또또또또 팀동료 이... https://www.goal.com/kr/뉴스/a/blt855627a4cbf6d46a
+   - 이강인 충격 맹비난 날벼락! "그리에즈만 축구화나 닦을 수준"…억울하... https://www.sportschosun.com/football/2026-12-18/202612180100106120008160
 3. **축구** (언론사 17곳)
+   - ‘마가 꼈나’ 韓 축구 에이스 이강인 어떡하나, 또또또또또 팀동료 이... https://www.goal.com/kr/뉴스/a/blt855627a4cbf6d46a
    - 한국 U-18 축구 대표팀 , 일본에 3-1 완승…SBS컵 산뜻한 출발 http://www.stoo.com/article.php?aid=110424574789
    - U-18 축구 대표팀 , 일본 3-1 제압…SBS컵 국제청소년축구대회 첫 승 https://www.newspim.com/news/view/20261217001389
-   - '형님들 한일전 완패' 아우들이 대신 갚았다...U18 축구 대표팀 , 일본에 ... http://www.osen.co.kr/article/G1112924851
 4. **대한항공** (언론사 14곳)
    - '케트진스키 30점' 대한항공, 삼성화재 꺾고 3연승…3위 도약 https://news.sbs.co.kr/news/endPage.do?news_id=N1008898613&plink=ORI&cooper=NAVER
    - 정지석 공백 지운 케트진스키·임재영 합작 47점…대한항공, 삼성화재에... https://www.nocutnews.co.kr/news/6623764?utm_source=naver&utm_medium=article&utm_campaign=20261217224841
@@ -44,6 +44,25 @@
    - 'AG 금3·동1 역대급 신화 결산' 아시아 제패한 한국 농구, 연말 기념행... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436843
 
 ## 최근 24시간 스포츠 소식
+- LG 홍창기 보상선수 선택의 날…KIA FA 시장 전략이 바뀐다, 보호선수 고... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121802072141883
+- 일본 수비에서 뺏고, 일본 골문에 꽂았다... 한국 U-18, 첫판 3-1 (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326773
+- 李대통령 "K방산, 페루 안보·산업 발전 기여…조선·항공 협력 확대" (ajunews.com) https://www.ajunews.com/view/20261218015932698
+- 李대통령 “K방산, 페루 안보·방산 발전에 크게 기여하길” (sedaily.com) https://www.sedaily.com/article/20128226?ref=naver
+- [현장 포커스] 계산이 서지 않는 외국인 주포…SOOP의 깊어지는 오드리... (newspim.com) https://www.newspim.com/news/view/20261218000037
+- 이 대통령 "K-방산, 페루 안보에 기여할 수 있기를…조선·항공 등 협력... (newsis.com) https://www.newsis.com/view/NISX20261218_0003914132
+- [오피셜]깜짝 '공식발표', 손흥민 '와르르' 무너뜨린 일등 공신 붙잡는... (sportschosun.com) https://www.sportschosun.com/football/2026-12-18/202612180100106370008174
+- 페이커가 닫고 페이커가 열었다... 10년 만의 e스포츠 대상 (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326771
+- '무쇠소녀단3' 설인아·금새록·한지현·연우, 업힐 인터벌&국대 추월 훈... (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/306844
+- [오피셜] '강등 위기' 맨유의 깜짝 공식발표! 이 상황에 유망주 공격수... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700928
+- '아틀레티코 마드리드 떠나고 싶다'… 이강인 동료 쇠를로트, 유벤투스가... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121718191751749
+- "섹시하다"더니 패배하자 "쓸모없는 인간"…188cm 美 배구 스타, 도 넘은... (xportsnews.com) https://www.xportsnews.com/article/2229990
+- ‘마가 꼈나’ 韓 축구 에이스 이강인 어떡하나, 또또또또또 팀동료 이... (goal.com) https://www.goal.com/kr/뉴스/a/blt855627a4cbf6d46a
+- 이강인 충격 맹비난 날벼락! "그리에즈만 축구화나 닦을 수준"…억울하... (sportschosun.com) https://www.sportschosun.com/football/2026-12-18/202612180100106120008160
+- 한국시리즈 우승 경험 풍부한 왼손 투수 함덕주, 키움 불펜 합류 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1199350
+- 홍창기 떠나보낸 LG, 보상 선수는 또 투수? (kmib.co.kr) https://www.kmib.co.kr/article/20261217502033
+- 존재감 뽐낸 이강인 … 이적 후 첫 멀티 도움 (kmib.co.kr) https://www.kmib.co.kr/article/20261217502040
+- “KIA가 잘 묶었더라” 드디어 공개된다. ‘100억’ 홍창기 보상 선수, ... (osen.co.kr) http://www.osen.co.kr/article/G1112924893
+- ‘308억 계약하고 미국 간다’ 삼성 떠난 구자욱, 24시간 비행부터 새로... (osen.co.kr) http://www.osen.co.kr/article/G1112924702
 - '노시환 307억 계약 발동→풀지 못한 한화 중견수 고민', 2년차 오재원 ... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/18/2026121716525266543
 - 소신 발언! "한국은 아시아 3위도 못 하고 있어"...韓 국가대표, 이다현... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553795041
 - 2m 인어 등장! 중국에서 나타났다…"이런 아름다움이 있다니"→'女 샤킬... (xportsnews.com) https://www.xportsnews.com/article/2229997
@@ -55,22 +74,3 @@
 - '멀티 도움 대폭발!' 이강인 , 스페인 언론서 극찬 받았다…"아틀레티코... (osen.co.kr) http://www.osen.co.kr/article/G1112924840
 - 수원FC 승격 이끈 서재민, 재계약 체결… K리그 1서도 동행 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1199349
 - 1000억원 시대 (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1797520200806471087
-- 시·도체육회장 15곳 동시선거… 현직 3선 6명 전원 승리, 새 얼굴 4명 (monthly.chosun.com) https://monthly.chosun.com/news/articleView.html?idxno=72331
-- 피겨 스타와 함께 여는 울진의 겨울…왕피천공원 빙상장 19일 개장 (eroun.net) https://www.eroun.net/news/articleView.html?idxno=99340
-- "난 시골에서 올라온 아줌마라" 日 다카이치 총리 눈물까지 흘렸다...응... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553794996
-- 아틀레티코 파격 결정, 이강인 벤치로 밀려나나…'15년 집권' 시메오네... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121720475510434
-- 韓서 지명 못받은 잠수함 투수…빅리그 토론토는 왜 선택했나 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01115206645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 이러다 진짜 오타니도 대만 가나? 선수들 참석 의사 밝혔다 "나도 가고... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-17/202612180100105990008153
-- ‘대박’ 정수빈 두산 점퍼 입었다! 종신 베어스 암시인가→‘ FA 선언’... (osen.co.kr) http://www.osen.co.kr/article/G1112924612
-- "연봉 어디까지 낮추려고…" 김연경, 보수 삭감·FA 문턱 상향에 작심 비... (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6623767?utm_source=naver&utm_medium=article&utm_campaign=20261218001055
-- LG는 보상선수로 마무리까지 해결했다…'홍창기 보상선수' 결정의 날, 이... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025689
-- 아시아 무대서 만난 서울… K리그 자존심 건 맞대결 (kado.net) https://www.kado.net/news/articleView.html?idxno=2092375
-- 와 이 선수가 진짜 두산으로? 당뇨 극복하고 메이저리거까지 '인간 승리... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-17/202612180100106090008158
-- 100억 이상 몸값 FA 타자 ‘친정도 자비없다!’ (dailian.co.kr) https://www.dailian.co.kr/news/view/1728272/?sc=Naver
-- 김연경→‘8억’ 여자배구 연봉 1위도 뿔났다! 'FA 기준 변경' 연맹에 작... (osen.co.kr) http://www.osen.co.kr/article/G1112924828
-- "강원형 해양수산 정책·어촌 상생 혁신 전략 필요" (kado.net) https://www.kado.net/news/articleView.html?idxno=2092303
-- [뉴스 플러스+] 경포 첫 얼굴, 3년 째 하얀 장벽 (kado.net) https://www.kado.net/news/articleView.html?idxno=2092286
-- '운명의 날' LG는 이런 선택을 해버려…홍창기 보상선수가 드디어 세상... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-17/202612180100103550008004
-- [사커토픽] 감독 이 시장을 움직인다…선수보다 뜨거운 K리그 겨울, ‘사... (sports.donga.com) https://sports.donga.com/sports/article/all/20261217/135217821/1
-- 웜업존 설움 날린 ‘687일 만의 선발’… 김미연 12점 폭발, GS칼텍스 선... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261217520765
-- '이럴 수가' 외인 공격수가 단 '2점'→공격 효율 0%, MB 변화도 효과 없... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121721070449211

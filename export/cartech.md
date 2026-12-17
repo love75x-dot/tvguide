@@ -1,11 +1,11 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-18 01:08 (한국 시간)
+갱신: 2026-12-18 02:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **자율주행** (언론사 63곳)
    - 광주에 자율주행 차 1000대 달린다…2027년 '운전석 없는 도시' 도전 https://www.jnilbo.com/news/articleView.html?idxno=90000094745
    - 자율주행 격차-中 저가에 EU 규제까지… K자동차 덮친 삼중고 https://www.donga.com/news/Inter/article/all/20261217/135221540/2
    - 현대차그룹, R&D 리더 전진배치…' 자율주행 지각' 만회 나선다 https://www.electimes.com/news/articleView.html?idxno=376248
-2. **현대차** (언론사 63곳)
+2. **현대차** (언론사 62곳)
    - 현대차·기아 해외 진출 협력사에 최대 4000억 지원 https://www.ksilbo.co.kr/news/articleView.html?idxno=1075573
    - 현대차·기아, 광주 자율주행 실증 민관협약 체결...실증차 200대 공급 https://www.koreareport.co.kr/news/articleView.html?idxno=56114
    - 현대차 소형 전기차 '아이오닉 3' , 유럽 안전성 평가서 '★★★★★' https://www.ulsanpress.net/news/articleView.html?idxno=589300
@@ -28,7 +28,7 @@
 
 ## 지금 화제인 차
 - **싼타페** 기사 28건 · 출시
-- **아이오닉 3** 기사 16건
+- **아이오닉 3** 기사 15건
 - **셀토스** 기사 12건 · 출시
 - **A6** 기사 6건
 - **G80** 기사 3건 · 출시
@@ -68,28 +68,30 @@
    - 잇단 은행권 해킹 사고에 금융당국, 5대 금융 소집 https://www.newscj.com/news/articleView.html?idxno=3458568
    - SC제일은행 해킹 비상…236명 계좌 정보 노출, 고객 2명 자금 이체 시도까... https://www.jemin.com/news/articleView.html?idxno=852625
    - 우리은행도 AI 해킹 에 뚫렸다… 두 달 새 4대 은행 모두 당해 https://www.kmib.co.kr/article/20261217502149
-2. **보안** (언론사 34곳)
+2. **보안** (언론사 33곳)
+   - “공격자 대비할 시간 빠르게 줄어… 한국서 AI 보안 인재 1천명 양성” https://www.kmib.co.kr/article/20261217502108
    - AI해킹 전면전 나선 오픈AI “한국 보안 인력 1000명 양성” https://www.donga.com/news/Economy/article/all/20261217/135221469/2
    - 삼기·E8 상한가…반도체·정보 보안 주 강세 http://www.kjdaily.com/article.php?aid=1797519931695801276
-   - MS 윈도우 서버 'IIS2Bleed' 취약점 실제 공격에 악용… 보안 패치 서둘러... https://www.dailysecu.com/news/articleView.html?idxno=210327
-3. **유출** (언론사 27곳)
+3. **유출** (언론사 28곳)
+   - [뉴스이슈&비즈] 4대 은행 다 뚫렸다…고객·직원 정보 줄줄이 유출 http://www.issuenbiz.com/news/articleView.html?idxno=82795
    - 마트페이, 해킹 으로 모바일카드 CVC·회원 정보 일부 유출 https://www.nbntv.co.kr/news/articleView.html?idxno=4029285
    - 티머니모빌리티 해킹 으로 개인정보 유출 , 결제 내역 8만6천여 건 포함 https://www.businesspost.co.kr/BP?command=article_view&num=454790
-   - 골프존클라우드, 개인정보 유출 가능성…이름·연락처·동반자 등 https://www.etnews.com/20261217000509
 4. **반도체** (언론사 21곳)
    - 삼기·E8 상한가…반도체·정보 보안 주 강세 http://www.kjdaily.com/article.php?aid=1797519931695801276
    - 日은 LCD 공장 인수, 韓은 생산라인 증설… AI 전력 반도체 확보전 https://www.s-journal.co.kr/news/articleView.html?idxno=46498
    - 금융권도 얽힌 AI· 반도체 … 투자 꺾이면 韓 경제 도미노 타격 https://www.kmib.co.kr/article/20261217502062
-5. **모두** (언론사 20곳)
+5. **모두** (언론사 18곳)
+   - [사설] 시작부터 혼선 ‘모두의 AI ’, 신뢰·경쟁력 확보 우선돼야 https://www.kmib.co.kr/article/20261217502069
    - 모두의 AI , 민간 AI ‘피클’과 연동 검토 https://www.chosun.com/economy/tech_it/2026/12/18/QAGR36EBEZB5TFBYG5OX2XJ6WI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 우리은행도 AI 해킹 에 뚫렸다… 두 달 새 4대 은행 모두 당해 https://www.kmib.co.kr/article/20261217502149
-   - 대국민 AI '모두의 AI '에 민간 에이전트 '피클' 붙이나…배경훈 부총리... https://platum.kr/archives/301564
 6. **투자** (언론사 13곳)
    - 삼성·TSMC 투자 업은 美, AI 칩 설계 이어 생산까지 움켜쥔다 https://www.chosun.com/economy/tech_it/2026/12/18/SS7W5UPQPZAITGRRACCAJISWUA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 1시간 거리 TSMC 두고… 삼성, 텍사스 180조로 투자 확대 https://www.kmib.co.kr/article/20261217502063
    - 내년 AI 투자 어디에 주목할까 https://www.newsclaim.co.kr/news/articleView.html?idxno=3087475
 
 ## 최근 자동차·오토바이 소식
+- “‘모방의 99% 넘어 혁신의 1% 잡아라’…글로벌 벤처, 세상에 없는 시... (sedaily.com) https://www.sedaily.com/article/20128227?ref=naver
+- [뉴스이슈&비즈] 4대 은행 다 뚫렸다…고객·직원 정보 줄줄이 유출 (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82795
 - 광주에 자율주행 차 1000대 달린다…2027년 '운전석 없는 도시' 도전 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000094745
 - 문경시, 810억 케이블카 원점 재검증…3대 관광 현안사업 해법 내놨다 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261218026205014
 - [시사천국] "실제 쓰는 데이터 사용량 봐야"…새는 통신비 아끼는 법 (cpbc.co.kr) https://news.cpbc.co.kr/article/1177789?division=NAVER
@@ -108,10 +110,18 @@
 - 수원시의회, 제406회 정례회 상임위 활동 총결산…예산·조례·감사 ‘쌍... (kgnews.co.kr) http://www.kgnews.co.kr/news/article.html?no=923943
 - [사설] 자율주행 골든타임 2년, 규제 혁파에 전력 쏟아야 (sedaily.com) https://www.sedaily.com/article/20128184?ref=naver
 - [ 현대차 그룹 인사추적]② 신계영 현대오토에버 대표 발탁… 이재규·정... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3087476
-- [김대호 진단] 미국의 중국차 수입금지... 한국 자동차 이해득실? (g-enews.com) https://www.g-enews.com/view.php?ud=202612171531469198906806b77b_1
-- EU 산업가속화법 수정안서 한국산 車부품 제외…업계 긴장 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2032615
 
 ## 최근 IT 소식
+- [2027 해외 유망주] 앱러빈 ② 전자상거래·차세대 AI 모델에 잇단 '러브... (newspim.com) https://www.newspim.com/news/view/20261218000041
+- [2027 해외 유망주] 앱러빈 ① 막대한 설비투자 없이 AI로 돈 버는 기업 (newspim.com) https://www.newspim.com/news/view/20261218000040
+- “‘모방의 99% 넘어 혁신의 1% 잡아라’…글로벌 벤처, 세상에 없는 시... (sedaily.com) https://www.sedaily.com/article/20128227?ref=naver
+- 앤트로픽 ‘클로드로 로그인’ 22개 앱 첫날 지원…챗GPT와 달리 요금제... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184243
+- “공격자 대비할 시간 빠르게 줄어… 한국서 AI 보안 인재 1천명 양성” (kmib.co.kr) https://www.kmib.co.kr/article/20261217502108
+- 아동 계정에 ‘ AI 챗봇’ 무단 적용했다가 구글, 美정부와 10억弗 합의…... (kmib.co.kr) https://www.kmib.co.kr/article/20261217502102
+- [뉴스이슈&비즈] 4대 은행 다 뚫렸다…고객·직원 정보 줄줄이 유출 (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82795
+- 2026년 가상자산 탈취 100억 달러 '사상 최대'…북한 연계 세력이 86% (jemin.com) https://www.jemin.com/news/articleView.html?idxno=852624
+- LG 울트라기어 에보, 화면 읽는 AI 비서 탑재…45인치 OLED 게임 공략 알... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184241
+- [사설] 시작부터 혼선 ‘모두의 AI ’, 신뢰·경쟁력 확보 우선돼야 (kmib.co.kr) https://www.kmib.co.kr/article/20261217502069
 - [미국 특징주] 마이크론 실적 앞두고 엇갈린 시선..."AI 줄다리기서 약... (newspim.com) https://www.newspim.com/news/view/20261218000021
 - 잇단 은행권 해킹 사고에 금융당국, 5대 금융 소집 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458568
 - SC제일은행 해킹 비상…236명 계좌 정보 노출, 고객 2명 자금 이체 시도까... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=852625
@@ -122,13 +132,3 @@
 - [12월 17일] 넥슨 '마비노기 모바일', 시즌3 '용의 피' 업데이트 등 게임 ... (gameple.co.kr) https://www.gameple.co.kr/news/articleView.html?idxno=217288
 - 삼성·TSMC 투자 업은 美, AI 칩 설계 이어 생산까지 움켜쥔다 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/18/SS7W5UPQPZAITGRRACCAJISWUA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 마이크론, 실적 발표 앞두고 AI 메모리 성장 주목…HBM 수익성이 핵심 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=852619
-- BNK금융, MSCI ‘AAA’…세계 은행 상위 14% 들었다 (kukinews.com) https://www.kukinews.com/article/view/kuk202612180004?mtm_campaign=naver
-- 엔비디아, 외상으로 칩 팔고 직접 대출까지 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/18/RHFLBCZ46RD4DHY7E4U5RHSNHU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 쫓아내고 쫓겨나고… AI 비서 플랫폼 쟁탈전 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/18/Y5K6ZKEUXNGF7BOEPJMD6DQUZQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 모두의 AI , 민간 AI ‘피클’과 연동 검토 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/18/QAGR36EBEZB5TFBYG5OX2XJ6WI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 다크웹에 국내 대형 이커머스 S사 관련 대량 개인정보 판매 게시물 올라... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210333
-- [신(新)인물탐구(81)] 한진그룹 조원태 회장④ 리더십 - 결단의 순간에... (news2day.co.kr) https://www.news2day.co.kr/article/20261217500223
-- AI해킹 전면전 나선 오픈AI “한국 보안 인력 1000명 양성” (donga.com) https://www.donga.com/news/Economy/article/all/20261217/135221469/2
-- 트럼프의 엔비디아 구출작전…마이크론 실적 앞두고 월가 긴장[박신영의... (hankyung.com) https://www.hankyung.com/article/202612187536i
-- 우리은행도 AI 해킹 에 뚫렸다… 두 달 새 4대 은행 모두 당해 (kmib.co.kr) https://www.kmib.co.kr/article/20261217502149
-- 마트페이, 해킹 으로 모바일카드 CVC·회원 정보 일부 유출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029285

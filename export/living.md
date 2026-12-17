@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-18 01:08 (한국 시간)
+갱신: 2026-12-18 02:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 267건) · 많이 다룬 방향: 추천, 주의
 - **난방** (계절 살림, 기사 102건) · 많이 다룬 방향: 주의, 절약, 추천
@@ -33,6 +33,7 @@
 - 할인행사: 블프(~2026-12-24), 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 충남도의회, 도내 하천 치수 중심에서 생활 친수공간으로 전환 모색 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=734793
 - 현대제철·韓 정부, 美 전기요금 보조금 소송 패소…세 번의 환송 끝에... (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065541387526740
 - 새해엔 우리집 꾸며 볼까 (donga.com) https://www.donga.com/news/Economy/article/all/20261217/135221473/2
 - “ 세탁 끝나는 시간 놓치지 않으려면”…아이폰 타이머 이름 붙여 재사... (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=424439
@@ -52,4 +53,3 @@
 - 경북도, 원전·햇빛소득·풍력 아우른 에너지 대전환… 미래 에너지 지... (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=891155
 - 12조 원전 유치부터 지역별 전기요금 까지…경북도, 에너지 대전환 결실 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3784798
 - 한화솔루션 울산공장, 25년째 사랑의 김장 나눔 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589342
-- 유출지하수 10%만 활용…냉난방·공원 용수로 재사용 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=424356

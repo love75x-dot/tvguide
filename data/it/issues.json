@@ -1,10 +1,28 @@
 {
- "updated": "2026-12-17T20:08:36.635101+09:00",
+ "updated": "2026-12-17T21:10:52.753192+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 52,
+   "count": 49,
    "items": [
+    {
+     "title": "오픈AI가 말아주는 AI 해킹 방어 '마스터 피스'",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=761256",
+     "t": "2026-12-17T21:00:00+09:00",
+     "by": "econovill.com"
+    },
+    {
+     "title": "티머니모빌리티 해킹 으로 개인정보 유출 , 결제 내역 8만6천여 건 포함",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454790",
+     "t": "2026-12-17T20:54:00+09:00",
+     "by": "businesspost.co.kr"
+    },
+    {
+     "title": "2차 인증도 뚫린 우리은행…정진완 행장, AI 해킹 에 보안체계 전면 재점...",
+     "link": "https://www.betanews.net/article/view/beta202612170181",
+     "t": "2026-12-17T20:18:00+09:00",
+     "by": "betanews.net"
+    },
     {
      "title": "금융위, 은행권 해킹 비상에 5대 금융지주·은행 소환",
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741890&ref=A",
@@ -16,31 +34,25 @@
      "link": "https://biz.heraldcorp.com/article/10973252?ref=naver",
      "t": "2026-12-17T19:57:00+09:00",
      "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "우리은행마저 해킹 …금융위, 5대 금융 소집해 보안대책 점검",
-     "link": "https://www.news1.kr/finance/general-finance/6390858",
-     "t": "2026-12-17T19:56:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "호주 마트 덮친 해킹 …“비상식량 비축하라”",
-     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000565039",
-     "t": "2026-12-17T19:52:00+09:00",
-     "by": "ichannela.com"
-    },
-    {
-     "title": "정진완 우리은행장, 'AI 악용 해킹 에 2차 인증도 뚫려'…\" 정보 보호 관리...",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=327231",
-     "t": "2026-12-17T19:51:00+09:00",
-     "by": "ppss.kr"
     }
    ]
   },
   {
    "name": "유출",
-   "count": 38,
+   "count": 33,
    "items": [
+    {
+     "title": "티머니모빌리티 해킹 으로 개인정보 유출 , 결제 내역 8만6천여 건 포함",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454790",
+     "t": "2026-12-17T20:54:00+09:00",
+     "by": "businesspost.co.kr"
+    },
+    {
+     "title": "골프존클라우드, 개인정보 유출 가능성…이름·연락처·동반자 등",
+     "link": "https://www.etnews.com/20261217000509",
+     "t": "2026-12-17T20:14:00+09:00",
+     "by": "etnews.com"
+    },
     {
      "title": "탑커머스, 스페셜오퍼·레디몰 회원정보 유출 가능성",
      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029282",
@@ -58,25 +70,25 @@
      "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261218.22008005935",
      "t": "2026-12-17T19:25:00+09:00",
      "by": "kookje.co.kr"
-    },
-    {
-     "title": "티머니모빌리티, 개인정보 유출 …모회사 제재 1년도 안 돼",
-     "link": "https://www.bloter.net/news/articleView.html?idxno=681739",
-     "t": "2026-12-17T19:01:00+09:00",
-     "by": "bloter.net"
-    },
-    {
-     "title": "우리은행·SC제일은행도 개인정보 유출 … 은행권 해킹 피해 확산",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93999",
-     "t": "2026-12-17T18:54:00+09:00",
-     "by": "worktoday.co.kr"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 35,
+   "count": 32,
    "items": [
+    {
+     "title": "[미디어포커스] 구글, 차세대 보안 AI '제미나이 티타늄' 출시…사이버 ...",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=568722",
+     "t": "2026-12-17T20:44:00+09:00",
+     "by": "idaegu.co.kr"
+    },
+    {
+     "title": "오픈AI, 한국 보안 인재 1000명 키운다",
+     "link": "https://www.khan.co.kr/article/202612172022005",
+     "t": "2026-12-17T20:22:00+09:00",
+     "by": "khan.co.kr"
+    },
     {
      "title": "오픈AI “아직은 방어자 대응 시간 있다”… 한국 AI 보안 인재 1000명 양...",
      "link": "https://www.kmib.co.kr/article/20261217501420",
@@ -94,25 +106,19 @@
      "link": "https://www.sentv.co.kr/article/view/sentv202612170109",
      "t": "2026-12-17T19:06:00+09:00",
      "by": "sentv.co.kr"
-    },
-    {
-     "title": "SC제일은행, 보안 인력 42% 줄이더니…고객 계좌번호까지 털렸다",
-     "link": "https://wemakenews.co.kr/news/view.php?no=27123",
-     "t": "2026-12-17T19:02:00+09:00",
-     "by": "wemakenews.co.kr"
-    },
-    {
-     "title": "우리은행장 \"2차인증 우회, AI 악용…원점서 보안 재점검\"",
-     "link": "https://view.asiae.co.kr/article/2026121718515743109",
-     "t": "2026-12-17T18:51:00+09:00",
-     "by": "view.asiae.co.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 21,
+   "count": 20,
    "items": [
+    {
+     "title": "삼성전자, 텍사스 투자 180조원으로 확대…반도체 팹 3곳 신설",
+     "link": "https://www.khan.co.kr/article/202612172022015",
+     "t": "2026-12-17T20:22:00+09:00",
+     "by": "khan.co.kr"
+    },
     {
      "title": "반도체 협회 \"美는 수출통제, 中은 기술 자립…韓 소부장 위기\"[현장]",
      "link": "http://www.inews24.com/view/2038786",
@@ -136,18 +142,12 @@
      "link": "https://www.dt.co.kr/article/12101279?ref=naver",
      "t": "2026-12-17T18:54:00+09:00",
      "by": "dt.co.kr"
-    },
-    {
-     "title": "트럼프·시진핑이 몰고온 반도체 해빙기류",
-     "link": "https://www.dt.co.kr/article/12101276?ref=naver",
-     "t": "2026-12-17T18:40:00+09:00",
-     "by": "dt.co.kr"
     }
    ]
   },
   {
    "name": "모두",
-   "count": 16,
+   "count": 15,
    "items": [
     {
      "title": "우리은행까지 정보 유출 …결국 4대 시중銀 모두 뚫렸다",
@@ -183,8 +183,14 @@
   },
   {
    "name": "삼성전자",
-   "count": 13,
+   "count": 12,
    "items": [
+    {
+     "title": "삼성전자, 텍사스 투자 180조원으로 확대…반도체 팹 3곳 신설",
+     "link": "https://www.khan.co.kr/article/202612172022015",
+     "t": "2026-12-17T20:22:00+09:00",
+     "by": "khan.co.kr"
+    },
     {
      "title": "‘텍사스 파운드리 대전’ 삼성전자, 투자 180조원으로 확대… “공장 ...",
      "link": "https://www.kmib.co.kr/article/20261217501728",
@@ -208,12 +214,6 @@
      "link": "https://www.fnnews.com/news/202612171835045214",
      "t": "2026-12-17T18:36:00+09:00",
      "by": "fnnews.com"
-    },
-    {
-     "title": "삼성전자 DX, 오죽하면 임원 연봉까지 동결…“내년도 흑자전환, ‘산넘...",
-     "link": "https://www.ceoscoredaily.com/page/view/2026121716483752305",
-     "t": "2026-12-17T18:08:00+09:00",
-     "by": "ceoscoredaily.com"
     }
    ]
   }

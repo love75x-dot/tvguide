@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17T20:08:36.635101+09:00",
+ "updated": "2026-12-17T21:10:52.753192+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 38,
+   "count": 39,
    "angles": [
     "부작용",
     "먹는 법",
@@ -12,6 +12,12 @@
     "효능"
    ],
    "items": [
+    {
+     "title": "\"당 떨어져서 그런가\" 괜히 하는 말 아니네…스트레스와 혈당의 관계 [매...",
+     "link": "https://www.imaeil.com/page/view/2026121408181231690",
+     "t": "2026-12-17T21:00:00+09:00",
+     "by": "imaeil.com"
+    },
     {
      "title": "라면에 밥 말아 먹고, 후식으로 사과… 혈당 , 체중에 어떤 변화가?",
      "link": "https://kormedi.com/?p=2926414",
@@ -35,12 +41,6 @@
      "link": "https://www.insight.co.kr/news/586496",
      "t": "2026-12-17T17:52:00+09:00",
      "by": "insight.co.kr"
-    },
-    {
-     "title": "새해 첫 끼 떡국, 혈당 걱정된다면 몇 개 넣어야 할까?",
-     "link": "https://kormedi.com/?p=2926546",
-     "t": "2026-12-17T16:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -89,7 +89,7 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 27,
+   "count": 25,
    "angles": [
     "부작용",
     "먹는 법",
@@ -121,17 +121,17 @@
      "by": "doctorstimes.com"
     },
     {
-     "title": "\"검체검사 위수탁 수가인하 정책, 고혈압 관리 악영향\"",
-     "link": "https://dailymedi.com/news/news_view.php?wr_id=943764",
-     "t": "2026-12-17T06:54:00+09:00",
-     "by": "dailymedi.com"
+     "title": "난치성 고혈압 환자 40만명 추산...고혈압학회, 신규 치료제 급여 요구",
+     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019090",
+     "t": "2026-12-16T17:24:00+09:00",
+     "by": "bosa.co.kr"
     }
    ]
   },
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 18,
+   "count": 19,
    "angles": [
     "부작용",
     "에 좋은",
@@ -139,6 +139,12 @@
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "폐경기 호르몬 치료, 치매 막을 수 있을까?",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71579",
+     "t": "2026-12-17T21:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
     {
      "title": "\"칫솔질 어떻게 하고 계세요?\"… 치아에 '이것' 있는 사람, 치매 위험 높...",
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71431",
@@ -162,12 +168,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632287",
      "t": "2026-12-17T14:58:00+09:00",
      "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "\"여보 '목 둘레' 좀 재봐\"…치매 위험 알 수 있다, 어떻게?",
-     "link": "http://www.inews24.com/view/2038298",
-     "t": "2026-12-16T21:22:00+09:00",
-     "by": "inews24.com"
     }
    ]
   },
@@ -375,9 +375,49 @@
    ]
   },
   {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 11,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "청소년 당뇨 교육 '당찬스쿨' 전국 96개교 확대",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424481",
+     "t": "2026-12-17T20:48:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "인천시, 비만·스트레스·당뇨 '전국 최고'... 혈당 인지율은 꼴찌",
+     "link": "https://www.joongboo.com/news/articleView.html?idxno=363745609",
+     "t": "2026-12-17T15:10:00+09:00",
+     "by": "joongboo.com"
+    },
+    {
+     "title": "보건교육포럼 '당찬스쿨', 당뇨 편견 깨고 전국 96개교 청소년 '건강교...",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246345",
+     "t": "2026-12-17T14:12:00+09:00",
+     "by": "ngonews.kr"
+    },
+    {
+     "title": "춘해보건대, 지역 취약계층 대상 ‘어르신 당뇨 안심 건강 캠프’ 개최",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026121714093974247",
+     "t": "2026-12-17T14:10:00+09:00",
+     "by": "busan.com"
+    },
+    {
+     "title": "“나도 모르게 꾸벅꾸벅” 식후 졸음, 혈당 스파이크 탓?⋯당뇨 신호 3가...",
+     "link": "https://kormedi.com/?p=2925835",
+     "t": "2026-12-17T12:02:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 12,
+   "count": 11,
    "angles": [
     "에 좋은"
    ],
@@ -407,50 +447,10 @@
      "by": "health.chosun.com"
     },
     {
-     "title": "저항성 고 혈압 최대 97만명…\"20년 전 급여기준 바꿔야\"",
-     "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045520",
-     "t": "2026-12-17T06:28:00+09:00",
-     "by": "docdocdoc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 10,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "인천시, 비만·스트레스·당뇨 '전국 최고'... 혈당 인지율은 꼴찌",
-     "link": "https://www.joongboo.com/news/articleView.html?idxno=363745609",
-     "t": "2026-12-17T15:10:00+09:00",
-     "by": "joongboo.com"
-    },
-    {
-     "title": "보건교육포럼 '당찬스쿨', 당뇨 편견 깨고 전국 96개교 청소년 '건강교...",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246345",
-     "t": "2026-12-17T14:12:00+09:00",
-     "by": "ngonews.kr"
-    },
-    {
-     "title": "춘해보건대, 지역 취약계층 대상 ‘어르신 당뇨 안심 건강 캠프’ 개최",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026121714093974247",
-     "t": "2026-12-17T14:10:00+09:00",
-     "by": "busan.com"
-    },
-    {
-     "title": "“나도 모르게 꾸벅꾸벅” 식후 졸음, 혈당 스파이크 탓?⋯당뇨 신호 3가...",
-     "link": "https://kormedi.com/?p=2925835",
-     "t": "2026-12-17T12:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "춘해보건대학교 앵커사업단, 제2기 어르신 당뇨 안심 건강 관리 캠프 개...",
-     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075482",
-     "t": "2026-12-17T09:36:00+09:00",
-     "by": "ksilbo.co.kr"
+     "title": "평택시, 모바일 헬스케어로 허리둘레·혈압 등 건강지표 개선",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468057",
+     "t": "2026-12-16T13:26:00+09:00",
+     "by": "queen.co.kr"
     }
    ]
   },
@@ -886,40 +886,6 @@
    ]
   },
   {
-   "name": "우울증",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "임신 중 불안·우울증, 약물치료보다 방치가 아이에게 더 위험할 수도",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632239",
-     "t": "2026-12-17T15:00:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "제논 우울증 신약 후보, 투약 1주부터 증상 개선…이상반응으로 5명 중...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632078",
-     "t": "2026-12-17T08:36:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "“생선 많이 먹는 사람, 우울증 위험 17% 낮아”",
-     "link": "https://www.voakorea.com/a/8236842.html",
-     "t": "2026-12-17T06:55:00+09:00",
-     "by": "voakorea.com"
-    },
-    {
-     "title": "우울증·불면증 유전적 소인 높을수록 코로나19 때 보고한 증상 더 많아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632012",
-     "t": "2026-12-16T17:30:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "커피",
    "kind": "식품·제철",
    "count": 4,
@@ -1091,6 +1057,34 @@
      "link": "https://www.donga.com/news/Health/article/all/20261215/135204706/2",
      "t": "2026-12-15T16:05:00+09:00",
      "by": "donga.com"
+    }
+   ]
+  },
+  {
+   "name": "우울증",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "임신 중 불안·우울증, 약물치료보다 방치가 아이에게 더 위험할 수도",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632239",
+     "t": "2026-12-17T15:00:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "제논 우울증 신약 후보, 투약 1주부터 증상 개선…이상반응으로 5명 중...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632078",
+     "t": "2026-12-17T08:36:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "우울증·불면증 유전적 소인 높을수록 코로나19 때 보고한 증상 더 많아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632012",
+     "t": "2026-12-16T17:30:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },

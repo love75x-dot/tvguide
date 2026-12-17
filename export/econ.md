@@ -1,39 +1,39 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-17 20:08 (한국 시간)
+갱신: 2026-12-17 21:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 36곳)
-   - 수지 교통 현안 한눈에…요금은 협의, IC는 검토서부터, 철도 는 2035년 이... https://www.kyeonggi.com/article/20261217580443
-   - 신분당선 요금·동천IC·경기남부 광역철도 …수지 교통 현안 3종 로드맵... https://www.kyeonggi.com/article/20261217580442
-   - 강원도 “국가계획 반영 넘어 착공· 개통 으로”…정부 협력 강화 https://www.pressian.com/pages/articles/2026121718025803839?utm_source=naver&utm_medium=search
-2. **부동산 호재** (언론사 13곳)
-   - KTX울산 역세권 첫 힐스테이트 분양 http://www.ujeil.com/news/articleView.html?idxno=397160
-   - 송파구, '마천4구역 1,254가구 재개발 ' 조기 착공…33층 대단지 들어선다 https://www.ppss.kr/news/articleView.html?idxno=327038
-   - 부산 동래럭키 재건축 정비업체 선정 논란···추진위·A업체"특정업체... https://www.smartbizn.com/news/articleView.html?idxno=162776
-3. **월급·생활 속 경제** (언론사 21곳)
+1. **도로·교통·철도 호재** (언론사 27곳)
+   - 대전 2호선 수소트램 유지…총사업비 1조 5,069억·2030년 부분개통 https://www.globalepic.co.kr/view.php?ud=202612172102008661edd30a04f7_29
+   - 창원지하 고속도로 개통 땐 출퇴근 시간 ‘32분→6분’ https://www.knnews.co.kr/news/articleView.php?idxno=1557825
+   - 충청 광역 연합의회, 제13회 정례회 개회...8일간 회기일정 돌입 https://www.newstnt.com/news/articleView.html?idxno=734766
+2. **부동산 호재** (언론사 16곳)
+   - 도봉구, 쌍문5구역 주택 재개발 사업의 정비구역 지정 및 정비계획 결정(... https://www.cnbizm.com/news/articleView.html?idxno=325227
+   - 창원시, 재개발 ·재건축 실태점검 추진위원회까지 확대 https://www.mhns.co.kr/news/articleView.html?idxno=773067
+   - 부산도시공사, 일자리 품은 서부산 '대저 신도시 ' 조성 속도 https://www.pointe.co.kr/news/articleView.html?idxno=89502
+3. **월급·생활 속 경제** (언론사 22곳)
+   - 고물가 속 어려운 이웃들의 버팀목 청주 '푸드마켓' https://www.dynews.co.kr/news/articleView.html?idxno=879084
+   - "이혼하자"며 집 나간 남편… 생활비 한 푼 안 줬다가 벌어질 일 https://www.wikitree.co.kr/articles/1184063
    - 수원시, 생활비 절감 추진…시민 체감에 중점 https://www.obsnews.co.kr/news/articleView.html?idxno=1547509
-   - 사람 속임수까지 학습한 AI… 연말정산 노린 피싱범죄 기승 https://www.kyeongin.com/article/1777010
-   - 근로계약서 쓰자니 미루고, 월급 달라니 호통…청소년 알바 현실은 https://www.idomin.com/news/articleView.html?idxno=2022548
-4. **코스피** (언론사 17곳)
+4. **조작기소 특검** (언론사 10곳)
+   - 조작기소 특검, 미래위 진상조사단에서 사건기록 넘겨받아 https://www.seoul.co.kr/news/society/2026/12/17/20261217500352?wlog_tag3=naver
+   - 조작기소 특검, 檢미래위 진상조사단 사건 기록 확보...21일 수사 착수 https://www.fnnews.com/news/202612172020301140
+   - 檢 미래위 진상조사단, 조작기소 특검에 사건기록 전달 https://www.sedaily.com/article/20128198?ref=naver
+5. **환율** (언론사 14곳)
+   - KB국민은행, 'KB Star FX 환율 전망 포럼' http://www.breaknews.com/1261418
+   - 국민은행, 'KB Star FX 환율 전망 포럼' 성료…2027년 환율 대응 인사이... http://www.bizwnews.com/news/articleView.html?idxno=155648
+   - 환율 올라도 남는 게 없네…수출업 65% ‘이득보다 원가 부담’ https://www.khan.co.kr/article/202612172022025
+6. **코스피** (언론사 14곳)
+   - [공시] 12월 18일, 코스피 상장사 50개 종목 자사주 매수 신청 https://www.newstnt.com/news/articleView.html?idxno=734764
    - [춘추칼럼] 냉정과 열정 사이… 코스피 9000이 남긴 교훈 https://www.kyeongin.com/article/1777024
    - 잇단 호재에 반도체주 강세… 코스피 5,153 마감 http://www.yonhapnewstv.co.kr/news/MYH20261217185148lz2
-   - 코스피 , 2.26% 상승한 5153.66 마감…반도체·보험주 강세에 5100선 회복 https://www.ppss.kr/news/articleView.html?idxno=327232
-5. **조작기소 특검** (언론사 8곳)
-   - 檢 미래위 진상조사단, 조작기소 특검에 사건기록 전달 https://www.sedaily.com/article/20128198?ref=naver
-   - 조작기소 특검, 檢미래위 진상조사단 사건 기록 확보 https://www.nocutnews.co.kr/news/6623735?utm_source=naver&utm_medium=article&utm_campaign=20261217195040
-   - 조작기소 특검, 검찰미래위 조사단 사건기록 넘겨받아 https://www.ytn.co.kr/_ln/0103_202612171931482897
-6. **환율** (언론사 14곳)
-   - 미국 달러·유로 강세… 환율 1,344.80원·1,436.11원 기록 https://www.ppss.kr/news/articleView.html?idxno=327188
-   - KB국민은행, 수출입기업 대상 ' 환율 전망 포럼' 개최 https://www.consumuch.com/news/articleView.html?idxno=79863
-   - 반도체 호황에도 다시 뛴 환율 …내년 '1200원대 vs 1500원대' 극과 극 https://www.news1.kr/economy/trend/6390557
-7. **반도체** (언론사 14곳)
-   - 급락장에 다시 살아난 AI 투자 기대…반도체·전력기기주 주목을 https://www.pinpointnews.co.kr/news/articleView.html?idxno=515453
-   - 이상일 시장 “삼성·SK 반도체 도로 뚫렸다”…‘교통 불모지’ 처인구... https://view.asiae.co.kr/article/2026121719053755058
-   - 코스피 , 2.26% 상승한 5153.66 마감…반도체·보험주 강세에 5100선 회복 https://www.ppss.kr/news/articleView.html?idxno=327232
-8. **반영** (언론사 12곳)
-   - 강원도 “ 국가 계획 반영 넘어 착공·개통으로”…정부 협력 강화 https://www.pressian.com/pages/articles/2026121718025803839?utm_source=naver&utm_medium=search
-   - 이상일 용인특례시장, 경강선 연장 신규사업 반영 촉구 http://www.hansbiz.co.kr/news/articleView.html?idxno=895761
-   - 울산, 3조 7,485억 원 규모 도로 망 확충…3대 핵심사업 국가계획 반영 https://www.fntoday.co.kr/news/articleView.html?idxno=408694
-9. **SK하이닉스** (언론사 10곳)
+7. **반영** (언론사 13곳)
+   - 용인특례시, 경강선 연장 신규사업 반영 재요청…경제성 0.92 http://www.newstown.co.kr/news/articleView.html?idxno=726016
+   - 창원 지하 고속도로 건설 탄력…국가계획 반영 https://www.kfenews.co.kr/news/articleView.html?idxno=670212
+   - 윤영석 의원 "양산IC~통도사IC 확장 국가계획 반영" http://www.gndomin.com/news/articleView.html?idxno=501622
+8. **수상** (언론사 12곳)
+   - 경남도민 연금 , 시도지사협의회 우수상 수상 http://www.gnmaeil.com/news/articleView.html?idxno=601178
+   - 남부발전, ESG경영대상 부산광역시장상 수상 영예 http://www.e-platform.net/news/articleView.html?idxno=108030
+   - 이트너스, 2026 고용노동부 장관상 수상 https://www.mt.co.kr/industry/2026/12/17/2026121711072761045
+9. **SK하이닉스** (언론사 9곳)
    - 넉 달간 60조원 사들인 SK하이닉스…이제 누가 주가 떠받치나 https://www.pinpointnews.co.kr/news/articleView.html?idxno=515456
    - SK하이닉스, 자사주 2차 매입 절차 끝…연말 증시 촉각 https://weekly.hankooki.com/news/articleView.html?idxno=7199460
    - SK하이닉스 14조원 배당까지…연말 증시 상승장 기대 커졌다 https://www.pinpointnews.co.kr/news/articleView.html?idxno=515445
@@ -42,36 +42,38 @@
 - 2026 연말정산 환급금 조회 기간·신청 방법 (마감 2026-12-31) https://www.bntnews.co.kr/article/view/bnt202612150248
 - [중소기업중앙회] 내년 중소·벤처기업 10대 이슈 제시…중소기업 유공... (마감 2026-12-31) https://www.webeconomy.co.kr/news/articleView.html?idxno=2417038
 - AI 보안 데이터 사업…정부, 특혜·자산 유출 우려 불식 나서 (마감 2027-01-04) https://www.etnews.com/20261215000415
+- 삼척시, 내년 농정시책 지원사업에 245억 원 투입···21일부터 접수 (마감 2027-01-29) http://www.enewstoday.co.kr/news/articleView.html?idxno=2505764
+- 삼척시, 농축산 분야 245억 원 지원 (마감 2027-01-29) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741914&ref=A
 - 대구신보, 군위 중소기업·소상공인 금융지원 강화 (마감 2027-02-05) https://www.kbmaeil.com/article/20261217500202
 
 ## 최근 24시간 소식
-- 신세계百 강남점, 국내 최초 단일 점포 연매출 4조원 돌파 (kfenews.co.kr) https://www.kfenews.co.kr/news/articleView.html?idxno=670283
-- 농심, 19년째 '사랑의 신라면' 나눔…10만봉 기부 (kfenews.co.kr) https://www.kfenews.co.kr/news/articleView.html?idxno=670282
-- 檢 미래위 진상조사단, 조작기소 특검에 사건기록 전달 (sedaily.com) https://www.sedaily.com/article/20128198?ref=naver
-- 산업부, 현대차·기아, 하나은행, 무역보험공사와 '자동차 산업 해외 동... (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=448809
-- [코인 시황] 비트코인, 4만5000달러선 등락…양자컴퓨터 공포에 알트코... (newspim.com) https://www.newspim.com/news/view/20261217001326
-- 충북도, 2027년 주요업무계획 보고회···'충북 대전환' 실현 총력 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2505784
-- 남종섭 경기도의회 의장 "1425만 도민 재정 수요 외면해선 안 돼" (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2505819
-- [폴리Shorts] 부동산 문제, 민주당식 처방이 없는게 큰 문제 #정국인터뷰... (polinews.co.kr) https://www.polinews.co.kr/news/articleView.html?idxno=751060
-- 인천 ‘문학 돔구장’ 미래 수요·입지 부각… 최종 후보지 노린다 (kyeongin.com) https://www.kyeongin.com/article/1777039
-- [에디터의 창]정년연장이라는 숙제 (khan.co.kr) https://www.khan.co.kr/article/202612172002005
-- 이트너스, 2026 고용노동부 장관상 수상 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/17/2026121711072761045
-- 아빠 육아휴직 56% 급증…'3명 중 1명' 숫자에 숨은 함정 [팩트 줌인] (hankyung.com) https://www.hankyung.com/article/202612176437v
-- 김상욱 전당장 "ACC가 변했다…전남광주 청년·지역 예술인과 함께할 것... (ikbc.co.kr) https://www.ikbc.co.kr/article/view/kbc202612170069
-- 중소기업 짝퉁 막고 사후 구제까지 착착 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=734401
-- 76년간 네 번 중 세 번 오른 연말 증시…올해는 산타 안 오나요? [나우,... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10972927?ref=naver
-- 건설공사비, 전쟁·AI발 원자재 급등에 4.5% ↑…"수요 회복 시 공사비 ... (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761288
-- 삼성금융네트웍스, '모니모 저축 라인업' 페이지 오픈 (whitepaper.co.kr) http://www.whitepaper.co.kr/news/articleView.html?idxno=269856
-- 경북도청공무원노조, 행정공제회 지방이전 철회·정년 연장 촉구 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3785620
-- 애거슨, 2026 고용노동부 장관상 수상 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/17/2026121711082882493
-- 인천시, 리스·렌트차량 하이브리드 전환땐 비용 지원 (kyeongin.com) https://www.kyeongin.com/article/1777036
-- 울주군, 올해 최고 군정 '울주병원 개원' (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=397184
-- 서울 아파트 값 하락폭 두 배로, 한강벨트까지 약세 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=327150
-- 미래기금 여유자금 129조 굴려… 목표수익률 4.2% (segye.com) https://www.segye.com/newsView/20261217516122?OutUrl=naver
-- [시론담론] 나눔을 대물림하는 '부전자전'의 울림 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=852589
-- 세종 종촌종합사회복지관, 후원자들과 '감사의 밤' 열어 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=734762
-- KTX울산역세권 첫 힐스테이트 분양 (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=397160
-- 시정 무게중심, 보고서 아닌 시민 '일상·현장' (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=397179
-- 호날두의 꿈이 현실로! '25살 차이' 부자가 한 팀에서 뛴다? 알 나스르,... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025656
-- '안목이' 살린 남구도시관리공단 해수부 장관 표창 (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=397165
-- 육아휴직에 월 250만원까지 준다니…아빠 휴직자 역대 최대 (kyeonggi.com) https://www.kyeonggi.com/article/20261217580532
+- 경남도민 연금 , 시도지사협의회 우수상 수상 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601178
+- 현금 살포 대신 정주 인프라 승부… 증평이 증명한 지방소멸 해법 (dynews.co.kr) https://www.dynews.co.kr/news/articleView.html?idxno=879104
+- 경남 가족돌봄 청년·청소년 최대 5만여명 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601190
+- [12월 17일 병원계 이모저모③]강동성심, 고려대, 부산대-좋은강안, 세브... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979068
+- [속보] 영국 기준금리 연 4%로 동결 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10973274?ref=naver
+- 풍향계/ 청주특례시, 덧셈의 방정식으로 (dynews.co.kr) https://www.dynews.co.kr/news/articleView.html?idxno=878933
+- 창원 서마산~완암 이동시간 26분 단축 기대 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601236
+- 제주 흑돼지부터 국산 로봇착유기까지…축산 R&D, 산업의 미래를 열다 (mt.co.kr) https://www.mt.co.kr/economy/2026/12/17/2026121720494469330
+- 영국 비건협회가 1960년 잡지 통합을 제안한 배경 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=424342
+- "진주시 내년 예산 대폭 삭감… 사업 차질 우려" (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601249
+- [속보] 영국중앙은행, 기준금리 4% 동결 (sedaily.com) https://www.sedaily.com/article/20128207?ref=naver
+- 거창군·한국수자원공사, 장애인 복지증진 '맞손' (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601250
+- 관악구, 2027년 중소기업육성기금 전체 융자 규모를 45억 원으로 편성해... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=325224
+- 전국 아파트 값 보합… 서울 매매 0.10% 하락· 전세 0.06% 상승 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330485
+- 신석민 경남체육회장 당선인에게 바란다 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601258
+- [사설] 한산대첩교 추진… 경남 1시간 생활권 기대 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601262
+- [ 이슈 ] LG에너지솔루션, 2주 걸리던 배터리 설계 AI로 하루만에…"실험... (paxetv.com) http://www.paxetv.com/news/articleView.html?idxno=289743
+- 비트코인 4만 5,000달러 반등, 데드캣 바운스인가…결국 3만 2,000달러까... (coinreaders.com) http://coinreaders.com/279489
+- [속보]영국, 기준금리 연 4.0%로 동결 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121721044342535
+- [증권픽] 한국투자증권, ELW 236종목 신규 상장 외 (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103442
+- 비트코인의 '잔인한 연말'…ETF 16억 3,000만 달러 이탈에 달러 21개월 최... (coinreaders.com) http://coinreaders.com/279488
+- 대전 2호선 수소트램 유지…총사업비 1조 5,069억·2030년 부분개통 (globalepic.co.kr) https://www.globalepic.co.kr/view.php?ud=202612172102008661edd30a04f7_29
+- 창원지하 고속도로 개통 땐 출퇴근 시간 ‘32분→6분’ (knnews.co.kr) https://www.knnews.co.kr/news/articleView.php?idxno=1557825
+- 창원시, 재개발 · 재건축 실태점검 추진위원회까지 확대 (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=773067
+- 알바 경험 도내 청소년 5명 중 1명 “부당 대우 당했다” (knnews.co.kr) https://www.knnews.co.kr/news/articleView.php?idxno=1557827
+- 애널리스트 세대교체 ‘빅웨이브’…30대 돌풍 (mk.co.kr) https://www.mk.co.kr/article/12231914
+- [속보] 영란은행 기준금리 동결… 연 4.0% (newspim.com) https://www.newspim.com/news/view/20261217001348
+- [1보] 영국 기준금리 연 4%로 동결 (yna.co.kr) https://www.yna.co.kr/view/AKR20261217186500085?input=1195m
+- 베스트 애널리스트 신규 1위 살펴보니 (mk.co.kr) https://www.mk.co.kr/article/12231903
+- 충청 광역 연합의회, 제13회 정례회 개회...8일간 회기일정 돌입 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=734766

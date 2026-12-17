@@ -1,12 +1,12 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-17 20:08 (한국 시간)
+갱신: 2026-12-17 21:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - [속보] 이혜영, '40억 빚 대위변제' 2차 입장…"이상민 노력 폄하 NO,... (기사 17건) https://news.nate.com/view/20261216n35309
 - MC몽, 47세에 깜짝 결혼 발표…얼굴 가린 예비신부 공개 "힘든 시기 ... (기사 10건) https://news.nate.com/view/20261216n33654
+- 크리스 에반스-크리스 헴스워스 '유퀴즈' 위해 일정 하루 연장 "유재석... (기사 5건) https://news.nate.com/view/20261216n36471
 - 이하늬, 둘째 임신 중 '천천히 강렬하게' 촬영…"아역 배우에 육아 상담" (기사 3건) https://news.nate.com/view/20261216n30059
 - '징역 13년' 전청조, 남현희 두고 의미심장 발언…"몰랐을까 의혹 던질 수 ... (기사 6건) https://news.nate.com/view/20261217n00283
-- 브아걸 미료, 엘리베이터도 없는 원룸 거주…"한사람당 7평이면 족해" (가... (기사 2건) https://news.nate.com/view/20261216n34757
-- '전진♥' 류이서, 16년 청춘 바친 아시아나 사라진다…"생각만 해도 눈물" (기사 5건) https://news.nate.com/view/20261217n01378
+- 아이유, 몰라보게 수척해진 얼굴…처연한 미모 (기사 3건) https://news.nate.com/view/20261216n19168
 - [단독]박보검, 수지와 재회…'나나와 나' 주인공 (기사 1건) https://news.nate.com/view/20261217n03076
 - 이광수♥이선빈, 지예은 결혼식서 '껌딱지' 포착…장수커플 애정 과시 (기사 3건) https://news.nate.com/view/20261217n07680
 - [공식] 이하늘X정재용, 김창열 빼고 'DOC'로 새출발…오늘(17일) 신... (기사 2건) https://news.nate.com/view/20261217n06551
@@ -23,33 +23,33 @@
 - 샤넬백 들고…김고은, 공효진과 데이트 사진 풀었다 [★해시태그] (기사 1건) https://news.nate.com/view/20261217n19525
 
 ## 최근 연예 기사
+- 김동준, '연예병사' 제안받았지만 거절 "신인때 매일같이 여장..정체성 잃어"(옆집부부) (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tbUhQcVpOY2NRcXduRjJGY21rTWpiNmFfV0NTZnBuZzZpM21iZFVTdGhiRWFtblR3bFRNM25yTklJREdYTjBMVWI3WWJ2OThMQVIyeQ?oc=5
+- 팝핀현준·박애리, 고흥 공연 마쳐…현장 사진 공개 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE1jUFUxQmRHZU8zZHZ1WDNhTFF2bjg3Q0xMVFRJWXRuVEhMNXlGbmpqR0FscExmWTh0dGpGWTdrM1NnbGZJWFo0aUNNdXVfeFNhT19WaUVLdkc5dzc3cl9yc2pCOUNfd1JwT1lFQ3RR?oc=5
+- 이하늬 ‘천천히 강렬하게’...흥행의 키워드 '무대를 훔치다' (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTFB0ZVc0cEZIc2IzbENMYm96cXFlUGFCM3lIUmVaNEZMSE9yQTdtR1JTc2hacGFpS212Uk5hNmxScGJSblFRTlUzcThzbnJ1a3F6YWRkUmJSc3d2UmdaUHVuOEhQREpZLThWREE?oc=5
+- 미스터트롯4 참가자 명단, 설운도 아들까지 등판 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE9fM0R3aldNVEh4ZTNjeUtNcGJnWnVJLWtEN2o0NUpaZGlOOHBPWE5ZeXd1MzBPOWdhb3ZtWEl4YWRBV3hJQ24xT05Hak5Pb2FJWmZrMFZDbnJhUlUxSzZoeGN6QlR6dzJWUmpuRzZB?oc=5
+- [영상] 최수영, '아찔한 슬립 드레스에 돋보이는 우월한 각선미' (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5CR3RKUnhYc0RhT21tMnJPNWs4WHozMHVrQTdkRVhMZlU1RTVURXhPVWhyeUliYmpUMUlndTVyZFlrRThrek54Z2dCLUZuUUVvbkF4cjVtZE9nWHRzS1doR3F2ZXMxQ05SQVNyYlJndUlaa2Y2?oc=5
+- 5회 만에 자체 최고…시청자 수 약 37% 뛴 한국 예능 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBldG1HZ0xZUWlYTUN0SGxmMkhFa2FHR0hWQ3ptOGNpTW5TeDdiSU1CZWlJdHF6amNVVldCU0FhUXFFN3dFaUR0bXVRX3dUTFNPUjQwOXVB?oc=5
+- 대만예능 송충이 사마귀 보고 좋아하던 연상 영상 어디서 볼수잇나여? | SpinSpin 리퀘박스 (Howl.Link) https://news.google.com/rss/articles/CBMiO0FVX3lxTFBVYWFLaUxyTTItb0Y4WkgtNzBERnZwWmdNRnktcnctb3pvRFRpVjhZbFlUOURuVzBZb1pZ?oc=5
 - '14년 열애 마침표' 최수영, 과감한 슬립 드레스로 시선 싹쓸이 (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE00VFFoXzdVVnc4QTRUekYwVkI5ZXlfN3p6eWlqZGZqWWduX3lxZlczRWJaUGE5Y3NXN3NRbUZ2bklXQjl4aGdMNUR2bjlsTnlxLWNNVA?oc=5
 - 김형묵, 드라마스페셜 2026 ‘사운드:트랙-실록’ 목숨을 걸고 역사를 지켜낸 손홍록의 활약! (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEbHc5RkVpVk9JM3QyOVZ5RVVFbFltcE9Mb3FjVi1SV0JNSi1YR0I4blByMXlhaUhjVXVURmstMlNSMFAwVXpKUV9lWVo3dFNBZVRlUFFhLWw1dTZJQXfSAWNBVV95cUxOOGV0UzA5X3Q0MWRzR2M2dEk2OHBaS3BRSzM5Y3ZpQy15SkM3M1h5UUxYU2Q5OFN4b3JvZlgxdmlGMjVkNlktYVRGdGk0Y1F3QVNoZ0NCSENSakdTN09GeU45N3c?oc=5
 - [이상길의 드라마읽기]푸른길 - 2002년 한일월드컵, 그후.. (울산제일일보) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZTjNTRWxIYkVyYnNLbzJMdWdfRUNfdjlLYWlHM0FuZUVSREY5QWhBaEMySE5EOWdoVS1zT09QSTlnRkU5N3FJRkRMN0VlaFRaNG1LbmE1MlZ1MEYwV1hQVS1XeThLUQ?oc=5
 - 소지섭·김지원에 장나라·임지연까지…역대급 대진표 짠 SBS 연기대상 (뉴스버즈) https://news.google.com/rss/articles/CBMibEFVX3lxTFA4N0hDSS03bDhrbEdSYm8tU2tNU2FDZGxzTW5mZENvNjBFbmlYaTdGNll2VlRZT1A5TndZaGlobjV5UXdpUnZhai01UjVsdE9reG9laDZPUlRacXM1MGNyNVctR3ktWEk2TU0zVQ?oc=5
+- 송혜교가 암흑시대 속 찬란한 꿈, 탄타라로 돌아왔다. (Vietnam.vn) https://news.google.com/rss/articles/CBMimwFBVV95cUxPdm1zZ0tjNGRMYkxwTThwMTRLTHRtN0JhdDV5c2VobzNNMkxwMl81ZXRsTE9ENXBWMEVmbWdqZDdDdUlEc1J4V1MzR0MxMzdRMm91N1ZTd1dUbzhPWG94MlVSQ2F0ZVZNckxOaFZlc0RMTVBocWdDQWV4VjhjeU5oeDdoaG52Wmtxa3ZZQTRyQ3pvd3dPZ0VBRGZxTQ?oc=5
 - 전인화, 장혁 닮은꼴 아들 유지상 방송 최초 공개 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE1KWTd1aDk5cjNqVEVMUmE0bVI2c3Y5UFQ5MjBfNmVwVFJQVUJuWFE4X00waFB0NkpvYnhTTWdVMUFCQ3ZPdmdPWjJ2WnVkZWlvV2l2cTBDbm54UjVaNmROQmZ4dHkxNFozWnBCWFpB?oc=5
-- 아시아나 38년 마감·대한항공 출범…김혜수 '짝' 승무원 시절 재조명 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kbW81UFpfV0x2LW9kZC1uQWdGWGdKYUZubDdNdFBXSGhOMWsyWFFMb2VTMGdfQWxPdmgxVHBuWWhzd1NJNmNqU2tBdkxBWUpidDVaMENPU0dxNmJMR0k0UdIBeEFVX3lxTE80ampKVFdiaDhuN1RRdnI3SWp3dWFkbEVzSGN1c0FGYWRmTDRVVGdETWx3Q1VTM015RXBvbWlURU9xdGNCb1pqN1FiZ1N0dUNjdUFoeXNYUDdLWGNtaXJUQUk3WnJyeE1Cc2ozQjJKQjFxeXYwVGNSMw?oc=5
+- 아시아나 38년 마감·대한항공 출범…김혜수 '짝' 승무원 시절 재조명 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kbW81UFpfV0x2LW9kZC1uQWdGWGdKYUZubDdNdFBXSGhOMWsyWFFMb2VTMGdfQWxPdmgxVHBuWWhzd1NJNmNqU2tBdkxBWUpidDVaMENPU0dxNmJMR0k0UQ?oc=5
 - “김밥 먹고 드라마 찍고” 이혜영, ‘40억’ 공방에 17년 전 드레스룸까지 (매일경제) https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JYXJGdU9vR2J3NUtvUm5qdTY3U29EUDY2MkVGeHdianVSaDRJUUtYUFRPUUJQQkJhNmpMREpFbGlYT1pZODhvaDlqblBWV01od2hreW52UQ?oc=5
 - [포토] 최수영, 심사위원 특별상 수상 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBJUkIyMzl3MGV4d1BCa3Y4LXBKZjFtZzE5ZDBwWWJPZUtDRGczUi0tb1pJTTJZV1huR1JjeTVRalAwd054Mml4SnlCQzdjU2VlY0lsU1RDRmg4NmtwTDhaQXBoa0hMdmF2QjJMRTFuLWM4WVk5?oc=5
-- 지역사회 치매환자 2명 중 1명 홀로 산다…복지부, 돌봄 해법 드라마에 담아 (www.cctoday.co.kr) https://news.google.com/rss/articles/CBMibkFVX3lxTE1BUUE4YUlqRFVwOGZEMWkyOXdHb1hTOWlmUU5VMFRGalJZWUZaN08zTmRpb3BOSU1Od0NGY2VuZjNqX1gyMk5WNU54djFneTE0V3psNTBrUFVrdVlKd1EtOS1PeFJQd2NsMl83RW93?oc=5
+- 정지선·김희은·조서형 셰프, SBS 새 예능 '쓰리셰프'로 뭉친다 (Dosya Haber) https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nODQ3QWZQYXRVSktCNU1OSGU0Q1k3OTR0RWFfMkFBQmxmeU9nM0JObXFmTEFQMXk2azRneXlVUGp0bjAycnNhTWJMR2t0SlMzeHA1VmRFYVQ2cENGbnBORG4teHo?oc=5
+- ‘사운드:트랙’ 종영…경수진 천지의 마지막 선택, 김형묵 큰절이 남긴 긴 여운 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRV2t5RlFjVFB0RmJhckVrVVd5LWZkWGg4WW96NXlQdFV3Und5WDUyc1Q4WjBZT2NLRldFaUM4MjFMRldRVVpYTHlYUVZHcFh6ekl0TV9B?oc=5
+- 지역사회 치매환자 2명 중 1명 홀로 산다…복지부, 돌봄 해법 드라마에 담아 (충청투데이) https://news.google.com/rss/articles/CBMibkFVX3lxTE1BUUE4YUlqRFVwOGZEMWkyOXdHb1hTOWlmUU5VMFRGalJZWUZaN08zTmRpb3BOSU1Od0NGY2VuZjNqX1gyMk5WNU54djFneTE0V3psNTBrUFVrdVlKd1EtOS1PeFJQd2NsMl83RW93?oc=5
 - [포토] 한지은, 귀여운 단발 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBMblJUQWI0X2FNWldLZFFLSkszZnIxaDFuN2F3LUFBVUFXNjRSRXB1WXBWbjliSkVNYXpQMmtCSEtTUWNuVThQUXBrNHI0TDFvNjZRMVV4ZENuV09BNURXNmp1U09wVS1VTE9pYjhQSTlZNllw?oc=5
 - 드라마 ‘해리 포터’ 크리스마스 첫 공개! 흥미로운 뒷이야기 (Marie Claire Korea) https://news.google.com/rss/articles/CBMibEFVX3lxTE9QNHhkUHJ2QUczN0dLTmV6Ukw1ZnVWUUFDUFRKWWpoRUY4MzV4VTRCS2VGUDMyYmh5U051am1vMjduakttUWFDcDVQWHJ3cENLeFpObGpjSkxHdkxXUG5LMU1odVl0Tm9mU293LQ?oc=5
-- AI 드라마 만드는 법 1: 첫 35초 (브런치) https://news.google.com/rss/articles/CBMiSkFVX3lxTFBMNmdISmk1dkFYSnVsQThtdHlqUDJ2VGJ0UUJvbllXUEJWUW5nU054SGVSZDB4cENlZWNRYUUzWXNYcmk3dVdxMS13?oc=5
+- [포토] 김다현, 익살 꾸러기 눈웃음 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBITWhUazBRZXE4VUVaSERKMWE1UFpGa1FGMnA3bmpzMjZXTW0yN2pBUWlQUmpQV0tDd29BQmhtbWl1ZGVUQzVVb05VUTZ0X05VY280TWdyTEYwTmM4NzBqY0gwQWlWdC1PLVh2ekt3akF5LWNN?oc=5
+- [포토] 김보성, 의리 넘치는 윙크 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE9tbzhwLWNsYkk5NGJKaTVuRmJFdExSN21XemNDcUstYzJXSWNfZWlpVXNYN3ZPSGh1NXpYRHNKQ2tMR1RZMkI2YV9uZ3k1YTgwckF6U3ZZZ0RWWGEtX0FoYW9ZOXJ3NHQ0aHEzWFdRU2I5eXMt?oc=5
 - [포토] 강예서, 케플러 출신 배우 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBVai1weVRpc2lDSmlXOTIyTUhIRm4yWTFHYWNqd2F1RXZxRnQzV1NSTkZ1elhWRzRxbTltRnVDTjNGZlR5SGYxTFl1dmdJVGZqcXdMbEVWYWRjeThiQWtzekVDcjJVbVRwUDVUVmJZeGxYNndt?oc=5
 - [포토] 박성훈, 드라마부문 최고 연기상 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE1CODFnTnI5Mktvbjk5eXFQN1R6cklGZF9wcUE2bkJ5UE5lN3Z4QkxtcGY1TkxFdFR3clBlOTBNVE94cGw2dXQtbWx2ZnZMdkRSTWlsSDlNcE9qREtwTzByUE5OcVRsenowWHBpQXNwekJ5VVZB?oc=5
-- [포토] 박하선, 나눔 봉사대상 수상 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5SOHd0YngwQVVXUzRlSVVwQ3FBVFlVYnFKM0JFUzgzSWlGUVI5NmxXNVB5RFFqUGJSX2NCZEoyYU1JazdUUFFZWm5CM1ZvbnU0dkdRbEc1NDRmSVI3a3BEbHFzaFpLdUVDN1dCbVJSb091YVVP?oc=5
-- ‘가족관계증명서’ 박솔라, 전승빈에 기습 입맞춤 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE1WdzVFMEwwd01vVVlGQk9YRU5BVWRDZ0hSYU5tT1c0eXVFelFCQVNGakdLUmxQaEZmdHJ6NmZ5VDJESDNZRHFFa0JDYlRJWFR6aklFRlZ5TjMwelZSdGdRdEo2emIzV3hJUUU2d3dB?oc=5
+- [포토] 박하선, 나눔 봉사대상 수상 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HMllkQVUtSUhSZTZaUlhjdHRRUmpaYVlYNWM5MnAzaUEtSEd3NE0wdml6STZkVDNqLUVPX0E1dEppYVZRT25XVko1MUNXc21vZDRIeGlNYm4wQ1pyV0g5VA?oc=5
+- 트레이드→트레이드→2차 드래프트 시련에도 80안타 알짜 활약, 6년 열애 끝에 결혼까지 골인 "내년엔 더 좋은 모습" 약속 (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE9XeC1WWDlKYkZpcE9HSksxOFBFajJCdUdZTElvbDRBb1VpLUh0QzhZNFN0dVpEazh5UW5TZUZYNURoVUwyOXJlN29ScjZrZGp4WWUtUkExQjhMT3pqekI3QXZEVDBfZl9SQ3ZxOExTVXE?oc=5
 - 박서준, 39번째 생일 소감 공개…“일하며 보낸 생일 많아” (한국사회복지저널) https://news.google.com/rss/articles/CBMibEFVX3lxTE81N1diSlJQc1lCSHhRMWVpUXZaUkZLZ0dudlUyb05pcDRYclhFdkdkQ3RUa1hZLVp6YWlvMHROY2pTbGZWRzU2MVpSWjJZeFhVQU5XZ25kdWloV3Z2R3lXeGFkQlpEOFlGTmVUNw?oc=5
 - MC몽, 내년 1월 깜짝 결혼발표 속..예비 신부 정체는 '홍대 미대' 출신? [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE44cXlMN05BNFNFNGJnbnpsT20zb0RWQWo4cWpEdHNFZzgyaTFEdVVKem9vM0hjRGlONWRqWVZTb2lEM3V2Z19fLW43b1pjcjROYVZ2WkxFMUpEb0JBWTZNcTdramJwMllOQTNwZ3JYWWRqeTA?oc=5
 - '해리 포터', 첫 공개 현장에 트랜스젠더 인권 시위대..J.K. 롤링은 불참 [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTFB1NmxmSGZfeGd5YjdtYXM2eFJoazFFR2MtY0JFU3l1WXd4cFQzblJrVUMya0dHTUdEUGRmMktnczVQTGl4QWdkSmRUdzFvY2EzR2NvREhwZjQ3YTZFS3hvQzhDdFVUaUduenZkMTNQUEZXWTg4?oc=5
-- 이효리는 빠졌지만...성유리, 20년만에 컴백 '핑클' 준비 모습 깜짝 공개 (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1OG5XRi0tNmJabHVFQ19BQTJabjJRaEtHZVM4SDlGUHVuQk4wNjNFWkZZNXhpUXVrakxzVkxXeFBFOGtWSTVpSTVkdnJuWEpIdWpmVQ?oc=5
-- KT스튜디오지니, 구글 AI로 영화·드라마 제작 고도화 (지디넷코리아) https://news.google.com/rss/articles/CBMiVkFVX3lxTE52SFZfOVo4MnRucVIyMzhjNjJBS29ZTmpqYmhobmllRF95SXFweFU0aUZodjdNRzFUajh2MUI4VnQ4NjVaTFpZYVVRcm5HYlJoMUJOVlNB?oc=5
-- 조진웅 리스크에서 '두번째 시그널' 시청률 6% 고공행진 이유 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFBhMzJvaWRfbUZFUm9mSUxXMkhMTU1scnFJcWN2cmh4b0tzT2ZWYUIzWU0yWFFtZ0JCSEc5am90QjJ2R0ladjVDbHBncmFPdW0tUEplRXIzZEtGVEVMblE1QmdRNHVjdm9kYm81MkZB?oc=5
-- 드라마 ‘참교육’ 현실로? 교육부, ‘교권보호 전담과’ 신설한다 (중앙일보) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wY1Y4ckhyVVRKVkVDZWh4eU1iXzRISm9WTWY1QktIZkNnQ0pPOWdtdzlwSWo0YkZ1c0VDMHJZdW5jbjRGZGdEZTFNdEkwS3ZWVF9kbnFn?oc=5
-- '하정우와 결혼' 차정원, 비공개 예식 비하인드 공개 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE93djhUdEFRbmhtbmNXRTZNQXJkX1pPVjNXMmxRZFU1amVhbW1CcjYxV1pVdXdjblZ3OHRTdDYxc3QzMFNnZFV3aXo3aTVVaDNOT1dJR0t5MU9OOEhsYzZxa0ZPUDQtcEtVeXUwZWM1dFJRUTJC?oc=5
-- KBS, 2026 드라마 극본 공모 수상작 발표…우수작 상금 최대 2천만 원 (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1mTHlNc1lXbzNueXVRT1dSbVRjYTlYVlkwd0tMV004cjFOV01kMThQTjFYQXdrYnhwb2FuN3JLOW5aZ0p1U2c2MjFicUhZTmFuNzVYVVF2MWxUb2RzRGNNYkY5QTV2al8zd0llX2Y3WjJuVEU?oc=5
-- 려운, 청춘 드라마 찢고 나온 만찢남 비주얼 [포토엔HD] (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE1kbjJ5VEhVTkNLSEoxaWNEZjJTc2FzSU5oOFZjM25sel9Qc1hQZExWazZzWHZRekdOY3JmZFBPSkFwNmF3Q3FlZ3NiNnlNOS1YS1gydHBFRWY5RmJhdTJrQzdsQ3JXS3ZIclp2S05ZNDc3RVN0eW1oV2JyYw?oc=5
-- '뜨거운 안녕'-'나인 투 식스' 엇갈린 희비…시청률→OTT 관심 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE5Wd0xuRWF5eHhmaXA2YXZwMDhETDhDcl9CQ2VNSURSLTVpQmJqM204ZU9CcDNaQUEwXzNHYnBBUVdiV2NFVGtVY1c2ek5nN3pINkN2aVVVaGw1TmtXR05ySWZEQU1Ic281YzgtemROcEdtUQ?oc=5
-- 치매환자 100만 시대, 절반 이상 '홀로'…복지부 숏드라마 공개 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnemVUdm5ZbHpnQWlEZmotSGp5U1lETlpqWHlfV2l3Y2FxclA5VjNGM0QwWUJoYklFVnA0SU9mY1VFakZoOEpIQ2N6MzREMllhcDVRYU1KYkpHMjFQbEJoWdIBeEFVX3lxTE9BRGw5M1FFdUJZTlJXMXdWY3laUTZDSTZKT3luT0Q0cVV6MFR5cl8wT3NfZ0ptWG0xTHlxN1dnSHNjbnlYNDBOLUFDMWNHbnR0WXM2cU1tRlAxbG12M0ZlTUw2b1hzSXhZek0zeWJoWTFNbjUxUVpuaQ?oc=5
-- '실종설' 래퍼 원, 6년 만에 SNS 활성화 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFB5bUFUaUV0dW5LV0Y1ZTI0UUo2U1kxSjR5TWY3Q0U1LVBqV1BIenI3ek9EX1NBclkwQjVzdEFRZWFuTHVDVXJrcGtWeGxrbk03TVdqSWg2TU5vY01BOFJqNnBFaUhaelBybzFULWxURWMteDZP?oc=5
-- 대전 엑스포 시민 광장서 꿈돌이 야외 스케이트장 운영 (대전시티저널) https://news.google.com/rss/articles/CBMiZkFVX3lxTE96MGFWU0htUTBPR1dWU1hpRVZOSF9hNjhKaVNTLUN5aVNMRmIxMTU1RENjdDdSRHdrMW1UZkh2SktFMmFSZmpKdWdBU2Vid0lhdXhuM2xlVDZVQWttZEc3aThFRWd1QQ?oc=5

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-17 22:11 (한국 시간)
+갱신: 2026-12-17 23:11 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 39건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **독감** (질환·증상, 기사 29건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
@@ -18,6 +18,9 @@
 - **염증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 화이자 ‘팍스로비드’, 12월부터 HK이노엔이 유통…백신 이어 치료제도... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979047
+- 국가과학기술연구회, 대표 연구성과 39건 선정…국민 삶·산업 기여도 조... (cc.newdaily.co.kr) https://cc.newdaily.co.kr/site/data/html/2026/12/17/2026121750404.html
+- [신상출시 편스토랑] 요리 중 다리 운동 하는 자기 관리 퀸 전인화, 많이... (kstar.kbs.co.kr) https://kstar.kbs.co.kr/list_view.html?idx=417075
 - 함안군, 농업정책·통합건강증진사업 '최우수기관' 선정 (kpinews.kr) https://www.kpinews.kr/newsView/1065586517417011
 - 뇌전증 치료제 바꾸려다… 약 중단 12일 만에 숨진 20대 남성 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/17/2026121702451.html
 - 새해엔 꼭 고쳐야지…야식보다 더 끊고 싶은 ‘나쁜 습관’ 1위는 [라이... (nownews.seoul.co.kr) https://nownews.seoul.co.kr/news/newsView.php?id=20261217601015&wlog_tag3=naver
@@ -45,6 +48,3 @@
 - 라면에 밥 말아 먹고, 후식으로 사과… 혈당 , 체중에 어떤 변화가? (kormedi.com) https://kormedi.com/?p=2926414
 - “혈당 쑥 내려간다” 식사 중 한두 큰술 먹으면 좋은 ‘이것’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/17/2026121701878.html
 - 한겨울 멋 내려 입은 숏패딩, 허리 건강 엔 '독' (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458489
-- 충남도의회, '충남 AI 고령친화도시 조성을 위한 연구 모임' 제3차 회의 ... (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=734719
-- 낮에 밝은 빛 많이 쬔 사람, 췌장암 위험 42% 낮았다… 이유는? (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71570
-- 가천대 연구성과 3건, 교육부 우수성과 50선 선정… 대학 공동 2위 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330475

@@ -1,9 +1,9 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-17 22:11 (한국 시간)
+갱신: 2026-12-17 23:11 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 264건) · 많이 다룬 방향: 추천, 주의
+- **김장** (계절 살림, 기사 265건) · 많이 다룬 방향: 추천, 주의
 - **난방** (계절 살림, 기사 101건) · 많이 다룬 방향: 주의, 절약, 추천
-- **전기요금** (생활비·절약, 기사 34건) · 많이 다룬 방향: 절약
+- **전기요금** (생활비·절약, 기사 35건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 16건)
 - **동파** (계절 살림, 기사 11건)
 - **생활용품** (주방·생활용품, 기사 9건)
@@ -33,6 +33,11 @@
 - 할인행사: 블프(~2026-12-24), 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 커피 액세서리부터 크리스마스 굿즈...연말 '홈파티' 아이템 주목 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=790664
+- “담요는 왜 한 장씩 말아 넣을까?” 세탁 기 균형 때문 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=424382
+- 노조 저항에 지역별 요금 제 공급약관 개정 의결 못하고 한전 이사회 해... (e-platform.net) http://www.e-platform.net/news/articleView.html?idxno=108033
+- 두산건설, 위브 골프단과 '사랑의 김장 나눔' 행사 (inews24.com) http://www.inews24.com/view/2038758
+- 기후부 밀어붙인 지역별 전기요금 …한전 이사회서 처리 무산 (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376242
 - [위키 꿀팁 ] 겨울 냉장고 온도 변화 줄이는 정리법, '문칸'에 식품 두는 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184225
 - 경북도, 원전·햇빛소득·풍력 아우른 에너지 대전환… 미래 에너지 지... (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=891155
 - 12조 원전 유치부터 지역별 전기요금 까지…경북도, 에너지 대전환 결실 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3784798
@@ -48,8 +53,3 @@
 - 전력 생산 넘어 산업 키운다…경북 에너지 대도약 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=633994
 - [단독] "참교육" 유튜버, 또 '40억 사기'…피해자 돈 '펑펑' 호화생활 (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12333524?influxDiv=NAVER
 - 강신 피아이지 대표, 골프카트 냉· 난방 기술혁신으로 '전북특별자치도... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3784493
-- 한화솔루션 울산공장, 사랑의 김장 김치 나눔 (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=397154
-- 남원소방서, 화목보일러 가구 집중 점검…어르신 맞춤 교육 병행 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3785614
-- “2029년까지 가전제품 독점 공급”..삼성전자, 건설사 메리티지 홈즈와... (dailycar.co.kr) https://www.dailycar.co.kr/content/news.html?type=view&autoId=63493
-- 세종 금남면 지사협, 이웃돕기 후원자 위한 일일찻집 열어 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=734758
-- 1월 전기요금 고시 앞두고…계산값은 7.3원인데 고지서엔 5원이 붙는 이... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=637195

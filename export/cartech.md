@@ -1,14 +1,14 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-17 22:11 (한국 시간)
+갱신: 2026-12-17 23:11 (한국 시간)
 ## 지금 자동차 이슈
-1. **자율주행** (언론사 62곳)
+1. **자율주행** (언론사 63곳)
+   - 현대차·기아, 광주 자율주행 실증 민관협약 체결...실증차 200대 공급 https://www.koreareport.co.kr/news/articleView.html?idxno=56114
    - 전남광주 자율주행 차 내년 1월 200대 실증 운행… 택시업계와 협력 https://www.newscj.com/news/articleView.html?idxno=3458534
    - [현대차·기아] 광주 자율주행 실증차 200대 공급…2차 교통사고 예방체... https://www.webeconomy.co.kr/news/articleView.html?idxno=2420917
-   - 자율주행 실증차량 전국 3000대로 확대 https://www.khan.co.kr/article/202612172027005
-2. **현대차** (언론사 65곳)
+2. **현대차** (언론사 62곳)
+   - 현대차·기아, 광주 자율주행 실증 민관협약 체결...실증차 200대 공급 https://www.koreareport.co.kr/news/articleView.html?idxno=56114
    - 현대차 소형 전기차 '아이오닉 3' , 유럽 안전성 평가서 '★★★★★' https://www.ulsanpress.net/news/articleView.html?idxno=589300
    - 한국산 부품, ‘유럽산’ 지위 잃나…현대차·기아 현지 공장 ‘비상’ https://www.khan.co.kr/article/202612172027025
-   - 산업부, 현대차 ·기아, 하나은행, 무역보험공사와 '자동차 산업 해외 동... http://www.econonews.co.kr/news/articleView.html?idxno=448809
 3. **안전성** (언론사 23곳)
    - "사고 책임은 누가?"…테슬라 FSD 국내 도입, 관건은 안전성 https://www.greened.kr/news/articleView.html?idxno=357837
    - 현대차 소형 전기차 '아이오닉 3' , 유럽 안전성 평가서 '★★★★★' https://www.ulsanpress.net/news/articleView.html?idxno=589300
@@ -21,15 +21,15 @@
    - 현대차 소형 전기차 '아이오닉 3' , 유럽 안전성 평가서 '★★★★★' https://www.ulsanpress.net/news/articleView.html?idxno=589300
    - 볼보 자동차 코리아, 전기 플래그십 투입으로 9∼11월 수입 전기차 3위 도... https://www.nspna.com/news/?mode=view&newsid=841262
    - 전기차 다음은 로봇… CES서 드러날 中 공급망 굴기 https://www.dt.co.kr/article/12101280?ref=naver
-6. **중국차** (언론사 17곳)
-   - ‘중국차 미 판매금지’ 하원 표결 앞두고 중국 강력 반발 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741944&ref=A
-   - 미 상원, 중국차 판매금지 만장일치 '가결' https://www.safetimes.co.kr/news/articleView.html?idxno=248722
-   - 중국차 타더니 “최고 수준” 눈물 쏟은 독일 유튜버…극찬한 이유 [월... https://www.seoul.co.kr/news/international/topic-global/2026/12/17/20261217500306?wlog_tag3=naver
+6. **셀토스 인도** (언론사 9곳)
+   - 기아 셀토스, '2027 인도 올해의 차' 수상…현지 시장 입지 강화 https://www.m-i.kr/news/articleView.html?idxno=2032603
+   - 기아 셀토스, ‘2027 인도 올해의 차’ 선정…쏘렌토는 3위 https://www.inthenews.co.kr/news/article.html?no=96088
+   - 기아 ‘디 올 뉴 셀토스’, ‘2027 인도 올해의 차’ 선정..시장 경쟁력... https://www.dailycar.co.kr/content/news.html?type=view&autoId=63487
 
 ## 지금 화제인 차
 - **싼타페** 기사 28건 · 출시
-- **아이오닉 3** 기사 17건
-- **셀토스** 기사 11건 · 출시
+- **아이오닉 3** 기사 16건
+- **셀토스** 기사 12건 · 출시
 - **A6** 기사 6건
 - **G80** 기사 3건 · 출시
 - **EX30** 기사 3건
@@ -64,32 +64,40 @@
    - 법무부, 외국인 불법 배달라이더 집중 단속·점검 실시 https://www.newspim.com/news/view/20261217001058
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 47곳)
-   - 금융위, ' 해킹 피해' 5대 금융지주 22일 소집 https://www.fnnews.com/news/202612172157458522
-   - [경제] 결국 우리은행마저 AI 해킹 에 뚫렸다…4대 시중은행 모두 피해 https://news-s.kr/view.html?id=L2612172155598057
-   - 스마트 사료관리 플랫폼 마이피드 해킹 …회원·사전등록자 개인정보 유... https://www.dailysecu.com/news/articleView.html?idxno=210317
-2. **보안** (언론사 32곳)
-   - 기술 혁신 넘어 기업 생존으로... 경과원, 사이버 보안 강화 앞장 https://www.pointdaily.co.kr/news/articleView.html?idxno=330496
-   - KB·신한·하나·우리은행 모두 뚫렸다…AI 공격에 금융권 보안 비상 https://www.gokorea.kr/news/articleView.html?idxno=889642
-   - [미디어포커스] 구글, 차세대 보안 AI '제미나이 티타늄' 출시…사이버 ... https://www.idaegu.co.kr/news/articleView.html?idxno=568722
-3. **유출** (언론사 30곳)
+1. **해킹** (언론사 46곳)
+   - AI 해킹 AI로 막는다…" 보안 정책 대전환해야" http://www.yonhapnewstv.co.kr/news/MYH20261217224931vEl
+   - 금융권 해킹 전방위 확산…보험사도 안심 못한다 http://www.fins.co.kr/news/articleView.html?idxno=111022
+   - 금융위, 잇따른 은행권 해킹 에 5대 금융지주·은행 소집…보안 대책 재... https://www.dailysecu.com/news/articleView.html?idxno=210322
+2. **보안** (언론사 34곳)
+   - KISA, 시스코 방화벽 취약점 2종 보안 업데이트 권고…실제 공격 악용 확... https://www.dailysecu.com/news/articleView.html?idxno=210325
+   - 구글, 사이버 보안 모델 '제미나이 티타늄' 공개…48시간 만 제로데이 1... https://www.cnet.co.kr/view/?no=20261217225645
+   - KISA-현대해상보험, 부산권 중기 사이버 보안 가입 지원 https://zdnet.co.kr/view/?no=20261217225820
+3. **유출** (언론사 28곳)
    - 티머니모빌리티 해킹 으로 개인정보 유출 , 결제 내역 8만6천여 건 포함 https://www.businesspost.co.kr/BP?command=article_view&num=454790
    - 골프존클라우드, 개인정보 유출 가능성…이름·연락처·동반자 등 https://www.etnews.com/20261217000509
    - 우리은행, 1만 4천 건…SC제일은행 236명 유출 https://www.obsnews.co.kr/news/articleView.html?idxno=1547541
-4. **반도체** (언론사 20곳)
+4. **반도체** (언론사 18곳)
    - AMD, 전날 9.2% 급등 이어 장전 3.4% 상승…중국 반도체 수출 기대감 확... https://www.jemin.com/news/articleView.html?idxno=852608
    - 삼성전자, 텍사스 투자 180조원으로 확대…반도체 팹 3곳 신설 https://www.khan.co.kr/article/202612172022015
    - 반도체 협회 "美는 수출통제, 中은 기술 자립…韓 소부장 위기"[현장] http://www.inews24.com/view/2038786
 5. **모두** (언론사 18곳)
+   - '모두의 AI '로 세금 상담부터 신고까지…전국 1만8천명 세무사 연계 https://www.sejungilbo.com/news/articleView.html?idxno=61628
    - [경제] 결국 우리은행마저 AI 해킹 에 뚫렸다…4대 시중은행 모두 피해 https://news-s.kr/view.html?id=L2612172155598057
    - 한국피지컬 AI 협회 "모두의 AI 출시 환영" https://zdnet.co.kr/view/?no=20261217213508
-   - KB·신한·하나·우리은행 모두 뚫렸다…AI 공격에 금융권 보안 비상 https://www.gokorea.kr/news/articleView.html?idxno=889642
-6. **삼성전자** (언론사 12곳)
-   - 삼성전자, 텍사스 투자 180조원으로 확대…반도체 팹 3곳 신설 https://www.khan.co.kr/article/202612172022015
-   - ‘텍사스 파운드리 대전’ 삼성전자, 투자 180조원으로 확대… “공장 ... https://www.kmib.co.kr/article/20261217501728
-   - AI 투자 정점론 속 역발상…삼성전자·SK하이닉스와 함께 담을 종목은? https://www.pinpointnews.co.kr/news/articleView.html?idxno=515447
+6. **비서** (언론사 14곳)
+   - 카카오 AI 비서 이름은 '하츠'…연내 시범 서비스 http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612170191&t=NN
+   - [알고보니] 제멋대로 움직이다 사고 친 AI 비서‥이용자만 책임? https://imnews.imbc.com/replay/2026/nwdesk/article/10001405_37004.html
+   - "얼른 돈 주고 원 없이 쓰고 싶다"…50대도 반한 비서의 정체 [현장+] https://www.hankyung.com/article/202612176668H
 
 ## 최근 자동차·오토바이 소식
+- 정의선의 2027년 승부수…현대차그룹, 車 원가혁신에 제조 AI 결합 (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065601260205460
+- 정의선의 232명 인사…경영진 두텁게, 미래사업은 AI 전문가 수혈 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054284
+- 정부, 자율주행차 3000대 투입…2028년 로보택시 전환 본격화 (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=94000
+- 한국물류학회, 인천대서 동계학술대회 열어 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3785747
+- “연준, 백미러만 보고 운전중” 베선트 일침…긴축에 흔들리는 美경기 (mk.co.kr) https://www.mk.co.kr/article/12237232
+- 기아 셀토스, '2027 인도 올해의 차' 수상…현지 시장 입지 강화 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2032603
+- 현대차·기아, 광주 자율주행 실증 민관협약 체결...실증차 200대 공급 (koreareport.co.kr) https://www.koreareport.co.kr/news/articleView.html?idxno=56114
+- [현장] '초고층 빌딩과 사막' 그 너머… 두바이, 웰니스·미식·로컬 문... (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1110148
 - "사고 책임은 누가?"…테슬라 FSD 국내 도입, 관건은 안전성 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=357837
 - 현대차그룹, 임원 232명 승진·선임…기술 혁신 속 '수익성 경영' 강화 (gpkorea.com) https://www.gpkorea.com/news/articleView.html?idxno=149751
 - 전남광주 자율주행 차 내년 1월 200대 실증 운행… 택시업계와 협력 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458534
@@ -102,33 +110,25 @@
 - BMW 코리아, 'BEV 멤버십'에 더 뉴 iX3 40대 신규 투입 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2505841
 - 자동차 | 김진석 미래에셋증권 [베스트 애널리스트 신규 1위] (mk.co.kr) https://www.mk.co.kr/article/12237148
 - 베스트 애널리스트 신규 1위 살펴보니 (mk.co.kr) https://www.mk.co.kr/article/12231903
-- 미 상원, 중국차 판매금지 만장일치 '가결' (safetimes.co.kr) https://www.safetimes.co.kr/news/articleView.html?idxno=248722
-- [위클리_피지컬AI] 로봇 안전과 행동 기술 구축에 집중하는 로봇 산업 외 (it.donga.com) https://it.donga.com/110182/
-- [2026년 결산-보험] 순익 뒷걸음…질적 성장 과제 (kfenews.co.kr) https://www.kfenews.co.kr/news/articleView.html?idxno=670219
-- [월드 e 브리핑] EU·인도, FTA 서명…20억 명 거대시장 탄생 (obsnews.co.kr) https://www.obsnews.co.kr/news/articleView.html?idxno=1547533
-- [만물상] 배달은 환영, 라이더는 사절 (chosun.com) https://www.chosun.com/opinion/manmulsang/2026/12/17/F3HZW6XPABBUDNV2E2Q7YD5RM4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 비이아이(BEI), 전고체전지 양산의 비용 장벽 낮춘다…262.7억원 규모 DC... (venturesquare.net) https://www.venturesquare.net/1138360/
-- [리포트]충남, 'AI 수도' 선포 "도민 일상 바꾼다" (tjmbc.co.kr) https://tjmbc.co.kr/NewsArticle/879591
-- [현대차·기아] 광주 자율주행 실증차 200대 공급…2차 교통사고 예방체... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2420917
 
 ## 최근 IT 소식
-- 애플, 인도서 셀프 수리 프로그램 시작…계약 없는 동네 수리점도 정품... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184227
-- 금융위, ' 해킹 피해' 5대 금융지주 22일 소집 (fnnews.com) https://www.fnnews.com/news/202612172157458522
-- [경제] 결국 우리은행마저 AI 해킹 에 뚫렸다…4대 시중은행 모두 피해 (news-s.kr) https://news-s.kr/view.html?id=L2612172155598057
-- 스마트 사료관리 플랫폼 마이피드 해킹 …회원·사전등록자 개인정보 유... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210317
-- '잘돼도 걱정, 안 돼도 걱정'…네카오 개미들의 복잡한 속내 [분석+] (hankyung.com) https://www.hankyung.com/article/2026121768026
-- [포커스] 순익 늘려 1년 임기연장…신한·KB·우리카드 수장들 '다음 카... (startuptoday.co.kr) https://www.startuptoday.co.kr/news/articleView.html?idxno=822321
-- 초지능 개발 경쟁 법정으로…美 4개 주, 오픈 AI ·앤트로픽·구글·메타 ... (aitimes.kr) https://www.aitimes.kr/news/articleView.html?idxno=43293
-- 넥슨 '아주르 프로밀리아' 두 번째 픽업...'미나모토 치요' 신규 5성 영... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155671
-- 기술 혁신 넘어 기업 생존으로... 경과원, 사이버 보안 강화 앞장 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330496
-- 美는 AI 발전소 확보 경쟁…韓은 신규 원전 건설 결론도 못 냈다 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=357846
-- [일상 속 디자인 기행] AI 는 거들 뿐…1인 기업 시대의 무기는 결국 '인... (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=568813
-- 한국피지컬 AI 협회 "모두의 AI 출시 환영" (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261217213508
-- KT, AI 위험 요소 592개로 세분화…에이전틱·피지컬 AI 까지 안전성 검증 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2032588
-- 롯데이노베이트, 산업 특화 AI 통번역 플랫폼 출시 …건설 넘어 제조·유... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2032589
-- [미리보는 이데일리 신문]신약개발 ‘AI 혁명’…바이오 지각변동 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04729766645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- AMD, 전날 9.2% 급등 이어 장전 3.4% 상승…중국 반도체 수출 기대감 확... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=852608
-- 수주 2배 뛴 伊 기술 기업 세코, 내년 매출 4319억 원 목표…올 전망보다... (g-enews.com) https://www.g-enews.com/view.php?ud=202612172045251030fda4f5ab74_1
-- KB·신한·하나·우리은행 모두 뚫렸다…AI 공격에 금융권 보안 비상 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=889642
-- 지역화폐까지 뚫린 보안망…민간 위탁이 부른 개인정보 불안 (dynews.co.kr) https://www.dynews.co.kr/news/articleView.html?idxno=879053
-- 유메타랩, 운세 산업에 AI 기술 접목…‘호리 AI ’ 출시 10개월 만에 매출... (venturesquare.net) https://www.venturesquare.net/1138376/
+- 롯데이노베이트, 산업 특화 AI 사업화 속도… 대외 시장 공략 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364646
+- [광화문에서/김재형] AI 꺼지면 사람도 멈추나… ‘네버 스킬링’ 시대의... (donga.com) https://www.donga.com/news/Opinion/article/all/20261217/135222155/2
+- 정의선의 2027년 승부수…현대차그룹, 車 원가혁신에 제조 AI 결합 (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065601260205460
+- 바이비트 카드 결제처리사 Thredd 뚫려…카드번호·CVC는 무사하나 이름... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184230
+- 정진완 우리은행장 " 정보 보호 관리체계 원점 재점검" (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761360
+- 사람을 잡아먹는 엘리베이터 '클레트카'의 개발사, 이제 퍼블리셔로! 콜... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229079
+- KISA, 시스코 방화벽 취약점 2종 보안 업데이트 권고…실제 공격 악용 확... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210325
+- 케이스티파이, 유니세프 80주년 맞이 김선우 작가와 협업 테크 액세서리... (cnet.co.kr) https://www.cnet.co.kr/view/?no=20261217225104
+- 구글, 사이버 보안 모델 '제미나이 티타늄' 공개…48시간 만 제로데이 1... (cnet.co.kr) https://www.cnet.co.kr/view/?no=20261217225645
+- KISA-현대해상보험, 부산권 중기 사이버 보안 가입 지원 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261217225820
+- 컴투스 ‘도원암귀’, 일본 양대 앱마켓 인기 3위…애니메이션 IP 전략 ... (dailyt.co.kr) https://www.dailyt.co.kr/article/view/dlt202612170016
+- KISA, 아파치 톰캣 보안 취약점 17개 패치 권고…인증 우회·민감 정보 노... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210324
+- AI 해킹 AI로 막는다…" 보안 정책 대전환해야" (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261217224931vEl
+- 애플 비전 프로 재고 부족, 수요 폭발 아닌 판매 부진…수개월째 한 대... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184229
+- '모두의 AI '로 세금 상담부터 신고까지…전국 1만8천명 세무사 연계 (sejungilbo.com) https://www.sejungilbo.com/news/articleView.html?idxno=61628
+- 금융권 해킹 전방위 확산…보험사도 안심 못한다 (fins.co.kr) http://www.fins.co.kr/news/articleView.html?idxno=111022
+- 구글, 사이버 보안 특화 AI 공개…브라우저 기반 취약점 140건 발견 (dailyt.co.kr) https://www.dailyt.co.kr/article/view/dlt202612170014
+- 금융위, 잇따른 은행권 해킹 에 5대 금융지주·은행 소집…보안 대책 재... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210322
+- KISA·현대해상, 중소기업 해킹 예방부터 피해 보상까지 지원…사이버보... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210320
+- LS일렉트릭, 100분기 연속 흑자에 수주잔고 7조원 ··· 안정성 넘어 장... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3173544

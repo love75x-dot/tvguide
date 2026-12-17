@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T07:08:59.627604+09:00",
+ "updated": "2026-12-18T08:08:31.657348+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 266,
+   "count": 264,
    "angles": [
     "추천",
     "주의"
@@ -87,11 +87,17 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 35,
+   "count": 36,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "\"한전, 정부 지갑 아냐\" 지역별 전기요금 제 표결 일단 무산",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7199490",
+     "t": "2026-12-18T07:22:00+09:00",
+     "by": "weekly.hankooki.com"
+    },
     {
      "title": "현대제철·韓 정부, 美 전기요금 보조금 소송 패소…세 번의 환송 끝에...",
      "link": "https://sateconomy.co.kr/news/view/1065541387526740",
@@ -115,12 +121,6 @@
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637195",
      "t": "2026-12-17T19:38:00+09:00",
      "by": "cbci.co.kr"
-    },
-    {
-     "title": "전력노조, 이사회장 점거…“재원 대책 없는 지역별 전기요금 제 반대”",
-     "link": "https://www.ekn.kr/web/view.php?key=20261217024344986",
-     "t": "2026-12-17T18:12:00+09:00",
-     "by": "ekn.kr"
     }
    ]
   },
@@ -507,38 +507,6 @@
    ]
   },
   {
-   "name": "식탁",
-   "kind": "인테리어·가구",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "신세계백화점 강남점, 주방 ·식탁 용품 브랜드 팝업스토어 운영",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125311",
-     "t": "2026-12-16T16:36:00+09:00",
-     "by": "bbsi.co.kr"
-    },
-    {
-     "title": "신세계百, 헤리터·토우메이 팝업... 주방 ·식탁 용품 눈길",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=790274",
-     "t": "2026-12-16T15:30:00+09:00",
-     "by": "slist.kr"
-    },
-    {
-     "title": "신세계백화점, 강남점 주방 ·식탁 용품 팝업…연말 선물 수요 공략",
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142706",
-     "t": "2026-12-16T11:32:00+09:00",
-     "by": "newslock.co.kr"
-    },
-    {
-     "title": "집에서 담그던 김치가 세계인 식탁에…대상 '종가' 40년 도전기",
-     "link": "https://www.dailian.co.kr/news/view/1727055/?sc=Naver",
-     "t": "2026-12-15T07:44:00+09:00",
-     "by": "dailian.co.kr"
-    }
-   ]
-  },
-  {
    "name": "정리",
    "kind": "정리·수납",
    "count": 4,
@@ -622,6 +590,32 @@
      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69575",
      "t": "2026-12-15T15:22:00+09:00",
      "by": "newsroad.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "식탁",
+   "kind": "인테리어·가구",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "신세계백화점 강남점, 주방 ·식탁 용품 브랜드 팝업스토어 운영",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125311",
+     "t": "2026-12-16T16:36:00+09:00",
+     "by": "bbsi.co.kr"
+    },
+    {
+     "title": "신세계百, 헤리터·토우메이 팝업... 주방 ·식탁 용품 눈길",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=790274",
+     "t": "2026-12-16T15:30:00+09:00",
+     "by": "slist.kr"
+    },
+    {
+     "title": "신세계백화점, 강남점 주방 ·식탁 용품 팝업…연말 선물 수요 공략",
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142706",
+     "t": "2026-12-16T11:32:00+09:00",
+     "by": "newslock.co.kr"
     }
    ]
   },

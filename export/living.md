@@ -1,9 +1,9 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-18 07:08 (한국 시간)
+갱신: 2026-12-18 08:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 266건) · 많이 다룬 방향: 추천, 주의
+- **김장** (계절 살림, 기사 264건) · 많이 다룬 방향: 추천, 주의
 - **난방** (계절 살림, 기사 106건) · 많이 다룬 방향: 절약, 주의, 추천
-- **전기요금** (생활비·절약, 기사 35건) · 많이 다룬 방향: 절약
+- **전기요금** (생활비·절약, 기사 36건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 16건)
 - **동파** (계절 살림, 기사 11건)
 - **생활용품** (주방·생활용품, 기사 9건)
@@ -14,8 +14,8 @@
 - **생활비** (생활비·절약, 기사 5건)
 - **세제** (청소·세탁, 기사 5건) · 많이 다룬 방향: 방법
 - **가습기** (계절 살림, 기사 4건) · 많이 다룬 방향: 방법
-- **식탁** (인테리어·가구, 기사 4건)
 - **정리** (정리·수납, 기사 4건) · 많이 다룬 방향: 추천, 방법
+- **고물가** (생활비·절약, 기사 3건)
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **여행상품** (여가·생활편의) 클릭 ▲1171% · 블로그 후기 4844908
@@ -33,6 +33,10 @@
 - 할인행사: 블프(~2026-12-24), 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 그릇도 가구도 그림처럼 수집한다…공예의 재발견 (hankyung.com) https://www.hankyung.com/article/202612176198i
+- 청소년범죄예방위원 상주지역협의회, 1600만원 상당 물품 지원 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1436703
+- 교도소 문 나선 이들에게 '집'이 되어준 이경자 목사 (pckworld.com) http://www.pckworld.com/article.php?aid=11325364681
+- "한전, 정부 지갑 아냐" 지역별 전기요금 제 표결 일단 무산 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7199490
 - “따뜻한 겨울 돕는 히트펌프…화석연료 대체 난방 효자 기대”[쿠키인터... (kukinews.com) https://www.kukinews.com/article/view/kuk202612180002?mtm_campaign=naver
 - 아버님 댁에 ‘히트펌프’ 놔드리세요…도시가스 없어도 난방비 걱정 ‘... (kukinews.com) https://www.kukinews.com/article/view/kuk202612180003?mtm_campaign=naver
 - [비즈톡톡] 대용량·균일가·재고 할인… 불황에 몸집 키우는 ‘가성비... (biz.chosun.com) https://biz.chosun.com/distribution/channel/2026/12/18/NH6RYNWSQVHWRLIXMYMW3EJFVU/?utm_source=naver&utm_medium=original&utm_campaign=biz
@@ -49,7 +53,3 @@
 - 현대제철·韓 정부, 美 전기요금 보조금 소송 패소…세 번의 환송 끝에... (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065541387526740
 - 새해엔 우리집 꾸며 볼까 (donga.com) https://www.donga.com/news/Economy/article/all/20261217/135221473/2
 - “ 세탁 끝나는 시간 놓치지 않으려면”…아이폰 타이머 이름 붙여 재사... (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=424439
-- 경북도, 신규 원전 2기 유치·햇빛소득마을 64곳 추진…에너지산업 기반... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=99391
-- 한화솔루션 울산공장, 3200만원 상당 김장 전달 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075557
-- [생활법률]구축 아파트 매매계약서 작성 시 주의사항 (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=932349
-- 신랑수업2 김요한♥오연희 커플 김장 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612160167

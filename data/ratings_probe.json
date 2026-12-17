@@ -1,10 +1,10 @@
 {
- "at": "2026-12-18T07:08:56.059186+09:00",
+ "at": "2026-12-18T08:08:27.269281+09:00",
  "sample": {
   "1": {
    "success": true,
    "tab": "terrestrial-daily",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "market": "전국",
    "ch_group": 1,
    "precision": 1,
@@ -17,24 +17,24 @@
      "rank": 1,
      "channel": "KBS1",
      "program": "KBS1일일드라마(엄마가미쳤어요)",
-     "value": 11.7
+     "value": 11.9
     },
     {
      "rank": 2,
      "channel": "KBS2",
      "program": "KBS2일일드라마(욕망의덫)",
-     "value": 8.4
+     "value": 8.9
     }
    ],
-   "latest_daily": "2026-12-16",
+   "latest_daily": "2026-12-17",
    "latest_weekly": "2026-12-07 ~ 2026-12-13",
-   "latest_daily_raw": "20261216",
+   "latest_daily_raw": "20261217",
    "latest_weekly_raw": "20261207-20261213"
   },
   "2": {
    "success": true,
    "tab": "general-daily",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "market": "전국",
    "ch_group": 2,
    "precision": 3,
@@ -45,26 +45,26 @@
    "data": [
     {
      "rank": 1,
-     "channel": "JTBC",
-     "program": "JTBC뉴스룸",
-     "value": 2.784
+     "channel": "TV CHOSUN",
+     "program": "미스터트롯4-2부",
+     "value": 10.646
     },
     {
      "rank": 2,
-     "channel": "JTBC",
-     "program": "악인취재기",
-     "value": 2.612
+     "channel": "TV CHOSUN",
+     "program": "미스터트롯4-3부",
+     "value": 9.372
     }
    ],
-   "latest_daily": "2026-12-16",
+   "latest_daily": "2026-12-17",
    "latest_weekly": "2026-12-07 ~ 2026-12-13",
-   "latest_daily_raw": "20261216",
+   "latest_daily_raw": "20261217",
    "latest_weekly_raw": "20261207-20261213"
   },
   "3": {
    "success": true,
    "tab": "cable-daily",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "market": "전국",
    "ch_group": 3,
    "precision": 3,
@@ -76,19 +76,19 @@
     {
      "rank": 1,
      "channel": "tvN",
-     "program": "유퀴즈온더블럭<본>",
-     "value": 3.737
+     "program": "피땀눈물쇼트트랙도전기무쇠소녀단3<본>",
+     "value": 2.26
     },
     {
      "rank": 2,
-     "channel": "ENA",
-     "program": "나는SOLO<본>",
-     "value": 2.123
+     "channel": "tvN",
+     "program": "뜨거운안녕<본>",
+     "value": 1.237
     }
    ],
-   "latest_daily": "2026-12-16",
+   "latest_daily": "2026-12-17",
    "latest_weekly": "2026-12-07 ~ 2026-12-13",
-   "latest_daily_raw": "20261216",
+   "latest_daily_raw": "20261217",
    "latest_weekly_raw": "20261207-20261213"
   }
  }

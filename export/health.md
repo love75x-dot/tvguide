@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-18 07:08 (한국 시간)
+갱신: 2026-12-18 08:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 40건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
+- **혈당** (질환·증상, 기사 41건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **독감** (질환·증상, 기사 29건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **고혈압** (질환·증상, 기사 26건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **치매** (질환·증상, 기사 19건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
@@ -13,11 +13,19 @@
 - **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법
 - **허리디스크** (질환·증상, 기사 10건) · 많이 다룬 방향: 효능
 - **혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은
-- **견과류** (식품·제철, 기사 8건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **견과류** (식품·제철, 기사 9건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
 - **노로바이러스** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 - **수면** (운동·생활, 기사 7건) · 많이 다룬 방향: 효능, 먹는 법
 
 ## 최근 24시간 건강 소식
+- “빵 먹으면서 혈당 관리 한다”…잼 대신 ‘이 음식’ 바르면 포만감까... (kormedi.com) https://kormedi.com/?p=2926555
+- 영양제·진통제가 간 망친다? ... ‘약인성 간손상’ 주의해야 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01889286645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 배앓이·피부트러블 잦다면⋯‘이 식품’으로 면역력 높여야 (kormedi.com) https://kormedi.com/?p=2926507
+- “장내 미생물 좋아지고 당뇨병 막는 효과 ” 견과류 꾸준히 먹을 이유 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/17/2026121702701.html
+- "살찔까 봐 담배 못 끊겠다?"… 금연 후 장기적 체중 증가 크지 않아 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71518
+- '먹는' 안과질환 치료제, K-바이오 개발 경쟁 (bizwatch.co.kr) https://news.bizwatch.co.kr/article/healthcare/2026/12/17/0023
+- 금천구, 고립·고독사 예방 우수사례 경진대회 ‘대상’…행안부 장관상 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10973408?ref=naver
+- [세이프푸드] 동짓날 '팥죽' 건강하게 먹는 법 (safetimes.co.kr) https://www.safetimes.co.kr/news/articleView.html?idxno=248459
 - 당뇨 악화 3개월 전 예측하는 AI…의료·바이오 융합인재 성과 한자리에 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979060
 - 땅콩새싹 추출물 피넛트라, 기능성 식품시장 판도 바꿀수 있나? (munhwa.com) https://www.munhwa.com/article/11639587?ref=naver
 - "단일 타깃 넘어 정밀·다중 기전으로"···K-바이오, 자가면역질환 '면... (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026121721442791005
@@ -40,11 +48,3 @@
 - ‘바람만 스쳐도 아픈’ 통풍, 연말 과음이 위험한 이유 [kuki 건강] (kukinews.com) https://www.kukinews.com/article/view/kuk202612160187?mtm_campaign=naver
 - 베타카로틴, 커큐민, 루테인의 배신?... 천연 색소도 고혈압 위험 높인... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71575
 - 방사선 온열치료 비급여 목록 삭제 검토...암 특화 요양병원 촉각 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3019236
-- 삼성 갤럭시 워치, 수면 무호흡증 포착에 효과…임상 연구 서 확인 (newsverse.kr) https://www.newsverse.kr/news/articleView.html?idxno=12291
-- 마운자로 열풍 이면의 현실…2년 치료 지속률 10% 불과 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172608&ref=naverpc
-- 운동 습관, 며칠이면 자리 잡을까[근거에 기반한 시대건강 120]? (sidae.com) https://www.sidae.com/article/2026121613091744156
-- 용인은 ‘워킹화’ 문경은 ‘지팡이’… 같은 65세도 노년 건강 14배 차 (seoul.co.kr) https://www.seoul.co.kr/news/society/2026/12/18/20261218010003?wlog_tag3=naver
-- 건강 불안을 파고든 소셜미디어 [.txt] (hani.co.kr) https://www.hani.co.kr/arti/culture/book/1292560.html
-- 호두 먹으면 장 속이 바뀐다?…당뇨 위험도 낮추는 견과류 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR202612180012502bT
-- ‘ 혈당관리 식품’ 구매 늘고 ‘반편식’ 뜬다…새해 농식품 소비트렌... (nongmin.com) https://www.nongmin.com/article/20261216500694
-- "식품 기술력이 뷰티 경쟁력" 화장대로 영역 넓히는 식품업계 (newsis.com) https://www.newsis.com/view/NISX20261217_0003913471

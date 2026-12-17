@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:08:31.657348+09:00",
+ "updated": "2026-12-18T08:33:40.112005+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -89,13 +89,19 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 26,
+   "count": 27,
    "angles": [
     "부작용",
     "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "고혈압, 심장·뇌·신장에 타격…찬바람 불 때 특히 주의",
+     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34325",
+     "t": "2026-12-18T08:28:00+09:00",
+     "by": "jhealthmedia.joins.com"
+    },
     {
      "title": "베타카로틴, 커큐민, 루테인의 배신?... 천연 색소도 고혈압 위험 높인...",
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71575",
@@ -119,12 +125,6 @@
      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200617",
      "t": "2026-12-17T11:44:00+09:00",
      "by": "doctorsnews.co.kr"
-    },
-    {
-     "title": "\"우리나라는 고혈압 치료제의 갈라파고스, 난치성 고혈압 환자 40만명 사...",
-     "link": "http://www.doctorstimes.com/news/articleView.html?idxno=241607",
-     "t": "2026-12-17T08:56:00+09:00",
-     "by": "doctorstimes.com"
     }
    ]
   },
@@ -339,11 +339,17 @@
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 12,
+   "count": 13,
    "angles": [
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "[인터뷰H] \"다이어트도 과학이다\"…복싱으로 뇌 깨우고 근육 지키기",
+     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81312",
+     "t": "2026-12-18T08:22:00+09:00",
+     "by": "mkhealth.co.kr"
+    },
     {
      "title": "다이어트 후 찾아오는 요요⋯\"내 의지력이 얼마나 약한 걸까?\"",
      "link": "http://www.inews24.com/view/2038643",
@@ -367,12 +373,6 @@
      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307333",
      "t": "2026-12-17T11:00:00+09:00",
      "by": "financialpost.co.kr"
-    },
-    {
-     "title": "몸만큼 뇌에도 다이어트가 필요하다 [북 트렌드]",
-     "link": "https://www.hankyung.com/article/202612175540i",
-     "t": "2026-12-17T10:07:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   },
@@ -417,6 +417,87 @@
    ]
   },
   {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 11,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "미국뇌졸중협회 \"뇌내출혈, 신속히 진단하고 혈압 치료까지 한 흐름으로...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632382",
+     "t": "2026-12-18T08:14:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "“겨울에 더 달콤한 ‘이 채소’”⋯국물 당기는 겨울, 혈압 관리에 좋...",
+     "link": "https://kormedi.com/?p=2926060",
+     "t": "2026-12-17T16:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "약물로 조절 힘든 '난치성 고 혈압 ' 97만명 추정...관리 대책은",
+     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81295",
+     "t": "2026-12-17T14:58:00+09:00",
+     "by": "mkhealth.co.kr"
+    },
+    {
+     "title": "뇌졸중 예방하는 혈압 관리전략 '초기·저용량·병용'에 무게",
+     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416368",
+     "t": "2026-12-17T12:10:00+09:00",
+     "by": "monews.co.kr"
+    },
+    {
+     "title": "평택시, 모바일 헬스케어로 허리둘레·혈압 등 건강지표 개선",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468057",
+     "t": "2026-12-16T13:26:00+09:00",
+     "by": "queen.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 10,
+   "angles": [
+    "효능",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "갤럭시 워치 수면 무호흡 감지 정확도 높아..병원 검사와 94% 일치",
+     "link": "https://kpenews.com/View.aspx?No=4364540",
+     "t": "2026-12-18T08:32:00+09:00",
+     "by": "kpenews.com"
+    },
+    {
+     "title": "자다가 숨 멎는 ‘수면 무호흡증’… 갤럭시 워치, 환자 94% 잡아냈다",
+     "link": "https://www.mk.co.kr/article/12237437",
+     "t": "2026-12-18T08:28:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "갤럭시 워치 수면 무호흡 감지, 병원 검사와 94% 일치",
+     "link": "https://www.ajunews.com/view/20261218080942876",
+     "t": "2026-12-18T08:12:00+09:00",
+     "by": "ajunews.com"
+    },
+    {
+     "title": "삼성 갤럭시 워치, 수면 무호흡증 포착에 효과…임상 연구 서 확인",
+     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12291",
+     "t": "2026-12-18T05:48:00+09:00",
+     "by": "newsverse.kr"
+    },
+    {
+     "title": "2027년 직장인 자기계발 예산 연 345만 원…'AI·수영·수면 관리' 뜬다",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=732425",
+     "t": "2026-12-17T17:22:00+09:00",
+     "by": "cstimes.com"
+    }
+   ]
+  },
+  {
    "name": "허리디스크",
    "kind": "질환·증상",
    "count": 10,
@@ -453,46 +534,6 @@
      "link": "https://www.kpinews.kr/newsView/1065592151140015",
      "t": "2026-12-15T15:05:00+09:00",
      "by": "kpinews.kr"
-    }
-   ]
-  },
-  {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 10,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "“겨울에 더 달콤한 ‘이 채소’”⋯국물 당기는 겨울, 혈압 관리에 좋...",
-     "link": "https://kormedi.com/?p=2926060",
-     "t": "2026-12-17T16:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "약물로 조절 힘든 '난치성 고 혈압 ' 97만명 추정...관리 대책은",
-     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81295",
-     "t": "2026-12-17T14:58:00+09:00",
-     "by": "mkhealth.co.kr"
-    },
-    {
-     "title": "뇌졸중 예방하는 혈압 관리전략 '초기·저용량·병용'에 무게",
-     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416368",
-     "t": "2026-12-17T12:10:00+09:00",
-     "by": "monews.co.kr"
-    },
-    {
-     "title": "평택시, 모바일 헬스케어로 허리둘레·혈압 등 건강지표 개선",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468057",
-     "t": "2026-12-16T13:26:00+09:00",
-     "by": "queen.co.kr"
-    },
-    {
-     "title": "과체중·비만 성인 ‘이 아열대과일’ 가루 먹었더니…뜻밖의 ‘혈압’...",
-     "link": "https://www.nongmin.com/article/20261214500608",
-     "t": "2026-12-16T10:18:00+09:00",
-     "by": "nongmin.com"
     }
    ]
   },
@@ -540,6 +581,47 @@
    ]
   },
   {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "운동 후 15분 사우나, 운동 만 할 때보다 LDL 콜레스테롤 더 낮아져",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632403",
+     "t": "2026-12-18T08:30:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "“눈에 생긴 콜레스테롤 흔적”… 눈동자 주변 ‘흰 테두리’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/17/2026121701786.html",
+     "t": "2026-12-17T16:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "머크, 먹는 콜레스테롤 치료제 '리프펜드라' 병용요법 임상 3상 성공",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632225",
+     "t": "2026-12-17T15:02:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "운동 후 사우나, 나쁜 콜레스테롤 더 줄인다… '이 경우'엔 금물",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71332",
+     "t": "2026-12-16T20:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "“고기 대신 ‘이 음식’ 자주 먹었더니?”…콜레스테롤 관리에 유리하...",
+     "link": "https://kormedi.com/?p=2925725",
+     "t": "2026-12-16T16:56:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "노로바이러스",
    "kind": "질환·증상",
    "count": 7,
@@ -581,47 +663,6 @@
    ]
   },
   {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 7,
-   "angles": [
-    "효능",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "삼성 갤럭시 워치, 수면 무호흡증 포착에 효과…임상 연구 서 확인",
-     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12291",
-     "t": "2026-12-18T05:48:00+09:00",
-     "by": "newsverse.kr"
-    },
-    {
-     "title": "2027년 직장인 자기계발 예산 연 345만 원…'AI·수영·수면 관리' 뜬다",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=732425",
-     "t": "2026-12-17T17:22:00+09:00",
-     "by": "cstimes.com"
-    },
-    {
-     "title": "직장인 자기계발 지출 연 345만원…AI 공부하고 수영·수면 관리한다",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065590773233715",
-     "t": "2026-12-17T14:28:00+09:00",
-     "by": "megaeconomy.co.kr"
-    },
-    {
-     "title": "각성 신호 낮춰 수면 개시·유지 돕는 불면증 치료제 '데이비고'",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424346",
-     "t": "2026-12-17T12:00:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "폐경 후 여성, 신체활동 많은 그룹서 깊은 수면 비율 약 4%p 높아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632071",
-     "t": "2026-12-17T08:14:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 7,
@@ -658,47 +699,6 @@
      "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63778",
      "t": "2026-12-16T14:02:00+09:00",
      "by": "the-pr.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "“눈에 생긴 콜레스테롤 흔적”… 눈동자 주변 ‘흰 테두리’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/17/2026121701786.html",
-     "t": "2026-12-17T16:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "머크, 먹는 콜레스테롤 치료제 '리프펜드라' 병용요법 임상 3상 성공",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632225",
-     "t": "2026-12-17T15:02:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "운동 후 사우나, 나쁜 콜레스테롤 더 줄인다… '이 경우'엔 금물",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71332",
-     "t": "2026-12-16T20:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "“고기 대신 ‘이 음식’ 자주 먹었더니?”…콜레스테롤 관리에 유리하...",
-     "link": "https://kormedi.com/?p=2925725",
-     "t": "2026-12-16T16:56:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“콜레스테롤 관리에 좋아” 이은지 즐긴 ‘제철 방어회’… 오메가3 풍...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601137.html",
-     "t": "2026-12-16T11:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -863,6 +863,38 @@
    ]
   },
   {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "[2026년 지역사회건강조사 결과] 걷기 늘고 음주 줄었지만 비만 증가",
+     "link": "https://www.naeil.com/news/read/612811?ref=naver",
+     "t": "2026-12-18T08:20:00+09:00",
+     "by": "naeil.com"
+    },
+    {
+     "title": "대구·경북, 만성질환·응급증상 인지 '최상위'…일상 걷기·안전습관은...",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=734379",
+     "t": "2026-12-17T17:50:00+09:00",
+     "by": "hidomin.com"
+    },
+    {
+     "title": "무릎 퇴행성관절염, 주사 치료에도 평지 걷기 힘들다면 선택지는?",
+     "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88824",
+     "t": "2026-12-17T14:02:00+09:00",
+     "by": "ikoreanspirit.com"
+    },
+    {
+     "title": "아침 걷기 vs 저녁 걷기, 혈당 관리엔 언제가 더 나을까?",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=581986&class=27&grp=",
+     "t": "2026-12-16T20:32:00+09:00",
+     "by": "joseilbo.com"
+    }
+   ]
+  },
+  {
    "name": "루테인",
    "kind": "영양제",
    "count": 4,
@@ -963,32 +995,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601024.html",
      "t": "2026-12-16T10:16:00+09:00",
      "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "대구·경북, 만성질환·응급증상 인지 '최상위'…일상 걷기·안전습관은...",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=734379",
-     "t": "2026-12-17T17:50:00+09:00",
-     "by": "hidomin.com"
-    },
-    {
-     "title": "무릎 퇴행성관절염, 주사 치료에도 평지 걷기 힘들다면 선택지는?",
-     "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88824",
-     "t": "2026-12-17T14:02:00+09:00",
-     "by": "ikoreanspirit.com"
-    },
-    {
-     "title": "아침 걷기 vs 저녁 걷기, 혈당 관리엔 언제가 더 나을까?",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=581986&class=27&grp=",
-     "t": "2026-12-16T20:32:00+09:00",
-     "by": "joseilbo.com"
     }
    ]
   },

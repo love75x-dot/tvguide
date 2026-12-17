@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-18 08:08 (한국 시간)
+갱신: 2026-12-18 08:33 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 배우 박웅, 충격 근황…아내 사별 후 거리 배회 "미안하오" 납골당 오... (기사 3건) https://news.nate.com/view/20261217n36959
 - '완전체' 플라이 투 더 스카이 안산 공연 취소 "기획사의 부득이한 사... (기사 1건) https://news.nate.com/view/20261217n36706
@@ -17,12 +17,24 @@
 - 이하늬, 볼록 나온 D라인 그대로 촬영…'둘째 임신' 중 투혼('천천히 강렬... (기사 1건) https://news.nate.com/view/20261217n29756
 - 크리스 에반스, 韓공항서 '굴욕'…"군대급 경호 붙었는데 아무도 안와"(문... (기사 1건) https://news.nate.com/view/20261217n35367
 - 절친 고경표는 음주운전 불구속…'35세' 女배우, 美 뉴욕에서 '함박웃음'... (기사 1건) https://news.nate.com/view/20261217n23822
-- 남현희 모친, 전청조 아이 임신 소식에 통곡 "아직 이혼도 안 했는데" (기사 2건) https://news.nate.com/view/20261217n14417
 - '잠실 얼짱' 과거 들썩 서인영 친동생, 얼굴만 다른 게 아니네 "만 원짜리 ... (기사 1건) https://news.nate.com/view/20261217n20626
 - 차주영 '다리보험 필요한 명품 각선미'[엑's HD포토] (기사 1건) https://news.nate.com/view/20261217n30886
 - '돌싱' 김의성, 새신랑 하정우에 너무 무례해…"너도 당해봐라" 할 소리? (기사 1건) https://news.nate.com/view/20261217n33079
+- '故 최진실 딸' 최준희, 성매매 알선이라니…계정 두 번 날아가고 DM까지 ... (기사 2건) https://news.nate.com/view/20261217n26675
 
 ## 최근 연예 기사
+- KBS 연예대상, 박서진 첫 대상 도전 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE11SGpOQWJtMUNaX0ZJMFpvSVo1RU9zU1Rzc0dhblVFY1BDa0tsWVRxUE9rcWZ5dXJQZmtBSjQ3cWVSTUZsaUktc3dGamhoNWNNc0k3bm95WHZ1NHduT1NEM3RMNzQ?oc=5
+- MBC 방송연예대상, 재혼 황후 패러디 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pYmxxNXA4V3AyZWRRR0VGQWlPMWRleTJNbHhhTkQ5SEJFLUxyYnozSXBGZ09UYTl6MDFBdVJrY05lMzFoYV9SRVFybVlfNmlkbTlXLVlMY1dCeERNY3NQNm5OZ0k?oc=5
+- '2026 KBS 연예대상' 대상 후보 7인 공개…김숙·김종민·신동엽·전현무 등 경합 (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTFBNdlVqVnFVeEtwb1VBZ0ZncmlXajItTVU2bDJmTFJ2ekVaenIwVVBPdjlQSVJXU3NEVGFKTXNJdjFxVlB2U3JBT1liMnM4M0h5WTM0ckNCVGRoamZIS3NyMDd0eFZTamNSMF9xcHM0V1ZjMjVj?oc=5
+- 6년만 ‘해투’ 귀환했는데 유재석은 빠졌다…KBS 연예대상 후보 7인 공개 (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HQVZKNUUwR0dJTVNHcjNoQ1pyZC1LekgwQ0YtdUFWemlOZkxVS0YwZy1PS0xOSTNSS3VQZHBHbE1uVC1aRC1RSFE3aTdobHlwYXVLb2pLYlBkVzhXNU15WlhyMFhtcEhn?oc=5
+- 전현무·장도연·리센느 미나미, ‘재혼 황후’ 패러디…MBC 방송연예대상 티저 공개 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4bURUcEsxT25YZE9IMnZXby1nWTdrYkpjQS1PTzMwSXJ4d3FGMXdLQjM0QnZoU1VNMHY0ZHZmcEZhdXlDbUczU040dnZLd1N5cW1LLTRPcll4NVpOUEZ4aEYwX2lSQQ?oc=5
+- KBS 연예대상 7파전…신동엽·전현무·박서진 격돌 (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE1IUFlsM3ByUkNmLTNfc2o1ZENNZkpSTHdVQ2hyMnkyc3VrNTlaQlh5cDRXX1hJbHZEdFdrXzlkMnh5azNjNFg4OFpwaWJhdjlCUmVOU2xrVVlBc2lQSlFpQ2o4YU5GX0RrZU5ScWhR?oc=5
+- 이대환, '미스터트롯4' 현역부N 첫 주자…진성·장윤정 호평 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUSThlYWp0cGY0SEUxNzRZN0xjVDhjNEtldFIyZncyWWxieXJxN1RXaEpEdEhWSTVxbzdaYVpsVUlSeGRrNDBMZnhnVXA0U2FDWC1Pc2JqV05FMDllSEVZTWRzLWIzdw?oc=5
+- '1박 2일' 멤버들, KBS 연예대상 '최고의 프로그램상' 수상 공약 논의… 시청자 의견 반영하기로 (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE1zSG0zOXU3Q1pQZ0Jyd3FjdHlCQ2ltZlZ1dVJ5ZEpvdzRMbjNrWWN2U2VMSDdPMU9tVnpJZFk1ZXB6a21VRG5BVndBUmRDaGxjeDNpYTFwNE1XSEpVR1huOVFwcmRtWlJobVlpRUh3WE5kcXJ2?oc=5
+- ‘2026 KBS 연예대상’ 김숙·전현무·성시경·박서진 등 대상 후보 7인 공개 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oemM3aklpcnpDZHVXU0ZWTGJzYks2M2RVNW5QQVpzeDlVR0x6dW13NXZ2Qlk4dkRmaXMybXdnY08xX1BSbzJjcy11aGZLVDlfcnhNeDBaRWh0OWRYVWNUckVtWjNtUQ?oc=5
+- OSUN, 오늘 새 EP ‘숨, 을’ 발매…청춘 감성 저격 (메가충청뉴스) https://news.google.com/rss/articles/CBMibEFVX3lxTFBLdnc4dG1RWHNKTkI5bzJ2Qm43UnlMM2oxOFNiVFpBY2MzcE1XNjVmYmlxVjRyMTluTDhWV3o0VGRpNVNHUkZkZzdnVEdaZm00MEMzdlYtYWNoa3JlRXVQOVJ4MW5sZVZ2VC1KWA?oc=5
+- 이채연, 솔로 데뷔 후 첫 단독 콘서트 'LEVITATE' 일반 예매 시작 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE96a0EtZVg5S1VmMUtvM3Y0aFVlaW5wX2dQUTIwXy1YV3Y5X0JZSVdiWHNiZm9GeS1aQ2ZTR3lVRjJnX3BsakFfOTlNSHFYblpfdDNKQUFSdmdPNEJNTDNVaHpOWEZMZw?oc=5
+- 도라도, 오늘(18일) ‘굿파트너2’ OST '스트레인저' 공개 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTYl9KVmhlak1ER05xNTY5SWhkMVFQZEdVZzBFSW0tdzcxVmQzU0JGbGZvdkl0Rzl4b011RHlZLVkzRmtwNndFQWROWF85Tmk0Y01hQWttT2J3S2lPRlkzZGlSYVU2Zw?oc=5
 - 원호, 영어 신곡 ‘Blinded By Yellow’ 18일 발매 (천지일보) https://news.google.com/rss/articles/CBMiakFVX3lxTE4yRElFSkF0cEV3Vy03OThoRU5hN3kzT1k2bHZ1V3RiWXpwTHA2a0RpLWpuR2EtSzJmeVVTWUhSTzdFOXpBM1E1cTlFOHJSOFhKX0cyZGdjU01zNno2cE5zU2RYSTJvaWZiMmc?oc=5
 - 이청아, 교통사고로 드라마 하차…“걷는 것조차 힘들었다” (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTFAwNWRVR3d2Tlc1RGFPVVFUSS1mdmg1akd2WGJ3eDNGbUMzS2dqZ01ENkM2Vi1OSklpM2NkVFVPaDNwS2ZLOUJPMVhKZWE0WWVRX20wR010aUJmZXJXRXdiN0Y2bXU3OEhHcmpqd2pn?oc=5
 - 성유빈, 영화 ‘고딩형사’부터 드라마 ‘각성’까지 2027년 상반기 열일 행보 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vVE5xZ2FhMGl3MHpIOG1UUzNVUmVMcXI0cWR2ZEJGNThDTEZaS3Jfa2tESDlWQW8wLWo2QXI4Y2xZUGVGcGliOC02Yk5NOEpBbEV2bEF3dEc0THNzWFHSAWNBVV95cUxNbnVDeXZ0SjUtRTNtZ3RJckhTN29YdlRRYmpPM3dOVzg2aG5sUTF0YW5EbXpzTUZHaHNHMlpwUDljUnNFNldGTk1hSjRfY08zcm4tcVRabU4tSGRMZFBZZURwWUE?oc=5
@@ -41,15 +53,3 @@
 - 누에라, 1월 6일 컴백…타이틀곡은 ‘TOAST!’ (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTFA4TTgyREp1MTlhZTBVaXpPdkJtRmlfNjVqR052SWZnc3Q3VVBJNDFmY3JaNkdqY1BQYnl0azZ5YlU5eHZMYkR2UnY1NUdRMkVscDlSTXhpck5OM29sc0w4em5udEdMcm9GeUFVckdn?oc=5
 - 앳하트, 내년 1월 18일 컴백…미니 2집 발매 (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTFAyenU4RW5NcktzaWR0SG1XNU5sT3hYSUpXYnVkc09WWFM1WmtSLUZfRzVBLUxJbDVQXzY2ZmJpT3g5VU1CZXNiS1BEWTJnYXpmRU5MRjBucU9hTTRFOVR2MldWazRCRkFPeWxuVzhB?oc=5
 - [단독] 핑클, 완전체 새 예능은 '핑클 컴퍼니'..내년 1월 15일 첫 방송 (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rYTZDWHFBRzRWUzBZTEF1TENFblRTM3ItcGdCOHlPakItTGRyWklIMkt4SEppcG4xV3poZm5lZF9qZmJraEFwanBESjQ5YnZXT09OdQ?oc=5
-- ‘천천히 강렬하게’ 파트2 오늘(18일) 공개…송혜교·공유, 본격 연예계 입성 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QeW4yRVZKeXk3NmRvem5UOFlCaURSa0plOENDckZOZ1gwVW0wMjlEYWxINkh0SFYzczN1V1h0S3dSSkRyc2RpMUQ5aU1RSENjYmJYMGZuWHdORl9hWk5IWkppQXVfQQ?oc=5
-- 방탄소년단, 뉴욕 한복판부터 싱가포르까지…국경 허문 ‘아미마당’ (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CNENiRDBjNkJPdEZweDlJNExEalcyMjQ5TFcwNUJGRFJHcDB2b05NWU5RZGFSdTUzOVoyNzVVUUVQSXhhYmtTRkFDYWp1cmNZY282Tl9seU9NRE9pb1JXb1duTWRRZw?oc=5
-- 알파드라이브원 “데뷔 1년 만에 일본 진출, 행복해”…예능까지 접수 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ucHBaN2xHckE1Z2MzeGVhRnNGV1VDWFgwdFNsdWxkZFdYVWlBdUZjbVNYSzFPanFkYlZtME9vbExYY3cyQ2J5aG9qb1VrSjRVbDd1d2NtcUwwWTJMdEkzRGJjU3NmZw?oc=5
-- ‘욕망의 덫’ 82화 예고 제목부터 심상찮다…“청마의 딸은 강해라가 아니라 나” (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZREpXMkpIUnRQZTJpUEw2ZUhqZGR2TzFIUWZoeVUwbHlsbUp6elRoNlJER19VemNKVUlfcFJrZ3JTU1Z5eTNzcjV3S25TN1FDTm04cC1n?oc=5
-- '보노취' 오세영 "성훈은 츤데레 스타일, 중심 잘 잡아줘"[인터뷰②] (스타뉴스) https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ0ZRSjdkbEczVk83VV9QLVltOUNYRDZmbTVyY05zUndxN0RaS3IzbU1iUVJUOFp5cDlnNkstaE9FTjQwTWdqdmJKSmdBTTZNOFdGTlFtR2hzYkJxc2pTa18zazVZeGFnRXhHdDJWYkgtUU41OVBQNzl6TDZwWnMxSTRB?oc=5
-- `신서유기` 허당에서 유튜버까지…안재현 "있는 그대로 보여주고파" [ㅇㅌㅂ] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE84Rm41YUxfUmtoYjI3MVJ4RGt5ZV8zRzhxRE5ublhvLW1xT01mNXBsVDVCUU13dFJ6VDFiWEROQXNKSDM2V1VNdEgwbjhWdXFaMFRsYnhfcVYwVmtaRU9CemthUFlmUQ?oc=5
-- 에픽하이 ‘에픽카세’, 가요제로 음악 예능 영역 넓혔다 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9TZF9kVDYyQjVWTTAwanNEMjQzQTVHM0xlNEtTN2NWMjRDM0otc3o5SXp0c2FYTC0zZnQ4R2FxV0NIV1lNM2Y3NHJrMA?oc=5
-- 김우석·강나언, '곰신 커플' 결국 결별..입대 전 공개 열애→전역 7개월 만 마침표 [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1HS1NZU1l4RGJOS055c0lLajVqcmF3UTBEZTFzN0k5c2F2WFZ5bGlyVU1UbF9zOHpKejFOalE4NGxjeF85NlROVk9BdUJmYUlvdWFDTzJub213UFZhaHlNTGZOLXdIVGNJUU95OXFzSEFTR0k?oc=5
-- '우영우' 제작사 에이스토리, 보이그룹 론칭은 부업일까 [엔터코노미] (MTN 머니투데이방송) https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ycnl0YS1zeUYwWGhfeVkxQkRKZlN2TVRfcTZxTjhhZFRURGllMUp4NWVsc1JmS3U5Y0dFeHU5ak9EQ05aRzlOSnpjN2xtcXRtMGF2WldaN1JuMlFZSlBV?oc=5
-- 드디어 오늘 공개…1위 휩쓸더니 '시즌2'로 돌아온 19금 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE95MXUyMEUwTjdXZXhZazBzY0hpRFVaSGhPdkRicXMzWGdXMEZEYUVrdTQ2UTcxSG5LMlBpQTVTWWNOZHAtTk1FVmF1eEFHMkhMd05uQk53?oc=5
-- 브브걸 민영, 시즌송 ‘매일이 크리스마스’ 발매 (내외뉴스통신) https://news.google.com/rss/articles/CBMibEFVX3lxTE5rZ1JBSGtXNVpSWXZYUXJieFdCZmhRdUdOVGVvMlkySHp4NkFjNjBtU2s5T0NaYkRNcTJvd3JFek5oOTk2RV9wMHM4bkozRjNmWmlQbEUyVTB1QmxsYmVUZF9lUTBYQmJjRk9WNtIBcEFVX3lxTE82R2RVYlVzV0lSVmpYZHNabng1RlRUa1N6UW9iSm9ucjJpX1ozSFlwMWlsbUVwOTN5U1hiVFRfSC1vZE9fMlBFQUwtWklvckkyQWlLWjc1aUI2elNEYzV5U3haSHpmcnVET2JwTGE4NDY?oc=5
-- DOC, 새 싱글 ‘보일러(Boiler)’ 발매 (내외뉴스통신) https://news.google.com/rss/articles/CBMibEFVX3lxTE56Uy1EbUd1d1BmczVLYnpTaGFvNHlNX2U1XzhHelJIVmxLUFhPLTMyaWtwV3EwUUVjUXB5SExDNkdTUVhiTHEyWEFROFdNTWFkSFlYZjM5TkpGZUwtZzJWNlVUOEo2RWdVZjE5adIBcEFVX3lxTE9sVUJaNnhRUTJlclZFMW9zUmlyVHY2Si1uLXhMb2FSOFRDTFVDMUQ1bDFpeGt3V21iVGRoaGhBQTZHQXBvWDVGYnRvRGNqM3FEdGoyUDJfNE4ySW5XMlVjWVVIaHQ5azVNSWZYRnIzTHM?oc=5

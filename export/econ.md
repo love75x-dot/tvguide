@@ -1,46 +1,46 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-18 08:08 (한국 시간)
+갱신: 2026-12-18 08:33 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 31곳)
-   - 조상호 시장, 세종~공주 광역BRT 개통 준비 현장 점검 http://www.breaknews.com/1261478
-   - 우주센터·철도 이어 고속도로…고흥, "지리적 한계 깬다" https://kjmbc.co.kr/NewsArticle/1550870
-   - 시카고 남서부 I-294 저스티스 신규 진출입로 21일 개통 https://www.koreadaily.com/article/20261217133327160
-2. **부동산 호재** (언론사 8곳)
+1. **도로·교통·철도 호재** (언론사 32곳)
+   - 검단 남북 교통망 개선…드림로~원당대로 개통 https://news.skbroadband.com/news/articleView.html?idxno=246346
+   - 인천시, 검단 남북 연결 도로 개통 …"교통량 분산 기대" https://www.yna.co.kr/view/AKR20261218024700065?input=1195m
+   - 부승찬, '수지 철도 ·도로 대혁신' 설명회 개최…교통 현안 로드맵 공유 https://www.hanyangeconomy.com/news/articleView.html?idxno=80250
+2. **부동산 호재** (언론사 9곳)
+   - ‘괴정·당리 정비사업’ 첫 단추…대우건설, ‘괴정역 푸르지오 더 센... https://www.g-enews.com/view.php?ud=202612180821033458d6c92cbcc5_1
    - 구로구, 행정조직 개편…청년정책· 재건축 사업과 신설 https://view.asiae.co.kr/article/2026121808065348387
    - 강남구, 재건축 초과이익환수제 개선 추진, 주민 부담 완화 나선다 http://www.enewstoday.co.kr/news/articleView.html?idxno=2505875
-   - 강북구, 정비사업 민간합동자문단 50명 위촉 https://view.asiae.co.kr/article/2026121808020735694
-3. **정책브리핑** (언론사 9곳)
+3. **정책브리핑** (언론사 11곳)
+   - 이 대통령 "한-페루 방산 협력, 조선 등 전략산업 전반으로 확대" https://www.korea.kr/news/policyNewsView.do?newsId=148978249
+   - 원안위, 누리집에 국민제안 창구 개설 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794382&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=
    - 외교부 공관장 인사 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794381&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=
-   - 국방부장관, 美 태평양사령부 방문 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794380&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=
-   - 중기부, 2026년 지역상권육성 성과공유회 개최 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794379&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=
 4. **월급·생활 속 경제** (언론사 24곳)
    - “결혼 숨 막혀” 집 나간 남편, 생활비 어쩌죠-YTN상담소 https://www.munhwa.com/article/11639595?ref=naver
    - 월급 은 하청업체가 주고 일은 아마존이 시키고… 뉴욕시, 택배 관행에 ... https://biz.chosun.com/international/international_economy/2026/12/18/44JR2KVBFZGD3BVD357VQRXKKQ/?utm_source=naver&utm_medium=original&utm_campaign=biz
    - "5시간 단축"vs" 월급 인상"…시민들의 선택은 https://news.sbs.co.kr/news/endPage.do?news_id=N1008898683&plink=ORI&cooper=NAVER
-5. **반도체** (언론사 28곳)
-   - [박정식의 국내 주식시황] 美 반도체 다시 달린다… 코스피 5200선 넘어 상... https://www.newsquest.co.kr/news/articleView.html?idxno=307377
-   - [굿모닝! 글로벌 뉴욕증시] 삼성·마이크론·TSMC '초대형 투자'…반도체... https://www.newsquest.co.kr/news/articleView.html?idxno=307375
-   - 반도체지수 8% 급등…미국발 반도체 훈풍 이어질까[뉴스새벽배송] https://www.edaily.co.kr/News/Read?newsId=01813846645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-6. **금리** (언론사 26곳)
-   - 에이브 비트코인 대출 기본 금리 1%안에 라마리스크 지지…휴면 시장은 ... https://www.jemin.com/news/articleView.html?idxno=852715
-   - 주담대 165조원 금리 재산정···5년 고정 금리 끝난 영끌족 초비상 https://www.smartbizn.com/news/articleView.html?idxno=162825
-   - [채권/외환] 美 10년물 금리 5% 육박…증시 반등에 달러는 약세 https://www.newspim.com/news/view/20261218000078
-7. **급등** (언론사 25곳)
-   - [속보] 삼전닉스, 프리마켓 동반 1%대 상승 … 美 반도체지수 8% 급등 효... https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850024.html
-   - [오늘의 투자전략] 코스피 , 美 반도체주 급등에 상승 출발 전망⋯마이크... https://www.etoday.co.kr/news/view/2662479
-   - [마켓무버]뉴욕증시, 엔비디아 대중 수출 기대에 일제히 급등…나스닥 ... https://www.edaily.co.kr/News/Read?newsId=01869606645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-8. **코스피** (언론사 16곳)
-   - [오늘의 투자전략] 코스피 , 美 반도체주 급등에 상승 출발 전망⋯마이크... https://www.etoday.co.kr/news/view/2662479
-   - 코스피 반등 이어지나…1400억달러 주식 매수 수요 주목 https://www.edaily.co.kr/News/Read?newsId=01833526645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - [박정식의 국내 주식시황] 美 반도체 다시 달린다… 코스피 5200선 넘어 상... https://www.newsquest.co.kr/news/articleView.html?idxno=307377
-9. **외국인 주식** (언론사 6곳)
+5. **반도체** (언론사 31곳)
+   - 뉴욕증시, 반도체 랠리에 급등 마감…나스닥 4.1% ↑ https://biz.sbs.co.kr/article_hub/20000353617?division=NAVER
+   - 키움證 "코스피, 반도체 훈풍에 상승출발 전망…마이크론·BOJ 변수" https://news.einfomax.co.kr/news/articleView.html?idxno=4450233
+   - [모닝 리포트] "美 반도체 랠리… 코스피 상승 출발 전망" https://www.newspim.com/news/view/20261218000115
+6. **급등** (언론사 30곳)
+   - [국제금융 브리핑] 나스닥 4.1% 급등...ECB 금리 인상·영란은행 동결 https://www.tokenpost.kr/news/economy/457201
+   - 뉴욕증시, 반도체 랠리에 급등 마감…나스닥 4.1% ↑ https://biz.sbs.co.kr/article_hub/20000353617?division=NAVER
+   - [굿모닝 증시]美 연이틀 급등에 韓도 상승 전망 https://view.asiae.co.kr/article/2026121808145694495
+7. **금리** (언론사 24곳)
+   - [국제금융 브리핑] 나스닥 4.1% 급등...ECB 금리 인상·영란은행 동결 https://www.tokenpost.kr/news/economy/457201
+   - ECB, 올해 세 차례 금리 인상에도⋯물가 목표 2029년으로 달성 전망 https://www.etoday.co.kr/news/view/2662484
+   - 239조 코리보 대출, 만기연장 하려면 금리 기준 바꿔야…신규 중단 https://news.einfomax.co.kr/news/articleView.html?idxno=4450228
+8. **코스피** (언론사 20곳)
+   - 키움證 "코스피, 반도체 훈풍에 상승출발 전망…마이크론·BOJ 변수" https://news.einfomax.co.kr/news/articleView.html?idxno=4450233
+   - [모닝 리포트] "美 반도체 랠리… 코스피 상승 출발 전망" https://www.newspim.com/news/view/20261218000115
+   - [증시전망대] 美 AI 랠리에 코스피 5,100선 회복…"상승 출발하되 탄력은... http://www.newsroad.co.kr/news/articleView.html?idxno=69791
+9. **외국인 주식** (언론사 7곳)
+   - 외국인, 11월 국내 주식 20조원 가까이 팔아치워…석 달째 순매도 https://www.kyeonggi.com/article/20261218580013
    - 외국인 주식 팔고 국채 샀다… 코스피 반등 열쇠는 자금 귀환 https://www.pinpointnews.co.kr/news/articleView.html?idxno=515507
    - 11월 외국인 국내 주식 20조원 순매도···3개월 연속 ‘팔자’ https://www.khan.co.kr/article/202612180741001
-   - 외국인, 올해 韓주식 260조원 팔았다…지난해 순매도액 22배 https://www.newsway.co.kr/news/view?ud=2026121715142321340
-10. **달러** (언론사 10곳)
-   - [코인 예측] 비트코인(BTC) 5만 달러 도달 확률 45%…하루 새 12%p 상승 http://coinreaders.com/279609
-   - 원·달러 환율, 1342.0원…달러, 안전자산 선호 약화에 하락 http://www.joseilbo.com/news/news_read.php?uid=582109&class=18&grp=
-   - 내년 반도체 수출 7천억 달러 시대…AI·선박·바이오 두 자릿수 '질주' https://www.financialpost.co.kr/news/articleView.html?idxno=307531
+10. **마이크론** (언론사 10곳)
+   - 키움證 "코스피, 반도체 훈풍에 상승출발 전망…마이크론·BOJ 변수" https://news.einfomax.co.kr/news/articleView.html?idxno=4450233
+   - 매출 366% 뛴 마이크론, 시간외 한때 5%↓…삼전·하이닉스는? https://www.segye.com/newsView/20261218502723?OutUrl=naver
+   - [오늘 증시]美 기술주 급등…마이크론 변수 http://www.kjdaily.com/article.php?aid=1797549681695805276
 
 ## 신청 마감 임박
 - 은혜제일교회, 김정택 단장 초청 송년 음악회… 영유아 양육지원 3,600만... (마감 2026-12-30) https://www.christiantoday.co.kr/news/379403
@@ -48,33 +48,33 @@
 - 삼척시, 농축산 분야 245억 원 지원 (마감 2027-01-29) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741914&ref=A
 
 ## 최근 24시간 소식
-- "일본 극우 논리와 똑같아"…'파친코' 이민진, 이번엔 한국 자살률·빈곤... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121808075716711
-- 외교부 공관장 인사 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794381&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=
-- 국방부장관, 美 태평양사령부 방문 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794380&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=
-- 美 기술주 랠리에 강달러 주춤… 환율 1330원대 전망[외환브리핑] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01905686645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 서초구, 양재ICT지구 기업 재산세 3년간 50% 감면 (yna.co.kr) https://www.yna.co.kr/view/AKR20261218024800004?input=1195m
-- [속보] 삼전닉스, 프리마켓 동반 1%대 상승 … 美 반도체지수 8% 급등 효... (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850024.html
-- 전월세는 부담, 시세 상승으로 어려워진 내 집 마련… 대체상품 '더샵 ... (rcast.co.kr) https://www.rcast.co.kr/news/articleView.html?idxno=32361
-- 미래에셋자산운용, 펀드 브랜드평판 2026년 12월...1위 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=20261218080137843246a9e4dd7f_30
-- [남양주 소식] 남양주시, 2027년 본예산 2조5868억원 확정 외 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2495681
-- [세리포트] 1호 조사로 본 국세청 칼끝…'주식시장' 첫 등판에 ' 부동산 ... (sejungilbo.com) https://www.sejungilbo.com/news/articleView.html?idxno=61603
-- [코인 예측] 비트코인(BTC) 5만 달러 도달 확률 45%…하루 새 12%p 상승 (coinreaders.com) http://coinreaders.com/279609
-- 에이브 비트코인 대출 기본 금리 1%안에 라마리스크 지지…휴면 시장은 ... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=852715
-- 국내펀드 설정액 연초 이후 20% 상…'대세' ETF에 45조원 순유입 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=891174
-- 서울 아파트 값 3년 8개월 만에 최대 하락…전셋값은 97주째↑ (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890031.html
-- [오늘의 투자전략] 코스피 , 美 반도체주 급등에 상승 출발 전망⋯마이크... (etoday.co.kr) https://www.etoday.co.kr/news/view/2662479
-- "이자 부담이 변수"...LG이노텍, 기판에 3조 투자 속 외부차입 변행 (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231348
-- [新회계제도 시대 개막] 조단위 환손익도 영업익으로…삼성·SK, 환율 에... (dealsite.co.kr) https://dealsite.co.kr/articles/174784
-- 강북구, 정비사업 민간합동자문단 50명 위촉 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121808020735694
-- [마켓무버]뉴욕증시, 엔비디아 대중 수출 기대에 일제히 급등…나스닥 ... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01869606645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 은행 희망퇴직 연령 낮아져…신한 39세·농협 40세 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=732406
-- 양육비 미지급, 국가 선지급부터 강제집행까지 (ikoreanspirit.com) http://www.ikoreanspirit.com/news/articleView.html?idxno=88834
-- 진천군, 청와대 찾아 JTX 조기 추진·체육기관 유치 건의… 지역 현안 해... (queen.co.kr) http://www.queen.co.kr/news/articleView.html?idxno=468172
-- [감정평가] 981원짜리 혜택, 이제 계좌는 열렸다 (koscaj.com) https://www.koscaj.com/news/articleView.html?idxno=328070
-- [아주증시포커스] 자본시장 신흥권력 대전환위, 세 번째 과제는 '적대적... (ajunews.com) https://www.ajunews.com/view/20261218075532846
-- 美 11월 수입 물가 예상 밖 0.8% 상승 …자본재 역대 최대폭 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=790718
-- [비즈 인사이트] <5>건설사 엇갈린 R&D 투자…현대 총액 1위·대우 매출... (seoultimes.news) https://www.seoultimes.news/news/article.html?no=2000102888
-- 국내 골프업계 비상…'일본에 골퍼까지 빼앗길 판' (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121710264934462
-- 전주시 내년 예산 2조7004억원 확정… 축제예산 등 79억원 삭감 (etoday.co.kr) https://www.etoday.co.kr/news/view/2662477
-- [전국 주요 신문 톱뉴스](18일 조간) (yna.co.kr) https://www.yna.co.kr/view/AKR20261218019400011?input=1195m
-- [2027년 새해운세] 역학으로 풀어보는 구박사의 2027 정미년(丁未年) 운... (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261218010004667
+- 이 대통령 "한-페루 방산 협력, 조선 등 전략산업 전반으로 확대" (정책브리핑) https://www.korea.kr/news/policyNewsView.do?newsId=148978249
+- 원안위, 누리집에 국민제안 창구 개설 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794382&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=
+- 특별자치 20년 제주 평가 냉혹, 1세대 성장 모델 '한계' (jejusori.net) https://www.jejusori.net/news/articleView.html?idxno=509400
+- [국제금융 브리핑] 나스닥 4.1% 급등...ECB 금리 인상·영란은행 동결 (tokenpost.kr) https://www.tokenpost.kr/news/economy/457201
+- [온체인 주식선물] 현대차, 정규장 종가보다 1.20% 웃돈 (tokenpost.kr) https://www.tokenpost.kr/news/insights/457200
+- “중소병원 살릴것”…박진규 병원장협의회장 취임 (newsis.com) https://www.newsis.com/view/NISX20261218_0003914292
+- 도시 브랜드평판 서울 1위 지켰다…아산 28% 상승 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330507
+- 뉴욕증시, 반도체 랠리에 급등 마감…나스닥 4.1% ↑ (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000353617?division=NAVER
+- "중재는 전문가 참여로 빠른 판단이 강점" (koscaj.com) https://www.koscaj.com/news/articleView.html?idxno=328088
+- 키움證 "코스피, 반도체 훈풍에 상승출발 전망…마이크론·BOJ 변수" (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450233
+- ECB, 올해 세 차례 금리 인상에도⋯물가 목표 2029년으로 달성 전망 (etoday.co.kr) https://www.etoday.co.kr/news/view/2662484
+- 대만 미식 여행부터 알프스 하이킹까지…홈앤쇼핑, 주말 여행 특집 (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=144662
+- [Industry Focus] 수주 잔고만 41조원…한국 수출의 새 판 짜는 전력기기 (businesskorea.co.kr) https://www.businesskorea.co.kr/news/articleView.html?idxno=284080
+- [2026 국회의 선택⑤] 여대야소 1년…국회와 청와대, 정책 주도권은 어디... (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450230
+- 개인주주 1,442만 명 시대…기업 ‘주주환원’ 확대 (geconomy.co.kr) https://www.geconomy.co.kr/news/article.html?no=327052
+- 매출 366% 뛴 마이크론, 시간외 한때 5%↓…삼전·하이닉스는? (segye.com) https://www.segye.com/newsView/20261218502723?OutUrl=naver
+- [모닝 리포트] "美 반도체 랠리… 코스피 상승 출발 전망" (newspim.com) https://www.newspim.com/news/view/20261218000115
+- 당근, 과기정통부 장관 표창…플랫폼 자율규제·이용자 보호 공로 (wolyo.co.kr) https://www.wolyo.co.kr/news/articleView.html?idxno=322341
+- "삼전·닉스 반도체 대형주 중심 상승 출발할 것" (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02004086645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 부승찬, '수지 철도 ·도로 대혁신' 설명회 개최…교통 현안 로드맵 공유 (hanyangeconomy.com) https://www.hanyangeconomy.com/news/articleView.html?idxno=80250
+- [아시아 오늘의 역사·12.17] 부탄 왕조 창건(1907)·대한민국 제3공화국... (kor.theasian.asia) http://kor.theasian.asia/archives/426152
+- 239조 코리보 대출, 만기연장 하려면 금리 기준 바꿔야…신규 중단 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450228
+- AI가 글로벌 광고 성장률 끌어올려…2026년 11% 증가 전망 (datanews.co.kr) http://www.datanews.co.kr/news/article.html?no=148222
+- [굿모닝 증시]美 연이틀 급등에 韓도 상승 전망 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121808145694495
+- [오늘 증시]美 기술주 급등…마이크론 변수 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797549681695805276
+- 美AI주 급등에도 삼전닉스 프리마켓서 1% 상승…마이크론 7% 급락 (news1.kr) https://www.news1.kr/finance/market-exr/6391019
+- [기자수첩] 30조 ‘핵심 SOC 사업’ 이끈 박수현 지사, '국비 전쟁’을 ... (asiatime.co.kr) https://www.asiatime.co.kr/article/20261218500025
+- 김유진 은평구의원 "수색차량기지 이전 조속 추진해야" (lghellovision.net) http://news.lghellovision.net/news/articleView.html?idxno=566540
+- 서울시, 12월 대한민국 도시 브랜드평판 빅데이터 1위...부산·아산시 순 (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612180817467871d0a8833aad_23
+- 쿠바, 정전·생활고에 정신건강 진료 수요 늘지만 항우울제 생산 중단 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632389

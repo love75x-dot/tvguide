@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-18T08:08:31.657348+09:00",
+ "updated": "2026-12-18T08:33:40.112005+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 264,
+   "count": 260,
    "angles": [
     "추천",
     "주의"
    ],
    "items": [
+    {
+     "title": "두산건설-쌍용건설, 골프단 선수들과 김장 나눔 행사 개최...싱가포르 친...",
+     "link": "https://www.wsobi.com/news/articleView.html?idxno=400613",
+     "t": "2026-12-18T08:12:00+09:00",
+     "by": "wsobi.com"
+    },
     {
      "title": "전남광주 목포농협, ‘사랑의 김장 김치’로 온정 나눠",
      "link": "https://www.nongmin.com/article/20261216500553",
@@ -33,25 +39,31 @@
      "link": "http://www.gimhaenews.co.kr/news/articleView.html?idxno=54651",
      "t": "2026-12-17T23:14:00+09:00",
      "by": "gimhaenews.co.kr"
-    },
-    {
-     "title": "양승조 사장·신임 부서장, 김장 2000㎏ 나눔…취약계층 800여 가구 전달",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3785758",
-     "t": "2026-12-17T23:14:00+09:00",
-     "by": "gukjenews.com"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 106,
+   "count": 108,
    "angles": [
     "절약",
     "주의",
     "추천"
    ],
    "items": [
+    {
+     "title": "롯데하이마트, 히터부터 중문까지 할인…'겨울 난방 템' 총출동",
+     "link": "https://www.news1.kr/industry/distribution/6391037",
+     "t": "2026-12-18T08:26:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "롯데하이마트, 난방 가전 할인전…중문·욕실 환풍기까지 상품 확대",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=332078",
+     "t": "2026-12-18T08:20:00+09:00",
+     "by": "thepublic.kr"
+    },
     {
      "title": "“따뜻한 겨울 돕는 히트펌프…화석연료 대체 난방 효자 기대”[쿠키인터...",
      "link": "https://www.kukinews.com/article/view/kuk202612180002?mtm_campaign=naver",
@@ -69,18 +81,6 @@
      "link": "http://www.popcornnews.net/news/articleView.html?idxno=144583",
      "t": "2026-12-18T06:00:00+09:00",
      "by": "popcornnews.net"
-    },
-    {
-     "title": "롯데하이마트, 난방 가전부터 중문·욕실 환풍기까지 겨울맞이 할인",
-     "link": "https://view.asiae.co.kr/article/2026121722072991901",
-     "t": "2026-12-18T06:00:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "롯데하이마트 난방 가전·중문 겨울 아이템 특가전",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087484",
-     "t": "2026-12-18T06:00:00+09:00",
-     "by": "newsclaim.co.kr"
     }
    ]
   },
@@ -241,9 +241,15 @@
   {
    "name": "인테리어",
    "kind": "인테리어·가구",
-   "count": 6,
+   "count": 7,
    "angles": [],
    "items": [
+    {
+     "title": "구해줘! 홈즈, 서울 구옥 반전 인테리어 공개",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303624",
+     "t": "2026-12-18T08:16:00+09:00",
+     "by": "topstarnews.net"
+    },
     {
      "title": "최신 인테리어 트렌드 를 찾아서",
      "link": "https://www.yna.co.kr/view/PYH20261217136800013?input=1196m",
@@ -267,12 +273,87 @@
      "link": "https://www.metroseoul.co.kr/article/20261216500238",
      "t": "2026-12-16T10:58:00+09:00",
      "by": "metroseoul.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "할인",
+   "kind": "생활비·절약",
+   "count": 7,
+   "angles": [
+    "절약",
+    "추천"
+   ],
+   "items": [
+    {
+     "title": "롯데하이마트, 히터부터 중문까지 할인…'겨울 난방 템' 총출동",
+     "link": "https://www.news1.kr/industry/distribution/6391037",
+     "t": "2026-12-18T08:26:00+09:00",
+     "by": "news1.kr"
     },
     {
-     "title": "내년 인테리어 업계 격전지는 ‘재건축ㆍ리모델링’",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141347479160185",
-     "t": "2026-12-16T06:22:00+09:00",
-     "by": "dnews.co.kr"
+     "title": "[비즈톡톡] 대용량·균일가·재고 할인… 불황에 몸집 키우는 ‘가성비...",
+     "link": "https://biz.chosun.com/distribution/channel/2026/12/18/NH6RYNWSQVHWRLIXMYMW3EJFVU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-18T06:01:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "롯데하이마트, 난방 가전부터 중문·욕실 환풍기까지 겨울맞이 할인",
+     "link": "https://view.asiae.co.kr/article/2026121722072991901",
+     "t": "2026-12-18T06:00:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "[유통갤러리] 롯데홈쇼핑, 연말 결산 특집전…최대 50% 할인 外",
+     "link": "https://theviewers.co.kr/View.aspx?No=4362355",
+     "t": "2026-12-17T09:02:00+09:00",
+     "by": "theviewers.co.kr"
+    },
+    {
+     "title": "크린랩, 공식몰서 연말 빅세일…생활 용품 최대 70% 할인",
+     "link": "https://www.etnews.com/20261216000198",
+     "t": "2026-12-16T12:21:00+09:00",
+     "by": "etnews.com"
+    }
+   ]
+  },
+  {
+   "name": "세제",
+   "kind": "청소·세탁",
+   "count": 6,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "“기름 튀었네…” 앞치마 얼룩은 액체 세제로 먼저 손질",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=424647",
+     "t": "2026-12-18T08:24:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
+     "title": "\"강아지 방석·이불 빨래, 이렇게 하세요\"…세제 선택부터 세탁 주기까...",
+     "link": "https://www.ajunews.com/view/20261217172247301",
+     "t": "2026-12-18T03:00:00+09:00",
+     "by": "ajunews.com"
+    },
+    {
+     "title": "'아기 세제는 없다' 민감한 아이 피부 세탁 세제 속 보존제, 합성성분부...",
+     "link": "https://www.imwood.co.kr/news/articleView.html?idxno=42746",
+     "t": "2026-12-17T13:16:00+09:00",
+     "by": "imwood.co.kr"
+    },
+    {
+     "title": "[위키 꿀팁 ] '클리어파일' 모서리를 잘라 보세요…리필 세제를 쏟는 일이...",
+     "link": "https://www.wikitree.co.kr/articles/1183569",
+     "t": "2026-12-16T00:42:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[초점] 원가 뛰어도 값은 그대로…하이트진로, 세제 개편 앞두고 소주 ...",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514165",
+     "t": "2026-12-15T15:02:00+09:00",
+     "by": "pinpointnews.co.kr"
     }
    ]
   },
@@ -313,46 +394,6 @@
      "link": "https://www.geconomy.co.kr/news/article.html?no=326968",
      "t": "2026-12-15T23:30:00+09:00",
      "by": "geconomy.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "할인",
-   "kind": "생활비·절약",
-   "count": 6,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "[비즈톡톡] 대용량·균일가·재고 할인… 불황에 몸집 키우는 ‘가성비...",
-     "link": "https://biz.chosun.com/distribution/channel/2026/12/18/NH6RYNWSQVHWRLIXMYMW3EJFVU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-18T06:01:00+09:00",
-     "by": "biz.chosun.com"
-    },
-    {
-     "title": "롯데하이마트, 난방 가전부터 중문·욕실 환풍기까지 겨울맞이 할인",
-     "link": "https://view.asiae.co.kr/article/2026121722072991901",
-     "t": "2026-12-18T06:00:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "[유통갤러리] 롯데홈쇼핑, 연말 결산 특집전…최대 50% 할인 外",
-     "link": "https://theviewers.co.kr/View.aspx?No=4362355",
-     "t": "2026-12-17T09:02:00+09:00",
-     "by": "theviewers.co.kr"
-    },
-    {
-     "title": "크린랩, 공식몰서 연말 빅세일…생활 용품 최대 70% 할인",
-     "link": "https://www.etnews.com/20261216000198",
-     "t": "2026-12-16T12:21:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "크린랩, 공식몰서 연말 할인 행사… 주방 ·생활 용품 150여 종 최대 70% 할...",
-     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134176",
-     "t": "2026-12-16T09:34:00+09:00",
-     "by": "dailysmart.co.kr"
     }
    ]
   },
@@ -429,46 +470,6 @@
      "link": "https://www.mk.co.kr/article/12234695",
      "t": "2026-12-15T15:44:00+09:00",
      "by": "mk.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "세제",
-   "kind": "청소·세탁",
-   "count": 5,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "\"강아지 방석·이불 빨래, 이렇게 하세요\"…세제 선택부터 세탁 주기까...",
-     "link": "https://www.ajunews.com/view/20261217172247301",
-     "t": "2026-12-18T03:00:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "'아기 세제는 없다' 민감한 아이 피부 세탁 세제 속 보존제, 합성성분부...",
-     "link": "https://www.imwood.co.kr/news/articleView.html?idxno=42746",
-     "t": "2026-12-17T13:16:00+09:00",
-     "by": "imwood.co.kr"
-    },
-    {
-     "title": "[위키 꿀팁 ] '클리어파일' 모서리를 잘라 보세요…리필 세제를 쏟는 일이...",
-     "link": "https://www.wikitree.co.kr/articles/1183569",
-     "t": "2026-12-16T00:42:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[초점] 원가 뛰어도 값은 그대로…하이트진로, 세제 개편 앞두고 소주 ...",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514165",
-     "t": "2026-12-15T15:02:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "굴 껍데기로 과일 세척제 만든 자연그램… 주방 세제 거쳐 무소금 해초김...",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724384",
-     "t": "2026-12-15T13:22:00+09:00",
-     "by": "newsfreezone.co.kr"
     }
    ]
   },
@@ -620,6 +621,34 @@
    ]
   },
   {
+   "name": "얼룩",
+   "kind": "청소·세탁",
+   "count": 3,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "“기름 튀었네…” 앞치마 얼룩은 액체 세제로 먼저 손질",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=424647",
+     "t": "2026-12-18T08:24:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
+     "title": "[위키 꿀팁 ] '수건' 한 장을 얼룩에 눌러 보세요…문질러 번지는 일이 줄...",
+     "link": "https://www.wikitree.co.kr/articles/1183871",
+     "t": "2026-12-16T20:40:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "살림시대, 섬유 얼룩 관리 제품 '얼룩싹 폼브러쉬' 출시…살균·탈취·케...",
+     "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32790",
+     "t": "2026-12-15T15:52:00+09:00",
+     "by": "thebilliards.kr"
+    }
+   ]
+  },
+  {
    "name": "에너지바우처",
    "kind": "생활비·절약",
    "count": 3,
@@ -726,28 +755,6 @@
      "link": "https://view.asiae.co.kr/article/2026121608230503183",
      "t": "2026-12-16T08:32:00+09:00",
      "by": "view.asiae.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "얼룩",
-   "kind": "청소·세탁",
-   "count": 2,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "[위키 꿀팁 ] '수건' 한 장을 얼룩에 눌러 보세요…문질러 번지는 일이 줄...",
-     "link": "https://www.wikitree.co.kr/articles/1183871",
-     "t": "2026-12-16T20:40:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "살림시대, 섬유 얼룩 관리 제품 '얼룩싹 폼브러쉬' 출시…살균·탈취·케...",
-     "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32790",
-     "t": "2026-12-15T15:52:00+09:00",
-     "by": "thebilliards.kr"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:10:54.242405+09:00",
+ "updated": "2026-12-17T20:08:36.635101+09:00",
  "hot": [
   {
    "name": "싼타페",
@@ -21,7 +21,7 @@
   },
   {
    "name": "셀토스",
-   "count": 16,
+   "count": 14,
    "prev": 3,
    "rise": 10,
    "moto": false,
@@ -39,7 +39,7 @@
   },
   {
    "name": "G80",
-   "count": 4,
+   "count": 3,
    "prev": 0,
    "rise": 0,
    "moto": false,
@@ -104,19 +104,19 @@
    "moto": false
   },
   {
-   "name": "G80",
-   "status": "out",
-   "date": "2026-12-17",
-   "title": "제네시스, 첫 하이브리드 세단 ‘G80’ 출시 …한 번 주유 1029㎞ 주행",
-   "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160293621704233",
-   "moto": false
-  },
-  {
    "name": "셀토스",
    "status": "out",
    "date": "2026-12-17",
    "title": "기아 디 올 뉴 셀토스, '2027 인도 올해의 차'… 출시 후 12만5천대 판매",
    "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637129",
+   "moto": false
+  },
+  {
+   "name": "G80",
+   "status": "out",
+   "date": "2026-12-17",
+   "title": "제네시스, 첫 하이브리드 세단 ‘G80’ 출시 …한 번 주유 1029㎞ 주행",
+   "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160293621704233",
    "moto": false
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:10:54.242405+09:00",
+ "updated": "2026-12-17T20:08:36.635101+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -89,7 +89,7 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 28,
+   "count": 27,
    "angles": [
     "부작용",
     "먹는 법",
@@ -125,6 +125,49 @@
      "link": "https://dailymedi.com/news/news_view.php?wr_id=943764",
      "t": "2026-12-17T06:54:00+09:00",
      "by": "dailymedi.com"
+    }
+   ]
+  },
+  {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 18,
+   "angles": [
+    "부작용",
+    "에 좋은",
+    "효능",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "\"칫솔질 어떻게 하고 계세요?\"… 치아에 '이것' 있는 사람, 치매 위험 높...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71431",
+     "t": "2026-12-17T20:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "치매·파킨슨병 환자 직접 사망 원인 1위는 폐렴 등 호흡기 질환",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632118",
+     "t": "2026-12-17T18:26:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "매일 먹는 음식이 치매를 부른다?…뇌 건강 위협하는 식단",
+     "link": "https://kormedi.com/?p=2925676",
+     "t": "2026-12-17T16:01:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "캐나다 사망자 6명 중 1명 신경계 질환으로 숨져…치매 사망 최다",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632287",
+     "t": "2026-12-17T14:58:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "\"여보 '목 둘레' 좀 재봐\"…치매 위험 알 수 있다, 어떻게?",
+     "link": "http://www.inews24.com/view/2038298",
+     "t": "2026-12-16T21:22:00+09:00",
+     "by": "inews24.com"
     }
    ]
   },
@@ -211,49 +254,6 @@
    ]
   },
   {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 17,
-   "angles": [
-    "부작용",
-    "에 좋은",
-    "효능",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "치매·파킨슨병 환자 직접 사망 원인 1위는 폐렴 등 호흡기 질환",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632118",
-     "t": "2026-12-17T18:26:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "매일 먹는 음식이 치매를 부른다?…뇌 건강 위협하는 식단",
-     "link": "https://kormedi.com/?p=2925676",
-     "t": "2026-12-17T16:01:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "캐나다 사망자 6명 중 1명 신경계 질환으로 숨져…치매 사망 최다",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632287",
-     "t": "2026-12-17T14:58:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "\"여보 '목 둘레' 좀 재봐\"…치매 위험 알 수 있다, 어떻게?",
-     "link": "http://www.inews24.com/view/2038298",
-     "t": "2026-12-16T21:22:00+09:00",
-     "by": "inews24.com"
-    },
-    {
-     "title": "만성 질환 부터 치매 예방 까지…성북구 동선보건지소 '건강 강좌' 성료",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784321",
-     "t": "2026-12-16T19:40:00+09:00",
-     "by": "gukjenews.com"
-    }
-   ]
-  },
-  {
    "name": "감기",
    "kind": "질환·증상",
    "count": 13,
@@ -295,46 +295,6 @@
    ]
   },
   {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 13,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "연골세포의 단백질 분해 기능 되살리자 생쥐 골관절염 진행 완화",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632170",
-     "t": "2026-12-17T18:00:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "나이 들면서 뇌 기능 떨어지는 이유…단백질 생산 과정서 단서 발견",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632220",
-     "t": "2026-12-17T15:52:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "체중 관리 중 우유 한 잔...칼슘·단백질 섭취 량 늘어 해외 연구 결과 주...",
-     "link": "https://www.etnews.com/20261217000420",
-     "t": "2026-12-17T15:50:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "JW중외제약, 우주 미세중력 단백질 구조정보 활용 AI 신약개발 추진",
-     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3173260",
-     "t": "2026-12-17T12:02:00+09:00",
-     "by": "ttlnews.com"
-    },
-    {
-     "title": "단백질 과다 섭취, 오히려 노화 촉진할까",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612170174",
-     "t": "2026-12-17T10:18:00+09:00",
-     "by": "bntnews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "다이어트",
    "kind": "운동·생활",
    "count": 12,
@@ -371,6 +331,46 @@
      "link": "https://www.hankyung.com/article/202612175540i",
      "t": "2026-12-17T10:07:00+09:00",
      "by": "hankyung.com"
+    }
+   ]
+  },
+  {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 12,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "연골세포의 단백질 분해 기능 되살리자 생쥐 골관절염 진행 완화",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632170",
+     "t": "2026-12-17T18:00:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "나이 들면서 뇌 기능 떨어지는 이유…단백질 생산 과정서 단서 발견",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632220",
+     "t": "2026-12-17T15:52:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "체중 관리 중 우유 한 잔...칼슘·단백질 섭취 량 늘어 해외 연구 결과 주...",
+     "link": "https://www.etnews.com/20261217000420",
+     "t": "2026-12-17T15:50:00+09:00",
+     "by": "etnews.com"
+    },
+    {
+     "title": "JW중외제약, 우주 미세중력 단백질 구조정보 활용 AI 신약개발 추진",
+     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3173260",
+     "t": "2026-12-17T12:02:00+09:00",
+     "by": "ttlnews.com"
+    },
+    {
+     "title": "단백질 과다 섭취, 오히려 노화 촉진할까",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612170174",
+     "t": "2026-12-17T10:18:00+09:00",
+     "by": "bntnews.co.kr"
     }
    ]
   },
@@ -981,6 +981,34 @@
    ]
   },
   {
+   "name": "결핵",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "제약사 외면한 결핵 치료, 캐나다 대학 발견 토양 항생제가 연 새 길",
+     "link": "https://www.g-enews.com/view.php?ud=202612171926481713fda4f5ab74_1",
+     "t": "2026-12-17T20:02:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "오픈AI 재단, 결핵 백신 개발·신생아 사망 예방 에 2억 달러 지원",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632084",
+     "t": "2026-12-17T08:50:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "포천시보건소, 겨울철 결핵 예방 위해 정기검진과 생활수칙 실천 당부",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2031263",
+     "t": "2026-12-15T14:10:00+09:00",
+     "by": "m-i.kr"
+    }
+   ]
+  },
+  {
    "name": "고구마",
    "kind": "식품·제철",
    "count": 3,
@@ -1089,35 +1117,6 @@
      "link": "https://www.mk.co.kr/article/12235680",
      "t": "2026-12-16T16:09:00+09:00",
      "by": "mk.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "폐렴",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "치매·파킨슨병 환자 직접 사망 원인 1위는 폐렴 등 호흡기 질환",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632118",
-     "t": "2026-12-17T18:26:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "독감 유행에 커지는 2차 폐렴 위험…50세 이상 폐렴구균 예방 중요",
-     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/17/20261217500282?wlog_tag3=naver",
-     "t": "2026-12-17T16:26:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "\"열흘 지나면 감기 가 비염 된다\"⋯'이곳' 건강 지키면 폐렴·독감 걱정 ...",
-     "link": "http://www.inews24.com/view/2037564",
-     "t": "2026-12-15T14:30:00+09:00",
-     "by": "inews24.com"
     }
    ]
   }

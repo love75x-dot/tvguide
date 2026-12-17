@@ -1,7 +1,8 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-17 19:10 (한국 시간)
+갱신: 2026-12-17 20:08 (한국 시간)
 ## 지금 뜨는 요리
 - **꽃게탕** (오늘N)
+- **낙지칼국수** (생생정보)
 - **매운탕** (6시 내고향)
 - **달걀볶음** (6시 내고향)
 
@@ -21,4 +22,5 @@
 - 전인화, ♥유동근 사로잡은 집밥 공개 "외식 안 해…시어머니 레시피 받... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025402
 - 편스토랑 전인화, 시어머니 레시피 공개 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16302023
 - 오늘N 맛집 소개, 간장게장·양념게장·꽃게탕 '꽃게 삼총사'…주요 특... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=636420
+- ' 생생정보 ' 화성 가볼 만한 곳, 딸기농장·낙지칼국수·전곡항 요트 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=571318
 - ' 오늘N ' 강화도 간장게장·양념게장·꽃게탕 맛집 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16301314

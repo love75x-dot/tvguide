@@ -1,30 +1,40 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-17 19:10 (한국 시간)
+갱신: 2026-12-17 20:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
-- [속보] 이혜영, '40억 빚 대위변제' 2차 입장…"이상민 노력 폄하 NO,... (기사 13건) https://news.nate.com/view/20261216n35309
+- [속보] 이혜영, '40억 빚 대위변제' 2차 입장…"이상민 노력 폄하 NO,... (기사 17건) https://news.nate.com/view/20261216n35309
 - MC몽, 47세에 깜짝 결혼 발표…얼굴 가린 예비신부 공개 "힘든 시기 ... (기사 10건) https://news.nate.com/view/20261216n33654
-- 황재균, 지연과 이혼 언급에 숙연 "연예인 사로 잡았던 입담" ('라스') (기사 3건) https://news.nate.com/view/20261216n36862
 - 이하늬, 둘째 임신 중 '천천히 강렬하게' 촬영…"아역 배우에 육아 상담" (기사 3건) https://news.nate.com/view/20261216n30059
 - '징역 13년' 전청조, 남현희 두고 의미심장 발언…"몰랐을까 의혹 던질 수 ... (기사 6건) https://news.nate.com/view/20261217n00283
-- 하정우♥차정원 결혼식 또 뚫렸다…아이 안은 하정우, 아빠 미리보기 "더없... (기사 5건) https://news.nate.com/view/20261216n13221
 - 브아걸 미료, 엘리베이터도 없는 원룸 거주…"한사람당 7평이면 족해" (가... (기사 2건) https://news.nate.com/view/20261216n34757
 - '전진♥' 류이서, 16년 청춘 바친 아시아나 사라진다…"생각만 해도 눈물" (기사 5건) https://news.nate.com/view/20261217n01378
 - [단독]박보검, 수지와 재회…'나나와 나' 주인공 (기사 1건) https://news.nate.com/view/20261217n03076
-- '62세' 여에스더, 보정 없는 수영복 몸매가 이 정도…여배우라 해도 믿을 ... (기사 2건) https://news.nate.com/view/20261217n02127
-- 34기 옥순이라고? 성형 전 사진 공개하자 오히려 반응 폭주→"매부리코... (기사 1건) https://news.nate.com/view/20261217n04182
 - 이광수♥이선빈, 지예은 결혼식서 '껌딱지' 포착…장수커플 애정 과시 (기사 3건) https://news.nate.com/view/20261217n07680
 - [공식] 이하늘X정재용, 김창열 빼고 'DOC'로 새출발…오늘(17일) 신... (기사 2건) https://news.nate.com/view/20261217n06551
 - 전인화, 아들 이렇게 잘생겼어?…장혁 닮은 외모 '깜짝' (편스토랑) (기사 1건) https://news.nate.com/view/20261217n10681
 - "코에 실리콘 보여"…29기 옥순, 계속되는 성형 의심에 억울 "해명할 의무 ... (기사 1건) https://news.nate.com/view/20261217n08419
-- '하트시그널2' 김현우, 향수 추천 요청에 "나보다 돈 있냐" 발언 도마위 (기사 5건) https://news.nate.com/view/20261217n15189
+- '하트시그널2' 김현우, 향수 추천 요청에 "나보다 돈 있냐" 발언 도마위 (기사 6건) https://news.nate.com/view/20261217n15189
 - [단독] 김우석·강나언, 공개 연애 2년 만에 결별 (기사 6건) https://news.nate.com/view/20261217n16419
 - 강호동, 조혜련 母 칠순에 1020만원 냈지만…10만원 3장 내려다 실수 "돌려... (기사 2건) https://news.nate.com/view/20261217n16842
-- 이승기, 11년 전 열애까지 굳이…배려 없었던 무편집 영상 [엑's 이슈... (기사 1건) https://news.nate.com/view/20261217n14651
 - "수십명 기다리게 하고 자기 일 봐" 박근형, 스타병 걸린 후배 만행 폭... (기사 1건) https://news.nate.com/view/20261217n20591
+- 송혜교, '담배·욕설' 논란에도 화제성 1위…장나라 제쳤다 (기사 1건) https://news.nate.com/view/20261217n20142
+- [속보] '또 사기 혐의' 장윤정 母, 항소심도 징역형 (기사 1건) https://news.nate.com/view/20261217n22637
+- '故 최진실 딸' 최준희, 성매매 알선이라니…계정 두 번 날아가고 DM... (기사 2건) https://news.nate.com/view/20261217n26675
+- 한승연, 10년간 만성두드러기 투병 고백 "자다가 깨 울어, 24시간 내내... (기사 1건) https://news.nate.com/view/20261217n28081
+- 샤넬백 들고…김고은, 공효진과 데이트 사진 풀었다 [★해시태그] (기사 1건) https://news.nate.com/view/20261217n19525
 
 ## 최근 연예 기사
+- '14년 열애 마침표' 최수영, 과감한 슬립 드레스로 시선 싹쓸이 (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE00VFFoXzdVVnc4QTRUekYwVkI5ZXlfN3p6eWlqZGZqWWduX3lxZlczRWJaUGE5Y3NXN3NRbUZ2bklXQjl4aGdMNUR2bjlsTnlxLWNNVA?oc=5
+- 김형묵, 드라마스페셜 2026 ‘사운드:트랙-실록’ 목숨을 걸고 역사를 지켜낸 손홍록의 활약! (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEbHc5RkVpVk9JM3QyOVZ5RVVFbFltcE9Mb3FjVi1SV0JNSi1YR0I4blByMXlhaUhjVXVURmstMlNSMFAwVXpKUV9lWVo3dFNBZVRlUFFhLWw1dTZJQXfSAWNBVV95cUxOOGV0UzA5X3Q0MWRzR2M2dEk2OHBaS3BRSzM5Y3ZpQy15SkM3M1h5UUxYU2Q5OFN4b3JvZlgxdmlGMjVkNlktYVRGdGk0Y1F3QVNoZ0NCSENSakdTN09GeU45N3c?oc=5
+- [이상길의 드라마읽기]푸른길 - 2002년 한일월드컵, 그후.. (울산제일일보) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZTjNTRWxIYkVyYnNLbzJMdWdfRUNfdjlLYWlHM0FuZUVSREY5QWhBaEMySE5EOWdoVS1zT09QSTlnRkU5N3FJRkRMN0VlaFRaNG1LbmE1MlZ1MEYwV1hQVS1XeThLUQ?oc=5
+- 소지섭·김지원에 장나라·임지연까지…역대급 대진표 짠 SBS 연기대상 (뉴스버즈) https://news.google.com/rss/articles/CBMibEFVX3lxTFA4N0hDSS03bDhrbEdSYm8tU2tNU2FDZGxzTW5mZENvNjBFbmlYaTdGNll2VlRZT1A5TndZaGlobjV5UXdpUnZhai01UjVsdE9reG9laDZPUlRacXM1MGNyNVctR3ktWEk2TU0zVQ?oc=5
+- 전인화, 장혁 닮은꼴 아들 유지상 방송 최초 공개 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE1KWTd1aDk5cjNqVEVMUmE0bVI2c3Y5UFQ5MjBfNmVwVFJQVUJuWFE4X00waFB0NkpvYnhTTWdVMUFCQ3ZPdmdPWjJ2WnVkZWlvV2l2cTBDbm54UjVaNmROQmZ4dHkxNFozWnBCWFpB?oc=5
+- 아시아나 38년 마감·대한항공 출범…김혜수 '짝' 승무원 시절 재조명 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kbW81UFpfV0x2LW9kZC1uQWdGWGdKYUZubDdNdFBXSGhOMWsyWFFMb2VTMGdfQWxPdmgxVHBuWWhzd1NJNmNqU2tBdkxBWUpidDVaMENPU0dxNmJMR0k0UdIBeEFVX3lxTE80ampKVFdiaDhuN1RRdnI3SWp3dWFkbEVzSGN1c0FGYWRmTDRVVGdETWx3Q1VTM015RXBvbWlURU9xdGNCb1pqN1FiZ1N0dUNjdUFoeXNYUDdLWGNtaXJUQUk3WnJyeE1Cc2ozQjJKQjFxeXYwVGNSMw?oc=5
+- “김밥 먹고 드라마 찍고” 이혜영, ‘40억’ 공방에 17년 전 드레스룸까지 (매일경제) https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JYXJGdU9vR2J3NUtvUm5qdTY3U29EUDY2MkVGeHdianVSaDRJUUtYUFRPUUJQQkJhNmpMREpFbGlYT1pZODhvaDlqblBWV01od2hreW52UQ?oc=5
+- [포토] 최수영, 심사위원 특별상 수상 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBJUkIyMzl3MGV4d1BCa3Y4LXBKZjFtZzE5ZDBwWWJPZUtDRGczUi0tb1pJTTJZV1huR1JjeTVRalAwd054Mml4SnlCQzdjU2VlY0lsU1RDRmg4NmtwTDhaQXBoa0hMdmF2QjJMRTFuLWM4WVk5?oc=5
 - 지역사회 치매환자 2명 중 1명 홀로 산다…복지부, 돌봄 해법 드라마에 담아 (www.cctoday.co.kr) https://news.google.com/rss/articles/CBMibkFVX3lxTE1BUUE4YUlqRFVwOGZEMWkyOXdHb1hTOWlmUU5VMFRGalJZWUZaN08zTmRpb3BOSU1Od0NGY2VuZjNqX1gyMk5WNU54djFneTE0V3psNTBrUFVrdVlKd1EtOS1PeFJQd2NsMl83RW93?oc=5
+- [포토] 한지은, 귀여운 단발 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBMblJUQWI0X2FNWldLZFFLSkszZnIxaDFuN2F3LUFBVUFXNjRSRXB1WXBWbjliSkVNYXpQMmtCSEtTUWNuVThQUXBrNHI0TDFvNjZRMVV4ZENuV09BNURXNmp1U09wVS1VTE9pYjhQSTlZNllw?oc=5
 - 드라마 ‘해리 포터’ 크리스마스 첫 공개! 흥미로운 뒷이야기 (Marie Claire Korea) https://news.google.com/rss/articles/CBMibEFVX3lxTE9QNHhkUHJ2QUczN0dLTmV6Ukw1ZnVWUUFDUFRKWWpoRUY4MzV4VTRCS2VGUDMyYmh5U051am1vMjduakttUWFDcDVQWHJ3cENLeFpObGpjSkxHdkxXUG5LMU1odVl0Tm9mU293LQ?oc=5
+- AI 드라마 만드는 법 1: 첫 35초 (브런치) https://news.google.com/rss/articles/CBMiSkFVX3lxTFBMNmdISmk1dkFYSnVsQThtdHlqUDJ2VGJ0UUJvbllXUEJWUW5nU054SGVSZDB4cENlZWNRYUUzWXNYcmk3dVdxMS13?oc=5
 - [포토] 강예서, 케플러 출신 배우 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBVai1weVRpc2lDSmlXOTIyTUhIRm4yWTFHYWNqd2F1RXZxRnQzV1NSTkZ1elhWRzRxbTltRnVDTjNGZlR5SGYxTFl1dmdJVGZqcXdMbEVWYWRjeThiQWtzekVDcjJVbVRwUDVUVmJZeGxYNndt?oc=5
 - [포토] 박성훈, 드라마부문 최고 연기상 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE1CODFnTnI5Mktvbjk5eXFQN1R6cklGZF9wcUE2bkJ5UE5lN3Z4QkxtcGY1TkxFdFR3clBlOTBNVE94cGw2dXQtbWx2ZnZMdkRSTWlsSDlNcE9qREtwTzByUE5OcVRsenowWHBpQXNwekJ5VVZB?oc=5
 - [포토] 박하선, 나눔 봉사대상 수상 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5SOHd0YngwQVVXUzRlSVVwQ3FBVFlVYnFKM0JFUzgzSWlGUVI5NmxXNVB5RFFqUGJSX2NCZEoyYU1JazdUUFFZWm5CM1ZvbnU0dkdRbEc1NDRmSVI3a3BEbHFzaFpLdUVDN1dCbVJSb091YVVP?oc=5
@@ -38,18 +48,8 @@
 - 드라마 ‘참교육’ 현실로? 교육부, ‘교권보호 전담과’ 신설한다 (중앙일보) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wY1Y4ckhyVVRKVkVDZWh4eU1iXzRISm9WTWY1QktIZkNnQ0pPOWdtdzlwSWo0YkZ1c0VDMHJZdW5jbjRGZGdEZTFNdEkwS3ZWVF9kbnFn?oc=5
 - '하정우와 결혼' 차정원, 비공개 예식 비하인드 공개 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE93djhUdEFRbmhtbmNXRTZNQXJkX1pPVjNXMmxRZFU1amVhbW1CcjYxV1pVdXdjblZ3OHRTdDYxc3QzMFNnZFV3aXo3aTVVaDNOT1dJR0t5MU9OOEhsYzZxa0ZPUDQtcEtVeXUwZWM1dFJRUTJC?oc=5
 - KBS, 2026 드라마 극본 공모 수상작 발표…우수작 상금 최대 2천만 원 (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1mTHlNc1lXbzNueXVRT1dSbVRjYTlYVlkwd0tMV004cjFOV01kMThQTjFYQXdrYnhwb2FuN3JLOW5aZ0p1U2c2MjFicUhZTmFuNzVYVVF2MWxUb2RzRGNNYkY5QTV2al8zd0llX2Y3WjJuVEU?oc=5
-- 려운, 청춘 드라마 찢고 나온 만찢남 비주얼 [포토엔HD] (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IX0NJMEpfZkhXeDdYS2ZPUlp5YnlXb2NOM09VbEUyR2dyWVE0cHR3ZHVXdHA0SnlDNXZWTUFsMW5qalVnd3B5d1ExLWEzR3ZfM01uSGJBLWdRRXZfV29leXFZbGctY0dF?oc=5
+- 려운, 청춘 드라마 찢고 나온 만찢남 비주얼 [포토엔HD] (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE1kbjJ5VEhVTkNLSEoxaWNEZjJTc2FzSU5oOFZjM25sel9Qc1hQZExWazZzWHZRekdOY3JmZFBPSkFwNmF3Q3FlZ3NiNnlNOS1YS1gydHBFRWY5RmJhdTJrQzdsQ3JXS3ZIclp2S05ZNDc3RVN0eW1oV2JyYw?oc=5
 - '뜨거운 안녕'-'나인 투 식스' 엇갈린 희비…시청률→OTT 관심 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE5Wd0xuRWF5eHhmaXA2YXZwMDhETDhDcl9CQ2VNSURSLTVpQmJqM204ZU9CcDNaQUEwXzNHYnBBUVdiV2NFVGtVY1c2ek5nN3pINkN2aVVVaGw1TmtXR05ySWZEQU1Ic281YzgtemROcEdtUQ?oc=5
 - 치매환자 100만 시대, 절반 이상 '홀로'…복지부 숏드라마 공개 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnemVUdm5ZbHpnQWlEZmotSGp5U1lETlpqWHlfV2l3Y2FxclA5VjNGM0QwWUJoYklFVnA0SU9mY1VFakZoOEpIQ2N6MzREMllhcDVRYU1KYkpHMjFQbEJoWdIBeEFVX3lxTE9BRGw5M1FFdUJZTlJXMXdWY3laUTZDSTZKT3luT0Q0cVV6MFR5cl8wT3NfZ0ptWG0xTHlxN1dnSHNjbnlYNDBOLUFDMWNHbnR0WXM2cU1tRlAxbG12M0ZlTUw2b1hzSXhZek0zeWJoWTFNbjUxUVpuaQ?oc=5
 - '실종설' 래퍼 원, 6년 만에 SNS 활성화 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFB5bUFUaUV0dW5LV0Y1ZTI0UUo2U1kxSjR5TWY3Q0U1LVBqV1BIenI3ek9EX1NBclkwQjVzdEFRZWFuTHVDVXJrcGtWeGxrbk03TVdqSWg2TU5vY01BOFJqNnBFaUhaelBybzFULWxURWMteDZP?oc=5
 - 대전 엑스포 시민 광장서 꿈돌이 야외 스케이트장 운영 (대전시티저널) https://news.google.com/rss/articles/CBMiZkFVX3lxTE96MGFWU0htUTBPR1dWU1hpRVZOSF9hNjhKaVNTLUN5aVNMRmIxMTU1RENjdDdSRHdrMW1UZkh2SktFMmFSZmpKdWdBU2Vid0lhdXhuM2xlVDZVQWttZEc3aThFRWd1QQ?oc=5
-- 2027년 1월 15일(금) 밤 9시 50분, SBS '각성' 첫 방송 (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1WalFWTEw4b0VBc084aFdOTHV4a2Q3RWhDUEZHSUpKU3BfRXB1TDRpS2J5ckhrWlFOQzVrRno0djBCOHVHcDhuMFlMYWxfbVNpcFlYUUVCd1lwblB6OEdwMXFHemU0cmVvQW16TVoxRzgzMmM?oc=5
-- [공식]김우석♥강나언, 2년 열애 종지부…"좋은 동료로 남기로" (조선일보) https://news.google.com/rss/articles/CBMilAFBVV95cUxPWkM4THI2VURFOTRmWW1iendqbjU0Sl9rQU5TcnpwOGJxRDAzUWNUdjEtRkNWRlc3UU43V1V0U1owS1Z3b1V2QmF3Z1RGSW9mWVZJT05tV1hJMjV2NTViWEpza0F5MVJReUdzblRLR01CSnBfNWk5dUhCeEkzV2JOUXFwNV8zYk0wVUlDdEVCbTgySmly?oc=5
-- 하정우 결혼식 사진 공개...뜬금없는 '유부초밥' 충격 (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTFBUY3hDQXRyQmduNktNRVN2cU1jeUxJVWs2MjRkWTd2Q1dNYkFjbXVGSVFSQUVrVkIyT3lZUWJzblV1UWVqbkpfQ2Z6Zzlka3pZZ1hqMEN0elJta2FIVkpILXMtUzJiWW5CV3VaWVZ4aw?oc=5
-- KBS, 드라마 극본 공모 당선작 '무중력 지대' 등 8편 발표 (뉴시스) https://news.google.com/rss/articles/CBMieEFVX3lxTE9NbjN1M0RNdER2bm5XamVHSTk1ck5Bbm1pcVVrc0d1WFBJcEI5eGpYT0R5enFycXR6ajRNUTB1WlJNU1ByOEQ2ejZGUUhMVGxfQ2puck1uX0dFZXhBTENicDJvalNyUzV5WXBsdVh1LUlVUEpqa09ietIBeEFVX3lxTE9NbjN1M0RNdER2bm5XamVHSTk1ck5Bbm1pcVVrc0d1WFBJcEI5eGpYT0R5enFycXR6ajRNUTB1WlJNU1ByOEQ2ejZGUUhMVGxfQ2puck1uX0dFZXhBTENicDJvalNyUzV5WXBsdVh1LUlVUEpqa09ieg?oc=5
-- 박성훈 ‘드라마부문 최고 연기상, 수상해요’ [MK포토] (매일경제) https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OX1Z3YWFDTXloWFJscUo1bHJPZXd1M1ZGYlBsWkozeVBNUGxiN3B2dkhqcE1nQUt5cm1fMVNXQl9paG1JdzBuMHVkRGUxNmMwUEh2bnlHUQ?oc=5
-- 변우석 악플러 용서 없다 "끝까지 가능한 법적 조치" (스포탈코리아) https://news.google.com/rss/articles/CBMiggFBVV95cUxOdXlfX3NWdm9PN2FQbnNfUjVjcU5yZWY1Q00wLVoyMmZTckRLekY2a0tQTV9mOHBUa0QxWjdJY1VDT0lkUGdkWEdEelpZaWcxeUN0MUNGSW5lRC0xRnBSemZNSVBnckVZYjZxb1BHQTlrb3ZaVElFblo5OVZzd3p1bFZR?oc=5
-- KBS '2026 TV드라마 극본공모' 미니시리즈 우수작으로 '무중력 지대' (뉴스1) https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1bHNVNUtlSVk3Z0JLQ084ZnNpSTZ0QjUxU2JSOEdqY2JCUWdUcWNFcHNZaXRyZHRaUXZ4WVAtdm0wQzhPTlo4bHZmZjdESGFHVVB1TVlCMG1nRGlLR0VwTg?oc=5
-- [포토] 차주영, 서울국제영화대상 올해의 배우상 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5IakQ4WUFtZldhMUc5SWlIN294Y255WXMzekJyaE9oLXNNeW9yYnJpSGVIdGxvZFBMOTFPRnlaMmhHTEdFZ3JESWphU0w2WVFiQVd1WUtha2V0dVNkM1RlcnM1aGVVQW8zOGJJS29wOTV1Zzk3?oc=5
-- [포토] 수영, 하트 발사 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE91bmtVVDUwc2hzX3IwTkg1N0ZrelV3TTZ3QWMtbVg5N3RkZ29qMVBJdGNsbUtlQXI4amtXbUpSUmRqUk9nQm5OSVBkVUxiRmdiV1I2R0k4bGVyWjA?oc=5
-- 이광수 '예능감 살려서 브이'[엑's HD포토] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE12ODlkM3MzMVZIOHd4NXBCcTVMZXFUQWRmZE5Eb3czVGZoV1M5RjZ0QVNTX21ZcFJJTkFUam43MExrYkVOclhQdDV0VE1iV0E4aElNbA?oc=5

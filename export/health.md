@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-18 04:10 (한국 시간)
+갱신: 2026-12-18 04:40 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 40건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **독감** (질환·증상, 기사 29건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
@@ -18,6 +18,8 @@
 - **염증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 당뇨병 관리 의 숨은 변수 '스트레스'…운동·명상으로 다스려야 (jhealthmedia.joins.com) https://jhealthmedia.joins.com/news/articleView.html?idxno=34317
+- 김 대신 ‘감태’로 김밥 말아 보세요… 풍미·건강 두 마리 토끼 잡습... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/17/2026121702552.html
 - “발레 아니고 바레”…손담비도 한다는 ‘우아한’ 근력 운동 (nongmin.com) https://www.nongmin.com/article/20261215500411
 - "남성암 1위 올라선 ‘전립선암’… 조기 발견 땐 5년 생존율 96.9%" [Week... (fnnews.com) https://www.fnnews.com/news/202612171814418436
 - 일동제약, 히드로퀴논 2% 함유 색소침착 치료제 '멜로덤크림' 선봬 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216814
@@ -46,5 +48,3 @@
 - 옥천군보건소, 주민 밀착형 심뇌혈관질환 예방 체계 구축으로 우수기관... (breaknews.com) http://www.breaknews.com/1261343
 - 제천시보건소, 지역 맞춤형 건강정책으로 충북 심뇌혈관 질환 예방 특별... (breaknews.com) http://www.breaknews.com/1261357
 - 서원대 제약공학과 연구팀, 슬로우 에이징 핵심 표적 천연물 기전 분석... (breaknews.com) http://www.breaknews.com/1261376
-- 음성군, 충북도 '26 심뇌혈관질환 예방 관리 사업 최우수 기관 선정…9년... (breaknews.com) http://www.breaknews.com/1261382
-- 연말 술자리 뒤 쌓이는 피로… 알코올이 '비타민 B군'까지 소모시킨다 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71586

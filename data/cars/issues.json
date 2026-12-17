@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-18T04:10:42.379810+09:00",
+ "updated": "2026-12-18T04:40:09.818662+09:00",
  "car": [
   {
    "name": "자율주행",
-   "count": 62,
+   "count": 61,
    "items": [
+    {
+     "title": "내년 전국에 자율주행 차 3000대 투입",
+     "link": "https://www.donga.com/news/Economy/article/all/20261217/135222208/2",
+     "t": "2026-12-18T04:33:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "광주에 자율주행 차 1000대 달린다…2027년 '운전석 없는 도시' 도전",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000094745",
@@ -28,12 +34,6 @@
      "link": "https://www.sedaily.com/article/20128184?ref=naver",
      "t": "2026-12-18T00:02:00+09:00",
      "by": "sedaily.com"
-    },
-    {
-     "title": "현대차·기아, 광주 자율주행 실증 민관협약 체결...실증차 200대 공급",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56114",
-     "t": "2026-12-17T22:28:00+09:00",
-     "by": "koreareport.co.kr"
     }
    ]
   },
@@ -147,7 +147,7 @@
   },
   {
    "name": "중국차",
-   "count": 19,
+   "count": 18,
    "items": [
     {
      "title": "[김대호 진단] 미국의 중국차 수입금지... 한국 자동차 이해득실?",
@@ -221,8 +221,14 @@
  "moto": [
   {
    "name": "배달 오토바",
-   "count": 15,
+   "count": 16,
    "items": [
+    {
+     "title": "강남 아파트, 배달 오토바이 막아 놓고 '피해자' 행세?... 경찰·배민에...",
+     "link": "https://www.hankookilbo.com/news/article/A2026121710470000258?did=NA",
+     "t": "2026-12-18T04:30:00+09:00",
+     "by": "hankookilbo.com"
+    },
     {
      "title": "배달 오토바이 막은 강남 아파트…'천룡인 방지법' 등장",
      "link": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612170127&t=NNv",
@@ -246,12 +252,6 @@
      "link": "https://www.sidae.com/article/2026121710455474841",
      "t": "2026-12-17T17:58:00+09:00",
      "by": "sidae.com"
-    },
-    {
-     "title": "\"배달 오토바이 출입금지\"…아파트 갈등에 서울시 나섰다",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612170133&t=NN",
-     "t": "2026-12-17T16:40:00+09:00",
-     "by": "wowtv.co.kr"
     }
    ]
   },

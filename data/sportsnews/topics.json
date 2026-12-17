@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:10:42.379810+09:00",
+ "updated": "2026-12-18T04:40:09.818662+09:00",
  "topics": [
   {
    "name": "K리그",
@@ -47,7 +47,7 @@
   {
    "name": "이강인",
    "kind": "축구",
-   "count": 61,
+   "count": 62,
    "angles": [
     "경기 결과",
     "이적·계약",
@@ -55,6 +55,12 @@
     "대표팀"
    ],
    "items": [
+    {
+     "title": "‘보석 같은 패스’ 이강인 , 아틀레티코 이적후 첫 멀티 도움",
+     "link": "https://www.donga.com/news/Sports/article/all/20261217/135222219/2",
+     "t": "2026-12-18T04:33:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "'4부리그에 충격 홈런' 이강인 큰일 났다!…ATM 1티어 기자, 공격진 대놓...",
      "link": "https://www.xportsnews.com/article/2229994",
@@ -78,12 +84,6 @@
      "link": "https://www.sportschosun.com/football/2026-12-18/202612180100106120008160",
      "t": "2026-12-18T01:25:00+09:00",
      "by": "sportschosun.com"
-    },
-    {
-     "title": "존재감 뽐낸 이강인 … 이적 후 첫 멀티 도움",
-     "link": "https://www.kmib.co.kr/article/20261217502040",
-     "t": "2026-12-18T01:14:00+09:00",
-     "by": "kmib.co.kr"
     }
    ]
   },
@@ -212,6 +212,46 @@
    ]
   },
   {
+   "name": "KLPGA",
+   "kind": "골프",
+   "count": 16,
+   "angles": [
+    "경기 결과"
+   ],
+   "items": [
+    {
+     "title": "유지나, KLPGA 타이완 모바일 오픈 2R 선두 질주 '우승 정조준'",
+     "link": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022895",
+     "t": "2026-12-18T04:30:00+09:00",
+     "by": "golfhankook.hankooki.com"
+    },
+    {
+     "title": "이예원, 김민솔, 서교림 등 12명 제19대 KLPGA 홍보모델 선정...박결, 9회...",
+     "link": "https://www.g-enews.com/view.php?ud=202612172011081250daecd3dad5_1",
+     "t": "2026-12-17T20:18:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "클럽대신 앞치마를 두른 KLPGA 선수들...빵을 굽고, 김장 김치로 전한 연...",
+     "link": "https://www.g-enews.com/view.php?ud=202612171833386665daecd3dad5_1",
+     "t": "2026-12-17T18:38:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "KLPGA 선수들, 연말 맞아 제빵·김장 봉사활동…온정 나눔",
+     "link": "https://www.news1.kr/sports/golf/6390750",
+     "t": "2026-12-17T17:39:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "골프채 대신 앞치마 두른 배소현-박혜준-이율린... KLPGA , 수원서 동계 ...",
+     "link": "https://www.starnewskorea.com/sports/2026/12/17/2026121716480712849",
+     "t": "2026-12-17T16:51:00+09:00",
+     "by": "starnewskorea.com"
+    }
+   ]
+  },
+  {
    "name": "페이커",
    "kind": "기타 종목",
    "count": 16,
@@ -248,46 +288,6 @@
      "link": "http://www.osen.co.kr/article/G1112924692",
      "t": "2026-12-17T19:12:00+09:00",
      "by": "osen.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "KLPGA",
-   "kind": "골프",
-   "count": 15,
-   "angles": [
-    "경기 결과"
-   ],
-   "items": [
-    {
-     "title": "이예원, 김민솔, 서교림 등 12명 제19대 KLPGA 홍보모델 선정...박결, 9회...",
-     "link": "https://www.g-enews.com/view.php?ud=202612172011081250daecd3dad5_1",
-     "t": "2026-12-17T20:18:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "클럽대신 앞치마를 두른 KLPGA 선수들...빵을 굽고, 김장 김치로 전한 연...",
-     "link": "https://www.g-enews.com/view.php?ud=202612171833386665daecd3dad5_1",
-     "t": "2026-12-17T18:38:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "KLPGA 선수들, 연말 맞아 제빵·김장 봉사활동…온정 나눔",
-     "link": "https://www.news1.kr/sports/golf/6390750",
-     "t": "2026-12-17T17:39:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "골프채 대신 앞치마 두른 배소현-박혜준-이율린... KLPGA , 수원서 동계 ...",
-     "link": "https://www.starnewskorea.com/sports/2026/12/17/2026121716480712849",
-     "t": "2026-12-17T16:51:00+09:00",
-     "by": "starnewskorea.com"
-    },
-    {
-     "title": "KLPGA 선수들, 연말 맞아 제빵·김장 동계 봉사활동",
-     "link": "https://www.seoul.co.kr/news/sport/golf/2026/12/17/20261217500237?wlog_tag3=naver",
-     "t": "2026-12-17T15:29:00+09:00",
-     "by": "seoul.co.kr"
     }
    ]
   },
@@ -496,6 +496,47 @@
    ]
   },
   {
+   "name": "이정후",
+   "kind": "야구",
+   "count": 11,
+   "angles": [
+    "경기 결과",
+    "이적·계약"
+   ],
+   "items": [
+    {
+     "title": "이정후 기록마저 넘었다… 김도영, KBO 역대 6년 차 연봉 재계약",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199352",
+     "t": "2026-12-18T04:26:00+09:00",
+     "by": "ggilbo.com"
+    },
+    {
+     "title": "손흥민, 해외파 스포츠 인물 관심도 9주 연속 1위… 이정후 2위",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895165",
+     "t": "2026-12-16T23:50:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
+    {
+     "title": "2022년 한화 캠프 찾은 류현진처럼?…이정후·김하성·김혜성·송성문, ...",
+     "link": "http://www.spochoo.com/news/articleView.html?idxno=133039",
+     "t": "2026-12-16T22:46:00+09:00",
+     "by": "spochoo.com"
+    },
+    {
+     "title": "\"야구 선수 될래요!\"…'슈돌' 한다감, 생후 50일 아들 이정후 콘셉트 기...",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16302641",
+     "t": "2026-12-16T21:44:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
+     "title": "美매체, 이정후 원색 비난 → \"장타력 없는 수준, 수비는 마이너스에 주...",
+     "link": "https://www.sportschosun.com/baseball/2026-12-16/202612160100098990007631",
+     "t": "2026-12-16T21:30:00+09:00",
+     "by": "sportschosun.com"
+    }
+   ]
+  },
+  {
    "name": "이현중",
    "kind": "농구",
    "count": 11,
@@ -532,44 +573,6 @@
      "link": "https://sports.khan.co.kr/article/202612171706003?pt=nv",
      "t": "2026-12-17T17:07:00+09:00",
      "by": "sports.khan.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "이정후",
-   "kind": "야구",
-   "count": 10,
-   "angles": [],
-   "items": [
-    {
-     "title": "손흥민, 해외파 스포츠 인물 관심도 9주 연속 1위… 이정후 2위",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895165",
-     "t": "2026-12-16T23:50:00+09:00",
-     "by": "hansbiz.co.kr"
-    },
-    {
-     "title": "2022년 한화 캠프 찾은 류현진처럼?…이정후·김하성·김혜성·송성문, ...",
-     "link": "http://www.spochoo.com/news/articleView.html?idxno=133039",
-     "t": "2026-12-16T22:46:00+09:00",
-     "by": "spochoo.com"
-    },
-    {
-     "title": "\"야구 선수 될래요!\"…'슈돌' 한다감, 생후 50일 아들 이정후 콘셉트 기...",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16302641",
-     "t": "2026-12-16T21:44:00+09:00",
-     "by": "topstarnews.net"
-    },
-    {
-     "title": "美매체, 이정후 원색 비난 → \"장타력 없는 수준, 수비는 마이너스에 주...",
-     "link": "https://www.sportschosun.com/baseball/2026-12-16/202612160100098990007631",
-     "t": "2026-12-16T21:30:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "\" 이정후 보며 태교\" 한다감, 아들 50일 촬영도 '야구'",
-     "link": "https://www.news1.kr/entertain/broadcast-tv/6389443",
-     "t": "2026-12-16T21:18:00+09:00",
-     "by": "news1.kr"
     }
    ]
   },
@@ -655,6 +658,47 @@
    ]
   },
   {
+   "name": "KBO",
+   "kind": "야구",
+   "count": 6,
+   "angles": [
+    "이적·계약",
+    "경기 결과"
+   ],
+   "items": [
+    {
+     "title": "이정후 기록마저 넘었다… 김도영, KBO 역대 6년 차 연봉 재계약",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199352",
+     "t": "2026-12-18T04:26:00+09:00",
+     "by": "ggilbo.com"
+    },
+    {
+     "title": "새끼손가락 장애 위험까지 감수한 정수빈, KBO 두산과 FA 협상 지연 장기...",
+     "link": "https://www.ftimes.kr/news/articleView.html?idxno=41725",
+     "t": "2026-12-17T22:18:00+09:00",
+     "by": "ftimes.kr"
+    },
+    {
+     "title": "양현종, KBO 통산 200승 앞두고…\"현역 최초 영구결번 되고 싶다\" ('라스...",
+     "link": "https://www.tvreport.co.kr/broadcast/article/1099255/",
+     "t": "2026-12-16T23:49:00+09:00",
+     "by": "tvreport.co.kr"
+    },
+    {
+     "title": "' FA 1000억 시대' 연 KBO 리그… 최저연봉은 찔끔",
+     "link": "https://www.fnnews.com/news/202612161821287031",
+     "t": "2026-12-16T18:22:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "'오피셜' 떴다! 그것도 ML 29승 투수가 먼저…KBO 아닌 日 오릭스행 \"결...",
+     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025490",
+     "t": "2026-12-16T17:11:00+09:00",
+     "by": "spotvnews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "피겨",
    "kind": "기타 종목",
    "count": 6,
@@ -688,46 +732,6 @@
      "title": "김연아도 못한 올림픽 피겨 2관왕…충격 은퇴 후 헤어스타일부터 바꾼 ...",
      "link": "https://mhnse.com/news/articleView.html?idxno=1737880",
      "t": "2026-12-15T21:18:00+09:00",
-     "by": "mhnse.com"
-    }
-   ]
-  },
-  {
-   "name": "KBO",
-   "kind": "야구",
-   "count": 5,
-   "angles": [
-    "이적·계약"
-   ],
-   "items": [
-    {
-     "title": "새끼손가락 장애 위험까지 감수한 정수빈, KBO 두산과 FA 협상 지연 장기...",
-     "link": "https://www.ftimes.kr/news/articleView.html?idxno=41725",
-     "t": "2026-12-17T22:18:00+09:00",
-     "by": "ftimes.kr"
-    },
-    {
-     "title": "양현종, KBO 통산 200승 앞두고…\"현역 최초 영구결번 되고 싶다\" ('라스...",
-     "link": "https://www.tvreport.co.kr/broadcast/article/1099255/",
-     "t": "2026-12-16T23:49:00+09:00",
-     "by": "tvreport.co.kr"
-    },
-    {
-     "title": "' FA 1000억 시대' 연 KBO 리그… 최저연봉은 찔끔",
-     "link": "https://www.fnnews.com/news/202612161821287031",
-     "t": "2026-12-16T18:22:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "'오피셜' 떴다! 그것도 ML 29승 투수가 먼저…KBO 아닌 日 오릭스행 \"결...",
-     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025490",
-     "t": "2026-12-16T17:11:00+09:00",
-     "by": "spotvnews.co.kr"
-    },
-    {
-     "title": "약물에 손 댄 'MLB 유망주 랭킹 1위', 한국 아닌 日 택했다… KBO 관심에도...",
-     "link": "https://mhnse.com/news/articleView.html?idxno=1737871",
-     "t": "2026-12-15T21:03:00+09:00",
      "by": "mhnse.com"
     }
    ]
@@ -843,6 +847,41 @@
    ]
   },
   {
+   "name": "김도영",
+   "kind": "야구",
+   "count": 4,
+   "angles": [
+    "이적·계약",
+    "경기 결과"
+   ],
+   "items": [
+    {
+     "title": "이정후 기록마저 넘었다… 김도영, KBO 역대 6년 차 연봉 재계약",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199352",
+     "t": "2026-12-18T04:26:00+09:00",
+     "by": "ggilbo.com"
+    },
+    {
+     "title": "\"MLB 포스팅 나설 것\" KIA 김도영 향후 진로 예상 日 매체…이정후 뛰어...",
+     "link": "https://www.mydaily.co.kr/page/view/2026121619500955818",
+     "t": "2026-12-16T19:53:00+09:00",
+     "by": "mydaily.co.kr"
+    },
+    {
+     "title": "'이럴 수가' 김도영 ML 도전, '무조건' 2028시즌 직후는 아니다…내년 프...",
+     "link": "https://www.xportsnews.com/article/2229553",
+     "t": "2026-12-16T17:41:00+09:00",
+     "by": "xportsnews.com"
+    },
+    {
+     "title": "KIA 김도영, 연봉 220% 수직 상승…6년 차 역대 최고 대우",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010005115",
+     "t": "2026-12-15T16:02:00+09:00",
+     "by": "asiatoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "박현경",
    "kind": "골프",
    "count": 4,
@@ -927,34 +966,6 @@
      "link": "https://www.mydaily.co.kr/page/view/2026121516414728300",
      "t": "2026-12-15T18:32:00+09:00",
      "by": "mydaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "김도영",
-   "kind": "야구",
-   "count": 3,
-   "angles": [
-    "이적·계약"
-   ],
-   "items": [
-    {
-     "title": "\"MLB 포스팅 나설 것\" KIA 김도영 향후 진로 예상 日 매체…이정후 뛰어...",
-     "link": "https://www.mydaily.co.kr/page/view/2026121619500955818",
-     "t": "2026-12-16T19:53:00+09:00",
-     "by": "mydaily.co.kr"
-    },
-    {
-     "title": "'이럴 수가' 김도영 ML 도전, '무조건' 2028시즌 직후는 아니다…내년 프...",
-     "link": "https://www.xportsnews.com/article/2229553",
-     "t": "2026-12-16T17:41:00+09:00",
-     "by": "xportsnews.com"
-    },
-    {
-     "title": "KIA 김도영, 연봉 220% 수직 상승…6년 차 역대 최고 대우",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010005115",
-     "t": "2026-12-15T16:02:00+09:00",
-     "by": "asiatoday.co.kr"
     }
    ]
   },

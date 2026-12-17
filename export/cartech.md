@@ -1,30 +1,30 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-18 06:08 (한국 시간)
+갱신: 2026-12-18 07:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **자율주행** (언론사 59곳)
-   - 2027년 자율주행 차 3000대 달린다 https://www.segye.com/newsView/20261217516304?OutUrl=naver
-   - 내년 전국에 자율주행 차 3000대 투입 https://www.donga.com/news/Economy/article/all/20261217/135222208/2
-   - 광주에 자율주행 차 1000대 달린다…2027년 '운전석 없는 도시' 도전 https://www.jnilbo.com/news/articleView.html?idxno=90000094745
-2. **현대차** (언론사 59곳)
-   - 현대차 ·기아 현지화의 역설⋯ 국내 생산 400만대 마지노선 ‘흔들’ https://www.viva100.com/article/20261217500947
-   - 현대차 기술 힘싣고 AI인재 수혈 '투트랙' https://www.mt.co.kr/industry/2026/12/18/2026121719502748516
-   - [오늘의 경제뉴스] 신차 공동개발 삐걱 현대차·GM…브라질선 하이브리... https://www.newsverse.kr/news/articleView.html?idxno=12284
+1. **자율주행** (언론사 58곳)
+   - "어 택시기사님이 없네?"…무인 자율주행 택시 상암 달린다 https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890001.html
+   - 자율주행 택시 도입 과정에 노동자는 또 배제 https://www.labortoday.co.kr/news/articleView.html?idxno=238315
+   - [아듀 2026] K- 자율주행 빗장 풀린 2026년, 과제는 여전히 산더미 https://it.chosun.com/news/articleView.html?idxno=3000000003662
+2. **현대차** (언론사 61곳)
+   - EU·인도 車 관세 장벽 허문다…현대차·기아, 득일까 실일까 https://www.news1.kr/industry/auto-industry/6390759
+   - 특근 이틀 뒤 새벽 폐업 문자⋯ 벼랑 끝 몰린 현대차 하청 https://www.viva100.com/article/20261217501181
+   - 현대차 아이오닉 V 중국 400만원 깎고도 부진…유럽 5400만원대 수출 관... https://www.g-enews.com/view.php?ud=2026121806094596512bd56fbc3c_1
 3. **주흘산 케이블카** (언론사 12곳)
    - 문경시, 주흘산 케이블카·단산모노레일·가은관광테마열차 ‘3대 사업... https://www.pressian.com/pages/articles/2026121802541423458?utm_source=naver&utm_medium=search
    - 문경시, 3대 현안사업 추진방향 발표…주흘산 케이블카는 타당성 재조사 https://www.metroseoul.co.kr/article/20261217501163
    - 문경시, ‘3대 현안’ 가닥…주흘산 케이블카 재조사·단산모노레일 보... https://www.hankyung.com/article/202612177389h
-4. **중국차** (언론사 20곳)
+4. **상원** (언론사 21곳)
+   - 美 상원 이어 하원도 중국車 미국 진입 막았다…트럼프 서명만 남아 https://www.edaily.co.kr/News/Read?newsId=01508806645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 미 상원 이어 하원도 중국 자동차 금지법 가결…트럼프 서명 여부 주목 https://news.sbs.co.kr/news/endPage.do?news_id=N1008898756&plink=ORI&cooper=NAVER
    - 미 상원 이어 하원도 중국차 금지법 가결...트럼프 서명 여부 주목 https://www.ytn.co.kr/_ln/0104_202612180604579478
-   - 입지 좁아지는 중국차…현대차그룹, 현지 경쟁력 확대 기회 https://www.press9.kr/news/articleView.html?idxno=90392
-   - [김대호 진단] 미국의 중국차 수입금지... 한국 자동차 이해득실? https://www.g-enews.com/view.php?ud=202612171531469198906806b77b_1
-5. **전기차** (언론사 20곳)
+5. **중국차** (언론사 20곳)
+   - [더벨][2027 현대차 프리뷰] 관세·전쟁·중국차 겹악재에도…'내수·유... https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612161343097360107074
+   - “미국서 중국차 퇴출”…한국, 웃을 때가 아니다? [잇슈 머니] https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742219&ref=A
+   - 미 의회 '2042년까지 중국차 금지' 통과...중 "강경 대응" https://www.ytn.co.kr/_ln/0104_202612180632086658
+6. **전기차** (언론사 20곳)
+   - [N2 포커스] 수입차 1위 뺏긴 BMW…700km 전기차로 승부수 https://www.news2day.co.kr/article/20261216500367
    - 中 지리홀딩, 볼보카 벨기에·中 공장 2곳 활용 협상… 해외 전기차 확... https://www.g-enews.com/view.php?ud=2026121720381849400c8c1c064d_1
    - 현대차 소형 전기차 '아이오닉 3' , 유럽 안전성 평가서 '★★★★★' https://www.ulsanpress.net/news/articleView.html?idxno=589300
-   - 볼보 자동차 코리아, 전기 플래그십 투입으로 9∼11월 수입 전기차 3위 도... https://www.nspna.com/news/?mode=view&newsid=841262
-6. **인도** (언론사 19곳)
-   - EU·인도, 20년 만에 FTA… “인구 20억명 자유무역지대” https://www.seoul.co.kr/news/international/2026/12/18/20261218014007?wlog_tag3=naver
-   - EU-인도 FTA 서명… 세계경제 25% 거대 시장 탄생 https://www.donga.com/news/Inter/article/all/20261217/135221471/2
-   - 기아 셀토스, '2027 인도 올해의 차' 수상…현지 시장 입지 강화 https://www.m-i.kr/news/articleView.html?idxno=2032603
 
 ## 지금 화제인 차
 - **싼타페** 기사 28건 · 출시
@@ -65,70 +65,70 @@
 
 ## 지금 IT 이슈
 1. **해킹** (언론사 45곳)
-   - 금융권 해킹 發 블랙 옥토버는 시작일 뿐…"AI 해킹 시대 기본 보안부터... https://www.newsis.com/view/NISX20261217_0003913438
-   - 우리은행·SC제일은행서 해킹 으로 정보 유출 http://www.yonhapnewstv.co.kr/news/MYH20261218054606CFV
-   - 우리은행·SC제일은행도 해킹 피해… 석달새 4대 시중은행 모두 뚫렸다 https://www.seoul.co.kr/news/economy/finance/2026/12/18/20261218032006?wlog_tag3=naver
-2. **보안** (언론사 39곳)
-   - 갤럭시 XCover 8 Pro Scan ‘10년 업데이트’는 OS 8회+보안 10년 묶음 https://www.wikitree.co.kr/articles/1184252
-   - 사이버 침해 약국 뚫리면 조제·청구 마비…보안 수칙은? https://www.dailypharm.com/user/news/345880?REFERER=NP
-   - AI가 흔드는 기업 보안 체계…삼성SDS의 새 성장축 될까 https://www.kukinews.com/article/view/kuk202612170230?mtm_campaign=naver
-3. **유출** (언론사 24곳)
+   - 정진완 우리은행장 "AI 악용 해킹 , 2차 인증까지 우회…원점서 재점검" https://biz.sbs.co.kr/article_hub/20000353602?division=NAVER
+   - 해킹 피해 전액 보상 약속, 그 이후는 [기자수첩-금융] https://www.dailian.co.kr/news/view/1728797/?sc=Naver
+   - 해킹 공포에 보안 ETF ‘들썩’…TIGER 4년 독점 깨지나 https://www.dailian.co.kr/news/view/1728722/?sc=Naver
+2. **보안** (언론사 36곳)
+   - 해킹 공포에 보안 ETF ‘들썩’…TIGER 4년 독점 깨지나 https://www.dailian.co.kr/news/view/1728722/?sc=Naver
+   - 산은, 해킹 직후 맞는 정기인사…보안 수장 위상 달라질까 https://dealsite.co.kr/articles/174876
+   - AI 해킹 폭증에 보안 책임자들 '번아웃' https://www.digitaltoday.co.kr/news/articleView.html?idxno=723615
+3. **반도체** (언론사 21곳)
+   - 삼성·LG 3.7조 투자…베트남 반도체 기판 생산기지 낙점 왜? https://www.news1.kr/industry/general-industry/6390571
+   - [지난밤 뉴욕에선] 반도체 강세에 3대지수 급등 https://www.straightnews.co.kr/news/articleView.html?idxno=317977
+   - 반도체 생산능력 확장 넘어선 ‘생존 전략’… AI 시대 승부수 https://www.segye.com/newsView/20261217516342?OutUrl=naver
+4. **모두** (언론사 21곳)
+   - [뉴스픽] 우리은행도 뚫렸다‥4대 은행 모두 해킹 피해 https://imnews.imbc.com/replay/2026/nwtoday/article/10001477_37012.html
+   - 글로벌 IT·투자업계가 주목한 ‘모두의 AI ’…“유례 없는 공공기반 AI ” https://www.ddaily.co.kr/page/view/2026121721444772480
+   - 세계가 주목한 ‘모두의 AI ’…“유례 없는 공공기반 AI ” 차별화에 호평 https://www.ddaily.co.kr/page/view/2026121721444772480
+5. **투자** (언론사 20곳)
+   - [천지일보 이슈종합] 언론 4법 논란·대학 교육 AI·삼성전자 투자·대통... https://www.newscj.com/news/articleView.html?idxno=3458577
+   - 삼성·LG 3.7조 투자…베트남 반도체 기판 생산기지 낙점 왜? https://www.news1.kr/industry/general-industry/6390571
+   - [2026 ECM] ③하나증권, 발행어음 3조 목표…모험자본 투자 역량 시험대 https://www.fetv.co.kr/news/articleView.html?idxno=315547
+6. **유출** (언론사 19곳)
    - 우리은행·SC제일은행서 해킹 으로 정보 유출 http://www.yonhapnewstv.co.kr/news/MYH20261218054606CFV
    - 우리銀도 해킹 에 1만3000명 정보 유출 … 4대은행 다 뚫렸다 https://www.donga.com/news/Economy/article/all/20261218/135222655/2
    - 고객 정보 등 유출 부인하던 LG CNS, LG 4개 계열사로 확대.. 개인정보 위... https://www.job-post.co.kr/news/articleView.html?idxno=246016
-4. **반도체** (언론사 22곳)
-   - 반도체 생산능력 확장 넘어선 ‘생존 전략’… AI 시대 승부수 https://www.segye.com/newsView/20261217516342?OutUrl=naver
-   - 관세 압박에 제조시설까지…美 반도체 패권의 역습 http://www.4th.kr/news/articleView.html?idxno=2124444
-   - [김대호 인물] 마이크론 메흐로트라(Mehrotra)... 메모리 반도체 만년 3위... https://www.g-enews.com/view.php?ud=202612180412145132906806b77b_1
-5. **모두** (언론사 22곳)
-   - 글로벌 IT·투자업계가 주목한 ‘모두의 AI ’…“유례 없는 공공기반 AI ” https://www.ddaily.co.kr/page/view/2026121721444772480
-   - 연내 500만씩 확보하라…'모두의 AI ' 3사, 정부지원금 놓고 경쟁 https://www.news1.kr/it-science/cc-newmedia/6390434
-   - 우리은행·SC제일은행도 해킹 피해… 석달새 4대 시중은행 모두 뚫렸다 https://www.seoul.co.kr/news/economy/finance/2026/12/18/20261218032006?wlog_tag3=naver
-6. **투자** (언론사 14곳)
-   - TSMC “美 반도체공장 추가… 텍사스에 226억달러 투자” https://www.donga.com/news/Economy/article/all/20261218/135222378/2
-   - 삼성, 美투자 3.6배로 늘려 통상압박 돌파… 텍사스 팹 3곳 신설 https://www.donga.com/news/Economy/article/all/20261218/135222613/2
-   - 삼성·TSMC 투자 업은 美, AI 칩 설계 이어 생산까지 움켜쥔다 https://www.chosun.com/economy/tech_it/2026/12/18/SS7W5UPQPZAITGRRACCAJISWUA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 
 ## 최근 자동차·오토바이 소식
-- 미 상원 이어 하원도 중국 자동차 금지법 가결…트럼프 서명 여부 주목 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008898756&plink=ORI&cooper=NAVER
-- 中 지리홀딩, 볼보카 벨기에·中 공장 2곳 활용 협상… 해외 전기차 확... (g-enews.com) https://www.g-enews.com/view.php?ud=2026121720381849400c8c1c064d_1
-- '버스 돌진' 벌써 몇번째…오조작 방지장치 의무화 대상서 빠져 (newsis.com) https://www.newsis.com/view/NISX20261217_0003913862
-- 미 상원 이어 하원도 중국차 금지법 가결...트럼프 서명 여부 주목 (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612180604579478
-- 조현범의 '5년 구상' 결실...한국앤컴퍼니, 110억 들여 미래 먹거리 직접... (insight.co.kr) https://www.insight.co.kr/news/586582
-- 2027년 자율주행 차 3000대 달린다 (segye.com) https://www.segye.com/newsView/20261217516304?OutUrl=naver
-- 로봇이 철판 나르고 용광로 점검… 울산 ‘피지컬 AI’ 승부수 [지방기... (segye.com) https://www.segye.com/newsView/20261216520624?OutUrl=naver
-- 폴라리스쓰리디, 산업용 휴머노이드 로봇 내년 출시 …"다크팩토리 구현... (mtn.co.kr) https://news.mtn.co.kr/article/2026121720344523050
-- 입지 좁아지는 중국차…현대차그룹, 현지 경쟁력 확대 기회 (press9.kr) https://www.press9.kr/news/articleView.html?idxno=90392
-- 터미네이터보다 무서운 건 인간에게 충실한 AI···누가 죽음을 결정하... (khan.co.kr) https://www.khan.co.kr/article/202612180600011
-- "목소리만으로 심부전 악화 감지?"…CES가 주목한 K-헬스케어 (mt.co.kr) https://www.mt.co.kr/future/2026/12/18/2026121412462766119
-- '로봇이 싱크홀 미리 찾아낸다' 지오봇, 이색 시설탐사용 로봇 개발 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121717330004606?did=NA
-- [2026 통신 10대 뉴스] 체질 바꾼 SKT·KT·LG U+…보안·AI 수익화 시험... (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=307452
-- 아파트 택배·주차 '로봇'이 척척…주거 생활 어떻게 바뀔까 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=307446
-- 美상원 이어 하원도 중국車금지법 가결…트럼프 서명 여부 주목 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000353583?division=NAVER
-- 현대차 ·기아 현지화의 역설⋯ 국내 생산 400만대 마지노선 ‘흔들’ (viva100.com) https://www.viva100.com/article/20261217500947
-- 싸우다 정든 애플·마이크론…K메모리엔 경고등 [글로벌 모닝 브리핑] (sedaily.com) https://www.sedaily.com/article/20128197?ref=naver
-- 산업은행, 국내 첫 GPU 파이낸싱…현대차그룹 AI 인프라 구축 지원 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155678
-- [씨줄날줄] 테슬라 침공 (seoul.co.kr) https://www.seoul.co.kr/news/editOpinion/weft-column/2026/12/18/20261218027005?wlog_tag3=naver
-- 성장률 높고 노동력 풍부…제조업체 인도행 줄이어 (sidae.com) https://www.sidae.com/article/2026121711111492457
+- 미 의회, 중국산 자동차 2042년까지 판매 금지법 통과…대통령 행정명령... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184254
+- [밤사이 세계는] "영국 언론은 한국 정부에 사과해야 한다" 外 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=307529
+- 트랙스 크로스오버, ‘가성비 끝판왕’이라길래 타봤습니다 [운전석리포... (kmib.co.kr) https://www.kmib.co.kr/article/20261217502191
+- "어 택시기사님이 없네?"…무인 자율주행 택시 상암 달린다 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890001.html
+- 메트로신문 12월 18일자 한줄뉴스 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261217501000
+- [더벨][2027 현대차 프리뷰] 관세·전쟁·중국차 겹악재에도…'내수·유... (thebell.co.kr) https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612161343097360107074
+- [더벨][2027 SK 프리뷰] 글로벌 변수에 엇갈린 성적표…내년도 반도체만... (thebell.co.kr) https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612161419537240101721
+- [2027 전망]⑥ 네이버·카카오, ‘AI 첫 성적표’ 받는다 …“오픈AI·구... (ceoscoredaily.com) https://www.ceoscoredaily.com/page/view/2026121714181491558
+- [천지일보 이슈종합] 언론 4법 논란·대학 교육 AI·삼성전자 투자·대통... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458577
+- [더벨]삼성전자, 온양 후공정 라인 로봇 추가 투입…자동화 실증 (thebell.co.kr) https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612161452114720103683
+- [Who Is ?] 은석현 LG전자 VS사업본부장 사장 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=454370
+- [The Ceo-Verse] 이연수 NC AI 대표, 범용 대신 현장 택했다… 피지컬 AI로... (s-journal.co.kr) https://www.s-journal.co.kr/news/articleView.html?idxno=46499
+- [Who Is ?] 박학규 삼성전자 사업지원실장 사장 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=454110
+- [2026 지역경제리더]생산기지 넘어 미래차 R&D 허브로…‘뉴 테크센터’... (sedaily.com) https://www.sedaily.com/article/20128237?ref=naver
+- AI 거품론에 자금난·규제까지…'5년차 징크스' 진입? [이슈분석] (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000353588?division=NAVER
+- “미국서 중국차 퇴출”…한국, 웃을 때가 아니다? [잇슈 머니] (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742219&ref=A
+- 美 상무, 의회 청문회 출석...엔비디아는 12% 급등-[굿모닝 글로벌 이슈... (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180005&t=NN
+- 중국車 미국 판매 금지법 가결…트럼프 서명 여부 주목 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10973365?ref=naver
+- 美 상원 이어 하원도 중국車 미국 진입 막았다…트럼프 서명만 남아 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01508806645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 토스뱅크, '카드 캐시백 달러로 모으기' 서비스 출시 外 (rcast.co.kr) https://www.rcast.co.kr/news/articleView.html?idxno=32359
 
 ## 최근 IT 소식
-- [단독] 갤럭시 S21 FE·A73 5G서 앱 설치 중 재부팅…11월 보안패치 등 원... (the-today.com) https://www.the-today.com/news/articleView.html?idxno=95322
-- [박근종 칼럼] 6년래 최저인 청년 고용 한파, '고장 난 보일러' 고칠 '구... (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=773079
-- 갤럭시 XCover 8 Pro Scan ‘10년 업데이트’는 OS 8회+보안 10년 묶음 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184252
-- 글로벌 IT·투자업계가 주목한 ‘모두의 AI ’…“유례 없는 공공기반 AI ” (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121721444772480
-- 아연 공급망 묶고 탄소감축권 확보…페루 지렛대로 남미 통상영토 확장 (dt.co.kr) https://www.dt.co.kr/article/12101297?ref=naver
-- 반도체 생산능력 확장 넘어선 ‘생존 전략’… AI 시대 승부수 (segye.com) https://www.segye.com/newsView/20261217516342?OutUrl=naver
-- AI 대중화의 청구서…복잡해진 IT업계 수익화 셈법 (kukinews.com) https://www.kukinews.com/article/view/kuk202612170218?mtm_campaign=naver
-- 남도마켓, 도매시장 특화 AI 기술 성과…정보통신산업진흥원장상 (kukinews.com) https://www.kukinews.com/article/view/kuk202612170227?mtm_campaign=naver
-- 마약류 DUR 의무화 D-6...약국 확대까지 남은 준비는? (dailypharm.com) https://www.dailypharm.com/user/news/345854?REFERER=NP
-- 사이버 침해 약국 뚫리면 조제·청구 마비…보안 수칙은? (dailypharm.com) https://www.dailypharm.com/user/news/345880?REFERER=NP
-- AI가 흔드는 기업 보안 체계…삼성SDS의 새 성장축 될까 (kukinews.com) https://www.kukinews.com/article/view/kuk202612170230?mtm_campaign=naver
-- 벤처펀드 72조 시대, 좁아진 IPO 회수 통로…SV인베의 ‘잭팟’ (kukinews.com) https://www.kukinews.com/article/view/kuk202612170175?mtm_campaign=naver
-- 텍사스에 삼성전자 조지아에 현대차⋯제조업이 이끄는 해외건설 [공장 ... (etoday.co.kr) https://www.etoday.co.kr/news/view/2660073
-- 중동 플랜트 넘어 북미 첨단산업으로⋯K-건설, 수주 지형이 변했다 [공... (etoday.co.kr) https://www.etoday.co.kr/news/view/2660066
-- 대전 양자 R&D 기업 6곳 중 5곳 '본사 수도권' (cctoday.co.kr) https://www.cctoday.co.kr/news/articleView.html?idxno=2242379
-- 말 한마디로 ‘만드는’ 사진…2026 AI 사진 기술 결산 김성주의 AI 사진... (hani.co.kr) https://www.hani.co.kr/arti/specialsection/esc_section/1292568.html
-- 2800만 즐긴 '국민 게임 ' 카트라이더, 3년만에 다시 출발선 선다 (news1.kr) https://www.news1.kr/it-science/game-review/6390621
-- 명품 아니면 초저가만 팔린다…내년에 더 깊어질 ‘K자’ 소비 양극화 (sedaily.com) https://www.sedaily.com/article/20128137?ref=naver
-- 화면 가려도 폰 비번 맞혔다…AI의 '눈'에 흔들리는 보안 상식 (newsis.com) https://www.newsis.com/view/NISX20261217_0003913742
-- [ AI 대격변 2026] 답변 넘어 업무 완결까지… AI 에이전트 시대 개막 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000003443
+- 정진완 우리은행장 "AI 악용 해킹 , 2차 인증까지 우회…원점서 재점검" (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000353602?division=NAVER
+- 해킹 피해 전액 보상 약속, 그 이후는 [기자수첩-금융] (dailian.co.kr) https://www.dailian.co.kr/news/view/1728797/?sc=Naver
+- 해킹 공포에 보안 ETF ‘들썩’…TIGER 4년 독점 깨지나 (dailian.co.kr) https://www.dailian.co.kr/news/view/1728722/?sc=Naver
+- 마이크론 실적, 시장 예상 상회…장중 7% 급등 뒤 시간외 5%대 하락 (mt.co.kr) https://www.mt.co.kr/world/2026/12/18/2026121806525725596
+- 은행권 해킹 또 '비상'…금융위, 22일 5대 지주·은행 소집 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000353601?division=NAVER
+- [카카오 게임 즈의 미투온 베팅] 카카오 딱지 떼고 소셜카지노 베팅…달라... (dealsite.co.kr) https://dealsite.co.kr/articles/174712
+- [오늘의 주요일정·18일] 서울북부지법, '호별 방문' 혐의 김동욱 도봉구... (safetimes.co.kr) https://www.safetimes.co.kr/news/articleView.html?idxno=248680
+- 산은, 해킹 직후 맞는 정기인사…보안 수장 위상 달라질까 (dealsite.co.kr) https://dealsite.co.kr/articles/174876
+- 데이터센터 나눠도 관리 권한 뚫리면 줄줄이…NHN클라우드가 드러낸 보... (dealsite.co.kr) https://dealsite.co.kr/articles/174817
+- [2027 운용전략] [NH아문디운용] "AI 아직 시작도 안해…구조적 성장 놓... (dealsite.co.kr) https://dealsite.co.kr/articles/174787
+- [비즈&플러스] 진에어 발 '저가항공' 재편에‥차별화 경쟁 분주 (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nwtoday/article/10001480_37012.html
+- 메트로신문 12월 18일자 한줄뉴스 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261217501000
+- [애니플러스 성장 셈법] 제작비 최대 90% 줄인다는 애니플러스… AI 툴로... (dealsite.co.kr) https://dealsite.co.kr/articles/174610
+- [더벨]넵튠, AI 게임 6개월만 매출 350억…퍼블리싱 경쟁력 입증 (thebell.co.kr) https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612171411346400106293
+- 최우형號 케이뱅크, 내년 개인사업자대출 2조 순증 목표…'중소법인 공... (fntimes.com) https://www.fntimes.com/html/view.php?ud=2026121716072072051b5a221379_18
+- [티메프법 마주한 이커머스] [롯데온] 판매대금 지급도 토스에 위탁, 흑... (dealsite.co.kr) https://dealsite.co.kr/articles/174648
+- [천지일보 이슈종합] 언론 4법 논란·대학 교육 AI·삼성전자 투자·대통... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458577
+- [더벨]삼성전자, 온양 후공정 라인 로봇 추가 투입…자동화 실증 (thebell.co.kr) https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612161452114720103683
+- [2027 전망]⑥ 네이버·카카오, ‘AI 첫 성적표’ 받는다 …“오픈AI·구... (ceoscoredaily.com) https://www.ceoscoredaily.com/page/view/2026121714181491558
+- [Invest]기업 분석 배점 깎고 전문가 세미나 신설…국민연금이 원하는 리... (investchosun.com) https://www.investchosun.com/site/data/html_dir/2026/12/17/2026121780122.html

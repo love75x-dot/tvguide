@@ -1,19 +1,19 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-18 06:08 (한국 시간)
+갱신: 2026-12-18 07:08 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 75건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
-- **이강인** (축구, 기사 65건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
-- **손흥민** (축구, 기사 41건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
-- **안세영** (기타 종목, 기사 22건) · 많이 다룬 방향: 경기 결과
-- **김연경** (배구, 기사 18건) · 많이 다룬 방향: 이적·계약, 대표팀
+- **이강인** (축구, 기사 67건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
+- **손흥민** (축구, 기사 44건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **안세영** (기타 종목, 기사 24건) · 많이 다룬 방향: 경기 결과
+- **김연경** (배구, 기사 19건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **KLPGA** (골프, 기사 16건) · 많이 다룬 방향: 경기 결과
+- **김민재** (축구, 기사 16건) · 많이 다룬 방향: 대표팀, 부상, 이적·계약
 - **페이커** (기타 종목, 기사 16건) · 많이 다룬 방향: 경기 결과
-- **김민재** (축구, 기사 15건) · 많이 다룬 방향: 대표팀, 이적·계약
-- **V리그** (배구, 기사 13건) · 많이 다룬 방향: 경기 결과, 이적·계약
-- **축구 대표팀** (축구, 기사 13건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
+- **V리그** (배구, 기사 15건) · 많이 다룬 방향: 경기 결과, 이적·계약
+- **축구 대표팀** (축구, 기사 14건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
+- **오현규** (축구, 기사 13건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **이정후** (야구, 기사 13건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **쇼트트랙** (기타 종목, 기사 12건) · 많이 다룬 방향: 대표팀
-- **오현규** (축구, 기사 12건) · 많이 다룬 방향: 경기 결과
-- **이정후** (야구, 기사 12건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **이현중** (농구, 기사 11건) · 많이 다룬 방향: 대표팀
 - **김하성** (야구, 기사 8건) · 많이 다룬 방향: 경기 결과, 이적·계약
 
@@ -22,14 +22,14 @@
    - 하나금융, ESG 스타트업 11곳에 14억... 하나은행은 K리그와 '스포츠 ESG... https://www.stnsports.co.kr/news/articleView.html?idxno=326775
    - 수원FC 승격 이끈 서재민, 재계약 체결… K리그 1서도 동행 https://www.ggilbo.com/news/articleView.html?idxno=1199349
    - 아시아 무대서 만난 서울… K리그 자존심 건 맞대결 https://www.kado.net/news/articleView.html?idxno=2092375
-2. **이강인** (언론사 25곳)
+2. **이강인** (언론사 23곳)
+   - [오피셜] 이강인 뛰는 아틀레티코 마드리드 ‘충격’ 공식발표, 또또 부... https://www.goal.com/kr/뉴스/a/blt28fcf0086ddb08b2
+   - [2026년 스포츠 10대뉴스③]손흥민, 차붐 넘어 A매치 최다골…이강인 스... https://www.newsis.com/view/NISX20261217_0003913442
    - ' 이강인 의 패스 한 방이 혈을 뚫었다!' 1군 무득점 공격수, 데뷔골 터지... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102447
-   - "그리즈만 축구화 닦아줄 선수가 이강인 ? PSG 벤치 자원이었잖아! 냉정... https://www.interfootball.co.kr/news/articleView.html?idxno=700930
-   - ' 이강인 아틀레티코 입단 동기 안 풀린다'…5-0 대승에도 부상 악재 '교... https://www.mydaily.co.kr/page/view/2026121721391490972
-3. **축구** (언론사 18곳)
+3. **축구** (언론사 19곳)
+   - ‘韓 축구 캡틴’ 손흥민 , ‘또 선정!’ 그 누구도 미워하지 않는다→英... https://sports.khan.co.kr/article/202612180707003?pt=nv
+   - U-18 축구 대표팀 , 일본에 3-1 승…SBS컵 첫판 승리 http://www.yonhapnewstv.co.kr/news/AKR20261218061812aWU
    - [오피셜] ‘공식 발표’ 손흥민을 격파한 ‘韓 축구 미래’ 정상빈, 소... https://sports.khan.co.kr/article/202612180606003?pt=nv
-   - 일본 축구 역사상 최초! 감독이 영국행 급물살…모리야스, 英 진출 점점... https://www.xportsnews.com/article/2230013
-   - 韓 축구 최고의 풀백 악재! '10 경기 출전→선발은 단 한 차례'...험난한... https://www.spotvnews.co.kr/news/articleView.html?idxno=1025633
 4. **대한항공** (언론사 14곳)
    - '케트진스키 30점' 대한항공, 삼성화재 꺾고 3연승…3위 도약 https://news.sbs.co.kr/news/endPage.do?news_id=N1008898613&plink=ORI&cooper=NAVER
    - 정지석 공백 지운 케트진스키·임재영 합작 47점…대한항공, 삼성화재에... https://www.nocutnews.co.kr/news/6623764?utm_source=naver&utm_medium=article&utm_campaign=20261217224841
@@ -44,33 +44,33 @@
    - 김연경→‘8억’ 여자배구 연봉 1위도 뿔났다! 'FA 기준 변경' 연맹에 작... http://www.osen.co.kr/article/G1112924828
 
 ## 최근 24시간 스포츠 소식
-- [오피셜] ‘공식 발표’ 손흥민을 격파한 ‘韓 축구 미래’ 정상빈, 소... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612180606003?pt=nv
-- 돈줄 막히자 몰래 상금 삭감…LIV 골프 빼닮은 프로농구 亞클럽대항전 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612180603006?pt=nv
-- “서프라이즈! 감독 은 금메달 없잖아요” 대한민국농구협회가 준비한 ‘... () https://m.sports.naver.com/basketball/article/065/0000306379
-- SSG 박성한과 NC 김주원이 양분한 국가대표 유격수 타이틀…새 얼굴인 ... (sports.donga.com) https://sports.donga.com/sports/article/all/20261217/135218809/1
-- 시 예산안 67억 원 감액에도 운영비는 2억 원 증액? 수원FC의 이상한 마... (sports.donga.com) https://sports.donga.com/sports/article/all/20261217/135222114/1
-- '임시' 뗀 모레노, 정식 감독 행보 시동…결과와 내용 모두 증명할 시간 (news1.kr) https://www.news1.kr/sports/soccer/6390622
-- [헐크 이만수의 힘] 나의 영원한 친구 최동원… 마운드와 안방을 넘어,... (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029089
-- [2026년 스포츠 10대뉴스①]월드컵 실패·FIFA 제동에 멈춘 축구협회장 ... (newsis.com) https://www.newsis.com/view/NISX20261217_0003913496
-- 김연경의 작심비판, 이번만큼은 동의할수 없는 이유[초점] (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6945521
-- [게임 리포트] ‘32점 폭격’+‘결승 점퍼’, 그래서 엘런슨은 더 위력... (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065615608252609
-- [오늘의 주요일정]충북(12월18일 금요일) (newsis.com) https://www.newsis.com/view/NISX20261217_0003913918
-- '무쇠소녀단3' 설인아, 올림픽 금메달리스트와 추월 대결..폭발적인 스... (starnewskorea.com) https://www.starnewskorea.com/broadcast-show/2026/12/18/2026121721461738410
-- ' 이강인 의 패스 한 방이 혈을 뚫었다!' 1군 무득점 공격수, 데뷔골 터지... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102447
-- “모든 일정을 같이 하면서 지켜본 모레노 감독은…” 두 달간 축구대표... (goal.com) https://www.goal.com/kr/뉴스/a/blt0730d3922bb4663c
-- '트레이드설' 이정후 결국 SF 떠날까, 유력 행선지 이 팀이라니…"LEE, 어... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121716405690814
-- "그리즈만 축구화 닦아줄 선수가 이강인 ? PSG 벤치 자원이었잖아! 냉정... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700930
-- ' 이강인 아틀레티코 입단 동기 안 풀린다'…5-0 대승에도 부상 악재 '교... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121721391490972
-- 콤파니 끝내 '오피셜' 작심 발언, '韓 국대 핵심' 김민재 도 못 피한 비판... (sportschosun.com) https://www.sportschosun.com/football/2026-12-18/202612180100106470008177
-- 중국 언론 김칫국 마신다 " 안세영 세계 1위 흔들릴 수 있다"…1게임 15점... (osen.co.kr) http://www.osen.co.kr/article/G1112924832
-- 'ML 22승' 투수라고 기대했건만… 한화서 ERA 5.15 찍고 방출 수순! 멕시... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553795011
-- 바이에른 뮌헨 깜짝 놀랄 뉴스!…복면 남성, 훈련장서 분신 협박→경찰... (xportsnews.com) https://www.xportsnews.com/article/2230005
-- [핌in광주] 오드리아나 교체하나…SOOP 김세진 감독 "알아보고 있지만 어... (newspim.com) https://www.newspim.com/news/view/20261217001354
-- [핌in광주] '주전 의존도' 지적에 입 연 GS 이영택 감독 "유독 우리 팀만... (newspim.com) https://www.newspim.com/news/view/20261217001386
-- 맨유, 나겔스만 선임했으면 속절없이 강등당할 뻔했다...'獨 레전드' 람... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700931
-- [공식발표]' 손흥민 vs레반도프스키' 코첼라서 강하게 충돌…세계적인 골... (sportschosun.com) https://www.sportschosun.com/football/2026-12-18/202612180100106130008161
-- "한지현, 타고난 심장"…'무소단3' 공포의 업힐 코스 1위 [RE:TV] (news1.kr) https://www.news1.kr/entertain/broadcast-tv/6390818
-- [오피셜] '이라올라가 리버풀 부임하자마자 데려온 이유 있었네!'…무뇨... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102445
-- 아시아쿼터의 힘… 한국 프로 스포츠 판을 흔들다 (donga.com) https://www.donga.com/news/Society/article/all/20261217/135222374/2
-- ‘보석 같은 패스’ 이강인 , 아틀레티코 이적후 첫 멀티 도움 (donga.com) https://www.donga.com/news/Sports/article/all/20261217/135222219/2
-- 장인·장모도 막았던 AG 귀국 작전…곽빈 "딸, 넌 복덩이야" (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121716400004901?did=NA
+- [2026년 스포츠 10대뉴스⑧]FC서울, 10년 만의 우승…이동경 2연속 MVP (newsis.com) https://www.newsis.com/view/NISX20261217_0003913498
+- ‘韓 축구 캡틴’ 손흥민 , ‘또 선정!’ 그 누구도 미워하지 않는다→英... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612180707003?pt=nv
+- [현장 인터뷰] 훗날 자녀에게 자랑할 금메달 생겼다... 변준형 "제 방에... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/18/2026121714585344352
+- [오늘의 주요일정·18일] 서울북부지법, '호별 방문' 혐의 김동욱 도봉구... (safetimes.co.kr) https://www.safetimes.co.kr/news/articleView.html?idxno=248680
+- '1억1300만 달러 부메랑?' 타율 하나로 생존해야 하는 이정후 , 3년 후가... (maniareport.com) https://www.maniareport.com/view.php?ud=20261218065930245391b55a0d56_19
+- 김연경 “쉬운 거 먹는 사람 아웃!” (신인감독 김연경2) (sports.khan.co.kr) https://sports.khan.co.kr/article/202612180701003?pt=nv
+- "일본 안방서 통쾌한 3-1 완승!"… '2008년생' 김정수호, SBS컵 첫판부터... (fnnews.com) https://www.fnnews.com/news/202612180216354512
+- "한국 팀과 계약" 공식 발표→두산 SNS 팔로우, 진짜로 잠실로 향하나? ... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553795190
+- 맨시티의 우승 뒤에 숨겨진 계약서 [피터앤김 국제분쟁리포트] (mk.co.kr) https://www.mk.co.kr/article/12237042
+- 9연패 지웠더니 또 8연패…삼성화재, 대전 대한항공전 1091일 무승 [어제... (donga.com) https://www.donga.com/news/Sports/article/all/20261218/135222695/1
+- [2026년 스포츠 10대뉴스⑦]'군대 안 갑니다'…AG 병역특례 논란 후폭풍 (newsis.com) https://www.newsis.com/view/NISX20261217_0003914009
+- 수출 1조 달러 힘 보탠 K-씨푸드…해수부 지원·시장 다변화 결실 (news1.kr) https://www.news1.kr/economy/idustry-trade/6390746
+- ‘아포짓’ 변경은 신의 한수! V리그 에 부는 포지션 파괴 바람 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742223&ref=A
+- 국가대표 차출 기피 논란 …한국 농구의 해법은? (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742221&ref=A
+- [2026년 스포츠 10대뉴스⑥]배드민턴 안세영 , 11승·승률 97%·57연승…역... (newsis.com) https://www.newsis.com/view/NISX20261217_0003914007
+- 한국에 이런 외국인타자 올수 없나…ML 120홈런 거포 충격 일본행 전망... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025695
+- "영구결번 1순위 이적, 한국서 큰 충격" 日 언론도 놀란 구자욱의 308억... (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6623766?utm_source=naver&utm_medium=article&utm_campaign=20261218064558
+- "손흥민이 추천" '韓 국가대표 공격수' 오현규 토트넘행 먹구름 예고...... (sportschosun.com) https://www.sportschosun.com/football/2026-12-18/202612180100106450008176
+- 1부 복귀한 대구FC, '대팍' 평균 관중 '1만 명 시대' 회복할까 (dgmbc.com) https://dgmbc.com/NewsArticle/879545
+- '전격 도전' 이다현 솔직고백, 왜 韓 여자배구에 시련이 찾아왔나…"김... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121800334127338
+- [2026년 스포츠 10대뉴스⑤]AG 빛낸 태극전사…남녀농구 12년 만에 동반... (newsis.com) https://www.newsis.com/view/NISX20261217_0003913443
+- 윈터 브레이크 앞둔 분데스리가, 선두 경쟁 '삼파전'…뮌헨은 1위 불발 (news1.kr) https://www.news1.kr/sports/overseas-soccer/6390741
+- '원더독스'는 V리그 여자부 8번째 구단이 될 수 있을까 (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6945522
+- '와' 이것이 베테랑의 품격...무려 '687일' 만에 스타팅→GS 연패 탈출 이... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121800533479313
+- 'FIFA가 깜짝!' 트럼프가 야기한 '발로건 퇴장 징계 번복' 관련법 개정 ... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218047
+- 농구 대표팀 '부상 이탈' 논란…마줄스 "명단을 36명까지 늘려야" (news1.kr) https://www.news1.kr/sports/basketball/6390664
+- 김민재 바이에른 뮌헨 동료, 훈련 시작 30분 만에 훈련장 떠났다…'부상... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121723381485823
+- [2026년 스포츠 10대뉴스④]건강한 김도영, MVP 탈환…'45홈런' 화려한 부... (newsis.com) https://www.newsis.com/view/NISX20261217_0003913236
+- 승률도 상금도 이미 역대 1위, 안세영 또 역사 쓰나... 대만도 예상한 자... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/18/2026121805104566385
+- [오피셜] 이강인 뛰는 아틀레티코 마드리드 ‘충격’ 공식발표, 또또 부... (goal.com) https://www.goal.com/kr/뉴스/a/blt28fcf0086ddb08b2

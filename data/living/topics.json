@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T06:08:33.733370+09:00",
+ "updated": "2026-12-18T07:08:59.627604+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 267,
+   "count": 266,
    "angles": [
     "추천",
     "주의"
@@ -672,28 +672,6 @@
    ]
   },
   {
-   "name": "다이소",
-   "kind": "주방·생활용품",
-   "count": 2,
-   "angles": [
-    "추천"
-   ],
-   "items": [
-    {
-     "title": "이거 하나면 정리 끝…주부들 사이 입소문 난 다이소 2000원 '살림 필수...",
-     "link": "https://www.wikitree.co.kr/articles/1184165",
-     "t": "2026-12-17T18:52:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "생활 용품 브랜드평판 순위 공개…다이소·쿠팡·이마트 톱3",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514078",
-     "t": "2026-12-15T07:00:00+09:00",
-     "by": "pinpointnews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "단열",
    "kind": "계절 살림",
    "count": 2,
@@ -874,6 +852,22 @@
      "link": "https://www.radiokorea.com/news/article.php?uid=512697",
      "t": "2026-12-16T23:10:00+09:00",
      "by": "radiokorea.com"
+    }
+   ]
+  },
+  {
+   "name": "다이소",
+   "kind": "주방·생활용품",
+   "count": 1,
+   "angles": [
+    "추천"
+   ],
+   "items": [
+    {
+     "title": "이거 하나면 정리 끝…주부들 사이 입소문 난 다이소 2000원 '살림 필수...",
+     "link": "https://www.wikitree.co.kr/articles/1184165",
+     "t": "2026-12-17T18:52:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },

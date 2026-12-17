@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:08:33.733370+09:00",
+ "updated": "2026-12-18T07:08:59.627604+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -256,13 +256,19 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 14,
+   "count": 15,
    "angles": [
     "부작용",
     "에 좋은",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "당뇨 악화 3개월 전 예측하는 AI…의료·바이오 융합인재 성과 한자리에",
+     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979060",
+     "t": "2026-12-18T07:10:00+09:00",
+     "by": "medicalworldnews.co.kr"
+    },
     {
      "title": "호두 먹으면 장 속이 바뀐다?…당뇨 위험도 낮추는 견과류",
      "link": "http://www.yonhapnewstv.co.kr/news/AKR202612180012502bT",
@@ -286,12 +292,6 @@
      "link": "https://www.medipana.com/news/articleView.html?idxno=424481",
      "t": "2026-12-17T20:48:00+09:00",
      "by": "medipana.com"
-    },
-    {
-     "title": "인천시, 비만·스트레스·당뇨 '전국 최고'... 혈당 인지율은 꼴찌",
-     "link": "https://www.joongboo.com/news/articleView.html?idxno=363745609",
-     "t": "2026-12-17T15:10:00+09:00",
-     "by": "joongboo.com"
     }
    ]
   },
@@ -783,6 +783,47 @@
    ]
   },
   {
+   "name": "커피",
+   "kind": "식품·제철",
+   "count": 5,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "하루 커피 2~3잔 마시면 심방세동 발생 위험 11% 낮아",
+     "link": "https://www.segye.com/newsView/20261218501693?OutUrl=naver",
+     "t": "2026-12-18T06:44:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "커피 하루 2~3잔 마시는 사람…심방세동 발생 위험 11% 낮았다",
+     "link": "https://sports.khan.co.kr/article/202612171018003?pt=nv",
+     "t": "2026-12-17T10:19:00+09:00",
+     "by": "sports.khan.co.kr"
+    },
+    {
+     "title": "건강 챙기는 2030, 커피 대신 차…한겨울에도 아이스티 인기",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467601",
+     "t": "2026-12-17T09:58:00+09:00",
+     "by": "goodnews1.com"
+    },
+    {
+     "title": "하루 커피 2~3잔 마시면 심방세동 위험 11% 낮아",
+     "link": "http://www.whosaeng.com/176271",
+     "t": "2026-12-17T09:26:00+09:00",
+     "by": "whosaeng.com"
+    },
+    {
+     "title": "남양유업, 커피 이어 찐빵·수프까지…단백질 음료 활용 범위 넓혀",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216456",
+     "t": "2026-12-15T16:42:00+09:00",
+     "by": "thefirstmedia.net"
+    }
+   ]
+  },
+  {
    "name": "루테인",
    "kind": "영양제",
    "count": 4,
@@ -881,41 +922,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601137.html",
      "t": "2026-12-16T11:01:00+09:00",
      "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "커피",
-   "kind": "식품·제철",
-   "count": 4,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "커피 하루 2~3잔 마시는 사람…심방세동 발생 위험 11% 낮았다",
-     "link": "https://sports.khan.co.kr/article/202612171018003?pt=nv",
-     "t": "2026-12-17T10:19:00+09:00",
-     "by": "sports.khan.co.kr"
-    },
-    {
-     "title": "건강 챙기는 2030, 커피 대신 차…한겨울에도 아이스티 인기",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467601",
-     "t": "2026-12-17T09:58:00+09:00",
-     "by": "goodnews1.com"
-    },
-    {
-     "title": "하루 커피 2~3잔 마시면 심방세동 위험 11% 낮아",
-     "link": "http://www.whosaeng.com/176271",
-     "t": "2026-12-17T09:26:00+09:00",
-     "by": "whosaeng.com"
-    },
-    {
-     "title": "남양유업, 커피 이어 찐빵·수프까지…단백질 음료 활용 범위 넓혀",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216456",
-     "t": "2026-12-15T16:42:00+09:00",
-     "by": "thefirstmedia.net"
     }
    ]
   },

@@ -1,9 +1,9 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-18 02:08 (한국 시간)
+갱신: 2026-12-18 03:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 74건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
+- **K리그** (축구, 기사 75건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
 - **이강인** (축구, 기사 60건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
-- **손흥민** (축구, 기사 37건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **손흥민** (축구, 기사 38건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **안세영** (기타 종목, 기사 20건) · 많이 다룬 방향: 경기 결과
 - **김연경** (배구, 기사 17건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **페이커** (기타 종목, 기사 16건) · 많이 다룬 방향: 경기 결과
@@ -12,24 +12,24 @@
 - **김민재** (축구, 기사 13건) · 많이 다룬 방향: 대표팀, 이적·계약
 - **축구 대표팀** (축구, 기사 13건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
 - **쇼트트랙** (기타 종목, 기사 12건) · 많이 다룬 방향: 대표팀
+- **오현규** (축구, 기사 12건) · 많이 다룬 방향: 경기 결과
 - **이현중** (농구, 기사 11건) · 많이 다룬 방향: 대표팀
-- **오현규** (축구, 기사 10건) · 많이 다룬 방향: 경기 결과
 - **이정후** (야구, 기사 10건)
 - **김하성** (야구, 기사 8건) · 많이 다룬 방향: 경기 결과, 이적·계약
 
 ## 지금 스포츠 이슈
-1. **K리그** (언론사 27곳)
+1. **K리그** (언론사 28곳)
+   - 하나금융, ESG 스타트업 11곳에 14억... 하나은행은 K리그와 '스포츠 ESG... https://www.stnsports.co.kr/news/articleView.html?idxno=326775
    - 수원FC 승격 이끈 서재민, 재계약 체결… K리그 1서도 동행 https://www.ggilbo.com/news/articleView.html?idxno=1199349
    - 아시아 무대서 만난 서울… K리그 자존심 건 맞대결 https://www.kado.net/news/articleView.html?idxno=2092375
-   - [사커토픽] 감독 이 시장을 움직인다…선수보다 뜨거운 K리그 겨울, ‘사... https://sports.donga.com/sports/article/all/20261217/135217821/1
 2. **이강인** (언론사 24곳)
    - '아틀레티코 마드리드 떠나고 싶다'… 이강인 동료 쇠를로트, 유벤투스가... https://www.mydaily.co.kr/page/view/2026121718191751749
    - ‘마가 꼈나’ 韓 축구 에이스 이강인 어떡하나, 또또또또또 팀동료 이... https://www.goal.com/kr/뉴스/a/blt855627a4cbf6d46a
    - 이강인 충격 맹비난 날벼락! "그리에즈만 축구화나 닦을 수준"…억울하... https://www.sportschosun.com/football/2026-12-18/202612180100106120008160
-3. **축구** (언론사 17곳)
-   - ‘마가 꼈나’ 韓 축구 에이스 이강인 어떡하나, 또또또또또 팀동료 이... https://www.goal.com/kr/뉴스/a/blt855627a4cbf6d46a
-   - 한국 U-18 축구 대표팀 , 일본에 3-1 완승…SBS컵 산뜻한 출발 http://www.stoo.com/article.php?aid=110424574789
-   - U-18 축구 대표팀 , 일본 3-1 제압…SBS컵 국제청소년축구대회 첫 승 https://www.newspim.com/news/view/20261217001389
+3. **축구** (언론사 18곳)
+   - 韓 축구 초비상! 오현규, ' 손흥민 강력 추천'에도 16호 프리미어리거 등... https://mhnse.com/news/articleView.html?idxno=1740841
+   - '韓 축구 초대형 호재' 오현규 전체 1위 특급 오피셜! 최고의 조커로 재... https://www.sportschosun.com/football/2026-12-18/202612180100106150008163
+   - ‘韓 축구 초대박’ 덴마크 단독보도 떴다, 2009년생 ‘차세대 기성용’... https://www.goal.com/kr/뉴스/a/blt441a97aa786226b7
 4. **대한항공** (언론사 14곳)
    - '케트진스키 30점' 대한항공, 삼성화재 꺾고 3연승…3위 도약 https://news.sbs.co.kr/news/endPage.do?news_id=N1008898613&plink=ORI&cooper=NAVER
    - 정지석 공백 지운 케트진스키·임재영 합작 47점…대한항공, 삼성화재에... https://www.nocutnews.co.kr/news/6623764?utm_source=naver&utm_medium=article&utm_campaign=20261217224841
@@ -44,6 +44,13 @@
    - 'AG 금3·동1 역대급 신화 결산' 아시아 제패한 한국 농구, 연말 기념행... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436843
 
 ## 최근 24시간 스포츠 소식
+- 韓 축구 초비상! 오현규, ' 손흥민 강력 추천'에도 16호 프리미어리거 등... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1740841
+- "생리혈 흘러 나와요! 흰색 반바지 불편" 유럽 女 핸드볼 선수들도 호소... (xportsnews.com) https://www.xportsnews.com/article/2229815
+- '韓 축구 초대형 호재' 오현규 전체 1위 특급 오피셜! 최고의 조커로 재... (sportschosun.com) https://www.sportschosun.com/football/2026-12-18/202612180100106150008163
+- 하나금융, ESG 스타트업 11곳에 14억... 하나은행은 K리그와 '스포츠 ESG... (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326775
+- ‘韓 축구 초대박’ 덴마크 단독보도 떴다, 2009년생 ‘차세대 기성용’... (goal.com) https://www.goal.com/kr/뉴스/a/blt441a97aa786226b7
+- 李대통령 “K-방산, 페루 안보·방위산업 발전에 기여하길 기대” (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10973324?ref=naver
+- 李대통령 "K방산, 페루 안보에 기여하길…조선·항공 협력 확대" (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01177526645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - LG 홍창기 보상선수 선택의 날…KIA FA 시장 전략이 바뀐다, 보호선수 고... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121802072141883
 - 일본 수비에서 뺏고, 일본 골문에 꽂았다... 한국 U-18, 첫판 3-1 (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326773
 - 李대통령 "K방산, 페루 안보·산업 발전 기여…조선·항공 협력 확대" (ajunews.com) https://www.ajunews.com/view/20261218015932698
@@ -67,10 +74,3 @@
 - 소신 발언! "한국은 아시아 3위도 못 하고 있어"...韓 국가대표, 이다현... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553795041
 - 2m 인어 등장! 중국에서 나타났다…"이런 아름다움이 있다니"→'女 샤킬... (xportsnews.com) https://www.xportsnews.com/article/2229997
 - 이강인 한 경기 2도움 (chosun.com) https://www.chosun.com/sports/world-football/2026/12/18/EI36UFUM7JCEPN6ESXWSJ6GLQA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 라켓 무게 3g 줄인다고? “테니스 인생 건 도전” (chosun.com) https://www.chosun.com/sports/sports_general/2026/12/18/W3MVAZPFMNFGTE2JAYN4V6FDYA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 암 투병, 러 귀화… 시련 딛고 다시 빙판에 선 전설들 (chosun.com) https://www.chosun.com/culture-life/culture_general/2026/12/18/H4PIFJKUQ5D4DEDKAUCOTXM2VU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 21점제 마지막 챔피언, 안세영 →야마구치→천위페이까지 "3명 모두 이긴... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025691
-- 현장은 아우성인데 오심이 57%나 줄었다?…‘오심 82건→35건’ 자화자찬... (sports.donga.com) https://sports.donga.com/sports/article/all/20261217/135222111/1
-- '멀티 도움 대폭발!' 이강인 , 스페인 언론서 극찬 받았다…"아틀레티코... (osen.co.kr) http://www.osen.co.kr/article/G1112924840
-- 수원FC 승격 이끈 서재민, 재계약 체결… K리그 1서도 동행 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1199349
-- 1000억원 시대 (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1797520200806471087

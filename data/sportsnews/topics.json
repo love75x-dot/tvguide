@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T02:08:44.931298+09:00",
+ "updated": "2026-12-18T03:08:29.698508+09:00",
  "topics": [
   {
    "name": "K리그",
    "kind": "축구",
-   "count": 74,
+   "count": 75,
    "angles": [
     "이적·계약",
     "경기 결과",
@@ -12,6 +12,12 @@
     "부상"
    ],
    "items": [
+    {
+     "title": "하나금융, ESG 스타트업 11곳에 14억... 하나은행은 K리그와 '스포츠 ESG...",
+     "link": "https://www.stnsports.co.kr/news/articleView.html?idxno=326775",
+     "t": "2026-12-18T02:41:00+09:00",
+     "by": "stnsports.co.kr"
+    },
     {
      "title": "수원FC 승격 이끈 서재민, 재계약 체결… K리그 1서도 동행",
      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199349",
@@ -35,12 +41,6 @@
      "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=700921",
      "t": "2026-12-17T23:02:00+09:00",
      "by": "interfootball.co.kr"
-    },
-    {
-     "title": "[오피셜] K리그 최악 '공식발표' 나왔다…FC서울-강원FC ACL2 16강 '정면 충...",
-     "link": "https://www.sportschosun.com/football/2026-12-17/202612170100105850008145",
-     "t": "2026-12-17T21:49:00+09:00",
-     "by": "sportschosun.com"
     }
    ]
   },
@@ -90,7 +90,7 @@
   {
    "name": "손흥민",
    "kind": "축구",
-   "count": 37,
+   "count": 38,
    "angles": [
     "경기 결과",
     "대표팀",
@@ -98,6 +98,12 @@
     "부상"
    ],
    "items": [
+    {
+     "title": "韓 축구 초비상! 오현규, ' 손흥민 강력 추천'에도 16호 프리미어리거 등...",
+     "link": "https://mhnse.com/news/articleView.html?idxno=1740841",
+     "t": "2026-12-18T03:01:00+09:00",
+     "by": "mhnse.com"
+    },
     {
      "title": "[오피셜]깜짝 '공식발표', 손흥민 '와르르' 무너뜨린 일등 공신 붙잡는...",
      "link": "https://www.sportschosun.com/football/2026-12-18/202612180100106370008174",
@@ -120,12 +126,6 @@
      "title": "이강인 \"아틀레티코 선수 모두와 친해\"...로메로는 \" 손흥민 -이강인 모두...",
      "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=700919",
      "t": "2026-12-17T23:15:00+09:00",
-     "by": "interfootball.co.kr"
-    },
-    {
-     "title": "韓 대표팀 만 인정 안 하나...손흥민 인성-리더십은 월드클래스! 제로 헤...",
-     "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=700911",
-     "t": "2026-12-17T20:15:00+09:00",
      "by": "interfootball.co.kr"
     }
    ]
@@ -456,6 +456,46 @@
    ]
   },
   {
+   "name": "오현규",
+   "kind": "축구",
+   "count": 12,
+   "angles": [
+    "경기 결과"
+   ],
+   "items": [
+    {
+     "title": "韓 축구 초비상! 오현규, ' 손흥민 강력 추천'에도 16호 프리미어리거 등...",
+     "link": "https://mhnse.com/news/articleView.html?idxno=1740841",
+     "t": "2026-12-18T03:01:00+09:00",
+     "by": "mhnse.com"
+    },
+    {
+     "title": "'韓 축구 초대형 호재' 오현규 전체 1위 특급 오피셜! 최고의 조커로 재...",
+     "link": "https://www.sportschosun.com/football/2026-12-18/202612180100106150008163",
+     "t": "2026-12-18T02:53:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "'오현규 전체 2위' 대한민국 오피셜 초대박! 유니폼 판매량 폭발…'특급...",
+     "link": "https://www.sportschosun.com/football/2026-12-17/202612170100105200008108",
+     "t": "2026-12-17T18:12:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "\" 손흥민 적극 추천\" 오현규, 프리미어리그 진출 가능성 사라지나...토트...",
+     "link": "https://www.sportschosun.com/football/2026-12-17/202612170100099790007677",
+     "t": "2026-12-17T15:25:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "'후반 교체 출전→2연속 멀티골' 오현규의 자신감, \"나는 항상 100% 준비...",
+     "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102384",
+     "t": "2026-12-16T20:45:00+09:00",
+     "by": "fourfourtwo.co.kr"
+    }
+   ]
+  },
+  {
    "name": "이현중",
    "kind": "농구",
    "count": 11,
@@ -492,46 +532,6 @@
      "link": "https://sports.khan.co.kr/article/202612171706003?pt=nv",
      "t": "2026-12-17T17:07:00+09:00",
      "by": "sports.khan.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "오현규",
-   "kind": "축구",
-   "count": 10,
-   "angles": [
-    "경기 결과"
-   ],
-   "items": [
-    {
-     "title": "'오현규 전체 2위' 대한민국 오피셜 초대박! 유니폼 판매량 폭발…'특급...",
-     "link": "https://www.sportschosun.com/football/2026-12-17/202612170100105200008108",
-     "t": "2026-12-17T18:12:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "\" 손흥민 적극 추천\" 오현규, 프리미어리그 진출 가능성 사라지나...토트...",
-     "link": "https://www.sportschosun.com/football/2026-12-17/202612170100099790007677",
-     "t": "2026-12-17T15:25:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "'후반 교체 출전→2연속 멀티골' 오현규의 자신감, \"나는 항상 100% 준비...",
-     "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102384",
-     "t": "2026-12-16T20:45:00+09:00",
-     "by": "fourfourtwo.co.kr"
-    },
-    {
-     "title": "오현규, 4분 만에 멀티골 폭발…튀르키예 현지 언론 극찬, 베식타시 11년...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=852144",
-     "t": "2026-12-15T22:36:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "'해결사' 오현규, 2 경기 연속 '멀티골'…교체 투입 9분만에 2골",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/15/2026121590293.html",
-     "t": "2026-12-15T21:47:00+09:00",
-     "by": "tvchosun.com"
     }
    ]
   },

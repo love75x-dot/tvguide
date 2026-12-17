@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-18 02:08 (한국 시간)
+갱신: 2026-12-18 03:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 39건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
+- **혈당** (질환·증상, 기사 40건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **독감** (질환·증상, 기사 29건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **고혈압** (질환·증상, 기사 25건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **치매** (질환·증상, 기사 19건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
@@ -18,6 +18,8 @@
 - **염증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- “의외로 혈당 폭등합니다”… 의사가 ‘멀리하라’는 음식 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/17/2026121701569.html
+- "거꾸로 매달려 코어 단련"…박소담, 필라테스로 가꾼 건강미 (newsis.com) https://www.newsis.com/view/NISX20261217_0003913238
 - “60대 이상이면 꼭 먹어라”… 눈·뇌·근육 모두에 좋은 ‘식재료’ ... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/17/2026121702692.html
 - 차의학연구원, '2026 Progress Workshop'서 글로벌 세포·유전자치료제 상... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216777
 - 와 이 선수가 진짜 두산으로? 당뇨 극복하고 메이저리거까지 '인간 승리... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-17/202612180100106090008158
@@ -46,5 +48,3 @@
 - 부산대, 임상석·강상훈 교수 교육부 학술연구지원사업 우수성과 50선 선... (inthenews.co.kr) https://www.inthenews.co.kr/news/article.html?no=96089
 - 제약사 외면한 결핵 치료, 캐나다 대학 발견 토양 항생제가 연 새 길 (g-enews.com) https://www.g-enews.com/view.php?ud=202612171926481713fda4f5ab74_1
 - 추울 때 술 마시면 몸 뜨뜻해질까… 되레 저체온증 위험 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/17/2026121701840.html
-- "칫솔질 어떻게 하고 계세요?"… 치아에 '이것' 있는 사람, 치매 위험 높... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71431
-- 하루 한 번은 꼭 먹는데 “심장 다 망가진다”…섬뜩한 경고 나온 ‘이... (sedaily.com) https://www.sedaily.com/article/20128194?ref=naver

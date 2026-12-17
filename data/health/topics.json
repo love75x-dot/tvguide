@@ -1,49 +1,6 @@
 {
- "updated": "2026-12-17T09:08:28.153684+09:00",
+ "updated": "2026-12-17T09:52:48.242620+09:00",
  "topics": [
-  {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 40,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "\"우리나라는 고혈압 치료제의 갈라파고스, 난치성 고혈압 환자 40만명 사...",
-     "link": "http://www.doctorstimes.com/news/articleView.html?idxno=241607",
-     "t": "2026-12-17T08:56:00+09:00",
-     "by": "doctorstimes.com"
-    },
-    {
-     "title": "\"검체검사 위수탁 수가인하 정책, 고혈압 관리 악영향\"",
-     "link": "https://dailymedi.com/news/news_view.php?wr_id=943764",
-     "t": "2026-12-17T06:54:00+09:00",
-     "by": "dailymedi.com"
-    },
-    {
-     "title": "\"검체검사 위수탁 수가인하, 고혈압 관리 악영향\"",
-     "link": "https://dailymedi.com/news/news_view.php?wr_id=943764",
-     "t": "2026-12-17T06:54:00+09:00",
-     "by": "dailymedi.com"
-    },
-    {
-     "title": "고혈압은 중증인데 제도는 '경증'…난치성 환자의 사각지대",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424345",
-     "t": "2026-12-17T06:06:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "사각지대에 놓인 '난치성 고혈압', 진단·치료 체계 확립해야",
-     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416486",
-     "t": "2026-12-17T05:58:00+09:00",
-     "by": "monews.co.kr"
-    }
-   ]
-  },
   {
    "name": "독감",
    "kind": "질환·증상",
@@ -89,7 +46,7 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 39,
+   "count": 40,
    "angles": [
     "부작용",
     "효능",
@@ -97,6 +54,12 @@
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "레졸루트 에르소데투그, 임상 3상서 난치성 저 혈당 개선 가능성 확인",
+     "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99610",
+     "t": "2026-12-17T09:38:00+09:00",
+     "by": "kmedinfo.co.kr"
+    },
     {
      "title": "아침 걷기 vs 저녁 걷기, 혈당 관리엔 언제가 더 나을까?",
      "link": "http://www.joseilbo.com/news/news_read.php?uid=581986&class=27&grp=",
@@ -120,12 +83,49 @@
      "link": "https://www.kbmaeil.com/article/20261215500605",
      "t": "2026-12-16T17:50:00+09:00",
      "by": "kbmaeil.com"
+    }
+   ]
+  },
+  {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 39,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "\"우리나라는 고혈압 치료제의 갈라파고스, 난치성 고혈압 환자 40만명 사...",
+     "link": "http://www.doctorstimes.com/news/articleView.html?idxno=241607",
+     "t": "2026-12-17T08:56:00+09:00",
+     "by": "doctorstimes.com"
     },
     {
-     "title": "김호진 서울시의원, 당뇨병 학생 시험 불이익 개선 추진… 혈당 측정기 지...",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612161727519763de3f0aa1be_7",
-     "t": "2026-12-16T17:30:00+09:00",
-     "by": "thepowernews.co.kr"
+     "title": "\"검체검사 위수탁 수가인하 정책, 고혈압 관리 악영향\"",
+     "link": "https://dailymedi.com/news/news_view.php?wr_id=943764",
+     "t": "2026-12-17T06:54:00+09:00",
+     "by": "dailymedi.com"
+    },
+    {
+     "title": "\"검체검사 위수탁 수가인하, 고혈압 관리 악영향\"",
+     "link": "https://dailymedi.com/news/news_view.php?wr_id=943764",
+     "t": "2026-12-17T06:54:00+09:00",
+     "by": "dailymedi.com"
+    },
+    {
+     "title": "고혈압은 중증인데 제도는 '경증'…난치성 환자의 사각지대",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424345",
+     "t": "2026-12-17T06:06:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "사각지대에 놓인 '난치성 고혈압', 진단·치료 체계 확립해야",
+     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416486",
+     "t": "2026-12-17T05:58:00+09:00",
+     "by": "monews.co.kr"
     }
    ]
   },
@@ -338,48 +338,6 @@
    ]
   },
   {
-   "name": "우유",
-   "kind": "식품·제철",
-   "count": 12,
-   "angles": [
-    "먹는 법",
-    "효능",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "초고령사회, 어르신에게 우유가 필요한 이유…건강 증진 넘어 사회경제...",
-     "link": "https://www.seoul.co.kr/news/economy/2026/12/16/20261216500210?wlog_tag3=naver",
-     "t": "2026-12-16T15:32:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "어르신 우유 지원, 건강한 노후 돕고 사회경제적 부담 줄인다.",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=407795",
-     "t": "2026-12-16T14:48:00+09:00",
-     "by": "fntoday.co.kr"
-    },
-    {
-     "title": "우유자조금관리위원회, 초고령사회 영양복지... 우유 지원이 중요한 이...",
-     "link": "https://www.etoday.co.kr/news/view/2661724",
-     "t": "2026-12-16T14:40:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "다이어트 중 우유 마시면 살찐다?… 과체중·비만 성인 74명 연구 결과 는",
-     "link": "https://kormedi.com/?p=2922752",
-     "t": "2026-12-16T09:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "다이어트 중 우유 마시면 살찐다?… 과체중 비만 성인 연구 결과 보니",
-     "link": "https://kormedi.com/?p=2922752",
-     "t": "2026-12-16T09:02:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
    "name": "혈압",
    "kind": "질환·증상",
    "count": 12,
@@ -414,6 +372,88 @@
      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1435739",
      "t": "2026-12-15T16:14:00+09:00",
      "by": "daily.hankooki.com"
+    }
+   ]
+  },
+  {
+   "name": "우유",
+   "kind": "식품·제철",
+   "count": 11,
+   "angles": [
+    "먹는 법",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "겨울철 일상 속 우유 섭취 권장",
+     "link": "http://www.bokuennews.com/news/article.html?no=288837",
+     "t": "2026-12-17T09:44:00+09:00",
+     "by": "bokuennews.com"
+    },
+    {
+     "title": "초고령사회, 어르신에게 우유가 필요한 이유…건강 증진 넘어 사회경제...",
+     "link": "https://www.seoul.co.kr/news/economy/2026/12/16/20261216500210?wlog_tag3=naver",
+     "t": "2026-12-16T15:32:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "어르신 우유 지원, 건강한 노후 돕고 사회경제적 부담 줄인다.",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=407795",
+     "t": "2026-12-16T14:48:00+09:00",
+     "by": "fntoday.co.kr"
+    },
+    {
+     "title": "우유자조금관리위원회, 초고령사회 영양복지... 우유 지원이 중요한 이...",
+     "link": "https://www.etoday.co.kr/news/view/2661724",
+     "t": "2026-12-16T14:40:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "다이어트 중 우유 마시면 살찐다?… 과체중·비만 성인 74명 연구 결과 는",
+     "link": "https://kormedi.com/?p=2922752",
+     "t": "2026-12-16T09:02:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 10,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "춘해보건대학교 앵커사업단, 제2기 어르신 당뇨 안심 건강 관리 캠프 개...",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075482",
+     "t": "2026-12-17T09:36:00+09:00",
+     "by": "ksilbo.co.kr"
+    },
+    {
+     "title": "당뇨 위험 낮추는 견과류, 비밀은 장 속에 있다",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551534",
+     "t": "2026-12-17T05:52:00+09:00",
+     "by": "kpanews.co.kr"
+    },
+    {
+     "title": "꾸준히 먹었을 뿐인데 “당뇨 위험 뚝 떨어져”…장내 세균 바꾼다는 ‘...",
+     "link": "https://www.sedaily.com/article/20127339?ref=naver",
+     "t": "2026-12-16T12:14:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "“아차, 나는 당뇨 전 단계인데”… 단감, 곶감 어떻게 먹을까?",
+     "link": "https://kormedi.com/?p=2925081",
+     "t": "2026-12-15T19:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "[의학바이오게시판] \"비만약으로 소비되는 마운자로, 당뇨 급여화가 우...",
+     "link": "https://www.dongascience.com/news/view/81415",
+     "t": "2026-12-15T18:12:00+09:00",
+     "by": "dongascience.com"
     }
    ]
   },
@@ -456,88 +496,6 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71506",
      "t": "2026-12-16T16:00:00+09:00",
      "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "당뇨 위험 낮추는 견과류, 비밀은 장 속에 있다",
-     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551534",
-     "t": "2026-12-17T05:52:00+09:00",
-     "by": "kpanews.co.kr"
-    },
-    {
-     "title": "꾸준히 먹었을 뿐인데 “당뇨 위험 뚝 떨어져”…장내 세균 바꾼다는 ‘...",
-     "link": "https://www.sedaily.com/article/20127339?ref=naver",
-     "t": "2026-12-16T12:14:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "“아차, 나는 당뇨 전 단계인데”… 단감, 곶감 어떻게 먹을까?",
-     "link": "https://kormedi.com/?p=2925081",
-     "t": "2026-12-15T19:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "[의학바이오게시판] \"비만약으로 소비되는 마운자로, 당뇨 급여화가 우...",
-     "link": "https://www.dongascience.com/news/view/81415",
-     "t": "2026-12-15T18:12:00+09:00",
-     "by": "dongascience.com"
-    },
-    {
-     "title": "고혈압·당뇨 관리 지역 넓힌다…내년 센터 20곳 추가",
-     "link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/15/RQAQJPQ4PJD6HFCICXI4RQPQOM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-15T14:42:00+09:00",
-     "by": "biz.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "대학 교육, 현재 흡연 확률 10.8%p 낮추고 대장암 검진 12.9%p 높여",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632048",
-     "t": "2026-12-16T18:04:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "넥스아이 대장암 신약 후보 국가신약개발사업 우수과제 선정",
-     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172573&ref=naverpc",
-     "t": "2026-12-16T08:56:00+09:00",
-     "by": "medicaltimes.com"
-    },
-    {
-     "title": "대장암 유전적 위험 높아도 생활습관 중요…나쁜 습관 겹치면 발병 위험...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631808",
-     "t": "2026-12-16T08:42:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "키트루다도 고전한 MSS 대장암…넥스아이 ‘NXI-201’ 더했더니",
-     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336673",
-     "t": "2026-12-15T20:02:00+09:00",
-     "by": "yakup.com"
-    },
-    {
-     "title": "대변으로 대장암 징후 찾는다···지노믹트리 '얼리텍-C' 정식 임상 도...",
-     "link": "http://www.hellodd.com/news/articleView.html?idxno=114231",
-     "t": "2026-12-14T18:54:00+09:00",
-     "by": "hellodd.com"
     }
    ]
   },
@@ -623,6 +581,47 @@
    ]
   },
   {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "대학 교육, 현재 흡연 확률 10.8%p 낮추고 대장암 검진 12.9%p 높여",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632048",
+     "t": "2026-12-16T18:04:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "넥스아이 대장암 신약 후보 국가신약개발사업 우수과제 선정",
+     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172573&ref=naverpc",
+     "t": "2026-12-16T08:56:00+09:00",
+     "by": "medicaltimes.com"
+    },
+    {
+     "title": "대장암 유전적 위험 높아도 생활습관 중요…나쁜 습관 겹치면 발병 위험...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631808",
+     "t": "2026-12-16T08:42:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "키트루다도 고전한 MSS 대장암…넥스아이 ‘NXI-201’ 더했더니",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336673",
+     "t": "2026-12-15T20:02:00+09:00",
+     "by": "yakup.com"
+    },
+    {
+     "title": "대변으로 대장암 징후 찾는다···지노믹트리 '얼리텍-C' 정식 임상 도...",
+     "link": "http://www.hellodd.com/news/articleView.html?idxno=114231",
+     "t": "2026-12-14T18:54:00+09:00",
+     "by": "hellodd.com"
+    }
+   ]
+  },
+  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 7,
@@ -703,7 +702,7 @@
   {
    "name": "콜레스테롤",
    "kind": "질환·증상",
-   "count": 7,
+   "count": 6,
    "angles": [
     "부작용",
     "먹는 법"
@@ -816,36 +815,37 @@
    ]
   },
   {
-   "name": "우울증",
+   "name": "위암",
    "kind": "질환·증상",
    "count": 4,
    "angles": [
+    "효능",
     "부작용"
    ],
    "items": [
     {
-     "title": "제논 우울증 신약 후보, 투약 1주부터 증상 개선…이상반응으로 5명 중...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632078",
-     "t": "2026-12-17T08:36:00+09:00",
+     "title": "비만, 가장 흔한 위암 유형과도 연관…허리둘레 10㎝ 늘면 위암 위험 8%...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632113",
+     "t": "2026-12-17T09:20:00+09:00",
      "by": "mdtoday.co.kr"
     },
     {
-     "title": "“생선 많이 먹는 사람, 우울증 위험 17% 낮아”",
-     "link": "https://www.voakorea.com/a/8236842.html",
-     "t": "2026-12-17T06:55:00+09:00",
-     "by": "voakorea.com"
+     "title": "[명의가 사는 법]위암 로봇 수술의 대가 연세대 세브란스병원 위장관외...",
+     "link": "https://www.ikunkang.com/news/articleView.html?idxno=51885",
+     "t": "2026-12-17T08:16:00+09:00",
+     "by": "ikunkang.com"
     },
     {
-     "title": "우울증·불면증 유전적 소인 높을수록 코로나19 때 보고한 증상 더 많아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632012",
-     "t": "2026-12-16T17:30:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "고령층 앱·우울증 인식 연구 , 엔자임학술상 수상",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424031",
-     "t": "2026-12-14T09:22:00+09:00",
+     "title": "위암 일으키는 헬리코박터균, 면역항암제 치료 효과도 낮춘다",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424097",
+     "t": "2026-12-14T17:14:00+09:00",
      "by": "medipana.com"
+    },
+    {
+     "title": "위암 일으키는 헬리코박터균, 면역항암제 효과도 낮춘다",
+     "link": "http://www.doctorstimes.com/news/articleView.html?idxno=241559",
+     "t": "2026-12-14T10:38:00+09:00",
+     "by": "doctorstimes.com"
     }
    ]
   },
@@ -1089,30 +1089,30 @@
    ]
   },
   {
-   "name": "위암",
-   "kind": "질환·증상",
+   "name": "오메가3",
+   "kind": "영양제",
    "count": 3,
    "angles": [
-    "효능"
+    "에 좋은"
    ],
    "items": [
     {
-     "title": "[명의가 사는 법]위암 로봇 수술의 대가 연세대 세브란스병원 위장관외...",
-     "link": "https://www.ikunkang.com/news/articleView.html?idxno=51885",
-     "t": "2026-12-17T08:16:00+09:00",
-     "by": "ikunkang.com"
+     "title": "오메가3 풍부한 식단, 생쥐 폐암·난소암 모델서 면역치료 반응 높여",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632114",
+     "t": "2026-12-17T09:20:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "위암 일으키는 헬리코박터균, 면역항암제 치료 효과도 낮춘다",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424097",
-     "t": "2026-12-14T17:14:00+09:00",
-     "by": "medipana.com"
+     "title": "[기고문] ADHD 영양제 , '오메가3'가 아이의 집중력 개선에 도움이 될까",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145617",
+     "t": "2026-12-16T12:44:00+09:00",
+     "by": "medisobizanews.com"
     },
     {
-     "title": "위암 일으키는 헬리코박터균, 면역항암제 효과도 낮춘다",
-     "link": "http://www.doctorstimes.com/news/articleView.html?idxno=241559",
-     "t": "2026-12-14T10:38:00+09:00",
-     "by": "doctorstimes.com"
+     "title": "“콜레스테롤 관리에 좋아” 이은지 즐긴 ‘제철 방어회’… 오메가3 풍...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601137.html",
+     "t": "2026-12-16T11:01:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   }

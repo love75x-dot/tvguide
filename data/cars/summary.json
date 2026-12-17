@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:08:28.153684+09:00",
+ "updated": "2026-12-17T09:52:48.242620+09:00",
  "hot": [
   {
    "name": "싼타페",
@@ -13,9 +13,9 @@
   },
   {
    "name": "셀토스",
-   "count": 14,
+   "count": 25,
    "prev": 2,
-   "rise": -27,
+   "rise": 10,
    "moto": false,
    "why": [
     "출시"
@@ -23,27 +23,49 @@
   },
   {
    "name": "아이오닉 3",
-   "count": 6,
+   "count": 23,
    "prev": 0,
    "rise": 0,
    "moto": false,
    "why": []
   },
   {
+   "name": "G80",
+   "count": 10,
+   "prev": 0,
+   "rise": 0,
+   "moto": false,
+   "why": [
+    "출시"
+   ]
+  },
+  {
    "name": "A6",
    "count": 6,
    "prev": 0,
-   "rise": -25,
+   "rise": 13,
    "moto": false,
    "why": []
   },
   {
-   "name": "모델 Y",
-   "count": 3,
-   "prev": 1,
-   "rise": -31,
+   "name": "모델 3",
+   "count": 4,
+   "prev": 2,
+   "rise": -8,
    "moto": false,
    "why": [
+    "중고차 시세",
+    "판매 1위"
+   ]
+  },
+  {
+   "name": "모델 Y",
+   "count": 4,
+   "prev": 1,
+   "rise": 4,
+   "moto": false,
+   "why": [
+    "중고차 시세",
     "리콜",
     "보조금"
    ]
@@ -52,47 +74,25 @@
    "name": "EX30",
    "count": 3,
    "prev": 0,
-   "rise": -25,
+   "rise": 10,
    "moto": false,
    "why": []
   },
   {
-   "name": "G80",
+   "name": "그랜저",
    "count": 2,
    "prev": 0,
-   "rise": 0,
+   "rise": -3,
    "moto": false,
-   "why": [
-    "출시"
-   ]
-  },
-  {
-   "name": "모델 3",
-   "count": 2,
-   "prev": 2,
-   "rise": -8,
-   "moto": false,
-   "why": [
-    "중고차 시세"
-   ]
+   "why": []
   },
   {
    "name": "GV90",
    "count": 2,
    "prev": 3,
-   "rise": -36,
+   "rise": -5,
    "moto": false,
    "why": []
-  },
-  {
-   "name": "투싼",
-   "count": 2,
-   "prev": 0,
-   "rise": -37,
-   "moto": false,
-   "why": [
-    "판매 1위"
-   ]
   }
  ],
  "calendar": [
@@ -108,16 +108,16 @@
    "name": "셀토스",
    "status": "out",
    "date": "2026-12-17",
-   "title": "기아 셀토스, 인도 올해의 차 선정… 출시 후 12만5000대 판매",
-   "link": "https://www.press9.kr/news/articleView.html?idxno=90340",
+   "title": "기아 디 올 뉴 셀토스, '2027 인도 올해의 차' 선정…올해 출시 첫해 12만...",
+   "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9692",
    "moto": false
   },
   {
    "name": "G80",
    "status": "out",
    "date": "2026-12-17",
-   "title": "제네시스, 'G80 하이브리드' 출시",
-   "link": "https://www.yna.co.kr/view/PYH20261217020600013?input=1196m",
+   "title": "제네시스, 'G80 하이브리드' 출시...렉스서와 벤츠는?",
+   "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174104",
    "moto": false
   }
  ]

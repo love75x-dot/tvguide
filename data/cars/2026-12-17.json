@@ -1,15 +1,1384 @@
 {
  "date": "2026-12-17",
- "updated": "2026-12-17T09:08:28.153684+09:00",
+ "updated": "2026-12-17T09:52:48.242620+09:00",
  "articles": [
+  {
+   "title": "2027년형 가격 인상 앞두고… CN모터스, 카니발 하이리무진 조건 조정",
+   "link": "https://economist.co.kr/article/view/ecn202612170009",
+   "t": "2026-12-17T09:53:00+09:00",
+   "by": "economist.co.kr",
+   "tags": [
+    "신차"
+   ],
+   "cars": [
+    "카니발"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "HL그룹, 車 전동화 기술 로봇·드론에 적용…4개 계열사 CES 참가",
+   "link": "https://www.donga.com/news/Economy/article/all/20261217/135216457/1",
+   "t": "2026-12-17T09:53:00+09:00",
+   "by": "donga.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "최대호 안양시장, ‘올해의 CEO’ 선정…AI· 자율주행 행정 접목",
+   "link": "https://www.munhwa.com/article/11639347?ref=naver",
+   "t": "2026-12-17T09:53:00+09:00",
+   "by": "munhwa.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "트레이스트로닉 CEO \"차량 SW 개발비, 자동화로 80% 줄일 수 있다\"",
+   "link": "https://www.thelec.kr/news/articleView.html?idxno=66935",
+   "t": "2026-12-17T09:52:00+09:00",
+   "by": "thelec.kr",
+   "tags": [
+    "신차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차 아이오닉 3, 유럽 안전도 평가 최고 등급…아이오닉 전 차종 ‘...",
+   "link": "https://www.thepowernews.co.kr/view.php?ud=202612170949545884de3f0aa1be_7",
+   "t": "2026-12-17T09:52:00+09:00",
+   "by": "thepowernews.co.kr",
+   "tags": [
+    "현대",
+    "전기차"
+   ],
+   "cars": [
+    "아이오닉 3"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "하나금융그룹, ESG 스타트업 11곳에 14억원 투자",
+   "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307288",
+   "t": "2026-12-17T09:52:00+09:00",
+   "by": "newsquest.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "HL그룹, CES 2027서 모빌리티·로봇·AI 혁신 기술 선보이며 사업 영역 확...",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515079",
+   "t": "2026-12-17T09:52:00+09:00",
+   "by": "pinpointnews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "오토노머스에이투지, 레벨4 안전성 평가 지원…E2E 자율주행 AI도 공개",
+   "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89450",
+   "t": "2026-12-17T09:52:00+09:00",
+   "by": "pointe.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "\"전국 공무원이 직접 뽑았다\"…최대호 안양시장 '2026년 올해의 지방자...",
+   "link": "https://www.fnnews.com/news/202612170942409734",
+   "t": "2026-12-17T09:51:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차 아이오닉 3, 유로 NCAP '별 다섯'…안전성 재입증",
+   "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307320",
+   "t": "2026-12-17T09:50:00+09:00",
+   "by": "financialpost.co.kr",
+   "tags": [
+    "신차",
+    "현대",
+    "전기차"
+   ],
+   "cars": [
+    "아이오닉 3"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "EU·인도, 20억명 시장 묶는 FTA 서명…내년 중반 발효 전망",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=02210726645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "t": "2026-12-17T09:49:00+09:00",
+   "by": "edaily.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "롯데렌터카, 신차 장기렌트 최장 6년으로···그랜저 월 대여료 3년 계...",
+   "link": "https://www.smartbizn.com/news/articleView.html?idxno=162710",
+   "t": "2026-12-17T09:48:00+09:00",
+   "by": "smartbizn.com",
+   "tags": [
+    "현대",
+    "전기차"
+   ],
+   "cars": [
+    "그랜저"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "제네시스, 'G80 하이브리드' 출시...렉스서와 벤츠는?",
+   "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174104",
+   "t": "2026-12-17T09:48:00+09:00",
+   "by": "choicenews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [
+    "G80"
+   ],
+   "flags": [
+    "출시"
+   ],
+   "moto": false
+  },
+  {
+   "title": "도심 유턴·긴급차 대응⋯ 에이투지, 레벨4 자율주행 개발",
+   "link": "https://www.viva100.com/article/20261217500352",
+   "t": "2026-12-17T09:48:00+09:00",
+   "by": "viva100.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차 아이오닉 3, 유럽 안전성 평가 '별 다섯'…전 모델 최고 등급",
+   "link": "https://www.news1.kr/industry/auto-industry/6389779",
+   "t": "2026-12-17T09:47:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "현대",
+    "전기차"
+   ],
+   "cars": [
+    "아이오닉 3"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "‘익숙한 차 그대로’…롯데렌터카, 신차 장기렌터카 계약기간 최장 72...",
+   "link": "https://biz.heraldcorp.com/article/10972261?ref=naver",
+   "t": "2026-12-17T09:47:00+09:00",
+   "by": "biz.heraldcorp.com",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "SK인텔릭스, 웰니스 로봇 '나무엑스'에 자율주행 ·AI 기술 더한다",
+   "link": "https://www.gokorea.kr/news/articleView.html?idxno=889538",
+   "t": "2026-12-17T09:46:00+09:00",
+   "by": "gokorea.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "KB차차차, 수입 전기차 중고 판매 1위는 테슬라 모델3",
+   "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126941",
+   "t": "2026-12-17T09:46:00+09:00",
+   "by": "delighti.co.kr",
+   "tags": [
+    "중고차·시세"
+   ],
+   "cars": [
+    "모델 3"
+   ],
+   "flags": [
+    "판매 1위",
+    "중고차 시세"
+   ],
+   "moto": false
+  },
+  {
+   "title": "제네시스, 첫 후륜 하이브리드 세단 'G80' 출시 …연비 14.1km/ℓ",
+   "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93945",
+   "t": "2026-12-17T09:44:00+09:00",
+   "by": "worktoday.co.kr",
+   "tags": [
+    "신차",
+    "제네시스",
+    "전기차"
+   ],
+   "cars": [
+    "G80"
+   ],
+   "flags": [
+    "출시"
+   ],
+   "moto": false
+  },
+  {
+   "title": "EU, 韓 자동차 부품마저 유럽산서 제외 추진 … 車 부품업계 '빨간불'",
+   "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750059.html",
+   "t": "2026-12-17T09:44:00+09:00",
+   "by": "biz.newdaily.co.kr",
+   "tags": [
+    "현대",
+    "기아",
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "SK인텔릭스, 웰니스 로봇 '나무엑스' 자율주행 ·AI 기능 고도화",
+   "link": "https://daily.hankooki.com/news/articleView.html?idxno=1436407",
+   "t": "2026-12-17T09:44:00+09:00",
+   "by": "daily.hankooki.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "하나금융, ESG 스타트업 성장 뒷받침...누적 투자 104.5억원",
+   "link": "https://www.fnnews.com/news/202612170857256791",
+   "t": "2026-12-17T09:44:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "“기름값만 한 달에 700만원” 빚내서 2억짜리 트럭 샀는데…美서 ‘운...",
+   "link": "https://www.sedaily.com/article/20127756?ref=naver",
+   "t": "2026-12-17T09:44:00+09:00",
+   "by": "sedaily.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "기아 셀토스, 인도서 ‘2027 올해의 차’ 수상",
+   "link": "https://www.sedaily.com/article/20127754?ref=naver",
+   "t": "2026-12-17T09:42:00+09:00",
+   "by": "sedaily.com",
+   "tags": [
+    "신차",
+    "기아"
+   ],
+   "cars": [
+    "셀토스"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "'작지만 강하다'… 현대차 아이오닉 3, 유럽서 안전성 최고 등급",
+   "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065573491716994",
+   "t": "2026-12-17T09:42:00+09:00",
+   "by": "megaeconomy.co.kr",
+   "tags": [
+    "현대",
+    "전기차"
+   ],
+   "cars": [
+    "아이오닉 3"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차 아이오닉 3, 유로 NCAP 안전성 평가서 최고 등급 획득",
+   "link": "https://www.thebigdata.co.kr/view.php?ud=202612170938164160ecbf9426b_23",
+   "t": "2026-12-17T09:42:00+09:00",
+   "by": "thebigdata.co.kr",
+   "tags": [
+    "현대",
+    "전기차"
+   ],
+   "cars": [
+    "아이오닉 3"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "오토노머스에이투지, 레벨4 자율주행 안전성 평가기술 개발 참여",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895288",
+   "t": "2026-12-17T09:42:00+09:00",
+   "by": "hansbiz.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "SK인텔릭스, 웰니스 로봇 '나무엑스' 업데이트... 자율주행 ·PHR 연동 적용",
+   "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=276465",
+   "t": "2026-12-17T09:42:00+09:00",
+   "by": "asiaa.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[CES 2027] HL그룹, 섀시 기술 로봇ㆍ드론으로 확장…4개 계열사 합동 부...",
+   "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612170921185210703",
+   "t": "2026-12-17T09:42:00+09:00",
+   "by": "dnews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[초점] 배달라이더, 왜 아파트 앞에서 분신 시도 했을까",
+   "link": "http://www.newswatch.kr/news/articleView.html?idxno=82384",
+   "t": "2026-12-17T09:40:00+09:00",
+   "by": "newswatch.kr",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "HL그룹, CES서 ‘로봇·드론’ 확장한 섀시 기술 선보인다",
+   "link": "https://biz.heraldcorp.com/article/10972241?ref=naver",
+   "t": "2026-12-17T09:40:00+09:00",
+   "by": "biz.heraldcorp.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "하나금융, ESG 스타트업 11곳에 14억 투자...KB · 신한금융은?",
+   "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174103",
+   "t": "2026-12-17T09:40:00+09:00",
+   "by": "choicenews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "하나금융, AI까지 품은 'ESG 더블임팩트'…스타트업 11곳에 14억 투자",
+   "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69703",
+   "t": "2026-12-17T09:40:00+09:00",
+   "by": "newsroad.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "기아 셀토스, 마힌드라·타타·닛산 꺾고 '인도 올해의 차' 정상 등극",
+   "link": "https://www.newsis.com/view/NISX20261217_0003912643",
+   "t": "2026-12-17T09:39:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "신차",
+    "현대",
+    "기아"
+   ],
+   "cars": [
+    "셀토스"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "기아 디 올 뉴 셀토스, '2027 인도 올해의 차' 선정…올해 출시 첫해 12만...",
+   "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9692",
+   "t": "2026-12-17T09:38:00+09:00",
+   "by": "moneystorm.kr",
+   "tags": [
+    "신차",
+    "기아",
+    "판매·순위"
+   ],
+   "cars": [
+    "셀토스"
+   ],
+   "flags": [
+    "출시"
+   ],
+   "moto": false
+  },
+  {
+   "title": "소형 전기차도 안전성 최고… 현대차 아이오닉 유로 NCAP 최고 등급",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=02148406645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "t": "2026-12-17T09:38:00+09:00",
+   "by": "edaily.co.kr",
+   "tags": [
+    "현대",
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[디지털포스트 모닝픽] '해킹' 도미노... 10월까지 신고 1021건, 유출 703...",
+   "link": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61702",
+   "t": "2026-12-17T09:38:00+09:00",
+   "by": "ilovepc.co.kr",
+   "tags": [
+    "기아",
+    "수입차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[아침신문 깊이 읽기·12.17] 무인택시 경쟁하는 세계, 버스 타기 힘든 ...",
+   "link": "http://kor.theasian.asia/archives/426070",
+   "t": "2026-12-17T09:38:00+09:00",
+   "by": "kor.theasian.asia",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "충돌 뒤 2차 사고까지 막는다…아이오닉 3, 유럽 안전평가 ‘최고등급’",
+   "link": "https://www.dailian.co.kr/news/view/1728421/?sc=Naver",
+   "t": "2026-12-17T09:37:00+09:00",
+   "by": "dailian.co.kr",
+   "tags": [
+    "현대",
+    "전기차"
+   ],
+   "cars": [
+    "아이오닉 3"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "기아 셀토스 '올해의 차'…국민 SUV 이어 인도 제패",
+   "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307299",
+   "t": "2026-12-17T09:36:00+09:00",
+   "by": "financialpost.co.kr",
+   "tags": [
+    "신차",
+    "기아",
+    "전기차"
+   ],
+   "cars": [
+    "셀토스"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "“아이오닉3도 별 5개”… 현대차 , 아이오닉 전 차종 유로NCAP 최고 등급",
+   "link": "https://www.mk.co.kr/article/12236437",
+   "t": "2026-12-17T09:36:00+09:00",
+   "by": "mk.co.kr",
+   "tags": [
+    "현대",
+    "전기차"
+   ],
+   "cars": [
+    "아이오닉 3"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "英 '올해의 소형차' 현대차 아이오닉 3, 안전평가도 '별 다섯' 최고 등급",
+   "link": "https://www.newsis.com/view/NISX20261217_0003912635",
+   "t": "2026-12-17T09:36:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "현대",
+    "전기차"
+   ],
+   "cars": [
+    "아이오닉 3"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "하나금융, ESG 스타트업 11곳에 14억원 투자…AI 분야 지원 확대",
+   "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82767",
+   "t": "2026-12-17T09:36:00+09:00",
+   "by": "issuenbiz.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "한자연, 달 탐사 로버 시제품 공개…우주 모빌리티 개발 본격화",
+   "link": "https://www.etoday.co.kr/news/view/2662038",
+   "t": "2026-12-17T09:36:00+09:00",
+   "by": "etoday.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "SK인텔릭스, 웰니스 로봇 '나무엑스' 고도화… 자율주행 ·맞춤형 AI 강화",
+   "link": "https://www.ddaily.co.kr/page/view/2026121709021698559",
+   "t": "2026-12-17T09:36:00+09:00",
+   "by": "ddaily.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "인도 최고 권위 자동차상에 기아 디 올 뉴 셀토스",
+   "link": "http://www.sisacast.kr/news/articleView.html?idxno=103285",
+   "t": "2026-12-17T09:34:00+09:00",
+   "by": "sisacast.kr",
+   "tags": [
+    "신차",
+    "기아"
+   ],
+   "cars": [
+    "셀토스"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "하나금융, ESG 스타트업 11개사에 14억원 투자…혁신기업 육성",
+   "link": "https://www.ziksir.com/news/articleView.html?idxno=157325",
+   "t": "2026-12-17T09:34:00+09:00",
+   "by": "ziksir.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "판매도 안전도도 인정받았다…기아 셀토스, 인도 올해의 차 등극",
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000094440",
+   "t": "2026-12-17T09:32:00+09:00",
+   "by": "jnilbo.com",
+   "tags": [
+    "신차",
+    "기아",
+    "판매·순위"
+   ],
+   "cars": [
+    "셀토스"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차 아이오닉 3, 유로 NCAP 안전도 평가서 '파이브 스타' 획득",
+   "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108905",
+   "t": "2026-12-17T09:32:00+09:00",
+   "by": "womentimes.co.kr",
+   "tags": [
+    "현대",
+    "전기차"
+   ],
+   "cars": [
+    "아이오닉 3"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "제네시스, 후륜 기반 G80 하이브리드 출시",
+   "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450036",
+   "t": "2026-12-17T09:32:00+09:00",
+   "by": "einfomax.co.kr",
+   "tags": [
+    "현대"
+   ],
+   "cars": [
+    "G80"
+   ],
+   "flags": [
+    "출시"
+   ],
+   "moto": false
+  },
+  {
+   "title": "롯데렌터카, 신차 장기렌트 최장 72개월 확대…월 납입 부담 낮췄다",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895234",
+   "t": "2026-12-17T09:32:00+09:00",
+   "by": "hansbiz.co.kr",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "“독일 자동차는 끝났다” 오열…중국차 시승하다 눈물 흘린 독일차 전...",
+   "link": "https://www.sedaily.com/article/20127747?ref=naver",
+   "t": "2026-12-17T09:32:00+09:00",
+   "by": "sedaily.com",
+   "tags": [
+    "전기차",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[해외브리핑] EU '메이드 인 유럽' 대상국서 韓·日 제외...17일 표결",
+   "link": "https://www.esgeconomy.com/news/articleView.html?idxno=17802",
+   "t": "2026-12-17T09:32:00+09:00",
+   "by": "esgeconomy.com",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "버려지는 LFP 배터리도 돈 되는 자원으로…포항시, '재활용 기술개발 실...",
+   "link": "http://www.inews24.com/view/2038226",
+   "t": "2026-12-17T09:32:00+09:00",
+   "by": "inews24.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "관세 로도 中 못 꺾은 트럼프..日 \"미중 협상 주도권 시진핑에\"",
+   "link": "https://www.fnnews.com/news/202612170910470440",
+   "t": "2026-12-17T09:32:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차 아이오닉3, 유로 안정성 평가서 최고 등급 받아",
+   "link": "http://www.inews24.com/view/2038353",
+   "t": "2026-12-17T09:31:00+09:00",
+   "by": "inews24.com",
+   "tags": [
+    "현대",
+    "전기차"
+   ],
+   "cars": [
+    "아이오닉 3"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "\"3000만원대 PHEV 시대 열렸다\"…BYD가 문턱 낮추고 뷰익·KGM 가세",
+   "link": "https://www.gpkorea.com/news/articleView.html?idxno=149715",
+   "t": "2026-12-17T09:30:00+09:00",
+   "by": "gpkorea.com",
+   "tags": [
+    "신차",
+    "KGM·르노·GM",
+    "수입차",
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "소형 전기차도 '별 다섯'…현대차 아이오닉 3, 유럽 안전도 평가 최고 등...",
+   "link": "https://www.gpkorea.com/news/articleView.html?idxno=149723",
+   "t": "2026-12-17T09:30:00+09:00",
+   "by": "gpkorea.com",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "전기차",
+    "판매·순위"
+   ],
+   "cars": [
+    "아이오닉 3"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차 아이오닉 3, 유로 NCAP 최고 등급…전기차 4종 모두 '5성'",
+   "link": "https://www.m-i.kr/news/articleView.html?idxno=2032078",
+   "t": "2026-12-17T09:30:00+09:00",
+   "by": "m-i.kr",
+   "tags": [
+    "현대",
+    "전기차"
+   ],
+   "cars": [
+    "아이오닉 3"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "건설현장부터 음식 주문까지… 기업들, AI 활용 영역 넓힌다",
+   "link": "https://www.pressman.kr/news/articleView.html?idxno=105008",
+   "t": "2026-12-17T09:30:00+09:00",
+   "by": "pressman.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "하나금융그룹, 2026 ESG 더블임팩트 매칭펀드 데모데이 개최…11개사에 ...",
+   "link": "http://www.ttlnews.com/news/articleView.html?idxno=3173235",
+   "t": "2026-12-17T09:30:00+09:00",
+   "by": "ttlnews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "모바일 메신저·플랫폼을 넘어… 카카오 ‘AI 초연결 시대’ 연다[K헤리...",
+   "link": "https://www.munhwa.com/article/11639338?ref=naver",
+   "t": "2026-12-17T09:29:00+09:00",
+   "by": "munhwa.com",
+   "tags": [
+    "현대"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "제네시스, G80 하이브리드 출시 …글로벌 판매·수익성 잡는다",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=02102486645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "t": "2026-12-17T09:29:00+09:00",
+   "by": "edaily.co.kr",
+   "tags": [
+    "현대"
+   ],
+   "cars": [
+    "G80"
+   ],
+   "flags": [
+    "출시"
+   ],
+   "moto": false
+  },
+  {
+   "title": "두산밥캣 ‘농가 일손덜기’ 70년… AI 달고 ‘ 자율 작업 로더’로 진화...",
+   "link": "https://www.munhwa.com/article/11639339?ref=naver",
+   "t": "2026-12-17T09:29:00+09:00",
+   "by": "munhwa.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "제네시스, 후륜 기반 2.5 'G80 하이브리드' 출시",
+   "link": "http://www.finomy.com/news/articleView.html?idxno=270239",
+   "t": "2026-12-17T09:28:00+09:00",
+   "by": "finomy.com",
+   "tags": [
+    "신차",
+    "제네시스"
+   ],
+   "cars": [
+    "G80"
+   ],
+   "flags": [
+    "출시"
+   ],
+   "moto": false
+  },
+  {
+   "title": "유모스원, 물류·모빌리티 통합 브랜드 '잇' 공개",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895232",
+   "t": "2026-12-17T09:28:00+09:00",
+   "by": "hansbiz.co.kr",
+   "tags": [
+    "현대",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "김정관, 러트닉에 \"301조 조사, 기존 15% 관세 수준 존중돼야\"",
+   "link": "https://www.newsis.com/view/NISX20261217_0003912612",
+   "t": "2026-12-17T09:28:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "기아 셀토스, 인도 출시 첫해 12만5000대 판매…‘2027 인도 올해의 차’",
+   "link": "https://www.mk.co.kr/article/12236417",
+   "t": "2026-12-17T09:26:00+09:00",
+   "by": "mk.co.kr",
+   "tags": [
+    "신차",
+    "기아"
+   ],
+   "cars": [
+    "셀토스"
+   ],
+   "flags": [
+    "출시"
+   ],
+   "moto": false
+  },
+  {
+   "title": "현대차 , '아이오닉 3' 유럽서 최고 안전 등급 획득해",
+   "link": "http://autotimes.co.kr/detail.php?number=690430&thread=27",
+   "t": "2026-12-17T09:26:00+09:00",
+   "by": "autotimes.co.kr",
+   "tags": [
+    "현대"
+   ],
+   "cars": [
+    "아이오닉 3"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "한국산 자동차 부품 '메이드 인 EU' 대상에서 제외되나...車업계 촉각",
+   "link": "https://www.livebiz.today/news/articleView.html?idxno=207732",
+   "t": "2026-12-17T09:26:00+09:00",
+   "by": "livebiz.today",
+   "tags": [
+    "현대",
+    "기아",
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "제네시스 첫 하이브리드 세단 G80 국내 출시 …6880만원",
+   "link": "https://www.news1.kr/industry/auto-industry/6389743",
+   "t": "2026-12-17T09:26:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "현대"
+   ],
+   "cars": [
+    "G80"
+   ],
+   "flags": [
+    "출시"
+   ],
+   "moto": false
+  },
+  {
+   "title": "롯데렌터카, 신차 장기렌트 계약 기간 '최장 6년'으로 확대",
+   "link": "https://www.fnnews.com/news/202612170921192424",
+   "t": "2026-12-17T09:26:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "HL그룹, CES 2027서 로봇·드론 기술 공개…미래 모빌리티 시장 공략",
+   "link": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526602",
+   "t": "2026-12-17T09:26:00+09:00",
+   "by": "ilyoseoul.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "하나금융그룹, ESG 스타트업 11개사에 14억원 투자 확정",
+   "link": "https://www.kmaeil.com/news/articleView.html?idxno=662511",
+   "t": "2026-12-17T09:26:00+09:00",
+   "by": "kmaeil.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "HL그룹, CES서 360도 도는 섀시 공개…로봇·드론으로 기술 확장",
+   "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307277",
+   "t": "2026-12-17T09:26:00+09:00",
+   "by": "newsquest.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "유럽선 '별 다섯', 인도선 '올해의 차'…현대차·기아 글로벌 경쟁력 입...",
+   "link": "https://www.ajunews.com/view/20261217091427128",
+   "t": "2026-12-17T09:24:00+09:00",
+   "by": "ajunews.com",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "기아 셀토스, 인도 '2027 올해의 차' 선정…현지 SUV 시장 경쟁력 입증",
+   "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93939",
+   "t": "2026-12-17T09:24:00+09:00",
+   "by": "worktoday.co.kr",
+   "tags": [
+    "신차",
+    "기아",
+    "판매·순위"
+   ],
+   "cars": [
+    "셀토스"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차 아이오닉 3, 유로 NCAP 별 다섯 획득…아이오닉 전 모델 최고등급",
+   "link": "https://www.handmk.com/news/articleView.html?idxno=46139",
+   "t": "2026-12-17T09:24:00+09:00",
+   "by": "handmk.com",
+   "tags": [
+    "현대",
+    "전기차"
+   ],
+   "cars": [
+    "아이오닉 3"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "韓 자동차 부품 '유럽산' 인정에 적신호···EU 의장국, 우대 조항 삭제",
+   "link": "https://www.smartbizn.com/news/articleView.html?idxno=162702",
+   "t": "2026-12-17T09:24:00+09:00",
+   "by": "smartbizn.com",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "EU '메이드 인 유럽' 수정안서 韓·日 자동차 부품 제외...국내 車업계 ...",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=571664",
+   "t": "2026-12-17T09:24:00+09:00",
+   "by": "joongangenews.com",
+   "tags": [
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "하나금융, ESG 스타트업에 14억원 지원…AI 기업까지 투자 확대",
+   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322278",
+   "t": "2026-12-17T09:24:00+09:00",
+   "by": "wolyo.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "내년 자동차 산업 '지역화·수익성·피지컬 AI' 핵심",
+   "link": "https://www.press9.kr/news/articleView.html?idxno=90353",
+   "t": "2026-12-17T09:22:00+09:00",
+   "by": "press9.kr",
+   "tags": [
+    "신차",
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "기아 셀토스, 인도서 마힌드라·타타 제쳤다…‘올해의 차’ 등극",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=02092646645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "t": "2026-12-17T09:22:00+09:00",
+   "by": "edaily.co.kr",
+   "tags": [
+    "신차",
+    "기아"
+   ],
+   "cars": [
+    "셀토스"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차 아이오닉, 유럽 안전성평가 '싹슬이'...5·6·9 이어 3까지 '최고...",
+   "link": "https://thetracker.co.kr/View.aspx?No=4362405",
+   "t": "2026-12-17T09:21:00+09:00",
+   "by": "thetracker.co.kr",
+   "tags": [
+    "현대"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차 아이오닉3, 유럽 안전성 평가서 별 5개 최고 안전등급",
+   "link": "https://www.yna.co.kr/view/AKR20261217039200003?input=1195m",
+   "t": "2026-12-17T09:21:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "현대"
+   ],
+   "cars": [
+    "아이오닉 3"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "기아 \"디 올 뉴 셀토스, '2027 인도 올해의 차' 수상\"...과제는?",
+   "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174101",
+   "t": "2026-12-17T09:20:00+09:00",
+   "by": "choicenews.co.kr",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "전기차",
+    "판매·순위"
+   ],
+   "cars": [
+    "셀토스"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "美 제조업 생산 19개월 만에 위축 전환…4분기 성장 둔화·대미 수출 경...",
+   "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330337",
+   "t": "2026-12-17T09:18:00+09:00",
+   "by": "pointdaily.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "기아, 신형 셀토스 ‘2027 인도 올해의 차’ 수상",
+   "link": "http://autotimes.co.kr/detail.php?number=690428&thread=27",
+   "t": "2026-12-17T09:16:00+09:00",
+   "by": "autotimes.co.kr",
+   "tags": [
+    "신차",
+    "기아"
+   ],
+   "cars": [
+    "셀토스"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차 아이오닉 3, 유로 NCAP서 최고 안전 등급 '별 5개' 획득",
+   "link": "https://www.fnnews.com/news/202612170911407360",
+   "t": "2026-12-17T09:16:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "현대"
+   ],
+   "cars": [
+    "아이오닉 3"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "롯데렌터카, 신차 장기렌터카 계약기간 최장 72개월까지 확대",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515070",
+   "t": "2026-12-17T09:16:00+09:00",
+   "by": "pinpointnews.co.kr",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "HL그룹, CES 2027서 미래 기술 공개…車 부품 넘어 로봇·드론까지",
+   "link": "https://www.etoday.co.kr/news/view/2662019",
+   "t": "2026-12-17T09:16:00+09:00",
+   "by": "etoday.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "수입 전기 중고차도 '테슬라 천하'…모델3·모델Y 1·2위",
+   "link": "https://www.m-i.kr/news/articleView.html?idxno=2032076",
+   "t": "2026-12-17T09:16:00+09:00",
+   "by": "m-i.kr",
+   "tags": [
+    "판매·순위",
+    "중고차·시세"
+   ],
+   "cars": [
+    "모델 Y",
+    "모델 3"
+   ],
+   "flags": [
+    "중고차 시세"
+   ],
+   "moto": false
+  },
+  {
+   "title": "제네시스, 대표 세단 G80에 하이브리드 추가",
+   "link": "https://daily.hankooki.com/news/articleView.html?idxno=1436368",
+   "t": "2026-12-17T09:14:00+09:00",
+   "by": "daily.hankooki.com",
+   "tags": [
+    "신차",
+    "제네시스"
+   ],
+   "cars": [
+    "G80"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "HL그룹, CES 2027서 자동차 기술 로봇·드론 확장 전략 공개",
+   "link": "https://www.smarttoday.co.kr/ko-kr/articles/114699",
+   "t": "2026-12-17T09:14:00+09:00",
+   "by": "smarttoday.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "EU 순회의장국, '메이드 인 유럽' 대상서 한·일 제외 제안…17일 표결",
+   "link": "https://www.newspim.com/news/view/20261217000201",
+   "t": "2026-12-17T09:13:00+09:00",
+   "by": "newspim.com",
+   "tags": [
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "제네시스, 'G80 하이브리드' 출시 …세단으로 하이브리드 라인업 확대",
+   "link": "https://www.ziksir.com/news/articleView.html?idxno=157317",
+   "t": "2026-12-17T09:12:00+09:00",
+   "by": "ziksir.com",
+   "tags": [
+    "신차",
+    "제네시스",
+    "전기차"
+   ],
+   "cars": [
+    "G80"
+   ],
+   "flags": [
+    "출시"
+   ],
+   "moto": false
+  },
+  {
+   "title": "HSBC \"자동차주 부진 속 빛나는 GM\"…투자 의견 '매수' 상향·목표가 105...",
+   "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450023",
+   "t": "2026-12-17T09:12:00+09:00",
+   "by": "einfomax.co.kr",
+   "tags": [
+    "신차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차 아이오닉 3, 유럽 안전성 평가서 최고 등급 획득",
+   "link": "https://www.etoday.co.kr/news/view/2662010",
+   "t": "2026-12-17T09:12:00+09:00",
+   "by": "etoday.co.kr",
+   "tags": [
+    "현대",
+    "전기차"
+   ],
+   "cars": [
+    "아이오닉 3"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "유럽도 뚫은 테슬라 FSD…중국산 상륙 초읽기에 韓 완성차 비상",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895173",
+   "t": "2026-12-17T09:12:00+09:00",
+   "by": "hansbiz.co.kr",
+   "tags": [
+    "기아",
+    "수입차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "금시세·금값 17일",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612170077",
+   "t": "2026-12-17T09:12:00+09:00",
+   "by": "bntnews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
   {
    "title": "현대차 아이오닉 3, 유로 NCAP 최고 안전등급 획득…아이오닉 전 라인업...",
    "link": "https://www.press9.kr/news/articleView.html?idxno=90349",
    "t": "2026-12-17T09:08:00+09:00",
    "by": "press9.kr",
    "tags": [
-    "현대",
-    "전기차"
+    "전기차",
+    "현대"
    ],
    "cars": [
     "아이오닉 3"
@@ -36,8 +1405,8 @@
    "by": "newsis.com",
    "tags": [
     "신차",
-    "제네시스",
     "전기차",
+    "제네시스",
     "판매·순위"
    ],
    "cars": [
@@ -52,8 +1421,8 @@
    "t": "2026-12-17T09:06:00+09:00",
    "by": "etoday.co.kr",
    "tags": [
-    "신차",
-    "기아"
+    "기아",
+    "신차"
    ],
    "cars": [
     "셀토스"
@@ -67,8 +1436,8 @@
    "t": "2026-12-17T09:06:00+09:00",
    "by": "mk.co.kr",
    "tags": [
-    "전기차",
-    "업계 이슈"
+    "업계 이슈",
+    "전기차"
    ],
    "cars": [],
    "flags": [],
@@ -224,8 +1593,8 @@
    "t": "2026-12-17T09:01:00+09:00",
    "by": "view.asiae.co.kr",
    "tags": [
-    "현대",
-    "전기차"
+    "전기차",
+    "현대"
    ],
    "cars": [
     "아이오닉 3"
@@ -239,8 +1608,8 @@
    "t": "2026-12-17T09:00:00+09:00",
    "by": "biz.heraldcorp.com",
    "tags": [
-    "신차",
-    "기아"
+    "기아",
+    "신차"
    ],
    "cars": [
     "셀토스"
@@ -254,11 +1623,11 @@
    "t": "2026-12-17T09:00:00+09:00",
    "by": "globale.co.kr",
    "tags": [
-    "현대",
     "기아",
-    "제네시스",
     "업계 이슈",
-    "판매·순위"
+    "제네시스",
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -357,8 +1726,8 @@
    "t": "2026-12-17T08:57:00+09:00",
    "by": "yna.co.kr",
    "tags": [
-    "현대",
-    "기아"
+    "기아",
+    "현대"
    ],
    "cars": [
     "G80"
@@ -375,8 +1744,8 @@
    "by": "autotimes.co.kr",
    "tags": [
     "신차",
-    "현대",
-    "업계 이슈"
+    "업계 이슈",
+    "현대"
    ],
    "cars": [
     "싼타페"
@@ -390,8 +1759,8 @@
    "t": "2026-12-17T08:56:00+09:00",
    "by": "newsclaim.co.kr",
    "tags": [
-    "현대",
-    "전기차"
+    "전기차",
+    "현대"
    ],
    "cars": [
     "아이오닉 3"
@@ -429,8 +1798,8 @@
    "t": "2026-12-17T08:54:00+09:00",
    "by": "press9.kr",
    "tags": [
-    "신차",
-    "기아"
+    "기아",
+    "신차"
    ],
    "cars": [
     "셀토스"
@@ -446,10 +1815,10 @@
    "t": "2026-12-17T08:54:00+09:00",
    "by": "sentv.co.kr",
    "tags": [
-    "신차",
-    "현대",
     "기아",
-    "전기차"
+    "신차",
+    "전기차",
+    "현대"
    ],
    "cars": [
     "셀토스",
@@ -465,8 +1834,8 @@
    "by": "megaeconomy.co.kr",
    "tags": [
     "전기차",
-    "판매·순위",
-    "중고차·시세"
+    "중고차·시세",
+    "판매·순위"
    ],
    "cars": [
     "모델 3"
@@ -530,8 +1899,8 @@
    "t": "2026-12-17T08:52:00+09:00",
    "by": "view.asiae.co.kr",
    "tags": [
-    "신차",
-    "기아"
+    "기아",
+    "신차"
    ],
    "cars": [
     "셀토스"
@@ -545,8 +1914,8 @@
    "t": "2026-12-17T08:52:00+09:00",
    "by": "zdnet.co.kr",
    "tags": [
-    "신차",
-    "기아"
+    "기아",
+    "신차"
    ],
    "cars": [
     "셀토스"
@@ -587,8 +1956,8 @@
    "t": "2026-12-17T08:51:00+09:00",
    "by": "fnnews.com",
    "tags": [
-    "신차",
     "기아",
+    "신차",
     "판매·순위"
    ],
    "cars": [
@@ -630,8 +1999,8 @@
    "t": "2026-12-17T08:50:00+09:00",
    "by": "getnews.co.kr",
    "tags": [
-    "전기차",
-    "업계 이슈"
+    "업계 이슈",
+    "전기차"
    ],
    "cars": [],
    "flags": [],
@@ -691,9 +2060,9 @@
    "t": "2026-12-17T08:48:00+09:00",
    "by": "ajunews.com",
    "tags": [
-    "전기차",
+    "리콜·결함",
     "업계 이슈",
-    "리콜·결함"
+    "전기차"
    ],
    "cars": [],
    "flags": [],
@@ -717,8 +2086,8 @@
    "t": "2026-12-17T08:47:00+09:00",
    "by": "mt.co.kr",
    "tags": [
-    "신차",
-    "기아"
+    "기아",
+    "신차"
    ],
    "cars": [
     "셀토스"
@@ -734,8 +2103,8 @@
    "t": "2026-12-17T08:47:00+09:00",
    "by": "yna.co.kr",
    "tags": [
-    "신차",
-    "기아"
+    "기아",
+    "신차"
    ],
    "cars": [
     "셀토스"
@@ -761,8 +2130,8 @@
    "t": "2026-12-17T08:45:00+09:00",
    "by": "imaeil.com",
    "tags": [
-    "신차",
-    "수입차"
+    "수입차",
+    "신차"
    ],
    "cars": [],
    "flags": [],
@@ -774,8 +2143,8 @@
    "t": "2026-12-17T08:42:00+09:00",
    "by": "newsroad.co.kr",
    "tags": [
-    "신차",
-    "기아"
+    "기아",
+    "신차"
    ],
    "cars": [
     "셀토스"
@@ -813,8 +2182,8 @@
    "t": "2026-12-17T08:42:00+09:00",
    "by": "thefairnews.co.kr",
    "tags": [
-    "판매·순위",
-    "중고차·시세"
+    "중고차·시세",
+    "판매·순위"
    ],
    "cars": [
     "모델 3"
@@ -866,8 +2235,8 @@
    "t": "2026-12-17T08:31:00+09:00",
    "by": "dt.co.kr",
    "tags": [
-    "전기차",
-    "업계 이슈"
+    "업계 이슈",
+    "전기차"
    ],
    "cars": [],
    "flags": [],

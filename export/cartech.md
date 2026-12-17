@@ -1,14 +1,14 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-18 03:08 (한국 시간)
+갱신: 2026-12-18 04:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **자율주행** (언론사 62곳)
    - 광주에 자율주행 차 1000대 달린다…2027년 '운전석 없는 도시' 도전 https://www.jnilbo.com/news/articleView.html?idxno=90000094745
    - 자율주행 격차-中 저가에 EU 규제까지… K자동차 덮친 삼중고 https://www.donga.com/news/Inter/article/all/20261217/135221540/2
    - 현대차그룹, R&D 리더 전진배치…' 자율주행 지각' 만회 나선다 https://www.electimes.com/news/articleView.html?idxno=376248
-2. **현대차** (언론사 62곳)
+2. **현대차** (언론사 63곳)
+   - 현대차 기술 힘싣고 AI인재 수혈 '투트랙' https://www.mt.co.kr/industry/2026/12/18/2026121719502748516
+   - [오늘의 경제뉴스] 신차 공동개발 삐걱 현대차·GM…브라질선 하이브리... https://www.newsverse.kr/news/articleView.html?idxno=12284
    - 현대차·기아 해외 진출 협력사에 최대 4000억 지원 https://www.ksilbo.co.kr/news/articleView.html?idxno=1075573
-   - 현대차·기아, 광주 자율주행 실증 민관협약 체결...실증차 200대 공급 https://www.koreareport.co.kr/news/articleView.html?idxno=56114
-   - 현대차 소형 전기차 '아이오닉 3' , 유럽 안전성 평가서 '★★★★★' https://www.ulsanpress.net/news/articleView.html?idxno=589300
 3. **주흘산 케이블카** (언론사 12곳)
    - 문경시, 주흘산 케이블카·단산모노레일·가은관광테마열차 ‘3대 사업... https://www.pressian.com/pages/articles/2026121802541423458?utm_source=naver&utm_medium=search
    - 문경시, 3대 현안사업 추진방향 발표…주흘산 케이블카는 타당성 재조사 https://www.metroseoul.co.kr/article/20261217501163
@@ -73,23 +73,31 @@
    - AI해킹 전면전 나선 오픈AI “한국 보안 인력 1000명 양성” https://www.donga.com/news/Economy/article/all/20261217/135221469/2
    - 삼기·E8 상한가…반도체·정보 보안 주 강세 http://www.kjdaily.com/article.php?aid=1797519931695801276
 3. **유출** (언론사 28곳)
+   - 고객 정보 등 유출 부인하던 LG CNS, LG 4개 계열사로 확대.. 개인정보 위... https://www.job-post.co.kr/news/articleView.html?idxno=246016
+   - 우리은행, 직원 정보 1만 3437건 유출 …금융권 내부망 침투 우려↑ https://www.job-post.co.kr/news/articleView.html?idxno=246166
    - [뉴스이슈&비즈] 4대 은행 다 뚫렸다…고객·직원 정보 줄줄이 유출 http://www.issuenbiz.com/news/articleView.html?idxno=82795
-   - 마트페이, 해킹 으로 모바일카드 CVC·회원 정보 일부 유출 https://www.nbntv.co.kr/news/articleView.html?idxno=4029285
-   - 티머니모빌리티 해킹 으로 개인정보 유출 , 결제 내역 8만6천여 건 포함 https://www.businesspost.co.kr/BP?command=article_view&num=454790
-4. **반도체** (언론사 22곳)
+4. **반도체** (언론사 20곳)
    - 미중 " 반도체 협력"...미 의회 문턱 넘을까 https://www.ytn.co.kr/_ln/0104_202612180248002981
    - 삼기·E8 상한가…반도체·정보 보안 주 강세 http://www.kjdaily.com/article.php?aid=1797519931695801276
    - 日은 LCD 공장 인수, 韓은 생산라인 증설… AI 전력 반도체 확보전 https://www.s-journal.co.kr/news/articleView.html?idxno=46498
 5. **모두** (언론사 18곳)
+   - [사설] 모두의 AI , 통제·편향 의혹 해소해야 https://www.mt.co.kr/opinion/2026/12/18/2026121715175328595
    - [사설] 시작부터 혼선 ‘모두의 AI ’, 신뢰·경쟁력 확보 우선돼야 https://www.kmib.co.kr/article/20261217502069
    - 모두의 AI , 민간 AI ‘피클’과 연동 검토 https://www.chosun.com/economy/tech_it/2026/12/18/QAGR36EBEZB5TFBYG5OX2XJ6WI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - 우리은행도 AI 해킹 에 뚫렸다… 두 달 새 4대 은행 모두 당해 https://www.kmib.co.kr/article/20261217502149
 6. **투자** (언론사 13곳)
    - 삼성·TSMC 투자 업은 美, AI 칩 설계 이어 생산까지 움켜쥔다 https://www.chosun.com/economy/tech_it/2026/12/18/SS7W5UPQPZAITGRRACCAJISWUA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 1시간 거리 TSMC 두고… 삼성, 텍사스 180조로 투자 확대 https://www.kmib.co.kr/article/20261217502063
    - 내년 AI 투자 어디에 주목할까 https://www.newsclaim.co.kr/news/articleView.html?idxno=3087475
 
 ## 최근 자동차·오토바이 소식
+- 테슬라, 캘리포니아 무인 주행 첫발…상용화까지 몇 단계 남았나 (g-enews.com) https://www.g-enews.com/view.php?ud=202612172106524069a1f309431_1
+- [시대의창/김대수] 지표가 목표를 삼켜버릴 때 (sidae.com) https://www.sidae.com/article/2026121707524227569
+- 현대차 기술 힘싣고 AI인재 수혈 '투트랙' (mt.co.kr) https://www.mt.co.kr/industry/2026/12/18/2026121719502748516
+- [오늘의 경제뉴스] 신차 공동개발 삐걱 현대차·GM…브라질선 하이브리... (newsverse.kr) https://www.newsverse.kr/news/articleView.html?idxno=12284
+- 관세 장벽 허문 15년…한·페루 FTA 재설계 나선 이유 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450203
+- 한·페루 FTA 15년 만에 현대화 시동…12년 넘게 멈춘 공동위 재가동 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450202
+- 루시드 에어 2만 7826대 리콜, 결함 의심은 16%…시험서 에어백 고정핀 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184248
+- [제6회 국방로봇학회 학술대회] 초청강연 1, 2, 3, 4 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50172
 - 문경시, 주흘산 케이블카·단산모노레일·가은관광테마열차 ‘3대 사업... (pressian.com) https://www.pressian.com/pages/articles/2026121802541423458?utm_source=naver&utm_medium=search
 - HL그룹, ‘CES 2027’ 4개 계열사 합동 참가 (livesnews.com) https://www.livesnews.com/news/article.html?no=67212
 - G20서 건넨 李 'K뷰티 민원', 하루 만에 화답…멕시코 관세 면제 검토 공... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01197206645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
@@ -102,16 +110,17 @@
 - 광주에 자율주행 차 1000대 달린다…2027년 '운전석 없는 도시' 도전 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000094745
 - 문경시, 810억 케이블카 원점 재검증…3대 관광 현안사업 해법 내놨다 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261218026205014
 - [시사천국] "실제 쓰는 데이터 사용량 봐야"…새는 통신비 아끼는 법 (cpbc.co.kr) https://news.cpbc.co.kr/article/1177789?division=NAVER
-- [12월 17일] 넥슨 '마비노기 모바일', 시즌3 '용의 피' 업데이트 등 게임... (gameple.co.kr) https://www.gameple.co.kr/news/articleView.html?idxno=217288
-- 자율주행 격차-中 저가에 EU 규제까지… K자동차 덮친 삼중고 (donga.com) https://www.donga.com/news/Inter/article/all/20261217/135221540/2
-- EU-인도 FTA 서명… 세계경제 25% 거대 시장 탄생 (donga.com) https://www.donga.com/news/Inter/article/all/20261217/135221471/2
-- 테슬라 사이버캡, 마이애미비치 보행자 전용 산책로 진입…자전거가 막... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184237
-- 현대차그룹, R&D 리더 전진배치…' 자율주행 지각' 만회 나선다 (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376248
-- 벤츠코리아, 3억2730만원 'AMG G 63 다크 나이트 에디션' 출시 … 고급차... (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364615
-- 현대차·기아 해외 진출 협력사에 최대 4000억 지원 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075573
-- 2660억 투입 울산 자동차 산단 4년만에 첫삽 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075582
 
 ## 최근 IT 소식
+- '내 일' 대신하는 AI 비서… '남의 일'은 늘린다 (mt.co.kr) https://www.mt.co.kr/society/2026/12/18/2026121720064179470
+- 지캐시, 양자컴퓨터 대응 업그레이드 앞당긴다 (tokenpost.kr) https://www.tokenpost.kr/news/blockchain/457127
+- [사설] 모두의 AI , 통제·편향 의혹 해소해야 (mt.co.kr) https://www.mt.co.kr/opinion/2026/12/18/2026121715175328595
+- '로스트 헬덴'부터 '비바리움'까지…크런치롤 게임 볼트, 새해 에픽 게임 ... (xportsnews.com) https://www.xportsnews.com/article/2229860
+- 미국판 ' AI 권리장전' 등장… 민주당, 트럼프에 제동 건다 (mt.co.kr) https://www.mt.co.kr/world/2026/12/18/2026121719525054893
+- AI 악용 쇼핑 사기 기승…피해 의심 금액 75% 급증 (koreadaily.com) https://www.koreadaily.com/article/20261217105104137
+- "잠 줄이던 '갓생' 가고 '슬립맥싱' 뜬다"… 5조원 수면 시장 흔들 2027 ... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93278
+- 고객 정보 등 유출 부인하던 LG CNS, LG 4개 계열사로 확대.. 개인정보 위... (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=246016
+- 우리은행, 직원 정보 1만 3437건 유출 …금융권 내부망 침투 우려↑ (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=246166
 - “ 게임 인 줄 알고 차 훔치려 했다”…GTA 6에 빠진 20대 남성 체포 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512915
 - 대만, 2년 9개월 만에 금리 인상…성장률 전망 13.5% (g-enews.com) https://www.g-enews.com/view.php?ud=2026121720594691279a1f309431_1
 - 미중 " 반도체 협력"...미 의회 문턱 넘을까 (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612180248002981
@@ -123,12 +132,3 @@
 - “‘모방의 99% 넘어 혁신의 1% 잡아라’…글로벌 벤처, 세상에 없는 시... (sedaily.com) https://www.sedaily.com/article/20128227?ref=naver
 - “‘모방의 99% 넘어 혁신의 1% 잡아라’…벤처, 세상에 없는 시장 만들... (sedaily.com) https://www.sedaily.com/article/20128227?ref=naver
 - 앤트로픽 ‘클로드로 로그인’ 22개 앱 첫날 지원…챗GPT와 달리 요금제... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184243
-- “공격자 대비할 시간 빠르게 줄어… 한국서 AI 보안 인재 1천명 양성” (kmib.co.kr) https://www.kmib.co.kr/article/20261217502108
-- 아동 계정에 ‘ AI 챗봇’ 무단 적용했다가 구글, 美정부와 10억弗 합의…... (kmib.co.kr) https://www.kmib.co.kr/article/20261217502102
-- [뉴스이슈&비즈] 4대 은행 다 뚫렸다…고객·직원 정보 줄줄이 유출 (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82795
-- 2026년 가상자산 탈취 100억 달러 '사상 최대'…북한 연계 세력이 86% (jemin.com) https://www.jemin.com/news/articleView.html?idxno=852624
-- LG 울트라기어 에보, 화면 읽는 AI 비서 탑재…45인치 OLED 게임 공략 알... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184241
-- [사설] 시작부터 혼선 ‘모두의 AI ’, 신뢰·경쟁력 확보 우선돼야 (kmib.co.kr) https://www.kmib.co.kr/article/20261217502069
-- [미국 특징주] 마이크론 실적 앞두고 엇갈린 시선..."AI 줄다리기서 약... (newspim.com) https://www.newspim.com/news/view/20261218000021
-- 잇단 은행권 해킹 사고에 금융당국, 5대 금융 소집 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458568
-- SC제일은행 해킹 비상…236명 계좌 정보 노출, 고객 2명 자금 이체 시도까... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=852625

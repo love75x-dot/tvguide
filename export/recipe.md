@@ -1,8 +1,7 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-18 03:08 (한국 시간)
+갱신: 2026-12-18 04:10 (한국 시간)
 ## 지금 뜨는 요리
 - **콩나물** (편스토랑)
-- **달걀볶음** (6시 내고향)
 - **폭탄계란찜** (편스토랑)
 - **계란볶음밥** (편스토랑)
 - **들기름볶음김치** (편스토랑)
@@ -19,7 +18,6 @@
 - '편스토랑' 전인화, 애정 가득 고수가지찜무침X폭탄달걀찜 요리 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=790652
 - 편스토랑 차승원 계란볶음밥·국민 함박 카레·들기름볶음김치 레시피 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612160253
 - 편스토랑 전인화, 콩나물 찌개·무침, 폭탄계란찜 레시피 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612170251
-- '6시 내고향' 식재료 원정대, 깐풍 꼬막 오이·달걀볶음·비빔면 레시피 ... (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=571891
 - 전인화 “♥유동근 반찬 투정에 3일간 파업” (편스토랑) (sports.donga.com) https://sports.donga.com/ent/article/all/20261217/135219221/1
 - 류수영, 평생 레시피 2 출간…집밥 비법 85가지 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612170073
 - 전인화, 남편 유동근 사로잡은 집밥 레시피 공개…시어머니 비법까지 (queen.co.kr) http://www.queen.co.kr/news/articleView.html?idxno=468054

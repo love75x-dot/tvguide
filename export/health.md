@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-18 03:08 (한국 시간)
+갱신: 2026-12-18 04:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 40건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **독감** (질환·증상, 기사 29건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
@@ -18,6 +18,10 @@
 - **염증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- “발레 아니고 바레”…손담비도 한다는 ‘우아한’ 근력 운동 (nongmin.com) https://www.nongmin.com/article/20261215500411
+- "남성암 1위 올라선 ‘전립선암’… 조기 발견 땐 5년 생존율 96.9%" [Week... (fnnews.com) https://www.fnnews.com/news/202612171814418436
+- 일동제약, 히드로퀴논 2% 함유 색소침착 치료제 '멜로덤크림' 선봬 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216814
+- “나이 들수록 위험한 음식”… 강수지도 절제한다는 ‘국민 메뉴’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/17/2026121701818.html
 - “의외로 혈당 폭등합니다”… 의사가 ‘멀리하라’는 음식 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/17/2026121701569.html
 - "거꾸로 매달려 코어 단련"…박소담, 필라테스로 가꾼 건강미 (newsis.com) https://www.newsis.com/view/NISX20261217_0003913238
 - “60대 이상이면 꼭 먹어라”… 눈·뇌·근육 모두에 좋은 ‘식재료’ ... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/17/2026121702692.html
@@ -44,7 +48,3 @@
 - 서원대 제약공학과 연구팀, 슬로우 에이징 핵심 표적 천연물 기전 분석... (breaknews.com) http://www.breaknews.com/1261376
 - 음성군, 충북도 '26 심뇌혈관질환 예방 관리 사업 최우수 기관 선정…9년... (breaknews.com) http://www.breaknews.com/1261382
 - 연말 술자리 뒤 쌓이는 피로… 알코올이 '비타민 B군'까지 소모시킨다 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71586
-- 짧아진 패딩, 커지는 허리 부담… 겨울철 척추 건강 '빨간불' (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065611703726770
-- 부산대, 임상석·강상훈 교수 교육부 학술연구지원사업 우수성과 50선 선... (inthenews.co.kr) https://www.inthenews.co.kr/news/article.html?no=96089
-- 제약사 외면한 결핵 치료, 캐나다 대학 발견 토양 항생제가 연 새 길 (g-enews.com) https://www.g-enews.com/view.php?ud=202612171926481713fda4f5ab74_1
-- 추울 때 술 마시면 몸 뜨뜻해질까… 되레 저체온증 위험 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/17/2026121701840.html

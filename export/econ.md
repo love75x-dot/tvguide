@@ -1,42 +1,45 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-17 15:10 (한국 시간)
+갱신: 2026-12-17 16:07 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 40곳)
-   - 이상일 용인시장 “1조4000억 덜 드는 경강선 연장 노선 왜 제외했나” https://www.mk.co.kr/article/12236688
-   - 이상일 용인시장 "경강선 연장, 5차 국가 철도 망에 반영해야" https://www.hankyung.com/article/202612176576h
-   - 공영민 군수, 교통혁신 승부수 통했다…고흥~광주 고속도로 국가계획 반... https://www.kpinews.kr/newsView/1065592957657300
-2. **부동산 호재** (언론사 17곳)
-   - [기획] 정부, 민간 정비사업 '시기통제'·'공공 관리'로 전환 추진…효... https://www.m-i.kr/news/articleView.html?idxno=2032419
-   - 남양1구역 재건축 사업 교통영향평가 용역업체 선정 입찰공고 https://www.arunews.com/news/articleView.html?idxno=70950
-   - 정부, 대규모 재개발 ·재건축사업에 순환골재 사용 의무화 https://www.arunews.com/news/articleView.html?idxno=70942
-3. **월급·생활 속 경제** (언론사 27곳)
-   - [경제, 알고 보면] 같은 연봉 6000만원인데…자녀 수 따라 연말정산 세금... https://www.polinews.co.kr/news/articleView.html?idxno=751015
-   - '13월의 월급 ' 연말정산 공제 혜택 총정리 [뉴스Q] https://www.newsq.co.kr/news/articleView.html?idxno=501378
-   - 대구 직장인 '13월의 월급 ' 얼마나…올해 연말정산 달라지는 혜택은? https://www.idaegu.com/news/articleView.html?idxno=667796
-4. **아파트** (언론사 31곳)
-   - 서울 아파트 매매 가격 3주 연속 하락...집값 하락세 뚜렷 https://www.g-enews.com/view.php?ud=2026121714552161483d402397f_1
-   - 서울 아파트 값 0.10%↓…강남 3구 급락에 3년 8개월 만에 최대 낙폭 https://www.segye.com/newsView/20261217512474?OutUrl=naver
-   - 서울 아파트 값 낙폭 확대…노도강 상승률도 '반토막' http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612170113&t=NN
-5. **경강선 연장** (언론사 11곳)
-   - 용인 경강선 연장, '추가검토' 논란…신규 사업 전환 요구 https://weekly.hankooki.com/news/articleView.html?idxno=7199389
-   - 이상일“경강선 연장 2021년 것과 유사…경제성 추가 설명 필요” https://www.sportsseoul.com/news/read/1657263?ref=naver
-   - 이상일 용인시장 "경강선 연장, 5차 국가 철도 망에 반영해야" https://www.hankyung.com/article/202612176576h
-6. **이상일 용인시장** (언론사 9곳)
-   - 이상일 용인시장 "경강선 연장, 5차 국가 철도 망에 반영해야" https://www.hankyung.com/article/202612176576h
-   - 이상일 용인시장, 시민 교통 불편 해소에 집중…2030년까지 철도 기금 최... http://www.fieldnews.kr/news/articleView.html?idxno=34008
-   - “왜 경제성 낮은 옛 노선을?”…이상일 용인시장 “경강선 연장 노선,... https://www.seoul.co.kr/news/publicnews/local_govern/today_local/2026/12/17/20261217500212?wlog_tag3=naver
-7. **지방 이전** (언론사 8곳)
-   - 이창용 전 한은 총재 "지방 이전 굉장히 유감…금융 기능 이해 부족" https://biz.sbs.co.kr/article_hub/20000353463?division=NAVER
-   - 이창용 전 총재, 한은 지방 이전 추진에 "굉장히 유감" http://www.enewstoday.co.kr/news/articleView.html?idxno=2505610
-   - 한국은행만 지방 이전 예외인가…파업·태업까지 꺼내 든 '기득권 지키... https://www.jnilbo.com/news/articleView.html?idxno=90000094602
-8. **ATM 출금** (언론사 8곳)
-   - BNK부산은행, 해외 QR결제·현지 ATM 출금 서비스 도입 http://www.worktoday.co.kr/news/articleView.html?idxno=93973
-   - BNK부산은행, 해외서도 스마트폰 하나로…QR결제·ATM 출금 지원 https://www.e-science.co.kr/news/articleView.html?idxno=142549
-   - BNK부산은행, GLN과 제휴…해외 QR결제·ATM 출금 서비스 시작 http://www.hansbiz.co.kr/news/articleView.html?idxno=895542
-9. **집값** (언론사 15곳)
-   - 서울 아파트 매매 가격 3주 연속 하락...집값 하락세 뚜렷 https://www.g-enews.com/view.php?ud=2026121714552161483d402397f_1
-   - 송파 -0.76%·강남 -0.45%…서울 25개 구 중 10곳 집값 내렸다 https://www.delighti.co.kr/news/articleView.html?idxno=126987
-   - 강남부터 꺾인 집값…서울 아파트 값, 3년8개월 만에 최대 낙폭 https://www.sisajournal.com/news/articleView.html?idxno=397930
+1. **도로·교통·철도 호재** (언론사 39곳)
+   - 광명시, 도시개발·철도 개통 맞춰 버스노선 개편 https://www.naeil.com/news/read/612796?ref=naver
+   - 이상일 용인시장 "경강선 연장, 새 노선으로 반영해야" https://www.sidae.com/article/2026121715113386797
+   - [사설] 국가계획에 담긴 전북 도로 망, 이제는 속도전 https://www.jjan.kr/article/20261217500223
+2. **부동산 호재** (언론사 16곳)
+   - LH 공공 재건축 첫 사업시행인가…광진구 중곡아파트 348세대 공급 http://www.sisacast.kr/news/articleView.html?idxno=103315
+   - 인천 계양 신도시 주민들, 대장홍대선 연장 후속 절차 신속 이행 촉구 https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044511
+   - 창원시, 재개발 ·재건축 실태점검 확대한다…연 4회→8회 https://www.newsis.com/view/NISX20261217_0003913612
+3. **정책브리핑** (언론사 2곳)
+   - 2026년 공정거래 자율준수, 프로그램(CP) 우수기업 평가증 수여식 포럼 개최 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794297&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-17&endDate=2026-12-17&srchWord=&period=
+   - 북극항로 시대 열 범정부 컨트롤타워 첫 가동 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794283&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-17&endDate=2026-12-17&srchWord=&period=
+4. **월급·생활 속 경제** (언론사 27곳)
+   - 압류 피하려 남편 월급 아내 계좌로…강제집행면탈 부부 2심도 유죄, 형... https://lawtalknews.co.kr/article/ID4LP7T2XN9Q
+   - 동두천·양주가 쏘아 올린 교육공무직 급여 일원화…경기도 확산 주목 https://www.joongboo.com/news/articleView.html?idxno=363745629
+   - 조국 “최저임금 대폭 올리고 ‘제2 무상급식’으로 총선 준비” https://www.mk.co.kr/article/12236726
+5. **아파트** (언론사 25곳)
+   - 서울 아파트 값 하락폭, '만년 꼴찌' 제주 넘어섰다.. '반도체벨트'도 힘... https://www.jibs.co.kr/news/articles/articlesDetail/68806?feed=na
+   - 서울 아파트 값 3주 연속 하락⋯강남 3구 급락에 낙폭 2배 확대 https://www.autodaily.co.kr/news/articleView.html?idxno=603107
+   - 광주특별시 아파트 값 4주째 하락…미분양 아파트 두 달 연속 감소 https://view.asiae.co.kr/article/2026121715400286932
+6. **경강선 연장** (언론사 12곳)
+   - 이상일 용인시장 “경제성 높인 경강선 연장 왜 빠졌나”…국토부에 설... http://www.beyondpost.co.kr/view.php?ud=2026121715392578854c878f8fa1_30
+   - 이상일 용인시장 "경강선 연장, 새 노선으로 반영해야" https://www.sidae.com/article/2026121715113386797
+   - 용인특례시, 경강선 연장·반도체선 국가 철도 망 신규사업 반영 요청 https://www.siminilbo.co.kr/news/newsview.php?ncode=1160284769098973
+7. **지방 이전** (언론사 11곳)
+   - 한은법 3조와 7조 사이 … 금리 엔 거침없던 신현송, 지방 이전에 리더십... https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750308.html
+   - 이창용 전 총재, 한은 지방 이전 추진에 “금융에 대한 이해 부족…굉장... https://www.munhwa.com/article/11639498?ref=naver
+   - 이창용, 한은 지방 이전에 "한은에 대한 이해 부족…유감" https://news.sbs.co.kr/news/endPage.do?news_id=N1008898094&plink=ORI&cooper=NAVER
+8. **한은** (언론사 21곳)
+   - 한은 세종 이전설에 노사 격앙…76년 만에 첫 파업 기로 https://www.mstoday.co.kr/news/articleView.html?idxno=200825
+   - 이창용 전 총재, '한은 이전' 비판…"금융을 아는 사람인지?" https://news.tvchosun.com/site/data/html_dir/2026/12/17/2026121790192.html
+   - 이창용 전 총재, 한은 지방 이전 추진에 “금융에 대한 이해 부족…굉장... https://www.munhwa.com/article/11639498?ref=naver
+9. **코스피** (언론사 20곳)
+   - 코스피 , 반도체주 강세에 2.26% 상승…5150선 회복 https://www.mediapen.com/news/view/1145561
+   - 코스피 , 반도체주 강세에 2.2%↑···5150선 회복 https://www.smartbizn.com/news/articleView.html?idxno=162796
+   - (마감시황) 코스피 , 반도체주 강세에 2%대 상승…삼전닉스 동반 강세 https://www.news2day.co.kr/article/20261217500256
+10. **반영** (언론사 13곳)
+   - 사천 하늘길·철길 열린다…공항 개선·우주항공선 국가계획 반영 https://news.tf.co.kr/read/national/2402489.htm
+   - 고흥~광주 고속도로 4조 2000억 원 국가계획 반영…고흥 미래 100년 교통... https://www.newstnt.com/news/articleView.html?idxno=734676
+   - 용인특례시, 경강선 연장·반도체선 국가 철도 망 신규사업 반영 요청 https://www.siminilbo.co.kr/news/newsview.php?ncode=1160284769098973
 
 ## 신청 마감 임박
 - [위클리오늘] 여주시, 공공시설 20여 곳 사용료·감면 검토 (마감 2026-12-21) http://www.weeklytoday.com/news/articleView.html?idxno=805947
@@ -44,40 +47,38 @@
 - [중소기업중앙회] 내년 중소·벤처기업 10대 이슈 제시…중소기업 유공... (마감 2026-12-31) https://www.webeconomy.co.kr/news/articleView.html?idxno=2417038
 - AI 보안 데이터 사업…정부, 특혜·자산 유출 우려 불식 나서 (마감 2027-01-04) https://www.etnews.com/20261215000415
 - 삭감 위기 넘긴 오세훈표 ‘청년 AI 성장권’…내년 50만명에 지원 (마감 2027-01-15) https://www.dt.co.kr/article/12101175?ref=naver
-- 서울시, 청년 50만명에 고성능 AI 1년 지원 …사업예산 266억원 확보 (마감 2027-01-15) https://www.etnews.com/20261217000267
 - 나주시, 내년 농업 지원 사업 53억 투입…22개 사업 신청 접수 (마감 2027-01-20) https://www.viva100.com/article/20261217500950
 - 나주시, 농업 자체시책 22개 사업에 53억원 (마감 2027-01-20) https://www.gukjenews.com/news/articleView.html?idxno=3785079
 - [2026 경제정책·입법 10대 뉴스] 확장재정·긴축금리 엇갈린 한 해···... (마감 2027-01-27) https://www.polinews.co.kr/news/articleView.html?idxno=751009
-- '교육급여 최대 86만원 놓치지 마세요' (마감 2027-02-28) https://www.fnnews.com/news/202612171135219503
 
 ## 최근 24시간 소식
-- 장성군, 농어촌기본소득 재정분담 개선 요구…김한종 "국가 책임 강화해... (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=895607
-- 경남교육청 1347명 정기인사… 공약사업 이행 동력 확보 (knnews.co.kr) https://www.knnews.co.kr/news/articleView.php?idxno=1557751
-- ‘모두의 AI’ 두고 시각차…與 “접근성 확대” 野 “편향 우려” (asiatime.co.kr) https://www.asiatime.co.kr/article/20261217500343
-- [기획] 정부, 민간 정비사업 '시기통제'·'공공 관리'로 전환 추진…효... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2032419
-- 서울 아파트 매매 가격 3주 연속 하락...집값 하락세 뚜렷 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121714552161483d402397f_1
-- GLN, 국경 없는 QR결제 확대…부산은행도 네트워크 합류 (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=907162
-- 이창용 전 한은 총재 "지방 이전 굉장히 유감…금융 기능 이해 부족" (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000353463?division=NAVER
-- 한은 찾은 이창용, 지방이전설에 "발전 기회 무산될까 안타까워" (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450140
-- 용인 경강선 연장, '추가검토' 논란…신규 사업 전환 요구 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7199389
-- 수원특례시, 2027년도 4조 2002억 원 규모 예산 확정...재정안정성에도 ... (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1028932
-- [나눔 트렌드] 월드비전 송파종합사회복지관, 국민체육진흥공단과 함께... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158429
-- [ 이슈 in] 펀치·크누트·무뎅… 동물 불행이 상품 되는 공식 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458409
-- [문화 트렌드] 한국문화예술회관연합회, 2027년 문예회관 특성화 지원 사... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158434
-- 반도체 훈풍에 수원 첫 '예산 4조원 시대'…남은 빚도 모두 갚는다 (hankyung.com) https://www.hankyung.com/article/202612176612h
-- “공약과 민생 사이”…김포시 예산 편성 놓고 우선순위 논쟁 (dailian.co.kr) https://www.dailian.co.kr/news/view/1728687/?sc=Naver
-- 임웅순 신임 외교장관, 한미 정상회담 '전작권 환수·핵잠' 협의 속도감... (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=582064&class=32&grp=
-- [마켓워치] 주당 2~3주 무상증자에도 점점 주가가 약효를 잃어가는 이유... (moneystorm.kr) https://www.moneystorm.kr/news/articleView.html?idxno=9714
-- 비대면진료 시행 코앞…안전기준 후퇴에 의협 '경고' (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424452
-- 송파 -0.76%·강남 -0.45%…서울 25개 구 중 10곳 집값 내렸다 (delighti.co.kr) https://www.delighti.co.kr/news/articleView.html?idxno=126987
-- 서울 아파트 값 0.10%↓…강남 3구 급락에 3년 8개월 만에 최대 낙폭 (segye.com) https://www.segye.com/newsView/20261217512474?OutUrl=naver
-- '관세 쇼크' 낙폭 다 메웠다…8주 연속 '킹달러' 질주 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03447286645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- '모두의 창업 더 파이널' 첫 방송…'대국민 창업 오디션' 막 오른다! (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12333478?influxDiv=NAVER
-- [공식] 노홍철·장성규, 우승 상금 5억 창업 오디션 MC 됐다 (sports.donga.com) https://sports.donga.com/ent/article/all/20261217/135219034/1
-- BNK부산은행, 해외 QR결제·현지 ATM 출금 서비스 도입 (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=93973
-- [은행 Talk Talk] 하나금융그룹, 'ESG 더블임팩트 매칭펀드 데모데이' 개... (dealsitetv.com) https://news.dealsitetv.com/articles/180183
-- 정부, 대규모 재개발 · 재건축 사업에 순환골재 사용 의무화 (arunews.com) https://www.arunews.com/news/articleView.html?idxno=70942
-- 농심, 19년째 ‘사랑의 신라면’ 나눔… 누적 160만봉 기부 (segye.com) https://www.segye.com/newsView/20261217512955?OutUrl=naver
-- [가전 트렌드] 삼성전자, 美 대형 주택 건설사 '메리티지 홈즈'에 가전 ... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158436
-- 서울 아파트 값 낙폭 확대…노도강 상승률도 '반토막' (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612170113&t=NN
-- 역대급 호황 끝…증권, 내년 실적 둔화· 금리 ·규제 ‘삼중고’ (dt.co.kr) https://www.dt.co.kr/article/12101194?ref=naver
+- 美 국방수권법 연내 처리 난망… 흔들리는 트럼프 국방 구상, 한국 영향... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121714160002792?did=NA
+- 암협회·유한재단, 국가무형유산 전승자 암 환자 치료비·간병비 지원 (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60460
+- [안심신탁 첫발] 수도권 집 안 팔고 지방 가는 70대 부부…월 463만원 받... (ajunews.com) https://www.ajunews.com/view/20261217154703789
+- 미중 반도체 훈풍에 日증시 반등…내일 금리 결정 주목 (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=907173
+- 코스피 , 반도체주 강세에 2.26% 상승…5150선 회복 (mediapen.com) https://www.mediapen.com/news/view/1145561
+- 코스피 , 반도체주 강세에 2.2%↑···5150선 회복 (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=162796
+- (마감시황) 코스피 , 반도체주 강세에 2%대 상승…삼전닉스 동반 강세 (news2day.co.kr) https://www.news2day.co.kr/article/20261217500256
+- 코스피 5150선… SK하이닉스 4%대 상승 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3087458
+- 동두천·양주가 쏘아 올린 교육공무직 급여 일원화…경기도 확산 주목 (joongboo.com) https://www.joongboo.com/news/articleView.html?idxno=363745629
+- 2차 공공기관 이전 5대 기준…전북 얼마나 갖췄나 '실험대' (jeonmin.co.kr) http://www.jeonmin.co.kr/news/articleView.html?idxno=452504
+- 수원특례시의회, 내년도 예산 확정·행정사무감사 마무리 (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1339667
+- 압류 피하려 남편 월급 아내 계좌로…강제집행면탈 부부 2심도 유죄, 형... (lawtalknews.co.kr) https://lawtalknews.co.kr/article/ID4LP7T2XN9Q
+- 부천시, 국회 토론회서 '장기요양 급여 재정 분담 개선' 요청 (lghellovision.net) http://news.lghellovision.net/news/articleView.html?idxno=566463
+- 대구광역시 달성군, '그냥드림사업' 우수 지자체 선정… 특교세 3,000만 ... (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=773024
+- 與, '국민배당' 구상 구체화...조국 "'제2·제3의 무상급식'으로 총선 준... (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=582074&class=32&grp=
+- 남종섭 경기도의회 의장, 불교부단체 기준 재검토 등 지방재정 개혁 촉... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2032477
+- 좁혀지는 서울집값 격차…고덕서 잠실 '갈아타기' 4억 덜들어 (mk.co.kr) https://www.mk.co.kr/article/12236732
+- 서울 아파트 값 하락폭, '만년 꼴찌' 제주 넘어섰다.. '반도체벨트'도 힘... (jibs.co.kr) https://www.jibs.co.kr/news/articles/articlesDetail/68806?feed=na
+- 미래에셋생명, "건강보험이 효자"…이익재원 2년새 2.3배 쑥 (mk.co.kr) https://www.mk.co.kr/article/12236735
+- 사천 하늘길·철길 열린다…공항 개선·우주항공선 국가계획 반영 (tf.co.kr) https://news.tf.co.kr/read/national/2402489.htm
+- [용인 24시] 용인시, 2027년 기준인력 144명·기준인건비 315억원 추가 확... (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=397882
+- 조인철, 민주당 국감 우수의원 3년 연속 선정 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121715275518831
+- 석유화학 불황에 협력업체·화물기사까지 지원…노사정 합의 (seoul.co.kr) https://www.seoul.co.kr/news/society/2026/12/17/20261217500266?wlog_tag3=naver
+- 한은 세종 이전설에 노사 격앙…76년 만에 첫 파업 기로 (mstoday.co.kr) https://www.mstoday.co.kr/news/articleView.html?idxno=200825
+- 통합 대한항공 오늘 공식 출범…아시아나항공 38년 만에 역사 속으로 (todayeconomic.com) https://www.todayeconomic.com/news/article.html?no=33315
+- 삼성전자 2.87%·SK하이닉스 4.08% 상승 마감 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797490996695708276
+- [마감시황] 기관 '사자'에 코스피 2.26% 상승…5150선 탈환 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=571865
+- [마감시황] 코스피 , 美 반도체주 훈풍에 2.26% 상승…5150선 회복 (viva100.com) https://www.viva100.com/article/20261217501188
+- 코스피 , 2% 상승 마감..호재에 반응했다 (smarttoday.co.kr) https://www.smarttoday.co.kr/ko-kr/articles/114723
+- [마감시황] 美 반도체 훈풍에 코스피 2%대 상승…5150선 회복 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261217500848

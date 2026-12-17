@@ -1,52 +1,10 @@
 {
- "updated": "2026-12-17T13:08:36.974131+09:00",
+ "updated": "2026-12-17T14:10:50.658303+09:00",
  "topics": [
-  {
-   "name": "독감",
-   "kind": "질환·증상",
-   "count": 39,
-   "angles": [
-    "에 좋은",
-    "부작용",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "'타미플루' 중환자실 독감 환자에 효과 없어…오히려 사망 위험 증가 우...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632212",
-     "t": "2026-12-17T10:50:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "충주시, 독감 입원환자 7년 만에 최다…전 시민 무료접종 당부",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784248",
-     "t": "2026-12-17T08:58:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "성남시, 독감 예방접종 권고 및 ㈜모백스 나눔명문기업 가입식 개최",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=732292",
-     "t": "2026-12-17T04:36:00+09:00",
-     "by": "cstimes.com"
-    },
-    {
-     "title": "[건강꿀팁] 감기와 ' 독감 '의 차이· 증상 비교, 겨울철 병원에 가야 할 때...",
-     "link": "https://www.wikitree.co.kr/articles/1183897",
-     "t": "2026-12-17T00:40:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "태백시, 독감 환자 급증에 65세 이상 노인 등 무료 예방접종 당부",
-     "link": "https://www.kwnews.co.kr/article/20261216500632",
-     "t": "2026-12-17T00:07:00+09:00",
-     "by": "kwnews.co.kr"
-    }
-   ]
-  },
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 38,
+   "count": 37,
    "angles": [
     "부작용",
     "효능",
@@ -89,13 +47,19 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 34,
+   "count": 35,
    "angles": [
     "부작용",
     "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "고혈압·당뇨병 진단 경험자의 치료율 각각 93.6%, 93.4%",
+     "link": "https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=69345",
+     "t": "2026-12-17T14:00:00+09:00",
+     "by": "akomnews.com"
+    },
     {
      "title": "대동맥판막 수술 시 대동맥 교체 여부, 고혈압 등 기저 질환 도 중요",
      "link": "http://www.whosaeng.com/176289",
@@ -119,12 +83,48 @@
      "link": "https://dailymedi.com/news/news_view.php?wr_id=943764",
      "t": "2026-12-17T06:54:00+09:00",
      "by": "dailymedi.com"
+    }
+   ]
+  },
+  {
+   "name": "독감",
+   "kind": "질환·증상",
+   "count": 35,
+   "angles": [
+    "에 좋은",
+    "부작용",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "'타미플루' 중환자실 독감 환자에 효과 없어…오히려 사망 위험 증가 우...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632212",
+     "t": "2026-12-17T10:50:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "\"검체검사 위수탁 수가인하, 고혈압 관리 악영향\"",
-     "link": "https://dailymedi.com/news/news_view.php?wr_id=943764",
-     "t": "2026-12-17T06:54:00+09:00",
-     "by": "dailymedi.com"
+     "title": "충주시, 독감 입원환자 7년 만에 최다…전 시민 무료접종 당부",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784248",
+     "t": "2026-12-17T08:58:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "성남시, 독감 예방접종 권고 및 ㈜모백스 나눔명문기업 가입식 개최",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=732292",
+     "t": "2026-12-17T04:36:00+09:00",
+     "by": "cstimes.com"
+    },
+    {
+     "title": "[건강꿀팁] 감기와 ' 독감 '의 차이· 증상 비교, 겨울철 병원에 가야 할 때...",
+     "link": "https://www.wikitree.co.kr/articles/1183897",
+     "t": "2026-12-17T00:40:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "태백시, 독감 환자 급증에 65세 이상 노인 등 무료 예방접종 당부",
+     "link": "https://www.kwnews.co.kr/article/20261216500632",
+     "t": "2026-12-17T00:07:00+09:00",
+     "by": "kwnews.co.kr"
     }
    ]
   },
@@ -166,47 +166,6 @@
      "link": "https://www.etnews.com/20261215000379",
      "t": "2026-12-15T16:31:00+09:00",
      "by": "etnews.com"
-    }
-   ]
-  },
-  {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 15,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "평소 ‘포옹’을 자주 하는 사람, 감기에 안 걸린다?",
-     "link": "https://www.wkorea.com/2026/12/17/%ed%8f%89%ec%86%8c-%ed%8f%ac%ec%98%b9%ec%9d%84-%ec%9e%90%ec%a3%bc-%ed%95%98%eb%8a%94-%ec%82%ac%eb%9e%8c-%ea%b0%90%ea%b8%b0%ec%97%90-%ec%95%88-%ea%b1%b8%eb%a6%b0%eb%8b%a4/?utm_source=naver&utm_medium=partnership",
-     "t": "2026-12-17T10:02:00+09:00",
-     "by": "wkorea.com"
-    },
-    {
-     "title": "[건강꿀팁] 감기와 ' 독감 '의 차이· 증상 비교, 겨울철 병원에 가야 할 때...",
-     "link": "https://www.wikitree.co.kr/articles/1183897",
-     "t": "2026-12-17T00:40:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "비타민 C, 감기 예방은 어렵고 앓는 기간만 ‘소폭 단축’… 증상 시작 ...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601358.html",
-     "t": "2026-12-16T16:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "김기찬, 대륙까지 뚫었다...베이징 약국서 ' 감기 2026' 라이브",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62274",
-     "t": "2026-12-16T15:48:00+09:00",
-     "by": "starnewsk.com"
-    },
-    {
-     "title": "이기찬, 대륙까지 뚫었다...베이징 약국서 ' 감기 2026' 라이브",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62274",
-     "t": "2026-12-16T15:48:00+09:00",
-     "by": "starnewsk.com"
     }
    ]
   },
@@ -254,46 +213,6 @@
    ]
   },
   {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 14,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "'쇄신의 2년' 박창훈 신한카드 사장, '시즌2' 다이어트 ·결제 혁신 촉각",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307333",
-     "t": "2026-12-17T11:00:00+09:00",
-     "by": "financialpost.co.kr"
-    },
-    {
-     "title": "몸만큼 뇌에도 다이어트가 필요하다 [북 트렌드]",
-     "link": "https://www.hankyung.com/article/202612175540i",
-     "t": "2026-12-17T10:07:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "“아침으로 먹었더니 빠졌다”… 6kg 감량 진서연이 택한 ‘다이어트 식...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121602216.html",
-     "t": "2026-12-17T03:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "베스티 다혜, 성형 의혹에 입 열었다... \"최고의 성형은 다이어트 \"",
-     "link": "https://www.insight.co.kr/news/586386",
-     "t": "2026-12-16T15:48:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "다이어트 도중 떡볶이 먹고 싶다면… 열량 낮아 떡 대신 넣으면 좋은 '이...",
-     "link": "https://www.wikitree.co.kr/articles/1183695",
-     "t": "2026-12-16T15:12:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
    "name": "우유",
    "kind": "식품·제철",
    "count": 14,
@@ -331,6 +250,87 @@
      "link": "https://www.seoul.co.kr/news/economy/2026/12/16/20261216500210?wlog_tag3=naver",
      "t": "2026-12-16T15:32:00+09:00",
      "by": "seoul.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 13,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "평소 ‘포옹’을 자주 하는 사람, 감기에 안 걸린다?",
+     "link": "https://www.wkorea.com/2026/12/17/%ed%8f%89%ec%86%8c-%ed%8f%ac%ec%98%b9%ec%9d%84-%ec%9e%90%ec%a3%bc-%ed%95%98%eb%8a%94-%ec%82%ac%eb%9e%8c-%ea%b0%90%ea%b8%b0%ec%97%90-%ec%95%88-%ea%b1%b8%eb%a6%b0%eb%8b%a4/?utm_source=naver&utm_medium=partnership",
+     "t": "2026-12-17T10:02:00+09:00",
+     "by": "wkorea.com"
+    },
+    {
+     "title": "[건강꿀팁] 감기와 ' 독감 '의 차이· 증상 비교, 겨울철 병원에 가야 할 때...",
+     "link": "https://www.wikitree.co.kr/articles/1183897",
+     "t": "2026-12-17T00:40:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "비타민 C, 감기 예방은 어렵고 앓는 기간만 ‘소폭 단축’… 증상 시작 ...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601358.html",
+     "t": "2026-12-16T16:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "김기찬, 대륙까지 뚫었다...베이징 약국서 ' 감기 2026' 라이브",
+     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62274",
+     "t": "2026-12-16T15:48:00+09:00",
+     "by": "starnewsk.com"
+    },
+    {
+     "title": "이기찬, 대륙까지 뚫었다...베이징 약국서 ' 감기 2026' 라이브",
+     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62274",
+     "t": "2026-12-16T15:48:00+09:00",
+     "by": "starnewsk.com"
+    }
+   ]
+  },
+  {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 13,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "'쇄신의 2년' 박창훈 신한카드 사장, '시즌2' 다이어트 ·결제 혁신 촉각",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307333",
+     "t": "2026-12-17T11:00:00+09:00",
+     "by": "financialpost.co.kr"
+    },
+    {
+     "title": "몸만큼 뇌에도 다이어트가 필요하다 [북 트렌드]",
+     "link": "https://www.hankyung.com/article/202612175540i",
+     "t": "2026-12-17T10:07:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "“아침으로 먹었더니 빠졌다”… 6kg 감량 진서연이 택한 ‘다이어트 식...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121602216.html",
+     "t": "2026-12-17T03:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "베스티 다혜, 성형 의혹에 입 열었다... \"최고의 성형은 다이어트 \"",
+     "link": "https://www.insight.co.kr/news/586386",
+     "t": "2026-12-16T15:48:00+09:00",
+     "by": "insight.co.kr"
+    },
+    {
+     "title": "다이어트 도중 떡볶이 먹고 싶다면… 열량 낮아 떡 대신 넣으면 좋은 '이...",
+     "link": "https://www.wikitree.co.kr/articles/1183695",
+     "t": "2026-12-16T15:12:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -376,6 +376,47 @@
    ]
   },
   {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 12,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "보건교육포럼 '당찬스쿨', 당뇨 편견 깨고 전국 96개교 청소년 '건강교...",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246345",
+     "t": "2026-12-17T14:12:00+09:00",
+     "by": "ngonews.kr"
+    },
+    {
+     "title": "춘해보건대, 지역 취약계층 대상 ‘어르신 당뇨 안심 건강 캠프’ 개최",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026121714093974247",
+     "t": "2026-12-17T14:10:00+09:00",
+     "by": "busan.com"
+    },
+    {
+     "title": "“나도 모르게 꾸벅꾸벅” 식후 졸음, 혈당 스파이크 탓?⋯당뇨 신호 3가...",
+     "link": "https://kormedi.com/?p=2925835",
+     "t": "2026-12-17T12:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "춘해보건대학교 앵커사업단, 제2기 어르신 당뇨 안심 건강 관리 캠프 개...",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075482",
+     "t": "2026-12-17T09:36:00+09:00",
+     "by": "ksilbo.co.kr"
+    },
+    {
+     "title": "당뇨 위험 낮추는 견과류, 비밀은 장 속에 있다",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551534",
+     "t": "2026-12-17T05:52:00+09:00",
+     "by": "kpanews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "혈압",
    "kind": "질환·증상",
    "count": 11,
@@ -412,47 +453,6 @@
      "link": "https://www.nongmin.com/article/20261214500608",
      "t": "2026-12-16T10:18:00+09:00",
      "by": "nongmin.com"
-    }
-   ]
-  },
-  {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 10,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "“나도 모르게 꾸벅꾸벅” 식후 졸음, 혈당 스파이크 탓?⋯당뇨 신호 3가...",
-     "link": "https://kormedi.com/?p=2925835",
-     "t": "2026-12-17T12:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "춘해보건대학교 앵커사업단, 제2기 어르신 당뇨 안심 건강 관리 캠프 개...",
-     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075482",
-     "t": "2026-12-17T09:36:00+09:00",
-     "by": "ksilbo.co.kr"
-    },
-    {
-     "title": "당뇨 위험 낮추는 견과류, 비밀은 장 속에 있다",
-     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551534",
-     "t": "2026-12-17T05:52:00+09:00",
-     "by": "kpanews.co.kr"
-    },
-    {
-     "title": "꾸준히 먹었을 뿐인데 “당뇨 위험 뚝 떨어져”…장내 세균 바꾼다는 ‘...",
-     "link": "https://www.sedaily.com/article/20127339?ref=naver",
-     "t": "2026-12-16T12:14:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "“아차, 나는 당뇨 전 단계인데”… 단감, 곶감 어떻게 먹을까?",
-     "link": "https://kormedi.com/?p=2925081",
-     "t": "2026-12-15T19:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -861,6 +861,40 @@
    ]
   },
   {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 4,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "무릎 퇴행성관절염, 주사 치료에도 평지 걷기 힘들다면 선택지는?",
+     "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88824",
+     "t": "2026-12-17T14:02:00+09:00",
+     "by": "ikoreanspirit.com"
+    },
+    {
+     "title": "아침 걷기 vs 저녁 걷기, 혈당 관리엔 언제가 더 나을까?",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=581986&class=27&grp=",
+     "t": "2026-12-16T20:32:00+09:00",
+     "by": "joseilbo.com"
+    },
+    {
+     "title": "“걷기도 힘들었는데, 48kg 감량” 50대 남성, 비결로 꼽은 ‘혈당 푸드...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401832.html",
+     "t": "2026-12-14T19:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "‘갱단의 나라’ 엘살바도르의 대변신…’부켈레 효과 ’로 이제는 걷기 ...",
+     "link": "https://www.chosun.com/international/international_general/2026/12/14/KC65NV4JDVHR5PHVKGSEGMB5XU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-14T14:27:00+09:00",
+     "by": "chosun.com"
+    }
+   ]
+  },
+  {
    "name": "면역력",
    "kind": "질환·증상",
    "count": 4,
@@ -924,34 +958,6 @@
      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216456",
      "t": "2026-12-15T16:42:00+09:00",
      "by": "thefirstmedia.net"
-    }
-   ]
-  },
-  {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 3,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "아침 걷기 vs 저녁 걷기, 혈당 관리엔 언제가 더 나을까?",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=581986&class=27&grp=",
-     "t": "2026-12-16T20:32:00+09:00",
-     "by": "joseilbo.com"
-    },
-    {
-     "title": "“걷기도 힘들었는데, 48kg 감량” 50대 남성, 비결로 꼽은 ‘혈당 푸드...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401832.html",
-     "t": "2026-12-14T19:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "‘갱단의 나라’ 엘살바도르의 대변신…’부켈레 효과 ’로 이제는 걷기 ...",
-     "link": "https://www.chosun.com/international/international_general/2026/12/14/KC65NV4JDVHR5PHVKGSEGMB5XU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-14T14:27:00+09:00",
-     "by": "chosun.com"
     }
    ]
   },

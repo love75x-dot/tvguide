@@ -1,15 +1,16 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-17 13:08 (한국 시간)
+갱신: 2026-12-17 14:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - [속보] 이혜영, '40억 빚 대위변제' 2차 입장…"이상민 노력 폄하 NO,... (기사 12건) https://news.nate.com/view/20261216n35309
+- MC몽, 47세에 깜짝 결혼 발표…얼굴 가린 예비신부 공개 "힘든 시기 ... (기사 8건) https://news.nate.com/view/20261216n33654
 - "다이아수저, 잔액 51조"라던 전청조, 父도 30억대 사기꾼 "수법 똑같... (기사 2건) https://news.nate.com/view/20261216n36660
-- 황재균, 지연과 이혼 언급에 숙연 "연예인 사로 잡았던 입담" ('라스') (기사 2건) https://news.nate.com/view/20261216n36862
+- 황재균, 지연과 이혼 언급에 숙연 "연예인 사로 잡았던 입담" ('라스') (기사 3건) https://news.nate.com/view/20261216n36862
 - 류현진, 미국서 20초만 65억 벌었다…마이너 거부권 받은 LA다저스와 협상... (기사 4건) https://news.nate.com/view/20261216n37024
 - 최대철 子, 데이트 중 女 두고 혼자 도망…임혁필 "아들 교육 어떻게 시켰... (기사 7건) https://news.nate.com/view/20261216n35149
 - 지드래곤 맞아? 5대5 가르마에 질끈 묶은 머리…무대 아래서도 파격 (기사 1건) https://news.nate.com/view/20261216n20849
 - 권상우·손태영 아들 뉴욕대 '합격'···1년 학비만 '1억' (기사 2건) https://news.nate.com/view/20261216n29186
 - '징역 13년' 전청조, 남현희 두고 의미심장 발언…"몰랐을까 의혹 던질 수 ... (기사 5건) https://news.nate.com/view/20261217n00283
-- 하정우♥차정원 결혼식 또 뚫렸다…아이 안은 하정우, 아빠 미리보기 "더없... (기사 2건) https://news.nate.com/view/20261216n13221
+- 하정우♥차정원 결혼식 또 뚫렸다…아이 안은 하정우, 아빠 미리보기 "더없... (기사 4건) https://news.nate.com/view/20261216n13221
 - 아이유, 몰라보게 수척해진 얼굴…처연한 미모 (기사 2건) https://news.nate.com/view/20261216n19168
 - 배두나, 할리우드 진출 직전…"한물 갔으니 시집이나 가라더라"(유퀴즈)[종... (기사 2건) https://news.nate.com/view/20261216n36244
 - 나영희 모친상인데…퉁퉁부은 얼굴 공개한 한지일에 "이걸 왜 올려" 갑... (기사 2건) https://news.nate.com/view/20261217n01960
@@ -20,36 +21,35 @@
 - '62세' 여에스더, 보정 없는 수영복 몸매가 이 정도…여배우라 해도 믿을 ... (기사 2건) https://news.nate.com/view/20261217n02127
 - '47세 둘째 득남' 탕웨이, 출산 5개월 만에…부기 싹 빠진 '여신 비주얼' (기사 1건) https://news.nate.com/view/20261217n01975
 - 34기 옥순이라고? 성형 전 사진 공개하자 오히려 반응 폭주→"매부리코... (기사 1건) https://news.nate.com/view/20261217n04182
-- '시상식 태도 논란' 혜리, 찢어진 드레스 입고 혀 빼꼼 "사랑해주셔서 ... (기사 1건) https://news.nate.com/view/20261217n04039
 
 ## 최근 연예 기사
-- KT스튜디오지니, 구글과 생성형 AI 협력…영화·드라마 제작 혁신 (데일리안) https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WRkEzQUVMX2hUb2NoWWhzNE1xM1hiQ0NlSkJucTRZNlJaUVFXREVKd01SeVMxSjBoVEtRUGJjV1V0OUJ0bWM1U21kTml1Vkh2Y2daajYyYw?oc=5
+- "홍익대 미대 출신"…MC몽이 언급했던 여친, 예비신부일까 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxOWTlkTFh4Y2p1T3lETFJTRnNfaHB3RGdlWGEtNWppb2Jpb3U3U1JiY0MyV3JwX3hkOVM5ZHpKQnpoekRCc2F5Z2ZKU1hXV3dMMDJMSVBVa205QmhVOGQ2dHU1VTNnc3VpNGVQT3Y2RG83aUVYZ1VXbnJFc1VlUXBSeVM2NXg?oc=5
+- 김우석·강나언, 공개 열애 2년 만에 결별.."좋은 동료로 남기로" [공식] (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lMWJBSFNrb0dYNk40UmYwaG11Q1NnMG05M0xXanhCdlJTQ3hHd0lPcXR2eDhqeFEyc3FUV1RfLXZ4WGRrQ0F2UXEwUWFKNHVmaHRGNw?oc=5
+- ‘취사병 전설이 되다’ 이상이, 펀덱스어워드 조연상 품었다…‘보검 매직컬2’서도 활약 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oeGo5ZDlwRjllUGlWMnZmbjBCZWhjdnRaMk9IeTd4WWdmcXVBbTkwa296WnNCVGFicWhjckx3U1hoRXc1dko5eVpoQXMxNG5Ick02QlNR?oc=5
+- 진영, '을앗차차' 출연…SF 코믹 히어로물 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE96SnBOVHE2bGd1S3AyZTd2SGc2ckZyVVF2TzJtMUZnWmRLd1prZWZhM0llYXA2ZjBUTlFvVkg1RHVYUFZHQlZ4S2I1ZVR4LW5MRXVyWkFhZHUxTVZD0gFXQVVfeXFMTklmTWMzMGtEZ2F6cGxOX1R5Qng3LXVjMmw5R09PbzZxSGdBa2lTQmxiaGo5MlBFTWQzSkRHLXVfSHpFeTVKSl84dERZdHppMnlvQmx3ZzJJ?oc=5
+- [공식] 김우석·강나언, 공개열애 2년만에 결별 “좋은 동료로” (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE8wV0VHcWRpZGFseGpFclhtcVZhN3lFVUt0cFE0WU8xUF85VDFINUtXWnVWUVk1aFI0bFNTTFh1eDlOMjNyMEpPa2dXMGpwd0dUMkdJLU44YUdxZWtUenJuUHNuNzRNQi1kNjBJZUtn?oc=5
+- MC몽 비연예인 연인 결혼 전격 발표...각종 논란 딛고 새 출발 (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTFA2SUxYc0s1ZE9JRWljOGt1a2tyQXZkOTFOR1NYeDZKMDJkRnlXTXlMSUZCeDRVQlFNTkZsa1d6NkNWMndSWWlnRDJ2Um50UmJQazlGSVY5VU52MUR4YmdOclhNY3FsSkdSQ3FhVE9FOA?oc=5
+- 백상 '8년 짝꿍' 박보검·수지, 진짜 드라마로 재회하나…'나나와 나'에 쏠린 시선 (케이트렌디뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE9NeDU3blBwMklDZkVuM2duYTV3LVA0MnFTdnduUEpOYWpDN1BuVDBCZXdtdmZFSE11SlhoS3lWQnlqWThXNXppRk1VdGpDRzFjYjF2NnR3d1NvU3ZUcWtTOHZocUloR2J1ZXpQZUFHQQ?oc=5
+- [공식] 김우석·강나언, 공개 열애 2년 만에 결별 "좋은 동료로 남아" (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTFByWW1JeHdVaXZaaUoyUlFGX2ZENl9XY2dsU1FfOUhhaWhTVkNad0FSM3YtRnhjNW1nZjZ5QnZ5TW91Zmd1RzBWVnBwOGEtNDlTUjJpYnFyV3MyME1LOUZLSFBOMV9qV3dheW9mWWkwTE42aWM?oc=5
+- ‘재혼 황후’를 다 봤다면 웹툰은 어디서부터 읽을까…드라마와 원작 함께 즐기는 법 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XejM0VHI0dzI4dVQ3QXg0VHpKVzNaQlItTVFuOUpfNEhqQ0d3Qi1hN2tmUWJtZWhhZ2dxNmk1WDNlWE9Oa3NRUFFXTFFtSjdTVFlKcHNR?oc=5
+- [포커스] 지갑수호TF, 월급방위대…정책인가 예능인가 (대한데일리) https://news.google.com/rss/articles/CBMia0FVX3lxTE1uekdXRHdhN2FFSlBfXzNFeHpiaUZrbGxVZ0EzU1poQ0RCREFIZExWQWJsdllDa24wTTRDQVNfdkozMExDdDEySWV3OEw3UDBNa1loU1J6dmpKSWFqcDhTT1d5QzkzVFczVTRF?oc=5
+- 오윤아, 가짜 신분으로 재벌가 며느리 됐다 (금지된 여자) (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE1yQUFKSzg1SVJTbm9VeHBYQ3V5VGRRd0tadDBrdDRfSGNOVkEwNFdQNWlzZEpsSURKaVNtMHIxR0FNUmtHaXdwMjJldUcwN2tXTzA1b0xicTZDNjNHck5ibnNhQTJJaUIyYjQ4dzBB?oc=5
+- 김우석-강나언, 2년 열애 마침표 "좋은 동료로 남기로" (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wYS1uMnFpQ1VwdENKM3lLTUx4a3ZqNEdQekRuYWFMM0pOZUhtZEo0MEtpZ3MtZjhxVDZNbkMtYUVnTlJCZHYxS3pWWmJ3dzA?oc=5
+- 김우석ㆍ강나언, 2년 공개 열애 마침표⋯"좋은 동료로 남기로" (이투데이) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBibXE5ckxuOGJjM3NsS05hVzFNWFNJN0N1QmJIbWJMb3FxS0NRbk9lRGFlTjg5VXFPYVQ3Y1E4VVNrZGxiVWE1X0hCb0RMY1FoOEtYVw?oc=5
+- [미래 직업 칼럼] 드라마영어강사 (강건문화뉴스) https://news.google.com/rss/articles/CBMiPkFVX3lxTE9laFQ5ZHJHQmRwYjEzdlVWYzBjQVNDSHFQODV6SnVfLXgyMi0xWlg2bEdQMmg1WFl5VVIzT2tB?oc=5
+- 김우석·강나언, 최근 결별… 공개 열애 2년 만 (한국일보) https://news.google.com/rss/articles/CBMibkFVX3lxTFBONUVfMlJmRHNYbnZWVzdoQnNfSVdmX053VngyRlhEaHgya25XYTlPZjNKRTNpdFBhb1prUEhGVmtFLTY2czVSS1lSS21fNlhFVUxWY05yOGQzLS1tTy1zeDNFZEVyWUtxNC1GSUp30gFzQVVfeXFMTkVuVTlmSFMycjFsZ0NVRFpmZUpMWEtiVUdRT2V6R1RUc1BiVm5najc5YnRUMXR4c21UR2xDUDJINFhjVnZZZXl1TWxfLUM0c0pScHNfbnB1MF9LUmg2X2Y1RjFMcXNNUVkxenM5QTJUUldraw?oc=5
+- ‘뜨거운 안녕’ 강훈·조현철·김정진, 오늘(17일) 마지막 무대 선다… 아수라의 10년 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE91dzNhMEdYUUo2QVlnMndBbGpPUXUxLU1qcTY1Q0tMS1BiVWVNNGdRTEhIaU9yNFYxVUF0cXNGQnBDWjJWYWJCeFlDYmJYZURUUXBnaTRDUnhGSU0?oc=5
+- 김우석·강나언, 공개 열애 2년여 만에 결별…“좋은 동료로 남기로” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4WWhpaGwwZlRjdnJBeUlSNkJwNkNXZkd4SWJvakI2NXRac2hORGZ3bnpZaXZsOUFaUjR6YlRXQk1sbEpySzJKa1RYUDhZZlYteEpLUWpOYllEOTVfZGtwc3J3XzBudw?oc=5
+- KT스튜디오지니, 구글과 생성형 AI 협력…영화·드라마 제작 혁신 (데일리안) https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdWJEN3hZaklsclpEcy02RXMyZ1gyc21VVnNHcGtaTW9SQ2xpdEFnaWJLSDFia2hPQS1tLTg1eDRoU0x1dkdXTHd2cFpQemgwZ05QNHpJVklRUzJrcTh2ZG1DMUpDXzN4bExjTFh5c3VvMWtXUHVfdUpibkJOaUVScEpsMVVHVmhYbjFESGJGSEI5V1ZyRWJpVW43UnZnODJYRmdaUEcxY1RDdEJhNmd0WTI5aWtxY3d1WEN4aUFKTnpwdnVmcGFuUlhRcXhWNXNHMlBEd3ZrTHJDOV82UXZibVNTMW5nWF91bGM3Z2RZR3dRaEZNVmZB?oc=5
 - 김민, KBS 유튜브 예능 '멸종위기 김민' 출연…17일 첫 공개 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE9KZ2I1VnJlcEJTV0hCMmdnWlpicVAwVG9vTkRnbm1KVC1YX1VWX1J6U0R6VV9OaGhXRXA0dUl2SklKWTFFazRId2NHaTU5eGZpOFh5Q2hELTJQVmFWZGZKdUpWeldZb2tHUDI0eG9R?oc=5
+- 투모로우바이투게더, 가오슝 첫 단독 콘서트 매진…공연 1회 추가 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kdlRpWF9FaUJpbFQ4aV9rakU2Ny1lSExraFhWQ0g3YVJkQWJkRm41OE5xYlAtQml0LUh5Mmswb2Jxd3BTVVJNZ19Mc2NvbmtMa1JWbWtpRGh3S01jSHBvNDFXYzdadw?oc=5
+- 신성록, ‘전현무계획’시즌5 첫 ‘먹친구’로 등판…반전 예능감 터진다 (매일경제) https://news.google.com/rss/articles/CBMiV0FVX3lxTE9uczV1TXF3d2MxQnhEc3lta1Fla19DUDV5eTg3ZThqdG43TjNxdXpuekd5TzdMSXhQdXJHdDR2YURfV0wzMjlwOFBDemZCUl9IZmxHaUc0cw?oc=5
 - [공식] 김우석·강나언, 군 복무도 기다렸는데…공개연애 2년 만에 결별 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE85SWdPVGhnMWw1WUNyTjhSdG1vV2V4SjJTMVltN3NnLUhyQTIzc2ZBcng4WXZWZmhwX2FhZllwdWtGWEN1NjBPVHpIUkt4M0lKZklKcU1Hb21YYXlXUzl2d3JBbXhQZw?oc=5
 - “좋은 동료로 남기로”…공개 열애 2년 만에 결별 소식 전한 '연예인 커플' (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWVHdxV2tPakdqZS1ZT0NZT2pURTBmQUNTSDZRRUpPQ0NNVWdZWDFjRXdoNTlYM040X2dWU0Qyai13d3libWtoQmc2VW81Y09waHlCRHBn?oc=5
 - 이광수♥이선빈, 지예은 결혼식 동반 참석…변함없는 9년 열애 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IdW1sb2dGMzBOMlpKVXJ3VTZDbXFFYmpxOW1ldVFxR3Z2WFR5TFAybEh6bFBvNkh6cmN5cWN6eVVWX2dTQ3hSb0xMbkZEVTFIcWR1MlJ0d0dPUlk?oc=5
 - MC몽 깜짝 결혼 발표→’♥예비신부’는 미대 출신 여성?…”힘든 시기 곁 지킨 사람” (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DY1JJcFlrQU9vTlZ2ZWlidUVEbElXVlo5M3IxcmtiX0FVRmxzS2hZcVRBX3hWandVeElSVk4yN3pPbER1N2xOSWlWVjFRcFhNbjhJVGtWM0NibXUtQ042TGNfYw?oc=5
+- 군대도 기다려줬는데…김우석·강나언, 공개 열애 2년만 ‘각자의 길’ [공식] (TV리포트) https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtNGJsUjQ5SW8zSHFibVRhNTVoUkZOUU5RZUx4Q1A1ekxIMEM1VDVFUEFBZUJGNHNVWHVka0ZzV2h5MGhsZWtzZkpReU1NdTR0ZVFoVUFvS2FBM0ZueVlQbHRUMNIBaEFVX3lxTE40Z0dxcjlnSjN2bW5PN1FvLXIwLWxjV0ZUclROQ1kxVXRCRzdtUlVVSHFmS19EbWdEdmFuUDltUzczdE9nOW4xaTVYLXZ5ZjA4ODVRUk9IWTVPb2VNS09DaGhuLWZHdVFI?oc=5
 - 김우석·강나언, 공개 열애 2년 만에 결별…군대 기다렸지만 "좋은 동료로" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxQLXdTLS1qb1l6WmdmS0JhSkFtaUFJdmdwR2tpWWJrQS1lU1Vhb1Z1TGt6SHBKdDJLUHNfclNyTENESHg2Y1NGdEF0S0FRTjQwTHZveDRodUR0YktjeE5FaU9EMmtvNkpTWTQ1RC14NXpfZnBxcHd1MjZSUVU3bTBjTUZmNFY?oc=5
 - KT 스튜디오지니, 드라마 제작에 구글 차세대 AI 도구 도입 (이투데이) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkU1hYaUtzX21PdTBCS250UHlWMEtGS2FjNHJGS0xSNGxXb1IxaC11V0NkaXY4d2cwSjZpWURVZUVkbVZuYk9xVlV1ZTBYMXlEdWdzUw?oc=5
 - [공식] 김우석·강나언, 2년 2개월만 공개열애 마침표…"좋은 동료로 남기로" (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iUXdqVkE5aFYzUG8waWdKY1Vyal91OWZERW55NVo0MklzcGxzVENWUmxpOGNoTkwxZzNLLWhPZFdmOGtjTUdCUzFYNmlJQ1J0elhTUg?oc=5
 - 김우석 강나언 결별, '고무신' 2년 끝 동료로 (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE9yXy1GQkdDTWc0aUFxMWpDX0lLOVhlQXpYZzFveUNRTzJnTHMtb29oY2xHVzdTLTMtZ21iRU16bk9fSzhMS2RVUmxwbmZvRUJzVkZnUEdmLTNlM2I3M0xWTXY3Ym84eGVfbmFsd01Qaw?oc=5
-- 강나언·김우석, 공개 열애 2년 만에 결별…좋은 동료로 남기로 [공식] (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NbmxOS1Y4c09sTllGYTdjUEwwRTFmdER4dUJhaFBCeW5BZVhmQ1NzN2FOX1c5NlhYb2JyNkZhTEs5b0dKM3JIQUdVVk5DMmJUdzdXa21JbG8wTGM?oc=5
-- ‘대마 흡입 인정’ 유명 男가수, 연예계 은퇴→취업…”공장서 일하며 자격증 준비” [MHN:글로벌] (mhnse.com) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fdEpOeGFvZGsyZ2RXMmM4NUhkUEdOV1VYM1ROVDJsN2ZYMUV2WmE1TGNYMkQtVzRGQlVnMnJ6Qjl4aTRxZmlhUnVDclpQamszLTBQMVFOWmJOdmJMVFc3REsxVQ?oc=5
-- 카카오엔터 웹툰 드라마 인기 타고 원작도 홈런! 드라마 방영 2주만에 원작 웹툰 매출 27배 껑충 (kakaoent.com) https://news.google.com/rss/articles/CBMiSkFVX3lxTE1KSDU4VGJqSFpEZVF0WEtOSzljeWVfVHM5SlVlMTA1YXdSVHQ3RkVNM3V4eUFIdFhRQ3ZBRFlSR0xzRUxpWDkyeUN3?oc=5
-- 츠키 ‘카우몰’로 TV·OTT 동시 출격‥역시 예능 치트키 (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NSnVya3g0OHRGMFhyWTN3ZkRHaTh4YWZvYXgycGp4MzVBb2paUDlUU0s3TTNjenNOOVp5WHZ0ZWhXM19iX1JMQWdDTU1DZWRBZUhZMkZUYXhQZXB4WmtEdlNoSno2Nkxx?oc=5
-- “그동안 감사했다”…’구용규와 열애설’ 조권, 마지막 인사→38년 만 마침표 찍는 항공사에 ‘작별 메시지’ [RE:스타] (TV리포트) https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUei1jeWJfSFF0UnY1bzdkTndkbzgtS2pDU3lGM2ZMQUpMaU80c3VjU1Jkc2ZCOGRBeDJOVERKTUcxWFQweEVValhDa2syLTJMM0R5dzB0eEg3SFJubmdwcHIyc9IBaEFVX3lxTE5sNVhpVHNJekhnRTRjTDg2X3hRU3dQNnVhbWY4U09kc3oxajJLVGdlaThOQ0gxS1BUSnA0ZWE5VmZjc0lkb1pIMFR2ZnphSTA2SmFFQmllZk5kdW85UGx2bElYeExDaDJq?oc=5
-- 배진영, 29일 첫 싱글 '26' 발매 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE84ckVtcGktajZFNTAxcndqOHEzZFNPTDkwV0hrdTBva0RmMVFQUmJSYWVNdUd0NnVWSUxFOFBRM2cxdXlyTEpsTTNIUGlnYjhqOFlaaTFhbzMwOC020gFXQVVfeXFMT19IbTJCdlhsQkRpZ1lDT3MyWnRHd2xqbGlsZWpfOXpZemNmUi1MaXpWdGd5TlVhbWdwVEw3dzEySWpUS3VyX3NrT0lUdTM2SDZjeVpNdmNJ?oc=5
-- [단독] "'놀뭐' 도훈 딸깍 잘해"..'2관왕' 투어스, 무대 찢고 예능까지 접수 [AAA 2026 인터뷰] (스타뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE80ZEZCbVVjaUs5aXJoNXlUX3JRTGdUbms1ZkN0RXBfRDlWU1NOdUgtTlNhb0xGdmVyaG1HT3JiLWJHUkFfNlFlSkhlakQ1TUdadnBOVm9DMkdJazJHbnhJbFY4R21icG12UElzYVNJVjRiMEF3?oc=5
-- 임찬규♥손새은, 5년 열애 끝 결혼, 웨딩화보 공개…19일 결혼 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE5uS3ZfV3FsMlRGcWE1ZWxOcTFnakJRb2tnSUtHRnVkWFZ3SV9CWUFkWDg5ZnZTT1hNZmJzeWtxNXhsNGRzWko5Y0VTWQ?oc=5
-- 이승기, 윤아와 과거 열애 재소환에 당황…장근석 폭로에 “아내가 보고 있는데” (Kagit) https://news.google.com/rss/articles/CBMiXEFVX3lxTE02ZHdFR0FnSUFqbU55SzQzRWhnZVFyOW84c0pRNFlzZXVabmZYb2JLNU80ZkFEdDRQNEJwcTZEVEJIeVpiVndTRW5KWjQ4M2t5MTJuemZxa1o2OXVq?oc=5
-- NCT 지성, 아이돌 넘어 배우로…‘크래시2’서 보여준 가능성 (앳스타일) https://news.google.com/rss/articles/CBMiakFVX3lxTE1aRjNtWDkwek9WM3lvWHdhWEh3UkRwTmh5X00tSWNCaG93ZkE1S0pKSEUwSmlJR0N2Mi1RZDI1dkpsRHpkRlVRc3AyT25IWTBnckl4NDFXTmhfa2NpZGpZRU5SVFZpNU9uNWfSAW5BVV95cUxQRkc5NktvSHhiYVNBQWc1VFZPMzlPcEduamVNQUpLYkpseFNBQVpiV3pVWUNVRmJRck9DeE1EcHdMVDBLQmF3UV9iaHkyYkxjM3RJOVZ6b0VTVmtoSE9vY2V3bEFWWmZqSjJNVXVfQQ?oc=5
-- 수치가 이미 ‘김부장’을 가리킨다‥소지섭 ‘SBS 연기대상’ 주인공 될까 (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE01YnJ3ZDJKOXc4dkp4RFB4S1B5bDl4ekFWTzdJeU9LVUtFa09oSGFRZ19fSE8yb1pjRXI0d0Ezdk9ieUtTOUZOMlNuaXc3RkM3dnhiX2tENVRxeFN5WkswMDhLUktOYlV0?oc=5
-- 이즈나, 효연 만났다…'가짜 김효연'서 예능감 공개 (entersia.net) https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SV0dwYVpfaExWcGNaeXprZ3pacHB4RXNqM2pJaUZ0dnpVRl83ckxNVUJpVGVMa0pOUHdESXl4ZS15VGlWVEhtSlhwalVQUFFFcURj?oc=5
-- 진영, 목욕탕 알바생이 히어로라니…‘을앗차차’ 주인공 캐스팅 (앳스타일) https://news.google.com/rss/articles/CBMiakFVX3lxTE9jMTR0NE92VHR3bnZROWtkRzF2YkEtcUZJTjVyTEQtTVluaEFMNDJxMDlqMlJCWGRncG1qeFpEOFoxX2I0czJJQ2VDSDVZYTFFd0pTS2VTNVppMnk5Y0ZEQVZoTi01Vmd3SHfSAW5BVV95cUxNU2d5dmJxQV9hbnpaczJXanRzZTZqTG1XWGM5My1SNHNndERWTVVhblN0UWxMeXVJd2VrWmZxZmNVdkFpMkEyeWdSOVB6Q3pFZGNhTThmME82YzRwc1RGWkNaVEFwWi1xSmNHQ01Rdw?oc=5
-- 순둥한 얼굴로 무슨 말을 하는 거야…배현성의 서늘한 반전 (대리수능) (앳스타일) https://news.google.com/rss/articles/CBMiakFVX3lxTE9WTEkyMU5FdkprYVNCRXRrOFA1blNWSTRfWV9EWDlkcFI2dHZwT29MT0pDVzQtVFNMYXFicmVyYUY2OXFETDByNmtERE1sWE0zWkE4TGdCMWxIYW5Qbk1iNTZoMGw3SjdNeWfSAW5BVV95cUxOZlZVSm1CRVFzSUVRalRpbEJwWVd0eTBVYjJxckM1MlVYZmpKZXRJc3JpTnB5TW5ZSjYyZVEyRDlRbE5HQ1BaeGhwTUZibDc3bnVhcFFOZGstRUFUQkMyVDdzc0FjWGcxV05EN0JXUQ?oc=5
-- 한지일, 나영희 모친 빈소 사진·영상 공개 사과…게시물 삭제 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE5Eb1BqUHlrYjdUY19zVXBuR1EtcmJnRlNtenZVX3lqeGtVcnFoUFNGQ1d1dlVubVlwckRLbmVVamlEbjVkRXBMTDNvakpZa1pfZk1ZS2NKYnA5MXZyTGFDcVVJQ0RXVUJMX2QySA?oc=5
-- 이즈나, 효연도 감탄한 반전 예능감·차진 콩트 호흡 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE50S3haX2piVlJOVE1XUXR3OGV3NjZLMUtERThJdE4ycGd5UkZqZ3FxUlczQlFPVGpnMURKME96LXBPa1RLQmN2dF9POWEtcUYzdkxzNA?oc=5
-- ‘동두천 자연인’ 김민, KBS 여행 예능 주인공 됐다 (앳스타일) https://news.google.com/rss/articles/CBMiakFVX3lxTE5yR2FPeURMNGx0UnJ3VjBpNHIzeVBXajBQU3VrSGl2cDdHYkI0NVlFWEtiNFViaTBZZ2ZfcGFfYzRfQVd5VTJmdkhIVHM0LVE3QnhkR1dadlhGMEdvVXFZamJiTFZjSU01OWfSAW5BVV95cUxOU1BJWjVneUVSN2tVVDAzQk5qc05XT0pKVFY0VUxnckt2bjZwTTFmSVZITWtod0Z3UWJ1ZlhXeGo3bEQydEFkTXNmUmlDU2ZoZmhWN1JIalBQdXp5TlRVU3FMeEgxeFV0MElRcXlLQQ?oc=5
-- 새로운 연애 예능 계속 쏟아지는데도 4년째 트로피 놓치지 않았다…'나는 SOLO'가 세운 기록 (애니멀플래닛) https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xd0pDQnBndjNPRWFiNDZ4eTFXaVUtQi1CdVF1bkpIdlUtbE0xcGlWRmRWc21QYS1CREJfU01za0dFeHg1bGRGN3RweXV6TF9kOXBuVUYtUzF1VDJFTXBZ?oc=5
-- '9년 열애' 이광수♥이선빈, 지예은 결혼식서 착붙 '포착'…한시도 안 떨어져[이슈S] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFB5UE5jT29lbW02ckdfT0l5VEp5d0NrY2xtVEZJZUxMdnlNc1ZnQ0hDaEgzWlh0YjlEc1J0RGFjaTJfcGQyNzNUMUZnRFVsSTZGUm4yTTdnQnY4XzkyOWpxb2FlaDBueHphN3hiUzBkSF8?oc=5
-- '김부장' 소지섭 독주냐, 김지원·장나라 반격이냐…피 튀기는 'SBS 연기대상'에 이목 집중 (www.xportsnews.com) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qYy1XVmxJNkJmcjUxR1lrcFFFWDJTSUN1VHJqbnJqMUpVZVpnTlVWVTFNNDQ3X0tEN3U2SE1VLVNyTTdsSE8wTGZuRVpzcmlTR2tOOA?oc=5

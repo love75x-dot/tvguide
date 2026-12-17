@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-17 13:08 (한국 시간)
+갱신: 2026-12-17 14:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **이강인** (축구, 기사 118건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
-- **K리그** (축구, 기사 76건) · 많이 다룬 방향: 대표팀, 이적·계약, 부상, 경기 결과
-- **손흥민** (축구, 기사 66건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **안세영** (기타 종목, 기사 55건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **이강인** (축구, 기사 98건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
+- **K리그** (축구, 기사 77건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
+- **손흥민** (축구, 기사 69건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **안세영** (기타 종목, 기사 54건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **김민재** (축구, 기사 18건) · 많이 다룬 방향: 대표팀, 부상, 경기 결과, 이적·계약
+- **김연경** (배구, 기사 18건) · 많이 다룬 방향: 대표팀, 이적·계약
 - **이정후** (야구, 기사 18건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **김민재** (축구, 기사 17건) · 많이 다룬 방향: 대표팀, 부상, 경기 결과, 이적·계약
-- **V리그** (배구, 기사 15건) · 많이 다룬 방향: 부상, 이적·계약, 경기 결과
-- **김연경** (배구, 기사 14건) · 많이 다룬 방향: 대표팀, 이적·계약
+- **V리그** (배구, 기사 14건) · 많이 다룬 방향: 부상, 이적·계약, 경기 결과
+- **KLPGA** (골프, 기사 13건) · 많이 다룬 방향: 경기 결과
 - **KBL** (농구, 기사 12건) · 많이 다룬 방향: 경기 결과
-- **KLPGA** (골프, 기사 12건) · 많이 다룬 방향: 경기 결과
 - **김길리** (기타 종목, 기사 11건)
 - **김하성** (야구, 기사 10건) · 많이 다룬 방향: 경기 결과, 이적·계약
+- **오현규** (축구, 기사 10건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
 - **축구 대표팀** (축구, 기사 10건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
-- **오현규** (축구, 기사 9건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **허훈** (농구, 기사 9건) · 많이 다룬 방향: 경기 결과
 
 ## 지금 스포츠 이슈
-1. **이강인** (언론사 60곳)
-   - [축구] 이강인 , 아틀레티코 이적 후 첫 멀티 도움… 국왕컵 32강서 5-0 완... https://www.newscj.com/news/articleView.html?idxno=3458362
-   - " 이강인 , 답답하던 흐름에서 혈을 뚫었다"… 국왕컵 16강전 이끈 2도움에... https://www.smartbizn.com/news/articleView.html?idxno=162753
-   - ' 이강인 , 도망쳐도 소용없나!' PSG 떠나 주전 도약했는데…'2년 연속 UCL... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553793037
-2. **정관장** (언론사 24곳)
+1. **이강인** (언론사 43곳)
+   - 이강인 따라 마드리드 향하나…아틀레티코, 시메오네와 15년 동행 마침표... https://www.interfootball.co.kr/news/articleView.html?idxno=700888
+   - [오피셜] ' 이강인 도 작년에 있었는데' 이제는 LEE 없이 우승했다…PSG, 인... https://www.xportsnews.com/article/2229776
+   - ' 이강인 멀티 도움 활약' 아틀레티코, 4부 아로사에 5-0 완승 거두며 코... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378438
+2. **쵸비 정지훈** (언론사 13곳)
+   - 젠지 '쵸비' 정지훈, 데뷔 8년만에 첫 LCK 올해의 선수상 수상 http://www.efnews.co.kr/news/articleView.html?idxno=134869
+   - 2026 LCK 올해의 선수는 '쵸비' 정지훈... 주요 부문 석권하며 5관왕 https://www.insight.co.kr/news/586533
+   - 젠지 2연패 이끈 ‘쵸비’ 정지훈..2026년 LCK 최고 선수 ‘등극’ https://kpenews.com/View.aspx?No=4363029
+3. **정관장** (언론사 23곳)
+   - ‘4연승 질주’ 대구 한국가스공사, 선두 정관장 꺾고 상위권 도약할까 https://www.yeongnam.com/web/view.php?key=20261217028067335
    - [배구] 정관장, 부키리치 앞세워 흥국생명 3-1 제압… 2연승 신바람 https://www.newscj.com/news/articleView.html?idxno=3458353
    - 선두 안양 정관장, 2위와 격차 벌리기 지지부진...야투 성공률·리바운... https://www.joongboo.com/news/articleView.html?idxno=363745585
-   - '와 진통제 투혼' 정관장 이 선수 얼마나 더 무서워지나…"아직 내 스윙... https://www.mydaily.co.kr/page/view/2026121622073307801
-3. **쵸비 정지훈** (언론사 12곳)
+4. **여자배구** (언론사 18곳)
+   - 여자배구 실바, 3시즌 연속 1천득점 뒤 4년 차 변화...공격 점유율 36%로... https://www.maniareport.com/view.php?ud=2026121710575983376cf2d78c68_19
+   - 여자배구 샐러리캡 3억 원 삭감… 김연경 "도대체 어디까지 낮추려는 건... https://www.hankookilbo.com/news/article/A2026121713340001023?did=NA
+   - 여자배구, 샐러리캡 3억 원 삭감…개인 보수 상한 4억8000만 원 https://www.etoday.co.kr/news/view/2662176
+5. **샐러리캡** (언론사 15곳)
+   - "선수 연봉 어디까지 낮추려고…" 김연경, FA 취득 기준 변경+샐러리캡... http://www.stoo.com/article.php?aid=110412416912
+   - 여자배구 샐러리캡 3억 원 삭감… 김연경 "도대체 어디까지 낮추려는 건... https://www.hankookilbo.com/news/article/A2026121713340001023?did=NA
+   - V - 리그 여자부, 국내선수 샐러리캡 30억→27억 ‘감축’ https://www.munhwa.com/article/11639466?ref=naver
+6. **LCK** (언론사 17곳)
+   - 젠지 '쵸비' 정지훈, 데뷔 8년만에 첫 LCK 올해의 선수상 수상 http://www.efnews.co.kr/news/articleView.html?idxno=134869
    - 2026 LCK 올해의 선수는 '쵸비' 정지훈... 주요 부문 석권하며 5관왕 https://www.insight.co.kr/news/586533
    - 젠지 2연패 이끈 ‘쵸비’ 정지훈..2026년 LCK 최고 선수 ‘등극’ https://kpenews.com/View.aspx?No=4363029
-   - '쵸비' 정지훈, 올해의 선수 포함 5관왕...'룰러'·'제우스' 제쳤다 https://www.thisisgame.com/articles/434452
-4. **여자배구** (언론사 15곳)
-   - [프로배구] '김연경 효과' 빠진 여자배구...팀보수 총액 30억→27억원 https://www.newspim.com/news/view/20261217000781
-   - 여자배구 보수 총액 3억 삭감·정원은 확대…프로배구 달라진다 http://www.yonhapnewstv.co.kr/news/AKR20261217124808Qsz
-   - 여자배구 샐러리캡 3억 원 축소…프로-아마추어 슈퍼 리그 신설 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741508&ref=A
-5. **LCK** (언론사 16곳)
-   - 2026 LCK 올해의 선수는 '쵸비' 정지훈... 주요 부문 석권하며 5관왕 https://www.insight.co.kr/news/586533
-   - 젠지 2연패 이끈 ‘쵸비’ 정지훈..2026년 LCK 최고 선수 ‘등극’ https://kpenews.com/View.aspx?No=4363029
-   - GEN 정지훈(쵸비) 'LCK 어워드' 5관왕에 https://www.tgdaily.co.kr/news/articleView.html?idxno=408621
-6. **MBN 여성스포츠대상** (언론사 7곳)
-   - 성남시청 김길리, MBN 여성스포츠대상 ‘대상’ 영예 https://www.kgnews.co.kr/news/article.html?no=924231
-   - 정수빈, MBN 여성스포츠대상 인기상 수상…LPBA 대세 입증 https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436825
-   - 'LPBA 상금 1위' 정수빈, MBN 여성스포츠대상 인기상 영예... 차유람-김가... https://www.starnewskorea.com/sports/2026/12/17/2026121710412012664
 
 ## 최근 24시간 스포츠 소식
-- [축구] 이강인 , 아틀레티코 이적 후 첫 멀티 도움… 국왕컵 32강서 5-0 완... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458362
-- 세 번째로 돈 썼는데 9위라니…'취임 선물' 없는 한화, '류지현호' 체질... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-17/202612170100101880007828
-- 최민정·황대헌 등 쇼트트랙 스타들 청주서 질주 (dynews.co.kr) https://www.dynews.co.kr/news/articleView.html?idxno=878936
-- 설인아, 금메달리스트 김길리·이소연과 추월 레이스 결과는? (무쇠소녀... (enews.imbc.com) http://enews.imbc.com/News/RetrieveNewsInfo/528432
-- 성남시청 김길리, MBN 여성스포츠대상 ‘대상’ 영예 (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=924231
-- 전국 12개 학교 대표팀 격돌... '배그 모바일' 학교 대항전 '2026 치킨 교... (gamefocus.co.kr) https://gamefocus.co.kr/detail.php?number=181386
-- 3년째 이어져 온 사랑, 두산건설 We've 골프단 '사랑의 김장나눔' 행사 ... (isplus.com) https://isplus.com/article/view/isp202612170070
-- [ 프로농구 전망] 고양 소노, 삼성에 설욕하고 반등 불씨 지필까 (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=924206
-- FA 자격 취득 기준 변경, 여자부 샐러리캡 축소-보수 상한 조정에 ‘배... (segye.com) https://www.segye.com/newsView/20261217509708?OutUrl=naver
-- '와' 160km 파이어볼러 대구행? '페덱 이탈' 삼성 고민 해결할까...日 찍... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121710590278959
-- 코너·맥키넌·매닝 줄줄이 실패, 삼성이 ‘164㎞’ 마타 앞에 신중한 이... (isplus.com) https://isplus.com/article/view/isp202612170061
-- [프로배구] '김연경 효과' 빠진 여자배구...팀보수 총액 30억→27억원 (newspim.com) https://www.newspim.com/news/view/20261217000781
-- [TF초점] 설인아, '무쇠소녀단3' 이끄는 확신의 에이스 (tf.co.kr) https://news.tf.co.kr/read/entertain/2402201.htm
-- 2026 LCK 올해의 선수는 '쵸비' 정지훈... 주요 부문 석권하며 5관왕 (insight.co.kr) https://www.insight.co.kr/news/586533
-- 韓 월드컵 탈락시킨 남아공 ‘그 선수들’, 클럽대항전서도 돌풍 (chosun.com) https://www.chosun.com/sports/world-football/2026/12/17/QPVZF3EJKJD6TBAFUNXXAZAP7U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- " 이강인 , 답답하던 흐름에서 혈을 뚫었다"… 국왕컵 16강전 이끈 2도움에... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=162753
-- 3X3 남여농구 국가 대표팀 선수단 기념촬영 (newsis.com) https://www.newsis.com/view/NISI20261217_0021571709
-- [오피셜] 손흥민 우승 탈락시키더니, '코리안 음바페'는 붙잡는다…'6명... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102409
-- 소감 밝히는 배길태 남자 3X3 농구 대표팀 감독 (newsis.com) https://www.newsis.com/view/NISI20261217_0021571708
-- 악수하는 권혁운 대한농구협회장과 전병준 감독 (newsis.com) https://www.newsis.com/view/NISI20261217_0021571710
-- [사진]변준형, 찐미소 (osen.co.kr) http://www.osen.co.kr/article/G1112924529
-- [사진]한국농구 축승연 찾은 신선우 전 총재 (osen.co.kr) http://www.osen.co.kr/article/G1112924532
-- 악수하는 권혁운 대한농구협회장과 배길태 감독 (newsis.com) https://www.newsis.com/view/NISI20261217_0021571711
-- 소감 밝히는 전병준 여자 3X3 농구 대표팀 감독 (newsis.com) https://www.newsis.com/view/NISI20261217_0021571707
-- [사진]한국농구 축승연 참석한 홍유순-강이슬 행복한 미소 (osen.co.kr) http://www.osen.co.kr/article/G1112924531
-- [사진]AG 한국농구 축승연 참석한 변준형-에디 다니엘 (osen.co.kr) http://www.osen.co.kr/article/G1112924530
-- 나고야 아시아 경기 대회 한국농구 축하행사 소감 밝히는 박수호 감독 (newsis.com) https://www.newsis.com/view/NISI20261217_0021571713
-- 박수호 감독, 나고야 아시아 경기 대회 한국농구 축하행사 소감 (newsis.com) https://www.newsis.com/view/NISI20261217_0021571714
-- [배구] 정관장, 부키리치 앞세워 흥국생명 3-1 제압… 2연승 신바람 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458353
-- 성탄절 앞두고 케이크 만들기 (newsis.com) https://www.newsis.com/view/NISI20261217_0021571689
+- [농구] 아시아 제패한 대한민국, 연말 기념행사… "이제 세계 무대로" (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458388
+- 이 대통령, 페루 동포 만나 “다음 선거까지 재외선거 제도 개선” (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12333464?influxDiv=NAVER
+- 축구협회 "올해 K리그 오심 57% 줄어"…교육 강화·전산 배정 효과 (newspim.com) https://www.newspim.com/news/view/20261217000932
+- 크래프톤 치킨 교전, 교실의 승부욕을 성수동으로 불러낸다 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761269
+- 이강인 따라 마드리드 향하나…아틀레티코, 시메오네와 15년 동행 마침표... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700888
+- 두산건설 위브 골프단, 임직원과 김장 나눔 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10972733?ref=naver
+- [공식발표] '승격 주역 기대주' 정승배, 수원FC와 재계약 "팀에 대한 애... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218033
+- 더 시에나, KLPGA 개최 경험 골프존카운티에 접목...프로·아마추어 대회... (maniareport.com) https://www.maniareport.com/view.php?ud=2026121714065421016cf2d78c68_19
+- 두산건설 위브 골프단, 두산건설 임직원과 연말 맞아 ‘사랑의 김장 나... (viva100.com) https://www.viva100.com/article/20261217500869
+- [게시판] 대전신세계, 해리포터 등 판타지 영화 굿즈 팝업 운영 (yna.co.kr) https://www.yna.co.kr/view/AKR20261217104300063?input=1195m
+- 홍경민, '홍창기 응원가' 입 열었다 "본인은 원하는데..팬들 의견 중요... (starnewskorea.com) https://www.starnewskorea.com/star/2026/12/17/2026121713560093431
+- 크래프톤, 배틀그라운드 모바일 '치킨 교전' 결선 개최 (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=162767
+- 아시안게임 3금·1동 한국 농구, 기념행사 개최…"이제 세계 무대로" (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16303047
+- 대한축구협회 " K리그 판정 오류 절반 이상 감소"…전산 배정·VAR 훈련 효... (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6945484
+- 마줄스 농구 대표팀 감독 "이현중, NBA에서도 좋은 모습 보일 것" (newsis.com) https://www.newsis.com/view/NISX20261217_0003913216
+- 2030 월드컵도 48개국 체제⋯아시아 출전권 8+1장 유지 (etoday.co.kr) https://www.etoday.co.kr/news/view/2662209
+- 김정수호, SBS컵 첫 경기 서 일본과 격돌…U-20 아시안컵 담금질 (etoday.co.kr) https://www.etoday.co.kr/news/view/2662220
+- 젠지 '쵸비' 정지훈, 데뷔 8년만에 첫 LCK 올해의 선수상 수상 (efnews.co.kr) http://www.efnews.co.kr/news/articleView.html?idxno=134869
+- LAFC도, 맨유도 추락하는데...손흥민 옛 스승 잘 나간다, 美 대표팀 임시... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102413
+- ‘ 이정후 전 동료’ 비벤스 KBO행 가시화…도미니카 구단 “한국팀과 계... (etoday.co.kr) https://www.etoday.co.kr/news/view/2662210
+- [SPECIAL＆ISSUE] 트랙에서 과녁까지… 세계를 향해 뛰는 스포츠도시 예... (idaegu.com) https://www.idaegu.com/news/articleView.html?idxno=667794
+- [오피셜] ' 이강인 도 작년에 있었는데' 이제는 LEE 없이 우승했다…PSG, 인... (xportsnews.com) https://www.xportsnews.com/article/2229776
+- ' 이강인 멀티 도움 활약' 아틀레티코, 4부 아로사에 5-0 완승 거두며 코... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378438
+- 진천선수촌서 국가대표와 호흡, 미래의 클라이머들 성장 담금질 (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=924297
+- "선수 연봉 어디까지 낮추려고…" 김연경, FA 취득 기준 변경+샐러리캡... (stoo.com) http://www.stoo.com/article.php?aid=110412416912
+- 아시아 제패한 한국 농구, 연말 기념행사…"이제 세계 무대로" (yna.co.kr) https://www.yna.co.kr/view/AKR20261217110100007?input=1195m
+- "트럼프가 왜 받아?"…FIFA, '축구 기여도' 기준으로 평화상 전면 개편 (news1.kr) https://www.news1.kr/sports/overseas-soccer/6390201
+- 이강인 , 아틀레티코 이적 후 첫 멀티 도움…국왕컵 16강행 기여 (imaeil.com) https://www.imaeil.com/page/view/2026121713485189095
+- 골프존카운티 인수한 더 시에나, 전국 골프장 활용 대회 운영 기반 넓힌... (sportsseoul.com) https://www.sportsseoul.com/news/read/1657218?ref=naver
+- K리그 1·2 오심 82건→35건 ‘57% 급감’…KFA “아직 갈 길 멀다” (isplus.com) https://isplus.com/article/view/isp202612170079

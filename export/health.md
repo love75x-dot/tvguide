@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-17 23:11 (한국 시간)
+갱신: 2026-12-18 00:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 39건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **독감** (질환·증상, 기사 29건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
@@ -8,9 +8,9 @@
 - **우유** (식품·제철, 기사 17건) · 많이 다룬 방향: 먹는 법, 효능
 - **유방암** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 에 좋은
 - **감기** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은, 부작용
+- **당뇨** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용
 - **다이어트** (운동·생활, 기사 12건) · 많이 다룬 방향: 먹는 법
 - **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법
-- **당뇨** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용
 - **허리디스크** (질환·증상, 기사 10건) · 많이 다룬 방향: 효능
 - **혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은
 - **견과류** (식품·제철, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법
@@ -18,6 +18,10 @@
 - **염증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 와 이 선수가 진짜 두산으로? 당뇨 극복하고 메이저리거까지 '인간 승리... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-17/202612180100106090008158
+- “10kg 감량” 류승룡, 7개월간 ‘절대 안 먹은’ 음식 있다… 뭐지? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/17/2026121702768.html
+- EU, 틱톡에 2.8조 원 과징금..."중독적 설계로 건강 해쳐" (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612172356082995
+- “12월 내리는 비, 한국인 말살 시작”…유독 안 낫는 감기의 정체는? (weekly.khan.co.kr) https://weekly.khan.co.kr/article/202612172316011
 - 화이자 ‘팍스로비드’, 12월부터 HK이노엔이 유통…백신 이어 치료제도... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979047
 - 국가과학기술연구회, 대표 연구성과 39건 선정…국민 삶·산업 기여도 조... (cc.newdaily.co.kr) https://cc.newdaily.co.kr/site/data/html/2026/12/17/2026121750404.html
 - [신상출시 편스토랑] 요리 중 다리 운동 하는 자기 관리 퀸 전인화, 많이... (kstar.kbs.co.kr) https://kstar.kbs.co.kr/list_view.html?idx=417075
@@ -44,7 +48,3 @@
 - 하루 한 번은 꼭 먹는데 “심장 다 망가진다”…섬뜩한 경고 나온 ‘이... (sedaily.com) https://www.sedaily.com/article/20128194?ref=naver
 - 남원시보건소, 에이즈·성매개감염병 예방 수칙 준수 당부…익명검사 가... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3785639
 - 히드로퀴논 2% 기미 치료제…일동제약, '멜로덤크림' 출시 (docdocdoc.co.kr) https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045579
-- 옥천군보건소, 심뇌혈관질환 예방 관리 3년 연속 우수기관 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=734748
-- 라면에 밥 말아 먹고, 후식으로 사과… 혈당 , 체중에 어떤 변화가? (kormedi.com) https://kormedi.com/?p=2926414
-- “혈당 쑥 내려간다” 식사 중 한두 큰술 먹으면 좋은 ‘이것’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/17/2026121701878.html
-- 한겨울 멋 내려 입은 숏패딩, 허리 건강 엔 '독' (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458489

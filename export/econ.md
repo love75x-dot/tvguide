@@ -1,78 +1,75 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-17 23:11 (한국 시간)
+갱신: 2026-12-18 00:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 31곳)
-   - 창원시, 항만·교통·행정 혁신…미래 도시 경쟁력 높인다 https://www.industrynews.co.kr/news/articleView.html?idxno=91783
-   - 대전에서 보령·제천까지 고속도로 뚫린다…국가계획 최종 반영 https://cc.newdaily.co.kr/site/data/html/2026/12/17/2026121750410.html
-   - [공기업 마당] LH·인천공항공사·한국수자원공사·한국 철도 공사·대한... https://www.m-i.kr/news/articleView.html?idxno=2032586
-2. **부동산 호재** (언론사 17곳)
-   - 충남도의회, 내포 신도시 국가산단 예타 결과 검증 촉구 https://www.newsfreezone.co.kr/news/articleView.html?idxno=725057
-   - 도봉구, 쌍문5구역 재개발 본궤도…최고 35층·1087세대 https://biz.heraldcorp.com/article/10973292?ref=naver
-   - 창원시, 재개발 ·재건축 실태점검 대상 2배 확대 https://www.metroseoul.co.kr/article/20261217501140
-3. **월급·생활 속 경제** (언론사 18곳)
-   - 취업 준비 중이라면 최대 390만원…내년 1월부터 달라지는 지원금 https://www.wikitree.co.kr/articles/1184223
-   - 글로벌 패션 브랜드, 방글라데시 임금 인상 구매단가에 반영 http://www.ktnews.com/news/articleView.html?idxno=151031
-   - 경남 이공계 장학생 30명 모집… 생활비 지원 확대 https://www.metroseoul.co.kr/article/20261217501147
-4. **영국 기준금리** (언론사 14곳)
+1. **도로·교통·철도 호재** (언론사 34곳)
+   - [사설] 달라지는 교통망 선제적 대비할 때 https://www.kado.net/news/articleView.html?idxno=2092373
+   - [The초점] 강원의 교통망 대전환, 국토공간의 대전환으로 https://www.kwnews.co.kr/article/20261217500173
+   - 영월 교통망 확충 3개 구간 1722억원 확정 https://www.kado.net/news/articleView.html?idxno=2092344
+2. **부동산 호재** (언론사 14곳)
+   - 한국토지주택공사, 중곡아파트 공공 재건축 첫 인가…348세대 공급 http://www.newstown.co.kr/news/articleView.html?idxno=726031
+   - GS건설, 매출 9.71% 규모 방배13구역 주택 재건축 공사 수주 https://www.topstarnews.net/news/articleView.html?idxno=16303507
+   - 김호진 홍성군의원, 내포 신도시 야간·휴일 소아진료 공백 해소 방안 마... https://www.newstnt.com/news/articleView.html?idxno=734782
+3. **월급·생활 속 경제** (언론사 16곳)
+   - 美 주간 신규 실업수당 청구 18.1만건…57년 만에 최저 https://www.news1.kr/world/usa-canada/6390904
+   - 연봉 7000만원 내걸어도 내국인 선원 지원자 '0명' https://www.kado.net/news/articleView.html?idxno=2092349
+   - 결혼하자 깎이던 근로장려금 12만원, 2027년 소득분부터 '0원 차이'로 바... https://www.cbci.co.kr/news/articleView.html?idxno=637250
+4. **영국 기준금리** (언론사 15곳)
+   - 영국 기준금리 4% 깜짝 동결…시장 예상 뒤엎었다 https://www.joongang.co.kr/article/25488635
+   - 영국 기준금리 연 4%로 예상외 동결…"내년 초 인상 가능성" https://biz.sbs.co.kr/article_hub/20000353560?division=NAVER
    - 영국 기준금리 연 4%로 깜짝 동결…"내년 초 인상 가능성" https://news.sbs.co.kr/news/endPage.do?news_id=N1008898599&plink=ORI&cooper=NAVER
-   - 영국, 기준금리 안 올렸다…연 4%로 ‘깜짝 동결’ https://www.munhwa.com/article/11639547?ref=naver
-   - 영국 기준금리 연 4%로 ‘깜짝 동결’…두 달 연속 인상 전망 뒤집어 https://www.joongang.co.kr/article/25488599
-5. **기준금리 동결** (언론사 12곳)
-   - 영란은행, 예상 밖 기준금리 4.0%로 동결… 내년 2월 인상 가능성 열어둬 https://www.newspim.com/news/view/20261217001383
-   - 영국 기준금리 연 4%로 동결...통화정책위 5대 4로 결정 https://www.ytn.co.kr/_ln/0104_202612172156079407
-   - 영국 기준금리 연 4%로 동결…에너지 가격 하락 등 영향 https://www.nocutnews.co.kr/news/6623752?utm_source=naver&utm_medium=article&utm_campaign=20261217214041
-6. **인상** (언론사 21곳)
-   - 영국 기준금리 연 4%로 깜짝 동결…"내년 초 인상 가능성" https://news.sbs.co.kr/news/endPage.do?news_id=N1008898599&plink=ORI&cooper=NAVER
-   - 엇갈린 유럽 중앙은행 금리 판단… ECB 2.75%로 인상, 영국은 4% 동결 https://www.hankookilbo.com/news/article/A2026121722240002485?did=NA
-   - EU중앙은행, 올해 세 번째 금리 인상…연 2.75% https://www.nocutnews.co.kr/news/6623763?utm_source=naver&utm_medium=article&utm_campaign=20261217224941
-7. **조작기소 특검** (언론사 10곳)
+5. **인상** (언론사 28곳)
+   - ECB 올해 세번째 금리 인상…"2029년에야 물가 목표 도달" http://www.yonhapnewstv.co.kr/news/AKR20261217235249ubM
+   - 유럽중앙은행, 올해 세 번째 금리 인상 0.25%p↑‥예금 금리 연 2.75% https://imnews.imbc.com/news/2026/world/article/10001429_36925.html
+   - 유럽중앙은행, 올해 3번째 금리 인상...예금 금리 연 2.75％ https://www.ytn.co.kr/_ln/0104_202612172345368053
+6. **조작기소 특검** (언론사 10곳)
+   - 조작기소 특검 출범에 미래위 입지 모호…'행정 낭비' 비판 불가피 https://news.tf.co.kr/read/life/2402645.htm
    - 조작기소 특검, 미래위 진상조사단에서 사건기록 넘겨받아 https://www.seoul.co.kr/news/society/2026/12/17/20261217500352?wlog_tag3=naver
    - 조작기소 특검, 檢미래위 진상조사단 사건 기록 확보...21일 수사 착수 https://www.fnnews.com/news/202612172020301140
-   - 檢 미래위 진상조사단, 조작기소 특검에 사건기록 전달 https://www.sedaily.com/article/20128198?ref=naver
-8. **코스피** (언론사 13곳)
-   - 美 증시엔 낙관론, 코스피 는 줄하향…엇갈린 월가의 시선 http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612170199&t=NN
-   - 코스피 , 기관 순매수세에 2% 상승...5100선 회복 https://www.betanews.net/article/view/beta202612170189
-   - “오늘 코스피 왜 오른 거예요?”…열흘째 던진 외국인도 이긴 호재 https://www.mk.co.kr/article/12237217
-9. **반영** (언론사 11곳)
-   - 글로벌 패션 브랜드, 방글라데시 임금 인상 구매단가에 반영 http://www.ktnews.com/news/articleView.html?idxno=151031
-   - 사회복지사 1호봉 월 244만 원…내년 기본급 권고기준 100% 반영 https://medicalworldnews.co.kr/news/view.php?idx=1510979056
-   - 이상일 용인시장 "새 경강선 연장안 제외 이유 밝혀야"…신규사업 반영... https://www.cnbnews.com/news/articleView.html?idxno=1029023
+7. **환율 포럼** (언론사 5곳)
+   - KB국민은행, 기업 고객 대상 2027년 환율 전망 포럼 개최 https://www.lawissue.co.kr/view.php?ud=2026121723083048259817d053b9_12
+   - [은행] KB국민, 환율 전망 포럼…BNK부산, 해외 14개국 QR결제 서비스…... https://www.webeconomy.co.kr/news/articleView.html?idxno=2420685
+   - KB국민은행, 'KB Star FX 환율 전망 포럼' http://www.breaknews.com/1261418
+8. **5대 4로** (언론사 5곳)
+   - 英 BOE, 예상 깨고 금리 4% 동결…5대 4로 팽팽(상보) https://news.einfomax.co.kr/news/articleView.html?idxno=4450179
+   - 영국 기준금리 연 4%로 동결...통화정책위 5대 4로 결정 https://www.ytn.co.kr/_ln/0104_202612172156079407
+   - 英, 기준 금리 4% 동결 결정…통화정책위서 5대 4로 결정 갈려 https://www.ajunews.com/view/20261217211955599
+9. **육아휴직** (언론사 6곳)
+   - 육아휴직 28만 명 역대 최대...아빠 30% 돌파 https://www.ytn.co.kr/_ln/0102_202612172304190722
+   - 육아휴직 3명 중 1명 ‘아빠’ https://www.khan.co.kr/article/202612172115005
+   - 아빠 육아휴직 56% 급증…'3명 중 1명' 숫자에 숨은 함정 [팩트 줌인] https://www.hankyung.com/article/202612176437v
 
 ## 신청 마감 임박
-- 2026 연말정산 환급금 조회 기간·신청 방법 (마감 2026-12-31) https://www.bntnews.co.kr/article/view/bnt202612150248
-- [중소기업중앙회] 내년 중소·벤처기업 10대 이슈 제시…중소기업 유공... (마감 2026-12-31) https://www.webeconomy.co.kr/news/articleView.html?idxno=2417038
-- AI 보안 데이터 사업…정부, 특혜·자산 유출 우려 불식 나서 (마감 2027-01-04) https://www.etnews.com/20261215000415
 - 삼척시, 내년 농정시책 지원사업에 245억 원 투입···21일부터 접수 (마감 2027-01-29) http://www.enewstoday.co.kr/news/articleView.html?idxno=2505764
 - 삼척시, 농축산 분야 245억 원 지원 (마감 2027-01-29) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741914&ref=A
 
 ## 최근 24시간 소식
-- 서울시교육청, 21일부터 30일까지 본청과 11개 교육지원청에서 '교육급... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=325247
-- 화이자 ‘팍스로비드’, 12월부터 HK이노엔이 유통…백신 이어 치료제도... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979047
-- 영국 기준금리 연 4%로 깜짝 동결…"내년 초 인상 가능성" (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008898599&plink=ORI&cooper=NAVER
-- 삼성생명·화재 연금상품, 모니모서 한눈에 (fins.co.kr) http://www.fins.co.kr/news/articleView.html?idxno=111023
-- 취업 준비 중이라면 최대 390만원…내년 1월부터 달라지는 지원금 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184223
-- 美 증시엔 낙관론, 코스피 는 줄하향…엇갈린 월가의 시선 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612170199&t=NN
-- 육아휴직 28만 명 역대 최대...아빠 30% 돌파 (ytn.co.kr) https://www.ytn.co.kr/_ln/0102_202612172304190722
-- 창원시, 항만·교통·행정 혁신…미래 도시 경쟁력 높인다 (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=91783
-- 오늘의운세 12월18일 띠별운세 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612170250
-- 개미가 증시에서 자리 선점한 ‘프로’와 싸우려면[기고/김창기] (donga.com) https://www.donga.com/news/Opinion/article/all/20261217/135222096/2
-- 엇갈린 유럽 중앙은행 금리 판단… ECB 2.75%로 인상, 영국은 4% 동결 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121722240002485?did=NA
-- 코스피 , 기관 순매수세에 2% 상승...5100선 회복 (betanews.net) https://www.betanews.net/article/view/beta202612170189
-- [사설] 한은 독립성·신인도 흠집 내는 지방이전론 접길 (segye.com) https://www.segye.com/newsView/20261217516278?OutUrl=naver
-- 최원용 시장·김현정 국회의원 등 당정협의회 개최…주요 사업 추진 상... (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=150711
-- [네이버 AI 팩토리] 18조 지급보증, 실제 부담은 (bloter.net) https://www.bloter.net/news/articleView.html?idxno=681746
-- 삼성금융네트웍스, 앱에 '모니모 저축 라인업' 개설 (koreareport.co.kr) https://www.koreareport.co.kr/news/articleView.html?idxno=56120
-- EU중앙은행, 올해 세 번째 금리 인상…연 2.75% (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6623763?utm_source=naver&utm_medium=article&utm_campaign=20261217224941
-- 고대 정보보호대학원, 5개 기업과 개인정보 보호·활용 전문인력 양성 ... (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261217224851
-- ECB, 주요 정책금리 올해 세 번째 0.25%포인트 인상… "단기 인플레 압력... (newspim.com) https://www.newspim.com/news/view/20261217001387
-- ECB, 올해 세 번째 금리 인상…예금 금리 연 2.75% (newsis.com) https://www.newsis.com/view/NISX20261217_0003914098
-- ECB, 올해 세 번째 금리 인상…예금금리 2.75%로 상향 (biz.chosun.com) https://biz.chosun.com/international/international_economy/2026/12/17/N2VERVIDDRHBPN2CYEWIRYPFDY/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 충남도의회, 내포 신도시 국가산단 예타 결과 검증 촉구 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=725057
-- 부산시약 "약손사업, 복용약 인지도·복약순응도 모두 상승" (dailypharm.com) https://www.dailypharm.com/user/news/345887?REFERER=NP
-- [데일리만평] 12월 17일 환경 왁자지껄, “굴뚝 다음엔요?” (dailyt.co.kr) https://www.dailyt.co.kr/article/view/dlt202612170011
-- [12월17일 인사종합] 언론중재위원회 외 (dt.co.kr) https://www.dt.co.kr/article/12101287?ref=naver
-- 장단기 금리 차 역전, 왜 무섭나?…‘이대로는 못 버틴다’ 시장의 경고... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10972866?ref=naver
-- 유럽중앙은행, 기준금리 0.25%P 인상…연 2.75% (mt.co.kr) https://www.mt.co.kr/world/2026/12/17/2026121722221945114
-- “연준, 백미러만 보고 운전중” 베선트 일침…긴축에 흔들리는 美경기 (mk.co.kr) https://www.mk.co.kr/article/12237232
-- [2보] ECB 올해 세번째 금리 인상…예금 금리 연 2.75％ (yna.co.kr) https://www.yna.co.kr/view/AKR20261217189251082?input=1195m
-- BOE 동결·ECB 인상…英·유로존 엇갈린 선택 (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=907220
+- 국내 펀드시장 1,500조 돌파…ETF에 45조 유입 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797520879695707276
+- [사설] 건설업 일자리 16만개 감소…주택거래 위축시키는 규제 풀어야 (hankyung.com) https://www.hankyung.com/article/2026121772171
+- 美 신규 실업수당 청구 57년 만에 최저…AI 해킹에 통계 왜곡 가능성 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261218002213GF4
+- [다산칼럼] 국고채 담합 제재, 시장 파장도 살펴야 (hankyung.com) https://www.hankyung.com/article/2026121772031
+- [사설] 미래대응기금 19.6조 주식에…정부가 ‘빚투’하는 격 (joongang.co.kr) https://www.joongang.co.kr/article/25488676
+- 충남 AI에 3조4436억원…새벽 첫차로 병원 가는 노인의 하루가 달라질까 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=520448
+- 美 주간 신규 실업수당 청구 18.1만건…57년 만에 최저 (news1.kr) https://www.news1.kr/world/usa-canada/6390904
+- [위클리오늘] 박경원 남양주시의원 "허위자료로 예산안 통과시키려 했나... (weeklytoday.com) http://www.weeklytoday.com/news/articleView.html?idxno=806031
+- 1000억원 시대 (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1797520200806471087
+- 광주 버스는 빨라진다는데, 시민은 안전할까 (gjdream.com) http://www.gjdream.com/news/articleView.html?idxno=675215
+- 펄어비스 등 6종목 18일 공매도 금지…카카오페이 연장 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797520102695799276
+- 에어텔 예약 28.4% 급증했다는 여행사, 어떤 상품 내놨나? [주간 여행산... (traveltimes.co.kr) https://www.traveltimes.co.kr/news/articleView.html?idxno=500953
+- 대한병원장협의회 새 회장에 박진규…중소병원 살릴 3대 과제 제시 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979048
+- 문턱 더 높아진다…상급종합병원 도전 줄탈락 위기 (kado.net) https://www.kado.net/news/articleView.html?idxno=2092377
+- 양구 어르신 목욕·이·미용비 더 편리하게…지급수단 선택권 확대 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261217500409
+- [명경대] '산타랠리' (kado.net) https://www.kado.net/news/articleView.html?idxno=2092374
+- 서울 아파트 값 3주째 하락…송파 0.76% 내려 (koreareport.co.kr) https://www.koreareport.co.kr/news/articleView.html?idxno=56133
+- [춘추칼럼]냉정과 열정 사이 - 코스피 9,000이 남긴 교훈 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261217500973
+- LG엔솔 공매도 비중 31.82%…유일로보틱스 42.68% (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797519916695798276
+- 삼기·E8 상한가…반도체·정보보안주 강세 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797519931695801276
+- [The초점] 강원의 교통망 대전환, 국토공간의 대전환으로 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261217500173
+- 강원 SOC '균형발전' 논리 앞세워 후속절차 속도전 (kado.net) https://www.kado.net/news/articleView.html?idxno=2092371
+- "서비스 개선·도시 개발 역량 강화…경영평가 상위권 도전" (kado.net) https://www.kado.net/news/articleView.html?idxno=2092357
+- 연봉 7000만원 내걸어도 내국인 선원 지원자 '0명' (kado.net) https://www.kado.net/news/articleView.html?idxno=2092349
+- 삼척시 245억원 규모 영농지원사업 모집 (kado.net) https://www.kado.net/news/articleView.html?idxno=2092321
+- 반도체 훈풍에 코스피 강세…두산에너빌리티도 동반 상승 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=637224
+- [특집]원주, 수도권과 하나의 생활·경제권으로⋯ 철도 망이 도시 지도를... (kwnews.co.kr) https://www.kwnews.co.kr/article/20261215500277
+- 연금복권 720 추첨시간 346회 1등 당첨번호 발표 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3785771
+- [뉴스 플러스+] 경포 첫 얼굴, 3년 째 하얀 장벽 (kado.net) https://www.kado.net/news/articleView.html?idxno=2092286
+- 인건비 빼돌리고, 수백만원 회식…이렇게 샌 지방보조금 447억 (joongang.co.kr) https://www.joongang.co.kr/article/25488657

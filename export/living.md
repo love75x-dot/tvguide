@@ -1,9 +1,9 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-17 23:11 (한국 시간)
+갱신: 2026-12-18 00:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 265건) · 많이 다룬 방향: 추천, 주의
-- **난방** (계절 살림, 기사 101건) · 많이 다룬 방향: 주의, 절약, 추천
-- **전기요금** (생활비·절약, 기사 35건) · 많이 다룬 방향: 절약
+- **김장** (계절 살림, 기사 267건) · 많이 다룬 방향: 추천, 주의
+- **난방** (계절 살림, 기사 102건) · 많이 다룬 방향: 주의, 절약, 추천
+- **전기요금** (생활비·절약, 기사 34건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 16건)
 - **동파** (계절 살림, 기사 11건)
 - **생활용품** (주방·생활용품, 기사 9건)
@@ -18,21 +18,28 @@
 - **할인** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
-- **여행상품** (여가·생활편의) 클릭 ▲1171% · 블로그 후기 4840026
-- **견과류** (식품) 클릭 ▲63% · 블로그 후기 1603405
-- **공연 티켓** (여가·생활편의) 클릭 ▲286% · 블로그 후기 1186906
-- **홍삼** (식품) 클릭 ▲85% · 블로그 후기 464759
-- **커피** (식품) 클릭 ▲89% · 블로그 후기 27615766
-- **앰플** (화장품·미용) 클릭 ▲144% · 블로그 후기 1644733
-- **패딩** (패션의류) 클릭 ▲43% · 블로그 후기 1698847
-- **선크림** (화장품·미용) 클릭 ▲37% · 블로그 후기 1388017
-- **암막커튼** (가구·인테리어) 클릭 ▲22% · 블로그 후기 661672
-- **니트** (패션의류) 클릭 ▲26% · 블로그 후기 1802371
+- **여행상품** (여가·생활편의) 클릭 ▲1171% · 블로그 후기 4844908
+- **견과류** (식품) 클릭 ▲63% · 블로그 후기 1604192
+- **공연 티켓** (여가·생활편의) 클릭 ▲286% · 블로그 후기 1187361
+- **홍삼** (식품) 클릭 ▲85% · 블로그 후기 464923
+- **커피** (식품) 클릭 ▲89% · 블로그 후기 27627823
+- **앰플** (화장품·미용) 클릭 ▲144% · 블로그 후기 1645554
+- **패딩** (패션의류) 클릭 ▲43% · 블로그 후기 1700951
+- **선크림** (화장품·미용) 클릭 ▲37% · 블로그 후기 1388586
+- **암막커튼** (가구·인테리어) 클릭 ▲22% · 블로그 후기 662015
+- **니트** (패션의류) 클릭 ▲26% · 블로그 후기 1805424
 
 ## 대형마트소식
 - 할인행사: 블프(~2026-12-24), 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 경북도, 신규 원전 2기 유치·햇빛소득마을 64곳 추진…에너지산업 기반... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=99391
+- 한화솔루션 울산공장, 3200만원 상당 김장 전달 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075557
+- [생활법률]구축 아파트 매매계약서 작성 시 주의사항 (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=932349
+- 신랑수업2 김요한♥오연희 커플 김장 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612160167
+- 겨울 녹이는 따뜻한 나눔…한수원, 연탄 5만장· 난방 유 1만 리터 지원 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3785776
+- 한국가스공사 부산경남지역본부, 이웃돕기 김장 김치 1300㎏ 전달 (gimhaenews.co.kr) http://www.gimhaenews.co.kr/news/articleView.html?idxno=54651
+- 양승조 사장·신임 부서장, 김장 2000㎏ 나눔…취약계층 800여 가구 전달 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3785758
 - 커피 액세서리부터 크리스마스 굿즈...연말 '홈파티' 아이템 주목 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=790664
 - “담요는 왜 한 장씩 말아 넣을까?” 세탁 기 균형 때문 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=424382
 - 노조 저항에 지역별 요금 제 공급약관 개정 의결 못하고 한전 이사회 해... (e-platform.net) http://www.e-platform.net/news/articleView.html?idxno=108033
@@ -46,10 +53,3 @@
 - 장윤정, 집 팔아 3년만 70억 벌었는데…"배달 최소금액 아까워" ('장공장... (tenasia.co.kr) https://www.tenasia.co.kr/article/2026121774274
 - 경주시의회, 황성지하차도 평면화 타당성 연구용역 최종보고회…생활권... (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261217501164
 - 쿠팡풀필먼트서비스, 인천 취약가구에 연탄 3만 장 전달 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612172107111383204ead0791_12
-- 가스공사 부산경남본부 등 사랑의 김장 나누기 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601205
-- 홈·테이블데코페어, 국내외 500여 개 브랜드 참여해 코엑스서 개막 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612172053374381204ead0791_12
-- [위키 꿀팁 ] 식기세척기 '필터' 청소 주기, 매일 확인하고 매주 헹궈 매달... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184213
-- 신천지자원봉사단 부산동부지부, '1.4톤 김장 나눔' 겨울을 데우다 (gnnews.co.kr) https://www.gnnews.co.kr/news/articleView.html?idxno=651814
-- 전력 생산 넘어 산업 키운다…경북 에너지 대도약 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=633994
-- [단독] "참교육" 유튜버, 또 '40억 사기'…피해자 돈 '펑펑' 호화생활 (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12333524?influxDiv=NAVER
-- 강신 피아이지 대표, 골프카트 냉· 난방 기술혁신으로 '전북특별자치도... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3784493

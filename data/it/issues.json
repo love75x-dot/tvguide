@@ -1,46 +1,64 @@
 {
- "updated": "2026-12-17T23:11:02.455679+09:00",
+ "updated": "2026-12-18T00:10:48.693493+09:00",
  "all": [
   {
    "name": "해킹",
    "count": 46,
    "items": [
     {
-     "title": "AI 해킹 AI로 막는다…\" 보안 정책 대전환해야\"",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261217224931vEl",
-     "t": "2026-12-17T22:50:00+09:00",
-     "by": "yonhapnewstv.co.kr"
+     "title": "우리은행도 AI 해킹 에 뚫렸다… 두 달 새 4대 은행 모두 당해",
+     "link": "https://www.kmib.co.kr/article/20261217502149",
+     "t": "2026-12-18T00:26:00+09:00",
+     "by": "kmib.co.kr"
     },
     {
-     "title": "금융권 해킹 전방위 확산…보험사도 안심 못한다",
-     "link": "http://www.fins.co.kr/news/articleView.html?idxno=111022",
-     "t": "2026-12-17T22:48:00+09:00",
-     "by": "fins.co.kr"
+     "title": "마트페이, 해킹 으로 모바일카드 CVC·회원 정보 일부 유출",
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029285",
+     "t": "2026-12-18T00:24:00+09:00",
+     "by": "nbntv.co.kr"
     },
     {
-     "title": "금융위, 잇따른 은행권 해킹 에 5대 금융지주·은행 소집…보안 대책 재...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210322",
-     "t": "2026-12-17T22:40:00+09:00",
-     "by": "dailysecu.com"
+     "title": "금융위, 22일 5대 금융지주·은행 소집…잇단 해킹 사고 점검",
+     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=127012",
+     "t": "2026-12-18T00:16:00+09:00",
+     "by": "delighti.co.kr"
     },
     {
-     "title": "KISA·현대해상, 중소기업 해킹 예방부터 피해 보상까지 지원…사이버보...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210320",
-     "t": "2026-12-17T22:32:00+09:00",
-     "by": "dailysecu.com"
+     "title": "해킹 피해 입은 노원장애인센터···경황없는 공지 속 대응 총력",
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029284",
+     "t": "2026-12-18T00:06:00+09:00",
+     "by": "nbntv.co.kr"
     },
     {
-     "title": "개인정보 위, AI 해킹 ·양자컴퓨팅 위협 대응 강화…내년 기술개발 예산...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210319",
-     "t": "2026-12-17T22:26:00+09:00",
+     "title": "미국 대형 보험사 잇따라 해킹 …메트라이프·애신·올스테이트 침해사고...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210331",
+     "t": "2026-12-17T23:52:00+09:00",
      "by": "dailysecu.com"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 34,
+   "count": 35,
    "items": [
+    {
+     "title": "삼기·E8 상한가…반도체·정보 보안 주 강세",
+     "link": "http://www.kjdaily.com/article.php?aid=1797519931695801276",
+     "t": "2026-12-18T00:08:00+09:00",
+     "by": "kjdaily.com"
+    },
+    {
+     "title": "MS 윈도우 서버 'IIS2Bleed' 취약점 실제 공격에 악용… 보안 패치 서둘러...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210327",
+     "t": "2026-12-17T23:28:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "AI 보안 도입 시급성 96%… 현장 활용은 26%에 그쳐",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3458557",
+     "t": "2026-12-17T23:18:00+09:00",
+     "by": "newscj.com"
+    },
     {
      "title": "KISA, 시스코 방화벽 취약점 2종 보안 업데이트 권고…실제 공격 악용 확...",
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210325",
@@ -52,31 +70,19 @@
      "link": "https://www.cnet.co.kr/view/?no=20261217225645",
      "t": "2026-12-17T23:00:00+09:00",
      "by": "cnet.co.kr"
-    },
-    {
-     "title": "KISA-현대해상보험, 부산권 중기 사이버 보안 가입 지원",
-     "link": "https://zdnet.co.kr/view/?no=20261217225820",
-     "t": "2026-12-17T22:59:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "KISA, 아파치 톰캣 보안 취약점 17개 패치 권고…인증 우회·민감 정보 노...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210324",
-     "t": "2026-12-17T22:50:00+09:00",
-     "by": "dailysecu.com"
-    },
-    {
-     "title": "AI 해킹 AI로 막는다…\" 보안 정책 대전환해야\"",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261217224931vEl",
-     "t": "2026-12-17T22:50:00+09:00",
-     "by": "yonhapnewstv.co.kr"
     }
    ]
   },
   {
    "name": "유출",
-   "count": 28,
+   "count": 27,
    "items": [
+    {
+     "title": "마트페이, 해킹 으로 모바일카드 CVC·회원 정보 일부 유출",
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029285",
+     "t": "2026-12-18T00:24:00+09:00",
+     "by": "nbntv.co.kr"
+    },
     {
      "title": "티머니모빌리티 해킹 으로 개인정보 유출 , 결제 내역 8만6천여 건 포함",
      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454790",
@@ -100,19 +106,31 @@
      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029282",
      "t": "2026-12-17T19:54:00+09:00",
      "by": "nbntv.co.kr"
-    },
-    {
-     "title": "日 나가세(Nagase) 韓 법인, 더존 백업서버 침해로 개인정보 유출 정황",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029281",
-     "t": "2026-12-17T19:42:00+09:00",
-     "by": "nbntv.co.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 18,
+   "count": 21,
    "items": [
+    {
+     "title": "삼기·E8 상한가…반도체·정보 보안 주 강세",
+     "link": "http://www.kjdaily.com/article.php?aid=1797519931695801276",
+     "t": "2026-12-18T00:08:00+09:00",
+     "by": "kjdaily.com"
+    },
+    {
+     "title": "日은 LCD 공장 인수, 韓은 생산라인 증설… AI 전력 반도체 확보전",
+     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46498",
+     "t": "2026-12-17T23:44:00+09:00",
+     "by": "s-journal.co.kr"
+    },
+    {
+     "title": "금융권도 얽힌 AI· 반도체 … 투자 꺾이면 韓 경제 도미노 타격",
+     "link": "https://www.kmib.co.kr/article/20261217502062",
+     "t": "2026-12-17T23:27:00+09:00",
+     "by": "kmib.co.kr"
+    },
     {
      "title": "AMD, 전날 9.2% 급등 이어 장전 3.4% 상승…중국 반도체 수출 기대감 확...",
      "link": "https://www.jemin.com/news/articleView.html?idxno=852608",
@@ -124,31 +142,31 @@
      "link": "https://www.khan.co.kr/article/202612172022015",
      "t": "2026-12-17T20:22:00+09:00",
      "by": "khan.co.kr"
-    },
-    {
-     "title": "반도체 협회 \"美는 수출통제, 中은 기술 자립…韓 소부장 위기\"[현장]",
-     "link": "http://www.inews24.com/view/2038786",
-     "t": "2026-12-17T19:45:00+09:00",
-     "by": "inews24.com"
-    },
-    {
-     "title": "“양극재·전고체· 반도체 ·CO₂포집까지”..에코프로, 중점기술 사업화...",
-     "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63489",
-     "t": "2026-12-17T19:12:00+09:00",
-     "by": "dailycar.co.kr"
-    },
-    {
-     "title": "이상일 시장 “삼성·SK 반도체 도로 뚫렸다”…‘교통 불모지’ 처인구...",
-     "link": "https://view.asiae.co.kr/article/2026121719053755058",
-     "t": "2026-12-17T19:05:00+09:00",
-     "by": "view.asiae.co.kr"
     }
    ]
   },
   {
    "name": "모두",
-   "count": 18,
+   "count": 19,
    "items": [
+    {
+     "title": "우리은행도 AI 해킹 에 뚫렸다… 두 달 새 4대 은행 모두 당해",
+     "link": "https://www.kmib.co.kr/article/20261217502149",
+     "t": "2026-12-18T00:26:00+09:00",
+     "by": "kmib.co.kr"
+    },
+    {
+     "title": "대국민 AI '모두의 AI '에 민간 에이전트 '피클' 붙이나…배경훈 부총리...",
+     "link": "https://platum.kr/archives/301564",
+     "t": "2026-12-18T00:02:00+09:00",
+     "by": "platum.kr"
+    },
+    {
+     "title": "\"4대 시중은행 모두 털렸다\"… 금융위, ' 해킹 비상'에 5대 지주·은행 소...",
+     "link": "https://www.ikbc.co.kr/article/view/kbc202612170098",
+     "t": "2026-12-17T23:17:00+09:00",
+     "by": "ikbc.co.kr"
+    },
     {
      "title": "'모두의 AI '로 세금 상담부터 신고까지…전국 1만8천명 세무사 연계",
      "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61628",
@@ -160,60 +178,42 @@
      "link": "https://news-s.kr/view.html?id=L2612172155598057",
      "t": "2026-12-17T22:08:00+09:00",
      "by": "news-s.kr"
-    },
-    {
-     "title": "한국피지컬 AI 협회 \"모두의 AI 출시 환영\"",
-     "link": "https://zdnet.co.kr/view/?no=20261217213508",
-     "t": "2026-12-17T21:36:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "KB·신한·하나·우리은행 모두 뚫렸다…AI 공격에 금융권 보안 비상",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889642",
-     "t": "2026-12-17T21:16:00+09:00",
-     "by": "gokorea.kr"
-    },
-    {
-     "title": "우리은행까지 정보 유출 …결국 4대 시중銀 모두 뚫렸다",
-     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261218.22008005935",
-     "t": "2026-12-17T19:25:00+09:00",
-     "by": "kookje.co.kr"
     }
    ]
   },
   {
-   "name": "비서",
-   "count": 14,
+   "name": "시대",
+   "count": 13,
    "items": [
     {
-     "title": "카카오 AI 비서 이름은 '하츠'…연내 시범 서비스",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612170191&t=NN",
-     "t": "2026-12-17T20:46:00+09:00",
-     "by": "wowtv.co.kr"
+     "title": "[사설] 국민 AI 시대, 강원도민 소외되면 안돼",
+     "link": "https://www.kado.net/news/articleView.html?idxno=2092372",
+     "t": "2026-12-18T00:08:00+09:00",
+     "by": "kado.net"
     },
     {
-     "title": "[알고보니] 제멋대로 움직이다 사고 친 AI 비서‥이용자만 책임?",
-     "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001405_37004.html",
-     "t": "2026-12-17T20:32:00+09:00",
-     "by": "imnews.imbc.com"
+     "title": "AI 에이전트 홍수 시대, 당신에게 필요한 AI 는?",
+     "link": "https://byline.network/?p=9004111222632392",
+     "t": "2026-12-18T00:02:00+09:00",
+     "by": "byline.network"
     },
     {
-     "title": "\"얼른 돈 주고 원 없이 쓰고 싶다\"…50대도 반한 비서의 정체 [현장+]",
-     "link": "https://www.hankyung.com/article/202612176668H",
-     "t": "2026-12-17T19:31:00+09:00",
-     "by": "hankyung.com"
+     "title": "[광화문에서/김재형] AI 꺼지면 사람도 멈추나… ‘네버 스킬링’ 시대의...",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261217/135222155/2",
+     "t": "2026-12-17T23:10:00+09:00",
+     "by": "donga.com"
     },
     {
-     "title": "앱 없이 AI 비서로 택시 호출, 엠블 '돈택시' 공개 베타 시작",
-     "link": "https://platum.kr/archives/301558",
-     "t": "2026-12-17T19:20:00+09:00",
-     "by": "platum.kr"
+     "title": "[일상 속 디자인 기행] AI 는 거들 뿐…1인 기업 시대의 무기는 결국 '인...",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=568813",
+     "t": "2026-12-17T21:44:00+09:00",
+     "by": "idaegu.co.kr"
     },
     {
-     "title": "“귀찮은 일 대신해줘”… AI 비서 활용 확산",
-     "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1557806",
-     "t": "2026-12-17T19:04:00+09:00",
-     "by": "knnews.co.kr"
+     "title": "시민참여단 “AI 시대, 원전 외엔 대안없다”…4~5기 추가 가능성도",
+     "link": "https://www.sedaily.com/article/20128163?ref=naver",
+     "t": "2026-12-17T18:11:00+09:00",
+     "by": "sedaily.com"
     }
    ]
   }

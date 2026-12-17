@@ -1,36 +1,36 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-17 09:52 (한국 시간)
+갱신: 2026-12-17 10:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **자율주행** (언론사 35곳)
-   - 최대호 안양시장, ‘올해의 CEO’ 선정…AI· 자율주행 행정 접목 https://www.munhwa.com/article/11639347?ref=naver
-   - 오토노머스에이투지, 레벨4 안전성 평가 지원…E2E 자율주행 AI도 공개 https://www.pointe.co.kr/news/articleView.html?idxno=89450
-   - 도심 유턴·긴급차 대응⋯ 에이투지, 레벨4 자율주행 개발 https://www.viva100.com/article/20261217500352
-2. **현대차 아이오닉** (언론사 21곳)
-   - 현대차 아이오닉 3, 유럽 안전도 평가 최고 등급…아이오닉 전 차종 ‘... https://www.thepowernews.co.kr/view.php?ud=202612170949545884de3f0aa1be_7
-   - 현대차 아이오닉 3, 유로 NCAP '별 다섯'…안전성 재입증 https://www.financialpost.co.kr/news/articleView.html?idxno=307320
-   - 현대차 아이오닉 3, 유럽 안전성 평가 '별 다섯'…전 모델 최고 등급 https://www.news1.kr/industry/auto-industry/6389779
-3. **로봇** (언론사 31곳)
-   - HL그룹, 車 전동화 기술 로봇·드론에 적용…4개 계열사 CES 참가 https://www.donga.com/news/Economy/article/all/20261217/135216457/1
-   - HL그룹, CES 2027서 모빌리티·로봇·AI 혁신 기술 선보이며 사업 영역 확... https://www.pinpointnews.co.kr/news/articleView.html?idxno=515079
-   - SK인텔릭스, 웰니스 로봇 '나무엑스'에 자율주행 ·AI 기술 더한다 https://www.gokorea.kr/news/articleView.html?idxno=889538
-4. **유럽** (언론사 30곳)
-   - 현대차 아이오닉 3, 유럽 안전도 평가 최고 등급…아이오닉 전 차종 ‘... https://www.thepowernews.co.kr/view.php?ud=202612170949545884de3f0aa1be_7
-   - 현대차 아이오닉 3, 유럽 안전성 평가 '별 다섯'…전 모델 최고 등급 https://www.news1.kr/industry/auto-industry/6389779
-   - 충돌 뒤 2차 사고까지 막는다…아이오닉 3, 유럽 안전평가 ‘최고등급’ https://www.dailian.co.kr/news/view/1728421/?sc=Naver
-5. **셀토스 인도** (언론사 14곳)
-   - 기아 디 올 뉴 셀토스, '2027 인도 올해의 차' 선정…올해 출시 첫해 12만... https://www.moneystorm.kr/news/articleView.html?idxno=9692
-   - 판매도 안전도도 인정받았다…기아 셀토스, 인도 올해의 차 등극 https://www.jnilbo.com/news/articleView.html?idxno=90000094440
-   - 기아 셀토스, 인도 출시 첫해 12만5000대 판매…‘2027 인도 올해의 차’ https://www.mk.co.kr/article/12236417
-6. **부품** (언론사 26곳)
-   - 한국산 자동차 부품 '메이드 인 EU' 대상에서 제외되나...車업계 촉각 https://www.livebiz.today/news/articleView.html?idxno=207732
-   - 韓 자동차 부품 '유럽산' 인정에 적신호···EU 의장국, 우대 조항 삭제 https://www.smartbizn.com/news/articleView.html?idxno=162702
-   - EU '메이드 인 유럽' 수정안서 韓·日 자동차 부품 제외...국내 車업계 ... https://www.joongangenews.com/news/articleView.html?idxno=571664
+1. **현대차 아이오닉** (언론사 24곳)
+   - 현대차 아이오닉 3, 유럽 안전성 평가 ‘유로 NCAP’서 최고 등급 획득 https://www.sedaily.com/article/20127775?ref=naver
+   - 현대차 아이오닉 3, 유럽 안전성 평가 '별 5개'…아이오닉 전 라인업 최... https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526608
+   - 현대차 아이오닉 전 라인업, 유로 NCAP 최고 안전등급 획득 https://www.pointdaily.co.kr/news/articleView.html?idxno=330345
+2. **자율주행** (언론사 36곳)
+   - SK인텔릭스, 나무엑스 자율주행 ·AI 고도화…건강기록 연동 https://www.newsquest.co.kr/news/articleView.html?idxno=307303
+   - SK인텔릭스 '나무엑스', 자율주행 으로 집 안 곳곳 찾아가는 웰니스 로봇... https://www.globalepic.co.kr/view.php?ud=2026121709563785244ee4ea3d05_29
+   - SK인텔릭스, 웰니스 로봇 ‘나무엑스’ 자율주행 ·AI 기술 고도화 http://www.beyondpost.co.kr/view.php?ud=20261217095159924446a9e4dd7f_30
+3. **로봇** (언론사 36곳)
+   - 조금 더 나은 일상 고민하는 하나금융그룹, AI · 로봇으로 생활 문제 해... https://www.geconomy.co.kr/news/article.html?no=327028
+   - HL만도 등 HL그룹 4총사, CES 총출격 ‥모빌리티에 로봇∙드론까지 '쇼케... https://www.getnews.co.kr/news/articleView.html?idxno=891038
+   - HL그룹, 섀시 기술로 로봇·드론까지…CES 2027서 혁신상 5개 https://www.mt.co.kr/industry/2026/12/17/2026121709202787703
+4. **유럽** (언론사 32곳)
+   - LVMH·에르메스 45% 폭락…추락하는 유럽 명품株 '3대 신화' 붕괴 https://news.einfomax.co.kr/news/articleView.html?idxno=4450060
+   - 현대차 아이오닉 3, 유럽 안전성 평가 ‘유로 NCAP’서 최고 등급 획득 https://www.sedaily.com/article/20127775?ref=naver
+   - 현대차 아이오닉 3, 유럽 안전성 평가 '별 5개'…아이오닉 전 라인업 최... https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526608
+5. **ESG 스타트업** (언론사 15곳)
+   - 하나금융, ESG 스타트업 11곳 성장 지원..'더블임팩트 매칭펀드' 데모데... https://www.moneystorm.kr/news/articleView.html?idxno=9695
+   - 하나금융, ESG 스타트업 11곳에 14억 투자…AI 혁신기업까지 확대 https://www.newsis.com/view/NISX20261217_0003912758
+   - 하나금융그룹, ESG 스타트업 11개사에 14억 투자…데모데이 열어 https://www.gokorea.kr/news/articleView.html?idxno=889542
+6. **부품** (언론사 28곳)
+   - 한국산 車부품 ‘유럽산’ 인정 무산 위기…정부-산업계 대책논의 https://www.newstree.kr/article/view/ntr202612170004
+   - 車 부품 넘어 로봇 관절·드론 모터로…HL그룹, CES서 신기술 꺼낸다 https://www.dailian.co.kr/news/view/1728456/?sc=Naver
+   - HL그룹, CES 2027서 자동차 섀시 기술과 로봇·드론 부품 전시 https://www.ekoreanews.co.kr/news/articleView.html?idxno=89764
 
 ## 지금 화제인 차
 - **싼타페** 기사 34건 · 출시
-- **셀토스** 기사 25건 · 출시
-- **아이오닉 3** 기사 23건
-- **G80** 기사 10건 · 출시
+- **셀토스** 기사 28건 · 출시
+- **아이오닉 3** 기사 26건
+- **G80** 기사 12건 · 출시
 - **A6** 기사 6건
 - **모델 3** 기사 4건 · 중고차 시세, 판매 1위
 - **모델 Y** 기사 4건 · 중고차 시세, 리콜, 보조금
@@ -39,7 +39,7 @@
 ## 출시 달력
 - 싼타페: out 2026-12-16 — [신아일보 tv] 현대 차 '싼타페' 페이스 리프트 출시
 - 셀토스: out 2026-12-17 — 기아 디 올 뉴 셀토스, '2027 인도 올해의 차' 선정…올해 출시 첫해 12만...
-- G80: out 2026-12-17 — 제네시스, 'G80 하이브리드' 출시...렉스서와 벤츠는?
+- G80: out 2026-12-17 — 1회 주유로 1000km 넘게 달린다…제네시스, ‘G80 하이브리드’ 출시
 
 ## 지금 오토바이 이슈
 1. **오토바** (언론사 43곳)
@@ -64,71 +64,71 @@
    - '천룡인 아파트' 청담르엘 앞, 배달라이더 분신 시도 https://www.pressian.com/pages/articles/2026121515375831739?utm_source=naver&utm_medium=search
 
 ## 지금 IT 이슈
-1. **보안** (언론사 39곳)
-   - [특징주] 엔키화이트햇, 보안 테마 매수세 유입에 하루 만에 반등...공격... https://www.widedaily.com/news/articleView.html?idxno=306556
-   - VMware Tools 인증 우회 취약점 , 랜섬웨어 공격에도 악용…가상머신 보안 ... https://www.dailysecu.com/news/articleView.html?idxno=210294
-   - 삼성전자, 글로벌 전략회의서 수익성·체질 개선 집중…AI·보안 등 전방... https://view.asiae.co.kr/article/2026121709430301797
-2. **삼성전자** (언론사 27곳)
-   - 삼성전자, 하반기 글로벌 전략회의 돌입…'수익성 개선·AI' 집중 논의 https://www.delighti.co.kr/news/articleView.html?idxno=126943
-   - 삼성전자, 글로벌 전략회의서 수익성·체질 개선 집중…AI·보안 등 전방... https://view.asiae.co.kr/article/2026121709430301797
-   - 삼성전자, 글로벌 전략회의 시작…내년 경영 대응·수익성 개선 집중 https://www.jasm.co.kr/news/view/328470/?sc=Naver
-3. **펄어비스 도깨비** (언론사 15곳)
-   - [ 게임 업계 소식] 펄어비스 ‘도깨비’, ‘2026 게임 플레이’ 영상 공개... https://www.viva100.com/article/20261217500340
-   - 펄어비스, 5년 만에 '도깨비' 게임 플레이 영상 공개…"2028년 출시 목표... https://www.youthdaily.co.kr/news/article.html?no=231327
-   - 펄어비스, 도깨비 2026 게임 플레이 영상 공개 https://www.betanews.net/article/view/beta202612170032
-4. **해킹** (언론사 28곳)
-   - 위탁업체 해킹 이 고객사까지 번진다…SK쉴더스, 공급망 침해 경고 https://www.news1.kr/it-science/security-hacking/6389787
-   - 프라다·구찌까지 해킹 표적…명품업계 덮친 사이버 리스크 https://www.peoplewatch.co.kr/article/view/ppw202612170007
-   - 올해 주요 해킹 사건 유형 1위는 '공급망 침해' https://www.yna.co.kr/view/AKR20261217043100017?input=1195m
-5. **게임 플레** (언론사 12곳)
-   - [ 게임 업계 소식] 펄어비스 ‘도깨비’, ‘2026 게임 플레이’ 영상 공개... https://www.viva100.com/article/20261217500340
-   - 펄어비스, 5년 만에 '도깨비' 게임 플레이 영상 공개…"2028년 출시 목표... https://www.youthdaily.co.kr/news/article.html?no=231327
-   - 펄어비스, 도깨비 2026 게임 플레이 영상 공개 https://www.betanews.net/article/view/beta202612170032
-6. **반도체** (언론사 23곳)
-   - [신윤우의 외환분석] 반도체와 달러의 한판 대격돌 https://news.einfomax.co.kr/news/articleView.html?idxno=4450052
-   - 트럼프 이어 베선트도 "中 반도체 수출 美에 이익"…규제 완화 가능성 ... https://www.ajunews.com/view/20261217093038193
-   - 韓 성장률 4% 본 AMRO 소장 " 반도체 수주 꽉 찼지만 조선업 교훈 새겨야... https://news.einfomax.co.kr/news/articleView.html?idxno=4450042
+1. **보안** (언론사 38곳)
+   - AI가 취약점 찾는 보안 경쟁 본격화… 구글, 사이버 방어 모델 '제미나이... https://kr.aving.net/news/articleView.html?idxno=1818315
+   - 쿤텍, 가상화 기반 로봇 보안 검증 시스템 시제품 개발 https://www.datanet.co.kr/news/articleView.html?idxno=301366
+   - 경과원, AI 시대 중소기업 보안 사각지대 해소 나선다...공급망 위협 공... https://www.ajunews.com/view/20261217100258352
+2. **삼성전자** (언론사 30곳)
+   - 삼성전자, 텍사스 투자 최대 1330억달러로 확대…2나노 팹 3곳 추가 https://www.nextdaily.co.kr/news/articleView.html?idxno=256082
+   - 인공지능 보안 지출 116조 원 전망…삼성전자·SK하이닉스 메모리 수혜... https://www.g-enews.com/view.php?ud=202612170934588650fbbec65dfb_1
+   - 삼성전자, 하반기 글로벌 전략회의 돌입…수익성 회복·AX 성과 점검 https://www.pointdaily.co.kr/news/articleView.html?idxno=330357
+3. **펄어비스 도깨비** (언론사 17곳)
+   - 한옥에 윷놀이까지…펄어비스 ‘도깨비’ 새 플레이 영상 공개 https://www.edaily.co.kr/News/Read?newsId=02364886645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 펄어비스, '도깨비' 개발 영상 공개에도 12%대 급락 https://www.newsis.com/view/NISX20261217_0003912757
+   - 펄어비스 -12%...'도깨비' 실망감 https://www.fnnews.com/news/202612170932219167
+4. **게임** (언론사 25곳)
+   - AI가 게임 공략법 알려준다…LG전자, 프리미엄 게이밍 모니터 공개 https://www.news1.kr/industry/general-industry/6389765
+   - [순정남] 이게 진짜 공식? 원작 팬도 당황한 게임 TOP 5 https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785798
+   - [이기자의 게임픽] 서브컬처 게임, 신작 3종 반응은…'아주르 프로밀리... https://zdnet.co.kr/view/?no=20261217095410
+5. **해킹** (언론사 24곳)
+   - 올해 해킹 사고 최대 원인은 '공급망 침해'...외부 업체 뚫리자 피해 도... https://news.mtn.co.kr/article/2026121710090957129
+   - AI가 은행에 전화하고 해킹도 하고..금융권, 보안 체계 재정비 https://kpenews.com/View.aspx?No=4362461
+   - 올해 해킹 사고 세 건 중 한 건은 '공급망'…금융권 피해 최다 https://www.cstimes.com/news/articleView.html?idxno=732325
+6. **IPTV** (언론사 18곳)
+   - LG유플러스, 집 안 어디서나 IPTV 본다…이동형 TV ‘U+tv 스탠드’ 출시 https://www.dailian.co.kr/news/view/1728472/?sc=Naver
+   - 가입자 늘어도 IPTV 매출 제자리…LG유플, LG전자와 손잡은 이유 https://www.bloter.net/news/articleView.html?idxno=681629
+   - 스탠바이미에 IPTV 결합… LG유플러스, ‘U+tv 스탠드’ 출시 https://biz.chosun.com/it-science/ict/2026/12/17/LFFWSXR4FZCGVIHYQ2PUUR7LY4/?utm_source=naver&utm_medium=original&utm_campaign=biz
 
 ## 최근 자동차·오토바이 소식
-- 2027년형 가격 인상 앞두고… CN모터스, 카니발 하이리무진 조건 조정 (economist.co.kr) https://economist.co.kr/article/view/ecn202612170009
-- HL그룹, 車 전동화 기술 로봇·드론에 적용…4개 계열사 CES 참가 (donga.com) https://www.donga.com/news/Economy/article/all/20261217/135216457/1
-- 최대호 안양시장, ‘올해의 CEO’ 선정…AI· 자율주행 행정 접목 (munhwa.com) https://www.munhwa.com/article/11639347?ref=naver
-- 트레이스트로닉 CEO "차량 SW 개발비, 자동화로 80% 줄일 수 있다" (thelec.kr) https://www.thelec.kr/news/articleView.html?idxno=66935
-- 현대차 아이오닉 3, 유럽 안전도 평가 최고 등급…아이오닉 전 차종 ‘... (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202612170949545884de3f0aa1be_7
-- 하나금융그룹, ESG 스타트업 11곳에 14억원 투자 (newsquest.co.kr) https://www.newsquest.co.kr/news/articleView.html?idxno=307288
-- HL그룹, CES 2027서 모빌리티·로봇·AI 혁신 기술 선보이며 사업 영역 확... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=515079
-- 오토노머스에이투지, 레벨4 안전성 평가 지원…E2E 자율주행 AI도 공개 (pointe.co.kr) https://www.pointe.co.kr/news/articleView.html?idxno=89450
-- "전국 공무원이 직접 뽑았다"…최대호 안양시장 '2026년 올해의 지방자... (fnnews.com) https://www.fnnews.com/news/202612170942409734
-- 현대차 아이오닉 3, 유로 NCAP '별 다섯'…안전성 재입증 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=307320
-- EU·인도, 20억명 시장 묶는 FTA 서명…내년 중반 발효 전망 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02210726645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 롯데렌터카, 신차 장기렌트 최장 6년으로···그랜저 월 대여료 3년 계... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=162710
-- 제네시스, 'G80 하이브리드' 출시...렉스서와 벤츠는? (choicenews.co.kr) http://www.choicenews.co.kr/news/articleView.html?idxno=174104
-- 도심 유턴·긴급차 대응⋯ 에이투지, 레벨4 자율주행 개발 (viva100.com) https://www.viva100.com/article/20261217500352
-- 현대차 아이오닉 3, 유럽 안전성 평가 '별 다섯'…전 모델 최고 등급 (news1.kr) https://www.news1.kr/industry/auto-industry/6389779
-- ‘익숙한 차 그대로’…롯데렌터카, 신차 장기렌터카 계약기간 최장 72... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10972261?ref=naver
-- SK인텔릭스, 웰니스 로봇 '나무엑스'에 자율주행 ·AI 기술 더한다 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=889538
-- KB차차차, 수입 전기차 중고 판매 1위는 테슬라 모델3 (delighti.co.kr) https://www.delighti.co.kr/news/articleView.html?idxno=126941
-- 제네시스, 첫 후륜 하이브리드 세단 'G80' 출시 …연비 14.1km/ℓ (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=93945
-- EU, 韓 자동차 부품마저 유럽산서 제외 추진 … 車 부품업계 '빨간불' (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750059.html
+- BYD, 생활권·틈새 공략 통했다..2년 만에 2만대 돌파 ' 수입차 4위' (kpenews.com) https://kpenews.com/View.aspx?No=4362476
+- 페로타임즈 손바닥뉴스 12월17일(목) (ferrotimes.com) http://www.ferrotimes.com/news/articleView.html?idxno=52138
+- SK인텔릭스, 나무엑스 활용 영역 넓힌다… 맞춤형 건강관리 강화 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364567
+- 조금 더 나은 일상 고민하는 하나금융그룹, AI · 로봇으로 생활 문제 해... (geconomy.co.kr) https://www.geconomy.co.kr/news/article.html?no=327028
+- 하나금융, ESG 혁신기업 11곳에 14억원 투자…후속투자 유치 지원 (seoultimes.news) https://www.seoultimes.news/news/article.html?no=2000103638
+- 인도 올해의 차에 기아 디 올 뉴 셀토스 (newslock.co.kr) http://www.newslock.co.kr/news/articleView.html?idxno=142784
+- 메가 히트곡→공연·콘텐츠까지…하츠투하츠의 빛나는 데뷔 2년 차 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261217505937
+- 한국산 車부품 ‘유럽산’ 인정 무산 위기…정부-산업계 대책논의 (newstree.kr) https://www.newstree.kr/article/view/ntr202612170004
+- 하나금융, ESG 스타트업 11곳 성장 지원..'더블임팩트 매칭펀드' 데모데... (moneystorm.kr) https://www.moneystorm.kr/news/articleView.html?idxno=9695
+- 하나금융, ESG 스타트업 11곳에 14억 투자…AI 혁신기업까지 확대 (newsis.com) https://www.newsis.com/view/NISX20261217_0003912758
+- 중국 경제 보복 전략 바뀌었다…광범위한 제재와 정밀 타격 병행 (tokenpost.kr) https://www.tokenpost.kr/news/economy/456831
+- 김정관, 美 러트닉 만나 관세 15% 유지 강조…"기존 합의 존중돼야" (iminju.net) http://www.iminju.net/news/articleView.html?idxno=174241
+- LVMH·에르메스 45% 폭락…추락하는 유럽 명품株 '3대 신화' 붕괴 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450060
+- HL만도 등 HL그룹 4총사, CES 총출격 ‥모빌리티에 로봇∙드론까지 '쇼케... (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=891038
+- 인도서 12만5000대 팔린 신형 셀토스…타타 제치고 ‘올해의 차’ (dailian.co.kr) https://www.dailian.co.kr/news/view/1728461/?sc=Naver
+- SK인텔릭스, 나무엑스 자율주행 ·AI 고도화…건강기록 연동 (newsquest.co.kr) https://www.newsquest.co.kr/news/articleView.html?idxno=307303
+- 금천구, 내년 금하로·디지털로 교통신호 개선…마을버스 배차 조정 추... (onews.tv) https://www.onews.tv/news/articleView.html?idxno=294166
+- 현대차 아이오닉 3, 유럽 안전성 평가 ‘유로 NCAP’서 최고 등급 획득 (sedaily.com) https://www.sedaily.com/article/20127775?ref=naver
+- 지멘스, BMW '노이어 클라쎄'에 차량용 SW '캐피탈 임베디드 AR 클래식' ... (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121710020190060
+- 1회 주유로 1000km 넘게 달린다…제네시스, ‘G80 하이브리드’ 출시 (kukinews.com) https://www.kukinews.com/article/view/kuk202612170034?mtm_campaign=naver
 
 ## 최근 IT 소식
-- [ AI 트렌드] 말뿐인 윤리 끝…KT, 에이전틱·피지컬 AI 까지 검증 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=307324
-- 하나證 "네이버, AI '버드' 점유율 확보 관건…목표가 23.5%↓" (news1.kr) https://www.news1.kr/finance/general-stock/6389635
-- 구글, 아동 AI 강제 적용에 10억달러 벌금 합의 (mstoday.co.kr) https://www.mstoday.co.kr/news/articleView.html?idxno=200815
-- SK쉴더스, "올해 침해사고 공급망 침해와 웹서버 취약점 악용 가장 많아... (delighti.co.kr) https://www.delighti.co.kr/news/articleView.html?idxno=126944
-- [신윤우의 외환분석] 반도체와 달러의 한판 대격돌 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450052
-- SGA브이이, 음성변환 바코드 앱 접근성 인증 획득 (datanet.co.kr) https://www.datanet.co.kr/news/articleView.html?idxno=301363
-- KT, '2026 KT 책임감 있는 AI 리포트' 발간 (newscape.co.kr) http://www.newscape.co.kr/news/articleView.html?idxno=126613
-- [특징주] 엔키화이트햇, 보안 테마 매수세 유입에 하루 만에 반등...공격... (widedaily.com) https://www.widedaily.com/news/articleView.html?idxno=306556
-- 하나 카드 , 제4회 PLATE 디자인 공모전 수상작 17점 선정 (idsn.co.kr) https://idsn.co.kr/news/view/1065574139300667
-- 성호전자 ADST, 매출 3배 전망…고객사 편중·출하가 관건 (newstopkorea.com) https://www.newstopkorea.com/ko-kr/articles/49779
-- 대한항공·아시아나 통합 6년 대장정 끝…‘메가 캐리어’ 대한항공 오... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261217028004532
-- 대화형 AI 음악 추천 서비스 '멜론 AI ' 출시 …1월 베타 테스트 (news1.kr) https://www.news1.kr/it-science/internet-platform/6389788
-- 캡콤 '프래그마타', 글로벌 판매량 300만장 돌파 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261217094752
-- 국민체육진흥공단, 스포츠산업 AI 직무교육 58명 수료 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121709440004519?did=NA
-- 케이스티파이, 김선우 작가 '도도새' 담은 스마트폰 케이스 출시 (gpkorea.com) https://www.gpkorea.com/news/articleView.html?idxno=149727
-- 신신제약, 투명 파스 '뉴젠플라스타' 출시…2030세대 공략 (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=325126
-- 출시 부터 성능 논란 빚은 ‘모두의 AI ’에 국민성장펀드 150억 투입 … 국... (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750061.html
-- 트럼프 이어 베선트도 "中 반도체 수출 美에 이익"…규제 완화 가능성 ... (ajunews.com) https://www.ajunews.com/view/20261217093038193
-- KT, 에이전틱 AI ·피지컬 AI 까지 안전성 평가 확대…592개 세부 위험 체... (aitimes.kr) https://www.aitimes.kr/news/articleView.html?idxno=43274
-- 티빙 해외 직진출 원년인데...정부 지원은 왜 거꾸로 가나 [엔터그알] (mtn.co.kr) https://news.mtn.co.kr/article/2026121610595237329
+- LG유플러스, 집 안 어디서나 IPTV 본다…이동형 TV ‘U+tv 스탠드’ 출시 (dailian.co.kr) https://www.dailian.co.kr/news/view/1728472/?sc=Naver
+- LG전자·LGU+, CES 2027서 게이밍 모니터 'LG 울트라기어 에보' 공개·이동... (wsobi.com) https://www.wsobi.com/news/articleView.html?idxno=400590
+- "비 올 때 듣기 좋은 노래 틀어줘"…멜론, 대화형 AI 출시 (fnnews.com) https://www.fnnews.com/news/202612170959364799
+- 삼정KPMG, AI 기반 정보보호 공시 플랫폼 개발…내년 1월 출시 (etoday.co.kr) https://www.etoday.co.kr/news/view/2662086
+- SK인텔릭스, 나무엑스 활용 영역 넓힌다… 맞춤형 건강관리 강화 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364567
+- 올해 해킹 사고 최대 원인은 '공급망 침해'...외부 업체 뚫리자 피해 도... (mtn.co.kr) https://news.mtn.co.kr/article/2026121710090957129
+- 페로타임즈 손바닥뉴스 12월17일(목) (ferrotimes.com) http://www.ferrotimes.com/news/articleView.html?idxno=52138
+- [CEO열전] 바닥 찍고 반등한 금호건설···'재무통' 조완석, 연임 시험... (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1028743
+- 삼성전자, 텍사스 투자 최대 1330억달러로 확대…2나노 팹 3곳 추가 (nextdaily.co.kr) https://www.nextdaily.co.kr/news/articleView.html?idxno=256082
+- 가입자 늘어도 IPTV 매출 제자리…LG유플, LG전자와 손잡은 이유 (bloter.net) https://www.bloter.net/news/articleView.html?idxno=681629
+- 애플 비전 프로, 단종되나…매장 수령 서비스 중단 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261217082458
+- KT, AI 위험관리 체계 고도화…책임 있는 AI 강화 (koit.co.kr) https://www.koit.co.kr/news/articleView.html?idxno=210496
+- [IT는 지금] KT스튜디오지니, 구글과 AI 콘텐츠 제작 협력 外 (dealsite.co.kr) https://dealsite.co.kr/articles/174846
+- KT, '2026 책임감 있는 AI 리포트' 발간…통합 AI 평가 플랫폼 구축 (betanews.net) https://www.betanews.net/article/view/beta202612170050
+- 제주 디지털 관광 힘…비짓제주· AI 여행 플래너 대상 2관왕 (jejudomin.co.kr) https://www.jejudomin.co.kr/news/articleView.html?idxno=403478
+- 스탠바이미에 IPTV 결합… LG유플러스, ‘U+tv 스탠드’ 출시 (biz.chosun.com) https://biz.chosun.com/it-science/ict/2026/12/17/LFFWSXR4FZCGVIHYQ2PUUR7LY4/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- 외부업체 뚫리자 고객사도 줄줄이…금융·공공·교육 등 전 산업서 정보... (newskr.kr) http://www.newskr.kr/news/articleView.html?idxno=108956
+- AI가 취약점 찾는 보안 경쟁 본격화… 구글, 사이버 방어 모델 '제미나이... (kr.aving.net) https://kr.aving.net/news/articleView.html?idxno=1818315
+- 한옥에 윷놀이까지…펄어비스 ‘도깨비’ 새 플레이 영상 공개 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02364886645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- AI가 게임 공략법 알려준다…LG전자, 프리미엄 게이밍 모니터 공개 (news1.kr) https://www.news1.kr/industry/general-industry/6389765

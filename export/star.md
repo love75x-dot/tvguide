@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-17 09:52 (한국 시간)
+갱신: 2026-12-17 10:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - [속보] 이혜영, '40억 빚 대위변제' 2차 입장…"이상민 노력 폄하 NO,... (기사 9건) https://news.nate.com/view/20261216n35309
 - MC몽, 47세에 깜짝 결혼 발표…얼굴 가린 예비신부 공개 "힘든 시기 ... (기사 7건) https://news.nate.com/view/20261216n33654
@@ -11,7 +11,6 @@
 - 류현진, 미국서 20초만 65억 벌었다…마이너 거부권 받은 LA다저스와 협상... (기사 4건) https://news.nate.com/view/20261216n37024
 - 최대철 子, 데이트 중 女 두고 혼자 도망…임혁필 "아들 교육 어떻게 시켰... (기사 7건) https://news.nate.com/view/20261216n35149
 - 지드래곤 맞아? 5대5 가르마에 질끈 묶은 머리…무대 아래서도 파격 (기사 1건) https://news.nate.com/view/20261216n20849
-- 이승기, ♥이다인과 결혼 위해 前 소속사와 결별 결심 "이미지보다 사랑"[... (기사 2건) https://news.nate.com/view/20261216n33954
 - '물어보살' 의식불명 아내, 결국 세상 떠났다…남편이 전한 비보 (기사 3건) https://news.nate.com/view/20261216n21754
 - 권상우·손태영 아들 뉴욕대 '합격'···1년 학비만 '1억' (기사 2건) https://news.nate.com/view/20261216n29186
 - '초고속 결혼' 지예은♥바타, 예식장에 이런 사연이…7개월 전 첫 '투샷' ... (기사 2건) https://news.nate.com/view/20261216n32471
@@ -21,8 +20,15 @@
 - 하정우♥차정원 결혼식 또 뚫렸다…아이 안은 하정우, 아빠 미리보기 "더없... (기사 2건) https://news.nate.com/view/20261216n13221
 - 배두나, 할리우드 진출 직전…"한물 갔으니 시집이나 가라더라"(유퀴즈)[종... (기사 2건) https://news.nate.com/view/20261216n36244
 - 나영희 모친상인데…퉁퉁부은 얼굴 공개한 한지일에 "이걸 왜 올려" 갑... (기사 2건) https://news.nate.com/view/20261217n01960
+- '전진♥' 류이서, 16년 청춘 바친 아시아나 사라진다…"생각만 해도 눈물" (기사 1건) https://news.nate.com/view/20261217n01378
 
 ## 최근 연예 기사
+- KT 스튜디오지니, 구글과 손잡고 영화·드라마 제작에 생성형 AI 활용 확대 (이코노뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE5nS0NJZjdtMFVGNWNEVDdhLVpRalRpZFgyaGttRmRyZGJUS2R1QV9MaHpzd2U5M3VzeGh2LVowbFhCbEd4YXJjM2dPZVk1MG4zNC14SzliTVNZWnpuSUJBRUtLRzROUWRiYUNReDRR?oc=5
+- 임찬규·손새은, 야구와 골프로 맺은 인연…19일 부부 된다 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZQW9tYTQwbUxoMmdJRWwzaTlfdU5DOXNVa0NCY0dyZGxoTGU2SWRnTURSa29yUk1CaHZDYUE3Zm9jd2Zib3pvaVY3VGJaRHprVGVmS2pHSTYyR1ZpQ1V4WEc3Y2FpNlFxV1RzNw?oc=5
+- 솔비, "연예인과 절대 결혼 안 한다"더니…20년 소신 깬 ♥이규한, 공개 열애까지 (전참시) (www.xportsnews.com) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHSjdkNjNYeUZPOUFRX19JLTZya2lsS1BZbXk3d0pGVHZrQmxsc2lPMHpHWWlCeW5Bd0VkQzZDWGs5SV91WFAtWXJxaHNKcTFTRF9JTA?oc=5
+- 유재석, K-브랜드지수 예능방송인 부문 1위…이선민·신동엽 뒤이어 (파이낸셜리뷰) https://news.google.com/rss/articles/CBMidkFVX3lxTE55U1JoTU55T0o1bXh3M0lGX2x2dTQ3eFRoOE90eG5YLWxLeFNNS3d1NElzSmNNaHlaVTE4cFZ2OHdBRHAxbUQyeEdtQ1dlWW1hMVF1TDJWRG9lUGoxUEZQQmxmcUdacnVUSlUwUGNuX1NGWnZKOFE?oc=5
+- MC몽, ♥예비신부는 '홍대 미대' 출신?…깜짝 결혼 발표에 '여친 언급' 재조명 (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE9TUzJ5aXBCVENYMUxUSTBCMVBfSnRZbzRsVllYX2h6VmFQY1dFYXIxSGNnTTkxcEdBcy1vcTFjOEJFbFZuVndlWUZvNGFzM2pfQnhqbHBrYWRqMTlMOGFaOTdmQjZ0V0xFMGt4dVNHWkw?oc=5
+- 권상우, 고현정·김강우와 한솥밥…아이오케이이엔엠과 새출발 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iaFpFM2s3a0E1U1JaT3BWYmFEbmxmWXZrRE5ZMGc4WTNlSmVIdHVvVVhMTFh1eVJXZVdmeWVMX3Q1RWc3RFp2YXpqYUNmV25DUjd3RUtfTm81N2JN0gFXQVVfeXFMT09yUUxPdEVKZHdZQXBQZmx3emppQ2NvYkpjc0FtZ2ZuM2Z2bGN3M0FSeU8zSzhnMUdjdUZGTW9QRE1UMHRFcEhTeDhNc1gzQTB2bk8tT1VJ?oc=5
 - 소지섭·김지원·장나라·임지연…SBS 연기대상, 트로피는 누구에게 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE9hUnR5U0xlWXpOcU56WTg3U0hRYnZ3blBuS0pCUG9wUkl6cTNhUnNja2Z5OUc4WGF2UUtvVkhMSWJwYWJxU3kxRDVKakp5LUk?oc=5
 - 원더어택, 청춘의 순간을 담다… 데뷔 콘셉트 포토 공개 (천지일보) https://news.google.com/rss/articles/CBMiakFVX3lxTE5PYTRkZHlmM0E1TENkY19ObUVyenpnVG4xNWZQbUdBS1VEdmdjRUdqbVJaRVJUOGVDMVcwd3lieUU5bnF5QUZaNXBpYTFfbUxZbjk4eGZDSjlNamIxMUVkRUxBTGw4WHQwUGc?oc=5
 - KT 스튜디오지니, 구글 손잡고 영화·드라마 제작에 AI 본격 활용 (파이낸셜뉴스) https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiT29IZU53SmFDQzJJRWZLellYdERmWWNSWWdnaWdFUTJwM1IyNGxNUHByYXUzTmVON0ZKSzh3V1VZZlllck9BeTZWSjlxa0VhYmV1b08tcU42Zw?oc=5
@@ -31,10 +37,11 @@
 - 박보검, ‘나나와 나’ 출연할까…“제안 받고 검토 중” [공식] (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFWWg1Z2tDMm5SdTViYkk4bV9VN1FqSktMd0k3MmsycnhFTlhZV1JFT1lvc0txV1dTVl9IR01FRU8zamlrNHFGeUdEaElxeU9WNEJRVXhhNGZfMFhZY0lXTEhxZ0ZSUQ?oc=5
 - [IS포토|트롯뮤직어워즈] 레드빛 '김태연' (일요서울i) https://news.google.com/rss/articles/CBMibkFVX3lxTE1Uc3ZiRHllU0RlSjE2QlVuV3ZHUHVHenJXQldIWDJhZlEwR1AzWm9UU1phNEFtMjVhMDl1bzBEcTcwTzhOY3dkdk53M2xtOUVabHZNMWtjb3l6V0piZ3Q0a2pxZHREMmp0VlljaXZ3?oc=5
 - “아내 멱살은 잡았지만 때리진 않아”…아주 뻔뻔한 남편 (앳스타일) https://news.google.com/rss/articles/CBMiakFVX3lxTFBQNFZkcWFqdFhKMmZSdlB5M2ZNRThZNHpPeVVBZzI3RXJzbWRJYmRpVE1UUmZtWGFhYmh2VC15UVVuaWNIQXlTb3lGSjNKcHRIZUdQQVpCbUdqVnZBcTk4X0RvT00temduelHSAW5BVV95cUxOVWFEXzJaMHRUdU0yMC1fb2NSYVFnRXBfRkhuNFRhdDk3MVBFa2hmZXpyN1FrQXZRRVFabnFBVEFzMnJIaTI0YUFmNFZWOFZsaS00LVctcHRLdHpwZkd4NWN3cUxrZFl1SjUydG5Kdw?oc=5
-- “야구장 밖에서도…” 임찬규, 손나은 동생과 5년 열애 끝 ‘결실’→’웨딩화보’ 공개 [RE:스타] (TV리포트) https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4OHhXcmpqQkQ1RS1iSVhwZjdnV1JZX0VmNy1HU2Y0cnJ4TktHZnRKV3RteGdoNW5nbTlBeTRWTnB6VTRZZElIaFlTV3dDNlpDMDlyY1VUckMzNEc3QWhETnUyMNIBaEFVX3lxTE5URzRmSmxLOW5tXzZ0QWZRbVl2anp3amFVbDdWRmJIVzRPOV9zcmNtUGt6OFNuVmxFYWEwdzNGU3N4LWU2LUVrZmRYdHBYdXJMa1FUQlp6Zm4wU3NJeS1vNVY3S3VGQnR3?oc=5
 - "47세에 새신랑 됩니다"…MC몽, 내년 1월 결혼 깜짝 발표에 정규 10집 컴백까지 '겹경사' (포커스타임즈) https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YNE9QRHZOVWR6SXNyMUwxYlFqdHpEWm5zOFpNX0NwSC16MlZTclpDalNIOERXWEF2YnNKdXBxVktfcmpmOXkwSUJFZGs4VjBCNkdoVTg4Z3U?oc=5
 - ‘비서진’ 이서진, 장한나 업무 실수 지적에…“책임지고 그만두겠다” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyR0dWQUc4VkZFaDh0eDhhdTd2LWxuTGxSeWpENFR1cmowLXJEZGpjNnk5OU9hLUdRT2RTbmlHWHpvSkZUMVEwWU1vTUZqR2RTdTl6UjA3RWkzVEF3VWNhdGUtYXRJZw?oc=5
+- 솔비·이규한, 연애 넘어 내년 4월 결혼한다 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ZRnFWcFZMclp2NjdoLUNyMVEyMFlWeVFjX3JlOXFQOUw1bjkzblVHZTQwRWdHNzdVNk1QN1lhYm5zTWwxS2o5bi1qQQ?oc=5
 - 이즈나, 이렇게 능청스러웠나…효연도 인정한 예능감 (앳스타일) https://news.google.com/rss/articles/CBMiakFVX3lxTFBXQ0o5NEhnM0N2SzdJMVJRbWpNRkhKZkhfRTRiZTN6cGJaRWtNcjk3SkxCZ0dpX1Y1ejJmRUxiS013TWlxenNkX0U5N1ItdGJWZXQ5MzAyUHJ1am1ZTHY3eFhMOWhReG1ZalHSAW5BVV95cUxNVmFqdVRXZXhoZU9zUHctNlFlQ2VRVHZVVnFMWVQ2VldEQ3p4c3VOMV9wMXlQMC1ZU2NCU0RuQ0UwUnpUeVZzWVVfc1U3TGlWd21GdnFDdjItOHFmcGJzenVlSXV2RXE5Z1hLN0tnZw?oc=5
+- 연출 실험 돕고 반복 작업 덜고…KT 스튜디오지니·구글, AI 제작 공조 (뉴스컬처) https://news.google.com/rss/articles/CBMiZkFVX3lxTE40YU51bUV1NEFhUnBkZTUwYlVLbEtqeVByTTJKOER4XzY4YjduTFdjLTd1Y0xIWGVfbnBGblRsOGx0dnRXQmhQOEtlVnlzbmNOaFliaEUyT1FUNmRETjhJZEc4ZjJmUQ?oc=5
 - 유재석→이찬원·리센느, ‘2026 KBS 연예대상’ 시상자 출격 (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE1FczRRY3Z0V0hhMkNtMERsS2NXT09LR1FXMVR3RXhVTTJWaEFWeUpRYUZxTWtma3Q0V3I4LUZJWF92OUZ2Z2czcjR5UllVNHRkelBPZEtoRHJuNk03SkZUcjlIeDhta0I2bHp6WEtn?oc=5
 - 배진영, 첫 싱글 커밍순 이미지…솔로 컴백 예고 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmTUQ2cUdLRS1kTFRRYTU0MGhoVm9oQzJ2Y0wybHNtU3p1MVhWdW9YYUxJZVpmWG9rQmhPdDFpYy1ZMXhlRDVjWV9NZUVMOTZ3SWVWcDJ3?oc=5
 - 유재석부터 리센느까지…'2026 KBS 연예대상' 시상자 라인업 공개 (entersia.net) https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzN0dkZ1B5TUkwMTNuVmNITWx3ZThuaEN4bndpS0xwVTRHc0lzVUpWTVZjUmZJb18zOG1KVGkyWVFNdHpmRVVLUXl4bU4yOTV5VlRN?oc=5
@@ -43,13 +50,6 @@
 - 김창열 빠진 DJ DOC…이하늘·정재용 ‘DOC’로 8년 만에 컴백 (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE5XZEtTOWRRa2JOV2FDaGVLal9xZzVDMDZyM3NhQXY0eWY1R2U2VVVkSF9xQnI0YnowZ0pOSGEycC1NVUdOd2EyTmF1eXRXOGE5aTEwUGtWU1dkeEpNUUo2RFByQnNtemF0bjVpaW13?oc=5
 - izna, '가짜 김효연'서 예능감 입증 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE0wRHZMWXp2blpoRld5dThWbmx4bU1weTJnSXdnUzRDUHE0V09tTVp5WWFhYXdGM1c4SWladjA2QmZmNzctNzFrZHFaQ2hSb2V4VFBkcDdLMWR0N0RBR1ZjbzFDcVBfdjVLWV9YOUxzYU5vdw?oc=5
 - 베이비몬스터, 상파울루 공연 추가 회차도 '순삭' (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE56bmU5SHJyanZHRUJoQTFocWVaVXozLThNRER5amsyd1l6WVNVeUktVnVZTl9lQ0VUOFZBempLM2RZMEdQaWNORkVoV2p5bjduZmVWUmR2V0ZHM0g30gFXQVVfeXFMTnhZYWY0cGxfb2hYNVV4SjA4YWhRSnRnWjVfU1NlWXI4VDlrbFdGR0J0VmtKLVg5d1NucHlIam5TSl92NGYzQ2NJNzNiZDl2cUxtMW94alBB?oc=5
-- KT 스튜디오지니, 구글과 손잡았다…영화·드라마 제작에 AI 도입 확대 (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CYUlocnFYYTdNMzE0VTVsSmVBZDNNTFExYkVTZTYxSTlMY1JRUjhQVG9Pc0NBd051Tl9tc0g2UTN5UnNudm5VZ3dYeFFmUjFBejgydA?oc=5
+- 김형묵, 사당패에 글 가르친 선비…"이름 석 자를 쓸 줄 알아야 무시 안 당해" ('사운드:트랙-실록') (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Oa2t3YTBycG0tYnd4NDNDeWFQVzNWNEgtOWs5cXZMX05Fd3lIbGxLbGJXVjhXUkZFX0ZOdUprdU1DZDA1X1ZlVHMwVGtSVWdxVFJrUWt4cnJpclhIVFlWMnJCVQ?oc=5
 - 권상우, 아이오케이 전속계약…고현정·김강우와 한솥밥 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BRVZ4Z2pLYThIWHhaOFVTSElYcEVQV0FldlliZktWRjFyanpIUTk5TzlRa2w4dWx4S3R1Y1NLQTh2WWtYSWljQlVERHdKd2l3UUdVMUpMVzVCX1FSN1l6QUsyYVFwZw?oc=5
-- 장나라, 두 번째 대상 가능성 커졌다‥8회 만 16% 찍고 시즌1 맹추격 (굿파트너2) (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IU09iczNVLVpuZ2RVcHdfNDU2LUJhRXRhUEk0T2pGUzlPcDVhNGozY0ROblFWNVJ3TUp0RTBMeWhYamVadkE5d0dENXd1TjBLYWdnd3N4SWJEcmJ5SXZGdnNYVVZLR2pu?oc=5
 - MC몽, 힘든 시기 함께한 연인과 결혼…예비신부 얼굴은 비공개 “소중한 사람과 예쁘게 살겠다” (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZMXFQdlU4eU5nVHJlVklQTGowMnJ0WURjaVRLOXFkaXVpOS1QTHRseFgtVFNuS1hJS3Zud0RCTDRDajRUMkxnd1lEOA?oc=5
-- KT 스튜디오지니, 구글과 AI 영화·드라마 제작 혁신…창작 영역과 제작 효율성 확대 (인공지능신문) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16eHV4RnpYVzF5VEZ2akN3NXdHS0J0S1p3ckFHVjVrZUc0X3BxelJncVFXYWdPS3lxYXY2UmRxZ01kY2YzdEl4bjZid1VFcjM5Yll4SjZ2dUFsNm1ZOEVaejVCS3VIak0?oc=5
-- KT 스튜디오지니, 구글과 손잡고 영화·드라마 AI 활용 확대 (아이티데일리) https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYWjV1a3NLVlpLajQ3aTFpV2tyVFU0NVVlOHAtYVUyNEI3REgxdVp3cHJyR3RaTW9zallvcDd6SDZsdS1RZE9sZkttZTc4RENoem42dzA5M3dHbzNKS3hzeTVWLVI1NFdz?oc=5
-- 자화자찬 허락되는 SBS 드라마 성적표, 임지연·소지섭·김지원·장나라 대상은 누구? (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rd3pOR0JHeE42Nk9JanFMNTNuOWVUUXowdjB4MHJsZlM5VEpyV3pNSFc2TEFWQUpaV2ZLUmxGT1NIUjFVSFNIZ0hOeW9rOTJlQ1NOQUZMTmtzSjVVa0JEbmhaMXdjZw?oc=5
-- izna 예능감 말해 뭐해..입담·상황극 다 되는 예능돌 (OSEN) https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HcEVzLW1uOGZtR1E4ZTF2c0RqX1pGN2lzR2pHNDI3Z01xMmJKSFNhcVBmV05ZaTMwbWhrMTU0cnMzTzhiU2ZPV043Snh1alJjYndJ?oc=5
-- 이하늘·정재용, ‘DOC’로 새 출발…바비 킴 지원사격 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZNDFuaEUyRDVpQ1Rld2RndjNIRUlSWDNGWGhSTU85V3FybUQ1R0NWWGhQYXU3cGMwTXJiUUpZS0hfU191aktGbWNZai02X2RySTROZ18wYUp2c3lBcHZBb3RnUVNFUQ?oc=5
-- SBS 연기대상, 드라마 시청률 결산 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTFBab0pHTVZocUJ2TU9NVnl6dmFmOEFPMkxHeVVnbFRiMUJROXd3V3VkaXlVR2Mtb0JfYjRHREkxVXhGOS1MSlRLeDVtVGtYdFdMaWlSVXdpeTN0b0tZelBvaF9ucEo?oc=5

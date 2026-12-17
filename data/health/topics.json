@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:52:48.242620+09:00",
+ "updated": "2026-12-17T10:08:48.807636+09:00",
  "topics": [
   {
    "name": "독감",
@@ -46,7 +46,7 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 40,
+   "count": 39,
    "angles": [
     "부작용",
     "효능",
@@ -89,7 +89,7 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 39,
+   "count": 38,
    "angles": [
     "부작용",
     "먹는 법",
@@ -173,12 +173,18 @@
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 17,
+   "count": 18,
    "angles": [
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "평소 ‘포옹’을 자주 하는 사람, 감기에 안 걸린다?",
+     "link": "https://www.wkorea.com/2026/12/17/%ed%8f%89%ec%86%8c-%ed%8f%ac%ec%98%b9%ec%9d%84-%ec%9e%90%ec%a3%bc-%ed%95%98%eb%8a%94-%ec%82%ac%eb%9e%8c-%ea%b0%90%ea%b8%b0%ec%97%90-%ec%95%88-%ea%b1%b8%eb%a6%b0%eb%8b%a4/?utm_source=naver&utm_medium=partnership",
+     "t": "2026-12-17T10:02:00+09:00",
+     "by": "wkorea.com"
+    },
     {
      "title": "[건강꿀팁] 감기와 ' 독감 '의 차이· 증상 비교, 겨울철 병원에 가야 할 때...",
      "link": "https://www.wikitree.co.kr/articles/1183897",
@@ -202,12 +208,6 @@
      "link": "http://www.starnewsk.com/news/articleView.html?idxno=62274",
      "t": "2026-12-16T15:48:00+09:00",
      "by": "starnewsk.com"
-    },
-    {
-     "title": "감기 환자 7주 연속 증가…\"호흡기 감염병 예방 수칙 준수해요\"",
-     "link": "https://www.jasm.co.kr/news/view/328366/?sc=Naver",
-     "t": "2026-12-16T15:28:00+09:00",
-     "by": "jasm.co.kr"
     }
    ]
   },
@@ -257,13 +257,19 @@
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 14,
+   "count": 15,
    "angles": [
     "먹는 법",
     "효능",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "몸만큼 뇌에도 다이어트가 필요하다 [북 트렌드]",
+     "link": "https://www.hankyung.com/article/202612175540i",
+     "t": "2026-12-17T10:07:00+09:00",
+     "by": "hankyung.com"
+    },
     {
      "title": "“아침으로 먹었더니 빠졌다”… 6kg 감량 진서연이 택한 ‘다이어트 식...",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121602216.html",
@@ -287,12 +293,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601216.html",
      "t": "2026-12-16T11:02:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "다이어트 중 우유 마시면 살찐다?… 과체중·비만 성인 74명 연구 결과 는",
-     "link": "https://kormedi.com/?p=2922752",
-     "t": "2026-12-16T09:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -781,6 +781,38 @@
    ]
   },
   {
+   "name": "면역력",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "면역력 저하 시 번질 수 있는 편평사마귀, 조기 진단 중요 [김철윤 원장...",
+     "link": "https://www.hinews.co.kr/view.php?ud=2026121611430785549284fa285d_48",
+     "t": "2026-12-17T10:02:00+09:00",
+     "by": "hinews.co.kr"
+    },
+    {
+     "title": "일반 건강 검진 데이터로 'NK세포 면역력' 예측…차움·차의과학대, AI 모...",
+     "link": "https://www.sportschosun.com/life/2026-12-15/202612150100090550007011",
+     "t": "2026-12-15T18:06:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "면역력 지키는 열쇠, 장에 있다",
+     "link": "https://www.mk.co.kr/article/12234729",
+     "t": "2026-12-15T16:13:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "건강 검진만으로 면역력 저하 예측… AI 모델 개발",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121500967.html",
+     "t": "2026-12-15T10:28:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 4,
@@ -885,40 +917,6 @@
    ]
   },
   {
-   "name": "탈모",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "한독, 굴려 바르는 남성형 탈모 치료제 '모두나롤' 출시",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612140243",
-     "t": "2026-12-14T17:36:00+09:00",
-     "by": "sentv.co.kr"
-    },
-    {
-     "title": "제약업계 '탈모 화장품' 경쟁…효과 검증은 '글쎄요'",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124105",
-     "t": "2026-12-14T15:20:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "한독, 굴려 바르는 탈모 치료제 '모두나롤' 출시",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2504004",
-     "t": "2026-12-14T13:59:00+09:00",
-     "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "강스템바이오텍, 모낭 오가노이드 특허 확보…탈모 치료제 개발 시장 공...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01787606645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-14T10:02:00+09:00",
-     "by": "edaily.co.kr"
-    }
-   ]
-  },
-  {
    "name": "걷기",
    "kind": "운동·생활",
    "count": 3,
@@ -1004,35 +1002,6 @@
    ]
   },
   {
-   "name": "관절염",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "효능",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "발 관절염 깔창 효과 크지 않다?… \"오히려 새 통증 유발할 수도\"",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71525",
-     "t": "2026-12-16T17:28:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "건선성 관절염 환자, 표적치료 받아도 10명 중 8명 치료 목표 미달",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631642",
-     "t": "2026-12-15T13:46:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "전남광주 동구, 전남대병원과 협력해 근감소증·관절염 예방 교육 실시",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97530",
-     "t": "2026-12-14T10:08:00+09:00",
-     "by": "thefairnews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "루테인",
    "kind": "영양제",
    "count": 3,
@@ -1063,32 +1032,6 @@
    ]
   },
   {
-   "name": "면역력",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "일반 건강 검진 데이터로 'NK세포 면역력' 예측…차움·차의과학대, AI 모...",
-     "link": "https://www.sportschosun.com/life/2026-12-15/202612150100090550007011",
-     "t": "2026-12-15T18:06:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "면역력 지키는 열쇠, 장에 있다",
-     "link": "https://www.mk.co.kr/article/12234729",
-     "t": "2026-12-15T16:13:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "건강 검진만으로 면역력 저하 예측… AI 모델 개발",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121500967.html",
-     "t": "2026-12-15T10:28:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "오메가3",
    "kind": "영양제",
    "count": 3,
@@ -1113,6 +1056,63 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601137.html",
      "t": "2026-12-16T11:01:00+09:00",
      "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "우울증",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "제논 우울증 신약 후보, 투약 1주부터 증상 개선…이상반응으로 5명 중...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632078",
+     "t": "2026-12-17T08:36:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "“생선 많이 먹는 사람, 우울증 위험 17% 낮아”",
+     "link": "https://www.voakorea.com/a/8236842.html",
+     "t": "2026-12-17T06:55:00+09:00",
+     "by": "voakorea.com"
+    },
+    {
+     "title": "우울증·불면증 유전적 소인 높을수록 코로나19 때 보고한 증상 더 많아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632012",
+     "t": "2026-12-16T17:30:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "커피",
+   "kind": "식품·제철",
+   "count": 3,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "건강 챙기는 2030, 커피 대신 차…한겨울에도 아이스티 인기",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467601",
+     "t": "2026-12-17T09:58:00+09:00",
+     "by": "goodnews1.com"
+    },
+    {
+     "title": "하루 커피 2~3잔 마시면 심방세동 위험 11% 낮아",
+     "link": "http://www.whosaeng.com/176271",
+     "t": "2026-12-17T09:26:00+09:00",
+     "by": "whosaeng.com"
+    },
+    {
+     "title": "남양유업, 커피 이어 찐빵·수프까지…단백질 음료 활용 범위 넓혀",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216456",
+     "t": "2026-12-15T16:42:00+09:00",
+     "by": "thefirstmedia.net"
     }
    ]
   }

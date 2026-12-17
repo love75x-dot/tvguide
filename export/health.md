@@ -1,16 +1,16 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-17 21:10 (한국 시간)
+갱신: 2026-12-17 22:11 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 39건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
-- **독감** (질환·증상, 기사 30건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **독감** (질환·증상, 기사 29건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **고혈압** (질환·증상, 기사 25건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **치매** (질환·증상, 기사 19건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
 - **우유** (식품·제철, 기사 17건) · 많이 다룬 방향: 먹는 법, 효능
 - **유방암** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 에 좋은
-- **감기** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은, 부작용
+- **감기** (질환·증상, 기사 12건) · 많이 다룬 방향: 에 좋은, 부작용
 - **다이어트** (운동·생활, 기사 12건) · 많이 다룬 방향: 먹는 법
 - **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법
-- **당뇨** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용
+- **당뇨** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용
 - **혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 에 좋은
 - **허리디스크** (질환·증상, 기사 10건) · 많이 다룬 방향: 효능
 - **견과류** (식품·제철, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법
@@ -18,6 +18,12 @@
 - **염증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 함안군, 농업정책·통합건강증진사업 '최우수기관' 선정 (kpinews.kr) https://www.kpinews.kr/newsView/1065586517417011
+- 뇌전증 치료제 바꾸려다… 약 중단 12일 만에 숨진 20대 남성 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/17/2026121702451.html
+- 새해엔 꼭 고쳐야지…야식보다 더 끊고 싶은 ‘나쁜 습관’ 1위는 [라이... (nownews.seoul.co.kr) https://nownews.seoul.co.kr/news/newsView.php?id=20261217601015&wlog_tag3=naver
+- 사천시보건소, 당뇨 합병증 검사 확대 질병청장 표창 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261217501144
+- 숲이 암환자 일상복귀 지원...봉화군, 산림치유2.0 제안 (mk.co.kr) https://www.mk.co.kr/article/12237172
+- 가천대, 교육부 학술연구 우수성과 3건 선정…국내 대학 공동 2위 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1029036
 - "당 떨어져서 그런가" 괜히 하는 말 아니네…스트레스와 혈당의 관계 [매... (imaeil.com) https://www.imaeil.com/page/view/2026121408181231690
 - 폐경기 호르몬 치료, 치매 막을 수 있을까? (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71579
 - 청소년 당뇨 교육 '당찬스쿨' 전국 96개교 확대 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424481
@@ -42,9 +48,3 @@
 - 충남도의회, '충남 AI 고령친화도시 조성을 위한 연구 모임' 제3차 회의 ... (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=734719
 - 낮에 밝은 빛 많이 쬔 사람, 췌장암 위험 42% 낮았다… 이유는? (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71570
 - 가천대 연구성과 3건, 교육부 우수성과 50선 선정… 대학 공동 2위 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330475
-- 겨울철 저리고 뻣뻣한 손… 통증 위치 따라 원인 질환 달라 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261217515402
-- 국가 난제 해결 앞장선 연구자 82명 첫 포상, 가뭄 해결부터 5000억 기술... (hellodd.com) http://www.hellodd.com/news/articleView.html?idxno=114282
-- 경산시, 겨울철 호흡기 감염병 예방 나서…요양병원·복지시설 집중 교... (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094799
-- 뉴로비비, 먹는 알츠하이머 치료제에 도전 "국내서 성공 사례 만들 것" (it.donga.com) https://it.donga.com/110172/
-- [최진형의 허리 Q&A ④] 허리 코어 운동 , 많이 도는 것보다 흔들리지 않... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3173542
-- 소득 낮은 노인, 음식 삼키기 어려운 '연하장애' 더 많아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632295

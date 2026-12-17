@@ -1,9 +1,9 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-17 21:10 (한국 시간)
+갱신: 2026-12-17 22:11 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 269건) · 많이 다룬 방향: 추천, 주의
-- **난방** (계절 살림, 기사 103건) · 많이 다룬 방향: 주의, 절약, 추천
-- **전기요금** (생활비·절약, 기사 33건) · 많이 다룬 방향: 절약
+- **김장** (계절 살림, 기사 264건) · 많이 다룬 방향: 추천, 주의
+- **난방** (계절 살림, 기사 101건) · 많이 다룬 방향: 주의, 절약, 추천
+- **전기요금** (생활비·절약, 기사 34건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 16건)
 - **동파** (계절 살림, 기사 11건)
 - **생활용품** (주방·생활용품, 기사 9건)
@@ -33,6 +33,13 @@
 - 할인행사: 블프(~2026-12-24), 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- [위키 꿀팁 ] 겨울 냉장고 온도 변화 줄이는 정리법, '문칸'에 식품 두는 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184225
+- 경북도, 원전·햇빛소득·풍력 아우른 에너지 대전환… 미래 에너지 지... (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=891155
+- 12조 원전 유치부터 지역별 전기요금 까지…경북도, 에너지 대전환 결실 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3784798
+- 한화솔루션 울산공장, 25년째 사랑의 김장 나눔 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589342
+- 유출지하수 10%만 활용…냉난방·공원 용수로 재사용 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=424356
+- 장윤정, 집 팔아 3년만 70억 벌었는데…"배달 최소금액 아까워" ('장공장... (tenasia.co.kr) https://www.tenasia.co.kr/article/2026121774274
+- 경주시의회, 황성지하차도 평면화 타당성 연구용역 최종보고회…생활권... (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261217501164
 - 쿠팡풀필먼트서비스, 인천 취약가구에 연탄 3만 장 전달 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612172107111383204ead0791_12
 - 가스공사 부산경남본부 등 사랑의 김장 나누기 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601205
 - 홈·테이블데코페어, 국내외 500여 개 브랜드 참여해 코엑스서 개막 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612172053374381204ead0791_12
@@ -46,10 +53,3 @@
 - “2029년까지 가전제품 독점 공급”..삼성전자, 건설사 메리티지 홈즈와... (dailycar.co.kr) https://www.dailycar.co.kr/content/news.html?type=view&autoId=63493
 - 세종 금남면 지사협, 이웃돕기 후원자 위한 일일찻집 열어 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=734758
 - 1월 전기요금 고시 앞두고…계산값은 7.3원인데 고지서엔 5원이 붙는 이... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=637195
-- 두산건설 We’ve 골프단, 임직원과 ‘사랑의 김장 나눔’으로 따뜻한 연... (g-enews.com) https://www.g-enews.com/view.php?ud=202612171924207950daecd3dad5_1
-- 고흥 능가사 청춘들의 반달살이 템플스테이 참가자 모집 (btnnews.tv) https://www.btnnews.tv/news/articleView.html?idxno=92902
-- "차등 요금 제 약관 개정 부결하라" 전력노조, 한전 이사회장 점거 (energy-news.co.kr) https://www.energy-news.co.kr/news/articleView.html?idxno=230731
-- 고창 원광참살이요양원, 김장 담기 (sjbnews.com) https://sjbnews.com/news/news.php?number=895663
-- 생산자-소비자 하나 돼 걸어온 한살림의 40년 (ikpnews.net) http://www.ikpnews.net/news/articleView.html?idxno=72306
-- 이브자리, 2027년 침구 트렌드 ‘DEPTH’ 제시…개인 맞춤·촉감 가치 부... (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612171904162737204ead0791_12
-- "밤사이 얼어붙을라"···강원 고성군, 한파 대비 수도관 동파 예방 집... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2505432

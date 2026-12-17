@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:10:52.753192+09:00",
+ "updated": "2026-12-17T22:11:56.908219+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -47,7 +47,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 30,
+   "count": 29,
    "angles": [
     "에 좋은",
     "부작용",
@@ -256,7 +256,7 @@
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 13,
+   "count": 12,
    "angles": [
     "에 좋은",
     "부작용"
@@ -377,11 +377,17 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 11,
+   "count": 12,
    "angles": [
     "부작용"
    ],
    "items": [
+    {
+     "title": "사천시보건소, 당뇨 합병증 검사 확대 질병청장 표창",
+     "link": "https://www.metroseoul.co.kr/article/20261217501144",
+     "t": "2026-12-17T21:28:00+09:00",
+     "by": "metroseoul.co.kr"
+    },
     {
      "title": "청소년 당뇨 교육 '당찬스쿨' 전국 96개교 확대",
      "link": "https://www.medipana.com/news/articleView.html?idxno=424481",
@@ -405,12 +411,6 @@
      "link": "https://www.busan.com/view/busan/view.php?code=2026121714093974247",
      "t": "2026-12-17T14:10:00+09:00",
      "by": "busan.com"
-    },
-    {
-     "title": "“나도 모르게 꾸벅꾸벅” 식후 졸음, 혈당 스파이크 탓?⋯당뇨 신호 3가...",
-     "link": "https://kormedi.com/?p=2925835",
-     "t": "2026-12-17T12:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -779,47 +779,6 @@
    ]
   },
   {
-   "name": "코로나",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "부작용",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "한국화이자·HK이노엔, 먹는 코로나 치료제 '팍스로비드' 국내 공동 판매...",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=243775",
-     "t": "2026-12-17T11:30:00+09:00",
-     "by": "rapportian.com"
-    },
-    {
-     "title": "화이자, 먹는 코로나19 치료제 HK이노엔과 공동판매",
-     "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81788",
-     "t": "2026-12-17T11:16:00+09:00",
-     "by": "hitnews.co.kr"
-    },
-    {
-     "title": "우울증·불면증 유전적 소인 높을수록 코로나19 때 보고한 증상 더 많아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632012",
-     "t": "2026-12-16T17:30:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "코로나19 백신 맞으면, 혈액암 위험 높아진다?!",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601024.html",
-     "t": "2026-12-16T10:16:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "독감 ·코로나 아닌 또 다른 바이러스 확산…손 소독제도 효과 제한적",
-     "link": "https://www.radiokorea.com/news/article.php?uid=512503",
-     "t": "2026-12-14T21:40:00+09:00",
-     "by": "radiokorea.com"
-    }
-   ]
-  },
-  {
    "name": "면역력",
    "kind": "질환·증상",
    "count": 4,
@@ -917,6 +876,40 @@
      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216456",
      "t": "2026-12-15T16:42:00+09:00",
      "by": "thefirstmedia.net"
+    }
+   ]
+  },
+  {
+   "name": "코로나",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "한국화이자·HK이노엔, 먹는 코로나 치료제 '팍스로비드' 국내 공동 판매...",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=243775",
+     "t": "2026-12-17T11:30:00+09:00",
+     "by": "rapportian.com"
+    },
+    {
+     "title": "화이자, 먹는 코로나19 치료제 HK이노엔과 공동판매",
+     "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81788",
+     "t": "2026-12-17T11:16:00+09:00",
+     "by": "hitnews.co.kr"
+    },
+    {
+     "title": "우울증·불면증 유전적 소인 높을수록 코로나19 때 보고한 증상 더 많아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632012",
+     "t": "2026-12-16T17:30:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "코로나19 백신 맞으면, 혈액암 위험 높아진다?!",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601024.html",
+     "t": "2026-12-16T10:16:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   },

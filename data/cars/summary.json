@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:10:52.753192+09:00",
+ "updated": "2026-12-17T22:11:56.908219+09:00",
  "hot": [
   {
    "name": "싼타페",
@@ -13,7 +13,7 @@
   },
   {
    "name": "아이오닉 3",
-   "count": 16,
+   "count": 17,
    "prev": 0,
    "rise": 0,
    "moto": false,
@@ -21,7 +21,7 @@
   },
   {
    "name": "셀토스",
-   "count": 13,
+   "count": 11,
    "prev": 3,
    "rise": 10,
    "moto": false,
@@ -72,21 +72,19 @@
    "why": []
   },
   {
-   "name": "모델 Y",
-   "count": 2,
-   "prev": 2,
-   "rise": 4,
-   "moto": false,
-   "why": [
-    "리콜"
-   ]
-  },
-  {
    "name": "CBR",
    "count": 2,
    "prev": 0,
    "rise": 21,
    "moto": true,
+   "why": []
+  },
+  {
+   "name": "쏘렌토",
+   "count": 1,
+   "prev": 0,
+   "rise": 4,
+   "moto": false,
    "why": []
   }
  ],

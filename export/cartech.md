@@ -62,6 +62,10 @@
    - 혼다코리아, 500cc급 4기통 모터사이클 2종 출시 ⋯ 1068만원부터 https://www.autodaily.co.kr/news/articleView.html?idxno=603047
    - 혼다코리아, 이륜차 판매망 재건 속도 낸다 http://autotimes.co.kr/detail.php?number=690403&thread=27
    - 혼다코리아, CB500·CBR500R로 미들급 공략 본격화 https://www.sisaon.co.kr/news/articleView.html?idxno=206955
+6. **배달라이더** (언론사 3곳)
+   - 법무부, 외국인 불법 배달라이더 근절 경찰청·국토교통부 등과 집중 단... https://www.lawissue.co.kr/view.php?ud=2026121715202349689a8c8bf58f_12
+   - 법무부, 외국인 불법 배달라이더 집중 단속·점검 실시 https://www.newspim.com/news/view/20261217001058
+   - '천룡인 아파트' 청담르엘 앞, 배달라이더 분신 시도 https://www.pressian.com/pages/articles/2026121515375831739?utm_source=naver&utm_medium=search
 
 ## 지금 IT 이슈
 1. **해킹** (언론사 54곳)

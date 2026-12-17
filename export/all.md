@@ -150,6 +150,10 @@
    - 혼다코리아, 500cc급 4기통 모터사이클 2종 출시 ⋯ 1068만원부터 https://www.autodaily.co.kr/news/articleView.html?idxno=603047
    - 혼다코리아, 이륜차 판매망 재건 속도 낸다 http://autotimes.co.kr/detail.php?number=690403&thread=27
    - 혼다코리아, CB500·CBR500R로 미들급 공략 본격화 https://www.sisaon.co.kr/news/articleView.html?idxno=206955
+6. **배달라이더** (언론사 3곳)
+   - 법무부, 외국인 불법 배달라이더 근절 경찰청·국토교통부 등과 집중 단... https://www.lawissue.co.kr/view.php?ud=2026121715202349689a8c8bf58f_12
+   - 법무부, 외국인 불법 배달라이더 집중 단속·점검 실시 https://www.newspim.com/news/view/20261217001058
+   - '천룡인 아파트' 청담르엘 앞, 배달라이더 분신 시도 https://www.pressian.com/pages/articles/2026121515375831739?utm_source=naver&utm_medium=search
 
 ## 지금 IT 이슈
 1. **해킹** (언론사 54곳)
@@ -441,14 +445,13 @@
 - 최대철 子, 데이트 중 女 두고 혼자 도망…임혁필 "아들 교육 어떻게 시켰... (기사 7건) https://news.nate.com/view/20261216n35149
 - 이승기, ♥이다인과 결혼 위해 前 소속사와 결별 결심 "이미지보다 사랑"[... (기사 2건) https://news.nate.com/view/20261216n33954
 - '징역 13년' 전청조, 남현희 두고 의미심장 발언…"몰랐을까 의혹 던질 수 ... (기사 5건) https://news.nate.com/view/20261217n00283
-- 하정우♥차정원 결혼식 또 뚫렸다…아이 안은 하정우, 아빠 미리보기 "더없... (기사 4건) https://news.nate.com/view/20261216n13221
+- 하정우♥차정원 결혼식 또 뚫렸다…아이 안은 하정우, 아빠 미리보기 "더없... (기사 5건) https://news.nate.com/view/20261216n13221
 - 배두나, 할리우드 진출 직전…"한물 갔으니 시집이나 가라더라"(유퀴즈)[종... (기사 2건) https://news.nate.com/view/20261216n36244
 - 나영희 모친상인데…퉁퉁부은 얼굴 공개한 한지일에 "이걸 왜 올려" 갑... (기사 2건) https://news.nate.com/view/20261217n01960
 - '전진♥' 류이서, 16년 청춘 바친 아시아나 사라진다…"생각만 해도 눈물" (기사 2건) https://news.nate.com/view/20261217n01378
 - [단독]박보검, 수지와 재회…'나나와 나' 주인공 (기사 1건) https://news.nate.com/view/20261217n03076
 - 장기하, '밤양갱' 1위에 어리둥절…"비비, 저작권 부자 만들어 주겠다더라"... (기사 1건) https://news.nate.com/view/20261217n02786
 - '62세' 여에스더, 보정 없는 수영복 몸매가 이 정도…여배우라 해도 믿을 ... (기사 2건) https://news.nate.com/view/20261217n02127
-- '47세 둘째 득남' 탕웨이, 출산 5개월 만에…부기 싹 빠진 '여신 비주얼' (기사 1건) https://news.nate.com/view/20261217n01975
 - 34기 옥순이라고? 성형 전 사진 공개하자 오히려 반응 폭주→"매부리코... (기사 1건) https://news.nate.com/view/20261217n04182
 - '시상식 태도 논란' 혜리, 찢어진 드레스 입고 혀 빼꼼 "사랑해주셔서 ... (기사 2건) https://news.nate.com/view/20261217n04039
 - 35기 정숙, 김사랑 닮은꼴로 3표 싹쓸이…"내가 얼마나 예뻐?" (나는 솔로) (기사 1건) https://news.nate.com/view/20261217n03809

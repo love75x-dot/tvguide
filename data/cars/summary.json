@@ -1,9 +1,27 @@
 {
- "updated": "2026-12-17T11:10:52.785635+09:00",
+ "updated": "2026-12-17T12:10:46.787422+09:00",
  "hot": [
   {
+   "name": "아이오닉 3",
+   "count": 29,
+   "prev": 0,
+   "rise": 0,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "싼타페",
+   "count": 28,
+   "prev": 2,
+   "rise": 31,
+   "moto": false,
+   "why": [
+    "출시"
+   ]
+  },
+  {
    "name": "셀토스",
-   "count": 31,
+   "count": 25,
    "prev": 2,
    "rise": 10,
    "moto": false,
@@ -13,31 +31,25 @@
    ]
   },
   {
-   "name": "아이오닉 3",
-   "count": 31,
+   "name": "G80",
+   "count": 21,
    "prev": 0,
    "rise": 0,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "싼타페",
-   "count": 31,
-   "prev": 2,
-   "rise": 31,
    "moto": false,
    "why": [
     "출시"
    ]
   },
   {
-   "name": "G80",
-   "count": 19,
-   "prev": 0,
-   "rise": 0,
+   "name": "모델 Y",
+   "count": 6,
+   "prev": 1,
+   "rise": 4,
    "moto": false,
    "why": [
-    "출시"
+    "판매 1위",
+    "중고차 시세",
+    "리콜"
    ]
   },
   {
@@ -49,27 +61,12 @@
    "why": []
   },
   {
-   "name": "모델 Y",
-   "count": 5,
-   "prev": 1,
-   "rise": 4,
+   "name": "GV80",
+   "count": 3,
+   "prev": 0,
+   "rise": -3,
    "moto": false,
-   "why": [
-    "중고차 시세",
-    "리콜",
-    "보조금"
-   ]
-  },
-  {
-   "name": "모델 3",
-   "count": 4,
-   "prev": 2,
-   "rise": -8,
-   "moto": false,
-   "why": [
-    "중고차 시세",
-    "판매 1위"
-   ]
+   "why": []
   },
   {
    "name": "EX30",
@@ -80,18 +77,18 @@
    "why": []
   },
   {
-   "name": "넥쏘",
+   "name": "쏘렌토",
    "count": 2,
-   "prev": 8,
-   "rise": -37,
+   "prev": 0,
+   "rise": 4,
    "moto": false,
    "why": []
   },
   {
-   "name": "그랜저",
+   "name": "넥쏘",
    "count": 2,
-   "prev": 0,
-   "rise": -3,
+   "prev": 8,
+   "rise": -37,
    "moto": false,
    "why": []
   }
@@ -106,19 +103,19 @@
    "moto": false
   },
   {
+   "name": "G80",
+   "status": "out",
+   "date": "2026-12-17",
+   "title": "제네시스 G80 하이브리드 6880만원에 출시 …한 번 주유로 1029㎞, 가솔린...",
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637071",
+   "moto": false
+  },
+  {
    "name": "셀토스",
    "status": "out",
    "date": "2026-12-17",
    "title": "기아 디 올 뉴 셀토스, '2027 인도 올해의 차' 선정…올해 출시 첫해 12만...",
    "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9692",
-   "moto": false
-  },
-  {
-   "name": "G80",
-   "status": "out",
-   "date": "2026-12-17",
-   "title": "제네시스 두 번째 하이브리드 모델 'G80 하이브리드' 출시 : 연비·성능...",
-   "link": "https://www.huffingtonpost.kr/article/262991",
    "moto": false
   }
  ]

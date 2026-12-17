@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-18 05:08 (한국 시간)
+갱신: 2026-12-18 06:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 배우 박웅, 충격 근황…아내 사별 후 거리 배회 "미안하오" 납골당 오... (기사 1건) https://news.nate.com/view/20261217n36959
 - '완전체' 플라이 투 더 스카이 안산 공연 취소 "기획사의 부득이한 사... (기사 1건) https://news.nate.com/view/20261217n36706
@@ -23,8 +23,12 @@
 - '잠실 얼짱' 과거 들썩 서인영 친동생, 얼굴만 다른 게 아니네 "만 원짜리 ... (기사 1건) https://news.nate.com/view/20261217n20626
 
 ## 최근 연예 기사
-- 4회 만에 최고 7% 시청률 찍더니… 넷플릭스 4위 '수직 상승'한 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMipgFBVV95cUxQT1c2c09USTNGZG1mczhROTN3VEpha2tvc2pXU042U3JlbkJBOEFNREE2TVpmN3hKSUVUb0VwN2FrZ3YyTUgyQ0NtYXcxUi0tS016SlZPY0ZqYjl3UXlEemx1cFAtRWh3LUo4RndEa2lTb1JhY2ZyOTlJX1EtWVN4dnhGdGx2djNJYVZvWnRXQTdkOWNuWWQya0oyUHg3U0xHWGlBWUdR?oc=5
-- 미국은 뷰티, 프랑스에서는 드라마… 피앰아이, AI 소셜데이터로 국가별 K-컬처 관광 해법 찾다 (www.2news.co.kr) https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LWWlEOVV1WEo4ZFlWcGdfS2FLRk9YenVobVNBSklrTFY1OEdPTVZ0X19vQVpMVTNyYVE4Mlgzb1pWSEUtWS1TTUFwUjk5TVJIclV0RDVreEFXR1hMZ1lEcE9QSDBsWFRq?oc=5
+- '우영우' 제작사 에이스토리, 보이그룹 론칭은 부업일까 [엔터코노미] (MTN 머니투데이방송) https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ycnl0YS1zeUYwWGhfeVkxQkRKZlN2TVRfcTZxTjhhZFRURGllMUp4NWVsc1JmS3U5Y0dFeHU5ak9EQ05aRzlOSnpjN2xtcXRtMGF2WldaN1JuMlFZSlBV?oc=5
+- 드디어 오늘 공개…1위 휩쓸더니 '시즌2'로 돌아온 19금 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE95MXUyMEUwTjdXZXhZazBzY0hpRFVaSGhPdkRicXMzWGdXMEZEYUVrdTQ2UTcxSG5LMlBpQTVTWWNOZHAtTk1FVmF1eEFHMkhMd05uQk53?oc=5
+- SBS 이 갈았네…첫방 하기도 전에 벌써 난리 난 ‘한국 드라마’ (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmTzRJaDZNZUFmSGxzWXVkRlBrQTl4b3hELU9TaEtiMXBmZzdPVFlZaGpURmZDLUJFNHBNRmxhR3pRWjJMMzhQTm1UdF9vWUU5QzgtWi1B?oc=5
+- 배진영, 29일 첫 싱글 ‘26’으로 컴백 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uMXpsR0pxSW0wNUpObHhucmF2VkFXMHp3QjhNcFdBUUhOWFAzQjFibUx3QklYYWhfbEZLd2Zhdkd4bzNmbURaUzl1MG9XOTFSWk5EUnZfUmFZbmpCNnc?oc=5
+- 4회 만에 최고 7% 시청률 찍더니… 넷플릭스 4위 '수직 상승'한 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3bThhb29oM25oTDE2LVNZczBMUzd1aURjSXdaNzBRUjRqY2s5VThSa3BXSnQ4cE5wUTBqWVYza2NmNGQ2dmJ5VWVETUUzMFBHNjFMQk9n?oc=5
+- 미국은 뷰티, 프랑스에서는 드라마… 피앰아이, AI 소셜데이터로 국가별 K-컬처 관광 해법 찾다 (https://www.2news.co.kr/) https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LWWlEOVV1WEo4ZFlWcGdfS2FLRk9YenVobVNBSklrTFY1OEdPTVZ0X19vQVpMVTNyYVE4Mlgzb1pWSEUtWS1TTUFwUjk5TVJIclV0RDVreEFXR1hMZ1lEcE9QSDBsWFRq?oc=5
 - 청불인데 터졌다… 첫방 하기도 전에 1위, 뚜껑 열자 또 1위 휩쓴 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBITzBkcjJybnBBQmhXMjRydEVzdThtVDlQTmFYekNQN2E5Ml9na251SXMtN3FQQ19LZUhPVHo2XzhqN2xXekZ5UzJfNS1KZFc3dUZoSG13?oc=5
 - SBS '비서진', 장한나 예술의전당 사장 출연, 이서진·김광규 첫 비연예인 수발 도전 (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE5ySWZsVVJqbjBRYmhnaFZxX2VUVHUybkh5Z1NSTnJBTDVnSlFyZi1nSkxHY0RwMXdIQXVsN0Y1STlqb2VzdHdXX0tMNjFfNnczY0ZEajZTRFJGel80QndZQ1llZEJRMFlEM2gtbXdR?oc=5
 - 고윤정, 레드 재킷 매치한 세련된 미모 공개 (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTE9lNG1rejI0TFRyZm1PZ1pUWDk0enVnbXJybFU0QXctQ2RjaXJCUkJvYW4tTThTZ3AyaEhvc19IZmh2SUE5OHhWXzFFYl9zNzhnc0gzaHJuT0ZJU1FCbE5kOHZVOXo4WThTTEF2WGplazNycGM?oc=5
@@ -35,7 +39,6 @@
 - [연예] 진영, 새 드라마 '을앗차차' 캐스팅 [공식] : 네이버 블로그 (Howl.Link) https://news.google.com/rss/articles/CBMiO0FVX3lxTE5OMzM4UzAzZ0ljcVB0WkZnemUyWldFam54Q0hQejc4WHZoR1AxSHRVVEFjWGhZLUdTWTBZ?oc=5
 - 김우석·강나언, 공개 열애 2년 만에 결별..."좋은 동료로" (아시아뉴스통신) https://news.google.com/rss/articles/CBMiXEFVX3lxTE50S2s0N2hjU01GNXJVeHFKN1FNTkxXVE5PbHhweVpXOTJEc0Y4UmQ5czgzUjdWOHBVVnYxVFExb1JNenVqMk1YcjVVVVdEaDRoTFFDcTFRakxYZDl5?oc=5
 - ‘레이 건’부터 ‘크리스마스에 기적을 만날 확률’까지…넷플릭스 연말 영화·예능 8선 (와우투데이) https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxSkZjR2ZwNXFCZHNPNFl2cjlnZmZIRVJpdEt2WC0wYWJOam01TEtjdXhob3AtNE5BODlpUm5PQjdEdkNGdElyZU0wMHN6cmZBS3psSWxR?oc=5
-- 넷플릭스 드라마 〈에덴의 동쪽〉 (브런치) https://news.google.com/rss/articles/CBMiSEFVX3lxTFBjNU1oV1RxTEVKbEdzcERVd3Brakt5UVl0eTVvZjZRb3FZU0V0N1Q3eENCUlFLd0s4aUh0MUY1WnFTS3pFdVY5dQ?oc=5
 - 리치, 트로트 신인으로 도전...'평행선' 선곡해 화려한 댄스 퍼포먼스 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2VVZWY3VyUjZGZW4xcGx4NnI4amhOSldVY29pemREVGVCRWFHRml6akQ2R2MwaTZsam9DSzd4bXlUSHF3dmpIN09Qc2lLUkxYN2xpUk5WS3cxMDNDSXlZaGJrTl9MUQ?oc=5
 - 하이브·민희진, 255억의 불협화음…‘지분 제안’ 공방 (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE03UDdrZ3RQbGZ4TkJRZDhTNTZMdllkV2tiUHVMUmhXaXY3X2YtYm5HRDZwcmFuZ3ktZm1aUU1FeHlFeEJxYUhsTGpTY3oxckF3cURMLUtWRUcxaVB5SjRNbTQxcFNmLWFrWlE?oc=5
 - 박성훈 '드라마부문 최고인기상 수상' [포토] (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE13eFVFbEdaMDE1TXRZc3FqT04ycXdpZnFPM1FleXVEamR1d2ZnWDlxcDdpU0x6RlM1d0RXb0plRzBOSndENXJscU16cG9rdDBpQlFiSkJOYXFDY0Uwazd4QmpJWDY?oc=5
@@ -50,6 +53,3 @@
 - '47세' 장윤정, 갱년기 고백…"내 감정 기복에 어지러워" (스포탈코리아) https://news.google.com/rss/articles/CBMiggFBVV95cUxOZlJBUnRsN0tEWjBYZHp1WmxheFZURi1ycE9CLUQzVTJVYnpqY3VhMGd3S3ZHcGoyQlIteVgxUWpRQ2MzekZ1UHhpekR5M25ReVpHWVFtMjZEV2tZaThhT1Q2X2RMSjJKclRsZVBXZmxJQVJGdHg4SXJtQk5tX2VqWWZB?oc=5
 - 드라마 이어 영화까지…KT스튜디오지니, AI 제작 영역 넓힌다 (팝콘뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE1oOFgwRVNSd2dTWTdONWxFRi1vUE9GVVBnWDVIdGk4SnA4TWNwZlBfUWRJLXNkdHVlTUY4ZEE4ZWU4OTBfRDJ1a0ZPcW5PVk5HTWU4R2Q2c1BGR2dYQmZJUTRUbXhVcmRHWWUzUnIzZ9IBckFVX3lxTE1MWVl1NGFjR1FzVkVnRXlYWE1OVGxPekFqalRlRzgzQTBrX2lmdVlpV3dJdnZkZU8yY18xRTBDaE8yZE5UY0pQbFRybmI1WHVrb3ZEX2NWUlpQRmEzM2g0X3NBNUMyRFJIRGozWVhCY1BjUQ?oc=5
 - ‘신의 구슬’ 안보현, 황제와 맺은 약조를 털어놨다…이성민에게 지휘권 넘기나 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsT1E1Z3o2cDh6ZUpXOGFtRjRNUmFmVnpaOFc0T0VGVW5wOVlvVm5fLVFvNW5UZW9rUS0xbjZ1cTB4Rmt3T21tems3eEtOeWo5M2tBRHpB?oc=5
-- “평생을 함께할 사람과 새 출발”…키움 추재현, 6년 열애 끝 결혼하는 이유 (www.diarypoint.com) https://news.google.com/rss/articles/CBMia0FVX3lxTE1mTGlzUXlFakNRTkwwdlFvSGpFcW1PTGRqSUh0OGlwTnk5b3RVZlFLUE0zR1lQTXRxUzQ4dW84MDhkOF9SMFBVMm9wQUx0VGNuWURTcE1BWlB6S3BHNGpPUWY0Z3h3T29JaGdF?oc=5
-- 솔비, 20년 소신 깨고 이규한과 결혼 결심…“다이아몬드 원석” (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE1WT1VYSFZJcU15YTgwaDlNN2Z0MC1WV0puWVVSeHAyZHdwNV9sZHM4Tnh2Y3FGeVRLR254RTZ4cFNzNWpFeXZHeTRoRzJPOC12eEhFMjhoVERaSkVHM0o4UllIWGVQRGtMTlJleg?oc=5
-- 봉화군, 농어촌 기본소득 찾아가는 설명회 운영 (국제i저널) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uVWtGbEhOM1JEanEzcmxFUVlFS1BCZkY3c2xzbmRuSzBoVUVjaDNSYTFHM0JlOGxZbzVNUWp0ZF9xaFpSV2MydElZc0JnNi1XOFRkdHRfWDk1S2ZPWWdBMDg1Sng4dnc?oc=5

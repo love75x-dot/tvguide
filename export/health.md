@@ -1,9 +1,9 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-18 05:08 (한국 시간)
+갱신: 2026-12-18 06:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 40건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **독감** (질환·증상, 기사 29건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **고혈압** (질환·증상, 기사 25건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **고혈압** (질환·증상, 기사 26건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **치매** (질환·증상, 기사 19건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
 - **우유** (식품·제철, 기사 17건) · 많이 다룬 방향: 먹는 법, 효능
 - **유방암** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 에 좋은
@@ -15,9 +15,19 @@
 - **혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은
 - **견과류** (식품·제철, 기사 8건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **노로바이러스** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
-- **염증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
+- **수면** (운동·생활, 기사 7건) · 많이 다룬 방향: 효능, 먹는 법
 
 ## 최근 24시간 건강 소식
+- LDL-C 저저익선(低低益善), 출혈 고위험 뇌졸중 환자는 신중해야 (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416408
+- [맛보니] 당뇨환자식 맞아?⋯ 풀무원 ‘211 당케어식단’ 건강 식 편견 깬... (viva100.com) https://www.viva100.com/article/20261216500012
+- 연구원서 CEO로…한미약품 최인영 신임 대표 앞에 놓인 과제는 (dailypharm.com) https://www.dailypharm.com/user/news/345881?REFERER=NP
+- WHO가 짚은 韓 건강보험 50년…“치료 넘어 예방 으로, 재정은 더 가치 있... (kukinews.com) https://www.kukinews.com/article/view/kuk202612170064?mtm_campaign=naver
+- ‘바람만 스쳐도 아픈’ 통풍, 연말 과음이 위험한 이유 [kuki 건강] (kukinews.com) https://www.kukinews.com/article/view/kuk202612160187?mtm_campaign=naver
+- 베타카로틴, 커큐민, 루테인의 배신?... 천연 색소도 고혈압 위험 높인... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71575
+- 방사선 온열치료 비급여 목록 삭제 검토...암 특화 요양병원 촉각 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3019236
+- 삼성 갤럭시 워치, 수면 무호흡증 포착에 효과…임상 연구 서 확인 (newsverse.kr) https://www.newsverse.kr/news/articleView.html?idxno=12291
+- 마운자로 열풍 이면의 현실…2년 치료 지속률 10% 불과 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172608&ref=naverpc
+- 운동 습관, 며칠이면 자리 잡을까[근거에 기반한 시대건강 120]? (sidae.com) https://www.sidae.com/article/2026121613091744156
 - 용인은 ‘워킹화’ 문경은 ‘지팡이’… 같은 65세도 노년 건강 14배 차 (seoul.co.kr) https://www.seoul.co.kr/news/society/2026/12/18/20261218010003?wlog_tag3=naver
 - 건강 불안을 파고든 소셜미디어 [.txt] (hani.co.kr) https://www.hani.co.kr/arti/culture/book/1292560.html
 - 호두 먹으면 장 속이 바뀐다?…당뇨 위험도 낮추는 견과류 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR202612180012502bT
@@ -38,13 +48,3 @@
 - “10kg 감량” 류승룡, 7개월간 ‘절대 안 먹은’ 음식 있다… 뭐지? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/17/2026121702768.html
 - EU, 틱톡에 2.8조 원 과징금..."중독적 설계로 건강 해쳐" (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612172356082995
 - “12월 내리는 비, 한국인 말살 시작”…유독 안 낫는 감기의 정체는? (weekly.khan.co.kr) https://weekly.khan.co.kr/article/202612172316011
-- 화이자 ‘팍스로비드’, 12월부터 HK이노엔이 유통…백신 이어 치료제도... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979047
-- 국가과학기술연구회, 대표 연구성과 39건 선정…국민 삶·산업 기여도 조... (cc.newdaily.co.kr) https://cc.newdaily.co.kr/site/data/html/2026/12/17/2026121750404.html
-- [신상출시 편스토랑] 요리 중 다리 운동 하는 자기 관리 퀸 전인화, 많이... (kstar.kbs.co.kr) https://kstar.kbs.co.kr/list_view.html?idx=417075
-- 함안군, 농업정책·통합건강증진사업 '최우수기관' 선정 (kpinews.kr) https://www.kpinews.kr/newsView/1065586517417011
-- 뇌전증 치료제 바꾸려다… 약 중단 12일 만에 숨진 20대 남성 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/17/2026121702451.html
-- 새해엔 꼭 고쳐야지…야식보다 더 끊고 싶은 ‘나쁜 습관’ 1위는 [라이... (nownews.seoul.co.kr) https://nownews.seoul.co.kr/news/newsView.php?id=20261217601015&wlog_tag3=naver
-- 사천시보건소, 당뇨 합병증 검사 확대 질병청장 표창 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261217501144
-- 숲이 암환자 일상복귀 지원...봉화군, 산림치유2.0 제안 (mk.co.kr) https://www.mk.co.kr/article/12237172
-- 가천대, 교육부 학술연구 우수성과 3건 선정…국내 대학 공동 2위 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1029036
-- "당 떨어져서 그런가" 괜히 하는 말 아니네…스트레스와 혈당의 관계 [매... (imaeil.com) https://www.imaeil.com/page/view/2026121408181231690

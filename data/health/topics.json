@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:08:41.385180+09:00",
+ "updated": "2026-12-18T06:08:33.733370+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -89,13 +89,19 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 25,
+   "count": 26,
    "angles": [
     "부작용",
     "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "베타카로틴, 커큐민, 루테인의 배신?... 천연 색소도 고혈압 위험 높인...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71575",
+     "t": "2026-12-18T06:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
     {
      "title": "고혈압·당뇨병 진단 경험자의 치료율 각각 93.6%, 93.4%",
      "link": "https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=69345",
@@ -119,12 +125,6 @@
      "link": "http://www.doctorstimes.com/news/articleView.html?idxno=241607",
      "t": "2026-12-17T08:56:00+09:00",
      "by": "doctorstimes.com"
-    },
-    {
-     "title": "난치성 고혈압 환자 40만명 추산...고혈압학회, 신규 치료제 급여 요구",
-     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019090",
-     "t": "2026-12-16T17:24:00+09:00",
-     "by": "bosa.co.kr"
     }
    ]
   },
@@ -580,6 +580,47 @@
    ]
   },
   {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 7,
+   "angles": [
+    "효능",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "삼성 갤럭시 워치, 수면 무호흡증 포착에 효과…임상 연구 서 확인",
+     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12291",
+     "t": "2026-12-18T05:48:00+09:00",
+     "by": "newsverse.kr"
+    },
+    {
+     "title": "2027년 직장인 자기계발 예산 연 345만 원…'AI·수영·수면 관리' 뜬다",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=732425",
+     "t": "2026-12-17T17:22:00+09:00",
+     "by": "cstimes.com"
+    },
+    {
+     "title": "직장인 자기계발 지출 연 345만원…AI 공부하고 수영·수면 관리한다",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065590773233715",
+     "t": "2026-12-17T14:28:00+09:00",
+     "by": "megaeconomy.co.kr"
+    },
+    {
+     "title": "각성 신호 낮춰 수면 개시·유지 돕는 불면증 치료제 '데이비고'",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424346",
+     "t": "2026-12-17T12:00:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "폐경 후 여성, 신체활동 많은 그룹서 깊은 수면 비율 약 4%p 높아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632071",
+     "t": "2026-12-17T08:14:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 7,
@@ -661,46 +702,6 @@
    ]
   },
   {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 6,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "2027년 직장인 자기계발 예산 연 345만 원…'AI·수영·수면 관리' 뜬다",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=732425",
-     "t": "2026-12-17T17:22:00+09:00",
-     "by": "cstimes.com"
-    },
-    {
-     "title": "직장인 자기계발 지출 연 345만원…AI 공부하고 수영·수면 관리한다",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065590773233715",
-     "t": "2026-12-17T14:28:00+09:00",
-     "by": "megaeconomy.co.kr"
-    },
-    {
-     "title": "각성 신호 낮춰 수면 개시·유지 돕는 불면증 치료제 '데이비고'",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424346",
-     "t": "2026-12-17T12:00:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "폐경 후 여성, 신체활동 많은 그룹서 깊은 수면 비율 약 4%p 높아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632071",
-     "t": "2026-12-17T08:14:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "하루 1만 보 걷지만 수면 점수는 평균 이하…가민 스마트워치로 본 한국",
-     "link": "https://www.donga.com/news/Health/article/all/20261216/135210011/2",
-     "t": "2026-12-16T11:45:00+09:00",
-     "by": "donga.com"
-    }
-   ]
-  },
-  {
    "name": "대장암",
    "kind": "질환·증상",
    "count": 5,
@@ -778,6 +779,42 @@
      "link": "https://biz.chosun.com/science-chosun/bio/2026/12/16/LZ3S3VKHWBGGZCS6LLXJ6XTD2Q/?utm_source=naver&utm_medium=original&utm_campaign=biz",
      "t": "2026-12-16T09:38:00+09:00",
      "by": "biz.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "루테인",
+   "kind": "영양제",
+   "count": 4,
+   "angles": [
+    "부작용",
+    "에 좋은",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "베타카로틴, 커큐민, 루테인의 배신?... 천연 색소도 고혈압 위험 높인...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71575",
+     "t": "2026-12-18T06:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "동의대 특허로 서목태 루테인 개발…올해 식품 기술 183건, 기업으로 이...",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026121518560602958",
+     "t": "2026-12-15T19:00:00+09:00",
+     "by": "busan.com"
+    },
+    {
+     "title": "루테인·갱년기증상 완화…연구실 기술이 식품 기업 신제품으로",
+     "link": "https://www.mediapen.com/news/view/1144961",
+     "t": "2026-12-15T18:02:00+09:00",
+     "by": "mediapen.com"
+    },
+    {
+     "title": "몸에 좋은 루테인·커큐민…착색료로 섭취하면 고혈압 위험↑ [건강팩트...",
+     "link": "https://www.donga.com/news/Health/article/all/20261215/135204706/2",
+     "t": "2026-12-15T16:05:00+09:00",
+     "by": "donga.com"
     }
    ]
   },
@@ -1023,36 +1060,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631642",
      "t": "2026-12-15T13:46:00+09:00",
      "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "루테인",
-   "kind": "영양제",
-   "count": 3,
-   "angles": [
-    "부작용",
-    "에 좋은",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "동의대 특허로 서목태 루테인 개발…올해 식품 기술 183건, 기업으로 이...",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026121518560602958",
-     "t": "2026-12-15T19:00:00+09:00",
-     "by": "busan.com"
-    },
-    {
-     "title": "루테인·갱년기증상 완화…연구실 기술이 식품 기업 신제품으로",
-     "link": "https://www.mediapen.com/news/view/1144961",
-     "t": "2026-12-15T18:02:00+09:00",
-     "by": "mediapen.com"
-    },
-    {
-     "title": "몸에 좋은 루테인·커큐민…착색료로 섭취하면 고혈압 위험↑ [건강팩트...",
-     "link": "https://www.donga.com/news/Health/article/all/20261215/135204706/2",
-     "t": "2026-12-15T16:05:00+09:00",
-     "by": "donga.com"
     }
    ]
   },

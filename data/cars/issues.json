@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-18T05:08:41.385180+09:00",
+ "updated": "2026-12-18T06:08:33.733370+09:00",
  "car": [
   {
    "name": "자율주행",
-   "count": 61,
+   "count": 59,
    "items": [
+    {
+     "title": "2027년 자율주행 차 3000대 달린다",
+     "link": "https://www.segye.com/newsView/20261217516304?OutUrl=naver",
+     "t": "2026-12-18T06:04:00+09:00",
+     "by": "segye.com"
+    },
     {
      "title": "내년 전국에 자율주행 차 3000대 투입",
      "link": "https://www.donga.com/news/Economy/article/all/20261217/135222208/2",
@@ -28,19 +34,19 @@
      "link": "https://www.electimes.com/news/articleView.html?idxno=376248",
      "t": "2026-12-18T00:26:00+09:00",
      "by": "electimes.com"
-    },
-    {
-     "title": "[사설] 자율주행 골든타임 2년, 규제 혁파에 전력 쏟아야",
-     "link": "https://www.sedaily.com/article/20128184?ref=naver",
-     "t": "2026-12-18T00:02:00+09:00",
-     "by": "sedaily.com"
     }
    ]
   },
   {
    "name": "현대차",
-   "count": 63,
+   "count": 59,
    "items": [
+    {
+     "title": "현대차 ·기아 현지화의 역설⋯ 국내 생산 400만대 마지노선 ‘흔들’",
+     "link": "https://www.viva100.com/article/20261217500947",
+     "t": "2026-12-18T05:54:00+09:00",
+     "by": "viva100.com"
+    },
     {
      "title": "현대차 기술 힘싣고 AI인재 수혈 '투트랙'",
      "link": "https://www.mt.co.kr/industry/2026/12/18/2026121719502748516",
@@ -64,12 +70,6 @@
      "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56114",
      "t": "2026-12-17T22:28:00+09:00",
      "by": "koreareport.co.kr"
-    },
-    {
-     "title": "현대차 소형 전기차 '아이오닉 3' , 유럽 안전성 평가서 '★★★★★'",
-     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=589300",
-     "t": "2026-12-17T21:42:00+09:00",
-     "by": "ulsanpress.net"
     }
    ]
   },
@@ -110,9 +110,51 @@
    ]
   },
   {
+   "name": "중국차",
+   "count": 20,
+   "items": [
+    {
+     "title": "미 상원 이어 하원도 중국차 금지법 가결...트럼프 서명 여부 주목",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612180604579478",
+     "t": "2026-12-18T06:04:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "입지 좁아지는 중국차…현대차그룹, 현지 경쟁력 확대 기회",
+     "link": "https://www.press9.kr/news/articleView.html?idxno=90392",
+     "t": "2026-12-18T06:00:00+09:00",
+     "by": "press9.kr"
+    },
+    {
+     "title": "[김대호 진단] 미국의 중국차 수입금지... 한국 자동차 이해득실?",
+     "link": "https://www.g-enews.com/view.php?ud=202612171531469198906806b77b_1",
+     "t": "2026-12-18T00:00:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "美, 2042년까지 중국차 진입 차단…상원 만장일치 가결",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2032612",
+     "t": "2026-12-17T23:34:00+09:00",
+     "by": "m-i.kr"
+    },
+    {
+     "title": "‘중국차 미 판매금지’ 하원 표결 앞두고 중국 강력 반발",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741944&ref=A",
+     "t": "2026-12-17T21:32:00+09:00",
+     "by": "kbs.co.kr"
+    }
+   ]
+  },
+  {
    "name": "전기차",
    "count": 20,
    "items": [
+    {
+     "title": "中 지리홀딩, 볼보카 벨기에·中 공장 2곳 활용 협상… 해외 전기차 확...",
+     "link": "https://www.g-enews.com/view.php?ud=2026121720381849400c8c1c064d_1",
+     "t": "2026-12-18T06:06:00+09:00",
+     "by": "g-enews.com"
+    },
     {
      "title": "현대차 소형 전기차 '아이오닉 3' , 유럽 안전성 평가서 '★★★★★'",
      "link": "https://www.ulsanpress.net/news/articleView.html?idxno=589300",
@@ -135,12 +177,6 @@
      "title": "전기차 보조금 대상 보안 평가기준 손질",
      "link": "https://www.fnnews.com/news/202612171835042476",
      "t": "2026-12-17T18:36:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "韓부품 쓴 전기차 , EU 보조금 제외 움직임… 국내 업체들 긴장",
-     "link": "https://www.fnnews.com/news/202612171831251235",
-     "t": "2026-12-17T18:32:00+09:00",
      "by": "fnnews.com"
     }
    ]
@@ -178,42 +214,6 @@
      "link": "https://www.inthenews.co.kr/news/article.html?no=96088",
      "t": "2026-12-17T19:36:00+09:00",
      "by": "inthenews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "중국차",
-   "count": 18,
-   "items": [
-    {
-     "title": "[김대호 진단] 미국의 중국차 수입금지... 한국 자동차 이해득실?",
-     "link": "https://www.g-enews.com/view.php?ud=202612171531469198906806b77b_1",
-     "t": "2026-12-18T00:00:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "美, 2042년까지 중국차 진입 차단…상원 만장일치 가결",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2032612",
-     "t": "2026-12-17T23:34:00+09:00",
-     "by": "m-i.kr"
-    },
-    {
-     "title": "‘중국차 미 판매금지’ 하원 표결 앞두고 중국 강력 반발",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741944&ref=A",
-     "t": "2026-12-17T21:32:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "미 상원, 중국차 판매금지 만장일치 '가결'",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248722",
-     "t": "2026-12-17T21:00:00+09:00",
-     "by": "safetimes.co.kr"
-    },
-    {
-     "title": "중국차 타더니 “최고 수준” 눈물 쏟은 독일 유튜버…극찬한 이유 [월...",
-     "link": "https://www.seoul.co.kr/news/international/topic-global/2026/12/17/20261217500306?wlog_tag3=naver",
-     "t": "2026-12-17T20:17:00+09:00",
-     "by": "seoul.co.kr"
     }
    ]
   }

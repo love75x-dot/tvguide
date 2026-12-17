@@ -1,109 +1,112 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-18 05:08 (한국 시간)
+갱신: 2026-12-18 06:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 32곳)
-   - 10분대 역세권·30분대 광역 거점… 금천의 1030 교통혁신 https://www.seoul.co.kr/news/publicnews/seoul_local/news_seoul/2026/12/18/20261218021001?wlog_tag3=naver
-   - [전국포커스] 충남도, 34조원 규모 광역 교통망 구축 청신호… 후속 과제... https://www.newscj.com/news/articleView.html?idxno=3458575
-   - 인천시 철도 지하화, 120여년 원도심 재개발 '대동맥' 될까 https://www.nocutnews.co.kr/news/6623712?utm_source=naver&utm_medium=article&utm_campaign=20261218050059
-2. **부동산 호재** (언론사 17곳)
+1. **도로·교통·철도 호재** (언론사 33곳)
+   - ‘강진~광주 고속 道’ 착공 9년 만에 개통 https://www.segye.com/newsView/20261217515590?OutUrl=naver
+   - 천호냐 고덕이냐 보훈병원이냐…GTX-D 정차역 따라 강동 집값 갈린다 https://realty.chosun.com/site/data/html_dir/2026/12/17/2026121702055.html
+   - [사설] 2031년으로 개통시기 또 늦춘 대전도시 철도 트램 https://www.cctoday.co.kr/news/articleView.html?idxno=2242384
+2. **부동산 호재** (언론사 13곳)
+   - 다음달부터 재개발 ㆍ재건축 이주비 대출 한도 늘어난다…담보가치 ‘새... https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612171425070590818
    - 마천4구역 착공 앞당긴 송파 적극행정… “규제 아닌 지원” https://www.seoul.co.kr/news/publicnews/seoul_local/news_seoul/2026/12/18/20261218020004?wlog_tag3=naver
    - 은마 30억·잠실주공5단지 40억 깨졌다…강남 재건축 대장주도 하락 https://www.news1.kr/realestate/general/6390231
-   - 인천시 철도 지하화, 120여년 원도심 재개발 '대동맥' 될까 https://www.nocutnews.co.kr/news/6623712?utm_source=naver&utm_medium=article&utm_campaign=20261218050059
-3. **월급·생활 속 경제** (언론사 17곳)
-   - “반년치 월급 잃으면 우울증 시작”…전문의가 조언한 최고 우량주[한... https://www.joongang.co.kr/article/25488701
-   - 월급 90% 주던 딸 재혼하자…아버지 "사위가 손자에게 세제 먹였다" 고소 https://www.news1.kr/society/general-society/6390248
-   - "일하며 따면 오래 다니고, 미리 따면 월급 70만원 더 받는다"… 중장년... https://www.woodkorea.co.kr/news/articleView.html?idxno=93275
-4. **금리 인상** (언론사 17곳)
-   - [김대호 인물] ECB 올 3번째 금리 인상...라가르드 https://www.g-enews.com/view.php?ud=20261218043231225906806b77b_1
-   - 미 연은 총재들, 물가 상승 장기화 경고…내년 추가 금리 인상 시사 https://www.news1.kr/world/usa-canada/6390940
-   - 대만, 2년 9개월 만에 금리 인상…성장률 전망 13.5% https://www.g-enews.com/view.php?ud=2026121720594691279a1f309431_1
-5. **영국 기준금리** (언론사 15곳)
+3. **정책브리핑** (언론사 2곳)
+   - 가덕도신공항 내년 본공사 착공 준비, 관계기관 협력체계 강화한다 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794374&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=
+   - 2025년 부동산서비스산업 실태조사 결과 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794373&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=
+4. **월급·생활 속 경제** (언론사 20곳)
+   - 출생신고 했는데 수당 은 별도?…‘신청 문턱’ 없앤다 [먼저 챙기는 복... https://www.kukinews.com/article/view/kuk202612170068?mtm_campaign=naver
+   - 로봇수술 비 급여 최대 1,900만원 격차…정부 가격관리 시급 http://www.whosaeng.com/sub_read.html?uid=176303&section=sc2
+   - 요양병원협회, 간병 급여 정부안 반발…시범사업 보이콧 고려 https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045572
+5. **금리 인상** (언론사 20곳)
+   - 유럽중앙은행, 올해 세 번째 금리 인상…예금금리 2.75%로 https://www.fnnews.com/news/202612180551128248
+   - ECB, 금리 2.75%로 인상…"물가 목표, 2029년에야 도달" https://view.asiae.co.kr/article/2026121805313655614
+   - ECB 올해 세 번째 금리 인상…예금 금리 연 2.75% https://www.kukinews.com/article/view/kuk202612180006?mtm_campaign=naver
+6. **영국 기준금리** (언론사 9곳)
    - 영국 기준금리 4% 깜짝 동결…시장 예상 뒤엎었다 https://www.joongang.co.kr/article/25488635
    - 영국 기준금리 연 4%로 예상외 동결…"내년 초 인상 가능성" https://biz.sbs.co.kr/article_hub/20000353560?division=NAVER
    - 영국 기준금리 연 4%로 깜짝 동결…"내년 초 인상 가능성" https://news.sbs.co.kr/news/endPage.do?news_id=N1008898599&plink=ORI&cooper=NAVER
-6. **기준금리 동결** (언론사 13곳)
-   - 잉글랜드은행, 기준금리 동결…"2월 추가 인상은 가능" https://biz.sbs.co.kr/article_hub/20000353563?division=NAVER
-   - 영란은행, 예상 밖 기준금리 4.0%로 동결… 내년 2월 인상 가능성 열어둬 https://www.newspim.com/news/view/20261217001383
-   - 영국 기준금리 연 4%로 동결...통화정책위 5대 4로 결정 https://www.ytn.co.kr/_ln/0104_202612172156079407
-7. **ECB** (언론사 16곳)
+7. **ECB** (언론사 17곳)
+   - ECB, 금리 2.75%로 인상…"물가 목표, 2029년에야 도달" https://view.asiae.co.kr/article/2026121805313655614
+   - ECB 올해 세 번째 금리 인상…예금 금리 연 2.75% https://www.kukinews.com/article/view/kuk202612180006?mtm_campaign=naver
    - [김대호 인물] ECB 올 3번째 금리 인상...라가르드 https://www.g-enews.com/view.php?ud=20261218043231225906806b77b_1
-   - ECB 총재 " 물가 당분간 목표치 웃돌 것…통화경로 약속 안 해" https://biz.sbs.co.kr/article_hub/20000353567?division=NAVER
-   - 이란 전쟁이 불붙인 물가… ECB 추가 인상에 국내 증시 '촉각' https://www.pinpointnews.co.kr/news/articleView.html?idxno=515460
-8. **코스피** (언론사 13곳)
-   - [2027 증시 앵글 종합] 코스피 상단 6,500 vs 1만500…18인 센터장의 엇갈... https://www.news2day.co.kr/article/20261216500003
-   - 코스피 23% 폭락할 때 수익률 243% 대박…대학생 투자왕 비결은[부꾸미... https://www.mt.co.kr/stock/2026/12/18/2026121716092738726
-   - 한화에어로스페이스 기관 순매도 203억원… 코스피 13위서 3위로 https://www.vegannews.co.kr/news/article.html?no=424489
-9. **반도체** (언론사 13곳)
-   - 미중 만찬 이틀 만에 “무역휴전 연장”… 반도체 협력도 언급 https://www.seoul.co.kr/news/international/2026/12/18/20261218014008?wlog_tag3=naver
-   - 반도체 호황에 쏠린 한국 경제…"산업 생태계 경쟁력 키워야" https://www.tokenpost.kr/news/economy/457102
-   - 美 반도체 레버리지 ETF 11.58%↑…원유 ETN도 급등 http://www.kjdaily.com/article.php?aid=1797522430695804276
+8. **반도체** (언론사 16곳)
+   - 반도체 다음 주도주는…유동원이 내다본 AI 투자의 미래 https://www.kukinews.com/article/view/kuk202612160143?mtm_campaign=naver
+   - 이차전지·반도체·AI·전기차 등 국내생산세액공제 신설 [2027 달라지는... http://www.joseilbo.com/news/news_read.php?uid=582100&class=7&grp=
+   - 코스피 조정에 美 반도체 '3배 베팅'…두 달간 SOXL 61억달러 순매수 https://www.news2day.co.kr/article/20261218500003
+9. **코스피** (언론사 14곳)
+   - [안중열 직썰로 본 2026 경제] '코스피 9000' 축포 쏘았지만…실물·재정... https://www.ziksir.com/news/articleView.html?idxno=155827
+   - 코스피 조정에 美 반도체 '3배 베팅'…두 달간 SOXL 61억달러 순매수 https://www.news2day.co.kr/article/20261218500003
+   - 기관 매수세에 효성중공업 순매수 210억원… 코스피 9위 https://www.vegannews.co.kr/news/article.html?no=424557
+10. **외국인** (언론사 12곳)
+   - 외국인, 올해 韓주식 260조원 팔았다…지난해 순매도액 22배 https://www.newsway.co.kr/news/view?ud=2026121715142321340
+   - 외국인, 석 달간 韓주식 65조 팔았다…올해 누적 260조 육박 https://www.ajunews.com/view/20261217140202180
+   - 외국인 3개월 연속 '순매도' 행진⋯국장 20조원 던졌다 http://www.inews24.com/view/2038742
 
 ## 신청 마감 임박
 - 삼척시, 내년 농정시책 지원사업에 245억 원 투입···21일부터 접수 (마감 2027-01-29) http://www.enewstoday.co.kr/news/articleView.html?idxno=2505764
 - 삼척시, 농축산 분야 245억 원 지원 (마감 2027-01-29) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741914&ref=A
 
 ## 최근 24시간 소식
-- 4% 예금 vs 8% 배당주… 연말 투자자 셈법 복잡 (seoul.co.kr) https://www.seoul.co.kr/news/economy/finance/2026/12/18/20261218031001?wlog_tag3=naver
-- 은마 30억·잠실주공5단지 40억 깨졌다…강남 재건축 대장주도 하락 (news1.kr) https://www.news1.kr/realestate/general/6390231
-- 10분대 역세권·30분대 광역 거점… 금천의 1030 교통혁신 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/seoul_local/news_seoul/2026/12/18/20261218021001?wlog_tag3=naver
-- 창동역 환승주차장 복합개발 본격화 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/18/20261218019002?wlog_tag3=naver
-- 미중 만찬 이틀 만에 “무역휴전 연장”… 반도체 협력도 언급 (seoul.co.kr) https://www.seoul.co.kr/news/international/2026/12/18/20261218014008?wlog_tag3=naver
-- 이젠 반값 ‘마라자로’… 中호텔로 배송받아 ‘당일치기 원정’ (seoul.co.kr) https://www.seoul.co.kr/news/society/2026/12/18/20261218002004?wlog_tag3=naver
-- 용인은 ‘워킹화’ 문경은 ‘지팡이’… 같은 65세도 노년 건강 14배 차 (seoul.co.kr) https://www.seoul.co.kr/news/society/2026/12/18/20261218010003?wlog_tag3=naver
-- 독촉장에 압류 목록 ‘빼곡’… 빚 갚는 방법은 ‘깨알 글씨’ (seoul.co.kr) https://www.seoul.co.kr/news/society/2026/12/18/20261218010001?wlog_tag3=naver
-- 1년 새 ‘아빠 육휴’ 56% 늘었다 (seoul.co.kr) https://www.seoul.co.kr/news/economy/2026/12/18/20261218002003?wlog_tag3=naver
-- [경제 단신] 서울 매매 가 3주째 하락 속 전세 는 상승 외 (segye.com) https://www.segye.com/newsView/20261217516309?OutUrl=naver
-- 100만원 넘던 금 한 돈, 60만원까지 ‘뚝’…지금 살까 더 기다릴까 (segye.com) https://www.segye.com/newsView/20261218501353?OutUrl=naver
-- [김영수의 시선]헤아리지 못하는 청년들의 아픔 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01262806645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 20조 자사주 매입 끝낸 SK하이닉스…18일 주가 가를 두 변수 (segye.com) https://www.segye.com/newsView/20261218500147?OutUrl=naver
-- [전국포커스] 충남도, 34조원 규모 광역 교통망 구축 청신호… 후속 과제... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458575
-- 임웅순, 임명 당일 미국행… 핵잠·농축·재처리 속도 낸다 (kmib.co.kr) https://www.kmib.co.kr/article/20261217502238
-- 청년기본소득이 부른 '예산 충돌'…성남시 대표사업 존폐 기로 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6623741?utm_source=naver&utm_medium=article&utm_campaign=20261218050059
-- 인천시 철도 지하화, 120여년 원도심 재개발 '대동맥' 될까 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6623712?utm_source=naver&utm_medium=article&utm_campaign=20261218050059
-- 미국, 8년만에 새 ‘농업법’ 추진…농업·식량 정책 정비 ‘속도’ (nongmin.com) https://www.nongmin.com/article/20261216500788
-- 고단백이 능사?…배합이 등급 좌우 (nongmin.com) https://www.nongmin.com/article/20261216500600
-- 성장 눈높이 반토막 냈는데 물가는 6% 돌파…브라질 중앙은행의 깊은 고... (g-enews.com) https://www.g-enews.com/view.php?ud=202612180036277742fda4f5ab74_1
-- [단독] 감사인 바꾼 DB·한양증권, 감사 보수액 절반 후려쳤다 (joongang.co.kr) https://www.joongang.co.kr/article/25488700
-- [단독] “신혼집 잔금 날리고 파혼”…‘한탕 파산’에 갇힌 대한민국 (joongang.co.kr) https://www.joongang.co.kr/article/25488705
-- “반년치 월급 잃으면 우울증 시작”…전문의가 조언한 최고 우량주[한... (joongang.co.kr) https://www.joongang.co.kr/article/25488701
-- [오늘의 주요일정]전북(12월18일 금요일) (newsis.com) https://www.newsis.com/view/NISX20261217_0003913838
-- 32년차 시각장애 월가 전문가 “고점 물린 개미가 할 일 있다” (joongang.co.kr) https://www.joongang.co.kr/article/25488691
-- “AI주, 내년 하반기에나 반등” 상반기엔 이 종목에 눈 돌려라 (joongang.co.kr) https://www.joongang.co.kr/article/25488694
-- “AI 시대, 학벌로 돈 못 번다”…대학 졸업장보다 필요한 것 (joongang.co.kr) https://www.joongang.co.kr/article/25488690
-- 대전 수소트램, 부실 검증이 부른 '진퇴양난'…바꾸면 2500억, 유지하면... (greened.kr) https://www.greened.kr/news/articleView.html?idxno=357874
-- "내년에도 금리 더 올려야"…美연은 총재들, 고물가·AI 과열 경고 (mt.co.kr) https://www.mt.co.kr/world/2026/12/18/2026121804321998975
-- 현대건설 대장~홍대선 계약액 337억원 증액 정정 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=424540
+- 가덕도신공항 내년 본공사 착공 준비, 관계기관 협력체계 강화한다 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794374&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=
+- 2025년 부동산서비스산업 실태조사 결과 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794373&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=
+- 오세현 아산시장, 대학생들에게 아산의 미래 성장 가능성 강조 (jeonmae.co.kr) https://www.jeonmae.co.kr/news/articleView.html?idxno=1323891
+- 글로벌 IT·투자업계가 주목한 ‘모두의AI’…“유례 없는 공공기반 AI” (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121721444772480
+- 멈췄던 '펜토산' 시장에 올해 5개사 진입…희귀약 약가도 주목 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424475
+- 아연 공급망 묶고 탄소감축권 확보…페루 지렛대로 남미 통상영토 확장 (dt.co.kr) https://www.dt.co.kr/article/12101297?ref=naver
+- ‘강진~광주 고속 道’ 착공 9년 만에 개통 (segye.com) https://www.segye.com/newsView/20261217515590?OutUrl=naver
+- 봉쇄 나선 美, 쿠바 최대 교역국 됐다…경제 장악 시동 (yna.co.kr) https://www.yna.co.kr/view/AKR20261218010900087?input=1195m
+- 유럽중앙은행, 올해 세 번째 금리 인상…예금금리 2.75%로 (fnnews.com) https://www.fnnews.com/news/202612180551128248
+- [법조브리핑] 檢미래위 진상조사단, 조작기소 특검에 사건기록 전달 (segye.com) https://www.segye.com/newsView/20261217519184?OutUrl=naver
+- "품목 양도·양수 막으면 제약산업 구조조정도 어려워" (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416481
+- [단독] 빈 사무실 놓고 '대전지사'… 표준연, 서류만 보고 지원금 줬다 (cctoday.co.kr) https://www.cctoday.co.kr/news/articleView.html?idxno=2242382
+- 까다로워진 상속·증여세 검증…미리 점검할 5가지 (magazine.hankyung.com) https://magazine.hankyung.com/money/article/202611171747c
+- 부동산 업체 7300곳 줄고 매출 1.3조↓…10곳 중 4곳 "경영 악화" (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01361206645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 청년 주거 정책 ‘올인’ 선언한 홍지선…공급 속도는 여전한 과제 (kukinews.com) https://www.kukinews.com/article/view/kuk202612170220?mtm_campaign=naver
+- 부동산 업체 1년새 7300곳 줄었다…10곳 중 4곳은 "경영 나빠" (etoday.co.kr) https://www.etoday.co.kr/news/view/2662306
+- [시론] 흔들리는 ‘ 전세 난의 매매 가 견인’ 공식 (etoday.co.kr) https://www.etoday.co.kr/news/view/2662417
+- 전세 난에 동대문 신축 단지도 월세 550만원 시대로 (realty.chosun.com) https://realty.chosun.com/site/data/html_dir/2026/12/17/2026121702124.html
+- 외국인, 올해 韓주식 260조원 팔았다…지난해 순매도액 22배 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026121715142321340
+- 반도체 다음 주도주는…유동원이 내다본 AI 투자의 미래 (kukinews.com) https://www.kukinews.com/article/view/kuk202612160143?mtm_campaign=naver
+- 정진완號 우리은행, AI로 기업여신 전 과정 재설계…업무 단계 '40% 단순... (fntimes.com) https://www.fntimes.com/html/view.php?ud=2026121115262573711b5a221379_18
+- 외국인, 석 달간 韓주식 65조 팔았다…올해 누적 260조 육박 (ajunews.com) https://www.ajunews.com/view/20261217140202180
+- (단독)공무원처럼 부리고 보상은 뒷전…노동부의 이중잣대 (newstomato.com) http://www.newstomato.com/ReadNews.aspx?no=1324583&inflow=N
+- 천호냐 고덕이냐 보훈병원이냐…GTX-D 정차역 따라 강동 집값 갈린다 (realty.chosun.com) https://realty.chosun.com/site/data/html_dir/2026/12/17/2026121702055.html
+- “K돔구장 잡아라”… 6개 지자체 ‘진검승부’ (segye.com) https://www.segye.com/newsView/20261217515595?OutUrl=naver
+- [건배사] 연말 회식 건배사, 센스있게! (bravo.etoday.co.kr) https://bravo.etoday.co.kr/view/atc_view/20553
+- 국내 디지털헬스 9조 시장 돌파… "기술 개발 넘어 판로·생태계로 승부... (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336804
+- 요양병협, 간병수가 본인부담률 30→20% 인하 요구 (whosaeng.com) http://www.whosaeng.com/sub_read.html?uid=176304&section=sc2
+- 양도양수 약가, 이제는 승계가 아니라 산정이다 (dailypharm.com) https://www.dailypharm.com/user/news/345855?REFERER=NP
+- WHO가 짚은 韓 건강보험 50년…“치료 넘어 예방으로, 재정은 더 가치 있... (kukinews.com) https://www.kukinews.com/article/view/kuk202612170064?mtm_campaign=naver
 
 
 ---
 
 # 오늘의 글감 · 카테크
-갱신: 2026-12-18 05:08 (한국 시간)
+갱신: 2026-12-18 06:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **자율주행** (언론사 61곳)
+1. **자율주행** (언론사 59곳)
+   - 2027년 자율주행 차 3000대 달린다 https://www.segye.com/newsView/20261217516304?OutUrl=naver
    - 내년 전국에 자율주행 차 3000대 투입 https://www.donga.com/news/Economy/article/all/20261217/135222208/2
    - 광주에 자율주행 차 1000대 달린다…2027년 '운전석 없는 도시' 도전 https://www.jnilbo.com/news/articleView.html?idxno=90000094745
-   - 자율주행 격차-中 저가에 EU 규제까지… K자동차 덮친 삼중고 https://www.donga.com/news/Inter/article/all/20261217/135221540/2
-2. **현대차** (언론사 63곳)
+2. **현대차** (언론사 59곳)
+   - 현대차 ·기아 현지화의 역설⋯ 국내 생산 400만대 마지노선 ‘흔들’ https://www.viva100.com/article/20261217500947
    - 현대차 기술 힘싣고 AI인재 수혈 '투트랙' https://www.mt.co.kr/industry/2026/12/18/2026121719502748516
    - [오늘의 경제뉴스] 신차 공동개발 삐걱 현대차·GM…브라질선 하이브리... https://www.newsverse.kr/news/articleView.html?idxno=12284
-   - 현대차·기아 해외 진출 협력사에 최대 4000억 지원 https://www.ksilbo.co.kr/news/articleView.html?idxno=1075573
 3. **주흘산 케이블카** (언론사 12곳)
    - 문경시, 주흘산 케이블카·단산모노레일·가은관광테마열차 ‘3대 사업... https://www.pressian.com/pages/articles/2026121802541423458?utm_source=naver&utm_medium=search
    - 문경시, 3대 현안사업 추진방향 발표…주흘산 케이블카는 타당성 재조사 https://www.metroseoul.co.kr/article/20261217501163
    - 문경시, ‘3대 현안’ 가닥…주흘산 케이블카 재조사·단산모노레일 보... https://www.hankyung.com/article/202612177389h
-4. **전기차** (언론사 20곳)
+4. **중국차** (언론사 20곳)
+   - 미 상원 이어 하원도 중국차 금지법 가결...트럼프 서명 여부 주목 https://www.ytn.co.kr/_ln/0104_202612180604579478
+   - 입지 좁아지는 중국차…현대차그룹, 현지 경쟁력 확대 기회 https://www.press9.kr/news/articleView.html?idxno=90392
+   - [김대호 진단] 미국의 중국차 수입금지... 한국 자동차 이해득실? https://www.g-enews.com/view.php?ud=202612171531469198906806b77b_1
+5. **전기차** (언론사 20곳)
+   - 中 지리홀딩, 볼보카 벨기에·中 공장 2곳 활용 협상… 해외 전기차 확... https://www.g-enews.com/view.php?ud=2026121720381849400c8c1c064d_1
    - 현대차 소형 전기차 '아이오닉 3' , 유럽 안전성 평가서 '★★★★★' https://www.ulsanpress.net/news/articleView.html?idxno=589300
    - 볼보 자동차 코리아, 전기 플래그십 투입으로 9∼11월 수입 전기차 3위 도... https://www.nspna.com/news/?mode=view&newsid=841262
-   - 전기차 다음은 로봇… CES서 드러날 中 공급망 굴기 https://www.dt.co.kr/article/12101280?ref=naver
-5. **인도** (언론사 19곳)
+6. **인도** (언론사 19곳)
    - EU·인도, 20년 만에 FTA… “인구 20억명 자유무역지대” https://www.seoul.co.kr/news/international/2026/12/18/20261218014007?wlog_tag3=naver
    - EU-인도 FTA 서명… 세계경제 25% 거대 시장 탄생 https://www.donga.com/news/Inter/article/all/20261217/135221471/2
    - 기아 셀토스, '2027 인도 올해의 차' 수상…현지 시장 입지 강화 https://www.m-i.kr/news/articleView.html?idxno=2032603
-6. **중국차** (언론사 18곳)
-   - [김대호 진단] 미국의 중국차 수입금지... 한국 자동차 이해득실? https://www.g-enews.com/view.php?ud=202612171531469198906806b77b_1
-   - 美, 2042년까지 중국차 진입 차단…상원 만장일치 가결 https://www.m-i.kr/news/articleView.html?idxno=2032612
-   - ‘중국차 미 판매금지’ 하원 표결 앞두고 중국 강력 반발 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741944&ref=A
 
 ## 지금 화제인 차
 - **싼타페** 기사 28건 · 출시
@@ -143,96 +146,96 @@
    - 법무부, 외국인 불법 배달라이더 집중 단속·점검 실시 https://www.newspim.com/news/view/20261217001058
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 50곳)
+1. **해킹** (언론사 45곳)
+   - 금융권 해킹 發 블랙 옥토버는 시작일 뿐…"AI 해킹 시대 기본 보안부터... https://www.newsis.com/view/NISX20261217_0003913438
+   - 우리은행·SC제일은행서 해킹 으로 정보 유출 http://www.yonhapnewstv.co.kr/news/MYH20261218054606CFV
    - 우리은행·SC제일은행도 해킹 피해… 석달새 4대 시중은행 모두 뚫렸다 https://www.seoul.co.kr/news/economy/finance/2026/12/18/20261218032006?wlog_tag3=naver
-   - [이코노 브리핑] 우리·SC제일銀, 정보유출 해킹 피해 외 https://www.segye.com/newsView/20261217516119?OutUrl=naver
-   - 우리銀도 해킹 에 1만3000명 정보 유출 … 4대은행 다 뚫렸다 https://www.donga.com/news/Economy/article/all/20261218/135222655/2
-2. **보안** (언론사 33곳)
-   - “공격자 대비할 시간 빠르게 줄어… 한국서 AI 보안 인재 1천명 양성” https://www.kmib.co.kr/article/20261217502108
-   - AI해킹 전면전 나선 오픈AI “한국 보안 인력 1000명 양성” https://www.donga.com/news/Economy/article/all/20261217/135221469/2
-   - 삼기·E8 상한가…반도체·정보 보안 주 강세 http://www.kjdaily.com/article.php?aid=1797519931695801276
-3. **유출** (언론사 29곳)
+2. **보안** (언론사 39곳)
+   - 갤럭시 XCover 8 Pro Scan ‘10년 업데이트’는 OS 8회+보안 10년 묶음 https://www.wikitree.co.kr/articles/1184252
+   - 사이버 침해 약국 뚫리면 조제·청구 마비…보안 수칙은? https://www.dailypharm.com/user/news/345880?REFERER=NP
+   - AI가 흔드는 기업 보안 체계…삼성SDS의 새 성장축 될까 https://www.kukinews.com/article/view/kuk202612170230?mtm_campaign=naver
+3. **유출** (언론사 24곳)
+   - 우리은행·SC제일은행서 해킹 으로 정보 유출 http://www.yonhapnewstv.co.kr/news/MYH20261218054606CFV
    - 우리銀도 해킹 에 1만3000명 정보 유출 … 4대은행 다 뚫렸다 https://www.donga.com/news/Economy/article/all/20261218/135222655/2
    - 고객 정보 등 유출 부인하던 LG CNS, LG 4개 계열사로 확대.. 개인정보 위... https://www.job-post.co.kr/news/articleView.html?idxno=246016
-   - 우리은행, 직원 정보 1만 3437건 유출 …금융권 내부망 침투 우려↑ https://www.job-post.co.kr/news/articleView.html?idxno=246166
-4. **반도체** (언론사 21곳)
+4. **반도체** (언론사 22곳)
+   - 반도체 생산능력 확장 넘어선 ‘생존 전략’… AI 시대 승부수 https://www.segye.com/newsView/20261217516342?OutUrl=naver
+   - 관세 압박에 제조시설까지…美 반도체 패권의 역습 http://www.4th.kr/news/articleView.html?idxno=2124444
    - [김대호 인물] 마이크론 메흐로트라(Mehrotra)... 메모리 반도체 만년 3위... https://www.g-enews.com/view.php?ud=202612180412145132906806b77b_1
-   - 미중 " 반도체 협력"...미 의회 문턱 넘을까 https://www.ytn.co.kr/_ln/0104_202612180248002981
-   - 삼기·E8 상한가…반도체·정보 보안 주 강세 http://www.kjdaily.com/article.php?aid=1797519931695801276
-5. **모두** (언론사 20곳)
+5. **모두** (언론사 22곳)
+   - 글로벌 IT·투자업계가 주목한 ‘모두의 AI ’…“유례 없는 공공기반 AI ” https://www.ddaily.co.kr/page/view/2026121721444772480
+   - 연내 500만씩 확보하라…'모두의 AI ' 3사, 정부지원금 놓고 경쟁 https://www.news1.kr/it-science/cc-newmedia/6390434
    - 우리은행·SC제일은행도 해킹 피해… 석달새 4대 시중은행 모두 뚫렸다 https://www.seoul.co.kr/news/economy/finance/2026/12/18/20261218032006?wlog_tag3=naver
-   - 모두의 AI 써보니 아쉬운 '고객 경험'...결국 '나만의 AI '가 돼야 하는 ... https://www.newsverse.kr/news/articleView.html?idxno=12276
-   - [사설] 모두의 AI , 통제·편향 의혹 해소해야 https://www.mt.co.kr/opinion/2026/12/18/2026121715175328595
 6. **투자** (언론사 14곳)
    - TSMC “美 반도체공장 추가… 텍사스에 226억달러 투자” https://www.donga.com/news/Economy/article/all/20261218/135222378/2
    - 삼성, 美투자 3.6배로 늘려 통상압박 돌파… 텍사스 팹 3곳 신설 https://www.donga.com/news/Economy/article/all/20261218/135222613/2
    - 삼성·TSMC 투자 업은 美, AI 칩 설계 이어 생산까지 움켜쥔다 https://www.chosun.com/economy/tech_it/2026/12/18/SS7W5UPQPZAITGRRACCAJISWUA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 
 ## 최근 자동차·오토바이 소식
-- 세레브라스에 돈 몰렸다… 국내 HBM·후공정 장비주 영향은? (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=515471
-- EU·인도, 20년 만에 FTA… “인구 20억명 자유무역지대” (seoul.co.kr) https://www.seoul.co.kr/news/international/2026/12/18/20261218014007?wlog_tag3=naver
-- 반도체 메가프로젝트, ‘발표’에서 ‘양산’으로⋯전력ㆍ용수ㆍ美 301... (etoday.co.kr) https://www.etoday.co.kr/news/view/2659523
-- [오늘의 주요일정]경기북부(12월18일 금요일) (newsis.com) https://www.newsis.com/view/NISX20261214_0003907450
-- 인천대, 사이버영재교육원 수료식 및 '한국물류학회 동계학술대회' 성료 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=732490
-- 내년 전국에 자율주행 차 3000대 투입 (donga.com) https://www.donga.com/news/Economy/article/all/20261217/135222208/2
-- 강남 아파트, 배달 오토바이 막아 놓고 '피해자' 행세?... 경찰·배민에... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121710470000258?did=NA
-- [우보세]AI 쇄국정책? 이미 뚫렸다 (mt.co.kr) https://www.mt.co.kr/opinion/2026/12/18/2026121510493013848
-- 머니투데이 오프라인 헤드라인-18일 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/18/2026121722303463116
-- 美하원, 중국산 자동차 사실상 금지…2042년까지 시장 차단 (newsis.com) https://www.newsis.com/view/NISX20261218_0003914140
-- 테슬라, 캘리포니아 무인 주행 첫발…상용화까지 몇 단계 남았나 (g-enews.com) https://www.g-enews.com/view.php?ud=202612172106524069a1f309431_1
-- [시대의창/김대수] 지표가 목표를 삼켜버릴 때 (sidae.com) https://www.sidae.com/article/2026121707524227569
-- 현대차 기술 힘싣고 AI인재 수혈 '투트랙' (mt.co.kr) https://www.mt.co.kr/industry/2026/12/18/2026121719502748516
-- [오늘의 경제뉴스] 신차 공동개발 삐걱 현대차·GM…브라질선 하이브리... (newsverse.kr) https://www.newsverse.kr/news/articleView.html?idxno=12284
-- 관세 장벽 허문 15년…한·페루 FTA 재설계 나선 이유 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450203
-- 한·페루 FTA 15년 만에 현대화 시동…12년 넘게 멈춘 공동위 재가동 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450202
-- 루시드 에어 2만 7826대 리콜, 결함 의심은 16%…시험서 에어백 고정핀 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184248
-- [제6회 국방로봇학회 학술대회] 초청강연 1, 2, 3, 4 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50172
-- 문경시, 주흘산 케이블카·단산모노레일·가은관광테마열차 ‘3대 사업... (pressian.com) https://www.pressian.com/pages/articles/2026121802541423458?utm_source=naver&utm_medium=search
-- HL그룹, ‘CES 2027’ 4개 계열사 합동 참가 (livesnews.com) https://www.livesnews.com/news/article.html?no=67212
+- 미 상원 이어 하원도 중국 자동차 금지법 가결…트럼프 서명 여부 주목 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008898756&plink=ORI&cooper=NAVER
+- 中 지리홀딩, 볼보카 벨기에·中 공장 2곳 활용 협상… 해외 전기차 확... (g-enews.com) https://www.g-enews.com/view.php?ud=2026121720381849400c8c1c064d_1
+- '버스 돌진' 벌써 몇번째…오조작 방지장치 의무화 대상서 빠져 (newsis.com) https://www.newsis.com/view/NISX20261217_0003913862
+- 미 상원 이어 하원도 중국차 금지법 가결...트럼프 서명 여부 주목 (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612180604579478
+- 조현범의 '5년 구상' 결실...한국앤컴퍼니, 110억 들여 미래 먹거리 직접... (insight.co.kr) https://www.insight.co.kr/news/586582
+- 2027년 자율주행 차 3000대 달린다 (segye.com) https://www.segye.com/newsView/20261217516304?OutUrl=naver
+- 로봇이 철판 나르고 용광로 점검… 울산 ‘피지컬 AI’ 승부수 [지방기... (segye.com) https://www.segye.com/newsView/20261216520624?OutUrl=naver
+- 폴라리스쓰리디, 산업용 휴머노이드 로봇 내년 출시 …"다크팩토리 구현... (mtn.co.kr) https://news.mtn.co.kr/article/2026121720344523050
+- 입지 좁아지는 중국차…현대차그룹, 현지 경쟁력 확대 기회 (press9.kr) https://www.press9.kr/news/articleView.html?idxno=90392
+- 터미네이터보다 무서운 건 인간에게 충실한 AI···누가 죽음을 결정하... (khan.co.kr) https://www.khan.co.kr/article/202612180600011
+- "목소리만으로 심부전 악화 감지?"…CES가 주목한 K-헬스케어 (mt.co.kr) https://www.mt.co.kr/future/2026/12/18/2026121412462766119
+- '로봇이 싱크홀 미리 찾아낸다' 지오봇, 이색 시설탐사용 로봇 개발 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121717330004606?did=NA
+- [2026 통신 10대 뉴스] 체질 바꾼 SKT·KT·LG U+…보안·AI 수익화 시험... (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=307452
+- 아파트 택배·주차 '로봇'이 척척…주거 생활 어떻게 바뀔까 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=307446
+- 美상원 이어 하원도 중국車금지법 가결…트럼프 서명 여부 주목 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000353583?division=NAVER
+- 현대차 ·기아 현지화의 역설⋯ 국내 생산 400만대 마지노선 ‘흔들’ (viva100.com) https://www.viva100.com/article/20261217500947
+- 싸우다 정든 애플·마이크론…K메모리엔 경고등 [글로벌 모닝 브리핑] (sedaily.com) https://www.sedaily.com/article/20128197?ref=naver
+- 산업은행, 국내 첫 GPU 파이낸싱…현대차그룹 AI 인프라 구축 지원 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155678
+- [씨줄날줄] 테슬라 침공 (seoul.co.kr) https://www.seoul.co.kr/news/editOpinion/weft-column/2026/12/18/20261218027005?wlog_tag3=naver
+- 성장률 높고 노동력 풍부…제조업체 인도행 줄이어 (sidae.com) https://www.sidae.com/article/2026121711111492457
 
 ## 최근 IT 소식
-- 할라이드 3.5, 셔터 연타 따라잡는다…프로세스 제로 500%·프로로 100% 빨... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184250
-- 우리은행·SC제일은행도 해킹 피해… 석달새 4대 시중은행 모두 뚫렸다 (seoul.co.kr) https://www.seoul.co.kr/news/economy/finance/2026/12/18/20261218032006?wlog_tag3=naver
-- SK하이닉스 ‘해외 후공정 벨트’ 판 키운다… 美 이어 日·말레이 거점... (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2026/12/18/20261218029002?wlog_tag3=naver
-- [이코노 브리핑] 우리·SC제일銀, 정보유출 해킹 피해 외 (segye.com) https://www.segye.com/newsView/20261217516119?OutUrl=naver
-- 수출 1조 달러의 빈칸 ‘고부가 일자리’…구직 팻말 든 개발자의 초상 (hani.co.kr) https://www.hani.co.kr/arti/economy/economy_general/1292562.html
-- [흑과백⑭] 삼성SDS vs LG CNS…AI·로봇·양자 '신기술' 전쟁 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5096019
-- 블룸버그 "엔비디아, 해외 서버 직접 소유·매출은 배분" (newspim.com) https://www.newspim.com/news/view/20261218000061
-- 아동계정 AI 기능 못끄게한 구글, 美서 10억달러 내고 ‘백기’ (donga.com) https://www.donga.com/news/Inter/article/all/20261218/135222653/2
-- TSMC “美 반도체공장 추가… 텍사스에 226억달러 투자” (donga.com) https://www.donga.com/news/Economy/article/all/20261218/135222378/2
-- 우리銀도 해킹 에 1만3000명 정보 유출 … 4대은행 다 뚫렸다 (donga.com) https://www.donga.com/news/Economy/article/all/20261218/135222655/2
-- 삼성, 美투자 3.6배로 늘려 통상압박 돌파… 텍사스 팹 3곳 신설 (donga.com) https://www.donga.com/news/Economy/article/all/20261218/135222613/2
-- [김대호 인물] 마이크론 메흐로트라(Mehrotra)... 메모리 반도체 만년 3위... (g-enews.com) https://www.g-enews.com/view.php?ud=202612180412145132906806b77b_1
-- 모두의 AI 써보니 아쉬운 '고객 경험'...결국 '나만의 AI '가 돼야 하는 ... (newsverse.kr) https://www.newsverse.kr/news/articleView.html?idxno=12276
-- '내 일' 대신하는 AI 비서… '남의 일'은 늘린다 (mt.co.kr) https://www.mt.co.kr/society/2026/12/18/2026121720064179470
-- 지캐시, 양자컴퓨터 대응 업그레이드 앞당긴다 (tokenpost.kr) https://www.tokenpost.kr/news/blockchain/457127
-- [사설] 모두의 AI , 통제·편향 의혹 해소해야 (mt.co.kr) https://www.mt.co.kr/opinion/2026/12/18/2026121715175328595
-- '로스트 헬덴'부터 '비바리움'까지…크런치롤 게임 볼트, 새해 에픽 게임 ... (xportsnews.com) https://www.xportsnews.com/article/2229860
-- 미국판 ' AI 권리장전' 등장… 민주당, 트럼프에 제동 건다 (mt.co.kr) https://www.mt.co.kr/world/2026/12/18/2026121719525054893
-- AI 악용 쇼핑 사기 기승…피해 의심 금액 75% 급증 (koreadaily.com) https://www.koreadaily.com/article/20261217105104137
-- "잠 줄이던 '갓생' 가고 '슬립맥싱' 뜬다"… 5조원 수면 시장 흔들 2027 ... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93278
+- [단독] 갤럭시 S21 FE·A73 5G서 앱 설치 중 재부팅…11월 보안패치 등 원... (the-today.com) https://www.the-today.com/news/articleView.html?idxno=95322
+- [박근종 칼럼] 6년래 최저인 청년 고용 한파, '고장 난 보일러' 고칠 '구... (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=773079
+- 갤럭시 XCover 8 Pro Scan ‘10년 업데이트’는 OS 8회+보안 10년 묶음 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184252
+- 글로벌 IT·투자업계가 주목한 ‘모두의 AI ’…“유례 없는 공공기반 AI ” (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121721444772480
+- 아연 공급망 묶고 탄소감축권 확보…페루 지렛대로 남미 통상영토 확장 (dt.co.kr) https://www.dt.co.kr/article/12101297?ref=naver
+- 반도체 생산능력 확장 넘어선 ‘생존 전략’… AI 시대 승부수 (segye.com) https://www.segye.com/newsView/20261217516342?OutUrl=naver
+- AI 대중화의 청구서…복잡해진 IT업계 수익화 셈법 (kukinews.com) https://www.kukinews.com/article/view/kuk202612170218?mtm_campaign=naver
+- 남도마켓, 도매시장 특화 AI 기술 성과…정보통신산업진흥원장상 (kukinews.com) https://www.kukinews.com/article/view/kuk202612170227?mtm_campaign=naver
+- 마약류 DUR 의무화 D-6...약국 확대까지 남은 준비는? (dailypharm.com) https://www.dailypharm.com/user/news/345854?REFERER=NP
+- 사이버 침해 약국 뚫리면 조제·청구 마비…보안 수칙은? (dailypharm.com) https://www.dailypharm.com/user/news/345880?REFERER=NP
+- AI가 흔드는 기업 보안 체계…삼성SDS의 새 성장축 될까 (kukinews.com) https://www.kukinews.com/article/view/kuk202612170230?mtm_campaign=naver
+- 벤처펀드 72조 시대, 좁아진 IPO 회수 통로…SV인베의 ‘잭팟’ (kukinews.com) https://www.kukinews.com/article/view/kuk202612170175?mtm_campaign=naver
+- 텍사스에 삼성전자 조지아에 현대차⋯제조업이 이끄는 해외건설 [공장 ... (etoday.co.kr) https://www.etoday.co.kr/news/view/2660073
+- 중동 플랜트 넘어 북미 첨단산업으로⋯K-건설, 수주 지형이 변했다 [공... (etoday.co.kr) https://www.etoday.co.kr/news/view/2660066
+- 대전 양자 R&D 기업 6곳 중 5곳 '본사 수도권' (cctoday.co.kr) https://www.cctoday.co.kr/news/articleView.html?idxno=2242379
+- 말 한마디로 ‘만드는’ 사진…2026 AI 사진 기술 결산 김성주의 AI 사진... (hani.co.kr) https://www.hani.co.kr/arti/specialsection/esc_section/1292568.html
+- 2800만 즐긴 '국민 게임 ' 카트라이더, 3년만에 다시 출발선 선다 (news1.kr) https://www.news1.kr/it-science/game-review/6390621
+- 명품 아니면 초저가만 팔린다…내년에 더 깊어질 ‘K자’ 소비 양극화 (sedaily.com) https://www.sedaily.com/article/20128137?ref=naver
+- 화면 가려도 폰 비번 맞혔다…AI의 '눈'에 흔들리는 보안 상식 (newsis.com) https://www.newsis.com/view/NISX20261217_0003913742
+- [ AI 대격변 2026] 답변 넘어 업무 완결까지… AI 에이전트 시대 개막 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000003443
 
 
 ---
 
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-18 05:08 (한국 시간)
+갱신: 2026-12-18 06:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 268건) · 많이 다룬 방향: 추천, 주의
-- **난방** (계절 살림, 기사 102건) · 많이 다룬 방향: 주의, 절약, 추천
+- **김장** (계절 살림, 기사 267건) · 많이 다룬 방향: 추천, 주의
+- **난방** (계절 살림, 기사 106건) · 많이 다룬 방향: 절약, 주의, 추천
 - **전기요금** (생활비·절약, 기사 35건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 16건)
 - **동파** (계절 살림, 기사 11건)
 - **생활용품** (주방·생활용품, 기사 9건)
 - **인테리어** (인테리어·가구, 기사 6건)
 - **절약** (생활비·절약, 기사 6건) · 많이 다룬 방향: 절약
+- **할인** (생활비·절약, 기사 6건) · 많이 다룬 방향: 절약
 - **곰팡이** (청소·세탁, 기사 5건)
 - **생활비** (생활비·절약, 기사 5건)
 - **세제** (청소·세탁, 기사 5건) · 많이 다룬 방향: 방법
 - **가습기** (계절 살림, 기사 4건) · 많이 다룬 방향: 방법
 - **식탁** (인테리어·가구, 기사 4건)
 - **정리** (정리·수납, 기사 4건) · 많이 다룬 방향: 추천, 방법
-- **할인** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **여행상품** (여가·생활편의) 클릭 ▲1171% · 블로그 후기 4844908
@@ -250,6 +253,15 @@
 - 할인행사: 블프(~2026-12-24), 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- “따뜻한 겨울 돕는 히트펌프…화석연료 대체 난방 효자 기대”[쿠키인터... (kukinews.com) https://www.kukinews.com/article/view/kuk202612180002?mtm_campaign=naver
+- 아버님 댁에 ‘히트펌프’ 놔드리세요…도시가스 없어도 난방비 걱정 ‘... (kukinews.com) https://www.kukinews.com/article/view/kuk202612180003?mtm_campaign=naver
+- [비즈톡톡] 대용량·균일가·재고 할인… 불황에 몸집 키우는 ‘가성비... (biz.chosun.com) https://biz.chosun.com/distribution/channel/2026/12/18/NH6RYNWSQVHWRLIXMYMW3EJFVU/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- [뉴스워커_롯데하이마트] 히터 12만원대·전기담요 4만원대…겨울 난방 ... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=520393
+- 롯데하이마트, 겨울철 집 안 보온 수요 공략... 난방 가전 넘어 중문·욕실... (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=144583
+- 롯데하이마트, 난방 가전부터 중문·욕실 환풍기까지 겨울맞이 할인 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121722072991901
+- 롯데하이마트 난방 가전·중문 겨울 아이템 특가전 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3087484
+- 아파트 택배·주차 '로봇'이 척척…주거 생활 어떻게 바뀔까 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=307446
+- 침구 제때 안 빨면 집먼지진드기 득실?…베개 속까지 세탁 해야 하는 이... (segye.com) https://www.segye.com/newsView/20261201518024?OutUrl=naver
 - 전남광주 목포농협, ‘사랑의 김장 김치’로 온정 나눠 (nongmin.com) https://www.nongmin.com/article/20261216500553
 - [기획] 홍성군, 9732억 살림살이 뜯어보니…'복지·농업·환경'에 절반 ... (greened.kr) https://www.greened.kr/news/articleView.html?idxno=357876
 - "강아지 방석·이불 빨래, 이렇게 하세요"…세제 선택부터 세탁 주기까... (ajunews.com) https://www.ajunews.com/view/20261217172247301
@@ -261,23 +273,16 @@
 - 한화솔루션 울산공장, 3200만원 상당 김장 전달 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075557
 - [생활법률]구축 아파트 매매계약서 작성 시 주의사항 (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=932349
 - 신랑수업2 김요한♥오연희 커플 김장 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612160167
-- 겨울 녹이는 따뜻한 나눔…한수원, 연탄 5만장· 난방 유 1만 리터 지원 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3785776
-- 한국가스공사 부산경남지역본부, 이웃돕기 김장 김치 1300㎏ 전달 (gimhaenews.co.kr) http://www.gimhaenews.co.kr/news/articleView.html?idxno=54651
-- 양승조 사장·신임 부서장, 김장 2000㎏ 나눔…취약계층 800여 가구 전달 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3785758
-- 커피 액세서리부터 크리스마스 굿즈...연말 '홈파티' 아이템 주목 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=790664
-- “담요는 왜 한 장씩 말아 넣을까?” 세탁 기 균형 때문 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=424382
-- 노조 저항에 지역별 요금 제 공급약관 개정 의결 못하고 한전 이사회 해... (e-platform.net) http://www.e-platform.net/news/articleView.html?idxno=108033
-- 두산건설, 위브 골프단과 '사랑의 김장 나눔' 행사 (inews24.com) http://www.inews24.com/view/2038758
-- 기후부 밀어붙인 지역별 전기요금 …한전 이사회서 처리 무산 (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376242
-- [위키 꿀팁 ] 겨울 냉장고 온도 변화 줄이는 정리법, '문칸'에 식품 두는 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184225
 
 
 ---
 
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-18 05:08 (한국 시간)
+갱신: 2026-12-18 06:08 (한국 시간)
 ## 지금 뜨는 요리
+- **꽃게탕** (오늘N)
 - **콩나물** (편스토랑)
+- **낙지칼국수** (생생정보)
 - **폭탄계란찜** (편스토랑)
 - **계란볶음밥** (편스토랑)
 - **들기름볶음김치** (편스토랑)
@@ -294,21 +299,24 @@
 - '편스토랑' 전인화, 애정 가득 고수가지찜무침X폭탄달걀찜 요리 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=790652
 - 편스토랑 차승원 계란볶음밥·국민 함박 카레·들기름볶음김치 레시피 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612160253
 - 편스토랑 전인화, 콩나물 찌개·무침, 폭탄계란찜 레시피 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612170251
-- 전인화 “♥유동근 반찬 투정에 3일간 파업” (편스토랑) (sports.donga.com) https://sports.donga.com/ent/article/all/20261217/135219221/1
+- ' 오늘N ' 슬기로운 외식생활, 60가지 메뉴 즐기는 김해 가성비 한식뷔페 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=571806
 - 류수영, 평생 레시피 2 출간…집밥 비법 85가지 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612170073
 - 전인화, 남편 유동근 사로잡은 집밥 레시피 공개…시어머니 비법까지 (queen.co.kr) http://www.queen.co.kr/news/articleView.html?idxno=468054
 - 전인화, ♥유동근 사로잡은 집밥 공개 "외식 안 해…시어머니 레시피 받... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025402
 - 편스토랑 전인화, 시어머니 레시피 공개 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16302023
+- 오늘N 맛집 소개, 간장게장·양념게장·꽃게탕 '꽃게 삼총사'…주요 특... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=636420
+- ' 생생정보 ' 화성 가볼 만한 곳, 딸기농장·낙지칼국수·전곡항 요트 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=571318
+- ' 오늘N ' 강화도 간장게장·양념게장·꽃게탕 맛집 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16301314
 
 
 ---
 
 # 오늘의 글감 · 건강
-갱신: 2026-12-18 05:08 (한국 시간)
+갱신: 2026-12-18 06:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 40건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **독감** (질환·증상, 기사 29건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **고혈압** (질환·증상, 기사 25건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **고혈압** (질환·증상, 기사 26건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **치매** (질환·증상, 기사 19건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
 - **우유** (식품·제철, 기사 17건) · 많이 다룬 방향: 먹는 법, 효능
 - **유방암** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 에 좋은
@@ -320,9 +328,19 @@
 - **혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은
 - **견과류** (식품·제철, 기사 8건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **노로바이러스** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
-- **염증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
+- **수면** (운동·생활, 기사 7건) · 많이 다룬 방향: 효능, 먹는 법
 
 ## 최근 24시간 건강 소식
+- LDL-C 저저익선(低低益善), 출혈 고위험 뇌졸중 환자는 신중해야 (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416408
+- [맛보니] 당뇨환자식 맞아?⋯ 풀무원 ‘211 당케어식단’ 건강 식 편견 깬... (viva100.com) https://www.viva100.com/article/20261216500012
+- 연구원서 CEO로…한미약품 최인영 신임 대표 앞에 놓인 과제는 (dailypharm.com) https://www.dailypharm.com/user/news/345881?REFERER=NP
+- WHO가 짚은 韓 건강보험 50년…“치료 넘어 예방 으로, 재정은 더 가치 있... (kukinews.com) https://www.kukinews.com/article/view/kuk202612170064?mtm_campaign=naver
+- ‘바람만 스쳐도 아픈’ 통풍, 연말 과음이 위험한 이유 [kuki 건강] (kukinews.com) https://www.kukinews.com/article/view/kuk202612160187?mtm_campaign=naver
+- 베타카로틴, 커큐민, 루테인의 배신?... 천연 색소도 고혈압 위험 높인... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71575
+- 방사선 온열치료 비급여 목록 삭제 검토...암 특화 요양병원 촉각 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3019236
+- 삼성 갤럭시 워치, 수면 무호흡증 포착에 효과…임상 연구 서 확인 (newsverse.kr) https://www.newsverse.kr/news/articleView.html?idxno=12291
+- 마운자로 열풍 이면의 현실…2년 치료 지속률 10% 불과 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172608&ref=naverpc
+- 운동 습관, 며칠이면 자리 잡을까[근거에 기반한 시대건강 120]? (sidae.com) https://www.sidae.com/article/2026121613091744156
 - 용인은 ‘워킹화’ 문경은 ‘지팡이’… 같은 65세도 노년 건강 14배 차 (seoul.co.kr) https://www.seoul.co.kr/news/society/2026/12/18/20261218010003?wlog_tag3=naver
 - 건강 불안을 파고든 소셜미디어 [.txt] (hani.co.kr) https://www.hani.co.kr/arti/culture/book/1292560.html
 - 호두 먹으면 장 속이 바뀐다?…당뇨 위험도 낮추는 견과류 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR202612180012502bT
@@ -343,36 +361,26 @@
 - “10kg 감량” 류승룡, 7개월간 ‘절대 안 먹은’ 음식 있다… 뭐지? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/17/2026121702768.html
 - EU, 틱톡에 2.8조 원 과징금..."중독적 설계로 건강 해쳐" (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612172356082995
 - “12월 내리는 비, 한국인 말살 시작”…유독 안 낫는 감기의 정체는? (weekly.khan.co.kr) https://weekly.khan.co.kr/article/202612172316011
-- 화이자 ‘팍스로비드’, 12월부터 HK이노엔이 유통…백신 이어 치료제도... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979047
-- 국가과학기술연구회, 대표 연구성과 39건 선정…국민 삶·산업 기여도 조... (cc.newdaily.co.kr) https://cc.newdaily.co.kr/site/data/html/2026/12/17/2026121750404.html
-- [신상출시 편스토랑] 요리 중 다리 운동 하는 자기 관리 퀸 전인화, 많이... (kstar.kbs.co.kr) https://kstar.kbs.co.kr/list_view.html?idx=417075
-- 함안군, 농업정책·통합건강증진사업 '최우수기관' 선정 (kpinews.kr) https://www.kpinews.kr/newsView/1065586517417011
-- 뇌전증 치료제 바꾸려다… 약 중단 12일 만에 숨진 20대 남성 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/17/2026121702451.html
-- 새해엔 꼭 고쳐야지…야식보다 더 끊고 싶은 ‘나쁜 습관’ 1위는 [라이... (nownews.seoul.co.kr) https://nownews.seoul.co.kr/news/newsView.php?id=20261217601015&wlog_tag3=naver
-- 사천시보건소, 당뇨 합병증 검사 확대 질병청장 표창 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261217501144
-- 숲이 암환자 일상복귀 지원...봉화군, 산림치유2.0 제안 (mk.co.kr) https://www.mk.co.kr/article/12237172
-- 가천대, 교육부 학술연구 우수성과 3건 선정…국내 대학 공동 2위 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1029036
-- "당 떨어져서 그런가" 괜히 하는 말 아니네…스트레스와 혈당의 관계 [매... (imaeil.com) https://www.imaeil.com/page/view/2026121408181231690
 
 
 ---
 
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-18 05:08 (한국 시간)
+갱신: 2026-12-18 06:08 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 75건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
-- **이강인** (축구, 기사 62건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
-- **손흥민** (축구, 기사 40건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
+- **이강인** (축구, 기사 65건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
+- **손흥민** (축구, 기사 41건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **안세영** (기타 종목, 기사 22건) · 많이 다룬 방향: 경기 결과
-- **김연경** (배구, 기사 17건) · 많이 다룬 방향: 이적·계약, 대표팀
+- **김연경** (배구, 기사 18건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **KLPGA** (골프, 기사 16건) · 많이 다룬 방향: 경기 결과
 - **페이커** (기타 종목, 기사 16건) · 많이 다룬 방향: 경기 결과
-- **김민재** (축구, 기사 14건) · 많이 다룬 방향: 대표팀, 이적·계약
+- **김민재** (축구, 기사 15건) · 많이 다룬 방향: 대표팀, 이적·계약
 - **V리그** (배구, 기사 13건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **축구 대표팀** (축구, 기사 13건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
 - **쇼트트랙** (기타 종목, 기사 12건) · 많이 다룬 방향: 대표팀
 - **오현규** (축구, 기사 12건) · 많이 다룬 방향: 경기 결과
-- **이정후** (야구, 기사 11건) · 많이 다룬 방향: 경기 결과, 이적·계약
+- **이정후** (야구, 기사 12건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **이현중** (농구, 기사 11건) · 많이 다룬 방향: 대표팀
 - **김하성** (야구, 기사 8건) · 많이 다룬 방향: 경기 결과, 이적·계약
 
@@ -381,14 +389,14 @@
    - 하나금융, ESG 스타트업 11곳에 14억... 하나은행은 K리그와 '스포츠 ESG... https://www.stnsports.co.kr/news/articleView.html?idxno=326775
    - 수원FC 승격 이끈 서재민, 재계약 체결… K리그 1서도 동행 https://www.ggilbo.com/news/articleView.html?idxno=1199349
    - 아시아 무대서 만난 서울… K리그 자존심 건 맞대결 https://www.kado.net/news/articleView.html?idxno=2092375
-2. **이강인** (언론사 26곳)
-   - ‘보석 같은 패스’ 이강인 , 아틀레티코 이적후 첫 멀티 도움 https://www.donga.com/news/Sports/article/all/20261217/135222219/2
-   - '4부리그에 충격 홈런' 이강인 큰일 났다!…ATM 1티어 기자, 공격진 대놓... https://www.xportsnews.com/article/2229994
-   - '아틀레티코 마드리드 떠나고 싶다'… 이강인 동료 쇠를로트, 유벤투스가... https://www.mydaily.co.kr/page/view/2026121718191751749
-3. **축구** (언론사 19곳)
+2. **이강인** (언론사 25곳)
+   - ' 이강인 의 패스 한 방이 혈을 뚫었다!' 1군 무득점 공격수, 데뷔골 터지... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102447
+   - "그리즈만 축구화 닦아줄 선수가 이강인 ? PSG 벤치 자원이었잖아! 냉정... https://www.interfootball.co.kr/news/articleView.html?idxno=700930
+   - ' 이강인 아틀레티코 입단 동기 안 풀린다'…5-0 대승에도 부상 악재 '교... https://www.mydaily.co.kr/page/view/2026121721391490972
+3. **축구** (언론사 18곳)
+   - [오피셜] ‘공식 발표’ 손흥민을 격파한 ‘韓 축구 미래’ 정상빈, 소... https://sports.khan.co.kr/article/202612180606003?pt=nv
    - 일본 축구 역사상 최초! 감독이 영국행 급물살…모리야스, 英 진출 점점... https://www.xportsnews.com/article/2230013
    - 韓 축구 최고의 풀백 악재! '10 경기 출전→선발은 단 한 차례'...험난한... https://www.spotvnews.co.kr/news/articleView.html?idxno=1025633
-   - 韓 축구 초비상! 오현규, ' 손흥민 강력 추천'에도 16호 프리미어리거 등... https://mhnse.com/news/articleView.html?idxno=1740841
 4. **대한항공** (언론사 14곳)
    - '케트진스키 30점' 대한항공, 삼성화재 꺾고 3연승…3위 도약 https://news.sbs.co.kr/news/endPage.do?news_id=N1008898613&plink=ORI&cooper=NAVER
    - 정지석 공백 지운 케트진스키·임재영 합작 47점…대한항공, 삼성화재에... https://www.nocutnews.co.kr/news/6623764?utm_source=naver&utm_medium=article&utm_campaign=20261217224841
@@ -403,7 +411,26 @@
    - 김연경→‘8억’ 여자배구 연봉 1위도 뿔났다! 'FA 기준 변경' 연맹에 작... http://www.osen.co.kr/article/G1112924828
 
 ## 최근 24시간 스포츠 소식
+- [오피셜] ‘공식 발표’ 손흥민을 격파한 ‘韓 축구 미래’ 정상빈, 소... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612180606003?pt=nv
+- 돈줄 막히자 몰래 상금 삭감…LIV 골프 빼닮은 프로농구 亞클럽대항전 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612180603006?pt=nv
+- “서프라이즈! 감독 은 금메달 없잖아요” 대한민국농구협회가 준비한 ‘... () https://m.sports.naver.com/basketball/article/065/0000306379
+- SSG 박성한과 NC 김주원이 양분한 국가대표 유격수 타이틀…새 얼굴인 ... (sports.donga.com) https://sports.donga.com/sports/article/all/20261217/135218809/1
+- 시 예산안 67억 원 감액에도 운영비는 2억 원 증액? 수원FC의 이상한 마... (sports.donga.com) https://sports.donga.com/sports/article/all/20261217/135222114/1
+- '임시' 뗀 모레노, 정식 감독 행보 시동…결과와 내용 모두 증명할 시간 (news1.kr) https://www.news1.kr/sports/soccer/6390622
+- [헐크 이만수의 힘] 나의 영원한 친구 최동원… 마운드와 안방을 넘어,... (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029089
+- [2026년 스포츠 10대뉴스①]월드컵 실패·FIFA 제동에 멈춘 축구협회장 ... (newsis.com) https://www.newsis.com/view/NISX20261217_0003913496
+- 김연경의 작심비판, 이번만큼은 동의할수 없는 이유[초점] (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6945521
+- [게임 리포트] ‘32점 폭격’+‘결승 점퍼’, 그래서 엘런슨은 더 위력... (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065615608252609
+- [오늘의 주요일정]충북(12월18일 금요일) (newsis.com) https://www.newsis.com/view/NISX20261217_0003913918
+- '무쇠소녀단3' 설인아, 올림픽 금메달리스트와 추월 대결..폭발적인 스... (starnewskorea.com) https://www.starnewskorea.com/broadcast-show/2026/12/18/2026121721461738410
+- ' 이강인 의 패스 한 방이 혈을 뚫었다!' 1군 무득점 공격수, 데뷔골 터지... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102447
+- “모든 일정을 같이 하면서 지켜본 모레노 감독은…” 두 달간 축구대표... (goal.com) https://www.goal.com/kr/뉴스/a/blt0730d3922bb4663c
+- '트레이드설' 이정후 결국 SF 떠날까, 유력 행선지 이 팀이라니…"LEE, 어... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121716405690814
+- "그리즈만 축구화 닦아줄 선수가 이강인 ? PSG 벤치 자원이었잖아! 냉정... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700930
+- ' 이강인 아틀레티코 입단 동기 안 풀린다'…5-0 대승에도 부상 악재 '교... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121721391490972
+- 콤파니 끝내 '오피셜' 작심 발언, '韓 국대 핵심' 김민재 도 못 피한 비판... (sportschosun.com) https://www.sportschosun.com/football/2026-12-18/202612180100106470008177
 - 중국 언론 김칫국 마신다 " 안세영 세계 1위 흔들릴 수 있다"…1게임 15점... (osen.co.kr) http://www.osen.co.kr/article/G1112924832
+- 'ML 22승' 투수라고 기대했건만… 한화서 ERA 5.15 찍고 방출 수순! 멕시... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553795011
 - 바이에른 뮌헨 깜짝 놀랄 뉴스!…복면 남성, 훈련장서 분신 협박→경찰... (xportsnews.com) https://www.xportsnews.com/article/2230005
 - [핌in광주] 오드리아나 교체하나…SOOP 김세진 감독 "알아보고 있지만 어... (newspim.com) https://www.newspim.com/news/view/20261217001354
 - [핌in광주] '주전 의존도' 지적에 입 연 GS 이영택 감독 "유독 우리 팀만... (newspim.com) https://www.newspim.com/news/view/20261217001386
@@ -414,31 +441,12 @@
 - 아시아쿼터의 힘… 한국 프로 스포츠 판을 흔들다 (donga.com) https://www.donga.com/news/Society/article/all/20261217/135222374/2
 - ‘보석 같은 패스’ 이강인 , 아틀레티코 이적후 첫 멀티 도움 (donga.com) https://www.donga.com/news/Sports/article/all/20261217/135222219/2
 - 장인·장모도 막았던 AG 귀국 작전…곽빈 "딸, 넌 복덩이야" (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121716400004901?did=NA
-- 일본 축구 역사상 최초! 감독이 영국행 급물살…모리야스, 英 진출 점점... (xportsnews.com) https://www.xportsnews.com/article/2230013
-- 유지나, KLPGA 타이완 모바일 오픈 2R 선두 질주 '우승 정조준' (golfhankook.hankooki.com) https://golfhankook.hankooki.com/news/articleView.html?idxno=20022895
-- 이정후 기록마저 넘었다… 김도영, KBO 역대 6년 차 연봉 재계약 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1199352
-- "정말 섹시하다"던 남성이 돌변했다…188cm 美 미녀 배구 스타 충격 폭로... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025620
-- 李대통령 "페루, 아시아와 남미 잇는 전략적 중심지…조선·항공 협력 확... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121804164533257
-- "군대 안 갑니다!" 후폭풍 스코틀랜드까지 덮치나…'금메달' 양현준·김... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025628
-- 韓 축구 최고의 풀백 악재! '10 경기 출전→선발은 단 한 차례'...험난한... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025633
-- 황희찬 최악의 소식!…분데스 데뷔골 쐈는데→샬케, 1월 공격진 보강 검... (xportsnews.com) https://www.xportsnews.com/article/2230002
-- '우리나라에도 안세영 한 명 만들어 달라'…'AN 올림픽 金메달 스승', 동... (xportsnews.com) https://www.xportsnews.com/article/2229984
-- [오피셜]깜짝 '공식발표', 김민재 시즌 도중 깜짝 아프리카 방문 예고..... (sportschosun.com) https://www.sportschosun.com/football/2026-12-18/202612180100106430008175
-- '바닥 100억·천장 308억' 93년생 홍창기-구자욱 듀오가 세운 기준점…박... (maniareport.com) https://www.maniareport.com/view.php?ud=20261218033223441291b55a0d56_19
-- '4부리그에 충격 홈런' 이강인 큰일 났다!…ATM 1티어 기자, 공격진 대놓... (xportsnews.com) https://www.xportsnews.com/article/2229994
-- 李, 페루 대통령 만나 "K방산 기여 기대…조선·항공 호혜적 협력" (fnnews.com) https://www.fnnews.com/news/202612180313577184
-- [오피셜] 나흘 안에 재계약 ‘깜짝’ 공식발표 나올까… 손흥민 탈락시킨... (goal.com) https://www.goal.com/kr/뉴스/a/bltc7a57882c61d38a3
-- 韓 축구 초비상! 오현규, ' 손흥민 강력 추천'에도 16호 프리미어리거 등... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1740841
-- "생리혈 흘러 나와요! 흰색 반바지 불편" 유럽 女 핸드볼 선수들도 호소... (xportsnews.com) https://www.xportsnews.com/article/2229815
-- '韓 축구 초대형 호재' 오현규 전체 1위 특급 오피셜! 최고의 조커로 재... (sportschosun.com) https://www.sportschosun.com/football/2026-12-18/202612180100106150008163
-- 하나금융, ESG 스타트업 11곳에 14억... 하나은행은 K리그와 '스포츠 ESG... (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326775
-- ‘韓 축구 초대박’ 덴마크 단독보도 떴다, 2009년생 ‘차세대 기성용’... (goal.com) https://www.goal.com/kr/뉴스/a/blt441a97aa786226b7
 
 
 ---
 
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-18 05:08 (한국 시간)
+갱신: 2026-12-18 06:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 배우 박웅, 충격 근황…아내 사별 후 거리 배회 "미안하오" 납골당 오... (기사 1건) https://news.nate.com/view/20261217n36959
 - '완전체' 플라이 투 더 스카이 안산 공연 취소 "기획사의 부득이한 사... (기사 1건) https://news.nate.com/view/20261217n36706
@@ -462,8 +470,12 @@
 - '잠실 얼짱' 과거 들썩 서인영 친동생, 얼굴만 다른 게 아니네 "만 원짜리 ... (기사 1건) https://news.nate.com/view/20261217n20626
 
 ## 최근 연예 기사
-- 4회 만에 최고 7% 시청률 찍더니… 넷플릭스 4위 '수직 상승'한 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMipgFBVV95cUxQT1c2c09USTNGZG1mczhROTN3VEpha2tvc2pXU042U3JlbkJBOEFNREE2TVpmN3hKSUVUb0VwN2FrZ3YyTUgyQ0NtYXcxUi0tS016SlZPY0ZqYjl3UXlEemx1cFAtRWh3LUo4RndEa2lTb1JhY2ZyOTlJX1EtWVN4dnhGdGx2djNJYVZvWnRXQTdkOWNuWWQya0oyUHg3U0xHWGlBWUdR?oc=5
-- 미국은 뷰티, 프랑스에서는 드라마… 피앰아이, AI 소셜데이터로 국가별 K-컬처 관광 해법 찾다 (www.2news.co.kr) https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LWWlEOVV1WEo4ZFlWcGdfS2FLRk9YenVobVNBSklrTFY1OEdPTVZ0X19vQVpMVTNyYVE4Mlgzb1pWSEUtWS1TTUFwUjk5TVJIclV0RDVreEFXR1hMZ1lEcE9QSDBsWFRq?oc=5
+- '우영우' 제작사 에이스토리, 보이그룹 론칭은 부업일까 [엔터코노미] (MTN 머니투데이방송) https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ycnl0YS1zeUYwWGhfeVkxQkRKZlN2TVRfcTZxTjhhZFRURGllMUp4NWVsc1JmS3U5Y0dFeHU5ak9EQ05aRzlOSnpjN2xtcXRtMGF2WldaN1JuMlFZSlBV?oc=5
+- 드디어 오늘 공개…1위 휩쓸더니 '시즌2'로 돌아온 19금 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE95MXUyMEUwTjdXZXhZazBzY0hpRFVaSGhPdkRicXMzWGdXMEZEYUVrdTQ2UTcxSG5LMlBpQTVTWWNOZHAtTk1FVmF1eEFHMkhMd05uQk53?oc=5
+- SBS 이 갈았네…첫방 하기도 전에 벌써 난리 난 ‘한국 드라마’ (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmTzRJaDZNZUFmSGxzWXVkRlBrQTl4b3hELU9TaEtiMXBmZzdPVFlZaGpURmZDLUJFNHBNRmxhR3pRWjJMMzhQTm1UdF9vWUU5QzgtWi1B?oc=5
+- 배진영, 29일 첫 싱글 ‘26’으로 컴백 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uMXpsR0pxSW0wNUpObHhucmF2VkFXMHp3QjhNcFdBUUhOWFAzQjFibUx3QklYYWhfbEZLd2Zhdkd4bzNmbURaUzl1MG9XOTFSWk5EUnZfUmFZbmpCNnc?oc=5
+- 4회 만에 최고 7% 시청률 찍더니… 넷플릭스 4위 '수직 상승'한 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3bThhb29oM25oTDE2LVNZczBMUzd1aURjSXdaNzBRUjRqY2s5VThSa3BXSnQ4cE5wUTBqWVYza2NmNGQ2dmJ5VWVETUUzMFBHNjFMQk9n?oc=5
+- 미국은 뷰티, 프랑스에서는 드라마… 피앰아이, AI 소셜데이터로 국가별 K-컬처 관광 해법 찾다 (https://www.2news.co.kr/) https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LWWlEOVV1WEo4ZFlWcGdfS2FLRk9YenVobVNBSklrTFY1OEdPTVZ0X19vQVpMVTNyYVE4Mlgzb1pWSEUtWS1TTUFwUjk5TVJIclV0RDVreEFXR1hMZ1lEcE9QSDBsWFRq?oc=5
 - 청불인데 터졌다… 첫방 하기도 전에 1위, 뚜껑 열자 또 1위 휩쓴 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBITzBkcjJybnBBQmhXMjRydEVzdThtVDlQTmFYekNQN2E5Ml9na251SXMtN3FQQ19LZUhPVHo2XzhqN2xXekZ5UzJfNS1KZFc3dUZoSG13?oc=5
 - SBS '비서진', 장한나 예술의전당 사장 출연, 이서진·김광규 첫 비연예인 수발 도전 (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE5ySWZsVVJqbjBRYmhnaFZxX2VUVHUybkh5Z1NSTnJBTDVnSlFyZi1nSkxHY0RwMXdIQXVsN0Y1STlqb2VzdHdXX0tMNjFfNnczY0ZEajZTRFJGel80QndZQ1llZEJRMFlEM2gtbXdR?oc=5
 - 고윤정, 레드 재킷 매치한 세련된 미모 공개 (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTE9lNG1rejI0TFRyZm1PZ1pUWDk0enVnbXJybFU0QXctQ2RjaXJCUkJvYW4tTThTZ3AyaEhvc19IZmh2SUE5OHhWXzFFYl9zNzhnc0gzaHJuT0ZJU1FCbE5kOHZVOXo4WThTTEF2WGplazNycGM?oc=5
@@ -474,7 +486,6 @@
 - [연예] 진영, 새 드라마 '을앗차차' 캐스팅 [공식] : 네이버 블로그 (Howl.Link) https://news.google.com/rss/articles/CBMiO0FVX3lxTE5OMzM4UzAzZ0ljcVB0WkZnemUyWldFam54Q0hQejc4WHZoR1AxSHRVVEFjWGhZLUdTWTBZ?oc=5
 - 김우석·강나언, 공개 열애 2년 만에 결별..."좋은 동료로" (아시아뉴스통신) https://news.google.com/rss/articles/CBMiXEFVX3lxTE50S2s0N2hjU01GNXJVeHFKN1FNTkxXVE5PbHhweVpXOTJEc0Y4UmQ5czgzUjdWOHBVVnYxVFExb1JNenVqMk1YcjVVVVdEaDRoTFFDcTFRakxYZDl5?oc=5
 - ‘레이 건’부터 ‘크리스마스에 기적을 만날 확률’까지…넷플릭스 연말 영화·예능 8선 (와우투데이) https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxSkZjR2ZwNXFCZHNPNFl2cjlnZmZIRVJpdEt2WC0wYWJOam01TEtjdXhob3AtNE5BODlpUm5PQjdEdkNGdElyZU0wMHN6cmZBS3psSWxR?oc=5
-- 넷플릭스 드라마 〈에덴의 동쪽〉 (브런치) https://news.google.com/rss/articles/CBMiSEFVX3lxTFBjNU1oV1RxTEVKbEdzcERVd3Brakt5UVl0eTVvZjZRb3FZU0V0N1Q3eENCUlFLd0s4aUh0MUY1WnFTS3pFdVY5dQ?oc=5
 - 리치, 트로트 신인으로 도전...'평행선' 선곡해 화려한 댄스 퍼포먼스 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2VVZWY3VyUjZGZW4xcGx4NnI4amhOSldVY29pemREVGVCRWFHRml6akQ2R2MwaTZsam9DSzd4bXlUSHF3dmpIN09Qc2lLUkxYN2xpUk5WS3cxMDNDSXlZaGJrTl9MUQ?oc=5
 - 하이브·민희진, 255억의 불협화음…‘지분 제안’ 공방 (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE03UDdrZ3RQbGZ4TkJRZDhTNTZMdllkV2tiUHVMUmhXaXY3X2YtYm5HRDZwcmFuZ3ktZm1aUU1FeHlFeEJxYUhsTGpTY3oxckF3cURMLUtWRUcxaVB5SjRNbTQxcFNmLWFrWlE?oc=5
 - 박성훈 '드라마부문 최고인기상 수상' [포토] (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE13eFVFbEdaMDE1TXRZc3FqT04ycXdpZnFPM1FleXVEamR1d2ZnWDlxcDdpU0x6RlM1d0RXb0plRzBOSndENXJscU16cG9rdDBpQlFiSkJOYXFDY0Uwazd4QmpJWDY?oc=5
@@ -489,6 +500,3 @@
 - '47세' 장윤정, 갱년기 고백…"내 감정 기복에 어지러워" (스포탈코리아) https://news.google.com/rss/articles/CBMiggFBVV95cUxOZlJBUnRsN0tEWjBYZHp1WmxheFZURi1ycE9CLUQzVTJVYnpqY3VhMGd3S3ZHcGoyQlIteVgxUWpRQ2MzekZ1UHhpekR5M25ReVpHWVFtMjZEV2tZaThhT1Q2X2RMSjJKclRsZVBXZmxJQVJGdHg4SXJtQk5tX2VqWWZB?oc=5
 - 드라마 이어 영화까지…KT스튜디오지니, AI 제작 영역 넓힌다 (팝콘뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE1oOFgwRVNSd2dTWTdONWxFRi1vUE9GVVBnWDVIdGk4SnA4TWNwZlBfUWRJLXNkdHVlTUY4ZEE4ZWU4OTBfRDJ1a0ZPcW5PVk5HTWU4R2Q2c1BGR2dYQmZJUTRUbXhVcmRHWWUzUnIzZ9IBckFVX3lxTE1MWVl1NGFjR1FzVkVnRXlYWE1OVGxPekFqalRlRzgzQTBrX2lmdVlpV3dJdnZkZU8yY18xRTBDaE8yZE5UY0pQbFRybmI1WHVrb3ZEX2NWUlpQRmEzM2g0X3NBNUMyRFJIRGozWVhCY1BjUQ?oc=5
 - ‘신의 구슬’ 안보현, 황제와 맺은 약조를 털어놨다…이성민에게 지휘권 넘기나 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsT1E1Z3o2cDh6ZUpXOGFtRjRNUmFmVnpaOFc0T0VGVW5wOVlvVm5fLVFvNW5UZW9rUS0xbjZ1cTB4Rmt3T21tems3eEtOeWo5M2tBRHpB?oc=5
-- “평생을 함께할 사람과 새 출발”…키움 추재현, 6년 열애 끝 결혼하는 이유 (www.diarypoint.com) https://news.google.com/rss/articles/CBMia0FVX3lxTE1mTGlzUXlFakNRTkwwdlFvSGpFcW1PTGRqSUh0OGlwTnk5b3RVZlFLUE0zR1lQTXRxUzQ4dW84MDhkOF9SMFBVMm9wQUx0VGNuWURTcE1BWlB6S3BHNGpPUWY0Z3h3T29JaGdF?oc=5
-- 솔비, 20년 소신 깨고 이규한과 결혼 결심…“다이아몬드 원석” (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE1WT1VYSFZJcU15YTgwaDlNN2Z0MC1WV0puWVVSeHAyZHdwNV9sZHM4Tnh2Y3FGeVRLR254RTZ4cFNzNWpFeXZHeTRoRzJPOC12eEhFMjhoVERaSkVHM0o4UllIWGVQRGtMTlJleg?oc=5
-- 봉화군, 농어촌 기본소득 찾아가는 설명회 운영 (국제i저널) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uVWtGbEhOM1JEanEzcmxFUVlFS1BCZkY3c2xzbmRuSzBoVUVjaDNSYTFHM0JlOGxZbzVNUWp0ZF9xaFpSV2MydElZc0JnNi1XOFRkdHRfWDk1S2ZPWWdBMDg1Sng4dnc?oc=5

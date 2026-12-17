@@ -1,21 +1,21 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-18 05:08 (한국 시간)
+갱신: 2026-12-18 06:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 268건) · 많이 다룬 방향: 추천, 주의
-- **난방** (계절 살림, 기사 102건) · 많이 다룬 방향: 주의, 절약, 추천
+- **김장** (계절 살림, 기사 267건) · 많이 다룬 방향: 추천, 주의
+- **난방** (계절 살림, 기사 106건) · 많이 다룬 방향: 절약, 주의, 추천
 - **전기요금** (생활비·절약, 기사 35건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 16건)
 - **동파** (계절 살림, 기사 11건)
 - **생활용품** (주방·생활용품, 기사 9건)
 - **인테리어** (인테리어·가구, 기사 6건)
 - **절약** (생활비·절약, 기사 6건) · 많이 다룬 방향: 절약
+- **할인** (생활비·절약, 기사 6건) · 많이 다룬 방향: 절약
 - **곰팡이** (청소·세탁, 기사 5건)
 - **생활비** (생활비·절약, 기사 5건)
 - **세제** (청소·세탁, 기사 5건) · 많이 다룬 방향: 방법
 - **가습기** (계절 살림, 기사 4건) · 많이 다룬 방향: 방법
 - **식탁** (인테리어·가구, 기사 4건)
 - **정리** (정리·수납, 기사 4건) · 많이 다룬 방향: 추천, 방법
-- **할인** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **여행상품** (여가·생활편의) 클릭 ▲1171% · 블로그 후기 4844908
@@ -33,6 +33,15 @@
 - 할인행사: 블프(~2026-12-24), 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- “따뜻한 겨울 돕는 히트펌프…화석연료 대체 난방 효자 기대”[쿠키인터... (kukinews.com) https://www.kukinews.com/article/view/kuk202612180002?mtm_campaign=naver
+- 아버님 댁에 ‘히트펌프’ 놔드리세요…도시가스 없어도 난방비 걱정 ‘... (kukinews.com) https://www.kukinews.com/article/view/kuk202612180003?mtm_campaign=naver
+- [비즈톡톡] 대용량·균일가·재고 할인… 불황에 몸집 키우는 ‘가성비... (biz.chosun.com) https://biz.chosun.com/distribution/channel/2026/12/18/NH6RYNWSQVHWRLIXMYMW3EJFVU/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- [뉴스워커_롯데하이마트] 히터 12만원대·전기담요 4만원대…겨울 난방 ... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=520393
+- 롯데하이마트, 겨울철 집 안 보온 수요 공략... 난방 가전 넘어 중문·욕실... (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=144583
+- 롯데하이마트, 난방 가전부터 중문·욕실 환풍기까지 겨울맞이 할인 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121722072991901
+- 롯데하이마트 난방 가전·중문 겨울 아이템 특가전 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3087484
+- 아파트 택배·주차 '로봇'이 척척…주거 생활 어떻게 바뀔까 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=307446
+- 침구 제때 안 빨면 집먼지진드기 득실?…베개 속까지 세탁 해야 하는 이... (segye.com) https://www.segye.com/newsView/20261201518024?OutUrl=naver
 - 전남광주 목포농협, ‘사랑의 김장 김치’로 온정 나눠 (nongmin.com) https://www.nongmin.com/article/20261216500553
 - [기획] 홍성군, 9732억 살림살이 뜯어보니…'복지·농업·환경'에 절반 ... (greened.kr) https://www.greened.kr/news/articleView.html?idxno=357876
 - "강아지 방석·이불 빨래, 이렇게 하세요"…세제 선택부터 세탁 주기까... (ajunews.com) https://www.ajunews.com/view/20261217172247301
@@ -44,12 +53,3 @@
 - 한화솔루션 울산공장, 3200만원 상당 김장 전달 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075557
 - [생활법률]구축 아파트 매매계약서 작성 시 주의사항 (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=932349
 - 신랑수업2 김요한♥오연희 커플 김장 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612160167
-- 겨울 녹이는 따뜻한 나눔…한수원, 연탄 5만장· 난방 유 1만 리터 지원 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3785776
-- 한국가스공사 부산경남지역본부, 이웃돕기 김장 김치 1300㎏ 전달 (gimhaenews.co.kr) http://www.gimhaenews.co.kr/news/articleView.html?idxno=54651
-- 양승조 사장·신임 부서장, 김장 2000㎏ 나눔…취약계층 800여 가구 전달 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3785758
-- 커피 액세서리부터 크리스마스 굿즈...연말 '홈파티' 아이템 주목 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=790664
-- “담요는 왜 한 장씩 말아 넣을까?” 세탁 기 균형 때문 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=424382
-- 노조 저항에 지역별 요금 제 공급약관 개정 의결 못하고 한전 이사회 해... (e-platform.net) http://www.e-platform.net/news/articleView.html?idxno=108033
-- 두산건설, 위브 골프단과 '사랑의 김장 나눔' 행사 (inews24.com) http://www.inews24.com/view/2038758
-- 기후부 밀어붙인 지역별 전기요금 …한전 이사회서 처리 무산 (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376242
-- [위키 꿀팁 ] 겨울 냉장고 온도 변화 줄이는 정리법, '문칸'에 식품 두는 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184225

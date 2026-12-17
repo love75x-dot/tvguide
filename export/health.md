@@ -1,8 +1,8 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-17 08:10 (한국 시간)
+갱신: 2026-12-17 09:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **고혈압** (질환·증상, 기사 40건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
-- **독감** (질환·증상, 기사 39건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **독감** (질환·증상, 기사 40건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈당** (질환·증상, 기사 39건) · 많이 다룬 방향: 부작용, 효능, 먹는 법, 에 좋은
 - **유방암** (질환·증상, 기사 20건) · 많이 다룬 방향: 부작용, 에 좋은
 - **감기** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 에 좋은
@@ -18,33 +18,33 @@
 - **노로바이러스** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- [칼럼] 신생아선별검사로도 놓칠 수 있는 희귀 질환 '호모시스틴뇨증' (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60430
+- 겨울철 우울감 날리고 활력 충전…기분 전환에 좋은 식품은? (kormedi.com) https://kormedi.com/?p=2926198
+- 옥천군보건소, 심뇌혈관질환 예방 관리 3년 연속 우수기관…충북도지사... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3784608
+- 괴산군보건소, 심뇌혈관질환 예방 관리 우수 선정…충북도지사상 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3784650
+- ADHD 치료제 품귀에 복용량 줄이거나 건너뛰나…하수 분석 결과 사용량... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632101
+- 경희대 연구 팀 “고령친화식단, 노인 삶의 질·질보정 기대수명 개선에... (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612160192
+- NS홈쇼핑, 건강기능식품 의 책임 있는 방송 판매문화 조성에 앞장선다 (newsmap.co.kr) https://www.newsmap.co.kr/news/articleView.html?idxno=6955
+- 음성군, 심뇌혈관질환 예방 관리 사업 최우수…9년 연속 기관상 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3784384
+- [유통갤러리] 남양유업 경주∙천안공장…농림축산식품부 장관상 수상 外 (theviewers.co.kr) https://theviewers.co.kr/View.aspx?No=4362348
+- 코트 안팎에서 즐기는 농구… 운동 그 이상의 매력 (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81284
+- 충주시, 독감 입원환자 7년 만에 최다…전 시민 무료접종 당부 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3784248
+- 소니메디, ‘엠브리오니즘 iPS 오리진’ 개발...세포 노화 연구 착안 (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=2026121514420116619aeda69934_23
+- "우리나라는 고혈압 치료제의 갈라파고스, 난치성 고혈압 환자 40만명 사... (doctorstimes.com) http://www.doctorstimes.com/news/articleView.html?idxno=241607
+- 식품업계, 음료형 ‘마시는 식이섬유’ 라인업 확대...MAC 성분 제품도 ... (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=2026121613031153349aeda69934_12
+- 과일 적게 먹고 소금 많이 먹는 식습관…전 세계 연간 734만명 사망과 연... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632091
+- 식품업계, ‘파이버맥싱’ 트렌드 주목…식이섬유 제품 다변화 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=20261217084744393446a9e4dd7f_30
+- 부모가 겪은 트라우마, 자녀의 염증 수치까지 높일 수 있다 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632087
+- 오픈AI 재단, 결핵 백신 개발·신생아 사망 예방 에 2억 달러 지원 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632084
+- 건강관리 앱 시장 지각변동…대형 플랫폼 주춤 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612170018
+- 코스맥스그룹, 연구소ㆍ해외 법인 힘 싣는다… 2027년 정기 임원 인사 (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612170834572820692
+- NS홈쇼핑, 건강기능식품 표시·광고 실무교육 실시 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=515050
+- 제논 우울증 신약 후보, 투약 1주부터 증상 개선…이상반응으로 5명 중... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632078
+- 삼성패션연구소가 짚은 2026년 패션 키워드는 '연금술사'...산업 지형 바... (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=144462
+- [밥이 약이 되는 사회] ④경로당에서 함께 먹는 밥이 건강 을 살핍니다 (eroun.net) https://www.eroun.net/news/articleView.html?idxno=99327
+- [명의가 사는 법]위암 로봇 수술의 대가 연세대 세브란스병원 위장관외... (ikunkang.com) https://www.ikunkang.com/news/articleView.html?idxno=51885
+- 폐경 후 여성, 신체활동 많은 그룹서 깊은 수면 비율 약 4%p 높아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632071
 - 서울시의회, 1월 19일 '당뇨병 학생 시험제도 개선·학교 안전망' 토론회 (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158392
 - “사무실에서 꺼억, 뿡”⋯시도 때도 없는 생리현상, 건강에 무슨 문제... (kormedi.com) https://kormedi.com/?p=2926037
 - "비만치료제 효과 , 체중계 숫자보다 '내장지방' 감소에 주목해야" (jhealthmedia.joins.com) https://jhealthmedia.joins.com/news/articleView.html?idxno=34290
 - “힘 주다가 혈압 상승” 변비 있을 때, 심장도 살펴야 할 이유 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/16/2026121602010.html
-- "자주 먹었는데"…심장 기능 떨어트리는 '이 음식' (newsis.com) https://www.newsis.com/view/NISX20261216_0003912023
-- NS홈쇼핑, 건강기능식품 표시·광고 실무교육 진행 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=213228
-- 통풍약 콜히친, 복잡 관상동맥 환자 심혈관 예방 검증…삼성서울병원 6... (medicopharma.co.kr) https://www.medicopharma.co.kr/news/articleView.html?idxno=70986
-- 과장·오인 표현 차단해 신뢰 높인다…NS홈쇼핑, 건강기능식품 방송 실... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=97909
-- 남해군, 지역 맞춤형 건강증진사업 성과 인정…정부·기관 표창 3건 수상 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187775
-- 보성군, 제암산 조망 갖춘 야외 족욕장 사계절 운영 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187732
-- [닫힌 문 뒤의 사투]④"환자가 치료받을 권리…정신 건강 복지법 다시 손... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121408050084912
-- 대웅제약, JAK3 저해 물질 美 특허…자가면역 신약 개발 선택지 확대 (medicopharma.co.kr) https://www.medicopharma.co.kr/news/articleView.html?idxno=70983
-- "34세에 급성 뇌출혈"…박규리, 외사시 증세 후유증 고백 ('기분 좋은 날... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1738909
-- 대구경북혈액 김기헌 공급팀장 "겨울철 혈액 수급 비상… 건강한 헌혈 ... (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4124034
-- [바디프랜드 신성장②] 일상 건강 관리 영역 넓힌다… 임상·의료기기 개... (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=733454
-- 운동 따로 안했는데 근력 좋아졌다…'이것' 매일 10g씩 먹었더니 [매일... (imaeil.com) https://www.imaeil.com/page/view/2026121408173903177
-- “생선 많이 먹는 사람, 우울증 위험 17% 낮아” (voakorea.com) https://www.voakorea.com/a/8236842.html
-- "검체검사 위수탁 수가인하 정책, 고혈압 관리 악영향" (dailymedi.com) https://dailymedi.com/news/news_view.php?wr_id=943764
-- "검체검사 위수탁 수가인하, 고혈압 관리 악영향" (dailymedi.com) https://dailymedi.com/news/news_view.php?wr_id=943764
-- 순천 신청사 문화스테이션에 '원도심 건강 거점' 문 연다, 21일 시범운영... (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=246293
-- 저항성 고 혈압 최대 97만명…"20년 전 급여기준 바꿔야" (docdocdoc.co.kr) https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045520
-- 제천시보건소, 충북 심뇌혈관 질환 예방 관리사업 특별상 수상…지역 건강... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3784422
-- 비만치료제 열풍 속 다시 부상하는 항암제…2027년 신약개발 키워드는 (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336747
-- 증류주·맥주 과음땐 급성 콩팥 손상 위험... 와인은? (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81154
-- "주사제를 먹는 약으로"…펙서스의 제제기술 승부수 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424347
-- 고혈압은 중증인데 제도는 '경증'…난치성 환자의 사각지대 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424345
-- 건강 관리 열풍에 차 마시는 2030…겨울에도 아이스티 '불티' (yna.co.kr) https://www.yna.co.kr/view/AKR20261216187400030?input=1195m
-- “피 눈물 흘려”…건강했던 18세, ‘이 병’ 발병 38시간 만에 숨져, 무... (kormedi.com) https://kormedi.com/?p=2925374
-- [Why] 정부가 항암 특허 낸 검정콩… 대상은 건기식 접고 풀무원은 나또... (biz.chosun.com) https://biz.chosun.com/distribution/food/2026/12/17/XPP3SXTFPRD4FA7PG3VEGO5IS4/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 월 1회 비만약ㆍ유전자편집ㆍ맞춤 항암제…내년 임상 '핫 이슈' (medisobizanews.com) http://www.medisobizanews.com/news/articleView.html?idxno=145632

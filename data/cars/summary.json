@@ -1,29 +1,39 @@
 {
- "updated": "2026-12-17T08:10:50.305593+09:00",
+ "updated": "2026-12-17T09:08:28.153684+09:00",
  "hot": [
   {
    "name": "싼타페",
-   "count": 33,
+   "count": 34,
    "prev": 2,
-   "rise": -53,
+   "rise": 31,
    "moto": false,
    "why": [
     "출시"
    ]
   },
   {
-   "name": "A6",
+   "name": "셀토스",
+   "count": 14,
+   "prev": 2,
+   "rise": -27,
+   "moto": false,
+   "why": [
+    "출시"
+   ]
+  },
+  {
+   "name": "아이오닉 3",
    "count": 6,
    "prev": 0,
-   "rise": -25,
+   "rise": 0,
    "moto": false,
    "why": []
   },
   {
-   "name": "셀토스",
-   "count": 4,
-   "prev": 2,
-   "rise": -27,
+   "name": "A6",
+   "count": 6,
+   "prev": 0,
+   "rise": -25,
    "moto": false,
    "why": []
   },
@@ -47,6 +57,26 @@
    "why": []
   },
   {
+   "name": "G80",
+   "count": 2,
+   "prev": 0,
+   "rise": 0,
+   "moto": false,
+   "why": [
+    "출시"
+   ]
+  },
+  {
+   "name": "모델 3",
+   "count": 2,
+   "prev": 2,
+   "rise": -8,
+   "moto": false,
+   "why": [
+    "중고차 시세"
+   ]
+  },
+  {
    "name": "GV90",
    "count": 2,
    "prev": 3,
@@ -63,30 +93,6 @@
    "why": [
     "판매 1위"
    ]
-  },
-  {
-   "name": "GV80",
-   "count": 2,
-   "prev": 0,
-   "rise": -36,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "CBR",
-   "count": 2,
-   "prev": 0,
-   "rise": null,
-   "moto": true,
-   "why": []
-  },
-  {
-   "name": "스포티지",
-   "count": 2,
-   "prev": 0,
-   "rise": -31,
-   "moto": false,
-   "why": []
   }
  ],
  "calendar": [
@@ -96,6 +102,22 @@
    "date": "2026-12-16",
    "title": "[신아일보 tv] 현대 차 '싼타페' 페이스 리프트 출시",
    "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095953",
+   "moto": false
+  },
+  {
+   "name": "셀토스",
+   "status": "out",
+   "date": "2026-12-17",
+   "title": "기아 셀토스, 인도 올해의 차 선정… 출시 후 12만5000대 판매",
+   "link": "https://www.press9.kr/news/articleView.html?idxno=90340",
+   "moto": false
+  },
+  {
+   "name": "G80",
+   "status": "out",
+   "date": "2026-12-17",
+   "title": "제네시스, 'G80 하이브리드' 출시",
+   "link": "https://www.yna.co.kr/view/PYH20261217020600013?input=1196m",
    "moto": false
   }
  ]

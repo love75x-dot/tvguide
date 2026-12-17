@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:10:50.305593+09:00",
+ "updated": "2026-12-17T09:08:28.153684+09:00",
  "topics": [
   {
    "name": "고혈압",
@@ -12,6 +12,12 @@
     "효능"
    ],
    "items": [
+    {
+     "title": "\"우리나라는 고혈압 치료제의 갈라파고스, 난치성 고혈압 환자 40만명 사...",
+     "link": "http://www.doctorstimes.com/news/articleView.html?idxno=241607",
+     "t": "2026-12-17T08:56:00+09:00",
+     "by": "doctorstimes.com"
+    },
     {
      "title": "\"검체검사 위수탁 수가인하 정책, 고혈압 관리 악영향\"",
      "link": "https://dailymedi.com/news/news_view.php?wr_id=943764",
@@ -35,25 +41,25 @@
      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416486",
      "t": "2026-12-17T05:58:00+09:00",
      "by": "monews.co.kr"
-    },
-    {
-     "title": "난치성 고혈압 환자 40만명 추산...고혈압학회, 신규 치료제 급여 요구",
-     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019090",
-     "t": "2026-12-16T17:24:00+09:00",
-     "by": "bosa.co.kr"
     }
    ]
   },
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 39,
+   "count": 40,
    "angles": [
     "에 좋은",
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "충주시, 독감 입원환자 7년 만에 최다…전 시민 무료접종 당부",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784248",
+     "t": "2026-12-17T08:58:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "성남시, 독감 예방접종 권고 및 ㈜모백스 나눔명문기업 가입식 개최",
      "link": "https://www.cstimes.com/news/articleView.html?idxno=732292",
@@ -77,12 +83,6 @@
      "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564848",
      "t": "2026-12-16T19:55:00+09:00",
      "by": "ichannela.com"
-    },
-    {
-     "title": "[사설]심상찮은 독감 확산세…예방접종 더 미뤄선 안 된다",
-     "link": "https://www.gnnews.co.kr/news/articleView.html?idxno=651722",
-     "t": "2026-12-16T19:18:00+09:00",
-     "by": "gnnews.co.kr"
     }
    ]
   },
@@ -623,6 +623,46 @@
    ]
   },
   {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "부모가 겪은 트라우마, 자녀의 염증 수치까지 높일 수 있다",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632087",
+     "t": "2026-12-17T08:52:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "“몸에 염증 퍼질라”… 암 위험도 높인다는 ‘소스류’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121602090.html",
+     "t": "2026-12-17T03:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "만성 염증은 왜 심장병을 질투할까?",
+     "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63778",
+     "t": "2026-12-16T14:02:00+09:00",
+     "by": "the-pr.co.kr"
+    },
+    {
+     "title": "라임병균은 어떻게 면역 방어를 피할까…염증 치료의 단서도 찾는다",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631600",
+     "t": "2026-12-15T16:38:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "\"눈 속 염증에 실명까지?\"…주의해야 할 '이 질환 '",
+     "link": "https://www.newsis.com/view/NISX20261215_0003909299",
+     "t": "2026-12-15T11:09:00+09:00",
+     "by": "newsis.com"
+    }
+   ]
+  },
+  {
    "name": "유산균",
    "kind": "영양제",
    "count": 7,
@@ -702,46 +742,6 @@
    ]
   },
   {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "“몸에 염증 퍼질라”… 암 위험도 높인다는 ‘소스류’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121602090.html",
-     "t": "2026-12-17T03:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "만성 염증은 왜 심장병을 질투할까?",
-     "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63778",
-     "t": "2026-12-16T14:02:00+09:00",
-     "by": "the-pr.co.kr"
-    },
-    {
-     "title": "라임병균은 어떻게 면역 방어를 피할까…염증 치료의 단서도 찾는다",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631600",
-     "t": "2026-12-15T16:38:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "\"눈 속 염증에 실명까지?\"…주의해야 할 '이 질환 '",
-     "link": "https://www.newsis.com/view/NISX20261215_0003909299",
-     "t": "2026-12-15T11:09:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "임플란트 재수술, 인공치근 재식립 전 골 소실·염증 원인부터 살펴야",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142240",
-     "t": "2026-12-14T16:06:00+09:00",
-     "by": "e-science.co.kr"
-    }
-   ]
-  },
-  {
    "name": "신약",
    "kind": "기타",
    "count": 5,
@@ -778,6 +778,74 @@
      "link": "https://biz.chosun.com/science-chosun/bio/2026/12/16/LZ3S3VKHWBGGZCS6LLXJ6XTD2Q/?utm_source=naver&utm_medium=original&utm_campaign=biz",
      "t": "2026-12-16T09:38:00+09:00",
      "by": "biz.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 4,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "폐경 후 여성, 신체활동 많은 그룹서 깊은 수면 비율 약 4%p 높아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632071",
+     "t": "2026-12-17T08:14:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "“조용히 살찌우고 있었다”… 내과 의사 경고한 ‘수면 습관’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601905.html",
+     "t": "2026-12-17T02:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "하루 1만 보 걷지만 수면 점수는 평균 이하…가민 스마트워치로 본 한국",
+     "link": "https://www.donga.com/news/Health/article/all/20261216/135210011/2",
+     "t": "2026-12-16T11:45:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "수면 주기 늦어진 청년, 잠들고 깨는 시각도 더 불규칙",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631742",
+     "t": "2026-12-15T18:28:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "우울증",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "제논 우울증 신약 후보, 투약 1주부터 증상 개선…이상반응으로 5명 중...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632078",
+     "t": "2026-12-17T08:36:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "“생선 많이 먹는 사람, 우울증 위험 17% 낮아”",
+     "link": "https://www.voakorea.com/a/8236842.html",
+     "t": "2026-12-17T06:55:00+09:00",
+     "by": "voakorea.com"
+    },
+    {
+     "title": "우울증·불면증 유전적 소인 높을수록 코로나19 때 보고한 증상 더 많아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632012",
+     "t": "2026-12-16T17:30:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "고령층 앱·우울증 인식 연구 , 엔자임학술상 수상",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424031",
+     "t": "2026-12-14T09:22:00+09:00",
+     "by": "medipana.com"
     }
    ]
   },
@@ -875,6 +943,34 @@
      "link": "https://www.chosun.com/international/international_general/2026/12/14/KC65NV4JDVHR5PHVKGSEGMB5XU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
      "t": "2026-12-14T14:27:00+09:00",
      "by": "chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "결핵",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "오픈AI 재단, 결핵 백신 개발·신생아 사망 예방 에 2억 달러 지원",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632084",
+     "t": "2026-12-17T08:50:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "오픈AI 재단, 결핵·신생아 사망 연구에 2억 달러 지원",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=852392",
+     "t": "2026-12-17T00:56:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "포천시보건소, 겨울철 결핵 예방 위해 정기검진과 생활수칙 실천 당부",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2031263",
+     "t": "2026-12-15T14:10:00+09:00",
+     "by": "m-i.kr"
     }
    ]
   },
@@ -993,63 +1089,7 @@
    ]
   },
   {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 3,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "“조용히 살찌우고 있었다”… 내과 의사 경고한 ‘수면 습관’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601905.html",
-     "t": "2026-12-17T02:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "하루 1만 보 걷지만 수면 점수는 평균 이하…가민 스마트워치로 본 한국",
-     "link": "https://www.donga.com/news/Health/article/all/20261216/135210011/2",
-     "t": "2026-12-16T11:45:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "수면 주기 늦어진 청년, 잠들고 깨는 시각도 더 불규칙",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631742",
-     "t": "2026-12-15T18:28:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "우울증",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "“생선 많이 먹는 사람, 우울증 위험 17% 낮아”",
-     "link": "https://www.voakorea.com/a/8236842.html",
-     "t": "2026-12-17T06:55:00+09:00",
-     "by": "voakorea.com"
-    },
-    {
-     "title": "우울증·불면증 유전적 소인 높을수록 코로나19 때 보고한 증상 더 많아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632012",
-     "t": "2026-12-16T17:30:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "고령층 앱·우울증 인식 연구 , 엔자임학술상 수상",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424031",
-     "t": "2026-12-14T09:22:00+09:00",
-     "by": "medipana.com"
-    }
-   ]
-  },
-  {
-   "name": "피로",
+   "name": "위암",
    "kind": "질환·증상",
    "count": 3,
    "angles": [
@@ -1057,44 +1097,22 @@
    ],
    "items": [
     {
-     "title": "겨울철 만성 피로, 간·기초 영양이 열쇠",
-     "link": "https://www.koreatimes.com/article/11635324?utm_source=naver",
-     "t": "2026-12-15T17:00:00+09:00",
-     "by": "koreatimes.com"
+     "title": "[명의가 사는 법]위암 로봇 수술의 대가 연세대 세브란스병원 위장관외...",
+     "link": "https://www.ikunkang.com/news/articleView.html?idxno=51885",
+     "t": "2026-12-17T08:16:00+09:00",
+     "by": "ikunkang.com"
     },
     {
-     "title": "피로 쌓일 때마다 찾아오는 '입술 물집'…초기 항바이러스제 치료가 관...",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=306450",
-     "t": "2026-12-15T10:26:00+09:00",
-     "by": "widedaily.com"
+     "title": "위암 일으키는 헬리코박터균, 면역항암제 치료 효과도 낮춘다",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424097",
+     "t": "2026-12-14T17:14:00+09:00",
+     "by": "medipana.com"
     },
     {
-     "title": "“혈당지수 낮고, 피로 해소 효과” 이미숙이 ‘겨울에 꼭 먹는다’는 ...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402140.html",
-     "t": "2026-12-14T18:31:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "결핵",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "오픈AI 재단, 결핵·신생아 사망 연구에 2억 달러 지원",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=852392",
-     "t": "2026-12-17T00:56:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "포천시보건소, 겨울철 결핵 예방 위해 정기검진과 생활수칙 실천 당부",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2031263",
-     "t": "2026-12-15T14:10:00+09:00",
-     "by": "m-i.kr"
+     "title": "위암 일으키는 헬리코박터균, 면역항암제 효과도 낮춘다",
+     "link": "http://www.doctorstimes.com/news/articleView.html?idxno=241559",
+     "t": "2026-12-14T10:38:00+09:00",
+     "by": "doctorstimes.com"
     }
    ]
   }

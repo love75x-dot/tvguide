@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-17 08:10 (한국 시간)
+갱신: 2026-12-17 09:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **이강인** (축구, 기사 91건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
-- **K리그** (축구, 기사 73건) · 많이 다룬 방향: 대표팀, 이적·계약, 부상, 경기 결과
-- **안세영** (기타 종목, 기사 60건) · 많이 다룬 방향: 경기 결과, 대표팀
-- **손흥민** (축구, 기사 59건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **이강인** (축구, 기사 106건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
+- **K리그** (축구, 기사 77건) · 많이 다룬 방향: 대표팀, 이적·계약, 부상, 경기 결과
+- **손흥민** (축구, 기사 61건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **안세영** (기타 종목, 기사 61건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **김민재** (축구, 기사 17건) · 많이 다룬 방향: 대표팀, 부상, 경기 결과, 이적·계약
 - **이정후** (야구, 기사 16건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **KLPGA** (골프, 기사 15건) · 많이 다룬 방향: 경기 결과, 부상
 - **V리그** (배구, 기사 12건) · 많이 다룬 방향: 경기 결과, 부상
+- **KBL** (농구, 기사 11건) · 많이 다룬 방향: 경기 결과
 - **축구 대표팀** (축구, 기사 11건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
-- **KBL** (농구, 기사 10건) · 많이 다룬 방향: 경기 결과
+- **오현규** (축구, 기사 10건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
 - **KBO** (야구, 기사 9건) · 많이 다룬 방향: 이적·계약
 - **김하성** (야구, 기사 9건) · 많이 다룬 방향: 경기 결과, 이적·계약
-- **오현규** (축구, 기사 9건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **허훈** (농구, 기사 9건) · 많이 다룬 방향: 경기 결과
 - **김도영** (야구, 기사 8건) · 많이 다룬 방향: 이적·계약, 경기 결과
 
 ## 지금 스포츠 이슈
-1. **이강인** (언론사 29곳)
-   - 이강인 왼발에 무너진 수비벽…이적 후 첫 멀티 도움 https://www.dailian.co.kr/news/view/1728348/?sc=Naver
-   - 이적 후 첫 멀티 도움’ 이강인 , 국왕컵 5-0 승리 이끌어…시즌 3골 4도... https://www.sportsworldi.com/newsView/20261217503262
-   - '대한민국 일타 왼발' 이강인 이 이런 실수를…골키퍼 앞 대형 홈런, 입단... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102398
-2. **정관장** (언론사 23곳)
+1. **이강인** (언론사 44곳)
+   - 이강인 ‘멀티 도움’ 대활약…아틀레티코, 5골 폭발로 국왕컵 16강행 https://www.kukinews.com/article/view/kuk202612170022?mtm_campaign=naver
+   - 이강인 , AT마드리드 이적 후 첫 '멀티 도움'... 스페인 국왕컵 16강 견인 https://www.hankookilbo.com/news/article/A2026121708440000918?did=NA
+   - 이강인 , 두 차례 명품 패스로 대승 견인…아틀레티코 국왕컵 16강 진출 https://www.mdtoday.co.kr/news/articleView.html?idxno=632156
+2. **정관장** (언론사 24곳)
+   - [게임노트] '견고한 삼각편대 형성하며 2연승' 정관장, 흥국생명 3-1로 ... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378434
    - 흥국생명 잡은 정관장, 이제 현대건설도 1점 차…뜨거워지는 V리그 중위... https://www.nocutnews.co.kr/news/6623093?utm_source=naver&utm_medium=article&utm_campaign=20261217073934
    - 우리 정관장이 달라졌어요 https://www.newdaily.co.kr/site/data/html/2026/12/17/2026121750021.html
-   - [프로배구] 부키리치 살아나자 무서워진 삼각편대…정관장, 여자부 순위... https://www.newspim.com/news/view/20261217000037
-3. **모레노 입국** (언론사 11곳)
+3. **모레노** (언론사 18곳)
    - '임시 사령탑 꼬리표 뗀' 대표팀 모레노 감독 입국…18일 취임 기자회견... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378431
-   - '임시' 뗀 모레노 입국... 천안서 3월 A매치 청사진 밝힌다 https://www.stnsports.co.kr/news/articleView.html?idxno=326737
-   - 모레노 감독 입국...모레 정식 취임 기자회견 https://www.ytn.co.kr/_ln/0107_202612162215368641
-4. **도체육회장 당선** (언론사 10곳)
-   - 정훈 용인대 무도대학장, 제37대 경기 도체육회장 당선 https://www.sidae.com/article/2026121619570063301
-   - 정훈 제37대 경기 도체육회장 당선…득표율 62.6% http://www.the-biz.co.kr/news/articleView.html?idxno=733581
-   - ‘유도 전설’ 정훈 용인대 학장, 제37대 경기 도체육회장 당선 https://view.asiae.co.kr/article/2026121619142350965
-5. **축구** (언론사 15곳)
-   - '트럼프 수상' FIFA 평화상 개편…'축구 기여' 기준 마련 https://www.yna.co.kr/view/AKR20261217026400007?input=1195m
-   - '日 축구' 대박이다! 모리야스 아시아 감독 최초 '英 무대' 진출 임박..... https://www.mydaily.co.kr/page/view/2026121621153990923
-   - '날카롭고 환상적인 패스' 韓 축구 에이스 이강인 평점 9…아틀레티코 ... https://www.sportschosun.com/football/2026-12-17/202612170100099910007684
-6. **트리플 크라운** (언론사 7곳)
+   - 모레노 축구 대표팀 감독 입국…내일 취임 기자회견 http://www.yonhapnewstv.co.kr/news/MYH20261217051739lYG
+   - '이제는 정식 감독' 모레노, 한국 돌아왔다...국내 거처 마련→김민재·... http://www.osen.co.kr/article/G1112924142
+4. **축구** (언론사 17곳)
+   - '韓 축구 에이스' 이강인 미쳤다! '코너킥→환상 스루 패스' 멀티 도움 ... https://www.goal.com/kr/뉴스/a/blt892758efa4165bc6
+   - '트럼프 수상' FIFA 평화상 전면 개편…'축구 기여' 기준 마련 https://news.sbs.co.kr/news/endPage.do?news_id=N1008897015&plink=ORI&cooper=NAVER
+   - 트럼프 수상 후폭풍…FIFA, 평화상 전면 개편해 '축구 기여' 기준 신설 https://www.topstarnews.net/news/articleView.html?idxno=16302797
+5. **트리플 크라운** (언론사 7곳)
    - 러셀, 2세트 끝나기 전에 트리플 크라운…1세트 때 해치운 선수도 있다... https://www.donga.com/news/Sports/article/all/20261216/135214927/1
    - '러셀 트리플 크라운' 활약에... OK저축은행 홈 3연승 https://www.stnsports.co.kr/news/articleView.html?idxno=326733
    - [AI상보] '러셀 31점·통산 14번째 트리플 크라운'OK저축은행, KB손보 3-1... https://www.newspim.com/news/view/20261216001210
+6. **쵸비 정지훈** (언론사 7곳)
+   - 올해의 선수에 3년 연속 정규 MVP까지…'쵸비' 정지훈, LCK 어워드 5관왕... https://www.xportsnews.com/article/2229668
+   - [LCK 어워드] '쵸비' 정지훈, 데뷔 첫 '올해의 선수' 등 5관왕...협곡 지... https://www.techm.kr/news/articleView.html?idxno=158427
+   - LCK 올해의 선수 '쵸비' 정지훈 "한화行 기인·캐니언, 적으로 만나면..... https://www.dailian.co.kr/news/view/1728314/?sc=Naver
 
 ## 최근 24시간 스포츠 소식
-- NC 투수 출신 서의태의 도전…월급보다 그리웠던 승부, 공대신 주먹을 ... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612170813006?pt=nv
-- '세계 최강' 안세영 , 휴식 반납하고 덴마크 WBL 출격 (insight.co.kr) https://www.insight.co.kr/news/586456
-- ‘한 번씩 다 이겼다’ KCC, 전 구단 상대 승리가 갖는 의미 () https://m.sports.naver.com/basketball/article/065/0000306351
-- 이강인 왼발에 무너진 수비벽…이적 후 첫 멀티 도움 (dailian.co.kr) https://www.dailian.co.kr/news/view/1728348/?sc=Naver
-- '트럼프 수상' FIFA 평화상 개편…'축구 기여' 기준 마련 (yna.co.kr) https://www.yna.co.kr/view/AKR20261217026400007?input=1195m
-- 유재석·황서현→이찬원·리센느…'2026 KBS 연예대상', 시상자 라인업 ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121708043217595
-- 이적 후 첫 멀티 도움’ 이강인 , 국왕컵 5-0 승리 이끌어…시즌 3골 4도... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261217503262
-- '대한민국 일타 왼발' 이강인 이 이런 실수를…골키퍼 앞 대형 홈런, 입단... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102398
-- 고교 후배이자 프로팀 동료, 한국에서 적으로 만난 사쿠라가 김리혜에게... () https://m.sports.naver.com/basketball/article/065/0000306350
-- 이강인 , AT마드리드 이적 후 첫 '멀티 도움'…국왕컵 16강 견인 (sidae.com) https://www.sidae.com/article/2026121707555413858
-- KIA가 1위…4인 구성 끝낸 5개 구단 외인 전력 순위는? (maniareport.com) https://www.maniareport.com/view.php?ud=2026121706270520991b55a0d56_19
-- [ K리그 시도민구단 운영평가]②운영 점수 세부평가 항목별 분석, '빅3' 대... (sportschosun.com) https://www.sportschosun.com/football/2026-12-16/202612160100095750007432
-- 무용가 이선시, 아름다움의 의미 탐구하는 독립 문화잡지 '리얼리매거진... (abcn.kr) https://www.abcn.kr/news/articleView.html?idxno=95721
-- 아틀레티코 이강인 , 국왕컵 32강전 대승 이끌어 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008896699&plink=ORI&cooper=NAVER
-- '이적 후 멀티 도움' 이강인 , 평점 8~9점대…"수준 높은 패스" (newsis.com) https://www.newsis.com/view/NISX20261217_0003912351
-- 배드민턴도 '자동 판정' 도입…챌린지 없어진다 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008896698&plink=ORI&cooper=NAVER
-- ' 이강인 첫 멀티 도움' 아틀레티코, 국왕컵 32강전 4부리그 팀에 5-0 대승... (mediapen.com) https://www.mediapen.com/news/view/1145291
-- "두 골 도운 LEE는 활발한 움직임으로 공격 이끌었다"… 韓 에이스 이강... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=314954
-- 韓 동료 축하했을 뿐인데 화들짝...양현준, '라이벌 팀 영웅' 김민수 우... (osen.co.kr) http://www.osen.co.kr/article/G1112924435
-- 이강인 , 이적 후 첫 멀티 도움…아틀레티코 마드리드 국왕컵 16강행 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008896950&plink=ORI&cooper=NAVER
-- 이강인 , 국왕컵 멀티 도움...팀은 16강 진출 (ytn.co.kr) https://www.ytn.co.kr/_ln/0107_202612170746281613
-- K리그 오심 줄었지만, 심판 신뢰도는 바닥…前 심판부위원장은 부정 청... (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741103&ref=A
-- [ K리그 시도민구단 운영평가]①사상 첫 18개 구단 운영 성적표 공개...대... (sportschosun.com) https://www.sportschosun.com/football/2026-12-16/202612160100094300007272
-- 이강인 이적 후 첫 '멀티 도움' 작렬, 평점 8.4점 … ATM 5-0 대승 (newdaily.co.kr) https://www.newdaily.co.kr/site/data/html/2026/12/17/2026121750023.html
-- 흥국생명 잡은 정관장, 이제 현대건설도 1점 차…뜨거워지는 V리그 중위... (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6623093?utm_source=naver&utm_medium=article&utm_campaign=20261217073934
-- 관중 앞에서 미모 자랑? 치어리더 마서연 '걸그룹 출신은 다르네' [치얼... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121415015123506
-- '첫 멀티 도움' 이강인 , 국왕컵 5-0 완승 선봉…시즌 3골 4도움 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6623092?utm_source=naver&utm_medium=article&utm_campaign=20261217073534
-- 맨체스터 유나이티드 미친 결단 내리나! 1월 최대 2760억 투자 전망…'1... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121705202851540
-- '日 축구' 대박이다! 모리야스 아시아 감독 최초 '英 무대' 진출 임박..... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121621153990923
-- 환상 코너킥에 킬패스까지... 이강인 , ATM 이적 후 첫 멀티 도움 (newspim.com) https://www.newspim.com/news/view/20261217000057
+- 李대통령, 페루 한인 이민史 소환…“병아리 감별사 후손 계세요?” (sedaily.com) https://www.sedaily.com/article/20127724?ref=naver
+- 로블록스 게임도 국가대표 선발⋯'라이벌', ENC 2027 정식 종목 채택 (etoday.co.kr) https://www.etoday.co.kr/news/view/2662005
+- 전자랜드를 기억하시나요? 긴 기다림...인천 남자농구 사라진 지 5년 (incheonin.com) http://www.incheonin.com/news/articleView.html?idxno=123082
+- 김민솔·서교림 포함 박현경·임희정·박결 등 톱스타 총출동, 2027시즌 ... (isplus.com) https://isplus.com/article/view/isp202612170026
+- 포항 스틸러스, 김영완 신임 단장 선임 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=895205
+- [뉴스초점] '스포츠 중심도시' 위상 흔들리는 김천, 실업농구 존폐 기로 (idaegu.com) https://www.idaegu.com/news/articleView.html?idxno=667779
+- '신인감독 김연경2' 원더독스, 경일대와 맞대결…김연경 감독 범실 관리... (stardailynews.co.kr) https://www.stardailynews.co.kr/news/articleView.html?idxno=604660
+- 이강인 ‘멀티 도움’ 대활약…아틀레티코, 5골 폭발로 국왕컵 16강행 (kukinews.com) https://www.kukinews.com/article/view/kuk202612170022?mtm_campaign=naver
+- 경쟁은 코트 위에서만…전국 삼성 리틀썬더스 원장들이 뭉친 이유 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261217500310
+- '한국의 홀란' 꿈꾸는 이호재 "아시안컵 대표팀 ? 당연히 욕심 난다!"…조... (osen.co.kr) http://www.osen.co.kr/article/G1112924422
+- 아스널, 팀버르와 2031년까지 재계약…라이스 이어 핵심 단속 (yna.co.kr) https://www.yna.co.kr/view/AKR20261217036500007?input=1195m
+- 李 "병아리 감별사 동포들이 개척한 페루…광물·에너지·방산 협력 확장... (news1.kr) https://www.news1.kr/politics/president/6389639
+- 이강인 , AT마드리드 이적 후 첫 '멀티 도움'... 스페인 국왕컵 16강 견인 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121708440000918?did=NA
+- 한국 남녀 스쿼시, 세계선수권 첫 16강…조별리그 조 2위 통과 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3784694
+- 컵대회 축제가 항의 시위로…수백 명 발길 돌린 아로사-아틀레티코전, ... (isplus.com) https://isplus.com/article/view/isp202612170015
+- [ K리그 기업구단 운영평가]'나란히 우승' 서울-수원에 봄이 왔다...서울... (sportschosun.com) https://www.sportschosun.com/football/2026-12-16/202612160100095070007361
+- [AI프리뷰] 17일 KOVO 삼성화재-대한항공전...통산 66승 66패 균형 깨질까 (newspim.com) https://www.newspim.com/news/view/20261216001013
+- [AI프리뷰] 17일 KOVO 광주 SOOP-GS칼텍스전, SOOP 홈에서 첫 맞대결 패배... (newspim.com) https://www.newspim.com/news/view/20261216001043
+- 코트 안팎에서 즐기는 농구 …운동 그 이상의 매력 (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81284
+- [AI프리뷰] 17일 KBL 현대모비스-DB전, 베즐리 vs 엘런슨…내외곽 화력 ... (newspim.com) https://www.newspim.com/news/view/20261216000970
+- 이강인 , 두 차례 명품 패스로 대승 견인…아틀레티코 국왕컵 16강 진출 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632156
+- ‘신인감독 김연경2’ 김연경, ‘올 그린라이트’ 특명 (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/306808
+- 2030 알프스 향한 동계 스포츠 세대교체…신지아·정승기·이상호, 가능... (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103385
+- 강현묵 ① "올해부터 수원의 웨인 루니" 공격수 변신 대성공, 이정효 만... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218016
+- 결국 손흥민 도 피해자였나…"MLS 거물 데려온다고 성공하는 시대 지났다... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102399
+- 팀 내 타율·안타·마케팅 1위를 팔자고?...번지수 잘못 짚은 미 매체들... (maniareport.com) https://www.maniareport.com/view.php?ud=20261217070611880891b55a0d56_19
+- 李대통령 “다음 선거 재외국민 쉽게 투표하도록 제도 개선” (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01938486645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 이강인 , 아틀레티코 이적 후 첫 멀티 도움…국왕컵 16강 견인 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000094421
+- 李대통령 "페루, 중남미 한류 확산 교두보…동포들이 협력 중심" (ajunews.com) https://www.ajunews.com/view/20261217083625948
+- 얼마나 급하면! 맨유가 2부리그 공격수 원한다…"겨울 이적시장에서 영... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700877

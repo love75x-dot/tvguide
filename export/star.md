@@ -1,55 +1,55 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-17 17:08 (한국 시간)
+갱신: 2026-12-17 18:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - [속보] 이혜영, '40억 빚 대위변제' 2차 입장…"이상민 노력 폄하 NO,... (기사 13건) https://news.nate.com/view/20261216n35309
+- MC몽, 47세에 깜짝 결혼 발표…얼굴 가린 예비신부 공개 "힘든 시기 ... (기사 10건) https://news.nate.com/view/20261216n33654
 - 서인영 유튜브 제작진, 압구정서 1억 외제차와 접촉사고 "그냥 넘어가... (기사 2건) https://news.nate.com/view/20261216n34519
 - 황재균, 지연과 이혼 언급에 숙연 "연예인 사로 잡았던 입담" ('라스') (기사 3건) https://news.nate.com/view/20261216n36862
+- 이하늬, 둘째 임신 중 '천천히 강렬하게' 촬영…"아역 배우에 육아 상담" (기사 2건) https://news.nate.com/view/20261216n30059
 - '징역 13년' 전청조, 남현희 두고 의미심장 발언…"몰랐을까 의혹 던질 수 ... (기사 5건) https://news.nate.com/view/20261217n00283
 - 하정우♥차정원 결혼식 또 뚫렸다…아이 안은 하정우, 아빠 미리보기 "더없... (기사 5건) https://news.nate.com/view/20261216n13221
-- 배두나, 할리우드 진출 직전…"한물 갔으니 시집이나 가라더라"(유퀴즈)[종... (기사 2건) https://news.nate.com/view/20261216n36244
-- '전진♥' 류이서, 16년 청춘 바친 아시아나 사라진다…"생각만 해도 눈물" (기사 2건) https://news.nate.com/view/20261217n01378
+- '전진♥' 류이서, 16년 청춘 바친 아시아나 사라진다…"생각만 해도 눈물" (기사 4건) https://news.nate.com/view/20261217n01378
 - [단독]박보검, 수지와 재회…'나나와 나' 주인공 (기사 1건) https://news.nate.com/view/20261217n03076
-- 장기하, '밤양갱' 1위에 어리둥절…"비비, 저작권 부자 만들어 주겠다더라"... (기사 1건) https://news.nate.com/view/20261217n02786
 - '62세' 여에스더, 보정 없는 수영복 몸매가 이 정도…여배우라 해도 믿을 ... (기사 2건) https://news.nate.com/view/20261217n02127
 - 34기 옥순이라고? 성형 전 사진 공개하자 오히려 반응 폭주→"매부리코... (기사 1건) https://news.nate.com/view/20261217n04182
-- '시상식 태도 논란' 혜리, 찢어진 드레스 입고 혀 빼꼼 "사랑해주셔서 ... (기사 2건) https://news.nate.com/view/20261217n04039
 - 35기 정숙, 김사랑 닮은꼴로 3표 싹쓸이…"내가 얼마나 예뻐?" (나는 솔로) (기사 1건) https://news.nate.com/view/20261217n03809
 - 이광수♥이선빈, 지예은 결혼식서 '껌딱지' 포착…장수커플 애정 과시 (기사 3건) https://news.nate.com/view/20261217n07680
 - [공식] 이하늘X정재용, 김창열 빼고 'DOC'로 새출발…오늘(17일) 신... (기사 2건) https://news.nate.com/view/20261217n06551
-- '이병헌♥' 이민정, 18만 원 크리스마스 케이크 공개 (기사 1건) https://news.nate.com/view/20261217n01715
-- "이렇게 매력 없을 수 있나"…김영란, 남배우 공개 저격 (기사 2건) https://news.nate.com/view/20261217n11872
 - 한가인, 데뷔 계기였던 아시아나항공에 이별 편지…"그간 감사했습니다" [... (기사 1건) https://news.nate.com/view/20261217n09456
 - 전인화, 아들 이렇게 잘생겼어?…장혁 닮은 외모 '깜짝' (편스토랑) (기사 1건) https://news.nate.com/view/20261217n10681
 - "코에 실리콘 보여"…29기 옥순, 계속되는 성형 의심에 억울 "해명할 의무 ... (기사 1건) https://news.nate.com/view/20261217n08419
+- 이하늬, 애틋한 가족사진 공개…"제일 미안한 우리 엄마 나문희" (기사 1건) https://news.nate.com/view/20261217n08559
+- '재혼' 서인영, 이미 혼인신고 완료…"신혼집 비용은 반반 부담" ('유행꼰... (기사 1건) https://news.nate.com/view/20261217n15741
+- '하트시그널2' 김현우, 향수 추천 요청에 "나보다 돈 있냐" 발언 도마위 (기사 2건) https://news.nate.com/view/20261217n15189
 
 ## 최근 연예 기사
+- 조진웅 리스크에서 '두번째 시그널' 시청률 6% 고공행진 이유 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFBhMzJvaWRfbUZFUm9mSUxXMkhMTU1scnFJcWN2cmh4b0tzT2ZWYUIzWU0yWFFtZ0JCSEc5am90QjJ2R0ladjVDbHBncmFPdW0tUEplRXIzZEtGVEVMblE1QmdRNHVjdm9kYm81MkZB?oc=5
+- KBS, 2026 드라마 극본 공모 수상작 발표…우수작 상금 최대 2천만 원 (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1mTHlNc1lXbzNueXVRT1dSbVRjYTlYVlkwd0tMV004cjFOV01kMThQTjFYQXdrYnhwb2FuN3JLOW5aZ0p1U2c2MjFicUhZTmFuNzVYVVF2MWxUb2RzRGNNYkY5QTV2al8zd0llX2Y3WjJuVEU?oc=5
+- 려운, 청춘 드라마 찢고 나온 만찢남 비주얼 [포토엔HD] (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IX0NJMEpfZkhXeDdYS2ZPUlp5YnlXb2NOM09VbEUyR2dyWVE0cHR3ZHVXdHA0SnlDNXZWTUFsMW5qalVnd3B5d1ExLWEzR3ZfM01uSGJBLWdRRXZfV29leXFZbGctY0dF?oc=5
+- 치매환자 100만 시대, 절반 이상 '홀로'…복지부 숏드라마 공개 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnemVUdm5ZbHpnQWlEZmotSGp5U1lETlpqWHlfV2l3Y2FxclA5VjNGM0QwWUJoYklFVnA0SU9mY1VFakZoOEpIQ2N6MzREMllhcDVRYU1KYkpHMjFQbEJoWdIBeEFVX3lxTE9BRGw5M1FFdUJZTlJXMXdWY3laUTZDSTZKT3luT0Q0cVV6MFR5cl8wT3NfZ0ptWG0xTHlxN1dnSHNjbnlYNDBOLUFDMWNHbnR0WXM2cU1tRlAxbG12M0ZlTUw2b1hzSXhZek0zeWJoWTFNbjUxUVpuaQ?oc=5
+- 대전 엑스포 시민 광장서 꿈돌이 야외 스케이트장 운영 (대전시티저널) https://news.google.com/rss/articles/CBMiZkFVX3lxTE96MGFWU0htUTBPR1dWU1hpRVZOSF9hNjhKaVNTLUN5aVNMRmIxMTU1RENjdDdSRHdrMW1UZkh2SktFMmFSZmpKdWdBU2Vid0lhdXhuM2xlVDZVQWttZEc3aThFRWd1QQ?oc=5
+- 2027년 1월 15일(금) 밤 9시 50분, SBS '각성' 첫 방송 (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1WalFWTEw4b0VBc084aFdOTHV4a2Q3RWhDUEZHSUpKU3BfRXB1TDRpS2J5ckhrWlFOQzVrRno0djBCOHVHcDhuMFlMYWxfbVNpcFlYUUVCd1lwblB6OEdwMXFHemU0cmVvQW16TVoxRzgzMmM?oc=5
+- [공식]김우석♥강나언, 2년 열애 종지부…"좋은 동료로 남기로" (조선일보) https://news.google.com/rss/articles/CBMilAFBVV95cUxPWkM4THI2VURFOTRmWW1iendqbjU0Sl9rQU5TcnpwOGJxRDAzUWNUdjEtRkNWRlc3UU43V1V0U1owS1Z3b1V2QmF3Z1RGSW9mWVZJT05tV1hJMjV2NTViWEpza0F5MVJReUdzblRLR01CSnBfNWk5dUhCeEkzV2JOUXFwNV8zYk0wVUlDdEVCbTgySmly?oc=5
+- 하정우 결혼식 사진 공개...뜬금없는 '유부초밥' 충격 (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTFBUY3hDQXRyQmduNktNRVN2cU1jeUxJVWs2MjRkWTd2Q1dNYkFjbXVGSVFSQUVrVkIyT3lZUWJzblV1UWVqbkpfQ2Z6Zzlka3pZZ1hqMEN0elJta2FIVkpILXMtUzJiWW5CV3VaWVZ4aw?oc=5
+- KBS, 드라마 극본 공모 당선작 '무중력 지대' 등 8편 발표 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tV0xuVTIwUjc1c0pGYzFsMFpHQjhpclc4MHJVZVBnSzNhWXV5STh5MTZ0UnFGSkZQb0NTQmpGRXZ1OUJaT0NOQjhEZjg4dThURXJwN1FMUE5DZEN3SHdpaw?oc=5
+- 박성훈 ‘드라마부문 최고 연기상, 수상해요’ [MK포토] (매일경제) https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OX1Z3YWFDTXloWFJscUo1bHJPZXd1M1ZGYlBsWkozeVBNUGxiN3B2dkhqcE1nQUt5cm1fMVNXQl9paG1JdzBuMHVkRGUxNmMwUEh2bnlHUQ?oc=5
+- KBS '2026 TV드라마 극본공모' 미니시리즈 우수작으로 '무중력 지대' (뉴스1) https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1bHNVNUtlSVk3Z0JLQ084ZnNpSTZ0QjUxU2JSOEdqY2JCUWdUcWNFcHNZaXRyZHRaUXZ4WVAtdm0wQzhPTlo4bHZmZjdESGFHVVB1TVlCMG1nRGlLR0VwTg?oc=5
+- [포토] 차주영, 서울국제영화대상 올해의 배우상 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5IakQ4WUFtZldhMUc5SWlIN294Y255WXMzekJyaE9oLXNNeW9yYnJpSGVIdGxvZFBMOTFPRnlaMmhHTEdFZ3JESWphU0w2WVFiQVd1WUtha2V0dVNkM1RlcnM1aGVVQW8zOGJJS29wOTV1Zzk3?oc=5
+- [포토] 수영, 하트 발사 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE91bmtVVDUwc2hzX3IwTkg1N0ZrelV3TTZ3QWMtbVg5N3RkZ29qMVBJdGNsbUtlQXI4amtXbUpSUmRqUk9nQm5OSVBkVUxiRmdiV1I2R0k4bGVyWjA?oc=5
+- [포토] 차주영, 고혹적인 입장 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE13UTN2aHRSQWNnVWh2SEtueTEzbkJjX1F4d1VnaktKTS1uQWl1aWRZb1lhTTNqZ2pCYThLRkRpZ3VNVEFQREpnSUVrVFJVSUZJTzFuUUJFaGdDNW8?oc=5
+- 이광수 '예능감 살려서 브이'[엑's HD포토] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE12ODlkM3MzMVZIOHd4NXBCcTVMZXFUQWRmZE5Eb3czVGZoV1M5RjZ0QVNTX21ZcFJJTkFUam43MExrYkVOclhQdDV0VE1iV0E4aElNbA?oc=5
+- [포토] 이세영, 우아한 라스타 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE9Mcm9mUmxUSmtDMGYzVmVwT0dhN3JVdmdFYVhEUUE2V0RqYlAyNG5nalJZNXphLVNCcGVJTUdfMEkwYUxNWS1qUFU0WVkwOW10Y0stTmpVdHBneWJpX3hDMThVd3JVVHpUbGR5YlJrSEQxWi1C?oc=5
+- 빌리 츠키, '카우몰' 출연 확정..예능 치트키 활약한다 (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qQUs3dDFoSk9FYVFFTXZnNk5ZT2k3eTNselY0WVBnZmZwdXAyZUlaZm1OSTVQUXJKSmFRVFV0WXJ0LTEzSG0zOXIxSHYtUFpLY05VLQ?oc=5
+- [포토] 박성훈, 하트 받으세요 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iZ0w2Ny1uVXQxX1Q5QkhEQkxlbUI2SzE0VkVMYTBsZ2xySFNudllCX1RlTEREQzdBcWhPQ3NudTJHT3hfbW15OUY3RnZIc0t3aFp1V1dGV0tCTkU?oc=5
+- 정수빈·김소현·김혜윤, 반환점 찍고 김지원 독주 제동 걸까 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBmVGlLRklyY3YxUVZPdlFRRndUWHVHeFBoUmN5QmNzWjZlc1RwZUhLU1B1UVlFMTd3NUlpQVk4cWxPM1k1ak9PTGxnanJ2OUc5MnRZZGVuR0tlYm44a0RMRUZBWHJSdTVzSmR1cUtaX2JsdHE0?oc=5
 - [포토] 이다희, 우아한 하트 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE13Vm9ZUE85bFNwaTZYT0loRmZ5YlJOVE9jN0tKTXBuZHZUeUZpTTRXTXptZmpJMGNSUDBadVV5VVF3Wnh5ZnhIRUNNMTRFY2s5NE54RHhhN0NQbGM?oc=5
+- KT 스튜디오지니, 구글과 손잡았다…영화·드라마 제작 전반에 생성형 AI 도입 (중앙이코노미뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE1NVnBaU1ZxajExTVRWUW5UOGlhaERFUWdObkppWmt2S1dYNHNhbkV6OTdFVkdjbGpOREpjclpSbmRiT05veEV2czRUdVdKMW5XcGpaclJtNDJnQ0hkX211RlFhd2E3NTU1dXhNY2dwdEpldw?oc=5
 - 빌리 츠키, `카우몰` 출격…예능 치트키 활약 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE12QngtNlE1a3Vqdm9Kb0lGbHAyOUw4bENPYU4yVEs5UkoxZjZ5XzFKZG1LemozT3F6SkxUZVY4T3dQTHhSXzFndHRTSXJHbnhfNFhDanhRNFI1WUdZRkJEbUZPZHlvQQ?oc=5
 - KBS가 해냈다… 금세 11.9% 찍고 12% 돌파 코앞인 ‘대반전’ 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwZ3RKVXZGWDhVYlNhbEVFWUpBSEp5Z1hYWHlvWXgwX0RIY1lmdktaSlNaS3FBUW5US2R6azR0QzBqR3BkZWJKVmp6SndwR0VUTVJMUjBR?oc=5
+- KT 스튜디오지니, 구글과 생성형 AI 콘텐츠 제작 협력…영화·드라마 제작 혁신 나선다 (나눔경제뉴스) https://news.google.com/rss/articles/CBMibEFVX3lxTE9SYlRIRlc3d21Ha2FkeEVtQ2VQYTh2ZHdzT29Sd2M2NTRHRDMyOEtYOF9MdWtORExhY2ZvR3ZhenRpMDBMZTJkQVVIZ2k0RmxjdXU1MUFVT2doUS1sMW1NUG1YeWhxejlKTmF3cg?oc=5
+- 빌리 츠키, 예능 대세 굳히기…빠니보틀·궤도 만난다 (앳스타일) https://news.google.com/rss/articles/CBMia0FVX3lxTFA5c1hkb0xaMlhvVU5HVmxvRThHMGRVUU9hWkFYTVFtQTFvdkRSbXRqb3NzbEk1UW9FQm9hVUJnSHlXOHlFa3M1UWZuOU9QTEdZXzc3Zi1YUkRqLXBfMlBVM29CamxVa0NJQWEw0gFuQVVfeXFMUGJBZHg5NDVob3FEZWk5Nzd6VElHY0VTVGV2MFFHRDZLb3dFLVVBaEdVU0NXbGpCczlnRHdQZDdqVUlySU1keW4zN0pnbnJzYkRqT3p4V3JuZmwtWjFkV2E5ekxacGxvNlBYOEVWanc?oc=5
 - ‘문무’ 김강우, 결국 궁지 몰린 이세민 만나러 간다…당나라행 자처한 이유는 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE56UjF2SlZhRk9OaUQ1dW1pV2tucHhCS01sMG00MmVnQ1JXZDFLMFkwclJkUnJWYVNDcnhTVHRXN05Eb3FaM1J5UWx3Q3htWktXREo4dzVB?oc=5
 - KT 스튜디오지니, 구글과 손잡고 ‘AI 영화·숏폼’ 만든다…“AI 영화 4~5편 개봉” (CEO스코어데일리) https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PeTNrdi1CMXFDWG5DV2E4aDY3QWROUWpGMnZBaWpQYXNOX0VlcnBDOXhnUmp0UnlwNklKZ3NTcS1HaWp6Q3VKOEdPTzA4eHdXdWJYX0hKSWc0c3RxSk5KVnZBa2ctRUdh?oc=5
 - [포토] 장다아, 우아한 손인사 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE52MmlFY2I0aWd2Z3g5UUNyUEhOR0diamZIMVlBVWY0d1B1b1ctVTBDWEdEY1V3dGtULVZ5QmZhZzhtQ3l3SEowVzFnUV9qVXlVUy1DczhEWHRGRFE?oc=5
 - [포토] 음문석, 서울국제영화대상 남우조연상 수상 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE1LX3NhVW5hbUVHS3gyZmlteEpPc3FBTDlObTVXcDN3N3NHakJ2NXZsVGw4ajFMU29YOW5NMWRwbWlEajloUldFblRobTlqXzdUamktN3NoLWxwRFZqT2hJcEtKUWNPdEIyUXVDZmJoczVuQTVz?oc=5
-- [공식]김우석♥강나언, 2년 열애 종지부…"좋은 동료로 남기로" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPUkRVQVNVTGZFY01GYXVvRmpDbDVrQUU4WFJEcDd2M3ZTTEpDNUkyMUV5OUQyZU02a2Y3Q2sydllURWlmM21WVE42eDBrNVk2b0dCU1RVajZwaENWNVlKQ0dMU29xTmtkTWRQWUtGT3hLaGdPSFA4cEo5YVppLUxza2tQX1g?oc=5
-- GS리테일, 우리동네GS앱 연말 시상식 ‘2026 명예의 전당’ 개최 (오늘경제) https://news.google.com/rss/articles/CBMic0FVX3lxTE1xLVZwSXRQT3BNTThvTjFWbUN0VnNhWG03bVZYczhKb0ZMZTJleVJGSHJ4UDJfV0k3NVAwajF3MEtNaU5KNVBtSk12M0pkdnlianlFbWFOU0x3S0FPczBUTTRFbjJpVEdxTzltN055ekpxam8?oc=5
-- 니쥬·케플러, 리센느 아성 넘을 마지막 기회 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE82S0swMFFlNkJLZ2dZcnp6dV9fZ0pIS0JKNlR3UzgtMU1adkpWSzJpSjM5NzBHSExOM1hBUU45TWtiQUhFWVRuYi1janVzZjItOE9Wc294aGdURjlXRV92cGtlUlJUWVBsbW1rWXl2OWJ0eVcz?oc=5
-- 1%대 시청률 답보→종영까지 단 1회 남기고 ‘유종의 미’ 예고한 韓 드라마 (‘뜨거운 안녕’) (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zZFRhS0k5UDlydF9xQ3pxS2M4NkxDRzUyZ19ncTZwWW9KbFVwbUFyYkdKRVhEc1AxSnk4dDhjUE9IdXJTM1dYOU9TSGh5dklXSEM4aGkyeGdIdVdxS19EQWJ0bw?oc=5
-- SM재팬, 개국 30년 한류 채널 KNTV 매각…K드라마 日 판권은? (헤럴드경제) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxWnlzMmlOeGVwcHR3TDM0WGRPUHdGRFlHMkhuXzNldnV1WFFSOXlEaUpmbVljMXI5eUU2ckZvaVQ0OWRpNFlCU084Y3NaaktJeUhvQ3pB?oc=5
-- 김우석·강나언, 공개 열애 2년 만에 결별…"좋은 동료로 남기로" (뉴스핌) https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpNXFSemJlTDNVOU0wWlRrLXRYTXNldzZTT0F0ZnhfWEdUSmxVM1lydmh0WW1CbGpPcUlCc1dpQlhnNGhuVzh4RHZncGxvV3l2d2RacmFoa2l2MUNq?oc=5
-- 'TOP 10만 보기엔 아깝다!' 밤새 정주행한 넷플릭스 드라마 추천 5편 : 네이버 블로그 (Naver Blog) https://news.google.com/rss/articles/CBMikAFBVV95cUxNeWlnZkpnZGg0Rk1GbThEdlM2eDljeTJpcTdmeHNKbGVIVTZIVmFJMUl5Q0EtQ1UzdnR6NVdYNDdLMld0NVNGRDF5UUFHY1hlWENpbjgtZC1yOFlWZVZQd2k3ZGtETWtPVnVDbGFhTGd0Zkh2RDlIdFdkVk1jTGhxWlB0RUczbFlfMUJpeHY3Wjc?oc=5
-- 다시 셰프 예능의 시대…SBS `쓰리셰프`, 새해 첫 선 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzekg4VWUtaFNsaFNMRVNLZlRtSWt5YmlETlR4ZDZ6TWZHb2FpRUhNcHJTQlpEZDNxSTlSSTk3NGN4REhHQWNvYTNuSWN0NnZzZ3ZxTTczNUtoMG9JWnZmV3ZNZ3dsQQ?oc=5
-- 지연과 이혼 2년 만에…"지금처럼 사랑" 황재균, 방송 중 `열애 들통`?[MD이슈] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqajEtcmR1Yk1xWGZObkNEN240Y0hCbHhVQ2paM0xlZHhSRWhWdGZVZmlYWUp1UjJVZHdzMXdEVzFGdklZZFd2YmVPLTNVUzdJeXMxWGRfQlk4ZEdaXzhKczhhQ2Ztdw?oc=5
-- [포토] 배슬기, 복고댄스의 전설 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE93RXppeXZGTndYczQzTFotS01hWTVJY1l1SFZPQkpRNGp5Q0ZzNzZGUy12RkhaYnJnMjBWV0lsX3J1N0hBa3VjakhPQ1BGSjZRcTZYcEhMbXJzcWlLTkxobHpINVJyNXVURGdhMkJaeE0tMC00?oc=5
-- [포토] 블랙스완, 블랙 레드 코디 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE9UclZiTnpuMTZaSUZyT0xuR0V4Vm1kNV8ySHNValRib2djQTBsc1VBeElpenBKXzliRFpvS285aXdFeUFGWGNza0txYlVRRUs4M28xcjVwNVdxVlFreU5RNGdybDZvSzVXN2ZqT1RkTDFtdmJD?oc=5
-- 보건복지부, '독거 치매' 숏드라마 공개…초고령사회 돌봄 안전망 알린다 (www.nsenior.co.kr) https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnZV8zaExRSXpmZWNCbC1IaDhwdC1XbC1selhlUzNyTlh0MndkaC05aUliZnpSRlpnbUhPRzBUUG9UTUppMjR3Y0dRcUppbWt2dEN0Tmo5NzJ5M0M1WUZfZWVhdw?oc=5
-- [포토] 예지원, 우아한 하트 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE1IdGlSOTdtMGVxRVA5dlNzal9fcnNZSFZtcmRPdWdiZGQzQ0lGRnoxLTBFeVJEV1JWa1Q3UlJWaHB6YkJwem1wY3ZWb3ZvVmJ6RVotRmNpazRCYzVxZGNqdlFjeG5LcVgwSEt6NGJKWFE2Zm5q?oc=5
-- 이옴, 유튜브 예능서 제품 소개 후 판매량 500% 증가 (중앙일보) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oSWpZYTB6TkVFV1JrOGQ2MGt1R0FpNjA3ZGRBUElsZzB1UXJvZkpMaXFvQnBmSW00MWFIMWFUV1g4bUpyRFgtUjZGN1V0eG5lMEUxMkJ3?oc=5
-- 이준영·임지연·박지훈·고윤정, '펀덱스 어워드 2026' 화제성 주연상 영예 (픽콘) https://news.google.com/rss/articles/CBMiekFVX3lxTFBSS0ZrQmhJdTZQeHMyU0V1bE52VkJfdlNad0tEUzFvSkNETFZiLTQyRTU4UW4wZU1nd3VIX2hGMy1tV0kxRmlSTEU1M0JXWlVoWTdYZ09jZE9zajVjNnk2dDJRcEV6ekJhdUphMkxaZHQ5YkF2R3R4T2F3?oc=5
-- 넷플릭스, ‘레이 건’·‘더 드라마’·‘기브 미 섬 슈가’ 등 신작 라인업 공개 (브레이크뉴스) https://news.google.com/rss/articles/CBMiQkFVX3lxTE1ET0Q4c281Sk93Skk1eUJibVpBRVE0ZHdpZ0dMZlJ3c3dmZ3libEZzYmV0Q2l2X3lpUklEX3pVd0VRQQ?oc=5
-- 장나라·김혜윤 워맨스도 통했다..'굿파트너2', 시즌1 최고 시청률 넘을까 (스타뉴스) https://news.google.com/rss/articles/CBMiggFBVV95cUxPTlFBVnNRTTkxeEVwaS1uLXVTQ2ZoNElTMElWX0ZpVnhBdmwyWnhQcTlzTHdyUExyOERUVW1Nakg0cnpCSkhCdGV4ZUhkWVpJeG9CUnRzbENaSi1QWlEtRjMxWGhYb21WRnVjUDdpdDZWdWg5UWRKbXh3ZmZKcW1XYk9n?oc=5
-- 리센느, 연말까지 뜨겁다...아이돌차트 아차랭킹 1위 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tSHBxRC1sWjRkMXdERFVJeW9NWk1pV0pHVWxlcWRwekxVNkhpLUxRbHRsUFZMUDB5Nlk3LUNhdndxcDhTRWgtMXpJNHRXVE1EbUdIakJxQUdENVFfeXdQRzVEeV93QQ?oc=5
-- 박시우·허남준, 반환점 돌아 김윤식 막판 맹추격 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFAtcC0xT2tRSnEwcGNHdkI1b0xWOUdQOWxMSFVkREltbTNzN1V3V0RSQlRsTkl4b19IQ1NUSVZWN0FaSTdteGVoREVKVDFtcDFpcFU1bzJEcVd5cWxZVk9tc3EzT1pwUDQxV2RidUJ1dXQ1Z2Nu?oc=5
-- 하루아 김수현 애정 고백..."참각막" vs 불편한 시선 (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE9fY3B1WnljZ19JSjBkRlR1b2t6V25KYzJjRkpOdXVnOFdfM1ptb0c0Q1ZqdlNSaVkzcHpoVkFKSkhZM2V5WnV6YW55N3UyMl80bWlxVmFQWDJyV01mVFFIN3JucFI3TS10d1dYNHpqTQ?oc=5
-- [포토] 포즈 취하는 이진주 아나운서 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vY0otTmgta1p0MFotUWtMaldGUHhYNnNMbi1PNzNjWmJWbnpManhRTUZiV3VkcTlLd2dxdjh6T1VNcDZyTndjaDNLUXBxNW5PSUYzLVZGSFBVTU0?oc=5
-- [AI드라마의 역습⑨] AI가 만든 드라마, 저작권과 창작의 경계 (케이트렌디뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE15QTJzemx3dG42M0RsQnZaTUc5dXdFLUFXbFp0bkpvbHRSUktIVVhmbUJSQWlneWZkbGUtbVRGb2VmWXRGLVFXU2locllXeTAyT2ZOYlJSY1h1QktRLWFidXdMVXJQRDBOZ01CMGl6NA?oc=5
-- 송지효 뒤로…지예은 결혼식 동반 참석 깜짝 포착된 '9년 열애 커플' (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE93bFRnRUZSUXBTSzlHbnktTUVJU0RrdHhHYkd5Y2Q4djE4UWFvS3lacVNDNWJzUEhNWjF1Y0pQSEs0SWVuZ251bVY5a0ozdkk4LUdtYjRB?oc=5
+- 군 복무도 버텼는데…김우석X강나언, 공개 열애 2년 만에 결별 (news.sbs.co.kr) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oeGNtVm9iZWpjZU5NUzhweHlxMEsyN0Jnc1BudDk5bFBpdWwzQmMtRDlDUXQ3M3R4Z01paGN2aGg3b3h1NkZjcGg0QjdQM2tEWmROWWk3OWxIbW04OG5rWHdVREZyQQ?oc=5

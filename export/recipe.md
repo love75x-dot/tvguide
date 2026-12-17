@@ -1,8 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-17 10:08 (한국 시간)
-## 지금 뜨는 요리
-- **낙지칼국수** (생생정보)
-
+갱신: 2026-12-17 11:10 (한국 시간)
 ## 최근 방송·유튜브 레시피 기사
 - [공식] 류수영, 2번째 요리책 출간…반찬→찌개 총 85가지 레시피 수록 (tenasia.co.kr) https://www.tenasia.co.kr/article/2026121753174
 - 류수영, 평생 레시피 2 출간…집밥 비법 85가지 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612170073
@@ -15,4 +12,3 @@
 - 전인화, ♥유동근 해주는 집밥 공개…"외식 안 해, 시어머니 레시피 받... (atstar1.com) http://www.atstar1.com/news/articleView.html?idxno=6041991
 - 편스토랑 전인화, 시어머니 레시피 공개 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16302023
 - ' 편스토랑 ' 전인화 "유동근 집밥 선호, 외식도 잘 안 해"…요리 내공 공... (slist.kr) https://www.slist.kr/news/articleView.html?idxno=790187
-- ' 생생정보 ' 화성 가볼 만한 곳, 딸기농장·낙지칼국수·전곡항 요트 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=571318

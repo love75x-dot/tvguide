@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:40:09.818662+09:00",
+ "updated": "2026-12-18T05:08:41.385180+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -254,6 +254,48 @@
    ]
   },
   {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 14,
+   "angles": [
+    "부작용",
+    "에 좋은",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "호두 먹으면 장 속이 바뀐다?…당뇨 위험도 낮추는 견과류",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR202612180012502bT",
+     "t": "2026-12-18T05:01:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "와 이 선수가 진짜 두산으로? 당뇨 극복하고 메이저리거까지 '인간 승리...",
+     "link": "https://www.sportschosun.com/baseball/2026-12-17/202612180100106090008158",
+     "t": "2026-12-18T00:06:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "사천시보건소, 당뇨 합병증 검사 확대 질병청장 표창",
+     "link": "https://www.metroseoul.co.kr/article/20261217501144",
+     "t": "2026-12-17T21:28:00+09:00",
+     "by": "metroseoul.co.kr"
+    },
+    {
+     "title": "청소년 당뇨 교육 '당찬스쿨' 전국 96개교 확대",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424481",
+     "t": "2026-12-17T20:48:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "인천시, 비만·스트레스·당뇨 '전국 최고'... 혈당 인지율은 꼴찌",
+     "link": "https://www.joongboo.com/news/articleView.html?idxno=363745609",
+     "t": "2026-12-17T15:10:00+09:00",
+     "by": "joongboo.com"
+    }
+   ]
+  },
+  {
    "name": "감기",
    "kind": "질환·증상",
    "count": 13,
@@ -291,46 +333,6 @@
      "link": "http://www.starnewsk.com/news/articleView.html?idxno=62274",
      "t": "2026-12-16T15:48:00+09:00",
      "by": "starnewsk.com"
-    }
-   ]
-  },
-  {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 13,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "와 이 선수가 진짜 두산으로? 당뇨 극복하고 메이저리거까지 '인간 승리...",
-     "link": "https://www.sportschosun.com/baseball/2026-12-17/202612180100106090008158",
-     "t": "2026-12-18T00:06:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "사천시보건소, 당뇨 합병증 검사 확대 질병청장 표창",
-     "link": "https://www.metroseoul.co.kr/article/20261217501144",
-     "t": "2026-12-17T21:28:00+09:00",
-     "by": "metroseoul.co.kr"
-    },
-    {
-     "title": "청소년 당뇨 교육 '당찬스쿨' 전국 96개교 확대",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424481",
-     "t": "2026-12-17T20:48:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "인천시, 비만·스트레스·당뇨 '전국 최고'... 혈당 인지율은 꼴찌",
-     "link": "https://www.joongboo.com/news/articleView.html?idxno=363745609",
-     "t": "2026-12-17T15:10:00+09:00",
-     "by": "joongboo.com"
-    },
-    {
-     "title": "보건교육포럼 '당찬스쿨', 당뇨 편견 깨고 전국 96개교 청소년 '건강교...",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246345",
-     "t": "2026-12-17T14:12:00+09:00",
-     "by": "ngonews.kr"
     }
    ]
   },
@@ -497,12 +499,19 @@
   {
    "name": "견과류",
    "kind": "식품·제철",
-   "count": 7,
+   "count": 8,
    "angles": [
     "부작용",
-    "먹는 법"
+    "먹는 법",
+    "에 좋은"
    ],
    "items": [
+    {
+     "title": "호두 먹으면 장 속이 바뀐다?…당뇨 위험도 낮추는 견과류",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR202612180012502bT",
+     "t": "2026-12-18T05:01:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
     {
      "title": "나무 견과류 먹으면 장내 미생물 달라져…당뇨병 위험 감소에도 영향",
      "link": "https://www.hankyung.com/article/2026121649037",
@@ -526,12 +535,6 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71506",
      "t": "2026-12-16T16:00:00+09:00",
      "by": "hidoc.co.kr"
-    },
-    {
-     "title": "\"견과류 먹으면 당뇨병 위험 낮아져…장내 세균 구성도 변화\"",
-     "link": "https://biz.sbs.co.kr/article_hub/20000353088?division=NAVER",
-     "t": "2026-12-16T10:19:00+09:00",
-     "by": "biz.sbs.co.kr"
     }
    ]
   },

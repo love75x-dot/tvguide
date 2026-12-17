@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:40:09.818662+09:00",
+ "updated": "2026-12-18T05:08:41.385180+09:00",
  "car": [
   {
    "name": "자율주행",
@@ -111,7 +111,7 @@
   },
   {
    "name": "전기차",
-   "count": 21,
+   "count": 20,
    "items": [
     {
      "title": "현대차 소형 전기차 '아이오닉 3' , 유럽 안전성 평가서 '★★★★★'",
@@ -142,6 +142,42 @@
      "link": "https://www.fnnews.com/news/202612171831251235",
      "t": "2026-12-17T18:32:00+09:00",
      "by": "fnnews.com"
+    }
+   ]
+  },
+  {
+   "name": "인도",
+   "count": 19,
+   "items": [
+    {
+     "title": "EU·인도, 20년 만에 FTA… “인구 20억명 자유무역지대”",
+     "link": "https://www.seoul.co.kr/news/international/2026/12/18/20261218014007?wlog_tag3=naver",
+     "t": "2026-12-18T05:04:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "EU-인도 FTA 서명… 세계경제 25% 거대 시장 탄생",
+     "link": "https://www.donga.com/news/Inter/article/all/20261217/135221471/2",
+     "t": "2026-12-18T00:31:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "기아 셀토스, '2027 인도 올해의 차' 수상…현지 시장 입지 강화",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2032603",
+     "t": "2026-12-17T22:36:00+09:00",
+     "by": "m-i.kr"
+    },
+    {
+     "title": "[월드 e 브리핑] EU·인도, FTA 서명…20억 명 거대시장 탄생",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547533",
+     "t": "2026-12-17T20:50:00+09:00",
+     "by": "obsnews.co.kr"
+    },
+    {
+     "title": "기아 셀토스, ‘2027 인도 올해의 차’ 선정…쏘렌토는 3위",
+     "link": "https://www.inthenews.co.kr/news/article.html?no=96088",
+     "t": "2026-12-17T19:36:00+09:00",
+     "by": "inthenews.co.kr"
     }
    ]
   },
@@ -178,42 +214,6 @@
      "link": "https://www.seoul.co.kr/news/international/topic-global/2026/12/17/20261217500306?wlog_tag3=naver",
      "t": "2026-12-17T20:17:00+09:00",
      "by": "seoul.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "인도",
-   "count": 18,
-   "items": [
-    {
-     "title": "EU-인도 FTA 서명… 세계경제 25% 거대 시장 탄생",
-     "link": "https://www.donga.com/news/Inter/article/all/20261217/135221471/2",
-     "t": "2026-12-18T00:31:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "기아 셀토스, '2027 인도 올해의 차' 수상…현지 시장 입지 강화",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2032603",
-     "t": "2026-12-17T22:36:00+09:00",
-     "by": "m-i.kr"
-    },
-    {
-     "title": "[월드 e 브리핑] EU·인도, FTA 서명…20억 명 거대시장 탄생",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547533",
-     "t": "2026-12-17T20:50:00+09:00",
-     "by": "obsnews.co.kr"
-    },
-    {
-     "title": "기아 셀토스, ‘2027 인도 올해의 차’ 선정…쏘렌토는 3위",
-     "link": "https://www.inthenews.co.kr/news/article.html?no=96088",
-     "t": "2026-12-17T19:36:00+09:00",
-     "by": "inthenews.co.kr"
-    },
-    {
-     "title": "EU·인도 FTA 서명… 전 세계 GDP 25% 경제권 탄생",
-     "link": "https://www.segye.com/newsView/20261217516504?OutUrl=naver",
-     "t": "2026-12-17T19:35:00+09:00",
-     "by": "segye.com"
     }
    ]
   }

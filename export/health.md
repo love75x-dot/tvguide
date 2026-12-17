@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-18 04:40 (한국 시간)
+갱신: 2026-12-18 05:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 40건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **독감** (질환·증상, 기사 29건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
@@ -7,17 +7,23 @@
 - **치매** (질환·증상, 기사 19건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
 - **우유** (식품·제철, 기사 17건) · 많이 다룬 방향: 먹는 법, 효능
 - **유방암** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 에 좋은
+- **당뇨** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **감기** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은, 부작용
-- **당뇨** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용
 - **다이어트** (운동·생활, 기사 12건) · 많이 다룬 방향: 먹는 법
 - **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법
 - **허리디스크** (질환·증상, 기사 10건) · 많이 다룬 방향: 효능
 - **혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은
-- **견과류** (식품·제철, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법
+- **견과류** (식품·제철, 기사 8건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **노로바이러스** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 - **염증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 용인은 ‘워킹화’ 문경은 ‘지팡이’… 같은 65세도 노년 건강 14배 차 (seoul.co.kr) https://www.seoul.co.kr/news/society/2026/12/18/20261218010003?wlog_tag3=naver
+- 건강 불안을 파고든 소셜미디어 [.txt] (hani.co.kr) https://www.hani.co.kr/arti/culture/book/1292560.html
+- 호두 먹으면 장 속이 바뀐다?…당뇨 위험도 낮추는 견과류 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR202612180012502bT
+- ‘ 혈당관리 식품’ 구매 늘고 ‘반편식’ 뜬다…새해 농식품 소비트렌... (nongmin.com) https://www.nongmin.com/article/20261216500694
+- "식품 기술력이 뷰티 경쟁력" 화장대로 영역 넓히는 식품업계 (newsis.com) https://www.newsis.com/view/NISX20261217_0003913471
+- 생쥐 뇌 속 '어린 신경세포'가 기억력 높였다...노화 인지저하 줄일까 ... (fnnews.com) https://www.fnnews.com/news/202612171747144114
 - 당뇨병 관리 의 숨은 변수 '스트레스'…운동·명상으로 다스려야 (jhealthmedia.joins.com) https://jhealthmedia.joins.com/news/articleView.html?idxno=34317
 - 김 대신 ‘감태’로 김밥 말아 보세요… 풍미·건강 두 마리 토끼 잡습... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/17/2026121702552.html
 - “발레 아니고 바레”…손담비도 한다는 ‘우아한’ 근력 운동 (nongmin.com) https://www.nongmin.com/article/20261215500411
@@ -42,9 +48,3 @@
 - 숲이 암환자 일상복귀 지원...봉화군, 산림치유2.0 제안 (mk.co.kr) https://www.mk.co.kr/article/12237172
 - 가천대, 교육부 학술연구 우수성과 3건 선정…국내 대학 공동 2위 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1029036
 - "당 떨어져서 그런가" 괜히 하는 말 아니네…스트레스와 혈당의 관계 [매... (imaeil.com) https://www.imaeil.com/page/view/2026121408181231690
-- 폐경기 호르몬 치료, 치매 막을 수 있을까? (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71579
-- 청소년 당뇨 교육 '당찬스쿨' 전국 96개교 확대 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424481
-- 中 산시성, 비만·만성 질환 예방 에 다학제 진료 확대 (the-today.com) https://www.the-today.com/news/articleView.html?idxno=95288
-- 옥천군보건소, 주민 밀착형 심뇌혈관질환 예방 체계 구축으로 우수기관... (breaknews.com) http://www.breaknews.com/1261343
-- 제천시보건소, 지역 맞춤형 건강정책으로 충북 심뇌혈관 질환 예방 특별... (breaknews.com) http://www.breaknews.com/1261357
-- 서원대 제약공학과 연구팀, 슬로우 에이징 핵심 표적 천연물 기전 분석... (breaknews.com) http://www.breaknews.com/1261376

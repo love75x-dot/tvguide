@@ -1,10 +1,10 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-18 04:40 (한국 시간)
+갱신: 2026-12-18 05:08 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 75건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
 - **이강인** (축구, 기사 62건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
-- **손흥민** (축구, 기사 39건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
-- **안세영** (기타 종목, 기사 21건) · 많이 다룬 방향: 경기 결과
+- **손흥민** (축구, 기사 40건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
+- **안세영** (기타 종목, 기사 22건) · 많이 다룬 방향: 경기 결과
 - **김연경** (배구, 기사 17건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **KLPGA** (골프, 기사 16건) · 많이 다룬 방향: 경기 결과
 - **페이커** (기타 종목, 기사 16건) · 많이 다룬 방향: 경기 결과
@@ -44,6 +44,14 @@
    - 김연경→‘8억’ 여자배구 연봉 1위도 뿔났다! 'FA 기준 변경' 연맹에 작... http://www.osen.co.kr/article/G1112924828
 
 ## 최근 24시간 스포츠 소식
+- 중국 언론 김칫국 마신다 " 안세영 세계 1위 흔들릴 수 있다"…1게임 15점... (osen.co.kr) http://www.osen.co.kr/article/G1112924832
+- 바이에른 뮌헨 깜짝 놀랄 뉴스!…복면 남성, 훈련장서 분신 협박→경찰... (xportsnews.com) https://www.xportsnews.com/article/2230005
+- [핌in광주] 오드리아나 교체하나…SOOP 김세진 감독 "알아보고 있지만 어... (newspim.com) https://www.newspim.com/news/view/20261217001354
+- [핌in광주] '주전 의존도' 지적에 입 연 GS 이영택 감독 "유독 우리 팀만... (newspim.com) https://www.newspim.com/news/view/20261217001386
+- 맨유, 나겔스만 선임했으면 속절없이 강등당할 뻔했다...'獨 레전드' 람... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700931
+- [공식발표]' 손흥민 vs레반도프스키' 코첼라서 강하게 충돌…세계적인 골... (sportschosun.com) https://www.sportschosun.com/football/2026-12-18/202612180100106130008161
+- "한지현, 타고난 심장"…'무소단3' 공포의 업힐 코스 1위 [RE:TV] (news1.kr) https://www.news1.kr/entertain/broadcast-tv/6390818
+- [오피셜] '이라올라가 리버풀 부임하자마자 데려온 이유 있었네!'…무뇨... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102445
 - 아시아쿼터의 힘… 한국 프로 스포츠 판을 흔들다 (donga.com) https://www.donga.com/news/Society/article/all/20261217/135222374/2
 - ‘보석 같은 패스’ 이강인 , 아틀레티코 이적후 첫 멀티 도움 (donga.com) https://www.donga.com/news/Sports/article/all/20261217/135222219/2
 - 장인·장모도 막았던 AG 귀국 작전…곽빈 "딸, 넌 복덩이야" (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121716400004901?did=NA
@@ -66,11 +74,3 @@
 - '韓 축구 초대형 호재' 오현규 전체 1위 특급 오피셜! 최고의 조커로 재... (sportschosun.com) https://www.sportschosun.com/football/2026-12-18/202612180100106150008163
 - 하나금융, ESG 스타트업 11곳에 14억... 하나은행은 K리그와 '스포츠 ESG... (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326775
 - ‘韓 축구 초대박’ 덴마크 단독보도 떴다, 2009년생 ‘차세대 기성용’... (goal.com) https://www.goal.com/kr/뉴스/a/blt441a97aa786226b7
-- 李대통령 “K-방산, 페루 안보·방위산업 발전에 기여하길 기대” (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10973324?ref=naver
-- 李대통령 "K방산, 페루 안보에 기여하길…조선·항공 협력 확대" (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01177526645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- LG 홍창기 보상선수 선택의 날…KIA FA 시장 전략이 바뀐다, 보호선수 고... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121802072141883
-- 일본 수비에서 뺏고, 일본 골문에 꽂았다... 한국 U-18, 첫판 3-1 (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326773
-- 李대통령 "K방산, 페루 안보·산업 발전 기여…조선·항공 협력 확대" (ajunews.com) https://www.ajunews.com/view/20261218015932698
-- 李대통령 “K방산, 페루 안보·방산 발전에 크게 기여하길” (sedaily.com) https://www.sedaily.com/article/20128226?ref=naver
-- [현장 포커스] 계산이 서지 않는 외국인 주포…SOOP의 깊어지는 오드리... (newspim.com) https://www.newspim.com/news/view/20261218000037
-- 이 대통령 "K-방산, 페루 안보에 기여할 수 있기를…조선·항공 등 협력... (newsis.com) https://www.newsis.com/view/NISX20261218_0003914132

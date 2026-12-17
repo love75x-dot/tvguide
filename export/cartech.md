@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-18 04:40 (한국 시간)
+갱신: 2026-12-18 05:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **자율주행** (언론사 61곳)
    - 내년 전국에 자율주행 차 3000대 투입 https://www.donga.com/news/Economy/article/all/20261217/135222208/2
@@ -13,18 +13,18 @@
    - 문경시, 주흘산 케이블카·단산모노레일·가은관광테마열차 ‘3대 사업... https://www.pressian.com/pages/articles/2026121802541423458?utm_source=naver&utm_medium=search
    - 문경시, 3대 현안사업 추진방향 발표…주흘산 케이블카는 타당성 재조사 https://www.metroseoul.co.kr/article/20261217501163
    - 문경시, ‘3대 현안’ 가닥…주흘산 케이블카 재조사·단산모노레일 보... https://www.hankyung.com/article/202612177389h
-4. **전기차** (언론사 21곳)
+4. **전기차** (언론사 20곳)
    - 현대차 소형 전기차 '아이오닉 3' , 유럽 안전성 평가서 '★★★★★' https://www.ulsanpress.net/news/articleView.html?idxno=589300
    - 볼보 자동차 코리아, 전기 플래그십 투입으로 9∼11월 수입 전기차 3위 도... https://www.nspna.com/news/?mode=view&newsid=841262
    - 전기차 다음은 로봇… CES서 드러날 中 공급망 굴기 https://www.dt.co.kr/article/12101280?ref=naver
-5. **중국차** (언론사 18곳)
+5. **인도** (언론사 19곳)
+   - EU·인도, 20년 만에 FTA… “인구 20억명 자유무역지대” https://www.seoul.co.kr/news/international/2026/12/18/20261218014007?wlog_tag3=naver
+   - EU-인도 FTA 서명… 세계경제 25% 거대 시장 탄생 https://www.donga.com/news/Inter/article/all/20261217/135221471/2
+   - 기아 셀토스, '2027 인도 올해의 차' 수상…현지 시장 입지 강화 https://www.m-i.kr/news/articleView.html?idxno=2032603
+6. **중국차** (언론사 18곳)
    - [김대호 진단] 미국의 중국차 수입금지... 한국 자동차 이해득실? https://www.g-enews.com/view.php?ud=202612171531469198906806b77b_1
    - 美, 2042년까지 중국차 진입 차단…상원 만장일치 가결 https://www.m-i.kr/news/articleView.html?idxno=2032612
    - ‘중국차 미 판매금지’ 하원 표결 앞두고 중국 강력 반발 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741944&ref=A
-6. **인도** (언론사 18곳)
-   - EU-인도 FTA 서명… 세계경제 25% 거대 시장 탄생 https://www.donga.com/news/Inter/article/all/20261217/135221471/2
-   - 기아 셀토스, '2027 인도 올해의 차' 수상…현지 시장 입지 강화 https://www.m-i.kr/news/articleView.html?idxno=2032603
-   - [월드 e 브리핑] EU·인도, FTA 서명…20억 명 거대시장 탄생 https://www.obsnews.co.kr/news/articleView.html?idxno=1547533
 
 ## 지금 화제인 차
 - **싼타페** 기사 28건 · 출시
@@ -64,10 +64,10 @@
    - 법무부, 외국인 불법 배달라이더 집중 단속·점검 실시 https://www.newspim.com/news/view/20261217001058
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 48곳)
+1. **해킹** (언론사 50곳)
+   - 우리은행·SC제일은행도 해킹 피해… 석달새 4대 시중은행 모두 뚫렸다 https://www.seoul.co.kr/news/economy/finance/2026/12/18/20261218032006?wlog_tag3=naver
+   - [이코노 브리핑] 우리·SC제일銀, 정보유출 해킹 피해 외 https://www.segye.com/newsView/20261217516119?OutUrl=naver
    - 우리銀도 해킹 에 1만3000명 정보 유출 … 4대은행 다 뚫렸다 https://www.donga.com/news/Economy/article/all/20261218/135222655/2
-   - 잇단 은행권 해킹 사고에 금융당국, 5대 금융 소집 https://www.newscj.com/news/articleView.html?idxno=3458568
-   - SC제일은행 해킹 비상…236명 계좌 정보 노출, 고객 2명 자금 이체 시도까... https://www.jemin.com/news/articleView.html?idxno=852625
 2. **보안** (언론사 33곳)
    - “공격자 대비할 시간 빠르게 줄어… 한국서 AI 보안 인재 1천명 양성” https://www.kmib.co.kr/article/20261217502108
    - AI해킹 전면전 나선 오픈AI “한국 보안 인력 1000명 양성” https://www.donga.com/news/Economy/article/all/20261217/135221469/2
@@ -80,16 +80,21 @@
    - [김대호 인물] 마이크론 메흐로트라(Mehrotra)... 메모리 반도체 만년 3위... https://www.g-enews.com/view.php?ud=202612180412145132906806b77b_1
    - 미중 " 반도체 협력"...미 의회 문턱 넘을까 https://www.ytn.co.kr/_ln/0104_202612180248002981
    - 삼기·E8 상한가…반도체·정보 보안 주 강세 http://www.kjdaily.com/article.php?aid=1797519931695801276
-5. **모두** (언론사 19곳)
+5. **모두** (언론사 20곳)
+   - 우리은행·SC제일은행도 해킹 피해… 석달새 4대 시중은행 모두 뚫렸다 https://www.seoul.co.kr/news/economy/finance/2026/12/18/20261218032006?wlog_tag3=naver
    - 모두의 AI 써보니 아쉬운 '고객 경험'...결국 '나만의 AI '가 돼야 하는 ... https://www.newsverse.kr/news/articleView.html?idxno=12276
    - [사설] 모두의 AI , 통제·편향 의혹 해소해야 https://www.mt.co.kr/opinion/2026/12/18/2026121715175328595
-   - [사설] 시작부터 혼선 ‘모두의 AI ’, 신뢰·경쟁력 확보 우선돼야 https://www.kmib.co.kr/article/20261217502069
 6. **투자** (언론사 14곳)
    - TSMC “美 반도체공장 추가… 텍사스에 226억달러 투자” https://www.donga.com/news/Economy/article/all/20261218/135222378/2
    - 삼성, 美투자 3.6배로 늘려 통상압박 돌파… 텍사스 팹 3곳 신설 https://www.donga.com/news/Economy/article/all/20261218/135222613/2
    - 삼성·TSMC 투자 업은 美, AI 칩 설계 이어 생산까지 움켜쥔다 https://www.chosun.com/economy/tech_it/2026/12/18/SS7W5UPQPZAITGRRACCAJISWUA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 
 ## 최근 자동차·오토바이 소식
+- 세레브라스에 돈 몰렸다… 국내 HBM·후공정 장비주 영향은? (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=515471
+- EU·인도, 20년 만에 FTA… “인구 20억명 자유무역지대” (seoul.co.kr) https://www.seoul.co.kr/news/international/2026/12/18/20261218014007?wlog_tag3=naver
+- 반도체 메가프로젝트, ‘발표’에서 ‘양산’으로⋯전력ㆍ용수ㆍ美 301... (etoday.co.kr) https://www.etoday.co.kr/news/view/2659523
+- [오늘의 주요일정]경기북부(12월18일 금요일) (newsis.com) https://www.newsis.com/view/NISX20261214_0003907450
+- 인천대, 사이버영재교육원 수료식 및 '한국물류학회 동계학술대회' 성료 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=732490
 - 내년 전국에 자율주행 차 3000대 투입 (donga.com) https://www.donga.com/news/Economy/article/all/20261217/135222208/2
 - 강남 아파트, 배달 오토바이 막아 놓고 '피해자' 행세?... 경찰·배민에... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121710470000258?did=NA
 - [우보세]AI 쇄국정책? 이미 뚫렸다 (mt.co.kr) https://www.mt.co.kr/opinion/2026/12/18/2026121510493013848
@@ -105,13 +110,14 @@
 - [제6회 국방로봇학회 학술대회] 초청강연 1, 2, 3, 4 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50172
 - 문경시, 주흘산 케이블카·단산모노레일·가은관광테마열차 ‘3대 사업... (pressian.com) https://www.pressian.com/pages/articles/2026121802541423458?utm_source=naver&utm_medium=search
 - HL그룹, ‘CES 2027’ 4개 계열사 합동 참가 (livesnews.com) https://www.livesnews.com/news/article.html?no=67212
-- G20서 건넨 李 'K뷰티 민원', 하루 만에 화답…멕시코 관세 면제 검토 공... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01197206645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- EU, 한국산 자동차 부품 보조금 제외로 급선회...업계 비상 (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612180241383701
-- 하나금융, ESG 스타트업 11곳에 14억... 하나은행은 K리그와 '스포츠 ESG... (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326775
-- 이재명, 멕시코의 한국산 화장품 관세 면제 검토에 감사…실무 대응 예... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3785791
-- “‘모방의 99% 넘어 혁신의 1% 잡아라’…글로벌 벤처, 세상에 없는 시... (sedaily.com) https://www.sedaily.com/article/20128227?ref=naver
 
 ## 최근 IT 소식
+- 할라이드 3.5, 셔터 연타 따라잡는다…프로세스 제로 500%·프로로 100% 빨... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184250
+- 우리은행·SC제일은행도 해킹 피해… 석달새 4대 시중은행 모두 뚫렸다 (seoul.co.kr) https://www.seoul.co.kr/news/economy/finance/2026/12/18/20261218032006?wlog_tag3=naver
+- SK하이닉스 ‘해외 후공정 벨트’ 판 키운다… 美 이어 日·말레이 거점... (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2026/12/18/20261218029002?wlog_tag3=naver
+- [이코노 브리핑] 우리·SC제일銀, 정보유출 해킹 피해 외 (segye.com) https://www.segye.com/newsView/20261217516119?OutUrl=naver
+- 수출 1조 달러의 빈칸 ‘고부가 일자리’…구직 팻말 든 개발자의 초상 (hani.co.kr) https://www.hani.co.kr/arti/economy/economy_general/1292562.html
+- [흑과백⑭] 삼성SDS vs LG CNS…AI·로봇·양자 '신기술' 전쟁 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5096019
 - 블룸버그 "엔비디아, 해외 서버 직접 소유·매출은 배분" (newspim.com) https://www.newspim.com/news/view/20261218000061
 - 아동계정 AI 기능 못끄게한 구글, 美서 10억달러 내고 ‘백기’ (donga.com) https://www.donga.com/news/Inter/article/all/20261218/135222653/2
 - TSMC “美 반도체공장 추가… 텍사스에 226억달러 투자” (donga.com) https://www.donga.com/news/Economy/article/all/20261218/135222378/2
@@ -126,9 +132,3 @@
 - 미국판 ' AI 권리장전' 등장… 민주당, 트럼프에 제동 건다 (mt.co.kr) https://www.mt.co.kr/world/2026/12/18/2026121719525054893
 - AI 악용 쇼핑 사기 기승…피해 의심 금액 75% 급증 (koreadaily.com) https://www.koreadaily.com/article/20261217105104137
 - "잠 줄이던 '갓생' 가고 '슬립맥싱' 뜬다"… 5조원 수면 시장 흔들 2027 ... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93278
-- 고객 정보 등 유출 부인하던 LG CNS, LG 4개 계열사로 확대.. 개인정보 위... (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=246016
-- 우리은행, 직원 정보 1만 3437건 유출 …금융권 내부망 침투 우려↑ (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=246166
-- “ 게임 인 줄 알고 차 훔치려 했다”…GTA 6에 빠진 20대 남성 체포 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512915
-- 대만, 2년 9개월 만에 금리 인상…성장률 전망 13.5% (g-enews.com) https://www.g-enews.com/view.php?ud=2026121720594691279a1f309431_1
-- 미중 " 반도체 협력"...미 의회 문턱 넘을까 (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612180248002981
-- 힐링 어드벤처 '리틀 햄스터' 신작 , 스팀에 정식 출시 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785885

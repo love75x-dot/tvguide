@@ -256,12 +256,18 @@
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 12,
+   "count": 13,
    "angles": [
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "“12월 내리는 비, 한국인 말살 시작”…유독 안 낫는 감기의 정체는?",
+     "link": "https://weekly.khan.co.kr/article/202612172316011",
+     "t": "2026-12-17T23:16:00+09:00",
+     "by": "weekly.khan.co.kr"
+    },
     {
      "title": "머리가 멍하고 지끈지끈… 감기 몸살인 줄 알았더니 아니다?",
      "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34303",
@@ -282,12 +288,6 @@
     },
     {
      "title": "김기찬, 대륙까지 뚫었다...베이징 약국서 ' 감기 2026' 라이브",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62274",
-     "t": "2026-12-16T15:48:00+09:00",
-     "by": "starnewsk.com"
-    },
-    {
-     "title": "이기찬, 대륙까지 뚫었다...베이징 약국서 ' 감기 2026' 라이브",
      "link": "http://www.starnewsk.com/news/articleView.html?idxno=62274",
      "t": "2026-12-16T15:48:00+09:00",
      "by": "starnewsk.com"
@@ -415,46 +415,6 @@
    ]
   },
   {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 11,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "“겨울에 더 달콤한 ‘이 채소’”⋯국물 당기는 겨울, 혈압 관리에 좋...",
-     "link": "https://kormedi.com/?p=2926060",
-     "t": "2026-12-17T16:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "약물로 조절 힘든 '난치성 고 혈압 ' 97만명 추정...관리 대책은",
-     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81295",
-     "t": "2026-12-17T14:58:00+09:00",
-     "by": "mkhealth.co.kr"
-    },
-    {
-     "title": "뇌졸중 예방하는 혈압 관리전략 '초기·저용량·병용'에 무게",
-     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416368",
-     "t": "2026-12-17T12:10:00+09:00",
-     "by": "monews.co.kr"
-    },
-    {
-     "title": "“힘 주다가 혈압 상승” 변비 있을 때, 심장도 살펴야 할 이유",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121602010.html",
-     "t": "2026-12-17T08:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "평택시, 모바일 헬스케어로 허리둘레·혈압 등 건강지표 개선",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468057",
-     "t": "2026-12-16T13:26:00+09:00",
-     "by": "queen.co.kr"
-    }
-   ]
-  },
-  {
    "name": "허리디스크",
    "kind": "질환·증상",
    "count": 10,
@@ -491,6 +451,46 @@
      "link": "https://www.kpinews.kr/newsView/1065592151140015",
      "t": "2026-12-15T15:05:00+09:00",
      "by": "kpinews.kr"
+    }
+   ]
+  },
+  {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 10,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "“겨울에 더 달콤한 ‘이 채소’”⋯국물 당기는 겨울, 혈압 관리에 좋...",
+     "link": "https://kormedi.com/?p=2926060",
+     "t": "2026-12-17T16:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "약물로 조절 힘든 '난치성 고 혈압 ' 97만명 추정...관리 대책은",
+     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81295",
+     "t": "2026-12-17T14:58:00+09:00",
+     "by": "mkhealth.co.kr"
+    },
+    {
+     "title": "뇌졸중 예방하는 혈압 관리전략 '초기·저용량·병용'에 무게",
+     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416368",
+     "t": "2026-12-17T12:10:00+09:00",
+     "by": "monews.co.kr"
+    },
+    {
+     "title": "평택시, 모바일 헬스케어로 허리둘레·혈압 등 건강지표 개선",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468057",
+     "t": "2026-12-16T13:26:00+09:00",
+     "by": "queen.co.kr"
+    },
+    {
+     "title": "과체중·비만 성인 ‘이 아열대과일’ 가루 먹었더니…뜻밖의 ‘혈압’...",
+     "link": "https://www.nongmin.com/article/20261214500608",
+     "t": "2026-12-16T10:18:00+09:00",
+     "by": "nongmin.com"
     }
    ]
   },

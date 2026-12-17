@@ -1,17 +1,35 @@
 {
- "updated": "2026-12-17T18:08:28.465916+09:00",
+ "updated": "2026-12-17T19:10:54.242405+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 36,
+   "count": 38,
    "angles": [
     "부작용",
-    "효능",
     "먹는 법",
-    "에 좋은"
+    "에 좋은",
+    "효능"
    ],
    "items": [
+    {
+     "title": "라면에 밥 말아 먹고, 후식으로 사과… 혈당 , 체중에 어떤 변화가?",
+     "link": "https://kormedi.com/?p=2926414",
+     "t": "2026-12-17T19:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "“혈당 쑥 내려간다” 식사 중 한두 큰술 먹으면 좋은 ‘이것’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/17/2026121701878.html",
+     "t": "2026-12-17T19:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "혈당 낮추는 ‘교묘한 방법’… 밥은 그대로, ‘이것’만 바꿔라",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/17/2026121702675.html",
+     "t": "2026-12-17T18:31:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "밤잠 설친 아침 공복에 마신 블랙커피 한 잔, 식후 혈당 50% 급등시킨다",
      "link": "https://www.insight.co.kr/news/586496",
@@ -23,31 +41,13 @@
      "link": "https://kormedi.com/?p=2926546",
      "t": "2026-12-17T16:02:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "인천시, 비만·스트레스·당뇨 '전국 최고'... 혈당 인지율은 꼴찌",
-     "link": "https://www.joongboo.com/news/articleView.html?idxno=363745609",
-     "t": "2026-12-17T15:10:00+09:00",
-     "by": "joongboo.com"
-    },
-    {
-     "title": "점심 든든하게 먹고도 두 시간도 안 돼 배고픈 이유… “ 혈당 때문”",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/17/2026121701490.html",
-     "t": "2026-12-17T15:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "“나도 모르게 꾸벅꾸벅” 식후 졸음, 혈당 스파이크 탓?⋯당뇨 신호 3가...",
-     "link": "https://kormedi.com/?p=2925835",
-     "t": "2026-12-17T12:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 34,
+   "count": 30,
    "angles": [
     "에 좋은",
     "부작용",
@@ -89,7 +89,7 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 29,
+   "count": 28,
    "angles": [
     "부작용",
     "먹는 법",
@@ -213,7 +213,7 @@
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 16,
+   "count": 17,
    "angles": [
     "부작용",
     "에 좋은",
@@ -221,6 +221,12 @@
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "치매·파킨슨병 환자 직접 사망 원인 1위는 폐렴 등 호흡기 질환",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632118",
+     "t": "2026-12-17T18:26:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "매일 먹는 음식이 치매를 부른다?…뇌 건강 위협하는 식단",
      "link": "https://kormedi.com/?p=2925676",
@@ -244,52 +250,6 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784321",
      "t": "2026-12-16T19:40:00+09:00",
      "by": "gukjenews.com"
-    },
-    {
-     "title": "치매 신약, 누구나 쓸 수 있을까?… 효과 보려면 '초기 단계' 놓치지 말...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71500",
-     "t": "2026-12-16T14:00:00+09:00",
-     "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 14,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "연골세포의 단백질 분해 기능 되살리자 생쥐 골관절염 진행 완화",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632170",
-     "t": "2026-12-17T18:00:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "나이 들면서 뇌 기능 떨어지는 이유…단백질 생산 과정서 단서 발견",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632220",
-     "t": "2026-12-17T15:52:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "체중 관리 중 우유 한 잔...칼슘·단백질 섭취 량 늘어 해외 연구 결과 주...",
-     "link": "https://www.etnews.com/20261217000420",
-     "t": "2026-12-17T15:50:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "JW중외제약, 우주 미세중력 단백질 구조정보 활용 AI 신약개발 추진",
-     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3173260",
-     "t": "2026-12-17T12:02:00+09:00",
-     "by": "ttlnews.com"
-    },
-    {
-     "title": "단백질 과다 섭취, 오히려 노화 촉진할까",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612170174",
-     "t": "2026-12-17T10:18:00+09:00",
-     "by": "bntnews.co.kr"
     }
    ]
   },
@@ -335,9 +295,49 @@
    ]
   },
   {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 13,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "연골세포의 단백질 분해 기능 되살리자 생쥐 골관절염 진행 완화",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632170",
+     "t": "2026-12-17T18:00:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "나이 들면서 뇌 기능 떨어지는 이유…단백질 생산 과정서 단서 발견",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632220",
+     "t": "2026-12-17T15:52:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "체중 관리 중 우유 한 잔...칼슘·단백질 섭취 량 늘어 해외 연구 결과 주...",
+     "link": "https://www.etnews.com/20261217000420",
+     "t": "2026-12-17T15:50:00+09:00",
+     "by": "etnews.com"
+    },
+    {
+     "title": "JW중외제약, 우주 미세중력 단백질 구조정보 활용 AI 신약개발 추진",
+     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3173260",
+     "t": "2026-12-17T12:02:00+09:00",
+     "by": "ttlnews.com"
+    },
+    {
+     "title": "단백질 과다 섭취, 오히려 노화 촉진할까",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612170174",
+     "t": "2026-12-17T10:18:00+09:00",
+     "by": "bntnews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 13,
+   "count": 12,
    "angles": [
     "먹는 법"
    ],
@@ -371,47 +371,6 @@
      "link": "https://www.hankyung.com/article/202612175540i",
      "t": "2026-12-17T10:07:00+09:00",
      "by": "hankyung.com"
-    }
-   ]
-  },
-  {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 12,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "인천시, 비만·스트레스·당뇨 '전국 최고'... 혈당 인지율은 꼴찌",
-     "link": "https://www.joongboo.com/news/articleView.html?idxno=363745609",
-     "t": "2026-12-17T15:10:00+09:00",
-     "by": "joongboo.com"
-    },
-    {
-     "title": "보건교육포럼 '당찬스쿨', 당뇨 편견 깨고 전국 96개교 청소년 '건강교...",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246345",
-     "t": "2026-12-17T14:12:00+09:00",
-     "by": "ngonews.kr"
-    },
-    {
-     "title": "춘해보건대, 지역 취약계층 대상 ‘어르신 당뇨 안심 건강 캠프’ 개최",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026121714093974247",
-     "t": "2026-12-17T14:10:00+09:00",
-     "by": "busan.com"
-    },
-    {
-     "title": "“나도 모르게 꾸벅꾸벅” 식후 졸음, 혈당 스파이크 탓?⋯당뇨 신호 3가...",
-     "link": "https://kormedi.com/?p=2925835",
-     "t": "2026-12-17T12:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "춘해보건대학교 앵커사업단, 제2기 어르신 당뇨 안심 건강 관리 캠프 개...",
-     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075482",
-     "t": "2026-12-17T09:36:00+09:00",
-     "by": "ksilbo.co.kr"
     }
    ]
   },
@@ -452,6 +411,46 @@
      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045520",
      "t": "2026-12-17T06:28:00+09:00",
      "by": "docdocdoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 10,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "인천시, 비만·스트레스·당뇨 '전국 최고'... 혈당 인지율은 꼴찌",
+     "link": "https://www.joongboo.com/news/articleView.html?idxno=363745609",
+     "t": "2026-12-17T15:10:00+09:00",
+     "by": "joongboo.com"
+    },
+    {
+     "title": "보건교육포럼 '당찬스쿨', 당뇨 편견 깨고 전국 96개교 청소년 '건강교...",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246345",
+     "t": "2026-12-17T14:12:00+09:00",
+     "by": "ngonews.kr"
+    },
+    {
+     "title": "춘해보건대, 지역 취약계층 대상 ‘어르신 당뇨 안심 건강 캠프’ 개최",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026121714093974247",
+     "t": "2026-12-17T14:10:00+09:00",
+     "by": "busan.com"
+    },
+    {
+     "title": "“나도 모르게 꾸벅꾸벅” 식후 졸음, 혈당 스파이크 탓?⋯당뇨 신호 3가...",
+     "link": "https://kormedi.com/?p=2925835",
+     "t": "2026-12-17T12:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "춘해보건대학교 앵커사업단, 제2기 어르신 당뇨 안심 건강 관리 캠프 개...",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075482",
+     "t": "2026-12-17T09:36:00+09:00",
+     "by": "ksilbo.co.kr"
     }
    ]
   },
@@ -498,19 +497,12 @@
   {
    "name": "견과류",
    "kind": "식품·제철",
-   "count": 8,
+   "count": 7,
    "angles": [
     "부작용",
-    "먹는 법",
-    "에 좋은"
+    "먹는 법"
    ],
    "items": [
-    {
-     "title": "당뇨 위험 낮추는 견과류, 비밀은 장 속에 있다",
-     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551534",
-     "t": "2026-12-17T05:52:00+09:00",
-     "by": "kpanews.co.kr"
-    },
     {
      "title": "나무 견과류 먹으면 장내 미생물 달라져…당뇨병 위험 감소에도 영향",
      "link": "https://www.hankyung.com/article/2026121649037",
@@ -534,46 +526,12 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71506",
      "t": "2026-12-16T16:00:00+09:00",
      "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "서원대 제약공학과.코스로닉, 노화성 염증 제어 천연물 공동연구 SCI급 ...",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118487",
-     "t": "2026-12-17T18:06:00+09:00",
-     "by": "ccdn.co.kr"
     },
     {
-     "title": "서원대, 노화 염증 잡는 천연물 연구 국제학술지 게재",
-     "link": "http://www.inews24.com/view/2038473",
-     "t": "2026-12-17T14:13:00+09:00",
-     "by": "inews24.com"
-    },
-    {
-     "title": "서원대, 노화 염증 조절 천연물 연구 논문 게재…NLRP3 표적 분석",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784884",
-     "t": "2026-12-17T11:02:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "부모가 겪은 트라우마, 자녀의 염증 수치까지 높일 수 있다",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632087",
-     "t": "2026-12-17T08:52:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "“몸에 염증 퍼질라”… 암 위험도 높인다는 ‘소스류’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121602090.html",
-     "t": "2026-12-17T03:01:00+09:00",
-     "by": "health.chosun.com"
+     "title": "\"견과류 먹으면 당뇨병 위험 낮아져…장내 세균 구성도 변화\"",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353088?division=NAVER",
+     "t": "2026-12-16T10:19:00+09:00",
+     "by": "biz.sbs.co.kr"
     }
    ]
   },
@@ -619,42 +577,42 @@
    ]
   },
   {
-   "name": "수면",
-   "kind": "운동·생활",
+   "name": "염증",
+   "kind": "질환·증상",
    "count": 7,
    "angles": [
-    "먹는 법"
+    "부작용"
    ],
    "items": [
     {
-     "title": "2027년 직장인 자기계발 예산 연 345만 원…'AI·수영·수면 관리' 뜬다",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=732425",
-     "t": "2026-12-17T17:22:00+09:00",
-     "by": "cstimes.com"
+     "title": "서원대 제약공학과.코스로닉, 노화성 염증 제어 천연물 공동연구 SCI급 ...",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118487",
+     "t": "2026-12-17T18:06:00+09:00",
+     "by": "ccdn.co.kr"
     },
     {
-     "title": "직장인 자기계발 지출 연 345만원…AI 공부하고 수영·수면 관리한다",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065590773233715",
-     "t": "2026-12-17T14:28:00+09:00",
-     "by": "megaeconomy.co.kr"
+     "title": "서원대, 노화 염증 잡는 천연물 연구 국제학술지 게재",
+     "link": "http://www.inews24.com/view/2038473",
+     "t": "2026-12-17T14:13:00+09:00",
+     "by": "inews24.com"
     },
     {
-     "title": "각성 신호 낮춰 수면 개시·유지 돕는 불면증 치료제 '데이비고'",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424346",
-     "t": "2026-12-17T12:00:00+09:00",
-     "by": "medipana.com"
+     "title": "서원대, 노화 염증 조절 천연물 연구 논문 게재…NLRP3 표적 분석",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784884",
+     "t": "2026-12-17T11:02:00+09:00",
+     "by": "gukjenews.com"
     },
     {
-     "title": "폐경 후 여성, 신체활동 많은 그룹서 깊은 수면 비율 약 4%p 높아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632071",
-     "t": "2026-12-17T08:14:00+09:00",
+     "title": "부모가 겪은 트라우마, 자녀의 염증 수치까지 높일 수 있다",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632087",
+     "t": "2026-12-17T08:52:00+09:00",
      "by": "mdtoday.co.kr"
     },
     {
-     "title": "“조용히 살찌우고 있었다”… 내과 의사 경고한 ‘수면 습관’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601905.html",
-     "t": "2026-12-17T02:01:00+09:00",
-     "by": "health.chosun.com"
+     "title": "만성 염증은 왜 심장병을 질투할까?",
+     "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63778",
+     "t": "2026-12-16T14:02:00+09:00",
+     "by": "the-pr.co.kr"
     }
    ]
   },
@@ -700,9 +658,49 @@
    ]
   },
   {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 6,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "2027년 직장인 자기계발 예산 연 345만 원…'AI·수영·수면 관리' 뜬다",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=732425",
+     "t": "2026-12-17T17:22:00+09:00",
+     "by": "cstimes.com"
+    },
+    {
+     "title": "직장인 자기계발 지출 연 345만원…AI 공부하고 수영·수면 관리한다",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065590773233715",
+     "t": "2026-12-17T14:28:00+09:00",
+     "by": "megaeconomy.co.kr"
+    },
+    {
+     "title": "각성 신호 낮춰 수면 개시·유지 돕는 불면증 치료제 '데이비고'",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424346",
+     "t": "2026-12-17T12:00:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "폐경 후 여성, 신체활동 많은 그룹서 깊은 수면 비율 약 4%p 높아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632071",
+     "t": "2026-12-17T08:14:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "하루 1만 보 걷지만 수면 점수는 평균 이하…가민 스마트워치로 본 한국",
+     "link": "https://www.donga.com/news/Health/article/all/20261216/135210011/2",
+     "t": "2026-12-16T11:45:00+09:00",
+     "by": "donga.com"
+    }
+   ]
+  },
+  {
    "name": "대장암",
    "kind": "질환·증상",
-   "count": 6,
+   "count": 5,
    "angles": [
     "에 좋은",
     "부작용"
@@ -737,47 +735,6 @@
      "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336673",
      "t": "2026-12-15T20:02:00+09:00",
      "by": "yakup.com"
-    }
-   ]
-  },
-  {
-   "name": "코로나",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "한국화이자·HK이노엔, 먹는 코로나 치료제 '팍스로비드' 국내 공동 판매...",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=243775",
-     "t": "2026-12-17T11:30:00+09:00",
-     "by": "rapportian.com"
-    },
-    {
-     "title": "화이자, 먹는 코로나19 치료제 HK이노엔과 공동판매",
-     "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81788",
-     "t": "2026-12-17T11:16:00+09:00",
-     "by": "hitnews.co.kr"
-    },
-    {
-     "title": "우울증·불면증 유전적 소인 높을수록 코로나19 때 보고한 증상 더 많아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632012",
-     "t": "2026-12-16T17:30:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "코로나19 백신 맞으면, 혈액암 위험 높아진다?!",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601024.html",
-     "t": "2026-12-16T10:16:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "독감 ·코로나 아닌 또 다른 바이러스 확산…손 소독제도 효과 제한적",
-     "link": "https://www.radiokorea.com/news/article.php?uid=512503",
-     "t": "2026-12-14T21:40:00+09:00",
-     "by": "radiokorea.com"
     }
    ]
   },
@@ -822,34 +779,43 @@
    ]
   },
   {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 4,
-   "angles": [],
+   "name": "코로나",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "부작용",
+    "효능"
+   ],
    "items": [
     {
-     "title": "대구·경북, 만성질환·응급증상 인지 '최상위'…일상 걷기·안전습관은...",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=734379",
-     "t": "2026-12-17T17:50:00+09:00",
-     "by": "hidomin.com"
+     "title": "한국화이자·HK이노엔, 먹는 코로나 치료제 '팍스로비드' 국내 공동 판매...",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=243775",
+     "t": "2026-12-17T11:30:00+09:00",
+     "by": "rapportian.com"
     },
     {
-     "title": "무릎 퇴행성관절염, 주사 치료에도 평지 걷기 힘들다면 선택지는?",
-     "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88824",
-     "t": "2026-12-17T14:02:00+09:00",
-     "by": "ikoreanspirit.com"
+     "title": "화이자, 먹는 코로나19 치료제 HK이노엔과 공동판매",
+     "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81788",
+     "t": "2026-12-17T11:16:00+09:00",
+     "by": "hitnews.co.kr"
     },
     {
-     "title": "아침 걷기 vs 저녁 걷기, 혈당 관리엔 언제가 더 나을까?",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=581986&class=27&grp=",
-     "t": "2026-12-16T20:32:00+09:00",
-     "by": "joseilbo.com"
+     "title": "우울증·불면증 유전적 소인 높을수록 코로나19 때 보고한 증상 더 많아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632012",
+     "t": "2026-12-16T17:30:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "“걷기도 힘들었는데, 48kg 감량” 50대 남성, 비결로 꼽은 ‘혈당 푸드...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401832.html",
-     "t": "2026-12-14T19:01:00+09:00",
+     "title": "코로나19 백신 맞으면, 혈액암 위험 높아진다?!",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601024.html",
+     "t": "2026-12-16T10:16:00+09:00",
      "by": "health.chosun.com"
+    },
+    {
+     "title": "독감 ·코로나 아닌 또 다른 바이러스 확산…손 소독제도 효과 제한적",
+     "link": "https://www.radiokorea.com/news/article.php?uid=512503",
+     "t": "2026-12-14T21:40:00+09:00",
+     "by": "radiokorea.com"
     }
    ]
   },
@@ -989,6 +955,32 @@
    ]
   },
   {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "대구·경북, 만성질환·응급증상 인지 '최상위'…일상 걷기·안전습관은...",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=734379",
+     "t": "2026-12-17T17:50:00+09:00",
+     "by": "hidomin.com"
+    },
+    {
+     "title": "무릎 퇴행성관절염, 주사 치료에도 평지 걷기 힘들다면 선택지는?",
+     "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88824",
+     "t": "2026-12-17T14:02:00+09:00",
+     "by": "ikoreanspirit.com"
+    },
+    {
+     "title": "아침 걷기 vs 저녁 걷기, 혈당 관리엔 언제가 더 나을까?",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=581986&class=27&grp=",
+     "t": "2026-12-16T20:32:00+09:00",
+     "by": "joseilbo.com"
+    }
+   ]
+  },
+  {
    "name": "고구마",
    "kind": "식품·제철",
    "count": 3,
@@ -1101,30 +1093,31 @@
    ]
   },
   {
-   "name": "피로",
+   "name": "폐렴",
    "kind": "질환·증상",
    "count": 3,
    "angles": [
-    "효능"
+    "부작용",
+    "에 좋은"
    ],
    "items": [
     {
-     "title": "겨울철 만성 피로, 간·기초 영양이 열쇠",
-     "link": "https://www.koreatimes.com/article/11635324?utm_source=naver",
-     "t": "2026-12-15T17:00:00+09:00",
-     "by": "koreatimes.com"
+     "title": "치매·파킨슨병 환자 직접 사망 원인 1위는 폐렴 등 호흡기 질환",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632118",
+     "t": "2026-12-17T18:26:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "피로 쌓일 때마다 찾아오는 '입술 물집'…초기 항바이러스제 치료가 관...",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=306450",
-     "t": "2026-12-15T10:26:00+09:00",
-     "by": "widedaily.com"
+     "title": "독감 유행에 커지는 2차 폐렴 위험…50세 이상 폐렴구균 예방 중요",
+     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/17/20261217500282?wlog_tag3=naver",
+     "t": "2026-12-17T16:26:00+09:00",
+     "by": "seoul.co.kr"
     },
     {
-     "title": "“혈당지수 낮고, 피로 해소 효과” 이미숙이 ‘겨울에 꼭 먹는다’는 ...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121402140.html",
-     "t": "2026-12-14T18:31:00+09:00",
-     "by": "health.chosun.com"
+     "title": "\"열흘 지나면 감기 가 비염 된다\"⋯'이곳' 건강 지키면 폐렴·독감 걱정 ...",
+     "link": "http://www.inews24.com/view/2037564",
+     "t": "2026-12-15T14:30:00+09:00",
+     "by": "inews24.com"
     }
    ]
   }

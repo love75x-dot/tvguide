@@ -1,23 +1,45 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-17 18:08 (한국 시간)
+갱신: 2026-12-17 19:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 36건) · 많이 다룬 방향: 부작용, 효능, 먹는 법, 에 좋은
-- **독감** (질환·증상, 기사 34건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **고혈압** (질환·증상, 기사 29건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **혈당** (질환·증상, 기사 38건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
+- **독감** (질환·증상, 기사 30건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **고혈압** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **우유** (식품·제철, 기사 17건) · 많이 다룬 방향: 먹는 법, 효능
 - **유방암** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 에 좋은
-- **치매** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
-- **단백질** (영양제, 기사 14건) · 많이 다룬 방향: 먹는 법
+- **치매** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
 - **감기** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은, 부작용
-- **다이어트** (운동·생활, 기사 13건) · 많이 다룬 방향: 먹는 법
-- **당뇨** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 에 좋은
+- **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법
+- **다이어트** (운동·생활, 기사 12건) · 많이 다룬 방향: 먹는 법
 - **혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 에 좋은
+- **당뇨** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
 - **허리디스크** (질환·증상, 기사 10건) · 많이 다룬 방향: 효능
-- **견과류** (식품·제철, 기사 8건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **염증** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
+- **견과류** (식품·제철, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법
 - **노로바이러스** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
+- **염증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 라면에 밥 말아 먹고, 후식으로 사과… 혈당 , 체중에 어떤 변화가? (kormedi.com) https://kormedi.com/?p=2926414
+- “혈당 쑥 내려간다” 식사 중 한두 큰술 먹으면 좋은 ‘이것’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/17/2026121701878.html
+- 한겨울 멋 내려 입은 숏패딩, 허리 건강 엔 '독' (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458489
+- 충남도의회, '충남 AI 고령친화도시 조성을 위한 연구 모임' 제3차 회의 ... (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=734719
+- 낮에 밝은 빛 많이 쬔 사람, 췌장암 위험 42% 낮았다… 이유는? (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71570
+- 가천대 연구성과 3건, 교육부 우수성과 50선 선정… 대학 공동 2위 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330475
+- 겨울철 저리고 뻣뻣한 손… 통증 위치 따라 원인 질환 달라 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261217515402
+- 국가 난제 해결 앞장선 연구자 82명 첫 포상, 가뭄 해결부터 5000억 기술... (hellodd.com) http://www.hellodd.com/news/articleView.html?idxno=114282
+- 경산시, 겨울철 호흡기 감염병 예방 나서…요양병원·복지시설 집중 교... (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094799
+- 뉴로비비, 먹는 알츠하이머 치료제에 도전 "국내서 성공 사례 만들 것" (it.donga.com) https://it.donga.com/110172/
+- [최진형의 허리 Q&A ④] 허리 코어 운동 , 많이 도는 것보다 흔들리지 않... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3173542
+- 소득 낮은 노인, 음식 삼키기 어려운 '연하장애' 더 많아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632295
+- 혈당 낮추는 ‘교묘한 방법’… 밥은 그대로, ‘이것’만 바꿔라 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/17/2026121702675.html
+- "간수치 정상도 치료" 달라지는 만성 B형간염 치료 패러다임 (medical-tribune.co.kr) http://www.medical-tribune.co.kr/news/articleView.html?idxno=216409
+- 치매·파킨슨병 환자 직접 사망 원인 1위는 폐렴 등 호흡기 질환 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632118
+- 엔비언스, 미생물 EV 기반 '지방간질환 치료용 조성물' 日 특허 등록 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/17/2026121716261636417
+- "실리콘밸리서 위험을 감수할 수 있다는 것 자체가 특권" (hankyung.com) https://www.hankyung.com/article/2026121771201
+- 술 마시면 뇌 노화 빨라지고 알츠하이머 위험도…적당한 음주도 장수 효... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632125
+- 소리 듣는 것만으로 암·갑상선질환 조기 발견 가능할까 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632126
+- 마사회, 방문형 ‘말교감치유’ 연구 성과 국제학술지 게재 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261217025484960
+- 함안 보건소, 통합건강증진사업 2년 연속 '최우수 기관상' 선정 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501594
+- NST, 우수연구자 성과 포상금 수여...대표연구성과 39건 창출한 연구자... (etnews.com) https://www.etnews.com/20261217000494
 - 서원대 제약공학과.코스로닉, 노화성 염증 제어 천연물 공동연구 SCI급 ... (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1118487
 - 앱포스터, 실시간 그룹 운동 플랫폼 '비핏' PoC 실시 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/17/2026121709563962358
 - "마운자로 임상서 20% 체중감량 효과, 거품이었나?"… 2년 관찰해보니 절... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71572
@@ -26,25 +48,3 @@
 - 일동제약, 기미·색소 침착 치료제 '멜로덤 크림 2%' 선봬 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155635
 - 밤잠 설친 아침 공복에 마신 블랙커피 한 잔, 식후 혈당 50% 급등시킨다 (insight.co.kr) https://www.insight.co.kr/news/586496
 - 대구·경북, 만성질환·응급증상 인지 '최상위'…일상 걷기·안전습관은... (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=734379
-- 코스맥스그룹 연구개발·해외사업 인력 전진 배치, 24명 규모 임원 인사... (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=454744
-- 림프종 진단 후 뇌졸중 발생하면 사망 위험 2배 이상 높아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632181
-- 뇌질환 원인 규명부터 비만 치료 연구 까지…의사과학자 5명 수상 (kukinews.com) https://www.kukinews.com/article/view/kuk202612170206?mtm_campaign=naver
-- 건강 불안을 팔아 돈 버는 사람들…신간 <당신의 건강은…> (hankyung.com) https://www.hankyung.com/article/202612175981i
-- 복지부, 해외 원정 줄기세포 치료 수요 대응...정부주도 임상연구 점검 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3019222
-- 한국국토정보공사, 강원지역 지적측량 작업환경 점검… 결빙·한랭 질환 ... (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=20261217163551970407f28b58b8_12
-- NS홈쇼핑, 건강기능식품 방송 관계자 50명 대상 표시·광고 교육 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612171732441965204ead0791_12
-- 생활은 건강해졌는데…한국인 3명 중 1명은 비만 (mk.co.kr) https://www.mk.co.kr/article/12236963
-- JW중외제약 'JW0061', 탈모 신약 기대감 속 효능 입증은 과제 (ezyeconomy.com) https://www.ezyeconomy.com/news/articleView.html?idxno=243004
-- 암 이겨내고 가족 간병까지…우울증상 심해도 가족 지지가 완화에 도움 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632186
-- “혈관 때 싹 씻어준다” 살짝 데쳐 아삭아삭하게 먹으면 좋은 ‘연근’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/17/2026121702095.html
-- 마라톤을 완주하는 몸은 정말 건강할까? (gqkorea.co.kr) https://www.gqkorea.co.kr/2026/12/17/%eb%a7%88%eb%9d%bc%ed%86%a4%ec%9d%84-%ec%99%84%ec%a3%bc%ed%95%98%eb%8a%94-%eb%aa%b8%ec%9d%80-%ec%a0%95%eb%a7%90-%ea%b1%b4%ea%b0%95%ed%95%a0%ea%b9%8c/?utm_source=naver&utm_medium=partnership
-- 대구중구보건소, '대구시 심뇌혈관질환예방 관리 사업성과공유회' 우수기... (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=565011
-- 전남보환연, 보건·환경 연구성과 정책활용 방안 모색 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330458
-- 해외사업·연구개발 코스맥스 '별' 떴다 (mk.co.kr) https://www.mk.co.kr/article/12236897
-- 2027년 직장인 자기계발 예산 연 345만 원…'AI·수영·수면 관리' 뜬다 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=732425
-- 환절기 아이의 호흡기 건강 에 좋은 ‘이 물질’, 파이테라 신제품에 담... (munhwa.com) https://www.munhwa.com/article/11639518?ref=naver
-- 순천 원도심건강생활지원센터, 21일 시범운영 시작 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187811
-- 겨울철 건강 안전망 강화...인천 검단구 한파 대응 체계 구축 (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044538
-- 혈관 건강 에 좋은 오메가3, 항암치료에도 도움 될까?⋯동물실험서 생존... (kormedi.com) https://kormedi.com/?p=2926879
-- 85세 이상 갑상선 결절 치료도 '나이'보다 건강 상태 기준돼야 (kmedinfo.co.kr) http://www.kmedinfo.co.kr/news/articleView.html?idxno=99622
-- 이경애 한식포럼 경기연합회장 “ 음식 으로 나누는 기쁨, 오래도록 남는... (gg.newdaily.co.kr) https://gg.newdaily.co.kr/site/data/html/2026/12/17/2026121750338.html

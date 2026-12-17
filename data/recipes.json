@@ -1,12 +1,37 @@
 {
- "updated": "2026-12-17T18:08:28.465916+09:00",
- "ended": [],
+ "updated": "2026-12-17T19:10:54.242405+09:00",
+ "ended": [
+  "6시 내고향",
+  "생방송 투데이",
+  "오늘N"
+ ],
  "articles": [
+  {
+   "title": "' 생방송 투데이 ' 맛있는 퇴근, 다채로운 중화 요리 를 한 상에",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=571933",
+   "t": "2026-12-17T17:38:00+09:00",
+   "show": "생방송 투데이",
+   "by": "joongangenews.com"
+  },
   {
    "title": "'6시 내고향' 식재료 원정대, 깐풍 꼬막 오이·달걀볶음·비빔면 레시피 ...",
    "link": "https://www.joongangenews.com/news/articleView.html?idxno=571891",
    "t": "2026-12-17T17:22:00+09:00",
    "show": "6시 내고향",
+   "by": "joongangenews.com"
+  },
+  {
+   "title": "' 6시 내고향 ' 꼬막 오이 요리 3종·장수 청국장·철원 매운탕, 오늘 맛집...",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303185",
+   "t": "2026-12-17T16:50:00+09:00",
+   "show": "6시 내고향",
+   "by": "topstarnews.net"
+  },
+  {
+   "title": "' 오늘N ' 슬기로운 외식생활, 60가지 메뉴 즐기는 김해 가성비 한식뷔페",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=571806",
+   "t": "2026-12-17T16:30:00+09:00",
+   "show": "오늘N",
    "by": "joongangenews.com"
   },
   {
@@ -38,6 +63,27 @@
    "by": "newsen.com"
   },
   {
+   "title": "' 6시 내고향 ' 강원 춘천 국수 식당, 천 원의 국수 소개",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=571595",
+   "t": "2026-12-16T18:22:00+09:00",
+   "show": "6시 내고향",
+   "by": "joongangenews.com"
+  },
+  {
+   "title": "' 생방송 투데이 ' 이유 있는 맛플리, 이국적인 태국 요리 의 매력",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=571603",
+   "t": "2026-12-16T18:22:00+09:00",
+   "show": "생방송 투데이",
+   "by": "joongangenews.com"
+  },
+  {
+   "title": "' 6시 내고향 ' 강원 춘천 국수 식당·경북 포항 대게·경남 남해 여행, 오...",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16302317",
+   "t": "2026-12-16T17:28:00+09:00",
+   "show": "6시 내고향",
+   "by": "topstarnews.net"
+  },
+  {
    "title": "전인화, 남편 유동근 사로잡은 집밥 레시피 공개…시어머니 비법까지",
    "link": "http://www.queen.co.kr/news/articleView.html?idxno=468054",
    "t": "2026-12-16T11:36:00+09:00",
@@ -57,9 +103,43 @@
    "t": "2026-12-16T09:52:00+09:00",
    "show": "편스토랑",
    "by": "topstarnews.net"
+  },
+  {
+   "title": "오늘N 맛집 소개, 간장게장·양념게장·꽃게탕 '꽃게 삼총사'…주요 특...",
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636420",
+   "t": "2026-12-15T17:56:00+09:00",
+   "show": "오늘N",
+   "by": "cbci.co.kr"
+  },
+  {
+   "title": "' 오늘N ' 강화도 간장게장·양념게장·꽃게탕 맛집",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301314",
+   "t": "2026-12-15T13:50:00+09:00",
+   "show": "오늘N",
+   "by": "topstarnews.net"
   }
  ],
  "dishes": [
+  {
+   "name": "꽃게탕",
+   "count": 2,
+   "shows": [
+    "오늘N"
+   ],
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636420",
+   "title": "오늘N 맛집 소개, 간장게장·양념게장·꽃게탕 '꽃게 삼총사'…주요 특...",
+   "t": "2026-12-15T17:56:00+09:00"
+  },
+  {
+   "name": "매운탕",
+   "count": 1,
+   "shows": [
+    "6시 내고향"
+   ],
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303185",
+   "title": "' 6시 내고향 ' 꼬막 오이 요리 3종·장수 청국장·철원 매운탕, 오늘 맛집...",
+   "t": "2026-12-17T16:50:00+09:00"
+  },
   {
    "name": "달걀볶음",
    "count": 1,

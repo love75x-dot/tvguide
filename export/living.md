@@ -1,10 +1,10 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-17 18:08 (한국 시간)
+갱신: 2026-12-17 19:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 280건) · 많이 다룬 방향: 추천, 주의
-- **난방** (계절 살림, 기사 103건) · 많이 다룬 방향: 절약, 주의, 추천
-- **전기요금** (생활비·절약, 기사 32건) · 많이 다룬 방향: 절약
-- **관리비** (생활비·절약, 기사 20건)
+- **김장** (계절 살림, 기사 271건) · 많이 다룬 방향: 추천, 주의
+- **난방** (계절 살림, 기사 102건) · 많이 다룬 방향: 주의, 절약, 추천
+- **전기요금** (생활비·절약, 기사 33건) · 많이 다룬 방향: 절약
+- **관리비** (생활비·절약, 기사 16건)
 - **동파** (계절 살림, 기사 11건)
 - **생활용품** (주방·생활용품, 기사 9건)
 - **곰팡이** (청소·세탁, 기사 6건) · 많이 다룬 방향: 주의
@@ -15,7 +15,7 @@
 - **보일러** (계절 살림, 기사 4건)
 - **세제** (청소·세탁, 기사 4건) · 많이 다룬 방향: 방법
 - **식탁** (인테리어·가구, 기사 4건)
-- **할인** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약
+- **정리** (정리·수납, 기사 4건) · 많이 다룬 방향: 추천, 방법
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **여행상품** (여가·생활편의) 클릭 ▲1171% · 블로그 후기 4840026
@@ -33,6 +33,19 @@
 - 할인행사: 블프(~2026-12-24), 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 생산자-소비자 하나 돼 걸어온 한살림의 40년 (ikpnews.net) http://www.ikpnews.net/news/articleView.html?idxno=72306
+- 이브자리, 2027년 침구 트렌드 ‘DEPTH’ 제시…개인 맞춤·촉감 가치 부... (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612171904162737204ead0791_12
+- "밤사이 얼어붙을라"···강원 고성군, 한파 대비 수도관 동파 예방 집... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2505432
+- 한국수자원공사 ‘ 김장 나눔’ (hani.co.kr) https://www.hani.co.kr/arti/society/ngo/1292522.html
+- 대구보훈청, 한화시스템 구미사업장...보훈가족 100명에 김장 김치 전달 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3785585
+- 이거 하나면 정리 끝…주부들 사이 입소문 난 다이소 2000원 '살림 필수... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184165
+- 한국수자원공사, 대전 취약계층 800여 가구에 김장 김치 2톤 전달 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=734728
+- ‘생생정보’ 영희 할매 쥐눈이콩 청국장 맛집…겨울 제철 아귀 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797500161695706227
+- 클럽대신 앞치마를 두른 KLPGA 선수들...빵을 굽고, 김장 김치로 전한 연... (g-enews.com) https://www.g-enews.com/view.php?ud=202612171833386665daecd3dad5_1
+- 진주소방서 겨울철 난방 용품 화재 주의 당부…"외출 시 전원 차단이 기... (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501535
+- 남해 삼동면 새마을회 사랑의 김장 김치 나눔행사 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501485
+- 산청양수발전소, 취약계층 김장 나눔에 임직원 성금 500만원 전달 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501475
+- 전력노조, 이사회장 점거…“재원 대책 없는 지역별 전기요금 제 반대” (ekn.kr) https://www.ekn.kr/web/view.php?key=20261217024344986
 - 수자원공사, 신임 부서장들과 김장 나눔 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=943027
 - 따뜻한 겨울나기 지원…청주시 오근장동 지역사회보장협의체 난방 비 지... (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1118491
 - 서울보훈청-NH농협금융, 보훈가족 500가구에 '온기' 전한다 (jeonmae.co.kr) https://www.jeonmae.co.kr/news/articleView.html?idxno=1323861
@@ -40,16 +53,3 @@
 - 에코두레생협 당진점, 독거노인 20가구에 이불·전기요 기증 (idjnews.kr) https://www.idjnews.kr/news/articleView.html?idxno=304699
 - 두산건설, 골프 선수와 김장 나눔 3년째…나눔문화 확산 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=571974
 - 빛과소금복지재단, 사하구에 김장 김치 400박스 기탁 (inews24.com) http://www.inews24.com/view/2038728
-- '수집의 감각' 2026 공예 트렌드 페어 개막…국내 공예업계 306곳 참여 (factin.co.kr) https://www.factin.co.kr/news/articleView.html?idxno=7574
-- 보일러 경쟁, 판매에서 평생관리로…AI 예방정비까지 진화 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124428
-- 피죤, 연말연시 맞이 생활·위생 관리법 제안 (kpinews.kr) https://www.kpinews.kr/newsView/1065600930719534
-- KLPGA 선수들, 연말 맞아 제빵· 김장 봉사활동…온정 나눔 (news1.kr) https://www.news1.kr/sports/golf/6390750
-- 국가유공자 집 수리 … LG이노텍 '보훈상' (mk.co.kr) https://www.mk.co.kr/article/12237000
-- [산청소식]BNK경남은행사랑나눔재단, 이웃돕기 성품 등 (newsis.com) https://www.newsis.com/view/NISX20261217_0003913916
-- 매콤하고 쫄깃한 아귀찜, 밥도둑 청국장…'생생정보' 오늘 맛집 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184127
-- 영덕소방서, 겨울철 화재 예방 핵심 안전수칙 집중 홍보 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=734369
-- 한수원, 취약계층 따뜻한 겨울나기 지원 위해 연탄 5만장· 난방 유 1만L ... (e-platform.net) http://www.e-platform.net/news/articleView.html?idxno=108018
-- 전기요금 ·노동·양육비 집중 질의한 곽상언…국감 우수의원 선정 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3785479
-- SSG닷컴, 이마트 '와우샵' 브랜드관 오픈···초저가 생활 용품 확대 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=157470
-- 경북, 원전부터 햇빛·바람까지…‘에너지 분권시대’ 기반 다졌다 (pressian.com) https://www.pressian.com/pages/articles/2026121717121481025?utm_source=naver&utm_medium=search
-- 로봇이 장 보고 요리하고 빨래까지…美 스타트업, AI 로봇 성능 10배 끌... (sedaily.com) https://www.sedaily.com/article/20128104?ref=naver

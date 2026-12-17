@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17T14:10:50.658303+09:00",
+ "updated": "2026-12-17T15:10:45.475154+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 37,
+   "count": 38,
    "angles": [
     "부작용",
     "효능",
@@ -12,6 +12,18 @@
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "인천시, 비만·스트레스·당뇨 '전국 최고'... 혈당 인지율은 꼴찌",
+     "link": "https://www.joongboo.com/news/articleView.html?idxno=363745609",
+     "t": "2026-12-17T15:10:00+09:00",
+     "by": "joongboo.com"
+    },
+    {
+     "title": "점심 든든하게 먹고도 두 시간도 안 돼 배고픈 이유… “ 혈당 때문”",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/17/2026121701490.html",
+     "t": "2026-12-17T15:01:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "“나도 모르게 꾸벅꾸벅” 식후 졸음, 혈당 스파이크 탓?⋯당뇨 신호 3가...",
      "link": "https://kormedi.com/?p=2925835",
@@ -29,25 +41,13 @@
      "link": "https://kormedi.com/?p=2925338",
      "t": "2026-12-17T11:03:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "레졸루트 에르소데투그, 임상 3상서 난치성 저 혈당 개선 가능성 확인",
-     "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99610",
-     "t": "2026-12-17T09:38:00+09:00",
-     "by": "kmedinfo.co.kr"
-    },
-    {
-     "title": "아침 걷기 vs 저녁 걷기, 혈당 관리엔 언제가 더 나을까?",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=581986&class=27&grp=",
-     "t": "2026-12-16T20:32:00+09:00",
-     "by": "joseilbo.com"
     }
    ]
   },
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 35,
+   "count": 34,
    "angles": [
     "부작용",
     "먹는 법",
@@ -89,7 +89,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 35,
+   "count": 34,
    "angles": [
     "에 좋은",
     "부작용",
@@ -172,7 +172,7 @@
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 15,
+   "count": 16,
    "angles": [
     "부작용",
     "에 좋은",
@@ -180,6 +180,12 @@
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "캐나다 사망자 6명 중 1명 신경계 질환으로 숨져…치매 사망 최다",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632287",
+     "t": "2026-12-17T14:58:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "\"여보 '목 둘레' 좀 재봐\"…치매 위험 알 수 있다, 어떻게?",
      "link": "http://www.inews24.com/view/2038298",
@@ -203,19 +209,54 @@
      "link": "https://www.huffingtonpost.kr/article/262958",
      "t": "2026-12-16T10:46:00+09:00",
      "by": "huffingtonpost.kr"
+    }
+   ]
+  },
+  {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 14,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "머리가 멍하고 지끈지끈… 감기 몸살인 줄 알았더니 아니다?",
+     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34303",
+     "t": "2026-12-17T14:36:00+09:00",
+     "by": "jhealthmedia.joins.com"
     },
     {
-     "title": "치매 위험 높이는 'ADHD'",
-     "link": "http://www.whosaeng.com/176221",
-     "t": "2026-12-16T10:06:00+09:00",
-     "by": "whosaeng.com"
+     "title": "평소 ‘포옹’을 자주 하는 사람, 감기에 안 걸린다?",
+     "link": "https://www.wkorea.com/2026/12/17/%ed%8f%89%ec%86%8c-%ed%8f%ac%ec%98%b9%ec%9d%84-%ec%9e%90%ec%a3%bc-%ed%95%98%eb%8a%94-%ec%82%ac%eb%9e%8c-%ea%b0%90%ea%b8%b0%ec%97%90-%ec%95%88-%ea%b1%b8%eb%a6%b0%eb%8b%a4/?utm_source=naver&utm_medium=partnership",
+     "t": "2026-12-17T10:02:00+09:00",
+     "by": "wkorea.com"
+    },
+    {
+     "title": "[건강꿀팁] 감기와 ' 독감 '의 차이· 증상 비교, 겨울철 병원에 가야 할 때...",
+     "link": "https://www.wikitree.co.kr/articles/1183897",
+     "t": "2026-12-17T00:40:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "비타민 C, 감기 예방은 어렵고 앓는 기간만 ‘소폭 단축’… 증상 시작 ...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601358.html",
+     "t": "2026-12-16T16:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "김기찬, 대륙까지 뚫었다...베이징 약국서 ' 감기 2026' 라이브",
+     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62274",
+     "t": "2026-12-16T15:48:00+09:00",
+     "by": "starnewsk.com"
     }
    ]
   },
   {
    "name": "우유",
    "kind": "식품·제철",
-   "count": 14,
+   "count": 13,
    "angles": [
     "먹는 법",
     "효능"
@@ -254,50 +295,9 @@
    ]
   },
   {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 13,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "평소 ‘포옹’을 자주 하는 사람, 감기에 안 걸린다?",
-     "link": "https://www.wkorea.com/2026/12/17/%ed%8f%89%ec%86%8c-%ed%8f%ac%ec%98%b9%ec%9d%84-%ec%9e%90%ec%a3%bc-%ed%95%98%eb%8a%94-%ec%82%ac%eb%9e%8c-%ea%b0%90%ea%b8%b0%ec%97%90-%ec%95%88-%ea%b1%b8%eb%a6%b0%eb%8b%a4/?utm_source=naver&utm_medium=partnership",
-     "t": "2026-12-17T10:02:00+09:00",
-     "by": "wkorea.com"
-    },
-    {
-     "title": "[건강꿀팁] 감기와 ' 독감 '의 차이· 증상 비교, 겨울철 병원에 가야 할 때...",
-     "link": "https://www.wikitree.co.kr/articles/1183897",
-     "t": "2026-12-17T00:40:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "비타민 C, 감기 예방은 어렵고 앓는 기간만 ‘소폭 단축’… 증상 시작 ...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601358.html",
-     "t": "2026-12-16T16:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "김기찬, 대륙까지 뚫었다...베이징 약국서 ' 감기 2026' 라이브",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62274",
-     "t": "2026-12-16T15:48:00+09:00",
-     "by": "starnewsk.com"
-    },
-    {
-     "title": "이기찬, 대륙까지 뚫었다...베이징 약국서 ' 감기 2026' 라이브",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62274",
-     "t": "2026-12-16T15:48:00+09:00",
-     "by": "starnewsk.com"
-    }
-   ]
-  },
-  {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 13,
+   "count": 12,
    "angles": [
     "먹는 법"
    ],
@@ -337,7 +337,7 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 13,
+   "count": 12,
    "angles": [
     "먹는 법",
     "효능"
@@ -385,6 +385,12 @@
    ],
    "items": [
     {
+     "title": "인천시, 비만·스트레스·당뇨 '전국 최고'... 혈당 인지율은 꼴찌",
+     "link": "https://www.joongboo.com/news/articleView.html?idxno=363745609",
+     "t": "2026-12-17T15:10:00+09:00",
+     "by": "joongboo.com"
+    },
+    {
      "title": "보건교육포럼 '당찬스쿨', 당뇨 편견 깨고 전국 96개교 청소년 '건강교...",
      "link": "https://www.ngonews.kr/news/articleView.html?idxno=246345",
      "t": "2026-12-17T14:12:00+09:00",
@@ -407,23 +413,23 @@
      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075482",
      "t": "2026-12-17T09:36:00+09:00",
      "by": "ksilbo.co.kr"
-    },
-    {
-     "title": "당뇨 위험 낮추는 견과류, 비밀은 장 속에 있다",
-     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551534",
-     "t": "2026-12-17T05:52:00+09:00",
-     "by": "kpanews.co.kr"
     }
    ]
   },
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 11,
+   "count": 12,
    "angles": [
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "약물로 조절 힘든 '난치성 고 혈압 ' 97만명 추정...관리 대책은",
+     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81295",
+     "t": "2026-12-17T14:58:00+09:00",
+     "by": "mkhealth.co.kr"
+    },
     {
      "title": "뇌졸중 예방하는 혈압 관리전략 '초기·저용량·병용'에 무게",
      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416368",
@@ -447,12 +453,6 @@
      "link": "http://www.queen.co.kr/news/articleView.html?idxno=468057",
      "t": "2026-12-16T13:26:00+09:00",
      "by": "queen.co.kr"
-    },
-    {
-     "title": "과체중·비만 성인 ‘이 아열대과일’ 가루 먹었더니…뜻밖의 ‘혈압’...",
-     "link": "https://www.nongmin.com/article/20261214500608",
-     "t": "2026-12-16T10:18:00+09:00",
-     "by": "nongmin.com"
     }
    ]
   },
@@ -539,6 +539,46 @@
    ]
   },
   {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "서원대, 노화 염증 잡는 천연물 연구 국제학술지 게재",
+     "link": "http://www.inews24.com/view/2038473",
+     "t": "2026-12-17T14:13:00+09:00",
+     "by": "inews24.com"
+    },
+    {
+     "title": "서원대, 노화 염증 조절 천연물 연구 논문 게재…NLRP3 표적 분석",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784884",
+     "t": "2026-12-17T11:02:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "부모가 겪은 트라우마, 자녀의 염증 수치까지 높일 수 있다",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632087",
+     "t": "2026-12-17T08:52:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "“몸에 염증 퍼질라”… 암 위험도 높인다는 ‘소스류’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121602090.html",
+     "t": "2026-12-17T03:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "만성 염증은 왜 심장병을 질투할까?",
+     "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63778",
+     "t": "2026-12-16T14:02:00+09:00",
+     "by": "the-pr.co.kr"
+    }
+   ]
+  },
+  {
    "name": "노로바이러스",
    "kind": "질환·증상",
    "count": 7,
@@ -580,9 +620,50 @@
    ]
   },
   {
-   "name": "대장암",
+   "name": "콜레스테롤",
    "kind": "질환·증상",
    "count": 7,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "머크, 먹는 콜레스테롤 치료제 '리프펜드라' 병용요법 임상 3상 성공",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632225",
+     "t": "2026-12-17T15:02:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "운동 후 사우나, 나쁜 콜레스테롤 더 줄인다… '이 경우'엔 금물",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71332",
+     "t": "2026-12-16T20:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "“고기 대신 ‘이 음식’ 자주 먹었더니?”…콜레스테롤 관리에 유리하...",
+     "link": "https://kormedi.com/?p=2925725",
+     "t": "2026-12-16T16:56:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "“콜레스테롤 관리에 좋아” 이은지 즐긴 ‘제철 방어회’… 오메가3 풍...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601137.html",
+     "t": "2026-12-16T11:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "붉은 고기 섭취 줄이면 체중· 혈당 ·콜레스테롤 개선",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631588",
+     "t": "2026-12-15T16:22:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 6,
    "angles": [
     "에 좋은",
     "부작용"
@@ -621,80 +702,42 @@
    ]
   },
   {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 7,
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 6,
    "angles": [
-    "부작용"
+    "먹는 법"
    ],
    "items": [
     {
-     "title": "서원대, 노화 염증 조절 천연물 연구 논문 게재…NLRP3 표적 분석",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784884",
-     "t": "2026-12-17T11:02:00+09:00",
-     "by": "gukjenews.com"
+     "title": "직장인 자기계발 지출 연 345만원…AI 공부하고 수영·수면 관리한다",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065590773233715",
+     "t": "2026-12-17T14:28:00+09:00",
+     "by": "megaeconomy.co.kr"
     },
     {
-     "title": "부모가 겪은 트라우마, 자녀의 염증 수치까지 높일 수 있다",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632087",
-     "t": "2026-12-17T08:52:00+09:00",
+     "title": "각성 신호 낮춰 수면 개시·유지 돕는 불면증 치료제 '데이비고'",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424346",
+     "t": "2026-12-17T12:00:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "폐경 후 여성, 신체활동 많은 그룹서 깊은 수면 비율 약 4%p 높아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632071",
+     "t": "2026-12-17T08:14:00+09:00",
      "by": "mdtoday.co.kr"
     },
     {
-     "title": "“몸에 염증 퍼질라”… 암 위험도 높인다는 ‘소스류’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121602090.html",
-     "t": "2026-12-17T03:01:00+09:00",
+     "title": "“조용히 살찌우고 있었다”… 내과 의사 경고한 ‘수면 습관’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601905.html",
+     "t": "2026-12-17T02:01:00+09:00",
      "by": "health.chosun.com"
     },
     {
-     "title": "만성 염증은 왜 심장병을 질투할까?",
-     "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63778",
-     "t": "2026-12-16T14:02:00+09:00",
-     "by": "the-pr.co.kr"
-    },
-    {
-     "title": "라임병균은 어떻게 면역 방어를 피할까…염증 치료의 단서도 찾는다",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631600",
-     "t": "2026-12-15T16:38:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 6,
-   "angles": [],
-   "items": [
-    {
-     "title": "제주 양배추에서 발견한 유산균의 가능성… 비케이바이오, ‘다이어트엔...",
-     "link": "https://www.gosiweek.com/article/1065604044245765",
-     "t": "2026-12-16T18:10:00+09:00",
-     "by": "gosiweek.com"
-    },
-    {
-     "title": "건강 프로 끝나자마자 홈쇼핑서 '유산균·콜라겐' 판매…7월 한 달간 10...",
-     "link": "http://www.foodnews.co.kr/news/articleView.html?idxno=121453",
-     "t": "2026-12-16T16:44:00+09:00",
-     "by": "foodnews.co.kr"
-    },
-    {
-     "title": "50년 유산균 기술 축적 … 먹고 바르는 스킨케어",
-     "link": "https://www.mk.co.kr/article/12235680",
-     "t": "2026-12-16T16:09:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "유산균은 화장품으로, 콩은 피부 재생 원료로…K뷰티 뛰어든 식품업계",
-     "link": "https://www.donga.com/news/Economy/article/all/20261214/135197084/1",
-     "t": "2026-12-14T16:41:00+09:00",
+     "title": "하루 1만 보 걷지만 수면 점수는 평균 이하…가민 스마트워치로 본 한국",
+     "link": "https://www.donga.com/news/Health/article/all/20261216/135210011/2",
+     "t": "2026-12-16T11:45:00+09:00",
      "by": "donga.com"
-    },
-    {
-     "title": "쎌바이오텍, 국제 식품 안전 인증 'FSSC 22000' 획득…글로벌 유산균 시장...",
-     "link": "https://www.ajunews.com/view/20261214135207875",
-     "t": "2026-12-14T15:04:00+09:00",
-     "by": "ajunews.com"
     }
    ]
   },
@@ -740,87 +783,6 @@
    ]
   },
   {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "운동 후 사우나, 나쁜 콜레스테롤 더 줄인다… '이 경우'엔 금물",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71332",
-     "t": "2026-12-16T20:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "“고기 대신 ‘이 음식’ 자주 먹었더니?”…콜레스테롤 관리에 유리하...",
-     "link": "https://kormedi.com/?p=2925725",
-     "t": "2026-12-16T16:56:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“콜레스테롤 관리에 좋아” 이은지 즐긴 ‘제철 방어회’… 오메가3 풍...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601137.html",
-     "t": "2026-12-16T11:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "붉은 고기 섭취 줄이면 체중· 혈당 ·콜레스테롤 개선",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631588",
-     "t": "2026-12-15T16:22:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "고지혈증 걱정 된다면?…음식에 ‘이 향신료’ 넣으면 콜레스테롤 관리...",
-     "link": "https://kormedi.com/?p=2924394",
-     "t": "2026-12-15T10:05:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 5,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "각성 신호 낮춰 수면 개시·유지 돕는 불면증 치료제 '데이비고'",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424346",
-     "t": "2026-12-17T12:00:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "폐경 후 여성, 신체활동 많은 그룹서 깊은 수면 비율 약 4%p 높아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632071",
-     "t": "2026-12-17T08:14:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "“조용히 살찌우고 있었다”… 내과 의사 경고한 ‘수면 습관’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601905.html",
-     "t": "2026-12-17T02:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "하루 1만 보 걷지만 수면 점수는 평균 이하…가민 스마트워치로 본 한국",
-     "link": "https://www.donga.com/news/Health/article/all/20261216/135210011/2",
-     "t": "2026-12-16T11:45:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "수면 주기 늦어진 청년, 잠들고 깨는 시각도 더 불규칙",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631742",
-     "t": "2026-12-15T18:28:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "신약",
    "kind": "기타",
    "count": 5,
@@ -861,40 +823,6 @@
    ]
   },
   {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 4,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "무릎 퇴행성관절염, 주사 치료에도 평지 걷기 힘들다면 선택지는?",
-     "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88824",
-     "t": "2026-12-17T14:02:00+09:00",
-     "by": "ikoreanspirit.com"
-    },
-    {
-     "title": "아침 걷기 vs 저녁 걷기, 혈당 관리엔 언제가 더 나을까?",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=581986&class=27&grp=",
-     "t": "2026-12-16T20:32:00+09:00",
-     "by": "joseilbo.com"
-    },
-    {
-     "title": "“걷기도 힘들었는데, 48kg 감량” 50대 남성, 비결로 꼽은 ‘혈당 푸드...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401832.html",
-     "t": "2026-12-14T19:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "‘갱단의 나라’ 엘살바도르의 대변신…’부켈레 효과 ’로 이제는 걷기 ...",
-     "link": "https://www.chosun.com/international/international_general/2026/12/14/KC65NV4JDVHR5PHVKGSEGMB5XU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-14T14:27:00+09:00",
-     "by": "chosun.com"
-    }
-   ]
-  },
-  {
    "name": "면역력",
    "kind": "질환·증상",
    "count": 4,
@@ -923,6 +851,72 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121500967.html",
      "t": "2026-12-15T10:28:00+09:00",
      "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "우울증",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "임신 중 불안·우울증, 약물치료보다 방치가 아이에게 더 위험할 수도",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632239",
+     "t": "2026-12-17T15:00:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "제논 우울증 신약 후보, 투약 1주부터 증상 개선…이상반응으로 5명 중...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632078",
+     "t": "2026-12-17T08:36:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "“생선 많이 먹는 사람, 우울증 위험 17% 낮아”",
+     "link": "https://www.voakorea.com/a/8236842.html",
+     "t": "2026-12-17T06:55:00+09:00",
+     "by": "voakorea.com"
+    },
+    {
+     "title": "우울증·불면증 유전적 소인 높을수록 코로나19 때 보고한 증상 더 많아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632012",
+     "t": "2026-12-16T17:30:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "제주 양배추에서 발견한 유산균의 가능성… 비케이바이오, ‘다이어트엔...",
+     "link": "https://www.gosiweek.com/article/1065604044245765",
+     "t": "2026-12-16T18:10:00+09:00",
+     "by": "gosiweek.com"
+    },
+    {
+     "title": "건강 프로 끝나자마자 홈쇼핑서 '유산균·콜라겐' 판매…7월 한 달간 10...",
+     "link": "http://www.foodnews.co.kr/news/articleView.html?idxno=121453",
+     "t": "2026-12-16T16:44:00+09:00",
+     "by": "foodnews.co.kr"
+    },
+    {
+     "title": "50년 유산균 기술 축적 … 먹고 바르는 스킨케어",
+     "link": "https://www.mk.co.kr/article/12235680",
+     "t": "2026-12-16T16:09:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "유산균은 화장품으로, 콩은 피부 재생 원료로…K뷰티 뛰어든 식품업계",
+     "link": "https://www.donga.com/news/Economy/article/all/20261214/135197084/1",
+     "t": "2026-12-14T16:41:00+09:00",
+     "by": "donga.com"
     }
    ]
   },
@@ -958,6 +952,32 @@
      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216456",
      "t": "2026-12-15T16:42:00+09:00",
      "by": "thefirstmedia.net"
+    }
+   ]
+  },
+  {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "무릎 퇴행성관절염, 주사 치료에도 평지 걷기 힘들다면 선택지는?",
+     "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88824",
+     "t": "2026-12-17T14:02:00+09:00",
+     "by": "ikoreanspirit.com"
+    },
+    {
+     "title": "아침 걷기 vs 저녁 걷기, 혈당 관리엔 언제가 더 나을까?",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=581986&class=27&grp=",
+     "t": "2026-12-16T20:32:00+09:00",
+     "by": "joseilbo.com"
+    },
+    {
+     "title": "“걷기도 힘들었는데, 48kg 감량” 50대 남성, 비결로 꼽은 ‘혈당 푸드...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401832.html",
+     "t": "2026-12-14T19:01:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   },
@@ -1072,34 +1092,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601137.html",
      "t": "2026-12-16T11:01:00+09:00",
      "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "우울증",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "제논 우울증 신약 후보, 투약 1주부터 증상 개선…이상반응으로 5명 중...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632078",
-     "t": "2026-12-17T08:36:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "“생선 많이 먹는 사람, 우울증 위험 17% 낮아”",
-     "link": "https://www.voakorea.com/a/8236842.html",
-     "t": "2026-12-17T06:55:00+09:00",
-     "by": "voakorea.com"
-    },
-    {
-     "title": "우울증·불면증 유전적 소인 높을수록 코로나19 때 보고한 증상 더 많아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632012",
-     "t": "2026-12-16T17:30:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },

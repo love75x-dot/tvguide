@@ -1,21 +1,21 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-17 14:10 (한국 시간)
+갱신: 2026-12-17 15:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 296건) · 많이 다룬 방향: 주의
-- **난방** (계절 살림, 기사 95건) · 많이 다룬 방향: 절약, 주의, 추천
-- **전기요금** (생활비·절약, 기사 32건) · 많이 다룬 방향: 절약
-- **관리비** (생활비·절약, 기사 19건)
-- **동파** (계절 살림, 기사 12건) · 많이 다룬 방향: 주의, 절약
+- **김장** (계절 살림, 기사 300건) · 많이 다룬 방향: 주의
+- **난방** (계절 살림, 기사 94건) · 많이 다룬 방향: 절약, 주의, 추천
+- **전기요금** (생활비·절약, 기사 31건) · 많이 다룬 방향: 절약
+- **관리비** (생활비·절약, 기사 20건)
+- **동파** (계절 살림, 기사 13건) · 많이 다룬 방향: 주의, 절약
 - **생활용품** (주방·생활용품, 기사 9건)
 - **곰팡이** (청소·세탁, 기사 6건) · 많이 다룬 방향: 주의
 - **인테리어** (인테리어·가구, 기사 6건)
+- **절약** (생활비·절약, 기사 6건) · 많이 다룬 방향: 절약
 - **에너지바우처** (생활비·절약, 기사 5건)
-- **절약** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약
-- **조명** (인테리어·가구, 기사 5건) · 많이 다룬 방향: 방법
 - **가습기** (계절 살림, 기사 4건) · 많이 다룬 방향: 방법
 - **생활비** (생활비·절약, 기사 4건)
 - **세제** (청소·세탁, 기사 4건) · 많이 다룬 방향: 방법
 - **식탁** (인테리어·가구, 기사 4건)
+- **할인** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **여행상품** (여가·생활편의) 클릭 ▲1171% · 블로그 후기 4840026
@@ -34,23 +34,23 @@
 - 할인행사: 블프(~2026-12-24), 쓱데이, 십일절
 
 ## 최근 리빙 소식
-- 한국P&G, 임직원 가족과 연탄 2000장 나눔…에너지 취약계층 지원 (ajunews.com) https://www.ajunews.com/view/20261217105141625
-- [전자는 지금] 삼성전자, CES 2027서 북미 특화 주방가전 선보여 外 (dealsite.co.kr) https://dealsite.co.kr/articles/174855
-- 수자원公, 신임 부서장 김장 나눔 사회공헌 실천 (todayenergy.kr) https://www.todayenergy.kr/news/articleView.html?idxno=307135
-- 두산건설 위브 골프단, 임직원과 김장 나눔 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10972733?ref=naver
-- 두산건설 위브 골프단, 두산건설 임직원과 연말 맞아 ‘사랑의 김장 나... (viva100.com) https://www.viva100.com/article/20261217500869
-- 김원진 의원, 공원·녹지 유지 관리비 3억 8,935만원 증액 이끌어 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3785104
-- 2027 리빙 트렌드 한눈에… ‘홈·테이블데코페어’ 개막 (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612171342425028a1ab80668b_23
-- 두산건설, 김민솔·유현주 등 골프단과 3년째 ‘사랑의 김장 나눔’ (g-enews.com) https://www.g-enews.com/view.php?ud=2026121714003999092aa6f4cdad_1
-- 영월 영묘사, 에너지 취약계층에 연탄 1500장 기탁 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=734588
-- 고성군, 겨울철 수도계량기 동파 예방 ·누수 신고 당부 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=734580
-- SSG닷컴, 이마트 초저가 생활 용품 '와우샵' 브랜드관 17일 개설 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=454681
-- [똑똑한쇼핑] 스타필드 빌리지 청주, 롯데백화점, 이마트, NS홈쇼핑, KT알... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261217029494513
-- 소노인터내셔널, 지역 취약계층에 연말 나눔…후원금·김치· 난방 유까지 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155591
-- 두산건설, 골프단 선수들과 김장 나눔…지역사회에 온정 (ilyoseoul.co.kr) https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526628
-- 신입사원 연탄 배달 바통…수자원공사 리더들, 취약층 가구에 온정 전달 (newsmap.co.kr) https://www.newsmap.co.kr/news/articleView.html?idxno=7000
-- 한수원, 에너지 취약계층 300가구에 연탄· 난방 유 지원 (newsquest.co.kr) https://www.newsquest.co.kr/news/articleView.html?idxno=307337
-- 부산 재생에너지자립도시 동·서부산 검토…전력망 필요 (newsis.com) https://www.newsis.com/view/NISX20261217_0003912999
-- 경북도 원전·청정에너지 중심 에너지산업 대전환 가속 (kbmaeil.com) https://www.kbmaeil.com/article/20261217500271
-- 언파운디즘 “ 생활용품 민티드, 세계 소비자 일상 바꾼다” [26년 강한소... (it.donga.com) https://it.donga.com/110162/
-- 진에어·에어부산·에어서울, 연말 맞아 취약계층 150세대에 방한용품 ... (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=571711
+- 경북도, 신규원전 유치·햇빛소득마을로 에너지 지형 재편 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1028914
+- 필드 밖에서도 빛난 KLPGA의 선한 영향력…케이크 만들고 김장 담그며 따... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1740152
+- [가전 트렌드 ] 삼성전자, 美 대형 주택 건설사 '메리티지 홈즈'에 가전 ... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158436
+- 수자원공사, 신임 부서장 김장 봉사…800여 가구 지원 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=515295
+- 괴산군, 겨울철 상수도 관리 강화… 동파 예방 총력 (inews365.com) https://www.inews365.com/news/article.html?no=948520
+- “집보다 많은 자동차”…주차 스트레스에 아파트 주거만족도 뚝 (mk.co.kr) https://www.mk.co.kr/article/12236680
+- 김민솔·유현주·임희정, 김장 봉사로 따뜻한 온기 나눠…두산건설 We’... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1740139
+- KLPGA, 연말 맞아 나눔 실천…케이크 만들고 김장 봉사 (isplus.com) https://isplus.com/article/view/isp202612170097
+- 논산시, '다문화 100가구·나눔캠페인'... 성금 1천300만 원 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=520336
+- 이마트 초저가 생활 용품 온라인서도 산다…SSG닷컴 ‘와우샵’ 브랜드관... (segye.com) https://www.segye.com/newsView/20261217512810?OutUrl=naver
+- 두산건설 We've 골프단, 임직원과 김장 나눔…후원금 전달 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=732392
+- [K-소비재 3대축] 13년 연구 'NAD'부터 '세포라'까지…LG 생활 건강, 글로... (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=571811
+- 대한적십자사·KLPGA·한전, 김장 및 제빵 나눔 봉사활동 실시 (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044493
+- 세운철강 신정택 회장, 사랑의 김장 나눔 성금 3000만 원 기탁 (busan.com) https://www.busan.com/view/busan/view.php?code=2026121709025974648
+- 70개 프랜차이즈 대표였지만 7평 원룸으로 이사왔습니다 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295172&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+- 사이버대 부산디지털대, 지역사회 김장 나눔 봉사활동 참여 (busan.com) https://www.busan.com/view/busan/view.php?code=2026121714583527768
+- 서해구의회 김원진 기획행정안전위원장, 2027년 본예산 생활밀착형 조정 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2032383
+- KLPGA 선수들, 연말 맞아 제빵· 김장 등 동계 봉사활동 (yna.co.kr) https://www.yna.co.kr/view/AKR20261217130500007?input=1195m
+- 두산건설, We've 골프단 선수들과 '사랑의 김장 ' 담가 1000만원 기부 (wikileaks-kr.org) https://www.wikileaks-kr.org/news/articleView.html?idxno=196492
+- 부산디지털대, 김장 나눔으로 지역사회 이웃사랑 실천 (dhnews.co.kr) https://dhnews.co.kr/news/view/1065591925950909

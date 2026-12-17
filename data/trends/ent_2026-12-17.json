@@ -16,7 +16,8 @@
     "'40억 빚 공방' 이상민 투자자 가족 주장 나왔다 \"이혜영 함부로 얘기...",
     "이혜영, '40억' 사라진 공식입장 \"돈 아닌 이상민 사과 원했다\" [전문]",
     "고영욱은 왜 20년만에 이혜영에게 사과했을까…\"사랑했던 사람 매장\" 발언 ...",
-    "이상민은 '해명' 요구, 이혜영은 사과 수용…동문서답 결말→누리꾼 '갸우..."
+    "이상민은 '해명' 요구, 이혜영은 사과 수용…동문서답 결말→누리꾼 '갸우...",
+    "이상민도 추가 입장 안 올린다, 이혜영도 마찬가지…'40억 빚 공방' 허무하..."
    ],
    "links": [
     "https://news.nate.com/view/20261216n35309",
@@ -30,7 +31,8 @@
     "https://news.nate.com/view/20261217n01973",
     "https://news.nate.com/view/20261217n03731",
     "https://news.nate.com/view/20261217n13567",
-    "https://news.nate.com/view/20261217n10633"
+    "https://news.nate.com/view/20261217n10633",
+    "https://news.nate.com/view/20261217n21143"
    ],
    "articles": [
     {
@@ -92,10 +94,15 @@
      "title": "이상민은 '해명' 요구, 이혜영은 사과 수용…동문서답 결말→누리꾼 '갸우...",
      "link": "https://news.nate.com/view/20261217n10633",
      "media": "TV리포트"
+    },
+    {
+     "title": "이상민도 추가 입장 안 올린다, 이혜영도 마찬가지…'40억 빚 공방' 허무하...",
+     "link": "https://news.nate.com/view/20261217n21143",
+     "media": "OSEN"
     }
    ],
    "first": "00:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 1,
    "hours": [
     "00:08",
@@ -114,17 +121,18 @@
     "11:10",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 9
+    "nate_pop": 10,
+    "nate_int": 8
    },
-   "count": 12,
+   "count": 13,
    "inrank": true
   },
   {
@@ -217,11 +225,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 47
-   },
+   "now": {},
    "count": 8,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c3",
@@ -328,30 +334,35 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 46
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c5",
    "title": "서인영 유튜브 제작진, 압구정서 1억 외제차와 접촉사고 \"그냥 넘어가...",
    "titles": [
-    "서인영 유튜브 제작진, 압구정서 1억 외제차와 접촉사고 \"그냥 넘어가..."
+    "서인영 유튜브 제작진, 압구정서 1억 외제차와 접촉사고 \"그냥 넘어가...",
+    "서인영 제작진 접촉 사고, 강남 한복판서 억대 외제차와 박았다 '긴장'(개..."
    ],
    "links": [
-    "https://news.nate.com/view/20261216n34519"
+    "https://news.nate.com/view/20261216n34519",
+    "https://news.nate.com/view/20261217n21557"
    ],
    "articles": [
     {
      "title": "서인영 유튜브 제작진, 압구정서 1억 외제차와 접촉사고 \"그냥 넘어가...",
      "link": "https://news.nate.com/view/20261216n34519",
      "media": "엑스포츠뉴스"
+    },
+    {
+     "title": "서인영 제작진 접촉 사고, 강남 한복판서 억대 외제차와 박았다 '긴장'(개...",
+     "link": "https://news.nate.com/view/20261217n21557",
+     "media": "뉴스엔"
     }
    ],
    "first": "00:08",
-   "last": "11:10",
+   "last": "15:10",
    "best": 5,
    "hours": [
     "00:08",
@@ -367,15 +378,19 @@
     "09:08",
     "09:52",
     "10:08",
-    "11:10"
+    "11:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
-   "now": {},
-   "count": 1,
-   "inrank": false
+   "now": {
+    "nate_pop": 7,
+    "nate_int": 23
+   },
+   "count": 2,
+   "inrank": true
   },
   {
    "id": "c6",
@@ -448,7 +463,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 1,
    "hours": [
     "00:08",
@@ -467,15 +482,16 @@
     "11:10",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 7
+    "nate_pop": 9,
+    "nate_int": 11
    },
    "count": 3,
    "inrank": true
@@ -699,11 +715,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 37
-   },
+   "now": {},
    "count": 4,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c13",
@@ -764,7 +778,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 4,
    "hours": [
     "00:08",
@@ -783,14 +797,15 @@
     "11:10",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 38
+    "nate_int": 43
    },
    "count": 7,
    "inrank": true
@@ -877,11 +892,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 50
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c16",
@@ -953,7 +966,7 @@
     }
    ],
    "first": "00:08",
-   "last": "09:52",
+   "last": "15:10",
    "best": 11,
    "hours": [
     "00:08",
@@ -967,15 +980,18 @@
     "07:08",
     "08:10",
     "09:08",
-    "09:52"
+    "09:52",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
-   "now": {},
+   "now": {
+    "nate_int": 49
+   },
    "count": 2,
-   "inrank": false
+   "inrank": true
   },
   {
    "id": "c18",
@@ -1515,11 +1531,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 43
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c32",
@@ -1799,7 +1813,7 @@
     }
    ],
    "first": "01:10",
-   "last": "14:10",
+   "last": "15:10",
    "best": 1,
    "hours": [
     "01:10",
@@ -1817,7 +1831,8 @@
     "11:10",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
@@ -2101,7 +2116,7 @@
     }
    ],
    "first": "03:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 3,
    "hours": [
     "03:08",
@@ -2110,15 +2125,16 @@
     "11:10",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 3,
-    "nate_int": 6
+    "nate_pop": 6,
+    "nate_int": 5
    },
    "count": 4,
    "inrank": true
@@ -2311,11 +2327,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 35
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c53",
@@ -2341,7 +2355,7 @@
     }
    ],
    "first": "05:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 6,
    "hours": [
     "05:08",
@@ -2354,14 +2368,15 @@
     "11:10",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 27
+    "nate_int": 28
    },
    "count": 2,
    "inrank": true
@@ -2448,7 +2463,7 @@
     }
    ],
    "first": "07:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 1,
    "hours": [
     "07:08",
@@ -2459,14 +2474,15 @@
     "11:10",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 25
+    "nate_int": 27
    },
    "count": 2,
    "inrank": true
@@ -2495,7 +2511,7 @@
     }
    ],
    "first": "07:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 3,
    "hours": [
     "07:08",
@@ -2506,15 +2522,16 @@
     "11:10",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 25,
-    "nate_int": 24
+    "nate_pop": 19,
+    "nate_int": 26
    },
    "count": 2,
    "inrank": true
@@ -2553,11 +2570,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 42
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c59",
@@ -2644,7 +2659,7 @@
     }
    ],
    "first": "08:10",
-   "last": "14:10",
+   "last": "15:10",
    "best": 4,
    "hours": [
     "08:10",
@@ -2654,15 +2669,16 @@
     "11:10",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 15
+    "nate_pop": 21,
+    "nate_int": 17
    },
    "count": 1,
    "inrank": true
@@ -2717,7 +2733,7 @@
     }
    ],
    "first": "08:10",
-   "last": "14:10",
+   "last": "15:10",
    "best": 15,
    "hours": [
     "08:10",
@@ -2727,15 +2743,15 @@
     "11:10",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 30,
-    "nate_int": 34
+    "nate_int": 41
    },
    "count": 1,
    "inrank": true
@@ -2764,7 +2780,7 @@
     }
    ],
    "first": "08:10",
-   "last": "14:10",
+   "last": "15:10",
    "best": 17,
    "hours": [
     "08:10",
@@ -2774,15 +2790,16 @@
     "11:10",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 24,
-    "nate_int": 22
+    "nate_pop": 20,
+    "nate_int": 21
    },
    "count": 2,
    "inrank": true
@@ -2804,7 +2821,7 @@
     }
    ],
    "first": "08:10",
-   "last": "14:10",
+   "last": "15:10",
    "best": 22,
    "hours": [
     "08:10",
@@ -2814,14 +2831,15 @@
     "11:10",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 41
+    "nate_int": 42
    },
    "count": 1,
    "inrank": true
@@ -2901,7 +2919,7 @@
     }
    ],
    "first": "09:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 1,
    "hours": [
     "09:08",
@@ -2910,15 +2928,16 @@
     "11:10",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 17,
-    "nate_int": 17
+    "nate_pop": 22,
+    "nate_int": 25
    },
    "count": 1,
    "inrank": true
@@ -2940,7 +2959,7 @@
     }
    ],
    "first": "09:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 5,
    "hours": [
     "09:08",
@@ -2949,15 +2968,15 @@
     "11:10",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 28,
-    "nate_int": 30
+    "nate_int": 37
    },
    "count": 1,
    "inrank": true
@@ -2979,7 +2998,7 @@
     }
    ],
    "first": "09:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 7,
    "hours": [
     "09:08",
@@ -2988,15 +3007,16 @@
     "11:10",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 19,
-    "nate_int": 28
+    "nate_pop": 29,
+    "nate_int": 29
    },
    "count": 1,
    "inrank": true
@@ -3097,7 +3117,7 @@
     }
    ],
    "first": "09:52",
-   "last": "14:10",
+   "last": "15:10",
    "best": 1,
    "hours": [
     "09:52",
@@ -3105,15 +3125,16 @@
     "11:10",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
-    "nate_int": 12
+    "nate_pop": 15,
+    "nate_int": 16
    },
    "count": 3,
    "inrank": true
@@ -3142,7 +3163,7 @@
     }
    ],
    "first": "09:52",
-   "last": "14:10",
+   "last": "15:10",
    "best": 3,
    "hours": [
     "09:52",
@@ -3150,15 +3171,16 @@
     "11:10",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 5
+    "nate_pop": 14,
+    "nate_int": 6
    },
    "count": 2,
    "inrank": true
@@ -3180,7 +3202,7 @@
     }
    ],
    "first": "09:52",
-   "last": "14:10",
+   "last": "15:10",
    "best": 13,
    "hours": [
     "09:52",
@@ -3188,14 +3210,15 @@
     "11:10",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 26
+    "nate_int": 44
    },
    "count": 1,
    "inrank": true
@@ -3251,7 +3274,7 @@
     }
    ],
    "first": "09:52",
-   "last": "14:10",
+   "last": "15:10",
    "best": 23,
    "hours": [
     "09:52",
@@ -3259,15 +3282,15 @@
     "11:10",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 29,
-    "nate_int": 32
+    "nate_int": 39
    },
    "count": 1,
    "inrank": true
@@ -3276,35 +3299,43 @@
    "id": "c78",
    "title": "\"이렇게 매력 없을 수 있나\"…김영란, 남배우 공개 저격",
    "titles": [
-    "\"이렇게 매력 없을 수 있나\"…김영란, 남배우 공개 저격"
+    "\"이렇게 매력 없을 수 있나\"…김영란, 남배우 공개 저격",
+    "'70세' 대선배 김영란, 특정 男배우 공개 저격…\"예의 없다\" vs \"솔직하다..."
    ],
    "links": [
-    "https://news.nate.com/view/20261217n11872"
+    "https://news.nate.com/view/20261217n11872",
+    "https://news.nate.com/view/20261217n20086"
    ],
    "articles": [
     {
      "title": "\"이렇게 매력 없을 수 있나\"…김영란, 남배우 공개 저격",
      "link": "https://news.nate.com/view/20261217n11872",
      "media": "머니투데이"
+    },
+    {
+     "title": "'70세' 대선배 김영란, 특정 男배우 공개 저격…\"예의 없다\" vs \"솔직하다...",
+     "link": "https://news.nate.com/view/20261217n20086",
+     "media": "TV리포트"
     }
    ],
    "first": "11:10",
-   "last": "14:10",
+   "last": "15:10",
    "best": 4,
    "hours": [
     "11:10",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 40
+    "nate_int": 22
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -3324,21 +3355,22 @@
     }
    ],
    "first": "11:10",
-   "last": "14:10",
+   "last": "15:10",
    "best": 5,
    "hours": [
     "11:10",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 15,
-    "nate_int": 16
+    "nate_pop": 28,
+    "nate_int": 18
    },
    "count": 1,
    "inrank": true
@@ -3360,21 +3392,22 @@
     }
    ],
    "first": "11:10",
-   "last": "14:10",
+   "last": "15:10",
    "best": 5,
    "hours": [
     "11:10",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 13
+    "nate_pop": 17,
+    "nate_int": 14
    },
    "count": 1,
    "inrank": true
@@ -3396,21 +3429,22 @@
     }
    ],
    "first": "11:10",
-   "last": "14:10",
+   "last": "15:10",
    "best": 6,
    "hours": [
     "11:10",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 7,
-    "nate_int": 11
+    "nate_pop": 13,
+    "nate_int": 19
    },
    "count": 1,
    "inrank": true
@@ -3432,21 +3466,22 @@
     }
    ],
    "first": "11:10",
-   "last": "14:10",
+   "last": "15:10",
    "best": 21,
    "hours": [
     "11:10",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 21
+    "nate_pop": 27,
+    "nate_int": 30
    },
    "count": 1,
    "inrank": true
@@ -3468,12 +3503,13 @@
     }
    ],
    "first": "12:10",
-   "last": "14:10",
+   "last": "15:10",
    "best": 12,
    "hours": [
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
@@ -3502,20 +3538,21 @@
     }
    ],
    "first": "12:10",
-   "last": "14:10",
+   "last": "15:10",
    "best": 8,
    "hours": [
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 14
+    "nate_pop": 18,
+    "nate_int": 20
    },
    "count": 1,
    "inrank": true
@@ -3524,25 +3561,33 @@
    "id": "c85",
    "title": "'하트시그널2' 김현우, 향수 추천 요청에 \"나보다 돈 있냐\" 발언 도마위",
    "titles": [
-    "'하트시그널2' 김현우, 향수 추천 요청에 \"나보다 돈 있냐\" 발언 도마위"
+    "'하트시그널2' 김현우, 향수 추천 요청에 \"나보다 돈 있냐\" 발언 도마위",
+    "'하트시그널2' 김현우, 취중 라이브 막말 \"나보다 돈 있냐\""
    ],
    "links": [
-    "https://news.nate.com/view/20261217n15189"
+    "https://news.nate.com/view/20261217n15189",
+    "https://news.nate.com/view/20261217n19580"
    ],
    "articles": [
     {
      "title": "'하트시그널2' 김현우, 향수 추천 요청에 \"나보다 돈 있냐\" 발언 도마위",
      "link": "https://news.nate.com/view/20261217n15189",
      "media": "아시아투데이"
+    },
+    {
+     "title": "'하트시그널2' 김현우, 취중 라이브 막말 \"나보다 돈 있냐\"",
+     "link": "https://news.nate.com/view/20261217n19580",
+     "media": "뉴시스"
     }
    ],
    "first": "12:10",
-   "last": "14:10",
+   "last": "15:10",
    "best": 3,
    "hours": [
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
@@ -3552,7 +3597,7 @@
     "nate_pop": 4,
     "nate_int": 3
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -3622,18 +3667,19 @@
     }
    ],
    "first": "13:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 2,
    "hours": [
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 2,
+    "nate_pop": 3,
     "nate_int": 2
    },
    "count": 4,
@@ -3643,34 +3689,42 @@
    "id": "c88",
    "title": "강호동, 조혜련 母 칠순에 1020만원 냈지만…10만원 3장 내려다 실수 \"돌려...",
    "titles": [
-    "강호동, 조혜련 母 칠순에 1020만원 냈지만…10만원 3장 내려다 실수 \"돌려..."
+    "강호동, 조혜련 母 칠순에 1020만원 냈지만…10만원 3장 내려다 실수 \"돌려...",
+    "조혜련, 어머니 칠순에 강호동 1020만 원 축의…\"전화 와서 돌려달라고\""
    ],
    "links": [
-    "https://news.nate.com/view/20261217n16842"
+    "https://news.nate.com/view/20261217n16842",
+    "https://news.nate.com/view/20261217n21925"
    ],
    "articles": [
     {
      "title": "강호동, 조혜련 母 칠순에 1020만원 냈지만…10만원 3장 내려다 실수 \"돌려...",
      "link": "https://news.nate.com/view/20261217n16842",
      "media": "스포츠조선"
+    },
+    {
+     "title": "조혜련, 어머니 칠순에 강호동 1020만 원 축의…\"전화 와서 돌려달라고\"",
+     "link": "https://news.nate.com/view/20261217n21925",
+     "media": "뉴스1"
     }
    ],
    "first": "13:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 6,
    "hours": [
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 6,
-    "nate_int": 8
+    "nate_pop": 23,
+    "nate_int": 15
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -3690,19 +3744,19 @@
     }
    ],
    "first": "13:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 16,
    "hours": [
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 16,
-    "nate_int": 18
+    "nate_int": 36
    },
    "count": 1,
    "inrank": true
@@ -3724,18 +3778,179 @@
     }
    ],
    "first": "14:10",
-   "last": "14:10",
+   "last": "15:10",
    "best": 22,
    "hours": [
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 29
+    "nate_int": 32
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c91",
+   "title": "이승기, 11년 전 열애까지 굳이…배려 없었던 무편집 영상 [엑's 이슈...",
+   "titles": [
+    "이승기, 11년 전 열애까지 굳이…배려 없었던 무편집 영상 [엑's 이슈..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261217n14651"
+   ],
+   "articles": [
+    {
+     "title": "이승기, 11년 전 열애까지 굳이…배려 없었던 무편집 영상 [엑's 이슈...",
+     "link": "https://news.nate.com/view/20261217n14651",
+     "media": "엑스포츠뉴스"
+    }
+   ],
+   "first": "15:10",
+   "last": "15:10",
+   "best": 2,
+   "hours": [
+    "15:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 2,
+    "nate_int": 4
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c92",
+   "title": "\"수십명 기다리게 하고 자기 일 봐\" 박근형, 스타병 걸린 후배 만행 폭...",
+   "titles": [
+    "\"수십명 기다리게 하고 자기 일 봐\" 박근형, 스타병 걸린 후배 만행 폭..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261217n20591"
+   ],
+   "articles": [
+    {
+     "title": "\"수십명 기다리게 하고 자기 일 봐\" 박근형, 스타병 걸린 후배 만행 폭...",
+     "link": "https://news.nate.com/view/20261217n20591",
+     "media": "뉴스엔"
+    }
+   ],
+   "first": "15:10",
+   "last": "15:10",
+   "best": 5,
+   "hours": [
+    "15:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 5,
+    "nate_int": 12
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c93",
+   "title": "송혜교, '담배·욕설' 논란에도 화제성 1위…장나라 제쳤다",
+   "titles": [
+    "송혜교, '담배·욕설' 논란에도 화제성 1위…장나라 제쳤다"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261217n20142"
+   ],
+   "articles": [
+    {
+     "title": "송혜교, '담배·욕설' 논란에도 화제성 1위…장나라 제쳤다",
+     "link": "https://news.nate.com/view/20261217n20142",
+     "media": "스타투데이"
+    }
+   ],
+   "first": "15:10",
+   "last": "15:10",
+   "best": 12,
+   "hours": [
+    "15:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 12,
+    "nate_int": 13
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c94",
+   "title": "\"물티슈까지 사다 줬는데 뒷담화?\"…KBS 공채 개그맨, 민폐 연예인 후배 ...",
+   "titles": [
+    "\"물티슈까지 사다 줬는데 뒷담화?\"…KBS 공채 개그맨, 민폐 연예인 후배 ..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261217n22129"
+   ],
+   "articles": [
+    {
+     "title": "\"물티슈까지 사다 줬는데 뒷담화?\"…KBS 공채 개그맨, 민폐 연예인 후배 ...",
+     "link": "https://news.nate.com/view/20261217n22129",
+     "media": "마이데일리"
+    }
+   ],
+   "first": "15:10",
+   "last": "15:10",
+   "best": 26,
+   "hours": [
+    "15:10"
+   ],
+   "srcs": [
+    "nate_pop"
+   ],
+   "now": {
+    "nate_pop": 26
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c95",
+   "title": "오은영, 민낯으로 채시라 알리 만났다…카메라 밖에서도 한결같은 사자마리",
+   "titles": [
+    "오은영, 민낯으로 채시라 알리 만났다…카메라 밖에서도 한결같은 사자마리"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261217n19458"
+   ],
+   "articles": [
+    {
+     "title": "오은영, 민낯으로 채시라 알리 만났다…카메라 밖에서도 한결같은 사자마리",
+     "link": "https://news.nate.com/view/20261217n19458",
+     "media": "뉴스엔"
+    }
+   ],
+   "first": "15:10",
+   "last": "15:10",
+   "best": 46,
+   "hours": [
+    "15:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 46
    },
    "count": 1,
    "inrank": true
@@ -3877,9 +4092,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "15:10",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-17T14:10:46.611704+09:00",
+ "updated": "2026-12-17T15:10:41.846493+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

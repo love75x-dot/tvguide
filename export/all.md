@@ -108,6 +108,10 @@
    - ‘세련된 외모’로 돌아온 신형 싼타페, 계약 개시…3856만원부터 https://www.dt.co.kr/article/12101311?ref=naver
    - 현대차, ‘더 뉴 싼타페’ 계약 개시…가솔린 3856만원·하이브리드 431... https://www.socialvalue.kr/news/view/1065576348954844
    - 현대 자동차 , '더 뉴 싼타페' 계약 개시...가솔린 3856만원·하이브리드 ... https://www.womentimes.co.kr/news/articleView.html?idxno=108946
+6. **중국차** (언론사 16곳)
+   - '중국차 수입·판매·제조 금지'…미 상원 이어 하원도 가결 https://news.sbs.co.kr/news/endPage.do?news_id=N1008899419&plink=ORI&cooper=NAVER
+   - 그랑 콜레오스로 결실 본 르노와 지리... 이제 중국차 국내 판매까지 손... https://www.insight.co.kr/news/586654
+   - 중국차에 밀리고 EU 규제엔 불똥 … 현대차 전기차 '이중고' https://www.safetimes.co.kr/news/articleView.html?idxno=248737
 
 ## 지금 화제인 차
 - **싼타페** 기사 73건 · 가격 공개, 출시
@@ -290,6 +294,7 @@
 - **콩나물** (편스토랑)
 
 ## 최근 방송·유튜브 레시피 기사
+- '흑백 요리 사' 손종원 식당 올해 두 차례 가격 인상…디너 코스 31만원 (newsis.com) https://www.newsis.com/view/NISX20261218_0003914196
 - 도나텔라 베르사체가 가장 사랑하는 요리, 봉골레 스파게티 만드는 법 (vogue.co.kr) https://www.vogue.co.kr/2026/12/18/%eb%8f%84%eb%82%98%ed%85%94%eb%9d%bc-%eb%b2%a0%eb%a5%b4%ec%82%ac%ec%b2%b4%ea%b0%80-%ea%b0%80%ec%9e%a5-%ec%82%ac%eb%9e%91%ed%95%98%eb%8a%94-%ec%9a%94%eb%a6%ac-%eb%b4%89%ea%b3%a8%eb%a0%88-%ec%8a%a4/?utm_source=naver&utm_medium=partnership
 - '편스토랑' 전인화, 유동근 반찬 투정 3일 파업→'장혁 닮은꼴' 아들 동... (ize.co.kr) https://www.ize.co.kr/news/articleView.html?idxno=83692
 - ' 편스토랑 ' 전인화 집밥 레시피 공개 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16303479
@@ -317,6 +322,7 @@
 - **우유** (식품·제철, 기사 20건) · 많이 다룬 방향: 먹는 법, 효능
 - **치매** (질환·증상, 기사 19건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
 - **당뇨** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **혈압** (질환·증상, 기사 14건) · 많이 다룬 방향: 에 좋은
 - **다이어트** (운동·생활, 기사 13건) · 많이 다룬 방향: 먹는 법
 - **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은
 - **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법

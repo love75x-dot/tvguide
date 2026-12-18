@@ -6,6 +6,7 @@
 - **콩나물** (편스토랑)
 
 ## 최근 방송·유튜브 레시피 기사
+- '흑백 요리 사' 손종원 식당 올해 두 차례 가격 인상…디너 코스 31만원 (newsis.com) https://www.newsis.com/view/NISX20261218_0003914196
 - 도나텔라 베르사체가 가장 사랑하는 요리, 봉골레 스파게티 만드는 법 (vogue.co.kr) https://www.vogue.co.kr/2026/12/18/%eb%8f%84%eb%82%98%ed%85%94%eb%9d%bc-%eb%b2%a0%eb%a5%b4%ec%82%ac%ec%b2%b4%ea%b0%80-%ea%b0%80%ec%9e%a5-%ec%82%ac%eb%9e%91%ed%95%98%eb%8a%94-%ec%9a%94%eb%a6%ac-%eb%b4%89%ea%b3%a8%eb%a0%88-%ec%8a%a4/?utm_source=naver&utm_medium=partnership
 - '편스토랑' 전인화, 유동근 반찬 투정 3일 파업→'장혁 닮은꼴' 아들 동... (ize.co.kr) https://www.ize.co.kr/news/articleView.html?idxno=83692
 - ' 편스토랑 ' 전인화 집밥 레시피 공개 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16303479

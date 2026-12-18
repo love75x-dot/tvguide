@@ -25,6 +25,10 @@
    - ‘세련된 외모’로 돌아온 신형 싼타페, 계약 개시…3856만원부터 https://www.dt.co.kr/article/12101311?ref=naver
    - 현대차, ‘더 뉴 싼타페’ 계약 개시…가솔린 3856만원·하이브리드 431... https://www.socialvalue.kr/news/view/1065576348954844
    - 현대 자동차 , '더 뉴 싼타페' 계약 개시...가솔린 3856만원·하이브리드 ... https://www.womentimes.co.kr/news/articleView.html?idxno=108946
+6. **중국차** (언론사 16곳)
+   - '중국차 수입·판매·제조 금지'…미 상원 이어 하원도 가결 https://news.sbs.co.kr/news/endPage.do?news_id=N1008899419&plink=ORI&cooper=NAVER
+   - 그랑 콜레오스로 결실 본 르노와 지리... 이제 중국차 국내 판매까지 손... https://www.insight.co.kr/news/586654
+   - 중국차에 밀리고 EU 규제엔 불똥 … 현대차 전기차 '이중고' https://www.safetimes.co.kr/news/articleView.html?idxno=248737
 
 ## 지금 화제인 차
 - **싼타페** 기사 73건 · 가격 공개, 출시

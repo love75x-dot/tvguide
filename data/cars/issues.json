@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-18T20:10:28.634752+09:00",
+ "updated": "2026-12-18T21:10:53.293455+09:00",
  "car": [
   {
    "name": "현대차그룹 새만금",
-   "count": 61,
+   "count": 60,
    "items": [
     {
      "title": "현대차그룹, 새만금 AI 데이터센터에 10조원 투자…내년 3월 착공",
@@ -39,8 +39,14 @@
   },
   {
    "name": "자율주행",
-   "count": 39,
+   "count": 38,
    "items": [
+    {
+     "title": "새만금 AI 데이터센터 내년 3월 착공… 자율주행 ·로봇 기술 거점으로 육...",
+     "link": "https://www.donga.com/news/Economy/article/all/20261218/135228267/1",
+     "t": "2026-12-18T20:15:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "\"아이오닉5 200대로 L4 자율주행 실증\"…현대차·기아, 광주서 기술 고도...",
      "link": "https://www.gpkorea.com/news/articleView.html?idxno=149790",
@@ -64,19 +70,19 @@
      "link": "https://www.mk.co.kr/article/12237944",
      "t": "2026-12-18T17:15:00+09:00",
      "by": "mk.co.kr"
-    },
-    {
-     "title": "자율주행 차 3,000대 도로에…2027년 무인화·2028년 로보택시 전환",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637528",
-     "t": "2026-12-18T17:06:00+09:00",
-     "by": "cbci.co.kr"
     }
    ]
   },
   {
    "name": "현대차 새만금",
-   "count": 11,
+   "count": 12,
    "items": [
+    {
+     "title": "자동차 미래는 공장 아닌 데이터…현대차, 새만금에 10조 베팅",
+     "link": "https://www.dongponews.net/news/articleView.html?idxno=62398",
+     "t": "2026-12-18T20:58:00+09:00",
+     "by": "dongponews.net"
+    },
     {
      "title": "현대차, 새만금 AI 데이터센터에 10조 베팅…피지컬 AI 거점으로",
      "link": "https://www.mk.co.kr/article/12237883",
@@ -100,12 +106,6 @@
      "link": "http://www.4th.kr/news/articleView.html?idxno=2124490",
      "t": "2026-12-18T15:34:00+09:00",
      "by": "4th.kr"
-    },
-    {
-     "title": "현대차 새만금 AI 데이터센터 사업비 5.8조서 10조원으로",
-     "link": "https://www.chosun.com/economy/industry-company/2026/12/18/ZCAQRQJUWNGEDPZNPJVZYWG2VI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-18T15:33:00+09:00",
-     "by": "chosun.com"
     }
    ]
   },
@@ -147,7 +147,7 @@
   },
   {
    "name": "로봇",
-   "count": 20,
+   "count": 19,
    "items": [
     {
      "title": "새만금 AI 데이터센터 내년 3월 착공… 자율주행 ·로봇 기술 거점으로 육...",

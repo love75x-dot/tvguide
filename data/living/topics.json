@@ -1,15 +1,27 @@
 {
- "updated": "2026-12-18T20:10:28.634752+09:00",
+ "updated": "2026-12-18T21:10:53.293455+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 252,
+   "count": 251,
    "angles": [
     "추천",
     "주의"
    ],
    "items": [
+    {
+     "title": "남미륵사, 1만 5천 포기 이웃사랑 김장 나눔",
+     "link": "https://www.yna.co.kr/view/PYH20261218175900013?input=1196m",
+     "t": "2026-12-18T20:36:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "SK, 취약계층에 김장 김치 2만4920포기 전달…31년간 141만 포기 나눔",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612182016205895204ead0791_12",
+     "t": "2026-12-18T20:18:00+09:00",
+     "by": "lawissue.co.kr"
+    },
     {
      "title": "신천지자원봉사단 창원지부, 국가유공자 김장 김치 600kg 전달",
      "link": "https://www.mhns.co.kr/news/articleView.html?idxno=773200",
@@ -27,25 +39,13 @@
      "link": "http://www.sisacast.kr/news/articleView.html?idxno=103406",
      "t": "2026-12-18T18:20:00+09:00",
      "by": "sisacast.kr"
-    },
-    {
-     "title": "송년회 대신 김장 나눔…아주IB투자, 김장 봉사활동 진행",
-     "link": "https://view.asiae.co.kr/article/2026121818074960198",
-     "t": "2026-12-18T18:07:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "SK, 김장 김치 2만4920포기 취약계층 전달…사회적기업과 나눔",
-     "link": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52216",
-     "t": "2026-12-18T17:58:00+09:00",
-     "by": "1conomynews.co.kr"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 115,
+   "count": 116,
    "angles": [
     "절약",
     "주의",
@@ -57,6 +57,12 @@
      "link": "https://www.kbsm.net/news/view.php?idx=546592",
      "t": "2026-12-18T20:06:00+09:00",
      "by": "kbsm.net"
+    },
+    {
+     "title": "실내 난방 많은 겨울철 눈 건조‧가려움에 눈곱…\"여기\" 살펴야",
+     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60487",
+     "t": "2026-12-18T18:32:00+09:00",
+     "by": "koreahealthlog.com"
     },
     {
      "title": "음성소방서 “ 난방 용품 사용 중 작은 이상 징후도 주의해야”",
@@ -75,12 +81,6 @@
      "link": "https://www.nongmin.com/article/20261217500514",
      "t": "2026-12-18T16:21:00+09:00",
      "by": "nongmin.com"
-    },
-    {
-     "title": "롯데하이마트, 한파 대비 난방 용품 판매 강화",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=270481",
-     "t": "2026-12-18T16:12:00+09:00",
-     "by": "finomy.com"
     }
    ]
   },
@@ -127,9 +127,15 @@
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 12,
+   "count": 13,
    "angles": [],
    "items": [
+    {
+     "title": "남양주시, 전국 최초 '아파트과' 만든다… 관리비 절감·노후단지 지원 ...",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=155842",
+     "t": "2026-12-18T20:40:00+09:00",
+     "by": "bizwnews.com"
+    },
     {
      "title": "[의정 목소리] 수원 공유킥보드 1만5500대… 관리비 는 시민 몫, 수익은 업...",
      "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1339681",
@@ -153,12 +159,6 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3785104",
      "t": "2026-12-17T14:08:00+09:00",
      "by": "gukjenews.com"
-    },
-    {
-     "title": "아파트 장기수선충당금 5년 새 45.7% 증가, 관리비 의 9.7% 차지",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=202612171112406425205868f676_30",
-     "t": "2026-12-17T11:18:00+09:00",
-     "by": "beyondpost.co.kr"
     }
    ]
   },
@@ -853,18 +853,16 @@
    ]
   },
   {
-   "name": "락스",
+   "name": "대청소",
    "kind": "청소·세탁",
    "count": 1,
-   "angles": [
-    "방법"
-   ],
+   "angles": [],
    "items": [
     {
-     "title": "[위키 꿀팁 ] 변기 경첩의 누런 때는 '면봉'으로 닦아보세요, 락스 안 써도...",
-     "link": "https://www.wikitree.co.kr/articles/1183542",
-     "t": "2026-12-15T20:42:00+09:00",
-     "by": "wikitree.co.kr"
+     "title": "“미안하다, 버릴게요” 츄, 연말 대청소 중 냉동실서 발견한 3년전 식...",
+     "link": "https://www.sportsseoul.com/news/read/1657577?ref=naver",
+     "t": "2026-12-18T20:28:00+09:00",
+     "by": "sportsseoul.com"
     }
    ]
   }

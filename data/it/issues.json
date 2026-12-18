@@ -1,82 +1,88 @@
 {
- "updated": "2026-12-18T20:10:28.634752+09:00",
+ "updated": "2026-12-18T21:10:53.293455+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 48,
+   "count": 51,
    "items": [
+    {
+     "title": "저축은행중앙회 광고심의시스템 해킹 … 직원 개인정보 유출",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003789",
+     "t": "2026-12-18T21:04:00+09:00",
+     "by": "it.chosun.com"
+    },
+    {
+     "title": "저축은행중앙회 광고심의시스템도 해킹 으로 개인정보 유출",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324793&inflow=N",
+     "t": "2026-12-18T20:40:00+09:00",
+     "by": "newstomato.com"
+    },
+    {
+     "title": "저축은행중앙회, 광고심의시스템 해킹 ··· 정보 유출",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506329",
+     "t": "2026-12-18T20:37:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
+    {
+     "title": "\"AI 공격에 AI로 대응\"… 해킹 법정형 2배",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547651",
+     "t": "2026-12-18T20:26:00+09:00",
+     "by": "obsnews.co.kr"
+    },
     {
      "title": "저축은행중앙회 광고심의시스템 해킹 공격에 직원 개인정보 유출",
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450388",
      "t": "2026-12-18T20:10:00+09:00",
      "by": "einfomax.co.kr"
-    },
-    {
-     "title": "상상인플러스저축은행, 해킹 에 고객 정보 유출",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506316",
-     "t": "2026-12-18T19:47:00+09:00",
-     "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "저축은행 광고심의 시스템 해킹 …이용자 개인정보 유출",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096916",
-     "t": "2026-12-18T19:44:00+09:00",
-     "by": "shinailbo.co.kr"
-    },
-    {
-     "title": "저축은행중앙회 광고심의시스템도 해킹 피해… 개인정보 유출",
-     "link": "https://www.newsis.com/view/NISX20261218_0003915677",
-     "t": "2026-12-18T19:28:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "소노스테이션 '아임레디몰' 해킹 사고···협력사 임직원 계정 정보 유...",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42347",
-     "t": "2026-12-18T19:28:00+09:00",
-     "by": "globale.co.kr"
     }
    ]
   },
   {
    "name": "유출",
-   "count": 40,
+   "count": 45,
    "items": [
     {
-     "title": "저축은행중앙회 광고심의시스템 해킹 공격에 직원 개인정보 유출",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450388",
-     "t": "2026-12-18T20:10:00+09:00",
-     "by": "einfomax.co.kr"
+     "title": "저축은행중앙회 광고심의시스템 해킹 … 직원 개인정보 유출",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003789",
+     "t": "2026-12-18T21:04:00+09:00",
+     "by": "it.chosun.com"
     },
     {
-     "title": "상상인플러스저축은행, 해킹 에 고객 정보 유출",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506316",
-     "t": "2026-12-18T19:47:00+09:00",
+     "title": "경희대, 전화번호·주민등록번호 등 개인정보 유출 …경위·범위 조사 중",
+     "link": "https://www.mt.co.kr/society/2026/12/18/2026121820321988996",
+     "t": "2026-12-18T20:56:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "계좌·비밀번호까지…상상인플러스저축은행, 고객 정보 유출 뒤늦게 확...",
+     "link": "https://www.segye.com/newsView/20261218514506?OutUrl=naver",
+     "t": "2026-12-18T20:41:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "저축은행중앙회 광고심의시스템도 해킹 으로 개인정보 유출",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324793&inflow=N",
+     "t": "2026-12-18T20:40:00+09:00",
+     "by": "newstomato.com"
+    },
+    {
+     "title": "저축은행중앙회, 광고심의시스템 해킹 ··· 정보 유출",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506329",
+     "t": "2026-12-18T20:37:00+09:00",
      "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "저축은행 광고심의 시스템 해킹 …이용자 개인정보 유출",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096916",
-     "t": "2026-12-18T19:44:00+09:00",
-     "by": "shinailbo.co.kr"
-    },
-    {
-     "title": "저축은행중앙회, 개인정보 유출 ···\"피해 규모 조사 중\"",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=162966",
-     "t": "2026-12-18T19:30:00+09:00",
-     "by": "smartbizn.com"
-    },
-    {
-     "title": "저축은행중앙회 광고심의시스템도 해킹 피해… 개인정보 유출",
-     "link": "https://www.newsis.com/view/NISX20261218_0003915677",
-     "t": "2026-12-18T19:28:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
   {
    "name": "모두",
-   "count": 28,
+   "count": 26,
    "items": [
+    {
+     "title": "'모두의 AI ' 사흘간 일평균 203만명 접속…63만명은 프롬프트 입력도",
+     "link": "https://www.dailian.co.kr/news/view/1729354/?sc=Naver",
+     "t": "2026-12-18T20:19:00+09:00",
+     "by": "dailian.co.kr"
+    },
     {
      "title": "‘모두의 AI ’ 출시 사흘간 하루 평균 203만명 접속…실제 질문 이용자...",
      "link": "https://byline.network/?p=9004111222632634",
@@ -100,54 +106,12 @@
      "link": "https://www.segye.com/newsView/20261218512915?OutUrl=naver",
      "t": "2026-12-18T19:02:00+09:00",
      "by": "segye.com"
-    },
-    {
-     "title": "배경훈 \"'모두의 AI ' 여러 나라가 주목…중동·중앙亞 수출 모색\"",
-     "link": "https://www.jasm.co.kr/news/view/328651/?sc=Naver",
-     "t": "2026-12-18T18:50:00+09:00",
-     "by": "jasm.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "보안",
-   "count": 24,
-   "items": [
-    {
-     "title": "\"AI 에이전트 해킹을 역으로 이용\"…강원랜드 新 보안 기술 주목",
-     "link": "https://www.news1.kr/local/kangwon/6392112",
-     "t": "2026-12-18T19:16:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "포스코이앤씨마저…건설업계 사이버 보안 '비상'",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026121819094467927",
-     "t": "2026-12-18T19:12:00+09:00",
-     "by": "newsway.co.kr"
-    },
-    {
-     "title": "해킹 위협에 금융권 조직개편…보안도 내부통제로",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124518",
-     "t": "2026-12-18T19:00:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "'AI 정부 실험실' 해킹 에 개발과제 69개 유출 …행안부 “보안 관리 강화...",
-     "link": "https://www.etnews.com/20261218000446",
-     "t": "2026-12-18T18:11:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "LG 4개 계열사 임직원 ID 유출 정황···그룹 보안 체계 점검 과제",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751097",
-     "t": "2026-12-18T18:01:00+09:00",
-     "by": "polinews.co.kr"
     }
    ]
   },
   {
    "name": "게임",
-   "count": 24,
+   "count": 23,
    "items": [
     {
      "title": "엠 게임 , 자기주식 41만 6834주 소각... 올해 주주환원 약 124억 원",
@@ -182,38 +146,74 @@
    ]
   },
   {
-   "name": "반도체",
-   "count": 18,
+   "name": "보안",
+   "count": 22,
    "items": [
     {
-     "title": "앰코테크놀로지코리아, 송도 반도체 테스트동 준공",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786698",
-     "t": "2026-12-18T19:30:00+09:00",
-     "by": "gukjenews.com"
+     "title": "\"AI 에이전트 해킹을 역으로 이용\"…강원랜드 新 보안 기술 주목",
+     "link": "https://www.news1.kr/local/kangwon/6392112",
+     "t": "2026-12-18T19:16:00+09:00",
+     "by": "news1.kr"
     },
     {
-     "title": "앰코테크놀로지, 송도 반도체 테스트동 준공… 내년 양산 돌입",
-     "link": "https://biz.heraldcorp.com/article/10974371?ref=naver",
-     "t": "2026-12-18T18:45:00+09:00",
-     "by": "biz.heraldcorp.com"
+     "title": "포스코이앤씨마저…건설업계 사이버 보안 '비상'",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026121819094467927",
+     "t": "2026-12-18T19:12:00+09:00",
+     "by": "newsway.co.kr"
     },
     {
-     "title": "[2027 중국전망] AGI·휴머노이드 시대, \"中 반도체 진격, 칩 성능 넘어...",
-     "link": "https://www.newspim.com/news/view/20261218001115",
-     "t": "2026-12-18T18:22:00+09:00",
-     "by": "newspim.com"
+     "title": "해킹 위협에 금융권 조직개편…보안도 내부통제로",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124518",
+     "t": "2026-12-18T19:00:00+09:00",
+     "by": "4th.kr"
     },
     {
-     "title": "[기자수첩] 반도체 장비, 중국 특수의 유효기간",
-     "link": "https://www.thelec.kr/news/articleView.html?idxno=67053",
-     "t": "2026-12-18T18:16:00+09:00",
-     "by": "thelec.kr"
+     "title": "'AI 정부 실험실' 해킹 에 개발과제 69개 유출 …행안부 “보안 관리 강화...",
+     "link": "https://www.etnews.com/20261218000446",
+     "t": "2026-12-18T18:11:00+09:00",
+     "by": "etnews.com"
     },
     {
-     "title": "SK스퀘어, FSK L&S 지분 SK네트웍스에 매각…AI· 반도체 투자 집중",
-     "link": "https://www.bloter.net/news/articleView.html?idxno=681867",
-     "t": "2026-12-18T18:08:00+09:00",
-     "by": "bloter.net"
+     "title": "LG 4개 계열사 임직원 ID 유출 정황···그룹 보안 체계 점검 과제",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751097",
+     "t": "2026-12-18T18:01:00+09:00",
+     "by": "polinews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "정보",
+   "count": 19,
+   "items": [
+    {
+     "title": "우리금융, 조직개편 단행…성장·포용금융· 정보 보호에 방점",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891292",
+     "t": "2026-12-18T21:08:00+09:00",
+     "by": "getnews.co.kr"
+    },
+    {
+     "title": "행안부, 공공개발산출물 저장소 외부인 무단 접속 사과…\"개인 정보는 ...",
+     "link": "https://www.public25.com/news/articleView.html?idxno=60508",
+     "t": "2026-12-18T21:06:00+09:00",
+     "by": "public25.com"
+    },
+    {
+     "title": "계좌·비밀번호까지…상상인플러스저축은행, 고객 정보 유출 뒤늦게 확...",
+     "link": "https://www.segye.com/newsView/20261218514506?OutUrl=naver",
+     "t": "2026-12-18T20:41:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "저축은행중앙회, 광고심의시스템 해킹 ··· 정보 유출",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506329",
+     "t": "2026-12-18T20:37:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
+    {
+     "title": "상상인플러스저축은행, 해킹 에 고객 정보 유출",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506316",
+     "t": "2026-12-18T19:47:00+09:00",
+     "by": "enewstoday.co.kr"
     }
    ]
   }

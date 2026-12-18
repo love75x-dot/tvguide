@@ -1,23 +1,32 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-18 20:10 (한국 시간)
+갱신: 2026-12-18 21:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 40건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
+- **혈당** (질환·증상, 기사 39건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
+- **수면** (운동·생활, 기사 28건) · 많이 다룬 방향: 효능, 먹는 법
 - **독감** (질환·증상, 기사 27건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **수면** (운동·생활, 기사 27건) · 많이 다룬 방향: 효능, 먹는 법
 - **우유** (식품·제철, 기사 22건) · 많이 다룬 방향: 먹는 법, 효능
 - **고혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용
-- **치매** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
+- **치매** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
+- **다이어트** (운동·생활, 기사 14건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **당뇨** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
-- **다이어트** (운동·생활, 기사 13건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 효능, 에 좋은
-- **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법
+- **단백질** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법
 - **견과류** (식품·제철, 기사 9건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
+- **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
 - **콜레스테롤** (질환·증상, 기사 8건) · 많이 다룬 방향: 먹는 법, 부작용
-- **감기** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은
 - **노로바이러스** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 에 좋은
 - **코로나** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- 독감 환자 '급증'‥"예방접종·위생관리" (usmbc.co.kr) https://www.usmbc.co.kr/NewsArticle/879818
+- ‘감기 막는 어벤져스’ 네 가지 영양소 챙겨라 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801874.html
+- 日 기업 ‘회의 다이어트 ’ 결과 놀라워라 [JAPAN NOW] (mk.co.kr) https://www.mk.co.kr/article/12232062
+- 대구 서구, 연말 문화· 건강 ·복지 온기 잇는다...뮤지컬 갈라부터 금연... (pressian.com) https://www.pressian.com/pages/articles/2026121820084694736?utm_source=naver&utm_medium=search
+- ‘난임 탈출’ 내세운 식품 부당광고 38곳 적발…167억 원어치 팔려 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979090
+- [메디컬 인사이트 167회] 피할 수 없는 노화의 신호 '노안' (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612182040015221
+- 건강정보 프로그램 인지하면 신뢰도 '하락' (safetimes.co.kr) https://www.safetimes.co.kr/news/articleView.html?idxno=248763
+- “말 안 들으면 산타 할아버지가 선물 안 주신다”더니…산타도 ‘나쁜... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10974280?ref=naver
+- 삼성전자, 갤럭시 워치 수면 무호흡 임상 결과 공개… 헬스케어 기능 확... (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364723
 - 미국 기대수명 79.3세로 또 역대 최고…심장병·암 사망률 감소 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632644
 - 파나셀바이오텍, 줄기세포 연구 화장품에 적용…엑소좀 앰플 '셀시그널... (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=907388
 - 보은군농업기술센터, 현장 밀착형 예방 돋보여...위험요인 98.1% 개선 (breaknews.com) http://www.breaknews.com/1261807
@@ -39,12 +48,3 @@
 - 소아비만 관리의 사각지대… 예방 에서 치료까지 '연결' 과제 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424558
 - '간절함 이용' 소비자 기만…일반 식품에 '난임 탈출' 부당광고 적발 (hankyung.com) https://www.hankyung.com/article/2026121896377
 - 난임탈출·임신성공 내세운 식품 부당광고 38곳 적발 (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94509
-- 독감 8주 만에 감소…고령층은 증가세 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890251.html
-- [ 건강 365]-흉터 줄이는 갑상선·두경부 로봇수술 (knn.co.kr) https://news.knn.co.kr/news/article/196008
-- CLS, 찾아가는 배송기사 건강 관리 캠페인 제주로 확대 (finomy.com) http://www.finomy.com/news/articleView.html?idxno=270518
-- 똑같이 먹어도 ‘하루 걸러’ 굶으면 혈당 뚝, 왜? (kormedi.com) https://kormedi.com/?p=2927138
-- ‘탄탄한 몸매’ 59세 김희애가 꾸준히 하는 운동 한 가지 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801818.html
-- 국제성모병원 위탁 '검단구 정신건강복지센터' 개소 (ifm.kr) https://news.ifm.kr/news/articleView.html?idxno=487772
-- "오메가3, 항암 치료에도 도움 된다?"… 동물 실험서 생존 기간 늘려 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71612
-- 목소리에 심장 박동이 담겨 있다…음성만으로 심장 건강 확인 가능성 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632582
-- 건강을 위한 소비, 불안을 파는 사회 [북스&] (sedaily.com) https://www.sedaily.com/article/20128608?ref=naver

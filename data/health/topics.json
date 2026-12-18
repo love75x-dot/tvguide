@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T20:10:28.634752+09:00",
+ "updated": "2026-12-18T21:10:53.293455+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 40,
+   "count": 39,
    "angles": [
     "부작용",
     "먹는 법",
@@ -96,6 +96,12 @@
    ],
    "items": [
     {
+     "title": "독감 환자 '급증'‥\"예방접종·위생관리\"",
+     "link": "https://www.usmbc.co.kr/NewsArticle/879818",
+     "t": "2026-12-18T21:02:00+09:00",
+     "by": "usmbc.co.kr"
+    },
+    {
      "title": "독감 8주 만에 감소…고령층은 증가세",
      "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890251.html",
      "t": "2026-12-18T18:09:00+09:00",
@@ -118,53 +124,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632596",
      "t": "2026-12-18T16:50:00+09:00",
      "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "독감 치료제 타미플루, ‘이런 환자’에겐 효과 없었다…사망률 오히려...",
-     "link": "https://kormedi.com/?p=2927009",
-     "t": "2026-12-18T15:59:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 27,
-   "angles": [
-    "효능",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "혈당부터 수면· 혈압 ·기분까지… 식후 걷기의 효과 9가지",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=582191&class=27&grp=",
-     "t": "2026-12-18T19:31:00+09:00",
-     "by": "joseilbo.com"
-    },
-    {
-     "title": "삼성 갤럭시 워치, 수면 무호흡 감지 유효성 확인",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891248",
-     "t": "2026-12-18T14:32:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "삼성전자 갤럭시 워치, 스탠퍼드 의대 공동 연구 서 수면 무호흡 감지 일...",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=734888",
-     "t": "2026-12-18T13:14:00+09:00",
-     "by": "newstnt.com"
-    },
-    {
-     "title": "갤럭시워치 ‘수면 무호흡 감지’ 유효성 입증",
-     "link": "https://www.naeil.com/news/read/612891?ref=naver",
-     "t": "2026-12-18T13:02:00+09:00",
-     "by": "naeil.com"
-    },
-    {
-     "title": "갤럭시 워치 ‘수면 무호흡 감지’ 병원과 94% 일치",
-     "link": "https://www.munhwa.com/article/11639756?ref=naver",
-     "t": "2026-12-18T11:54:00+09:00",
-     "by": "munhwa.com"
     }
    ]
   },
@@ -252,7 +211,7 @@
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 16,
+   "count": 15,
    "angles": [
     "부작용",
     "에 좋은",
@@ -289,6 +248,47 @@
      "link": "https://kormedi.com/?p=2925676",
      "t": "2026-12-17T16:01:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 14,
+   "angles": [
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "日 기업 ‘회의 다이어트 ’ 결과 놀라워라 [JAPAN NOW]",
+     "link": "https://www.mk.co.kr/article/12232062",
+     "t": "2026-12-18T21:01:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "다이어트에 좋은 양배추, 맛없게 먹을 필요 없습니다",
+     "link": "https://www.ajunews.com/view/20261218123917726",
+     "t": "2026-12-18T15:30:00+09:00",
+     "by": "ajunews.com"
+    },
+    {
+     "title": "다이어트 중 우유 마셔도 될까?… 과체중·비만 성인 74명 연구 결과 는",
+     "link": "https://view.asiae.co.kr/article/2026121811041324466",
+     "t": "2026-12-18T11:10:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "[인터뷰H] \"다이어트도 과학이다\"…복싱으로 뇌 깨우고 근육 지키기",
+     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81312",
+     "t": "2026-12-18T08:22:00+09:00",
+     "by": "mkhealth.co.kr"
+    },
+    {
+     "title": "다이어트 후 찾아오는 요요⋯\"내 의지력이 얼마나 약한 걸까?\"",
+     "link": "http://www.inews24.com/view/2038643",
+     "t": "2026-12-17T16:05:00+09:00",
+     "by": "inews24.com"
     }
    ]
   },
@@ -331,47 +331,6 @@
      "link": "http://www.yonhapnewstv.co.kr/news/AKR202612180012502bT",
      "t": "2026-12-18T05:01:00+09:00",
      "by": "yonhapnewstv.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 13,
-   "angles": [
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "다이어트에 좋은 양배추, 맛없게 먹을 필요 없습니다",
-     "link": "https://www.ajunews.com/view/20261218123917726",
-     "t": "2026-12-18T15:30:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "다이어트 중 우유 마셔도 될까?… 과체중·비만 성인 74명 연구 결과 는",
-     "link": "https://view.asiae.co.kr/article/2026121811041324466",
-     "t": "2026-12-18T11:10:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "[인터뷰H] \"다이어트도 과학이다\"…복싱으로 뇌 깨우고 근육 지키기",
-     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81312",
-     "t": "2026-12-18T08:22:00+09:00",
-     "by": "mkhealth.co.kr"
-    },
-    {
-     "title": "다이어트 후 찾아오는 요요⋯\"내 의지력이 얼마나 약한 걸까?\"",
-     "link": "http://www.inews24.com/view/2038643",
-     "t": "2026-12-17T16:05:00+09:00",
-     "by": "inews24.com"
-    },
-    {
-     "title": "체중 관리와 영양 섭취 에 눈길… “건강한 다이어트로 우유 한 잔”",
-     "link": "https://isplus.com/article/view/isp202612170105",
-     "t": "2026-12-17T15:56:00+09:00",
-     "by": "isplus.com"
     }
    ]
   },
@@ -419,7 +378,7 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 11,
+   "count": 10,
    "angles": [
     "먹는 법"
    ],
@@ -500,6 +459,46 @@
    ]
   },
   {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "‘감기 막는 어벤져스’ 네 가지 영양소 챙겨라",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801874.html",
+     "t": "2026-12-18T21:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "“12월 내리는 비, 한국인 말살 시작”…유독 안 낫는 감기의 정체는?",
+     "link": "https://weekly.khan.co.kr/article/202612172316011",
+     "t": "2026-12-17T23:16:00+09:00",
+     "by": "weekly.khan.co.kr"
+    },
+    {
+     "title": "머리가 멍하고 지끈지끈… 감기 몸살인 줄 알았더니 아니다?",
+     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34303",
+     "t": "2026-12-17T14:36:00+09:00",
+     "by": "jhealthmedia.joins.com"
+    },
+    {
+     "title": "평소 ‘포옹’을 자주 하는 사람, 감기에 안 걸린다?",
+     "link": "https://www.wkorea.com/2026/12/17/%ed%8f%89%ec%86%8c-%ed%8f%ac%ec%98%b9%ec%9d%84-%ec%9e%90%ec%a3%bc-%ed%95%98%eb%8a%94-%ec%82%ac%eb%9e%8c-%ea%b0%90%ea%b8%b0%ec%97%90-%ec%95%88-%ea%b1%b8%eb%a6%b0%eb%8b%a4/?utm_source=naver&utm_medium=partnership",
+     "t": "2026-12-17T10:02:00+09:00",
+     "by": "wkorea.com"
+    },
+    {
+     "title": "비타민 C, 감기 예방은 어렵고 앓는 기간만 ‘소폭 단축’… 증상 시작 ...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601358.html",
+     "t": "2026-12-16T16:31:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "콜레스테롤",
    "kind": "질환·증상",
    "count": 8,
@@ -537,46 +536,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632225",
      "t": "2026-12-17T15:02:00+09:00",
      "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "“12월 내리는 비, 한국인 말살 시작”…유독 안 낫는 감기의 정체는?",
-     "link": "https://weekly.khan.co.kr/article/202612172316011",
-     "t": "2026-12-17T23:16:00+09:00",
-     "by": "weekly.khan.co.kr"
-    },
-    {
-     "title": "머리가 멍하고 지끈지끈… 감기 몸살인 줄 알았더니 아니다?",
-     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34303",
-     "t": "2026-12-17T14:36:00+09:00",
-     "by": "jhealthmedia.joins.com"
-    },
-    {
-     "title": "평소 ‘포옹’을 자주 하는 사람, 감기에 안 걸린다?",
-     "link": "https://www.wkorea.com/2026/12/17/%ed%8f%89%ec%86%8c-%ed%8f%ac%ec%98%b9%ec%9d%84-%ec%9e%90%ec%a3%bc-%ed%95%98%eb%8a%94-%ec%82%ac%eb%9e%8c-%ea%b0%90%ea%b8%b0%ec%97%90-%ec%95%88-%ea%b1%b8%eb%a6%b0%eb%8b%a4/?utm_source=naver&utm_medium=partnership",
-     "t": "2026-12-17T10:02:00+09:00",
-     "by": "wkorea.com"
-    },
-    {
-     "title": "비타민 C, 감기 예방은 어렵고 앓는 기간만 ‘소폭 단축’… 증상 시작 ...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601358.html",
-     "t": "2026-12-16T16:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "김기찬, 대륙까지 뚫었다...베이징 약국서 ' 감기 2026' 라이브",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62274",
-     "t": "2026-12-16T15:48:00+09:00",
-     "by": "starnewsk.com"
     }
    ]
   },

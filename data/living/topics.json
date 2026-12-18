@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-19T01:11:01.444733+09:00",
+ "updated": "2026-12-19T02:08:45.608779+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 247,
+   "count": 248,
    "angles": [
     "추천",
     "주의"
    ],
    "items": [
+    {
+     "title": "송은이, 2026 월간 제철 대미는 엄마와의 티격태격 김장 …수십 년 손맛...",
+     "link": "https://www.insight.co.kr/news/586636",
+     "t": "2026-12-19T01:48:00+09:00",
+     "by": "insight.co.kr"
+    },
     {
      "title": "신천지자원봉사단 광주전남연합회, 김장 김치 620포기 나눔… 시민 장터...",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3458740",
@@ -31,12 +37,6 @@
     {
      "title": "[뉴스워커_SK] 김장 김치 2만4920포기 전달 계획…복지기관·취약계층 대...",
      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=520650",
-     "t": "2026-12-18T23:10:00+09:00",
-     "by": "newsworker.co.kr"
-    },
-    {
-     "title": "[뉴스워커_아주IB투자] 송년회 대신 김장 나눔…어르신·화재민에 500kg ...",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=520531",
      "t": "2026-12-18T23:10:00+09:00",
      "by": "newsworker.co.kr"
     }
@@ -829,22 +829,6 @@
    ]
   },
   {
-   "name": "단열",
-   "kind": "계절 살림",
-   "count": 1,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "건물 에너지 비용 줄이는 실무 전문가 양성…단열·냉난방·AI 에너지 관...",
-     "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93220",
-     "t": "2026-12-16T01:28:00+09:00",
-     "by": "woodkorea.co.kr"
-    }
-   ]
-  },
-  {
    "name": "대청소",
    "kind": "청소·세탁",
    "count": 1,
@@ -855,6 +839,20 @@
      "link": "https://www.sportsseoul.com/news/read/1657577?ref=naver",
      "t": "2026-12-18T20:28:00+09:00",
      "by": "sportsseoul.com"
+    }
+   ]
+  },
+  {
+   "name": "리모델링",
+   "kind": "인테리어·가구",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "내년 인테리어 업계 격전지는 ‘재건축ㆍ리모델링’",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141347479160185",
+     "t": "2026-12-16T06:22:00+09:00",
+     "by": "dnews.co.kr"
     }
    ]
   }

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-19 01:11 (한국 시간)
+갱신: 2026-12-19 02:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 37건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은, 효능
 - **수면** (운동·생활, 기사 28건) · 많이 다룬 방향: 효능, 먹는 법
@@ -18,6 +18,8 @@
 - **코로나** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- "성분 차별화에서 길 찾는다"... 고 효능 화장품 전성시대 [최기자의 화장... (meconomynews.com) https://www.meconomynews.com/news/articleView.html?idxno=205065
+- 여수시, 근로자 대상 근골격계 질환 예방 교육 개최 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000094699
 - “나트륨·당류 범벅, 혈당 치솟게 한다”… 내과 의사가 말리는 ‘국민... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802208.html
 - 쿠팡CLS, 제주 배송기사 건강 관리 강화 … 전문 의료진 현장 찾아간다 (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=94081
 - “췌장암 빨리 발견해 다행”… 60대 여성이 남편과 여행 중 겪은 ‘증... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802047.html
@@ -46,5 +48,3 @@
 - 삼성전자, 갤럭시 워치 수면 무호흡 임상 결과 공개… 헬스케어 기능 확... (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364723
 - 미국 기대수명 79.3세로 또 역대 최고…심장병·암 사망률 감소 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632644
 - 파나셀바이오텍, 줄기세포 연구 화장품에 적용…엑소좀 앰플 '셀시그널... (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=907388
-- 보은군농업기술센터, 현장 밀착형 예방 돋보여...위험요인 98.1% 개선 (breaknews.com) http://www.breaknews.com/1261807
-- 건강정보 방송인 줄 알았는데 홈쇼핑 광고?…방미통위, 연계편성 규제 ... (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261218194131

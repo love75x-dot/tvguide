@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-18T15:08:38.355635+09:00",
+ "updated": "2026-12-18T16:10:55.153719+09:00",
  "hot": [
   {
    "name": "싼타페",
-   "count": 71,
+   "count": 51,
    "prev": 2,
    "rise": 54,
    "moto": false,
@@ -22,7 +22,7 @@
   },
   {
    "name": "셀토스",
-   "count": 12,
+   "count": 13,
    "prev": 3,
    "rise": 9,
    "moto": false,
@@ -40,8 +40,8 @@
   },
   {
    "name": "EX30",
-   "count": 4,
-   "prev": 0,
+   "count": 3,
+   "prev": 2,
    "rise": 3,
    "moto": false,
    "why": [
@@ -77,18 +77,18 @@
    ]
   },
   {
-   "name": "넥쏘",
+   "name": "모델 Y",
    "count": 2,
-   "prev": 7,
-   "rise": -41,
+   "prev": 2,
+   "rise": 2,
    "moto": false,
    "why": []
   },
   {
-   "name": "쏘렌토",
+   "name": "넥쏘",
    "count": 2,
-   "prev": 0,
-   "rise": 7,
+   "prev": 7,
+   "rise": -41,
    "moto": false,
    "why": []
   }

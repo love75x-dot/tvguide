@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-18 22:10 (한국 시간)
+갱신: 2026-12-18 23:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 245건) · 많이 다룬 방향: 추천, 주의
+- **김장** (계절 살림, 기사 248건) · 많이 다룬 방향: 추천, 주의
 - **난방** (계절 살림, 기사 116건) · 많이 다룬 방향: 절약, 주의, 추천
 - **전기요금** (생활비·절약, 기사 20건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 13건)
@@ -34,6 +34,11 @@
 - 할인행사: 블프(~2026-12-24), 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- [칼럼] 신천지자원봉사단, 김장 김치 620포기에 담은 따뜻한 나눔과 사랑 (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1110285
+- [뉴스워커_SK] 김장 김치 2만4920포기 전달 계획…복지기관·취약계층 대... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=520650
+- [뉴스워커_아주IB투자] 송년회 대신 김장 나눔…어르신·화재민에 500kg ... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=520531
+- 세탁 후 섬유유연제 남으면 투입구 캡부터 청소 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=425121
+- SK그룹, 취약계층에 김장 김치 2만4920포기 전달… 31년째 나눔 이어가 (betanews.net) https://www.betanews.net/article/view/beta202612180167
 - [위키 꿀팁 ] '쓴 랩' 뭉쳐 싱크대 닦아 보세요…싱크대 스펀지가 필요 없... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184532
 - 안성시 한파쉼터 494개소에 방한용품 지원 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3087708
 - '신랑수업2' 김요한, 오연희와 벌써 두 번째 집 데이트…탁재훈 "비밀번... (xportsnews.com) https://www.xportsnews.com/article/2230312
@@ -49,8 +54,3 @@
 - 신천지자원봉사단 창원지부, 국가유공자 김장 김치 600kg 전달 (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=773200
 - SK그룹, 31년째 김장 나눔…김치 2만4920포기 지원 (kfenews.co.kr) https://www.kfenews.co.kr/news/articleView.html?idxno=670353
 - [경영레이다] 고려아연 대표이사 등 6명 직무정지 위기…12대 7 이사회 ... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=520672
-- [위키꿀팁] 끈적한 가위에 '포일'을 접어 잘라 보세요…버릴 가위가 살... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184505
-- 실내 난방 많은 겨울철 눈 건조‧가려움에 눈곱…"여기" 살펴야 (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60487
-- 청정에너지 전환 얼마나 진전됐나...올해 10대 성과 (esgeconomy.com) https://www.esgeconomy.com/news/articleView.html?idxno=17837
-- 글로벌 청정에너지 전환 가속...올해 10대 성과 꼽아보니 (esgeconomy.com) https://www.esgeconomy.com/news/articleView.html?idxno=17837
-- NH농협생명, 어르신 지원 13년· 김장 나눔 11년…서울시장 표창 (sisacast.kr) http://www.sisacast.kr/news/articleView.html?idxno=103406

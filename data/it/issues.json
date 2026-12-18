@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-18T22:10:47.234272+09:00",
+ "updated": "2026-12-18T23:10:54.745164+09:00",
  "all": [
   {
    "name": "해킹",
    "count": 51,
    "items": [
+    {
+     "title": "저축은행중앙회서 해킹 사고로 개인정보 유출 사고 발생",
+     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=276886",
+     "t": "2026-12-18T22:16:00+09:00",
+     "by": "asiaa.co.kr"
+    },
     {
      "title": "“AI 해킹 , AI로 막는다”… 해킹 처벌도 두 배로",
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742976&ref=A",
@@ -28,12 +34,6 @@
      "link": "http://www.newstomato.com/ReadNews.aspx?no=1324793&inflow=N",
      "t": "2026-12-18T20:40:00+09:00",
      "by": "newstomato.com"
-    },
-    {
-     "title": "저축은행중앙회, 광고심의시스템 해킹 ··· 정보 유출",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506329",
-     "t": "2026-12-18T20:37:00+09:00",
-     "by": "enewstoday.co.kr"
     }
    ]
   },
@@ -41,6 +41,18 @@
    "name": "유출",
    "count": 43,
    "items": [
+    {
+     "title": "우리은행·SC제일은행 정보 유출 …금융당국 보안 전수점검 실효성 도마",
+     "link": "https://sateconomy.co.kr/news/view/1065621080425932",
+     "t": "2026-12-18T22:54:00+09:00",
+     "by": "sateconomy.co.kr"
+    },
+    {
+     "title": "저축은행중앙회서 해킹 사고로 개인정보 유출 사고 발생",
+     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=276886",
+     "t": "2026-12-18T22:16:00+09:00",
+     "by": "asiaa.co.kr"
+    },
     {
      "title": "저축은행중앙회 광고심의시스템 해킹 … 직원 개인정보 유출",
      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003789",
@@ -58,18 +70,6 @@
      "link": "https://www.segye.com/newsView/20261218514506?OutUrl=naver",
      "t": "2026-12-18T20:41:00+09:00",
      "by": "segye.com"
-    },
-    {
-     "title": "저축은행중앙회 광고심의시스템도 해킹 으로 개인정보 유출",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324793&inflow=N",
-     "t": "2026-12-18T20:40:00+09:00",
-     "by": "newstomato.com"
-    },
-    {
-     "title": "저축은행중앙회, 광고심의시스템 해킹 ··· 정보 유출",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506329",
-     "t": "2026-12-18T20:37:00+09:00",
-     "by": "enewstoday.co.kr"
     }
    ]
   },
@@ -110,45 +110,15 @@
    ]
   },
   {
-   "name": "보안",
-   "count": 22,
-   "items": [
-    {
-     "title": "\"AI 에이전트 해킹을 역으로 이용\"…강원랜드 新 보안 기술 주목",
-     "link": "https://www.news1.kr/local/kangwon/6392112",
-     "t": "2026-12-18T19:16:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "포스코이앤씨마저…건설업계 사이버 보안 '비상'",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026121819094467927",
-     "t": "2026-12-18T19:12:00+09:00",
-     "by": "newsway.co.kr"
-    },
-    {
-     "title": "해킹 위협에 금융권 조직개편…보안도 내부통제로",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124518",
-     "t": "2026-12-18T19:00:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "'AI 정부 실험실' 해킹 에 개발과제 69개 유출 …행안부 “보안 관리 강화...",
-     "link": "https://www.etnews.com/20261218000446",
-     "t": "2026-12-18T18:11:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "LG 4개 계열사 임직원 ID 유출 정황···그룹 보안 체계 점검 과제",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751097",
-     "t": "2026-12-18T18:01:00+09:00",
-     "by": "polinews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "데이브 다이버",
-   "count": 11,
+   "count": 12,
    "items": [
+    {
+     "title": "[뉴스워커_민트로켓] '데이브 더 다이버' 공식 모드 지원 예고…이용자...",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=520653",
+     "t": "2026-12-18T23:10:00+09:00",
+     "by": "newsworker.co.kr"
+    },
     {
      "title": "민트로켓, 1000만장 판매 넘긴 '데이브 더 다이버' 공식 '모드' 지원 계...",
      "link": "https://www.thedailypost.kr/news/articleView.html?idxno=118105",
@@ -172,48 +142,78 @@
      "link": "https://byline.network/?p=9004111222632579",
      "t": "2026-12-18T18:00:00+09:00",
      "by": "byline.network"
-    },
-    {
-     "title": "민트로켓, '데이브 더 다이버' 공식 모드 지원 계획 및 신작 개발 현황...",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94072",
-     "t": "2026-12-18T17:54:00+09:00",
-     "by": "worktoday.co.kr"
     }
    ]
   },
   {
-   "name": "게임",
+   "name": "보안",
+   "count": 23,
+   "items": [
+    {
+     "title": "우리은행·SC제일은행 정보 유출 …금융당국 보안 전수점검 실효성 도마",
+     "link": "https://sateconomy.co.kr/news/view/1065621080425932",
+     "t": "2026-12-18T22:54:00+09:00",
+     "by": "sateconomy.co.kr"
+    },
+    {
+     "title": "\"AI 에이전트 해킹을 역으로 이용\"…강원랜드 新 보안 기술 주목",
+     "link": "https://www.news1.kr/local/kangwon/6392112",
+     "t": "2026-12-18T19:16:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "포스코이앤씨마저…건설업계 사이버 보안 '비상'",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026121819094467927",
+     "t": "2026-12-18T19:12:00+09:00",
+     "by": "newsway.co.kr"
+    },
+    {
+     "title": "해킹 위협에 금융권 조직개편…보안도 내부통제로",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124518",
+     "t": "2026-12-18T19:00:00+09:00",
+     "by": "4th.kr"
+    },
+    {
+     "title": "'AI 정부 실험실' 해킹 에 개발과제 69개 유출 …행안부 “보안 관리 강화...",
+     "link": "https://www.etnews.com/20261218000446",
+     "t": "2026-12-18T18:11:00+09:00",
+     "by": "etnews.com"
+    }
+   ]
+  },
+  {
+   "name": "정보",
    "count": 21,
    "items": [
     {
-     "title": "엠 게임 , 자기주식 41만 6834주 소각... 올해 주주환원 약 124억 원",
-     "link": "https://gamefocus.co.kr/detail.php?number=181422",
-     "t": "2026-12-18T19:26:00+09:00",
-     "by": "gamefocus.co.kr"
+     "title": "우리은행·SC제일은행 정보 유출 …금융당국 보안 전수점검 실효성 도마",
+     "link": "https://sateconomy.co.kr/news/view/1065621080425932",
+     "t": "2026-12-18T22:54:00+09:00",
+     "by": "sateconomy.co.kr"
     },
     {
-     "title": "엠 게임 , 자사주 41만여 주 전량 소각하고 올해 124억 원 환원",
-     "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63354",
-     "t": "2026-12-18T19:04:00+09:00",
-     "by": "gamevu.co.kr"
+     "title": "우리금융, 정보 보호센터 신설·외부 전문가 영입…포용금융 책임자도 선...",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723923",
+     "t": "2026-12-18T21:32:00+09:00",
+     "by": "digitaltoday.co.kr"
     },
     {
-     "title": "[동영상] 사흘 만들고 하루 5만 달러 벌었던 기적의 게임?",
-     "link": "https://game.donga.com/124699/",
-     "t": "2026-12-18T19:00:00+09:00",
-     "by": "game.donga.com"
+     "title": "우리금융, 조직개편 단행…성장·포용금융· 정보 보호에 방점",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891292",
+     "t": "2026-12-18T21:08:00+09:00",
+     "by": "getnews.co.kr"
     },
     {
-     "title": "고를 외칠 것인가, 지옥으로 떨어질 것인가! 국산 덱빌딩 게임 '사신 고...",
-     "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229280",
-     "t": "2026-12-18T18:32:00+09:00",
-     "by": "gamechosun.co.kr"
+     "title": "행안부, 공공개발산출물 저장소 외부인 무단 접속 사과…\"개인 정보는 ...",
+     "link": "https://www.public25.com/news/articleView.html?idxno=60508",
+     "t": "2026-12-18T21:06:00+09:00",
+     "by": "public25.com"
     },
     {
-     "title": "[대표님은 휴학 중] [알테르모] 게임 치트 잡던 시골 소년 석준현…기업...",
-     "link": "https://dealsite.co.kr/articles/174962",
-     "t": "2026-12-18T18:12:00+09:00",
-     "by": "dealsite.co.kr"
+     "title": "계좌·비밀번호까지…상상인플러스저축은행, 고객 정보 유출 뒤늦게 확...",
+     "link": "https://www.segye.com/newsView/20261218514506?OutUrl=naver",
+     "t": "2026-12-18T20:41:00+09:00",
+     "by": "segye.com"
     }
    ]
   }

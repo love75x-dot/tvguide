@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-18T22:10:47.234272+09:00",
+ "updated": "2026-12-18T23:10:54.745164+09:00",
  "topics": [
   {
    "name": "K리그",
    "kind": "축구",
-   "count": 82,
+   "count": 83,
    "angles": [
     "경기 결과",
     "이적·계약",
     "대표팀"
    ],
    "items": [
+    {
+     "title": "\"초대박!\" 대한민국 U-17 캡틴 정하원 유럽 진출 임박…'K리그 챔피언' ...",
+     "link": "https://www.sportschosun.com/football/2026-12-18/202612180100109680008422",
+     "t": "2026-12-18T22:47:00+09:00",
+     "by": "sportschosun.com"
+    },
     {
      "title": "광주 김경민, 11월 K리그 '이달의 세이브’ 수상…부천전 연속 선방, 김...",
      "link": "https://www.mediapen.com/news/view/1145898",
@@ -34,19 +40,13 @@
      "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025824",
      "t": "2026-12-18T19:41:00+09:00",
      "by": "spotvnews.co.kr"
-    },
-    {
-     "title": "[오피셜] 전북전 강력한 중거리포 터트린 FC 서울 안데르손, 11월 K리그 ...",
-     "link": "https://www.besteleven.com/news/articleView.html?idxno=315013",
-     "t": "2026-12-18T19:40:00+09:00",
-     "by": "besteleven.com"
     }
    ]
   },
   {
    "name": "이강인",
    "kind": "축구",
-   "count": 63,
+   "count": 61,
    "angles": [
     "경기 결과",
     "이적·계약",
@@ -89,50 +89,50 @@
   {
    "name": "손흥민",
    "kind": "축구",
-   "count": 57,
+   "count": 59,
    "angles": [
     "대표팀",
     "경기 결과",
-    "부상",
-    "이적·계약"
+    "이적·계약",
+    "부상"
    ],
    "items": [
+    {
+     "title": "대한민국 캡틴 클래스! \"손흥민? 스스로 득점 기회 만들 수 있어\"…밴쿠...",
+     "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701000",
+     "t": "2026-12-18T22:45:00+09:00",
+     "by": "interfootball.co.kr"
+    },
+    {
+     "title": "손흥민 과 달라도 너무 다른 행보...MLS 입성 반년 만에 이적설, '월드클...",
+     "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102485",
+     "t": "2026-12-18T22:35:00+09:00",
+     "by": "fourfourtwo.co.kr"
+    },
+    {
+     "title": "모레노 감독, \"주장은 계속 손흥민… 선수 발탁 기준은 경기 력\"",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896251",
+     "t": "2026-12-18T22:34:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
+    {
+     "title": "손흥민 7골 15도움, LAFC 계약 연장의 분수령",
+     "link": "https://www.ftimes.kr/news/articleView.html?idxno=41768",
+     "t": "2026-12-18T22:14:00+09:00",
+     "by": "ftimes.kr"
+    },
     {
      "title": "‘정식’ 감독된 모레노 “닭살 돋는 축구…손흥민 주장 유지”",
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743008&ref=A",
      "t": "2026-12-18T21:49:00+09:00",
      "by": "kbs.co.kr"
-    },
-    {
-     "title": "'정식 감독' 모레노 \"손흥민 계속 주장\"…급진적 세대교체 일축",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890306.html",
-     "t": "2026-12-18T21:48:00+09:00",
-     "by": "tvchosun.com"
-    },
-    {
-     "title": "\" 손흥민 도 8개월 넘게 리그 2골이었어\" 토트넘, '15경기 1골' 공격수 믿...",
-     "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=700997",
-     "t": "2026-12-18T21:40:00+09:00",
-     "by": "interfootball.co.kr"
-    },
-    {
-     "title": "'PL 19위' 맨유 무슨 자신감인가…포체티노 감독, 손흥민 과 기적 쓴 시절...",
-     "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102484",
-     "t": "2026-12-18T20:55:00+09:00",
-     "by": "fourfourtwo.co.kr"
-    },
-    {
-     "title": "정식 감독으로 인사 건넨 모레노‥\"주장은 손흥민\"",
-     "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001686_37004.html",
-     "t": "2026-12-18T20:33:00+09:00",
-     "by": "imnews.imbc.com"
     }
    ]
   },
   {
    "name": "김연경",
    "kind": "배구",
-   "count": 19,
+   "count": 18,
    "angles": [
     "이적·계약",
     "경기 결과",
@@ -214,7 +214,7 @@
   {
    "name": "축구 대표팀",
    "kind": "축구",
-   "count": 16,
+   "count": 15,
    "angles": [
     "대표팀",
     "경기 결과"
@@ -239,23 +239,23 @@
      "by": "sports.donga.com"
     },
     {
-     "title": "임시 꼬리표 뗀 모레노 韓 축구 대표팀 감독 \"균형·소통이 최우선\"",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261218010007792",
-     "t": "2026-12-18T15:08:00+09:00",
-     "by": "asiatoday.co.kr"
-    },
-    {
      "title": "한국 U-18 축구 대표팀 , 일본에 3-1 완승…SBS컵 산뜻한 출발",
      "link": "http://www.stoo.com/article.php?aid=110424574789",
      "t": "2026-12-17T23:34:00+09:00",
      "by": "stoo.com"
+    },
+    {
+     "title": "U-18 축구 대표팀 , 일본 3-1 제압…SBS컵 국제청소년축구대회 첫 승",
+     "link": "https://www.newspim.com/news/view/20261217001389",
+     "t": "2026-12-17T23:08:00+09:00",
+     "by": "newspim.com"
     }
    ]
   },
   {
    "name": "페이커",
    "kind": "기타 종목",
-   "count": 15,
+   "count": 14,
    "angles": [
     "경기 결과"
    ],
@@ -273,12 +273,6 @@
      "by": "sportsseoul.com"
     },
     {
-     "title": "'페이커' 이상혁, '2026 e스포츠 대상' 수상",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891259",
-     "t": "2026-12-18T15:04:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
      "title": "'페이커' 이상혁, 10년 만에 부활한 e스포츠 대상서 최고상 영예",
      "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134895",
      "t": "2026-12-17T23:00:00+09:00",
@@ -289,46 +283,12 @@
      "link": "https://www.wikitree.co.kr/articles/1184218",
      "t": "2026-12-17T21:28:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "안세영",
-   "kind": "기타 종목",
-   "count": 14,
-   "angles": [
-    "경기 결과"
-   ],
-   "items": [
-    {
-     "title": "안세영 벌써 덴마크 떴다, 현지 소녀 30명에게 꿈 선물... 덴마크 간판도...",
-     "link": "https://www.starnewskorea.com/sports/2026/12/18/2026121820145625471",
-     "t": "2026-12-18T21:06:00+09:00",
-     "by": "starnewskorea.com"
     },
     {
-     "title": "'73승 2패' 안세영 이 고작 역대 12위라니…승률 옆 숫자에 주목했더니 '...",
-     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025801",
-     "t": "2026-12-18T16:51:00+09:00",
-     "by": "spotvnews.co.kr"
-    },
-    {
-     "title": "역대 승률 1위도 안세영 , 2위도 안세영 이었다... 中서도 조명한 위대한...",
-     "link": "https://www.starnewskorea.com/sports/2026/12/18/2026121815161093587",
-     "t": "2026-12-18T16:24:00+09:00",
-     "by": "starnewskorea.com"
-    },
-    {
-     "title": "'악! 결코 쉴 수 없다' 안세영 , 이례적 결단...덴마크행 출국, 2026년 쉼...",
-     "link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553794953",
-     "t": "2026-12-17T22:22:00+09:00",
-     "by": "sportalkorea.com"
-    },
-    {
-     "title": "안세영 , 인천공항서 팬들과 따뜻한 만남…코치진과 이별 인사도",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000094782",
-     "t": "2026-12-17T18:02:00+09:00",
-     "by": "jnilbo.com"
+     "title": "'페이커' 이상혁, e스포츠 최고 영예 다시 품었다…통산 세 번째 대상",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=852583",
+     "t": "2026-12-17T19:40:00+09:00",
+     "by": "jemin.com"
     }
    ]
   },
@@ -374,6 +334,46 @@
    ]
   },
   {
+   "name": "안세영",
+   "kind": "기타 종목",
+   "count": 13,
+   "angles": [
+    "경기 결과"
+   ],
+   "items": [
+    {
+     "title": "안세영 벌써 덴마크 떴다, 현지 소녀 30명에게 꿈 선물... 덴마크 간판도...",
+     "link": "https://www.starnewskorea.com/sports/2026/12/18/2026121820145625471",
+     "t": "2026-12-18T21:06:00+09:00",
+     "by": "starnewskorea.com"
+    },
+    {
+     "title": "'73승 2패' 안세영 이 고작 역대 12위라니…승률 옆 숫자에 주목했더니 '...",
+     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025801",
+     "t": "2026-12-18T16:51:00+09:00",
+     "by": "spotvnews.co.kr"
+    },
+    {
+     "title": "역대 승률 1위도 안세영 , 2위도 안세영 이었다... 中서도 조명한 위대한...",
+     "link": "https://www.starnewskorea.com/sports/2026/12/18/2026121815161093587",
+     "t": "2026-12-18T16:24:00+09:00",
+     "by": "starnewskorea.com"
+    },
+    {
+     "title": "'악! 결코 쉴 수 없다' 안세영 , 이례적 결단...덴마크행 출국, 2026년 쉼...",
+     "link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553794953",
+     "t": "2026-12-17T22:22:00+09:00",
+     "by": "sportalkorea.com"
+    },
+    {
+     "title": "안세영 , 인천공항서 팬들과 따뜻한 만남…코치진과 이별 인사도",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000094782",
+     "t": "2026-12-17T18:02:00+09:00",
+     "by": "jnilbo.com"
+    }
+   ]
+  },
+  {
    "name": "이현중",
    "kind": "농구",
    "count": 13,
@@ -410,47 +410,6 @@
      "link": "https://www.maniareport.com/view.php?ud=202612171804319953dad9f33a29_19",
      "t": "2026-12-17T20:40:00+09:00",
      "by": "maniareport.com"
-    }
-   ]
-  },
-  {
-   "name": "V리그",
-   "kind": "배구",
-   "count": 12,
-   "angles": [
-    "이적·계약",
-    "경기 결과"
-   ],
-   "items": [
-    {
-     "title": "'우스만·쇼 33점' 한국전력, 우리카드 셧아웃 잡고 V리그 남자부 선두 ...",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304265",
-     "t": "2026-12-18T21:06:00+09:00",
-     "by": "topstarnews.net"
-    },
-    {
-     "title": "V리그 폭격했던 '쿠바산 괴물' 시몬, 39세에 득남!…태어나자마자 56cm·...",
-     "link": "https://www.xportsnews.com/article/2230164",
-     "t": "2026-12-18T19:15:00+09:00",
-     "by": "xportsnews.com"
-    },
-    {
-     "title": "김연경 원더독스, V리그 8구단 창단 가능성은?",
-     "link": "https://www.ftimes.kr/news/articleView.html?idxno=41740",
-     "t": "2026-12-18T15:04:00+09:00",
-     "by": "ftimes.kr"
-    },
-    {
-     "title": "‘아포짓’ 변경은 신의 한수! V리그 에 부는 포지션 파괴 바람",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742036&ref=A",
-     "t": "2026-12-17T21:54:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "'케트진스키 30점' 대한항공, 삼성화재에 설욕… V리그 2라운드 3위 도약",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303466",
-     "t": "2026-12-17T21:50:00+09:00",
-     "by": "topstarnews.net"
     }
    ]
   },
@@ -495,9 +454,50 @@
    ]
   },
   {
+   "name": "V리그",
+   "kind": "배구",
+   "count": 11,
+   "angles": [
+    "이적·계약",
+    "경기 결과"
+   ],
+   "items": [
+    {
+     "title": "'우스만·쇼 33점' 한국전력, 우리카드 셧아웃 잡고 V리그 남자부 선두 ...",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304265",
+     "t": "2026-12-18T21:06:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
+     "title": "V리그 폭격했던 '쿠바산 괴물' 시몬, 39세에 득남!…태어나자마자 56cm·...",
+     "link": "https://www.xportsnews.com/article/2230164",
+     "t": "2026-12-18T19:15:00+09:00",
+     "by": "xportsnews.com"
+    },
+    {
+     "title": "‘아포짓’ 변경은 신의 한수! V리그 에 부는 포지션 파괴 바람",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742036&ref=A",
+     "t": "2026-12-17T21:54:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "'케트진스키 30점' 대한항공, 삼성화재에 설욕… V리그 2라운드 3위 도약",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303466",
+     "t": "2026-12-17T21:50:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
+     "title": "[ V리그 ] '김미연 알토란 활약' GS칼텍스, SOOP 완파하고 연패 탈출 '선두...",
+     "link": "https://swtvnews.com/news/newsview.php?ncode=1065610970329295",
+     "t": "2026-12-17T20:44:00+09:00",
+     "by": "swtvnews.com"
+    }
+   ]
+  },
+  {
    "name": "이정현",
    "kind": "농구",
-   "count": 11,
+   "count": 10,
    "angles": [
     "대표팀",
     "경기 결과"
@@ -576,7 +576,7 @@
   {
    "name": "KBL",
    "kind": "농구",
-   "count": 7,
+   "count": 6,
    "angles": [
     "경기 결과"
    ],
@@ -616,7 +616,7 @@
   {
    "name": "신유빈",
    "kind": "기타 종목",
-   "count": 7,
+   "count": 6,
    "angles": [],
    "items": [
     {
@@ -810,40 +810,6 @@
    ]
   },
   {
-   "name": "구자욱",
-   "kind": "야구",
-   "count": 4,
-   "angles": [
-    "이적·계약"
-   ],
-   "items": [
-    {
-     "title": "[공식발표] 개막 3월 20일 확정, 구자욱 첫 대구 방문은 5월 11일…2027 K...",
-     "link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553796695",
-     "t": "2026-12-18T20:01:00+09:00",
-     "by": "sportalkorea.com"
-    },
-    {
-     "title": "'구원매치' SSG 구자욱-삼성 원태인 FA 이적·잔류 후 내년 4월 16일 첫 만...",
-     "link": "https://www.mydaily.co.kr/page/view/2026121818042911363",
-     "t": "2026-12-18T18:06:00+09:00",
-     "by": "mydaily.co.kr"
-    },
-    {
-     "title": "눈물로 떠났던 구자욱, 5월 11일 대구 돌아온다… FA 이적생들의 '친정 더...",
-     "link": "https://isplus.com/article/view/isp202612180059",
-     "t": "2026-12-18T16:02:00+09:00",
-     "by": "isplus.com"
-    },
-    {
-     "title": "2027 프로야구 , 역대 가장 이른 개막...삼성, 4월 16일 '구자욱 매치'",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=734447",
-     "t": "2026-12-18T15:02:00+09:00",
-     "by": "hidomin.com"
-    }
-   ]
-  },
-  {
    "name": "박현경",
    "kind": "골프",
    "count": 4,
@@ -878,36 +844,30 @@
    ]
   },
   {
-   "name": "오현규",
-   "kind": "축구",
-   "count": 4,
+   "name": "구자욱",
+   "kind": "야구",
+   "count": 3,
    "angles": [
-    "경기 결과"
+    "이적·계약"
    ],
    "items": [
     {
-     "title": "'오현규 전체 2위' 대한민국 오피셜 초대박! 유니폼 판매량 폭발…'특급...",
-     "link": "https://www.sportschosun.com/football/2026-12-17/202612170100105200008108",
-     "t": "2026-12-17T18:12:00+09:00",
-     "by": "sportschosun.com"
+     "title": "[공식발표] 개막 3월 20일 확정, 구자욱 첫 대구 방문은 5월 11일…2027 K...",
+     "link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553796695",
+     "t": "2026-12-18T20:01:00+09:00",
+     "by": "sportalkorea.com"
     },
     {
-     "title": "\" 손흥민 적극 추천\" 오현규, 프리미어리그 진출 가능성 사라지나...토트...",
-     "link": "https://www.sportschosun.com/football/2026-12-17/202612170100099790007677",
-     "t": "2026-12-17T15:25:00+09:00",
-     "by": "sportschosun.com"
+     "title": "'구원매치' SSG 구자욱-삼성 원태인 FA 이적·잔류 후 내년 4월 16일 첫 만...",
+     "link": "https://www.mydaily.co.kr/page/view/2026121818042911363",
+     "t": "2026-12-18T18:06:00+09:00",
+     "by": "mydaily.co.kr"
     },
     {
-     "title": "'후반 교체 출전→2연속 멀티골' 오현규의 자신감, \"나는 항상 100% 준비...",
-     "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102384",
-     "t": "2026-12-16T20:45:00+09:00",
-     "by": "fourfourtwo.co.kr"
-    },
-    {
-     "title": "오현규, 4분 만에 멀티골 폭발…튀르키예 현지 언론 극찬, 베식타시 11년...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=852144",
-     "t": "2026-12-15T22:36:00+09:00",
-     "by": "jemin.com"
+     "title": "눈물로 떠났던 구자욱, 5월 11일 대구 돌아온다… FA 이적생들의 '친정 더...",
+     "link": "https://isplus.com/article/view/isp202612180059",
+     "t": "2026-12-18T16:02:00+09:00",
+     "by": "isplus.com"
     }
    ]
   },
@@ -938,30 +898,30 @@
    ]
   },
   {
-   "name": "원태인",
-   "kind": "야구",
+   "name": "오현규",
+   "kind": "축구",
    "count": 3,
    "angles": [
-    "이적·계약"
+    "경기 결과"
    ],
    "items": [
     {
-     "title": "'구원매치' SSG 구자욱-삼성 원태인 FA 이적·잔류 후 내년 4월 16일 첫 만...",
-     "link": "https://www.mydaily.co.kr/page/view/2026121818042911363",
-     "t": "2026-12-18T18:06:00+09:00",
-     "by": "mydaily.co.kr"
+     "title": "'오현규 전체 2위' 대한민국 오피셜 초대박! 유니폼 판매량 폭발…'특급...",
+     "link": "https://www.sportschosun.com/football/2026-12-17/202612170100105200008108",
+     "t": "2026-12-17T18:12:00+09:00",
+     "by": "sportschosun.com"
     },
     {
-     "title": "'샐러리캡 여유만 무려 65억이라니!' NC가 원태인 영입전에 뛰어든 이유...",
-     "link": "https://www.starnewskorea.com/sports/2026/12/16/2026121617333243430",
-     "t": "2026-12-16T18:06:00+09:00",
-     "by": "starnewskorea.com"
+     "title": "\" 손흥민 적극 추천\" 오현규, 프리미어리그 진출 가능성 사라지나...토트...",
+     "link": "https://www.sportschosun.com/football/2026-12-17/202612170100099790007677",
+     "t": "2026-12-17T15:25:00+09:00",
+     "by": "sportschosun.com"
     },
     {
-     "title": "삼성은 원태인에게 195억원 쐈지만 LG와 한화는 못 움직였다…10억원도...",
-     "link": "https://www.mydaily.co.kr/page/view/2026121522484270013",
-     "t": "2026-12-15T22:49:00+09:00",
-     "by": "mydaily.co.kr"
+     "title": "'후반 교체 출전→2연속 멀티골' 오현규의 자신감, \"나는 항상 100% 준비...",
+     "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102384",
+     "t": "2026-12-16T20:45:00+09:00",
+     "by": "fourfourtwo.co.kr"
     }
    ]
   },
@@ -1073,6 +1033,26 @@
      "link": "https://www.newsis.com/view/NISX20261217_0003913279",
      "t": "2026-12-17T15:54:00+09:00",
      "by": "newsis.com"
+    }
+   ]
+  },
+  {
+   "name": "엄지성",
+   "kind": "축구",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "‘AG 금메달 유럽파의 희비’ 엄지성·양현준 소속팀서 펄펄···‘병역...",
+     "link": "https://sports.khan.co.kr/article/202612171638003?pt=nv",
+     "t": "2026-12-17T16:39:00+09:00",
+     "by": "sports.khan.co.kr"
+    },
+    {
+     "title": "조규성·엄지성·김민수 주목… 체육계 이슈 관심도 올림픽 1위",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895166",
+     "t": "2026-12-16T23:54:00+09:00",
+     "by": "hansbiz.co.kr"
     }
    ]
   }

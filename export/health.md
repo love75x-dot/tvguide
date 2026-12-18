@@ -1,13 +1,13 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-18 22:10 (한국 시간)
+갱신: 2026-12-18 23:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 37건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
+- **혈당** (질환·증상, 기사 36건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은, 효능
 - **수면** (운동·생활, 기사 28건) · 많이 다룬 방향: 효능, 먹는 법
 - **독감** (질환·증상, 기사 27건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **우유** (식품·제철, 기사 22건) · 많이 다룬 방향: 먹는 법, 효능
 - **고혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용
-- **치매** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
 - **다이어트** (운동·생활, 기사 14건) · 많이 다룬 방향: 먹는 법, 에 좋은
+- **치매** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은, 효능
 - **당뇨** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 효능, 에 좋은
 - **단백질** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법
@@ -18,6 +18,10 @@
 - **코로나** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- 82세 선우용여, 5성급 호텔 조식 먹고 북촌 나들이…"잘 먹는 노인이 오... (insight.co.kr) https://www.insight.co.kr/news/586698
+- 입원 개선만으로는 한계...정신 질환 자 퇴원 후 지속치료체계 강화해야 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3019325
+- 곡성군 합강보건진료소, 당뇨병 통합 관리 성과로 복지부 장관 표창 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=572252
+- AI가 50년간 대장암 연구에 쓰인 실험쥐의 비밀 밝혀냈다? (weekly.khan.co.kr) https://weekly.khan.co.kr/article/202612182230011
 - “ 건강 하게 오래 살고 싶으면 ‘이 음식 ’ 자주 드세요”… 건강 장수에... (kormedi.com) https://kormedi.com/?p=2927587
 - 신안군보건소, AI·IoT 기반 어르신 건강관리 3년 연속 우수기관 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=572245
 - “왼쪽으로 누워 자니 컨디션 좋네”… 사람마다 ‘눕기 좋은 방향’ 다... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802031.html
@@ -44,7 +48,3 @@
 - 혈당부터 수면· 혈압 ·기분까지… 식후 걷기의 효과 9가지 (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=582191&class=27&grp=
 - 13년 연구 성과 결실, 대한심근경색학회 출범... "9만 명 데이터로 한국... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71641
 - 건강한 식품 많이 팔리는 동네일수록 비만·당뇨병·우울증 적다 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632572
-- 아침 공복에 삶은 달걀부터 먹었더니…혈당, 뇌기능에 어떤 변화가? (kormedi.com) https://kormedi.com/?p=2927434
-- 유방 재건술 중 항생제 세척, 6개월 내 보형물 제거 위험 11.0%서 7.4%로 낮... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632568
-- 광주 학동 참사 현장서 지역 노사정 건설 산재 예방 손잡아 (laborplus.co.kr) https://www.laborplus.co.kr/news/articleView.html?idxno=42030
-- 방미통위·방미심위, 건강프로그램 연계편성 문제 토론회 개최 (mbn.mk.co.kr) http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237186

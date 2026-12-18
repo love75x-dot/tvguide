@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-18T22:10:47.234272+09:00",
+ "updated": "2026-12-18T23:10:54.745164+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 37,
+   "count": 36,
    "angles": [
-    "부작용",
     "먹는 법",
+    "부작용",
     "에 좋은",
     "효능"
    ],
@@ -209,49 +209,6 @@
    ]
   },
   {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 15,
-   "angles": [
-    "부작용",
-    "에 좋은",
-    "효능",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "체성분 데이터로 치매 선별·부상 예방까지, '인바디라이크' 1기 6개사 ...",
-     "link": "https://platum.kr/archives/301613",
-     "t": "2026-12-18T10:52:00+09:00",
-     "by": "platum.kr"
-    },
-    {
-     "title": "폐경기 호르몬 치료, 치매 막을 수 있을까?",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71579",
-     "t": "2026-12-17T21:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "\"칫솔질 어떻게 하고 계세요?\"… 치아에 '이것' 있는 사람, 치매 위험 높...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71431",
-     "t": "2026-12-17T20:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "치매·파킨슨병 환자 직접 사망 원인 1위는 폐렴 등 호흡기 질환",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632118",
-     "t": "2026-12-17T18:26:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "매일 먹는 음식이 치매를 부른다?…뇌 건강 위협하는 식단",
-     "link": "https://kormedi.com/?p=2925676",
-     "t": "2026-12-17T16:01:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
    "name": "다이어트",
    "kind": "운동·생활",
    "count": 14,
@@ -289,6 +246,48 @@
      "link": "http://www.inews24.com/view/2038643",
      "t": "2026-12-17T16:05:00+09:00",
      "by": "inews24.com"
+    }
+   ]
+  },
+  {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 14,
+   "angles": [
+    "부작용",
+    "에 좋은",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "체성분 데이터로 치매 선별·부상 예방까지, '인바디라이크' 1기 6개사 ...",
+     "link": "https://platum.kr/archives/301613",
+     "t": "2026-12-18T10:52:00+09:00",
+     "by": "platum.kr"
+    },
+    {
+     "title": "폐경기 호르몬 치료, 치매 막을 수 있을까?",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71579",
+     "t": "2026-12-17T21:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "\"칫솔질 어떻게 하고 계세요?\"… 치아에 '이것' 있는 사람, 치매 위험 높...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71431",
+     "t": "2026-12-17T20:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "치매·파킨슨병 환자 직접 사망 원인 1위는 폐렴 등 호흡기 질환",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632118",
+     "t": "2026-12-17T18:26:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "매일 먹는 음식이 치매를 부른다?…뇌 건강 위협하는 식단",
+     "link": "https://kormedi.com/?p=2925676",
+     "t": "2026-12-17T16:01:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },
@@ -700,6 +699,47 @@
    ]
   },
   {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "AI가 50년간 대장암 연구에 쓰인 실험쥐의 비밀 밝혀냈다?",
+     "link": "https://weekly.khan.co.kr/article/202612182230011",
+     "t": "2026-12-18T22:30:00+09:00",
+     "by": "weekly.khan.co.kr"
+    },
+    {
+     "title": "대장암 검진 필요성 알아도 못 받는다…비용·두려움·문화적 장벽 영향",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632200",
+     "t": "2026-12-17T16:46:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "대학 교육, 현재 흡연 확률 10.8%p 낮추고 대장암 검진 12.9%p 높여",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632048",
+     "t": "2026-12-16T18:04:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "넥스아이 대장암 신약 후보 국가신약개발사업 우수과제 선정",
+     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172573&ref=naverpc",
+     "t": "2026-12-16T08:56:00+09:00",
+     "by": "medicaltimes.com"
+    },
+    {
+     "title": "대장암 유전적 위험 높아도 생활습관 중요…나쁜 습관 겹치면 발병 위험...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631808",
+     "t": "2026-12-16T08:42:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "신약",
    "kind": "기타",
    "count": 5,
@@ -851,41 +891,6 @@
      "link": "https://kormedi.com/?p=2925781",
      "t": "2026-12-16T16:09:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "대장암 검진 필요성 알아도 못 받는다…비용·두려움·문화적 장벽 영향",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632200",
-     "t": "2026-12-17T16:46:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "대학 교육, 현재 흡연 확률 10.8%p 낮추고 대장암 검진 12.9%p 높여",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632048",
-     "t": "2026-12-16T18:04:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "넥스아이 대장암 신약 후보 국가신약개발사업 우수과제 선정",
-     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172573&ref=naverpc",
-     "t": "2026-12-16T08:56:00+09:00",
-     "by": "medicaltimes.com"
-    },
-    {
-     "title": "대장암 유전적 위험 높아도 생활습관 중요…나쁜 습관 겹치면 발병 위험...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631808",
-     "t": "2026-12-16T08:42:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },

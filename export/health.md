@@ -1,13 +1,13 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-18 18:08 (한국 시간)
+갱신: 2026-12-18 19:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 42건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
+- **혈당** (질환·증상, 기사 40건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
 - **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **수면** (운동·생활, 기사 27건) · 많이 다룬 방향: 효능, 먹는 법
+- **수면** (운동·생활, 기사 26건) · 많이 다룬 방향: 효능, 먹는 법
 - **우유** (식품·제철, 기사 22건) · 많이 다룬 방향: 먹는 법, 효능
-- **고혈압** (질환·증상, 기사 19건) · 많이 다룬 방향: 부작용
-- **당뇨** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **고혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용
 - **치매** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
+- **당뇨** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **다이어트** (운동·생활, 기사 13건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 에 좋은
 - **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법
@@ -18,6 +18,17 @@
 - **코로나** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- 건강한 식품 많이 팔리는 동네일수록 비만·당뇨병·우울증 적다 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632572
+- 아침 공복에 삶은 달걀부터 먹었더니…혈당, 뇌기능에 어떤 변화가? (kormedi.com) https://kormedi.com/?p=2927434
+- 유방 재건술 중 항생제 세척, 6개월 내 보형물 제거 위험 11.0%서 7.4%로 낮... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632568
+- 광주 학동 참사 현장서 지역 노사정 건설 산재 예방 손잡아 (laborplus.co.kr) https://www.laborplus.co.kr/news/articleView.html?idxno=42030
+- 방미통위·방미심위, 건강프로그램 연계편성 문제 토론회 개최 (mbn.mk.co.kr) http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237186
+- 고광헌 방미심위원장 "건강정보 프로그램, 정확·신중한 정보 전달 중요... (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008900114&plink=ORI&cooper=NAVER
+- 검단구 정신건강 안전망 구축…국제성모병원 센터 운영 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424560
+- 소아비만 관리의 사각지대… 예방 에서 치료까지 '연결' 과제 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424558
+- '간절함 이용' 소비자 기만…일반 식품에 '난임 탈출' 부당광고 적발 (hankyung.com) https://www.hankyung.com/article/2026121896377
+- 난임탈출·임신성공 내세운 식품 부당광고 38곳 적발 (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94509
+- 독감 8주 만에 감소…고령층은 증가세 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890251.html
 - [ 건강 365]-흉터 줄이는 갑상선·두경부 로봇수술 (knn.co.kr) https://news.knn.co.kr/news/article/196008
 - CLS, 찾아가는 배송기사 건강 관리 캠페인 제주로 확대 (finomy.com) http://www.finomy.com/news/articleView.html?idxno=270518
 - 똑같이 먹어도 ‘하루 걸러’ 굶으면 혈당 뚝, 왜? (kormedi.com) https://kormedi.com/?p=2927138
@@ -37,14 +48,3 @@
 - 실험실에서 키운 연골로 류마티스관절염 치료제 개발 앞당긴다 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632475
 - 2020년 1월 이후 최다 입원 기록… 독감 고위험군 백신 접종 공백 경고등 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3786558
 - 작년 우리나라에 당뇨병 진단 410만 명…20~30대 당뇨병 있어도 몰라 (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60484
-- [책마을] "내가 ADHD?"…건강 불안 노리는 마케팅 (hankyung.com) https://www.hankyung.com/article/2026121894051
-- 이십삼 하이픽, 부산 준타스 엘리트 선수단 영양보충 지킴이 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761522
-- 대한혈관학회 동계심포지엄 개최 “심혈관 사망률 낮아졌지만 혈관질환... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979035
-- 고혈압·당뇨 관리 센터 20곳 신설 추진···경주·포항은 2028년 전환 (dgmbc.com) https://dgmbc.com/NewsArticle/878992
-- "나이 들면 다 코 곤다?"… 병원 가야 할 '수면무호흡증' 신호 3가지 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71606
-- 오송첨단의료산업진흥재단, 지역 아동·청소년 한랭 질환 예방 에 앞장 (breaknews.com) http://www.breaknews.com/1261723
-- 대전교육청, 환경친화적 운동 장 조성사업에 외부재원 25억 6,100만원 확보 (gocj.net) http://www.gocj.net/news/articleView.html?idxno=155566
-- [홍순철의 글로벌 북 트렌드] 몸에 좋은 음식 고르듯…콘텐츠도 가려 먹... (hankyung.com) https://www.hankyung.com/article/2026121893941
-- 식약처, 난임·불임 개선 효과 내세운 식품 부당광고 업체 38곳 적발 (idsn.co.kr) https://idsn.co.kr/news/view/1065600181078567
-- 갑자기 찾아오는 극심한 두통… 뇌 질환 신호일 수도 (100ssd.co.kr) https://www.100ssd.co.kr/news/articleView.html?idxno=215516
-- 장에도 좋고 눈에도 좋은 , 겨울 간식 고구마 / 겨울 고구마가 유독 달고... (topclass.chosun.com) http://topclass.chosun.com/news/articleView.html?idxno=37210

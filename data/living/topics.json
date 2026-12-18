@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-18T18:08:42.424965+09:00",
+ "updated": "2026-12-18T19:08:46.133949+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 268,
+   "count": 256,
    "angles": [
-    "주의",
-    "추천"
+    "추천",
+    "주의"
    ],
    "items": [
+    {
+     "title": "NH농협생명, 어르신 지원 13년· 김장 나눔 11년…서울시장 표창",
+     "link": "http://www.sisacast.kr/news/articleView.html?idxno=103406",
+     "t": "2026-12-18T18:20:00+09:00",
+     "by": "sisacast.kr"
+    },
     {
      "title": "송년회 대신 김장 나눔…아주IB투자, 김장 봉사활동 진행",
      "link": "https://view.asiae.co.kr/article/2026121818074960198",
@@ -33,19 +39,13 @@
      "link": "https://news.ifm.kr/news/articleView.html?idxno=487778",
      "t": "2026-12-18T17:34:00+09:00",
      "by": "ifm.kr"
-    },
-    {
-     "title": "SK, 취약계층에 김치 2만4920포기 전달…31년째 김장 나눔",
-     "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51606",
-     "t": "2026-12-18T17:32:00+09:00",
-     "by": "smarttimes.co.kr"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 116,
+   "count": 115,
    "angles": [
     "절약",
     "주의",
@@ -87,7 +87,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 21,
+   "count": 20,
    "angles": [
     "절약"
    ],

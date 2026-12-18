@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-18 18:08 (한국 시간)
+갱신: 2026-12-18 19:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 94건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
-- **K리그** (축구, 기사 89건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **이강인** (축구, 기사 56건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
+- **K리그** (축구, 기사 83건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **손흥민** (축구, 기사 79건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
+- **이강인** (축구, 기사 55건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
 - **김연경** (배구, 기사 18건) · 많이 다룬 방향: 이적·계약, 대표팀
-- **페이커** (기타 종목, 기사 18건) · 많이 다룬 방향: 경기 결과
-- **안세영** (기타 종목, 기사 17건) · 많이 다룬 방향: 경기 결과
 - **축구 대표팀** (축구, 기사 17건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
-- **KLPGA** (골프, 기사 15건) · 많이 다룬 방향: 경기 결과
-- **김민재** (축구, 기사 15건) · 많이 다룬 방향: 대표팀, 이적·계약
+- **안세영** (기타 종목, 기사 16건) · 많이 다룬 방향: 경기 결과
+- **페이커** (기타 종목, 기사 16건) · 많이 다룬 방향: 경기 결과
+- **김민재** (축구, 기사 15건) · 많이 다룬 방향: 대표팀
+- **KLPGA** (골프, 기사 14건) · 많이 다룬 방향: 경기 결과
 - **V리그** (배구, 기사 13건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **쇼트트랙** (기타 종목, 기사 12건) · 많이 다룬 방향: 대표팀
-- **이현중** (농구, 기사 11건) · 많이 다룬 방향: 대표팀
+- **이현중** (농구, 기사 12건) · 많이 다룬 방향: 대표팀
 - **이정후** (야구, 기사 10건)
 - **KBO** (야구, 기사 9건) · 많이 다룬 방향: 이적·계약
 - **KBL** (농구, 기사 8건) · 많이 다룬 방향: 경기 결과, 대표팀
 
 ## 지금 스포츠 이슈
-1. **모레노** (언론사 56곳)
+1. **모레노** (언론사 47곳)
+   - [442.told] '정식 감독' 모레노의 6 경기 분석, "골 결정력 높이고, 실수 ... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102467
+   - '정식 사령탑' 모레노 취임 "주장은 손흥민…아시안컵 최우선" https://www.jemin.com/news/articleView.html?idxno=852902
    - ‘임시’ 꼬리표 뗀 모레노 감독 “손흥민 여전히 주장” https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000565195
-   - '과감한 세대교체' 없나? 모레노도 조심스럽다…"급진적·극단적 변화 지... https://www.xportsnews.com/article/2230126
-   - '손·김·이' 황금세대 韓 축구 "우승 한 번은 했어야"... 모레노 감독 ... https://www.starnewskorea.com/sports/2026/12/18/2026121810211884062
-2. **축구** (언론사 37곳)
+2. **축구** (언론사 32곳)
    - [B11 현장] "축구 전문가라면 단편적 분석에 그치지 않길"… 낱개가 아닌... https://www.besteleven.com/news/articleView.html?idxno=315002
    - U-18 축구 대표팀 김정수호, 일본 3-1 제압…내년 3월 아시안컵 거쳐 9월... https://sports.donga.com/sports/article/all/20261218/135227661/1
    - '손·김·이' 황금세대 韓 축구 "우승 한 번은 했어야"... 모레노 감독 ... https://www.starnewskorea.com/sports/2026/12/18/2026121810211884062
-3. **홍창기 보상선수** (언론사 15곳)
+3. **홍창기 보상선수** (언론사 16곳)
+   - KIA 내야수 박민, 홍창기 보상선수로 LG행 https://www.namdonews.com/news/articleView.html?idxno=932721
    - LG, FA 홍창기 보상선수로 KIA 내야수 박민 지명 https://www.ajunews.com/view/20261218163059400
    - LG트윈스, '홍창기 보상선수' 내야수 박민 지명…투수 대신 야수 택했다 https://www.financialpost.co.kr/news/articleView.html?idxno=307682
-   - [오피셜]LG, 홍창기 보상선수로 '또 다른 구본혁' 뽑았다…박민, 보상선... https://mhnse.com/news/articleView.html?idxno=1741870
-4. **황보관 단장** (언론사 14곳)
+4. **정수빈** (언론사 22곳)
+   - '17년 원클럽맨' 정수빈, 두산과 44억원에 도장…잔류 확정 https://www.mt.co.kr/sports/2026/12/18/2026121818423720257
+   - 정수빈, 두산과 4년 44억 FA 계약…누적 100억 https://www.ftimes.kr/news/articleView.html?idxno=41749
+   - '같은 1990년생·잠실 대표 중견수인데'… 박해민 65억 vs 정수빈 44억, ... https://www.maniareport.com/view.php?ud=20261218172957642491b55a0d56_19
+5. **황보관 단장** (언론사 10곳)
    - [공식발표] 황보관 단장은 떠나고 선수들은 두 달째 월급 못 받고...프로... http://www.osen.co.kr/article/G1112925039
    - '임금 체불→예산 전액 삭감' 파주, 황보관 단장 결국 사임..."무거운 책... https://www.sportschosun.com/football/2026-12-18/202612180100109010008378
    - ‘임금 체불’ K리그 2 파주 프런티어 황보관 단장 사임 https://www.sportsworldi.com/newsView/20261218512030
-5. **정수빈** (언론사 21곳)
-   - '같은 1990년생·잠실 대표 중견수인데'… 박해민 65억 vs 정수빈 44억, ... https://www.maniareport.com/view.php?ud=20261218172957642491b55a0d56_19
-   - FA 4년 계약 정수빈, ‘불혹’까지 두산에서 뛴다 https://www.donga.com/news/Sports/article/all/20261218/135225623/1
-   - 두산, 정수빈에 '섭섭하지 않게' 계약 마쳤다... 4년 최대 44억 https://www.stnsports.co.kr/news/articleView.html?idxno=326792
-6. **주민규 재계약** (언론사 9곳)
-   - K리그 1 대전하나시티즌, 베테랑 공격수 주민규와 재계약 https://www.seoul.co.kr/news/sport/soccer/2026/12/18/20261218500267?wlog_tag3=naver
-   - 대전하나, ‘캡틴’ 주민규와 재계약…2027시즌 정상 도전 각오 “내가... https://sports.donga.com/sports/article/all/20261218/135225900/1
-   - 대전하나시티즌, 주장 주민규와 재계약… 공격 핵심 지킨다 http://www.chungnamilbo.co.kr/news/articleView.html?idxno=927748
+6. **파주** (언론사 17곳)
+   - [프로축구] 축구연맹, 파주 선수단 보호 조치…"체불 임금 전액 융자" https://www.newspim.com/news/view/20261218001129
+   - 프로축구연맹, 임금 체불 K리그 2 파주 프런티어 FC 선수단에 전액 융자... https://www.topstarnews.net/news/articleView.html?idxno=16304214
+   - 프로축구연맹 "파주 선수단 체불 임금 전액 융자 계획" https://www.newsis.com/view/NISX20261218_0003915650
 
 ## 최근 24시간 스포츠 소식
-- “주장은 손흥민…선수들 간절함 모아 아시안컵 전승” (sedaily.com) https://www.sedaily.com/article/20128624?ref=naver
-- '구원매치' SSG 구자욱-삼성 원태인 FA 이적·잔류 후 내년 4월 16일 첫 만... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121818042911363
-- [ e스포츠 종합] 넥슨, 서든어택 챔피언십 및 페이커 이 스포츠 대상 소식... (gamevu.co.kr) https://www.gamevu.co.kr/news/articleView.html?idxno=63335
-- “ 손흥민 대체할 수 없다는 건 알지만, 도대체 공격수 어디 있나?” 토... (goal.com) https://www.goal.com/kr/뉴스/a/blt4c3eb6c4402fbc8a
-- [B11 현장] "축구 전문가라면 단편적 분석에 그치지 않길"… 낱개가 아닌... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315002
-- ‘임시’ 꼬리표 뗀 모레노 감독 “손흥민 여전히 주장” (ichannela.com) https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000565195
-- '과감한 세대교체' 없나? 모레노도 조심스럽다…"급진적·극단적 변화 지... (xportsnews.com) https://www.xportsnews.com/article/2230126
-- 이강인 도 23경기 3골인데…단 24분 만에 4골 폭발한 오르티스, 주축 공격... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700988
-- 양구사과배 U11부 누비는 충주 삼성 U10 빅맨 김도겸 "많이 배우고 부딪... () https://m.sports.naver.com/basketball/article/065/0000306395
-- KIA 박민 데려온 LG, 내야 백업 부족 해결? 타격도 가능성 봤다…"상무서... (xportsnews.com) https://www.xportsnews.com/article/2230160
-- '같은 1990년생·잠실 대표 중견수인데'… 박해민 65억 vs 정수빈 44억, ... (maniareport.com) https://www.maniareport.com/view.php?ud=20261218172957642491b55a0d56_19
-- '두달째 임금 체불' 파주 사태→프로축구연맹, 일단 선수부터 살린다 "... (sportschosun.com) https://www.sportschosun.com/football/2026-12-18/202612180100109120008387
-- [공식발표] '창단 1년 만에 존폐 위기' 파주, 결국 연맹까지 나섰다..."체... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553797660
-- ‘홍창기 보상 선수’ LG의 선택은 ‘내야 유틸리티’ 박민 ‘전 포지션... (sports.donga.com) https://sports.donga.com/sports/article/all/20261218/135227705/1
-- U-18 축구 대표팀 김정수호, 일본 3-1 제압…내년 3월 아시안컵 거쳐 9월... (sports.donga.com) https://sports.donga.com/sports/article/all/20261218/135227661/1
-- 프로축구연맹, 파주 선수단 보호 조치…체불 임금 전액 융자 (news1.kr) https://www.news1.kr/sports/soccer/6392047
-- ' FA 100억' 채운 잠실 아이돌, 두산 첫 2000안타도 달성할까 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295561&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-- 벤투 이어 외국인 감독 '또' K리그 입성한다…로마노 기자 "멜빈 보엘, ... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102477
-- "이대로 끝낼 수 없다" 파주 서포터즈의 간절한 호소…48억 예산 전액 삭... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025720
-- "페덱 떠난 자리는 160km 강속구 투수로" 삼성라이온즈, 외국인 투수 브... (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=734466
-- [공식발표] 황보관 단장은 떠나고 선수들은 두 달째 월급 못 받고...프로... (osen.co.kr) http://www.osen.co.kr/article/G1112925039
-- '손·김·이' 황금세대 韓 축구 "우승 한 번은 했어야"... 모레노 감독 ... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/18/2026121810211884062
-- [12월 18일] 프리스타일 풋볼2, 손흥민 선수 추가 등 게임 업계 핫클립 (gameple.co.kr) https://www.gameple.co.kr/news/articleView.html?idxno=217301
-- '부천전 슈퍼 세이브' 광주FC 골키퍼 김경민, 11월 K리그 '의사가 만든 ... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553797639
-- "팬들 온몸에 소름돋게 할 용기 있는 축구 펼칠 것" (mk.co.kr) https://www.mk.co.kr/article/12238016
-- FC서울 안데르손, 11월 K리그 최고의 골로 선정 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612181735003?pt=nv
-- 손흥민 과 달리 아쉬움 남겼는데…레반도프스키, 뮌헨 복귀 의사 밝혔다... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700987
-- 2027 프로야구, 역대급 조기 개막 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612180281
-- 내분 끝에 완장 지킨 손흥민, 모레노호의 중심으로 굳건 (news1.kr) https://www.news1.kr/sports/soccer/6391953
-- "그날인데 이걸 입고 뛰라니"…女국가대표들, '흰색 반바지' 유니폼에 ... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121817195338514
+- "내년이 마지막이라 생각했는데" 은퇴 고민, 함께 날렸다…유지나, 6타... (sportschosun.com) https://www.sportschosun.com/golf/2026-12-18/202612180100109320008398
+- 4연패 늪 빠진 삼성 김상식 감독이 말하는 쉽지 않다는 것의 의미 "앞으... (rookie.co.kr) http://www.rookie.co.kr/news/articleView.html?idxno=132661
+- 11월 K리그 '이달의 세이브' 수상자에 광주FC 김경민 선정 (g-enews.com) https://www.g-enews.com/view.php?ud=202612181904546570a96f092d0c_1
+- '17년 원클럽맨' 정수빈, 두산과 44억원에 도장…잔류 확정 (mt.co.kr) https://www.mt.co.kr/sports/2026/12/18/2026121818423720257
+- 메가 공백 찾는 강성형 감독 “눈에 보이는 선수가 없다” (sportsworldi.com) https://www.sportsworldi.com/newsView/20261218514026
+- 파주시의회, 시민축구단 내년 예산 48억7천만원 삭감…구단 존폐 기로 (kyeonggi.com) https://www.kyeonggi.com/article/20261218580292
+- KIA 내야수 박민, 홍창기 보상선수로 LG행 (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=932721
+- '1위 도전' 배구도사는 왜 이적생 캡틴을 제외했을까…"속공 점유율 높... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121817385623842
+- 여자골프 유지나, 타이완 모바일 레이디스 오픈 우승 (yna.co.kr) https://www.yna.co.kr/view/AKR20261218167100007?input=1195m
+- 삼성에 설욕 노리는 소노 손창환 감독 "이정현, 조석호 투가드 준비했다... (rookie.co.kr) http://www.rookie.co.kr/news/articleView.html?idxno=132660
+- 韓 탈락시키고 일본까지 울렸다…'1-3 충격패' 아시안컵 재조명, 日 매체... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102479
+- IBK 마나베 감독 “서영, 공격 범실 줄여줘… 소영, 몸 상태 이상 없어,... (segye.com) https://www.segye.com/newsView/20261218513919?OutUrl=naver
+- [핌in수원] '신인 박우영 2G 연속 선발', 우리카드 박철우 감독 "기본기... (newspim.com) https://www.newspim.com/news/view/20261218001130
+- [핌in잠실] 2연패, 삼성전 2연패 중인 소노 손창환 감독 "이관희, 우리만... (newspim.com) https://www.newspim.com/news/view/20261218001133
+- "쓰러졌다가 일어났던 순간, 선수 생활 끝났다는 걸 알았다"…'은퇴 선... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700989
+- "무리뉴 감독님은 훌륭하십니다. 근데 전 나갈게요"...레알 20세 천재의... (osen.co.kr) http://www.osen.co.kr/article/G1112925045
+- '14-11 역전패 충격' 한국전력 vs '선두 격파 대반전' 우리카드, 쇼-비예... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/18/2026121818174077141
+- 육서영 부진 떨쳐낼까… 마나베 IBK 감독 “공격 범실 주의해야… 기대... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261218513941
+- [프로축구] 축구연맹, 파주 선수단 보호 조치…"체불 임금 전액 융자" (newspim.com) https://www.newspim.com/news/view/20261218001129
+- [핌in수원] 충격패 잊은 한국전력 석진욱 감독 "우스만이 키플레이어" (newspim.com) https://www.newspim.com/news/view/20261218001123
+- [핌in잠실] 소노 상대 연승·4연패 탈출 도전, 삼성 김상식 감독 "1라운... (newspim.com) https://www.newspim.com/news/view/20261218001128
+- ‘새 감독의 무한 신뢰’ 주장 손흥민의 마지막 목표→‘아시안컵 우승... (sports.donga.com) https://sports.donga.com/sports/article/all/20261218/135228040/1
+- "국가대표인 만큼 기대가 큰 선수, 오늘은 활약할 것으로 기대한다"…사... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121818392864481
+- [442.told] '정식 감독' 모레노의 6 경기 분석, "골 결정력 높이고, 실수 ... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102467
+- 축구연맹, 파주FC 선수단 체불 임금 전액 융자 계획 (imnews.imbc.com) https://imnews.imbc.com/news/2026/sports/article/10001651_36946.html
+- 현대건설 강성형 감독 “아시아쿼터 영입 시간 좀 더 걸릴 것 같아... IB... (segye.com) https://www.segye.com/newsView/20261218513845?OutUrl=naver
+- [오피셜] 충격 '공식발표' 김민재 날벼락? 사우디 안 가니 '아프리카 케... (xportsnews.com) https://www.xportsnews.com/article/2230176
+- “감사한 선배님” “결승에서 붙고싶다” 상대 감독으로 만난 어제의 ... (mk.co.kr) https://www.mk.co.kr/article/12238068
+- 맨유 감독 또 바뀌나…포체티노 부임 한 달 반 만에 경질 위기, 英 레전... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102478
+- 프로축구연맹, 임금 체불 K리그 2 파주 프런티어 FC 선수단에 전액 융자... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16304214

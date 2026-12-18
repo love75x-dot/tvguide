@@ -1,14 +1,14 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-18 21:10 (한국 시간)
+갱신: 2026-12-18 22:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 39건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
+- **혈당** (질환·증상, 기사 37건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **수면** (운동·생활, 기사 28건) · 많이 다룬 방향: 효능, 먹는 법
 - **독감** (질환·증상, 기사 27건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **우유** (식품·제철, 기사 22건) · 많이 다룬 방향: 먹는 법, 효능
 - **고혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용
 - **치매** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
 - **다이어트** (운동·생활, 기사 14건) · 많이 다룬 방향: 먹는 법, 에 좋은
-- **당뇨** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **당뇨** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 효능, 에 좋은
 - **단백질** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법
 - **견과류** (식품·제철, 기사 9건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
@@ -18,6 +18,11 @@
 - **코로나** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- “ 건강 하게 오래 살고 싶으면 ‘이 음식 ’ 자주 드세요”… 건강 장수에... (kormedi.com) https://kormedi.com/?p=2927587
+- 신안군보건소, AI·IoT 기반 어르신 건강관리 3년 연속 우수기관 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=572245
+- “왼쪽으로 누워 자니 컨디션 좋네”… 사람마다 ‘눕기 좋은 방향’ 다... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802031.html
+- 임성기재단, 제6회 '임성기연구자상' 대상에 동국대 김종필 교수 (koreareport.co.kr) https://www.koreareport.co.kr/news/articleView.html?idxno=56198
+- 강동구, 지역 내 장기요양요원 80명을 대상으로 '웃음충전, 건강충전' 힐... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=325373
 - 독감 환자 '급증'‥"예방접종·위생관리" (usmbc.co.kr) https://www.usmbc.co.kr/NewsArticle/879818
 - ‘감기 막는 어벤져스’ 네 가지 영양소 챙겨라 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801874.html
 - 日 기업 ‘회의 다이어트 ’ 결과 놀라워라 [JAPAN NOW] (mk.co.kr) https://www.mk.co.kr/article/12232062
@@ -43,8 +48,3 @@
 - 유방 재건술 중 항생제 세척, 6개월 내 보형물 제거 위험 11.0%서 7.4%로 낮... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632568
 - 광주 학동 참사 현장서 지역 노사정 건설 산재 예방 손잡아 (laborplus.co.kr) https://www.laborplus.co.kr/news/articleView.html?idxno=42030
 - 방미통위·방미심위, 건강프로그램 연계편성 문제 토론회 개최 (mbn.mk.co.kr) http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237186
-- 고광헌 방미심위원장 "건강정보 프로그램, 정확·신중한 정보 전달 중요... (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008900114&plink=ORI&cooper=NAVER
-- 검단구 정신건강 안전망 구축…국제성모병원 센터 운영 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424560
-- 소아비만 관리의 사각지대… 예방 에서 치료까지 '연결' 과제 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424558
-- '간절함 이용' 소비자 기만…일반 식품에 '난임 탈출' 부당광고 적발 (hankyung.com) https://www.hankyung.com/article/2026121896377
-- 난임탈출·임신성공 내세운 식품 부당광고 38곳 적발 (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94509

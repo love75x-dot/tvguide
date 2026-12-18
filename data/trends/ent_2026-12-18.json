@@ -179,7 +179,7 @@
     }
    ],
    "first": "00:10",
-   "last": "21:10",
+   "last": "22:10",
    "best": 1,
    "hours": [
     "00:10",
@@ -205,15 +205,16 @@
     "18:08",
     "19:08",
     "20:10",
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 16,
-    "nate_int": 11
+    "nate_pop": 27,
+    "nate_int": 21
    },
    "count": 9,
    "inrank": true
@@ -450,7 +451,7 @@
     }
    ],
    "first": "00:10",
-   "last": "21:10",
+   "last": "22:10",
    "best": 1,
    "hours": [
     "00:10",
@@ -476,7 +477,8 @@
     "18:08",
     "19:08",
     "20:10",
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
@@ -484,7 +486,7 @@
    ],
    "now": {
     "nate_pop": 15,
-    "nate_int": 5
+    "nate_int": 10
    },
    "count": 10,
    "inrank": true
@@ -590,7 +592,7 @@
     }
    ],
    "first": "00:10",
-   "last": "21:10",
+   "last": "22:10",
    "best": 4,
    "hours": [
     "00:10",
@@ -616,14 +618,15 @@
     "18:08",
     "19:08",
     "20:10",
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 25
+    "nate_int": 46
    },
    "count": 13,
    "inrank": true
@@ -736,13 +739,15 @@
     "'설운도子' 이승현, 아버지 혹평 딛고 올하트 눈물…'미트4' 도전",
     "설운도 子 이승현, 아버지 독설 피해 '미스터트롯4' 지원···올 하트 획...",
     "'미스터트롯4' 박차오름, 7살로 역대 최연소 출연자의 올하트 진출",
-    "설운도 아들 이승현 \"형편없다\" 父 혹평 받더니 또 나왔다 '미트4' 눈물의 ..."
+    "설운도 아들 이승현 \"형편없다\" 父 혹평 받더니 또 나왔다 '미트4' 눈물의 ...",
+    "장민호 '내 이름 아시죠', 5년 지나도 이어지는 눈물…누군가의 아버지를 ..."
    ],
    "links": [
     "https://news.nate.com/view/20261217n37823",
     "https://news.nate.com/view/20261217n37804",
     "https://news.nate.com/view/20261217n37528",
-    "https://news.nate.com/view/20261218n00328"
+    "https://news.nate.com/view/20261218n00328",
+    "https://news.nate.com/view/20261218n24521"
    ],
    "articles": [
     {
@@ -764,10 +769,15 @@
      "title": "설운도 아들 이승현 \"형편없다\" 父 혹평 받더니 또 나왔다 '미트4' 눈물의 ...",
      "link": "https://news.nate.com/view/20261218n00328",
      "media": "뉴스엔"
+    },
+    {
+     "title": "장민호 '내 이름 아시죠', 5년 지나도 이어지는 눈물…누군가의 아버지를 ...",
+     "link": "https://news.nate.com/view/20261218n24521",
+     "media": "CBC뉴스"
     }
    ],
    "first": "00:10",
-   "last": "11:08",
+   "last": "22:10",
    "best": 10,
    "hours": [
     "00:10",
@@ -783,15 +793,18 @@
     "08:33",
     "09:08",
     "10:10",
-    "11:08"
+    "11:08",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
-   "now": {},
-   "count": 4,
-   "inrank": false
+   "now": {
+    "nate_int": 49
+   },
+   "count": 5,
+   "inrank": true
   },
   {
    "id": "c12",
@@ -863,7 +876,7 @@
     }
    ],
    "first": "00:10",
-   "last": "21:10",
+   "last": "22:10",
    "best": 2,
    "hours": [
     "00:10",
@@ -881,14 +894,15 @@
     "18:08",
     "19:08",
     "20:10",
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 28
+    "nate_int": 30
    },
    "count": 2,
    "inrank": true
@@ -985,7 +999,7 @@
     }
    ],
    "first": "00:10",
-   "last": "21:10",
+   "last": "22:10",
    "best": 5,
    "hours": [
     "00:10",
@@ -999,15 +1013,16 @@
     "18:08",
     "19:08",
     "20:10",
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 26
+    "nate_pop": 29,
+    "nate_int": 28
    },
    "count": 5,
    "inrank": true
@@ -1218,7 +1233,7 @@
     }
    ],
    "first": "00:10",
-   "last": "21:10",
+   "last": "22:10",
    "best": 1,
    "hours": [
     "00:10",
@@ -1235,15 +1250,16 @@
     "18:08",
     "19:08",
     "20:10",
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 15
+    "nate_pop": 22,
+    "nate_int": 20
    },
    "count": 4,
    "inrank": true
@@ -1362,7 +1378,7 @@
     }
    ],
    "first": "00:10",
-   "last": "21:10",
+   "last": "22:10",
    "best": 4,
    "hours": [
     "00:10",
@@ -1376,14 +1392,15 @@
     "18:08",
     "19:08",
     "20:10",
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 30
+    "nate_int": 31
    },
    "count": 2,
    "inrank": true
@@ -1456,7 +1473,7 @@
     }
    ],
    "first": "00:10",
-   "last": "21:10",
+   "last": "22:10",
    "best": 12,
    "hours": [
     "00:10",
@@ -1477,15 +1494,16 @@
     "18:08",
     "19:08",
     "20:10",
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 17,
-    "nate_int": 20
+    "nate_pop": 16,
+    "nate_int": 16
    },
    "count": 3,
    "inrank": true
@@ -1980,11 +1998,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 42
-   },
+   "now": {},
    "count": 3,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c39",
@@ -2052,7 +2068,7 @@
     }
    ],
    "first": "01:08",
-   "last": "21:10",
+   "last": "22:10",
    "best": 2,
    "hours": [
     "01:08",
@@ -2077,15 +2093,15 @@
     "18:08",
     "19:08",
     "20:10",
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 30,
-    "nate_int": 39
+    "nate_int": 40
    },
    "count": 8,
    "inrank": true
@@ -2135,20 +2151,27 @@
    "id": "c41",
    "title": "전소미 등장에 서대문구청 술렁…블랙 미니 드레스 입고 홍보대사 위촉",
    "titles": [
-    "전소미 등장에 서대문구청 술렁…블랙 미니 드레스 입고 홍보대사 위촉"
+    "전소미 등장에 서대문구청 술렁…블랙 미니 드레스 입고 홍보대사 위촉",
+    "차주영, 블랙 드레스 입고 트로피 인증…고혹적인 미모[MHN:피드]"
    ],
    "links": [
-    "https://news.nate.com/view/20261217n14670"
+    "https://news.nate.com/view/20261217n14670",
+    "https://news.nate.com/view/20261218n29194"
    ],
    "articles": [
     {
      "title": "전소미 등장에 서대문구청 술렁…블랙 미니 드레스 입고 홍보대사 위촉",
      "link": "https://news.nate.com/view/20261217n14670",
      "media": "마이데일리"
+    },
+    {
+     "title": "차주영, 블랙 드레스 입고 트로피 인증…고혹적인 미모[MHN:피드]",
+     "link": "https://news.nate.com/view/20261218n29194",
+     "media": "MHN스포츠"
     }
    ],
    "first": "01:08",
-   "last": "08:33",
+   "last": "22:10",
    "best": 17,
    "hours": [
     "01:08",
@@ -2157,15 +2180,18 @@
     "06:08",
     "07:08",
     "08:08",
-    "08:33"
+    "08:33",
+    "22:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
-   "now": {},
-   "count": 1,
-   "inrank": false
+   "now": {
+    "nate_int": 45
+   },
+   "count": 2,
+   "inrank": true
   },
   {
    "id": "c42",
@@ -2377,7 +2403,7 @@
     }
    ],
    "first": "07:08",
-   "last": "21:10",
+   "last": "22:10",
    "best": 1,
    "hours": [
     "07:08",
@@ -2395,15 +2421,16 @@
     "18:08",
     "19:08",
     "20:10",
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 12
+    "nate_pop": 20,
+    "nate_int": 24
    },
    "count": 4,
    "inrank": true
@@ -2459,14 +2486,16 @@
     "\"먼저 전하고 싶었는데 속상\"…'하정우♥' 차정원, 결혼식 후 전한 손편지 ...",
     "'하정우♥' 차정원, 결혼 소감 손편지로 전했다…\"새로운 시작, 직접 알리...",
     "차정원 \"제 진심 전해지길\"…자필 편지로 밝힌 결혼 소감",
-    "'하정우와 결혼' 차정원, 손편지…\"속상하고 아쉬웠어요\""
+    "'하정우와 결혼' 차정원, 손편지…\"속상하고 아쉬웠어요\"",
+    "하정우 장가보낸 김용건, 브뤼셀서 남의 결혼 축하…80세의 현란한 몸짓(그..."
    ],
    "links": [
     "https://news.nate.com/view/20261218n03180",
     "https://news.nate.com/view/20261218n02334",
     "https://news.nate.com/view/20261218n05346",
     "https://news.nate.com/view/20261218n05259",
-    "https://news.nate.com/view/20261218n19158"
+    "https://news.nate.com/view/20261218n19158",
+    "https://news.nate.com/view/20261218n29723"
    ],
    "articles": [
     {
@@ -2493,10 +2522,15 @@
      "title": "'하정우와 결혼' 차정원, 손편지…\"속상하고 아쉬웠어요\"",
      "link": "https://news.nate.com/view/20261218n19158",
      "media": "이투데이"
+    },
+    {
+     "title": "하정우 장가보낸 김용건, 브뤼셀서 남의 결혼 축하…80세의 현란한 몸짓(그...",
+     "link": "https://news.nate.com/view/20261218n29723",
+     "media": "뉴스엔"
     }
    ],
    "first": "07:08",
-   "last": "19:08",
+   "last": "22:10",
    "best": 2,
    "hours": [
     "07:08",
@@ -2512,15 +2546,19 @@
     "16:10",
     "17:10",
     "18:08",
-    "19:08"
+    "19:08",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
-   "now": {},
-   "count": 5,
-   "inrank": false
+   "now": {
+    "nate_pop": 19,
+    "nate_int": 23
+   },
+   "count": 6,
+   "inrank": true
   },
   {
    "id": "c50",
@@ -2803,7 +2841,7 @@
     }
    ],
    "first": "08:33",
-   "last": "21:10",
+   "last": "22:10",
    "best": 3,
    "hours": [
     "08:33",
@@ -2818,14 +2856,16 @@
     "17:10",
     "18:08",
     "19:08",
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3
+    "nate_pop": 6,
+    "nate_int": 8
    },
    "count": 2,
    "inrank": true
@@ -2911,7 +2951,7 @@
     }
    ],
    "first": "09:08",
-   "last": "21:10",
+   "last": "22:10",
    "best": 3,
    "hours": [
     "09:08",
@@ -2926,15 +2966,15 @@
     "18:08",
     "19:08",
     "20:10",
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 29,
-    "nate_int": 17
+    "nate_int": 18
    },
    "count": 1,
    "inrank": true
@@ -3062,7 +3102,7 @@
     }
    ],
    "first": "10:10",
-   "last": "21:10",
+   "last": "22:10",
    "best": 1,
    "hours": [
     "10:10",
@@ -3076,15 +3116,16 @@
     "18:08",
     "19:08",
     "20:10",
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 9
+    "nate_pop": 13,
+    "nate_int": 13
    },
    "count": 4,
    "inrank": true
@@ -3113,7 +3154,7 @@
     }
    ],
    "first": "10:10",
-   "last": "21:10",
+   "last": "22:10",
    "best": 1,
    "hours": [
     "10:10",
@@ -3127,14 +3168,15 @@
     "18:08",
     "19:08",
     "20:10",
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 36
+    "nate_int": 41
    },
    "count": 2,
    "inrank": true
@@ -3195,7 +3237,7 @@
     }
    ],
    "first": "10:10",
-   "last": "21:10",
+   "last": "22:10",
    "best": 14,
    "hours": [
     "10:10",
@@ -3209,14 +3251,15 @@
     "18:08",
     "19:08",
     "20:10",
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 32
+    "nate_int": 42
    },
    "count": 2,
    "inrank": true
@@ -3279,7 +3322,7 @@
     }
    ],
    "first": "11:08",
-   "last": "21:10",
+   "last": "22:10",
    "best": 10,
    "hours": [
     "11:08",
@@ -3292,15 +3335,16 @@
     "18:08",
     "19:08",
     "20:10",
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 27,
-    "nate_int": 35
+    "nate_pop": 24,
+    "nate_int": 26
    },
    "count": 2,
    "inrank": true
@@ -3499,11 +3543,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 34
-   },
+   "now": {},
    "count": 3,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c73",
@@ -3573,11 +3615,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 45
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c75",
@@ -3736,7 +3776,7 @@
     }
    ],
    "first": "16:10",
-   "last": "21:10",
+   "last": "22:10",
    "best": 1,
    "hours": [
     "16:10",
@@ -3744,15 +3784,16 @@
     "18:08",
     "19:08",
     "20:10",
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 6
+    "nate_pop": 28,
+    "nate_int": 27
    },
    "count": 2,
    "inrank": true
@@ -3774,7 +3815,7 @@
     }
    ],
    "first": "16:10",
-   "last": "21:10",
+   "last": "22:10",
    "best": 3,
    "hours": [
     "16:10",
@@ -3782,15 +3823,16 @@
     "18:08",
     "19:08",
     "20:10",
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 7
+    "nate_pop": 17,
+    "nate_int": 6
    },
    "count": 1,
    "inrank": true
@@ -3853,7 +3895,7 @@
     }
    ],
    "first": "16:10",
-   "last": "21:10",
+   "last": "22:10",
    "best": 20,
    "hours": [
     "16:10",
@@ -3861,7 +3903,8 @@
     "18:08",
     "19:08",
     "20:10",
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_int",
@@ -3890,14 +3933,15 @@
     }
    ],
    "first": "17:10",
-   "last": "21:10",
+   "last": "22:10",
    "best": 1,
    "hours": [
     "17:10",
     "18:08",
     "19:08",
     "20:10",
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
@@ -3927,21 +3971,22 @@
     }
    ],
    "first": "17:10",
-   "last": "21:10",
+   "last": "22:10",
    "best": 6,
    "hours": [
     "17:10",
     "18:08",
     "19:08",
     "20:10",
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 21
+    "nate_int": 32
    },
    "count": 1,
    "inrank": true
@@ -3976,11 +4021,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 44
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c86",
@@ -4058,21 +4101,22 @@
     }
    ],
    "first": "18:08",
-   "last": "21:10",
+   "last": "22:10",
    "best": 1,
    "hours": [
     "18:08",
     "19:08",
     "20:10",
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 1,
-    "nate_int": 1
+    "nate_pop": 2,
+    "nate_int": 2
    },
    "count": 1,
    "inrank": true
@@ -4106,11 +4150,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 46
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c90",
@@ -4141,11 +4183,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 41
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c91",
@@ -4194,19 +4234,20 @@
     }
    ],
    "first": "20:19",
-   "last": "21:10",
+   "last": "22:10",
    "best": 1,
    "hours": [
     "20:19",
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 2,
-    "nate_int": 3
+    "nate_pop": 10,
+    "nate_int": 11
    },
    "count": 1,
    "inrank": true
@@ -4258,19 +4299,19 @@
     }
    ],
    "first": "20:10",
-   "last": "21:10",
+   "last": "22:10",
    "best": 3,
    "hours": [
     "20:10",
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 18
+    "nate_int": 43
    },
    "count": 1,
    "inrank": true
@@ -4292,19 +4333,20 @@
     }
    ],
    "first": "20:10",
-   "last": "21:10",
+   "last": "22:10",
    "best": 2,
    "hours": [
     "20:10",
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 8
+    "nate_pop": 18,
+    "nate_int": 17
    },
    "count": 1,
    "inrank": true
@@ -4326,19 +4368,19 @@
     }
    ],
    "first": "20:10",
-   "last": "21:10",
+   "last": "22:10",
    "best": 15,
    "hours": [
     "20:10",
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 19
+    "nate_int": 44
    },
    "count": 1,
    "inrank": true
@@ -4348,11 +4390,13 @@
    "title": "'가요대축제' 이수만이 포문 열었다…\"K팝, 세계적 문화 언어 됐다\"",
    "titles": [
     "'가요대축제' 이수만이 포문 열었다…\"K팝, 세계적 문화 언어 됐다\"",
-    "이수만이 포문 열고 A2O 가수들 무대만 15분…'KBS 가요대축제' 오프닝 ..."
+    "이수만이 포문 열고 A2O 가수들 무대만 15분…'KBS 가요대축제' 오프닝 ...",
+    "추영우, 이날만을 기다렸나…태연하게 '캐치캐치' 챌린지 [KBS 가요대축..."
    ],
    "links": [
     "https://news.nate.com/view/20261218n27971",
-    "https://news.nate.com/view/20261218n28240"
+    "https://news.nate.com/view/20261218n28240",
+    "https://news.nate.com/view/20261218n28576"
    ],
    "articles": [
     {
@@ -4364,24 +4408,30 @@
      "title": "이수만이 포문 열고 A2O 가수들 무대만 15분…'KBS 가요대축제' 오프닝 ...",
      "link": "https://news.nate.com/view/20261218n28240",
      "media": "엑스포츠뉴스"
+    },
+    {
+     "title": "추영우, 이날만을 기다렸나…태연하게 '캐치캐치' 챌린지 [KBS 가요대축...",
+     "link": "https://news.nate.com/view/20261218n28576",
+     "media": "TV리포트"
     }
    ],
    "first": "20:10",
-   "last": "21:10",
-   "best": 16,
+   "last": "22:10",
+   "best": 7,
    "hours": [
     "20:10",
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 24
+    "nate_pop": 7,
+    "nate_int": 7
    },
-   "count": 2,
+   "count": 3,
    "inrank": true
   },
   {
@@ -4401,19 +4451,20 @@
     }
    ],
    "first": "20:10",
-   "last": "21:10",
-   "best": 12,
+   "last": "22:10",
+   "best": 8,
    "hours": [
     "20:10",
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 12,
-    "nate_int": 14
+    "nate_pop": 8,
+    "nate_int": 15
    },
    "count": 1,
    "inrank": true
@@ -4445,11 +4496,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 49
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c100",
@@ -4477,12 +4526,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_pop": 4,
-    "nate_int": 2
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c101",
@@ -4501,18 +4547,19 @@
     }
    ],
    "first": "21:10",
-   "last": "21:10",
-   "best": 5,
+   "last": "22:10",
+   "best": 3,
    "hours": [
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 23
+    "nate_pop": 3,
+    "nate_int": 3
    },
    "count": 1,
    "inrank": true
@@ -4534,18 +4581,19 @@
     }
    ],
    "first": "21:10",
-   "last": "21:10",
+   "last": "22:10",
    "best": 4,
    "hours": [
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 6,
-    "nate_int": 4
+    "nate_pop": 5,
+    "nate_int": 5
    },
    "count": 1,
    "inrank": true
@@ -4567,18 +4615,19 @@
     }
    ],
    "first": "21:10",
-   "last": "21:10",
+   "last": "22:10",
    "best": 7,
    "hours": [
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 7,
-    "nate_int": 13
+    "nate_pop": 9,
+    "nate_int": 9
    },
    "count": 1,
    "inrank": true
@@ -4587,33 +4636,41 @@
    "id": "c104",
    "title": "주진모, '결혼 8년만 임신' 민혜연에 꿀 뚝뚝…\"여보와 함께라 행복해\"",
    "titles": [
-    "주진모, '결혼 8년만 임신' 민혜연에 꿀 뚝뚝…\"여보와 함께라 행복해\""
+    "주진모, '결혼 8년만 임신' 민혜연에 꿀 뚝뚝…\"여보와 함께라 행복해\"",
+    "주진모♥민혜연, 트윈베드에 실망했는데…이곳에서 2세 생겼다 \"홀리를 만..."
    ],
    "links": [
-    "https://news.nate.com/view/20261218n26892"
+    "https://news.nate.com/view/20261218n26892",
+    "https://news.nate.com/view/20261218n28566"
    ],
    "articles": [
     {
      "title": "주진모, '결혼 8년만 임신' 민혜연에 꿀 뚝뚝…\"여보와 함께라 행복해\"",
      "link": "https://news.nate.com/view/20261218n26892",
      "media": "스포츠조선"
+    },
+    {
+     "title": "주진모♥민혜연, 트윈베드에 실망했는데…이곳에서 2세 생겼다 \"홀리를 만...",
+     "link": "https://news.nate.com/view/20261218n28566",
+     "media": "OSEN"
     }
    ],
    "first": "21:10",
-   "last": "21:10",
-   "best": 18,
+   "last": "22:10",
+   "best": 12,
    "hours": [
-    "21:10"
+    "21:10",
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 18,
-    "nate_int": 33
+    "nate_pop": 12,
+    "nate_int": 12
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -4633,10 +4690,149 @@
     }
    ],
    "first": "21:10",
-   "last": "21:10",
+   "last": "22:10",
    "best": 25,
    "hours": [
-    "21:10"
+    "21:10",
+    "22:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 39
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c106",
+   "title": "베스티, 13년 만 시상식 무대 후 '역대급 감동'…\"행복하게 해주셔서 ...",
+   "titles": [
+    "베스티, 13년 만 시상식 무대 후 '역대급 감동'…\"행복하게 해주셔서 ...",
+    "이솜, 팬 수술 소식에 왕복 5시간 운전해 달려갔다…역대급 미담 '감동..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261218n29424",
+    "https://news.nate.com/view/20261218n29658"
+   ],
+   "articles": [
+    {
+     "title": "베스티, 13년 만 시상식 무대 후 '역대급 감동'…\"행복하게 해주셔서 ...",
+     "link": "https://news.nate.com/view/20261218n29424",
+     "media": "MHN스포츠"
+    },
+    {
+     "title": "이솜, 팬 수술 소식에 왕복 5시간 운전해 달려갔다…역대급 미담 '감동...",
+     "link": "https://news.nate.com/view/20261218n29658",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "22:10",
+   "last": "22:10",
+   "best": 1,
+   "hours": [
+    "22:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 1,
+    "nate_int": 1
+   },
+   "count": 2,
+   "inrank": true
+  },
+  {
+   "id": "c107",
+   "title": "한지민, 벨기에서도 통하는 인지도…알아본 시민 도움 덕 길 찾기 척척(그...",
+   "titles": [
+    "한지민, 벨기에서도 통하는 인지도…알아본 시민 도움 덕 길 찾기 척척(그..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261218n29042"
+   ],
+   "articles": [
+    {
+     "title": "한지민, 벨기에서도 통하는 인지도…알아본 시민 도움 덕 길 찾기 척척(그...",
+     "link": "https://news.nate.com/view/20261218n29042",
+     "media": "뉴스엔"
+    }
+   ],
+   "first": "22:10",
+   "last": "22:10",
+   "best": 14,
+   "hours": [
+    "22:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 14,
+    "nate_int": 14
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c108",
+   "title": "전현무, 시즌5 시작부터 연예계 스타들 축하 세례…이찬원·유노윤호 재출...",
+   "titles": [
+    "전현무, 시즌5 시작부터 연예계 스타들 축하 세례…이찬원·유노윤호 재출..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261218n29659"
+   ],
+   "articles": [
+    {
+     "title": "전현무, 시즌5 시작부터 연예계 스타들 축하 세례…이찬원·유노윤호 재출...",
+     "link": "https://news.nate.com/view/20261218n29659",
+     "media": "스타뉴스"
+    }
+   ],
+   "first": "22:10",
+   "last": "22:10",
+   "best": 21,
+   "hours": [
+    "22:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 21,
+    "nate_int": 34
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c109",
+   "title": "'목동 43평 자가' 오정태, '카이스트' 첫째 이어 둘째 영재고 준비 (그리구...",
+   "titles": [
+    "'목동 43평 자가' 오정태, '카이스트' 첫째 이어 둘째 영재고 준비 (그리구..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261218n27716"
+   ],
+   "articles": [
+    {
+     "title": "'목동 43평 자가' 오정태, '카이스트' 첫째 이어 둘째 영재고 준비 (그리구...",
+     "link": "https://news.nate.com/view/20261218n27716",
+     "media": "엑스포츠뉴스"
+    }
+   ],
+   "first": "22:10",
+   "last": "22:10",
+   "best": 25,
+   "hours": [
+    "22:10"
    ],
    "srcs": [
     "nate_pop",
@@ -4644,7 +4840,102 @@
    ],
    "now": {
     "nate_pop": 25,
-    "nate_int": 37
+    "nate_int": 35
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c110",
+   "title": "여자친구 소원 \"연습생 때 친구가 '아세톤 테러'…결국 자퇴하더라\"",
+   "titles": [
+    "여자친구 소원 \"연습생 때 친구가 '아세톤 테러'…결국 자퇴하더라\""
+   ],
+   "links": [
+    "https://news.nate.com/view/20261218n29729"
+   ],
+   "articles": [
+    {
+     "title": "여자친구 소원 \"연습생 때 친구가 '아세톤 테러'…결국 자퇴하더라\"",
+     "link": "https://news.nate.com/view/20261218n29729",
+     "media": "머니투데이"
+    }
+   ],
+   "first": "22:10",
+   "last": "22:10",
+   "best": 26,
+   "hours": [
+    "22:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 26,
+    "nate_int": 36
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c111",
+   "title": "'카리나 산타걸' 이을 '21세' 여돌 착장 등장…방지민, '초미니 레드 드레...",
+   "titles": [
+    "'카리나 산타걸' 이을 '21세' 여돌 착장 등장…방지민, '초미니 레드 드레..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261218n28828"
+   ],
+   "articles": [
+    {
+     "title": "'카리나 산타걸' 이을 '21세' 여돌 착장 등장…방지민, '초미니 레드 드레...",
+     "link": "https://news.nate.com/view/20261218n28828",
+     "media": "MHN스포츠"
+    }
+   ],
+   "first": "22:10",
+   "last": "22:10",
+   "best": 47,
+   "hours": [
+    "22:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 47
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c112",
+   "title": "신성록, 악역 이미지 고착화 싫었다더니…\"찐악역 한 번 가자\" (전현무계획...",
+   "titles": [
+    "신성록, 악역 이미지 고착화 싫었다더니…\"찐악역 한 번 가자\" (전현무계획..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261218n29726"
+   ],
+   "articles": [
+    {
+     "title": "신성록, 악역 이미지 고착화 싫었다더니…\"찐악역 한 번 가자\" (전현무계획...",
+     "link": "https://news.nate.com/view/20261218n29726",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "22:10",
+   "last": "22:10",
+   "best": 50,
+   "hours": [
+    "22:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 50
    },
    "count": 1,
    "inrank": true
@@ -4842,9 +5133,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "22:10",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-18T21:10:48.977624+09:00",
+ "updated": "2026-12-18T22:10:43.558017+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

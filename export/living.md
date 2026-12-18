@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-19 02:08 (한국 시간)
+갱신: 2026-12-19 02:41 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 248건) · 많이 다룬 방향: 추천, 주의
-- **난방** (계절 살림, 기사 115건) · 많이 다룬 방향: 절약, 주의, 추천
+- **난방** (계절 살림, 기사 116건) · 많이 다룬 방향: 절약, 주의, 추천
 - **전기요금** (생활비·절약, 기사 20건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 13건)
 - **동파** (계절 살림, 기사 9건)
@@ -34,6 +34,7 @@
 - 할인행사: 블프(~2026-12-24), 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 겨울 사무실 난방 , 출근 전 몇 분부터 켤까 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=425231
 - 송은이, 2026 월간 제철 대미는 엄마와의 티격태격 김장 …수십 년 손맛... (insight.co.kr) https://www.insight.co.kr/news/586636
 - [생활정보] 2027 1월 1일 3일 연휴 공휴일 일정표, 요일과 연휴 10번 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184544
 - 울산 남구, 지역 최초 착한 가격 업소에 공공 요금 지원 (kmib.co.kr) https://www.kmib.co.kr/article/20261219500010
@@ -53,4 +54,3 @@
 - 남양주시, 전국 최초 '아파트과' 만든다… 관리비 절감·노후단지 지원 ... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155842
 - [위키 꿀팁 ] 밥솥 '증기캡' 청소 방법, 분리 순서와 사용을 멈춰야 하는... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184517
 - [주간 거래소 기관] 삼성전자 삼성 전기 현대모비스 LG에너지솔루션 SK에... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=515926
-- 남미륵사, 1만 5천 포기 이웃사랑 김장 나눔 (yna.co.kr) https://www.yna.co.kr/view/PYH20261218175900013?input=1196m

@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19T02:08:45.608779+09:00",
+ "updated": "2026-12-19T02:41:23.131060+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 54,
+   "count": 53,
    "items": [
     {
      "title": "AI 해킹 AI로 막는다‥최대 20년 징역",
@@ -42,7 +42,19 @@
    "count": 45,
    "items": [
     {
+     "title": "보안 투자하면 과징금 감경...대형 유출 기업도 해당?",
+     "link": "https://www.ytn.co.kr/_ln/0115_202612190223216487",
+     "t": "2026-12-19T02:23:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
      "title": "한국수자원공사, 조달·상수도·인사시스템 정보 유출···주민번호 85명...",
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029384",
+     "t": "2026-12-19T02:10:00+09:00",
+     "by": "nbntv.co.kr"
+    },
+    {
+     "title": "한국수자원공사, 인사 8천·조달 7천여 명 개인정보 유출",
      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029384",
      "t": "2026-12-19T02:10:00+09:00",
      "by": "nbntv.co.kr"
@@ -57,18 +69,6 @@
      "title": "해줌·쿠루 해킹 , 개인 ·사업자 고객 정보 유출 ···범위 조사 중",
      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029382",
      "t": "2026-12-19T01:38:00+09:00",
-     "by": "nbntv.co.kr"
-    },
-    {
-     "title": "킥더허들, '핏타민' 해킹 ···카드번호 16자리·약사상담 유출",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029381",
-     "t": "2026-12-19T01:20:00+09:00",
-     "by": "nbntv.co.kr"
-    },
-    {
-     "title": "농협경제지주 농협몰(NH싱씽몰), 고객 개인정보 유출",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029380",
-     "t": "2026-12-19T01:04:00+09:00",
      "by": "nbntv.co.kr"
     }
    ]
@@ -110,6 +110,42 @@
    ]
   },
   {
+   "name": "보안",
+   "count": 24,
+   "items": [
+    {
+     "title": "보안 투자하면 과징금 감경...대형 유출 기업도 해당?",
+     "link": "https://www.ytn.co.kr/_ln/0115_202612190223216487",
+     "t": "2026-12-19T02:23:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "JP모건 다이먼이 꺼낸 내년 7월 PQC 도입 시한…은행권 보안 시계가 빨라...",
+     "link": "https://www.g-enews.com/view.php?ud=202612190016103088fda4f5ab74_1",
+     "t": "2026-12-19T00:54:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "도둑 발 못 붙인 고조선처럼…해커 막는 ‘보안 강국’ 만들자",
+     "link": "https://www.joongang.co.kr/article/25488930",
+     "t": "2026-12-19T00:19:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "보안 인력 늘린 카드사도 뚫렸다… 해킹 확산에 방어체계 비상등",
+     "link": "https://news.tf.co.kr/read/economy/2403064.htm",
+     "t": "2026-12-19T00:01:00+09:00",
+     "by": "tf.co.kr"
+    },
+    {
+     "title": "우리금융, 정보 보호도 내부통제로…한국씨티은행 출신 보안 전문가 영입",
+     "link": "https://sateconomy.co.kr/news/view/1065622128314358",
+     "t": "2026-12-18T23:14:00+09:00",
+     "by": "sateconomy.co.kr"
+    }
+   ]
+  },
+  {
    "name": "데이브 다이버",
    "count": 12,
    "items": [
@@ -142,42 +178,6 @@
      "link": "https://byline.network/?p=9004111222632579",
      "t": "2026-12-18T18:00:00+09:00",
      "by": "byline.network"
-    }
-   ]
-  },
-  {
-   "name": "보안",
-   "count": 23,
-   "items": [
-    {
-     "title": "JP모건 다이먼이 꺼낸 내년 7월 PQC 도입 시한…은행권 보안 시계가 빨라...",
-     "link": "https://www.g-enews.com/view.php?ud=202612190016103088fda4f5ab74_1",
-     "t": "2026-12-19T00:54:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "도둑 발 못 붙인 고조선처럼…해커 막는 ‘보안 강국’ 만들자",
-     "link": "https://www.joongang.co.kr/article/25488930",
-     "t": "2026-12-19T00:19:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "보안 인력 늘린 카드사도 뚫렸다… 해킹 확산에 방어체계 비상등",
-     "link": "https://news.tf.co.kr/read/economy/2403064.htm",
-     "t": "2026-12-19T00:01:00+09:00",
-     "by": "tf.co.kr"
-    },
-    {
-     "title": "우리금융, 정보 보호도 내부통제로…한국씨티은행 출신 보안 전문가 영입",
-     "link": "https://sateconomy.co.kr/news/view/1065622128314358",
-     "t": "2026-12-18T23:14:00+09:00",
-     "by": "sateconomy.co.kr"
-    },
-    {
-     "title": "우리은행·SC제일은행 정보 유출 …금융당국 보안 전수점검 실효성 도마",
-     "link": "https://sateconomy.co.kr/news/view/1065621080425932",
-     "t": "2026-12-18T22:54:00+09:00",
-     "by": "sateconomy.co.kr"
     }
    ]
   },

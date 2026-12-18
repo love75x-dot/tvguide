@@ -1,7 +1,7 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-19 02:08 (한국 시간)
+갱신: 2026-12-19 02:41 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 85건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **K리그** (축구, 기사 86건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **손흥민** (축구, 기사 64건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
 - **이강인** (축구, 기사 62건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
 - **김연경** (배구, 기사 18건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
@@ -44,6 +44,10 @@
    - ‘정식’ 감독된 모레노 “닭살 돋는 축구…손흥민 주장 유지” https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743008&ref=A
 
 ## 최근 24시간 스포츠 소식
+- 아스톤 빌라 꺾은 39세 감독이 K리그 에 온다…'HERE WE GO' 로마노 "포항... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701005
+- 와 부럽다! '오타니 대만 간다고?' 3월 日평가전 전석 매진→명단 발표... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/19/2026121820365928806
+- 덴마크 보야나 포포비치 코치, 네덜란드와 경기 중 반응 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3786902
+- 헝가리·독일, 여자 핸드볼 유로 2026 준결승 맞대결…가우기쉬 감독 반... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3786895
 - '148년 사상 첫 여성 코치' 맨유, 스포츠과학 박사 투야 비냐스 합류 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853002
 - 맨유 포체티노 감독 , 오피셜 폭탄 발언!…"우리가 꼴찌? 전세계 90% 팀들... (xportsnews.com) https://www.xportsnews.com/article/2230347
 - 서울광장 스케이트장 다시 개장…'서울 온 아이스' 천원에 누리는 크리... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853000
@@ -70,7 +74,3 @@
 - '갈레고 슈팅·신재원 발리 연속 차단' 김경민, 프로축구 K리그 11월 이달... (maniareport.com) https://www.maniareport.com/view.php?ud=20261218232235258dad9f33a29_19
 - 정식 감독된 모레노 “압도하는 축구, 감동의 닭살 돋게 할 것” (joongang.co.kr) https://www.joongang.co.kr/article/25488961
 - "올 시즌 최악의 경기" 박철우의 쓴소리…완패도 아쉬운데 국가대표 세... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121821270839976
-- 임시 꼬리표 뗀 모레노 “주장은 계속 손흥민” (chosun.com) https://www.chosun.com/sports/football/2026/12/19/EGG4NKYNTFB5JFU4U64CN25UNI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- '태극마크 직행 티켓' 걸린 종합탁구선수권 개막...오준성·주천희, 단식... (maniareport.com) https://www.maniareport.com/view.php?ud=2026121816510511506cf2d78c68_19
-- 린가드 때도 K리그 깜짝 놀라게 하더니...천하의 'HERE WE GO' 기자 또 등... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102488
-- 스페인 '충격' 혹평 " 이강인 , 그리즈만 축구화 닦아주는 수준... 이적료... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/19/2026121820024373974

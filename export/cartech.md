@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-19 02:08 (한국 시간)
+갱신: 2026-12-19 02:41 (한국 시간)
 ## 지금 자동차 이슈
 1. **현대차그룹 새만금** (언론사 54곳)
    - "5.8조→10조로 덩치 키웠다"… 현대차그룹, 내년 3월 '새만금 AI 데이터... https://www.woodkorea.co.kr/news/articleView.html?idxno=93312
@@ -13,7 +13,7 @@
    - 현대차 새만금 투자 10개월 만에 ‘시동’…“투자 규모 확대” https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742950&ref=A
    - 자동차 미래는 공장 아닌 데이터…현대차, 새만금에 10조 베팅 https://www.dongponews.net/news/articleView.html?idxno=62398
    - 현대차, 새만금 AI 데이터센터에 10조 베팅…피지컬 AI 거점으로 https://www.mk.co.kr/article/12237883
-4. **전기차** (언론사 20곳)
+4. **전기차** (언론사 19곳)
    - 호주서 벤츠보다 비싸다고?⋯ 제네시스, GV70 전기차 결국 인하 https://www.viva100.com/article/20261218500848
    - 돈 아끼려고 전기차 샀는데 “이럴 수가”…차 무거우면 세금 더 내라는... https://www.sedaily.com/article/20128668?ref=naver
    - 호남대 기계자동차학과, 현대차서 전기차 배터리 기증받아 https://www.jnilbo.com/news/articleView.html?idxno=90000095102
@@ -56,32 +56,34 @@
    - 법무부, 외국인 불법 배달라이더 집중 단속·점검 실시 https://www.newspim.com/news/view/20261217001058
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 54곳)
+1. **해킹** (언론사 53곳)
    - AI 해킹 AI로 막는다‥최대 20년 징역 https://imnews.imbc.com/replay/2026/nw2500/article/10001707_36989.html
    - 해줌·쿠루 해킹 , 개인 ·사업자 고객 정보 유출 ···범위 조사 중 https://www.nbntv.co.kr/news/articleView.html?idxno=4029382
    - 상상인플러스저축은행 해킹 …고객 계좌번호·통장 비밀번호까지 털렸다 https://www.pennmike.com/news/articleView.html?idxno=134772
 2. **유출** (언론사 45곳)
+   - 보안 투자하면 과징금 감경...대형 유출 기업도 해당? https://www.ytn.co.kr/_ln/0115_202612190223216487
    - 한국수자원공사, 조달·상수도·인사시스템 정보 유출···주민번호 85명... https://www.nbntv.co.kr/news/articleView.html?idxno=4029384
-   - 유원대학교, 이름·교번·휴대전화 등 개인정보 유출 ···추가 조사 중 https://www.nbntv.co.kr/news/articleView.html?idxno=4029383
-   - 해줌·쿠루 해킹 , 개인 ·사업자 고객 정보 유출 ···범위 조사 중 https://www.nbntv.co.kr/news/articleView.html?idxno=4029382
+   - 한국수자원공사, 인사 8천·조달 7천여 명 개인정보 유출 https://www.nbntv.co.kr/news/articleView.html?idxno=4029384
 3. **모두** (언론사 25곳)
    - '모두의 AI ' 사흘간 일평균 203만명 접속…63만명은 프롬프트 입력도 https://www.dailian.co.kr/news/view/1729354/?sc=Naver
    - ‘모두의 AI ’ 출시 사흘간 하루 평균 203만명 접속…실제 질문 이용자... https://byline.network/?p=9004111222632634
    - [이슈빡] 전국민 비서 '모두의 AI '… 출시 하자마자 성능 논란 https://news.sbs.co.kr/news/endPage.do?news_id=N1008900119&plink=ORI&cooper=NAVER
-4. **데이브 다이버** (언론사 12곳)
+4. **보안** (언론사 24곳)
+   - 보안 투자하면 과징금 감경...대형 유출 기업도 해당? https://www.ytn.co.kr/_ln/0115_202612190223216487
+   - JP모건 다이먼이 꺼낸 내년 7월 PQC 도입 시한…은행권 보안 시계가 빨라... https://www.g-enews.com/view.php?ud=202612190016103088fda4f5ab74_1
+   - 도둑 발 못 붙인 고조선처럼…해커 막는 ‘보안 강국’ 만들자 https://www.joongang.co.kr/article/25488930
+5. **데이브 다이버** (언론사 12곳)
    - [뉴스워커_민트로켓] '데이브 더 다이버' 공식 모드 지원 예고…이용자... https://www.newsworker.co.kr/news/articleView.html?idxno=520653
    - 민트로켓, 1000만장 판매 넘긴 '데이브 더 다이버' 공식 '모드' 지원 계... https://www.thedailypost.kr/news/articleView.html?idxno=118105
    - 1000만장 팔린 '데이브 더 다이버', 이용자 창작으로 콘텐츠 확장 https://www.financialpost.co.kr/news/articleView.html?idxno=307738
-5. **보안** (언론사 23곳)
-   - JP모건 다이먼이 꺼낸 내년 7월 PQC 도입 시한…은행권 보안 시계가 빨라... https://www.g-enews.com/view.php?ud=202612190016103088fda4f5ab74_1
-   - 도둑 발 못 붙인 고조선처럼…해커 막는 ‘보안 강국’ 만들자 https://www.joongang.co.kr/article/25488930
-   - 보안 인력 늘린 카드사도 뚫렸다… 해킹 확산에 방어체계 비상등 https://news.tf.co.kr/read/economy/2403064.htm
 6. **정보** (언론사 22곳)
    - 한국수자원공사, 조달·상수도·인사시스템 정보 유출···주민번호 85명... https://www.nbntv.co.kr/news/articleView.html?idxno=4029384
    - 해줌·쿠루 해킹 , 개인 ·사업자 고객 정보 유출 ···범위 조사 중 https://www.nbntv.co.kr/news/articleView.html?idxno=4029382
    - 우리금융, 정보 보호도 내부통제로…한국씨티은행 출신 보안 전문가 영입 https://sateconomy.co.kr/news/view/1065622128314358
 
 ## 최근 자동차·오토바이 소식
+- KTX·SRT 통합 이끈 김태병에 홍조근정훈장…우수공무원 대표 20명 포상 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853014
+- 방미 통상본부장 "美와 디지털 등 비 관세 장벽 합의이행 논의"(종합) (yna.co.kr) https://www.yna.co.kr/view/AKR20261219000951071?input=1195m
 - 스웨덴 볼보, 벨기에·중국 공장 중국 지리에 매각 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743151&ref=A
 - 통상본부장 방미… “디지털 등 비 관세 장벽 집중 논의” (biz.chosun.com) https://biz.chosun.com/policy/policy_sub/2026/12/19/4QPZTQSXAJG6JBPBNDAHLEZ3X4/?utm_source=naver&utm_medium=original&utm_campaign=biz
 - 위기의 볼보, 벨기에·중국 공장 中지리에 7천800억원에 매각 (yna.co.kr) https://www.yna.co.kr/view/AKR20261219002100098?input=1195m
@@ -100,13 +102,15 @@
 - 김민, 아버지 유품 오토바이 수리 맡겨…"삶이 드라마" (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16304368
 - [위기해부] 한국 농기계산업의 대부 대동 법정관리 신청 충격...원인은? (moneystorm.kr) https://www.moneystorm.kr/news/articleView.html?idxno=9803
 - "내가 판 건데?"…김민, 오토바이 로 만난 기막힌 인연('나혼산')[셀럽캡... (celuvmedia.com) http://www.celuvmedia.com/article.php?aid=1797604438532880010
-- 기아 셀토스, ‘인도 올해의 차’ 선정…현지 판매 12만5000대 넘어 (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065621282916809
-- 호주서 벤츠보다 비싸다고?⋯ 제네시스, GV70 전기차 결국 인하 (viva100.com) https://www.viva100.com/article/20261218500848
 
 ## 최근 IT 소식
+- 조용했던 1년, 매일 플레이하고 고쳤다… 크래프톤 '팰월드 모바일' 개... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229289
+- 오원익스체인지(O) 무기한 선물 펀딩비 2시간마다…비트겟 베이스 출금... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853006
+- 보안 투자하면 과징금 감경...대형 유출 기업도 해당? (ytn.co.kr) https://www.ytn.co.kr/_ln/0115_202612190223216487
 - 서클, 27개 블록체인에 양자내성 키 레지스트리 열었다…자금 보호·복... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184558
 - 윈도우11 12월 업데이트 99% 실패, 범인은 10월 미리보기…‘다시 설치’... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184557
 - 한국수자원공사, 조달·상수도·인사시스템 정보 유출···주민번호 85명... (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029384
+- 한국수자원공사, 인사 8천·조달 7천여 명 개인정보 유출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029384
 - 위·촉·오 삼국의 천하통일 경쟁이 시작된다! 1인 개발 RPG '사신삼국',... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229286
 - 유원대학교, 이름·교번·휴대전화 등 개인정보 유출 ···추가 조사 중 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029383
 - [단독] 성남시청 대표 홈페이지 접속 원활하지 않아…심야 이용자 불편 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3786887
@@ -120,7 +124,3 @@
 - 농협경제지주 농협몰(NH싱씽몰), 고객 개인정보 유출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029380
 - JP모건 다이먼이 꺼낸 내년 7월 PQC 도입 시한…은행권 보안 시계가 빨라... (g-enews.com) https://www.g-enews.com/view.php?ud=202612190016103088fda4f5ab74_1
 - 인천공항시설관리, 한 달 새 또 유출 가능성···위탁 ERP 침투 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029378
-- 개인정보 유출 신고 1년새 3배…정부, 보안용 국산 AI 조기 투입 (joongang.co.kr) https://www.joongang.co.kr/article/25488956
-- “쓸 돈이 없다… 새 옷도, 커피도 사치” 중산층 비명이 번진다 (chosun.com) https://www.chosun.com/national/weekend/2026/12/19/MVG4RMDGRZGYJOPNTX3VVNZY34/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- [사설] 해킹 에 '징역 20년' 꺼낸 정부…방어시스템부터 확실히 갖춰야 (hankyung.com) https://www.hankyung.com/article/2026121895171
-- 저축은행중앙회 해킹 , 유출 규모 보니 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16304389

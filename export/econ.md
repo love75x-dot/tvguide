@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-19 02:08 (한국 시간)
+갱신: 2026-12-19 02:41 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 41곳)
    - 고흥군 '고흥~광주 고속도로' 국가계획 최종 반영 '환영' https://www.jnilbo.com/news/articleView.html?idxno=90000094537
@@ -13,10 +13,10 @@
    - [공식발표] '2개월 이상 임금체불' 파주 사태, 결국 프로축구연맹 나섰... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102492
    - [김대호 진단] CPI 물가지수 5년만의 개편...마라탕 충격? https://www.g-enews.com/view.php?ud=202612181451476427906806b77b_1
    - 황보관 단장 사임…파주 프런티어 FC 두 달 임금 체불 책임 https://www.jemin.com/news/articleView.html?idxno=852988
-4. **연장** (언론사 26곳)
+4. **연장** (언론사 27곳)
+   - 집값 하락에도… 정부, 토허구역 연장 카드 꺼냈다 https://www.newscj.com/news/articleView.html?idxno=3458756
    - 서울 전역-경기 12곳 토허구역 6개월 연장 https://www.donga.com/news/Economy/article/all/20261218/135228737/2
    - 서울 전역·경기 12개 지역 토지거래허가구역 6개월 연장 https://www.gukjenews.com/news/articleView.html?idxno=3786873
-   - 집값 하락에도 토허제 6개월 연장…전문가 “전월세 불안 심각해질 것” https://www.joongang.co.kr/article/25488958
 5. **전액 융자** (언론사 13곳)
    - '두 달째 임금 체불' 파주 프런티어 FC…연맹 "전액 융자"·파주시의회 ... https://www.jemin.com/news/articleView.html?idxno=852999
    - 한국프로축구연맹, 파주 선수단 체불 임금 전액 융자 추진 http://www.hansbiz.co.kr/news/articleView.html?idxno=896254
@@ -34,9 +34,9 @@
    - "매출 성장 둔화와 업황 꺾임은 달라"…반도체 사이클의 변수는 https://www.newsis.com/view/NISX20261218_0003914333
    - 거래소, 22일 AI·반도체·채권 ETF 상장…나스닥100 상품도 http://www.bizwnews.com/news/articleView.html?idxno=155825
 9. **인상** (언론사 15곳)
+   - 러 중앙은행, 기준금리 14% 동결…물가 불안에 인상 가능성 시사 https://www.newsis.com/view/NISX20261219_0003915773
    - 일본, 물가 불안에 금리 또 인상...31년 만에 최고 수준 https://www.ytn.co.kr/_ln/0104_202612190138546700
    - 일본, 기준금리 1.25→1.5% 인상…미국·유럽 이어 글로벌 긴축 가속 https://www.joongang.co.kr/article/25488974
-   - [속보] 비트코인 4만4,288달러 2% 가까이 하락…日 금리 인상에 상승분 ... https://www.cbci.co.kr/news/articleView.html?idxno=637639
 
 ## 신청 마감 임박
 - 나주시, 22개 농업 시책사업 신청 접수 …내년 1월 20일까지 (마감 2027-01-20) http://www.newsmaker.or.kr/news/articleView.html?idxno=187874
@@ -46,6 +46,14 @@
 - 버팀목 전세자금대출 기본 금리 연 1.9~3.5%…일반·청년·신혼부부 한도... (마감 2027-03-05) https://www.cbci.co.kr/news/articleView.html?idxno=637481
 
 ## 최근 24시간 소식
+- 홈앤쇼핑, 여행상품 경쟁력 강화…대만부터 스위스까지 겨울 고객 공략 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065548183463957
+- KTX·SRT 통합 이끈 김태병에 홍조근정훈장…우수공무원 대표 20명 포상 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853014
+- 美, 영사가 승인한 이민비자도 발급 전 재심사…유럽 3곳에 전담팀 (news1.kr) https://www.news1.kr/world/usa-canada/6392200
+- 당근, 플랫폼 자율규제 공로 장관 표창…이용자 보호 체계 강화 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065547787293266
+- 뉴욕 연은 총재 "물가 압력, 공급서 수요로… 금리 더 높여야" (newspim.com) https://www.newspim.com/news/view/20261219000016
+- 러 중앙은행, 기준금리 14% 동결…물가 불안에 인상 가능성 시사 (newsis.com) https://www.newsis.com/view/NISX20261219_0003915773
+- 방미 통상본부장 "美와 디지털 등 비관세장벽 합의이행 논의"(종합) (yna.co.kr) https://www.yna.co.kr/view/AKR20261219000951071?input=1195m
+- 집값 하락에도… 정부, 토허구역 연장 카드 꺼냈다 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458756
 - “어디에 숨길까?” 고양이 사료 찾기, 바닥 가까운 곳부터 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=425214
 - '서울 대어' 휩쓴 현대건설…도시정비 수주 '15조 시대' 열었다 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054363
 - 서울 전역-경기 12곳 토허구역 6개월 연장 (donga.com) https://www.donga.com/news/Economy/article/all/20261218/135228737/2
@@ -68,11 +76,3 @@
 - [한 컷 만화로 보는 오늘의 띠별 운세] 2026년 12월 19일 토요일 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261219010002765
 - '첫 방미' 통상본부장 "USTR 그리어 만나 비관세 장벽 집중 논의" (news1.kr) https://www.news1.kr/world/usa-canada/6392191
 - 6단계 밟아라, 퇴직금 잘 굴려 연금 받기 (joongang.co.kr) https://www.joongang.co.kr/article/25488963
-- 하나은행·현대차·기아, 해외 동반 진출 협력사에 금융 지원 (thedailypost.kr) https://www.thedailypost.kr/news/articleView.html?idxno=118086
-- 고흥군 '고흥~광주 고속도로' 국가계획 최종 반영 '환영' (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000094537
-- 집값 하락에도 토허제 6개월 연장…전문가 “전월세 불안 심각해질 것” (joongang.co.kr) https://www.joongang.co.kr/article/25488958
-- 코스피 0.06% 하락 5,150…현대차 3.8% 상승·레인보우로보틱스 3.6% 하락 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=637665
-- 인천공항시설관리, 한 달 새 또 유출 가능성···위탁 ERP 침투 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029378
-- 英, 700년 역사 '귀족 상원' 폐지 추진 후폭풍…버킹엄궁 이례적 우려에... (fnnews.com) https://www.fnnews.com/news/202612190031550756
-- 텍사스 주민 “일자리 늘어 좋아… 한국 투자는 몰랐어요” (chosun.com) https://www.chosun.com/international/international_general/2026/12/19/OW27T6LAU5HYVIC4Q6F656S65U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- “명품 한개만 사도 본전 뽑는다” 일본으로 원정쇼핑 행렬 (chosun.com) https://www.chosun.com/national/national_general/2026/12/19/TNKFQLNMVZDINH52GGQIWJ5AZ4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news

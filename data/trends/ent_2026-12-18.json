@@ -2999,7 +2999,7 @@
     "nate_int": 50
    },
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c62",
@@ -3468,7 +3468,7 @@
     "nate_int"
    ],
    "now": {
-    "nate_int": 28
+    "nate_int": 46
    },
    "count": 3,
    "inrank": true
@@ -3584,7 +3584,7 @@
     "nate_int": 46
    },
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c76",
@@ -3621,7 +3621,7 @@
     "nate_int": 45
    },
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c77",
@@ -3724,7 +3724,7 @@
     "nate_int"
    ],
    "now": {
-    "nate_pop": 1,
+    "nate_pop": 2,
     "nate_int": 1
    },
    "count": 2,
@@ -4142,6 +4142,36 @@
     "20:10"
    ],
    "srcs": [
+    "nate_int"
+   ],
+   "now": {},
+   "count": 1,
+   "inrank": false
+  },
+  {
+   "id": "c92",
+   "title": "임채무, 수백억 들여 놀이공원 짓더니…아역 배우들 화장실까지 따라다...",
+   "titles": [
+    "임채무, 수백억 들여 놀이공원 짓더니…아역 배우들 화장실까지 따라다..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261218n20436"
+   ],
+   "articles": [
+    {
+     "title": "임채무, 수백억 들여 놀이공원 짓더니…아역 배우들 화장실까지 따라다...",
+     "link": "https://news.nate.com/view/20261218n20436",
+     "media": "OSEN"
+    }
+   ],
+   "first": "20:19",
+   "last": "20:19",
+   "best": 1,
+   "hours": [
+    "20:19"
+   ],
+   "srcs": [
+    "nate_pop",
     "nate_int"
    ],
    "now": {

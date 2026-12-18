@@ -1,15 +1,27 @@
 {
- "updated": "2026-12-18T13:09:00.899232+09:00",
+ "updated": "2026-12-18T14:02:35.588683+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 262,
+   "count": 252,
    "angles": [
     "주의",
     "추천"
    ],
    "items": [
+    {
+     "title": "경남도, 김장 철 식재료 업소 점검에서 3개 위반업소 적발",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1436942",
+     "t": "2026-12-18T14:02:00+09:00",
+     "by": "daily.hankooki.com"
+    },
+    {
+     "title": "경남도, 김장 철 식재료 위반업소 3곳 적발…위생 기준 위반 등",
+     "link": "https://www.newspim.com/news/view/20261218000772",
+     "t": "2026-12-18T13:39:00+09:00",
+     "by": "newspim.com"
+    },
     {
      "title": "경남 김장 철 식재료 점검…위반 업체 3곳·농산물 1건 부적합",
      "link": "https://www.nocutnews.co.kr/news/6624032?utm_source=naver&utm_medium=article&utm_campaign=20261218130401",
@@ -27,31 +39,25 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786165",
      "t": "2026-12-18T12:00:00+09:00",
      "by": "gukjenews.com"
-    },
-    {
-     "title": "남원적십자협의회, 학교 밖 청소년에 김장 김치 전달…회원들 직접 김장",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786173",
-     "t": "2026-12-18T12:00:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "순천시 외서면, 김장 으로 온정 나눔···취약계층 100세대 전달",
-     "link": "https://www.seoul.co.kr/news/publicnews/2026/12/18/20261218500123?wlog_tag3=naver",
-     "t": "2026-12-18T11:42:00+09:00",
-     "by": "seoul.co.kr"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 120,
+   "count": 117,
    "angles": [
     "절약",
-    "주의",
-    "추천"
+    "추천",
+    "주의"
    ],
    "items": [
+    {
+     "title": "아성다이소, 삼척 도계 탄광촌에 난방 지원…8년째 온정 이어가",
+     "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1110199",
+     "t": "2026-12-18T14:04:00+09:00",
+     "by": "discoverynews.kr"
+    },
     {
      "title": "한밭새마을금고, 'MG희망나눔 경로당 난방 비 전달식' 진행",
      "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=927706",
@@ -75,19 +81,13 @@
      "link": "http://www.newsmaker.or.kr/news/articleView.html?idxno=187917",
      "t": "2026-12-18T11:54:00+09:00",
      "by": "newsmaker.or.kr"
-    },
-    {
-     "title": "쌍용C&E 동해공장, 에너지 취약계층에 난방 비 1000만원 지원",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096713",
-     "t": "2026-12-18T11:48:00+09:00",
-     "by": "shinailbo.co.kr"
     }
    ]
   },
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 28,
+   "count": 24,
    "angles": [
     "절약"
    ],
@@ -127,7 +127,7 @@
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 15,
+   "count": 14,
    "angles": [],
    "items": [
     {
@@ -165,7 +165,7 @@
   {
    "name": "동파",
    "kind": "계절 살림",
-   "count": 11,
+   "count": 10,
    "angles": [],
    "items": [
     {
@@ -318,46 +318,6 @@
    ]
   },
   {
-   "name": "세제",
-   "kind": "청소·세탁",
-   "count": 6,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "“기름 튀었네…” 앞치마 얼룩은 액체 세제로 먼저 손질",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=424647",
-     "t": "2026-12-18T08:24:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "\"강아지 방석·이불 빨래, 이렇게 하세요\"…세제 선택부터 세탁 주기까...",
-     "link": "https://www.ajunews.com/view/20261217172247301",
-     "t": "2026-12-18T03:00:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "'아기 세제는 없다' 민감한 아이 피부 세탁 세제 속 보존제, 합성성분부...",
-     "link": "https://www.imwood.co.kr/news/articleView.html?idxno=42746",
-     "t": "2026-12-17T13:16:00+09:00",
-     "by": "imwood.co.kr"
-    },
-    {
-     "title": "[위키 꿀팁 ] '클리어파일' 모서리를 잘라 보세요…리필 세제를 쏟는 일이...",
-     "link": "https://www.wikitree.co.kr/articles/1183569",
-     "t": "2026-12-16T00:42:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[초점] 원가 뛰어도 값은 그대로…하이트진로, 세제 개편 앞두고 소주 ...",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514165",
-     "t": "2026-12-15T15:02:00+09:00",
-     "by": "pinpointnews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "생활비",
    "kind": "생활비·절약",
    "count": 5,
@@ -392,6 +352,46 @@
      "link": "https://www.mk.co.kr/article/12234695",
      "t": "2026-12-15T15:44:00+09:00",
      "by": "mk.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "세제",
+   "kind": "청소·세탁",
+   "count": 5,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "“기름 튀었네…” 앞치마 얼룩은 액체 세제로 먼저 손질",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=424647",
+     "t": "2026-12-18T08:24:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
+     "title": "\"강아지 방석·이불 빨래, 이렇게 하세요\"…세제 선택부터 세탁 주기까...",
+     "link": "https://www.ajunews.com/view/20261217172247301",
+     "t": "2026-12-18T03:00:00+09:00",
+     "by": "ajunews.com"
+    },
+    {
+     "title": "'아기 세제는 없다' 민감한 아이 피부 세탁 세제 속 보존제, 합성성분부...",
+     "link": "https://www.imwood.co.kr/news/articleView.html?idxno=42746",
+     "t": "2026-12-17T13:16:00+09:00",
+     "by": "imwood.co.kr"
+    },
+    {
+     "title": "[위키 꿀팁 ] '클리어파일' 모서리를 잘라 보세요…리필 세제를 쏟는 일이...",
+     "link": "https://www.wikitree.co.kr/articles/1183569",
+     "t": "2026-12-16T00:42:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[초점] 원가 뛰어도 값은 그대로…하이트진로, 세제 개편 앞두고 소주 ...",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514165",
+     "t": "2026-12-15T15:02:00+09:00",
+     "by": "pinpointnews.co.kr"
     }
    ]
   },
@@ -745,6 +745,26 @@
    ]
   },
   {
+   "name": "먼지",
+   "kind": "청소·세탁",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "현관 매트 먼지 쏟아짐 막는 앞뒷면 청소 순서",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=424803",
+     "t": "2026-12-18T13:16:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
+     "title": "묵은 먼지 털고 새해 맞이…생활용품업계, 연말 정돈 수요 공략",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216720",
+     "t": "2026-12-17T15:40:00+09:00",
+     "by": "thefirstmedia.net"
+    }
+   ]
+  },
+  {
    "name": "섬유유연제",
    "kind": "청소·세탁",
    "count": 2,
@@ -869,20 +889,6 @@
      "link": "https://www.wikitree.co.kr/articles/1183542",
      "t": "2026-12-15T20:42:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "리모델링",
-   "kind": "인테리어·가구",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "내년 인테리어 업계 격전지는 ‘재건축ㆍ리모델링’",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141347479160185",
-     "t": "2026-12-16T06:22:00+09:00",
-     "by": "dnews.co.kr"
     }
    ]
   }

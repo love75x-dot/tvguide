@@ -1,80 +1,79 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-18 13:09 (한국 시간)
+갱신: 2026-12-18 14:02 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 28곳)
-   - 검단 드림로~원당대로 연결 도로 21일 개통 …봉수대로 교통량 분산 https://www.gukjenews.com/news/articleView.html?idxno=3786221
-   - 인천 검단 남북 연결 도로 21일 개통 …교통체증 완화 효과↑ https://www.news1.kr/local/incheon/6391514
-   - 익산시 "대전~전주 철도 재검토해야…익산역 영향력 약화 우려" https://www.yna.co.kr/view/AKR20261218090100055?input=1195m
-2. **부동산 호재** (언론사 16곳)
-   - 강북구, 정비사업 민간합동자문단 위촉 https://www.arunews.com/news/articleView.html?idxno=70991
-   - [아유경제_ 재건축 ] 무지개아파트 재건축 , 시공권 부여는 '다음 기회에' http://www.areyou.co.kr/news/articleView.html?idxno=100352
-   - 서대문소방서, 연희제1구역 재개발 공사장 ‘화재안전 안전행보’ 추진 http://fpn119.co.kr/261105
+1. **도로·교통·철도 호재** (언론사 26곳)
+   - 정의경 국토 2차관, 왕숙 교통망 점검…"입주 전 인프라 구축" https://www.newsis.com/view/NISX20261218_0003915042
+   - 김포시, 2027년 '대도약 원년'… 시민 소통·교통혁신에 행정력 집중 https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044595
+   - 현대엔지니어링, 세종~안성 고속도로 9공구 공정률 82.5% http://www.koreastocknews.com/news/articleView.html?idxno=122960
+2. **부동산 호재** (언론사 20곳)
+   - 현대건설, 도시정비 수주 15조 시대…서울 핵심 재건축 시장 장악력 키... https://www.ezyeconomy.com/news/articleView.html?idxno=243042
+   - 양산시, 도시철도 개통 맞춰 사송 신도시 시내버스 노선 개편 https://www.yna.co.kr/view/AKR20261218100700052?input=1195m
+   - 현대차그룹, 새만금 AI 데이터센터에 10조 원 투자‥내년 3월 착공 https://imnews.imbc.com/news/2026/econo/article/10001580_36932.html
 3. **정책브리핑** (언론사 3곳)
    - 인공지능 학습을 통해 지자체의 재난·안전 역량을 높이고, 도시정비사업 등 주민총회에 온라인으로 참여한다. https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794437&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=
    - 공정거래위원장, 주한미국상공회의소(AMCHAM) 특별 간담회 개최 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794435&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=
    - 2025년 기준 소비자물가지수 개편결과 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794439&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 27곳)
-   - 글로벌 채용시장 한파에도 AI 인재 몸값 상승 … 미국 AI 엔지니어 연봉... http://www.worktoday.co.kr/news/articleView.html?idxno=94051
-   - [공식발표] '임금체불 사태' 황보관 파주 단장, 끝내 사임 "하루빨리 정... http://www.osen.co.kr/article/G1112924977
-   - 출퇴근 기록 없어도 수당 은 그대로? '재량근로' 대상과 휴일 수당 계산법 https://www.gukjenews.com/news/articleView.html?idxno=3786226
-5. **기준금리 인상** (언론사 17곳)
-   - 일본은행, 기준금리 0.25%p 인상...31년만에 가장 높은 수준 http://www.beyondpost.co.kr/view.php?ud=202612181256083202aaae0046f_30
-   - 일본은행 기준금리 인상... 1.25%에서 1.5%로 인상해 31년 만에 최고 수... https://www.mediafine.co.kr/news/articleView.html?idxno=97113
-   - 日, 기준금리 1.5%로 인상…31년 만에 최고 https://www.ajunews.com/view/20261218121626718
-6. **현대건설 도시정비** (언론사 13곳)
-   - 현대건설, 도시정비 수주 15조원 시대 열었다…건설업계 최초 기록 https://www.koreaittimes.com/news/articleView.html?idxno=160305
-   - 현대건설, 도시정비 수주 사상 첫 15조 돌파 … 8년 연속 1위 기염 https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850154.html
-   - 압구정·목동 대형 사업 확보한 현대건설…도시정비 수주 15조 돌파 https://www.financialpost.co.kr/news/articleView.html?idxno=307625
-7. **수주** (언론사 23곳)
-   - 삼성물산, 싱가포르서 1.9조 가스복합화력발전소 단독 수주 [공시pick] http://www.joseilbo.com/news/news_read.php?uid=582155&class=17&grp=
-   - 대우건설, 파푸아뉴기니서 3.2조원 규모 LNG 가스처리시설 수주 http://www.sisafocus.co.kr/news/articleView.html?idxno=369210
-   - [부동산 나들이] DL '중동역서측 수주'·대우 '괴정역 푸르지오 더 센트... https://www.newsworks.co.kr/news/articleView.html?idxno=907278
-8. **물가** (언론사 19곳)
-   - 물가 에 AI 구독료-마라탕 값 넣어보니…새 소비자 물가 지수 공개 https://news.bbsi.co.kr/news/articleView.html?idxno=4125783
-   - 소비자 물가 에 챗GPT·마라탕 넣고 고사리·도라지 뺀다…전월세 비중도... https://www.hidomin.com/news/articleView.html?idxno=734442
-   - 챗GPT·마라탕 들어가고 고사리·땅콩 제외… 물가 조사 개편 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261218.99099006131
-9. **지지율** (언론사 18곳)
-   - 李대통령 국정 지지율 31%…2주째 하락세 [한국갤럽] https://www.kyeonggi.com/article/20261218580055
-   - 李대통령 지지율 31%…3주 연속 하락, 취임 후 '최저치' [한국갤럽] https://www.newsworks.co.kr/news/articleView.html?idxno=907279
-   - 李대통령 지지율 31%로 최저치… 취임 후 부정평가 첫 60%대 [한국갤럽] https://www.segye.com/newsView/20261218507342?OutUrl=naver
-10. **이전** (언론사 14곳)
-   - 日 금리 1.5%로 인상…'잃어버린 30년' 이전으로 돌아갔다 https://www.hankyung.com/article/202612188672i
-   - 임이자 "혈세 1조 또 투입해 한은 이전?" http://www.sisafocus.co.kr/news/articleView.html?idxno=369212
-   - 'D-6' 공공기관 이전 발표… 김명식 진천군수, 청와대서 체육공단 유치... https://www.jbnews.com/news/articleView.html?idxno=1518582
+4. **월급·생활 속 경제** (언론사 31곳)
+   - 석 달 못 채우면 임금 10% 삭감?…학교서 노동교육 받은 청년·구직자 5... https://biz.heraldcorp.com/article/10973925?ref=naver
+   - [내 월급 의 불평등③] 월급 공개만으로 임금격차 줄어들까…'원인 진단... https://view.asiae.co.kr/article/2026121612274363230
+   - '고물가·AI 시대'에 올해 소비자 마음 훔친 카드는? http://www.joseilbo.com/news/news_read.php?uid=582159&class=18&grp=
+5. **일본은행 기준금리** (언론사 23곳)
+   - 일본은행, 기준금리 0.25%p 인상...일본증시는 '장중 활짝' http://www.choicenews.co.kr/news/articleView.html?idxno=174158
+   - "금리 올려도 엔저 그대로"…일본은행, 31년 만에 기준금리 1.5% 시대 https://www.financialpost.co.kr/news/articleView.html?idxno=307654
+   - 일본은행, 기준금리 1.5%로 상향…1995년 이후 최고치 https://news.tf.co.kr/read/world/2402905.htm
+6. **인상** (언론사 37곳)
+   - 일본은행, 기준금리 0.25%p 인상...일본증시는 '장중 활짝' http://www.choicenews.co.kr/news/articleView.html?idxno=174158
+   - 일본, 기준금리 1.25%→1.5%로 인상…추가 인상 시사 https://www.mt.co.kr/world/2026/12/18/2026121813381611711
+   - 영란은행, 기준금리 4% 동결…5대 4 표결에 내년 2월 인상 가능성 https://www.newsworker.co.kr/news/articleView.html?idxno=520509
+7. **물가** (언론사 26곳)
+   - 챗GPT 구독료도 소비자 물가 에 반영된다…마라탕·밀키트 추가, 전월세 비... https://www.cbci.co.kr/news/articleView.html?idxno=637478
+   - 챗GPT 구독료·마라탕도 물가 에 반영…전월세 가중치 높인다 https://www.newsquest.co.kr/news/articleView.html?idxno=307428
+   - 챗GPT 구독료·마라탕 넣고 고사리 빠졌다…소비자 물가 지수 개편 http://www.yonhapnewstv.co.kr/news/AKR20261218133006ubS
+8. **한은** (언론사 20곳)
+   - “파업 이야기 나오는 건 과하다”…정부, 한은 지방이전 집단 반발에 ... https://www.segye.com/newsView/20261218508703?OutUrl=naver
+   - 재경차관, 한은 파업 움직임에 "과해…법적 책무 다해야" https://www.edaily.co.kr/News/Read?newsId=03040566645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 재경차관, '지방 이전설' 한은 집단 반발에 "책임있는 자세 필요" https://www.newsis.com/view/NISX20261218_0003914636
+9. **산불 피해자** (언론사 7곳)
+   - 경북·경남·울산 산불 피해자 의료비 지원 확대 https://www.kbmaeil.com/article/20261218500141
+   - 경북 산불 피해자 의료비 부담 던다…비 급여 ·간병비까지 지원 범위 확... https://www.idaegu.co.kr/news/articleView.html?idxno=568823
+   - 경북·경남·울산 산불 피해자 의료비 지원 확대…간병비도 포함 https://www.ajunews.com/view/20261218100857293
+10. **현대건설** (언론사 10곳)
+   - 현대건설, 도시정비 수주 15조 시대…서울 핵심 재건축 시장 장악력 키... https://www.ezyeconomy.com/news/articleView.html?idxno=243042
+   - 현대건설, 업계 최초 도시정비 수주 15조 돌파…역대 최대 기록 경신 https://www.cstimes.com/news/articleView.html?idxno=732557
+   - 현대건설, 8만1500원으로 6.26% 상승…대장~홍대선 공사비 상향 https://www.job-post.co.kr/news/articleView.html?idxno=246443
 
 ## 신청 마감 임박
-- [위클리오늘] 횡성군, 햇빛소득마을 최우수로 1억 확보 (마감 2026-12-31) http://www.weeklytoday.com/news/articleView.html?idxno=806052
 - 삼척시, 내년 농정시책 지원사업에 245억 원 투입···21일부터 접수 (마감 2027-01-29) http://www.enewstoday.co.kr/news/articleView.html?idxno=2505764
 - 삼척시, 농축산 분야 245억 원 지원 (마감 2027-01-29) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741914&ref=A
 
 ## 최근 24시간 소식
-- 단기 은행채 금리 고공행진…변동 금리 차주 '냉가슴' (newstomato.com) http://www.newstomato.com/ReadNews.aspx?no=1324713&inflow=N
-- [ICYMI] 연준도 걱정되나…美 인플레, 내년 초가 벌써 두려운 까닭 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450333
-- 美금리 약세에 外人 매도세까지…국고 3년 4.9bp↑ (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450334
-- 李대통령 국정 지지율 31%…2주째 하락세 [한국갤럽] (kyeonggi.com) https://www.kyeonggi.com/article/20261218580055
-- 이 대통령 국정 지지도 31% (naeil.com) https://www.naeil.com/news/read/612945?ref=naver
-- NH농협·KB국민·신한·하나·우리은행, 연말 예금 금리 경쟁…다시 주목... (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065579251665017
-- 물가 에 AI 구독료-마라탕 값 넣어보니…새 소비자 물가 지수 공개 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4125783
-- 국세청, 근로장려금 5382억원 조기 지급 (naeil.com) https://www.naeil.com/news/read/612925?ref=naver
-- AI 반도체 랠리에 미 증시 일제히 급등 (naeil.com) https://www.naeil.com/news/read/612941?ref=naver
-- [전남광주 소식] 코스피 주주환원 확대·전진숙-양부남 의원'국정감사 ... (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=907286
-- 영화 속 '죽은 자'는 영화 밖에도 있다… 사모펀드 규제 입법의 빈자리 (thescoop.co.kr) https://www.thescoop.co.kr/news/articleView.html?idxno=312685
-- 추미애 경기도지사, "서울과 가깝다는 이유로 지원 최하위"…지방우대지... (fieldnews.kr) http://www.fieldnews.kr/news/articleView.html?idxno=34039
-- 강북구, 정비사업 민간합동자문단 위촉 (arunews.com) https://www.arunews.com/news/articleView.html?idxno=70991
-- 李대통령 지지율 31%…3주 연속 하락, 취임 후 '최저치' [한국갤럽] (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=907279
-- 일본은행, 기준금리 0.25%p 인상...31년만에 가장 높은 수준 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=202612181256083202aaae0046f_30
-- 일본은행 기준금리 인상... 1.25%에서 1.5%로 인상해 31년 만에 최고 수... (mediafine.co.kr) https://www.mediafine.co.kr/news/articleView.html?idxno=97113
-- 소비자 물가 에 챗GPT·마라탕 넣고 고사리·도라지 뺀다…전월세 비중도... (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=734442
-- 챗GPT·마라탕 들어가고 고사리·땅콩 제외… 물가 조사 개편 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261218.99099006131
-- 미국 증시 강세에도 하락 출발…5,100대서 등락 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH202612181303156yT
-- 삼성물산, 싱가포르서 1.9조 가스복합화력발전소 단독 수주 [공시pick] (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=582155&class=17&grp=
-- 평택경찰서, 학부모폴리스와 학교안전망 강화...학교폭력 예방에 힘 모... (ajunews.com) https://www.ajunews.com/view/20261218124852735
-- 콩팥병 국가관리체계 구축 추진...인공신장실 인증제 도입 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3019307
-- 홈플러스지부 "공소청, 기소 권고 받아들여 MBK 김병주 즉각 기소하라" (worknworld.kctu.org) http://worknworld.kctu.org/news/articleView.html?idxno=510491
-- 고려대, 조희대 탄핵 규탄 결의...대학가 반발 확산 [뉴스나우] (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612181304431138
-- 석유화학 불황 고용충격 완화…노사정, 협력업체·화물운송 지원 (naeil.com) https://www.naeil.com/news/read/612845?ref=naver
-- 李대통령 지지율 31%로 최저치… 취임 후 부정평가 첫 60%대 [한국갤럽] (segye.com) https://www.segye.com/newsView/20261218507342?OutUrl=naver
-- 수급 엇갈리는 수도권 매매 · 전세 시장 (naeil.com) https://www.naeil.com/news/read/612887?ref=naver
-- 일본은행, 기준금리 1.5%로 상향… 통화정책 정상화 속도 (mediawatch.kr) https://www.mediawatch.kr/news/article.html?no=262182
-- 日, 기준금리 1.5%로 인상…31년 만에 최고 (ajunews.com) https://www.ajunews.com/view/20261218121626718
-- 복정역세권 '힐스테이트 송파더그리드' 공급 (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612181241148250941
+- 일본은행, 기준금리 0.25%p 인상...일본증시는 '장중 활짝' (choicenews.co.kr) http://www.choicenews.co.kr/news/articleView.html?idxno=174158
+- [금융 소식] 토스 페이스페이 누적 가입 1000만명 돌파…우리은행 해외... (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=105984
+- LG에너지솔루션, 이스즈 배터리 공급 금액 공개 뒤 35만4500원 (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=246457
+- [1인 가구 생활금융] 기초 연금 , 신청 전 확인해야 할 감액 기준 세 가지 (1conomynews.co.kr) https://www.1conomynews.co.kr/news/articleView.html?idxno=52204
+- 김포시, 2027년 '대도약 원년'… 시민 소통·교통혁신에 행정력 집중 (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044595
+- 복기왕 의원, 민주당 국정감사 우수의원 3년 연속 선정 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1436977
+- 김용천 신임 김포시 부시장 프로필 (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044594
+- 계명문화대, 학생·교직원 11명에 의료비 1100만 원 지원 (unn.net) https://news.unn.net/news/articleView.html?idxno=602877
+- "등급만으로 설명 못 해"…가습기살균제 피해자들, 배상 기준 개선 촉구 (ntoday.co.kr) https://www.ntoday.co.kr/news/articleView.html?idxno=131795
+- 세금충이라는 낙인, 일하는 장애인도 예외는 아니다 (ablenews.co.kr) https://www.ablenews.co.kr/news/articleView.html?idxno=235389
+- 순천시, 먹거리 지원에 안부 돌봄 더해 복지 사각지대 발굴 (queen.co.kr) http://www.queen.co.kr/news/articleView.html?idxno=468200
+- [스타家] 그룹 방탄소년단 ㉞ㅣ 싱가포르 월드투어 4회 전석 매진…관광... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=637363
+- 모건스탠리 “AI 투자 위한 채권 발행 2027년 정점…2028년부터 현금흐름... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10974058?ref=naver
+- "신세계, 삼성생명 지분 매각해 주주환원 하라" (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=38961
+- 뱅크샐러드, 연간 자산·소비 분석 '2026 머니리포트' 출시 (etnews.com) https://www.etnews.com/20261218000295
+- “파업 이야기 나오는 건 과하다”…정부, 한은 지방이전 집단 반발에 ... (segye.com) https://www.segye.com/newsView/20261218508703?OutUrl=naver
+- "원전 공론화위, 시민참여단 증원전 비율 국민기초조사와 큰 차이" (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1436993
+- 순천시, 파크골프장 3곳 내년부터 직영 운영…1월 5일 개장 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121813520115297
+- 현대건설, 도시정비 수주 15조 시대…서울 핵심 재건축 시장 장악력 키... (ezyeconomy.com) https://www.ezyeconomy.com/news/articleView.html?idxno=243042
+- 우리은행, 우리 아트콘 시상식… 214명 수상·수상작 62점 전시 (s-journal.co.kr) https://www.s-journal.co.kr/news/articleView.html?idxno=46510
+- [위클리오늘] 이천시, 설봉산서 새해 첫 해맞이 (weeklytoday.com) http://www.weeklytoday.com/news/articleView.html?idxno=806115
+- 코스피 , 미 증시 급등에도 보합권…외국인 11거래일째 '팔자' (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008899560&plink=ORI&cooper=NAVER
+- 재경차관, 한은 파업 움직임에 "과해…법적 책무 다해야" (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03040566645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 재경차관, '지방 이전설' 한은 집단 반발에 "책임있는 자세 필요" (newsis.com) https://www.newsis.com/view/NISX20261218_0003914636
+- 재경부도 '이전 반발' 한은에 경고…"공적기관 책임있는 자세 필요" (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450344
+- ‘지방 이전설’에 파업 꺼내든 한은 노조…재경부 “과한 대응, 책임 ... (seoul.co.kr) https://www.seoul.co.kr/news/economy/2026/12/18/20261218500131?wlog_tag3=naver
+- 권대영 재경부 차관 “한은 파업 거론, 과해…법상 부여된 책무 다해야... (hani.co.kr) https://www.hani.co.kr/arti/economy/economy_general/1292627.html
+- "파업 얘기 과하다"…재경차관, 한은 이전설 반발에 직격 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6624009?utm_source=naver&utm_medium=article&utm_campaign=20261218140102
+- 암협회·유한재단, 국가무형유산 전승자 암 환자 지원 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=288947
+- 김명식 진천군수, 청와대 방문해 JTX 조기 추진·체육 공공기관 유치 건... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3173612

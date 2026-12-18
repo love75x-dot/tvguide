@@ -1,16 +1,16 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-18 13:09 (한국 시간)
+갱신: 2026-12-18 14:02 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 262건) · 많이 다룬 방향: 주의, 추천
-- **난방** (계절 살림, 기사 120건) · 많이 다룬 방향: 절약, 주의, 추천
-- **전기요금** (생활비·절약, 기사 28건) · 많이 다룬 방향: 절약
-- **관리비** (생활비·절약, 기사 15건)
-- **동파** (계절 살림, 기사 11건)
+- **김장** (계절 살림, 기사 252건) · 많이 다룬 방향: 주의, 추천
+- **난방** (계절 살림, 기사 117건) · 많이 다룬 방향: 절약, 추천, 주의
+- **전기요금** (생활비·절약, 기사 24건) · 많이 다룬 방향: 절약
+- **관리비** (생활비·절약, 기사 14건)
+- **동파** (계절 살림, 기사 10건)
 - **인테리어** (인테리어·가구, 기사 9건)
 - **할인** (생활비·절약, 기사 9건) · 많이 다룬 방향: 절약, 추천
 - **생활용품** (주방·생활용품, 기사 8건)
-- **세제** (청소·세탁, 기사 6건) · 많이 다룬 방향: 방법
 - **생활비** (생활비·절약, 기사 5건)
+- **세제** (청소·세탁, 기사 5건) · 많이 다룬 방향: 방법
 - **절약** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약
 - **가습기** (계절 살림, 기사 4건) · 많이 다룬 방향: 방법
 - **고물가** (생활비·절약, 기사 4건)
@@ -33,6 +33,14 @@
 - 할인행사: 블프(~2026-12-24), 십일절, 넾다세일, 쓱데이
 
 ## 최근 리빙 소식
+- 아성다이소, 삼척 도계 탄광촌에 난방 지원…8년째 온정 이어가 (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1110199
+- 경남도, 김장 철 식재료 업소 점검에서 3개 위반업소 적발 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1436942
+- 대구 남구, 31일 앞산 빨래 터공원서 '2026 앞산해넘이 축제' 개최 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2032853
+- 경남도, 김장 철 식재료 위반업소 3곳 적발…위생 기준 위반 등 (newspim.com) https://www.newspim.com/news/view/20261218000772
+- 성주군, 대중교통 요금 인하와 전기 저상버스 도입으로 이용객 급증 (tk.newdaily.co.kr) https://tk.newdaily.co.kr/site/data/html/2026/12/18/2026121850172.html
+- 쿠팡풀필먼트서비스, 인천 연탄 사용 가구에 3만 장 지원 (datasom.co.kr) https://www.datasom.co.kr/news/articleView.html?idxno=211368
+- 수원국유림관리소, 양평 취약계층 8가구에 사랑의 땔감 전달 (imwood.co.kr) https://www.imwood.co.kr/news/articleView.html?idxno=42756
+- 현관 매트 먼지 쏟아짐 막는 앞뒷면 청소 순서 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=424803
 - 경남 김장 철 식재료 점검…위반 업체 3곳·농산물 1건 부적합 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6624032?utm_source=naver&utm_medium=article&utm_campaign=20261218130401
 - 호주 뉴사우스웨일스주, 대형 데이터센터에 재생에너지 사용 의무화 (esgeconomy.com) https://www.esgeconomy.com/news/articleView.html?idxno=17829
 - 한밭새마을금고, 'MG희망나눔 경로당 난방 비 전달식' 진행 (chungnamilbo.co.kr) http://www.chungnamilbo.co.kr/news/articleView.html?idxno=927706
@@ -45,11 +53,3 @@
 - [똑똑한유통] 롯데홈쇼핑, 모나리자, 한국카처, 퍼시스 목훈재단, 당근... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261218026405200
 - 롯데장학재단, 취약계층 난방 지원…기업들, 겨울나기 지원 확대 (choicenews.co.kr) http://www.choicenews.co.kr/news/articleView.html?idxno=174155
 - 남원시, CBMC 두 지회서 김장 김치 500kg 기부받아…시설 11곳 전달 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3786165
-- 남원적십자협의회, 학교 밖 청소년에 김장 김치 전달…회원들 직접 김장 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3786173
-- 롯데장학재단, 취약계층 난방 설비 지원에 2억5000만원 전달…10년째 온정... (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=246353
-- 진도군, 경로당 2곳 한파쉼터 점검… 난방 ·안내표지 확인 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187917
-- 일본 11월 소비자물가 2.6% 상승…에너지 가격 상승 영향 (newsis.com) https://www.newsis.com/view/NISX20261218_0003914599
-- 쌍용C&E 동해공장, 에너지 취약계층에 난방 비 1000만원 지원 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5096713
-- 아성다이소, 강원 도계지역에 연탄 2800장· 난방 유 전달 (viva100.com) https://www.viva100.com/article/20261218500377
-- 순천시 외서면, 김장 으로 온정 나눔···취약계층 100세대 전달 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/2026/12/18/20261218500123?wlog_tag3=naver
-- [시선집중] 포스코아산 감정서 "2023년 원료값 1341만달러 과다"…반덤핑... (the-today.com) https://www.the-today.com/news/articleView.html?idxno=95352

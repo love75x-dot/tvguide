@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T13:09:00.899232+09:00",
+ "updated": "2026-12-18T14:02:35.588683+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 42,
+   "count": 43,
    "angles": [
     "부작용",
     "먹는 법",
@@ -12,6 +12,12 @@
     "효능"
    ],
    "items": [
+    {
+     "title": "혈당 280 고교생, 몇 달 지나 전문의 만났다… 비만 검진 뒤 관리 허술",
+     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34336",
+     "t": "2026-12-18T14:00:00+09:00",
+     "by": "jhealthmedia.joins.com"
+    },
     {
      "title": "연속 혈당 측정기를 이용한 실생활에서의 활용법 / 제주대학교병원 당뇨...",
      "link": "http://aftertherain.kr/sub/contents/view.php?seq=98606",
@@ -35,19 +41,13 @@
      "link": "https://kormedi.com/?p=2926555",
      "t": "2026-12-18T08:06:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "“의외로 혈당 폭등합니다”… 의사가 ‘멀리하라’는 음식",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/17/2026121701569.html",
-     "t": "2026-12-18T03:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 30,
+   "count": 28,
    "angles": [
     "에 좋은",
     "부작용",
@@ -87,9 +87,50 @@
    ]
   },
   {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 26,
+   "angles": [
+    "효능",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "삼성전자 갤럭시 워치, 스탠퍼드 의대 공동 연구 서 수면 무호흡 감지 일...",
+     "link": "https://www.newstnt.com/news/articleView.html?idxno=734888",
+     "t": "2026-12-18T13:14:00+09:00",
+     "by": "newstnt.com"
+    },
+    {
+     "title": "갤럭시워치 ‘수면 무호흡 감지’ 유효성 입증",
+     "link": "https://www.naeil.com/news/read/612891?ref=naver",
+     "t": "2026-12-18T13:02:00+09:00",
+     "by": "naeil.com"
+    },
+    {
+     "title": "갤럭시 워치 ‘수면 무호흡 감지’ 병원과 94% 일치",
+     "link": "https://www.munhwa.com/article/11639756?ref=naver",
+     "t": "2026-12-18T11:54:00+09:00",
+     "by": "munhwa.com"
+    },
+    {
+     "title": "삼성전자, 갤럭시 워치 '수면 무호흡 감지 기능' 병원 표준검사 일치율...",
+     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108948",
+     "t": "2026-12-18T10:42:00+09:00",
+     "by": "womentimes.co.kr"
+    },
+    {
+     "title": "갤럭시 워치 '수면 무호흡 기능', 병원 검사와 94% 일치",
+     "link": "https://www.nocutnews.co.kr/news/6623896?utm_source=naver&utm_medium=article&utm_campaign=20261218102400",
+     "t": "2026-12-18T10:24:00+09:00",
+     "by": "nocutnews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 26,
+   "count": 25,
    "angles": [
     "부작용",
     "먹는 법",
@@ -129,55 +170,20 @@
    ]
   },
   {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 25,
-   "angles": [
-    "효능",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "갤럭시워치 ‘수면 무호흡 감지’ 유효성 입증",
-     "link": "https://www.naeil.com/news/read/612891?ref=naver",
-     "t": "2026-12-18T13:02:00+09:00",
-     "by": "naeil.com"
-    },
-    {
-     "title": "갤럭시 워치 ‘수면 무호흡 감지’ 병원과 94% 일치",
-     "link": "https://www.munhwa.com/article/11639756?ref=naver",
-     "t": "2026-12-18T11:54:00+09:00",
-     "by": "munhwa.com"
-    },
-    {
-     "title": "삼성전자, 갤럭시 워치 '수면 무호흡 감지 기능' 병원 표준검사 일치율...",
-     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108948",
-     "t": "2026-12-18T10:42:00+09:00",
-     "by": "womentimes.co.kr"
-    },
-    {
-     "title": "갤럭시 워치 '수면 무호흡 기능', 병원 검사와 94% 일치",
-     "link": "https://www.nocutnews.co.kr/news/6623896?utm_source=naver&utm_medium=article&utm_campaign=20261218102400",
-     "t": "2026-12-18T10:24:00+09:00",
-     "by": "nocutnews.co.kr"
-    },
-    {
-     "title": "갤럭시 워치, 수면 무호흡증 확진자 94%서 이상 징후 감지",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=732524",
-     "t": "2026-12-18T10:16:00+09:00",
-     "by": "cstimes.com"
-    }
-   ]
-  },
-  {
    "name": "우유",
    "kind": "식품·제철",
-   "count": 19,
+   "count": 20,
    "angles": [
     "먹는 법",
     "효능"
    ],
    "items": [
+    {
+     "title": "우유, 체내 수분 유지·영양보충 돕는다",
+     "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409816",
+     "t": "2026-12-18T13:42:00+09:00",
+     "by": "agrinet.co.kr"
+    },
     {
      "title": "토론토대 연구 팀 \"일반 우유 매일 섭취 해도 체중·콜레스테롤 유의한 증...",
      "link": "https://www.hankyung.com/article/202612188405O",
@@ -201,12 +207,6 @@
      "link": "https://www.segye.com/newsView/20261217515460?OutUrl=naver",
      "t": "2026-12-17T16:29:00+09:00",
      "by": "segye.com"
-    },
-    {
-     "title": "체중 관리와 영양 섭취 에 눈길… “건강한 다이어트로 우유 한 잔”",
-     "link": "https://isplus.com/article/view/isp202612170105",
-     "t": "2026-12-17T15:56:00+09:00",
-     "by": "isplus.com"
     }
    ]
   },
@@ -344,6 +344,12 @@
    ],
    "items": [
     {
+     "title": "고 혈압 ·당뇨병·지질혈증 ‘3대 만성질환’ 꾸준한 관리 중요",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065587702190410",
+     "t": "2026-12-18T13:38:00+09:00",
+     "by": "megaeconomy.co.kr"
+    },
+    {
      "title": "뇌출혈 혈압 얼마까지 낮출까⋯美 새 지침 30~60분 안에 130~140",
      "link": "https://kormedi.com/?p=2927239",
      "t": "2026-12-18T11:28:00+09:00",
@@ -366,53 +372,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632382",
      "t": "2026-12-18T08:14:00+09:00",
      "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "“겨울에 더 달콤한 ‘이 채소’”⋯국물 당기는 겨울, 혈압 관리에 좋...",
-     "link": "https://kormedi.com/?p=2926060",
-     "t": "2026-12-17T16:06:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 12,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "“12월 내리는 비, 한국인 말살 시작”…유독 안 낫는 감기의 정체는?",
-     "link": "https://weekly.khan.co.kr/article/202612172316011",
-     "t": "2026-12-17T23:16:00+09:00",
-     "by": "weekly.khan.co.kr"
-    },
-    {
-     "title": "머리가 멍하고 지끈지끈… 감기 몸살인 줄 알았더니 아니다?",
-     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34303",
-     "t": "2026-12-17T14:36:00+09:00",
-     "by": "jhealthmedia.joins.com"
-    },
-    {
-     "title": "평소 ‘포옹’을 자주 하는 사람, 감기에 안 걸린다?",
-     "link": "https://www.wkorea.com/2026/12/17/%ed%8f%89%ec%86%8c-%ed%8f%ac%ec%98%b9%ec%9d%84-%ec%9e%90%ec%a3%bc-%ed%95%98%eb%8a%94-%ec%82%ac%eb%9e%8c-%ea%b0%90%ea%b8%b0%ec%97%90-%ec%95%88-%ea%b1%b8%eb%a6%b0%eb%8b%a4/?utm_source=naver&utm_medium=partnership",
-     "t": "2026-12-17T10:02:00+09:00",
-     "by": "wkorea.com"
-    },
-    {
-     "title": "비타민 C, 감기 예방은 어렵고 앓는 기간만 ‘소폭 단축’… 증상 시작 ...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601358.html",
-     "t": "2026-12-16T16:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "김기찬, 대륙까지 뚫었다...베이징 약국서 ' 감기 2026' 라이브",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62274",
-     "t": "2026-12-16T15:48:00+09:00",
-     "by": "starnewsk.com"
     }
    ]
   },
@@ -457,43 +416,43 @@
    ]
   },
   {
-   "name": "유방암",
+   "name": "감기",
    "kind": "질환·증상",
-   "count": 10,
+   "count": 11,
    "angles": [
-    "부작용",
-    "에 좋은"
+    "에 좋은",
+    "부작용"
    ],
    "items": [
     {
-     "title": "유방암 치료 후 근육 비율 줄면 재발·사망 위험 높아",
-     "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045498",
-     "t": "2026-12-16T12:36:00+09:00",
-     "by": "docdocdoc.co.kr"
+     "title": "“12월 내리는 비, 한국인 말살 시작”…유독 안 낫는 감기의 정체는?",
+     "link": "https://weekly.khan.co.kr/article/202612172316011",
+     "t": "2026-12-17T23:16:00+09:00",
+     "by": "weekly.khan.co.kr"
     },
     {
-     "title": "유방암이 뼈로 전이되면…'엑스지바'로 골격계 합병증 예방",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424287",
-     "t": "2026-12-16T11:50:00+09:00",
-     "by": "medipana.com"
+     "title": "머리가 멍하고 지끈지끈… 감기 몸살인 줄 알았더니 아니다?",
+     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34303",
+     "t": "2026-12-17T14:36:00+09:00",
+     "by": "jhealthmedia.joins.com"
     },
     {
-     "title": "유방암 치료 후 재발 피하기 위해 체중보다 중요한 것은",
-     "link": "https://www.hankookilbo.com/news/article/A2026121608040005448?did=NA",
-     "t": "2026-12-16T11:31:00+09:00",
-     "by": "hankookilbo.com"
+     "title": "평소 ‘포옹’을 자주 하는 사람, 감기에 안 걸린다?",
+     "link": "https://www.wkorea.com/2026/12/17/%ed%8f%89%ec%86%8c-%ed%8f%ac%ec%98%b9%ec%9d%84-%ec%9e%90%ec%a3%bc-%ed%95%98%eb%8a%94-%ec%82%ac%eb%9e%8c-%ea%b0%90%ea%b8%b0%ec%97%90-%ec%95%88-%ea%b1%b8%eb%a6%b0%eb%8b%a4/?utm_source=naver&utm_medium=partnership",
+     "t": "2026-12-17T10:02:00+09:00",
+     "by": "wkorea.com"
     },
     {
-     "title": "유방암 치료 후 달라진 체성분…재발·사망 위험의 단서",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424202",
-     "t": "2026-12-15T18:14:00+09:00",
-     "by": "medipana.com"
+     "title": "비타민 C, 감기 예방은 어렵고 앓는 기간만 ‘소폭 단축’… 증상 시작 ...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601358.html",
+     "t": "2026-12-16T16:31:00+09:00",
+     "by": "health.chosun.com"
     },
     {
-     "title": "유방암 치료 후 근육 빠지면 재발·사망 위험 최대 1.7배…“체중보다 ...",
-     "link": "https://www.etnews.com/20261215000379",
-     "t": "2026-12-15T16:31:00+09:00",
-     "by": "etnews.com"
+     "title": "김기찬, 대륙까지 뚫었다...베이징 약국서 ' 감기 2026' 라이브",
+     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62274",
+     "t": "2026-12-16T15:48:00+09:00",
+     "by": "starnewsk.com"
     }
    ]
   },
@@ -619,6 +578,47 @@
      "link": "http://www.jeollailbo.com/news/articleView.html?idxno=820003",
      "t": "2026-12-16T14:16:00+09:00",
      "by": "jeollailbo.com"
+    }
+   ]
+  },
+  {
+   "name": "유방암",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "유방암 치료 후 근육 비율 줄면 재발·사망 위험 높아",
+     "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045498",
+     "t": "2026-12-16T12:36:00+09:00",
+     "by": "docdocdoc.co.kr"
+    },
+    {
+     "title": "유방암이 뼈로 전이되면…'엑스지바'로 골격계 합병증 예방",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424287",
+     "t": "2026-12-16T11:50:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "유방암 치료 후 재발 피하기 위해 체중보다 중요한 것은",
+     "link": "https://www.hankookilbo.com/news/article/A2026121608040005448?did=NA",
+     "t": "2026-12-16T11:31:00+09:00",
+     "by": "hankookilbo.com"
+    },
+    {
+     "title": "유방암 치료 후 달라진 체성분…재발·사망 위험의 단서",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424202",
+     "t": "2026-12-15T18:14:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "유방암 치료 후 근육 빠지면 재발·사망 위험 최대 1.7배…“체중보다 ...",
+     "link": "https://www.etnews.com/20261215000379",
+     "t": "2026-12-15T16:31:00+09:00",
+     "by": "etnews.com"
     }
    ]
   },
@@ -902,40 +902,6 @@
    ]
   },
   {
-   "name": "관절염",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "연세사랑병원, 무릎 관절염 치료에 관절 기능 평가 강조",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=270436",
-     "t": "2026-12-18T12:08:00+09:00",
-     "by": "finomy.com"
-    },
-    {
-     "title": "무릎 관절염, 통증 없어도 있을 수 있어…증상과 영상검사 함께 살펴야",
-     "link": "https://www.pharmnews.com/news/articleView.html?idxno=309034",
-     "t": "2026-12-17T16:36:00+09:00",
-     "by": "pharmnews.com"
-    },
-    {
-     "title": "발 관절염 깔창 효과 크지 않다?… \"오히려 새 통증 유발할 수도\"",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71525",
-     "t": "2026-12-16T17:28:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "건선성 관절염 환자, 표적치료 받아도 10명 중 8명 치료 목표 미달",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631642",
-     "t": "2026-12-15T13:46:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "루테인",
    "kind": "영양제",
    "count": 4,
@@ -1157,6 +1123,34 @@
      "link": "https://kormedi.com/?p=2925781",
      "t": "2026-12-16T16:09:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "관절염",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "연세사랑병원, 무릎 관절염 치료에 관절 기능 평가 강조",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=270436",
+     "t": "2026-12-18T12:08:00+09:00",
+     "by": "finomy.com"
+    },
+    {
+     "title": "무릎 관절염, 통증 없어도 있을 수 있어…증상과 영상검사 함께 살펴야",
+     "link": "https://www.pharmnews.com/news/articleView.html?idxno=309034",
+     "t": "2026-12-17T16:36:00+09:00",
+     "by": "pharmnews.com"
+    },
+    {
+     "title": "발 관절염 깔창 효과 크지 않다?… \"오히려 새 통증 유발할 수도\"",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71525",
+     "t": "2026-12-16T17:28:00+09:00",
+     "by": "hidoc.co.kr"
     }
    ]
   }

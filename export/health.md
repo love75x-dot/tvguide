@@ -1,11 +1,11 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-18 23:10 (한국 시간)
+갱신: 2026-12-19 00:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 36건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은, 효능
 - **수면** (운동·생활, 기사 28건) · 많이 다룬 방향: 효능, 먹는 법
 - **독감** (질환·증상, 기사 27건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **우유** (식품·제철, 기사 22건) · 많이 다룬 방향: 먹는 법, 효능
-- **고혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용
+- **고혈압** (질환·증상, 기사 18건) · 많이 다룬 방향: 부작용
 - **다이어트** (운동·생활, 기사 14건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **치매** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은, 효능
 - **당뇨** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
@@ -18,6 +18,13 @@
 - **코로나** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- 쿠팡CLS, 제주 배송기사 건강 관리 강화 … 전문 의료진 현장 찾아간다 (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=94081
+- “췌장암 빨리 발견해 다행”… 60대 여성이 남편과 여행 중 겪은 ‘증... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802047.html
+- "과일도 마음 놓고 먹으면 안 돼"…서울대 교수가 짚은 콩팥 건강 의 적 (newsis.com) https://www.newsis.com/view/NISX20261217_0003913418
+- 2027년, 내 몸에 맞는 건강관리와 질병 예방 법 / 서울대병원 가정의학과... (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98622
+- 고혈압과 고지혈증, 우리가 알고 있는 건강 상식은 과연 맞을까? / 삼성... (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98624
+- 통풍약을 먹는데도 왜 발작이 생길까? - 코호트 연구로 알아보는 통풍 ... (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98616
+- 디지털치료 / 한양대병원 신경과 김희진 [신경과] (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98617
 - 82세 선우용여, 5성급 호텔 조식 먹고 북촌 나들이…"잘 먹는 노인이 오... (insight.co.kr) https://www.insight.co.kr/news/586698
 - 입원 개선만으로는 한계...정신 질환 자 퇴원 후 지속치료체계 강화해야 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3019325
 - 곡성군 합강보건진료소, 당뇨병 통합 관리 성과로 복지부 장관 표창 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=572252
@@ -41,10 +48,3 @@
 - 보은군농업기술센터, 현장 밀착형 예방 돋보여...위험요인 98.1% 개선 (breaknews.com) http://www.breaknews.com/1261807
 - 건강정보 방송인 줄 알았는데 홈쇼핑 광고?…방미통위, 연계편성 규제 ... (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261218194131
 - [오민지 원장의 한의학 이야기] 이석증 원인·증상과 위험한 뇌 질환 감... (ilyoseoul.co.kr) https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526752
-- 쿠팡로지스틱스서비스, 배송기사 건강 관리 제주까지 확대…전문 의료진... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216846
-- 간암·만성콩팥병에 첨단재생의료 임상연구 2건 ‘적합’ 의결 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979088
-- "자궁 나이 28세로"…난임 소비자 속인 '가짜 영양제 광고' 38곳 적발 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04195126645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- ‘제4회 케이푸드플러스 수출탑’ 대상에 삼양 식품 ·남해화학 등 7곳 ‘... (nongmin.com) https://www.nongmin.com/article/20261218500099
-- 혈당부터 수면· 혈압 ·기분까지… 식후 걷기의 효과 9가지 (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=582191&class=27&grp=
-- 13년 연구 성과 결실, 대한심근경색학회 출범... "9만 명 데이터로 한국... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71641
-- 건강한 식품 많이 팔리는 동네일수록 비만·당뇨병·우울증 적다 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632572

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:10:54.745164+09:00",
+ "updated": "2026-12-19T00:10:50.483643+09:00",
  "topics": [
   {
    "name": "김장",
@@ -10,6 +10,18 @@
     "주의"
    ],
    "items": [
+    {
+     "title": "신천지자원봉사단 광주전남연합회, 김장 김치 620포기 나눔… 시민 장터...",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3458740",
+     "t": "2026-12-18T23:50:00+09:00",
+     "by": "newscj.com"
+    },
+    {
+     "title": "SK그룹, 31년 이어온 김장 나눔…이웃에 전한 김치 약 141만 포기",
+     "link": "https://www.thedailypost.kr/news/articleView.html?idxno=118103",
+     "t": "2026-12-18T23:46:00+09:00",
+     "by": "thedailypost.kr"
+    },
     {
      "title": "[칼럼] 신천지자원봉사단, 김장 김치 620포기에 담은 따뜻한 나눔과 사랑",
      "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1110285",
@@ -27,25 +39,13 @@
      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=520531",
      "t": "2026-12-18T23:10:00+09:00",
      "by": "newsworker.co.kr"
-    },
-    {
-     "title": "SK그룹, 취약계층에 김장 김치 2만4920포기 전달… 31년째 나눔 이어가",
-     "link": "https://www.betanews.net/article/view/beta202612180167",
-     "t": "2026-12-18T22:16:00+09:00",
-     "by": "betanews.net"
-    },
-    {
-     "title": "남미륵사, 1만 5천 포기 이웃사랑 김장 나눔",
-     "link": "https://www.yna.co.kr/view/PYH20261218175900013?input=1196m",
-     "t": "2026-12-18T20:36:00+09:00",
-     "by": "yna.co.kr"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 116,
+   "count": 115,
    "angles": [
     "절약",
     "주의",
@@ -358,46 +358,6 @@
    ]
   },
   {
-   "name": "절약",
-   "kind": "생활비·절약",
-   "count": 5,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "린클, 미생물 음식물처리기 3종 환경표지 인증 획득···에너지 절약·...",
-     "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57609",
-     "t": "2026-12-17T14:32:00+09:00",
-     "by": "enetnews.co.kr"
-    },
-    {
-     "title": "한전 경남본부, 에너지 절약 우수 아파트 8곳 선정",
-     "link": "https://www.idomin.com/news/articleView.html?idxno=2022437",
-     "t": "2026-12-17T10:56:00+09:00",
-     "by": "idomin.com"
-    },
-    {
-     "title": "남구, 공공기관 겨울철 에너지 절약 추진",
-     "link": "http://www.jndn.com/article.php?aid=1797412228445105068",
-     "t": "2026-12-16T18:14:00+09:00",
-     "by": "jndn.com"
-    },
-    {
-     "title": "삼성전자, '유지비 절약'으로 북미 건설 시장 돌파..메리티지 홈즈에 독...",
-     "link": "https://kpenews.com/View.aspx?No=4360323",
-     "t": "2026-12-16T08:36:00+09:00",
-     "by": "kpenews.com"
-    },
-    {
-     "title": "광주 남구, 공공기관 난방 기준 완화 속 ‘에너지 절약’ 나선다",
-     "link": "https://www.geconomy.co.kr/news/article.html?no=326968",
-     "t": "2026-12-15T23:30:00+09:00",
-     "by": "geconomy.co.kr"
-    }
-   ]
-  },
-  {
    "name": "고물가",
    "kind": "생활비·절약",
    "count": 4,
@@ -524,6 +484,40 @@
      "link": "https://www.wikitree.co.kr/articles/1183569",
      "t": "2026-12-16T00:42:00+09:00",
      "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "절약",
+   "kind": "생활비·절약",
+   "count": 4,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "린클, 미생물 음식물처리기 3종 환경표지 인증 획득···에너지 절약·...",
+     "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57609",
+     "t": "2026-12-17T14:32:00+09:00",
+     "by": "enetnews.co.kr"
+    },
+    {
+     "title": "한전 경남본부, 에너지 절약 우수 아파트 8곳 선정",
+     "link": "https://www.idomin.com/news/articleView.html?idxno=2022437",
+     "t": "2026-12-17T10:56:00+09:00",
+     "by": "idomin.com"
+    },
+    {
+     "title": "남구, 공공기관 겨울철 에너지 절약 추진",
+     "link": "http://www.jndn.com/article.php?aid=1797412228445105068",
+     "t": "2026-12-16T18:14:00+09:00",
+     "by": "jndn.com"
+    },
+    {
+     "title": "삼성전자, '유지비 절약'으로 북미 건설 시장 돌파..메리티지 홈즈에 독...",
+     "link": "https://kpenews.com/View.aspx?No=4360323",
+     "t": "2026-12-16T08:36:00+09:00",
+     "by": "kpenews.com"
     }
    ]
   },

@@ -1,15 +1,15 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-18 19:08 (한국 시간)
+갱신: 2026-12-18 20:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 40건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
-- **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **수면** (운동·생활, 기사 26건) · 많이 다룬 방향: 효능, 먹는 법
+- **독감** (질환·증상, 기사 27건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **수면** (운동·생활, 기사 27건) · 많이 다룬 방향: 효능, 먹는 법
 - **우유** (식품·제철, 기사 22건) · 많이 다룬 방향: 먹는 법, 효능
 - **고혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용
 - **치매** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
 - **당뇨** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **다이어트** (운동·생활, 기사 13건) · 많이 다룬 방향: 먹는 법, 에 좋은
-- **혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 에 좋은
+- **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 효능, 에 좋은
 - **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법
 - **견과류** (식품·제철, 기사 9건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 8건) · 많이 다룬 방향: 먹는 법, 부작용
@@ -18,6 +18,17 @@
 - **코로나** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- 미국 기대수명 79.3세로 또 역대 최고…심장병·암 사망률 감소 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632644
+- 파나셀바이오텍, 줄기세포 연구 화장품에 적용…엑소좀 앰플 '셀시그널... (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=907388
+- 보은군농업기술센터, 현장 밀착형 예방 돋보여...위험요인 98.1% 개선 (breaknews.com) http://www.breaknews.com/1261807
+- 건강정보 방송인 줄 알았는데 홈쇼핑 광고?…방미통위, 연계편성 규제 ... (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261218194131
+- [오민지 원장의 한의학 이야기] 이석증 원인·증상과 위험한 뇌 질환 감... (ilyoseoul.co.kr) https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526752
+- 쿠팡로지스틱스서비스, 배송기사 건강 관리 제주까지 확대…전문 의료진... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216846
+- 간암·만성콩팥병에 첨단재생의료 임상연구 2건 ‘적합’ 의결 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979088
+- "자궁 나이 28세로"…난임 소비자 속인 '가짜 영양제 광고' 38곳 적발 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04195126645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- ‘제4회 케이푸드플러스 수출탑’ 대상에 삼양 식품 ·남해화학 등 7곳 ‘... (nongmin.com) https://www.nongmin.com/article/20261218500099
+- 혈당부터 수면· 혈압 ·기분까지… 식후 걷기의 효과 9가지 (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=582191&class=27&grp=
+- 13년 연구 성과 결실, 대한심근경색학회 출범... "9만 명 데이터로 한국... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71641
 - 건강한 식품 많이 팔리는 동네일수록 비만·당뇨병·우울증 적다 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632572
 - 아침 공복에 삶은 달걀부터 먹었더니…혈당, 뇌기능에 어떤 변화가? (kormedi.com) https://kormedi.com/?p=2927434
 - 유방 재건술 중 항생제 세척, 6개월 내 보형물 제거 위험 11.0%서 7.4%로 낮... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632568
@@ -37,14 +48,3 @@
 - "오메가3, 항암 치료에도 도움 된다?"… 동물 실험서 생존 기간 늘려 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71612
 - 목소리에 심장 박동이 담겨 있다…음성만으로 심장 건강 확인 가능성 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632582
 - 건강을 위한 소비, 불안을 파는 사회 [북스&] (sedaily.com) https://www.sedaily.com/article/20128608?ref=naver
-- "자궁 나이 43세→28세로"…167억원어치 팔린 영양제의 반전 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180139&t=NN
-- "임신 성공률 11배" 난임부부 울린 식품 부당광고 38곳 적발… 167억 판매 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121817140004075?did=NA
-- 더파마, 건강기능식품 브랜드 ‘데일리스타트’ 출범 (theviewers.co.kr) https://theviewers.co.kr/View.aspx?No=4363676
-- 약을 먹어도 답답한 독감 후 부비동염, 왜 그럴까? (mediaus.co.kr) https://www.mediaus.co.kr/news/articleView.html?idxno=319686
-- 간암 환자에게 항암·면역세포 병용치료…재생의료 임상연구 2건 승인 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121817305175224
-- 도봉구, 한파취약계층 보호 현장점검··· 쉼터·방문 건강 관리 강화 (siminilbo.co.kr) https://www.siminilbo.co.kr/news/newsview.php?ncode=1160278800799000
-- 충남여중 등 4개교 운동 장 새 단장… 대전교육청 재원 25억 확보 (chungnamilbo.co.kr) http://www.chungnamilbo.co.kr/news/articleView.html?idxno=927784
-- "자궁 나이 43세→28세"…167억어치 팔린 '임신 영양제 ' 실체 (hankyung.com) https://www.hankyung.com/article/202612189415H
-- 실험실에서 키운 연골로 류마티스관절염 치료제 개발 앞당긴다 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632475
-- 2020년 1월 이후 최다 입원 기록… 독감 고위험군 백신 접종 공백 경고등 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3786558
-- 작년 우리나라에 당뇨병 진단 410만 명…20~30대 당뇨병 있어도 몰라 (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60484

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:08:46.133949+09:00",
+ "updated": "2026-12-18T20:10:28.634752+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -47,7 +47,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 28,
+   "count": 27,
    "angles": [
     "에 좋은",
     "부작용",
@@ -89,12 +89,18 @@
   {
    "name": "수면",
    "kind": "운동·생활",
-   "count": 26,
+   "count": 27,
    "angles": [
     "효능",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "혈당부터 수면· 혈압 ·기분까지… 식후 걷기의 효과 9가지",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=582191&class=27&grp=",
+     "t": "2026-12-18T19:31:00+09:00",
+     "by": "joseilbo.com"
+    },
     {
      "title": "삼성 갤럭시 워치, 수면 무호흡 감지 유효성 확인",
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891248",
@@ -118,12 +124,6 @@
      "link": "https://www.munhwa.com/article/11639756?ref=naver",
      "t": "2026-12-18T11:54:00+09:00",
      "by": "munhwa.com"
-    },
-    {
-     "title": "삼성전자, 갤럭시 워치 '수면 무호흡 감지 기능' 병원 표준검사 일치율...",
-     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108948",
-     "t": "2026-12-18T10:42:00+09:00",
-     "by": "womentimes.co.kr"
     }
    ]
   },
@@ -337,11 +337,18 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 12,
+   "count": 13,
    "angles": [
+    "효능",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "혈당부터 수면· 혈압 ·기분까지… 식후 걷기의 효과 9가지",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=582191&class=27&grp=",
+     "t": "2026-12-18T19:31:00+09:00",
+     "by": "joseilbo.com"
+    },
     {
      "title": "‘파프리카서 추출했으니 안심?’ 천연 색소도 혈압 높인다",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801530.html",
@@ -365,12 +372,6 @@
      "link": "https://kormedi.com/?p=2927239",
      "t": "2026-12-18T11:28:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "식후 혈당 만 신경 썼는데… 밥 먹고 어지러운 증상, ‘식후 혈압’ 때문",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121800990.html",
-     "t": "2026-12-18T10:45:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -621,6 +622,46 @@
    ]
   },
   {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 6,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "혈당부터 수면· 혈압 ·기분까지… 식후 걷기의 효과 9가지",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=582191&class=27&grp=",
+     "t": "2026-12-18T19:31:00+09:00",
+     "by": "joseilbo.com"
+    },
+    {
+     "title": "나이 들어도 뇌 건강 지키려면…걷기만큼 중요한 '근력운동'",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632419",
+     "t": "2026-12-18T08:38:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "[2026년 지역사회건강조사 결과] 걷기 늘고 음주 줄었지만 비만 증가",
+     "link": "https://www.naeil.com/news/read/612811?ref=naver",
+     "t": "2026-12-18T08:20:00+09:00",
+     "by": "naeil.com"
+    },
+    {
+     "title": "대구·경북, 만성질환·응급증상 인지 '최상위'…일상 걷기·안전습관은...",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=734379",
+     "t": "2026-12-17T17:50:00+09:00",
+     "by": "hidomin.com"
+    },
+    {
+     "title": "무릎 퇴행성관절염, 주사 치료에도 평지 걷기 힘들다면 선택지는?",
+     "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88824",
+     "t": "2026-12-17T14:02:00+09:00",
+     "by": "ikoreanspirit.com"
+    }
+   ]
+  },
+  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 6,
@@ -655,85 +696,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632087",
      "t": "2026-12-17T08:52:00+09:00",
      "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "나이 들어도 뇌 건강 지키려면…걷기만큼 중요한 '근력운동'",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632419",
-     "t": "2026-12-18T08:38:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "[2026년 지역사회건강조사 결과] 걷기 늘고 음주 줄었지만 비만 증가",
-     "link": "https://www.naeil.com/news/read/612811?ref=naver",
-     "t": "2026-12-18T08:20:00+09:00",
-     "by": "naeil.com"
-    },
-    {
-     "title": "대구·경북, 만성질환·응급증상 인지 '최상위'…일상 걷기·안전습관은...",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=734379",
-     "t": "2026-12-17T17:50:00+09:00",
-     "by": "hidomin.com"
-    },
-    {
-     "title": "무릎 퇴행성관절염, 주사 치료에도 평지 걷기 힘들다면 선택지는?",
-     "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88824",
-     "t": "2026-12-17T14:02:00+09:00",
-     "by": "ikoreanspirit.com"
-    },
-    {
-     "title": "아침 걷기 vs 저녁 걷기, 혈당 관리엔 언제가 더 나을까?",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=581986&class=27&grp=",
-     "t": "2026-12-16T20:32:00+09:00",
-     "by": "joseilbo.com"
-    }
-   ]
-  },
-  {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "대장암 검진 필요성 알아도 못 받는다…비용·두려움·문화적 장벽 영향",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632200",
-     "t": "2026-12-17T16:46:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "대학 교육, 현재 흡연 확률 10.8%p 낮추고 대장암 검진 12.9%p 높여",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632048",
-     "t": "2026-12-16T18:04:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "넥스아이 대장암 신약 후보 국가신약개발사업 우수과제 선정",
-     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172573&ref=naverpc",
-     "t": "2026-12-16T08:56:00+09:00",
-     "by": "medicaltimes.com"
-    },
-    {
-     "title": "대장암 유전적 위험 높아도 생활습관 중요…나쁜 습관 겹치면 발병 위험...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631808",
-     "t": "2026-12-16T08:42:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "키트루다도 고전한 MSS 대장암…넥스아이 ‘NXI-201’ 더했더니",
-     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336673",
-     "t": "2026-12-15T20:02:00+09:00",
-     "by": "yakup.com"
     }
    ]
   },
@@ -889,6 +851,41 @@
      "link": "https://kormedi.com/?p=2925781",
      "t": "2026-12-16T16:09:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "대장암 검진 필요성 알아도 못 받는다…비용·두려움·문화적 장벽 영향",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632200",
+     "t": "2026-12-17T16:46:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "대학 교육, 현재 흡연 확률 10.8%p 낮추고 대장암 검진 12.9%p 높여",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632048",
+     "t": "2026-12-16T18:04:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "넥스아이 대장암 신약 후보 국가신약개발사업 우수과제 선정",
+     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172573&ref=naverpc",
+     "t": "2026-12-16T08:56:00+09:00",
+     "by": "medicaltimes.com"
+    },
+    {
+     "title": "대장암 유전적 위험 높아도 생활습관 중요…나쁜 습관 겹치면 발병 위험...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631808",
+     "t": "2026-12-16T08:42:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },

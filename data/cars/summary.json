@@ -1,15 +1,14 @@
 {
- "updated": "2026-12-18T19:08:46.133949+09:00",
+ "updated": "2026-12-18T20:10:28.634752+09:00",
  "hot": [
   {
    "name": "싼타페",
-   "count": 43,
+   "count": 41,
    "prev": 2,
    "rise": 54,
    "moto": false,
    "why": [
     "사전계약",
-    "가격 공개",
     "출시"
    ]
   },
@@ -50,6 +49,14 @@
    "why": []
   },
   {
+   "name": "아이오닉 5",
+   "count": 2,
+   "prev": 0,
+   "rise": -3,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "투싼",
    "count": 2,
    "prev": 1,
@@ -80,14 +87,6 @@
    "count": 2,
    "prev": 0,
    "rise": -3,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "EV4",
-   "count": 1,
-   "prev": 1,
-   "rise": -5,
    "moto": false,
    "why": []
   }

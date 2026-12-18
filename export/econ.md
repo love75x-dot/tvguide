@@ -1,77 +1,80 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-18 16:10 (한국 시간)
+갱신: 2026-12-18 17:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 28곳)
-   - 철도 ·고속도로 품는 무주, 지역 발전 대전환 삼아야 https://www.domin.co.kr/news/articleView.html?idxno=1579292
-   - JTX '한목소리', 경강선 '이견'…'엇갈린' 철도 구상 https://news.skbroadband.com/news/articleView.html?idxno=246429
-   - 철도 통합부터 고액체납 징수까지…‘대한민국 우수공무원’ 20인 한자... https://www.tfmedia.co.kr/news/article.html?no=209873
-2. **부동산 호재** (언론사 16곳)
-   - [아유경제_ 재건축 ] 부곡동 812-1 일원 소규모 재건축 , 시공자 탐색 일정표... http://www.areyou.co.kr/news/articleView.html?idxno=100362
-   - '추적 60분' 새 아파트 꿈꿨다가 빚더미...재건축· 재개발 속도전의 잔혹... https://www.nc.press/news/articleView.html?idxno=633619
-   - 역대급 정비사업 수주 대우건설…현금흐름 개선은 과제 https://www.smarttoday.co.kr/ko-kr/articles/114751
-3. **정책브리핑** (언론사 1곳)
+1. **도로·교통·철도 호재** (언론사 32곳)
+   - [2027전망] 안방 뚫린 자동차·새 판 짜기 나선 철도 http://www.enewstoday.co.kr/news/articleView.html?idxno=2506132
+   - 위례~과천 광역철도 민투사업 등 6개 사업 민투심 통과 https://www.nocutnews.co.kr/news/6624128?utm_source=naver&utm_medium=article&utm_campaign=20261218170104
+   - 서울~세종~대전 철도 로 잇는다…10.9조 민자사업 통과 https://www.edaily.co.kr/News/Read?newsId=03709686645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+2. **부동산 호재** (언론사 18곳)
+   - 압구정3·목동8단지 1.3만가구 재건축 '탄력' https://www.hankyung.com/article/2026121893811
+   - 성북구, '미아리텍사스' 일대 신월곡제1구역 도시환경정비사업 착공식 ... https://www.cnbizm.com/news/articleView.html?idxno=325343
+   - 호반건설, 정비사업 수주 1.5조 돌파…수도권 공략 가속 https://daily.hankooki.com/news/articleView.html?idxno=1437156
+3. **정책브리핑** (언론사 3곳)
+   - [차관동정] 정의경 제2차관, 주한 바레인 대사 면담 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794513&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=
+   - [보도자료]「인구구조 변화와 일자리 공론화 특별위원회」 운영 기간 연장 등 '사회적 대화 2.0' 본격 추진 - 12.17. 5차 공론화 특위 전체회의 - https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794503&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=
    - 원자력안전을 책임질 차세대 전문인력, 대학과 함께 키운다 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794484&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 29곳)
-   - 울산 남구, 착한가격업소에 최대 25만원 공공요금 지원 https://www.yna.co.kr/view/AKR20261218130400057?input=1195m
-   - 크린토피아, 여성 근로자 임금 성차별 인정...시정명령 취소 소송 패소 https://www.e-science.co.kr/news/articleView.html?idxno=142665
-   - 강원랜드 사회공헌재단, 겨울나기 지원금 약 27억원 전달 https://www.getnews.co.kr/news/articleView.html?idxno=891271
-5. **6개월 연장** (언론사 30곳)
-   - “ 부동산 규제 안푼다”…서울 전역·경기 12곳 토허구역 6개월 연장 https://www.nongmin.com/article/20261218500365
-   - 공급난 와중에 토허구역 6개월 연장 … 이사철 전월세 대란 경보 https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850240.html
-   - 경기도 12곳 토허제 6개월 연장…세수 확보 '빨간불' https://www.joongboo.com/news/articleView.html?idxno=363745672
-6. **코스피** (언론사 33곳)
-   - 코스피 , 外人·개인 '쌍끌이 매도'에 '5150선 마감'…코스닥 0.47%↑ http://www.newsprime.co.kr/news/article.html?no=759913
-   - 美 증시 훈풍에도 힘 못 쓴 코스피 …5150선 약보합 마감[코주부] https://www.sedaily.com/article/20128548?ref=naver
-   - 삼바 시총 7조 늘어도 못 담은 코스피 …19년 만에 산식 바꾼다 https://news.einfomax.co.kr/news/articleView.html?idxno=4450361
-7. **한은** (언론사 20곳)
-   - 野임이자 “한은 기습 이전 안돼…독립성 훼손되고 금융안정 위협” https://www.mk.co.kr/article/12237833
-   - 총재부터 일반 팀원까지…한은 지방 이전 반대 목소리 커졌다(종합) https://view.asiae.co.kr/article/2026121816114270442
-   - 한은 “지방이전, 심장 떼어내는 일”…권칠승 “행동하는 양심 지방이... https://www.mk.co.kr/article/12237823
-8. **하나은행 현대차** (언론사 9곳)
-   - 하나은행·현대차·기아, 해외 진출 협력사에 4000억 푼다…상생금융 첫... https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308413
-   - 하나은행·현대차·기아, 해외 협력업체에 4000억원 금융지원 https://www.safetynews.co.kr/news/articleView.html?idxno=252217
-   - 하나은행, 현대차·기아 해외 협력업체에 4000억 원 지원 https://www.sedaily.com/article/20128545?ref=naver
-9. **인상** (언론사 14곳)
-   - 기준금리 인상에도…日증시 이틀 연속↑ https://www.newsworks.co.kr/news/articleView.html?idxno=907351
-   - '전 세계적 재긴축'…미국 이어 유로존·일본도 금리 인상 https://news.sbs.co.kr/news/endPage.do?news_id=N1008899852&plink=ORI&cooper=NAVER
-   - 일본은행, 기준금리 1.5%로 0.25%포인트 인상…31년만 최고 https://www.asiatoday.co.kr/kn/view.php?key=20261218010007825
-10. **지방** (언론사 12곳)
-   - 지방 분양시장도 입지 따라 희비···진주·대전·부산서 3개 단지 청약... https://www.smartbizn.com/news/articleView.html?idxno=162954
-   - 총재부터 일반 팀원까지…한은 지방 이전 반대 목소리 커졌다(종합) https://view.asiae.co.kr/article/2026121816114270442
-   - 한은 “지방이전, 심장 떼어내는 일”…권칠승 “행동하는 양심 지방이... https://www.mk.co.kr/article/12237823
+4. **월급·생활 속 경제** (언론사 26곳)
+   - 월급 10% 더 준대도…직장인 10명 중 3명은 '주 5시간 단축' 택했다 [데이... https://www.etoday.co.kr/news/view/2662840
+   - 홈플러스, 직원 세달째 무급여 상탠데 임원 퇴직금 신청 https://view.asiae.co.kr/article/2026121817003606638
+   - 울산 남구, 85개 착한가격업소에 공공요금 지원한다 https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295558&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+5. **코스피** (언론사 49곳)
+   - 코스피 , 美 반도체 훈풍에도 하락 마감…외국인 11일 연속 '팔자' https://futurechosun.com/?p=170205
+   - [증시in&put] 코스피 , 외인 매도에 5150선 약보합 마감 http://www.finomy.com/news/articleView.html?idxno=270495
+   - 코스피 등진 외국인, 11거래일 '팔자'… 하이닉스 자사주 매입도 종료 https://www.hankookilbo.com/news/article/A2026121816200000843?did=NA
+6. **6개월 연장** (언론사 19곳)
+   - 수도권 토지거래허가구역 6개월 연장… 시장에 미칠 영향은? https://www.segye.com/newsView/20261218512579?OutUrl=naver
+   - 서울 전역·경기 12개 지역 토허구역 지정 6개월 연장 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742760&ref=A
+   - 서울 전역·경기 12곳 토지거래허가구역 6개월 연장...실거주 2년 유지 https://www.wikileaks-kr.org/news/articleView.html?idxno=196594
+7. **금리** (언론사 22곳)
+   - 아시아증시, 日 금리 인상에도 상승⋯닛케이 1.2%↑ https://www.etoday.co.kr/news/view/2662857
+   - 5대 은행 예금 금리 줄줄이 인상…우리·농협銀 일부 대출 금리 인하도 https://www.1conomynews.co.kr/news/articleView.html?idxno=52210
+   - 美 이어 유럽·日도 금리 인상…'글로벌 긴축' 다시 시작됐다 https://www.newsis.com/view/NISX20261218_0003915461
+8. **인상** (언론사 20곳)
+   - 아시아증시, 日 금리 인상에도 상승⋯닛케이 1.2%↑ https://www.etoday.co.kr/news/view/2662857
+   - 5대 은행 예금 금리 줄줄이 인상…우리·농협銀 일부 대출 금리 인하도 https://www.1conomynews.co.kr/news/articleView.html?idxno=52210
+   - 美 이어 유럽·日도 금리 인상…'글로벌 긴축' 다시 시작됐다 https://www.newsis.com/view/NISX20261218_0003915461
+9. **하나은행 현대차** (언론사 9곳)
+   - 하나은행·현대차·무보, 자동차 협력사 해외 동반진출에 4,000억 금융지... https://www.fntoday.co.kr/news/articleView.html?idxno=409262
+   - 하나은행, 현대차·기아 해외 협력사에 4000억 규모 금융지원 https://www.kpinews.kr/newsView/1065596660886820
+   - 하나은행, 현대차·기아 해외 협력사에 4000억 금융지원…KB 국민 은행은... https://sateconomy.co.kr/news/view/1065580080020744
+10. **철도** (언론사 17곳)
+   - [2027전망] 안방 뚫린 자동차·새 판 짜기 나선 철도 http://www.enewstoday.co.kr/news/articleView.html?idxno=2506132
+   - 김재환 경북도의원 “예천 군공항은 주민 협의, 문경~안동 철도는 국가 ... https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/18/20261218500272?wlog_tag3=naver
+   - 서울~세종~대전 철도 로 잇는다…10.9조 민자사업 통과 https://www.edaily.co.kr/News/Read?newsId=03709686645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 
 ## 신청 마감 임박
+- 나주시, 22개 농업 시책사업 신청 접수 …내년 1월 20일까지 (마감 2027-01-20) http://www.newsmaker.or.kr/news/articleView.html?idxno=187874
 - 삼척시, 내년 농정시책 지원사업에 245억 원 투입···21일부터 접수 (마감 2027-01-29) http://www.enewstoday.co.kr/news/articleView.html?idxno=2505764
 - 삼척시, 농축산 분야 245억 원 지원 (마감 2027-01-29) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741914&ref=A
 
 ## 최근 24시간 소식
-- 장성군 등 4개 군, 농어촌기본소득 국비 80% 분담안 요구 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=187902
-- [인터뷰] 김동일 US메트로은행장, "동포은행, 한-미 금융 가교역할 해야... (worldkorean.net) http://www.worldkorean.net/news/articleView.html?idxno=58465
-- 코스피 , 外人·개인 '쌍끌이 매도'에 '5150선 마감'…코스닥 0.47%↑ (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=759913
-- 美 증시 훈풍에도 힘 못 쓴 코스피 …5150선 약보합 마감[코주부] (sedaily.com) https://www.sedaily.com/article/20128548?ref=naver
-- [의무공개매수ㆍM&A(下)] 자대위, 다올 인수 비판…공개매수제 보완 촉... (ftoday.co.kr) http://www.ftoday.co.kr/news/articleView.html?idxno=372409
-- 野임이자 “한은 기습 이전 안돼…독립성 훼손되고 금융안정 위협” (mk.co.kr) https://www.mk.co.kr/article/12237833
-- 경기북부 10개 시군 중 최우대 '0곳'… 추미애 "이대로는 못 버틴다" (gg.newdaily.co.kr) https://gg.newdaily.co.kr/site/data/html/2026/12/18/2026121850217.html
-- 경기도의회 도시환경위, 행정사무감사 우수위원회 선정 (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1110258
-- 방송국 간판인데 통장은 바닥?…유명 아나운서, "저금 두 자릿수" 뜻밖... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1741885
-- [S- 이슈 ] 오프라인 60만 곳 뚫은 빅테크… 카드사만 묶인 '수수료 역차별... (s-journal.co.kr) https://www.s-journal.co.kr/news/articleView.html?idxno=46532
-- 6개월 만에 대출금리 0.84%P 뛰었다…변동금리 차주 덮친 이자 충격 (joongang.co.kr) https://www.joongang.co.kr/article/25488855
-- 2010년 통계 공개 이래 최고치... 신혼부부의 서울 부동산 매수세 폭증 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184459
-- 기준금리 인상에도…日증시 이틀 연속↑ (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=907351
-- 인천시교육청, 학생 33만명 무상급식 지원 확대… 2027년 평균 단가 3% 인... (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612181107311665d94aa4ada6_12
-- 하나은행·현대차·기아, 해외 진출 협력사에 4000억 푼다…상생금융 첫... (greenpostkorea.co.kr) https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308413
-- JP모건 "연말 주식 1400억달러 매수 수요"...12조 팔아치운 외국인 돌아... (ntoday.co.kr) https://www.ntoday.co.kr/news/articleView.html?idxno=131806
-- 몰디브 헤리턴스 아라, 미쉐린 가이드 호텔 셀렉션 공식 등재…월드 트... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3173922
-- KB 국민 은행, 연금 수령∙유언대용신탁 가입고객 대상 'KB헬스케어 서비... (techholic.co.kr) http://www.techholic.co.kr/news/articleView.html?idxno=224139
-- 지방 분양시장도 입지 따라 희비···진주·대전·부산서 3개 단지 청약... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=162954
-- DL이앤씨, 부천 중동역서측 사업 수주…7595억원 규모 (fntimes.com) https://www.fntimes.com/html/view.php?ud=202612181606071771b372994c95_18
-- 전문기술석사과정 2027학년도 73개로 확대…입학정원 48.1% 증가 (edu.chosun.com) https://edu.chosun.com/site/data/html_dir/2026/12/18/2026121880181.html
-- GC녹십자웰빙, 첫 도전 CP 등급평가서 우수등급 얻어 (sisacast.kr) http://www.sisacast.kr/news/articleView.html?idxno=103392
-- 총재부터 일반 팀원까지…한은 지방 이전 반대 목소리 커졌다(종합) (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121816114270442
-- “ 부동산 규제 안푼다”…서울 전역·경기 12곳 토허구역 6개월 연장 (nongmin.com) https://www.nongmin.com/article/20261218500365
-- 철도 통합부터 고액체납 징수까지…‘대한민국 우수공무원’ 20인 한자... (tfmedia.co.kr) https://www.tfmedia.co.kr/news/article.html?no=209873
-- 공급난 와중에 토허구역 6개월 연장 … 이사철 전월세 대란 경보 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850240.html
-- [외환+] 美국채 금리 5% 육박에도···환율 이틀째 하락 1330원대 복귀 (seoulfn.com) https://www.seoulfn.com/news/articleView.html?idxno=646237
-- 삼바 시총 7조 늘어도 못 담은 코스피 …19년 만에 산식 바꾼다 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450361
-- 익산시, 익산역 철도 관문 약화 우려 '노선 재검토 촉구' (domin.co.kr) https://www.domin.co.kr/news/articleView.html?idxno=1579305
-- 철도 ·고속도로 품는 무주, 지역 발전 대전환 삼아야 (domin.co.kr) https://www.domin.co.kr/news/articleView.html?idxno=1579292
+- 나주시, ‘100원 빨래방’ 26곳으로 확대…마을 공동 세탁공간 확충 (sports.donga.com) https://sports.donga.com/region/article/all/20261218/135226021/1
+- 아시아증시, 日 금리 인상에도 상승⋯닛케이 1.2%↑ (etoday.co.kr) https://www.etoday.co.kr/news/view/2662857
+- 5대 은행 예금 금리 줄줄이 인상…우리·농협銀 일부 대출 금리 인하도 (1conomynews.co.kr) https://www.1conomynews.co.kr/news/articleView.html?idxno=52210
+- 미국엔 반도체 훈풍, 한국만 ‘마이크론’ 역풍…“투자자 기대 너무 높... (hani.co.kr) https://www.hani.co.kr/arti/economy/finance/1292675.html
+- 일본 방위비 2031년 128조원 추진…올해 한국 국방비 두 배 육박 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16304155
+- 유성구, 고향사랑기부제 답례품 '성심당' 선보인다 (gocj.net) http://www.gocj.net/news/articleView.html?idxno=155568
+- 국민연금 , 미래대응기금에 자문…운용 전략 논의 [시그널] (sedaily.com) https://www.sedaily.com/article/20128490?ref=naver
+- 충주시의회 김영웅 의원, 공공시설 준공보다 사후관리 체계 촉구 (breaknews.com) http://www.breaknews.com/1261730
+- "나이 들면 다 코 곤다?"… 병원 가야 할 '수면무호흡증' 신호 3가지 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71606
+- 대한혈관학회 동계심포지엄 개최 “심혈관 사망률 낮아졌지만 혈관질환... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979035
+- "1년 간 얼마나 벌고, 쓰고, 모았을까"···뱅크샐러드 '금융 결산' (fnnews.com) https://www.fnnews.com/news/202612181623113522
+- 화성시, 내년 예산 6조 돌파…울산시 넘고 기초지자체 최대 (segye.com) https://www.segye.com/newsView/20261218512582?OutUrl=naver
+- 美 이어 유럽·日도 금리 인상…'글로벌 긴축' 다시 시작됐다 (newsis.com) https://www.newsis.com/view/NISX20261218_0003915461
+- 하나은행·현대차·무보, 자동차 협력사 해외 동반진출에 4,000억 금융지... (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=409262
+- 한일, LNG 수급 위기 공동 대응…에너지 안보·공급망 협력 강화 (energydaily.co.kr) https://www.energydaily.co.kr/news/articleView.html?idxno=206350
+- "올해 차 타고 가장 많이 간 장소, 속초 이 곳"…티맵 이동지도 공개 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03719526645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [2027전망] 안방 뚫린 자동차·새 판 짜기 나선 철도 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2506132
+- 대형 공원 인접한 '공세권' 아파트 인기… 도심 녹지 희소성 부각 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364715
+- 횡성군의회, '횡성역 KTX 정차 확대 및 수송능력 확충' 촉구 건의안 채택 (breaknews.com) http://www.breaknews.com/1261752
+- 월급 10% 더 준대도…직장인 10명 중 3명은 '주 5시간 단축' 택했다 [데이... (etoday.co.kr) https://www.etoday.co.kr/news/view/2662840
+- 토허구역 연장 배경은…‘ 부동산 시장 불안’ 판단한 듯 (seoul.co.kr) https://www.seoul.co.kr/news/economy/estate/2026/12/18/20261218500271?wlog_tag3=naver
+- 김재환 경북도의원 “예천 군공항은 주민 협의, 문경~안동 철도는 국가 ... (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/18/20261218500272?wlog_tag3=naver
+- 원/달러 1,338.1원 마감, 6.7원 하락…1,335원까지 밀렸다가 되돌린 하루 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=637530
+- 日, 31년 만에 최고 금리 ...내년 '2% 시대' 열리나 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026121817034469163
+- 국민·부산은행 포용금융 ‘우수’…카뱅은 ‘서민금융’ 수상 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121817050073956
+- 대장홍대선 청라 연장 '추가 검토'에 뿔난 주민들 "본사업 반영해야" (incheontoday.com) https://www.incheontoday.com/news/articleView.html?idxno=328043
+- 조작기소 특검법 두고 전·현직 검사들 잇단 헌법소원…수사 향방 주목 (ntoday.co.kr) https://www.ntoday.co.kr/news/articleView.html?idxno=131810
+- 엄승용 보령시장, 지방정부회의서 섬비엔날레 15개 시·군 공동 홍보 건... (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2457386
+- 파주FC 예산 전액 삭감 현실로...구단 존립 '불투명' (ytn.co.kr) https://www.ytn.co.kr/_ln/0107_202612181706243885
+- 농심, 연탄·김장김치 이어 신라면으로 겨울나기 지원 (thedailypost.kr) https://www.thedailypost.kr/news/articleView.html?idxno=118044

@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-18 16:10 (한국 시간)
+갱신: 2026-12-18 17:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 93건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
-- **손흥민** (축구, 기사 87건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
-- **이강인** (축구, 기사 60건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
-- **김연경** (배구, 기사 21건) · 많이 다룬 방향: 이적·계약, 대표팀
-- **안세영** (기타 종목, 기사 21건) · 많이 다룬 방향: 경기 결과
-- **김민재** (축구, 기사 20건) · 많이 다룬 방향: 이적·계약, 대표팀
-- **축구 대표팀** (축구, 기사 18건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
-- **페이커** (기타 종목, 기사 16건) · 많이 다룬 방향: 경기 결과
+- **손흥민** (축구, 기사 90건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
+- **K리그** (축구, 기사 88건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
+- **이강인** (축구, 기사 58건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
+- **안세영** (기타 종목, 기사 22건) · 많이 다룬 방향: 경기 결과
+- **김연경** (배구, 기사 20건) · 많이 다룬 방향: 이적·계약, 대표팀
+- **김민재** (축구, 기사 18건) · 많이 다룬 방향: 대표팀, 이적·계약
+- **페이커** (기타 종목, 기사 18건) · 많이 다룬 방향: 경기 결과
+- **축구 대표팀** (축구, 기사 17건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
 - **KLPGA** (골프, 기사 15건) · 많이 다룬 방향: 경기 결과
 - **V리그** (배구, 기사 14건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **쇼트트랙** (기타 종목, 기사 13건) · 많이 다룬 방향: 대표팀
 - **이정후** (야구, 기사 11건)
 - **이현중** (농구, 기사 11건) · 많이 다룬 방향: 대표팀
-- **KBL** (농구, 기사 10건) · 많이 다룬 방향: 경기 결과, 대표팀
-- **오현규** (축구, 기사 10건) · 많이 다룬 방향: 경기 결과
+- **KBL** (농구, 기사 8건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **KBO** (야구, 기사 8건) · 많이 다룬 방향: 이적·계약
 
 ## 지금 스포츠 이슈
-1. **모레노** (언론사 53곳)
-   - '정식 감독' 모레노 "급진적 세대교체 없다 [뉴시스Pic] https://www.newsis.com/view/NISX20261218_0003915392
-   - 손흥민도 예외 없다... 모레노, 나이 아닌 경기 력으로 승부 https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295502&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-   - 3년 전 클린스만 악몽 지운다… 전격 ‘국내 상주’ 선언한 모레노 감독 https://www.wikitree.co.kr/articles/1184464
-2. **황보관 단장** (언론사 19곳)
-   - '선수단 임금 체불' 파주 프런티어 FC 황보관 단장 결국 사임…"구단이... https://www.interfootball.co.kr/news/articleView.html?idxno=700984
-   - '임금 체불' 파주FC 황보관 단장 사임…이대로 사라지나 https://mhnse.com/news/articleView.html?idxno=1741783
-   - '임금 체불' 파주 프런티어 황보관 단장 사임…존립 위기 http://www.yonhapnewstv.co.kr/news/MYH20261218143523vnC
-3. **홍창기 보상선수** (언론사 15곳)
+1. **모레노** (언론사 56곳)
+   - "주장은 손흥민" 정식 감독 된 모레노, 급진적 세대교체 없다 https://www.mt.co.kr/sports/2026/12/18/2026121815573037722
+   - 韓 대표 팀 정식 감독된 모레노 “주장은 계속 손흥민” https://www.donga.com/news/Sports/article/all/20261218/135225935/1
+   - 모레노 감독에게 대표팀 세대교체란? "급진적으로 추진할 수 있는 것 아... https://www.goal.com/kr/뉴스/a/blt14a4c9c08f3d09e3
+2. **홍창기 보상선수** (언론사 16곳)
+   - LG, FA 홍창기 보상선수로 KIA 내야수 박민 지명 https://www.ajunews.com/view/20261218163059400
    - LG트윈스, '홍창기 보상선수' 내야수 박민 지명…투수 대신 야수 택했다 https://www.financialpost.co.kr/news/articleView.html?idxno=307682
    - [오피셜]LG, 홍창기 보상선수로 '또 다른 구본혁' 뽑았다…박민, 보상선... https://mhnse.com/news/articleView.html?idxno=1741870
-   - LG, 홍창기 보상선수로 내야수 박민 지명… “안정적인 수비 강점” https://www.sportsworldi.com/newsView/20261218511453
-4. **대한항공** (언론사 14곳)
-   - [배구] 대한항공, 삼성화재에 1라운드 패배 설욕하고 3위 도약 https://www.newscj.com/news/articleView.html?idxno=3458619
-   - '케트진스키 30점' 대한항공, 삼성화재 꺾고 3연승…3위 도약 https://news.sbs.co.kr/news/endPage.do?news_id=N1008898613&plink=ORI&cooper=NAVER
-   - 정지석 공백 지운 케트진스키·임재영 합작 47점…대한항공, 삼성화재에... https://www.nocutnews.co.kr/news/6623764?utm_source=naver&utm_medium=article&utm_campaign=20261217224841
-5. **정수빈** (언론사 16곳)
-   - 타율 0.214인데 A등급이라니... '67억 최지훈→44억 정수빈' 31세 FA 배정... https://www.starnewskorea.com/sports/2026/12/18/2026121815022164926
-   - FA 정수빈, 계약 기간 4년·최대 44억원에 두산 잔류 https://www.asiatoday.co.kr/kn/view.php?key=20261218010007820
-   - '잠실 아이돌' 정수빈, 두산에 남는다… FA 재계약으로 동행 연장 https://www.jemin.com/news/articleView.html?idxno=852867
-6. **재계약** (언론사 16곳)
-   - [오피셜] '우승 꿈 향해 한 발짝' 대전, 이창근과 전격 재계약…"내게 특... https://www.goal.com/kr/뉴스/a/blt413c36e02454bbc9
-   - [공식발표] '대권 도전' 대전하나시티즌, '빛창근' GK 이창근과 재계약... http://www.osen.co.kr/article/G1112925017
-   - '잠실 아이돌' 정수빈, 두산에 남는다… FA 재계약으로 동행 연장 https://www.jemin.com/news/articleView.html?idxno=852867
+3. **황보관 단장** (언론사 15곳)
+   - ‘임금 체불’ K리그 2 파주 프런티어 황보관 단장 사임 https://www.sportsworldi.com/newsView/20261218512030
+   - ‘선수단 임금 체불→존폐 위기’ 파주 프런티어 황보관 단장 결국 사임... https://www.sportsseoul.com/news/read/1657549?ref=naver
+   - '선수단 임금 체불' 파주 프런티어 FC 황보관 단장 결국 사임…"구단이... https://www.interfootball.co.kr/news/articleView.html?idxno=700984
+4. **정수빈** (언론사 18곳)
+   - "팬들 응원 메시지에 힘 얻었죠" 두산맨으로 남는 정수빈…둘째 출산 앞... https://www.mydaily.co.kr/page/view/2026121817012355132
+   - 두산, '프랜차이즈 스타' 정수빈과 4년 더 동행...최대 44억 원에 계약 https://www.ytn.co.kr/_ln/0107_202612181628253188
+   - 정수빈, 두 번째 FA 도 두산과 함께...4년 최대 44억 원에 잔류 https://www.ppss.kr/news/articleView.html?idxno=327466
+5. **주민규 재계약** (언론사 9곳)
+   - K리그 1 대전하나시티즌, 베테랑 공격수 주민규와 재계약 https://www.seoul.co.kr/news/sport/soccer/2026/12/18/20261218500267?wlog_tag3=naver
+   - 대전하나, ‘캡틴’ 주민규와 재계약…2027시즌 정상 도전 각오 “내가... https://sports.donga.com/sports/article/all/20261218/135225900/1
+   - 대전하나시티즌, 주장 주민규와 재계약… 공격 핵심 지킨다 http://www.chungnamilbo.co.kr/news/articleView.html?idxno=927748
+6. **우승** (언론사 16곳)
+   - [프로축구] '우승 도전' 대전, 베테랑 주민규·이창근과 재계약 https://www.newspim.com/news/view/20261218001042
+   - [오피셜]올랜도 최고의 '공식발표', 손흥민 우승 도전 가로막을 대형 변... https://www.sportschosun.com/football/2026-12-18/202612180100107920008270
+   - 닻 올린 모레노호…"주장 손흥민과 아시안컵 우승 조준" https://www.kmib.co.kr/article/20261218500356
 
 ## 최근 24시간 스포츠 소식
-- '정식 감독' 모레노 "급진적 세대교체 없다 [뉴시스Pic] (newsis.com) https://www.newsis.com/view/NISX20261218_0003915392
-- 2027 프로야구, 역대 가장 빠른 3월20일 개막 (joongang.co.kr) https://www.joongang.co.kr/article/25488856
-- [오피셜] '우승 꿈 향해 한 발짝' 대전, 이창근과 전격 재계약…"내게 특... (goal.com) https://www.goal.com/kr/뉴스/a/blt413c36e02454bbc9
-- K리그 1 광주 김경민, '11월 이달의 세이브' 수상 (newsis.com) https://www.newsis.com/view/NISX20261218_0003915295
-- 10년 만에 우승한 신지은, 한국 선수 최초로 LPGA 선수 이사 합류 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03463686645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 고려대학교 강용태 교수팀, 실내 이산화탄소 제거하는 재사용 필터 개발... (lecturernews.com) https://www.lecturernews.com/news/articleView.html?idxno=215638
-- 현대건설, 도시정비 수주 사상 첫 15조원 돌파...11월 관심도↑ (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612181346258789d0a8833aad_23
-- 일본서 새 도전 나선 이다현 "한국서 하던 배구 안 통해…다시 배우는 ... (newsis.com) https://www.newsis.com/view/NISX20261218_0003915254
-- 손흥민도 예외 없다... 모레노, 나이 아닌 경기 력으로 승부 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295502&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-- '49세 맞아?' 티에리 앙리 근육질 몸매 미쳤다! 은퇴 12년 '상상초월 수... (xportsnews.com) https://www.xportsnews.com/article/2230111
-- 타율 0.214인데 A등급이라니... '67억 최지훈→44억 정수빈' 31세 FA 배정... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/18/2026121815022164926
-- 3년 전 클린스만 악몽 지운다… 전격 ‘국내 상주’ 선언한 모레노 감독 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184464
-- LG트윈스, '홍창기 보상선수' 내야수 박민 지명…투수 대신 야수 택했다 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=307682
-- [공식발표] '2년 연속 K리그1 준우승' 대전, '36세 캡틴' 주민규와 동행... (osen.co.kr) http://www.osen.co.kr/article/G1112925022
-- 일본 축구 초대박! 이강인 과 몸값 똑같은 선수 등장했다…'24세 日 수문... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025790
-- 토트넘서도, 아틀레티코서도 함께 한다…"이강인은 손흥민 처럼 훌륭한... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102474
-- [영상] 모레노 감독 정식 취임…“캡틴은 손흥민, 압도하는 원팀으로 우... (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742737&ref=A
-- 대한탁구협회, 몽골 국가 대표팀 초청 5년 연속 합동훈련 실시 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=889740
-- [오피셜] 최고 164㎞ 뿌리는 마타, 메디컬 통과했다! 삼성 입단 확정→최... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/18/2026121815564527818
-- 눈물로 떠났던 구자욱, 5월 11일 대구 돌아온다… FA 이적생들의 '친정 더... (isplus.com) https://isplus.com/article/view/isp202612180059
-- “36살이든 17살이든 상관없다” 모레노가 밝힌 대표팀 선발 기준···“... (mk.co.kr) https://www.mk.co.kr/article/12237820
-- '한혜진♥' 기성용, 11살 딸 축구선수 못시켜 미련 '철철'…"내가 볼때 ... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025787
-- '선수단 임금 체불' 파주 프런티어 FC 황보관 단장 결국 사임…"구단이... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700984
-- [공식발표] '중거리 원더골' 서울 안데르손, K리그 11월 이달의 골 선정... (osen.co.kr) http://www.osen.co.kr/article/G1112925020
-- [오피셜]LG, 홍창기 보상선수로 '또 다른 구본혁' 뽑았다…박민, 보상선... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1741870
-- 제80회 종합탁구선수권 23일 개막…오준성· 신유빈 -임종훈 2연패 도전 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16304102
-- '눈야구+16홈런 파워' 외국인 타자로 1루 채운 NC, 이제 남은 약점은 중... (spochoo.com) http://www.spochoo.com/news/articleView.html?idxno=133124
-- [인터뷰]춘천은 어떻게 한국 '빙상의 원류'가 됐나?① (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4125574
-- LG, 홍창기 보상선수로 내야수 박민 지명… “안정적인 수비 강점” (sportsworldi.com) https://www.sportsworldi.com/newsView/20261218511453
-- 두 번의 준우승, 이제는 '준'을 뗄 시간…대전의 겨울은 우승을 향한다 (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1741864
+- KIA와 삼성, '대투수' 양현종과 '대타자' 최형우를 어찌 할 것인가?...각... (maniareport.com) https://www.maniareport.com/view.php?ud=20261218165414824691b55a0d56_19
+- 국가와 사회에 대한 한결같은 봉사정신 '귀감'이 되다 (jejunews.com) http://www.jejunews.com/news/articleView.html?idxno=2229532
+- 프로야구 LG, 홍창기 이적 보상으로 박민과 10억4000만원 확보 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=572196
+- 진도의 두 스타, '골때녀'서 뭉쳤다…최진철 감독 ·마이진 주장 출격 (polinews.co.kr) https://www.polinews.co.kr/news/articleView.html?idxno=751176
+- 파주FC 예산 전액 삭감 현실로...구단 존립 '불투명' (ytn.co.kr) https://www.ytn.co.kr/_ln/0107_202612181706243885
+- "K-무티뉴" 벤투가 맞았다! '韓 축구 엔진' 황인범, 50일 만에 선발→10... (osen.co.kr) http://www.osen.co.kr/article/G1112925028
+- "주장은 손흥민" 정식 감독 된 모레노, 급진적 세대교체 없다 (mt.co.kr) https://www.mt.co.kr/sports/2026/12/18/2026121815573037722
+- [인터뷰] 축구화 벗는 지동원 “부상에 막힌 순간들 아쉬워…이젠 지도... (ilyo.co.kr) https://ilyo.co.kr/?ac=article_view&entry_id=514154
+- K리그 1 대전하나시티즌, 베테랑 공격수 주민규와 재계약 (seoul.co.kr) https://www.seoul.co.kr/news/sport/soccer/2026/12/18/20261218500267?wlog_tag3=naver
+- 일본에 한 방 제대로 먹였다! 김정수호, 후반 교체 카드 대적중…한일전... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1741974
+- 아이유 댓글 2만 3천 개·아이브 1분에 3599건…'2026 베리즈 소통 어워... (xportsnews.com) https://www.xportsnews.com/article/2230137
+- "팬들 응원 메시지에 힘 얻었죠" 두산맨으로 남는 정수빈…둘째 출산 앞... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121817012355132
+- VCT 퍼시픽 스테이지 코리아 오픈, 참가 신청 열렸다 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785960
+- 이것이 '한국 대표팀 중원 사령관 클래스' 선발 출전한 황인범, 2도움 작... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025780
+- 大韓民國 손흥민 , 이 정도면 EPL 불멸의 기록!…아무도 못 깬다, 케인과... (xportsnews.com) https://www.xportsnews.com/article/2230133
+- 국내 선수 몸값 낮추고 유망주 키운다는 KOVO… 여자배구 연봉 삭감 진통 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121815440000275?did=NA
+- 탁구 종합선수권 23일 개막… 신유빈 , 단식 불참-혼합복식 2연패 도전 (swtvnews.com) https://swtvnews.com/news/newsview.php?ncode=1065599338121302
+- "LA 다저스 적지 않은 손해 봤다" 日 특급 투수 요미우리행에 'MLB 슈퍼팀... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553796613
+- 서울 안데르손, 11월 K리그 '이달의 골' 수상…팬 투표 65% 득표 (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102476
+- [ e스포츠 Pick] '서든어택 챔피언십' 나이트·블랙 19일 결승…'발로란트... (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=213364
+- ‘페이커’ 이상혁, 하이원 e스포츠 대상…트로피에 입맞춤 (sportsseoul.com) https://www.sportsseoul.com/news/read/1657554?ref=naver
+- '73승 2패' 안세영 이 고작 역대 12위라니…승률 옆 숫자에 주목했더니 '... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025801
+- K리그1 승격부터 2년 연속 준우승까지 함께했다... 대전, '빛 창근' 이창... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/18/2026121816261731923
+- 韓 대표 팀 정식 감독된 모레노 “주장은 계속 손흥민” (donga.com) https://www.donga.com/news/Sports/article/all/20261218/135225935/1
+- 페덱 떠난 삼성, 160㎞ 강속구 투수 마타 영입…외국인 구성 완료 (newsis.com) https://www.newsis.com/view/NISX20261218_0003915376
+- 대한탁구협회, 몽골 국가대표 초청 합동훈련…한국·몽골 탁구 교류 6년... (ftimes.kr) https://www.ftimes.kr/news/articleView.html?idxno=41758
+- 손흥민의 위엄이 이 정도다…MLS컵 결승 앞둔 밴쿠버 감독 "손흥민은 혼... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=700983
+- 프로농구 오늘(18일) 경기 일정…중계→순위? (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16304113
+- "대한민국 7번에게 많이 배우겠습니다" 중국 초신성 유럽 진출 눈앞…조... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102475
+- [프로축구] '우승 도전' 대전, 베테랑 주민규·이창근과 재계약 (newspim.com) https://www.newspim.com/news/view/20261218001042

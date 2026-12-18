@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T16:10:55.153719+09:00",
+ "updated": "2026-12-18T17:10:57.665052+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 44,
+   "count": 43,
    "angles": [
     "부작용",
     "먹는 법",
@@ -12,6 +12,12 @@
     "효능"
    ],
    "items": [
+    {
+     "title": "당뇨병 치료부터 혈당 관리 까지, 제주서 무료 강연",
+     "link": "https://www.newsjeju.net/news/articleView.html?idxno=430030",
+     "t": "2026-12-18T16:50:00+09:00",
+     "by": "newsjeju.net"
+    },
     {
      "title": "“담백한 맛에 안심했다가 혈당 급상승”… 혜은이 즐겨 먹는 빵, 베이...",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801633.html",
@@ -35,25 +41,25 @@
      "link": "http://aftertherain.kr/sub/contents/view.php?seq=98606",
      "t": "2026-12-18T12:40:00+09:00",
      "by": "aftertherain.kr"
-    },
-    {
-     "title": "식후 혈당 만 신경 썼는데… 밥 먹고 어지러운 증상, ‘식후 혈압’ 때문",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121800990.html",
-     "t": "2026-12-18T10:45:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 28,
+   "count": 27,
    "angles": [
     "에 좋은",
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "독감 유행도 일기예보처럼 예측한다…수학·머신러닝으로 확산 시기 분...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632596",
+     "t": "2026-12-18T16:50:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "독감 치료제 타미플루, ‘이런 환자’에겐 효과 없었다…사망률 오히려...",
      "link": "https://kormedi.com/?p=2927009",
@@ -77,12 +83,6 @@
      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200425",
      "t": "2026-12-18T13:02:00+09:00",
      "by": "ggilbo.com"
-    },
-    {
-     "title": "독감 환자 8주 만에 꺾였지만…사망 신고는 작년의 3배",
-     "link": "https://www.abcn.kr/news/articleView.html?idxno=95784",
-     "t": "2026-12-18T11:32:00+09:00",
-     "by": "abcn.kr"
     }
    ]
   },
@@ -130,7 +130,7 @@
   {
    "name": "우유",
    "kind": "식품·제철",
-   "count": 24,
+   "count": 22,
    "angles": [
     "먹는 법",
     "효능"
@@ -171,12 +171,29 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 18,
+   "count": 20,
    "angles": [
-    "부작용",
-    "먹는 법"
+    "부작용"
    ],
    "items": [
+    {
+     "title": "고혈압·당뇨 관리 센터 20곳 신설 추진···경주·포항은 2028년 전환",
+     "link": "https://dgmbc.com/NewsArticle/878992",
+     "t": "2026-12-18T17:10:00+09:00",
+     "by": "dgmbc.com"
+    },
+    {
+     "title": "고혈압이 망막 손상시키는 원인 밝혀졌다…'엔도텔린-2'가 핵심",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632487",
+     "t": "2026-12-18T17:02:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "고혈압·당뇨병 통합관리센터 20곳 추가",
+     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215483",
+     "t": "2026-12-18T16:46:00+09:00",
+     "by": "100ssd.co.kr"
+    },
     {
      "title": "고혈압, 심장·뇌·신장에 타격…찬바람 불 때 특히 주의",
      "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34325",
@@ -188,31 +205,55 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71575",
      "t": "2026-12-18T06:00:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 16,
+   "angles": [
+    "부작용",
+    "에 좋은",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "고혈압·당뇨 관리 센터 20곳 신설 추진···경주·포항은 2028년 전환",
+     "link": "https://dgmbc.com/NewsArticle/878992",
+     "t": "2026-12-18T17:10:00+09:00",
+     "by": "dgmbc.com"
     },
     {
-     "title": "고혈압·당뇨병 진단 경험자의 치료율 각각 93.6%, 93.4%",
-     "link": "https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=69345",
-     "t": "2026-12-17T14:00:00+09:00",
-     "by": "akomnews.com"
+     "title": "연속 혈당 측정기를 이용한 실생활에서의 활용법 / 제주대학교병원 당뇨...",
+     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98606",
+     "t": "2026-12-18T12:40:00+09:00",
+     "by": "aftertherain.kr"
     },
     {
-     "title": "대동맥판막 수술 시 대동맥 교체 여부, 고혈압 등 기저 질환 도 중요",
-     "link": "http://www.whosaeng.com/176289",
-     "t": "2026-12-17T11:58:00+09:00",
-     "by": "whosaeng.com"
+     "title": "당뇨병의 기본개념과 최신 트렌드 / 제주의대 내분비내과 고관표 (당뇨...",
+     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98603",
+     "t": "2026-12-18T12:38:00+09:00",
+     "by": "aftertherain.kr"
     },
     {
-     "title": "약물치료에도 조절되지 않는 고혈압, 어떻게 관리할까",
-     "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200617",
-     "t": "2026-12-17T11:44:00+09:00",
-     "by": "doctorsnews.co.kr"
+     "title": "당뇨 악화 3개월 전 예측하는 AI…의료·바이오 융합인재 성과 한자리에",
+     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979060",
+     "t": "2026-12-18T07:10:00+09:00",
+     "by": "medicalworldnews.co.kr"
+    },
+    {
+     "title": "호두 먹으면 장 속이 바뀐다?…당뇨 위험도 낮추는 견과류",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR202612180012502bT",
+     "t": "2026-12-18T05:01:00+09:00",
+     "by": "yonhapnewstv.co.kr"
     }
    ]
   },
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 18,
+   "count": 16,
    "angles": [
     "부작용",
     "에 좋은",
@@ -249,48 +290,6 @@
      "link": "https://kormedi.com/?p=2925676",
      "t": "2026-12-17T16:01:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 15,
-   "angles": [
-    "부작용",
-    "에 좋은",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "연속 혈당 측정기를 이용한 실생활에서의 활용법 / 제주대학교병원 당뇨...",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98606",
-     "t": "2026-12-18T12:40:00+09:00",
-     "by": "aftertherain.kr"
-    },
-    {
-     "title": "당뇨병의 기본개념과 최신 트렌드 / 제주의대 내분비내과 고관표 (당뇨...",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98603",
-     "t": "2026-12-18T12:38:00+09:00",
-     "by": "aftertherain.kr"
-    },
-    {
-     "title": "당뇨 악화 3개월 전 예측하는 AI…의료·바이오 융합인재 성과 한자리에",
-     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979060",
-     "t": "2026-12-18T07:10:00+09:00",
-     "by": "medicalworldnews.co.kr"
-    },
-    {
-     "title": "호두 먹으면 장 속이 바뀐다?…당뇨 위험도 낮추는 견과류",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR202612180012502bT",
-     "t": "2026-12-18T05:01:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "와 이 선수가 진짜 두산으로? 당뇨 극복하고 메이저리거까지 '인간 승리...",
-     "link": "https://www.sportschosun.com/baseball/2026-12-17/202612180100106090008158",
-     "t": "2026-12-18T00:06:00+09:00",
-     "by": "sportschosun.com"
     }
    ]
   },
@@ -338,7 +337,7 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 13,
+   "count": 12,
    "angles": [
     "에 좋은"
    ],
@@ -378,11 +377,17 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 12,
+   "count": 11,
    "angles": [
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "코로나19 완치 후에도 수년간 혈관에 남는 스파이크 단백질…롱코비드...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632593",
+     "t": "2026-12-18T16:52:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "단백질 가득하고 혈관 건강에 좋다… 고기 대신 먹으면 좋은 '이 반찬'",
      "link": "https://www.wikitree.co.kr/articles/1184276",
@@ -406,53 +411,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632220",
      "t": "2026-12-17T15:52:00+09:00",
      "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "체중 관리 중 우유 한 잔...칼슘·단백질 섭취 량 늘어 해외 연구 결과 주...",
-     "link": "https://www.etnews.com/20261217000420",
-     "t": "2026-12-17T15:50:00+09:00",
-     "by": "etnews.com"
-    }
-   ]
-  },
-  {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "“12월 내리는 비, 한국인 말살 시작”…유독 안 낫는 감기의 정체는?",
-     "link": "https://weekly.khan.co.kr/article/202612172316011",
-     "t": "2026-12-17T23:16:00+09:00",
-     "by": "weekly.khan.co.kr"
-    },
-    {
-     "title": "머리가 멍하고 지끈지끈… 감기 몸살인 줄 알았더니 아니다?",
-     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34303",
-     "t": "2026-12-17T14:36:00+09:00",
-     "by": "jhealthmedia.joins.com"
-    },
-    {
-     "title": "평소 ‘포옹’을 자주 하는 사람, 감기에 안 걸린다?",
-     "link": "https://www.wkorea.com/2026/12/17/%ed%8f%89%ec%86%8c-%ed%8f%ac%ec%98%b9%ec%9d%84-%ec%9e%90%ec%a3%bc-%ed%95%98%eb%8a%94-%ec%82%ac%eb%9e%8c-%ea%b0%90%ea%b8%b0%ec%97%90-%ec%95%88-%ea%b1%b8%eb%a6%b0%eb%8b%a4/?utm_source=naver&utm_medium=partnership",
-     "t": "2026-12-17T10:02:00+09:00",
-     "by": "wkorea.com"
-    },
-    {
-     "title": "비타민 C, 감기 예방은 어렵고 앓는 기간만 ‘소폭 단축’… 증상 시작 ...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601358.html",
-     "t": "2026-12-16T16:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "김기찬, 대륙까지 뚫었다...베이징 약국서 ' 감기 2026' 라이브",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62274",
-     "t": "2026-12-16T15:48:00+09:00",
-     "by": "starnewsk.com"
     }
    ]
   },
@@ -502,7 +460,7 @@
   {
    "name": "콜레스테롤",
    "kind": "질환·증상",
-   "count": 9,
+   "count": 8,
    "angles": [
     "먹는 법",
     "부작용"
@@ -537,6 +495,46 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632225",
      "t": "2026-12-17T15:02:00+09:00",
      "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "“12월 내리는 비, 한국인 말살 시작”…유독 안 낫는 감기의 정체는?",
+     "link": "https://weekly.khan.co.kr/article/202612172316011",
+     "t": "2026-12-17T23:16:00+09:00",
+     "by": "weekly.khan.co.kr"
+    },
+    {
+     "title": "머리가 멍하고 지끈지끈… 감기 몸살인 줄 알았더니 아니다?",
+     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34303",
+     "t": "2026-12-17T14:36:00+09:00",
+     "by": "jhealthmedia.joins.com"
+    },
+    {
+     "title": "평소 ‘포옹’을 자주 하는 사람, 감기에 안 걸린다?",
+     "link": "https://www.wkorea.com/2026/12/17/%ed%8f%89%ec%86%8c-%ed%8f%ac%ec%98%b9%ec%9d%84-%ec%9e%90%ec%a3%bc-%ed%95%98%eb%8a%94-%ec%82%ac%eb%9e%8c-%ea%b0%90%ea%b8%b0%ec%97%90-%ec%95%88-%ea%b1%b8%eb%a6%b0%eb%8b%a4/?utm_source=naver&utm_medium=partnership",
+     "t": "2026-12-17T10:02:00+09:00",
+     "by": "wkorea.com"
+    },
+    {
+     "title": "비타민 C, 감기 예방은 어렵고 앓는 기간만 ‘소폭 단축’… 증상 시작 ...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601358.html",
+     "t": "2026-12-16T16:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "김기찬, 대륙까지 뚫었다...베이징 약국서 ' 감기 2026' 라이브",
+     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62274",
+     "t": "2026-12-16T15:48:00+09:00",
+     "by": "starnewsk.com"
     }
    ]
   },
@@ -582,9 +580,50 @@
    ]
   },
   {
-   "name": "염증",
+   "name": "코로나",
    "kind": "질환·증상",
    "count": 7,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "코로나19 완치 후에도 수년간 혈관에 남는 스파이크 단백질…롱코비드...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632593",
+     "t": "2026-12-18T16:52:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "이달희 의원, 코로나19 예방 접종 피해보상위원 정원 2배 확대 법안 발의",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891262",
+     "t": "2026-12-18T15:40:00+09:00",
+     "by": "getnews.co.kr"
+    },
+    {
+     "title": "野이달희, 코로나19 예방 접종 피해보상 특별법 개정안 발의",
+     "link": "https://www.safetynews.co.kr/news/articleView.html?idxno=252208",
+     "t": "2026-12-18T11:30:00+09:00",
+     "by": "safetynews.co.kr"
+    },
+    {
+     "title": "한국화이자·HK이노엔, 먹는 코로나 치료제 '팍스로비드' 국내 공동 판매...",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=243775",
+     "t": "2026-12-17T11:30:00+09:00",
+     "by": "rapportian.com"
+    },
+    {
+     "title": "화이자, 먹는 코로나19 치료제 HK이노엔과 공동판매",
+     "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81788",
+     "t": "2026-12-17T11:16:00+09:00",
+     "by": "hitnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 6,
    "angles": [],
    "items": [
     {
@@ -615,88 +654,6 @@
      "title": "부모가 겪은 트라우마, 자녀의 염증 수치까지 높일 수 있다",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632087",
      "t": "2026-12-17T08:52:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "유방암",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "유방암 치료 후 근육 비율 줄면 재발·사망 위험 높아",
-     "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045498",
-     "t": "2026-12-16T12:36:00+09:00",
-     "by": "docdocdoc.co.kr"
-    },
-    {
-     "title": "유방암이 뼈로 전이되면…'엑스지바'로 골격계 합병증 예방",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424287",
-     "t": "2026-12-16T11:50:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "유방암 치료 후 재발 피하기 위해 체중보다 중요한 것은",
-     "link": "https://www.hankookilbo.com/news/article/A2026121608040005448?did=NA",
-     "t": "2026-12-16T11:31:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "유방암 치료 후 달라진 체성분…재발·사망 위험의 단서",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424202",
-     "t": "2026-12-15T18:14:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "유방암 치료 후 근육 빠지면 재발·사망 위험 최대 1.7배…“체중보다 ...",
-     "link": "https://www.etnews.com/20261215000379",
-     "t": "2026-12-15T16:31:00+09:00",
-     "by": "etnews.com"
-    }
-   ]
-  },
-  {
-   "name": "코로나",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "이달희 의원, 코로나19 예방 접종 피해보상위원 정원 2배 확대 법안 발의",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891262",
-     "t": "2026-12-18T15:40:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "野이달희, 코로나19 예방 접종 피해보상 특별법 개정안 발의",
-     "link": "https://www.safetynews.co.kr/news/articleView.html?idxno=252208",
-     "t": "2026-12-18T11:30:00+09:00",
-     "by": "safetynews.co.kr"
-    },
-    {
-     "title": "한국화이자·HK이노엔, 먹는 코로나 치료제 '팍스로비드' 국내 공동 판매...",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=243775",
-     "t": "2026-12-17T11:30:00+09:00",
-     "by": "rapportian.com"
-    },
-    {
-     "title": "화이자, 먹는 코로나19 치료제 HK이노엔과 공동판매",
-     "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81788",
-     "t": "2026-12-17T11:16:00+09:00",
-     "by": "hitnews.co.kr"
-    },
-    {
-     "title": "우울증·불면증 유전적 소인 높을수록 코로나19 때 보고한 증상 더 많아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632012",
-     "t": "2026-12-16T17:30:00+09:00",
      "by": "mdtoday.co.kr"
     }
    ]
@@ -821,75 +778,36 @@
    ]
   },
   {
-   "name": "커피",
+   "name": "고구마",
    "kind": "식품·제철",
-   "count": 5,
+   "count": 4,
    "angles": [
-    "부작용",
-    "먹는 법"
+    "효능"
    ],
    "items": [
     {
-     "title": "하루 커피 2~3잔 마시면 심방세동 발생 위험 11% 낮아",
-     "link": "https://www.segye.com/newsView/20261218501693?OutUrl=naver",
-     "t": "2026-12-18T06:44:00+09:00",
-     "by": "segye.com"
+     "title": "장에도 좋고 눈에도 좋은 , 겨울 간식 고구마 / 겨울 고구마가 유독 달고...",
+     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37210",
+     "t": "2026-12-18T17:02:00+09:00",
+     "by": "topclass.chosun.com"
     },
     {
-     "title": "커피 하루 2~3잔 마시는 사람…심방세동 발생 위험 11% 낮았다",
-     "link": "https://sports.khan.co.kr/article/202612171018003?pt=nv",
-     "t": "2026-12-17T10:19:00+09:00",
-     "by": "sports.khan.co.kr"
-    },
-    {
-     "title": "건강 챙기는 2030, 커피 대신 차…한겨울에도 아이스티 인기",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467601",
-     "t": "2026-12-17T09:58:00+09:00",
-     "by": "goodnews1.com"
-    },
-    {
-     "title": "하루 커피 2~3잔 마시면 심방세동 위험 11% 낮아",
-     "link": "http://www.whosaeng.com/176271",
-     "t": "2026-12-17T09:26:00+09:00",
-     "by": "whosaeng.com"
-    },
-    {
-     "title": "남양유업, 커피 이어 찐빵·수프까지…단백질 음료 활용 범위 넓혀",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216456",
-     "t": "2026-12-15T16:42:00+09:00",
-     "by": "thefirstmedia.net"
-    }
-   ]
-  },
-  {
-   "name": "면역력",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "배앓이·피부트러블 잦다면⋯‘이 식품’으로 면역력 높여야",
-     "link": "https://kormedi.com/?p=2926507",
-     "t": "2026-12-18T08:02:00+09:00",
+     "title": "“고구마에 ‘이 음식’ 자주 먹었는데”⋯ 혈당 치솟고 위에 부담이라고...",
+     "link": "https://kormedi.com/?p=2925338",
+     "t": "2026-12-17T11:03:00+09:00",
      "by": "kormedi.com"
     },
     {
-     "title": "면역력 저하 시 번질 수 있는 편평사마귀, 조기 진단 중요 [김철윤 원장...",
-     "link": "https://www.hinews.co.kr/view.php?ud=2026121611430785549284fa285d_48",
-     "t": "2026-12-17T10:02:00+09:00",
-     "by": "hinews.co.kr"
+     "title": "\"고구마, 삶아 먹을까 구워 먹을까?\"…혈당 차이와 고구마 효능 5가지",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71428",
+     "t": "2026-12-16T19:00:00+09:00",
+     "by": "hidoc.co.kr"
     },
     {
-     "title": "일반 건강 검진 데이터로 'NK세포 면역력' 예측…차움·차의과학대, AI 모...",
-     "link": "https://www.sportschosun.com/life/2026-12-15/202612150100090550007011",
-     "t": "2026-12-15T18:06:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "면역력 지키는 열쇠, 장에 있다",
-     "link": "https://www.mk.co.kr/article/12234729",
-     "t": "2026-12-15T16:13:00+09:00",
-     "by": "mk.co.kr"
+     "title": "“호떡 고구마 먹고 싶은데 혈당 걱정?”…함께 먹기 좋은 ‘이 음식 ’",
+     "link": "https://kormedi.com/?p=2925781",
+     "t": "2026-12-16T16:09:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },
@@ -963,6 +881,41 @@
    ]
   },
   {
+   "name": "유방암",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "유방암 치료 후 근육 비율 줄면 재발·사망 위험 높아",
+     "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045498",
+     "t": "2026-12-16T12:36:00+09:00",
+     "by": "docdocdoc.co.kr"
+    },
+    {
+     "title": "유방암이 뼈로 전이되면…'엑스지바'로 골격계 합병증 예방",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424287",
+     "t": "2026-12-16T11:50:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "유방암 치료 후 재발 피하기 위해 체중보다 중요한 것은",
+     "link": "https://www.hankookilbo.com/news/article/A2026121608040005448?did=NA",
+     "t": "2026-12-16T11:31:00+09:00",
+     "by": "hankookilbo.com"
+    },
+    {
+     "title": "유방암 치료 후 달라진 체성분…재발·사망 위험의 단서",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424202",
+     "t": "2026-12-15T18:14:00+09:00",
+     "by": "medipana.com"
+    }
+   ]
+  },
+  {
    "name": "유산균",
    "kind": "영양제",
    "count": 4,
@@ -995,30 +948,37 @@
    ]
   },
   {
-   "name": "고구마",
+   "name": "커피",
    "kind": "식품·제철",
-   "count": 3,
+   "count": 4,
    "angles": [
-    "효능"
+    "부작용",
+    "먹는 법"
    ],
    "items": [
     {
-     "title": "“고구마에 ‘이 음식’ 자주 먹었는데”⋯ 혈당 치솟고 위에 부담이라고...",
-     "link": "https://kormedi.com/?p=2925338",
-     "t": "2026-12-17T11:03:00+09:00",
-     "by": "kormedi.com"
+     "title": "하루 커피 2~3잔 마시면 심방세동 발생 위험 11% 낮아",
+     "link": "https://www.segye.com/newsView/20261218501693?OutUrl=naver",
+     "t": "2026-12-18T06:44:00+09:00",
+     "by": "segye.com"
     },
     {
-     "title": "\"고구마, 삶아 먹을까 구워 먹을까?\"…혈당 차이와 고구마 효능 5가지",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71428",
-     "t": "2026-12-16T19:00:00+09:00",
-     "by": "hidoc.co.kr"
+     "title": "커피 하루 2~3잔 마시는 사람…심방세동 발생 위험 11% 낮았다",
+     "link": "https://sports.khan.co.kr/article/202612171018003?pt=nv",
+     "t": "2026-12-17T10:19:00+09:00",
+     "by": "sports.khan.co.kr"
     },
     {
-     "title": "“호떡 고구마 먹고 싶은데 혈당 걱정?”…함께 먹기 좋은 ‘이 음식 ’",
-     "link": "https://kormedi.com/?p=2925781",
-     "t": "2026-12-16T16:09:00+09:00",
-     "by": "kormedi.com"
+     "title": "건강 챙기는 2030, 커피 대신 차…한겨울에도 아이스티 인기",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467601",
+     "t": "2026-12-17T09:58:00+09:00",
+     "by": "goodnews1.com"
+    },
+    {
+     "title": "하루 커피 2~3잔 마시면 심방세동 위험 11% 낮아",
+     "link": "http://www.whosaeng.com/176271",
+     "t": "2026-12-17T09:26:00+09:00",
+     "by": "whosaeng.com"
     }
    ]
   },
@@ -1075,6 +1035,32 @@
      "link": "https://www.mediapen.com/news/view/1144961",
      "t": "2026-12-15T18:02:00+09:00",
      "by": "mediapen.com"
+    }
+   ]
+  },
+  {
+   "name": "면역력",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "배앓이·피부트러블 잦다면⋯‘이 식품’으로 면역력 높여야",
+     "link": "https://kormedi.com/?p=2926507",
+     "t": "2026-12-18T08:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "면역력 저하 시 번질 수 있는 편평사마귀, 조기 진단 중요 [김철윤 원장...",
+     "link": "https://www.hinews.co.kr/view.php?ud=2026121611430785549284fa285d_48",
+     "t": "2026-12-17T10:02:00+09:00",
+     "by": "hinews.co.kr"
+    },
+    {
+     "title": "일반 건강 검진 데이터로 'NK세포 면역력' 예측…차움·차의과학대, AI 모...",
+     "link": "https://www.sportschosun.com/life/2026-12-15/202612150100090550007011",
+     "t": "2026-12-15T18:06:00+09:00",
+     "by": "sportschosun.com"
     }
    ]
   },

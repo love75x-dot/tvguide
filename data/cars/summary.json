@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-18T16:10:55.153719+09:00",
+ "updated": "2026-12-18T17:10:57.665052+09:00",
  "hot": [
   {
    "name": "싼타페",
-   "count": 51,
+   "count": 43,
    "prev": 2,
    "rise": 54,
    "moto": false,
@@ -22,8 +22,8 @@
   },
   {
    "name": "셀토스",
-   "count": 13,
-   "prev": 3,
+   "count": 11,
+   "prev": 5,
    "rise": 9,
    "moto": false,
    "why": [
@@ -31,50 +31,22 @@
    ]
   },
   {
-   "name": "A6",
-   "count": 6,
-   "prev": 0,
-   "rise": 5,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "EX30",
-   "count": 3,
-   "prev": 2,
-   "rise": 3,
-   "moto": false,
-   "why": [
-    "판매 1위"
-   ]
-  },
-  {
-   "name": "아반떼",
-   "count": 3,
-   "prev": 0,
-   "rise": -3,
-   "moto": false,
-   "why": [
-    "중고차 시세"
-   ]
-  },
-  {
-   "name": "할리데이비슨",
-   "count": 3,
-   "prev": 0,
-   "rise": -8,
-   "moto": true,
-   "why": []
-  },
-  {
    "name": "G80",
-   "count": 3,
+   "count": 4,
    "prev": 0,
    "rise": 24,
    "moto": false,
    "why": [
     "출시"
    ]
+  },
+  {
+   "name": "A6",
+   "count": 4,
+   "prev": 2,
+   "rise": 5,
+   "moto": false,
+   "why": []
   },
   {
    "name": "모델 Y",
@@ -85,10 +57,36 @@
    "why": []
   },
   {
-   "name": "넥쏘",
+   "name": "EX30",
    "count": 2,
-   "prev": 7,
-   "rise": -41,
+   "prev": 3,
+   "rise": 3,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
+  },
+  {
+   "name": "아반떼",
+   "count": 2,
+   "prev": 0,
+   "rise": -3,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "할리데이비슨",
+   "count": 2,
+   "prev": 0,
+   "rise": -8,
+   "moto": true,
+   "why": []
+  },
+  {
+   "name": "EV4",
+   "count": 1,
+   "prev": 1,
+   "rise": -5,
    "moto": false,
    "why": []
   }
@@ -103,19 +101,19 @@
    "moto": false
   },
   {
-   "name": "G80",
-   "status": "out",
-   "date": "2026-12-17",
-   "title": "제네시스, 첫 하이브리드 세단 ‘G80’ 출시 …한 번 주유 1029㎞ 주행",
-   "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160293621704233",
-   "moto": false
-  },
-  {
    "name": "셀토스",
    "status": "out",
    "date": "2026-12-17",
    "title": "기아 디 올 뉴 셀토스, '2027 인도 올해의 차'… 출시 후 12만5천대 판매",
    "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637129",
+   "moto": false
+  },
+  {
+   "name": "G80",
+   "status": "out",
+   "date": "2026-12-18",
+   "title": "카빌리지, 제네시스 G80 하이브리드 출시 기념 특판 기획전 진행",
+   "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57676",
    "moto": false
   }
  ]

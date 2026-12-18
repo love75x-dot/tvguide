@@ -1,81 +1,80 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-18 11:08 (한국 시간)
+갱신: 2026-12-18 12:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 21곳)
-   - GTX-C 동탄역 연장하자면서…화성시는 아직 '검토 중' https://www.asiatoday.co.kr/kn/view.php?key=20261218010007649
-   - 뉴욕 지하철 서 짓밟힌 아메리칸드림… 맘다니 늑장 대응에 분노 확산 https://www.nocutnews.co.kr/news/6623946?utm_source=naver&utm_medium=article&utm_campaign=20261218110901
-   - 인천시, 검단 남북축 도로 망 확충…322억원 투입 https://www.m-i.kr/news/articleView.html?idxno=2032790
-2. **부동산 호재** (언론사 25곳)
-   - 대미투자 1호에 76억달러 추가 송금 확정 … 착공 전 사업비 45% 투입 https://www.fnnews.com/news/202612181107380461
-   - 현대차그룹, 새만금 AI 데이터센터 10조원 투자 확정 …내년 3월 착공 https://www.pointe.co.kr/news/articleView.html?idxno=89521
-   - 정비사업 ‘큰 장’에 현대건설 도시정비 수주 사상 첫 15조 돌파 https://www.chosun.com/economy/real_estate/2026/12/18/RMQRTD5PA5GCPCXPKMFSOJSSBQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-3. **정책브리핑** (언론사 21곳)
+1. **도로·교통·철도 호재** (언론사 26곳)
+   - 북남고속 철도 착공 1년이상 빨라지나..베트남 건설부 "2027년 말 착공해... https://www.fnnews.com/news/202612181055389525
+   - 화순군, '제3차 고속도로 건설계획 3개 노선 반영'... 광역 교통 거점 도... https://www.newsworker.co.kr/news/articleView.html?idxno=520513
+   - 인천시, 드림로·원당대로 직결…검단 도로 망 확충 http://www.newstown.co.kr/news/articleView.html?idxno=726104
+2. **부동산 호재** (언론사 20곳)
+   - 북남고속철도 착공 1년이상 빨라지나..베트남 건설부 "2027년 말 착공 해... https://www.fnnews.com/news/202612181055389525
+   - "CCTV 원본으로 AI 학습"… 재개발 총회도 '온라인 투표' 길 열려 https://www.newsis.com/view/NISX20261218_0003914595
+   - 내달 25일부터 재개발 ㆍ재건축 이주비 대출 한도 늘린다 https://www.housingherald.co.kr/news/articleView.html?idxno=63805
+3. **정책브리핑** (언론사 6곳)
+   - 인공지능 학습을 통해 지자체의 재난·안전 역량을 높이고, 도시정비사업 등 주민총회에 온라인으로 참여한다. https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794437&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=
+   - 공정거래위원장, 주한미국상공회의소(AMCHAM) 특별 간담회 개최 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794435&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=
    - 국경을 넘어 정책이 만나고 기업이 연결된다… ｢한-페루 스타트업 정책교류회｣ 개최 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794393&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=
-   - 대구·제주 지역 AI 인프라 본격 가동, 지역 중소기업 AI 전환 지원 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794391&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=
-   - 한-페루, 스타트업 협력 양자면담 개최 스타트업 생태계 활성화를 위해 맞손 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794385&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 21곳)
-   - 직원 월급 석 달째 밀렸는데… 홈플러스, 임원 퇴직금부터 챙기나 https://biz.chosun.com/distribution/channel/2026/12/18/LMXDGUHCOVER5AU4W7PEBOFWMM/?utm_source=naver&utm_medium=original&utm_campaign=biz
-   - 울산 남구, 착한가격업소에 공공요금 ·온누리상품권 지원 https://www.newsis.com/view/NISX20261218_0003914709
-   - [AI 카드뉴스] 올해 안 챙기면 못 받는13월의 월급 https://www.newspim.com/news/view/20261218000511
-5. **현대건설** (언론사 29곳)
-   - 현대건설, 도시정비 연간 수주액 15조 원 달성.. 역대 최고 기록 '자체 ... http://www.popcornnews.net/news/articleView.html?idxno=144721
-   - 정비사업 ‘큰 장’에 현대건설 도시정비 수주 사상 첫 15조 돌파 https://www.chosun.com/economy/real_estate/2026/12/18/RMQRTD5PA5GCPCXPKMFSOJSSBQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - 현대건설, 건설업계 최초 도시정비 수주 15조원 돌파 https://www.thepowernews.co.kr/view.php?ud=202612181104095827de3f0aa1be_7
-6. **하나은행 현대차** (언론사 16곳)
-   - 하나은행, 현대차·기아·무보와 해외 동반진출 협력업체 금융지원 https://www.news1.kr/finance/general-finance/6391384
-   - 하나은행·현대차·기아·무역보험공사, 해외 동반진출 협력사 금융지원... https://www.onews.tv/news/articleView.html?idxno=294274
-   - 하나은행, 현대차·기아와 해외 진출 협력사에 4000억 금융지원 https://www.newsis.com/view/NISX20261218_0003914721
-7. **코스피** (언론사 28곳)
-   - 코스피 장중 강보합 5,100대…코스닥 1% 안팎 상승 https://www.yna.co.kr/view/AKR20261218073900008?input=1195m
-   - '금요일마다 급락' 징크스 벗어날까… 코스피 상승전환 https://www.hankyung.com/article/2026121884536
-   - [개장 시황] '삼전닉스' 반등에 코스피 5,200선 회복 시도…외국인 매도... https://www.businesskorea.co.kr/news/articleView.html?idxno=284116
-8. **금리** (언론사 24곳)
-   - 두 달 새 뒤집힌 주담대 금리 …내년 초 갈아타기 늘까 http://www.newsprime.co.kr/news/article.html?no=759814
-   - 국채선물 약세 출발…뉴욕증시 호조發 미 국채 금리 급등 https://news.einfomax.co.kr/news/articleView.html?idxno=4450307
-   - NH농협은행, 예·적금 금리 인상…은행권 수신 경쟁 치열 https://view.asiae.co.kr/article/2026121811041327080
-9. **엘리프 진주** (언론사 11곳)
-   - 계룡그룹 KR산업, '엘리프 진주' 견본주택 개관…총 588가구 공급 https://www.newspim.com/news/view/20261218000288
-   - '국민평형' 신규 아파트 '엘리프 진주' 18일 견본주택 오픈 https://www.getnews.co.kr/news/articleView.html?idxno=891211
-   - '엘리프 진주', 세대당 1.65대 주차공간 확보… 판문지구 마지막 자리 1... https://edu.donga.com/news/articleView.html?idxno=114509
-10. **해외** (언론사 20곳)
-   - 금융권, 해외 동반진출 협력업체 금융지원 확대·'우리 아트콘' 시상식... https://www.wsobi.com/news/articleView.html?idxno=400633
-   - 신한은행, '쏠편한 환전' 이용 고객에 해외 데이터 쿠폰 제공 https://www.job-post.co.kr/news/articleView.html?idxno=246299
-   - 하나은행, 현대차·기아·무보와 해외 동반진출 협력업체 금융지원 https://www.news1.kr/finance/general-finance/6391384
+4. **월급·생활 속 경제** (언론사 23곳)
+   - 내년 장애아동 가정 돌봄시간 1320시간 확대, 돌봄인력 가산 수당 도 신설 https://www.ablenews.co.kr/news/articleView.html?idxno=235392
+   - '간병 급여 화' 일부를 위할 것인가, 모두를 위할 것인가 https://www.doctorsnews.co.kr/news/articleView.html?idxno=200649
+   - 연말정산 기본한도 결정하는 변수는?…12월 확인할 세 가지 https://www.cbci.co.kr/news/articleView.html?idxno=637327
+5. **현대건설 도시정비** (언론사 17곳)
+   - 현대건설, 도시정비 수주 사상 첫 15조 돌파 … 8년 연속 1위 기염 https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850154.html
+   - 압구정·목동 대형 사업 확보한 현대건설…도시정비 수주 15조 돌파 https://www.financialpost.co.kr/news/articleView.html?idxno=307625
+   - 현대건설, 도시정비 수주 15조 넘어… 건설업계 역대 최대 기록 https://www.cnbizm.com/news/articleView.html?idxno=325287
+6. **수주** (언론사 28곳)
+   - 현대건설, 도시정비 수주 사상 첫 15조 돌파 … 8년 연속 1위 기염 https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850154.html
+   - DL이앤씨, 부천 중동역서측 사업 수주…도시정비 실적 5조원 눈앞 https://www.koreaittimes.com/news/articleView.html?idxno=160298
+   - 압구정·목동 대형 사업 확보한 현대건설…도시정비 수주 15조 돌파 https://www.financialpost.co.kr/news/articleView.html?idxno=307625
+7. **하나은행 현대차** (언론사 10곳)
+   - 하나은행, 현대차·기아 협력사 해외진출에 4000억 금융지원 https://www.g-enews.com/view.php?ud=202612180948183476cd0bfacc1c_1
+   - 하나은행, 현대차·기아와 4000억원 규모 금융지원…자동차 협력사 해외... https://www.koreaittimes.com/news/articleView.html?idxno=160293
+   - 하나은행, 현대차·기아 해외 협력사 4000억원 규모 금융지원 https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850138.html
+8. **기준금리 인상** (언론사 10곳)
+   - 일본은행, 기준금리 1.50%로 인상…31년 만에 최고 https://www.newspim.com/news/view/20261218000683
+   - 일본은행, 기준금리 1.5%로 인상…올해 세 번째 금리 인상 https://www.newsis.com/view/NISX20261218_0003914851
+   - [속보] 일본은행, 기준금리 1.5%로 인상…31년 만에 최고 http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5237065
+9. **물가** (언론사 18곳)
+   - 물가 에 마라탕·챗GPT 구독료도 반영된다…데이터처, 지수 개편 https://www.newsis.com/view/NISX20261217_0003913452
+   - 마라탕·챗GPT 구독료 넣고 유치원 납입금 뺐다… 물가 조사 5년 만에 개... https://www.edaily.co.kr/News/Read?newsId=02833926645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 챗GPT·마라탕 넣고 고사리 뺀다…소비자 물가 지수 5년 만에 개편 https://www.ajunews.com/view/20261217162127937
+10. **코스피** (언론사 16곳)
+   - [오전시황] 코스피 0.31% 상승…외국인 11거래일째 순매도 https://www.junggi.co.kr/news/articleView.html?idxno=38960
+   - 코스피 5,200선 회복과 현대차 새만금 투자 10조원 확대까지 이시각 주요... https://news.einfomax.co.kr/news/articleView.html?idxno=4450321
+   - 코스피 , 장중 5,200 회복...상승 폭은 오르락내리락 https://www.ytn.co.kr/_ln/0102_202612181147452283
 
 ## 신청 마감 임박
 - [위클리오늘] 횡성군, 햇빛소득마을 최우수로 1억 확보 (마감 2026-12-31) http://www.weeklytoday.com/news/articleView.html?idxno=806052
 - 삼척시, 내년 농정시책 지원사업에 245억 원 투입···21일부터 접수 (마감 2027-01-29) http://www.enewstoday.co.kr/news/articleView.html?idxno=2505764
 - 삼척시, 농축산 분야 245억 원 지원 (마감 2027-01-29) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741914&ref=A
-- 서울시교육청, 교육급여 바우처 미 신청 가정 현장 접수 운영 (마감 2027-02-28) https://www.jeonmae.co.kr/news/articleView.html?idxno=1323913
 
 ## 최근 24시간 소식
-- "강남은 더 떨어지고 강북마저 주춤" 서울 아파트 값 낙폭 두 배 (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=759816
-- 한은 세종 이전론...수천억 비용에 실익은 물음표 (00news.co.kr) http://www.00news.co.kr/news/articleView.html?idxno=108949
-- 대만 중앙은행, 기준금리 2.125%로 전격 인상…"AI 반도체 호황에 올해 ... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=852774
-- 두 달 새 뒤집힌 주담대 금리 …내년 초 갈아타기 늘까 (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=759814
-- 경주시, 관광객 6,000만 명 시대 정조준…미래차·원자력 산업 육성 본격... (breaknews.com) http://www.breaknews.com/1261560
-- 남양주시, 내년 예산 2조5868억원 확정…올해보다 2410억원 늘어 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155683
-- 쇼핑·의료·교육·자연 완성 생활권, 판문지구 마지막 자리 …'엘리프... (mediafine.co.kr) https://www.mediafine.co.kr/news/articleView.html?idxno=97102
-- 출생아 14.2% 증가한 양주시...출산축하금 지원 대상 첫째부터 확대 (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=662756
-- 수많은 특혜 받는 국회의원 세비 삭감해야[여론마당] (munhwa.com) https://www.munhwa.com/article/11639689?ref=naver
-- [제약·바이오 브리핑]종근당·메디톡스·GC녹십자웰빙·동아ST (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=121697
-- 해킹 범죄 최대 20년 징역 등 처벌 강화…"AI 공격에 AI로 대응" (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121809115220964
-- 건설사 한 곳 부실 나면 다른 사업장까지…PF '연쇄 충격' 우려 (newspim.com) https://www.newspim.com/news/view/20261218000570
-- 이른바 ‘중국의 과소소비’라는 해묵은 문제 (newscham.net) https://newscham.net/130324/
-- 금융권, 해외 동반진출 협력업체 금융지원 확대·'우리 아트콘' 시상식... (wsobi.com) https://www.wsobi.com/news/articleView.html?idxno=400633
-- 국채선물 약세 출발…뉴욕증시 호조發 미 국채 금리 급등 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450307
-- [금융권 이모저모]토스, 대경생활과학고등학교 학생 40명에 핀테크 직무... (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=121696
-- 與 권칠승, 한은 재차 직격 “지방 이전과 행동하는 양심이 무슨 연관” (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02683046645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- GTX-C 동탄역 연장하자면서…화성시는 아직 '검토 중' (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261218010007649
-- [기획] 포스트 APEC 경주의 대전환 낮엔 신라 밤엔 도심 내일은 미래차 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3087597
-- 뉴욕 지하철 서 짓밟힌 아메리칸드림… 맘다니 늑장 대응에 분노 확산 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6623946?utm_source=naver&utm_medium=article&utm_campaign=20261218110901
-- DL이앤씨, 도시정비 수주 5조원 육박…역대 최대 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124471
-- 직원 월급 석 달째 밀렸는데… 홈플러스, 임원 퇴직금부터 챙기나 (biz.chosun.com) https://biz.chosun.com/distribution/channel/2026/12/18/LMXDGUHCOVER5AU4W7PEBOFWMM/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- '구단 존립 위기' K리그2 파주 황보관 단장 사임 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008899292&plink=ORI&cooper=NAVER
-- 한국화이자·HK이노엔, '팍스로비드' 공동 판매·유통 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3019291
-- "약 잘 만드는 것만큼 잘 팔아야 한다"…제약산업 '투자 회수'의 역설 (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81292
-- 코스피 장중 강보합 5,100대…코스닥 1% 안팎 상승 (yna.co.kr) https://www.yna.co.kr/view/AKR20261218073900008?input=1195m
-- 단기치료법 적용하니…다제내성결핵 치료 중단율 3분의 1로 감소 (yna.co.kr) https://www.yna.co.kr/view/AKR20261218070900530?input=1195m
-- 당근, 과기부 장관 표창…플랫폼 자율규제 공로 인정받아 (sedaily.com) https://www.sedaily.com/article/20128369?ref=naver
-- 韓 음악 저작권료 징수 2년 연속 세계 11위 (goodnews1.com) https://www.goodnews1.com/news/articleView.html?idxno=467669
-- 권칠승, ‘한은 이전’ 반대 노조 연일 직격…“어이가 없다” (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10973808?ref=naver
+- 경북·경남·울산 산불 피해자 의료비 지원 확대…간병비도 포함 (ajunews.com) https://www.ajunews.com/view/20261218100857293
+- [윤영민 칼럼] 공공기관 ESG의 출발점 ‘세금 관리’ (asiatime.co.kr) https://www.asiatime.co.kr/article/20261218500121
+- [다음 주 경제일정] 1년물 3.0%·5년물 3.5% 18개월째 동결 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000353666?division=NAVER
+- 서울시교육청, 12월 21일부터 10일간 '교육급여 바우처' 미 신청 가정 대... (lecturernews.com) https://www.lecturernews.com/news/articleView.html?idxno=215582
+- 일본은행, 기준금리 1.50%로 인상…31년 만에 최고 (newspim.com) https://www.newspim.com/news/view/20261218000683
+- [속보] 비츠로넥스텍, 국제핵융합실험로와 63억원 규모 공급계약 체결 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=637432
+- "전국을 1시간 생활권"…'대한민국 한 시간 포럼' 국회서 공식 발족 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=895979
+- "확신이 없어도 보고하라" 약물감시 첫 줄은 약사다 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551707
+- 채용 한파에도 AI 개발자 몸값 상승… 美선 연봉 2억6000만원 돌파 (biz.chosun.com) https://biz.chosun.com/it-science/ict/2026/12/18/L2CVKXC22ZDXFPXSJJDJ5BCNYQ/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- 한국AI서비스학회 AI경영정보서비스분과, ‘경영정보서비스의 AI 에코시... (dhnews.co.kr) https://dhnews.co.kr/news/view/1065581995175268
+- [오피셜] 임금 체불 논란, 파주 황보관 단장 사임 “하루빨리 정상화되... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025740
+- 다제내성결핵 치료 짧아지자 '중도 포기' 줄었다 (docdocdoc.co.kr) https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045592
+- 일본은행, 기준금리 1.5%로 인상…올해 세 번째 금리 인상 (newsis.com) https://www.newsis.com/view/NISX20261218_0003914851
+- [속보] 일본은행, 기준금리 1.5%로 인상…31년 만에 최고 (mbn.mk.co.kr) http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5237065
+- 일본은행, 기준금리 1.5%로 인상…37년만에 가장 빠른 속도 (yna.co.kr) https://www.yna.co.kr/view/AKR20261218084751073?input=1195m
+- 물가 에 마라탕·챗GPT 구독료도 반영된다…데이터처, 지수 개편 (newsis.com) https://www.newsis.com/view/NISX20261217_0003913452
+- [속보] 日銀, 기준금리 1.5%로 인상 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121812043634714
+- 일본은행 기준금리 연 1.50%로 인상…31년 만에 최고치 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3786201
+- [위클리오늘] 간추린 주요 외신(12.18) (weeklytoday.com) http://www.weeklytoday.com/news/articleView.html?idxno=806089
+- 마이크론, 호실적에도 '시간외 급락'...삼성전자·SK하이닉스 '장중 약세... (choicenews.co.kr) http://www.choicenews.co.kr/news/articleView.html?idxno=174156
+- [오전시황] 코스피 0.31% 상승…외국인 11거래일째 순매도 (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=38960
+- [글로벌JOB리포트] 정년 없는 영국·미국…한국은 65세 연장 놓고 노사 ... (news2day.co.kr) https://www.news2day.co.kr/article/20261218500079
+- 압구정3구역, 최고 65층 5229가구로 재탄생한다 (viva100.com) https://www.viva100.com/article/20261218500406
+- 박이강 서울시의원, '제18회 대한민국 우수의정대상' 영예 ... "현장의 눈... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3173792
+- [공식발표] "구단 정상화 위해 물러나겠다" 황보관 파주 초대 단장, 끝내... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553796426
+- 내로남불 홍익표… ‘대관 없애자’더니 ‘대외협력 교수’ 취업 이력 (munhwa.com) https://www.munhwa.com/article/11639795?ref=naver
+- 자사주 소각이 外人 매도 부를까…삼전닉스 효과에 채권시장도 설왕설... (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450324
+- [속보]일본은행 기준금리 0.25%p 인상…연 1.5% (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000353706?division=NAVER
+- 남희석 딸, 뉴진스 춤추더니 서울대·이대 '동시 합격'..자식 농사 '대박... (starnewskorea.com) https://www.starnewskorea.com/star/2026/12/18/2026121811394716917
+- 강남구의회 복지문화위원회, 2027년도 예산안 꼼꼼히 살펴 (jeonmae.co.kr) https://www.jeonmae.co.kr/news/articleView.html?idxno=1323994

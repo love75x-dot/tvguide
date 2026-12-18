@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:08:43.152907+09:00",
+ "updated": "2026-12-18T12:08:39.056443+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -47,13 +47,25 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 28,
+   "count": 29,
    "angles": [
     "에 좋은",
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "독감 환자 8주 만에 꺾였지만…사망 신고는 작년의 3배",
+     "link": "https://www.abcn.kr/news/articleView.html?idxno=95784",
+     "t": "2026-12-18T11:32:00+09:00",
+     "by": "abcn.kr"
+    },
+    {
+     "title": "크리스마스 앞두고 독감 급증…남가주 양성률 22.5%, 백신 효과는 2주 뒤...",
+     "link": "https://www.radiokorea.com/news/article.php?uid=512987",
+     "t": "2026-12-18T11:20:00+09:00",
+     "by": "radiokorea.com"
+    },
     {
      "title": "[사사건건] 독감 ‘입원 환자’ 급증",
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741629&ref=A",
@@ -71,18 +83,6 @@
      "link": "https://www.tjb.co.kr/news05/bodo/view/id/107378",
      "t": "2026-12-17T16:04:00+09:00",
      "by": "tjb.co.kr"
-    },
-    {
-     "title": "'타미플루' 중환자실 독감 환자에 효과 없어…오히려 사망 위험 증가 우...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632212",
-     "t": "2026-12-17T10:50:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "충주시, 독감 입원환자 7년 만에 최다…전 시민 무료접종 당부",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784248",
-     "t": "2026-12-17T08:58:00+09:00",
-     "by": "gukjenews.com"
     }
    ]
   },
@@ -131,12 +131,18 @@
   {
    "name": "수면",
    "kind": "운동·생활",
-   "count": 23,
+   "count": 24,
    "angles": [
     "효능",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "갤럭시 워치 ‘수면 무호흡 감지’ 병원과 94% 일치",
+     "link": "https://www.munhwa.com/article/11639756?ref=naver",
+     "t": "2026-12-18T11:54:00+09:00",
+     "by": "munhwa.com"
+    },
     {
      "title": "삼성전자, 갤럭시 워치 '수면 무호흡 감지 기능' 병원 표준검사 일치율...",
      "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108948",
@@ -160,19 +166,54 @@
      "link": "http://www.4th.kr/news/articleView.html?idxno=2124456",
      "t": "2026-12-18T09:56:00+09:00",
      "by": "4th.kr"
+    }
+   ]
+  },
+  {
+   "name": "우유",
+   "kind": "식품·제철",
+   "count": 20,
+   "angles": [
+    "먹는 법",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "토론토대 연구 팀 \"일반 우유 매일 섭취 해도 체중·콜레스테롤 유의한 증...",
+     "link": "https://www.hankyung.com/article/202612188405O",
+     "t": "2026-12-18T11:54:00+09:00",
+     "by": "hankyung.com"
     },
     {
-     "title": "삼성전자, 갤럭시 워치 수면 무호흡 감지 병원 표준검사 94% 일치",
-     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=276704",
-     "t": "2026-12-18T09:50:00+09:00",
-     "by": "asiaa.co.kr"
+     "title": "다이어트 중 우유 마셔도 될까?… 과체중·비만 성인 74명 연구 결과 는",
+     "link": "https://view.asiae.co.kr/article/2026121811041324466",
+     "t": "2026-12-18T11:10:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "'우유·유제품 섭취 늘렸더니' 콜레스테롤 유의한 증가 없이 영양 소 섭...",
+     "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32823",
+     "t": "2026-12-18T11:00:00+09:00",
+     "by": "thebilliards.kr"
+    },
+    {
+     "title": "살찔까 봐 우유 피했다면… 12주간 우유·유제품 섭취 연구 결과 는",
+     "link": "https://www.segye.com/newsView/20261217515460?OutUrl=naver",
+     "t": "2026-12-17T16:29:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "체중 관리와 영양 섭취 에 눈길… “건강한 다이어트로 우유 한 잔”",
+     "link": "https://isplus.com/article/view/isp202612170105",
+     "t": "2026-12-17T15:56:00+09:00",
+     "by": "isplus.com"
     }
    ]
   },
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 20,
+   "count": 19,
    "angles": [
     "부작용",
     "에 좋은",
@@ -209,88 +250,6 @@
      "link": "https://kormedi.com/?p=2925676",
      "t": "2026-12-17T16:01:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "우유",
-   "kind": "식품·제철",
-   "count": 19,
-   "angles": [
-    "먹는 법",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "다이어트 중 우유 마셔도 될까?… 과체중·비만 성인 74명 연구 결과 는",
-     "link": "https://view.asiae.co.kr/article/2026121811041324466",
-     "t": "2026-12-18T11:10:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "'우유·유제품 섭취 늘렸더니' 콜레스테롤 유의한 증가 없이 영양 소 섭...",
-     "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32823",
-     "t": "2026-12-18T11:00:00+09:00",
-     "by": "thebilliards.kr"
-    },
-    {
-     "title": "살찔까 봐 우유 피했다면… 12주간 우유·유제품 섭취 연구 결과 는",
-     "link": "https://www.segye.com/newsView/20261217515460?OutUrl=naver",
-     "t": "2026-12-17T16:29:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "체중 관리와 영양 섭취 에 눈길… “건강한 다이어트로 우유 한 잔”",
-     "link": "https://isplus.com/article/view/isp202612170105",
-     "t": "2026-12-17T15:56:00+09:00",
-     "by": "isplus.com"
-    },
-    {
-     "title": "체중 관리 중 우유 한 잔...칼슘·단백질 섭취 량 늘어 해외 연구 결과 주...",
-     "link": "https://www.etnews.com/20261217000420",
-     "t": "2026-12-17T15:50:00+09:00",
-     "by": "etnews.com"
-    }
-   ]
-  },
-  {
-   "name": "유방암",
-   "kind": "질환·증상",
-   "count": 15,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "유방암 치료 후 근육 비율 줄면 재발·사망 위험 높아",
-     "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045498",
-     "t": "2026-12-16T12:36:00+09:00",
-     "by": "docdocdoc.co.kr"
-    },
-    {
-     "title": "유방암이 뼈로 전이되면…'엑스지바'로 골격계 합병증 예방",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424287",
-     "t": "2026-12-16T11:50:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "유방암 치료 후 재발 피하기 위해 체중보다 중요한 것은",
-     "link": "https://www.hankookilbo.com/news/article/A2026121608040005448?did=NA",
-     "t": "2026-12-16T11:31:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "유방암 치료 후 달라진 체성분…재발·사망 위험의 단서",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424202",
-     "t": "2026-12-15T18:14:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "유방암 치료 후 근육 빠지면 재발·사망 위험 최대 1.7배…“체중보다 ...",
-     "link": "https://www.etnews.com/20261215000379",
-     "t": "2026-12-15T16:31:00+09:00",
-     "by": "etnews.com"
     }
    ]
   },
@@ -377,6 +336,46 @@
    ]
   },
   {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 13,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "뇌출혈 혈압 얼마까지 낮출까⋯美 새 지침 30~60분 안에 130~140",
+     "link": "https://kormedi.com/?p=2927239",
+     "t": "2026-12-18T11:28:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "식후 혈당 만 신경 썼는데… 밥 먹고 어지러운 증상, ‘식후 혈압’ 때문",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121800990.html",
+     "t": "2026-12-18T10:45:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "국내 의료 인프라 집중된 수도권... 혈압· 혈당 인지율은 비수도권보다...",
+     "link": "https://www.kmaeil.com/news/articleView.html?idxno=662702",
+     "t": "2026-12-18T09:56:00+09:00",
+     "by": "kmaeil.com"
+    },
+    {
+     "title": "미국뇌졸중협회 \"뇌내출혈, 신속히 진단하고 혈압 치료까지 한 흐름으로...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632382",
+     "t": "2026-12-18T08:14:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "“겨울에 더 달콤한 ‘이 채소’”⋯국물 당기는 겨울, 혈압 관리에 좋...",
+     "link": "https://kormedi.com/?p=2926060",
+     "t": "2026-12-17T16:06:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "감기",
    "kind": "질환·증상",
    "count": 12,
@@ -458,42 +457,43 @@
    ]
   },
   {
-   "name": "혈압",
+   "name": "유방암",
    "kind": "질환·증상",
-   "count": 12,
+   "count": 10,
    "angles": [
+    "부작용",
     "에 좋은"
    ],
    "items": [
     {
-     "title": "식후 혈당 만 신경 썼는데… 밥 먹고 어지러운 증상, ‘식후 혈압’ 때문",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121800990.html",
-     "t": "2026-12-18T10:45:00+09:00",
-     "by": "health.chosun.com"
+     "title": "유방암 치료 후 근육 비율 줄면 재발·사망 위험 높아",
+     "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045498",
+     "t": "2026-12-16T12:36:00+09:00",
+     "by": "docdocdoc.co.kr"
     },
     {
-     "title": "국내 의료 인프라 집중된 수도권... 혈압· 혈당 인지율은 비수도권보다...",
-     "link": "https://www.kmaeil.com/news/articleView.html?idxno=662702",
-     "t": "2026-12-18T09:56:00+09:00",
-     "by": "kmaeil.com"
+     "title": "유방암이 뼈로 전이되면…'엑스지바'로 골격계 합병증 예방",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424287",
+     "t": "2026-12-16T11:50:00+09:00",
+     "by": "medipana.com"
     },
     {
-     "title": "미국뇌졸중협회 \"뇌내출혈, 신속히 진단하고 혈압 치료까지 한 흐름으로...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632382",
-     "t": "2026-12-18T08:14:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "유방암 치료 후 재발 피하기 위해 체중보다 중요한 것은",
+     "link": "https://www.hankookilbo.com/news/article/A2026121608040005448?did=NA",
+     "t": "2026-12-16T11:31:00+09:00",
+     "by": "hankookilbo.com"
     },
     {
-     "title": "“겨울에 더 달콤한 ‘이 채소’”⋯국물 당기는 겨울, 혈압 관리에 좋...",
-     "link": "https://kormedi.com/?p=2926060",
-     "t": "2026-12-17T16:06:00+09:00",
-     "by": "kormedi.com"
+     "title": "유방암 치료 후 달라진 체성분…재발·사망 위험의 단서",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424202",
+     "t": "2026-12-15T18:14:00+09:00",
+     "by": "medipana.com"
     },
     {
-     "title": "약물로 조절 힘든 '난치성 고 혈압 ' 97만명 추정...관리 대책은",
-     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81295",
-     "t": "2026-12-17T14:58:00+09:00",
-     "by": "mkhealth.co.kr"
+     "title": "유방암 치료 후 근육 빠지면 재발·사망 위험 최대 1.7배…“체중보다 ...",
+     "link": "https://www.etnews.com/20261215000379",
+     "t": "2026-12-15T16:31:00+09:00",
+     "by": "etnews.com"
     }
    ]
   },
@@ -541,54 +541,20 @@
    ]
   },
   {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "염증 관련 단백질 조각, 아밀로이드 베타 독성 키워…녹차 성분이 일부...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632420",
-     "t": "2026-12-18T08:38:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "서원대 제약공학과.코스로닉, 노화성 염증 제어 천연물 공동연구 SCI급 ...",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118487",
-     "t": "2026-12-17T18:06:00+09:00",
-     "by": "ccdn.co.kr"
-    },
-    {
-     "title": "서원대, 노화 염증 잡는 천연물 연구 국제학술지 게재",
-     "link": "http://www.inews24.com/view/2038473",
-     "t": "2026-12-17T14:13:00+09:00",
-     "by": "inews24.com"
-    },
-    {
-     "title": "서원대, 노화 염증 조절 천연물 연구 논문 게재…NLRP3 표적 분석",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784884",
-     "t": "2026-12-17T11:02:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "부모가 겪은 트라우마, 자녀의 염증 수치까지 높일 수 있다",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632087",
-     "t": "2026-12-17T08:52:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "콜레스테롤",
    "kind": "질환·증상",
-   "count": 8,
+   "count": 9,
    "angles": [
     "먹는 법",
     "부작용"
    ],
    "items": [
+    {
+     "title": "토론토대 연구 팀 \"일반 우유 매일 섭취 해도 체중·콜레스테롤 유의한 증...",
+     "link": "https://www.hankyung.com/article/202612188405O",
+     "t": "2026-12-18T11:54:00+09:00",
+     "by": "hankyung.com"
+    },
     {
      "title": "'우유·유제품 섭취 늘렸더니' 콜레스테롤 유의한 증가 없이 영양 소 섭...",
      "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32823",
@@ -612,52 +578,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632225",
      "t": "2026-12-17T15:02:00+09:00",
      "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "운동 후 사우나, 나쁜 콜레스테롤 더 줄인다… '이 경우'엔 금물",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71332",
-     "t": "2026-12-16T20:00:00+09:00",
-     "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "허리디스크",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "\"하지근력 저하 허리디스크, 초음파 유도 약침 효과 \"",
-     "link": "https://dailymedi.com/news/news_view.php?wr_id=943702",
-     "t": "2026-12-17T10:28:00+09:00",
-     "by": "dailymedi.com"
-    },
-    {
-     "title": "허리디스크 대부분 비수술로 호전…신경차단술 후엔 재활 운동 이어가야",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=243766",
-     "t": "2026-12-17T10:20:00+09:00",
-     "by": "rapportian.com"
-    },
-    {
-     "title": "자생한방병원, 초음파 유도 약침 활용한 허리디스크 치료 사례 국제학술...",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216537",
-     "t": "2026-12-15T17:48:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "[건강 칼럼] 허리디스크, 허리 통증보다 다리 저림이 심하다면?",
-     "link": "https://idsn.co.kr/news/view/1065585236391168",
-     "t": "2026-12-15T16:08:00+09:00",
-     "by": "idsn.co.kr"
-    },
-    {
-     "title": "자생한방병원, 족하수 동반 허리디스크 약침 치료 증례 발표",
-     "link": "https://www.kpinews.kr/newsView/1065592151140015",
-     "t": "2026-12-15T15:05:00+09:00",
-     "by": "kpinews.kr"
     }
    ]
   },
@@ -699,6 +619,84 @@
      "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724733",
      "t": "2026-12-16T12:58:00+09:00",
      "by": "newsfreezone.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [],
+   "items": [
+    {
+     "title": "염증 관련 단백질 조각, 아밀로이드 베타 독성 키워…녹차 성분이 일부...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632420",
+     "t": "2026-12-18T08:38:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "서원대 제약공학과.코스로닉, 노화성 염증 제어 천연물 공동연구 SCI급 ...",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118487",
+     "t": "2026-12-17T18:06:00+09:00",
+     "by": "ccdn.co.kr"
+    },
+    {
+     "title": "서원대, 노화 염증 잡는 천연물 연구 국제학술지 게재",
+     "link": "http://www.inews24.com/view/2038473",
+     "t": "2026-12-17T14:13:00+09:00",
+     "by": "inews24.com"
+    },
+    {
+     "title": "서원대, 노화 염증 조절 천연물 연구 논문 게재…NLRP3 표적 분석",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784884",
+     "t": "2026-12-17T11:02:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "부모가 겪은 트라우마, 자녀의 염증 수치까지 높일 수 있다",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632087",
+     "t": "2026-12-17T08:52:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "허리디스크",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "\"하지근력 저하 허리디스크, 초음파 유도 약침 효과 \"",
+     "link": "https://dailymedi.com/news/news_view.php?wr_id=943702",
+     "t": "2026-12-17T10:28:00+09:00",
+     "by": "dailymedi.com"
+    },
+    {
+     "title": "허리디스크 대부분 비수술로 호전…신경차단술 후엔 재활 운동 이어가야",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=243766",
+     "t": "2026-12-17T10:20:00+09:00",
+     "by": "rapportian.com"
+    },
+    {
+     "title": "자생한방병원, 초음파 유도 약침 활용한 허리디스크 치료 사례 국제학술...",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216537",
+     "t": "2026-12-15T17:48:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "[건강 칼럼] 허리디스크, 허리 통증보다 다리 저림이 심하다면?",
+     "link": "https://idsn.co.kr/news/view/1065585236391168",
+     "t": "2026-12-15T16:08:00+09:00",
+     "by": "idsn.co.kr"
+    },
+    {
+     "title": "자생한방병원, 족하수 동반 허리디스크 약침 치료 증례 발표",
+     "link": "https://www.kpinews.kr/newsView/1065592151140015",
+     "t": "2026-12-15T15:05:00+09:00",
+     "by": "kpinews.kr"
     }
    ]
   },
@@ -863,6 +861,81 @@
    ]
   },
   {
+   "name": "코로나",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "野이달희, 코로나19 예방 접종 피해보상 특별법 개정안 발의",
+     "link": "https://www.safetynews.co.kr/news/articleView.html?idxno=252208",
+     "t": "2026-12-18T11:30:00+09:00",
+     "by": "safetynews.co.kr"
+    },
+    {
+     "title": "한국화이자·HK이노엔, 먹는 코로나 치료제 '팍스로비드' 국내 공동 판매...",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=243775",
+     "t": "2026-12-17T11:30:00+09:00",
+     "by": "rapportian.com"
+    },
+    {
+     "title": "화이자, 먹는 코로나19 치료제 HK이노엔과 공동판매",
+     "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81788",
+     "t": "2026-12-17T11:16:00+09:00",
+     "by": "hitnews.co.kr"
+    },
+    {
+     "title": "우울증·불면증 유전적 소인 높을수록 코로나19 때 보고한 증상 더 많아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632012",
+     "t": "2026-12-16T17:30:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "코로나19 백신 맞으면, 혈액암 위험 높아진다?!",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601024.html",
+     "t": "2026-12-16T10:16:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "관절염",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "연세사랑병원, 무릎 관절염 치료에 관절 기능 평가 강조",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=270436",
+     "t": "2026-12-18T12:08:00+09:00",
+     "by": "finomy.com"
+    },
+    {
+     "title": "무릎 관절염, 통증 없어도 있을 수 있어…증상과 영상검사 함께 살펴야",
+     "link": "https://www.pharmnews.com/news/articleView.html?idxno=309034",
+     "t": "2026-12-17T16:36:00+09:00",
+     "by": "pharmnews.com"
+    },
+    {
+     "title": "발 관절염 깔창 효과 크지 않다?… \"오히려 새 통증 유발할 수도\"",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71525",
+     "t": "2026-12-16T17:28:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "건선성 관절염 환자, 표적치료 받아도 10명 중 8명 치료 목표 미달",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631642",
+     "t": "2026-12-15T13:46:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "루테인",
    "kind": "영양제",
    "count": 4,
@@ -1000,36 +1073,34 @@
    ]
   },
   {
-   "name": "코로나",
-   "kind": "질환·증상",
+   "name": "유산균",
+   "kind": "영양제",
    "count": 4,
-   "angles": [
-    "부작용"
-   ],
+   "angles": [],
    "items": [
     {
-     "title": "한국화이자·HK이노엔, 먹는 코로나 치료제 '팍스로비드' 국내 공동 판매...",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=243775",
-     "t": "2026-12-17T11:30:00+09:00",
-     "by": "rapportian.com"
+     "title": "[한스푼 똑똑] hy가 만든 화장품, 유산균 기술은 어떻게 담겼나",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895922",
+     "t": "2026-12-18T11:32:00+09:00",
+     "by": "hansbiz.co.kr"
     },
     {
-     "title": "화이자, 먹는 코로나19 치료제 HK이노엔과 공동판매",
-     "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81788",
-     "t": "2026-12-17T11:16:00+09:00",
-     "by": "hitnews.co.kr"
+     "title": "제주 양배추에서 발견한 유산균의 가능성… 비케이바이오, ‘다이어트엔...",
+     "link": "https://www.gosiweek.com/article/1065604044245765",
+     "t": "2026-12-16T18:10:00+09:00",
+     "by": "gosiweek.com"
     },
     {
-     "title": "우울증·불면증 유전적 소인 높을수록 코로나19 때 보고한 증상 더 많아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632012",
-     "t": "2026-12-16T17:30:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "건강 프로 끝나자마자 홈쇼핑서 '유산균·콜라겐' 판매…7월 한 달간 10...",
+     "link": "http://www.foodnews.co.kr/news/articleView.html?idxno=121453",
+     "t": "2026-12-16T16:44:00+09:00",
+     "by": "foodnews.co.kr"
     },
     {
-     "title": "코로나19 백신 맞으면, 혈액암 위험 높아진다?!",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601024.html",
-     "t": "2026-12-16T10:16:00+09:00",
-     "by": "health.chosun.com"
+     "title": "50년 유산균 기술 축적 … 먹고 바르는 스킨케어",
+     "link": "https://www.mk.co.kr/article/12235680",
+     "t": "2026-12-16T16:09:00+09:00",
+     "by": "mk.co.kr"
     }
    ]
   },
@@ -1086,62 +1157,6 @@
      "link": "https://kormedi.com/?p=2925781",
      "t": "2026-12-16T16:09:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "관절염",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "무릎 관절염, 통증 없어도 있을 수 있어…증상과 영상검사 함께 살펴야",
-     "link": "https://www.pharmnews.com/news/articleView.html?idxno=309034",
-     "t": "2026-12-17T16:36:00+09:00",
-     "by": "pharmnews.com"
-    },
-    {
-     "title": "발 관절염 깔창 효과 크지 않다?… \"오히려 새 통증 유발할 수도\"",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71525",
-     "t": "2026-12-16T17:28:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "건선성 관절염 환자, 표적치료 받아도 10명 중 8명 치료 목표 미달",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631642",
-     "t": "2026-12-15T13:46:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "위암",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "\"살찐 것도 서러운데\" 뱃살 많으면 위암 위험 높다?",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71580",
-     "t": "2026-12-18T11:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "비만, 가장 흔한 위암 유형과도 연관…허리둘레 10㎝ 늘면 위암 위험 8%...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632113",
-     "t": "2026-12-17T09:20:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "[명의가 사는 법]위암 로봇 수술의 대가 연세대 세브란스병원 위장관외...",
-     "link": "https://www.ikunkang.com/news/articleView.html?idxno=51885",
-     "t": "2026-12-17T08:16:00+09:00",
-     "by": "ikunkang.com"
     }
    ]
   }

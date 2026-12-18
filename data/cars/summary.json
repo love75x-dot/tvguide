@@ -1,13 +1,14 @@
 {
- "updated": "2026-12-18T10:10:45.266637+09:00",
+ "updated": "2026-12-18T11:08:43.152907+09:00",
  "hot": [
   {
    "name": "싼타페",
-   "count": 63,
+   "count": 71,
    "prev": 2,
    "rise": 54,
    "moto": false,
    "why": [
+    "가격 공개",
     "출시"
    ]
   },
@@ -64,6 +65,14 @@
    "why": []
   },
   {
+   "name": "할리데이비슨",
+   "count": 2,
+   "prev": 0,
+   "rise": -8,
+   "moto": true,
+   "why": []
+  },
+  {
    "name": "아반떼",
    "count": 2,
    "prev": 0,
@@ -78,14 +87,6 @@
    "count": 2,
    "prev": 0,
    "rise": -11,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "GV80",
-   "count": 2,
-   "prev": 0,
-   "rise": -1,
    "moto": false,
    "why": []
   }

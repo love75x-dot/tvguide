@@ -1,7 +1,6 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-18 10:10 (한국 시간)
+갱신: 2026-12-18 11:08 (한국 시간)
 ## 지금 뜨는 요리
-- **낙지칼국수** (생생정보)
 - **아귀찜** (편스토랑)
 - **콩나물** (편스토랑)
 
@@ -17,4 +16,3 @@
 - 전인화, 남편 유동근 사로잡은 집밥 레시피 공개…시어머니 비법까지 (queen.co.kr) http://www.queen.co.kr/news/articleView.html?idxno=468054
 - 전인화, ♥유동근 사로잡은 집밥 공개 "외식 안 해…시어머니 레시피 받... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025402
 - 편스토랑 전인화, 시어머니 레시피 공개 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16302023
-- ' 생생정보 ' 화성 가볼 만한 곳, 딸기농장·낙지칼국수·전곡항 요트 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=571318

@@ -1,15 +1,27 @@
 {
- "updated": "2026-12-18T10:10:45.266637+09:00",
+ "updated": "2026-12-18T11:08:43.152907+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 271,
+   "count": 260,
    "angles": [
     "추천",
     "주의"
    ],
    "items": [
+    {
+     "title": "익산 낭산농협, 사랑의 김장 나눔",
+     "link": "https://www.nongmin.com/article/20261218500023",
+     "t": "2026-12-18T11:08:00+09:00",
+     "by": "nongmin.com"
+    },
+    {
+     "title": "인천 부평로타리클럽, 손과손 예림원에 김장 김치 30박스 후원…올해 두...",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=357902",
+     "t": "2026-12-18T10:55:00+09:00",
+     "by": "greened.kr"
+    },
     {
      "title": "KLPGA, 대한적십자사와 ‘동계 봉사활동’ 성료…케이크· 김장 김치로 온...",
      "link": "https://www.kmib.co.kr/article/20261218500109",
@@ -27,31 +39,31 @@
      "link": "https://www.thepowernews.co.kr/view.php?ud=202612180841136057c923548bdf_7",
      "t": "2026-12-18T10:08:00+09:00",
      "by": "thepowernews.co.kr"
-    },
-    {
-     "title": "한국생활개선 동부지부회, 김치 소비촉진·사랑의 김장 나눔 행사 개최",
-     "link": "https://www.newsjeju.net/news/articleView.html?idxno=430001",
-     "t": "2026-12-18T09:58:00+09:00",
-     "by": "newsjeju.net"
-    },
-    {
-     "title": "BS길종합병원, '사랑의 김장 김치 나누기' 행사 개최… 지역사회 상생 실...",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=243823",
-     "t": "2026-12-18T09:48:00+09:00",
-     "by": "rapportian.com"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 117,
+   "count": 116,
    "angles": [
     "절약",
     "주의",
     "추천"
    ],
    "items": [
+    {
+     "title": "롯데하이마트, 겨울철 난방 가전부터 주거 설비까지 행사 확대",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612181107511339204ead0791_12",
+     "t": "2026-12-18T11:10:00+09:00",
+     "by": "lawissue.co.kr"
+    },
+    {
+     "title": "쌍용C&E 동해공장, 삼화동 취약계층에 난방 비 1000만원 지원",
+     "link": "https://www.ajunews.com/view/20261218110316509",
+     "t": "2026-12-18T11:08:00+09:00",
+     "by": "ajunews.com"
+    },
     {
      "title": "[유통갤러리] 롯데하이마트, 난방 가전 특가 판매 外",
      "link": "https://theviewers.co.kr/View.aspx?No=4364697",
@@ -69,29 +81,23 @@
      "link": "https://www.news1.kr/industry/distribution/6391264",
      "t": "2026-12-18T09:58:00+09:00",
      "by": "news1.kr"
-    },
-    {
-     "title": "아성다이소, 폐광지역 취약계층에 난방 지원…삼척 도계서 8년째 나눔",
-     "link": "https://www.dailyt.co.kr/article/view/dlt202612180004",
-     "t": "2026-12-18T09:44:00+09:00",
-     "by": "dailyt.co.kr"
-    },
-    {
-     "title": "한파 속 이웃에 온기를…롯데장학재단, 2억5000만원 규모 난방 설비 지원",
-     "link": "https://www.newsis.com/view/NISX20261218_0003914404",
-     "t": "2026-12-18T09:37:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 31,
+   "count": 29,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "풀러튼·부에나파크·어바인 전기요금 , 내년 발전요금 내리고 저소득 가...",
+     "link": "https://www.radiokorea.com/news/article.php?uid=512984",
+     "t": "2026-12-18T11:00:00+09:00",
+     "by": "radiokorea.com"
+    },
     {
      "title": "\"한전, 정부 지갑 아냐\" 지역별 전기요금 제 표결 일단 무산",
      "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7199490",
@@ -115,19 +121,13 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784798",
      "t": "2026-12-17T21:44:00+09:00",
      "by": "gukjenews.com"
-    },
-    {
-     "title": "1월 전기요금 고시 앞두고…계산값은 7.3원인데 고지서엔 5원이 붙는 이...",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637195",
-     "t": "2026-12-17T19:38:00+09:00",
-     "by": "cbci.co.kr"
     }
    ]
   },
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 16,
+   "count": 15,
    "angles": [],
    "items": [
     {
@@ -201,6 +201,44 @@
    ]
   },
   {
+   "name": "인테리어",
+   "kind": "인테리어·가구",
+   "count": 9,
+   "angles": [],
+   "items": [
+    {
+     "title": "에이스침대 \"럭셔리 가구 '박스터’로 연말 인테리어 를\"",
+     "link": "https://www.hankyung.com/article/202612188327i",
+     "t": "2026-12-18T10:40:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "'구해줘! 홈즈' 낡은 외관 뒤 숨겨진 매력…서울 구축들 반전 인테리어",
+     "link": "http://enews.imbc.com/News/RetrieveNewsInfo/528524",
+     "t": "2026-12-18T09:12:00+09:00",
+     "by": "enews.imbc.com"
+    },
+    {
+     "title": "구해줘! 홈즈, 서울 구옥 반전 인테리어 공개",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303624",
+     "t": "2026-12-18T08:16:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
+     "title": "최신 인테리어 트렌드 를 찾아서",
+     "link": "https://www.yna.co.kr/view/PYH20261217136800013?input=1196m",
+     "t": "2026-12-17T13:31:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "홈·테이블데코페어, 연말 인테리어 소비 트렌드 로 ‘소품 활용’ 제시",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612161724151094204ead0791_12",
+     "t": "2026-12-16T17:26:00+09:00",
+     "by": "lawissue.co.kr"
+    }
+   ]
+  },
+  {
    "name": "생활용품",
    "kind": "주방·생활용품",
    "count": 8,
@@ -235,44 +273,6 @@
      "link": "http://www.e-platform.net/news/articleView.html?idxno=107972",
      "t": "2026-12-16T17:50:00+09:00",
      "by": "e-platform.net"
-    }
-   ]
-  },
-  {
-   "name": "인테리어",
-   "kind": "인테리어·가구",
-   "count": 8,
-   "angles": [],
-   "items": [
-    {
-     "title": "'구해줘! 홈즈' 낡은 외관 뒤 숨겨진 매력…서울 구축들 반전 인테리어",
-     "link": "http://enews.imbc.com/News/RetrieveNewsInfo/528524",
-     "t": "2026-12-18T09:12:00+09:00",
-     "by": "enews.imbc.com"
-    },
-    {
-     "title": "구해줘! 홈즈, 서울 구옥 반전 인테리어 공개",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303624",
-     "t": "2026-12-18T08:16:00+09:00",
-     "by": "topstarnews.net"
-    },
-    {
-     "title": "최신 인테리어 트렌드 를 찾아서",
-     "link": "https://www.yna.co.kr/view/PYH20261217136800013?input=1196m",
-     "t": "2026-12-17T13:31:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "홈·테이블데코페어, 연말 인테리어 소비 트렌드 로 ‘소품 활용’ 제시",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612161724151094204ead0791_12",
-     "t": "2026-12-16T17:26:00+09:00",
-     "by": "lawissue.co.kr"
-    },
-    {
-     "title": "고물가에 달라진 연말 인테리어 …홈·테이블데코페어, 실속형 소비에 주...",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216592",
-     "t": "2026-12-16T15:38:00+09:00",
-     "by": "thefirstmedia.net"
     }
    ]
   },
@@ -669,6 +669,62 @@
    ]
   },
   {
+   "name": "이사",
+   "kind": "정리·수납",
+   "count": 3,
+   "angles": [
+    "추천"
+   ],
+   "items": [
+    {
+     "title": "LG전자 베스트샵, 내년 2월 1일까지 ‘엘라쇼' 실시... 신혼·이사·입주...",
+     "link": "https://www.gosiweek.com/article/1065576045136930",
+     "t": "2026-12-18T10:22:00+09:00",
+     "by": "gosiweek.com"
+    },
+    {
+     "title": "[인터뷰] 남성훈 아이엠박스 대표 \"이사 않고 생활공간 넓힐 수 있는 대...",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095278",
+     "t": "2026-12-17T07:30:00+09:00",
+     "by": "shinailbo.co.kr"
+    },
+    {
+     "title": "이사 날짜 안 맞아 막막하다면…광진구 아파트 방 3개 단기임대",
+     "link": "https://realty.chosun.com/site/data/html_dir/2026/12/15/2026121502662.html",
+     "t": "2026-12-16T06:04:00+09:00",
+     "by": "realty.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "히터",
+   "kind": "계절 살림",
+   "count": 3,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "[유통소식] 롯데하이마트, 히터·중문 등 겨울 난방용품 특가 판매",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124455",
+     "t": "2026-12-18T10:58:00+09:00",
+     "by": "4th.kr"
+    },
+    {
+     "title": "[뉴스워커_롯데하이마트] 히터 12만원대·전기담요 4만원대…겨울 난방 ...",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=520393",
+     "t": "2026-12-18T06:00:00+09:00",
+     "by": "newsworker.co.kr"
+    },
+    {
+     "title": "[위키 꿀팁 ] '면장갑'을 뒤집어 끼고, 히터 먼지는 플러그를 뽑은 뒤 닦으...",
+     "link": "https://www.wikitree.co.kr/articles/1183389",
+     "t": "2026-12-15T12:44:00+09:00",
+     "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
    "name": "난방비",
    "kind": "생활비·절약",
    "count": 2,
@@ -753,26 +809,6 @@
    ]
   },
   {
-   "name": "이사",
-   "kind": "정리·수납",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "[인터뷰] 남성훈 아이엠박스 대표 \"이사 않고 생활공간 넓힐 수 있는 대...",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095278",
-     "t": "2026-12-17T07:30:00+09:00",
-     "by": "shinailbo.co.kr"
-    },
-    {
-     "title": "이사 날짜 안 맞아 막막하다면…광진구 아파트 방 3개 단기임대",
-     "link": "https://realty.chosun.com/site/data/html_dir/2026/12/15/2026121502662.html",
-     "t": "2026-12-16T06:04:00+09:00",
-     "by": "realty.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "탈취",
    "kind": "청소·세탁",
    "count": 2,
@@ -809,28 +845,6 @@
      "link": "https://www.newspim.com/news/view/20261217000835",
      "t": "2026-12-17T13:24:00+09:00",
      "by": "newspim.com"
-    }
-   ]
-  },
-  {
-   "name": "히터",
-   "kind": "계절 살림",
-   "count": 2,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "[뉴스워커_롯데하이마트] 히터 12만원대·전기담요 4만원대…겨울 난방 ...",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=520393",
-     "t": "2026-12-18T06:00:00+09:00",
-     "by": "newsworker.co.kr"
-    },
-    {
-     "title": "[위키 꿀팁 ] '면장갑'을 뒤집어 끼고, 히터 먼지는 플러그를 뽑은 뒤 닦으...",
-     "link": "https://www.wikitree.co.kr/articles/1183389",
-     "t": "2026-12-15T12:44:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },

@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-18 10:10 (한국 시간)
+갱신: 2026-12-18 11:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 79건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
-- **이강인** (축구, 기사 72건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
-- **손흥민** (축구, 기사 51건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **김연경** (배구, 기사 25건) · 많이 다룬 방향: 이적·계약, 대표팀
+- **K리그** (축구, 기사 84건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
+- **이강인** (축구, 기사 73건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
+- **손흥민** (축구, 기사 57건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **김연경** (배구, 기사 27건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **안세영** (기타 종목, 기사 24건) · 많이 다룬 방향: 경기 결과
 - **KLPGA** (골프, 기사 20건) · 많이 다룬 방향: 경기 결과
-- **축구 대표팀** (축구, 기사 18건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
-- **김민재** (축구, 기사 17건) · 많이 다룬 방향: 대표팀, 부상, 이적·계약
-- **페이커** (기타 종목, 기사 17건) · 많이 다룬 방향: 경기 결과
+- **김민재** (축구, 기사 20건) · 많이 다룬 방향: 대표팀, 부상, 이적·계약
+- **축구 대표팀** (축구, 기사 19건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
+- **페이커** (기타 종목, 기사 18건) · 많이 다룬 방향: 경기 결과
 - **V리그** (배구, 기사 16건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상
-- **이정후** (야구, 기사 14건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **이정후** (야구, 기사 15건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **황인범** (축구, 기사 15건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **KBL** (농구, 기사 14건) · 많이 다룬 방향: 대표팀, 경기 결과
 - **쇼트트랙** (기타 종목, 기사 13건) · 많이 다룬 방향: 대표팀
 - **오현규** (축구, 기사 13건) · 많이 다룬 방향: 경기 결과, 대표팀
-- **이현중** (농구, 기사 13건) · 많이 다룬 방향: 대표팀
-- **KBL** (농구, 기사 12건) · 많이 다룬 방향: 대표팀, 경기 결과
 
 ## 지금 스포츠 이슈
-1. **축구** (언론사 24곳)
+1. **축구** (언론사 23곳)
+   - 모레노 축구 대표팀 감독 취임 기자회견 https://www.news1.kr/photos/8270457
+   - "황인범 축구를 정말 잘하는 선수" 50일 만에 선발 출전→'멀티 도움' 폭... https://www.spotvnews.co.kr/news/articleView.html?idxno=1025724
    - 축구 못한다고 해서 총 맞으면 안되지! 토트넘 수비수, "나 권총 있다" ... http://www.footballist.co.kr/news/articleView.html?idxno=218055
-   - 한국 U-18 축구 대표팀 , 일본에 3-1 완승...SBS컵 첫 승 https://www.mhns.co.kr/news/articleView.html?idxno=773104
-   - 한국 U-18 축구 대표팀 , 일본 꺾고 SBS컵 첫 승 https://www.jeonmae.co.kr/news/articleView.html?idxno=1323944
-2. **대한항공 삼성화재** (언론사 10곳)
+2. **대한항공 삼성화재** (언론사 11곳)
+   - [배구] 대한항공, 삼성화재에 1라운드 패배 설욕하고 3위 도약 https://www.newscj.com/news/articleView.html?idxno=3458619
    - '케트진스키 30점 폭발' 대한항공, 삼성화재 3-1 격파로 3연승 질주·3위... https://www.maniareport.com/view.php?ud=2026121809100423496cf2d78c68_19
    - [게임노트] '케트진스키 30점 몰아친' 대한항공, 삼성화재에 3-1 승리로... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378454
-   - '케트진스키 30득점' 대한항공, 삼성화재 3-1 완파 https://www.m-i.kr/news/articleView.html?idxno=2032658
-3. **이강인** (언론사 18곳)
-   - ' 이강인 과 함께 명예 회복했다'…코파 델 레이 32강서 4골 폭격 ' 이강인 ... https://www.mydaily.co.kr/page/view/2026121711433243022
-   - "아르나우 4골 폭발 뒤에 이강인 있었다" 스페인 언론도 주목한 이강인 ... http://www.osen.co.kr/article/G1112924849
-   - 이강인 날벼락, 시메오네 떠나고 벤치행 '오피셜' 나올까...최악의 소식... https://www.sportschosun.com/football/2026-12-18/202612180100106490008178
-4. **GS칼텍스** (언론사 15곳)
+3. **GS칼텍스** (언론사 15곳)
    - GS칼텍스, SOOP 3-0 완파 1위 탈환…22일 2위 도로공사와 맞대결 https://www.jbnews.com/news/articleView.html?idxno=1518569
    - [게임노트] '연패 끊어내고 2R 선두 마무리' GS칼텍스, SOOP에 3-0 완승(2... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378452
    - 웜업존 설움 날린 ‘687일 만의 선발’… 김미연 12점 폭발, GS칼텍스 선... https://www.sportsworldi.com/newsView/20261217520765
-5. **케트진스키** (언론사 14곳)
+4. **케트진스키** (언론사 14곳)
    - '케트진스키 아포짓 복귀 편안함'·'한선수 토스 분배 빛났다'... V리그 대... https://www.maniareport.com/view.php?ud=2026121809130099886cf2d78c68_19
    - '케트진스키 30점 폭발' 대한항공, 삼성화재 3-1 격파로 3연승 질주·3위... https://www.maniareport.com/view.php?ud=2026121809100423496cf2d78c68_19
    - [게임노트] '케트진스키 30점 몰아친' 대한항공, 삼성화재에 3-1 승리로... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378454
-6. **K리그** (언론사 14곳)
-   - 2026 K리그 사진전, 26∼30일 축구회관서 개최 https://www.munhwa.com/article/11639604?ref=naver
-   - “애정은 변함 없다”… K리그 1 승격 수원FC, 3년 차 공격수 정승배와 재... https://www.sportsworldi.com/newsView/20261218502876
-   - K리그 팀끼리 만났다, 서울·강원 ACL2 16강 격돌... 승자는 中·싱가포르... https://www.starnewskorea.com/sports/2026/12/18/2026121807043465339
+5. **손흥민** (언론사 16곳)
+   - '프리스타일 풋볼 2' 손흥민 선수 합류 https://www.fomos.kr/redirect/news_view?news_cate_id=2&entry_id=158335
+   - " 손흥민 도 8개월 동안 2골뿐이었잖아!" 1000억 먹튀 위기 공격수에 SON 소... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553796031
+   - '손캡틴, 쏘니' 손흥민 , 조이시티 '프리스타일 풋볼 2'에 등장... 공격수... https://gamefocus.co.kr/detail.php?number=181406
+6. **황보관 단장** (언론사 8곳)
+   - '구단 존립 위기' K리그 2 파주 황보관 단장 사임 https://news.sbs.co.kr/news/endPage.do?news_id=N1008899292&plink=ORI&cooper=NAVER
+   - '임금 체불' K리그 2 파주 황보관 단장 사임…내년 시즌 참가 불투명 http://www.yonhapnewstv.co.kr/news/AKR20261218110624hjm
+   - '선수단 급여 미지급' K리그 2 파주 황보관 단장 사임 http://www.stoo.com/article.php?aid=110429040215
 
 ## 최근 24시간 스포츠 소식
-- 황인범 2도움 폭발, 머리로 한 번 '킬패스'로 또 한 번... 포르투갈 현지... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/18/2026121809435324751
-- 올해 마지막 버저가 울리면 새해가 온다... CGV의 특별한 농구 생중계 (insight.co.kr) https://www.insight.co.kr/news/586655
-- 축구 못한다고 해서 총 맞으면 안되지! 토트넘 수비수, "나 권총 있다" ... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218055
-- 댓글 신기록 아이유, 최장라이브 우즈…베리즈, 아티스트-팬 이색 소통... (swtvnews.com) https://swtvnews.com/news/newsview.php?ncode=1065575213375085
-- '무쇠소녀단3' 한지현, 새로운 에이스 등극 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612180185
-- 1월엔 청룡장, 12월엔 e스포츠 대상…‘페이커’ 이상혁, 올해도 빛났다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02476406645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- KLPGA , 대한적십자사와 ‘동계 봉사활동’ 성료…케이크·김장 김치로 온... (kmib.co.kr) https://www.kmib.co.kr/article/20261218500109
-- [ KBL ] DB, 최하위 현대모비스에 짜릿한 역전승..공동 5위 올라 (hg-times.com) https://www.hg-times.com/news/articleView.html?idxno=308018
-- KBL, 31일 CGV용산서 '농구영신 뷰잉파티'…마줄스 감독 참석 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16303805
-- [나눔] 아성다이소, 도계 탄광촌에 연탄 2800장 전달 外 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=790814
-- 김연경도 비판한 두 가지를... 한숨 나오는 여자배구연맹 행보 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295375&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-- 펄펄 나는 ‘와카 듀오’…쩔쩔매는 ‘병역 입방아 듀오’ (sports.khan.co.kr) https://sports.khan.co.kr/article/202612181012006?pt=nv
-- 한국도로공사, 19일 흥국생명전서 '어썸스타DAY' 개최…"팬들에게 특별... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121810073352868
-- '하필 너냐!'... FC서울-강원, 아시아 ACL2 무대서 '얄궂은 만남' (tf.co.kr) https://news.tf.co.kr/read/soccer/2402740.htm
-- 한국 U-18 축구 대표팀 , 일본에 3-1 완승...SBS컵 첫 승 (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=773104
-- 김정수호, 일본 3-1 완파…U-18 SBS컵 첫 승 (etoday.co.kr) https://www.etoday.co.kr/news/view/2662598
-- 아이유 댓글왕, 아이브 채팅왕, 우즈 라이브왕...2026 베리즈 소통 어워... (slist.kr) https://www.slist.kr/news/articleView.html?idxno=790818
-- ‘3관왕’ 김민솔, 1억 원 기부 이어 직접 김장 버무렸다…두산건설 골... (kmib.co.kr) https://www.kmib.co.kr/article/20261218500102
-- ‘두 달째 임금 체불’ 파주 프런티어 FC 황보관 단장 사임 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02430486645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- '샷 이글' 짜라위 분짠, 골프존 차이나 오픈 첫날 선두…심현우·홍현지... (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=144713
-- '무쇠소녀단3' 한지현, 업힐 러닝 2연속 1위... 국가대표도 인정 (newsinside.kr) https://www.newsinside.kr/news/articleView.html?idxno=5074205
-- 이럴 수가! 월드컵 48개국 유지→中 오열!…"중국의 본선 진출 난도를 높... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121808240021633
-- KBL, 31일 영화관에서 농구영신 뷰잉파티…마줄스 농구감독 참석 (yna.co.kr) https://www.yna.co.kr/view/AKR20261218052700007?input=1195m
-- '신인감독 김연경2' 필승 원더독스, 신생팀 'SOOP'와 마지막 맞대결 (enews.imbc.com) http://enews.imbc.com/News/RetrieveNewsInfo/528537
-- [똑똑한쇼핑] 레고그룹, 롯데하이마트, 신세계몰, 홈플러스 익스프레스... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261218025465168
-- "일본에 페덱 뺏긴 삼성, 오타니 킬러는 지켰다"…日 언론도 주목한 후... (xportsnews.com) https://www.xportsnews.com/article/2230038
-- 올해 대한민국 최고의 관광지는? ‘부산 광안리해수욕장’ (khan.co.kr) https://www.khan.co.kr/article/202612180956001
-- 원주DB 엘런슨 17초 전 역전 결승포, 현대모비스 70-67로 제압 (jbnews.com) https://www.jbnews.com/news/articleView.html?idxno=1518570
-- "한국의 투지와 기세에 당했다" 日 열도 충격! 안방서 한일전 1-3 완패→... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553795745
-- 극장에서 농구 보며 새해 맞이…CGV, ‘농구영신 뷰잉파티’ 개최 (sports.donga.com) https://sports.donga.com/ent/article/all/20261218/135223939/1
+- 기자회견하는 모레노 감독 (news1.kr) https://www.news1.kr/photos/8270464
+- 모레노 축구대표팀 감독 기자회견 (news1.kr) https://www.news1.kr/photos/8270467
+- '여자부 연봉 거품 확 뺀다' KOVO 이사회, 최대 4억 8천만 원으로 축소 ... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378456
+- ‘심박수 195’에도 전력 질주…‘무쇠소녀단3’ 한지현, 국대도 인정한... (viva100.com) https://www.viva100.com/article/20261218500315
+- 모레노 축구 대표팀 감독 취임 기자회견 (news1.kr) https://www.news1.kr/photos/8270457
+- 취임 기자회견 나선 모레노 감독 (news1.kr) https://www.news1.kr/photos/8270452
+- 취임 기자회견 갖는 모레노 감독 (news1.kr) https://www.news1.kr/photos/8270446
+- '구단 존립 위기' K리그 2 파주 황보관 단장 사임 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008899292&plink=ORI&cooper=NAVER
+- [축구] U-18 대표팀 , SBS컵 1차전 한일전 3-1 완승 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458627
+- 취임 기자회견 참석하는 모레노 감독 (yna.co.kr) https://www.yna.co.kr/view/PYH20261218076400013?input=1196m
+- '임금 체불' K리그 2 파주 황보관 단장 사임…내년 시즌 참가 불투명 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261218110624hjm
+- 레고 모듈러 시리즈 20주년 기념 '레고 시계탑' 1월 4일 출시 (fomos.kr) https://www.fomos.kr/redirect/news_view?news_cate_id=2&entry_id=158338
+- 모레노 감독 취임 기자회견 (yna.co.kr) https://www.yna.co.kr/view/PYH20261218075600013?input=1196m
+- CGV, 31일 용산아이파크몰서 '농구영신 뷰잉파티' 개최 (newsdream.kr) http://www.newsdream.kr/news/articleView.html?idxno=124759
+- 황인범, 2개월 만에 선발 출전해 2도움... 포르투갈컵 8강 진출 견인 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121810290004957?did=NA
+- '최초로' 노래방까지 진출한 '역대급 응원가', 홍창기 따라 KIA로 갈까 [... (isplus.com) https://isplus.com/article/view/isp202612180018
+- 맙소사! '패무패패승무패' 포체티노 괜히 데려왔나?…"더 나빠지고 있다... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121808433596114
+- 'AGAIN 1994?' MLB 직장폐쇄에 日 은근 기대, 31년 전처럼 '거물 메이저리... (isplus.com) https://isplus.com/article/view/isp202612180025
+- [배구] 대한항공, 삼성화재에 1라운드 패배 설욕하고 3위 도약 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458619
+- 1부 리그 잔류 광주FC에 근조화환…구단운영에 성난 팬심 (yna.co.kr) https://www.yna.co.kr/view/AKR20261218070100054?input=1195m
+- [현장 인터뷰] '687일 만에 선발 출전' GS 김미연 "시즌 목표가 인터뷰였... (newspim.com) https://www.newspim.com/news/view/20261217001388
+- [똑똑한한끼] CJ제일제당, 대상 청정원, 샤브올데이, 일화, 서울우유, 사... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261218028155182
+- “이런 시상식이 진짜지” 2026년 e스포츠 의 ‘1년’, 스포츠 서울이 함... (sportsseoul.com) https://www.sportsseoul.com/news/read/1657473?ref=naver
+- 엘리트 강호들 속 ‘유일한 클럽팀’ 4강 신화, 동탄 KCC U14 경기 도 교육... (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065578241987357
+- 돈은 넘치는데 실력은 제자리…중국, 2030 월드컵 본선도 장담 못 해 (ajunews.com) https://www.ajunews.com/view/20261218105014461
+- 황인범 2도움, 시즌 첫 멀티 도움…포르투 컵대회 8강 진출 견인 (mediafine.co.kr) https://www.mediafine.co.kr/news/articleView.html?idxno=97101
+- '선수단 급여 미지급' K리그 2 파주 황보관 단장 사임 (stoo.com) http://www.stoo.com/article.php?aid=110429040215
+- ‘맥콜 존’ 티샷으로 모은 3천만원…일화, 소외계층 발레 관람 후원 (mk.co.kr) https://www.mk.co.kr/article/12237622
+- '2개월째 임금 체불' K리그 2 파주 프런티어 FC 황보관 단장 사임 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16303857
+- 프로축구-‘2개월째 임금 체불’ 파주 황보관 단장 사임 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742543&ref=A

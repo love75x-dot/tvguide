@@ -1,13 +1,13 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-18 12:08 (한국 시간)
+갱신: 2026-12-18 13:09 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 42건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
-- **독감** (질환·증상, 기사 29건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **독감** (질환·증상, 기사 30건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **고혈압** (질환·증상, 기사 26건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **수면** (운동·생활, 기사 24건) · 많이 다룬 방향: 효능, 먹는 법
-- **우유** (식품·제철, 기사 20건) · 많이 다룬 방향: 먹는 법, 효능
+- **수면** (운동·생활, 기사 25건) · 많이 다룬 방향: 효능, 먹는 법
+- **우유** (식품·제철, 기사 19건) · 많이 다룬 방향: 먹는 법, 효능
 - **치매** (질환·증상, 기사 19건) · 많이 다룬 방향: 부작용, 에 좋은, 효능, 먹는 법
-- **당뇨** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **당뇨** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **다이어트** (운동·생활, 기사 13건) · 많이 다룬 방향: 먹는 법
 - **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은
 - **감기** (질환·증상, 기사 12건) · 많이 다룬 방향: 에 좋은, 부작용
@@ -15,9 +15,22 @@
 - **유방암** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용, 에 좋은
 - **견과류** (식품·제철, 기사 9건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 9건) · 많이 다룬 방향: 먹는 법, 부작용
-- **노로바이러스** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
+- **노로바이러스** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- 겨울철 노로바이러스 기승... 구토ㆍ설사 반복된다면 수액치료를 통한 ... (medisobizanews.com) http://www.medisobizanews.com/news/articleView.html?idxno=145734
+- [메디컬금] 독감 은 나았는데 목·어깨 통증은 여전하다면? 단순 몸살 아닐... (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1200425
+- KMI한국의학연구소, 강남구에 성금 3000만원 기탁…8년째 지역사회 나눔 (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=246366
+- 갤럭시워치 ‘수면 무호흡 감지’ 유효성 입증 (naeil.com) https://www.naeil.com/news/read/612891?ref=naver
+- 금연 고민 중이라면, 꼭 보세요… ‘쌍둥이 9만명’ 연구 결과 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801209.html
+- 쿠팡로지스틱스서비스, 택배기사 혹한기 건강 관리 캠페인 제주까지 확대 (dailysmart.co.kr) http://www.dailysmart.co.kr/news/articleView.html?idxno=134335
+- [푸드·다이닝 트렌드] 올해 동지는 ‘팥죽 먹는 동지’…식품·외식업... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158494
+- [뷰티 트렌드] 에스트라, ‘코리아더마 2026’서 피부 장벽 연구 성과 공... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158491
+- [18일 인천 서해구] 가정·신현원창건강생활지원센터, 음악과 함께하는... (asiatime.co.kr) https://www.asiatime.co.kr/article/20261218500106
+- 항문 출혈과 돌출 증상, 치질 진행 단계에 따라 치료 달라져 [오정렬 원... (mediafine.co.kr) https://www.mediafine.co.kr/news/articleView.html?idxno=97109
+- 연속 혈당 측정기를 이용한 실생활에서의 활용법 / 제주대학교병원 당뇨... (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98606
+- CGM을 이용한 당뇨병 관리 / 제주의대 내분비내과 유소연 (당뇨병 관리 의... (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98604
+- 당뇨병의 기본개념과 최신 트렌드 / 제주의대 내분비내과 고관표 (당뇨... (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98603
 - 연세사랑병원, 무릎 관절염 치료에 관절 기능 평가 강조 (finomy.com) http://www.finomy.com/news/articleView.html?idxno=270436
 - 갑자기 시작된 극심한 어깨 통증, 석회성 건염 원인과 치료 시 주의사항... (biotimes.co.kr) https://www.biotimes.co.kr/news/articleView.html?idxno=37087
 - WFH 2025 글로벌 서베이 한국어판 출판…세계 혈우병 치료 현황 한눈에 (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46336
@@ -35,16 +48,3 @@
 - 쿠팡로지스틱스, 혹한기 택배기사 건강 관리 캠페인 확대 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761464
 - HLB 자회사 엘레바, 담관암 신약 ‘리픽투’ 美 출시…판매 돌입 (kormedi.com) https://kormedi.com/?p=2927115
 - 독감 환자 8주 만에 꺾였지만…사망 신고는 작년의 3배 (abcn.kr) https://www.abcn.kr/news/articleView.html?idxno=95784
-- [한스푼 똑똑] hy가 만든 화장품, 유산균 기술은 어떻게 담겼나 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=895922
-- “7개월 동안...” 10kg 감량한 56세 류승룡이 아예 끊었다는 '이 음식' (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184328
-- 野이달희, 코로나19 예방 접종 피해보상 특별법 개정안 발의 (safetynews.co.kr) https://www.safetynews.co.kr/news/articleView.html?idxno=252208
-- 갱년기 콤부차 등 ‘기능성 식품’ 시장 키운다 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10973862?ref=naver
-- 뇌출혈 혈압 얼마까지 낮출까⋯美 새 지침 30~60분 안에 130~140 (kormedi.com) https://kormedi.com/?p=2927239
-- 한국에이엔디, 연말 맞아 가정용 혈압계 할인 행사 진행 (sisunnews.co.kr) http://www.sisunnews.co.kr/news/articleView.html?idxno=251907
-- 크리스마스 앞두고 독감 급증…남가주 양성률 22.5%, 백신 효과는 2주 뒤... (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512987
-- 정읍시보건소, 감염병 예방 관리 역량 인정…전북도지사 기관표창 수상 (eroun.net) https://www.eroun.net/news/articleView.html?idxno=99575
-- 가천대, 교육부 ‘학술연구 우수성과 50선’에 3건…전국 2위 (joongang.co.kr) https://www.joongang.co.kr/article/25488778
-- "줄여서 쓰고, 미식엔 아낌없이"…KREI 식품소비 트렌드 모니터 선정 '7... (foodnews.co.kr) http://www.foodnews.co.kr/news/articleView.html?idxno=121478
-- 자궁내막증 치료, 한의학적 관점에서 생리통과 전신 상태 함께 살펴야 (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46334
-- 종근당 건강 , '제4회 K-푸드+ 수출탑' 최우수상 수상 (hankyung.com) https://www.hankyung.com/article/202612188402O
-- 건국대병원·순천향대 부천병원 연구 팀, 소아청소년 비만 통합 관리체계... (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612181111314861f34b3b3f63_12

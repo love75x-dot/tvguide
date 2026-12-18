@@ -1,33 +1,33 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-18 12:08 (한국 시간)
+갱신: 2026-12-18 13:09 (한국 시간)
 ## 지금 자동차 이슈
-1. **현대차** (언론사 54곳)
-   - 현대차, 새만금에 10조 AI 데이터센터…태양광 발전도 본격화 http://www.newstomato.com/ReadNews.aspx?no=1324715&inflow=N
-   - 현대차 새만금 데이터센터 사업비 10조로 '껑충'… 글로벌 투자자는 '베... https://www.newsfreezone.co.kr/news/articleView.html?idxno=725134
-   - 현대차, '새만금 AI 데이터센터' 10조 투자···2029년 완공 목표 http://www.whitepaper.co.kr/news/articleView.html?idxno=269872
-2. **자율주행** (언론사 45곳)
-   - 서울법인택시조합, 베이징 자율주행 시찰···'서울형 로보택시' 협력... http://www.enewstoday.co.kr/news/articleView.html?idxno=2505967
-   - 로봇·자율주행 두뇌 육성… 현대차 그룹 새만금서 피지컬 AI 대전환 https://biz.heraldcorp.com/article/10973864?ref=naver
-   - [중국 특징주] 상하이, 2028년까지 'AI+소비' 키운다…로봇· 자율주행 株... https://www.newspim.com/news/view/20261218000530
-3. **싼타페** (언론사 41곳)
-   - “너무 못생겼다” 혹평받던 아빠차의 변신…확 바뀐 싼타페 가격은 얼... https://www.sedaily.com/article/20128371?ref=naver
-   - 싼타페 부분변경, 인상 폭 최소화 '가격 승부수'...H-Pick은 사실상 동결 http://autotimes.co.kr/detail.php?number=690449&thread=27
-   - '급하다 급해' 갈 길 먼 현대차, G80HV·신형 싼타페 잇따라 투입 https://www.autodaily.co.kr/news/articleView.html?idxno=603126
-4. **새만금 데이터센터** (언론사 17곳)
-   - 현대차 새만금 데이터센터 사업비 10조로 '껑충'… 글로벌 투자자는 '베... https://www.newsfreezone.co.kr/news/articleView.html?idxno=725134
-   - 현대차그룹, 새만금 AI 데이터센터 10조원으로 확대…내년 3월 착공 http://www.sisafocus.co.kr/news/articleView.html?idxno=369207
-   - 현대차, '새만금 AI 데이터센터' 10조 투자···2029년 완공 목표 http://www.whitepaper.co.kr/news/articleView.html?idxno=269872
-5. **트럼프 서명** (언론사 15곳)
+1. **자율주행** (언론사 47곳)
+   - 현대차·기아, 내비 사고 알림·광주 자율주행 실증 협약 http://www.dailypop.kr/news/articleView.html?idxno=105990
+   - “차세대 자율주행 칩 AI4.5 개발 접었다”..테슬라, 메모리 병목에 발목 https://www.dailycar.co.kr/content/news.html?type=view&autoId=63495
+   - 원주시의회 손준기 의원, '자율주행 상용화 법제 정비 촉구 건의안' 발... https://www.newspim.com/news/view/20261218000654
+2. **현대차그룹 새만금** (언론사 29곳)
+   - 현대차그룹, 새만금 AI데이터센터·태양광 발전 본격화 투자협약 …10조... https://www.gukjenews.com/news/articleView.html?idxno=3786204
+   - 현대차그룹, 새만금 AI 밸리 본격화…데이터센터 사업비 4.2조원 확대 http://www.newscape.co.kr/news/articleView.html?idxno=126656
+   - 현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대 https://www.thelec.kr/news/articleView.html?idxno=67038
+3. **싼타페 계약** (언론사 27곳)
+   - 현대차 '더 뉴 싼타페' 계약…차세대 HEV 적용 https://www.financialpost.co.kr/news/articleView.html?idxno=307604
+   - 현대자동차 , '더 뉴 싼타페' 계약 개시…시작가 200만 원 인상 https://www.busan.com/view/busan/view.php?code=2026121809381992407
+   - 세계 최초 '테일게이트 장애물 감지' 탑재…더 뉴 싼타페 18일 계약 시작 https://www.delighti.co.kr/news/articleView.html?idxno=127038
+4. **트럼프 서명** (언론사 15곳)
    - 美의회, 중국산 자동차 금지법 통과… 트럼프 서명만 남아 https://www.newscj.com/news/articleView.html?idxno=3458665
    - 미국 하원, 중국산 자동차 금지법안 가결 : 트럼프 서명 시 최소 2042년까... https://www.huffingtonpost.kr/article/263042
    - 美의회, 중국車 차단법 가결…트럼프 서명만 남아 https://view.asiae.co.kr/article/2026121809235217151
-6. **투자** (언론사 21곳)
-   - 현대차그룹, 새만금 AI데이터센터 10조 투자… 내년3월 첫삽 https://www.munhwa.com/article/11639802?ref=naver
-   - 현대차그룹 ‘새만금 AI데이터센터’ 투자 10조원으로 늘렸다 https://www.newstree.kr/article/view/ntr202612180012
-   - 현대차, '새만금 AI 데이터센터' 10조 투자···2029년 완공 목표 http://www.whitepaper.co.kr/news/articleView.html?idxno=269872
+5. **투자** (언론사 28곳)
+   - 하나금융, 스타트업 11곳 투자 확정...베트남·몽골 관광객도 국내 QR결... http://www.dailypop.kr/news/articleView.html?idxno=105986
+   - 현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대 https://www.thelec.kr/news/articleView.html?idxno=67038
+   - 현대차 새만금 10조 투자 본격화…전북 AI산업 전환 주목 https://www.newsfreezone.co.kr/news/articleView.html?idxno=725140
+6. **3856만원** (언론사 17곳)
+   - ‘세련된 외모’로 돌아온 신형 싼타페, 계약 개시…3856만원부터 https://www.dt.co.kr/article/12101311?ref=naver
+   - 현대차, ‘더 뉴 싼타페’ 계약 개시…가솔린 3856만원·하이브리드 431... https://www.socialvalue.kr/news/view/1065576348954844
+   - 현대 자동차 , '더 뉴 싼타페' 계약 개시...가솔린 3856만원·하이브리드 ... https://www.womentimes.co.kr/news/articleView.html?idxno=108946
 
 ## 지금 화제인 차
-- **싼타페** 기사 71건 · 가격 공개, 출시
+- **싼타페** 기사 73건 · 가격 공개, 출시
 - **아이오닉 3** 기사 15건
 - **셀토스** 기사 12건 · 출시
 - **A6** 기사 6건
@@ -42,7 +42,7 @@
 - 셀토스: out 2026-12-17 — 기아 디 올 뉴 셀토스, '2027 인도 올해의 차'… 출시 후 12만5천대 판매
 
 ## 지금 오토바이 이슈
-1. **배달 오토바** (언론사 18곳)
+1. **배달 오토바** (언론사 17곳)
    - 배달 오토바이 막은 아파트...'천룡인 방지법' 등장 [이슈톺] https://www.ytn.co.kr/_ln/0134_202612181118121396
    - '배달 오토바이 무조건 출입금지' 아파트… 결국 이 지경까지 왔다 https://www.wikitree.co.kr/articles/1184277
    - 아파트 배달 오토바이 출입 제한 요건 법제화 추진 https://www.aptn.co.kr/news/articleView.html?idxno=113538
@@ -68,71 +68,71 @@
    - ‘배달 오토바이 금지’ 청담 아파트, 집회 금지 요청…“입주민 안전 ... https://www.donga.com/news/Society/article/all/20261216/135212612/1
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 51곳)
-   - 4대 은행 덮친 해킹 …2차 피해 보상 어디까지 https://www.press9.kr/news/articleView.html?idxno=90479
-   - 해킹 범죄 법정형 2배로 강화…정부, AI로 해킹 ‘상시예방·능동방어’ https://www.busan.com/view/busan/view.php?code=2026121811275247029
-   - 정부, AI 해킹 확산에 범정부 사이버보안 종합대책 발표…해커 무력화·... https://www.dailysecu.com/news/articleView.html?idxno=210342
+1. **해킹** (언론사 44곳)
+   - (발제) "AI 해킹 은 AI로 막는다"…정부, 사이버보안 '상시 예방' 체계로... https://www.digitaltoday.co.kr/news/articleView.html?idxno=723621
+   - 해킹 범죄 법정형 2배로 높인다 https://www.naeil.com/news/read/612935?ref=naver
+   - 금융권 해킹 속출…금감원, 기본 보안 부실 지적 https://www.naeil.com/news/read/612833?ref=naver
 2. **보안** (언론사 36곳)
-   - 정부, 보안 특파모 내년 1월 조기 투입...증거 숨기면 매출 3% 추가 과징... https://www.techm.kr/news/articleView.html?idxno=158487
-   - 정부 "보안 특파모 AI, 내년 1월 활용…통신사 등 기반시설부터 우선"[일... https://www.newsis.com/view/NISX20261218_0003914845
-   - " 보안 은 생존의 문제"...금감원, 금융권 IT 투자 확대 압박 https://www.youthdaily.co.kr/news/article.html?no=231399
-3. **반도체** (언론사 22곳)
+   - 금융권 해킹 속출…금감원, 기본 보안 부실 지적 https://www.naeil.com/news/read/612833?ref=naver
+   - 개인정보 유출 신고 1년 새 3배… 국산 보안 AI 조기 투입 등 총력전 https://www.joongang.co.kr/article/25488795
+   - AI 위협, 금융권 '약한 고리' 파고든다…당국 " 보안 은 생존 자원, 기본기... https://www.imaeil.com/page/view/2026121812182368089
+3. **게임** (언론사 24곳)
+   - 엔씨 김택진 단독대표 복귀··· 게임 성과 기획력으로 재도약 승부수 https://www.smartbizn.com/news/articleView.html?idxno=162893
+   - 엠 게임 , 자사주 41만주 추가 소각…올해 주주환원 124억원 https://www.asiatime.co.kr/article/20261218500126
+   - 삼성전자, 게이밍 허브 통해 'GTA VI' 클라우드 게임으로 선보인다 https://news.bbsi.co.kr/news/articleView.html?idxno=4125782
+4. **반도체** (언론사 20곳)
+   - 삼성전자, 美서 'AI 반도체 원스톱' 승부수…대규모 투자의 향방은 https://www.ekoreanews.co.kr/news/articleView.html?idxno=89786
    - 반도체 판 '미국을 다시 위대하게'…바빠진 월가 https://biz.sbs.co.kr/article_hub/20000353665?division=NAVER
    - LS일렉트릭, 반도체 변압기 특허 앞세워 북미 직류배전 선점 http://www.e2news.com/news/articleView.html?idxno=337270
-   - 반도체 소부장에 사모펀드 뭉칫돈 몰렸다 https://biz.heraldcorp.com/article/10973917?ref=naver
-4. **스타 향해** (언론사 10곳)
+5. **크래프톤 인조** (언론사 10곳)
+   - 크래프톤 ‘인조이’, 이용자 접점 확대..모드 다운로드 1억회 돌파 https://kpenews.com/View.aspx?No=4365158
+   - 크래프톤 '인조이', 신규 DLC '스타를 향해' 및 12월 업데이트 로 콘텐츠... https://gamefocus.co.kr/detail.php?number=181410
+   - 크래프톤 '인조이', 신규 DLC '스타를 향해' 선봬... 얼리 액세스 기간 ... http://www.sisacast.kr/news/articleView.html?idxno=103366
+6. **인조 DLC** (언론사 10곳)
    - 크래프톤 '인조이', 신규 DLC '스타를 향해' 및 12월 업데이트 로 콘텐츠... https://gamefocus.co.kr/detail.php?number=181410
    - 크래프톤 '인조이', 신규 DLC '스타를 향해' 선봬... 얼리 액세스 기간 ... http://www.sisacast.kr/news/articleView.html?idxno=103366
    - "나는 스타가 될꺼야" ‘인조이’ 신규 DLC ‘스타를 향해’ 업데이트 https://game.donga.com/125660/
-5. **개인정보 유출** (언론사 10곳)
-   - 게임사 모비릭스, 외부 해킹 에 개인정보 유출 …피해 규모 조사 중 https://zdnet.co.kr/view/?no=20261218112521
-   - 개인정보 유출 ‘수직 상승’…작년 1년 치 유출 신고, 11월 한 달 만에... https://www.seoul.co.kr/news/society/2026/12/18/20261218500099?wlog_tag3=naver
-   - 올해 개인정보 유출 사고 3배 껑충... 정부, 침해 신고· 유출 신고 드디... https://www.boannews.com/news/articleView.html?idxno=148082
-6. **투자** (언론사 18곳)
-   - 삼성전자, 美 투자로 파운드리 반격…TSMC 추격 승부수 https://www.press9.kr/news/articleView.html?idxno=90471
-   - " 보안 은 생존의 문제"...금감원, 금융권 IT 투자 확대 압박 https://www.youthdaily.co.kr/news/article.html?no=231399
-   - [테크스냅] 네이버 D2SF, 신발 제조 AI 스타트업에 후속 투자 https://www.yna.co.kr/view/AKR20261218063100017?input=1195m
 
 ## 최근 자동차·오토바이 소식
-- 美의회, 중국산 자동차 금지법 통과… 트럼프 서명만 남아 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458665
-- 중국車 유럽공습에 놀란 美의 ‘원천봉쇄’… 한국車 ‘유탄튈라’ 조... (munhwa.com) https://www.munhwa.com/article/11639800?ref=naver
-- 현대차그룹, 새만금 AI데이터센터 10조 투자… 내년3월 첫삽 (munhwa.com) https://www.munhwa.com/article/11639802?ref=naver
-- [위클리오늘] 간추린 주요 외신(12.18) (weeklytoday.com) http://www.weeklytoday.com/news/articleView.html?idxno=806089
-- [영상뉴스] 2450만원 짜리도 있다? 중국 전기차 가 저렴한 이유 (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=603131
-- 성공적 CCTV·주차관제 관리 위한 전문가 강의 열려 (aptn.co.kr) https://www.aptn.co.kr/news/articleView.html?idxno=113537
-- 시험·강추위 속 고대생들 결집에 야권 "경의" / '라이더 출입 제한' 아... (mbn.mk.co.kr) http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237059
-- 현대차그룹, 새만금 AI 밸리 사업 본격화…AI 데이터센터·태양광 투자협... (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=448885
-- 현대차, 새만금에 10조 AI 데이터센터…태양광 발전도 본격화 (newstomato.com) http://www.newstomato.com/ReadNews.aspx?no=1324715&inflow=N
-- 2042년까지 중국車 판매금지… 美하원도 가결 (munhwa.com) https://www.munhwa.com/article/11639783?ref=naver
-- KTX·SRT 통합 이끈 공무원에 훈장…'AI 국민비서' 개발자도 포상 (news1.kr) https://www.news1.kr/local/moi/6391006
-- 화재 현장에서 피해 확산 막은 원현희 소방령에 근정훈장 (etoday.co.kr) https://www.etoday.co.kr/news/view/2662587
-- 올 최고 우수공무원에 김태병·노혜원·이길배 (public25.com) https://www.public25.com/news/articleView.html?idxno=60452
-- KTX-SRT 통합·물류창고 화재 진압…우수 공무원 20명 포상 (newsis.com) https://www.newsis.com/view/NISX20261218_0003914720
-- 현대차그룹 ‘새만금 AI데이터센터’ 투자 10조원으로 늘렸다 (newstree.kr) https://www.newstree.kr/article/view/ntr202612180012
-- [대한항공 리스크] 통합 출범… 국내외 소송에 안전·노사 문제까지 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3087545
-- 우주항공청, 한국형 위성항법시스템 신호 규격 공개 추진…KPS 산업 생태... (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=142621
-- 현대차그룹, 새만금 AI 투자판 키웠다…데이터센터 사업비 10조 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5096729
-- 현대차 새만금 데이터센터 사업비 10조로 '껑충'… 글로벌 투자자는 '베... (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=725134
-- 현대차그룹, 새만금 AI 데이터센터 10조원으로 확대…내년 3월 착공 (sisafocus.co.kr) http://www.sisafocus.co.kr/news/articleView.html?idxno=369207
+- 현대차 '더 뉴 싼타페' 계약…차세대 HEV 적용 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=307604
+- “세계 첫 테일게이트 감지·242마력 파워”..현대차, 중형 SUV ‘더 뉴 ... (dailycar.co.kr) https://www.dailycar.co.kr/content/news.html?type=view&autoId=63496
+- 현대차그룹, 새만금 AI데이터센터·태양광 발전 본격화 투자협약 …10조... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3786204
+- 현대차, 새만금데이터센터 내년 3월 착공 (naeil.com) https://www.naeil.com/news/read/612906?ref=naver
+- 현대차그룹, 새만금 AI 밸리 본격화…데이터센터 사업비 4.2조원 확대 (newscape.co.kr) http://www.newscape.co.kr/news/articleView.html?idxno=126656
+- 하나금융, 스타트업 11곳 투자 확정...베트남·몽골 관광객도 국내 QR결... (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=105986
+- 남동소방서, 이마트 트레이더스 구월점 대상 ‘ 화재 안전 안전행보’ 추... (fpn119.co.kr) http://fpn119.co.kr/261100
+- 복정역세권 '힐스테이트 송파더그리드' 공급 (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612181241148250941
+- 12월 17일 이브닝 뉴스 헤드라인 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512991
+- 현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대 (thelec.kr) https://www.thelec.kr/news/articleView.html?idxno=67038
+- 현대차그룹, 외부 자본 더해 10조원 조달..새만금 AIDC 투자협약 (kpenews.com) https://kpenews.com/View.aspx?No=4365166
+- 중국산 자동차 ·소프트웨어 금지법 의회 통과…값싼 중국 전기차, 미국... (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=512990
+- 현대차 새만금 10조 투자 본격화…전북 AI산업 전환 주목 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=725140
+- [Biz&Law] 기아, 인도서 174억원 규모 관세 분쟁 승소 (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=733700
+- 현대차, 새만금 10조원대 투자 가시화…AIDC 내년 3월 첫 삽 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121811501216473
+- 현대차그룹, 새만금 '10조원대' AI 거점 구축…청정에너지로 피지컬 AI ... (opinionnews.co.kr) http://www.opinionnews.co.kr/news/articleView.html?idxno=148567
+- 현대차그룹 새만금 투자 본격화…내년 3월 AI 데이터센터 착공 (energy-news.co.kr) https://www.energy-news.co.kr/news/articleView.html?idxno=230755
+- 넷이즈게임즈 ‘레이싱 마스터’, 주행 환경 다변화..신규 차량도 선봬 (kpenews.com) https://kpenews.com/View.aspx?No=4365139
+- 현대차·기아, 내비 사고 알림·광주 자율주행 실증 협약 (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=105990
+- 흔들리는 KGM 자생력···안방 뚫리면 현대차도 부담 커진다 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=725135
 
 ## 최근 IT 소식
-- 정부, 보안 특파모 내년 1월 조기 투입...증거 숨기면 매출 3% 추가 과징... (techm.kr) https://www.techm.kr/news/articleView.html?idxno=158487
-- '사이버 주민번호'격인 CI, 반복되는 유출 에 '재발급' 추진 (news1.kr) https://www.news1.kr/it-science/security-hacking/6391497
-- 딥엑스, CES서 '피지컬 AI' 글로벌 리더들과 토론회 연다 (mt.co.kr) https://www.mt.co.kr/future/2026/12/18/2026121811060445423
-- 라이나생명, AI 비서 ‘피클’과 손잡았다…보험 유통 새 판 짠다 (globalepic.co.kr) https://www.globalepic.co.kr/view.php?ud=2026121812044334497cc35ccc5c_29
-- 코레일, '2026 베스트 서비스 ' 국민투표 실시…국민이 직접 우수 서비스 ... (koreaittimes.com) https://www.koreaittimes.com/news/articleView.html?idxno=160303
-- [AI 호황의 청구서 ③전력] 100MW 계약에 40MW 사용…엇갈리는 한미 전기... (ftoday.co.kr) http://www.ftoday.co.kr/news/articleView.html?idxno=372256
-- 반도체 판 '미국을 다시 위대하게'…바빠진 월가 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000353665?division=NAVER
-- [비버롹스] "규모도 내실도 역대 최대"…'비버롹스 2026' 사흘 간의 인디... (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054320
-- 체이널리시스 "2026년 가상자산 도난 100억 달러 사상 최대"…86% 북한 연... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=852797
-- [위클리오늘] 간추린 주요 외신(12.18) (weeklytoday.com) http://www.weeklytoday.com/news/articleView.html?idxno=806089
-- 주택경기 한파에… 건설사, AIDC 수주로 활로 찾는다 (munhwa.com) https://www.munhwa.com/article/11639791?ref=naver
-- " AI 에 맡겼다 사고나면?"…CES 사로잡은 韓 스타트업 '신뢰기술' (mt.co.kr) https://www.mt.co.kr/future/2026/12/18/2026121016360898400
-- '전설의 귀환' 록맨: 듀얼 오버라이드, 첫 한국어 버전 내년 4월 출시 (khgames.co.kr) https://www.khgames.co.kr/news/articleView.html?idxno=311541
-- 강남구의회 복지문화위원회, 2027년도 예산안 꼼꼼히 살펴 (jeonmae.co.kr) https://www.jeonmae.co.kr/news/articleView.html?idxno=1323994
-- 마이크론, 사상 최대 분기 실적에도 시간외 급락 (weekly.donga.com) https://weekly.donga.com/3/all/11/6506365/1
-- 악어가죽 입은 아이폰 …1400만원대 '듄 에디션' 등장 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=723736
-- 에이치케이, 美 데이터센터 특화 장비 개발 착수…"현지 요청, 年 120대 ... (snmnews.com) http://www.snmnews.com/news/articleView.html?idxno=578901
-- "CCTV 원본으로 AI 학습"…재개발 총회도 '온라인 투표' 길 열려 (newsis.com) https://www.newsis.com/view/NISX20261218_0003914595
-- 인디 게임 100개 집결한 ‘비버롹스’ … 국내외 인디 게임 한눈에 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850155.html
-- 최은옥 교육부 차관 "내년 수능 부정행위 방지책 9월 확정…모평서 시범... (newspim.com) https://www.newspim.com/news/view/20261218000627
+- KB증권 ‘KB M-able’, 스마트앱어워드 2026 특별대상 수상 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02932326645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 트럼프 '미스터 거부권' 공화당도 반기…벌써 레임덕 시작? (mt.co.kr) https://www.mt.co.kr/world/2026/12/18/2026121811001449592
+- 삼성전자, 美서 'AI 반도체 원스톱' 승부수…대규모 투자의 향방은 (ekoreanews.co.kr) https://www.ekoreanews.co.kr/news/articleView.html?idxno=89786
+- 구글, 픽셀폰용 안드로이드 18 베타 2 배포…11가지 개선 사항 적용 (kbench.com) https://kbench.com/?q=node/284283
+- 현대차 '더 뉴 싼타페' 계약…차세대 HEV 적용 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=307604
+- 엔씨 김택진 단독대표 복귀··· 게임 성과 기획력으로 재도약 승부수 (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=162893
+- (발제) "AI 해킹 은 AI로 막는다"…정부, 사이버보안 '상시 예방' 체계로... (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=723621
+- [인터뷰] 강창호 한수원 노조위원장 “원전 전력으로 글로벌 빅테크 데... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261218029485279
+- 유모스원, 물류·모빌리티 통합 브랜드 '잇' 공개…“사업부 통합 후 처... (etnews.com) https://www.etnews.com/20261218000255
+- 메타펫, AI 검색 대응 콘텐츠 자동 발행 서비스 '머스크 마케팅' 선봬 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155755
+- 엠 게임 , 자사주 41만주 추가 소각…올해 주주환원 124억원 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261218500126
+- 내 일상 완벽 이해, 현실같은 가상공간 …CES 사로잡은 K-스타트업 (mt.co.kr) https://www.mt.co.kr/future/2026/12/18/2026121607351461977
+- 삼성전자, 게이밍 허브 통해 'GTA VI' 클라우드 게임으로 선보인다 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4125782
+- [현장] '비버롹스 2026'에서 만난 인디 게임 개발자들의 고민과 도전 (ekoreanews.co.kr) https://www.ekoreanews.co.kr/news/articleView.html?idxno=89784
+- 우리·SC제일은행도…1만4천여명 ‘ 유출 ’ (naeil.com) https://www.naeil.com/news/read/612931?ref=naver
+- AI 공격에 AI로 맞선다…정부, 국가 사이버보안· 개인정보 보호체계 전... (aitimes.kr) https://www.aitimes.kr/news/articleView.html?idxno=43304
+- 해킹 범죄 법정형 2배로 높인다 (naeil.com) https://www.naeil.com/news/read/612935?ref=naver
+- 엠바스, AI 코딩 서비스 ‘AiApp’ 베트남 현지화 추진…아시아 진출 신... (sedaily.com) https://www.sedaily.com/article/20128415?ref=naver
+- 강원 스마트폰 과의존 예방교육 2만명…목표 163% (newsis.com) https://www.newsis.com/view/NISX20261218_0003914884
+- 네이버 AI 비서 '버드'에 "OO식당 주변 맛집 찾아 예약해줘" 했더니… (theviewers.co.kr) https://theviewers.co.kr/View.aspx?No=4361588

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-18 09:08 (한국 시간)
+갱신: 2026-12-18 10:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 배우 박웅, 충격 근황…아내 사별 후 거리 배회 "미안하오" 납골당 오... (기사 3건) https://news.nate.com/view/20261217n36959
 - '완전체' 플라이 투 더 스카이 안산 공연 취소 "기획사의 부득이한 사... (기사 1건) https://news.nate.com/view/20261217n36706
@@ -7,49 +7,49 @@
 - [단독] 남희석, 딸 농사 대박…서울대 화학과·이화여대 약학과 동시 ... (기사 3건) https://news.nate.com/view/20261217n35698
 - 송혜교, 24년 지기 스타일리스트 결혼식서 눈물…'오작교' 축사에 하객... (기사 1건) https://news.nate.com/view/20261217n34918
 - 미국 변호사 서동주, '불륜' 젠슨 황 이혼 안 한 이유 "주마다 달라···5... (기사 1건) https://news.nate.com/view/20261217n36268
-- "이혜영, 40억 갚던 시기 유엔빌리지 거주·해외 명품 쇼핑"…또 제기된 의... (기사 6건) https://news.nate.com/view/20261217n32327
-- 기억 부부, '8년 게임 중독' 자녀까지 방치…이호선 "제정신이에요?" [이... (기사 10건) https://news.nate.com/view/20261217n37763
+- "이혜영, 40억 갚던 시기 유엔빌리지 거주·해외 명품 쇼핑"…또 제기된 의... (기사 7건) https://news.nate.com/view/20261217n32327
+- 기억 부부, '8년 게임 중독' 자녀까지 방치…이호선 "제정신이에요?" [이... (기사 11건) https://news.nate.com/view/20261217n37763
 - 김범, 데뷔 20주년 팬미팅 줄줄이 취소 "현지 및 내부 사정" (기사 1건) https://news.nate.com/view/20261217n36322
 - '47kg' 설현, 폭식 했다가 귀 안들려…"이명 들리더라" 충격(홍건데) (기사 2건) https://news.nate.com/view/20261217n36795
 - '설운도子' 이승현, 아버지 혹평 딛고 올하트 눈물…'미트4' 도전 (기사 4건) https://news.nate.com/view/20261217n37823
 - '24억 건물주' 권은비, 카페 문 닫는다…"12월 31일 영업 종료" (기사 1건) https://news.nate.com/view/20261217n33522
 - 수지, 유니폼도 찰떡…승무원 됐다 "클라우드에어 최강 미모즈" (기사 1건) https://news.nate.com/view/20261217n25142
 - 이하늬, 볼록 나온 D라인 그대로 촬영…'둘째 임신' 중 투혼('천천히 강렬... (기사 1건) https://news.nate.com/view/20261217n29756
-- 크리스 에반스, 韓공항서 '굴욕'…"군대급 경호 붙었는데 아무도 안와"(문... (기사 1건) https://news.nate.com/view/20261217n35367
 - 절친 고경표는 음주운전 불구속…'35세' 女배우, 美 뉴욕에서 '함박웃음'... (기사 1건) https://news.nate.com/view/20261217n23822
 - '잠실 얼짱' 과거 들썩 서인영 친동생, 얼굴만 다른 게 아니네 "만 원짜리 ... (기사 1건) https://news.nate.com/view/20261217n20626
 - 차주영 '다리보험 필요한 명품 각선미'[엑's HD포토] (기사 1건) https://news.nate.com/view/20261217n30886
 - '돌싱' 김의성, 새신랑 하정우에 너무 무례해…"너도 당해봐라" 할 소리? (기사 1건) https://news.nate.com/view/20261217n33079
-- '故 최진실 딸' 최준희, 성매매 알선이라니…계정 두 번 날아가고 DM까지 ... (기사 2건) https://news.nate.com/view/20261217n26675
+- '故 최진실 딸' 최준희, 성매매 알선이라니…계정 두 번 날아가고 DM까지 ... (기사 3건) https://news.nate.com/view/20261217n26675
+- '연기력 논란' 설현, 송혜교는 대본 너덜너덜했는데…"현장에 거의 백지 상... (기사 2건) https://news.nate.com/view/20261217n33209
 
 ## 최근 연예 기사
-- 본격적으로 막 오른 'AD 드라마'→'동부 1위' 보스턴도 참전, 커리의 골든스테이트까지 데이비스 영입에 눈독…트레이드 시장 최대어 '갈매기'의 최종 행선지는? (인터풋볼) https://news.google.com/rss/articles/CBMidEFVX3lxTE92UlZoVHdZQm4xR1BmOF9JekxnN1dodjNnVTJwTm1FajBBTzlNbWg4d1BNeGl5VG9RWlF3eXJWQWFlR0stTVJ5NHpTVVdDMVVYTFlWNUNJd3FlVmZ5MU1GcXFxSDlETWlxMTZFMEN3c0FqeUtz?oc=5
-- [단독]정은채·김충재, 열애 3년 만에 결별 (이데일리) https://news.google.com/rss/articles/CBMigAFBVV95cUxOOFVGZDVIUVhQQTFFR1ZrT1U2cGJvMk9QNHo1U1kxTXFWYjVRSm1hWGZ4R2xhMThGZzVCczNPZC0yTFlURG51TU9CT2ViTVBycHBrUUh5MjlkZjBZMlFySENJT0dYRWhxMW96THVqLUNFTE9idE4wZkNFMjNjNklWOQ?oc=5
-- 초록뱀미디어 유튜브 채널, '다산다 컴퍼니' 1화 조회수 200만회 돌파 (머니투데이) https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CaDI3X3IwMF9EU3RHb05ud0ZjY3V5M19SdE45WGlkaGNTaWhTODBwTU5ycGszZVRXamRPMFdlbVRBNWw2M0hyRk5TVFhqRFhET2tlNFBCWlBoa211UkF2ZnYzR0RyS2E40gFuQVVfeXFMUEtlVWNWNVlrakF0c0tmSGRwZzZJSkNXbVFmb3AtbnBlRGlNRUlPTktrdWFwZm1fR3c0RXNSOUw3ZkdZcGRnR3BqU01tNy1rWlVVai1KVTFSTjc5ajg2TkE2OU5qc0NRS3FISzdORHc?oc=5
-- `드라마 하차` 이청아, 양재천 걸으며 재활 "한 걸음만 떼자…" (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE41dmY2dGNmMlNmY3Y1MDhwQVRJU2xwMWlrdU83OVp6MUcya2ZSRTZsQURkUUVMdE9wbDZwSkdrMUN1Ukc3bkVaNTBqa2dfZVowQ09SdWt2N1RDRzlQOEF4MTd0QkZxUQ?oc=5
-- [단독]성리, 3관왕 달성에 '26일 KBS 연예대상' 출격 (더퍼블릭) https://news.google.com/rss/articles/CBMia0FVX3lxTFBUQ1FCSnVoQWZxOGw4NE9rUzRYeGhQZDgzelFlTlg0MlQ1ZHM2N3R5MURuVzRaZUhDakNBSHRrb2FjZDZtNzNnVEFzbnFQelA2SjZZQTF3ajNuTXBVTzlQMFg5OVVSZGF1VXVn0gFvQVVfeXFMUEpkdVRGOFY2N0xELTR6cEFOUXB0aTRjRkJPZWVkTjRGLWNHR3hRQ194dlRkTWd0My10LWFVUWlDTHlUTURrOFo3WHMwZTFSVWJPY0RDMkVad01Ed2tuRTFsdkplWnRwS0JJU1NEcUI4?oc=5
-- 연예계, AI 합성 피해 커진다…슈화 "인생 재밌냐" 분노→윤아는 가짜 임신·김지원은 가짜 열애설 [Oh!쎈 이슈] (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxPcXFRM0RKOV92UGZPV05HRjctNmUzNllTT3BRYW1pakw4ZXdKUEowaWdvcHdrZjlFWU9WU0JMUnM3dm9Fc0o3VnYtRFMxdnNyMkNEd2xNYUpwTlNhOFdhYm1pZzRNQUhIZDNXRWdoUU9HSVFXSnJrRFhuUWMzX0gzbFBzX29iRWxDSGY4LU5KYw?oc=5
-- ‘솔로 5년 차’ 유이, 연애 근황 공개 “밀당 못 한다. 고백해 차이기도” (솔로라서 2) (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zendsc0NjMVM3Rno3ZjFsRVNMLWRwaEdXNUpNcGc1ZWN0TkVUbEY1LTN6c0RRQmhTZGV2WF9xZTdNUzBCSlhvMmVkSGpwaFJhU2VNNG13RjB0blZielHSAWNBVV95cUxPRW45bHd0SHVvNGxaQTgyeGYtcktqMmlISDVFZUZFRHJHalBNODlxUVdUa1JYVEFkazlzWFhocUVEOHJzMVN2UUNHUld1LUtnX1hUUFJaTkxSOHVtTkVMak5BNnc?oc=5
-- 변우석 측 “악플러 일부 공소청 송치…합의·선처 없다” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xX085Wi1UNkZSNVBYSDV3ZUVBYVJQeU15TGJMUjdaQ2FBYmFERzVLNG95SVJKeHhCSTVGTkhkSUVpRFdJbHB2UmRGRXJiUUlsUmRyUEdxQ0dVVnhNdTJZeWczRFhQZw?oc=5
-- '신의 구슬' 안보현X이성민, 비장한 각오...야별초의 목숨 건 결전 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZbUJ3RVRZNVUwMGZDM1Q2SThxWU5WVEgweERQRnVtVXBLNk1VQVAzWW9pTU9JNnp0dkV6ekkyS1hTcjFrSUZvX0FEZGYxVnlNZGZoWUF6VDJvT3FhNzJ4OUtEV19nYzVpMEtrRFhGV3dKRDDSAXhBVV95cUxPVzhOdDBPVzc3dWRVT0xzTWRZa2hjZnJ2YmpmU0lVREU1U1R1NDkzZmpSOVJTaGdaRWJIRGdVaEhnNEUwS0FFSkhnSWt5Z3huN3VJM1BDVmxYVHBMcmR2YWZLMUNDM1ZnRkNRMEZ1YWZTc1NTLXl5emU?oc=5
-- 이준 "최미나수와 서로 사랑하는 관계"..공개 열애 후 결별 6년만 깜짝 발언 [니돈내산] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxPLXJ3c0UxMjJwLUtRczNlVXdUMGlLdWVxYzg2WFJoekY2dlN5MEQwWGRfaXQteXFqWm44SU9KR0hEMEktSC1vS0hxOXRqTHRES0tMVlRiVl9ZWmdXb0xhOEI5WHE1VHE1ZWVOUEFJeFhYdDBUX2xwdHFpVTZ1cmdpaw?oc=5
-- 교통사고로 드라마까지 '하차'… 겨우 회복하고 근황 전해진 여배우 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxTFF1WGQ0dEpiUUYzc1pKRWcxeE9LSnpKcVd6aFdQMWRxT3VnNnpyanhOMHhVeDh2WW9pQkFXcWdFREpOVHBNQk9uRU9PWFdtT1BsTXhB?oc=5
-- 앳하트, 새해 컴백 확정…'디어 이브', 1월 18일 발매 (디스패치) https://news.google.com/rss/articles/CBMiSkFVX3lxTE5IYmNNMHB4enFlYkhyN1dFcC1JM0h5bTBqenRDdGdiV1M0SEotVGxMLWhFZEZfbjVmRTJTTWtKLXN1TGtPQzE2VkxB?oc=5
-- 김숙·김종민·신동엽·전현무 맞붙는다…‘KBS 연예대상’ 대상 후보 7인 확정 (매일경제) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBycUNKNVdsdHhYaC1VTGYyWG5HenNveUhscmVBX251dmJzazBtNjdwZ19mZW5vckxXdnozSno3YV9IckRZUkJSRXZaQWFoeFp2Z1BPbWZzM2dQY0JjSGpjRHZpcHF2dw?oc=5
-- 세븐틴 승관, '만렙' 친화력으로 인기 예능 접수..군백기 '삭제' (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE81Rm0xNFdhMW9pdGNfeG1sTXVTMWxveENJNGp1Q0o0T1YwcDhwVm90ak10a3NlblZUdE13d0VPMHlFbTVDNnJ1dENYUExjdDh0ZVNsSQ?oc=5
-- '5세대 심장' 앳하트, 내년 1월 18일 컴백..5개월만 새로운 항해 (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EY25PbnVnR1hGZk1WaS13WlNrM0xPczg5OFA4MUY3d0dqLWZjSFpYVFN0SXo0S09ReVJWUG1BUDc0eVA3dHVaZ0c0d19scFRCbWZTRg?oc=5
-- ‘신인감독 김연경2’ 김세진, 김연경 맞대결에…“비위 맞춰주려고 하는 거 아니니까” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rdUlFRVRhYUdmUE9fVUpaTFdwcGZPWjIyTGdTZWFpNWZxSXlnQnN4OTY3Z3BpcS1OaURfc2l2U2lkQzZLS0h3WVRpSm91ZFVCN1Z5UlFwS3F4M09INmtZUGdrMG00dw?oc=5
-- 유재석, 올해를 빛낸 예능 방송인 15년 연속 1위 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NZkY4RWVRMFoyMS0zc205UGFZelFhdlYwckxEQ21rRHBFbURod2I3N1I0cFJDUUdCNEJtVGRpekc4MVZELVpkU0hTOA?oc=5
-- ‘궁금한이야기Y’ 대전 강도살인 지성오 "이상한 계획 있다"...지인에 언급한 계획은 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tT2pISjdQcWlITVpWZE1ITTJuTW5MSm5HcmRjM29QWnM1RGZfcVVIRUJNQ3pHeS1lQnF4UXFwbWoxSjlpbnJINVBFdnRhaThIaW9DaWVHTHdkNjRUWER3LXBtcm9IUQ?oc=5
-- 초록뱀미디어, 자체 예능 IP 확대 시동…'다산다 컴퍼니' 200만뷰 돌파 (파이낸셜뉴스) https://news.google.com/rss/articles/CBMiWkFVX3lxTE92MWdoSE8tX05KWVg3a3IwUE9EcjhEWDFhdERWMElpWUdaX3FPcmZUdi1odG9IVEdWdFdFWmc3dXVCQ1hZT0xQMVQ3aTBZYXZWdkp2T1V6QTJWQQ?oc=5
-- ‘나솔’ 1기 영호 “드디어 장가간다” 오열 사태 그 후‥100일된 여친과 결혼 발표(아침마당) (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE16Ny1lOUFvZjFQa294cFJCYXo3djBCcjBaUWc5bk1yS1pnUi1nNUdmQkc1cHNDZ2d0RDhTYTVNVjdOWTdObWtSUnhsOFR3UHBNTGxGdXEtQ0wzdUVldFF6aURadjBJdndQ?oc=5
-- 아이유, ‘릴스 테니스’ MV 티저 공개…수줍은 고백 “넌 나 어때” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1dEN4SEVMaUFNS09CZDNGZ004MjF2Y3IyRDF2MWNRV0RMeEEzOGFCemNHRnFqZUtKMHB4YkxDR1VEamRaNkJCdjFqX0lwLU5aY1RfTnZ4Qm5YOTVxTkx0OVNxQVE1dw?oc=5
-- 김숙부터 전현무까지…'2026 KBS 연예대상' 대상 후보 7인 공개 (이데일리) https://news.google.com/rss/articles/CBMigAFBVV95cUxNWnNmWEhKOWYya0dnSzA5aWJRX2NyVWJySDNEcHc0bDJCOURzalRiTzhvSGdqX1hNM0dFRlh4SE5fUll4bGFfeUpzSXZqRHZIU3FYZ3J1Nl93Uy1zTE9samRnXzBTeERWWXRtUkhrbEpWZE5DNUo5cWd6cy0zb0RxcA?oc=5
-- 세븐틴 승관, 예능서 매니저·막내 맹활약 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFA3cF9BNF9SbHAyNTZsSHUwQmY2bWkzcUpYQXFCVmxTNG5ONFhhcDI2UjBxUDdMNFZFUXdIWDBYRkd1UUVGMFFqOS1DMlVCU2xydkszLXhENWJWdUJJWDVEdmxlOUxOeEVmQkV4QjVUOFpqQQ?oc=5
-- [공식] 유재석 대상 못 받는다…성시경→전현무 7人, `2026 KBS 연예대상` 후보 발표 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mOVdxaHpIUEN3azUwSWp1ZWc0N3N4UEQzOGEwc1R2Q19JOV9iTF9rMXNCTjM4M1NQUm01a0M1UlJDaGpXYjdWV1dxS05Cb2NvR2thaW1icThmWm0yejk5MmRveGxjUQ?oc=5
-- 이청아, 교통사고·드라마 하차 후 근황 공개 “근육 5kg 복구, 튼튼해져” (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oUlRDeUhodHF6V1RDcUF2TS00VkpqdFZmWHh4OUNjY0hkZmN5NHdNT09POElzSzk4TUptaE1Eem5xS00wc3B1cGs5LU9POHpDMURLR2NzYk1zUEE?oc=5
-- 코이, 데뷔곡 ‘typing’ 스포티파이 올해의 베스트 트랙 선정 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsaHRHRktVdFRiQXItRXRSYXlsekJ1ZUNGMlc3dzVGbXhTWEV2ZDRiUlRrRWlBQ2ZwRndBdUVyN2EydjYtSTRmUzFxdE5fcU5tR1V0VUZ1NGdmTDJCU3VURU5ZTjcwZw?oc=5
-- 전현무, 주지훈 소비에슈 잇는 무비에슈..장도연이 '도인리' ('MBC 방송연예대상') (미주중앙일보) https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxNmNtdDkzcmRlamVGNWVYS0Nxcmd0V2swT09hMGE3QVI0bmxUWHZUMTlWQmlibGc0UmhTOGd0NExRa2pWRjRteEhycWFXc184X2I2TWhCenlKYkJ4cWttaklB?oc=5
-- ‘하정우♥’ 차정원, 결혼 발표 직접 못한 속내…“기회가 자꾸만 닿지 않아” [전문] (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE5EZS1kS0pnYkVJR2s2MFkzMmdydjF2dzN5ZTlBaGNXemt4d0VsZWFUM2p2S29BeEhzOGg0b1UzUi1QMnNPcHJFS2c2ZVZFbE5icHZVT3Itd0dQSlhvaDZDSEs3VmF1a0xydzdDaXNR?oc=5
-- '무비에슈' 전현무·'도인리' 장도연…'MBC 방송연예대상', '재혼황후' 패러디 (뉴스1) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HZFMzQmhQY1lNU0FlVFItWFg4LWJMSjlBWjZOZWxYWVRJRW1oS3dxRHhjTlVRc181NEZkdlBVSWUtdldYcC1SNEFDa1ZaOEpXRlZiRHNsUVJxeXpoNmQ5Mw?oc=5
-- 세븐틴 승관, ‘김연경2’ 매니저부터 ‘대탈출’ 막내까지…예능 대세 행보 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vX1k4VVhTbFJfb1hxMkFSQ0VOT2pDVWx1TndxZE42UGctOVdjSDUtbWxHUzFRSE1NSGFvZWpNYllHUFdQeEZFUGpVNVlodnlpSmg5UlAtV2YxS0R3bXdfN2JFMWxMZw?oc=5
+- 정은채·김충재, 3년 열애 끝 결별..“서로의 앞날 응원” (브레이크뉴스) https://news.google.com/rss/articles/CBMiR0FVX3lxTE5hY04wYy1QR0ttVFg1bjljWXJpRFR2djJaa1NmT2RBQTF5Y3l6eUxyR0M2cTdOcWtBLVozaTU4VFNWejVmcTRj?oc=5
+- 라붐 출신 정소연, 5개월 만에 이별 발라드로 컴백..'미워도 사랑하니까' (스타뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE1hRklST3B4ZmxJajdGbXZfcElHUnc5ZVFLNTBmanZ6UXRjYnBoN3c1QkZORE92bEFyVHROejBuLW1kTUJlQUZQM3k3N21LZGV4UzU2Q3lPTWNqUk1pSFRtaHhFYXJNMF9kTGd2bzJUcUtEdFY5?oc=5
+- 정은채, 김충재와 3년 열애 끝 결별 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GWk5FZTdYQWxHR3FfZzYwbzcydjFDT0tiTFNvc244Tktsd0tMcDJRZFVNYVRSSFd0eFZfZ0dmOUhOMVRXTGZ5dTJ6dnBKaUh2OTdYUHF4QTkwMGc20gFXQVVfeXFMTTJ1NDB0cjhpXzhrSFBGN3JPSWs5ZDNLV3ZNdUoxSzlQM3VFQ1owWXd2TmQ0Q2NQMHNqTXBnazZ4SDN0a3lPZVFPSXFLeGtHbmlDbWZfMURn?oc=5
+- [보도참고] 마약류 중독자의 회복을 응원하는 웹 드라마 「오늘 하루만」 공개 (서울Pn) https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XRmozcHhrS3VhU2Z6RVdzOUhpa2JFNlBzOWlwLU5jSUY3eWx3RF9lcUI0V1RYZmlONGl5dnBvYUpSdjYtMDhlX3huUUNIVi1kZHVma3BZY1dkdHc1b0VKQS13?oc=5
+- 올해 웨이브 최다 시청 콘텐츠 '나 혼자 산다'…오리지널 예능도 강세 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE9qX2Fxc0JVN29JM0lVQ2xpV3hXNzN0V3JBUHdfaHJqdmlYbjJnOFY0RGpBUjUweEJnZU16R0xxcWUxdHIzVV9kZi1FakJacUpOc3BxYm1sOGFycUJtT0xkbGdTYWlOX1BXMW1nZXNTZ0h3M3Ux?oc=5
+- 박서진x성시경, 생애 첫 'KBS연예대상' 도전⋯신동엽, 네번째 수상할까 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0WHRJczBZMERFajM5M3FyOUQtdzA4S0JhaDAtRGd5QkYwLVYtRk1HZkJRdjAtQTNpWFBNa241NkltSFdIZVN5Wmk1Q3hjREU?oc=5
+- 정은채·김충재, 3년 열애 끝 결별…"서로 앞날 응원하기로" (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzUUFqTmRfNXA1QnUtYXZoaUY1TFFTX2dEUGstR0RuYUhnbEg2WmZJeG91M1ZsUUpQVGlaMEZNZXFEOXVkeC0tQVZVTi01RlB5eU9EVUstSXFHV29wSFpFNEV3?oc=5
+- 정은채·김충재, 3년 열애 끝 결별…“응원하는 동료로” (YTN star) https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4N0Z6RzFHeE5GQjljb1hPQ1N2RC1vX0pwdWk5eGdYdVUwUmtiZGk3dFA2b29UM2xNcWd1bmtSSXQ2bnAwSm9USk5xbFVDUUVleGt3QUR4Z3pzS3NNTHNJ?oc=5
+- [공식] 정은채·김충재 결별…공개 열애 2년 9개월 만 (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE1wNjJ6LWJYTmwtNnUzWHZ4MTNINDhDZWQxdFdQcW40aFA5WW5yVVJDYWJsS3ZEcGd2cXMySGZKejVmS243X0pNeDI0dldpTk13dWZIMzZJMHg4RTdPUXBVaE5CNUhyNW5neFVPZ0RR?oc=5
+- 볼보차, SBS 드라마 '굿파트너2'에 XC90·EX30 크로스컨트리 지원 (지피코리아) https://news.google.com/rss/articles/CBMiakFVX3lxTE9ybWZtZm1UbFloSEhDZU5TVFZkQ1JySzFkODYzWGZYVGxRS19DZnZVUWlISE82dWNkd1d6c09JUkZrU29vLS01aWxxamZsRS1QOGxFcWhDSU9XMTlLYW90NFI1czlNd1pZQUHSAW5BVV95cUxQQlVxNHl6SGMwb25xNUYxbkpyNExMbHFHTXYtOU1QaTFFSHpjSGhWaEZITlI0Sk5oc0JJVlJJZDdXMmRRSUZXZC1Ja0w2R3QtU1Noby04OFNDRXcwTUxfRGR6QnZINlotYXhxVzJJQQ?oc=5
+- 박서진→성시경 등 ‘2026 KBS 연예대상’ 대상 후보 (비즈엔터) https://news.google.com/rss/articles/CBMicEFVX3lxTE5la0NibWRpNVYwSjFhdEUza3ZkRUo3RHYwamY0T2otNFVjdzU5clZuZ2s0cVFHTkdqQURxTmgwZFhHcTFfQ244WUt5WW9sbVRfaWZpaGowODd1bzZUazc1dm1keG5SSXVNdnNoRjNOa2w?oc=5
+- [공식] 'KBS 연예대상' 후보 쟁쟁하다…김숙·김영희·김종민·전현무·신동엽·성시경·박서진, 트로피 두고 격돌 (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxOT1dzOHczeDh5OFpvUVlQYmlpNTVBa29aUkRRWHNwOE5iWXU4ZFEwckdhUUwxSEpta1EtUHlObThBT2FXTWpKN09xblYzMlU5Q1pfQmZndEdWd09nTG1EUUdGNzlQV1RZUEpFYWR6MmZsdEdldHM2VjJmbHBjYkhSZ3Z1c1VUbV8xbk1yemN1QQ?oc=5
+- '하정우♥' 차정원, 결혼 후 뒤늦은 자필편지 "먼저 알리지 못해 아쉽고 속상"[전문] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFB5OWVJcW5oQ050ajBhamRlSk1KU0Z1Y1d4VmExY0FOMFRqdE9sc1daaW92bl9sczllSEJPT2VDY1Nsam9MU0s4cVp6MTltR1JPeU9ldkZ1OFQyMzhvSDZnRkJHSUw4QWMybWROTWRQdGg?oc=5
+- 엑소 카이·세훈→피원하모니 인탁·지웅...JTBC ‘산타셰프’, 오늘(18일) 방송 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tY0hRd08wWFphMVhueUtuYmNMNGJzQ01Ga0wzNkhDOUJ1cWU2bzUxUDRSYWlUZDg1aW1lMDhfWkIxOEZQSGZnMjEzRzlsdmozTktYQ0l6Z1FaOXdGMEUtbEpDLUxNdw?oc=5
+- "이미 배부르다"…올림픽 금메달 커플, 연말 가요 프로그램 심사위원 선정에 갑론을박 [MHN:글로벌] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNmlyazJybVBYUFVjTVo4SDkyU3BTcllBaDVIYWRlZFZSYmR0NVlrb21qZUZvbXgydWwwSjRjbVRaNDQ3YWt1bFFXSWRNT1J3eTYtY1BlXzRveUdGYzNKQWpwQQ?oc=5
+- 차정원, 하정우와 결혼 후 속내 "직접 전하고 싶었는데 속상해” (미디어파인) https://news.google.com/rss/articles/CBMibkFVX3lxTE9sV29OODVFd05XOHo3dzR1QklFRUQ5ZkNHWkFLZ2U2MmRvUEpaUW0zOHJpYndUVlVNdDNXZlJVZmZTYTIxQ2NzZ1p1OUtLaEhMZ0VMZV9GWExjanpNZFNCdFdDWmViTjRTbUZBVzdn?oc=5
+- 정은채·김충재, 공개 열애 2년 9개월 만에 결별…“서로의 길 응원” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fTU9XeTRFamtKMzAtdVlNbl9xTGQzUnJnam1ES1FMRWg5NDdBYWhWZGZreXNBN2s2enlGemtjMHRDbnpjdElaOHBUN3hsZFhnTWM4Sml2R1N1Sk1vSkQ4WEZ3NVE2dw?oc=5
+- 세븐틴·투바투·엔하이픈 참여…하이브 스탠에이, 16개 국가·지역 차트 정상 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LVTdJd2VLN0FSM2VNTVc3LWlBYTJMLVRtQlRRbXZJNzBadHdRclJrNVNsVHRaVXpZY25UeFMzOUVPLWpWNjEwN3Z5ell6QmFreWE4eEI1QVhSWGpGZzZZeUVHQWxGZw?oc=5
+- 정은채·김충재, 열애 3년 만에 결별… "서로의 앞날 응원" (한국일보) https://news.google.com/rss/articles/CBMibkFVX3lxTE4tVEJZa0VsZzBUeUYyTHBSYW84cndNQjVVQkoxLTdpeGZLQkpUSTBNbERMaTFCb0swbnI2WVBFZldhUWFxUTBLNm4ya2FZQ0JwRXN6MGh1dnFXeXQ1Skh4ckhrQnpZUXBpdVAwM0xR0gFzQVVfeXFMTzF6VnoxVXRqNlZNSHJZYU1HOXNDYW9tb1JqcjlBOWF4dU4tRVNOX2lvblRSekRrbG43UnVleTZUVTl2OUwzY0N6T0c3TFZuUXo4ZWpibGhYSXltTW1wcWV5UXZLaXFYMS03Vkwwb0xwRXRGdw?oc=5
+- [막 시청률] '뜨거운 안녕' 10년 꿈의 마침표…최종회 1.2%의 뭉클한 작별 (씨네플레이) https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wV2M1RjROU0tpSmxhV24yaDhyX1FPdnFSNFVzTDJXX2dsQ1Q2MUtBT1lhSHlJWUpyaW9aUVhxNHY1dUk1QzFWM3dJNk1pem1KOXBxLTl1NG9WZG8?oc=5
+- [공식]정은채·김충재, 결별…3년 열애 마침표 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxQZlRTWUgyNk45M3o1ekU3TzZoUU1fRjlTaVVWMVVFR0FKeGxvMDJha1c3RXZNcWpjakhndzZIZndIUTRna3lrandRbzRCS2dDenQxY1NfMTRtV1Z6WnhmMU90THl4bzg5Q1NXMUM5V3RVQzVIZnZWTjdIU0dwVm1LYTB0Nk8?oc=5
+- [공식] 정은채·김충재, 3년 열애 마침표…동갑내기 커플 결별 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TOVQ0cUVhUEE5cEVrcWJEWkF2WmxlVndyREtKa3F0TUJSMnZ6RkRLLUtaNnFDVkpjMnItRVpRQVBkdnpDZ0hSYXJWRFhJaWNtVkphbUlRUFozYjQ?oc=5
+- 정은채·김충재, 열애 3년만 결별 "앞날 응원하기로"(공식) (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NVklHWmg5SW03cDRTNmQzOFhUNHZDckxQY2I2Y1VHdDNfczZZNXBmY0NwYXZ4LTJNQmVwVmRLT3RCaXBWTWVmbHFuMnNOc0k?oc=5
+- "시청자가 원하는 대로"…'1박 2일', 최고의 프로그램상 공약 걸었다 (지피코리아) https://news.google.com/rss/articles/CBMiakFVX3lxTE4yS3ZmV2tjemhDQ0hTRkkxdWZHc3ZJVl9QeTBpU29uenVRVjVtcU9fWWR3ZkV4d2lGQi1aeU96eEc5Um9KalJqY1JvTUFuX1M3OFRUYWVNX0pWSjlZRzhZcnFZMjRFNXU2OHc?oc=5
+- tvN 드라마 '뜨거운 안녕' 종영…최종회 시청률 1.2% (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ySEkxOEZkYkdIRVZ6UmZXaHhJVHBnLXdPMTZGeGxWcVhOeFMtNXJiby0xVmtuUTRCN2UyRDRNWnZOX3VkcE1aWGZocw?oc=5
+- ‘1박 2일’ 멤버들 "이기택 연예대상 신인상 자격 충분" (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDRHJETU1aSHRvRHZuSGVVMmFhZ3hHTjdYVmNTdW04VkU5MlVuYy12dVg3d29Pc2lnc1NySFNqQVRpWXdlRi0taGt6MEdXXzJIbUNwNW53?oc=5
+- 정은채·김충재, 3년 열애 마침표 "응원하는 동료로 남기로"[공식] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFB5bVQwUU84WENPMnQyVENpSG9zYW1ram5TaTNzQUJXS0xmUG5yYVcta2FzajRPbkZ2QkVfZHE4MVpWd0FydENiYXdjT3pGRkJ0U2RnbHFuMlozRFo5TUplaHVNZzFQU1JpZUZ1dC1ZLVE?oc=5
+- 정은채·김충재, 열애 3년만 소원해져 '결별'.."서로 응원하기로"[공식] (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxNQnRGNVg1S1ZNRWFIMHhfUjZvYnNacHo2ckRtTEYxUjZKbGhxbWdCRnJtaF9zX2ZuUGxjRlhqUFZ1ZEtXTVo3UXNSc1NObFg1TkxDRktKbFd1cVF2ZmRVWTctdWZxcUJldU51RVozVjU4MmlrNkVBNVhjR2VqQkl4VFM2bS0yaGFuX2pydF82SjNNUTjSAacBQVVfeXFMUGNyZTlpY2FMeVh2YXlNQi1MRzFHMU50Y3BLQUxWUF9Bb0JzLVgxbURkeW9BanJPcDF2NC0zSm1jc0YtVGZSLURJU2dwYUxiZGxTOHBSbm10cV9Eb2RnUHJuWURycXQ0aXk3bzRqS1FpUUxHTFVLbEQ4ckZqNXFGT0VqdjVGV0dMcmF5d3pUczNLcHZVQWRvVG9zbTR3Vk9QZEpkcm1pY3M?oc=5
+- ‘마흔 앞둔’ 유이, 공개열애 2회 끝낸 후…“먼저 대시했다가 차여” (앳스타일) https://news.google.com/rss/articles/CBMiakFVX3lxTE1iS1FKRlhJTHA1aXRobDhnTHF5dDdpR1Q1MVNlR1ZHWlVXc1Z6VmRKQ01FOEpjdWNGYVp1ZHpWeFBtYy11Q2pHM0dmcTlzYXR4VlVFVG1LZjlwankydlVSZE4zdlhMN2RnUmfSAW5BVV95cUxNdVpiOEhlRWQ4UjRzNU15bGhPd1Y3UVpVdkxILW1wblJSbU11bzBUeHFiLU5QeWVvMVhkZnQtS1FtbFdqdVV3NUl0a0k0R3hMVWVGSjV0YjJXNXptVVI5SGlWUUIxYVpPb1l2UVhaZw?oc=5
+- 볼보코리아, SBS 금토드라마 '굿파트너2'에 XC90·EX30 크로스컨트리 등 주요 모델 지원 (글로벌이코노믹) https://news.google.com/rss/articles/CBMihAFBVV95cUxPdFRsUmw0YTBRVXF4ekdJU0FSVnNLaE1rRjZvRzdCSGdId3FqRXFKbWktaXljTW0xS0xsYk93V1hCSHNYbmtPS3dfZ0FlcWxQUlFZQ1Z5MGRGQzhvUlFENEs3YUg0Umh4S0pxUDh1R1c0VzJXVDBDd0pUT3dtYW1IRkZGWWQ?oc=5

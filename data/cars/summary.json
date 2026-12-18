@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T09:08:32.931550+09:00",
+ "updated": "2026-12-18T10:10:45.266637+09:00",
  "hot": [
   {
    "name": "싼타페",
-   "count": 44,
+   "count": 63,
    "prev": 2,
-   "rise": 6,
+   "rise": 54,
    "moto": false,
    "why": [
     "출시"
@@ -15,7 +15,7 @@
    "name": "아이오닉 3",
    "count": 15,
    "prev": 0,
-   "rise": -33,
+   "rise": 16,
    "moto": false,
    "why": []
   },
@@ -23,7 +23,7 @@
    "name": "셀토스",
    "count": 12,
    "prev": 3,
-   "rise": -24,
+   "rise": 9,
    "moto": false,
    "why": [
     "출시"
@@ -33,7 +33,15 @@
    "name": "A6",
    "count": 6,
    "prev": 0,
-   "rise": -26,
+   "rise": 5,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "쏘렌토",
+   "count": 3,
+   "prev": 0,
+   "rise": 7,
    "moto": false,
    "why": []
   },
@@ -41,7 +49,7 @@
    "name": "G80",
    "count": 3,
    "prev": 0,
-   "rise": -35,
+   "rise": 24,
    "moto": false,
    "why": [
     "출시"
@@ -51,23 +59,25 @@
    "name": "EX30",
    "count": 3,
    "prev": 0,
-   "rise": -27,
+   "rise": 3,
    "moto": false,
    "why": []
   },
   {
-   "name": "쏘렌토",
+   "name": "아반떼",
    "count": 2,
    "prev": 0,
-   "rise": -29,
+   "rise": -3,
    "moto": false,
-   "why": []
+   "why": [
+    "중고차 시세"
+   ]
   },
   {
    "name": "렉스턴",
    "count": 2,
    "prev": 0,
-   "rise": -37,
+   "rise": -11,
    "moto": false,
    "why": []
   },
@@ -75,16 +85,8 @@
    "name": "GV80",
    "count": 2,
    "prev": 0,
-   "rise": -35,
+   "rise": -1,
    "moto": false,
-   "why": []
-  },
-  {
-   "name": "CBR",
-   "count": 2,
-   "prev": 0,
-   "rise": -28,
-   "moto": true,
    "why": []
   }
  ],

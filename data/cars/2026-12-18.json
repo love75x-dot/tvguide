@@ -1,7 +1,895 @@
 {
  "date": "2026-12-18",
- "updated": "2026-12-18T09:08:32.931550+09:00",
+ "updated": "2026-12-18T10:10:45.266637+09:00",
  "articles": [
+  {
+   "title": "日 도쿄 택시 내년부터 '레벨4 자율주행 '…2030년 전국 대중교통",
+   "link": "https://biz.sbs.co.kr/article_hub/20000353647?division=NAVER",
+   "t": "2026-12-18T10:17:00+09:00",
+   "by": "biz.sbs.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차 , 부분변경 '더 뉴 싼타페' 계약 시작…글레오 AI·차세대 하이브...",
+   "link": "https://www.widedaily.com/news/articleView.html?idxno=306649",
+   "t": "2026-12-18T10:16:00+09:00",
+   "by": "widedaily.com",
+   "tags": [
+    "현대",
+    "판매·순위"
+   ],
+   "cars": [
+    "싼타페"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[시승] 현역의 여전한 감동, BMW M340i",
+   "link": "http://autotimes.co.kr/detail.php?number=690446&thread=27",
+   "t": "2026-12-18T10:16:00+09:00",
+   "by": "autotimes.co.kr",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "순찰로봇에 AI CCTV까지…부산 최초 산업단지의 '안전 혁신'",
+   "link": "https://www.nocutnews.co.kr/news/6623886?utm_source=naver&utm_medium=article&utm_campaign=20261218101600",
+   "t": "2026-12-18T10:16:00+09:00",
+   "by": "nocutnews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "케이카, 내년 중고차 시장 ‘저가 강세’ 전망…카니발·아반떼 세대교...",
+   "link": "https://biz.heraldcorp.com/article/10973708?ref=naver",
+   "t": "2026-12-18T10:15:00+09:00",
+   "by": "biz.heraldcorp.com",
+   "tags": [
+    "기아",
+    "전기차"
+   ],
+   "cars": [
+    "아반떼",
+    "카니발"
+   ],
+   "flags": [
+    "중고차 시세"
+   ],
+   "moto": false
+  },
+  {
+   "title": "코스관리팀 인력난 해법은 '틀에 박힌 일과보다 유연한 근무제도'",
+   "link": "http://www.golfin.co.kr/news/articleView.html?idxno=8066",
+   "t": "2026-12-18T10:10:00+09:00",
+   "by": "golfin.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대 자동차 , '더 뉴 싼타페' 계약 개시...가솔린 3856만원·하이브리드 ...",
+   "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108946",
+   "t": "2026-12-18T10:08:00+09:00",
+   "by": "womentimes.co.kr",
+   "tags": [
+    "신차"
+   ],
+   "cars": [
+    "싼타페"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대 차, '커스터머 GT 레이싱' 진출…고객팀 전용 'Project N GT' 개발",
+   "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94029",
+   "t": "2026-12-18T10:08:00+09:00",
+   "by": "worktoday.co.kr",
+   "tags": [
+    "현대",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[부산소식]부산 첫 산업단지의 재탄생···AI·로봇으로 안전망 구축 외",
+   "link": "https://daily.hankooki.com/news/articleView.html?idxno=1436799",
+   "t": "2026-12-18T10:06:00+09:00",
+   "by": "daily.hankooki.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "포스텍 연구팀, CVPR·NeurIPS 논문 3편…'현실에 강한 AI' 기술 개발",
+   "link": "https://www.kpinews.kr/newsView/1065574740568076",
+   "t": "2026-12-18T10:06:00+09:00",
+   "by": "kpinews.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[테크家] HBM ⑤ㅣ 마이크론 1분기 매출 636억달러 사상 최대…HBM 완판·...",
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637361",
+   "t": "2026-12-18T10:04:00+09:00",
+   "by": "cbci.co.kr",
+   "tags": [
+    "신차",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "美 의회, 중국차에 최소 15년 빗장⋯트럼프 서명만 남았다",
+   "link": "https://www.etoday.co.kr/news/view/2662566",
+   "t": "2026-12-18T10:04:00+09:00",
+   "by": "etoday.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "최대 312만원↑⋯ 현대차 신형 싼타페 3856~5289만원",
+   "link": "https://www.viva100.com/article/20261218500140",
+   "t": "2026-12-18T10:02:00+09:00",
+   "by": "viva100.com",
+   "tags": [
+    "신차"
+   ],
+   "cars": [
+    "싼타페"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "내년 상반기 예금 토큰으로 결제·송금 … “혜택 적어” 지적도",
+   "link": "https://biz.chosun.com/stock/finance/2026/12/18/5S6XIVK3VNHSXJNL72SIU5NLUA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "t": "2026-12-18T10:01:00+09:00",
+   "by": "biz.chosun.com",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대 차 '더 뉴 싼타페' 계약 개시…AI·안전 사양 기본 적용",
+   "link": "http://www.srtimes.kr/news/articleView.html?idxno=220731",
+   "t": "2026-12-18T10:00:00+09:00",
+   "by": "srtimes.kr",
+   "tags": [
+    "현대"
+   ],
+   "cars": [
+    "싼타페"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[영상] 문경시, 3대 현안사업 추진 방향 발표…시민 안전·재정 건전성 ...",
+   "link": "https://daily.hankooki.com/news/articleView.html?idxno=1436766",
+   "t": "2026-12-18T10:00:00+09:00",
+   "by": "daily.hankooki.com",
+   "tags": [
+    "리콜·결함"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "“AI가 뚫었다” 우리은행 1만4000건 유출…금융권 해킹 8곳 확산",
+   "link": "https://www.sedaily.com/article/20128307?ref=naver",
+   "t": "2026-12-18T09:58:00+09:00",
+   "by": "sedaily.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "자율주행 골든타임 1~2년…정부, 2029년 ‘5억㎞ 실증’ 승부수",
+   "link": "https://www.sedaily.com/article/20128303?ref=naver",
+   "t": "2026-12-18T09:57:00+09:00",
+   "by": "sedaily.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "쏘렌토 추격 나선 싼타페…가격차는 4배로",
+   "link": "http://www.4th.kr/news/articleView.html?idxno=2124453",
+   "t": "2026-12-18T09:56:00+09:00",
+   "by": "4th.kr",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "업계 이슈",
+    "판매·순위"
+   ],
+   "cars": [
+    "싼타페",
+    "쏘렌토"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "'제조업의 교과서' 토요타, 이젠 중국에 한 수 배운다",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=02364886645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "t": "2026-12-18T09:56:00+09:00",
+   "by": "edaily.co.kr",
+   "tags": [
+    "신차",
+    "전기차",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "AI 열풍에 달러 8주 연속 강세…2014년 이후 첫 과열 신호",
+   "link": "https://www.sedaily.com/article/20128300?ref=naver",
+   "t": "2026-12-18T09:56:00+09:00",
+   "by": "sedaily.com",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[사이언스 리포트] 이정효 'IEEE AP-S 펠로십'·이상엽 교수 '아시아 합성...",
+   "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907249",
+   "t": "2026-12-18T09:56:00+09:00",
+   "by": "newsworks.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "삼성전자, 美 테일러 투자 최대 181조로 확대…첨단 팹 3기 신설",
+   "link": "https://www.sedaily.com/article/20128301?ref=naver",
+   "t": "2026-12-18T09:56:00+09:00",
+   "by": "sedaily.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "中, EU기업 3곳 보조금 예비조사…무역갈등 속 공정경쟁 제기",
+   "link": "https://www.yna.co.kr/view/AKR20261218047900083?input=1195m",
+   "t": "2026-12-18T09:53:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [
+    "보조금"
+   ],
+   "moto": false
+  },
+  {
+   "title": "몸값 높아진 더 뉴 싼타페…‘뼈다귀 램프’ 버리고 3856만원부터",
+   "link": "https://www.hani.co.kr/arti/economy/car/1292584.html",
+   "t": "2026-12-18T09:52:00+09:00",
+   "by": "hani.co.kr",
+   "tags": [
+    "신차",
+    "현대"
+   ],
+   "cars": [
+    "싼타페"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대 차 '더 뉴 싼타페' 계약 시작…3856만 원부터",
+   "link": "https://www.nocutnews.co.kr/news/6623856?utm_source=naver&utm_medium=article&utm_campaign=20261218095200",
+   "t": "2026-12-18T09:52:00+09:00",
+   "by": "nocutnews.co.kr",
+   "tags": [
+    "현대"
+   ],
+   "cars": [
+    "싼타페"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "충남연구원, AI 국방로봇 육성 전략 발표",
+   "link": "https://cc.newdaily.co.kr/site/data/html/2026/12/18/2026121850025.html",
+   "t": "2026-12-18T09:52:00+09:00",
+   "by": "cc.newdaily.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "운전자 없는 택시·버스 달린다...일, 내년 도쿄 등서 레벨4 자율주행 시...",
+   "link": "https://www.ytn.co.kr/_ln/0104_202612180951025246",
+   "t": "2026-12-18T09:51:00+09:00",
+   "by": "ytn.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "부산시, 서부산밸리 통합관제센터 구축…AI·로봇으로 산단 안전관리 강...",
+   "link": "https://www.cnbnews.com/news/articleView.html?idxno=1029082",
+   "t": "2026-12-18T09:50:00+09:00",
+   "by": "cnbnews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "KT, 엔비디아와 AI 기반 핵심 기술 연구개발 협력",
+   "link": "https://www.econotelling.com/news/articleView.html?idxno=21847",
+   "t": "2026-12-18T09:50:00+09:00",
+   "by": "econotelling.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "INFERTRON 개발, 0.5W로 실시간 영상 인식 AI 구동 성공",
+   "link": "http://www.engjournal.co.kr/news/articleView.html?idxno=4097",
+   "t": "2026-12-18T09:48:00+09:00",
+   "by": "engjournal.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "2027년 세계경제는 회복 기대 속 '5대 복병' 주목…AI·전쟁·고금리 변...",
+   "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103455",
+   "t": "2026-12-18T09:48:00+09:00",
+   "by": "newsian.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차, 중형 SUV 왕좌 탈환 시동…확 달라진 싼타페 3856만 원부터",
+   "link": "https://www.g-enews.com/view.php?ud=20261218093430862112616b072_1",
+   "t": "2026-12-18T09:46:00+09:00",
+   "by": "g-enews.com",
+   "tags": [
+    "신차",
+    "현대"
+   ],
+   "cars": [
+    "싼타페"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "美 상원 이어 하원도 중국차 금지법 가결… 자율주행 SW·통신 장비도 겨...",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723664",
+   "t": "2026-12-18T09:46:00+09:00",
+   "by": "digitaltoday.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "보호구역서 오토바이 몰다 아이 친 외국인 유학생…벌금",
+   "link": "https://www.newsis.com/view/NISX20261218_0003914481",
+   "t": "2026-12-18T09:44:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "아파트 배달 오토바이 출입 제한 요건 법제화 추진",
+   "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113538",
+   "t": "2026-12-18T09:44:00+09:00",
+   "by": "aptn.co.kr",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "충남연구원, 제6회 국방로봇학회서 '충남도 정책 특별세션' 개최",
+   "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=520456",
+   "t": "2026-12-18T09:40:00+09:00",
+   "by": "newsworker.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "미국, 정제용 원유 중구 수출 초기단계 논의 개시",
+   "link": "https://www.yna.co.kr/view/AKR20261218024600009?input=1195m",
+   "t": "2026-12-18T09:39:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차, '더 뉴 싼타페' 출격에 'GT 레이싱' 진출까지…대중성·고성능 ...",
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=144702",
+   "t": "2026-12-18T09:38:00+09:00",
+   "by": "popcornnews.net",
+   "tags": [
+    "신차",
+    "현대"
+   ],
+   "cars": [
+    "싼타페"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "\"로봇주 비싸서 못 샀는데\"... 지금 개미들 싹쓸이 중인 자동차 부품주",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515593",
+   "t": "2026-12-18T09:38:00+09:00",
+   "by": "pinpointnews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "버넥트, 경북교육청에 14억 원 규모 교육훈련장비 공급",
+   "link": "https://www.seoul.co.kr/news/economy/2026/12/18/20261218500040?wlog_tag3=naver",
+   "t": "2026-12-18T09:38:00+09:00",
+   "by": "seoul.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "완성차 '주춤', 부품 '질주'…로봇이 바꾼 자동차株 지형도",
+   "link": "https://www.imaeil.com/page/view/2026121809320924265",
+   "t": "2026-12-18T09:36:00+09:00",
+   "by": "imaeil.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "한미회담 하루 앞두고…트럼프 \"韓·대만에 뺏긴 반도체 되찾고 있어\"",
+   "link": "https://www.newsis.com/view/NISX20261218_0003914221",
+   "t": "2026-12-18T09:36:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "일본, ‘레벨4 자율주행 ’ 대중교통 확대…“인력 부족 해결”",
+   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742391&ref=A",
+   "t": "2026-12-18T09:35:00+09:00",
+   "by": "kbs.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "2300억원 예상에 1조6000억원 청구…현대모비스, 사업 재편에 승부수",
+   "link": "https://www.greened.kr/news/articleView.html?idxno=357883",
+   "t": "2026-12-18T09:33:00+09:00",
+   "by": "greened.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차 '더 뉴 싼타페' 계약 시작…\"3856만원부터 5239만원까지\"",
+   "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907234",
+   "t": "2026-12-18T09:32:00+09:00",
+   "by": "newsworks.co.kr",
+   "tags": [
+    "신차",
+    "현대",
+    "전기차",
+    "판매·순위"
+   ],
+   "cars": [
+    "싼타페"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "‘ 신차 급 변신’ 싼타페, 시작가 200만원 올라…3856만원부터",
+   "link": "https://www.ddaily.co.kr/page/view/2026121809264273345",
+   "t": "2026-12-18T09:32:00+09:00",
+   "by": "ddaily.co.kr",
+   "tags": [
+    "신차",
+    "현대"
+   ],
+   "cars": [
+    "싼타페"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "국내 디지털헬스 시장 9조 돌파, 양적 팽창 속 개별기업 자생력 확보 과...",
+   "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019254",
+   "t": "2026-12-18T09:32:00+09:00",
+   "by": "bosa.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "\"토요타 안방에 넥쏘 깃발\" 현대차, 日 최대 택시업체 일본교통에 수소...",
+   "link": "https://www.theguru.co.kr/news/article.html?no=111253",
+   "t": "2026-12-18T09:30:00+09:00",
+   "by": "theguru.co.kr",
+   "tags": [
+    "신차",
+    "현대"
+   ],
+   "cars": [
+    "넥쏘"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차, '더 뉴 싼타페' 계약 시작…3천856만 원부터",
+   "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125720",
+   "t": "2026-12-18T09:30:00+09:00",
+   "by": "bbsi.co.kr",
+   "tags": [
+    "신차",
+    "현대"
+   ],
+   "cars": [
+    "싼타페"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "EU마저 뚫은 테슬라 자율주행…韓 겨냥 압박 강해진다",
+   "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450260",
+   "t": "2026-12-18T09:30:00+09:00",
+   "by": "einfomax.co.kr",
+   "tags": [
+    "수입차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "할리데이비슨 컬렉션스, ‘곤조TV’ 손잡고 남성 겨울 패션 공략",
+   "link": "https://www.fashionbiz.co.kr/article/231973",
+   "t": "2026-12-18T09:30:00+09:00",
+   "by": "fashionbiz.co.kr",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [
+    "할리데이비슨"
+   ],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "日, '레벨4 자율주행 ' 대중교통 확대키로…\"운전인력 부족 해결\"",
+   "link": "https://www.yna.co.kr/view/AKR20261218042700073?input=1195m",
+   "t": "2026-12-18T09:29:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대모비스가 끌어주고 인포뱅크가 밀어주고…스마트카 대장주 드디어...",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515578",
+   "t": "2026-12-18T09:26:00+09:00",
+   "by": "pinpointnews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "버넥트, 경북교육청에 '로봇·AI·XR 융합' 교육훈련장비 공급",
+   "link": "https://www.mt.co.kr/stock/2026/12/18/2026121808364372656",
+   "t": "2026-12-18T09:24:00+09:00",
+   "by": "mt.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차 , 더 뉴 싼타페 계약 시작…가솔린 3856만원부터",
+   "link": "https://www.jasm.co.kr/news/view/328554/?sc=Naver",
+   "t": "2026-12-18T09:22:00+09:00",
+   "by": "jasm.co.kr",
+   "tags": [
+    "현대"
+   ],
+   "cars": [
+    "싼타페"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "'양극재 외길' 에코프로·엘앤에프, 포스코퓨처엠과 격차 커졌다",
+   "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725084",
+   "t": "2026-12-18T09:22:00+09:00",
+   "by": "newsfreezone.co.kr",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "【데일리 ESG 정책 브리핑】2040년 원전 발전비중 30~50% 미만 권고·순환...",
+   "link": "https://www.impacton.net/news/articleView.html?idxno=31181",
+   "t": "2026-12-18T09:22:00+09:00",
+   "by": "impacton.net",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차 '더 뉴 싼타페' 가솔린 3856만원·하이브리드 4314만원부터",
+   "link": "https://www.etnews.com/20261218000092",
+   "t": "2026-12-18T09:21:00+09:00",
+   "by": "etnews.com",
+   "tags": [
+    "현대"
+   ],
+   "cars": [
+    "싼타페"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[EU자유무역] EU ‚메이드 인 유럽' 분류 기준서 한국 자동차 부품은?",
+   "link": "https://www.greened.kr/news/articleView.html?idxno=357867",
+   "t": "2026-12-18T09:21:00+09:00",
+   "by": "greened.kr",
+   "tags": [
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차, 상품성 강화한 '더 뉴 싼타페' 판매 돌입…3856만원부터",
+   "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94019",
+   "t": "2026-12-18T09:20:00+09:00",
+   "by": "worktoday.co.kr",
+   "tags": [
+    "신차",
+    "현대"
+   ],
+   "cars": [
+    "싼타페"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차, 포르쉐 출신 '잉고 알버스' 유럽 R&D 수장 영입…전동화·ADAS 재...",
+   "link": "https://www.theguru.co.kr/news/article.html?no=111242",
+   "t": "2026-12-18T09:20:00+09:00",
+   "by": "theguru.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대모비스, 1.6조원 주식매수청구에도 램프사업 예정대로 분할 추진",
+   "link": "https://www.sentv.co.kr/article/view/sentv202612180037",
+   "t": "2026-12-18T09:20:00+09:00",
+   "by": "sentv.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차, 3년 만에 확 달라진 '더 뉴 싼타페' 판매 개시",
+   "link": "https://www.newsinside.kr/news/articleView.html?idxno=5074192",
+   "t": "2026-12-18T09:16:00+09:00",
+   "by": "newsinside.kr",
+   "tags": [
+    "신차",
+    "현대"
+   ],
+   "cars": [
+    "싼타페"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "EU, ‘메이드 인 유럽’서 한국산 부품 빼나 [ESG 뉴스 5]",
+   "link": "https://magazine.hankyung.com/business/article/202612188013b",
+   "t": "2026-12-18T09:16:00+09:00",
+   "by": "magazine.hankyung.com",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차, '더 뉴 싼타페' 계약 개시…가솔린 3856만원부터",
+   "link": "https://www.businessplus.kr/news/articleView.html?idxno=121672",
+   "t": "2026-12-18T09:14:00+09:00",
+   "by": "businessplus.kr",
+   "tags": [
+    "신차",
+    "현대"
+   ],
+   "cars": [
+    "싼타페"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[해외브리핑] 中​​​​​​​ 탄소배출량, 10년 만에 감소 전망…'28년...",
+   "link": "https://www.esgeconomy.com/news/articleView.html?idxno=17820",
+   "t": "2026-12-18T09:14:00+09:00",
+   "by": "esgeconomy.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차, 신형 싼타페 계약 시작...3,856만 원부터",
+   "link": "http://autotimes.co.kr/detail.php?number=690437&thread=27",
+   "t": "2026-12-18T09:12:00+09:00",
+   "by": "autotimes.co.kr",
+   "tags": [
+    "신차"
+   ],
+   "cars": [
+    "싼타페"
+   ],
+   "flags": [],
+   "moto": false
+  },
   {
    "title": "현대차, 차세대 하이브리드 품은 '더 뉴 싼타페' 계약 개시...3856만원부...",
    "link": "https://www.joongangenews.com/news/articleView.html?idxno=572012",
@@ -59,8 +947,8 @@
    "by": "newsis.com",
    "tags": [
     "신차",
-    "현대",
-    "판매·순위"
+    "판매·순위",
+    "현대"
    ],
    "cars": [
     "싼타페"
@@ -207,6 +1095,20 @@
    "moto": false
   },
   {
+   "title": "' 신형 싼타페' 가격 나왔다...3856만원부터, 트림·옵션은 어떻게?",
+   "link": "https://www.mt.co.kr/industry/2026/12/18/2026121808491220632",
+   "t": "2026-12-18T09:04:00+09:00",
+   "by": "mt.co.kr",
+   "tags": [
+    "신차"
+   ],
+   "cars": [
+    "싼타페"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
    "title": "TS·전남광주·나주, 사용후 배터리 안전관리센터 만든다",
    "link": "https://www.fnnews.com/news/202612180856531108",
    "t": "2026-12-18T09:03:00+09:00",
@@ -225,8 +1127,8 @@
    "by": "autotimes.co.kr",
    "tags": [
     "수입차",
-    "전기차",
-    "업계 이슈"
+    "업계 이슈",
+    "전기차"
    ],
    "cars": [],
    "flags": [],
@@ -279,8 +1181,8 @@
    "t": "2026-12-18T09:01:00+09:00",
    "by": "biz.heraldcorp.com",
    "tags": [
-    "전기차",
-    "업계 이슈"
+    "업계 이슈",
+    "전기차"
    ],
    "cars": [],
    "flags": [],
@@ -332,9 +1234,9 @@
    "by": "pointe.co.kr",
    "tags": [
     "기아",
+    "리콜·결함",
     "수입차",
-    "업계 이슈",
-    "리콜·결함"
+    "업계 이슈"
    ],
    "cars": [],
    "flags": [],
@@ -346,8 +1248,8 @@
    "t": "2026-12-18T09:00:00+09:00",
    "by": "kmaeil.com",
    "tags": [
-    "전기차",
-    "업계 이슈"
+    "업계 이슈",
+    "전기차"
    ],
    "cars": [],
    "flags": [],
@@ -741,8 +1643,8 @@
    "t": "2026-12-18T08:35:00+09:00",
    "by": "imaeil.com",
    "tags": [
-    "신차",
-    "수입차"
+    "수입차",
+    "신차"
    ],
    "cars": [],
    "flags": [],
@@ -899,8 +1801,8 @@
    "t": "2026-12-18T08:20:00+09:00",
    "by": "mt.co.kr",
    "tags": [
-    "전기차",
-    "업계 이슈"
+    "업계 이슈",
+    "전기차"
    ],
    "cars": [],
    "flags": [],

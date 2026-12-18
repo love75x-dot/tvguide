@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T09:08:32.931550+09:00",
+ "updated": "2026-12-18T10:10:45.266637+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 41,
+   "count": 42,
    "angles": [
     "부작용",
     "먹는 법",
@@ -12,6 +12,12 @@
     "효능"
    ],
    "items": [
+    {
+     "title": "국내 의료 인프라 집중된 수도권... 혈압· 혈당 인지율은 비수도권보다...",
+     "link": "https://www.kmaeil.com/news/articleView.html?idxno=662702",
+     "t": "2026-12-18T09:56:00+09:00",
+     "by": "kmaeil.com"
+    },
     {
      "title": "“빵 먹으면서 혈당 관리 한다”…잼 대신 ‘이 음식’ 바르면 포만감까...",
      "link": "https://kormedi.com/?p=2926555",
@@ -35,12 +41,6 @@
      "link": "https://kormedi.com/?p=2926414",
      "t": "2026-12-17T19:02:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "“혈당 쑥 내려간다” 식사 중 한두 큰술 먹으면 좋은 ‘이것’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/17/2026121701878.html",
-     "t": "2026-12-17T19:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -125,6 +125,47 @@
      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200617",
      "t": "2026-12-17T11:44:00+09:00",
      "by": "doctorsnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 21,
+   "angles": [
+    "효능",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "갤럭시 워치, 수면 무호흡증 확진자 94%서 이상 징후 감지",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=732524",
+     "t": "2026-12-18T10:16:00+09:00",
+     "by": "cstimes.com"
+    },
+    {
+     "title": "'수면의 질 높여라'…진화하는 슬립테크 시장",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124456",
+     "t": "2026-12-18T09:56:00+09:00",
+     "by": "4th.kr"
+    },
+    {
+     "title": "삼성전자, 갤럭시 워치 수면 무호흡 감지 병원 표준검사 94% 일치",
+     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=276704",
+     "t": "2026-12-18T09:50:00+09:00",
+     "by": "asiaa.co.kr"
+    },
+    {
+     "title": "삼성전자, 갤럭시 워치 수면 무호흡 감지 기능 임상 검증…일상서 조기...",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=157508",
+     "t": "2026-12-18T09:50:00+09:00",
+     "by": "ziksir.com"
+    },
+    {
+     "title": "삼성전자, 갤럭시 워치 수면 무호흡 감지 병원 검사와 94% 일치",
+     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213316",
+     "t": "2026-12-18T09:42:00+09:00",
+     "by": "lcnews.co.kr"
     }
    ]
   },
@@ -215,7 +256,7 @@
   {
    "name": "유방암",
    "kind": "질환·증상",
-   "count": 17,
+   "count": 16,
    "angles": [
     "부작용",
     "에 좋은"
@@ -417,54 +458,19 @@
    ]
   },
   {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 13,
-   "angles": [
-    "효능",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "삼성전자 \"갤럭시 워치, 중등도 이상 수면 무호흡 환자 94% 감지\"",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515528",
-     "t": "2026-12-18T09:04:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "갤럭시 워치, 중등도 이상 수면 무호흡증 94% 감지…삼성전자, 스탠퍼드...",
-     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43295",
-     "t": "2026-12-18T08:38:00+09:00",
-     "by": "aitimes.kr"
-    },
-    {
-     "title": "삼성전자 갤럭시 워치, 수면 무호흡 감지 기능 유효성 확인…미국서 임...",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448857",
-     "t": "2026-12-18T08:36:00+09:00",
-     "by": "econonews.co.kr"
-    },
-    {
-     "title": "갤럭시 워치 수면 무호흡 감지 정확도 높아..병원 검사와 94% 일치",
-     "link": "https://kpenews.com/View.aspx?No=4364540",
-     "t": "2026-12-18T08:32:00+09:00",
-     "by": "kpenews.com"
-    },
-    {
-     "title": "자다가 숨 멎는 ‘수면 무호흡증’… 갤럭시 워치, 환자 94% 잡아냈다",
-     "link": "https://www.mk.co.kr/article/12237437",
-     "t": "2026-12-18T08:28:00+09:00",
-     "by": "mk.co.kr"
-    }
-   ]
-  },
-  {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 11,
+   "count": 12,
    "angles": [
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "국내 의료 인프라 집중된 수도권... 혈압· 혈당 인지율은 비수도권보다...",
+     "link": "https://www.kmaeil.com/news/articleView.html?idxno=662702",
+     "t": "2026-12-18T09:56:00+09:00",
+     "by": "kmaeil.com"
+    },
     {
      "title": "미국뇌졸중협회 \"뇌내출혈, 신속히 진단하고 혈압 치료까지 한 흐름으로...",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632382",
@@ -488,12 +494,6 @@
      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416368",
      "t": "2026-12-17T12:10:00+09:00",
      "by": "monews.co.kr"
-    },
-    {
-     "title": "평택시, 모바일 헬스케어로 허리둘레·혈압 등 건강지표 개선",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468057",
-     "t": "2026-12-16T13:26:00+09:00",
-     "by": "queen.co.kr"
     }
    ]
   },
@@ -621,47 +621,6 @@
    ]
   },
   {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "운동 후 15분 사우나, 운동 만 할 때보다 LDL 콜레스테롤 더 낮아져",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632403",
-     "t": "2026-12-18T08:30:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "“눈에 생긴 콜레스테롤 흔적”… 눈동자 주변 ‘흰 테두리’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/17/2026121701786.html",
-     "t": "2026-12-17T16:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "머크, 먹는 콜레스테롤 치료제 '리프펜드라' 병용요법 임상 3상 성공",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632225",
-     "t": "2026-12-17T15:02:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "운동 후 사우나, 나쁜 콜레스테롤 더 줄인다… '이 경우'엔 금물",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71332",
-     "t": "2026-12-16T20:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "“고기 대신 ‘이 음식’ 자주 먹었더니?”…콜레스테롤 관리에 유리하...",
-     "link": "https://kormedi.com/?p=2925725",
-     "t": "2026-12-16T16:56:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
    "name": "노로바이러스",
    "kind": "질환·증상",
    "count": 7,
@@ -699,6 +658,47 @@
      "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724733",
      "t": "2026-12-16T12:58:00+09:00",
      "by": "newsfreezone.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "운동 후 15분 사우나, 운동 만 할 때보다 LDL 콜레스테롤 더 낮아져",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632403",
+     "t": "2026-12-18T08:30:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "“눈에 생긴 콜레스테롤 흔적”… 눈동자 주변 ‘흰 테두리’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/17/2026121701786.html",
+     "t": "2026-12-17T16:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "머크, 먹는 콜레스테롤 치료제 '리프펜드라' 병용요법 임상 3상 성공",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632225",
+     "t": "2026-12-17T15:02:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "운동 후 사우나, 나쁜 콜레스테롤 더 줄인다… '이 경우'엔 금물",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71332",
+     "t": "2026-12-16T20:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "“고기 대신 ‘이 음식’ 자주 먹었더니?”…콜레스테롤 관리에 유리하...",
+     "link": "https://kormedi.com/?p=2925725",
+     "t": "2026-12-16T16:56:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },
@@ -971,6 +971,41 @@
    ]
   },
   {
+   "name": "우울증",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "고기 종류 따라 달랐다…생선 먹으면 우울증 위험 17% 감소",
+     "link": "https://zdnet.co.kr/view/?no=20261218080815",
+     "t": "2026-12-18T10:10:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "임신 중 불안·우울증, 약물치료보다 방치가 아이에게 더 위험할 수도",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632239",
+     "t": "2026-12-17T15:00:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "제논 우울증 신약 후보, 투약 1주부터 증상 개선…이상반응으로 5명 중...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632078",
+     "t": "2026-12-17T08:36:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "우울증·불면증 유전적 소인 높을수록 코로나19 때 보고한 증상 더 많아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632012",
+     "t": "2026-12-16T17:30:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "코로나",
    "kind": "질환·증상",
    "count": 4,
@@ -1084,34 +1119,6 @@
      "title": "건선성 관절염 환자, 표적치료 받아도 10명 중 8명 치료 목표 미달",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631642",
      "t": "2026-12-15T13:46:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "우울증",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "임신 중 불안·우울증, 약물치료보다 방치가 아이에게 더 위험할 수도",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632239",
-     "t": "2026-12-17T15:00:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "제논 우울증 신약 후보, 투약 1주부터 증상 개선…이상반응으로 5명 중...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632078",
-     "t": "2026-12-17T08:36:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "우울증·불면증 유전적 소인 높을수록 코로나19 때 보고한 증상 더 많아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632012",
-     "t": "2026-12-16T17:30:00+09:00",
      "by": "mdtoday.co.kr"
     }
    ]

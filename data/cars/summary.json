@@ -1,20 +1,21 @@
 {
- "updated": "2026-12-18T17:10:57.665052+09:00",
+ "updated": "2026-12-18T18:08:42.424965+09:00",
  "hot": [
   {
    "name": "싼타페",
-   "count": 43,
+   "count": 42,
    "prev": 2,
    "rise": 54,
    "moto": false,
    "why": [
+    "사전계약",
     "가격 공개",
     "출시"
    ]
   },
   {
    "name": "아이오닉 3",
-   "count": 15,
+   "count": 17,
    "prev": 0,
    "rise": 16,
    "moto": false,
@@ -75,18 +76,18 @@
    "why": []
   },
   {
-   "name": "할리데이비슨",
-   "count": 2,
-   "prev": 0,
-   "rise": -8,
-   "moto": true,
-   "why": []
-  },
-  {
    "name": "EV4",
    "count": 1,
    "prev": 1,
    "rise": -5,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "EV3",
+   "count": 1,
+   "prev": 1,
+   "rise": -1,
    "moto": false,
    "why": []
   }
@@ -94,10 +95,10 @@
  "calendar": [
   {
    "name": "싼타페",
-   "status": "out",
-   "date": "2026-12-16",
-   "title": "[신아일보 tv] 현대 차 '싼타페' 페이스 리프트 출시",
-   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095953",
+   "status": "presale",
+   "date": "2026-12-18",
+   "title": "현대 차 더 뉴 싼타페, 18일 사전계약 돌입",
+   "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506192",
    "moto": false
   },
   {

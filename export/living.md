@@ -1,14 +1,14 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-18 17:10 (한국 시간)
+갱신: 2026-12-18 18:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 267건) · 많이 다룬 방향: 주의, 추천
-- **난방** (계절 살림, 기사 115건) · 많이 다룬 방향: 절약, 주의, 추천
+- **김장** (계절 살림, 기사 268건) · 많이 다룬 방향: 주의, 추천
+- **난방** (계절 살림, 기사 116건) · 많이 다룬 방향: 절약, 주의, 추천
 - **전기요금** (생활비·절약, 기사 21건) · 많이 다룬 방향: 절약
-- **관리비** (생활비·절약, 기사 13건)
+- **관리비** (생활비·절약, 기사 12건)
 - **동파** (계절 살림, 기사 10건)
-- **인테리어** (인테리어·가구, 기사 10건)
+- **인테리어** (인테리어·가구, 기사 9건)
 - **할인** (생활비·절약, 기사 9건) · 많이 다룬 방향: 절약, 추천
-- **생활용품** (주방·생활용품, 기사 8건)
+- **생활용품** (주방·생활용품, 기사 7건)
 - **가습기** (계절 살림, 기사 5건) · 많이 다룬 방향: 방법
 - **절약** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약
 - **고물가** (생활비·절약, 기사 4건)
@@ -30,26 +30,27 @@
 - **영양제** (생활·건강) 클릭 ▲100% · 블로그 후기 6555568
 
 ## 대형마트소식
-- 할인행사: 블프(~2026-12-24), 십일절, 넾다세일, 쓱데이
+- 트레이더스 많이 언급된 품목: 창립 33주년, 장바구니, 스타필드
+- 할인행사: 블프(~2026-12-24), 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
-- [건강꿀팁] 어지럼이 반복되면 '기록' 남기세요, 흉통·실신 겹치면 위... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184483
-- 오송첨단의료산업진흥재단, 지역 아동·청소년 한랭질환 예방에 앞장 (breaknews.com) http://www.breaknews.com/1261723
-- 농심, 연탄· 김장 김치 이어 신라면으로 겨울나기 지원 (thedailypost.kr) https://www.thedailypost.kr/news/articleView.html?idxno=118044
-- SK, 31년째 이어온 김장 나눔…취약계층에 김치 2만4920포기 전달 (socialvalue.kr) https://www.socialvalue.kr/news/view/1065600079961325
-- 중구, 올 한 해 주거 환경이 취약한 저소득 가구 120곳에 집수리와 에너... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=325346
-- 울산 남구, 85개 착한가격업소에 공공 요금 지원한다 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295558&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-- 주방 뱅크 강동원 회장, 산업통상부장관 표창 수상 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5096881
-- 공소청, ‘ 가습기 살균제’ SK케미칼·애경 전 대표 무죄에 재상고 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742758&ref=A
-- 처음 가 본 주방서 채소 썰고 오븐 요리…차세대 로봇 AI ‘파이원’ [현... (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742755&ref=A
-- SK그룹, 취약계층 위한 SK행복나눔 김장 전달식 개최 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1029304
-- 최태원式 상생 경영…SK, 31년째 김장 나눔으로 온기 전해 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261218500395
-- SK, 31년째 이어온 '행복나눔 김장 '…2만4920포기 전달 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=732597
-- SK, 31년째 김장 나눔…사회적기업 김치 2만4920포기 전달 (newsinside.kr) https://www.newsinside.kr/news/articleView.html?idxno=5074509
-- 소노인터내셔널, 전국 취약계층에 김장· 난방 유·교육 후원 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3786505
-- 바인그룹의 ' 김장 나눔·교육 지원' 특별 동행 사회공헌 주목 (babytimes.co.kr) http://www.babytimes.co.kr/news/articleView.html?idxno=75106
-- [은행 뉴스브리핑] iM금융, 'V9' 삼성라이온즈와 홈런 기부금 전달 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261218500350
-- SK, 31년째 이어온 ' 김장 온정'…누적 141만 포기 이웃에 전달 (ilyoseoul.co.kr) https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526738
-- 성산중학교 총동창회, 사랑의 김장 김치 200포기 기탁 (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=430047
-- 울산 남구, 착한가격업소 전기 ·수도 요금 지원 (busan.com) https://www.busan.com/view/busan/view.php?code=2026121815475365562
-- [산청소식]하연옥냉면, 산청군에 김장 김치 기부 등 (newsis.com) https://www.newsis.com/view/NISX20261218_0003915452
+- 송년회 대신 김장 나눔…아주IB투자, 김장 봉사활동 진행 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121818074960198
+- 음성소방서 “ 난방 용품 사용 중 작은 이상 징후도 주의해야” (fpn119.co.kr) http://fpn119.co.kr/261156
+- 최민수♥강주은, 갤러리급 럭셔리 하우스 자랑…초대형 트리 설치→호텔... (tenasia.co.kr) https://www.tenasia.co.kr/article/2026121878794
+- 폭우 내린 뒤 빨래 말리는 팔레스타인 난민 (newsis.com) https://www.newsis.com/view/NISI20261218_0002324291
+- SK, 김장 김치 2만4920포기 취약계층 전달…사회적기업과 나눔 (1conomynews.co.kr) https://www.1conomynews.co.kr/news/articleView.html?idxno=52216
+- 단양소방서, 겨울철 화목보일러 안전관리 당부 (fpn119.co.kr) http://fpn119.co.kr/261150
+- [현장스케치] 신진 작가·공방·갤러리 306개사 참여....'수집의 감각'을... (handmk.com) https://www.handmk.com/news/articleView.html?idxno=46198
+- 광주시, 공동주택관리 감사 사례집 발간…139개 단지 배포 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=734951
+- SK, 전국 502개 기관·2094가구에 김장 김치 2만4920포기 나눔 (consumernews.co.kr) https://www.consumernews.co.kr/news/articleView.html?idxno=770884
+- 5년간 수능 못치른 ‘공황장애’ 청년이 1~2등급…노의준의 30년 집념 ‘... (sportsseoul.com) https://www.sportsseoul.com/news/read/1657562?ref=naver
+- [N2 기획ㅣ해남군의회 운영검증 ③] 해남군의회, 정책개발비 집행률 0%인... (news2day.co.kr) https://www.news2day.co.kr/article/20261218500294
+- SK, 31년째 '행복나눔 김장 '…전국 이웃에 2만5000 포기 전달 (ifm.kr) https://news.ifm.kr/news/articleView.html?idxno=487778
+- SK, 취약계층에 김치 2만4920포기 전달…31년째 김장 나눔 (smarttimes.co.kr) http://www.smarttimes.co.kr/news/articleView.html?idxno=51606
+- BNK경남은행, 창원시에 6000만원 상당 김장 김치 기탁 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=157648
+- 추경호 대구시장, 겨울철 재난 대책 점검…"취약계층 보호에 역량 집중... (imaeil.com) https://www.imaeil.com/page/view/2026121817272827220
+- SK, 김장 나눔 31년…사회적기업 제품 구매로 상생 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2033034
+- 전기 만드는 기술 넘어 파는 기술로…日 재생에너지 산업의 새 경쟁력 (hankyung.com) https://www.hankyung.com/article/202612189412i
+- 롯데이네오스화학, 울산 복지시설에 김장 나눔 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=896113
+- 경남정보대 사랑의 김장 나눔 (newsis.com) https://www.newsis.com/view/NISI20261218_0002324250
+- 대구시, 한파 지원 조손·청소년 한부모가족까지 확대…강설 전 선제 제... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03745766645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article

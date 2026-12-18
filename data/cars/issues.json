@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:08:42.466263+09:00",
+ "updated": "2026-12-19T08:08:35.100338+09:00",
  "car": [
   {
    "name": "현대차그룹 새만금",
@@ -39,7 +39,7 @@
   },
   {
    "name": "자율주행",
-   "count": 30,
+   "count": 27,
    "items": [
     {
      "title": "\"사람처럼 척척\"… 베테랑 기사처럼 움직이는 자율주행 택시",
@@ -70,6 +70,42 @@
      "link": "https://www.hankyung.com/article/2026121895061",
      "t": "2026-12-18T17:36:00+09:00",
      "by": "hankyung.com"
+    }
+   ]
+  },
+  {
+   "name": "관세 장벽",
+   "count": 13,
+   "items": [
+    {
+     "title": "한미 정상회담 맞춰 통상 수장 방미...\"비 관세 장벽 논의\"",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612190730536155",
+     "t": "2026-12-19T07:30:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "통상본부장 “미국과 비 관세 장벽 집중 논의”",
+     "link": "https://www.hani.co.kr/arti/international/america/1292717.html",
+     "t": "2026-12-19T07:04:00+09:00",
+     "by": "hani.co.kr"
+    },
+    {
+     "title": "방미 통상본부장 “미국과 비 관세 장벽 집중 논의”",
+     "link": "https://www.hani.co.kr/arti/international/america/1292717.html",
+     "t": "2026-12-19T07:04:00+09:00",
+     "by": "hani.co.kr"
+    },
+    {
+     "title": "박정성 통상본부장 \"美와 디지털 등 비 관세 장벽 합의이행 논의\"",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209882",
+     "t": "2026-12-19T06:58:00+09:00",
+     "by": "tfmedia.co.kr"
+    },
+    {
+     "title": "박정성 통상본부장 방미…한미 비 관세 장벽 집중 협의",
+     "link": "https://www.fnnews.com/news/202612190534537920",
+     "t": "2026-12-19T05:36:00+09:00",
+     "by": "fnnews.com"
     }
    ]
   },
@@ -110,45 +146,21 @@
    ]
   },
   {
-   "name": "관세 장벽",
-   "count": 12,
-   "items": [
-    {
-     "title": "통상본부장 “미국과 비 관세 장벽 집중 논의”",
-     "link": "https://www.hani.co.kr/arti/international/america/1292717.html",
-     "t": "2026-12-19T07:04:00+09:00",
-     "by": "hani.co.kr"
-    },
-    {
-     "title": "박정성 통상본부장 \"美와 디지털 등 비 관세 장벽 합의이행 논의\"",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=209882",
-     "t": "2026-12-19T06:58:00+09:00",
-     "by": "tfmedia.co.kr"
-    },
-    {
-     "title": "박정성 통상본부장 방미…한미 비 관세 장벽 집중 협의",
-     "link": "https://www.fnnews.com/news/202612190534537920",
-     "t": "2026-12-19T05:36:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "통상본부장 \"美와 비 관세 장벽 집중 논의\"… 디지털 규제 압박 대응",
-     "link": "https://www.hankookilbo.com/news/article/A2026121905270000474?did=NA",
-     "t": "2026-12-19T05:31:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "한미 비 관세 장벽 합의 이행 논의…통상본부장 \"디지털 규제 오해 해소\"",
-     "link": "https://www.mt.co.kr/world/2026/12/19/2026121905193312441",
-     "t": "2026-12-19T05:28:00+09:00",
-     "by": "mt.co.kr"
-    }
-   ]
-  },
-  {
    "name": "로봇",
-   "count": 18,
+   "count": 19,
    "items": [
+    {
+     "title": "자동차 부품사의 변신은 무죄…CES서 로봇으로 새 먹거리 찾는다 [여車...",
+     "link": "https://biz.heraldcorp.com/article/10974259?ref=naver",
+     "t": "2026-12-19T08:00:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "차에서 내린 짐, 로봇에 맡긴다…호반써밋 양재 누비는 로봇[출동!인턴...",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907686",
+     "t": "2026-12-19T08:00:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "새만금 AI 데이터센터 내년 3월 착공… 자율주행 ·로봇 기술 거점으로 육...",
      "link": "https://www.donga.com/news/Economy/article/all/20261218/135228267/1",
@@ -166,18 +178,6 @@
      "link": "https://www.ziksir.com/news/articleView.html?idxno=157649",
      "t": "2026-12-18T17:44:00+09:00",
      "by": "ziksir.com"
-    },
-    {
-     "title": "현대차그룹 '피지컬AI 본색'… GPU 5만장, 로봇·자율주행 맹훈련",
-     "link": "https://www.mk.co.kr/article/12237944",
-     "t": "2026-12-18T17:15:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "포스텍, 로봇 판단 속도 80배 높이고 악조건 영상 인식 기술 개발",
-     "link": "https://tk.newdaily.co.kr/site/data/html/2026/12/18/2026121850263.html",
-     "t": "2026-12-18T16:56:00+09:00",
-     "by": "tk.newdaily.co.kr"
     }
    ]
   },
@@ -221,8 +221,14 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 16,
+   "count": 17,
    "items": [
+    {
+     "title": "원주서 화물차- 오토바이 정면충돌…80대 심정지",
+     "link": "https://www.newsis.com/view/NISX20261219_0003915821",
+     "t": "2026-12-19T07:30:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "오토바이 사고 28세男, 위에 있어야할 콧줄이 ‘뇌’ 안에 둘둘… 어떻...",
      "link": "https://kormedi.com/?p=2926989",
@@ -246,12 +252,6 @@
      "link": "https://www.newsen.com/news_view.php?uid=202612182006526110",
      "t": "2026-12-19T06:06:00+09:00",
      "by": "newsen.com"
-    },
-    {
-     "title": "김민 \"父 오토바이 는 마지막 반항\"…아버지 생각에 눈물 [RE:TV]",
-     "link": "https://www.news1.kr/entertain/broadcast-tv/6392102",
-     "t": "2026-12-19T05:10:00+09:00",
-     "by": "news1.kr"
     }
    ]
   },

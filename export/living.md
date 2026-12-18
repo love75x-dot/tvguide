@@ -1,21 +1,21 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-19 07:08 (한국 시간)
+갱신: 2026-12-19 08:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 243건) · 많이 다룬 방향: 추천, 주의
+- **김장** (계절 살림, 기사 239건) · 많이 다룬 방향: 추천, 주의
 - **난방** (계절 살림, 기사 117건) · 많이 다룬 방향: 절약, 주의, 추천
-- **전기요금** (생활비·절약, 기사 20건) · 많이 다룬 방향: 절약
+- **전기요금** (생활비·절약, 기사 19건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 11건)
 - **동파** (계절 살림, 기사 10건)
 - **할인** (생활비·절약, 기사 9건) · 많이 다룬 방향: 절약, 추천
 - **인테리어** (인테리어·가구, 기사 8건)
 - **생활용품** (주방·생활용품, 기사 7건)
 - **가습기** (계절 살림, 기사 5건) · 많이 다룬 방향: 방법
-- **고물가** (생활비·절약, 기사 4건)
-- **곰팡이** (청소·세탁, 기사 4건)
-- **생활비** (생활비·절약, 기사 4건)
+- **곰팡이** (청소·세탁, 기사 5건) · 많이 다룬 방향: 주의
 - **절약** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약
 - **정리** (정리·수납, 기사 4건) · 많이 다룬 방향: 추천, 방법
+- **고물가** (생활비·절약, 기사 3건)
 - **보일러** (계절 살림, 기사 3건)
+- **생활비** (생활비·절약, 기사 3건)
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **앰플** (화장품·미용) 클릭 ▲166% · 블로그 후기 1646038
@@ -30,10 +30,18 @@
 - **칫솔** (생활·건강) 클릭 ▲11% · 블로그 후기 1749031
 
 ## 대형마트소식
-- 트레이더스 많이 언급된 품목: 창립 33주년, 장바구니, 스타필드
+- 트레이더스 많이 언급된 품목: 창립 33주년, 삼삼초월 고객감사제, 스타필드
 - 할인행사: 블프(~2026-12-24), 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 더위 잡는 지붕, 습기 먹는 벽지…알아서 쾌적해지는 '집' (dongascience.com) https://www.dongascience.com/news/view/81430
+- 10억 어치 명품 와르르… 세탁 바구니에 돈다발도 '덜미' [많이 본 경제기... (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000353510?division=NAVER
+- “딸기 한 알에 곰팡이 조금 피었을 뿐인데” 도려내고 먹어도 위험한 ... (khan.co.kr) https://www.khan.co.kr/article/202612190800011
+- [청년독립만세] 내년 수도권 주거생활 '지원'...청년 전월세·임차보증... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231423
+- 낡은 행주 버리기 전 '여기에' 써보세요…살림 고수도 놓치기 쉬운 노하... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183469
+- 텍사스, 비트코인(BTC) 채굴·AI 데이터센터에 월별 전력망 요금 …15년 ... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853108
+- [건강꿀팁] 겨울철 '가정혈압' 재는 시간과 방법, 병원에 가야 하는 기준 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184580
+- 상가는 비고 서울행은 매진…공공기관 옮긴 혁신도시의 금요일[집슐랭] (sedaily.com) https://www.sedaily.com/article/20128651?ref=naver
 - [기획] 가구 안 팔리는 시대…소품으로 손님 모아 온라인에서 판다 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612160207
 - 가구·소품 한자리에…코엑스서 홈·테이블데코페어 열려 (sedaily.com) https://www.sedaily.com/article/20128627?ref=naver
 - 빨래 널 때 ‘순서’ 하나 바꿨더니… 겨울마다 나던 쉰내가 사라졌습니... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183133
@@ -46,11 +54,3 @@
 - 롯데하이마트, 난방 가전 넘어 집안 보온시장 공략…겨울 수요 잡는다 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065550533740360
 - 충북여자고등학교 봉사단 '다정다감', 지역 홀몸 어르신들 김장 나눔 봉... (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=734988
 - 겨울 사무실 난방 , 출근 전 몇 분부터 켤까 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=425231
-- 송은이, 2026 월간 제철 대미는 엄마와의 티격태격 김장 …수십 년 손맛... (insight.co.kr) https://www.insight.co.kr/news/586636
-- [생활정보] 2027 1월 1일 3일 연휴 공휴일 일정표, 요일과 연휴 10번 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184544
-- 울산 남구, 지역 최초 착한 가격 업소에 공공 요금 지원 (kmib.co.kr) https://www.kmib.co.kr/article/20261219500010
-- “빨래집게 자국 싫다면”…티셔츠 밑단 안쪽 솔기 집어 널기 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=425164
-- 12/19~ 12/20이마트·홈플러스·롯데마트·코스트코, 휴무일·영업시간..... (newskr.kr) http://www.newskr.kr/news/articleView.html?idxno=109045
-- 신천지자원봉사단 광주전남연합회, 김장 김치 620포기 나눔… 시민 장터... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458740
-- SK그룹, 31년 이어온 김장 나눔…이웃에 전한 김치 약 141만 포기 (thedailypost.kr) https://www.thedailypost.kr/news/articleView.html?idxno=118103
-- [칼럼] 신천지자원봉사단, 김장 김치 620포기에 담은 따뜻한 나눔과 사랑 (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1110285

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-19 07:08 (한국 시간)
+갱신: 2026-12-19 08:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 38건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은, 효능
 - **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
@@ -18,6 +18,11 @@
 - **코로나** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- 정상 체중인데 배만 볼록…뱃살만 골라 뺄 수 있을까? [노화설계] (donga.com) https://www.donga.com/news/Health/article/all/20261218/135212219/2
+- 연말 술자리의 후유증…놓치면 안 될 췌장염 신호[콕!건강] (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121810232618805
+- "13년 연구회 벗어나 독립 학회로" 심근경색학회 출범 (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=260036
+- ﻿국제성모병원, 검단구 정신건강센터 개소 (dailymedi.com) https://dailymedi.com/news/news_view.php?wr_id=943822
+- [건강꿀팁] 겨울철 '가정혈압' 재는 시간과 방법, 병원에 가야 하는 기준 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184580
 - 발효 과학의 결정체 K-장류, 신장 보호하고 뇌와 눈 건강 도 지켜 (weekly.donga.com) https://weekly.donga.com/3/all/11/6505036/1
 - [지금, 명의] “임신 중 치솟는 혈압·갑작스러운 출혈…산모 생명 위협... (sedaily.com) https://www.sedaily.com/article/20128539?ref=naver
 - [위클리 건강] "심장에 좋은 술은 없다"…美 심장학계의 새로운 경고 (yna.co.kr) https://www.yna.co.kr/view/AKR20261217116400530?input=1195m
@@ -43,8 +48,3 @@
 - 여수시, 근로자 대상 근골격계 질환 예방 교육 개최 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000094699
 - “나트륨·당류 범벅, 혈당 치솟게 한다”… 내과 의사가 말리는 ‘국민... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802208.html
 - 쿠팡CLS, 제주 배송기사 건강 관리 강화 … 전문 의료진 현장 찾아간다 (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=94081
-- “췌장암 빨리 발견해 다행”… 60대 여성이 남편과 여행 중 겪은 ‘증... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802047.html
-- "과일도 마음 놓고 먹으면 안 돼"…서울대 교수가 짚은 콩팥 건강 의 적 (newsis.com) https://www.newsis.com/view/NISX20261217_0003913418
-- 2027년, 내 몸에 맞는 건강관리와 질병 예방 법 / 서울대병원 가정의학과... (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98622
-- 고혈압과 고지혈증, 우리가 알고 있는 건강 상식은 과연 맞을까? / 삼성... (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98624
-- 통풍약을 먹는데도 왜 발작이 생길까? - 코호트 연구로 알아보는 통풍 ... (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98616

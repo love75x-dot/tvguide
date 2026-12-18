@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T07:08:42.466263+09:00",
+ "updated": "2026-12-19T08:08:35.100338+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 243,
+   "count": 239,
    "angles": [
     "추천",
     "주의"
@@ -87,7 +87,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 20,
+   "count": 19,
    "angles": [
     "절약"
    ],
@@ -358,43 +358,19 @@
    ]
   },
   {
-   "name": "고물가",
-   "kind": "생활비·절약",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "고물가·한파 녹인 이웃 사랑…남광주농협, 취약계층에 김장 김치 전달",
-     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72892",
-     "t": "2026-12-18T11:26:00+09:00",
-     "by": "youngnong.co.kr"
-    },
-    {
-     "title": "고물가에 달라진 연말 인테리어 …홈·테이블데코페어, 실속형 소비에 주...",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216592",
-     "t": "2026-12-16T15:38:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "홈·테이블데코페어, 고물가 시대 4대 홈스타일링 트렌드 제시",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=20261216095421513146a9e4dd7f_30",
-     "t": "2026-12-16T09:56:00+09:00",
-     "by": "beyondpost.co.kr"
-    },
-    {
-     "title": "고물가에 '생활비 카드' 뜬다…카드업계, '맞춤형 혜택' 통해 고객 유치...",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231226",
-     "t": "2026-12-16T08:02:00+09:00",
-     "by": "youthdaily.co.kr"
-    }
-   ]
-  },
-  {
    "name": "곰팡이",
    "kind": "청소·세탁",
-   "count": 4,
-   "angles": [],
+   "count": 5,
+   "angles": [
+    "주의"
+   ],
    "items": [
+    {
+     "title": "“딸기 한 알에 곰팡이 조금 피었을 뿐인데” 도려내고 먹어도 위험한 ...",
+     "link": "https://www.khan.co.kr/article/202612190800011",
+     "t": "2026-12-19T08:00:00+09:00",
+     "by": "khan.co.kr"
+    },
     {
      "title": "겨울 찬장 속 밀가루, 곰팡이가 피고 있다",
      "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294239&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
@@ -418,38 +394,6 @@
      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69579",
      "t": "2026-12-16T09:00:00+09:00",
      "by": "newsroad.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "생활비",
-   "kind": "생활비·절약",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "‘노후 생활비 쪼개 모은 1만 달러 쌈짓돈’ 80대 할머니의 따뜻한 장학...",
-     "link": "https://www.koreatimes.com/article/11635669?utm_source=naver",
-     "t": "2026-12-17T17:00:00+09:00",
-     "by": "koreatimes.com"
-    },
-    {
-     "title": "혼자 사는 데 월 175만원… 생활비 는 왜 절반이 아닐까 [2026 혼삶보고서...",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105930",
-     "t": "2026-12-17T13:26:00+09:00",
-     "by": "dailypop.kr"
-    },
-    {
-     "title": "식비부터 생필품까지…커지는 생활비 부담",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200053",
-     "t": "2026-12-16T18:46:00+09:00",
-     "by": "ggilbo.com"
-    },
-    {
-     "title": "고물가에 '생활비 카드' 뜬다…카드업계, '맞춤형 혜택' 통해 고객 유치...",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231226",
-     "t": "2026-12-16T08:02:00+09:00",
-     "by": "youthdaily.co.kr"
     }
    ]
   },
@@ -523,6 +467,32 @@
    ]
   },
   {
+   "name": "고물가",
+   "kind": "생활비·절약",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "고물가·한파 녹인 이웃 사랑…남광주농협, 취약계층에 김장 김치 전달",
+     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72892",
+     "t": "2026-12-18T11:26:00+09:00",
+     "by": "youngnong.co.kr"
+    },
+    {
+     "title": "고물가에 달라진 연말 인테리어 …홈·테이블데코페어, 실속형 소비에 주...",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216592",
+     "t": "2026-12-16T15:38:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "홈·테이블데코페어, 고물가 시대 4대 홈스타일링 트렌드 제시",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=20261216095421513146a9e4dd7f_30",
+     "t": "2026-12-16T09:56:00+09:00",
+     "by": "beyondpost.co.kr"
+    }
+   ]
+  },
+  {
    "name": "보일러",
    "kind": "계절 살림",
    "count": 3,
@@ -545,6 +515,32 @@
      "link": "https://www.joongangenews.com/news/articleView.html?idxno=571818",
      "t": "2026-12-17T17:18:00+09:00",
      "by": "joongangenews.com"
+    }
+   ]
+  },
+  {
+   "name": "생활비",
+   "kind": "생활비·절약",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "‘노후 생활비 쪼개 모은 1만 달러 쌈짓돈’ 80대 할머니의 따뜻한 장학...",
+     "link": "https://www.koreatimes.com/article/11635669?utm_source=naver",
+     "t": "2026-12-17T17:00:00+09:00",
+     "by": "koreatimes.com"
+    },
+    {
+     "title": "혼자 사는 데 월 175만원… 생활비 는 왜 절반이 아닐까 [2026 혼삶보고서...",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105930",
+     "t": "2026-12-17T13:26:00+09:00",
+     "by": "dailypop.kr"
+    },
+    {
+     "title": "식비부터 생필품까지…커지는 생활비 부담",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200053",
+     "t": "2026-12-16T18:46:00+09:00",
+     "by": "ggilbo.com"
     }
    ]
   },
@@ -843,17 +839,15 @@
    ]
   },
   {
-   "name": "식기세척기",
-   "kind": "주방·생활용품",
+   "name": "버리기",
+   "kind": "정리·수납",
    "count": 1,
-   "angles": [
-    "방법"
-   ],
+   "angles": [],
    "items": [
     {
-     "title": "[위키 꿀팁 ] 식기세척기 '필터' 청소 주기, 매일 확인하고 매주 헹궈 매달...",
-     "link": "https://www.wikitree.co.kr/articles/1184213",
-     "t": "2026-12-17T20:40:00+09:00",
+     "title": "낡은 행주 버리기 전 '여기에' 써보세요…살림 고수도 놓치기 쉬운 노하...",
+     "link": "https://www.wikitree.co.kr/articles/1183469",
+     "t": "2026-12-19T07:50:00+09:00",
      "by": "wikitree.co.kr"
     }
    ]

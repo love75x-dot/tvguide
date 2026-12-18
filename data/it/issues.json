@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-19T07:08:42.466263+09:00",
+ "updated": "2026-12-19T08:08:35.100338+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 50,
+   "count": 49,
    "items": [
+    {
+     "title": "포스코이앤씨도 해킹 …건설업계 고객 정보 보안 '비상'",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103516",
+     "t": "2026-12-19T07:30:00+09:00",
+     "by": "newsian.co.kr"
+    },
+    {
+     "title": "AI로 해킹 막는다‥징역형 올리고 포상금 도입",
+     "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001734_37012.html",
+     "t": "2026-12-19T07:20:00+09:00",
+     "by": "imnews.imbc.com"
+    },
     {
      "title": "잇단 은행권 해킹 에 들썩이는 보안株…다우데이타 상한가[코주부]",
      "link": "https://www.sedaily.com/article/20128558?ref=naver",
@@ -22,24 +34,12 @@
      "link": "https://www.ekn.kr/web/view.php?key=20261218028215405",
      "t": "2026-12-19T05:10:00+09:00",
      "by": "ekn.kr"
-    },
-    {
-     "title": "맞춤형 영양제 서비스 '핏타민', 해킹 으로 카드번호 16자리·병력 등 유...",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42355",
-     "t": "2026-12-19T05:00:00+09:00",
-     "by": "globale.co.kr"
-    },
-    {
-     "title": "유원대 LMS 해킹 으로 개인정보 유출 ···기말고사 차질",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42352",
-     "t": "2026-12-19T04:28:00+09:00",
-     "by": "globale.co.kr"
     }
    ]
   },
   {
    "name": "유출",
-   "count": 47,
+   "count": 44,
    "items": [
     {
      "title": "일리노이 건강보험 가입자 6만3천명 개인정보 유출",
@@ -111,7 +111,7 @@
   },
   {
    "name": "모두",
-   "count": 23,
+   "count": 22,
    "items": [
     {
      "title": "'모두의 AI ' 언제까지 무료일까…특화 서비스 유료화 예고",
@@ -146,9 +146,51 @@
    ]
   },
   {
-   "name": "정보",
-   "count": 19,
+   "name": "보안",
+   "count": 20,
    "items": [
+    {
+     "title": "경과원, AI 시대 사이버 위협 대응…中企 보안 역량 높인다",
+     "link": "https://www.segye.com/newsView/20261218508087?OutUrl=naver",
+     "t": "2026-12-19T08:03:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "삼성·SK·LG에 쏠린 보안 예산…기업별 격차 뚜렷",
+     "link": "https://theviewers.co.kr/View.aspx?No=4355169",
+     "t": "2026-12-19T08:02:00+09:00",
+     "by": "theviewers.co.kr"
+    },
+    {
+     "title": "포스코이앤씨도 해킹 …건설업계 고객 정보 보안 '비상'",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103516",
+     "t": "2026-12-19T07:30:00+09:00",
+     "by": "newsian.co.kr"
+    },
+    {
+     "title": "[서학개미 레이더] 마이크로소프트 양자 보안 시한 6년 당겼다…2027년 ...",
+     "link": "http://coinreaders.com/279885",
+     "t": "2026-12-19T07:04:00+09:00",
+     "by": "coinreaders.com"
+    },
+    {
+     "title": "잇단 은행권 해킹 에 들썩이는 보안株…다우데이타 상한가[코주부]",
+     "link": "https://www.sedaily.com/article/20128558?ref=naver",
+     "t": "2026-12-19T07:01:00+09:00",
+     "by": "sedaily.com"
+    }
+   ]
+  },
+  {
+   "name": "정보",
+   "count": 18,
+   "items": [
+    {
+     "title": "포스코이앤씨도 해킹 …건설업계 고객 정보 보안 '비상'",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103516",
+     "t": "2026-12-19T07:30:00+09:00",
+     "by": "newsian.co.kr"
+    },
     {
      "title": "흩어진 정보 모여 'AI 도플갱어' 완성···공공재 된 내 정보 , 빚도 내...",
      "link": "https://www.globale.co.kr/news/articleView.html?idxno=42356",
@@ -172,48 +214,6 @@
      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029384",
      "t": "2026-12-19T02:10:00+09:00",
      "by": "nbntv.co.kr"
-    },
-    {
-     "title": "해줌·쿠루 해킹 , 개인 ·사업자 고객 정보 유출 ···범위 조사 중",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029382",
-     "t": "2026-12-19T01:38:00+09:00",
-     "by": "nbntv.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "보안",
-   "count": 18,
-   "items": [
-    {
-     "title": "[서학개미 레이더] 마이크로소프트 양자 보안 시한 6년 당겼다…2027년 ...",
-     "link": "http://coinreaders.com/279885",
-     "t": "2026-12-19T07:04:00+09:00",
-     "by": "coinreaders.com"
-    },
-    {
-     "title": "잇단 은행권 해킹 에 들썩이는 보안株…다우데이타 상한가[코주부]",
-     "link": "https://www.sedaily.com/article/20128558?ref=naver",
-     "t": "2026-12-19T07:01:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "보안 투자하면 과징금 감경...대형 유출 기업도 해당?",
-     "link": "https://www.ytn.co.kr/_ln/0115_202612190223216487",
-     "t": "2026-12-19T02:23:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "JP모건 다이먼이 꺼낸 내년 7월 PQC 도입 시한…은행권 보안 시계가 빨라...",
-     "link": "https://www.g-enews.com/view.php?ud=202612190016103088fda4f5ab74_1",
-     "t": "2026-12-19T00:54:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "도둑 발 못 붙인 고조선처럼…해커 막는 ‘보안 강국’ 만들자",
-     "link": "https://www.joongang.co.kr/article/25488930",
-     "t": "2026-12-19T00:19:00+09:00",
-     "by": "joongang.co.kr"
     }
    ]
   }

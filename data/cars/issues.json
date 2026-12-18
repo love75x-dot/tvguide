@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:53:30.961402+09:00",
+ "updated": "2026-12-19T07:08:42.466263+09:00",
  "car": [
   {
    "name": "현대차그룹 새만금",
@@ -42,6 +42,12 @@
    "count": 30,
    "items": [
     {
+     "title": "\"사람처럼 척척\"… 베테랑 기사처럼 움직이는 자율주행 택시",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003732",
+     "t": "2026-12-19T07:00:00+09:00",
+     "by": "it.chosun.com"
+    },
+    {
      "title": "[속도내는 자율주행 시대 ②] 테슬라 ·벤츠 한국 공략…자율주행 안방 ...",
      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103396",
      "t": "2026-12-19T06:52:00+09:00",
@@ -64,12 +70,6 @@
      "link": "https://www.hankyung.com/article/2026121895061",
      "t": "2026-12-18T17:36:00+09:00",
      "by": "hankyung.com"
-    },
-    {
-     "title": "현대차·기아, 광주 자율주행 실증도시 상용화 위한 민관 상생협약 체결",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005987266",
-     "t": "2026-12-18T17:34:00+09:00",
-     "by": "mbnmoney.mbn.co.kr"
     }
    ]
   },
@@ -111,8 +111,20 @@
   },
   {
    "name": "관세 장벽",
-   "count": 10,
+   "count": 12,
    "items": [
+    {
+     "title": "통상본부장 “미국과 비 관세 장벽 집중 논의”",
+     "link": "https://www.hani.co.kr/arti/international/america/1292717.html",
+     "t": "2026-12-19T07:04:00+09:00",
+     "by": "hani.co.kr"
+    },
+    {
+     "title": "박정성 통상본부장 \"美와 디지털 등 비 관세 장벽 합의이행 논의\"",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209882",
+     "t": "2026-12-19T06:58:00+09:00",
+     "by": "tfmedia.co.kr"
+    },
     {
      "title": "박정성 통상본부장 방미…한미 비 관세 장벽 집중 협의",
      "link": "https://www.fnnews.com/news/202612190534537920",
@@ -130,18 +142,6 @@
      "link": "https://www.mt.co.kr/world/2026/12/19/2026121905193312441",
      "t": "2026-12-19T05:28:00+09:00",
      "by": "mt.co.kr"
-    },
-    {
-     "title": "방미 통상본부장 “미국과 비 관세 장벽 합의이행 논의”",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743160&ref=A",
-     "t": "2026-12-19T03:03:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "방미 통상본부장 \"美와 디지털 등 비 관세 장벽 합의이행 논의\"(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261219000951071?input=1195m",
-     "t": "2026-12-19T02:17:00+09:00",
-     "by": "yna.co.kr"
     }
    ]
   },
@@ -221,8 +221,14 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 15,
+   "count": 16,
    "items": [
+    {
+     "title": "오토바이 사고 28세男, 위에 있어야할 콧줄이 ‘뇌’ 안에 둘둘… 어떻...",
+     "link": "https://kormedi.com/?p=2926989",
+     "t": "2026-12-19T07:04:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "'나 혼자 산다' 김민, 10주기 맞은 아버지 산소서 눈물…\"유품 오토바이 ...",
      "link": "https://www.jemin.com/news/articleView.html?idxno=853105",
@@ -246,12 +252,6 @@
      "link": "https://www.news1.kr/entertain/broadcast-tv/6392102",
      "t": "2026-12-19T05:10:00+09:00",
      "by": "news1.kr"
-    },
-    {
-     "title": "김민, 父 떠난 지 10년… \"끝내 팔지 못한 오토바이 에 담긴 그리움\" ('나...",
-     "link": "https://mhnse.com/news/articleView.html?idxno=1742349",
-     "t": "2026-12-19T00:32:00+09:00",
-     "by": "mhnse.com"
     }
    ]
   },

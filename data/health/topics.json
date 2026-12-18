@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:53:30.961402+09:00",
+ "updated": "2026-12-19T07:08:42.466263+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -292,6 +292,47 @@
    ]
   },
   {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 14,
+   "angles": [
+    "효능",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "[지금, 명의] “임신 중 치솟는 혈압·갑작스러운 출혈…산모 생명 위협...",
+     "link": "https://www.sedaily.com/article/20128539?ref=naver",
+     "t": "2026-12-19T07:01:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "혈당부터 수면· 혈압 ·기분까지… 식후 걷기의 효과 9가지",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=582191&class=27&grp=",
+     "t": "2026-12-18T19:31:00+09:00",
+     "by": "joseilbo.com"
+    },
+    {
+     "title": "‘파프리카서 추출했으니 안심?’ 천연 색소도 혈압 높인다",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801530.html",
+     "t": "2026-12-18T14:34:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "갑작스런 추운 날씨에 혈관 수축‧ 혈압 상승, 심장 부담 커져",
+     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60478",
+     "t": "2026-12-18T14:10:00+09:00",
+     "by": "koreahealthlog.com"
+    },
+    {
+     "title": "고 혈압 ·당뇨병·지질혈증 ‘3대 만성질환’ 꾸준한 관리 중요",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065587702190410",
+     "t": "2026-12-18T13:38:00+09:00",
+     "by": "megaeconomy.co.kr"
+    }
+   ]
+  },
+  {
    "name": "당뇨",
    "kind": "질환·증상",
    "count": 13,
@@ -330,47 +371,6 @@
      "link": "http://www.yonhapnewstv.co.kr/news/AKR202612180012502bT",
      "t": "2026-12-18T05:01:00+09:00",
      "by": "yonhapnewstv.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 13,
-   "angles": [
-    "효능",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "혈당부터 수면· 혈압 ·기분까지… 식후 걷기의 효과 9가지",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=582191&class=27&grp=",
-     "t": "2026-12-18T19:31:00+09:00",
-     "by": "joseilbo.com"
-    },
-    {
-     "title": "‘파프리카서 추출했으니 안심?’ 천연 색소도 혈압 높인다",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801530.html",
-     "t": "2026-12-18T14:34:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "갑작스런 추운 날씨에 혈관 수축‧ 혈압 상승, 심장 부담 커져",
-     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60478",
-     "t": "2026-12-18T14:10:00+09:00",
-     "by": "koreahealthlog.com"
-    },
-    {
-     "title": "고 혈압 ·당뇨병·지질혈증 ‘3대 만성질환’ 꾸준한 관리 중요",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065587702190410",
-     "t": "2026-12-18T13:38:00+09:00",
-     "by": "megaeconomy.co.kr"
-    },
-    {
-     "title": "뇌출혈 혈압 얼마까지 낮출까⋯美 새 지침 30~60분 안에 130~140",
-     "link": "https://kormedi.com/?p=2927239",
-     "t": "2026-12-18T11:28:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },

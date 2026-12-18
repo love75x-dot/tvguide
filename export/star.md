@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-19 06:53 (한국 시간)
+갱신: 2026-12-19 07:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 이태성♥류효영, 커플링 맞추고 기습 입맞춤까지…핑크빛 기류 절정 (기사 3건) https://news.nate.com/view/20261218n29881
 - 이서진, 한지민 태우고 가다 렌터카 차 사고 "작살났다" 무릎 꿇고 사... (기사 2건) https://news.nate.com/view/20261218n29899
@@ -18,11 +18,13 @@
 - 오정태, 2년 만에 3억 5000만원 벌었는데…반포자이 계약 후 ♥아내 눈물 "... (기사 1건) https://news.nate.com/view/20261218n27982
 - 백진희 "라면? 4등분 쪼개고, 짜장면도 잘라서 먹어"…제작진 '경악' (지니... (기사 1건) https://news.nate.com/view/20261218n28413
 - 차승원 "'천천히 강렬하게' 출연 이유? 대본의 서사가 너무 좋았다" [RE:... (기사 1건) https://news.nate.com/view/20261218n30352
-- '백윤식 며느리' 정시아, 20년간 반포살이 "18년째 반포맘" (정시아아시정) (기사 1건) https://news.nate.com/view/20261218n28753
 - [단독]정은채·김충재, 열애 3년 만에 결별 (기사 3건) https://news.nate.com/view/20261218n06434
 - 권은비, 검은 재킷 벗자 드러난 반전 볼륨감…최예나와 함께 '가요대축제' ... (기사 1건) https://news.nate.com/view/20261218n29684
+- 김혜윤, 바람 핀 母에 돌직구…"판사랑 연애하더니 법 좀 배웠냐"('굿파트... (기사 1건) https://news.nate.com/view/20261218n30261
 
 ## 최근 연예 기사
+- 손나은, 오늘(19일) 제부 맞이한다..손새은♥임찬규 5년 열애 끝 결혼[스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE4yZHFFbGdQQlZqZFpiemNpOWZnRzZSM3Q3SC1QbTJEOGxIN0hLZEVITkthQUNBa3pNOWlwTWFJYkdPTVByNG9nUnNfRmZPTWUtdE9BdGhTNllXZ1A1NTlOV1RycFpVMGlfaTJ2b00wTDN2R3c?oc=5
+- 장재인, 드라마 '사랑이 온다' OST '눈빛' 발매 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFBEUEVKLWxaNW11d25KQjNEWnN1ejNySkV0Wk5pYzk2N3NOWnBNQVdXU1VZcE91d2xIcEFpV3ZtZFpfdjJDTThhZkZnMTRxN3RqZ0ZLYTNjTlpMdjJKMnBBa0g2MWpKdThCcXBiZllvZkc2UQ?oc=5
 - 교통사고 두 번에 드라마 하차…이청아, 10개월 만에 '벌크업 인간' 근황 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE9ta3FobzVxdEY3cFpQS2pqVGlKTDRieUxMc1RZeXN0OVNieW1QRXdySGo3eDFkeDdiNHlCQ3BSVXNIVHNzWFB5Szg3TmdhQVNtWHpwYk9UVFltNWNqTUJaS2gtWUNGNEhFbkhZRHRqU1BYVFnSAXhBVV95cUxNb1RvaHk0ZDl1WnU2ZHZXcHRHanJiQmM2Y2NuakNVX0xleW8tcGVVNUpZb3lVVTk4V1NveElUWlp0MEYwbHRTRGhyN2Zyd3N4ZFVPdFZ2bTlHSEtHZU4xOWYwNk5LSzE1Q0hYWHU2YW9Kc1JpdVAtSmY?oc=5
 - 던, 6년 공개 열애 끝 결별하더니 달라진 이상형..."요즘은 웃긴 사람 좋아해" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxQRFluUnl1NktVZEJ3UU9ueFNCM2VWM2JUbEF2Zy11ZGtuaUhNQzJocE9OVFZqOUY5ZlpxaDdSam1WSE1KNVlnSDY5dFBlY2FOV1YwNjRNcGxUOXA3M3JtOFFMb1RsQTBZVWxLdEFTTjJVdkJhZ0RsdXVjQ2VURGxPOXA2dXY?oc=5
 - [콘슐랭] '해리 포터와 마법사의 돌', 8부작 드라마로 돌아온다 (아이뉴스24) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9RUmxfSVRobEJyWFZTeTFJeUJEMHVjbThCQ2tNM3lvN2JKR0cydi1ZcFVxV3Vob1NYQ0tVY3prdjk5b3c1dGZiTy1IYw?oc=5
@@ -34,6 +36,7 @@
 - [AI연예가] 이상민·이혜영 40억 대위변제 공방부터 MC몽 결혼 소식까지 (뉴스핌) https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tZHBVby1rWEh2RUpDbWdsN05wcTdfQXo0NEJDckhDcXFxbEpCNkczRlAtSFQ4Z044d0VvbEpTVmlNTFh4eHBvUXJvc0NOYWhCYWs2WXhFTEFtajk3?oc=5
 - 시청률 16% ‘굿파트너2’ 흥행 잇나...SBS가 작정하고 만든 ‘한국 드라마’ (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zdnZHRmNvLWpMcnlaVXJPa0ExWjgyUE1iZzhtOWJpcFB3bGRsdmtlcHQtcmozMkZkY2wwYkRzWXg0U3NVbDRkOFAtZ2x0UXBubmpjQ2dn?oc=5
 - 28.4% 시청률퀸 복귀...톱여배우 6년만 JTBC 등판시킨 '한국 드라마' (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1odUN2TGVpZFlRbjNKS25vdTlzS0RDaFk0eko0cjlzTTVXM3psTFh4UldYZVY2VTl2ZE43OWNaQ2RkT2UyRHNzRHBZNE5sRHV3cjlZWEVB?oc=5
+- "류효영에게 스며들었다"…이태성, 다이아몬드 목걸이 선물 (뉴시스) https://news.google.com/rss/articles/CBMieEFVX3lxTE1zLTFDUGZfaGVJOUgzcW9DMVltZlpaZ2hMTTZpUG1lRlROT2NfSldvRXpIc0RVQkpvZzFxZFh4NDBOdEk0cHh0ZTk1eDRYUWVQUkVDXzFidlR6VzJxWHBmcl9PRG04UkhhNDZBTngwWkN0M01EQzJkedIBeEFVX3lxTE1zLTFDUGZfaGVJOUgzcW9DMVltZlpaZ2hMTTZpUG1lRlROT2NfSldvRXpIc0RVQkpvZzFxZFh4NDBOdEk0cHh0ZTk1eDRYUWVQUkVDXzFidlR6VzJxWHBmcl9PRG04UkhhNDZBTngwWkN0M01EQzJkeQ?oc=5
 - 월극의 무대 뒤를 짧은 드라마로… 중국 ‘웨산하이’ 해외 동시 공개 (뉴스N연합) https://news.google.com/rss/articles/CBMiSkFVX3lxTFBQNlJncUc3WGVrOEtxZVFoN2syQi1Rbkc0UVJtT0ZfVDFSbWdsbG1CWnFHSnp6RjZYSEJKZWZ4b1BqLWFBTEVKNWdB?oc=5
 - '런닝맨', 권은비·김동준 출연, 양세찬 생일·김종국 신곡 '마음 문' 라이브까지 (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTFBpcDRGOTZkS1Y0d0VxRElkRU1NM1lxMWtkcFJEUmdXTlAxWF8wR0h1M1l3RGFtX2w4Q0NiLTZvMm41QXZfSVZ5SXZOVUl0QzJRbDZXWGhCal9GYnJINWM2MHRLS09zVEZkWklhZmFB?oc=5
 - [연예리포트] 전도연, 골든글로브 여우주연상 받을 수 있을까? (강릉뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE1GU3luSE1sT19lVHIzSWlzdFJoOU1CWExDc18zT0tzY0NRVGRIMVEyU2wxcmo0REd2aElHdlBzSE5lYU9wZGNfdDJsdS1NUlhjVzBZbzE1c2ZBMno3OXhVaGdlaGN5aXFKUHZJN0NnZw?oc=5
@@ -50,6 +53,3 @@
 - '나혼자산다' 김민, 화재 진압 후기 "드라마 착한 役 캐스팅" (티브이데일리) https://news.google.com/rss/articles/CBMia0FVX3lxTE1iQW5kMGozTVhaLWdtQXFTUmtxZE0yTkhxaUhHMXM1cWtjS3Y2UmozVGkxcFU5SXR3eXd1M2pMNVM4RGRsQ1hYbXhUV2hacmpFdFg5OG0zb016OGhsOF9vbVhjcU43eDVJYjhj?oc=5
 - 이소나, '연락선' 선곡해 감미로운 무대...매력적인 보이스에 감탄 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nUUN5eFpOTm5heDd2MUZ4YjBkRDlPM0FXNWZhRjlVQ2o4UlMzLXhwOWZ4Y2d1MFpOUU1wcmdhUlNzY1J4Uk9YSy11MlNpT1FvX2paYlVEUkdhU0dJRGtWUjRNNEpHZw?oc=5
 - 러시아 여행사 한국 상품 판매 급증…K팝·드라마 촬영지 여행도 인기 (뉴스트래블) https://news.google.com/rss/articles/CBMiZkFVX3lxTE52MUZ6TV8wNm9WdEpWVU1aVDM2cXNLY1VNbXBxSzJ1UnBQME12TnlXQWNGVVpRNU1VSkt6SXVFSDVCU01XWmlSanpyNjV0Q2ktNDByb3BHNWNmNGZZa1RSaFJBTVZrZw?oc=5
-- 한지민, 이서진 ‘내려찍기’ 사진에 맞불…브뤼셀서 복수 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE9SMC11eGV2QjM0NEJEY20zTXU1MktKZG1CQ2xKTlhTZkJaNks1b3Q0UjRJQjhFd2E2MURnZE9tYjRuaEZoY3dtdVBtU1A1UHRSYkF6RXNLS1FCZjdtdlktLU9LeWRQbVBSLVVycg?oc=5
-- 박정현·소향·차지연, 첫 트리오 결성…여섯 번 협업 무대 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE9xUnVmaFB0WjVsLTJTUWpPQ2F2b3VUc19NVTdhVFhyM1MtdFFpQVVyQUxEcWNac2YxMEZQd0ZZN29BeGdscDZHbVJrSWREbHlFR1ZTT2NxUnNCbnZZNGlXSGJPTmlQS1dMWEh4Uw?oc=5
-- 장나라·김혜윤 ‘굿파트너2’ 시청률 16%…이혼 법정물 인기몰이 (데일리25) https://news.google.com/rss/articles/CBMibkFVX3lxTFBpRzQxMm9XMG9aTnp5RnNGQktCcWRnUk1JajBIck96Vm5XQW1Gc0dlNU9zOUc4XzBkZ1ZDZEdVSzhCUGIzNFNUZGpKTVpIdVJqNUVTUU51T3l1TkFERjBnUWJ1bHh1SlVQVEo1cVV3?oc=5

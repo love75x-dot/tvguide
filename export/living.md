@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-19 06:53 (한국 시간)
+갱신: 2026-12-19 07:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 244건) · 많이 다룬 방향: 추천, 주의
-- **난방** (계절 살림, 기사 116건) · 많이 다룬 방향: 절약, 주의, 추천
+- **김장** (계절 살림, 기사 243건) · 많이 다룬 방향: 추천, 주의
+- **난방** (계절 살림, 기사 117건) · 많이 다룬 방향: 절약, 주의, 추천
 - **전기요금** (생활비·절약, 기사 20건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 11건)
 - **동파** (계절 살림, 기사 10건)
@@ -15,7 +15,7 @@
 - **생활비** (생활비·절약, 기사 4건)
 - **절약** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약
 - **정리** (정리·수납, 기사 4건) · 많이 다룬 방향: 추천, 방법
-- **섬유유연제** (청소·세탁, 기사 3건)
+- **보일러** (계절 살림, 기사 3건)
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **앰플** (화장품·미용) 클릭 ▲166% · 블로그 후기 1646038
@@ -34,6 +34,10 @@
 - 할인행사: 블프(~2026-12-24), 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- [기획] 가구 안 팔리는 시대…소품으로 손님 모아 온라인에서 판다 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612160207
+- 가구·소품 한자리에…코엑스서 홈·테이블데코페어 열려 (sedaily.com) https://www.sedaily.com/article/20128627?ref=naver
+- 빨래 널 때 ‘순서’ 하나 바꿨더니… 겨울마다 나던 쉰내가 사라졌습니... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183133
+- 겨울철 보일러 ‘몇 도’로 맞춰야 난방 비 아낄까 (khan.co.kr) https://www.khan.co.kr/article/202612190700001
 - “창과 벽 열손실은 왜 따질까”…겨울 난방 용량의 기준 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=425353
 - 삼성 스마트싱스 유료화 후폭풍…홈 어시스턴트 측, 직접 연동 권고 (kpinews.kr) https://www.kpinews.kr/newsView/1065561767739733
 - "집 비밀번호 아는 거 아냐?" 김요한, ♥오연희와 관계 추궁에 '초당황... (osen.co.kr) http://www.osen.co.kr/article/G1112925152
@@ -50,7 +54,3 @@
 - 신천지자원봉사단 광주전남연합회, 김장 김치 620포기 나눔… 시민 장터... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458740
 - SK그룹, 31년 이어온 김장 나눔…이웃에 전한 김치 약 141만 포기 (thedailypost.kr) https://www.thedailypost.kr/news/articleView.html?idxno=118103
 - [칼럼] 신천지자원봉사단, 김장 김치 620포기에 담은 따뜻한 나눔과 사랑 (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1110285
-- [뉴스워커_SK] 김장 김치 2만4920포기 전달 계획…복지기관·취약계층 대... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=520650
-- [뉴스워커_아주IB투자] 송년회 대신 김장 나눔…어르신·화재민에 500kg ... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=520531
-- 세탁 후 섬유유연제 남으면 투입구 캡부터 청소 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=425121
-- SK그룹, 취약계층에 김장 김치 2만4920포기 전달… 31년째 나눔 이어가 (betanews.net) https://www.betanews.net/article/view/beta202612180167

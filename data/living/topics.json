@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T06:53:30.961402+09:00",
+ "updated": "2026-12-19T07:08:42.466263+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 244,
+   "count": 243,
    "angles": [
     "추천",
     "주의"
@@ -45,13 +45,19 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 116,
+   "count": 117,
    "angles": [
     "절약",
     "주의",
     "추천"
    ],
    "items": [
+    {
+     "title": "겨울철 보일러 ‘몇 도’로 맞춰야 난방 비 아낄까",
+     "link": "https://www.khan.co.kr/article/202612190700001",
+     "t": "2026-12-19T07:00:00+09:00",
+     "by": "khan.co.kr"
+    },
     {
      "title": "“창과 벽 열손실은 왜 따질까”…겨울 난방 용량의 기준",
      "link": "https://www.vegannews.co.kr/news/article.html?no=425353",
@@ -75,12 +81,6 @@
      "link": "https://www.kbsm.net/news/view.php?idx=546592",
      "t": "2026-12-18T20:06:00+09:00",
      "by": "kbsm.net"
-    },
-    {
-     "title": "실내 난방 많은 겨울철 눈 건조‧가려움에 눈곱…\"여기\" 살펴야",
-     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60487",
-     "t": "2026-12-18T18:32:00+09:00",
-     "by": "koreahealthlog.com"
     }
    ]
   },
@@ -523,6 +523,32 @@
    ]
   },
   {
+   "name": "보일러",
+   "kind": "계절 살림",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "겨울철 보일러 ‘몇 도’로 맞춰야 난방 비 아낄까",
+     "link": "https://www.khan.co.kr/article/202612190700001",
+     "t": "2026-12-19T07:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "보일러 경쟁, 판매에서 평생관리로…AI 예방정비까지 진화",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124428",
+     "t": "2026-12-17T17:46:00+09:00",
+     "by": "4th.kr"
+    },
+    {
+     "title": "'생생정보' 독한 인생, 보일러 배관 청소 전문가의 이야기",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571818",
+     "t": "2026-12-17T17:18:00+09:00",
+     "by": "joongangenews.com"
+    }
+   ]
+  },
+  {
    "name": "섬유유연제",
    "kind": "청소·세탁",
    "count": 3,
@@ -663,26 +689,6 @@
      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216720",
      "t": "2026-12-17T15:40:00+09:00",
      "by": "thefirstmedia.net"
-    }
-   ]
-  },
-  {
-   "name": "보일러",
-   "kind": "계절 살림",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "보일러 경쟁, 판매에서 평생관리로…AI 예방정비까지 진화",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124428",
-     "t": "2026-12-17T17:46:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "'생생정보' 독한 인생, 보일러 배관 청소 전문가의 이야기",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571818",
-     "t": "2026-12-17T17:18:00+09:00",
-     "by": "joongangenews.com"
     }
    ]
   },

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-19 06:53 (한국 시간)
+갱신: 2026-12-19 07:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 38건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은, 효능
 - **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
@@ -8,8 +8,8 @@
 - **고혈압** (질환·증상, 기사 18건) · 많이 다룬 방향: 부작용
 - **다이어트** (운동·생활, 기사 14건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **치매** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은, 효능
+- **혈압** (질환·증상, 기사 14건) · 많이 다룬 방향: 효능, 에 좋은
 - **당뇨** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
-- **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 효능, 에 좋은
 - **단백질** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법
 - **견과류** (식품·제철, 기사 9건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
@@ -18,6 +18,9 @@
 - **코로나** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- 발효 과학의 결정체 K-장류, 신장 보호하고 뇌와 눈 건강 도 지켜 (weekly.donga.com) https://weekly.donga.com/3/all/11/6505036/1
+- [지금, 명의] “임신 중 치솟는 혈압·갑작스러운 출혈…산모 생명 위협... (sedaily.com) https://www.sedaily.com/article/20128539?ref=naver
+- [위클리 건강] "심장에 좋은 술은 없다"…美 심장학계의 새로운 경고 (yna.co.kr) https://www.yna.co.kr/view/AKR20261217116400530?input=1195m
 - 지금이라도 독감 백신 맞아야 하는 이유, 알고 보니… (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183371
 - B형간염 치료 대상 '확대'…동아ST 타프리아정 주목 (dailymedi.com) https://dailymedi.com/news/news_view.php?wr_id=943856
 - 죽다 살아난 '우울증 치료 표적'… 임상 3상서 가능성 첫 확인 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81820
@@ -45,6 +48,3 @@
 - 2027년, 내 몸에 맞는 건강관리와 질병 예방 법 / 서울대병원 가정의학과... (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98622
 - 고혈압과 고지혈증, 우리가 알고 있는 건강 상식은 과연 맞을까? / 삼성... (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98624
 - 통풍약을 먹는데도 왜 발작이 생길까? - 코호트 연구로 알아보는 통풍 ... (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98616
-- 디지털치료 / 한양대병원 신경과 김희진 [신경과] (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98617
-- 82세 선우용여, 5성급 호텔 조식 먹고 북촌 나들이…"잘 먹는 노인이 오... (insight.co.kr) https://www.insight.co.kr/news/586698
-- 입원 개선만으로는 한계...정신 질환 자 퇴원 후 지속치료체계 강화해야 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3019325

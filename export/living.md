@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-19 00:10 (한국 시간)
+갱신: 2026-12-19 01:11 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 248건) · 많이 다룬 방향: 추천, 주의
+- **김장** (계절 살림, 기사 247건) · 많이 다룬 방향: 추천, 주의
 - **난방** (계절 살림, 기사 115건) · 많이 다룬 방향: 절약, 주의, 추천
 - **전기요금** (생활비·절약, 기사 20건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 13건)
@@ -13,9 +13,9 @@
 - **고물가** (생활비·절약, 기사 4건)
 - **곰팡이** (청소·세탁, 기사 4건)
 - **생활비** (생활비·절약, 기사 4건)
-- **세제** (청소·세탁, 기사 4건) · 많이 다룬 방향: 방법
 - **절약** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약
 - **정리** (정리·수납, 기사 4건) · 많이 다룬 방향: 추천, 방법
+- **섬유유연제** (청소·세탁, 기사 3건)
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **앰플** (화장품·미용) 클릭 ▲166% · 블로그 후기 1646038
@@ -34,6 +34,9 @@
 - 할인행사: 블프(~2026-12-24), 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- [생활정보] 2027 1월 1일 3일 연휴 공휴일 일정표, 요일과 연휴 10번 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184544
+- 울산 남구, 지역 최초 착한 가격 업소에 공공 요금 지원 (kmib.co.kr) https://www.kmib.co.kr/article/20261219500010
+- “빨래집게 자국 싫다면”…티셔츠 밑단 안쪽 솔기 집어 널기 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=425164
 - 12/19~ 12/20이마트·홈플러스·롯데마트·코스트코, 휴무일·영업시간..... (newskr.kr) http://www.newskr.kr/news/articleView.html?idxno=109045
 - 신천지자원봉사단 광주전남연합회, 김장 김치 620포기 나눔… 시민 장터... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458740
 - SK그룹, 31년 이어온 김장 나눔…이웃에 전한 김치 약 141만 포기 (thedailypost.kr) https://www.thedailypost.kr/news/articleView.html?idxno=118103
@@ -51,6 +54,3 @@
 - [주간 거래소 기관] 삼성전자 삼성 전기 현대모비스 LG에너지솔루션 SK에... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=515926
 - 남미륵사, 1만 5천 포기 이웃사랑 김장 나눔 (yna.co.kr) https://www.yna.co.kr/view/PYH20261218175900013?input=1196m
 - “미안하다, 버릴게요” 츄, 연말 대청소 중 냉동실서 발견한 3년전 식... (sportsseoul.com) https://www.sportsseoul.com/news/read/1657577?ref=naver
-- SK, 취약계층에 김장 김치 2만4920포기 전달…31년간 141만 포기 나눔 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612182016205895204ead0791_12
-- 문경 점촌중앙라이온스클럽, 저소득 장애인 가구에 난방 비 지원 (kbsm.net) https://www.kbsm.net/news/view.php?idx=546592
-- 울진군, 지방상수도 미공급 42개 마을 전기 ·통신 요금 지원 (kbsm.net) https://www.kbsm.net/news/view.php?idx=546586

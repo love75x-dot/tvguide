@@ -1,11 +1,11 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-19 00:10 (한국 시간)
+갱신: 2026-12-19 01:11 (한국 시간)
 ## 지금 자동차 이슈
 1. **현대차그룹 새만금** (언론사 54곳)
    - "5.8조→10조로 덩치 키웠다"… 현대차그룹, 내년 3월 '새만금 AI 데이터... https://www.woodkorea.co.kr/news/articleView.html?idxno=93312
    - 현대차그룹, 새만금 AI·태양광 투자 본격화 https://www.kfenews.co.kr/news/articleView.html?idxno=670312
    - 현대차그룹, 새만금 AI 데이터센터에 10조원 투자…내년 3월 착공 https://www.gpkorea.com/news/articleView.html?idxno=149788
-2. **자율주행** (언론사 38곳)
+2. **자율주행** (언론사 37곳)
    - 새만금 AI 데이터센터 내년 3월 착공… 자율주행 ·로봇 기술 거점으로 육... https://www.donga.com/news/Economy/article/all/20261218/135228267/1
    - "아이오닉5 200대로 L4 자율주행 실증"…현대차·기아, 광주서 기술 고도... https://www.gpkorea.com/news/articleView.html?idxno=149790
    - 美 테슬라 자율주행 택시 첫 충돌사고 https://www.hankyung.com/article/2026121895061
@@ -42,10 +42,10 @@
 - G80: out 2026-12-18 — 카빌리지, 제네시스 G80 하이브리드 출시 기념 특판 기획전 진행
 
 ## 지금 오토바이 이슈
-1. **오토바** (언론사 10곳)
+1. **오토바** (언론사 11곳)
+   - 김민, 父 떠난 지 10년… "끝내 팔지 못한 오토바이 에 담긴 그리움" ('나... https://mhnse.com/news/articleView.html?idxno=1742349
    - 김민, 父 유품 오토바이 절대 안 파는 이유…"아들의 마지막 반항" https://www.sportschosun.com/entertainment/2026-12-19/202612190100109790008428
    - 김민, 아버지 유품 오토바이 수리 맡겨…"삶이 드라마" https://www.topstarnews.net/news/articleView.html?idxno=16304368
-   - "내가 판 건데?"…김민, 오토바이 로 만난 기막힌 인연('나혼산')[셀럽캡... http://www.celuvmedia.com/article.php?aid=1797604438532880010
 2. **천룡인 아파트** (언론사 3곳)
    - 천룡인 아파트 배달 콜, 라이더는 왜 못 피하나? https://weekly.khan.co.kr/article/202612181458001
    - "왜 경비원과 라이더가 싸워야?…천룡인 아파트, 플랫폼도 책임" https://www.nocutnews.co.kr/news/6623595?utm_source=naver&utm_medium=article&utm_campaign=20261217164939
@@ -56,22 +56,22 @@
    - 법무부, 외국인 불법 배달라이더 집중 단속·점검 실시 https://www.newspim.com/news/view/20261217001058
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 53곳)
+1. **해킹** (언론사 52곳)
+   - [사설] 해킹 에 '징역 20년' 꺼낸 정부…방어시스템부터 확실히 갖춰야 https://www.hankyung.com/article/2026121895171
    - 저축은행중앙회 해킹 , 유출 규모 보니 https://www.topstarnews.net/news/articleView.html?idxno=16304389
    - 보안 인력 늘린 카드사도 뚫렸다… 해킹 확산에 방어체계 비상등 https://news.tf.co.kr/read/economy/2403064.htm
-   - 저축은행중앙회 광고심의망 해킹 …이름·연락처 유출 https://www.press9.kr/news/articleView.html?idxno=90538
-2. **유출** (언론사 46곳)
-   - 저축은행중앙회 해킹 , 유출 규모 보니 https://www.topstarnews.net/news/articleView.html?idxno=16304389
-   - 저축은행중앙회 광고심의망 해킹 …이름·연락처 유출 https://www.press9.kr/news/articleView.html?idxno=90538
-   - 경희대 개인정보 유출…대상 조회 방법? https://www.topstarnews.net/news/articleView.html?idxno=16304308
-3. **모두** (언론사 25곳)
+2. **유출** (언론사 45곳)
+   - 농협경제지주 농협몰(NH싱씽몰), 고객 개인정보 유출 https://www.nbntv.co.kr/news/articleView.html?idxno=4029380
+   - 인천공항시설관리, 한 달 새 또 유출 가능성···위탁 ERP 침투 https://www.nbntv.co.kr/news/articleView.html?idxno=4029378
+   - 개인정보 유출 신고 1년새 3배…정부, 보안용 국산 AI 조기 투입 https://www.joongang.co.kr/article/25488956
+3. **보안** (언론사 25곳)
+   - JP모건 다이먼이 꺼낸 내년 7월 PQC 도입 시한…은행권 보안 시계가 빨라... https://www.g-enews.com/view.php?ud=202612190016103088fda4f5ab74_1
+   - 도둑 발 못 붙인 고조선처럼…해커 막는 ‘보안 강국’ 만들자 https://www.joongang.co.kr/article/25488930
+   - 보안 인력 늘린 카드사도 뚫렸다… 해킹 확산에 방어체계 비상등 https://news.tf.co.kr/read/economy/2403064.htm
+4. **모두** (언론사 25곳)
    - '모두의 AI ' 사흘간 일평균 203만명 접속…63만명은 프롬프트 입력도 https://www.dailian.co.kr/news/view/1729354/?sc=Naver
    - ‘모두의 AI ’ 출시 사흘간 하루 평균 203만명 접속…실제 질문 이용자... https://byline.network/?p=9004111222632634
    - [이슈빡] 전국민 비서 '모두의 AI '… 출시 하자마자 성능 논란 https://news.sbs.co.kr/news/endPage.do?news_id=N1008900119&plink=ORI&cooper=NAVER
-4. **보안** (언론사 24곳)
-   - 도둑 발 못 붙인 고조선처럼…해커 막는 ‘보안 강국’ 만들자 https://www.joongang.co.kr/article/25488930
-   - 보안 인력 늘린 카드사도 뚫렸다… 해킹 확산에 방어체계 비상등 https://news.tf.co.kr/read/economy/2403064.htm
-   - 우리금융, 정보 보호도 내부통제로…한국씨티은행 출신 보안 전문가 영입 https://sateconomy.co.kr/news/view/1065622128314358
 5. **데이브 다이버** (언론사 12곳)
    - [뉴스워커_민트로켓] '데이브 더 다이버' 공식 모드 지원 예고…이용자... https://www.newsworker.co.kr/news/articleView.html?idxno=520653
    - 민트로켓, 1000만장 판매 넘긴 '데이브 더 다이버' 공식 '모드' 지원 계... https://www.thedailypost.kr/news/articleView.html?idxno=118105
@@ -82,6 +82,9 @@
    - 우리금융, 정보 보호센터 신설·외부 전문가 영입…포용금융 책임자도 선... https://www.digitaltoday.co.kr/news/articleView.html?idxno=723923
 
 ## 최근 자동차·오토바이 소식
+- 물가지수에 마라탕 들어가고 도라지 빠져 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261218021585351
+- '첫 방미' 통상본부장 "USTR 그리어 만나 비관세 장벽 집중 논의" (news1.kr) https://www.news1.kr/world/usa-canada/6392191
+- 김민, 父 떠난 지 10년… "끝내 팔지 못한 오토바이 에 담긴 그리움" ('나... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1742349
 - AI에게 기대어 365일을 살아보니 (joongang.co.kr) https://www.joongang.co.kr/article/25488935
 - GPU 대신 본업 CPU 강화…‘반맞춤 칩’으로 1등과 차별화 (joongang.co.kr) https://www.joongang.co.kr/article/25488929
 - [2026 고창군정 결산] 심덕섭 군정, "농어촌기본소득·철도·기업 투자 ... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=99687
@@ -99,11 +102,15 @@
 - 김민, 정장 차림으로 오토바이 타고 산길 향한 이유 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3786552
 - "5.8조→10조로 덩치 키웠다"… 현대차그룹, 내년 3월 '새만금 AI 데이터... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93312
 - 군산 새만금 AI 데이터센터, 내년 3월 착공 (kfenews.co.kr) https://www.kfenews.co.kr/news/articleView.html?idxno=670317
-- 현대차 새만금 투자 10개월 만에 ‘시동’…“투자 규모 확대” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742950&ref=A
-- [대학광장] 한양대·상명대·서울시립대·숭실대 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2033017
-- 美의회 중국車 금지법 압도적 가결…트럼프 서명 주목 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261218212436yGw
 
 ## 최근 IT 소식
+- 코인베이스는 AI 에이전트에 계좌 여는데…대형 은행은 접근 막고 사고... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184547
+- 농협경제지주 농협몰(NH싱씽몰), 고객 개인정보 유출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029380
+- JP모건 다이먼이 꺼낸 내년 7월 PQC 도입 시한…은행권 보안 시계가 빨라... (g-enews.com) https://www.g-enews.com/view.php?ud=202612190016103088fda4f5ab74_1
+- 인천공항시설관리, 한 달 새 또 유출 가능성···위탁 ERP 침투 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029378
+- 개인정보 유출 신고 1년새 3배…정부, 보안용 국산 AI 조기 투입 (joongang.co.kr) https://www.joongang.co.kr/article/25488956
+- “쓸 돈이 없다… 새 옷도, 커피도 사치” 중산층 비명이 번진다 (chosun.com) https://www.chosun.com/national/weekend/2026/12/19/MVG4RMDGRZGYJOPNTX3VVNZY34/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- [사설] 해킹 에 '징역 20년' 꺼낸 정부…방어시스템부터 확실히 갖춰야 (hankyung.com) https://www.hankyung.com/article/2026121895171
 - 저축은행중앙회 해킹 , 유출 규모 보니 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16304389
 - 일본 홋카이도서 규모 7.2 지진…베쓰카이초 진도 5강·쓰나미 우려 없... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=852991
 - 제임스 본드가 돌아온다, '007 퍼스트 라이트' 후속작 개발 확정 (inven.co.kr) https://www.inven.co.kr/webzine/news/?news=324779
@@ -117,10 +124,3 @@
 - 임종룡號 조직·인적 쇄신…'종합금융 시너지' 가속페달 밟는다 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054358
 - 애플, 미국산 D램 미리 확보…삼성·SK하이닉스, 美 생산거점이 수주 경... (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065623147335175
 - '잇 테이크 어나더 투', 한국어 더빙까지 지원한다 (inven.co.kr) https://www.inven.co.kr/webzine/news/?news=324777
-- 한국적 감성의 현대적 확장…'도깨비의세계', '2026 공예트렌드페어'서... (xportsnews.com) https://www.xportsnews.com/article/2230088
-- 데이터센터 전력 차단 검토…내년 여름 정전 우려 (koreatimes.com) https://www.koreatimes.com/article/11635968?utm_source=naver
-- 저축은행중앙회 광고심의망 해킹 …이름·연락처 유출 (press9.kr) https://www.press9.kr/news/articleView.html?idxno=90538
-- 경희대 개인정보 유출…대상 조회 방법? (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16304308
-- 우리금융, 정보 보호도 내부통제로…한국씨티은행 출신 보안 전문가 영입 (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065622128314358
-- [뉴스워커_엠 게임 ] 자기주식 41만6834주 전량 소각…올해 두 번째 취득분... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=520533
-- [뉴스워커_민트로켓] '데이브 더 다이버' 공식 모드 지원 예고…이용자... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=520653

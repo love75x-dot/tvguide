@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-19T00:10:50.483643+09:00",
+ "updated": "2026-12-19T01:11:01.444733+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 53,
+   "count": 52,
    "items": [
+    {
+     "title": "[사설] 해킹 에 '징역 20년' 꺼낸 정부…방어시스템부터 확실히 갖춰야",
+     "link": "https://www.hankyung.com/article/2026121895171",
+     "t": "2026-12-19T00:29:00+09:00",
+     "by": "hankyung.com"
+    },
     {
      "title": "저축은행중앙회 해킹 , 유출 규모 보니",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304389",
@@ -28,19 +34,31 @@
      "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=276886",
      "t": "2026-12-18T22:16:00+09:00",
      "by": "asiaa.co.kr"
-    },
-    {
-     "title": "“AI 해킹 , AI로 막는다”… 해킹 처벌도 두 배로",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742976&ref=A",
-     "t": "2026-12-18T21:41:00+09:00",
-     "by": "kbs.co.kr"
     }
    ]
   },
   {
    "name": "유출",
-   "count": 46,
+   "count": 45,
    "items": [
+    {
+     "title": "농협경제지주 농협몰(NH싱씽몰), 고객 개인정보 유출",
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029380",
+     "t": "2026-12-19T01:04:00+09:00",
+     "by": "nbntv.co.kr"
+    },
+    {
+     "title": "인천공항시설관리, 한 달 새 또 유출 가능성···위탁 ERP 침투",
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029378",
+     "t": "2026-12-19T00:40:00+09:00",
+     "by": "nbntv.co.kr"
+    },
+    {
+     "title": "개인정보 유출 신고 1년새 3배…정부, 보안용 국산 AI 조기 투입",
+     "link": "https://www.joongang.co.kr/article/25488956",
+     "t": "2026-12-19T00:37:00+09:00",
+     "by": "joongang.co.kr"
+    },
     {
      "title": "저축은행중앙회 해킹 , 유출 규모 보니",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304389",
@@ -52,24 +70,42 @@
      "link": "https://www.press9.kr/news/articleView.html?idxno=90538",
      "t": "2026-12-18T23:20:00+09:00",
      "by": "press9.kr"
+    }
+   ]
+  },
+  {
+   "name": "보안",
+   "count": 25,
+   "items": [
+    {
+     "title": "JP모건 다이먼이 꺼낸 내년 7월 PQC 도입 시한…은행권 보안 시계가 빨라...",
+     "link": "https://www.g-enews.com/view.php?ud=202612190016103088fda4f5ab74_1",
+     "t": "2026-12-19T00:54:00+09:00",
+     "by": "g-enews.com"
     },
     {
-     "title": "경희대 개인정보 유출…대상 조회 방법?",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304308",
-     "t": "2026-12-18T23:18:00+09:00",
-     "by": "topstarnews.net"
+     "title": "도둑 발 못 붙인 고조선처럼…해커 막는 ‘보안 강국’ 만들자",
+     "link": "https://www.joongang.co.kr/article/25488930",
+     "t": "2026-12-19T00:19:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "보안 인력 늘린 카드사도 뚫렸다… 해킹 확산에 방어체계 비상등",
+     "link": "https://news.tf.co.kr/read/economy/2403064.htm",
+     "t": "2026-12-19T00:01:00+09:00",
+     "by": "tf.co.kr"
+    },
+    {
+     "title": "우리금융, 정보 보호도 내부통제로…한국씨티은행 출신 보안 전문가 영입",
+     "link": "https://sateconomy.co.kr/news/view/1065622128314358",
+     "t": "2026-12-18T23:14:00+09:00",
+     "by": "sateconomy.co.kr"
     },
     {
      "title": "우리은행·SC제일은행 정보 유출 …금융당국 보안 전수점검 실효성 도마",
      "link": "https://sateconomy.co.kr/news/view/1065621080425932",
      "t": "2026-12-18T22:54:00+09:00",
      "by": "sateconomy.co.kr"
-    },
-    {
-     "title": "저축은행중앙회서 해킹 사고로 개인정보 유출 사고 발생",
-     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=276886",
-     "t": "2026-12-18T22:16:00+09:00",
-     "by": "asiaa.co.kr"
     }
    ]
   },
@@ -106,42 +142,6 @@
      "link": "https://www.segye.com/newsView/20261218512915?OutUrl=naver",
      "t": "2026-12-18T19:02:00+09:00",
      "by": "segye.com"
-    }
-   ]
-  },
-  {
-   "name": "보안",
-   "count": 24,
-   "items": [
-    {
-     "title": "도둑 발 못 붙인 고조선처럼…해커 막는 ‘보안 강국’ 만들자",
-     "link": "https://www.joongang.co.kr/article/25488930",
-     "t": "2026-12-19T00:19:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "보안 인력 늘린 카드사도 뚫렸다… 해킹 확산에 방어체계 비상등",
-     "link": "https://news.tf.co.kr/read/economy/2403064.htm",
-     "t": "2026-12-19T00:01:00+09:00",
-     "by": "tf.co.kr"
-    },
-    {
-     "title": "우리금융, 정보 보호도 내부통제로…한국씨티은행 출신 보안 전문가 영입",
-     "link": "https://sateconomy.co.kr/news/view/1065622128314358",
-     "t": "2026-12-18T23:14:00+09:00",
-     "by": "sateconomy.co.kr"
-    },
-    {
-     "title": "우리은행·SC제일은행 정보 유출 …금융당국 보안 전수점검 실효성 도마",
-     "link": "https://sateconomy.co.kr/news/view/1065621080425932",
-     "t": "2026-12-18T22:54:00+09:00",
-     "by": "sateconomy.co.kr"
-    },
-    {
-     "title": "\"AI 에이전트 해킹을 역으로 이용\"…강원랜드 新 보안 기술 주목",
-     "link": "https://www.news1.kr/local/kangwon/6392112",
-     "t": "2026-12-18T19:16:00+09:00",
-     "by": "news1.kr"
     }
    ]
   },

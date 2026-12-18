@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-19T00:10:50.483643+09:00",
+ "updated": "2026-12-19T01:11:01.444733+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
    "count": 41,
    "pinned": true,
    "items": [
+    {
+     "title": "고흥군 '고흥~광주 고속도로' 국가계획 최종 반영 '환영'",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000094537",
+     "t": "2026-12-19T00:45:00+09:00",
+     "by": "jnilbo.com"
+    },
     {
      "title": "[인천시] 생활밀착형 스마트도시 조성…검단 드림로~원당대로 연결 도로 ...",
      "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2422543",
@@ -47,12 +53,6 @@
      "link": "http://andongmbc.co.kr/adboard/NewsView86338",
      "t": "2026-12-18T21:28:00+09:00",
      "by": "andongmbc.co.kr"
-    },
-    {
-     "title": "영천 연장 노선, 예타안에 가깝게 조정…사업비 분담도 진전",
-     "link": "https://www.tbc.co.kr/news/view?pno=20261218175011AE00392&id=214745",
-     "t": "2026-12-18T21:14:00+09:00",
-     "by": "tbc.co.kr"
     }
    ]
   },
@@ -113,9 +113,15 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 27,
+   "count": 28,
    "pinned": true,
    "items": [
+    {
+     "title": "[공식발표] '2개월 이상 임금체불' 파주 사태, 결국 프로축구연맹 나섰...",
+     "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102492",
+     "t": "2026-12-19T01:08:00+09:00",
+     "by": "fourfourtwo.co.kr"
+    },
     {
      "title": "[김대호 진단] CPI 물가지수 5년만의 개편...마라탕 충격?",
      "link": "https://www.g-enews.com/view.php?ud=202612181451476427906806b77b_1",
@@ -157,19 +163,25 @@
      "link": "https://m.skyedaily.com/news_view.html?ID=316450",
      "t": "2026-12-18T20:30:00+09:00",
      "by": "skyedaily.com"
-    },
-    {
-     "title": "프로축구연맹, '임금 체불' 파주FC에 전액 융자 지원 추진",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900177&plink=ORI&cooper=NAVER",
-     "t": "2026-12-18T19:41:00+09:00",
-     "by": "sbs.co.kr"
     }
    ]
   },
   {
    "name": "연장",
-   "count": 26,
+   "count": 27,
    "items": [
+    {
+     "title": "서울 전역·경기 12개 지역 토지거래허가구역 6개월 연장",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786873",
+     "t": "2026-12-19T01:02:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "집값 하락에도 토허제 6개월 연장…전문가 “전월세 불안 심각해질 것”",
+     "link": "https://www.joongang.co.kr/article/25488958",
+     "t": "2026-12-19T00:41:00+09:00",
+     "by": "joongang.co.kr"
+    },
     {
      "title": "[사설] 토허구역 6개월 연장…출구전략 마련도 서둘러야",
      "link": "https://www.sedaily.com/article/20128659?ref=naver",
@@ -187,18 +199,6 @@
      "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087696",
      "t": "2026-12-18T22:04:00+09:00",
      "by": "newsclaim.co.kr"
-    },
-    {
-     "title": "경기도 12곳 토지거래허가구역 내년 6월까지 연장…재정난 경기도는 ‘...",
-     "link": "https://www.kyeongin.com/article/1777091",
-     "t": "2026-12-18T21:48:00+09:00",
-     "by": "kyeongin.com"
-    },
-    {
-     "title": "|심층분석| 서울 전역·경기 12곳 토허구역 6개월 연장…집값 안정인가...",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436872",
-     "t": "2026-12-18T21:22:00+09:00",
-     "by": "dailysportshankook.co.kr"
     }
    ]
   },
@@ -348,7 +348,7 @@
   },
   {
    "name": "용인 광주",
-   "count": 9,
+   "count": 8,
    "items": [
     {
      "title": "경기도 2034년 완공 목표 용인~광주 고속 화 도로 정부 심의 통과",

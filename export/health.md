@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-19 00:10 (한국 시간)
+갱신: 2026-12-19 01:11 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 36건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은, 효능
+- **혈당** (질환·증상, 기사 37건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은, 효능
 - **수면** (운동·생활, 기사 28건) · 많이 다룬 방향: 효능, 먹는 법
 - **독감** (질환·증상, 기사 27건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **우유** (식품·제철, 기사 22건) · 많이 다룬 방향: 먹는 법, 효능
@@ -18,6 +18,7 @@
 - **코로나** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- “나트륨·당류 범벅, 혈당 치솟게 한다”… 내과 의사가 말리는 ‘국민... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802208.html
 - 쿠팡CLS, 제주 배송기사 건강 관리 강화 … 전문 의료진 현장 찾아간다 (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=94081
 - “췌장암 빨리 발견해 다행”… 60대 여성이 남편과 여행 중 겪은 ‘증... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802047.html
 - "과일도 마음 놓고 먹으면 안 돼"…서울대 교수가 짚은 콩팥 건강 의 적 (newsis.com) https://www.newsis.com/view/NISX20261217_0003913418
@@ -47,4 +48,3 @@
 - 파나셀바이오텍, 줄기세포 연구 화장품에 적용…엑소좀 앰플 '셀시그널... (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=907388
 - 보은군농업기술센터, 현장 밀착형 예방 돋보여...위험요인 98.1% 개선 (breaknews.com) http://www.breaknews.com/1261807
 - 건강정보 방송인 줄 알았는데 홈쇼핑 광고?…방미통위, 연계편성 규제 ... (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261218194131
-- [오민지 원장의 한의학 이야기] 이석증 원인·증상과 위험한 뇌 질환 감... (ilyoseoul.co.kr) https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526752

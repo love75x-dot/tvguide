@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-19T00:10:50.483643+09:00",
+ "updated": "2026-12-19T01:11:01.444733+09:00",
  "topics": [
   {
    "name": "K리그",
    "kind": "축구",
-   "count": 84,
+   "count": 85,
    "angles": [
     "경기 결과",
     "이적·계약",
     "대표팀"
    ],
    "items": [
+    {
+     "title": "'갈레고 슈팅·신재원 발리 연속 차단' 김경민, 프로축구 K리그 11월 이달...",
+     "link": "https://www.maniareport.com/view.php?ud=20261218232235258dad9f33a29_19",
+     "t": "2026-12-19T00:50:00+09:00",
+     "by": "maniareport.com"
+    },
     {
      "title": "린가드 때도 K리그 깜짝 놀라게 하더니...천하의 'HERE WE GO' 기자 또 등...",
      "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102488",
@@ -34,19 +40,13 @@
      "link": "https://www.mediapen.com/news/view/1145898",
      "t": "2026-12-18T21:02:00+09:00",
      "by": "mediapen.com"
-    },
-    {
-     "title": "서울 안데르손, 전북전 호쾌한 중거리슛 골로 11월 ' K리그 이달의 골' 수...",
-     "link": "https://www.mediapen.com/news/view/1145896",
-     "t": "2026-12-18T20:34:00+09:00",
-     "by": "mediapen.com"
     }
    ]
   },
   {
    "name": "손흥민",
    "kind": "축구",
-   "count": 62,
+   "count": 63,
    "angles": [
     "대표팀",
     "경기 결과",
@@ -54,6 +54,12 @@
     "부상"
    ],
    "items": [
+    {
+     "title": "임시 꼬리표 뗀 모레노 “주장은 계속 손흥민”",
+     "link": "https://www.chosun.com/sports/football/2026/12/19/EGG4NKYNTFB5JFU4U64CN25UNI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-19T00:35:00+09:00",
+     "by": "chosun.com"
+    },
     {
      "title": "손흥민 홀로 어쩌나! \"LAFC도 1년 전과 달리 영입 제안에 부정적이지 않...",
      "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701002",
@@ -77,12 +83,6 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=852985",
      "t": "2026-12-18T23:20:00+09:00",
      "by": "jemin.com"
-    },
-    {
-     "title": "정식 취임한 모레노 \"급진적 세대교체 반대...주장은 손흥민\"",
-     "link": "https://www.ytn.co.kr/_ln/0107_202612182319289055",
-     "t": "2026-12-18T23:19:00+09:00",
-     "by": "ytn.co.kr"
     }
    ]
   },
@@ -130,6 +130,48 @@
    ]
   },
   {
+   "name": "김연경",
+   "kind": "배구",
+   "count": 18,
+   "angles": [
+    "이적·계약",
+    "대표팀",
+    "경기 결과"
+   ],
+   "items": [
+    {
+     "title": "‘신인감독 김연경2’ ‘무쇠소녀단3’… 팀플레이 예능 뜬다",
+     "link": "https://www.kmib.co.kr/article/20261218500599",
+     "t": "2026-12-19T00:21:00+09:00",
+     "by": "kmib.co.kr"
+    },
+    {
+     "title": "'김연경 작심' 배구계 술렁… 여자배구 '연봉 삭감' 논쟁",
+     "link": "https://news.jtbc.co.kr/article/NB12333736?influxDiv=NAVER",
+     "t": "2026-12-18T20:36:00+09:00",
+     "by": "jtbc.co.kr"
+    },
+    {
+     "title": "'김연경 작심 비판' 불붙었다… 여자배구 '연봉 삭감' 논쟁",
+     "link": "https://news.jtbc.co.kr/article/NB12333736?influxDiv=NAVER",
+     "t": "2026-12-18T20:36:00+09:00",
+     "by": "jtbc.co.kr"
+    },
+    {
+     "title": "‘분노’ 김연경 감독, 원더독스, 마지막 일전 승리로? (신인감독 김연...",
+     "link": "https://sports.donga.com/ent/article/all/20261218/135228464/1",
+     "t": "2026-12-18T19:37:00+09:00",
+     "by": "sports.donga.com"
+    },
+    {
+     "title": "\"김연경 은퇴 후 한국 배구 수준 낮아져\"…이다현이 일본 도전 택한 이...",
+     "link": "https://www.newspim.com/news/view/20261218001124",
+     "t": "2026-12-18T18:39:00+09:00",
+     "by": "newspim.com"
+    }
+   ]
+  },
+  {
    "name": "KLPGA",
    "kind": "골프",
    "count": 17,
@@ -166,48 +208,6 @@
      "link": "https://www.g-enews.com/view.php?ud=202612172011081250daecd3dad5_1",
      "t": "2026-12-17T20:18:00+09:00",
      "by": "g-enews.com"
-    }
-   ]
-  },
-  {
-   "name": "김연경",
-   "kind": "배구",
-   "count": 17,
-   "angles": [
-    "이적·계약",
-    "대표팀",
-    "경기 결과"
-   ],
-   "items": [
-    {
-     "title": "‘신인감독 김연경2’ ‘무쇠소녀단3’… 팀플레이 예능 뜬다",
-     "link": "https://www.kmib.co.kr/article/20261218500599",
-     "t": "2026-12-19T00:21:00+09:00",
-     "by": "kmib.co.kr"
-    },
-    {
-     "title": "'김연경 작심' 배구계 술렁… 여자배구 '연봉 삭감' 논쟁",
-     "link": "https://news.jtbc.co.kr/article/NB12333736?influxDiv=NAVER",
-     "t": "2026-12-18T20:36:00+09:00",
-     "by": "jtbc.co.kr"
-    },
-    {
-     "title": "‘분노’ 김연경 감독, 원더독스, 마지막 일전 승리로? (신인감독 김연...",
-     "link": "https://sports.donga.com/ent/article/all/20261218/135228464/1",
-     "t": "2026-12-18T19:37:00+09:00",
-     "by": "sports.donga.com"
-    },
-    {
-     "title": "\"김연경 은퇴 후 한국 배구 수준 낮아져\"…이다현이 일본 도전 택한 이...",
-     "link": "https://www.newspim.com/news/view/20261218001124",
-     "t": "2026-12-18T18:39:00+09:00",
-     "by": "newspim.com"
-    },
-    {
-     "title": "\"연봉 도대체 어디까지 낮추나\"…김연경, 연맹 결정에 쓴소리",
-     "link": "https://www.mt.co.kr/sports/2026/12/17/2026121721370254819",
-     "t": "2026-12-17T22:08:00+09:00",
-     "by": "mt.co.kr"
     }
    ]
   },
@@ -576,6 +576,48 @@
    ]
   },
   {
+   "name": "황인범",
+   "kind": "축구",
+   "count": 7,
+   "angles": [
+    "경기 결과",
+    "대표팀",
+    "이적·계약"
+   ],
+   "items": [
+    {
+     "title": "황인범 얼마나 잘했길래, 포르투 감독 2도움에만 놀란 게 아니었다... \"...",
+     "link": "https://www.starnewskorea.com/sports/2026/12/19/2026121821575993996",
+     "t": "2026-12-19T00:57:00+09:00",
+     "by": "starnewskorea.com"
+    },
+    {
+     "title": "'50일 만의 선발' 황인범, 머리·발로 멀티 도움…포르투, 포르투갈컵 8...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=852987",
+     "t": "2026-12-18T23:44:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "2도움으로 포르투갈컵 8강 견인…황인범 맹활약",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900150&plink=ORI&cooper=NAVER",
+     "t": "2026-12-18T20:59:00+09:00",
+     "by": "sbs.co.kr"
+    },
+    {
+     "title": "\"K-무티뉴\" 벤투가 맞았다! '韓 축구 엔진' 황인범, 50일 만에 선발→10...",
+     "link": "http://www.osen.co.kr/article/G1112925028",
+     "t": "2026-12-18T17:05:00+09:00",
+     "by": "osen.co.kr"
+    },
+    {
+     "title": "이것이 '한국 대표팀 중원 사령관 클래스' 선발 출전한 황인범, 2도움 작...",
+     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025780",
+     "t": "2026-12-18T17:01:00+09:00",
+     "by": "spotvnews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "KBL",
    "kind": "농구",
    "count": 6,
@@ -690,48 +732,6 @@
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095056",
      "t": "2026-12-18T15:51:00+09:00",
      "by": "jnilbo.com"
-    }
-   ]
-  },
-  {
-   "name": "황인범",
-   "kind": "축구",
-   "count": 6,
-   "angles": [
-    "경기 결과",
-    "대표팀",
-    "이적·계약"
-   ],
-   "items": [
-    {
-     "title": "'50일 만의 선발' 황인범, 머리·발로 멀티 도움…포르투, 포르투갈컵 8...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=852987",
-     "t": "2026-12-18T23:44:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "2도움으로 포르투갈컵 8강 견인…황인범 맹활약",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900150&plink=ORI&cooper=NAVER",
-     "t": "2026-12-18T20:59:00+09:00",
-     "by": "sbs.co.kr"
-    },
-    {
-     "title": "\"K-무티뉴\" 벤투가 맞았다! '韓 축구 엔진' 황인범, 50일 만에 선발→10...",
-     "link": "http://www.osen.co.kr/article/G1112925028",
-     "t": "2026-12-18T17:05:00+09:00",
-     "by": "osen.co.kr"
-    },
-    {
-     "title": "이것이 '한국 대표팀 중원 사령관 클래스' 선발 출전한 황인범, 2도움 작...",
-     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025780",
-     "t": "2026-12-18T17:01:00+09:00",
-     "by": "spotvnews.co.kr"
-    },
-    {
-     "title": "[오피셜] 황인범 페예노르트 영입한 감독, 손흥민 뛰는 MLS로 간다...12위...",
-     "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=700904",
-     "t": "2026-12-17T18:25:00+09:00",
-     "by": "interfootball.co.kr"
     }
    ]
   },

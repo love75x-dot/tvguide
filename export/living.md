@@ -1,11 +1,11 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-19 04:10 (한국 시간)
+갱신: 2026-12-19 06:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 249건) · 많이 다룬 방향: 추천, 주의
-- **난방** (계절 살림, 기사 117건) · 많이 다룬 방향: 절약, 주의, 추천
+- **김장** (계절 살림, 기사 244건) · 많이 다룬 방향: 추천, 주의
+- **난방** (계절 살림, 기사 115건) · 많이 다룬 방향: 절약, 주의, 추천
 - **전기요금** (생활비·절약, 기사 20건) · 많이 다룬 방향: 절약
-- **관리비** (생활비·절약, 기사 13건)
-- **동파** (계절 살림, 기사 9건)
+- **관리비** (생활비·절약, 기사 12건)
+- **동파** (계절 살림, 기사 10건)
 - **인테리어** (인테리어·가구, 기사 9건)
 - **할인** (생활비·절약, 기사 9건) · 많이 다룬 방향: 절약, 추천
 - **생활용품** (주방·생활용품, 기사 7건)
@@ -34,6 +34,8 @@
 - 할인행사: 블프(~2026-12-24), 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 겨울철 ‘집콕’ 생활 돕는다…온도·습도·위생 관리 한 번에 (sedaily.com) https://www.sedaily.com/article/20128637?ref=naver
+- 서울 수도계량기 동파 예보, 최저기온과 지속기간 반영 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=425327
 - 롯데하이마트, 난방 가전 넘어 집안 보온시장 공략…겨울 수요 잡는다 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065550533740360
 - 충북여자고등학교 봉사단 '다정다감', 지역 홀몸 어르신들 김장 나눔 봉... (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=734988
 - 겨울 사무실 난방 , 출근 전 몇 분부터 켤까 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=425231
@@ -52,5 +54,3 @@
 - [위키 꿀팁 ] '쓴 랩' 뭉쳐 싱크대 닦아 보세요…싱크대 스펀지가 필요 없... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184532
 - 안성시 한파쉼터 494개소에 방한용품 지원 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3087708
 - '신랑수업2' 김요한, 오연희와 벌써 두 번째 집 데이트…탁재훈 "비밀번... (xportsnews.com) https://www.xportsnews.com/article/2230312
-- 용산구, '2026년 창의행정 우수부서(동)' 6곳 선정...생활 속 불편 해소 (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=325365
-- 남양주시, 전국 최초 '아파트과' 만든다… 관리비 절감·노후단지 지원 ... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155842

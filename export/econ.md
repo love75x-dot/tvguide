@@ -1,39 +1,39 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-19 04:10 (한국 시간)
+갱신: 2026-12-19 06:08 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 41곳)
+   - 도심에서 떨어진 ‘외톨이역’ 어쩌나…지방 철도 살릴 해법은? [주말특... https://www.kmib.co.kr/article/20261213501532
+   - 1시간 걸리던 ‘광주∼강진’ 이제 30분에 닿는다··· 고속도로 개통 https://www.khan.co.kr/article/202612190600011
    - 고흥군 '고흥~광주 고속도로' 국가계획 최종 반영 '환영' https://www.jnilbo.com/news/articleView.html?idxno=90000094537
-   - [인천시] 생활밀착형 스마트도시 조성…검단 드림로~원당대로 연결 도로 ... https://www.webeconomy.co.kr/news/articleView.html?idxno=2422543
-   - 어기구 의원, 당진시 숙원사업 2건 국토교통부 도로 건설계획 포함 https://www.newstnt.com/news/articleView.html?idxno=734975
-2. **부동산 호재** (언론사 11곳)
+2. **부동산 호재** (언론사 12곳)
+   - 상가 15개 묶어 36% 깎아도 안 팔렸다… 재건축 조합의 고민 https://biz.chosun.com/real_estate/real_estate_general/2026/12/19/TURU73UKHBBR3NLCEBIFDVLNTI/?utm_source=naver&utm_medium=original&utm_campaign=biz
    - 군위군의회, 대구경북신공항 조기 착공 촉구 https://www.hidomin.com/news/articleView.html?idxno=734473
    - 경기도 주택공급 부담 커지는데 계획권한은 제한 택지 선정 방식 개선 ... https://www.newsclaim.co.kr/news/articleView.html?idxno=3087703
-   - 현대차그룹, 새만금 AI 데이터센터에 10조원 투자···내년 3월 착공 http://www.enewstoday.co.kr/news/articleView.html?idxno=2506333
-3. **월급·생활 속 경제** (언론사 27곳)
-   - [공식발표] '2개월 이상 임금체불' 파주 사태, 결국 프로축구연맹 나섰... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102492
-   - [김대호 진단] CPI 물가지수 5년만의 개편...마라탕 충격? https://www.g-enews.com/view.php?ud=202612181451476427906806b77b_1
-   - 황보관 단장 사임…파주 프런티어 FC 두 달 임금 체불 책임 https://www.jemin.com/news/articleView.html?idxno=852988
-4. **연장** (언론사 25곳)
+3. **월급·생활 속 경제** (언론사 25곳)
+   - '감사'는 수 차례, '죄송'은 단 한 번도 없었다...'임금 체불' 황보관 단... http://www.osen.co.kr/article/G1112925035
+   - “은퇴 후 월 500만원? 연금 4개 합쳐라”…연금박사의 평생 월급 만드... https://www.segye.com/newsView/20261216507116?OutUrl=naver
+   - 트래블카드, 해외여행 넘어 생활비 결제시장 확장…카드사 ‘일상 속 지... https://www.g-enews.com/view.php?ud=202612171448568106a6e8311f64_1
+4. **임금 체불** (언론사 13곳)
+   - '감사'는 수 차례, '죄송'은 단 한 번도 없었다...'임금 체불' 황보관 단... http://www.osen.co.kr/article/G1112925035
+   - [오피셜] ‘충격’ 두 달째 임금 체불로 존폐 위기 놓이자 결국…“선수... https://www.goal.com/kr/뉴스/a/bltae7319c6860b84ec
+   - '두 달째 임금 체불' 파주 프런티어 FC…연맹 "전액 융자"·파주시의회 ... https://www.jemin.com/news/articleView.html?idxno=852999
+5. **연장** (언론사 24곳)
+   - 토허제 6개월 연장에… “전셋값 올라 집값 하락 제동 걸릴 수도” https://biz.chosun.com/real_estate/real_estate_general/2026/12/19/RPZCP5TVBBAVXENASPGEWNPOXQ/?utm_source=naver&utm_medium=original&utm_campaign=biz
    - 집값 하락에도… 정부, 토허구역 연장 카드 꺼냈다 https://www.newscj.com/news/articleView.html?idxno=3458756
    - 서울 전역-경기 12곳 토허구역 6개월 연장 https://www.donga.com/news/Economy/article/all/20261218/135228737/2
-   - 서울 전역·경기 12개 지역 토지거래허가구역 6개월 연장 https://www.gukjenews.com/news/articleView.html?idxno=3786873
-5. **전액 융자** (언론사 13곳)
+6. **전액 융자** (언론사 11곳)
    - '두 달째 임금 체불' 파주 프런티어 FC…연맹 "전액 융자"·파주시의회 ... https://www.jemin.com/news/articleView.html?idxno=852999
    - 한국프로축구연맹, 파주 선수단 체불 임금 전액 융자 추진 http://www.hansbiz.co.kr/news/articleView.html?idxno=896254
    - 프로축구연맹, ‘임금 체불’ 파주 프런티어에 전액 융자 지원 https://sports.khan.co.kr/article/202612182056003?pt=nv
-6. **임금 체불** (언론사 12곳)
-   - '두 달째 임금 체불' 파주 프런티어 FC…연맹 "전액 융자"·파주시의회 ... https://www.jemin.com/news/articleView.html?idxno=852999
-   - 황보관 단장 사임…파주 프런티어 FC 두 달 임금 체불 책임 https://www.jemin.com/news/articleView.html?idxno=852988
-   - 프로축구연맹, '임금 체불' 파주 프런티어 FC에 긴급 융자 http://www.yonhapnewstv.co.kr/news/AKR20261218222501cMK
 7. **철도** (언론사 16곳)
+   - 도심에서 떨어진 ‘외톨이역’ 어쩌나…지방 철도 살릴 해법은? [주말특... https://www.kmib.co.kr/article/20261213501532
    - [2026 고창군정 결산] 심덕섭 군정, "농어촌기본소득·철도·기업 투자 ... https://www.eroun.net/news/articleView.html?idxno=99687
    - 경북도의회 5분 발언...규제 해소·기본소득·의대· 철도 ·이동권 촉구 https://news.bbsi.co.kr/news/articleView.html?idxno=4125878
-   - R]영주시, 축제·행정 변화..철도·산업 유치 속도 http://andongmbc.co.kr/adboard/NewsView86347
-8. **반도체** (언론사 16곳)
+8. **반도체** (언론사 13곳)
+   - 바이낸스, 은·금·반도체 무기한선물 21일 5분 간격 개장…USDC 공통 결... https://www.jemin.com/news/articleView.html?idxno=853060
+   - 외국인, 반도체 투톱 5.3조 팔았다…개인·기관은 삼성전자 매수 https://www.news2day.co.kr/article/20261218500219
    - [심층분석] 2027년 코스피 , 반도체 자사주 매입이 하단 지탱…상반기 변... https://www.thefairnews.co.kr/news/articleView.html?idxno=98156
-   - "매출 성장 둔화와 업황 꺾임은 달라"…반도체 사이클의 변수는 https://www.newsis.com/view/NISX20261218_0003914333
-   - 거래소, 22일 AI·반도체·채권 ETF 상장…나스닥100 상품도 http://www.bizwnews.com/news/articleView.html?idxno=155825
-9. **인상** (언론사 15곳)
+9. **인상** (언론사 12곳)
    - 러 중앙은행, 기준금리 14% 동결…물가 불안에 인상 가능성 시사 https://www.newsis.com/view/NISX20261219_0003915773
    - 일본, 물가 불안에 금리 또 인상...31년 만에 최고 수준 https://www.ytn.co.kr/_ln/0104_202612190138546700
    - 일본, 기준금리 1.25→1.5% 인상…미국·유럽 이어 글로벌 긴축 가속 https://www.joongang.co.kr/article/25488974
@@ -46,33 +46,33 @@
 - 버팀목 전세자금대출 기본 금리 연 1.9~3.5%…일반·청년·신혼부부 한도... (마감 2027-03-05) https://www.cbci.co.kr/news/articleView.html?idxno=637481
 
 ## 최근 24시간 소식
-- 온라인에 밀린 오프라인 유통…생존 키워드는 '집객력' (newsis.com) https://www.newsis.com/view/NISX20261218_0003914910
-- 로또 1등 50억원 VS 8억원, 같은해 6배 차이…경찰관 혼자 407억원 당첨 ... (imaeil.com) https://www.imaeil.com/page/view/2026121816434252596
-- 공동대표 체제 마무리한 엔씨…다시 김택진 단독대표 체제로 [엑's 이슈 ... (xportsnews.com) https://www.xportsnews.com/article/2230047
-- 유럽증시, 이틀 연속 1% 이상 오름세 선보이며 일제히 상승… 테크 1.9%↑... (newspim.com) https://www.newspim.com/news/view/20261219000019
-- [패트롤] 과천시의회-안양시의회-의왕시의회-하남시의회 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261219023025586
-- 아일랜드, 가정용 플러그인 태양광 안전 기준 손본다 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=425243
-- "1년 내 50%, 2년 뒤 80% 하락"…삼전·하닉 30년간 탈출 못 한다는 이 사... (news1.kr) https://www.news1.kr/society/general-society/6391569
-- 방미 통상본부장 “미국과 비관세장벽 합의이행 논의” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743160&ref=A
-- 미국 11월 고용, 아칸소만 뚜렷이 증가…사우스캐롤라이나는 9,100개 감소 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853022
-- 美 소비자심리 10개월 만에 최고… 물가 상승 우려는 여전 (newsis.com) https://www.newsis.com/view/NISX20261219_0003915775
-- 미국 미시간대 소비심리 56.4로 반등…내년 경기가 좋아질 것이라는 응... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853021
-- 홈앤쇼핑, 여행상품 경쟁력 강화…대만부터 스위스까지 겨울 고객 공략 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065548183463957
-- KTX·SRT 통합 이끈 김태병에 홍조근정훈장…우수공무원 대표 20명 포상 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853014
-- 美, 영사가 승인한 이민비자도 발급 전 재심사…유럽 3곳에 전담팀 (news1.kr) https://www.news1.kr/world/usa-canada/6392200
-- 당근, 플랫폼 자율규제 공로 장관 표창…이용자 보호 체계 강화 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065547787293266
-- 뉴욕 연은 총재 "물가 압력, 공급서 수요로… 금리 더 높여야" (newspim.com) https://www.newspim.com/news/view/20261219000016
-- 러 중앙은행, 기준금리 14% 동결…물가 불안에 인상 가능성 시사 (newsis.com) https://www.newsis.com/view/NISX20261219_0003915773
-- 방미 통상본부장 "美와 디지털 등 비관세장벽 합의이행 논의"(종합) (yna.co.kr) https://www.yna.co.kr/view/AKR20261219000951071?input=1195m
-- 집값 하락에도… 정부, 토허구역 연장 카드 꺼냈다 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458756
-- “어디에 숨길까?” 고양이 사료 찾기, 바닥 가까운 곳부터 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=425214
-- '서울 대어' 휩쓴 현대건설…도시정비 수주 '15조 시대' 열었다 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054363
-- 서울 전역-경기 12곳 토허구역 6개월 연장 (donga.com) https://www.donga.com/news/Economy/article/all/20261218/135228737/2
-- 고마나루에서 제민천까지, 천년고도 왕도심을 달리다[전승훈 기자의 아... (donga.com) https://www.donga.com/news/Culture/article/all/20261218/135228074/2
-- 드론 날리고 반려견과 산책하고… 경유지였던 휴게소 목적지 됐다 (donga.com) https://www.donga.com/news/Economy/article/all/20261218/135227880/2
-- [책의 향기]외국인보호소에 4년 넘게 구금… 보호인가 감금인가 (donga.com) https://www.donga.com/news/Culture/article/all/20261218/135227918/2
-- 일본, 물가 불안에 금리 또 인상...31년 만에 최고 수준 (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612190138546700
-- '두 달째 임금 체불' 파주 프런티어 FC…연맹 "전액 융자"·파주시의회 ... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=852999
-- 급행열차 먼저 보내는 ‘대피선’…일반열차가 멈추는 까닭 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=425197
-- 해싯 백악관 위원장 "트럼프 대통령, 곧 연준 쿡 이사 거취 보고서 검토... (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450402
-- 한미정상회담 앞두고 통상본부장 방미 "비관세장벽 논의"(종합) (news1.kr) https://www.news1.kr/world/usa-canada/6392195
+- [속보]나스닥 1.9%↑…마이크론 급락에도 모든 업종 상승 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01256246645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [증권 Pick] 이번주 상장·신상품 소식 모아보기 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=213357
+- K리그2 파주 임금체불 사태…프로축구연맹, 체불 급여 융자 지원 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261219500816
+- [MTN NOW] "2년 전 집 살걸"…서울 전세 100주 연속 상승 눈 앞 (mtn.co.kr) https://news.mtn.co.kr/article/2026121815010135947
+- 금융안정보고서 내는 한은…시선은 '지방 이전 명단'에[한은 미리보기] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01220166645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 李대통령, 한은 '지방 이전 반대'에 "국토균형발전 위해 불가피…협조하... (newspim.com) https://www.newspim.com/news/view/20261219000022
+- [주간증시전망] 외국인 7.9조 매도에도 5000선 지킨 코스피 …美 PCE 물가... (etoday.co.kr) https://www.etoday.co.kr/news/view/2662881
+- 안개 낀 2027년, 낯선 자산보다 익숙한 자산[증권맨 Talk] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01223446645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [김동관의 뉴 한화]② K방산 넘어 세계 방산시장 중심으로 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261217500390
+- 도심에서 떨어진 ‘외톨이역’ 어쩌나…지방 철도 살릴 해법은? [주말특... (kmib.co.kr) https://www.kmib.co.kr/article/20261213501532
+- 은행 달력만 탐나나요?…‘개미’ 취향 저격한 삼성운용 ETF 달력 (kukinews.com) https://www.kukinews.com/article/view/kuk202612170044?mtm_campaign=naver
+- 국내보다 5배 싼 '마라자로' 中서 사보니…종근당·한미, 반격에 '안간힘... (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111145
+- 유한 '리알트리스' 소아 급여 효과…원외처방 58% 급증 (dailypharm.com) https://www.dailypharm.com/user/news/345907?REFERER=NP
+- [브라보 문화 이슈 ] ‘집 18채 가진 윤문식’, 재산 갈등 없는 황혼 재혼... (bravo.etoday.co.kr) https://bravo.etoday.co.kr/view/atc_view/20779
+- 폭염에 임시일용직 소득 연 60만원 감소…상용직은 영향 제한적 (mediapen.com) https://www.mediapen.com/news/view/1145888
+- 글로벌 신약 향한 발걸음…KDDF, 우수과제 9건 공개 (dailypharm.com) https://www.dailypharm.com/user/news/345912?REFERER=NP
+- 토허제 6개월 연장에… “전셋값 올라 집값 하락 제동 걸릴 수도” (biz.chosun.com) https://biz.chosun.com/real_estate/real_estate_general/2026/12/19/RPZCP5TVBBAVXENASPGEWNPOXQ/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- [이번주 증시는?]바닥 찍고 반등했지만…외국인 11조 매도 여전 (fnnews.com) https://www.fnnews.com/news/202612182035207389
+- VI 18만회·사이드카 100회 넘어… 증시 안전장치 손질 목소리 커져 (biz.chosun.com) https://biz.chosun.com/stock/stock_general/2026/12/19/VGE2NT5PFJC5DBHYSP7NFP4ANM/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- "로봇도 결국 에이전트 사회 일원… 공존 방식 고민해야" (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121816193768807
+- 자녀 등록금 챙기고 1년반만에 퇴사...'복지 먹튀' 어쩌나[곽용희의 인... (hankyung.com) https://www.hankyung.com/article/202612012874i
+- '잠·삼·대·청' 유턴 악몽…집값 꺾였지만 토허제 6개월 연장한 이유 (mt.co.kr) https://www.mt.co.kr/estate/2026/12/19/2026121815182334163
+- 월성 원전·통계법 재판 장기화…선고 올해 넘길 듯 (newsis.com) https://www.newsis.com/view/NISX20261218_0003915194
+- 주택연금·안심신탁 가입자, 지방 주택 매입 가능…종부·양도세 중과는... (newspim.com) https://www.newspim.com/news/view/20261218001043
+- '척하면 척'에서 세종 이전설까지…한은 독립성 논란 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261218181507l21
+- 고환율에 식자재값 압박…밥값은 왜 뒤늦게 오르나 (etoday.co.kr) https://www.etoday.co.kr/news/view/2662557
+- 카카오뱅크, 금감원 포용금융 우수기관 선정…새희망홀씨 4610억원 공급 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=213355
+- [분양캘린더] 연말 청약시장, 서울 비운 사이 경기·부산서 3900가구 풀린... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=162964
+- 삼성 투자 확대에 실적 '날개'…삼성E&A, 수주 기대감↑ [종목현미경] (news1.kr) https://www.news1.kr/finance/general-stock/6391937
+- 코스피 빠질 때 혼자 527% 폭등…안랩에 무슨 일이 (joongang.co.kr) https://www.joongang.co.kr/article/25488996

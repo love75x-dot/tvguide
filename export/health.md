@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-19 04:10 (한국 시간)
+갱신: 2026-12-19 06:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 37건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은, 효능
+- **혈당** (질환·증상, 기사 38건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은, 효능
 - **수면** (운동·생활, 기사 28건) · 많이 다룬 방향: 효능, 먹는 법
 - **독감** (질환·증상, 기사 27건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **우유** (식품·제철, 기사 22건) · 많이 다룬 방향: 먹는 법, 효능
@@ -18,6 +18,16 @@
 - **코로나** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- "사탕수수 괜찮았니?"…2천여 마리 '동물 밥상' 차리는 송태욱 영양사[... (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6616827?utm_source=naver&utm_medium=article&utm_campaign=20261219060510
+- 급성기 치료 너머…고령화가 바꾼 심근경색 관리 과제 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424553
+- 9만명 데이터 쌓았지만…심근경색 연구 이어갈 지원 공백 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424552
+- 내 몸의 특성을 알면 건강이 보인다…노의준의 ‘인생처방’ (segye.com) https://www.segye.com/newsView/20261218512434?OutUrl=naver
+- “20년째 51kg” 엄지원이 몸매 라인 관리 위해 ‘10년 한 운동 ’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801479.html
+- [이호빈의 건강노트] 영유아만 위험한 줄 알았는데…고령층 위협하는 호... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121809365360907
+- 혈당 관리 한다고 과일 끊어야 할까…과일 섭취의 오해 (newsis.com) https://www.newsis.com/view/NISX20261218_0003915021
+- [영양과 도핑] 스프레이파스 '전신 분사'의 위험성 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551619
+- [딜로이트 글로벌 경제 리뷰] 2027년 최대 위험 요인: 'AI 스리마일 섬'... (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=307641
+- “혹사당하던 간 피로 싹 풀린다”… ‘반찬’ 만들어 먹으면 좋은 채소 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801676.html
 - 유재석이 ‘몸살 기운’ 느껴질 때 먹는 음식 … 뭐지? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801617.html
 - "이번 달도 생리 안 하네"…무심코 넘겼다간 난임 위험 [김효경의 데일... (dailian.co.kr) https://www.dailian.co.kr/news/view/1729023/?sc=Naver
 - 쿠팡CLS, 배송기사 건강 관리 제주까지 확대…현장 밀착 지원 강화 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065549892583718
@@ -38,13 +48,3 @@
 - “ 건강 하게 오래 살고 싶으면 ‘이 음식 ’ 자주 드세요”… 건강 장수에... (kormedi.com) https://kormedi.com/?p=2927587
 - 신안군보건소, AI·IoT 기반 어르신 건강관리 3년 연속 우수기관 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=572245
 - “왼쪽으로 누워 자니 컨디션 좋네”… 사람마다 ‘눕기 좋은 방향’ 다... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802031.html
-- 임성기재단, 제6회 '임성기연구자상' 대상에 동국대 김종필 교수 (koreareport.co.kr) https://www.koreareport.co.kr/news/articleView.html?idxno=56198
-- 강동구, 지역 내 장기요양요원 80명을 대상으로 '웃음충전, 건강충전' 힐... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=325373
-- 독감 환자 '급증'‥"예방접종·위생관리" (usmbc.co.kr) https://www.usmbc.co.kr/NewsArticle/879818
-- ‘감기 막는 어벤져스’ 네 가지 영양소 챙겨라 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801874.html
-- 日 기업 ‘회의 다이어트 ’ 결과 놀라워라 [JAPAN NOW] (mk.co.kr) https://www.mk.co.kr/article/12232062
-- 대구 서구, 연말 문화· 건강 ·복지 온기 잇는다...뮤지컬 갈라부터 금연... (pressian.com) https://www.pressian.com/pages/articles/2026121820084694736?utm_source=naver&utm_medium=search
-- ‘난임 탈출’ 내세운 식품 부당광고 38곳 적발…167억 원어치 팔려 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979090
-- [메디컬 인사이트 167회] 피할 수 없는 노화의 신호 '노안' (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612182040015221
-- 건강정보 프로그램 인지하면 신뢰도 '하락' (safetimes.co.kr) https://www.safetimes.co.kr/news/articleView.html?idxno=248763
-- “말 안 들으면 산타 할아버지가 선물 안 주신다”더니…산타도 ‘나쁜... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10974280?ref=naver

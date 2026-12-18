@@ -1,30 +1,33 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-19 03:11 (한국 시간)
+갱신: 2026-12-19 04:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 이태성♥류효영, 커플링 맞추고 기습 입맞춤까지…핑크빛 기류 절정 (기사 3건) https://news.nate.com/view/20261218n29881
 - 이서진, 한지민 태우고 가다 렌터카 차 사고 "작살났다" 무릎 꿇고 사... (기사 2건) https://news.nate.com/view/20261218n29899
 - 베스티, 13년 만 시상식 무대 후 '역대급 감동'…"행복하게 해주셔서 ... (기사 2건) https://news.nate.com/view/20261218n29424
 - 장나라, 권해효에 15년 전에도 당했다…혼인 무효 판결에 또다시 참... (기사 1건) https://news.nate.com/view/20261218n30275
-- 마마무 완전체→엔딩은 CL, 전 출연진 '내가 제일 잘 나가' 합창…로... (기사 2건) https://news.nate.com/view/20261218n30072
+- 마마무 완전체→엔딩은 CL, 전 출연진 '내가 제일 잘 나가' 합창…로... (기사 3건) https://news.nate.com/view/20261218n30072
 - '굿파트너2' 김혜윤, 엄마 내연남 정체에 충격…롤모델 권해효였다 (기사 2건) https://news.nate.com/view/20261218n30066
 - 이정재, 민낯 이 정도였어…? 피부 트러블 공개→"인스타 공구 같아" 엇갈... (기사 1건) https://news.nate.com/view/20261218n24714
 - 또 실수?…지드래곤, 치어리더 영상에 '좋아요' 빛삭→이주은 등판까지 (기사 1건) https://news.nate.com/view/20261218n23658
 - 카리나 가고 '산타 안유진' 왔다…혀 빼꼼 매혹적인 란제리룩으로 섹시美 (기사 1건) https://news.nate.com/view/20261218n26522
-- '고 강수연 소유' 175억 압구정 빌딩, 이준호가 허물고 신축…옆엔 비 건물 (기사 1건) https://news.nate.com/view/20261218n05024
-- 차승원, '차주부·차줌마' 불쾌→시대착오적…"주방 일은 아주머니 개념, ... (기사 1건) https://news.nate.com/view/20261218n19242
-- 하정우 장가보낸 김용건, 브뤼셀서 남의 결혼 축하…80세의 현란한 몸짓(그... (기사 1건) https://news.nate.com/view/20261218n29723
-- 임채무, 수백억 들여 놀이공원 짓더니…아역 배우들 화장실까지 따라다녔다 (기사 1건) https://news.nate.com/view/20261218n20436
 - '가요대축제' 이수만 개회사+A2O 무대 18분 장악…"K팝=세계적 문화 언어... (기사 1건) https://news.nate.com/view/20261218n27971
 - 마크 리 "NCT 시절 7년간 하루도 못 쉬어…첫 휴가 3일 받아" 충격 고백(... (기사 1건) https://news.nate.com/view/20261218n30350
 - 오정태, 2년 만에 3억 5000만원 벌었는데…반포자이 계약 후 ♥아내 눈물 "... (기사 1건) https://news.nate.com/view/20261218n27982
 - 백진희 "라면? 4등분 쪼개고, 짜장면도 잘라서 먹어"…제작진 '경악' (지니... (기사 1건) https://news.nate.com/view/20261218n28413
 - 차승원 "'천천히 강렬하게' 출연 이유? 대본의 서사가 너무 좋았다" [RE:... (기사 1건) https://news.nate.com/view/20261218n30352
-- '백윤식 며느리' 정시아, 20년간 반포살이 "18년째 반포맘" (정시아아시정) (기사 1건) https://news.nate.com/view/20261218n28753
-- [단독] 이혜영 편 들어준 "사업투자자" 알고보니 사실무근…이상민 2차 피... (기사 1건) https://news.nate.com/view/20261218n14557
+- [단독]정은채·김충재, 열애 3년 만에 결별 (기사 3건) https://news.nate.com/view/20261218n06434
+- 권은비, 검은 재킷 벗자 드러난 반전 볼륨감…최예나와 함께 '가요대축제' ... (기사 1건) https://news.nate.com/view/20261218n29684
+- 김혜윤, 바람 핀 母에 돌직구…"판사랑 연애하더니 법 좀 배웠냐"('굿파트... (기사 1건) https://news.nate.com/view/20261218n30261
+- 혜리, 돈 얼마나 벌었길래?…"사는 행위가 좋아, 뭘 샀는지 까먹어" (혜리) (기사 1건) https://news.nate.com/view/20261218n28033
+- 주진모, '결혼 8년만 임신' 민혜연에 꿀 뚝뚝…"여보와 함께라 행복해" (기사 1건) https://news.nate.com/view/20261218n26892
+- [TD포토] 하정우 '혈색 좋은 새신랑 얼굴' (기사 1건) https://news.nate.com/view/20261218n25157
 
 ## 최근 연예 기사
+- 월극의 무대 뒤를 짧은 드라마로… 중국 ‘웨산하이’ 해외 동시 공개 (뉴스N연합) https://news.google.com/rss/articles/CBMiSkFVX3lxTFBQNlJncUc3WGVrOEtxZVFoN2syQi1Rbkc0UVJtT0ZfVDFSbWdsbG1CWnFHSnp6RjZYSEJKZWZ4b1BqLWFBTEVKNWdB?oc=5
+- '런닝맨', 권은비·김동준 출연, 양세찬 생일·김종국 신곡 '마음 문' 라이브까지 (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTFBpcDRGOTZkS1Y0d0VxRElkRU1NM1lxMWtkcFJEUmdXTlAxWF8wR0h1M1l3RGFtX2w4Q0NiLTZvMm41QXZfSVZ5SXZOVUl0QzJRbDZXWGhCal9GYnJINWM2MHRLS09zVEZkWklhZmFB?oc=5
 - [연예리포트] 전도연, 골든글로브 여우주연상 받을 수 있을까? (강릉뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE1GU3luSE1sT19lVHIzSWlzdFJoOU1CWExDc18zT0tzY0NRVGRIMVEyU2wxcmo0REd2aElHdlBzSE5lYU9wZGNfdDJsdS1NUlhjVzBZbzE1c2ZBMno3OXhVaGdlaGN5aXFKUHZJN0NnZw?oc=5
 - 정은채 측 "김충재와 결별" 2년 9개월 열애 마침표 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTE04NTkxdktlRzNvVUtTYlp0dXVsTldNTGdhREMzdnBtWkZVREZjalpJNjlRdFBFcnhka256cDJJUklmUmdreVp6bWhrX3lxU3hhcFNKYXBn?oc=5
+- 백일하에 드러나 버린 백일의 거짓말 이야기 (브런치) https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aRklmOXRFNTNxN3EyS1BSeDU0RlB4U1ZkZzRuRUt1QnA3NnJab1dkNGN6OFhHend0Z2EzdVNzMWxfVVdjSlI4S1E1cEw2Zms?oc=5
 - BL 드라마 ‘동절기’ 이동건X임영민, 9년 전 첫 만남부터 비극적인 이별까지 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuLUtUNmRRV0dXU2ktZVRBQWZRTzFFSlROTG80LWF2S3dMSGUtV1NXRzl5UUZ6Ym1ROEVVdmR0TjRBdHRfWkMyZFNwV1dLNVFJUXBzX3FVUi1VckotS2fSAWNBVV95cUxNLVNUa3FZb3RraDVySFZvRmdHci0xRmNzRkkzeVNmNjhvdXNlM2IzVzhocF8wVzhEejZiZzJySzRUdWpHcVo4RUxkZ3BHOXFZVWg4YlhEdzc4ZGhkc3hJMGVJS28?oc=5
 - 김민, 뇌경색으로 떠난 父 떠올리며 눈물.."뭘 해도 잘했던 아빠" [나혼산][별별TV] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxONWJ2VW84dU1tM0sySllQdmItYU0ybVFYcjZOLXFiX3pOWE1XMzJZUVp2QmNtZVlxbXh1NENoNTFDd3BfU2U1X3hwYXRpU2M5eHBQbkExR0ZwcndkRFg2YV9WZDFqZ244TDVYdnVCeEJiZmxTcEhLbWNMWmJ4dDV5Sg?oc=5
 - 김민, 아버지 보고 싶어 산소 찾아가...추억 떠올리며 붉어진 눈시울 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiWmc3bl9yYkFNXzVRTkQwMFVMc2dCTnF3a1FkLTYyLXc5d2dSLV9IU3hkeVUxckxPVF9vUTd4OXNCYU5sQk5vLXRWOWw4R3NjWlFaLUJQOG1mUTZWbEZ3ODE0RXMxdw?oc=5
@@ -43,7 +46,6 @@
 - ‘가족관계증명서’ 차도진 등장…“내 첫사랑 누나” 정기석, 아내 얘기엔 말 돌렸다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vOWw5blRQOEpyR05YU05sMmg3QVdVUm1JZXJSZ19sY3dHd0ZHcnBjbDVmMy01ajREWnZ4Yk4xb0QxNkFIWUkxLUp6ZzNwSldZdko4Y1FR?oc=5
 - [뉴스워커_식약처] 마약류 중독 회복 웹드라마 공개…상담·재활 지원 안내 (뉴스워커) https://news.google.com/rss/articles/CBMicEFVX3lxTFA2aUZESUFKUlQzeGhiUGtwM2l3aWhnaGJYM2JuN2xqR2xCUkhicmtKbE11b3BUd3NoWnh1Ym5CSklfV0NacTM5V3hyeTRJZUhqb1NRbG1odHdHYnRKS3luTDBJQkViRTNtWjIyX01wdWnSAXRBVV95cUxPYVg2V2hDTkpnN3BRYkJkeFFvQW9hdmRQWGFLbFlhSGV5UEZsRE5HcGdOYWFEazNILTl6MkhIZ1QzQjEyQ3lhYXNwbF9mOEJocUVQMHY5S2twY3AxNzRSU1BWdlFMX3lYNFpOVFBJUGdVTnNWeQ?oc=5
 - ‘나인 투 식스’ 박민영·육성재, 폭우 속 쌍방 고백 키스…시청률은 3.3% (이뉴스코리아) https://news.google.com/rss/articles/CBMiT0FVX3lxTE5yTHYyRktJb0dBenpGVk9ub1lJbXBpdm5kcDVsOHFOY1dWN0VwUENfM25yYjJ4cGZVQ3RieGVlX3BDLTFIVFNhQkIwbW9KSk0?oc=5
-- “전혀 그럴 생각 없습니다” 장나라, 박해진의 리봄과 태수 합병 제안에 단호히 거절↘ (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTE1YMVpYTHM3dDVzQUszWU11VW5HMURGSG4tX0V6RThiSXYtQlFueXJZMUJWOVM4ckZiQXpIZkVMdzVZeDhhR0s1VkNDMVd3WTNNU3pfUF9maTFZVmZITzBvRHQ1cndaQ21aUUxYMzM4WTdWaGJwbG5j?oc=5
 - 굿파트너2 : 장나라×김혜윤, 박해진과 의뢰인의 혼인무효 걸고 법정에서 숨 막히는 변론 대결 (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTE1idFhVUWFaQVNMZ1BRLW10akhnQzEtOHVscmtrMktZUzRReHpBcGRrOGtPeVdqY1gtSHVCTkdXV3VHUFJ6RVRQOVl1aFYtcXVPblh0cnRFSUV4eXExZkw0Wk5ZS29DVmowbVV4cU9wVHNReEw5UmdB?oc=5
 - 김우빈, 당당한 열애 인정 후 ‘발망 사건’ 회자…전말은? (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aNkFjeFFDUUJiOEZtTXlzNXM4cXo2V1NTSU1EajZTWlZRVHYzRGxfaEdrdHRNRHYxMV9BOFk5X1FncWpxc1QtcTZJRUUtbWpHQUVmWg?oc=5
 - (사)한국연예예술인협회 화성지부, 송년회 성료… 지역 3개 기관과 ‘상생 업무협약’ 체결 (이런뉴스) https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xVzRkLS1CS3lBRmpIVE8wMnpYWldMbFVPbGJnMzJJcUFDSGRqa0ZVM1hJdXd6cnNGLUlMSjJUMFZUS2VJNHRYNjlWQ2NDTGZCQU93eHJGOTdIaXlRWWc?oc=5
@@ -51,5 +53,3 @@
 - 소지섭 “‘김부장’ 시청률 23% 돌파, ‘깜짝카메라’인 줄” (JTBC) https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBYmY4TXdTUEg0ZXBqSWE2RW5GZVBwUk05NmozQW1pR2xVZTJDUlVtdk5na09RbERDZ1ZZQUhCNHZUdkNYejJyeDRiZk9NQmFyZE5uY3hNdUJUUnFJaEh4aU1hMlZTbzJI?oc=5
 - 전현무, 시즌5 시작부터 연예계 스타들 축하 세례..이찬원·유노윤호 재출연 희망 [전현무계획5] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxOcERaVkMxYW5vNGVPVUxKaFg3QUdwMUlkc2kyWFJyZE4tenBlSldnV202U1I5eVRodC1wYkluTlVqN25Fcmc2WXBpcXlZUHlPQWZHOFZFV0UxaXFZU1VnaW8zLXBpSWthX3Nva2d4SmlGcXdpdWN1VXdmMmR3UUx5dA?oc=5
 - ‘골드디거’ 김희애·노상현 스틸 공개, 번화가부터 둘만의 공간까지 시선 못 떼는 로맨스 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdTk3VWRwRVo1TUhTaFd3OS1XblBTZGZjTGN1Nlp0REdSMmhnN3hIdEdWY3pMRHRRWWRiR1lqbXBCVGN0ZjlpUVQzUTVOMTVKNDlrQm9B?oc=5
-- ‘신랑수업2’ 류효영, ♥이태성에 기습 뽀뽀 “내 ‘자기’ 해라” (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE12Ym9uTVAxUU1NX1ZFbHlhN3F4ZEFiOUZ4RTdEcjlXYVFCWjhCQUYwc0M3NzBDaTBUdU5KXzA2c3I5QjhrT1Z0Z1pna0N6Qk45aHI3XzNNWkZXRVM5VmMzYQ?oc=5
-- 스테파니, 23세 연상 전 메이저리거와 6년째 열애…첫 동반 출연 (미우새) (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwM1FpX0thdDJBb0ZKQWFQWG15UlR2ekVSdDc4UHRrTy1HMWZXbzlXU3MzYnJQRlQzaXZzT202Tk92djNmQVlPRmtLTWVtQzNEYjY5WFBUTGJlcDA?oc=5

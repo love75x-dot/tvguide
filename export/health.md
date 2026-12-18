@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-19 03:11 (한국 시간)
+갱신: 2026-12-19 04:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 37건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은, 효능
 - **수면** (운동·생활, 기사 28건) · 많이 다룬 방향: 효능, 먹는 법
@@ -18,6 +18,8 @@
 - **코로나** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- 유재석이 ‘몸살 기운’ 느껴질 때 먹는 음식 … 뭐지? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801617.html
+- "이번 달도 생리 안 하네"…무심코 넘겼다간 난임 위험 [김효경의 데일... (dailian.co.kr) https://www.dailian.co.kr/news/view/1729023/?sc=Naver
 - 쿠팡CLS, 배송기사 건강 관리 제주까지 확대…현장 밀착 지원 강화 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065549892583718
 - "성분 차별화에서 길 찾는다"... 고 효능 화장품 전성시대 [최기자의 화장... (meconomynews.com) https://www.meconomynews.com/news/articleView.html?idxno=205065
 - 여수시, 근로자 대상 근골격계 질환 예방 교육 개최 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000094699
@@ -46,5 +48,3 @@
 - [메디컬 인사이트 167회] 피할 수 없는 노화의 신호 '노안' (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612182040015221
 - 건강정보 프로그램 인지하면 신뢰도 '하락' (safetimes.co.kr) https://www.safetimes.co.kr/news/articleView.html?idxno=248763
 - “말 안 들으면 산타 할아버지가 선물 안 주신다”더니…산타도 ‘나쁜... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10974280?ref=naver
-- 삼성전자, 갤럭시 워치 수면 무호흡 임상 결과 공개… 헬스케어 기능 확... (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364723
-- 미국 기대수명 79.3세로 또 역대 최고…심장병·암 사망률 감소 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632644

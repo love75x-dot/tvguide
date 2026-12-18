@@ -1,11 +1,11 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-19 03:11 (한국 시간)
+갱신: 2026-12-19 04:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **현대차그룹 새만금** (언론사 54곳)
    - "5.8조→10조로 덩치 키웠다"… 현대차그룹, 내년 3월 '새만금 AI 데이터... https://www.woodkorea.co.kr/news/articleView.html?idxno=93312
    - 현대차그룹, 새만금 AI·태양광 투자 본격화 https://www.kfenews.co.kr/news/articleView.html?idxno=670312
    - 현대차그룹, 새만금 AI 데이터센터에 10조원 투자…내년 3월 착공 https://www.gpkorea.com/news/articleView.html?idxno=149788
-2. **자율주행** (언론사 35곳)
+2. **자율주행** (언론사 34곳)
    - 새만금 AI 데이터센터 내년 3월 착공… 자율주행 ·로봇 기술 거점으로 육... https://www.donga.com/news/Economy/article/all/20261218/135228267/1
    - "아이오닉5 200대로 L4 자율주행 실증"…현대차·기아, 광주서 기술 고도... https://www.gpkorea.com/news/articleView.html?idxno=149790
    - 美 테슬라 자율주행 택시 첫 충돌사고 https://www.hankyung.com/article/2026121895061
@@ -57,31 +57,32 @@
 
 ## 지금 IT 이슈
 1. **해킹** (언론사 53곳)
+   - 저축은행중앙회 광고심의시스템 해킹 …회원사 임직원 개인정보 유출 https://www.dailysecu.com/news/articleView.html?idxno=210356
    - AI 해킹 AI로 막는다‥최대 20년 징역 https://imnews.imbc.com/replay/2026/nw2500/article/10001707_36989.html
    - 해줌·쿠루 해킹 , 개인 ·사업자 고객 정보 유출 ···범위 조사 중 https://www.nbntv.co.kr/news/articleView.html?idxno=4029382
-   - 상상인플러스저축은행 해킹 …고객 계좌번호·통장 비밀번호까지 털렸다 https://www.pennmike.com/news/articleView.html?idxno=134772
-2. **유출** (언론사 45곳)
+2. **유출** (언론사 46곳)
+   - 저축은행중앙회 광고심의시스템 해킹 …회원사 임직원 개인정보 유출 https://www.dailysecu.com/news/articleView.html?idxno=210356
    - 보안 투자하면 과징금 감경...대형 유출 기업도 해당? https://www.ytn.co.kr/_ln/0115_202612190223216487
    - 한국수자원공사, 조달·상수도·인사시스템 정보 유출···주민번호 85명... https://www.nbntv.co.kr/news/articleView.html?idxno=4029384
-   - 한국수자원공사, 인사 8천·조달 7천여 명 개인정보 유출 https://www.nbntv.co.kr/news/articleView.html?idxno=4029384
-3. **모두** (언론사 25곳)
+3. **모두** (언론사 24곳)
    - '모두의 AI ' 사흘간 일평균 203만명 접속…63만명은 프롬프트 입력도 https://www.dailian.co.kr/news/view/1729354/?sc=Naver
    - ‘모두의 AI ’ 출시 사흘간 하루 평균 203만명 접속…실제 질문 이용자... https://byline.network/?p=9004111222632634
    - [이슈빡] 전국민 비서 '모두의 AI '… 출시 하자마자 성능 논란 https://news.sbs.co.kr/news/endPage.do?news_id=N1008900119&plink=ORI&cooper=NAVER
-4. **보안** (언론사 24곳)
-   - 보안 투자하면 과징금 감경...대형 유출 기업도 해당? https://www.ytn.co.kr/_ln/0115_202612190223216487
-   - JP모건 다이먼이 꺼낸 내년 7월 PQC 도입 시한…은행권 보안 시계가 빨라... https://www.g-enews.com/view.php?ud=202612190016103088fda4f5ab74_1
-   - 도둑 발 못 붙인 고조선처럼…해커 막는 ‘보안 강국’ 만들자 https://www.joongang.co.kr/article/25488930
-5. **데이브 다이버** (언론사 12곳)
+4. **데이브 다이버** (언론사 12곳)
    - [뉴스워커_민트로켓] '데이브 더 다이버' 공식 모드 지원 예고…이용자... https://www.newsworker.co.kr/news/articleView.html?idxno=520653
    - 민트로켓, 1000만장 판매 넘긴 '데이브 더 다이버' 공식 '모드' 지원 계... https://www.thedailypost.kr/news/articleView.html?idxno=118105
    - 1000만장 팔린 '데이브 더 다이버', 이용자 창작으로 콘텐츠 확장 https://www.financialpost.co.kr/news/articleView.html?idxno=307738
+5. **보안** (언론사 23곳)
+   - 보안 투자하면 과징금 감경...대형 유출 기업도 해당? https://www.ytn.co.kr/_ln/0115_202612190223216487
+   - JP모건 다이먼이 꺼낸 내년 7월 PQC 도입 시한…은행권 보안 시계가 빨라... https://www.g-enews.com/view.php?ud=202612190016103088fda4f5ab74_1
+   - 도둑 발 못 붙인 고조선처럼…해커 막는 ‘보안 강국’ 만들자 https://www.joongang.co.kr/article/25488930
 6. **정보** (언론사 22곳)
    - 한국수자원공사, 조달·상수도·인사시스템 정보 유출···주민번호 85명... https://www.nbntv.co.kr/news/articleView.html?idxno=4029384
    - 해줌·쿠루 해킹 , 개인 ·사업자 고객 정보 유출 ···범위 조사 중 https://www.nbntv.co.kr/news/articleView.html?idxno=4029382
    - 우리금융, 정보 보호도 내부통제로…한국씨티은행 출신 보안 전문가 영입 https://sateconomy.co.kr/news/view/1065622128314358
 
 ## 최근 자동차·오토바이 소식
+- 경상환자 향후치료비 제한…손보사 손해율 개선 촉각 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330596
 - 캐나다 10월 소매판매 1.0% 감소…중고차 딜러 매출 5.6% 줄어 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853047
 - 방미 통상본부장 “미국과 비 관세 장벽 합의이행 논의” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743160&ref=A
 - 새만금 수변도시, 인공지능 특화 기본구상 내년 상반기…주거·교통부터... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853025
@@ -101,9 +102,17 @@
 - GPU 대신 본업 CPU 강화…‘반맞춤 칩’으로 1등과 차별화 (joongang.co.kr) https://www.joongang.co.kr/article/25488929
 - [2026 고창군정 결산] 심덕섭 군정, "농어촌기본소득·철도·기업 투자 ... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=99687
 - 김민, 父 유품 오토바이 절대 안 파는 이유…"아들의 마지막 반항" (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-19/202612190100109790008428
-- EU 회원국, 한국산 車부품 'EU산' 인정 여부 결정 미뤄…협상 교착 (yna.co.kr) https://www.yna.co.kr/view/AKR20261218180200098?input=1195m
 
 ## 최근 IT 소식
+- 공동대표 체제 마무리한 엔씨…다시 김택진 단독대표 체제로 [엑's 이슈... (xportsnews.com) https://www.xportsnews.com/article/2230047
+- 전투 벗어나 낚시·채집·요리 즐긴다…'도깨비의세계', '도깨비전' 티저... (xportsnews.com) https://www.xportsnews.com/article/2230091
+- 구글, AI 비용 절감 승부수…'제미나이 헬륨' 출시 (newsis.com) https://www.newsis.com/view/NISX20261219_0003915778
+- 구글, 고효율 AI '제미나이 헬륨' 출시 …코딩 비용 최대 30% ↓ (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261219034750j9K
+- 구글, 경량 AI ‘제미나이 헬륨’ 공개…빠른 답변 낮은 비용 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743165&ref=A
+- 상무부, 메가스피드 인도네시아 법인 등 47곳 블랙리스트에…‘올해 7곳... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184573
+- 상어 변신에 참치 해체 쇼까지! '데이브' 2027 로드맵 공개 (inven.co.kr) https://www.inven.co.kr/webzine/news/?news=324780
+- 저축은행중앙회 광고심의시스템 해킹 …회원사 임직원 개인정보 유출 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210356
+- 구글, 경량 AI '제미나이 헬륨' 공개…코딩 비용 최대 30% 절감 (yna.co.kr) https://www.yna.co.kr/view/AKR20261219003500091?input=1195m
 - 오크와 아엘다리가 격돌했다! '토탈워: 워해머 40,000' 멀티플레이 전투... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229296
 - 클로드 퀵 라이트, 말을 바꿔도 최종 의도를 적어 다른 앱 입력창에 바... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184572
 - 코인베이스, 두 달 새 협력사 사고 두 번째…Au10tix 끊고 신원확인 업체... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184571
@@ -115,12 +124,3 @@
 - 서클, 27개 블록체인에 양자내성 키 레지스트리 열었다…자금 보호·복... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184558
 - 윈도우11 12월 업데이트 99% 실패, 범인은 10월 미리보기…‘다시 설치’... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184557
 - 한국수자원공사, 조달·상수도·인사시스템 정보 유출···주민번호 85명... (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029384
-- 한국수자원공사, 인사 8천·조달 7천여 명 개인정보 유출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029384
-- 위·촉·오 삼국의 천하통일 경쟁이 시작된다! 1인 개발 RPG '사신삼국',... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229286
-- 유원대학교, 이름·교번·휴대전화 등 개인정보 유출 ···추가 조사 중 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029383
-- [단독] 성남시청 대표 홈페이지 접속 원활하지 않아…심야 이용자 불편 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3786887
-- AI 해킹 AI로 막는다‥최대 20년 징역 (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nw2500/article/10001707_36989.html
-- 챗GPT , 말하는 중에도 카메라 영상 읽고 먼저 끼어든다… GPT -Live-1.2 영상... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184552
-- 해줌·쿠루 해킹 , 개인 ·사업자 고객 정보 유출 ···범위 조사 중 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029382
-- 산타랠리 복병 마이크론…'네 마녀의 날' 운명은?[박신영의 개장전 요것... (hankyung.com) https://www.hankyung.com/article/202612199821i
-- 상상인플러스저축은행 해킹 …고객 계좌번호·통장 비밀번호까지 털렸다 (pennmike.com) https://www.pennmike.com/news/articleView.html?idxno=134772

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:08:39.923134+09:00",
+ "updated": "2026-12-19T06:53:30.961402+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
@@ -58,7 +58,7 @@
   },
   {
    "name": "부동산 호재",
-   "count": 12,
+   "count": 11,
    "pinned": true,
    "items": [
     {
@@ -113,9 +113,15 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 25,
+   "count": 24,
    "pinned": true,
    "items": [
+    {
+     "title": "[오피셜] 한국프로축구연맹, '황보관 단장 사임' 파주 임금체불 해결 위...",
+     "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701011",
+     "t": "2026-12-19T06:32:00+09:00",
+     "by": "interfootball.co.kr"
+    },
     {
      "title": "'감사'는 수 차례, '죄송'은 단 한 번도 없었다...'임금 체불' 황보관 단...",
      "link": "http://www.osen.co.kr/article/G1112925035",
@@ -157,18 +163,48 @@
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896254",
      "t": "2026-12-18T23:04:00+09:00",
      "by": "hansbiz.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "연장",
+   "count": 24,
+   "items": [
+    {
+     "title": "더 일하고 싶은 부모·취업 걱정되는 자녀…정년 연장의 딜레마",
+     "link": "https://www.mt.co.kr/society/2026/12/19/2026121709100044570",
+     "t": "2026-12-19T06:10:00+09:00",
+     "by": "mt.co.kr"
     },
     {
-     "title": "연봉 8000만원 남편 두고…4000만원 버는 아내 카드 쓴 이유 [연말정산의...",
-     "link": "https://www.hankyung.com/article/2026120245736",
-     "t": "2026-12-18T22:01:00+09:00",
-     "by": "hankyung.com"
+     "title": "토허제 6개월 연장에… “전셋값 올라 집값 하락 제동 걸릴 수도”",
+     "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/19/RPZCP5TVBBAVXENASPGEWNPOXQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-19T06:01:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "집값 하락에도… 정부, 토허구역 연장 카드 꺼냈다",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3458756",
+     "t": "2026-12-19T02:16:00+09:00",
+     "by": "newscj.com"
+    },
+    {
+     "title": "서울 전역-경기 12곳 토허구역 6개월 연장",
+     "link": "https://www.donga.com/news/Economy/article/all/20261218/135228737/2",
+     "t": "2026-12-19T01:45:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "서울 전역·경기 12개 지역 토지거래허가구역 6개월 연장",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786873",
+     "t": "2026-12-19T01:02:00+09:00",
+     "by": "gukjenews.com"
     }
    ]
   },
   {
    "name": "임금 체불",
-   "count": 13,
+   "count": 12,
    "items": [
     {
      "title": "'감사'는 수 차례, '죄송'은 단 한 번도 없었다...'임금 체불' 황보관 단...",
@@ -203,44 +239,8 @@
    ]
   },
   {
-   "name": "연장",
-   "count": 24,
-   "items": [
-    {
-     "title": "토허제 6개월 연장에… “전셋값 올라 집값 하락 제동 걸릴 수도”",
-     "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/19/RPZCP5TVBBAVXENASPGEWNPOXQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-19T06:01:00+09:00",
-     "by": "biz.chosun.com"
-    },
-    {
-     "title": "집값 하락에도… 정부, 토허구역 연장 카드 꺼냈다",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3458756",
-     "t": "2026-12-19T02:16:00+09:00",
-     "by": "newscj.com"
-    },
-    {
-     "title": "서울 전역-경기 12곳 토허구역 6개월 연장",
-     "link": "https://www.donga.com/news/Economy/article/all/20261218/135228737/2",
-     "t": "2026-12-19T01:45:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "서울 전역·경기 12개 지역 토지거래허가구역 6개월 연장",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786873",
-     "t": "2026-12-19T01:02:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "집값 하락에도 토허제 6개월 연장…전문가 “전월세 불안 심각해질 것”",
-     "link": "https://www.joongang.co.kr/article/25488958",
-     "t": "2026-12-19T00:41:00+09:00",
-     "by": "joongang.co.kr"
-    }
-   ]
-  },
-  {
    "name": "전액 융자",
-   "count": 11,
+   "count": 10,
    "items": [
     {
      "title": "'두 달째 임금 체불' 파주 프런티어 FC…연맹 \"전액 융자\"·파주시의회 ...",
@@ -275,8 +275,44 @@
    ]
   },
   {
+   "name": "한은",
+   "count": 15,
+   "items": [
+    {
+     "title": "이 대통령, 한은에 \"정책 독립성, 지방이전 예외근거 아냐\"",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295665&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "t": "2026-12-19T06:51:00+09:00",
+     "by": "ohmynews.com"
+    },
+    {
+     "title": "李, 한은에 “지방이전 불가피…정책의 독립성은 예외가 될 수 없다\"",
+     "link": "https://biz.chosun.com/policy/politics/president_office/2026/12/19/Z2I6LLIJCNHXHKY3U5A6SR2HHY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-19T06:19:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "李대통령 \"아쉽고 불편하겠지만 국가정책 협조해야\"…한은 지방 이전 반...",
+     "link": "https://www.dailian.co.kr/news/view/1729363/?sc=Naver",
+     "t": "2026-12-19T06:12:00+09:00",
+     "by": "dailian.co.kr"
+    },
+    {
+     "title": "이 대통령, 한은 집단 반발에 \"지방 이전 불가피… 불편해도 협조해달라...",
+     "link": "https://news.jtbc.co.kr/article/NB12333796?influxDiv=NAVER",
+     "t": "2026-12-19T06:10:00+09:00",
+     "by": "jtbc.co.kr"
+    },
+    {
+     "title": "금융안정보고서 내는 한은…시선은 '지방 이전 명단'에[한은 미리보기]",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01220166645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-19T06:02:00+09:00",
+     "by": "edaily.co.kr"
+    }
+   ]
+  },
+  {
    "name": "철도",
-   "count": 16,
+   "count": 13,
    "items": [
     {
      "title": "도심에서 떨어진 ‘외톨이역’ 어쩌나…지방 철도 살릴 해법은? [주말특...",
@@ -311,45 +347,15 @@
    ]
   },
   {
-   "name": "반도체",
+   "name": "인상",
    "count": 13,
    "items": [
     {
-     "title": "바이낸스, 은·금·반도체 무기한선물 21일 5분 간격 개장…USDC 공통 결...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853060",
-     "t": "2026-12-19T04:18:00+09:00",
-     "by": "jemin.com"
+     "title": "긴축 고삐 죈 美·유럽·日…내년엔 인상 속도 갈릴 듯",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103507",
+     "t": "2026-12-19T06:48:00+09:00",
+     "by": "newsian.co.kr"
     },
-    {
-     "title": "외국인, 반도체 투톱 5.3조 팔았다…개인·기관은 삼성전자 매수",
-     "link": "https://www.news2day.co.kr/article/20261218500219",
-     "t": "2026-12-19T04:10:00+09:00",
-     "by": "news2day.co.kr"
-    },
-    {
-     "title": "[심층분석] 2027년 코스피 , 반도체 자사주 매입이 하단 지탱…상반기 변...",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98156",
-     "t": "2026-12-19T00:00:00+09:00",
-     "by": "thefairnews.co.kr"
-    },
-    {
-     "title": "\"매출 성장 둔화와 업황 꺾임은 달라\"…반도체 사이클의 변수는",
-     "link": "https://www.newsis.com/view/NISX20261218_0003914333",
-     "t": "2026-12-19T00:00:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "거래소, 22일 AI·반도체·채권 ETF 상장…나스닥100 상품도",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=155825",
-     "t": "2026-12-18T23:06:00+09:00",
-     "by": "bizwnews.com"
-    }
-   ]
-  },
-  {
-   "name": "인상",
-   "count": 12,
-   "items": [
     {
      "title": "러 중앙은행, 기준금리 14% 동결…물가 불안에 인상 가능성 시사",
      "link": "https://www.newsis.com/view/NISX20261219_0003915773",
@@ -372,12 +378,6 @@
      "title": "[속보] 비트코인 4만4,288달러 2% 가까이 하락…日 금리 인상에 상승분 ...",
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637639",
      "t": "2026-12-19T00:06:00+09:00",
-     "by": "cbci.co.kr"
-    },
-    {
-     "title": "금(금값, 금시세) 순금·18K·백금 등 가격은?…日 금리 인상 어떤 변수...",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637469",
-     "t": "2026-12-19T00:00:00+09:00",
      "by": "cbci.co.kr"
     }
    ]

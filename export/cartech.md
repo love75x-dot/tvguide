@@ -1,14 +1,14 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-19 06:08 (한국 시간)
+갱신: 2026-12-19 06:53 (한국 시간)
 ## 지금 자동차 이슈
 1. **현대차그룹 새만금** (언론사 54곳)
    - "5.8조→10조로 덩치 키웠다"… 현대차그룹, 내년 3월 '새만금 AI 데이터... https://www.woodkorea.co.kr/news/articleView.html?idxno=93312
    - 현대차그룹, 새만금 AI·태양광 투자 본격화 https://www.kfenews.co.kr/news/articleView.html?idxno=670312
    - 현대차그룹, 새만금 AI 데이터센터에 10조원 투자…내년 3월 착공 https://www.gpkorea.com/news/articleView.html?idxno=149788
-2. **자율주행** (언론사 31곳)
+2. **자율주행** (언론사 30곳)
+   - [속도내는 자율주행 시대 ②] 테슬라 ·벤츠 한국 공략…자율주행 안방 ... https://www.newsian.co.kr/news/articleView.html?idxno=103396
    - 새만금 AI 데이터센터 내년 3월 착공… 자율주행 ·로봇 기술 거점으로 육... https://www.donga.com/news/Economy/article/all/20261218/135228267/1
    - "아이오닉5 200대로 L4 자율주행 실증"…현대차·기아, 광주서 기술 고도... https://www.gpkorea.com/news/articleView.html?idxno=149790
-   - 美 테슬라 자율주행 택시 첫 충돌사고 https://www.hankyung.com/article/2026121895061
 3. **현대차 새만금** (언론사 12곳)
    - 현대차 새만금 투자 10개월 만에 ‘시동’…“투자 규모 확대” https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742950&ref=A
    - 자동차 미래는 공장 아닌 데이터…현대차, 새만금에 10조 베팅 https://www.dongponews.net/news/articleView.html?idxno=62398
@@ -22,9 +22,9 @@
    - 13조 ‘피지컬AI 밸리’ 구축…모빌리티·로봇 혁신 허브로 https://www.sedaily.com/article/20128620?ref=naver
    - CCTV·로봇·디지털 트윈 연결…서부산스마트밸리 안전 관제 시작 https://www.ziksir.com/news/articleView.html?idxno=157649
 6. **전기차** (언론사 17곳)
+   - 일본, 친환경 전기차 에 ‘중량세’ 매긴다…“더 무거워 도로 손상” https://www.sedaily.com/article/20128645?ref=naver
    - 호주서 벤츠보다 비싸다고?⋯ 제네시스, GV70 전기차 결국 인하 https://www.viva100.com/article/20261218500848
    - 돈 아끼려고 전기차 샀는데 “이럴 수가”…차 무거우면 세금 더 내라는... https://www.sedaily.com/article/20128668?ref=naver
-   - 호남대 기계자동차학과, 현대차서 전기차 배터리 기증받아 https://www.jnilbo.com/news/articleView.html?idxno=90000095102
 
 ## 지금 화제인 차
 - **싼타페** 기사 41건 · 사전계약, 출시
@@ -42,10 +42,10 @@
 - G80: out 2026-12-18 — 카빌리지, 제네시스 G80 하이브리드 출시 기념 특판 기획전 진행
 
 ## 지금 오토바이 이슈
-1. **오토바** (언론사 13곳)
+1. **오토바** (언론사 15곳)
+   - '나 혼자 산다' 김민, 10주기 맞은 아버지 산소서 눈물…"유품 오토바이 ... https://www.jemin.com/news/articleView.html?idxno=853105
+   - 김민의 마지막 반항…父 오토바이 팔지 않는 이유(나혼산)[텔리뷰] http://www.stoo.com/article.php?aid=110446920907
    - 김민, 10년 전 세상 떠난 부친 찾아가 눈물 “유품 오토바이 간직, 내 마... https://www.newsen.com/news_view.php?uid=202612182006526110
-   - 김민 "父 오토바이 는 마지막 반항"…아버지 생각에 눈물 [RE:TV] https://www.news1.kr/entertain/broadcast-tv/6392102
-   - 김민, 父 떠난 지 10년… "끝내 팔지 못한 오토바이 에 담긴 그리움" ('나... https://mhnse.com/news/articleView.html?idxno=1742349
 2. **천룡인 아파트** (언론사 3곳)
    - 천룡인 아파트 배달 콜, 라이더는 왜 못 피하나? https://weekly.khan.co.kr/article/202612181458001
    - "왜 경비원과 라이더가 싸워야?…천룡인 아파트, 플랫폼도 책임" https://www.nocutnews.co.kr/news/6623595?utm_source=naver&utm_medium=article&utm_campaign=20261217164939
@@ -56,7 +56,7 @@
    - 법무부, 외국인 불법 배달라이더 집중 단속·점검 실시 https://www.newspim.com/news/view/20261217001058
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 50곳)
+1. **해킹** (언론사 49곳)
    - 농협몰 해킹 으로 개인정보 유출 ···비밀번호·카드·계좌·CI 등 무더기... https://www.globale.co.kr/news/articleView.html?idxno=42357
    - 해킹 공포 올라탄 엔키화이트햇…“단기 급등 과도, 실적 달성이 관건” https://www.ekn.kr/web/view.php?key=20261218028215405
    - 맞춤형 영양제 서비스 '핏타민', 해킹 으로 카드번호 16자리·병력 등 유... https://www.globale.co.kr/news/articleView.html?idxno=42355
@@ -76,12 +76,24 @@
    - 흩어진 정보 모여 'AI 도플갱어' 완성···공공재 된 내 정보 , 빚도 내... https://www.globale.co.kr/news/articleView.html?idxno=42356
    - 한국수자원공사, 관리 전산시스템 3곳 정보 유출 로 1만6,602명 노출 https://www.globale.co.kr/news/articleView.html?idxno=42353
    - 해줌·쿠루 해킹 으로 ' 개인 ·사업자 정보 ' 등 개인정보 유출 https://www.globale.co.kr/news/articleView.html?idxno=42351
-6. **보안** (언론사 19곳)
+6. **보안** (언론사 18곳)
    - 보안 투자하면 과징금 감경...대형 유출 기업도 해당? https://www.ytn.co.kr/_ln/0115_202612190223216487
    - JP모건 다이먼이 꺼낸 내년 7월 PQC 도입 시한…은행권 보안 시계가 빨라... https://www.g-enews.com/view.php?ud=202612190016103088fda4f5ab74_1
    - 도둑 발 못 붙인 고조선처럼…해커 막는 ‘보안 강국’ 만들자 https://www.joongang.co.kr/article/25488930
 
 ## 최근 자동차·오토바이 소식
+- [속도내는 자율주행 시대 ②] 테슬라 ·벤츠 한국 공략…자율주행 안방 ... (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103396
+- 입주민 '안전권' vs 라이더 '노동권'…접점 못 찾는 '아파트 배달' 갈등 (ebn.co.kr) https://www.ebn.co.kr/news/articleView.html?idxno=1734828
+- '나 혼자 산다' 김민, 10주기 맞은 아버지 산소서 눈물…"유품 오토바이 ... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853105
+- 볼보, 벨기에·중국 공장 7천800억원에 매각...中지리, 유럽 생산거점 확... (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000353846?division=NAVER
+- 백악관, 한미 정상회담 직전 알래스카 LNG 투자 기정사실화 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121906351759710
+- 통상본부장 첫 워싱턴行...“美 디지털 규제 오해 풀겠다” (sedaily.com) https://www.sedaily.com/article/20128698?ref=naver
+- 일본, 친환경 전기차 에 ‘중량세’ 매긴다…“더 무거워 도로 손상” (sedaily.com) https://www.sedaily.com/article/20128645?ref=naver
+- "美 제재에도 44.6% 질주"…CATL, 지정 취소 소송으로 정면 돌파 승부수 (the-today.com) https://www.the-today.com/news/articleView.html?idxno=95396
+- EU 뚫은 테슬라 FSD, 한국선 왜 멈췄나···중국산 76.7% 가로막은 '3대... (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42358
+- 김민의 마지막 반항…父 오토바이 팔지 않는 이유(나혼산)[텔리뷰] (stoo.com) http://www.stoo.com/article.php?aid=110446920907
+- EU 회원국, 한국산 車부품 'EU산' 인정 여부 결정 연기…협상 교착 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000353843?division=NAVER
+- [2026 금융 결산서③] 수익성 둔화·규제 강화…보험산업 재편 본격화 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=895982
 - 김민, 10년 전 세상 떠난 부친 찾아가 눈물 “유품 오토바이 간직, 내 마... (newsen.com) https://www.newsen.com/news_view.php?uid=202612182006526110
 - [데스크 칼럼] 독일차의 중국 시장 성공은 어떻게 독이 돼 돌아왔나 (biz.chosun.com) https://biz.chosun.com/opinion/desk_column/2026/12/19/RYSFZMD5PVG6NFRYVQP74P3UJU/?utm_source=naver&utm_medium=original&utm_campaign=biz
 - 충돌 피하려다 충돌…핸들·페달 없는 테슬라 로보택시의 역설 (sedaily.com) https://www.sedaily.com/article/20128664?ref=naver
@@ -90,20 +102,15 @@
 - 박정성 통상본부장 방미…한미 비 관세 장벽 집중 협의 (fnnews.com) https://www.fnnews.com/news/202612190534537920
 - 볼보 벨기에·중국 공장, 중국 지리에 7,800억 원 매각 (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612190535346386
 - 방미 통상본부장 "美와 비관세장벽 합의이행 논의에 집중" (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01207046645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 통상본부장 "美와 비 관세 장벽 집중 논의"… 디지털 규제 압박 대응 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121905270000474?did=NA
-- 한미 비 관세 장벽 합의 이행 논의…통상본부장 "디지털 규제 오해 해소" (mt.co.kr) https://www.mt.co.kr/world/2026/12/19/2026121905193312441
-- 박정성 통상본부장 방미…美 USTR과 비 관세 합의 이행 논의 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121905175235368
-- 김민 "父 오토바이 는 마지막 반항"…아버지 생각에 눈물 [RE:TV] (news1.kr) https://www.news1.kr/entertain/broadcast-tv/6392102
-- [1000km 시승기] 히터 빵빵하게 틀어도 '충분'... BMW iX3 50 xDrive M스포츠 (ebn.co.kr) https://www.ebn.co.kr/news/articleView.html?idxno=1734811
-- 부산시, 서부산스마트밸리 통합관제센터 구축 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155837
-- 경상환자 향후치료비 제한…손보사 손해율 개선 촉각 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330596
-- 캐나다 10월 소매판매 1.0% 감소…중고차 딜러 매출 5.6% 줄어 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853047
-- 방미 통상본부장 “미국과 비 관세 장벽 합의이행 논의” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743160&ref=A
-- 새만금 수변도시, 인공지능 특화 기본구상 내년 상반기…주거·교통부터... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853025
-- KTX·SRT 통합 이끈 김태병에 홍조근정훈장…우수공무원 대표 20명 포상 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853014
-- 방미 통상본부장 "美와 디지털 등 비 관세 장벽 합의이행 논의"(종합) (yna.co.kr) https://www.yna.co.kr/view/AKR20261219000951071?input=1195m
 
 ## 최근 IT 소식
+- 北, 노동당 전원회의 시작…"핵무력 강화 방안 등 논의" (newspim.com) https://www.newspim.com/news/view/20261219000034
+- [속도내는 자율주행 시대 ②] 테슬라·벤츠 한국 공략…자율주행 안방 ... (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103396
+- 北, 노동당 전원회의 확대회의 어제 소집…새해 국정방향 토의 (yna.co.kr) https://www.yna.co.kr/view/AKR20261219011500504?input=1195m
+- 통신사 가 추천한 요금제, 무조건 바꿔도 될까 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000003739
+- '병목 파괴자' 삼성전자 UFS 5.0이 연 온디바이스 AI 시대 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=307740
+- [2026 금융 결산서③] 수익성 둔화·규제 강화…보험산업 재편 본격화 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=895982
+- [인공지능 줌인] 내년 미국 AI 투자 둔화 시나리오...경제엔 악재, 금리... (wikileaks-kr.org) https://www.wikileaks-kr.org/news/articleView.html?idxno=196567
 - 그록 봇 카플레이 지원…127.5MB 업데이트 인데 앱스토어엔 ‘버그 수정... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184577
 - 구글, 경량 AI ‘제미나이 헬륨’ 출시 …가격 경쟁 본격화 (kbmaeil.com) https://www.kbmaeil.com/article/20261219500010
 - "사탕수수 괜찮았니?"…2천여 마리 '동물 밥상' 차리는 송태욱 영양사[... (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6616827?utm_source=naver&utm_medium=article&utm_campaign=20261219060510
@@ -117,10 +124,3 @@
 - [4th리포트] 검색에서 AI 에이전트로…플랫폼 시장의 지배력은 어떻게 ... (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124443
 - [2026 포털 10대 뉴스] 검색·톡 넘어 ' AI 에이전트로'…네이버·카카오... (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=307715
 - 삼성·TSMC '210조' 쏟아붓는 美 텍사스… 반도체 거점 부상한 배경은? (newsis.com) https://www.newsis.com/view/NISX20261218_0003915422
-- 텍사스서 이웃 되는 삼성·TSMC…왜 2나노일까 (dailian.co.kr) https://www.dailian.co.kr/news/view/1729274/?sc=Naver
-- 4대 그룹 총수 빠지는 CES…국내외 CEO 누가 뛰나 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000003628
-- 잘못된 판단 부추겨도 더 믿게 된다… AI 의 위험한 ‘동조의 역설’ [이... (segye.com) https://www.segye.com/newsView/20261218510096?OutUrl=naver
-- 美, 항공편 1만8000여편 취소 부른 통신 망 장애 에 감독 강화 (news1.kr) https://www.news1.kr/world/usa-canada/6392214
-- 로블록스 개인 리플레이 공개…13세 미만은 다른 앱으로 직접 공유 못 해 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853087
-- 카드고릴라, 누적 방문자 1억명 돌파…카드 조회 2.8억회 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155442
-- 비트겟 두바이 허가, 현지 선물 제공은 제외…바이낸스와 등록 범위 달... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853082

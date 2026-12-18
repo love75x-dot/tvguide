@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:08:39.923134+09:00",
+ "updated": "2026-12-19T06:53:30.961402+09:00",
  "topics": [
   {
    "name": "김장",
@@ -45,13 +45,19 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 115,
+   "count": 116,
    "angles": [
     "절약",
     "주의",
     "추천"
    ],
    "items": [
+    {
+     "title": "“창과 벽 열손실은 왜 따질까”…겨울 난방 용량의 기준",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=425353",
+     "t": "2026-12-19T06:38:00+09:00",
+     "by": "vegannews.co.kr"
+    },
     {
      "title": "롯데하이마트, 난방 가전 넘어 집안 보온시장 공략…겨울 수요 잡는다",
      "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065550533740360",
@@ -75,12 +81,6 @@
      "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60487",
      "t": "2026-12-18T18:32:00+09:00",
      "by": "koreahealthlog.com"
-    },
-    {
-     "title": "음성소방서 “ 난방 용품 사용 중 작은 이상 징후도 주의해야”",
-     "link": "http://fpn119.co.kr/261156",
-     "t": "2026-12-18T18:02:00+09:00",
-     "by": "fpn119.co.kr"
     }
    ]
   },
@@ -127,7 +127,7 @@
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 12,
+   "count": 11,
    "angles": [],
    "items": [
     {
@@ -201,44 +201,6 @@
    ]
   },
   {
-   "name": "인테리어",
-   "kind": "인테리어·가구",
-   "count": 9,
-   "angles": [],
-   "items": [
-    {
-     "title": "KCC글라스가 짚은 인테리어 소비 트렌드 …“부분 시공 수요 4년 새 88% 증...",
-     "link": "https://www.donga.com/news/Economy/article/all/20261218/135224519/1",
-     "t": "2026-12-18T11:06:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "에이스침대 \"럭셔리 가구 '박스터’로 연말 인테리어 를\"",
-     "link": "https://www.hankyung.com/article/202612188327i",
-     "t": "2026-12-18T10:40:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "'구해줘! 홈즈' 낡은 외관 뒤 숨겨진 매력…서울 구축들 반전 인테리어",
-     "link": "http://enews.imbc.com/News/RetrieveNewsInfo/528524",
-     "t": "2026-12-18T09:12:00+09:00",
-     "by": "enews.imbc.com"
-    },
-    {
-     "title": "구해줘! 홈즈, 서울 구옥 반전 인테리어 공개",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303624",
-     "t": "2026-12-18T08:16:00+09:00",
-     "by": "topstarnews.net"
-    },
-    {
-     "title": "최신 인테리어 트렌드 를 찾아서",
-     "link": "https://www.yna.co.kr/view/PYH20261217136800013?input=1196m",
-     "t": "2026-12-17T13:31:00+09:00",
-     "by": "yna.co.kr"
-    }
-   ]
-  },
-  {
    "name": "할인",
    "kind": "생활비·절약",
    "count": 9,
@@ -276,6 +238,44 @@
      "link": "https://view.asiae.co.kr/article/2026121722072991901",
      "t": "2026-12-18T06:00:00+09:00",
      "by": "view.asiae.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "인테리어",
+   "kind": "인테리어·가구",
+   "count": 8,
+   "angles": [],
+   "items": [
+    {
+     "title": "KCC글라스가 짚은 인테리어 소비 트렌드 …“부분 시공 수요 4년 새 88% 증...",
+     "link": "https://www.donga.com/news/Economy/article/all/20261218/135224519/1",
+     "t": "2026-12-18T11:06:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "에이스침대 \"럭셔리 가구 '박스터’로 연말 인테리어 를\"",
+     "link": "https://www.hankyung.com/article/202612188327i",
+     "t": "2026-12-18T10:40:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "'구해줘! 홈즈' 낡은 외관 뒤 숨겨진 매력…서울 구축들 반전 인테리어",
+     "link": "http://enews.imbc.com/News/RetrieveNewsInfo/528524",
+     "t": "2026-12-18T09:12:00+09:00",
+     "by": "enews.imbc.com"
+    },
+    {
+     "title": "구해줘! 홈즈, 서울 구옥 반전 인테리어 공개",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303624",
+     "t": "2026-12-18T08:16:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
+     "title": "최신 인테리어 트렌드 를 찾아서",
+     "link": "https://www.yna.co.kr/view/PYH20261217136800013?input=1196m",
+     "t": "2026-12-17T13:31:00+09:00",
+     "by": "yna.co.kr"
     }
    ]
   },
@@ -837,16 +837,18 @@
    ]
   },
   {
-   "name": "리모델링",
-   "kind": "인테리어·가구",
+   "name": "식기세척기",
+   "kind": "주방·생활용품",
    "count": 1,
-   "angles": [],
+   "angles": [
+    "방법"
+   ],
    "items": [
     {
-     "title": "내년 인테리어 업계 격전지는 ‘재건축ㆍ리모델링’",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141347479160185",
-     "t": "2026-12-16T06:22:00+09:00",
-     "by": "dnews.co.kr"
+     "title": "[위키 꿀팁 ] 식기세척기 '필터' 청소 주기, 매일 확인하고 매주 헹궈 매달...",
+     "link": "https://www.wikitree.co.kr/articles/1184213",
+     "t": "2026-12-17T20:40:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   }

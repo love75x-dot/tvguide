@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-19 06:08 (한국 시간)
+갱신: 2026-12-19 06:53 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 이태성♥류효영, 커플링 맞추고 기습 입맞춤까지…핑크빛 기류 절정 (기사 3건) https://news.nate.com/view/20261218n29881
 - 이서진, 한지민 태우고 가다 렌터카 차 사고 "작살났다" 무릎 꿇고 사... (기사 2건) https://news.nate.com/view/20261218n29899
@@ -11,7 +11,7 @@
 - 또 실수?…지드래곤, 치어리더 영상에 '좋아요' 빛삭→이주은 등판까지 (기사 1건) https://news.nate.com/view/20261218n23658
 - 카리나 가고 '산타 안유진' 왔다…혀 빼꼼 매혹적인 란제리룩으로 섹시美 (기사 1건) https://news.nate.com/view/20261218n26522
 - '고 강수연 소유' 175억 압구정 빌딩, 이준호가 허물고 신축…옆엔 비 건물 (기사 1건) https://news.nate.com/view/20261218n05024
-- 차승원, '차주부·차줌마' 불쾌→시대착오적…"주방 일은 아주머니 개념, ... (기사 1건) https://news.nate.com/view/20261218n19242
+- 하정우 장가보낸 김용건, 브뤼셀서 남의 결혼 축하…80세의 현란한 몸짓(그... (기사 1건) https://news.nate.com/view/20261218n29723
 - 임채무, 수백억 들여 놀이공원 짓더니…아역 배우들 화장실까지 따라다녔다 (기사 1건) https://news.nate.com/view/20261218n20436
 - '가요대축제' 이수만 개회사+A2O 무대 18분 장악…"K팝=세계적 문화 언어... (기사 1건) https://news.nate.com/view/20261218n27971
 - 마크 리 "NCT 시절 7년간 하루도 못 쉬어…첫 휴가 3일 받아" 충격 고백(... (기사 1건) https://news.nate.com/view/20261218n30350
@@ -19,15 +19,18 @@
 - 백진희 "라면? 4등분 쪼개고, 짜장면도 잘라서 먹어"…제작진 '경악' (지니... (기사 1건) https://news.nate.com/view/20261218n28413
 - 차승원 "'천천히 강렬하게' 출연 이유? 대본의 서사가 너무 좋았다" [RE:... (기사 1건) https://news.nate.com/view/20261218n30352
 - '백윤식 며느리' 정시아, 20년간 반포살이 "18년째 반포맘" (정시아아시정) (기사 1건) https://news.nate.com/view/20261218n28753
-- [단독] 이혜영 편 들어준 "사업투자자" 알고보니 사실무근…이상민 2차 피... (기사 1건) https://news.nate.com/view/20261218n14557
 - [단독]정은채·김충재, 열애 3년 만에 결별 (기사 3건) https://news.nate.com/view/20261218n06434
+- 권은비, 검은 재킷 벗자 드러난 반전 볼륨감…최예나와 함께 '가요대축제' ... (기사 1건) https://news.nate.com/view/20261218n29684
 
 ## 최근 연예 기사
-- [콘슐랭] '해리 포터와 마법사의 돌', 8부작 드라마로 돌아온다 (아이뉴스24) https://news.google.com/rss/articles/CBMiSEFVX3lxTE9nVnB5a1FqenU1QUwzVzNTTENGeVFjN01WUlJER0dXRWpwTE0ycVAydVpGUnhWSksyWlIwUDR5alZJeTJWbU1fZg?oc=5
+- 교통사고 두 번에 드라마 하차…이청아, 10개월 만에 '벌크업 인간' 근황 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE9ta3FobzVxdEY3cFpQS2pqVGlKTDRieUxMc1RZeXN0OVNieW1QRXdySGo3eDFkeDdiNHlCQ3BSVXNIVHNzWFB5Szg3TmdhQVNtWHpwYk9UVFltNWNqTUJaS2gtWUNGNEhFbkhZRHRqU1BYVFnSAXhBVV95cUxNb1RvaHk0ZDl1WnU2ZHZXcHRHanJiQmM2Y2NuakNVX0xleW8tcGVVNUpZb3lVVTk4V1NveElUWlp0MEYwbHRTRGhyN2Zyd3N4ZFVPdFZ2bTlHSEtHZU4xOWYwNk5LSzE1Q0hYWHU2YW9Kc1JpdVAtSmY?oc=5
+- 던, 6년 공개 열애 끝 결별하더니 달라진 이상형..."요즘은 웃긴 사람 좋아해" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxQRFluUnl1NktVZEJ3UU9ueFNCM2VWM2JUbEF2Zy11ZGtuaUhNQzJocE9OVFZqOUY5ZlpxaDdSam1WSE1KNVlnSDY5dFBlY2FOV1YwNjRNcGxUOXA3M3JtOFFMb1RsQTBZVWxLdEFTTjJVdkJhZ0RsdXVjQ2VURGxPOXA2dXY?oc=5
+- [콘슐랭] '해리 포터와 마법사의 돌', 8부작 드라마로 돌아온다 (아이뉴스24) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9RUmxfSVRobEJyWFZTeTFJeUJEMHVjbThCQ2tNM3lvN2JKR0cydi1ZcFVxV3Vob1NYQ0tVY3prdjk5b3c1dGZiTy1IYw?oc=5
 - 450억 쏟아붓더니…초호화 캐스팅에 벌써 난리 난 ‘디즈니+ 한국 드라마’ (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fYkl5Uk5XdnlZXzZLZ043ZkE2R0hQY2g4M0UxNWxfRVZqUUlFVVJGMWhBSExEUWYyclVFTUhNOThTc2doTFhRdDVvOWxuQi1TVGdIeVln?oc=5
 - '실록', 기록되지 못한 이들의 선택…비 맞고 궤짝 멘 배우들의 촬영 비하인드 (케이트렌디뉴스) https://news.google.com/rss/articles/CBMicEFVX3lxTFBCVHZfb3AyMWljNm5LbXVwZm83c3EzdGtKT2ZNaDFpR3VBVlQzYmJlX1NLRl8xNWI0VldBTGU4MXR3VW5lNmNQRU5lNU5rUnd1WE5EbnFka1dJemo2R1hMOERYR29nZkM5TTBENTRiRzI?oc=5
 - 유나, '굿파트너2'서 김재희의 성장 그렸다…자체 최고 16% 속 존재감 (케이트렌디뉴스) https://news.google.com/rss/articles/CBMicEFVX3lxTE1RaGpBTktsMXluNGdwbW9ZTGVVU0JiaGtIR19tZzVTUzVTUlR6X1ZRWkR2NmFNbDdkdTVVVG5zRWlfbXE2Vkc1ZTU2T1NDY0VIXzhGQTVYeG1lMWVKeUN1VFh4WGtHUVZyMVE1QWFNcjU?oc=5
 - 경수진, '사운드:트랙-실록'으로 강렬한 변신…거친 카리스마부터 섬세한 감정까지 (케이트렌디뉴스) https://news.google.com/rss/articles/CBMicEFVX3lxTFBHLWJnSko5TFFob2pZYXFaZVVIcHdqc0R1Rk54STZpbUFKZV9vX2NpV0lucXEwamIyQUc4RV91UWg5ZFpLc1NvVFdIaDltMklZQ01jNFgyZHNzOVBMZGViZlhBclVBWU52djNrQmd0UXU?oc=5
+- 성유빈, 코믹 액션부터 엑소시즘까지…'고딩형사'·'각성'서 상반된 매력 (케이트렌디뉴스) https://news.google.com/rss/articles/CBMicEFVX3lxTE8wQ3pEelRoUnZkT0VEczByYmtvZkgxRktMYlZfWTJWSHhIMDdfVkVfRXpDTl9rZERyY3ExWVlxX1pYdXdXTEFrVk82ZXV1VzhjQnJxUGVHNTk2eXJ4QUdmT21OZURIS2JYa05oYXBrTk4?oc=5
 - [AI연예가] 이상민·이혜영 40억 대위변제 공방부터 MC몽 결혼 소식까지 (뉴스핌) https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tZHBVby1rWEh2RUpDbWdsN05wcTdfQXo0NEJDckhDcXFxbEpCNkczRlAtSFQ4Z044d0VvbEpTVmlNTFh4eHBvUXJvc0NOYWhCYWs2WXhFTEFtajk3?oc=5
 - 시청률 16% ‘굿파트너2’ 흥행 잇나...SBS가 작정하고 만든 ‘한국 드라마’ (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zdnZHRmNvLWpMcnlaVXJPa0ExWjgyUE1iZzhtOWJpcFB3bGRsdmtlcHQtcmozMkZkY2wwYkRzWXg0U3NVbDRkOFAtZ2x0UXBubmpjQ2dn?oc=5
 - 28.4% 시청률퀸 복귀...톱여배우 6년만 JTBC 등판시킨 '한국 드라마' (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1odUN2TGVpZFlRbjNKS25vdTlzS0RDaFk0eko0cjlzTTVXM3psTFh4UldYZVY2VTl2ZE43OWNaQ2RkT2UyRHNzRHBZNE5sRHV3cjlZWEVB?oc=5
@@ -37,9 +40,9 @@
 - 11살차 김요한♥오연희, '결혼할 결심' 굳혔나..스핀오프 예능까지 동반 출연 (라디오코리아) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ldVZPa3lQVHQtYjJoNU5uV3NUa09WSmphUURvYmdxU3loUWZ1T3JhWDhiZzU4MGVSRFV5NDlCeVh1ZUxmOHBkNTdCZGxmWlVIcjE2V3M4QjctU1Noay1YYThDTDU?oc=5
 - 정은채 측 "김충재와 결별" 2년 9개월 열애 마침표 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTE04NTkxdktlRzNvVUtTYlp0dXVsTldNTGdhREMzdnBtWkZVREZjalpJNjlRdFBFcnhka256cDJJUklmUmdreVp6bWhrX3lxU3hhcFNKYXBn?oc=5
 - 백일하에 드러나 버린 백일의 거짓말 이야기 (브런치) https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aRklmOXRFNTNxN3EyS1BSeDU0RlB4U1ZkZzRuRUt1QnA3NnJab1dkNGN6OFhHend0Z2EzdVNzMWxfVVdjSlI4S1E1cEw2Zms?oc=5
-- 전 세계가 주목하는 K-드라마 현장에서 활약할 청년 인재 찾는다 (서울Pn) https://news.google.com/rss/articles/CBMie0FVX3lxTE9VSVJhcXBsdlFuaGJ5T0FYM2dGUDZjYmE0ekk1aFV4VVJLZFgwRlB4Wm1EV2FyTUR6dHl2TEdmVEk4RU9uMXZ4VTlLUXgtRmtvYVBaSXVxT09BMU50UTBYX3hmdTN3WHkwdFVEZVJRYklOUWtKdnJJZmhYSQ?oc=5
 - ‘신인감독 김연경2’ ‘무쇠소녀단3’⋯ 팀플레이 예능 뜬다 (국민일보) https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kNWdIVjN0MmRRTnhXTXUyRURUckdDclVFaE11Rk9kWHoxQjZZSExYZGRwb3VhMWZEZ2FLLW5HYm5OSmNSQUF2ZGdvWF83WndILVNyR290Nkc?oc=5
 - BL 드라마 ‘동절기’ 이동건X임영민, 9년 전 첫 만남부터 비극적인 이별까지 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuLUtUNmRRV0dXU2ktZVRBQWZRTzFFSlROTG80LWF2S3dMSGUtV1NXRzl5UUZ6Ym1ROEVVdmR0TjRBdHRfWkMyZFNwV1dLNVFJUXBzX3FVUi1VckotS2fSAWNBVV95cUxNLVNUa3FZb3RraDVySFZvRmdHci0xRmNzRkkzeVNmNjhvdXNlM2IzVzhocF8wVzhEejZiZzJySzRUdWpHcVo4RUxkZ3BHOXFZVWg4YlhEdzc4ZGhkc3hJMGVJS28?oc=5
+- 김민, 뇌경색으로 떠난 父 떠올리며 눈물.."뭘 해도 잘했던 아빠" [나혼산][별별TV] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxONWJ2VW84dU1tM0sySllQdmItYU0ybVFYcjZOLXFiX3pOWE1XMzJZUVp2QmNtZVlxbXh1NENoNTFDd3BfU2U1X3hwYXRpU2M5eHBQbkExR0ZwcndkRFg2YV9WZDFqZ244TDVYdnVCeEJiZmxTcEhLbWNMWmJ4dDV5Sg?oc=5
 - 김민, 아버지 보고 싶어 산소 찾아가...추억 떠올리며 붉어진 눈시울 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiWmc3bl9yYkFNXzVRTkQwMFVMc2dCTnF3a1FkLTYyLXc5d2dSLV9IU3hkeVUxckxPVF9vUTd4OXNCYU5sQk5vLXRWOWw4R3NjWlFaLUJQOG1mUTZWbEZ3ODE0RXMxdw?oc=5
 - 김민, 영화 같은 일 겪었다..정비소에서 만난 신기한 인연 "삶이 드라마"(나혼자산다) (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxOZlc0YTlydjlFaGtnXzVxMmd6Z3VkOE9yZmhnWFB1bEU0WGJtUXh2UElacDY3eUYwczlXb28weXdnYUJkbFAteV9kUFBHRG9nX3pFcFRKQ3YyWmxIengxYUdnMXlJX2hFSTlvWllpUWY5OHhCeC1JeGczMUpKS3h2ek81VkQ1ZUtsYWVPUEhwMA?oc=5
 - 춘길, 현철 '싫다 싫어' 완벽 소화...여유로운 매력으로 무대 장악 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qeW92dmplOTI2SjFkZ1YwV0QwTVNuNlVCdHQ1bHFpZ3ZuMVJzTzVvZmhJTk5INGk5SkFOZENyMU1mc1UtY0EzQXBpbmdPZk9OZFZCeWt1dllnSExMWHpNVUJKczlDdw?oc=5
@@ -50,6 +53,3 @@
 - 한지민, 이서진 ‘내려찍기’ 사진에 맞불…브뤼셀서 복수 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE9SMC11eGV2QjM0NEJEY20zTXU1MktKZG1CQ2xKTlhTZkJaNks1b3Q0UjRJQjhFd2E2MURnZE9tYjRuaEZoY3dtdVBtU1A1UHRSYkF6RXNLS1FCZjdtdlktLU9LeWRQbVBSLVVycg?oc=5
 - 박정현·소향·차지연, 첫 트리오 결성…여섯 번 협업 무대 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE9xUnVmaFB0WjVsLTJTUWpPQ2F2b3VUc19NVTdhVFhyM1MtdFFpQVVyQUxEcWNac2YxMEZQd0ZZN29BeGdscDZHbVJrSWREbHlFR1ZTT2NxUnNCbnZZNGlXSGJPTmlQS1dMWEh4Uw?oc=5
 - 장나라·김혜윤 ‘굿파트너2’ 시청률 16%…이혼 법정물 인기몰이 (데일리25) https://news.google.com/rss/articles/CBMibkFVX3lxTFBpRzQxMm9XMG9aTnp5RnNGQktCcWRnUk1JajBIck96Vm5XQW1Gc0dlNU9zOUc4XzBkZ1ZDZEdVSzhCUGIzNFNUZGpKTVpIdVJqNUVTUU51T3l1TkFERjBnUWJ1bHh1SlVQVEo1cVV3?oc=5
-- 허찬미, '짝사랑' 선곡해 감미로운 무대...여유로운 댄스 퍼포먼스 선봬 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5SHBSenctZjVkQWlsTi0zb3lvaTdOODZONU5UWmhRSEFBUEVTeWpuRmhOVTZyQ3lwQWthNEh5NVg2VlBXdU1vRkNCUmN6c2xNeFhaNWpaWkZQajc4VnVzcEdRenBWZw?oc=5
-- ‘가족관계증명서’ 차도진 등장…“내 첫사랑 누나” 정기석, 아내 얘기엔 말 돌렸다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vOWw5blRQOEpyR05YU05sMmg3QVdVUm1JZXJSZ19sY3dHd0ZHcnBjbDVmMy01ajREWnZ4Yk4xb0QxNkFIWUkxLUp6ZzNwSldZdko4Y1FR?oc=5
-- [뉴스워커_식약처] 마약류 중독 회복 웹드라마 공개…상담·재활 지원 안내 (뉴스워커) https://news.google.com/rss/articles/CBMicEFVX3lxTFA2aUZESUFKUlQzeGhiUGtwM2l3aWhnaGJYM2JuN2xqR2xCUkhicmtKbE11b3BUd3NoWnh1Ym5CSklfV0NacTM5V3hyeTRJZUhqb1NRbG1odHdHYnRKS3luTDBJQkViRTNtWjIyX01wdWnSAXRBVV95cUxPYVg2V2hDTkpnN3BRYkJkeFFvQW9hdmRQWGFLbFlhSGV5UEZsRE5HcGdOYWFEazNILTl6MkhIZ1QzQjEyQ3lhYXNwbF9mOEJocUVQMHY5S2twY3AxNzRSU1BWdlFMX3lYNFpOVFBJUGdVTnNWeQ?oc=5

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:08:39.923134+09:00",
+ "updated": "2026-12-19T06:53:30.961402+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -45,6 +45,48 @@
    ]
   },
   {
+   "name": "독감",
+   "kind": "질환·증상",
+   "count": 28,
+   "angles": [
+    "에 좋은",
+    "부작용",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "지금이라도 독감 백신 맞아야 하는 이유, 알고 보니…",
+     "link": "https://www.wikitree.co.kr/articles/1183371",
+     "t": "2026-12-19T06:30:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "독감 환자 '급증'‥\"예방접종·위생관리\"",
+     "link": "https://www.usmbc.co.kr/NewsArticle/879818",
+     "t": "2026-12-18T21:02:00+09:00",
+     "by": "usmbc.co.kr"
+    },
+    {
+     "title": "독감 8주 만에 감소…고령층은 증가세",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890251.html",
+     "t": "2026-12-18T18:09:00+09:00",
+     "by": "tvchosun.com"
+    },
+    {
+     "title": "약을 먹어도 답답한 독감 후 부비동염, 왜 그럴까?",
+     "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319686",
+     "t": "2026-12-18T17:30:00+09:00",
+     "by": "mediaus.co.kr"
+    },
+    {
+     "title": "2020년 1월 이후 최다 입원 기록… 독감 고위험군 백신 접종 공백 경고등",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786558",
+     "t": "2026-12-18T17:20:00+09:00",
+     "by": "gukjenews.com"
+    }
+   ]
+  },
+  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 28,
@@ -82,48 +124,6 @@
      "link": "https://www.naeil.com/news/read/612891?ref=naver",
      "t": "2026-12-18T13:02:00+09:00",
      "by": "naeil.com"
-    }
-   ]
-  },
-  {
-   "name": "독감",
-   "kind": "질환·증상",
-   "count": 27,
-   "angles": [
-    "에 좋은",
-    "부작용",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "독감 환자 '급증'‥\"예방접종·위생관리\"",
-     "link": "https://www.usmbc.co.kr/NewsArticle/879818",
-     "t": "2026-12-18T21:02:00+09:00",
-     "by": "usmbc.co.kr"
-    },
-    {
-     "title": "독감 8주 만에 감소…고령층은 증가세",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890251.html",
-     "t": "2026-12-18T18:09:00+09:00",
-     "by": "tvchosun.com"
-    },
-    {
-     "title": "약을 먹어도 답답한 독감 후 부비동염, 왜 그럴까?",
-     "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319686",
-     "t": "2026-12-18T17:30:00+09:00",
-     "by": "mediaus.co.kr"
-    },
-    {
-     "title": "2020년 1월 이후 최다 입원 기록… 독감 고위험군 백신 접종 공백 경고등",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786558",
-     "t": "2026-12-18T17:20:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "독감 유행도 일기예보처럼 예측한다…수학·머신러닝으로 확산 시기 분...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632596",
-     "t": "2026-12-18T16:50:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -699,6 +699,47 @@
    ]
   },
   {
+   "name": "우울증",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "죽다 살아난 '우울증 치료 표적'… 임상 3상서 가능성 첫 확인",
+     "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81820",
+     "t": "2026-12-19T06:12:00+09:00",
+     "by": "hitnews.co.kr"
+    },
+    {
+     "title": "건강한 식품 많이 팔리는 동네일수록 비만·당뇨병·우울증 적다",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632572",
+     "t": "2026-12-18T19:04:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "고기 종류 따라 달랐다…생선 먹으면 우울증 위험 17% 감소",
+     "link": "https://zdnet.co.kr/view/?no=20261218080815",
+     "t": "2026-12-18T10:10:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "임신 중 불안·우울증, 약물치료보다 방치가 아이에게 더 위험할 수도",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632239",
+     "t": "2026-12-17T15:00:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "제논 우울증 신약 후보, 투약 1주부터 증상 개선…이상반응으로 5명 중...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632078",
+     "t": "2026-12-17T08:36:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "대장암",
    "kind": "질환·증상",
    "count": 5,
@@ -816,47 +857,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601137.html",
      "t": "2026-12-16T11:01:00+09:00",
      "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "우울증",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "건강한 식품 많이 팔리는 동네일수록 비만·당뇨병·우울증 적다",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632572",
-     "t": "2026-12-18T19:04:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "고기 종류 따라 달랐다…생선 먹으면 우울증 위험 17% 감소",
-     "link": "https://zdnet.co.kr/view/?no=20261218080815",
-     "t": "2026-12-18T10:10:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "임신 중 불안·우울증, 약물치료보다 방치가 아이에게 더 위험할 수도",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632239",
-     "t": "2026-12-17T15:00:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "제논 우울증 신약 후보, 투약 1주부터 증상 개선…이상반응으로 5명 중...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632078",
-     "t": "2026-12-17T08:36:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "우울증·불면증 유전적 소인 높을수록 코로나19 때 보고한 증상 더 많아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632012",
-     "t": "2026-12-16T17:30:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },

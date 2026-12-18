@@ -1,9 +1,9 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-19 06:08 (한국 시간)
+갱신: 2026-12-19 06:53 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 38건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은, 효능
+- **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **수면** (운동·생활, 기사 28건) · 많이 다룬 방향: 효능, 먹는 법
-- **독감** (질환·증상, 기사 27건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **우유** (식품·제철, 기사 22건) · 많이 다룬 방향: 먹는 법, 효능
 - **고혈압** (질환·증상, 기사 18건) · 많이 다룬 방향: 부작용
 - **다이어트** (운동·생활, 기사 14건) · 많이 다룬 방향: 먹는 법, 에 좋은
@@ -18,6 +18,11 @@
 - **코로나** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- 지금이라도 독감 백신 맞아야 하는 이유, 알고 보니… (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183371
+- B형간염 치료 대상 '확대'…동아ST 타프리아정 주목 (dailymedi.com) https://dailymedi.com/news/news_view.php?wr_id=943856
+- 죽다 살아난 '우울증 치료 표적'… 임상 3상서 가능성 첫 확인 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81820
+- [영양관리] 비만치료의 마지막 퍼즐, 영양관리 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81027
+- 9만명 환자 데이터로 한국형 심근경색 약물치료법 만든다 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81860
 - "사탕수수 괜찮았니?"…2천여 마리 '동물 밥상' 차리는 송태욱 영양사[... (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6616827?utm_source=naver&utm_medium=article&utm_campaign=20261219060510
 - 급성기 치료 너머…고령화가 바꾼 심근경색 관리 과제 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424553
 - 9만명 데이터 쌓았지만…심근경색 연구 이어갈 지원 공백 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424552
@@ -43,8 +48,3 @@
 - 디지털치료 / 한양대병원 신경과 김희진 [신경과] (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98617
 - 82세 선우용여, 5성급 호텔 조식 먹고 북촌 나들이…"잘 먹는 노인이 오... (insight.co.kr) https://www.insight.co.kr/news/586698
 - 입원 개선만으로는 한계...정신 질환 자 퇴원 후 지속치료체계 강화해야 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3019325
-- 곡성군 합강보건진료소, 당뇨병 통합 관리 성과로 복지부 장관 표창 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=572252
-- AI가 50년간 대장암 연구에 쓰인 실험쥐의 비밀 밝혀냈다? (weekly.khan.co.kr) https://weekly.khan.co.kr/article/202612182230011
-- “ 건강 하게 오래 살고 싶으면 ‘이 음식 ’ 자주 드세요”… 건강 장수에... (kormedi.com) https://kormedi.com/?p=2927587
-- 신안군보건소, AI·IoT 기반 어르신 건강관리 3년 연속 우수기관 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=572245
-- “왼쪽으로 누워 자니 컨디션 좋네”… 사람마다 ‘눕기 좋은 방향’ 다... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802031.html

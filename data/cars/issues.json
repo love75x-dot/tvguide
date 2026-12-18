@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:08:39.923134+09:00",
+ "updated": "2026-12-19T06:53:30.961402+09:00",
  "car": [
   {
    "name": "현대차그룹 새만금",
@@ -39,8 +39,14 @@
   },
   {
    "name": "자율주행",
-   "count": 31,
+   "count": 30,
    "items": [
+    {
+     "title": "[속도내는 자율주행 시대 ②] 테슬라 ·벤츠 한국 공략…자율주행 안방 ...",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103396",
+     "t": "2026-12-19T06:52:00+09:00",
+     "by": "newsian.co.kr"
+    },
     {
      "title": "새만금 AI 데이터센터 내년 3월 착공… 자율주행 ·로봇 기술 거점으로 육...",
      "link": "https://www.donga.com/news/Economy/article/all/20261218/135228267/1",
@@ -64,12 +70,6 @@
      "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005987266",
      "t": "2026-12-18T17:34:00+09:00",
      "by": "mbnmoney.mbn.co.kr"
-    },
-    {
-     "title": "현대차그룹 '피지컬AI 본색'… GPU 5만장, 로봇·자율주행 맹훈련",
-     "link": "https://www.mk.co.kr/article/12237944",
-     "t": "2026-12-18T17:15:00+09:00",
-     "by": "mk.co.kr"
     }
    ]
   },
@@ -186,6 +186,12 @@
    "count": 17,
    "items": [
     {
+     "title": "일본, 친환경 전기차 에 ‘중량세’ 매긴다…“더 무거워 도로 손상”",
+     "link": "https://www.sedaily.com/article/20128645?ref=naver",
+     "t": "2026-12-19T06:31:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
      "title": "호주서 벤츠보다 비싸다고?⋯ 제네시스, GV70 전기차 결국 인하",
      "link": "https://www.viva100.com/article/20261218500848",
      "t": "2026-12-18T22:56:00+09:00",
@@ -208,12 +214,6 @@
      "link": "https://www.huffingtonpost.kr/article/263069",
      "t": "2026-12-18T17:06:00+09:00",
      "by": "huffingtonpost.kr"
-    },
-    {
-     "title": "중국 전기차 가격경쟁 규제 속 해외 공세 확대 : 중국 전기차 국내 덤핑...",
-     "link": "https://www.huffingtonpost.kr/article/263069",
-     "t": "2026-12-18T17:06:00+09:00",
-     "by": "huffingtonpost.kr"
     }
    ]
   }
@@ -221,8 +221,20 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 13,
+   "count": 15,
    "items": [
+    {
+     "title": "'나 혼자 산다' 김민, 10주기 맞은 아버지 산소서 눈물…\"유품 오토바이 ...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853105",
+     "t": "2026-12-19T06:50:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "김민의 마지막 반항…父 오토바이 팔지 않는 이유(나혼산)[텔리뷰]",
+     "link": "http://www.stoo.com/article.php?aid=110446920907",
+     "t": "2026-12-19T06:24:00+09:00",
+     "by": "stoo.com"
+    },
     {
      "title": "김민, 10년 전 세상 떠난 부친 찾아가 눈물 “유품 오토바이 간직, 내 마...",
      "link": "https://www.newsen.com/news_view.php?uid=202612182006526110",
@@ -240,18 +252,6 @@
      "link": "https://mhnse.com/news/articleView.html?idxno=1742349",
      "t": "2026-12-19T00:32:00+09:00",
      "by": "mhnse.com"
-    },
-    {
-     "title": "김민, 父 유품 오토바이 절대 안 파는 이유…\"아들의 마지막 반항\"",
-     "link": "https://www.sportschosun.com/entertainment/2026-12-19/202612190100109790008428",
-     "t": "2026-12-19T00:07:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "김민, 아버지 유품 오토바이 수리 맡겨…\"삶이 드라마\"",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304368",
-     "t": "2026-12-18T23:50:00+09:00",
-     "by": "topstarnews.net"
     }
    ]
   },

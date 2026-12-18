@@ -1,10 +1,10 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-19 06:08 (한국 시간)
+갱신: 2026-12-19 06:53 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 87건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **손흥민** (축구, 기사 68건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
-- **이강인** (축구, 기사 66건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
-- **김민재** (축구, 기사 19건) · 많이 다룬 방향: 대표팀, 부상
+- **손흥민** (축구, 기사 69건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
+- **이강인** (축구, 기사 69건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
+- **김민재** (축구, 기사 24건) · 많이 다룬 방향: 부상, 대표팀, 경기 결과
 - **김연경** (배구, 기사 19건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
 - **KLPGA** (골프, 기사 17건) · 많이 다룬 방향: 경기 결과
 - **안세영** (기타 종목, 기사 16건) · 많이 다룬 방향: 경기 결과
@@ -19,13 +19,13 @@
 
 ## 지금 스포츠 이슈
 1. **모레노** (언론사 35곳)
+   - "日도 우리 신경 써...누가 토너먼트서 한국 만나고 싶겠나" 모레노, 일... http://www.osen.co.kr/article/G1112925136
+   - [SPO 현장] 동탄·광교서 집부터 구하는 모레노…'북한 때문에 美 재택 ... https://www.spotvnews.co.kr/news/articleView.html?idxno=1025829
    - '정식 감독' 모레노, 균형 강조하며 손흥민에 힘 실어…"36살이든 17살이... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378467
-   - "선수 간 상호 이해 중요"…'불화 논란' 겪은 모레노의 대표팀 운영 방... https://sports.hankooki.com/news/articleView.html?idxno=6945554
-   - 평택·광교·동탄 어디 살까…모레노, 본격적인 '한국살이' 준비 https://www.news1.kr/sports/soccer/6392121
 2. **손흥민** (언론사 31곳)
+   - " 손흥민 위해 찰칵 세리머니 더 자주 선보이겠다"…토트넘 최대 기대주... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102493
    - '정식 감독' 모레노, 균형 강조하며 손흥민에 힘 실어…"36살이든 17살이... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378467
    - "최소 한 번은 우승했어야 할 세대" 손흥민 라스트 댄스 앞둔 '韓 황금세... http://www.osen.co.kr/article/G1112925037
-   - " 손흥민 8개월 동안 2골 넣었다" 왜 '토트넘 SON' 최악의 시절 소환했나... https://www.sportschosun.com/football/2026-12-18/202612180100109530008410
 3. **임금 체불** (언론사 14곳)
    - '감사'는 수 차례, '죄송'은 단 한 번도 없었다...'임금 체불' 황보관 단... http://www.osen.co.kr/article/G1112925035
    - [오피셜] ‘충격’ 두 달째 임금 체불로 존폐 위기 놓이자 결국…“선수... https://www.goal.com/kr/뉴스/a/bltae7319c6860b84ec
@@ -35,15 +35,36 @@
    - 한국프로축구연맹, 파주 선수단 체불 임금 전액 융자 추진 http://www.hansbiz.co.kr/news/articleView.html?idxno=896254
    - 프로축구연맹, ‘임금 체불’ 파주 프런티어에 전액 융자 지원 https://sports.khan.co.kr/article/202612182056003?pt=nv
 5. **타이완 모바일** (언론사 11곳)
+   - '대만에서 우승컵 들어올렸다' 유지나, 타이완 모바일 레이디스 오픈 우... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378475
    - '은퇴 고민 털고 대만서 반전' 유지나, 타이완 모바일 레이디스 오픈 우... https://www.jemin.com/news/articleView.html?idxno=852996
    - 유지나, "올해 가기 전에 우승해 너무 기뻐"...타이완 모바일 레이디스... https://www.g-enews.com/view.php?ud=202612182131123572daecd3dad5_1
-   - 유지나, 타이완 모바일 레이디스 오픈 우승 https://www.seoul.co.kr/news/sport/golf/2026/12/18/20261218500336?wlog_tag3=naver
-6. **한국전력 우리카드** (언론사 10곳)
+6. **한국전력** (언론사 17곳)
+   - '한국전력 팬들 걱정' 쓰러진 40세 레전드 괜찮나, 배구도사도 지켜본다... https://www.mydaily.co.kr/page/view/2026121821370976547
+   - [핌in수원] '2라운드 선두' 한국전력 석진욱 감독 "우리는 이제 약팀이 ... https://www.newspim.com/news/view/20261218001182
    - 한국전력, 우리카드 3-0 완파하고 남자배구 단독 선두 복귀...우스만 18점... https://www.maniareport.com/view.php?ud=202612182321387057dad9f33a29_19
-   - '우스만·쇼 33점' 한국전력, 우리카드 잡고 1위 재탈환…IBK기업은행, 현... http://www.yonhapnewstv.co.kr/news/MYH20261218233456RZm
-   - '우스만·쇼 33점 합작·철벽 블로킹' 한국전력, 우리카드 3-0 완파하고 ... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436874
 
 ## 최근 24시간 스포츠 소식
+- "日도 우리 신경 써...누가 토너먼트서 한국 만나고 싶겠나" 모레노, 일... (osen.co.kr) http://www.osen.co.kr/article/G1112925136
+- ‘무실점!’ 김민재 ‘선발+90분 풀타임’ 활약 바이에른 뮌헨, 베르더... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612190648003?pt=nv
+- 찾았다, 케인 대체자! 그나브리 부상 복귀와 디아스 폼 회복으로 수비까... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218081
+- " 이강인 이 언제 스타다운 모습 보인 적 있나"… 2도움하고도 이런 소리... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315023
+- [전문] ‘손나은 동생’ 손새은, ♥임찬규와 오늘 부부 된다…“안 올 ... (sportsseoul.com) https://www.sportsseoul.com/news/read/1657591?ref=naver
+- 바이에른, 베르더 2-0 제압… 김민재 풀타임 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612190017
+- ' 김민재 선발 복귀' 뮌헨, 브레멘 2-0 제압…공식전 2연패 탈출 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853102
+- '한국전력 팬들 걱정' 쓰러진 40세 레전드 괜찮나, 배구도사도 지켜본다... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121821370976547
+- " 손흥민 위해 찰칵 세리머니 더 자주 선보이겠다"…토트넘 최대 기대주... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102493
+- 김민재 평점, 10점 만점에 8.2점! '수비스탯 1위, 경합승리 1위' 압도적 ... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218080
+- [오피셜] 한국프로축구연맹, '황보관 단장 사임' 파주 임금체불 해결 위... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701011
+- "보여줘라" 마나베 감독 믿음에 응답한 육서영 "언젠가 기회 올거라 믿... (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6945570
+- 최나연부터 ‘최연소’ 김민솔까지 14년…스포츠 ‘1억 기부자’ 절반이... (sedaily.com) https://www.sedaily.com/article/20128454?ref=naver
+- [SPO 현장] 동탄·광교서 집부터 구하는 모레노…'북한 때문에 美 재택 ... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025829
+- [오피셜] 이강인 아틀레티코 첫 시즌부터 트로피 사냥 도전...코파 델 레... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701014
+- 어? 한 번도 없다니…'2R 1위 주역' 생애 첫 수상 정조준 "때가 왔습니다... (sportschosun.com) https://www.sportschosun.com/volleyball/2026-12-19/202612190100110090008441
+- ' 김민재 선발=무실점' 뮌헨 위기 넘겼다! 홈에서 브레멘 깔끔하게 잡고... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218079
+- ◇오늘의 경기(19일) (yna.co.kr) https://www.yna.co.kr/view/AKR20261217073751007?input=1195m
+- '또 부상 악재' 아틀레티코, 히울만 왼쪽 허벅지 부상… 이강인 부담 가... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853097
+- '대만에서 우승컵 들어올렸다' 유지나, 타이완 모바일 레이디스 오픈 우... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378475
+- ‘홍창기 응원가’도 KIA로 가져간다고, LG 팬들이 찬성할까...원작자 답... (osen.co.kr) http://www.osen.co.kr/article/G1112925134
 - '정식 감독' 모레노, 균형 강조하며 손흥민에 힘 실어…"36살이든 17살이... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378467
 - '트리플크라운 하면 뭐하나' 비예나 외엔 믿을 곳 없는 우리카드, 박철... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/19/2026121818221673520
 - K리그 2 파주 임금체불 사태…프로축구연맹, 체불 급여 융자 지원 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261219500816
@@ -53,24 +74,3 @@
 - "일본도 마찬가지" 모레노호 정식 출항, 목표는 아시안컵 정상… 남은 ... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218078
 - '감사'는 수 차례, '죄송'은 단 한 번도 없었다...'임금 체불' 황보관 단... (osen.co.kr) http://www.osen.co.kr/article/G1112925035
 - 또 연고지 잃은 상무…연맹 직영에도 남은 형평성·운영 과제[스한 위클... (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6945365
-- '해결사 이정현, 팀 구했다' 소노, 삼성에 79-71 승리...연패 탈출하며 ... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378473
-- '폭풍전야' 고우석 비 FA 다년 계약 규모도 '어마무시?'...100억은 기본 중... (maniareport.com) https://www.maniareport.com/view.php?ud=20261219054520343191b55a0d56_19
-- 포체티노가 맨유로 떠난 자리, 호날두의 옛 스승이 채운다? 마르티네스... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315020
-- '오라클 파크와 안 맞는다'… 이정후 2027시즌 전 트레이드설 재점화 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853092
-- "예쁘고 멋있기까지 하니 최강!" '삐약이' 신유빈 , 파격 변신에 日 열도... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553797977
-- "선수 간 상호 이해 중요"…'불화 논란' 겪은 모레노의 대표팀 운영 방... (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6945554
-- 평택·광교·동탄 어디 살까…모레노, 본격적인 '한국살이' 준비 (news1.kr) https://www.news1.kr/sports/soccer/6392121
-- '일장기 펄럭'...이강인 따라잡았다! 日 국대 골키퍼, 빌라서 몸값 폭등... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701009
-- '1부 리그 극적 잔류에도' 광주FC 부실 운영에 뿔난 팬들, 근조화환 보내 (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378465
-- "최소 한 번은 우승했어야 할 세대" 손흥민 라스트 댄스 앞둔 '韓 황금세... (osen.co.kr) http://www.osen.co.kr/article/G1112925037
-- [핌 포커스] '우승 주역 잔류·새 외인 수혈' 삼성, 2020년대 첫 2연패 정... (newspim.com) https://www.newspim.com/news/view/20261218001065
-- [오피셜] 이강인 어떡하나! 부담감 한가득...허벅지 부상 공식발표! 최대... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701019
-- 북 여자축구 '내고향' 내년 1월 방미 추진…미 국무부 "개별 심사 원칙... (voakorea.com) https://www.voakorea.com/a/8237665.html
-- [핌in수원] '2라운드 선두' 한국전력 석진욱 감독 "우리는 이제 약팀이 ... (newspim.com) https://www.newspim.com/news/view/20261218001182
-- [핌in수원] '셧아웃 패배' 우리카드 박철우 감독 "대처가 미흡했다"...한... (newspim.com) https://www.newspim.com/news/view/20261218001180
-- "그만하겠다는 말 내뱉기까지 29년 걸려" 삼성 20년 원클럽맨 은퇴→코... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553797903
-- '연봉 어디까지 낮추나'…여자배구 3억 삭감·FA 문턱 강화에 김연경·강... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853072
-- 팀은 만신창이인데 돈 벌러 아프리카 간다...김민재의 바이에른, 72억 친... (osen.co.kr) http://www.osen.co.kr/article/G1112925126
-- 닷새 만에 직장인 1년 연봉 버는 야구스타…합리적 투자인가, 기형적 돈... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121812480003892?did=NA
-- [오피셜] 바이에른 뮌헨 '최악의 공식발표'→ 김민재 '독박수비' 엄살 아... (xportsnews.com) https://www.xportsnews.com/article/2230346
-- [프로야구 몸값 300억 시대] 부익부 빈익빈… 축구, 배구보다 낮은 평균... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121812480001991?did=NA

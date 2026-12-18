@@ -32,7 +32,7 @@
     }
    ],
    "first": "00:10",
-   "last": "14:02",
+   "last": "15:08",
    "best": 1,
    "hours": [
     "00:10",
@@ -51,14 +51,15 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 43
+    "nate_int": 46
    },
    "count": 3,
    "inrank": true
@@ -179,7 +180,7 @@
     }
    ],
    "first": "00:10",
-   "last": "14:02",
+   "last": "15:08",
    "best": 1,
    "hours": [
     "00:10",
@@ -198,7 +199,8 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
@@ -206,7 +208,7 @@
    ],
    "now": {
     "nate_pop": 1,
-    "nate_int": 2
+    "nate_int": 1
    },
    "count": 9,
    "inrank": true
@@ -242,7 +244,7 @@
     }
    ],
    "first": "00:10",
-   "last": "14:02",
+   "last": "15:08",
    "best": 4,
    "hours": [
     "00:10",
@@ -261,14 +263,15 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 22
+    "nate_int": 30
    },
    "count": 3,
    "inrank": true
@@ -427,7 +430,7 @@
     }
    ],
    "first": "00:10",
-   "last": "14:02",
+   "last": "15:08",
    "best": 1,
    "hours": [
     "00:10",
@@ -446,15 +449,16 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 2,
-    "nate_int": 1
+    "nate_pop": 3,
+    "nate_int": 2
    },
    "count": 8,
    "inrank": true
@@ -553,7 +557,7 @@
     }
    ],
    "first": "00:10",
-   "last": "14:02",
+   "last": "15:08",
    "best": 4,
    "hours": [
     "00:10",
@@ -572,15 +576,16 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 8
+    "nate_pop": 30,
+    "nate_int": 15
    },
    "count": 12,
    "inrank": true
@@ -652,7 +657,7 @@
     }
    ],
    "first": "00:10",
-   "last": "14:02",
+   "last": "15:08",
    "best": 3,
    "hours": [
     "00:10",
@@ -671,15 +676,15 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 29,
-    "nate_int": 38
+    "nate_int": 39
    },
    "count": 2,
    "inrank": true
@@ -790,31 +795,36 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 40
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c13",
    "title": "\"왜 이렇게 날 미워할까\"…조세호, 확 살 빠진 근황",
    "titles": [
-    "\"왜 이렇게 날 미워할까\"…조세호, 확 살 빠진 근황"
+    "\"왜 이렇게 날 미워할까\"…조세호, 확 살 빠진 근황",
+    "조세호, 살 얼마나 빠진 거야…몰라보게 홀쭉해진 얼굴에 국숫집 사장 ..."
    ],
    "links": [
-    "https://news.nate.com/view/20261217n35988"
+    "https://news.nate.com/view/20261217n35988",
+    "https://news.nate.com/view/20261218n17158"
    ],
    "articles": [
     {
      "title": "\"왜 이렇게 날 미워할까\"…조세호, 확 살 빠진 근황",
      "link": "https://news.nate.com/view/20261217n35988",
      "media": "마이데일리"
+    },
+    {
+     "title": "조세호, 살 얼마나 빠진 거야…몰라보게 홀쭉해진 얼굴에 국숫집 사장 ...",
+     "link": "https://news.nate.com/view/20261218n17158",
+     "media": "OSEN"
     }
    ],
    "first": "00:10",
-   "last": "07:08",
-   "best": 13,
+   "last": "15:08",
+   "best": 2,
    "hours": [
     "00:10",
     "01:08",
@@ -824,15 +834,19 @@
     "04:40",
     "05:08",
     "06:08",
-    "07:08"
+    "07:08",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
-   "now": {},
-   "count": 1,
-   "inrank": false
+   "now": {
+    "nate_pop": 2,
+    "nate_int": 3
+   },
+   "count": 2,
+   "inrank": true
   },
   {
    "id": "c14",
@@ -851,7 +865,7 @@
     }
    ],
    "first": "00:10",
-   "last": "14:02",
+   "last": "15:08",
    "best": 13,
    "hours": [
     "00:10",
@@ -870,14 +884,15 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 39
+    "nate_int": 40
    },
    "count": 1,
    "inrank": true
@@ -927,22 +942,23 @@
     }
    ],
    "first": "00:10",
-   "last": "14:02",
+   "last": "15:08",
    "best": 5,
    "hours": [
     "00:10",
     "01:08",
     "12:08",
     "13:08",
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 7,
-    "nate_int": 7
+    "nate_pop": 13,
+    "nate_int": 11
    },
    "count": 5,
    "inrank": true
@@ -1111,11 +1127,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 49
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c20",
@@ -1205,11 +1219,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 41
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c22",
@@ -1259,35 +1271,46 @@
    "id": "c23",
    "title": "한승연, 10년간 만성두드러기 투병 고백 \"자다가 깨 울어, 24시간 내내 괴...",
    "titles": [
-    "한승연, 10년간 만성두드러기 투병 고백 \"자다가 깨 울어, 24시간 내내 괴..."
+    "한승연, 10년간 만성두드러기 투병 고백 \"자다가 깨 울어, 24시간 내내 괴...",
+    "\"1년 만에 주먹만 한 종양 또 생겨\" '암 투병 고백' 김정난, 안타까운 ..."
    ],
    "links": [
-    "https://news.nate.com/view/20261217n28081"
+    "https://news.nate.com/view/20261217n28081",
+    "https://news.nate.com/view/20261218n17163"
    ],
    "articles": [
     {
      "title": "한승연, 10년간 만성두드러기 투병 고백 \"자다가 깨 울어, 24시간 내내 괴...",
      "link": "https://news.nate.com/view/20261217n28081",
      "media": "iMBC연예"
+    },
+    {
+     "title": "\"1년 만에 주먹만 한 종양 또 생겨\" '암 투병 고백' 김정난, 안타까운 ...",
+     "link": "https://news.nate.com/view/20261218n17163",
+     "media": "헤럴드뮤즈"
     }
    ],
    "first": "00:10",
-   "last": "04:40",
-   "best": 23,
+   "last": "15:08",
+   "best": 4,
    "hours": [
     "00:10",
     "01:08",
     "02:08",
     "03:08",
-    "04:40"
+    "04:40",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
-   "now": {},
-   "count": 1,
-   "inrank": false
+   "now": {
+    "nate_pop": 4,
+    "nate_int": 4
+   },
+   "count": 2,
+   "inrank": true
   },
   {
    "id": "c24",
@@ -1401,7 +1424,7 @@
     }
    ],
    "first": "00:10",
-   "last": "14:02",
+   "last": "15:08",
    "best": 6,
    "hours": [
     "00:10",
@@ -1420,14 +1443,15 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 31
+    "nate_int": 45
    },
    "count": 3,
    "inrank": true
@@ -1829,7 +1853,7 @@
     }
    ],
    "first": "00:10",
-   "last": "14:02",
+   "last": "15:08",
    "best": 1,
    "hours": [
     "00:10",
@@ -1848,15 +1872,16 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 6,
-    "nate_int": 10
+    "nate_pop": 8,
+    "nate_int": 12
    },
    "count": 3,
    "inrank": true
@@ -1927,7 +1952,7 @@
     }
    ],
    "first": "01:08",
-   "last": "14:02",
+   "last": "15:08",
    "best": 2,
    "hours": [
     "01:08",
@@ -1945,15 +1970,16 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
-    "nate_int": 3
+    "nate_pop": 9,
+    "nate_int": 8
    },
    "count": 8,
    "inrank": true
@@ -2231,7 +2257,7 @@
     }
    ],
    "first": "07:08",
-   "last": "14:02",
+   "last": "15:08",
    "best": 1,
    "hours": [
     "07:08",
@@ -2242,15 +2268,16 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 13
+    "nate_pop": 23,
+    "nate_int": 17
    },
    "count": 2,
    "inrank": true
@@ -2336,7 +2363,7 @@
     }
    ],
    "first": "07:08",
-   "last": "14:02",
+   "last": "15:08",
    "best": 2,
    "hours": [
     "07:08",
@@ -2347,15 +2374,15 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 21
+    "nate_int": 29
    },
    "count": 4,
    "inrank": true
@@ -2364,20 +2391,34 @@
    "id": "c50",
    "title": "'육아휴직 논란' 임현주, MBC 퇴사 이유 \"눈물 날 만큼 괴로운 결정, 현...",
    "titles": [
-    "'육아휴직 논란' 임현주, MBC 퇴사 이유 \"눈물 날 만큼 괴로운 결정, 현..."
+    "'육아휴직 논란' 임현주, MBC 퇴사 이유 \"눈물 날 만큼 괴로운 결정, 현...",
+    "'육아휴직 논란 반박' 임현주, MBC 퇴사한 이유…\"눈물 날 만큼 괴로워, ...",
+    "\"그 좋은 회사를 왜\"…'육아휴직 논란' 임현주, 14년 몸담은 MBC 퇴사 ..."
    ],
    "links": [
-    "https://news.nate.com/view/20261218n03280"
+    "https://news.nate.com/view/20261218n03280",
+    "https://news.nate.com/view/20261218n18409",
+    "https://news.nate.com/view/20261218n17279"
    ],
    "articles": [
     {
      "title": "'육아휴직 논란' 임현주, MBC 퇴사 이유 \"눈물 날 만큼 괴로운 결정, 현...",
      "link": "https://news.nate.com/view/20261218n03280",
      "media": "스포츠조선"
+    },
+    {
+     "title": "'육아휴직 논란 반박' 임현주, MBC 퇴사한 이유…\"눈물 날 만큼 괴로워, ...",
+     "link": "https://news.nate.com/view/20261218n18409",
+     "media": "스포티비뉴스"
+    },
+    {
+     "title": "\"그 좋은 회사를 왜\"…'육아휴직 논란' 임현주, 14년 몸담은 MBC 퇴사 ...",
+     "link": "https://news.nate.com/view/20261218n17279",
+     "media": "TV리포트"
     }
    ],
    "first": "07:08",
-   "last": "14:02",
+   "last": "15:08",
    "best": 5,
    "hours": [
     "07:08",
@@ -2388,16 +2429,18 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 34
+    "nate_pop": 17,
+    "nate_int": 23
    },
-   "count": 1,
+   "count": 3,
    "inrank": true
   },
   {
@@ -2417,7 +2460,7 @@
     }
    ],
    "first": "07:08",
-   "last": "14:02",
+   "last": "15:08",
    "best": 7,
    "hours": [
     "07:08",
@@ -2428,14 +2471,15 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 35
+    "nate_int": 44
    },
    "count": 1,
    "inrank": true
@@ -2464,7 +2508,7 @@
     }
    ],
    "first": "07:08",
-   "last": "14:02",
+   "last": "15:08",
    "best": 7,
    "hours": [
     "07:08",
@@ -2474,14 +2518,15 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 28
+    "nate_int": 37
    },
    "count": 2,
    "inrank": true
@@ -2503,7 +2548,7 @@
     }
    ],
    "first": "08:08",
-   "last": "14:02",
+   "last": "15:08",
    "best": 1,
    "hours": [
     "08:08",
@@ -2513,15 +2558,16 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 17,
-    "nate_int": 18
+    "nate_pop": 18,
+    "nate_int": 20
    },
    "count": 1,
    "inrank": true
@@ -2557,11 +2603,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 48
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c55",
@@ -2618,7 +2662,7 @@
     }
    ],
    "first": "08:33",
-   "last": "14:02",
+   "last": "15:08",
    "best": 5,
    "hours": [
     "08:33",
@@ -2627,15 +2671,16 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 19
+    "nate_pop": 28,
+    "nate_int": 27
    },
    "count": 1,
    "inrank": true
@@ -2700,11 +2745,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 48
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c59",
@@ -2723,7 +2766,7 @@
     }
    ],
    "first": "09:08",
-   "last": "14:02",
+   "last": "15:08",
    "best": 3,
    "hours": [
     "09:08",
@@ -2731,15 +2774,16 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 12,
-    "nate_int": 5
+    "nate_pop": 10,
+    "nate_int": 7
    },
    "count": 1,
    "inrank": true
@@ -2761,7 +2805,7 @@
     }
    ],
    "first": "09:08",
-   "last": "14:02",
+   "last": "15:08",
    "best": 2,
    "hours": [
     "09:08",
@@ -2769,15 +2813,15 @@
     "11:08",
     "12:08",
     "13:08",
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 27,
-    "nate_int": 25
+    "nate_int": 36
    },
    "count": 1,
    "inrank": true
@@ -2799,22 +2843,23 @@
     }
    ],
    "first": "09:08",
-   "last": "14:02",
+   "last": "15:08",
    "best": 26,
    "hours": [
     "09:08",
     "10:10",
     "12:08",
     "13:08",
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 28
+    "nate_pop": 27,
+    "nate_int": 35
    },
    "count": 1,
    "inrank": true
@@ -2850,22 +2895,23 @@
     }
    ],
    "first": "10:10",
-   "last": "14:02",
+   "last": "15:08",
    "best": 1,
    "hours": [
     "10:10",
     "11:08",
     "12:08",
     "13:08",
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 4
+    "nate_pop": 6,
+    "nate_int": 5
    },
    "count": 3,
    "inrank": true
@@ -2894,22 +2940,23 @@
     }
    ],
    "first": "10:10",
-   "last": "14:02",
+   "last": "15:08",
    "best": 1,
    "hours": [
     "10:10",
     "11:08",
     "12:08",
     "13:08",
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 6
+    "nate_pop": 14,
+    "nate_int": 10
    },
    "count": 2,
    "inrank": true
@@ -2963,22 +3010,23 @@
     }
    ],
    "first": "10:10",
-   "last": "14:02",
+   "last": "15:08",
    "best": 14,
    "hours": [
     "10:10",
     "11:08",
     "12:08",
     "13:08",
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 16
+    "nate_pop": 16,
+    "nate_int": 19
    },
    "count": 1,
    "inrank": true
@@ -3000,20 +3048,21 @@
     }
    ],
    "first": "11:08",
-   "last": "14:02",
+   "last": "15:08",
    "best": 11,
    "hours": [
     "11:08",
     "12:08",
     "13:08",
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 32
+    "nate_int": 47
    },
    "count": 1,
    "inrank": true
@@ -3035,21 +3084,22 @@
     }
    ],
    "first": "11:08",
-   "last": "14:02",
+   "last": "15:08",
    "best": 10,
    "hours": [
     "11:08",
     "12:08",
     "13:08",
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 11
+    "nate_pop": 15,
+    "nate_int": 14
    },
    "count": 1,
    "inrank": true
@@ -3087,35 +3137,43 @@
    "id": "c69",
    "title": "'남경주 탄원 논란' 송승환, 사과문 지우더니…6년 진행한 유튜브도 끝낸다...",
    "titles": [
-    "'남경주 탄원 논란' 송승환, 사과문 지우더니…6년 진행한 유튜브도 끝낸다..."
+    "'남경주 탄원 논란' 송승환, 사과문 지우더니…6년 진행한 유튜브도 끝낸다...",
+    "'남경주 탄원서 논란' 송승환, 유튜브 채널 종료 소식 전해"
    ],
    "links": [
-    "https://news.nate.com/view/20261218n11496"
+    "https://news.nate.com/view/20261218n11496",
+    "https://news.nate.com/view/20261218n17325"
    ],
    "articles": [
     {
      "title": "'남경주 탄원 논란' 송승환, 사과문 지우더니…6년 진행한 유튜브도 끝낸다...",
      "link": "https://news.nate.com/view/20261218n11496",
      "media": "스타뉴스"
+    },
+    {
+     "title": "'남경주 탄원서 논란' 송승환, 유튜브 채널 종료 소식 전해",
+     "link": "https://news.nate.com/view/20261218n17325",
+     "media": "더팩트"
     }
    ],
    "first": "12:08",
-   "last": "14:02",
-   "best": 27,
+   "last": "15:08",
+   "best": 22,
    "hours": [
     "12:08",
     "13:08",
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 47
+    "nate_int": 22
    },
-   "count": 1,
-   "inrank": false
+   "count": 2,
+   "inrank": true
   },
   {
    "id": "c70",
@@ -3134,19 +3192,20 @@
     }
    ],
    "first": "13:08",
-   "last": "14:02",
+   "last": "15:08",
    "best": 11,
    "hours": [
     "13:08",
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 12
+    "nate_pop": 24,
+    "nate_int": 31
    },
    "count": 1,
    "inrank": true
@@ -3168,16 +3227,19 @@
     }
    ],
    "first": "14:02",
-   "last": "14:02",
+   "last": "15:08",
    "best": 3,
    "hours": [
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
-    "nate_pop"
+    "nate_pop",
+    "nate_int"
    ],
    "now": {
-    "nate_pop": 3
+    "nate_pop": 5,
+    "nate_int": 6
    },
    "count": 1,
    "inrank": true
@@ -3199,10 +3261,11 @@
     }
    ],
    "first": "14:02",
-   "last": "14:02",
+   "last": "15:08",
    "best": 25,
    "hours": [
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
@@ -3232,16 +3295,149 @@
     }
    ],
    "first": "14:02",
-   "last": "14:02",
+   "last": "15:08",
    "best": 45,
    "hours": [
-    "14:02"
+    "14:02",
+    "15:08"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 45
+    "nate_int": 48
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c74",
+   "title": "'아빠 실격' 김지상 떠났다…지승현, '굿파트너2' 종영 아닌 하차 인사 [★...",
+   "titles": [
+    "'아빠 실격' 김지상 떠났다…지승현, '굿파트너2' 종영 아닌 하차 인사 [★..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261218n17148"
+   ],
+   "articles": [
+    {
+     "title": "'아빠 실격' 김지상 떠났다…지승현, '굿파트너2' 종영 아닌 하차 인사 [★...",
+     "link": "https://news.nate.com/view/20261218n17148",
+     "media": "티브이데일리"
+    }
+   ],
+   "first": "15:08",
+   "last": "15:08",
+   "best": 7,
+   "hours": [
+    "15:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 7,
+    "nate_int": 9
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c75",
+   "title": "\"송승헌·소지섭과 찍었는데 대시가 0명?\"…'51세' 우희진, 충격의 연애사 ...",
+   "titles": [
+    "\"송승헌·소지섭과 찍었는데 대시가 0명?\"…'51세' 우희진, 충격의 연애사 ..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261218n18009"
+   ],
+   "articles": [
+    {
+     "title": "\"송승헌·소지섭과 찍었는데 대시가 0명?\"…'51세' 우희진, 충격의 연애사 ...",
+     "link": "https://news.nate.com/view/20261218n18009",
+     "media": "마이데일리"
+    }
+   ],
+   "first": "15:08",
+   "last": "15:08",
+   "best": 11,
+   "hours": [
+    "15:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 11,
+    "nate_int": 18
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c76",
+   "title": "신세계 임원→콘텐츠 대상까지…'흑백' 손종원, 몸값 오르자 디너 가격도 '...",
+   "titles": [
+    "신세계 임원→콘텐츠 대상까지…'흑백' 손종원, 몸값 오르자 디너 가격도 '..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261218n19082"
+   ],
+   "articles": [
+    {
+     "title": "신세계 임원→콘텐츠 대상까지…'흑백' 손종원, 몸값 오르자 디너 가격도 '...",
+     "link": "https://news.nate.com/view/20261218n19082",
+     "media": "TV리포트"
+    }
+   ],
+   "first": "15:08",
+   "last": "15:08",
+   "best": 12,
+   "hours": [
+    "15:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 12,
+    "nate_int": 24
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c77",
+   "title": "'솔로 5년 차' 유이, 먼저 고백했다가 차였다…\"썸도 탔지만 밀당 못 해\" (...",
+   "titles": [
+    "'솔로 5년 차' 유이, 먼저 고백했다가 차였다…\"썸도 탔지만 밀당 못 해\" (..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261218n17350"
+   ],
+   "articles": [
+    {
+     "title": "'솔로 5년 차' 유이, 먼저 고백했다가 차였다…\"썸도 탔지만 밀당 못 해\" (...",
+     "link": "https://news.nate.com/view/20261218n17350",
+     "media": "엑스포츠뉴스"
+    }
+   ],
+   "first": "15:08",
+   "last": "15:08",
+   "best": 20,
+   "hours": [
+    "15:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 20,
+    "nate_int": 33
    },
    "count": 1,
    "inrank": true
@@ -3383,9 +3579,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "15:08",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-18T14:02:32.230201+09:00",
+ "updated": "2026-12-18T15:08:34.146587+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

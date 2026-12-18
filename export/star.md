@@ -1,11 +1,11 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-19 02:41 (한국 시간)
+갱신: 2026-12-19 03:11 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 이태성♥류효영, 커플링 맞추고 기습 입맞춤까지…핑크빛 기류 절정 (기사 3건) https://news.nate.com/view/20261218n29881
 - 이서진, 한지민 태우고 가다 렌터카 차 사고 "작살났다" 무릎 꿇고 사... (기사 2건) https://news.nate.com/view/20261218n29899
 - 베스티, 13년 만 시상식 무대 후 '역대급 감동'…"행복하게 해주셔서 ... (기사 2건) https://news.nate.com/view/20261218n29424
 - 장나라, 권해효에 15년 전에도 당했다…혼인 무효 판결에 또다시 참... (기사 1건) https://news.nate.com/view/20261218n30275
-- 마마무 완전체→엔딩은 CL, 전 출연진 '내가 제일 잘 나가' 합창…로... (기사 1건) https://news.nate.com/view/20261218n30072
+- 마마무 완전체→엔딩은 CL, 전 출연진 '내가 제일 잘 나가' 합창…로... (기사 2건) https://news.nate.com/view/20261218n30072
 - '굿파트너2' 김혜윤, 엄마 내연남 정체에 충격…롤모델 권해효였다 (기사 2건) https://news.nate.com/view/20261218n30066
 - 이정재, 민낯 이 정도였어…? 피부 트러블 공개→"인스타 공구 같아" 엇갈... (기사 1건) https://news.nate.com/view/20261218n24714
 - 또 실수?…지드래곤, 치어리더 영상에 '좋아요' 빛삭→이주은 등판까지 (기사 1건) https://news.nate.com/view/20261218n23658
@@ -23,9 +23,10 @@
 - [단독] 이혜영 편 들어준 "사업투자자" 알고보니 사실무근…이상민 2차 피... (기사 1건) https://news.nate.com/view/20261218n14557
 
 ## 최근 연예 기사
+- [연예리포트] 전도연, 골든글로브 여우주연상 받을 수 있을까? (강릉뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE1GU3luSE1sT19lVHIzSWlzdFJoOU1CWExDc18zT0tzY0NRVGRIMVEyU2wxcmo0REd2aElHdlBzSE5lYU9wZGNfdDJsdS1NUlhjVzBZbzE1c2ZBMno3OXhVaGdlaGN5aXFKUHZJN0NnZw?oc=5
 - 정은채 측 "김충재와 결별" 2년 9개월 열애 마침표 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTE04NTkxdktlRzNvVUtTYlp0dXVsTldNTGdhREMzdnBtWkZVREZjalpJNjlRdFBFcnhka256cDJJUklmUmdreVp6bWhrX3lxU3hhcFNKYXBn?oc=5
-- 백일하에 드러나 버린 백일의 거짓말 이야기 (브런치) https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aRklmOXRFNTNxN3EyS1BSeDU0RlB4U1ZkZzRuRUt1QnA3NnJab1dkNGN6OFhHend0Z2EzdVNzMWxfVVdjSlI4S1E1cEw2Zms?oc=5
 - BL 드라마 ‘동절기’ 이동건X임영민, 9년 전 첫 만남부터 비극적인 이별까지 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuLUtUNmRRV0dXU2ktZVRBQWZRTzFFSlROTG80LWF2S3dMSGUtV1NXRzl5UUZ6Ym1ROEVVdmR0TjRBdHRfWkMyZFNwV1dLNVFJUXBzX3FVUi1VckotS2fSAWNBVV95cUxNLVNUa3FZb3RraDVySFZvRmdHci0xRmNzRkkzeVNmNjhvdXNlM2IzVzhocF8wVzhEejZiZzJySzRUdWpHcVo4RUxkZ3BHOXFZVWg4YlhEdzc4ZGhkc3hJMGVJS28?oc=5
+- 김민, 뇌경색으로 떠난 父 떠올리며 눈물.."뭘 해도 잘했던 아빠" [나혼산][별별TV] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxONWJ2VW84dU1tM0sySllQdmItYU0ybVFYcjZOLXFiX3pOWE1XMzJZUVp2QmNtZVlxbXh1NENoNTFDd3BfU2U1X3hwYXRpU2M5eHBQbkExR0ZwcndkRFg2YV9WZDFqZ244TDVYdnVCeEJiZmxTcEhLbWNMWmJ4dDV5Sg?oc=5
 - 김민, 아버지 보고 싶어 산소 찾아가...추억 떠올리며 붉어진 눈시울 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiWmc3bl9yYkFNXzVRTkQwMFVMc2dCTnF3a1FkLTYyLXc5d2dSLV9IU3hkeVUxckxPVF9vUTd4OXNCYU5sQk5vLXRWOWw4R3NjWlFaLUJQOG1mUTZWbEZ3ODE0RXMxdw?oc=5
 - 김민, 영화 같은 일 겪었다..정비소에서 만난 신기한 인연 "삶이 드라마"(나혼자산다) (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxOZlc0YTlydjlFaGtnXzVxMmd6Z3VkOE9yZmhnWFB1bEU0WGJtUXh2UElacDY3eUYwczlXb28weXdnYUJkbFAteV9kUFBHRG9nX3pFcFRKQ3YyWmxIengxYUdnMXlJX2hFSTlvWllpUWY5OHhCeC1JeGczMUpKS3h2ek81VkQ1ZUtsYWVPUEhwMA?oc=5
 - 춘길, 현철 '싫다 싫어' 완벽 소화...여유로운 매력으로 무대 장악 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qeW92dmplOTI2SjFkZ1YwV0QwTVNuNlVCdHQ1bHFpZ3ZuMVJzTzVvZmhJTk5INGk5SkFOZENyMU1mc1UtY0EzQXBpbmdPZk9OZFZCeWt1dllnSExMWHpNVUJKczlDdw?oc=5
@@ -37,7 +38,6 @@
 - 한지민, 이서진 ‘내려찍기’ 사진에 맞불…브뤼셀서 복수 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE9SMC11eGV2QjM0NEJEY20zTXU1MktKZG1CQ2xKTlhTZkJaNks1b3Q0UjRJQjhFd2E2MURnZE9tYjRuaEZoY3dtdVBtU1A1UHRSYkF6RXNLS1FCZjdtdlktLU9LeWRQbVBSLVVycg?oc=5
 - 박정현·소향·차지연, 첫 트리오 결성…여섯 번 협업 무대 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE9xUnVmaFB0WjVsLTJTUWpPQ2F2b3VUc19NVTdhVFhyM1MtdFFpQVVyQUxEcWNac2YxMEZQd0ZZN29BeGdscDZHbVJrSWREbHlFR1ZTT2NxUnNCbnZZNGlXSGJPTmlQS1dMWEh4Uw?oc=5
 - 장나라·김혜윤 ‘굿파트너2’ 시청률 16%…이혼 법정물 인기몰이 (데일리25) https://news.google.com/rss/articles/CBMibkFVX3lxTFBpRzQxMm9XMG9aTnp5RnNGQktCcWRnUk1JajBIck96Vm5XQW1Gc0dlNU9zOUc4XzBkZ1ZDZEdVSzhCUGIzNFNUZGpKTVpIdVJqNUVTUU51T3l1TkFERjBnUWJ1bHh1SlVQVEo1cVV3?oc=5
-- ‘하이킥3’ 역대 최악의 시청률로 종영…‘역습 없었다’ (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MMWNDZ29qQ1VJaUZ0RzJhZ2VGWWYtNUtRUkZfTmFiR0RLaGZuVC1yaWdZaTdwT2tMTkZfS0FaQUp4SEdsTHlfZmp5SHNPOXpYeEFBSg?oc=5
 - “미래 시점에서 여유 있게” 김혜윤, 장나라에게 배우는 자백 꿀팁★ (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTE5uUmRYaHdtVFhDcmo5aEliRjBQY0dBN3AzbEwtcmozMnBCY0pvSVdzZUM2QVczV3kwS0JQbXpydDR6RUF4ajFRVWNncGxjbWJ2ZkQ0a1k4Ujg2eTNfWUp0YnE2dXdURG91b25OclpQTVp1YnRzMEZN?oc=5
 - 허찬미, '짝사랑' 선곡해 감미로운 무대...여유로운 댄스 퍼포먼스 선봬 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5SHBSenctZjVkQWlsTi0zb3lvaTdOODZONU5UWmhRSEFBUEVTeWpuRmhOVTZyQ3lwQWthNEh5NVg2VlBXdU1vRkNCUmN6c2xNeFhaNWpaWkZQajc4VnVzcEdRenBWZw?oc=5
 - ‘가족관계증명서’ 차도진 등장…“내 첫사랑 누나” 정기석, 아내 얘기엔 말 돌렸다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vOWw5blRQOEpyR05YU05sMmg3QVdVUm1JZXJSZ19sY3dHd0ZHcnBjbDVmMy01ajREWnZ4Yk4xb0QxNkFIWUkxLUp6ZzNwSldZdko4Y1FR?oc=5

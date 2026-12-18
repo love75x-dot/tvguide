@@ -1,11 +1,11 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-19 02:41 (한국 시간)
+갱신: 2026-12-19 03:11 (한국 시간)
 ## 지금 자동차 이슈
 1. **현대차그룹 새만금** (언론사 54곳)
    - "5.8조→10조로 덩치 키웠다"… 현대차그룹, 내년 3월 '새만금 AI 데이터... https://www.woodkorea.co.kr/news/articleView.html?idxno=93312
    - 현대차그룹, 새만금 AI·태양광 투자 본격화 https://www.kfenews.co.kr/news/articleView.html?idxno=670312
    - 현대차그룹, 새만금 AI 데이터센터에 10조원 투자…내년 3월 착공 https://www.gpkorea.com/news/articleView.html?idxno=149788
-2. **자율주행** (언론사 36곳)
+2. **자율주행** (언론사 35곳)
    - 새만금 AI 데이터센터 내년 3월 착공… 자율주행 ·로봇 기술 거점으로 육... https://www.donga.com/news/Economy/article/all/20261218/135228267/1
    - "아이오닉5 200대로 L4 자율주행 실증"…현대차·기아, 광주서 기술 고도... https://www.gpkorea.com/news/articleView.html?idxno=149790
    - 美 테슬라 자율주행 택시 첫 충돌사고 https://www.hankyung.com/article/2026121895061
@@ -82,6 +82,9 @@
    - 우리금융, 정보 보호도 내부통제로…한국씨티은행 출신 보안 전문가 영입 https://sateconomy.co.kr/news/view/1065622128314358
 
 ## 최근 자동차·오토바이 소식
+- 캐나다 10월 소매판매 1.0% 감소…중고차 딜러 매출 5.6% 줄어 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853047
+- 방미 통상본부장 “미국과 비 관세 장벽 합의이행 논의” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743160&ref=A
+- 새만금 수변도시, 인공지능 특화 기본구상 내년 상반기…주거·교통부터... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853025
 - KTX·SRT 통합 이끈 김태병에 홍조근정훈장…우수공무원 대표 20명 포상 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853014
 - 방미 통상본부장 "美와 디지털 등 비 관세 장벽 합의이행 논의"(종합) (yna.co.kr) https://www.yna.co.kr/view/AKR20261219000951071?input=1195m
 - 스웨덴 볼보, 벨기에·중국 공장 중국 지리에 매각 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743151&ref=A
@@ -99,11 +102,13 @@
 - [2026 고창군정 결산] 심덕섭 군정, "농어촌기본소득·철도·기업 투자 ... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=99687
 - 김민, 父 유품 오토바이 절대 안 파는 이유…"아들의 마지막 반항" (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-19/202612190100109790008428
 - EU 회원국, 한국산 車부품 'EU산' 인정 여부 결정 미뤄…협상 교착 (yna.co.kr) https://www.yna.co.kr/view/AKR20261218180200098?input=1195m
-- 김민, 아버지 유품 오토바이 수리 맡겨…"삶이 드라마" (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16304368
-- [위기해부] 한국 농기계산업의 대부 대동 법정관리 신청 충격...원인은? (moneystorm.kr) https://www.moneystorm.kr/news/articleView.html?idxno=9803
-- "내가 판 건데?"…김민, 오토바이 로 만난 기막힌 인연('나혼산')[셀럽캡... (celuvmedia.com) http://www.celuvmedia.com/article.php?aid=1797604438532880010
 
 ## 최근 IT 소식
+- 오크와 아엘다리가 격돌했다! '토탈워: 워해머 40,000' 멀티플레이 전투... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229296
+- 클로드 퀵 라이트, 말을 바꿔도 최종 의도를 적어 다른 앱 입력창에 바... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184572
+- 코인베이스, 두 달 새 협력사 사고 두 번째…Au10tix 끊고 신원확인 업체... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184571
+- 덩굴을 잡고 날아올라라! 1,200개 레벨에 도전하는 '몽키 바인 러시' 출... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229295
+- EU 금융 핵심 IT업체 19곳 유지…오라클·디지털리얼티 지정 법인 변경 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853034
 - 조용했던 1년, 매일 플레이하고 고쳤다… 크래프톤 '팰월드 모바일' 개... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229289
 - 오원익스체인지(O) 무기한 선물 펀딩비 2시간마다…비트겟 베이스 출금... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853006
 - 보안 투자하면 과징금 감경...대형 유출 기업도 해당? (ytn.co.kr) https://www.ytn.co.kr/_ln/0115_202612190223216487
@@ -119,8 +124,3 @@
 - 해줌·쿠루 해킹 , 개인 ·사업자 고객 정보 유출 ···범위 조사 중 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029382
 - 산타랠리 복병 마이크론…'네 마녀의 날' 운명은?[박신영의 개장전 요것... (hankyung.com) https://www.hankyung.com/article/202612199821i
 - 상상인플러스저축은행 해킹 …고객 계좌번호·통장 비밀번호까지 털렸다 (pennmike.com) https://www.pennmike.com/news/articleView.html?idxno=134772
-- 킥더허들, '핏타민' 해킹 ···카드번호 16자리·약사상담 유출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029381
-- 코인베이스는 AI 에이전트에 계좌 여는데…대형 은행은 접근 막고 사고... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184547
-- 농협경제지주 농협몰(NH싱씽몰), 고객 개인정보 유출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029380
-- JP모건 다이먼이 꺼낸 내년 7월 PQC 도입 시한…은행권 보안 시계가 빨라... (g-enews.com) https://www.g-enews.com/view.php?ud=202612190016103088fda4f5ab74_1
-- 인천공항시설관리, 한 달 새 또 유출 가능성···위탁 ERP 침투 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029378

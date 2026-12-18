@@ -1,5 +1,5 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-19 02:41 (한국 시간)
+갱신: 2026-12-19 03:11 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 86건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **손흥민** (축구, 기사 64건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
@@ -11,17 +11,17 @@
 - **안세영** (기타 종목, 기사 14건) · 많이 다룬 방향: 경기 결과
 - **페이커** (기타 종목, 기사 14건) · 많이 다룬 방향: 경기 결과
 - **이현중** (농구, 기사 13건) · 많이 다룬 방향: 대표팀
+- **V리그** (배구, 기사 12건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **쇼트트랙** (기타 종목, 기사 12건) · 많이 다룬 방향: 대표팀
-- **V리그** (배구, 기사 11건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **이정현** (농구, 기사 11건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **이정후** (야구, 기사 11건) · 많이 다룬 방향: 이적·계약
 - **황인범** (축구, 기사 7건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
 
 ## 지금 스포츠 이슈
 1. **모레노** (언론사 32곳)
+   - "필요하다면 바꾸겠다" 모레노 '4-4-2 고집' 버릴까…백스리·쓰리톱·3미... https://www.xportsnews.com/article/2230136
    - 모레노 “내가 이끄는 韓 대표 팀 주장은 손흥민” https://www.donga.com/news/Sports/article/all/20261219/135228688/2
    - [IN PRESS] "아시안컵 우승? 약속 의미 없어" 모레노 감독의 다짐…"목표... https://www.interfootball.co.kr/news/articleView.html?idxno=701003
-   - 정식 감독된 모레노 “압도하는 축구, 감동의 닭살 돋게 할 것” https://www.joongang.co.kr/article/25488961
 2. **손흥민** (언론사 30곳)
    - 모레노 “내가 이끄는 韓 대표 팀 주장은 손흥민” https://www.donga.com/news/Sports/article/all/20261219/135228688/2
    - 임시 꼬리표 뗀 모레노 “주장은 계속 손흥민” https://www.chosun.com/sports/football/2026/12/19/EGG4NKYNTFB5JFU4U64CN25UNI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -44,6 +44,9 @@
    - ‘정식’ 감독된 모레노 “닭살 돋는 축구…손흥민 주장 유지” https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743008&ref=A
 
 ## 최근 24시간 스포츠 소식
+- "필요하다면 바꾸겠다" 모레노 '4-4-2 고집' 버릴까…백스리·쓰리톱·3미... (xportsnews.com) https://www.xportsnews.com/article/2230136
+- 오드리 박 6득점·블로킹 3개 활약…현대건설 제압한 IBK기업은행, V리그 ... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853031
+- KBO 2027 일정 확정…3월 20일 잠실 한화·LG, 6월 주말은 오후 6시 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853032
 - 아스톤 빌라 꺾은 39세 감독이 K리그 에 온다…'HERE WE GO' 로마노 "포항... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701005
 - 와 부럽다! '오타니 대만 간다고?' 3월 日평가전 전석 매진→명단 발표... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/19/2026121820365928806
 - 덴마크 보야나 포포비치 코치, 네덜란드와 경기 중 반응 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3786902
@@ -71,6 +74,3 @@
 - "죽을 뻔했다"→'세계 최고의 섹시 육상 스타', 대체 무슨 일?…독일 슈... (xportsnews.com) https://www.xportsnews.com/article/2230336
 - SSG 401억→삼성 209억→KIA 125억! ' FA 1000억' 시대 눈앞인데…LG·NC·롯... (xportsnews.com) https://www.xportsnews.com/article/2230337
 - 황인범 얼마나 잘했길래, 포르투 감독 2도움에만 놀란 게 아니었다... "... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/19/2026121821575993996
-- '갈레고 슈팅·신재원 발리 연속 차단' 김경민, 프로축구 K리그 11월 이달... (maniareport.com) https://www.maniareport.com/view.php?ud=20261218232235258dad9f33a29_19
-- 정식 감독된 모레노 “압도하는 축구, 감동의 닭살 돋게 할 것” (joongang.co.kr) https://www.joongang.co.kr/article/25488961
-- "올 시즌 최악의 경기" 박철우의 쓴소리…완패도 아쉬운데 국가대표 세... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121821270839976

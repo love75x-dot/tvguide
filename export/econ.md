@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-19 02:41 (한국 시간)
+갱신: 2026-12-19 03:11 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 41곳)
    - 고흥군 '고흥~광주 고속도로' 국가계획 최종 반영 '환영' https://www.jnilbo.com/news/articleView.html?idxno=90000094537
@@ -13,7 +13,7 @@
    - [공식발표] '2개월 이상 임금체불' 파주 사태, 결국 프로축구연맹 나섰... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102492
    - [김대호 진단] CPI 물가지수 5년만의 개편...마라탕 충격? https://www.g-enews.com/view.php?ud=202612181451476427906806b77b_1
    - 황보관 단장 사임…파주 프런티어 FC 두 달 임금 체불 책임 https://www.jemin.com/news/articleView.html?idxno=852988
-4. **연장** (언론사 27곳)
+4. **연장** (언론사 25곳)
    - 집값 하락에도… 정부, 토허구역 연장 카드 꺼냈다 https://www.newscj.com/news/articleView.html?idxno=3458756
    - 서울 전역-경기 12곳 토허구역 6개월 연장 https://www.donga.com/news/Economy/article/all/20261218/135228737/2
    - 서울 전역·경기 12개 지역 토지거래허가구역 6개월 연장 https://www.gukjenews.com/news/articleView.html?idxno=3786873
@@ -25,14 +25,14 @@
    - '두 달째 임금 체불' 파주 프런티어 FC…연맹 "전액 융자"·파주시의회 ... https://www.jemin.com/news/articleView.html?idxno=852999
    - 황보관 단장 사임…파주 프런티어 FC 두 달 임금 체불 책임 https://www.jemin.com/news/articleView.html?idxno=852988
    - 프로축구연맹, '임금 체불' 파주 프런티어 FC에 긴급 융자 http://www.yonhapnewstv.co.kr/news/AKR20261218222501cMK
-7. **철도** (언론사 18곳)
-   - [2026 고창군정 결산] 심덕섭 군정, "농어촌기본소득·철도·기업 투자 ... https://www.eroun.net/news/articleView.html?idxno=99687
-   - 경북도의회 5분 발언...규제 해소·기본소득·의대· 철도 ·이동권 촉구 https://news.bbsi.co.kr/news/articleView.html?idxno=4125878
-   - R]영주시, 축제·행정 변화..철도·산업 유치 속도 http://andongmbc.co.kr/adboard/NewsView86347
-8. **반도체** (언론사 17곳)
+7. **반도체** (언론사 17곳)
    - [심층분석] 2027년 코스피 , 반도체 자사주 매입이 하단 지탱…상반기 변... https://www.thefairnews.co.kr/news/articleView.html?idxno=98156
    - "매출 성장 둔화와 업황 꺾임은 달라"…반도체 사이클의 변수는 https://www.newsis.com/view/NISX20261218_0003914333
    - 거래소, 22일 AI·반도체·채권 ETF 상장…나스닥100 상품도 http://www.bizwnews.com/news/articleView.html?idxno=155825
+8. **철도** (언론사 16곳)
+   - [2026 고창군정 결산] 심덕섭 군정, "농어촌기본소득·철도·기업 투자 ... https://www.eroun.net/news/articleView.html?idxno=99687
+   - 경북도의회 5분 발언...규제 해소·기본소득·의대· 철도 ·이동권 촉구 https://news.bbsi.co.kr/news/articleView.html?idxno=4125878
+   - R]영주시, 축제·행정 변화..철도·산업 유치 속도 http://andongmbc.co.kr/adboard/NewsView86347
 9. **인상** (언론사 15곳)
    - 러 중앙은행, 기준금리 14% 동결…물가 불안에 인상 가능성 시사 https://www.newsis.com/view/NISX20261219_0003915773
    - 일본, 물가 불안에 금리 또 인상...31년 만에 최고 수준 https://www.ytn.co.kr/_ln/0104_202612190138546700
@@ -46,6 +46,12 @@
 - 버팀목 전세자금대출 기본 금리 연 1.9~3.5%…일반·청년·신혼부부 한도... (마감 2027-03-05) https://www.cbci.co.kr/news/articleView.html?idxno=637481
 
 ## 최근 24시간 소식
+- 아일랜드, 가정용 플러그인 태양광 안전 기준 손본다 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=425243
+- "1년 내 50%, 2년 뒤 80% 하락"…삼전·하닉 30년간 탈출 못 한다는 이 사... (news1.kr) https://www.news1.kr/society/general-society/6391569
+- 방미 통상본부장 “미국과 비관세장벽 합의이행 논의” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743160&ref=A
+- 미국 11월 고용, 아칸소만 뚜렷이 증가…사우스캐롤라이나는 9,100개 감소 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853022
+- 美 소비자심리 10개월 만에 최고… 물가 상승 우려는 여전 (newsis.com) https://www.newsis.com/view/NISX20261219_0003915775
+- 미국 미시간대 소비심리 56.4로 반등…내년 경기가 좋아질 것이라는 응... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853021
 - 홈앤쇼핑, 여행상품 경쟁력 강화…대만부터 스위스까지 겨울 고객 공략 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065548183463957
 - KTX·SRT 통합 이끈 김태병에 홍조근정훈장…우수공무원 대표 20명 포상 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853014
 - 美, 영사가 승인한 이민비자도 발급 전 재심사…유럽 3곳에 전담팀 (news1.kr) https://www.news1.kr/world/usa-canada/6392200
@@ -70,9 +76,3 @@
 - DL이앤씨, 중동역서측 품고 '신기록'…도시정비 수주 5조 육박 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054361
 - [공식발표] '2개월 이상 임금체불' 파주 사태, 결국 프로축구연맹 나섰... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102492
 - 몸값만 '3조8000억원' 골프 투자 잭팟…1조원대 '돈방석' 앉는 패션기업 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180164&t=NN
-- 서울 전역·경기 12개 지역 토지거래허가구역 6개월 연장 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3786873
-- 일본, 기준금리 1.25→1.5% 인상…미국·유럽 이어 글로벌 긴축 가속 (joongang.co.kr) https://www.joongang.co.kr/article/25488974
-- [데일리안 주간 포토] '탄핵 후폭풍' 이재명 대통령 지지율 20%대로 추락... (dailian.co.kr) https://www.dailian.co.kr/news/view/1729181/?sc=Naver
-- [한 컷 만화로 보는 오늘의 띠별 운세] 2026년 12월 19일 토요일 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261219010002765
-- '첫 방미' 통상본부장 "USTR 그리어 만나 비관세 장벽 집중 논의" (news1.kr) https://www.news1.kr/world/usa-canada/6392191
-- 6단계 밟아라, 퇴직금 잘 굴려 연금 받기 (joongang.co.kr) https://www.joongang.co.kr/article/25488963

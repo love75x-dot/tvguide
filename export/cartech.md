@@ -1,33 +1,33 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-18 08:33 (한국 시간)
+갱신: 2026-12-18 09:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **자율주행** (언론사 59곳)
-   - 현대차·기아, 광주 자율주행 실증차 200대 공급…상용화 위한 민관 협력 https://www.epnc.co.kr/news/articleView.html?idxno=411410
-   - 현대차·기아, 광주에 자율주행 차 200대 공급…레벨4 상용화 속도 https://www.shinailbo.co.kr/news/articleView.html?idxno=5096582
-   - 광주 자율주행 실증 확대…택시업계와 상생협약 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742328&ref=A
-2. **현대차** (언론사 61곳)
-   - 현대차·기아, 광주 자율주행 실증차 200대 공급…상용화 위한 민관 협력 https://www.epnc.co.kr/news/articleView.html?idxno=411410
-   - 현대차·기아, 광주에 자율주행 차 200대 공급…레벨4 상용화 속도 https://www.shinailbo.co.kr/news/articleView.html?idxno=5096582
-   - 현대차 그룹, 제조·안전·품질 조직 합친다…정준철 사장이 총괄 https://biz.heraldcorp.com/article/10973421?ref=naver
-3. **상원** (언론사 21곳)
-   - 美 상원 이어 하원도 중국車 미국 진입 막았다…트럼프 서명만 남아 https://www.edaily.co.kr/News/Read?newsId=01508806645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - 미 상원 이어 하원도 중국 자동차 금지법 가결…트럼프 서명 여부 주목 https://news.sbs.co.kr/news/endPage.do?news_id=N1008898756&plink=ORI&cooper=NAVER
-   - 미 상원 이어 하원도 중국차 금지법 가결...트럼프 서명 여부 주목 https://www.ytn.co.kr/_ln/0104_202612180604579478
-4. **중국차** (언론사 20곳)
-   - [더벨][2027 현대차 프리뷰] 관세·전쟁·중국차 겹악재에도…'내수·유... https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612161343097360107074
-   - “미국서 중국차 퇴출”…한국, 웃을 때가 아니다? [잇슈 머니] https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742219&ref=A
-   - 미 의회 '2042년까지 중국차 금지' 통과...중 "강경 대응" https://www.ytn.co.kr/_ln/0104_202612180632086658
-5. **인도** (언론사 20곳)
-   - EU·인도 FTA, 인도산 車 62만 5000대 유럽행…현대차 수출·내수 방어 과... https://www.g-enews.com/view.php?ud=2026121807150581992bd56fbc3c_1
-   - EU·인도 車 관세 장벽 허문다…현대차·기아, 득일까 실일까 https://www.news1.kr/industry/auto-industry/6390759
-   - EU·인도, 20년 만에 FTA… “인구 20억명 자유무역지대” https://www.seoul.co.kr/news/international/2026/12/18/20261218014007?wlog_tag3=naver
-6. **케이블카** (언론사 16곳)
+1. **자율주행** (언론사 63곳)
+   - "앞으로 1~2년이 골든타임"···국토부, 자율주행 AI 로드맵 발표 http://www.enewstoday.co.kr/news/articleView.html?idxno=2505906
+   - 현대차·기아, 광주 자율주행 실증사업에 차량 200대 공급 https://news.bbsi.co.kr/news/articleView.html?idxno=4125696
+   - 자율주행 차가 일상으로 들어온다... 현대차·기아, 광주에 실증차 200대... https://www.insight.co.kr/news/586624
+2. **현대차** (언론사 58곳)
+   - 현대차, 차세대 하이브리드 품은 '더 뉴 싼타페' 계약 개시...3856만원부... https://www.joongangenews.com/news/articleView.html?idxno=572012
+   - 현대차, '더 뉴 싼타페' 계약 개시…글레오 AI·차세대 하이브리드 탑재... https://www.newsis.com/view/NISX20261218_0003914349
+   - 현대차 더 뉴 싼타페 계약 시작…안전·편의 사양 기본 적용 https://www.press9.kr/news/articleView.html?idxno=90452
+3. **트럼프 서명** (언론사 11곳)
+   - 중국차 금지 법안, 트럼프 서명만 남았다 https://www.asiatoday.co.kr/kn/view.php?key=20261218010007593
+   - 美의회, 중국산 車금지 법안 가결…트럼프 서명 여부 '주목' https://news.tf.co.kr/read/world/2402663.htm
+   - 美 의회, 중국산 자동차 2042년까지 금지법 가결…트럼프 서명만 남아 https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890089.html
+4. **중국차** (언론사 21곳)
+   - 중국차 금지 법안, 트럼프 서명만 남았다 https://www.asiatoday.co.kr/kn/view.php?key=20261218010007593
+   - 2042년까지 막히나...미국서 중국차 배제? [자막뉴스] https://www.ytn.co.kr/_ln/0134_202612180905497906
+   - 美의회, 트럼프 2기 첫 거부권 무력화…'중국차 금지법'도 가결 http://www.yonhapnewstv.co.kr/news/MYH20261218085701Gmi
+5. **케이블카** (언론사 16곳)
+   - 문경시, '810억 원' 주흘산 케이블카 타당성 다시 따진다 https://www.newsmin.co.kr/news/139940/
    - 문경시, 3대 현안 추진 방향 최종 확정… 케이블카 ‘타당성 재조사’·... http://www.breaknews.com/1261433
    - 문경시, 주흘산 케이블카·단산모노레일·가은관광테마열차 ‘3대 사업... https://www.pressian.com/pages/articles/2026121802541423458?utm_source=naver&utm_medium=search
-   - 문경시, 810억 케이블카 원점 재검증…3대 관광 현안사업 해법 내놨다 https://www.ekn.kr/web/view.php?key=20261218026205014
+6. **싼타페** (언론사 18곳)
+   - 현대차, 차세대 하이브리드 품은 '더 뉴 싼타페' 계약 개시...3856만원부... https://www.joongangenews.com/news/articleView.html?idxno=572012
+   - 현대차, '더 뉴 싼타페' 계약 개시…글레오 AI·차세대 하이브리드 탑재... https://www.newsis.com/view/NISX20261218_0003914349
+   - 현대차 더 뉴 싼타페 계약 시작…안전·편의 사양 기본 적용 https://www.press9.kr/news/articleView.html?idxno=90452
 
 ## 지금 화제인 차
-- **싼타페** 기사 29건 · 출시
+- **싼타페** 기사 44건 · 출시
 - **아이오닉 3** 기사 15건
 - **셀토스** 기사 12건 · 출시
 - **A6** 기사 6건
@@ -54,85 +54,85 @@
    - 배달 오토바이 출입 제한, 이번엔 인권위 판단 달라지나 https://www.sidae.com/article/2026121710455474841
    - ‘아파트 출입 제한’에 라이더 vs 주민 갈등 폭발…배달앱은 뒷짐졌다 https://www.joongang.co.kr/article/25488164
    - 아파트 ‘배달 오토바이 출입 제한’에 갈등 격화···청담르엘 입주자... https://www.khan.co.kr/article/202612161711021
-4. **오토바 금지** (언론사 4곳)
+4. **외국인 불법** (언론사 4곳)
+   - 외국인 불법 배달라이더에 칼 빼든 정부… 불법고용·알선·명의대여 등 https://www.safetynews.co.kr/news/articleView.html?idxno=252196
+   - '외국인 불법 배달라이더' 집중 단속 https://www.thereport.co.kr/news/articleView.html?idxno=94478
+   - 법무부, 외국인 불법 배달라이더 근절 경찰청·국토교통부 등과 집중 단... https://www.lawissue.co.kr/view.php?ud=2026121715202349689a8c8bf58f_12
+5. **오토바 금지** (언론사 4곳)
    - “20분 걸어 배달”…강남 아파트 ‘ 오토바이 금지’ 이어 ‘집회도 말... https://www.hani.co.kr/arti/society/society_general/1292353.html
    - ' 오토바이 금지' 청담동 아파트, 배민·쿠팡에도 공문…"플랫폼사 책임... https://www.news1.kr/society/incident-accident/6389381
    - ‘배달 오토바이 금지’ 청담 아파트, 집회 금지 요청…“입주민 안전 ... https://www.donga.com/news/Society/article/all/20261216/135212612/1
-5. **유품 오토바** (언론사 3곳)
+6. **유품 오토바** (언론사 3곳)
    - '나 혼자 산다' 김민, 父 유품 오토바이 타는 이유…"마지막 반항" https://www.ize.co.kr/news/articleView.html?idxno=83697
    - 김민, 결국 눈물..父 유품 오토바이 못 놓는 먹먹한 속사정 https://www.sportschosun.com/entertainment/2026-12-18/202612180100106650008184
    - 김민, 父 유품 오토바이 계속 타는 이유…“마지막 반항” (나혼산) https://sports.donga.com/ent/article/all/20261218/135223397/1
-6. **외국인 불법** (언론사 3곳)
-   - '외국인 불법 배달라이더' 집중 단속 https://www.thereport.co.kr/news/articleView.html?idxno=94478
-   - 법무부, 외국인 불법 배달라이더 근절 경찰청·국토교통부 등과 집중 단... https://www.lawissue.co.kr/view.php?ud=2026121715202349689a8c8bf58f_12
-   - 법무부, 외국인 불법 배달라이더 집중 단속·점검 실시 https://www.newspim.com/news/view/20261217001058
 
 ## 지금 IT 이슈
 1. **해킹** (언론사 42곳)
-   - 게임사 모비릭스 해킹 …임직원·게임 이용자 개인정보 유출 https://www.dailysecu.com/news/articleView.html?idxno=210334
-   - 번호 대입에서 계정 위조·인증 우회까지…달라진 금융권 해킹 수법 https://www.raonnews.com/news/article.html?no=63744
-   - 4대 은행 모두 해킹 에 뚫렸다…금융위, 5대 금융지주·은행 소집 https://www.newsis.com/view/NISX20261218_0003914265
-2. **보안** (언론사 35곳)
-   - 한국첨단소재, 양자내성 보안 서비스에 지갑 권한 감시 기능 추가 https://www.newsis.com/view/NISX20261218_0003914279
-   - 보안 강화에도 AI에 속수무책...금융위, 5대 금융지주·은행 소집 http://www.hansbiz.co.kr/news/articleView.html?idxno=895796
-   - SK쉴더스 "공급망 보안 ·데이터 관리 유의" https://www.koit.co.kr/news/articleView.html?idxno=210521
-3. **반도체** (언론사 24곳)
+   - 해킹 에 뚫린 ‘4대 은행’...금융위, 5대 금융지주·은행 소집 https://www.cjb.co.kr/home/sub.php?menukey=61&mod=view&P_NO=261218501&PRO_CODE=99
+   - 4대 은행 모두 해킹 피해 … 금융위, 22일 5대 금융지주 소집 https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850043.html
+   - 해킹 막는 양자암호통신 시대…통신장비주 부활의 날갯짓 https://www.pinpointnews.co.kr/news/articleView.html?idxno=515551
+2. **보안** (언론사 32곳)
+   - KISA, 의료·방산 등 8개 산업에 공급망 보안 모델 구축 http://www.newsdream.kr/news/articleView.html?idxno=124701
+   - [인터뷰] 한드림넷 "보안의 끝은 '스위치', 국산 NW 장비 인증으로 국내... https://www.itdaily.kr/news/articleView.html?idxno=243771
+   - [오피니언] AI 시대, 데이터 보안 경계 다시 설계하라 https://www.datanet.co.kr/news/articleView.html?idxno=301398
+3. **싼타페 계약** (언론사 13곳)
+   - 현대차 '더 뉴 싼타페' 계약 시작…3856만 원부터 https://www.seoultimes.news/news/article.html?no=2000103689
+   - 현대차, ‘더 뉴 싼타페’ 계약 개시…3856만원부터 https://www.etoday.co.kr/news/view/2662517
+   - 현대차, 차세대 하이브리드 품은 '더 뉴 싼타페' 계약 개시...3856만원부... https://www.joongangenews.com/news/articleView.html?idxno=572012
+4. **마이크론** (언론사 19곳)
+   - 마이크론 영업익 8.6배…삼성·SK에 날아든 엇갈린 신호 http://www.hansbiz.co.kr/news/articleView.html?idxno=895841
+   - 마이크론, 내년 HBM 물량 완판·가격 인상 예고...메모리 슈퍼사이클 이... https://www.joongangenews.com/news/articleView.html?idxno=572002
    - 마이크론 " 반도체 정점 멀었다...2028년까지 메모리 부족"(종합) https://www.techm.kr/news/articleView.html?idxno=158470
-   - "AI 코딩은 80점짜리 초안일 뿐"…잇다 반도체 , 설계자동화로 칩 개발 시... https://zdnet.co.kr/view/?no=20261217153332
-   - 원화 강세에 외국인 돌아올까… 반도체 ·항공주 희비 갈린다 https://www.pinpointnews.co.kr/news/articleView.html?idxno=515521
-4. **모두** (언론사 23곳)
-   - [뉴스의 맥] '모두의 AI ', 풀어야 할 숙제는? https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890055.html
-   - 4대 은행 모두 해킹 에 뚫렸다…금융위, 5대 금융지주·은행 소집 https://www.newsis.com/view/NISX20261218_0003914265
-   - [2026 결산-과기·IT] AI 가 키운 기회와 위협…'모두의 AI ' 출시 ·금융권... https://www.newsworks.co.kr/news/articleView.html?idxno=906741
-5. **마이크론** (언론사 19곳)
+5. **모두** (언론사 22곳)
+   - 첫걸음 뗀 ‘모두의 AI ’… 초기부터 일부 서비스 혼란 https://h21.hani.co.kr/arti/economy/economy_general/60330.html
+   - 4대 은행 모두 해킹 피해 … 금융위, 22일 5대 금융지주 소집 https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850043.html
+   - 한국피지컬 AI 협회, '모두의 AI ' 출시 환영…국산 AI 산업 현장 적용 추진 https://www.epnc.co.kr/news/articleView.html?idxno=411411
+6. **반도체** (언론사 20곳)
+   - LS일렉트릭, 반도체 변압기 美 특허 확보…AI 데이터센터 공략 https://zdnet.co.kr/view/?no=20261218085302
+   - 中 메모리 반도체 시장 '이상 기류'...삼성전자·SK하이닉스 영향은? http://www.choicenews.co.kr/news/articleView.html?idxno=174137
    - 마이크론 " 반도체 정점 멀었다...2028년까지 메모리 부족"(종합) https://www.techm.kr/news/articleView.html?idxno=158470
-   - AI 비관론 먹구름 걷히나...나스닥 이틀 연속 랠리에 마이크론 매출 366... https://www.livebiz.today/news/articleView.html?idxno=207781
-   - [김대호 인물] 마이크론 HBM 컨콜...메흐로트라 https://www.g-enews.com/view.php?ud=202612180819489878906806b77b_1
-6. **투자** (언론사 17곳)
-   - 국성장은 주주, 삼성은 채권자…리벨리온 투자 셈법 차이 https://dealsite.co.kr/articles/174848
-   - [메자닌 레이더] 200억 돌려받은 키움…아스플로에 남의 돈으로 CB 투자 https://dealsite.co.kr/articles/174806
-   - [천지일보 이슈종합] 언론 4법 논란·대학 교육 AI·삼성전자 투자·대통... https://www.newscj.com/news/articleView.html?idxno=3458577
 
 ## 최근 자동차·오토바이 소식
-- 현대차·기아, 광주 자율주행 실증차 200대 공급…상용화 위한 민관 협력 (epnc.co.kr) https://www.epnc.co.kr/news/articleView.html?idxno=411410
-- 현대차·기아, 광주에 자율주행 차 200대 공급…레벨4 상용화 속도 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5096582
-- 美 의회, 중국 등 적대국 커넥티드카 진입 최소 2042년까지 차단 (seoulfn.com) https://www.seoulfn.com/news/articleView.html?idxno=646162
-- 美 의회, 중국산 자동차 2042년까지 금지법 가결…트럼프 서명만 남아 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890089.html
-- '2042년까지 중국산 車 금지 법안' 美 의회 통과 (inews24.com) http://www.inews24.com/view/2038824
-- '나 혼자 산다' 김민, 父 유품 오토바이 타는 이유…"마지막 반항" (ize.co.kr) https://www.ize.co.kr/news/articleView.html?idxno=83697
-- 현대해상, 해운 ‘사이버 리스크’ 정조준…한국선급·비즐리와 3자 동... (globalepic.co.kr) https://www.globalepic.co.kr/view.php?ud=2026121808161960267cc35ccc5c_29
-- 김민, 결국 눈물..父 유품 오토바이 못 놓는 먹먹한 속사정 (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-18/202612180100106650008184
-- 미 하원, '중국산 차 2042년까지 진입 금지법' 가결 (mt.co.kr) https://www.mt.co.kr/world/2026/12/18/2026121807242590166
-- HL그룹, CES 2027서 미래 모빌리티 기술 공개…로봇·AI로 사업 영역 확... (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=332074
-- 하나금융, 'ESG 더블임팩트 매칭펀드 데모데이' 개최…스타트업 11곳에 ... (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=332124
-- 크래시2 몇부작? 결말 D-2 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612180095
-- 수입차 4위 꿰찬 BYD는 서막이었다…지커·샤오펑 가세하는 ‘中 전기차... (sportsseoul.com) https://www.sportsseoul.com/news/read/1657138?ref=naver
-- 대신증권 "LG이노텍, 반도체 기판 3.4조 투자…목표가 유지" (jasm.co.kr) https://www.jasm.co.kr/news/view/328540/?sc=Naver
-- [오늘의 신문] 한미정상회담 19일·201조원 미래대응기금 출범·삼성 미... (kor.theasian.asia) http://kor.theasian.asia/archives/426148
-- 부산시, 서부산스마트밸리 통합관제센터 개소…재난 관리 시스템 혁신 (newspim.com) https://www.newspim.com/news/view/20261218000084
-- CCTV 83곳에 로봇까지…부산 서부산스마트밸리 달라진다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=515518
-- 김민, 父 유품 오토바이 계속 타는 이유…“마지막 반항” (나혼산) (sports.donga.com) https://sports.donga.com/ent/article/all/20261218/135223397/1
-- 부산시, 90억 투입 ‘서부산스마트밸리 통합관제센터’ 개소…AI·로봇으... (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065567834236724
-- 서부산 스마트밸리 통합관제센터 구축…스마트 안전 산단 전환 (yna.co.kr) https://www.yna.co.kr/view/AKR20261218022200051?input=1195m
+- 현대차, 차세대 하이브리드 품은 '더 뉴 싼타페' 계약 개시...3856만원부... (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=572012
+- 'GPU 담보' 국내 금융사도 열었다…산은, 국내 첫 파이낸싱 성사 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761407
+- 금시세·금값 18일 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612180154
+- 교통안전공단, 사용후 배터리 안전관리 기반 마련 (ikld.kr) http://www.ikld.kr/news/articleView.html?idxno=346127
+- 현대차, '더 뉴 싼타페' 계약 개시…글레오 AI·차세대 하이브리드 탑재... (newsis.com) https://www.newsis.com/view/NISX20261218_0003914349
+- 현대차 더 뉴 싼타페 계약 시작…안전·편의 사양 기본 적용 (press9.kr) https://www.press9.kr/news/articleView.html?idxno=90452
+- 현대 차 신형 싼타페 계약 시작…하이브리드 가격과 달라진 기능은? (kizmom.com) https://www.kizmom.com/news/articleView.html?idxno=114721
+- 중국차 금지 법안, 트럼프 서명만 남았다 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261218010007593
+- 현대차, GT 레이싱 진출…전용 경주차 '프로젝트 N GT' 개발 (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=121671
+- "앞으로 1~2년이 골든타임"···국토부, 자율주행 AI 로드맵 발표 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2505906
+- 2042년까지 막히나...미국서 중국차 배제? [자막뉴스] (ytn.co.kr) https://www.ytn.co.kr/_ln/0134_202612180905497906
+- '환골탈태' 신형 싼타페 계약 개시…3856만원부터 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/18/2026121808491220632
+- '크래시2' 이민기→곽선영, 종영 앞두고 아쉬운 작별 인사 (newsinside.kr) https://www.newsinside.kr/news/articleView.html?idxno=5074190
+- 현대차·기아, 광주 자율주행 실증사업에 차량 200대 공급 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4125696
+- 러트닉, 엔비디아 청문회서 '남 탓'...여당도 질타 [뉴스UP] (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612180904014440
+- TS, 전남광주통합특별시·나주시와 사용후 배터리 안전관리 협력 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4125697
+- TS·전남광주·나주, 사용후 배터리 안전관리센터 만든다 (fnnews.com) https://www.fnnews.com/news/202612180856531108
+- BMW 코리아, ‘ BMW BEV 멤버십’에 신형 iX3 투입 (autotimes.co.kr) http://autotimes.co.kr/detail.php?number=690436&thread=27
+- [부산ㆍ경남 대학 브리핑 모음(12월18일)] 동서대 컴퓨터공학부, 서울국... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612171400451640802
+- 현대차 ‘더 뉴 싼타페’ 계약 시작…가솔린 3856만원·하이브리드 4314... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10973513?ref=naver
 
 ## 최근 IT 소식
-- [새 행장 탐구 ③ 강성묵 하나은행장] 하나증권 흑자 전환 이끈 위기관... (globalepic.co.kr) https://www.globalepic.co.kr/view.php?ud=2026121808293015087cc35ccc5c_29
-- 금감원 내년 예산 5천억원 돌파…금융회사 감독분담금도 늘어나나 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450237
-- 마이크론 " 반도체 정점 멀었다...2028년까지 메모리 부족"(종합) (techm.kr) https://www.techm.kr/news/articleView.html?idxno=158470
-- 게임사 모비릭스 해킹 …임직원·게임 이용자 개인정보 유출 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210334
-- 한국첨단소재, 양자내성 보안 서비스에 지갑 권한 감시 기능 추가 (newsis.com) https://www.newsis.com/view/NISX20261218_0003914279
-- 방사청, 방산혁신기업 100개사 선정 완료…내년부터 확대 추진 (yna.co.kr) https://www.yna.co.kr/view/AKR20261218027800504?input=1195m
-- "AI 코딩은 80점짜리 초안일 뿐"…잇다 반도체 , 설계자동화로 칩 개발 시... (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261217153332
-- 게임인재원, AI 중심 교육 전면 개편…100명 모집 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121808321475975
-- [뉴스의 맥] '모두의 AI ', 풀어야 할 숙제는? (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890055.html
-- AI 비관론 먹구름 걷히나...나스닥 이틀 연속 랠리에 마이크론 매출 366... (livebiz.today) https://www.livebiz.today/news/articleView.html?idxno=207781
-- [Industry Focus] 수주 잔고만 41조원…한국 수출의 새 판 짜는 전력기기 (businesskorea.co.kr) https://www.businesskorea.co.kr/news/articleView.html?idxno=284080
-- 모바일청구, 보험금 청구 단계별 안내 및 전문가 상담 지원 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=20261217150941337037600e7ec7_7
-- 삼성전자, 갤럭시 워치 수면무호흡 감지율 94%…엔비디아와 클라우드 게... (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=144661
-- 中 ‘국민 메신저’ 위챗도 감청 표적…이스라엘산 스파이웨어 발견 (dailian.co.kr) https://www.dailian.co.kr/news/view/1728896/?sc=Naver
-- [김대호 인물] 마이크론 HBM 컨콜...메흐로트라 (g-enews.com) https://www.g-enews.com/view.php?ud=202612180819489878906806b77b_1
-- 보안 강화에도 AI에 속수무책...금융위, 5대 금융지주·은행 소집 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=895796
-- AI 낙관론 되살아나며 美 기술주 급등…엔비디아 12% 폭등 (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111232
-- [정해균의 Zoom-人] 연구실에서 CEO로…재계 '제2의 곽노정'을 찾다 (newsinside.kr) https://www.newsinside.kr/news/articleView.html?idxno=5074063
-- [기업 소식] LG유플러스, 이동형 TV 출시 …대우건설, 기장 연구용 원자로... (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=106000
-- KT, AI 위험 관리 체계 고도화…에이전틱·피지컬 AI 까지 평가 확대 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=332056
+- KT, 국가유공자 어르신 대상 보이스피싱 예방· AI 활용 실습 교육 (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=448866
+- KB증권, '스마트앱어워드 2026' 아이어워즈 특별대상 수상 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=732501
+- KT, 국가유공자 어르신에 보이스피싱 예방· AI 활용 교육 (eroun.net) https://www.eroun.net/news/articleView.html?idxno=99519
+- 의왕시, 12월 정기분 자동차세 부과…31일까지 납부 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2032613
+- 브라이튼, 신규 캐리어 브랜드 '루나로버' 출시 …코스트코 캐리어 매장... (thebilliards.kr) https://www.thebilliards.kr/news/articleView.html?idxno=32816
+- KT, 국가유공자 어르신과 보이스피싱 예방· AI 활용 실습 진행 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1436804
+- 현대차 '더 뉴 싼타페' 계약 시작…3856만 원부터 (seoultimes.news) https://www.seoultimes.news/news/article.html?no=2000103689
+- 현대차, ‘더 뉴 싼타페’ 계약 개시…3856만원부터 (etoday.co.kr) https://www.etoday.co.kr/news/view/2662517
+- 현대차, 차세대 하이브리드 품은 '더 뉴 싼타페' 계약 개시...3856만원부... (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=572012
+- KISA, 의료·방산 등 8개 산업에 공급망 보안 모델 구축 (newsdream.kr) http://www.newsdream.kr/news/articleView.html?idxno=124701
+- 최윤범 고려아연 회장의 '핵심광물 승부수'…증권가도 희소금속·美 제... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121809065998164
+- "3시, 아니 4시로 하자"…말실수도 알아듣는 클로드 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261218083402
+- 콘진원 게임인재원, AI ·글로벌 출시 중심 교육 개편 및 신입 교육생 모... (khgames.co.kr) https://www.khgames.co.kr/news/articleView.html?idxno=311522
+- 현대차 신형 싼타페 계약 시작…하이브리드 가격과 달라진 기능 은? (kizmom.com) https://www.kizmom.com/news/articleView.html?idxno=114721
+- 현대차 더 뉴 싼타페 계약 시작…안전·편의 사양 기본 적용 (press9.kr) https://www.press9.kr/news/articleView.html?idxno=90452
+- 북한, 2026년 디지털자산 80억 달러 탈취…역대 최대 규모 경신 (datanet.co.kr) https://www.datanet.co.kr/news/articleView.html?idxno=301408
+- KT, 국가유공자 어르신 대상 보이스피싱 예방· AI 교육 (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121809040763720
+- 현대차, 싼타페 계약 개시…가솔린 3856만원, 하이브리드 4314만원 (news1.kr) https://www.news1.kr/industry/auto-industry/6391113
+- CJ제일제당, 마곡서 ‘햇반 30번째 생일파티’ 연다…체험형 부스 운영 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612180030
+- 보이스피싱 피하고 AI 로 복지정보 찾고…KT, 어르신 디지털 교육 (newsquest.co.kr) https://www.newsquest.co.kr/news/articleView.html?idxno=307390

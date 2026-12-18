@@ -1,6 +1,7 @@
 {
- "updated": "2026-12-18T08:33:40.112005+09:00",
+ "updated": "2026-12-18T09:08:32.931550+09:00",
  "ended": [
+  "생생정보",
   "식객 허영만"
  ],
  "articles": [
@@ -47,13 +48,6 @@
    "by": "joynews24.com"
   },
   {
-   "title": "'편스토랑' 전인화, 애정 가득 고수가지찜무침X폭탄달걀찜 요리",
-   "link": "https://www.slist.kr/news/articleView.html?idxno=790652",
-   "t": "2026-12-17T21:10:00+09:00",
-   "show": "편스토랑",
-   "by": "slist.kr"
-  },
-  {
    "title": "류수영, 평생 레시피 2 출간…집밥 비법 85가지",
    "link": "https://www.bntnews.co.kr/article/view/bnt202612170073",
    "t": "2026-12-17T08:14:00+09:00",
@@ -80,28 +74,25 @@
    "t": "2026-12-16T09:52:00+09:00",
    "show": "편스토랑",
    "by": "topstarnews.net"
+  },
+  {
+   "title": "' 생생정보 ' 화성 가볼 만한 곳, 딸기농장·낙지칼국수·전곡항 요트",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=571318",
+   "t": "2026-12-15T17:10:00+09:00",
+   "show": "생생정보",
+   "by": "joongangenews.com"
   }
  ],
  "dishes": [
   {
-   "name": "고수가지찜무침",
+   "name": "낙지칼국수",
    "count": 1,
    "shows": [
-    "편스토랑"
+    "생생정보"
    ],
-   "link": "https://www.slist.kr/news/articleView.html?idxno=790652",
-   "title": "'편스토랑' 전인화, 애정 가득 고수가지찜무침X폭탄달걀찜 요리",
-   "t": "2026-12-17T21:10:00+09:00"
-  },
-  {
-   "name": "폭탄달걀찜",
-   "count": 1,
-   "shows": [
-    "편스토랑"
-   ],
-   "link": "https://www.slist.kr/news/articleView.html?idxno=790652",
-   "title": "'편스토랑' 전인화, 애정 가득 고수가지찜무침X폭탄달걀찜 요리",
-   "t": "2026-12-17T21:10:00+09:00"
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=571318",
+   "title": "' 생생정보 ' 화성 가볼 만한 곳, 딸기농장·낙지칼국수·전곡항 요트",
+   "t": "2026-12-15T17:10:00+09:00"
   },
   {
    "name": "아귀찜",

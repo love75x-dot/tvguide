@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:33:40.112005+09:00",
+ "updated": "2026-12-18T09:08:32.931550+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -379,11 +379,17 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 12,
+   "count": 13,
    "angles": [
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "염증 관련 단백질 조각, 아밀로이드 베타 독성 키워…녹차 성분이 일부...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632420",
+     "t": "2026-12-18T08:38:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "연골세포의 단백질 분해 기능 되살리자 생쥐 골관절염 진행 완화",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632170",
@@ -407,12 +413,47 @@
      "link": "http://www.ttlnews.com/news/articleView.html?idxno=3173260",
      "t": "2026-12-17T12:02:00+09:00",
      "by": "ttlnews.com"
+    }
+   ]
+  },
+  {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 13,
+   "angles": [
+    "효능",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "삼성전자 \"갤럭시 워치, 중등도 이상 수면 무호흡 환자 94% 감지\"",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515528",
+     "t": "2026-12-18T09:04:00+09:00",
+     "by": "pinpointnews.co.kr"
     },
     {
-     "title": "단백질 과다 섭취, 오히려 노화 촉진할까",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612170174",
-     "t": "2026-12-17T10:18:00+09:00",
-     "by": "bntnews.co.kr"
+     "title": "갤럭시 워치, 중등도 이상 수면 무호흡증 94% 감지…삼성전자, 스탠퍼드...",
+     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43295",
+     "t": "2026-12-18T08:38:00+09:00",
+     "by": "aitimes.kr"
+    },
+    {
+     "title": "삼성전자 갤럭시 워치, 수면 무호흡 감지 기능 유효성 확인…미국서 임...",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448857",
+     "t": "2026-12-18T08:36:00+09:00",
+     "by": "econonews.co.kr"
+    },
+    {
+     "title": "갤럭시 워치 수면 무호흡 감지 정확도 높아..병원 검사와 94% 일치",
+     "link": "https://kpenews.com/View.aspx?No=4364540",
+     "t": "2026-12-18T08:32:00+09:00",
+     "by": "kpenews.com"
+    },
+    {
+     "title": "자다가 숨 멎는 ‘수면 무호흡증’… 갤럭시 워치, 환자 94% 잡아냈다",
+     "link": "https://www.mk.co.kr/article/12237437",
+     "t": "2026-12-18T08:28:00+09:00",
+     "by": "mk.co.kr"
     }
    ]
   },
@@ -453,47 +494,6 @@
      "link": "http://www.queen.co.kr/news/articleView.html?idxno=468057",
      "t": "2026-12-16T13:26:00+09:00",
      "by": "queen.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 10,
-   "angles": [
-    "효능",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "갤럭시 워치 수면 무호흡 감지 정확도 높아..병원 검사와 94% 일치",
-     "link": "https://kpenews.com/View.aspx?No=4364540",
-     "t": "2026-12-18T08:32:00+09:00",
-     "by": "kpenews.com"
-    },
-    {
-     "title": "자다가 숨 멎는 ‘수면 무호흡증’… 갤럭시 워치, 환자 94% 잡아냈다",
-     "link": "https://www.mk.co.kr/article/12237437",
-     "t": "2026-12-18T08:28:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "갤럭시 워치 수면 무호흡 감지, 병원 검사와 94% 일치",
-     "link": "https://www.ajunews.com/view/20261218080942876",
-     "t": "2026-12-18T08:12:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "삼성 갤럭시 워치, 수면 무호흡증 포착에 효과…임상 연구 서 확인",
-     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12291",
-     "t": "2026-12-18T05:48:00+09:00",
-     "by": "newsverse.kr"
-    },
-    {
-     "title": "2027년 직장인 자기계발 예산 연 345만 원…'AI·수영·수면 관리' 뜬다",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=732425",
-     "t": "2026-12-17T17:22:00+09:00",
-     "by": "cstimes.com"
     }
    ]
   },
@@ -581,6 +581,46 @@
    ]
   },
   {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "염증 관련 단백질 조각, 아밀로이드 베타 독성 키워…녹차 성분이 일부...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632420",
+     "t": "2026-12-18T08:38:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "서원대 제약공학과.코스로닉, 노화성 염증 제어 천연물 공동연구 SCI급 ...",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118487",
+     "t": "2026-12-17T18:06:00+09:00",
+     "by": "ccdn.co.kr"
+    },
+    {
+     "title": "서원대, 노화 염증 잡는 천연물 연구 국제학술지 게재",
+     "link": "http://www.inews24.com/view/2038473",
+     "t": "2026-12-17T14:13:00+09:00",
+     "by": "inews24.com"
+    },
+    {
+     "title": "서원대, 노화 염증 조절 천연물 연구 논문 게재…NLRP3 표적 분석",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784884",
+     "t": "2026-12-17T11:02:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "부모가 겪은 트라우마, 자녀의 염증 수치까지 높일 수 있다",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632087",
+     "t": "2026-12-17T08:52:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "콜레스테롤",
    "kind": "질환·증상",
    "count": 8,
@@ -663,42 +703,40 @@
    ]
   },
   {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "부작용"
-   ],
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 5,
+   "angles": [],
    "items": [
     {
-     "title": "서원대 제약공학과.코스로닉, 노화성 염증 제어 천연물 공동연구 SCI급 ...",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118487",
-     "t": "2026-12-17T18:06:00+09:00",
-     "by": "ccdn.co.kr"
-    },
-    {
-     "title": "서원대, 노화 염증 잡는 천연물 연구 국제학술지 게재",
-     "link": "http://www.inews24.com/view/2038473",
-     "t": "2026-12-17T14:13:00+09:00",
-     "by": "inews24.com"
-    },
-    {
-     "title": "서원대, 노화 염증 조절 천연물 연구 논문 게재…NLRP3 표적 분석",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784884",
-     "t": "2026-12-17T11:02:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "부모가 겪은 트라우마, 자녀의 염증 수치까지 높일 수 있다",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632087",
-     "t": "2026-12-17T08:52:00+09:00",
+     "title": "나이 들어도 뇌 건강 지키려면…걷기만큼 중요한 '근력운동'",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632419",
+     "t": "2026-12-18T08:38:00+09:00",
      "by": "mdtoday.co.kr"
     },
     {
-     "title": "만성 염증은 왜 심장병을 질투할까?",
-     "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63778",
-     "t": "2026-12-16T14:02:00+09:00",
-     "by": "the-pr.co.kr"
+     "title": "[2026년 지역사회건강조사 결과] 걷기 늘고 음주 줄었지만 비만 증가",
+     "link": "https://www.naeil.com/news/read/612811?ref=naver",
+     "t": "2026-12-18T08:20:00+09:00",
+     "by": "naeil.com"
+    },
+    {
+     "title": "대구·경북, 만성질환·응급증상 인지 '최상위'…일상 걷기·안전습관은...",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=734379",
+     "t": "2026-12-17T17:50:00+09:00",
+     "by": "hidomin.com"
+    },
+    {
+     "title": "무릎 퇴행성관절염, 주사 치료에도 평지 걷기 힘들다면 선택지는?",
+     "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88824",
+     "t": "2026-12-17T14:02:00+09:00",
+     "by": "ikoreanspirit.com"
+    },
+    {
+     "title": "아침 걷기 vs 저녁 걷기, 혈당 관리엔 언제가 더 나을까?",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=581986&class=27&grp=",
+     "t": "2026-12-16T20:32:00+09:00",
+     "by": "joseilbo.com"
     }
    ]
   },
@@ -859,38 +897,6 @@
      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216456",
      "t": "2026-12-15T16:42:00+09:00",
      "by": "thefirstmedia.net"
-    }
-   ]
-  },
-  {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "[2026년 지역사회건강조사 결과] 걷기 늘고 음주 줄었지만 비만 증가",
-     "link": "https://www.naeil.com/news/read/612811?ref=naver",
-     "t": "2026-12-18T08:20:00+09:00",
-     "by": "naeil.com"
-    },
-    {
-     "title": "대구·경북, 만성질환·응급증상 인지 '최상위'…일상 걷기·안전습관은...",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=734379",
-     "t": "2026-12-17T17:50:00+09:00",
-     "by": "hidomin.com"
-    },
-    {
-     "title": "무릎 퇴행성관절염, 주사 치료에도 평지 걷기 힘들다면 선택지는?",
-     "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88824",
-     "t": "2026-12-17T14:02:00+09:00",
-     "by": "ikoreanspirit.com"
-    },
-    {
-     "title": "아침 걷기 vs 저녁 걷기, 혈당 관리엔 언제가 더 나을까?",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=581986&class=27&grp=",
-     "t": "2026-12-16T20:32:00+09:00",
-     "by": "joseilbo.com"
     }
    ]
   },

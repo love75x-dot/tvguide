@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-19 12:08 (한국 시간)
+갱신: 2026-12-19 13:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **현대차그룹 새만금** (언론사 55곳)
    - 현대차그룹, 새만금 AIDC 10조 확대…피지컬 AI 판 키운다 https://www.ntoday.co.kr/news/articleView.html?idxno=131822
@@ -17,10 +17,10 @@
    - 현대차, 새만금에 13조 피지컬 AI 밸리 구축…로봇· 자율주행 속도 https://www.sedaily.com/article/20128724?ref=naver
    - 현대차 '새만금 투자' 약속에서 실행으로 http://www.breaknews.com/1261864
    - 현대차 새만금 투자 10개월 만에 ‘시동’…“투자 규모 확대” https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742950&ref=A
-5. **로봇** (언론사 18곳)
+5. **로봇** (언론사 19곳)
+   - HL그룹, CES 2027서 모빌리티·로봇·AI 기술 공개 https://www.gukjenews.com/news/articleView.html?idxno=3787074
    - 현대차, 새만금에 13조 피지컬 AI 밸리 구축…로봇· 자율주행 속도 https://www.sedaily.com/article/20128724?ref=naver
    - 자동차 부품사의 변신은 무죄…CES서 로봇으로 새 먹거리 찾는다 [여車... https://biz.heraldcorp.com/article/10974259?ref=naver
-   - 차에서 내린 짐, 로봇에 맡긴다…호반써밋 양재 누비는 로봇[출동!인턴... https://www.newsis.com/view/NISX20261214_0003907686
 6. **싼타페 계약** (언론사 9곳)
    - 현대차 신형 싼타페 계약 개시…중국산 GM 뷰익과 4300만원대 경쟁 https://www.g-enews.com/view.php?ud=2026121909144262722bd56fbc3c_1
    - '플레오스' 품은 싼타페 계약 시작…3856만원부터 https://www.m-i.kr/news/articleView.html?idxno=2033063
@@ -57,31 +57,33 @@
 
 ## 지금 IT 이슈
 1. **해킹** (언론사 44곳)
-   - '토종 영어시험' 텝스, 홈페이지 해킹 에 개인정보 유출 https://www.hidomin.com/news/articleView.html?idxno=734492
-   - 텝스(TEPS) 해킹 에 개인정보 유출 …87시간 만에 사고 인지 https://www.ppss.kr/news/articleView.html?idxno=327566
-   - 잇단 해킹 · 개인정보 유출 에 정부 종합대책…CEO 책임 강화·해킹 처벌 ... https://www.ppss.kr/news/articleView.html?idxno=327564
-2. **개인정보 유출** (언론사 22곳)
-   - '토종 영어시험' 텝스, 홈페이지 해킹 에 개인정보 유출 https://www.hidomin.com/news/articleView.html?idxno=734492
-   - 텝스(TEPS) 해킹 에 개인정보 유출 …87시간 만에 사고 인지 https://www.ppss.kr/news/articleView.html?idxno=327566
-   - 잇단 해킹 · 개인정보 유출 에 정부 종합대책…CEO 책임 강화·해킹 처벌 ... https://www.ppss.kr/news/articleView.html?idxno=327564
+   - 농협몰 해킹 으로 고객 개인정보 유출 …카드번호·CVC·계좌번호까지 https://www.dailysecu.com/news/articleView.html?idxno=210360
+   - 텝스 홈페이지 해킹 , 생년월일·전화번호 등 유출 …임시 폐쇄 https://www.hankyung.com/article/2026121902007
+   - 영어시험 텝스 홈페이지 해킹 …회원 생년월일·전화번호 등 유출 https://www.news1.kr/society/incident-accident/6392354
+2. **유출** (언론사 41곳)
+   - 농협몰 해킹 으로 고객 개인정보 유출 …카드번호·CVC·계좌번호까지 https://www.dailysecu.com/news/articleView.html?idxno=210360
+   - 한국수자원공사, 고객·임직원 정보 유출...전산시스템 3곳 뚫려 https://www.digitaltoday.co.kr/news/articleView.html?idxno=723978
+   - 텝스 홈페이지 해킹 , 생년월일·전화번호 등 유출 …임시 폐쇄 https://www.hankyung.com/article/2026121902007
 3. **노동당 전원회** (언론사 11곳)
    - 北, 노동당 전원회의 18일 소집…핵 강화 입장 나오나 https://www.chosun.com/politics/diplomacy-defense/2026/12/19/HVISZJ362NDW5L63TUVQUMQCNM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 북, 어제 노동당 전원회의 확대회의 시작 https://www.joongang.co.kr/article/25489031
    - 北, 노동당 전원회의 확대회의 어제 소집…새해 국정방향 토의(종합) https://www.yna.co.kr/view/AKR20261219011551504?input=1195m
 4. **모두** (언론사 20곳)
    - [속보] 민주 “‘모두의 AI ’, 진보와 보수 가르는 도구 아냐… 국민 눈... https://www.segye.com/newsView/20261219504029?OutUrl=naver
+   - 민주 “‘모두의 AI ’, 진보와 보수 가르는 도구 아냐… 국민 눈으로 봐... https://www.segye.com/newsView/20261219504029?OutUrl=naver
    - 與 "野 '모두의 AI '에 정치적 딱지…정쟁 대상 아닌 공공 자산" https://www.newsis.com/view/NISX20261219_0003915918
-   - 오답 논란 속 하루 203만명 찾은 '모두의 AI'…무엇으로 평가해야 하나 https://www.edaily.co.kr/News/Read?newsId=01823686645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-5. **우리금융** (언론사 16곳)
-   - 우리금융·우리은행, 조직개편 단행…포용금융·영업 경쟁력 강화 https://news.bbsi.co.kr/news/articleView.html?idxno=4125894
-   - 우리금융, 조직개편 단행…성장·포용금융· 정보 보호에 집중 http://www.econonews.co.kr/news/articleView.html?idxno=448924
-   - 우리금융, 정보 보호도 내부통제로…한국씨티은행 출신 보안 전문가 영입 https://sateconomy.co.kr/news/view/1065622128314358
-6. **데이브 다이버** (언론사 10곳)
-   - [A 게임 가 소식] 민트로켓, '데이브 더 다이버' 공식 모드 지원 및 신작 ... https://www.asiaa.co.kr/news/articleView.html?idxno=276880
-   - 민트로켓, ‘데브 다이브’ 영상 공개…‘데이브 더 다이버’ 공식 ‘모... https://www.sportsseoul.com/news/read/1657607?ref=naver
-   - 민트로켓, 데이브 더 다이버 공식 모드 지원 추진 https://www.lawissue.co.kr/view.php?ud=2026121817385578029817d053b9_12
+5. **보안** (언론사 18곳)
+   - 한국인터넷진흥원(KISA), 8개 산업 현장 소프트웨어 공급망 보안 모델 구... https://www.cstimes.com/news/articleView.html?idxno=732612
+   - 개인정보 유출돼야 보상하던 보험… 보안 진단까지 확대 추진 https://sateconomy.co.kr/news/view/1065576624502838
+   - 해킹 범 징역 최대 20년…정부, 보안 AI 도입· 해킹 처벌 강화 https://www.sedaily.com/article/20128725?ref=naver
+6. **제미나 헬륨** (언론사 9곳)
+   - 구글, 저가형 고효율 모델 '제미나이 헬륨' 출시 …코딩·대량 업무용 http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5237215
+   - 구글, 경량 AI ‘제미나이 헬륨’ 출시 …가격 경쟁 본격화 https://www.kbmaeil.com/article/20261219500010
+   - 제미나이 헬륨, 가격은 하이드로젠 그대로인데 출력 토큰 40% 덜 쓰고 최... https://www.wikitree.co.kr/articles/1184575
 
 ## 최근 자동차·오토바이 소식
+- HL그룹, CES 2027서 모빌리티·로봇·AI 기술 공개 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3787074
+- 뉴포트비치, 크리스마스 주간 8피트 넘는 만조에 모래주머니 배부·주차... (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513151
 - 게임 제국을 일군 창업자가 남긴 것[韓 IT열전]⑥ (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02004086645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 빵부터 테마파크까지…높아진 눈높이에 차별화 관건[유통가 IP 전쟁②] (newsis.com) https://www.newsis.com/view/NISX20261219_0003915766
 - 현대차그룹, 새만금 AIDC 10조 확대…피지컬 AI 판 키운다 (ntoday.co.kr) https://www.ntoday.co.kr/news/articleView.html?idxno=131822
@@ -100,27 +102,25 @@
 - 현대차그룹, 새만금 데이터센터·태양광 협약…AI 데이터센터 총사업비... (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=106030
 - 현금 쌓은 삼성, 증자한 인텔…1143조 원 美 반도체 공장, 누구 돈인가 (g-enews.com) https://www.g-enews.com/view.php?ud=202612190945292051fbbec65dfb_1
 - 현대차, 새만금에 13조 피지컬 AI 밸리 구축…로봇· 자율주행 속도 (sedaily.com) https://www.sedaily.com/article/20128724?ref=naver
-- 정상회담 직전 대미 투자 성과 홍보한 백악관...통상 압박은 여전 [자막... (ytn.co.kr) https://www.ytn.co.kr/_ln/0134_202612191014497199
-- K뷰티 M&A 규모 지난해 3.6조원 역대 최대 (sedaily.com) https://www.sedaily.com/article/20128719?ref=naver
 
 ## 최근 IT 소식
+- 농협몰 해킹 으로 고객 개인정보 유출 …카드번호·CVC·계좌번호까지 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210360
+- 인스타 즐기면 뮤즈, 네이버 단골은 버드…내게 맞는 AI 비서는?[ AI 대리... (newsis.com) https://www.newsis.com/view/NISX20261218_0003915045
+- “최저가 찾아줘”… AI 비서 후발주자 키링·버드, 쇼핑 대행 경쟁 (sedaily.com) https://www.sedaily.com/article/20128636?ref=naver
+- [2026결산/카드] 수수료·고금리 이중고…결제 주도권 사수 총력전 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121410022132288
+- 한국수자원공사, 고객·임직원 정보 유출...전산시스템 3곳 뚫려 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=723978
+- 다비오 상장 첫날 180% 급등…양자보안·바이오주 강세 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797651824695821276
+- [패션·잡화 트렌드] 구찌, 새 브랜드 앰버서더에 배우 이영애 선정 外 (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158548
+- 앰코테크놀로지코리아, 송도 반도체 테스트동 준공…박찬대 시장 "반도... (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=732614
+- LG 계열사 3곳으로 번진 조사…15곳 재가동 뒤 남은 건 침입 경로 규명 (g-enews.com) https://www.g-enews.com/view.php?ud=202612191237099912fbbec65dfb_1
+- SK하이닉스 거래대금 53%↑…삼성전자와 합산 8조원 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797651695695820276
+- [게임 브리프] 스마일게이트 스토브, '크로노 서울' 글로벌 퍼블리싱 계... (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=94096
+- 중세 판타지풍 덱 빌딩 RPG '미리아샌즈' 최초 공개 및 테스터 모집 (thisisgame.com) https://www.thisisgame.com/articles/434489
+- 경기도, 지역건설산업 활성화 총력… 대형건설사 26곳과 업무협약 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2033050
+- 김희준 카카오페이손보 기술부문장, '올해의 CIO상' 금융 부문 수상 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155518
+- [뉴겜 ] 컴투스홀딩스, 신작 MMORPG '아스발드: 잔영' 글로벌 사전예약 ... (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=94095
+- 텝스 홈페이지 해킹 , 생년월일·전화번호 등 유출 …임시 폐쇄 (hankyung.com) https://www.hankyung.com/article/2026121902007
+- NSA 경고에 MS 암호 전환 시계 2년 당겼다 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761548
+- 영어시험 텝스 홈페이지 해킹 …회원 생년월일·전화번호 등 유출 (news1.kr) https://www.news1.kr/society/incident-accident/6392354
+- 한국인터넷진흥원(KISA), 8개 산업 현장 소프트웨어 공급망 보안 모델 구... (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=732612
 - 나경원 “돈으로 표를 사고 알고리즘으로 생각을 바꾸면”… ‘ AI 독재... (jibs.co.kr) https://www.jibs.co.kr/news/articles/articlesDetail/68871?feed=na
-- AI가 암호 깰라…MS, 양자내성암호 전환 2027년으로 앞당겨 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02013926645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- '토종 영어시험' 텝스, 홈페이지 해킹 에 개인정보 유출 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=734492
-- 허버트 사이먼 특집 - (4) 인공물의 과학 (ilemonde.com) https://www.ilemonde.com/news/articleView.html?idxno=31242
-- 무선도 노캔도 없는데…자꾸 손이 가는 '옛날 헤드폰'[잇:써봐] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02007366645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 게임 제국을 일군 창업자가 남긴 것[韓 IT열전]⑥ (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02004086645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 상금 4000만 원 걸린 마지막 승부…‘서든어택’ 최강팀 가린다[오늘의... (sedaily.com) https://www.sedaily.com/article/20128635?ref=naver
-- 에이전틱 AI 시대, 세계 20억명은 인터넷조차 못 쓴다…ITU 사무총장, 디... (aitimes.kr) https://www.aitimes.kr/news/articleView.html?idxno=43319
-- 산타도 등골 휜다…게임기·노트북 덮친 '칩플레이션' (bloter.net) https://www.bloter.net/news/articleView.html?idxno=681851
-- 메모리값 급등에 스마트폰 수요 위축…퀄컴, 글로벌 감원 공식화 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612190020
-- [아듀2026] 삼성·SK·LG의 AI 투자 지도…어디에 돈 썼나 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000003760
-- 신학기 넘어 크리스마스까지…이통3사, 키즈폰 경쟁 앞당겼다 (inews24.com) http://www.inews24.com/view/2039244
-- 앰코테크놀로지코리아, 송도공장 테스트동 준공… FDI 2,661억 원 투입 (mtnews.net) https://www.mtnews.net/news/articleView.html?idxno=26881
-- 이 시각 주요뉴스 (26. 12. 19. 12시) (ktv.go.kr) https://www.ktv.go.kr/content/view?content_id=765873
-- PC 한 대 700만원…아빠 지갑이 운다 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=759979
-- “엄마 보고 싶었어요”…세계 곳곳서 확산하는 ‘추모 AI ’ [이슈+] (ekn.kr) https://www.ekn.kr/web/view.php?key=20261219029485327
-- [속보] 민주 “‘모두의 AI ’, 진보와 보수 가르는 도구 아냐… 국민 눈... (segye.com) https://www.segye.com/newsView/20261219504029?OutUrl=naver
-- 텝스(TEPS) 해킹 에 개인정보 유출 …87시간 만에 사고 인지 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=327566
-- 잇단 해킹 · 개인정보 유출 에 정부 종합대책…CEO 책임 강화·해킹 처벌 ... (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=327564
-- 화웨이, AI칩 출하량 두 배 확대 추진…HBM 부족에 발목 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612190018

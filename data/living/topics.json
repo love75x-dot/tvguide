@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T12:08:39.435805+09:00",
+ "updated": "2026-12-19T13:08:43.057024+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 218,
+   "count": 215,
    "angles": [
     "추천",
     "주의"
@@ -45,13 +45,19 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 97,
+   "count": 96,
    "angles": [
     "절약",
     "주의",
     "추천"
    ],
    "items": [
+    {
+     "title": "하남 미사의용소방대 등, 취약계층 어르신 난방 비 190만원 후원",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2033079",
+     "t": "2026-12-19T12:32:00+09:00",
+     "by": "m-i.kr"
+    },
     {
      "title": "겨울철 보일러 ‘몇 도’로 맞춰야 난방 비 아낄까",
      "link": "https://www.khan.co.kr/article/202612190700001",
@@ -75,12 +81,6 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=425353",
      "t": "2026-12-19T06:38:00+09:00",
      "by": "vegannews.co.kr"
-    },
-    {
-     "title": "롯데하이마트, 난방 가전 넘어 집안 보온시장 공략…겨울 수요 잡는다",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065550533740360",
-     "t": "2026-12-19T03:18:00+09:00",
-     "by": "megaeconomy.co.kr"
     }
    ]
   },
@@ -239,47 +239,6 @@
    ]
   },
   {
-   "name": "할인",
-   "kind": "생활비·절약",
-   "count": 7,
-   "angles": [
-    "절약",
-    "추천"
-   ],
-   "items": [
-    {
-     "title": "롯데하이마트, 난방 가전 할인 공세…집안 온기 잡는다",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318037",
-     "t": "2026-12-18T11:20:00+09:00",
-     "by": "straightnews.co.kr"
-    },
-    {
-     "title": "롯데하이마트, 겨울철 집 안 온기 지킬 난방 아이템 할인",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=162835",
-     "t": "2026-12-18T09:26:00+09:00",
-     "by": "smartbizn.com"
-    },
-    {
-     "title": "롯데하이마트, 히터부터 중문까지 할인…'겨울 난방 템' 총출동",
-     "link": "https://www.news1.kr/industry/distribution/6391037",
-     "t": "2026-12-18T08:26:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "[비즈톡톡] 대용량·균일가·재고 할인… 불황에 몸집 키우는 ‘가성비...",
-     "link": "https://biz.chosun.com/distribution/channel/2026/12/18/NH6RYNWSQVHWRLIXMYMW3EJFVU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-18T06:01:00+09:00",
-     "by": "biz.chosun.com"
-    },
-    {
-     "title": "롯데하이마트, 난방 가전부터 중문·욕실 환풍기까지 겨울맞이 할인",
-     "link": "https://view.asiae.co.kr/article/2026121722072991901",
-     "t": "2026-12-18T06:00:00+09:00",
-     "by": "view.asiae.co.kr"
-    }
-   ]
-  },
-  {
    "name": "생활용품",
    "kind": "주방·생활용품",
    "count": 6,
@@ -314,6 +273,47 @@
      "link": "http://www.e-platform.net/news/articleView.html?idxno=107972",
      "t": "2026-12-16T17:50:00+09:00",
      "by": "e-platform.net"
+    }
+   ]
+  },
+  {
+   "name": "할인",
+   "kind": "생활비·절약",
+   "count": 6,
+   "angles": [
+    "절약",
+    "추천"
+   ],
+   "items": [
+    {
+     "title": "롯데하이마트, 난방 가전 할인 공세…집안 온기 잡는다",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318037",
+     "t": "2026-12-18T11:20:00+09:00",
+     "by": "straightnews.co.kr"
+    },
+    {
+     "title": "롯데하이마트, 겨울철 집 안 온기 지킬 난방 아이템 할인",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=162835",
+     "t": "2026-12-18T09:26:00+09:00",
+     "by": "smartbizn.com"
+    },
+    {
+     "title": "롯데하이마트, 히터부터 중문까지 할인…'겨울 난방 템' 총출동",
+     "link": "https://www.news1.kr/industry/distribution/6391037",
+     "t": "2026-12-18T08:26:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "[비즈톡톡] 대용량·균일가·재고 할인… 불황에 몸집 키우는 ‘가성비...",
+     "link": "https://biz.chosun.com/distribution/channel/2026/12/18/NH6RYNWSQVHWRLIXMYMW3EJFVU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-18T06:01:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "롯데하이마트, 난방 가전부터 중문·욕실 환풍기까지 겨울맞이 할인",
+     "link": "https://view.asiae.co.kr/article/2026121722072991901",
+     "t": "2026-12-18T06:00:00+09:00",
+     "by": "view.asiae.co.kr"
     }
    ]
   },

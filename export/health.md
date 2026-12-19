@@ -1,23 +1,33 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-19 12:08 (한국 시간)
+갱신: 2026-12-19 13:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 40건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은, 효능
+- **혈당** (질환·증상, 기사 39건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은, 효능
 - **수면** (운동·생활, 기사 27건) · 많이 다룬 방향: 효능
 - **독감** (질환·증상, 기사 25건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **우유** (식품·제철, 기사 20건) · 많이 다룬 방향: 먹는 법, 효능
 - **고혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용
 - **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 효능, 에 좋은
-- **당뇨** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **당뇨** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **감기** (질환·증상, 기사 11건) · 많이 다룬 방향: 에 좋은
 - **다이어트** (운동·생활, 기사 11건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **치매** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용, 에 좋은, 효능
 - **단백질** (영양제, 기사 9건) · 많이 다룬 방향: 먹는 법
-- **노로바이러스** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 에 좋은
 - **견과류** (식품·제철, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **콜레스테롤** (질환·증상, 기사 7건) · 많이 다룬 방향: 먹는 법, 부작용
 - **걷기** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
+- **노로바이러스** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- [ 건강 100세를 위하여] 만성 B형간염 완치 가능한가? (ggmedinews.com) http://www.ggmedinews.com/news/articleView.html?idxno=7144
+- 외로움, 심장 건강까지 위협…심혈관 질환 진료 시 확인해야 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632699
+- 비만 위험 예측하는 '희귀 유전자 변이'…고도비만 고위험군 더 정확히... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632701
+- 영양부족인데 비만까지…에콰도르 영유아 '영양불균형 삼중고' (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632695
+- 미 낙태약 규제 완화 후 여성 건강 ‘빨간불’ (cpbc.co.kr) https://news.cpbc.co.kr/article/1177828?division=NAVER
+- 고령층 노리는 겨울 한랭 질환 , 해법은 '스마트 온열' (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81325
+- 겨울철 반복되는 가슴 통증…‘협심증·심근경색’ 경계해야 [e건강~쏙... (etoday.co.kr) https://www.etoday.co.kr/news/view/2662580
+- 질병 개수보다 발병 순서·속도 중요…AI로 미래 건강 위험 예측 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632674
+- 림프부종 환자 83% "여름철 증상 악화"…더위에 습도까지 높으면 고통 커... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632671
+- 고령 환자의 치료 선택, 디지털 기기가 얼마나 돕나…검증된 지표 쓴 연... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632673
 - “치매 막으려면 뭐부터?”⋯30년 연구한 교수가 꼽은 위험 요인 1순위 (kormedi.com) https://kormedi.com/?p=2927687
 - [청년발언대] 2030 '암' 급증 속 비급여 약값에 막힌 치료…'선별급여·... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231304
 - 겨울철 눈 뻑뻑·침침한 증상 방치하면 각막염에 시력 장애까지 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3787070
@@ -38,13 +48,3 @@
 - 겨울철 추위에 혈압 오를 수 있어…고혈압 환자 보온·혈압 확인해야 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01859766645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 인천 검단구, 정신건강복지센터 운영…상담·치료 연계 지원 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=357992
 - ‘겨울 보약’으로 불리는 귤…매일 한두 개씩 먹으면 몸에 생기는 변화 (kormedi.com) https://kormedi.com/?p=2927851
-- '건강정보프로그램' 개선방안 논의…방미통위·방미심위 공동 세미나 개... (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990015.html
-- 임신 중 건강 위협하는 요인들…일상 속 주의사항은? (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81299
-- 평생 맞던 인슐린에서 벗어날까…당뇨병 치료의 또 다른 도전 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424576
-- " 감기 몸살인 줄…" 겨울철 '난방 두통', 뇌혈관 질환 증상과 구별해야 (sportschosun.com) https://www.sportschosun.com/life/2026-12-19/202612190100110400008481
-- CA주 호흡기 질환 유발 엔테로바이러스 확산.. 어린이 감염 주의 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513140
-- “사 먹는 것보다 맛있다” 동지팥죽 끓일 때 ‘쓴 맛’ 없애는 비결 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801586.html
-- "기후·식량· 건강 위기, 푸드테크가 답" 노벨상 수상자, 한국 온 이유는 (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/19/2026121900350442818
-- 감기 뒤끝 8주째? 진짜 범인은 따로 있습니다 (khan.co.kr) https://www.khan.co.kr/article/202612190900035
-- 노로바이러스 막는 손씻기, 소독제보다 비누로[톡톡 30초 건강 학] (khan.co.kr) https://www.khan.co.kr/article/202612190900005
-- 겨울철 무릎 퇴행성관절염, 통증 관리와 조기 치료 중요 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=288935

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T12:08:39.435805+09:00",
+ "updated": "2026-12-19T13:08:43.057024+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 40,
+   "count": 39,
    "angles": [
     "먹는 법",
     "부작용",
@@ -251,7 +251,7 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 13,
+   "count": 12,
    "angles": [
     "부작용",
     "에 좋은",
@@ -454,47 +454,6 @@
    ]
   },
   {
-   "name": "노로바이러스",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "노로바이러스 막는 손씻기, 소독제보다 비누로[톡톡 30초 건강 학]",
-     "link": "https://www.khan.co.kr/article/202612190900005",
-     "t": "2026-12-19T09:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "겨울철 노로바이러스 기승... 구토ㆍ설사 반복된다면 수액치료를 통한 ...",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145734",
-     "t": "2026-12-18T13:08:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "완주군, 겨울철 식중독 주범 ‘노로바이러스’ 예방 총력",
-     "link": "https://sjbnews.com/news/news.php?number=895564",
-     "t": "2026-12-16T18:39:00+09:00",
-     "by": "sjbnews.com"
-    },
-    {
-     "title": "완주군, 겨울철 노로바이러스 감염 주의보…급식소·음식점 위생점검 강...",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=2026121612112531463dfcd109a8_7",
-     "t": "2026-12-16T16:52:00+09:00",
-     "by": "thepowernews.co.kr"
-    },
-    {
-     "title": "[매일건강] 추워도 안심 못 해…노로바이러스 주의보",
-     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071737",
-     "t": "2026-12-16T16:20:00+09:00",
-     "by": "iusm.co.kr"
-    }
-   ]
-  },
-  {
    "name": "견과류",
    "kind": "식품·제철",
    "count": 7,
@@ -615,6 +574,47 @@
      "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88824",
      "t": "2026-12-17T14:02:00+09:00",
      "by": "ikoreanspirit.com"
+    }
+   ]
+  },
+  {
+   "name": "노로바이러스",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "노로바이러스 막는 손씻기, 소독제보다 비누로[톡톡 30초 건강 학]",
+     "link": "https://www.khan.co.kr/article/202612190900005",
+     "t": "2026-12-19T09:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "겨울철 노로바이러스 기승... 구토ㆍ설사 반복된다면 수액치료를 통한 ...",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145734",
+     "t": "2026-12-18T13:08:00+09:00",
+     "by": "medisobizanews.com"
+    },
+    {
+     "title": "완주군, 겨울철 식중독 주범 ‘노로바이러스’ 예방 총력",
+     "link": "https://sjbnews.com/news/news.php?number=895564",
+     "t": "2026-12-16T18:39:00+09:00",
+     "by": "sjbnews.com"
+    },
+    {
+     "title": "완주군, 겨울철 노로바이러스 감염 주의보…급식소·음식점 위생점검 강...",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=2026121612112531463dfcd109a8_7",
+     "t": "2026-12-16T16:52:00+09:00",
+     "by": "thepowernews.co.kr"
+    },
+    {
+     "title": "[매일건강] 추워도 안심 못 해…노로바이러스 주의보",
+     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071737",
+     "t": "2026-12-16T16:20:00+09:00",
+     "by": "iusm.co.kr"
     }
    ]
   },
@@ -813,40 +813,6 @@
    ]
   },
   {
-   "name": "오메가3",
-   "kind": "영양제",
-   "count": 4,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "\"오메가3, 항암 치료에도 도움 된다?\"… 동물 실험서 생존 기간 늘려",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71612",
-     "t": "2026-12-18T18:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "혈관 건강 에 좋은 오메가3, 항암치료에도 도움 될까?⋯동물실험서 생존...",
-     "link": "https://kormedi.com/?p=2926879",
-     "t": "2026-12-17T17:10:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "오메가3 풍부한 식단, 생쥐 폐암·난소암 모델서 면역치료 반응 높여",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632114",
-     "t": "2026-12-17T09:20:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "[기고문] ADHD 영양제 , '오메가3'가 아이의 집중력 개선에 도움이 될까",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145617",
-     "t": "2026-12-16T12:44:00+09:00",
-     "by": "medisobizanews.com"
-    }
-   ]
-  },
-  {
    "name": "유산균",
    "kind": "영양제",
    "count": 4,
@@ -930,6 +896,34 @@
      "title": "대학 교육, 현재 흡연 확률 10.8%p 낮추고 대장암 검진 12.9%p 높여",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632048",
      "t": "2026-12-16T18:04:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "오메가3",
+   "kind": "영양제",
+   "count": 3,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "\"오메가3, 항암 치료에도 도움 된다?\"… 동물 실험서 생존 기간 늘려",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71612",
+     "t": "2026-12-18T18:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "혈관 건강 에 좋은 오메가3, 항암치료에도 도움 될까?⋯동물실험서 생존...",
+     "link": "https://kormedi.com/?p=2926879",
+     "t": "2026-12-17T17:10:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "오메가3 풍부한 식단, 생쥐 폐암·난소암 모델서 면역치료 반응 높여",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632114",
+     "t": "2026-12-17T09:20:00+09:00",
      "by": "mdtoday.co.kr"
     }
    ]

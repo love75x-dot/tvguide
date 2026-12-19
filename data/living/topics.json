@@ -1,15 +1,27 @@
 {
- "updated": "2026-12-19T15:08:30.902362+09:00",
+ "updated": "2026-12-19T16:08:39.569975+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 204,
+   "count": 203,
    "angles": [
     "추천",
     "주의"
    ],
    "items": [
+    {
+     "title": "SK, 31년째 이어온 김장 나눔…누적 141만 포기 이웃에 전달",
+     "link": "https://www.sportsseoul.com/news/read/1657631?ref=naver",
+     "t": "2026-12-19T15:53:00+09:00",
+     "by": "sportsseoul.com"
+    },
+    {
+     "title": "[ESG] SK그룹, 31년째 김장 나눔…에쓰오일, 서울역 구도일 트리 운영",
+     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2422801",
+     "t": "2026-12-19T15:20:00+09:00",
+     "by": "webeconomy.co.kr"
+    },
     {
      "title": "연동장애인지원협의회, 장애인가정에 따뜻한 김장 김치 나눔",
      "link": "https://www.newsjeju.net/news/articleView.html?idxno=430082",
@@ -27,25 +39,13 @@
      "link": "https://www.mediapen.com/news/view/1145847",
      "t": "2026-12-19T11:16:00+09:00",
      "by": "mediapen.com"
-    },
-    {
-     "title": "BNK경남은행, 창원시 취약계층 1500세대에 김장 김치 지원",
-     "link": "https://www.lawissue.co.kr/view.php?ud=2026121817284921879817d053b9_12",
-     "t": "2026-12-19T11:02:00+09:00",
-     "by": "lawissue.co.kr"
-    },
-    {
-     "title": "서울광장 채운 김장 봉사자들…2014년 문화제 기록",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=425444",
-     "t": "2026-12-19T09:22:00+09:00",
-     "by": "vegannews.co.kr"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 84,
+   "count": 83,
    "angles": [
     "절약",
     "주의",
@@ -87,7 +87,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 20,
+   "count": 19,
    "angles": [
     "절약"
    ],
@@ -163,9 +163,47 @@
    ]
   },
   {
+   "name": "동파",
+   "kind": "계절 살림",
+   "count": 7,
+   "angles": [],
+   "items": [
+    {
+     "title": "서울 수도계량기 동파 예보, 최저기온과 지속기간 반영",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=425327",
+     "t": "2026-12-19T05:50:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
+     "title": "\"밤사이 얼어붙을라\"···강원 고성군, 한파 대비 수도관 동파 예방 집...",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505432",
+     "t": "2026-12-17T19:02:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
+    {
+     "title": "괴산군, 겨울철 상수도 관리 강화… 동파 예방 총력",
+     "link": "https://www.inews365.com/news/article.html?no=948520",
+     "t": "2026-12-17T15:10:00+09:00",
+     "by": "inews365.com"
+    },
+    {
+     "title": "고성군, 겨울철 수도계량기 동파 예방 ·누수 신고 당부",
+     "link": "https://www.newstnt.com/news/articleView.html?idxno=734580",
+     "t": "2026-12-17T14:02:00+09:00",
+     "by": "newstnt.com"
+    },
+    {
+     "title": "괴산군, 겨울철 상수도 시설 집중 관리… 동파 예방 총력",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784662",
+     "t": "2026-12-17T13:30:00+09:00",
+     "by": "gukjenews.com"
+    }
+   ]
+  },
+  {
    "name": "인테리어",
    "kind": "인테리어·가구",
-   "count": 8,
+   "count": 7,
    "angles": [],
    "items": [
     {
@@ -201,40 +239,42 @@
    ]
   },
   {
-   "name": "동파",
-   "kind": "계절 살림",
-   "count": 7,
-   "angles": [],
+   "name": "곰팡이",
+   "kind": "청소·세탁",
+   "count": 6,
+   "angles": [
+    "주의"
+   ],
    "items": [
     {
-     "title": "서울 수도계량기 동파 예보, 최저기온과 지속기간 반영",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=425327",
-     "t": "2026-12-19T05:50:00+09:00",
+     "title": "딸기에 핀 ' 곰팡이 ' 조금 잘라서 먹었는데…'이럴 수가' [건강!톡]",
+     "link": "https://www.hankyung.com/article/2026121903297",
+     "t": "2026-12-19T15:53:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "\"멀쩡한 것까지 버려야 하나\"…딸기 한 알에 곰팡이 피었다면",
+     "link": "https://view.asiae.co.kr/article/2026121915131349129",
+     "t": "2026-12-19T15:21:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "“딸기 한 알에 곰팡이 조금 피었을 뿐인데” 도려내고 먹어도 위험한 ...",
+     "link": "https://www.khan.co.kr/article/202612190800011",
+     "t": "2026-12-19T08:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "겨울 찬장 속 밀가루, 곰팡이가 피고 있다",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294239&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "t": "2026-12-17T10:31:00+09:00",
+     "by": "ohmynews.com"
+    },
+    {
+     "title": "카메라 렌즈 거미줄 무늬, 곰팡이 신호일까",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=423599",
+     "t": "2026-12-16T20:30:00+09:00",
      "by": "vegannews.co.kr"
-    },
-    {
-     "title": "\"밤사이 얼어붙을라\"···강원 고성군, 한파 대비 수도관 동파 예방 집...",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505432",
-     "t": "2026-12-17T19:02:00+09:00",
-     "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "괴산군, 겨울철 상수도 관리 강화… 동파 예방 총력",
-     "link": "https://www.inews365.com/news/article.html?no=948520",
-     "t": "2026-12-17T15:10:00+09:00",
-     "by": "inews365.com"
-    },
-    {
-     "title": "고성군, 겨울철 수도계량기 동파 예방 ·누수 신고 당부",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=734580",
-     "t": "2026-12-17T14:02:00+09:00",
-     "by": "newstnt.com"
-    },
-    {
-     "title": "괴산군, 겨울철 상수도 시설 집중 관리… 동파 예방 총력",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784662",
-     "t": "2026-12-17T13:30:00+09:00",
-     "by": "gukjenews.com"
     }
    ]
   },
@@ -352,40 +392,6 @@
    ]
   },
   {
-   "name": "곰팡이",
-   "kind": "청소·세탁",
-   "count": 4,
-   "angles": [
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "“딸기 한 알에 곰팡이 조금 피었을 뿐인데” 도려내고 먹어도 위험한 ...",
-     "link": "https://www.khan.co.kr/article/202612190800011",
-     "t": "2026-12-19T08:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "겨울 찬장 속 밀가루, 곰팡이가 피고 있다",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294239&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "t": "2026-12-17T10:31:00+09:00",
-     "by": "ohmynews.com"
-    },
-    {
-     "title": "카메라 렌즈 거미줄 무늬, 곰팡이 신호일까",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=423599",
-     "t": "2026-12-16T20:30:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "털 곰팡이 독소에 손상되는 호중구…면역세포 보호하자 동물 생존율 개선",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631969",
-     "t": "2026-12-16T16:42:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "보일러",
    "kind": "계절 살림",
    "count": 4,
@@ -414,6 +420,38 @@
      "link": "https://www.joongangenews.com/news/articleView.html?idxno=571818",
      "t": "2026-12-17T17:18:00+09:00",
      "by": "joongangenews.com"
+    }
+   ]
+  },
+  {
+   "name": "트리",
+   "kind": "인테리어·가구",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "[ESG] SK그룹, 31년째 김장 나눔…에쓰오일, 서울역 구도일 트리 운영",
+     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2422801",
+     "t": "2026-12-19T15:20:00+09:00",
+     "by": "webeconomy.co.kr"
+    },
+    {
+     "title": "연말 인테리어 도 합리적으로 ‘작게, 오래’…트리 장식에 지갑 안 연다",
+     "link": "https://www.khan.co.kr/article/202612191000001",
+     "t": "2026-12-19T10:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "최민수♥강주은, 갤러리급 럭셔리 하우스 자랑…초대형 트리 설치→호텔...",
+     "link": "https://www.tenasia.co.kr/article/2026121878794",
+     "t": "2026-12-18T18:00:00+09:00",
+     "by": "tenasia.co.kr"
+    },
+    {
+     "title": "검단소방서, 성탄절 트리 전기화재 예방 당부",
+     "link": "http://fpn119.co.kr/261030",
+     "t": "2026-12-17T13:34:00+09:00",
+     "by": "fpn119.co.kr"
     }
    ]
   },
@@ -466,32 +504,6 @@
      "link": "https://www.imwood.co.kr/news/articleView.html?idxno=42746",
      "t": "2026-12-17T13:16:00+09:00",
      "by": "imwood.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "에너지바우처",
-   "kind": "생활비·절약",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "[기후에너지환경부-내일신문 공동기획] 찾아가는 ‘에너지바우처’…1...",
-     "link": "https://www.naeil.com/news/read/612760?ref=naver",
-     "t": "2026-12-17T13:04:00+09:00",
-     "by": "naeil.com"
-    },
-    {
-     "title": "에너지공단, 에너지바우처 찾아드림 서비스 전국 확대",
-     "link": "http://www.e2news.com/news/articleView.html?idxno=337198",
-     "t": "2026-12-16T18:28:00+09:00",
-     "by": "e2news.com"
-    },
-    {
-     "title": "에너지공단, 에너지바우처 이용 문턱 낮춘다",
-     "link": "http://www.epj.co.kr/news/articleView.html?idxno=40033",
-     "t": "2026-12-16T15:20:00+09:00",
-     "by": "epj.co.kr"
     }
    ]
   },
@@ -553,52 +565,6 @@
    ]
   },
   {
-   "name": "트리",
-   "kind": "인테리어·가구",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "연말 인테리어 도 합리적으로 ‘작게, 오래’…트리 장식에 지갑 안 연다",
-     "link": "https://www.khan.co.kr/article/202612191000001",
-     "t": "2026-12-19T10:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "최민수♥강주은, 갤러리급 럭셔리 하우스 자랑…초대형 트리 설치→호텔...",
-     "link": "https://www.tenasia.co.kr/article/2026121878794",
-     "t": "2026-12-18T18:00:00+09:00",
-     "by": "tenasia.co.kr"
-    },
-    {
-     "title": "검단소방서, 성탄절 트리 전기화재 예방 당부",
-     "link": "http://fpn119.co.kr/261030",
-     "t": "2026-12-17T13:34:00+09:00",
-     "by": "fpn119.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "고물가",
-   "kind": "생활비·절약",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "고물가·한파 녹인 이웃 사랑…남광주농협, 취약계층에 김장 김치 전달",
-     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72892",
-     "t": "2026-12-18T11:26:00+09:00",
-     "by": "youngnong.co.kr"
-    },
-    {
-     "title": "고물가에 달라진 연말 인테리어 …홈·테이블데코페어, 실속형 소비에 주...",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216592",
-     "t": "2026-12-16T15:38:00+09:00",
-     "by": "thefirstmedia.net"
-    }
-   ]
-  },
-  {
    "name": "난방비",
    "kind": "생활비·절약",
    "count": 2,
@@ -639,46 +605,6 @@
    ]
   },
   {
-   "name": "섬유유연제",
-   "kind": "청소·세탁",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "세탁 후 섬유유연제 남으면 투입구 캡부터 청소",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=425121",
-     "t": "2026-12-18T23:08:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "랩신, 코튼향 섬유유연제·탈취제 출시... 빨래 쉰내부터 침구까지",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=790276",
-     "t": "2026-12-16T15:34:00+09:00",
-     "by": "slist.kr"
-    }
-   ]
-  },
-  {
-   "name": "식탁",
-   "kind": "인테리어·가구",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "신세계백화점 강남점, 주방 ·식탁 용품 브랜드 팝업스토어 운영",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125311",
-     "t": "2026-12-16T16:36:00+09:00",
-     "by": "bbsi.co.kr"
-    },
-    {
-     "title": "신세계百, 헤리터·토우메이 팝업... 주방 ·식탁 용품 눈길",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=790274",
-     "t": "2026-12-16T15:30:00+09:00",
-     "by": "slist.kr"
-    }
-   ]
-  },
-  {
    "name": "얼룩",
    "kind": "청소·세탁",
    "count": 2,
@@ -697,6 +623,26 @@
      "link": "https://www.wikitree.co.kr/articles/1183871",
      "t": "2026-12-16T20:40:00+09:00",
      "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "에너지바우처",
+   "kind": "생활비·절약",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "[기후에너지환경부-내일신문 공동기획] 찾아가는 ‘에너지바우처’…1...",
+     "link": "https://www.naeil.com/news/read/612760?ref=naver",
+     "t": "2026-12-17T13:04:00+09:00",
+     "by": "naeil.com"
+    },
+    {
+     "title": "에너지공단, 에너지바우처 찾아드림 서비스 전국 확대",
+     "link": "http://www.e2news.com/news/articleView.html?idxno=337198",
+     "t": "2026-12-16T18:28:00+09:00",
+     "by": "e2news.com"
     }
    ]
   },
@@ -779,6 +725,20 @@
    ]
   },
   {
+   "name": "고물가",
+   "kind": "생활비·절약",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "고물가·한파 녹인 이웃 사랑…남광주농협, 취약계층에 김장 김치 전달",
+     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72892",
+     "t": "2026-12-18T11:26:00+09:00",
+     "by": "youngnong.co.kr"
+    }
+   ]
+  },
+  {
    "name": "다이소",
    "kind": "주방·생활용품",
    "count": 1,
@@ -821,6 +781,34 @@
      "link": "https://www.sportsseoul.com/news/read/1657577?ref=naver",
      "t": "2026-12-18T20:28:00+09:00",
      "by": "sportsseoul.com"
+    }
+   ]
+  },
+  {
+   "name": "버리기",
+   "kind": "정리·수납",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "낡은 행주 버리기 전 '여기에' 써보세요…살림 고수도 놓치기 쉬운 노하...",
+     "link": "https://www.wikitree.co.kr/articles/1183469",
+     "t": "2026-12-19T07:50:00+09:00",
+     "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "벽지",
+   "kind": "인테리어·가구",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "더위 잡는 지붕, 습기 먹는 벽지…알아서 쾌적해지는 '집'",
+     "link": "https://www.dongascience.com/news/view/81430",
+     "t": "2026-12-19T08:01:00+09:00",
+     "by": "dongascience.com"
     }
    ]
   }

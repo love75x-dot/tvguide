@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:08:30.902362+09:00",
+ "updated": "2026-12-19T16:08:39.569975+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -12,6 +12,12 @@
     "효능"
    ],
    "items": [
+    {
+     "title": "“혈당 잡고 장 건강 까지 챙긴다”…겨울철 밥상에 빠지면 아쉬운 ‘이...",
+     "link": "https://kormedi.com/?p=2926611",
+     "t": "2026-12-19T16:02:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "겉절이 vs 묵은지… 혈당 걱정인 사람이 먹어야 할 김치는",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802212.html",
@@ -35,12 +41,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802208.html",
      "t": "2026-12-19T01:01:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "아침 공복에 삶은 달걀부터 먹었더니…혈당, 뇌기능에 어떤 변화가?",
-     "link": "https://kormedi.com/?p=2927434",
-     "t": "2026-12-18T19:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -87,7 +87,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 23,
+   "count": 22,
    "angles": [
     "에 좋은",
     "부작용",
@@ -129,7 +129,7 @@
   {
    "name": "우유",
    "kind": "식품·제철",
-   "count": 18,
+   "count": 17,
    "angles": [
     "먹는 법",
     "효능"
@@ -164,46 +164,6 @@
      "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409816",
      "t": "2026-12-18T13:42:00+09:00",
      "by": "agrinet.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 16,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "겨울철 추위에 혈압 오를 수 있어…고혈압 환자 보온·혈압 확인해야",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01859766645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-19T10:20:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "고혈압과 고지혈증, 우리가 알고 있는 건강 상식은 과연 맞을까? / 삼성...",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98624",
-     "t": "2026-12-19T00:00:00+09:00",
-     "by": "aftertherain.kr"
-    },
-    {
-     "title": "고혈압·당뇨 관리 센터 20곳 신설 추진···경주·포항은 2028년 전환",
-     "link": "https://dgmbc.com/NewsArticle/878992",
-     "t": "2026-12-18T17:10:00+09:00",
-     "by": "dgmbc.com"
-    },
-    {
-     "title": "고혈압이 망막 손상시키는 원인 밝혀졌다…'엔도텔린-2'가 핵심",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632487",
-     "t": "2026-12-18T17:02:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "고혈압·당뇨병 통합관리센터 20곳 추가",
-     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215483",
-     "t": "2026-12-18T16:46:00+09:00",
-     "by": "100ssd.co.kr"
     }
    ]
   },
@@ -245,6 +205,46 @@
      "link": "http://www.joseilbo.com/news/news_read.php?uid=582191&class=27&grp=",
      "t": "2026-12-18T19:31:00+09:00",
      "by": "joseilbo.com"
+    }
+   ]
+  },
+  {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 14,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "겨울철 추위에 혈압 오를 수 있어…고혈압 환자 보온·혈압 확인해야",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01859766645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-19T10:20:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "고혈압과 고지혈증, 우리가 알고 있는 건강 상식은 과연 맞을까? / 삼성...",
+     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98624",
+     "t": "2026-12-19T00:00:00+09:00",
+     "by": "aftertherain.kr"
+    },
+    {
+     "title": "고혈압·당뇨 관리 센터 20곳 신설 추진···경주·포항은 2028년 전환",
+     "link": "https://dgmbc.com/NewsArticle/878992",
+     "t": "2026-12-18T17:10:00+09:00",
+     "by": "dgmbc.com"
+    },
+    {
+     "title": "고혈압이 망막 손상시키는 원인 밝혀졌다…'엔도텔린-2'가 핵심",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632487",
+     "t": "2026-12-18T17:02:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "고혈압·당뇨병 통합관리센터 20곳 추가",
+     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215483",
+     "t": "2026-12-18T16:46:00+09:00",
+     "by": "100ssd.co.kr"
     }
    ]
   },
@@ -291,49 +291,9 @@
    ]
   },
   {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 11,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "\" 감기 몸살인 줄…\" 겨울철 '난방 두통', 뇌혈관 질환 증상과 구별해야",
-     "link": "https://www.sportschosun.com/life/2026-12-19/202612190100110400008481",
-     "t": "2026-12-19T09:27:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "감기 뒤끝 8주째? 진짜 범인은 따로 있습니다",
-     "link": "https://www.khan.co.kr/article/202612190900035",
-     "t": "2026-12-19T09:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "감기 뒤끝이 8주째 계속 된다고요?···진짜 범인은 따로 있습니다",
-     "link": "https://www.khan.co.kr/article/202612190900035",
-     "t": "2026-12-19T09:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "‘감기 막는 어벤져스’ 네 가지 영양소 챙겨라",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801874.html",
-     "t": "2026-12-18T21:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "“12월 내리는 비, 한국인 말살 시작”…유독 안 낫는 감기의 정체는?",
-     "link": "https://weekly.khan.co.kr/article/202612172316011",
-     "t": "2026-12-17T23:16:00+09:00",
-     "by": "weekly.khan.co.kr"
-    }
-   ]
-  },
-  {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 11,
+   "count": 9,
    "angles": [
     "에 좋은",
     "먹는 법"
@@ -453,45 +413,42 @@
    ]
   },
   {
-   "name": "견과류",
-   "kind": "식품·제철",
-   "count": 7,
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 8,
    "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은",
-    "효능"
+    "에 좋은"
    ],
    "items": [
     {
-     "title": "‘견과류’ 당뇨병 위험 낮추는 이유…“꾸준히 먹으면 ‘이것’ 늘어”",
-     "link": "https://www.nongmin.com/article/20261216500136",
-     "t": "2026-12-19T10:36:00+09:00",
-     "by": "nongmin.com"
+     "title": "\" 감기 몸살인 줄…\" 겨울철 '난방 두통', 뇌혈관 질환 증상과 구별해야",
+     "link": "https://www.sportschosun.com/life/2026-12-19/202612190100110400008481",
+     "t": "2026-12-19T09:27:00+09:00",
+     "by": "sportschosun.com"
     },
     {
-     "title": "“장내 미생물 좋아지고 당뇨병 막는 효과 ” 견과류 꾸준히 먹을 이유",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/17/2026121702701.html",
-     "t": "2026-12-18T08:01:00+09:00",
+     "title": "감기 뒤끝 8주째? 진짜 범인은 따로 있습니다",
+     "link": "https://www.khan.co.kr/article/202612190900035",
+     "t": "2026-12-19T09:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "감기 뒤끝이 8주째 계속 된다고요?···진짜 범인은 따로 있습니다",
+     "link": "https://www.khan.co.kr/article/202612190900035",
+     "t": "2026-12-19T09:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "‘감기 막는 어벤져스’ 네 가지 영양소 챙겨라",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801874.html",
+     "t": "2026-12-18T21:01:00+09:00",
      "by": "health.chosun.com"
     },
     {
-     "title": "호두 먹으면 장 속이 바뀐다?…당뇨 위험도 낮추는 견과류",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR202612180012502bT",
-     "t": "2026-12-18T05:01:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "나무 견과류 먹으면 장내 미생물 달라져…당뇨병 위험 감소에도 영향",
-     "link": "https://www.hankyung.com/article/2026121649037",
-     "t": "2026-12-16T22:49:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "호두 등 견과류 꾸준히 먹으면 제2형 당뇨병 위험 낮아져",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632004",
-     "t": "2026-12-16T17:22:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "“12월 내리는 비, 한국인 말살 시작”…유독 안 낫는 감기의 정체는?",
+     "link": "https://weekly.khan.co.kr/article/202612172316011",
+     "t": "2026-12-17T23:16:00+09:00",
+     "by": "weekly.khan.co.kr"
     }
    ]
   },
@@ -573,6 +530,49 @@
      "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88824",
      "t": "2026-12-17T14:02:00+09:00",
      "by": "ikoreanspirit.com"
+    }
+   ]
+  },
+  {
+   "name": "견과류",
+   "kind": "식품·제철",
+   "count": 6,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "‘견과류’ 당뇨병 위험 낮추는 이유…“꾸준히 먹으면 ‘이것’ 늘어”",
+     "link": "https://www.nongmin.com/article/20261216500136",
+     "t": "2026-12-19T10:36:00+09:00",
+     "by": "nongmin.com"
+    },
+    {
+     "title": "“장내 미생물 좋아지고 당뇨병 막는 효과 ” 견과류 꾸준히 먹을 이유",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/17/2026121702701.html",
+     "t": "2026-12-18T08:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "호두 먹으면 장 속이 바뀐다?…당뇨 위험도 낮추는 견과류",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR202612180012502bT",
+     "t": "2026-12-18T05:01:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "나무 견과류 먹으면 장내 미생물 달라져…당뇨병 위험 감소에도 영향",
+     "link": "https://www.hankyung.com/article/2026121649037",
+     "t": "2026-12-16T22:49:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "호두 등 견과류 꾸준히 먹으면 제2형 당뇨병 위험 낮아져",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632004",
+     "t": "2026-12-16T17:22:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -1033,26 +1033,6 @@
    ]
   },
   {
-   "name": "고지혈증",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "고혈압과 고지혈증, 우리가 알고 있는 건강 상식은 과연 맞을까? / 삼성...",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98624",
-     "t": "2026-12-19T00:00:00+09:00",
-     "by": "aftertherain.kr"
-    },
-    {
-     "title": "고혈압, 고지혈증, 당뇨병 등 만성질환, 정기검진과 생활습관 관리 중요",
-     "link": "http://www.cancerline.co.kr/html/27471.html",
-     "t": "2026-12-16T15:52:00+09:00",
-     "by": "cancerline.co.kr"
-    }
-   ]
-  },
-  {
    "name": "두통",
    "kind": "질환·증상",
    "count": 2,
@@ -1069,6 +1049,26 @@
      "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215516",
      "t": "2026-12-18T17:04:00+09:00",
      "by": "100ssd.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "면역력",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "배앓이·피부트러블 잦다면⋯‘이 식품’으로 면역력 높여야",
+     "link": "https://kormedi.com/?p=2926507",
+     "t": "2026-12-18T08:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "면역력 저하 시 번질 수 있는 편평사마귀, 조기 진단 중요 [김철윤 원장...",
+     "link": "https://www.hinews.co.kr/view.php?ud=2026121611430785549284fa285d_48",
+     "t": "2026-12-17T10:02:00+09:00",
+     "by": "hinews.co.kr"
     }
    ]
   }

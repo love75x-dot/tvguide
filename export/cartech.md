@@ -1,14 +1,14 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-19 15:08 (한국 시간)
+갱신: 2026-12-19 16:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **현대차그룹 새만금** (언론사 50곳)
+1. **현대차그룹 새만금** (언론사 51곳)
+   - 현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…2027년 3월 착... https://www.webeconomy.co.kr/news/articleView.html?idxno=2422187
    - 현대차그룹, "새만금 AI 데이터센터 투자 10조원 규모 확대" https://www.gametoc.co.kr/news/articleView.html?idxno=114179
    - 현대차그룹, 새만금 AIDC 10조 확대…피지컬 AI 판 키운다 https://www.ntoday.co.kr/news/articleView.html?idxno=131822
-   - 현대차그룹, 새만금 데이터센터·태양광 협약…AI 데이터센터 총사업비... http://www.dailypop.kr/news/articleView.html?idxno=106030
 2. **투자** (언론사 39곳)
+   - 현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…2027년 3월 착... https://www.webeconomy.co.kr/news/articleView.html?idxno=2422187
    - 트럼프, 대미 무역적자 압박… 관세 ·3500억달러 투자 이행 '변수' https://www.ziksir.com/news/articleView.html?idxno=157665
    - 트럼프가 꺼낸 대미 무역흑자… 관세 25%·투자 압박 변수 부상 http://www.newstomato.com/ReadNews.aspx?no=1324799&inflow=N
-   - 현대차그룹, "새만금 AI 데이터센터 투자 10조원 규모 확대" https://www.gametoc.co.kr/news/articleView.html?idxno=114179
 3. **자율주행** (언론사 23곳)
    - 미국 자율주행 서비스, '드론배송·로보택시' 상용화 본격 확산 https://www.boannews.com/news/articleView.html?idxno=148043
    - 현대차, 새만금에 13조 피지컬 AI 밸리 구축…로봇· 자율주행 속도 https://www.sedaily.com/article/20128724?ref=naver
@@ -17,17 +17,17 @@
    - 박정성 통상본부장 방미…디지털 규제· 자동차 비 관세 장벽 논의 https://www.etnews.com/20261219000021
    - 한미 정상회담 맞춰 통상 수장 방미..."비 관세 장벽 논의" https://www.ytn.co.kr/_ln/0104_202612190730536155
    - 통상본부장 “미국과 비 관세 장벽 집중 논의” https://www.hani.co.kr/arti/international/america/1292717.html
-5. **로봇** (언론사 19곳)
+5. **현대차 새만금** (언론사 11곳)
+   - 현대차, 새만금에 13조 피지컬 AI 밸리 구축…로봇· 자율주행 속도 https://www.sedaily.com/article/20128724?ref=naver
+   - 현대차 '새만금 투자' 약속에서 실행으로 http://www.breaknews.com/1261864
+   - 현대차 새만금 투자 10개월 만에 ‘시동’…“투자 규모 확대” https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742950&ref=A
+6. **로봇** (언론사 19곳)
    - 주차 공간 찾아 헤맬 필요 없다…김포공항의 로봇 주차[출동!인턴] https://www.newsis.com/view/NISX20261217_0003913595
    - HL그룹, CES 2027서 모빌리티·로봇·AI 기술 공개 https://www.gukjenews.com/news/articleView.html?idxno=3787074
    - 현대차, 새만금에 13조 피지컬 AI 밸리 구축…로봇· 자율주행 속도 https://www.sedaily.com/article/20128724?ref=naver
-6. **싼타페 계약** (언론사 9곳)
-   - 현대차 신형 싼타페 계약 개시…중국산 GM 뷰익과 4300만원대 경쟁 https://www.g-enews.com/view.php?ud=2026121909144262722bd56fbc3c_1
-   - '플레오스' 품은 싼타페 계약 시작…3856만원부터 https://www.m-i.kr/news/articleView.html?idxno=2033063
-   - 현대차, '더 뉴 싼타페' 계약 돌입…3856만원부터 https://www.industrynews.co.kr/news/articleView.html?idxno=91849
 
 ## 지금 화제인 차
-- **싼타페** 기사 41건 · 사전계약
+- **싼타페** 기사 37건 · 사전계약
 - **아이오닉 3** 기사 17건
 - **셀토스** 기사 11건 · 출시
 - **A6** 기사 5건
@@ -42,10 +42,10 @@
 - G80: out 2026-12-18 — 카빌리지, 제네시스 G80 하이브리드 출시 기념 특판 기획전 진행
 
 ## 지금 오토바이 이슈
-1. **오토바** (언론사 21곳)
+1. **오토바** (언론사 22곳)
+   - 나혼자산다 김민, 아버지 유품 오토바이 못 파는 이유 #나혼산 https://www.bntnews.co.kr/article/view/bnt202612190124
+   - '나 혼자 산다' 김민, 아버지 유품 오토바이 못 파는 이유…시청률 5.0% https://www.topstarnews.net/news/articleView.html?idxno=16304843
    - 원주서 화물차 오토바이 충돌…80대 심정지 https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990042.html
-   - '나혼산' 김민, 시청자 울렸다..돌아가신 父 향해 " 오토바이 는 마지막 ... https://www.starnewskorea.com/broadcast-show/2026/12/19/2026121910004190052
-   - 김민, 돌아가신 父 유품 오토바이 끌어안고 오열.."엄마 지켜라" 유언 (... http://www.osen.co.kr/article/G1112925178
 2. **배달** (언론사 10곳)
    - 라이더는 안 되고 음식은 된다?…'배달 갈등' 고조 https://biz.sbs.co.kr/article_hub/20000353508?division=NAVER
    - 배달 라이더 분신 ‘천룡인 아파트’…정부·플랫폼 방관만 하나 https://www.hani.co.kr/arti/society/labor/1292709.html
@@ -54,20 +54,16 @@
    - 배달 라이더 분신 ‘천룡인 아파트’…정부·플랫폼 방관만 하나 https://www.hani.co.kr/arti/society/labor/1292709.html
    - 천룡인 아파트 배달 콜, 라이더는 왜 못 피하나? https://weekly.khan.co.kr/article/202612181458001
    - "왜 경비원과 라이더가 싸워야?…천룡인 아파트, 플랫폼도 책임" https://www.nocutnews.co.kr/news/6623595?utm_source=naver&utm_medium=article&utm_campaign=20261217164939
-4. **외국인 불법** (언론사 3곳)
-   - '외국인 불법 배달라이더' 집중 단속 https://www.thereport.co.kr/news/articleView.html?idxno=94478
-   - 법무부, 외국인 불법 배달라이더 근절 경찰청·국토교통부 등과 집중 단... https://www.lawissue.co.kr/view.php?ud=2026121715202349689a8c8bf58f_12
-   - 법무부, 외국인 불법 배달라이더 집중 단속·점검 실시 https://www.newspim.com/news/view/20261217001058
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 46곳)
-   - [임종룡 2기 우리금융④] 4대 은행 중 우리은행만 행장 연임… 해킹 ·해... https://thetracker.co.kr/View.aspx?No=4365137
-   - 서울대 텝스(TEPS) 홈페이지 해킹 ... 개인정보 유출 , 사이트 폐쇄 https://www.boannews.com/news/articleView.html?idxno=148111
-   - TEPS, 웹서비스 해킹 으로 아이디·성명·생년월일 등 개인정보 6종 노출 https://www.globale.co.kr/news/articleView.html?idxno=42362
+1. **해킹** (언론사 48곳)
+   - 텝스 홈페이지 해킹 으로 생년월일 등 개인정보 유출 https://www.mt.co.kr/society/2026/12/19/2026121915264942880
+   - [단독] 교보문고, 학회 서비스 해킹 ···애꿎은 학회·연구소 42곳 유출 https://www.nbntv.co.kr/news/articleView.html?idxno=4029391
+   - 서울대 텝스 홈페이지 해킹 … 회원 이름·생년월일·전화번호 유출 https://www.chosun.com/national/national_general/2026/12/19/Z64KOWCEEJABNABZ4HZA2HYAOY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 2. **개인정보** (언론사 27곳)
+   - 텝스 홈페이지 해킹 으로 생년월일 등 개인정보 유출 https://www.mt.co.kr/society/2026/12/19/2026121915264942880
    - 개보위, 스마트 글래스 개인정보 보호 안내서 발간 https://zdnet.co.kr/view/?no=20261219144744
    - 서울대 텝스(TEPS) 홈페이지 해킹 ... 개인정보 유출 , 사이트 폐쇄 https://www.boannews.com/news/articleView.html?idxno=148111
-   - TEPS, 웹서비스 해킹 으로 아이디·성명·생년월일 등 개인정보 6종 노출 https://www.globale.co.kr/news/articleView.html?idxno=42362
 3. **노동당 전원회** (언론사 11곳)
    - 北, 노동당 전원회의 18일 소집…핵 강화 입장 나오나 https://www.chosun.com/politics/diplomacy-defense/2026/12/19/HVISZJ362NDW5L63TUVQUMQCNM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 북, 어제 노동당 전원회의 확대회의 시작 https://www.joongang.co.kr/article/25489031
@@ -86,6 +82,12 @@
    - 제미나이 헬륨, 가격은 하이드로젠 그대로인데 출력 토큰 40% 덜 쓰고 최... https://www.wikitree.co.kr/articles/1184575
 
 ## 최근 자동차·오토바이 소식
+- 원주시의회 제270회 정례회 '폐회'…2027년도 예산안 3억6200만원 '감액' (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3787162
+- '메이드 인 유럽' 대응 나선 中 지리…볼보 벨기에 공장 품는다 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026121915464617233
+- 나혼자산다 김민, 아버지 유품 오토바이 못 파는 이유 #나혼산 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612190124
+- 현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…2027년 3월 착... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2422187
+- 퀄컴 사흘 새 15% 넘게 올랐다…중국 수출 기대에 반도체주 강세 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853247
+- '나 혼자 산다' 김민, 아버지 유품 오토바이 못 파는 이유…시청률 5.0% (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16304843
 - 동맹 다지고 시장 넓히고…李 대통령, 미·페루 순방 마무리 (m-economynews.com) https://www.m-economynews.com/news/article.html?no=74605
 - 트럼프 "대미 무역적자 900억달러"…정상회담서 주한미군 철수 가능성까... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=637764
 - 전기차 보급 확대, 급속충전 인프라 확충이 관건 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=889839
@@ -100,14 +102,20 @@
 - 원주서 화물차 오토바이 충돌…80대 심정지 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990042.html
 - 트럼프가 꺼낸 대미 무역흑자… 관세 25%·투자 압박 변수 부상 (newstomato.com) http://www.newstomato.com/ReadNews.aspx?no=1324799&inflow=N
 - [재계핫이슈] 대우그룹 해체와 혹독한 승자(勝者)의 기록, 기업사(企業... (pennmike.com) https://www.pennmike.com/news/articleView.html?idxno=134791
-- 조선 레버리지 ETF 8.26%↑…천연가스 인버스 ETN 11.98%↑ (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797654930695830276
-- 볼보, 벨기에·중국 생산기지 지리에 매각…7800억원 확보 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990030.html
-- 한국산 車부품 'EU산' 인정 결론 또 연기…회원국 이견 못 좁혀 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990028.html
-- 현대차그룹, "새만금 AI 데이터센터 투자 10조원 규모 확대" (gametoc.co.kr) https://www.gametoc.co.kr/news/articleView.html?idxno=114179
-- 한국산 자동차부품 'EU산' 인정 결정 또 미뤄져 (mbnmoney.mbn.co.kr) http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005987559
-- 통상본부장 방미…미국과 비 관세 합의 이행 논의 (mbnmoney.mbn.co.kr) http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005987560
 
 ## 최근 IT 소식
+- 허용한 AI 행동도 멈출 수 있어야 한다 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261219160835
+- 이번엔 통장 비밀번호까지…상상인플러스저축은행 한 달 새 두 번째 해... (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=889846
+- [단독]②삼성만 싸우는 게 아니었다…중소·중견기업 美 특허 제소 3배 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=896266
+- 보험사가 위험에 빠진다면... 고객은 누가 보호하나 (fins.co.kr) http://www.fins.co.kr/news/articleView.html?idxno=111035
+- SK하이닉스, 기후테크 산업 육성·용인 반도체 클러스터 환경관리 강화 (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2422181
+- "새 스마트폰 에 중고 반도체가?"…메모리 품귀에 달라지는 제조 전략 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121915321837438
+- 파놉틱(Panoptic), V2 보안 사고…마켓·거래 화면 임시 중단 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853256
+- 마이크론 대만 노사합의 또 무산, 중장기 전략 차질과 '삼전닉스' 전망... (economist.co.kr) https://economist.co.kr/article/view/ecn202612190007
+- 텝스 홈페이지 해킹 으로 생년월일 등 개인정보 유출 (mt.co.kr) https://www.mt.co.kr/society/2026/12/19/2026121915264942880
+- 해커원 "AI와 세계 최대 보안 커뮤티 결합 강점" (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261219153725
+- [단독] 교보문고, 학회 서비스 해킹 ···애꿎은 학회·연구소 42곳 유출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029391
+- 서울대 텝스 홈페이지 해킹 … 회원 이름·생년월일·전화번호 유출 (chosun.com) https://www.chosun.com/national/national_general/2026/12/19/Z64KOWCEEJABNABZ4HZA2HYAOY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 광고와 분리라던 메타 뮤즈 대화, 요약본이 광고에 쓰인다…빨라야 3월... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184637
 - AI 한컷, 구글 AI에 자료 넣고 · 내 공부 사이트 만들기 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3782111
 - 동맹 다지고 시장 넓히고…李 대통령, 미·페루 순방 마무리 (m-economynews.com) https://www.m-economynews.com/news/article.html?no=74605
@@ -116,15 +124,3 @@
 - 민트로켓, '데이브 더 다이버' 공식 모드 지원한다…이용자 제작 콘텐츠... (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-19/202612190100111560008573
 - AI해킹 공포의 역설…오픈AI·앤스로픽 돈 벌고, 반도체 수요 확대[주末... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121713575617545
 - [임종룡 2기 우리금융④] 4대 은행 중 우리은행만 행장 연임… 해킹 ·해... (thetracker.co.kr) https://thetracker.co.kr/View.aspx?No=4365137
-- 개보위, 스마트 글래스 개인정보 보호 안내서 발간 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261219144744
-- 서울대 텝스(TEPS) 홈페이지 해킹 ... 개인정보 유출 , 사이트 폐쇄 (boannews.com) https://www.boannews.com/news/articleView.html?idxno=148111
-- 뱀서 개발사 신작 '뱀파이어 파티' 스팀서 깜짝 무료 출시 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1786005
-- [업뎃 브리프] 뱀피르, 신규 클랜 협동 콘텐츠 '소환 의식' 도입 外 (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=94100
-- TEPS, 웹서비스 해킹 으로 아이디·성명·생년월일 등 개인정보 6종 노출 (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42362
-- 텝스(TEPS), 개인정보 유출에 홈페이지 임시 폐쇄 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029390
-- 서울대 텝스 해킹 이틀간 몰랐다…홈페이지 임시 폐쇄 (hani.co.kr) https://www.hani.co.kr/arti/society/society_general/1292737.html
-- 트럼프, 대미 무역적자 압박…관세·3500억달러 투자 이행 '변수' (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=157665
-- 팀뷰어, 로그인 없이 PC 장악 가능한 CVSS 10점 취약점 …악용 징후는 아... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184630
-- 코로나 이후 청년고용률 최저치… 정부·정치권, '일자리 창출' 여건 조... (thescoop.co.kr) https://www.thescoop.co.kr/news/articleView.html?idxno=312690
-- 폴란드 에너지 공룡 오를렌에 랜섬웨어 공격…중부유럽 4개국 주유소 마... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853229
-- 삼성 1천330억弗·SK 440억弗…트럼프 무역적자 압박에 꺼낸 한국의 카드 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450469

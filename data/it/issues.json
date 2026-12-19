@@ -1,46 +1,16 @@
 {
- "updated": "2026-12-20T04:08:33.772478+09:00",
+ "updated": "2026-12-20T05:08:51.442738+09:00",
  "all": [
-  {
-   "name": "개인정보 유출",
-   "count": 19,
-   "items": [
-    {
-     "title": "웹젠 '뮤 모나크' 운영관리 서버 해킹 의심…고객 개인정보 유출 가능성",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210367",
-     "t": "2026-12-19T21:56:00+09:00",
-     "by": "dailysecu.com"
-    },
-    {
-     "title": "호반 H1 클럽 “불법 접근으로 회원 개인정보 유출”",
-     "link": "https://www.etnews.com/20261219000064",
-     "t": "2026-12-19T20:36:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "H1 클럽 “불법 접근으로 회원 개인정보 유출”",
-     "link": "https://www.etnews.com/20261219000064",
-     "t": "2026-12-19T20:36:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "한국수자원공사, 1만5,602명 개인정보 유출 확인…상수도 고객 1,000명도...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210364",
-     "t": "2026-12-19T19:02:00+09:00",
-     "by": "dailysecu.com"
-    },
-    {
-     "title": "텝스 홈페이지 해킹 으로 생년월일 등 개인정보 유출",
-     "link": "https://www.mt.co.kr/society/2026/12/19/2026121915264942880",
-     "t": "2026-12-19T15:38:00+09:00",
-     "by": "mt.co.kr"
-    }
-   ]
-  },
   {
    "name": "해킹",
    "count": 36,
    "items": [
+    {
+     "title": "AI 해킹 , 은행 내부 연결 통로까지 노렸다…보안 점검 확대 필요",
+     "link": "https://www.g-enews.com/view.php?ud=202612181556474173cd0bfacc1c_1",
+     "t": "2026-12-20T05:00:00+09:00",
+     "by": "g-enews.com"
+    },
     {
      "title": "해킹 뚫릴수록 삼전은 “오히려 땡큐?”…증권가 “반도체 더 필요해”...",
      "link": "https://www.sedaily.com/article/20128781?ref=naver",
@@ -64,12 +34,6 @@
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210366",
      "t": "2026-12-19T21:34:00+09:00",
      "by": "dailysecu.com"
-    },
-    {
-     "title": "\"해킹 뚫릴수록 반도체 더 필요하다\"…'53만전자' 초유의 전망에 개미들...",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612190053&t=NN",
-     "t": "2026-12-19T21:33:00+09:00",
-     "by": "wowtv.co.kr"
     }
    ]
   },
@@ -214,6 +178,42 @@
      "link": "https://www.lawissue.co.kr/view.php?ud=2026121817385578029817d053b9_12",
      "t": "2026-12-19T09:06:00+09:00",
      "by": "lawissue.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "정보",
+   "count": 16,
+   "items": [
+    {
+     "title": "레저, 리뷰 업체 Yotpo 보안 사고로 주문내역 복제…결제 정보 ·복구 문구...",
+     "link": "https://www.wikitree.co.kr/articles/1184705",
+     "t": "2026-12-20T01:30:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "엠비디 주간 71.92% 상승…바이오·정보 보안 주 강세",
+     "link": "http://www.kjdaily.com/article.php?aid=1797692776695832276",
+     "t": "2026-12-20T00:08:00+09:00",
+     "by": "kjdaily.com"
+    },
+    {
+     "title": "신분증 맡긴 업체 뚫렸다…코인베이스 고객 정보 노출",
+     "link": "http://coinreaders.com/280016",
+     "t": "2026-12-19T23:22:00+09:00",
+     "by": "coinreaders.com"
+    },
+    {
+     "title": "우리금융, 성장·포용금융· 정보 보호 강화...70년대생 전진배치",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69885",
+     "t": "2026-12-19T19:06:00+09:00",
+     "by": "newsroad.co.kr"
+    },
+    {
+     "title": "한국수자원공사, 고객·임직원 정보 유출...전산시스템 3곳 뚫려",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723978",
+     "t": "2026-12-19T12:54:00+09:00",
+     "by": "digitaltoday.co.kr"
     }
    ]
   }

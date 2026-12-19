@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-20 04:08 (한국 시간)
+갱신: 2026-12-20 05:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 29건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **수면** (운동·생활, 기사 27건) · 많이 다룬 방향: 효능
@@ -18,6 +18,9 @@
 - **커피** (식품·제철, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법
 
 ## 최근 24시간 건강 소식
+- 속 편하자고 먹었는데…라면보다 혈당지수 높은 ‘의외의 음식 ’ (segye.com) https://www.segye.com/newsView/20261220500627?OutUrl=naver
+- “면역력 확 끌어 올린다” 상추·깻잎 말고, 쌈 싸 먹어야 할 채소 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801663.html
+- 체중계 올라갔다가 ‘깜짝’…‘이러니’ 겨울에 살 찌지 (nongmin.com) https://www.nongmin.com/article/20261216500744
 - “24kg 감량” 허각, 운동 없이 다이어트 성공한 ‘칼로리 소모 방법’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801765.html
 - "당장 애 안 가져" '42세' 솔비, 건강식품 챙겨주는 모친에 '난처' (전참... (xportsnews.com) https://www.xportsnews.com/article/2230502
 - 60세 넘었다면 밥상부터 바꾸세요…챙겨 먹으면 좋은 음식 12가지 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60875
@@ -45,6 +48,3 @@
 - “요즘 누가 나이키 신나요” 이런 사람 많더니… 운동 화 제왕의 몰락, ... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10974100?ref=naver
 - 고단백만 찾다 근육 놓칠라…중장년 필수 ‘단백질 선택 기준’ 2가지 (kormedi.com) https://kormedi.com/?p=2927866
 - ‘와이어 브라’ 차면 유방암 걸릴까… 전문의가 진실에 입 열었다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801904.html
-- “건강하고 안전한 근무환경 조성하겠다”… 여수시, 근로자 근골격계... (sports.donga.com) https://sports.donga.com/region/article/all/20261219/135230159/1
-- 납 수치 낮추는 주사, 지키지 못한 건강... 한국산업보건의 민낯 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295722&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-- 감기 걸렸던 아이가 열 내리고 콧물 멎어도 기침 계속하면 '감염 후 기침... (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60494

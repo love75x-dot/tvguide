@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-20 04:08 (한국 시간)
+갱신: 2026-12-20 05:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **현대차그룹 새만금** (언론사 38곳)
    - 현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…2027년 3월 착... https://www.webeconomy.co.kr/news/articleView.html?idxno=2422187
@@ -48,32 +48,34 @@
    - [법안돋보기] 배달 오토바이 막는 아파트, 배달비 더 낼 수도···배민·... https://www.womaneconomy.co.kr/news/articleView.html?idxno=262530
 
 ## 지금 IT 이슈
-1. **개인정보 유출** (언론사 19곳)
-   - 웹젠 '뮤 모나크' 운영관리 서버 해킹 의심…고객 개인정보 유출 가능성 https://www.dailysecu.com/news/articleView.html?idxno=210367
-   - 호반 H1 클럽 “불법 접근으로 회원 개인정보 유출” https://www.etnews.com/20261219000064
-   - H1 클럽 “불법 접근으로 회원 개인정보 유출” https://www.etnews.com/20261219000064
-2. **해킹** (언론사 36곳)
+1. **해킹** (언론사 36곳)
+   - AI 해킹 , 은행 내부 연결 통로까지 노렸다…보안 점검 확대 필요 https://www.g-enews.com/view.php?ud=202612181556474173cd0bfacc1c_1
    - 해킹 뚫릴수록 삼전은 “오히려 땡큐?”…증권가 “반도체 더 필요해”... https://www.sedaily.com/article/20128781?ref=naver
    - ‘53만전자’ 초유의 전망 나왔다…해킹 뚫릴수록 “반도체 더 필요해”... https://www.sedaily.com/article/20128781?ref=naver
-   - 웹젠 '뮤 모나크' 운영관리 서버 해킹 의심…고객 개인정보 유출 가능성 https://www.dailysecu.com/news/articleView.html?idxno=210367
-3. **노동당 전원회** (언론사 11곳)
+2. **노동당 전원회** (언론사 11곳)
    - 北, 노동당 전원회의 18일 소집…핵 강화 입장 나오나 https://www.chosun.com/politics/diplomacy-defense/2026/12/19/HVISZJ362NDW5L63TUVQUMQCNM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 북, 어제 노동당 전원회의 확대회의 시작 https://www.joongang.co.kr/article/25489031
    - 北, 노동당 전원회의 확대회의 어제 소집…새해 국정방향 토의(종합) https://www.yna.co.kr/view/AKR20261219011551504?input=1195m
-4. **제미나 헬륨** (언론사 10곳)
+3. **제미나 헬륨** (언론사 10곳)
    - 구글, 경량 AI '제미나이 헬륨' 공개…가격도 낮췄다 https://biz.sbs.co.kr/article_hub/20000353883?division=NAVER
    - 구글, 저가형 고효율 모델 '제미나이 헬륨' 출시 …코딩·대량 업무용 http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5237215
    - 구글, 경량 AI ‘제미나이 헬륨’ 출시 …가격 경쟁 본격화 https://www.kbmaeil.com/article/20261219500010
-5. **반도체** (언론사 18곳)
+4. **반도체** (언론사 18곳)
    - 앰코테크놀로지코리아, 송도에 2,661억 원 규모 반도체 테스트동 준공 http://www.newstown.co.kr/news/articleView.html?idxno=726102
    - 800조 반도체 투자, 지역 상권에도 온기 돌까…낙수효과는 공급망에 달... https://www.jnilbo.com/news/articleView.html?idxno=90000095250
    - 해킹 뚫릴수록 삼전은 “오히려 땡큐?”…증권가 “반도체 더 필요해”... https://www.sedaily.com/article/20128781?ref=naver
-6. **데이브 다이버** (언론사 9곳)
+5. **데이브 다이버** (언론사 9곳)
    - 민트로켓, '데이브 더 다이버' 공식 모드 지원 예고 https://www.fetv.co.kr/news/articleView.html?idxno=315688
    - 민트로켓, '데이브 더 다이버' 공식 모드 지원한다…이용자 제작 콘텐츠... https://www.sportschosun.com/entertainment/2026-12-19/202612190100111560008573
    - [A 게임 가 소식] 민트로켓, '데이브 더 다이버' 공식 모드 지원 및 신작 ... https://www.asiaa.co.kr/news/articleView.html?idxno=276880
+6. **정보** (언론사 16곳)
+   - 레저, 리뷰 업체 Yotpo 보안 사고로 주문내역 복제…결제 정보 ·복구 문구... https://www.wikitree.co.kr/articles/1184705
+   - 엠비디 주간 71.92% 상승…바이오·정보 보안 주 강세 http://www.kjdaily.com/article.php?aid=1797692776695832276
+   - 신분증 맡긴 업체 뚫렸다…코인베이스 고객 정보 노출 http://coinreaders.com/280016
 
 ## 최근 자동차·오토바이 소식
+- GPS의 편리함 뒤엔...‘269명 사망’ 대한항공 격추 비극 있었다 [Focus 인... (joongang.co.kr) https://www.joongang.co.kr/article/25489072
+- 미국, 한서 멕시코 공장 노동 사안 검토 요청…판정은 아직 (g-enews.com) https://www.g-enews.com/view.php?ud=202612191759484112fbbec65dfb_1
 - EU, 한국산 차부품 역내산 우대에 대중국 정책 공조 조건 검토…21일 재... (g-enews.com) https://www.g-enews.com/view.php?ud=2026121921202782252bd56fbc3c_1
 - 中, 한·미·EU산 합성고무 반덤핑 관세 5년 연장 (tfmedia.co.kr) https://www.tfmedia.co.kr/news/article.html?no=209891
 - 中 반고체 양산차 잇단 출시, 국내 3사는 기존 설비·로봇으로 차별화 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121920205419352bd56fbc3c_1
@@ -92,10 +94,13 @@
 - 2027 카운트다운 앞둔 타임스퀘어… 기아 텔루라이드 터보-하이브리드 전... (tf.co.kr) https://news.tf.co.kr/read/photomovie/2403229.htm
 - "새만금 AI 데이터센터, 더 크고 더 빠르게"…가동목표 2030→2029년 앞당... (pressian.com) https://www.pressian.com/pages/articles/2026121920551175379?utm_source=naver&utm_medium=search
 - 테슬라, 자체 80억 달러 투자하는 텍사스 칩 시설에 주 보조금 4,000만 달... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184688
-- CES는 나의 산티아고였다… 11년의 기술 순례길 (betanews.net) https://www.betanews.net/article/view/beta202612190030
-- [일요잡담] 일은 남고, 자리는 사라진다 (ilemonde.com) https://www.ilemonde.com/news/articleView.html?idxno=31241
 
 ## 최근 IT 소식
+- NSA 경고에 빨라진 시계…MS, 하이브리드 암호 전환 2년 앞당겼다 (g-enews.com) https://www.g-enews.com/view.php?ud=202612191744238925fda4f5ab74_1
+- "60만전자" vs "23만전자"…SK하닉도 105만~380만원, 증권가 전망 '극과 ... (fnnews.com) https://www.fnnews.com/news/202612191126207944
+- AI 해킹 , 은행 내부 연결 통로까지 노렸다…보안 점검 확대 필요 (g-enews.com) https://www.g-enews.com/view.php?ud=202612181556474173cd0bfacc1c_1
+- 티빙, 합병 표류· 유출 보상·모회사 플랫폼 중복 '삼중고' (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000003748
+- "K-바이오 절망적 상황" 기술수출 뼈아픈 '역성장'...돈줄도 막혔다 (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/20/2026121920510710825
 - 삼성전자 텍사스 투자 확대에 월가가 주목한 장비주 4곳 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122000371382099a1f309431_1
 - 그록 빌드, 가상 맥에서 아이폰 앱 만들고 녹화본 첨부…실제 아이폰 테... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184709
 - 원익머트리얼즈, SK하이닉스와 EUV 주석 박막 특허 공동 출원 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261220024538
@@ -103,6 +108,7 @@
 - 레저, 리뷰 업체 Yotpo 보안 사고로 주문내역 복제…결제 정보 ·복구 문구... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184705
 - 샤오미 레드미 패드 3 중국 판매 시작…핵심 사양 거의 같은데 시작가 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184703
 - 갈라 게임즈 이더리움 브리지서 GALA 35억 개 무단 발행…시세 22% 급락 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184704
+- 양자컴퓨터 나오기도 전에…먼저 돈 버는 보안칩[쩐널리즘] (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180107&t=NN
 - 앰코테크놀로지코리아, 송도에 2,661억 원 규모 반도체 테스트동 준공 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726102
 - 마법사에서 왕으로, 판타지 덱 빌딩 RPG '미리아샌즈' 최초 공개… 첫 글... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229335
 - 800조 반도체 투자, 지역 상권에도 온기 돌까…낙수효과는 공급망에 달... (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000095250
@@ -110,9 +116,3 @@
 - 엠비디 주간 71.92% 상승…바이오·정보 보안 주 강세 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797692776695832276
 - 코인베이스 포켓몬 카드, 실물 배송은 가능…디지털 증표는 외부 지갑 ... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853357
 - [비즈토크<하>] 내년 사업 밑그림 그린 삼성 DX…당면 과제 '수익성 개선... (tf.co.kr) https://news.tf.co.kr/read/economy/2403077.htm
-- [로봇온사이트] 로봇 업계 '자동차 엔지니어 대거 고용' 이유는? (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111288
-- [인플루언서 프리즘] 성능이냐, 감성이냐…조립 PC 견적 콘텐츠 주목 (tf.co.kr) https://news.tf.co.kr/read/livingculture/2403060.htm
-- 넥슨 '아주르 프로밀리아', 미나모토 치요 출시 효과로 갤럭시 스토어 ... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229334
-- 접는 아이폰, ‘올해의 폰 ’으로 뽑혔다… iOS 27.4·18e까지 들썩 (g-enews.com) https://www.g-enews.com/view.php?ud=202612192332459609c80e3d9589_1
-- 대학가 '대법원장 탄핵소추 규탄' 시국선언 확산… 사진으로 돌아보는 ... (segye.com) https://www.segye.com/newsView/20261218509480?OutUrl=naver
-- 신분증 맡긴 업체 뚫렸다…코인베이스 고객 정보 노출 (coinreaders.com) http://coinreaders.com/280016

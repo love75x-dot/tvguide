@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-20T04:08:33.772478+09:00",
+ "updated": "2026-12-20T05:08:51.442738+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
-   "count": 29,
+   "count": 28,
    "pinned": true,
    "items": [
+    {
+     "title": "7호선 청라연장선 조기 개통에 총력...\"2029년 7월 목표\"",
+     "link": "https://www.ytn.co.kr/_ln/0115_202612200501302869",
+     "t": "2026-12-20T05:01:00+09:00",
+     "by": "ytn.co.kr"
+    },
     {
      "title": "[김병철 시선⑭] 용인 경강선 연장·JTX 병행 추진…국가산단 철도 접근...",
      "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726184",
@@ -47,18 +53,12 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=853308",
      "t": "2026-12-19T19:18:00+09:00",
      "by": "jemin.com"
-    },
-    {
-     "title": "광주~용인 고속 화 도로 정부 심의 통과… 광주 교통망 개선 기대",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787204",
-     "t": "2026-12-19T18:32:00+09:00",
-     "by": "gukjenews.com"
     }
    ]
   },
   {
    "name": "부동산 호재",
-   "count": 18,
+   "count": 17,
    "pinned": true,
    "items": [
     {
@@ -150,9 +150,15 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 20,
+   "count": 21,
    "pinned": true,
    "items": [
+    {
+     "title": "프랑스서 생활비 상승 항의 시위…경찰 7만 명 배치",
+     "link": "https://www.voakorea.com/a/8237907.html",
+     "t": "2026-12-20T03:20:00+09:00",
+     "by": "voakorea.com"
+    },
     {
      "title": "[르포] \"휴가 갈 돈도 없어 거리로\"…성탄방학 첫날 파리서 ' 생활비 시위...",
      "link": "https://www.yna.co.kr/view/AKR20261220001700081?input=1195m",
@@ -194,12 +200,6 @@
      "link": "https://www.newsis.com/view/NISI20261219_0002324594",
      "t": "2026-12-19T22:03:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "동학농민혁명 유족도 수당 받는다…1인당 연 120만원",
-     "link": "https://www.kyeonggi.com/article/20261219580137",
-     "t": "2026-12-19T18:19:00+09:00",
-     "by": "kyeonggi.com"
     }
    ]
   },
@@ -241,7 +241,7 @@
   },
   {
    "name": "지방 이전",
-   "count": 14,
+   "count": 12,
    "items": [
     {
      "title": "한은 지방 이전 논란에…이 대통령 \"협조하시기 바랍니다\"",
@@ -277,7 +277,7 @@
   },
   {
    "name": "한은",
-   "count": 22,
+   "count": 19,
    "items": [
     {
      "title": "'한은 이전' 논란, 정치 쟁점화?...이 대통령 \"국가 정책 협조해라\"",
@@ -308,42 +308,6 @@
      "link": "https://m.skyedaily.com/news_view.html?ID=316473",
      "t": "2026-12-19T20:34:00+09:00",
      "by": "skyedaily.com"
-    }
-   ]
-  },
-  {
-   "name": "경강선 연장",
-   "count": 10,
-   "items": [
-    {
-     "title": "경강선 연장 길 찾는 용인시…JTX는 안성 등 7개 시·군과 공조",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725252",
-     "t": "2026-12-20T01:14:00+09:00",
-     "by": "newsfreezone.co.kr"
-    },
-    {
-     "title": "[김병철 시선⑭] 용인 경강선 연장·JTX 병행 추진…국가산단 철도 접근...",
-     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726184",
-     "t": "2026-12-20T00:40:00+09:00",
-     "by": "newstown.co.kr"
-    },
-    {
-     "title": "용인특례시 이상일 시장, \"경강선 연장 추가검토…JTX 없던 5년 전과 다...",
-     "link": "https://www.metroseoul.co.kr/article/20261218500474",
-     "t": "2026-12-19T17:56:00+09:00",
-     "by": "metroseoul.co.kr"
-    },
-    {
-     "title": "이상일 “경강선 연장 신규사업 반영해야”…JTX 사업 지연 가능성 대비",
-     "link": "https://www.betanews.net/article/view/beta202612190026",
-     "t": "2026-12-19T16:10:00+09:00",
-     "by": "betanews.net"
-    },
-    {
-     "title": "이상일 용인시장, 경강선 연장 국가 철도 망 신규 사업 반영 재요청",
-     "link": "https://www.sidae.com/article/2026121909300549821",
-     "t": "2026-12-19T14:24:00+09:00",
-     "by": "sidae.com"
     }
    ]
   },
@@ -384,38 +348,74 @@
    ]
   },
   {
-   "name": "투자",
-   "count": 13,
+   "name": "경강선 연장",
+   "count": 9,
    "items": [
     {
-     "title": "수출로 번 달러, 투자로 나가는 달러…마러라고 이후 '환율 방정식'",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450477",
-     "t": "2026-12-20T02:28:00+09:00",
-     "by": "einfomax.co.kr"
+     "title": "경강선 연장 길 찾는 용인시…JTX는 안성 등 7개 시·군과 공조",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725252",
+     "t": "2026-12-20T01:14:00+09:00",
+     "by": "newsfreezone.co.kr"
     },
     {
-     "title": "시장 투매 뒤 6~12주 반등 전망…AI 에이전트가 투자 판도 바꾸나",
-     "link": "https://www.tokenpost.kr/news/cryptocurrency/457692",
-     "t": "2026-12-20T02:12:00+09:00",
-     "by": "tokenpost.kr"
+     "title": "[김병철 시선⑭] 용인 경강선 연장·JTX 병행 추진…국가산단 철도 접근...",
+     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726184",
+     "t": "2026-12-20T00:40:00+09:00",
+     "by": "newstown.co.kr"
     },
     {
-     "title": "'KBS 퇴사' 김선근 아나, 투자 실패로 빚더미…이혼까지 제안 \"나 혼자 ...",
-     "link": "https://www.xportsnews.com/article/2230498",
-     "t": "2026-12-20T00:09:00+09:00",
-     "by": "xportsnews.com"
+     "title": "용인특례시 이상일 시장, \"경강선 연장 추가검토…JTX 없던 5년 전과 다...",
+     "link": "https://www.metroseoul.co.kr/article/20261218500474",
+     "t": "2026-12-19T17:56:00+09:00",
+     "by": "metroseoul.co.kr"
     },
     {
-     "title": "김선근 아나, 투자 실패→아내 카드론 8900만 원…\"이혼 제안했다\" 충격...",
-     "link": "https://www.sportschosun.com/entertainment/2026-12-19/202612190100113350008720",
-     "t": "2026-12-19T23:20:00+09:00",
-     "by": "sportschosun.com"
+     "title": "이상일 “경강선 연장 신규사업 반영해야”…JTX 사업 지연 가능성 대비",
+     "link": "https://www.betanews.net/article/view/beta202612190026",
+     "t": "2026-12-19T16:10:00+09:00",
+     "by": "betanews.net"
     },
     {
-     "title": "美 경제성장률 2.6%로 상향…AI 투자 열풍에 2029년까지 2%대 성장 전망",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853346",
-     "t": "2026-12-19T22:42:00+09:00",
-     "by": "jemin.com"
+     "title": "이상일 용인시장, 경강선 연장 국가 철도 망 신규 사업 반영 재요청",
+     "link": "https://www.sidae.com/article/2026121909300549821",
+     "t": "2026-12-19T14:24:00+09:00",
+     "by": "sidae.com"
+    }
+   ]
+  },
+  {
+   "name": "반도체",
+   "count": 14,
+   "items": [
+    {
+     "title": "\"AI 붕괴 아닌 건전한 재편…반도체 넘어 '진짜 승자' SW에 주목해야\"",
+     "link": "https://www.newsis.com/view/NISX20261217_0003913329",
+     "t": "2026-12-20T05:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "코스피 한 주 1.70% 반등 5,150…뉴욕 나스닥 5.5%·필라델피아 반도체 1...",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637841",
+     "t": "2026-12-20T00:40:00+09:00",
+     "by": "cbci.co.kr"
+    },
+    {
+     "title": "[김병철 시선·지방재정의 경고③] 경기도, 반도체 법인세는 어디로…4...",
+     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726183",
+     "t": "2026-12-20T00:37:00+09:00",
+     "by": "newstown.co.kr"
+    },
+    {
+     "title": "뉴욕증시, 인공지능 반도체 주도해 3대 지수 동반 상승…나스닥 4.14%↑",
+     "link": "https://www.betanews.net/article/view/beta202612190012",
+     "t": "2026-12-19T20:00:00+09:00",
+     "by": "betanews.net"
+    },
+    {
+     "title": "급락장 반등, 주도주 교체 주목…반도체, 낙폭 과대 업종 '가능성'",
+     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372444",
+     "t": "2026-12-19T17:14:00+09:00",
+     "by": "ftoday.co.kr"
     }
    ]
   }

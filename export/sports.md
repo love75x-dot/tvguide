@@ -1,5 +1,5 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-20 04:08 (한국 시간)
+갱신: 2026-12-20 05:08 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 79건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **이강인** (축구, 기사 72건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
@@ -38,12 +38,16 @@
    - 위기의 맨유, 148년 역사상 첫 여성 코치 합류…포체티노 오른팔 https://www.news1.kr/sports/overseas-soccer/6392525
    - EPL 맨유 구단 사상 첫 1군 여성 코치 선임…스포츠과학 박사 출신 실비... https://swtvnews.com/news/newsview.php?ncode=1065608669124603
    - '강등 위기' EPL 맨유, 구단 역사상 최초로 여성 코치 합류 https://www.newsis.com/view/NISX20261219_0003916022
-6. **손흥민** (언론사 19곳)
-   - ' 손흥민 도 전적으로 동의했다' 뮐러 MLS 우승 직후 또 작심 발언! 밴쿠버... https://mhnse.com/news/articleView.html?idxno=1742732
-   - 손흥민보다 먼저 해냈다, '독일 축구 전설' 뮐러 MLS 정상 등극! 밴쿠버... https://mhnse.com/news/articleView.html?idxno=1742725
-   - [오피셜]깜짝 '공식발표', "손흥민 약속했는데 아직도 안 데려가 줘" 고... https://www.sportschosun.com/football/2026-12-20/202612200100113440008726
+6. **맨유** (언론사 19곳)
+   - '박지성 맨유 옛 동료' 클레벌리, 37세에 노르웨이 명문 구단 지휘봉 잡... https://www.xportsnews.com/article/2230429
+   - ‘맨유 황금기 트리오’ 박지성-에브라-테베즈가 뭉친 사연은? 아르헨티... https://www.goal.com/kr/뉴스/a/blt3f696a2793eb1037
+   - [if.column] '맨유 최악의 감독'에서 '스쿠데토 도전자'로...아모림은 어... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102533
 
 ## 최근 24시간 스포츠 소식
+- '농구여제'도 "진짜 좋은 선수" 극찬! 필리핀 국대 빅맨 신한은행 합류... (xportsnews.com) https://www.xportsnews.com/article/2230487
+- '박지성 맨유 옛 동료' 클레벌리, 37세에 노르웨이 명문 구단 지휘봉 잡... (xportsnews.com) https://www.xportsnews.com/article/2230429
+- 5경기 평균 ‘37.4점’ 기록 중인 배스, 원맨쇼는 좋았지만... (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065555965406040
+- "요미우리 재계약 협상 이어갔는데, 삼성 갔다" 161km 특급은 왜 한국행... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122000290401881
 - 김민재 (맨체스터 유나이티드) 미친 루머 다시 폭발, 한국인 16호 프리미... (sportschosun.com) https://www.sportschosun.com/football/2026-12-20/202612200100113800008748
 - ' 손흥민 도 전적으로 동의했다' 뮐러 MLS 우승 직후 또 작심 발언! 밴쿠버... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1742732
 - '바이에른 뮌헨 수비의 버팀목이었다'…'풀타임 무실점' 김민재 극찬 '볼... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121912343326951
@@ -70,7 +74,3 @@
 - [오피셜]깜짝 '공식발표', "손흥민 약속했는데 아직도 안 데려가 줘" 고... (sportschosun.com) https://www.sportschosun.com/football/2026-12-20/202612200100113440008726
 - '박지성 있을 땐 우승하고 왔는데' 18년 만에 한국 방문 추진 맨유, 이번... (osen.co.kr) http://www.osen.co.kr/article/G1112925375
 - 최형우 소신 발언 "30대 중반 넘으면 미래 가치 인정 안 해줘→나도 안... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/20/2026121921365153135
-- LG팬 희소식 들려오나, ‘박동원은 남는다?’…LG와 협상 진척 “선수가... (osen.co.kr) http://www.osen.co.kr/article/G1112925418
-- '한국 선수는 찾을 수 없다' 프리미어리그 TOP 50 명단 에 日 국가대표 2... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701053
-- 韓 축구 이끌어 갈 '차세대 공격수' 오현규, 토트넘 이적→PL 무대 입성... (goal.com) https://www.goal.com/kr/뉴스/a/blt433776f92a1a9fc9
-- '26점 15리바운드 10어시스트' 워니 韓 전설 되다→SK 연장전 끝 승리, 현... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121917325509592

@@ -1,23 +1,28 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-19 09:08 (한국 시간)
+갱신: 2026-12-19 10:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 39건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은, 효능
 - **수면** (운동·생활, 기사 28건) · 많이 다룬 방향: 효능, 먹는 법
-- **독감** (질환·증상, 기사 27건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **독감** (질환·증상, 기사 25건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **우유** (식품·제철, 기사 20건) · 많이 다룬 방향: 먹는 법, 효능
-- **고혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용
+- **고혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용
 - **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 효능, 에 좋은
 - **당뇨** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **다이어트** (운동·생활, 기사 12건) · 많이 다룬 방향: 에 좋은, 먹는 법
-- **치매** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은, 효능
+- **감기** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은
 - **단백질** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법
-- **감기** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은
-- **견과류** (식품·제철, 기사 9건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
+- **치매** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용, 에 좋은, 효능
 - **노로바이러스** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 8건) · 많이 다룬 방향: 먹는 법, 부작용
+- **견과류** (식품·제철, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
 - **코로나** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- ‘겨울 보약’으로 불리는 귤…매일 한두 개씩 먹으면 몸에 생기는 변화 (kormedi.com) https://kormedi.com/?p=2927851
+- 임신 중 건강 위협하는 요인들…일상 속 주의사항은? (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81299
+- 평생 맞던 인슐린에서 벗어날까…당뇨병 치료의 또 다른 도전 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424576
+- " 감기 몸살인 줄…" 겨울철 '난방 두통', 뇌혈관 질환 증상과 구별해야 (sportschosun.com) https://www.sportschosun.com/life/2026-12-19/202612190100110400008481
+- CA주 호흡기 질환 유발 엔테로바이러스 확산.. 어린이 감염 주의 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513140
 - “사 먹는 것보다 맛있다” 동지팥죽 끓일 때 ‘쓴 맛’ 없애는 비결 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801586.html
 - "기후·식량· 건강 위기, 푸드테크가 답" 노벨상 수상자, 한국 온 이유는 (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/19/2026121900350442818
 - 감기 뒤끝 8주째? 진짜 범인은 따로 있습니다 (khan.co.kr) https://www.khan.co.kr/article/202612190900035
@@ -43,8 +48,3 @@
 - 죽다 살아난 '우울증 치료 표적'… 임상 3상서 가능성 첫 확인 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81820
 - [영양관리] 비만치료의 마지막 퍼즐, 영양관리 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81027
 - 9만명 환자 데이터로 한국형 심근경색 약물치료법 만든다 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81860
-- "사탕수수 괜찮았니?"…2천여 마리 '동물 밥상' 차리는 송태욱 영양사[... (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6616827?utm_source=naver&utm_medium=article&utm_campaign=20261219060510
-- 급성기 치료 너머…고령화가 바꾼 심근경색 관리 과제 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424553
-- 9만명 데이터 쌓았지만…심근경색 연구 이어갈 지원 공백 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424552
-- 내 몸의 특성을 알면 건강이 보인다…노의준의 ‘인생처방’ (segye.com) https://www.segye.com/newsView/20261218512434?OutUrl=naver
-- “20년째 51kg” 엄지원이 몸매 라인 관리 위해 ‘10년 한 운동 ’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801479.html

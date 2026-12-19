@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-19T09:08:56.620115+09:00",
+ "updated": "2026-12-19T10:08:32.149540+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 237,
+   "count": 236,
    "angles": [
     "추천",
     "주의"
    ],
    "items": [
+    {
+     "title": "서울광장 채운 김장 봉사자들…2014년 문화제 기록",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=425444",
+     "t": "2026-12-19T09:22:00+09:00",
+     "by": "vegannews.co.kr"
+    },
     {
      "title": "BNK경남은행, 창원시에 김장 김치 6000만원어치 기탁…취약계층 1500세대...",
      "link": "https://www.thepublic.kr/news/articleView.html?idxno=332247",
@@ -33,19 +39,13 @@
      "link": "https://www.insight.co.kr/news/586636",
      "t": "2026-12-19T01:48:00+09:00",
      "by": "insight.co.kr"
-    },
-    {
-     "title": "신천지자원봉사단 광주전남연합회, 김장 김치 620포기 나눔… 시민 장터...",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3458740",
-     "t": "2026-12-18T23:50:00+09:00",
-     "by": "newscj.com"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 117,
+   "count": 111,
    "angles": [
     "절약",
     "주의",
@@ -201,9 +201,47 @@
    ]
   },
   {
+   "name": "인테리어",
+   "kind": "인테리어·가구",
+   "count": 9,
+   "angles": [],
+   "items": [
+    {
+     "title": "연말 인테리어 도 합리적으로 ‘작게, 오래’…트리 장식에 지갑 안 연다",
+     "link": "https://www.khan.co.kr/article/202612191000001",
+     "t": "2026-12-19T10:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "KCC글라스가 짚은 인테리어 소비 트렌드 …“부분 시공 수요 4년 새 88% 증...",
+     "link": "https://www.donga.com/news/Economy/article/all/20261218/135224519/1",
+     "t": "2026-12-18T11:06:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "에이스침대 \"럭셔리 가구 '박스터’로 연말 인테리어 를\"",
+     "link": "https://www.hankyung.com/article/202612188327i",
+     "t": "2026-12-18T10:40:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "'구해줘! 홈즈' 낡은 외관 뒤 숨겨진 매력…서울 구축들 반전 인테리어",
+     "link": "http://enews.imbc.com/News/RetrieveNewsInfo/528524",
+     "t": "2026-12-18T09:12:00+09:00",
+     "by": "enews.imbc.com"
+    },
+    {
+     "title": "구해줘! 홈즈, 서울 구옥 반전 인테리어 공개",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303624",
+     "t": "2026-12-18T08:16:00+09:00",
+     "by": "topstarnews.net"
+    }
+   ]
+  },
+  {
    "name": "할인",
    "kind": "생활비·절약",
-   "count": 9,
+   "count": 7,
    "angles": [
     "절약",
     "추천"
@@ -242,47 +280,9 @@
    ]
   },
   {
-   "name": "인테리어",
-   "kind": "인테리어·가구",
-   "count": 8,
-   "angles": [],
-   "items": [
-    {
-     "title": "KCC글라스가 짚은 인테리어 소비 트렌드 …“부분 시공 수요 4년 새 88% 증...",
-     "link": "https://www.donga.com/news/Economy/article/all/20261218/135224519/1",
-     "t": "2026-12-18T11:06:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "에이스침대 \"럭셔리 가구 '박스터’로 연말 인테리어 를\"",
-     "link": "https://www.hankyung.com/article/202612188327i",
-     "t": "2026-12-18T10:40:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "'구해줘! 홈즈' 낡은 외관 뒤 숨겨진 매력…서울 구축들 반전 인테리어",
-     "link": "http://enews.imbc.com/News/RetrieveNewsInfo/528524",
-     "t": "2026-12-18T09:12:00+09:00",
-     "by": "enews.imbc.com"
-    },
-    {
-     "title": "구해줘! 홈즈, 서울 구옥 반전 인테리어 공개",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303624",
-     "t": "2026-12-18T08:16:00+09:00",
-     "by": "topstarnews.net"
-    },
-    {
-     "title": "최신 인테리어 트렌드 를 찾아서",
-     "link": "https://www.yna.co.kr/view/PYH20261217136800013?input=1196m",
-     "t": "2026-12-17T13:31:00+09:00",
-     "by": "yna.co.kr"
-    }
-   ]
-  },
-  {
    "name": "생활용품",
    "kind": "주방·생활용품",
-   "count": 7,
+   "count": 6,
    "angles": [],
    "items": [
     {
@@ -414,67 +414,6 @@
      "link": "https://www.joongangenews.com/news/articleView.html?idxno=571818",
      "t": "2026-12-17T17:18:00+09:00",
      "by": "joongangenews.com"
-    }
-   ]
-  },
-  {
-   "name": "정리",
-   "kind": "정리·수납",
-   "count": 4,
-   "angles": [
-    "추천",
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "이거 하나면 정리 끝…주부들 사이 입소문 난 다이소 2000원 '살림 필수...",
-     "link": "https://www.wikitree.co.kr/articles/1184165",
-     "t": "2026-12-17T18:52:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "피죤, 새해맞이 생활공간 정리 제안···침구부터 욕실까지 관리법 소...",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=157419",
-     "t": "2026-12-17T15:30:00+09:00",
-     "by": "ziksir.com"
-    },
-    {
-     "title": "[위키꿀팁] '김치 냉장고 ' 정리 하는 법, 익은 김치부터 먹도록 배치하기",
-     "link": "https://www.wikitree.co.kr/articles/1184082",
-     "t": "2026-12-17T12:40:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "“물건 버려야 웰빙 수준 오른다” 집 정리 는 12월이 적기",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121502703.html",
-     "t": "2026-12-16T09:31:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "고물가",
-   "kind": "생활비·절약",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "고물가·한파 녹인 이웃 사랑…남광주농협, 취약계층에 김장 김치 전달",
-     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72892",
-     "t": "2026-12-18T11:26:00+09:00",
-     "by": "youngnong.co.kr"
-    },
-    {
-     "title": "고물가에 달라진 연말 인테리어 …홈·테이블데코페어, 실속형 소비에 주...",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216592",
-     "t": "2026-12-16T15:38:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "홈·테이블데코페어, 고물가 시대 4대 홈스타일링 트렌드 제시",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=20261216095421513146a9e4dd7f_30",
-     "t": "2026-12-16T09:56:00+09:00",
-     "by": "beyondpost.co.kr"
     }
    ]
   },
@@ -611,6 +550,81 @@
    ]
   },
   {
+   "name": "정리",
+   "kind": "정리·수납",
+   "count": 3,
+   "angles": [
+    "추천",
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "이거 하나면 정리 끝…주부들 사이 입소문 난 다이소 2000원 '살림 필수...",
+     "link": "https://www.wikitree.co.kr/articles/1184165",
+     "t": "2026-12-17T18:52:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "피죤, 새해맞이 생활공간 정리 제안···침구부터 욕실까지 관리법 소...",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=157419",
+     "t": "2026-12-17T15:30:00+09:00",
+     "by": "ziksir.com"
+    },
+    {
+     "title": "[위키꿀팁] '김치 냉장고 ' 정리 하는 법, 익은 김치부터 먹도록 배치하기",
+     "link": "https://www.wikitree.co.kr/articles/1184082",
+     "t": "2026-12-17T12:40:00+09:00",
+     "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "트리",
+   "kind": "인테리어·가구",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "연말 인테리어 도 합리적으로 ‘작게, 오래’…트리 장식에 지갑 안 연다",
+     "link": "https://www.khan.co.kr/article/202612191000001",
+     "t": "2026-12-19T10:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "최민수♥강주은, 갤러리급 럭셔리 하우스 자랑…초대형 트리 설치→호텔...",
+     "link": "https://www.tenasia.co.kr/article/2026121878794",
+     "t": "2026-12-18T18:00:00+09:00",
+     "by": "tenasia.co.kr"
+    },
+    {
+     "title": "검단소방서, 성탄절 트리 전기화재 예방 당부",
+     "link": "http://fpn119.co.kr/261030",
+     "t": "2026-12-17T13:34:00+09:00",
+     "by": "fpn119.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "고물가",
+   "kind": "생활비·절약",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "고물가·한파 녹인 이웃 사랑…남광주농협, 취약계층에 김장 김치 전달",
+     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72892",
+     "t": "2026-12-18T11:26:00+09:00",
+     "by": "youngnong.co.kr"
+    },
+    {
+     "title": "고물가에 달라진 연말 인테리어 …홈·테이블데코페어, 실속형 소비에 주...",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216592",
+     "t": "2026-12-16T15:38:00+09:00",
+     "by": "thefirstmedia.net"
+    }
+   ]
+  },
+  {
    "name": "난방비",
    "kind": "생활비·절약",
    "count": 2,
@@ -711,26 +725,6 @@
      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095278",
      "t": "2026-12-17T07:30:00+09:00",
      "by": "shinailbo.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "트리",
-   "kind": "인테리어·가구",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "최민수♥강주은, 갤러리급 럭셔리 하우스 자랑…초대형 트리 설치→호텔...",
-     "link": "https://www.tenasia.co.kr/article/2026121878794",
-     "t": "2026-12-18T18:00:00+09:00",
-     "by": "tenasia.co.kr"
-    },
-    {
-     "title": "검단소방서, 성탄절 트리 전기화재 예방 당부",
-     "link": "http://fpn119.co.kr/261030",
-     "t": "2026-12-17T13:34:00+09:00",
-     "by": "fpn119.co.kr"
     }
    ]
   },

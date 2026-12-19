@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-19 09:08 (한국 시간)
+갱신: 2026-12-19 10:08 (한국 시간)
 ## 최근 방송·유튜브 레시피 기사
 - 맛집의 레시피 가 집으로, 온라인의 취향이 오프라인으로…‘컬리푸드페... (venturesquare.net) https://www.venturesquare.net/1138612/
 - '흑백 요리 사' 윤남노, 식당 예약권 불법 거래에 경고… 강경 대응 예고 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121815000005540?did=NA
@@ -12,4 +12,3 @@
 - 류수영, 평생 레시피 2 출간…집밥 비법 85가지 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612170073
 - 전인화, 남편 유동근 사로잡은 집밥 레시피 공개…시어머니 비법까지 (queen.co.kr) http://www.queen.co.kr/news/articleView.html?idxno=468054
 - 전인화, ♥유동근 사로잡은 집밥 공개 "외식 안 해…시어머니 레시피 받... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025402
-- 편스토랑 전인화, 시어머니 레시피 공개 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16302023

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:08:56.620115+09:00",
+ "updated": "2026-12-19T10:08:32.149540+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -88,7 +88,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 27,
+   "count": 25,
    "angles": [
     "에 좋은",
     "부작용",
@@ -171,7 +171,7 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 17,
+   "count": 16,
    "angles": [
     "부작용"
    ],
@@ -333,44 +333,42 @@
    ]
   },
   {
-   "name": "치매",
+   "name": "감기",
    "kind": "질환·증상",
-   "count": 11,
+   "count": 10,
    "angles": [
-    "부작용",
-    "에 좋은",
-    "효능"
+    "에 좋은"
    ],
    "items": [
     {
-     "title": "체성분 데이터로 치매 선별·부상 예방까지, '인바디라이크' 1기 6개사 ...",
-     "link": "https://platum.kr/archives/301613",
-     "t": "2026-12-18T10:52:00+09:00",
-     "by": "platum.kr"
+     "title": "\" 감기 몸살인 줄…\" 겨울철 '난방 두통', 뇌혈관 질환 증상과 구별해야",
+     "link": "https://www.sportschosun.com/life/2026-12-19/202612190100110400008481",
+     "t": "2026-12-19T09:27:00+09:00",
+     "by": "sportschosun.com"
     },
     {
-     "title": "폐경기 호르몬 치료, 치매 막을 수 있을까?",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71579",
-     "t": "2026-12-17T21:00:00+09:00",
-     "by": "hidoc.co.kr"
+     "title": "감기 뒤끝 8주째? 진짜 범인은 따로 있습니다",
+     "link": "https://www.khan.co.kr/article/202612190900035",
+     "t": "2026-12-19T09:00:00+09:00",
+     "by": "khan.co.kr"
     },
     {
-     "title": "\"칫솔질 어떻게 하고 계세요?\"… 치아에 '이것' 있는 사람, 치매 위험 높...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71431",
-     "t": "2026-12-17T20:00:00+09:00",
-     "by": "hidoc.co.kr"
+     "title": "‘감기 막는 어벤져스’ 네 가지 영양소 챙겨라",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801874.html",
+     "t": "2026-12-18T21:01:00+09:00",
+     "by": "health.chosun.com"
     },
     {
-     "title": "치매·파킨슨병 환자 직접 사망 원인 1위는 폐렴 등 호흡기 질환",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632118",
-     "t": "2026-12-17T18:26:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "“12월 내리는 비, 한국인 말살 시작”…유독 안 낫는 감기의 정체는?",
+     "link": "https://weekly.khan.co.kr/article/202612172316011",
+     "t": "2026-12-17T23:16:00+09:00",
+     "by": "weekly.khan.co.kr"
     },
     {
-     "title": "매일 먹는 음식이 치매를 부른다?…뇌 건강 위협하는 식단",
-     "link": "https://kormedi.com/?p=2925676",
-     "t": "2026-12-17T16:01:00+09:00",
-     "by": "kormedi.com"
+     "title": "머리가 멍하고 지끈지끈… 감기 몸살인 줄 알았더니 아니다?",
+     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34303",
+     "t": "2026-12-17T14:36:00+09:00",
+     "by": "jhealthmedia.joins.com"
     }
    ]
   },
@@ -415,85 +413,44 @@
    ]
   },
   {
-   "name": "감기",
+   "name": "치매",
    "kind": "질환·증상",
-   "count": 9,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "감기 뒤끝 8주째? 진짜 범인은 따로 있습니다",
-     "link": "https://www.khan.co.kr/article/202612190900035",
-     "t": "2026-12-19T09:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "‘감기 막는 어벤져스’ 네 가지 영양소 챙겨라",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801874.html",
-     "t": "2026-12-18T21:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "“12월 내리는 비, 한국인 말살 시작”…유독 안 낫는 감기의 정체는?",
-     "link": "https://weekly.khan.co.kr/article/202612172316011",
-     "t": "2026-12-17T23:16:00+09:00",
-     "by": "weekly.khan.co.kr"
-    },
-    {
-     "title": "머리가 멍하고 지끈지끈… 감기 몸살인 줄 알았더니 아니다?",
-     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34303",
-     "t": "2026-12-17T14:36:00+09:00",
-     "by": "jhealthmedia.joins.com"
-    },
-    {
-     "title": "평소 ‘포옹’을 자주 하는 사람, 감기에 안 걸린다?",
-     "link": "https://www.wkorea.com/2026/12/17/%ed%8f%89%ec%86%8c-%ed%8f%ac%ec%98%b9%ec%9d%84-%ec%9e%90%ec%a3%bc-%ed%95%98%eb%8a%94-%ec%82%ac%eb%9e%8c-%ea%b0%90%ea%b8%b0%ec%97%90-%ec%95%88-%ea%b1%b8%eb%a6%b0%eb%8b%a4/?utm_source=naver&utm_medium=partnership",
-     "t": "2026-12-17T10:02:00+09:00",
-     "by": "wkorea.com"
-    }
-   ]
-  },
-  {
-   "name": "견과류",
-   "kind": "식품·제철",
-   "count": 9,
+   "count": 10,
    "angles": [
     "부작용",
-    "먹는 법",
-    "효능",
-    "에 좋은"
+    "에 좋은",
+    "효능"
    ],
    "items": [
     {
-     "title": "“장내 미생물 좋아지고 당뇨병 막는 효과 ” 견과류 꾸준히 먹을 이유",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/17/2026121702701.html",
-     "t": "2026-12-18T08:01:00+09:00",
-     "by": "health.chosun.com"
+     "title": "체성분 데이터로 치매 선별·부상 예방까지, '인바디라이크' 1기 6개사 ...",
+     "link": "https://platum.kr/archives/301613",
+     "t": "2026-12-18T10:52:00+09:00",
+     "by": "platum.kr"
     },
     {
-     "title": "호두 먹으면 장 속이 바뀐다?…당뇨 위험도 낮추는 견과류",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR202612180012502bT",
-     "t": "2026-12-18T05:01:00+09:00",
-     "by": "yonhapnewstv.co.kr"
+     "title": "폐경기 호르몬 치료, 치매 막을 수 있을까?",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71579",
+     "t": "2026-12-17T21:00:00+09:00",
+     "by": "hidoc.co.kr"
     },
     {
-     "title": "나무 견과류 먹으면 장내 미생물 달라져…당뇨병 위험 감소에도 영향",
-     "link": "https://www.hankyung.com/article/2026121649037",
-     "t": "2026-12-16T22:49:00+09:00",
-     "by": "hankyung.com"
+     "title": "\"칫솔질 어떻게 하고 계세요?\"… 치아에 '이것' 있는 사람, 치매 위험 높...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71431",
+     "t": "2026-12-17T20:00:00+09:00",
+     "by": "hidoc.co.kr"
     },
     {
-     "title": "호두 등 견과류 꾸준히 먹으면 제2형 당뇨병 위험 낮아져",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632004",
-     "t": "2026-12-16T17:22:00+09:00",
+     "title": "치매·파킨슨병 환자 직접 사망 원인 1위는 폐렴 등 호흡기 질환",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632118",
+     "t": "2026-12-17T18:26:00+09:00",
      "by": "mdtoday.co.kr"
     },
     {
-     "title": "견과류 먹으면 장내 미생물 달라진다…당뇨병 위험도↓",
-     "link": "https://www.segye.com/newsView/20261216509863?OutUrl=naver",
-     "t": "2026-12-16T17:02:00+09:00",
-     "by": "segye.com"
+     "title": "매일 먹는 음식이 치매를 부른다?…뇌 건강 위협하는 식단",
+     "link": "https://kormedi.com/?p=2925676",
+     "t": "2026-12-17T16:01:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },
@@ -576,6 +533,49 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632225",
      "t": "2026-12-17T15:02:00+09:00",
      "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "견과류",
+   "kind": "식품·제철",
+   "count": 7,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "효능",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "“장내 미생물 좋아지고 당뇨병 막는 효과 ” 견과류 꾸준히 먹을 이유",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/17/2026121702701.html",
+     "t": "2026-12-18T08:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "호두 먹으면 장 속이 바뀐다?…당뇨 위험도 낮추는 견과류",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR202612180012502bT",
+     "t": "2026-12-18T05:01:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "나무 견과류 먹으면 장내 미생물 달라져…당뇨병 위험 감소에도 영향",
+     "link": "https://www.hankyung.com/article/2026121649037",
+     "t": "2026-12-16T22:49:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "호두 등 견과류 꾸준히 먹으면 제2형 당뇨병 위험 낮아져",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632004",
+     "t": "2026-12-16T17:22:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "견과류 먹으면 장내 미생물 달라진다…당뇨병 위험도↓",
+     "link": "https://www.segye.com/newsView/20261216509863?OutUrl=naver",
+     "t": "2026-12-16T17:02:00+09:00",
+     "by": "segye.com"
     }
    ]
   },
@@ -740,46 +740,6 @@
    ]
   },
   {
-   "name": "신약",
-   "kind": "기타",
-   "count": 5,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "포도테라퓨틱스, 셀트리온과 항암 신약 효능 평가 연구용역 계약",
-     "link": "https://www.metroseoul.co.kr/article/20261216500481",
-     "t": "2026-12-16T13:34:00+09:00",
-     "by": "metroseoul.co.kr"
-    },
-    {
-     "title": "포도테라퓨틱스-셀트리온, 항암 신약 효능 연구 위탁계약 체결",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424300",
-     "t": "2026-12-16T11:42:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "셀트리온, 중증근무력증 신약 효능 확인···피하주사 제형 개발 박차",
-     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=37011",
-     "t": "2026-12-16T11:18:00+09:00",
-     "by": "biotimes.co.kr"
-    },
-    {
-     "title": "포도테라퓨틱스, 셀트리온 항암 신약 효능 평가 맡는다",
-     "link": "https://www.hankyung.com/article/202612163329i",
-     "t": "2026-12-16T11:13:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "포도테라퓨틱스-셀트리온, 항암 신약 효능 평가 계약…오가노이드 활용",
-     "link": "https://biz.chosun.com/science-chosun/bio/2026/12/16/LZ3S3VKHWBGGZCS6LLXJ6XTD2Q/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-16T09:38:00+09:00",
-     "by": "biz.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "오메가3",
    "kind": "영양제",
    "count": 5,
@@ -891,6 +851,40 @@
      "link": "https://kormedi.com/?p=2925781",
      "t": "2026-12-16T16:09:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "신약",
+   "kind": "기타",
+   "count": 4,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "포도테라퓨틱스, 셀트리온과 항암 신약 효능 평가 연구용역 계약",
+     "link": "https://www.metroseoul.co.kr/article/20261216500481",
+     "t": "2026-12-16T13:34:00+09:00",
+     "by": "metroseoul.co.kr"
+    },
+    {
+     "title": "포도테라퓨틱스-셀트리온, 항암 신약 효능 연구 위탁계약 체결",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424300",
+     "t": "2026-12-16T11:42:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "셀트리온, 중증근무력증 신약 효능 확인···피하주사 제형 개발 박차",
+     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=37011",
+     "t": "2026-12-16T11:18:00+09:00",
+     "by": "biotimes.co.kr"
+    },
+    {
+     "title": "포도테라퓨틱스, 셀트리온 항암 신약 효능 평가 맡는다",
+     "link": "https://www.hankyung.com/article/202612163329i",
+     "t": "2026-12-16T11:13:00+09:00",
+     "by": "hankyung.com"
     }
    ]
   },

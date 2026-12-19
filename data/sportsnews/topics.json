@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T11:10:53.068721+09:00",
+ "updated": "2026-12-19T12:08:39.435805+09:00",
  "topics": [
   {
    "name": "K리그",
    "kind": "축구",
-   "count": 92,
+   "count": 93,
    "angles": [
     "경기 결과",
     "이적·계약",
@@ -12,6 +12,12 @@
     "부상"
    ],
    "items": [
+    {
+     "title": "파주, 임금 체불에 보조금 예산 전액 삭감…내년 K리그 서 퇴출되나",
+     "link": "https://www.news1.kr/sports/soccer/6392351",
+     "t": "2026-12-19T11:59:00+09:00",
+     "by": "news1.kr"
+    },
     {
      "title": "[오피셜] 광주 골키퍼 김경민, 11월 K리그 이달의 세이브 수상",
      "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701026",
@@ -35,19 +41,56 @@
      "link": "https://www.newspim.com/news/view/20261219000054",
      "t": "2026-12-19T08:12:00+09:00",
      "by": "newspim.com"
+    }
+   ]
+  },
+  {
+   "name": "이강인",
+   "kind": "축구",
+   "count": 78,
+   "angles": [
+    "경기 결과",
+    "이적·계약",
+    "부상",
+    "대표팀"
+   ],
+   "items": [
+    {
+     "title": "이럴 수가! 'LEE, PSG 벤치 멤버였다'… 이강인 , 아틀레티코 이적 뒤 '첫 ...",
+     "link": "https://www.sportschosun.com/football/2026-12-19/202612190100110780008502",
+     "t": "2026-12-19T11:47:00+09:00",
+     "by": "sportschosun.com"
     },
     {
-     "title": "프로축구연맹, '임금체불' 2개월 이상 길어지는 K리그 2 파주FC에 전액 융...",
-     "link": "https://www.thesportstimes.co.kr/news/articleView.html?idxno=378462",
-     "t": "2026-12-19T07:05:00+09:00",
-     "by": "thesportstimes.co.kr"
+     "title": "스페인 라디오 패널들, 오르티스 기용론 펴며 이강인 이적료와 기록까지...",
+     "link": "https://www.wikitree.co.kr/articles/1184612",
+     "t": "2026-12-19T11:40:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "'축구화 닦이' 소리 들은 이강인 , 멀티 도움도 소용없었다…스페인 패널...",
+     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025859",
+     "t": "2026-12-19T10:50:00+09:00",
+     "by": "spotvnews.co.kr"
+    },
+    {
+     "title": "‘이강인 절친’ 구보 향한 냉혹한 평가···“세계적 스타 될 재목 아...",
+     "link": "https://sports.khan.co.kr/article/202612190950003?pt=nv",
+     "t": "2026-12-19T09:51:00+09:00",
+     "by": "sports.khan.co.kr"
+    },
+    {
+     "title": "\" 이강인 0원 방출만큼 이해하기 어려운 일 없을 것\" 스페인 현지 의문 폭...",
+     "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102498",
+     "t": "2026-12-19T09:35:00+09:00",
+     "by": "fourfourtwo.co.kr"
     }
    ]
   },
   {
    "name": "손흥민",
    "kind": "축구",
-   "count": 76,
+   "count": 77,
    "angles": [
     "대표팀",
     "경기 결과",
@@ -55,6 +98,12 @@
     "부상"
    ],
    "items": [
+    {
+     "title": "[축구] 모레노 감독 \"압도하는 축구… 주장은 손흥민\"",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3458776",
+     "t": "2026-12-19T11:16:00+09:00",
+     "by": "newscj.com"
+    },
     {
      "title": "'1,100억 완전 영입' 마르무쉬, 손흥민 데뷔 시즌 소환…토트넘 \"의심 없...",
      "link": "https://www.jemin.com/news/articleView.html?idxno=853177",
@@ -78,62 +127,13 @@
      "link": "https://www.goal.com/kr/뉴스/a/bltedcf3469d21f6ec3",
      "t": "2026-12-19T08:13:00+09:00",
      "by": "goal.com"
-    },
-    {
-     "title": "“ 손흥민 은 진정한 전설이다” 외친 19살 토트넘 유망주, 독일에서 ‘잠...",
-     "link": "https://sports.khan.co.kr/article/202612190808003?pt=nv",
-     "t": "2026-12-19T08:08:00+09:00",
-     "by": "sports.khan.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "이강인",
-   "kind": "축구",
-   "count": 76,
-   "angles": [
-    "경기 결과",
-    "이적·계약",
-    "부상",
-    "대표팀"
-   ],
-   "items": [
-    {
-     "title": "'축구화 닦이' 소리 들은 이강인 , 멀티 도움도 소용없었다…스페인 패널...",
-     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025859",
-     "t": "2026-12-19T10:50:00+09:00",
-     "by": "spotvnews.co.kr"
-    },
-    {
-     "title": "‘이강인 절친’ 구보 향한 냉혹한 평가···“세계적 스타 될 재목 아...",
-     "link": "https://sports.khan.co.kr/article/202612190950003?pt=nv",
-     "t": "2026-12-19T09:51:00+09:00",
-     "by": "sports.khan.co.kr"
-    },
-    {
-     "title": "\" 이강인 0원 방출만큼 이해하기 어려운 일 없을 것\" 스페인 현지 의문 폭...",
-     "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102498",
-     "t": "2026-12-19T09:35:00+09:00",
-     "by": "fourfourtwo.co.kr"
-    },
-    {
-     "title": "‘日 축구 기쁜 소식!’ 이강인과 같은 ‘505억의 사나이’ 등극···獨...",
-     "link": "https://sports.khan.co.kr/article/202612190909003?pt=nv",
-     "t": "2026-12-19T09:10:00+09:00",
-     "by": "sports.khan.co.kr"
-    },
-    {
-     "title": "' 이강인 의 어깨는 무겁다'… 공격진 줄부상에 맞는 셀타 비고전→ 西 매...",
-     "link": "https://www.besteleven.com/news/articleView.html?idxno=315027",
-     "t": "2026-12-19T09:08:00+09:00",
-     "by": "besteleven.com"
     }
    ]
   },
   {
    "name": "김민재",
    "kind": "축구",
-   "count": 60,
+   "count": 66,
    "angles": [
     "경기 결과",
     "부상",
@@ -141,34 +141,34 @@
    ],
    "items": [
     {
-     "title": "'철벽 수비' 김민재 풀타임…뮌헨, 2-0 완승으로 2연패 탈출",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=734485",
-     "t": "2026-12-19T11:12:00+09:00",
-     "by": "hidomin.com"
+     "title": "김민재 풀타임 활약, 바이에른 뮌헨 무실점 승리로 2연패 탈출",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97123",
+     "t": "2026-12-19T12:06:00+09:00",
+     "by": "mediafine.co.kr"
     },
     {
-     "title": "'두 경기 8실점' 뮌헨, 김민재 선발 복귀하자 무실점 승리",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01892566645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-19T10:38:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "\"승리 보증 수표\" 김민재 , 최하 평점 6점 굴욕→최고 평점 2점 대반전! ...",
-     "link": "http://www.osen.co.kr/article/G1112925182",
-     "t": "2026-12-19T10:34:00+09:00",
-     "by": "osen.co.kr"
-    },
-    {
-     "title": "베스트11 5명 교체, 김민재 복귀 후 수비진 안정…바이에른 뮌헨, 브레멘...",
-     "link": "https://www.mydaily.co.kr/page/view/2026121910253430730",
-     "t": "2026-12-19T10:30:00+09:00",
+     "title": "'철벽' 김민재 가 돌아왔다! 브레멘전 풀타임 활약→뮌헨 2연패 탈출, 현...",
+     "link": "https://www.mydaily.co.kr/page/view/2026121910342386616",
+     "t": "2026-12-19T12:03:00+09:00",
      "by": "mydaily.co.kr"
     },
     {
-     "title": "바이에른 뮌헨, 김민재 풀타임 활약 앞세워 브레멘 2-0 꺾고 리그 2위",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853167",
-     "t": "2026-12-19T10:26:00+09:00",
-     "by": "jemin.com"
+     "title": "8점! 8.25점! 8.5점!…'패스성공률 90%' 김민재 , 잇단 최고 평점에 '황제...",
+     "link": "https://isplus.com/article/view/isp202612190015",
+     "t": "2026-12-19T11:30:00+09:00",
+     "by": "isplus.com"
+    },
+    {
+     "title": "\"이제 김민재 가 뮌헨 주전이다\"...더 카이저(황제) 지목→브레멘전 압도...",
+     "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701027",
+     "t": "2026-12-19T11:25:00+09:00",
+     "by": "interfootball.co.kr"
+    },
+    {
+     "title": "‘김민재 소속팀’ 바이에른 뮌헨 훈련장서 사생 팬 분신 소동",
+     "link": "https://www.chosun.com/sports/world-football/2026/12/19/2UZVSTUKWRHG7LMPH4ZA35O6FY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-19T11:19:00+09:00",
+     "by": "chosun.com"
     }
    ]
   },
@@ -256,6 +256,46 @@
    ]
   },
   {
+   "name": "KLPGA",
+   "kind": "골프",
+   "count": 18,
+   "angles": [
+    "경기 결과"
+   ],
+   "items": [
+    {
+     "title": "'유종의 미' 유지나, KLPGA 타이완 모바일 오픈 압승…청야니 7위(종합)",
+     "link": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022900",
+     "t": "2026-12-19T11:38:00+09:00",
+     "by": "golfhankook.hankooki.com"
+    },
+    {
+     "title": "'6타 차 압승' 유지나, 대만서 부활 신호탄... KLPGA 정규투어 시드 잃은...",
+     "link": "https://www.maniareport.com/view.php?ud=202612182321305802dad9f33a29_19",
+     "t": "2026-12-18T23:37:00+09:00",
+     "by": "maniareport.com"
+    },
+    {
+     "title": "'은퇴 고민' KLPGA 유지나, 타이완 모바일 레이디스 오픈 우승",
+     "link": "https://www.newspim.com/news/view/20261218001161",
+     "t": "2026-12-18T19:44:00+09:00",
+     "by": "newspim.com"
+    },
+    {
+     "title": "KLPGA 유지나, 타이완 모바일 레이디스 오픈 우승",
+     "link": "https://www.newsis.com/view/NISX20261218_0003915670",
+     "t": "2026-12-18T19:27:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "유지나, KLPGA 타이완 모바일 오픈 6타차 압도적인 우승",
+     "link": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022898",
+     "t": "2026-12-18T15:48:00+09:00",
+     "by": "golfhankook.hankooki.com"
+    }
+   ]
+  },
+  {
    "name": "안세영",
    "kind": "기타 종목",
    "count": 18,
@@ -292,46 +332,6 @@
      "link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553797962",
      "t": "2026-12-19T01:46:00+09:00",
      "by": "sportalkorea.com"
-    }
-   ]
-  },
-  {
-   "name": "KLPGA",
-   "kind": "골프",
-   "count": 17,
-   "angles": [
-    "경기 결과"
-   ],
-   "items": [
-    {
-     "title": "'6타 차 압승' 유지나, 대만서 부활 신호탄... KLPGA 정규투어 시드 잃은...",
-     "link": "https://www.maniareport.com/view.php?ud=202612182321305802dad9f33a29_19",
-     "t": "2026-12-18T23:37:00+09:00",
-     "by": "maniareport.com"
-    },
-    {
-     "title": "'은퇴 고민' KLPGA 유지나, 타이완 모바일 레이디스 오픈 우승",
-     "link": "https://www.newspim.com/news/view/20261218001161",
-     "t": "2026-12-18T19:44:00+09:00",
-     "by": "newspim.com"
-    },
-    {
-     "title": "KLPGA 유지나, 타이완 모바일 레이디스 오픈 우승",
-     "link": "https://www.newsis.com/view/NISX20261218_0003915670",
-     "t": "2026-12-18T19:27:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "유지나, KLPGA 타이완 모바일 오픈 6타차 압도적인 우승",
-     "link": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022898",
-     "t": "2026-12-18T15:48:00+09:00",
-     "by": "golfhankook.hankooki.com"
-    },
-    {
-     "title": "이예원, 김민솔, 서교림 등 12명 제19대 KLPGA 홍보모델 선정...박결, 9회...",
-     "link": "https://www.g-enews.com/view.php?ud=202612172011081250daecd3dad5_1",
-     "t": "2026-12-17T20:18:00+09:00",
-     "by": "g-enews.com"
     }
    ]
   },

@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-19T11:10:53.068721+09:00",
+ "updated": "2026-12-19T12:08:39.435805+09:00",
  "car": [
   {
    "name": "현대차그룹 새만금",
-   "count": 56,
+   "count": 55,
    "items": [
+    {
+     "title": "현대차그룹, 새만금 AIDC 10조 확대…피지컬 AI 판 키운다",
+     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131822",
+     "t": "2026-12-19T12:00:00+09:00",
+     "by": "ntoday.co.kr"
+    },
     {
      "title": "현대차그룹, 새만금 데이터센터·태양광 협약…AI 데이터센터 총사업비...",
      "link": "http://www.dailypop.kr/news/articleView.html?idxno=106030",
@@ -28,12 +34,6 @@
      "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=670312",
      "t": "2026-12-18T21:24:00+09:00",
      "by": "kfenews.co.kr"
-    },
-    {
-     "title": "현대차그룹, 새만금 AI 데이터센터에 10조원 투자…내년 3월 착공",
-     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149788",
-     "t": "2026-12-18T19:06:00+09:00",
-     "by": "gpkorea.com"
     }
    ]
   },
@@ -74,8 +74,44 @@
    ]
   },
   {
-   "name": "현대차 새만금",
+   "name": "관세 장벽",
    "count": 14,
+   "items": [
+    {
+     "title": "박정성 통상본부장 방미…디지털 규제· 자동차 비 관세 장벽 논의",
+     "link": "https://www.etnews.com/20261219000021",
+     "t": "2026-12-19T11:15:00+09:00",
+     "by": "etnews.com"
+    },
+    {
+     "title": "한미 정상회담 맞춰 통상 수장 방미...\"비 관세 장벽 논의\"",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612190730536155",
+     "t": "2026-12-19T07:30:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "통상본부장 “미국과 비 관세 장벽 집중 논의”",
+     "link": "https://www.hani.co.kr/arti/international/america/1292717.html",
+     "t": "2026-12-19T07:04:00+09:00",
+     "by": "hani.co.kr"
+    },
+    {
+     "title": "방미 통상본부장 “미국과 비 관세 장벽 집중 논의”",
+     "link": "https://www.hani.co.kr/arti/international/america/1292717.html",
+     "t": "2026-12-19T07:04:00+09:00",
+     "by": "hani.co.kr"
+    },
+    {
+     "title": "박정성 통상본부장 \"美와 디지털 등 비 관세 장벽 합의이행 논의\"",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209882",
+     "t": "2026-12-19T06:58:00+09:00",
+     "by": "tfmedia.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "현대차 새만금",
+   "count": 13,
    "items": [
     {
      "title": "현대차, 새만금에 13조 피지컬 AI 밸리 구축…로봇· 자율주행 속도",
@@ -106,42 +142,6 @@
      "link": "https://www.mk.co.kr/article/12237883",
      "t": "2026-12-18T16:49:00+09:00",
      "by": "mk.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "관세 장벽",
-   "count": 13,
-   "items": [
-    {
-     "title": "한미 정상회담 맞춰 통상 수장 방미...\"비 관세 장벽 논의\"",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612190730536155",
-     "t": "2026-12-19T07:30:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "통상본부장 “미국과 비 관세 장벽 집중 논의”",
-     "link": "https://www.hani.co.kr/arti/international/america/1292717.html",
-     "t": "2026-12-19T07:04:00+09:00",
-     "by": "hani.co.kr"
-    },
-    {
-     "title": "방미 통상본부장 “미국과 비 관세 장벽 집중 논의”",
-     "link": "https://www.hani.co.kr/arti/international/america/1292717.html",
-     "t": "2026-12-19T07:04:00+09:00",
-     "by": "hani.co.kr"
-    },
-    {
-     "title": "박정성 통상본부장 \"美와 디지털 등 비 관세 장벽 합의이행 논의\"",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=209882",
-     "t": "2026-12-19T06:58:00+09:00",
-     "by": "tfmedia.co.kr"
-    },
-    {
-     "title": "박정성 통상본부장 방미…한미 비 관세 장벽 집중 협의",
-     "link": "https://www.fnnews.com/news/202612190534537920",
-     "t": "2026-12-19T05:36:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   },

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-20 03:08 (한국 시간)
+갱신: 2026-12-20 03:15 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 29곳)
    - [김병철 시선⑭] 용인 경강선 연장·JTX 병행 추진…국가산단 철도 접근... http://www.newstown.co.kr/news/articleView.html?idxno=726184
@@ -17,18 +17,18 @@
    - [르포] "휴가 갈 돈도 없어 거리로"…성탄방학 첫날 파리서 ' 생활비 시위... https://www.yna.co.kr/view/AKR20261220001700081?input=1195m
    - 손수호 변호사 “아내 월급 본인이 쓰고 내 카드 따로 줘” 최고의 남편... https://www.newsen.com/news_view.php?uid=202612200009341710
    - '1시간 일찍 퇴근' vs ' 월급 10% 인상'…직장인 70%의 선택은 https://www.newsis.com/view/NISX20261217_0003912796
-5. **트럼프** (언론사 29곳)
+5. **트럼프** (언론사 30곳)
+   - [기자수첩] 트럼프는 미군 철수 거론… 이재명은 자주국방, 그렇다면 국... https://www.newscj.com/news/articleView.html?idxno=3458895
    - 도널드 트럼프 미 대통령, 긴축·통상압박 속 미국 증시·코스피 요동 http://www.breaknews.com/1261930
    - 트럼프 "무역적자 해소" 압박…李대통령 "핵잠 협의 가속" 당부 https://www.pressian.com/pages/articles/2026121920425852120?utm_source=naver&utm_medium=search
-   - 트럼프, 주한미군 철수 거론하며 ‘적자 해소’ 압박 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743332&ref=A
-6. **지방 이전** (언론사 13곳)
+6. **지방 이전** (언론사 14곳)
    - 한은 지방 이전 논란에…이 대통령 "협조하시기 바랍니다" https://www.thescoop.co.kr/news/articleView.html?idxno=312707
+   - 李대통령 지방 이전 압박에 한은 내부 대응 분주…주말 간부·직원 토론... https://www.econovill.com/news/articleView.html?idxno=761564
    - 한은 지방 이전 갈등 확산...“국가 정책 협조해야” vs “공개토론 촉구... https://www.m-economynews.com/news/article.html?no=74614
-   - 한은 지방 이전 갈등 확산…노조 “ 정부 ·여당 공개 토론하자” https://www.kbmaeil.com/article/20261219500186
-7. **한은** (언론사 21곳)
+7. **한은** (언론사 23곳)
+   - '한은 이전' 논란, 정치 쟁점화?...이 대통령 "국가 정책 협조해라" https://www.ytn.co.kr/_ln/0101_202612200023184309
    - 한은 지방 이전 논란에…이 대통령 "협조하시기 바랍니다" https://www.thescoop.co.kr/news/articleView.html?idxno=312707
-   - 李대통령, '한국은행 지방이전' 공식화… 한은 "못 간다" 강력 반발 https://m.skyedaily.com/news_view.html?ID=316473
-   - 한은 지방 이전 갈등 확산...“국가 정책 협조해야” vs “공개토론 촉구... https://www.m-economynews.com/news/article.html?no=74614
+   - 李 "국가 정책 협조해달라"…지방이전 반대 피켓 든 한은 https://www.fntimes.com/html/view.php?ud=202612192259238482179ad43907_18
 8. **경강선 연장** (언론사 10곳)
    - 경강선 연장 길 찾는 용인시…JTX는 안성 등 7개 시·군과 공조 https://www.newsfreezone.co.kr/news/articleView.html?idxno=725252
    - [김병철 시선⑭] 용인 경강선 연장·JTX 병행 추진…국가산단 철도 접근... http://www.newstown.co.kr/news/articleView.html?idxno=726184
@@ -48,6 +48,7 @@
 - 버팀목 전세자금대출 기본 금리 연 1.9~3.5%…일반·청년·신혼부부 한도... (마감 2027-03-05) https://www.cbci.co.kr/news/articleView.html?idxno=637481
 
 ## 최근 24시간 소식
+- 美국방수권법, 65년만에 첫 무산 위기…'이란 전쟁' 놓고 의회 교착 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01088966645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - "내년 부동산 결국 오른다"…전문가가 꼽은 세 가지 이유 (newsis.com) https://www.newsis.com/view/NISX20261218_0003914767
 - 기업 실적 '역대급'이라는데...중소기업 절반 "올해 어려웠다" (ytn.co.kr) https://www.ytn.co.kr/_ln/0102_202612200250140716
 - [N위크] 정부, '양극화 완화' 국민 제안 받는다...내년 경제정책 방향은... (tfmedia.co.kr) https://www.tfmedia.co.kr/news/article.html?no=209885
@@ -64,6 +65,7 @@
 - [김병철 인물탐구⑥] 전진선 양평군수, 자원순환센터 매립장 30년 연장에... (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726191
 - 아르헨티나 실업률 8.3%… 밀레이 긴축 속 기업 3만4천곳 폐업 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458894
 - [광명 민선 9기 공약 대해부⑧] 박승원, 24시간 긴급돌봄·영유아 무상보... (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726190
+- [기자수첩] 트럼프는 미군 철수 거론… 이재명은 자주국방, 그렇다면 국... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458895
 - [성남 민선 9기 공약 대해부⑨] 신상진, 대학생 학기당 150만 원 지원…... (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726188
 - 골프회원권 팔 때 주식 손실로 절세할 수 있을까 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330644
 - [추미애 경기도정 대해부⑫] 늘어난 예산, 줄어든 가용재원…경기도 새... (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726185
@@ -76,14 +78,12 @@
 - "눈으로 직접 확인하고 계약한다"...안정성·혜택 잡는 12월 미분양 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330642
 - 남양주시, 왕숙 신도시 개발 대비 하수처리 능력 하루 7만㎥ 확대 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726171
 - 美 필라델피아반도체 레버리지 ETF 33.48%↑…천연가스 인버스 ETN 20%대 ... (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797693860695835276
-- CITA Lab, 해킹 몇 주 전까지 침투 테스트 글 올리며 정상 업체 행세했다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184700
-- 미국 S&P500·나스닥100 ETF 4종 거래대금 29.57%↑…10조7천억원 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797693651695834276
 
 
 ---
 
 # 오늘의 글감 · 카테크
-갱신: 2026-12-20 03:08 (한국 시간)
+갱신: 2026-12-20 03:15 (한국 시간)
 ## 지금 자동차 이슈
 1. **현대차그룹 새만금** (언론사 38곳)
    - 현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…2027년 3월 착... https://www.webeconomy.co.kr/news/articleView.html?idxno=2422187
@@ -205,9 +205,9 @@
 ---
 
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-20 03:08 (한국 시간)
+갱신: 2026-12-20 03:15 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 189건) · 많이 다룬 방향: 추천, 주의
+- **김장** (계절 살림, 기사 188건) · 많이 다룬 방향: 추천, 주의
 - **난방** (계절 살림, 기사 72건) · 많이 다룬 방향: 절약, 주의, 추천
 - **전기요금** (생활비·절약, 기사 15건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 9건)
@@ -266,7 +266,7 @@
 ---
 
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-20 03:08 (한국 시간)
+갱신: 2026-12-20 03:15 (한국 시간)
 ## 최근 방송·유튜브 레시피 기사
 - 하석진, 레시피 묻는 양대혁에 "결이 레스토랑 데리고 와라" (slist.kr) https://www.slist.kr/news/articleView.html?idxno=791069
 - 맛집의 레시피 가 집으로, 온라인의 취향이 오프라인으로…‘컬리푸드페... (venturesquare.net) https://www.venturesquare.net/1138612/
@@ -283,7 +283,7 @@
 ---
 
 # 오늘의 글감 · 건강
-갱신: 2026-12-20 03:08 (한국 시간)
+갱신: 2026-12-20 03:15 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 29건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **수면** (운동·생활, 기사 27건) · 많이 다룬 방향: 효능
@@ -337,7 +337,7 @@
 ---
 
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-20 03:08 (한국 시간)
+갱신: 2026-12-20 03:15 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 79건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **이강인** (축구, 기사 71건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
@@ -417,10 +417,10 @@
 ---
 
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-20 03:08 (한국 시간)
+갱신: 2026-12-20 03:15 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '나혼산' 1년 출연 후 사라진 아나운서…"재출연? 꼭 나가고 싶은 건 ... (기사 1건) https://news.nate.com/view/20261219n11554
-- '굿파트너2' 권해효, 장나라 친부였나…엄마 장례식장 찾은 충격 엔딩 (기사 4건) https://news.nate.com/view/20261219n12161
+- '굿파트너2' 권해효, 장나라 친부였나…엄마 장례식장 찾은 충격 엔딩 (기사 5건) https://news.nate.com/view/20261219n12161
 - 20기 정숙, '파혼' 영호와의 '뽀뽀' 장면 소환에 분노 "최소한의 존중... (기사 1건) https://news.nate.com/view/20261219n11754
 - 송혜교, 이렇게 아담했나…"만만이랑" 공유와 설렘 유발 '덩치 차이' [... (기사 1건) https://news.nate.com/view/20261219n11340
 - '얼짱' 유혜주, 둘째 출산 후 달라진 외모 의식했나…통통한 볼에 "띵... (기사 1건) https://news.nate.com/view/20261219n10775
@@ -442,6 +442,7 @@
 
 ## 최근 연예 기사
 - '정경호와 결별' 수영, 14년 만에 솔로로 맞은 연말…"행복해져라 얍" [★해시태그] (www.xportsnews.com) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wZ04tcmRGTTRhZWdfYWZoLUJHblJ2anFwS2hEcW1iZ0RES1NfekxaNmlBc2tYUGJjanQ4bmFaNnZzcGJJTi0yQ1J5czFIQ09fekpWbw?oc=5
+- ‘황신혜 딸’ 이진이, 드라마 ‘그래, 이혼하자’ 출연 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE80ZjNkd2lGS1BjbzR3OWhLRjB3NEJienV6MmJlX1R6TUNPdVpkbVhPNjhMak9hQjlQd3laMnoxQlpES2lNVUt3RXo3ckFreVhsVERhZQ?oc=5
 - 블랙핑크 리사, '비서진' 예고편 공개, 이서진 "러블리한 느낌" (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTFBnWlZDMHljZGVoVDJLTC1acnpvMF96TTh0dkRHeDZtaG9MNUs5Y1JKRkd0SU8teUgxSnp4QkJNeGdRN0NGSHY3RW9EM2pJaW1PQkpiS1R4M0k4eGlveXNUR3pNMEhxY0c5MWRpMGlR?oc=5
 - "운동선수 다신 안 만나" 혼전계약서-하객 350명…두 딸 둔 NFL 슈퍼스타 파혼 → 속사정 공개 "우리 사랑이 돈 때문이라고?" (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFBiaUQ5VDlqcHgtd0F0bVlJbTVWYldlZFlYY2FEejZRYlBvRzBNNlhTVFZCeE5vb3NJWWlDVUFocV92LTVOc2gzYjdzOGVTcm9PNjhzN0dBdTctNm1tY21IRHpvRm5PMmdvQ0Z1V0U2SUQ?oc=5
 - 김민 '동두천 자연인'→유리 제주 라이프…'나혼산' 2054 시청률 예능 1위 (iMBC 연예) https://news.google.com/rss/articles/CBMijwFBVV95cUxNQk4wLVUzMU5FLVQ2akxXdEtJelUtTF9jRHg0cGVHYk1xVW1XYmtoYVBKUmZGTXVUcFVUaW9yakRiVGE4VGtIRlpaZ2Y5QlZhMEZMVzdqS21kYjI0WTdjTnI3VVlVaEpsb0dtYS1Dd3RPR2VGWE04a2ZYVlZvaFVDalVxNXNFWXpIa1g5MXhOaw?oc=5
@@ -461,7 +462,6 @@
 - 고우림, 예능 춤 무대 향한 아내 김연아의 현실 반응 공개 (Dosya Haber) https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4YnBKMll5b0JHN1cxM0ZzRU42TE5VcmlNNTJvQ2p2azZlNU8xa2ZIMGw1WmM2aFhXX3BHaDcxelNhUGszZTJ5cmdRYnZUVi0zSUNOTzk3dVQzWGJtNDBBNVcwdTg?oc=5
 - 아워홈은 KBS 2TV 예능 프로그램 '신상출시 편스토랑'과 협업한 온더고 신제품 '안성훈의 훈제오리 마늘쫑 비빔밥'을 출시했다. 〈자료 아워홈〉 (전자신문) https://news.google.com/rss/articles/CBMi-glBVV95cUxQWW9qWnNsQUhDQ3VMemlIb2VHYXdGWDUxZEQzR0lEVE5CMlRaOXpjalJxR3FmTWZRZzlmQUotWkt4NU5sc1ZRWjNIMkFlblh0SW54akJYU1FjaFN6NlpITTJiajdYeFdKczdINTlDOEFCMFpJQU1yaEVfcFpOcXlWYWJ2RkF1WTlHMHJ3RlFvN3J2YnZ0dndfV2VLR2V6YkUyWXowVU83NlNPWFZDSWJfQ2xQdkpBbzRkckowYng3YmVmbkxEa1NMZlRELU4wc05iM295S29rOUs2dGZpVDNUbUpfanJvZkVsbExPWndVeUhBSnBTWkxad3lqbHowcUpsa05HdGQ1dk15Uno2dVVTTkVCQTB4bnFPRnRZUnRaY2pMN0QtSHJMaG1Vc0FGd2NOVWxKNFRPcmlNM0wtWDdsVkVaVEhGZmpRcXhrYURzZFpuZnpMY25yRDdJZ0lta1hOSkpTWHNCd2NFeFNMdk5NNmY2RkpIOHdweFlQM2Y1dnFCLTZwaHFWcXhqTDFMX3ZfQ1JiVGN3cEZZSGtsWE9BOEQ0NlJsbVYyaDNlbU80Ql9CVUdrV3Z6LVJMTTE3WUJPRHJtaDVPSHU0bU1lTGFsb0Jiazc2ak1zQzR5Z1RiTndCZW1XYnJEWWM5d0FoQzd1QTNwcEJZNzUyamtDOUkwaTN1ZkFRN3hlWVM5WkdvY2FQTVlEM0lsN1o1NFg0Q3NTWjg3NUhoT2VTVFA2TUhhVUJDTUItbTBWTVA0MS1MSkE5dlBzem9jbmZFUlRjTDJ2emJsbDFZT08yQXZ1c1lpV3JIc0NKZ3N5VDRVeUItTjZmNkJfcm5ya1FiZkd5WERURnNtQlVaU242VFVsUFZSa1UxZ3Y5aVplbW5OTTRTNndnOTc1MTlpQ3R2dFQ4alE4WWxVMEVWaEFnNEhLcEZnLWM2OWN0SW8xYTJMXzRQRk9nQUdQWThGaUZ4UHNmWlpTemhERmV4d25MR2NuZndPQko1WU9mMGNxNmdJVk1TcmtuZGwxVV90LWpJSHV5VTVKNWdqcFoyMFpTa3d5VWxxVnJqQ2NseDUxdy1fUmtfeDEwQUtQNnJjWEFtTHl0ZHZLM1Q2ZnE5eVJyMk1GcWoyZXduSHBhR0J0V2s0Mi1abjdvbE9HeFZySjRCSW5kYlpzTGZWNWJacHp0LXlRcmRpN1k4MlZjTTVnSlRTUzdZcldLamR1SFZVVnlmWXhjc0ZzTE1GcHkySTlVcmMyYkVaZU45OTZGT3hkZjFzNzRWVnJpbnlYRDRCVUVTMGNVNjlMNk9faTF2VjF5M1BUS3VtY1JlOGkxdUtielZBdTJNeWpzQTZRQVhKYkxFbDcxaFByUXFyMjJRM1g5TzFTNEhjTmVSdDU3anVGR2wtb3ktNWp4QWdkRUM5em9vT01OamJUMkdKUEtwdlVnX0tSTFExUHRLUVZTalFZQnFSX2dzZVlrelh6aG84U2ZDaFNoX3JUdHpJTElJeXFHdWRZaVhFZGVVQU1sd0RXNEtzRVBkMVFORm94a1dzdVFIclFLOEJIQkxncm4wZnJWbTZleFJvbW9aSGpwQUZqUDRzZDFNY2FUM1Z0U2RlUlFVMlpaTEpadVhwQldLRm5wYzN0Z1FGcVdnbEl3UTRkc3RXNFptQTNFMTMxcEYtcVdFcWQwcHliSVBSWFZRYUFQUQ?oc=5
 - 굿파트너2 : [11회 예고] “선 넘지 마시죠” 장나라, 리봄 건드리는 권해효 향해 단호한 경고 (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTE0xUi1Fc3JXTjNPLUZkcHVvN3B2dVgyOW5wTTc2bFViTHlKcFlRWjFvaERsTGhoY19IWWZHQTRTTnVFdkJ0RjBORDY1Ymh3WllWX3VuUHJEZXhiakRDTkR1d2poQU4tR0hlcVlMUEg3anBmazFxMkJN?oc=5
-- 교통사고 두 번에 드라마 하차…이청아, 10개월 만에 '벌크업 인간' 근황 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE9ta3FobzVxdEY3cFpQS2pqVGlKTDRieUxMc1RZeXN0OVNieW1QRXdySGo3eDFkeDdiNHlCQ3BSVXNIVHNzWFB5Szg3TmdhQVNtWHpwYk9UVFltNWNqTUJaS2gtWUNGNEhFbkhZRHRqU1BYVFnSAXhBVV95cUxNb1RvaHk0ZDl1WnU2ZHZXcHRHanJiQmM2Y2NuakNVX0xleW8tcGVVNUpZb3lVVTk4V1NveElUWlp0MEYwbHRTRGhyN2Zyd3N4ZFVPdFZ2bTlHSEtHZU4xOWYwNk5LSzE1Q0hYWHU2YW9Kc1JpdVAtSmY?oc=5
 - “지키려는 마음보다 센 건 없거든” 장나라, 자본 편에 선 박해진에게 날리는 한마디♨ (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTFBIQ056VGlaZVBLQ0NxQlh2Z2lIWHZ3TzVCU3JqTkM3NUdmZjNEODJ1UnpBVXBjM0hMVjlDb0p3Unh2T1JxTHFYY3RrZGIwM28wcS1EZDM5RERGWGtlOVJjMWU3UF9IUUsxNVoxOVo3ekMtNzB6a1lN?oc=5
 - '민폐하객 사과' 유시은♥이관희, 열애 1주년 맞이 '3000만원' 명품 커플템 자랑 (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE84TkxJRGF3eXpQYTAtck1IVEpYSDhWMDY4dnh2ci1fdGk3TUtnVzFqN0JuRTdiUkNyQkFBeWxDdEc0RURrV0ptRGtnb3ZUcDFRMFBMMA?oc=5
 - 안보현, 탈주자 하윤경 풀어줬다...“고려가 해준 건 무엇일까” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE96b2k4bHVqSUVZdlRLMHdRcXhKYVE1WG1HRDZnZlVYcC1qTy1fbUFTaGxRdnBBM21KQ3pKYUFqZ3hmcEp6clpSX25JYTJnSEVHd29Wb2VzWUJDY2l6QmllMV9INkdLQQ?oc=5

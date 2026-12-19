@@ -4,13 +4,12 @@
 - 이태성♥류효영, 커플링 맞추고 기습 입맞춤까지…핑크빛 기류 절정 (기사 3건) https://news.nate.com/view/20261218n29881
 - 이서진, 한지민 태우고 가다 렌터카 차 사고 "작살났다" 무릎 꿇고 사... (기사 5건) https://news.nate.com/view/20261218n29899
 - 베스티, 13년 만 시상식 무대 후 '역대급 감동'…"행복하게 해주셔서 ... (기사 2건) https://news.nate.com/view/20261218n29424
-- 장나라, 권해효에 15년 전에도 당했다…혼인 무효 판결에 또다시 참... (기사 2건) https://news.nate.com/view/20261218n30275
+- 장나라, 권해효에 15년 전에도 당했다…혼인 무효 판결에 또다시 참... (기사 3건) https://news.nate.com/view/20261218n30275
 - 마마무 완전체→엔딩은 CL, 전 출연진 '내가 제일 잘 나가' 합창…로... (기사 3건) https://news.nate.com/view/20261218n30072
 - '굿파트너2' 김혜윤, 엄마 내연남 정체에 충격…롤모델 권해효였다 (기사 4건) https://news.nate.com/view/20261218n30066
 - 이정재, 민낯 이 정도였어…? 피부 트러블 공개→"인스타 공구 같아" 엇갈... (기사 3건) https://news.nate.com/view/20261218n24714
 - 또 실수?…지드래곤, 치어리더 영상에 '좋아요' 빛삭→이주은 등판까지 (기사 1건) https://news.nate.com/view/20261218n23658
 - 카리나 가고 '산타 안유진' 왔다…혀 빼꼼 매혹적인 란제리룩으로 섹시美 (기사 1건) https://news.nate.com/view/20261218n26522
-- '가요대축제' 이수만 개회사+A2O 무대 18분 장악…"K팝=세계적 문화 언어... (기사 1건) https://news.nate.com/view/20261218n27971
 - 마크 리 "NCT 시절 7년간 하루도 못 쉬어…첫 휴가 3일 받아" 충격 고백(... (기사 1건) https://news.nate.com/view/20261218n30350
 - [단독]정은채·김충재, 열애 3년 만에 결별 (기사 4건) https://news.nate.com/view/20261218n06434
 - 권은비, 검은 재킷 벗자 드러난 반전 볼륨감…최예나와 함께 '가요대축제' ... (기사 1건) https://news.nate.com/view/20261218n29684
@@ -18,7 +17,6 @@
 - 주진모, '결혼 8년만 임신' 민혜연에 꿀 뚝뚝…"여보와 함께라 행복해" (기사 2건) https://news.nate.com/view/20261218n26892
 - [TD포토] 하정우 '혈색 좋은 새신랑 얼굴' (기사 1건) https://news.nate.com/view/20261218n25157
 - 배윤정, 완전히 딴 사람 됐네…살 빼고 안면 거상 수술 '확 달라진 근황' (기사 2건) https://news.nate.com/view/20261218n30033
-- 이서진·김광규, 예술의전당 사장 비서 됐다…진짜 업무에 "사표 쓸까"... (기사 3건) https://news.nate.com/view/20261218n30508
 - 장한나 "연애해 본 적이 없어요"…김광규의 연애 질문에 뜻밖의 고백 (... (기사 1건) https://news.nate.com/view/20261219n00386
 - 46세 구성환, 아침부터 약만 한 움큼…혈압약에 식도염약까지 "먹는 걸 ... (기사 1건) https://news.nate.com/view/20261219n00218
 
@@ -40,6 +38,7 @@
 - 'LG 다승왕' 임찬규·손새은 오늘(19일) 결혼…5년 열애 결실 (제민일보) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ndUZ0M0liMEc4RXJyWUtOeXFlMkphbzJmSEJWbDFZYlZKMkRyNW02Qzc0RGZwcWRxQ1pXUFJQaGdpczhjUnpYaXNiS0NjenlQVjdra0p3V2ZfQXpqcllTeGlKUVRmVmc?oc=5
 - 정은채·김충재 결별, 2024년 3월 열애 공개 후 3년 만 (베타뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zV0dXN2w5cll4WFNCY09WczJEaWdFOE5xNjBpZTVhZlNIdmNCR01JdmZaekJLbUlIdFpDSk1YMVBpZmoydU5lRzlMdmRqUHVndl9iYzBDNjIya0U1ejY3d3Riekg?oc=5
 - ‘신인감독 김연경2’ 김연경 VS 김세진, 시즌2 마지막 직관 경기서 맞대결 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE43Y2tOa2Y1c01VcU85c2VJVmJBSjE3NTdXYi1pQUUtblFSeVBUOWU2TWV5T2xiUUk0a0ZiZ00wcXdmUVBQeXhJNHZ3dVJmLWZtWXgzemZmN01iWEJYUll5MUpTVndsdw?oc=5
+- 최고 15.6% 돌파…굿파트너2 장나라 15년 전 악연 소환한 혼인 무효 판결 (뉴스버즈) https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZTzAzeXZEWEJoU05WRjRRbjgtdlc3akFKTjluNFFYdGRYd0FWV2d6TVBVRkNJOUZjNzlYNzJIUTV3NTR6OXB3UHEyMkVZQXZBaFU2MWRnOUF3Qmo2Y1cycXkwNGEwaEJuOVRBaA?oc=5
 - 솔비♥이규한, 9년지기에 1200만원 피부과 플렉스.."결혼 공신" 눈물 ('전참시') (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NWVZBckpwOVU2QUFNcERYSUo2eS1PZ0JNVlRoaXZjZnIyTlAwRUxPM2RUTy1ISGh2aXlTXzJ1NEwxOGlnSHU1UUd0NTBUMWtJcDh2RA?oc=5
 - [TV핫스팟] ‘굿파트너2’ 권해효 판결에 흔들린 장나라…15년 전 악몽 되풀이 (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzbnZibTlETTN5RjQ1XzdFaDc2SzhEQVQza3Q3THlJRGtmVzVzWXh2UWdRZFk4TnZfLXJGWkJDbTFTZ0tNdW1Qb2VuZXdHNjhxRTIzVkFxZW54SWNfUTlNVUdR?oc=5
 - 솔비, 매니저에 1200만원 피부과 시술 통큰 플렉스 "평생 갈 친구 너 하나" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPem5QNU9IOF8xa0l6SE1iXzRNdGZPZ05SRHl6elpnR3gtY2VRWklyNTVZYVhnakphbHdlenJDcXZraW0ydkc5ZzJwVkhHTlpOV243LUxTU21zekJmVEhEczYtUXhqdFIzd2s2TURBaDI5Z2pPXzVRRTdEZTB0bVBBSVVUQWQ?oc=5

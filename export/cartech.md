@@ -12,7 +12,6 @@
 3. **현대차 새만금** (언론사 13곳)
    - 현대차 '새만금 투자' 약속에서 실행으로 http://www.breaknews.com/1261864
    - 현대차 새만금 투자 10개월 만에 ‘시동’…“투자 규모 확대” https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742950&ref=A
-   - 자동차 미래는 공장 아닌 데이터…현대차, 새만금에 10조 베팅 https://www.dongponews.net/news/articleView.html?idxno=62398
 4. **관세 장벽** (언론사 13곳)
    - 한미 정상회담 맞춰 통상 수장 방미..."비 관세 장벽 논의" https://www.ytn.co.kr/_ln/0104_202612190730536155
    - 통상본부장 “미국과 비 관세 장벽 집중 논의” https://www.hani.co.kr/arti/international/america/1292717.html

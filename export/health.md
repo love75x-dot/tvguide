@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-20 06:10 (한국 시간)
+갱신: 2026-12-20 07:02 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 30건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **수면** (운동·생활, 기사 27건) · 많이 다룬 방향: 효능
@@ -18,6 +18,8 @@
 - **커피** (식품·제철, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법
 
 ## 최근 24시간 건강 소식
+- 구로구, 서울시 방문건강관리사업 '우수기관' 선정 서울시장 표창 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2033132
+- 주방 필수품 알루미늄 포일…건강 위해 4가지 음식에는 쓰지 마세요 (khan.co.kr) https://www.khan.co.kr/article/202612200700001
 - 사람 소변으로 키운 상추·토마토, 먹어도 괜찮을까?... 뜻밖의 연구 결... (etnews.com) https://www.etnews.com/20261218000309
 - [멍냥멍냥 건강 백과] 우리 집 고양이는 ‘외계인’… 스트레스 받으면... (donga.com) https://www.donga.com/news/It/article/all/20261219/135229102/1
 - 당화혈색소 낮아도 안심 금물?…내분비내과 교수가 짚은 혈당 관리 의 맹... (newsis.com) https://www.newsis.com/view/NISX20261218_0003914360
@@ -46,5 +48,3 @@
 - “물 안 마시면 세포 늙어요”… 목표 섭취 량은 ‘이만큼’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802065.html
 - 평소 즐겨 먹는 단백질 식품은? 우울증 위험 더 낮은 사람들의 식습관 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60873
 - 공복에 순두부, 두부 꾸준히 먹었더니...혈당, 체중에 어떤 변화가? (kormedi.com) https://kormedi.com/?p=2927870
-- 바다서 혼자 작업 중이던 80대 해녀 구조.. 해경 "겨울 바다 위험 주의" (jibs.co.kr) https://www.jibs.co.kr/news/articles/articlesDetail/68886?feed=na
-- 한고은 6개월째 먹는 '-3㎏' 식단…오이·파프리카의 다이어트 효과 는 (newsis.com) https://www.newsis.com/view/NISX20261219_0003916005

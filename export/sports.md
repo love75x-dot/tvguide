@@ -1,12 +1,12 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-20 06:10 (한국 시간)
+갱신: 2026-12-20 07:02 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 79건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **이강인** (축구, 기사 74건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
-- **손흥민** (축구, 기사 73건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약, 부상
-- **김민재** (축구, 기사 41건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀, 이적·계약
+- **손흥민** (축구, 기사 76건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **이강인** (축구, 기사 75건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
+- **김민재** (축구, 기사 43건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀, 이적·계약
+- **김연경** (배구, 기사 22건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **V리그** (배구, 기사 21건) · 많이 다룬 방향: 경기 결과, 이적·계약
-- **김연경** (배구, 기사 21건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **쇼트트랙** (기타 종목, 기사 17건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **축구 대표팀** (축구, 기사 16건) · 많이 다룬 방향: 대표팀, 부상, 경기 결과
 - **안세영** (기타 종목, 기사 14건) · 많이 다룬 방향: 경기 결과
@@ -22,18 +22,18 @@
    - '괴물' 실바, V리그 2라운드 MVP 영예…러셀도 수상 영광 https://www.spotvnews.co.kr/news/articleView.html?idxno=1025890
    - 프로 배구 여자 부 2라운드 MVP, GS칼텍스 실바…남자부, 러셀 http://www.yonhapnewstv.co.kr/news/MYH20261219183521XpV
    - [공식 발표] '압도적 공격력' 지젤 실바, V리그 2라운드 MVP, 남자부는 카... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553798800
-2. **축구** (언론사 25곳)
+2. **축구** (언론사 26곳)
+   - ‘韓 축구 대표’ 김민재, 맨체스터 유나이티드의 뜨거운 관심 받다! 아... https://sports.khan.co.kr/article/202612200707003?pt=nv
+   - 월드컵 탈락·정몽규 퇴진·손흥민 신기록…2026 한국 축구의 명암[스한... https://sports.hankooki.com/news/articleView.html?idxno=6945398
    - 손흥민보다 먼저 해냈다, '독일 축구 전설' 뮐러 MLS 정상 등극! 밴쿠버... https://mhnse.com/news/articleView.html?idxno=1742725
-   - 韓 축구 아쉬운 소식! '국가대표 공격수' 오현규, '16호 프리미어리거'... https://mhnse.com/news/articleView.html?idxno=1742720
-   - 韓 축구 이끌어 갈 '차세대 공격수' 오현규, 토트넘 이적→PL 무대 입성... https://www.goal.com/kr/뉴스/a/blt433776f92a1a9fc9
-3. **김민재** (언론사 22곳)
+3. **김민재** (언론사 24곳)
+   - ‘韓 축구 대표’ 김민재, 맨체스터 유나이티드의 뜨거운 관심 받다! 아... https://sports.khan.co.kr/article/202612200707003?pt=nv
+   - ' 김민재 처럼 역대급 혹사' 위기에 처한 월드클래스 윙어! 올리세, 인대 ... http://www.footballist.co.kr/news/articleView.html?idxno=218094
    - '한국 국가대표 수비수' 김민재 에 불안감 느끼는 독일 매체에 '파트너'... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102536
-   - 김민재 (맨체스터 유나이티드) 미친 루머 다시 폭발, 한국인 16호 프리미... https://www.sportschosun.com/football/2026-12-20/202612200100113800008748
-   - '바이에른 뮌헨 수비의 버팀목이었다'…'풀타임 무실점' 김민재 극찬 '볼... https://www.mydaily.co.kr/page/view/2026121912343326951
-4. **현대캐피탈** (언론사 18곳)
+4. **현대캐피탈** (언론사 19곳)
+   - [게임노트] '장추안 강서브 타임' 현대캐피탈, KB손해보험에 3-1 역전승... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378511
    - '하루 만의 선두 탈환' 현대캐피탈, KB손해보험에 3-1 역전승...4명 두 자... https://www.maniareport.com/view.php?ud=202612191844046914dad9f33a29_19
    - 물고 물린 선두 싸움…현대캐피탈·도로공사 나란히 웃었다 https://news.jtbc.co.kr/article/NB12333856?influxDiv=NAVER
-   - ‘레오 21득점+4명 두자릿수 득점’ 현대캐피탈, KB손보 3-1 꺾고 하루만... https://www.sportsseoul.com/news/read/1657645?ref=naver
 5. **우승** (언론사 20곳)
    - '김길리 3000m 우승' 회장배 쇼트트랙 …최민정은 1000m 동메달·계주 은... https://www.jemin.com/news/articleView.html?idxno=853398
    - 이번에도 손흥민 이 동의할까...'MLS컵 우승' 뮐러, 강등 제도 이어 다시... https://www.interfootball.co.kr/news/articleView.html?idxno=701056
@@ -44,6 +44,22 @@
    - '강등 위기' EPL 맨유, 구단 역사상 최초로 여성 코치 합류 https://www.newsis.com/view/NISX20261219_0003916022
 
 ## 최근 24시간 스포츠 소식
+- 마이애미 말린스, 롯데 출신 좌완 데이비슨에 스프링캠프 초청권…롱릴... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184717
+- ‘韓 축구 대표’ 김민재, 맨체스터 유나이티드의 뜨거운 관심 받다! 아... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612200707003?pt=nv
+- [라리가 REVIEW] 이강인 아틀레티코와 승점 16점 차...'1명 퇴장' 바르셀... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701061
+- 월드컵 탈락·정몽규 퇴진·손흥민 신기록…2026 한국 축구의 명암[스한... (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6945398
+- [모레노 로드맵②]급진적 세대교체 없다…'나이 아닌 실력'으로 (newsis.com) https://www.newsis.com/view/NISX20261219_0003915863
+- ' 김민재 처럼 역대급 혹사' 위기에 처한 월드클래스 윙어! 올리세, 인대 ... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218094
+- '서울전 하프타임·사퇴설 비화·깜짝 영입 오피셜' 축구1번가에 담긴 '... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218091
+- ‘3점슛 성공률 0%’ 막아낸 톨렌티노의 외곽포 3방, SK 외곽 고민의 해... () https://m.sports.naver.com/basketball/article/065/0000306510
+- " 손흥민 이 추천" '국대 공격수' 오현규, 韓 역대 16호 프리미어리거 등... (sportschosun.com) https://www.sportschosun.com/football/2026-12-20/202612200100113780008747
+- 어디서 이런 亞쿼 데려왔나…파키스탄 국대 선언, 수원팀 입성→재계약... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121917501914447
+- '구자욱도 갔잖아' 김호령, 50억이라면 키움행은 당연...KIA 잔류 미련 남... (maniareport.com) https://www.maniareport.com/view.php?ud=20261220063446126191b55a0d56_19
+- [게임노트] '장추안 강서브 타임' 현대캐피탈, KB손해보험에 3-1 역전승... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378511
+- 김연경, KOVO 샐러리캡·FA 개편 연일 비판…"연봉 어디까지 낮추나" (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853404
+- [오피셜] 올여름 ' 손흥민 후계자' 될 뻔했는데…멀티골 폭발한 각포, 토... (goal.com) https://www.goal.com/kr/뉴스/a/blt9d6b9a9f6097e519
+- 모마 '38점 폭발' 도로공사, 극적 뒤집기로 '1위' 탈환 (newdaily.co.kr) https://www.newdaily.co.kr/site/data/html/2026/12/19/2026121950058.html
+- ◇오늘의 경기(20일) (yna.co.kr) https://www.yna.co.kr/view/AKR20261217073752007?input=1195m
 - ‘홍창기 100억 영입’ KIA, 설마 ‘4년 연속 꼴찌’ 키움에 김호령 뺏기... (osen.co.kr) http://www.osen.co.kr/article/G1112925431
 - “진짜 작년엔 너무 힘들었다, 뛰지 못하니까 답답했다” 김도영 2025 시... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122002283948206
 - FA ‘1000억 시대’ 반갑지 않다, '구자욱.원태인.홍창기' 3명에만 603억... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1742847
@@ -58,19 +74,3 @@
 - 이번에도 손흥민 이 동의할까...'MLS컵 우승' 뮐러, 강등 제도 이어 다시... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701056
 - '한국 국가대표 수비수' 김민재 에 불안감 느끼는 독일 매체에 '파트너'... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102536
 - '농구여제'도 "진짜 좋은 선수" 극찬! 필리핀 국대 빅맨 신한은행 합류... (xportsnews.com) https://www.xportsnews.com/article/2230487
-- '박지성 맨유 옛 동료' 클레벌리, 37세에 노르웨이 명문 구단 지휘봉 잡... (xportsnews.com) https://www.xportsnews.com/article/2230429
-- 5경기 평균 ‘37.4점’ 기록 중인 배스, 원맨쇼는 좋았지만... (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065555965406040
-- "요미우리 재계약 협상 이어갔는데, 삼성 갔다" 161km 특급은 왜 한국행... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122000290401881
-- 김민재 (맨체스터 유나이티드) 미친 루머 다시 폭발, 한국인 16호 프리미... (sportschosun.com) https://www.sportschosun.com/football/2026-12-20/202612200100113800008748
-- ' 손흥민 도 전적으로 동의했다' 뮐러 MLS 우승 직후 또 작심 발언! 밴쿠버... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1742732
-- '바이에른 뮌헨 수비의 버팀목이었다'…'풀타임 무실점' 김민재 극찬 '볼... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121912343326951
-- 역대급 연봉에 벤투 데려온 전북, 돈으로 해결 못 할 한 가지 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60853
-- '홈런 충격' 이강인 , 터질 것이 터졌다!…F학점 골결정력 결국 치명타→... (xportsnews.com) https://www.xportsnews.com/article/2230507
-- '구자욱 308억·내부 FA 3인 잔류' SSG, FA 철수 후 트레이드 정조준 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853375
-- "엄마가 날 죽일거야!" 골든스테이트 신성 미국 대표팀 대신 도미니카 ... (sportschosun.com) https://www.sportschosun.com/basketball/2026-12-20/202612200100113860008752
-- 손흥민보다 먼저 해냈다, '독일 축구 전설' 뮐러 MLS 정상 등극! 밴쿠버... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1742725
-- '롯데 온지 1년 만에 방출' 국가대표 투수 끝내 은퇴, 지도자로 새 출발... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025908
-- '홀란드 멀티골' 맨시티, 헐 시티 2-1 제압…아스널 승점 3점 차 추격 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853371
-- "잘못된 만남! 이정후 위해서라도 트레이드해라" 홈구장과 궁합 이렇게... (osen.co.kr) http://www.osen.co.kr/article/G1112925397
-- [핌 포커스] 높아진 몸값, 떨어진 경쟁력...여자배구가 마주한 불편한 ... (newspim.com) https://www.newspim.com/news/view/20261220000001
-- 올림픽 10위였던 그 트랙에서…정승기, 0.01초 차로 스켈레톤 월드컵 ‘... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612200224003?pt=nv

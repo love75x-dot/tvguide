@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:10:54.744430+09:00",
+ "updated": "2026-12-20T07:02:11.239474+09:00",
  "hot": [
   {
    "name": "싼타페",
@@ -31,13 +31,21 @@
   },
   {
    "name": "G80",
-   "count": 4,
+   "count": 5,
    "prev": 0,
    "rise": 5,
    "moto": false,
    "why": [
     "출시"
    ]
+  },
+  {
+   "name": "A6",
+   "count": 2,
+   "prev": 6,
+   "rise": -40,
+   "moto": false,
+   "why": []
   },
   {
    "name": "모델 3",
@@ -84,16 +92,6 @@
    "rise": -44,
    "moto": false,
    "why": []
-  },
-  {
-   "name": "EX30",
-   "count": 2,
-   "prev": 3,
-   "rise": -40,
-   "moto": false,
-   "why": [
-    "판매 1위"
-   ]
   }
  ],
  "calendar": [

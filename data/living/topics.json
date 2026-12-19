@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:10:54.744430+09:00",
+ "updated": "2026-12-20T07:02:11.239474+09:00",
  "topics": [
   {
    "name": "김장",
@@ -87,11 +87,17 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 15,
+   "count": 16,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "4년째 '5원' 전기요금 연료비 조정단가 현실화 논의",
+     "link": "https://www.yna.co.kr/view/AKR20261219033100003?input=1195m",
+     "t": "2026-12-20T06:13:00+09:00",
+     "by": "yna.co.kr"
+    },
     {
      "title": "전기요금 최대 8.2% 아낀 경기도 아파트…비결은 '데이터·형평성·참여...",
      "link": "https://www.eroun.net/news/articleView.html?idxno=99705",
@@ -115,12 +121,6 @@
      "link": "https://www.electimes.com/news/articleView.html?idxno=376272",
      "t": "2026-12-18T14:46:00+09:00",
      "by": "electimes.com"
-    },
-    {
-     "title": "현대제철, 美 전기요금 상계관세 소송 패소…세 차례 환송 끝 상무부 손...",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=144746",
-     "t": "2026-12-18T12:48:00+09:00",
-     "by": "popcornnews.net"
     }
    ]
   },
@@ -456,6 +456,34 @@
    ]
   },
   {
+   "name": "생활비",
+   "kind": "생활비·절약",
+   "count": 3,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "“월급 끊기면 어떻게 살지”…은퇴 후 생활비 관리하는 법 [퇴직금 들...",
+     "link": "https://www.mk.co.kr/article/12238467",
+     "t": "2026-12-20T06:16:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "‘노후 생활비 쪼개 모은 1만 달러 쌈짓돈’ 80대 할머니의 따뜻한 장학...",
+     "link": "https://www.koreatimes.com/article/11635669?utm_source=naver",
+     "t": "2026-12-17T17:00:00+09:00",
+     "by": "koreatimes.com"
+    },
+    {
+     "title": "혼자 사는 데 월 175만원… 생활비 는 왜 절반이 아닐까 [2026 혼삶보고서...",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105930",
+     "t": "2026-12-17T13:26:00+09:00",
+     "by": "dailypop.kr"
+    }
+   ]
+  },
+  {
    "name": "세제",
    "kind": "청소·세탁",
    "count": 3,
@@ -527,26 +555,6 @@
      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216720",
      "t": "2026-12-17T15:40:00+09:00",
      "by": "thefirstmedia.net"
-    }
-   ]
-  },
-  {
-   "name": "생활비",
-   "kind": "생활비·절약",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "‘노후 생활비 쪼개 모은 1만 달러 쌈짓돈’ 80대 할머니의 따뜻한 장학...",
-     "link": "https://www.koreatimes.com/article/11635669?utm_source=naver",
-     "t": "2026-12-17T17:00:00+09:00",
-     "by": "koreatimes.com"
-    },
-    {
-     "title": "혼자 사는 데 월 175만원… 생활비 는 왜 절반이 아닐까 [2026 혼삶보고서...",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105930",
-     "t": "2026-12-17T13:26:00+09:00",
-     "by": "dailypop.kr"
     }
    ]
   },

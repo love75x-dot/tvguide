@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-20T06:10:54.744430+09:00",
+ "updated": "2026-12-20T07:02:11.239474+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 36,
+   "count": 34,
    "items": [
+    {
+     "title": "NHN클라우드發 연쇄 해킹 … 개인정보 보호법 위반 소지 '수두룩'",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734823",
+     "t": "2026-12-20T07:00:00+09:00",
+     "by": "ebn.co.kr"
+    },
     {
      "title": "\" 해킹 한 번에 식탁 안전 위협\"…식품업계, 사이버 보안 비상등",
      "link": "https://www.yna.co.kr/view/AKR20261219041200030?input=1195m",
@@ -28,36 +34,30 @@
      "link": "https://www.g-enews.com/view.php?ud=202612181556474173cd0bfacc1c_1",
      "t": "2026-12-20T05:00:00+09:00",
      "by": "g-enews.com"
-    },
-    {
-     "title": "해킹 뚫릴수록 삼전은 “오히려 땡큐?”…증권가 “반도체 더 필요해”...",
-     "link": "https://www.sedaily.com/article/20128781?ref=naver",
-     "t": "2026-12-19T22:44:00+09:00",
-     "by": "sedaily.com"
     }
    ]
   },
   {
-   "name": "유출",
-   "count": 32,
+   "name": "개인정보 유출",
+   "count": 16,
    "items": [
     {
-     "title": "티빙, 합병 표류· 유출 보상·모회사 플랫폼 중복 '삼중고'",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003748",
-     "t": "2026-12-20T05:00:00+09:00",
-     "by": "it.chosun.com"
+     "title": "끊이지 않는 개인정보 유출…국가 차원의 대비책 '절실' [주간필담]",
+     "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=206924",
+     "t": "2026-12-20T07:00:00+09:00",
+     "by": "sisaon.co.kr"
+    },
+    {
+     "title": "개인정보 유출 작년의 3.37배…대기업부터 中企까지 전방위 확산",
+     "link": "https://www.news1.kr/it-science/security-hacking/6391858",
+     "t": "2026-12-20T06:24:00+09:00",
+     "by": "news1.kr"
     },
     {
      "title": "웹젠 '뮤 모나크' 운영관리 서버 해킹 의심…고객 개인정보 유출 가능성",
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210367",
      "t": "2026-12-19T21:56:00+09:00",
      "by": "dailysecu.com"
-    },
-    {
-     "title": "교보문고 학회 홈페이지 서비스 해킹 , 일부 비밀번호도 유출",
-     "link": "https://byline.network/?p=9004111222632695",
-     "t": "2026-12-19T20:38:00+09:00",
-     "by": "byline.network"
     },
     {
      "title": "호반 H1 클럽 “불법 접근으로 회원 개인정보 유출”",
@@ -147,7 +147,7 @@
   },
   {
    "name": "반도체",
-   "count": 18,
+   "count": 17,
    "items": [
     {
      "title": "[2026결산/ 반도체 ] 사상 최대 실적 쓴 K- 반도체 … 'HBM4·비메모리·인프...",
@@ -182,38 +182,38 @@
    ]
   },
   {
-   "name": "데이브 다이버",
-   "count": 9,
+   "name": "보안",
+   "count": 16,
    "items": [
     {
-     "title": "민트로켓, '데이브 더 다이버' 공식 모드 지원 예고",
-     "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315688",
-     "t": "2026-12-19T15:00:00+09:00",
-     "by": "fetv.co.kr"
+     "title": "\" 해킹 한 번에 식탁 안전 위협\"…식품업계, 사이버 보안 비상등",
+     "link": "https://www.yna.co.kr/view/AKR20261219041200030?input=1195m",
+     "t": "2026-12-20T06:10:00+09:00",
+     "by": "yna.co.kr"
     },
     {
-     "title": "민트로켓, '데이브 더 다이버' 공식 모드 지원한다…이용자 제작 콘텐츠...",
-     "link": "https://www.sportschosun.com/entertainment/2026-12-19/202612190100111560008573",
-     "t": "2026-12-19T14:59:00+09:00",
-     "by": "sportschosun.com"
+     "title": "LGCNS '클로드' 손잡고 AX 확장 나섰지만, 현신균 보안 악재 수습이 관건",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454853",
+     "t": "2026-12-20T06:02:00+09:00",
+     "by": "businesspost.co.kr"
     },
     {
-     "title": "[A 게임 가 소식] 민트로켓, '데이브 더 다이버' 공식 모드 지원 및 신작 ...",
-     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=276880",
-     "t": "2026-12-19T11:00:00+09:00",
-     "by": "asiaa.co.kr"
+     "title": "4대 은행 뚫리고 행안부 'AI 실험실'도 해킹 …멈추지 않는 보안 사고",
+     "link": "https://www.ddaily.co.kr/page/view/2026121815383968574",
+     "t": "2026-12-20T06:01:00+09:00",
+     "by": "ddaily.co.kr"
     },
     {
-     "title": "민트로켓, ‘데브 다이브’ 영상 공개…‘데이브 더 다이버’ 공식 ‘모...",
-     "link": "https://www.sportsseoul.com/news/read/1657607?ref=naver",
-     "t": "2026-12-19T10:23:00+09:00",
-     "by": "sportsseoul.com"
+     "title": "AI 해킹 , 은행 내부 연결 통로까지 노렸다…보안 점검 확대 필요",
+     "link": "https://www.g-enews.com/view.php?ud=202612181556474173cd0bfacc1c_1",
+     "t": "2026-12-20T05:00:00+09:00",
+     "by": "g-enews.com"
     },
     {
-     "title": "민트로켓, 데이브 더 다이버 공식 모드 지원 추진",
-     "link": "https://www.lawissue.co.kr/view.php?ud=2026121817385578029817d053b9_12",
-     "t": "2026-12-19T09:06:00+09:00",
-     "by": "lawissue.co.kr"
+     "title": "레저, 리뷰 업체 Yotpo 보안 사고로 주문내역 복제…결제 정보 ·복구 문구...",
+     "link": "https://www.wikitree.co.kr/articles/1184705",
+     "t": "2026-12-20T01:30:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   }

@@ -1,23 +1,26 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-19 17:08 (한국 시간)
+갱신: 2026-12-19 18:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 32건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용, 효능
+- **혈당** (질환·증상, 기사 30건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용, 효능
 - **수면** (운동·생활, 기사 27건) · 많이 다룬 방향: 효능
-- **독감** (질환·증상, 기사 22건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **독감** (질환·증상, 기사 20건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **우유** (식품·제철, 기사 17건) · 많이 다룬 방향: 먹는 법, 효능
 - **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 효능, 에 좋은
-- **고혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용
 - **당뇨** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **고혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용
 - **다이어트** (운동·생활, 기사 9건) · 많이 다룬 방향: 에 좋은, 먹는 법
+- **단백질** (영양제, 기사 9건) · 많이 다룬 방향: 먹는 법
 - **치매** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 에 좋은
 - **감기** (질환·증상, 기사 8건)
-- **단백질** (영양제, 기사 8건) · 많이 다룬 방향: 먹는 법
 - **걷기** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
-- **우울증** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 먹는 법
-- **코로나** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은
 - **콜레스테롤** (질환·증상, 기사 6건) · 많이 다룬 방향: 먹는 법, 부작용
+- **염증** (질환·증상, 기사 5건)
+- **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법
 
 ## 최근 24시간 건강 소식
+- 고단백만 찾다 근육 놓칠라…중장년 필수 ‘단백질 선택 기준’ 2가지 (kormedi.com) https://kormedi.com/?p=2927866
+- ‘와이어 브라’ 차면 유방암 걸릴까… 전문의가 진실에 입 열었다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801904.html
+- “건강하고 안전한 근무환경 조성하겠다”… 여수시, 근로자 근골격계... (sports.donga.com) https://sports.donga.com/region/article/all/20261219/135230159/1
 - 납 수치 낮추는 주사, 지키지 못한 건강... 한국산업보건의 민낯 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295722&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
 - 감기 걸렸던 아이가 열 내리고 콧물 멎어도 기침 계속하면 '감염 후 기침... (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60494
 - 내 몸속에 사는 '타인의 세포'… 나의 건강 을 바꾼다 (bbc.com) https://www.bbc.com/korean/articles/c32l5l7j5d71o?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D
@@ -45,6 +48,3 @@
 - 겨울철 반복되는 가슴 통증…‘협심증·심근경색’ 경계해야 [e건강~쏙... (etoday.co.kr) https://www.etoday.co.kr/news/view/2662580
 - 질병 개수보다 발병 순서·속도 중요…AI로 미래 건강 위험 예측 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632674
 - 림프부종 환자 83% "여름철 증상 악화"…더위에 습도까지 높으면 고통 커... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632671
-- 고령 환자의 치료 선택, 디지털 기기가 얼마나 돕나…검증된 지표 쓴 연... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632673
-- “치매 막으려면 뭐부터?”⋯30년 연구한 교수가 꼽은 위험 요인 1순위 (kormedi.com) https://kormedi.com/?p=2927687
-- [청년발언대] 2030 '암' 급증 속 비급여 약값에 막힌 치료…'선별급여·... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231304

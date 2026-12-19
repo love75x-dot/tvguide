@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-19T17:08:42.601379+09:00",
+ "updated": "2026-12-19T18:08:38.793861+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 201,
+   "count": 198,
    "angles": [
     "추천",
     "주의"
    ],
    "items": [
+    {
+     "title": "SK그룹, 취약계층에 김장 김치 2만4천 포기 전달",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891331",
+     "t": "2026-12-19T17:36:00+09:00",
+     "by": "getnews.co.kr"
+    },
     {
      "title": "SK, 31년째 이어온 김장 나눔…누적 141만 포기 이웃에 전달",
      "link": "https://www.sportsseoul.com/news/read/1657631?ref=naver",
@@ -33,19 +39,13 @@
      "link": "https://www.newsjeju.net/news/articleView.html?idxno=430076",
      "t": "2026-12-19T13:56:00+09:00",
      "by": "newsjeju.net"
-    },
-    {
-     "title": "\"김장 담그고 연탄 나르고\"…건설업계, 연말 온정 나눔 잇는다",
-     "link": "https://www.mediapen.com/news/view/1145847",
-     "t": "2026-12-19T11:16:00+09:00",
-     "by": "mediapen.com"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 78,
+   "count": 77,
    "angles": [
     "절약",
     "주의",
@@ -87,7 +87,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 18,
+   "count": 17,
    "angles": [
     "절약"
    ],
@@ -127,7 +127,7 @@
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 9,
+   "count": 8,
    "angles": [],
    "items": [
     {
@@ -159,6 +159,46 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3785104",
      "t": "2026-12-17T14:08:00+09:00",
      "by": "gukjenews.com"
+    }
+   ]
+  },
+  {
+   "name": "곰팡이",
+   "kind": "청소·세탁",
+   "count": 7,
+   "angles": [
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "“너무 아까워” 곰팡이 핀 딸기만 빼고 먹었는데…구토·복통까지 부를...",
+     "link": "https://www.sedaily.com/article/20128766?ref=naver",
+     "t": "2026-12-19T17:58:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "\"딸기 곰팡이 ? 잘라내면 괜찮아\"...아깝다고 먹었다간 '큰일'",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612190044&t=NN",
+     "t": "2026-12-19T17:16:00+09:00",
+     "by": "wowtv.co.kr"
+    },
+    {
+     "title": "딸기에 핀 ' 곰팡이 ' 조금 잘라서 먹었는데…'이럴 수가' [건강!톡]",
+     "link": "https://www.hankyung.com/article/2026121903297",
+     "t": "2026-12-19T15:53:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "\"멀쩡한 것까지 버려야 하나\"…딸기 한 알에 곰팡이 피었다면",
+     "link": "https://view.asiae.co.kr/article/2026121915131349129",
+     "t": "2026-12-19T15:21:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "“딸기 한 알에 곰팡이 조금 피었을 뿐인데” 도려내고 먹어도 위험한 ...",
+     "link": "https://www.khan.co.kr/article/202612190800011",
+     "t": "2026-12-19T08:00:00+09:00",
+     "by": "khan.co.kr"
     }
    ]
   },
@@ -203,7 +243,7 @@
   {
    "name": "인테리어",
    "kind": "인테리어·가구",
-   "count": 7,
+   "count": 6,
    "angles": [],
    "items": [
     {
@@ -280,46 +320,6 @@
    ]
   },
   {
-   "name": "곰팡이",
-   "kind": "청소·세탁",
-   "count": 5,
-   "angles": [
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "딸기에 핀 ' 곰팡이 ' 조금 잘라서 먹었는데…'이럴 수가' [건강!톡]",
-     "link": "https://www.hankyung.com/article/2026121903297",
-     "t": "2026-12-19T15:53:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "\"멀쩡한 것까지 버려야 하나\"…딸기 한 알에 곰팡이 피었다면",
-     "link": "https://view.asiae.co.kr/article/2026121915131349129",
-     "t": "2026-12-19T15:21:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "“딸기 한 알에 곰팡이 조금 피었을 뿐인데” 도려내고 먹어도 위험한 ...",
-     "link": "https://www.khan.co.kr/article/202612190800011",
-     "t": "2026-12-19T08:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "겨울 찬장 속 밀가루, 곰팡이가 피고 있다",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294239&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "t": "2026-12-17T10:31:00+09:00",
-     "by": "ohmynews.com"
-    },
-    {
-     "title": "카메라 렌즈 거미줄 무늬, 곰팡이 신호일까",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=423599",
-     "t": "2026-12-16T20:30:00+09:00",
-     "by": "vegannews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "보일러",
    "kind": "계절 살림",
    "count": 5,
@@ -358,44 +358,6 @@
    ]
   },
   {
-   "name": "생활용품",
-   "kind": "주방·생활용품",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "언파운디즘 “ 생활용품 민티드, 세계 소비자 일상 바꾼다” [26년 강한소...",
-     "link": "https://it.donga.com/110162/",
-     "t": "2026-12-17T13:40:00+09:00",
-     "by": "it.donga.com"
-    },
-    {
-     "title": "새해맞이 생활용품 수요 주목…침구 세탁 부터 주거 공간 정돈까지",
-     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134262",
-     "t": "2026-12-17T11:12:00+09:00",
-     "by": "dailysmart.co.kr"
-    },
-    {
-     "title": "유한킴벌리, 생활용품 에 디자인 입힌다… 크리넥스 소비 접점 확대",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364539",
-     "t": "2026-12-16T19:44:00+09:00",
-     "by": "biztribune.co.kr"
-    },
-    {
-     "title": "세븐일레븐 경영주 봉사단, 쪽방촌 취약계층에 식료품·생활용품 전달",
-     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215421",
-     "t": "2026-12-16T18:40:00+09:00",
-     "by": "100ssd.co.kr"
-    },
-    {
-     "title": "한전KDN, 방한 생활용품 자립준비청년에 쾌척…지역아동센터 난방 비 지...",
-     "link": "http://www.e-platform.net/news/articleView.html?idxno=107972",
-     "t": "2026-12-16T17:50:00+09:00",
-     "by": "e-platform.net"
-    }
-   ]
-  },
-  {
    "name": "가습기",
    "kind": "계절 살림",
    "count": 4,
@@ -426,6 +388,38 @@
      "link": "https://www.wikitree.co.kr/articles/1183883",
      "t": "2026-12-16T22:10:00+09:00",
      "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "생활용품",
+   "kind": "주방·생활용품",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "언파운디즘 “ 생활용품 민티드, 세계 소비자 일상 바꾼다” [26년 강한소...",
+     "link": "https://it.donga.com/110162/",
+     "t": "2026-12-17T13:40:00+09:00",
+     "by": "it.donga.com"
+    },
+    {
+     "title": "새해맞이 생활용품 수요 주목…침구 세탁 부터 주거 공간 정돈까지",
+     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134262",
+     "t": "2026-12-17T11:12:00+09:00",
+     "by": "dailysmart.co.kr"
+    },
+    {
+     "title": "유한킴벌리, 생활용품 에 디자인 입힌다… 크리넥스 소비 접점 확대",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364539",
+     "t": "2026-12-16T19:44:00+09:00",
+     "by": "biztribune.co.kr"
+    },
+    {
+     "title": "세븐일레븐 경영주 봉사단, 쪽방촌 취약계층에 식료품·생활용품 전달",
+     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215421",
+     "t": "2026-12-16T18:40:00+09:00",
+     "by": "100ssd.co.kr"
     }
    ]
   },

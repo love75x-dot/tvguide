@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19T17:08:42.601379+09:00",
+ "updated": "2026-12-19T18:08:38.793861+09:00",
  "car": [
   {
    "name": "현대차그룹 새만금",
-   "count": 48,
+   "count": 47,
    "items": [
     {
      "title": "현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…2027년 3월 착...",
@@ -39,8 +39,20 @@
   },
   {
    "name": "투자",
-   "count": 37,
+   "count": 39,
    "items": [
+    {
+     "title": "현대차 , 피지컬AI 역대급 투자…GPU 5만장으로 로봇·자율차 학습",
+     "link": "https://www.mk.co.kr/article/12238405",
+     "t": "2026-12-19T17:56:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "[기자수첩] 현대차 10조 투자, 새만금의 미래는 '원팀 행정'에 달렸다",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896304",
+     "t": "2026-12-19T17:52:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
     {
      "title": "현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…2027년 3월 착...",
      "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2422187",
@@ -58,54 +70,6 @@
      "link": "http://www.newstomato.com/ReadNews.aspx?no=1324799&inflow=N",
      "t": "2026-12-19T13:58:00+09:00",
      "by": "newstomato.com"
-    },
-    {
-     "title": "현대차그룹, \"새만금 AI 데이터센터 투자 10조원 규모 확대\"",
-     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=114179",
-     "t": "2026-12-19T13:28:00+09:00",
-     "by": "gametoc.co.kr"
-    },
-    {
-     "title": "대미 무역흑자 꺼낸 트럼프… 관세 ·투자 추가 압박 촉각",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3458778",
-     "t": "2026-12-19T11:04:00+09:00",
-     "by": "newscj.com"
-    }
-   ]
-  },
-  {
-   "name": "자율주행",
-   "count": 23,
-   "items": [
-    {
-     "title": "미국 자율주행 서비스, '드론배송·로보택시' 상용화 본격 확산",
-     "link": "https://www.boannews.com/news/articleView.html?idxno=148043",
-     "t": "2026-12-19T14:34:00+09:00",
-     "by": "boannews.com"
-    },
-    {
-     "title": "현대차, 새만금에 13조 피지컬 AI 밸리 구축…로봇· 자율주행 속도",
-     "link": "https://www.sedaily.com/article/20128724?ref=naver",
-     "t": "2026-12-19T10:15:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "운전석 비운 상암 자율주행 택시, 사흘간 호출 1만건…운행 완료 44건",
-     "link": "https://www.bloter.net/news/articleView.html?idxno=681842",
-     "t": "2026-12-19T10:00:00+09:00",
-     "by": "bloter.net"
-    },
-    {
-     "title": "\"사람처럼 척척\"… 베테랑 기사처럼 움직이는 자율주행 택시",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003732",
-     "t": "2026-12-19T07:00:00+09:00",
-     "by": "it.chosun.com"
-    },
-    {
-     "title": "[속도내는 자율주행 시대 ②] 테슬라 ·벤츠 한국 공략…자율주행 안방 ...",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103396",
-     "t": "2026-12-19T06:52:00+09:00",
-     "by": "newsian.co.kr"
     }
    ]
   },
@@ -146,6 +110,42 @@
    ]
   },
   {
+   "name": "자율주행",
+   "count": 22,
+   "items": [
+    {
+     "title": "미국 자율주행 서비스, '드론배송·로보택시' 상용화 본격 확산",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148043",
+     "t": "2026-12-19T14:34:00+09:00",
+     "by": "boannews.com"
+    },
+    {
+     "title": "현대차, 새만금에 13조 피지컬 AI 밸리 구축…로봇· 자율주행 속도",
+     "link": "https://www.sedaily.com/article/20128724?ref=naver",
+     "t": "2026-12-19T10:15:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "운전석 비운 상암 자율주행 택시, 사흘간 호출 1만건…운행 완료 44건",
+     "link": "https://www.bloter.net/news/articleView.html?idxno=681842",
+     "t": "2026-12-19T10:00:00+09:00",
+     "by": "bloter.net"
+    },
+    {
+     "title": "\"사람처럼 척척\"… 베테랑 기사처럼 움직이는 자율주행 택시",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003732",
+     "t": "2026-12-19T07:00:00+09:00",
+     "by": "it.chosun.com"
+    },
+    {
+     "title": "[속도내는 자율주행 시대 ②] 테슬라 ·벤츠 한국 공략…자율주행 안방 ...",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103396",
+     "t": "2026-12-19T06:52:00+09:00",
+     "by": "newsian.co.kr"
+    }
+   ]
+  },
+  {
    "name": "현대차 새만금",
    "count": 11,
    "items": [
@@ -182,38 +182,38 @@
    ]
   },
   {
-   "name": "싼타페 계약",
-   "count": 10,
+   "name": "로봇",
+   "count": 19,
    "items": [
     {
-     "title": "[현대차·기아] 현대차, 신형 싼타페 계약 개시·GT 레이싱 진출…기아...",
-     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2421947",
-     "t": "2026-12-19T17:02:00+09:00",
-     "by": "webeconomy.co.kr"
+     "title": "현대차 , 피지컬AI 역대급 투자…GPU 5만장으로 로봇·자율차 학습",
+     "link": "https://www.mk.co.kr/article/12238405",
+     "t": "2026-12-19T17:56:00+09:00",
+     "by": "mk.co.kr"
     },
     {
-     "title": "현대차 신형 싼타페 계약 개시…중국산 GM 뷰익과 4300만원대 경쟁",
-     "link": "https://www.g-enews.com/view.php?ud=2026121909144262722bd56fbc3c_1",
-     "t": "2026-12-19T09:20:00+09:00",
-     "by": "g-enews.com"
+     "title": "주차 공간 찾아 헤맬 필요 없다…김포공항의 로봇 주차[출동!인턴]",
+     "link": "https://www.newsis.com/view/NISX20261217_0003913595",
+     "t": "2026-12-19T15:00:00+09:00",
+     "by": "newsis.com"
     },
     {
-     "title": "'플레오스' 품은 싼타페 계약 시작…3856만원부터",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2033063",
-     "t": "2026-12-18T18:46:00+09:00",
-     "by": "m-i.kr"
+     "title": "HL그룹, CES 2027서 모빌리티·로봇·AI 기술 공개",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787074",
+     "t": "2026-12-19T12:46:00+09:00",
+     "by": "gukjenews.com"
     },
     {
-     "title": "현대차, '더 뉴 싼타페' 계약 돌입…3856만원부터",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91849",
-     "t": "2026-12-18T18:04:00+09:00",
-     "by": "industrynews.co.kr"
+     "title": "현대차, 새만금에 13조 피지컬 AI 밸리 구축…로봇· 자율주행 속도",
+     "link": "https://www.sedaily.com/article/20128724?ref=naver",
+     "t": "2026-12-19T10:15:00+09:00",
+     "by": "sedaily.com"
     },
     {
-     "title": "현대차, ‘더 뉴 싼타페’ 계약 시작…가솔린 3856만원·하이브리드 431...",
-     "link": "https://sateconomy.co.kr/news/view/1065592376637682",
-     "t": "2026-12-18T16:30:00+09:00",
-     "by": "sateconomy.co.kr"
+     "title": "자동차 부품사의 변신은 무죄…CES서 로봇으로 새 먹거리 찾는다 [여車...",
+     "link": "https://biz.heraldcorp.com/article/10974259?ref=naver",
+     "t": "2026-12-19T08:00:00+09:00",
+     "by": "biz.heraldcorp.com"
     }
    ]
   }
@@ -221,8 +221,20 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 22,
+   "count": 23,
    "items": [
+    {
+     "title": "김민, 父 유품 오토바이 타는 이유…\"아들의 마지막 반항\" 눈물",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02230406645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-19T17:47:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "[법안돋보기] 배달 오토바이 막는 아파트, 배달비 더 낼 수도···배민·...",
+     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262530",
+     "t": "2026-12-19T17:34:00+09:00",
+     "by": "womaneconomy.co.kr"
+    },
     {
      "title": "나혼자산다 김민, 아버지 유품 오토바이 못 파는 이유 #나혼산",
      "link": "https://www.bntnews.co.kr/article/view/bnt202612190124",
@@ -240,18 +252,6 @@
      "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990042.html",
      "t": "2026-12-19T13:59:00+09:00",
      "by": "tvchosun.com"
-    },
-    {
-     "title": "'나혼산' 김민, 시청자 울렸다..돌아가신 父 향해 \" 오토바이 는 마지막 ...",
-     "link": "https://www.starnewskorea.com/broadcast-show/2026/12/19/2026121910004190052",
-     "t": "2026-12-19T10:11:00+09:00",
-     "by": "starnewskorea.com"
-    },
-    {
-     "title": "김민, 돌아가신 父 유품 오토바이 끌어안고 오열..\"엄마 지켜라\" 유언 (...",
-     "link": "http://www.osen.co.kr/article/G1112925178",
-     "t": "2026-12-19T09:38:00+09:00",
-     "by": "osen.co.kr"
     }
    ]
   }

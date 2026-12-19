@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T17:08:42.601379+09:00",
+ "updated": "2026-12-19T18:08:38.793861+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 32,
+   "count": 30,
    "angles": [
     "먹는 법",
     "에 좋은",
@@ -87,7 +87,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 22,
+   "count": 20,
    "angles": [
     "에 좋은",
     "부작용",
@@ -209,46 +209,6 @@
    ]
   },
   {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 12,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "겨울철 추위에 혈압 오를 수 있어…고혈압 환자 보온·혈압 확인해야",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01859766645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-19T10:20:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "고혈압과 고지혈증, 우리가 알고 있는 건강 상식은 과연 맞을까? / 삼성...",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98624",
-     "t": "2026-12-19T00:00:00+09:00",
-     "by": "aftertherain.kr"
-    },
-    {
-     "title": "고혈압·당뇨 관리 센터 20곳 신설 추진···경주·포항은 2028년 전환",
-     "link": "https://dgmbc.com/NewsArticle/878992",
-     "t": "2026-12-18T17:10:00+09:00",
-     "by": "dgmbc.com"
-    },
-    {
-     "title": "고혈압이 망막 손상시키는 원인 밝혀졌다…'엔도텔린-2'가 핵심",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632487",
-     "t": "2026-12-18T17:02:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "고혈압·당뇨병 통합관리센터 20곳 추가",
-     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215483",
-     "t": "2026-12-18T16:46:00+09:00",
-     "by": "100ssd.co.kr"
-    }
-   ]
-  },
-  {
    "name": "당뇨",
    "kind": "질환·증상",
    "count": 12,
@@ -291,6 +251,46 @@
    ]
   },
   {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 11,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "겨울철 추위에 혈압 오를 수 있어…고혈압 환자 보온·혈압 확인해야",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01859766645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-19T10:20:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "고혈압과 고지혈증, 우리가 알고 있는 건강 상식은 과연 맞을까? / 삼성...",
+     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98624",
+     "t": "2026-12-19T00:00:00+09:00",
+     "by": "aftertherain.kr"
+    },
+    {
+     "title": "고혈압·당뇨 관리 센터 20곳 신설 추진···경주·포항은 2028년 전환",
+     "link": "https://dgmbc.com/NewsArticle/878992",
+     "t": "2026-12-18T17:10:00+09:00",
+     "by": "dgmbc.com"
+    },
+    {
+     "title": "고혈압이 망막 손상시키는 원인 밝혀졌다…'엔도텔린-2'가 핵심",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632487",
+     "t": "2026-12-18T17:02:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "고혈압·당뇨병 통합관리센터 20곳 추가",
+     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215483",
+     "t": "2026-12-18T16:46:00+09:00",
+     "by": "100ssd.co.kr"
+    }
+   ]
+  },
+  {
    "name": "다이어트",
    "kind": "운동·생활",
    "count": 9,
@@ -328,6 +328,46 @@
      "link": "http://www.inews24.com/view/2038643",
      "t": "2026-12-17T16:05:00+09:00",
      "by": "inews24.com"
+    }
+   ]
+  },
+  {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 9,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "고단백만 찾다 근육 놓칠라…중장년 필수 ‘단백질 선택 기준’ 2가지",
+     "link": "https://kormedi.com/?p=2927866",
+     "t": "2026-12-19T18:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "코로나19 완치 후에도 수년간 혈관에 남는 스파이크 단백질…롱코비드...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632593",
+     "t": "2026-12-18T16:52:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "단백질 가득하고 혈관 건강에 좋다… 고기 대신 먹으면 좋은 '이 반찬'",
+     "link": "https://www.wikitree.co.kr/articles/1184276",
+     "t": "2026-12-18T10:20:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "염증 관련 단백질 조각, 아밀로이드 베타 독성 키워…녹차 성분이 일부...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632420",
+     "t": "2026-12-18T08:38:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "연골세포의 단백질 분해 기능 되살리자 생쥐 골관절염 진행 완화",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632170",
+     "t": "2026-12-17T18:00:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -411,46 +451,6 @@
    ]
   },
   {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 8,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "코로나19 완치 후에도 수년간 혈관에 남는 스파이크 단백질…롱코비드...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632593",
-     "t": "2026-12-18T16:52:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "단백질 가득하고 혈관 건강에 좋다… 고기 대신 먹으면 좋은 '이 반찬'",
-     "link": "https://www.wikitree.co.kr/articles/1184276",
-     "t": "2026-12-18T10:20:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "염증 관련 단백질 조각, 아밀로이드 베타 독성 키워…녹차 성분이 일부...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632420",
-     "t": "2026-12-18T08:38:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "연골세포의 단백질 분해 기능 되살리자 생쥐 골관절염 진행 완화",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632170",
-     "t": "2026-12-17T18:00:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "나이 들면서 뇌 기능 떨어지는 이유…단백질 생산 과정서 단서 발견",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632220",
-     "t": "2026-12-17T15:52:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "걷기",
    "kind": "운동·생활",
    "count": 6,
@@ -487,87 +487,6 @@
      "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88824",
      "t": "2026-12-17T14:02:00+09:00",
      "by": "ikoreanspirit.com"
-    }
-   ]
-  },
-  {
-   "name": "우울증",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "죽다 살아난 '우울증 치료 표적'… 임상 3상서 가능성 첫 확인",
-     "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81820",
-     "t": "2026-12-19T06:12:00+09:00",
-     "by": "hitnews.co.kr"
-    },
-    {
-     "title": "건강한 식품 많이 팔리는 동네일수록 비만·당뇨병·우울증 적다",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632572",
-     "t": "2026-12-18T19:04:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "고기 종류 따라 달랐다…생선 먹으면 우울증 위험 17% 감소",
-     "link": "https://zdnet.co.kr/view/?no=20261218080815",
-     "t": "2026-12-18T10:10:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "임신 중 불안·우울증, 약물치료보다 방치가 아이에게 더 위험할 수도",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632239",
-     "t": "2026-12-17T15:00:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "제논 우울증 신약 후보, 투약 1주부터 증상 개선…이상반응으로 5명 중...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632078",
-     "t": "2026-12-17T08:36:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "코로나",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "코로나19 완치 후에도 수년간 혈관에 남는 스파이크 단백질…롱코비드...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632593",
-     "t": "2026-12-18T16:52:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "이달희 의원, 코로나19 예방 접종 피해보상위원 정원 2배 확대 법안 발의",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891262",
-     "t": "2026-12-18T15:40:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "野이달희, 코로나19 예방 접종 피해보상 특별법 개정안 발의",
-     "link": "https://www.safetynews.co.kr/news/articleView.html?idxno=252208",
-     "t": "2026-12-18T11:30:00+09:00",
-     "by": "safetynews.co.kr"
-    },
-    {
-     "title": "한국화이자·HK이노엔, 먹는 코로나 치료제 '팍스로비드' 국내 공동 판매...",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=243775",
-     "t": "2026-12-17T11:30:00+09:00",
-     "by": "rapportian.com"
-    },
-    {
-     "title": "화이자, 먹는 코로나19 치료제 HK이노엔과 공동판매",
-     "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81788",
-     "t": "2026-12-17T11:16:00+09:00",
-     "by": "hitnews.co.kr"
     }
    ]
   },
@@ -613,49 +532,6 @@
    ]
   },
   {
-   "name": "견과류",
-   "kind": "식품·제철",
-   "count": 5,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "‘견과류’ 당뇨병 위험 낮추는 이유…“꾸준히 먹으면 ‘이것’ 늘어”",
-     "link": "https://www.nongmin.com/article/20261216500136",
-     "t": "2026-12-19T10:36:00+09:00",
-     "by": "nongmin.com"
-    },
-    {
-     "title": "“장내 미생물 좋아지고 당뇨병 막는 효과 ” 견과류 꾸준히 먹을 이유",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/17/2026121702701.html",
-     "t": "2026-12-18T08:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "호두 먹으면 장 속이 바뀐다?…당뇨 위험도 낮추는 견과류",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR202612180012502bT",
-     "t": "2026-12-18T05:01:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "나무 견과류 먹으면 장내 미생물 달라져…당뇨병 위험 감소에도 영향",
-     "link": "https://www.hankyung.com/article/2026121649037",
-     "t": "2026-12-16T22:49:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "호두 등 견과류 꾸준히 먹으면 제2형 당뇨병 위험 낮아져",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632004",
-     "t": "2026-12-16T17:22:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 5,
@@ -689,6 +565,47 @@
      "title": "부모가 겪은 트라우마, 자녀의 염증 수치까지 높일 수 있다",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632087",
      "t": "2026-12-17T08:52:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "우울증",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "죽다 살아난 '우울증 치료 표적'… 임상 3상서 가능성 첫 확인",
+     "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81820",
+     "t": "2026-12-19T06:12:00+09:00",
+     "by": "hitnews.co.kr"
+    },
+    {
+     "title": "건강한 식품 많이 팔리는 동네일수록 비만·당뇨병·우울증 적다",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632572",
+     "t": "2026-12-18T19:04:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "고기 종류 따라 달랐다…생선 먹으면 우울증 위험 17% 감소",
+     "link": "https://zdnet.co.kr/view/?no=20261218080815",
+     "t": "2026-12-18T10:10:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "임신 중 불안·우울증, 약물치료보다 방치가 아이에게 더 위험할 수도",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632239",
+     "t": "2026-12-17T15:00:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "제논 우울증 신약 후보, 투약 1주부터 증상 개선…이상반응으로 5명 중...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632078",
+     "t": "2026-12-17T08:36:00+09:00",
      "by": "mdtoday.co.kr"
     }
    ]
@@ -735,36 +652,79 @@
    ]
   },
   {
-   "name": "대장암",
+   "name": "코로나",
    "kind": "질환·증상",
-   "count": 4,
+   "count": 5,
    "angles": [
     "에 좋은"
    ],
    "items": [
     {
-     "title": "50세 미만 대장암 사망으로 71억달러 소득 손실…전체 손실의 38% 차지",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632726",
-     "t": "2026-12-19T13:56:00+09:00",
+     "title": "코로나19 완치 후에도 수년간 혈관에 남는 스파이크 단백질…롱코비드...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632593",
+     "t": "2026-12-18T16:52:00+09:00",
      "by": "mdtoday.co.kr"
     },
     {
-     "title": "AI가 50년간 대장암 연구에 쓰인 실험쥐의 비밀 밝혀냈다?",
-     "link": "https://weekly.khan.co.kr/article/202612182230011",
-     "t": "2026-12-18T22:30:00+09:00",
-     "by": "weekly.khan.co.kr"
+     "title": "이달희 의원, 코로나19 예방 접종 피해보상위원 정원 2배 확대 법안 발의",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891262",
+     "t": "2026-12-18T15:40:00+09:00",
+     "by": "getnews.co.kr"
     },
     {
-     "title": "대장암 검진 필요성 알아도 못 받는다…비용·두려움·문화적 장벽 영향",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632200",
-     "t": "2026-12-17T16:46:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "野이달희, 코로나19 예방 접종 피해보상 특별법 개정안 발의",
+     "link": "https://www.safetynews.co.kr/news/articleView.html?idxno=252208",
+     "t": "2026-12-18T11:30:00+09:00",
+     "by": "safetynews.co.kr"
     },
     {
-     "title": "대학 교육, 현재 흡연 확률 10.8%p 낮추고 대장암 검진 12.9%p 높여",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632048",
-     "t": "2026-12-16T18:04:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "한국화이자·HK이노엔, 먹는 코로나 치료제 '팍스로비드' 국내 공동 판매...",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=243775",
+     "t": "2026-12-17T11:30:00+09:00",
+     "by": "rapportian.com"
+    },
+    {
+     "title": "화이자, 먹는 코로나19 치료제 HK이노엔과 공동판매",
+     "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81788",
+     "t": "2026-12-17T11:16:00+09:00",
+     "by": "hitnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "견과류",
+   "kind": "식품·제철",
+   "count": 4,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "‘견과류’ 당뇨병 위험 낮추는 이유…“꾸준히 먹으면 ‘이것’ 늘어”",
+     "link": "https://www.nongmin.com/article/20261216500136",
+     "t": "2026-12-19T10:36:00+09:00",
+     "by": "nongmin.com"
+    },
+    {
+     "title": "“장내 미생물 좋아지고 당뇨병 막는 효과 ” 견과류 꾸준히 먹을 이유",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/17/2026121702701.html",
+     "t": "2026-12-18T08:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "호두 먹으면 장 속이 바뀐다?…당뇨 위험도 낮추는 견과류",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR202612180012502bT",
+     "t": "2026-12-18T05:01:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "나무 견과류 먹으면 장내 미생물 달라져…당뇨병 위험 감소에도 영향",
+     "link": "https://www.hankyung.com/article/2026121649037",
+     "t": "2026-12-16T22:49:00+09:00",
+     "by": "hankyung.com"
     }
    ]
   },
@@ -797,34 +757,6 @@
    ]
   },
   {
-   "name": "관절염",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "연세사랑병원, 무릎 관절염 치료에 관절 기능 평가 강조",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=270436",
-     "t": "2026-12-18T12:08:00+09:00",
-     "by": "finomy.com"
-    },
-    {
-     "title": "무릎 관절염, 통증 없어도 있을 수 있어…증상과 영상검사 함께 살펴야",
-     "link": "https://www.pharmnews.com/news/articleView.html?idxno=309034",
-     "t": "2026-12-17T16:36:00+09:00",
-     "by": "pharmnews.com"
-    },
-    {
-     "title": "발 관절염 깔창 효과 크지 않다?… \"오히려 새 통증 유발할 수도\"",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71525",
-     "t": "2026-12-16T17:28:00+09:00",
-     "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
    "name": "노로바이러스",
    "kind": "질환·증상",
    "count": 3,
@@ -849,6 +781,32 @@
      "link": "https://sjbnews.com/news/news.php?number=895564",
      "t": "2026-12-16T18:39:00+09:00",
      "by": "sjbnews.com"
+    }
+   ]
+  },
+  {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "50세 미만 대장암 사망으로 71억달러 소득 손실…전체 손실의 38% 차지",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632726",
+     "t": "2026-12-19T13:56:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "AI가 50년간 대장암 연구에 쓰인 실험쥐의 비밀 밝혀냈다?",
+     "link": "https://weekly.khan.co.kr/article/202612182230011",
+     "t": "2026-12-18T22:30:00+09:00",
+     "by": "weekly.khan.co.kr"
+    },
+    {
+     "title": "대장암 검진 필요성 알아도 못 받는다…비용·두려움·문화적 장벽 영향",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632200",
+     "t": "2026-12-17T16:46:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -980,6 +938,26 @@
    ]
   },
   {
+   "name": "관절염",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "연세사랑병원, 무릎 관절염 치료에 관절 기능 평가 강조",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=270436",
+     "t": "2026-12-18T12:08:00+09:00",
+     "by": "finomy.com"
+    },
+    {
+     "title": "무릎 관절염, 통증 없어도 있을 수 있어…증상과 영상검사 함께 살펴야",
+     "link": "https://www.pharmnews.com/news/articleView.html?idxno=309034",
+     "t": "2026-12-17T16:36:00+09:00",
+     "by": "pharmnews.com"
+    }
+   ]
+  },
+  {
    "name": "두통",
    "kind": "질환·증상",
    "count": 2,
@@ -1020,22 +998,24 @@
    ]
   },
   {
-   "name": "불면증",
-   "kind": "질환·증상",
+   "name": "사우나",
+   "kind": "운동·생활",
    "count": 2,
-   "angles": [],
+   "angles": [
+    "부작용"
+   ],
    "items": [
     {
-     "title": "각성 신호 낮춰 수면 개시·유지 돕는 불면증 치료제 '데이비고'",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424346",
-     "t": "2026-12-17T12:00:00+09:00",
-     "by": "medipana.com"
+     "title": "운동 후 15분 사우나, 운동 만 할 때보다 LDL 콜레스테롤 더 낮아져",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632403",
+     "t": "2026-12-18T08:30:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "우울증·불면증 유전적 소인 높을수록 코로나19 때 보고한 증상 더 많아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632012",
-     "t": "2026-12-16T17:30:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "운동 후 사우나, 나쁜 콜레스테롤 더 줄인다… '이 경우'엔 금물",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71332",
+     "t": "2026-12-16T20:00:00+09:00",
+     "by": "hidoc.co.kr"
     }
    ]
   }

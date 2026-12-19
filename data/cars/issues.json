@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19T19:08:39.456103+09:00",
+ "updated": "2026-12-19T20:10:58.054994+09:00",
  "car": [
   {
    "name": "현대차그룹 새만금",
-   "count": 46,
+   "count": 45,
    "items": [
     {
      "title": "현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…2027년 3월 착...",
@@ -39,8 +39,14 @@
   },
   {
    "name": "투자",
-   "count": 39,
+   "count": 40,
    "items": [
+    {
+     "title": "\"한국은 돈 많이 벌어\"…투자 압박하는 트럼프",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900903&plink=ORI&cooper=NAVER",
+     "t": "2026-12-19T20:06:00+09:00",
+     "by": "sbs.co.kr"
+    },
     {
      "title": "6000억 달러 투자 진행하는데…美, 또 알래스카 500억불 거론",
      "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990085.html",
@@ -64,54 +70,48 @@
      "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2422187",
      "t": "2026-12-19T15:34:00+09:00",
      "by": "webeconomy.co.kr"
-    },
-    {
-     "title": "트럼프, 대미 무역적자 압박… 관세 ·3500억달러 투자 이행 '변수'",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=157665",
-     "t": "2026-12-19T14:16:00+09:00",
-     "by": "ziksir.com"
     }
    ]
   },
   {
    "name": "관세",
-   "count": 28,
+   "count": 30,
    "items": [
+    {
+     "title": "중국, 한·미·EU산 합성고무 반덤핑 관세 5년 연장",
+     "link": "https://biz.chosun.com/international/international_economy/2026/12/19/YJGXM2NAZRH7JHIJTGKA3VJYNQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-19T19:53:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "中, 한국·미국·EU산 합성고무 반덤핑 관세 5년 연장",
+     "link": "https://www.kukinews.com/article/view/kuk202612190030?mtm_campaign=naver",
+     "t": "2026-12-19T19:52:00+09:00",
+     "by": "kukinews.com"
+    },
+    {
+     "title": "중국, 한국·미국·EU산 합성고무 반덤핑 관세 5년 연장",
+     "link": "https://biz.heraldcorp.com/article/10974847?ref=naver",
+     "t": "2026-12-19T19:19:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "中, 한국산 합성고무에 반덤핑 관세 5년 더 연장",
+     "link": "https://view.asiae.co.kr/article/2026121919091244934",
+     "t": "2026-12-19T19:09:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
     {
      "title": "중국, 한국산 합성고무 반덤핑 관세 5년 연장",
      "link": "https://www.kbmaeil.com/article/20261219500208",
      "t": "2026-12-19T19:04:00+09:00",
      "by": "kbmaeil.com"
-    },
-    {
-     "title": "中, 한·미·EU산 합성고무 반덤핑 관세 5년 연장",
-     "link": "https://www.dt.co.kr/article/12101431?ref=naver",
-     "t": "2026-12-19T19:02:00+09:00",
-     "by": "dt.co.kr"
-    },
-    {
-     "title": "중국, 한·미·EU산 합성고무 반덤핑 관세 5년 연장···한국산 최고 24...",
-     "link": "https://www.khan.co.kr/article/202612191855001",
-     "t": "2026-12-19T18:55:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "중국, 한·미·EU산 합성고무에 반덤핑 관세 5년 연장",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743309&ref=A",
-     "t": "2026-12-19T18:48:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "中, 한국산 합성고무에 최대 24.5% 반덤핑 관세 …美·EU도 유지",
-     "link": "https://www.etoday.co.kr/news/view/2662990",
-     "t": "2026-12-19T18:48:00+09:00",
-     "by": "etoday.co.kr"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 22,
+   "count": 20,
    "items": [
     {
      "title": "미국 자율주행 서비스, '드론배송·로보택시' 상용화 본격 확산",
@@ -147,7 +147,7 @@
   },
   {
    "name": "현대차 새만금",
-   "count": 11,
+   "count": 10,
    "items": [
     {
      "title": "현대차, 새만금에 13조 피지컬 AI 밸리 구축…로봇· 자율주행 속도",
@@ -221,7 +221,7 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 22,
+   "count": 21,
    "items": [
     {
      "title": "'나 혼자 산다' 김민, 10년째 팔지 못한 오토바이 …아버지 향한 그리움...",

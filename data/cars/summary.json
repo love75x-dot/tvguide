@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T19:08:39.456103+09:00",
+ "updated": "2026-12-19T20:10:58.054994+09:00",
  "hot": [
   {
    "name": "싼타페",
-   "count": 24,
-   "prev": 23,
+   "count": 22,
+   "prev": 25,
    "rise": 112,
    "moto": false,
    "why": [
@@ -40,14 +40,6 @@
    ]
   },
   {
-   "name": "A6",
-   "count": 3,
-   "prev": 4,
-   "rise": -2,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "쏘렌토",
    "count": 2,
    "prev": 0,
@@ -71,6 +63,14 @@
    "count": 2,
    "prev": 1,
    "rise": -13,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "A6",
+   "count": 2,
+   "prev": 5,
+   "rise": -2,
    "moto": false,
    "why": []
   },

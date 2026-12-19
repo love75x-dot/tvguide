@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T19:08:39.456103+09:00",
+ "updated": "2026-12-19T20:10:58.054994+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 197,
+   "count": 195,
    "angles": [
     "추천",
     "주의"
@@ -45,7 +45,7 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 73,
+   "count": 71,
    "angles": [
     "절약",
     "주의",
@@ -87,7 +87,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 16,
+   "count": 15,
    "angles": [
     "절약"
    ],
@@ -424,32 +424,6 @@
    ]
   },
   {
-   "name": "생활용품",
-   "kind": "주방·생활용품",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "언파운디즘 “ 생활용품 민티드, 세계 소비자 일상 바꾼다” [26년 강한소...",
-     "link": "https://it.donga.com/110162/",
-     "t": "2026-12-17T13:40:00+09:00",
-     "by": "it.donga.com"
-    },
-    {
-     "title": "새해맞이 생활용품 수요 주목…침구 세탁 부터 주거 공간 정돈까지",
-     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134262",
-     "t": "2026-12-17T11:12:00+09:00",
-     "by": "dailysmart.co.kr"
-    },
-    {
-     "title": "유한킴벌리, 생활용품 에 디자인 입힌다… 크리넥스 소비 접점 확대",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364539",
-     "t": "2026-12-16T19:44:00+09:00",
-     "by": "biztribune.co.kr"
-    }
-   ]
-  },
-  {
    "name": "세제",
    "kind": "청소·세탁",
    "count": 3,
@@ -561,6 +535,26 @@
      "link": "http://www.dailypop.kr/news/articleView.html?idxno=105930",
      "t": "2026-12-17T13:26:00+09:00",
      "by": "dailypop.kr"
+    }
+   ]
+  },
+  {
+   "name": "생활용품",
+   "kind": "주방·생활용품",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "언파운디즘 “ 생활용품 민티드, 세계 소비자 일상 바꾼다” [26년 강한소...",
+     "link": "https://it.donga.com/110162/",
+     "t": "2026-12-17T13:40:00+09:00",
+     "by": "it.donga.com"
+    },
+    {
+     "title": "새해맞이 생활용품 수요 주목…침구 세탁 부터 주거 공간 정돈까지",
+     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134262",
+     "t": "2026-12-17T11:12:00+09:00",
+     "by": "dailysmart.co.kr"
     }
    ]
   },

@@ -1,7 +1,364 @@
 {
  "date": "2026-12-19",
- "updated": "2026-12-19T08:08:35.100338+09:00",
+ "updated": "2026-12-19T09:08:56.620115+09:00",
  "articles": [
+  {
+   "title": "SK하이닉스, 법보다 깐깐한 방류수 관리…왜?",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896260",
+   "t": "2026-12-19T09:16:00+09:00",
+   "by": "hansbiz.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "美, 엔비디아 관련 메가스피드 제재 확대...中 AI 반도체 우회 접근 차단",
+   "link": "https://www.m-economynews.com/news/article.html?no=74597",
+   "t": "2026-12-19T09:16:00+09:00",
+   "by": "m-economynews.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "민트로켓, 데이브 더 다이버 공식 모드 지원 추진",
+   "link": "https://www.lawissue.co.kr/view.php?ud=2026121817385578029817d053b9_12",
+   "t": "2026-12-19T09:06:00+09:00",
+   "by": "lawissue.co.kr",
+   "tags": [
+    "게임"
+   ]
+  },
+  {
+   "title": "4대 시중은행 해킹 피해 잇따라…금융위, 5대 지주·은행 소집",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=332273",
+   "t": "2026-12-19T09:06:00+09:00",
+   "by": "thepublic.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "[수송보국④] 세계로 하늘길 넓힌 조양호…메가캐리어 시대의 초석",
+   "link": "https://www.g-enews.com/view.php?ud=202612190511142169112616b072_1",
+   "t": "2026-12-19T09:06:00+09:00",
+   "by": "g-enews.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "‘입던 샤넬’도 되판다…크림·무신사 '유즈드' 격돌",
+   "link": "https://news.mtn.co.kr/article/2026121817463970501",
+   "t": "2026-12-19T09:02:00+09:00",
+   "by": "mtn.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "라이나생명, 국내 보험사 최초 AI 비서 '피클'과 맞손",
+   "link": "https://www.ajunews.com/view/20261218102004324",
+   "t": "2026-12-19T09:02:00+09:00",
+   "by": "ajunews.com",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "[대표님은 휴학 중] [알테르모] 게임 치트 잡던 시골 소년 석준현…기업...",
+   "link": "https://dealsite.co.kr/articles/174962",
+   "t": "2026-12-19T09:02:00+09:00",
+   "by": "dealsite.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "[수송보국②] 메가캐리어에 물류·항공우주 경쟁력 더한다…한진의 성장...",
+   "link": "https://www.g-enews.com/view.php?ud=202612190048274551ea14faf6f5_1",
+   "t": "2026-12-19T09:02:00+09:00",
+   "by": "g-enews.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "“모두의 AI , 실적 따라 지원액 차등 배분”…3社 이용자 확대 전략은[빛...",
+   "link": "https://www.sedaily.com/article/20128686?ref=naver",
+   "t": "2026-12-19T09:01:00+09:00",
+   "by": "sedaily.com",
+   "tags": [
+    "AI·앱",
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "매일 먹는 비타민도 중국산?…유럽이 지키려는 마지막 비타민 공장 [나...",
+   "link": "https://biz.heraldcorp.com/article/10974124?ref=naver",
+   "t": "2026-12-19T09:01:00+09:00",
+   "by": "biz.heraldcorp.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "게임업계, AI 앞세워 UGC 생태계 확장 속도",
+   "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=276719",
+   "t": "2026-12-19T09:00:00+09:00",
+   "by": "asiaa.co.kr",
+   "tags": [
+    "AI·앱",
+    "게임"
+   ]
+  },
+  {
+   "title": "연봉 높으면 더 비싼 물건 추천한다고?… AI 비서, 정말 내 편일까",
+   "link": "https://weekly.chosun.com/news/articleView.html?idxno=60847",
+   "t": "2026-12-19T09:00:00+09:00",
+   "by": "weekly.chosun.com",
+   "tags": [
+    "AI·앱",
+    "통신·요금",
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "엔씨, 2027년 김택진 단독대표 체제로…공동대표 체제 종료",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=332210",
+   "t": "2026-12-19T09:00:00+09:00",
+   "by": "thepublic.kr",
+   "tags": [
+    "게임"
+   ]
+  },
+  {
+   "title": "기자가 직접 사용하고 알려주는 국내 호텔 카드 4가지 [여행의 잔기술]",
+   "link": "https://www.travie.com/news/articleView.html?idxno=56350",
+   "t": "2026-12-19T09:00:00+09:00",
+   "by": "travie.com",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "데이터센터 떼는 SK브로드밴드···유선·미디어로 매출 5조 도전",
+   "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425883",
+   "t": "2026-12-19T09:00:00+09:00",
+   "by": "sisajournal-e.com",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "금융사들, 정보 유출 에 '1000만원 보장' 내놨다…추가 보상은?",
+   "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945471",
+   "t": "2026-12-19T09:00:00+09:00",
+   "by": "sports.hankooki.com",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "마이크론, AI 투자 확대 청신호 보냈지만…시장 회의론 여전",
+   "link": "https://www.bloter.net/news/articleView.html?idxno=681894",
+   "t": "2026-12-19T09:00:00+09:00",
+   "by": "bloter.net",
+   "tags": [
+    "PC·부품"
+   ]
+  },
+  {
+   "title": "우리은행·SC제일은행서도 개인정보 유출 ...은행권 해킹 피해 확산",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=332153",
+   "t": "2026-12-19T08:58:00+09:00",
+   "by": "thepublic.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "LG 클라우드 PC 해킹 '불똥'… LG전자·엔솔 등 4개사 임직원 계정 유출",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=332156",
+   "t": "2026-12-19T08:58:00+09:00",
+   "by": "thepublic.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "北, 김정은 주재로 노동당 전원회의 소집…내년 국정방향 논의",
+   "link": "https://www.mt.co.kr/politics/2026/12/19/2026121908235566653",
+   "t": "2026-12-19T08:56:00+09:00",
+   "by": "mt.co.kr",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "'자기주식 2.22% 소각' 엠 게임 , '나이트 온라인' 최대 월매출·'귀혼키우...",
+   "link": "https://www.xportsnews.com/article/2230077",
+   "t": "2026-12-19T08:48:00+09:00",
+   "by": "xportsnews.com",
+   "tags": [
+    "게임"
+   ]
+  },
+  {
+   "title": "\"세계 첨단 반도체 50%를 美에서\"…삼성 1천330억弗 투자가 마주한 현실",
+   "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450450",
+   "t": "2026-12-19T08:48:00+09:00",
+   "by": "einfomax.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "北, 노동당 전원회의 확대회의 18일 평양서 소집",
+   "link": "https://www.donga.com/news/Politics/article/all/20261219/135229710/1",
+   "t": "2026-12-19T08:47:00+09:00",
+   "by": "donga.com",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "정부, '해커 무력화 협의체' 구성···처벌 2배 강화 추진",
+   "link": "https://www.seoulfn.com/news/articleView.html?idxno=646251",
+   "t": "2026-12-19T08:30:00+09:00",
+   "by": "seoulfn.com",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "[단독] AI 대응 예산 3.5배로 늘렸는데… 해킹 에 뚫린 금융보안원",
+   "link": "https://www.mk.co.kr/article/12238293",
+   "t": "2026-12-19T08:29:00+09:00",
+   "by": "mk.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "한미사이언스 경영권 분쟁에 들썩…GC메디아이 이틀새 29%↑[바이오맥짚...",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01722006645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "t": "2026-12-19T08:27:00+09:00",
+   "by": "edaily.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "크립토 VC 해시드의 ‘소셜 비서’ 부이, 에이전트 결제 선점 노린다",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01735126645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "t": "2026-12-19T08:27:00+09:00",
+   "by": "edaily.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "[게임리뷰] 카카오게임즈 '도깨비의세계', 업데이트 쇼케이스 '도깨비전...",
+   "link": "https://www.theguru.co.kr/news/article.html?no=111291",
+   "t": "2026-12-19T08:26:00+09:00",
+   "by": "theguru.co.kr",
+   "tags": [
+    "AI·앱",
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "북한, 노동당 전원회의 확대회의 소집…새해 국정방향·예산 토의",
+   "link": "https://www.gokorea.kr/news/articleView.html?idxno=889817",
+   "t": "2026-12-19T08:24:00+09:00",
+   "by": "gokorea.kr",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "아이폰 18e, 아이폰 18과 비슷하게 나오나",
+   "link": "https://zdnet.co.kr/view/?no=20261218153909",
+   "t": "2026-12-19T08:22:00+09:00",
+   "by": "zdnet.co.kr",
+   "tags": [
+    "스마트폰"
+   ]
+  },
+  {
+   "title": "인텔 차세대 노트북 CPU '노바레이크' 윤곽... \"NPU 70 TOPS\"",
+   "link": "https://zdnet.co.kr/view/?no=20261218170458",
+   "t": "2026-12-19T08:22:00+09:00",
+   "by": "zdnet.co.kr",
+   "tags": [
+    "노트북·태블릿",
+    "가전"
+   ]
+  },
+  {
+   "title": "북한, 노동당 전원회의 소집…김정은 주재로 2027년 사업방향 논의",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=853133",
+   "t": "2026-12-19T08:22:00+09:00",
+   "by": "jemin.com",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "저축은행중앙회 광고심의시스템 해킹 …회원사 직원 정보 유출",
+   "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103518",
+   "t": "2026-12-19T08:22:00+09:00",
+   "by": "newsian.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "민주당 김민석·한병도, 전남광주 예산 성과와 대학도시 구상",
+   "link": "http://www.breaknews.com/1261874",
+   "t": "2026-12-19T08:20:00+09:00",
+   "by": "breaknews.com",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "국민의힘 장동혁·정점식, 사법부 탄핵·당원게시판 공방·선거제도 개...",
+   "link": "http://www.breaknews.com/1261872",
+   "t": "2026-12-19T08:20:00+09:00",
+   "by": "breaknews.com",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "\"요새 누가 바이오에 투자해요?\"…IPO도 막혔다, 이러다 다 죽을 판",
+   "link": "https://www.mt.co.kr/thebio/2026/12/19/2026121810083149059",
+   "t": "2026-12-19T08:20:00+09:00",
+   "by": "mt.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "연금부터 장외채권까지…중소형 증권사 리테일 공략 '속도'",
+   "link": "https://www.newsway.co.kr/news/view?ud=2026121715430581568",
+   "t": "2026-12-19T08:14:00+09:00",
+   "by": "newsway.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "북한, 노동당 전원회의 확대회의 어제 소집‥새해 국정방향 토의",
+   "link": "https://imnews.imbc.com/news/2026/politics/article/10001742_36911.html",
+   "t": "2026-12-19T08:14:00+09:00",
+   "by": "imnews.imbc.com",
+   "tags": [
+    "통신·요금"
+   ]
+  },
   {
    "title": "줄줄이 뚫린 4대 시중은행···금융위, 5대 금융지주·은행 긴급 소집",
    "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425894",
@@ -72,8 +429,8 @@
    "t": "2026-12-19T08:00:00+09:00",
    "by": "fortunekorea.co.kr",
    "tags": [
-    "스마트폰",
-    "AI·앱"
+    "AI·앱",
+    "스마트폰"
    ]
   },
   {
@@ -141,13 +498,31 @@
    ]
   },
   {
+   "title": "계약가는 오르는데 현물가는 뚝···D램 시장의 두 얼굴",
+   "link": "https://www.seoulfn.com/news/articleView.html?idxno=645793",
+   "t": "2026-12-19T08:00:00+09:00",
+   "by": "seoulfn.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "“AI 해킹 , AI로 막는다”… 해킹 처벌도 두 배로",
+   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743202&ref=A",
+   "t": "2026-12-19T07:57:00+09:00",
+   "by": "kbs.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
    "title": "[오늘의 신문] 한미 정상회담 개최·고려대 이어 서울대도 학생총회 소...",
    "link": "http://kor.theasian.asia/archives/426422",
    "t": "2026-12-19T07:52:00+09:00",
    "by": "kor.theasian.asia",
    "tags": [
-    "보안·개인정보",
-    "IT 업계"
+    "IT 업계",
+    "보안·개인정보"
    ]
   },
   {
@@ -170,6 +545,15 @@
   },
   {
    "title": "北, 김정은 주재로 연말 전원회의 개회…내년 정책·예산 논의",
+   "link": "https://www.ajunews.com/view/20261219073115060",
+   "t": "2026-12-19T07:38:00+09:00",
+   "by": "ajunews.com",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "北, 김정은 주재로 연말 전원회의 확대회의 개회…내년 정책·예산 논의",
    "link": "https://www.ajunews.com/view/20261219073115060",
    "t": "2026-12-19T07:38:00+09:00",
    "by": "ajunews.com",
@@ -459,6 +843,16 @@
    "by": "newsroad.co.kr",
    "tags": [
     "IT 업계"
+   ]
+  },
+  {
+   "title": "[CES 2027] 거인들의 퇴장과 새 판 짜기, 이제 '의전성 순방' 끝내자",
+   "link": "http://www.seouleconews.com/news/articleView.html?idxno=95770",
+   "t": "2026-12-19T07:00:00+09:00",
+   "by": "seouleconews.com",
+   "tags": [
+    "스마트폰",
+    "가전"
    ]
   },
   {

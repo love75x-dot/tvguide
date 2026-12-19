@@ -1,15 +1,27 @@
 {
- "updated": "2026-12-19T08:08:35.100338+09:00",
+ "updated": "2026-12-19T09:08:56.620115+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 239,
+   "count": 237,
    "angles": [
     "추천",
     "주의"
    ],
    "items": [
+    {
+     "title": "BNK경남은행, 창원시에 김장 김치 6000만원어치 기탁…취약계층 1500세대...",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=332247",
+     "t": "2026-12-19T09:06:00+09:00",
+     "by": "thepublic.kr"
+    },
+    {
+     "title": "경주 맷돌순두부, 하반기 정기 김장 마무리…크리스마스 맞이 매장 새단...",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=327409",
+     "t": "2026-12-19T09:00:00+09:00",
+     "by": "ppss.kr"
+    },
     {
      "title": "충북여자고등학교 봉사단 '다정다감', 지역 홀몸 어르신들 김장 나눔 봉...",
      "link": "https://www.newstnt.com/news/articleView.html?idxno=734988",
@@ -27,18 +39,6 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3458740",
      "t": "2026-12-18T23:50:00+09:00",
      "by": "newscj.com"
-    },
-    {
-     "title": "SK그룹, 31년 이어온 김장 나눔…이웃에 전한 김치 약 141만 포기",
-     "link": "https://www.thedailypost.kr/news/articleView.html?idxno=118103",
-     "t": "2026-12-18T23:46:00+09:00",
-     "by": "thedailypost.kr"
-    },
-    {
-     "title": "[칼럼] 신천지자원봉사단, 김장 김치 620포기에 담은 따뜻한 나눔과 사랑",
-     "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1110285",
-     "t": "2026-12-18T23:12:00+09:00",
-     "by": "discoverynews.kr"
     }
    ]
   },
@@ -54,6 +54,12 @@
    "items": [
     {
      "title": "겨울철 보일러 ‘몇 도’로 맞춰야 난방 비 아낄까",
+     "link": "https://www.khan.co.kr/article/202612190700001",
+     "t": "2026-12-19T07:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "외출할 땐 끌까, 낮출까··· 겨울철 보일러 ‘몇 도’로 맞춰야 난방 비...",
      "link": "https://www.khan.co.kr/article/202612190700001",
      "t": "2026-12-19T07:00:00+09:00",
      "by": "khan.co.kr"
@@ -75,23 +81,23 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=425231",
      "t": "2026-12-19T02:42:00+09:00",
      "by": "vegannews.co.kr"
-    },
-    {
-     "title": "문경 점촌중앙라이온스클럽, 저소득 장애인 가구에 난방 비 지원",
-     "link": "https://www.kbsm.net/news/view.php?idx=546592",
-     "t": "2026-12-18T20:06:00+09:00",
-     "by": "kbsm.net"
     }
    ]
   },
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 19,
+   "count": 20,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "“도매·소매 순서 꼬인 지역별 전기요금 제…설계 재검토해야”",
+     "link": "https://www.ekn.kr/web/view.php?key=20261218020005244",
+     "t": "2026-12-19T09:00:00+09:00",
+     "by": "ekn.kr"
+    },
     {
      "title": "한전 독점 깨지면 전기요금 싸질까…일본 10년 개방의 결과",
      "link": "https://www.hankyung.com/article/202612188919i",
@@ -115,12 +121,6 @@
      "link": "https://www.radiokorea.com/news/article.php?uid=512984",
      "t": "2026-12-18T11:00:00+09:00",
      "by": "radiokorea.com"
-    },
-    {
-     "title": "\"한전, 정부 지갑 아냐\" 지역별 전기요금 제 표결 일단 무산",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7199490",
-     "t": "2026-12-18T07:22:00+09:00",
-     "by": "weekly.hankooki.com"
     }
    ]
   },
@@ -320,7 +320,7 @@
   {
    "name": "가습기",
    "kind": "계절 살림",
-   "count": 5,
+   "count": 4,
    "angles": [
     "방법"
    ],
@@ -348,19 +348,13 @@
      "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131671",
      "t": "2026-12-16T10:46:00+09:00",
      "by": "ntoday.co.kr"
-    },
-    {
-     "title": "건강 위해 튼 가습기, 잘못 쓰면 오히려 악영향?",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=157157",
-     "t": "2026-12-16T08:32:00+09:00",
-     "by": "ibabynews.com"
     }
    ]
   },
   {
    "name": "곰팡이",
    "kind": "청소·세탁",
-   "count": 5,
+   "count": 4,
    "angles": [
     "주의"
    ],
@@ -388,46 +382,38 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631969",
      "t": "2026-12-16T16:42:00+09:00",
      "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "\"한 달 만에 곰팡이 \"…'친환경' 대나무칫솔, 우리 아이 입에 괜찮을까",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69579",
-     "t": "2026-12-16T09:00:00+09:00",
-     "by": "newsroad.co.kr"
     }
    ]
   },
   {
-   "name": "절약",
-   "kind": "생활비·절약",
+   "name": "보일러",
+   "kind": "계절 살림",
    "count": 4,
-   "angles": [
-    "절약"
-   ],
+   "angles": [],
    "items": [
     {
-     "title": "린클, 미생물 음식물처리기 3종 환경표지 인증 획득···에너지 절약·...",
-     "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57609",
-     "t": "2026-12-17T14:32:00+09:00",
-     "by": "enetnews.co.kr"
+     "title": "겨울철 보일러 ‘몇 도’로 맞춰야 난방 비 아낄까",
+     "link": "https://www.khan.co.kr/article/202612190700001",
+     "t": "2026-12-19T07:00:00+09:00",
+     "by": "khan.co.kr"
     },
     {
-     "title": "한전 경남본부, 에너지 절약 우수 아파트 8곳 선정",
-     "link": "https://www.idomin.com/news/articleView.html?idxno=2022437",
-     "t": "2026-12-17T10:56:00+09:00",
-     "by": "idomin.com"
+     "title": "외출할 땐 끌까, 낮출까··· 겨울철 보일러 ‘몇 도’로 맞춰야 난방 비...",
+     "link": "https://www.khan.co.kr/article/202612190700001",
+     "t": "2026-12-19T07:00:00+09:00",
+     "by": "khan.co.kr"
     },
     {
-     "title": "남구, 공공기관 겨울철 에너지 절약 추진",
-     "link": "http://www.jndn.com/article.php?aid=1797412228445105068",
-     "t": "2026-12-16T18:14:00+09:00",
-     "by": "jndn.com"
+     "title": "보일러 경쟁, 판매에서 평생관리로…AI 예방정비까지 진화",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124428",
+     "t": "2026-12-17T17:46:00+09:00",
+     "by": "4th.kr"
     },
     {
-     "title": "삼성전자, '유지비 절약'으로 북미 건설 시장 돌파..메리티지 홈즈에 독...",
-     "link": "https://kpenews.com/View.aspx?No=4360323",
-     "t": "2026-12-16T08:36:00+09:00",
-     "by": "kpenews.com"
+     "title": "'생생정보' 독한 인생, 보일러 배관 청소 전문가의 이야기",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571818",
+     "t": "2026-12-17T17:18:00+09:00",
+     "by": "joongangenews.com"
     }
    ]
   },
@@ -493,32 +479,6 @@
    ]
   },
   {
-   "name": "보일러",
-   "kind": "계절 살림",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "겨울철 보일러 ‘몇 도’로 맞춰야 난방 비 아낄까",
-     "link": "https://www.khan.co.kr/article/202612190700001",
-     "t": "2026-12-19T07:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "보일러 경쟁, 판매에서 평생관리로…AI 예방정비까지 진화",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124428",
-     "t": "2026-12-17T17:46:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "'생생정보' 독한 인생, 보일러 배관 청소 전문가의 이야기",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571818",
-     "t": "2026-12-17T17:18:00+09:00",
-     "by": "joongangenews.com"
-    }
-   ]
-  },
-  {
    "name": "생활비",
    "kind": "생활비·절약",
    "count": 3,
@@ -541,32 +501,6 @@
      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200053",
      "t": "2026-12-16T18:46:00+09:00",
      "by": "ggilbo.com"
-    }
-   ]
-  },
-  {
-   "name": "섬유유연제",
-   "kind": "청소·세탁",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "세탁 후 섬유유연제 남으면 투입구 캡부터 청소",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=425121",
-     "t": "2026-12-18T23:08:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "랩신, 코튼향 섬유유연제·탈취제 출시... 빨래 쉰내부터 침구까지",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=790276",
-     "t": "2026-12-16T15:34:00+09:00",
-     "by": "slist.kr"
-    },
-    {
-     "title": "[오늘의신상] 애경산업 랩신, 겨울 철 빨래 쉰내 잡는 섬유유연제·탈취...",
-     "link": "https://view.asiae.co.kr/article/2026121608230503183",
-     "t": "2026-12-16T08:32:00+09:00",
-     "by": "view.asiae.co.kr"
     }
    ]
   },
@@ -649,6 +583,34 @@
    ]
   },
   {
+   "name": "절약",
+   "kind": "생활비·절약",
+   "count": 3,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "린클, 미생물 음식물처리기 3종 환경표지 인증 획득···에너지 절약·...",
+     "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57609",
+     "t": "2026-12-17T14:32:00+09:00",
+     "by": "enetnews.co.kr"
+    },
+    {
+     "title": "한전 경남본부, 에너지 절약 우수 아파트 8곳 선정",
+     "link": "https://www.idomin.com/news/articleView.html?idxno=2022437",
+     "t": "2026-12-17T10:56:00+09:00",
+     "by": "idomin.com"
+    },
+    {
+     "title": "남구, 공공기관 겨울철 에너지 절약 추진",
+     "link": "http://www.jndn.com/article.php?aid=1797412228445105068",
+     "t": "2026-12-16T18:14:00+09:00",
+     "by": "jndn.com"
+    }
+   ]
+  },
+  {
    "name": "난방비",
    "kind": "생활비·절약",
    "count": 2,
@@ -685,6 +647,26 @@
      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216720",
      "t": "2026-12-17T15:40:00+09:00",
      "by": "thefirstmedia.net"
+    }
+   ]
+  },
+  {
+   "name": "섬유유연제",
+   "kind": "청소·세탁",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "세탁 후 섬유유연제 남으면 투입구 캡부터 청소",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=425121",
+     "t": "2026-12-18T23:08:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
+     "title": "랩신, 코튼향 섬유유연제·탈취제 출시... 빨래 쉰내부터 침구까지",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=790276",
+     "t": "2026-12-16T15:34:00+09:00",
+     "by": "slist.kr"
     }
    ]
   },

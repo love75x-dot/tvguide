@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-19T08:08:35.100338+09:00",
+ "updated": "2026-12-19T09:08:56.620115+09:00",
  "car": [
   {
    "name": "현대차그룹 새만금",
-   "count": 54,
+   "count": 55,
    "items": [
+    {
+     "title": "현대차그룹, 새만금 AI 데이터센터에 10조 투입… 사업 본격화",
+     "link": "https://www.segye.com/newsView/20261218509953?OutUrl=naver",
+     "t": "2026-12-19T08:43:00+09:00",
+     "by": "segye.com"
+    },
     {
      "title": "\"5.8조→10조로 덩치 키웠다\"… 현대차그룹, 내년 3월 '새만금 AI 데이터...",
      "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93312",
@@ -28,18 +34,12 @@
      "link": "http://www.e2news.com/news/articleView.html?idxno=337286",
      "t": "2026-12-18T18:42:00+09:00",
      "by": "e2news.com"
-    },
-    {
-     "title": "현대차그룹, 새만금 AI 데이터센터 사업비 10조원으로 확대",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003779",
-     "t": "2026-12-18T18:26:00+09:00",
-     "by": "it.chosun.com"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 27,
+   "count": 25,
    "items": [
     {
      "title": "\"사람처럼 척척\"… 베테랑 기사처럼 움직이는 자율주행 택시",
@@ -70,6 +70,42 @@
      "link": "https://www.hankyung.com/article/2026121895061",
      "t": "2026-12-18T17:36:00+09:00",
      "by": "hankyung.com"
+    }
+   ]
+  },
+  {
+   "name": "현대차 새만금",
+   "count": 13,
+   "items": [
+    {
+     "title": "현대차 '새만금 투자' 약속에서 실행으로",
+     "link": "http://www.breaknews.com/1261864",
+     "t": "2026-12-19T08:18:00+09:00",
+     "by": "breaknews.com"
+    },
+    {
+     "title": "현대차 새만금 투자 10개월 만에 ‘시동’…“투자 규모 확대”",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742950&ref=A",
+     "t": "2026-12-18T21:36:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "자동차 미래는 공장 아닌 데이터…현대차, 새만금에 10조 베팅",
+     "link": "https://www.dongponews.net/news/articleView.html?idxno=62398",
+     "t": "2026-12-18T20:58:00+09:00",
+     "by": "dongponews.net"
+    },
+    {
+     "title": "현대차, 새만금 AI 데이터센터에 10조 베팅…피지컬 AI 거점으로",
+     "link": "https://www.mk.co.kr/article/12237883",
+     "t": "2026-12-18T16:49:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "현대차 새만금 AI 데이터센터 투자 10조로 확대…내년 3월 착공",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353783?division=NAVER",
+     "t": "2026-12-18T16:32:00+09:00",
+     "by": "biz.sbs.co.kr"
     }
    ]
   },
@@ -106,42 +142,6 @@
      "link": "https://www.fnnews.com/news/202612190534537920",
      "t": "2026-12-19T05:36:00+09:00",
      "by": "fnnews.com"
-    }
-   ]
-  },
-  {
-   "name": "현대차 새만금",
-   "count": 12,
-   "items": [
-    {
-     "title": "현대차 새만금 투자 10개월 만에 ‘시동’…“투자 규모 확대”",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742950&ref=A",
-     "t": "2026-12-18T21:36:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "자동차 미래는 공장 아닌 데이터…현대차, 새만금에 10조 베팅",
-     "link": "https://www.dongponews.net/news/articleView.html?idxno=62398",
-     "t": "2026-12-18T20:58:00+09:00",
-     "by": "dongponews.net"
-    },
-    {
-     "title": "현대차, 새만금 AI 데이터센터에 10조 베팅…피지컬 AI 거점으로",
-     "link": "https://www.mk.co.kr/article/12237883",
-     "t": "2026-12-18T16:49:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "현대차 새만금 AI 데이터센터 투자 10조로 확대…내년 3월 착공",
-     "link": "https://biz.sbs.co.kr/article_hub/20000353783?division=NAVER",
-     "t": "2026-12-18T16:32:00+09:00",
-     "by": "biz.sbs.co.kr"
-    },
-    {
-     "title": "김이탁 국토차관 “현대차 새만금 9조원 투자 적극 지원”",
-     "link": "http://www.segyebiz.com/newsView/20261218511826?OutUrl=naver",
-     "t": "2026-12-18T16:14:00+09:00",
-     "by": "segyebiz.com"
     }
    ]
   },

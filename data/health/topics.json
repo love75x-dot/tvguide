@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T08:08:35.100338+09:00",
+ "updated": "2026-12-19T09:08:56.620115+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 38,
+   "count": 39,
    "angles": [
     "먹는 법",
     "부작용",
@@ -12,6 +12,12 @@
     "효능"
    ],
    "items": [
+    {
+     "title": "\"혈당 낮추고 고단백\"…5060세대 푹 빠진 '제로 요거트' 폭풍성장",
+     "link": "https://view.asiae.co.kr/article/2026121812060140856",
+     "t": "2026-12-19T08:21:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
     {
      "title": "혈당 관리 한다고 과일 끊어야 할까…과일 섭취의 오해",
      "link": "https://www.newsis.com/view/NISX20261218_0003915021",
@@ -35,54 +41,6 @@
      "link": "https://kormedi.com/?p=2927138",
      "t": "2026-12-18T18:02:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "당뇨병 치료부터 혈당 관리 까지, 제주서 무료 강연",
-     "link": "https://www.newsjeju.net/news/articleView.html?idxno=430030",
-     "t": "2026-12-18T16:50:00+09:00",
-     "by": "newsjeju.net"
-    }
-   ]
-  },
-  {
-   "name": "독감",
-   "kind": "질환·증상",
-   "count": 28,
-   "angles": [
-    "에 좋은",
-    "부작용",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "지금이라도 독감 백신 맞아야 하는 이유, 알고 보니…",
-     "link": "https://www.wikitree.co.kr/articles/1183371",
-     "t": "2026-12-19T06:30:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "독감 환자 '급증'‥\"예방접종·위생관리\"",
-     "link": "https://www.usmbc.co.kr/NewsArticle/879818",
-     "t": "2026-12-18T21:02:00+09:00",
-     "by": "usmbc.co.kr"
-    },
-    {
-     "title": "독감 8주 만에 감소…고령층은 증가세",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890251.html",
-     "t": "2026-12-18T18:09:00+09:00",
-     "by": "tvchosun.com"
-    },
-    {
-     "title": "약을 먹어도 답답한 독감 후 부비동염, 왜 그럴까?",
-     "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319686",
-     "t": "2026-12-18T17:30:00+09:00",
-     "by": "mediaus.co.kr"
-    },
-    {
-     "title": "2020년 1월 이후 최다 입원 기록… 독감 고위험군 백신 접종 공백 경고등",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786558",
-     "t": "2026-12-18T17:20:00+09:00",
-     "by": "gukjenews.com"
     }
    ]
   },
@@ -128,9 +86,51 @@
    ]
   },
   {
+   "name": "독감",
+   "kind": "질환·증상",
+   "count": 27,
+   "angles": [
+    "에 좋은",
+    "부작용",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "지금이라도 독감 백신 맞아야 하는 이유, 알고 보니…",
+     "link": "https://www.wikitree.co.kr/articles/1183371",
+     "t": "2026-12-19T06:30:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "독감 환자 '급증'‥\"예방접종·위생관리\"",
+     "link": "https://www.usmbc.co.kr/NewsArticle/879818",
+     "t": "2026-12-18T21:02:00+09:00",
+     "by": "usmbc.co.kr"
+    },
+    {
+     "title": "독감 8주 만에 감소…고령층은 증가세",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890251.html",
+     "t": "2026-12-18T18:09:00+09:00",
+     "by": "tvchosun.com"
+    },
+    {
+     "title": "약을 먹어도 답답한 독감 후 부비동염, 왜 그럴까?",
+     "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319686",
+     "t": "2026-12-18T17:30:00+09:00",
+     "by": "mediaus.co.kr"
+    },
+    {
+     "title": "2020년 1월 이후 최다 입원 기록… 독감 고위험군 백신 접종 공백 경고등",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786558",
+     "t": "2026-12-18T17:20:00+09:00",
+     "by": "gukjenews.com"
+    }
+   ]
+  },
+  {
    "name": "우유",
    "kind": "식품·제철",
-   "count": 22,
+   "count": 20,
    "angles": [
     "먹는 법",
     "효능"
@@ -171,7 +171,7 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 18,
+   "count": 17,
    "angles": [
     "부작용"
    ],
@@ -209,97 +209,20 @@
    ]
   },
   {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 14,
-   "angles": [
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "日 기업 ‘회의 다이어트 ’ 결과 놀라워라 [JAPAN NOW]",
-     "link": "https://www.mk.co.kr/article/12232062",
-     "t": "2026-12-18T21:01:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "다이어트에 좋은 양배추, 맛없게 먹을 필요 없습니다",
-     "link": "https://www.ajunews.com/view/20261218123917726",
-     "t": "2026-12-18T15:30:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "다이어트 중 우유 마셔도 될까?… 과체중·비만 성인 74명 연구 결과 는",
-     "link": "https://view.asiae.co.kr/article/2026121811041324466",
-     "t": "2026-12-18T11:10:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "[인터뷰H] \"다이어트도 과학이다\"…복싱으로 뇌 깨우고 근육 지키기",
-     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81312",
-     "t": "2026-12-18T08:22:00+09:00",
-     "by": "mkhealth.co.kr"
-    },
-    {
-     "title": "다이어트 후 찾아오는 요요⋯\"내 의지력이 얼마나 약한 걸까?\"",
-     "link": "http://www.inews24.com/view/2038643",
-     "t": "2026-12-17T16:05:00+09:00",
-     "by": "inews24.com"
-    }
-   ]
-  },
-  {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 14,
-   "angles": [
-    "부작용",
-    "에 좋은",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "체성분 데이터로 치매 선별·부상 예방까지, '인바디라이크' 1기 6개사 ...",
-     "link": "https://platum.kr/archives/301613",
-     "t": "2026-12-18T10:52:00+09:00",
-     "by": "platum.kr"
-    },
-    {
-     "title": "폐경기 호르몬 치료, 치매 막을 수 있을까?",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71579",
-     "t": "2026-12-17T21:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "\"칫솔질 어떻게 하고 계세요?\"… 치아에 '이것' 있는 사람, 치매 위험 높...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71431",
-     "t": "2026-12-17T20:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "치매·파킨슨병 환자 직접 사망 원인 1위는 폐렴 등 호흡기 질환",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632118",
-     "t": "2026-12-17T18:26:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "매일 먹는 음식이 치매를 부른다?…뇌 건강 위협하는 식단",
-     "link": "https://kormedi.com/?p=2925676",
-     "t": "2026-12-17T16:01:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 14,
+   "count": 15,
    "angles": [
     "효능",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "혈압 잴 때마다 수치가 다르다면...그냥 넘기면 안 되는 이유",
+     "link": "https://zdnet.co.kr/view/?no=20261218200348",
+     "t": "2026-12-19T08:20:00+09:00",
+     "by": "zdnet.co.kr"
+    },
     {
      "title": "[지금, 명의] “임신 중 치솟는 혈압·갑작스러운 출혈…산모 생명 위협...",
      "link": "https://www.sedaily.com/article/20128539?ref=naver",
@@ -323,12 +246,6 @@
      "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60478",
      "t": "2026-12-18T14:10:00+09:00",
      "by": "koreahealthlog.com"
-    },
-    {
-     "title": "고 혈압 ·당뇨병·지질혈증 ‘3대 만성질환’ 꾸준한 관리 중요",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065587702190410",
-     "t": "2026-12-18T13:38:00+09:00",
-     "by": "megaeconomy.co.kr"
     }
    ]
   },
@@ -375,6 +292,89 @@
    ]
   },
   {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 12,
+   "angles": [
+    "에 좋은",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "日 기업 ‘회의 다이어트 ’ 결과 놀라워라 [JAPAN NOW]",
+     "link": "https://www.mk.co.kr/article/12232062",
+     "t": "2026-12-18T21:01:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "다이어트에 좋은 양배추, 맛없게 먹을 필요 없습니다",
+     "link": "https://www.ajunews.com/view/20261218123917726",
+     "t": "2026-12-18T15:30:00+09:00",
+     "by": "ajunews.com"
+    },
+    {
+     "title": "다이어트 중 우유 마셔도 될까?… 과체중·비만 성인 74명 연구 결과 는",
+     "link": "https://view.asiae.co.kr/article/2026121811041324466",
+     "t": "2026-12-18T11:10:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "[인터뷰H] \"다이어트도 과학이다\"…복싱으로 뇌 깨우고 근육 지키기",
+     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81312",
+     "t": "2026-12-18T08:22:00+09:00",
+     "by": "mkhealth.co.kr"
+    },
+    {
+     "title": "다이어트 후 찾아오는 요요⋯\"내 의지력이 얼마나 약한 걸까?\"",
+     "link": "http://www.inews24.com/view/2038643",
+     "t": "2026-12-17T16:05:00+09:00",
+     "by": "inews24.com"
+    }
+   ]
+  },
+  {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 11,
+   "angles": [
+    "부작용",
+    "에 좋은",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "체성분 데이터로 치매 선별·부상 예방까지, '인바디라이크' 1기 6개사 ...",
+     "link": "https://platum.kr/archives/301613",
+     "t": "2026-12-18T10:52:00+09:00",
+     "by": "platum.kr"
+    },
+    {
+     "title": "폐경기 호르몬 치료, 치매 막을 수 있을까?",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71579",
+     "t": "2026-12-17T21:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "\"칫솔질 어떻게 하고 계세요?\"… 치아에 '이것' 있는 사람, 치매 위험 높...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71431",
+     "t": "2026-12-17T20:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "치매·파킨슨병 환자 직접 사망 원인 1위는 폐렴 등 호흡기 질환",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632118",
+     "t": "2026-12-17T18:26:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "매일 먹는 음식이 치매를 부른다?…뇌 건강 위협하는 식단",
+     "link": "https://kormedi.com/?p=2925676",
+     "t": "2026-12-17T16:01:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "단백질",
    "kind": "영양제",
    "count": 10,
@@ -411,6 +411,46 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632220",
      "t": "2026-12-17T15:52:00+09:00",
      "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "감기 뒤끝 8주째? 진짜 범인은 따로 있습니다",
+     "link": "https://www.khan.co.kr/article/202612190900035",
+     "t": "2026-12-19T09:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "‘감기 막는 어벤져스’ 네 가지 영양소 챙겨라",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801874.html",
+     "t": "2026-12-18T21:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "“12월 내리는 비, 한국인 말살 시작”…유독 안 낫는 감기의 정체는?",
+     "link": "https://weekly.khan.co.kr/article/202612172316011",
+     "t": "2026-12-17T23:16:00+09:00",
+     "by": "weekly.khan.co.kr"
+    },
+    {
+     "title": "머리가 멍하고 지끈지끈… 감기 몸살인 줄 알았더니 아니다?",
+     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34303",
+     "t": "2026-12-17T14:36:00+09:00",
+     "by": "jhealthmedia.joins.com"
+    },
+    {
+     "title": "평소 ‘포옹’을 자주 하는 사람, 감기에 안 걸린다?",
+     "link": "https://www.wkorea.com/2026/12/17/%ed%8f%89%ec%86%8c-%ed%8f%ac%ec%98%b9%ec%9d%84-%ec%9e%90%ec%a3%bc-%ed%95%98%eb%8a%94-%ec%82%ac%eb%9e%8c-%ea%b0%90%ea%b8%b0%ec%97%90-%ec%95%88-%ea%b1%b8%eb%a6%b0%eb%8b%a4/?utm_source=naver&utm_medium=partnership",
+     "t": "2026-12-17T10:02:00+09:00",
+     "by": "wkorea.com"
     }
    ]
   },
@@ -458,42 +498,43 @@
    ]
   },
   {
-   "name": "감기",
+   "name": "노로바이러스",
    "kind": "질환·증상",
    "count": 8,
    "angles": [
+    "부작용",
     "에 좋은"
    ],
    "items": [
     {
-     "title": "‘감기 막는 어벤져스’ 네 가지 영양소 챙겨라",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801874.html",
-     "t": "2026-12-18T21:01:00+09:00",
-     "by": "health.chosun.com"
+     "title": "노로바이러스 막는 손씻기, 소독제보다 비누로[톡톡 30초 건강 학]",
+     "link": "https://www.khan.co.kr/article/202612190900005",
+     "t": "2026-12-19T09:00:00+09:00",
+     "by": "khan.co.kr"
     },
     {
-     "title": "“12월 내리는 비, 한국인 말살 시작”…유독 안 낫는 감기의 정체는?",
-     "link": "https://weekly.khan.co.kr/article/202612172316011",
-     "t": "2026-12-17T23:16:00+09:00",
-     "by": "weekly.khan.co.kr"
+     "title": "겨울철 노로바이러스 기승... 구토ㆍ설사 반복된다면 수액치료를 통한 ...",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145734",
+     "t": "2026-12-18T13:08:00+09:00",
+     "by": "medisobizanews.com"
     },
     {
-     "title": "머리가 멍하고 지끈지끈… 감기 몸살인 줄 알았더니 아니다?",
-     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34303",
-     "t": "2026-12-17T14:36:00+09:00",
-     "by": "jhealthmedia.joins.com"
+     "title": "완주군, 겨울철 식중독 주범 ‘노로바이러스’ 예방 총력",
+     "link": "https://sjbnews.com/news/news.php?number=895564",
+     "t": "2026-12-16T18:39:00+09:00",
+     "by": "sjbnews.com"
     },
     {
-     "title": "평소 ‘포옹’을 자주 하는 사람, 감기에 안 걸린다?",
-     "link": "https://www.wkorea.com/2026/12/17/%ed%8f%89%ec%86%8c-%ed%8f%ac%ec%98%b9%ec%9d%84-%ec%9e%90%ec%a3%bc-%ed%95%98%eb%8a%94-%ec%82%ac%eb%9e%8c-%ea%b0%90%ea%b8%b0%ec%97%90-%ec%95%88-%ea%b1%b8%eb%a6%b0%eb%8b%a4/?utm_source=naver&utm_medium=partnership",
-     "t": "2026-12-17T10:02:00+09:00",
-     "by": "wkorea.com"
+     "title": "완주군, 겨울철 노로바이러스 감염 주의보…급식소·음식점 위생점검 강...",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=2026121612112531463dfcd109a8_7",
+     "t": "2026-12-16T16:52:00+09:00",
+     "by": "thepowernews.co.kr"
     },
     {
-     "title": "비타민 C, 감기 예방은 어렵고 앓는 기간만 ‘소폭 단축’… 증상 시작 ...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/16/2026121601358.html",
-     "t": "2026-12-16T16:31:00+09:00",
-     "by": "health.chosun.com"
+     "title": "[매일건강] 추워도 안심 못 해…노로바이러스 주의보",
+     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071737",
+     "t": "2026-12-16T16:20:00+09:00",
+     "by": "iusm.co.kr"
     }
    ]
   },
@@ -535,47 +576,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632225",
      "t": "2026-12-17T15:02:00+09:00",
      "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "노로바이러스",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "겨울철 노로바이러스 기승... 구토ㆍ설사 반복된다면 수액치료를 통한 ...",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145734",
-     "t": "2026-12-18T13:08:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "완주군, 겨울철 식중독 주범 ‘노로바이러스’ 예방 총력",
-     "link": "https://sjbnews.com/news/news.php?number=895564",
-     "t": "2026-12-16T18:39:00+09:00",
-     "by": "sjbnews.com"
-    },
-    {
-     "title": "완주군, 겨울철 노로바이러스 감염 주의보…급식소·음식점 위생점검 강...",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=2026121612112531463dfcd109a8_7",
-     "t": "2026-12-16T16:52:00+09:00",
-     "by": "thepowernews.co.kr"
-    },
-    {
-     "title": "[매일건강] 추워도 안심 못 해…노로바이러스 주의보",
-     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071737",
-     "t": "2026-12-16T16:20:00+09:00",
-     "by": "iusm.co.kr"
-    },
-    {
-     "title": "완주군, 겨울철 노로바이러스 식중독 예방 총력",
-     "link": "http://www.jeollailbo.com/news/articleView.html?idxno=820003",
-     "t": "2026-12-16T14:16:00+09:00",
-     "by": "jeollailbo.com"
     }
    ]
   },
@@ -740,47 +740,6 @@
    ]
   },
   {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "AI가 50년간 대장암 연구에 쓰인 실험쥐의 비밀 밝혀냈다?",
-     "link": "https://weekly.khan.co.kr/article/202612182230011",
-     "t": "2026-12-18T22:30:00+09:00",
-     "by": "weekly.khan.co.kr"
-    },
-    {
-     "title": "대장암 검진 필요성 알아도 못 받는다…비용·두려움·문화적 장벽 영향",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632200",
-     "t": "2026-12-17T16:46:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "대학 교육, 현재 흡연 확률 10.8%p 낮추고 대장암 검진 12.9%p 높여",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632048",
-     "t": "2026-12-16T18:04:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "넥스아이 대장암 신약 후보 국가신약개발사업 우수과제 선정",
-     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172573&ref=naverpc",
-     "t": "2026-12-16T08:56:00+09:00",
-     "by": "medicaltimes.com"
-    },
-    {
-     "title": "대장암 유전적 위험 높아도 생활습관 중요…나쁜 습관 겹치면 발병 위험...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631808",
-     "t": "2026-12-16T08:42:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "신약",
    "kind": "기타",
    "count": 5,
@@ -861,6 +820,47 @@
    ]
   },
   {
+   "name": "커피",
+   "kind": "식품·제철",
+   "count": 5,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "산미 강한 커피가 좋은 커피?… 건강 에도 더 좋을까",
+     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81300",
+     "t": "2026-12-19T09:00:00+09:00",
+     "by": "mkhealth.co.kr"
+    },
+    {
+     "title": "하루 커피 2~3잔 마시면 심방세동 발생 위험 11% 낮아",
+     "link": "https://www.segye.com/newsView/20261218501693?OutUrl=naver",
+     "t": "2026-12-18T06:44:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "커피 하루 2~3잔 마시는 사람…심방세동 발생 위험 11% 낮았다",
+     "link": "https://sports.khan.co.kr/article/202612171018003?pt=nv",
+     "t": "2026-12-17T10:19:00+09:00",
+     "by": "sports.khan.co.kr"
+    },
+    {
+     "title": "건강 챙기는 2030, 커피 대신 차…한겨울에도 아이스티 인기",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467601",
+     "t": "2026-12-17T09:58:00+09:00",
+     "by": "goodnews1.com"
+    },
+    {
+     "title": "하루 커피 2~3잔 마시면 심방세동 위험 11% 낮아",
+     "link": "http://www.whosaeng.com/176271",
+     "t": "2026-12-17T09:26:00+09:00",
+     "by": "whosaeng.com"
+    }
+   ]
+  },
+  {
    "name": "고구마",
    "kind": "식품·제철",
    "count": 4,
@@ -891,6 +891,41 @@
      "link": "https://kormedi.com/?p=2925781",
      "t": "2026-12-16T16:09:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "유방암",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "유방암 치료 후 관리, ‘근육’이 관건",
+     "link": "https://www.khan.co.kr/article/202612190900015",
+     "t": "2026-12-19T09:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "유방암 치료 후 근육 비율 줄면 재발·사망 위험 높아",
+     "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045498",
+     "t": "2026-12-16T12:36:00+09:00",
+     "by": "docdocdoc.co.kr"
+    },
+    {
+     "title": "유방암이 뼈로 전이되면…'엑스지바'로 골격계 합병증 예방",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424287",
+     "t": "2026-12-16T11:50:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "유방암 치료 후 재발 피하기 위해 체중보다 중요한 것은",
+     "link": "https://www.hankookilbo.com/news/article/A2026121608040005448?did=NA",
+     "t": "2026-12-16T11:31:00+09:00",
+     "by": "hankookilbo.com"
     }
    ]
   },
@@ -927,41 +962,6 @@
    ]
   },
   {
-   "name": "커피",
-   "kind": "식품·제철",
-   "count": 4,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "하루 커피 2~3잔 마시면 심방세동 발생 위험 11% 낮아",
-     "link": "https://www.segye.com/newsView/20261218501693?OutUrl=naver",
-     "t": "2026-12-18T06:44:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "커피 하루 2~3잔 마시는 사람…심방세동 발생 위험 11% 낮았다",
-     "link": "https://sports.khan.co.kr/article/202612171018003?pt=nv",
-     "t": "2026-12-17T10:19:00+09:00",
-     "by": "sports.khan.co.kr"
-    },
-    {
-     "title": "건강 챙기는 2030, 커피 대신 차…한겨울에도 아이스티 인기",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467601",
-     "t": "2026-12-17T09:58:00+09:00",
-     "by": "goodnews1.com"
-    },
-    {
-     "title": "하루 커피 2~3잔 마시면 심방세동 위험 11% 낮아",
-     "link": "http://www.whosaeng.com/176271",
-     "t": "2026-12-17T09:26:00+09:00",
-     "by": "whosaeng.com"
-    }
-   ]
-  },
-  {
    "name": "관절염",
    "kind": "질환·증상",
    "count": 3,
@@ -990,6 +990,34 @@
    ]
   },
   {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "AI가 50년간 대장암 연구에 쓰인 실험쥐의 비밀 밝혀냈다?",
+     "link": "https://weekly.khan.co.kr/article/202612182230011",
+     "t": "2026-12-18T22:30:00+09:00",
+     "by": "weekly.khan.co.kr"
+    },
+    {
+     "title": "대장암 검진 필요성 알아도 못 받는다…비용·두려움·문화적 장벽 영향",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632200",
+     "t": "2026-12-17T16:46:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "대학 교육, 현재 흡연 확률 10.8%p 낮추고 대장암 검진 12.9%p 높여",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632048",
+     "t": "2026-12-16T18:04:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "위암",
    "kind": "질환·증상",
    "count": 3,
@@ -1014,35 +1042,6 @@
      "link": "https://www.ikunkang.com/news/articleView.html?idxno=51885",
      "t": "2026-12-17T08:16:00+09:00",
      "by": "ikunkang.com"
-    }
-   ]
-  },
-  {
-   "name": "유방암",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "유방암 치료 후 근육 비율 줄면 재발·사망 위험 높아",
-     "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045498",
-     "t": "2026-12-16T12:36:00+09:00",
-     "by": "docdocdoc.co.kr"
-    },
-    {
-     "title": "유방암이 뼈로 전이되면…'엑스지바'로 골격계 합병증 예방",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424287",
-     "t": "2026-12-16T11:50:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "유방암 치료 후 재발 피하기 위해 체중보다 중요한 것은",
-     "link": "https://www.hankookilbo.com/news/article/A2026121608040005448?did=NA",
-     "t": "2026-12-16T11:31:00+09:00",
-     "by": "hankookilbo.com"
     }
    ]
   },

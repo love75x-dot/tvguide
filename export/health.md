@@ -1,14 +1,14 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-20 01:08 (한국 시간)
+갱신: 2026-12-20 02:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 29건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **수면** (운동·생활, 기사 27건) · 많이 다룬 방향: 효능
 - **독감** (질환·증상, 기사 18건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **우유** (식품·제철, 기사 17건) · 많이 다룬 방향: 먹는 법, 효능
 - **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 효능, 에 좋은
+- **다이어트** (운동·생활, 기사 12건) · 많이 다룬 방향: 효능, 에 좋은, 먹는 법
 - **당뇨** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **고혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용
-- **다이어트** (운동·생활, 기사 11건) · 많이 다룬 방향: 효능, 에 좋은, 먹는 법
 - **단백질** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법, 부작용
 - **감기** (질환·증상, 기사 9건)
 - **치매** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 에 좋은
@@ -18,6 +18,7 @@
 - **커피** (식품·제철, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법
 
 ## 최근 24시간 건강 소식
+- “24kg 감량” 허각, 운동 없이 다이어트 성공한 ‘칼로리 소모 방법’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801765.html
 - "당장 애 안 가져" '42세' 솔비, 건강식품 챙겨주는 모친에 '난처' (전참... (xportsnews.com) https://www.xportsnews.com/article/2230502
 - 60세 넘었다면 밥상부터 바꾸세요…챙겨 먹으면 좋은 음식 12가지 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60875
 - “44kg 쑥 빠졌다”… ‘손맛 짜릿한 운동’으로 다이어트 성공한 남성 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801490.html
@@ -47,4 +48,3 @@
 - “건강하고 안전한 근무환경 조성하겠다”… 여수시, 근로자 근골격계... (sports.donga.com) https://sports.donga.com/region/article/all/20261219/135230159/1
 - 납 수치 낮추는 주사, 지키지 못한 건강... 한국산업보건의 민낯 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295722&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
 - 감기 걸렸던 아이가 열 내리고 콧물 멎어도 기침 계속하면 '감염 후 기침... (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60494
-- 내 몸속에 사는 '타인의 세포'… 나의 건강 을 바꾼다 (bbc.com) https://www.bbc.com/korean/articles/c32l5l7j5d71o?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D

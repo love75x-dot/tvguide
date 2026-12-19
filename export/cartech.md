@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-20 01:08 (한국 시간)
+갱신: 2026-12-20 02:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **현대차그룹 새만금** (언론사 38곳)
    - 현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…2027년 3월 착... https://www.webeconomy.co.kr/news/articleView.html?idxno=2422187
@@ -48,11 +48,11 @@
    - [법안돋보기] 배달 오토바이 막는 아파트, 배달비 더 낼 수도···배민·... https://www.womaneconomy.co.kr/news/articleView.html?idxno=262530
 
 ## 지금 IT 이슈
-1. **개인정보 유출** (언론사 20곳)
+1. **개인정보 유출** (언론사 19곳)
    - 웹젠 '뮤 모나크' 운영관리 서버 해킹 의심…고객 개인정보 유출 가능성 https://www.dailysecu.com/news/articleView.html?idxno=210367
    - 호반 H1 클럽 “불법 접근으로 회원 개인정보 유출” https://www.etnews.com/20261219000064
    - H1 클럽 “불법 접근으로 회원 개인정보 유출” https://www.etnews.com/20261219000064
-2. **해킹** (언론사 37곳)
+2. **해킹** (언론사 36곳)
    - 해킹 뚫릴수록 삼전은 “오히려 땡큐?”…증권가 “반도체 더 필요해”... https://www.sedaily.com/article/20128781?ref=naver
    - ‘53만전자’ 초유의 전망 나왔다…해킹 뚫릴수록 “반도체 더 필요해”... https://www.sedaily.com/article/20128781?ref=naver
    - 웹젠 '뮤 모나크' 운영관리 서버 해킹 의심…고객 개인정보 유출 가능성 https://www.dailysecu.com/news/articleView.html?idxno=210367
@@ -74,6 +74,7 @@
    - [A 게임 가 소식] 민트로켓, '데이브 더 다이버' 공식 모드 지원 및 신작 ... https://www.asiaa.co.kr/news/articleView.html?idxno=276880
 
 ## 최근 자동차·오토바이 소식
+- 테슬라 '오토파일럿' 광고, 법원 "실제로 소비자 오도"…DMV 판단 유지 쪽... (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513167
 - [추미애 경기도정 대해부⑫] 늘어난 예산, 줄어든 가용재원…경기도 새... (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726185
 - 中, 한국산 합성고무 반덤핑 관세 5년 연장… 최대 24.5% (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458892
 - 中 전기차 질주하는 한국…미국은 2042년까지 차단, 왜? (thescoop.co.kr) https://www.thescoop.co.kr/news/articleView.html?idxno=312703
@@ -93,9 +94,10 @@
 - 현대차그룹, 임원 232명 인사…완성차 기술 경쟁력·미래 신사업 실행력... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2420010
 - 볼보, 유럽 핵심 거점 벨기에 겐트공장. 中 청두공장 지리그룹에 매각 (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=603145
 - EU, 한국산 車부품 '유럽산' 인정 또 불발…한시적 중재안도 난항 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2033122
-- 고객 따라 이름 바꾼 배민, 미래 좇다 삐끗한 메타…사명 변경의 경영학 (mk.co.kr) https://www.mk.co.kr/article/12237987
 
 ## 최근 IT 소식
+- UnhobbleX, PhysX를 CPU 32스레드로 돌려 RTX 3090 가속 앞질렀다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184707
+- 레저, 리뷰 업체 Yotpo 보안 사고로 주문내역 복제…결제 정보 ·복구 문구... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184705
 - 샤오미 레드미 패드 3 중국 판매 시작…핵심 사양 거의 같은데 시작가 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184703
 - 갈라 게임즈 이더리움 브리지서 GALA 35억 개 무단 발행…시세 22% 급락 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184704
 - 앰코테크놀로지코리아, 송도에 2,661억 원 규모 반도체 테스트동 준공 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726102
@@ -114,5 +116,3 @@
 - 테슬라 산타 모드, 현실 뷰 도로 전체를 눈으로 덮었지만 차선·주차 구... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184694
 - 갤럭시 S27도 안 나왔는데…통관기록서 'S27 FE' 후속작 흔적 포착 (kpinews.kr) https://www.kpinews.kr/newsView/1065620359533909
 - 해킹 뚫릴수록 삼전은 “오히려 땡큐?”…증권가 “반도체 더 필요해”... (sedaily.com) https://www.sedaily.com/article/20128781?ref=naver
-- ‘53만전자’ 초유의 전망 나왔다…해킹 뚫릴수록 “반도체 더 필요해”... (sedaily.com) https://www.sedaily.com/article/20128781?ref=naver
-- 챗GPT 포 마케팅, 캠페인 1~2시간이 10분으로…다만 타불라 후기일 뿐 검... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184692

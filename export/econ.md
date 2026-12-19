@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-20 01:08 (한국 시간)
+갱신: 2026-12-20 02:08 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 29곳)
    - [김병철 시선⑭] 용인 경강선 연장·JTX 병행 추진…국가산단 철도 접근... http://www.newstown.co.kr/news/articleView.html?idxno=726184
@@ -29,14 +29,14 @@
    - 한은 지방 이전 논란에…이 대통령 "협조하시기 바랍니다" https://www.thescoop.co.kr/news/articleView.html?idxno=312707
    - 李대통령, '한국은행 지방이전' 공식화… 한은 "못 간다" 강력 반발 https://m.skyedaily.com/news_view.html?ID=316473
    - 한은 지방 이전 갈등 확산...“국가 정책 협조해야” vs “공개토론 촉구... https://www.m-economynews.com/news/article.html?no=74614
-8. **핵잠 원자력** (언론사 9곳)
+8. **경강선 연장** (언론사 10곳)
+   - 경강선 연장 길 찾는 용인시…JTX는 안성 등 7개 시·군과 공조 https://www.newsfreezone.co.kr/news/articleView.html?idxno=725252
+   - [김병철 시선⑭] 용인 경강선 연장·JTX 병행 추진…국가산단 철도 접근... http://www.newstown.co.kr/news/articleView.html?idxno=726184
+   - 용인특례시 이상일 시장, "경강선 연장 추가검토…JTX 없던 5년 전과 다... https://www.metroseoul.co.kr/article/20261218500474
+9. **핵잠 원자력** (언론사 9곳)
    - 李 “핵잠·원자력 협의 가속하자”…트럼프는 ‘무역적자' 압박 https://www.hankyung.com/article/2026121902487
    - 李, 트럼프에 "핵잠·원자력 협의 가속하자"…조선 협력 재확인 https://www.hankyung.com/article/2026121902487
    - 청와대 "이 대통령, 트럼프에 핵잠·원자력 등 협력 관심 당부" http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5237224
-9. **경강선 연장** (언론사 9곳)
-   - [김병철 시선⑭] 용인 경강선 연장·JTX 병행 추진…국가산단 철도 접근... http://www.newstown.co.kr/news/articleView.html?idxno=726184
-   - 용인특례시 이상일 시장, "경강선 연장 추가검토…JTX 없던 5년 전과 다... https://www.metroseoul.co.kr/article/20261218500474
-   - 이상일 “경강선 연장 신규사업 반영해야”…JTX 사업 지연 가능성 대비 https://www.betanews.net/article/view/beta202612190026
 10. **반도체** (언론사 14곳)
    - 코스피 한 주 1.70% 반등 5,150…뉴욕 나스닥 5.5%·필라델피아 반도체 1... https://www.cbci.co.kr/news/articleView.html?idxno=637841
    - [김병철 시선·지방재정의 경고③] 경기도, 반도체 법인세는 어디로…4... http://www.newstown.co.kr/news/articleView.html?idxno=726183
@@ -48,6 +48,9 @@
 - 버팀목 전세자금대출 기본 금리 연 1.9~3.5%…일반·청년·신혼부부 한도... (마감 2027-03-05) https://www.cbci.co.kr/news/articleView.html?idxno=637481
 
 ## 최근 24시간 소식
+- 출산휴가 및 육아휴직에 따른 대체인력 지원금 제도와 유의사항 [기업 인... (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761011
+- 국민연금 공단, '안전위기관리 어워즈' 종합 대상 (jeonmin.co.kr) http://www.jeonmin.co.kr/news/articleView.html?idxno=452575
+- 경강선 연장 길 찾는 용인시…JTX는 안성 등 7개 시·군과 공조 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=725252
 - [패트롤] 고양시-김포시-남양주시-양주시-파주시 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261219025365646
 - 뉴섬표 텐트촌 정비 정책, 넉 달 만에 중단 (koreadaily.com) https://www.koreadaily.com/article/20261219080036574
 - 수도권 신규 공공택지 99% 경기도에… 대규모 택지 결정권은 국토부 (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94520
@@ -75,6 +78,3 @@
 - 삼성전자·SK하이닉스 주간 거래대금 34조원 돌파 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797693029695831276
 - 카카오페이 공매도 거래대금 60배로…종근당 비중 30.8% (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797692761695833276
 - 손수호 변호사 “아내 월급 본인이 쓰고 내 카드 따로 줘” 최고의 남편... (newsen.com) https://www.newsen.com/news_view.php?uid=202612200009341710
-- 'KBS 퇴사' 김선근 아나, 투자 실패로 빚더미…이혼까지 제안 "나 혼자 ... (xportsnews.com) https://www.xportsnews.com/article/2230498
-- 엠비디 주간 71.92% 상승…바이오·정보보안주 강세 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797692776695832276
-- 용인~광주 민자 도로 정부 심의 통과… 6947억 원 투입, 2034년 완공 목표 (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94518

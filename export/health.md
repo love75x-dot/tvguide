@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-20 05:08 (한국 시간)
+갱신: 2026-12-20 06:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 29건) · 많이 다룬 방향: 먹는 법, 에 좋은
+- **혈당** (질환·증상, 기사 30건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **수면** (운동·생활, 기사 27건) · 많이 다룬 방향: 효능
 - **독감** (질환·증상, 기사 18건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **우유** (식품·제철, 기사 17건) · 많이 다룬 방향: 먹는 법, 효능
@@ -18,6 +18,9 @@
 - **커피** (식품·제철, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법
 
 ## 최근 24시간 건강 소식
+- 사람 소변으로 키운 상추·토마토, 먹어도 괜찮을까?... 뜻밖의 연구 결... (etnews.com) https://www.etnews.com/20261218000309
+- [멍냥멍냥 건강 백과] 우리 집 고양이는 ‘외계인’… 스트레스 받으면... (donga.com) https://www.donga.com/news/It/article/all/20261219/135229102/1
+- 당화혈색소 낮아도 안심 금물?…내분비내과 교수가 짚은 혈당 관리 의 맹... (newsis.com) https://www.newsis.com/view/NISX20261218_0003914360
 - 속 편하자고 먹었는데…라면보다 혈당지수 높은 ‘의외의 음식 ’ (segye.com) https://www.segye.com/newsView/20261220500627?OutUrl=naver
 - “면역력 확 끌어 올린다” 상추·깻잎 말고, 쌈 싸 먹어야 할 채소 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801663.html
 - 체중계 올라갔다가 ‘깜짝’…‘이러니’ 겨울에 살 찌지 (nongmin.com) https://www.nongmin.com/article/20261216500744
@@ -45,6 +48,3 @@
 - 공복에 순두부, 두부 꾸준히 먹었더니...혈당, 체중에 어떤 변화가? (kormedi.com) https://kormedi.com/?p=2927870
 - 바다서 혼자 작업 중이던 80대 해녀 구조.. 해경 "겨울 바다 위험 주의" (jibs.co.kr) https://www.jibs.co.kr/news/articles/articlesDetail/68886?feed=na
 - 한고은 6개월째 먹는 '-3㎏' 식단…오이·파프리카의 다이어트 효과 는 (newsis.com) https://www.newsis.com/view/NISX20261219_0003916005
-- “요즘 누가 나이키 신나요” 이런 사람 많더니… 운동 화 제왕의 몰락, ... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10974100?ref=naver
-- 고단백만 찾다 근육 놓칠라…중장년 필수 ‘단백질 선택 기준’ 2가지 (kormedi.com) https://kormedi.com/?p=2927866
-- ‘와이어 브라’ 차면 유방암 걸릴까… 전문의가 진실에 입 열었다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801904.html

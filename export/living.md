@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-20 05:08 (한국 시간)
+갱신: 2026-12-20 06:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 187건) · 많이 다룬 방향: 추천, 주의
+- **김장** (계절 살림, 기사 186건) · 많이 다룬 방향: 추천, 주의
 - **난방** (계절 살림, 기사 71건) · 많이 다룬 방향: 절약, 주의, 추천
 - **전기요금** (생활비·절약, 기사 15건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 9건)
@@ -35,6 +35,8 @@
 - 할인행사: 블프, 넾다세일, 십일절
 
 ## 최근 리빙 소식
+- 익산소방서, 화목보일러 화재 주의…"가연물 2m 이상 거리 둬야" (newsis.com) https://www.newsis.com/view/NISX20261217_0003913476
+- 롯데마트, 임직원 기부금으로 취약계층 250가구 겨울나기 지원 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121816153185655
 - 강문경, 팬들의 응원으로 독거노인 겨울 지킨다...스타투 난방 비 지원 ... (nc.press) https://www.nc.press/news/articleView.html?idxno=633676
 - 테라울프, 켄터키 가구 전기 료 1억 달러 깎아주겠다지만…고지서 감소폭... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184708
 - [위키꿀팁] 두부 개봉 후 냉장 보관 며칠, 물은 매일 갈고 '밀폐용기'에... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184702
@@ -53,5 +55,3 @@
 - 과천주암지구 땅속에 묻힌 생활쓰레기·연탄재…건설폐기물로 처리해도... (cfnews.kr) https://www.cfnews.kr/news/article.html?no=114491
 - “너무 아까워” 곰팡이 핀 딸기만 빼고 먹었는데…구토·복통까지 부를... (sedaily.com) https://www.sedaily.com/article/20128766?ref=naver
 - SK그룹, 취약계층에 김장 김치 2만4천 포기 전달 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=891331
-- "딸기 곰팡이 ? 잘라내면 괜찮아"...아깝다고 먹었다간 '큰일' (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612190044&t=NN
-- 보일러 온도 올리기 전에 ‘이 버튼’ 누르세요… 난방비 금액이 달라집... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183839

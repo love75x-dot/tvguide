@@ -1,7 +1,545 @@
 {
  "date": "2026-12-20",
- "updated": "2026-12-20T05:08:51.442738+09:00",
+ "updated": "2026-12-20T06:10:54.744430+09:00",
  "articles": [
+  {
+   "title": "[주간증시전망] 코스피 5천선 지킬까… AI 불안 속 반등 모색",
+   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003725",
+   "t": "2026-12-20T06:10:00+09:00",
+   "by": "it.chosun.com",
+   "tags": [
+    "금리·물가",
+    "주식·환율"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "[AI 프리즘] 과잉 투자·수익성 악화 덫에 걸린 중국 AI…경제 논리 삼킨...",
+   "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196556",
+   "t": "2026-12-20T06:08:00+09:00",
+   "by": "wikileaks-kr.org",
+   "tags": [
+    "부동산"
+   ],
+   "end": null
+  },
+  {
+   "title": "FA ‘1000억 시대’ 반갑지 않다, '구자욱.원태인.홍창기' 3명에만 603억...",
+   "link": "https://mhnse.com/news/articleView.html?idxno=1742847",
+   "t": "2026-12-20T06:07:00+09:00",
+   "by": "mhnse.com",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "제이앤티씨 5%대 상승…유리기판주 혼조세",
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637835",
+   "t": "2026-12-20T06:06:00+09:00",
+   "by": "cbci.co.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "\"늑구와 인간의 거리는?\" 야생동물 재활관리사에게 물었습니다[댕댕냥냥...",
+   "link": "https://www.nocutnews.co.kr/news/6616829?utm_source=naver&utm_medium=article&utm_campaign=20261220060522",
+   "t": "2026-12-20T06:06:00+09:00",
+   "by": "nocutnews.co.kr",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "기타법인 올해 순매수 90조 웃돌듯…삼전 자사주 추가 매입 주목",
+   "link": "https://www.yna.co.kr/view/AKR20261219022300008?input=1195m",
+   "t": "2026-12-20T06:05:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "달라진 연말 배당주 투자 풍경…기준일 분산에 절세 셈법까지",
+   "link": "https://www.kukinews.com/article/view/kuk202612180120?mtm_campaign=naver",
+   "t": "2026-12-20T06:04:00+09:00",
+   "by": "kukinews.com",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "24개월 최고 연 4.25%…OK저축은행 'OK e-안심앱플러스정기예금6'[이주의...",
+   "link": "https://www.fntimes.com/html/view.php?ud=2026121921132048237c96e79780_18",
+   "t": "2026-12-20T06:02:00+09:00",
+   "by": "fntimes.com",
+   "tags": [
+    "금리·물가"
+   ],
+   "end": null
+  },
+  {
+   "title": "24개월 최고 연 5.80%…엠에스저축은행 '아이사랑 정기적금'[이주의 저축...",
+   "link": "https://www.fntimes.com/html/view.php?ud=202612192127178517c96e79780_18",
+   "t": "2026-12-20T06:02:00+09:00",
+   "by": "fntimes.com",
+   "tags": [
+    "금리·물가"
+   ],
+   "end": null
+  },
+  {
+   "title": "12개월 최고 연 6.00%…BNK저축은행 'BNK동행적금'[이주의 저축은행 적금...",
+   "link": "https://www.fntimes.com/html/view.php?ud=2026121921160878917c96e79780_18",
+   "t": "2026-12-20T06:02:00+09:00",
+   "by": "fntimes.com",
+   "tags": [
+    "금리·물가"
+   ],
+   "end": null
+  },
+  {
+   "title": "12개월 최고 연 4.25%…OK저축은행 'OK e-안심앱플러스정기예금6 (변동금...",
+   "link": "https://www.fntimes.com/html/view.php?ud=2026121920583694477c96e79780_18",
+   "t": "2026-12-20T06:02:00+09:00",
+   "by": "fntimes.com",
+   "tags": [
+    "금리·물가"
+   ],
+   "end": null
+  },
+  {
+   "title": "리튬 가격 하락은 포스코퓨처엠 엘앤에프 에코프로비엠에 악재, 배터리...",
+   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454614",
+   "t": "2026-12-20T06:02:00+09:00",
+   "by": "businesspost.co.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "10만 원 기부에 답례품 3만 원 경품 2만 원, 고향사랑기부제 모금 열기 ...",
+   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454844",
+   "t": "2026-12-20T06:02:00+09:00",
+   "by": "businesspost.co.kr",
+   "tags": [
+    "세금·연금"
+   ],
+   "end": null
+  },
+  {
+   "title": "대기업 2곳 망한 충무로 '사옥의 저주', 빌딩 가격은 4200억대 뛴 이유",
+   "link": "https://realty.chosun.com/site/data/html_dir/2026/12/18/2026121801694.html",
+   "t": "2026-12-20T06:02:00+09:00",
+   "by": "realty.chosun.com",
+   "tags": [
+    "세금·연금"
+   ],
+   "end": null
+  },
+  {
+   "title": "서울 지하철역 이름 '큰손' 금융사, 브랜드 마케팅 강화에 서울교통공사...",
+   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454725",
+   "t": "2026-12-20T06:02:00+09:00",
+   "by": "businesspost.co.kr",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "홀로 빛나는 별은 없다…잔나비에 진심인 ‘대장’ [.txt]",
+   "link": "https://www.hani.co.kr/arti/society/labor/1292755.html",
+   "t": "2026-12-20T06:02:00+09:00",
+   "by": "hani.co.kr",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "‘케이캡’으로 웃은 HK이노엔…송근석號, 해외 확장·내수 방어 시험대",
+   "link": "https://biz.chosun.com/science-chosun/bio/2026/12/20/KOR3Y67P65CKNHKU7BTVGVTLXA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "t": "2026-12-20T06:02:00+09:00",
+   "by": "biz.chosun.com",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "12개월 최고 연 7.00%…경남은행 '오면우대! 하면우대! 정기적금' [이주...",
+   "link": "https://www.fntimes.com/html/view.php?ud=2026121809575557955e6e69892f_18",
+   "t": "2026-12-20T06:02:00+09:00",
+   "by": "fntimes.com",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "[약가 45%의 경제학㊤] ‘복제약 캐시카우’ 공식 깨졌다…제약 35곳 재...",
+   "link": "https://www.theguru.co.kr/news/article.html?no=111158",
+   "t": "2026-12-20T06:02:00+09:00",
+   "by": "theguru.co.kr",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "24개월 최고 연 7.00%…케이뱅크 '마이키즈 적금' [이주의 은행 적금금리...",
+   "link": "https://www.fntimes.com/html/view.php?ud=202612180958491645e6e69892f_18",
+   "t": "2026-12-20T06:02:00+09:00",
+   "by": "fntimes.com",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "LGCNS '클로드' 손잡고 AX 확장 나섰지만, 현신균 보안 악재 수습이 관건",
+   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454853",
+   "t": "2026-12-20T06:02:00+09:00",
+   "by": "businesspost.co.kr",
+   "tags": [
+    "경제 이슈"
+   ],
+   "end": null
+  },
+  {
+   "title": "토허구역 6개월 더…전셋집 귀해지고 월세 부담 커질까",
+   "link": "https://www.yna.co.kr/view/AKR20261219059500003?input=1195m",
+   "t": "2026-12-20T06:01:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "부동산"
+   ],
+   "end": null
+  },
+  {
+   "title": "[주간증시전망] 산타랠리 향한 마지막 시험대… 韓 수출·美 물가(PCE)에...",
+   "link": "https://biz.chosun.com/stock/stock_general/2026/12/20/QNEMT35BFZECZGBKWBMDUYMC5I/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "t": "2026-12-20T06:01:00+09:00",
+   "by": "biz.chosun.com",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "\"당일 퇴사 통보 열받네\"...분노한 사장님 \"3200만원 내놔\"[사장님 고충...",
+   "link": "https://www.hankyung.com/article/202612136616i",
+   "t": "2026-12-20T06:01:00+09:00",
+   "by": "hankyung.com",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "조희대 탄핵·한준호 논란에 민생법안 ‘올스톱’ 위기",
+   "link": "https://www.ekn.kr/web/view.php?key=20261219024165538",
+   "t": "2026-12-20T06:00:00+09:00",
+   "by": "ekn.kr",
+   "tags": [
+    "부동산"
+   ],
+   "end": null
+  },
+  {
+   "title": "서울 아파트 값 상승세 '마침표'?…KB도 97주 만에 하락 전환",
+   "link": "https://www.mt.co.kr/estate/2026/12/20/2026121816304149749",
+   "t": "2026-12-20T06:00:00+09:00",
+   "by": "mt.co.kr",
+   "tags": [
+    "부동산"
+   ],
+   "end": null
+  },
+  {
+   "title": "코스피 반등 발목잡는 추가 긴축 우려…PCE 물가에 촉각",
+   "link": "https://www.news1.kr/finance/market-exr/6392098",
+   "t": "2026-12-20T06:00:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "경제 이슈",
+    "금리·물가",
+    "주식·환율"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "[국가채무 1500조] ⑤ 한국도 국채관리청 필요할까…전문가들에게 물었...",
+   "link": "https://www.newspim.com/news/view/20261218001113",
+   "t": "2026-12-20T06:00:00+09:00",
+   "by": "newspim.com",
+   "tags": [
+    "금리·물가"
+   ],
+   "end": null
+  },
+  {
+   "title": "포스코이앤씨, 건축사업 호조에 실적 반등…플랜트 적자 탈출은 과제",
+   "link": "https://www.newspim.com/news/view/20261218001001",
+   "t": "2026-12-20T06:00:00+09:00",
+   "by": "newspim.com",
+   "tags": [
+    "교통·개발",
+    "금리·물가",
+    "부동산 호재"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "[제약공시 책갈피] 12월 3주차 - HK이노엔·셀트리온 外",
+   "link": "https://www.medipana.com/news/articleView.html?idxno=424602",
+   "t": "2026-12-20T06:00:00+09:00",
+   "by": "medipana.com",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "[마켓인사이트] 美증시 사흘째 상승… 코스피 , 산타랠리 가능할까",
+   "link": "https://www.yna.co.kr/view/AKR20261219000700008?input=1195m",
+   "t": "2026-12-20T06:00:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "10년간 4분기마다 줄던 코스피 영업익…올해는 반도체가 뒤집는다",
+   "link": "https://www.news1.kr/finance/general-stock/6392027",
+   "t": "2026-12-20T06:00:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "급등락에도 80% 벌었다…ETF 고수 3인의 수익률 가른 ‘한 수’",
+   "link": "https://www.joongang.co.kr/article/25489077",
+   "t": "2026-12-20T06:00:00+09:00",
+   "by": "joongang.co.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "[알쓸다정] 원화는 뛰는데 엔화만 추락, 19년 만의 엔저는 왜?",
+   "link": "https://www.gokorea.kr/news/articleView.html?idxno=889848",
+   "t": "2026-12-20T06:00:00+09:00",
+   "by": "gokorea.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "[주간 금시세] 12월 셋째 주 순금 한 돈 69만6000원…주중 70만6000원 찍고...",
+   "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98212",
+   "t": "2026-12-20T06:00:00+09:00",
+   "by": "thefairnews.co.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "광역철도 로 생활·경제권 넓힌 파리, 지역 간 연결 관건",
+   "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2242457",
+   "t": "2026-12-20T06:00:00+09:00",
+   "by": "cctoday.co.kr",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "베트남~우즈베키스탄 7544㎞ 직통 화물열차 첫 도착…중동 대체 육로 넓...",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=853396",
+   "t": "2026-12-20T06:00:00+09:00",
+   "by": "jemin.com",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "월급 자투리 모아 이웃에 온기…롯데마트, 16년째 '끝전기부'",
+   "link": "https://www.newsis.com/view/NISX20261218_0003915631",
+   "t": "2026-12-20T06:00:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "롯데마트, 임직원 기부금으로 취약계층 250가구 겨울나기 지원",
+   "link": "https://view.asiae.co.kr/article/2026121816153185655",
+   "t": "2026-12-20T06:00:00+09:00",
+   "by": "view.asiae.co.kr",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "롯데마트, 임직원 기부금으로 취약계층 겨울나기 지원",
+   "link": "https://www.news1.kr/industry/distribution/6391859",
+   "t": "2026-12-20T06:00:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "롯데마트, 임직원 기부금으로 취약층 250가구 지원",
+   "link": "https://www.yna.co.kr/view/AKR20261218148200030?input=1195m",
+   "t": "2026-12-20T06:00:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "주 17시간 이하 취업자 271.7만명…54시간 이상 취업자 첫 추월",
+   "link": "https://www.newsis.com/view/NISX20261219_0003915992",
+   "t": "2026-12-20T06:00:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "연말 산타 된 롯데마트, ‘끝전기부금 나눔 행사’ 진행",
+   "link": "https://www.etoday.co.kr/news/view/2662863",
+   "t": "2026-12-20T06:00:00+09:00",
+   "by": "etoday.co.kr",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "대학가 '탄핵 반발'·美 '무역적자 청구서'...이 대통령 내우외환",
+   "link": "https://www.jasm.co.kr/news/view/328685/?sc=Naver",
+   "t": "2026-12-20T06:00:00+09:00",
+   "by": "jasm.co.kr",
+   "tags": [
+    "경제 이슈"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "하일로(Hylo) 가격 결함에 예치금 990만달러 증발…감사기관이 5개월 전...",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=853393",
+   "t": "2026-12-20T05:48:00+09:00",
+   "by": "jemin.com",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "[투자전략] 코스피 산타랠리 관문…한국 수출·미국 물가 주목",
+   "link": "https://www.jasm.co.kr/news/view/328620/?sc=Naver",
+   "t": "2026-12-20T05:46:00+09:00",
+   "by": "jasm.co.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "62세 은퇴하면 10명 중 6명 노후자금 부족…연금 강화 필요",
+   "link": "https://www.yna.co.kr/view/AKR20261219054500002?input=1195m",
+   "t": "2026-12-20T05:43:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "실업 급여 수급자 3명 중 1명이 60세 이상…17년 새 7배 육박",
+   "link": "https://www.yna.co.kr/view/AKR20261219052600002?input=1195m",
+   "t": "2026-12-20T05:43:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "日, 31년 만에 최고 금리 …엔화 반등 신호탄 될까",
+   "link": "https://www.dt.co.kr/article/12101434?ref=naver",
+   "t": "2026-12-20T05:41:00+09:00",
+   "by": "dt.co.kr",
+   "tags": [
+    "금리·물가",
+    "주식·환율"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "곡성 섬진강 레일바이크, 가정역서 3.6km 순환",
+   "link": "https://www.vegannews.co.kr/news/article.html?no=426014",
+   "t": "2026-12-20T05:40:00+09:00",
+   "by": "vegannews.co.kr",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null
+  },
+  {
+   "title": "[핫 이슈 ] 日 기업 외화채 1604억달러 사상 최대…자국 회사채의 1.5배",
+   "link": "https://www.the-today.com/news/articleView.html?idxno=95429",
+   "t": "2026-12-20T05:34:00+09:00",
+   "by": "the-today.com",
+   "tags": [
+    "경제 이슈"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "AI로 전문직 시험까지 수석 합격… 흔들리는 국가자격의 신뢰 [이귀전의...",
+   "link": "https://www.segye.com/newsView/20261218514268?OutUrl=naver",
+   "t": "2026-12-20T05:26:00+09:00",
+   "by": "segye.com",
+   "tags": [
+    "경제 이슈"
+   ],
+   "end": null,
+   "gov": false
+  },
   {
    "title": "서울 집 판 10명 중 4명 ‘60세 이상’…30대가 몰린 곳은?",
    "link": "https://www.segye.com/newsView/20261220500632?OutUrl=naver",
@@ -46,7 +584,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "7호선 청라연장선 조기 개통에 총력...\"2029년 7월 목표\"",
@@ -56,7 +595,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "30% 랠리 이어간 미국 바이오, 이제는 임상 숫자로 답할 시간",
@@ -76,7 +616,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "\"복지 줄고 힘든 업무는 우리 몫\"…대한항공 직원 조목조목 '불이익 10'...",

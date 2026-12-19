@@ -1,5 +1,5 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-20 02:08 (한국 시간)
+갱신: 2026-12-20 03:08 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 79건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **이강인** (축구, 기사 71건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
@@ -23,9 +23,9 @@
    - 프로 배구 여자 부 2라운드 MVP, GS칼텍스 실바…남자부, 러셀 http://www.yonhapnewstv.co.kr/news/MYH20261219183521XpV
    - [공식 발표] '압도적 공격력' 지젤 실바, V리그 2라운드 MVP, 남자부는 카... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553798800
 2. **축구** (언론사 27곳)
+   - 손흥민보다 먼저 해냈다, '독일 축구 전설' 뮐러 MLS 정상 등극! 밴쿠버... https://mhnse.com/news/articleView.html?idxno=1742725
    - 韓 축구 아쉬운 소식! '국가대표 공격수' 오현규, '16호 프리미어리거'... https://mhnse.com/news/articleView.html?idxno=1742720
    - 韓 축구 이끌어 갈 '차세대 공격수' 오현규, 토트넘 이적→PL 무대 입성... https://www.goal.com/kr/뉴스/a/blt433776f92a1a9fc9
-   - 韓 축구 초대박! 김민재 , '16호 프리미어리거' 등극 가능성 아직 남아 있... https://mhnse.com/news/articleView.html?idxno=1742697
 3. **현대캐피탈** (언론사 18곳)
    - '하루 만의 선두 탈환' 현대캐피탈, KB손해보험에 3-1 역전승...4명 두 자... https://www.maniareport.com/view.php?ud=202612191844046914dad9f33a29_19
    - 물고 물린 선두 싸움…현대캐피탈·도로공사 나란히 웃었다 https://news.jtbc.co.kr/article/NB12333856?influxDiv=NAVER
@@ -38,12 +38,18 @@
    - 위기의 맨유, 148년 역사상 첫 여성 코치 합류…포체티노 오른팔 https://www.news1.kr/sports/overseas-soccer/6392525
    - EPL 맨유 구단 사상 첫 1군 여성 코치 선임…스포츠과학 박사 출신 실비... https://swtvnews.com/news/newsview.php?ncode=1065608669124603
    - '강등 위기' EPL 맨유, 구단 역사상 최초로 여성 코치 합류 https://www.newsis.com/view/NISX20261219_0003916022
-6. **맨유** (언론사 19곳)
-   - ‘맨유 황금기 트리오’ 박지성-에브라-테베즈가 뭉친 사연은? 아르헨티... https://www.goal.com/kr/뉴스/a/blt3f696a2793eb1037
-   - [if.column] '맨유 최악의 감독'에서 '스쿠데토 도전자'로...아모림은 어... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102533
-   - '박지성 있을 땐 우승하고 왔는데' 18년 만에 한국 방문 추진 맨유, 이번... http://www.osen.co.kr/article/G1112925375
+6. **손흥민** (언론사 19곳)
+   - 손흥민보다 먼저 해냈다, '독일 축구 전설' 뮐러 MLS 정상 등극! 밴쿠버... https://mhnse.com/news/articleView.html?idxno=1742725
+   - [오피셜]깜짝 '공식발표', "손흥민 약속했는데 아직도 안 데려가 줘" 고... https://www.sportschosun.com/football/2026-12-20/202612200100113440008726
+   - ' 손흥민 →메시 다 넘었다' 독일 레전드 토마스 뮐러 버틴 밴쿠버 화이트... https://www.sportschosun.com/football/2026-12-19/202612190100113320008718
 
 ## 최근 24시간 스포츠 소식
+- 손흥민보다 먼저 해냈다, '독일 축구 전설' 뮐러 MLS 정상 등극! 밴쿠버... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1742725
+- '롯데 온지 1년 만에 방출' 국가대표 투수 끝내 은퇴, 지도자로 새 출발... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1025908
+- '홀란드 멀티골' 맨시티, 헐 시티 2-1 제압…아스널 승점 3점 차 추격 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853371
+- "잘못된 만남! 이정후 위해서라도 트레이드해라" 홈구장과 궁합 이렇게... (osen.co.kr) http://www.osen.co.kr/article/G1112925397
+- [핌 포커스] 높아진 몸값, 떨어진 경쟁력...여자배구가 마주한 불편한 ... (newspim.com) https://www.newspim.com/news/view/20261220000001
+- 올림픽 10위였던 그 트랙에서…정승기, 0.01초 차로 스켈레톤 월드컵 ‘... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612200224003?pt=nv
 - "아사다 마오의 적통 후계자!"…극찬 쏟아졌는데, 부상 불운에 '여자 싱... (xportsnews.com) https://www.xportsnews.com/article/2230416
 - ‘맨유 황금기 트리오’ 박지성-에브라-테베즈가 뭉친 사연은? 아르헨티... (goal.com) https://www.goal.com/kr/뉴스/a/blt3f696a2793eb1037
 - ' 김민재 가 분데스리가 득점왕 희망 꺾었다'…독일 국대 공격수, 맞대결... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121915383584992
@@ -68,9 +74,3 @@
 - 3살 연상 아내까지 있는데 "키미히 사랑해"…남성이 분신 자살 소동, 연... (xportsnews.com) https://www.xportsnews.com/article/2230492
 - 키움 외부 FA 시장 철수? "Fit 안 맞으면 진행 안 돼"…김호령 관심 속 ... (xportsnews.com) https://www.xportsnews.com/article/2230457
 - ' KBL 역사상 단 두 명뿐!' 워니, 26점 15리바운드 10도움 괴력→통산 10번... (osen.co.kr) http://www.osen.co.kr/article/G1112925336
-- "내년 끝나고 은퇴할 수 있다" 김하성 영입에 충격받았나, 폭탄 발언! F... (osen.co.kr) http://www.osen.co.kr/article/G1112925396
-- '김연아 라이벌' 아사다 마오, "라스트 댄스 후 10년"…36세에 전해진 깜... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553798929
-- 포스트 김연경 시대, 어떻게 이런 일이…한 세트 고작 9득점 실화? 승승... (osen.co.kr) http://www.osen.co.kr/article/G1112925364
-- 쇼트트랙 김길리, 회장배 3000m 제패… 최민정과 은메달 합작도 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261219506776
-- ‘GTA 6 열풍’...스포츠스타들이 게임에 빠지는 이유 [유병철의 스포츠... (tf.co.kr) https://news.tf.co.kr/read/sports/2403221.htm
-- " 이강인 에게 거는 기대가 크다"...스페인 언론도 주목한 ATM의 2026 피날레 (tf.co.kr) https://news.tf.co.kr/read/soccer/2403215.htm

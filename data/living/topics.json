@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T16:08:39.569975+09:00",
+ "updated": "2026-12-19T16:44:37.477893+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 203,
+   "count": 202,
    "angles": [
     "추천",
     "주의"
@@ -45,7 +45,7 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 83,
+   "count": 82,
    "angles": [
     "절약",
     "주의",
@@ -87,7 +87,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 19,
+   "count": 18,
    "angles": [
     "절약"
    ],
@@ -239,9 +239,50 @@
    ]
   },
   {
+   "name": "할인",
+   "kind": "생활비·절약",
+   "count": 6,
+   "angles": [
+    "절약",
+    "추천"
+   ],
+   "items": [
+    {
+     "title": "롯데하이마트, 난방 가전 할인 공세…집안 온기 잡는다",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318037",
+     "t": "2026-12-18T11:20:00+09:00",
+     "by": "straightnews.co.kr"
+    },
+    {
+     "title": "롯데하이마트, 겨울철 집 안 온기 지킬 난방 아이템 할인",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=162835",
+     "t": "2026-12-18T09:26:00+09:00",
+     "by": "smartbizn.com"
+    },
+    {
+     "title": "롯데하이마트, 히터부터 중문까지 할인…'겨울 난방 템' 총출동",
+     "link": "https://www.news1.kr/industry/distribution/6391037",
+     "t": "2026-12-18T08:26:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "[비즈톡톡] 대용량·균일가·재고 할인… 불황에 몸집 키우는 ‘가성비...",
+     "link": "https://biz.chosun.com/distribution/channel/2026/12/18/NH6RYNWSQVHWRLIXMYMW3EJFVU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-18T06:01:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "롯데하이마트, 난방 가전부터 중문·욕실 환풍기까지 겨울맞이 할인",
+     "link": "https://view.asiae.co.kr/article/2026121722072991901",
+     "t": "2026-12-18T06:00:00+09:00",
+     "by": "view.asiae.co.kr"
+    }
+   ]
+  },
+  {
    "name": "곰팡이",
    "kind": "청소·세탁",
-   "count": 6,
+   "count": 5,
    "angles": [
     "주의"
    ],
@@ -281,7 +322,7 @@
   {
    "name": "생활용품",
    "kind": "주방·생활용품",
-   "count": 6,
+   "count": 5,
    "angles": [],
    "items": [
     {
@@ -313,47 +354,6 @@
      "link": "http://www.e-platform.net/news/articleView.html?idxno=107972",
      "t": "2026-12-16T17:50:00+09:00",
      "by": "e-platform.net"
-    }
-   ]
-  },
-  {
-   "name": "할인",
-   "kind": "생활비·절약",
-   "count": 6,
-   "angles": [
-    "절약",
-    "추천"
-   ],
-   "items": [
-    {
-     "title": "롯데하이마트, 난방 가전 할인 공세…집안 온기 잡는다",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318037",
-     "t": "2026-12-18T11:20:00+09:00",
-     "by": "straightnews.co.kr"
-    },
-    {
-     "title": "롯데하이마트, 겨울철 집 안 온기 지킬 난방 아이템 할인",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=162835",
-     "t": "2026-12-18T09:26:00+09:00",
-     "by": "smartbizn.com"
-    },
-    {
-     "title": "롯데하이마트, 히터부터 중문까지 할인…'겨울 난방 템' 총출동",
-     "link": "https://www.news1.kr/industry/distribution/6391037",
-     "t": "2026-12-18T08:26:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "[비즈톡톡] 대용량·균일가·재고 할인… 불황에 몸집 키우는 ‘가성비...",
-     "link": "https://biz.chosun.com/distribution/channel/2026/12/18/NH6RYNWSQVHWRLIXMYMW3EJFVU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-18T06:01:00+09:00",
-     "by": "biz.chosun.com"
-    },
-    {
-     "title": "롯데하이마트, 난방 가전부터 중문·욕실 환풍기까지 겨울맞이 할인",
-     "link": "https://view.asiae.co.kr/article/2026121722072991901",
-     "t": "2026-12-18T06:00:00+09:00",
-     "by": "view.asiae.co.kr"
     }
    ]
   },
@@ -565,26 +565,6 @@
    ]
   },
   {
-   "name": "난방비",
-   "kind": "생활비·절약",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "아버님 댁에 ‘히트펌프’ 놔드리세요…도시가스 없어도 난방비 걱정 ‘...",
-     "link": "https://www.kukinews.com/article/view/kuk202612180003?mtm_campaign=naver",
-     "t": "2026-12-18T06:02:00+09:00",
-     "by": "kukinews.com"
-    },
-    {
-     "title": "한전KDN, 지역아동센터 24곳 난방비 지원…청년 자립 돕는다",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514857",
-     "t": "2026-12-16T16:18:00+09:00",
-     "by": "pinpointnews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "먼지",
    "kind": "청소·세탁",
    "count": 2,
@@ -735,6 +715,20 @@
      "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72892",
      "t": "2026-12-18T11:26:00+09:00",
      "by": "youngnong.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "난방비",
+   "kind": "생활비·절약",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "아버님 댁에 ‘히트펌프’ 놔드리세요…도시가스 없어도 난방비 걱정 ‘...",
+     "link": "https://www.kukinews.com/article/view/kuk202612180003?mtm_campaign=naver",
+     "t": "2026-12-18T06:02:00+09:00",
+     "by": "kukinews.com"
     }
    ]
   },

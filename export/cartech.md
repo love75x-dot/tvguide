@@ -1,11 +1,11 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-19 16:08 (한국 시간)
+갱신: 2026-12-19 16:44 (한국 시간)
 ## 지금 자동차 이슈
-1. **현대차그룹 새만금** (언론사 51곳)
+1. **현대차그룹 새만금** (언론사 50곳)
    - 현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…2027년 3월 착... https://www.webeconomy.co.kr/news/articleView.html?idxno=2422187
    - 현대차그룹, "새만금 AI 데이터센터 투자 10조원 규모 확대" https://www.gametoc.co.kr/news/articleView.html?idxno=114179
    - 현대차그룹, 새만금 AIDC 10조 확대…피지컬 AI 판 키운다 https://www.ntoday.co.kr/news/articleView.html?idxno=131822
-2. **투자** (언론사 39곳)
+2. **투자** (언론사 38곳)
    - 현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…2027년 3월 착... https://www.webeconomy.co.kr/news/articleView.html?idxno=2422187
    - 트럼프, 대미 무역적자 압박… 관세 ·3500억달러 투자 이행 '변수' https://www.ziksir.com/news/articleView.html?idxno=157665
    - 트럼프가 꺼낸 대미 무역흑자… 관세 25%·투자 압박 변수 부상 http://www.newstomato.com/ReadNews.aspx?no=1324799&inflow=N
@@ -27,14 +27,14 @@
    - 현대차, 새만금에 13조 피지컬 AI 밸리 구축…로봇· 자율주행 속도 https://www.sedaily.com/article/20128724?ref=naver
 
 ## 지금 화제인 차
-- **싼타페** 기사 37건 · 사전계약
+- **싼타페** 기사 33건 · 사전계약
 - **아이오닉 3** 기사 17건
 - **셀토스** 기사 11건 · 출시
 - **A6** 기사 5건
 - **G80** 기사 4건 · 출시
-- **그랜저** 기사 2건
 - **쏘렌토** 기사 2건
 - **캐스퍼** 기사 2건 · 판매 1위, 중고차 시세
+- **렉스턴** 기사 2건
 
 ## 출시 달력
 - 싼타페: presale 2026-12-18 — 현대 차 더 뉴 싼타페, 18일 사전계약 돌입
@@ -46,20 +46,16 @@
    - 나혼자산다 김민, 아버지 유품 오토바이 못 파는 이유 #나혼산 https://www.bntnews.co.kr/article/view/bnt202612190124
    - '나 혼자 산다' 김민, 아버지 유품 오토바이 못 파는 이유…시청률 5.0% https://www.topstarnews.net/news/articleView.html?idxno=16304843
    - 원주서 화물차 오토바이 충돌…80대 심정지 https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990042.html
-2. **배달** (언론사 10곳)
-   - 라이더는 안 되고 음식은 된다?…'배달 갈등' 고조 https://biz.sbs.co.kr/article_hub/20000353508?division=NAVER
-   - 배달 라이더 분신 ‘천룡인 아파트’…정부·플랫폼 방관만 하나 https://www.hani.co.kr/arti/society/labor/1292709.html
-   - 입주민 '안전권' vs 라이더 '노동권'…접점 못 찾는 '아파트 배달' 갈등 https://www.ebn.co.kr/news/articleView.html?idxno=1734828
-3. **천룡인 아파트** (언론사 4곳)
+2. **천룡인 아파트** (언론사 4곳)
    - 배달 라이더 분신 ‘천룡인 아파트’…정부·플랫폼 방관만 하나 https://www.hani.co.kr/arti/society/labor/1292709.html
    - 천룡인 아파트 배달 콜, 라이더는 왜 못 피하나? https://weekly.khan.co.kr/article/202612181458001
    - "왜 경비원과 라이더가 싸워야?…천룡인 아파트, 플랫폼도 책임" https://www.nocutnews.co.kr/news/6623595?utm_source=naver&utm_medium=article&utm_campaign=20261217164939
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 48곳)
+1. **해킹** (언론사 47곳)
+   - 금감원, 금융권 해킹 일상화 경고…"고강도 실전훈련 정례화해야" https://www.dailysecu.com/news/articleView.html?idxno=210362
    - 텝스 홈페이지 해킹 으로 생년월일 등 개인정보 유출 https://www.mt.co.kr/society/2026/12/19/2026121915264942880
    - [단독] 교보문고, 학회 서비스 해킹 ···애꿎은 학회·연구소 42곳 유출 https://www.nbntv.co.kr/news/articleView.html?idxno=4029391
-   - 서울대 텝스 홈페이지 해킹 … 회원 이름·생년월일·전화번호 유출 https://www.chosun.com/national/national_general/2026/12/19/Z64KOWCEEJABNABZ4HZA2HYAOY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 2. **개인정보** (언론사 27곳)
    - 텝스 홈페이지 해킹 으로 생년월일 등 개인정보 유출 https://www.mt.co.kr/society/2026/12/19/2026121915264942880
    - 개보위, 스마트 글래스 개인정보 보호 안내서 발간 https://zdnet.co.kr/view/?no=20261219144744
@@ -72,16 +68,19 @@
    - 민트로켓, '데이브 더 다이버' 공식 모드 지원 예고 https://www.fetv.co.kr/news/articleView.html?idxno=315688
    - 민트로켓, '데이브 더 다이버' 공식 모드 지원한다…이용자 제작 콘텐츠... https://www.sportschosun.com/entertainment/2026-12-19/202612190100111560008573
    - [A 게임 가 소식] 민트로켓, '데이브 더 다이버' 공식 모드 지원 및 신작 ... https://www.asiaa.co.kr/news/articleView.html?idxno=276880
-5. **모두** (언론사 18곳)
-   - [속보] 민주 “‘모두의 AI ’, 진보와 보수 가르는 도구 아냐… 국민 눈... https://www.segye.com/newsView/20261219504029?OutUrl=naver
-   - 민주 “‘모두의 AI ’, 진보와 보수 가르는 도구 아냐… 국민 눈으로 봐... https://www.segye.com/newsView/20261219504029?OutUrl=naver
-   - 與 "野 '모두의 AI '에 정치적 딱지…정쟁 대상 아닌 공공 자산" https://www.newsis.com/view/NISX20261219_0003915918
-6. **제미나 헬륨** (언론사 9곳)
+5. **제미나 헬륨** (언론사 9곳)
    - 구글, 저가형 고효율 모델 '제미나이 헬륨' 출시 …코딩·대량 업무용 http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5237215
    - 구글, 경량 AI ‘제미나이 헬륨’ 출시 …가격 경쟁 본격화 https://www.kbmaeil.com/article/20261219500010
    - 제미나이 헬륨, 가격은 하이드로젠 그대로인데 출력 토큰 40% 덜 쓰고 최... https://www.wikitree.co.kr/articles/1184575
+6. **정보 유출** (언론사 9곳)
+   - 한국수자원공사, 고객·임직원 정보 유출...전산시스템 3곳 뚫려 https://www.digitaltoday.co.kr/news/articleView.html?idxno=723978
+   - 금융사들, 정보 유출 에 '1000만원 보장' 내놨다…추가 보상은? https://sports.hankooki.com/news/articleView.html?idxno=6945471
+   - 저축은행중앙회 광고심의시스템 해킹 …회원사 직원 정보 유출 https://www.newsian.co.kr/news/articleView.html?idxno=103518
 
 ## 최근 자동차·오토바이 소식
+- 원주시의회, 제270회 제2차 정례회 폐회 ··· 29일간 의사일정 마무리 (gw.newdaily.co.kr) https://gw.newdaily.co.kr/site/data/html/2026/12/19/2026121950049.html
+- 527시간 봉사·AI 소방 앱…강원 자치행정 빛낸 ‘45건의 주역들’ (pressian.com) https://www.pressian.com/pages/articles/2026121916044595154?utm_source=naver&utm_medium=search
+- SBS 드라마 '나인 투 식스', 일과 사랑 사이에서 찾는 행복...박민영·육... (lecturernews.com) https://www.lecturernews.com/news/articleView.html?idxno=215666
 - 원주시의회 제270회 정례회 '폐회'…2027년도 예산안 3억6200만원 '감액' (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3787162
 - '메이드 인 유럽' 대응 나선 中 지리…볼보 벨기에 공장 품는다 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026121915464617233
 - 나혼자산다 김민, 아버지 유품 오토바이 못 파는 이유 #나혼산 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612190124
@@ -99,11 +98,17 @@
 - 트럼프, 대미 무역적자 압박… 관세 ·3500억달러 투자 이행 '변수' (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=157665
 - 이원택 전북도지사, 개척혼으로 ‘전북의 꿈’을 현실로 빚다! (breaknews.com) http://www.breaknews.com/1261906
 - 유럽연합·호주 자유무역협정, 이사회 서명안 제출…와인 협정은 별도 ... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853226
-- 원주서 화물차 오토바이 충돌…80대 심정지 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990042.html
-- 트럼프가 꺼낸 대미 무역흑자… 관세 25%·투자 압박 변수 부상 (newstomato.com) http://www.newstomato.com/ReadNews.aspx?no=1324799&inflow=N
-- [재계핫이슈] 대우그룹 해체와 혹독한 승자(勝者)의 기록, 기업사(企業... (pennmike.com) https://www.pennmike.com/news/articleView.html?idxno=134791
 
 ## 최근 IT 소식
+- 최신폰 놔두고 10년전 아이폰 7 열광하는 日 10대들…“옛날폰이 뭔가 다... (etnews.com) https://www.etnews.com/20261219000059
+- 美 통상 압박 속 현지화 속도 내는 韓 기업들···수출 넘어 생산·수주... (sisajournal-e.com) https://www.sisajournal-e.com/news/articleView.html?idxno=425900
+- 한국공학대 정건우 학생, 세계 3대 AI 학술대회 'NeurIPS 2026'서 연구 논... (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=732623
+- "안전하고 따뜻한 겨울나기"…충북도, 취약계층 보호대책 추진 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6624404?utm_source=naver&utm_medium=article&utm_campaign=20261219164215
+- [김혁준 침해대응] 책임 없는 정책...무너지는 사이버보안 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261219164207
+- [한미정상회담] 미국산 에너지 추가 구매 추진…알래스카 사업엔 이견 (yna.co.kr) https://www.yna.co.kr/view/AKR20261219047400003?input=1195m
+- 21년의 저력, ‘2026 던파 페스티벌’ 현장을 가다 (gameshot.net) https://www.gameshot.net/common/con_view.php?code=GA6b2630b1bbdcb
+- 코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+] (hankyung.com) https://www.hankyung.com/article/2026121893846
+- 금감원, 금융권 해킹 일상화 경고…"고강도 실전훈련 정례화해야" (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210362
 - 허용한 AI 행동도 멈출 수 있어야 한다 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261219160835
 - 이번엔 통장 비밀번호까지…상상인플러스저축은행 한 달 새 두 번째 해... (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=889846
 - [단독]②삼성만 싸우는 게 아니었다…중소·중견기업 美 특허 제소 3배 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=896266
@@ -115,12 +120,3 @@
 - 텝스 홈페이지 해킹 으로 생년월일 등 개인정보 유출 (mt.co.kr) https://www.mt.co.kr/society/2026/12/19/2026121915264942880
 - 해커원 "AI와 세계 최대 보안 커뮤티 결합 강점" (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261219153725
 - [단독] 교보문고, 학회 서비스 해킹 ···애꿎은 학회·연구소 42곳 유출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029391
-- 서울대 텝스 홈페이지 해킹 … 회원 이름·생년월일·전화번호 유출 (chosun.com) https://www.chosun.com/national/national_general/2026/12/19/Z64KOWCEEJABNABZ4HZA2HYAOY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 광고와 분리라던 메타 뮤즈 대화, 요약본이 광고에 쓰인다…빨라야 3월... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184637
-- AI 한컷, 구글 AI에 자료 넣고 · 내 공부 사이트 만들기 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3782111
-- 동맹 다지고 시장 넓히고…李 대통령, 미·페루 순방 마무리 (m-economynews.com) https://www.m-economynews.com/news/article.html?no=74605
-- 하이닉스에 꽂혔던 개미 변심…5조 넘게 몰린 '새 투자처' [이수의 ETF줌... (hankyung.com) https://www.hankyung.com/article/2026121883486
-- 민트로켓, '데이브 더 다이버' 공식 모드 지원 예고 (fetv.co.kr) https://www.fetv.co.kr/news/articleView.html?idxno=315688
-- 민트로켓, '데이브 더 다이버' 공식 모드 지원한다…이용자 제작 콘텐츠... (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-19/202612190100111560008573
-- AI해킹 공포의 역설…오픈AI·앤스로픽 돈 벌고, 반도체 수요 확대[주末... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121713575617545
-- [임종룡 2기 우리금융④] 4대 은행 중 우리은행만 행장 연임… 해킹 ·해... (thetracker.co.kr) https://thetracker.co.kr/View.aspx?No=4365137

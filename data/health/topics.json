@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T16:08:39.569975+09:00",
+ "updated": "2026-12-19T16:44:37.477893+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 34,
+   "count": 32,
    "angles": [
     "먹는 법",
     "에 좋은",
@@ -170,12 +170,18 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 15,
+   "count": 16,
    "angles": [
     "효능",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "전국 기온 뚝 영하권 추위 '혈압' 비상…고혈압부터 기립성 저혈압까지",
+     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60493",
+     "t": "2026-12-19T16:38:00+09:00",
+     "by": "koreahealthlog.com"
+    },
     {
      "title": "혈압 잴 때마다 '들쭉날쭉'…평균 혈압만 보고 안심할 일 아니다",
      "link": "https://weekly.chosun.com/news/articleView.html?idxno=60872",
@@ -199,19 +205,13 @@
      "link": "https://www.sedaily.com/article/20128539?ref=naver",
      "t": "2026-12-19T07:01:00+09:00",
      "by": "sedaily.com"
-    },
-    {
-     "title": "혈당부터 수면· 혈압 ·기분까지… 식후 걷기의 효과 9가지",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=582191&class=27&grp=",
-     "t": "2026-12-18T19:31:00+09:00",
-     "by": "joseilbo.com"
     }
    ]
   },
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 14,
+   "count": 12,
    "angles": [
     "부작용"
    ],
@@ -332,46 +332,6 @@
    ]
   },
   {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 9,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "코로나19 완치 후에도 수년간 혈관에 남는 스파이크 단백질…롱코비드...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632593",
-     "t": "2026-12-18T16:52:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "단백질 가득하고 혈관 건강에 좋다… 고기 대신 먹으면 좋은 '이 반찬'",
-     "link": "https://www.wikitree.co.kr/articles/1184276",
-     "t": "2026-12-18T10:20:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "염증 관련 단백질 조각, 아밀로이드 베타 독성 키워…녹차 성분이 일부...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632420",
-     "t": "2026-12-18T08:38:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "연골세포의 단백질 분해 기능 되살리자 생쥐 골관절염 진행 완화",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632170",
-     "t": "2026-12-17T18:00:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "나이 들면서 뇌 기능 떨어지는 이유…단백질 생산 과정서 단서 발견",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632220",
-     "t": "2026-12-17T15:52:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "치매",
    "kind": "질환·증상",
    "count": 9,
@@ -416,10 +376,14 @@
    "name": "감기",
    "kind": "질환·증상",
    "count": 8,
-   "angles": [
-    "에 좋은"
-   ],
+   "angles": [],
    "items": [
+    {
+     "title": "감기 걸렸던 아이가 열 내리고 콧물 멎어도 기침 계속하면 '감염 후 기침...",
+     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60494",
+     "t": "2026-12-19T16:42:00+09:00",
+     "by": "koreahealthlog.com"
+    },
     {
      "title": "\" 감기 몸살인 줄…\" 겨울철 '난방 두통', 뇌혈관 질환 증상과 구별해야",
      "link": "https://www.sportschosun.com/life/2026-12-19/202612190100110400008481",
@@ -443,12 +407,46 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801874.html",
      "t": "2026-12-18T21:01:00+09:00",
      "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 8,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "코로나19 완치 후에도 수년간 혈관에 남는 스파이크 단백질…롱코비드...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632593",
+     "t": "2026-12-18T16:52:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "“12월 내리는 비, 한국인 말살 시작”…유독 안 낫는 감기의 정체는?",
-     "link": "https://weekly.khan.co.kr/article/202612172316011",
-     "t": "2026-12-17T23:16:00+09:00",
-     "by": "weekly.khan.co.kr"
+     "title": "단백질 가득하고 혈관 건강에 좋다… 고기 대신 먹으면 좋은 '이 반찬'",
+     "link": "https://www.wikitree.co.kr/articles/1184276",
+     "t": "2026-12-18T10:20:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "염증 관련 단백질 조각, 아밀로이드 베타 독성 키워…녹차 성분이 일부...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632420",
+     "t": "2026-12-18T08:38:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "연골세포의 단백질 분해 기능 되살리자 생쥐 골관절염 진행 완화",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632170",
+     "t": "2026-12-17T18:00:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "나이 들면서 뇌 기능 떨어지는 이유…단백질 생산 과정서 단서 발견",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632220",
+     "t": "2026-12-17T15:52:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -658,47 +656,6 @@
    ]
   },
   {
-   "name": "노로바이러스",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "노로바이러스 막는 손씻기, 소독제보다 비누로[톡톡 30초 건강 학]",
-     "link": "https://www.khan.co.kr/article/202612190900005",
-     "t": "2026-12-19T09:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "겨울철 노로바이러스 기승... 구토ㆍ설사 반복된다면 수액치료를 통한 ...",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145734",
-     "t": "2026-12-18T13:08:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "완주군, 겨울철 식중독 주범 ‘노로바이러스’ 예방 총력",
-     "link": "https://sjbnews.com/news/news.php?number=895564",
-     "t": "2026-12-16T18:39:00+09:00",
-     "by": "sjbnews.com"
-    },
-    {
-     "title": "완주군, 겨울철 노로바이러스 감염 주의보…급식소·음식점 위생점검 강...",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=2026121612112531463dfcd109a8_7",
-     "t": "2026-12-16T16:52:00+09:00",
-     "by": "thepowernews.co.kr"
-    },
-    {
-     "title": "[매일건강] 추워도 안심 못 해…노로바이러스 주의보",
-     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071737",
-     "t": "2026-12-16T16:20:00+09:00",
-     "by": "iusm.co.kr"
-    }
-   ]
-  },
-  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 5,
@@ -778,36 +735,37 @@
    ]
   },
   {
-   "name": "고구마",
-   "kind": "식품·제철",
+   "name": "노로바이러스",
+   "kind": "질환·증상",
    "count": 4,
    "angles": [
-    "효능"
+    "에 좋은",
+    "부작용"
    ],
    "items": [
     {
-     "title": "장에도 좋고 눈에도 좋은 , 겨울 간식 고구마 / 겨울 고구마가 유독 달고...",
-     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37210",
-     "t": "2026-12-18T17:02:00+09:00",
-     "by": "topclass.chosun.com"
+     "title": "노로바이러스 막는 손씻기, 소독제보다 비누로[톡톡 30초 건강 학]",
+     "link": "https://www.khan.co.kr/article/202612190900005",
+     "t": "2026-12-19T09:00:00+09:00",
+     "by": "khan.co.kr"
     },
     {
-     "title": "“고구마에 ‘이 음식’ 자주 먹었는데”⋯ 혈당 치솟고 위에 부담이라고...",
-     "link": "https://kormedi.com/?p=2925338",
-     "t": "2026-12-17T11:03:00+09:00",
-     "by": "kormedi.com"
+     "title": "겨울철 노로바이러스 기승... 구토ㆍ설사 반복된다면 수액치료를 통한 ...",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145734",
+     "t": "2026-12-18T13:08:00+09:00",
+     "by": "medisobizanews.com"
     },
     {
-     "title": "\"고구마, 삶아 먹을까 구워 먹을까?\"…혈당 차이와 고구마 효능 5가지",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71428",
-     "t": "2026-12-16T19:00:00+09:00",
-     "by": "hidoc.co.kr"
+     "title": "완주군, 겨울철 식중독 주범 ‘노로바이러스’ 예방 총력",
+     "link": "https://sjbnews.com/news/news.php?number=895564",
+     "t": "2026-12-16T18:39:00+09:00",
+     "by": "sjbnews.com"
     },
     {
-     "title": "“호떡 고구마 먹고 싶은데 혈당 걱정?”…함께 먹기 좋은 ‘이 음식 ’",
-     "link": "https://kormedi.com/?p=2925781",
-     "t": "2026-12-16T16:09:00+09:00",
-     "by": "kormedi.com"
+     "title": "완주군, 겨울철 노로바이러스 감염 주의보…급식소·음식점 위생점검 강...",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=2026121612112531463dfcd109a8_7",
+     "t": "2026-12-16T16:52:00+09:00",
+     "by": "thepowernews.co.kr"
     }
    ]
   },
@@ -846,34 +804,30 @@
    ]
   },
   {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 4,
-   "angles": [],
+   "name": "고구마",
+   "kind": "식품·제철",
+   "count": 3,
+   "angles": [
+    "효능"
+   ],
    "items": [
     {
-     "title": "[한스푼 똑똑] hy가 만든 화장품, 유산균 기술은 어떻게 담겼나",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895922",
-     "t": "2026-12-18T11:32:00+09:00",
-     "by": "hansbiz.co.kr"
+     "title": "장에도 좋고 눈에도 좋은 , 겨울 간식 고구마 / 겨울 고구마가 유독 달고...",
+     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37210",
+     "t": "2026-12-18T17:02:00+09:00",
+     "by": "topclass.chosun.com"
     },
     {
-     "title": "제주 양배추에서 발견한 유산균의 가능성… 비케이바이오, ‘다이어트엔...",
-     "link": "https://www.gosiweek.com/article/1065604044245765",
-     "t": "2026-12-16T18:10:00+09:00",
-     "by": "gosiweek.com"
+     "title": "“고구마에 ‘이 음식’ 자주 먹었는데”⋯ 혈당 치솟고 위에 부담이라고...",
+     "link": "https://kormedi.com/?p=2925338",
+     "t": "2026-12-17T11:03:00+09:00",
+     "by": "kormedi.com"
     },
     {
-     "title": "건강 프로 끝나자마자 홈쇼핑서 '유산균·콜라겐' 판매…7월 한 달간 10...",
-     "link": "http://www.foodnews.co.kr/news/articleView.html?idxno=121453",
-     "t": "2026-12-16T16:44:00+09:00",
-     "by": "foodnews.co.kr"
-    },
-    {
-     "title": "50년 유산균 기술 축적 … 먹고 바르는 스킨케어",
-     "link": "https://www.mk.co.kr/article/12235680",
-     "t": "2026-12-16T16:09:00+09:00",
-     "by": "mk.co.kr"
+     "title": "\"고구마, 삶아 먹을까 구워 먹을까?\"…혈당 차이와 고구마 효능 5가지",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71428",
+     "t": "2026-12-16T19:00:00+09:00",
+     "by": "hidoc.co.kr"
     }
    ]
   },
@@ -1069,6 +1023,26 @@
      "link": "https://www.hinews.co.kr/view.php?ud=2026121611430785549284fa285d_48",
      "t": "2026-12-17T10:02:00+09:00",
      "by": "hinews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "불면증",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "각성 신호 낮춰 수면 개시·유지 돕는 불면증 치료제 '데이비고'",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424346",
+     "t": "2026-12-17T12:00:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "우울증·불면증 유전적 소인 높을수록 코로나19 때 보고한 증상 더 많아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632012",
+     "t": "2026-12-16T17:30:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   }

@@ -1,23 +1,25 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-19 16:08 (한국 시간)
+갱신: 2026-12-19 16:44 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 34건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용, 효능
+- **혈당** (질환·증상, 기사 32건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용, 효능
 - **수면** (운동·생활, 기사 27건) · 많이 다룬 방향: 효능
 - **독감** (질환·증상, 기사 22건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **우유** (식품·제철, 기사 17건) · 많이 다룬 방향: 먹는 법, 효능
-- **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 효능, 에 좋은
-- **고혈압** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용
+- **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 효능, 에 좋은
+- **고혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용
 - **당뇨** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **다이어트** (운동·생활, 기사 9건) · 많이 다룬 방향: 에 좋은, 먹는 법
-- **단백질** (영양제, 기사 9건) · 많이 다룬 방향: 먹는 법
 - **치매** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 에 좋은
-- **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
+- **감기** (질환·증상, 기사 8건)
+- **단백질** (영양제, 기사 8건) · 많이 다룬 방향: 먹는 법
 - **콜레스테롤** (질환·증상, 기사 7건) · 많이 다룬 방향: 먹는 법, 부작용
 - **걷기** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
 - **견과류** (식품·제철, 기사 6건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **우울증** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 먹는 법
 
 ## 최근 24시간 건강 소식
+- 감기 걸렸던 아이가 열 내리고 콧물 멎어도 기침 계속하면 '감염 후 기침... (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60494
+- 전국 기온 뚝 영하권 추위 '혈압' 비상…고혈압부터 기립성 저혈압까지 (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60493
 - “혈당 잡고 장 건강 까지 챙긴다”…겨울철 밥상에 빠지면 아쉬운 ‘이... (kormedi.com) https://kormedi.com/?p=2926611
 - 금천구, 고립·고독사 예방 사례로 행안부 장관상 대상 (newsis.com) https://www.newsis.com/view/NISX20261218_0003915483
 - 비만 수술 ‘2년 후’ 체중 감소 폭, 약보다 컸다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801908.html
@@ -46,5 +48,3 @@
 - [청년발언대] 2030 '암' 급증 속 비급여 약값에 막힌 치료…'선별급여·... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231304
 - 겨울철 눈 뻑뻑·침침한 증상 방치하면 각막염에 시력 장애까지 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3787070
 - 소파에 앉아 TV 보며 먹는 저녁, 몸에는 좋지 않은 이유 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295625&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-- 국제성모병원, 검단구 정신건강복지센터 개소식 개최 (medigatenews.com) https://www.medigatenews.com/news/3241619219
-- 쿠팡로지스틱스서비스, 택배기사 건강 관리 제주까지 확대 (chungnamilbo.co.kr) http://www.chungnamilbo.co.kr/news/articleView.html?idxno=927811

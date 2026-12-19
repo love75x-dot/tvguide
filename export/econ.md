@@ -1,14 +1,14 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-20 00:08 (한국 시간)
+갱신: 2026-12-20 01:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 30곳)
+1. **도로·교통·철도 호재** (언론사 29곳)
+   - [김병철 시선⑭] 용인 경강선 연장·JTX 병행 추진…국가산단 철도 접근... http://www.newstown.co.kr/news/articleView.html?idxno=726184
+   - [안산 민선 9기 공약 대해부⑩] 철도 지하화·출퇴근 교통 개선 병행 http://www.newstown.co.kr/news/articleView.html?idxno=726181
    - 용인~광주 민자 도로 정부 심의 통과… 6947억 원 투입, 2034년 완공 목표 https://www.thereport.co.kr/news/articleView.html?idxno=94518
-   - 체코, 내년 철도 예산 4.6조원 '역대 최대'…배터리 열차도 늘린다 https://www.theguru.co.kr/news/article.html?no=111205
-   - “포르투 지하철은 어느 층으로 갈까”…루이스 1세 다리 상부 갑판 https://www.vegannews.co.kr/news/article.html?no=425779
-2. **부동산 호재** (언론사 15곳)
-   - 재건축· 재개발 에서 신기록 쓴 건설업계, 중동 불안에 해외 수주는 '찬... https://www.theguru.co.kr/news/article.html?no=111155
-   - 진주·삼부·광장 등 여의도 재건축 아파트 속도...현대건설·GS건설 관... https://www.theguru.co.kr/news/article.html?no=111157
-   - 창원시, 재개발 ·재건축 점검 강화…“비리 방지” https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743376&ref=A
+2. **부동산 호재** (언론사 18곳)
+   - 수도권 신규 공공택지 99% 경기도에… 대규모 택지 결정권은 국토부 https://www.thereport.co.kr/news/articleView.html?idxno=94520
+   - 부산진구 대규모 재개발 지, '오염토 확인'…정밀조사 이어 정화 명령까... https://www.ppss.kr/news/articleView.html?idxno=327544
+   - 남양주시, 왕숙 신도시 개발 대비 하수처리 능력 하루 7만㎥ 확대 http://www.newstown.co.kr/news/articleView.html?idxno=726171
 3. **정책브리핑** (언론사 5곳)
    - 행정안전부 장관, 대전 대덕구 숙박시설 화재 관련 긴급 지시 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794572&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-19&endDate=2026-12-19&srchWord=&period=
    - 윤봉길의사암장지 안내판 훼손 관련 https://www.korea.kr/briefing/actuallyView.do?newsId=148978357
@@ -30,17 +30,17 @@
    - 李대통령, '한국은행 지방이전' 공식화… 한은 "못 간다" 강력 반발 https://m.skyedaily.com/news_view.html?ID=316473
    - 한은 지방 이전 갈등 확산...“국가 정책 협조해야” vs “공개토론 촉구... https://www.m-economynews.com/news/article.html?no=74614
 8. **핵잠 원자력** (언론사 9곳)
-   - 李, 트럼프에 "핵잠·원자력 협의 가속하자"…조선 협력 재확인 https://www.hankyung.com/article/2026121902487
    - 李 “핵잠·원자력 협의 가속하자”…트럼프는 ‘무역적자' 압박 https://www.hankyung.com/article/2026121902487
+   - 李, 트럼프에 "핵잠·원자력 협의 가속하자"…조선 협력 재확인 https://www.hankyung.com/article/2026121902487
    - 청와대 "이 대통령, 트럼프에 핵잠·원자력 등 협력 관심 당부" http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5237224
-9. **경강선 연장** (언론사 8곳)
+9. **경강선 연장** (언론사 9곳)
+   - [김병철 시선⑭] 용인 경강선 연장·JTX 병행 추진…국가산단 철도 접근... http://www.newstown.co.kr/news/articleView.html?idxno=726184
    - 용인특례시 이상일 시장, "경강선 연장 추가검토…JTX 없던 5년 전과 다... https://www.metroseoul.co.kr/article/20261218500474
    - 이상일 “경강선 연장 신규사업 반영해야”…JTX 사업 지연 가능성 대비 https://www.betanews.net/article/view/beta202612190026
-   - 이상일 용인시장, 경강선 연장 국가 철도 망 신규 사업 반영 재요청 https://www.sidae.com/article/2026121909300549821
-10. **연체율 5배** (언론사 7곳)
-   - 은행권, 중기 연체율 4년 새 3.5배 늘어...대출자산 건전성 '빨간불' https://sateconomy.co.kr/news/view/1065597030248896
-   - 은행권 대출 건전성 4년 넘게 악화…중기 연체율 3.5배 급등 http://www.ftoday.co.kr/news/articleView.html?idxno=372437
-   - 중소기업 대출 연체율 4년 새 3.5배 급등…지방은행 건전성 '경고등' https://www.seoulfn.com/news/articleView.html?idxno=646261
+10. **반도체** (언론사 14곳)
+   - 코스피 한 주 1.70% 반등 5,150…뉴욕 나스닥 5.5%·필라델피아 반도체 1... https://www.cbci.co.kr/news/articleView.html?idxno=637841
+   - [김병철 시선·지방재정의 경고③] 경기도, 반도체 법인세는 어디로…4... http://www.newstown.co.kr/news/articleView.html?idxno=726183
+   - 뉴욕증시, 인공지능 반도체 주도해 3대 지수 동반 상승…나스닥 4.14%↑ https://www.betanews.net/article/view/beta202612190012
 
 ## 신청 마감 임박
 - 나주시, 22개 농업 시책사업 신청 접수 …내년 1월 20일까지 (마감 2027-01-20) http://www.newsmaker.or.kr/news/articleView.html?idxno=187874
@@ -48,6 +48,25 @@
 - 버팀목 전세자금대출 기본 금리 연 1.9~3.5%…일반·청년·신혼부부 한도... (마감 2027-03-05) https://www.cbci.co.kr/news/articleView.html?idxno=637481
 
 ## 최근 24시간 소식
+- [패트롤] 고양시-김포시-남양주시-양주시-파주시 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261219025365646
+- 뉴섬표 텐트촌 정비 정책, 넉 달 만에 중단 (koreadaily.com) https://www.koreadaily.com/article/20261219080036574
+- 수도권 신규 공공택지 99% 경기도에… 대규모 택지 결정권은 국토부 (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94520
+- [김병철 인물탐구⑥] 전진선 양평군수, 자원순환센터 매립장 30년 연장에... (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726191
+- 아르헨티나 실업률 8.3%… 밀레이 긴축 속 기업 3만4천곳 폐업 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458894
+- [광명 민선 9기 공약 대해부⑧] 박승원, 24시간 긴급돌봄·영유아 무상보... (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726190
+- [성남 민선 9기 공약 대해부⑨] 신상진, 대학생 학기당 150만 원 지원…... (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726188
+- 골프회원권 팔 때 주식 손실로 절세할 수 있을까 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330644
+- [추미애 경기도정 대해부⑫] 늘어난 예산, 줄어든 가용재원…경기도 새... (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726185
+- 코스피 한 주 1.70% 반등 5,150…뉴욕 나스닥 5.5%·필라델피아 반도체 1... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=637841
+- [김병철 시선⑭] 용인 경강선 연장·JTX 병행 추진…국가산단 철도 접근... (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726184
+- [김병철 시선·지방재정의 경고③] 경기도, 반도체 법인세는 어디로…4... (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726183
+- 건강보험 환급금 3,600억 원 안 찾아갔다…3년 지나 378억 원은 이미 소... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=637589
+- 보이그룹 개인 브랜드평판, 방탄소년단 지민 정상…2위 갓세븐 진영 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330643
+- [안산 민선 9기 공약 대해부⑩] 철도 지하화·출퇴근 교통 개선 병행 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726181
+- "눈으로 직접 확인하고 계약한다"...안정성·혜택 잡는 12월 미분양 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330642
+- 남양주시, 왕숙 신도시 개발 대비 하수처리 능력 하루 7만㎥ 확대 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726171
+- 美 필라델피아반도체 레버리지 ETF 33.48%↑…천연가스 인버스 ETN 20%대 ... (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797693860695835276
+- CITA Lab, 해킹 몇 주 전까지 침투 테스트 글 올리며 정상 업체 행세했다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184700
 - 미국 S&P500·나스닥100 ETF 4종 거래대금 29.57%↑…10조7천억원 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797693651695834276
 - '육상 전설' 칼 루이스 "IOC의 메달리스트 무상금 원칙, 한심하고 시대... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378491
 - [분석] 세레브라스, 클라우드 매출 3.7배 늘었지만…주가는 공모가보다... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=98231
@@ -59,22 +78,3 @@
 - 'KBS 퇴사' 김선근 아나, 투자 실패로 빚더미…이혼까지 제안 "나 혼자 ... (xportsnews.com) https://www.xportsnews.com/article/2230498
 - 엠비디 주간 71.92% 상승…바이오·정보보안주 강세 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797692776695832276
 - 용인~광주 민자 도로 정부 심의 통과… 6947억 원 투입, 2034년 완공 목표 (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94518
-- 로또 1255회 당첨번호 조회…1등 14명 1인당 20억 3천866만 원 (jbnews.com) https://www.jbnews.com/news/articleView.html?idxno=1518617
-- 부산은행, 금감원 포용금융 평가 2관왕…서민금융·소상공인 지원 성과... (pennmike.com) https://www.pennmike.com/news/articleView.html?idxno=134797
-- 오르비텍 28%대 상승…원전주 대체로 강세, 두산에너빌리티 3%대 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=637657
-- [오늘의 띠별 운세] 2026년 12월 20일 일요일 (public25.com) https://www.public25.com/news/articleView.html?idxno=60525
-- [패트롤]원주시의회-횡성군의회-정선군의회 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261220023495574
-- 연말 산타랠리 끝내 안 오나…증권가 "산타는 저점에서 출발" (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111141
-- [뉴욕증시 주간결산] AI주 사흘 반등에 나스닥 5.5%↑…엔비디아 10.7%·오... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=98230
-- 체코, 내년 철도 예산 4.6조원 '역대 최대'…배터리 열차도 늘린다 (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111205
-- 재건축 · 재개발 에서 신기록 쓴 건설업계, 중동 불안에 해외 수주는 '찬... (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111155
-- 로또 당첨금 번호·지역 1255회 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612190136
-- 쏠퀴즈 정답 12월 20일 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612190141
-- 코트라 "불가리아 원전 추가 설계 계약에 韓 기업 공급망 진입 준비해야... (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111204
-- [집心탄회] 공공기관 지방이전 진통…장관 이어 대통령 등판 (tf.co.kr) https://news.tf.co.kr/read/economy/2403079.htm
-- [비즈토크<상>] 李 "한국 주식 지금이 가장 쌀 때" 발언 무색… 코스피 ... (tf.co.kr) https://news.tf.co.kr/read/economy/2403073.htm
-- 뉴욕증시 급반등에 '산타랠리' 기대…코스피도 연말 상승장 열릴까 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000095249
-- S&P500 업종별 수익률 양극화…2027년 美 증시 3대 변수는 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=98215
-- 금(금값, 금시세) 18K 14K 등 가격은?…주말 흐름 '이목' (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=637734
-- [뉴욕증시 전망] 산타랠리 기대 고조…물가·AI 투자심리 최대 변수 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=98213
-- [증시 프리즘] 2027년 코스피 박스권 공방·대형주 방어력 대 소부장 탄... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=98164

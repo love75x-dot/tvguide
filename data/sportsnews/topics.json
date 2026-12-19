@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:08:47.605717+09:00",
+ "updated": "2026-12-20T01:08:33.125194+09:00",
  "topics": [
   {
    "name": "K리그",
@@ -44,6 +44,49 @@
    ]
   },
   {
+   "name": "이강인",
+   "kind": "축구",
+   "count": 70,
+   "angles": [
+    "경기 결과",
+    "이적·계약",
+    "부상",
+    "대표팀"
+   ],
+   "items": [
+    {
+     "title": "충격! 韓 에이스 이강인 , 주전 경쟁 밀렸나...시메오네, 한 경기 4골 맹...",
+     "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701052",
+     "t": "2026-12-20T00:35:00+09:00",
+     "by": "interfootball.co.kr"
+    },
+    {
+     "title": "\" 이강인 에게 거는 기대가 크다\"...스페인 언론도 주목한 ATM의 2026 피날레",
+     "link": "https://news.tf.co.kr/read/soccer/2403215.htm",
+     "t": "2026-12-20T00:01:00+09:00",
+     "by": "tf.co.kr"
+    },
+    {
+     "title": "이강인 향해 “축구화나 닦아주는 수준, 이적료 아까워”…현지 분위기...",
+     "link": "https://www.wikitree.co.kr/articles/1184686",
+     "t": "2026-12-19T22:16:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[오피셜] 행운의 공식발표! '이강인 3골' 몰아치기 찬스 잡았다…아틀레...",
+     "link": "https://www.xportsnews.com/article/2230435",
+     "t": "2026-12-19T19:15:00+09:00",
+     "by": "xportsnews.com"
+    },
+    {
+     "title": "日 최고 유망주? 제2의 이강인 ? 8경기 뛰고 떠난다...감독이 직접 \"이적...",
+     "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701040",
+     "t": "2026-12-19T17:45:00+09:00",
+     "by": "interfootball.co.kr"
+    }
+   ]
+  },
+  {
    "name": "손흥민",
    "kind": "축구",
    "count": 69,
@@ -82,49 +125,6 @@
      "title": "[오피셜] MLS 챔피언이어도 ' 손흥민 급' 파괴력은 없긴 하네...밴쿠버 우...",
      "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102516",
      "t": "2026-12-19T18:00:00+09:00",
-     "by": "fourfourtwo.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "이강인",
-   "kind": "축구",
-   "count": 69,
-   "angles": [
-    "경기 결과",
-    "이적·계약",
-    "부상",
-    "대표팀"
-   ],
-   "items": [
-    {
-     "title": "\" 이강인 에게 거는 기대가 크다\"...스페인 언론도 주목한 ATM의 2026 피날레",
-     "link": "https://news.tf.co.kr/read/soccer/2403215.htm",
-     "t": "2026-12-20T00:01:00+09:00",
-     "by": "tf.co.kr"
-    },
-    {
-     "title": "이강인 향해 “축구화나 닦아주는 수준, 이적료 아까워”…현지 분위기...",
-     "link": "https://www.wikitree.co.kr/articles/1184686",
-     "t": "2026-12-19T22:16:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[오피셜] 행운의 공식발표! '이강인 3골' 몰아치기 찬스 잡았다…아틀레...",
-     "link": "https://www.xportsnews.com/article/2230435",
-     "t": "2026-12-19T19:15:00+09:00",
-     "by": "xportsnews.com"
-    },
-    {
-     "title": "日 최고 유망주? 제2의 이강인 ? 8경기 뛰고 떠난다...감독이 직접 \"이적...",
-     "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701040",
-     "t": "2026-12-19T17:45:00+09:00",
-     "by": "interfootball.co.kr"
-    },
-    {
-     "title": "\"이강인은 손흥민 처럼 훌륭한 친구\"라더니 또 붙어 다니며 우정 과시......",
-     "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102515",
-     "t": "2026-12-19T17:40:00+09:00",
      "by": "fourfourtwo.co.kr"
     }
    ]
@@ -341,11 +341,17 @@
   {
    "name": "안세영",
    "kind": "기타 종목",
-   "count": 13,
+   "count": 14,
    "angles": [
     "경기 결과"
    ],
    "items": [
+    {
+     "title": "안세영 은 '관중과 2대2', 즐기면서 덴마크 시범경기…왕즈이는 '땀 뻘뻘...",
+     "link": "https://www.xportsnews.com/article/2230504",
+     "t": "2026-12-20T00:37:00+09:00",
+     "by": "xportsnews.com"
+    },
     {
      "title": "'휴식 대신 출국' 안세영 향한 특별한 환대 \"세계 최고 여자 단식 선수...",
      "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025879",
@@ -368,12 +374,6 @@
      "title": "' 안세영 따돌렸다' 日 배드민턴 아이돌 초대박! 안경 착용에 호평 쏟아...",
      "link": "https://www.xportsnews.com/article/2230386",
      "t": "2026-12-19T13:10:00+09:00",
-     "by": "xportsnews.com"
-    },
-    {
-     "title": "' 안세영 각오해!' 中 왕즈이, '15점제'에서 쾌속질주…월드투어 파이널...",
-     "link": "https://www.xportsnews.com/article/2230382",
-     "t": "2026-12-19T12:12:00+09:00",
      "by": "xportsnews.com"
     }
    ]
@@ -835,6 +835,63 @@
    ]
   },
   {
+   "name": "엄지성",
+   "kind": "축구",
+   "count": 3,
+   "angles": [
+    "경기 결과",
+    "대표팀"
+   ],
+   "items": [
+    {
+     "title": "'韓 EPL 16호' 꿈 아니다! 엄지성 또 터졌다…2G 연속골→新 감독 부임 ...",
+     "link": "https://www.xportsnews.com/article/2230485",
+     "t": "2026-12-20T00:31:00+09:00",
+     "by": "xportsnews.com"
+    },
+    {
+     "title": "완전 물오른 엄지성, 연속골 작렬! '공격포인트 10개' 6골 4도움 도달",
+     "link": "http://www.footballist.co.kr/news/articleView.html?idxno=218093",
+     "t": "2026-12-19T23:24:00+09:00",
+     "by": "footballist.co.kr"
+    },
+    {
+     "title": "‘AG 금메달 유럽파의 희비’ 엄지성·양현준 소속팀서 펄펄···‘병역...",
+     "link": "https://sports.khan.co.kr/article/202612171638003?pt=nv",
+     "t": "2026-12-17T16:39:00+09:00",
+     "by": "sports.khan.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "오현규",
+   "kind": "축구",
+   "count": 3,
+   "angles": [
+    "이적·계약"
+   ],
+   "items": [
+    {
+     "title": "韓 축구 이끌어 갈 '차세대 공격수' 오현규, 토트넘 이적→PL 무대 입성...",
+     "link": "https://www.goal.com/kr/뉴스/a/blt433776f92a1a9fc9",
+     "t": "2026-12-20T01:00:00+09:00",
+     "by": "goal.com"
+    },
+    {
+     "title": "'오현규 전체 2위' 대한민국 오피셜 초대박! 유니폼 판매량 폭발…'특급...",
+     "link": "https://www.sportschosun.com/football/2026-12-17/202612170100105200008108",
+     "t": "2026-12-17T18:12:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "\" 손흥민 적극 추천\" 오현규, 프리미어리그 진출 가능성 사라지나...토트...",
+     "link": "https://www.sportschosun.com/football/2026-12-17/202612170100099790007677",
+     "t": "2026-12-17T15:25:00+09:00",
+     "by": "sportschosun.com"
+    }
+   ]
+  },
+  {
    "name": "LPGA",
    "kind": "골프",
    "count": 2,
@@ -898,48 +955,6 @@
      "link": "https://www.newsis.com/view/NISX20261217_0003913279",
      "t": "2026-12-17T15:54:00+09:00",
      "by": "newsis.com"
-    }
-   ]
-  },
-  {
-   "name": "엄지성",
-   "kind": "축구",
-   "count": 2,
-   "angles": [
-    "경기 결과"
-   ],
-   "items": [
-    {
-     "title": "완전 물오른 엄지성, 연속골 작렬! '공격포인트 10개' 6골 4도움 도달",
-     "link": "http://www.footballist.co.kr/news/articleView.html?idxno=218093",
-     "t": "2026-12-19T23:24:00+09:00",
-     "by": "footballist.co.kr"
-    },
-    {
-     "title": "‘AG 금메달 유럽파의 희비’ 엄지성·양현준 소속팀서 펄펄···‘병역...",
-     "link": "https://sports.khan.co.kr/article/202612171638003?pt=nv",
-     "t": "2026-12-17T16:39:00+09:00",
-     "by": "sports.khan.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "오현규",
-   "kind": "축구",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "'오현규 전체 2위' 대한민국 오피셜 초대박! 유니폼 판매량 폭발…'특급...",
-     "link": "https://www.sportschosun.com/football/2026-12-17/202612170100105200008108",
-     "t": "2026-12-17T18:12:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "\" 손흥민 적극 추천\" 오현규, 프리미어리그 진출 가능성 사라지나...토트...",
-     "link": "https://www.sportschosun.com/football/2026-12-17/202612170100099790007677",
-     "t": "2026-12-17T15:25:00+09:00",
-     "by": "sportschosun.com"
     }
    ]
   },

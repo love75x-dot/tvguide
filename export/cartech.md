@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-20 00:08 (한국 시간)
+갱신: 2026-12-20 01:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **현대차그룹 새만금** (언론사 38곳)
    - 현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…2027년 3월 착... https://www.webeconomy.co.kr/news/articleView.html?idxno=2422187
@@ -10,9 +10,9 @@
    - "한국은 돈 많이 벌어"…투자 압박하는 트럼프 https://news.sbs.co.kr/news/endPage.do?news_id=N1008900903&plink=ORI&cooper=NAVER
    - 6000억 달러 투자 진행하는데…美, 또 알래스카 500억불 거론 https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990085.html
 3. **관세** (언론사 32곳)
+   - 中, 한국산 합성고무 반덤핑 관세 5년 연장… 최대 24.5% https://www.newscj.com/news/articleView.html?idxno=3458892
    - 중국, 韓·美·EU산 합성 고무 반덤핑 관세 5년 연장 https://www.newsway.co.kr/news/view?ud=2026121920515723528
    - 중국, 한국·미국·EU산 합성고무 반덤핑 관세 5년 연장…20일부터 시행 https://www.gokorea.kr/news/articleView.html?idxno=889858
-   - 중국, 한·미·EU산 합성고무 반덤핑 관세 5년 연장 https://biz.chosun.com/international/international_economy/2026/12/19/YJGXM2NAZRH7JHIJTGKA3VJYNQ/?utm_source=naver&utm_medium=original&utm_campaign=biz
 4. **자율주행** (언론사 20곳)
    - 미국 자율주행 서비스, '드론배송·로보택시' 상용화 본격 확산 https://www.boannews.com/news/articleView.html?idxno=148043
    - 현대차, 새만금에 13조 피지컬 AI 밸리 구축…로봇· 자율주행 속도 https://www.sedaily.com/article/20128724?ref=naver
@@ -48,11 +48,11 @@
    - [법안돋보기] 배달 오토바이 막는 아파트, 배달비 더 낼 수도···배민·... https://www.womaneconomy.co.kr/news/articleView.html?idxno=262530
 
 ## 지금 IT 이슈
-1. **개인정보 유출** (언론사 21곳)
+1. **개인정보 유출** (언론사 20곳)
    - 웹젠 '뮤 모나크' 운영관리 서버 해킹 의심…고객 개인정보 유출 가능성 https://www.dailysecu.com/news/articleView.html?idxno=210367
    - 호반 H1 클럽 “불법 접근으로 회원 개인정보 유출” https://www.etnews.com/20261219000064
    - H1 클럽 “불법 접근으로 회원 개인정보 유출” https://www.etnews.com/20261219000064
-2. **해킹** (언론사 38곳)
+2. **해킹** (언론사 37곳)
    - 해킹 뚫릴수록 삼전은 “오히려 땡큐?”…증권가 “반도체 더 필요해”... https://www.sedaily.com/article/20128781?ref=naver
    - ‘53만전자’ 초유의 전망 나왔다…해킹 뚫릴수록 “반도체 더 필요해”... https://www.sedaily.com/article/20128781?ref=naver
    - 웹젠 '뮤 모나크' 운영관리 서버 해킹 의심…고객 개인정보 유출 가능성 https://www.dailysecu.com/news/articleView.html?idxno=210367
@@ -64,16 +64,18 @@
    - 구글, 경량 AI '제미나이 헬륨' 공개…가격도 낮췄다 https://biz.sbs.co.kr/article_hub/20000353883?division=NAVER
    - 구글, 저가형 고효율 모델 '제미나이 헬륨' 출시 …코딩·대량 업무용 http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5237215
    - 구글, 경량 AI ‘제미나이 헬륨’ 출시 …가격 경쟁 본격화 https://www.kbmaeil.com/article/20261219500010
-5. **데이브 다이버** (언론사 10곳)
+5. **반도체** (언론사 19곳)
+   - 앰코테크놀로지코리아, 송도에 2,661억 원 규모 반도체 테스트동 준공 http://www.newstown.co.kr/news/articleView.html?idxno=726102
+   - 800조 반도체 투자, 지역 상권에도 온기 돌까…낙수효과는 공급망에 달... https://www.jnilbo.com/news/articleView.html?idxno=90000095250
+   - 해킹 뚫릴수록 삼전은 “오히려 땡큐?”…증권가 “반도체 더 필요해”... https://www.sedaily.com/article/20128781?ref=naver
+6. **데이브 다이버** (언론사 9곳)
    - 민트로켓, '데이브 더 다이버' 공식 모드 지원 예고 https://www.fetv.co.kr/news/articleView.html?idxno=315688
    - 민트로켓, '데이브 더 다이버' 공식 모드 지원한다…이용자 제작 콘텐츠... https://www.sportschosun.com/entertainment/2026-12-19/202612190100111560008573
    - [A 게임 가 소식] 민트로켓, '데이브 더 다이버' 공식 모드 지원 및 신작 ... https://www.asiaa.co.kr/news/articleView.html?idxno=276880
-6. **반도체** (언론사 17곳)
-   - 해킹 뚫릴수록 삼전은 “오히려 땡큐?”…증권가 “반도체 더 필요해”... https://www.sedaily.com/article/20128781?ref=naver
-   - ‘53만전자’ 초유의 전망 나왔다…해킹 뚫릴수록 “반도체 더 필요해”... https://www.sedaily.com/article/20128781?ref=naver
-   - "해킹 뚫릴수록 반도체 더 필요하다"…'53만전자' 초유의 전망에 개미들... http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612190053&t=NN
 
 ## 최근 자동차·오토바이 소식
+- [추미애 경기도정 대해부⑫] 늘어난 예산, 줄어든 가용재원…경기도 새... (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726185
+- 中, 한국산 합성고무 반덤핑 관세 5년 연장… 최대 24.5% (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458892
 - 中 전기차 질주하는 한국…미국은 2042년까지 차단, 왜? (thescoop.co.kr) https://www.thescoop.co.kr/news/articleView.html?idxno=312703
 - 테슬라 모델3, 북미산 부품 75%로 ‘가장 미국적인 차’ 2년 연속 1위…... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184697
 - 기아 PV5, 글로벌 담배 공룡 '필립모리스' 뚫었다…필리핀 첫 수주 (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111289
@@ -92,10 +94,14 @@
 - 볼보, 유럽 핵심 거점 벨기에 겐트공장. 中 청두공장 지리그룹에 매각 (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=603145
 - EU, 한국산 車부품 '유럽산' 인정 또 불발…한시적 중재안도 난항 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2033122
 - 고객 따라 이름 바꾼 배민, 미래 좇다 삐끗한 메타…사명 변경의 경영학 (mk.co.kr) https://www.mk.co.kr/article/12237987
-- 중국, 韓·美·EU산 합성 고무 반덤핑 관세 5년 연장 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026121920515723528
-- 중국, 한국·미국·EU산 합성고무 반덤핑 관세 5년 연장…20일부터 시행 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=889858
 
 ## 최근 IT 소식
+- 샤오미 레드미 패드 3 중국 판매 시작…핵심 사양 거의 같은데 시작가 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184703
+- 갈라 게임즈 이더리움 브리지서 GALA 35억 개 무단 발행…시세 22% 급락 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184704
+- 앰코테크놀로지코리아, 송도에 2,661억 원 규모 반도체 테스트동 준공 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726102
+- 마법사에서 왕으로, 판타지 덱 빌딩 RPG '미리아샌즈' 최초 공개… 첫 글... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229335
+- 800조 반도체 투자, 지역 상권에도 온기 돌까…낙수효과는 공급망에 달... (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000095250
+- 클로드에 유튜브 MCP 연결하면 조회수 분석·예약 게시까지 하지만 영상... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184698
 - 엠비디 주간 71.92% 상승…바이오·정보 보안 주 강세 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797692776695832276
 - 코인베이스 포켓몬 카드, 실물 배송은 가능…디지털 증표는 외부 지갑 ... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853357
 - [비즈토크<하>] 내년 사업 밑그림 그린 삼성 DX…당면 과제 '수익성 개선... (tf.co.kr) https://news.tf.co.kr/read/economy/2403077.htm
@@ -110,9 +116,3 @@
 - 해킹 뚫릴수록 삼전은 “오히려 땡큐?”…증권가 “반도체 더 필요해”... (sedaily.com) https://www.sedaily.com/article/20128781?ref=naver
 - ‘53만전자’ 초유의 전망 나왔다…해킹 뚫릴수록 “반도체 더 필요해”... (sedaily.com) https://www.sedaily.com/article/20128781?ref=naver
 - 챗GPT 포 마케팅, 캠페인 1~2시간이 10분으로…다만 타불라 후기일 뿐 검... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184692
-- [2026결산/디스플레이] OLED 1위 되찾은 한국… '확장' 삼성D·'실리' LGD (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121814324438515
-- [시세] 수이(SUI) 하루 새 9% 뛰었다…0.6164달러 넘을까 (coinreaders.com) http://coinreaders.com/280010
-- MS 익스체인지 서버 노린 '네메시스' 공격…패치 나흘 뒤 랜섬웨어 배포... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210371
-- 소닉월 원격접속 장비서 인증 우회 취약점 …악용 시도 정황에 패치 권고 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210369
-- '모두의 AI ' 출시 사흘 성적표, 내년 GPU 예산은 이용 실적 따라 나눈다 (platum.kr) https://platum.kr/archives/301678
-- 웹젠 '뮤 모나크' 운영관리 서버 해킹 의심…고객 개인정보 유출 가능성 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210367

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-20 00:08 (한국 시간)
+갱신: 2026-12-20 01:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '나혼산' 1년 출연 후 사라진 아나운서…"재출연? 꼭 나가고 싶은 건 ... (기사 1건) https://news.nate.com/view/20261219n11554
 - '굿파트너2' 권해효, 장나라 친부였나…엄마 장례식장 찾은 충격 엔딩 (기사 4건) https://news.nate.com/view/20261219n12161
@@ -7,7 +7,7 @@
 - 송혜교, 이렇게 아담했나…"만만이랑" 공유와 설렘 유발 '덩치 차이' [... (기사 1건) https://news.nate.com/view/20261219n11340
 - '얼짱' 유혜주, 둘째 출산 후 달라진 외모 의식했나…통통한 볼에 "띵... (기사 1건) https://news.nate.com/view/20261219n10775
 - 유시은♥이관희, '민폐하객' 논란 후…'3천만원' 명품 커플템 플렉스 "행복... (기사 1건) https://news.nate.com/view/20261219n11610
-- 키스 전 가글 주는 깔끔남 이규한, ♥솔비 치실 대신 해주다니 "귀한 손으... (기사 2건) https://news.nate.com/view/20261219n12227
+- 키스 전 가글 주는 깔끔남 이규한, ♥솔비 치실 대신 해주다니 "귀한 손으... (기사 5건) https://news.nate.com/view/20261219n12227
 - "내 인기는 거품이었던 거야" 쌈디, 콘서트 티켓 판매 부진…기안84의 폭포... (기사 1건) https://news.nate.com/view/20261219n11142
 - 이혜영과 40억 빚 공방 이상민, 녹화중 돌연 코피…강호동 "최근 고단하구... (기사 2건) https://news.nate.com/view/20261219n11886
 - '불법 업소 논란' 대성, 310억 논현동 빌딩 9년 만에 3배 '껑충'…약 960... (기사 1건) https://news.nate.com/view/20261219n10930
@@ -17,21 +17,22 @@
 - '이혼설 부인' 박성광♥이솔이, 데이트 투샷 포착됐다…서로 어깨 기대고 ... (기사 1건) https://news.nate.com/view/20261219n10558
 - '고졸' 이영지, 영어 말하기 시험 최고등급 받았다 "오픽 AL, 자랑 맞음" (기사 1건) https://news.nate.com/view/20261219n10353
 - 이현이, '대기업 부장' ♥남편보다 잘 번다…경제권 분리 "얼마 모았는진 ... (기사 1건) https://news.nate.com/view/20261219n12117
-- '이혼설' 29기 정숙♥영철, 6개월 전 '주말부부' 답변 재조명…"분노분노"[... (기사 2건) https://news.nate.com/view/20261219n08107
+- '이혼설' 29기 정숙♥영철, 6개월 전 '주말부부' 답변 재조명…"분노분노"[... (기사 3건) https://news.nate.com/view/20261219n08107
 - "진짜 허니제이 맞아?"…센 언니 벗고 '청순모드' 파격 변신 (기사 1건) https://news.nate.com/view/20261219n09711
 - '가난 코스프레 논란' 도경완, 결국 입 열었다…"형편 맞게 구매하는 것, ... (기사 1건) https://news.nate.com/view/20261219n08538
 - 양기웅♥박채연, 대놓고 '럽스타' 하더니…내년 1월 17일 부부 된다 (기사 1건) https://news.nate.com/view/20261219n10786
 
 ## 최근 연예 기사
+- ‘전참시’ 강주은, 치즈 전문점 양젖버터 홀릭 “너무 맛있다” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZMHJHYWNkaURFemVGS3ZmZTZpZFZVb091YmFreWFaSE5FMDd0ZkZEaklyM0Zaa1BsRWdqY2x5eXpsWXN2MW9KMW96ZmR1UVhUN1VEOTZJd3JTZjdRTld6THBJUEpBZw?oc=5
+- [오피셜] 일본에서 ‘작심’ 공식발표 “강등되면 은퇴하겠다”…17년 만에 J리그 복귀→가혹한 시험대 자처한 요시다 마야 ‘파격 선언’ (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFBVYlJCcDRoQS1yR3NyX0JGYjZfbmVyUFRUYkNoc05EcFJxMDdxX3FQLTh3eG8yQ3l0bG5iazhyb0k3djhoWm5MWVBzUGdOeFVNTnhPY0JHYi1kdEctLUZmV002NVZ3NkV3Q1pNeS1wSTA?oc=5
+- 솔비·이규한 결혼 앞두고…매니저에 1200만원 시술 선물 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFA0Z0hXeUJKeFIycld0bXFBa0VQWk92d3dvVldIa0lnTUQxS1FZNXJaSU1GNjlfNHA1aUthd2NkRGdCVHBacjN0SkIySQ?oc=5
 - [TF초점] TV 예능發 음악의 종말 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKOVZUbUtLdm1SdlZ2WllWTlNpYjF0SUc3Qk9selJsaTJNUWhnQ2J2aWdpN0hNUk94dFN1SzFBM3F2MEotU3Q0U29PTlFsY3VyZjg0T2VZZ3R4WFVp0gFXQVVfeXFMUGVLUHlGMmM5dHB5eEZGb1pfYVpvTDhpWG91NlZiRmt4RW9nb1o1eW5DVklza2ZySDNMVTVHbjBwb0NTaHFiZW0wdkxfLVFCUk1vTDBkU0M4?oc=5
-- 장나라, 25년째 일산 10억 아파트 거주…수백억 수입의 행방은 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE04MXlPZUtOdlJvcWdNZHc2OTV5VnpyZlFKWEE3SmQ3T09HNVpIa0xncjh3TGVhYVlQcThqSkN0UWczT21wZzE0MWw0YkRScHJhLUxKQVNEaktkMFJnTlBnNtIBeEFVX3lxTE5yUUFaa3dqRnROZVNhdWJHYVhCaDFLWVd5T3ZpNzlRMUZzWmJ4Y1N3Nzc1dWJQMFMyalBaclRudHN2bHpYRk1IMTJmUm1SWURNS0RoUG1CTktaaW5kNFk2c3FycEl4c2MwMTNSSkRYd1pYWjNXVmkxWA?oc=5
-- 유재석 '핑계고' 시상식에 톱스타 뜬다…주지훈 "여기가 오스카" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wcXBfMV9rbUFhbUtJaG5xQlB3aGZuRkdrQUZheEhaSHFVWEYyd1FLTl9WNFJrOVlNeF9RUTJBUEdJZ1ZrQWZoV2l6Z0hnYVJQd005Q2xZYldrY29QWDlFbdIBeEFVX3lxTE1sekxuYU9BQ0VmQm1ua1BjMXFOMmpydzJWQ19Nc3dnM0Fna0VxSUk1dk9EVElaWW91VHJZVndLMUgwc084TEtzVXoyQURkNmEwaUJPQ2xZU2hxdWNRdk9yZmJaTVc2VXhnTmJLNkxsVVZjb3BGc0dWVA?oc=5
+- 유재석 '핑계고' 시상식에 톱스타 뜬다…주지훈 "여기가 오스카" (뉴시스) https://news.google.com/rss/articles/CBMieEFVX3lxTE1sekxuYU9BQ0VmQm1ua1BjMXFOMmpydzJWQ19Nc3dnM0Fna0VxSUk1dk9EVElaWW91VHJZVndLMUgwc084TEtzVXoyQURkNmEwaUJPQ2xZU2hxdWNRdk9yZmJaTVc2VXhnTmJLNkxsVVZjb3BGc0dWVNIBeEFVX3lxTE1sekxuYU9BQ0VmQm1ua1BjMXFOMmpydzJWQ19Nc3dnM0Fna0VxSUk1dk9EVElaWW91VHJZVndLMUgwc084TEtzVXoyQURkNmEwaUJPQ2xZU2hxdWNRdk9yZmJaTVc2VXhnTmJLNkxsVVZjb3BGc0dWVA?oc=5
 - ‘그알’ AI부정행위, 실밥카메라·골전도 이어폰 등장...“전문 업자들 있어” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XZzY5TVRCakY0MXhYUEtHSEwwcENhMUtIRTNlRFFPZnp6ZUl1bFQzZlZFcWpuNVEtMnRNQW9nWmViaGdhdHZqUXA0NDRPdzVtTEhKNkZqODI1UmJDVDFGbmJDMXhRQQ?oc=5
 - ‘그알’ 리트 만점자 故이진우 “투고 아무도 안 받아줘...다른 무대 필요했다” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oS0ViZ0hhempldENSWjdvTWp5cTBMR0c0aXZFMEEtZWtiOENGZ2QtaXhNcjlvZ2dqbmluVlQ0TmZkQmhMYzlKZW5WYnE4d1F6dC10VTc2RWcxcUlHNUU3U3ZPMVNCUQ?oc=5
 - ‘LG 다승왕’ 임찬규·손새은 오늘 결혼…손나은 친동생, 5년 열애 결실 (이뉴스코리아) https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zQk82aFFjRzNKQ1dINDBXamI3NmxfT3M1eUt6d2RUZWtwVHQxTjRGOC1VelNGdGdFeFlJY0hnU0g3eFZ1MFhUay0yWDBMSWM?oc=5
 - 이성민, 아리크 전면전 지휘권 잡았다...“바람처럼 이동해 번개처럼 때린다” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLbTRJTkphV2VDTGVQV095VGQzR3BmZXpvcktBQWlKS2dmSTd1QWtCcHpmMzFyZWF3ZlRjSHk0YnVLRHdGajJ2S2J1RjlyclA0R29HMUNQWkNOVzZnMmNWNVpvSnlHZw?oc=5
 - 솔비, ♥이규한 '오만추' 거절에 "꺼져!" 했는데..알고보니 쌍방 "사실 사랑한다고"(전참시) (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxOSWh3aklTbWxyVGtfbHdGcjZXeHhMY2hXb1Fjb2Q3dVFGeVhXTUtUU3dUTkxXdmJlMXlUMW4yc0otcXhXQzBZT3pyMGh3cnRKQ05HVUlBQ0lLR1lEN3ZybDJnRTBPX1BQSS1UU2tUVEhnZ1FFanE2YjRPeXBJM2pwYm55Qlk?oc=5
-- 굿파트너2 : [눈물 엔딩] 장나라, 엄마 장례식 홀로 지키던 먹먹한 과거 회상↘ (ft. 권해효) (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTE9BRW0yYWNwYnRHMktQVUxjMFdCQTdxN0lvZ1FWRFBpQ2s3eFJKUEVtSC1HSXAtbjE3VXh2SHlPeV8tWkhlUkJrMlRlUnU4OGZlN09zU3VKY0JPaXF1RjViWUpXSThxRlFvMFNiNjRVb25jN0o1eVVR?oc=5
 - 굿파트너2 : [11회 예고] “선 넘지 마시죠” 장나라, 리봄 건드리는 권해효 향해 단호한 경고 (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTE0xUi1Fc3JXTjNPLUZkcHVvN3B2dVgyOW5wTTc2bFViTHlKcFlRWjFvaERsTGhoY19IWWZHQTRTTnVFdkJ0RjBORDY1Ymh3WllWX3VuUHJEZXhiakRDTkR1d2poQU4tR0hlcVlMUEg3anBmazFxMkJN?oc=5
 - 교통사고 두 번에 드라마 하차…이청아, 10개월 만에 '벌크업 인간' 근황 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE9ta3FobzVxdEY3cFpQS2pqVGlKTDRieUxMc1RZeXN0OVNieW1QRXdySGo3eDFkeDdiNHlCQ3BSVXNIVHNzWFB5Szg3TmdhQVNtWHpwYk9UVFltNWNqTUJaS2gtWUNGNEhFbkhZRHRqU1BYVFnSAXhBVV95cUxNb1RvaHk0ZDl1WnU2ZHZXcHRHanJiQmM2Y2NuakNVX0xleW8tcGVVNUpZb3lVVTk4V1NveElUWlp0MEYwbHRTRGhyN2Zyd3N4ZFVPdFZ2bTlHSEtHZU4xOWYwNk5LSzE1Q0hYWHU2YW9Kc1JpdVAtSmY?oc=5
 - “지키려는 마음보다 센 건 없거든” 장나라, 자본 편에 선 박해진에게 날리는 한마디♨ (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTFBIQ056VGlaZVBLQ0NxQlh2Z2lIWHZ3TzVCU3JqTkM3NUdmZjNEODJ1UnpBVXBjM0hMVjlDb0p3Unh2T1JxTHFYY3RrZGIwM28wcS1EZDM5RERGWGtlOVJjMWU3UF9IUUsxNVoxOVo3ekMtNzB6a1lN?oc=5
@@ -45,11 +46,10 @@
 - 김혜자가 살린 ‘립스틱 짙게 바르고’…임주리, 역주행 비화 공개 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFBqcGN2Mmt0MHF3dnZrbzU4VkZ4Nm9BX055NmdIdXdkNkk0Tm4xOEJJZEVjb1FsRzk5NDhRUDJHRjdUSFFBeDJLTlBJeDhwMzJsSUJnUF83b3c0X2VMZkZNRFV3LWU2MUR4cVp3eWpR?oc=5
 - 김연아, 돈 벌려고 애쓰는 ♥고우림에 '측은'.."애잔한 눈으로 쳐다봐"(불후) (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxPcTdwdmJYRGhFVE1XNFk0UVJnXzJ1cW9rUkNYeG5lLVk0NW9RZ19RcDZSM0VwM3hiNklMZnhXRndoNzdpMGdGVTIwVE94SlpIcFJBbEZGd1ZLblluU3lDd1FGMldDV3NiOEd6WUU0VWJ2S1UyczRBaHRGN0toYmRfSHp5TzI3QUxLT3h5cDQ0LXdwN2_SAacBQVVfeXFMTWVmNkk0NE1oNDVISkZVSDV0Rkw3SS0wZDJxX2FpUUl1R2dNR2dWRW9HcU1PTkRlczJDRGhzYlB6YnViT2Rsc1EyM3hPc3pDRW8yeGRNRDZKc3BRNFVEdjY4NkJfY3hSaGVRd0FQZ0x4eFlkcmxDcEx1WWtwTVdZbVpWQjNyM0JoNGpSOHhWbVhYZ29tSWVOZWVuNWx2V200R1hTdWJjYlk?oc=5
 - 장나라, 양심 저버린 박해진 변론에 분노 “볼수록 엉망” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5heEtBdjJNVzdrZ2VhbHAwQXlUUTFENkZ0bmd5TnZYdVlPb2tuazJRVC1qVmgzV2ZqaVFKRUtuTURPT3d1WUtGNGtlaU52bDhPamNtWFA4NHhFOTFvUzJZeXBGV3lqZw?oc=5
+- ‘신의 구슬’ 안보현·이성민, 산악 지형 유인 작전 결과는? (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE8tRnphV2sxUWxfaGJXcU1vT2VPSjkzSEVuZmh0WUlEMWNyNDNncGpNZEpXRnQycGVqMkZkRmI3TjduTEl1clhxY25XUnlidDdvWHNUWXBzLWFMdUNlV1pydzhYSXY0S2pKdDBMN1N3?oc=5
+- 정은채·김충재 결별…공개 열애 2년 9개월 만 "서로 응원하기로" (이뉴스코리아) https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kQXlwWXJiRm1paEw4SGd6VlVQMFVnNWlUWjN2M0NxaDBrYzNIT2Q3Wjd5Q09BcGt0NkhkcUlPQjhMNHV5U0N2cHo0TnpReFE?oc=5
 - 허경환, '애 없는' 남창희에 "육아한다고 고생한다" 대환장 인사 '초토화'('핑계고 시상식') (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFBSSzlvUm1Ib0hWSXZRWERaTDNCWld2al9paTRQdHlVZ2lFa016M1k0R3NWU1RwU05GT21lNVdid0tMTnhFOHYtTF9fcWh1S0xwT0tlSnZfWWtVRDd6dWV6UENvRnAxVjhXWlpwdk5PMTU?oc=5
 - ‘굿파트너2’ 권해효, 판사 퇴임 후 장인 대형로펌에 초고속 취직 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvb29UT1FXMVFjN2c5WFhiV2NvbTQyYWprMnFLTTN3amR1Zkx3NGNTMGw3NlUxZWpCU2Y4TVk4TXN4WHAtYloyd0dkeW9MZ3pfX1Q3TmVMU0tzajU5RjNGYVpkY19zZw?oc=5
+- 환희 母, 청력 이상 고백 “‘살림남’ 출연하면서 희망 생겨” (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE43STFBSjM3S1A2aVRRWVNfTWtsTHlZNjNFOUlBcjExVHRXU1NnZElXWDZIS3pJdGNhMmdTeEhoR3QtNVZEZThLcUd5Vm51Q1lOcEU4T2k2WVhFODdNRGY2TA?oc=5
 - `의사♥` 박은영, 남편이 하석진 닮았다더니…윤남노 폭로 "지석진에 가까워" [아는 형님] (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ybmhaUXBZZFJGVWowU0dIWU8yX241NTNlYUI5NDRvQUhlQzV3amxRdGM3ZVpDUTlIZjdEM29wd1dPM3h1UVBOT3dtc0FEMmpmNU9TbV9WWTh2TVhVNWpKcA?oc=5
 - '나 혼자 산다' 김민, 父 유품 오토바이 타는 이유…"마지막 반항" (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE1GZDhNUU5QWVNUcVVLS2NWTThTU0ZGV1dmMWUycEppMHhrcFk0NUgtTm1FeUNjdWVwRDdmNjR1MmEtV3RGLW9qdTBEd2Vtd0RpOVViczBrRkItWVhTQ083cUpjbUpvSnc5aWg5dEJTYmRSZnfSAXhBVV95cUxNcTN6MG4yYkhoRmlqd2ZCXzNhWjVIeUZxWFVETVI1NkE2Nk0zNG5ZZWRqWU5QYlhHMjlYdlFjYUFJVTVGVkdkOXBvbUZKSERDNnBGYmE5VmkxQnRYWUZHVVFrbThUaENrSnE0cVAxLUhvLVBIMDdmbHQ?oc=5
-- ‘문무’ 김강우, 이세민 밀약으로 진덕여왕 설득 “복식은 한낱 껍질” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rbFhEN3JjbXhSbmtrMUEtOUhxM1p0QXdfbVk0aHkzMjFVVngwMjZ3dDVzOEh0cDdNcWhFTDcyOTJxSjN0ZURnV1VteFctbDZzLTQybXBMMUdiMFZSdGF4QzRXRGhtZw?oc=5
-- “13년 만에 서는 무대”…베스티, 전현무 합동 안무 뒤 엇갈린 반응 (www.diarypoint.com) https://news.google.com/rss/articles/CBMia0FVX3lxTFBwLXd2cDJnazFRM1Fsdno0UllHSm51bWhTS1Vsb1c5eWJ6MUkyN1VtenhhTlNKcWtXbnJMaWZrZ1VjLUdzblRVcnRLX2NPOWs5VktYRHdabEZJM2ZDLUNHSm5PN0JlQkY2R29F?oc=5
-- 환희, 플투 안산 공연 취소됐는데…“밑 빠진 독에 물 붓는 기분” (살림남) (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KTHNrRHc1d1NVMnJ2OXNsX3hpVTBnVXkzVVI3blJfSjFSQlh5MGJnQzhMVGhWc2pIVGZMT3N6eGpNUDFBRkFOOVN6VWtDOHVIZ2tLUElZYnhSbDlBRFZiQw?oc=5
-- “사진 한 장이면 충분”…SSG 정동윤·전 치어리더 강지은 ‘열애’ (매일경제) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jYUJSQVFaTjByUXFRX3RTNHRMODB4cUY1VGxWdXkxQjBXT2NYRDRBSTdCNk44RG5RZmpySTAtSXJmVTI0NzZOcEM0OU42YUpkTDdvXw?oc=5

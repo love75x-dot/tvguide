@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-20 00:08 (한국 시간)
+갱신: 2026-12-20 01:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 189건) · 많이 다룬 방향: 추천, 주의
 - **난방** (계절 살림, 기사 71건) · 많이 다룬 방향: 절약, 주의, 추천
@@ -35,6 +35,7 @@
 - 할인행사: 블프, 넾다세일, 십일절
 
 ## 최근 리빙 소식
+- [위키꿀팁] 두부 개봉 후 냉장 보관 며칠, 물은 매일 갈고 '밀폐용기'에... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184702
 - 국민사위 최민수, 장인·장모 모시자고 ♥강주은 5년 설득‥합가한 집 ... (newsen.com) https://www.newsen.com/news_view.php?uid=202612192253376110
 - 이현이, 워킹맘으로서 뿔났다 "살림 안 한 티가 나"('동치미') (osen.co.kr) http://www.osen.co.kr/article/G1112925414
 - 이현이, 장식도 없는데 트리만 228만원…럭셔리 쇼핑 중 '화들짝' (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121921283951324
@@ -54,4 +55,3 @@
 - 보일러 온도 올리기 전에 ‘이 버튼’ 누르세요… 난방비 금액이 달라집... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183839
 - 배달받고 남은 보냉백 양쪽 끝을 접어 보세요... 살림 고수들은 이미 이... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183374
 - 긴 롤케이크 상자 버리지 말고 가운데 부분을 잘라 보세요... 살림이 확... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183124
-- 딸기에 핀 ' 곰팡이 ' 조금 잘라서 먹었는데…'이럴 수가' [건강!톡] (hankyung.com) https://www.hankyung.com/article/2026121903297

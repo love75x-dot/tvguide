@@ -1,11 +1,10 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-19 16:44 (한국 시간)
+갱신: 2026-12-19 17:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 이서진, 한지민 태우고 가다 렌터카 차 사고 "작살났다" 무릎 꿇고 사... (기사 6건) https://news.nate.com/view/20261218n29899
 - 베스티, 13년 만 시상식 무대 후 '역대급 감동'…"행복하게 해주셔서 ... (기사 3건) https://news.nate.com/view/20261218n29424
 - 장나라, 권해효에 15년 전에도 당했다…혼인 무효 판결에 또다시 참... (기사 3건) https://news.nate.com/view/20261218n30275
 - 이정재, 민낯 이 정도였어…? 피부 트러블 공개→"인스타 공구 같아" 엇갈... (기사 4건) https://news.nate.com/view/20261218n24714
-- 또 실수?…지드래곤, 치어리더 영상에 '좋아요' 빛삭→이주은 등판까지 (기사 1건) https://news.nate.com/view/20261218n23658
 - 하정우 장가보낸 김용건, 브뤼셀서 남의 결혼 축하…80세의 현란한 몸짓(그... (기사 6건) https://news.nate.com/view/20261218n29723
 - 차승원 "'천천히 강렬하게' 출연 이유? 대본의 서사가 너무 좋았다" [RE:... (기사 3건) https://news.nate.com/view/20261218n30352
 - [단독]정은채·김충재, 열애 3년 만에 결별 (기사 5건) https://news.nate.com/view/20261218n06434
@@ -14,17 +13,25 @@
 - [TD포토] 하정우 '혈색 좋은 새신랑 얼굴' (기사 2건) https://news.nate.com/view/20261218n25157
 - 배윤정, 완전히 딴 사람 됐네…살 빼고 안면 거상 수술 '확 달라진 근황' (기사 5건) https://news.nate.com/view/20261218n30033
 - '43세 모태솔로' 장한나, 눈 얼마나 높길래…"지식 부족한 남자 용납 ... (기사 1건) https://news.nate.com/view/20261219n01902
-- 이창섭, 젠슨 황 사임 후 엔비디아 매일 샀다…"주식 손해 잘 안 봐" (기사 1건) https://news.nate.com/view/20261219n02086
 - [단독]유재석·유연석 또 쉬어간다…'틈만나면,' 내년 1월 시즌5 마무리 (기사 1건) https://news.nate.com/view/20261219n01767
 - 김정현 MBC 아나, 자사 공개 비판…"당연한 이야기를 못하나요?" [MD이... (기사 1건) https://news.nate.com/view/20261219n00627
-- '홍콩댁' 강수정 맞아? "돼지야" 악플에 뿔났다…20대로 확 변신! (기사 1건) https://news.nate.com/view/20261219n00339
+- '홍콩댁' 강수정 맞아? "돼지야" 악플에 뿔났다…20대로 확 변신! (기사 2건) https://news.nate.com/view/20261219n00339
 - 의사♥40세 개그우먼, 결혼한다…'하관운명설' 반응 폭발 "닮았나요?" (기사 1건) https://news.nate.com/view/20261219n02506
 - 레이디제인, ♥10세 연하 임현태가 사준 2700만원 시계 자랑 "오늘이 제일 ... (기사 1건) https://news.nate.com/view/20261219n04003
 - 얼굴은 거상수술, 복근은 선명…46세 배윤정 "운동만으론 쉽지 않았다" (기사 1건) https://news.nate.com/view/20261219n02478
+- 유깻잎, 1년 6개월 만에 가슴 재수술 후기 "10000% 만족, 모양도 진짜 ... (기사 1건) https://news.nate.com/view/20261219n04193
+- '아옳이♥' 한의사 김형배, 수영장 복근+대흉근 사진 공개 후 근황 (기사 1건) https://news.nate.com/view/20261219n01711
 
 ## 최근 연예 기사
-- '51세' 안젤리나 졸리, 전남편 브래드 피트는 회춘했는데...새치에 선명한 주름까지 '급속 노화' 근황 (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFBTaXFlS3c5UHcyYkNTdnJEVF9nSXMwU2F0WXVsUXdPVnY3bnYyckhIbFJrZXNvZjhzcnFmMXNCTVV5U3VLM2p5RFQtY0w3RTcxUGxVZ2NjajdOQ1gtN1ZBSm5COFJaMTFGYVZmbVliUmQ?oc=5
+- 야구선수·치어리더 커플 탄생…SSG 정동윤, 강지은과 열애 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EM2gydlhpRjhWUmI4d3l6VFJZaGZRNWVnb1Fpek9GTjBibWJPLXVGTWx4UUhmYVRueVN1Y2NRMTRjeW1YZEcyMkowelVUcjVUOUVMRVVlaUQyQTJtWWN6ZtIBeEFVX3lxTFBmMzZEYkFJMThaTGNBbmMtem5mVi15ekdPYjZJM2drQzZ5dnBITUhNNjF0SFotLXhOS3BmU2Q4d0V6NjRQRWpGb3AwVlB4Z0dIbGVzSXUxTFBtd0p3UEEyNUZRQ2J2aEtVSEFBdzc4N1hER24zS3pzZw?oc=5
+- 손태진 베스트 OST 44.68%로 1위…라이즈와 43,978표 차 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pekdnWG5PSG0tTFJueVR5NVYwNDhWYUxMQmU1bm1TemNVT0NvSWdhRDR2bUpDUlYzSjJYaGV6ZVdzRkpGejdOd3NGYTZJNXZ6U1d1cnFB?oc=5
+- 양기웅♥박채연 1월 결혼, 1년 열애 끝 결실 "30대에 시작된 첫사랑" (조선일보) https://news.google.com/rss/articles/CBMilAFBVV95cUxQSDRnN2RzYXNCVTN6ZndBOG53TDlQQk1nTHUzSzliOEJuY2hwbFpiM3hzMEFLWFk3cDRmMFBVRXdUZGRaWGxUcHRlSHhvNnp4WkhWVmdPMzhLVDExbHBuNFR0b2xKOHNXdmU0OExDWjFHbUY4ODJqLVc3cjJzVDhsZWVCdEIwRW9odzFoU2FscWl2X1E5?oc=5
+- 홍종현, 반려견과 새 예능 인증샷 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE5RTmtMOWpsUldkcVZVUFItUzVjZVNrMmM1TUNYUWdYSmJkT3N5d1dSMUI4anVPcjA0NUhzZjZsaldVREcxaU9ZdXVORlBCYzlTN0V1Nm5QdTZ0dm9KS01PQUY2S0k1Zm1LNHN2dGk1d09zdw?oc=5
+- 김우빈, 드라마 기프트 5화 야구장 현장 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE03MUNGM2l0R2J1S2E0a0F3bWx0WWpzRkZ1cWlpWHduNzEtM0RRRnlTTThxUTlpQmUzdUoxdm1kNnRSLXNQdC05Unp3eHBlZUNReFB0MEtxLVVlbWxLNUZCVi04UjM5clVsODJIM2ZaM1dTQQ?oc=5
+- 태연, 논란의 열애설 후 집순이 됐다 "스스로 고립 시켜" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxNclo2UFdTU0k3UW83UGFRVnNvOUd4NUk5ZkVENGFnOHhjcWFVOFdNNGRGRmJXMFgxbFN5TXFIaG5xOU9TZk55RnBPOEh4OHlmOHZFanhnbWozbDJXaHZXcGhMY2ZUVDRER01uWTMxVmI4aXFIVjMwcEJrWWdPRUlTcHBUdms?oc=5
 - 크래비티 민희X형준, '아두럽' 맹활약 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE95bENtVzFFR1FKOFFPaXlpM2I5NzdHSkgtTzlqYlFYeG1yWGo4Q0k1emREMTJaMC1VV2JPRlZiWnAxelFJX0FqZndYbGNjQU9Yb1d3ODJ2c2JWR0xmQjNNRm16Sjk?oc=5
+- “레드라인 넘었다”…‘듄: 파트3’, 中 개봉 앞두고 시사회 돌연 취소 [IS해외연예] (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yX3BpQ3pabWcwaENQdUJZTVhSblp0cG9ucS1yZE02ak5KWTBNbGtUYlBQbHgtS3RnOWJ4TFlWVUZfWllCejkxUVpzSGRwRFNHaTRyaVpwdjBKY0k?oc=5
+- ‘나인 투 식스’ 강원도 출장 메이킹 공개…시골 댕댕이와 찰떡 호흡, 케미 가득 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE11dUdLQlpFUzNsQjM4QmFrcnNfS3BWa0xvLUYzeWItRThvMzhHVUp4NW5sWVNVREtoemc5b3dGaUZqT212dldzYnRtdFFEZVFFUkFqWHZn?oc=5
 - 배우 김민, 고성 산불 확산 막고도 공 돌린 사연 (스페셜경제) https://news.google.com/rss/articles/CBMibEFVX3lxTFBBa1hvd0trOENFYVB5eGJMTk5mNlZEZlVwUkQxalZJNGNUQVNkdVNDc2VlREgxSDFpdi1MWU1uMXBYM3J3ZkstX3ZNZnZkdVB2dGdqMFliaGpleDI3Y0xINmVtd01sMEQ2REY1WQ?oc=5
 - 식약처, 마약류 중독 회복 그린 웹드라마 ‘오늘 하루만’ 공개 (간호사신문) https://news.google.com/rss/articles/CBMibkFVX3lxTE10anQ1cjNSV3lmUlcwdlAyWW9kWHpoUGN6Tzh2bUEyTFg5cldaUnRqN3hTUWR1M29DZnJTSmJEb01GclljT0ZLQ1JFMWRnLUFGaTY2Q2NGZWtMNGwtOVVlSXRTclhUNm11YjFTd2ZR?oc=5
 - SBS 드라마 ‘나인 투 식스’, 일과 사랑 사이에서 찾는 행복...박민영·육성재·고수·주현영 출연 (한국강사신문) https://news.google.com/rss/articles/CBMicEFVX3lxTE83T1VmN1VLdV9wRFNwRFZOelBrQjZrX1I2SnVPVjZ3aUFlRnd5TUkwU2l1UXZVdk9wODFSdzAzR1FJNGJZbWxfT0l6YmVYc29vSVZGcHlETW5uMF95WmYxeHdnOTBnNUlSbGpUWHdLRHU?oc=5
@@ -34,7 +41,6 @@
 - 김혜수, ‘두번째 시그널’ 촬영장서 빛난 40년 내공…현장 비하인드 공개 (전남일보|진일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE1iSHVVX1NaQXIydndEbXZiT0p3RWd0ZW0xaXVMWEdFWXNBVldUYnZVUzZPNjlwR1B4Q2tROW40SjlhWU5GMHE3VVRaMkpLeUtETjBycWFEOUhHRW1fZUwxRmVseHNJZnF2Um51X3luWQ?oc=5
 - ‘역사 왜곡 논란 사과’ 아이유 변우석, MBC ‘연기대상’ 나란히 불참…대상 누구? (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE5JRTlFSy1URTNJTDd6aWJNTDVCYnRnU2hkYzNRSE1iaUxETzNTcFZ2eEpPR3loOHpFajhVcnQtMXo4SHVwQU5Rclp1ZW92dUtLMWVaOWhYbmc3b2VvZS1EaXBnY0prNE9EUVFKTzFoU0V3OHk2d1BnMmhxSQ?oc=5
 - ‘해리 포터와 마법사의 돌’ 드라마, 크리스마스에 결국 온다…쿠팡플레이 독점 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rXzNPNmU3WFhyZjkyT0FrSDNxcHQxblFfZjVHcENRSG4wZFFCendCTmQtSi1sak9oanNKMmZ5Wjl1a3NpQ1BBd2M1WDl3NFk1M0ZXQVBR?oc=5
-- 양기웅♥박채연 1월 결혼, 1년 열애 끝 결실 "30대에 시작된 첫사랑" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ2FiRmp6VzJhOU5mUDhhRnY1QlotMXNnWnYwNjNrM2FSUEp5U013WC1rRHNiRUJZdTNrQ0lDRTVwYzkzQTctUTdPM1JWUEFyNnJVbnNhQXpERTFWRWl5aVFNeUZkQmtyenlYMnQ0ZVV2eFFQWVd1OVJWRnVJd0M4QTQ4N2g?oc=5
 - "출산 후 다이어트 주사와 가슴 수술?" 충격 가짜 뉴스에 법적 대응 예고한 리버풀 선수 아내 "슬프고 분노스럽다" (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFBpSm5CdkVzUURUVXh2MEV3Uzk4bGNhUHFKT0c4aVpMN0JyOFBORUJfeGpSMVhlTVg5eHp5dlFLcGwwQks3bVF3Vk9qMTBHTXpkdGxsdTQ1MEZsWmFzY21JcE9UTWZFRWxmLVBFMWFiTzg?oc=5
 - 던, 장기 열애 끝내고 바뀐 이상형.."고양이상 좋아하는 줄, 웃긴 사람 좋아" (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE03cHl3MGlQdmFIcEVhejV3RE9IT3MwaVN4U1BIeDNGM3BFQmxOYUhBMjJnU1dPOEJVcnB3VmVQNGFMOTN2UWVvVlhIaWtLTElMc0VTQ1E4SkNTd0dGQnlRLUdISVpDQUUzRTE0c3Zkd1hmOW8?oc=5
 - 던, 전여친이 하필 연예계 대표 고양이상 "이젠 웃긴 사람 좋아" [핫피플] (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxQWGM3dlE0am5YS0tQOE1nR1NNRGgxWkV0QlBMQ0g4OWV0R0NseWJmTUlEZjNNR1Q2LUFLdFpQQVhWd0ZVZkRfZ0dLVTNkRHphU001MFpBd1hfcDktcGFYQVBQekt4azRwY1hXeDBkbTNmZm44TmEzd0ZsUDctZHY5S2FuNWVGYmUwNFZ1NGhYdkdtREXSAacBQVVfeXFMTTJDSzhVNnFXZHEzVTZFLWpRZTVrTnJSa1Zua2ltY1VxMWhUU2pja1VwOHU2cTBfOTJzMVhXWml4bkU0WFZEWmxfdVZxYlQ1YlVKZlhOaUZXWUw3VGNxb1RoU0VqVUE1OGJFY0hwdkwzNkRCd1ZUdUd0RklZTkY0Zml1VTFJa3p6a1BwUE13a0VTbzlWWm1kNm9jQ2FwamhoNVVpWUlubVU?oc=5
@@ -47,9 +53,3 @@
 - '굿파트너2' 장나라·김혜윤에 닥친 위기..권해효 또 '은밀한 만남' (스타뉴스) https://news.google.com/rss/articles/CBMiggFBVV95cUxQVFBxQ1pmVU5hNTdnWnNoeGZoTnhWWllteFhYenBybGVFWGpEcWhyS2JzRXhHU1dSa2J5LWEzMnBwU0dkcjFDMlVaOThiOC1kY3dncGt1b0U4bm1pMlBtNUI0UUoxaVA2TVNjeC02YnhvbGhRd1RiSk9zQ1NRY2xQZzhR?oc=5
 - ‘두번째 시그널’ 무전으로 미제 사건 쫓더니…범죄피해자 기부금까지 전달했다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPcGw3cUVkb21VU282VG9BT0hFa2NXbGtBSVNOTnl1WDJtT0Q2WDZoVTBWUWxoUXU0azJZYlVjNHNpR1NsSFJjS095QmkzT2RIMWlaUF93?oc=5
 - '39살' 스테파니 남친, 무려 62살 美돌싱? 8년 지인→6년 열애史 공개 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxQc0kxTlNUbDNUSjZIRFZkcVdRRlhsS1lER3BpeEtlcy1hX2pFay1lcHZPbmJGTTFtNU5JRkxnZzNjLXI0R3JLVWpobXdCVk94MTJDbUxUTFJGUDF3bjYzUkxqWnZfYTI0dERJQ2hpR3JFcGZ2emhIYnByN0ZHSE8yU2VXTnA?oc=5
-- 장재인, 하석진·안희연 주연 드라마 '사랑이 온다' OST 가창 (이데일리) https://news.google.com/rss/articles/CBMigAFBVV95cUxNSDRlbzA2bDRUUWJSMzBKMjZ5UU1mS2NEbV9aRHNxeXBKSGljSkUxLS1Vak9OSWx2cVdtRzhVZUdScllOdm5RaDExUGk1WklyVjJFZVBxaV9nT0doOC1tbC1PaXo4ZElyWmdkZXNUS0VrOHprakp5Skx1OEh6NXNKWg?oc=5
-- 임찬규·손새은, 5년 열애 끝 오늘 결혼…새 출발, 다승왕 임찬규, 프로골퍼 손새은과 결혼 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jTEV0V1pvbVZWRzlWcW1VRk1Ndmc1YWVJX3VDdnRaNzkxNDlQMGhKLUg3akVmcmZEZV9vekZ6bUNZNFJRM05hbUg4WQ?oc=5
-- SSG 정동윤·전 치어리더 강지은, 같은 사진으로 열애 공개 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ncEYtcXlmc2VFNzdpbDM1UDNURXQzRFR6UlFZSThfWFZKMmJNUnhnN3FxanRaWVNVM19iWEFVeFhIbFFpalBVWWdvTQ?oc=5
-- ‘너의 그라운드’ 한효주·공명, 촬영장 밝힌 싱그러운 에너지 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE94NGVvai1QWHJZcEJVMnl1SkZnSFdjUUM2Yi12VTlPSTZUZGFiMk9nalM4TkFJRjlqSjJ3WjJYLUsxbnZ4R2k2VTUxcFlQcGlwZUdXVmZib05rS0E?oc=5
-- 백일하에 드러나 버린 백일의 거짓말 이야기 (브런치) https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aRklmOXRFNTNxN3EyS1BSeDU0RlB4U1ZkZzRuRUt1QnA3NnJab1dkNGN6OFhHend0Z2EzdVNzMWxfVVdjSlI4S1E1cEw2Zms?oc=5
-- 강지은 치어리더 남친 정동윤 연애 공개..바이린 미용실 근황 & 프로필 정보까지 (아티브뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFBDcTdGZ3RaWUJTaE1LVWxCUHhxcXM0RXB4TWYxd1M0cFRmRG5Qb3ZoeVdrTUVhYjM3MERxekVvdTN1ZjlGMEtIMmdxSGVJcGp1RHJmVUxBa1BmSV93bVJUaThVVHByT1dSMjJzUFVn?oc=5

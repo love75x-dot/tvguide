@@ -1,11 +1,11 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-19 16:44 (한국 시간)
+갱신: 2026-12-19 17:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **현대차그룹 새만금** (언론사 50곳)
+1. **현대차그룹 새만금** (언론사 48곳)
    - 현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…2027년 3월 착... https://www.webeconomy.co.kr/news/articleView.html?idxno=2422187
    - 현대차그룹, "새만금 AI 데이터센터 투자 10조원 규모 확대" https://www.gametoc.co.kr/news/articleView.html?idxno=114179
    - 현대차그룹, 새만금 AIDC 10조 확대…피지컬 AI 판 키운다 https://www.ntoday.co.kr/news/articleView.html?idxno=131822
-2. **투자** (언론사 38곳)
+2. **투자** (언론사 37곳)
    - 현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…2027년 3월 착... https://www.webeconomy.co.kr/news/articleView.html?idxno=2422187
    - 트럼프, 대미 무역적자 압박… 관세 ·3500억달러 투자 이행 '변수' https://www.ziksir.com/news/articleView.html?idxno=157665
    - 트럼프가 꺼낸 대미 무역흑자… 관세 25%·투자 압박 변수 부상 http://www.newstomato.com/ReadNews.aspx?no=1324799&inflow=N
@@ -21,16 +21,16 @@
    - 현대차, 새만금에 13조 피지컬 AI 밸리 구축…로봇· 자율주행 속도 https://www.sedaily.com/article/20128724?ref=naver
    - 현대차 '새만금 투자' 약속에서 실행으로 http://www.breaknews.com/1261864
    - 현대차 새만금 투자 10개월 만에 ‘시동’…“투자 규모 확대” https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742950&ref=A
-6. **로봇** (언론사 19곳)
-   - 주차 공간 찾아 헤맬 필요 없다…김포공항의 로봇 주차[출동!인턴] https://www.newsis.com/view/NISX20261217_0003913595
-   - HL그룹, CES 2027서 모빌리티·로봇·AI 기술 공개 https://www.gukjenews.com/news/articleView.html?idxno=3787074
-   - 현대차, 새만금에 13조 피지컬 AI 밸리 구축…로봇· 자율주행 속도 https://www.sedaily.com/article/20128724?ref=naver
+6. **싼타페 계약** (언론사 10곳)
+   - [현대차·기아] 현대차, 신형 싼타페 계약 개시·GT 레이싱 진출…기아... https://www.webeconomy.co.kr/news/articleView.html?idxno=2421947
+   - 현대차 신형 싼타페 계약 개시…중국산 GM 뷰익과 4300만원대 경쟁 https://www.g-enews.com/view.php?ud=2026121909144262722bd56fbc3c_1
+   - '플레오스' 품은 싼타페 계약 시작…3856만원부터 https://www.m-i.kr/news/articleView.html?idxno=2033063
 
 ## 지금 화제인 차
-- **싼타페** 기사 33건 · 사전계약
+- **싼타페** 기사 32건 · 사전계약
 - **아이오닉 3** 기사 17건
 - **셀토스** 기사 11건 · 출시
-- **A6** 기사 5건
+- **A6** 기사 4건
 - **G80** 기사 4건 · 출시
 - **쏘렌토** 기사 2건
 - **캐스퍼** 기사 2건 · 판매 1위, 중고차 시세
@@ -46,13 +46,9 @@
    - 나혼자산다 김민, 아버지 유품 오토바이 못 파는 이유 #나혼산 https://www.bntnews.co.kr/article/view/bnt202612190124
    - '나 혼자 산다' 김민, 아버지 유품 오토바이 못 파는 이유…시청률 5.0% https://www.topstarnews.net/news/articleView.html?idxno=16304843
    - 원주서 화물차 오토바이 충돌…80대 심정지 https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990042.html
-2. **천룡인 아파트** (언론사 4곳)
-   - 배달 라이더 분신 ‘천룡인 아파트’…정부·플랫폼 방관만 하나 https://www.hani.co.kr/arti/society/labor/1292709.html
-   - 천룡인 아파트 배달 콜, 라이더는 왜 못 피하나? https://weekly.khan.co.kr/article/202612181458001
-   - "왜 경비원과 라이더가 싸워야?…천룡인 아파트, 플랫폼도 책임" https://www.nocutnews.co.kr/news/6623595?utm_source=naver&utm_medium=article&utm_campaign=20261217164939
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 47곳)
+1. **해킹** (언론사 45곳)
    - 금감원, 금융권 해킹 일상화 경고…"고강도 실전훈련 정례화해야" https://www.dailysecu.com/news/articleView.html?idxno=210362
    - 텝스 홈페이지 해킹 으로 생년월일 등 개인정보 유출 https://www.mt.co.kr/society/2026/12/19/2026121915264942880
    - [단독] 교보문고, 학회 서비스 해킹 ···애꿎은 학회·연구소 42곳 유출 https://www.nbntv.co.kr/news/articleView.html?idxno=4029391
@@ -78,6 +74,13 @@
    - 저축은행중앙회 광고심의시스템 해킹 …회원사 직원 정보 유출 https://www.newsian.co.kr/news/articleView.html?idxno=103518
 
 ## 최근 자동차·오토바이 소식
+- [은행] 하나은행, 자동차 협력업체에 4000억원 규모 금융지원…NH농협캐... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2421932
+- 격랑의 인도태평양: 강대국의 관여와 지역질서의 재편 - 2027 세종 정세전... (ifs.or.kr) http://www.ifs.or.kr/bbs/board.php?bo_table=News&wr_id=56138
+- 21차 당대회, 미중러 전략 구도와 역내질서 변화 - 2027 세종 정세전망 ... (ifs.or.kr) http://www.ifs.or.kr/bbs/board.php?bo_table=News&wr_id=56137
+- [현대차·기아] 현대차, 신형 싼타페 계약 개시·GT 레이싱 진출…기아... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2421947
+- 현대차·기아, 실적 회복할 수 있을까…북미·유럽 '영업 베테랑' 중용에... (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121811025309968
+- 35조 시장 잡아라…국산차 업계, 중고차 시장 진출 본격화 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1437076
+- 美 통상 압박 속 현지화 속도 내는 韓 기업들···수출 넘어 생산·수주... (sisajournal-e.com) https://www.sisajournal-e.com/news/articleView.html?idxno=425900
 - 원주시의회, 제270회 제2차 정례회 폐회 ··· 29일간 의사일정 마무리 (gw.newdaily.co.kr) https://gw.newdaily.co.kr/site/data/html/2026/12/19/2026121950049.html
 - 527시간 봉사·AI 소방 앱…강원 자치행정 빛낸 ‘45건의 주역들’ (pressian.com) https://www.pressian.com/pages/articles/2026121916044595154?utm_source=naver&utm_medium=search
 - SBS 드라마 '나인 투 식스', 일과 사랑 사이에서 찾는 행복...박민영·육... (lecturernews.com) https://www.lecturernews.com/news/articleView.html?idxno=215666
@@ -91,15 +94,14 @@
 - 트럼프 "대미 무역적자 900억달러"…정상회담서 주한미군 철수 가능성까... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=637764
 - 전기차 보급 확대, 급속충전 인프라 확충이 관건 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=889839
 - 이찬일의 글로벌 경제 브리프 241-1 (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93284
-- 주차 공간 찾아 헤맬 필요 없다…김포공항의 로봇 주차[출동!인턴] (newsis.com) https://www.newsis.com/view/NISX20261217_0003913595
-- 교통카드로 주차비 결제될까…하이파킹, 전국 주차장 결제망 확대 추진 (news2day.co.kr) https://www.news2day.co.kr/article/20261218500264
-- 미국 자율주행 서비스, '드론배송·로보택시' 상용화 본격 확산 (boannews.com) https://www.boannews.com/news/articleView.html?idxno=148043
-- 위기의 볼보, 결국 공장까지 내놨다…中 지리에 운영권 매각 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612190035&t=NN
-- 트럼프, 대미 무역적자 압박… 관세 ·3500억달러 투자 이행 '변수' (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=157665
-- 이원택 전북도지사, 개척혼으로 ‘전북의 꿈’을 현실로 빚다! (breaknews.com) http://www.breaknews.com/1261906
-- 유럽연합·호주 자유무역협정, 이사회 서명안 제출…와인 협정은 별도 ... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853226
 
 ## 최근 IT 소식
+- 韓, 트럼프 '대미 무역흑자' 지적에 美에너지 추가 구매 추진 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000353881?division=NAVER
+- 인조이 ‘스타를 향해’ DLC, 얼리 액세스 때 받으면 무료…정식 출시 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184652
+- 이정재, 20년 피부 트러블 고백 끝에 화장품 사업…인플루언서식 홍보에... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612191705003?pt=nv
+- [현대차·기아] 현대차, 신형 싼타페 계약 개시·GT 레이싱 진출…기아... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2421947
+- 기후동행패스 교통비 환급 비교…월 7만원과 9만원의 차이는? (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=637776
+- 아케이드 감성 액션 로그라이트 '포파폼' 스팀 체험판 공개 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1786010
 - 최신폰 놔두고 10년전 아이폰 7 열광하는 日 10대들…“옛날폰이 뭔가 다... (etnews.com) https://www.etnews.com/20261219000059
 - 美 통상 압박 속 현지화 속도 내는 韓 기업들···수출 넘어 생산·수주... (sisajournal-e.com) https://www.sisajournal-e.com/news/articleView.html?idxno=425900
 - 한국공학대 정건우 학생, 세계 3대 AI 학술대회 'NeurIPS 2026'서 연구 논... (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=732623
@@ -114,9 +116,3 @@
 - [단독]②삼성만 싸우는 게 아니었다…중소·중견기업 美 특허 제소 3배 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=896266
 - 보험사가 위험에 빠진다면... 고객은 누가 보호하나 (fins.co.kr) http://www.fins.co.kr/news/articleView.html?idxno=111035
 - SK하이닉스, 기후테크 산업 육성·용인 반도체 클러스터 환경관리 강화 (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2422181
-- "새 스마트폰 에 중고 반도체가?"…메모리 품귀에 달라지는 제조 전략 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121915321837438
-- 파놉틱(Panoptic), V2 보안 사고…마켓·거래 화면 임시 중단 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853256
-- 마이크론 대만 노사합의 또 무산, 중장기 전략 차질과 '삼전닉스' 전망... (economist.co.kr) https://economist.co.kr/article/view/ecn202612190007
-- 텝스 홈페이지 해킹 으로 생년월일 등 개인정보 유출 (mt.co.kr) https://www.mt.co.kr/society/2026/12/19/2026121915264942880
-- 해커원 "AI와 세계 최대 보안 커뮤티 결합 강점" (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261219153725
-- [단독] 교보문고, 학회 서비스 해킹 ···애꿎은 학회·연구소 42곳 유출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029391

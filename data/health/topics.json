@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:44:37.477893+09:00",
+ "updated": "2026-12-19T17:08:42.601379+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -451,47 +451,6 @@
    ]
   },
   {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "먹는 법",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "토론토대 연구 팀 \"일반 우유 매일 섭취 해도 체중·콜레스테롤 유의한 증...",
-     "link": "https://www.hankyung.com/article/202612188405O",
-     "t": "2026-12-18T11:54:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "'우유·유제품 섭취 늘렸더니' 콜레스테롤 유의한 증가 없이 영양 소 섭...",
-     "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32823",
-     "t": "2026-12-18T11:00:00+09:00",
-     "by": "thebilliards.kr"
-    },
-    {
-     "title": "운동 후 15분 사우나, 운동 만 할 때보다 LDL 콜레스테롤 더 낮아져",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632403",
-     "t": "2026-12-18T08:30:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "“눈에 생긴 콜레스테롤 흔적”… 눈동자 주변 ‘흰 테두리’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/17/2026121701786.html",
-     "t": "2026-12-17T16:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "머크, 먹는 콜레스테롤 치료제 '리프펜드라' 병용요법 임상 3상 성공",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632225",
-     "t": "2026-12-17T15:02:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "걷기",
    "kind": "운동·생활",
    "count": 6,
@@ -528,49 +487,6 @@
      "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88824",
      "t": "2026-12-17T14:02:00+09:00",
      "by": "ikoreanspirit.com"
-    }
-   ]
-  },
-  {
-   "name": "견과류",
-   "kind": "식품·제철",
-   "count": 6,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "‘견과류’ 당뇨병 위험 낮추는 이유…“꾸준히 먹으면 ‘이것’ 늘어”",
-     "link": "https://www.nongmin.com/article/20261216500136",
-     "t": "2026-12-19T10:36:00+09:00",
-     "by": "nongmin.com"
-    },
-    {
-     "title": "“장내 미생물 좋아지고 당뇨병 막는 효과 ” 견과류 꾸준히 먹을 이유",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/17/2026121702701.html",
-     "t": "2026-12-18T08:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "호두 먹으면 장 속이 바뀐다?…당뇨 위험도 낮추는 견과류",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR202612180012502bT",
-     "t": "2026-12-18T05:01:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "나무 견과류 먹으면 장내 미생물 달라져…당뇨병 위험 감소에도 영향",
-     "link": "https://www.hankyung.com/article/2026121649037",
-     "t": "2026-12-16T22:49:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "호두 등 견과류 꾸준히 먹으면 제2형 당뇨병 위험 낮아져",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632004",
-     "t": "2026-12-16T17:22:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -656,6 +572,90 @@
    ]
   },
   {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "먹는 법",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "토론토대 연구 팀 \"일반 우유 매일 섭취 해도 체중·콜레스테롤 유의한 증...",
+     "link": "https://www.hankyung.com/article/202612188405O",
+     "t": "2026-12-18T11:54:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "'우유·유제품 섭취 늘렸더니' 콜레스테롤 유의한 증가 없이 영양 소 섭...",
+     "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32823",
+     "t": "2026-12-18T11:00:00+09:00",
+     "by": "thebilliards.kr"
+    },
+    {
+     "title": "운동 후 15분 사우나, 운동 만 할 때보다 LDL 콜레스테롤 더 낮아져",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632403",
+     "t": "2026-12-18T08:30:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "“눈에 생긴 콜레스테롤 흔적”… 눈동자 주변 ‘흰 테두리’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/17/2026121701786.html",
+     "t": "2026-12-17T16:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "머크, 먹는 콜레스테롤 치료제 '리프펜드라' 병용요법 임상 3상 성공",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632225",
+     "t": "2026-12-17T15:02:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "견과류",
+   "kind": "식품·제철",
+   "count": 5,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "‘견과류’ 당뇨병 위험 낮추는 이유…“꾸준히 먹으면 ‘이것’ 늘어”",
+     "link": "https://www.nongmin.com/article/20261216500136",
+     "t": "2026-12-19T10:36:00+09:00",
+     "by": "nongmin.com"
+    },
+    {
+     "title": "“장내 미생물 좋아지고 당뇨병 막는 효과 ” 견과류 꾸준히 먹을 이유",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/17/2026121702701.html",
+     "t": "2026-12-18T08:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "호두 먹으면 장 속이 바뀐다?…당뇨 위험도 낮추는 견과류",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR202612180012502bT",
+     "t": "2026-12-18T05:01:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "나무 견과류 먹으면 장내 미생물 달라져…당뇨병 위험 감소에도 영향",
+     "link": "https://www.hankyung.com/article/2026121649037",
+     "t": "2026-12-16T22:49:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "호두 등 견과류 꾸준히 먹으면 제2형 당뇨병 위험 낮아져",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632004",
+     "t": "2026-12-16T17:22:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 5,
@@ -731,41 +731,6 @@
      "link": "http://www.whosaeng.com/176271",
      "t": "2026-12-17T09:26:00+09:00",
      "by": "whosaeng.com"
-    }
-   ]
-  },
-  {
-   "name": "노로바이러스",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "노로바이러스 막는 손씻기, 소독제보다 비누로[톡톡 30초 건강 학]",
-     "link": "https://www.khan.co.kr/article/202612190900005",
-     "t": "2026-12-19T09:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "겨울철 노로바이러스 기승... 구토ㆍ설사 반복된다면 수액치료를 통한 ...",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145734",
-     "t": "2026-12-18T13:08:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "완주군, 겨울철 식중독 주범 ‘노로바이러스’ 예방 총력",
-     "link": "https://sjbnews.com/news/news.php?number=895564",
-     "t": "2026-12-16T18:39:00+09:00",
-     "by": "sjbnews.com"
-    },
-    {
-     "title": "완주군, 겨울철 노로바이러스 감염 주의보…급식소·음식점 위생점검 강...",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=2026121612112531463dfcd109a8_7",
-     "t": "2026-12-16T16:52:00+09:00",
-     "by": "thepowernews.co.kr"
     }
    ]
   },
@@ -856,6 +821,34 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71525",
      "t": "2026-12-16T17:28:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "노로바이러스",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "노로바이러스 막는 손씻기, 소독제보다 비누로[톡톡 30초 건강 학]",
+     "link": "https://www.khan.co.kr/article/202612190900005",
+     "t": "2026-12-19T09:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "겨울철 노로바이러스 기승... 구토ㆍ설사 반복된다면 수액치료를 통한 ...",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145734",
+     "t": "2026-12-18T13:08:00+09:00",
+     "by": "medisobizanews.com"
+    },
+    {
+     "title": "완주군, 겨울철 식중독 주범 ‘노로바이러스’ 예방 총력",
+     "link": "https://sjbnews.com/news/news.php?number=895564",
+     "t": "2026-12-16T18:39:00+09:00",
+     "by": "sjbnews.com"
     }
    ]
   },

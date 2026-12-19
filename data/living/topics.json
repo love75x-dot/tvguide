@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T16:44:37.477893+09:00",
+ "updated": "2026-12-19T17:08:42.601379+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 202,
+   "count": 201,
    "angles": [
     "추천",
     "주의"
@@ -45,7 +45,7 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 82,
+   "count": 78,
    "angles": [
     "절약",
     "주의",
@@ -320,6 +320,44 @@
    ]
   },
   {
+   "name": "보일러",
+   "kind": "계절 살림",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "보일러 온도 올리기 전에 ‘이 버튼’ 누르세요… 난방비 금액이 달라집...",
+     "link": "https://www.wikitree.co.kr/articles/1183839",
+     "t": "2026-12-19T17:00:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "겨울철 보일러 ‘몇 도’로 맞춰야 난방 비 아낄까",
+     "link": "https://www.khan.co.kr/article/202612190700001",
+     "t": "2026-12-19T07:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "외출할 땐 끌까, 낮출까··· 겨울철 보일러 ‘몇 도’로 맞춰야 난방 비...",
+     "link": "https://www.khan.co.kr/article/202612190700001",
+     "t": "2026-12-19T07:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "보일러 경쟁, 판매에서 평생관리로…AI 예방정비까지 진화",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124428",
+     "t": "2026-12-17T17:46:00+09:00",
+     "by": "4th.kr"
+    },
+    {
+     "title": "'생생정보' 독한 인생, 보일러 배관 청소 전문가의 이야기",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571818",
+     "t": "2026-12-17T17:18:00+09:00",
+     "by": "joongangenews.com"
+    }
+   ]
+  },
+  {
    "name": "생활용품",
    "kind": "주방·생활용품",
    "count": 5,
@@ -388,38 +426,6 @@
      "link": "https://www.wikitree.co.kr/articles/1183883",
      "t": "2026-12-16T22:10:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "보일러",
-   "kind": "계절 살림",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "겨울철 보일러 ‘몇 도’로 맞춰야 난방 비 아낄까",
-     "link": "https://www.khan.co.kr/article/202612190700001",
-     "t": "2026-12-19T07:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "외출할 땐 끌까, 낮출까··· 겨울철 보일러 ‘몇 도’로 맞춰야 난방 비...",
-     "link": "https://www.khan.co.kr/article/202612190700001",
-     "t": "2026-12-19T07:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "보일러 경쟁, 판매에서 평생관리로…AI 예방정비까지 진화",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124428",
-     "t": "2026-12-17T17:46:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "'생생정보' 독한 인생, 보일러 배관 청소 전문가의 이야기",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571818",
-     "t": "2026-12-17T17:18:00+09:00",
-     "by": "joongangenews.com"
     }
    ]
   },
@@ -561,6 +567,26 @@
      "link": "https://www.wikitree.co.kr/articles/1184082",
      "t": "2026-12-17T12:40:00+09:00",
      "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "난방비",
+   "kind": "생활비·절약",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "보일러 온도 올리기 전에 ‘이 버튼’ 누르세요… 난방비 금액이 달라집...",
+     "link": "https://www.wikitree.co.kr/articles/1183839",
+     "t": "2026-12-19T17:00:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "아버님 댁에 ‘히트펌프’ 놔드리세요…도시가스 없어도 난방비 걱정 ‘...",
+     "link": "https://www.kukinews.com/article/view/kuk202612180003?mtm_campaign=naver",
+     "t": "2026-12-18T06:02:00+09:00",
+     "by": "kukinews.com"
     }
    ]
   },
@@ -715,20 +741,6 @@
      "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72892",
      "t": "2026-12-18T11:26:00+09:00",
      "by": "youngnong.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "난방비",
-   "kind": "생활비·절약",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "아버님 댁에 ‘히트펌프’ 놔드리세요…도시가스 없어도 난방비 걱정 ‘...",
-     "link": "https://www.kukinews.com/article/view/kuk202612180003?mtm_campaign=naver",
-     "t": "2026-12-18T06:02:00+09:00",
-     "by": "kukinews.com"
     }
    ]
   },

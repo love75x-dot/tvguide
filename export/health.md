@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-19 20:10 (한국 시간)
+갱신: 2026-12-19 21:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 29건) · 많이 다룬 방향: 먹는 법, 에 좋은
+- **혈당** (질환·증상, 기사 28건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **수면** (운동·생활, 기사 27건) · 많이 다룬 방향: 효능
 - **독감** (질환·증상, 기사 18건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **우유** (식품·제철, 기사 17건) · 많이 다룬 방향: 먹는 법, 효능
@@ -12,12 +12,17 @@
 - **단백질** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법, 부작용
 - **감기** (질환·증상, 기사 8건)
 - **치매** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 에 좋은
-- **걷기** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
 - **우울증** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 먹는 법
+- **걷기** (운동·생활, 기사 5건) · 많이 다룬 방향: 효능
 - **염증** (질환·증상, 기사 5건)
 - **커피** (식품·제철, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법
 
 ## 최근 24시간 건강 소식
+- “육아 근육통인 줄” 30대 여성, 알고 보니 폐암 4기… ‘이곳’ 아팠... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801918.html
+- 정상인 줄 알았는데…가면고혈압 주의보 [헬스] (mk.co.kr) https://www.mk.co.kr/article/12232099
+- 희귀질환 의료비 지원 내년 1,489개 질환으로…부모 소득 기준, 799개 질... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=637806
+- 영남대병원, 대한혈관학회와 시민 혈관 건강강좌 개최 (kbsm.net) https://www.kbsm.net/news/view.php?idx=546618
+- ‘심야 운동’ 안 하니만 못한 이유…심혈관질환 위험 따져보니 (nongmin.com) https://www.nongmin.com/article/20261218500451
 - “물 안 마시면 세포 늙어요”… 목표 섭취 량은 ‘이만큼’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802065.html
 - 평소 즐겨 먹는 단백질 식품은? 우울증 위험 더 낮은 사람들의 식습관 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60873
 - 공복에 순두부, 두부 꾸준히 먹었더니...혈당, 체중에 어떤 변화가? (kormedi.com) https://kormedi.com/?p=2927870
@@ -43,8 +48,3 @@
 - 뇌 영양제 처방 세계 1등?…‘기억력 좋아지는 약은 없다’ [닥터한방] (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743275&ref=A
 - “뇌에 베타 아밀로이드 쌓이는 것 막는다”… 매일 마시면 좋은 ‘음료... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802024.html
 - 전남광주교육청, 사회정서교육·생명존중교육 성과 공유…마음 건강 지... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158523
-- 50세 미만 대장암 사망으로 71억달러 소득 손실…전체 손실의 38% 차지 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632726
-- 만성질환에 경제적 어려움까지…폭염·한파 관련 초과사망률 10배 이상... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632716
-- [ 건강 100세를 위하여] 만성 B형간염 완치 가능한가? (ggmedinews.com) http://www.ggmedinews.com/news/articleView.html?idxno=7144
-- 외로움, 심장 건강까지 위협…심혈관 질환 진료 시 확인해야 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632699
-- 비만 위험 예측하는 '희귀 유전자 변이'…고도비만 고위험군 더 정확히... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632701

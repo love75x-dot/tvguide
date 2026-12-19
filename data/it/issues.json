@@ -1,10 +1,52 @@
 {
- "updated": "2026-12-19T20:10:58.054994+09:00",
+ "updated": "2026-12-19T21:08:42.668507+09:00",
  "all": [
+  {
+   "name": "개인정보 유출",
+   "count": 22,
+   "items": [
+    {
+     "title": "호반 H1 클럽 “불법 접근으로 회원 개인정보 유출”",
+     "link": "https://www.etnews.com/20261219000064",
+     "t": "2026-12-19T20:36:00+09:00",
+     "by": "etnews.com"
+    },
+    {
+     "title": "한국수자원공사, 1만5,602명 개인정보 유출 확인…상수도 고객 1,000명도...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210364",
+     "t": "2026-12-19T19:02:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "텝스 홈페이지 해킹 으로 생년월일 등 개인정보 유출",
+     "link": "https://www.mt.co.kr/society/2026/12/19/2026121915264942880",
+     "t": "2026-12-19T15:38:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "서울대 텝스(TEPS) 홈페이지 해킹 ... 개인정보 유출 , 사이트 폐쇄",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148111",
+     "t": "2026-12-19T14:46:00+09:00",
+     "by": "boannews.com"
+    },
+    {
+     "title": "텝스(TEPS), 개인정보 유출에 홈페이지 임시 폐쇄",
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029390",
+     "t": "2026-12-19T14:18:00+09:00",
+     "by": "nbntv.co.kr"
+    }
+   ]
+  },
   {
    "name": "해킹",
    "count": 41,
    "items": [
+    {
+     "title": "교보문고 학회 홈페이지 서비스 해킹 , 일부 비밀번호도 유출",
+     "link": "https://byline.network/?p=9004111222632695",
+     "t": "2026-12-19T20:38:00+09:00",
+     "by": "byline.network"
+    },
     {
      "title": "해킹 피해 방치하는 국가, 국민 재산권 보호 의무 다해야",
      "link": "https://www.ksmnews.co.kr/news/view.php?idx=633772",
@@ -28,12 +70,6 @@
      "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262510",
      "t": "2026-12-19T17:30:00+09:00",
      "by": "womaneconomy.co.kr"
-    },
-    {
-     "title": "금감원, 금융권 해킹 일상화 경고…\"고강도 실전훈련 정례화해야\"",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210362",
-     "t": "2026-12-19T16:24:00+09:00",
-     "by": "dailysecu.com"
     }
    ]
   },
@@ -146,74 +182,38 @@
    ]
   },
   {
-   "name": "정보 유출",
-   "count": 9,
-   "items": [
-    {
-     "title": "한국수자원공사, 고객·임직원 정보 유출...전산시스템 3곳 뚫려",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723978",
-     "t": "2026-12-19T12:54:00+09:00",
-     "by": "digitaltoday.co.kr"
-    },
-    {
-     "title": "금융사들, 정보 유출 에 '1000만원 보장' 내놨다…추가 보상은?",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945471",
-     "t": "2026-12-19T09:00:00+09:00",
-     "by": "sports.hankooki.com"
-    },
-    {
-     "title": "저축은행중앙회 광고심의시스템 해킹 …회원사 직원 정보 유출",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103518",
-     "t": "2026-12-19T08:22:00+09:00",
-     "by": "newsian.co.kr"
-    },
-    {
-     "title": "한국수자원공사, 관리 전산시스템 3곳 정보 유출 로 1만6,602명 노출",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42353",
-     "t": "2026-12-19T04:36:00+09:00",
-     "by": "globale.co.kr"
-    },
-    {
-     "title": "한국수자원공사, 조달·상수도·인사시스템 정보 유출···주민번호 85명...",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029384",
-     "t": "2026-12-19T02:10:00+09:00",
-     "by": "nbntv.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "보안",
+   "name": "반도체",
    "count": 15,
    "items": [
     {
-     "title": "파놉틱(Panoptic), V2 보안 사고…마켓·거래 화면 임시 중단",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853256",
+     "title": "앰코코리아 송도 테스트동 준공, 인천 AI 반도체 산업 도약",
+     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284112",
+     "t": "2026-12-19T18:46:00+09:00",
+     "by": "businesskorea.co.kr"
+    },
+    {
+     "title": "SK하이닉스, 기후테크 산업 육성·용인 반도체 클러스터 환경관리 강화",
+     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2422181",
+     "t": "2026-12-19T15:56:00+09:00",
+     "by": "webeconomy.co.kr"
+    },
+    {
+     "title": "\"새 스마트폰 에 중고 반도체가?\"…메모리 품귀에 달라지는 제조 전략",
+     "link": "https://www.ddaily.co.kr/page/view/2026121915321837438",
      "t": "2026-12-19T15:50:00+09:00",
-     "by": "jemin.com"
+     "by": "ddaily.co.kr"
     },
     {
-     "title": "해커원 \"AI와 세계 최대 보안 커뮤티 결합 강점\"",
-     "link": "https://zdnet.co.kr/view/?no=20261219153725",
-     "t": "2026-12-19T15:38:00+09:00",
-     "by": "zdnet.co.kr"
+     "title": "AI해킹 공포의 역설…오픈AI·앤스로픽 돈 벌고, 반도체 수요 확대[주末...",
+     "link": "https://view.asiae.co.kr/article/2026121713575617545",
+     "t": "2026-12-19T14:59:00+09:00",
+     "by": "view.asiae.co.kr"
     },
     {
-     "title": "한국인터넷진흥원(KISA), 8개 산업 현장 소프트웨어 공급망 보안 모델 구...",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=732612",
-     "t": "2026-12-19T12:12:00+09:00",
+     "title": "앰코테크놀로지코리아, 송도 반도체 테스트동 준공…박찬대 시장 \"반도...",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=732614",
+     "t": "2026-12-19T12:46:00+09:00",
      "by": "cstimes.com"
-    },
-    {
-     "title": "개인정보 유출돼야 보상하던 보험… 보안 진단까지 확대 추진",
-     "link": "https://sateconomy.co.kr/news/view/1065576624502838",
-     "t": "2026-12-19T10:32:00+09:00",
-     "by": "sateconomy.co.kr"
-    },
-    {
-     "title": "해킹 범 징역 최대 20년…정부, 보안 AI 도입· 해킹 처벌 강화",
-     "link": "https://www.sedaily.com/article/20128725?ref=naver",
-     "t": "2026-12-19T10:17:00+09:00",
-     "by": "sedaily.com"
     }
    ]
   }

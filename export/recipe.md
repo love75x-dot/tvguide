@@ -1,6 +1,7 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-19 20:10 (한국 시간)
+갱신: 2026-12-19 21:08 (한국 시간)
 ## 최근 방송·유튜브 레시피 기사
+- 하석진, 레시피 묻는 양대혁에 "결이 레스토랑 데리고 와라" (slist.kr) https://www.slist.kr/news/articleView.html?idxno=791069
 - 맛집의 레시피 가 집으로, 온라인의 취향이 오프라인으로…‘컬리푸드페... (venturesquare.net) https://www.venturesquare.net/1138612/
 - '흑백 요리 사' 윤남노, 식당 예약권 불법 거래에 경고… 강경 대응 예고 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121815000005540?did=NA
 - '흑백 요리 사' 윤남노, 크리스마스 앞두고 제대로 뿔났다…"당일에 취소... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121815113761253

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T20:10:58.054994+09:00",
+ "updated": "2026-12-19T21:08:42.668507+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 29,
+   "count": 28,
    "angles": [
     "먹는 법",
     "에 좋은"
@@ -451,46 +451,6 @@
    ]
   },
   {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 6,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "혈당부터 수면· 혈압 ·기분까지… 식후 걷기의 효과 9가지",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=582191&class=27&grp=",
-     "t": "2026-12-18T19:31:00+09:00",
-     "by": "joseilbo.com"
-    },
-    {
-     "title": "나이 들어도 뇌 건강 지키려면…걷기만큼 중요한 '근력운동'",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632419",
-     "t": "2026-12-18T08:38:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "[2026년 지역사회건강조사 결과] 걷기 늘고 음주 줄었지만 비만 증가",
-     "link": "https://www.naeil.com/news/read/612811?ref=naver",
-     "t": "2026-12-18T08:20:00+09:00",
-     "by": "naeil.com"
-    },
-    {
-     "title": "대구·경북, 만성질환·응급증상 인지 '최상위'…일상 걷기·안전습관은...",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=734379",
-     "t": "2026-12-17T17:50:00+09:00",
-     "by": "hidomin.com"
-    },
-    {
-     "title": "무릎 퇴행성관절염, 주사 치료에도 평지 걷기 힘들다면 선택지는?",
-     "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88824",
-     "t": "2026-12-17T14:02:00+09:00",
-     "by": "ikoreanspirit.com"
-    }
-   ]
-  },
-  {
    "name": "우울증",
    "kind": "질환·증상",
    "count": 6,
@@ -528,6 +488,46 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632239",
      "t": "2026-12-17T15:00:00+09:00",
      "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 5,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "혈당부터 수면· 혈압 ·기분까지… 식후 걷기의 효과 9가지",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=582191&class=27&grp=",
+     "t": "2026-12-18T19:31:00+09:00",
+     "by": "joseilbo.com"
+    },
+    {
+     "title": "나이 들어도 뇌 건강 지키려면…걷기만큼 중요한 '근력운동'",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632419",
+     "t": "2026-12-18T08:38:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "[2026년 지역사회건강조사 결과] 걷기 늘고 음주 줄었지만 비만 증가",
+     "link": "https://www.naeil.com/news/read/612811?ref=naver",
+     "t": "2026-12-18T08:20:00+09:00",
+     "by": "naeil.com"
+    },
+    {
+     "title": "대구·경북, 만성질환·응급증상 인지 '최상위'…일상 걷기·안전습관은...",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=734379",
+     "t": "2026-12-17T17:50:00+09:00",
+     "by": "hidomin.com"
+    },
+    {
+     "title": "무릎 퇴행성관절염, 주사 치료에도 평지 걷기 힘들다면 선택지는?",
+     "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88824",
+     "t": "2026-12-17T14:02:00+09:00",
+     "by": "ikoreanspirit.com"
     }
    ]
   },

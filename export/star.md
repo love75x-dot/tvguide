@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-19 20:10 (한국 시간)
+갱신: 2026-12-19 21:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 베스티, 13년 만 시상식 무대 후 '역대급 감동'…"행복하게 해주셔서 ... (기사 3건) https://news.nate.com/view/20261218n29424
 - 차승원 "'천천히 강렬하게' 출연 이유? 대본의 서사가 너무 좋았다" [RE:... (기사 3건) https://news.nate.com/view/20261218n30352
@@ -7,6 +7,7 @@
 - 父병간호 했는데…29기 정숙♥영철 충격 이혼? "미련없이 버리자" 서로 언... (기사 4건) https://news.nate.com/view/20261218n20963
 - 배윤정, 완전히 딴 사람 됐네…살 빼고 안면 거상 수술 '확 달라진 근황' (기사 5건) https://news.nate.com/view/20261218n30033
 - 이창섭, 젠슨 황 사임 후 엔비디아 매일 샀다…"주식 손해 잘 안 봐" (기사 1건) https://news.nate.com/view/20261219n02086
+- [전문] '손나은 동생' 손새은, ♥임찬규와 오늘 부부 된다…"안 올 것 같던... (기사 2건) https://news.nate.com/view/20261219n02332
 - 김정현 MBC 아나, 자사 공개 비판…"당연한 이야기를 못하나요?" [MD이... (기사 1건) https://news.nate.com/view/20261219n00627
 - '홍콩댁' 강수정 맞아? "돼지야" 악플에 뿔났다…20대로 확 변신! (기사 3건) https://news.nate.com/view/20261219n00339
 - 의사♥40세 개그우먼, 결혼한다…'하관운명설' 반응 폭발 "닮았나요?" (기사 1건) https://news.nate.com/view/20261219n02506
@@ -15,15 +16,32 @@
 - '이나영♥' 원빈 '16년 공백' 미스터리 풀렸다…"8년 사이 3배 시세 ... (기사 2건) https://news.nate.com/view/20261219n05078
 - [공식]리센느 원이, 무리했나…건강 이상으로 스케줄 불참 "충분한 휴... (기사 1건) https://news.nate.com/view/20261219n06770
 - 이혜영, 핵심 비껴간 입장문으로 논란 종결? '40억 대위변제' 밝혀야[초점... (기사 1건) https://news.nate.com/view/20261219n06521
-- 최화정, 크리스마스 케이크 가격만 '310만 원'→신라호텔 제품에도 '냉정... (기사 1건) https://news.nate.com/view/20261219n06978
 - 단역 배우 위해 조용히 자리 내줬다…3년 만에 미담 전해진 '톱 여배우... (기사 1건) https://news.nate.com/view/20261219n06617
 - [단독]'1월 결혼' 량하♥김희 청첩장 입수 "단점 알지만…더 괜찮은사람 찾... (기사 1건) https://news.nate.com/view/20261219n06610
 - "발 디딜 틈도 없어" 핼쑥해진 백종원 포착, 라방 키고 소통…韓 떠나 美서... (기사 1건) https://news.nate.com/view/20261219n07667
-- "크리스마스 당일에…" 윤남노, 거듭된 '되팔이'에 초강경 대응 예고 (기사 1건) https://news.nate.com/view/20261219n08057
 - 이다해♥세븐 첫딸, '영국 아기' 소리 듣는 이유…공개된 사진 보니 '... (기사 1건) https://news.nate.com/view/20261219n08457
+- '가난 코스프레 논란' 도경완, 결국 입 열었다…"형편 맞게 구매하는 ... (기사 2건) https://news.nate.com/view/20261219n08538
 
 ## 최근 연예 기사
-- 야구선수♥치어리더 커플 또 탄생…럽스타그램으로 당당하게 열애 공개 (www.xportsnews.com) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kMklHYnJncy1tdkJwbXU3Q0JZTERsUUZZZEdJZS1uXzcwZVl4LVF6amkzTl8yNnBFMlBfN0lQOGp6OVhDZXA2V281Y3NMOTNlMV96MA?oc=5
+- 연예계 또 결혼 소식 터졌다…양기웅♥박채연, 내년 1월 부부 된다 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xc2xoc0JRcmNSN3EyRThteWF1NjVTN3paekc4ajViblAxWmVibzNwaGhybUhSN0dPTjZaZ3U0WHVoNlVqLVp3RWlFT2ZqX1FjZDFVTmNYdV8wMHhEdTREaW5DLWZEZw?oc=5
+- 이 영화는 중국 관객들에게 절망감을 안겨주었다. (Vietnam.vn) https://news.google.com/rss/articles/CBMiekFVX3lxTFBYTy1VRHVXN3NhYU9PcDBJb3RQX29LdVo0T0tkQ2xvbDFYa0xpU19Tc2R6YTBnZDJZTHUtQ3RiMlY5dmJoT0RZX3hfYzdSTnVqU3VXQ2V6eDV3WlJETVl3TERPNHlUb2RlaU02V1puQlJ1d2JvRmZaTVFB?oc=5
+- ‘사랑이 온다’ 진경, 류승수 직진 프러포즈 “지옥 같이 가줄게” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lYk5JUXNxWDhBbEpMdVczTG9ialk1Y3ItNi1ObUhsNUhkTkNiOC1PNk5LWjdwLUJxZFRydFlOSENKa25YWk94dkhnN2c5UTk4bDZTR0VqMXNKS0xreEw1N1RCWDUxZw?oc=5
+- ‘문무’ 11회 이현욱, 비담의 난 동조자 색출 돌입 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFB4XzZURHRRZjRJQ1VDckg1VnR5QzVjSDhIRHRpOFZXaWJDNmVoNi1mMi03c2FLSFhxTXp5N0FVbHBCblREQ3dOOXhhRWxzcWl6S0FVbTM0UWx4aGd6a2NTNzkwLUZnWUY4cXdaS2xR?oc=5
+- 서인영, 1캐럿 다이아몬드 프러포즈 반지 공개 "종로서 구매" (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxNeWNpSmpqMGxhN29mdDgwZXo4VmVNTFVtbFJhZ1lOdk1BT3hzSGRmeWNMS3pkRUkwTHg5SjdGUjhEdVlQLUtUdDFha2dyZzRBSmNlTzJKVVVuU3h4YTZZalpnM01oaFdxb1hFcmptZFFvYWhMVDhpc3hhZjR3cEs4cHZyYUxFT2NlaUg0Ujhraw?oc=5
+- 안희연, 진경 도움으로 子한결 찾았다...이현범 “재판 포기할 것” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE40eG5HeGJuZHJQR3ZfOXVmQ3J3NVQyTlZhWDdDWU01QldJaDNzMlZQTFl4RjlhNFFLWGVBcXNLZlg1ZGRrUTc5c1hFX1JuSWw1U1h6ajNOV21RSkdSY3ZOSlFHcGFJQQ?oc=5
+- 올블랙 슈트 입은 김우빈, 대진 추첨장서 당황한 이유 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZV0hDVlMxc2RCLUtvRTY5Rm5nZmdNMTdITU9vM2pHOU9RUlRyQlp5SGR6TFJiU05QVnBDdldtbGFaVl9WYXJBOTBLbk1VQjlDbEpCTTBfbFAwRHQxc0xBOUZNc2NTUVR3NUpwalRR?oc=5
+- 이현이, 과거 고백에 깜짝..배우 활동했었다 “드라마 출연해”(워킹맘) (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuSVlIUmRFWmQzdGItMjRSbkJxRVFxbWJ6d3ZmWS1yU3EzWUR0MGxtc0x5RmlVY0JLNGZ3a2hGRWV0Z3lrbk95R1JhT3BpeDRtd3E2dA?oc=5
+- 김길리, 1,000m 탈락 딛고 3,000m 정상…최민정은 동메달 (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE1hRDJWc0xoRTFBUkhxV1djOE5sNlpXMF9Cc1d2YmNTRWtveFMya3pIUXU2UXRPcHB0R0E4Y1RfU1NtbDVLcnlGWVNBb1ZITmRhSTBOd0EyTExxMFV6blpCd1EtT19VMlBBdEE?oc=5
+- ‘그냥사람친구’ 숙소 찾기 레이스, 한지민 기차 팀이 이서진 지하철 팀 2분 차로 제쳤다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE00VElPb05KU3ZOWmdISTBYTnNacURvNlJtU1VKWHhUSXN5aDZLaWxHRVNpeWtTeldaQTdiRnhELUFMNnBIQTJlVDQ3dkg1ZXprMkd4alRB?oc=5
+- ‘굿파트너2’ 장나라·김혜윤, 사랑의 증거 420장도 소용없었다 (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE5OY1pPTk5yY3dlMjFySXlQMWJWOGNSTGh6eUh5VWUxa3J6U0dhbW1lVzYxNFVXZTNOSWZKdjBlSGFVNElGMDRvTERJR0w2cWZER1JIVmVfZWFyTDJnOEY3YWlpNTIySExPbmc?oc=5
+- 한국연예예술인협회 화성지부, 지역 상생과 음악의 향수 진동한 2026년 송년회 성료 (경기핫타임뉴스) https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkaWkzSzNiaDItay1jdW4tUmtpam10MVA4U29mLXhxeGVGRElHRVR6bTJLdktEMjlvQ2xMSU02d0lzNWxybXNlblRsNUl0cXJzUU5LTUEyNHpGb0p5ZktXRGJDQkNTdE0?oc=5
+- 하석진, 레시피 묻는 양대혁에 “결이 레스토랑 데리고 와라” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fcDVTbnoxeEs2WmhnckVVbld2Z2tVQ1dQSlo5VHJlbHZ6WklGVk9RX2o3cmpJdFF5M1B1R1BVd1FBMFJpODRxVVVubTcxWFBuQ0xBYjdQUUxtUGF3WmZhT3hpQWE0QQ?oc=5
+- “무슨 발롱도르 수상했니” 맨체스터 유나이티드 최악의 ‘공식발표’ 이후…레알과 합의한 16세 유망주 “다음 주 오피셜 예정” (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFBpaW9UcWJxenlxd0xxY0xPLW1TZ0RndFU2UDJvQjhFYXpsLXp1Zks1Tnk2ZF9SQ2FZbkpLOTl1LUozbHJjZXFVWEVIWk5OeHQ5b0VmVDlJajZkVlB4TUtNNXpMS25MUWtZS3BycXJaRHg?oc=5
+- ‘사랑이온다’ 박유나, 배정남·미람 핑크빛 기류에 “한규영한테 감히” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wdFFEU3VnR3BWLWtuSG5uYmJ0VjR4Uzlsd3h0VkRVUS1jTTdVeW1UZV9PejQwOWQ4STNXczkyNUtFenFFX3J1Nkh0WnhtWWdZa1V0TURaQWJtZVlXWTVDc1plS2w1QQ?oc=5
+- 교통사고 두 번에 드라마 하차…이청아, 10개월 만에 '벌크업 인간' 근황 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE9ta3FobzVxdEY3cFpQS2pqVGlKTDRieUxMc1RZeXN0OVNieW1QRXdySGo3eDFkeDdiNHlCQ3BSVXNIVHNzWFB5Szg3TmdhQVNtWHpwYk9UVFltNWNqTUJaS2gtWUNGNEhFbkhZRHRqU1BYVFnSAXhBVV95cUxNb1RvaHk0ZDl1WnU2ZHZXcHRHanJiQmM2Y2NuakNVX0xleW8tcGVVNUpZb3lVVTk4V1NveElUWlp0MEYwbHRTRGhyN2Zyd3N4ZFVPdFZ2bTlHSEtHZU4xOWYwNk5LSzE1Q0hYWHU2YW9Kc1JpdVAtSmY?oc=5
+- '불화설' 정형돈 부부-박성광♥이솔이, 사진 한 장으로 의심 완벽 해소 (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE16NGdCZkZLSzluY3JMM1Q3VFY5MS1Tbk42ZnpEN2RybWpjSWhBWGtzMk5KS3d1RkotbmJ6OG5fc0I4ZUd2M1NXMTluV2tSNHZvRUltcGZra0d0OWVQR1pTbGRKblpEUy1rVWRTbEg4Qy0?oc=5
+- 순간 최고 4.5%로 2주 연속 종편 1위…김용빈이 세운 기록 한국 예능 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fejJneUEtOGxtMDU2aE1ZWU5sd1g1TGJKU3lTTkcyNVRrNmtXNjIxbXhiVlQwaVI4eWo3b3FqLTZHTHZMakhyQVRpYTRfTVVqVjJ1anVn?oc=5
+- 야구선수♥치어리더 커플 또 탄생…럽스타그램으로 당당하게 열애 공개 (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kMklHYnJncy1tdkJwbXU3Q0JZTERsUUZZZEdJZS1uXzcwZVl4LVF6amkzTl8yNnBFMlBfN0lQOGp6OVhDZXA2V281Y3NMOTNlMV96MA?oc=5
 - ‘굿파트너2’ 정재오, 분노 유발 이중주 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE42T0tlRm9ib1RfSjZEb19yTng5ZmhQMno4aEJBS0VBSUNXdkJKbl9FMnJkWlVMeGtCX3l0UDNZRnZNYVpBRVREU1pfcGRFQVYxNkFOWjk1OG54QlVhOHfSAWNBVV95cUxQZkRiM0tuSzQxRVotbDNMT1N6Q3RSZENhaWVTXzJaM0JpeklKTG5BaWlLUUNvV0ZNWExYakJqaG9iNnV2SlVBMHdnYWRkdVhEdGVhTzQzODNKbGc0U2wySUdxdEE?oc=5
 - '유부남' 된 하정우, 또 '유부초밥' 밈 밀었다..결혼 후 첫 공식석상에서도 '유부유부' (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE9FRWk2cHFnOGpCQnJtMmRIM2lTRS0wRjdzT041SDIwckpVbGp3RVB1OFVGMXdxZm9EMDhxaDF1VEFSenFxbEZiZ0ZwUDFyT01uMGlDcm1ma0dmZ0g5eDNGQzVBcUVldGJiQl9ub1Y4cTQ?oc=5
 - ‘동네한바퀴’ 이만기, 화성 백미리 어촌계 식당 “낙지가 상다리 부러뜨리겠다” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qazdzTVlQWURjMGRyRVNKZVRYd0k2RG5Ed0kzTTVKMWYtRUoyUkdJSzM5MWUzbHV2TXN6eDd4VlNZd2F6T2gtOHhpSjdKeTJiTVM1a3I2TmZub3U1ZWR5alVHYmZ1dw?oc=5
@@ -35,21 +53,3 @@
 - 이선민, 투어스 도훈·유노윤호 칭찬하는 母에 울컥 “댄스곡에 무슨 감동을” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEM3lieTYyVDZzWE5ROU1ZanprUm1ONXNOYkt6ZTRnVU1WVTdPMEZLZUF3a0F4T0ItdmRKLWU2am1obHRMOUFSMkl5enB5Wks0NnJnUWVTUzBHZzJJdG5fT0NuOHY5Zw?oc=5
 - 김선우, '임신 16주차' ♥김가은에 소리 버럭 "뭐가 살쪄!"..알콩달콩 근황 (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5tdzRhMzF6OXhTQy1nYURqUVR0OUtnV1A5Xy1JZEI2RFh0R0V6Z0RWeUlRbkk2YlJVQWNpbHAwLVlyaVBXcFVnVzl2NkNkd3NySDhvQWtLcVpYSi1UU3REMEkyRVliZ2lkLUJ5bDlBQVZ0UGs?oc=5
 - 리센느 미나미, 인기스타상 수상 “열심히 하는 미나미 되겠다” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBbmFOWkVzMlNrOGxyUWVrX0l0el9BMlRtT2d1NGRjdkkzaGdna1g1c1VMbWdNMnJkdUdRTUtNd3hZV0hIYTJ0SDhaSDdkZmF4UHNZX1pocTFoV3ozYVR2TS0xVG1DUQ?oc=5
-- ‘동네한바퀴’ 이만기, 화성 엔티크 경양식집 “진짜 겉바속촉 돈가스” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZQWVmVmJMamhucDM1T2EyWGxielJYZmhOeHNSTllFSWdCZjl1RlMyUU51OEZVQUxWMEdPbVZ0eXpTbWdZajNjbllrYjlwMVUyMDE5VjZsVzNXVHZzeDNDMS1hNEY0QQ?oc=5
-- 25살 스테파니를 35살로 봤다고?…62세 前빅리거와 벌써 6년째 열애 (스포츠서울) https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jQjVmemxvaUJsTm9YWURmTVpMZlN2WlZYQmJIZFg3UGJPOGYzaThVek93eXNFX01lMUJfdnVTb3NSM1VNZ04temlUWUloM3NOREMxR21xLUE?oc=5
-- 정형돈, 연락처까지 삭제하며 지드래곤 보호 '참 우정' (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE9WSXNBV3BiVnFrOGg1NVVqZ2pkclZ5akE3bmtWZHVrNlozOUNCWmpQWUtYVnlqM3lNa05KTlRRX0sxMFFjeGNOLTVkcXJqVFUwekl0WTRoRnY3Nlc5OXlsUXdhRXJPMVh5eWZyRGNSN0w?oc=5
-- 리센느 원이, 팬사인회 당일 건강 이상으로 불참 "갑작스런 소식 죄송" (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE91eFJYYTZ0cUppUWZWTnNFN0RJR3A1blNqUEk3ZEhNMU1XRjBKRWZ3RDJSc180MkR2WmVVc0hCWld5c1I0WlFNNk1qUFNFUGRWZmJLY3lqaVM5Sm9ZUGF1Y0xBdzRXc093S0doa3M0cWQ?oc=5
-- 리센느 미나미, ‘날 위한 이별’ 완벽 소화...“울컥할 정도” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DcnhYaEdFWmFwVEdVeVlOdjgwRkRYZ1dud19wZm1GYkpyY1JOM2RUc21RRXNLMWh0aXlnRGlWTE4yVDBKczN0VUFwT3dJNFFaR1h4VVR6aXdsSE13VXRVUkxEMXRGQQ?oc=5
-- 'SBS 가요대전' 티켓 '리셀'에 칼 빼들었다…좌석 취소 초강수 > 연예뉴스 (SeattleN) https://news.google.com/rss/articles/CBMiSkFVX3lxTE5SeGlOdWhDMzk4T1RRcEk2U2k2c05iRURvUlRCZXowdk5qRXZhQXl2dHRfdF9hWGFxZ2phNVpUTjFOMnI0UW5RVTVR?oc=5
-- 임패스 IMPASSE | Ep.03 Bleed Through | AI BL DRAMA - YouTube (Howl.link) https://news.google.com/rss/articles/CBMiO0FVX3lxTE1WM3BTaVloOXhabGRtUW1UenVSTnhRMWFJcVZnWWFhdWo3UWd4eTdPSk02WWFtQ1ZDbVg4?oc=5
-- 에이티즈 성화·산·우영, 배드 챌린지 끝판왕 선보인다 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE14V0ZoQ09GNl8ta3VBcmRpT29UY1A1UmhSSEpGbUZ4TW4tMXlMcWpha1VESTFkZEdWYVVUZzQ0NnRDM0RIeTZTSW44b3k5NU1pSDNla1Q5WTluNmo1NXJPM0hLLUk5a1lhVXdDaF9B?oc=5
-- 키움 한지빈 트레이너, 16년 열애 끝에 20일 결혼 (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE52UjRxNWEzbVpaUXgxNEV2NURlWUh6QU84M1FDLUpveHo3cEE1eVVNQmR1Yk4tU2QxNWdaaU5PcHN5aEp0b3hsUnJURTFzaVdudFlrSHNHN0V3dmVjcEZ5SHBPZ0VWY0RaNUFPVHBxTUc?oc=5
-- 산들, 피자로 원푸드 다이어트? “좋아하는 음식 선택...바보였다” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lNjM3LVdQWFk3eDNYTXlhaTZHcGpHVHREcVRuNlZXTWJlNFBMYjlwVXRMVHN3bnRuVGRMTGtrYWN1bFdzVDhPUmpjT2xhVlNENmo2TXQtZDhEdlhyandkaE12M3N3UQ?oc=5
-- 권민아, 영상통화 이벤트 당일 취소 "건강 문제..새벽에 생긴 일 당혹스러워" (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFBMa2xkNWlYTlZwZmdCOXRjR2ZKbElWY0pqUWFDYTNvMjR6U0lRamJsZVRPUExOR3V4U0pTMWJaRTUyTnFvbFVQVmVBZXU5LXkxdVFJVGZDYXp3VlFXQWtsaVkzNkI2MTdLUjF6eHFDVzY?oc=5
-- 이찬원, 브랜드가치 7위에도 뉴스·추천·열독 1위…예능 투표 25만표 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFAzQUczaURZQU0xbG5lYkJjeGdkZnFLTktzVVo2T05XV2FrZVBZSlJOVnY3X08xU2ZWZk9TUDE2b285SERMOTItWHVvSjFKZEs4NEw0STVaRFVpcmtuVHI4N0lDblR4dVNTVlpHNGVraXM5QQ?oc=5
-- 선우정아, 10CM ‘그대안의 블루’ 히든 게스트 등판...이소라 “잘한다” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RU2x4QU5ZcV9vbWN3UG9NY3ZnR0kwVGYyNHlNam10aGxpTGFHdmNxWmMzbk51MEJmRUF5UWhLSF94QTNxc3ppTFBHcUpWemxudWk3aHAwc1RHeVl5b2JFYmlXbVRPdw?oc=5
-- 로이킴, 강산에 ‘넌 할 수 있어’ 선곡...김희선 “정말 힘이 되는 노래” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3UDZJc0xuTEI4WGtQLUw2aE1JZ0JsZDNPaHVNMUN0WG1IdTkxRDBIeUw1LVN1ZENncXdKbEd6YXBDajdCUkxlV0t3cTFlR2Q3UE4wZFJxRUsxaFVMRXdHSVlsZEZ4Zw?oc=5
-- BTS, '뉴욕 집단 폭행' 피해자 애도 "누구의 생명도 희생되어선 안돼" (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE8wbU9nS3hIbnNTVENwcW0zY19WX2RUWFJSczNSV3J6RTc3R2h3WDVELVFKTV9qd2xxcHM5S1dzamFCT294OGYtREFaNUtJb0swMmIzYXRRUnFzTWgtWkhrblFxT29NUlZBRllUYklrMHE?oc=5
-- 이찬원, 소향 VS 식스 퀸즈 맞대결에 “혼자서 6인 몫 하는 분” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FVWQ0VEFXdTB4bkVjMUY3bHpsdzI3c1lwa2FNRFNwMWl1YndmYU96M1d6em10NGQyVko3RnUzMWJJNEhEb0ZCZmtGakhSWFg0bDlWaVdoVmhYLTV5aGVDWVdNX3h3dw?oc=5
-- ‘굿파트너2’ 장나라·김혜윤, 거대 로펌과 맞붙는다 (매일경제) https://news.google.com/rss/articles/CBMiRkFVX3lxTE1KZkU4S3Y4R2NLbnJMUVBWMTZhMDYwcWctS0tlN1pGY2dEY0Jibk1uY1REMWZwZFhKb1RfTW1mTjVRQk5PUmc?oc=5
-- 발표 대신 사진 한 장…강지은, SSG 투수 정동윤과 열애 (매일경제) https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4NTVHdi16d3ZIYzJPcll0cDFicjl6cDZnZHN2ZGVpVFRvVFB1dEMxYWpUTXVyRldEcGgxclZwVlJ0QzNpYUYzTnN2NmdKVlVCVkdPbDBpRQ?oc=5

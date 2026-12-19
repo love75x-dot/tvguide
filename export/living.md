@@ -1,10 +1,10 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-19 22:11 (한국 시간)
+갱신: 2026-12-19 23:01 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 192건) · 많이 다룬 방향: 추천, 주의
+- **김장** (계절 살림, 기사 191건) · 많이 다룬 방향: 추천, 주의
 - **난방** (계절 살림, 기사 71건) · 많이 다룬 방향: 절약, 주의, 추천
 - **전기요금** (생활비·절약, 기사 15건) · 많이 다룬 방향: 절약
-- **관리비** (생활비·절약, 기사 8건)
+- **관리비** (생활비·절약, 기사 9건)
 - **동파** (계절 살림, 기사 7건)
 - **곰팡이** (청소·세탁, 기사 6건) · 많이 다룬 방향: 주의
 - **인테리어** (인테리어·가구, 기사 6건)
@@ -36,6 +36,7 @@
 
 ## 최근 리빙 소식
 - [위키 꿀팁 ] 커튼 걷고 난방기 앞 비우세요, 화재 위험 줄어요 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184689
+- 전북도, 산후건강 관리비 30만 원으로 인상 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743421&ref=A
 - 뽁뽁이는 창문에 '이렇게' 붙여야 되네요…난방비 아끼려면 알아두세요... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183487
 - 트리만 228만 원 실화? 이현이, 럭셔리 편집샵 가격에 '기겁' (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-19/202612190100113200008711
 - 침대 매트리스 ‘이 방향’으로 돌려보세요… 돈이 저절로 굳는 방법입... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183510
@@ -54,4 +55,3 @@
 - SK, 31년째 이어온 김장 나눔…누적 141만 포기 이웃에 전달 (sportsseoul.com) https://www.sportsseoul.com/news/read/1657631?ref=naver
 - 앞치마 끈 세탁 전 리본으로 묶어 빨래 엉킴 줄이기 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=425653
 - "멀쩡한 것까지 버려야 하나"…딸기 한 알에 곰팡이 피었다면 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121915131349129
-- [ESG] SK그룹, 31년째 김장 나눔…에쓰오일, 서울역 구도일 트리 운영 (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2422801

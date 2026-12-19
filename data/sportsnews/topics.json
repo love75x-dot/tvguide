@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T22:11:06.214209+09:00",
+ "updated": "2026-12-19T23:01:51.122150+09:00",
  "topics": [
   {
    "name": "K리그",
    "kind": "축구",
-   "count": 79,
+   "count": 80,
    "angles": [
     "경기 결과",
     "이적·계약",
@@ -12,6 +12,12 @@
     "부상"
    ],
    "items": [
+    {
+     "title": "[오피셜] ‘강력한 중거리 슛’ 안데르손, 11월 K리그 이달의 골 수상",
+     "link": "https://www.goal.com/kr/뉴스/a/blt8966bbfa2c1b6539",
+     "t": "2026-12-19T23:00:00+09:00",
+     "by": "goal.com"
+    },
     {
      "title": "[오피셜] ‘연속 결정적 선방’ 김경민, 11월 K리그 이달의 세이브 수상",
      "link": "https://www.goal.com/kr/뉴스/a/blt8b38dc1d0c7c87d0",
@@ -35,19 +41,13 @@
      "link": "https://sports.khan.co.kr/article/202612191733003?pt=nv",
      "t": "2026-12-19T17:34:00+09:00",
      "by": "sports.khan.co.kr"
-    },
-    {
-     "title": "[축구] K리그 1 2위 대전, 주민규·이창근과 재계약",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3458793",
-     "t": "2026-12-19T12:20:00+09:00",
-     "by": "newscj.com"
     }
    ]
   },
   {
    "name": "손흥민",
    "kind": "축구",
-   "count": 70,
+   "count": 71,
    "angles": [
     "대표팀",
     "경기 결과",
@@ -55,6 +55,18 @@
     "부상"
    ],
    "items": [
+    {
+     "title": "' 손흥민 →메시 다 넘었다' 독일 레전드 토마스 뮐러 버틴 밴쿠버 화이트...",
+     "link": "https://www.sportschosun.com/football/2026-12-19/202612190100113320008718",
+     "t": "2026-12-19T22:47:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "손흥민 은 못 안아보고 조기 귀국→목표로 달렸던 ‘그 우승컵’…독일...",
+     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025903",
+     "t": "2026-12-19T22:39:00+09:00",
+     "by": "spotvnews.co.kr"
+    },
     {
      "title": "토트넘이 ' 손흥민 급'이라고 생각하는 마르무쉬, 사실 과르디올라가 추천...",
      "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102521",
@@ -72,18 +84,6 @@
      "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102516",
      "t": "2026-12-19T18:00:00+09:00",
      "by": "fourfourtwo.co.kr"
-    },
-    {
-     "title": "\"이강인은 손흥민 처럼 훌륭한 친구\"라더니 또 붙어 다니며 우정 과시......",
-     "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102515",
-     "t": "2026-12-19T17:40:00+09:00",
-     "by": "fourfourtwo.co.kr"
-    },
-    {
-     "title": "\"주장은 손흥민\"...모레노, '캡틴 교체설'에 확실히 선 그었다",
-     "link": "https://www.insight.co.kr/news/586799",
-     "t": "2026-12-19T17:10:00+09:00",
-     "by": "insight.co.kr"
     }
    ]
   },
@@ -133,7 +133,7 @@
   {
    "name": "김민재",
    "kind": "축구",
-   "count": 38,
+   "count": 37,
    "angles": [
     "경기 결과",
     "부상",
@@ -299,46 +299,6 @@
    ]
   },
   {
-   "name": "KLPGA",
-   "kind": "골프",
-   "count": 14,
-   "angles": [
-    "경기 결과"
-   ],
-   "items": [
-    {
-     "title": "'유종의 미' 유지나, KLPGA 타이완 모바일 오픈 압승…청야니 7위(종합)",
-     "link": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022900",
-     "t": "2026-12-19T11:38:00+09:00",
-     "by": "golfhankook.hankooki.com"
-    },
-    {
-     "title": "'6타 차 압승' 유지나, 대만서 부활 신호탄... KLPGA 정규투어 시드 잃은...",
-     "link": "https://www.maniareport.com/view.php?ud=202612182321305802dad9f33a29_19",
-     "t": "2026-12-18T23:37:00+09:00",
-     "by": "maniareport.com"
-    },
-    {
-     "title": "'은퇴 고민' KLPGA 유지나, 타이완 모바일 레이디스 오픈 우승",
-     "link": "https://www.newspim.com/news/view/20261218001161",
-     "t": "2026-12-18T19:44:00+09:00",
-     "by": "newspim.com"
-    },
-    {
-     "title": "KLPGA 유지나, 타이완 모바일 레이디스 오픈 우승",
-     "link": "https://www.newsis.com/view/NISX20261218_0003915670",
-     "t": "2026-12-18T19:27:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "유지나, KLPGA 타이완 모바일 오픈 6타차 압도적인 우승",
-     "link": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022898",
-     "t": "2026-12-18T15:48:00+09:00",
-     "by": "golfhankook.hankooki.com"
-    }
-   ]
-  },
-  {
    "name": "쇼트트랙",
    "kind": "기타 종목",
    "count": 14,
@@ -420,9 +380,49 @@
    ]
   },
   {
+   "name": "KLPGA",
+   "kind": "골프",
+   "count": 13,
+   "angles": [
+    "경기 결과"
+   ],
+   "items": [
+    {
+     "title": "'유종의 미' 유지나, KLPGA 타이완 모바일 오픈 압승…청야니 7위(종합)",
+     "link": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022900",
+     "t": "2026-12-19T11:38:00+09:00",
+     "by": "golfhankook.hankooki.com"
+    },
+    {
+     "title": "'6타 차 압승' 유지나, 대만서 부활 신호탄... KLPGA 정규투어 시드 잃은...",
+     "link": "https://www.maniareport.com/view.php?ud=202612182321305802dad9f33a29_19",
+     "t": "2026-12-18T23:37:00+09:00",
+     "by": "maniareport.com"
+    },
+    {
+     "title": "'은퇴 고민' KLPGA 유지나, 타이완 모바일 레이디스 오픈 우승",
+     "link": "https://www.newspim.com/news/view/20261218001161",
+     "t": "2026-12-18T19:44:00+09:00",
+     "by": "newspim.com"
+    },
+    {
+     "title": "KLPGA 유지나, 타이완 모바일 레이디스 오픈 우승",
+     "link": "https://www.newsis.com/view/NISX20261218_0003915670",
+     "t": "2026-12-18T19:27:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "유지나, KLPGA 타이완 모바일 오픈 6타차 압도적인 우승",
+     "link": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022898",
+     "t": "2026-12-18T15:48:00+09:00",
+     "by": "golfhankook.hankooki.com"
+    }
+   ]
+  },
+  {
    "name": "페이커",
    "kind": "기타 종목",
-   "count": 13,
+   "count": 12,
    "angles": [
     "경기 결과"
    ],
@@ -543,7 +543,7 @@
   {
    "name": "KBL",
    "kind": "농구",
-   "count": 10,
+   "count": 9,
    "angles": [
     "경기 결과"
    ],
@@ -621,44 +621,6 @@
    ]
   },
   {
-   "name": "신유빈",
-   "kind": "기타 종목",
-   "count": 7,
-   "angles": [],
-   "items": [
-    {
-     "title": "세계 1위 임종훈- 신유빈 , 탁구 종합선수권 출격…23일 제천서 개막",
-     "link": "https://www.news1.kr/sports/general-sport/6392295",
-     "t": "2026-12-19T09:59:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "탁구 종합선수권 23일 개막… 신유빈 2연패 도전 나선다",
-     "link": "https://www.seoul.co.kr/news/sport/table-tennis/2026/12/18/20261218500309?wlog_tag3=naver",
-     "t": "2026-12-18T18:13:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "세계 1위 신유빈 -임종훈, 탁구 종합선수권 출격…23일 개막",
-     "link": "https://www.newsis.com/view/NISX20261218_0003915425",
-     "t": "2026-12-18T17:17:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "탁구 종합선수권 23일 개막… 신유빈 , 단식 불참-혼합복식 2연패 도전",
-     "link": "https://swtvnews.com/news/newsview.php?ncode=1065599338121302",
-     "t": "2026-12-18T16:58:00+09:00",
-     "by": "swtvnews.com"
-    },
-    {
-     "title": "제80회 종합탁구선수권 23일 개막…오준성· 신유빈 -임종훈 2연패 도전",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304102",
-     "t": "2026-12-18T15:58:00+09:00",
-     "by": "topstarnews.net"
-    }
-   ]
-  },
-  {
    "name": "KBO",
    "kind": "야구",
    "count": 6,
@@ -697,6 +659,44 @@
      "link": "https://www.ftimes.kr/news/articleView.html?idxno=41725",
      "t": "2026-12-17T22:18:00+09:00",
      "by": "ftimes.kr"
+    }
+   ]
+  },
+  {
+   "name": "신유빈",
+   "kind": "기타 종목",
+   "count": 6,
+   "angles": [],
+   "items": [
+    {
+     "title": "탁구 종합선수권 23일 개막… 신유빈 2연패 도전 나선다",
+     "link": "https://www.seoul.co.kr/news/sport/table-tennis/2026/12/18/20261218500309?wlog_tag3=naver",
+     "t": "2026-12-18T18:13:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "세계 1위 신유빈 -임종훈, 탁구 종합선수권 출격…23일 개막",
+     "link": "https://www.newsis.com/view/NISX20261218_0003915425",
+     "t": "2026-12-18T17:17:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "탁구 종합선수권 23일 개막… 신유빈 , 단식 불참-혼합복식 2연패 도전",
+     "link": "https://swtvnews.com/news/newsview.php?ncode=1065599338121302",
+     "t": "2026-12-18T16:58:00+09:00",
+     "by": "swtvnews.com"
+    },
+    {
+     "title": "제80회 종합탁구선수권 23일 개막…오준성· 신유빈 -임종훈 2연패 도전",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304102",
+     "t": "2026-12-18T15:58:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
+     "title": "한국 탁구 최강자 가린다…오준성· 신유빈 -임종훈 나란히 2연패 도전",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095056",
+     "t": "2026-12-18T15:51:00+09:00",
+     "by": "jnilbo.com"
     }
    ]
   },
@@ -865,28 +865,6 @@
    ]
   },
   {
-   "name": "김하성",
-   "kind": "야구",
-   "count": 2,
-   "angles": [
-    "이적·계약"
-   ],
-   "items": [
-    {
-     "title": "ESPN, ' 김하성 영입' 디트로이트 반등 전망…\"AL 중부지구 2위 예상\"",
-     "link": "https://www.newsis.com/view/NISX20261219_0003915879",
-     "t": "2026-12-19T10:35:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "2022년 한화 캠프 찾은 류현진처럼?…이정후·김하성·김혜성·송성문, ...",
-     "link": "http://www.spochoo.com/news/articleView.html?idxno=133039",
-     "t": "2026-12-16T22:46:00+09:00",
-     "by": "spochoo.com"
-    }
-   ]
-  },
-  {
    "name": "농구 대표팀",
    "kind": "농구",
    "count": 2,
@@ -906,28 +884,6 @@
      "link": "https://www.newsis.com/view/NISX20261217_0003913279",
      "t": "2026-12-17T15:54:00+09:00",
      "by": "newsis.com"
-    }
-   ]
-  },
-  {
-   "name": "박현경",
-   "kind": "골프",
-   "count": 2,
-   "angles": [
-    "경기 결과"
-   ],
-   "items": [
-    {
-     "title": "KLPGA 홍보모델 발표...박결 9년째·박현경 임희정 8년 연속",
-     "link": "https://www.ytn.co.kr/_ln/0107_202612162309404038",
-     "t": "2026-12-16T23:09:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "박결, 여자골프 역대 최다인 9번째…임희정·박현경은 8년 연속 [ KLPGA 홍...",
-     "link": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022891",
-     "t": "2026-12-16T22:20:00+09:00",
-     "by": "golfhankook.hankooki.com"
     }
    ]
   },
@@ -994,42 +950,60 @@
    ]
   },
   {
-   "name": "이정후",
-   "kind": "야구",
-   "count": 2,
+   "name": "T1",
+   "kind": "기타 종목",
+   "count": 1,
    "angles": [],
    "items": [
     {
-     "title": "손흥민, 해외파 스포츠 인물 관심도 9주 연속 1위… 이정후 2위",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895165",
-     "t": "2026-12-16T23:50:00+09:00",
-     "by": "hansbiz.co.kr"
-    },
-    {
-     "title": "2022년 한화 캠프 찾은 류현진처럼?…이정후·김하성·김혜성·송성문, ...",
-     "link": "http://www.spochoo.com/news/articleView.html?idxno=133039",
-     "t": "2026-12-16T22:46:00+09:00",
-     "by": "spochoo.com"
+     "title": "[LCK 어워드] 최고의 감동 T1 ·최고의 1분 한화생명…후원사 특별상 빛낸...",
+     "link": "https://www.techm.kr/news/articleView.html?idxno=158426",
+     "t": "2026-12-16T23:20:00+09:00",
+     "by": "techm.kr"
     }
    ]
   },
   {
-   "name": "피겨",
-   "kind": "기타 종목",
-   "count": 2,
+   "name": "강소휘",
+   "kind": "배구",
+   "count": 1,
    "angles": [],
    "items": [
     {
-     "title": "12월 19일 케이뱅크 AI 퀴즈 정답, 앞을 보고 뛰는 피겨 점프는",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=425465",
-     "t": "2026-12-19T10:04:00+09:00",
-     "by": "vegannews.co.kr"
-    },
+     "title": "강소휘·모마 53점 합작 한국도로공사, 홈팬 열띤 응원 속 흥국생명에 ...",
+     "link": "https://www.mydaily.co.kr/page/view/2026121918270836576",
+     "t": "2026-12-19T18:58:00+09:00",
+     "by": "mydaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "김민선",
+   "kind": "기타 종목",
+   "count": 1,
+   "angles": [],
+   "items": [
     {
-     "title": "환상적인 갈라 피겨 축하공연",
-     "link": "https://www.newspim.com/news/view/20261218001143",
-     "t": "2026-12-18T19:10:00+09:00",
-     "by": "newspim.com"
+     "title": "김민선 \"美서도 '럭키세븐' 기운 이어갈 것…믿을 건 그린적중률\"",
+     "link": "https://www.hankyung.com/article/2026121771271",
+     "t": "2026-12-17T18:02:00+09:00",
+     "by": "hankyung.com"
+    }
+   ]
+  },
+  {
+   "name": "김하성",
+   "kind": "야구",
+   "count": 1,
+   "angles": [
+    "이적·계약"
+   ],
+   "items": [
+    {
+     "title": "ESPN, ' 김하성 영입' 디트로이트 반등 전망…\"AL 중부지구 2위 예상\"",
+     "link": "https://www.newsis.com/view/NISX20261219_0003915879",
+     "t": "2026-12-19T10:35:00+09:00",
+     "by": "newsis.com"
     }
    ]
   }

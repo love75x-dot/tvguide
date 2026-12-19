@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-19 22:11 (한국 시간)
+갱신: 2026-12-19 23:01 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 28건) · 많이 다룬 방향: 먹는 법, 에 좋은
+- **혈당** (질환·증상, 기사 29건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **수면** (운동·생활, 기사 27건) · 많이 다룬 방향: 효능
 - **독감** (질환·증상, 기사 18건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **우유** (식품·제철, 기사 17건) · 많이 다룬 방향: 먹는 법, 효능
@@ -18,6 +18,11 @@
 - **커피** (식품·제철, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법
 
 ## 최근 24시간 건강 소식
+- “ 혈당 걱정에 밥 양부터 줄였는데”…식사 때 ‘이것’ 곁들였더니 나... (sedaily.com) https://www.sedaily.com/article/20128782?ref=naver
+- 인지 기능 원료로 인정받은 차즈기추출물, 기관지 분야로 연구 확대 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=72864
+- 육중완이 “정신이 맑아진다”며 하는 운동 … 사실은 치명적일 수도 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802063.html
+- 쿠팡로지스틱스서비스, '제주까지 혹한기 건강 관리 ' 확대…배송기사 건... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155730
+- 봉화군보건소, 농업인 1,300명 대상 건강증진 캠페인…교육 연계 14회 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3787233
 - 인지기능만 챙기다 콩팥 놓친다…치매 환자가 꼭 경계할 급성 질환 [헬... (seoul.co.kr) https://www.seoul.co.kr/news/life/health-news/2026/12/17/20261217500292?wlog_tag3=naver
 - “육아 근육통인 줄” 30대 여성, 알고 보니 폐암 4기… ‘이곳’ 아팠... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801918.html
 - 정상인 줄 알았는데…가면고혈압 주의보 [헬스] (mk.co.kr) https://www.mk.co.kr/article/12232099
@@ -43,8 +48,3 @@
 - 인생 2막, 돈보다 ' 건강 ' 먼저... 연말연시 실천할 3가지 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295040&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
 - 혈압 잴 때마다 '들쭉날쭉'…평균 혈압만 보고 안심할 일 아니다 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60872
 - 미숙아 패혈증 위험, AI로 맞춤형 예방 가능성…정맥영양 기간이 핵심 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632739
-- [약손+] 턱에서 이상한 소리가 나요 ⑬턱관절 장애를 예방 하려면? (dgmbc.com) https://dgmbc.com/NewsArticle/879252
-- "유전자치료, 정말 평생 한 번뿐일까"…25년 만에 다시 맞은 혈우병 B 환... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46357
-- 나와 정치적인 생각이 다르다고 '나쁜 사람'인가요? (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295654&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-- 뇌 영양제 처방 세계 1등?…‘기억력 좋아지는 약은 없다’ [닥터한방] (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743275&ref=A
-- “뇌에 베타 아밀로이드 쌓이는 것 막는다”… 매일 마시면 좋은 ‘음료... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802024.html

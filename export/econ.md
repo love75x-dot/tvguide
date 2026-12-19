@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-19 22:11 (한국 시간)
+갱신: 2026-12-19 23:01 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 29곳)
    - “포르투 지하철은 어느 층으로 갈까”…루이스 1세 다리 상부 갑판 https://www.vegannews.co.kr/news/article.html?no=425779
@@ -50,6 +50,12 @@
 - 버팀목 전세자금대출 기본 금리 연 1.9~3.5%…일반·청년·신혼부부 한도... (마감 2027-03-05) https://www.cbci.co.kr/news/articleView.html?idxno=637481
 
 ## 최근 24시간 소식
+- “사망자 193명, 확진자 15만명” 발칵…1100억 긴급 예산 투입하고 비상... (seoul.co.kr) https://www.seoul.co.kr/news/international/topic-global/2026/12/17/20261217500296?wlog_tag3=naver
+- 현대건설, 부천 중동역 동측 사업 확보…도시정비 수주 15조원 돌파 (thedailypost.kr) https://www.thedailypost.kr/news/articleView.html?idxno=118072
+- 美 경제성장률 2.6%로 상향…AI 투자 열풍에 2029년까지 2%대 성장 전망 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853346
+- 어른은 못 듣고 아이들만 듣는 소리…일본의 비행청소년 퇴치 장치? (weekly.khan.co.kr) https://weekly.khan.co.kr/article/202612192225001
+- 오늘의운세 12월20일 띠별운세 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612190138
+- 전국 휘발유 1833.5원…31주째 하락 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000095247
 - ‘ 월급 1378만원꼴’ 국회의원 수당 3.9% 인상…“이럴 때만 한 마음” ... (sedaily.com) https://www.sedaily.com/article/20128779?ref=naver
 - 딜로이트 미국 법인 급여 자료 침해, 38만9,450명 영향…사회보장번호·계... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210370
 - 연은 총재 "AI 투자, 물가 상승 압력 키워"…추가 금리 인상 가능성 시사 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761556
@@ -74,9 +80,3 @@
 - 한국은 대학 졸업해도 백수인데…“3학년부터 모셔간다” 파격 채용 나... (sedaily.com) https://www.sedaily.com/article/20128773?ref=naver
 - 올해 도시정비 큰 장…‘투톱’ 압구정엔 현대, 여의도엔 래미안 (mk.co.kr) https://www.mk.co.kr/article/12238442
 - 로또 당첨번호 조회 1255회 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612190135
-- '7만전자·20만닉스' 거론한 그 전문가…이번엔 더 암울한 전망 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180151&t=NN
-- 한국은행 이전 반발에 부산일보 "수도권 기득권 지키려는 모습" (mediatoday.co.kr) https://www.mediatoday.co.kr/news/articleView.html?idxno=339195
-- 李대통령, '한국은행 지방이전' 공식화… 한은 "못 간다" 강력 반발 (skyedaily.com) https://m.skyedaily.com/news_view.html?ID=316473
-- 한은 지방 이전 갈등 확산...“국가 정책 협조해야” vs “공개토론 촉구... (m-economynews.com) https://www.m-economynews.com/news/article.html?no=74614
-- 추위 잊고 '미리 크리스마스'...ACC 윈터 페스타 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612192032006816
-- 나이, 소득 다 안 본다...광주에서 혼인신고하면 얻는 '혜택' (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184151

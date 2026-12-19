@@ -1,11 +1,11 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-19 22:11 (한국 시간)
+갱신: 2026-12-19 23:01 (한국 시간)
 ## 지금 자동차 이슈
-1. **현대차그룹 새만금** (언론사 41곳)
+1. **현대차그룹 새만금** (언론사 40곳)
    - 현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…2027년 3월 착... https://www.webeconomy.co.kr/news/articleView.html?idxno=2422187
    - 현대차그룹, "새만금 AI 데이터센터 투자 10조원 규모 확대" https://www.gametoc.co.kr/news/articleView.html?idxno=114179
    - 현대차그룹, 새만금 AIDC 10조 확대…피지컬 AI 판 키운다 https://www.ntoday.co.kr/news/articleView.html?idxno=131822
-2. **투자** (언론사 40곳)
+2. **투자** (언론사 39곳)
    - 테슬라, 자체 80억 달러 투자하는 텍사스 칩 시설에 주 보조금 4,000만 달... https://www.wikitree.co.kr/articles/1184688
    - "한국은 돈 많이 벌어"…투자 압박하는 트럼프 https://news.sbs.co.kr/news/endPage.do?news_id=N1008900903&plink=ORI&cooper=NAVER
    - 6000억 달러 투자 진행하는데…美, 또 알래스카 500억불 거론 https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990085.html
@@ -48,14 +48,14 @@
    - [법안돋보기] 배달 오토바이 막는 아파트, 배달비 더 낼 수도···배민·... https://www.womaneconomy.co.kr/news/articleView.html?idxno=262530
 
 ## 지금 IT 이슈
-1. **개인정보 유출** (언론사 22곳)
+1. **개인정보 유출** (언론사 21곳)
    - 웹젠 '뮤 모나크' 운영관리 서버 해킹 의심…고객 개인정보 유출 가능성 https://www.dailysecu.com/news/articleView.html?idxno=210367
    - 호반 H1 클럽 “불법 접근으로 회원 개인정보 유출” https://www.etnews.com/20261219000064
    - H1 클럽 “불법 접근으로 회원 개인정보 유출” https://www.etnews.com/20261219000064
 2. **해킹** (언론사 40곳)
+   - 해킹 뚫릴수록 삼전은 “오히려 땡큐?”…증권가 “반도체 더 필요해”... https://www.sedaily.com/article/20128781?ref=naver
    - 웹젠 '뮤 모나크' 운영관리 서버 해킹 의심…고객 개인정보 유출 가능성 https://www.dailysecu.com/news/articleView.html?idxno=210367
    - 교보문고 학술논문 서비스 해킹 …한국고고학회 등 학회 회원 개인정보 ... https://www.dailysecu.com/news/articleView.html?idxno=210366
-   - "해킹 뚫릴수록 반도체 더 필요하다"…'53만전자' 초유의 전망에 개미들... http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612190053&t=NN
 3. **노동당 전원회** (언론사 11곳)
    - 北, 노동당 전원회의 18일 소집…핵 강화 입장 나오나 https://www.chosun.com/politics/diplomacy-defense/2026/12/19/HVISZJ362NDW5L63TUVQUMQCNM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 북, 어제 노동당 전원회의 확대회의 시작 https://www.joongang.co.kr/article/25489031
@@ -68,12 +68,15 @@
    - 민트로켓, '데이브 더 다이버' 공식 모드 지원 예고 https://www.fetv.co.kr/news/articleView.html?idxno=315688
    - 민트로켓, '데이브 더 다이버' 공식 모드 지원한다…이용자 제작 콘텐츠... https://www.sportschosun.com/entertainment/2026-12-19/202612190100111560008573
    - [A 게임 가 소식] 민트로켓, '데이브 더 다이버' 공식 모드 지원 및 신작 ... https://www.asiaa.co.kr/news/articleView.html?idxno=276880
-6. **반도체** (언론사 16곳)
+6. **반도체** (언론사 17곳)
+   - 해킹 뚫릴수록 삼전은 “오히려 땡큐?”…증권가 “반도체 더 필요해”... https://www.sedaily.com/article/20128781?ref=naver
    - "해킹 뚫릴수록 반도체 더 필요하다"…'53만전자' 초유의 전망에 개미들... http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612190053&t=NN
    - 앰코코리아 송도 테스트동 준공, 인천 AI 반도체 산업 도약 https://www.businesskorea.co.kr/news/articleView.html?idxno=284112
-   - SK하이닉스, 기후테크 산업 육성·용인 반도체 클러스터 환경관리 강화 https://www.webeconomy.co.kr/news/articleView.html?idxno=2422181
 
 ## 최근 자동차·오토바이 소식
+- 뉴욕 타임스퀘어에 뜬 기아 [TF사진관] (tf.co.kr) https://news.tf.co.kr/read/photomovie/2403231.htm
+- 2027 카운트다운 앞둔 타임스퀘어… 기아 텔루라이드 터보-하이브리드 전... (tf.co.kr) https://news.tf.co.kr/read/photomovie/2403229.htm
+- "새만금 AI 데이터센터, 더 크고 더 빠르게"…가동목표 2030→2029년 앞당... (pressian.com) https://www.pressian.com/pages/articles/2026121920551175379?utm_source=naver&utm_medium=search
 - 테슬라, 자체 80억 달러 투자하는 텍사스 칩 시설에 주 보조금 4,000만 달... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184688
 - CES는 나의 산티아고였다… 11년의 기술 순례길 (betanews.net) https://www.betanews.net/article/view/beta202612190030
 - [일요잡담] 일은 남고, 자리는 사라진다 (ilemonde.com) https://www.ilemonde.com/news/articleView.html?idxno=31241
@@ -91,11 +94,13 @@
 - 중국, 한·미·EU산 합성고무 반덤핑 관세 5년 연장 (biz.chosun.com) https://biz.chosun.com/international/international_economy/2026/12/19/YJGXM2NAZRH7JHIJTGKA3VJYNQ/?utm_source=naver&utm_medium=original&utm_campaign=biz
 - 中, 한국·미국·EU산 합성고무 반덤핑 관세 5년 연장 (kukinews.com) https://www.kukinews.com/article/view/kuk202612190030?mtm_campaign=naver
 - 중국, 한국·미국·EU산 합성고무 반덤핑 관세 5년 연장 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10974847?ref=naver
-- 中, 한국산 합성고무에 반덤핑 관세 5년 더 연장 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121919091244934
-- 중국, 한국산 합성고무 반덤핑 관세 5년 연장 (kbmaeil.com) https://www.kbmaeil.com/article/20261219500208
-- 6000억 달러 투자 진행하는데…美, 또 알래스카 500억불 거론 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990085.html
 
 ## 최근 IT 소식
+- 갤럭시 S27도 안 나왔는데…통관기록서 'S27 FE' 후속작 흔적 포착 (kpinews.kr) https://www.kpinews.kr/newsView/1065620359533909
+- 해킹 뚫릴수록 삼전은 “오히려 땡큐?”…증권가 “반도체 더 필요해”... (sedaily.com) https://www.sedaily.com/article/20128781?ref=naver
+- 챗GPT 포 마케팅, 캠페인 1~2시간이 10분으로…다만 타불라 후기일 뿐 검... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184692
+- [2026결산/디스플레이] OLED 1위 되찾은 한국… '확장' 삼성D·'실리' LGD (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121814324438515
+- [시세] 수이(SUI) 하루 새 9% 뛰었다…0.6164달러 넘을까 (coinreaders.com) http://coinreaders.com/280010
 - MS 익스체인지 서버 노린 '네메시스' 공격…패치 나흘 뒤 랜섬웨어 배포... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210371
 - 소닉월 원격접속 장비서 인증 우회 취약점 …악용 시도 정황에 패치 권고 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210369
 - '모두의 AI ' 출시 사흘 성적표, 내년 GPU 예산은 이용 실적 따라 나눈다 (platum.kr) https://platum.kr/archives/301678
@@ -111,8 +116,3 @@
 - [카카오] 카카오, 이모티콘 연말결산 공개…카카오페이, 참여형 금융교... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2420038
 - [핫 게임 ] 펄어비스, '도깨비' 게임 플레이 영상 공개…엔씨, 임직원 기부... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2420074
 - 교보문고 학회 홈페이지 서비스 해킹 , 일부 비밀번호도 유출 (byline.network) https://byline.network/?p=9004111222632695
-- 호반 H1 클럽 “불법 접근으로 회원 개인정보 유출” (etnews.com) https://www.etnews.com/20261219000064
-- H1 클럽 “불법 접근으로 회원 개인정보 유출” (etnews.com) https://www.etnews.com/20261219000064
-- [ER인사이드] 분열의 경제학으로 읽어 본 한미 정상회담 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761554
-- 뱀파이어 서바이버즈 개발사 폰클, 돌과 사람까지 던지는 4인 파티 게임 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184672
-- “30만원으로 주말 여행룩 좀 골라줘”…쇼핑 돕는 AI 비서 닷츠 써보니... (mk.co.kr) https://www.mk.co.kr/article/12238435

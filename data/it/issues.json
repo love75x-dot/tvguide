@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19T22:11:06.214209+09:00",
+ "updated": "2026-12-19T23:01:51.122150+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 22,
+   "count": 21,
    "items": [
     {
      "title": "웹젠 '뮤 모나크' 운영관리 서버 해킹 의심…고객 개인정보 유출 가능성",
@@ -42,6 +42,12 @@
    "count": 40,
    "items": [
     {
+     "title": "해킹 뚫릴수록 삼전은 “오히려 땡큐?”…증권가 “반도체 더 필요해”...",
+     "link": "https://www.sedaily.com/article/20128781?ref=naver",
+     "t": "2026-12-19T22:44:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
      "title": "웹젠 '뮤 모나크' 운영관리 서버 해킹 의심…고객 개인정보 유출 가능성",
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210367",
      "t": "2026-12-19T21:56:00+09:00",
@@ -64,12 +70,6 @@
      "link": "https://byline.network/?p=9004111222632695",
      "t": "2026-12-19T20:38:00+09:00",
      "by": "byline.network"
-    },
-    {
-     "title": "해킹 피해 방치하는 국가, 국민 재산권 보호 의무 다해야",
-     "link": "https://www.ksmnews.co.kr/news/view.php?idx=633772",
-     "t": "2026-12-19T19:22:00+09:00",
-     "by": "ksmnews.co.kr"
     }
    ]
   },
@@ -183,8 +183,14 @@
   },
   {
    "name": "반도체",
-   "count": 16,
+   "count": 17,
    "items": [
+    {
+     "title": "해킹 뚫릴수록 삼전은 “오히려 땡큐?”…증권가 “반도체 더 필요해”...",
+     "link": "https://www.sedaily.com/article/20128781?ref=naver",
+     "t": "2026-12-19T22:44:00+09:00",
+     "by": "sedaily.com"
+    },
     {
      "title": "\"해킹 뚫릴수록 반도체 더 필요하다\"…'53만전자' 초유의 전망에 개미들...",
      "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612190053&t=NN",
@@ -208,12 +214,6 @@
      "link": "https://www.ddaily.co.kr/page/view/2026121915321837438",
      "t": "2026-12-19T15:50:00+09:00",
      "by": "ddaily.co.kr"
-    },
-    {
-     "title": "AI해킹 공포의 역설…오픈AI·앤스로픽 돈 벌고, 반도체 수요 확대[주末...",
-     "link": "https://view.asiae.co.kr/article/2026121713575617545",
-     "t": "2026-12-19T14:59:00+09:00",
-     "by": "view.asiae.co.kr"
     }
    ]
   }

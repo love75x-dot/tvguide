@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:08:38.793861+09:00",
+ "updated": "2026-12-19T19:08:39.456103+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -8,10 +8,15 @@
    "angles": [
     "먹는 법",
     "에 좋은",
-    "부작용",
-    "효능"
+    "부작용"
    ],
    "items": [
+    {
+     "title": "공복에 순두부, 두부 꾸준히 먹었더니...혈당, 체중에 어떤 변화가?",
+     "link": "https://kormedi.com/?p=2927870",
+     "t": "2026-12-19T19:02:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "“혈당 잡고 장 건강 까지 챙긴다”…겨울철 밥상에 빠지면 아쉬운 ‘이...",
      "link": "https://kormedi.com/?p=2926611",
@@ -35,12 +40,6 @@
      "link": "https://www.newsis.com/view/NISX20261218_0003915021",
      "t": "2026-12-19T06:00:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "“나트륨·당류 범벅, 혈당 치솟게 한다”… 내과 의사가 말리는 ‘국민...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802208.html",
-     "t": "2026-12-19T01:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -293,12 +292,19 @@
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 9,
+   "count": 10,
    "angles": [
+    "효능",
     "에 좋은",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "한고은 6개월째 먹는 '-3㎏' 식단…오이·파프리카의 다이어트 효과 는",
+     "link": "https://www.newsis.com/view/NISX20261219_0003916005",
+     "t": "2026-12-19T18:49:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "日 기업 ‘회의 다이어트 ’ 결과 놀라워라 [JAPAN NOW]",
      "link": "https://www.mk.co.kr/article/12232062",
@@ -322,12 +328,6 @@
      "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81312",
      "t": "2026-12-18T08:22:00+09:00",
      "by": "mkhealth.co.kr"
-    },
-    {
-     "title": "다이어트 후 찾아오는 요요⋯\"내 의지력이 얼마나 약한 걸까?\"",
-     "link": "http://www.inews24.com/view/2038643",
-     "t": "2026-12-17T16:05:00+09:00",
-     "by": "inews24.com"
     }
    ]
   },
@@ -729,62 +729,6 @@
    ]
   },
   {
-   "name": "고구마",
-   "kind": "식품·제철",
-   "count": 3,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "장에도 좋고 눈에도 좋은 , 겨울 간식 고구마 / 겨울 고구마가 유독 달고...",
-     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37210",
-     "t": "2026-12-18T17:02:00+09:00",
-     "by": "topclass.chosun.com"
-    },
-    {
-     "title": "“고구마에 ‘이 음식’ 자주 먹었는데”⋯ 혈당 치솟고 위에 부담이라고...",
-     "link": "https://kormedi.com/?p=2925338",
-     "t": "2026-12-17T11:03:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "\"고구마, 삶아 먹을까 구워 먹을까?\"…혈당 차이와 고구마 효능 5가지",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71428",
-     "t": "2026-12-16T19:00:00+09:00",
-     "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "노로바이러스",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "노로바이러스 막는 손씻기, 소독제보다 비누로[톡톡 30초 건강 학]",
-     "link": "https://www.khan.co.kr/article/202612190900005",
-     "t": "2026-12-19T09:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "겨울철 노로바이러스 기승... 구토ㆍ설사 반복된다면 수액치료를 통한 ...",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145734",
-     "t": "2026-12-18T13:08:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "완주군, 겨울철 식중독 주범 ‘노로바이러스’ 예방 총력",
-     "link": "https://sjbnews.com/news/news.php?number=895564",
-     "t": "2026-12-16T18:39:00+09:00",
-     "by": "sjbnews.com"
-    }
-   ]
-  },
-  {
    "name": "대장암",
    "kind": "질환·증상",
    "count": 3,
@@ -938,6 +882,26 @@
    ]
   },
   {
+   "name": "고구마",
+   "kind": "식품·제철",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "장에도 좋고 눈에도 좋은 , 겨울 간식 고구마 / 겨울 고구마가 유독 달고...",
+     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37210",
+     "t": "2026-12-18T17:02:00+09:00",
+     "by": "topclass.chosun.com"
+    },
+    {
+     "title": "“고구마에 ‘이 음식’ 자주 먹었는데”⋯ 혈당 치솟고 위에 부담이라고...",
+     "link": "https://kormedi.com/?p=2925338",
+     "t": "2026-12-17T11:03:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "관절염",
    "kind": "질환·증상",
    "count": 2,
@@ -954,6 +918,26 @@
      "link": "https://www.pharmnews.com/news/articleView.html?idxno=309034",
      "t": "2026-12-17T16:36:00+09:00",
      "by": "pharmnews.com"
+    }
+   ]
+  },
+  {
+   "name": "노로바이러스",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "노로바이러스 막는 손씻기, 소독제보다 비누로[톡톡 30초 건강 학]",
+     "link": "https://www.khan.co.kr/article/202612190900005",
+     "t": "2026-12-19T09:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "겨울철 노로바이러스 기승... 구토ㆍ설사 반복된다면 수액치료를 통한 ...",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145734",
+     "t": "2026-12-18T13:08:00+09:00",
+     "by": "medisobizanews.com"
     }
    ]
   },

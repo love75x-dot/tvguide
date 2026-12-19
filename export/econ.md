@@ -1,30 +1,30 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-19 18:08 (한국 시간)
+갱신: 2026-12-19 19:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 27곳)
+1. **도로·교통·철도 호재** (언론사 28곳)
+   - 광주~용인 고속 화 도로 정부 심의 통과… 광주 교통망 개선 기대 https://www.gukjenews.com/news/articleView.html?idxno=3787204
+   - 대구 군위군의회, 올해 의사일정 마무리…신공항 조기 착공 촉구 결의문... https://biz.heraldcorp.com/article/10974817?ref=naver
    - 평택시, GTX -C 평택지제역 정차 계획대로 추진 https://www.metroseoul.co.kr/article/20261218500420
-   - GTX 호재 믿고 집 샀다간 낭패…전문가 콕 찍은 '이 동네' https://www.hankyung.com/article/202612086758i
-   - 경기도, 용인~광주 고속 화 도로 본격 추진 https://www.metroseoul.co.kr/article/20261219500008
-2. **부동산 호재** (언론사 16곳)
+2. **부동산 호재** (언론사 15곳)
    - 부산시민공원 인근 재개발 구역서 토양 오염 확인 https://busanmbc.co.kr/01_new/new01_view.asp?idx=292131
    - 최상층 내주는 아파트⋯지방 정비사업까지 번진 ‘스카이 커뮤니티’ https://www.etoday.co.kr/news/view/2662553
    - GTX 호재 믿고 집 샀다간 낭패…전문가 콕 찍은 '이 동네' https://www.hankyung.com/article/202612086758i
-3. **정책브리핑** (언론사 4곳)
+3. **정책브리핑** (언론사 5곳)
    - 행정안전부 장관, 대전 대덕구 숙박시설 화재 관련 긴급 지시 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794572&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-19&endDate=2026-12-19&srchWord=&period=
    - 윤봉길의사암장지 안내판 훼손 관련 https://www.korea.kr/briefing/actuallyView.do?newsId=148978357
    - 한미 정상, 조선협력 의지 재확인…이 대통령 "핵잠·원자력 협의 가속" 당부 https://www.korea.kr/news/policyNewsView.do?newsId=148978355
-4. **월급·생활 속 경제** (언론사 19곳)
+4. **월급·생활 속 경제** (언론사 20곳)
+   - 동학농민혁명 유족도 수당 받는다…1인당 연 120만원 https://www.kyeonggi.com/article/20261219580137
    - 엔저·고물가에 해외유학 포기하는 일본 청년들···"지속 지원 필요" https://www.womaneconomy.co.kr/news/articleView.html?idxno=262517
    - 여야 매번 싸우더니 연봉 협상땐 합 잘맞네…내년 448만원 또 오른다 https://www.mk.co.kr/article/12238388
-   - 2026년 맞벌이 연말정산 , 병원비 300만원에 세액공제 9만원 차이…왜? https://www.cbci.co.kr/news/articleView.html?idxno=637765
-5. **트럼프** (언론사 28곳)
-   - 한미 안보협상 재개된다지만... 트럼프 ‘새로운 변수’ 예고 https://www.mediapen.com/news/view/1145993
-   - 韓, 트럼프 '대미 무역흑자' 지적에 美에너지 추가 구매 추진 https://biz.sbs.co.kr/article_hub/20000353881?division=NAVER
-   - [한미정상회담] 트럼프 '900억 달러 무역 적자' 해소 요구에… https://www.ajunews.com/view/20261219161040382
+5. **트럼프** (언론사 30곳)
+   - 트럼프 "적자 지속 땐 떠날 수밖에"…李 면전서 '주한미군 철수' 거론 https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990081.html
+   - 트럼프, 한국에 대한 안보와 통상을 하나의 패키지로 묶다 https://weeklytrade.co.kr/news/view.html?section=1&category=136&item=&no=102838
+   - [데일리안 오늘뉴스 종합] 트럼프 "한국과 공정한 관계 원해", 삼성·SK ... https://www.dailian.co.kr/news/view/1729456/?sc=Naver
 6. **한은** (언론사 23곳)
+   - 한은 4.1%…정부 내년 성장률 전망 주목 https://www.jnilbo.com/news/articleView.html?idxno=90000095226
    - 한은 직원들 연차 내고 청와대로…李 "서울은 경제수도", 與 "어이없다" https://www.greened.kr/news/articleView.html?idxno=358000
    - 내주 정부 2027년 경제정책방향 발표…한은 금융안정보고서도 https://www.cbci.co.kr/news/articleView.html?idxno=637770
-   - '한은 이전' 논란, 정치 쟁점화?...이 대통령 "국가 정책 협조해라" https://www.ytn.co.kr/_ln/0101_202612191449127190
 7. **핵잠 원자력** (언론사 9곳)
    - 李 “핵잠·원자력 협의 가속하자”…트럼프는 ‘무역적자' 압박 https://www.hankyung.com/article/2026121902487
    - 李, 트럼프에 "핵잠·원자력 협의 가속하자"…조선 협력 재확인 https://www.hankyung.com/article/2026121902487
@@ -50,6 +50,23 @@
 - 버팀목 전세자금대출 기본 금리 연 1.9~3.5%…일반·청년·신혼부부 한도... (마감 2027-03-05) https://www.cbci.co.kr/news/articleView.html?idxno=637481
 
 ## 최근 24시간 소식
+- 모두의 창업 더 파이널, 첫 방송 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612190134
+- 사망자 6700명 넘은 민주콩고 에볼라…IMF, 7억5500만달러 긴급 지원 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853300
+- 불안한 집값, 흔들리는 주식에 공정 이슈까지 … 생업 최전선 40대도 돌... (newdaily.co.kr) https://www.newdaily.co.kr/site/data/html/2026/12/18/2026121850205.html
+- “이정재 맞아?” ‘울긋불긋’ 퉁퉁 부은 사진 유출됐나…“참담하다... (sedaily.com) https://www.sedaily.com/article/20128769?ref=naver
+- 트럼프 "적자 지속 땐 떠날 수밖에"…李 면전서 '주한미군 철수' 거론 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990081.html
+- 우승 상금 5억, 노홍철·장성규 '모두의 창업 더 파이널' 관전 포인트 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3786937
+- 변호사 대신 AI 택한 부부… 대형 보험사 이겼다 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1199809
+- “요즘 누가 나이키 신나요” 이런 사람 많더니…운동화 제왕의 몰락, ... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10974100?ref=naver
+- "모델 좋아질수록 한 작업에 필요한 에이전트 수도 줄어들 것" (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=723993
+- 트럼프, 한국에 대한 안보와 통상을 하나의 패키지로 묶다 (weeklytrade.co.kr) https://weeklytrade.co.kr/news/view.html?section=1&category=136&item=&no=102838
+- 광주~용인 고속 화 도로 정부 심의 통과… 광주 교통망 개선 기대 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3787204
+- 한미 안보 합의 없고 통상 청구서…내년 실무협의 총력전 (koreareport.co.kr) https://www.koreareport.co.kr/news/articleView.html?idxno=56201
+- 해고 잦고 단기 고용 많은 기업, 고용보험료 최대 40% 할증 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990123.html
+- 이정재, 20년 넘은 피부 트러블 털어놨다…화장품 브랜드 론칭에 갑론을... (celuvmedia.com) http://www.celuvmedia.com/article.php?aid=1797670976532894006
+- KB손보, 英 로이즈 진출 구체화…위험 인수 자본 투입 (fins.co.kr) http://www.fins.co.kr/news/articleView.html?idxno=111037
+- [데일리안 오늘뉴스 종합] 트럼프 "한국과 공정한 관계 원해", 삼성·SK ... (dailian.co.kr) https://www.dailian.co.kr/news/view/1729456/?sc=Naver
+- 한은 4.1%…정부 내년 성장률 전망 주목 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000095226
 - 한국서 236억어치 팔았다…독일서 건너온 신발의 정체 [권용훈의 트렌드... (hankyung.com) https://www.hankyung.com/article/202612164824i
 - 네타냐후 물러났다고 중동 평화가 금세 오는 건 아니다 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60851
 - 호실적 발표날이 주가 제삿날…마이크론과 함께 파랗게 끝난 코스피 (mk.co.kr) https://www.mk.co.kr/article/12238408
@@ -63,20 +80,3 @@
 - 2027년 우주안보 정세전망과 한국에의 함의 - 2027 세종 정세전망 <10> (ifs.or.kr) http://www.ifs.or.kr/bbs/board.php?bo_table=News&wr_id=56145
 - 엔저·고 물가 에 해외유학 포기하는 일본 청년들···"지속 지원 필요" (womaneconomy.co.kr) https://www.womaneconomy.co.kr/news/articleView.html?idxno=262517
 - 하루 평균 114억원···신세계 강남점 '4조 시대' 연 정유경의 전략 (womaneconomy.co.kr) https://www.womaneconomy.co.kr/news/articleView.html?idxno=262523
-- 경기도 추미애 지사·북부 도의원, 지방우대지수 개선 공동 대응 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261218500433
-- '두쫀쿠'부터 '왕사남'까지…올해 네이버 최다 검색어 1위는? (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184648
-- 평택시, GTX-C 평택지제역 정차 계획대로 추진 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261218500420
-- 버려지던 튀김 부스러기도 항공유 원료로… 창원의 새로운 도전 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458845
-- [김현우의 핫스팟] '스카이다이브'로 기사 써보니 (womaneconomy.co.kr) https://www.womaneconomy.co.kr/news/articleView.html?idxno=262546
-- 울주군, 장애인 개인예산제 사업 ‘우수지자체’ 선정 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261218500415
-- 美 무역적자 압박에 삼성·SK 투자 부각…알래스카 LNG는 신중 (dailian.co.kr) https://www.dailian.co.kr/news/view/1729448/?sc=Naver
-- 정청래 '당 분위기 일신' 발언에 진보언론도 "탄핵이 정치수단인가" (mediatoday.co.kr) https://www.mediatoday.co.kr/news/articleView.html?idxno=339193
-- 경북도의회 김재환 의원, "예천 군공항 복수활주로, 주민 참여 협의체 ... (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261218500330
-- 한미 안보협상 재개된다지만... 트럼프 ‘새로운 변수’ 예고 (mediapen.com) https://www.mediapen.com/news/view/1145993
-- 한은 직원들 연차 내고 청와대로…李 "서울은 경제수도", 與 "어이없다" (greened.kr) https://www.greened.kr/news/articleView.html?idxno=358000
-- “네 식구 저녁 먹는데 124만원”…'손종원 디너 31만원' 그래도 자리가... (etnews.com) https://www.etnews.com/20261219000061
-- 2026년 북한 대내 정책 평가와 2027년 전망 - 2027 세종 정세전망 <7> (ifs.or.kr) http://www.ifs.or.kr/bbs/board.php?bo_table=News&wr_id=56142
-- 경주시, 관광객 6,000만 명 정조준…미래차·원자력 산업 키운다 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261218500316
-- 정년연장 우려하는 경북일보 "대구경북 절박, 청년 수도권 행렬 길어질... (mediatoday.co.kr) https://www.mediatoday.co.kr/news/articleView.html?idxno=339175
-- 이란 전쟁 이후 중동 안보질서의 재편과 2027년 전망 - 2027 세종 정세전... (ifs.or.kr) http://www.ifs.or.kr/bbs/board.php?bo_table=News&wr_id=56141
-- 급락장 반등, 주도주 교체 주목…반도체, 낙폭 과대 업종 '가능성' (ftoday.co.kr) http://www.ftoday.co.kr/news/articleView.html?idxno=372444

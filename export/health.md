@@ -1,14 +1,14 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-19 18:08 (한국 시간)
+갱신: 2026-12-19 19:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 30건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용, 효능
+- **혈당** (질환·증상, 기사 30건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
 - **수면** (운동·생활, 기사 27건) · 많이 다룬 방향: 효능
 - **독감** (질환·증상, 기사 20건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **우유** (식품·제철, 기사 17건) · 많이 다룬 방향: 먹는 법, 효능
 - **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 효능, 에 좋은
 - **당뇨** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **고혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용
-- **다이어트** (운동·생활, 기사 9건) · 많이 다룬 방향: 에 좋은, 먹는 법
+- **다이어트** (운동·생활, 기사 10건) · 많이 다룬 방향: 효능, 에 좋은, 먹는 법
 - **단백질** (영양제, 기사 9건) · 많이 다룬 방향: 먹는 법
 - **치매** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 에 좋은
 - **감기** (질환·증상, 기사 8건)
@@ -18,6 +18,10 @@
 - **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법
 
 ## 최근 24시간 건강 소식
+- 공복에 순두부, 두부 꾸준히 먹었더니...혈당, 체중에 어떤 변화가? (kormedi.com) https://kormedi.com/?p=2927870
+- 바다서 혼자 작업 중이던 80대 해녀 구조.. 해경 "겨울 바다 위험 주의" (jibs.co.kr) https://www.jibs.co.kr/news/articles/articlesDetail/68886?feed=na
+- 한고은 6개월째 먹는 '-3㎏' 식단…오이·파프리카의 다이어트 효과 는 (newsis.com) https://www.newsis.com/view/NISX20261219_0003916005
+- “요즘 누가 나이키 신나요” 이런 사람 많더니… 운동 화 제왕의 몰락, ... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10974100?ref=naver
 - 고단백만 찾다 근육 놓칠라…중장년 필수 ‘단백질 선택 기준’ 2가지 (kormedi.com) https://kormedi.com/?p=2927866
 - ‘와이어 브라’ 차면 유방암 걸릴까… 전문의가 진실에 입 열었다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801904.html
 - “건강하고 안전한 근무환경 조성하겠다”… 여수시, 근로자 근골격계... (sports.donga.com) https://sports.donga.com/region/article/all/20261219/135230159/1
@@ -44,7 +48,3 @@
 - 비만 위험 예측하는 '희귀 유전자 변이'…고도비만 고위험군 더 정확히... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632701
 - 영양부족인데 비만까지…에콰도르 영유아 '영양불균형 삼중고' (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632695
 - 미 낙태약 규제 완화 후 여성 건강 ‘빨간불’ (cpbc.co.kr) https://news.cpbc.co.kr/article/1177828?division=NAVER
-- 고령층 노리는 겨울 한랭 질환 , 해법은 '스마트 온열' (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81325
-- 겨울철 반복되는 가슴 통증…‘협심증·심근경색’ 경계해야 [e건강~쏙... (etoday.co.kr) https://www.etoday.co.kr/news/view/2662580
-- 질병 개수보다 발병 순서·속도 중요…AI로 미래 건강 위험 예측 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632674
-- 림프부종 환자 83% "여름철 증상 악화"…더위에 습도까지 높으면 고통 커... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632671

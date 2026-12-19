@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-20T07:02:11.239474+09:00",
+ "updated": "2026-12-20T08:10:49.764271+09:00",
  "car": [
   {
    "name": "현대차그룹 새만금",
-   "count": 36,
+   "count": 35,
    "items": [
     {
      "title": "현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…2027년 3월 착...",
@@ -75,8 +75,14 @@
   },
   {
    "name": "관세",
-   "count": 33,
+   "count": 34,
    "items": [
+    {
+     "title": "산타도 못 피한 관세 와의 전쟁…50년 만의 '토이플레이션'",
+     "link": "https://news.jtbc.co.kr/article/NB12333864?influxDiv=NAVER",
+     "t": "2026-12-20T07:30:00+09:00",
+     "by": "jtbc.co.kr"
+    },
     {
      "title": "中, 韓·美·EU산 합성고무 반덤핑 관세 5년 연장",
      "link": "https://www.dailian.co.kr/news/view/1729478/?sc=Naver",
@@ -100,19 +106,19 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3458892",
      "t": "2026-12-20T00:32:00+09:00",
      "by": "newscj.com"
-    },
-    {
-     "title": "중국, 韓·美·EU산 합성 고무 반덤핑 관세 5년 연장",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026121920515723528",
-     "t": "2026-12-19T20:54:00+09:00",
-     "by": "newsway.co.kr"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 20,
+   "count": 21,
    "items": [
+    {
+     "title": "테슬라 감독형 자율주행 EU 승인 임박… 국내 중국산 적용은 별도 인증",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612180157",
+     "t": "2026-12-20T08:02:00+09:00",
+     "by": "sentv.co.kr"
+    },
     {
      "title": "현대모비스 5%대 상승… 자율주행 주 대체로 혼조",
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637838",
@@ -136,12 +142,6 @@
      "link": "https://www.sedaily.com/article/20128724?ref=naver",
      "t": "2026-12-19T10:15:00+09:00",
      "by": "sedaily.com"
-    },
-    {
-     "title": "운전석 비운 상암 자율주행 택시, 사흘간 호출 1만건…운행 완료 44건",
-     "link": "https://www.bloter.net/news/articleView.html?idxno=681842",
-     "t": "2026-12-19T10:00:00+09:00",
-     "by": "bloter.net"
     }
    ]
   },
@@ -182,37 +182,37 @@
    ]
   },
   {
-   "name": "현대차 새만금",
-   "count": 10,
+   "name": "전기차",
+   "count": 18,
    "items": [
     {
-     "title": "현대차, 새만금에 13조 피지컬 AI 밸리 구축…로봇· 자율주행 속도",
-     "link": "https://www.sedaily.com/article/20128724?ref=naver",
-     "t": "2026-12-19T10:15:00+09:00",
-     "by": "sedaily.com"
+     "title": "현대 차 정의선, 체코 전기차 생산 둔화에도 1조대 투자…유럽 전동화 '...",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095546",
+     "t": "2026-12-20T07:10:00+09:00",
+     "by": "shinailbo.co.kr"
     },
     {
-     "title": "현대차 '새만금 투자' 약속에서 실행으로",
-     "link": "http://www.breaknews.com/1261864",
-     "t": "2026-12-19T08:18:00+09:00",
-     "by": "breaknews.com"
+     "title": "\"국내 소비자 10명 중 7명, 전기차 하면 테슬라 먼저 떠올려\"",
+     "link": "https://www.yna.co.kr/view/AKR20261218164900003?input=1195m",
+     "t": "2026-12-20T06:45:00+09:00",
+     "by": "yna.co.kr"
     },
     {
-     "title": "현대차 새만금 투자 10개월 만에 ‘시동’…“투자 규모 확대”",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742950&ref=A",
-     "t": "2026-12-18T21:36:00+09:00",
-     "by": "kbs.co.kr"
+     "title": "EU 전기차 보조금 ‘韓·日 부품 배제’ 충돌… 보호무역과 공급망 사이...",
+     "link": "https://www.g-enews.com/view.php?ud=2026121917084889360c8c1c064d_1",
+     "t": "2026-12-20T05:36:00+09:00",
+     "by": "g-enews.com"
     },
     {
-     "title": "자동차 미래는 공장 아닌 데이터…현대차, 새만금에 10조 베팅",
-     "link": "https://www.dongponews.net/news/articleView.html?idxno=62398",
-     "t": "2026-12-18T20:58:00+09:00",
-     "by": "dongponews.net"
+     "title": "中 전기차 질주하는 한국…미국은 2042년까지 차단, 왜?",
+     "link": "https://www.thescoop.co.kr/news/articleView.html?idxno=312703",
+     "t": "2026-12-20T00:18:00+09:00",
+     "by": "thescoop.co.kr"
     },
     {
-     "title": "현대차, 새만금 AI 데이터센터에 10조 베팅…피지컬 AI 거점으로",
-     "link": "https://www.mk.co.kr/article/12237883",
-     "t": "2026-12-18T16:49:00+09:00",
+     "title": "“원전도 무탄소”라던 정부… 전기차 보조금 우대선 ‘쏙’ 뺐다",
+     "link": "https://www.mk.co.kr/article/12238413",
+     "t": "2026-12-19T18:21:00+09:00",
      "by": "mk.co.kr"
     }
    ]
@@ -221,8 +221,14 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 22,
+   "count": 23,
    "items": [
+    {
+     "title": "'배달 오토바이 금지' 아파트 갈등…로봇·픽업존 해법 찾는다",
+     "link": "https://www.yna.co.kr/view/AKR20261219054900030?input=1195m",
+     "t": "2026-12-20T07:31:00+09:00",
+     "by": "yna.co.kr"
+    },
     {
      "title": "배달 오토바이 못 가는 '천룡인 아파트' 청담르엘",
      "link": "https://news.bizwatch.co.kr/article/real_estate/2026/12/18/0040",
@@ -246,12 +252,6 @@
      "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262530",
      "t": "2026-12-19T17:34:00+09:00",
      "by": "womaneconomy.co.kr"
-    },
-    {
-     "title": "나혼자산다 김민, 아버지 유품 오토바이 못 파는 이유 #나혼산",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612190124",
-     "t": "2026-12-19T15:46:00+09:00",
-     "by": "bntnews.co.kr"
     }
    ]
   },

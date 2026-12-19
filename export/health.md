@@ -1,9 +1,9 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-20 07:02 (한국 시간)
+갱신: 2026-12-20 08:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 30건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **수면** (운동·생활, 기사 27건) · 많이 다룬 방향: 효능
-- **독감** (질환·증상, 기사 18건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **독감** (질환·증상, 기사 19건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **우유** (식품·제철, 기사 17건) · 많이 다룬 방향: 먹는 법, 효능
 - **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 효능, 에 좋은
 - **다이어트** (운동·생활, 기사 12건) · 많이 다룬 방향: 효능, 에 좋은, 먹는 법
@@ -18,6 +18,16 @@
 - **커피** (식품·제철, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법
 
 ## 최근 24시간 건강 소식
+- 숨차고 가슴 아픈데 단순 노화?…심장판막 질환 조기 진단 중요 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202612161715463189de3f0aa1be_7
+- 수술 흉터 주변만 불룩하다면…체중 증가 아닌 반흔탈장 의심 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01157846645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 블루베리 하루 한 컵…인지기능 관여 뇌 영역 혈류 개선 [노화설계] (donga.com) https://www.donga.com/news/Health/article/all/20261218/135224495/2
+- “추위 탓인 줄 알았는데”… 겨울철 손 통증, 질환별 증상은? [e 건강 ~쏙... (etoday.co.kr) https://www.etoday.co.kr/news/view/2662644
+- [AI 10년 전 오늘] 초중고 '독감 환자' 역대 최대…조기 방학에 청소년 ... (sisunnews.co.kr) http://www.sisunnews.co.kr/news/articleView.html?idxno=251167
+- "약 대신 맞춤 식단 먹었더니 입원 31% 뚝"… 의학계 주목한 '밥상 치료... (fnnews.com) https://www.fnnews.com/news/202612141353202344
+- 혈액검사로 항암제 투여 결정…진화하는 정밀의료 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424610
+- 2년마다 바뀌는 담뱃갑 경고그림…'도입 10년' 금연 효과는 (news1.kr) https://www.news1.kr/industry/distribution/6388019
+- 겨울이면 꼭 먹는 건데…이마트서 3kg짜리 1박스당 7000원 할인해 난리 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184053
+- [건강꿀팁] 겨울 '동상'·동창 증상, 병원에 가야 하는 기준과 위험 신호 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184718
 - 구로구, 서울시 방문건강관리사업 '우수기관' 선정 서울시장 표창 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2033132
 - 주방 필수품 알루미늄 포일…건강 위해 4가지 음식에는 쓰지 마세요 (khan.co.kr) https://www.khan.co.kr/article/202612200700001
 - 사람 소변으로 키운 상추·토마토, 먹어도 괜찮을까?... 뜻밖의 연구 결... (etnews.com) https://www.etnews.com/20261218000309
@@ -38,13 +48,3 @@
 - 인지 기능 원료로 인정받은 차즈기추출물, 기관지 분야로 연구 확대 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=72864
 - 육중완이 “정신이 맑아진다”며 하는 운동 … 사실은 치명적일 수도 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802063.html
 - 쿠팡로지스틱스서비스, '제주까지 혹한기 건강 관리 ' 확대…배송기사 건... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155730
-- 봉화군보건소, 농업인 1,300명 대상 건강증진 캠페인…교육 연계 14회 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3787233
-- 인지기능만 챙기다 콩팥 놓친다…치매 환자가 꼭 경계할 급성 질환 [헬... (seoul.co.kr) https://www.seoul.co.kr/news/life/health-news/2026/12/17/20261217500292?wlog_tag3=naver
-- “육아 근육통인 줄” 30대 여성, 알고 보니 폐암 4기… ‘이곳’ 아팠... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801918.html
-- 정상인 줄 알았는데…가면고혈압 주의보 [헬스] (mk.co.kr) https://www.mk.co.kr/article/12232099
-- 희귀질환 의료비 지원 내년 1,489개 질환으로…부모 소득 기준, 799개 질... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=637806
-- 영남대병원, 대한혈관학회와 시민 혈관 건강강좌 개최 (kbsm.net) https://www.kbsm.net/news/view.php?idx=546618
-- ‘심야 운동’ 안 하니만 못한 이유…심혈관질환 위험 따져보니 (nongmin.com) https://www.nongmin.com/article/20261218500451
-- “물 안 마시면 세포 늙어요”… 목표 섭취 량은 ‘이만큼’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802065.html
-- 평소 즐겨 먹는 단백질 식품은? 우울증 위험 더 낮은 사람들의 식습관 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60873
-- 공복에 순두부, 두부 꾸준히 먹었더니...혈당, 체중에 어떤 변화가? (kormedi.com) https://kormedi.com/?p=2927870

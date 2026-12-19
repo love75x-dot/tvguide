@@ -1,10 +1,10 @@
 {
- "at": "2026-12-20T07:02:07.360476+09:00",
+ "at": "2026-12-20T08:10:45.546353+09:00",
  "sample": {
   "1": {
    "success": true,
    "tab": "terrestrial-daily",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "market": "전국",
    "ch_group": 1,
    "precision": 1,
@@ -15,26 +15,26 @@
    "data": [
     {
      "rank": 1,
-     "channel": "SBS",
-     "program": "SBS금토드라마(굿파트너2)",
-     "value": 14.2
+     "channel": "KBS2",
+     "program": "KBS2주말드라마(사랑이온다)",
+     "value": 16.2
     },
     {
      "rank": 2,
-     "channel": "KBS1",
-     "program": "KBS1일일드라마(엄마가미쳤어요)",
-     "value": 10.5
+     "channel": "SBS",
+     "program": "SBS금토드라마(굿파트너2)",
+     "value": 15.6
     }
    ],
-   "latest_daily": "2026-12-18",
+   "latest_daily": "2026-12-19",
    "latest_weekly": "2026-12-07 ~ 2026-12-13",
-   "latest_daily_raw": "20261218",
+   "latest_daily_raw": "20261219",
    "latest_weekly_raw": "20261207-20261213"
   },
   "2": {
    "success": true,
    "tab": "general-daily",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "market": "전국",
    "ch_group": 2,
    "precision": 3,
@@ -45,26 +45,26 @@
    "data": [
     {
      "rank": 1,
-     "channel": "TV CHOSUN",
-     "program": "미스앤미스터불타는금요일2부",
-     "value": 3.92
+     "channel": "JTBC",
+     "program": "JTBC토일드라마(신의구슬)",
+     "value": 4.354
     },
     {
      "rank": 2,
      "channel": "TV CHOSUN",
-     "program": "미스앤미스터불타는금요일1부",
-     "value": 3.18
+     "program": "미스터트롯4-2부<재>",
+     "value": 3.476
     }
    ],
-   "latest_daily": "2026-12-18",
+   "latest_daily": "2026-12-19",
    "latest_weekly": "2026-12-07 ~ 2026-12-13",
-   "latest_daily_raw": "20261218",
+   "latest_daily_raw": "20261219",
    "latest_weekly_raw": "20261207-20261213"
   },
   "3": {
    "success": true,
    "tab": "cable-daily",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "market": "전국",
    "ch_group": 3,
    "precision": 3,
@@ -76,19 +76,19 @@
     {
      "rank": 1,
      "channel": "tvN",
-     "program": "그냥사람친구<본>",
-     "value": 5.749
+     "program": "TVN토일드라마(기프트<본>)",
+     "value": 5.687
     },
     {
      "rank": 2,
-     "channel": "tvN",
-     "program": "두번째시그널",
-     "value": 1.69
+     "channel": "ENA",
+     "program": "지구마불세계여행4<본>",
+     "value": 2.145
     }
    ],
-   "latest_daily": "2026-12-18",
+   "latest_daily": "2026-12-19",
    "latest_weekly": "2026-12-07 ~ 2026-12-13",
-   "latest_daily_raw": "20261218",
+   "latest_daily_raw": "20261219",
    "latest_weekly_raw": "20261207-20261213"
   }
  }

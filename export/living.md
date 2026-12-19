@@ -1,17 +1,17 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-19 13:08 (한국 시간)
+갱신: 2026-12-19 14:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 215건) · 많이 다룬 방향: 추천, 주의
-- **난방** (계절 살림, 기사 96건) · 많이 다룬 방향: 절약, 주의, 추천
-- **전기요금** (생활비·절약, 기사 20건) · 많이 다룬 방향: 절약
-- **관리비** (생활비·절약, 기사 10건)
+- **김장** (계절 살림, 기사 212건) · 많이 다룬 방향: 추천, 주의
+- **난방** (계절 살림, 기사 93건) · 많이 다룬 방향: 절약, 주의, 추천
+- **전기요금** (생활비·절약, 기사 21건) · 많이 다룬 방향: 절약
+- **관리비** (생활비·절약, 기사 9건)
 - **동파** (계절 살림, 기사 8건)
 - **인테리어** (인테리어·가구, 기사 8건)
 - **생활용품** (주방·생활용품, 기사 6건)
 - **할인** (생활비·절약, 기사 6건) · 많이 다룬 방향: 절약, 추천
+- **가습기** (계절 살림, 기사 4건) · 많이 다룬 방향: 방법
 - **곰팡이** (청소·세탁, 기사 4건) · 많이 다룬 방향: 주의
 - **보일러** (계절 살림, 기사 4건)
-- **가습기** (계절 살림, 기사 3건) · 많이 다룬 방향: 방법
 - **생활비** (생활비·절약, 기사 3건)
 - **세제** (청소·세탁, 기사 3건)
 - **에너지바우처** (생활비·절약, 기사 3건)
@@ -35,6 +35,11 @@
 - 할인행사: 블프, 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- [실패 없는 내집 짓기 ⑧] 집 짓는 비용, 어디서 줄일까?… "기초·단열... (hinews.co.kr) https://www.hinews.co.kr/view.php?ud=2026121913182234747b682bb492_48
+- 지방 가구당 자동차 1.21대인데⋯아파트 주차 공간은 1.01대 (etoday.co.kr) https://www.etoday.co.kr/news/view/2662536
+- 새마을지도자이도1동부녀회, 사랑의 김장 김치 나눔행사 개최 (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=430076
+- 어제 남은 물 그대로 남겨두고 가습기 켰다면? (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3787131
+- 전기요금 최대 8.2% 아낀 경기도 아파트…비결은 '데이터·형평성·참여... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=99705
 - 한국광해광업공단, 삼척 도계읍 에너지 취약계층에 연탄 2,000장 후원 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=732620
 - 하남 미사의용소방대 등, 취약계층 어르신 난방 비 190만원 후원 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2033079
 - "김장 담그고 연탄 나르고"…건설업계, 연말 온정 나눔 잇는다 (mediapen.com) https://www.mediapen.com/news/view/1145847
@@ -50,8 +55,3 @@
 - 집에 굴러다니는 신발 상자에 구멍을 뚫어 보세요... 살림 고수들만 아... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183037
 - 더위 잡는 지붕, 습기 먹는 벽지…알아서 쾌적해지는 '집' (dongascience.com) https://www.dongascience.com/news/view/81430
 - 10억 어치 명품 와르르… 세탁 바구니에 돈다발도 '덜미' [많이 본 경제기... (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000353510?division=NAVER
-- “딸기 한 알에 곰팡이 조금 피었을 뿐인데” 도려내고 먹어도 위험한 ... (khan.co.kr) https://www.khan.co.kr/article/202612190800011
-- [청년독립만세] 내년 수도권 주거생활 '지원'...청년 전월세·임차보증... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231423
-- 낡은 행주 버리기 전 '여기에' 써보세요…살림 고수도 놓치기 쉬운 노하... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183469
-- 텍사스, 비트코인(BTC) 채굴·AI 데이터센터에 월별 전력망 요금 …15년 ... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853108
-- [건강꿀팁] 겨울철 '가정혈압' 재는 시간과 방법, 병원에 가야 하는 기준 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184580

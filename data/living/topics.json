@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-19T13:08:43.057024+09:00",
+ "updated": "2026-12-19T14:08:38.890818+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 215,
+   "count": 212,
    "angles": [
     "추천",
     "주의"
    ],
    "items": [
+    {
+     "title": "새마을지도자이도1동부녀회, 사랑의 김장 김치 나눔행사 개최",
+     "link": "https://www.newsjeju.net/news/articleView.html?idxno=430076",
+     "t": "2026-12-19T13:56:00+09:00",
+     "by": "newsjeju.net"
+    },
     {
      "title": "\"김장 담그고 연탄 나르고\"…건설업계, 연말 온정 나눔 잇는다",
      "link": "https://www.mediapen.com/news/view/1145847",
@@ -33,19 +39,13 @@
      "link": "https://www.thepublic.kr/news/articleView.html?idxno=332247",
      "t": "2026-12-19T09:06:00+09:00",
      "by": "thepublic.kr"
-    },
-    {
-     "title": "경주 맷돌순두부, 하반기 정기 김장 마무리…크리스마스 맞이 매장 새단...",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=327409",
-     "t": "2026-12-19T09:00:00+09:00",
-     "by": "ppss.kr"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 96,
+   "count": 93,
    "angles": [
     "절약",
     "주의",
@@ -87,11 +87,17 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 20,
+   "count": 21,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "전기요금 최대 8.2% 아낀 경기도 아파트…비결은 '데이터·형평성·참여...",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=99705",
+     "t": "2026-12-19T13:14:00+09:00",
+     "by": "eroun.net"
+    },
     {
      "title": "“도매·소매 순서 꼬인 지역별 전기요금 제…설계 재검토해야”",
      "link": "https://www.ekn.kr/web/view.php?key=20261218020005244",
@@ -115,19 +121,13 @@
      "link": "http://www.popcornnews.net/news/articleView.html?idxno=144746",
      "t": "2026-12-18T12:48:00+09:00",
      "by": "popcornnews.net"
-    },
-    {
-     "title": "풀러튼·부에나파크·어바인 전기요금 , 내년 발전요금 내리고 저소득 가...",
-     "link": "https://www.radiokorea.com/news/article.php?uid=512984",
-     "t": "2026-12-18T11:00:00+09:00",
-     "by": "radiokorea.com"
     }
    ]
   },
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 10,
+   "count": 9,
    "angles": [],
    "items": [
     {
@@ -318,6 +318,40 @@
    ]
   },
   {
+   "name": "가습기",
+   "kind": "계절 살림",
+   "count": 4,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "어제 남은 물 그대로 남겨두고 가습기 켰다면?",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787131",
+     "t": "2026-12-19T13:52:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "공소청, ‘ 가습기 살균제’ SK케미칼·애경 전 대표 무죄에 재상고",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742758&ref=A",
+     "t": "2026-12-18T16:59:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "쿠첸, 집콕 특화 가전 소개… 음식물처리기·가습기 등",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895258",
+     "t": "2026-12-17T09:34:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
+    {
+     "title": "[위키꿀팁] '습도계' 숫자부터 확인해 보세요…가습기를 켤지 말지 답이...",
+     "link": "https://www.wikitree.co.kr/articles/1183883",
+     "t": "2026-12-16T22:10:00+09:00",
+     "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
    "name": "곰팡이",
    "kind": "청소·세탁",
    "count": 4,
@@ -380,34 +414,6 @@
      "link": "https://www.joongangenews.com/news/articleView.html?idxno=571818",
      "t": "2026-12-17T17:18:00+09:00",
      "by": "joongangenews.com"
-    }
-   ]
-  },
-  {
-   "name": "가습기",
-   "kind": "계절 살림",
-   "count": 3,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "공소청, ‘ 가습기 살균제’ SK케미칼·애경 전 대표 무죄에 재상고",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742758&ref=A",
-     "t": "2026-12-18T16:59:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "쿠첸, 집콕 특화 가전 소개… 음식물처리기·가습기 등",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895258",
-     "t": "2026-12-17T09:34:00+09:00",
-     "by": "hansbiz.co.kr"
-    },
-    {
-     "title": "[위키꿀팁] '습도계' 숫자부터 확인해 보세요…가습기를 켤지 말지 답이...",
-     "link": "https://www.wikitree.co.kr/articles/1183883",
-     "t": "2026-12-16T22:10:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -789,6 +795,22 @@
    ]
   },
   {
+   "name": "단열",
+   "kind": "계절 살림",
+   "count": 1,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "[실패 없는 내집 짓기 ⑧] 집 짓는 비용, 어디서 줄일까?… \"기초·단열...",
+     "link": "https://www.hinews.co.kr/view.php?ud=2026121913182234747b682bb492_48",
+     "t": "2026-12-19T14:08:00+09:00",
+     "by": "hinews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "대청소",
    "kind": "청소·세탁",
    "count": 1,
@@ -799,20 +821,6 @@
      "link": "https://www.sportsseoul.com/news/read/1657577?ref=naver",
      "t": "2026-12-18T20:28:00+09:00",
      "by": "sportsseoul.com"
-    }
-   ]
-  },
-  {
-   "name": "버리기",
-   "kind": "정리·수납",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "낡은 행주 버리기 전 '여기에' 써보세요…살림 고수도 놓치기 쉬운 노하...",
-     "link": "https://www.wikitree.co.kr/articles/1183469",
-     "t": "2026-12-19T07:50:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   }

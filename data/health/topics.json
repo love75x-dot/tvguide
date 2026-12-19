@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T13:08:43.057024+09:00",
+ "updated": "2026-12-19T14:08:38.890818+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 39,
+   "count": 36,
    "angles": [
     "먹는 법",
     "부작용",
@@ -210,7 +210,7 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 15,
+   "count": 14,
    "angles": [
     "효능",
     "에 좋은"
@@ -372,48 +372,6 @@
    ]
   },
   {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 10,
-   "angles": [
-    "부작용",
-    "에 좋은",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "“치매 막으려면 뭐부터?”⋯30년 연구한 교수가 꼽은 위험 요인 1순위",
-     "link": "https://kormedi.com/?p=2927687",
-     "t": "2026-12-19T12:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "체성분 데이터로 치매 선별·부상 예방까지, '인바디라이크' 1기 6개사 ...",
-     "link": "https://platum.kr/archives/301613",
-     "t": "2026-12-18T10:52:00+09:00",
-     "by": "platum.kr"
-    },
-    {
-     "title": "폐경기 호르몬 치료, 치매 막을 수 있을까?",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71579",
-     "t": "2026-12-17T21:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "\"칫솔질 어떻게 하고 계세요?\"… 치아에 '이것' 있는 사람, 치매 위험 높...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71431",
-     "t": "2026-12-17T20:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "치매·파킨슨병 환자 직접 사망 원인 1위는 폐렴 등 호흡기 질환",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632118",
-     "t": "2026-12-17T18:26:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "단백질",
    "kind": "영양제",
    "count": 9,
@@ -449,6 +407,47 @@
      "title": "나이 들면서 뇌 기능 떨어지는 이유…단백질 생산 과정서 단서 발견",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632220",
      "t": "2026-12-17T15:52:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "“치매 막으려면 뭐부터?”⋯30년 연구한 교수가 꼽은 위험 요인 1순위",
+     "link": "https://kormedi.com/?p=2927687",
+     "t": "2026-12-19T12:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "체성분 데이터로 치매 선별·부상 예방까지, '인바디라이크' 1기 6개사 ...",
+     "link": "https://platum.kr/archives/301613",
+     "t": "2026-12-18T10:52:00+09:00",
+     "by": "platum.kr"
+    },
+    {
+     "title": "폐경기 호르몬 치료, 치매 막을 수 있을까?",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71579",
+     "t": "2026-12-17T21:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "\"칫솔질 어떻게 하고 계세요?\"… 치아에 '이것' 있는 사람, 치매 위험 높...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71431",
+     "t": "2026-12-17T20:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "치매·파킨슨병 환자 직접 사망 원인 1위는 폐렴 등 호흡기 질환",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632118",
+     "t": "2026-12-17T18:26:00+09:00",
      "by": "mdtoday.co.kr"
     }
    ]
@@ -619,44 +618,6 @@
    ]
   },
   {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [],
-   "items": [
-    {
-     "title": "염증 관련 단백질 조각, 아밀로이드 베타 독성 키워…녹차 성분이 일부...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632420",
-     "t": "2026-12-18T08:38:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "서원대 제약공학과.코스로닉, 노화성 염증 제어 천연물 공동연구 SCI급 ...",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118487",
-     "t": "2026-12-17T18:06:00+09:00",
-     "by": "ccdn.co.kr"
-    },
-    {
-     "title": "서원대, 노화 염증 잡는 천연물 연구 국제학술지 게재",
-     "link": "http://www.inews24.com/view/2038473",
-     "t": "2026-12-17T14:13:00+09:00",
-     "by": "inews24.com"
-    },
-    {
-     "title": "서원대, 노화 염증 조절 천연물 연구 논문 게재…NLRP3 표적 분석",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784884",
-     "t": "2026-12-17T11:02:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "부모가 겪은 트라우마, 자녀의 염증 수치까지 높일 수 있다",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632087",
-     "t": "2026-12-17T08:52:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "우울증",
    "kind": "질환·증상",
    "count": 6,
@@ -738,6 +699,44 @@
    ]
   },
   {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "염증 관련 단백질 조각, 아밀로이드 베타 독성 키워…녹차 성분이 일부...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632420",
+     "t": "2026-12-18T08:38:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "서원대 제약공학과.코스로닉, 노화성 염증 제어 천연물 공동연구 SCI급 ...",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118487",
+     "t": "2026-12-17T18:06:00+09:00",
+     "by": "ccdn.co.kr"
+    },
+    {
+     "title": "서원대, 노화 염증 잡는 천연물 연구 국제학술지 게재",
+     "link": "http://www.inews24.com/view/2038473",
+     "t": "2026-12-17T14:13:00+09:00",
+     "by": "inews24.com"
+    },
+    {
+     "title": "서원대, 노화 염증 조절 천연물 연구 논문 게재…NLRP3 표적 분석",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784884",
+     "t": "2026-12-17T11:02:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "부모가 겪은 트라우마, 자녀의 염증 수치까지 높일 수 있다",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632087",
+     "t": "2026-12-17T08:52:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "커피",
    "kind": "식품·제철",
    "count": 5,
@@ -813,6 +812,40 @@
    ]
   },
   {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "50세 미만 대장암 사망으로 71억달러 소득 손실…전체 손실의 38% 차지",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632726",
+     "t": "2026-12-19T13:56:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "AI가 50년간 대장암 연구에 쓰인 실험쥐의 비밀 밝혀냈다?",
+     "link": "https://weekly.khan.co.kr/article/202612182230011",
+     "t": "2026-12-18T22:30:00+09:00",
+     "by": "weekly.khan.co.kr"
+    },
+    {
+     "title": "대장암 검진 필요성 알아도 못 받는다…비용·두려움·문화적 장벽 영향",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632200",
+     "t": "2026-12-17T16:46:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "대학 교육, 현재 흡연 확률 10.8%p 낮추고 대장암 검진 12.9%p 높여",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632048",
+     "t": "2026-12-16T18:04:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "유산균",
    "kind": "영양제",
    "count": 4,
@@ -869,34 +902,6 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71525",
      "t": "2026-12-16T17:28:00+09:00",
      "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "AI가 50년간 대장암 연구에 쓰인 실험쥐의 비밀 밝혀냈다?",
-     "link": "https://weekly.khan.co.kr/article/202612182230011",
-     "t": "2026-12-18T22:30:00+09:00",
-     "by": "weekly.khan.co.kr"
-    },
-    {
-     "title": "대장암 검진 필요성 알아도 못 받는다…비용·두려움·문화적 장벽 영향",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632200",
-     "t": "2026-12-17T16:46:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "대학 교육, 현재 흡연 확률 10.8%p 낮추고 대장암 검진 12.9%p 높여",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632048",
-     "t": "2026-12-16T18:04:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },

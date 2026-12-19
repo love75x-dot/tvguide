@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-19T13:08:43.057024+09:00",
+ "updated": "2026-12-19T14:08:38.890818+09:00",
  "car": [
   {
    "name": "현대차그룹 새만금",
-   "count": 55,
+   "count": 54,
    "items": [
+    {
+     "title": "현대차그룹, \"새만금 AI 데이터센터 투자 10조원 규모 확대\"",
+     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=114179",
+     "t": "2026-12-19T13:28:00+09:00",
+     "by": "gametoc.co.kr"
+    },
     {
      "title": "현대차그룹, 새만금 AIDC 10조 확대…피지컬 AI 판 키운다",
      "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131822",
@@ -28,18 +34,48 @@
      "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93312",
      "t": "2026-12-18T21:44:00+09:00",
      "by": "woodkorea.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "투자",
+   "count": 39,
+   "items": [
+    {
+     "title": "트럼프가 꺼낸 대미 무역흑자… 관세 25%·투자 압박 변수 부상",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324799&inflow=N",
+     "t": "2026-12-19T13:58:00+09:00",
+     "by": "newstomato.com"
     },
     {
-     "title": "현대차그룹, 새만금 AI·태양광 투자 본격화",
-     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=670312",
-     "t": "2026-12-18T21:24:00+09:00",
-     "by": "kfenews.co.kr"
+     "title": "현대차그룹, \"새만금 AI 데이터센터 투자 10조원 규모 확대\"",
+     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=114179",
+     "t": "2026-12-19T13:28:00+09:00",
+     "by": "gametoc.co.kr"
+    },
+    {
+     "title": "대미 무역흑자 꺼낸 트럼프… 관세 ·투자 추가 압박 촉각",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3458778",
+     "t": "2026-12-19T11:04:00+09:00",
+     "by": "newscj.com"
+    },
+    {
+     "title": "정상회담 직전 대미 투자 성과 홍보한 백악관...통상 압박은 여전 [자막...",
+     "link": "https://www.ytn.co.kr/_ln/0134_202612191014497199",
+     "t": "2026-12-19T10:14:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "정상회담 직전 대미 투자 성과 홍보한 백악관...통상 압박은 여전",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612190951199454",
+     "t": "2026-12-19T09:51:00+09:00",
+     "by": "ytn.co.kr"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 25,
+   "count": 24,
    "items": [
     {
      "title": "현대차, 새만금에 13조 피지컬 AI 밸리 구축…로봇· 자율주행 속도",
@@ -110,42 +146,6 @@
    ]
   },
   {
-   "name": "현대차 새만금",
-   "count": 13,
-   "items": [
-    {
-     "title": "현대차, 새만금에 13조 피지컬 AI 밸리 구축…로봇· 자율주행 속도",
-     "link": "https://www.sedaily.com/article/20128724?ref=naver",
-     "t": "2026-12-19T10:15:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "현대차 '새만금 투자' 약속에서 실행으로",
-     "link": "http://www.breaknews.com/1261864",
-     "t": "2026-12-19T08:18:00+09:00",
-     "by": "breaknews.com"
-    },
-    {
-     "title": "현대차 새만금 투자 10개월 만에 ‘시동’…“투자 규모 확대”",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742950&ref=A",
-     "t": "2026-12-18T21:36:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "자동차 미래는 공장 아닌 데이터…현대차, 새만금에 10조 베팅",
-     "link": "https://www.dongponews.net/news/articleView.html?idxno=62398",
-     "t": "2026-12-18T20:58:00+09:00",
-     "by": "dongponews.net"
-    },
-    {
-     "title": "현대차, 새만금 AI 데이터센터에 10조 베팅…피지컬 AI 거점으로",
-     "link": "https://www.mk.co.kr/article/12237883",
-     "t": "2026-12-18T16:49:00+09:00",
-     "by": "mk.co.kr"
-    }
-   ]
-  },
-  {
    "name": "로봇",
    "count": 19,
    "items": [
@@ -182,38 +182,38 @@
    ]
   },
   {
-   "name": "싼타페 계약",
-   "count": 9,
+   "name": "전기차",
+   "count": 16,
    "items": [
     {
-     "title": "현대차 신형 싼타페 계약 개시…중국산 GM 뷰익과 4300만원대 경쟁",
-     "link": "https://www.g-enews.com/view.php?ud=2026121909144262722bd56fbc3c_1",
-     "t": "2026-12-19T09:20:00+09:00",
-     "by": "g-enews.com"
+     "title": "전기차 안전성 평가 '1등급 vs 5등급'…어떤 기준으로 평가했나",
+     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149795",
+     "t": "2026-12-19T09:22:00+09:00",
+     "by": "gpkorea.com"
     },
     {
-     "title": "'플레오스' 품은 싼타페 계약 시작…3856만원부터",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2033063",
-     "t": "2026-12-18T18:46:00+09:00",
-     "by": "m-i.kr"
+     "title": "일본, 친환경 전기차 에 ‘중량세’ 매긴다…“더 무거워 도로 손상”",
+     "link": "https://www.sedaily.com/article/20128645?ref=naver",
+     "t": "2026-12-19T06:31:00+09:00",
+     "by": "sedaily.com"
     },
     {
-     "title": "현대차, '더 뉴 싼타페' 계약 돌입…3856만원부터",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91849",
-     "t": "2026-12-18T18:04:00+09:00",
-     "by": "industrynews.co.kr"
+     "title": "호주서 벤츠보다 비싸다고?⋯ 제네시스, GV70 전기차 결국 인하",
+     "link": "https://www.viva100.com/article/20261218500848",
+     "t": "2026-12-18T22:56:00+09:00",
+     "by": "viva100.com"
     },
     {
-     "title": "현대차, ‘더 뉴 싼타페’ 계약 시작…가솔린 3856만원·하이브리드 431...",
-     "link": "https://sateconomy.co.kr/news/view/1065592376637682",
-     "t": "2026-12-18T16:30:00+09:00",
-     "by": "sateconomy.co.kr"
+     "title": "돈 아끼려고 전기차 샀는데 “이럴 수가”…차 무거우면 세금 더 내라는...",
+     "link": "https://www.sedaily.com/article/20128668?ref=naver",
+     "t": "2026-12-18T20:11:00+09:00",
+     "by": "sedaily.com"
     },
     {
-     "title": "현대차, '더 뉴 싼타페' 계약 시작…HEV 4314만원부터",
-     "link": "https://biz.sbs.co.kr/article_hub/20000353780?division=NAVER",
-     "t": "2026-12-18T16:27:00+09:00",
-     "by": "biz.sbs.co.kr"
+     "title": "호남대 기계자동차학과, 현대차서 전기차 배터리 기증받아",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095102",
+     "t": "2026-12-18T18:53:00+09:00",
+     "by": "jnilbo.com"
     }
    ]
   }
@@ -221,8 +221,14 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 20,
+   "count": 21,
    "items": [
+    {
+     "title": "원주서 화물차 오토바이 충돌…80대 심정지",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990042.html",
+     "t": "2026-12-19T13:59:00+09:00",
+     "by": "tvchosun.com"
+    },
     {
      "title": "'나혼산' 김민, 시청자 울렸다..돌아가신 父 향해 \" 오토바이 는 마지막 ...",
      "link": "https://www.starnewskorea.com/broadcast-show/2026/12/19/2026121910004190052",
@@ -246,12 +252,6 @@
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304667",
      "t": "2026-12-19T09:18:00+09:00",
      "by": "topstarnews.net"
-    },
-    {
-     "title": "김민, 아버지 유품 오토바이 간직한 이유… \"아들의 마지막 반항\" ('나혼...",
-     "link": "https://mhnse.com/news/articleView.html?idxno=1742478",
-     "t": "2026-12-19T09:15:00+09:00",
-     "by": "mhnse.com"
     }
    ]
   },

@@ -1,23 +1,28 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-19 13:08 (한국 시간)
+갱신: 2026-12-19 14:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 39건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은, 효능
+- **혈당** (질환·증상, 기사 36건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은, 효능
 - **수면** (운동·생활, 기사 27건) · 많이 다룬 방향: 효능
 - **독감** (질환·증상, 기사 25건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **우유** (식품·제철, 기사 20건) · 많이 다룬 방향: 먹는 법, 효능
 - **고혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용
-- **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 효능, 에 좋은
+- **혈압** (질환·증상, 기사 14건) · 많이 다룬 방향: 효능, 에 좋은
 - **당뇨** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **감기** (질환·증상, 기사 11건) · 많이 다룬 방향: 에 좋은
 - **다이어트** (운동·생활, 기사 11건) · 많이 다룬 방향: 에 좋은, 먹는 법
-- **치매** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용, 에 좋은, 효능
 - **단백질** (영양제, 기사 9건) · 많이 다룬 방향: 먹는 법
+- **치매** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 에 좋은
 - **견과류** (식품·제철, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **콜레스테롤** (질환·증상, 기사 7건) · 많이 다룬 방향: 먹는 법, 부작용
 - **걷기** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
 - **노로바이러스** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- 뇌 영양제 처방 세계 1등?…‘기억력 좋아지는 약은 없다’ [닥터한방] (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743275&ref=A
+- “뇌에 베타 아밀로이드 쌓이는 것 막는다”… 매일 마시면 좋은 ‘음료... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802024.html
+- 전남광주교육청, 사회정서교육·생명존중교육 성과 공유…마음 건강 지... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158523
+- 50세 미만 대장암 사망으로 71억달러 소득 손실…전체 손실의 38% 차지 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632726
+- 만성질환에 경제적 어려움까지…폭염·한파 관련 초과사망률 10배 이상... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632716
 - [ 건강 100세를 위하여] 만성 B형간염 완치 가능한가? (ggmedinews.com) http://www.ggmedinews.com/news/articleView.html?idxno=7144
 - 외로움, 심장 건강까지 위협…심혈관 질환 진료 시 확인해야 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632699
 - 비만 위험 예측하는 '희귀 유전자 변이'…고도비만 고위험군 더 정확히... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632701
@@ -43,8 +48,3 @@
 - '난임 탈출' '임신 성공'…간절한 마음 노린 식품 부당광고 주의보 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=102966
 - ‘견과류’ 당뇨병 위험 낮추는 이유…“꾸준히 먹으면 ‘이것’ 늘어” (nongmin.com) https://www.nongmin.com/article/20261216500136
 - 겨울철 RSV 감염 주의…영아 호흡 빨라지고 수유량 줄면 위험 신호 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202612151002164098de3f0aa1be_7
-- 전립선암 수술 전 재발 위험 예측한다…영상검사·액체생검 결합 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632670
-- 정신 건강 도움 필요하다 느끼고도 진료 못 간 성인 절반 "누구에게 갈지... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632669
-- 겨울철 추위에 혈압 오를 수 있어…고혈압 환자 보온·혈압 확인해야 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01859766645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 인천 검단구, 정신건강복지센터 운영…상담·치료 연계 지원 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=357992
-- ‘겨울 보약’으로 불리는 귤…매일 한두 개씩 먹으면 몸에 생기는 변화 (kormedi.com) https://kormedi.com/?p=2927851

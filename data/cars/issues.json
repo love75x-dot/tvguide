@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19T14:08:38.890818+09:00",
+ "updated": "2026-12-19T15:08:30.902362+09:00",
  "car": [
   {
    "name": "현대차그룹 새만금",
-   "count": 54,
+   "count": 50,
    "items": [
     {
      "title": "현대차그룹, \"새만금 AI 데이터센터 투자 10조원 규모 확대\"",
@@ -42,6 +42,12 @@
    "count": 39,
    "items": [
     {
+     "title": "트럼프, 대미 무역적자 압박… 관세 ·3500억달러 투자 이행 '변수'",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=157665",
+     "t": "2026-12-19T14:16:00+09:00",
+     "by": "ziksir.com"
+    },
+    {
      "title": "트럼프가 꺼낸 대미 무역흑자… 관세 25%·투자 압박 변수 부상",
      "link": "http://www.newstomato.com/ReadNews.aspx?no=1324799&inflow=N",
      "t": "2026-12-19T13:58:00+09:00",
@@ -64,19 +70,19 @@
      "link": "https://www.ytn.co.kr/_ln/0134_202612191014497199",
      "t": "2026-12-19T10:14:00+09:00",
      "by": "ytn.co.kr"
-    },
-    {
-     "title": "정상회담 직전 대미 투자 성과 홍보한 백악관...통상 압박은 여전",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612190951199454",
-     "t": "2026-12-19T09:51:00+09:00",
-     "by": "ytn.co.kr"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 24,
+   "count": 23,
    "items": [
+    {
+     "title": "미국 자율주행 서비스, '드론배송·로보택시' 상용화 본격 확산",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148043",
+     "t": "2026-12-19T14:34:00+09:00",
+     "by": "boannews.com"
+    },
     {
      "title": "현대차, 새만금에 13조 피지컬 AI 밸리 구축…로봇· 자율주행 속도",
      "link": "https://www.sedaily.com/article/20128724?ref=naver",
@@ -100,12 +106,6 @@
      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103396",
      "t": "2026-12-19T06:52:00+09:00",
      "by": "newsian.co.kr"
-    },
-    {
-     "title": "새만금 AI 데이터센터 내년 3월 착공… 자율주행 ·로봇 기술 거점으로 육...",
-     "link": "https://www.donga.com/news/Economy/article/all/20261218/135228267/1",
-     "t": "2026-12-18T20:15:00+09:00",
-     "by": "donga.com"
     }
    ]
   },
@@ -150,6 +150,12 @@
    "count": 19,
    "items": [
     {
+     "title": "주차 공간 찾아 헤맬 필요 없다…김포공항의 로봇 주차[출동!인턴]",
+     "link": "https://www.newsis.com/view/NISX20261217_0003913595",
+     "t": "2026-12-19T15:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
      "title": "HL그룹, CES 2027서 모빌리티·로봇·AI 기술 공개",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787074",
      "t": "2026-12-19T12:46:00+09:00",
@@ -172,48 +178,42 @@
      "link": "https://www.newsis.com/view/NISX20261214_0003907686",
      "t": "2026-12-19T08:00:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "새만금 AI 데이터센터 내년 3월 착공… 자율주행 ·로봇 기술 거점으로 육...",
-     "link": "https://www.donga.com/news/Economy/article/all/20261218/135228267/1",
-     "t": "2026-12-18T20:15:00+09:00",
-     "by": "donga.com"
     }
    ]
   },
   {
-   "name": "전기차",
-   "count": 16,
+   "name": "싼타페 계약",
+   "count": 9,
    "items": [
     {
-     "title": "전기차 안전성 평가 '1등급 vs 5등급'…어떤 기준으로 평가했나",
-     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149795",
-     "t": "2026-12-19T09:22:00+09:00",
-     "by": "gpkorea.com"
+     "title": "현대차 신형 싼타페 계약 개시…중국산 GM 뷰익과 4300만원대 경쟁",
+     "link": "https://www.g-enews.com/view.php?ud=2026121909144262722bd56fbc3c_1",
+     "t": "2026-12-19T09:20:00+09:00",
+     "by": "g-enews.com"
     },
     {
-     "title": "일본, 친환경 전기차 에 ‘중량세’ 매긴다…“더 무거워 도로 손상”",
-     "link": "https://www.sedaily.com/article/20128645?ref=naver",
-     "t": "2026-12-19T06:31:00+09:00",
-     "by": "sedaily.com"
+     "title": "'플레오스' 품은 싼타페 계약 시작…3856만원부터",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2033063",
+     "t": "2026-12-18T18:46:00+09:00",
+     "by": "m-i.kr"
     },
     {
-     "title": "호주서 벤츠보다 비싸다고?⋯ 제네시스, GV70 전기차 결국 인하",
-     "link": "https://www.viva100.com/article/20261218500848",
-     "t": "2026-12-18T22:56:00+09:00",
-     "by": "viva100.com"
+     "title": "현대차, '더 뉴 싼타페' 계약 돌입…3856만원부터",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91849",
+     "t": "2026-12-18T18:04:00+09:00",
+     "by": "industrynews.co.kr"
     },
     {
-     "title": "돈 아끼려고 전기차 샀는데 “이럴 수가”…차 무거우면 세금 더 내라는...",
-     "link": "https://www.sedaily.com/article/20128668?ref=naver",
-     "t": "2026-12-18T20:11:00+09:00",
-     "by": "sedaily.com"
+     "title": "현대차, ‘더 뉴 싼타페’ 계약 시작…가솔린 3856만원·하이브리드 431...",
+     "link": "https://sateconomy.co.kr/news/view/1065592376637682",
+     "t": "2026-12-18T16:30:00+09:00",
+     "by": "sateconomy.co.kr"
     },
     {
-     "title": "호남대 기계자동차학과, 현대차서 전기차 배터리 기증받아",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095102",
-     "t": "2026-12-18T18:53:00+09:00",
-     "by": "jnilbo.com"
+     "title": "현대차, '더 뉴 싼타페' 계약 시작…HEV 4314만원부터",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353780?division=NAVER",
+     "t": "2026-12-18T16:27:00+09:00",
+     "by": "biz.sbs.co.kr"
     }
    ]
   }
@@ -256,9 +256,51 @@
    ]
   },
   {
-   "name": "천룡인 아파트",
-   "count": 3,
+   "name": "배달",
+   "count": 10,
    "items": [
+    {
+     "title": "라이더는 안 되고 음식은 된다?…'배달 갈등' 고조",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353508?division=NAVER",
+     "t": "2026-12-19T08:01:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
+    {
+     "title": "배달 라이더 분신 ‘천룡인 아파트’…정부·플랫폼 방관만 하나",
+     "link": "https://www.hani.co.kr/arti/society/labor/1292709.html",
+     "t": "2026-12-19T07:02:00+09:00",
+     "by": "hani.co.kr"
+    },
+    {
+     "title": "입주민 '안전권' vs 라이더 '노동권'…접점 못 찾는 '아파트 배달' 갈등",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734828",
+     "t": "2026-12-19T06:50:00+09:00",
+     "by": "ebn.co.kr"
+    },
+    {
+     "title": "[사설]배달 오토바이 금지에 분신 시도까지, 정부·플랫폼 뒷짐만 지고...",
+     "link": "https://www.khan.co.kr/article/202612181800001",
+     "t": "2026-12-18T18:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "천룡인 아파트 배달 콜, 라이더는 왜 못 피하나?",
+     "link": "https://weekly.khan.co.kr/article/202612181458001",
+     "t": "2026-12-18T14:58:00+09:00",
+     "by": "weekly.khan.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "천룡인 아파트",
+   "count": 4,
+   "items": [
+    {
+     "title": "배달 라이더 분신 ‘천룡인 아파트’…정부·플랫폼 방관만 하나",
+     "link": "https://www.hani.co.kr/arti/society/labor/1292709.html",
+     "t": "2026-12-19T07:02:00+09:00",
+     "by": "hani.co.kr"
+    },
     {
      "title": "천룡인 아파트 배달 콜, 라이더는 왜 못 피하나?",
      "link": "https://weekly.khan.co.kr/article/202612181458001",

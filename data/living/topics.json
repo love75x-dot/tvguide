@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-19T14:08:38.890818+09:00",
+ "updated": "2026-12-19T15:08:30.902362+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 212,
+   "count": 204,
    "angles": [
     "추천",
     "주의"
    ],
    "items": [
+    {
+     "title": "연동장애인지원협의회, 장애인가정에 따뜻한 김장 김치 나눔",
+     "link": "https://www.newsjeju.net/news/articleView.html?idxno=430082",
+     "t": "2026-12-19T14:16:00+09:00",
+     "by": "newsjeju.net"
+    },
     {
      "title": "새마을지도자이도1동부녀회, 사랑의 김장 김치 나눔행사 개최",
      "link": "https://www.newsjeju.net/news/articleView.html?idxno=430076",
@@ -33,19 +39,13 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=425444",
      "t": "2026-12-19T09:22:00+09:00",
      "by": "vegannews.co.kr"
-    },
-    {
-     "title": "BNK경남은행, 창원시에 김장 김치 6000만원어치 기탁…취약계층 1500세대...",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=332247",
-     "t": "2026-12-19T09:06:00+09:00",
-     "by": "thepublic.kr"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 93,
+   "count": 84,
    "angles": [
     "절약",
     "주의",
@@ -87,7 +87,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 21,
+   "count": 20,
    "angles": [
     "절약"
    ],
@@ -163,44 +163,6 @@
    ]
   },
   {
-   "name": "동파",
-   "kind": "계절 살림",
-   "count": 8,
-   "angles": [],
-   "items": [
-    {
-     "title": "서울 수도계량기 동파 예보, 최저기온과 지속기간 반영",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=425327",
-     "t": "2026-12-19T05:50:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "\"밤사이 얼어붙을라\"···강원 고성군, 한파 대비 수도관 동파 예방 집...",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505432",
-     "t": "2026-12-17T19:02:00+09:00",
-     "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "괴산군, 겨울철 상수도 관리 강화… 동파 예방 총력",
-     "link": "https://www.inews365.com/news/article.html?no=948520",
-     "t": "2026-12-17T15:10:00+09:00",
-     "by": "inews365.com"
-    },
-    {
-     "title": "고성군, 겨울철 수도계량기 동파 예방 ·누수 신고 당부",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=734580",
-     "t": "2026-12-17T14:02:00+09:00",
-     "by": "newstnt.com"
-    },
-    {
-     "title": "괴산군, 겨울철 상수도 시설 집중 관리… 동파 예방 총력",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784662",
-     "t": "2026-12-17T13:30:00+09:00",
-     "by": "gukjenews.com"
-    }
-   ]
-  },
-  {
    "name": "인테리어",
    "kind": "인테리어·가구",
    "count": 8,
@@ -235,6 +197,44 @@
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303624",
      "t": "2026-12-18T08:16:00+09:00",
      "by": "topstarnews.net"
+    }
+   ]
+  },
+  {
+   "name": "동파",
+   "kind": "계절 살림",
+   "count": 7,
+   "angles": [],
+   "items": [
+    {
+     "title": "서울 수도계량기 동파 예보, 최저기온과 지속기간 반영",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=425327",
+     "t": "2026-12-19T05:50:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
+     "title": "\"밤사이 얼어붙을라\"···강원 고성군, 한파 대비 수도관 동파 예방 집...",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505432",
+     "t": "2026-12-17T19:02:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
+    {
+     "title": "괴산군, 겨울철 상수도 관리 강화… 동파 예방 총력",
+     "link": "https://www.inews365.com/news/article.html?no=948520",
+     "t": "2026-12-17T15:10:00+09:00",
+     "by": "inews365.com"
+    },
+    {
+     "title": "고성군, 겨울철 수도계량기 동파 예방 ·누수 신고 당부",
+     "link": "https://www.newstnt.com/news/articleView.html?idxno=734580",
+     "t": "2026-12-17T14:02:00+09:00",
+     "by": "newstnt.com"
+    },
+    {
+     "title": "괴산군, 겨울철 상수도 시설 집중 관리… 동파 예방 총력",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784662",
+     "t": "2026-12-17T13:30:00+09:00",
+     "by": "gukjenews.com"
     }
    ]
   },

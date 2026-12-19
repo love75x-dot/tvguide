@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-19T14:08:38.890818+09:00",
+ "updated": "2026-12-19T15:08:30.902362+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 36,
+   "count": 34,
    "angles": [
     "먹는 법",
-    "부작용",
     "에 좋은",
+    "부작용",
     "효능"
    ],
    "items": [
@@ -87,7 +87,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 25,
+   "count": 23,
    "angles": [
     "에 좋은",
     "부작용",
@@ -129,7 +129,7 @@
   {
    "name": "우유",
    "kind": "식품·제철",
-   "count": 20,
+   "count": 18,
    "angles": [
     "먹는 법",
     "효능"
@@ -210,12 +210,18 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 14,
+   "count": 15,
    "angles": [
     "효능",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "혈압 잴 때마다 '들쭉날쭉'…평균 혈압만 보고 안심할 일 아니다",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60872",
+     "t": "2026-12-19T15:01:00+09:00",
+     "by": "weekly.chosun.com"
+    },
     {
      "title": "겨울철 추위에 혈압 오를 수 있어…고혈압 환자 보온·혈압 확인해야",
      "link": "https://www.edaily.co.kr/News/Read?newsId=01859766645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
@@ -239,12 +245,6 @@
      "link": "http://www.joseilbo.com/news/news_read.php?uid=582191&class=27&grp=",
      "t": "2026-12-18T19:31:00+09:00",
      "by": "joseilbo.com"
-    },
-    {
-     "title": "‘파프리카서 추출했으니 안심?’ 천연 색소도 혈압 높인다",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801530.html",
-     "t": "2026-12-18T14:34:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -577,47 +577,6 @@
    ]
   },
   {
-   "name": "노로바이러스",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "노로바이러스 막는 손씻기, 소독제보다 비누로[톡톡 30초 건강 학]",
-     "link": "https://www.khan.co.kr/article/202612190900005",
-     "t": "2026-12-19T09:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "겨울철 노로바이러스 기승... 구토ㆍ설사 반복된다면 수액치료를 통한 ...",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145734",
-     "t": "2026-12-18T13:08:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "완주군, 겨울철 식중독 주범 ‘노로바이러스’ 예방 총력",
-     "link": "https://sjbnews.com/news/news.php?number=895564",
-     "t": "2026-12-16T18:39:00+09:00",
-     "by": "sjbnews.com"
-    },
-    {
-     "title": "완주군, 겨울철 노로바이러스 감염 주의보…급식소·음식점 위생점검 강...",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=2026121612112531463dfcd109a8_7",
-     "t": "2026-12-16T16:52:00+09:00",
-     "by": "thepowernews.co.kr"
-    },
-    {
-     "title": "[매일건강] 추워도 안심 못 해…노로바이러스 주의보",
-     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071737",
-     "t": "2026-12-16T16:20:00+09:00",
-     "by": "iusm.co.kr"
-    }
-   ]
-  },
-  {
    "name": "우울증",
    "kind": "질환·증상",
    "count": 6,
@@ -695,6 +654,47 @@
      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81788",
      "t": "2026-12-17T11:16:00+09:00",
      "by": "hitnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "노로바이러스",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "노로바이러스 막는 손씻기, 소독제보다 비누로[톡톡 30초 건강 학]",
+     "link": "https://www.khan.co.kr/article/202612190900005",
+     "t": "2026-12-19T09:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "겨울철 노로바이러스 기승... 구토ㆍ설사 반복된다면 수액치료를 통한 ...",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145734",
+     "t": "2026-12-18T13:08:00+09:00",
+     "by": "medisobizanews.com"
+    },
+    {
+     "title": "완주군, 겨울철 식중독 주범 ‘노로바이러스’ 예방 총력",
+     "link": "https://sjbnews.com/news/news.php?number=895564",
+     "t": "2026-12-16T18:39:00+09:00",
+     "by": "sjbnews.com"
+    },
+    {
+     "title": "완주군, 겨울철 노로바이러스 감염 주의보…급식소·음식점 위생점검 강...",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=2026121612112531463dfcd109a8_7",
+     "t": "2026-12-16T16:52:00+09:00",
+     "by": "thepowernews.co.kr"
+    },
+    {
+     "title": "[매일건강] 추워도 안심 못 해…노로바이러스 주의보",
+     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071737",
+     "t": "2026-12-16T16:20:00+09:00",
+     "by": "iusm.co.kr"
     }
    ]
   },

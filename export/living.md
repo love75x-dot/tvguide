@@ -1,12 +1,12 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-19 14:08 (한국 시간)
+갱신: 2026-12-19 15:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 212건) · 많이 다룬 방향: 추천, 주의
-- **난방** (계절 살림, 기사 93건) · 많이 다룬 방향: 절약, 주의, 추천
-- **전기요금** (생활비·절약, 기사 21건) · 많이 다룬 방향: 절약
+- **김장** (계절 살림, 기사 204건) · 많이 다룬 방향: 추천, 주의
+- **난방** (계절 살림, 기사 84건) · 많이 다룬 방향: 절약, 주의, 추천
+- **전기요금** (생활비·절약, 기사 20건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 9건)
-- **동파** (계절 살림, 기사 8건)
 - **인테리어** (인테리어·가구, 기사 8건)
+- **동파** (계절 살림, 기사 7건)
 - **생활용품** (주방·생활용품, 기사 6건)
 - **할인** (생활비·절약, 기사 6건) · 많이 다룬 방향: 절약, 추천
 - **가습기** (계절 살림, 기사 4건) · 많이 다룬 방향: 방법
@@ -35,6 +35,10 @@
 - 할인행사: 블프, 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 킴스쿡, 정지선 셰프 협업 '이클립스' 오는 20일 롯데홈쇼핑 방송 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075614
+- 킴스쿡, 20일 롯데홈쇼핑서 정지선 셰프와 ‘이클립스 시그니쳐’ 소개 (siminilbo.co.kr) https://www.siminilbo.co.kr/news/newsview.php?ncode=1160277222939283
+- 1년 동안 집주인에게 주는 돈만 2044만원... 서울 아파트 월세 또 역대 ... (insight.co.kr) https://www.insight.co.kr/news/586791
+- 연동장애인지원협의회, 장애인가정에 따뜻한 김장 김치 나눔 (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=430082
 - [실패 없는 내집 짓기 ⑧] 집 짓는 비용, 어디서 줄일까?… "기초·단열... (hinews.co.kr) https://www.hinews.co.kr/view.php?ud=2026121913182234747b682bb492_48
 - 지방 가구당 자동차 1.21대인데⋯아파트 주차 공간은 1.01대 (etoday.co.kr) https://www.etoday.co.kr/news/view/2662536
 - 새마을지도자이도1동부녀회, 사랑의 김장 김치 나눔행사 개최 (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=430076
@@ -51,7 +55,3 @@
 - BNK경남은행, 창원시에 김장 김치 6000만원어치 기탁…취약계층 1500세대... (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=332247
 - 경주 맷돌순두부, 하반기 정기 김장 마무리…크리스마스 맞이 매장 새단... (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=327409
 - “도매·소매 순서 꼬인 지역별 전기요금 제…설계 재검토해야” (ekn.kr) https://www.ekn.kr/web/view.php?key=20261218020005244
-- 다 쓴 티슈 상자는 세로로 길게 잘라 보세요… 살림이 확 쉬워졌습니다... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184066
-- 집에 굴러다니는 신발 상자에 구멍을 뚫어 보세요... 살림 고수들만 아... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183037
-- 더위 잡는 지붕, 습기 먹는 벽지…알아서 쾌적해지는 '집' (dongascience.com) https://www.dongascience.com/news/view/81430
-- 10억 어치 명품 와르르… 세탁 바구니에 돈다발도 '덜미' [많이 본 경제기... (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000353510?division=NAVER

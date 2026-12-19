@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-20 03:15 (한국 시간)
+갱신: 2026-12-20 04:08 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 29곳)
    - [김병철 시선⑭] 용인 경강선 연장·JTX 병행 추진…국가산단 철도 접근... http://www.newstown.co.kr/news/articleView.html?idxno=726184
@@ -25,7 +25,7 @@
    - 한은 지방 이전 논란에…이 대통령 "협조하시기 바랍니다" https://www.thescoop.co.kr/news/articleView.html?idxno=312707
    - 李대통령 지방 이전 압박에 한은 내부 대응 분주…주말 간부·직원 토론... https://www.econovill.com/news/articleView.html?idxno=761564
    - 한은 지방 이전 갈등 확산...“국가 정책 협조해야” vs “공개토론 촉구... https://www.m-economynews.com/news/article.html?no=74614
-7. **한은** (언론사 23곳)
+7. **한은** (언론사 22곳)
    - '한은 이전' 논란, 정치 쟁점화?...이 대통령 "국가 정책 협조해라" https://www.ytn.co.kr/_ln/0101_202612200023184309
    - 한은 지방 이전 논란에…이 대통령 "협조하시기 바랍니다" https://www.thescoop.co.kr/news/articleView.html?idxno=312707
    - 李 "국가 정책 협조해달라"…지방이전 반대 피켓 든 한은 https://www.fntimes.com/html/view.php?ud=202612192259238482179ad43907_18
@@ -48,6 +48,9 @@
 - 버팀목 전세자금대출 기본 금리 연 1.9~3.5%…일반·청년·신혼부부 한도... (마감 2027-03-05) https://www.cbci.co.kr/news/articleView.html?idxno=637481
 
 ## 최근 24시간 소식
+- 32억 찍었던 '올파포', 23억대 급매…서울 집값 하락 확산 (newsis.com) https://www.newsis.com/view/NISX20261216_0003912070
+- [증시 UP&DOWN] 코스피 5200선 안착 시도…삼성물산·네이버 등 주목 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330574
+- 네바다 헬스링크 가입자 4만1000명 개인정보 유출…빠져나간 항목은 공... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184711
 - 美국방수권법, 65년만에 첫 무산 위기…'이란 전쟁' 놓고 의회 교착 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01088966645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - "내년 부동산 결국 오른다"…전문가가 꼽은 세 가지 이유 (newsis.com) https://www.newsis.com/view/NISX20261218_0003914767
 - 기업 실적 '역대급'이라는데...중소기업 절반 "올해 어려웠다" (ytn.co.kr) https://www.ytn.co.kr/_ln/0102_202612200250140716
@@ -75,6 +78,3 @@
 - 건강보험 환급금 3,600억 원 안 찾아갔다…3년 지나 378억 원은 이미 소... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=637589
 - 보이그룹 개인 브랜드평판, 방탄소년단 지민 정상…2위 갓세븐 진영 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330643
 - [안산 민선 9기 공약 대해부⑩] 철도 지하화·출퇴근 교통 개선 병행 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726181
-- "눈으로 직접 확인하고 계약한다"...안정성·혜택 잡는 12월 미분양 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330642
-- 남양주시, 왕숙 신도시 개발 대비 하수처리 능력 하루 7만㎥ 확대 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726171
-- 美 필라델피아반도체 레버리지 ETF 33.48%↑…천연가스 인버스 ETN 20%대 ... (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797693860695835276

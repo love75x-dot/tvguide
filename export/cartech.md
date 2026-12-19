@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-20 03:15 (한국 시간)
+갱신: 2026-12-20 04:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **현대차그룹 새만금** (언론사 38곳)
    - 현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…2027년 3월 착... https://www.webeconomy.co.kr/news/articleView.html?idxno=2422187
@@ -10,21 +10,21 @@
    - "한국은 돈 많이 벌어"…투자 압박하는 트럼프 https://news.sbs.co.kr/news/endPage.do?news_id=N1008900903&plink=ORI&cooper=NAVER
    - 6000억 달러 투자 진행하는데…美, 또 알래스카 500억불 거론 https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990085.html
 3. **관세** (언론사 32곳)
+   - 中, 한·미·EU산 합성고무 반덤핑 관세 5년 연장 https://www.tfmedia.co.kr/news/article.html?no=209891
    - 中, 한국산 합성고무 반덤핑 관세 5년 연장… 최대 24.5% https://www.newscj.com/news/articleView.html?idxno=3458892
    - 중국, 韓·美·EU산 합성 고무 반덤핑 관세 5년 연장 https://www.newsway.co.kr/news/view?ud=2026121920515723528
-   - 중국, 한국·미국·EU산 합성고무 반덤핑 관세 5년 연장…20일부터 시행 https://www.gokorea.kr/news/articleView.html?idxno=889858
 4. **자율주행** (언론사 20곳)
    - 미국 자율주행 서비스, '드론배송·로보택시' 상용화 본격 확산 https://www.boannews.com/news/articleView.html?idxno=148043
    - 현대차, 새만금에 13조 피지컬 AI 밸리 구축…로봇· 자율주행 속도 https://www.sedaily.com/article/20128724?ref=naver
    - 운전석 비운 상암 자율주행 택시, 사흘간 호출 1만건…운행 완료 44건 https://www.bloter.net/news/articleView.html?idxno=681842
-5. **현대차 새만금** (언론사 10곳)
+5. **로봇** (언론사 20곳)
+   - 中 반고체 양산차 잇단 출시, 국내 3사는 기존 설비·로봇으로 차별화 https://www.g-enews.com/view.php?ud=2026121920205419352bd56fbc3c_1
+   - [로봇온사이트] 로봇 업계 ' 자동차 엔지니어 대거 고용' 이유는? https://www.theguru.co.kr/news/article.html?no=111288
+   - 현대차 , 피지컬AI 역대급 투자…GPU 5만장으로 로봇·자율차 학습 https://www.mk.co.kr/article/12238405
+6. **현대차 새만금** (언론사 10곳)
    - 현대차, 새만금에 13조 피지컬 AI 밸리 구축…로봇· 자율주행 속도 https://www.sedaily.com/article/20128724?ref=naver
    - 현대차 '새만금 투자' 약속에서 실행으로 http://www.breaknews.com/1261864
    - 현대차 새만금 투자 10개월 만에 ‘시동’…“투자 규모 확대” https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742950&ref=A
-6. **로봇** (언론사 19곳)
-   - [로봇온사이트] 로봇 업계 ' 자동차 엔지니어 대거 고용' 이유는? https://www.theguru.co.kr/news/article.html?no=111288
-   - 현대차 , 피지컬AI 역대급 투자…GPU 5만장으로 로봇·자율차 학습 https://www.mk.co.kr/article/12238405
-   - 주차 공간 찾아 헤맬 필요 없다…김포공항의 로봇 주차[출동!인턴] https://www.newsis.com/view/NISX20261217_0003913595
 
 ## 지금 화제인 차
 - **싼타페** 기사 19건 · 사전계약
@@ -64,7 +64,7 @@
    - 구글, 경량 AI '제미나이 헬륨' 공개…가격도 낮췄다 https://biz.sbs.co.kr/article_hub/20000353883?division=NAVER
    - 구글, 저가형 고효율 모델 '제미나이 헬륨' 출시 …코딩·대량 업무용 http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5237215
    - 구글, 경량 AI ‘제미나이 헬륨’ 출시 …가격 경쟁 본격화 https://www.kbmaeil.com/article/20261219500010
-5. **반도체** (언론사 19곳)
+5. **반도체** (언론사 18곳)
    - 앰코테크놀로지코리아, 송도에 2,661억 원 규모 반도체 테스트동 준공 http://www.newstown.co.kr/news/articleView.html?idxno=726102
    - 800조 반도체 투자, 지역 상권에도 온기 돌까…낙수효과는 공급망에 달... https://www.jnilbo.com/news/articleView.html?idxno=90000095250
    - 해킹 뚫릴수록 삼전은 “오히려 땡큐?”…증권가 “반도체 더 필요해”... https://www.sedaily.com/article/20128781?ref=naver
@@ -74,6 +74,9 @@
    - [A 게임 가 소식] 민트로켓, '데이브 더 다이버' 공식 모드 지원 및 신작 ... https://www.asiaa.co.kr/news/articleView.html?idxno=276880
 
 ## 최근 자동차·오토바이 소식
+- EU, 한국산 차부품 역내산 우대에 대중국 정책 공조 조건 검토…21일 재... (g-enews.com) https://www.g-enews.com/view.php?ud=2026121921202782252bd56fbc3c_1
+- 中, 한·미·EU산 합성고무 반덤핑 관세 5년 연장 (tfmedia.co.kr) https://www.tfmedia.co.kr/news/article.html?no=209891
+- 中 반고체 양산차 잇단 출시, 국내 3사는 기존 설비·로봇으로 차별화 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121920205419352bd56fbc3c_1
 - 테슬라 '오토파일럿' 광고, 법원 "실제로 소비자 오도"…DMV 판단 유지 쪽... (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513167
 - [추미애 경기도정 대해부⑫] 늘어난 예산, 줄어든 가용재원…경기도 새... (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726185
 - 中, 한국산 합성고무 반덤핑 관세 5년 연장… 최대 24.5% (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458892
@@ -91,11 +94,9 @@
 - 테슬라, 자체 80억 달러 투자하는 텍사스 칩 시설에 주 보조금 4,000만 달... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184688
 - CES는 나의 산티아고였다… 11년의 기술 순례길 (betanews.net) https://www.betanews.net/article/view/beta202612190030
 - [일요잡담] 일은 남고, 자리는 사라진다 (ilemonde.com) https://www.ilemonde.com/news/articleView.html?idxno=31241
-- 현대차그룹, 임원 232명 인사…완성차 기술 경쟁력·미래 신사업 실행력... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2420010
-- 볼보, 유럽 핵심 거점 벨기에 겐트공장. 中 청두공장 지리그룹에 매각 (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=603145
-- EU, 한국산 車부품 '유럽산' 인정 또 불발…한시적 중재안도 난항 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2033122
 
 ## 최근 IT 소식
+- 삼성전자 텍사스 투자 확대에 월가가 주목한 장비주 4곳 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122000371382099a1f309431_1
 - 그록 빌드, 가상 맥에서 아이폰 앱 만들고 녹화본 첨부…실제 아이폰 테... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184709
 - 원익머트리얼즈, SK하이닉스와 EUV 주석 박막 특허 공동 출원 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261220024538
 - UnhobbleX, PhysX를 CPU 32스레드로 돌려 RTX 3090 가속 앞질렀다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184707
@@ -115,4 +116,3 @@
 - 접는 아이폰, ‘올해의 폰 ’으로 뽑혔다… iOS 27.4·18e까지 들썩 (g-enews.com) https://www.g-enews.com/view.php?ud=202612192332459609c80e3d9589_1
 - 대학가 '대법원장 탄핵소추 규탄' 시국선언 확산… 사진으로 돌아보는 ... (segye.com) https://www.segye.com/newsView/20261218509480?OutUrl=naver
 - 신분증 맡긴 업체 뚫렸다…코인베이스 고객 정보 노출 (coinreaders.com) http://coinreaders.com/280016
-- 테슬라 산타 모드, 현실 뷰 도로 전체를 눈으로 덮었지만 차선·주차 구... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184694

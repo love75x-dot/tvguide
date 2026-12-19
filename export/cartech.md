@@ -1,15 +1,16 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-19 10:08 (한국 시간)
+갱신: 2026-12-19 11:10 (한국 시간)
 ## 지금 자동차 이슈
-1. **현대차그룹 새만금** (언론사 55곳)
+1. **현대차그룹 새만금** (언론사 56곳)
+   - 현대차그룹, 새만금 데이터센터·태양광 협약…AI 데이터센터 총사업비... http://www.dailypop.kr/news/articleView.html?idxno=106030
    - 현대차그룹, 새만금 AI 데이터센터에 10조 투입… 사업 본격화 https://www.segye.com/newsView/20261218509953?OutUrl=naver
    - "5.8조→10조로 덩치 키웠다"… 현대차그룹, 내년 3월 '새만금 AI 데이터... https://www.woodkorea.co.kr/news/articleView.html?idxno=93312
-   - 현대차그룹, 새만금 AI·태양광 투자 본격화 https://www.kfenews.co.kr/news/articleView.html?idxno=670312
 2. **자율주행** (언론사 25곳)
+   - 현대차, 새만금에 13조 피지컬 AI 밸리 구축…로봇· 자율주행 속도 https://www.sedaily.com/article/20128724?ref=naver
    - 운전석 비운 상암 자율주행 택시, 사흘간 호출 1만건…운행 완료 44건 https://www.bloter.net/news/articleView.html?idxno=681842
    - "사람처럼 척척"… 베테랑 기사처럼 움직이는 자율주행 택시 https://it.chosun.com/news/articleView.html?idxno=3000000003732
-   - [속도내는 자율주행 시대 ②] 테슬라 ·벤츠 한국 공략…자율주행 안방 ... https://www.newsian.co.kr/news/articleView.html?idxno=103396
-3. **현대차 새만금** (언론사 13곳)
+3. **현대차 새만금** (언론사 14곳)
+   - 현대차, 새만금에 13조 피지컬 AI 밸리 구축…로봇· 자율주행 속도 https://www.sedaily.com/article/20128724?ref=naver
    - 현대차 '새만금 투자' 약속에서 실행으로 http://www.breaknews.com/1261864
    - 현대차 새만금 투자 10개월 만에 ‘시동’…“투자 규모 확대” https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742950&ref=A
 4. **관세 장벽** (언론사 13곳)
@@ -17,9 +18,9 @@
    - 통상본부장 “미국과 비 관세 장벽 집중 논의” https://www.hani.co.kr/arti/international/america/1292717.html
    - 방미 통상본부장 “미국과 비 관세 장벽 집중 논의” https://www.hani.co.kr/arti/international/america/1292717.html
 5. **로봇** (언론사 18곳)
+   - 현대차, 새만금에 13조 피지컬 AI 밸리 구축…로봇· 자율주행 속도 https://www.sedaily.com/article/20128724?ref=naver
    - 자동차 부품사의 변신은 무죄…CES서 로봇으로 새 먹거리 찾는다 [여車... https://biz.heraldcorp.com/article/10974259?ref=naver
    - 차에서 내린 짐, 로봇에 맡긴다…호반써밋 양재 누비는 로봇[출동!인턴... https://www.newsis.com/view/NISX20261214_0003907686
-   - 새만금 AI 데이터센터 내년 3월 착공… 자율주행 ·로봇 기술 거점으로 육... https://www.donga.com/news/Economy/article/all/20261218/135228267/1
 6. **싼타페 계약** (언론사 9곳)
    - 현대차 신형 싼타페 계약 개시…중국산 GM 뷰익과 4300만원대 경쟁 https://www.g-enews.com/view.php?ud=2026121909144262722bd56fbc3c_1
    - '플레오스' 품은 싼타페 계약 시작…3856만원부터 https://www.m-i.kr/news/articleView.html?idxno=2033063
@@ -41,10 +42,10 @@
 - G80: out 2026-12-18 — 카빌리지, 제네시스 G80 하이브리드 출시 기념 특판 기획전 진행
 
 ## 지금 오토바이 이슈
-1. **오토바** (언론사 19곳)
+1. **오토바** (언론사 20곳)
+   - '나혼산' 김민, 시청자 울렸다..돌아가신 父 향해 " 오토바이 는 마지막 ... https://www.starnewskorea.com/broadcast-show/2026/12/19/2026121910004190052
    - 김민, 돌아가신 父 유품 오토바이 끌어안고 오열.."엄마 지켜라" 유언 (... http://www.osen.co.kr/article/G1112925178
    - 김민, 父 유품 오토바이 못 파는 이유…“아들의 마지막 반항” (나혼산... https://sports.donga.com/ent/article/all/20261219/135229819/1
-   - '나 혼자 산다' 김민, 아버지 오토바이 추억에 눈물 https://www.topstarnews.net/news/articleView.html?idxno=16304667
 2. **천룡인 아파트** (언론사 3곳)
    - 천룡인 아파트 배달 콜, 라이더는 왜 못 피하나? https://weekly.khan.co.kr/article/202612181458001
    - "왜 경비원과 라이더가 싸워야?…천룡인 아파트, 플랫폼도 책임" https://www.nocutnews.co.kr/news/6623595?utm_source=naver&utm_medium=article&utm_campaign=20261217164939
@@ -55,32 +56,42 @@
    - 법무부, 외국인 불법 배달라이더 집중 단속·점검 실시 https://www.newspim.com/news/view/20261217001058
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 45곳)
+1. **해킹** (언론사 44곳)
+   - 한컴위드 해킹 으로 개인정보 2만5903건 유출 …홈페이지·이메일 백업 서... https://www.dailysecu.com/news/articleView.html?idxno=210358
+   - [오경이 뽑은 은행 10대 이슈] 포용금융 속 '역대급 실적'…AI 해킹 ·세대... https://www.startuptoday.co.kr/news/articleView.html?idxno=822420
+   - 해킹 범 징역 최대 20년…정부, 보안 AI 도입· 해킹 처벌 강화 https://www.sedaily.com/article/20128725?ref=naver
+2. **개인정보 유출** (언론사 21곳)
    - 4대 시중은행 모두 개인정보 유출 …금융권 'AI 해킹 ' 비상 http://www.sisafocus.co.kr/news/articleView.html?idxno=369240
-   - 4대 시중은행 해킹 피해 잇따라…금융위, 5대 지주·은행 소집 https://www.thepublic.kr/news/articleView.html?idxno=332273
    - 우리은행·SC제일은행서도 개인정보 유출 ...은행권 해킹 피해 확산 https://www.thepublic.kr/news/articleView.html?idxno=332153
-2. **유출** (언론사 45곳)
-   - 4대 시중은행 모두 개인정보 유출 …금융권 'AI 해킹 ' 비상 http://www.sisafocus.co.kr/news/articleView.html?idxno=369240
-   - 금융사들, 정보 유출 에 '1000만원 보장' 내놨다…추가 보상은? https://sports.hankooki.com/news/articleView.html?idxno=6945471
-   - 우리은행·SC제일은행서도 개인정보 유출 ...은행권 해킹 피해 확산 https://www.thepublic.kr/news/articleView.html?idxno=332153
-3. **데이브 다이버** (언론사 12곳)
-   - 민트로켓, 데이브 더 다이버 공식 모드 지원 추진 https://www.lawissue.co.kr/view.php?ud=2026121817385578029817d053b9_12
-   - 데이브 더 다이버 이용자가 직접 콘텐츠 만든다 https://www.gametoc.co.kr/news/articleView.html?idxno=114163
-   - [뉴스워커_민트로켓] '데이브 더 다이버' 공식 모드 지원 예고…이용자... https://www.newsworker.co.kr/news/articleView.html?idxno=520653
-4. **정보** (언론사 20곳)
+   - 일리노이 건강보험 가입자 6만3천명 개인정보 유출 https://www.koreadaily.com/article/20261218140445072
+3. **노동당 전원회** (언론사 11곳)
+   - 北, 노동당 전원회의 18일 소집…핵 강화 입장 나오나 https://www.chosun.com/politics/diplomacy-defense/2026/12/19/HVISZJ362NDW5L63TUVQUMQCNM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+   - 북, 어제 노동당 전원회의 확대회의 시작 https://www.joongang.co.kr/article/25489031
+   - 北, 노동당 전원회의 확대회의 어제 소집…새해 국정방향 토의(종합) https://www.yna.co.kr/view/AKR20261219011551504?input=1195m
+4. **우리금융** (언론사 16곳)
+   - 우리금융·우리은행, 조직개편 단행…포용금융·영업 경쟁력 강화 https://news.bbsi.co.kr/news/articleView.html?idxno=4125894
    - 우리금융, 조직개편 단행…성장·포용금융· 정보 보호에 집중 http://www.econonews.co.kr/news/articleView.html?idxno=448924
-   - 금융사들, 정보 유출 에 '1000만원 보장' 내놨다…추가 보상은? https://sports.hankooki.com/news/articleView.html?idxno=6945471
-   - 저축은행중앙회 광고심의시스템 해킹 …회원사 직원 정보 유출 https://www.newsian.co.kr/news/articleView.html?idxno=103518
-5. **보안** (언론사 19곳)
+   - 우리금융, 정보 보호도 내부통제로…한국씨티은행 출신 보안 전문가 영입 https://sateconomy.co.kr/news/view/1065622128314358
+5. **데이브 다이버** (언론사 10곳)
+   - [A 게임 가 소식] 민트로켓, '데이브 더 다이버' 공식 모드 지원 및 신작 ... https://www.asiaa.co.kr/news/articleView.html?idxno=276880
+   - 민트로켓, ‘데브 다이브’ 영상 공개…‘데이브 더 다이버’ 공식 ‘모... https://www.sportsseoul.com/news/read/1657607?ref=naver
+   - 민트로켓, 데이브 더 다이버 공식 모드 지원 추진 https://www.lawissue.co.kr/view.php?ud=2026121817385578029817d053b9_12
+6. **보안** (언론사 19곳)
+   - 개인정보 유출돼야 보상하던 보험… 보안 진단까지 확대 추진 https://sateconomy.co.kr/news/view/1065576624502838
+   - 해킹 범 징역 최대 20년…정부, 보안 AI 도입· 해킹 처벌 강화 https://www.sedaily.com/article/20128725?ref=naver
    - 경과원, AI 시대 사이버 위협 대응…中企 보안 역량 높인다 https://www.segye.com/newsView/20261218508087?OutUrl=naver
-   - 삼성·SK·LG에 쏠린 보안 예산…기업별 격차 뚜렷 https://theviewers.co.kr/View.aspx?No=4355169
-   - 포스코이앤씨도 해킹 …건설업계 고객 정보 보안 '비상' https://www.newsian.co.kr/news/articleView.html?idxno=103516
-6. **모두** (언론사 19곳)
-   - 오답 논란 속 하루 203만명 찾은 '모두의 AI'…무엇으로 평가해야 하나 https://www.edaily.co.kr/News/Read?newsId=01823686645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - 나경원 “민주당 선거운동 대신해 줄 ‘모두의 AI ’” https://www.munhwa.com/article/11639877?ref=naver
-   - 4대 시중은행 모두 개인정보 유출 …금융권 'AI 해킹 ' 비상 http://www.sisafocus.co.kr/news/articleView.html?idxno=369240
 
 ## 최근 자동차·오토바이 소식
+- 트럼프, 韓 무역흑자에 '불공정'… 관세 ·대미투자 압박 커지나 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612190016
+- 볼보, 벨기에·중국 공장 지리차에 매각…7800억원 신차 개발 투입 (newstomato.com) http://www.newstomato.com/ReadNews.aspx?no=1324797&inflow=N
+- 대미 무역흑자 꺼낸 트럼프… 관세 ·투자 추가 압박 촉각 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3458778
+- 짜부라진 핸들…레이싱카도 아닌데 이러기야? [아車차] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01925366645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 한미정상 4번째 회동...트럼프, 무역적자·방위비 동시 압박 (ytn.co.kr) https://www.ytn.co.kr/_ln/0101_202612191033099383
+- 현대차그룹, 새만금 데이터센터·태양광 협약…AI 데이터센터 총사업비... (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=106030
+- 현금 쌓은 삼성, 증자한 인텔…1143조 원 美 반도체 공장, 누구 돈인가 (g-enews.com) https://www.g-enews.com/view.php?ud=202612190945292051fbbec65dfb_1
+- 현대차, 새만금에 13조 피지컬 AI 밸리 구축…로봇· 자율주행 속도 (sedaily.com) https://www.sedaily.com/article/20128724?ref=naver
+- K뷰티 M&A 규모 지난해 3.6조원 역대 최대 (sedaily.com) https://www.sedaily.com/article/20128719?ref=naver
+- '나혼산' 김민, 시청자 울렸다..돌아가신 父 향해 " 오토바이 는 마지막 ... (starnewskorea.com) https://www.starnewskorea.com/broadcast-show/2026/12/19/2026121910004190052
 - 위라이드 우핸들 로보택시, 싱가포르·홍콩에서 인도 쪽으로 타는 문 달... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853159
 - 韓 자동차 부품 ‘EU산 인정’ 또 불발… 프랑스 벽에 막힌 유럽 산업가... (dt.co.kr) https://www.dt.co.kr/article/12101396?ref=naver
 - 트럼프 또 '대미 무역흑자' 지적… 관세 ·대미투자 추가 압박 '촉각' (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000353859?division=NAVER
@@ -91,35 +102,25 @@
 - GM, 중국산 부품 비축 보류…공급망 이전 속도 늦춘 이유 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121909274157852bd56fbc3c_1
 - 정상회담 직전 대미 투자 성과 홍보한 백악관...통상 압박은 여전 (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612190951199454
 - 한국산 車부품 '유럽산' 인정 또 불발…EU, 2030년까지 한시 인정도 난항 (fnnews.com) https://www.fnnews.com/news/202612190922240360
-- 트럼프가 콕집은 대미 무역흑자… 관세 ·대미투자에 영향 미치나 (yna.co.kr) https://www.yna.co.kr/view/AKR20261219023900003?input=1195m
-- "팰리세이드와 107만원 차이"…폭스바겐 아틀라스, 연말 할인 승부수 (gpkorea.com) https://www.gpkorea.com/news/articleView.html?idxno=149796
-- 김민, 돌아가신 父 유품 오토바이 끌어안고 오열.."엄마 지켜라" 유언 (... (osen.co.kr) http://www.osen.co.kr/article/G1112925178
-- 김민, 父 유품 오토바이 못 파는 이유…“아들의 마지막 반항” (나혼산... (sports.donga.com) https://sports.donga.com/ent/article/all/20261219/135229819/1
-- 전기차 안전성 평가 '1등급 vs 5등급'…어떤 기준으로 평가했나 (gpkorea.com) https://www.gpkorea.com/news/articleView.html?idxno=149795
-- 현대차 신형 싼타페 계약 개시…중국산 GM 뷰익과 4300만원대 경쟁 (g-enews.com) https://www.g-enews.com/view.php?ud=2026121909144262722bd56fbc3c_1
-- '나 혼자 산다' 김민, 아버지 오토바이 추억에 눈물 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16304667
-- 김민, 아버지 유품 오토바이 간직한 이유… "아들의 마지막 반항" ('나혼... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1742478
-- 연봉 높으면 더 비싼 물건 추천한다고?…AI 비서, 정말 내 편일까 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60847
-- 유럽은 반도체 핵심 기술을 어떻게 지키고 있나 (fortunekorea.co.kr) https://www.fortunekorea.co.kr/news/articleView.html?idxno=55172
 
 ## 최근 IT 소식
-- 우리금융·우리은행, 조직개편 단행…포용금융·영업 경쟁력 강화 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4125894
-- 北, 노동당 전원회의 확대회의 어제 소집…새해 국정방향 토의(종합) (yna.co.kr) https://www.yna.co.kr/view/AKR20261219011551504?input=1195m
-- [마켓펄스] '2조달러' 시대 연 앤트로픽…산타랠리 신호탄 쏘나 (ntoday.co.kr) https://www.ntoday.co.kr/news/articleView.html?idxno=131820
-- 나이지리아 전력망 이틀 연속 붕괴…2억4000만명 대정전 혼란 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853156
-- 비트코인도 반토막 났는데…‘하이퍼리퀴드·지캐시’ 약진 [도예리의 ... (sedaily.com) https://www.sedaily.com/article/20128652?ref=naver
-- 도쿄까지 전용기 7000만원…기업들이 비싼 항공료에도 전용기 타는 이유 (donga.com) https://www.donga.com/news/Economy/article/all/20261218/135195762/2
-- "여행도 집콕도 다 좋아"…카드업계가 준비한 '연말 선물' (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121816103265648
-- 우리금융, 조직개편 단행…성장·포용금융· 정보 보호에 집중 (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=448924
-- 미국 가구 AI 유료 이용 두 배 이상 늘어…챗GPT가 성장 주도 (tokenpost.kr) https://www.tokenpost.kr/news/economy/457583
-- 오답 논란 속 하루 203만명 찾은 '모두의 AI'…무엇으로 평가해야 하나 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01823686645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- AI 투자 붐에 유탄…퀄컴, 글로벌 인력감축 공식화 (yna.co.kr) https://www.yna.co.kr/view/AKR20261219027500009?input=1195m
-- 엔씨, 3년 만에 김택진 단독대표 체제 복귀…2027년 글로벌 공략 속도 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853145
-- "저력 믿는다"…내년 580조 최대 영업익 딛고 53만전자 갈까 [강경주의 ... (hankyung.com) https://www.hankyung.com/article/2026121885806
-- 나경원 “민주당 선거운동 대신해 줄 ‘모두의 AI ’” (munhwa.com) https://www.munhwa.com/article/11639877?ref=naver
-- 다이소가 일냈다…'다이슨 드라이어' 쓰는 분들 위해 5000원에 내놓은 '... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183797
-- 4대 시중은행 모두 개인정보 유출 …금융권 'AI 해킹 ' 비상 (sisafocus.co.kr) http://www.sisafocus.co.kr/news/articleView.html?idxno=369240
-- 정비사업 존재감 키우는 코오롱글로벌…내년이 더 기대되는 이유 (mediapen.com) https://www.mediapen.com/news/view/1145893
-- 삼성전자, 30년 텍사스 여정 새 장 ‘181조 베팅’… 갈 길 바쁜 국내 규... (mediapen.com) https://www.mediapen.com/news/view/1145927
-- 북, 노동당 전원회의 확대회의 어제 소집…새해 국정방향 토의 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008900543&plink=ORI&cooper=NAVER
-- "미국에만 180조원 베팅"…삼성전자, 결국 승부수 던졌다 (magazine.hankyung.com) https://magazine.hankyung.com/business/article/202612176194b
+- 한컴위드 해킹 으로 개인정보 2만5903건 유출 …홈페이지·이메일 백업 서... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210358
+- 판교에 현대만, 동탄에는 롯데만…백화점은 왜 한 곳에 하나씩 있을까 ... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10974041?ref=naver
+- [단독] AI 비서 '피클', 이용자 금융거래 문서 평문 저장 의혹… 개인 정... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210357
+- 우리 애 제미나이 쓰는데 나만 몰랐다?…구글, 1조4500억원 ‘합의금 폭... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10974239?ref=naver
+- 알리바바, AI 모델 수익화 본격화… AI 모델· 서비스 연간 환산 반복 매출... (aitimes.kr) https://www.aitimes.kr/news/articleView.html?idxno=43316
+- 구글, 저가형 고효율 모델 '제미나이 헬륨' 출시 …코딩·대량 업무용 (mbn.mk.co.kr) http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5237215
+- AI 비서 춘추전국 일주일…' 출시 효과' 빠지자 남은 건 피클 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450456
+- 北, 노동당 전원회의 18일 소집…핵 강화 입장 나오나 (chosun.com) https://www.chosun.com/politics/diplomacy-defense/2026/12/19/HVISZJ362NDW5L63TUVQUMQCNM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- [박준영의 靑春노트] '22점' AI 도 키우자는 李…청년은 누가 키우나 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1437139
+- [A 게임 가 소식] 민트로켓, '데이브 더 다이버' 공식 모드 지원 및 신작 ... (asiaa.co.kr) https://www.asiaa.co.kr/news/articleView.html?idxno=276880
+- [오경이 뽑은 은행 10대 이슈] 포용금융 속 '역대급 실적'…AI 해킹 ·세대... (startuptoday.co.kr) https://www.startuptoday.co.kr/news/articleView.html?idxno=822420
+- AI 투자 붐에 '직격탄'…퀄컴, 글로벌 인력감축 공식화 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008900641&plink=ORI&cooper=NAVER
+- "AI, 추론 넘어 행동하고 과학을 발견하는 기술로"…구글·딥마인드, 202... (aitimes.kr) https://www.aitimes.kr/news/articleView.html?idxno=43315
+- AI가 띄운 메모리값에 모바일 칩 ‘휘청’…퀄컴, 글로벌 감원 공식화 (etoday.co.kr) https://www.etoday.co.kr/news/view/2662941
+- 나스닥 일주일 새 5.5% 급등했는데…삼성전자·SK하이닉스 3.4조원 팔아... (greened.kr) https://www.greened.kr/news/articleView.html?idxno=358010
+- 신흥버스 노조, 대구 달서구 본리동에 후원금 1338만원 기탁...저소득층... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3787032
+- 원전 활용 확대에 무게···국내 원전 업계 수혜 이어질까 (sisajournal-e.com) https://www.sisajournal-e.com/news/articleView.html?idxno=425880
+- 퀄컴, 글로벌 인력감축 공식화…AI 투자붐에 유탄 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000353862?division=NAVER
+- '라핀' 해본 분들은 주목! 귀여운 토끼 논리 게임 '홉스카우트' (thisisgame.com) https://www.thisisgame.com/articles/434512
+- 개인정보 유출돼야 보상하던 보험… 보안 진단까지 확대 추진 (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065576624502838

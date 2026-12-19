@@ -1,24 +1,37 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-19 10:08 (한국 시간)
+갱신: 2026-12-19 11:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 39건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은, 효능
+- **혈당** (질환·증상, 기사 40건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은, 효능
 - **수면** (운동·생활, 기사 28건) · 많이 다룬 방향: 효능, 먹는 법
 - **독감** (질환·증상, 기사 25건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **우유** (식품·제철, 기사 20건) · 많이 다룬 방향: 먹는 법, 효능
-- **고혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용
+- **고혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용
 - **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 효능, 에 좋은
 - **당뇨** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
-- **다이어트** (운동·생활, 기사 12건) · 많이 다룬 방향: 에 좋은, 먹는 법
+- **다이어트** (운동·생활, 기사 11건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **감기** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은
-- **단백질** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법
-- **치매** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용, 에 좋은, 효능
+- **단백질** (영양제, 기사 9건) · 많이 다룬 방향: 먹는 법
+- **치매** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **노로바이러스** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 에 좋은
-- **콜레스테롤** (질환·증상, 기사 8건) · 많이 다룬 방향: 먹는 법, 부작용
-- **견과류** (식품·제철, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법, 효능, 에 좋은
-- **코로나** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
+- **견과류** (식품·제철, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
+- **콜레스테롤** (질환·증상, 기사 7건) · 많이 다룬 방향: 먹는 법, 부작용
+- **걷기** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
 
 ## 최근 24시간 건강 소식
+- 긁을수록 괴로운 겨울철 가려움증…완화 돕는 식품은? (kormedi.com) https://kormedi.com/?p=2927858
+- 기존 치료 한계 넘어…간암·만성콩팥병 첨단재생의료 연구 추진 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=102967
+- 겉절이 vs 묵은지… 혈당 걱정인 사람이 먹어야 할 김치는 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802212.html
+- 독감 인 줄 알았더니 'RSV'…영유아 모세기관지염·고령층 폐렴으로 악화 (sportschosun.com) https://www.sportschosun.com/life/2026-12-19/202612190100110740008499
+- 숙취해소제 믿고 술~술 마셨다간…간에 피멍 든다[한 장으로 보는 건강... (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/19/2026121823222866712
+- '난임 탈출' '임신 성공'…간절한 마음 노린 식품 부당광고 주의보 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=102966
+- ‘견과류’ 당뇨병 위험 낮추는 이유…“꾸준히 먹으면 ‘이것’ 늘어” (nongmin.com) https://www.nongmin.com/article/20261216500136
+- 겨울철 RSV 감염 주의…영아 호흡 빨라지고 수유량 줄면 위험 신호 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202612151002164098de3f0aa1be_7
+- 전립선암 수술 전 재발 위험 예측한다…영상검사·액체생검 결합 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632670
+- 정신 건강 도움 필요하다 느끼고도 진료 못 간 성인 절반 "누구에게 갈지... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632669
+- 겨울철 추위에 혈압 오를 수 있어…고혈압 환자 보온·혈압 확인해야 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01859766645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 인천 검단구, 정신건강복지센터 운영…상담·치료 연계 지원 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=357992
 - ‘겨울 보약’으로 불리는 귤…매일 한두 개씩 먹으면 몸에 생기는 변화 (kormedi.com) https://kormedi.com/?p=2927851
+- '건강정보프로그램' 개선방안 논의…방미통위·방미심위 공동 세미나 개... (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990015.html
 - 임신 중 건강 위협하는 요인들…일상 속 주의사항은? (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81299
 - 평생 맞던 인슐린에서 벗어날까…당뇨병 치료의 또 다른 도전 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424576
 - " 감기 몸살인 줄…" 겨울철 '난방 두통', 뇌혈관 질환 증상과 구별해야 (sportschosun.com) https://www.sportschosun.com/life/2026-12-19/202612190100110400008481
@@ -35,16 +48,3 @@
 - "혈당 낮추고 고단백"…5060세대 푹 빠진 '제로 요거트' 폭풍성장 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121812060140856
 - 혈압 잴 때마다 수치가 다르다면...그냥 넘기면 안 되는 이유 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261218200348
 - 정상 체중인데 배만 볼록…뱃살만 골라 뺄 수 있을까? [노화설계] (donga.com) https://www.donga.com/news/Health/article/all/20261218/135212219/2
-- 연말 술자리의 후유증…놓치면 안 될 췌장염 신호[콕!건강] (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121810232618805
-- "13년 연구회 벗어나 독립 학회로" 심근경색학회 출범 (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=260036
-- ﻿국제성모병원, 검단구 정신건강센터 개소 (dailymedi.com) https://dailymedi.com/news/news_view.php?wr_id=943822
-- 사망률↓환자↑…창립 '심근경색학회', 한국형 지침·연구 플랫폼 시동 (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60489
-- [건강꿀팁] 겨울철 '가정혈압' 재는 시간과 방법, 병원에 가야 하는 기준 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184580
-- 발효 과학의 결정체 K-장류, 신장 보호하고 뇌와 눈 건강 도 지켜 (weekly.donga.com) https://weekly.donga.com/3/all/11/6505036/1
-- [지금, 명의] “임신 중 치솟는 혈압·갑작스러운 출혈…산모 생명 위협... (sedaily.com) https://www.sedaily.com/article/20128539?ref=naver
-- [위클리 건강] "심장에 좋은 술은 없다"…美 심장학계의 새로운 경고 (yna.co.kr) https://www.yna.co.kr/view/AKR20261217116400530?input=1195m
-- 지금이라도 독감 백신 맞아야 하는 이유, 알고 보니… (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183371
-- B형간염 치료 대상 '확대'…동아ST 타프리아정 주목 (dailymedi.com) https://dailymedi.com/news/news_view.php?wr_id=943856
-- 죽다 살아난 '우울증 치료 표적'… 임상 3상서 가능성 첫 확인 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81820
-- [영양관리] 비만치료의 마지막 퍼즐, 영양관리 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81027
-- 9만명 환자 데이터로 한국형 심근경색 약물치료법 만든다 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81860

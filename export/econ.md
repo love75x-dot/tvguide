@@ -1,44 +1,44 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-19 10:08 (한국 시간)
+갱신: 2026-12-19 11:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 38곳)
-   - 용인~광주 민자 도로 민간투자심의 통과 https://www.sidae.com/article/2026121909101179141
-   - 경기도, 용인~광주 고속 화 도로 민자사업 정부 심의 통과 http://www.econonews.co.kr/news/articleView.html?idxno=448922
-   - 과천서 압구정까지 21분…8.5조 철도 사업 본격화 https://magazine.hankyung.com/business/article/202612190015b
+1. **도로·교통·철도 호재** (언론사 39곳)
+   - 강기윤 창원시장 “서마산IC 지하 고속도로 조기 추진…기업 애로 직접 ... http://www.breaknews.com/1261876
+   - 화순 연계 고속도로 102㎞ 국가계획 반영…7조8167억원 규모 https://www.thepowernews.co.kr/view.php?ud=2026121816373349336d16d784a7_7
+   - 핀란드 라플란드 Räisälä, 겨울엔 나룻길이 얼음 도로 로 https://www.vegannews.co.kr/news/article.html?no=425471
 2. **부동산 호재** (언론사 16곳)
+   - 목포시, 옛 수협위판장 일원 항만 재개발 본격화…열린 수변공간으로 https://www.ikbc.co.kr/article/view/kbc202612190011
+   - 용인시, 기흥레스피아 증설 착공…416억 투입 https://www.segye.com/newsView/20261218512731?OutUrl=naver
    - 신도시 와 서울 도심 잇는 '동북권'…주거지도 재편 속도 https://www.ebn.co.kr/news/articleView.html?idxno=1734846
-   - 정비사업 존재감 키우는 코오롱글로벌…내년이 더 기대되는 이유 https://www.mediapen.com/news/view/1145893
-   - 착공 목표 미달 전망에 재건축 조합은 소송 예고…정부 주택 공급정책 ... https://www.thepublic.kr/news/articleView.html?idxno=332250
 3. **정책브리핑** (언론사 1곳)
    - 국방부, 일 국가안전보장전략 독도 영유권 기술 관련 항의 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794559&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-19&endDate=2026-12-19&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 22곳)
-   - 월 1000만 원 벌면서…소득 숨겨 기초 생활비 타낸 무속인 https://news.sbs.co.kr/news/endPage.do?news_id=N1008900539&plink=ORI&cooper=NAVER
-   - 강원랜드 사회공헌재단, 진폐 재해자 등 5703명 겨울나기 지원금 전달 https://www.ekn.kr/web/view.php?key=20261219027235627
-   - 다자녀 혜택 확 늘었네…'13월의 월급 ' 더 많이 챙기려면?[TheTax] https://www.mt.co.kr/economy/2026/12/19/2026121816292686846
-5. **지방 이전** (언론사 12곳)
+4. **월급·생활 속 경제** (언론사 20곳)
+   - 실업 급여 많이 쓴 사업장, 보험료 최대 40% 할증 https://www.edaily.co.kr/News/Read?newsId=01931926645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - [짠富테크] 내년 주거급여 확대…월세 부담 35만원서 9만원으로 https://www.newsworks.co.kr/news/articleView.html?idxno=907264
+   - 매달 천만 원 벌며 기초 생활비 타낸 무속인...1심 집행유예 https://www.ytn.co.kr/_ln/0103_202612191028256423
+5. **지방 이전** (언론사 13곳)
+   - [인사이트 뉴스] 李대통령 "한은 지방 이전 협조해야"…전·현직 총재 반... https://www.moneystorm.kr/news/articleView.html?idxno=9807
    - [속보] ‘한은 지방 이전’ 반발에 李 대통령 “국가정책에 협조하길 바... https://www.segye.com/newsView/20261219503221?OutUrl=naver
-   - 한은 '지방 이전' 반발 격화하자…李, 미국서 X 글 "불편하겠지만 협조... https://www.imaeil.com/page/view/2026121907043122671
-   - 한은 본점 지방 이전에 내부 반발 확산…총재 이어 부서장들도 반대 https://www.thepublic.kr/news/articleView.html?idxno=332213
-6. **한은** (언론사 21곳)
+   - ‘한은 지방 이전’ 반발에 李 대통령 “국가정책에 협조하길 바란다” https://www.segye.com/newsView/20261219503221?OutUrl=naver
+6. **한은** (언론사 20곳)
+   - 이 대통령 "한은 독립성, 공공기관 지방이전 예외 근거 될 수 없어" https://www.kado.net/news/articleView.html?idxno=2092501
+   - [인사이트 뉴스] 李대통령 "한은 지방 이전 협조해야"…전·현직 총재 반... https://www.moneystorm.kr/news/articleView.html?idxno=9807
    - [속보] ‘한은 지방 이전’ 반발에 李 대통령 “국가정책에 협조하길 바... https://www.segye.com/newsView/20261219503221?OutUrl=naver
-   - [다음주 경제] 정부 내년 경제 전망은…한은 금융안정 점검도 https://www.yna.co.kr/view/AKR20261218177800002?input=1195m
-   - 한은 '지방 이전' 반발 격화하자…李, 미국서 X 글 "불편하겠지만 협조... https://www.imaeil.com/page/view/2026121907043122671
-7. **트럼프** (언론사 15곳)
-   - 이 대통령, 전작권 "스스로 방어". 트럼프 "적자 지속되면 미군철수" http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261219.99099006336
-   - 트럼프 "적자 해결 못 하면 주한미군 철수"…'김정은과 회동' 시사 발언... http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5237199
-   - 트럼프, 무역적자·방위비 동시 압박…"미군 떠날 수밖에" https://www.sidae.com/article/2026121909105943320
-8. **금리** (언론사 15곳)
-   - [KOL 인덱스] 비트코인 8천 개 거래소 이탈에 관심… 러시아 금리 발언·... https://www.tokenpost.kr/news/cryptocurrency/457576
-   - "잘 갚아도 손해 보나"…포용금융· 금리 상승이 부른 신용대출 '역전 청... https://www.thepublic.kr/news/articleView.html?idxno=332219
-   - AI 열풍이 금리 인상 부르나…뉴욕 연은 총재 "추가 긴축 필요할 수도“ https://www.etoday.co.kr/news/view/2662935
-9. **통상본부장** (언론사 10곳)
-   - [분석] '비관세' 겨냥한 박정성 통상본부장 방미…디지털·자동차 현안... https://www.financialpost.co.kr/news/articleView.html?idxno=307746
-   - 박정성 통상본부장 "美와 디지털 등 비관세장벽 합의이행 논의" https://www.tfmedia.co.kr/news/article.html?no=209882
-   - 통상본부장 첫 워싱턴行...“美 디지털 규제 오해 풀겠다” https://www.sedaily.com/article/20128698?ref=naver
-10. **6개월 연장** (언론사 6곳)
+7. **트럼프** (언론사 19곳)
+   - 트럼프 “해결되지 않으면 떠나야”… 李 앞에서 꺼낸 주한미군 철수 https://www.jibs.co.kr/news/articles/articlesDetail/68865?feed=na
+   - [종합] 트럼프, 정상회담서 주한미군 철수까지 거론…韓에 무역적자 해... https://www.ajunews.com/view/20261219104751214
+   - "숫자까지 부풀려 압박"...트럼프가 한국을 협상대에 세운 이유 [ 이슈 톺... https://www.ytn.co.kr/_ln/0134_202612191052048727
+8. **금리** (언론사 13곳)
+   - 日 금리 31년 만 최고에도 증시 견조…NISA·기업 개혁이 상승 동력 http://www.joseilbo.com/news/news_read.php?uid=582207&class=18&grp=
+   - 윌리엄스 뉴욕 연은 총재 "AI수요-물가압력, 추가 금리 인상 필요" https://www.gametoc.co.kr/news/articleView.html?idxno=114171
+   - “엔화 지금이라도 사면 돈 벌까”…日 금리 31년 만에 최고, 전문가의... https://www.sedaily.com/article/20128714?ref=naver
+9. **총재** (언론사 12곳)
+   - 윌리엄스 뉴욕 연은 총재 "AI수요-물가압력, 추가 금리 인상 필요" https://www.gametoc.co.kr/news/articleView.html?idxno=114171
+   - 뉴욕연은 총재 "AI 붐 때문에 인플레"…추가긴축 가능성 언급 https://news.sbs.co.kr/news/endPage.do?news_id=N1008900633&plink=ORI&cooper=NAVER
+   - 뉴욕 연은 총재 "AI붐, 고물가 자극"…추가 긴축 가능성 시사 https://biz.sbs.co.kr/article_hub/20000353863?division=NAVER
+10. **집값** (언론사 12곳)
+   - [데스크 칼럼] 집값 하락 마냥 반길 수 없는 이유 https://www.seoulfn.com/news/articleView.html?idxno=646207
    - 서울·경기 토허제 6개월 연장…집값 잡으려다 전세난 키우나 https://www.thepublic.kr/news/articleView.html?idxno=332267
-   - 서울 전역·경기 12곳 토허구역 6개월 연장…수도권 부동산 규제 유지 https://www.newsian.co.kr/news/articleView.html?idxno=103512
-   - 토허제 6개월 연장에… “전셋값 올라 집값 하락 제동 걸릴 수도” https://biz.chosun.com/real_estate/real_estate_general/2026/12/19/RPZCP5TVBBAVXENASPGEWNPOXQ/?utm_source=naver&utm_medium=original&utm_campaign=biz
+   - [2026결산/부동산] 집값은 꺾이고 전셋값은 뛰고…엇갈린 주택시장, 깊어... https://www.ddaily.co.kr/page/view/2026121411161054806
 
 ## 신청 마감 임박
 - 나주시, 22개 농업 시책사업 신청 접수 …내년 1월 20일까지 (마감 2027-01-20) http://www.newsmaker.or.kr/news/articleView.html?idxno=187874
@@ -48,33 +48,33 @@
 - 버팀목 전세자금대출 기본 금리 연 1.9~3.5%…일반·청년·신혼부부 한도... (마감 2027-03-05) https://www.cbci.co.kr/news/articleView.html?idxno=637481
 
 ## 최근 24시간 소식
-- 하나銀 "내년 말 유로-원 1,300원대로…원화 펀더멘털 견조" (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450455
-- [2026 결산-유통채널(1)] 대형마트 재편, 백화점 호황, 면세점 회복…오... (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330620
-- '이나영♥' 원빈 '16년 공백' 미스터리 풀렸다.."8년 사이 3배 시세 차익... (osen.co.kr) http://www.osen.co.kr/article/G1112925184
-- [마켓펄스] '2조달러' 시대 연 앤트로픽…산타랠리 신호탄 쏘나 (ntoday.co.kr) https://www.ntoday.co.kr/news/articleView.html?idxno=131820
-- 연말 대목 무색…카드사, 무이자 할부 혜택 '찬바람' (asiatime.co.kr) https://www.asiatime.co.kr/article/20261216500400
-- 분양가 같아도 넓게 쓴다…아파트 '서비스 면적' 경쟁 (etoday.co.kr) https://www.etoday.co.kr/news/view/2662523
-- 바닥 드러낸 푸틴의 전쟁 곳간…국민 노후 연금까지 손댄다고?[딥다이브... (donga.com) https://www.donga.com/news/Economy/article/all/20261218/135225239/1
-- "이럴때 정떨어져"…미혼남녀가 꼽은 최악 1위는? (newsis.com) https://www.newsis.com/view/NISX20261218_0003914522
-- 여행 앱 ‘놀’에서 기차표만 따로 예매 가능 (dgmbc.com) https://dgmbc.com/NewsArticle/878726
-- 국내은행 건전성 4년째 악화…지방은행 충당금적립률 '뚝' (jasm.co.kr) https://www.jasm.co.kr/news/view/328668/?sc=Naver
-- 사상 최대 경상흑자에도 달러 순공급은 37%뿐…이유는 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450453
-- 국민 소득 4만 달러 시대... 여성의 '가난한 노후'는 왜 반복되는가 [젠더... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026121610040003689?did=NA
-- 신도시와 서울 도심 잇는 '동북권'…주거지도 재편 속도 (ebn.co.kr) https://www.ebn.co.kr/news/articleView.html?idxno=1734846
-- 이 대통령, 전작권 "스스로 방어". 트럼프 "적자 지속되면 미군철수" (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261219.99099006336
-- '육상 전설' 칼 루이스 "IOC의 무상금 원칙, 시대착오적" (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008900568&plink=ORI&cooper=NAVER
-- 여기에 전부 걸면 노후 걱정 끝?…전문가가 가장 위험하다고 경고한 선... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183110
-- [속보] ‘한은 지방 이전’ 반발에 李 대통령 “국가정책에 협조하길 바... (segye.com) https://www.segye.com/newsView/20261219503221?OutUrl=naver
-- [위클리 PICK 3] 통합 대한항공 출범부터 미·중 무역전쟁 휴전 연장까지 (opinionnews.co.kr) http://www.opinionnews.co.kr/news/articleView.html?idxno=148548
-- '육상 전설' 칼 루이스 "올림픽 메달리스트에 상금 줘야" (newspim.com) https://www.newspim.com/news/view/20261219000064
-- 오늘 금(금값, 금시세) 12월 19일 주말 순금 18K 등 가격은? (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=637732
-- [오늘 금시세] 금값 한 달째 제자리걸음…순금 한돈 69만6000원 (kizmom.com) https://www.kizmom.com/news/articleView.html?idxno=114749
-- 용인~광주 민자 도로 민간투자심의 통과 (sidae.com) https://www.sidae.com/article/2026121909101179141
-- 분양가 상승 압박 속 가격 경쟁력 갖춘 '남한산성입구역 한신더휴 아르... (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=891312
-- 장기집권 기반 다진 北 김정은…'연말 전원회의' 결정에 주목 (news1.kr) https://www.news1.kr/nk/politics-diplomacy/6391933
-- 산청군의회, 2026년 폐회연 개최 (viva100.com) https://www.viva100.com/article/20261219500032
-- [실손보험 30년③] 모두의 보험료, 서로 다른 보장…형평성의 딜레마 (ntoday.co.kr) https://www.ntoday.co.kr/news/articleView.html?idxno=131819
-- [비트코인 주문벽] 업비트 매도 대기 매수의 2.5배…해외 3곳은 매수 우... (tokenpost.kr) https://www.tokenpost.kr/news/insights/457581
-- NDF, 1,343.00/ 1,343.40원…6.15원↑ (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450452
-- 경기도, 용인~광주 고속 화 도로 민자사업 정부 심의 통과 (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=448922
-- 中企 대출 연체율 4년 새 3.5배…은행 건전성 '빨간불' (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612190008
+- [시선+]반도체가 끌어올린 '100조 세수'…왜 우리는 여전히 체감하지 못... (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=121749
+- 판교에 현대만, 동탄에는 롯데만…백화점은 왜 한 곳에 하나씩 있을까 ... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10974041?ref=naver
+- 이 대통령 "한은 독립성, 공공기관 지방이전 예외 근거 될 수 없어" (kado.net) https://www.kado.net/news/articleView.html?idxno=2092501
+- 트럼프 “해결되지 않으면 떠나야”… 李 앞에서 꺼낸 주한미군 철수 (jibs.co.kr) https://www.jibs.co.kr/news/articles/articlesDetail/68865?feed=na
+- 일본 홋카이도 규모 7.4 지진…"일주일 후발 지진 주의" (rapportian.com) https://www.rapportian.com/news/articleView.html?idxno=243856
+- 월 1100만원 벌면서 기초수급비 챙긴 무속인…징역형 집행유예 (mk.co.kr) https://www.mk.co.kr/article/12238331
+- '육상 전설' 칼 루이스, IOC 무상금 원칙 비판…"한심하고 시대착오적인... (stoo.com) http://www.stoo.com/article.php?aid=110448229949
+- 오늘(19일) 금시세 살 때·팔 때 1000원↓…순금 한 돈 69만6000원 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=98211
+- [박영옥 주식칼럼] 대한민국 자본시장, 기울어진 운동장부터 바로잡자 (kor.theasian.asia) http://kor.theasian.asia/archives/426122
+- 日 금리 31년 만 최고에도 증시 견조…NISA·기업 개혁이 상승 동력 (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=582207&class=18&grp=
+- 금융연 "은행 건전성 4년 넘게 악화…중기대출 연체율 3.5배로" (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000353864?division=NAVER
+- 우리 조합장 선거, 특정 후보에게만 유리하다면?[똑똑한 부동산] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01928646645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 유럽검찰청, 스페인 극우 복스당 본부 전격 압수수색…EU 예산 유용 의혹 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853175
+- 실업 급여 많이 쓴 사업장, 보험료 최대 40% 할증 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01931926645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- "삼전닉스, 내년 주주환원 400조 가능…전고점 다시 간다" (hankyung.com) https://www.hankyung.com/article/202612087525i
+- 올림픽 메달에 상금은 없다? 금메달만 9개 '육상 전설' 칼 루이스 "한심... (isplus.com) https://isplus.com/article/view/isp202612190011
+- 금융연 “은행 건전성 4년 넘게 악화... 중소기업 연체율 3.5배 증가” (segyebiz.com) http://www.segyebiz.com/newsView/20261219503776?OutUrl=naver
+- [종합] 트럼프, 정상회담서 주한미군 철수까지 거론…韓에 무역적자 해... (ajunews.com) https://www.ajunews.com/view/20261219104751214
+- [오경이 뽑은 은행 10대 이슈] 포용금융 속 '역대급 실적'…AI해킹·세대... (startuptoday.co.kr) https://www.startuptoday.co.kr/news/articleView.html?idxno=822420
+- 위례~과천선·충청권 CTX 등 민자사업 6건 심의·의결…총사업비 10조9천... (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4125902
+- [짠富테크] 내년 주거급여 확대…월세 부담 35만원서 9만원으로 (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=907264
+- 국민건강보험 환급금 조회, 2027년 외래진료 301회째부터 90% 본인부담…... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=637644
+- [박준영의 靑春노트] '22점' AI도 키우자는 李…청년은 누가 키우나 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1437139
+- '한준호 놀이'로 냉소하고, 여권의 독선에 분노하는 2030 [이동수의 세대... (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=397734
+- 윌리엄스 뉴욕 연은 총재 "AI수요-물가압력, 추가 금리 인상 필요" (gametoc.co.kr) https://www.gametoc.co.kr/news/articleView.html?idxno=114171
+- 美 매체 "철군 카드로 韓 무역흑자 압박"…일본·대만·홍콩도 안보동맹... (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=907400
+- 금메달 9개 딴 칼 루이스 “올림픽 상금 안 주는 건 한심하고 시대착오... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01918806645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 우리넷 22%대 상승…광통신주 희비 갈려, 대한광통신은 1%대 약세 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=637653
+- [속보] 비트코인 4만7천달러대 회복…5만 달러 회복 여부가 관건 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=637754
+- 춘천 인구 28만 4,719명, 2029년 30만 목표까지 1만 5,281명 (globalepic.co.kr) https://www.globalepic.co.kr/view.php?ud=202612191052239718edd30cc757_29

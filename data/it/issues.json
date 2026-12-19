@@ -1,12 +1,24 @@
 {
- "updated": "2026-12-19T21:08:42.668507+09:00",
+ "updated": "2026-12-19T22:11:06.214209+09:00",
  "all": [
   {
    "name": "개인정보 유출",
    "count": 22,
    "items": [
     {
+     "title": "웹젠 '뮤 모나크' 운영관리 서버 해킹 의심…고객 개인정보 유출 가능성",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210367",
+     "t": "2026-12-19T21:56:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
      "title": "호반 H1 클럽 “불법 접근으로 회원 개인정보 유출”",
+     "link": "https://www.etnews.com/20261219000064",
+     "t": "2026-12-19T20:36:00+09:00",
+     "by": "etnews.com"
+    },
+    {
+     "title": "H1 클럽 “불법 접근으로 회원 개인정보 유출”",
      "link": "https://www.etnews.com/20261219000064",
      "t": "2026-12-19T20:36:00+09:00",
      "by": "etnews.com"
@@ -22,25 +34,31 @@
      "link": "https://www.mt.co.kr/society/2026/12/19/2026121915264942880",
      "t": "2026-12-19T15:38:00+09:00",
      "by": "mt.co.kr"
-    },
-    {
-     "title": "서울대 텝스(TEPS) 홈페이지 해킹 ... 개인정보 유출 , 사이트 폐쇄",
-     "link": "https://www.boannews.com/news/articleView.html?idxno=148111",
-     "t": "2026-12-19T14:46:00+09:00",
-     "by": "boannews.com"
-    },
-    {
-     "title": "텝스(TEPS), 개인정보 유출에 홈페이지 임시 폐쇄",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029390",
-     "t": "2026-12-19T14:18:00+09:00",
-     "by": "nbntv.co.kr"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 41,
+   "count": 40,
    "items": [
+    {
+     "title": "웹젠 '뮤 모나크' 운영관리 서버 해킹 의심…고객 개인정보 유출 가능성",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210367",
+     "t": "2026-12-19T21:56:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "교보문고 학술논문 서비스 해킹 …한국고고학회 등 학회 회원 개인정보 ...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210366",
+     "t": "2026-12-19T21:34:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "\"해킹 뚫릴수록 반도체 더 필요하다\"…'53만전자' 초유의 전망에 개미들...",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612190053&t=NN",
+     "t": "2026-12-19T21:33:00+09:00",
+     "by": "wowtv.co.kr"
+    },
     {
      "title": "교보문고 학회 홈페이지 서비스 해킹 , 일부 비밀번호도 유출",
      "link": "https://byline.network/?p=9004111222632695",
@@ -52,24 +70,6 @@
      "link": "https://www.ksmnews.co.kr/news/view.php?idx=633772",
      "t": "2026-12-19T19:22:00+09:00",
      "by": "ksmnews.co.kr"
-    },
-    {
-     "title": "해킹 범 징역 최대10년→20년…피해은닉한 기업엔 매출 3% 과징금",
-     "link": "https://www.mk.co.kr/article/12238399",
-     "t": "2026-12-19T17:53:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "한컴위드, 홈페이지·이메일 백업 서버 해킹 ... 개인정보 2만6000여건 유...",
-     "link": "https://www.boannews.com/news/articleView.html?idxno=148112",
-     "t": "2026-12-19T17:40:00+09:00",
-     "by": "boannews.com"
-    },
-    {
-     "title": "10월엔 막아냈던 우리, 두 달 만에 뚫려···4대 시중은행 모두 해킹 피...",
-     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262510",
-     "t": "2026-12-19T17:30:00+09:00",
-     "by": "womaneconomy.co.kr"
     }
    ]
   },
@@ -183,8 +183,14 @@
   },
   {
    "name": "반도체",
-   "count": 15,
+   "count": 16,
    "items": [
+    {
+     "title": "\"해킹 뚫릴수록 반도체 더 필요하다\"…'53만전자' 초유의 전망에 개미들...",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612190053&t=NN",
+     "t": "2026-12-19T21:33:00+09:00",
+     "by": "wowtv.co.kr"
+    },
     {
      "title": "앰코코리아 송도 테스트동 준공, 인천 AI 반도체 산업 도약",
      "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284112",
@@ -208,12 +214,6 @@
      "link": "https://view.asiae.co.kr/article/2026121713575617545",
      "t": "2026-12-19T14:59:00+09:00",
      "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "앰코테크놀로지코리아, 송도 반도체 테스트동 준공…박찬대 시장 \"반도...",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=732614",
-     "t": "2026-12-19T12:46:00+09:00",
-     "by": "cstimes.com"
     }
    ]
   }

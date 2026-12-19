@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T21:08:42.668507+09:00",
+ "updated": "2026-12-19T22:11:06.214209+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 195,
+   "count": 192,
    "angles": [
     "추천",
     "주의"
@@ -398,10 +398,8 @@
   {
    "name": "가습기",
    "kind": "계절 살림",
-   "count": 4,
-   "angles": [
-    "방법"
-   ],
+   "count": 3,
+   "angles": [],
    "items": [
     {
      "title": "어제 남은 물 그대로 남겨두고 가습기 켰다면?",
@@ -420,12 +418,6 @@
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895258",
      "t": "2026-12-17T09:34:00+09:00",
      "by": "hansbiz.co.kr"
-    },
-    {
-     "title": "[위키꿀팁] '습도계' 숫자부터 확인해 보세요…가습기를 켤지 말지 답이...",
-     "link": "https://www.wikitree.co.kr/articles/1183883",
-     "t": "2026-12-16T22:10:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -617,6 +609,29 @@
    ]
   },
   {
+   "name": "커튼",
+   "kind": "인테리어·가구",
+   "count": 2,
+   "angles": [
+    "방법",
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "[위키 꿀팁 ] 커튼 걷고 난방기 앞 비우세요, 화재 위험 줄어요",
+     "link": "https://www.wikitree.co.kr/articles/1184689",
+     "t": "2026-12-19T22:10:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[위키 꿀팁 ] 커튼 짜지 말고 '손으로 눌러' 보세요…밑단 솔기가 안 틀어...",
+     "link": "https://www.wikitree.co.kr/articles/1184677",
+     "t": "2026-12-19T20:42:00+09:00",
+     "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
    "name": "홈데코",
    "kind": "인테리어·가구",
    "count": 2,
@@ -773,22 +788,6 @@
      "link": "https://www.dongascience.com/news/view/81430",
      "t": "2026-12-19T08:01:00+09:00",
      "by": "dongascience.com"
-    }
-   ]
-  },
-  {
-   "name": "뽁뽁이",
-   "kind": "계절 살림",
-   "count": 1,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "뽁뽁이는 창문에 '이렇게' 붙여야 되네요…난방비 아끼려면 알아두세요...",
-     "link": "https://www.wikitree.co.kr/articles/1183487",
-     "t": "2026-12-19T21:14:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   }

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-19 21:08 (한국 시간)
+갱신: 2026-12-19 22:11 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 28건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **수면** (운동·생활, 기사 27건) · 많이 다룬 방향: 효능
@@ -18,6 +18,7 @@
 - **커피** (식품·제철, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법
 
 ## 최근 24시간 건강 소식
+- 인지기능만 챙기다 콩팥 놓친다…치매 환자가 꼭 경계할 급성 질환 [헬... (seoul.co.kr) https://www.seoul.co.kr/news/life/health-news/2026/12/17/20261217500292?wlog_tag3=naver
 - “육아 근육통인 줄” 30대 여성, 알고 보니 폐암 4기… ‘이곳’ 아팠... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801918.html
 - 정상인 줄 알았는데…가면고혈압 주의보 [헬스] (mk.co.kr) https://www.mk.co.kr/article/12232099
 - 희귀질환 의료비 지원 내년 1,489개 질환으로…부모 소득 기준, 799개 질... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=637806
@@ -47,4 +48,3 @@
 - 나와 정치적인 생각이 다르다고 '나쁜 사람'인가요? (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295654&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
 - 뇌 영양제 처방 세계 1등?…‘기억력 좋아지는 약은 없다’ [닥터한방] (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743275&ref=A
 - “뇌에 베타 아밀로이드 쌓이는 것 막는다”… 매일 마시면 좋은 ‘음료... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802024.html
-- 전남광주교육청, 사회정서교육·생명존중교육 성과 공유…마음 건강 지... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158523

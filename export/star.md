@@ -1,33 +1,42 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-19 21:08 (한국 시간)
+갱신: 2026-12-19 22:11 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 베스티, 13년 만 시상식 무대 후 '역대급 감동'…"행복하게 해주셔서 ... (기사 3건) https://news.nate.com/view/20261218n29424
+- 하정우 장가보낸 김용건, 브뤼셀서 남의 결혼 축하…80세의 현란한 몸짓(그... (기사 7건) https://news.nate.com/view/20261218n29723
 - 차승원 "'천천히 강렬하게' 출연 이유? 대본의 서사가 너무 좋았다" [RE:... (기사 3건) https://news.nate.com/view/20261218n30352
 - [단독]정은채·김충재, 열애 3년 만에 결별 (기사 5건) https://news.nate.com/view/20261218n06434
 - 父병간호 했는데…29기 정숙♥영철 충격 이혼? "미련없이 버리자" 서로 언... (기사 4건) https://news.nate.com/view/20261218n20963
-- 배윤정, 완전히 딴 사람 됐네…살 빼고 안면 거상 수술 '확 달라진 근황' (기사 5건) https://news.nate.com/view/20261218n30033
-- 이창섭, 젠슨 황 사임 후 엔비디아 매일 샀다…"주식 손해 잘 안 봐" (기사 1건) https://news.nate.com/view/20261219n02086
+- 배윤정, 완전히 딴 사람 됐네…살 빼고 안면 거상 수술 '확 달라진 근황' (기사 6건) https://news.nate.com/view/20261218n30033
 - [전문] '손나은 동생' 손새은, ♥임찬규와 오늘 부부 된다…"안 올 것 같던... (기사 2건) https://news.nate.com/view/20261219n02332
 - 김정현 MBC 아나, 자사 공개 비판…"당연한 이야기를 못하나요?" [MD이... (기사 1건) https://news.nate.com/view/20261219n00627
 - '홍콩댁' 강수정 맞아? "돼지야" 악플에 뿔났다…20대로 확 변신! (기사 3건) https://news.nate.com/view/20261219n00339
 - 의사♥40세 개그우먼, 결혼한다…'하관운명설' 반응 폭발 "닮았나요?" (기사 1건) https://news.nate.com/view/20261219n02506
-- 유깻잎, 1년 6개월 만에 가슴 재수술 후기 "10000% 만족, 모양도 진짜 ... (기사 1건) https://news.nate.com/view/20261219n04193
 - "강동원 살짝 닮고~" 역주행에 '진짜' 강동원 등판…"베스티 감사합니다"[... (기사 1건) https://news.nate.com/view/20261219n05463
-- '이나영♥' 원빈 '16년 공백' 미스터리 풀렸다…"8년 사이 3배 시세 ... (기사 2건) https://news.nate.com/view/20261219n05078
 - [공식]리센느 원이, 무리했나…건강 이상으로 스케줄 불참 "충분한 휴... (기사 1건) https://news.nate.com/view/20261219n06770
 - 이혜영, 핵심 비껴간 입장문으로 논란 종결? '40억 대위변제' 밝혀야[초점... (기사 1건) https://news.nate.com/view/20261219n06521
 - 단역 배우 위해 조용히 자리 내줬다…3년 만에 미담 전해진 '톱 여배우... (기사 1건) https://news.nate.com/view/20261219n06617
 - [단독]'1월 결혼' 량하♥김희 청첩장 입수 "단점 알지만…더 괜찮은사람 찾... (기사 1건) https://news.nate.com/view/20261219n06610
-- "발 디딜 틈도 없어" 핼쑥해진 백종원 포착, 라방 키고 소통…韓 떠나 美서... (기사 1건) https://news.nate.com/view/20261219n07667
 - 이다해♥세븐 첫딸, '영국 아기' 소리 듣는 이유…공개된 사진 보니 '... (기사 1건) https://news.nate.com/view/20261219n08457
 - '가난 코스프레 논란' 도경완, 결국 입 열었다…"형편 맞게 구매하는 ... (기사 2건) https://news.nate.com/view/20261219n08538
+- '39살' 스테파니 남친, 무려 62살 美돌싱? 8년 지인→6년 열애史 공개 (기사 1건) https://news.nate.com/view/20261219n08514
+- "설현 연기 잘하네"…연기력 논란 꼬리표 뗐다 [엑's 이슈] (기사 1건) https://news.nate.com/view/20261219n02270
+- 방탄소년단 7인, '뉴욕 지하철 폭행 사망' 재키 량 애도…"무분별한 폭력에... (기사 1건) https://news.nate.com/view/20261219n09089
 
 ## 최근 연예 기사
+- “사진 한 장이면 충분”…SSG 정동윤·전 치어리더 강지은 ‘열애’ (매일경제) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jYUJSQVFaTjByUXFRX3RTNHRMODB4cUY1VGxWdXkxQjBXT2NYRDRBSTdCNk44RG5RZmpySTAtSXJmVTI0NzZOcEM0OU42YUpkTDdvXw?oc=5
+- 김강우, 양현민에 백제 평정 제안 “평양성 이남 땅 달라” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1VWhTNk5fTWhYLTQ3V3BQeUEwQ0dFY0RkZ0RzaXNLaEE2Zlc0TWJuLWdEcUNwYkNZRzFZOVdtNWloQlFJcUptbFQ4UlpWcHdCeks4Y2d1WVFtWnpMenNScU5JT1hGZw?oc=5
+- 박은영, ♥의사와 결혼하더니 겹경사 "춤추고 광고 10편 찍어"(아형) (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPNmpyS2M3anE1UDdMQlByODlyT2hpWHJXWFdoMHRYYUFudkI5YWtSTUFoMWMzV0kxLXB1NjUwTk9oRm91clMybktfVjFlRkJYbTdBWVNlTG9UMl9xVkdmUjRUcVIySFV2OUJqRzItSTZ5SEhiMEFIb1NCMURWRWVGLTdFZU0?oc=5
+- SSG 정동윤·전 치어리더 강지은 열애 공개…SNS에 커플 사진 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE9TS1ZfUGZmdFV4dE5BVFhuYXp0c3RGZXhKQ2ljNlgwQnRIWmFqOVdWQWRvX1NuVVJEWXZGMURqT2xoZnJGTzhUR0hhT19DU0tidEpWMzJpTnpSSExpN3NwU1UzYWpMb3J3bFItaA?oc=5
+- 장재인, 직접 작사한 ‘사랑이 온다’ OST ‘눈빛’ 발매 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTFAwd3luNEJHcWtYZS0wci1vYW5qM05ZNEZyM0ZfbDkwaGo0RU96elNwdjlTWUU2LWp5VEc1NzU0MzdQaXVsLWszRW5KbmNsd0J6ZnBiUVNQaEg2RmFIbVJ1TVpZeHhWR1g0M0I0Wg?oc=5
+- 박유나 前남편 고윤, 풀려났다...정보민 작업하다 실패 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IOW4zR1ZlQURuS3JoSXdIYnBHRERUX1lYNUNXX0VJS1oteHlydkNTdThQRElHUnljN0ZFVnJUcktmaENaQ19GNnE0dVU2XzdLa0F3cmRfUkIxYUVkaGhrbndkTTlhdw?oc=5
+- 미스터트롯4 10.6% 출발…상처가 깊이가 된 무대 (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTFBCSkdDaF81dDNkWl8tWFdwam5nR1hYVlBPdUVPWWZXZTBKQ1MzWWVpaHJ6RkVrZTh3UzVHN1Rmd1Vud1BzVGNqV3BrcjNZcVNDRmR6MHJxVURJUG5BUXBxdjRQZTVlU0pkN2c?oc=5
+- 김우빈 드라마 잘나가더니…매출 27배 '잭팟' 터진 곳이 [김예랑의 K컬처인사이드] (한국경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xaDJMTFJqLVFhczM5VTd5RFpkQ1Vib2VJRF9EZHplRmNlSWFCUFlKcmpyaHM5Zy10cWcwdEdLbGNVWnE1U2pFTkRrMnBsdmk2cVBoSnFaQjFNUQ?oc=5
 - 연예계 또 결혼 소식 터졌다…양기웅♥박채연, 내년 1월 부부 된다 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xc2xoc0JRcmNSN3EyRThteWF1NjVTN3paekc4ajViblAxWmVibzNwaGhybUhSN0dPTjZaZ3U0WHVoNlVqLVp3RWlFT2ZqX1FjZDFVTmNYdV8wMHhEdTREaW5DLWZEZw?oc=5
 - 이 영화는 중국 관객들에게 절망감을 안겨주었다. (Vietnam.vn) https://news.google.com/rss/articles/CBMiekFVX3lxTFBYTy1VRHVXN3NhYU9PcDBJb3RQX29LdVo0T0tkQ2xvbDFYa0xpU19Tc2R6YTBnZDJZTHUtQ3RiMlY5dmJoT0RZX3hfYzdSTnVqU3VXQ2V6eDV3WlJETVl3TERPNHlUb2RlaU02V1puQlJ1d2JvRmZaTVFB?oc=5
 - ‘사랑이 온다’ 진경, 류승수 직진 프러포즈 “지옥 같이 가줄게” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lYk5JUXNxWDhBbEpMdVczTG9ialk1Y3ItNi1ObUhsNUhkTkNiOC1PNk5LWjdwLUJxZFRydFlOSENKa25YWk94dkhnN2c5UTk4bDZTR0VqMXNKS0xreEw1N1RCWDUxZw?oc=5
 - ‘문무’ 11회 이현욱, 비담의 난 동조자 색출 돌입 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFB4XzZURHRRZjRJQ1VDckg1VnR5QzVjSDhIRHRpOFZXaWJDNmVoNi1mMi03c2FLSFhxTXp5N0FVbHBCblREQ3dOOXhhRWxzcWl6S0FVbTM0UWx4aGd6a2NTNzkwLUZnWUY4cXdaS2xR?oc=5
 - 서인영, 1캐럿 다이아몬드 프러포즈 반지 공개 "종로서 구매" (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxNeWNpSmpqMGxhN29mdDgwZXo4VmVNTFVtbFJhZ1lOdk1BT3hzSGRmeWNMS3pkRUkwTHg5SjdGUjhEdVlQLUtUdDFha2dyZzRBSmNlTzJKVVVuU3h4YTZZalpnM01oaFdxb1hFcmptZFFvYWhMVDhpc3hhZjR3cEs4cHZyYUxFT2NlaUg0Ujhraw?oc=5
+- ‘재혼 D-7’ 서인영, 첫 결혼 때와 확 달라졌네…꿀 ‘뚝뚝’ 웨딩화보 공개 (‘유행꼰대’) (TV리포트) https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xWExEWm5MVm1kcllkV04zLXcyRFNzMHRiTmczdTRUN1Q0OGE0VWlyZ1puN2Jxdkw5YTRFVnZ3Ul8tTFF3SFQ2OHVCR2NHUEc0MHJxVU5vM3R5UVNJcURZbUh5ONIBaEFVX3lxTFBGT0FwQVFjZkp6elptZWZLOEtVSVZMNGYyTmtZeXkwOVBQbk9NTFlqUmRPamNtVHlaaUpTTFh0ZHpidUhMZHMybEMxdVlmN09GUjROa0UzYUJ5VEg3NlNteWI1OVRJZ2hZ?oc=5
 - 안희연, 진경 도움으로 子한결 찾았다...이현범 “재판 포기할 것” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE40eG5HeGJuZHJQR3ZfOXVmQ3J3NVQyTlZhWDdDWU01QldJaDNzMlZQTFl4RjlhNFFLWGVBcXNLZlg1ZGRrUTc5c1hFX1JuSWw1U1h6ajNOV21RSkdSY3ZOSlFHcGFJQQ?oc=5
 - 올블랙 슈트 입은 김우빈, 대진 추첨장서 당황한 이유 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZV0hDVlMxc2RCLUtvRTY5Rm5nZmdNMTdITU9vM2pHOU9RUlRyQlp5SGR6TFJiU05QVnBDdldtbGFaVl9WYXJBOTBLbk1VQjlDbEpCTTBfbFAwRHQxc0xBOUZNc2NTUVR3NUpwalRR?oc=5
 - 이현이, 과거 고백에 깜짝..배우 활동했었다 “드라마 출연해”(워킹맘) (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuSVlIUmRFWmQzdGItMjRSbkJxRVFxbWJ6d3ZmWS1yU3EzWUR0MGxtc0x5RmlVY0JLNGZ3a2hGRWV0Z3lrbk95R1JhT3BpeDRtd3E2dA?oc=5
@@ -44,12 +53,3 @@
 - 야구선수♥치어리더 커플 또 탄생…럽스타그램으로 당당하게 열애 공개 (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kMklHYnJncy1tdkJwbXU3Q0JZTERsUUZZZEdJZS1uXzcwZVl4LVF6amkzTl8yNnBFMlBfN0lQOGp6OVhDZXA2V281Y3NMOTNlMV96MA?oc=5
 - ‘굿파트너2’ 정재오, 분노 유발 이중주 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE42T0tlRm9ib1RfSjZEb19yTng5ZmhQMno4aEJBS0VBSUNXdkJKbl9FMnJkWlVMeGtCX3l0UDNZRnZNYVpBRVREU1pfcGRFQVYxNkFOWjk1OG54QlVhOHfSAWNBVV95cUxQZkRiM0tuSzQxRVotbDNMT1N6Q3RSZENhaWVTXzJaM0JpeklKTG5BaWlLUUNvV0ZNWExYakJqaG9iNnV2SlVBMHdnYWRkdVhEdGVhTzQzODNKbGc0U2wySUdxdEE?oc=5
 - '유부남' 된 하정우, 또 '유부초밥' 밈 밀었다..결혼 후 첫 공식석상에서도 '유부유부' (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE9FRWk2cHFnOGpCQnJtMmRIM2lTRS0wRjdzT041SDIwckpVbGp3RVB1OFVGMXdxZm9EMDhxaDF1VEFSenFxbEZiZ0ZwUDFyT01uMGlDcm1ma0dmZ0g5eDNGQzVBcUVldGJiQl9ub1Y4cTQ?oc=5
-- ‘동네한바퀴’ 이만기, 화성 백미리 어촌계 식당 “낙지가 상다리 부러뜨리겠다” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qazdzTVlQWURjMGRyRVNKZVRYd0k2RG5Ed0kzTTVKMWYtRUoyUkdJSzM5MWUzbHV2TXN6eDd4VlNZd2F6T2gtOHhpSjdKeTJiTVM1a3I2TmZub3U1ZWR5alVHYmZ1dw?oc=5
-- 로이킴, 95서울가요제 대상 수상 “다 사랑하고 감사합니다” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGY2tIQm5oMzhRcXBzT0NxQldqUkdqcURELTFnTzZHMHY1SjRiUXpOUnhfZkY2SXFoUndYN2liWmYybGtrWmFoeGp5VklaWGNHdE9uNF84YzF5STNjMC1PbGJkZU9tdw?oc=5
-- '나솔사계' 18번째 사계 민박, 첫인상 선택 이어 '자기소개 타임' 돌입 (티브이데일리) https://news.google.com/rss/articles/CBMia0FVX3lxTFBJbjBhdFRubTFaYl9rcFZoVDFyTHN1MHRwc2ZVeE5Ubnl4SUhQRzUyNHRWQkJzeVhWVVIyTjIyM1hSX0dpdjRwbm9wVVdLZEdGYTRTcW9GRTlzVi1vaEJUOEd3T0p5Wm5YUmo4?oc=5
-- 멜로망스 김민석, 95서울가요제 금상...“웃을 일로 또 뵐 수 있길” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aUV93bkdkZ01RUzdWUWdrQXRNV0s2azhQSV9jTTVMbGhYTGFhQlhuSjJ2U3BuWmw3clVMV3pwOTFMZ2M2dHNhQzd1WlF4UDRLMjE0ME9BUjNub1psTXdQM0E4RkN6Zw?oc=5
-- 역시 이영애, 가죽 미니스커트 각선미 '깜짝'..55세 애둘맘 맞아? (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE4xdHdRdlZMdWMxemo3VVlNS2o5VTF1MUxxSjIzR3ZOZXFNWHFFM3NnMU1NZVNHQ2Z2cE5UaXNCLWlqbHNmdy1XcWV1ZnUzaG4zV1dqYnkyZ0hUZGNicnp4NXVpMGt5YU01VnZiQlB3Qng?oc=5
-- 텔레비전에서 방영되는 연극 "하노이 사람들": (Vietnam.vn) https://news.google.com/rss/articles/CBMifEFVX3lxTE0wWXR0LVFDYkF1dzE3UndJeWhrdDVLZ2ZSa190M0tKNzA1Z2NRUGlETDBhNk1fSERWYkNaVnluU05lQkFCWldERkJpR2oyVzlzYzBtUFZNbDBUTGVMRjh0b1RGRXZ1M0d1cW5SdXV5SmU2Ym93Znd4RnZncEg?oc=5
-- 이선민, 투어스 도훈·유노윤호 칭찬하는 母에 울컥 “댄스곡에 무슨 감동을” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEM3lieTYyVDZzWE5ROU1ZanprUm1ONXNOYkt6ZTRnVU1WVTdPMEZLZUF3a0F4T0ItdmRKLWU2am1obHRMOUFSMkl5enB5Wks0NnJnUWVTUzBHZzJJdG5fT0NuOHY5Zw?oc=5
-- 김선우, '임신 16주차' ♥김가은에 소리 버럭 "뭐가 살쪄!"..알콩달콩 근황 (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5tdzRhMzF6OXhTQy1nYURqUVR0OUtnV1A5Xy1JZEI2RFh0R0V6Z0RWeUlRbkk2YlJVQWNpbHAwLVlyaVBXcFVnVzl2NkNkd3NySDhvQWtLcVpYSi1UU3REMEkyRVliZ2lkLUJ5bDlBQVZ0UGs?oc=5
-- 리센느 미나미, 인기스타상 수상 “열심히 하는 미나미 되겠다” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBbmFOWkVzMlNrOGxyUWVrX0l0el9BMlRtT2d1NGRjdkkzaGdna1g1c1VMbWdNMnJkdUdRTUtNd3hZV0hIYTJ0SDhaSDdkZmF4UHNZX1pocTFoV3ozYVR2TS0xVG1DUQ?oc=5

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:01:51.122150+09:00",
+ "updated": "2026-12-20T00:08:47.605717+09:00",
  "all": [
   {
    "name": "개인정보 유출",
@@ -39,10 +39,16 @@
   },
   {
    "name": "해킹",
-   "count": 40,
+   "count": 38,
    "items": [
     {
      "title": "해킹 뚫릴수록 삼전은 “오히려 땡큐?”…증권가 “반도체 더 필요해”...",
+     "link": "https://www.sedaily.com/article/20128781?ref=naver",
+     "t": "2026-12-19T22:44:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "‘53만전자’ 초유의 전망 나왔다…해킹 뚫릴수록 “반도체 더 필요해”...",
      "link": "https://www.sedaily.com/article/20128781?ref=naver",
      "t": "2026-12-19T22:44:00+09:00",
      "by": "sedaily.com"
@@ -64,12 +70,6 @@
      "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612190053&t=NN",
      "t": "2026-12-19T21:33:00+09:00",
      "by": "wowtv.co.kr"
-    },
-    {
-     "title": "교보문고 학회 홈페이지 서비스 해킹 , 일부 비밀번호도 유출",
-     "link": "https://byline.network/?p=9004111222632695",
-     "t": "2026-12-19T20:38:00+09:00",
-     "by": "byline.network"
     }
    ]
   },
@@ -192,6 +192,12 @@
      "by": "sedaily.com"
     },
     {
+     "title": "‘53만전자’ 초유의 전망 나왔다…해킹 뚫릴수록 “반도체 더 필요해”...",
+     "link": "https://www.sedaily.com/article/20128781?ref=naver",
+     "t": "2026-12-19T22:44:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
      "title": "\"해킹 뚫릴수록 반도체 더 필요하다\"…'53만전자' 초유의 전망에 개미들...",
      "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612190053&t=NN",
      "t": "2026-12-19T21:33:00+09:00",
@@ -208,12 +214,6 @@
      "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2422181",
      "t": "2026-12-19T15:56:00+09:00",
      "by": "webeconomy.co.kr"
-    },
-    {
-     "title": "\"새 스마트폰 에 중고 반도체가?\"…메모리 품귀에 달라지는 제조 전략",
-     "link": "https://www.ddaily.co.kr/page/view/2026121915321837438",
-     "t": "2026-12-19T15:50:00+09:00",
-     "by": "ddaily.co.kr"
     }
    ]
   }

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-21 03:08 (한국 시간)
+갱신: 2026-12-21 04:10 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 35곳)
    - 화순군 '연계 고속도로 3개 노선' 신규 반영으로 도약한다 https://www.jnilbo.com/news/articleView.html?idxno=90000094907
@@ -33,14 +33,14 @@
    - 당정, 정년 연장 추진…이형일 경제부총리 단장 '상생고용추진단' 신설 https://www.gukjenews.com/news/articleView.html?idxno=3787815
    - 당정, 정년 연장 영향 점검…23일 공공기관 2차 이전 계획 발표 https://www.industrynews.co.kr/news/articleView.html?idxno=91884
    - 당정 "정년연장 상생책 마련… 공공기관 이전, 충분히 의견 청취"(종합... https://www.newscj.com/news/articleView.html?idxno=3459057
-9. **금리** (언론사 13곳)
+9. **연장** (언론사 13곳)
+   - '집값 잡기' 토허제 연장… 전세난 키우나 https://www.mt.co.kr/estate/2026/12/21/2026122019332882651
+   - 토허구역 연장에 내년 봄 전월세난 심화 우려 https://www.donga.com/news/Economy/article/all/20261220/135234100/2
+   - 당정, 정년 연장 추진…이형일 경제부총리 단장 '상생고용추진단' 신설 https://www.gukjenews.com/news/articleView.html?idxno=3787815
+10. **금리** (언론사 13곳)
    - 日·유럽 금리 올려도 엔화·유로화 약세…美와 격차 그대로 https://www.g-enews.com/view.php?ud=2026122020133244059a1f309431_1
    - 비트코인 4만달러 재시험할까 ' 금리 인상에 달러 강세까지' https://www.khgames.co.kr/news/articleView.html?idxno=311566
    - AI 투자 확대의 역설… 금리 인상 부담 커져 http://www.kjdaily.com/article.php?aid=1797779715695838276
-10. **연장** (언론사 12곳)
-   - 토허구역 연장에 내년 봄 전월세난 심화 우려 https://www.donga.com/news/Economy/article/all/20261220/135234100/2
-   - 당정, 정년 연장 추진…이형일 경제부총리 단장 '상생고용추진단' 신설 https://www.gukjenews.com/news/articleView.html?idxno=3787815
-   - 토허제 연장, 전월세난 부추기나…갱신권 못쓰는 서울 전세 2.3배로 https://www.joongang.co.kr/article/25489220
 
 ## 신청 마감 임박
 - "최대 24만 원 여행 지원금 혜택" 2027년 반값여행 나도 대상일까? (마감 2027-01-03) https://www.gukjenews.com/news/articleView.html?idxno=3787498
@@ -49,6 +49,15 @@
 - 티메프 사태의 끝나지 않은 고통…피해업체에 돌아온 상환 청구서 (마감 2027-02-26) https://www.ppss.kr/news/articleView.html?idxno=327659
 
 ## 최근 24시간 소식
+- 뜻밖의 행운이 체크인했다 [주간 별자리 운세] (econovill.com) https://www.econovill.com/news/articleView.html?idxno=759132
+- '집값 잡기' 토허제 연장… 전세난 키우나 (mt.co.kr) https://www.mt.co.kr/estate/2026/12/21/2026122019332882651
+- 부모님 지낼 곳인데…요양원 ‘A등급’이면 안심해도 될까 (nongmin.com) https://www.nongmin.com/article/20261216500467
+- [권오용의 행복한 경영 이야기] 경제도 살리고 기부도 활성화하는 기빙... (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=891380
+- "산타 안 오나요" 울고 싶은 개미들...코스피 반등, '여기'에 달렸다 (mt.co.kr) https://www.mt.co.kr/stock/2026/12/21/2026122019571688637
+- NDAA 65년 만 연내 처리 불발…美의원 "트럼프가 직접 퇴짜" (newsis.com) https://www.newsis.com/view/NISX20261221_0003916651
+- 의협·치의협 "건보 특사경법 폐기하라" (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/21/2026122019431126506
+- 한화에어로, 루마니아 K9 공장 90% 지었다…내년 상반기 가동 (g-enews.com) https://www.g-enews.com/view.php?ud=202612201727124132fbbec65dfb_1
+- 비트코인 4만 7,000달러 못 지킨 주말…바이낸스 매수를 타 거래소 매도... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184885
 - [기획 연재] 메모리 호황의 수명을 묻다 ① 최대 이익 낸 SK하이닉스, 주... (g-enews.com) https://www.g-enews.com/view.php?ud=202612201712493799fbbec65dfb_1
 - 찬양이 사명인데 생계 막막… 찬양사역 ‘고단한 이중직’ (kmib.co.kr) https://www.kmib.co.kr/article/20261220501321
 - 日·유럽 금리 올려도 엔화·유로화 약세…美와 격차 그대로 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122020133244059a1f309431_1
@@ -70,12 +79,3 @@
 - 트럼프 행정부, 소말리아 난민 4400여 명 추방 추진…"영주권 심사 막아... (fnnews.com) https://www.fnnews.com/news/202612210107461522
 - 12월 걸그룹 개인 평판 순위 공개…원이 1위·장원영 2위 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330650
 - 오타니, 직장폐쇄로 개막 밀리면 한 달에 150억 원 날린다?…소토·터커... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1743396
-- 라면 한 그릇에 담은 안부…순천시 ,복지 사각지대 축소 박차 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000094925
-- [한 컷 만화로 보는 오늘의 띠별 운세] 2026년 12월 21일 월요일 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261221010002831
-- 복기왕, '지역균형발전과 철도 의 역할' 토론회 개최 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330649
-- 러군 끌려온 동남아 용병들 “‘ 월급 330만원’에 속아 취업사기…구출... (nownews.seoul.co.kr) https://nownews.seoul.co.kr/news/newsView.php?id=20261221601001&wlog_tag3=naver
-- 광주서 강진까지 31분… 가까워진 전남 남해안 (kmib.co.kr) https://www.kmib.co.kr/article/20261220501213
-- AI 사이버공격 4개월 새 91배…공포 빠진 글로벌 기업들, 핵심 자료 종이... (munhwa.com) https://www.munhwa.com/article/11640040?ref=naver
-- 러트닉은 참석, 김정관은 도쿄행… 시작부터 이상했다 (chosun.com) https://www.chosun.com/economy/industry-company/2026/12/21/TLONRMDZFRGALJBWM26OUNBRLI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 트럼프, 원잠 질문에 “한국 사랑해”… 전작권은 루비오에 답변 넘겨 (chosun.com) https://www.chosun.com/politics/diplomacy-defense/2026/12/21/7PFGGJGMVVG6TJM5CHU7THN4A4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 인천 영종구, 내년 4851억 예산안 확정… 사회복지·민생안정에 집중 (ic.newdaily.co.kr) https://ic.newdaily.co.kr/site/data/html/2026/12/21/2026122150004.html

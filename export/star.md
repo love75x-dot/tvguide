@@ -1,9 +1,9 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-21 03:08 (한국 시간)
+갱신: 2026-12-21 04:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '39세' 스테파니♥'62세' 브래디 앤더슨, 공항서 입맞춤·포옹 '달달' (기사 4건) https://news.nate.com/view/20261220n14524
 - '아가씨' 히데코 아역, 이렇게 컸다고? 중단발·몽환미 장착한 21살 근... (기사 1건) https://news.nate.com/view/20261220n14746
-- 손태영, 딸 리호 얼굴 최초 공개…"머리 기른 권상우인 줄" 붕어빵 ... (기사 4건) https://news.nate.com/view/20261220n13528
+- 손태영, 딸 리호 얼굴 최초 공개…"머리 기른 권상우인 줄" 붕어빵 ... (기사 6건) https://news.nate.com/view/20261220n13528
 - "전 세계 외모 비하는 처음"…하도권, '재혼황후' 꽃미남 캐릭터 후유... (기사 1건) https://news.nate.com/view/20261220n14816
 - "자꾸 벗는다" 유이, '체지방률 19%' 비키니 몸매 자신감 (기사 1건) https://news.nate.com/view/20261220n12564
 - "루이비통 경호원 5명 붙어"…정영주 '재혼황후' 신민아 왕관 무려 '30억' ... (기사 3건) https://news.nate.com/view/20261220n14436
@@ -14,19 +14,20 @@
 - '개아빠' 조승우, 개 유치원 학비 질문에 "옷 좀 덜 사 입으면 돼. 일하는 ... (기사 1건) https://news.nate.com/view/20261220n13137
 - [단독]유재석도 처음…35년 만에 당일 녹화 취소했던 '틈만나면' 시즌5 종... (기사 1건) https://news.nate.com/view/20261220n12799
 - 전청조와 똑같이 생긴 쌍둥이 동생 전창조 누구?…"사기 수법 중 하나" (기사 2건) https://news.nate.com/view/20261220n07178
-- 신부 언니가 이렇게 예쁘면 어떡해…손나은, 동생 손새은♥임찬규 결혼식서... (기사 2건) https://news.nate.com/view/20261220n11350
 - 공효진, 10세 연하 남편 케빈오 품에 안겨…행복한 신혼 일상 [N샷] (기사 2건) https://news.nate.com/view/20261220n12575
 - 김남길·박보영도 울었다…윤경호, 핑계고 만장일치 대상에 '오열' [종합] (기사 2건) https://news.nate.com/view/20261220n05635
 - 김우빈 감격의 첫 승…양동근, 에이스 父로 등장 '빌런 예고' ('기프트') [... (기사 1건) https://news.nate.com/view/20261220n14636
 - 이게 웬 '뷔' 떡이야? BTS 뷔, 정국x제이홉과 청계천 한복판 등장 (기사 1건) https://news.nate.com/view/20261220n14406
-- '천천히 강렬하게' 송혜교♥공유, 예상 밖 짙은 베드신…"당황스럽긴 했는... (기사 2건) https://news.nate.com/view/20261220n06965
+- '천천히 강렬하게' 송혜교♥공유, 예상 밖 짙은 베드신…"당황스럽긴 했는... (기사 3건) https://news.nate.com/view/20261220n06965
 - 결국 돈자랑이네 '이상화♥'강남 50배 뛴→7억 포켓몬 카드 공개 "목숨 걸... (기사 2건) https://news.nate.com/view/20261220n08700
+- "곧 결혼 발표한다?" "정유미 내년 43세" 7년째 강타와 연애…두 사람 무슨... (기사 1건) https://news.nate.com/view/20261220n09720
 
 ## 최근 연예 기사
+- "전적으로 동의" 손흥민 작심 공식발표, MLS 정상 오른 뮐러는 또 참지 못했다! 트로피 앞에서 직격탄…"MLS 팬들과 다시 문제가 생길 것 같다" (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE1xclRIRDIwREdHNk4zUlRBZFBvUlpJX1N0ZWsxcmpRNGxfa1lsaU9qMHI1N1M1UExpYUEtNmNDRGNkZWZKRGxKNGhFQVQyVzFpWHV3QXVWRUFHempST05VQWF5b2xDTVJPVElZdHFrazY?oc=5
 - '미우새' 스테파니, ♥브래디 앤더슨과 재회 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE1VaDV3X3ZUamVlX3VYOE93MWsxOHFodXhoeXloS0lSQVBjOFFvZEM1MTN5WXQzRUxuUnpPbkdDaVF0UFQzNzdWR0ZvSDllTGZTRjBzdkl5a3FFemNkbnNQRldiY0FYb3pXaFVMWDlKTmU5QQ?oc=5
 - 이강인이 대단한 거였다…日 축구 '20세 초신성' 최악의 소식! 발렌시아 입단 반년 만에 떠날 위기→감독 "이미 이적 요청했다" (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE1GV3FZNEFWMGNDdVZ6elF0TG90Y3VBZ2NJbWpkOG1nRzNrMkFPRHJFUVNFQXdXRTUwTWJmQ1NHMXpOSVYxSzg2b19CdkxWVUVrZ3RRLWh0M0JoTmVxR3Bkd3ZTZHdYTlRYSDBLYVduMnM?oc=5
 - 태리·리센느, ‘연예대상’서 ‘프리티걸’ 합동무대 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1eXBnVUx3TXQ5NlduLVd4WnNwd0hrVHdOblVDUDliQl9aNXFHOVlKaGt3Z0Vyb3ZPVFNOTlFRdnBZRkxxQ05pMEV1NA?oc=5
-- 로이킴, '놀면 뭐하니?' '95 서울가요제' 대상 수상 (www.frame-less.co.kr) https://news.google.com/rss/articles/CBMibkFVX3lxTE1fSjhGZThqOXoxUGwxaXp6eFh3bFozSzJxYnJyMmRKRnQ2NG1Tc2hvTXdFR2kwQ2FzeVp1Mmg1SkxiN2JkZUxVc045SkdWXzVUY3d3ZkQ5d0JvRTZDU1BrbGhkaUNTbmNMSEJQbEZn?oc=5
+- 로이킴, '놀면 뭐하니?' '95 서울가요제' 대상 수상 (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE1fSjhGZThqOXoxUGwxaXp6eFh3bFozSzJxYnJyMmRKRnQ2NG1Tc2hvTXdFR2kwQ2FzeVp1Mmg1SkxiN2JkZUxVc045SkdWXzVUY3d3ZkQ5d0JvRTZDU1BrbGhkaUNTbmNMSEJQbEZn?oc=5
 - [연예] 권은비, '런닝맨' 출연 화제... 언더 워터' 포즈 [공식] : 네이버 블로그 (Howl.link) https://news.google.com/rss/articles/CBMiO0FVX3lxTE5VOGlGSUVxOXoxMjY4dTVaRURtd2hsMXVndktXYmxVYVNwMWFNV1V1Z2tmTkdmU3A2Rzkw?oc=5
 - [연예] '냉부해' 아일릿 원희·민주 숙소 냉장고 공개 [공식] : 네이버 블로그 (Howl.link) https://news.google.com/rss/articles/CBMiO0FVX3lxTE13Z1ctS25QRVhKcjZvSmFnOVpxZ1FDMnpMSE5NdFFhdlE5Q19ESWhUQ25vZ2VKUHNyMjZ3?oc=5
 - 스테파니, 23살 연상 브래디 앤더슨과 첫 한국 데이트…'미우새'서 6년째 열애 공개 (제민일보) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wdTFna1EzRzh4dlRVa3dqOGFiUW1WWW9CQ2RqOTdqaVlFZlkzbzJFRFRydG5lNkNSNW16R2JVQVRJVFZHQmdYREN4Y3lpYjljUVJXczRoYkJWdkxoanBJRWdpM2hpYjg?oc=5
@@ -46,10 +47,9 @@
 - 하윤경, 잔치서 춤춰...정진영, 왕희에 "결이는 죽지 않아" [신의 구슬] (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE94NnJYRmRUYUFsRWdSLXpXUFo4Q3JRUzFiSy1TMk9JU1B2NjFrU2dkeDRQZ0lKVmRrMW9kUmdDVHNGOHBrNkQ0Yl85b041TmpHejJsMHlfLWoycl9DOU0tb1YxQV9vQQ?oc=5
 - 불임으로 어려움을 겪는 군인들을 위한 지원: 행복의 씨앗을 뿌릴 수 있는 곳. (Vietnam.vn) https://news.google.com/rss/articles/CBMigAFBVV95cUxQOG1ZVm9tai1QalBxaFpuSkxYOF9nWEJEXzQ5MVhNUlJpYjlPUnBjaVZmc1h3ZnI0RHZhVnJ3Z3NKTF90bE1zbG51UDZmMWllbFpKUWVtWlBkeW55UGUyZnFkbW84ajZ1ZWhGZUVBT21VeWROcGlqaTR1TzJfNUNQTA?oc=5
 - 야구선수 정동윤·치어리더 출신 강지은, 열애 공개 (아시아뉴스통신) https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uUkN3THYyR1o4MHlKUDh0T0JRR2gwbUpUNk1ZNXA5WTE2aTBsMFJDNFMwR01jRUN1QlhLTGNtd1FGWFpXZXNMbXFRc0t1YTZPbWc2VHBjcXRNRFNC?oc=5
-- 은지원 (현직) 연예인(가수) (스카이데일리) https://news.google.com/rss/articles/CBMidkFVX3lxTE1yWWtJbVJ1UlJHT2hvSVFncEs3MnZsaUVqcDk4TUl4ZTYwU0ZtcnUzaFQzMUtWZDN3S1RBVWlwZ2dFOEtNMjdBUVpMMlRYZmMtVXhzbk84X0MzYi1lbEJVbVFkcnI3ellCU192UkxGNDJ5Y1Fad3c?oc=5
 - 수현, 윤균상과 국혼 반대...이성민, "설아야 잘 있냐" 그리움 달래 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PTW9nOTBramF1YWNyYmppWU9NMU5IQk0tcDMxU3RmRGZoU3c4amJkeWZwQWpmS2NHSmZ3bUdQbGhtOWF4N2UyVkJKOERtc3Rid3ZmM1l6MUkwUWY4N1ByeGoya2ZEZw?oc=5
 - 안보현, 고된 여정에 결국 쓰러져...하윤경, "몸땡이가 불뎅이래요" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJRi10QWVrWF9jUER4MlpUNGItYWFSQWVwMkI0dzhNdDJHY3UwWXBwVG01R3BUVndwRlRRNjcxS1dCVXU5ejFjMU8zeXVYemh5Y1ZKakhZVjFxOTZkMlN1NWMzVG9uZw?oc=5
 - "본업에 충실하라"더니? 리센느 원이, 바람 잘 날 없네..날선 '잣대' 가혹 [Oh!쎈 이슈] (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxPdldBNUNYNFlYZ0dzQ2JkMDEyZnlVS2JOTWFJRlpaMlFTd3lrSzllYy1rdmVUd1R2dHhyUWZicndxcmRHUGNkU3RGNkg5ZDZhMEJJSmJyWnBFZUlub0stRloxZGVoQWZTRTdZc1AtVEdJeXhFNWFIT0NUNExpNHdVTHlDRkYyWlo2LWNzQlR3Zw?oc=5
+- 초2 이하 예능·체육비 공제 신설…월세·보육수당도 달라진 연말정산 (https://www.diarypoint.com/) https://news.google.com/rss/articles/CBMia0FVX3lxTE1pX3phbWFqclM0ZS1NMjFOZFpBUXZTWlhobW4wZDVMRmFzcmNEQVgxTmN0WjB5OS1vS1BncWYxX1FLZnBRMEdZVG5VekhBNFZpcGZpcmhBWTdmLV9NQkZjRVlDR2JMbGRad1Yw?oc=5
 - 스테파니, 23살 연상 美 전직 야구선수 남친 공개 "엄마와 4살 차이"('미우새') (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE8tMXZMZDU1d1BRdTRPZDZpM3dkY0tSNkpuLWV3UzllQ0l2WkxkQ0h5eC1hWVUzMjQ4aDNSRGQ5WXdUUlJ1RDZaYl9qMGxKWEliUEJ1VGx2ZFZERzZiOERpQWdPYkpXcW9ibnZDenZGNjI?oc=5
 - '신의 구슬' 고려 조정, 가짜 관음보주 만들어...윤균상, 영웅 되어 강도 입성 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE42eU9XQWhJMUpoRWg0Tl9JdnFCbk56ZjAzdThKc1d3WGV5OFpRU2FodmFpV1RiTEphUkZfNGxCcjJwYUowczJvcjhwU1RZQ1VXc2FhbzBQVDNqY09NclAzTkFtU2ZRdw?oc=5
-- "연예인, 벼슬" 자녀 특혜 논란..이지혜, "리센느만 보고파" 서장훈 지적에도 "'가요대전'서 봐" 내 새끼 챙기기 [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTFBJVnZidDB0dS1iU09IMnI3ejRra3ZNdXRPQTU3WUktb1ZTMUk2QXNwdjhtNFRBZHg1YjhMRFpQN1pRVnVQR2FvVDhyU1NZRmRqWThhNUQ5cEsxSFhIaWV0VmpOZk54Z25xTEJjOUcxLW5Jbjg?oc=5

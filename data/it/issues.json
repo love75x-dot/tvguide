@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T03:08:34.585519+09:00",
+ "updated": "2026-12-21T04:10:54.326664+09:00",
  "all": [
   {
    "name": "개인정보 유출",
@@ -39,8 +39,14 @@
   },
   {
    "name": "해킹",
-   "count": 58,
+   "count": 57,
    "items": [
+    {
+     "title": "퀘스트 해킹 으로 환자 245만 명 정보 노출…사회보장번호·진단 코드까...",
+     "link": "https://www.wikitree.co.kr/articles/1184886",
+     "t": "2026-12-21T03:40:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "WSJ \"보안 점검용 AI도구 '아르텍스' 전세계 해킹 주무기로\"",
      "link": "http://www.yonhapnewstv.co.kr/news/AKR20261221022201MnR",
@@ -64,12 +70,6 @@
      "link": "https://www.ajunews.com/view/20261220150230292",
      "t": "2026-12-21T00:02:00+09:00",
      "by": "ajunews.com"
-    },
-    {
-     "title": "서울시 바로녹색결제, 결제 정보 252건 유출 ···티머니모빌리티 해킹 ...",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029402",
-     "t": "2026-12-20T23:38:00+09:00",
-     "by": "nbntv.co.kr"
     }
    ]
   },

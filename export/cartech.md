@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-21 03:08 (한국 시간)
+갱신: 2026-12-21 04:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **LG이노텍** (언론사 43곳)
    - 피지컬 AI 도전장 내민 LG이노텍… CES에서 로봇 혁신 기술 대거 공개 https://www.segye.com/newsView/20261220508881?OutUrl=naver
@@ -10,9 +10,9 @@
    - 피지컬 AI 도전장 내민 LG이노텍… CES에서 로봇 혁신 기술 대거 공개 https://www.segye.com/newsView/20261220508881?OutUrl=naver
    - LG이노텍, 차량용 카메라 기술 로봇으로 확장… 피지컬 AI 사업 확대 https://www.s-journal.co.kr/news/articleView.html?idxno=46558
 3. **현대차** (언론사 35곳)
+   - 중국차, 피지컬AI 패권 도전…표준 100개 추진과 현대차 경쟁 https://www.g-enews.com/view.php?ud=2026122022084547082bd56fbc3c_1
    - 美 신차 신뢰도 혼다 첫 1위…제네시스· 현대차 순위 역전 https://www.g-enews.com/view.php?ud=2026122020182568969a1f309431_1
    - 잘 팔리는 中… 현대차·기아, 해외시장서 판매 뚝뚝 https://www.kmib.co.kr/article/20261220501386
-   - 현대차 , 승용 전 차종에 원격 진단 확대… 정비 예약 단계부터 부품 준... https://www.s-journal.co.kr/news/articleView.html?idxno=46559
 4. **자율주행** (언론사 26곳)
    - 영국, 1월 7일부터 미인증 차량 ' 자율주행 ' 광고 제한…보조 기능과 구... https://www.jemin.com/news/articleView.html?idxno=853740
    - LG이노텍, CES 2027서 로봇· 자율주행 솔루션 40여 종 공개 http://www.newslock.co.kr/news/articleView.html?idxno=143008
@@ -56,10 +56,10 @@
    - 산업인력공단 8만839명 개인정보 유출 …공공기관 보안 비상 http://www.4th.kr/news/articleView.html?idxno=2124544
    - 산업인력공단 "8만839명 구인·구직자 개인정보 유출 "…아이디·성명 등... https://www.livebiz.today/news/articleView.html?idxno=207837
    - 한국수력원자력 해킹 에 임직원 1만7천 명 개인정보 유출 …원전 제어망은... https://www.wikitree.co.kr/articles/1184857
-2. **해킹** (언론사 58곳)
+2. **해킹** (언론사 57곳)
+   - 퀘스트 해킹 으로 환자 245만 명 정보 노출…사회보장번호·진단 코드까... https://www.wikitree.co.kr/articles/1184886
    - WSJ "보안 점검용 AI도구 '아르텍스' 전세계 해킹 주무기로" http://www.yonhapnewstv.co.kr/news/AKR20261221022201MnR
    - 보안 점검용이었는데…AI도구 '아르텍스', 전세계 해킹 주무기로 https://www.yna.co.kr/view/AKR20261221001000072?input=1195m
-   - AI 해킹 공포에… ‘인터넷 끊긴 일상’ 연습하는 지구촌 https://www.chosun.com/economy/tech_it/2026/12/21/P5DPVKFQJJHPXHCMOREVMJQ3DM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 3. **그램 프로** (언론사 20곳)
    - 16형 노트북 '1kg의 벽' 깼다…CES서 'LG 그램 프로 AI 2027' 공개 https://www.apnews.kr/news/articleView.html?idxno=3054416
    - LG전자, 16형 노트북 '1kg 벽' 깼다… 990g 그램 프로 CES서 공개 http://www.biztribune.co.kr/news/articleView.html?idxno=364749
@@ -78,6 +78,8 @@
    - [주간 ETF] AI 반도체 넘어 광통신까지...美 AI 인프라 ETF 수익률 상위... https://www.pinpointnews.co.kr/news/articleView.html?idxno=516072
 
 ## 최근 자동차·오토바이 소식
+- 화면 밖으로 나온 AI...2026년, 혁신과 통제 사이의 기로 (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612210403030878
+- 중국차, 피지컬AI 패권 도전…표준 100개 추진과 현대차 경쟁 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122022084547082bd56fbc3c_1
 - [車산업 HOT 뉴스] 11월 자동차 수출액 2.8% 줄었지만…친환경차 누적 2... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155804
 - [세계 수소경제 대전환 ⑥] 수소충전소의 경제학…충전가격과 가동률, ... (esgeconomy.com) https://www.esgeconomy.com/news/articleView.html?idxno=17848
 - 美 신차 신뢰도 혼다 첫 1위…제네시스· 현대차 순위 역전 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122020182568969a1f309431_1
@@ -96,10 +98,15 @@
 - OLED 커질수록 중요해지는 DDI…LX세미콘 다시 볼 이유 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=516054
 - 비메모리 반도체 시장 커진다…유니퀘스트 실적 성장 가능성 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=515971
 - 미국 물가 잡히면 반도체주 웃는다…삼성전자·하이닉스 주목 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=516002
-- 중국, 한국산 합성고무 관세 5년 더 매긴다…금호석유화학 영향은? (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=515996
-- 정의선 야심작 GV90, 재계 총수 1호 고객은 이재용 (joongang.co.kr) https://www.joongang.co.kr/article/25489214
 
 ## 최근 IT 소식
+- 美상원서 中 첨단 AI칩 접근 저지 위한 수출통제 강화법 통과 (yna.co.kr) https://www.yna.co.kr/view/AKR20261221001900071?input=1195m
+- 질문받던 AI , 이제 먼저 챙기고 일한다…의존도 커진다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01095526645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 국민 손안의 AI , 하루평균 200만명 접속 (mt.co.kr) https://www.mt.co.kr/tech/2026/12/21/2026122019311717472
+- 더 쌓거나, 더 담거나… 낸드플래시 '용량 전쟁' (mt.co.kr) https://www.mt.co.kr/industry/2026/12/21/2026122019265890095
+- [현장 탐방] 50여년간 굴뚝이 멈추지 않았기에, 우리 논밭은 멈추지 않... (farminsight.net) https://www.farminsight.net/news/articleView.html?idxno=17404
+- 퀘스트 해킹 으로 환자 245만 명 정보 노출…사회보장번호·진단 코드까... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184886
+- 중국차, 피지컬AI 패권 도전…표준 100개 추진과 현대차 경쟁 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122022084547082bd56fbc3c_1
 - 환경미화원·산악구조대도 쓴다… 일상 파고드는 ‘입는 로봇’ (kmib.co.kr) https://www.kmib.co.kr/article/20261220501256
 - WSJ "보안 점검용 AI도구 '아르텍스' 전세계 해킹 주무기로" (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261221022201MnR
 - 딜로이트 직원 38만9450명 급여 기록 털려…사고 발견 80일 만에 통지 시... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184882
@@ -113,10 +120,3 @@
 - ‘시험 부실관리’ 산업인력공단 8만명 정보 유출 (chosun.com) https://www.chosun.com/national/labor/2026/12/21/SCMWGBL6PJABPLCPWUSCJM4OVY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - [뉴스룸에서] 실패도 자산이다 (kmib.co.kr) https://www.kmib.co.kr/article/20261220501318
 - AI 비서 일하니 광고 매출 ‘뚝’… 고민 깊은 네카오 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/21/4MHUXDWZNJB6PGDVQ26DTD72EA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- “새해 운세나 볼까” AI 사주 연말 특수 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/21/UESQTESF5BBKZMWRVBNNWGSZKI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- AI 해킹 공포에… ‘인터넷 끊긴 일상’ 연습하는 지구촌 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/21/P5DPVKFQJJHPXHCMOREVMJQ3DM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 삼성, ‘울-등산복도 집에서 척척’ 세탁건조기 공개… LG, 무게 1kg 미만... (donga.com) https://www.donga.com/news/Economy/article/all/20261220/135233587/2
-- ‘ AI 비서’ 빅뱅… 한컴도 내달 국내 출시 (donga.com) https://www.donga.com/news/Economy/article/all/20261220/135234115/2
-- '원전 자료 유출 ' 한수원, 또 뚫렸다…이번엔 임직원 1만7000명 정보 유출 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=358031
-- D램 고점론에도… “내년 年 매출 1조 달러 뚫고 2030년까지 유지” (kmib.co.kr) https://www.kmib.co.kr/article/20261220501309
-- 내년 D램 가격 40%↑…1조달러 시대 전망 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797779744695845276

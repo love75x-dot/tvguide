@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-21 06:10 (한국 시간)
+갱신: 2026-12-21 06:26 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 26건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **수면** (운동·생활, 기사 23건) · 많이 다룬 방향: 효능
@@ -19,6 +19,7 @@
 
 ## 최근 24시간 건강 소식
 - 혈액암 치료 새 가능성 여는 K바이오… 美학회서 잇단 성과 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81877
+- 장기지속형 항체부터 모체 백신까지… 다양해진 RSV 예방 옵션 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81874
 - 치매 환자, 암 발생 위험 43%↓···검진 빈도 차이만으론 설명 어려워 (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416478
 - MSD '립펜드라', 스타틴 병용으로 초기 치료 가능성 입증 (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416507
 - 제품 대신 ‘암 예방·연구’ 알렸다…노바티스·애브비, 소비자 반응 긍... (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336860
@@ -47,4 +48,3 @@
 - “심장 망가질 위험”… 겨울에 저지르는 ‘흔한 실수’ 3가지 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802242.html
 - “막힌 혈관 시원하게 뚫어준다” 밥상에 올려야 할 ‘효자 식품’ 셋 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801713.html
 - 경희대병원 이상열 교수, 생활습관부터 디지털 헬스케어까지 담은 당뇨... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216906
-- 차움·차의과학대, 건강 검진 데이터로 NK세포 활성도 저하 예측 AI 개발... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216903

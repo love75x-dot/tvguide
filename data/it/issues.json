@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T06:10:50.119324+09:00",
+ "updated": "2026-12-21T06:26:38.748223+09:00",
  "all": [
   {
    "name": "개인정보 유출",
@@ -39,8 +39,26 @@
   },
   {
    "name": "해킹",
-   "count": 57,
+   "count": 59,
    "items": [
+    {
+     "title": "넉달새 91배로 커진 AI 해킹…점검용 도구가 무기로 [글로벌 뉴스픽]",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353953?division=NAVER",
+     "t": "2026-12-21T06:25:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
+    {
+     "title": "아르텍스, AI 해킹 무기로 돌변…전 세계 290곳 뚫었다",
+     "link": "https://biz.heraldcorp.com/article/10975322?ref=naver",
+     "t": "2026-12-21T06:19:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "AI 해킹 공포에 '종이·현금'으로 돌아간 세계...'통조림' 비축까지",
+     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12316",
+     "t": "2026-12-21T06:14:00+09:00",
+     "by": "newsverse.kr"
+    },
     {
      "title": "보안 점검용 AI 도구가 해킹 무기로…글로벌 보안업계 비상",
      "link": "https://www.etnews.com/20261221000001",
@@ -52,30 +70,12 @@
      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003723",
      "t": "2026-12-21T06:00:00+09:00",
      "by": "it.chosun.com"
-    },
-    {
-     "title": "보안 점검용 AI도구 '아르텍스', 전세계 해킹 주무기로 변했다",
-     "link": "https://www.fnnews.com/news/202612210548501921",
-     "t": "2026-12-21T05:58:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "보안 점검용 '아르텍스', 전세계 AI 해킹 주무기로",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901885&plink=ORI&cooper=NAVER",
-     "t": "2026-12-21T05:47:00+09:00",
-     "by": "sbs.co.kr"
-    },
-    {
-     "title": "한수원 해킹 으로 직원 1만7천명 개인정보 유출",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261221053202aWt",
-     "t": "2026-12-21T05:32:00+09:00",
-     "by": "yonhapnewstv.co.kr"
     }
    ]
   },
   {
    "name": "그램 프로",
-   "count": 18,
+   "count": 16,
    "items": [
     {
      "title": "16형 노트북 '1kg의 벽' 깼다…CES서 'LG 그램 프로 AI 2027' 공개",
@@ -111,7 +111,7 @@
   },
   {
    "name": "비대면 진료",
-   "count": 16,
+   "count": 15,
    "items": [
     {
      "title": "비대면 진료 24일부터 달라진다…약 처방 기간과 건강보험 적용 기준은...",
@@ -142,42 +142,6 @@
      "link": "https://www.slist.kr/news/articleView.html?idxno=791157",
      "t": "2026-12-20T16:50:00+09:00",
      "by": "slist.kr"
-    }
-   ]
-  },
-  {
-   "name": "LG전자",
-   "count": 20,
-   "items": [
-    {
-     "title": "LG전자, 16형 노트북 '1kg 벽' 깼다… 990g 그램 프로 CES서 공개",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364749",
-     "t": "2026-12-20T21:04:00+09:00",
-     "by": "biztribune.co.kr"
-    },
-    {
-     "title": "[CES 2027] LG전자, 990g 초경량 16형 대화면 '2027 LG 그램 프로' 공개",
-     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134946",
-     "t": "2026-12-20T20:46:00+09:00",
-     "by": "efnews.co.kr"
-    },
-    {
-     "title": "류재철의 LG전자, '990g' 16인치 노트북 …'LG 그램 프로' 내달 출시",
-     "link": "http://www.paxetv.com/news/articleView.html?idxno=289879",
-     "t": "2026-12-20T20:36:00+09:00",
-     "by": "paxetv.com"
-    },
-    {
-     "title": "LG전자, 1kg 미만 16형 '그램' 공개…온디바이스 AI 강화",
-     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213387",
-     "t": "2026-12-20T20:20:00+09:00",
-     "by": "lcnews.co.kr"
-    },
-    {
-     "title": "LG전자, CES서 990g 16형 노트북 공개...'엑사원 3.5' 기반 온디바이스 A...",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448941",
-     "t": "2026-12-20T19:20:00+09:00",
-     "by": "econonews.co.kr"
     }
    ]
   },
@@ -214,6 +178,42 @@
      "link": "https://view.asiae.co.kr/article/2026122106001487159",
      "t": "2026-12-21T06:00:00+09:00",
      "by": "view.asiae.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "보안",
+   "count": 19,
+   "items": [
+    {
+     "title": "보안 점검용 AI 도구 '아르텍스' 확산…60개국 290여곳 해킹당해",
+     "link": "https://view.asiae.co.kr/article/2026122106102793202",
+     "t": "2026-12-21T06:10:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "보안 점검용 AI 도구가 해킹 무기로…글로벌 보안업계 비상",
+     "link": "https://www.etnews.com/20261221000001",
+     "t": "2026-12-21T06:04:00+09:00",
+     "by": "etnews.com"
+    },
+    {
+     "title": "2차 인증도 뚫렸다…4대銀 보안 사각지대 된 ‘외부 업무시스템’ [금융...",
+     "link": "https://www.fntimes.com/html/view.php?ud=2026121817202674865e6e69892f_18",
+     "t": "2026-12-21T06:02:00+09:00",
+     "by": "fntimes.com"
+    },
+    {
+     "title": "보안 점검용 AI도구 '아르텍스', 전세계 해킹 주무기로 변했다",
+     "link": "https://www.fnnews.com/news/202612210548501921",
+     "t": "2026-12-21T05:58:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "보안 점검용 '아르텍스', 전세계 AI 해킹 주무기로",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901885&plink=ORI&cooper=NAVER",
+     "t": "2026-12-21T05:47:00+09:00",
+     "by": "sbs.co.kr"
     }
    ]
   }

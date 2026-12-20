@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-21 06:10 (한국 시간)
+갱신: 2026-12-21 06:26 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '39세' 스테파니♥'62세' 브래디 앤더슨, 공항서 입맞춤·포옹 '달달' (기사 4건) https://news.nate.com/view/20261220n14524
 - '아가씨' 히데코 아역, 이렇게 컸다고? 중단발·몽환미 장착한 21살 근... (기사 1건) https://news.nate.com/view/20261220n14746
@@ -8,13 +8,13 @@
 - "자꾸 벗는다" 유이, '체지방률 19%' 비키니 몸매 자신감 (기사 1건) https://news.nate.com/view/20261220n12564
 - "루이비통 경호원 5명 붙어"…정영주 '재혼황후' 신민아 왕관 무려 '30억' ... (기사 3건) https://news.nate.com/view/20261220n14436
 - 연예인 자녀 벼슬이었네…이지혜 딸, 리센느와 합동무대 '갑론을박'[SC이... (기사 2건) https://news.nate.com/view/20261220n07448
-- 리센느 원이, '안원잘부' 장기 휴방 돌입 "스케줄 多…휴식 필요" 울컥 (기사 4건) https://news.nate.com/view/20261220n13449
+- 리센느 원이, '안원잘부' 장기 휴방 돌입 "스케줄 多…휴식 필요" 울컥 (기사 5건) https://news.nate.com/view/20261220n13449
 - '보검매직컬2' 박보검, 첫 어린이 펌 시술…"소이증 앓아" 사연에 '뭉클' ... (기사 3건) https://news.nate.com/view/20261220n13789
-- 배우 한수아, '복면가왕' 아쉽게 탈락…"카리나·예나·류진과는 사우나 절... (기사 1건) https://news.nate.com/view/20261220n13404
+- 배우 한수아, '복면가왕' 아쉽게 탈락…"카리나·예나·류진과는 사우나 절... (기사 2건) https://news.nate.com/view/20261220n13404
 - '개아빠' 조승우, 개 유치원 학비 질문에 "옷 좀 덜 사 입으면 돼. 일하는 ... (기사 1건) https://news.nate.com/view/20261220n13137
 - [단독]유재석도 처음…35년 만에 당일 녹화 취소했던 '틈만나면' 시즌5 종... (기사 1건) https://news.nate.com/view/20261220n12799
 - 전청조와 똑같이 생긴 쌍둥이 동생 전창조 누구?…"사기 수법 중 하나" (기사 2건) https://news.nate.com/view/20261220n07178
-- 공효진, 10세 연하 남편 케빈오 품에 안겨…행복한 신혼 일상 [N샷] (기사 2건) https://news.nate.com/view/20261220n12575
+- 공효진, 10세 연하 남편 케빈오 품에 안겨…행복한 신혼 일상 [N샷] (기사 3건) https://news.nate.com/view/20261220n12575
 - 김남길·박보영도 울었다…윤경호, 핑계고 만장일치 대상에 '오열' [종합] (기사 2건) https://news.nate.com/view/20261220n05635
 - 김우빈 감격의 첫 승…양동근, 에이스 父로 등장 '빌런 예고' ('기프트') [... (기사 1건) https://news.nate.com/view/20261220n14636
 - 이게 웬 '뷔' 떡이야? BTS 뷔, 정국x제이홉과 청계천 한복판 등장 (기사 2건) https://news.nate.com/view/20261220n14406
@@ -23,6 +23,8 @@
 - "곧 결혼 발표한다?" "정유미 내년 43세" 7년째 강타와 연애…두 사람 무슨... (기사 1건) https://news.nate.com/view/20261220n09720
 
 ## 최근 연예 기사
+- "하루 예약 전화만 100통"…`흑백2` 김성운, 3개월 치 만석 찍은 역대급 파급력 [사당귀] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MRVhIUmhhTnBQcHE2MG1PZC1lUFZEZ1h6bXZzbTUwS05wVXB1NmwzQkhWNTNwZlZDWmhqYmM5R1RYdHRKcURuNWRoalVoNEtQcXo1Tkd0dURua3JaN3FrN1VOX2Vtdw?oc=5
+- 김종국 결혼식 초대 못 받은 피해자 또 나왔다..김지민 "친하다 생각했는데.." 서운 (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wQm1NRjhFZktSWVdkUTJqOGNoQjlaMTVKTG5McEV5dk9hVVR0bVUtOVM0SkEwOXMyMVpNWGlnc3kzRU5maGJOOXBySkdlcUJocjg4VQ?oc=5
 - 주연 배우 나이차만 23세...첫방 전부터 도파민 터진 '한국 드라마' (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yVVNtMHZUN2NKbHJWMEYxWGVGelE5VkU1Rm1RTVhQU1ZXSXZMMVJVR053V0RuRzZZNTVhckJFVlFiWWZzSzA1NVoyRDZRNDVwa1hpWU1n?oc=5
 - '방관 논란' 31기 영자, ♥미스터나와 열애 고백 "어쩌다보니 11살 연상 만나" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxQb3JoMFVDQXhMc0tJZjktTlJUc3dkbUhxSDZBNDVUQ0o4TDdNSVVnTVRTU2lQYkpkZk1jRDFtZ3lac3dDTHBNdlZZUndQbk5sWXFqb1FEcjVMSTU2N2VZNzBHTkMzX2ktRk00YThfSS1ValJ5N0F4Ui1zN0I0ZHpPODR2OTA?oc=5
 - "내 딸 '연예대상' 무대, 예능으로 봐라" 이지혜 논란 속.."단 1번의 기회" 리센느 원이 눈물 [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE8tX0xRVTlRcFpVdHRaX0l1cGlDYk5XbThhTkVOMEplWExQbVdCcGxyS1A5Nl9vTVRQc3RrQ0NxZzVQWnBTOEw0WVk0ckpyZWpSdXdqYVh0LWQybzdBR0E5ZHB2WS0zV01wZWE1QjZhWHFMUUk?oc=5
@@ -33,6 +35,7 @@
 - 톱배우 2명 동시 출격… 첫방도 전에 난리 난 ‘초호화’ 캐스팅 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JYkxZamVCVzVHcmNHNzl4cEg3OFFLVURNMDBCamkyMVk4NzYyOVFVM2pzeE8wTWtzTzc1QzZhQTNMRDFPUU00eWx2empLdXBIWHJwVkh3?oc=5
 - “셋이 드라마 찍어라”..안은진·이상이·심은경, 축하무대 화제 속 ‘연습’ 비화 공개 (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVeGNFRFMxbkQ2dG1zbnZobGpSMEVDejFDYmdWVHJWNy1zZUtFem9ST0xxc25INFFRSklaRlNSUkc4N29QbEVFdzhaX3ZmMGFKd0N6Rw?oc=5
 - MBC 작정했네… 첫방 4일 앞두고 벌써 반응 터진 ‘한국 드라마’ (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uX09QNFkyRm9wZ2RoazFmRWdlRE02RGgyZkg2ZWZ3OGJRVjA4OTkzUVlKU2F4MWFSd1NLdDlsVTBZbkZockFoU01XdmE1N3k3RldjUV9n?oc=5
+- 전청조, 남현희 마음 얻으려 박서준까지 동원…뒤늦게 드러난 진실 (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DampOZ2wyRXpGdDAyTENhU3ZabHYtdGtELXpmbmhzaERHRkdkbG91cnNGQzhGcHdJTGM1U1RZYnpxYVF3bFdpakRVaC0zYm9wUDJFUw?oc=5
 - "전적으로 동의" 손흥민 작심 공식발표, MLS 정상 오른 뮐러는 또 참지 못했다! 트로피 앞에서 직격탄…"MLS 팬들과 다시 문제가 생길 것 같다" (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE1xclRIRDIwREdHNk4zUlRBZFBvUlpJX1N0ZWsxcmpRNGxfa1lsaU9qMHI1N1M1UExpYUEtNmNDRGNkZWZKRGxKNGhFQVQyVzFpWHV3QXVWRUFHempST05VQWF5b2xDTVJPVElZdHFrazY?oc=5
 - '미우새' 스테파니, ♥브래디 앤더슨과 재회 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE1VaDV3X3ZUamVlX3VYOE93MWsxOHFodXhoeXloS0lSQVBjOFFvZEM1MTN5WXQzRUxuUnpPbkdDaVF0UFQzNzdWR0ZvSDllTGZTRjBzdkl5a3FFemNkbnNQRldiY0FYb3pXaFVMWDlKTmU5QQ?oc=5
 - 이강인이 대단한 거였다…日 축구 '20세 초신성' 최악의 소식! 발렌시아 입단 반년 만에 떠날 위기→감독 "이미 이적 요청했다" (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE1GV3FZNEFWMGNDdVZ6elF0TG90Y3VBZ2NJbWpkOG1nRzNrMkFPRHJFUVNFQXdXRTUwTWJmQ1NHMXpOSVYxSzg2b19CdkxWVUVrZ3RRLWh0M0JoTmVxR3Bkd3ZTZHdYTlRYSDBLYVduMnM?oc=5
@@ -47,9 +50,6 @@
 - 2054 시청률 土 예능 1위 '놀뭐?' '95 서울가요제 선곡 리스트 공개 (iMBC 연예) https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUczVXpZMHdRa0trbnZFSDdFWFlvbS1RclZHNFotenpTRXpzRDlveXNwT3lhT0s1Y0JwZDZDWjJycHFPN3hYY0pTLWt3cExlVC0ya2pSS2lHVnlPcExXemprNnJuWDZOUE9vVUFGVEo3WUpEUWc1YkpTT0JFZTQ5UkhuWTN0REVtX1QzOUYydw?oc=5
 - 노희경 작가 인생 드라마 필모그래피와 가슴을 울리는 명대사 해설 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xMmxGUExnYjBQTTF4eGl3bUt6SUl2NmVhd0QzSklxeU01bzJMbDlwX2p0TU5tdVJIVnlTVUF5Ty1CNHFEcmJTQWh3bw?oc=5
 - 넷플릭스 '천천히 강렬하게' 9~15화 공개…중반부 전개 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE8tX0VpSXFKRUVaQjVRZU5vRm5NVzIxbEhlYUozajhRMndrSWszT0V2RFd2b0M2YUJ5c2NxUFRmQy1CdDA4N3ctakt5UQ?oc=5
+- 아이돌 뽑듯 오디션, 100억 통장 자랑… ‘셀럽’ 된 입시 강사들, 연예인 못지않네 (조선일보) https://news.google.com/rss/articles/CBMikAFBVV95cUxNT3Rta1JtaWYtdU45azkxZjRoYV9xbmJ3emN4SHB5RktKZFdvZFhNUEotV1JWWndQaG5Tamp3d042ZGNWV3hxWElLdHhhWndaeVRSdHhZYXFRV2FjQXp6VXd2dVhMTTZCRE94b2E5ZkRabGZ1YzZCSHFkemk5QWhKZlZ6Y2VETnE4US0yXzJMamo?oc=5
 - '신의 구슬' 안보현 쓰러진 사이…윤균상, 수현에 집착 선언 (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE9WMmVTZ19SZmp4TTVUMFNteFg0ZDFDX2Fxd1c2ekRtVTAxNUZlRDVPWGV3b0Z2S184T0I0eHBNYVU3YWdUdTJWd0tLcE1HaFlSbUhpZTdlNVNTZXExNF9oQkZXNl80SEtzZ1E?oc=5
 - 롯데 김현우, 전라도 뺀 영상 ‘좋아요’…비하 의혹 (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE11NEJVMEdhQ2UwZ3lJbTdOZ0w4Y2VjUzRyWFNvcGNUcUtoOXN2empjMFhQMzdYSEJIRElFLTItNDhWbGxpaEs5dTdFN2JYX3h3MUNDZjNLM2lmOHdnTlNENkRRNl93dnY3WFE?oc=5
-- [여론조사on] 드라마 쉬어도 ‘박보검 천하’…2년 연속 1위, 김지원·김유정 맹추격 (ISSUE ON (이슈온)) https://news.google.com/rss/articles/CBMia0FVX3lxTFB2YkIyUXJJc05IMUI2WVo2R0o0TlBRU3dobVVkdnRncjVVX3RDQUktNnRyZjhzNUxRclJWMUpYVWE0czE4OThHYjI3SWNVN05sTy1nbVFMNTdUQ0VobHlpbl9jSmZnOVQtdDR3?oc=5
-- 티빙 드라마 '대리수능' 캠페인 영상이 재생되는 모습.[티빙 제공] (전자신문) https://news.google.com/rss/articles/CBMisgZBVV95cUxQNkxuYktZRXhaNEFucmRMWnFHQzU4SDBwX3NFUHJ3dmRiN2VjTWZNX2RwaHE5LXRSeDhWcGlKcUFfVUFybEFjb0l5STN1ckI1blQtdTV0NmowVFhKbjVIdkdqbklES0c5TmNCOVlzZEMwYmhHdnFCWG9jRXlDX3VHbW9PT1U4dzlUY0hnTmRBSFJuY1pCOEtLdm1tQ1h3ZHBoSXlaU1RkdlhvbkYzNUM2NVRvdkdOTjJsU3M3aE84d0FSbUstaDhxZWVTaXFzcEJqbFgtTjBKeXI5bnlaSFh2bjBLaE9zbERzNDdRMlFySl9TME1HOGF3QjdSeDNZYWtBdFpITm5pR3lhenQxZ3gtNXFYRXJCS1Q5cUpydEZDcVB0eGNEQXRoaU5FMnc2QkNIVU1QWGhQenpwZE9hcmJrNEh0VzBwVHBHS2RRYURZYWdsSW5iWlYydXY3YWdtdldjZDM1TkVKd2huUGxJNGtDNUtpMTg0SHZhSFJpTGVYbEV5U2FiSGozY1NDbm8zSjBaLTM5NWNIVFhxRWJsSXlKT0hHa2o0OFNJRlhkZFMzX3EwNGNQR1ZFTzBkRlFTRUNnb2puMlhOMFBVdG9xcTRkdHdkOHZpUHhId0l0dG1IUllmQnJSSUJsLVRYYVVCQnh0NnVRMnp6ODk4dXpvT2puZXRhTmdfZ0pSNlEtUVdVMFNJTXhjS1VScGlpNV9kNlFnQk4zZTU2UXFXWENVcTQ2d0lpcnN3Nzl1MzJ0LVVMZlBDNW1nTnVQTVVTY3l0c2lnX1hsMkNiUGRGZk9rWEVsUzFKRDg4TXFPQ1hBY0w5djRMazV6bmFqbERCbFhKN01OalBBRUNObVdvVnF1cUxva0FzaHNyeHFaN0p1d3kyaVp4c0V1T3A2Z2QxVG90c2N3QU84Wk5hbUMwOUNxV0loaDFWT2tTaktLSWdlbEM0d3d0dmcwMllIeTd3Q2Y3c2hPbENRekpyVDhOOTFzcnhWTXktcGhEOV9UZmVFSXRWUUpRLTNWN2V2cFJOVGVYUkNHN3pEczVZbTExZDNseE9ORnphT1k0ODRlQVJRa3RMWW1Vdw?oc=5
-- 스테파니, 23세 연상 앤더슨 공개…첫 만남 회상 (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTFBMNWlOT09FVVBQdjE0eTBwa2lsWkxDQ2dhc1plR1V2WDh4LUJ3UExXeldCZGxwZzJkTzZaV2pPWUlwTHZHcVhKRF9EZUdXY1NnS2g0SWlDcUo0Y1hqUnZEZHpDSmozVTRUWFE?oc=5
-- 모두를 깜짝 놀라게 만든 55억 베팅! 키움이 김호령에게 거액을 투자한 이유 "투수들 많이 생각했다" 무슨 말? (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFA3ZGlyTXo4WEhjWDFEMGg3ZVllcW5DVmZoRlozMG1nVXpPc1htbUw3ZTIzcmY3X0hyTDF2alM3Q0hmRTRpOGFsdTNPbFh5em52WFpPX25FU2JTVmljbkRIQ0pSZEtVV0R0RzJPYXdGUFc?oc=5

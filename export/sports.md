@@ -1,5 +1,5 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-21 06:10 (한국 시간)
+갱신: 2026-12-21 06:26 (한국 시간)
 ## 지금 화제인 선수·팀
 - **손흥민** (축구, 기사 107건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **이강인** (축구, 기사 75건) · 많이 다룬 방향: 경기 결과, 부상, 이적·계약, 대표팀
@@ -12,16 +12,16 @@
 - **이정현** (농구, 기사 12건) · 많이 다룬 방향: 대표팀, 경기 결과
 - **안세영** (기타 종목, 기사 11건) · 많이 다룬 방향: 경기 결과
 - **KLPGA** (골프, 기사 8건) · 많이 다룬 방향: 경기 결과
+- **KBO** (야구, 기사 7건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **구자욱** (야구, 기사 7건) · 많이 다룬 방향: 이적·계약
 - **김길리** (기타 종목, 기사 7건) · 많이 다룬 방향: 경기 결과
 - **쇼트트랙** (기타 종목, 기사 7건) · 많이 다룬 방향: 경기 결과
-- **엄지성** (축구, 기사 7건) · 많이 다룬 방향: 경기 결과, 이적·계약
 
 ## 지금 스포츠 이슈
-1. **삼성화재 OK저축은행** (언론사 22곳)
+1. **삼성화재 OK저축은행** (언론사 23곳)
+   - [게임노트] '왕빈 21점 돋보인 활약' 삼성화재, OK저축은행 3-0 완파하며... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378537
    - 삼성화재, OK저축은행 범실에 웃었다…정관장, SOOP 잡고 3연승 http://www.yonhapnewstv.co.kr/news/MYH20261221055726h57
    - 프로배구 삼성화재, OK저축은행 꺾고 3위 도약 http://www.hansbiz.co.kr/news/articleView.html?idxno=896376
-   - 삼성화재, OK저축은행 3-0 완파하고 남자배구 3위 도약…여자부 정관장... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436914
 2. **우승** (언론사 25곳)
    - '찬호도 없고 형우도 없고 호령이도 없다' KIA, 이들이 있을 때 우승했다... https://www.maniareport.com/view.php?ud=20261220235159330591b55a0d56_19
    - 인조 잔디 위 6.7m 버디 퍼트… 홍현지, 우승 상금 10억원 획득 https://www.chosun.com/international/international_general/2026/12/21/623XRG3CSJB2LMNX4EX6PZ7GZQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -34,7 +34,7 @@
    - 김호령, 55억에 키움행…KIA 작별 https://www.bntnews.co.kr/article/view/bnt202612210006
    - '구자욱ㆍ홍창기ㆍ김호령 이적' FA 시장, 박동원 등 미계약자 9명만 남았... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378534
    - 4년 만에 지갑 연 키움, 김호령 잡았다… 내년엔 ‘탈꼴찌’? https://www.kmib.co.kr/article/20261220501195
-5. **손흥민** (언론사 20곳)
+5. **손흥민** (언론사 19곳)
    - 손흥민 주장 체제 계속…모레노호, 세대교체보다 '안정과 경쟁' https://www.news1.kr/sports/soccer/6392830
    - [오피셜]깜짝 '공식발표', ' 손흥민 절친' 은퇴 선언 1년도 안 됐는데 초... https://www.sportschosun.com/football/2026-12-21/202612210100118890009095
    - [오피셜]'굿바이 손흥민' 라이벌 종식! J리그로 초대형 이적 터졌다…일... https://www.sportschosun.com/football/2026-12-20/202612210100118550009077
@@ -44,6 +44,11 @@
    - 이강인 69분 활약…아틀레티코, 셀타 비고 2-0 제압하고 4경기 만에 승리 https://www.topstarnews.net/news/articleView.html?idxno=16305531
 
 ## 최근 24시간 스포츠 소식
+- '미우새' 스테파니 남친, 23살 연상-엄마와 4살 차 (mediafine.co.kr) https://www.mediafine.co.kr/news/articleView.html?idxno=97171
+- [게임노트] '왕빈 21점 돋보인 활약' 삼성화재, OK저축은행 3-0 완파하며... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378537
+- [김종석의 그라운드] 18년 전 금메달 합작한 친구…마지막 백핸드도 함... (tennis.co.kr) https://www.tennis.co.kr/news/articleView.html?idxno=54519
+- KBO 선수협, 미국처럼 파업은 커녕 연봉조정도 못해…누구를 위한 단체... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1743503
+- 강원, 2027시즌 코칭스태프 선임 완료…최효진 수석 코치 (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378528
 - 김연경, 원더독스 첫 셧아웃 승리에도 쓴소리 “범실 관리 안돼”(신인... (newsen.com) https://www.newsen.com/news_view.php?uid=202612202256586110
 - 손흥민 주장 체제 계속…모레노호, 세대교체보다 '안정과 경쟁' (news1.kr) https://www.news1.kr/sports/soccer/6392830
 - 부승관, 감독 자리 차지 허세 부리더니 김연경 나타나자 쭈글 모드(신인... (newsen.com) https://www.newsen.com/news_view.php?uid=202612202256376110
@@ -69,8 +74,3 @@
 - [오피셜]깜짝 '공식발표', ' 손흥민 절친' 은퇴 선언 1년도 안 됐는데 초... (sportschosun.com) https://www.sportschosun.com/football/2026-12-21/202612210100118890009095
 - '구자욱ㆍ홍창기ㆍ김호령 이적' FA 시장, 박동원 등 미계약자 9명만 남았... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378534
 - ‘가짜 9번’ 이강인 , 시메오네의 신뢰는 진짜였다...출전율 96% 피날레 (tf.co.kr) https://news.tf.co.kr/read/soccer/2403355.htm
-- LG 이 선수 떠나면 공백 메우기 쉽진 않은데…'사실상 마지막 대어급' 6... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553800147
-- "좋은 플레이도 있었지만 때론 지나치게 볼 끌었다"… 이강인 평가한 현... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315053
-- 톱배우 2명 동시 출격… 첫방도 전에 난리 난 ‘초호화’ 캐스팅 한국 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183969
-- 이정효 감독도 지켜봤다…맨체스터 유나이티드 꼴찌 크리스마스 대재앙... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102583
-- [스타in수원] 승부처에서 포효하는 베테랑 조커 서재덕...한국전력 선두... (newspim.com) https://www.newspim.com/news/view/20261219000058

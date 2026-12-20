@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-21 06:10 (한국 시간)
+갱신: 2026-12-21 06:26 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 144건) · 많이 다룬 방향: 추천, 주의
 - **난방** (계절 살림, 기사 52건) · 많이 다룬 방향: 절약, 주의, 추천
@@ -33,6 +33,8 @@
 - 할인행사: 블프, 넾다세일, 십일절
 
 ## 최근 리빙 소식
+- [파워인터뷰] 유정훈 한국도로공사 사장 “고속도로, 에너지와 데이터 ... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612171724090210874
+- "65세면 버스 무료야?"…'모두의 AI' 생활밀착형 질문엔 달랐다 (news1.kr) https://www.news1.kr/it-science/cc-newmedia/6392003
 - 우리의 뇌는 정리 를 싫어할까요? (abcn.kr) https://www.abcn.kr/news/articleView.html?idxno=95824
 - 전남광주 여수농협, 복지시설에 김장 김치·쌀 나눔 (nongmin.com) https://www.nongmin.com/article/20261218500558
 - 김장 배추시장 ‘꽁꽁’…수출로 돌파구 찾나 (nongmin.com) https://www.nongmin.com/article/20261218500623
@@ -51,5 +53,3 @@
 - 원광대병원, 저소득층 등 김장 김치 3,700kg 전달 (jtv.co.kr) https://jtv.co.kr/news/article.php?id=72784
 - 울진군, 상수도 미공급 42개 마을 수도시설 전기 ·통신 요금 지원 (kbmaeil.com) https://www.kbmaeil.com/article/20261220500729
 - 박경혜, 보증금 1000만원에 월세 61만원 새집…집주인에 사과한 이유 (tenasia.co.kr) https://www.tenasia.co.kr/article/2026122013964
-- “지방 태우려” 겨울에도 난방 안 틀었는데… 학술지에 실린 ‘의외의... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801920.html
-- [위키 꿀팁 ] '골판지'에 홈 두 개 내 보세요…내년 전구 엉킬 일이 사라... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184847

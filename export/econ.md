@@ -1,11 +1,11 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-20 10:10 (한국 시간)
+갱신: 2026-12-20 11:08 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 28곳)
-   - 고속도로·CTX·청주공항…거창한 국가 계획 감당할 수 있나 https://www.asiatoday.co.kr/kn/view.php?key=20261220010007935
-   - 도로 건설에 전국 첫 도민 펀드 유치...용인~광주 고속 화 도로 2034년 완공 https://www.hankookilbo.com/news/article/A2026122008560001507?did=NA
-   - 가평 교통망 ·안전 예산 '겹경사'…가평~원주 고속도로·국도75호선 반영... http://www.breaknews.com/1261938
-2. **부동산 호재** (언론사 11곳)
+   - 예천군, 신도청 외곽 도로 개통 …교통 분산·접근성 개선 기대 https://www.kbsm.net/news/view.php?idx=546678
+   - 인천 검단 '드림로~원당대로' 연결 도로 21일 개통 https://www.asiatoday.co.kr/kn/view.php?key=20261220010008063
+   - 용인~광주 도로 , 정부 심의 통과가 끝 아니다…동남부 교통난 해소 속도... https://www.joongdo.co.kr/web/view.php?key=20261219010006768
+2. **부동산 호재** (언론사 10곳)
    - 고성군의회, KTX 역세권 ·읍 구간 지하·교량화 촉구 https://www.idomin.com/news/articleView.html?idxno=2022567
    - [정비사업탐방] 노량진뉴타운 최대어 '1구역' 이주 막바지…49층·3103가... https://www.m-i.kr/news/articleView.html?idxno=2032838
    - 재개발 ‘1+1 분양’ 곳곳서 진통…노량진4구역 정족수 논란 https://www.metroseoul.co.kr/article/20261220500008
@@ -13,34 +13,34 @@
    - 행정안전부 장관, 대전 대덕구 숙박시설 화재 관련 긴급 지시 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794572&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-19&endDate=2026-12-19&srchWord=&period=
    - 윤봉길의사암장지 안내판 훼손 관련 https://www.korea.kr/briefing/actuallyView.do?newsId=148978357
    - 한미 정상, 조선협력 의지 재확인…이 대통령 "핵잠·원자력 협의 가속" 당부 https://www.korea.kr/news/policyNewsView.do?newsId=148978355
-4. **월급·생활 속 경제** (언론사 17곳)
-   - ‘ 월급 자투리 모았어요’…롯데마트, 기부금 나눔 행사 진행 https://www.sedaily.com/article/20128800?ref=naver
-   - 월급 끝전 모아 이웃에 온기…롯데마트, 취약계층 250가구 지원 https://www.etnews.com/20261220000033
-   - 여수광양항만공사, 노사 15년째 무분규 임금협약 https://www.newsfreezone.co.kr/news/articleView.html?idxno=725264
-5. **코스피** (언론사 24곳)
-   - 코스피 죽쑤는데 금융·전력·조선 내달리는 이유 https://www.mk.co.kr/article/12238502
-   - ' 코스피 ' 산타 랠리 오나…23일 美 PCE가 운명 가른다 https://economist.co.kr/article/view/ecn202612200003
-   - [국내증시 전망] 외국인 12조원 팔고도 코스피 반등…삼성전자·SK하이닉... https://www.topstarnews.net/news/articleView.html?idxno=16305140
-6. **실업 급여** (언론사 11곳)
+4. **월급·생활 속 경제** (언론사 18곳)
+   - " 생활비 없어서"…진천서 빈집 들어가 귀금속 29점 훔친 2명 검거 https://www.news1.kr/local/sejong-chungbuk/6392686
+   - 대구시, 내년 저소득 가구 주거 안정 강화…주거 급여 20% 증액 https://www.munhwa.com/article/11639963?ref=naver
+   - 세종시 청년 22명 겨울방학 공직 체험…생활임금 181만원 https://www.ccdailynews.com/news/articleView.html?idxno=2457552
+5. **실업 급여** (언론사 12곳)
+   - 실업 급여 수급자 3명 중 1명 60세 이상…17년 새 6.7배↑ https://www.dailian.co.kr/news/view/1729500/?sc=Naver
+   - “실업 급여 , 청년들이 챙기는 거 아니었어?”…수급자 3명 중 1명은 60세... https://www.mk.co.kr/article/12238508
    - 실업 급여 수급자 3명 중 1명은 60세 이상 https://biz.sbs.co.kr/article_hub/20000353902?division=NAVER
-   - 실업 급여 수급자 3명 중 1명은 고령층…17년 새 6.7배↑ https://www.edaily.co.kr/News/Read?newsId=01302166645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - 실업 급여 받는 3명 중 1명은 60세 이상···고령층 수급자 17년 새 6.7배 https://www.seoulfn.com/news/articleView.html?idxno=646273
-7. **인상** (언론사 19곳)
-   - 실손보험료 내년 8~9% 인상 전망… 車보험도 추가 인상 저울질 https://www.newsway.co.kr/news/view?ud=2026122010033406448
-   - 인천교육청, 2027년 무상급식 단가 3% 인상…2906억원 투입 https://www.shinailbo.co.kr/news/articleView.html?idxno=5097080
-   - [금융 포커스] 실손 10조 적자·車보험 손익분기점 초과…보험료 인상,... https://www.moneystorm.kr/news/articleView.html?idxno=9813
-8. **롯데마트** (언론사 13곳)
-   - 롯데마트,'끝전기부금 나눔 행사'로 지역사회 온기 전달 https://www.shinailbo.co.kr/news/articleView.html?idxno=5097092
-   - ‘ 월급 자투리 모았어요’…롯데마트, 기부금 나눔 행사 진행 https://www.sedaily.com/article/20128800?ref=naver
-   - 월급 끝전 모아 이웃에 온기…롯데마트, 취약계층 250가구 지원 https://www.etnews.com/20261220000033
-9. **외국인** (언론사 15곳)
+6. **인상** (언론사 23곳)
+   - 내년 실손보험료 평균 8~9% 오른다…자동차보험 인상도 '만지작' https://www.gukjenews.com/news/articleView.html?idxno=3787348
+   - 내년 실손보험료 8∼9% 인상 전망…자동차보험도 추가 인상 추진 https://www.econovill.com/news/articleView.html?idxno=761583
+   - 3년째 실손보험료 인상 폭탄...내년 실손보험료 8∼9% 인상 예상 https://www.smarttoday.co.kr/ko-kr/articles/114772
+7. **코스피** (언론사 20곳)
+   - [겨울엔 이거지] 코스피 '산타'는 결국 '파란 눈' https://www.dailian.co.kr/news/view/1729289/?sc=Naver
+   - 삼성·SK가 쏟아부은 '자사주 89조'...그래서 코스피 언제 오르나 https://www.fnnews.com/news/202612201013398269
+   - 산타랠리 기다리는 코스피…美 11월 PCE가 최대 분수령 https://news.tf.co.kr/read/economy/2403242.htm
+8. **외국인** (언론사 15곳)
+   - 외국인 매도세 받아낸 기타법인…올해 순매수 90조원 눈앞 https://www.ajunews.com/view/20261220105108768
+   - 외국인 11거래일째 '팔자'…내년 증시도 최대 변수 http://www.yonhapnewstv.co.kr/news/MYH20261220103515bCX
    - [국내증시 전망] 외국인 12조원 팔고도 코스피 반등…삼성전자·SK하이닉... https://www.topstarnews.net/news/articleView.html?idxno=16305140
-   - 12조원 팔고도 멈추지 않는 외국인…내년 증시도 ‘살얼음판’ https://biz.chosun.com/stock/stock_general/2026/12/20/DBWXL2PVCJHMZEI3PV5VAEAYTI/?utm_source=naver&utm_medium=original&utm_campaign=biz
-   - 외국인 올해 230조 던질 때… 코스피 , 자사주로 버텼다 https://www.edaily.co.kr/News/Read?newsId=01256246645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-10. **은행** (언론사 14곳)
-   - 외국계 은행 선물환 한도 완화 1년⋯ SC제일 95% 늘고, 씨티 85% 줄었다 https://www.etoday.co.kr/news/view/2662710
-   - 내년 은행 대출 숨통 트이나···5대 은행 올해 총량 목표 21.7% 미달 https://www.seoulfn.com/news/articleView.html?idxno=646275
-   - 집값 꺾여도 대출규제 유지…새해 은행 문턱은 낮아질 듯 https://www.kmib.co.kr/article/20261220500086
+9. **새해** (언론사 14곳)
+   - 새해 은행 대출 문턱 낮아질 듯… 내년 가계대출 증가율 3% 안팎 전망 https://www.chosun.com/economy/stock-finance/2026/12/20/PFJIIZGUG5F7FNV6KDCS4DCKOM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+   - 새해 은행 가계대출 한도 재설정…"연초 대출 숨통 트일 듯" http://www.ftoday.co.kr/news/articleView.html?idxno=372448
+   - 새해 대출 숨통트여도 고금리에 실수요자 '이중고' https://www.straightnews.co.kr/news/articleView.html?idxno=318128
+10. **노후자금 부족** (언론사 7곳)
+   - "韓중장년층 62세 때 은퇴하면 10명 중 6명 노후자금 부족" http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261220.99099006408
+   - 62세 은퇴하면 10명 중 6명 노후자금 부족…여성은 남성의 2배 https://www.shinailbo.co.kr/news/articleView.html?idxno=5097129
+   - 韓 62세 은퇴하면 10명 중 6명 노후자금 부족...ADB “연금 강화 필요” https://www.chosun.com/economy/economy_general/2026/12/20/L5ICSLU5CFEBPPZQFLX6JX2OGU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 
 ## 신청 마감 임박
 - [정부 주요 일정] 경제·사회부처 주간 일정 (12월 21일 ~ 12월 25일) (마감 2026-12-25) https://www.etoday.co.kr/news/view/2663025
@@ -50,33 +50,33 @@
 - 버팀목 전세자금대출 기본 금리 연 1.9~3.5%…일반·청년·신혼부부 한도... (마감 2027-03-05) https://www.cbci.co.kr/news/articleView.html?idxno=637481
 
 ## 최근 24시간 소식
-- 처방할 때 품절 여부부터 확인…英 의약품 수급관리의 진화 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424620
-- 외국계 은행 선물환 한도 완화 1년⋯ SC제일 95% 늘고, 씨티 85% 줄었다 (etoday.co.kr) https://www.etoday.co.kr/news/view/2662710
-- 새벽마다 깨우는 고양이, 하루 급여 량 나누고 시간 고정 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=426158
-- 코스피 죽쑤는데 금융·전력·조선 내달리는 이유 (mk.co.kr) https://www.mk.co.kr/article/12238502
-- 실업 급여 수급자 3명 중 1명은 60세 이상 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000353902?division=NAVER
-- 내 돈 결산 뱅크샐러드·상생 결산 카카오페이…케이크 쏜 네이버페이,... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2032952
-- 국민성장펀드 1호 태양광 떴다…우리은행, ‘해남 태양광’ 5천819억 금... (globalepic.co.kr) https://www.globalepic.co.kr/view.php?ud=2026122010042654267cc35ccc5c_29
-- 한울반도체 12%대 상승…MLCC 관련주 희비 갈려 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=637828
-- 인천시, 시민대토론회 열어 250여명 참여, 내년 시정 열띤 논의 (vop.co.kr) https://vop.co.kr/A00001698169.html
-- 인천시, 시민참여 대토론회… 2027년 시정 방향 논의 (businesskorea.co.kr) https://www.businesskorea.co.kr/news/articleView.html?idxno=284201
-- 롯데마트,'끝전기부금 나눔 행사'로 지역사회 온기 전달 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5097092
-- 실손보험료 내년 8~9% 인상 전망… 車보험도 추가 인상 저울질 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026122010033406448
-- [단독] ‘오바마 경제멘토’ 모리스 옵스펠드 “한은 이전하면 글로벌 ... (sedaily.com) https://www.sedaily.com/article/20128801?ref=naver
-- 신현송의 물가전쟁…韓·美 ' 금리 ' 더 오르나 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7199481
-- 65세엔 얼마, 80세엔 얼마?… 내 연금 수령액 한눈에 확인하는 방법 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183441
-- 공시가격 안 올라도 향후 5년간 종부세 5조원 이상 증가 (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12333872?influxDiv=NAVER
-- ‘ 월급 자투리 모았어요’…롯데마트, 기부금 나눔 행사 진행 (sedaily.com) https://www.sedaily.com/article/20128800?ref=naver
-- 경북도 복지·보건 혁신, 도민 삶의 새 시대 연다 (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=318126
-- 與 일각 '새벽배송 규제' 검토 부정적…"기사 대다수 반대" "섣부른 정책 ... (newsis.com) https://www.newsis.com/view/NISX20261220_0003916242
-- 인천교육청, 2027년 무상급식 단가 3% 인상…2906억원 투입 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5097080
-- '반도체 천수답 경제' 또 확인해 준 한미 증시 … 美 산타랠리에도 韓 ... (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/20/2026122050022.html
-- 영종구 첫 본예산 4851억원 확정…사회복지에 2384억원 투입 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5097082
-- 국민의힘 경기도당 "집값 잡겠다더니 도민 재산권 옥죄기" (gg.newdaily.co.kr) https://gg.newdaily.co.kr/site/data/html/2026/12/20/2026122050021.html
-- "샤넬도 한국이 더 싸네"…돌아온 면세점 쇼핑족 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000353901?division=NAVER
-- 평택시·민주당 평택갑, 당정협의회 개최…지역 현안 공동 대응 (gg.newdaily.co.kr) https://gg.newdaily.co.kr/site/data/html/2026/12/18/2026121850312.html
-- AI 해킹 넉 달 새 91배로… 전산망 멈출까, 협상가까지 구해 둔 CEO들 (chosun.com) https://www.chosun.com/economy/int_economy/2026/12/20/B7NIRKY64BHGVCTKTNHCNM54OI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 내년 은행 대출 숨통 트이나···5대 은행 올해 총량 목표 21.7% 미달 (seoulfn.com) https://www.seoulfn.com/news/articleView.html?idxno=646275
-- 수도, 서울 민심 부글부글 … 민생 꺾이고, 정치 분쟁만 남았다 [긴급진... (newdaily.co.kr) https://www.newdaily.co.kr/site/data/html/2026/12/18/2026121850201.html
-- "1인 10~30만원 드려요" 2027 설 민생 지원금 전 국민 지급 있을까 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3787313
-- 1988년생 아파트 두 달 새 1억2천만 원 껑충…인천 원도심 구축에 돈 몰... (kyeonggi.com) https://www.kyeonggi.com/article/20261217580458
+- 성동구, 2027년 주요 사업비 약 25억 9000만원 감액 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/2026/12/20/20261220500024?wlog_tag3=naver
+- 자녀 명의 펀드에 정부가 연 120만원…연 200만원 19년 넣으면 7,000만원... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=637883
+- 외국인 매도세 받아낸 기타법인…올해 순매수 90조원 눈앞 (ajunews.com) https://www.ajunews.com/view/20261220105108768
+- 내년 실손보험료 평균 8~9% 오른다…자동차보험 인상도 '만지작' (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3787348
+- 신한카드, '에이전틱 AI 얼라이언스' 과기부총리 표창 수상...의미는? (choicenews.co.kr) http://www.choicenews.co.kr/news/articleView.html?idxno=174185
+- 이개호 의원, 민주당 국감 우수의원 3년 연속 선정 (sportsseoul.com) https://www.sportsseoul.com/news/read/1657702?ref=naver
+- "서울 집값 결국 꺾였다"…민간 통계도 97주 만에 하락 전환 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=516027
+- 대구 달성군, 내년 본예산 1조1695억원 확정…역대 최대 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261220010007962
+- 내년 실손보험료 8∼9% 인상 전망…자동차보험도 추가 인상 추진 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761583
+- [순방 결산]李, 트럼프와 회담·G20·페루 경제외교 등 숨가쁜 행보…올... (newsis.com) https://www.newsis.com/view/NISX20261218_0003914121
+- 3년째 실손보험료 인상 폭탄...내년 실손보험료 8∼9% 인상 예상 (smarttoday.co.kr) https://www.smarttoday.co.kr/ko-kr/articles/114772
+- 실손보험료 인상 압박 커진 보험업계…자동차보험도 고심 (mediapen.com) https://www.mediapen.com/news/view/1146048
+- 달성군, 내년 본예산 1조1695억원…올해보다 1.1% 증가 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1437256
+- [서울on]글항아리에서 모티브까지…쇼츠적 욕망과 반지성의 우울 (seoul.co.kr) https://www.seoul.co.kr/news/editOpinion/column/Journalist-perspective/2026/12/20/20261220500021?wlog_tag3=naver
+- 내년 대출총량 증가율 3~4% 예상…총량규제 개선검토 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122011055284668
+- [민생 현장] 홈플러스 67개 점포 휴업 3주 넘어…직원·입점 상인·농가... (kor.theasian.asia) http://kor.theasian.asia/archives/426695
+- 최현덕 남양주시장, '공유주택' 제도화 나선다…100만 도시 주거정책 새... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155852
+- 건강보험에도 의료비 부담 커졌다…입원 가구 12.1% '재난적 의료비' (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424622
+- "주민 삶 중심 정책 입증"…광주 광산구, 복지행정 11관왕 '쾌거' (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000095297
+- 연금저축, 받을 돈 달라질 수 있다…가입·수령 때 주의할 점 (consumuch.com) https://www.consumuch.com/news/articleView.html?idxno=79628
+- 조국 “조희대 실정 민생 메가프로젝트로 만회하자” (mk.co.kr) https://www.mk.co.kr/article/12238517
+- 종부세 개편에 개인 주택 보유세 부담 5조원 이상 늘어난다 (seoulfn.com) https://www.seoulfn.com/news/articleView.html?idxno=646278
+- 안보문서 개정에 日 전국에서 항의 시위 물결 (newsis.com) https://www.newsis.com/view/NISX20261220_0003916281
+- 보험업계, 내년에도 '첩첩산중'…성장 둔화·자본관리 부담 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261218500232
+- "韓중장년층 62세 때 은퇴하면 10명 중 6명 노후자금 부족" (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261220.99099006408
+- [국제 이슈 돋보기] 2026년 유럽 안보정세의 분석과 평가 ② (kookbang.dema.mil.kr) https://kookbang.dema.mil.kr/newsWeb/20261221/1/ATCE_CTGR_0020010011/view.do
+- [여의도풍향계] '한준호 돌파'에 지지율 추락…역대 정권 돌아보니 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261219153813NQO
+- 똑같이 5억 모아 은퇴했는데…10년 뒤 2억 넘게 차이 난 이유 (hankyung.com) https://www.hankyung.com/article/202612148893i
+- 美 배터리 관세 변수 부상…K-배터리 업계 긴장 [위클리배터리] (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122000425352931
+- 2026년 12월 넷째 주 생태계 관련 정책 CHECK! [ 정책브리핑 , 네이처] (sisunnews.co.kr) http://www.sisunnews.co.kr/news/articleView.html?idxno=251923

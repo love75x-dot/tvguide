@@ -1,23 +1,31 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-20 10:10 (한국 시간)
+갱신: 2026-12-20 11:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 29건) · 많이 다룬 방향: 먹는 법, 에 좋은
+- **혈당** (질환·증상, 기사 28건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **수면** (운동·생활, 기사 26건) · 많이 다룬 방향: 효능
-- **독감** (질환·증상, 기사 19건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **독감** (질환·증상, 기사 18건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
-- **우유** (식품·제철, 기사 16건) · 많이 다룬 방향: 먹는 법, 효능
-- **다이어트** (운동·생활, 기사 12건) · 많이 다룬 방향: 효능, 에 좋은, 먹는 법
+- **우유** (식품·제철, 기사 14건) · 많이 다룬 방향: 먹는 법, 효능
 - **고혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용
+- **다이어트** (운동·생활, 기사 11건) · 많이 다룬 방향: 효능, 에 좋은, 먹는 법
 - **당뇨** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
-- **단백질** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법, 부작용
+- **단백질** (영양제, 기사 9건) · 많이 다룬 방향: 먹는 법, 부작용
 - **치매** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은, 부작용
 - **감기** (질환·증상, 기사 8건)
-- **걷기** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
+- **걷기** (운동·생활, 기사 7건) · 많이 다룬 방향: 효능
 - **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법
 - **코로나** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은
 - **콜레스테롤** (질환·증상, 기사 5건) · 많이 다룬 방향: 먹는 법
 
 ## 최근 24시간 건강 소식
+- 화성 만세구보건소, 방문건강 관리 3년 연속 수상 (breaknews.com) http://www.breaknews.com/1261958
+- 긴 겨울밤 출출할 때…살찔 걱정 덜어주는 건강 야식 5가지 (kormedi.com) https://kormedi.com/?p=2927916
+- 건강 보험에도 의료비 부담 커졌다…입원 가구 12.1% '재난적 의료비' (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424622
+- [청년발언대] "영양제, 많이 먹을수록 좋다(?)"…오남용은 오히려 "독" (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231310
+- 걷기 vs 달리기, 체중 감량에 더 효과 적인 운동은? (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71600
+- [단독] 압타밀·네슬레 분유 독소 사건 최종 보고서 공개… 증상 아동 1... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158591
+- 보은군농업기술센터, 농작업 안전재해 예방 분야 3관왕 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1200588
+- ㈜토리식품, 상주시치매안심센터에 팥죽 800개 기부 (kbsm.net) https://www.kbsm.net/news/view.php?idx=546668
 - 과체중 아이 '충동 억제력' 높이는 운동 …1순위는 '공놀이' (k-health.com) https://www.k-health.com/news/articleView.html?idxno=102970
 - 나이 들수록 중요한 방광 건강 …자주 먹으면 좋은 식품은? (kormedi.com) https://kormedi.com/?p=2927909
 - 구로구, 방문건강관리사업 우수기관 선정…서울시장 표창 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5097054
@@ -40,11 +48,3 @@
 - 숨차고 가슴 아픈데 단순 노화?…심장판막 질환 조기 진단 중요 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202612161715463189de3f0aa1be_7
 - 수술 흉터 주변만 불룩하다면…체중 증가 아닌 반흔탈장 의심 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01157846645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 블루베리 하루 한 컵…인지기능 관여 뇌 영역 혈류 개선 [노화설계] (donga.com) https://www.donga.com/news/Health/article/all/20261218/135224495/2
-- “추위 탓인 줄 알았는데”… 겨울철 손 통증, 질환별 증상은? [e 건강 ~쏙... (etoday.co.kr) https://www.etoday.co.kr/news/view/2662644
-- [AI 10년 전 오늘] 초중고 '독감 환자' 역대 최대…조기 방학에 청소년 ... (sisunnews.co.kr) http://www.sisunnews.co.kr/news/articleView.html?idxno=251167
-- "약 대신 맞춤 식단 먹었더니 입원 31% 뚝"… 의학계 주목한 '밥상 치료... (fnnews.com) https://www.fnnews.com/news/202612141353202344
-- 혈액검사로 항암제 투여 결정…진화하는 정밀의료 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424610
-- 2년마다 바뀌는 담뱃갑 경고그림…'도입 10년' 금연 효과는 (news1.kr) https://www.news1.kr/industry/distribution/6388019
-- 겨울이면 꼭 먹는 건데…이마트서 3kg짜리 1박스당 7000원 할인해 난리 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184053
-- [건강꿀팁] 겨울 '동상'·동창 증상, 병원에 가야 하는 기준과 위험 신호 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184718
-- 구로구, 서울시 방문건강관리사업 '우수기관' 선정 서울시장 표창 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2033132

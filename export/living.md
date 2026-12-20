@@ -1,15 +1,15 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-20 10:10 (한국 시간)
+갱신: 2026-12-20 11:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 186건) · 많이 다룬 방향: 추천, 주의
-- **난방** (계절 살림, 기사 73건) · 많이 다룬 방향: 절약, 주의, 추천
-- **전기요금** (생활비·절약, 기사 19건) · 많이 다룬 방향: 절약
-- **관리비** (생활비·절약, 기사 8건)
+- **김장** (계절 살림, 기사 184건) · 많이 다룬 방향: 추천, 주의
+- **난방** (계절 살림, 기사 71건) · 많이 다룬 방향: 절약, 주의, 추천
+- **전기요금** (생활비·절약, 기사 20건) · 많이 다룬 방향: 절약
+- **관리비** (생활비·절약, 기사 7건)
 - **동파** (계절 살림, 기사 7건)
-- **곰팡이** (청소·세탁, 기사 6건) · 많이 다룬 방향: 주의
 - **보일러** (계절 살림, 기사 6건)
 - **인테리어** (인테리어·가구, 기사 6건)
 - **트리** (인테리어·가구, 기사 6건)
+- **곰팡이** (청소·세탁, 기사 5건) · 많이 다룬 방향: 주의
 - **할인** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약, 추천
 - **난방비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약
 - **생활비** (생활비·절약, 기사 3건) · 많이 다룬 방향: 방법
@@ -33,6 +33,11 @@
 - 할인행사: 블프, 넾다세일, 십일절
 
 ## 최근 리빙 소식
+- 한국도로공사 부산경남본부, 20년째 지역사회 나눔… 김장 후원금 전달 (kukinews.com) https://www.kukinews.com/article/view/kuk202612200009?mtm_campaign=naver
+- [민생 현장] 홈플러스 67개 점포 휴업 3주 넘어…직원·입점 상인·농가... (kor.theasian.asia) http://kor.theasian.asia/archives/426695
+- [포토뉴스]쌍용C&E 동해공장, 에너지 취약계층에 따뜻한 겨울나기 지원 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261220500028
+- 수원 골목 복지망 지키는 새마을 지도자… 김장 2천 가구에 온기 전달 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261219010006772
+- 4년 넘게 '5원'에 갇힌 전기요금 연료비 연동제…상하한 확대되나 (ajunews.com) https://www.ajunews.com/view/20261220102318697
 - 얇은 이불 두 장, 똑딱단추로 한 채처럼 고정 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=426159
 - '새신랑' 장동윤, 꽃무늬 조끼에 일바지까지.. 김장 삼매경 (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-20/202612200100114280008807
 - 월급 끝전 모아 이웃에 온기…롯데마트, 취약계층 250가구 지원 (etnews.com) https://www.etnews.com/20261220000033
@@ -48,8 +53,3 @@
 - 삼성·LG, AI홈 앞세워 미 신축주택 가전 시장 공략 (sidae.com) https://www.sidae.com/article/2026121813213243549
 - 르못베이커리, 노출콘크리트 인더스트리얼 디자인 적용 카페 오픈 (segyebiz.com) http://www.segyebiz.com/newsView/20261220500397?OutUrl=naver
 - 대한건설기계안전관리원 강원영서검사소, 취약계층 난방 비 100만원 후원 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5096977
-- 건조기 속 대부분 청소 하지 않는 '이곳'…열어보고 깜짝 놀랐습니다 [위... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184385
-- 수면의 질 중시하는 소비 확산…2027년 침구 트렌드 는? (khan.co.kr) https://www.khan.co.kr/article/202612200900041
-- [호주 에너지전환] ① 대정전 딛고 재생에너지 100% 향하는 남호주 (yna.co.kr) https://www.yna.co.kr/view/AKR20261217000500002?input=1195m
-- 산업용 전기요금 인하 제주만 '제외'…정부, 지역별 차등요금제 도입 (news1.kr) https://www.news1.kr/local/jeju/6391761
-- [호주 에너지 전환 리포트]① 석탄 대신 태양·바람으로 전력 75% 채운 남... (biz.chosun.com) https://biz.chosun.com/policy/policy_sub/2026/12/20/6C25YW433RAZNCUFOWCP5BTKLY/?utm_source=naver&utm_medium=original&utm_campaign=biz

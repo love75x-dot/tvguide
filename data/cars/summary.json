@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:10:57.958871+09:00",
+ "updated": "2026-12-20T11:08:45.295243+09:00",
  "hot": [
   {
    "name": "싼타페",
@@ -31,7 +31,7 @@
   },
   {
    "name": "사이버트럭",
-   "count": 9,
+   "count": 10,
    "prev": 0,
    "rise": 3,
    "moto": false,
@@ -50,18 +50,18 @@
    ]
   },
   {
-   "name": "쏘렌토",
+   "name": "스포티지",
    "count": 4,
-   "prev": 0,
-   "rise": 3,
+   "prev": 2,
+   "rise": -6,
    "moto": false,
    "why": []
   },
   {
-   "name": "스포티지",
-   "count": 3,
-   "prev": 2,
-   "rise": -6,
+   "name": "쏘렌토",
+   "count": 4,
+   "prev": 0,
+   "rise": 3,
    "moto": false,
    "why": []
   },

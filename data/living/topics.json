@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:08:43.924805+09:00",
+ "updated": "2026-12-21T06:10:50.119324+09:00",
  "topics": [
   {
    "name": "김장",
@@ -45,11 +45,11 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 57,
+   "count": 52,
    "angles": [
     "절약",
-    "추천",
-    "주의"
+    "주의",
+    "추천"
    ],
    "items": [
     {
@@ -204,47 +204,6 @@
    ]
   },
   {
-   "name": "난방비",
-   "kind": "생활비·절약",
-   "count": 5,
-   "angles": [
-    "절약",
-    "추천"
-   ],
-   "items": [
-    {
-     "title": "4개에 단돈 1000원인데…난방비 확 줄이는 다이소 '꿀템' 정체",
-     "link": "https://www.wikitree.co.kr/articles/1184818",
-     "t": "2026-12-20T16:52:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "뽁뽁이는 창문에 '이렇게' 붙여야 되네요…난방비 아끼려면 알아두세요...",
-     "link": "https://www.wikitree.co.kr/articles/1183487",
-     "t": "2026-12-19T21:14:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "보일러 온도 올리기 전에 ‘이 버튼’ 누르세요… 난방비 금액이 달라집...",
-     "link": "https://www.wikitree.co.kr/articles/1183839",
-     "t": "2026-12-19T17:00:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "‘난방비 폭탄’ 피하려 추위를 견딘다?···따숩게 살면서 돈도 아끼...",
-     "link": "https://www.khan.co.kr/article/202612190700001",
-     "t": "2026-12-19T07:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "아버님 댁에 ‘히트펌프’ 놔드리세요…도시가스 없어도 난방비 걱정 ‘...",
-     "link": "https://www.kukinews.com/article/view/kuk202612180003?mtm_campaign=naver",
-     "t": "2026-12-18T06:02:00+09:00",
-     "by": "kukinews.com"
-    }
-   ]
-  },
-  {
    "name": "인테리어",
    "kind": "인테리어·가구",
    "count": 5,
@@ -283,43 +242,37 @@
    ]
   },
   {
-   "name": "할인",
+   "name": "난방비",
    "kind": "생활비·절약",
-   "count": 5,
+   "count": 4,
    "angles": [
     "절약",
     "추천"
    ],
    "items": [
     {
-     "title": "롯데하이마트, 난방 가전 할인 공세…집안 온기 잡는다",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318037",
-     "t": "2026-12-18T11:20:00+09:00",
-     "by": "straightnews.co.kr"
+     "title": "4개에 단돈 1000원인데…난방비 확 줄이는 다이소 '꿀템' 정체",
+     "link": "https://www.wikitree.co.kr/articles/1184818",
+     "t": "2026-12-20T16:52:00+09:00",
+     "by": "wikitree.co.kr"
     },
     {
-     "title": "롯데하이마트, 겨울철 집 안 온기 지킬 난방 아이템 할인",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=162835",
-     "t": "2026-12-18T09:26:00+09:00",
-     "by": "smartbizn.com"
+     "title": "뽁뽁이는 창문에 '이렇게' 붙여야 되네요…난방비 아끼려면 알아두세요...",
+     "link": "https://www.wikitree.co.kr/articles/1183487",
+     "t": "2026-12-19T21:14:00+09:00",
+     "by": "wikitree.co.kr"
     },
     {
-     "title": "롯데하이마트, 히터부터 중문까지 할인…'겨울 난방 템' 총출동",
-     "link": "https://www.news1.kr/industry/distribution/6391037",
-     "t": "2026-12-18T08:26:00+09:00",
-     "by": "news1.kr"
+     "title": "보일러 온도 올리기 전에 ‘이 버튼’ 누르세요… 난방비 금액이 달라집...",
+     "link": "https://www.wikitree.co.kr/articles/1183839",
+     "t": "2026-12-19T17:00:00+09:00",
+     "by": "wikitree.co.kr"
     },
     {
-     "title": "[비즈톡톡] 대용량·균일가·재고 할인… 불황에 몸집 키우는 ‘가성비...",
-     "link": "https://biz.chosun.com/distribution/channel/2026/12/18/NH6RYNWSQVHWRLIXMYMW3EJFVU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-18T06:01:00+09:00",
-     "by": "biz.chosun.com"
-    },
-    {
-     "title": "롯데하이마트, 난방 가전부터 중문·욕실 환풍기까지 겨울맞이 할인",
-     "link": "https://view.asiae.co.kr/article/2026121722072991901",
-     "t": "2026-12-18T06:00:00+09:00",
-     "by": "view.asiae.co.kr"
+     "title": "‘난방비 폭탄’ 피하려 추위를 견딘다?···따숩게 살면서 돈도 아끼...",
+     "link": "https://www.khan.co.kr/article/202612190700001",
+     "t": "2026-12-19T07:00:00+09:00",
+     "by": "khan.co.kr"
     }
    ]
   },
@@ -385,6 +338,35 @@
    ]
   },
   {
+   "name": "할인",
+   "kind": "생활비·절약",
+   "count": 3,
+   "angles": [
+    "절약",
+    "추천"
+   ],
+   "items": [
+    {
+     "title": "롯데하이마트, 난방 가전 할인 공세…집안 온기 잡는다",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318037",
+     "t": "2026-12-18T11:20:00+09:00",
+     "by": "straightnews.co.kr"
+    },
+    {
+     "title": "롯데하이마트, 겨울철 집 안 온기 지킬 난방 아이템 할인",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=162835",
+     "t": "2026-12-18T09:26:00+09:00",
+     "by": "smartbizn.com"
+    },
+    {
+     "title": "롯데하이마트, 히터부터 중문까지 할인…'겨울 난방 템' 총출동",
+     "link": "https://www.news1.kr/industry/distribution/6391037",
+     "t": "2026-12-18T08:26:00+09:00",
+     "by": "news1.kr"
+    }
+   ]
+  },
+  {
    "name": "가습기",
    "kind": "계절 살림",
    "count": 2,
@@ -421,26 +403,6 @@
      "link": "http://www.bizwnews.com/news/articleView.html?idxno=155842",
      "t": "2026-12-18T20:40:00+09:00",
      "by": "bizwnews.com"
-    }
-   ]
-  },
-  {
-   "name": "히터",
-   "kind": "계절 살림",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "[유통소식] 롯데하이마트, 히터·중문 등 겨울 난방용품 특가 판매",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124455",
-     "t": "2026-12-18T10:58:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "[뉴스워커_롯데하이마트] 히터 12만원대·전기담요 4만원대…겨울 난방 ...",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=520393",
-     "t": "2026-12-18T06:00:00+09:00",
-     "by": "newsworker.co.kr"
     }
    ]
   },
@@ -685,6 +647,20 @@
   },
   {
    "name": "세제",
+   "kind": "청소·세탁",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "“기름 튀었네…” 앞치마 얼룩은 액체 세제로 먼저 손질",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=424647",
+     "t": "2026-12-18T08:24:00+09:00",
+     "by": "vegannews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "얼룩",
    "kind": "청소·세탁",
    "count": 1,
    "angles": [],

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-21 05:08 (한국 시간)
+갱신: 2026-12-21 06:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '39세' 스테파니♥'62세' 브래디 앤더슨, 공항서 입맞춤·포옹 '달달' (기사 4건) https://news.nate.com/view/20261220n14524
 - '아가씨' 히데코 아역, 이렇게 컸다고? 중단발·몽환미 장착한 21살 근... (기사 1건) https://news.nate.com/view/20261220n14746
@@ -12,17 +12,26 @@
 - '보검매직컬2' 박보검, 첫 어린이 펌 시술…"소이증 앓아" 사연에 '뭉클' ... (기사 3건) https://news.nate.com/view/20261220n13789
 - 배우 한수아, '복면가왕' 아쉽게 탈락…"카리나·예나·류진과는 사우나 절... (기사 1건) https://news.nate.com/view/20261220n13404
 - '개아빠' 조승우, 개 유치원 학비 질문에 "옷 좀 덜 사 입으면 돼. 일하는 ... (기사 1건) https://news.nate.com/view/20261220n13137
+- [단독]유재석도 처음…35년 만에 당일 녹화 취소했던 '틈만나면' 시즌5 종... (기사 1건) https://news.nate.com/view/20261220n12799
 - 전청조와 똑같이 생긴 쌍둥이 동생 전창조 누구?…"사기 수법 중 하나" (기사 2건) https://news.nate.com/view/20261220n07178
 - 공효진, 10세 연하 남편 케빈오 품에 안겨…행복한 신혼 일상 [N샷] (기사 2건) https://news.nate.com/view/20261220n12575
 - 김남길·박보영도 울었다…윤경호, 핑계고 만장일치 대상에 '오열' [종합] (기사 2건) https://news.nate.com/view/20261220n05635
 - 김우빈 감격의 첫 승…양동근, 에이스 父로 등장 '빌런 예고' ('기프트') [... (기사 1건) https://news.nate.com/view/20261220n14636
+- 이게 웬 '뷔' 떡이야? BTS 뷔, 정국x제이홉과 청계천 한복판 등장 (기사 2건) https://news.nate.com/view/20261220n14406
 - '천천히 강렬하게' 송혜교♥공유, 예상 밖 짙은 베드신…"당황스럽긴 했는... (기사 3건) https://news.nate.com/view/20261220n06965
 - 결국 돈자랑이네 '이상화♥'강남 50배 뛴→7억 포켓몬 카드 공개 "목숨 걸... (기사 2건) https://news.nate.com/view/20261220n08700
 - "곧 결혼 발표한다?" "정유미 내년 43세" 7년째 강타와 연애…두 사람 무슨... (기사 1건) https://news.nate.com/view/20261220n09720
-- 요즘 아이돌에선 흔치 않다는 '자연산 골반' 베스티 다혜 (기사 1건) https://news.nate.com/view/20261220n01393
-- 솔비♥이규한, '14년 봉사' 보육원에 구독자 이름으로 기부 선행 '따뜻'[... (기사 3건) https://news.nate.com/view/20261220n05491
 
 ## 최근 연예 기사
+- 주연 배우 나이차만 23세...첫방 전부터 도파민 터진 '한국 드라마' (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yVVNtMHZUN2NKbHJWMEYxWGVGelE5VkU1Rm1RTVhQU1ZXSXZMMVJVR053V0RuRzZZNTVhckJFVlFiWWZzSzA1NVoyRDZRNDVwa1hpWU1n?oc=5
+- '방관 논란' 31기 영자, ♥미스터나와 열애 고백 "어쩌다보니 11살 연상 만나" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxQb3JoMFVDQXhMc0tJZjktTlJUc3dkbUhxSDZBNDVUQ0o4TDdNSVVnTVRTU2lQYkpkZk1jRDFtZ3lac3dDTHBNdlZZUndQbk5sWXFqb1FEcjVMSTU2N2VZNzBHTkMzX2ktRk00YThfSS1ValJ5N0F4Ui1zN0I0ZHpPODR2OTA?oc=5
+- "내 딸 '연예대상' 무대, 예능으로 봐라" 이지혜 논란 속.."단 1번의 기회" 리센느 원이 눈물 [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE8tX0xRVTlRcFpVdHRaX0l1cGlDYk5XbThhTkVOMEplWExQbVdCcGxyS1A5Nl9vTVRQc3RrQ0NxZzVQWnBTOEw0WVk0ckpyZWpSdXdqYVh0LWQybzdBR0E5ZHB2WS0zV01wZWE1QjZhWHFMUUk?oc=5
+- 후보 넘쳐도, 없어도 고민…지상파 3사 "연기대상" 누가 웃을까 (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JTEotaGhuMW5HYXBZOG12QUlMOFdCOGZhRjhFUDJXNnhhTU9RaFFBQkFzSGNNNjZrdDN4V01rMTdmU25YMUgyR0xZWTlCRFd0eWltNEhXdHJPYnh0YWNyeVJ3?oc=5
+- 3년 사랑도 2년 열애도 끝났다..정은채·김충재→김우석·강나언 결별 [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5tczVpZ2ZXM3JzNVpYRjhXU3pVa1lSQmlsanNSd0hxbm1jdHV2VDlfZzBhanpUR1ZxX0hvNlFKZEVaZTB5cmlDSnFUU25id2xlazFwam5sdmxseko2bkZ4ZEl6TXFsQjBUSlNSNG5zcmlid0E?oc=5
+- 블랙핑크 리사, SBS 예능 ‘비서진’서 “3국에 집 3채-페라리 3대 보유” (아세안익스프레스) https://news.google.com/rss/articles/CBMiaEFVX3lxTE50UXhXOWc0bFZsWk9wNWQ2WWpaUUpMNUcxWnR2alZQN04zM1JyWnpqU2FJUng4OXY4enlybU9uM1ZIUWljVUFYRHRscmlYN2JUc2pWdFI4MlMyOU1wRW80ZDdKYXRkaU55?oc=5
+- KIA 아차 싶었겠는데…1172이닝 중견수 놓친 것도 아쉬운데, 보상선수 없이 겨우 3.75억 건졌다 (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE9fb29zUV9zbFM1aXctYjhIV0hDY0ZjRkhLVktiU3kydmVtZnR3TW5JR1FVTmlubThZbDN5M3JnQzdXMm5aZmptSEU2SkpOOUJsVUMzcW9JbnNLZ3RWUHJSZmVNdVJOalpBZm4wZmZheTY?oc=5
+- 톱배우 2명 동시 출격… 첫방도 전에 난리 난 ‘초호화’ 캐스팅 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JYkxZamVCVzVHcmNHNzl4cEg3OFFLVURNMDBCamkyMVk4NzYyOVFVM2pzeE8wTWtzTzc1QzZhQTNMRDFPUU00eWx2empLdXBIWHJwVkh3?oc=5
+- “셋이 드라마 찍어라”..안은진·이상이·심은경, 축하무대 화제 속 ‘연습’ 비화 공개 (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVeGNFRFMxbkQ2dG1zbnZobGpSMEVDejFDYmdWVHJWNy1zZUtFem9ST0xxc25INFFRSklaRlNSUkc4N29QbEVFdzhaX3ZmMGFKd0N6Rw?oc=5
 - MBC 작정했네… 첫방 4일 앞두고 벌써 반응 터진 ‘한국 드라마’ (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uX09QNFkyRm9wZ2RoazFmRWdlRE02RGgyZkg2ZWZ3OGJRVjA4OTkzUVlKU2F4MWFSd1NLdDlsVTBZbkZockFoU01XdmE1N3k3RldjUV9n?oc=5
 - "전적으로 동의" 손흥민 작심 공식발표, MLS 정상 오른 뮐러는 또 참지 못했다! 트로피 앞에서 직격탄…"MLS 팬들과 다시 문제가 생길 것 같다" (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE1xclRIRDIwREdHNk4zUlRBZFBvUlpJX1N0ZWsxcmpRNGxfa1lsaU9qMHI1N1M1UExpYUEtNmNDRGNkZWZKRGxKNGhFQVQyVzFpWHV3QXVWRUFHempST05VQWF5b2xDTVJPVElZdHFrazY?oc=5
 - '미우새' 스테파니, ♥브래디 앤더슨과 재회 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE1VaDV3X3ZUamVlX3VYOE93MWsxOHFodXhoeXloS0lSQVBjOFFvZEM1MTN5WXQzRUxuUnpPbkdDaVF0UFQzNzdWR0ZvSDllTGZTRjBzdkl5a3FFemNkbnNQRldiY0FYb3pXaFVMWDlKTmU5QQ?oc=5
@@ -37,19 +46,10 @@
 - KIA 팬들 결국 울렸다, 'FA 이적' 김호령의 서툰 손 편지…키움이 대신 올려줬다 (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE41OFBEX0tFOVV4cUF1d3d5ZlFla3prZTdWWDdfeExzWXFSdXBlTlhtdXJ5Y29DVjFuRUVjZVhtZm9YdEo0Q3JnSmgzLUV4MV9XcTZQT2NnUml1b0FyNUZiUTBuVDlJMFE0UlMwcE1saVY?oc=5
 - 2054 시청률 土 예능 1위 '놀뭐?' '95 서울가요제 선곡 리스트 공개 (iMBC 연예) https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUczVXpZMHdRa0trbnZFSDdFWFlvbS1RclZHNFotenpTRXpzRDlveXNwT3lhT0s1Y0JwZDZDWjJycHFPN3hYY0pTLWt3cExlVC0ya2pSS2lHVnlPcExXemprNnJuWDZOUE9vVUFGVEo3WUpEUWc1YkpTT0JFZTQ5UkhuWTN0REVtX1QzOUYydw?oc=5
 - 노희경 작가 인생 드라마 필모그래피와 가슴을 울리는 명대사 해설 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xMmxGUExnYjBQTTF4eGl3bUt6SUl2NmVhd0QzSklxeU01bzJMbDlwX2p0TU5tdVJIVnlTVUF5Ty1CNHFEcmJTQWh3bw?oc=5
+- 넷플릭스 '천천히 강렬하게' 9~15화 공개…중반부 전개 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE8tX0VpSXFKRUVaQjVRZU5vRm5NVzIxbEhlYUozajhRMndrSWszT0V2RFd2b0M2YUJ5c2NxUFRmQy1CdDA4N3ctakt5UQ?oc=5
 - '신의 구슬' 안보현 쓰러진 사이…윤균상, 수현에 집착 선언 (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE9WMmVTZ19SZmp4TTVUMFNteFg0ZDFDX2Fxd1c2ekRtVTAxNUZlRDVPWGV3b0Z2S184T0I0eHBNYVU3YWdUdTJWd0tLcE1HaFlSbUhpZTdlNVNTZXExNF9oQkZXNl80SEtzZ1E?oc=5
 - 롯데 김현우, 전라도 뺀 영상 ‘좋아요’…비하 의혹 (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE11NEJVMEdhQ2UwZ3lJbTdOZ0w4Y2VjUzRyWFNvcGNUcUtoOXN2empjMFhQMzdYSEJIRElFLTItNDhWbGxpaEs5dTdFN2JYX3h3MUNDZjNLM2lmOHdnTlNENkRRNl93dnY3WFE?oc=5
 - [여론조사on] 드라마 쉬어도 ‘박보검 천하’…2년 연속 1위, 김지원·김유정 맹추격 (ISSUE ON (이슈온)) https://news.google.com/rss/articles/CBMia0FVX3lxTFB2YkIyUXJJc05IMUI2WVo2R0o0TlBRU3dobVVkdnRncjVVX3RDQUktNnRyZjhzNUxRclJWMUpYVWE0czE4OThHYjI3SWNVN05sTy1nbVFMNTdUQ0VobHlpbl9jSmZnOVQtdDR3?oc=5
 - 티빙 드라마 '대리수능' 캠페인 영상이 재생되는 모습.[티빙 제공] (전자신문) https://news.google.com/rss/articles/CBMisgZBVV95cUxQNkxuYktZRXhaNEFucmRMWnFHQzU4SDBwX3NFUHJ3dmRiN2VjTWZNX2RwaHE5LXRSeDhWcGlKcUFfVUFybEFjb0l5STN1ckI1blQtdTV0NmowVFhKbjVIdkdqbklES0c5TmNCOVlzZEMwYmhHdnFCWG9jRXlDX3VHbW9PT1U4dzlUY0hnTmRBSFJuY1pCOEtLdm1tQ1h3ZHBoSXlaU1RkdlhvbkYzNUM2NVRvdkdOTjJsU3M3aE84d0FSbUstaDhxZWVTaXFzcEJqbFgtTjBKeXI5bnlaSFh2bjBLaE9zbERzNDdRMlFySl9TME1HOGF3QjdSeDNZYWtBdFpITm5pR3lhenQxZ3gtNXFYRXJCS1Q5cUpydEZDcVB0eGNEQXRoaU5FMnc2QkNIVU1QWGhQenpwZE9hcmJrNEh0VzBwVHBHS2RRYURZYWdsSW5iWlYydXY3YWdtdldjZDM1TkVKd2huUGxJNGtDNUtpMTg0SHZhSFJpTGVYbEV5U2FiSGozY1NDbm8zSjBaLTM5NWNIVFhxRWJsSXlKT0hHa2o0OFNJRlhkZFMzX3EwNGNQR1ZFTzBkRlFTRUNnb2puMlhOMFBVdG9xcTRkdHdkOHZpUHhId0l0dG1IUllmQnJSSUJsLVRYYVVCQnh0NnVRMnp6ODk4dXpvT2puZXRhTmdfZ0pSNlEtUVdVMFNJTXhjS1VScGlpNV9kNlFnQk4zZTU2UXFXWENVcTQ2d0lpcnN3Nzl1MzJ0LVVMZlBDNW1nTnVQTVVTY3l0c2lnX1hsMkNiUGRGZk9rWEVsUzFKRDg4TXFPQ1hBY0w5djRMazV6bmFqbERCbFhKN01OalBBRUNObVdvVnF1cUxva0FzaHNyeHFaN0p1d3kyaVp4c0V1T3A2Z2QxVG90c2N3QU84Wk5hbUMwOUNxV0loaDFWT2tTaktLSWdlbEM0d3d0dmcwMllIeTd3Q2Y3c2hPbENRekpyVDhOOTFzcnhWTXktcGhEOV9UZmVFSXRWUUpRLTNWN2V2cFJOVGVYUkNHN3pEczVZbTExZDNseE9ORnphT1k0ODRlQVJRa3RMWW1Vdw?oc=5
 - 스테파니, 23세 연상 앤더슨 공개…첫 만남 회상 (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTFBMNWlOT09FVVBQdjE0eTBwa2lsWkxDQ2dhc1plR1V2WDh4LUJ3UExXeldCZGxwZzJkTzZaV2pPWUlwTHZHcVhKRF9EZUdXY1NnS2g0SWlDcUo0Y1hqUnZEZHpDSmozVTRUWFE?oc=5
 - 모두를 깜짝 놀라게 만든 55억 베팅! 키움이 김호령에게 거액을 투자한 이유 "투수들 많이 생각했다" 무슨 말? (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFA3ZGlyTXo4WEhjWDFEMGg3ZVllcW5DVmZoRlozMG1nVXpPc1htbUw3ZTIzcmY3X0hyTDF2alM3Q0hmRTRpOGFsdTNPbFh5em52WFpPX25FU2JTVmljbkRIQ0pSZEtVV0R0RzJPYXdGUFc?oc=5
-- 사정봉 왕페이 재결합…전부인 장백지 "사랑할 가치 없는 남자" 분노 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTFByVmVHUWFweVN5Z3g5bnZ4NXh2ZHhkZWE4REVwbXZEVXRhMmw5Mzc4MXBWNlVramFtaFRpcTktS1ZyRHhHaGdicS1mRXZpVHZJRzBuSw?oc=5
-- 태백시, 광부의 삶 담은 소설 ‘복수초’ 특집드라마 제작 힘 모은다 (강원일보) https://news.google.com/rss/articles/CBMiW0FVX3lxTE52UXVuUUxDZmFKcDNxZmdXOU4zXzZjWUtlLXRBbkVYdmJ1elpZdnlrNGRXWTlFTTJzMDdkUHcxdzBROUxMU2tHdjRyb2RoemxEbXEtS0h6My1ZTDQ?oc=5
-- 하윤경, 잔치서 춤춰...정진영, 왕희에 "결이는 죽지 않아" [신의 구슬] (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE94NnJYRmRUYUFsRWdSLXpXUFo4Q3JRUzFiSy1TMk9JU1B2NjFrU2dkeDRQZ0lKVmRrMW9kUmdDVHNGOHBrNkQ0Yl85b041TmpHejJsMHlfLWoycl9DOU0tb1YxQV9vQQ?oc=5
-- 불임으로 어려움을 겪는 군인들을 위한 지원: 행복의 씨앗을 뿌릴 수 있는 곳. (Vietnam.vn) https://news.google.com/rss/articles/CBMigAFBVV95cUxQOG1ZVm9tai1QalBxaFpuSkxYOF9nWEJEXzQ5MVhNUlJpYjlPUnBjaVZmc1h3ZnI0RHZhVnJ3Z3NKTF90bE1zbG51UDZmMWllbFpKUWVtWlBkeW55UGUyZnFkbW84ajZ1ZWhGZUVBT21VeWROcGlqaTR1TzJfNUNQTA?oc=5
-- 야구선수 정동윤·치어리더 출신 강지은, 열애 공개 (아시아뉴스통신) https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uUkN3THYyR1o4MHlKUDh0T0JRR2gwbUpUNk1ZNXA5WTE2aTBsMFJDNFMwR01jRUN1QlhLTGNtd1FGWFpXZXNMbXFRc0t1YTZPbWc2VHBjcXRNRFNC?oc=5
-- 수현, 윤균상과 국혼 반대...이성민, "설아야 잘 있냐" 그리움 달래 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PTW9nOTBramF1YWNyYmppWU9NMU5IQk0tcDMxU3RmRGZoU3c4amJkeWZwQWpmS2NHSmZ3bUdQbGhtOWF4N2UyVkJKOERtc3Rid3ZmM1l6MUkwUWY4N1ByeGoya2ZEZw?oc=5
-- 안보현, 고된 여정에 결국 쓰러져...하윤경, "몸땡이가 불뎅이래요" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJRi10QWVrWF9jUER4MlpUNGItYWFSQWVwMkI0dzhNdDJHY3UwWXBwVG01R3BUVndwRlRRNjcxS1dCVXU5ejFjMU8zeXVYemh5Y1ZKakhZVjFxOTZkMlN1NWMzVG9uZw?oc=5
-- "본업에 충실하라"더니? 리센느 원이, 바람 잘 날 없네..날선 '잣대' 가혹 [Oh!쎈 이슈] (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxPdldBNUNYNFlYZ0dzQ2JkMDEyZnlVS2JOTWFJRlpaMlFTd3lrSzllYy1rdmVUd1R2dHhyUWZicndxcmRHUGNkU3RGNkg5ZDZhMEJJSmJyWnBFZUlub0stRloxZGVoQWZTRTdZc1AtVEdJeXhFNWFIT0NUNExpNHdVTHlDRkYyWlo2LWNzQlR3Zw?oc=5
-- 초2 이하 예능·체육비 공제 신설…월세·보육수당도 달라진 연말정산 (https://www.diarypoint.com/) https://news.google.com/rss/articles/CBMia0FVX3lxTE1pX3phbWFqclM0ZS1NMjFOZFpBUXZTWlhobW4wZDVMRmFzcmNEQVgxTmN0WjB5OS1vS1BncWYxX1FLZnBRMEdZVG5VekhBNFZpcGZpcmhBWTdmLV9NQkZjRVlDR2JMbGRad1Yw?oc=5
-- 스테파니, 23살 연상 美 전직 야구선수 남친 공개 "엄마와 4살 차이"('미우새') (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE8tMXZMZDU1d1BRdTRPZDZpM3dkY0tSNkpuLWV3UzllQ0l2WkxkQ0h5eC1hWVUzMjQ4aDNSRGQ5WXdUUlJ1RDZaYl9qMGxKWEliUEJ1VGx2ZFZERzZiOERpQWdPYkpXcW9ibnZDenZGNjI?oc=5

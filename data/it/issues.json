@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-21T05:08:43.924805+09:00",
+ "updated": "2026-12-21T06:10:50.119324+09:00",
  "all": [
   {
    "name": "개인정보 유출",
    "count": 35,
    "items": [
+    {
+     "title": "한수원 해킹 으로 직원 1만7천명 개인정보 유출",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261221053202aWt",
+     "t": "2026-12-21T05:32:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
     {
      "title": "산업인력공단 8만839명 개인정보 유출 …공공기관 보안 비상",
      "link": "http://www.4th.kr/news/articleView.html?idxno=2124544",
@@ -28,54 +34,48 @@
      "link": "https://imnews.imbc.com/news/2026/society/article/10001935_36918.html",
      "t": "2026-12-20T21:58:00+09:00",
      "by": "imnews.imbc.com"
-    },
-    {
-     "title": "산업인력공단 NCS 누리집 해킹 …8만 839명 개인정보 유출",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901786&plink=ORI&cooper=NAVER",
-     "t": "2026-12-20T21:45:00+09:00",
-     "by": "sbs.co.kr"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 56,
+   "count": 57,
    "items": [
     {
-     "title": "보안용 AI가 해킹 무기로…글로벌 금융권 해킹 비상",
-     "link": "https://biz.sbs.co.kr/article_hub/20000353947?division=NAVER",
-     "t": "2026-12-21T05:10:00+09:00",
-     "by": "biz.sbs.co.kr"
+     "title": "보안 점검용 AI 도구가 해킹 무기로…글로벌 보안업계 비상",
+     "link": "https://www.etnews.com/20261221000001",
+     "t": "2026-12-21T06:04:00+09:00",
+     "by": "etnews.com"
     },
     {
-     "title": "JP모건·씨티까지 노렸다…AI 해킹 공포에 보안주 주목",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516079",
-     "t": "2026-12-21T05:02:00+09:00",
-     "by": "pinpointnews.co.kr"
+     "title": "AI가 낮춘 해킹 문턱…공급망·인증 정보 ·API 노렸다",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003723",
+     "t": "2026-12-21T06:00:00+09:00",
+     "by": "it.chosun.com"
     },
     {
-     "title": "한수원 해킹 … 직원 1만7000명 정보 유출",
-     "link": "https://www.donga.com/news/Society/article/all/20261220/135235253/2",
-     "t": "2026-12-21T04:32:00+09:00",
-     "by": "donga.com"
+     "title": "보안 점검용 AI도구 '아르텍스', 전세계 해킹 주무기로 변했다",
+     "link": "https://www.fnnews.com/news/202612210548501921",
+     "t": "2026-12-21T05:58:00+09:00",
+     "by": "fnnews.com"
     },
     {
-     "title": "퀘스트 해킹 으로 환자 245만 명 정보 노출…사회보장번호·진단 코드까...",
-     "link": "https://www.wikitree.co.kr/articles/1184886",
-     "t": "2026-12-21T03:40:00+09:00",
-     "by": "wikitree.co.kr"
+     "title": "보안 점검용 '아르텍스', 전세계 AI 해킹 주무기로",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901885&plink=ORI&cooper=NAVER",
+     "t": "2026-12-21T05:47:00+09:00",
+     "by": "sbs.co.kr"
     },
     {
-     "title": "WSJ \"보안 점검용 AI도구 '아르텍스' 전세계 해킹 주무기로\"",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261221022201MnR",
-     "t": "2026-12-21T02:22:00+09:00",
+     "title": "한수원 해킹 으로 직원 1만7천명 개인정보 유출",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261221053202aWt",
+     "t": "2026-12-21T05:32:00+09:00",
      "by": "yonhapnewstv.co.kr"
     }
    ]
   },
   {
    "name": "그램 프로",
-   "count": 20,
+   "count": 18,
    "items": [
     {
      "title": "16형 노트북 '1kg의 벽' 깼다…CES서 'LG 그램 프로 AI 2027' 공개",
@@ -111,7 +111,7 @@
   },
   {
    "name": "비대면 진료",
-   "count": 19,
+   "count": 16,
    "items": [
     {
      "title": "비대면 진료 24일부터 달라진다…약 처방 기간과 건강보험 적용 기준은...",
@@ -147,7 +147,7 @@
   },
   {
    "name": "LG전자",
-   "count": 24,
+   "count": 20,
    "items": [
     {
      "title": "LG전자, 16형 노트북 '1kg 벽' 깼다… 990g 그램 프로 CES서 공개",
@@ -183,37 +183,37 @@
   },
   {
    "name": "반도체",
-   "count": 17,
+   "count": 21,
    "items": [
     {
-     "title": "[2026결산-①전자] 삼성·SK 반도체 , 초호황…삼성·LG 가전, B2B로 돌파구",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095918",
-     "t": "2026-12-21T05:00:00+09:00",
-     "by": "shinailbo.co.kr"
+     "title": "대중 반도체 ·제조장비 수출통제 법안 美 상원 통과…“삼전닉스에도 영...",
+     "link": "https://www.dt.co.kr/article/12101581?ref=naver",
+     "t": "2026-12-21T06:11:00+09:00",
+     "by": "dt.co.kr"
     },
     {
-     "title": "미국, 중국 반도체 숨통 조인다…한국 소부장 기업 실적개선 기회 올까",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516078",
-     "t": "2026-12-21T04:58:00+09:00",
-     "by": "pinpointnews.co.kr"
+     "title": "美 상원, 대중 AI 반도체 수출통제 강화…韓도 영향권",
+     "link": "https://www.etnews.com/20261221000002",
+     "t": "2026-12-21T06:11:00+09:00",
+     "by": "etnews.com"
     },
     {
-     "title": "삼성전기, 4분기 사상 최대 실적 전망…AI 반도체가 끌어 올린다",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515946",
-     "t": "2026-12-21T00:10:00+09:00",
-     "by": "pinpointnews.co.kr"
+     "title": "“신규 팹 가동해도 메모리 부족 지속”… 2028년 반도체 피크아웃 우려...",
+     "link": "https://biz.chosun.com/it-science/ict/2026/12/21/PAORWWLYWBFBJI34BFMVLRPJOE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-21T06:01:00+09:00",
+     "by": "biz.chosun.com"
     },
     {
-     "title": "삼성전자 반도체 투자 확대 수혜…삼성물산 기업가치 재평가되나",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515944",
-     "t": "2026-12-21T00:06:00+09:00",
-     "by": "pinpointnews.co.kr"
+     "title": "삼성·SK가 반도체 찍어낼 때…일본 소재공장도 증설러시",
+     "link": "http://www.inews24.com/view/9990126",
+     "t": "2026-12-21T06:00:00+09:00",
+     "by": "inews24.com"
     },
     {
-     "title": "[주간 ETF] AI 반도체 넘어 광통신까지...美 AI 인프라 ETF 수익률 상위...",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516072",
-     "t": "2026-12-20T22:00:00+09:00",
-     "by": "pinpointnews.co.kr"
+     "title": "美 상원, 반도체 수출통제 강화법 통과…韓 기업도 영향권",
+     "link": "https://view.asiae.co.kr/article/2026122106001487159",
+     "t": "2026-12-21T06:00:00+09:00",
+     "by": "view.asiae.co.kr"
     }
    ]
   }

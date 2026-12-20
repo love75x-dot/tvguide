@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:08:43.924805+09:00",
+ "updated": "2026-12-21T06:10:50.119324+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -45,7 +45,7 @@
   {
    "name": "수면",
    "kind": "운동·생활",
-   "count": 24,
+   "count": 23,
    "angles": [
     "효능"
    ],
@@ -167,6 +167,46 @@
    ]
   },
   {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 10,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "\"침묵의 살인자 고혈압, 방치하면 심뇌혈관질환 위험\"",
+     "link": "https://dailymedi.com/news/news_view.php?wr_id=943878",
+     "t": "2026-12-21T05:48:00+09:00",
+     "by": "dailymedi.com"
+    },
+    {
+     "title": "[Health&] ‘좋은 콜레스테롤’ HDL 수치 높으면 고혈압 발병 위험 더 낮...",
+     "link": "https://www.joongang.co.kr/article/25489307",
+     "t": "2026-12-21T05:30:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "강원도민 ‘비만·폭음·고혈압’ 전국 최고⋯건강생활실천율도 꼴찌",
+     "link": "https://www.kwnews.co.kr/article/20261220501068",
+     "t": "2026-12-21T00:19:00+09:00",
+     "by": "kwnews.co.kr"
+    },
+    {
+     "title": "겨울철 혈압 변동 주의…고혈압·고령자는 추위에 특히 조심",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01236566645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-20T09:09:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "겨울철 추위에 혈압 오를 수 있어…고혈압 환자 보온·혈압 확인해야",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01859766645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-19T10:20:00+09:00",
+     "by": "edaily.co.kr"
+    }
+   ]
+  },
+  {
    "name": "걷기",
    "kind": "운동·생활",
    "count": 9,
@@ -203,46 +243,6 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71600",
      "t": "2026-12-20T11:00:00+09:00",
      "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "강원도민 ‘비만·폭음·고혈압’ 전국 최고⋯건강생활실천율도 꼴찌",
-     "link": "https://www.kwnews.co.kr/article/20261220501068",
-     "t": "2026-12-21T00:19:00+09:00",
-     "by": "kwnews.co.kr"
-    },
-    {
-     "title": "겨울철 혈압 변동 주의…고혈압·고령자는 추위에 특히 조심",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01236566645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-20T09:09:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "겨울철 추위에 혈압 오를 수 있어…고혈압 환자 보온·혈압 확인해야",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01859766645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-19T10:20:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "고혈압과 고지혈증, 우리가 알고 있는 건강 상식은 과연 맞을까? / 삼성...",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98624",
-     "t": "2026-12-19T00:00:00+09:00",
-     "by": "aftertherain.kr"
-    },
-    {
-     "title": "고혈압·당뇨 관리 센터 20곳 신설 추진···경주·포항은 2028년 전환",
-     "link": "https://dgmbc.com/NewsArticle/878992",
-     "t": "2026-12-18T17:10:00+09:00",
-     "by": "dgmbc.com"
     }
    ]
   },
@@ -411,11 +411,17 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 5,
+   "count": 6,
    "angles": [
     "부작용"
    ],
    "items": [
+    {
+     "title": "당뇨 신약 늘어도 '메트포르민부터' 급여…이대로 괜찮나",
+     "link": "https://www.dailypharm.com/user/news/345923?REFERER=NP",
+     "t": "2026-12-21T06:02:00+09:00",
+     "by": "dailypharm.com"
+    },
     {
      "title": "경희대병원 이상열 교수, 생활습관부터 디지털 헬스케어까지 담은 당뇨...",
      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216906",
@@ -439,12 +445,47 @@
      "link": "http://aftertherain.kr/sub/contents/view.php?seq=98603",
      "t": "2026-12-18T12:38:00+09:00",
      "by": "aftertherain.kr"
+    }
+   ]
+  },
+  {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "치매 환자, 암 발생 위험 43%↓···검진 빈도 차이만으론 설명 어려워",
+     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416478",
+     "t": "2026-12-21T06:06:00+09:00",
+     "by": "monews.co.kr"
     },
     {
-     "title": "당뇨 악화 3개월 전 예측하는 AI…의료·바이오 융합인재 성과 한자리에",
-     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979060",
-     "t": "2026-12-18T07:10:00+09:00",
-     "by": "medicalworldnews.co.kr"
+     "title": "어르신 치매 예방·관리 나선다…양천구, 맞춤형 인지건강 프로그램 운...",
+     "link": "https://biz.heraldcorp.com/article/10974912?ref=naver",
+     "t": "2026-12-20T08:43:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "인지기능만 챙기다 콩팥 놓친다…치매 환자가 꼭 경계할 급성 질환 [헬...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/17/20261217500292?wlog_tag3=naver",
+     "t": "2026-12-19T21:41:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "“치매 막으려면 뭐부터?”⋯30년 연구한 교수가 꼽은 위험 요인 1순위",
+     "link": "https://kormedi.com/?p=2927687",
+     "t": "2026-12-19T12:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "체성분 데이터로 치매 선별·부상 예방까지, '인바디라이크' 1기 6개사 ...",
+     "link": "https://platum.kr/archives/301613",
+     "t": "2026-12-18T10:52:00+09:00",
+     "by": "platum.kr"
     }
    ]
   },
@@ -484,41 +525,6 @@
    ]
   },
   {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "어르신 치매 예방·관리 나선다…양천구, 맞춤형 인지건강 프로그램 운...",
-     "link": "https://biz.heraldcorp.com/article/10974912?ref=naver",
-     "t": "2026-12-20T08:43:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "인지기능만 챙기다 콩팥 놓친다…치매 환자가 꼭 경계할 급성 질환 [헬...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/17/20261217500292?wlog_tag3=naver",
-     "t": "2026-12-19T21:41:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "“치매 막으려면 뭐부터?”⋯30년 연구한 교수가 꼽은 위험 요인 1순위",
-     "link": "https://kormedi.com/?p=2927687",
-     "t": "2026-12-19T12:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "체성분 데이터로 치매 선별·부상 예방까지, '인바디라이크' 1기 6개사 ...",
-     "link": "https://platum.kr/archives/301613",
-     "t": "2026-12-18T10:52:00+09:00",
-     "by": "platum.kr"
-    }
-   ]
-  },
-  {
    "name": "코로나",
    "kind": "질환·증상",
    "count": 4,
@@ -549,6 +555,41 @@
      "link": "https://www.safetynews.co.kr/news/articleView.html?idxno=252208",
      "t": "2026-12-18T11:30:00+09:00",
      "by": "safetynews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "먹는 법",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "[Health&] ‘좋은 콜레스테롤’ HDL 수치 높으면 고혈압 발병 위험 더 낮...",
+     "link": "https://www.joongang.co.kr/article/25489307",
+     "t": "2026-12-21T05:30:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "토론토대 연구 팀 \"일반 우유 매일 섭취 해도 체중·콜레스테롤 유의한 증...",
+     "link": "https://www.hankyung.com/article/202612188405O",
+     "t": "2026-12-18T11:54:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "'우유·유제품 섭취 늘렸더니' 콜레스테롤 유의한 증가 없이 영양 소 섭...",
+     "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32823",
+     "t": "2026-12-18T11:00:00+09:00",
+     "by": "thebilliards.kr"
+    },
+    {
+     "title": "운동 후 15분 사우나, 운동 만 할 때보다 LDL 콜레스테롤 더 낮아져",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632403",
+     "t": "2026-12-18T08:30:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -597,34 +638,6 @@
      "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/20/20261220500074?wlog_tag3=naver",
      "t": "2026-12-20T16:26:00+09:00",
      "by": "seoul.co.kr"
-    },
-    {
-     "title": "운동 후 15분 사우나, 운동 만 할 때보다 LDL 콜레스테롤 더 낮아져",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632403",
-     "t": "2026-12-18T08:30:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "토론토대 연구 팀 \"일반 우유 매일 섭취 해도 체중·콜레스테롤 유의한 증...",
-     "link": "https://www.hankyung.com/article/202612188405O",
-     "t": "2026-12-18T11:54:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "'우유·유제품 섭취 늘렸더니' 콜레스테롤 유의한 증가 없이 영양 소 섭...",
-     "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32823",
-     "t": "2026-12-18T11:00:00+09:00",
-     "by": "thebilliards.kr"
     },
     {
      "title": "운동 후 15분 사우나, 운동 만 할 때보다 LDL 콜레스테롤 더 낮아져",
@@ -786,28 +799,6 @@
    ]
   },
   {
-   "name": "통풍",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "통풍약을 먹는데도 왜 발작이 생길까? - 코호트 연구로 알아보는 통풍 ...",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98616",
-     "t": "2026-12-18T23:52:00+09:00",
-     "by": "aftertherain.kr"
-    },
-    {
-     "title": "‘바람만 스쳐도 아픈’ 통풍, 연말 과음이 위험한 이유 [kuki 건강]",
-     "link": "https://www.kukinews.com/article/view/kuk202612160187?mtm_campaign=naver",
-     "t": "2026-12-18T06:02:00+09:00",
-     "by": "kukinews.com"
-    }
-   ]
-  },
-  {
    "name": "피로",
    "kind": "질환·증상",
    "count": 2,
@@ -885,6 +876,20 @@
      "link": "http://topclass.chosun.com/news/articleView.html?idxno=37210",
      "t": "2026-12-18T17:02:00+09:00",
      "by": "topclass.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "고지혈증",
+   "kind": "질환·증상",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "고혈압과 고지혈증, 우리가 알고 있는 건강 상식은 과연 맞을까? / 삼성...",
+     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98624",
+     "t": "2026-12-19T00:00:00+09:00",
+     "by": "aftertherain.kr"
     }
    ]
   }

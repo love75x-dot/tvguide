@@ -1,9 +1,28 @@
 {
- "updated": "2026-12-20T16:08:47.903406+09:00",
- "ended": [
-  "전지적 참견 시점"
- ],
+ "updated": "2026-12-20T17:10:45.156579+09:00",
+ "ended": [],
  "articles": [
+  {
+   "title": "알토란 성리, 대파소고기덮밥→고추장석쇠구이 맛집",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612200063",
+   "t": "2026-12-20T17:10:00+09:00",
+   "show": "알토란",
+   "by": "bntnews.co.kr"
+  },
+  {
+   "title": "'알토란' 성리 대파소고기덮밥→상주 고추장석쇠구이 맛집 소개",
+   "link": "https://enter.etoday.co.kr/news/view/306945",
+   "t": "2026-12-20T17:02:00+09:00",
+   "show": "알토란",
+   "by": "enter.etoday.co.kr"
+  },
+  {
+   "title": "'알토란' 성리 '대파소고기덮밥'부터 '고추장돼지구이' 레시피 까지",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787622",
+   "t": "2026-12-20T16:50:00+09:00",
+   "show": "알토란",
+   "by": "gukjenews.com"
+  },
   {
    "title": "상상도 못 했다… ‘흑백 요리 사2’ 윤주모, 알고 보니 여배우 ‘이 사람...",
    "link": "https://www.wikitree.co.kr/articles/1184773",
@@ -40,13 +59,6 @@
    "by": "hankookilbo.com"
   },
   {
-   "title": "'흑백 요리 사' 윤남노, 크리스마스 앞두고 제대로 뿔났다…\"당일에 취소...",
-   "link": "https://www.mydaily.co.kr/page/view/2026121815113761253",
-   "t": "2026-12-18T15:34:00+09:00",
-   "show": "흑백요리사",
-   "by": "mydaily.co.kr"
-  },
-  {
    "title": "7년 기다린 보람 있었다… '편스토랑' 차승원, 집밥 레시피 로 최고 4.2%",
    "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=7088",
    "t": "2026-12-18T15:08:00+09:00",
@@ -75,5 +87,36 @@
    "by": "starnewskorea.com"
   }
  ],
- "dishes": []
+ "dishes": [
+  {
+   "name": "대파소고기덮밥",
+   "count": 3,
+   "shows": [
+    "알토란"
+   ],
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612200063",
+   "title": "알토란 성리, 대파소고기덮밥→고추장석쇠구이 맛집",
+   "t": "2026-12-20T17:10:00+09:00"
+  },
+  {
+   "name": "고추장석쇠구이",
+   "count": 2,
+   "shows": [
+    "알토란"
+   ],
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612200063",
+   "title": "알토란 성리, 대파소고기덮밥→고추장석쇠구이 맛집",
+   "t": "2026-12-20T17:10:00+09:00"
+  },
+  {
+   "name": "고추장돼지구이",
+   "count": 1,
+   "shows": [
+    "알토란"
+   ],
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787622",
+   "title": "'알토란' 성리 '대파소고기덮밥'부터 '고추장돼지구이' 레시피 까지",
+   "t": "2026-12-20T16:50:00+09:00"
+  }
+ ]
 }

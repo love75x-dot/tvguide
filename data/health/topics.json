@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-20T16:08:47.903406+09:00",
+ "updated": "2026-12-20T17:10:45.156579+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 27,
+   "count": 28,
    "angles": [
     "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "혈당 만 잡으면 충분할까?…심장·신장까지 지키는 당뇨병 관리",
+     "link": "https://sports.khan.co.kr/article/202612201649003?pt=nv",
+     "t": "2026-12-20T16:50:00+09:00",
+     "by": "sports.khan.co.kr"
+    },
     {
      "title": "겨울이라 건조하고 가려운 줄 알았는데…피부 문제 아닌 혈당 신호?",
      "link": "https://www.segye.com/newsView/20261202511048?OutUrl=naver",
@@ -33,12 +39,6 @@
      "link": "https://www.etnews.com/20261220000053",
      "t": "2026-12-20T12:01:00+09:00",
      "by": "etnews.com"
-    },
-    {
-     "title": "당화혈색소 낮아도 안심 금물?…내분비내과 교수가 짚은 혈당 관리 의 맹...",
-     "link": "https://www.newsis.com/view/NISX20261218_0003914360",
-     "t": "2026-12-20T06:00:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
@@ -85,11 +85,11 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 17,
+   "count": 15,
    "angles": [
     "에 좋은",
-    "부작용",
-    "효능"
+    "효능",
+    "부작용"
    ],
    "items": [
     {
@@ -127,12 +127,18 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 14,
+   "count": 15,
    "angles": [
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "어제 술 마셨다면 오늘 사우나는 금물…혈압 뚝·심장 부담 [헬스픽]",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/20/20261220500074?wlog_tag3=naver",
+     "t": "2026-12-20T16:26:00+09:00",
+     "by": "seoul.co.kr"
+    },
     {
      "title": "겨울철 혈압 변동 주의…고혈압·고령자는 추위에 특히 조심",
      "link": "https://www.edaily.co.kr/News/Read?newsId=01236566645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
@@ -156,53 +162,6 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=01859766645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-19T10:20:00+09:00",
      "by": "edaily.co.kr"
-    },
-    {
-     "title": "혈압 잴 때마다 수치가 다르다면...그냥 넘기면 안 되는 이유",
-     "link": "https://zdnet.co.kr/view/?no=20261218200348",
-     "t": "2026-12-19T08:20:00+09:00",
-     "by": "zdnet.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "우유",
-   "kind": "식품·제철",
-   "count": 9,
-   "angles": [
-    "먹는 법",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "겨울철 수분 관리, 물만큼 우유도 주목…체내 수분 유지 효과 연구",
-     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72815",
-     "t": "2026-12-18T15:42:00+09:00",
-     "by": "youngnong.co.kr"
-    },
-    {
-     "title": "겨울철 수분·영양 보충에 우유 권장",
-     "link": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84352",
-     "t": "2026-12-18T15:24:00+09:00",
-     "by": "chukkyung.co.kr"
-    },
-    {
-     "title": "노년층 우유 섭취 … 연 2조원 편익 추산",
-     "link": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84371",
-     "t": "2026-12-18T15:24:00+09:00",
-     "by": "chukkyung.co.kr"
-    },
-    {
-     "title": "\"저지방 고집할 필요 없다”… 일반 우유, 체지방 증가 없이 필수 영양...",
-     "link": "https://www.fnnews.com/news/202612181334036331",
-     "t": "2026-12-18T14:16:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "우유, 체내 수분 유지·영양보충 돕는다",
-     "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409816",
-     "t": "2026-12-18T13:42:00+09:00",
-     "by": "agrinet.co.kr"
     }
    ]
   },
@@ -324,6 +283,47 @@
      "link": "https://www.mk.co.kr/article/12232062",
      "t": "2026-12-18T21:01:00+09:00",
      "by": "mk.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "우유",
+   "kind": "식품·제철",
+   "count": 8,
+   "angles": [
+    "먹는 법",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "겨울철 수분 관리, 물만큼 우유도 주목…체내 수분 유지 효과 연구",
+     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72815",
+     "t": "2026-12-18T15:42:00+09:00",
+     "by": "youngnong.co.kr"
+    },
+    {
+     "title": "겨울철 수분·영양 보충에 우유 권장",
+     "link": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84352",
+     "t": "2026-12-18T15:24:00+09:00",
+     "by": "chukkyung.co.kr"
+    },
+    {
+     "title": "노년층 우유 섭취 … 연 2조원 편익 추산",
+     "link": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84371",
+     "t": "2026-12-18T15:24:00+09:00",
+     "by": "chukkyung.co.kr"
+    },
+    {
+     "title": "\"저지방 고집할 필요 없다”… 일반 우유, 체지방 증가 없이 필수 영양...",
+     "link": "https://www.fnnews.com/news/202612181334036331",
+     "t": "2026-12-18T14:16:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "우유, 체내 수분 유지·영양보충 돕는다",
+     "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409816",
+     "t": "2026-12-18T13:42:00+09:00",
+     "by": "agrinet.co.kr"
     }
    ]
   },
@@ -560,40 +560,6 @@
    ]
   },
   {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "토론토대 연구 팀 \"일반 우유 매일 섭취 해도 체중·콜레스테롤 유의한 증...",
-     "link": "https://www.hankyung.com/article/202612188405O",
-     "t": "2026-12-18T11:54:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "'우유·유제품 섭취 늘렸더니' 콜레스테롤 유의한 증가 없이 영양 소 섭...",
-     "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32823",
-     "t": "2026-12-18T11:00:00+09:00",
-     "by": "thebilliards.kr"
-    },
-    {
-     "title": "운동 후 15분 사우나, 운동 만 할 때보다 LDL 콜레스테롤 더 낮아져",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632403",
-     "t": "2026-12-18T08:30:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "“눈에 생긴 콜레스테롤 흔적”… 눈동자 주변 ‘흰 테두리’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/17/2026121701786.html",
-     "t": "2026-12-17T16:31:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "견과류",
    "kind": "식품·제철",
    "count": 3,
@@ -625,68 +591,30 @@
    ]
   },
   {
-   "name": "대장암",
+   "name": "콜레스테롤",
    "kind": "질환·증상",
    "count": 3,
-   "angles": [],
+   "angles": [
+    "먹는 법"
+   ],
    "items": [
     {
-     "title": "50세 미만 대장암 사망으로 71억달러 소득 손실…전체 손실의 38% 차지",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632726",
-     "t": "2026-12-19T13:56:00+09:00",
+     "title": "토론토대 연구 팀 \"일반 우유 매일 섭취 해도 체중·콜레스테롤 유의한 증...",
+     "link": "https://www.hankyung.com/article/202612188405O",
+     "t": "2026-12-18T11:54:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "'우유·유제품 섭취 늘렸더니' 콜레스테롤 유의한 증가 없이 영양 소 섭...",
+     "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32823",
+     "t": "2026-12-18T11:00:00+09:00",
+     "by": "thebilliards.kr"
+    },
+    {
+     "title": "운동 후 15분 사우나, 운동 만 할 때보다 LDL 콜레스테롤 더 낮아져",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632403",
+     "t": "2026-12-18T08:30:00+09:00",
      "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "AI가 50년간 대장암 연구에 쓰인 실험쥐의 비밀 밝혀냈다?",
-     "link": "https://weekly.khan.co.kr/article/202612182230011",
-     "t": "2026-12-18T22:30:00+09:00",
-     "by": "weekly.khan.co.kr"
-    },
-    {
-     "title": "대장암 검진 필요성 알아도 못 받는다…비용·두려움·문화적 장벽 영향",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632200",
-     "t": "2026-12-17T16:46:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "갑상선",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "[ 건강 365]-흉터 줄이는 갑상선·두경부 로봇수술",
-     "link": "https://news.knn.co.kr/news/article/196008",
-     "t": "2026-12-18T18:04:00+09:00",
-     "by": "knn.co.kr"
-    },
-    {
-     "title": "85세 이상 갑상선 결절 치료도 '나이'보다 건강 상태 기준돼야",
-     "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99622",
-     "t": "2026-12-17T17:10:00+09:00",
-     "by": "kmedinfo.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "관절염",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "연세사랑병원, 무릎 관절염 치료에 관절 기능 평가 강조",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=270436",
-     "t": "2026-12-18T12:08:00+09:00",
-     "by": "finomy.com"
-    },
-    {
-     "title": "무릎 관절염, 통증 없어도 있을 수 있어…증상과 영상검사 함께 살펴야",
-     "link": "https://www.pharmnews.com/news/articleView.html?idxno=309034",
-     "t": "2026-12-17T16:36:00+09:00",
-     "by": "pharmnews.com"
     }
    ]
   },
@@ -707,6 +635,26 @@
      "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145734",
      "t": "2026-12-18T13:08:00+09:00",
      "by": "medisobizanews.com"
+    }
+   ]
+  },
+  {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "50세 미만 대장암 사망으로 71억달러 소득 손실…전체 손실의 38% 차지",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632726",
+     "t": "2026-12-19T13:56:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "AI가 50년간 대장암 연구에 쓰인 실험쥐의 비밀 밝혀냈다?",
+     "link": "https://weekly.khan.co.kr/article/202612182230011",
+     "t": "2026-12-18T22:30:00+09:00",
+     "by": "weekly.khan.co.kr"
     }
    ]
   },
@@ -751,6 +699,26 @@
    ]
   },
   {
+   "name": "사우나",
+   "kind": "운동·생활",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "어제 술 마셨다면 오늘 사우나는 금물…혈압 뚝·심장 부담 [헬스픽]",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/20/20261220500074?wlog_tag3=naver",
+     "t": "2026-12-20T16:26:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "운동 후 15분 사우나, 운동 만 할 때보다 LDL 콜레스테롤 더 낮아져",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632403",
+     "t": "2026-12-18T08:30:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 2,
@@ -771,24 +739,25 @@
    ]
   },
   {
-   "name": "오메가3",
-   "kind": "영양제",
+   "name": "위암",
+   "kind": "질환·증상",
    "count": 2,
    "angles": [
-    "에 좋은"
+    "효능",
+    "부작용"
    ],
    "items": [
     {
-     "title": "\"오메가3, 항암 치료에도 도움 된다?\"… 동물 실험서 생존 기간 늘려",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71612",
-     "t": "2026-12-18T18:00:00+09:00",
-     "by": "hidoc.co.kr"
+     "title": "위암 유발 헬리코박터균, 면역항암제 효과 낮춘다",
+     "link": "https://sports.khan.co.kr/article/202612201647003?pt=nv",
+     "t": "2026-12-20T16:48:00+09:00",
+     "by": "sports.khan.co.kr"
     },
     {
-     "title": "혈관 건강 에 좋은 오메가3, 항암치료에도 도움 될까?⋯동물실험서 생존...",
-     "link": "https://kormedi.com/?p=2926879",
-     "t": "2026-12-17T17:10:00+09:00",
-     "by": "kormedi.com"
+     "title": "\"살찐 것도 서러운데\" 뱃살 많으면 위암 위험 높다?",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71580",
+     "t": "2026-12-18T11:00:00+09:00",
+     "by": "hidoc.co.kr"
     }
    ]
   },
@@ -858,29 +827,6 @@
    ]
   },
   {
-   "name": "폐렴",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "치매·파킨슨병 환자 직접 사망 원인 1위는 폐렴 등 호흡기 질환",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632118",
-     "t": "2026-12-17T18:26:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "독감 유행에 커지는 2차 폐렴 위험…50세 이상 폐렴구균 예방 중요",
-     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/17/20261217500282?wlog_tag3=naver",
-     "t": "2026-12-17T16:26:00+09:00",
-     "by": "seoul.co.kr"
-    }
-   ]
-  },
-  {
    "name": "피로",
    "kind": "질환·증상",
    "count": 2,
@@ -916,6 +862,34 @@
      "link": "http://topclass.chosun.com/news/articleView.html?idxno=37199",
      "t": "2026-12-18T10:40:00+09:00",
      "by": "topclass.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "갑상선",
+   "kind": "질환·증상",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "[ 건강 365]-흉터 줄이는 갑상선·두경부 로봇수술",
+     "link": "https://news.knn.co.kr/news/article/196008",
+     "t": "2026-12-18T18:04:00+09:00",
+     "by": "knn.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "갱년기",
+   "kind": "질환·증상",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "갱년기 콤부차 등 ‘기능성 식품’ 시장 키운다",
+     "link": "https://biz.heraldcorp.com/article/10973862?ref=naver",
+     "t": "2026-12-18T11:29:00+09:00",
+     "by": "biz.heraldcorp.com"
     }
    ]
   }

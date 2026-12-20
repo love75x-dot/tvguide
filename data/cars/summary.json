@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T16:08:47.903406+09:00",
+ "updated": "2026-12-20T17:10:45.156579+09:00",
  "hot": [
   {
    "name": "싼타페",
-   "count": 19,
-   "prev": 28,
+   "count": 18,
+   "prev": 29,
    "rise": 75,
    "moto": false,
    "why": [
@@ -22,14 +22,6 @@
    ]
   },
   {
-   "name": "아이오닉 3",
-   "count": 12,
-   "prev": 5,
-   "rise": 31,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "셀토스",
    "count": 8,
    "prev": 7,
@@ -40,8 +32,16 @@
    ]
   },
   {
+   "name": "아이오닉 3",
+   "count": 8,
+   "prev": 9,
+   "rise": 31,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "스포티지",
-   "count": 6,
+   "count": 7,
    "prev": 2,
    "rise": -6,
    "moto": false,
@@ -56,22 +56,22 @@
    "why": []
   },
   {
-   "name": "G80",
-   "count": 4,
-   "prev": 1,
-   "rise": 42,
-   "moto": false,
-   "why": [
-    "출시"
-   ]
-  },
-  {
    "name": "모델 Y",
    "count": 3,
    "prev": 3,
    "rise": -7,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "G80",
+   "count": 2,
+   "prev": 3,
+   "rise": 42,
+   "moto": false,
+   "why": [
+    "출시"
+   ]
   },
   {
    "name": "A6",
@@ -82,15 +82,12 @@
    "why": []
   },
   {
-   "name": "모델 3",
+   "name": "PV5",
    "count": 2,
-   "prev": 0,
-   "rise": -9,
+   "prev": 1,
+   "rise": 0,
    "moto": false,
-   "why": [
-    "판매 1위",
-    "중고차 시세"
-   ]
+   "why": []
   }
  ],
  "calendar": [

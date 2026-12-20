@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-21 02:08 (한국 시간)
+갱신: 2026-12-21 03:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **수면** (운동·생활, 기사 24건) · 많이 다룬 방향: 효능
@@ -18,6 +18,7 @@
 - **견과류** (식품·제철, 기사 3건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법, 효능
 
 ## 최근 24시간 건강 소식
+- “심장 망가질 위험”… 겨울에 저지르는 ‘흔한 실수’ 3가지 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802242.html
 - “막힌 혈관 시원하게 뚫어준다” 밥상에 올려야 할 ‘효자 식품’ 셋 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801713.html
 - 경희대병원 이상열 교수, 생활습관부터 디지털 헬스케어까지 담은 당뇨... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216906
 - 차움·차의과학대, 건강 검진 데이터로 NK세포 활성도 저하 예측 AI 개발... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216903
@@ -47,4 +48,3 @@
 - 김천시의회, 환경오염 취약지역 주민 건강 연구 본격화 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=734688
 - 아침에 중년 부부가 함께 먹는 달걀+방울토마토…몸에 생기는 변화는? (kormedi.com) https://kormedi.com/?p=2927987
 - [연말 건강 관리] 잦은 모임 피로 쌓이는 연말…술잔은 줄이고 건강 은 채... (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1797759600806507025
-- 구로구, '2026년 서울시 방문건강관리사업 우수사례 성과공유대회'에서... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=325419

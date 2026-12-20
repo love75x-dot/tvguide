@@ -1,11 +1,11 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-21 02:08 (한국 시간)
+갱신: 2026-12-21 03:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 37곳)
+1. **도로·교통·철도 호재** (언론사 35곳)
    - 화순군 '연계 고속도로 3개 노선' 신규 반영으로 도약한다 https://www.jnilbo.com/news/articleView.html?idxno=90000094907
    - 복기왕, '지역균형발전과 철도 의 역할' 토론회 개최 https://www.pointdaily.co.kr/news/articleView.html?idxno=330649
    - 복기왕 " 철도 가 균형발전 핵심"…103.6조 투자 실효성 제고 모색 https://www.apnews.kr/news/articleView.html?idxno=3054418
-2. **부동산 호재** (언론사 13곳)
+2. **부동산 호재** (언론사 12곳)
    - 재개발 부터 산업시설까지…진흥기업, 효성중공업과 시너지 주목 https://www.pinpointnews.co.kr/news/articleView.html?idxno=516063
    - 재건축· 재개발 , 서울 비중이 72%…지방 일감은 못 쳐다보는 건설사들 https://www.mk.co.kr/article/12238838
    - 예천, 경북도청 신도시 외곽도로 개통 https://www.idaegu.co.kr/news/articleView.html?idxno=568922
@@ -33,14 +33,14 @@
    - 당정, 정년 연장 추진…이형일 경제부총리 단장 '상생고용추진단' 신설 https://www.gukjenews.com/news/articleView.html?idxno=3787815
    - 당정, 정년 연장 영향 점검…23일 공공기관 2차 이전 계획 발표 https://www.industrynews.co.kr/news/articleView.html?idxno=91884
    - 당정 "정년연장 상생책 마련… 공공기관 이전, 충분히 의견 청취"(종합... https://www.newscj.com/news/articleView.html?idxno=3459057
-9. **연장** (언론사 13곳)
+9. **금리** (언론사 13곳)
+   - 日·유럽 금리 올려도 엔화·유로화 약세…美와 격차 그대로 https://www.g-enews.com/view.php?ud=2026122020133244059a1f309431_1
+   - 비트코인 4만달러 재시험할까 ' 금리 인상에 달러 강세까지' https://www.khgames.co.kr/news/articleView.html?idxno=311566
+   - AI 투자 확대의 역설… 금리 인상 부담 커져 http://www.kjdaily.com/article.php?aid=1797779715695838276
+10. **연장** (언론사 12곳)
    - 토허구역 연장에 내년 봄 전월세난 심화 우려 https://www.donga.com/news/Economy/article/all/20261220/135234100/2
    - 당정, 정년 연장 추진…이형일 경제부총리 단장 '상생고용추진단' 신설 https://www.gukjenews.com/news/articleView.html?idxno=3787815
    - 토허제 연장, 전월세난 부추기나…갱신권 못쓰는 서울 전세 2.3배로 https://www.joongang.co.kr/article/25489220
-10. **반도체** (언론사 12곳)
-   - 코스피 '산타랠리' 이어갈까…뉴욕증시 훈풍에도 외국인 매도·반도체 ... https://www.jnilbo.com/news/articleView.html?idxno=90000095409
-   - 반도체 등 대형주 주춤한 사이 금융-전력 등 중소형주 약진 https://www.donga.com/news/Economy/article/all/20261220/135234092/2
-   - 삼성전기, 4분기 사상 최대 실적 전망…AI 반도체가 끌어 올린다 https://www.pinpointnews.co.kr/news/articleView.html?idxno=515946
 
 ## 신청 마감 임박
 - "최대 24만 원 여행 지원금 혜택" 2027년 반값여행 나도 대상일까? (마감 2027-01-03) https://www.gukjenews.com/news/articleView.html?idxno=3787498
@@ -49,6 +49,15 @@
 - 티메프 사태의 끝나지 않은 고통…피해업체에 돌아온 상환 청구서 (마감 2027-02-26) https://www.ppss.kr/news/articleView.html?idxno=327659
 
 ## 최근 24시간 소식
+- [기획 연재] 메모리 호황의 수명을 묻다 ① 최대 이익 낸 SK하이닉스, 주... (g-enews.com) https://www.g-enews.com/view.php?ud=202612201712493799fbbec65dfb_1
+- 찬양이 사명인데 생계 막막… 찬양사역 ‘고단한 이중직’ (kmib.co.kr) https://www.kmib.co.kr/article/20261220501321
+- 日·유럽 금리 올려도 엔화·유로화 약세…美와 격차 그대로 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122020133244059a1f309431_1
+- 복사도 힘겹던 '71세 인턴' 반년 후 실무 척척 '베테랑' (mt.co.kr) https://www.mt.co.kr/policy/2026/12/21/2026122019031629456
+- 민간 활주로 신설에 사활… 중부권 글로벌 관문으로 (kmib.co.kr) https://www.kmib.co.kr/article/20261220501313
+- 여행이 준 최고의 선물, 다음 여행이 가능한 삶 (kmib.co.kr) https://www.kmib.co.kr/article/20261220501277
+- [패트롤] 군포시의회-부천시의회-안산시의회-하남시의회 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261221022435868
+- 비트코인 옵션 100억 달러 크리스마스 만기 앞두고 내재변동성 106%에서... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184883
+- 딜로이트 직원 38만9450명 급여 기록 털려…사고 발견 80일 만에 통지 시... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184882
 - 코스피 '산타랠리' 이어갈까…뉴욕증시 훈풍에도 외국인 매도·반도체 ... (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000095409
 - 비트코인 4만달러 재시험할까 ' 금리 인상에 달러 강세까지' (khgames.co.kr) https://www.khgames.co.kr/news/articleView.html?idxno=311566
 - '전라도 퍼주기' 지적에 李 "걱정 않으셔도…청와대도 세종 간다" (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60921
@@ -70,12 +79,3 @@
 - 러트닉은 참석, 김정관은 도쿄행… 시작부터 이상했다 (chosun.com) https://www.chosun.com/economy/industry-company/2026/12/21/TLONRMDZFRGALJBWM26OUNBRLI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 트럼프, 원잠 질문에 “한국 사랑해”… 전작권은 루비오에 답변 넘겨 (chosun.com) https://www.chosun.com/politics/diplomacy-defense/2026/12/21/7PFGGJGMVVG6TJM5CHU7THN4A4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 인천 영종구, 내년 4851억 예산안 확정… 사회복지·민생안정에 집중 (ic.newdaily.co.kr) https://ic.newdaily.co.kr/site/data/html/2026/12/21/2026122150004.html
-- 동네 밥집이 사라진다, 코로나 때보다 손님 없다...한식당 7079곳 '폐업 ... (jibs.co.kr) https://www.jibs.co.kr/news/articles/articlesDetail/68914?feed=na
-- 명분만 ‘균형 발전’… 정치 논리에 휘둘리는 주먹구구식 공공기관 이... (chosun.com) https://www.chosun.com/economy/economy_general/2026/12/21/U2HUWTI5PNALHEFLBWS6LRB4KA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 복기왕 " 철도 가 균형발전 핵심"…103.6조 투자 실효성 제고 모색 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054418
-- 코스피 대형주 약세 속 중소형주 '선방' (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797781160695839276
-- 美, 소말리아 난민 4400명 추방 추진…“미국 사회에 통합 안 돼” (munhwa.com) https://www.munhwa.com/article/11640039?ref=naver
-- 집값 하락 경기 외곽까지 대출 묶자 주민들 “실수요자 이동 막아” 반... (chosun.com) https://www.chosun.com/economy/real_estate/2026/12/21/SKN6WACG5BBWDHG2M7RQXGQ32A/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 외국인 11거래일 연속 '팔자'…내년 증시 최대 변수 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797780923695840276
-- [부동산 100자 정보] 평내4지구 5000여 가구 업무 협약 외 (chosun.com) https://www.chosun.com/economy/real_estate/2026/12/21/77O4EF4EBJETBLW75OXNDUL5FY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 수원시, 전쟁고아 품은 '앙카라학원' 역사로 지방외교 우수상 (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94537

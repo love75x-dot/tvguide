@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-21 02:08 (한국 시간)
+갱신: 2026-12-21 03:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **LG이노텍** (언론사 43곳)
    - 피지컬 AI 도전장 내민 LG이노텍… CES에서 로봇 혁신 기술 대거 공개 https://www.segye.com/newsView/20261220508881?OutUrl=naver
@@ -57,9 +57,9 @@
    - 산업인력공단 "8만839명 구인·구직자 개인정보 유출 "…아이디·성명 등... https://www.livebiz.today/news/articleView.html?idxno=207837
    - 한국수력원자력 해킹 에 임직원 1만7천 명 개인정보 유출 …원전 제어망은... https://www.wikitree.co.kr/articles/1184857
 2. **해킹** (언론사 58곳)
+   - WSJ "보안 점검용 AI도구 '아르텍스' 전세계 해킹 주무기로" http://www.yonhapnewstv.co.kr/news/AKR20261221022201MnR
    - 보안 점검용이었는데…AI도구 '아르텍스', 전세계 해킹 주무기로 https://www.yna.co.kr/view/AKR20261221001000072?input=1195m
    - AI 해킹 공포에… ‘인터넷 끊긴 일상’ 연습하는 지구촌 https://www.chosun.com/economy/tech_it/2026/12/21/P5DPVKFQJJHPXHCMOREVMJQ3DM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - 해킹 형량 2배 올렸지만, 법정 세울 해커가 없다...전문가들 "AI 예방·초... https://www.ajunews.com/view/20261220150230292
 3. **그램 프로** (언론사 20곳)
    - 16형 노트북 '1kg의 벽' 깼다…CES서 'LG 그램 프로 AI 2027' 공개 https://www.apnews.kr/news/articleView.html?idxno=3054416
    - LG전자, 16형 노트북 '1kg 벽' 깼다… 990g 그램 프로 CES서 공개 http://www.biztribune.co.kr/news/articleView.html?idxno=364749
@@ -78,6 +78,7 @@
    - [주간 ETF] AI 반도체 넘어 광통신까지...美 AI 인프라 ETF 수익률 상위... https://www.pinpointnews.co.kr/news/articleView.html?idxno=516072
 
 ## 최근 자동차·오토바이 소식
+- [車산업 HOT 뉴스] 11월 자동차 수출액 2.8% 줄었지만…친환경차 누적 2... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155804
 - [세계 수소경제 대전환 ⑥] 수소충전소의 경제학…충전가격과 가동률, ... (esgeconomy.com) https://www.esgeconomy.com/news/articleView.html?idxno=17848
 - 美 신차 신뢰도 혼다 첫 1위…제네시스· 현대차 순위 역전 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122020182568969a1f309431_1
 - 테슬라 반도체 투자 80억달러…머스크 추산과 왜 다를까 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122020155968539a1f309431_1
@@ -97,9 +98,10 @@
 - 미국 물가 잡히면 반도체주 웃는다…삼성전자·하이닉스 주목 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=516002
 - 중국, 한국산 합성고무 관세 5년 더 매긴다…금호석유화학 영향은? (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=515996
 - 정의선 야심작 GV90, 재계 총수 1호 고객은 이재용 (joongang.co.kr) https://www.joongang.co.kr/article/25489214
-- 용 제목 6개 1. 알루미늄 창호 회사인 줄 알았는데…남선알미늄 매출 절... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=516061
 
 ## 최근 IT 소식
+- 환경미화원·산악구조대도 쓴다… 일상 파고드는 ‘입는 로봇’ (kmib.co.kr) https://www.kmib.co.kr/article/20261220501256
+- WSJ "보안 점검용 AI도구 '아르텍스' 전세계 해킹 주무기로" (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261221022201MnR
 - 딜로이트 직원 38만9450명 급여 기록 털려…사고 발견 80일 만에 통지 시... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184882
 - 봉신계획 이후 등장한 새로운 강적! '봉신연의 리저렉션', 후지사키 류가... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229356
 - 친구들과 함께 맞추는 1만 조각의 퍼즐! '투게더 인 피시스' 스팀 출시 (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229354
@@ -118,5 +120,3 @@
 - '원전 자료 유출 ' 한수원, 또 뚫렸다…이번엔 임직원 1만7000명 정보 유출 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=358031
 - D램 고점론에도… “내년 年 매출 1조 달러 뚫고 2030년까지 유지” (kmib.co.kr) https://www.kmib.co.kr/article/20261220501309
 - 내년 D램 가격 40%↑…1조달러 시대 전망 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797779744695845276
-- 16형 노트북 '1kg의 벽' 깼다…CES서 'LG 그램 프로 AI 2027' 공개 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054416
-- 삼성전기, 4분기 사상 최대 실적 전망…AI 반도체가 끌어 올린다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=515946

@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-21T04:10:54.326664+09:00",
+ "updated": "2026-12-21T05:08:43.924805+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 25,
+   "count": 26,
    "angles": [
     "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "동지 팥죽, 설탕 안 넣어도 혈당 올라요… “쌀·새알심 줄여라”",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802088.html",
+     "t": "2026-12-21T05:01:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "식후 바로 앉아 있으면 혈당 이 더 오른다, 10분 걷기의 힘",
      "link": "https://www.jemin.com/news/articleView.html?idxno=853749",
@@ -33,12 +39,6 @@
      "link": "https://www.segye.com/newsView/20261202511048?OutUrl=naver",
      "t": "2026-12-20T14:28:00+09:00",
      "by": "segye.com"
-    },
-    {
-     "title": "전당뇨 중장년, 운동했더니 혈당 지표 세 개 모두 낮아졌다",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=102974",
-     "t": "2026-12-20T12:48:00+09:00",
-     "by": "k-health.com"
     }
    ]
   },
@@ -247,6 +247,44 @@
    ]
   },
   {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [],
+   "items": [
+    {
+     "title": "겨울 감기, 손만 씻어도 줄어든다…핵심은 '20초'다",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853776",
+     "t": "2026-12-21T04:30:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "“감기 독감엔 비타민 C 한 움큼?”⋯고용량 메가도스, 신장엔 ‘독’?",
+     "link": "https://kormedi.com/?p=2927503",
+     "t": "2026-12-20T22:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "감기 는 나았는데 멈추지 않는 아이 기침…4주 넘으면 원인 찾아야",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91860",
+     "t": "2026-12-19T23:32:00+09:00",
+     "by": "industrynews.co.kr"
+    },
+    {
+     "title": "감기 걸렸던 아이가 열 내리고 콧물 멎어도 기침 계속하면 '감염 후 기침...",
+     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60494",
+     "t": "2026-12-19T16:42:00+09:00",
+     "by": "koreahealthlog.com"
+    },
+    {
+     "title": "\" 감기 몸살인 줄…\" 겨울철 '난방 두통', 뇌혈관 질환 증상과 구별해야",
+     "link": "https://www.sportschosun.com/life/2026-12-19/202612190100110400008481",
+     "t": "2026-12-19T09:27:00+09:00",
+     "by": "sportschosun.com"
+    }
+   ]
+  },
+  {
    "name": "다이어트",
    "kind": "운동·생활",
    "count": 8,
@@ -329,44 +367,6 @@
    ]
   },
   {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [],
-   "items": [
-    {
-     "title": "“감기 독감엔 비타민 C 한 움큼?”⋯고용량 메가도스, 신장엔 ‘독’?",
-     "link": "https://kormedi.com/?p=2927503",
-     "t": "2026-12-20T22:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "감기 는 나았는데 멈추지 않는 아이 기침…4주 넘으면 원인 찾아야",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91860",
-     "t": "2026-12-19T23:32:00+09:00",
-     "by": "industrynews.co.kr"
-    },
-    {
-     "title": "감기 걸렸던 아이가 열 내리고 콧물 멎어도 기침 계속하면 '감염 후 기침...",
-     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60494",
-     "t": "2026-12-19T16:42:00+09:00",
-     "by": "koreahealthlog.com"
-    },
-    {
-     "title": "\" 감기 몸살인 줄…\" 겨울철 '난방 두통', 뇌혈관 질환 증상과 구별해야",
-     "link": "https://www.sportschosun.com/life/2026-12-19/202612190100110400008481",
-     "t": "2026-12-19T09:27:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "감기 뒤끝 8주째? 진짜 범인은 따로 있습니다",
-     "link": "https://www.khan.co.kr/article/202612190900035",
-     "t": "2026-12-19T09:00:00+09:00",
-     "by": "khan.co.kr"
-    }
-   ]
-  },
-  {
    "name": "단백질",
    "kind": "영양제",
    "count": 6,
@@ -411,11 +411,9 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 6,
+   "count": 5,
    "angles": [
-    "부작용",
-    "에 좋은",
-    "먹는 법"
+    "부작용"
    ],
    "items": [
     {
@@ -555,37 +553,6 @@
    ]
   },
   {
-   "name": "견과류",
-   "kind": "식품·제철",
-   "count": 3,
-   "angles": [
-    "부작용",
-    "에 좋은",
-    "먹는 법",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "‘견과류’ 당뇨병 위험 낮추는 이유…“꾸준히 먹으면 ‘이것’ 늘어”",
-     "link": "https://www.nongmin.com/article/20261216500136",
-     "t": "2026-12-19T10:36:00+09:00",
-     "by": "nongmin.com"
-    },
-    {
-     "title": "“장내 미생물 좋아지고 당뇨병 막는 효과 ” 견과류 꾸준히 먹을 이유",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/17/2026121702701.html",
-     "t": "2026-12-18T08:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "호두 먹으면 장 속이 바뀐다?…당뇨 위험도 낮추는 견과류",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR202612180012502bT",
-     "t": "2026-12-18T05:01:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    }
-   ]
-  },
-  {
    "name": "대장암",
    "kind": "질환·증상",
    "count": 3,
@@ -664,6 +631,31 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632403",
      "t": "2026-12-18T08:30:00+09:00",
      "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "견과류",
+   "kind": "식품·제철",
+   "count": 2,
+   "angles": [
+    "부작용",
+    "에 좋은",
+    "먹는 법",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "‘견과류’ 당뇨병 위험 낮추는 이유…“꾸준히 먹으면 ‘이것’ 늘어”",
+     "link": "https://www.nongmin.com/article/20261216500136",
+     "t": "2026-12-19T10:36:00+09:00",
+     "by": "nongmin.com"
+    },
+    {
+     "title": "“장내 미생물 좋아지고 당뇨병 막는 효과 ” 견과류 꾸준히 먹을 이유",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/17/2026121702701.html",
+     "t": "2026-12-18T08:01:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T04:10:54.326664+09:00",
+ "updated": "2026-12-21T05:08:43.924805+09:00",
  "all": [
   {
    "name": "개인정보 유출",
@@ -39,8 +39,26 @@
   },
   {
    "name": "해킹",
-   "count": 57,
+   "count": 56,
    "items": [
+    {
+     "title": "보안용 AI가 해킹 무기로…글로벌 금융권 해킹 비상",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353947?division=NAVER",
+     "t": "2026-12-21T05:10:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
+    {
+     "title": "JP모건·씨티까지 노렸다…AI 해킹 공포에 보안주 주목",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516079",
+     "t": "2026-12-21T05:02:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
+    {
+     "title": "한수원 해킹 … 직원 1만7000명 정보 유출",
+     "link": "https://www.donga.com/news/Society/article/all/20261220/135235253/2",
+     "t": "2026-12-21T04:32:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "퀘스트 해킹 으로 환자 245만 명 정보 노출…사회보장번호·진단 코드까...",
      "link": "https://www.wikitree.co.kr/articles/1184886",
@@ -52,24 +70,6 @@
      "link": "http://www.yonhapnewstv.co.kr/news/AKR20261221022201MnR",
      "t": "2026-12-21T02:22:00+09:00",
      "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "보안 점검용이었는데…AI도구 '아르텍스', 전세계 해킹 주무기로",
-     "link": "https://www.yna.co.kr/view/AKR20261221001000072?input=1195m",
-     "t": "2026-12-21T01:43:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "AI 해킹 공포에… ‘인터넷 끊긴 일상’ 연습하는 지구촌",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/21/P5DPVKFQJJHPXHCMOREVMJQ3DM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-21T00:32:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "해킹 형량 2배 올렸지만, 법정 세울 해커가 없다...전문가들 \"AI 예방·초...",
-     "link": "https://www.ajunews.com/view/20261220150230292",
-     "t": "2026-12-21T00:02:00+09:00",
-     "by": "ajunews.com"
     }
    ]
   },
@@ -183,8 +183,20 @@
   },
   {
    "name": "반도체",
-   "count": 18,
+   "count": 17,
    "items": [
+    {
+     "title": "[2026결산-①전자] 삼성·SK 반도체 , 초호황…삼성·LG 가전, B2B로 돌파구",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095918",
+     "t": "2026-12-21T05:00:00+09:00",
+     "by": "shinailbo.co.kr"
+    },
+    {
+     "title": "미국, 중국 반도체 숨통 조인다…한국 소부장 기업 실적개선 기회 올까",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516078",
+     "t": "2026-12-21T04:58:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
     {
      "title": "삼성전기, 4분기 사상 최대 실적 전망…AI 반도체가 끌어 올린다",
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515946",
@@ -202,18 +214,6 @@
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516072",
      "t": "2026-12-20T22:00:00+09:00",
      "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "건설경기 죽을 판인데…또다른 ' 반도체 잭팟' 삼성 E&A '훨훨' [분석+]",
-     "link": "https://www.hankyung.com/article/2026122010427",
-     "t": "2026-12-20T21:01:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "건설사 다 죽는다는데…' 반도체 24조 잭팟' 터질 회사 정체 [분석+]",
-     "link": "https://www.hankyung.com/article/2026122010427",
-     "t": "2026-12-20T21:01:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   }

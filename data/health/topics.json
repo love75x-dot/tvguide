@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T06:26:38.748223+09:00",
+ "updated": "2026-12-21T07:10:54.418377+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -83,6 +83,48 @@
    ]
   },
   {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 18,
+   "angles": [
+    "에 좋은",
+    "부작용",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "겨울 아침 혈압이 더 오르는 이유, 외출 전 '목과 손'부터 감싸세요",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853810",
+     "t": "2026-12-21T07:10:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "으슬으슬 추워지면 혈압도 오른다? 겨울철 혈압 관리법",
+     "link": "https://www.ytn.co.kr/_ln/0103_202612210648244060",
+     "t": "2026-12-21T06:48:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "혈압 낮추려면 아침에 뭘 먹어야 할까…추천 식단 5가지",
+     "link": "https://www.radiokorea.com/news/article.php?uid=513197",
+     "t": "2026-12-20T23:56:00+09:00",
+     "by": "radiokorea.com"
+    },
+    {
+     "title": "어제 술 마셨다면 오늘 사우나는 금물…혈압 뚝·심장 부담 [헬스픽]",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/20/20261220500074?wlog_tag3=naver",
+     "t": "2026-12-20T16:26:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "겨울철 혈압 변동 주의…고혈압·고령자는 추위에 특히 조심",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01236566645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-20T09:09:00+09:00",
+     "by": "edaily.co.kr"
+    }
+   ]
+  },
+  {
    "name": "독감",
    "kind": "질환·증상",
    "count": 17,
@@ -121,48 +163,6 @@
      "link": "https://www.sportschosun.com/life/2026-12-19/202612190100110740008499",
      "t": "2026-12-19T11:00:00+09:00",
      "by": "sportschosun.com"
-    }
-   ]
-  },
-  {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 16,
-   "angles": [
-    "에 좋은",
-    "부작용",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "혈압 낮추려면 아침에 뭘 먹어야 할까…추천 식단 5가지",
-     "link": "https://www.radiokorea.com/news/article.php?uid=513197",
-     "t": "2026-12-20T23:56:00+09:00",
-     "by": "radiokorea.com"
-    },
-    {
-     "title": "어제 술 마셨다면 오늘 사우나는 금물…혈압 뚝·심장 부담 [헬스픽]",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/20/20261220500074?wlog_tag3=naver",
-     "t": "2026-12-20T16:26:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "겨울철 혈압 변동 주의…고혈압·고령자는 추위에 특히 조심",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01236566645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-20T09:09:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "전국 기온 뚝 영하권 추위 '혈압' 비상…고혈압부터 기립성 저혈압까지",
-     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60493",
-     "t": "2026-12-19T16:38:00+09:00",
-     "by": "koreahealthlog.com"
-    },
-    {
-     "title": "혈압 잴 때마다 '들쭉날쭉'…평균 혈압만 보고 안심할 일 아니다",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60872",
-     "t": "2026-12-19T15:01:00+09:00",
-     "by": "weekly.chosun.com"
     }
    ]
   },
@@ -411,7 +411,7 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 6,
+   "count": 5,
    "angles": [
     "부작용"
    ],
@@ -490,6 +490,48 @@
    ]
   },
   {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "먹는 법",
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "“콜레스테롤 높으면 꼭 드세요”…혈관 건강에 좋은 음식 5가지",
+     "link": "https://kormedi.com/?p=2927639",
+     "t": "2026-12-21T07:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "[Health&] ‘좋은 콜레스테롤’ HDL 수치 높으면 고혈압 발병 위험 더 낮...",
+     "link": "https://www.joongang.co.kr/article/25489307",
+     "t": "2026-12-21T05:30:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "토론토대 연구 팀 \"일반 우유 매일 섭취 해도 체중·콜레스테롤 유의한 증...",
+     "link": "https://www.hankyung.com/article/202612188405O",
+     "t": "2026-12-18T11:54:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "'우유·유제품 섭취 늘렸더니' 콜레스테롤 유의한 증가 없이 영양 소 섭...",
+     "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32823",
+     "t": "2026-12-18T11:00:00+09:00",
+     "by": "thebilliards.kr"
+    },
+    {
+     "title": "운동 후 15분 사우나, 운동 만 할 때보다 LDL 콜레스테롤 더 낮아져",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632403",
+     "t": "2026-12-18T08:30:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "우울증",
    "kind": "질환·증상",
    "count": 4,
@@ -555,41 +597,6 @@
      "link": "https://www.safetynews.co.kr/news/articleView.html?idxno=252208",
      "t": "2026-12-18T11:30:00+09:00",
      "by": "safetynews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "먹는 법",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "[Health&] ‘좋은 콜레스테롤’ HDL 수치 높으면 고혈압 발병 위험 더 낮...",
-     "link": "https://www.joongang.co.kr/article/25489307",
-     "t": "2026-12-21T05:30:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "토론토대 연구 팀 \"일반 우유 매일 섭취 해도 체중·콜레스테롤 유의한 증...",
-     "link": "https://www.hankyung.com/article/202612188405O",
-     "t": "2026-12-18T11:54:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "'우유·유제품 섭취 늘렸더니' 콜레스테롤 유의한 증가 없이 영양 소 섭...",
-     "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32823",
-     "t": "2026-12-18T11:00:00+09:00",
-     "by": "thebilliards.kr"
-    },
-    {
-     "title": "운동 후 15분 사우나, 운동 만 할 때보다 LDL 콜레스테롤 더 낮아져",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632403",
-     "t": "2026-12-18T08:30:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -776,29 +783,6 @@
    ]
   },
   {
-   "name": "커피",
-   "kind": "식품·제철",
-   "count": 2,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "산미 강한 커피가 좋은 커피?… 건강 에도 더 좋을까",
-     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81300",
-     "t": "2026-12-19T09:00:00+09:00",
-     "by": "mkhealth.co.kr"
-    },
-    {
-     "title": "하루 커피 2~3잔 마시면 심방세동 발생 위험 11% 낮아",
-     "link": "https://www.segye.com/newsView/20261218501693?OutUrl=naver",
-     "t": "2026-12-18T06:44:00+09:00",
-     "by": "segye.com"
-    }
-   ]
-  },
-  {
    "name": "피로",
    "kind": "질환·증상",
    "count": 2,
@@ -890,6 +874,20 @@
      "link": "http://aftertherain.kr/sub/contents/view.php?seq=98624",
      "t": "2026-12-19T00:00:00+09:00",
      "by": "aftertherain.kr"
+    }
+   ]
+  },
+  {
+   "name": "관절염",
+   "kind": "질환·증상",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "연세사랑병원, 무릎 관절염 치료에 관절 기능 평가 강조",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=270436",
+     "t": "2026-12-18T12:08:00+09:00",
+     "by": "finomy.com"
     }
    ]
   }

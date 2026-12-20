@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-21 00:08 (한국 시간)
+갱신: 2026-12-21 01:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **LG이노텍** (언론사 43곳)
    - 피지컬 AI 도전장 내민 LG이노텍… CES에서 로봇 혁신 기술 대거 공개 https://www.segye.com/newsView/20261220508881?OutUrl=naver
@@ -17,7 +17,7 @@
    - 영국, 1월 7일부터 미인증 차량 ' 자율주행 ' 광고 제한…보조 기능과 구... https://www.jemin.com/news/articleView.html?idxno=853740
    - LG이노텍, CES 2027서 로봇· 자율주행 솔루션 40여 종 공개 http://www.newslock.co.kr/news/articleView.html?idxno=143008
    - [CES 2027] LG이노텍, CES서 로봇· 자율주행 피지컬 AI 솔루션 공개 http://www.efnews.co.kr/news/articleView.html?idxno=134944
-5. **관세** (언론사 25곳)
+5. **관세** (언론사 24곳)
    - 중국, 한국산 합성고무 관세 5년 더 매긴다…금호석유화학 영향은? https://www.pinpointnews.co.kr/news/articleView.html?idxno=515996
    - ' 관세 15%' 넘어 '무역적자' 청구서…통상당국 2라운드 협상 https://www.edaily.co.kr/News/Read?newsId=01941766645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
    - 트럼프 “한미무역 불공정” 불만 노골화… 추가 투자· 관세 압박 우려... https://www.segye.com/newsView/20261220508434?OutUrl=naver
@@ -29,7 +29,7 @@
 ## 지금 화제인 차
 - **싼타페** 기사 18건 · 사전계약
 - **사이버트럭** 기사 17건 · 중고차 시세
-- **스포티지** 기사 6건
+- **스포티지** 기사 7건
 - **GV90** 기사 3건
 - **셀토스** 기사 3건
 - **쏘렌토** 기사 3건
@@ -57,9 +57,9 @@
    - 산업인력공단 "8만839명 구인·구직자 개인정보 유출 "…아이디·성명 등... https://www.livebiz.today/news/articleView.html?idxno=207837
    - 한국수력원자력 해킹 에 임직원 1만7천 명 개인정보 유출 …원전 제어망은... https://www.wikitree.co.kr/articles/1184857
 2. **해킹** (언론사 59곳)
+   - AI 해킹 공포에… ‘인터넷 끊긴 일상’ 연습하는 지구촌 https://www.chosun.com/economy/tech_it/2026/12/21/P5DPVKFQJJHPXHCMOREVMJQ3DM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 해킹 형량 2배 올렸지만, 법정 세울 해커가 없다...전문가들 "AI 예방·초... https://www.ajunews.com/view/20261220150230292
    - 서울시 바로녹색결제, 결제 정보 252건 유출 ···티머니모빌리티 해킹 ... https://www.nbntv.co.kr/news/articleView.html?idxno=4029402
-   - 한수원 해킹 닷새 뒤 인지…임직원 1만6993명 이름·사번 유출 https://www.news1.kr/economy/env-policy/6392980
 3. **그램 프로** (언론사 20곳)
    - 16형 노트북 '1kg의 벽' 깼다…CES서 'LG 그램 프로 AI 2027' 공개 https://www.apnews.kr/news/articleView.html?idxno=3054416
    - LG전자, 16형 노트북 '1kg 벽' 깼다… 990g 그램 프로 CES서 공개 http://www.biztribune.co.kr/news/articleView.html?idxno=364749
@@ -78,6 +78,9 @@
    - [주간 ETF] AI 반도체 넘어 광통신까지...美 AI 인프라 ETF 수익률 상위... https://www.pinpointnews.co.kr/news/articleView.html?idxno=516072
 
 ## 최근 자동차·오토바이 소식
+- [뉴스룸에서] 실패도 자산이다 (kmib.co.kr) https://www.kmib.co.kr/article/20261220501318
+- 스포티지, 美판매 쾌속질주… 기아 단일차종 첫 연간 20만대 눈앞 (donga.com) https://www.donga.com/news/Economy/article/all/20261220/135234182/2
+- 삼성, ‘울-등산복도 집에서 척척’ 세탁건조기 공개… LG, 무게 1kg 미만... (donga.com) https://www.donga.com/news/Economy/article/all/20261220/135233587/2
 - 중기부 AI 안경 체험, 촬영·녹음 금지에 사무실 밖 반출도 불가…내년... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184873
 - 내년 실손보험료 8∼9% 오른다… 車보험료도 인상 전망 (kmib.co.kr) https://www.kmib.co.kr/article/20261220501388
 - [하현옥의 세계경제전망] 공급 충격·AI 투자가 불러온 인플레에 중앙은... (joongang.co.kr) https://www.joongang.co.kr/article/25489245
@@ -95,11 +98,17 @@
 - 中 공급과잉에 발목잡힌 석유화학…"내년에도 반전 어려울 듯" (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=38911
 - ‘오래된 미래’ 뉴로모픽…피지컬AI 타고 산업 현장으로 [허진의 테크... (hankyung.com) https://www.hankyung.com/article/202612201450i
 - [한국보건산업진흥원 2026년 창업도약패키지 선정기업] 증강현실(AR) 및... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612201483d
-- [패트롤] 고양시-김포시-남양주시-양주시-파주시 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261220026535854
-- "국가주권은 거래의 대상이 아니다" (tongilnews.com) http://www.tongilnews.com/news/articleView.html?idxno=218642
-- 영국, 1월 7일부터 미인증 차량 ' 자율주행 ' 광고 제한…보조 기능과 구... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853740
 
 ## 최근 IT 소식
+- 한수원 이어 산업인력공단도 뚫렸다...공공기관 보안 '구멍 숭숭' (jibs.co.kr) https://www.jibs.co.kr/news/articles/articlesDetail/68917?feed=na
+- AI 사이버공격 4개월 새 91배…공포 빠진 글로벌 기업들, 핵심 자료 종이... (munhwa.com) https://www.munhwa.com/article/11640040?ref=naver
+- ‘시험 부실관리’ 산업인력공단 8만명 정보 유출 (chosun.com) https://www.chosun.com/national/labor/2026/12/21/SCMWGBL6PJABPLCPWUSCJM4OVY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- [뉴스룸에서] 실패도 자산이다 (kmib.co.kr) https://www.kmib.co.kr/article/20261220501318
+- AI 비서 일하니 광고 매출 ‘뚝’… 고민 깊은 네카오 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/21/4MHUXDWZNJB6PGDVQ26DTD72EA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- “새해 운세나 볼까” AI 사주 연말 특수 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/21/UESQTESF5BBKZMWRVBNNWGSZKI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- AI 해킹 공포에… ‘인터넷 끊긴 일상’ 연습하는 지구촌 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/21/P5DPVKFQJJHPXHCMOREVMJQ3DM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 삼성, ‘울-등산복도 집에서 척척’ 세탁건조기 공개… LG, 무게 1kg 미만... (donga.com) https://www.donga.com/news/Economy/article/all/20261220/135233587/2
+- ‘ AI 비서’ 빅뱅… 한컴도 내달 국내 출시 (donga.com) https://www.donga.com/news/Economy/article/all/20261220/135234115/2
 - '원전 자료 유출 ' 한수원, 또 뚫렸다…이번엔 임직원 1만7000명 정보 유출 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=358031
 - D램 고점론에도… “내년 年 매출 1조 달러 뚫고 2030년까지 유지” (kmib.co.kr) https://www.kmib.co.kr/article/20261220501309
 - 내년 D램 가격 40%↑…1조달러 시대 전망 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797779744695845276
@@ -111,12 +120,3 @@
 - [AI 데이터 센터 빛과 그림자] 정말 유해할까 (gjdream.com) http://www.gjdream.com/news/articleView.html?idxno=675253
 - 메모리 공급 부족의 나비효과…국내 반도체주 투자 셈법 달라졌다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=515998
 - 한미글로벌, 미국 사업 재편 나섰나…자회사 매각으로 현금 확보 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=515988
-- 화웨이, 엔비디아 추격 나섰지만…메모리·파운드리 모두 발목 잡혔다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=515997
-- 삼성전자 반도체 투자 확대 수혜…삼성물산 기업가치 재평가되나 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=515944
-- [수원대학교 창업지원단 모두의 창업] “영유아 테마 놀이 세트 대여 서... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612211487d
-- 새 폰값 보면 ‘눈앞이 핑핑’…액정 깨져도 ‘테이프 칭칭’ (joongang.co.kr) https://www.joongang.co.kr/article/25489224
-- 3사 엇비슷한 모두의 AI …“준비 시간 짧아 급하게 출시 ” (joongang.co.kr) https://www.joongang.co.kr/article/25489222
-- 키움증권, 브로커리지 힘 'ROE↑'…IB 확장 수익성 유지 '과제' [증권업... (fntimes.com) https://www.fntimes.com/html/view.php?ud=202612182241446331dd55077bc2_18
-- 3분의1 토막 난 AI 토큰값… AI 업계, 결국 '광고'로 간다 (ajunews.com) https://www.ajunews.com/view/20261220143310226
-- 쿠팡 적자 쇼크에 치고 나간 네이버·컬리 [2026년 유통결산 ②이커머스... (fntimes.com) https://www.fntimes.com/html/view.php?ud=202612182327029784dd55077bc2_18
-- [기자의 눈] '모두의 AI ' 보편화의 조건 (insnews.co.kr) https://www.insnews.co.kr/news/articleView.html?idxno=94462

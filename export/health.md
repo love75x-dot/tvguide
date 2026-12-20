@@ -1,12 +1,12 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-21 00:08 (한국 시간)
+갱신: 2026-12-21 01:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
+- **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **수면** (운동·생활, 기사 24건) · 많이 다룬 방향: 효능
-- **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **독감** (질환·증상, 기사 17건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **걷기** (운동·생활, 기사 9건) · 많이 다룬 방향: 효능
 - **고혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용
-- **걷기** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능
 - **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능, 에 좋은
 - **우유** (식품·제철, 기사 8건) · 많이 다룬 방향: 먹는 법, 효능
 - **감기** (질환·증상, 기사 7건)
@@ -18,6 +18,9 @@
 - **견과류** (식품·제철, 기사 3건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법, 효능
 
 ## 최근 24시간 건강 소식
+- 기존 검사서 놓친 위험 신호…AI는 얼굴 보고 알아챘다 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261220225039
+- "평소와 다른 통증, 절대 넘기지 마세요"…약사가 경고한 비만치료제 주... (newsis.com) https://www.newsis.com/view/NISX20261218_0003914343
+- 식후 바로 앉아 있으면 혈당 이 더 오른다, 10분 걷기의 힘 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853749
 - 강원도민 ‘비만·폭음·고혈압’ 전국 최고⋯건강생활실천율도 꼴찌 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261220501068
 - 동지에 팥죽 먹는 진짜 이유 "새알 나이만큼 먹는 의미" (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3787805
 - 원주시보건소, 심뇌혈관 질환 예방 관리사업 우수상 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261218500319
@@ -45,6 +48,3 @@
 - 만성 B형간염 ' 기능 적 완치' 가능성 열려…소량 음주도 간 건강 주의해... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216895
 - 국제성모병원 위탁 운영 '검단구 정신건강복지센터' 개소…상담부터 치... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216888
 - “하루 한 잔은 약주, 건강에 좋다더니”…7년 만에 뒤집힌 건강 상식 ... (sedaily.com) https://www.sedaily.com/article/20128972?ref=naver
-- 마스크 고리 버리지 말고 '이렇게' 써보세요…이 좋은 걸 왜 진작 몰랐... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184651
-- 서울시민 걷기·건강생활실천율 10년 연속 1위 (sedaily.com) https://www.sedaily.com/article/20128954?ref=naver
-- “췌장 5㎝ 남았다”…배연정이 겪은 수술 후 변화, 혈당·소화 관리는... (kormedi.com) https://kormedi.com/?p=2926287

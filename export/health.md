@@ -1,23 +1,26 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-20 13:10 (한국 시간)
+갱신: 2026-12-20 14:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 28건) · 많이 다룬 방향: 먹는 법, 에 좋은
+- **혈당** (질환·증상, 기사 29건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **수면** (운동·생활, 기사 25건) · 많이 다룬 방향: 효능
 - **독감** (질환·증상, 기사 18건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 효능
 - **우유** (식품·제철, 기사 13건) · 많이 다룬 방향: 먹는 법, 효능
 - **다이어트** (운동·생활, 기사 11건) · 많이 다룬 방향: 효능, 에 좋은, 먹는 법
 - **당뇨** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
-- **걷기** (운동·생활, 기사 9건) · 많이 다룬 방향: 효능
-- **고혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용
 - **치매** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은, 부작용
 - **감기** (질환·증상, 기사 8건)
+- **걷기** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능
+- **고혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
 - **단백질** (영양제, 기사 8건) · 많이 다룬 방향: 먹는 법, 부작용
 - **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법
 - **콜레스테롤** (질환·증상, 기사 5건) · 많이 다룬 방향: 먹는 법
 - **코로나** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은
 
 ## 최근 24시간 건강 소식
+- 리브위드·바이탈랩·카인드프로퍼티, 우지원 건강 브랜드 마케팅 협력 (etnews.com) https://www.etnews.com/20261220000079
+- 기온 뚝 떨어진 본격 겨울, 어르신 건강 지키는 예방수칙 (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81320
+- 손목닥터9988 효과 ?…서울시민 10명 중 7명 꾸준히 걷는다 (fnnews.com) https://www.fnnews.com/news/202612201349533894
 - 농작업 안전재해 예방 평가 도지사 표창 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=943235
 - 반려견이 내게 주는 또 하나의 건강 이점, ‘산책’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801929.html
 - 안동시, ‘2026년 자살 예방 우수 지방정부’ 선정 (kbsm.net) https://www.kbsm.net/news/view.php?idx=546719
@@ -28,6 +31,7 @@
 - “남친에게 혼전순결 선언 후 운동 ·공부 열심히 하는데도 성욕이 더 심... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183511
 - “달달해서 자꾸 손 가는데”⋯홍시 한 개 먹으면 혈당엔 무슨 일이? (kormedi.com) https://kormedi.com/?p=2927570
 - 속 편하자고 먹은 음식이… 혈당 지수가 라면의 2배? (etnews.com) https://www.etnews.com/20261220000053
+- 속 편하자고 먹은 흰죽이… 혈당 지수가 라면의 2배? (etnews.com) https://www.etnews.com/20261220000053
 - "배변할 때 힘 주다가 심장에 무리"... 변비 있으면 심부전 위험 높아 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71672
 - [논산다문화] 건양대, 유학생 건강 위한 필라테스 수업 성료 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261115010005056
 - 세계 5위 서울, 살기 좋은 도시로는 20위…파리와 격차 보니 (news1.kr) https://www.news1.kr/local/moi/6392466
@@ -44,7 +48,3 @@
 - 보은군농업기술센터, 농작업 안전재해 예방 분야 3관왕 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1200588
 - ㈜토리식품, 상주시치매안심센터에 팥죽 800개 기부 (kbsm.net) https://www.kbsm.net/news/view.php?idx=546668
 - 과체중 아이 '충동 억제력' 높이는 운동 …1순위는 '공놀이' (k-health.com) https://www.k-health.com/news/articleView.html?idxno=102970
-- 나이 들수록 중요한 방광 건강 …자주 먹으면 좋은 식품은? (kormedi.com) https://kormedi.com/?p=2927909
-- 구로구, 방문건강관리사업 우수기관 선정…서울시장 표창 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5097054
-- [100세건강] 국가암검진만 받으면 될까…40대가 챙길 검사들은 (news1.kr) https://www.news1.kr/bio/welfare-medical/6391364
-- 대전보건환경연구원 "지역 급식소·외식업소 납품 수산물 수은 검사…모... (chungnamilbo.co.kr) http://www.chungnamilbo.co.kr/news/articleView.html?idxno=927849

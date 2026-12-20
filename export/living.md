@@ -1,21 +1,21 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-20 13:10 (한국 시간)
+갱신: 2026-12-20 14:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 168건) · 많이 다룬 방향: 추천, 주의
-- **난방** (계절 살림, 기사 65건) · 많이 다룬 방향: 절약, 주의, 추천
-- **전기요금** (생활비·절약, 기사 21건) · 많이 다룬 방향: 절약
-- **관리비** (생활비·절약, 기사 6건)
-- **동파** (계절 살림, 기사 6건)
+- **김장** (계절 살림, 기사 167건) · 많이 다룬 방향: 추천, 주의
+- **난방** (계절 살림, 기사 63건) · 많이 다룬 방향: 절약, 주의, 추천
+- **전기요금** (생활비·절약, 기사 23건) · 많이 다룬 방향: 절약
 - **보일러** (계절 살림, 기사 6건)
-- **인테리어** (인테리어·가구, 기사 6건)
-- **트리** (인테리어·가구, 기사 6건)
 - **곰팡이** (청소·세탁, 기사 5건) · 많이 다룬 방향: 주의
+- **관리비** (생활비·절약, 기사 5건)
+- **인테리어** (인테리어·가구, 기사 5건)
+- **트리** (인테리어·가구, 기사 5건)
 - **할인** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약, 추천
 - **난방비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약
-- **생활비** (생활비·절약, 기사 3건) · 많이 다룬 방향: 방법
-- **세제** (청소·세탁, 기사 3건)
+- **동파** (계절 살림, 기사 3건)
 - **커튼** (인테리어·가구, 기사 3건) · 많이 다룬 방향: 방법, 주의
 - **가습기** (계절 살림, 기사 2건)
+- **먼지** (청소·세탁, 기사 2건)
+- **생활비** (생활비·절약, 기사 2건) · 많이 다룬 방향: 방법
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **유모차** (출산·육아) 클릭 ▲85% · 블로그 후기 1762822
@@ -33,6 +33,15 @@
 - 할인행사: 블프, 넾다세일, 십일절
 
 ## 최근 리빙 소식
+- 전기요금 연료비 조정단가 현실화 논의 (yna.co.kr) https://www.yna.co.kr/view/PYH20261220053800013?input=1196m
+- 4년째 묶인 전기요금 연료비 조정단가 논의 (yna.co.kr) https://www.yna.co.kr/view/PYH20261220053900013?input=1196m
+- 경남도 김장 용 식재료 점검…식품위생 위반업체 3곳 적발 (idomin.com) https://www.idomin.com/news/articleView.html?idxno=2022656
+- 광주수피아여고, 김장 으로 잇는 ‘세대 간 따뜻한 정’ (geconomy.co.kr) https://www.geconomy.co.kr/news/article.html?no=327072
+- 김민재 이적으로 3억원 번 한수원…경기장 누비는 에너지 공기업[세종백... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10975070?ref=naver
+- 광복회 대구지부, 독립유공자 후손 위한 김장 나눔 (imaeil.com) https://www.imaeil.com/page/view/2026122013431368873
+- 플라스틱처럼 재활용품인 줄 알았는데…다 쓴 고무장갑, 이렇게 버려야... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184375
+- 유통 김장 용 재료에서 기준치 5.4배 잔류농약 검출 (knnews.co.kr) https://www.knnews.co.kr/news/articleView.php?idxno=1557854
+- 단양장애인복지관, 저소득 장애인 독거 어르신 20가정에 김장 김치 전달 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=943300
 - [울산소식]롯데이네오스화학, 김장 김치 나눔 등 (newsis.com) https://www.newsis.com/view/NISX20261220_0003916366
 - 욕실 배수구에 지퍼백 1장만 올려보세요…살림꾼들이 써먹는 비법이래... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184439
 - 겨울철 청소, 뜨거운 물 능사는 아니다…혈흔·울 니트·프라이팬 피하... (khan.co.kr) https://www.khan.co.kr/article/202612201300001
@@ -44,12 +53,3 @@
 - 4년 넘게 묶인 전기요금 연료비 단가…상하한 확대 논의 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612200020
 - 롯데마트 임직원들, 월급 끝전 모아 250가구에 따뜻한 겨울 선물 (insight.co.kr) https://www.insight.co.kr/news/586822
 - 한국도로공사 부산경남본부, 20년째 지역사회 나눔… 김장 후원금 전달 (kukinews.com) https://www.kukinews.com/article/view/kuk202612200009?mtm_campaign=naver
-- [민생 현장] 홈플러스 67개 점포 휴업 3주 넘어…직원·입점 상인·농가... (kor.theasian.asia) http://kor.theasian.asia/archives/426695
-- [포토뉴스]쌍용C&E 동해공장, 에너지 취약계층에 따뜻한 겨울나기 지원 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261220500028
-- 수원 골목 복지망 지키는 새마을 지도자… 김장 2천 가구에 온기 전달 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261219010006772
-- 4년 넘게 '5원'에 갇힌 전기요금 연료비 연동제…상하한 확대되나 (ajunews.com) https://www.ajunews.com/view/20261220102318697
-- 얇은 이불 두 장, 똑딱단추로 한 채처럼 고정 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=426159
-- '새신랑' 장동윤, 꽃무늬 조끼에 일바지까지.. 김장 삼매경 (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-20/202612200100114280008807
-- 월급 끝전 모아 이웃에 온기…롯데마트, 취약계층 250가구 지원 (etnews.com) https://www.etnews.com/20261220000033
-- 이순식 김천시의원, 집합건물 관리 감독 조례안 대표발의 (kbmaeil.com) https://www.kbmaeil.com/article/20261220500059
-- [나눔 트렌드] 광주 살레여중 학생들, 김장 김치 150㎏·목도리 기부로 이... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158572

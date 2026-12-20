@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-20T09:08:57.024107+09:00",
+ "updated": "2026-12-20T09:47:35.337032+09:00",
  "car": [
   {
    "name": "현대차그룹 새만금",
-   "count": 30,
+   "count": 28,
    "items": [
     {
      "title": "현대차그룹 새만금 AI 데이터센터 투자 10조원으로 확대…내년 3월 착공...",
@@ -111,8 +111,14 @@
   },
   {
    "name": "자율주행",
-   "count": 21,
+   "count": 20,
    "items": [
+    {
+     "title": "LG이노텍, CES 2027서 피지컬 AI 솔루션 공개…로봇· 자율주행 공략",
+     "link": "https://www.etoday.co.kr/news/view/2663032",
+     "t": "2026-12-20T09:20:00+09:00",
+     "by": "etoday.co.kr"
+    },
     {
      "title": "휴대 전화 소프트웨어에서 자율주행 까지…강남의 밤을 달리는 로보택시",
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=889684",
@@ -136,19 +142,31 @@
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637838",
      "t": "2026-12-20T06:46:00+09:00",
      "by": "cbci.co.kr"
-    },
-    {
-     "title": "미중은 무인택시 달리는데...한국 자율주행 '걸음마'",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612200642153683",
-     "t": "2026-12-20T06:42:00+09:00",
-     "by": "ytn.co.kr"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 19,
+   "count": 21,
    "items": [
+    {
+     "title": "국내 소비자 10명 중 7명 “전기차는 테슬라”",
+     "link": "https://biz.chosun.com/industry/company/2026/12/20/BXEALWFDTZH4JNZJYZQQMPWQPA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-20T09:47:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "서울 신규 등록차, 4대 중 1대 전기차 …보급 신청 역대 최대",
+     "link": "https://biz.heraldcorp.com/article/10974758?ref=naver",
+     "t": "2026-12-20T09:46:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "\"전기차 하면 테슬라\"…10명 중 7명 답해",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353897?division=NAVER",
+     "t": "2026-12-20T09:26:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
     {
      "title": "호남대 기계자동차학과, 현대차로부터 전기차 고전압 배터리 기증받아",
      "link": "https://www.etnews.com/20261218000463",
@@ -160,60 +178,42 @@
      "link": "https://www.sentv.co.kr/article/view/sentv202612200007",
      "t": "2026-12-20T08:40:00+09:00",
      "by": "sentv.co.kr"
-    },
-    {
-     "title": "현대 차 정의선, 체코 전기차 생산 둔화에도 1조대 투자…유럽 전동화 '...",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095546",
-     "t": "2026-12-20T07:10:00+09:00",
-     "by": "shinailbo.co.kr"
-    },
-    {
-     "title": "\"국내 소비자 10명 중 7명, 전기차 하면 테슬라 먼저 떠올려\"",
-     "link": "https://www.yna.co.kr/view/AKR20261218164900003?input=1195m",
-     "t": "2026-12-20T06:45:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "EU 전기차 보조금 ‘韓·日 부품 배제’ 충돌… 보호무역과 공급망 사이...",
-     "link": "https://www.g-enews.com/view.php?ud=2026121917084889360c8c1c064d_1",
-     "t": "2026-12-20T05:36:00+09:00",
-     "by": "g-enews.com"
     }
    ]
   },
   {
    "name": "로봇",
-   "count": 18,
+   "count": 21,
    "items": [
+    {
+     "title": "아파트 배달 갈등…정부·업계 '로봇·픽업존' 해법 찾는다",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324804&inflow=N",
+     "t": "2026-12-20T09:40:00+09:00",
+     "by": "newstomato.com"
+    },
+    {
+     "title": "LG이노텍, 로봇 손바닥에 ‘눈’ 달았다…내년 CES서 초소형 카메라 첫...",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612200931154760040",
+     "t": "2026-12-20T09:40:00+09:00",
+     "by": "dnews.co.kr"
+    },
+    {
+     "title": "LG이노텍, CES2027서 로봇 ‘눈과 손’ 첫 공개",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01243126645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-20T09:21:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "LG이노텍, CES 2027서 피지컬 AI 솔루션 공개…로봇· 자율주행 공략",
+     "link": "https://www.etoday.co.kr/news/view/2663032",
+     "t": "2026-12-20T09:20:00+09:00",
+     "by": "etoday.co.kr"
+    },
     {
      "title": "[로봇 시장 결산] 55만원부터 9억원까지 로봇 양산 '밀물'...다음 무대는...",
      "link": "https://www.thebigdata.co.kr/view.php?ud=2026121815125915550ecbf9426b_23",
      "t": "2026-12-20T09:02:00+09:00",
      "by": "thebigdata.co.kr"
-    },
-    {
-     "title": "[법조 인사이드] 서빙 로봇이 뜨거운 국물 쏟았다… 누가 배상해야 하나",
-     "link": "https://biz.chosun.com/topics/law_firm/2026/12/20/4SNDSIIRGVCU3H4NL3FPYD7TZA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-20T06:01:00+09:00",
-     "by": "biz.chosun.com"
-    },
-    {
-     "title": "中 반고체 양산차 잇단 출시, 국내 3사는 기존 설비·로봇으로 차별화",
-     "link": "https://www.g-enews.com/view.php?ud=2026121920205419352bd56fbc3c_1",
-     "t": "2026-12-20T03:30:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "[로봇온사이트] 로봇 업계 ' 자동차 엔지니어 대거 고용' 이유는?",
-     "link": "https://www.theguru.co.kr/news/article.html?no=111288",
-     "t": "2026-12-20T00:02:00+09:00",
-     "by": "theguru.co.kr"
-    },
-    {
-     "title": "현대차 , 피지컬AI 역대급 투자…GPU 5만장으로 로봇·자율차 학습",
-     "link": "https://www.mk.co.kr/article/12238405",
-     "t": "2026-12-19T17:56:00+09:00",
-     "by": "mk.co.kr"
     }
    ]
   }
@@ -221,8 +221,14 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 25,
+   "count": 26,
    "items": [
+    {
+     "title": "'배달 오토바이 금지' 아파트 갈등…단지 보안·배달 편의 확보 해법은...",
+     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237292",
+     "t": "2026-12-20T09:48:00+09:00",
+     "by": "mbn.mk.co.kr"
+    },
     {
      "title": "12세 아들 전동 오토바이 사고, 아버지 \"형사사건 아냐\"…기소 기각 신...",
      "link": "https://www.radiokorea.com/news/article.php?uid=513182",
@@ -246,12 +252,6 @@
      "link": "https://news.bizwatch.co.kr/article/real_estate/2026/12/18/0040",
      "t": "2026-12-20T07:07:00+09:00",
      "by": "bizwatch.co.kr"
-    },
-    {
-     "title": "'나 혼자 산다' 김민, 10년째 팔지 못한 오토바이 …아버지 향한 그리움...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853288",
-     "t": "2026-12-19T18:12:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },

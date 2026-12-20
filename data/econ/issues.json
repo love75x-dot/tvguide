@@ -1,11 +1,23 @@
 {
- "updated": "2026-12-20T09:08:57.024107+09:00",
+ "updated": "2026-12-20T09:47:35.337032+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
    "count": 29,
    "pinned": true,
    "items": [
+    {
+     "title": "고속도로·CTX·청주공항…거창한 국가 계획 감당할 수 있나",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010007935",
+     "t": "2026-12-20T09:18:00+09:00",
+     "by": "asiatoday.co.kr"
+    },
+    {
+     "title": "도로 건설에 전국 첫 도민 펀드 유치...용인~광주 고속 화 도로 2034년 완공",
+     "link": "https://www.hankookilbo.com/news/article/A2026122008560001507?did=NA",
+     "t": "2026-12-20T09:18:00+09:00",
+     "by": "hankookilbo.com"
+    },
     {
      "title": "가평 교통망 ·안전 예산 '겹경사'…가평~원주 고속도로·국도75호선 반영...",
      "link": "http://www.breaknews.com/1261938",
@@ -41,24 +53,12 @@
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2033136",
      "t": "2026-12-20T07:30:00+09:00",
      "by": "m-i.kr"
-    },
-    {
-     "title": "화순군, 제3차 고속도로 건설계획 3개 노선 반영…7조8167억원 규모",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096788",
-     "t": "2026-12-20T07:00:00+09:00",
-     "by": "shinailbo.co.kr"
-    },
-    {
-     "title": "서울 지하철 역 이름 '큰손' 금융사, 브랜드 마케팅 강화에 서울교통공사...",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454725",
-     "t": "2026-12-20T06:02:00+09:00",
-     "by": "businesspost.co.kr"
     }
    ]
   },
   {
    "name": "부동산 호재",
-   "count": 16,
+   "count": 15,
    "pinned": true,
    "items": [
     {
@@ -154,6 +154,18 @@
    "pinned": true,
    "items": [
     {
+     "title": "여수광양항만공사, 노사 15년째 무분규 임금협약",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725264",
+     "t": "2026-12-20T09:44:00+09:00",
+     "by": "newsfreezone.co.kr"
+    },
+    {
+     "title": "대구시, 내년 주거 급여 예산 444억 증액…저소득층 지원 확대",
+     "link": "https://www.news1.kr/local/daegu-gyeongbuk/6392621",
+     "t": "2026-12-20T09:41:00+09:00",
+     "by": "news1.kr"
+    },
+    {
      "title": "'최대 148만 5000원' 연말정산 막차 열흘 남았다…ISA·연금 막판 자금전...",
      "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065571642792053",
      "t": "2026-12-20T09:12:00+09:00",
@@ -188,25 +200,31 @@
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637590",
      "t": "2026-12-20T06:30:00+09:00",
      "by": "cbci.co.kr"
-    },
-    {
-     "title": "“ 월급 끊기면 어떻게 살지”…은퇴 후 생활비 관리하는 법 [퇴직금 들...",
-     "link": "https://www.mk.co.kr/article/12238467",
-     "t": "2026-12-20T06:16:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "월급 자투리 모아 이웃에 온기…롯데마트, 16년째 '끝전기부'",
-     "link": "https://www.newsis.com/view/NISX20261218_0003915631",
-     "t": "2026-12-20T06:00:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
   {
    "name": "코스피",
-   "count": 25,
+   "count": 26,
    "items": [
+    {
+     "title": "' 코스피 ' 산타 랠리 오나…23일 美 PCE가 운명 가른다",
+     "link": "https://economist.co.kr/article/view/ecn202612200003",
+     "t": "2026-12-20T09:40:00+09:00",
+     "by": "economist.co.kr"
+    },
+    {
+     "title": "[국내증시 전망] 외국인 12조원 팔고도 코스피 반등…삼성전자·SK하이닉...",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305140",
+     "t": "2026-12-20T09:38:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
+     "title": "외국인 올해 230조 던질 때… 코스피 , 자사주로 버텼다",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01256246645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-20T09:35:00+09:00",
+     "by": "edaily.co.kr"
+    },
     {
      "title": "자사주 매입 한도 완화 한달… 코스피 상장사 5곳만 활용",
      "link": "https://www.chosun.com/economy/stock-finance/2026/12/20/IYW44OEFYVATFNTMSTFSUJ3W4I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
@@ -218,31 +236,25 @@
      "link": "https://www.ddaily.co.kr/page/view/2026121813354492510",
      "t": "2026-12-20T09:00:00+09:00",
      "by": "ddaily.co.kr"
-    },
-    {
-     "title": "[증시전망] 5000선 지켜낸 코스피...뒤늦은 '산타랠리' 찾아올까",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723979",
-     "t": "2026-12-20T08:54:00+09:00",
-     "by": "digitaltoday.co.kr"
-    },
-    {
-     "title": "자사주 매입 한도 완화 한 달…초과 매입 코스피 상장사 5곳뿐",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889866",
-     "t": "2026-12-20T08:20:00+09:00",
-     "by": "gokorea.kr"
-    },
-    {
-     "title": "[공시] 12월 21일, 코스피 상장사 47개 종목 자사주 매수 신청",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=735037",
-     "t": "2026-12-20T08:12:00+09:00",
-     "by": "newstnt.com"
     }
    ]
   },
   {
    "name": "실업 급여",
-   "count": 7,
+   "count": 9,
    "items": [
+    {
+     "title": "실업 급여 받는 3명 중 1명은 60세 이상···고령층 수급자 17년 새 6.7배",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=646273",
+     "t": "2026-12-20T09:34:00+09:00",
+     "by": "seoulfn.com"
+    },
+    {
+     "title": "실업 급여 받는 60세 이상 고령자 17년간 3만명→19만5000명",
+     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261220.99099006389",
+     "t": "2026-12-20T09:29:00+09:00",
+     "by": "kookje.co.kr"
+    },
     {
      "title": "“일할 곳 없다”… 실업 급여 3명 중 1명이 ‘60세 이상’",
      "link": "https://economist.co.kr/article/view/ecn202612200001",
@@ -260,25 +272,97 @@
      "link": "https://biz.heraldcorp.com/article/10974932?ref=naver",
      "t": "2026-12-20T09:06:00+09:00",
      "by": "biz.heraldcorp.com"
+    }
+   ]
+  },
+  {
+   "name": "인상",
+   "count": 16,
+   "items": [
+    {
+     "title": "내년 실손보험료 8~9% 인상 유력…자동차보험도 인상 추진 검토",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=220845",
+     "t": "2026-12-20T09:46:00+09:00",
+     "by": "srtimes.kr"
     },
     {
-     "title": "\"답 없는 실업 급여 를 어찌할꼬\"…수급자 3명 중 1명 60세 이상",
-     "link": "https://www.hankyung.com/article/2026122006937",
-     "t": "2026-12-20T08:50:00+09:00",
-     "by": "hankyung.com"
+     "title": "美·유럽·日 잇따른 금리 인상…글로벌 재긴축에 연말 증시 향방은",
+     "link": "https://www.mediapen.com/news/view/1146002",
+     "t": "2026-12-20T09:40:00+09:00",
+     "by": "mediapen.com"
     },
     {
-     "title": "실업 급여 받는 3명 중 1명은 ‘60세 이상’",
-     "link": "https://magazine.hankyung.com/business/article/202612200701b",
-     "t": "2026-12-20T08:47:00+09:00",
-     "by": "magazine.hankyung.com"
+     "title": "\"내년엔 또 얼마 오를까\"…실손·자동차보험료 동반 인상 조짐",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353899?division=NAVER",
+     "t": "2026-12-20T09:38:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
+    {
+     "title": "[속보] 실손보험 5년간 10조 적자, 내년 보험료 8~9% 인상 전망…자동차...",
+     "link": "https://www.imaeil.com/page/view/2026122009190647328",
+     "t": "2026-12-20T09:32:00+09:00",
+     "by": "imaeil.com"
+    },
+    {
+     "title": "실손보험료 인상 폭 3년째 확대 전망…자동차보험도 인상 압박",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612200011",
+     "t": "2026-12-20T09:30:00+09:00",
+     "by": "sentv.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "외국인",
+   "count": 16,
+   "items": [
+    {
+     "title": "[국내증시 전망] 외국인 12조원 팔고도 코스피 반등…삼성전자·SK하이닉...",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305140",
+     "t": "2026-12-20T09:38:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
+     "title": "12조원 팔고도 멈추지 않는 외국인…내년 증시도 ‘살얼음판’",
+     "link": "https://biz.chosun.com/stock/stock_general/2026/12/20/DBWXL2PVCJHMZEI3PV5VAEAYTI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-20T09:36:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "외국인 올해 230조 던질 때… 코스피 , 자사주로 버텼다",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01256246645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-20T09:35:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "돌아온 '면세 쇼핑'…내국인은 지갑 열고 외국인은 닫았다",
+     "link": "https://view.asiae.co.kr/article/2026122009340255079",
+     "t": "2026-12-20T09:34:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "삼전·하이닉스 8조 넘게 던졌다…외국인 언제 돌아올까",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353894?division=NAVER",
+     "t": "2026-12-20T09:03:00+09:00",
+     "by": "biz.sbs.co.kr"
     }
    ]
   },
   {
    "name": "연말",
-   "count": 13,
+   "count": 14,
    "items": [
+    {
+     "title": "주간 금시세(금값) 전망... 연말 금가격 덮친 3대 악재 정체는",
+     "link": "https://www.wikitree.co.kr/articles/1184737",
+     "t": "2026-12-20T09:42:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "美·유럽·日 잇따른 금리 인상…글로벌 재긴축에 연말 증시 향방은",
+     "link": "https://www.mediapen.com/news/view/1146002",
+     "t": "2026-12-20T09:40:00+09:00",
+     "by": "mediapen.com"
+    },
     {
      "title": "연말 만기 ISA, 연금으로 옮길까?…달라지는 ISA 활용법",
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723867",
@@ -292,130 +376,46 @@
      "by": "fnnews.com"
     },
     {
-     "title": "“외국인 12조 팔아치웠는데”…코스피, 연말 산타랠리 올까 [증시레이...",
-     "link": "https://www.ddaily.co.kr/page/view/2026121813354492510",
-     "t": "2026-12-20T09:00:00+09:00",
-     "by": "ddaily.co.kr"
-    },
-    {
      "title": "[이번주 증시] 연말 앞두고 수급 민감도 높아질 듯",
      "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148609",
      "t": "2026-12-20T09:00:00+09:00",
      "by": "opinionnews.co.kr"
-    },
-    {
-     "title": "AI 투자붐이 '돈줄 죄기' 근거로…딜레마 직면한 연말 증시",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889867",
-     "t": "2026-12-20T08:22:00+09:00",
-     "by": "gokorea.kr"
     }
    ]
   },
   {
-   "name": "한은",
+   "name": "은행",
    "count": 12,
    "items": [
     {
-     "title": "이 대통령,한은 반발에 \"아쉽고 불편하겠지만 지방이전 협조해야\"",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026122008550618256",
-     "t": "2026-12-20T08:56:00+09:00",
-     "by": "busan.com"
+     "title": "집값 꺾여도 대출규제 유지…새해 은행 문턱은 낮아질 듯",
+     "link": "https://www.kmib.co.kr/article/20261220500086",
+     "t": "2026-12-20T09:47:00+09:00",
+     "by": "kmib.co.kr"
     },
     {
-     "title": "[글로컬] 한은의 지방 이전 반발, 특권의식 표출 아닌지",
-     "link": "https://www.yna.co.kr/view/AKR20261219058600546?input=1195m",
-     "t": "2026-12-20T08:08:00+09:00",
-     "by": "yna.co.kr"
+     "title": "은행이 먼저 알려주지 않는 혜택 7가지… SNS서 급속 확산 중",
+     "link": "https://www.wikitree.co.kr/articles/1184738",
+     "t": "2026-12-20T09:28:00+09:00",
+     "by": "wikitree.co.kr"
     },
     {
-     "title": "[주간금융이슈] 한은·국책은행 가나…23일 공공기관 지방이전 윤곽",
-     "link": "https://www.newspim.com/news/view/20261218000964",
-     "t": "2026-12-20T07:00:00+09:00",
-     "by": "newspim.com"
-    },
-    {
-     "title": "한은 총력 반발에도 李 \"이전 예외 없다\"…23일 발표 앞두고 정면충돌",
-     "link": "https://www.news1.kr/economy/trend/6392148",
-     "t": "2026-12-20T06:30:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "'한은 이전' 논란, 정치 쟁점화?...이 대통령 \"국가 정책 협조해라\"",
-     "link": "https://www.ytn.co.kr/_ln/0101_202612200023184309",
-     "t": "2026-12-20T00:23:00+09:00",
-     "by": "ytn.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "인상",
-   "count": 12,
-   "items": [
-    {
-     "title": "'10兆 적자' 실손보험료 또 뛴다…자동차보험도 인상 기로 \"평균 8~9% 관...",
-     "link": "https://www.fnnews.com/news/202612200831438424",
-     "t": "2026-12-20T08:50:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "실손보험료 인상에 자동차보험도 '들썩'…가계 부담 어쩌나",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612200008&t=NN",
-     "t": "2026-12-20T08:49:00+09:00",
-     "by": "wowtv.co.kr"
-    },
-    {
-     "title": "내년 실손보험료 8∼9% 오른다…자동차보험도 인상 추진",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=791116",
-     "t": "2026-12-20T08:46:00+09:00",
+     "title": "새해 은행 대출 문턱 낮아진다…규제 유지에도 한도 재설정",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=791118",
+     "t": "2026-12-20T08:54:00+09:00",
      "by": "slist.kr"
     },
     {
-     "title": "가계 보험료 부담 커진다…\"자동차보험도 추가 인상\" 만지작",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572331",
-     "t": "2026-12-20T08:38:00+09:00",
-     "by": "joongangenews.com"
+     "title": "'1월 되면 싸질 줄 알았는데'…새해 대출 창구 열려도 은행이 금리 못 내...",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065570141074660",
+     "t": "2026-12-20T08:46:00+09:00",
+     "by": "megaeconomy.co.kr"
     },
     {
-     "title": "내년 실손보험료 8~9% 오를 듯…자동차보험료도 2년 연속 인상 ‘촉각’",
-     "link": "https://www.kyeonggi.com/article/20261220580006",
-     "t": "2026-12-20T08:05:00+09:00",
-     "by": "kyeonggi.com"
-    }
-   ]
-  },
-  {
-   "name": "외국인",
-   "count": 12,
-   "items": [
-    {
-     "title": "삼전·하이닉스 8조 넘게 던졌다…외국인 언제 돌아올까",
-     "link": "https://biz.sbs.co.kr/article_hub/20000353894?division=NAVER",
-     "t": "2026-12-20T09:03:00+09:00",
-     "by": "biz.sbs.co.kr"
-    },
-    {
-     "title": "“외국인 12조 팔아치웠는데”…코스피, 연말 산타랠리 올까 [증시레이...",
-     "link": "https://www.ddaily.co.kr/page/view/2026121813354492510",
-     "t": "2026-12-20T09:00:00+09:00",
-     "by": "ddaily.co.kr"
-    },
-    {
-     "title": "[이번주 환율] 1350원 찍고 1330원대로…외국인 매도 진정 여부 주목",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148610",
-     "t": "2026-12-20T09:00:00+09:00",
-     "by": "opinionnews.co.kr"
-    },
-    {
-     "title": "내년에도 자사주가 떠받치고 외국인은 계속 팔까",
-     "link": "https://www.chosun.com/economy/stock-finance/2026/12/20/KUC2MOSFS5DRRGJ2MRVQRE3IYE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-20T08:44:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "[이민사회는 동네에서 만들어진다 ⑦] 외국인 주민에게 종교시설은 무엇...",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=96808",
-     "t": "2026-12-20T08:30:00+09:00",
-     "by": "eroun.net"
+     "title": "\"모르면 손해\" SNS서 퍼지는 은행 꿀팁?…7가지 오해와 진실",
+     "link": "https://www.news1.kr/finance/bank/6389324",
+     "t": "2026-12-20T08:40:00+09:00",
+     "by": "news1.kr"
     }
    ]
   }

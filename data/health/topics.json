@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-21T07:10:54.418377+09:00",
+ "updated": "2026-12-21T08:10:41.510027+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 26,
+   "count": 25,
    "angles": [
-    "먹는 법",
-    "에 좋은"
+    "에 좋은",
+    "먹는 법"
    ],
    "items": [
     {
@@ -655,27 +655,22 @@
    ]
   },
   {
-   "name": "견과류",
-   "kind": "식품·제철",
+   "name": "갱년기",
+   "kind": "질환·증상",
    "count": 2,
-   "angles": [
-    "부작용",
-    "에 좋은",
-    "먹는 법",
-    "효능"
-   ],
+   "angles": [],
    "items": [
     {
-     "title": "‘견과류’ 당뇨병 위험 낮추는 이유…“꾸준히 먹으면 ‘이것’ 늘어”",
-     "link": "https://www.nongmin.com/article/20261216500136",
-     "t": "2026-12-19T10:36:00+09:00",
-     "by": "nongmin.com"
+     "title": "“남성 갱년기 놔두면 사회에서도 위축… 자신감 되찾는 치료를”",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802236.html",
+     "t": "2026-12-21T08:01:00+09:00",
+     "by": "health.chosun.com"
     },
     {
-     "title": "“장내 미생물 좋아지고 당뇨병 막는 효과 ” 견과류 꾸준히 먹을 이유",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/17/2026121702701.html",
-     "t": "2026-12-18T08:01:00+09:00",
-     "by": "health.chosun.com"
+     "title": "갱년기 콤부차 등 ‘기능성 식품’ 시장 키운다",
+     "link": "https://biz.heraldcorp.com/article/10973862?ref=naver",
+     "t": "2026-12-18T11:29:00+09:00",
+     "by": "biz.heraldcorp.com"
     }
    ]
   },
@@ -716,26 +711,6 @@
      "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215516",
      "t": "2026-12-18T17:04:00+09:00",
      "by": "100ssd.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "면역력",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "“면역력 확 끌어 올린다” 상추·깻잎 말고, 쌈 싸 먹어야 할 채소",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801663.html",
-     "t": "2026-12-20T05:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "배앓이·피부트러블 잦다면⋯‘이 식품’으로 면역력 높여야",
-     "link": "https://kormedi.com/?p=2926507",
-     "t": "2026-12-18T08:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -836,16 +811,20 @@
    ]
   },
   {
-   "name": "갱년기",
-   "kind": "질환·증상",
+   "name": "견과류",
+   "kind": "식품·제철",
    "count": 1,
-   "angles": [],
+   "angles": [
+    "부작용",
+    "에 좋은",
+    "먹는 법"
+   ],
    "items": [
     {
-     "title": "갱년기 콤부차 등 ‘기능성 식품’ 시장 키운다",
-     "link": "https://biz.heraldcorp.com/article/10973862?ref=naver",
-     "t": "2026-12-18T11:29:00+09:00",
-     "by": "biz.heraldcorp.com"
+     "title": "‘견과류’ 당뇨병 위험 낮추는 이유…“꾸준히 먹으면 ‘이것’ 늘어”",
+     "link": "https://www.nongmin.com/article/20261216500136",
+     "t": "2026-12-19T10:36:00+09:00",
+     "by": "nongmin.com"
     }
    ]
   },
@@ -888,6 +867,20 @@
      "link": "http://www.finomy.com/news/articleView.html?idxno=270436",
      "t": "2026-12-18T12:08:00+09:00",
      "by": "finomy.com"
+    }
+   ]
+  },
+  {
+   "name": "김치",
+   "kind": "식품·제철",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "겉절이 vs 묵은지… 혈당 걱정인 사람이 먹어야 할 김치는",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802212.html",
+     "t": "2026-12-19T11:01:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   }

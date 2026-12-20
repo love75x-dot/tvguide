@@ -1,10 +1,10 @@
 {
- "at": "2026-12-21T07:10:50.396294+09:00",
+ "at": "2026-12-21T08:10:37.876445+09:00",
  "sample": {
   "1": {
    "success": true,
    "tab": "terrestrial-daily",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "market": "전국",
    "ch_group": 1,
    "precision": 1,
@@ -17,24 +17,24 @@
      "rank": 1,
      "channel": "KBS2",
      "program": "KBS2주말드라마(사랑이온다)",
-     "value": 16.2
+     "value": 17.1
     },
     {
      "rank": 2,
      "channel": "SBS",
-     "program": "SBS금토드라마(굿파트너2)",
-     "value": 15.6
+     "program": "미운우리새끼다시쓰는육아일기",
+     "value": 7.5
     }
    ],
-   "latest_daily": "2026-12-19",
-   "latest_weekly": "2026-12-07 ~ 2026-12-13",
-   "latest_daily_raw": "20261219",
-   "latest_weekly_raw": "20261207-20261213"
+   "latest_daily": "2026-12-20",
+   "latest_weekly": "2026-12-14 ~ 2026-12-20",
+   "latest_daily_raw": "20261220",
+   "latest_weekly_raw": "20261214-20261220"
   },
   "2": {
    "success": true,
    "tab": "general-daily",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "market": "전국",
    "ch_group": 2,
    "precision": 3,
@@ -47,24 +47,24 @@
      "rank": 1,
      "channel": "JTBC",
      "program": "JTBC토일드라마(신의구슬)",
-     "value": 4.354
+     "value": 5.595
     },
     {
      "rank": 2,
      "channel": "TV CHOSUN",
-     "program": "미스터트롯4-2부<재>",
-     "value": 3.476
+     "program": "TV조선뉴스7",
+     "value": 2.522
     }
    ],
-   "latest_daily": "2026-12-19",
-   "latest_weekly": "2026-12-07 ~ 2026-12-13",
-   "latest_daily_raw": "20261219",
-   "latest_weekly_raw": "20261207-20261213"
+   "latest_daily": "2026-12-20",
+   "latest_weekly": "2026-12-14 ~ 2026-12-20",
+   "latest_daily_raw": "20261220",
+   "latest_weekly_raw": "20261214-20261220"
   },
   "3": {
    "success": true,
    "tab": "cable-daily",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "market": "전국",
    "ch_group": 3,
    "precision": 3,
@@ -77,19 +77,19 @@
      "rank": 1,
      "channel": "tvN",
      "program": "TVN토일드라마(기프트<본>)",
-     "value": 5.687
+     "value": 7.391
     },
     {
      "rank": 2,
-     "channel": "ENA",
-     "program": "지구마불세계여행4<본>",
-     "value": 2.145
+     "channel": "YTN",
+     "program": "뉴스와이드(07:50)",
+     "value": 2.132
     }
    ],
-   "latest_daily": "2026-12-19",
-   "latest_weekly": "2026-12-07 ~ 2026-12-13",
-   "latest_daily_raw": "20261219",
-   "latest_weekly_raw": "20261207-20261213"
+   "latest_daily": "2026-12-20",
+   "latest_weekly": "2026-12-14 ~ 2026-12-20",
+   "latest_daily_raw": "20261220",
+   "latest_weekly_raw": "20261214-20261220"
   }
  }
 }

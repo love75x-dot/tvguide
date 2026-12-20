@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-21 07:10 (한국 시간)
+갱신: 2026-12-21 08:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 26건) · 많이 다룬 방향: 먹는 법, 에 좋은
+- **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **수면** (운동·생활, 기사 23건) · 많이 다룬 방향: 효능
 - **혈압** (질환·증상, 기사 18건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **독감** (질환·증상, 기사 17건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
@@ -18,6 +18,17 @@
 - **코로나** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은
 
 ## 최근 24시간 건강 소식
+- 간암·만성콩팥병 새로운 치료 가능성 모색…첨단재생의료 임상연구 2건... (ikunkang.com) https://www.ikunkang.com/news/articleView.html?idxno=52032
+- 스마트폰 하루 4시간 이상 사용하면 심한 허리통증 위험 39% 높아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632810
+- “남성 갱년기 놔두면 사회에서도 위축… 자신감 되찾는 치료를” (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802236.html
+- [인물포커스]-조영제 경남항노화연구원 원장 (knn.co.kr) https://news.knn.co.kr/news/article/196050
+- 당뇨발초기 신호, 말초신경장애·말초혈관질환부터 살펴야 (globalepic.co.kr) https://www.globalepic.co.kr/view.php?ud=20261218085517865737600e7ec7_29
+- 로킷헬스케어, 삼성서울병원과 췌장암 예측 AI 개발 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424648
+- 잦은 음주에 달달한 음료…30대 환자 급증한 이 질환 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008901836&plink=ORI&cooper=NAVER
+- 엔비디아, 이스라엘 셰바와 스데롯에 AI 건강연구소…주민 1만명 추적 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853812
+- 미세먼지 예보의 뜻밖의 효과… 취약계층 응급의료 이용 12%↓ (bravo.etoday.co.kr) https://bravo.etoday.co.kr/view/atc_view/20781
+- “영양제 살 돈으로 ‘이것’ 먹어라” 서울대 교수의 경고…과일도 함... (sedaily.com) https://www.sedaily.com/article/20129013?ref=naver
+- 경기도, 한파·폭설 피해도 기후보험 보장…한랭 질환 진단비 15만원·사... (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=448945
 - 겨울 아침 혈압이 더 오르는 이유, 외출 전 '목과 손'부터 감싸세요 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853810
 - “콜레스테롤 높으면 꼭 드세요”…혈관 건강에 좋은 음식 5가지 (kormedi.com) https://kormedi.com/?p=2927639
 - [전국포커스] 스포츠로 지역경제 살리는 영광… 경제 효과 146억원 추산 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3459045
@@ -37,14 +48,3 @@
 - 당뇨 신약 늘어도 '메트포르민부터' 급여…이대로 괜찮나 (dailypharm.com) https://www.dailypharm.com/user/news/345923?REFERER=NP
 - 서울시민 걷기실천율 10년째 1위… ‘손목닥터9988’ 활성화 효과 톡톡 (segye.com) https://www.segye.com/newsView/20261220509528?OutUrl=naver
 - 건강 관리 넘어 진료까지…의료기기 시장 넘보는 오우라 (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416530
-- 국내 심뇌혈관 질환 사망률 감소했지만 심근경색 발생은 증가세 (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416578
-- 대한심근경색학회 창립, 연구·정책 플랫폼으로 도약 선언 (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416580
-- "2형 당뇨병, 오젬픽 2.0mg 허가로 더 강력한 치료 선택지 확대" (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416540
-- [동물의약품] 원인을 가려야 치료제가 보인다 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551625
-- "침묵의 살인자 고혈압, 방치하면 심뇌혈관질환 위험" (dailymedi.com) https://dailymedi.com/news/news_view.php?wr_id=943878
-- 콩팥병 예방 ·관리법 추진…인공신장실 인증제 도입 (dailymedi.com) https://dailymedi.com/news/news_view.php?wr_id=943880
-- [Health&] ' 좋은 탄수화물' 쌀밥, 끊지 말고 내 몸에 맞는 방법으로 먹어... (joongang.co.kr) https://www.joongang.co.kr/article/25489310
-- [Health&] ‘좋은 콜레스테롤’ HDL 수치 높으면 고혈압 발병 위험 더 낮... (joongang.co.kr) https://www.joongang.co.kr/article/25489307
-- [Health&] LDL 수치는 같은데 30대는 운동, 60대는 약 처방…병력이 달랐... (joongang.co.kr) https://www.joongang.co.kr/article/25489302
-- [Health&] 조금만 걸어도 숨찬 폐섬유화증, 절망에도 치료의 끈 놓지 말... (joongang.co.kr) https://www.joongang.co.kr/article/25489298
-- [Health&] “로봇 부분치환술, 건강 한 관절은 남기고 손상 부위만 정밀 ... (joongang.co.kr) https://www.joongang.co.kr/article/25489309

@@ -752,7 +752,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:08",
+   "last": "15:15",
    "best": 14,
    "hours": [
     "00:08",
@@ -769,7 +769,8 @@
     "11:08",
     "12:08",
     "13:10",
-    "14:08"
+    "14:08",
+    "15:15"
    ],
    "srcs": [
     "nate_pop",
@@ -3005,7 +3006,7 @@
     "nate_int": 44
    },
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c71",
@@ -3170,23 +3171,26 @@
     }
    ],
    "first": "09:08",
-   "last": "13:10",
-   "best": 17,
+   "last": "15:15",
+   "best": 8,
    "hours": [
     "09:08",
     "09:47",
     "10:10",
     "11:08",
     "12:08",
-    "13:10"
+    "13:10",
+    "15:15"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
-   "now": {},
+   "now": {
+    "nate_pop": 8
+   },
    "count": 1,
-   "inrank": false
+   "inrank": true
   },
   {
    "id": "c76",
@@ -3410,18 +3414,21 @@
     }
    ],
    "first": "09:47",
-   "last": "10:10",
-   "best": 50,
+   "last": "15:15",
+   "best": 41,
    "hours": [
     "09:47",
-    "10:10"
+    "10:10",
+    "15:15"
    ],
    "srcs": [
     "nate_int"
    ],
-   "now": {},
+   "now": {
+    "nate_int": 41
+   },
    "count": 1,
-   "inrank": false
+   "inrank": true
   },
   {
    "id": "c83",
@@ -3822,7 +3829,7 @@
     "nate_int": 49
    },
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c94",

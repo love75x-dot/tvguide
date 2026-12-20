@@ -90,13 +90,19 @@
   {
    "name": "K리그",
    "kind": "축구",
-   "count": 83,
+   "count": 84,
    "angles": [
     "경기 결과",
     "이적·계약",
     "대표팀"
    ],
    "items": [
+    {
+     "title": "K리그 1 강원, 새 시즌 코치진 구성 완료…최효진 수석코치 승격",
+     "link": "https://www.newsis.com/view/NISX20261220_0003916450",
+     "t": "2026-12-20T15:13:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "K리그 1 강원, 최효진 수석코치 선임…오범석·김경중 코치로 합류",
      "link": "https://www.news1.kr/sports/soccer/6392772",
@@ -120,12 +126,6 @@
      "link": "https://www.sedaily.com/article/20128577?ref=naver",
      "t": "2026-12-20T08:31:00+09:00",
      "by": "sedaily.com"
-    },
-    {
-     "title": "[오피셜] ‘강력한 중거리 슛’ 안데르손, 11월 K리그 이달의 골 수상",
-     "link": "https://www.goal.com/kr/뉴스/a/blt8966bbfa2c1b6539",
-     "t": "2026-12-19T23:00:00+09:00",
-     "by": "goal.com"
     }
    ]
   },
@@ -419,46 +419,6 @@
    ]
   },
   {
-   "name": "KLPGA",
-   "kind": "골프",
-   "count": 13,
-   "angles": [
-    "경기 결과"
-   ],
-   "items": [
-    {
-     "title": "KLPGA 챔피언이 모였다...선수들의 ‘제2의 전성기’ 만드는 '엘스피릿'...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01544886645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-20T12:22:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "'유종의 미' 유지나, KLPGA 타이완 모바일 오픈 압승…청야니 7위(종합)",
-     "link": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022900",
-     "t": "2026-12-19T11:38:00+09:00",
-     "by": "golfhankook.hankooki.com"
-    },
-    {
-     "title": "'6타 차 압승' 유지나, 대만서 부활 신호탄... KLPGA 정규투어 시드 잃은...",
-     "link": "https://www.maniareport.com/view.php?ud=202612182321305802dad9f33a29_19",
-     "t": "2026-12-18T23:37:00+09:00",
-     "by": "maniareport.com"
-    },
-    {
-     "title": "'은퇴 고민' KLPGA 유지나, 타이완 모바일 레이디스 오픈 우승",
-     "link": "https://www.newspim.com/news/view/20261218001161",
-     "t": "2026-12-18T19:44:00+09:00",
-     "by": "newspim.com"
-    },
-    {
-     "title": "KLPGA 유지나, 타이완 모바일 레이디스 오픈 우승",
-     "link": "https://www.newsis.com/view/NISX20261218_0003915670",
-     "t": "2026-12-18T19:27:00+09:00",
-     "by": "newsis.com"
-    }
-   ]
-  },
-  {
    "name": "김길리",
    "kind": "기타 종목",
    "count": 13,
@@ -495,6 +455,46 @@
      "link": "https://www.news1.kr/sports/general-sport/6392555",
      "t": "2026-12-19T23:56:00+09:00",
      "by": "news1.kr"
+    }
+   ]
+  },
+  {
+   "name": "KLPGA",
+   "kind": "골프",
+   "count": 12,
+   "angles": [
+    "경기 결과"
+   ],
+   "items": [
+    {
+     "title": "KLPGA 챔피언이 모였다...선수들의 ‘제2의 전성기’ 만드는 '엘스피릿'...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01544886645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-20T12:22:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "'유종의 미' 유지나, KLPGA 타이완 모바일 오픈 압승…청야니 7위(종합)",
+     "link": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022900",
+     "t": "2026-12-19T11:38:00+09:00",
+     "by": "golfhankook.hankooki.com"
+    },
+    {
+     "title": "'6타 차 압승' 유지나, 대만서 부활 신호탄... KLPGA 정규투어 시드 잃은...",
+     "link": "https://www.maniareport.com/view.php?ud=202612182321305802dad9f33a29_19",
+     "t": "2026-12-18T23:37:00+09:00",
+     "by": "maniareport.com"
+    },
+    {
+     "title": "'은퇴 고민' KLPGA 유지나, 타이완 모바일 레이디스 오픈 우승",
+     "link": "https://www.newspim.com/news/view/20261218001161",
+     "t": "2026-12-18T19:44:00+09:00",
+     "by": "newspim.com"
+    },
+    {
+     "title": "KLPGA 유지나, 타이완 모바일 레이디스 오픈 우승",
+     "link": "https://www.newsis.com/view/NISX20261218_0003915670",
+     "t": "2026-12-18T19:27:00+09:00",
+     "by": "newsis.com"
     }
    ]
   },
@@ -865,12 +865,18 @@
   {
    "name": "이정후",
    "kind": "야구",
-   "count": 5,
+   "count": 6,
    "angles": [
     "경기 결과",
     "이적·계약"
    ],
    "items": [
+    {
+     "title": "188cm 김우빈, 메이저리거 이정후 ·에이스 곽빈과 나란히…현역 선수 안...",
+     "link": "https://www.sportsworldi.com/newsView/20261220507096",
+     "t": "2026-12-20T15:17:00+09:00",
+     "by": "sportsworldi.com"
+    },
     {
      "title": "188㎝ 김우빈 피지컬…메이저리거 이정후 에 안 밀리네",
      "link": "https://www.newsis.com/view/NISX20261220_0003916221",
@@ -894,12 +900,6 @@
      "link": "https://www.mydaily.co.kr/page/view/2026121911171991030",
      "t": "2026-12-20T07:32:00+09:00",
      "by": "mydaily.co.kr"
-    },
-    {
-     "title": "\"잘못된 만남! 이정후 위해서라도 트레이드해라\" 홈구장과 궁합 이렇게...",
-     "link": "http://www.osen.co.kr/article/G1112925397",
-     "t": "2026-12-20T02:42:00+09:00",
-     "by": "osen.co.kr"
     }
    ]
   },

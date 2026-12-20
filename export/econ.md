@@ -40,6 +40,7 @@
 10. **회사채 발행** (언론사 8곳)
    - 고 금리 에 회사채 발행도 양극화…A+ 이하 기업 67% “발행 여건 악화” https://www.hani.co.kr/arti/economy/economy_general/1292796.html
    - 고 금리 에 회사채 발행도 양극화…A+ 이하 기업 67%는 “발행 여건 악화... https://www.hani.co.kr/arti/economy/economy_general/1292796.html
+   - 고 금리 에 회사채 발행도 양극화…A+ 이하 기업 67% “발행 여건 악화” https://www.hani.co.kr/arti/economy/economy_general/1292796.html
    - 기업 10곳 중 6곳 "회사채 발행 어려워졌다" … 신용등급별 자금조달 양... http://www.worktoday.co.kr/news/articleView.html?idxno=94119
 
 ## 신청 마감 임박

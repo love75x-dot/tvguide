@@ -45,13 +45,19 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 63,
+   "count": 64,
    "angles": [
     "절약",
     "주의",
     "추천"
    ],
    "items": [
+    {
+     "title": "포항시 두호동, 난방 취약계층 20가구에 온열찜질기 지원",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097253",
+     "t": "2026-12-20T15:12:00+09:00",
+     "by": "shinailbo.co.kr"
+    },
     {
      "title": "헌혈 2만3700매· 난방 지원 56억원...신협 사회공헌, 지역 돌봄 확장",
      "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=276853",
@@ -75,12 +81,6 @@
      "link": "https://www.nc.press/news/articleView.html?idxno=633676",
      "t": "2026-12-20T02:50:00+09:00",
      "by": "nc.press"
-    },
-    {
-     "title": "하남 미사의용소방대 등, 취약계층 어르신 난방 비 190만원 후원",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2033079",
-     "t": "2026-12-19T12:32:00+09:00",
-     "by": "m-i.kr"
     }
    ]
   },
@@ -386,32 +386,6 @@
    ]
   },
   {
-   "name": "동파",
-   "kind": "계절 살림",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "서울 수도계량기 동파 예보, 최저기온과 지속기간 반영",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=425327",
-     "t": "2026-12-19T05:50:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "\"밤사이 얼어붙을라\"···강원 고성군, 한파 대비 수도관 동파 예방 집...",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505432",
-     "t": "2026-12-17T19:02:00+09:00",
-     "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "괴산군, 겨울철 상수도 관리 강화… 동파 예방 총력",
-     "link": "https://www.inews365.com/news/article.html?no=948520",
-     "t": "2026-12-17T15:10:00+09:00",
-     "by": "inews365.com"
-    }
-   ]
-  },
-  {
    "name": "커튼",
    "kind": "인테리어·가구",
    "count": 3,
@@ -457,6 +431,26 @@
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742758&ref=A",
      "t": "2026-12-18T16:59:00+09:00",
      "by": "kbs.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "동파",
+   "kind": "계절 살림",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "서울 수도계량기 동파 예보, 최저기온과 지속기간 반영",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=425327",
+     "t": "2026-12-19T05:50:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
+     "title": "\"밤사이 얼어붙을라\"···강원 고성군, 한파 대비 수도관 동파 예방 집...",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505432",
+     "t": "2026-12-17T19:02:00+09:00",
+     "by": "enewstoday.co.kr"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:08:42.184802+09:00",
+ "updated": "2026-12-20T20:59:08.563407+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -45,11 +45,17 @@
   {
    "name": "수면",
    "kind": "운동·생활",
-   "count": 23,
+   "count": 24,
    "angles": [
     "효능"
    ],
    "items": [
+    {
+     "title": "주말에 몰아 자도 피곤한 이유, 수면은 '시간'보다 '규칙'이 먼저다",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853706",
+     "t": "2026-12-20T20:50:00+09:00",
+     "by": "jemin.com"
+    },
     {
      "title": "삼성전자, 갤럭시 워치 수면 무호흡 임상 결과 공개… 헬스케어 기능 확...",
      "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364723",
@@ -73,25 +79,25 @@
      "link": "https://www.newstnt.com/news/articleView.html?idxno=734888",
      "t": "2026-12-18T13:14:00+09:00",
      "by": "newstnt.com"
-    },
-    {
-     "title": "갤럭시워치 ‘수면 무호흡 감지’ 유효성 입증",
-     "link": "https://www.naeil.com/news/read/612891?ref=naver",
-     "t": "2026-12-18T13:02:00+09:00",
-     "by": "naeil.com"
     }
    ]
   },
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 15,
+   "count": 16,
    "angles": [
     "에 좋은",
     "효능",
     "부작용"
    ],
    "items": [
+    {
+     "title": "독감 한풀 꺾였지만… ‘취약’ 고령층 방심은 금물",
+     "link": "https://www.segye.com/newsView/20261220507592?OutUrl=naver",
+     "t": "2026-12-20T20:58:00+09:00",
+     "by": "segye.com"
+    },
     {
      "title": "독감 중환자 치료의 새로운 논쟁…타미플루, 언제 써야 하나",
      "link": "https://www.medipana.com/news/articleView.html?idxno=424614",
@@ -115,12 +121,6 @@
      "link": "https://www.wikitree.co.kr/articles/1183371",
      "t": "2026-12-19T06:30:00+09:00",
      "by": "wikitree.co.kr"
-    },
-    {
-     "title": "독감 환자 '급증'‥\"예방접종·위생관리\"",
-     "link": "https://www.usmbc.co.kr/NewsArticle/879818",
-     "t": "2026-12-18T21:02:00+09:00",
-     "by": "usmbc.co.kr"
     }
    ]
   },
@@ -366,48 +366,6 @@
    ]
   },
   {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "부작용",
-    "에 좋은",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "고혈압·당뇨 관리 센터 20곳 신설 추진···경주·포항은 2028년 전환",
-     "link": "https://dgmbc.com/NewsArticle/878992",
-     "t": "2026-12-18T17:10:00+09:00",
-     "by": "dgmbc.com"
-    },
-    {
-     "title": "연속 혈당 측정기를 이용한 실생활에서의 활용법 / 제주대학교병원 당뇨...",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98606",
-     "t": "2026-12-18T12:40:00+09:00",
-     "by": "aftertherain.kr"
-    },
-    {
-     "title": "당뇨병의 기본개념과 최신 트렌드 / 제주의대 내분비내과 고관표 (당뇨...",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98603",
-     "t": "2026-12-18T12:38:00+09:00",
-     "by": "aftertherain.kr"
-    },
-    {
-     "title": "당뇨 악화 3개월 전 예측하는 AI…의료·바이오 융합인재 성과 한자리에",
-     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979060",
-     "t": "2026-12-18T07:10:00+09:00",
-     "by": "medicalworldnews.co.kr"
-    },
-    {
-     "title": "호두 먹으면 장 속이 바뀐다?…당뇨 위험도 낮추는 견과류",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR202612180012502bT",
-     "t": "2026-12-18T05:01:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    }
-   ]
-  },
-  {
    "name": "단백질",
    "kind": "영양제",
    "count": 6,
@@ -446,6 +404,48 @@
      "link": "https://www.wikitree.co.kr/articles/1184276",
      "t": "2026-12-18T10:20:00+09:00",
      "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "부작용",
+    "에 좋은",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "고혈압·당뇨 관리 센터 20곳 신설 추진···경주·포항은 2028년 전환",
+     "link": "https://dgmbc.com/NewsArticle/878992",
+     "t": "2026-12-18T17:10:00+09:00",
+     "by": "dgmbc.com"
+    },
+    {
+     "title": "연속 혈당 측정기를 이용한 실생활에서의 활용법 / 제주대학교병원 당뇨...",
+     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98606",
+     "t": "2026-12-18T12:40:00+09:00",
+     "by": "aftertherain.kr"
+    },
+    {
+     "title": "당뇨병의 기본개념과 최신 트렌드 / 제주의대 내분비내과 고관표 (당뇨...",
+     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98603",
+     "t": "2026-12-18T12:38:00+09:00",
+     "by": "aftertherain.kr"
+    },
+    {
+     "title": "당뇨 악화 3개월 전 예측하는 AI…의료·바이오 융합인재 성과 한자리에",
+     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979060",
+     "t": "2026-12-18T07:10:00+09:00",
+     "by": "medicalworldnews.co.kr"
+    },
+    {
+     "title": "호두 먹으면 장 속이 바뀐다?…당뇨 위험도 낮추는 견과류",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR202612180012502bT",
+     "t": "2026-12-18T05:01:00+09:00",
+     "by": "yonhapnewstv.co.kr"
     }
    ]
   },
@@ -647,34 +647,6 @@
    ]
   },
   {
-   "name": "피로",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "[연말 건강 관리] 잦은 모임 피로 쌓이는 연말…술잔은 줄이고 건강 은 채...",
-     "link": "http://www.kwangju.co.kr/article.php?aid=1797759600806507025",
-     "t": "2026-12-20T18:46:00+09:00",
-     "by": "kwangju.co.kr"
-    },
-    {
-     "title": "“혹사당하던 간 피로 싹 풀린다”… ‘반찬’ 만들어 먹으면 좋은 채소",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801676.html",
-     "t": "2026-12-19T05:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "연말 술자리 뒤 쌓이는 피로… 알코올이 '비타민 B군'까지 소모시킨다",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71586",
-     "t": "2026-12-17T20:30:00+09:00",
-     "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
    "name": "노로바이러스",
    "kind": "질환·증상",
    "count": 2,
@@ -839,6 +811,28 @@
      "link": "https://www.kukinews.com/article/view/kuk202612160187?mtm_campaign=naver",
      "t": "2026-12-18T06:02:00+09:00",
      "by": "kukinews.com"
+    }
+   ]
+  },
+  {
+   "name": "피로",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "[연말 건강 관리] 잦은 모임 피로 쌓이는 연말…술잔은 줄이고 건강 은 채...",
+     "link": "http://www.kwangju.co.kr/article.php?aid=1797759600806507025",
+     "t": "2026-12-20T18:46:00+09:00",
+     "by": "kwangju.co.kr"
+    },
+    {
+     "title": "“혹사당하던 간 피로 싹 풀린다”… ‘반찬’ 만들어 먹으면 좋은 채소",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801676.html",
+     "t": "2026-12-19T05:01:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   },

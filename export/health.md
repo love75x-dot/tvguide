@@ -1,23 +1,27 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-20 20:08 (한국 시간)
+갱신: 2026-12-20 20:59 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 먹는 법, 에 좋은
-- **수면** (운동·생활, 기사 23건) · 많이 다룬 방향: 효능
-- **독감** (질환·증상, 기사 15건) · 많이 다룬 방향: 에 좋은, 효능, 부작용
+- **수면** (운동·생활, 기사 24건) · 많이 다룬 방향: 효능
+- **독감** (질환·증상, 기사 16건) · 많이 다룬 방향: 에 좋은, 효능, 부작용
 - **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 효능
 - **걷기** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능
 - **고혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
 - **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능, 에 좋은
 - **우유** (식품·제철, 기사 8건) · 많이 다룬 방향: 먹는 법, 효능
 - **감기** (질환·증상, 기사 7건)
-- **당뇨** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **단백질** (영양제, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용, 먹는 법
+- **당뇨** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 부작용
 - **우울증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법
 - **코로나** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은
 - **견과류** (식품·제철, 기사 3건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법, 효능
 
 ## 최근 24시간 건강 소식
+- 독감 한풀 꺾였지만… ‘취약’ 고령층 방심은 금물 (segye.com) https://www.segye.com/newsView/20261220507592?OutUrl=naver
+- 주말에 몰아 자도 피곤한 이유, 수면은 '시간'보다 '규칙'이 먼저다 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853706
+- 청주 오창호수공원서 산불 예방 구슬땀 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=634110
+- 고려대 산단 "시도조차 못했던 연구 할 수 있어 좋아" (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261220202127
 - 안경과 렌즈 너머의 진짜 눈 건강 - 안구건조증에서 황반변성까지, 최신... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158387
 - 대구지방보훈청·한국 건강 관리협회 대구지부, 보훈가족 겨울 이불 전달 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4126003
 - [메디칼럼] 항노화를 위한 메포츠 ‘처방’ (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20261221.22022008117
@@ -44,7 +48,3 @@
 - “몸매 늘씬하게 유지하는 효과”… 채정안이 ‘겨울에 꼭 쓰는’ 방법 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801985.html
 - 대구보훈청· 건강 관리협회대구지부, ' 겨울철 취약보훈대상자 이불전달... (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=565240
 - 혈당 만 잡으면 충분할까?…심장·신장까지 지키는 당뇨병 관리 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612201649003?pt=nv
-- 꾸준히 약 먹어도 치료에 한계…'난치성고혈압' 사각지대 해소해야 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=102980
-- 위암 유발 헬리코박터균, 면역항암제 효과 낮춘다 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612201647003?pt=nv
-- 광주도시공사, 건설현장 근로자 한랭질환 예방 캠페인 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000095439
-- 고령화에도 뇌졸중 치료 성과 개선 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612201645003?pt=nv

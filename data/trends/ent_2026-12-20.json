@@ -253,7 +253,7 @@
     }
    ],
    "first": "00:08",
-   "last": "18:08",
+   "last": "19:10",
    "best": 1,
    "hours": [
     "00:08",
@@ -276,7 +276,8 @@
     "15:07",
     "16:08",
     "17:10",
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_pop",
@@ -284,7 +285,7 @@
    ],
    "now": {
     "nate_pop": 7,
-    "nate_int": 5
+    "nate_int": 8
    },
    "count": 12,
    "inrank": true
@@ -435,7 +436,7 @@
     }
    ],
    "first": "00:08",
-   "last": "18:08",
+   "last": "19:10",
    "best": 1,
    "hours": [
     "00:08",
@@ -453,14 +454,16 @@
     "10:10",
     "11:08",
     "12:08",
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 6
+    "nate_pop": 8,
+    "nate_int": 11
    },
    "count": 7,
    "inrank": true
@@ -792,11 +795,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 38
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c15",
@@ -1139,20 +1140,27 @@
    "id": "c23",
    "title": "이다해♥세븐 첫딸, '영국 아기' 소리 듣는 이유…공개된 사진 보니 '깜짝'",
    "titles": [
-    "이다해♥세븐 첫딸, '영국 아기' 소리 듣는 이유…공개된 사진 보니 '깜짝'"
+    "이다해♥세븐 첫딸, '영국 아기' 소리 듣는 이유…공개된 사진 보니 '깜짝'",
+    "\"손나은 결혼한 줄\" 1타 강사 올린 사진에 모두 깜짝…손새은 웨딩드레스 ..."
    ],
    "links": [
-    "https://news.nate.com/view/20261219n08457"
+    "https://news.nate.com/view/20261219n08457",
+    "https://news.nate.com/view/20261220n11021"
    ],
    "articles": [
     {
      "title": "이다해♥세븐 첫딸, '영국 아기' 소리 듣는 이유…공개된 사진 보니 '깜짝'",
      "link": "https://news.nate.com/view/20261219n08457",
      "media": "마이데일리"
+    },
+    {
+     "title": "\"손나은 결혼한 줄\" 1타 강사 올린 사진에 모두 깜짝…손새은 웨딩드레스 ...",
+     "link": "https://news.nate.com/view/20261220n11021",
+     "media": "뉴스엔"
     }
    ],
    "first": "00:08",
-   "last": "09:08",
+   "last": "19:10",
    "best": 14,
    "hours": [
     "00:08",
@@ -1165,15 +1173,18 @@
     "06:10",
     "07:02",
     "08:10",
-    "09:08"
+    "09:08",
+    "19:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
-   "now": {},
-   "count": 1,
-   "inrank": false
+   "now": {
+    "nate_int": 43
+   },
+   "count": 2,
+   "inrank": true
   },
   {
    "id": "c24",
@@ -1418,7 +1429,7 @@
     }
    ],
    "first": "00:08",
-   "last": "18:08",
+   "last": "19:10",
    "best": 2,
    "hours": [
     "00:08",
@@ -1437,7 +1448,8 @@
     "15:07",
     "16:08",
     "17:10",
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_int",
@@ -1445,7 +1457,7 @@
    ],
    "now": {
     "nate_pop": 3,
-    "nate_int": 2
+    "nate_int": 3
    },
    "count": 6,
    "inrank": true
@@ -1560,7 +1572,7 @@
     }
    ],
    "first": "00:08",
-   "last": "18:08",
+   "last": "19:10",
    "best": 1,
    "hours": [
     "00:08",
@@ -1577,14 +1589,15 @@
     "15:07",
     "16:08",
     "17:10",
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 10,
+    "nate_pop": 9,
     "nate_int": 6
    },
    "count": 9,
@@ -1839,7 +1852,7 @@
     }
    ],
    "first": "00:08",
-   "last": "18:08",
+   "last": "19:10",
    "best": 12,
    "hours": [
     "00:08",
@@ -1855,15 +1868,16 @@
     "15:07",
     "16:08",
     "17:10",
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 28,
-    "nate_int": 32
+    "nate_pop": 27,
+    "nate_int": 34
    },
    "count": 2,
    "inrank": true
@@ -1940,11 +1954,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 47
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c41",
@@ -2155,7 +2167,7 @@
     }
    ],
    "first": "02:08",
-   "last": "18:08",
+   "last": "19:10",
    "best": 3,
    "hours": [
     "02:08",
@@ -2163,14 +2175,15 @@
     "15:07",
     "16:08",
     "17:10",
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 33
+    "nate_int": 46
    },
    "count": 2,
    "inrank": true
@@ -2418,11 +2431,13 @@
    "title": "[단독]'1월 결혼' 량하♥김희, 청첩장엔 량현량하 '작은 약속'…\"서로 ...",
    "titles": [
     "[단독]'1월 결혼' 량하♥김희, 청첩장엔 량현량하 '작은 약속'…\"서로 ...",
-    "김희, ♥량하와 결혼 앞두고 청첩장 공개…\"인원 제한, 전달 못해 죄송\""
+    "김희, ♥량하와 결혼 앞두고 청첩장 공개…\"인원 제한, 전달 못해 죄송\"",
+    "[단독] 'IQ 156' 지일주, 영화 개봉 앞두고 결혼…이상윤·안보현·장기용..."
    ],
    "links": [
     "https://news.nate.com/view/20261220n01338",
-    "https://news.nate.com/view/20261220n06391"
+    "https://news.nate.com/view/20261220n06391",
+    "https://news.nate.com/view/20261220n12728"
    ],
    "articles": [
     {
@@ -2434,10 +2449,15 @@
      "title": "김희, ♥량하와 결혼 앞두고 청첩장 공개…\"인원 제한, 전달 못해 죄송\"",
      "link": "https://news.nate.com/view/20261220n06391",
      "media": "일간스포츠"
+    },
+    {
+     "title": "[단독] 'IQ 156' 지일주, 영화 개봉 앞두고 결혼…이상윤·안보현·장기용...",
+     "link": "https://news.nate.com/view/20261220n12728",
+     "media": "스포츠서울"
     }
    ],
    "first": "08:10",
-   "last": "18:08",
+   "last": "19:10",
    "best": 1,
    "hours": [
     "08:10",
@@ -2451,16 +2471,17 @@
     "15:07",
     "16:08",
     "17:10",
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 48
+    "nate_pop": 26
    },
-   "count": 2,
+   "count": 3,
    "inrank": true
   },
   {
@@ -2480,7 +2501,7 @@
     }
    ],
    "first": "08:10",
-   "last": "18:08",
+   "last": "19:10",
    "best": 2,
    "hours": [
     "08:10",
@@ -2494,14 +2515,15 @@
     "15:07",
     "16:08",
     "17:10",
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 25
+    "nate_int": 26
    },
    "count": 1,
    "inrank": true
@@ -2593,7 +2615,7 @@
     }
    ],
    "first": "08:10",
-   "last": "18:08",
+   "last": "19:10",
    "best": 7,
    "hours": [
     "08:10",
@@ -2607,14 +2629,15 @@
     "15:07",
     "16:08",
     "17:10",
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 37
+    "nate_int": 48
    },
    "count": 1,
    "inrank": true
@@ -2878,7 +2901,7 @@
     }
    ],
    "first": "09:08",
-   "last": "18:08",
+   "last": "19:10",
    "best": 2,
    "hours": [
     "09:08",
@@ -2891,14 +2914,14 @@
     "15:07",
     "16:08",
     "17:10",
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 22,
     "nate_int": 30
    },
    "count": 4,
@@ -2966,7 +2989,7 @@
     }
    ],
    "first": "09:08",
-   "last": "18:08",
+   "last": "19:10",
    "best": 3,
    "hours": [
     "09:08",
@@ -2979,14 +3002,15 @@
     "15:07",
     "16:08",
     "17:10",
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 34
+    "nate_int": 40
    },
    "count": 1,
    "inrank": true
@@ -3122,7 +3146,7 @@
     }
    ],
    "first": "09:08",
-   "last": "18:08",
+   "last": "19:10",
    "best": 7,
    "hours": [
     "09:08",
@@ -3135,15 +3159,15 @@
     "15:07",
     "16:08",
     "17:10",
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 41
+    "nate_int": 42
    },
    "count": 1,
    "inrank": true
@@ -3250,11 +3274,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 42
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c76",
@@ -3326,11 +3348,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 49
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c78",
@@ -3349,7 +3369,7 @@
     }
    ],
    "first": "09:47",
-   "last": "18:08",
+   "last": "19:10",
    "best": 5,
    "hours": [
     "09:47",
@@ -3361,15 +3381,15 @@
     "15:07",
     "16:08",
     "17:10",
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 30,
-    "nate_int": 27
+    "nate_int": 24
    },
    "count": 1,
    "inrank": true
@@ -3514,7 +3534,7 @@
     }
    ],
    "first": "10:10",
-   "last": "18:08",
+   "last": "19:10",
    "best": 1,
    "hours": [
     "10:10",
@@ -3525,15 +3545,16 @@
     "15:07",
     "16:08",
     "17:10",
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 19
+    "nate_pop": 24,
+    "nate_int": 31
    },
    "count": 1,
    "inrank": true
@@ -3542,20 +3563,27 @@
    "id": "c84",
    "title": "정성호 \"♥경맑음 피임 시술 했는데 5남매 낳아…알고 보니 유효기간 8...",
    "titles": [
-    "정성호 \"♥경맑음 피임 시술 했는데 5남매 낳아…알고 보니 유효기간 8..."
+    "정성호 \"♥경맑음 피임 시술 했는데 5남매 낳아…알고 보니 유효기간 8...",
+    "박경혜, 논란의 성북구집 알고 보니 월세 61만 원 \"집주인이 하자 보수..."
    ],
    "links": [
-    "https://news.nate.com/view/20261220n02336"
+    "https://news.nate.com/view/20261220n02336",
+    "https://news.nate.com/view/20261220n11100"
    ],
    "articles": [
     {
      "title": "정성호 \"♥경맑음 피임 시술 했는데 5남매 낳아…알고 보니 유효기간 8...",
      "link": "https://news.nate.com/view/20261220n02336",
      "media": "뉴스엔"
+    },
+    {
+     "title": "박경혜, 논란의 성북구집 알고 보니 월세 61만 원 \"집주인이 하자 보수...",
+     "link": "https://news.nate.com/view/20261220n11100",
+     "media": "스포츠조선"
     }
    ],
    "first": "11:08",
-   "last": "18:08",
+   "last": "19:10",
    "best": 2,
    "hours": [
     "11:08",
@@ -3565,16 +3593,18 @@
     "15:07",
     "16:08",
     "17:10",
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 36
+    "nate_pop": 2,
+    "nate_int": 2
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -3672,7 +3702,7 @@
     }
    ],
    "first": "11:08",
-   "last": "18:08",
+   "last": "19:10",
    "best": 1,
    "hours": [
     "11:08",
@@ -3682,15 +3712,16 @@
     "15:07",
     "16:08",
     "17:10",
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
-    "nate_int": 4
+    "nate_pop": 11,
+    "nate_int": 9
    },
    "count": 8,
    "inrank": true
@@ -3712,7 +3743,7 @@
     }
    ],
    "first": "11:08",
-   "last": "18:08",
+   "last": "19:10",
    "best": 8,
    "hours": [
     "11:08",
@@ -3722,15 +3753,16 @@
     "15:07",
     "16:08",
     "17:10",
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 16
+    "nate_pop": 21,
+    "nate_int": 21
    },
    "count": 1,
    "inrank": true
@@ -3841,7 +3873,7 @@
     }
    ],
    "first": "12:08",
-   "last": "18:08",
+   "last": "19:10",
    "best": 2,
    "hours": [
     "12:08",
@@ -3850,15 +3882,16 @@
     "15:07",
     "16:08",
     "17:10",
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 17,
-    "nate_int": 13
+    "nate_pop": 18,
+    "nate_int": 17
    },
    "count": 1,
    "inrank": true
@@ -3887,7 +3920,7 @@
     }
    ],
    "first": "12:08",
-   "last": "18:08",
+   "last": "19:10",
    "best": 4,
    "hours": [
     "12:08",
@@ -3896,14 +3929,16 @@
     "15:07",
     "16:08",
     "17:10",
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 24
+    "nate_pop": 29,
+    "nate_int": 25
    },
    "count": 2,
    "inrank": true
@@ -3958,7 +3993,7 @@
     }
    ],
    "first": "12:08",
-   "last": "18:08",
+   "last": "19:10",
    "best": 21,
    "hours": [
     "12:08",
@@ -3967,14 +4002,15 @@
     "15:07",
     "16:08",
     "17:10",
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 40
+    "nate_int": 36
    },
    "count": 1,
    "inrank": true
@@ -4027,7 +4063,7 @@
     }
    ],
    "first": "12:08",
-   "last": "18:08",
+   "last": "19:10",
    "best": 21,
    "hours": [
     "12:08",
@@ -4036,15 +4072,16 @@
     "15:07",
     "16:08",
     "17:10",
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 21
+    "nate_pop": 30,
+    "nate_int": 35
    },
    "count": 1,
    "inrank": true
@@ -4066,7 +4103,7 @@
     }
    ],
    "first": "12:08",
-   "last": "18:08",
+   "last": "19:10",
    "best": 23,
    "hours": [
     "12:08",
@@ -4074,7 +4111,8 @@
     "15:07",
     "16:08",
     "17:10",
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_int"
@@ -4102,7 +4140,7 @@
     }
    ],
    "first": "13:10",
-   "last": "18:08",
+   "last": "19:10",
    "best": 3,
    "hours": [
     "13:10",
@@ -4110,15 +4148,16 @@
     "15:07",
     "16:08",
     "17:10",
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
-    "nate_int": 9
+    "nate_pop": 16,
+    "nate_int": 19
    },
    "count": 1,
    "inrank": true
@@ -4140,7 +4179,7 @@
     }
    ],
    "first": "13:10",
-   "last": "18:08",
+   "last": "19:10",
    "best": 14,
    "hours": [
     "13:10",
@@ -4148,14 +4187,15 @@
     "15:07",
     "16:08",
     "17:10",
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 23
+    "nate_int": 27
    },
    "count": 1,
    "inrank": true
@@ -4217,11 +4257,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 50
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c102",
@@ -4330,21 +4368,22 @@
     }
    ],
    "first": "15:07",
-   "last": "18:08",
+   "last": "19:10",
    "best": 1,
    "hours": [
     "15:07",
     "16:08",
     "17:10",
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 1,
-    "nate_int": 1
+    "nate_pop": 4,
+    "nate_int": 4
    },
    "count": 1,
    "inrank": true
@@ -4366,21 +4405,22 @@
     }
    ],
    "first": "15:07",
-   "last": "18:08",
+   "last": "19:10",
    "best": 3,
    "hours": [
     "15:07",
     "16:08",
     "17:10",
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 7
+    "nate_pop": 10,
+    "nate_int": 12
    },
    "count": 1,
    "inrank": true
@@ -4444,11 +4484,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 46
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c109",
@@ -4467,11 +4505,12 @@
     }
    ],
    "first": "17:10",
-   "last": "18:08",
+   "last": "19:10",
    "best": 3,
    "hours": [
     "17:10",
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_pop",
@@ -4479,7 +4518,7 @@
    ],
    "now": {
     "nate_pop": 5,
-    "nate_int": 3
+    "nate_int": 5
    },
    "count": 1,
    "inrank": true
@@ -4488,31 +4527,41 @@
    "id": "c110",
    "title": "손나은, 동생 손새은♥임찬규 결혼식서 포착…교수 父 곁에서 환한 미...",
    "titles": [
-    "손나은, 동생 손새은♥임찬규 결혼식서 포착…교수 父 곁에서 환한 미..."
+    "손나은, 동생 손새은♥임찬규 결혼식서 포착…교수 父 곁에서 환한 미...",
+    "신부 언니가 이렇게 예쁘면 어떡해…손나은, 동생 손새은♥임찬규 결혼식서..."
    ],
    "links": [
-    "https://news.nate.com/view/20261220n11386"
+    "https://news.nate.com/view/20261220n11386",
+    "https://news.nate.com/view/20261220n11350"
    ],
    "articles": [
     {
      "title": "손나은, 동생 손새은♥임찬규 결혼식서 포착…교수 父 곁에서 환한 미...",
      "link": "https://news.nate.com/view/20261220n11386",
      "media": "스포츠조선"
+    },
+    {
+     "title": "신부 언니가 이렇게 예쁘면 어떡해…손나은, 동생 손새은♥임찬규 결혼식서...",
+     "link": "https://news.nate.com/view/20261220n11350",
+     "media": "헤럴드뮤즈"
     }
    ],
    "first": "18:08",
-   "last": "18:08",
-   "best": 2,
+   "last": "19:10",
+   "best": 1,
    "hours": [
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
-    "nate_pop"
+    "nate_pop",
+    "nate_int"
    ],
    "now": {
-    "nate_pop": 2
+    "nate_pop": 1,
+    "nate_int": 1
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -4532,18 +4581,19 @@
     }
    ],
    "first": "18:08",
-   "last": "18:08",
+   "last": "19:10",
    "best": 8,
    "hours": [
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 8
+    "nate_pop": 13,
+    "nate_int": 20
    },
    "count": 1,
    "inrank": true
@@ -4565,18 +4615,18 @@
     }
    ],
    "first": "18:08",
-   "last": "18:08",
+   "last": "19:10",
    "best": 17,
    "hours": [
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 17
+    "nate_int": 45
    },
    "count": 1,
    "inrank": true
@@ -4598,18 +4648,19 @@
     }
    ],
    "first": "18:08",
-   "last": "18:08",
-   "best": 14,
+   "last": "19:10",
+   "best": 10,
    "hours": [
-    "18:08"
+    "18:08",
+    "19:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 25,
-    "nate_int": 14
+    "nate_pop": 23,
+    "nate_int": 10
    },
    "count": 1,
    "inrank": true
@@ -4631,16 +4682,234 @@
     }
    ],
    "first": "18:08",
-   "last": "18:08",
+   "last": "19:10",
    "best": 44,
    "hours": [
-    "18:08"
+    "18:08",
+    "19:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 50
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c115",
+   "title": "송지효, 하하 1위할 때 MC였네…앳된 '인기가요' 시절 '눈길' (런닝맨)",
+   "titles": [
+    "송지효, 하하 1위할 때 MC였네…앳된 '인기가요' 시절 '눈길' (런닝맨)"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261220n12424"
+   ],
+   "articles": [
+    {
+     "title": "송지효, 하하 1위할 때 MC였네…앳된 '인기가요' 시절 '눈길' (런닝맨)",
+     "link": "https://news.nate.com/view/20261220n12424",
+     "media": "엑스포츠뉴스"
+    }
+   ],
+   "first": "19:10",
+   "last": "19:10",
+   "best": 6,
+   "hours": [
+    "19:10"
+   ],
+   "srcs": [
+    "nate_pop"
+   ],
+   "now": {
+    "nate_pop": 6
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c116",
+   "title": "김성운 셰프, '흑백2' 출연 후 日 예약 전화만 100통…\"이 XX들\" 예민 폭...",
+   "titles": [
+    "김성운 셰프, '흑백2' 출연 후 日 예약 전화만 100통…\"이 XX들\" 예민 폭..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261220n11622"
+   ],
+   "articles": [
+    {
+     "title": "김성운 셰프, '흑백2' 출연 후 日 예약 전화만 100통…\"이 XX들\" 예민 폭...",
+     "link": "https://news.nate.com/view/20261220n11622",
+     "media": "TV리포트"
+    }
+   ],
+   "first": "19:10",
+   "last": "19:10",
+   "best": 12,
+   "hours": [
+    "19:10"
+   ],
+   "srcs": [
+    "nate_pop"
+   ],
+   "now": {
+    "nate_pop": 12
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c117",
+   "title": "[단독] '개콘' 이문재, 26일 결혼…10세 연하 일본인과 백년가약",
+   "titles": [
+    "[단독] '개콘' 이문재, 26일 결혼…10세 연하 일본인과 백년가약"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261220n12682"
+   ],
+   "articles": [
+    {
+     "title": "[단독] '개콘' 이문재, 26일 결혼…10세 연하 일본인과 백년가약",
+     "link": "https://news.nate.com/view/20261220n12682",
+     "media": "MK스포츠"
+    }
+   ],
+   "first": "19:10",
+   "last": "19:10",
+   "best": 14,
+   "hours": [
+    "19:10"
+   ],
+   "srcs": [
+    "nate_pop"
+   ],
+   "now": {
+    "nate_pop": 14
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c118",
+   "title": "\"박보검 이름값도 안통하나\" 고경표 논란에 시청률 2%대 고전…안은진 구원...",
+   "titles": [
+    "\"박보검 이름값도 안통하나\" 고경표 논란에 시청률 2%대 고전…안은진 구원..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261220n09793"
+   ],
+   "articles": [
+    {
+     "title": "\"박보검 이름값도 안통하나\" 고경표 논란에 시청률 2%대 고전…안은진 구원...",
+     "link": "https://news.nate.com/view/20261220n09793",
+     "media": "헤럴드뮤즈"
+    }
+   ],
+   "first": "19:10",
+   "last": "19:10",
+   "best": 7,
+   "hours": [
+    "19:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 7
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c119",
+   "title": "\"군수님과 함께 춤춰\" 김용빈, 日 행사 최대 12개 비결 감탄 ('사당귀')",
+   "titles": [
+    "\"군수님과 함께 춤춰\" 김용빈, 日 행사 최대 12개 비결 감탄 ('사당귀')"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261220n12399"
+   ],
+   "articles": [
+    {
+     "title": "\"군수님과 함께 춤춰\" 김용빈, 日 행사 최대 12개 비결 감탄 ('사당귀')",
+     "link": "https://news.nate.com/view/20261220n12399",
+     "media": "스타투데이"
+    }
+   ],
+   "first": "19:10",
+   "last": "19:10",
+   "best": 13,
+   "hours": [
+    "19:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 13
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c120",
+   "title": "하정우♥차정원, 결혼 후 첫 일상…화보·행사 참석 '열일ing' [★한컷]",
+   "titles": [
+    "하정우♥차정원, 결혼 후 첫 일상…화보·행사 참석 '열일ing' [★한컷]"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261220n04919"
+   ],
+   "articles": [
+    {
+     "title": "하정우♥차정원, 결혼 후 첫 일상…화보·행사 참석 '열일ing' [★한컷]",
+     "link": "https://news.nate.com/view/20261220n04919",
+     "media": "티브이데일리"
+    }
+   ],
+   "first": "19:10",
+   "last": "19:10",
+   "best": 44,
+   "hours": [
+    "19:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
     "nate_int": 44
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c121",
+   "title": "서예지, 얼굴 또 바뀌었다…확 달라진 비주얼 하루 만에 셀카 공개[핫피플]",
+   "titles": [
+    "서예지, 얼굴 또 바뀌었다…확 달라진 비주얼 하루 만에 셀카 공개[핫피플]"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261220n04942"
+   ],
+   "articles": [
+    {
+     "title": "서예지, 얼굴 또 바뀌었다…확 달라진 비주얼 하루 만에 셀카 공개[핫피플]",
+     "link": "https://news.nate.com/view/20261220n04942",
+     "media": "OSEN"
+    }
+   ],
+   "first": "19:10",
+   "last": "19:10",
+   "best": 47,
+   "hours": [
+    "19:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 47
    },
    "count": 1,
    "inrank": true
@@ -4814,9 +5083,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "19:10",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-20T18:08:37.495752+09:00",
+ "updated": "2026-12-20T19:10:50.453742+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

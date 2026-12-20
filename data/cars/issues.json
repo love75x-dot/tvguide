@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-20T18:08:41.808982+09:00",
+ "updated": "2026-12-20T19:10:54.778648+09:00",
  "car": [
   {
    "name": "LG이노텍",
-   "count": 35,
+   "count": 36,
    "items": [
+    {
+     "title": "LG이노텍, 로봇용 센싱 솔루션 최초 공개",
+     "link": "https://www.hankyung.com/article/2026122012541",
+     "t": "2026-12-20T18:16:00+09:00",
+     "by": "hankyung.com"
+    },
     {
      "title": "LG이노텍, CES서 로봇 혁신기술 쏟아낸다",
      "link": "https://www.mk.co.kr/article/12238716",
@@ -28,19 +34,55 @@
      "link": "https://www.sedaily.com/article/20128862?ref=naver",
      "t": "2026-12-20T15:20:00+09:00",
      "by": "sedaily.com"
+    }
+   ]
+  },
+  {
+   "name": "현대차",
+   "count": 35,
+   "items": [
+    {
+     "title": "현대차, 새만금 AI 데이터센터 10조로 확대…내년 3월 첫 삽",
+     "link": "https://www.electimes.com/news/articleView.html?idxno=376314",
+     "t": "2026-12-20T18:34:00+09:00",
+     "by": "electimes.com"
     },
     {
-     "title": "로봇 눈부터 손끝까지 제어…LG이노텍, 고성능 센서 처음 선보인다",
-     "link": "https://www.sedaily.com/article/20128862?ref=naver",
-     "t": "2026-12-20T15:20:00+09:00",
-     "by": "sedaily.com"
+     "title": "현대차, 인도서 4년간 신차 26종 출격",
+     "link": "https://www.fnnews.com/news/202612201819592815",
+     "t": "2026-12-20T18:20:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "새판 짜는 현대차·안정 택한 기아… 북미 시장 공략 '투트랙'",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008392",
+     "t": "2026-12-20T18:06:00+09:00",
+     "by": "asiatoday.co.kr"
+    },
+    {
+     "title": "'10조 승부수' 던진 현대차…새만금 AI 데이터센터에 미래 운명 달려",
+     "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452571",
+     "t": "2026-12-20T18:00:00+09:00",
+     "by": "jeonmin.co.kr"
+    },
+    {
+     "title": "[오늘의 DT인] 현대차 美 성공 이끈 두 외국인… 글로벌 위기 돌파 선봉...",
+     "link": "https://www.dt.co.kr/article/12101550?ref=naver",
+     "t": "2026-12-20T17:47:00+09:00",
+     "by": "dt.co.kr"
     }
    ]
   },
   {
    "name": "로봇",
-   "count": 36,
+   "count": 35,
    "items": [
+    {
+     "title": "[CES 2027] HL그룹, 자동차 기술 로봇·드론 분야 확장",
+     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2419861",
+     "t": "2026-12-20T18:56:00+09:00",
+     "by": "webeconomy.co.kr"
+    },
     {
      "title": "LG이노텍, CES서 로봇 혁신기술 쏟아낸다",
      "link": "https://www.mk.co.kr/article/12238716",
@@ -64,55 +106,19 @@
      "link": "https://www.dt.co.kr/article/12101526?ref=naver",
      "t": "2026-12-20T15:32:00+09:00",
      "by": "dt.co.kr"
-    },
-    {
-     "title": "AI 가전부터 로봇까지…삼성·LG 등 ‘CES 2027’서 혁신 기술 적용 신제...",
-     "link": "https://www.donga.com/news/Economy/article/all/20261220/135232142/1",
-     "t": "2026-12-20T15:21:00+09:00",
-     "by": "donga.com"
-    }
-   ]
-  },
-  {
-   "name": "현대차",
-   "count": 34,
-   "items": [
-    {
-     "title": "새판 짜는 현대차·안정 택한 기아… 북미 시장 공략 '투트랙'",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008392",
-     "t": "2026-12-20T18:06:00+09:00",
-     "by": "asiatoday.co.kr"
-    },
-    {
-     "title": "'10조 승부수' 던진 현대차…새만금 AI 데이터센터에 미래 운명 달려",
-     "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452571",
-     "t": "2026-12-20T18:00:00+09:00",
-     "by": "jeonmin.co.kr"
-    },
-    {
-     "title": "[오늘의 DT인] 현대차 美 성공 이끈 두 외국인… 글로벌 위기 돌파 선봉...",
-     "link": "https://www.dt.co.kr/article/12101550?ref=naver",
-     "t": "2026-12-20T17:47:00+09:00",
-     "by": "dt.co.kr"
-    },
-    {
-     "title": "현대차 ·기아 해외 시장 고전… 중국차 추격 거세져",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3458983",
-     "t": "2026-12-20T17:40:00+09:00",
-     "by": "newscj.com"
-    },
-    {
-     "title": "[기자24시] 현대차 가 아끼지 말아야 할 돈",
-     "link": "https://www.mk.co.kr/article/12238707",
-     "t": "2026-12-20T17:27:00+09:00",
-     "by": "mk.co.kr"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 26,
+   "count": 27,
    "items": [
+    {
+     "title": "광주發 로보택시 실험, 자율주행 차 3000대로 전국 확대",
+     "link": "https://www.electimes.com/news/articleView.html?idxno=376313",
+     "t": "2026-12-20T18:34:00+09:00",
+     "by": "electimes.com"
+    },
     {
      "title": "자율주행 시대 성큼 다가왔는데 '타다 악몽' 되풀이할 건가 [사설]",
      "link": "https://www.mk.co.kr/article/12238688",
@@ -136,12 +142,6 @@
      "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907429",
      "t": "2026-12-20T14:14:00+09:00",
      "by": "newsworks.co.kr"
-    },
-    {
-     "title": "LG이노텍, CES 2027에서 로봇· 자율주행 핵심 부품 40여 종 공개",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454904",
-     "t": "2026-12-20T14:12:00+09:00",
-     "by": "businesspost.co.kr"
     }
    ]
   },
@@ -183,8 +183,14 @@
   },
   {
    "name": "투자",
-   "count": 21,
+   "count": 22,
    "items": [
+    {
+     "title": "트럼프 “한미무역 불공정” 불만 노골화… 추가 투자· 관세 압박 우려...",
+     "link": "https://www.segye.com/newsView/20261220508434?OutUrl=naver",
+     "t": "2026-12-20T18:17:00+09:00",
+     "by": "segye.com"
+    },
     {
      "title": "한미 '핵잠수함·마스가' 속도 내나..반도체·車 대미 투자는 부담",
      "link": "https://www.mt.co.kr/industry/2026/12/20/2026122011155721550",
@@ -208,12 +214,6 @@
      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097207",
      "t": "2026-12-20T13:30:00+09:00",
      "by": "shinailbo.co.kr"
-    },
-    {
-     "title": "[한미 정상회담]“무역적자 900억달러” 청구서…韓, 반도체 신규 투자...",
-     "link": "https://www.etnews.com/20261220000054",
-     "t": "2026-12-20T12:05:00+09:00",
-     "by": "etnews.com"
     }
    ]
   }

@@ -1,15 +1,27 @@
 {
- "updated": "2026-12-20T18:08:41.808982+09:00",
+ "updated": "2026-12-20T19:10:54.778648+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 157,
+   "count": 152,
    "angles": [
     "추천",
     "주의"
    ],
    "items": [
+    {
+     "title": "땅끝 월동배추로 담근 김장 김치의 맛과 정",
+     "link": "http://www.jndn.com/article.php?aid=1797759735445329130",
+     "t": "2026-12-20T18:46:00+09:00",
+     "by": "jndn.com"
+    },
+    {
+     "title": "광주수피아여고, 사랑의 김장 나눔 행사",
+     "link": "http://www.jndn.com/article.php?aid=1797758762445306011",
+     "t": "2026-12-20T18:30:00+09:00",
+     "by": "jndn.com"
+    },
     {
      "title": "충북여고, 8년째 이어온 따뜻한 김장 나눔",
      "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118850",
@@ -27,29 +39,17 @@
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2033200",
      "t": "2026-12-20T18:00:00+09:00",
      "by": "m-i.kr"
-    },
-    {
-     "title": "합천 쌍백초 직접 기른 배추로 김장 담가 지역 어르신께 나눔 실천",
-     "link": "http://www.gndomin.com/news/articleView.html?idxno=501685",
-     "t": "2026-12-20T17:58:00+09:00",
-     "by": "gndomin.com"
-    },
-    {
-     "title": "경남도 김장 철 식재료 점검…위반업소 3개소·부적합 제품 1건",
-     "link": "http://www.gndomin.com/news/articleView.html?idxno=501765",
-     "t": "2026-12-20T17:58:00+09:00",
-     "by": "gndomin.com"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 55,
+   "count": 54,
    "angles": [
     "절약",
-    "주의",
-    "추천"
+    "추천",
+    "주의"
    ],
    "items": [
     {
@@ -93,6 +93,12 @@
    ],
    "items": [
     {
+     "title": "전기요금 차등제 ‘거꾸로 설계’ 논란… 입법조사처 “제도 보완 필요...",
+     "link": "https://www.kmib.co.kr/article/20261220501038",
+     "t": "2026-12-20T18:26:00+09:00",
+     "by": "kmib.co.kr"
+    },
+    {
      "title": "전기요금 연료비 반영 폭 두 배 확대 검토",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3458977",
      "t": "2026-12-20T16:38:00+09:00",
@@ -113,12 +119,6 @@
     {
      "title": "전기요금 연료비 조정단가 현실화 논의",
      "link": "https://www.yna.co.kr/view/PYH20261220053800013?input=1196m",
-     "t": "2026-12-20T14:09:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "4년째 묶인 전기요금 연료비 조정단가 논의",
-     "link": "https://www.yna.co.kr/view/PYH20261220053900013?input=1196m",
      "t": "2026-12-20T14:09:00+09:00",
      "by": "yna.co.kr"
     }
@@ -424,49 +424,6 @@
    ]
   },
   {
-   "name": "다이소",
-   "kind": "주방·생활용품",
-   "count": 2,
-   "angles": [
-    "추천",
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "4개에 단돈 1000원인데…난방비 확 줄이는 다이소 '꿀템' 정체",
-     "link": "https://www.wikitree.co.kr/articles/1184818",
-     "t": "2026-12-20T16:52:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "이거 하나면 정리 끝…주부들 사이 입소문 난 다이소 2000원 '살림 필수...",
-     "link": "https://www.wikitree.co.kr/articles/1184165",
-     "t": "2026-12-17T18:52:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "동파",
-   "kind": "계절 살림",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "서울 수도계량기 동파 예보, 최저기온과 지속기간 반영",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=425327",
-     "t": "2026-12-19T05:50:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "\"밤사이 얼어붙을라\"···강원 고성군, 한파 대비 수도관 동파 예방 집...",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505432",
-     "t": "2026-12-17T19:02:00+09:00",
-     "by": "enewstoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "세제",
    "kind": "청소·세탁",
    "count": 2,
@@ -535,6 +492,23 @@
    ]
   },
   {
+   "name": "다이소",
+   "kind": "주방·생활용품",
+   "count": 1,
+   "angles": [
+    "추천",
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "4개에 단돈 1000원인데…난방비 확 줄이는 다이소 '꿀템' 정체",
+     "link": "https://www.wikitree.co.kr/articles/1184818",
+     "t": "2026-12-20T16:52:00+09:00",
+     "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
    "name": "단열",
    "kind": "계절 살림",
    "count": 1,
@@ -561,6 +535,20 @@
      "link": "https://www.sportsseoul.com/news/read/1657577?ref=naver",
      "t": "2026-12-18T20:28:00+09:00",
      "by": "sportsseoul.com"
+    }
+   ]
+  },
+  {
+   "name": "동파",
+   "kind": "계절 살림",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "서울 수도계량기 동파 예보, 최저기온과 지속기간 반영",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=425327",
+     "t": "2026-12-19T05:50:00+09:00",
+     "by": "vegannews.co.kr"
     }
    ]
   },

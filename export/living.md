@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-20 18:08 (한국 시간)
+갱신: 2026-12-20 19:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 157건) · 많이 다룬 방향: 추천, 주의
-- **난방** (계절 살림, 기사 55건) · 많이 다룬 방향: 절약, 주의, 추천
+- **김장** (계절 살림, 기사 152건) · 많이 다룬 방향: 추천, 주의
+- **난방** (계절 살림, 기사 54건) · 많이 다룬 방향: 절약, 추천, 주의
 - **전기요금** (생활비·절약, 기사 24건) · 많이 다룬 방향: 절약
 - **트리** (인테리어·가구, 기사 7건)
 - **곰팡이** (청소·세탁, 기사 5건) · 많이 다룬 방향: 주의
@@ -13,9 +13,9 @@
 - **커튼** (인테리어·가구, 기사 3건) · 많이 다룬 방향: 방법, 주의
 - **가습기** (계절 살림, 기사 2건)
 - **관리비** (생활비·절약, 기사 2건)
-- **다이소** (주방·생활용품, 기사 2건) · 많이 다룬 방향: 추천, 절약
-- **동파** (계절 살림, 기사 2건)
 - **세제** (청소·세탁, 기사 2건)
+- **히터** (계절 살림, 기사 2건)
+- **건조기** (청소·세탁, 기사 1건)
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **유모차** (출산·육아) 클릭 ▲85% · 블로그 후기 1762822
@@ -33,6 +33,11 @@
 - 할인행사: 블프, 넾다세일, 십일절
 
 ## 최근 리빙 소식
+- 땅끝 월동배추로 담근 김장 김치의 맛과 정 (jndn.com) http://www.jndn.com/article.php?aid=1797759735445329130
+- 송파구, 어린이집과 가정 '영아 존중 보육·양육 우수사례' 시상식 개최 (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=325429
+- 익산소방서, 겨울철 화목보일러 화재예방 안전수칙 준수 당부 (sjbnews.com) https://sjbnews.com/news/news.php?number=895857
+- 광주수피아여고, 사랑의 김장 나눔 행사 (jndn.com) http://www.jndn.com/article.php?aid=1797758762445306011
+- 전기요금 차등제 ‘거꾸로 설계’ 논란… 입법조사처 “제도 보완 필요... (kmib.co.kr) https://www.kmib.co.kr/article/20261220501038
 - 충북여고, 8년째 이어온 따뜻한 김장 나눔 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1118850
 - 선물 박스 '손잡이'는 화장실에 가져가세요…살림 9단도 몰랐던 꿀팁 [위... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184825
 - 대상 '종가 김치', 12월 관심도 88% 상승..."결국 다시 산 김치" 김장 철... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=20261220171428119d0a8833aad_23
@@ -48,8 +53,3 @@
 - 이현이, S전자 부장 남편보다 잘 번다면서…228만원 트리·586만원 테이블... (osen.co.kr) http://www.osen.co.kr/article/G1112925540
 - 박경혜, 논란의 성북구집 알고 보니 월세 61만 원 "집주인이 하자 보수... (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-20/202612200100117400009007
 - 광복회 대구시지부, 독립운동가 후손 위한 ‘ 김장 나누기’ 행사 개최 (tf.co.kr) https://news.tf.co.kr/read/national/2403327.htm
-- [위키꿀팁] '셔츠 소매'를 잘라 씌워 보세요…미끄러지던 겨울옷도 안 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184827
-- 강남은 트리가 228만원‥‘S전자’ 남편 둔 톱모델 이현이도 경악(워킹... (newsen.com) https://www.newsen.com/news_view.php?uid=202612201348196710
-- 대구지방보훈청, 한화시스템구미사업장주관 '제22회 사랑나눔 김장 전달... (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=565238
-- 대구 중구 경구중 교직원·학생들 김장 30상자 남산3동행정복지센터 기탁 (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=565247
-- 4개에 단돈 1000원인데…난방비 확 줄이는 다이소 '꿀템' 정체 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184818

@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-20 18:08 (한국 시간)
+갱신: 2026-12-20 19:10 (한국 시간)
 ## 지금 화제인 선수·팀
 - **손흥민** (축구, 기사 90건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **이강인** (축구, 기사 68건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
-- **K리그** (축구, 기사 57건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **김민재** (축구, 기사 46건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
-- **김연경** (배구, 기사 26건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과
+- **이강인** (축구, 기사 62건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
+- **K리그** (축구, 기사 52건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **김민재** (축구, 기사 45건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
 - **V리그** (배구, 기사 22건) · 많이 다룬 방향: 경기 결과
-- **축구 대표팀** (축구, 기사 19건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상
-- **KBL** (농구, 기사 16건) · 많이 다룬 방향: 경기 결과
-- **쇼트트랙** (기타 종목, 기사 15건) · 많이 다룬 방향: 경기 결과, 대표팀
-- **안세영** (기타 종목, 기사 14건) · 많이 다룬 방향: 경기 결과
-- **이정현** (농구, 기사 13건) · 많이 다룬 방향: 대표팀, 경기 결과
+- **축구 대표팀** (축구, 기사 20건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상
+- **김연경** (배구, 기사 18건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과
+- **KBL** (농구, 기사 13건) · 많이 다룬 방향: 경기 결과
+- **쇼트트랙** (기타 종목, 기사 13건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **안세영** (기타 종목, 기사 13건) · 많이 다룬 방향: 경기 결과
+- **이정현** (농구, 기사 12건) · 많이 다룬 방향: 대표팀, 경기 결과
 - **김길리** (기타 종목, 기사 10건) · 많이 다룬 방향: 경기 결과
 - **이재성** (축구, 기사 9건) · 많이 다룬 방향: 부상, 대표팀
 - **KLPGA** (골프, 기사 8건) · 많이 다룬 방향: 경기 결과
-- **최민정** (기타 종목, 기사 8건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **페이커** (기타 종목, 기사 7건)
 
 ## 지금 스포츠 이슈
-1. **김호령** (언론사 37곳)
+1. **김호령** (언론사 38곳)
+   - ‘102순위 신화’ 외야수 김호령, 키움 간다…4년 55억원 FA 계약 https://www.donga.com/news/Sports/article/all/20261220/135232864/1
    - 김호령은 ‘4년 55억원’ 키움행…외야수 가치도 상승 곡선 https://www.joongang.co.kr/article/25489160
    - "타이거즈의 김호령으로 살 수 있어 행복했다"…손글씨로 전한 마지막 ... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553799881
-   - 김호령 KIA 떠나 키움행… 프로야구 FA 22명 중 13명 계약(종합) https://www.namdonews.com/news/articleView.html?idxno=932772
-2. **삼성화재 OK저축은행** (언론사 15곳)
-   - '왕빈 21점·서브 에이스 5개' 삼성화재, OK저축은행 3-0 완파…3위 도약 https://www.jemin.com/news/articleView.html?idxno=853652
-   - '꿈돌이 유니폼' 입은 왕빈·이우진 29점 합작 삼성화재, OK저축은행에 ... https://www.mydaily.co.kr/page/view/2026122016445490140
-   - '왕빈의 서브 폭격' 삼성화재, OK저축은행 3-0 완파… 3위 도약 https://www.stnsports.co.kr/news/articleView.html?idxno=326836
-3. **우승** (언론사 24곳)
+2. **삼성화재 OK저축은행** (언론사 19곳)
+   - 남자배구 삼성화재, OK저축은행 완파하고 3위로 상승(종합) https://www.yna.co.kr/view/AKR20261220037251007?input=1195m
+   - 삼성화재, OK저축은행 완파하고 3위 도약 https://www.ytn.co.kr/_ln/0107_202612201858112430
+   - '왕빈 21점 폭발·부산 리버스 스윕패 설욕' 삼성화재, OK저축은행 3-0 완... https://www.maniareport.com/view.php?ud=202612201646309696dad9f33a29_19
+3. **우승** (언론사 23곳)
    - '스크린 퀸' 홍현지, '시티골프' 골프존 차이나 오픈 제패…우승 상금 ... https://swtvnews.com/news/newsview.php?ncode=1065602166979678
    - 배용준, 물에 빠진 10억원...홍현지 골프존 차이나오픈 우승 https://www.joongang.co.kr/article/25489179
    - ‘0.01초 차 역전극’ 스켈레톤 정승기, 월드컵 2연속 우승 https://www.joongang.co.kr/article/25489170
-4. **월드컵** (언론사 18곳)
+4. **월드컵** (언론사 17곳)
    - ‘0.01초 차 역전극’ 스켈레톤 정승기, 월드컵 2연속 우승 https://www.joongang.co.kr/article/25489170
    - 스켈레톤 월드컵 2연속 우승 정승기…후반기에도 맹활약 예고 https://www.asiatoday.co.kr/kn/view.php?key=20261220010008265
    - '36번째 트로피' 뮐러, 밴쿠버 창단 첫 MLS컵 우승 이끌다…월드컵+MLS컵... https://www.jemin.com/news/articleView.html?idxno=853615
-5. **선두** (언론사 18곳)
+5. **선두** (언론사 17곳)
    - “지는 법을 잊었다”...대구 한국가스공사, 선두 정관장 꺾고 파죽의 ... https://www.yeongnam.com/web/view.php?key=20261220021297873
    - 독주 없는 남자배구… 선두 경쟁 ‘춘추전국시대’ https://www.asiatoday.co.kr/kn/view.php?key=20261220010008336
    - '김민규 22점 커리어 하이' 한국가스공사, 선두 정관장 99-92 제압…5연승... https://www.jemin.com/news/articleView.html?idxno=853641
-6. **뭐가 겁이** (언론사 8곳)
-   - 김연경, 시즌2 마지막 경기에 총력전…“뭐가 겁이 나” (신인감독 김연... https://sports.donga.com/ent/article/all/20261220/135230696/1
-   - '신인감독 김연경2' 김연경, 시즌2 최종전서 선수들에 쓴소리 "뭐가 겁이... https://www.newscj.com/news/articleView.html?idxno=3458982
-   - 김연경, 마지막 직관서 폭발…“뭐가 겁이 나” 쓴소리 (신인감독2) https://isplus.com/article/view/isp202612200064
+6. **도약** (언론사 16곳)
+   - '부키리치 36점' 정관장, 풀세트 끝 SOOP 잡고 3연승…4위 도약(종합) https://www.news1.kr/sports/volleyball/6392937
+   - 삼성화재, OK저축 꺾고 3위 도약…정관장은 SOOP 잡고 4위로(종합) https://www.newsis.com/view/NISX20261220_0003916515
+   - 삼성화재, OK저축은행 완파하고 3위 도약 https://www.ytn.co.kr/_ln/0107_202612201858112430
 
 ## 최근 24시간 스포츠 소식
-- "일본 감각으로는 한국과 싸울 수 없다"…한일전 완패→좌절한 日 유망... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701083
-- 서현중 박보민·부흥중 임채민, 회장배 쇼트트랙 스피드스케이팅 여중부... (joongboo.com) https://www.joongboo.com/news/articleView.html?idxno=363745785
-- '이 선수가 한국의 이현중입니다' 버저비터 플로터→3점포 2방→팀 내 최... (xportsnews.com) https://www.xportsnews.com/article/2230570
-- 안세영의 고민, 왕즈이도 똑같았다... '15점제' 경험하더니 " 경기 초반과... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/20/2026122017481867624
-- [오피셜] '빠르면 26일 첫 등판' 65억 잠수함, 호주에서 재기 모색한다…... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553799889
-- 시 보조금 48억7000만 원 전액 삭감에 존립 위기 내몰린 파주…연맹의 ... (sports.donga.com) https://sports.donga.com/sports/article/all/20261220/135233108/1
-- ‘임시’ 뗀 모레노 “주장은 손흥민, 아시안컵 전승 도전” (busan.com) https://www.busan.com/view/busan/view.php?code=2026122017582913504
-- [기고] 인천고법과 인천중수청은 함께 설치되어야 한다 (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1339827
-- '스크린 퀸' 홍현지, '시티골프' 골프존 차이나 오픈 제패…우승 상금 ... (swtvnews.com) https://swtvnews.com/news/newsview.php?ncode=1065602166979678
-- 진주시 '겨울 야외스케이트장' 가족 놀이터로 개장 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501695
-- ' 손흥민 PO 조기 탈락' MLS에 레전드 작심발언 "솔직히 말하면 문제 될 ... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/20/2026122016530470180
-- KT 박영현, 최동원유소년야구단 찾아 투구 지도…"언제든지 오겠다" (newsis.com) https://www.newsis.com/view/NISX20261220_0003916516
-- "지구 4위였는데 내년엔 2위?" 김하성 품은 디트로이트, 美 ESPN '대반전... (fnnews.com) https://www.fnnews.com/news/202612201754361778
-- '왕빈 21점·서브 에이스 5개' 삼성화재, OK저축은행 3-0 완파…3위 도약 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853652
-- 배용준, 물에 빠진 10억원...홍현지 골프존 차이나오픈 우승 (joongang.co.kr) https://www.joongang.co.kr/article/25489179
-- ' 김민재 도와준다'…'멀티골·2명 퇴장 유도' 라이프치히 은쿤쿠, 도르트... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122013400792794
-- U-18 축구 대표팀 , 日 시즈오카에 종료 직전 실점…SBS컵 준우승 (newspim.com) https://www.newspim.com/news/view/20261220000125
-- 김민재 , 독일 최고 센터백마저 밀어냈다…우파메카노 "빅클럽서 주전 경... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102561
-- '중2 장타 괴물' 김서아 "300야드까지 치고 싶어요" (hankyung.com) https://www.hankyung.com/article/2026122012691
-- MVP 수상에도 웃지 못한 OK 러셀…삼성화재, 中 왕빈 맹활약에 3위 도약 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6624525?utm_source=naver&utm_medium=article&utm_campaign=20261220174228
-- '韓 최고 스타' 이강인 , '日 에이스' 구보 압살...한일 맞대결 완벽 완승... (sportschosun.com) https://www.sportschosun.com/football/2026-12-20/202612200100116380008944
-- 유로파서 '엄청난 이변' 일으켰던 감독이 K리그 로... 포항행 임박, 네덜... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/20/2026122016455651867
-- 손흥민 날벼락, 계약 만료 방출 가능→LAFC 슈퍼스타 듀오 와해 조짐...... (sportschosun.com) https://www.sportschosun.com/football/2026-12-20/202612200100114880008843
-- 이강인 , 데뷔골 선물해 줬더니 내 자리까지 뺏긴다? '4골 폭발' 동갑내기... (osen.co.kr) http://www.osen.co.kr/article/G1112925518
-- ‘유격수 옵션’ 한 명 사라진 KIA…‘유격수 김도영’ 안착, 더 중요해... (sportsseoul.com) https://www.sportsseoul.com/news/read/1657768?ref=naver
-- '삼성 1차 지명·AG 금메달'에서 방출까지… 최충연, 파란만장 11년 접고... (fnnews.com) https://www.fnnews.com/news/202612201731231872
-- 한국 U-18 축구 대표팀 , 일본 시즈오카현 선발팀에 0-1 패배…SBS컵 2승 1... (mediapen.com) https://www.mediapen.com/news/view/1146080
-- [프로축구] 강원, 최효진 수석코치 선임...오범석 김경중도 합류 (newspim.com) https://www.newspim.com/news/view/20261220000124
-- 김연경, 시즌2 마지막 경기에 총력전…“뭐가 겁이 나” (신인감독 김연... (sports.donga.com) https://sports.donga.com/ent/article/all/20261220/135230696/1
-- '특급 신인' 이주영 앞세운 대구 한 국가 스공사, 정관장 꺾고 5연승 질주 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16305279
+- [AI상보] '부키리치 36점 폭발' 정관장, SOOP 꺾고 3연승+4위로 상승 (newspim.com) https://www.newspim.com/news/view/20261220000183
+- '부키리치 36점' 정관장, 풀세트 끝 SOOP 잡고 3연승…4위 도약(종합) (news1.kr) https://www.news1.kr/sports/volleyball/6392937
+- ‘102순위 신화’ 외야수 김호령, 키움 간다…4년 55억원 FA 계약 (donga.com) https://www.donga.com/news/Sports/article/all/20261220/135232864/1
+- 한국에 무너지더니 아시안컵 3연패 계획에도 '빨간불'…카타르 또 악재... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701085
+- "휴대폰보다 손편지가 나을 것 같아서…" 12년 정든 KIA 떠나며, 키움에... (xportsnews.com) https://www.xportsnews.com/article/2230586
+- 남자배구 삼성화재, OK저축은행 완파하고 3위로 상승(종합) (yna.co.kr) https://www.yna.co.kr/view/AKR20261220037251007?input=1195m
+- [프로 배구 중간순위] 20일 (yna.co.kr) https://www.yna.co.kr/view/AKR20261203196265007?input=1195m
+- 삼성화재, OK저축 꺾고 3위 도약…정관장은 SOOP 잡고 4위로(종합) (newsis.com) https://www.newsis.com/view/NISX20261220_0003916515
+- [프로 배구 전적] 20일 (yna.co.kr) https://www.yna.co.kr/view/AKR20261211087658007?input=1195m
+- '와 압도적 1위' 도대체 어떻게 막나…"한국에서 내 수준 더 높이고 싶다... (sportschosun.com) https://www.sportschosun.com/volleyball/2026-12-20/202612200100116970008973
+- [AI상보] '신인 고찬유의 결정적 한 방' SK, 소노 추격 뿌리치고 2연승 ... (newspim.com) https://www.newspim.com/news/view/20261220000169
+- ' 손흥민 얼마나 그리울까'…계속되는 득점력 빈곤에 폭발한 매디슨 작심... (goal.com) https://www.goal.com/kr/뉴스/a/blt3b0db71b05e5e280
+- '4년 연속 꼴찌' 키움이 55억 지갑 연 진짜 이유… 대권 도전 아닌 '11억... (fnnews.com) https://www.fnnews.com/news/202612201822405453
+- '18-24서 뒤집고도 패배'…SOOP 수퍼스, 정관장에 역전패 (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=932822
+- 안양 정관장, 대구 한국가스공사에 패하며 3연패...KT·소노도 나란히 패... (joongboo.com) https://www.joongboo.com/news/articleView.html?idxno=363745786
+- '8연속 실점' 충격 극복...정관장, 풀세트 접전 끝 SOOP 잡고 4위로 점프 (isplus.com) https://isplus.com/article/view/isp202612200079
+- 삼성화재, OK저축은행 완파하고 3위 도약 (ytn.co.kr) https://www.ytn.co.kr/_ln/0107_202612201858112430
+- "전반에 하나도 못해"vs"전반은 잘했다"...손창환-전희철의 회상[기자회... (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6945595
+- 16위 황희찬·17위 정우영·18위 카스트로프…약속이나 한 듯 ' 코리안 분... (sportschosun.com) https://www.sportschosun.com/football/2026-12-20/202612200100117510009013
+- KBO 2027 개막 3월 20일, 역대 가장 이르다…잠실 주 경기 장 첫 경기 한화... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853666
+- [인터뷰] ②에이미 "12년 만에 다시 선 빙판…이제 '행복 피겨 '" (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=725285
+- [AI상보] '칸터·맥컬러 동반 더블더블' 삼성, KT 꺾고 5연패 탈출 (newspim.com) https://www.newspim.com/news/view/20261220000168
+- [인터뷰]① '화채걸' 에이미 "믿음직하고 든든한 언니이고 싶어요" (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=725284
+- 감각 되찾은 부키리치, 시즌 최다 36점… 정관장 3연승·4위 도약 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261220509074
+- '미쳤다' 24-18→24-26 충격 극복! 세르비아 특급+중국 국대+예비FA 70점 ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122016575159059
+- '오드리아나 21득점 분전' SOOP 수퍼스, 정관장에 2-3 무릎 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000095463
+- "한일전 3-1 완파하고도…" 한국 U-18, 종료 직전 극장골 허용 '0-1 석패... (fnnews.com) https://www.fnnews.com/news/202612201844299509
+- '韓 에이스' 이강인 대굴욕, 주전 선수들 빠졌는데 충격 '선발 제외'→유... (sportschosun.com) https://www.sportschosun.com/football/2026-12-20/202612200100116860008967
+- 이번 시즌 KLPGA 투어에서 2억원 번 홍현지, 스크린 골프대회 골프존 차이... (seoul.co.kr) https://www.seoul.co.kr/news/sport/golf/2026/12/20/20261220500098?wlog_tag3=naver
+- [SD 대전 인터뷰] 득점 1위 호키의 주춤함에도 걱정 없는 틸리카이넨 감... (sports.donga.com) https://sports.donga.com/sports/article/all/20261220/135233787/1

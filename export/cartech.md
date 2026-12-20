@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-21 01:08 (한국 시간)
+갱신: 2026-12-21 02:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **LG이노텍** (언론사 43곳)
    - 피지컬 AI 도전장 내민 LG이노텍… CES에서 로봇 혁신 기술 대거 공개 https://www.segye.com/newsView/20261220508881?OutUrl=naver
@@ -9,11 +9,11 @@
    - 로봇도 '눈'이 필요하다… 코아시아씨엠, 센싱 시장 진출로 도약할까 https://www.pinpointnews.co.kr/news/articleView.html?idxno=515980
    - 피지컬 AI 도전장 내민 LG이노텍… CES에서 로봇 혁신 기술 대거 공개 https://www.segye.com/newsView/20261220508881?OutUrl=naver
    - LG이노텍, 차량용 카메라 기술 로봇으로 확장… 피지컬 AI 사업 확대 https://www.s-journal.co.kr/news/articleView.html?idxno=46558
-3. **현대차** (언론사 36곳)
+3. **현대차** (언론사 35곳)
+   - 美 신차 신뢰도 혼다 첫 1위…제네시스· 현대차 순위 역전 https://www.g-enews.com/view.php?ud=2026122020182568969a1f309431_1
    - 잘 팔리는 中… 현대차·기아, 해외시장서 판매 뚝뚝 https://www.kmib.co.kr/article/20261220501386
    - 현대차 , 승용 전 차종에 원격 진단 확대… 정비 예약 단계부터 부품 준... https://www.s-journal.co.kr/news/articleView.html?idxno=46559
-   - 현대차 중국 50만대 목표 장재훈 부회장이 직접 챙긴다..HMGC·기아중국 ... https://kpenews.com/View.aspx?No=4367069
-4. **자율주행** (언론사 27곳)
+4. **자율주행** (언론사 26곳)
    - 영국, 1월 7일부터 미인증 차량 ' 자율주행 ' 광고 제한…보조 기능과 구... https://www.jemin.com/news/articleView.html?idxno=853740
    - LG이노텍, CES 2027서 로봇· 자율주행 솔루션 40여 종 공개 http://www.newslock.co.kr/news/articleView.html?idxno=143008
    - [CES 2027] LG이노텍, CES서 로봇· 자율주행 피지컬 AI 솔루션 공개 http://www.efnews.co.kr/news/articleView.html?idxno=134944
@@ -56,10 +56,10 @@
    - 산업인력공단 8만839명 개인정보 유출 …공공기관 보안 비상 http://www.4th.kr/news/articleView.html?idxno=2124544
    - 산업인력공단 "8만839명 구인·구직자 개인정보 유출 "…아이디·성명 등... https://www.livebiz.today/news/articleView.html?idxno=207837
    - 한국수력원자력 해킹 에 임직원 1만7천 명 개인정보 유출 …원전 제어망은... https://www.wikitree.co.kr/articles/1184857
-2. **해킹** (언론사 59곳)
+2. **해킹** (언론사 58곳)
+   - 보안 점검용이었는데…AI도구 '아르텍스', 전세계 해킹 주무기로 https://www.yna.co.kr/view/AKR20261221001000072?input=1195m
    - AI 해킹 공포에… ‘인터넷 끊긴 일상’ 연습하는 지구촌 https://www.chosun.com/economy/tech_it/2026/12/21/P5DPVKFQJJHPXHCMOREVMJQ3DM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 해킹 형량 2배 올렸지만, 법정 세울 해커가 없다...전문가들 "AI 예방·초... https://www.ajunews.com/view/20261220150230292
-   - 서울시 바로녹색결제, 결제 정보 252건 유출 ···티머니모빌리티 해킹 ... https://www.nbntv.co.kr/news/articleView.html?idxno=4029402
 3. **그램 프로** (언론사 20곳)
    - 16형 노트북 '1kg의 벽' 깼다…CES서 'LG 그램 프로 AI 2027' 공개 https://www.apnews.kr/news/articleView.html?idxno=3054416
    - LG전자, 16형 노트북 '1kg 벽' 깼다… 990g 그램 프로 CES서 공개 http://www.biztribune.co.kr/news/articleView.html?idxno=364749
@@ -78,6 +78,10 @@
    - [주간 ETF] AI 반도체 넘어 광통신까지...美 AI 인프라 ETF 수익률 상위... https://www.pinpointnews.co.kr/news/articleView.html?idxno=516072
 
 ## 최근 자동차·오토바이 소식
+- [세계 수소경제 대전환 ⑥] 수소충전소의 경제학…충전가격과 가동률, ... (esgeconomy.com) https://www.esgeconomy.com/news/articleView.html?idxno=17848
+- 美 신차 신뢰도 혼다 첫 1위…제네시스· 현대차 순위 역전 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122020182568969a1f309431_1
+- 테슬라 반도체 투자 80억달러…머스크 추산과 왜 다를까 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122020155968539a1f309431_1
+- 현대차그룹, 올해 美 신차 판매 190만대 돌파 전망…포드와 격차 13만대... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121815060757489
 - [뉴스룸에서] 실패도 자산이다 (kmib.co.kr) https://www.kmib.co.kr/article/20261220501318
 - 스포티지, 美판매 쾌속질주… 기아 단일차종 첫 연간 20만대 눈앞 (donga.com) https://www.donga.com/news/Economy/article/all/20261220/135234182/2
 - 삼성, ‘울-등산복도 집에서 척척’ 세탁건조기 공개… LG, 무게 1kg 미만... (donga.com) https://www.donga.com/news/Economy/article/all/20261220/135233587/2
@@ -94,12 +98,14 @@
 - 중국, 한국산 합성고무 관세 5년 더 매긴다…금호석유화학 영향은? (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=515996
 - 정의선 야심작 GV90, 재계 총수 1호 고객은 이재용 (joongang.co.kr) https://www.joongang.co.kr/article/25489214
 - 용 제목 6개 1. 알루미늄 창호 회사인 줄 알았는데…남선알미늄 매출 절... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=516061
-- 자동차만 하는 회사 아니다…디와이, 유압기기·산업기계로 영역 확장 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=516062
-- 中 공급과잉에 발목잡힌 석유화학…"내년에도 반전 어려울 듯" (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=38911
-- ‘오래된 미래’ 뉴로모픽…피지컬AI 타고 산업 현장으로 [허진의 테크... (hankyung.com) https://www.hankyung.com/article/202612201450i
-- [한국보건산업진흥원 2026년 창업도약패키지 선정기업] 증강현실(AR) 및... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612201483d
 
 ## 최근 IT 소식
+- 딜로이트 직원 38만9450명 급여 기록 털려…사고 발견 80일 만에 통지 시... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184882
+- 봉신계획 이후 등장한 새로운 강적! '봉신연의 리저렉션', 후지사키 류가... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229356
+- 친구들과 함께 맞추는 1만 조각의 퍼즐! '투게더 인 피시스' 스팀 출시 (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229354
+- 비밀스러운 저택에서 만나는 50명의 캐릭터! '스칼렛 하우스: 솔리테어... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229353
+- 비트코인 4만달러 재시험할까 '금리 인상에 달러 강세까지' (khgames.co.kr) https://www.khgames.co.kr/news/articleView.html?idxno=311566
+- 보안 점검용이었는데…AI도구 '아르텍스', 전세계 해킹 주무기로 (yna.co.kr) https://www.yna.co.kr/view/AKR20261221001000072?input=1195m
 - 한수원 이어 산업인력공단도 뚫렸다...공공기관 보안 '구멍 숭숭' (jibs.co.kr) https://www.jibs.co.kr/news/articles/articlesDetail/68917?feed=na
 - AI 사이버공격 4개월 새 91배…공포 빠진 글로벌 기업들, 핵심 자료 종이... (munhwa.com) https://www.munhwa.com/article/11640040?ref=naver
 - ‘시험 부실관리’ 산업인력공단 8만명 정보 유출 (chosun.com) https://www.chosun.com/national/labor/2026/12/21/SCMWGBL6PJABPLCPWUSCJM4OVY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -114,9 +120,3 @@
 - 내년 D램 가격 40%↑…1조달러 시대 전망 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797779744695845276
 - 16형 노트북 '1kg의 벽' 깼다…CES서 'LG 그램 프로 AI 2027' 공개 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054416
 - 삼성전기, 4분기 사상 최대 실적 전망…AI 반도체가 끌어 올린다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=515946
-- 피클·뮤즈 이어 네이버까지… AI 에이전트 경쟁 불붙었다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=515992
-- Pick n Pay, 고객 34명 정보 접근에 온라인몰 6일 닫았다…침입 경로는 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184871
-- IBK투자증권 "통신업 넘어 AI 기업으로…SK텔레콤, 일회성 비용 털고 재... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=515951
-- [AI 데이터 센터 빛과 그림자] 정말 유해할까 (gjdream.com) http://www.gjdream.com/news/articleView.html?idxno=675253
-- 메모리 공급 부족의 나비효과…국내 반도체주 투자 셈법 달라졌다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=515998
-- 한미글로벌, 미국 사업 재편 나섰나…자회사 매각으로 현금 확보 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=515988

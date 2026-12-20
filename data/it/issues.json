@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:08:41.285153+09:00",
+ "updated": "2026-12-21T02:08:43.645346+09:00",
  "all": [
   {
    "name": "개인정보 유출",
@@ -39,8 +39,14 @@
   },
   {
    "name": "해킹",
-   "count": 59,
+   "count": 58,
    "items": [
+    {
+     "title": "보안 점검용이었는데…AI도구 '아르텍스', 전세계 해킹 주무기로",
+     "link": "https://www.yna.co.kr/view/AKR20261221001000072?input=1195m",
+     "t": "2026-12-21T01:43:00+09:00",
+     "by": "yna.co.kr"
+    },
     {
      "title": "AI 해킹 공포에… ‘인터넷 끊긴 일상’ 연습하는 지구촌",
      "link": "https://www.chosun.com/economy/tech_it/2026/12/21/P5DPVKFQJJHPXHCMOREVMJQ3DM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
@@ -64,12 +70,6 @@
      "link": "https://www.news1.kr/economy/env-policy/6392980",
      "t": "2026-12-20T22:27:00+09:00",
      "by": "news1.kr"
-    },
-    {
-     "title": "한수원, 웹 페이지 해킹 공격에 '1만 7천명 직원 개인 정보 유출 '",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207836",
-     "t": "2026-12-20T22:22:00+09:00",
-     "by": "livebiz.today"
     }
    ]
   },

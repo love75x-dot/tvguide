@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-21 01:08 (한국 시간)
+갱신: 2026-12-21 02:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **수면** (운동·생활, 기사 24건) · 많이 다룬 방향: 효능
@@ -11,13 +11,16 @@
 - **우유** (식품·제철, 기사 8건) · 많이 다룬 방향: 먹는 법, 효능
 - **감기** (질환·증상, 기사 7건)
 - **단백질** (영양제, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용, 먹는 법
-- **당뇨** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **당뇨** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **우울증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법
 - **치매** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은, 부작용
 - **코로나** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은
 - **견과류** (식품·제철, 기사 3건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법, 효능
 
 ## 최근 24시간 건강 소식
+- “막힌 혈관 시원하게 뚫어준다” 밥상에 올려야 할 ‘효자 식품’ 셋 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801713.html
+- 경희대병원 이상열 교수, 생활습관부터 디지털 헬스케어까지 담은 당뇨... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216906
+- 차움·차의과학대, 건강 검진 데이터로 NK세포 활성도 저하 예측 AI 개발... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216903
 - 기존 검사서 놓친 위험 신호…AI는 얼굴 보고 알아챘다 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261220225039
 - "평소와 다른 통증, 절대 넘기지 마세요"…약사가 경고한 비만치료제 주... (newsis.com) https://www.newsis.com/view/NISX20261218_0003914343
 - 식후 바로 앉아 있으면 혈당 이 더 오른다, 10분 걷기의 힘 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853749
@@ -45,6 +48,3 @@
 - 아침에 중년 부부가 함께 먹는 달걀+방울토마토…몸에 생기는 변화는? (kormedi.com) https://kormedi.com/?p=2927987
 - [연말 건강 관리] 잦은 모임 피로 쌓이는 연말…술잔은 줄이고 건강 은 채... (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1797759600806507025
 - 구로구, '2026년 서울시 방문건강관리사업 우수사례 성과공유대회'에서... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=325419
-- 만성 B형간염 ' 기능 적 완치' 가능성 열려…소량 음주도 간 건강 주의해... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216895
-- 국제성모병원 위탁 운영 '검단구 정신건강복지센터' 개소…상담부터 치... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=216888
-- “하루 한 잔은 약주, 건강에 좋다더니”…7년 만에 뒤집힌 건강 상식 ... (sedaily.com) https://www.sedaily.com/article/20128972?ref=naver

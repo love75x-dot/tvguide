@@ -1,15 +1,15 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-20 23:11 (한국 시간)
+갱신: 2026-12-21 00:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **수면** (운동·생활, 기사 24건) · 많이 다룬 방향: 효능
 - **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 에 좋은
-- **독감** (질환·증상, 기사 16건) · 많이 다룬 방향: 에 좋은, 효능, 부작용
-- **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 효능
-- **감기** (질환·증상, 기사 8건)
+- **독감** (질환·증상, 기사 17건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **고혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용
 - **걷기** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능
-- **고혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
 - **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능, 에 좋은
 - **우유** (식품·제철, 기사 8건) · 많이 다룬 방향: 먹는 법, 효능
+- **감기** (질환·증상, 기사 7건)
 - **단백질** (영양제, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용, 먹는 법
 - **당뇨** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **우울증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법
@@ -18,6 +18,12 @@
 - **견과류** (식품·제철, 기사 3건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법, 효능
 
 ## 최근 24시간 건강 소식
+- 강원도민 ‘비만·폭음·고혈압’ 전국 최고⋯건강생활실천율도 꼴찌 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261220501068
+- 동지에 팥죽 먹는 진짜 이유 "새알 나이만큼 먹는 의미" (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3787805
+- 원주시보건소, 심뇌혈관 질환 예방 관리사업 우수상 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261218500319
+- '독감' 유행 장기화에 입원환자 증가… 고위험군 예방 접종 필요 (insnews.co.kr) https://www.insnews.co.kr/news/articleView.html?idxno=94474
+- 혈압 낮추려면 아침에 뭘 먹어야 할까…추천 식단 5가지 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513197
+- [한국보건산업진흥원 2026년 창업도약패키지 선정기업] 의과학 연구 경... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612201480d
 - [BOOK소리] 스스로 관리 하는 힘을 길러 줄 단계별 당뇨병 수업 (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60498
 - 겨울 창가 햇살만으론 부족하다, 비타민 D는 '먹는 양'까지 봐야 한다 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853736
 - 젊은 대장암의 경고, ‘배고픈 장’을 위한 식이섬유[정세연의 음식처방... (donga.com) https://www.donga.com/news/Opinion/article/all/20261220/135234779/2
@@ -42,9 +48,3 @@
 - 마스크 고리 버리지 말고 '이렇게' 써보세요…이 좋은 걸 왜 진작 몰랐... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184651
 - 서울시민 걷기·건강생활실천율 10년 연속 1위 (sedaily.com) https://www.sedaily.com/article/20128954?ref=naver
 - “췌장 5㎝ 남았다”…배연정이 겪은 수술 후 변화, 혈당·소화 관리는... (kormedi.com) https://kormedi.com/?p=2926287
-- 고기 대신 구워 먹어라… 장 건강 챙기는 ‘쫄깃한 발효 식품’ 템페 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802070.html
-- “주말인데 목욕탕 가볼까”…‘사우나 30분’의 효과 (newsis.com) https://www.newsis.com/view/NISX20261218_0003915570
-- 고용노동부 진주지청 겨울철 한파 대비 산업재해 예방 총력 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501757
-- 합천군보건소 '뇌졸중 바로알기' 건강강좌 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501742
-- 사천시보건소, 질병관리청장 표창…당뇨병 합병증 검사율 높여 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501752
-- LG생활 건강 '피지오겔', 12월 관심도 급등...겨울 보습크림 '재구매' 후... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612201657528710d0a8833aad_23

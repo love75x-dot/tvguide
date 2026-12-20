@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:11:01.328889+09:00",
+ "updated": "2026-12-21T00:08:45.184427+09:00",
  "car": [
   {
    "name": "LG이노텍",
@@ -39,8 +39,14 @@
   },
   {
    "name": "로봇",
-   "count": 40,
+   "count": 41,
    "items": [
+    {
+     "title": "로봇도 '눈'이 필요하다… 코아시아씨엠, 센싱 시장 진출로 도약할까",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515980",
+     "t": "2026-12-21T00:10:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
     {
      "title": "피지컬 AI 도전장 내민 LG이노텍… CES에서 로봇 혁신 기술 대거 공개",
      "link": "https://www.segye.com/newsView/20261220508881?OutUrl=naver",
@@ -64,19 +70,19 @@
      "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143008",
      "t": "2026-12-20T22:10:00+09:00",
      "by": "newslock.co.kr"
-    },
-    {
-     "title": "문혁수의 LG이노텍, 휴머노이드 손바닥 카메라·지능형 로봇 손 CES서 공...",
-     "link": "http://www.paxetv.com/news/articleView.html?idxno=289881",
-     "t": "2026-12-20T21:08:00+09:00",
-     "by": "paxetv.com"
     }
    ]
   },
   {
    "name": "현대차",
-   "count": 35,
+   "count": 36,
    "items": [
+    {
+     "title": "잘 팔리는 中… 현대차·기아, 해외시장서 판매 뚝뚝",
+     "link": "https://www.kmib.co.kr/article/20261220501386",
+     "t": "2026-12-21T00:16:00+09:00",
+     "by": "kmib.co.kr"
+    },
     {
      "title": "현대차 , 승용 전 차종에 원격 진단 확대… 정비 예약 단계부터 부품 준...",
      "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46559",
@@ -100,12 +106,6 @@
      "link": "https://www.electimes.com/news/articleView.html?idxno=376314",
      "t": "2026-12-20T18:34:00+09:00",
      "by": "electimes.com"
-    },
-    {
-     "title": "현대차, 인도서 4년간 신차 26종 출격",
-     "link": "https://www.fnnews.com/news/202612201819592815",
-     "t": "2026-12-20T18:20:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   },
@@ -113,6 +113,12 @@
    "name": "자율주행",
    "count": 27,
    "items": [
+    {
+     "title": "영국, 1월 7일부터 미인증 차량 ' 자율주행 ' 광고 제한…보조 기능과 구...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853740",
+     "t": "2026-12-20T23:16:00+09:00",
+     "by": "jemin.com"
+    },
     {
      "title": "LG이노텍, CES 2027서 로봇· 자율주행 솔루션 40여 종 공개",
      "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143008",
@@ -136,12 +142,6 @@
      "link": "https://www.mk.co.kr/article/12238688",
      "t": "2026-12-20T17:22:00+09:00",
      "by": "mk.co.kr"
-    },
-    {
-     "title": "자율주행 체험 이어 AI안경까지...중기부 공무원들, 혁신기술 직접 써본...",
-     "link": "https://www.ajunews.com/view/20261220161034406",
-     "t": "2026-12-20T16:16:00+09:00",
-     "by": "ajunews.com"
     }
    ]
   },
@@ -149,6 +149,12 @@
    "name": "관세",
    "count": 25,
    "items": [
+    {
+     "title": "중국, 한국산 합성고무 관세 5년 더 매긴다…금호석유화학 영향은?",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515996",
+     "t": "2026-12-21T00:06:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
     {
      "title": "' 관세 15%' 넘어 '무역적자' 청구서…통상당국 2라운드 협상",
      "link": "https://www.edaily.co.kr/News/Read?newsId=01941766645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
@@ -172,18 +178,12 @@
      "link": "https://www.sedaily.com/article/20128930?ref=naver",
      "t": "2026-12-20T17:47:00+09:00",
      "by": "sedaily.com"
-    },
-    {
-     "title": "‘자국 배터리’ 없는 EU, 결국 역외 관세 유예… 한국은 기회",
-     "link": "https://www.dt.co.kr/article/12101538?ref=naver",
-     "t": "2026-12-20T16:34:00+09:00",
-     "by": "dt.co.kr"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 24,
+   "count": 23,
    "items": [
     {
      "title": "검은 전갈? 게이머 모드 전기차? 지금 공개 된 콘셉트카 5",
@@ -221,7 +221,7 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 30,
+   "count": 28,
    "items": [
     {
      "title": "배달 오토바이 막아선 ‘천룡인 아파트’···5년째 반복된 출입 갈등...",

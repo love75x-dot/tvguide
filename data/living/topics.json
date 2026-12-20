@@ -1,15 +1,27 @@
 {
- "updated": "2026-12-20T08:10:49.764271+09:00",
+ "updated": "2026-12-20T09:08:57.024107+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 185,
+   "count": 186,
    "angles": [
     "추천",
     "주의"
    ],
    "items": [
+    {
+     "title": "남해 상주중학교, 김장 김치 기부",
+     "link": "https://www.idomin.com/news/articleView.html?idxno=2022612",
+     "t": "2026-12-20T09:12:00+09:00",
+     "by": "idomin.com"
+    },
+    {
+     "title": "예래동사회보장협의체, 청소년과 함께하는 사랑의 김장 김치 나눔 행사",
+     "link": "https://www.newsjeju.net/news/articleView.html?idxno=430103",
+     "t": "2026-12-20T08:38:00+09:00",
+     "by": "newsjeju.net"
+    },
     {
      "title": "SK그룹, 취약계층에 김장 김치 2만4천 포기 전달",
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891331",
@@ -27,31 +39,31 @@
      "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2422801",
      "t": "2026-12-19T15:20:00+09:00",
      "by": "webeconomy.co.kr"
-    },
-    {
-     "title": "연동장애인지원협의회, 장애인가정에 따뜻한 김장 김치 나눔",
-     "link": "https://www.newsjeju.net/news/articleView.html?idxno=430082",
-     "t": "2026-12-19T14:16:00+09:00",
-     "by": "newsjeju.net"
-    },
-    {
-     "title": "새마을지도자이도1동부녀회, 사랑의 김장 김치 나눔행사 개최",
-     "link": "https://www.newsjeju.net/news/articleView.html?idxno=430076",
-     "t": "2026-12-19T13:56:00+09:00",
-     "by": "newsjeju.net"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 71,
+   "count": 72,
    "angles": [
     "절약",
     "주의",
     "추천"
    ],
    "items": [
+    {
+     "title": "대한건설기계안전관리원 강원영서검사소, 취약계층 난방 비 100만원 후원",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096977",
+     "t": "2026-12-20T09:02:00+09:00",
+     "by": "shinailbo.co.kr"
+    },
+    {
+     "title": "청도제일교회, 화양읍 저소득층 10가구에 난방 비 500만 원 지원",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786972",
+     "t": "2026-12-20T08:52:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "강문경, 팬들의 응원으로 독거노인 겨울 지킨다...스타투 난방 비 지원 ...",
      "link": "https://www.nc.press/news/articleView.html?idxno=633676",
@@ -69,29 +81,23 @@
      "link": "https://www.khan.co.kr/article/202612190700001",
      "t": "2026-12-19T07:00:00+09:00",
      "by": "khan.co.kr"
-    },
-    {
-     "title": "외출할 땐 끌까, 낮출까··· 겨울철 보일러 ‘몇 도’로 맞춰야 난방 비...",
-     "link": "https://www.khan.co.kr/article/202612190700001",
-     "t": "2026-12-19T07:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "‘ 난방 비 폭탄’ 피하려 한기를 참는다?···따숩게 살면서 돈 아끼려...",
-     "link": "https://www.khan.co.kr/article/202612190700001",
-     "t": "2026-12-19T07:00:00+09:00",
-     "by": "khan.co.kr"
     }
    ]
   },
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 16,
+   "count": 17,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "산업용 전기요금 인하 제주만 '제외'…정부, 지역별 차등요금제 도입",
+     "link": "https://www.news1.kr/local/jeju/6391761",
+     "t": "2026-12-20T09:00:00+09:00",
+     "by": "news1.kr"
+    },
     {
      "title": "4년째 '5원' 전기요금 연료비 조정단가 현실화 논의",
      "link": "https://www.yna.co.kr/view/AKR20261219033100003?input=1195m",
@@ -115,19 +121,13 @@
      "link": "https://www.hankyung.com/article/202612188919i",
      "t": "2026-12-18T15:05:00+09:00",
      "by": "hankyung.com"
-    },
-    {
-     "title": "재원 불투명한 산업용 전기요금 인하…도·소매시장서 잇단 제동",
-     "link": "https://www.electimes.com/news/articleView.html?idxno=376272",
-     "t": "2026-12-18T14:46:00+09:00",
-     "by": "electimes.com"
     }
    ]
   },
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 9,
+   "count": 8,
    "angles": [],
    "items": [
     {
@@ -357,7 +357,7 @@
   {
    "name": "할인",
    "kind": "생활비·절약",
-   "count": 6,
+   "count": 5,
    "angles": [
     "절약",
     "추천"
@@ -664,6 +664,20 @@
    ]
   },
   {
+   "name": "건조기",
+   "kind": "청소·세탁",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "건조기 속 대부분 청소 하지 않는 '이곳'…열어보고 깜짝 놀랐습니다 [위...",
+     "link": "https://www.wikitree.co.kr/articles/1184385",
+     "t": "2026-12-20T09:00:00+09:00",
+     "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
    "name": "고물가",
    "kind": "생활비·절약",
    "count": 1,
@@ -740,6 +754,20 @@
    ]
   },
   {
+   "name": "물때",
+   "kind": "청소·세탁",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "물때 가득한 유리컵에 '이 액체' 부어 보세요… 살림 고수들도 어떻게 ...",
+     "link": "https://www.wikitree.co.kr/articles/1183714",
+     "t": "2026-12-20T08:50:00+09:00",
+     "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
    "name": "밀폐용기",
    "kind": "주방·생활용품",
    "count": 1,
@@ -765,36 +793,6 @@
      "title": "낡은 행주 버리기 전 '여기에' 써보세요…살림 고수도 놓치기 쉬운 노하...",
      "link": "https://www.wikitree.co.kr/articles/1183469",
      "t": "2026-12-19T07:50:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "벽지",
-   "kind": "인테리어·가구",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "더위 잡는 지붕, 습기 먹는 벽지…알아서 쾌적해지는 '집'",
-     "link": "https://www.dongascience.com/news/view/81430",
-     "t": "2026-12-19T08:01:00+09:00",
-     "by": "dongascience.com"
-    }
-   ]
-  },
-  {
-   "name": "뽁뽁이",
-   "kind": "계절 살림",
-   "count": 1,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "뽁뽁이는 창문에 '이렇게' 붙여야 되네요…난방비 아끼려면 알아두세요...",
-     "link": "https://www.wikitree.co.kr/articles/1183487",
-     "t": "2026-12-19T21:14:00+09:00",
      "by": "wikitree.co.kr"
     }
    ]

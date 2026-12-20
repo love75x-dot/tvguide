@@ -1,23 +1,33 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-20 08:10 (한국 시간)
+갱신: 2026-12-20 09:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 30건) · 많이 다룬 방향: 먹는 법, 에 좋은
-- **수면** (운동·생활, 기사 27건) · 많이 다룬 방향: 효능
+- **수면** (운동·생활, 기사 26건) · 많이 다룬 방향: 효능
 - **독감** (질환·증상, 기사 19건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **우유** (식품·제철, 기사 17건) · 많이 다룬 방향: 먹는 법, 효능
-- **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 효능, 에 좋은
-- **다이어트** (운동·생활, 기사 12건) · 많이 다룬 방향: 효능, 에 좋은, 먹는 법
+- **혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **다이어트** (운동·생활, 기사 13건) · 많이 다룬 방향: 효능, 에 좋은, 먹는 법
 - **당뇨** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **고혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용
 - **단백질** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법, 부작용
 - **감기** (질환·증상, 기사 9건)
-- **치매** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 에 좋은
-- **우울증** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 먹는 법
+- **치매** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은, 부작용
 - **걷기** (운동·생활, 기사 5건) · 많이 다룬 방향: 효능
-- **염증** (질환·증상, 기사 5건)
+- **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법
 - **커피** (식품·제철, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법
+- **코로나** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은
 
 ## 최근 24시간 건강 소식
+- 겨울철 혈압 변동 주의…고혈압·고령자는 추위에 특히 조심 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01236566645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 평생 약 먹던 B형간염, 완치 가능성 열리나…새 치료제에 주목 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202612200900365071de3f0aa1be_7
+- “간단한데 뱃살 쏙 빠진다?”⋯추위 피해 실내에서 하는 운동 3가지 (kormedi.com) https://kormedi.com/?p=2927244
+- “암세포 무찌른다”… 마늘은 꼭 ‘삶아서’ 먹어야 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801598.html
+- "예뻐 보이려다 허리 나간다"...겨울철 숏패딩 주의보 [건강잇슈] (fnnews.com) https://www.fnnews.com/news/202612200842529908
+- 어르신 치매 예방·관리 나선다…양천구, 맞춤형 인지건강 프로그램 운... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10974912?ref=naver
+- 술 안 팔리는데 돈은 더 벌었네…○○○ 다이어트 때문? [주末머니] (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121718124099648
+- 독감 중환자 치료의 새로운 논쟁…타미플루, 언제 써야 하나 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424614
+- 박규리, 뇌출혈 극복 후 건강 관리 매진 “일주일 만에 2kg 감량” (지적... (enews.imbc.com) http://enews.imbc.com/News/RetrieveNewsInfo/528676
+- [포인트 건강칼럼] 문틀 철봉, 상체 키우려다 허리 부상 '양날의 검' (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330639
 - 숨차고 가슴 아픈데 단순 노화?…심장판막 질환 조기 진단 중요 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202612161715463189de3f0aa1be_7
 - 수술 흉터 주변만 불룩하다면…체중 증가 아닌 반흔탈장 의심 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01157846645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 블루베리 하루 한 컵…인지기능 관여 뇌 영역 혈류 개선 [노화설계] (donga.com) https://www.donga.com/news/Health/article/all/20261218/135224495/2
@@ -38,13 +48,3 @@
 - 체중계 올라갔다가 ‘깜짝’…‘이러니’ 겨울에 살 찌지 (nongmin.com) https://www.nongmin.com/article/20261216500744
 - “24kg 감량” 허각, 운동 없이 다이어트 성공한 ‘칼로리 소모 방법’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801765.html
 - "당장 애 안 가져" '42세' 솔비, 건강식품 챙겨주는 모친에 '난처' (전참... (xportsnews.com) https://www.xportsnews.com/article/2230502
-- 60세 넘었다면 밥상부터 바꾸세요…챙겨 먹으면 좋은 음식 12가지 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60875
-- “44kg 쑥 빠졌다”… ‘손맛 짜릿한 운동’으로 다이어트 성공한 남성 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801490.html
-- 생존 기간 늘린 췌장암 신약 '다락손라십'…희망 키웠지만 '월 5500만원'... (newsis.com) https://www.newsis.com/view/NISX20261218_0003914293
-- 국민 건강 증진·피클볼 저변 확대 ‘맞손’…백제홍삼, 대한피클볼협회... (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261219002351311
-- 난자 냉동한 42세 솔비 “당장 애 안 가져” 건강식품 챙겨주는 모친에... (newsen.com) https://www.newsen.com/news_view.php?uid=202612192252596110
-- 감기 는 나았는데 멈추지 않는 아이 기침…4주 넘으면 원인 찾아야 (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=91860
-- “ 혈당 걱정에 밥 양부터 줄였는데”…식사 때 ‘이것’ 곁들였더니 나... (sedaily.com) https://www.sedaily.com/article/20128782?ref=naver
-- 인지 기능 원료로 인정받은 차즈기추출물, 기관지 분야로 연구 확대 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=72864
-- 육중완이 “정신이 맑아진다”며 하는 운동 … 사실은 치명적일 수도 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802063.html
-- 쿠팡로지스틱스서비스, '제주까지 혹한기 건강 관리 ' 확대…배송기사 건... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=155730

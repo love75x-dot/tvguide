@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-20 08:10 (한국 시간)
+갱신: 2026-12-20 09:08 (한국 시간)
 ## 최근 방송·유튜브 레시피 기사
 - “AI 만드는 법 은 못 묻는다”…앤스로픽, 차기 클로드에 빗장 건 이유 (g-enews.com) https://www.g-enews.com/view.php?ud=202612191654048389fda4f5ab74_1
 - 하석진, 레시피 묻는 양대혁에 "결이 레스토랑 데리고 와라" (slist.kr) https://www.slist.kr/news/articleView.html?idxno=791069
@@ -11,4 +11,3 @@
 - ' 편스토랑 ' 전인화, 유동근 반찬 투정 3일 파업→'장혁 닮은꼴' 아들 동... (ize.co.kr) https://www.ize.co.kr/news/articleView.html?idxno=83692
 - ' 편스토랑 ' 전인화 집밥 레시피 공개 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16303479
 - 전인화, '30년 동거' 시어머니 유언 공개..유동근 제압 비법 [ 편스토랑 ]... (starnewskorea.com) https://www.starnewskorea.com/broadcast-show/2026/12/17/2026121720162141726
-- 류수영, 평생 레시피 2 출간…집밥 비법 85가지 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612170073

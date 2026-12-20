@@ -1,16 +1,16 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-20 08:10 (한국 시간)
+갱신: 2026-12-20 09:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 185건) · 많이 다룬 방향: 추천, 주의
-- **난방** (계절 살림, 기사 71건) · 많이 다룬 방향: 절약, 주의, 추천
-- **전기요금** (생활비·절약, 기사 16건) · 많이 다룬 방향: 절약
-- **관리비** (생활비·절약, 기사 9건)
+- **김장** (계절 살림, 기사 186건) · 많이 다룬 방향: 추천, 주의
+- **난방** (계절 살림, 기사 72건) · 많이 다룬 방향: 절약, 주의, 추천
+- **전기요금** (생활비·절약, 기사 17건) · 많이 다룬 방향: 절약
+- **관리비** (생활비·절약, 기사 8건)
 - **동파** (계절 살림, 기사 7건)
 - **곰팡이** (청소·세탁, 기사 6건) · 많이 다룬 방향: 주의
 - **보일러** (계절 살림, 기사 6건)
 - **인테리어** (인테리어·가구, 기사 6건)
 - **트리** (인테리어·가구, 기사 6건)
-- **할인** (생활비·절약, 기사 6건) · 많이 다룬 방향: 절약, 추천
+- **할인** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약, 추천
 - **난방비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약
 - **가습기** (계절 살림, 기사 3건)
 - **생활비** (생활비·절약, 기사 3건) · 많이 다룬 방향: 방법
@@ -33,23 +33,23 @@
 - 할인행사: 블프, 넾다세일, 십일절
 
 ## 최근 리빙 소식
+- 남해 상주중학교, 김장 김치 기부 (idomin.com) https://www.idomin.com/news/articleView.html?idxno=2022612
+- 혼수부터 나홀로 살림 까지… 가전 도 맞춤 구독 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH202612200911371OO
+- 삼성·LG, AI홈 앞세워 미 신축주택 가전 시장 공략 (sidae.com) https://www.sidae.com/article/2026121813213243549
+- 르못베이커리, 노출콘크리트 인더스트리얼 디자인 적용 카페 오픈 (segyebiz.com) http://www.segyebiz.com/newsView/20261220500397?OutUrl=naver
+- 대한건설기계안전관리원 강원영서검사소, 취약계층 난방 비 100만원 후원 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5096977
+- 건조기 속 대부분 청소 하지 않는 '이곳'…열어보고 깜짝 놀랐습니다 [위... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184385
+- 수면의 질 중시하는 소비 확산…2027년 침구 트렌드 는? (khan.co.kr) https://www.khan.co.kr/article/202612200900041
+- [호주 에너지전환] ① 대정전 딛고 재생에너지 100% 향하는 남호주 (yna.co.kr) https://www.yna.co.kr/view/AKR20261217000500002?input=1195m
+- 산업용 전기요금 인하 제주만 '제외'…정부, 지역별 차등요금제 도입 (news1.kr) https://www.news1.kr/local/jeju/6391761
+- [호주 에너지 전환 리포트]① 석탄 대신 태양·바람으로 전력 75% 채운 남... (biz.chosun.com) https://biz.chosun.com/policy/policy_sub/2026/12/20/6C25YW433RAZNCUFOWCP5BTKLY/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- 1~2인 가구 증가에 달라지는 주거 트렌드…'힐스테이트 고덕엘리스트' ... (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075637
+- 청도제일교회, 화양읍 저소득층 10가구에 난방 비 500만 원 지원 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3786972
+- 물때 가득한 유리컵에 '이 액체' 부어 보세요… 살림 고수들도 어떻게 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183714
+- 예래동사회보장협의체, 청소년과 함께하는 사랑의 김장 김치 나눔 행사 (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=430103
+- 다 썼다고 린스통 바로 버리지 말고 욕실에 그대로 갖다 두세요… 살림... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183494
 - 가스 없어도 집이 따뜻해진다고?... 경동나비엔이 만드는 미래형 보일러 (insight.co.kr) https://www.insight.co.kr/news/586687
 - [후속] 한화투자증권 베트남 파인트리 대표에 정우창…순익 22억원, 1년... (the-today.com) https://www.the-today.com/news/articleView.html?idxno=95435
 - [겨울엔 이거지] 패딩 세탁 소 맡기기 전 확인하세요...겨울옷 오래 입는... (dailian.co.kr) https://www.dailian.co.kr/news/view/1724498/?sc=Naver
 - 자다가 더워 이불 걷어찼는데…숨소리 듣고 온도 바꾸는 매트 (segye.com) https://www.segye.com/newsView/20261220500944?OutUrl=naver
 - “월급 끊기면 어떻게 살지”…은퇴 후 생활비 관리하는 법 [퇴직금 들... (mk.co.kr) https://www.mk.co.kr/article/12238467
-- 4년째 '5원' 전기요금 연료비 조정단가 현실화 논의 (yna.co.kr) https://www.yna.co.kr/view/AKR20261219033100003?input=1195m
-- 익산소방서, 화목보일러 화재 주의…"가연물 2m 이상 거리 둬야" (newsis.com) https://www.newsis.com/view/NISX20261217_0003913476
-- 롯데마트, 임직원 기부금으로 취약계층 250가구 겨울나기 지원 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026121816153185655
-- 강문경, 팬들의 응원으로 독거노인 겨울 지킨다...스타투 난방 비 지원 ... (nc.press) https://www.nc.press/news/articleView.html?idxno=633676
-- 테라울프, 켄터키 가구 전기 료 1억 달러 깎아주겠다지만…고지서 감소폭... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184708
-- [위키꿀팁] 두부 개봉 후 냉장 보관 며칠, 물은 매일 갈고 '밀폐용기'에... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184702
-- 국민사위 최민수, 장인·장모 모시자고 ♥강주은 5년 설득‥합가한 집 ... (newsen.com) https://www.newsen.com/news_view.php?uid=202612192253376110
-- 이현이, 워킹맘으로서 뿔났다 "살림 안 한 티가 나"('동치미') (osen.co.kr) http://www.osen.co.kr/article/G1112925414
-- 이현이, 장식도 없는데 트리만 228만원…럭셔리 쇼핑 중 '화들짝' (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026121921283951324
-- [위키 꿀팁 ] 커튼 걷고 난방기 앞 비우세요, 화재 위험 줄어요 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184689
-- 전북도, 산후건강 관리비 30만 원으로 인상 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743421&ref=A
-- 뽁뽁이는 창문에 '이렇게' 붙여야 되네요…난방비 아끼려면 알아두세요... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183487
-- 트리만 228만 원 실화? 이현이, 럭셔리 편집샵 가격에 '기겁' (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-19/202612190100113200008711
-- 침대 매트리스 ‘이 방향’으로 돌려보세요… 돈이 저절로 굳는 방법입... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183510
-- [위키 꿀팁 ] 커튼 짜지 말고 '손으로 눌러' 보세요…밑단 솔기가 안 틀어... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184677

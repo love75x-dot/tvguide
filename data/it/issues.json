@@ -1,10 +1,28 @@
 {
- "updated": "2026-12-20T08:10:49.764271+09:00",
+ "updated": "2026-12-20T09:08:57.024107+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 33,
+   "count": 36,
    "items": [
+    {
+     "title": "대기업 사이버 침해 신고 68건…시스템 해킹 63건·92.6%",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787284",
+     "t": "2026-12-20T09:12:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "4개월 새 91배로 늘어난 AI 해킹…기업 경영까지 위협",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095268",
+     "t": "2026-12-20T09:00:00+09:00",
+     "by": "jnilbo.com"
+    },
+    {
+     "title": "12월 첫 보름 대기업 해킹 신고 68건…작년 같은 기간의 10배",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889869",
+     "t": "2026-12-20T08:30:00+09:00",
+     "by": "gokorea.kr"
+    },
     {
      "title": "“AI 해킹 은 AI로 막는다” … 해킹 범죄 최대 20년 징역 등 정부대응 강...",
      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850111.html",
@@ -16,24 +34,6 @@
      "link": "https://www.ikbc.co.kr/article/view/kbc202612200004",
      "t": "2026-12-20T07:15:00+09:00",
      "by": "ikbc.co.kr"
-    },
-    {
-     "title": "NHN클라우드發 연쇄 해킹 … 개인정보 보호법 위반 소지 '수두룩'",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734823",
-     "t": "2026-12-20T07:00:00+09:00",
-     "by": "ebn.co.kr"
-    },
-    {
-     "title": "\" 해킹 한 번에 식탁 안전 위협\"…식품업계, 사이버 보안 비상등",
-     "link": "https://www.yna.co.kr/view/AKR20261219041200030?input=1195m",
-     "t": "2026-12-20T06:10:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "4대 은행 뚫리고 행안부 'AI 실험실'도 해킹 …멈추지 않는 보안 사고",
-     "link": "https://www.ddaily.co.kr/page/view/2026121815383968574",
-     "t": "2026-12-20T06:01:00+09:00",
-     "by": "ddaily.co.kr"
     }
    ]
   },
@@ -110,42 +110,6 @@
    ]
   },
   {
-   "name": "제미나 헬륨",
-   "count": 10,
-   "items": [
-    {
-     "title": "구글, 경량 AI '제미나이 헬륨' 공개…가격도 낮췄다",
-     "link": "https://biz.sbs.co.kr/article_hub/20000353883?division=NAVER",
-     "t": "2026-12-19T17:20:00+09:00",
-     "by": "biz.sbs.co.kr"
-    },
-    {
-     "title": "구글, 저가형 고효율 모델 '제미나이 헬륨' 출시 …코딩·대량 업무용",
-     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5237215",
-     "t": "2026-12-19T11:02:00+09:00",
-     "by": "mbn.mk.co.kr"
-    },
-    {
-     "title": "구글, 경량 AI ‘제미나이 헬륨’ 출시 …가격 경쟁 본격화",
-     "link": "https://www.kbmaeil.com/article/20261219500010",
-     "t": "2026-12-19T06:06:00+09:00",
-     "by": "kbmaeil.com"
-    },
-    {
-     "title": "제미나이 헬륨, 가격은 하이드로젠 그대로인데 출력 토큰 40% 덜 쓰고 최...",
-     "link": "https://www.wikitree.co.kr/articles/1184575",
-     "t": "2026-12-19T05:08:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "구글, 코딩 특화 '제미나이 헬륨' 출시 ···전작 대비 속도 2배·가격 2...",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42354",
-     "t": "2026-12-19T04:44:00+09:00",
-     "by": "globale.co.kr"
-    }
-   ]
-  },
-  {
    "name": "반도체",
    "count": 18,
    "items": [
@@ -182,38 +146,74 @@
    ]
   },
   {
-   "name": "보안",
+   "name": "비서",
    "count": 16,
    "items": [
     {
-     "title": "보안 예산 늘렸지만…계열사 서버 하나에 뚫린 기업 방어망",
-     "link": "https://theviewers.co.kr/View.aspx?No=4359591",
+     "title": "\"주말 기차표 예매해줘\"···네이버·카카오, 빅테크와 AI 비서 맞대결",
+     "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425867",
+     "t": "2026-12-20T09:00:00+09:00",
+     "by": "sisajournal-e.com"
+    },
+    {
+     "title": "“기차표 예매 어려웠는데…” AI 비서 ‘말하면 척척’으로 삶이 편해...",
+     "link": "https://biz.heraldcorp.com/article/10972265?ref=naver",
+     "t": "2026-12-20T08:06:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "[IT돋보기] 카카오도 AI 비서 경쟁 가세⋯조만간 카톡서 시범 운영",
+     "link": "http://www.inews24.com/view/2039278",
+     "t": "2026-12-20T08:00:00+09:00",
+     "by": "inews24.com"
+    },
+    {
+     "title": "'내 손안의 AI 비서' 춘추전국시대…오픈 AI ·피클부터 네이버·카카오까...",
+     "link": "https://www.theguru.co.kr/news/article.html?no=111287",
+     "t": "2026-12-20T07:32:00+09:00",
+     "by": "theguru.co.kr"
+    },
+    {
+     "title": "네이버 최수연 AI 비서 '버드'로 쇼핑사업에 날개 달까 : 추천 넘어 구매...",
+     "link": "https://www.huffingtonpost.kr/article/263024",
+     "t": "2026-12-20T07:00:00+09:00",
+     "by": "huffingtonpost.kr"
+    }
+   ]
+  },
+  {
+   "name": "시대",
+   "count": 15,
+   "items": [
+    {
+     "title": "현물가와 따로 가는 D램 시장…내년 '1兆달러 시대' 열린다",
+     "link": "https://www.fnnews.com/news/202612200838536053",
+     "t": "2026-12-20T08:57:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "이용자가 AI 로 게임 만드는 시대…게임업계, 창작 플랫폼 경쟁 본격화",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723464",
+     "t": "2026-12-20T08:56:00+09:00",
+     "by": "digitaltoday.co.kr"
+    },
+    {
+     "title": "D램값 내년 40% 더 뛴다…사상 첫 '1조 달러' 시대",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353893?division=NAVER",
+     "t": "2026-12-20T08:53:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
+    {
+     "title": "[자율주행 시대 ③] 실증차 3000대 시대…데이터 넘어 상용화가 승부처",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103397",
      "t": "2026-12-20T08:02:00+09:00",
-     "by": "theviewers.co.kr"
+     "by": "newsian.co.kr"
     },
     {
-     "title": "\" 해킹 한 번에 식탁 안전 위협\"…식품업계, 사이버 보안 비상등",
-     "link": "https://www.yna.co.kr/view/AKR20261219041200030?input=1195m",
-     "t": "2026-12-20T06:10:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "LGCNS '클로드' 손잡고 AX 확장 나섰지만, 현신균 보안 악재 수습이 관건",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454853",
-     "t": "2026-12-20T06:02:00+09:00",
-     "by": "businesspost.co.kr"
-    },
-    {
-     "title": "4대 은행 뚫리고 행안부 'AI 실험실'도 해킹 …멈추지 않는 보안 사고",
-     "link": "https://www.ddaily.co.kr/page/view/2026121815383968574",
-     "t": "2026-12-20T06:01:00+09:00",
-     "by": "ddaily.co.kr"
-    },
-    {
-     "title": "AI 해킹 , 은행 내부 연결 통로까지 노렸다…보안 점검 확대 필요",
-     "link": "https://www.g-enews.com/view.php?ud=202612181556474173cd0bfacc1c_1",
-     "t": "2026-12-20T05:00:00+09:00",
-     "by": "g-enews.com"
+     "title": "中, ‘자동차 수출 연간 1000만대 시대’ 열었다 [김규환의 핸디 차이나...",
+     "link": "https://www.dailian.co.kr/news/view/1729358/?sc=Naver",
+     "t": "2026-12-20T07:09:00+09:00",
+     "by": "dailian.co.kr"
     }
    ]
   }

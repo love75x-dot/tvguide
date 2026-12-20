@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-20 21:08 (한국 시간)
+갱신: 2026-12-20 22:10 (한국 시간)
 ## 지금 뜨는 요리
 - **대파소고기덮밥** (알토란)
 - **고추장석쇠구이** (알토란)
@@ -16,4 +16,3 @@
 - 7년 기다린 보람 있었다… ' 편스토랑 ' 차승원, 집밥 레시피 로 최고 4.2% (newsmap.co.kr) https://www.newsmap.co.kr/news/articleView.html?idxno=7088
 - ' 편스토랑 ' 전인화, 유동근 반찬 투정 3일 파업→'장혁 닮은꼴' 아들 동... (ize.co.kr) https://www.ize.co.kr/news/articleView.html?idxno=83692
 - ' 편스토랑 ' 전인화 집밥 레시피 공개 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16303479
-- 전인화, '30년 동거' 시어머니 유언 공개..유동근 제압 비법 [편스토랑]... (starnewskorea.com) https://www.starnewskorea.com/broadcast-show/2026/12/17/2026121720162141726

@@ -1,11 +1,11 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-20 21:08 (한국 시간)
+갱신: 2026-12-20 22:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 149건) · 많이 다룬 방향: 추천, 주의
+- **김장** (계절 살림, 기사 148건) · 많이 다룬 방향: 추천, 주의
 - **난방** (계절 살림, 기사 54건) · 많이 다룬 방향: 절약, 추천, 주의
-- **전기요금** (생활비·절약, 기사 23건) · 많이 다룬 방향: 절약
+- **전기요금** (생활비·절약, 기사 22건) · 많이 다룬 방향: 절약
 - **트리** (인테리어·가구, 기사 7건)
-- **곰팡이** (청소·세탁, 기사 5건) · 많이 다룬 방향: 주의
+- **곰팡이** (청소·세탁, 기사 6건) · 많이 다룬 방향: 방법, 주의
 - **난방비** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약, 추천
 - **인테리어** (인테리어·가구, 기사 5건)
 - **할인** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약, 추천
@@ -33,6 +33,11 @@
 - 할인행사: 블프, 넾다세일, 십일절
 
 ## 최근 리빙 소식
+- [위키꿀팁] 옷장 뒤 벽에 '휴지' 대 보세요… 곰팡이 전에 젖은 곳이 보입... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184858
+- '계란판 뚜껑'을 가위로 잘라보세요…살림꾼이 안 버리는 이유가 있네요... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184090
+- 원광대병원, 저소득층 등 김장 김치 3,700kg 전달 (jtv.co.kr) https://jtv.co.kr/news/article.php?id=72784
+- 울진군, 상수도 미공급 42개 마을 수도시설 전기 ·통신 요금 지원 (kbmaeil.com) https://www.kbmaeil.com/article/20261220500729
+- 박경혜, 보증금 1000만원에 월세 61만원 새집…집주인에 사과한 이유 (tenasia.co.kr) https://www.tenasia.co.kr/article/2026122013964
 - “지방 태우려” 겨울에도 난방 안 틀었는데… 학술지에 실린 ‘의외의... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801920.html
 - [위키 꿀팁 ] '골판지'에 홈 두 개 내 보세요…내년 전구 엉킬 일이 사라... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184847
 - 김천시의회, 주민 건강 보호·집합건물 관리 투명성 강화 나서 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=634040
@@ -48,8 +53,3 @@
 - 익산소방서, 겨울철 화목보일러 화재예방 안전수칙 준수 당부 (sjbnews.com) https://sjbnews.com/news/news.php?number=895857
 - 광주수피아여고, 사랑의 김장 나눔 행사 (jndn.com) http://www.jndn.com/article.php?aid=1797758762445306011
 - 전기요금 차등제 ‘거꾸로 설계’ 논란… 입법조사처 “제도 보완 필요... (kmib.co.kr) https://www.kmib.co.kr/article/20261220501038
-- 충북여고, 8년째 이어온 따뜻한 김장 나눔 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1118850
-- 선물 박스 '손잡이'는 화장실에 가져가세요…살림 9단도 몰랐던 꿀팁 [위... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184825
-- 대상 '종가 김치', 12월 관심도 88% 상승..."결국 다시 산 김치" 김장 철... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=20261220171428119d0a8833aad_23
-- 칠곡 석적읍, 취약계층 50가구에 김장 김치 전달…아동 20명에 성탄 선물 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2033200
-- 정지선 셰프가 직접 소개하는 킴스쿡 이클립스, 12월 21일 GS홈쇼핑에서... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93281

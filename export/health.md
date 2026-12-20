@@ -1,23 +1,26 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-20 21:08 (한국 시간)
+갱신: 2026-12-20 22:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **수면** (운동·생활, 기사 24건) · 많이 다룬 방향: 효능
 - **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **독감** (질환·증상, 기사 16건) · 많이 다룬 방향: 에 좋은, 효능, 부작용
 - **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 효능
+- **감기** (질환·증상, 기사 8건)
 - **걷기** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능
 - **고혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
 - **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능, 에 좋은
 - **우유** (식품·제철, 기사 8건) · 많이 다룬 방향: 먹는 법, 효능
-- **감기** (질환·증상, 기사 7건)
 - **단백질** (영양제, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용, 먹는 법
-- **당뇨** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **당뇨** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **우울증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법
 - **치매** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은, 부작용
 - **코로나** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은
 - **견과류** (식품·제철, 기사 3건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법, 효능
 
 ## 최근 24시간 건강 소식
+- “감기 독감엔 비타민 C 한 움큼?”⋯고용량 메가도스, 신장엔 ‘독’? (kormedi.com) https://kormedi.com/?p=2927503
+- 광주도시공사, 건설현장 한랭질환 예방 캠페인 및 방한물품 지원 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=520730
+- 가스公 '이주영 효과 '…정관장 징크스 깼다 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=568953
 - 독감 한풀 꺾였지만… ‘취약’ 고령층 방심은 금물 (segye.com) https://www.segye.com/newsView/20261220507592?OutUrl=naver
 - 주말에 몰아 자도 피곤한 이유, 수면은 '시간'보다 '규칙'이 먼저다 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853706
 - 청주 오창호수공원서 산불 예방 구슬땀 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=634110
@@ -45,6 +48,3 @@
 - 구미시, '건강한 일터' 5개 사업장 인증…근로자 건강 지킨다 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=734650
 - 스템메디케어, 차세대 치료제 상용화 길 열었다 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1118801
 - 안동시, 경북 유일 자살 예방 우수 지방정부 선정…특교세 5000만원 확보 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094968
-- “몸매 늘씬하게 유지하는 효과”… 채정안이 ‘겨울에 꼭 쓰는’ 방법 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801985.html
-- 대구보훈청· 건강 관리협회대구지부, ' 겨울철 취약보훈대상자 이불전달... (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=565240
-- 혈당 만 잡으면 충분할까?…심장·신장까지 지키는 당뇨병 관리 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612201649003?pt=nv

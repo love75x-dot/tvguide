@@ -1,28 +1,36 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-20 21:08 (한국 시간)
+갱신: 2026-12-20 22:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 송혜교, 이렇게 아담했나…"만만이랑" 공유와 설렘 유발 '덩치 차이' [... (기사 12건) https://news.nate.com/view/20261219n11340
 - 키스 전 가글 주는 깔끔남 이규한, ♥솔비 치실 대신 해주다니 "귀한 손으... (기사 7건) https://news.nate.com/view/20261219n12227
-- 이다해♥세븐 첫딸, '영국 아기' 소리 듣는 이유…공개된 사진 보니 '깜짝' (기사 6건) https://news.nate.com/view/20261219n08457
+- 이다해♥세븐 첫딸, '영국 아기' 소리 듣는 이유…공개된 사진 보니 '깜짝' (기사 8건) https://news.nate.com/view/20261219n08457
 - [공식]리센느 원이, 무리했나…건강 이상으로 스케줄 불참 "충분한 휴식 필... (기사 3건) https://news.nate.com/view/20261219n06770
 - "강동원 살짝 닮고~" 역주행에 '진짜' 강동원 등판…"베스티 감사합니다"[... (기사 6건) https://news.nate.com/view/20261219n05463
 - "여기가 오스카 같다"…주지훈도 놀란 '핑계고' 시상식, 역대급 출연진 총... (기사 10건) https://news.nate.com/view/20261219n05134
-- "이런 먹방 아무도 안 보고 싶다"던 박보영, 765만뷰 찍고 1년 내내 '박지... (기사 2건) https://news.nate.com/view/20261219n11391
 - 차은우, 전역 한 달 앞두고 물오른 미모…아기 안고 '활짝' (기사 1건) https://news.nate.com/view/20261220n01607
-- 아옳이, 90% 할인 내걸었다가 거센 역풍…'택갈이' 의혹에 "미친 사람... (기사 4건) https://news.nate.com/view/20261220n00410
 - 노현희 54세 맞아? 확 달라진 미모로 "동생 도와주다 빚 10억" 고백 (... (기사 2건) https://news.nate.com/view/20261220n01258
 - 조승우, ♥곰자와 함께…유튜브 동반 출연 전격 성사 [스타이슈] (기사 4건) https://news.nate.com/view/20261220n02743
 - 정성호 "♥경맑음 피임 시술 했는데 5남매 낳아…알고 보니 유효기간 8... (기사 2건) https://news.nate.com/view/20261220n02336
 - 배우 김윤식 팬미팅서 난투극 벌어져…객석 '아수라장' (기사 8건) https://news.nate.com/view/20261220n01802
 - 요즘 아이돌에선 흔치 않다는 '자연산 골반' 베스티 다혜 (기사 1건) https://news.nate.com/view/20261220n01393
 - 지드래곤 횡설수설했는데 우수상 받았다…수상 소감으로 "거제 야호" (... (기사 1건) https://news.nate.com/view/20261220n04306
-- 이성민 괴성 질렀다 '풍향고2' 작품상에 유재석 손잡고 만세 "한 번 더... (기사 2건) https://news.nate.com/view/20261220n04768
 - 유재석 현금 선물, 하필 '재벌 3세' 애니에게로 "너무 행복" (핑계고 ... (기사 1건) https://news.nate.com/view/20261220n06280
 - 유재석 무대 뛰쳐나갔다…심은경 A2O 'NEON' 충격적 축하무대 '발칵'(핑... (기사 1건) https://news.nate.com/view/20261220n05314
 - 전청조와 똑같이 생긴 쌍둥이 동생 전창조 누구?…"사기 수법 중 하나" (기사 1건) https://news.nate.com/view/20261220n07178
-- 'K팝스타' 제이미, 건강 악화로 체중 증가 "아파서 몸 망가졌는데…악... (기사 1건) https://news.nate.com/view/20261220n07678
+- "곧 결혼 발표한다?" "정유미 내년 43세" 7년째 강타와 연애…두 사람 무슨... (기사 1건) https://news.nate.com/view/20261220n09720
+- 집대출도 남았는데 '200억 기부'…장나라, 신혼집도 25년째 산 일산APT (기사 1건) https://news.nate.com/view/20261220n09795
+- [단독] '개콘' 이문재, 26일 결혼…10세 연하 일본인과 백년가약 (기사 2건) https://news.nate.com/view/20261220n12682
+- 결국 돈자랑이네 '이상화♥'강남 50배 뛴→7억 포켓몬 카드 공개 "목숨... (기사 1건) https://news.nate.com/view/20261220n08700
 
 ## 최근 연예 기사
+- 미안함에 사라진 차승우...김우빈, "도망치지 말고 버텨보자고" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLQ1htQkdrYzd5RHlFcC1TYmVRTGVqcFRiX1dmdzBVdFB4VGRjUmtTMTJaUGxCaHhZcXpJSk12TWZJbHNMenhEaG82RjQyWXVXZEV4Um9Ta0NUWDlrakRmQmNRQ25vQQ?oc=5
+- 김우빈, 경기 포기한 덕천고 선수들에 분노..."나 앞으로 기회 없겠지?" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SYXNXaDhWLWFUcjFOMkhMM0tudFpFeVJOTW5DVzFHUGpJY3BaYWtoMFMtNzg0RTN2ZXBqRnFpQmJtN3hxVndiUDJyUDFWeFVrNUZDUFgwdWFiY3pISkpwMVRycGdHZw?oc=5
+- 권상우♥손태영, 딸 리호 얼굴 공개 했다 '어린 나이에도 청순 여배우 상' (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE04SmhzaERPakstQjhZRXozQ1g1cnk1RWhrd2VxU1JJdUh4RlpzLWpQdlBmU2ZsSE9UNVJVNG9BeEQ4OEI2T2FmSVVVeGdNcW5jaUI3NnlWLUhPOUhiZ3dvWlBCcjBILXRlWHd3Zk1aYUI?oc=5
+- 최강 농구 커플 "우리 결혼합니다" (조선일보) https://news.google.com/rss/articles/CBMihgFBVV95cUxNVjEtU2dNZHltNlVRMnlxVzNrendIVFRIcEVPcThwNzNUNEFSb2lmUWRpRXBkZ2d3NzY5XzNDOEliSHZMNDVQZndkY0JsdlpUUWg4cHhvTktlSUFySlNSaks4WnJZc04xVGRYWnpnTEdtMVFhb0VZNUpnczVucGdsYkdGTy1MQQ?oc=5
+- 덕천고, 첫 경기 상대는 영인고...김우빈, 선수들 맞춤 전술로 기세 올려 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoVTVKVmtsQUZIcmx5TlRuMWFqMG54SEpqc3ZnN3o0YzNTdVUyMEU0ZEg4RnVUb2RrRzhDWTRULVkzenhvNXZvNC1Ld2hfZUVZZ0hOUzJ0Qlp4aVlfSVoyQThOczV4Zw?oc=5
+- 송혜교, 데뷔 30년 만에 신인상…영광도 공유와 ‘공유’ (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTFBsaW9YZXFOV0lzTU9hM1ExWlVSbUU1Ym9PaTgyY1FVazNwV2pHMHhaNUlJcUtGaVo5NjNRckE3WnZZSWFMc0lxSld0UjBidW9RYnJQSVZOeEY0djZmdGVBY3NYNUdFSTk4bWc?oc=5
+- 장윤정, 아일릿 원희&민주와 즉석 '체포하겠어' 챌린지 [냉부] (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BXzlOYWxRcEJBT2JnMVh2TElpeFE2WF9IQ3lBaUQ5QWdNSDROWkxzTkI1THZMMHZQRFMtb0tDT05zaTRYa0tFY1pOVDIxYmlQLXBtN1RCVmZoZXRadkVMWFowVWtEdw?oc=5
+- 크래비티 민희·형준, 25일 팬 파티 앞두고 예능 맹활약 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TMWRuemdtYmNJaXpkWjAxREpLZ3F3OTg1dm9LampxTWZGNHVtMEhsYmZfMjJObnRiblQ3ZVFyZlBkV1UwU0tHYmViaFpnd251UnpXS3Z4UWVBNkd2OXfSAWNBVV95cUxNSmlZVVQ4dEdSdi1RX3dUNWZaYVlJN01VT0QxdExmdDl2Vm9sRVFYc0RDTFFCbFM5TEdSdGg1MG5yem5yUUs5STBYQ3BPVlhHMldYNlpwSzdlTjU3OE4zbUJ3aFU?oc=5
 - 순금 10돈 우승상패에 셰프들 시선집중...원희X민주X장윤정 출격 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1udFFFWFdzQm1nMmpkVWhYRGRBMjdxTmlpZ3FUUWRkU3lmNElHMmxkLXRuOERJQ0NOcUdHZmREZHFhbkNPanRtRlNzSmVMT3d4WjNKMWtRWGRRTDNvdG5qdmZiU1ZwQQ?oc=5
 - 심이영 앞에서 한탄한 류승수..."네가 내 벌인가보다" [사랑이 온다] (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LemxyZk5Ra0pTcXYzZWNid2tzQWxMcF8yU01RcU5ZWXIyTWlQUEhyTl8wNkszRWwwUXFRQXQ5ZTFyWjM5bkpFeERuRXhtM2ZkRC1pYmd0c0dJR05ieldrRzJ2cjlhdw?oc=5
 - 스테파니, 23살 연상 남자친구 브래디 앤더슨 누구? (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE9DUXFGekdtamlGU2hoSUhkQ3JDUlVjbDJhOENVamVxaUg5bWhrMWxEaFFqRV93UFZsLXlEYmdqeUREamVsMEs2eldUNVBWR2M3VjR2bGZVTHdsdkwzU21kMTBYVlZ1MjZ0c2RfeWF3?oc=5
@@ -45,11 +53,3 @@
 - 달콤살벌 아이스크림, 이니셜 B는 누구? "유명한 남편 둔 인물"[복면가왕][별별TV] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxQeUt4eWRzbzhzRnlpQXNSeUFvUW5YWUI0WnF5Y01qR2QyOWl0UVdYSGVTMzViRE54dnhYdjA0RTc4dDJRV1BFeDJ3UHUzZ1N1dW5JX3FTNFNEQWNnUGF1NS1NbHBnQ1NQNU5mS2dXS1AyYmkzdEc3cERSMFZ0bWFaQg?oc=5
 - 김동준, 의외의 구멍으로 활약...물벼락 맞은 지석진 [런닝맨] (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvQU9OM2NlV0ZuWXN6WHhPMHlVQjRzaTA5UFoxSFBEN29fT041ZWZBc2JSR1A0dGVMb0Vza3VleVJqUUFoZUlGVDFyWC1CSWhKMG1mWmd4OVRtWmEwV3E2c3FTXzc0dw?oc=5
 - 수능 3주 전 "아파서 강의 중단"…예능 출연에 수험생들 ‘분통’ (JTBC) https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lQkZrXzlXNnRQMnR5Skhic0doMmRPZ2VJdTZ4UWpXR2hqelNDN1BsUUI2SVlzbERnRDFxc2xzN2lhOUdxdTNpNkVNc1N5U3RmYzh4REk4UVZlVWJtNTZqVGJRSlFGNDJT?oc=5
-- 김윤식, 팬미팅 현장서 팬들 몸싸움? 소속사 "팬 안전 최우선, 진심으로 사과" (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE1sN0dwWEk3bmhVOHJXQURRbzN3dkFjOURIbG9zM2xnR2c5LWZKZ0hDOGhQbjN6OFV6T09ZSjRfSDhrOWRVUm9aUWhxNzI2OVE5bEJ2OHV3Z0ZDVDRpcVV3RDZ4WEttclIyeHJYQUNmcFc?oc=5
-- 강소라, ‘지구마블4’ 합류…빠니보틀과 아르헨티나 탱고 도전 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE5kUTlPSUcwVGpySnZ1WjRJWERtbjBOUjdpQ1g3aGI2Y1U0cTNrYWNNWmV1TWd0RFpfY2x4YlZla1pEcW1tTkw4Ym53Q3RHQUxmdUU3RzBZRGpuMXM4dkE5dVR6bXNXU3hXM29WXw?oc=5
-- '문무' 최예빈, 역사 뒤흔들 측천무후...첫 등장부터 비범한 존재감 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBsMkZnVXRZX3ZLdWFsbkdmVUpIN0tUVUlSWGVzd0J3dlYwQjN1ajNLd2hmU3NKMy13dVczazktd3dfX0tKeTdkMEpkbHRBMzdpRWg5Z2ppNzNrTnJZMGoyMV9xODNvdTIyWnJWUmVYX3lsTknSAXhBVV95cUxOOTJKZkV5b1JFRkVUbm1MSGNqc0NqZ0oxa3JQNjNWUXBEbE9iTk1raU5NQUFjRUIzN3k0cU1FWlp3amVMc09rQ1ZXakFBbUdRMkJsal9Mb0VOM0JweDZGUzhpNWg0d2txblVpTlJaWmI0ajJPLVNZYWk?oc=5
-- '개아빠' 조승우, 개 유치원 학비 질문에 "옷 좀 덜 사 입으면 돼. 일하는 원동력"('요정재형') (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE8xUHhDUktxZExoYy14YWEtR2pfRDVlWXo1SjhQWUJwOFZteGxyb0NoX1MwOXNtMDUtZWZZUFU4WVpfMC1VMlNuai1VU1ZGMjZNT3NVX3hiekJZcWxSLVVDLTZKVENnb0g2ZHhJaVdvNl8?oc=5
-- '런닝맨' 히든 미션 성공한 은비X재석X석진...선물 교체 기회 획득 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXLWh4TkdtYUtLaGlCc2I3bHFpTlpPc3A5UnRwcjRzQ2N6TEU3Sk9FU0ZRdlVIelRQR0JEd2NISERrQnUwajN5dE90X3F6V2Zaald4UF9FOG02ZUdFX3plQTZTSGh1Zw?oc=5
-- 권은비, 물벼락 맞고도 ‘언더 워터’ 포즈…‘워터밤 여신’ 면모 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE9CWHdTMVA1eFJrZXhvNzRWcjI0bUliMFBNUnI1d2lKSjNBXzhWVXBNQVI1aUh5YUVYZGlacGVxbHB3WjhEbzd3ODNfa1Bac0wtYWpKR0ZIV3FSLXd0Z0Q1b0I3N1JtR0V6WWJmQQ?oc=5
-- '개아빠' 조승우, 유튜브 조회수에 예민 "상위권에서 점점 밀려나 신경 쓰여"('요정재형') (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFBZUUVkOVZfNmFjampoYUdjTjNvNWtQTnNiVGVod1dJWkY1aGpBNk8xbVVGam5zcDk5Sk1FTWhiczRTWTJwNy16U1VaSU5KX3JycTVKLTNuQkctRXlHaXE3MVVRUU9qZEhKdUd4bGstZ1g?oc=5
-- 강균성♥'14세 차이' 유하진, 결혼 후 제주 여행…신혼 부부 답게 '풋풋' (티브이데일리) https://news.google.com/rss/articles/CBMidEFVX3lxTE9Jc3JlckNiS3VyaWZkUUVNczBrWWdCMnBjXzJnSVRVVGR3ZjBmTXlpRC04Ul9TUXlTLWR4elVrSktKRHlCNG1SNkpDbjA5WHlvLWM4Y2s5ZURTTnE0QUdfTWlpU0ptZmRLcTF3bUxsTGItWXFw?oc=5

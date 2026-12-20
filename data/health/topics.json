@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:08:39.956130+09:00",
+ "updated": "2026-12-20T22:10:51.589229+09:00",
  "topics": [
   {
    "name": "수면",
@@ -166,6 +166,44 @@
    ]
   },
   {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [],
+   "items": [
+    {
+     "title": "“감기 독감엔 비타민 C 한 움큼?”⋯고용량 메가도스, 신장엔 ‘독’?",
+     "link": "https://kormedi.com/?p=2927503",
+     "t": "2026-12-20T22:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "감기 는 나았는데 멈추지 않는 아이 기침…4주 넘으면 원인 찾아야",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91860",
+     "t": "2026-12-19T23:32:00+09:00",
+     "by": "industrynews.co.kr"
+    },
+    {
+     "title": "감기 걸렸던 아이가 열 내리고 콧물 멎어도 기침 계속하면 '감염 후 기침...",
+     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60494",
+     "t": "2026-12-19T16:42:00+09:00",
+     "by": "koreahealthlog.com"
+    },
+    {
+     "title": "\" 감기 몸살인 줄…\" 겨울철 '난방 두통', 뇌혈관 질환 증상과 구별해야",
+     "link": "https://www.sportschosun.com/life/2026-12-19/202612190100110400008481",
+     "t": "2026-12-19T09:27:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "감기 뒤끝 8주째? 진짜 범인은 따로 있습니다",
+     "link": "https://www.khan.co.kr/article/202612190900035",
+     "t": "2026-12-19T09:00:00+09:00",
+     "by": "khan.co.kr"
+    }
+   ]
+  },
+  {
    "name": "걷기",
    "kind": "운동·생활",
    "count": 8,
@@ -328,44 +366,6 @@
    ]
   },
   {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [],
-   "items": [
-    {
-     "title": "감기 는 나았는데 멈추지 않는 아이 기침…4주 넘으면 원인 찾아야",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91860",
-     "t": "2026-12-19T23:32:00+09:00",
-     "by": "industrynews.co.kr"
-    },
-    {
-     "title": "감기 걸렸던 아이가 열 내리고 콧물 멎어도 기침 계속하면 '감염 후 기침...",
-     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60494",
-     "t": "2026-12-19T16:42:00+09:00",
-     "by": "koreahealthlog.com"
-    },
-    {
-     "title": "\" 감기 몸살인 줄…\" 겨울철 '난방 두통', 뇌혈관 질환 증상과 구별해야",
-     "link": "https://www.sportschosun.com/life/2026-12-19/202612190100110400008481",
-     "t": "2026-12-19T09:27:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "감기 뒤끝 8주째? 진짜 범인은 따로 있습니다",
-     "link": "https://www.khan.co.kr/article/202612190900035",
-     "t": "2026-12-19T09:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "감기 뒤끝이 8주째 계속 된다고요?···진짜 범인은 따로 있습니다",
-     "link": "https://www.khan.co.kr/article/202612190900035",
-     "t": "2026-12-19T09:00:00+09:00",
-     "by": "khan.co.kr"
-    }
-   ]
-  },
-  {
    "name": "단백질",
    "kind": "영양제",
    "count": 6,
@@ -410,7 +410,7 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 6,
+   "count": 5,
    "angles": [
     "부작용",
     "에 좋은",

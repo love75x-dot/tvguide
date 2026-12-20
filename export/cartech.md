@@ -1,14 +1,14 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-20 20:59 (한국 시간)
+갱신: 2026-12-20 21:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **LG이노텍** (언론사 38곳)
+1. **LG이노텍** (언론사 39곳)
+   - 문혁수의 LG이노텍, 휴머노이드 손바닥 카메라·지능형 로봇 손 CES서 공... http://www.paxetv.com/news/articleView.html?idxno=289881
    - [CES 2027] LG이노텍, CES서 로봇· 자율주행 피지컬 AI 솔루션 공개 http://www.efnews.co.kr/news/articleView.html?idxno=134944
    - LG이노텍, CES서 피지컬 AI 솔루션 공개…로봇 카메라·센서 통합 모듈 ... https://www.lcnews.co.kr/news/articleView.html?idxno=213389
-   - LG이노텍, 로봇용 센싱 솔루션 최초 공개 https://www.hankyung.com/article/2026122012541
-2. **로봇** (언론사 36곳)
+2. **로봇** (언론사 37곳)
+   - 문혁수의 LG이노텍, 휴머노이드 손바닥 카메라·지능형 로봇 손 CES서 공... http://www.paxetv.com/news/articleView.html?idxno=289881
    - [CES 2027] LG이노텍, CES서 로봇· 자율주행 피지컬 AI 솔루션 공개 http://www.efnews.co.kr/news/articleView.html?idxno=134944
    - 日 피에조소닉, 달 탐사 기술 적용한 자율 이동 로봇 개발 https://www.irobotnews.com/news/articleView.html?idxno=50185
-   - LG이노텍, CES서 피지컬 AI 솔루션 공개…로봇 카메라·센서 통합 모듈 ... https://www.lcnews.co.kr/news/articleView.html?idxno=213389
 3. **현대차** (언론사 34곳)
    - 현대차 , '더 뉴 싼타페' 계약 개시 http://www.ujeil.com/news/articleView.html?idxno=397241
    - 현대차, 새만금 AI 데이터센터 10조로 확대…내년 3월 첫 삽 https://www.electimes.com/news/articleView.html?idxno=376314
@@ -56,14 +56,14 @@
    - 한수원 해킹 …전·현직 임직원 만 7천 명 개인정보 유출 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743574&ref=A
    - 한수원도 결국…전·현직 임직원 1만7000명 개인정보 유출 https://www.wolyo.co.kr/news/articleView.html?idxno=322427
    - 한수원 해킹 으로 임직원 1만7천 명 개인정보 유출 …"원전 제어망은 안전... https://www.ikbc.co.kr/article/view/kbc202612200041
-2. **해킹** (언론사 54곳)
+2. **해킹** (언론사 53곳)
    - [사설] 대기업 해킹 피해 폭증, 사후 대응은 대책이 아니다 https://www.kyeongin.com/article/1777191
    - 한수원 해킹 …전·현직 임직원 만 7천 명 개인정보 유출 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743574&ref=A
    - 한수원 해킹 으로 임직원 1만7천 명 개인정보 유출 …"원전 제어망은 안전... https://www.ikbc.co.kr/article/view/kbc202612200041
-3. **그램 프로** (언론사 25곳)
+3. **그램 프로** (언론사 24곳)
+   - LG전자, 16형 노트북 '1kg 벽' 깼다… 990g 그램 프로 CES서 공개 http://www.biztribune.co.kr/news/articleView.html?idxno=364749
    - [CES 2027] LG전자, 990g 초경량 16형 대화면 '2027 LG 그램 프로' 공개 http://www.efnews.co.kr/news/articleView.html?idxno=134946
    - 류재철의 LG전자, '990g' 16인치 노트북 …'LG 그램 프로' 내달 출시 http://www.paxetv.com/news/articleView.html?idxno=289879
-   - LG전자, 990g 초경량 16형 '그램 프로' 공개⋯'대화면 1kg 벽 깼다' https://www.autodaily.co.kr/news/articleView.html?idxno=603149
 4. **비대면 진료** (언론사 22곳)
    - 비대면 진료 24일부터 달라진다…약 처방 기간과 건강보험 적용 기준은... https://www.cbci.co.kr/news/articleView.html?idxno=637909
    - 비대면 진료 24일 정식 시행…초진 처방은 원칙적으로 7일 이내 https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095004
@@ -73,11 +73,12 @@
    - JP모건, 미국 반도체 생산기지 확충에 합류…210억 달러 프로젝트 금융... https://www.jemin.com/news/articleView.html?idxno=853690
    - 삼성·SK하이닉스, 광주 반도체 임직원 주거시설 확보 착수 http://www.jndn.com/article.php?aid=1797759151445314001
 6. **노트북** (언론사 20곳)
+   - LG전자, 16형 노트북 '1kg 벽' 깼다… 990g 그램 프로 CES서 공개 http://www.biztribune.co.kr/news/articleView.html?idxno=364749
    - 류재철의 LG전자, '990g' 16인치 노트북 …'LG 그램 프로' 내달 출시 http://www.paxetv.com/news/articleView.html?idxno=289879
    - LG전자, CES서 990g 16형 노트북 공개...'엑사원 3.5' 기반 온디바이스 A... http://www.econonews.co.kr/news/articleView.html?idxno=448941
-   - LG, 40.6㎝ 노트북 '1㎏ 벽' 깼다 https://www.fnnews.com/news/202612201826200770
 
 ## 최근 자동차·오토바이 소식
+- 문혁수의 LG이노텍, 휴머노이드 손바닥 카메라·지능형 로봇 손 CES서 공... (paxetv.com) http://www.paxetv.com/news/articleView.html?idxno=289881
 - 2억짜리 中 최고급 전기차, 브레이크 결함…2만5000대 전량 리콜 (joongang.co.kr) https://www.joongang.co.kr/article/25489194
 - [CES 2027] LG이노텍, CES서 로봇· 자율주행 피지컬 AI 솔루션 공개 (efnews.co.kr) http://www.efnews.co.kr/news/articleView.html?idxno=134944
 - 최고 2억원대 중국 고급차, 브레이크 설계 결함...화웨이 체면 구긴 리콜 (kyeonggi.com) https://www.kyeonggi.com/article/20261220580364
@@ -97,9 +98,12 @@
 - [기자회견]경실련 등, '집단소송법 조속히 제정하라" 촉구 (nongaek.com) http://www.nongaek.com/news/articleView.html?idxno=97939
 - ' 관세 15%' 넘어 '무역적자' 청구서…통상당국 2라운드 협상 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01941766645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 中 최고급 전기차 ‘브레이크 결함’…2만5000대 전량 리콜 (dt.co.kr) https://www.dt.co.kr/article/12101570?ref=naver
-- 中 최고급 전기차가 브레이크 듣지 않아…관영매체들은 “개별사례일 뿐... (dt.co.kr) https://www.dt.co.kr/article/12101570?ref=naver
 
 ## 최근 IT 소식
+- 애플, 시리 AI 에이전트를 기기 안에서 돌린다…10억 명 배포 목표로 인... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184849
+- LG전자, 16형 노트북 '1kg 벽' 깼다… 990g 그램 프로 CES서 공개 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364749
+- 한수원 전현직 1만 7000명 정보 샜다… 전자조달 시스템 '인증 허점' (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3459061
+- D램값 상승세 둔화…삼성전자·SK하이닉스 실적 변수는 출하량 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026122021005718260
 - 건설경기 죽을 판인데…또다른 ' 반도체 잭팟' 삼성 E&A '훨훨' [분석+] (hankyung.com) https://www.hankyung.com/article/2026122010427
 - [사설] 대기업 해킹 피해 폭증, 사후 대응은 대책이 아니다 (kyeongin.com) https://www.kyeongin.com/article/1777191
 - 한수원 해킹 …전·현직 임직원 만 7천 명 개인정보 유출 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743574&ref=A
@@ -116,7 +120,3 @@
 - ‘플레오스 커넥트·글레오 AI’ 기본 탑재…현대자동차, 신형 산타페 계... (donga.com) https://www.donga.com/news/Economy/article/all/20261220/135234718/1
 - 한수원, 직원 정보 일부 유출 ... 원전 제어망은 문제 없어 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122020100000522?did=NA
 - LG전자, 1kg 미만 16형 '그램' 공개…온디바이스 AI 강화 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=213387
-- 현물가격만 보면 놓치는 ‘D램 호황’…내년 가격 41% 오른다 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261220027055820
-- 내년 건설경기 회복, 첨단 ICT인프라 육성이 관건 (koit.co.kr) https://www.koit.co.kr/news/articleView.html?idxno=210539
-- [미리보는 이데일리 신문]무역적자 청구서 내민 美…혹 떼려다 혹 붙였... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01961446645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 내년엔 더 비싸진다?…내년 D램 가격 상승률 40.9% 전망 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184837

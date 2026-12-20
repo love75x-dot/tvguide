@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T20:59:08.563407+09:00",
+ "updated": "2026-12-20T21:08:39.956130+09:00",
  "topics": [
   {
    "name": "손흥민",
    "kind": "축구",
-   "count": 95,
+   "count": 96,
    "angles": [
     "경기 결과",
     "대표팀",
@@ -12,6 +12,12 @@
     "부상"
    ],
    "items": [
+    {
+     "title": "손흥민 잡았던 팀까지 꺾고 우승!…'36번째 트로피' 뮐러에 친정팀 뮌헨...",
+     "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102569",
+     "t": "2026-12-20T21:05:00+09:00",
+     "by": "fourfourtwo.co.kr"
+    },
     {
      "title": "손흥민 도 못 해낸 우승 하더니…뮐러, MLS 스타 선수들 향해 일침 \"우리...",
      "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701088",
@@ -35,19 +41,13 @@
      "link": "https://www.goal.com/kr/뉴스/a/bltd305e9ff7d263e71",
      "t": "2026-12-20T20:15:00+09:00",
      "by": "goal.com"
-    },
-    {
-     "title": "[오피셜] \"행운을 빌어, 나의 친구\" 손흥민 이 월드컵 앞두고 영상 편지...",
-     "link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553800110",
-     "t": "2026-12-20T19:52:00+09:00",
-     "by": "sportalkorea.com"
     }
    ]
   },
   {
    "name": "이강인",
    "kind": "축구",
-   "count": 54,
+   "count": 52,
    "angles": [
     "경기 결과",
     "이적·계약",
@@ -173,48 +173,6 @@
    ]
   },
   {
-   "name": "김연경",
-   "kind": "배구",
-   "count": 21,
-   "angles": [
-    "대표팀",
-    "이적·계약",
-    "경기 결과"
-   ],
-   "items": [
-    {
-     "title": "종영까지 단 2회 남았다…김연경, 마지막 경기서 결국 버럭 \"뭐가 겁이...",
-     "link": "https://www.tenasia.co.kr/article/2026122010144",
-     "t": "2026-12-20T21:01:00+09:00",
-     "by": "tenasia.co.kr"
-    },
-    {
-     "title": "‘신인감독 김연경2’ 김연경 “뭐가 겁이 나!” 호통…김세진 수퍼스와...",
-     "link": "https://www.wikitree.co.kr/articles/1184843",
-     "t": "2026-12-20T20:14:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "'신인감독 김연경2', 김연경의 원더독스 vs 김세진의 수퍼스 정면승부",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787466",
-     "t": "2026-12-20T20:10:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "김연경, 시즌2 마지막 경기에 총력전…“뭐가 겁이 나” (신인감독 김연...",
-     "link": "https://sports.donga.com/ent/article/all/20261220/135230696/1",
-     "t": "2026-12-20T17:31:00+09:00",
-     "by": "sports.donga.com"
-    },
-    {
-     "title": "김연경, 총력전 선언...한발 앞서 창단한 '수퍼스'와 마지막 경기 ('신인...",
-     "link": "https://www.nc.press/news/articleView.html?idxno=633695",
-     "t": "2026-12-20T17:13:00+09:00",
-     "by": "nc.press"
-    }
-   ]
-  },
-  {
    "name": "V리그",
    "kind": "배구",
    "count": 20,
@@ -251,6 +209,48 @@
      "link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553798800",
      "t": "2026-12-19T17:41:00+09:00",
      "by": "sportalkorea.com"
+    }
+   ]
+  },
+  {
+   "name": "김연경",
+   "kind": "배구",
+   "count": 20,
+   "angles": [
+    "대표팀",
+    "이적·계약",
+    "경기 결과"
+   ],
+   "items": [
+    {
+     "title": "종영까지 단 2회 남았다…김연경, 마지막 경기서 결국 버럭 \"뭐가 겁이...",
+     "link": "https://www.tenasia.co.kr/article/2026122010144",
+     "t": "2026-12-20T21:01:00+09:00",
+     "by": "tenasia.co.kr"
+    },
+    {
+     "title": "‘신인감독 김연경2’ 김연경 “뭐가 겁이 나!” 호통…김세진 수퍼스와...",
+     "link": "https://www.wikitree.co.kr/articles/1184843",
+     "t": "2026-12-20T20:14:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "'신인감독 김연경2', 김연경의 원더독스 vs 김세진의 수퍼스 정면승부",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787466",
+     "t": "2026-12-20T20:10:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "김연경, 시즌2 마지막 경기에 총력전…“뭐가 겁이 나” (신인감독 김연...",
+     "link": "https://sports.donga.com/ent/article/all/20261220/135230696/1",
+     "t": "2026-12-20T17:31:00+09:00",
+     "by": "sports.donga.com"
+    },
+    {
+     "title": "김연경, 총력전 선언...한발 앞서 창단한 '수퍼스'와 마지막 경기 ('신인...",
+     "link": "https://www.nc.press/news/articleView.html?idxno=633695",
+     "t": "2026-12-20T17:13:00+09:00",
+     "by": "nc.press"
     }
    ]
   },
@@ -499,6 +499,46 @@
    ]
   },
   {
+   "name": "KLPGA",
+   "kind": "골프",
+   "count": 8,
+   "angles": [
+    "경기 결과"
+   ],
+   "items": [
+    {
+     "title": "홍현지 KLPGA 85개 대회서 5.8억 벌었는데…골프존 차이나 오픈 한 번 우...",
+     "link": "https://www.golfdigest.co.kr/news/articleView.html?idxno=47109",
+     "t": "2026-12-20T21:05:00+09:00",
+     "by": "golfdigest.co.kr"
+    },
+    {
+     "title": "이번 시즌 KLPGA 투어에서 2억원 번 홍현지, 스크린 골프대회 골프존 차이...",
+     "link": "https://www.seoul.co.kr/news/sport/golf/2026/12/20/20261220500098?wlog_tag3=naver",
+     "t": "2026-12-20T18:46:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "KLPGA 챔피언이 모였다...선수들의 ‘제2의 전성기’ 만드는 '엘스피릿'...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01544886645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-20T12:22:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "'유종의 미' 유지나, KLPGA 타이완 모바일 오픈 압승…청야니 7위(종합)",
+     "link": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022900",
+     "t": "2026-12-19T11:38:00+09:00",
+     "by": "golfhankook.hankooki.com"
+    },
+    {
+     "title": "'6타 차 압승' 유지나, 대만서 부활 신호탄... KLPGA 정규투어 시드 잃은...",
+     "link": "https://www.maniareport.com/view.php?ud=202612182321305802dad9f33a29_19",
+     "t": "2026-12-18T23:37:00+09:00",
+     "by": "maniareport.com"
+    }
+   ]
+  },
+  {
    "name": "김길리",
    "kind": "기타 종목",
    "count": 8,
@@ -535,46 +575,6 @@
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304944",
      "t": "2026-12-19T19:14:00+09:00",
      "by": "topstarnews.net"
-    }
-   ]
-  },
-  {
-   "name": "KLPGA",
-   "kind": "골프",
-   "count": 7,
-   "angles": [
-    "경기 결과"
-   ],
-   "items": [
-    {
-     "title": "이번 시즌 KLPGA 투어에서 2억원 번 홍현지, 스크린 골프대회 골프존 차이...",
-     "link": "https://www.seoul.co.kr/news/sport/golf/2026/12/20/20261220500098?wlog_tag3=naver",
-     "t": "2026-12-20T18:46:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "KLPGA 챔피언이 모였다...선수들의 ‘제2의 전성기’ 만드는 '엘스피릿'...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01544886645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-20T12:22:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "'유종의 미' 유지나, KLPGA 타이완 모바일 오픈 압승…청야니 7위(종합)",
-     "link": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022900",
-     "t": "2026-12-19T11:38:00+09:00",
-     "by": "golfhankook.hankooki.com"
-    },
-    {
-     "title": "'6타 차 압승' 유지나, 대만서 부활 신호탄... KLPGA 정규투어 시드 잃은...",
-     "link": "https://www.maniareport.com/view.php?ud=202612182321305802dad9f33a29_19",
-     "t": "2026-12-18T23:37:00+09:00",
-     "by": "maniareport.com"
-    },
-    {
-     "title": "'은퇴 고민' KLPGA 유지나, 타이완 모바일 레이디스 오픈 우승",
-     "link": "https://www.newspim.com/news/view/20261218001161",
-     "t": "2026-12-18T19:44:00+09:00",
-     "by": "newspim.com"
     }
    ]
   },
@@ -699,6 +699,46 @@
    ]
   },
   {
+   "name": "최민정",
+   "kind": "기타 종목",
+   "count": 6,
+   "angles": [
+    "경기 결과"
+   ],
+   "items": [
+    {
+     "title": "“직접 만나서 신기했다”…스케이트 꿈나무 지도 나선 최민정",
+     "link": "https://www.donga.com/news/Sports/article/all/20261220/135233019/1",
+     "t": "2026-12-20T21:06:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "'최민정·김길리' 앞세운 성남시청, 회장배 쇼트트랙 여자 계주 은메달",
+     "link": "https://www.news1.kr/sports/general-sport/6392555",
+     "t": "2026-12-19T23:56:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "쇼트트랙 김길리, 회장배 3000m 우승…최민정과는 계주 은메달 합작",
+     "link": "https://www.newsis.com/view/NISX20261219_0003916097",
+     "t": "2026-12-19T21:52:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "'최민정·김길리 출격' 성남시청, 쇼트트랙 회장배 여자 계주 준우승",
+     "link": "https://www.newspim.com/news/view/20261219000150",
+     "t": "2026-12-19T21:19:00+09:00",
+     "by": "newspim.com"
+    },
+    {
+     "title": "최민정·김길리 뛴 성남시청, 회장배 쇼트트랙 여자 계주 2위…화성시청...",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304944",
+     "t": "2026-12-19T19:14:00+09:00",
+     "by": "topstarnews.net"
+    }
+   ]
+  },
+  {
    "name": "구자욱",
    "kind": "야구",
    "count": 5,
@@ -735,46 +775,6 @@
      "link": "https://isplus.com/article/view/isp202612180059",
      "t": "2026-12-18T16:02:00+09:00",
      "by": "isplus.com"
-    }
-   ]
-  },
-  {
-   "name": "최민정",
-   "kind": "기타 종목",
-   "count": 5,
-   "angles": [
-    "경기 결과"
-   ],
-   "items": [
-    {
-     "title": "'최민정·김길리' 앞세운 성남시청, 회장배 쇼트트랙 여자 계주 은메달",
-     "link": "https://www.news1.kr/sports/general-sport/6392555",
-     "t": "2026-12-19T23:56:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "쇼트트랙 김길리, 회장배 3000m 우승…최민정과는 계주 은메달 합작",
-     "link": "https://www.newsis.com/view/NISX20261219_0003916097",
-     "t": "2026-12-19T21:52:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "'최민정·김길리 출격' 성남시청, 쇼트트랙 회장배 여자 계주 준우승",
-     "link": "https://www.newspim.com/news/view/20261219000150",
-     "t": "2026-12-19T21:19:00+09:00",
-     "by": "newspim.com"
-    },
-    {
-     "title": "최민정·김길리 뛴 성남시청, 회장배 쇼트트랙 여자 계주 2위…화성시청...",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304944",
-     "t": "2026-12-19T19:14:00+09:00",
-     "by": "topstarnews.net"
-    },
-    {
-     "title": "최민정·김길리 나선 성남시청, 회장배 쇼트트랙 여자 계주 2위",
-     "link": "https://www.yna.co.kr/view/AKR20261219057800007?input=1195m",
-     "t": "2026-12-19T19:02:00+09:00",
-     "by": "yna.co.kr"
     }
    ]
   },

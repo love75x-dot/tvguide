@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-20 20:59 (한국 시간)
+갱신: 2026-12-20 21:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 149건) · 많이 다룬 방향: 추천, 주의
-- **난방** (계절 살림, 기사 53건) · 많이 다룬 방향: 절약, 추천, 주의
+- **난방** (계절 살림, 기사 54건) · 많이 다룬 방향: 절약, 추천, 주의
 - **전기요금** (생활비·절약, 기사 23건) · 많이 다룬 방향: 절약
 - **트리** (인테리어·가구, 기사 7건)
 - **곰팡이** (청소·세탁, 기사 5건) · 많이 다룬 방향: 주의
@@ -33,6 +33,7 @@
 - 할인행사: 블프, 넾다세일, 십일절
 
 ## 최근 리빙 소식
+- “지방 태우려” 겨울에도 난방 안 틀었는데… 학술지에 실린 ‘의외의... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801920.html
 - [위키 꿀팁 ] '골판지'에 홈 두 개 내 보세요…내년 전구 엉킬 일이 사라... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184847
 - 김천시의회, 주민 건강 보호·집합건물 관리 투명성 강화 나서 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=634040
 - “입주 전에 고쳤어야지”…박경혜 쉴드에도 ‘월세 61만원’ 집주인 또... (sportsseoul.com) https://www.sportsseoul.com/news/read/1657777?ref=naver
@@ -52,4 +53,3 @@
 - 대상 '종가 김치', 12월 관심도 88% 상승..."결국 다시 산 김치" 김장 철... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=20261220171428119d0a8833aad_23
 - 칠곡 석적읍, 취약계층 50가구에 김장 김치 전달…아동 20명에 성탄 선물 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2033200
 - 정지선 셰프가 직접 소개하는 킴스쿡 이클립스, 12월 21일 GS홈쇼핑에서... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93281
-- 남해군, 겨울철 화목보일러 점검 실시 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501849

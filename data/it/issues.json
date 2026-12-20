@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:59:08.563407+09:00",
+ "updated": "2026-12-20T21:08:39.956130+09:00",
  "all": [
   {
    "name": "개인정보 유출",
@@ -39,7 +39,7 @@
   },
   {
    "name": "해킹",
-   "count": 54,
+   "count": 53,
    "items": [
     {
      "title": "[사설] 대기업 해킹 피해 폭증, 사후 대응은 대책이 아니다",
@@ -75,8 +75,14 @@
   },
   {
    "name": "그램 프로",
-   "count": 25,
+   "count": 24,
    "items": [
+    {
+     "title": "LG전자, 16형 노트북 '1kg 벽' 깼다… 990g 그램 프로 CES서 공개",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364749",
+     "t": "2026-12-20T21:04:00+09:00",
+     "by": "biztribune.co.kr"
+    },
     {
      "title": "[CES 2027] LG전자, 990g 초경량 16형 대화면 '2027 LG 그램 프로' 공개",
      "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134946",
@@ -100,12 +106,6 @@
      "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91882",
      "t": "2026-12-20T18:04:00+09:00",
      "by": "industrynews.co.kr"
-    },
-    {
-     "title": "‘LG 그램 프로’ 16인치도 1㎏ 아래로",
-     "link": "https://www.sedaily.com/article/20128943?ref=naver",
-     "t": "2026-12-20T17:56:00+09:00",
-     "by": "sedaily.com"
     }
    ]
   },
@@ -186,6 +186,12 @@
    "count": 20,
    "items": [
     {
+     "title": "LG전자, 16형 노트북 '1kg 벽' 깼다… 990g 그램 프로 CES서 공개",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364749",
+     "t": "2026-12-20T21:04:00+09:00",
+     "by": "biztribune.co.kr"
+    },
+    {
      "title": "류재철의 LG전자, '990g' 16인치 노트북 …'LG 그램 프로' 내달 출시",
      "link": "http://www.paxetv.com/news/articleView.html?idxno=289879",
      "t": "2026-12-20T20:36:00+09:00",
@@ -208,12 +214,6 @@
      "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/20/20261220500095?wlog_tag3=naver",
      "t": "2026-12-20T18:26:00+09:00",
      "by": "seoul.co.kr"
-    },
-    {
-     "title": "LG전자, 990g 대화면 노트북 공개…온디바이스 AI 강화한 2027년형 그램 ...",
-     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43326",
-     "t": "2026-12-20T18:06:00+09:00",
-     "by": "aitimes.kr"
     }
    ]
   }

@@ -1,9 +1,9 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-20 20:59 (한국 시간)
+갱신: 2026-12-20 21:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 송혜교, 이렇게 아담했나…"만만이랑" 공유와 설렘 유발 '덩치 차이' [... (기사 12건) https://news.nate.com/view/20261219n11340
 - 키스 전 가글 주는 깔끔남 이규한, ♥솔비 치실 대신 해주다니 "귀한 손으... (기사 7건) https://news.nate.com/view/20261219n12227
-- 이다해♥세븐 첫딸, '영국 아기' 소리 듣는 이유…공개된 사진 보니 '깜짝' (기사 4건) https://news.nate.com/view/20261219n08457
+- 이다해♥세븐 첫딸, '영국 아기' 소리 듣는 이유…공개된 사진 보니 '깜짝' (기사 6건) https://news.nate.com/view/20261219n08457
 - [공식]리센느 원이, 무리했나…건강 이상으로 스케줄 불참 "충분한 휴식 필... (기사 3건) https://news.nate.com/view/20261219n06770
 - "강동원 살짝 닮고~" 역주행에 '진짜' 강동원 등판…"베스티 감사합니다"[... (기사 6건) https://news.nate.com/view/20261219n05463
 - "여기가 오스카 같다"…주지훈도 놀란 '핑계고' 시상식, 역대급 출연진 총... (기사 10건) https://news.nate.com/view/20261219n05134
@@ -23,20 +23,28 @@
 - 'K팝스타' 제이미, 건강 악화로 체중 증가 "아파서 몸 망가졌는데…악... (기사 1건) https://news.nate.com/view/20261220n07678
 
 ## 최근 연예 기사
+- 순금 10돈 우승상패에 셰프들 시선집중...원희X민주X장윤정 출격 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1udFFFWFdzQm1nMmpkVWhYRGRBMjdxTmlpZ3FUUWRkU3lmNElHMmxkLXRuOERJQ0NOcUdHZmREZHFhbkNPanRtRlNzSmVMT3d4WjNKMWtRWGRRTDNvdG5qdmZiU1ZwQQ?oc=5
+- 심이영 앞에서 한탄한 류승수..."네가 내 벌인가보다" [사랑이 온다] (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LemxyZk5Ra0pTcXYzZWNid2tzQWxMcF8yU01RcU5ZWXIyTWlQUEhyTl8wNkszRWwwUXFRQXQ5ZTFyWjM5bkpFeERuRXhtM2ZkRC1pYmd0c0dJR05ieldrRzJ2cjlhdw?oc=5
 - 스테파니, 23살 연상 남자친구 브래디 앤더슨 누구? (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE9DUXFGekdtamlGU2hoSUhkQ3JDUlVjbDJhOENVamVxaUg5bWhrMWxEaFFqRV93UFZsLXlEYmdqeUREamVsMEs2eldUNVBWR2M3VjR2bGZVTHdsdkwzU21kMTBYVlZ1MjZ0c2RfeWF3?oc=5
 - 최강창민, 여동생 신혼집 마련…“친구들한텐 비밀이었는데 다 들켜” (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE5RaUtfLVloUW9Ca3Z0LWNXSXpualAtMUsyTHk3NGRfNkhYUG9NbkdRaVhxQUtqWFY3b3R6Z0hwcmhCcVZSZDRINWxhc0JLVXd4VUJwdVkwQU1LeExVYS1nSm9BNnVUdEZIZURKMg?oc=5
 - 공효진, '10세 연하' ♥케빈오 품에 쏙... 거의 한 몸으로 붙어 있네 (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFBnZl9kdkRicnJZRGVyZ1RSd3JYYW5LV1oyRDUtMmhVVC03XzhObmhiNzJ6eU9JX2NPczJKUHhWSl9wUm5Mb0NET2EycE8yclhCT3FPY1dOQ3gtcGgxRmVNNElpT0Z0b2pnazQ2U05zQjE?oc=5
 - '사랑이 온다' 류승수, 진경 정체에 大충격...윤유선, "무진이 엄마야" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE03RTZhOHpDZ2JSYk8zRkpDel9OeEktYTNfZUdFcmVlY2g0eld3ODdyMlRpaWhkVUwtWmZKM3NVRmRuR2VHTEFMenZFb3p5bURXeVUxU2p0T0VTc1lsRnlVU2twUEZLQQ?oc=5
+- 아일릿 숙소 냉장고 열자 “빠따”…‘냉장고를 부탁해’ 최현석·김풍 진흙탕 승부 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MeHZSRG16M3U5VkxRaENUN29BeTVBWUtOaXJiRlBfNXloVFhObnRXd042Qjl2UDdieHB0cm9menRLdmNoUDJFQ0pVN1dRelN2am5xUmZ3?oc=5
 - 장한나 “연애해 본 적 없다”…오케스트라는 지휘해도 연애는 초보 (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE5qVFZJN3M2Rm9mcmk1THZ6R0JhWF85bmRsWmtXOVlZX0c0cjEzQWVaVDh0ZFlDTlU1RFRjVlBiZlk2SFNCTXhscktKbEttVFl4UUUwdHlWWnlwb0EwaDYxREV4UkNpdExmeVE?oc=5
 - 류승수, 윤유선 식당 앞에서 진경 만날지 고민..."잘 생각해. 한석중" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HeEpLeWtDYjRCbXd6Y3hEb2o3MXVFcnlmaUYxaW1GOExIU1NJQ2dwNVVTQWExNTIxMVhUOExvZjU1ck5qWmtXZ04zU0FfWk5SajlENzJJNkhDVzdPZjRXYzlWMHhkUQ?oc=5
 - 장나라 '기부는 200억, 집은 25년째 그대로'…장나라의 남다른 씀씀이 (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE53M1MtN1MydG5nMUNzblRkcHJYZmNnMWxSNWJjRW1oSFhXTXJSMmpVU05mUmNVdThJdGdlM2djcUJoR2JTaGkxeG91enlhQVVEa1BuNWZKMGdCdzJyLUdiSERhbnV1WEVpMWc?oc=5
 - 싱가포르뉴스 완벽한 얼굴, 빠른 전개…싱가포르 고령층을 사로잡은 'AI 마이크로드라마'의 명암 (뉴스케이) https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pNUxjNW5jWm5PcXJiV1oxdzdBU2FpVVN3YVZSTFlacncxX2dQWVpiQkJ1VERhWU0wYlRJZDFwRlpGbmVBOWtCbl9nclh5eFlqbXVXT19LYUt1Zw?oc=5
 - [줌인] 해외서 대박 나도 남는 게 없다…K드라마 제작 급감의 민낯 (글로벌이코노믹) https://news.google.com/rss/articles/CBMijAFBVV95cUxPcnRqOFZMMVRFSDZOWjlWYzQ0RHZJa1JtVVpsY19QVDFjMHF4ZEE4d1NkT0cwbDlqdDhkam1ZNTYtUXZ3Sm1Id3NDMlY5SlJjQ0NzVnVZOXZzWHZsUlBLYXRYVFFRUXZyc2JuMGN5SzBVc01LT1JhOENqaWJnek5Hc0g1Z1dYYWhRZzVuWg?oc=5
 - '보검 매직컬2' 박보검, 생애 첫 어린이 파마 주문...대기 손님에 조급해져 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CUVB4MlBNdGZfT1QtbmdUYlgydVJjR0VPaWx6VTJlb0lvMGhERi1vZTh2MFBEOGZMOFI3QUpEU1BiZUgzQmg0TTE2NmhpSXF4czRiVGJBQUdlWkhIX3R6N0N5RzNRdw?oc=5
+- 송혜교, '데뷔 30년 차에 신인상' 본업과 예능 다 휩쓰는 중... "이 영광 공유에게 돌려" (케이트렌디뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE1QQ2pRbTFnaGxOUDh6a2NZRTBiLXNJVVVGNldkdmxKR2pnMTlNaUVyOExDa3ltaWQ5bGluQ2xVRHVFdzl3TU1CV0dxS29NajRWWkFMQ3lmMVZoVlVwRG9BdnU0cHJ0TUtmb2ZHdE0xTQ?oc=5
+- ‘신인감독 김연경2’ 김연경 “뭐가 겁이 나!” 호통…김세진 수퍼스와 마지막 승부 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SMEZWUlRMZFZ6Um1GZ1VET2hJRnZKSUxhbHAzSGdsTFhtWUJxSk1zSHRjQUR2SG1CUng5WTFHX3BuZnI2Yms2QjFRTVFXaUR0TU1TRWZB?oc=5
+- 조승우, 감기로 뮤지컬 불참 "내 저질 면역력 때문, 너무 죄송"('요정재형') (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE5YZU9HX09xOWloZU02Z0JMb3A4SzEtOUVfOFBSZlVfajBZbTRNQ01waC1uaWxydWl2bmNOWmREUWxlbHFmbWNibFNuUXdsNzdUcWE4eE1ldzNuU25FTnVJOFh4MjVpMTZYb192dnNfX1Y?oc=5
 - 이지혜 딸 연예대상 무대 논란...'특혜·세습' 비판 (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE9Ra2ZPN2paVDVHOGNaSC1KSHZpVHFETnpvZzV2VGlEU0szcHdXcERhZWJacVM3cXVHU2p1Tmgxakx3d1FPRmdMTTR4THA3UFFaemxrTy1TZXVZVWdwRGtuZDRxZHJMa3ZPQTJhX05Gdw?oc=5
 - 박보검X이상이, 습관적 손님 체크하며 식사...폭우 뚫고 온 손님 등장 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZN3RNNVFEczAtWWt0QlhlWGE2Tnh6b19OVjZncU53YVRvWWtmYkRpaWRTWFVnZVBKdXJUV244a2hIbVZ1cm5pSS1sV04yTV9XdFpGU20wMHM4TE13VDF0cVRYUU5Pdw?oc=5
 - 솔비♥이규한, 결혼 앞두고 기부 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFBkdFNZQ0NpR3NoQnhrNF83clc3eXpydkRYTGNBVmt3VmdOLVJBQlpFTUl6RHAzc2lYRktROU9GUlZNTDNVS0V0a2JPcHpDRTdvazd5NXIyZU1FSEVxVU42WG10T2Z3cXJVcm5Yc00zWncwQQ?oc=5
+- 달콤살벌 아이스크림, 이니셜 B는 누구? "유명한 남편 둔 인물"[복면가왕][별별TV] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxQeUt4eWRzbzhzRnlpQXNSeUFvUW5YWUI0WnF5Y01qR2QyOWl0UVdYSGVTMzViRE54dnhYdjA0RTc4dDJRV1BFeDJ3UHUzZ1N1dW5JX3FTNFNEQWNnUGF1NS1NbHBnQ1NQNU5mS2dXS1AyYmkzdEc3cERSMFZ0bWFaQg?oc=5
 - 김동준, 의외의 구멍으로 활약...물벼락 맞은 지석진 [런닝맨] (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvQU9OM2NlV0ZuWXN6WHhPMHlVQjRzaTA5UFoxSFBEN29fT041ZWZBc2JSR1A0dGVMb0Vza3VleVJqUUFoZUlGVDFyWC1CSWhKMG1mWmd4OVRtWmEwV3E2c3FTXzc0dw?oc=5
+- 수능 3주 전 "아파서 강의 중단"…예능 출연에 수험생들 ‘분통’ (JTBC) https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lQkZrXzlXNnRQMnR5Skhic0doMmRPZ2VJdTZ4UWpXR2hqelNDN1BsUUI2SVlzbERnRDFxc2xzN2lhOUdxdTNpNkVNc1N5U3RmYzh4REk4UVZlVWJtNTZqVGJRSlFGNDJT?oc=5
 - 김윤식, 팬미팅 현장서 팬들 몸싸움? 소속사 "팬 안전 최우선, 진심으로 사과" (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE1sN0dwWEk3bmhVOHJXQURRbzN3dkFjOURIbG9zM2xnR2c5LWZKZ0hDOGhQbjN6OFV6T09ZSjRfSDhrOWRVUm9aUWhxNzI2OVE5bEJ2OHV3Z0ZDVDRpcVV3RDZ4WEttclIyeHJYQUNmcFc?oc=5
 - 강소라, ‘지구마블4’ 합류…빠니보틀과 아르헨티나 탱고 도전 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE5kUTlPSUcwVGpySnZ1WjRJWERtbjBOUjdpQ1g3aGI2Y1U0cTNrYWNNWmV1TWd0RFpfY2x4YlZla1pEcW1tTkw4Ym53Q3RHQUxmdUU3RzBZRGpuMXM4dkE5dVR6bXNXU3hXM29WXw?oc=5
 - '문무' 최예빈, 역사 뒤흔들 측천무후...첫 등장부터 비범한 존재감 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBsMkZnVXRZX3ZLdWFsbkdmVUpIN0tUVUlSWGVzd0J3dlYwQjN1ajNLd2hmU3NKMy13dVczazktd3dfX0tKeTdkMEpkbHRBMzdpRWg5Z2ppNzNrTnJZMGoyMV9xODNvdTIyWnJWUmVYX3lsTknSAXhBVV95cUxOOTJKZkV5b1JFRkVUbm1MSGNqc0NqZ0oxa3JQNjNWUXBEbE9iTk1raU5NQUFjRUIzN3k0cU1FWlp3amVMc09rQ1ZXakFBbUdRMkJsal9Mb0VOM0JweDZGUzhpNWg0d2txblVpTlJaWmI0ajJPLVNZYWk?oc=5
@@ -45,11 +53,3 @@
 - 권은비, 물벼락 맞고도 ‘언더 워터’ 포즈…‘워터밤 여신’ 면모 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE9CWHdTMVA1eFJrZXhvNzRWcjI0bUliMFBNUnI1d2lKSjNBXzhWVXBNQVI1aUh5YUVYZGlacGVxbHB3WjhEbzd3ODNfa1Bac0wtYWpKR0ZIV3FSLXd0Z0Q1b0I3N1JtR0V6WWJmQQ?oc=5
 - '개아빠' 조승우, 유튜브 조회수에 예민 "상위권에서 점점 밀려나 신경 쓰여"('요정재형') (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFBZUUVkOVZfNmFjampoYUdjTjNvNWtQTnNiVGVod1dJWkY1aGpBNk8xbVVGam5zcDk5Sk1FTWhiczRTWTJwNy16U1VaSU5KX3JycTVKLTNuQkctRXlHaXE3MVVRUU9qZEhKdUd4bGstZ1g?oc=5
 - 강균성♥'14세 차이' 유하진, 결혼 후 제주 여행…신혼 부부 답게 '풋풋' (티브이데일리) https://news.google.com/rss/articles/CBMidEFVX3lxTE9Jc3JlckNiS3VyaWZkUUVNczBrWWdCMnBjXzJnSVRVVGR3ZjBmTXlpRC04Ul9TUXlTLWR4elVrSktKRHlCNG1SNkpDbjA5WHlvLWM4Y2s5ZURTTnE0QUdfTWlpU0ptZmRLcTF3bUxsTGItWXFw?oc=5
-- 션, 192번째 연탄 봉사…어르신 위해 3,000장 나른다 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFBONTJPaHZqVVRSVDVzT2VXSnJUNVdFcWZVZUpJcnRCampnRkh5NHlic0htSktwS2JOTng2RF9zcnJJMHRsSzllNURBc2ZzMkxzSVZmWHdiMG9BX3dic0xWNXNUZ2dQYjZPTU0tdTRB?oc=5
-- 석진X재석, 똥손 듀오 영수증 당첨...멤버들 속이려 일부러 가방 교체 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Fbm5CQUYwSzNaMXRrZGNCeDRGUjdrYlFRMUFHZ3UwRkxZbXJLY0VNc2ZXaDBRTnNQTElEMjhoTS0wMFpVaW0yd1I1QW1vTF9WQUFDR0VDVHM0eXZXRi1TVU8tNWJGdw?oc=5
-- '복면가왕' 중간 결과 공개...브로콜리, 'D.I.S.C.O'로 에너제틱한 무대 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zTVNfeTQzWlI1eVg3T3dvejVCemk2eFQwU1VpNGhPanJxVGJjTklKTWNhSFZpLVp4dWpnUHhmTUhjQkJ2YUdORjEtVlpmQWVmMGZCaFpfWUp1Qk9hU1A4MGdVTWIxdw?oc=5
-- 이지혜 딸 태리, 연예대상 무대 특혜 논란 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE5uOVlMejBpaXUyOGV6WmpJbFE3UWlfSFZyaE0xV0N0LWpJc2tNQUFLLXN1aG1YVkJFSTAtazFLVC1LLTNqUk9YTUVTUFRTYjNJMWZUREVXLXZYM0oyUzNoNWZ6Y3NTa2xiZ1c4SFYxYV9NQQ?oc=5
-- '사랑이온다' 친부모 협박 폭로에 무너진 이현범 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE54NUNxVEZHYy1rREZPdHNvVlhWQWhQM2FZZTFJNDFFOFlWOWxjSklYZzhOTHJKbVRwWGVQQXZ6Zm0yYnF4TVhJcWFha3VwMTVVQV9rN3lGVmRRWFRfNE5FQXFVYU9TOWhyRno4Y0h3?oc=5
-- '유병재♥' 찍어줬나..안유정, 데이트샷? 케이크 앞 두 손 모은 인형 미모 (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiMUNZb1ViUVVSMDRLVXRGTWtocm5iQ2d3T3RQaTBLYWx1NHpTUDV3VURjSVpCZEpSeUM0S0g2bUFZc1Q5M1B5Ui1oMm5IbG43dnJFTA?oc=5
-- 송소희, 히어로 락 페스티벌 백스테이지서 팬 향해 하트 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFBLODhfbC1uN2piN1ZydDlOZlZXLVo0RWlGejNudWdqSE5qZ0drWGRxUk95TFhHeURyeWFmWkdLMU95aG1MSEU1di13X3IxNUFUR2MwYWhjaWtULVNSdDUzUUp3NGcxZW1FNUNvemJn?oc=5
-- 레이디 카라, '기억속의 먼 그대에게'로 우아함 속 폭발적 성량 뽐내 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzYWFPWnNzaGNVYVRZMzZORW51UHNRTEtXQWgyXzdYUHRBZVdIeFBReU9QV1pRU2x4dDlsQjA0am9pTC1qQ3k4MC0wLVpUbXVMbWlqanVrb3c2ZHQyc0ZSdHk0dzJDdw?oc=5

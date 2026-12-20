@@ -1,39 +1,39 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-20 20:59 (한국 시간)
+갱신: 2026-12-20 21:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 95건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **이강인** (축구, 기사 54건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
+- **손흥민** (축구, 기사 96건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **이강인** (축구, 기사 52건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
 - **K리그** (축구, 기사 49건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **김민재** (축구, 기사 43건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
-- **김연경** (배구, 기사 21건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과
 - **V리그** (배구, 기사 20건) · 많이 다룬 방향: 경기 결과
+- **김연경** (배구, 기사 20건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과
 - **축구 대표팀** (축구, 기사 20건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상
 - **KBL** (농구, 기사 15건) · 많이 다룬 방향: 경기 결과
 - **안세영** (기타 종목, 기사 12건) · 많이 다룬 방향: 경기 결과
 - **이정현** (농구, 기사 12건) · 많이 다룬 방향: 대표팀, 경기 결과
 - **쇼트트랙** (기타 종목, 기사 10건) · 많이 다룬 방향: 경기 결과
 - **이재성** (축구, 기사 9건) · 많이 다룬 방향: 부상, 대표팀
+- **KLPGA** (골프, 기사 8건) · 많이 다룬 방향: 경기 결과
 - **김길리** (기타 종목, 기사 8건) · 많이 다룬 방향: 경기 결과
-- **KLPGA** (골프, 기사 7건) · 많이 다룬 방향: 경기 결과
 - **KBO** (야구, 기사 6건) · 많이 다룬 방향: 이적·계약, 대표팀
 
 ## 지금 스포츠 이슈
 1. **삼성화재 OK저축은행** (언론사 20곳)
    - 삼성화재, OK저축은행 3-0 완파하고 남자배구 3위 도약…여자부 정관장... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436914
+   - 삼성화재, OK저축은행 3-0 완파하고 3위 도약…여자부 정관장 부키리치... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436914
    - 남자배구 삼성화재, OK저축은행 완파하고 3위로 상승(종합) https://www.yna.co.kr/view/AKR20261220037251007?input=1195m
-   - 삼성화재, OK저축은행 완파하고 3위 도약 https://www.ytn.co.kr/_ln/0107_202612201858112430
-2. **김호령** (언론사 35곳)
+2. **김호령** (언론사 33곳)
    - [ 프로야구 ] 키움 김호령, 자필 편지로 작별 인사 "타이거즈 김호령으로... https://www.newspim.com/news/view/20261220000196
    - '4년 55억'에 김호령 품은 키움...4년 만에 지갑 연 이유는 https://www.hankookilbo.com/news/article/A2026122016190000955?did=NA
    - '홍창기 잡고 김호령 뺐겼다?"...KIA 타이거즈 엇갈린 평가 갑론을박 https://www.siminilbo.co.kr/news/newsview.php?ncode=1160303043356348
 3. **우승** (언론사 23곳)
+   - 손흥민 잡았던 팀까지 꺾고 우승!…'36번째 트로피' 뮐러에 친정팀 뮌헨... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102569
    - 손흥민 도 못 해낸 우승 하더니…뮐러, MLS 스타 선수들 향해 일침 "우리... https://www.interfootball.co.kr/news/articleView.html?idxno=701088
    - “아시안컵 우승 목표…주장은 손흥민” http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261221.22017006511
-   - '스크린 퀸' 홍현지, '시티골프' 골프존 차이나 오픈 제패…우승 상금 ... https://swtvnews.com/news/newsview.php?ncode=1065602166979678
 4. **정관장** (언론사 19곳)
    - 삼성화재, OK저축은행 3-0 완파하고 남자배구 3위 도약…여자부 정관장... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436914
+   - 삼성화재, OK저축은행 3-0 완파하고 3위 도약…여자부 정관장 부키리치... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436914
    - 서브+삼각편대 활약으로 위기 넘겼다…정관장, SOOP 3-2 잡고 3연승 질주 https://www.sportsseoul.com/news/read/1657783?ref=naver
-   - 정관장, 풀세트 접전 끝 SOOP 꺾고 3연승으로 4위 도약 https://www.donga.com/news/Sports/article/all/20261220/135234434/1
 5. **월드컵** (언론사 17곳)
    - [오피셜] "행운을 빌어, 나의 친구" 손흥민 이 월드컵 앞두고 영상 편지... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553800110
    - ‘0.01초 차 역전극’ 스켈레톤 정승기, 월드컵 2연속 우승 https://www.joongang.co.kr/article/25489170
@@ -44,8 +44,14 @@
    - 독주 없는 남자배구… 선두 경쟁 ‘춘추전국시대’ https://www.asiatoday.co.kr/kn/view.php?key=20261220010008336
 
 ## 최근 24시간 스포츠 소식
+- '세상에 이럴수가!' 한일전 완승 거뒀던 U-18 대표팀 , 일본 지역팀에는... (osen.co.kr) http://www.osen.co.kr/article/G1112925641
+- “직접 만나서 신기했다”…스케이트 꿈나무 지도 나선 최민정 (donga.com) https://www.donga.com/news/Sports/article/all/20261220/135233019/1
+- 손흥민 잡았던 팀까지 꺾고 우승!…'36번째 트로피' 뮐러에 친정팀 뮌헨... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102569
+- 홍현지 KLPGA 85개 대회서 5.8억 벌었는데…골프존 차이나 오픈 한 번 우... (golfdigest.co.kr) https://www.golfdigest.co.kr/news/articleView.html?idxno=47109
+- ‘괴물 골잡이’ 홀란, EPL 상대 모든 팀서 ‘골맛’ (segye.com) https://www.segye.com/newsView/20261220508158?OutUrl=naver
 - 종영까지 단 2회 남았다…김연경, 마지막 경기서 결국 버럭 "뭐가 겁이... (tenasia.co.kr) https://www.tenasia.co.kr/article/2026122010144
 - 삼성화재, OK저축은행 3-0 완파하고 남자배구 3위 도약…여자부 정관장... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436914
+- 삼성화재, OK저축은행 3-0 완파하고 3위 도약…여자부 정관장 부키리치... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436914
 - 서브+삼각편대 활약으로 위기 넘겼다…정관장, SOOP 3-2 잡고 3연승 질주 (sportsseoul.com) https://www.sportsseoul.com/news/read/1657783?ref=naver
 - 148년 맨유 사상 첫 여성 코치…스포츠과학 박사가 몸부터 챙긴다 (khan.co.kr) https://www.khan.co.kr/article/202612202058005
 - "반갑다 겨울아!".. 추위에 되찾은 '겨울 풍경' (jmbc.co.kr) http://www.jmbc.co.kr/news/view/70744
@@ -68,9 +74,3 @@
 - [오피셜] "행운을 빌어, 나의 친구" 손흥민 이 월드컵 앞두고 영상 편지... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553800110
 - “아시안컵 우승 목표…주장은 손흥민” (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261221.22017006511
 - '100억 FA ' 홍창기 보상선수, 대체 왜 '1할대 내야수 박민'이었을까 (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-20/202612200100116270008937
-- 정관장, '이걸 뒤집네!' 8연속 실점 충격 딛고 대반격... 부키리치·종휘... (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326839
-- 대한민국 국가대표 에이스인데…주축 선수 5명 부상 이탈에도 벤치행 전... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701086
-- '홍창기 잡고 김호령 뺐겼다?"...KIA 타이거즈 엇갈린 평가 갑론을박 (siminilbo.co.kr) https://www.siminilbo.co.kr/news/newsview.php?ncode=1160303043356348
-- ‘배스 수비’ 중책 맡았던 신동혁 “볼이 아닌 길을 봤다” () https://m.sports.naver.com/basketball/article/065/0000306565
-- [AI그래픽] 20일 KOVO 광주 SOOP-정관장전 기록, 정관장 리시브효율 8% 우... (newspim.com) https://www.newspim.com/news/view/20261220000188
-- 미친 유관력! PSG+스페인 MF 루이스, 75일 마다 한번씩 트로피 들어올렸... (sportschosun.com) https://www.sportschosun.com/football/2026-12-20/202612200100117980009049

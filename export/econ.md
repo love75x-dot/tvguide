@@ -1,10 +1,10 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-20 20:59 (한국 시간)
+갱신: 2026-12-20 21:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 33곳)
+1. **도로·교통·철도 호재** (언론사 34곳)
+   - 대구도시 철도 1호선 영천(금호) 연장 노선, ‘남측 선형 조정’으로 해... https://www.yeongnam.com/web/view.php?key=20261220023477690
+   - 경주~포항 2조 334억 원 규모 고속도로 뚫린다… 울산 연결 국도 7호선도... https://www.polinews.co.kr/news/articleView.html?idxno=751249
    - 나영조 대구 남구의원 “3차 순환 도로 서편 600m 조속 개통 해야” https://www.ksmnews.co.kr/news/view.php?idx=634155
-   - 군위군의회, 대구경북신공항 조기 착공 촉구 결의문 채택…"기다림에 지... http://www.enewstoday.co.kr/news/articleView.html?idxno=2506463
-   - 경주 숙원 광역 도로 망 2건 국가 도로 계획 나란히 입성 https://www.newsclaim.co.kr/news/articleView.html?idxno=3087748
 2. **부동산 호재** (언론사 15곳)
    - 군위군의회, 대구경북신공항 조기 착공 촉구 결의문 채택…"기다림에 지... http://www.enewstoday.co.kr/news/articleView.html?idxno=2506463
    - 장위13구역, 해제 12년 만에 재개발 …최고 39층·5971가구 http://www.inews24.com/view/9990103
@@ -17,30 +17,30 @@
    - 대구시, 2027년 주거 급여 예산 444억 원 증액…선정기준 완화·임대료 인... https://news.bbsi.co.kr/news/articleView.html?idxno=4126011
    - 휴가 대신 거리로…성탄 대목도 뒤흔든 파리 생활비 시위 http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5237368
    - 공공기관 통폐합에 인당 ‘480만원 수당 ’… 재원·형평성 논란일 듯 https://www.joongang.co.kr/article/25489190
-5. **이전** (언론사 24곳)
+5. **청와대 국회** (언론사 12곳)
+   - 李대통령 "청와대·국회도 세종 이전…전라도 퍼주기 아냐" https://news.tf.co.kr/read/ptoday/2403354.htm
+   - [속보] 이 대통령 "청와대도 국회도 세종으로 이전…전라도 퍼주기 아냐... https://www.busan.com/view/busan/view.php?code=2026122019351282862
+   - 이 대통령 "청와대도 국회도 세종으로 이전…전라도 퍼주기 아냐" https://www.busan.com/view/busan/view.php?code=2026122019351282862
+6. **이전** (언론사 23곳)
    - 李 대통령, 한은 지방 이전 예외론 거듭 일축 https://www.wolyo.co.kr/news/articleView.html?idxno=322428
    - 李대통령 "청와대·국회도 세종 이전…전라도 퍼주기 아냐" https://news.tf.co.kr/read/ptoday/2403354.htm
    - 李대통령 "공공기관 이전, 전라도 퍼주기 아냐" https://view.asiae.co.kr/article/2026122020033074114
-6. **한은** (언론사 22곳)
+7. **한은** (언론사 22곳)
    - 李 대통령, 한은 지방 이전 예외론 거듭 일축 https://www.wolyo.co.kr/news/articleView.html?idxno=322428
    - 李대통령 "청와대, 임기 안에 세종으로"…한은 이전엔 "전라도 퍼주기 ... https://www.mt.co.kr/politics/2026/12/20/2026122018444285989
    - 이 대통령 “한은 지방이전 ‘나만 빼고’ 하면 국민들 이상하게 생각할... https://weekly.khan.co.kr/article/202612202027001
-7. **반도체** (언론사 15곳)
+8. **반도체** (언론사 15곳)
    - 외인 5.7조 던져도 버틴 코스피 …개미 반도체 팔고 로봇주에 베팅 [한경... https://www.hankyung.com/article/2026121892736
    - JP모건, 미국 반도체 생산기지 확충에 합류…210억 달러 프로젝트 금융... https://www.jemin.com/news/articleView.html?idxno=853690
    - 스트레이트, '반도체 호황 속 그림자'…기흥 3라인 피해자·국회 민생 표... https://www.ppss.kr/news/articleView.html?idxno=327610
-8. **GS건설** (언론사 12곳)
+9. **GS건설** (언론사 12곳)
    - GS건설, 올해 도시정비 수주 11.2조원으로 창사 이래 최대 기록 경신 https://www.livebiz.today/news/articleView.html?idxno=207834
    - 자이 앞세운 GS건설, 올해 도시정비 수주 11조원 돌파 http://www.segyebiz.com/newsView/20261220509409?OutUrl=naver
    - GS건설, 도시정비 수주 11조원 돌파…하루 만에 2조2천억원 추가 https://www.gokorea.kr/news/articleView.html?idxno=889903
-9. **실업 급여** (언론사 7곳)
+10. **실업 급여** (언론사 7곳)
    - 실업 급여 수급자 3명 중 1명이 60세 이상…17년 새 7배 육박 https://www.kbsm.net/news/view.php?idx=546672
    - 부산 실업 급여 수급자 10명 중 3명 60세 이상(종합) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261221.22012006614
    - 고령층 실업 급여 19만명 돌파…1인당 지급액도 전체 평균 추월 https://www.globalepic.co.kr/view.php?ud=2026122017305943137cc35ccc5c_29
-10. **캄코시티 자산** (언론사 6곳)
-   - 예보, 캄코시티 자산 매각 통해 2천132억원 회수 http://www.efnews.co.kr/news/articleView.html?idxno=134941
-   - 예보, 캄코시티 자산 매각으로 2132억원 회수…14년 지연 끝 종결 https://www.gukjenews.com/news/articleView.html?idxno=3787761
-   - 예보, 캄코시티 자산 매각…14년 만에 2132억 회수(종합) https://view.asiae.co.kr/article/2026122019532164978
 
 ## 신청 마감 임박
 - "최대 24만 원 여행 지원금 혜택" 2027년 반값여행 나도 대상일까? (마감 2027-01-03) https://www.gukjenews.com/news/articleView.html?idxno=3787498
@@ -51,6 +51,13 @@
 - 버팀목 전세자금대출 기본 금리 연 1.9~3.5%…일반·청년·신혼부부 한도... (마감 2027-03-05) https://www.cbci.co.kr/news/articleView.html?idxno=637481
 
 ## 최근 24시간 소식
+- 대구도시 철도 1호선 영천(금호) 연장 노선, ‘남측 선형 조정’으로 해... (yeongnam.com) https://www.yeongnam.com/web/view.php?key=20261220023477690
+- 경주~포항 2조 334억 원 규모 고속도로 뚫린다… 울산 연결 국도 7호선도... (polinews.co.kr) https://www.polinews.co.kr/news/articleView.html?idxno=751249
+- 佛 시위 중 기물파손 '연대 배상' 법안, 2월 하원 심의 (yna.co.kr) https://www.yna.co.kr/view/AKR20261220054500081?input=1195m
+- [서학개미 생존공식] 3배 ETF, 얇은 연말 호가창에 ‘음의 복리’ 덫 (coinreaders.com) http://coinreaders.com/280098
+- 민형배 시장 “서남권의 위기, 전화위복 기회로 만들자” (seoul.co.kr) https://www.seoul.co.kr/news/society/2026/12/20/20261220500105?wlog_tag3=naver
+- 美·유럽·日 줄줄이 금리 인상…내년에도 글로벌 긴축 이어진다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01977846645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 포근한 겨울, 옆나라선 물폭탄·대흉작… 지구촌 할퀸 '슈퍼 엘니뇨' (pressian.com) https://www.pressian.com/pages/articles/2026122019082775227?utm_source=naver&utm_medium=search
 - '1박2일' 이준, 딘딘 향해 "너의 호흡도 다 읽었어"…촉 통했다 (news1.kr) https://www.news1.kr/entertain/broadcast-tv/6392967
 - 李 대통령, 한은 지방 이전 예외론 거듭 일축 (wolyo.co.kr) https://www.wolyo.co.kr/news/articleView.html?idxno=322428
 - 토허제 연장에… 전월세난 가중 우려 (segye.com) https://www.segye.com/newsView/20261220508343?OutUrl=naver
@@ -74,10 +81,3 @@
 - 이 대통령, ‘청와대 세종 안가나’ 글에 “임기 안에 옮길 것” (hani.co.kr) https://www.hani.co.kr/arti/politics/assembly/1292859.html
 - 달성군, 2027년 예산 1조 1,695억 원 확정…올해보다 1.1% 증가 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4126010
 - 2027년 실손보험료 평균 8~9% 오를 듯 (segye.com) https://www.segye.com/newsView/20261220508302?OutUrl=naver
-- 전월세 올랐는데 토허구역 연장…내년 서울-경기 ‘매물 가뭄’ 우려 (donga.com) https://www.donga.com/news/Economy/article/all/20261220/135232709/1
-- [미리보는 이데일리 신문]무역적자 청구서 내민 美…혹 떼려다 혹 붙였... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01961446645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 군위군의회, 대구경북신공항 조기 착공 촉구 결의문 채택…"기다림에 지... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2506463
-- [단독] '해체 위기' 여주FC, 에이전시 돈 받고 선수 등록…축구협회 "아... (mbn.co.kr) http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5237373
-- 예보, 캄코시티 자산 매각으로 2132억원 회수…14년 지연 끝 종결 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3787761
-- 연말 '산타랠리' 올까‥열쇠는 '외국인 수급' (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nwdesk/article/10001913_37004.html
-- 자이 앞세운 GS건설, 올해 도시정비 수주 11조원 돌파 (segyebiz.com) http://www.segyebiz.com/newsView/20261220509409?OutUrl=naver

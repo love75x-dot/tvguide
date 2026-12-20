@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T11:08:45.295243+09:00",
+ "updated": "2026-12-20T12:08:51.884975+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 184,
+   "count": 171,
    "angles": [
     "추천",
     "주의"
@@ -45,7 +45,7 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 71,
+   "count": 68,
    "angles": [
     "절약",
     "주의",
@@ -87,11 +87,23 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 20,
+   "count": 21,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "'5→10원' 전기요금 연료비 조정단가 개선 논의",
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367762",
+     "t": "2026-12-20T12:04:00+09:00",
+     "by": "smedaily.co.kr"
+    },
+    {
+     "title": "4년 넘게 묶인 전기요금 연료비 단가…상하한 확대 논의",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612200020",
+     "t": "2026-12-20T11:34:00+09:00",
+     "by": "sentv.co.kr"
+    },
     {
      "title": "4년 넘게 '5원'에 갇힌 전기요금 연료비 연동제…상하한 확대되나",
      "link": "https://www.ajunews.com/view/20261220102318697",
@@ -109,56 +121,6 @@
      "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612200010&t=NN",
      "t": "2026-12-20T09:16:00+09:00",
      "by": "wowtv.co.kr"
-    },
-    {
-     "title": "산업용 전기요금 인하 제주만 '제외'…정부, 지역별 차등요금제 도입",
-     "link": "https://www.news1.kr/local/jeju/6391761",
-     "t": "2026-12-20T09:00:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "4년째 '5원' 전기요금 연료비 조정단가 현실화 논의",
-     "link": "https://www.yna.co.kr/view/AKR20261219033100003?input=1195m",
-     "t": "2026-12-20T06:13:00+09:00",
-     "by": "yna.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "관리비",
-   "kind": "생활비·절약",
-   "count": 7,
-   "angles": [],
-   "items": [
-    {
-     "title": "전북도, 산후건강 관리비 30만 원으로 인상",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743421&ref=A",
-     "t": "2026-12-19T22:06:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "남양주시, 전국 최초 '아파트과' 만든다… 관리비 절감·노후단지 지원 ...",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=155842",
-     "t": "2026-12-18T20:40:00+09:00",
-     "by": "bizwnews.com"
-    },
-    {
-     "title": "[의정 목소리] 수원 공유킥보드 1만5500대… 관리비 는 시민 몫, 수익은 업...",
-     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1339681",
-     "t": "2026-12-17T17:00:00+09:00",
-     "by": "incheonilbo.com"
-    },
-    {
-     "title": "은행권, 직원 줄고 점포 닫아도 관리비 늘어…고정비 감축 '과제'",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1436593",
-     "t": "2026-12-17T15:30:00+09:00",
-     "by": "daily.hankooki.com"
-    },
-    {
-     "title": "[아하!] 아파트 관리비 , 무조건 적게 내는 게 좋을까?",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=759674",
-     "t": "2026-12-17T14:28:00+09:00",
-     "by": "newsprime.co.kr"
     }
    ]
   },
@@ -197,6 +159,44 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784662",
      "t": "2026-12-17T13:30:00+09:00",
      "by": "gukjenews.com"
+    }
+   ]
+  },
+  {
+   "name": "관리비",
+   "kind": "생활비·절약",
+   "count": 6,
+   "angles": [],
+   "items": [
+    {
+     "title": "전북도, 산후건강 관리비 30만 원으로 인상",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743421&ref=A",
+     "t": "2026-12-19T22:06:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "남양주시, 전국 최초 '아파트과' 만든다… 관리비 절감·노후단지 지원 ...",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=155842",
+     "t": "2026-12-18T20:40:00+09:00",
+     "by": "bizwnews.com"
+    },
+    {
+     "title": "[의정 목소리] 수원 공유킥보드 1만5500대… 관리비 는 시민 몫, 수익은 업...",
+     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1339681",
+     "t": "2026-12-17T17:00:00+09:00",
+     "by": "incheonilbo.com"
+    },
+    {
+     "title": "은행권, 직원 줄고 점포 닫아도 관리비 늘어…고정비 감축 '과제'",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1436593",
+     "t": "2026-12-17T15:30:00+09:00",
+     "by": "daily.hankooki.com"
+    },
+    {
+     "title": "[아하!] 아파트 관리비 , 무조건 적게 내는 게 좋을까?",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=759674",
+     "t": "2026-12-17T14:28:00+09:00",
+     "by": "newsprime.co.kr"
     }
    ]
   },
@@ -582,26 +582,6 @@
    ]
   },
   {
-   "name": "생활용품",
-   "kind": "주방·생활용품",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "언파운디즘 “ 생활용품 민티드, 세계 소비자 일상 바꾼다” [26년 강한소...",
-     "link": "https://it.donga.com/110162/",
-     "t": "2026-12-17T13:40:00+09:00",
-     "by": "it.donga.com"
-    },
-    {
-     "title": "새해맞이 생활용품 수요 주목…침구 세탁 부터 주거 공간 정돈까지",
-     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134262",
-     "t": "2026-12-17T11:12:00+09:00",
-     "by": "dailysmart.co.kr"
-    }
-   ]
-  },
-  {
    "name": "홈데코",
    "kind": "인테리어·가구",
    "count": 2,
@@ -786,6 +766,22 @@
      "link": "https://www.dongascience.com/news/view/81430",
      "t": "2026-12-19T08:01:00+09:00",
      "by": "dongascience.com"
+    }
+   ]
+  },
+  {
+   "name": "뽁뽁이",
+   "kind": "계절 살림",
+   "count": 1,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "뽁뽁이는 창문에 '이렇게' 붙여야 되네요…난방비 아끼려면 알아두세요...",
+     "link": "https://www.wikitree.co.kr/articles/1183487",
+     "t": "2026-12-19T21:14:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   }

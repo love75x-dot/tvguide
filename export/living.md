@@ -1,11 +1,11 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-20 11:08 (한국 시간)
+갱신: 2026-12-20 12:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 184건) · 많이 다룬 방향: 추천, 주의
-- **난방** (계절 살림, 기사 71건) · 많이 다룬 방향: 절약, 주의, 추천
-- **전기요금** (생활비·절약, 기사 20건) · 많이 다룬 방향: 절약
-- **관리비** (생활비·절약, 기사 7건)
+- **김장** (계절 살림, 기사 171건) · 많이 다룬 방향: 추천, 주의
+- **난방** (계절 살림, 기사 68건) · 많이 다룬 방향: 절약, 주의, 추천
+- **전기요금** (생활비·절약, 기사 21건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 7건)
+- **관리비** (생활비·절약, 기사 6건)
 - **보일러** (계절 살림, 기사 6건)
 - **인테리어** (인테리어·가구, 기사 6건)
 - **트리** (인테리어·가구, 기사 6건)
@@ -33,6 +33,10 @@
 - 할인행사: 블프, 넾다세일, 십일절
 
 ## 최근 리빙 소식
+- '5→10원' 전기요금 연료비 조정단가 개선 논의 (smedaily.co.kr) http://www.smedaily.co.kr/news/articleView.html?idxno=367762
+- [호주 청정에너지 경제를 가다 ①] 석탄발전 문 닫자 배터리 들어섰다…... (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261220500016
+- 4년 넘게 묶인 전기요금 연료비 단가…상하한 확대 논의 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612200020
+- 롯데마트 임직원들, 월급 끝전 모아 250가구에 따뜻한 겨울 선물 (insight.co.kr) https://www.insight.co.kr/news/586822
 - 한국도로공사 부산경남본부, 20년째 지역사회 나눔… 김장 후원금 전달 (kukinews.com) https://www.kukinews.com/article/view/kuk202612200009?mtm_campaign=naver
 - [민생 현장] 홈플러스 67개 점포 휴업 3주 넘어…직원·입점 상인·농가... (kor.theasian.asia) http://kor.theasian.asia/archives/426695
 - [포토뉴스]쌍용C&E 동해공장, 에너지 취약계층에 따뜻한 겨울나기 지원 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261220500028
@@ -49,7 +53,3 @@
 - 샤워 커튼 밑단 무게추로 욕조 안쪽에 고정 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=426132
 - 전기요금 현실화 '시동'…4년 넘게 묶인 연료비 조정단가 손질 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612200010&t=NN
 - 남해 상주중학교, 김장 김치 기부 (idomin.com) https://www.idomin.com/news/articleView.html?idxno=2022612
-- 혼수부터 나홀로 살림 까지… 가전 도 맞춤 구독 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH202612200911371OO
-- 삼성·LG, AI홈 앞세워 미 신축주택 가전 시장 공략 (sidae.com) https://www.sidae.com/article/2026121813213243549
-- 르못베이커리, 노출콘크리트 인더스트리얼 디자인 적용 카페 오픈 (segyebiz.com) http://www.segyebiz.com/newsView/20261220500397?OutUrl=naver
-- 대한건설기계안전관리원 강원영서검사소, 취약계층 난방 비 100만원 후원 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5096977

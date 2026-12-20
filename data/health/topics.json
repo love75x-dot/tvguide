@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-20T11:08:45.295243+09:00",
+ "updated": "2026-12-20T12:08:51.884975+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 28,
+   "count": 27,
    "angles": [
     "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "속 편하자고 먹은 음식이… 혈당 지수가 라면의 2배?",
+     "link": "https://www.etnews.com/20261220000053",
+     "t": "2026-12-20T12:01:00+09:00",
+     "by": "etnews.com"
+    },
     {
      "title": "당화혈색소 낮아도 안심 금물?…내분비내과 교수가 짚은 혈당 관리 의 맹...",
      "link": "https://www.newsis.com/view/NISX20261218_0003914360",
@@ -33,19 +39,13 @@
      "link": "https://kormedi.com/?p=2926611",
      "t": "2026-12-19T16:02:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "겉절이 vs 묵은지… 혈당 걱정인 사람이 먹어야 할 김치는",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802212.html",
-     "t": "2026-12-19T11:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
   {
    "name": "수면",
    "kind": "운동·생활",
-   "count": 26,
+   "count": 25,
    "angles": [
     "효능"
    ],
@@ -169,7 +169,7 @@
   {
    "name": "우유",
    "kind": "식품·제철",
-   "count": 14,
+   "count": 13,
    "angles": [
     "먹는 법",
     "효능"
@@ -204,46 +204,6 @@
      "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409816",
      "t": "2026-12-18T13:42:00+09:00",
      "by": "agrinet.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 11,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "겨울철 혈압 변동 주의…고혈압·고령자는 추위에 특히 조심",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01236566645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-20T09:09:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "겨울철 추위에 혈압 오를 수 있어…고혈압 환자 보온·혈압 확인해야",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01859766645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-19T10:20:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "고혈압과 고지혈증, 우리가 알고 있는 건강 상식은 과연 맞을까? / 삼성...",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98624",
-     "t": "2026-12-19T00:00:00+09:00",
-     "by": "aftertherain.kr"
-    },
-    {
-     "title": "고혈압·당뇨 관리 센터 20곳 신설 추진···경주·포항은 2028년 전환",
-     "link": "https://dgmbc.com/NewsArticle/878992",
-     "t": "2026-12-18T17:10:00+09:00",
-     "by": "dgmbc.com"
-    },
-    {
-     "title": "고혈압이 망막 손상시키는 원인 밝혀졌다…'엔도텔린-2'가 핵심",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632487",
-     "t": "2026-12-18T17:02:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -292,7 +252,7 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 11,
+   "count": 10,
    "angles": [
     "부작용",
     "에 좋은",
@@ -332,42 +292,81 @@
    ]
   },
   {
-   "name": "단백질",
-   "kind": "영양제",
+   "name": "걷기",
+   "kind": "운동·생활",
    "count": 9,
    "angles": [
-    "먹는 법",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "서울시민 걷기·건강생활실천율 10년 연속 1위...손목닥터 9988 효과",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125935",
+     "t": "2026-12-20T11:16:00+09:00",
+     "by": "bbsi.co.kr"
+    },
+    {
+     "title": "서울시민 건강생활실천율 10년 연속 1위… '금연·절주·걷기' 개선",
+     "link": "https://view.asiae.co.kr/article/2026122010094107525",
+     "t": "2026-12-20T11:15:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "걷기 vs 달리기, 체중 감량에 더 효과 적인 운동은?",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71600",
+     "t": "2026-12-20T11:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "[의료 연구 브리프] 대동맥판막 수술 / 만성폐쇄성폐 질환 걷기 / 헬리코...",
+     "link": "http://www.ggmedinews.com/news/articleView.html?idxno=7145",
+     "t": "2026-12-20T09:38:00+09:00",
+     "by": "ggmedinews.com"
+    },
+    {
+     "title": "혈당부터 수면· 혈압 ·기분까지… 식후 걷기의 효과 9가지",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=582191&class=27&grp=",
+     "t": "2026-12-18T19:31:00+09:00",
+     "by": "joseilbo.com"
+    }
+   ]
+  },
+  {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
     "부작용"
    ],
    "items": [
     {
-     "title": "평소 즐겨 먹는 단백질 식품은? 우울증 위험 더 낮은 사람들의 식습관",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60873",
-     "t": "2026-12-19T19:26:00+09:00",
-     "by": "weekly.chosun.com"
+     "title": "겨울철 혈압 변동 주의…고혈압·고령자는 추위에 특히 조심",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01236566645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-20T09:09:00+09:00",
+     "by": "edaily.co.kr"
     },
     {
-     "title": "고단백만 찾다 근육 놓칠라…중장년 필수 ‘단백질 선택 기준’ 2가지",
-     "link": "https://kormedi.com/?p=2927866",
-     "t": "2026-12-19T18:02:00+09:00",
-     "by": "kormedi.com"
+     "title": "겨울철 추위에 혈압 오를 수 있어…고혈압 환자 보온·혈압 확인해야",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01859766645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-19T10:20:00+09:00",
+     "by": "edaily.co.kr"
     },
     {
-     "title": "코로나19 완치 후에도 수년간 혈관에 남는 스파이크 단백질…롱코비드...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632593",
-     "t": "2026-12-18T16:52:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "고혈압과 고지혈증, 우리가 알고 있는 건강 상식은 과연 맞을까? / 삼성...",
+     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98624",
+     "t": "2026-12-19T00:00:00+09:00",
+     "by": "aftertherain.kr"
     },
     {
-     "title": "단백질 가득하고 혈관 건강에 좋다… 고기 대신 먹으면 좋은 '이 반찬'",
-     "link": "https://www.wikitree.co.kr/articles/1184276",
-     "t": "2026-12-18T10:20:00+09:00",
-     "by": "wikitree.co.kr"
+     "title": "고혈압·당뇨 관리 센터 20곳 신설 추진···경주·포항은 2028년 전환",
+     "link": "https://dgmbc.com/NewsArticle/878992",
+     "t": "2026-12-18T17:10:00+09:00",
+     "by": "dgmbc.com"
     },
     {
-     "title": "염증 관련 단백질 조각, 아밀로이드 베타 독성 키워…녹차 성분이 일부...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632420",
-     "t": "2026-12-18T08:38:00+09:00",
+     "title": "고혈압이 망막 손상시키는 원인 밝혀졌다…'엔도텔린-2'가 핵심",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632487",
+     "t": "2026-12-18T17:02:00+09:00",
      "by": "mdtoday.co.kr"
     }
    ]
@@ -452,42 +451,43 @@
    ]
   },
   {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 7,
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 8,
    "angles": [
-    "효능"
+    "먹는 법",
+    "부작용"
    ],
    "items": [
     {
-     "title": "걷기 vs 달리기, 체중 감량에 더 효과 적인 운동은?",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71600",
-     "t": "2026-12-20T11:00:00+09:00",
-     "by": "hidoc.co.kr"
+     "title": "평소 즐겨 먹는 단백질 식품은? 우울증 위험 더 낮은 사람들의 식습관",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60873",
+     "t": "2026-12-19T19:26:00+09:00",
+     "by": "weekly.chosun.com"
     },
     {
-     "title": "[의료 연구 브리프] 대동맥판막 수술 / 만성폐쇄성폐 질환 걷기 / 헬리코...",
-     "link": "http://www.ggmedinews.com/news/articleView.html?idxno=7145",
-     "t": "2026-12-20T09:38:00+09:00",
-     "by": "ggmedinews.com"
+     "title": "고단백만 찾다 근육 놓칠라…중장년 필수 ‘단백질 선택 기준’ 2가지",
+     "link": "https://kormedi.com/?p=2927866",
+     "t": "2026-12-19T18:02:00+09:00",
+     "by": "kormedi.com"
     },
     {
-     "title": "혈당부터 수면· 혈압 ·기분까지… 식후 걷기의 효과 9가지",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=582191&class=27&grp=",
-     "t": "2026-12-18T19:31:00+09:00",
-     "by": "joseilbo.com"
-    },
-    {
-     "title": "나이 들어도 뇌 건강 지키려면…걷기만큼 중요한 '근력운동'",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632419",
-     "t": "2026-12-18T08:38:00+09:00",
+     "title": "코로나19 완치 후에도 수년간 혈관에 남는 스파이크 단백질…롱코비드...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632593",
+     "t": "2026-12-18T16:52:00+09:00",
      "by": "mdtoday.co.kr"
     },
     {
-     "title": "[2026년 지역사회건강조사 결과] 걷기 늘고 음주 줄었지만 비만 증가",
-     "link": "https://www.naeil.com/news/read/612811?ref=naver",
-     "t": "2026-12-18T08:20:00+09:00",
-     "by": "naeil.com"
+     "title": "단백질 가득하고 혈관 건강에 좋다… 고기 대신 먹으면 좋은 '이 반찬'",
+     "link": "https://www.wikitree.co.kr/articles/1184276",
+     "t": "2026-12-18T10:20:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "염증 관련 단백질 조각, 아밀로이드 베타 독성 키워…녹차 성분이 일부...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632420",
+     "t": "2026-12-18T08:38:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -529,46 +529,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632239",
      "t": "2026-12-17T15:00:00+09:00",
      "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "코로나",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "코로나19 완치 후에도 수년간 혈관에 남는 스파이크 단백질…롱코비드...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632593",
-     "t": "2026-12-18T16:52:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "이달희 의원, 코로나19 예방 접종 피해보상위원 정원 2배 확대 법안 발의",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891262",
-     "t": "2026-12-18T15:40:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "野이달희, 코로나19 예방 접종 피해보상 특별법 개정안 발의",
-     "link": "https://www.safetynews.co.kr/news/articleView.html?idxno=252208",
-     "t": "2026-12-18T11:30:00+09:00",
-     "by": "safetynews.co.kr"
-    },
-    {
-     "title": "한국화이자·HK이노엔, 먹는 코로나 치료제 '팍스로비드' 국내 공동 판매...",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=243775",
-     "t": "2026-12-17T11:30:00+09:00",
-     "by": "rapportian.com"
-    },
-    {
-     "title": "화이자, 먹는 코로나19 치료제 HK이노엔과 공동판매",
-     "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81788",
-     "t": "2026-12-17T11:16:00+09:00",
-     "by": "hitnews.co.kr"
     }
    ]
   },
@@ -692,6 +652,34 @@
      "link": "http://www.inews24.com/view/2038473",
      "t": "2026-12-17T14:13:00+09:00",
      "by": "inews24.com"
+    }
+   ]
+  },
+  {
+   "name": "코로나",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "코로나19 완치 후에도 수년간 혈관에 남는 스파이크 단백질…롱코비드...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632593",
+     "t": "2026-12-18T16:52:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "이달희 의원, 코로나19 예방 접종 피해보상위원 정원 2배 확대 법안 발의",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891262",
+     "t": "2026-12-18T15:40:00+09:00",
+     "by": "getnews.co.kr"
+    },
+    {
+     "title": "野이달희, 코로나19 예방 접종 피해보상 특별법 개정안 발의",
+     "link": "https://www.safetynews.co.kr/news/articleView.html?idxno=252208",
+     "t": "2026-12-18T11:30:00+09:00",
+     "by": "safetynews.co.kr"
     }
    ]
   },

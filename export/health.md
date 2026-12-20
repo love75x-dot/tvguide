@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-20 22:10 (한국 시간)
+갱신: 2026-12-20 23:11 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **수면** (운동·생활, 기사 24건) · 많이 다룬 방향: 효능
 - **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 에 좋은
@@ -18,6 +18,10 @@
 - **견과류** (식품·제철, 기사 3건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법, 효능
 
 ## 최근 24시간 건강 소식
+- [BOOK소리] 스스로 관리 하는 힘을 길러 줄 단계별 당뇨병 수업 (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60498
+- 겨울 창가 햇살만으론 부족하다, 비타민 D는 '먹는 양'까지 봐야 한다 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853736
+- 젊은 대장암의 경고, ‘배고픈 장’을 위한 식이섬유[정세연의 음식처방... (donga.com) https://www.donga.com/news/Opinion/article/all/20261220/135234779/2
+- 서울시립대, 바다거북 화학물질 위험 예측 (naeil.com) https://www.naeil.com/news/read/613039?ref=naver
 - “감기 독감엔 비타민 C 한 움큼?”⋯고용량 메가도스, 신장엔 ‘독’? (kormedi.com) https://kormedi.com/?p=2927503
 - 광주도시공사, 건설현장 한랭질환 예방 캠페인 및 방한물품 지원 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=520730
 - 가스公 '이주영 효과 '…정관장 징크스 깼다 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=568953
@@ -44,7 +48,3 @@
 - 합천군보건소 '뇌졸중 바로알기' 건강강좌 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501742
 - 사천시보건소, 질병관리청장 표창…당뇨병 합병증 검사율 높여 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501752
 - LG생활 건강 '피지오겔', 12월 관심도 급등...겨울 보습크림 '재구매' 후... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612201657528710d0a8833aad_23
-- 전남광주 서구, 체력인증센터 최우수·영양플러스사업 우수기관 선정 (gj.newdaily.co.kr) https://gj.newdaily.co.kr/site/data/html/2026/12/19/2026121950036.html
-- 구미시, '건강한 일터' 5개 사업장 인증…근로자 건강 지킨다 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=734650
-- 스템메디케어, 차세대 치료제 상용화 길 열었다 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1118801
-- 안동시, 경북 유일 자살 예방 우수 지방정부 선정…특교세 5000만원 확보 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094968

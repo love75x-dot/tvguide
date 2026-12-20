@@ -1,9 +1,9 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-20 22:10 (한국 시간)
+갱신: 2026-12-20 23:11 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 148건) · 많이 다룬 방향: 추천, 주의
-- **난방** (계절 살림, 기사 54건) · 많이 다룬 방향: 절약, 추천, 주의
-- **전기요금** (생활비·절약, 기사 22건) · 많이 다룬 방향: 절약
+- **김장** (계절 살림, 기사 147건) · 많이 다룬 방향: 추천, 주의
+- **난방** (계절 살림, 기사 57건) · 많이 다룬 방향: 절약, 추천, 주의
+- **전기요금** (생활비·절약, 기사 21건) · 많이 다룬 방향: 절약
 - **트리** (인테리어·가구, 기사 7건)
 - **곰팡이** (청소·세탁, 기사 6건) · 많이 다룬 방향: 방법, 주의
 - **난방비** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약, 추천
@@ -33,6 +33,11 @@
 - 할인행사: 블프, 넾다세일, 십일절
 
 ## 최근 리빙 소식
+- 농축산농가 보온관리… 난방 비*병해 이중고 (knn.co.kr) https://news.knn.co.kr/news/article/196032
+- 박경혜, '문짝 와르르' 14평 새 집 하자 논란에…집주인 직접 두둔 "너무... (xportsnews.com) https://www.xportsnews.com/article/2230626
+- 한국수력원자력, 에너지 취약계층 난방 지원·주거환경 개선 확대 (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2420671
+- 박경혜, 논란의 ‘하자투성이’ 성북구 집 월세 공개…“61만원, 운 좋았... (isplus.com) https://isplus.com/article/view/isp202612200100
+- 아성다이소, 강원 삼척 도계 탄광촌 취약계층·지역아동센터에 난방 연료... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3173708
 - [위키꿀팁] 옷장 뒤 벽에 '휴지' 대 보세요… 곰팡이 전에 젖은 곳이 보입... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184858
 - '계란판 뚜껑'을 가위로 잘라보세요…살림꾼이 안 버리는 이유가 있네요... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184090
 - 원광대병원, 저소득층 등 김장 김치 3,700kg 전달 (jtv.co.kr) https://jtv.co.kr/news/article.php?id=72784
@@ -48,8 +53,3 @@
 - 병원비는 후불로, 지하철 냉방은 AI가, 유실물은 집으로…행정의 고정관... (seoul.co.kr) https://www.seoul.co.kr/news/society/2026/12/20/20261220500101?wlog_tag3=naver
 - 보이면 바로 집어야한다…다이소서 3000원으로 청소 쉬워지는 '인기 상... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184835
 - 롯데이네오스화학, 사랑의 김장 김치 나눔 (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=397224
-- 땅끝 월동배추로 담근 김장 김치의 맛과 정 (jndn.com) http://www.jndn.com/article.php?aid=1797759735445329130
-- 송파구, 어린이집과 가정 '영아 존중 보육·양육 우수사례' 시상식 개최 (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=325429
-- 익산소방서, 겨울철 화목보일러 화재예방 안전수칙 준수 당부 (sjbnews.com) https://sjbnews.com/news/news.php?number=895857
-- 광주수피아여고, 사랑의 김장 나눔 행사 (jndn.com) http://www.jndn.com/article.php?aid=1797758762445306011
-- 전기요금 차등제 ‘거꾸로 설계’ 논란… 입법조사처 “제도 보완 필요... (kmib.co.kr) https://www.kmib.co.kr/article/20261220501038

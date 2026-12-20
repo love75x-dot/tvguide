@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-20T22:10:51.589229+09:00",
+ "updated": "2026-12-20T23:11:01.328889+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 34,
+   "count": 35,
    "items": [
+    {
+     "title": "산업인력공단 \"8만839명 구인·구직자 개인정보 유출 \"…아이디·성명 등...",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=207837",
+     "t": "2026-12-20T22:50:00+09:00",
+     "by": "livebiz.today"
+    },
     {
      "title": "한국수력원자력 해킹 에 임직원 1만7천 명 개인정보 유출 …원전 제어망은...",
      "link": "https://www.wikitree.co.kr/articles/1184857",
@@ -28,19 +34,25 @@
      "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248782",
      "t": "2026-12-20T21:32:00+09:00",
      "by": "safetimes.co.kr"
-    },
-    {
-     "title": "산업인력공단 NCS 홈페이지 해킹 …8만명 개인정보 유출",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01987686645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-20T21:26:00+09:00",
-     "by": "edaily.co.kr"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 60,
+   "count": 61,
    "items": [
+    {
+     "title": "한수원 해킹 닷새 뒤 인지…임직원 1만6993명 이름·사번 유출",
+     "link": "https://www.news1.kr/economy/env-policy/6392980",
+     "t": "2026-12-20T22:27:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "한수원, 웹 페이지 해킹 공격에 '1만 7천명 직원 개인 정보 유출 '",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=207836",
+     "t": "2026-12-20T22:22:00+09:00",
+     "by": "livebiz.today"
+    },
     {
      "title": "한국수력원자력 해킹 에 임직원 1만7천 명 개인정보 유출 …원전 제어망은...",
      "link": "https://www.wikitree.co.kr/articles/1184857",
@@ -58,18 +70,6 @@
      "link": "https://www.electimes.com/news/articleView.html?idxno=376317",
      "t": "2026-12-20T21:52:00+09:00",
      "by": "electimes.com"
-    },
-    {
-     "title": "산업인력공단 NCS 누리집 해킹 …8만 839명 개인정보 유출",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901786&plink=ORI&cooper=NAVER",
-     "t": "2026-12-20T21:45:00+09:00",
-     "by": "sbs.co.kr"
-    },
-    {
-     "title": "산업인력공단 NCS 홈피 해킹 … 8만839명 이름·주소·전화번호 등 유출",
-     "link": "https://www.hankookilbo.com/news/article/A2026122021090004988?did=NA",
-     "t": "2026-12-20T21:37:00+09:00",
-     "by": "hankookilbo.com"
     }
    ]
   },

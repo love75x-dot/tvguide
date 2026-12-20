@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:07:14.610768+09:00",
+ "updated": "2026-12-20T16:08:47.903406+09:00",
  "hot": [
   {
    "name": "싼타페",
@@ -12,16 +12,8 @@
    ]
   },
   {
-   "name": "아이오닉 3",
-   "count": 17,
-   "prev": 0,
-   "rise": 31,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "사이버트럭",
-   "count": 14,
+   "count": 17,
    "prev": 0,
    "rise": 3,
    "moto": false,
@@ -30,9 +22,17 @@
    ]
   },
   {
-   "name": "셀토스",
-   "count": 10,
+   "name": "아이오닉 3",
+   "count": 12,
    "prev": 5,
+   "rise": 31,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "셀토스",
+   "count": 8,
+   "prev": 7,
    "rise": -4,
    "moto": false,
    "why": [
@@ -48,22 +48,22 @@
    "why": []
   },
   {
-   "name": "G80",
-   "count": 5,
-   "prev": 0,
-   "rise": 42,
-   "moto": false,
-   "why": [
-    "출시"
-   ]
-  },
-  {
    "name": "쏘렌토",
    "count": 4,
    "prev": 0,
    "rise": 3,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "G80",
+   "count": 4,
+   "prev": 1,
+   "rise": 42,
+   "moto": false,
+   "why": [
+    "출시"
+   ]
   },
   {
    "name": "모델 Y",

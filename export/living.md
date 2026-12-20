@@ -1,21 +1,21 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-20 15:07 (한국 시간)
+갱신: 2026-12-20 16:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 158건) · 많이 다룬 방향: 추천, 주의
+- **김장** (계절 살림, 기사 153건) · 많이 다룬 방향: 추천, 주의
 - **난방** (계절 살림, 기사 63건) · 많이 다룬 방향: 절약, 주의, 추천
-- **전기요금** (생활비·절약, 기사 25건) · 많이 다룬 방향: 절약
+- **전기요금** (생활비·절약, 기사 24건) · 많이 다룬 방향: 절약
 - **보일러** (계절 살림, 기사 6건)
 - **곰팡이** (청소·세탁, 기사 5건) · 많이 다룬 방향: 주의
 - **인테리어** (인테리어·가구, 기사 5건)
 - **트리** (인테리어·가구, 기사 5건)
 - **할인** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약, 추천
-- **관리비** (생활비·절약, 기사 4건)
 - **난방비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약
+- **관리비** (생활비·절약, 기사 3건)
 - **커튼** (인테리어·가구, 기사 3건) · 많이 다룬 방향: 방법, 주의
 - **가습기** (계절 살림, 기사 2건)
 - **동파** (계절 살림, 기사 2건)
-- **먼지** (청소·세탁, 기사 2건)
 - **생활비** (생활비·절약, 기사 2건) · 많이 다룬 방향: 방법
+- **세제** (청소·세탁, 기사 2건)
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **유모차** (출산·육아) 클릭 ▲85% · 블로그 후기 1762822
@@ -33,6 +33,11 @@
 - 할인행사: 블프, 넾다세일, 십일절
 
 ## 최근 리빙 소식
+- 박상웅 의원·봉사자들, 난방 취약 가구에 연탄 2000여 장 전달 (idomin.com) https://www.idomin.com/news/articleView.html?idxno=2022666
+- 경북개발공사·경북적십자사, 취약계층 800가구에 김장 김치 나눔 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=568883
+- 석적읍 지역사회보장협의체, 김장 나눔·산타릴레이로 이웃사랑 실천 (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=565191
+- 충북여고, 8년째 김장 나눔 (dynews.co.kr) https://www.dynews.co.kr/news/articleView.html?idxno=879195
+- 포항시 두호동, 난방 취약계층 20가구에 온열찜질기 지원 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5097253
 - 정지선 셰프, 12월 21일 GS홈쇼핑서 킴스쿡 '이클립스' 소개 (gosiweek.com) https://www.gosiweek.com/article/1065577207239914
 - 초록우산 경북본부·한화시스템 구미사업장, '온(溫)세상 김장 나눔' 후... (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=565137
 - 울진군, 소규모수도시설 전기 ·통신 요금 지원 (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=565089
@@ -48,8 +53,3 @@
 - 4년째 묶인 전기요금 연료비 조정단가 논의 (yna.co.kr) https://www.yna.co.kr/view/PYH20261220053900013?input=1196m
 - 경남도 김장 용 식재료 점검…식품위생 위반업체 3곳 적발 (idomin.com) https://www.idomin.com/news/articleView.html?idxno=2022656
 - 광주수피아여고, 김장 으로 잇는 ‘세대 간 따뜻한 정’ (geconomy.co.kr) https://www.geconomy.co.kr/news/article.html?no=327072
-- 김민재 이적으로 3억원 번 한수원…경기장 누비는 에너지 공기업[세종백... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10975070?ref=naver
-- 광복회 대구지부, 독립유공자 후손 위한 김장 나눔 (imaeil.com) https://www.imaeil.com/page/view/2026122013431368873
-- 플라스틱처럼 재활용품인 줄 알았는데…다 쓴 고무장갑, 이렇게 버려야... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184375
-- 유통 김장 용 재료에서 기준치 5.4배 잔류농약 검출 (knnews.co.kr) https://www.knnews.co.kr/news/articleView.php?idxno=1557854
-- 단양장애인복지관, 저소득 장애인 독거 어르신 20가정에 김장 김치 전달 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=943300

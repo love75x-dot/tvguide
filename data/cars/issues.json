@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-20T09:47:35.337032+09:00",
+ "updated": "2026-12-20T10:10:57.958871+09:00",
  "car": [
   {
    "name": "현대차그룹 새만금",
-   "count": 28,
+   "count": 27,
    "items": [
     {
      "title": "현대차그룹 새만금 AI 데이터센터 투자 10조원으로 확대…내년 3월 착공...",
@@ -34,42 +34,6 @@
      "link": "http://www.dailypop.kr/news/articleView.html?idxno=106030",
      "t": "2026-12-19T10:30:00+09:00",
      "by": "dailypop.kr"
-    }
-   ]
-  },
-  {
-   "name": "투자",
-   "count": 35,
-   "items": [
-    {
-     "title": "현대차그룹 새만금 AI 데이터센터 투자 10조원으로 확대…내년 3월 착공...",
-     "link": "https://www.ekn.kr/web/view.php?key=20261218025125516",
-     "t": "2026-12-20T09:00:00+09:00",
-     "by": "ekn.kr"
-    },
-    {
-     "title": "호남 438만평 산단 확정·삼성 美 130조 추가 투자… AI 공급망 쟁탈전 ...",
-     "link": "https://www.ddaily.co.kr/page/view/2026121919484855898",
-     "t": "2026-12-20T08:54:00+09:00",
-     "by": "ddaily.co.kr"
-    },
-    {
-     "title": "현대차 새만금 10조 투자 본격화… AI데이터센터 내년 3월 착공",
-     "link": "http://www.jeollailbo.com/news/articleView.html?idxno=820304",
-     "t": "2026-12-20T08:34:00+09:00",
-     "by": "jeollailbo.com"
-    },
-    {
-     "title": "현대 차 정의선, 체코 전기차 생산 둔화에도 1조대 투자…유럽 전동화 '...",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095546",
-     "t": "2026-12-20T07:10:00+09:00",
-     "by": "shinailbo.co.kr"
-    },
-    {
-     "title": "‘반도체 폭등’이 쏘아 올린 청구서… 소프트뱅크, 주권 AI로 투자 확대",
-     "link": "https://www.g-enews.com/view.php?ud=2026121917352167330c8c1c064d_1",
-     "t": "2026-12-20T06:06:00+09:00",
-     "by": "g-enews.com"
     }
    ]
   },
@@ -110,9 +74,63 @@
    ]
   },
   {
-   "name": "자율주행",
-   "count": 20,
+   "name": "투자",
+   "count": 34,
    "items": [
+    {
+     "title": "현대차그룹 새만금 AI 데이터센터 투자 10조원으로 확대…내년 3월 착공...",
+     "link": "https://www.ekn.kr/web/view.php?key=20261218025125516",
+     "t": "2026-12-20T09:00:00+09:00",
+     "by": "ekn.kr"
+    },
+    {
+     "title": "호남 438만평 산단 확정·삼성 美 130조 추가 투자… AI 공급망 쟁탈전 ...",
+     "link": "https://www.ddaily.co.kr/page/view/2026121919484855898",
+     "t": "2026-12-20T08:54:00+09:00",
+     "by": "ddaily.co.kr"
+    },
+    {
+     "title": "현대차 새만금 10조 투자 본격화… AI데이터센터 내년 3월 착공",
+     "link": "http://www.jeollailbo.com/news/articleView.html?idxno=820304",
+     "t": "2026-12-20T08:34:00+09:00",
+     "by": "jeollailbo.com"
+    },
+    {
+     "title": "현대 차 정의선, 체코 전기차 생산 둔화에도 1조대 투자…유럽 전동화 '...",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095546",
+     "t": "2026-12-20T07:10:00+09:00",
+     "by": "shinailbo.co.kr"
+    },
+    {
+     "title": "‘반도체 폭등’이 쏘아 올린 청구서… 소프트뱅크, 주권 AI로 투자 확대",
+     "link": "https://www.g-enews.com/view.php?ud=2026121917352167330c8c1c064d_1",
+     "t": "2026-12-20T06:06:00+09:00",
+     "by": "g-enews.com"
+    }
+   ]
+  },
+  {
+   "name": "자율주행",
+   "count": 21,
+   "items": [
+    {
+     "title": "휴머노이드 '눈·손'부터 자율주행 '두뇌'까지…LG이노텍, CES서 신기술 ...",
+     "link": "https://www.ajunews.com/view/20261220100257643",
+     "t": "2026-12-20T10:12:00+09:00",
+     "by": "ajunews.com"
+    },
+    {
+     "title": "LG이노텍, CES 2027서 로봇 손· 자율주행 센서 통합 모듈 첫 공개",
+     "link": "https://biz.chosun.com/it-science/ict/2026/12/20/523E44QDAVFT7A62ZDZV4H3FDM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-20T09:58:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "LG이노텍, CES 2027서 로봇· 자율주행 솔루션 공개…피지컬 AI 공략",
+     "link": "https://www.viva100.com/article/20261220500163",
+     "t": "2026-12-20T09:52:00+09:00",
+     "by": "viva100.com"
+    },
     {
      "title": "LG이노텍, CES 2027서 피지컬 AI 솔루션 공개…로봇· 자율주행 공략",
      "link": "https://www.etoday.co.kr/news/view/2663032",
@@ -124,30 +142,12 @@
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=889684",
      "t": "2026-12-20T09:00:00+09:00",
      "by": "gokorea.kr"
-    },
-    {
-     "title": "현대차·기아, 광주에 자율주행 실증차량 200대 공급…레벨4 기술 검증 ...",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=332301",
-     "t": "2026-12-20T08:24:00+09:00",
-     "by": "thepublic.kr"
-    },
-    {
-     "title": "테슬라 감독형 자율주행 EU 승인 임박… 국내 중국산 적용은 별도 인증",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612180157",
-     "t": "2026-12-20T08:02:00+09:00",
-     "by": "sentv.co.kr"
-    },
-    {
-     "title": "현대모비스 5%대 상승… 자율주행 주 대체로 혼조",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637838",
-     "t": "2026-12-20T06:46:00+09:00",
-     "by": "cbci.co.kr"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 21,
+   "count": 20,
    "items": [
     {
      "title": "국내 소비자 10명 중 7명 “전기차는 테슬라”",
@@ -183,8 +183,20 @@
   },
   {
    "name": "로봇",
-   "count": 21,
+   "count": 20,
    "items": [
+    {
+     "title": "LG이노텍, CES 2027서 로봇 손· 자율주행 센서 통합 모듈 첫 공개",
+     "link": "https://biz.chosun.com/it-science/ict/2026/12/20/523E44QDAVFT7A62ZDZV4H3FDM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-20T09:58:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "LG이노텍, CES 2027서 로봇· 자율주행 솔루션 공개…피지컬 AI 공략",
+     "link": "https://www.viva100.com/article/20261220500163",
+     "t": "2026-12-20T09:52:00+09:00",
+     "by": "viva100.com"
+    },
     {
      "title": "아파트 배달 갈등…정부·업계 '로봇·픽업존' 해법 찾는다",
      "link": "http://www.newstomato.com/ReadNews.aspx?no=1324804&inflow=N",
@@ -202,18 +214,6 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=01243126645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-20T09:21:00+09:00",
      "by": "edaily.co.kr"
-    },
-    {
-     "title": "LG이노텍, CES 2027서 피지컬 AI 솔루션 공개…로봇· 자율주행 공략",
-     "link": "https://www.etoday.co.kr/news/view/2663032",
-     "t": "2026-12-20T09:20:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "[로봇 시장 결산] 55만원부터 9억원까지 로봇 양산 '밀물'...다음 무대는...",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=2026121815125915550ecbf9426b_23",
-     "t": "2026-12-20T09:02:00+09:00",
-     "by": "thebigdata.co.kr"
     }
    ]
   }

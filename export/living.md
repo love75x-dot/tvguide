@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-20 09:47 (한국 시간)
+갱신: 2026-12-20 10:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 187건) · 많이 다룬 방향: 추천, 주의
+- **김장** (계절 살림, 기사 186건) · 많이 다룬 방향: 추천, 주의
 - **난방** (계절 살림, 기사 73건) · 많이 다룬 방향: 절약, 주의, 추천
 - **전기요금** (생활비·절약, 기사 19건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 8건)
@@ -33,6 +33,9 @@
 - 할인행사: 블프, 넾다세일, 십일절
 
 ## 최근 리빙 소식
+- 얇은 이불 두 장, 똑딱단추로 한 채처럼 고정 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=426159
+- '새신랑' 장동윤, 꽃무늬 조끼에 일바지까지.. 김장 삼매경 (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-20/202612200100114280008807
+- 월급 끝전 모아 이웃에 온기…롯데마트, 취약계층 250가구 지원 (etnews.com) https://www.etnews.com/20261220000033
 - 이순식 김천시의원, 집합건물 관리 감독 조례안 대표발의 (kbmaeil.com) https://www.kbmaeil.com/article/20261220500059
 - [나눔 트렌드] 광주 살레여중 학생들, 김장 김치 150㎏·목도리 기부로 이... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158572
 - [기획특집] "유승우 기자의 대한민국 "K-명인·명품" 릴레이 시리즈② "... (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326279
@@ -50,6 +53,3 @@
 - [호주 에너지전환] ① 대정전 딛고 재생에너지 100% 향하는 남호주 (yna.co.kr) https://www.yna.co.kr/view/AKR20261217000500002?input=1195m
 - 산업용 전기요금 인하 제주만 '제외'…정부, 지역별 차등요금제 도입 (news1.kr) https://www.news1.kr/local/jeju/6391761
 - [호주 에너지 전환 리포트]① 석탄 대신 태양·바람으로 전력 75% 채운 남... (biz.chosun.com) https://biz.chosun.com/policy/policy_sub/2026/12/20/6C25YW433RAZNCUFOWCP5BTKLY/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 1~2인 가구 증가에 달라지는 주거 트렌드…'힐스테이트 고덕엘리스트' ... (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075637
-- 청도제일교회, 화양읍 저소득층 10가구에 난방 비 500만 원 지원 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3786972
-- 물때 가득한 유리컵에 '이 액체' 부어 보세요… 살림 고수들도 어떻게 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183714

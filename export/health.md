@@ -1,23 +1,28 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-20 09:47 (한국 시간)
+갱신: 2026-12-20 10:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 29건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **수면** (운동·생활, 기사 26건) · 많이 다룬 방향: 효능
 - **독감** (질환·증상, 기사 19건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **우유** (식품·제철, 기사 16건) · 많이 다룬 방향: 먹는 법, 효능
-- **다이어트** (운동·생활, 기사 13건) · 많이 다룬 방향: 효능, 에 좋은, 먹는 법
+- **다이어트** (운동·생활, 기사 12건) · 많이 다룬 방향: 효능, 에 좋은, 먹는 법
 - **고혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용
 - **당뇨** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **단백질** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법, 부작용
-- **감기** (질환·증상, 기사 9건)
 - **치매** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은, 부작용
+- **감기** (질환·증상, 기사 8건)
 - **걷기** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
 - **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법
 - **코로나** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은
 - **콜레스테롤** (질환·증상, 기사 5건) · 많이 다룬 방향: 먹는 법
 
 ## 최근 24시간 건강 소식
+- 과체중 아이 '충동 억제력' 높이는 운동 …1순위는 '공놀이' (k-health.com) https://www.k-health.com/news/articleView.html?idxno=102970
+- 나이 들수록 중요한 방광 건강 …자주 먹으면 좋은 식품은? (kormedi.com) https://kormedi.com/?p=2927909
+- 구로구, 방문건강관리사업 우수기관 선정…서울시장 표창 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5097054
+- [100세건강] 국가암검진만 받으면 될까…40대가 챙길 검사들은 (news1.kr) https://www.news1.kr/bio/welfare-medical/6391364
+- 대전보건환경연구원 "지역 급식소·외식업소 납품 수산물 수은 검사…모... (chungnamilbo.co.kr) http://www.chungnamilbo.co.kr/news/articleView.html?idxno=927849
 - [의료 연구 브리프] 대동맥판막 수술 / 만성폐쇄성폐 질환 걷기 / 헬리코... (ggmedinews.com) http://www.ggmedinews.com/news/articleView.html?idxno=7145
 - 경기도, 응급의료 심포지엄 개최… 고위험 산모 이송 개선 방안 논의 (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158556
 - [제약 ESG 코드] GC녹십자, 치료 넘어 환자 삶까지…본업 연계 사회공헌... (g-enews.com) https://www.g-enews.com/view.php?ud=202612171615421663b065b72042_1
@@ -43,8 +48,3 @@
 - 겨울이면 꼭 먹는 건데…이마트서 3kg짜리 1박스당 7000원 할인해 난리 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184053
 - [건강꿀팁] 겨울 '동상'·동창 증상, 병원에 가야 하는 기준과 위험 신호 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184718
 - 구로구, 서울시 방문건강관리사업 '우수기관' 선정 서울시장 표창 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2033132
-- 주방 필수품 알루미늄 포일…건강 위해 4가지 음식에는 쓰지 마세요 (khan.co.kr) https://www.khan.co.kr/article/202612200700001
-- 사람 소변으로 키운 상추·토마토, 먹어도 괜찮을까?... 뜻밖의 연구 결... (etnews.com) https://www.etnews.com/20261218000309
-- [멍냥멍냥 건강 백과] 우리 집 고양이는 ‘외계인’… 스트레스 받으면... (donga.com) https://www.donga.com/news/It/article/all/20261219/135229102/1
-- 당화혈색소 낮아도 안심 금물?…내분비내과 교수가 짚은 혈당 관리 의 맹... (newsis.com) https://www.newsis.com/view/NISX20261218_0003914360
-- 속 편하자고 먹었는데…라면보다 혈당지수 높은 ‘의외의 음식 ’ (segye.com) https://www.segye.com/newsView/20261220500627?OutUrl=naver

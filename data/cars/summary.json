@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-20T19:10:54.778648+09:00",
+ "updated": "2026-12-20T20:08:42.184802+09:00",
  "hot": [
+  {
+   "name": "싼타페",
+   "count": 18,
+   "prev": 30,
+   "rise": 75,
+   "moto": false,
+   "why": [
+    "사전계약"
+   ]
+  },
   {
    "name": "사이버트럭",
    "count": 17,
@@ -9,16 +19,6 @@
    "moto": false,
    "why": [
     "중고차 시세"
-   ]
-  },
-  {
-   "name": "싼타페",
-   "count": 17,
-   "prev": 30,
-   "rise": 75,
-   "moto": false,
-   "why": [
-    "사전계약"
    ]
   },
   {
@@ -31,25 +31,9 @@
   },
   {
    "name": "셀토스",
-   "count": 5,
-   "prev": 11,
+   "count": 4,
+   "prev": 12,
    "rise": -4,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "쏘렌토",
-   "count": 4,
-   "prev": 0,
-   "rise": 3,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "아이오닉 3",
-   "count": 4,
-   "prev": 13,
-   "rise": 31,
    "moto": false,
    "why": []
   },
@@ -64,10 +48,26 @@
    ]
   },
   {
+   "name": "쏘렌토",
+   "count": 3,
+   "prev": 1,
+   "rise": 3,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "모델 Y",
    "count": 3,
    "prev": 3,
    "rise": -7,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "아이오닉 3",
+   "count": 3,
+   "prev": 14,
+   "rise": 31,
    "moto": false,
    "why": []
   },

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-20 19:10 (한국 시간)
+갱신: 2026-12-20 20:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **수면** (운동·생활, 기사 23건) · 많이 다룬 방향: 효능
@@ -12,12 +12,15 @@
 - **감기** (질환·증상, 기사 7건)
 - **당뇨** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **단백질** (영양제, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용, 먹는 법
-- **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
+- **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 부작용
 - **우울증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법
 - **코로나** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은
 - **견과류** (식품·제철, 기사 3건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법, 효능
 
 ## 최근 24시간 건강 소식
+- 안경과 렌즈 너머의 진짜 눈 건강 - 안구건조증에서 황반변성까지, 최신... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158387
+- 대구지방보훈청·한국 건강 관리협회 대구지부, 보훈가족 겨울 이불 전달 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4126003
+- [메디칼럼] 항노화를 위한 메포츠 ‘처방’ (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20261221.22022008117
 - 김천시의회, 환경오염 취약지역 주민 건강 연구 본격화 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=734688
 - 아침에 중년 부부가 함께 먹는 달걀+방울토마토…몸에 생기는 변화는? (kormedi.com) https://kormedi.com/?p=2927987
 - [연말 건강 관리] 잦은 모임 피로 쌓이는 연말…술잔은 줄이고 건강 은 채... (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1797759600806507025
@@ -45,6 +48,3 @@
 - 위암 유발 헬리코박터균, 면역항암제 효과 낮춘다 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612201647003?pt=nv
 - 광주도시공사, 건설현장 근로자 한랭질환 예방 캠페인 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000095439
 - 고령화에도 뇌졸중 치료 성과 개선 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612201645003?pt=nv
-- 술 한두 잔은 건강에 좋다?…연말 음주와 간 건강에 대한 오해 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202612200909019073de3f0aa1be_7
-- [따뜻한 진료실] 암 치료 후 회복을 돕는 '파이토케미컬' (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094937
-- 어제 술 마셨다면 오늘 사우나는 금물…혈압 뚝·심장 부담 [헬스픽] (seoul.co.kr) https://www.seoul.co.kr/news/life/health-news/2026/12/20/20261220500074?wlog_tag3=naver

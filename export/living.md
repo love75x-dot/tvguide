@@ -1,9 +1,9 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-20 19:10 (한국 시간)
+갱신: 2026-12-20 20:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 152건) · 많이 다룬 방향: 추천, 주의
-- **난방** (계절 살림, 기사 54건) · 많이 다룬 방향: 절약, 추천, 주의
-- **전기요금** (생활비·절약, 기사 24건) · 많이 다룬 방향: 절약
+- **김장** (계절 살림, 기사 150건) · 많이 다룬 방향: 추천, 주의
+- **난방** (계절 살림, 기사 53건) · 많이 다룬 방향: 절약, 추천, 주의
+- **전기요금** (생활비·절약, 기사 23건) · 많이 다룬 방향: 절약
 - **트리** (인테리어·가구, 기사 7건)
 - **곰팡이** (청소·세탁, 기사 5건) · 많이 다룬 방향: 주의
 - **난방비** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약, 추천
@@ -33,6 +33,12 @@
 - 할인행사: 블프, 넾다세일, 십일절
 
 ## 최근 리빙 소식
+- 정읍시 장명동 지사협, 4분기 115가구에 800만원 상당 지원 (jeonmin.co.kr) http://www.jeonmin.co.kr/news/articleView.html?idxno=452624
+- 대구 남구, 31일 앞산 빨래 터공원서 '2026 앞산해넘이 축제' 개최 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4126005
+- 오늘의 주장 / 학교 태양광발전으로 전기 료 절약해야 (dynews.co.kr) https://www.dynews.co.kr/news/articleView.html?idxno=879207
+- 병원비는 후불로, 지하철 냉방은 AI가, 유실물은 집으로…행정의 고정관... (seoul.co.kr) https://www.seoul.co.kr/news/society/2026/12/20/20261220500101?wlog_tag3=naver
+- 보이면 바로 집어야한다…다이소서 3000원으로 청소 쉬워지는 '인기 상... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184835
+- 롯데이네오스화학, 사랑의 김장 김치 나눔 (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=397224
 - 땅끝 월동배추로 담근 김장 김치의 맛과 정 (jndn.com) http://www.jndn.com/article.php?aid=1797759735445329130
 - 송파구, 어린이집과 가정 '영아 존중 보육·양육 우수사례' 시상식 개최 (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=325429
 - 익산소방서, 겨울철 화목보일러 화재예방 안전수칙 준수 당부 (sjbnews.com) https://sjbnews.com/news/news.php?number=895857
@@ -47,9 +53,3 @@
 - 합천 쌍백초 직접 기른 배추로 김장 담가 지역 어르신께 나눔 실천 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501685
 - 한국생활개선합천군연합회 연말총회 개최 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501744
 - 경남도 김장 철 식재료 점검…위반업소 3개소·부적합 제품 1건 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501765
-- 창녕노인통합지원센터, 취약계층 어르신 180가정에 사랑의 김장 나눔 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501869
-- 경남적십자사 창원마산합포구협의회 사랑의 김장 나눔 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501713
-- 진주 하연옥냉면, 산청군에 김장 김치 기부 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501724
-- 이현이, S전자 부장 남편보다 잘 번다면서…228만원 트리·586만원 테이블... (osen.co.kr) http://www.osen.co.kr/article/G1112925540
-- 박경혜, 논란의 성북구집 알고 보니 월세 61만 원 "집주인이 하자 보수... (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-20/202612200100117400009007
-- 광복회 대구시지부, 독립운동가 후손 위한 ‘ 김장 나누기’ 행사 개최 (tf.co.kr) https://news.tf.co.kr/read/national/2403327.htm

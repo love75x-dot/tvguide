@@ -1,6 +1,7 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-20 12:08 (한국 시간)
+갱신: 2026-12-20 13:10 (한국 시간)
 ## 최근 방송·유튜브 레시피 기사
+- 상상도 못 했다… ‘흑백 요리 사2’ 윤주모, 알고 보니 여배우 ‘이 사람... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184773
 - “AI 만드는 법 은 못 묻는다”…앤스로픽, 차기 클로드에 빗장 건 이유 (g-enews.com) https://www.g-enews.com/view.php?ud=202612191654048389fda4f5ab74_1
 - 하석진, 레시피 묻는 양대혁에 "결이 레스토랑 데리고 와라" (slist.kr) https://www.slist.kr/news/articleView.html?idxno=791069
 - 맛집의 레시피 가 집으로, 온라인의 취향이 오프라인으로…‘컬리푸드페... (venturesquare.net) https://www.venturesquare.net/1138612/

@@ -1,10 +1,10 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-20 12:08 (한국 시간)
+갱신: 2026-12-20 13:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 27건) · 많이 다룬 방향: 먹는 법, 에 좋은
+- **혈당** (질환·증상, 기사 28건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **수면** (운동·생활, 기사 25건) · 많이 다룬 방향: 효능
 - **독감** (질환·증상, 기사 18건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 효능
 - **우유** (식품·제철, 기사 13건) · 많이 다룬 방향: 먹는 법, 효능
 - **다이어트** (운동·생활, 기사 11건) · 많이 다룬 방향: 효능, 에 좋은, 먹는 법
 - **당뇨** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
@@ -15,9 +15,16 @@
 - **단백질** (영양제, 기사 8건) · 많이 다룬 방향: 먹는 법, 부작용
 - **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법
 - **콜레스테롤** (질환·증상, 기사 5건) · 많이 다룬 방향: 먹는 법
-- **견과류** (식품·제철, 기사 3건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법, 효능
+- **코로나** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은
 
 ## 최근 24시간 건강 소식
+- 농작업 안전재해 예방 평가 도지사 표창 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=943235
+- 반려견이 내게 주는 또 하나의 건강 이점, ‘산책’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801929.html
+- 안동시, ‘2026년 자살 예방 우수 지방정부’ 선정 (kbsm.net) https://www.kbsm.net/news/view.php?idx=546719
+- 경산시, 겨울철 호흡기 감염병 확산 차단 총력…취약시설 예방관리 강화 (kbsm.net) https://www.kbsm.net/news/view.php?idx=546720
+- 전당뇨 중장년, 운동했더니 혈당 지표 세 개 모두 낮아졌다 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=102974
+- 코로나19 이후 실손 가입자 입원 반등…증가 두드러진 건 중증질환 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424625
+- “치료받을 환자 방치하는 시스템 바꿔야”…정신건강 위기 대응, 국가... (seoul.co.kr) https://www.seoul.co.kr/news/society/health-medical/2026/12/20/20261220500043?wlog_tag3=naver
 - “남친에게 혼전순결 선언 후 운동 ·공부 열심히 하는데도 성욕이 더 심... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1183511
 - “달달해서 자꾸 손 가는데”⋯홍시 한 개 먹으면 혈당엔 무슨 일이? (kormedi.com) https://kormedi.com/?p=2927570
 - 속 편하자고 먹은 음식이… 혈당 지수가 라면의 2배? (etnews.com) https://www.etnews.com/20261220000053
@@ -41,10 +48,3 @@
 - 구로구, 방문건강관리사업 우수기관 선정…서울시장 표창 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5097054
 - [100세건강] 국가암검진만 받으면 될까…40대가 챙길 검사들은 (news1.kr) https://www.news1.kr/bio/welfare-medical/6391364
 - 대전보건환경연구원 "지역 급식소·외식업소 납품 수산물 수은 검사…모... (chungnamilbo.co.kr) http://www.chungnamilbo.co.kr/news/articleView.html?idxno=927849
-- [의료 연구 브리프] 대동맥판막 수술 / 만성폐쇄성폐 질환 걷기 / 헬리코... (ggmedinews.com) http://www.ggmedinews.com/news/articleView.html?idxno=7145
-- 경기도, 응급의료 심포지엄 개최… 고위험 산모 이송 개선 방안 논의 (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158556
-- [제약 ESG 코드] GC녹십자, 치료 넘어 환자 삶까지…본업 연계 사회공헌... (g-enews.com) https://www.g-enews.com/view.php?ud=202612171615421663b065b72042_1
-- 거제시보건소, 어르신 건강 관리 사업 ‘모바일 보건소시스템 활용 우수기... (viva100.com) https://www.viva100.com/article/20261220500135
-- 겨울철 혈압 변동 주의…고혈압·고령자는 추위에 특히 조심 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01236566645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 평생 약 먹던 B형간염, 완치 가능성 열리나…새 치료제에 주목 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202612200900365071de3f0aa1be_7
-- “간단한데 뱃살 쏙 빠진다?”⋯추위 피해 실내에서 하는 운동 3가지 (kormedi.com) https://kormedi.com/?p=2927244

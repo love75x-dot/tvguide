@@ -1,11 +1,11 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-20 12:08 (한국 시간)
+갱신: 2026-12-20 13:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 171건) · 많이 다룬 방향: 추천, 주의
-- **난방** (계절 살림, 기사 68건) · 많이 다룬 방향: 절약, 주의, 추천
+- **김장** (계절 살림, 기사 168건) · 많이 다룬 방향: 추천, 주의
+- **난방** (계절 살림, 기사 65건) · 많이 다룬 방향: 절약, 주의, 추천
 - **전기요금** (생활비·절약, 기사 21건) · 많이 다룬 방향: 절약
-- **동파** (계절 살림, 기사 7건)
 - **관리비** (생활비·절약, 기사 6건)
+- **동파** (계절 살림, 기사 6건)
 - **보일러** (계절 살림, 기사 6건)
 - **인테리어** (인테리어·가구, 기사 6건)
 - **트리** (인테리어·가구, 기사 6건)
@@ -14,8 +14,8 @@
 - **난방비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약
 - **생활비** (생활비·절약, 기사 3건) · 많이 다룬 방향: 방법
 - **세제** (청소·세탁, 기사 3건)
-- **정리** (정리·수납, 기사 3건) · 많이 다룬 방향: 추천, 방법
 - **커튼** (인테리어·가구, 기사 3건) · 많이 다룬 방향: 방법, 주의
+- **가습기** (계절 살림, 기사 2건)
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **유모차** (출산·육아) 클릭 ▲85% · 블로그 후기 1762822
@@ -33,6 +33,12 @@
 - 할인행사: 블프, 넾다세일, 십일절
 
 ## 최근 리빙 소식
+- [울산소식]롯데이네오스화학, 김장 김치 나눔 등 (newsis.com) https://www.newsis.com/view/NISX20261220_0003916366
+- 욕실 배수구에 지퍼백 1장만 올려보세요…살림꾼들이 써먹는 비법이래... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184439
+- 겨울철 청소, 뜨거운 물 능사는 아니다…혈흔·울 니트·프라이팬 피하... (khan.co.kr) https://www.khan.co.kr/article/202612201300001
+- "올겨울이 든든하다"…순천 외서면, 사랑의 김장 나눔 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000095328
+- MG동울산새마을금고·아름다운가게, 취약계층 30가구에 온열매트 지원 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3787393
+- 배추에 버무린 이웃사랑…추자도 350가구에 전해진 온정 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3787409
 - '5→10원' 전기요금 연료비 조정단가 개선 논의 (smedaily.co.kr) http://www.smedaily.co.kr/news/articleView.html?idxno=367762
 - [호주 청정에너지 경제를 가다 ①] 석탄발전 문 닫자 배터리 들어섰다…... (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261220500016
 - 4년 넘게 묶인 전기요금 연료비 단가…상하한 확대 논의 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612200020
@@ -47,9 +53,3 @@
 - 월급 끝전 모아 이웃에 온기…롯데마트, 취약계층 250가구 지원 (etnews.com) https://www.etnews.com/20261220000033
 - 이순식 김천시의원, 집합건물 관리 감독 조례안 대표발의 (kbmaeil.com) https://www.kbmaeil.com/article/20261220500059
 - [나눔 트렌드] 광주 살레여중 학생들, 김장 김치 150㎏·목도리 기부로 이... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158572
-- [기획특집] "유승우 기자의 대한민국 "K-명인·명품" 릴레이 시리즈② "... (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326279
-- ‘5→10원’ 전기요금 연료비 조정단가 현실화 논의… 한전 부채 210조 ... (biz.chosun.com) https://biz.chosun.com/industry/company/2026/12/20/VQ476XSG4BGMBMFXOHZ6QRJQZM/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 헌혈 2만3700매· 난방 지원 56억원...신협 사회공헌, 지역 돌봄 확장 (asiaa.co.kr) https://www.asiaa.co.kr/news/articleView.html?idxno=276853
-- 샤워 커튼 밑단 무게추로 욕조 안쪽에 고정 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=426132
-- 전기요금 현실화 '시동'…4년 넘게 묶인 연료비 조정단가 손질 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612200010&t=NN
-- 남해 상주중학교, 김장 김치 기부 (idomin.com) https://www.idomin.com/news/articleView.html?idxno=2022612

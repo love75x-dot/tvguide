@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-20T12:08:51.884975+09:00",
+ "updated": "2026-12-20T13:10:49.157746+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 27,
+   "count": 28,
    "angles": [
     "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "전당뇨 중장년, 운동했더니 혈당 지표 세 개 모두 낮아졌다",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=102974",
+     "t": "2026-12-20T12:48:00+09:00",
+     "by": "k-health.com"
+    },
     {
      "title": "속 편하자고 먹은 음식이… 혈당 지수가 라면의 2배?",
      "link": "https://www.etnews.com/20261220000053",
@@ -32,12 +38,6 @@
      "title": "공복에 순두부, 두부 꾸준히 먹었더니...혈당, 체중에 어떤 변화가?",
      "link": "https://kormedi.com/?p=2927870",
      "t": "2026-12-19T19:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“혈당 잡고 장 건강 까지 챙긴다”…겨울철 밥상에 빠지면 아쉬운 ‘이...",
-     "link": "https://kormedi.com/?p=2926611",
-     "t": "2026-12-19T16:02:00+09:00",
      "by": "kormedi.com"
     }
    ]
@@ -127,11 +127,10 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 17,
+   "count": 16,
    "angles": [
     "부작용",
-    "효능",
-    "에 좋은"
+    "효능"
    ],
    "items": [
     {
@@ -573,6 +572,40 @@
    ]
   },
   {
+   "name": "코로나",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "코로나19 이후 실손 가입자 입원 반등…증가 두드러진 건 중증질환",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424625",
+     "t": "2026-12-20T12:30:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "코로나19 완치 후에도 수년간 혈관에 남는 스파이크 단백질…롱코비드...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632593",
+     "t": "2026-12-18T16:52:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "이달희 의원, 코로나19 예방 접종 피해보상위원 정원 2배 확대 법안 발의",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891262",
+     "t": "2026-12-18T15:40:00+09:00",
+     "by": "getnews.co.kr"
+    },
+    {
+     "title": "野이달희, 코로나19 예방 접종 피해보상 특별법 개정안 발의",
+     "link": "https://www.safetynews.co.kr/news/articleView.html?idxno=252208",
+     "t": "2026-12-18T11:30:00+09:00",
+     "by": "safetynews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "견과류",
    "kind": "식품·제철",
    "count": 3,
@@ -652,34 +685,6 @@
      "link": "http://www.inews24.com/view/2038473",
      "t": "2026-12-17T14:13:00+09:00",
      "by": "inews24.com"
-    }
-   ]
-  },
-  {
-   "name": "코로나",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "코로나19 완치 후에도 수년간 혈관에 남는 스파이크 단백질…롱코비드...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632593",
-     "t": "2026-12-18T16:52:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "이달희 의원, 코로나19 예방 접종 피해보상위원 정원 2배 확대 법안 발의",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891262",
-     "t": "2026-12-18T15:40:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "野이달희, 코로나19 예방 접종 피해보상 특별법 개정안 발의",
-     "link": "https://www.safetynews.co.kr/news/articleView.html?idxno=252208",
-     "t": "2026-12-18T11:30:00+09:00",
-     "by": "safetynews.co.kr"
     }
    ]
   },

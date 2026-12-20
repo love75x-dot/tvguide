@@ -1,23 +1,31 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-20 14:08 (한국 시간)
+갱신: 2026-12-20 15:07 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 29건) · 많이 다룬 방향: 먹는 법, 에 좋은
-- **수면** (운동·생활, 기사 25건) · 많이 다룬 방향: 효능
+- **수면** (운동·생활, 기사 24건) · 많이 다룬 방향: 효능
 - **독감** (질환·증상, 기사 18건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 효능
+- **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 효능
 - **우유** (식품·제철, 기사 13건) · 많이 다룬 방향: 먹는 법, 효능
 - **다이어트** (운동·생활, 기사 11건) · 많이 다룬 방향: 효능, 에 좋은, 먹는 법
-- **당뇨** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
-- **치매** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은, 부작용
-- **감기** (질환·증상, 기사 8건)
 - **걷기** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능
 - **고혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
 - **단백질** (영양제, 기사 8건) · 많이 다룬 방향: 먹는 법, 부작용
-- **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법
-- **콜레스테롤** (질환·증상, 기사 5건) · 많이 다룬 방향: 먹는 법
+- **당뇨** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **치매** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 부작용
+- **감기** (질환·증상, 기사 7건)
+- **우울증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법
 - **코로나** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은
+- **콜레스테롤** (질환·증상, 기사 4건) · 많이 다룬 방향: 먹는 법
 
 ## 최근 24시간 건강 소식
+- [리얼푸드] 美 식품의 첨가당 표시, 구매에 미친 영향은? (realfoods.co.kr) https://www.realfoods.co.kr/article/10975113?ref=naver
+- 화성특례시 만세구보건소, 스마트 건강 관리 사업 전국 최우수기관 선정 (siminilbo.co.kr) https://www.siminilbo.co.kr/news/newsview.php?ncode=1160257713968855
+- 안동시, 자살 예방 우수 지방정부 선정…특별교부세 5000만원 확보 (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=565103
+- 곡성군 합강보건진료소, 농촌 주민 건강 지키는 ‘일상의 동반자’ (geconomy.co.kr) https://www.geconomy.co.kr/news/article.html?no=327071
+- [미쉐린 10년④] 별을 만드는 사람들… 좋은 요리사가 오래 일하려면 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121912594869144
+- 겨울이라 건조하고 가려운 줄 알았는데…피부 문제 아닌 혈당 신호? (segye.com) https://www.segye.com/newsView/20261202511048?OutUrl=naver
+- [허박사의 슬기로운 연구생활] [5-3] 경제자본-자산 축적력 (Asset Accumula... (topclass.chosun.com) http://topclass.chosun.com/news/articleView.html?idxno=37214
+- "체한 줄 알았는데…" 맹장염 초기 증상, 소화불량·장염과 비슷 (sportschosun.com) https://www.sportschosun.com/life/2026-12-20/202612200100115430008887
 - 리브위드·바이탈랩·카인드프로퍼티, 우지원 건강 브랜드 마케팅 협력 (etnews.com) https://www.etnews.com/20261220000079
 - 기온 뚝 떨어진 본격 겨울, 어르신 건강 지키는 예방수칙 (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81320
 - 손목닥터9988 효과 ?…서울시민 10명 중 7명 꾸준히 걷는다 (fnnews.com) https://www.fnnews.com/news/202612201349533894
@@ -40,11 +48,3 @@
 - 서울시민 건강생활실천율 10년 연속 1위… '금연·절주·걷기' 개선 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122010094107525
 - 서울시민 10명 중 7명 걷는다…서울 건강생활실천율 10년째 1위 (yna.co.kr) https://www.yna.co.kr/view/AKR20261220015900004?input=1195m
 - 화성 만세구보건소, 방문건강 관리 3년 연속 수상 (breaknews.com) http://www.breaknews.com/1261958
-- 긴 겨울밤 출출할 때…살찔 걱정 덜어주는 건강 야식 5가지 (kormedi.com) https://kormedi.com/?p=2927916
-- 건강 보험에도 의료비 부담 커졌다…입원 가구 12.1% '재난적 의료비' (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424622
-- [청년발언대] "영양제, 많이 먹을수록 좋다(?)"…오남용은 오히려 "독" (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231310
-- 걷기 vs 달리기, 체중 감량에 더 효과 적인 운동은? (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71600
-- [단독] 압타밀·네슬레 분유 독소 사건 최종 보고서 공개… 증상 아동 1... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158591
-- 보은군농업기술센터, 농작업 안전재해 예방 분야 3관왕 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1200588
-- ㈜토리식품, 상주시치매안심센터에 팥죽 800개 기부 (kbsm.net) https://www.kbsm.net/news/view.php?idx=546668
-- 과체중 아이 '충동 억제력' 높이는 운동 …1순위는 '공놀이' (k-health.com) https://www.k-health.com/news/articleView.html?idxno=102970

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:08:44.132607+09:00",
+ "updated": "2026-12-20T15:07:14.610768+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -10,6 +10,12 @@
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "겨울이라 건조하고 가려운 줄 알았는데…피부 문제 아닌 혈당 신호?",
+     "link": "https://www.segye.com/newsView/20261202511048?OutUrl=naver",
+     "t": "2026-12-20T14:28:00+09:00",
+     "by": "segye.com"
+    },
     {
      "title": "전당뇨 중장년, 운동했더니 혈당 지표 세 개 모두 낮아졌다",
      "link": "https://www.k-health.com/news/articleView.html?idxno=102974",
@@ -33,19 +39,13 @@
      "link": "https://www.newsis.com/view/NISX20261218_0003914360",
      "t": "2026-12-20T06:00:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "“ 혈당 걱정에 밥 양부터 줄였는데”…식사 때 ‘이것’ 곁들였더니 나...",
-     "link": "https://www.sedaily.com/article/20128782?ref=naver",
-     "t": "2026-12-19T23:05:00+09:00",
-     "by": "sedaily.com"
     }
    ]
   },
   {
    "name": "수면",
    "kind": "운동·생활",
-   "count": 25,
+   "count": 24,
    "angles": [
     "효능"
    ],
@@ -127,7 +127,7 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 16,
+   "count": 15,
    "angles": [
     "부작용",
     "효능"
@@ -245,127 +245,6 @@
      "link": "https://www.mk.co.kr/article/12232062",
      "t": "2026-12-18T21:01:00+09:00",
      "by": "mk.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 10,
-   "angles": [
-    "부작용",
-    "에 좋은",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "고혈압·당뇨 관리 센터 20곳 신설 추진···경주·포항은 2028년 전환",
-     "link": "https://dgmbc.com/NewsArticle/878992",
-     "t": "2026-12-18T17:10:00+09:00",
-     "by": "dgmbc.com"
-    },
-    {
-     "title": "연속 혈당 측정기를 이용한 실생활에서의 활용법 / 제주대학교병원 당뇨...",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98606",
-     "t": "2026-12-18T12:40:00+09:00",
-     "by": "aftertherain.kr"
-    },
-    {
-     "title": "당뇨병의 기본개념과 최신 트렌드 / 제주의대 내분비내과 고관표 (당뇨...",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98603",
-     "t": "2026-12-18T12:38:00+09:00",
-     "by": "aftertherain.kr"
-    },
-    {
-     "title": "당뇨 악화 3개월 전 예측하는 AI…의료·바이오 융합인재 성과 한자리에",
-     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979060",
-     "t": "2026-12-18T07:10:00+09:00",
-     "by": "medicalworldnews.co.kr"
-    },
-    {
-     "title": "호두 먹으면 장 속이 바뀐다?…당뇨 위험도 낮추는 견과류",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR202612180012502bT",
-     "t": "2026-12-18T05:01:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "어르신 치매 예방·관리 나선다…양천구, 맞춤형 인지건강 프로그램 운...",
-     "link": "https://biz.heraldcorp.com/article/10974912?ref=naver",
-     "t": "2026-12-20T08:43:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "인지기능만 챙기다 콩팥 놓친다…치매 환자가 꼭 경계할 급성 질환 [헬...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/17/20261217500292?wlog_tag3=naver",
-     "t": "2026-12-19T21:41:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "“치매 막으려면 뭐부터?”⋯30년 연구한 교수가 꼽은 위험 요인 1순위",
-     "link": "https://kormedi.com/?p=2927687",
-     "t": "2026-12-19T12:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "체성분 데이터로 치매 선별·부상 예방까지, '인바디라이크' 1기 6개사 ...",
-     "link": "https://platum.kr/archives/301613",
-     "t": "2026-12-18T10:52:00+09:00",
-     "by": "platum.kr"
-    },
-    {
-     "title": "폐경기 호르몬 치료, 치매 막을 수 있을까?",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71579",
-     "t": "2026-12-17T21:00:00+09:00",
-     "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [],
-   "items": [
-    {
-     "title": "감기 는 나았는데 멈추지 않는 아이 기침…4주 넘으면 원인 찾아야",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91860",
-     "t": "2026-12-19T23:32:00+09:00",
-     "by": "industrynews.co.kr"
-    },
-    {
-     "title": "감기 걸렸던 아이가 열 내리고 콧물 멎어도 기침 계속하면 '감염 후 기침...",
-     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60494",
-     "t": "2026-12-19T16:42:00+09:00",
-     "by": "koreahealthlog.com"
-    },
-    {
-     "title": "\" 감기 몸살인 줄…\" 겨울철 '난방 두통', 뇌혈관 질환 증상과 구별해야",
-     "link": "https://www.sportschosun.com/life/2026-12-19/202612190100110400008481",
-     "t": "2026-12-19T09:27:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "감기 뒤끝 8주째? 진짜 범인은 따로 있습니다",
-     "link": "https://www.khan.co.kr/article/202612190900035",
-     "t": "2026-12-19T09:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "감기 뒤끝이 8주째 계속 된다고요?···진짜 범인은 따로 있습니다",
-     "link": "https://www.khan.co.kr/article/202612190900035",
-     "t": "2026-12-19T09:00:00+09:00",
-     "by": "khan.co.kr"
     }
    ]
   },
@@ -491,9 +370,130 @@
    ]
   },
   {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "부작용",
+    "에 좋은",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "고혈압·당뇨 관리 센터 20곳 신설 추진···경주·포항은 2028년 전환",
+     "link": "https://dgmbc.com/NewsArticle/878992",
+     "t": "2026-12-18T17:10:00+09:00",
+     "by": "dgmbc.com"
+    },
+    {
+     "title": "연속 혈당 측정기를 이용한 실생활에서의 활용법 / 제주대학교병원 당뇨...",
+     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98606",
+     "t": "2026-12-18T12:40:00+09:00",
+     "by": "aftertherain.kr"
+    },
+    {
+     "title": "당뇨병의 기본개념과 최신 트렌드 / 제주의대 내분비내과 고관표 (당뇨...",
+     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98603",
+     "t": "2026-12-18T12:38:00+09:00",
+     "by": "aftertherain.kr"
+    },
+    {
+     "title": "당뇨 악화 3개월 전 예측하는 AI…의료·바이오 융합인재 성과 한자리에",
+     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979060",
+     "t": "2026-12-18T07:10:00+09:00",
+     "by": "medicalworldnews.co.kr"
+    },
+    {
+     "title": "호두 먹으면 장 속이 바뀐다?…당뇨 위험도 낮추는 견과류",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR202612180012502bT",
+     "t": "2026-12-18T05:01:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "어르신 치매 예방·관리 나선다…양천구, 맞춤형 인지건강 프로그램 운...",
+     "link": "https://biz.heraldcorp.com/article/10974912?ref=naver",
+     "t": "2026-12-20T08:43:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "인지기능만 챙기다 콩팥 놓친다…치매 환자가 꼭 경계할 급성 질환 [헬...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/17/20261217500292?wlog_tag3=naver",
+     "t": "2026-12-19T21:41:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "“치매 막으려면 뭐부터?”⋯30년 연구한 교수가 꼽은 위험 요인 1순위",
+     "link": "https://kormedi.com/?p=2927687",
+     "t": "2026-12-19T12:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "체성분 데이터로 치매 선별·부상 예방까지, '인바디라이크' 1기 6개사 ...",
+     "link": "https://platum.kr/archives/301613",
+     "t": "2026-12-18T10:52:00+09:00",
+     "by": "platum.kr"
+    },
+    {
+     "title": "폐경기 호르몬 치료, 치매 막을 수 있을까?",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71579",
+     "t": "2026-12-17T21:00:00+09:00",
+     "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [],
+   "items": [
+    {
+     "title": "감기 는 나았는데 멈추지 않는 아이 기침…4주 넘으면 원인 찾아야",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91860",
+     "t": "2026-12-19T23:32:00+09:00",
+     "by": "industrynews.co.kr"
+    },
+    {
+     "title": "감기 걸렸던 아이가 열 내리고 콧물 멎어도 기침 계속하면 '감염 후 기침...",
+     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60494",
+     "t": "2026-12-19T16:42:00+09:00",
+     "by": "koreahealthlog.com"
+    },
+    {
+     "title": "\" 감기 몸살인 줄…\" 겨울철 '난방 두통', 뇌혈관 질환 증상과 구별해야",
+     "link": "https://www.sportschosun.com/life/2026-12-19/202612190100110400008481",
+     "t": "2026-12-19T09:27:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "감기 뒤끝 8주째? 진짜 범인은 따로 있습니다",
+     "link": "https://www.khan.co.kr/article/202612190900035",
+     "t": "2026-12-19T09:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "감기 뒤끝이 8주째 계속 된다고요?···진짜 범인은 따로 있습니다",
+     "link": "https://www.khan.co.kr/article/202612190900035",
+     "t": "2026-12-19T09:00:00+09:00",
+     "by": "khan.co.kr"
+    }
+   ]
+  },
+  {
    "name": "우울증",
    "kind": "질환·증상",
-   "count": 5,
+   "count": 4,
    "angles": [
     "부작용",
     "먹는 법"
@@ -522,52 +522,6 @@
      "link": "https://zdnet.co.kr/view/?no=20261218080815",
      "t": "2026-12-18T10:10:00+09:00",
      "by": "zdnet.co.kr"
-    },
-    {
-     "title": "임신 중 불안·우울증, 약물치료보다 방치가 아이에게 더 위험할 수도",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632239",
-     "t": "2026-12-17T15:00:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "토론토대 연구 팀 \"일반 우유 매일 섭취 해도 체중·콜레스테롤 유의한 증...",
-     "link": "https://www.hankyung.com/article/202612188405O",
-     "t": "2026-12-18T11:54:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "'우유·유제품 섭취 늘렸더니' 콜레스테롤 유의한 증가 없이 영양 소 섭...",
-     "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32823",
-     "t": "2026-12-18T11:00:00+09:00",
-     "by": "thebilliards.kr"
-    },
-    {
-     "title": "운동 후 15분 사우나, 운동 만 할 때보다 LDL 콜레스테롤 더 낮아져",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632403",
-     "t": "2026-12-18T08:30:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "“눈에 생긴 콜레스테롤 흔적”… 눈동자 주변 ‘흰 테두리’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/17/2026121701786.html",
-     "t": "2026-12-17T16:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "머크, 먹는 콜레스테롤 치료제 '리프펜드라' 병용요법 임상 3상 성공",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632225",
-     "t": "2026-12-17T15:02:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -602,6 +556,40 @@
      "link": "https://www.safetynews.co.kr/news/articleView.html?idxno=252208",
      "t": "2026-12-18T11:30:00+09:00",
      "by": "safetynews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "토론토대 연구 팀 \"일반 우유 매일 섭취 해도 체중·콜레스테롤 유의한 증...",
+     "link": "https://www.hankyung.com/article/202612188405O",
+     "t": "2026-12-18T11:54:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "'우유·유제품 섭취 늘렸더니' 콜레스테롤 유의한 증가 없이 영양 소 섭...",
+     "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32823",
+     "t": "2026-12-18T11:00:00+09:00",
+     "by": "thebilliards.kr"
+    },
+    {
+     "title": "운동 후 15분 사우나, 운동 만 할 때보다 LDL 콜레스테롤 더 낮아져",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632403",
+     "t": "2026-12-18T08:30:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "“눈에 생긴 콜레스테롤 흔적”… 눈동자 주변 ‘흰 테두리’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/17/2026121701786.html",
+     "t": "2026-12-17T16:31:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   },
@@ -659,32 +647,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632200",
      "t": "2026-12-17T16:46:00+09:00",
      "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "염증 관련 단백질 조각, 아밀로이드 베타 독성 키워…녹차 성분이 일부...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632420",
-     "t": "2026-12-18T08:38:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "서원대 제약공학과.코스로닉, 노화성 염증 제어 천연물 공동연구 SCI급 ...",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118487",
-     "t": "2026-12-17T18:06:00+09:00",
-     "by": "ccdn.co.kr"
-    },
-    {
-     "title": "서원대, 노화 염증 잡는 천연물 연구 국제학술지 게재",
-     "link": "http://www.inews24.com/view/2038473",
-     "t": "2026-12-17T14:13:00+09:00",
-     "by": "inews24.com"
     }
    ]
   },
@@ -789,22 +751,22 @@
    ]
   },
   {
-   "name": "수영",
-   "kind": "운동·생활",
+   "name": "염증",
+   "kind": "질환·증상",
    "count": 2,
    "angles": [],
    "items": [
     {
-     "title": "2027년 직장인 자기계발 예산 연 345만 원…'AI·수영·수면 관리' 뜬다",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=732425",
-     "t": "2026-12-17T17:22:00+09:00",
-     "by": "cstimes.com"
+     "title": "염증 관련 단백질 조각, 아밀로이드 베타 독성 키워…녹차 성분이 일부...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632420",
+     "t": "2026-12-18T08:38:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "직장인 자기계발 지출 연 345만원…AI 공부하고 수영·수면 관리한다",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065590773233715",
-     "t": "2026-12-17T14:28:00+09:00",
-     "by": "megaeconomy.co.kr"
+     "title": "서원대 제약공학과.코스로닉, 노화성 염증 제어 천연물 공동연구 SCI급 ...",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118487",
+     "t": "2026-12-17T18:06:00+09:00",
+     "by": "ccdn.co.kr"
     }
    ]
   },
@@ -938,6 +900,28 @@
      "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/17/20261217500282?wlog_tag3=naver",
      "t": "2026-12-17T16:26:00+09:00",
      "by": "seoul.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "피로",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "“혹사당하던 간 피로 싹 풀린다”… ‘반찬’ 만들어 먹으면 좋은 채소",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801676.html",
+     "t": "2026-12-19T05:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "연말 술자리 뒤 쌓이는 피로… 알코올이 '비타민 B군'까지 소모시킨다",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71586",
+     "t": "2026-12-17T20:30:00+09:00",
+     "by": "hidoc.co.kr"
     }
    ]
   }

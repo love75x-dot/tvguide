@@ -1,23 +1,33 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-20 17:10 (한국 시간)
+갱신: 2026-12-20 18:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 28건) · 많이 다룬 방향: 먹는 법, 에 좋은
-- **수면** (운동·생활, 기사 24건) · 많이 다룬 방향: 효능
+- **수면** (운동·생활, 기사 23건) · 많이 다룬 방향: 효능
 - **독감** (질환·증상, 기사 15건) · 많이 다룬 방향: 에 좋은, 효능, 부작용
 - **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 효능
-- **걷기** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능
 - **고혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
 - **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능, 에 좋은
 - **우유** (식품·제철, 기사 8건) · 많이 다룬 방향: 먹는 법, 효능
 - **감기** (질환·증상, 기사 7건)
-- **단백질** (영양제, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용, 먹는 법
+- **걷기** (운동·생활, 기사 7건) · 많이 다룬 방향: 효능
 - **당뇨** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
+- **단백질** (영양제, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용, 먹는 법
 - **우울증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법
 - **코로나** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은
 - **견과류** (식품·제철, 기사 3건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법, 효능
 
 ## 최근 24시간 건강 소식
+- “췌장 5㎝ 남았다”…배연정이 겪은 수술 후 변화, 혈당·소화 관리는... (kormedi.com) https://kormedi.com/?p=2926287
+- 고기 대신 구워 먹어라… 장 건강 챙기는 ‘쫄깃한 발효 식품’ 템페 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802070.html
+- “주말인데 목욕탕 가볼까”…‘사우나 30분’의 효과 (newsis.com) https://www.newsis.com/view/NISX20261218_0003915570
+- 고용노동부 진주지청 겨울철 한파 대비 산업재해 예방 총력 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501757
+- 합천군보건소 '뇌졸중 바로알기' 건강강좌 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501742
+- 사천시보건소, 질병관리청장 표창…당뇨병 합병증 검사율 높여 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501752
+- LG생활 건강 '피지오겔', 12월 관심도 급등...겨울 보습크림 '재구매' 후... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612201657528710d0a8833aad_23
+- 전남광주 서구, 체력인증센터 최우수·영양플러스사업 우수기관 선정 (gj.newdaily.co.kr) https://gj.newdaily.co.kr/site/data/html/2026/12/19/2026121950036.html
+- 구미시, '건강한 일터' 5개 사업장 인증…근로자 건강 지킨다 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=734650
+- 스템메디케어, 차세대 치료제 상용화 길 열었다 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1118801
 - 안동시, 경북 유일 자살 예방 우수 지방정부 선정…특교세 5000만원 확보 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094968
 - “몸매 늘씬하게 유지하는 효과”… 채정안이 ‘겨울에 꼭 쓰는’ 방법 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801985.html
 - 대구보훈청· 건강 관리협회대구지부, ' 겨울철 취약보훈대상자 이불전달... (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=565240
@@ -38,13 +48,3 @@
 - 영종구 건강생활실천협의회 출범 첫 회의 개최 (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=924465
 - '임신성공률 11배'…난임부부 노린 식품 부당광고 38곳 적발 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1200646
 - [건강]빙판길 낙상, 고관절 골절이 위험한 이유 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261220010006685
-- 세종시, 흡연율 전국 최저…영양표시 활용률은 1위 (dynews.co.kr) https://www.dynews.co.kr/news/articleView.html?idxno=879132
-- 당진환경 운동 연합, 송산 AI 데이터센터 착공 규탄 (dynews.co.kr) https://www.dynews.co.kr/news/articleView.html?idxno=879166
-- [명의칼럼] 약물·물리치료로도 호전되지 않는 말초신경병증 … 신경의... (viva100.com) https://www.viva100.com/article/20261218500532
-- [리얼푸드] 美 식품의 첨가당 표시, 구매에 미친 영향은? (realfoods.co.kr) https://www.realfoods.co.kr/article/10975113?ref=naver
-- 화성특례시 만세구보건소, 스마트 건강 관리 사업 전국 최우수기관 선정 (siminilbo.co.kr) https://www.siminilbo.co.kr/news/newsview.php?ncode=1160257713968855
-- 안동시, 자살 예방 우수 지방정부 선정…특별교부세 5000만원 확보 (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=565103
-- 곡성군 합강보건진료소, 농촌 주민 건강 지키는 ‘일상의 동반자’ (geconomy.co.kr) https://www.geconomy.co.kr/news/article.html?no=327071
-- [미쉐린 10년④] 별을 만드는 사람들… 좋은 요리사가 오래 일하려면 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121912594869144
-- 겨울이라 건조하고 가려운 줄 알았는데…피부 문제 아닌 혈당 신호? (segye.com) https://www.segye.com/newsView/20261202511048?OutUrl=naver
-- [허박사의 슬기로운 연구생활] [5-3] 경제자본-자산 축적력 (Asset Accumula... (topclass.chosun.com) http://topclass.chosun.com/news/articleView.html?idxno=37214

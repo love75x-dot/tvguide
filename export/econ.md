@@ -1,82 +1,83 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-20 17:10 (한국 시간)
+갱신: 2026-12-20 18:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 30곳)
-   - 익산역 빠진 신규노선 신설 "중복투자-빨대효과" http://www.jjn.co.kr/news/articleView.html?idxno=1060508
-   - 순천시, 박홍근 장관에게 2조원대 철도 건설 사업 등 4대 현안 건의 http://www.srtimes.kr/news/articleView.html?idxno=220870
-   - 대전 수소트램 2029년 도심 첫 운행… 이르면 3월 주요 공사 마무리 시운... https://www.joongdo.co.kr/web/view.php?key=20261220010006854
-2. **부동산 호재** (언론사 16곳)
-   - 장위13구역, 해제 12년 만에 5971가구로…장위뉴타운 6곳 모두 재개발 재... https://www.ajunews.com/view/20261220170052474
-   - 군위군의회, 대구경북신공항 조기 착공·주민 이주 대책 촉구 https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094948
-   - GS건설, 독산2구역 재개발 수주… 최초로 '11조 클럽' 고지 https://www.arunews.com/news/articleView.html?idxno=71016
+1. **도로·교통·철도 호재** (언론사 33곳)
+   - 평택시·민주당 평택갑, 아주대병원부터 GTX까지…지역 현안 해결 ‘맞... https://www.kyeonggi.com/article/20261220580263
+   - 순천시, 기획예산처 장관에 2조 1520억 원 철도 등 국비 건의 https://www.pinpointnews.co.kr/news/articleView.html?idxno=516067
+   - 경주~울산 국도 7호선 넓히고 경주~포항 고속도로 뚫는다 https://www.wikitree.co.kr/articles/1184796
+2. **부동산 호재** (언론사 15곳)
+   - 31일 양산도시철도 개통 맞춰 사송 신도시 버스 노선 통합 조정 https://www.knnews.co.kr/news/articleView.php?idxno=1557917
+   - GS건설, 올해 정비사업 수주 11조원 돌파…창사이래 최대 https://www.dt.co.kr/article/12101553?ref=naver
+   - 내분에 착공 미뤄지자…건설사 “조합원 손해” 압박 [부동산 라운지] https://www.sedaily.com/article/20128935?ref=naver
 3. **정책브리핑** (언론사 5곳)
    - 행정안전부 장관, 대전 대덕구 숙박시설 화재 관련 긴급 지시 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794572&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-19&endDate=2026-12-19&srchWord=&period=
    - 윤봉길의사암장지 안내판 훼손 관련 https://www.korea.kr/briefing/actuallyView.do?newsId=148978357
    - 한미 정상, 조선협력 의지 재확인…이 대통령 "핵잠·원자력 협의 가속" 당부 https://www.korea.kr/news/policyNewsView.do?newsId=148978355
-4. **월급·생활 속 경제** (언론사 20곳)
-   - 대구시, 내년 주거 급여 예산 2648억 원 편성… 올해보다 444억 원 늘어 https://www.newspim.com/news/view/20261220000010
-   - 딸기 사라진 케이크, 회색 옷 산타…고물가에 달라진 크리스마스 https://biz.heraldcorp.com/article/10974229?ref=naver
-   - 안동시의회 권해숙 의원, 1인 자영업자·프리랜서 출산급여 확대 촉구 https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094955
-5. **실업 급여** (언론사 12곳)
-   - 60세 이상 실업 급여 수급자 19만명…전체 3명 중 1명, 17년 새 6.7배 https://www.jnilbo.com/news/articleView.html?idxno=90000095434
-   - 대구·경북 실업 급여 수급자 38.5%가 60세 이상…전국 평균 웃돌아 https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094922
-   - 실업 급여 3명 중 1명이 60세 이상… 정년 연장 논의 변수로 https://www.kyeonggi.com/article/20261220580159
-6. **한은** (언론사 23곳)
+4. **월급·생활 속 경제** (언론사 23곳)
+   - " 생활비 없어서" 단독주택서 귀금속 훔진 30대 2명 입건 https://www.ccdn.co.kr/news/articleView.html?idxno=1118832
+   - 행안부, 내년 1기 청년인턴 역대 최대 147명 채용… 월급 223만원 https://www.seoul.co.kr/news/economy/2026/12/20/20261220500090?wlog_tag3=naver
+   - 공공기관 통폐합 지지부진에…'직원에 480만원 수당 ' 당근책 https://www.mk.co.kr/article/12238762
+5. **급여** (언론사 18곳)
+   - 롯데마트, 임직원 급여 끝전 모아 이웃에 따뜻한 겨울 선물 http://www.segyebiz.com/newsView/20261220508820?OutUrl=naver
+   - 고령층 실업 급여 19만명 돌파…1인당 지급액도 전체 평균 추월 https://www.globalepic.co.kr/view.php?ud=2026122017305943137cc35ccc5c_29
+   - 실업 급여 수급자 3명 중 1명은 60세 이상…지급액 월 3500억원 넘어 https://www.newsis.com/view/NISX20261220_0003916529
+6. **한은** (언론사 14곳)
+   - [여의대로] '오도된 낙관론' 심어주는 한은의 내년 경제전망 https://www.asiatoday.co.kr/kn/view.php?key=20261220010008141
+   - 한은 노조 "대통령 일방적 SNS 소통 유감…정부·여당, 공개토론 하자" https://www.edaily.co.kr/News/Read?newsId=01853206645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
    - 한은 "물가상승률 2% 복귀, 2028년 하반기 전망" https://www.ziksir.com/news/articleView.html?idxno=157684
+7. **코스피** (언론사 12곳)
+   - 10년간 새해 코스피 평균 3.49%·코스닥 2.72% 상승…내년에도 웃을까 https://www.ajunews.com/view/20261220141014169
+   - [주간증시전망]연말 반등 모색 코스피 …'산타랠리' 기대감 https://www.namdonews.com/news/articleView.html?idxno=932782
+   - 삼성전자 7% 빠질 때 중소형주는 올랐다…AI 불안에 코스피 순환매 https://biz.chosun.com/stock/stock_general/2026/12/20/QESMLBS6MJGERINSKOPMFXD7AM/?utm_source=naver&utm_medium=original&utm_campaign=biz
+8. **철도** (언론사 11곳)
+   - 양산도시 철도 개통 맞춰 시내버스 일부 노선 조정 http://www.gndomin.com/news/articleView.html?idxno=501854
+   - 31일 양산도시 철도 개통 맞춰 사송신도시 버스 노선 통합 조정 https://www.knnews.co.kr/news/articleView.php?idxno=1557917
+   - 순천시, 기획예산처 장관에 2조 1520억 원 철도 등 국비 건의 https://www.pinpointnews.co.kr/news/articleView.html?idxno=516067
+9. **반도체** (언론사 11곳)
+   - 반도체 빼면 韓 손해봤는데…AI 초호황 무시하고 막무가내 압박 https://www.sedaily.com/article/20128931?ref=naver
+   - AI 우려에 반도체 등 대형주 ‘주춤’…금융-전력 등 중소형주 약진 https://www.donga.com/news/Economy/article/all/20261220/135231895/1
    - 한은 "2년 뒤 물가 안정될 듯…반도체 호황에 긴축 장기화 전망" https://www.daejonilbo.com/news/articleView.html?idxno=2321996
-   - 금값 34%나 폭락하자…한은, 13년 만에 결단 내렸다 [투자톡] https://www.hankyung.com/article/2026121882356
-7. **물가** (언론사 17곳)
-   - 딸기 사라진 케이크, 회색 옷 산타…고 물가 에 달라진 크리스마스 https://biz.heraldcorp.com/article/10974229?ref=naver
-   - 한은 "2년 뒤 물가 안정될 듯…반도체 호황에 긴축 장기화 전망" https://www.daejonilbo.com/news/articleView.html?idxno=2321996
-   - 마이크론 호실적에 살아난 반도체株…산타랠리, 韓 수출·美 물가 에 달... https://biz.heraldcorp.com/article/10974353?ref=naver
-8. **캄코시티 자산** (언론사 7곳)
-   - 예보, 캄코시티 자산 매각…14년 만에 2132억 회수 https://www.etoday.co.kr/news/view/2663108
-   - 예보, 캄코시티 자산 14년 만에 매각...2132억원 회수 https://www.fnnews.com/news/202612201456214052
-   - 예보, 14년간 지연된 캄코시티 자산 매각… 2132억원 회수 http://www.biztribune.co.kr/news/articleView.html?idxno=364746
-9. **주거 급여** (언론사 7곳)
-   - 대구시, 내년 주거 급여 예산 2648억 원 편성… 올해보다 444억 원 늘어 https://www.newspim.com/news/view/20261220000010
-   - 대구시, 내년 주거 급여 2648억원 편성 https://www.dkilbo.com/news/articleView.html?idxno=565166
-   - 대구시, 내년 주거 급여 2,648억 투입 https://www.joongdo.co.kr/web/view.php?key=20261220010006954
-10. **반도체** (언론사 13곳)
-   - 한은 "2년 뒤 물가 안정될 듯…반도체 호황에 긴축 장기화 전망" https://www.daejonilbo.com/news/articleView.html?idxno=2321996
-   - [주간 증시 전망대] 코스피 연말 반등 시험대… 반도체 수출·美 PCE 촉각 http://www.the-biz.co.kr/news/articleView.html?idxno=733727
-   - 코트라, 내년 수출바우처 949억원 지원…원전·반도체·조선 해외 공급... https://www.webeconomy.co.kr/news/articleView.html?idxno=2423916
+10. **소말리아 난민** (언론사 5곳)
+   - 미국, 영주권 없는 소말리아 난민 4,400여 명 추방 추진…국토안보부 작... https://www.mdtoday.co.kr/news/articleView.html?idxno=632774
+   - 트럼프 정부, 영주권 없는 소말리아 난민 수천 명 추방 추진 https://news.sbs.co.kr/news/endPage.do?news_id=N1008901620&plink=ORI&cooper=NAVER
+   - 미국, 영주권 없는 소말리아 난민 4400여명 상대로 추방 추진 https://www.jnilbo.com/news/articleView.html?idxno=90000095404
 
 ## 신청 마감 임박
 - "최대 24만 원 여행 지원금 혜택" 2027년 반값여행 나도 대상일까? (마감 2027-01-03) https://www.gukjenews.com/news/articleView.html?idxno=3787498
-- 천안문화재단, 일상 공간이 예술 ‘찾아가는 미술관’ 참여기관 모집 (마감 2027-01-10) https://www.viva100.com/article/20261220500150
+- 진주시 2027년 농업 기술 지원 보조사업 신청 접수 (마감 2027-01-15) http://www.gndomin.com/news/articleView.html?idxno=501884
 - 나주시, 22개 농업 시책사업 신청 접수 …내년 1월 20일까지 (마감 2027-01-20) http://www.newsmaker.or.kr/news/articleView.html?idxno=187874
 - 경북·경남·울산 산불 피해자 의료비 지원 확대…간병비까지 (마감 2027-01-28) https://news.tf.co.kr/read/life/2403043.htm
+- 티메프 사태의 끝나지 않은 고통…피해업체에 돌아온 상환 청구서 (마감 2027-02-26) https://www.ppss.kr/news/articleView.html?idxno=327659
 - 버팀목 전세자금대출 기본 금리 연 1.9~3.5%…일반·청년·신혼부부 한도... (마감 2027-03-05) https://www.cbci.co.kr/news/articleView.html?idxno=637481
 
 ## 최근 24시간 소식
-- GS건설, 하루에만 2.2조 수주…도시정비 11조 돌파 ‘창사 이래 최대’ (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10975178?ref=naver
-- 지지율 역전에도 국힘 내부선 '불안'…'曺 탄핵'에도 野에 미온적인 중... (mt.co.kr) https://www.mt.co.kr/politics/2026/12/20/2026122016302110179
-- [경제진단] 부실징후기업 308곳, 은행의 신용평가는 제대로 작동하고 있... (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=327657
-- GS건설, 올해 도시정비 수주 11조원 돌파…창사 이래 최대 실적 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR202612201708291LN
-- 미국, 영주권 없는 소말리아 난민 4,400여 명 추방 추진…국토안보부 작... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632774
-- 고양시'글로벌 AI 허브'유치 총력전 (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044724
-- AI 해킹 넉달 새 91배…잠 못 드는 전세계 CEO들 (dt.co.kr) https://www.dt.co.kr/article/12101546?ref=naver
-- "4인 가구 연 150만 원 바우처 드려요" 월 5만 원 수령 조건은? (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3787624
-- 식품·뷰티·패션 수출기업 8할이 "한류가 수출에 도움" (weeklytrade.co.kr) https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102852
-- 한은 "물가상승률 2% 복귀, 2028년 하반기 전망" (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=157684
-- 47만명 찾은 구미라면축제, 시민이 뽑은 구미 10대 뉴스 2년 연속 1위 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094972
-- 순천시, 박홍근 장관에게 2조원대 철도 건설 사업 등 4대 현안 건의 (srtimes.kr) http://www.srtimes.kr/news/articleView.html?idxno=220870
-- 익산역 빠진 신규노선 신설 "중복투자-빨대효과" (jjn.co.kr) http://www.jjn.co.kr/news/articleView.html?idxno=1060508
-- 부산은 외국인 관광객으로 '북적'…이웃 경남은 '썰렁' (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=592960
-- 대구 달성군, 내년 예산 1조1695억원 확정…올해보다 127억원 늘어 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094973
-- [팽동현의 테크픽] AI에이전트 각축장 된 韓… ‘모두아이’ 잘 클까 (dt.co.kr) https://www.dt.co.kr/article/12101545?ref=naver
-- 부실기업 솎아낸다더니…올 4곳뿐 (mk.co.kr) https://www.mk.co.kr/article/12238645
-- GS건설, 올해 도시정비 수주 11조원 돌파…창사 이래 최대 (yna.co.kr) https://www.yna.co.kr/view/AKR20261220042700003?input=1195m
-- 광산구청, 사회서비스 일자리 1만 1,530명 지원…복지행정 11관왕 (srtimes.kr) http://www.srtimes.kr/news/articleView.html?idxno=220871
-- AI 사이버 공격 4개월 새 91배…기업들 비상 대응 나서 (segye.com) https://www.segye.com/newsView/20261220508034?OutUrl=naver
-- 내년 저PBR 기업 주주환원 압박 세진다 (mk.co.kr) https://www.mk.co.kr/article/12238644
-- [ 이슈 & 경제 ] 소집단 활동으로 꽃피우는 생명존중 문화 (kyeonggi.com) https://www.kyeonggi.com/article/20261220580107
-- 증권주 배당수익률 8%시대…역대급 실적에 '잔칫상' 예고 (mk.co.kr) https://www.mk.co.kr/article/12238646
-- 산업부·코트라, 내년 수출 바우처 역대 최대 949억 지원 (seoul.co.kr) https://www.seoul.co.kr/news/economy/2026/12/20/20261220500077?wlog_tag3=naver
-- 오바마 멘토 “韓銀 이전하면 기능 약화”… “독도로 가라” 반론도 (sedaily.com) https://www.sedaily.com/article/20128896?ref=naver
-- [월요논단] 일상 파고드는 보이스피싱, '의심'이 최선의 방어다 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261220010006644
-- [르포] 전세 쏟아냈던 올파포, 입주 2년 만에 '시한부 전세 ' 등장…내년... (ajunews.com) https://www.ajunews.com/view/20261220145412268
-- [아침을 열면서] ‘문화거리’, ‘문화광장’이 만드는 창조 도시 (kyeonggi.com) https://www.kyeonggi.com/article/20261220580103
-- 민주-국힘 대전시당, '수소트램' 최종결정 놓고 신경전 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261220010006892
-- 대전 수소트램 2029년 도심 첫 운행… 이르면 3월 주요 공사 마무리 시운... (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261220010006854
+- 기타법인 89조 순매수의 착시…삼전·하닉 빼면 1.8조 '팔자' (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103532
+- 평택시·민주당 평택갑, 아주대병원부터 GTX까지…지역 현안 해결 ‘맞... (kyeonggi.com) https://www.kyeonggi.com/article/20261220580263
+- AI 사이버공격 넉 달 새 ‘91배’ 급증… 글로벌 CEO들 공포 (busan.com) https://www.busan.com/view/busan/view.php?code=2026122018050442322
+- 25세 사회초년생이 1년 만에 모은 7500만원…전문가가 계좌 들여다보더... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184826
+- 서울 집값 97주 만에 꺾였다…송파 -0.76%·강남발 조정 한강·외곽 확산 (segye.com) https://www.segye.com/newsView/20261220508738?OutUrl=naver
+- 경기교육청, 현장의 벽 허문다…처우 개선·행정 혁신·교육 내실화 속... (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=91879
+- [주간수급리포트] 3대 수급 주체 모두 외면…SK하이닉스 2.5조 순매도 (etoday.co.kr) https://www.etoday.co.kr/news/view/2662834
+- 산타는 코스닥을 더 좋아했다…10년 중 8번 상승 (ajunews.com) https://www.ajunews.com/view/20261220142420183
+- 10년간 새해 코스피 평균 3.49%·코스닥 2.72% 상승…내년에도 웃을까 (ajunews.com) https://www.ajunews.com/view/20261220141014169
+- 건보공단 특사경법 갈등 확산…의료계·노동계 내년 1월 맞불집회 '예고... (k-health.com) https://www.k-health.com/news/articleView.html?idxno=102981
+- 반려 새 나뭇가지 장난감, 플라스틱과 어떻게 다를까 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=426409
+- "2년 전 그 폭락 기억하시나요?"… 일본 금리 31년 만에 최고, 성탄절 앞... (fnnews.com) https://www.fnnews.com/news/202612201756205024
+- [미지답 칼럼] 규제에 발목 잡힌 '대한민국 과학의 심장' (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026120609580004110?did=NA
+- 파견검사 0명인데... 조작기소 특검 21일 공식 출범 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122014000000737?did=NA
+- 시 보조금 48억7000만 원 전액 삭감에 존립 위기 내몰린 파주…연맹의 ... (sports.donga.com) https://sports.donga.com/sports/article/all/20261220/135233108/1
+- 2위는 카톡 안 보고 인스타 하기…연애할 때 상대방에 '정뚝떨' 순간 1위... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184638
+- 입지·수요·균형발전 갖춘 '대구 돔구장'…수도권 문화 쏠림 맞서는 '남... (imaeil.com) https://www.imaeil.com/page/view/2026121921364776016
+- 진주시 2027년 농업 기술 지원 보조사업 신청 접수 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501884
+- 고성군의회 제314회 제2차 정례회 폐회 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501842
+- 경남교육청 올해 정책 성과·현장 우수 사례 한자리서 공유 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501684
+- [사설]지역 소상공인 한숨 외면하면 안된다 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797756939695910018
+- 창녕군의회, 농지전수조사에 따른 농민 보호 대책 마련 촉구 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501811
+- 창원시, CTX-진해선 이어 진해에 항만물류대학 조성 첫발 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501830
+- 양산도시 철도 개통 맞춰 시내버스 일부 노선 조정 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501854
+- 사설-아르바이트 청소년 노동인권 보장을 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501787
+- 신한 "출산 축하금 1000만원", KB "우리는 이미 시행" (sidae.com) https://www.sidae.com/article/2026121814443251442
+- 민형배, 서남권 대도약 청사진 제시…의료·산업·교육 혁신으로 균형발... (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=759963
+- 백승규 창원시의원 "장기 지연 사업 정리·유휴부지 활용해야" (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501818
+- 황점복 창원시의원 "마산 버스터미널 3곳 통합해야" (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501819
+- 31일 양산도시 철도 개통 맞춰 사송신도시 버스 노선 통합 조정 (knnews.co.kr) https://www.knnews.co.kr/news/articleView.php?idxno=1557917

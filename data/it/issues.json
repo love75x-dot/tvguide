@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-20T17:10:45.156579+09:00",
+ "updated": "2026-12-20T18:08:41.808982+09:00",
  "all": [
   {
    "name": "그램 프로",
-   "count": 45,
+   "count": 30,
    "items": [
+    {
+     "title": "LG전자, '990g' 16형 그램 프로 공개… \"초경량·온디바이스 AI로 프리미...",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91882",
+     "t": "2026-12-20T18:04:00+09:00",
+     "by": "industrynews.co.kr"
+    },
+    {
+     "title": "‘LG 그램 프로’ 16인치도 1㎏ 아래로",
+     "link": "https://www.sedaily.com/article/20128943?ref=naver",
+     "t": "2026-12-20T17:56:00+09:00",
+     "by": "sedaily.com"
+    },
     {
      "title": "LG전자, 16형 노트북 무게 1kg 벽 깼다…2027년형 그램 프로 공개",
      "link": "https://www.ddaily.co.kr/page/view/2026122009413600678",
@@ -22,25 +34,127 @@
      "link": "https://www.kmib.co.kr/article/20261220500831",
      "t": "2026-12-20T16:20:00+09:00",
      "by": "kmib.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "개인정보 유출",
+   "count": 22,
+   "items": [
+    {
+     "title": "한수원도 뚫렸다…임직원 1만 7000명 개인정보 유출",
+     "link": "https://www.sedaily.com/article/20128949?ref=naver",
+     "t": "2026-12-20T18:08:00+09:00",
+     "by": "sedaily.com"
     },
     {
-     "title": "16형 화면에 990g… LG 그램 프로, 노트북 '1kg의 벽' 아래로",
-     "link": "http://www.kdfnews.com/news/articleView.html?idxno=192527",
-     "t": "2026-12-20T15:30:00+09:00",
-     "by": "kdfnews.com"
+     "title": "한수원도 해킹 …임직원 1만7000명 개인정보 유출",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003815",
+     "t": "2026-12-20T18:04:00+09:00",
+     "by": "it.chosun.com"
     },
     {
-     "title": "16인치 노트북 990g 시대…LG 그램 프로, 초경량 기준 바꿨다",
-     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294654",
-     "t": "2026-12-20T14:50:00+09:00",
-     "by": "goodkyung.com"
+     "title": "한수원 임직원·퇴직자 1.7만명 개인정보 유출…\"원전 제어망은 이상無...",
+     "link": "https://www.newsis.com/view/NISX20261220_0003916546",
+     "t": "2026-12-20T17:56:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "한수원도 해킹 당했다…임직원 1만7천명 개인정보 유출",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353931?division=NAVER",
+     "t": "2026-12-20T17:50:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
+    {
+     "title": "한수원, 1만 7천여 명 임직원 개인정보 유출 …원전 제어망은 안전",
+     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237350",
+     "t": "2026-12-20T17:37:00+09:00",
+     "by": "mbn.mk.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "비대면 진료",
+   "count": 21,
+   "items": [
+    {
+     "title": "비대면 진료 24일 정식 시행…초진 처방은 원칙적으로 7일 이내",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095004",
+     "t": "2026-12-20T17:36:00+09:00",
+     "by": "kyongbuk.co.kr"
+    },
+    {
+     "title": "비대면 진료, 24일부터 시행…초진 처방 7일 제한·전화 진료 허용",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=220879",
+     "t": "2026-12-20T17:28:00+09:00",
+     "by": "srtimes.kr"
+    },
+    {
+     "title": "비대면 진료 24일 정식 시행 들어가…초진 처방 7일·연 1회 최대 30일 적...",
+     "link": "https://www.kbsm.net/news/view.php?idx=546773",
+     "t": "2026-12-20T16:54:00+09:00",
+     "by": "kbsm.net"
+    },
+    {
+     "title": "비대면 진료 24일 시행…초진 처방 7일·연 1회 최대 30일",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=791157",
+     "t": "2026-12-20T16:50:00+09:00",
+     "by": "slist.kr"
+    },
+    {
+     "title": "'비대면 진료', 24일 정식 시행…'초진', 지역·일수 제한 없이",
+     "link": "http://www.inews24.com/view/9990100",
+     "t": "2026-12-20T16:33:00+09:00",
+     "by": "inews24.com"
+    }
+   ]
+  },
+  {
+   "name": "해킹",
+   "count": 40,
+   "items": [
+    {
+     "title": "한수원도 해킹 …임직원 1만7000명 개인정보 유출",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003815",
+     "t": "2026-12-20T18:04:00+09:00",
+     "by": "it.chosun.com"
+    },
+    {
+     "title": "한수원, 해킹 피해로 직원 1.7만명 자료 유출 …원전 제어망은 안전",
+     "link": "https://www.jasm.co.kr/news/view/328734/?sc=Naver",
+     "t": "2026-12-20T17:52:00+09:00",
+     "by": "jasm.co.kr"
+    },
+    {
+     "title": "한수원도 해킹 당했다…임직원 1만7천명 개인정보 유출",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353931?division=NAVER",
+     "t": "2026-12-20T17:50:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
+    {
+     "title": "한수원, 해킹 으로 직원 자료 유출 ...\"기술 유출 없어\"",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612201743452607",
+     "t": "2026-12-20T17:43:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "한수원, 해킹 으로 임직원 정보 유출 …\"원전 제어망은 안뚫려\"",
+     "link": "https://www.kado.net/news/articleView.html?idxno=2092651",
+     "t": "2026-12-20T17:42:00+09:00",
+     "by": "kado.net"
     }
    ]
   },
   {
    "name": "노트북",
-   "count": 37,
+   "count": 24,
    "items": [
+    {
+     "title": "LG전자, 990g 대화면 노트북 공개…온디바이스 AI 강화한 2027년형 그램 ...",
+     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43326",
+     "t": "2026-12-20T18:06:00+09:00",
+     "by": "aitimes.kr"
+    },
     {
      "title": "LG전자, 16형 노트북 무게 1kg 벽 깼다…2027년형 그램 프로 공개",
      "link": "https://www.ddaily.co.kr/page/view/2026122009413600678",
@@ -64,156 +178,42 @@
      "link": "https://www.goodkyung.com/news/articleView.html?idxno=294654",
      "t": "2026-12-20T14:50:00+09:00",
      "by": "goodkyung.com"
-    },
-    {
-     "title": "‘주방가전부터 세탁기• 노트북 까지’⋯ 삼성•LG, ‘CES’서 차세대 신...",
-     "link": "https://www.viva100.com/article/20261220500356",
-     "t": "2026-12-20T14:20:00+09:00",
-     "by": "viva100.com"
-    }
-   ]
-  },
-  {
-   "name": "비대면 진료",
-   "count": 19,
-   "items": [
-    {
-     "title": "비대면 진료 24일 정식 시행 들어가…초진 처방 7일·연 1회 최대 30일 적...",
-     "link": "https://www.kbsm.net/news/view.php?idx=546773",
-     "t": "2026-12-20T16:54:00+09:00",
-     "by": "kbsm.net"
-    },
-    {
-     "title": "비대면 진료 24일 시행…초진 처방 7일·연 1회 최대 30일",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=791157",
-     "t": "2026-12-20T16:50:00+09:00",
-     "by": "slist.kr"
-    },
-    {
-     "title": "'비대면 진료', 24일 정식 시행…'초진', 지역·일수 제한 없이",
-     "link": "http://www.inews24.com/view/9990100",
-     "t": "2026-12-20T16:33:00+09:00",
-     "by": "inews24.com"
-    },
-    {
-     "title": "\"병원 안 가고 집에서 진료\"…24일부터 비대면 진료 본격 시행",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=734630",
-     "t": "2026-12-20T16:06:00+09:00",
-     "by": "hidomin.com"
-    },
-    {
-     "title": "비대면 진료 제도화 초읽기…초진 처방 7일 원칙·연 1회 최대 30일",
-     "link": "https://www.globalepic.co.kr/view.php?ud=2026122015213664677cc35ccc5c_29",
-     "t": "2026-12-20T15:26:00+09:00",
-     "by": "globalepic.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "해킹",
-   "count": 35,
-   "items": [
-    {
-     "title": "AI 해킹 넉달 새 91배…잠 못 드는 전세계 CEO들",
-     "link": "https://www.dt.co.kr/article/12101546?ref=naver",
-     "t": "2026-12-20T17:07:00+09:00",
-     "by": "dt.co.kr"
-    },
-    {
-     "title": "AI 해킹 시대…세계는 지금 ‘인터넷 없이 사는 법’ 다시 배운다",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/20/Q3OFRF5JXRFPPH7EPVV4YGUD2U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-20T17:01:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "\" 해킹 한 번에 식탁 안전까지 뚫릴라\"…식품업계, 보안 투자 확대",
-     "link": "https://www.ajunews.com/view/20261220140655163",
-     "t": "2026-12-20T16:20:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "보름 만에 ‘대기업 31곳’ 뚫렸다… 해킹 신고 1년 새 10배",
-     "link": "https://www.ekn.kr/web/view.php?key=20261220026505810",
-     "t": "2026-12-20T16:20:00+09:00",
-     "by": "ekn.kr"
-    },
-    {
-     "title": "준오헤어 홈페이지 해킹 …고객 개인정보 ·주문내역·문의사항 유출",
-     "link": "https://www.mt.co.kr/living/2026/12/20/2026122015245241466",
-     "t": "2026-12-20T15:59:00+09:00",
-     "by": "mt.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "개인정보 유출",
-   "count": 18,
-   "items": [
-    {
-     "title": "미용실도 털렸다... 준오헤어, 고객 개인정보 유출 \"이름·주소 연락처까...",
-     "link": "https://www.insight.co.kr/news/586839",
-     "t": "2026-12-20T16:04:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "웅진씽크빅 해킹 피해 어디까지… 개인정보 유출 시스템 16곳",
-     "link": "https://www.mediapen.com/news/view/1146074",
-     "t": "2026-12-20T15:52:00+09:00",
-     "by": "mediapen.com"
-    },
-    {
-     "title": "준오헤어 고객 개인정보 유출…이름·연락처부터 배송지 주소까지",
-     "link": "https://www.kyeonggi.com/article/20261220580198",
-     "t": "2026-12-20T15:52:00+09:00",
-     "by": "kyeonggi.com"
-    },
-    {
-     "title": "포스코이앤씨, 더샵 홈페이지 회원 개인정보 유출 확인",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=426322",
-     "t": "2026-12-20T15:20:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "인스웨이브, 기술지원 사이트 해킹 으로 개인정보 유출",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42367",
-     "t": "2026-12-20T15:20:00+09:00",
-     "by": "globale.co.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 21,
+   "count": 23,
    "items": [
     {
-     "title": "中 추격 막으려… 美, AI 반도체 이어 알고리즘까지 빗장",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/20/26JBDMEHPVHZ3DCYHHBBA3FE5U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-20T17:01:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "[단독] 가전 넘어 반도체 로… LG전자, 메타 인스타 칩 만든다",
-     "link": "https://www.hankyung.com/article/202612201143i",
-     "t": "2026-12-20T16:56:00+09:00",
+     "title": "[단독] 메타도 인정한 가전 칩 경쟁력…LG, '맞춤형 반도체 ' 새 먹거리로",
+     "link": "https://www.hankyung.com/article/2026122013211",
+     "t": "2026-12-20T17:52:00+09:00",
      "by": "hankyung.com"
     },
     {
-     "title": "코트라, 내년 수출바우처 949억원 지원…원전· 반도체 ·조선 해외 공급...",
-     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2423916",
-     "t": "2026-12-20T16:56:00+09:00",
-     "by": "webeconomy.co.kr"
+     "title": "반도체 빼면 韓 손해봤는데…AI 초호황 무시하고 막무가내 압박",
+     "link": "https://www.sedaily.com/article/20128931?ref=naver",
+     "t": "2026-12-20T17:47:00+09:00",
+     "by": "sedaily.com"
     },
     {
-     "title": "한미 '핵잠수함·마스가' 속도 내나.. 반도체 ·車 대미 투자는 부담",
-     "link": "https://www.mt.co.kr/industry/2026/12/20/2026122011155721550",
-     "t": "2026-12-20T15:30:00+09:00",
-     "by": "mt.co.kr"
+     "title": "반도체 호황의 역설… 수출 늘수록 커지는 美 현지 생산 압박",
+     "link": "https://www.hankookilbo.com/news/article/A2026122012440004342?did=NA",
+     "t": "2026-12-20T17:46:00+09:00",
+     "by": "hankookilbo.com"
     },
     {
-     "title": "마이크론 호실적·미중 협력에 ' 반도체 고점론' 한풀 꺾이나",
-     "link": "https://www.g-enews.com/view.php?ud=20261218150107207027fa31d75c_1",
-     "t": "2026-12-20T14:20:00+09:00",
-     "by": "g-enews.com"
+     "title": "'파죽지세' 삼성 반도체 … 1년 만에 'D램 왕좌' 되찾는다",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008362",
+     "t": "2026-12-20T17:36:00+09:00",
+     "by": "asiatoday.co.kr"
+    },
+    {
+     "title": "대미흑자, 반도체 반짝효과 … 삼전닉스 238조 내놔도 美 추가요구",
+     "link": "https://www.mk.co.kr/article/12238750",
+     "t": "2026-12-20T17:33:00+09:00",
+     "by": "mk.co.kr"
     }
    ]
   }

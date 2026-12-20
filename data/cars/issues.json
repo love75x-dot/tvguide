@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-20T17:10:45.156579+09:00",
+ "updated": "2026-12-20T18:08:41.808982+09:00",
  "car": [
   {
    "name": "LG이노텍",
-   "count": 34,
+   "count": 35,
    "items": [
+    {
+     "title": "LG이노텍, CES서 로봇 혁신기술 쏟아낸다",
+     "link": "https://www.mk.co.kr/article/12238716",
+     "t": "2026-12-20T17:28:00+09:00",
+     "by": "mk.co.kr"
+    },
     {
      "title": "LG이노텍, CES 2027서 피지컬 AI 솔루션 40여종 공개",
      "link": "http://www.srtimes.kr/news/articleView.html?idxno=220876",
@@ -24,16 +30,10 @@
      "by": "sedaily.com"
     },
     {
-     "title": "로봇 '눈·손'부터 '두뇌'까지…LG이노텍, 피지컬AI 솔루션 공개",
-     "link": "https://www.nocutnews.co.kr/news/6624498?utm_source=naver&utm_medium=article&utm_campaign=20261220143726",
-     "t": "2026-12-20T14:38:00+09:00",
-     "by": "nocutnews.co.kr"
-    },
-    {
-     "title": "LG이노텍, CES 2027서 로봇· 자율주행 부품 40여 종 공개",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907429",
-     "t": "2026-12-20T14:14:00+09:00",
-     "by": "newsworks.co.kr"
+     "title": "로봇 눈부터 손끝까지 제어…LG이노텍, 고성능 센서 처음 선보인다",
+     "link": "https://www.sedaily.com/article/20128862?ref=naver",
+     "t": "2026-12-20T15:20:00+09:00",
+     "by": "sedaily.com"
     }
    ]
   },
@@ -41,6 +41,12 @@
    "name": "로봇",
    "count": 36,
    "items": [
+    {
+     "title": "LG이노텍, CES서 로봇 혁신기술 쏟아낸다",
+     "link": "https://www.mk.co.kr/article/12238716",
+     "t": "2026-12-20T17:28:00+09:00",
+     "by": "mk.co.kr"
+    },
     {
      "title": "美·EU 탈중국 압박에 부품사 희비…전장·로봇 '웃고' 모터·타이어 '울...",
      "link": "https://www.ajunews.com/view/20261220124702038",
@@ -64,19 +70,55 @@
      "link": "https://www.donga.com/news/Economy/article/all/20261220/135232142/1",
      "t": "2026-12-20T15:21:00+09:00",
      "by": "donga.com"
+    }
+   ]
+  },
+  {
+   "name": "현대차",
+   "count": 34,
+   "items": [
+    {
+     "title": "새판 짜는 현대차·안정 택한 기아… 북미 시장 공략 '투트랙'",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008392",
+     "t": "2026-12-20T18:06:00+09:00",
+     "by": "asiatoday.co.kr"
     },
     {
-     "title": "자율주행 ·로봇 전면에…CES 2027, '피지컬 AI' 격전장 예고",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01659686645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-20T14:38:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "'10조 승부수' 던진 현대차…새만금 AI 데이터센터에 미래 운명 달려",
+     "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452571",
+     "t": "2026-12-20T18:00:00+09:00",
+     "by": "jeonmin.co.kr"
+    },
+    {
+     "title": "[오늘의 DT인] 현대차 美 성공 이끈 두 외국인… 글로벌 위기 돌파 선봉...",
+     "link": "https://www.dt.co.kr/article/12101550?ref=naver",
+     "t": "2026-12-20T17:47:00+09:00",
+     "by": "dt.co.kr"
+    },
+    {
+     "title": "현대차 ·기아 해외 시장 고전… 중국차 추격 거세져",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3458983",
+     "t": "2026-12-20T17:40:00+09:00",
+     "by": "newscj.com"
+    },
+    {
+     "title": "[기자24시] 현대차 가 아끼지 말아야 할 돈",
+     "link": "https://www.mk.co.kr/article/12238707",
+     "t": "2026-12-20T17:27:00+09:00",
+     "by": "mk.co.kr"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 28,
+   "count": 26,
    "items": [
+    {
+     "title": "자율주행 시대 성큼 다가왔는데 '타다 악몽' 되풀이할 건가 [사설]",
+     "link": "https://www.mk.co.kr/article/12238688",
+     "t": "2026-12-20T17:22:00+09:00",
+     "by": "mk.co.kr"
+    },
     {
      "title": "자율주행 체험 이어 AI안경까지...중기부 공무원들, 혁신기술 직접 써본...",
      "link": "https://www.ajunews.com/view/20261220161034406",
@@ -100,48 +142,6 @@
      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454904",
      "t": "2026-12-20T14:12:00+09:00",
      "by": "businesspost.co.kr"
-    },
-    {
-     "title": "자율주행 기술 검증 넘어 서비스 확대 탄력",
-     "link": "https://www.samdailbo.com/news/articleView.html?idxno=300105",
-     "t": "2026-12-20T13:48:00+09:00",
-     "by": "samdailbo.com"
-    }
-   ]
-  },
-  {
-   "name": "현대차",
-   "count": 31,
-   "items": [
-    {
-     "title": "美 빗장에 中 자동차 공세 신흥시장으로…현대차·기아, 중남미 방어 총...",
-     "link": "https://www.etoday.co.kr/news/view/2662664",
-     "t": "2026-12-20T17:02:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "[광화문뷰] 테슬라·BYD가 현대차에 던진 경고장",
-     "link": "https://www.ajunews.com/view/20261220133449096",
-     "t": "2026-12-20T17:02:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "‘전기차 하면 테슬라’…안방서도 혁신 이미지 밀리는 현대차·기아",
-     "link": "https://www.dt.co.kr/article/12101509?ref=naver",
-     "t": "2026-12-20T14:29:00+09:00",
-     "by": "dt.co.kr"
-    },
-    {
-     "title": "중국차에 잠식당한 현대차·기아…공장 지은 나라서도 판매 밀려",
-     "link": "https://www.jasm.co.kr/news/view/328715/?sc=Naver",
-     "t": "2026-12-20T14:12:00+09:00",
-     "by": "jasm.co.kr"
-    },
-    {
-     "title": "현대차 새만금 투자 본격화… AI 데이터센터 10조 투자",
-     "link": "http://www.jeollailbo.com/news/articleView.html?idxno=820342",
-     "t": "2026-12-20T13:38:00+09:00",
-     "by": "jeollailbo.com"
     }
    ]
   },
@@ -183,7 +183,7 @@
   },
   {
    "name": "투자",
-   "count": 22,
+   "count": 21,
    "items": [
     {
      "title": "한미 '핵잠수함·마스가' 속도 내나..반도체·車 대미 투자는 부담",

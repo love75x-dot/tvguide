@@ -235,6 +235,21 @@ details.kr summary .k b{font-weight:600;overflow:hidden;text-overflow:ellipsis;w
 .hang{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 10px}
 .hang a{font-size:13px;border:1px solid var(--line);border-radius:14px;padding:4px 10px;text-decoration:none;color:var(--text)}
 .hang a.hot{border-color:var(--brand);color:var(--brand);font-weight:700}
+.bf-sum small b{color:#e03131;font-weight:700}.bf-sum .badge{margin-left:auto;align-self:center}
+.bf-body{padding:0 14px 12px;display:grid;gap:10px}
+.bf-body h4{margin:0 0 6px;font-size:13px;color:var(--sub);font-weight:600}
+.bf-tags{display:flex;flex-wrap:wrap;gap:6px}
+.bf-tags button{border:1px solid var(--line);background:var(--tray);color:var(--text);border-radius:14px;padding:4px 10px;font:inherit;font-size:12.5px;cursor:pointer}
+.bf-tags button:hover{border-color:var(--brand);color:var(--brand)}
+.bf-titles{margin:0;padding-left:18px;font-size:14px;line-height:1.7}
+.bf-kws{display:grid;gap:4px}
+.bf-kws a{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:8px;padding:7px 10px;text-decoration:none;color:var(--text);font-size:14px}
+.bf-kws a span{margin-left:auto;color:var(--sub);font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bf-act{display:flex;flex-wrap:wrap;gap:6px}
+.bf-act button{border:1px solid var(--brand);color:var(--brand);background:var(--card);border-radius:6px;padding:6px 10px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.bf-act button:disabled{opacity:.6}
+.bf-act button.sub{border-color:var(--line);color:var(--text);font-weight:500}
+.bf-note{font-size:11.5px;color:var(--sub)}
 /* PC: 옆으로 넘기는 줄은 줄바꿈해서 다 보이게 */
 .week button:disabled{opacity:.35;cursor:default}
 /* 마트·다이소 */
@@ -322,7 +337,7 @@ details.kr summary .k b{font-weight:600;overflow:hidden;text-overflow:ellipsis;w
 .ev .meta{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px;font-size:12px;color:var(--sub);align-items:center}
 .ev .st{flex:none;font-size:12px;font-weight:600;padding:6px 9px;border-radius:8px;border:1px solid var(--line);color:var(--sub)}
 .ev .st.on{border-color:var(--accent);color:var(--accent)}
-#newsQ,#ecQ,#carQ,#fdQ{width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:9px;background:var(--card);color:var(--text);font-size:14px;margin:8px 0 2px}
+#newsQ,#ecQ,#carQ,#fdQ,#bfQ{width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:9px;background:var(--card);color:var(--text);font-size:14px;margin:8px 0 2px}
 #newsList{overflow:hidden}
 .nw{display:block;padding:10px 13px;border-bottom:1px solid var(--line);color:var(--text);text-decoration:none;font-size:14px}
 .nw:last-child{border:0}
@@ -450,6 +465,15 @@ nav.main button:first-child{margin-left:auto}nav.main button:last-child{margin-r
   <div class="chips" id="fdTags" style="margin-top:10px;flex-wrap:wrap"></div>
   <input id="fdQ" style="margin-bottom:8px" type="search" placeholder="제목 검색">
   <div class="card" id="fdList"><div class="empty">불러오는 중…</div></div>
+</section>
+<!-- ===================== 건강 · 효능 글감 ===================== -->
+<section class="view" id="v-benefit">
+  <div class="sec"><h2>○○의 효능 글감</h2></div>
+  <div class="info" style="margin:-4px 0 8px">과일·채소·식품·영양제를 효능과 이어서 블로그 글감으로 만들어 줘요. <b>식품별</b>은 「귤의 효능」처럼, <b>효능별</b>은 「혈당에 좋은 음식」처럼 쓰기 좋아요. 「검색량 보기」를 누르면 네이버 한 달 검색량과 블로그 글 수가 나와요.</div>
+  <div class="seg" id="bfMode"><button data-m="food">식품별로 보기</button><button data-m="need">효능별로 보기</button></div>
+  <input id="bfQ" type="search" style="margin:10px 0 8px" placeholder="검색 (예: 생강, 유산균, 혈당)">
+  <div class="chips" id="bfKinds"></div>
+  <div id="bfList" class="htopics"></div>
 </section>
 <!-- ===================== 편성표 ===================== -->
 <section class="view" id="v-schedule">
@@ -679,7 +703,7 @@ const CATS = {
   econ:   {pages:[["econ","경제·정책"]]},
   living: {pages:[["lnews","리빙 소식"],["trend","쇼핑 트렌드"],["mart","대형마트소식"],["recipe","요리레시피"]]},
   it:     {pages:[["car","자동차"],["moto","오토바이"],["itnews","IT/컴퓨터"]]},
-  health: {pages:[["health","건강 뉴스"]]},
+  health: {pages:[["health","건강 뉴스"],["benefit","효능 글감"]]},
   sports: {pages:[["sportsnews","스포츠 소식"]]},
   kw:     {pages:[["kw","키워드"]]},
   etc:    {pages:[["kw","키워드"]]},
@@ -694,7 +718,7 @@ function show(v, s){
 /* 각 분야 화면 → 황금 키워드 분야 (바로가기 버튼) */
 const GK_OF = {econ:"재테크", car:"자동차/바이크", moto:"자동차/바이크", itnews:"IT/컴퓨터",
   lnews:"리빙/푸드", trend:"리빙/푸드", mart:"리빙/푸드", recipe:"리빙/푸드",
-  health:"건강", sportsnews:"스포츠", ent:"연예·방송", news:"연예·방송", tv:"연예·방송"};
+  health:"건강", benefit:"건강", sportsnews:"스포츠", ent:"연예·방송", news:"연예·방송", tv:"연예·방송"};
 async function gkJump(c){
   gkCat = c; store.set("gkCat", c); gkShown = 10;
   go("kw", "kw");
@@ -756,6 +780,7 @@ function go(c, p){
     loadShop();
   }
   else if(["recipe","itnews","health","lnews","sportsnews"].includes(page)){ show("feed"); loadFeed(page); }
+  else if(page === "benefit"){ show("benefit"); loadBenefit(); }
   else if(page === "table"){ show("table"); tbRender(); }
   else if(page === "image"){ show("image"); drawImg(); }
 }
@@ -785,6 +810,136 @@ function drawHealthTopics(){
       ${t.items.map(a => `<a class="nw" href="${esc(a.link)}" target="_blank" rel="noopener">${esc(a.title)}<small>${esc(a.by||"")}</small></a>`).join("")}</details>`).join("") || '<div class="empty">아직 모인 소재가 없어요.</div>'}</div>`;
   document.querySelectorAll("#hKinds button").forEach(b => b.onclick = () => { hKind = b.dataset.k; drawHealthTopics(); });
 }
+
+/* ---------- 건강 · 효능 글감 (config/benefits.json) ---------- */
+let BF = null, bfMode = store.get("bfMode", "food"), bfKind = "season", bfNeed = null, bfHot = {}, bfOpen = null;
+const bfVol = {};
+const bfMonth = () => +kst(new Date()).toISOString().slice(5, 7);
+const bfIn = it => { if(!it.season) return false; const [a, b] = it.season, m = bfMonth(); return a <= b ? m >= a && m <= b : m >= a || m <= b; };
+const bfSeason = it => it.season ? `제철 ${it.season[0]}~${it.season[1]}월` : "사계절";
+const bfKw = name => (BF.needs.find(x => x.name === name) || {kw: name}).kw;
+const bfNorm = s => String(s).replace(/\s+/g, "");
+function bfKws(it){
+  const n = it.name, K = it.kind;
+  const tail = K === "영양제·건강식품" ? ["효능","부작용","먹는 시간","추천","하루 권장량"]
+    : K === "차·음료" ? ["효능","부작용","마시는 법","하루 섭취량","칼로리"]
+    : K === "약재·한방" ? ["효능","부작용","먹는 법","하루 섭취량","가격"]
+    : ["효능","부작용","먹는 법","칼로리","보관법"];
+  return tail.map(t => n + " " + t);
+}
+function bfTitles(it){
+  const n = it.name, g = it.good.map(bfKw), sup = it.kind === "영양제·건강식품";
+  const t = [`${n}의 효능 총정리, 부작용과 하루 적정량까지`,
+    sup ? `${g[0]}에 좋은 ${n}, 먹는 시간과 고르는 법` : `${g[0]}에 좋은 ${n}, 제대로 먹는 방법`];
+  if(g[1]) t.push(`${n} 꾸준히 먹으면 생기는 변화 (${g.slice(0, 3).join("·")})`);
+  if(bfIn(it)) t.push(`${bfMonth()}월 제철 ${n}, 효능과 맛있게 고르는 법`);
+  t.push(`${n} 부작용, 이런 분은 주의하세요`);
+  return t;
+}
+function bfNeedKws(nd){
+  const kinds = new Set(BF.items.filter(i => i.good.includes(nd.name)).map(i => i.kind)), k = nd.kw;
+  return [`${k}에 좋은 음식`, kinds.has("과일") && `${k}에 좋은 과일`, kinds.has("차·음료") && `${k}에 좋은 차`,
+    kinds.has("영양제·건강식품") && `${k} 영양제`, kinds.has("채소") && `${k}에 좋은 채소`].filter(Boolean).slice(0, 5);
+}
+function bfNeedTitles(nd){
+  const k = nd.kw, foods = BF.items.filter(i => i.good.includes(nd.name)), fr = foods.filter(i => i.kind === "과일");
+  const ss = foods.filter(bfIn).slice(0, 3).map(i => i.name);
+  const t = [`${k}에 좋은 음식 ${Math.min(foods.length, 7)}가지, 매일 챙겨 먹기 좋은 것만 골랐어요`];
+  if(fr.length >= 2) t.push(`${k}에 좋은 과일 BEST ${Math.min(fr.length, 5)} (${fr.slice(0, 3).map(i => i.name).join("·")})`);
+  if(foods.some(i => i.kind === "차·음료")) t.push(`${k}에 좋은 차, 하루 한 잔으로 시작하기`);
+  if(foods.some(i => i.kind === "영양제·건강식품")) t.push(`${k} 영양제 추천, 성분별 고르는 법`);
+  if(ss.length) t.push(`${bfMonth()}월 제철 ${ss.join("·")}로 ${k} 챙기는 법`);
+  return t;
+}
+const bfVolTxt = k => { const r = bfVol[bfNorm(k)]; if(r === undefined) return ""; if(!r) return "조회 실패";
+  return `월 ${r.q == null ? "-" : fmtN(r.q)} · 글 ${r.blog == null ? "-" : fmtN(r.blog)}${r.grade ? ` <span class="gd2 ${r.grade}">${GKL[r.grade]}</span>` : ""}`; };
+const bfKwBox = kws => `<div class="bf-kws" data-kws="${esc(JSON.stringify(kws))}">${kws.map(k =>
+  `<a href="https://search.naver.com/search.naver?query=${encodeURIComponent(k)}" target="_blank" rel="noopener">${esc(k)}<span data-vk="${esc(bfNorm(k))}">${bfVolTxt(k)}</span></a>`).join("")}</div>`;
+const bfActs = `<div class="bf-act"><button data-act="vol">📊 검색량 보기</button><button data-act="copy">📋 글감 복사</button><button class="sub" data-act="ks">🔎 키워드 자세히</button></div>`;
+
+async function loadBenefit(){
+  const box = document.getElementById("bfList");
+  if(!BF){ box.innerHTML = '<div class="empty">불러오는 중…</div>'; BF = await getJSON("config/benefits.json", null); }
+  if(!BF){ box.innerHTML = '<div class="empty">효능 목록을 불러오지 못했어요. 잠시 후 다시 열어 주세요.</div>'; return; }
+  const tp = (await getJSON("data/health/topics.json", {topics:[]})).topics || [];
+  bfHot = {}; tp.forEach(t => bfHot[bfNorm(t.name)] = t.count);
+  if(!bfNeed) bfNeed = (BF.needs.find(n => bfHot[bfNorm(n.kw)]) || BF.needs[0]).name;
+  bfDraw();
+}
+function bfDraw(){
+  document.querySelectorAll("#bfMode button").forEach(b => b.classList.toggle("on", b.dataset.m === bfMode));
+  const q = bfNorm(document.getElementById("bfQ").value).toLowerCase(), kb = document.getElementById("bfKinds"), box = document.getElementById("bfList");
+  const hot = it => bfHot[bfNorm(it.name)] || 0;
+  if(bfMode === "food"){
+    const nS = BF.items.filter(bfIn).length, nH = BF.items.filter(hot).length;
+    const ks = [["season", `🍊 ${bfMonth()}월 제철`, nS], ...(nH ? [["hot", "🔥 요즘 기사", nH]] : []), ["all", "전체", BF.items.length],
+      ...BF.kinds.map(k => [k, k, BF.items.filter(i => i.kind === k).length])];
+    if(!ks.some(k => k[0] === bfKind)) bfKind = "season";
+    kb.innerHTML = ks.map(([k, l, n]) => `<button data-k="${esc(k)}" class="${k === bfKind && !q ? "on" : ""}">${esc(l)}<small>${n}</small></button>`).join("");
+    let list = q ? BF.items.filter(i => (i.name + i.kind + i.good.join("") + i.good.map(bfKw).join("")).toLowerCase().replace(/\s+/g, "").includes(q))
+      : BF.items.filter(i => bfKind === "all" || (bfKind === "season" ? bfIn(i) : bfKind === "hot" ? hot(i) : i.kind === bfKind));
+    list = list.map((it, i) => [it, i]).sort((a, b) => (hot(b[0]) - hot(a[0])) || (bfIn(b[0]) - bfIn(a[0])) || (a[1] - b[1])).map(x => x[0]);
+    box.innerHTML = list.map(it => `<details class="ht" data-n="${esc(it.name)}"${bfOpen === it.name ? " open" : ""}><summary class="bf-sum"><b>${esc(it.name)}</b><small>${esc(it.kind)} · ${bfSeason(it)}${hot(it) ? ` · <b>🔥 기사 ${hot(it)}건</b>` : ""}</small>${bfIn(it) ? '<span class="badge green">지금 제철</span>' : ""}</summary>
+      <div class="bf-body">
+        <div><h4>연관 효능 · 누르면 같은 효능의 식품을 모아 봐요</h4><div class="bf-tags">${it.good.map(g => `<button data-need="${esc(g)}">${esc(g)}</button>`).join("")}</div></div>
+        <div><h4>추천 글 제목</h4><ol class="bf-titles">${bfTitles(it).map(t => `<li>${esc(t)}</li>`).join("")}</ol></div>
+        <div><h4>쓸 만한 키워드 · 누르면 네이버 검색</h4>${bfKwBox(bfKws(it))}</div>
+        ${bfActs}</div></details>`).join("") || '<div class="empty">찾는 식품이 없어요. 다른 이름으로 검색해 보세요.</div>';
+  } else {
+    const cnt = n => BF.items.filter(i => i.good.includes(n.name)).length;
+    const needs = BF.needs.filter(n => !q || bfNorm(n.name + n.kw).toLowerCase().includes(q) || BF.items.some(i => i.good.includes(n.name) && bfNorm(i.name).toLowerCase() === q));
+    if(needs.length && !needs.some(n => n.name === bfNeed)) bfNeed = needs[0].name;
+    kb.innerHTML = needs.map(n => `<button data-need="${esc(n.name)}" class="${n.name === bfNeed ? "on" : ""}">${bfHot[bfNorm(n.kw)] ? "🔥 " : ""}${esc(n.name)}<small>${cnt(n)}</small></button>`).join("");
+    const nd = BF.needs.find(n => n.name === bfNeed);
+    if(!needs.length || !nd){ box.innerHTML = '<div class="empty">찾는 효능이 없어요.</div>'; return; }
+    const foods = BF.items.filter(i => i.good.includes(nd.name));
+    const groups = BF.kinds.map(k => [k, foods.filter(i => i.kind === k)]).filter(g => g[1].length);
+    box.innerHTML = `<div class="ht" data-need-card="${esc(nd.name)}"><div class="bf-sum" style="padding:11px 14px;display:flex;gap:8px;align-items:baseline"><b style="font-size:16px">${esc(nd.name)}</b><small style="color:var(--sub);font-size:12px">연관 식품 ${foods.length}개${bfHot[bfNorm(nd.kw)] ? ` · <b>🔥 요즘 기사 ${bfHot[bfNorm(nd.kw)]}건</b>` : ""}</small></div>
+      <div class="bf-body">
+        <div><h4>추천 글 제목</h4><ol class="bf-titles">${bfNeedTitles(nd).map(t => `<li>${esc(t)}</li>`).join("")}</ol></div>
+        <div><h4>쓸 만한 키워드 · 누르면 네이버 검색</h4>${bfKwBox(bfNeedKws(nd))}</div>
+        <div><h4>글에 넣을 식품 · 누르면 그 식품 글감으로 가요 <small>(🍊 = 지금 제철)</small></h4>${groups.map(([k, l]) => `<div style="margin-bottom:6px"><div class="bf-note" style="margin-bottom:3px">${esc(k)}</div><div class="bf-tags">${l.map(i => `<button data-food="${esc(i.name)}">${bfIn(i) ? "🍊 " : ""}${esc(i.name)}</button>`).join("")}</div></div>`).join("")}</div>
+        ${bfActs}</div></div>`;
+  }
+}
+function bfCopyText(card){
+  const kws = JSON.parse(card.querySelector(".bf-kws").dataset.kws), titles = [...card.querySelectorAll(".bf-titles li")].map(l => l.textContent);
+  const kwl = kws.map(k => { const r = bfVol[bfNorm(k)]; return `- ${k}${r && r.q != null ? ` (한 달 검색 ${r.q.toLocaleString()}회${r.blog != null ? `, 블로그 글 ${r.blog.toLocaleString()}개` : ""})` : ""}`; }).join("\n");
+  if(card.dataset.n){
+    const it = BF.items.find(i => i.name === card.dataset.n);
+    return `[건강 글감] ${it.name}의 효능\n- 분류: ${it.kind} · ${bfSeason(it)}${bfIn(it) ? " (지금 제철)" : ""}\n- 연관 효능: ${it.good.join(", ")}\n\n추천 글 제목\n${titles.map((t, i) => `${i + 1}. ${t}`).join("\n")}\n\n함께 쓸 키워드\n${kwl}\n`;
+  }
+  const nd = BF.needs.find(n => n.name === card.dataset.needCard), foods = BF.items.filter(i => i.good.includes(nd.name));
+  return `[건강 글감] ${nd.kw}에 좋은 음식\n- 효능: ${nd.name}\n- 연관 식품: ${BF.kinds.map(k => [k, foods.filter(i => i.kind === k).map(i => i.name + (bfIn(i) ? "(제철)" : ""))]).filter(g => g[1].length).map(([k, l]) => `${k} ${l.join("·")}`).join(" / ")}\n\n추천 글 제목\n${titles.map((t, i) => `${i + 1}. ${t}`).join("\n")}\n\n함께 쓸 키워드\n${kwl}\n`;
+}
+async function bfLoadVol(card, btn){
+  const kws = JSON.parse(card.querySelector(".bf-kws").dataset.kws);
+  btn.disabled = true; btn.textContent = "불러오는 중…";
+  let d;
+  try{ d = await (await fetch("/api/vol?q=" + encodeURIComponent(kws.join(",")))).json(); }catch(e){ d = {error: "서버에 연결하지 못했어요."}; }
+  btn.disabled = false; btn.textContent = "📊 검색량 보기";
+  if(d.error){ toast(d.error === "setup" ? "네이버 키가 아직 연결되지 않았어요" : d.error); return; }
+  (d.rows || []).forEach(r => bfVol[bfNorm(r.k)] = r);
+  card.querySelectorAll("[data-vk]").forEach(s => s.innerHTML = bfVolTxt(s.dataset.vk));
+}
+document.getElementById("bfMode").onclick = e => { const b = e.target.closest("button"); if(!b) return; bfMode = b.dataset.m; store.set("bfMode", bfMode); document.getElementById("bfQ").value = ""; bfDraw(); };
+document.getElementById("bfQ").addEventListener("input", () => bfDraw());
+document.getElementById("bfKinds").onclick = e => { const b = e.target.closest("button"); if(!b) return;
+  if(b.dataset.need){ bfNeed = b.dataset.need; } else { bfKind = b.dataset.k; document.getElementById("bfQ").value = ""; } bfDraw(); };
+document.getElementById("bfList").addEventListener("toggle", e => { if(e.target.open) bfOpen = e.target.dataset.n; }, true);
+document.getElementById("bfList").onclick = async e => {
+  const b = e.target.closest("button"); if(!b) return;
+  const card = b.closest("[data-n],[data-need-card]");
+  if(b.dataset.need){ bfMode = "need"; bfNeed = b.dataset.need; store.set("bfMode", bfMode); document.getElementById("bfQ").value = ""; bfDraw(); window.scrollTo({top: document.getElementById("bfMode").getBoundingClientRect().top + window.scrollY - 110, behavior: "smooth"}); return; }
+  if(b.dataset.food){ bfMode = "food"; bfOpen = b.dataset.food; store.set("bfMode", bfMode); document.getElementById("bfQ").value = b.dataset.food; bfDraw(); return; }
+  if(b.dataset.act === "vol") return bfLoadVol(card, b);
+  if(b.dataset.act === "copy"){
+    try{ await navigator.clipboard.writeText(bfCopyText(card)); toast("복사됐어요! 클로드에 붙여넣기 하세요"); }catch(err){ toast("복사가 안 돼요. 길게 눌러 직접 복사해 주세요"); }
+    return;
+  }
+  if(b.dataset.act === "ks"){ const k = JSON.parse(card.querySelector(".bf-kws").dataset.kws)[0]; go("kw", "kw"); ksSearch(k);
+    setTimeout(() => { const el = document.getElementById("ksQ"); if(el) window.scrollTo({top: el.getBoundingClientRect().top + window.scrollY - 120, behavior: "smooth"}); }, 50); }
+};
 
 /* ---------- 건강 · IT 신제품 · 방송 레시피 기사 ---------- */
 let fdKind = "health", fdDay = "live", fdTag = "all", fdRows = [];

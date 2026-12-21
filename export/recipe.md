@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-21 14:10 (한국 시간)
+갱신: 2026-12-21 15:10 (한국 시간)
 ## 지금 뜨는 요리
 - **대파소고기덮밥** (알토란)
 - **고추장석쇠구이** (알토란)
@@ -19,4 +19,3 @@
 - '알토란' 성리 대파소고기덮밥→상주 고추장석쇠구이 맛집 소개 (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/306945
 - '알토란' 성리 '대파소고기덮밥'부터 '고추장돼지구이' 레시피 까지 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3787622
 - 하석진, 레시피 묻는 양대혁에 "결이 레스토랑 데리고 와라" (slist.kr) https://www.slist.kr/news/articleView.html?idxno=791069
-- 7년 기다린 보람 있었다… ' 편스토랑 ' 차승원, 집밥 레시피 로 최고 4.2% (newsmap.co.kr) https://www.newsmap.co.kr/news/articleView.html?idxno=7088

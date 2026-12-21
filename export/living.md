@@ -1,21 +1,21 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-21 14:10 (한국 시간)
+갱신: 2026-12-21 15:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 146건) · 많이 다룬 방향: 추천
-- **전기요금** (생활비·절약, 기사 84건) · 많이 다룬 방향: 절약
-- **난방** (계절 살림, 기사 46건) · 많이 다룬 방향: 주의, 절약
+- **김장** (계절 살림, 기사 135건) · 많이 다룬 방향: 추천
+- **전기요금** (생활비·절약, 기사 85건) · 많이 다룬 방향: 절약
+- **난방** (계절 살림, 기사 50건) · 많이 다룬 방향: 절약, 주의
 - **트리** (인테리어·가구, 기사 8건)
 - **곰팡이** (청소·세탁, 기사 7건) · 많이 다룬 방향: 방법, 주의
 - **동파** (계절 살림, 기사 7건)
-- **관리비** (생활비·절약, 기사 4건)
+- **관리비** (생활비·절약, 기사 5건)
+- **가습기** (계절 살림, 기사 4건)
 - **난방비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약, 추천
 - **보일러** (계절 살림, 기사 4건)
-- **가습기** (계절 살림, 기사 3건)
+- **정리** (정리·수납, 기사 3건)
 - **커튼** (인테리어·가구, 기사 3건) · 많이 다룬 방향: 방법, 주의
 - **단열** (계절 살림, 기사 2건) · 많이 다룬 방향: 절약
+- **생활비** (생활비·절약, 기사 2건) · 많이 다룬 방향: 절약, 방법
 - **인테리어** (인테리어·가구, 기사 2건)
-- **정리** (정리·수납, 기사 2건)
-- **건조기** (청소·세탁, 기사 1건)
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **여행상품** (여가·생활편의) 클릭 ▲300% · 블로그 후기 4858507
@@ -34,23 +34,23 @@
 - 할인행사: 블프, 넾다세일, 십일절
 
 ## 최근 리빙 소식
-- 쿠팡, 중랑구 200가구 겨울나기 지원…임직원 난방 키트 제작 (kdfnews.com) http://www.kdfnews.com/news/articleView.html?idxno=192580
-- KBS2 ' 살림 하는 남자들' 등장한 디퍼 음식물처리기… 렌탈 서비스 조건... (newsroad.co.kr) http://www.newsroad.co.kr/news/articleView.html?idxno=69947
-- 쿠팡, 서울 중랑구 에너지 취약계층 200가구에 겨울철 난방 키트 지원 (dailysmart.co.kr) http://www.dailysmart.co.kr/news/articleView.html?idxno=134401
-- 쿠팡, 임직원 참여형 사회공헌 확대..중랑구 취약계층 200가구 지원 (kpenews.com) https://kpenews.com/View.aspx?No=4368060
-- 쿠팡, 중랑구 에너지 취약계층 200가구에 난방 키트 지원 (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=163056
-- 계룡시, '한파 대비 동파 예방 '... 주요 구경 예비계량기 각 30전 확보 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=520824
-- 한전, 전기요금 연료비단가 19분기 연속 동결…재무 부담 여전 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261221029195949
-- 키움증권, 자립준비청년 법률지원 본격화…생활 지원 범위 넓혀 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5097518
-- 한국부동산원, 독립유공자·후손 위한 김장 나눔 활동 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2033542
-- 한투證, 위기가구 먹거리 지원 복지부 '장관상'…키움證은 자립준비청년... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2033527
-- 스톤브릿지·LB, 성과보수 411억 거뒀지만 관리비 용도 급증 (newstopkorea.com) https://www.newstopkorea.com/ko-kr/articles/49854
-- 계룡시, 겨울철 수도계량기 동파 예방 총력 대응 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1118873
-- 충남 청양군, 청년 창업 디딤돌 '누구나가게' 입점 청년 모집 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1118879
-- 인천 남동구, 이불부터 집수리까지… 연말 나눔 잇따라 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3459230
-- "독립유공자 헌신 알려요"…한국부동산원, 독립유공자·후손에 김장 김치... (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/21/2026122190151.html
-- 미추홀구, 취약계층 310가구에 겨울나기 지원… 난방 용품·식료품 전달 (viva100.com) https://www.viva100.com/article/20261221500707
-- "겨울 되니 호흡기 질환 걱정" 가습기 경쟁 돌입한 중견가전 (fnnews.com) https://www.fnnews.com/news/202612210903442472
-- 인천시, 굿네이버스로부터 보훈가족 김장 김치 1700박스 전달받아 (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=924603
-- 내년 1~3월 전기요금 안 오른다…19분기 연속 동결 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185022
-- 논산소방서, 화목보일러 안전수칙 준수 당부 (chungnamilbo.co.kr) http://www.chungnamilbo.co.kr/news/articleView.html?idxno=928080
+- 우리카드, 커피·장보기·출퇴근에 캐시백… 생활비 아끼는 체크카드 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=142758
+- 한국자격증협회, 정리 수납전문가 자격증 무료 수강 지원 (newsroad.co.kr) http://www.newsroad.co.kr/news/articleView.html?idxno=69952
+- [포토뉴스]근덕농협, 사랑의 김장 나눔 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261221501178
+- 한국부동산원, 독립유공자·후손 250가구에 김장 김치 전달 (newspim.com) https://www.newspim.com/news/view/20261221000816
+- 수성1가동 주민들, 14가구 도울 성금 420만원 모아 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1029507
+- 쿠팡 임직원, 중랑구 취약계층 200가구에 '겨울나기 난방 키트' 전달 (businesskorea.co.kr) https://www.businesskorea.co.kr/news/articleView.html?idxno=284274
+- 쿠팡, 중랑구 에너지 취약계층 200가구에 난방 용품 지원 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612211458442563204ead0791_12
+- 김장 담그기+후원금 2000만원 전달...롯데 지역사회에 나눔 실천 (osen.co.kr) http://www.osen.co.kr/article/G1112925778
+- 쿠팡, 200가구에 3000만원 규모 난방 용품 지원 (etoday.co.kr) https://www.etoday.co.kr/news/view/2663499
+- 학교 옥상이 발전소로… 전기요금 줄이고 탄소중립 실천 (newswhoplus.com) https://www.newswhoplus.com/news/articleView.html?idxno=77685
+- 산업용 히트펌프, 제지·식품·섬유 유력…관건은 전기요금 (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376354
+- 수사 끝나도 월세만 1억씩 쓴다…집행 예산 70%가 인건비·운영비 (mt.co.kr) https://www.mt.co.kr/society/2026/12/21/2026121814300145436
+- 추운 겨울이 걱정인 이웃 200가구를 위해... 쿠팡 임직원들이 직접 포장... (insight.co.kr) https://www.insight.co.kr/news/586943
+- 청호나이스 "냉온정수기 '뉴 러블리트리' 겨울철 활용도↑" (topdaily.kr) https://www.topdaily.kr/articles/113560
+- 빗썸나눔, 원주·동두천 에너지 취약계층 겨울나기 지원 (datanews.co.kr) http://www.datanews.co.kr/news/article.html?no=148284
+- “산 사람마다 별점 5개”…목 칼칼해지는 요즘 가습기 ‘불티’ (mk.co.kr) https://www.mk.co.kr/article/12239238
+- 청호나이스 뉴 러블리트리, 새 색상 2종…온수 10단계 (imaeil.com) https://www.imaeil.com/page/view/2026122114484672304
+- 쿠팡 와우 봉사단, 중랑구 에너지 취약계층 200가구에 난방 키트 전달 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185065
+- 왕성교회, 관악구 취약계층에 ‘사랑의 김장 ’ 600박스 전달 (christiantoday.co.kr) https://www.christiantoday.co.kr/news/379476
+- 쿠팡, 서울 중랑구 취약계층 200가구에 겨울나기 난방 키트 지원 (inthenews.co.kr) https://www.inthenews.co.kr/news/article.html?no=96212

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-22 04:08 (한국 시간)
+갱신: 2026-12-22 05:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 박유천 맞아? 확 줄어든 머리숱에 '팔 가득 문신'…충격의 일본 근황 (기사 1건) https://news.nate.com/view/20261221n33097
 - 박군♥한영, 2년간 시험관 시술만 20여 차례…결국 중단 "도저히 못... (기사 1건) https://news.nate.com/view/20261221n33510
@@ -23,17 +23,22 @@
 - 박보검마저 '음주운전' 고경표 손절…단체 사진 속 흔적無 (기사 1건) https://news.nate.com/view/20261221n20405
 
 ## 최근 연예 기사
+- [KtN 포토] 오연서, 활짝 웃음 짓는 포토월…드라마 부문 최고연기상 영예 (케이트렌디뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE4xRmd3R003LU5yNWxQM2FmeHlMTXBTcWNfRF95UDJqbkR5Z216R2d5R0VJT2RPbTRaenhaOG1KYWp4cTFEMnBpWW5ES0FYYlJWQzlhUHRJSFd6Nzc2eWlvVUQzejZGNnRZZGJNU0Y0OA?oc=5
+- [KtN 현장] 박성훈, 드라마 부문 최고연기상…'미혼남녀의 효율적 만남'으로 안방 복귀 (케이트렌디뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTFBJNFNQYnV1bDlDZ2tuejdfNFRKNWV2TFZ1SThzSXBZT25fMUpGVmxzalVHaUxVMi11ZnlhN01iZ29VUkJqZWtZRGdaV3FVQVBmQkZjZEZTT195VkVYRlBFQTR0UHo2d09YRjFvY28xZw?oc=5
+- 19금에도 터졌다… 첫방 하루 만에 1위 오른 800억 ‘한국 드라마’ (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3ZDRnNEdzUFlXLVZ1cXMwSmp6WWJBcVBMVTg4XzJXSGc1d2VUNzVWMm1DcElFUWFmRlpTdVVKalNhMmhGVmJ3VmVKUkZiWUpMZmozSWh3?oc=5
+- [KtN 포토] 오연서, 옆모습으로 볼하트…드라마 부문 최고연기상 수상 (케이트렌디뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE9VcUhnNXdVZGNZOVcwWVlROTVRdTJ0azc2RmFDcDlYV2hyRFpVa0pVZUo3czNGZGFQSkIzSjVkTEhsaU04aEdrQ2o0c1VMNUxKMjVwOVhtNjlWTExzSDZtd3l6ekJ6dU1LaFpFRU91RQ?oc=5
 - [연예리포트] 크리스마스에 뭐 볼까…극장·OTT·연말 가요제 완전정복 (강릉뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE5KaGs2TmxIS2tEbC1wZk9DV1NUeV9YWm1QTGlTTWNOcFBTUTFzMDc3Q3E4OFcxMmExUnJ3Nnk3WktBLXdLM3RzVzhwTGxHeS1QaERsUTNIR05uSkNEQkJjUnlXYUZXSFVZNG14VTBZTQ?oc=5
 - [연예리포트] SBS 가요대전 44팀 총출동…크리스마스 달굴 K팝의 향연 (강릉뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE5mRC0yREVzSVFSc1d2MHd4Z0dSdXU5WGZZSGY4RlpWZzZvY1dXYnd0T256Q3RtZ19EaE9pajNfenhYQ0lwbFEzX1gyRm1ZcjlRYm1DaGNhQ19BcVc1WWhKeEEtZWhOdmRmQktnTDEwTQ?oc=5
 - 이지혜, '자녀 특혜 논란'에 연예대상 무대 포기…“아이 지키는 것이 우선” (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE51anVRTnBNTU5IX3BzemhhckdBZU9RcDNxbFozTzNNTFhURkFGdXJXUE5VVnd5dmhJbUtlcXRXcjVOZVZiaEd0bzc4ejl4VGpjR0t0cm9sLVBmcGhZSTc5Nklibi1OYzRtRkJlTWtn?oc=5
 - [연예리포트] 2026 연말 연기대상·연예대상, 올해의 주인공은 누구인가 (강릉뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE92TUsyeXB0VjRZczY3Y1dPaFBTT3FfV2VZb2xjRUxaSUZ6TlFoeFhCblc5ckEwRGxoZjBkSDY4SDR2YW1fWDZGeFJISC1mOFF2OFdjWFAteEhWMHR6T2p2UUtZaGdIdmZTaFdudVdtOA?oc=5
+- 1세대 ‘원조 요정’ 돌아왔다…핑클, 21년 만에 완전체 컴백 (JTBC) https://news.google.com/rss/articles/CBMiUkFVX3lxTE44LTdLSFl4eGxHSnhHMVYtVEczNFBPT1FNN3JyRm9pUlNGczFEcm1lTkd1aV9WRnFpc1psRTB2dzlFTkp3SjhrZVBrQUhhbTF1Y0E?oc=5
 - 허경환, 결혼·2세 임신 소식 동시 발표 "늦은 만큼 잘 살겠다" (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE51YS1YZFJZcm1hRkZ6TmJqYl9zYTFmVXBLMy04c0Z3R1VJZFAyN2w5enBrbVZMckFfazVfVV83SEZGSE5RanZ4c3ZRb2ZGcXZkYnVEY2poeXYzMzF5WFo4VnZtQTJZMFM1SGdvenJB?oc=5
 - [공식] 이지혜, `특혜 논란`에 리센느와 합동무대 최종 고사…"8세 딸이 악플 노출" (전문) (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9nR1RDcjhuRnR5aVc1WnpXYlJiLUUwQjZ3R2NFNkoxZXl0Z2NNSkZGLTV2VFFTSzlXd1Biak1WQUl2aWRZSG0ycHRGMGZiY08zMkZEdE1mMmkxWjlsdXVUTGhRaF9MZw?oc=5
 - 지창욱·성동일·최수영, 드라마 ‘당신이 소원을 말하면’ 출연 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HS2VrdVpSaC1kenh4OV9kWHJjN19HTHEwVm1DeDJydTA4QndjRXkxUGVsSjIzcjctZml5T3p3eWtoelQyaFdZcFZuYkxMc2hMMGhrUg?oc=5
 - [TOP이슈] 이지혜 딸 태리, 특혜 논란에 연예대상 출연 포기 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE9vc2NILWhVR2lzVGRPcTdYdHlUN1NtRS04Z2NHaEJ6SHdsYWx2WFB1a3BEYm9ISUc4eGtneG1kRFU2T0FqdkZVT0lqdnNwVGdTM3VFd3RrejBZWFZuMzBIWXBnaDlBOWFSTXhOQUdsdlBsUQ?oc=5
 - '딸 특혜 논란' 이지혜, 결국 '연예대상' 무대 취소…"마음 무겁다" [전문] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tODVlc2Z1TlpObldCRkE4Nk9UbjlaUERrZEUzVmk4Q2pZcXliWkwzMmdIZkVtWFlmUG4xcHgzMkhxLUNFQWNkMXFwdG9IaERqSnBNbA?oc=5
 - 드라마 '홍루몽'에 출연했던 아름다운 여배우가 58세의 나이로 세상을 떠났다. (Vietnam.vn) https://news.google.com/rss/articles/CBMic0FVX3lxTFBNd09PSDV6dVNDdV9QRVV5eTVlYTVOUG1VT2tDWkRaT1NWN3ZzM1RuNngzVjlZbUxQbE5abnJlc0g5bXRMaF9TMlVHRXlObl9iVTZmOHlFbGhZWVZDN2FNdkRiMm1WclNBdm9EaE5qLU1scEE?oc=5
-- 이지혜, '연예인 자녀 특혜 논란'에 결국 무대 취소 "아이 이용한 것 같아 마음 무거워"[전문] (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxNeno0cUhyeWV5anFpRkZPZ0tqWkoxT3hPNlZoVnRuX1VEdEpURmZrMEs2VERaS00tWjk0VDVkY1c5cVpLVWh0a2NuUXpoTWN5a0p2dzRFLVI0ZHJJQXNwUlJrRGNQVS1SNi0xbEZJU01wUjBOWURxY29LelpjYXp3R1F3LUtCRHFzMEs0d1FJbw?oc=5
+- 이지혜, '연예인 자녀 특혜 논란'에 결국 무대 취소 “아이 이용한 것 같아 마음 무거워”[전문] (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxPeXRwTFJfd0d2YXgtLWtEY0NFWHppQUdzLW5nRDcwRkJZYmFrcG5lWEdNQjIwVlFPdzJ2RUdKaVA3VVZMcW5aYzBYREpSYnpIMXAtbVF0NlBUandrZUw0TEVpSkNDZ0VIQUUxSzNORjVoV09URENtTC1pZHJLZFE1ZmF6cDlnVjVJUzFMZVFfd2ZRTDTSAacBQVVfeXFMTW43RWxqZXFqNDhORzRISDI3NFJuZVYzT2EwMDBXdFZMNTJtakZTSFI3V1M5TlNocmF1SnlMbzR1dm5MWFpGdGREUFJIZEZtb0sxM2Z2cHdBV3I2YnN3UzZjY2hRa284VHBNbmtQd2tlR3RtVFE4SXd6d3B0dVUzdWpWbTVVMmxtYk94TzdxZVJYWjhLZno5Q1E3aHJHYmVLMi1PSEp1Unc?oc=5
 - 몸값 높은 배우들 틈에서 빛 발하는 ‘신선한 얼굴’ (조선일보) https://news.google.com/rss/articles/CBMijAFBVV95cUxNcmpZdWsxd0lTM25peVBVZmYzd2laUmU3RTBZNnZDMW41UmpLTGdUclVqT1dUWG5Xb0FTWE54X2N6aDYybkJ3ZHFWdVd6aWsyOVBNUmwwSnJoOHBFNC13ZU1rdGx5eVdFdkhBano5Z05wZlZyMC1ZWGxLMFkweGJBMEhIdjd2d2tDN2xNaQ?oc=5
 - "과도한 노출은 자제中"…대만까지 사로잡은 K-치어리더 목나경 현지매체 인터뷰 "벌써 광고모델 발탁→대만 예능도 하고 싶다" (스포츠조선) https://news.google.com/rss/articles/CBMifkFVX3lxTFBiRlNBTEFqd3F6M0ZyLXVfQUNxM1dhdE9WYU9yQ0g4RlE4b3RUME9KYlJ4ZlVvUHpDRXZoNnpObERXekFFWFJCMnhXdloyeWw3UkY4b3YyTUVSbWhhcFd0dGRGeDBLdDlGRGRKMV90aEstTEtiTXVoRVgxMEc2Zw?oc=5
 - 이현이 “둘 다 머리 젖어있었다”…송해나 ‘골때녀’ 감독과 열애 의심 (짠한형) (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoT1M5WkJuYTJjXzkxZlRjS3Z1TnZTM0tEUXJyaFVVUXdwcGxpSHk0NS1leVJaLTRTZW91NTFFZVliOGQ3UzEtakgxaGpYUzZMNTRkN1FQazk0QXc?oc=5
@@ -48,8 +53,3 @@
 - 이현이, 송해나·백지훈 열애 의심 "둘 다 머리 젖은 채 와" (뉴시스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1PUnpwckh6STZTM0NmdmVPVmF3V1FMTl9UU2ZnaVpReTZWYjhjQXZYejAwTWZ3V2NyREdzdjl0LXpjSGJLbkRMQi1OOGs0RWM0OEt0OEhralRWYUJGaXNnMVJWZTNrZXRDdktSdlN6YUN4bGfSAXhBVV95cUxNeENYQ2I4cUZBNmtvVzd2ZER5T2VrdVgzT29lb3FELVFreHVNc0lLX0QyMzVtMlhXNmZST0RMMlFidnN5Qy01QkRiYTM0NUJJSUZqREhsNlZGeEF1Mm5NS1N0SUw0c3A5QzNRdDQ2V0tKZXRJeC1EZzU?oc=5
 - 조혜련, 김진경 ‘♥김승규’ 숙소서 자는데도 열애 모르고 “남자 소개해 줄까?” (짠한형) (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE13QlYxcU9XTXl3QTU1WThabTFwUFZvY1JUUWVBMHgwSGpBSmZpVnd3LWJZUU84aXp4WHh0eVRJQk1Qc0NaS3l3OFNqd18weEp0cm5iY0tpSUdveVU?oc=5
 - 배우 김소린, '제14회 한류힙합문화대상' 우수 아티스트상 수상...'한류 주역' 입증 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE4zQXNvTExzSDJJbVREN3h1OHRlOW1FLWE0azNNOG9fUmk0ZGpRQXNpaWRLelI2Y2l1SlNLcURrRlo4R0tYdDQ3Nk9Hd1p1Zk4yMDNTb3Mzd2VaTFJ0ZjhQSnY0c1VaWkdxMHo2Z3J3?oc=5
-- 김혜수&무전기, 바뀐 과거에 사라져...조진웅, 텅 빈 건물서 오열 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxR0xGczhrNzJBMXJrcnRvRTVSa2FlaUZfbGNnR1F6YVE2NGZpQXJHMTdHTWVlR3Z2WndLNW1UQWtXSko3TGpzemVaeDVWLUU1Z2Z1WUh5YlpFWXY4OW1QX2EzOE1kUQ?oc=5
-- 11주 연속 1위 '신인감독 김연경2'부터 고척 매진 '불꽃야구'까지…땀으로 승부하는 예능 3편 [종합] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mN2V2andUTFJaUEdQNEVfajhJTlUzUVFzdTRQUjgyVDN3VXphZERnZEM5UXliV0s5TEpDeV9JN3BabEgxWWJhMDByRG02V2gzalZjVTd0YVR5eDdvcV92TDlhTQ?oc=5
-- '남겨서' 박군, 시험관 시술 포기 "♥한영만 있으면 충분" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aT1V2YV9rbWdOU0ZrOEVLR0ZNU2FSV2VQOVBCWllmMnJqdU5ndGlNeDVWNzlCdndiRllmUjA0MWtZTHF6OHVqanltNnV1TWwyV19wOW5oM2txQ3RPSnJVNQ?oc=5
-- '두번째 시그널' 김혜수, 박성일 찾아가 "내 선에서 덮겠습니다" 제안 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE45YXpnVFQySUxSZHhEdkhHckQ4NEM3U0lxRWVSOVUyNjRoQlQxRGYyYWJTb1M0bWs0NlNoUzYxWXJZOHozY3JRblhlQkphb1lYWlRvZWlNYVZ5NTkxSVNZMHBQWG5ldw?oc=5
-- ‘욕망의 덫’ 82회, 장서희 “설정환 조심하라”…숨 막히는 한집살이 속 경계령 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YQnRsRVB5amdzUjI5WUROSDV2VU93OEhrTTRWT3UxWndkdU4tcmVaWk1sdUhXeUZrU0JBdFdzZTh2Q1ZhS3JBMm04OF8tdFJDUjNBTjNR?oc=5

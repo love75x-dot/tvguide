@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:08:45.223547+09:00",
+ "updated": "2026-12-22T05:08:38.457829+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -463,6 +463,32 @@
    ]
   },
   {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "“염증 삭제 음식”… ‘이 주스’ 매일 250mL 마시니, 산화 스트레스 줄...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/21/2026122102047.html",
+     "t": "2026-12-22T04:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "몸속 염증, 알츠하이머병 진행 가속…녹차 속 ‘이 성분’이 억제? [노화...",
+     "link": "https://www.donga.com/news/Health/article/all/20261221/135238432/2",
+     "t": "2026-12-21T17:24:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "임플란트 주위염, 염증 치료 후에도 잇몸뼈 손실 여부 확인해야",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142742",
+     "t": "2026-12-21T14:08:00+09:00",
+     "by": "e-science.co.kr"
+    }
+   ]
+  },
+  {
    "name": "커피",
    "kind": "식품·제철",
    "count": 3,
@@ -556,26 +582,6 @@
    ]
   },
   {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "몸속 염증, 알츠하이머병 진행 가속…녹차 속 ‘이 성분’이 억제? [노화...",
-     "link": "https://www.donga.com/news/Health/article/all/20261221/135238432/2",
-     "t": "2026-12-21T17:24:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "임플란트 주위염, 염증 치료 후에도 잇몸뼈 손실 여부 확인해야",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142742",
-     "t": "2026-12-21T14:08:00+09:00",
-     "by": "e-science.co.kr"
-    }
-   ]
-  },
-  {
    "name": "우울증",
    "kind": "질환·증상",
    "count": 2,
@@ -618,6 +624,26 @@
    ]
   },
   {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "LG생건 ‘유산균 엑소좀’, 노화 세포 되돌린다",
+     "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/22/20261222023002?wlog_tag3=naver",
+     "t": "2026-12-22T05:05:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "KT알파쇼핑, '비에날씬 유산균' 자막 누락...방미심위 권고",
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143099",
+     "t": "2026-12-21T17:44:00+09:00",
+     "by": "newslock.co.kr"
+    }
+   ]
+  },
+  {
    "name": "코로나",
    "kind": "질환·증상",
    "count": 2,
@@ -656,28 +682,6 @@
      "link": "https://www.cnbnews.com/news/articleView.html?idxno=1029451",
      "t": "2026-12-21T11:50:00+09:00",
      "by": "cnbnews.com"
-    }
-   ]
-  },
-  {
-   "name": "피로",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "[연말 건강 관리] 잦은 모임 피로 쌓이는 연말…술잔은 줄이고 건강 은 채...",
-     "link": "http://www.kwangju.co.kr/article.php?aid=1797759600806507025",
-     "t": "2026-12-20T18:46:00+09:00",
-     "by": "kwangju.co.kr"
-    },
-    {
-     "title": "“혹사당하던 간 피로 싹 풀린다”… ‘반찬’ 만들어 먹으면 좋은 채소",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801676.html",
-     "t": "2026-12-19T05:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },

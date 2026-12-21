@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-22 04:08 (한국 시간)
+갱신: 2026-12-22 05:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 42건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 에 좋은
@@ -13,11 +13,17 @@
 - **단백질** (영양제, 기사 5건) · 많이 다룬 방향: 에 좋은, 부작용
 - **두통** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 먹는 법
 - **수면** (운동·생활, 기사 3건) · 많이 다룬 방향: 부작용, 먹는 법
+- **염증** (질환·증상, 기사 3건)
 - **커피** (식품·제철, 기사 3건) · 많이 다룬 방향: 먹는 법, 부작용
 - **대장암** (질환·증상, 기사 2건)
-- **면역력** (질환·증상, 기사 2건) · 많이 다룬 방향: 먹는 법
 
 ## 최근 24시간 건강 소식
+- LG생건 ‘유산균 엑소좀’, 노화 세포 되돌린다 (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2026/12/22/20261222023002?wlog_tag3=naver
+- 건강정보, '검증엔 한계·고지는 반짝'…심의 사례로 드러난 방송사의 ... (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6625039?utm_source=naver&utm_medium=article&utm_campaign=20261222050046
+- “살던 곳에서 건강한 노후”…농촌 ‘1차 의료’ 강화해야, 해법은? (nongmin.com) https://www.nongmin.com/article/20261221500623
+- ‘무릎’ 시큰거리면 물리치료?…‘비약물’ 뜻밖의 효과 1위는 (nongmin.com) https://www.nongmin.com/article/20261221500149
+- “염증 삭제 음식”… ‘이 주스’ 매일 250mL 마시니, 산화 스트레스 줄... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/21/2026122102047.html
+- 사기꾼이지만 좋은 엄마… 한 사람의 모든 것을 보는 건 가능할까 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122023260001665?did=NA
 - “ 혈당 급등도 막아줘”… 김경호가 집에서 하는 ‘하체 운동’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/21/2026122102414.html
 - “나를 살찌운 음식 ” 오은영, 19kg 빼면서 가장 먼저 끊은 것… 뭘까? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/21/2026122102319.html
 - 약 먹어도 안 듣는 ‘난치성 고 혈압 ’, 국내 최대 48만명 (kmib.co.kr) https://www.kmib.co.kr/article/20261221502332
@@ -42,9 +48,3 @@
 - 식약처, 에스디바이오센서·오상헬스케어 등 개인용 혈당 측정시스템 '정... (paxetv.com) http://www.paxetv.com/news/articleView.html?idxno=290006
 - 동짓날 국산 팥으로 맛과 영양 챙긴다 (fsnews.co.kr) http://www.fsnews.co.kr/news/articleView.html?idxno=63010
 - 농심, 광저우서 '라이필' 출시…중국 건강기능식품 시장 진출 (thedailypost.kr) https://www.thedailypost.kr/news/articleView.html?idxno=118148
-- 매일 1만보 걸어도 부족하다? 주 2회 '근력운동'이 갈랐다 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854072
-- 안동시보건소 물리치료실 폐지 추진…“하루 1명, 무료 재활로 전환” (yeongnam.com) https://www.yeongnam.com/web/view.php?key=20261221021277789
-- 아침 사과는 금, 밤 사과는 독?⋯먹는 시간보다 ‘이것’ 더 중요 (kormedi.com) https://kormedi.com/?p=2927882
-- JW중외제약, 2주 1회 GLP-1 '보팡글루타이드' 당뇨 임상 3상 승인 (insidevina.com) https://www.insidevina.com/news/articleView.html?idxno=44804
-- “빨리 뺄수록 근육 더 빠진다” 초저열량 다이어트 주의 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/21/2026122102217.html
-- 영양꾸러미 배달 간 박완수 경남지사 "따뜻하고 행복한 겨울 보내길" (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122122281706632

@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-22T04:08:45.223547+09:00",
+ "updated": "2026-12-22T05:08:38.457829+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 58,
+   "count": 57,
    "items": [
+    {
+     "title": "줄줄이 해킹 에 뚫리는 유럽…ECB \"현금 챙겨놔야\"",
+     "link": "https://biz.sbs.co.kr/article_hub/20000354205?division=NAVER",
+     "t": "2026-12-22T04:23:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
     {
      "title": "유럽 고속철도 유로스타 해킹 …승객 개인정보 ·여행 예약 정보 유출 가능...",
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210412",
@@ -28,18 +34,12 @@
      "link": "https://www.globale.co.kr/news/articleView.html?idxno=42403",
      "t": "2026-12-22T00:32:00+09:00",
      "by": "globale.co.kr"
-    },
-    {
-     "title": "방패로 만든 AI, 해킹 ‘창’ 됐다… 넉달 새 90배 폭증",
-     "link": "https://www.kmib.co.kr/article/20261221502490",
-     "t": "2026-12-22T00:24:00+09:00",
-     "by": "kmib.co.kr"
     }
    ]
   },
   {
    "name": "개인정보 유출",
-   "count": 24,
+   "count": 22,
    "items": [
     {
      "title": "개인정보 유출 신고 1년새 3.4배… 공공 61%는 업무과실",
@@ -78,6 +78,12 @@
    "count": 21,
    "items": [
     {
+     "title": "800조 반도체 공장 물꼬 틀 광주상의 회장 누가 될까",
+     "link": "https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/22/20261222016005?wlog_tag3=naver",
+     "t": "2026-12-22T05:03:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
      "title": "\"미·중 리스크 최악은 지나… 반도체 소부장·태양광 눈여겨볼 때\"",
      "link": "https://www.newsis.com/view/NISX20261221_0003917127",
      "t": "2026-12-22T00:38:00+09:00",
@@ -100,12 +106,6 @@
      "link": "https://www.khan.co.kr/article/202612212057005",
      "t": "2026-12-21T20:57:00+09:00",
      "by": "khan.co.kr"
-    },
-    {
-     "title": "美 “中 반도체 봉쇄 동참하라”…삼전닉스 中공장까지 흔드나",
-     "link": "https://www.seoul.co.kr/news/economy/2026/12/22/20261222029002?wlog_tag3=naver",
-     "t": "2026-12-21T20:26:00+09:00",
-     "by": "seoul.co.kr"
     }
    ]
   },
@@ -126,13 +126,13 @@
      "by": "gukjenews.com"
     },
     {
-     "title": "[현장] 우리은행, AI 에이전트로 업무 속도 혁신…업무 생산성 30%↑",
+     "title": "[현장] 우리은행, AI 에이전트로 은행 업무 속도 혁신…업무 생산성 30%...",
      "link": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80270",
      "t": "2026-12-21T20:20:00+09:00",
      "by": "hanyangeconomy.com"
     },
     {
-     "title": "[현장] 우리은행, AI 에이전트로 은행 업무 속도 혁신…업무 생산성 30%...",
+     "title": "[현장] 우리은행, AI 에이전트로 업무 속도 혁신…업무 생산성 30%↑",
      "link": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80270",
      "t": "2026-12-21T20:20:00+09:00",
      "by": "hanyangeconomy.com"
@@ -147,7 +147,7 @@
   },
   {
    "name": "삼성전자",
-   "count": 17,
+   "count": 16,
    "items": [
     {
      "title": "삼성전자 올해 영업이익 70%는 범용 D램…HBM은 7% 전망",

@@ -1,18 +1,18 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-22 04:08 (한국 시간)
+갱신: 2026-12-22 05:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **현대차** (언론사 44곳)
-   - '공급망 TF' 띄운 현대차, 원가 다이어트 https://www.mt.co.kr/industry/2026/12/22/2026122119384852970
-   - 튀르키예, '메이드 인 유럽' 제외 반발…현대차 공장도 영향권(종합) https://www.yna.co.kr/view/AKR20261222002351108?input=1195m
-   - 튀르키예, '메이드 인 유럽' 제외 반발…현대차 공장도 영향권 https://www.yna.co.kr/view/AKR20261222002300108?input=1195m
-2. **광역버스** (언론사 32곳)
+   - [경제 단신] 현대차 ‘수소전기 광역버스’ 출시 외 https://www.segye.com/newsView/20261221514991?OutUrl=naver
+   - 튀르키예, EU '메이드 인 유럽' 배제 막기 총력…현대차도 영향권 https://www.newsis.com/view/NISX20261222_0003918422
+   - 튀르키예, EU 자동차 우대안 반발…현대차도 영향권 https://www.kbmaeil.com/article/20261222500009
+2. **광역버스** (언론사 33곳)
+   - [경제 단신] 현대차 ‘수소전기 광역버스’ 출시 외 https://www.segye.com/newsView/20261221514991?OutUrl=naver
    - 현대 차, 국내 첫 수소전기 저상 광역버스 출시 https://www.ulsanpress.net/news/articleView.html?idxno=589545
    - [비즈투데이] 현대 차, '일렉시티 수소전기 광역버스' 출시 https://www.obsnews.co.kr/news/articleView.html?idxno=1547857
-   - 휠체어 승객 태우고 고속도로 달린다… 현대 차, 첫 ‘수소 저상 광역버스... https://www.khan.co.kr/article/202612212024005
-3. **로봇** (언론사 35곳)
+3. **로봇** (언론사 36곳)
+   - 반도체·로봇·소재… 한중일 CES 격돌 https://www.seoul.co.kr/news/economy/industry/2026/12/22/20261222030002?wlog_tag3=naver
    - 뉴빌리티, 美 대학 4곳서 로봇 배달 상용화 https://sports.khan.co.kr/article/202612220204003?pt=nv
    - 뉴빌리티, 美 로봇닷컴과 협력해 4개 주 대학서 로봇 배달 서비스 https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612212123494770303
-   - LG이노텍, 로봇· 자율주행 핵심 기술 집약…피지컬 AI 경쟁력 뽐낸다 https://www.wikileaks-kr.org/news/articleView.html?idxno=196707
 4. **CNS 가트너** (언론사 17곳)
    - LG CNS, 가트너 '피지컬 AI 서비스' 보고서 등재…국내 기업 유일 https://www.financialpost.co.kr/news/articleView.html?idxno=308000
    - LG CNS, 가트너 피지컬 AI 보고서에 국내 유일 등재…LG전자 '멀티 브이... https://www.sisaon.co.kr/news/articleView.html?idxno=207165
@@ -53,23 +53,23 @@
    - 아파트 배달 오토바이 출입 갈등…'로봇도 대안' https://view.asiae.co.kr/article/2026122012025369797
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 58곳)
+1. **해킹** (언론사 57곳)
+   - 줄줄이 해킹 에 뚫리는 유럽…ECB "현금 챙겨놔야" https://biz.sbs.co.kr/article_hub/20000354205?division=NAVER
    - 유럽 고속철도 유로스타 해킹 …승객 개인정보 ·여행 예약 정보 유출 가능... https://www.dailysecu.com/news/articleView.html?idxno=210412
    - 메가존 호스팅케이알 해킹 …고객 이름·이메일·도메인 정보 유출 https://www.dailysecu.com/news/articleView.html?idxno=210411
-   - 유럽 세무당국·은행 줄줄이 해킹 당해…ECB "현금 챙겨라" https://www.tfmedia.co.kr/news/article.html?no=209975
-2. **개인정보 유출** (언론사 24곳)
+2. **개인정보 유출** (언론사 22곳)
    - 개인정보 유출 신고 1년새 3.4배… 공공 61%는 업무과실 https://www.mt.co.kr/tech/2026/12/22/2026122119452293598
    - H&M, 외부 반품 업체 해킹 으로 개인정보 유출 ···이름·주소·주문 정보 ... https://www.globale.co.kr/news/articleView.html?idxno=42400
    - 도 9개 산하기관 시스템 해킹 ··· 개인정보 유출 가능성 https://jtv.co.kr/news/article.php?id=72794
 3. **반도체** (언론사 21곳)
+   - 800조 반도체 공장 물꼬 틀 광주상의 회장 누가 될까 https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/22/20261222016005?wlog_tag3=naver
    - "미·중 리스크 최악은 지나… 반도체 소부장·태양광 눈여겨볼 때" https://www.newsis.com/view/NISX20261221_0003917127
    - 中, ' 반도체 ·군사 핵심소재' 갈륨 3년 5개월 만에 대미 수출 재개…11월... https://www.fnnews.com/news/202612212251265231
-   - 젠슨황·트럼프 믿었다간 中에 털릴라… 반도체 수출통제법 일사천리 통... https://www.mk.co.kr/article/12239743
 4. **우리은행** (언론사 17곳)
    - [현장에서] 우리은행, 3년 내 ' AI 네이티브 뱅크' 구현…일하는 방식 바... http://www.bizwnews.com/news/articleView.html?idxno=156040
    - 우리은행, AI 네이티브 뱅크 전환…핵심 업무에 AI Agent 적용 https://www.gukjenews.com/news/articleView.html?idxno=3789027
-   - [현장] 우리은행, AI 에이전트로 업무 속도 혁신…업무 생산성 30%↑ https://www.hanyangeconomy.com/news/articleView.html?idxno=80270
-5. **삼성전자** (언론사 17곳)
+   - [현장] 우리은행, AI 에이전트로 은행 업무 속도 혁신…업무 생산성 30%... https://www.hanyangeconomy.com/news/articleView.html?idxno=80270
+5. **삼성전자** (언론사 16곳)
    - 삼성전자 올해 영업이익 70%는 범용 D램…HBM은 7% 전망 http://www.kjdaily.com/article.php?aid=1797866473695977276
    - 삼성전자 HBM 점유율 40% 역전 전망…SK하이닉스 동반 성장·파운드리 수... https://www.topstarnews.net/news/articleView.html?idxno=16306284
    - 삼성전자, 더 퍼스트 룩 2027 예고 영상 공개… TV의 다음 시대 선언 http://www.ttlnews.com/news/articleView.html?idxno=3174158
@@ -79,45 +79,45 @@
    - 네이버 " AI 에이전트 '버드' 친구 초대하면 최대 2만 포인트 드려요" http://www.breaknews.com/1262446
 
 ## 최근 자동차·오토바이 소식
+- 반도체·로봇·소재… 한중일 CES 격돌 (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2026/12/22/20261222030002?wlog_tag3=naver
+- LG이노텍, 임직원 기부로 아이 미래 밝힌다 (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2026/12/22/20261222021004?wlog_tag3=naver
+- [경제 단신] 현대차 ‘수소전기 광역버스’ 출시 외 (segye.com) https://www.segye.com/newsView/20261221514991?OutUrl=naver
+- 튀르키예, EU '메이드 인 유럽' 배제 막기 총력…현대차도 영향권 (newsis.com) https://www.newsis.com/view/NISX20261222_0003918422
+- ‘4억 체불’에도 법적 구제 사각 “우린 AI 업계의 불법 체류자” (hani.co.kr) https://www.hani.co.kr/arti/society/society_general/1293053.html
+- 통합 무산에 11년 약속도 흔들…전주·완주 버스요금 갈등 (joongang.co.kr) https://www.joongang.co.kr/article/25489653
+- 자율주행 시대, 길이 더 막히는 이유는 (mt.co.kr) https://www.mt.co.kr/opinion/2026/12/22/2026122116523588060
+- 인구 3000명 미만 읍·면 723곳…농촌 생존방식 바꿔야 (mt.co.kr) https://www.mt.co.kr/economy/2026/12/22/2026122106074033292
+- 20년 뒤 농가인구 100만명 줄어든다…농정 패러다임 대전환 시급 (mt.co.kr) https://www.mt.co.kr/economy/2026/12/22/2026122106015412286
+- “트럼프·김정은 내년 만날 가능성 27%”…예측 AI 떴다 [팩플] (joongang.co.kr) https://www.joongang.co.kr/article/25489656
+- EU, 유제품 관세 부과한 중국 WTO 제소…"근거 없는 보복 조치" (news1.kr) https://www.news1.kr/world/europe/6394443
+- 튀르키예, EU 자동차 우대안 반발…현대차도 영향권 (kbmaeil.com) https://www.kbmaeil.com/article/20261222500009
+- 튀르키예, '메이드 인 유럽' 제외에 반발 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000354209?division=NAVER
+- 젠슨 황, 직원들에 불륜 파문 사과…"더 나은 리더 되겠다" (news1.kr) https://www.news1.kr/world/usa-canada/6394442
 - 〔배터리 인사이드〕 중국 전기차 배터리 불만 60% 급증…품질·보증 경... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122122054091942bd56fbc3c_1
 - 테슬라 사이버캡, 주인 내리면 혼자 귀가…앱에 담긴 개인용 무인차 이... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122119144942289a1f309431_1
 - [글로벌 모빌리티 전쟁] 지리차 로보택시 ‘에바캡’ 실차 포착…2027년... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122120571630172bd56fbc3c_1
 - '공급망 TF' 띄운 현대차, 원가 다이어트 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/22/2026122119384852970
 - 〔칩 파는 완성차〕 샤오펑도 AI칩 분사 검토…중국 전기차 3사, 완성차... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122119545782732bd56fbc3c_1
 - 튀르키예, '메이드 인 유럽' 제외 반발…현대차 공장도 영향권(종합) (yna.co.kr) https://www.yna.co.kr/view/AKR20261222002351108?input=1195m
-- 에르도안, '메이드 인 유럽'서 튀르키예 제외에 반발…"새로운 문제 초... (news1.kr) https://www.news1.kr/world/europe/6394438
-- 이재용, 정의선과 '깐부' 맞네…현대 야심작 GV90 계약, 출고 기다린다 (news1.kr) https://www.news1.kr/society/general-society/6393710
-- 울산시, 여행업계 손잡고 관광상품 발굴…정원박람회 연계 상품도 겨냥 (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=150947
-- 테슬라 사이버트럭 생산 종료에 차주들은 추모회로 맞서는데, 중고가는... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185188
-- 뉴빌리티, 美 대학 4곳서 로봇 배달 상용화 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612220204003?pt=nv
-- 튀르키예, '메이드 인 유럽' 제외 반발…현대차 공장도 영향권 (yna.co.kr) https://www.yna.co.kr/view/AKR20261222002300108?input=1195m
-- EU·영국, 전기차 관세 부과 2년 추가 연기…中업체와 경쟁 부담 고려 (news1.kr) https://www.news1.kr/world/europe/6394423
-- 스타트업 265곳 몰린 CJ제일제당 '프론티어랩스'…생태계 확장 가속 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054448
-- 점프대도 직접 만들고 오토바이 도 직접 탄다! 모바일 인디게임 '8큐브' ... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229398
-- 메트로 A라인 전 구간 운행 재개…숨진 오토바이 운전자 신원은 아직 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513234
-- BMW·벤츠 게 섰거라… 고가 수입차 시장까지 파고든 테슬라 (chosun.com) https://www.chosun.com/economy/auto/2026/12/22/VMO5WLR2UZDWNNXKML5OFGU63M/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 페달서 발 떼고 왼쪽 깜빡이 켜자, 車 스스로 차선 바꿔 (chosun.com) https://www.chosun.com/economy/auto/2026/12/22/3AHJVZETA5DTHDQ3LRKSUFT7WI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- "미·중 리스크 최악은 지나…반도체 소부장·태양광 눈여겨볼 때" (newsis.com) https://www.newsis.com/view/NISX20261221_0003917127
-- 코스피 2.72% 상승 5,290…현대차 17.4% 상승·삼성바이오로직스 0.5% 하락 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=638143
 
 ## 최근 IT 소식
+- 일터·삶터 묶고 취업 돕고… 해운대구, 든든한 ‘청년 정주 사다리’ (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/22/20261222017002?wlog_tag3=naver
+- 800조 반도체 공장 물꼬 틀 광주상의 회장 누가 될까 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/22/20261222016005?wlog_tag3=naver
+- [경제 단신] 현대차 ‘수소전기 광역버스’ 출시 외 (segye.com) https://www.segye.com/newsView/20261221514991?OutUrl=naver
+- 美은행들, 약관에 ‘고객 책임’… AI 실수 보장 보험까지 등장[人＆ AI ,... (seoul.co.kr) https://www.seoul.co.kr/news/plan/human-AI-theLaw/2026/12/22/20261222002001?wlog_tag3=naver
+- ‘4억 체불’에도 법적 구제 사각 “우린 AI 업계의 불법 체류자” (hani.co.kr) https://www.hani.co.kr/arti/society/society_general/1293053.html
+- [해외칼럼] AI 위험에 인류는 준비됐나 (sedaily.com) https://www.sedaily.com/article/20129271?ref=naver
+- 올댓아너스클럽 김용순 대표 "인천공항 비즈니스 패스트트랙 도입해야... (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60908
+- AI로 무장한 해커들…각국, 사이버 안보 전략 다시 짠다 (g-enews.com) https://www.g-enews.com/view.php?ud=202612212025388104fda4f5ab74_1
+- [단독] 공공기관서 샌 개인정보 1000만건…62%가 이것 때문 (joongang.co.kr) https://www.joongang.co.kr/article/25489649
+- [2026결산-②통신] SKT·KT·LGU+, AI매출 27% UP…보안투자 22%↑ (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5097299
+- '연이은 유상증자' 한국전광, 코스닥서 새 몸값 찾는다 [IPO 엑스레이] (etoday.co.kr) https://www.etoday.co.kr/news/view/2662808
+- 덕산일렉테라, 중복상장 추진…북미 사업 확장·모자회사 동반 성장 셈... (etoday.co.kr) https://www.etoday.co.kr/news/view/2663458
+- ‘서학개미 증권사’의 변신…카카오페이증권, 1년 새 거래대금 6.5배 (news2day.co.kr) https://www.news2day.co.kr/article/20261221500331
+- 가상 결혼식 올리고 '딸'까지 만든 AI...오픈AI, 실험 모델 긴급 중단 外... (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000354213?division=NAVER
+- 팀스파르타, AI 로 개발 조직 재편···기획·개발·배포까지 ‘PE 체제’... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612220435003?pt=nv
+- [단독]전력난-주민 반대에, 데이터센터 철회 작년의 2배 (donga.com) https://www.donga.com/news/Economy/article/all/20261222/135243098/2
+- 美상원, AI칩 中 수출통제 대폭 강화… 삼전닉스 불똥 튈까 우려 (donga.com) https://www.donga.com/news/Economy/article/all/20261222/135242729/2
+- MS CEO, AI연구소 공개비판 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000354208?division=NAVER
+- 줄줄이 해킹 에 뚫리는 유럽…ECB "현금 챙겨놔야" (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000354205?division=NAVER
 - NIA, 국내 최초 엔비디아 ARC-PRO 적용 연구실증망 가동 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=732829
-- 개인정보 유출 신고 1년새 3.4배… 공공 61%는 업무과실 (mt.co.kr) https://www.mt.co.kr/tech/2026/12/22/2026122119452293598
-- 코오롱베니트 "제조 AX 표준 플랫폼 만들 것" (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01466166645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- K-뷰티 매장, 여행지가 된다···몽클로스 한남, 일본 방송서 주목 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612220353003?pt=nv
-- [글로벌 모빌리티 전쟁] 지리차 로보택시 ‘에바캡’ 실차 포착…2027년... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122120571630172bd56fbc3c_1
-- 중국발 메모리 수요둔화… 삼전닉스, 빅테크 의존도 커진다 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/22/2026122119461985998
-- '공급망 TF' 띄운 현대차, 원가 다이어트 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/22/2026122119384852970
-- [기획 메모리 호황의 수명을 묻다 ②] SK하이닉스·삼성 중국 공장, 미국... (g-enews.com) https://www.g-enews.com/view.php?ud=202612211751281615fbbec65dfb_1
-- 중국 AI 특수 누리다…엔비디아, 고객사에 ‘중국인 퇴출’ 요구 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744769&ref=A
-- 〔칩 파는 완성차〕 샤오펑도 AI칩 분사 검토…중국 전기차 3사, 완성차... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122119545782732bd56fbc3c_1
-- 같은 카드라도 누가 사용하느냐가 중요하다! 턴제 카드 RPG '트링킷!' 출... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229403
-- [美 반도체 공장, 사람이 없다 ①] 삼성·SK하이닉스 美 공장, 돈보다 사... (g-enews.com) https://www.g-enews.com/view.php?ud=202612211728263756fbbec65dfb_1
-- [인터뷰] 송정은 고고골프 대표, 피팅 신뢰를 골프여행으로 잇다 (financialreview.co.kr) http://www.financialreview.co.kr/news/articleView.html?idxno=47370
-- LA 연쇄 주택 침입 절도 비상…한인사회도 방범 강화 필요 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513326
-- 배스킨라빈스 '그래이맛 어워드' 웹페이지, 웹어워드코리아 최고대상 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217038
-- GC메디아이 '의사랑 AI ', 출시 3개월여 만에 가입 의료기관 2000곳 돌파 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217046
-- 공유기·네트워크 장비 취약점 악용하는 'VShell' 백도어 공격…5개국 기... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210414
-- 유럽 고속철도 유로스타 해킹 …승객 개인정보 ·여행 예약 정보 유출 가능... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210412
-- 메가존 호스팅케이알 해킹 …고객 이름·이메일·도메인 정보 유출 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210411
-- 기업대출 10일→6일…우리銀, AI 에 일 맡기고 직원은 고객에 집중한다 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054453

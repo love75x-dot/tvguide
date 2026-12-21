@@ -1,15 +1,15 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-22 04:08 (한국 시간)
+갱신: 2026-12-22 05:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 69건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **손흥민** (축구, 기사 70건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **이강인** (축구, 기사 48건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **김민재** (축구, 기사 46건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
-- **이강인** (축구, 기사 46건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **K리그** (축구, 기사 41건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
 - **KBL** (농구, 기사 19건) · 많이 다룬 방향: 경기 결과
 - **김연경** (배구, 기사 18건) · 많이 다룬 방향: 대표팀, 경기 결과
 - **V리그** (배구, 기사 17건) · 많이 다룬 방향: 경기 결과
+- **안세영** (기타 종목, 기사 17건) · 많이 다룬 방향: 경기 결과
 - **축구 대표팀** (축구, 기사 16건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상
-- **안세영** (기타 종목, 기사 15건) · 많이 다룬 방향: 경기 결과
 - **양의지** (야구, 기사 12건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
 - **황희찬** (축구, 기사 12건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **KBO** (야구, 기사 9건) · 많이 다룬 방향: 부상, 이적·계약, 대표팀
@@ -19,17 +19,17 @@
 
 ## 지금 스포츠 이슈
 1. **축구** (언론사 34곳)
-   - 韓 축구 초대형 비극! '혼혈 국가대표' 옌스, 어깨 부상 딛고 돌아왔는... https://www.interfootball.co.kr/news/articleView.html?idxno=701179
-   - '박지성 절친' 에브라 폭탄 발언! 프랑스 축구 레전드가 아르헨티나 두... https://www.spotvnews.co.kr/news/articleView.html?idxno=1026121
-   - "충격" 韓 축구 초대형 악재! 크게 배신당했다…월드컵 득점했는데 EPL ... https://www.xportsnews.com/article/2230724
+   - [세종로의 아침] 대통령의 SNS와 ‘혁신’이 축구를 만났을 때 https://www.seoul.co.kr/news/editOpinion/column/politics-story/2026/12/22/20261222025001?wlog_tag3=naver
+   - 韓 축구 아쉬운 소식! '국가대표 공격수' 오현규, 프리미어리그 입성 꿈... https://mhnse.com/news/articleView.html?idxno=1744734
+   - 'FC 온라인'·'FC 모바일' 넥슨, 대한 축구 협회와 2030년까지 동행 "다양한... https://www.xportsnews.com/article/2230818
 2. **정하원 덴마크** (언론사 14곳)
    - [오피셜] 한국 축구 미래가 밝다! FC서울 정하원, 덴마크 명문 미트윌란... https://www.interfootball.co.kr/news/articleView.html?idxno=701178
    - K리그1 서울 유망주 정하원, 덴마크 미트윌란 이적 합의 https://www.ytn.co.kr/_ln/0107_202612212121377940
    - 서울 MF 정하원, 덴마크 미트윌란 진출…내년 4월 정식 이적 https://www.news1.kr/sports/soccer/6394346
 3. **박동원** (언론사 25곳)
+   - 김현수 없자 4위 추락 LG, 홍창기·박동원 빠졌으니 가을야구도 위기?..... https://www.maniareport.com/view.php?ud=20261222043333408191b55a0d56_19
    - ‘삐뚤빼뚤 자필 편지’ LG팬 향한 박동원의 작별 인사…“2년 뒤 은퇴... http://www.osen.co.kr/article/G1112925952
    - 포수 박동원 두산行 https://www.chosun.com/sports/baseball/2026/12/22/AVMN4UGWDREV5G624SOWLA5BWY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - 굿바이 홍창기 박동원! LG 스스로 '황금세대' 해체 가속페달 밟았다, 내... https://www.spotvnews.co.kr/news/articleView.html?idxno=1026116
 4. **FC서울** (언론사 18곳)
    - [오피셜] 韓 축구 또 유럽파 배출! '2009년생 미드필더' 정하원, FC서울 ... https://mhnse.com/news/articleView.html?idxno=1744612
    - FC서울이 키운 17세 정하원, 유럽이 찍었다...이한범 이어 덴마크 미트윌... https://www.stnsports.co.kr/news/articleView.html?idxno=326871
@@ -38,12 +38,33 @@
    - 강원FC 모재현, K리그 11월 최고의 선수 등극 https://www.kado.net/news/articleView.html?idxno=2092983
    - 스플릿 사라지는 K리그 1…강원FC에 어떤 영향 미칠까 https://www.kwnews.co.kr/article/20261221501230
    - 'K리그 챔피언' FC서울, '유스 농사'도 '대박'났다…2009년생 韓 U-17 대표... https://www.sportschosun.com/football/2026-12-21/202612210100121310009251
-6. **우승** (언론사 16곳)
+6. **우승** (언론사 15곳)
+   - [핌 포커스] 모레노의 선택은 여전히 손흥민…35세 캡틴의 마지막 우승... https://www.newspim.com/news/view/20261218001122
    - "한국 선수, 너무 아름다워 감동했다" 그랑프리 우승 차지한 '차세대 스... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553803535
    - NHL 충격 비보!…'핀란드 최초 스탠리컵 우승 골리' 니에미, 43세 나이로... https://www.xportsnews.com/article/2230661
-   - 'LG 우승 포수' 박동원, 4년 50억 충격 두산행 http://www.hansbiz.co.kr/news/articleView.html?idxno=896925
 
 ## 최근 24시간 스포츠 소식
+- [핌 포커스] '김호령 키움행' KIA 외야진 운영, 주전 중견수 새 얼굴은 (newspim.com) https://www.newspim.com/news/view/20261221000275
+- 아우 따라 힘낸 형님… ‘황소’ 2연속 골 포효 (seoul.co.kr) https://www.seoul.co.kr/news/sport/soccer/soccer-global/2026/12/22/20261222035002?wlog_tag3=naver
+- 그린 올려야 시드 지킨다 (seoul.co.kr) https://www.seoul.co.kr/news/sport/golf/2026/12/22/20261222034001?wlog_tag3=naver
+- [세종로의 아침] 대통령의 SNS와 ‘혁신’이 축구를 만났을 때 (seoul.co.kr) https://www.seoul.co.kr/news/editOpinion/column/politics-story/2026/12/22/20261222025001?wlog_tag3=naver
+- 초심의 모자 쓰고, 다시 달리는 ‘탱크’ (seoul.co.kr) https://www.seoul.co.kr/news/peoples/2026/12/22/20261222024007?wlog_tag3=naver
+- '포체티노 후임' 마르티네스, 미국 대표팀 43대 감독 공식 선임 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854110
+- 李대통령 마중 나온 김민석… 한준호는 안 나와 (seoul.co.kr) https://www.seoul.co.kr/news/politics/2026/12/22/20261222006005?wlog_tag3=naver
+- 韓 축구 아쉬운 소식! '국가대표 공격수' 오현규, 프리미어리그 입성 꿈... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1744734
+- [핌 포커스] 모레노의 선택은 여전히 손흥민…35세 캡틴의 마지막 우승... (newspim.com) https://www.newspim.com/news/view/20261218001122
+- ' 이강인 패스 좀 잘 넣어봐!' 아틀레티코의 기이한 득점 분포도...'공격... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102623
+- 'FC 온라인'·'FC 모바일' 넥슨, 대한 축구 협회와 2030년까지 동행 "다양한... (xportsnews.com) https://www.xportsnews.com/article/2230818
+- 안세영 헤어밴드에 무슨 비밀이라도 있나... 유럽 스타에게 깜짝 선물,... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/22/2026122203431397820
+- 야투 단 1개 성공했는데 그게 결승포였다... 양준석의 믿음과 유기상의... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/22/2026122204094033907
+- 김현수 없자 4위 추락 LG, 홍창기·박동원 빠졌으니 가을야구도 위기?..... (maniareport.com) https://www.maniareport.com/view.php?ud=20261222043333408191b55a0d56_19
+- ‘배구 도사’ 감독도 인정한 우스만의 ‘배구 센스’ (donga.com) https://www.donga.com/news/Sports/article/all/20261222/135242380/2
+- “구미 낙동강공원에 ‘눈썰매’ 타러오세요” (donga.com) https://www.donga.com/news/Society/article/all/20261222/135241131/2
+- 李 귀국행사에 한준호 불참… ‘韓 임명-曺 탄핵’ 거리두는 靑 (donga.com) https://www.donga.com/news/Politics/article/all/20261222/135242687/2
+- 이강인 또또또 저격 당했다! "드리블에 매달려 공수 전환 늦춰"…'그리... (xportsnews.com) https://www.xportsnews.com/article/2230991
+- 한화 外人타자, 아직도 고민中?…아웃맨·페라자에 WBC 뼈아픈 역전투런... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-22/202612220100125490009453
+- 안세영 , 솔직 고백 "성적과 결과만 바라보며 달려왔던 것 같아"..."숨 고... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553803601
+- [오피셜] ‘충격 대반전’ 카타르축구협회와 구두합의 맺고 돌연 마음 ... (goal.com) https://www.goal.com/kr/뉴스/a/blt91bd9de2e3a06c5c
 - 개명까지 했는데 한화서 충격 방출! 대반전 서사 쓰다…극적 시민구단 ... (osen.co.kr) http://www.osen.co.kr/article/G1112925936
 - 일본에는 이강인 없는 이유 파격 진단...스페인은 실패의 무대, 유력 기... (sportschosun.com) https://www.sportschosun.com/football/2026-12-22/202612220100125510009454
 - [오피셜]충격 '공식발표', '손흥민 스승' 포체티노 떠나자마자 달려갔나... (sportschosun.com) https://www.sportschosun.com/football/2026-12-22/202612220100125780009470
@@ -53,24 +74,3 @@
 - 일산백병원, 프로농구 고양 소노 스카이거너스와 3년 연속 의료지원 협... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217050
 - [오피셜] 호날두 쓰다가 월드컵 탈락하더니 포체티노 후임 됐다...로베르... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701182
 - '더브라위너 나폴리 이탈 공식 확인' PSV 이적 임박…알레그리 감독도 ... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854094
-- ‘삐뚤빼뚤 자필 편지’ LG팬 향한 박동원의 작별 인사…“2년 뒤 은퇴... (osen.co.kr) http://www.osen.co.kr/article/G1112925952
-- [오피셜] 3151억 쓰고도 10경기 무승→19위 추락하자…‘황희찬 은사’... (goal.com) https://www.goal.com/kr/뉴스/a/blt13ef5b17513e5bed
-- " 이강인 이 공을 받으면 모든 게 지체된다" 드리블 성공률 100% 찍고도 이... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026122
-- '손흥민 옛 동료' 히샬리송, 토트넘 떠나 트라브존스포르행 합의…이적... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854091
-- 출산한 유부녀, 무릎 수술까지 했는데 金메달! 러시아 '쿼드 여신' 정상... (xportsnews.com) https://www.xportsnews.com/article/2230642
-- 손흥민 향한 충격 폭탄 발언! "잃은 건 재앙이다" 토트넘 전담 기자조차... (sportschosun.com) https://www.sportschosun.com/football/2026-12-21/202612220100125340009444
-- "김민재 충격적" 오피셜 폭탄 발언!…"이런 경쟁 필요하다, 긍정의 눈으... (xportsnews.com) https://www.xportsnews.com/article/2230995
-- 손흥민 같은 프리미어 리거 없지만, '웨일스발 엄지성 열풍'&'스코틀랜드... (goal.com) https://www.goal.com/kr/뉴스/a/bltd3aa13c80aa435ff
-- "한국 선수, 너무 아름다워 감동했다" 그랑프리 우승 차지한 '차세대 스... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553803535
-- ' 손흥민 절친' 히샬리송 마침내 떠난다...토트넘 2군행→겨울 튀르키예... (sportschosun.com) https://www.sportschosun.com/football/2026-12-22/202612220100125730009469
-- 'LPGA 진출 앞둔 유현조, 골프 꿈나무에 2000만원 기부…KLPGA 시즌 3승' (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854087
-- 이대호부터 김연경까지…日매체가 꼽은 '열도 사랑 독차지한 韓운동선... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-21/202612220100125250009439
-- '이럴 수가' 西 또 이강인 향해 충격 혹평! '그리즈만 축구화 닦아주는... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1744675
-- '韓 국가대표' 김민수에 손흥민 보다 먼저 'PL 득점왕' 차지한 전설도 매... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102620
-- '케트진스키 30점 vs 레오 21점'…대한항공·현대캐피탈, 22일 인천 3라운... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854086
-- 韓 축구 초대형 비극! '혼혈 국가대표' 옌스, 어깨 부상 딛고 돌아왔는... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701179
-- '박지성 절친' 에브라 폭탄 발언! 프랑스 축구 레전드가 아르헨티나 두... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026121
-- [공식발표] '폭풍 영입' 너무 낯설었나…'빅리거 유턴설'까지 터졌다→... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-22/202612220100125540009456
-- 지금 만나기 그랬나… 한준호, 李 귀국 때 공항 마중 안 나가 (chosun.com) https://www.chosun.com/politics/politics_general/2026/12/22/LPLCXKEBPBF6POWET23YEGVM3Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 꿈 찾아 미국으로… 방망이가 불타오르네 (chosun.com) https://www.chosun.com/sports/world-baseball/2026/12/22/VYSGFHG65JDGBOMHYMGGHLX5K4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 포수 박동원 두산行 (chosun.com) https://www.chosun.com/sports/baseball/2026/12/22/AVMN4UGWDREV5G624SOWLA5BWY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news

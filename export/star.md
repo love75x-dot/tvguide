@@ -1,32 +1,44 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-21 18:11 (한국 시간)
+갱신: 2026-12-21 19:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '39세' 스테파니♥'62세' 브래디 앤더슨, 공항서 입맞춤·포옹 '달달' (기사 8건) https://news.nate.com/view/20261220n14524
 - 손태영, 딸 리호 얼굴 최초 공개…"머리 기른 권상우인 줄" 붕어빵 ... (기사 7건) https://news.nate.com/view/20261220n13528
-- 연예인 자녀 벼슬이었네…이지혜 딸, 리센느와 합동무대 '갑론을박'[SC이... (기사 4건) https://news.nate.com/view/20261220n07448
+- 연예인 자녀 벼슬이었네…이지혜 딸, 리센느와 합동무대 '갑론을박'[SC이... (기사 5건) https://news.nate.com/view/20261220n07448
 - 배우 한수아, '복면가왕' 아쉽게 탈락…"카리나·예나·류진과는 사우나 절... (기사 5건) https://news.nate.com/view/20261220n13404
-- 공효진, 10세 연하 남편 케빈오 품에 안겨…행복한 신혼 일상 [N샷] (기사 20건) https://news.nate.com/view/20261220n12575
-- 김남길·박보영도 울었다…윤경호, 핑계고 만장일치 대상에 '오열' [종합] (기사 3건) https://news.nate.com/view/20261220n05635
+- 공효진, 10세 연하 남편 케빈오 품에 안겨…행복한 신혼 일상 [N샷] (기사 22건) https://news.nate.com/view/20261220n12575
 - '천천히 강렬하게' 송혜교♥공유, 예상 밖 짙은 베드신…"당황스럽긴 했는... (기사 10건) https://news.nate.com/view/20261220n06965
 - 지드래곤 횡설수설했는데 우수상 받았다…수상 소감으로 "거제 야호" (핑계... (기사 2건) https://news.nate.com/view/20261220n04306
 - 아옳이, 90% 할인 내걸었다가 거센 역풍…'택갈이' 의혹에 "미친 사람인가 ... (기사 2건) https://news.nate.com/view/20261220n00410
-- "이 조합 실화냐"…한지민, ♥박보영·한효주·정호연과 뭉친 시상식 비... (기사 6건) https://news.nate.com/view/20261220n13835
+- "이 조합 실화냐"…한지민, ♥박보영·한효주·정호연과 뭉친 시상식 비... (기사 7건) https://news.nate.com/view/20261220n13835
 - 전청조, 남현희 마음 얻으려 박서준까지 동원…뒤늦게 드러난 진실 (기사 2건) https://news.nate.com/view/20261221n01221
 - 22기 옥순 "임신 3개월에 전남편과 이별, 칼로 찔리는 느낌" 눈물 (기사 1건) https://news.nate.com/view/20261221n02495
 - '김태희♥' 비, 9살 큰 딸과 홍콩 포착…여름 하와이여행 때보다 훌쩍 ... (기사 1건) https://news.nate.com/view/20261221n03018
 - 차승원 사고 쳤다…7년 만에 '시청률 3%' 뚫고 '히든카드' 대박 터뜨린... (기사 1건) https://news.nate.com/view/20261221n03015
 - "제가 더 버니까요"…이현이, S전자 부장 남편과 14년째 각자 통장 관리 (기사 1건) https://news.nate.com/view/20261221n03587
 - 장재인, '양다리 폭로'했던 前남친 남태현 겨냥?…"회복하는 데 몇 년 걸... (기사 2건) https://news.nate.com/view/20261221n07778
-- '차정원♥' 하정우, 신혼인데 집밥도 못 먹나…이게 일주일 차 새신랑의 밥... (기사 2건) https://news.nate.com/view/20261221n05077
 - [단독]'돌연 은퇴' 장동주, 경주 공사장서 막노동 근황 포착…"남은 채... (기사 1건) https://news.nate.com/view/20261221n08885
 - 퇴출 위기 '설현' 결국 터졌다…강간 당한 고백 '권민아' 시끌…걸그룹 왕... (기사 1건) https://news.nate.com/view/20261221n11425
-- 나나♥ 탑, 많이 피곤했나…몰라보게 야윈 근황 (기사 3건) https://news.nate.com/view/20261221n05921
+- 29기 정숙♥영철, 이혼설 진짜였나…팔로우 끊고 댓글창 폐쇄, 흔적 싹... (기사 1건) https://news.nate.com/view/20261221n15254
+- 김고은, 뉴욕서 팔짱끼고…다정한 데이트 포착 [스타이슈] (기사 1건) https://news.nate.com/view/20261221n12383
+- 제니 '뱃살'이라고?…영상 실제로 보니, 마이크 내리자 '달라진 복부' (기사 1건) https://news.nate.com/view/20261221n16592
 
 ## 최근 연예 기사
-- ‘결혼 발표’ 허경환, 설운도는 이미 알고 있었나…한 달 전 “여자 있잖아” (‘미우새’) (mhnse.com) https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EM0FOcXNOSTNnY1dlX20teVp0RWQ4akQ0WU5tNDdMcmNVQUhLT0U5ampHLXJtWV9mQm83V01ULTRkWEtMeVJYZGlGZTNtZnRFMGpUaEM4bWd5UkE2TEJRVGRqWQ?oc=5
+- 장도연은 알고 있었나…허경환 ‘혼전임신 발표’ 한달 전부터 “조만간 갈 것” (mhnse.com) https://news.google.com/rss/articles/CBMiY0FVX3lxTE82elFOWlRkQi16N2NoYUl1MkdtWnpyZEJ3RnRqbm9ZR2dId3ZZUERJRi1xNWNUZFNYWEdXekRXRTRZeUZ3a1NvekoxYUpNXy04SmZ6OWtwd2VhRFVHelBQTkRZTQ?oc=5
+- 임지연, `이도현과 결별` 그 후…첫 공식석상 포착 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MQ2tlTG5PZ2xTeEw4aXhXclB0aGFGc1F6N2R0QXByX3JseXhTa2RfVjBzMU1iZ0hZNDIzT09IUWx2UlprdTRZRHloQzJ0c0JOMXZFWGw2NFVPNGZKeDlEcDE5Nk5mdw?oc=5
+- 김요한, 드라마 신스틸러 넘어 스크린까지 빛낼 활약 예고 [포토엔HD] (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JYnE4SG00a0R4NHM2bUl0aV9kQk1mTm1oRmhZejNfeVM4Z09MdEdyWXNKMHItZVVuM0FZcEJwd3JhenVxbm00T0tRSGlXTXd3RXprd3FYdE9uSmpyc2ZGWk04bHpTdkpq?oc=5
+- [포토] 인사말 하는 이정현 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wblZ0ZXZOTDlvZDJyVFZES0JpYThUa09xYTNVWVRUbFNiZGRYbVM2N2dxalRrZjFETHdyUE9qNkljMnl2MldnQUJDbVhCWWlNWHAyUEJHc0MtOXc?oc=5
+- '우리말 겨루기' 20대 최강자 출연자 이력·방송 시간 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE03TkxUVjVMS1RTdHFaWVNmZDh5VE9LWlRuR2xHQWhSV2ZYT0lFTkwtd195ekx3WlA5MGl1eXBIT0FLbmd0bjJ3aXFaZmxuZU9sdmFUb2loRVBxQnVEdTN6bTRPZEViRlp4eHdicG9n?oc=5
+- 놀면뭐하니, '2054 시청률 3주 연속 예능 1위' 기록…‘듀스 무대’ 최고 화제 (www.ppss.kr) https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YeG1makxRSFExMHlzQWQtRWdJb2JEYVQtcVZYMjFlMTNBRFNFWHI2RkdHN0s1M1VzVG5FLW9SeDZ3Q1FvYXFWbkU1OUpjZEVmMWpyTVMtVVBfRWtDRWFMTUJ6VEM?oc=5
+- 한소희·최우식·허남준·이준혁 총출동…tvN 20주년 파티 성황리 개최 (이데일리) https://news.google.com/rss/articles/CBMigAFBVV95cUxNdFFRRTlZcXhpZHlGVVZoVnpKUzVkb0FWejBfOVVxU19BT2xTZkhWYjU2M3JIVHVDTFo3SDdUVm1LNEIxcmFhUUhGY1poYzd2WHQ1TE9BdWkxemFVRm9YaVN4cy1GR2NQNndKQS1WdGJ6aHRyZ1JBVVMweVV4YnU3dw?oc=5
+- 송혜교·공유 드라마 속 ‘그 시절 무대’가 서부산에…낙동아트센터 〈NAC@클럽 스테이지〉 성료 (국제신문) https://news.google.com/rss/articles/CBMijgFBVV95cUxOQzF6bDFoYkoxdzctZzVQOGhBWXE0NFNaOFpublFyNUlZcEd0NmdxTUFKbE9zYTI3RDBHXzlWUm4wQzllUmttQ05URDZsb0xjdGVYaW5NWUllQmJnV2ZCOTdfYW9EXy0tV0I2S1BEUVk0OXEtRUNZdHJ1ZkNWaVpTWHE3WmhiVlpnUExmczdR?oc=5
+- 이민정, 허경환 ‘결혼·임신’ 알고 있었나…4개월 전 “축가 부르겠다” 제안 재조명 [왓IS] (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WSFNqWmlxWE5acUNBVE1vcDVSa1QwRXlxTzhUeXpRVGlUX0NzSjlHLWROVDZVYXJmam1Nd3pVUVNpTmdxSlR6a2paU1REOVVEX08zMjJtTHh0bkU?oc=5
+- “총각 이자뿌세요” 허경환, 결혼+임신 발표 후 KBS 22기 단톡방에 소감 남겼다 (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tMmJDWTJOX2RTM3h4S1oybzhRR0VWTWtESFdUeDNqM1VQTGZ5NGV2QksxOTNtOXpUU2pjdG0yLURsTG51aTA5NUt0T1hYaEFiZHpIZkNySDg2bEdlRkhKNDRwbW8wSi1h?oc=5
+- 대전 시향 MS 10 송년 음악회로 마련 (대전시티저널) https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTMk5od2Nxc3BzTER4ZmxKV1pDSXYwakctUmVJc0s5TzNya1JHQkwzM3ZJTVBHMXprV0l6UXBHUzJUOHRheFFqRDNXbHlPTW1UYXpIcUV0c3padU1VbExzcUpnMWI?oc=5
+- 중국 망고초매 주가 6.68% 상승 마감, 숏폼 드라마·AI 만화 테마 강세 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBwWmRIUGZNVzFpZW9XaEY2Mkc1M3ppZHJWRl9NMFlZZWltbDVkZWZrbXpEeGFlQzlZWkJBdnZXTmhYVzM3UnhFbl9fdw?oc=5
+- ‘결혼 발표’ 허경환, 설운도는 이미 알고 있었나…한 달 전 “여자 있잖아” (‘미우새’) (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EM0FOcXNOSTNnY1dlX20teVp0RWQ4akQ0WU5tNDdMcmNVQUhLT0U5ampHLXJtWV9mQm83V01ULTRkWEtMeVJYZGlGZTNtZnRFMGpUaEM4bWd5UkE2TEJRVGRqWQ?oc=5
+- 허경환, 깜짝 결혼·임신 발표…새 생명 찾아와 (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE9JVEVENUpOSWVTaFhRWk54QWFiMmJuM21BYTJQelk1d29xMXRQZ0wyZkRfcU1tdk1nci1kRnNEbzVkNmprM0ZZcnJzajdXcHd6NnVBekp3U1pvNnBxMWFaSkpOclQ0WHRfUUE?oc=5
 - 광주국악방송, 크리스마스 특집 라디오 판소리 드라마 ‘AI 옹고집이 배달됐어요’ (대동N뉴스) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HcmViUmV4U1I3Uk9yODFDMUhRT3FkU0lpSGdTdFlrUGx4VFZWRnVQandMcTBZWEFDcEtoSVh6b19Fc01XU3FydUZMQ2ZKM2EzTXlKaFN5M3FhY1lQN1BQLUFVQzR4c1U?oc=5
 - ‘총각은 이자~뿌세요’ 허경환, 아빠 된다…“비연예인과 결혼” (한겨레) https://news.google.com/rss/articles/CBMickFVX3lxTE5xc0RacVAzazhleFdLNW55ZXprbXdPYl9Wd2JROWllaURWN0ZqeURDMmN2RjlzYzF4NDRwb29zWjE3RnJGT201cnhfTW82TnpGZzBMSkp6WG4xazFQVERmeVhwN0VHM3I2a1VQcXV0eEIzdw?oc=5
-- 허경환, 결혼·2세 겹경사에 개그계도 들썩…"자이자이 자슥이 생기는 형" 축하도 남다르네 [엑's 이슈] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yNXZIVU5XaXZ3dUMzU3JtZzJoU0lOMmtuYUZZcWxxb0xHVENCNkppQ3NfZ3Nha0twQW9QQVhvcnRVWFdMZDcxMUNscHV4enY4b2g1Vg?oc=5
 - 드라마 '홍루몽'에 출연했던 아름다운 여배우가 별세했습니다. (Vietnam.vn) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HZDJTOHdadzVXNWpvUF8wMi1GdktpSlU5UkNoNjI0SE43SHVaX2FYQ1VmbHpnSVNJbVBZVGI4WC1sY1RtLXFBakd4SXBnNkc1NUE3ektzd1lobG9iY3FPS3lZLV9LZw?oc=5
 - [종합] “간식차 10대 보낼 것”…'신병 더 무비' 드라마 인기 이을까 (맥스무비) https://news.google.com/rss/articles/CBMia0FVX3lxTE8xZmM2Tm51N2lrU3hxR3MzSFhZWnExdjRYTER0d3hBMXVjdy1hbmNoZldXajhOdjVqYlRpZk1XdEF6NmdRdXh2anphYnBSekJURnBfa0xjZGtnMW14bUNhZFNDd21sTi1vUEw0?oc=5
 - "다음주 결혼 노린다"던 허경환, 진짜였다...♥혼전임신까지 '겹경사' (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPbXA0M2I2Mmc1RDU2ZmJGYkRUeDRGSHJVdWNqYklxdTJOOEt4LTZYQTM0RDI2d2hHZF8xWG5VTUZLRHhjYnJwSU9mODB6Z0M5TE1IcnlqU1J2S0prNm5YUllORHBQY21uOFoyV3hlQUllQkRuM3VzV0p4ekdhajNNQm84aTk?oc=5
@@ -38,18 +50,6 @@
 - ‘잘 살았네, 허경환’…결혼·임신 발표에 장도연·박성광 등 축하봇물 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE82elJwbjJLZlBBSlJTSk5wNVoxdThtVkFvWURIaE8xZkRyaWlxQXc0Y21PV2N1ZXVTRmczM0ZIdHJXelJTc1BRRFF1RGh3SVFFQkpJdE5KQXg5SGtKU3fSAWNBVV95cUxQSDZSZEdHa1VISWFNQjhSdEVQUTI3Uk8zMUh6MnFseEVFVkRtbU1jSENTYWhMLUdzQTNJZWEyeVhVVnpFb2JtejR6MjVHLWpaZG42OXZRSGRWZUk3ZGxfQWNCcHM?oc=5
 - 허경환, 45세에 아빠 된다…결혼·2세 깜짝 발표 (미래경제) https://news.google.com/rss/articles/CBMia0FVX3lxTE9xbkM0cGExd1QwaXM5ZEdkamx3UkVMOUtnY0xoTTlQZkNCNlpXY1NTYmVjN0NVN05QR1l5dWJHUExJZ0JBaXRzVDh3LTdGX295eFhvQ1RNMk0wWUlidkduYk1fc3FweFJ1N1Bv?oc=5
 - 김규선, 결혼 10년 만에 엄마 됐다 "믿기지 않아…얼굴 보자마자 고통 사르르" (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE9pOXgwWF9LenlQV2xfSm5DLWd1dlY2YVNkc3pqa1FfNUEtOFQ5U05rQ2xXMUNLLTJrOHBIOHNLWnV3Vno3U2hqbGFzX1JtQmk0bGFYd1k2VXdLcU5oNTFzRUlHcW13UGtoMS1ZNXBvbGw?oc=5
-- 프사는 예비신부? 태명? '아기돼지 눈길'..허경환, 혼전임신 발표 후 'KBS 단톡방' 등장 [핫피플] (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxQeEtOTWNnRVo4QUdIODJyYlBfcjJWdDJwX2pBR3NtWWk1WldqNEhiSGpXazUtRGlzTFNjcGFwODMzSW5QLWUzaXNqLWw2SUMzRUJUSTE2NEFXbGhFbi1XOUxTa2pOR1AxcDNUZHNIb2lOWk5BY0wwOEQ5alZLamVyVGNCcWVfOVpzYVJiaGExSkxNZ2PSAacBQVVfeXFMTTk3NWFRLUpuME5LOXVjNDF5Wk1MSEJHVVRzalcwSEtWT2hTOEY4M2RLRThLMzdmQ1BrZFdPNjhzRWF2R05YX1lBSWJtSTFuWkdzNUFObTlWT0lCUzZMaTNvRFZxZnRmSE83SFNvbmNMd2hrSk11NDRDeEpGUFpuN2lzdmFzZlc1RUJlbERhOXBpQnhuandkNUlWdjN3U1hUczdWd2lCN0k?oc=5
-- 허경환, 결혼·임신 발표 한달 전 들켰다..무당 “새신랑 기운 느껴져” 예언 [Oh!쎈 이슈] (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hRGk4dy1GeDVoNndGYWxpVjdqOTMzUE5CSHoxMEZqV292V0hsdXFsdlZWSGNvNHpxR0o2c25yZzYzQXo0WkY1dGZKSWc2V3A4b01WSA?oc=5
+- '내년엔 안 바쁜가봐'… '결혼·혼전임신' 허경환, 5개월 전 '핑계고'서 발언 재조명 (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE1zQXJHUGVMX1hBUGJfM0lKTjMwMTRRNDZDc3lZaGttYlJ6M2kwWl9Bdjg0eXJUU2xycm9VOUJZc0Y1R1p5dUU0MUdYWHBHLV8tUHVIZVd1WklBUEx6dGJlMXZHazdQV3ZPOHp2TWhuVDE?oc=5
 - 피에스타 차오루 "중구것 왕홍으로 번 돈, 한국 예능에 다 쓴다" (인사이트) https://news.google.com/rss/articles/CBMiTkFVX3lxTFBoaG00NmJCQlo3SjROSUVQRUIxVDlxYzRVbjV5bWdUbVNLUFhlcVluN0JfZ0t0S1lmdXJ5UjNwQWxNNUthak45alNURHN3dw?oc=5
 - 남자 배우 인기 지형도, 스타트렌드 영화·드라마 투표 변우석 1위 (중앙이코노미뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE5DeXgwajJIMmt1REVYNGNGTDRORmVsUF9QZDA2WjVIY1VXemRZY0hWSTExUUhmdmhTZkh0dE5yc3dfa2NHa1BRdHM3OHJiRW4zSVZsMWExc0dKM3RrQUU1SG1QNkZWYmxXQ2VpSy1aWVMyQQ?oc=5
-- 안방극장 스타들의 팬심 대결, 김혜윤 스타트렌드 영화·드라마 여자 투표 1위 (중앙이코노미뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFBCUTFBeTBGV2ZkbXFxNWN2czliSUtTSUd3bTQ2TTdlRVBlQm9GblQzWFBMSkpfejdzeFYzQUcxRUVpcjV2M05fX1NrSVI5eS12dE5ieV9ZOFlZdHJhQXdyREtRM0x0LUxkbWtNdmx5VUdWZw?oc=5
-- 12월 31일, SBS 드라마 유니버스 총결산! 올 한 해 안방극장을 뜨겁게 달군 작품들의 대상이 누구에게? (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTFBWOWhNS3VBTGttZTdvM2lpdnlYTDdlc0lLR01qWVI2UFF1WWdMVEpDMV9qZnAzTi1HUmRCRS1nc2JtdmpQRkpHeXNSUW9BNWlCS0pOQUxLSF8tZGZOb3JQcC1SdEQzTUNtSWFDWDJ1dGxtcnM?oc=5
-- '허경환 결혼' 한 달 전 이미 예측한 무당?…"결혼하실 거냐" 질문에 빨개진 귀 [엑's 이슈] (www.xportsnews.com) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZLW1aRkZUdGdjbTFNc2RfZVVOTlBOb0NLS3gyLUNvOU5PeXFHNl9aTHRMSkg1b2hzY2ZFemVOdU5fRnc3NXJxNFMtRHFVUy0yWDgxRw?oc=5
-- “총각 이자뿌세요”…’45세’ 허경환, 혼전임신+결혼 발표에→축하 세례 터졌다 [MHN:피드] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTFBsdmkyLUJ6RE10cGhDOFZrSTlJdmR6cGRuYU9aWGNwTUduaVo1WGpaVDk1bVBkLWdYVEpnOFIwWkpzLUthRDdzUEw2dmlwdjVndzRhMksyMWpZaE1zWmJQODQzTQ?oc=5
-- “허경환 시대 왔다”더니…‘핑계고’ 최우수상 이어 결혼·임신 겹경사 [종합] (매일경제) https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QWFZGbW50d0hsYW9MUlFodzdBZmhnMmFUMDV3VFROdGJZQTJPZ1YwMnFTMVYtdkpaZ3YwcGF3UWVSbEZ5M1d2WkVpLUNzSV9ZalNGcjFZTF8?oc=5
-- '남태현 양다리 폭로' 장재인, 잇단 투병 고백…반신마비→성대 이상까지 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPakt0dHphVVQ0WTVydDdmNmYyTGpHUDg2R0hIWFdIdFQ2ZmZ2elpENzE0LUZYck5PRW9CSUhsRjVtS2U0UlRzdWpQM0h6b2JFNkFBSkdGR3I2M3IzOVNxRUlqWEtnbFdpYklTSi14UXdDNEtfaVRwcWwxQlM1b0huN1hBWVA?oc=5
-- 허경환, 결혼·임신 한꺼번에 발표…“늦은 만큼 예쁘게 살겠다” (서울뉴스통신) https://news.google.com/rss/articles/CBMia0FVX3lxTE5SV28yME5KWW4xMUdIclcySGNwczdTQkltNkxBYUZlYkJ4Qk1qeHpCR2p2UXp5YWNEVFdrZnhUV2VyNGJXNnZ4QmgxQUh3NlFTbUJQN2ZKbkxRZElqYzhPbnN0UjU4LUlqc1Fr?oc=5
-- [MBC연예대상④] 우정 너머의 감동…이소라·홍진경, 파리 런웨이 찍고 베스트 커플상까지? (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LVnVXRW1lbUJuRlc2YlBMZG5Fc0VsdklCQWRkTjN3ZTI0RjBHR0NaY1g0WHpoWU5DRGhfRE8xLU9tUTIyaHBYTENNNlpoYThQZVRKM0Y1Vy1qNjFMOThYOA?oc=5
-- 허경환, 자필 편지로 결혼·임신 동시 고백 (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5pMy0xTjllM3N6YjZuSDRFRjJGcU5wT2tCWnh3ZTB3VElDLS1GY0hxb2NUd0xtVlJQQTNXUlNqbWFNckJUVVJLZnZUV2tNWEV0X2JITENwY3d5Z0xBRXhtdG1Ic3NWRkJvUEo2N3djeUYyeXM?oc=5
-- ‘신의 구슬’ 이성민, 번아웃 뒤 선택했다…몽골군 액션·호송대 케미 비하인드 공개 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LS1VFZVM3bmwyalctYkZLeGZlLVR5aC1mTXpMWUxxdktxa0o2UzBwUG1ESnJmczlMdDd0OVlIcXRlU2lBZ1lwZV83dlgtY2lGMGg1RXpB?oc=5
-- 허경환 결혼·2세 소식에 장도연·박성광 축하 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE04QXlvU2h4NDN2Q1BlMkIwOUNRY0JmUGxNaml1TkNkNW9YWHJLTnRJUERHYlk2LWZIa1lGdWxYbkdTVFBNWmZCOW5IY0hGd1c5Z2RLblgtelljb2pQaGtYdVJOdV8?oc=5

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:11:00.528991+09:00",
+ "updated": "2026-12-21T19:10:54.826182+09:00",
  "hot": [
   {
    "name": "사이버트럭",
@@ -14,25 +14,25 @@
   },
   {
    "name": "싼타페",
-   "count": 9,
-   "prev": 40,
+   "count": 8,
+   "prev": 41,
    "rise": 56,
    "moto": false,
    "why": []
   },
   {
-   "name": "GV90",
-   "count": 8,
+   "name": "스포티지",
+   "count": 7,
    "prev": 0,
-   "rise": -4,
+   "rise": -6,
    "moto": false,
    "why": []
   },
   {
-   "name": "스포티지",
-   "count": 6,
+   "name": "GV90",
+   "count": 7,
    "prev": 0,
-   "rise": -6,
+   "rise": -4,
    "moto": false,
    "why": []
   },
@@ -43,6 +43,26 @@
    "rise": -1,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "G80",
+   "count": 3,
+   "prev": 4,
+   "rise": 6,
+   "moto": false,
+   "why": [
+    "출시"
+   ]
+  },
+  {
+   "name": "모델 Y",
+   "count": 3,
+   "prev": 2,
+   "rise": -12,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
   },
   {
    "name": "셀토스",
@@ -69,24 +89,6 @@
    "rise": -7,
    "moto": false,
    "why": []
-  },
-  {
-   "name": "그랜저",
-   "count": 2,
-   "prev": 1,
-   "rise": -2,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "G80",
-   "count": 2,
-   "prev": 4,
-   "rise": 6,
-   "moto": false,
-   "why": [
-    "출시"
-   ]
   }
  ],
  "calendar": [
@@ -110,8 +112,8 @@
    "name": "G80",
    "status": "out",
    "date": "2026-12-21",
-   "title": "카빌리지, 제네시스 G80 하이브리드 출시 맞아 특판 기획전",
-   "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=409835",
+   "title": "[ 신차 공개] 제네시스 ‘G80 하이브리드’·렉서스 ‘뉴 RZ 500e’ 출시",
+   "link": "https://it.donga.com/110210/",
    "moto": false
   },
   {

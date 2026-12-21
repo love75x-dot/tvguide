@@ -1,46 +1,52 @@
 {
- "updated": "2026-12-21T18:11:00.528991+09:00",
+ "updated": "2026-12-21T19:10:54.826182+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 62,
+   "count": 63,
    "items": [
     {
-     "title": "[시선UP] 우리 회사 보안망만 지키면 끝?...클라우드 타고 번지는 해킹",
-     "link": "https://www.updownnews.co.kr/news/articleView.html?idxno=320137",
-     "t": "2026-12-21T18:00:00+09:00",
-     "by": "updownnews.co.kr"
+     "title": "현대차증권, 해킹 사고 발생…고객 1만9225명 정보 유출",
+     "link": "https://dealsite.co.kr/articles/175075",
+     "t": "2026-12-21T18:48:00+09:00",
+     "by": "dealsite.co.kr"
     },
     {
-     "title": "전북도 산하 공공기관 업무시스템 해킹 ...긴급 대응",
-     "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452697",
-     "t": "2026-12-21T17:56:00+09:00",
-     "by": "jeonmin.co.kr"
+     "title": "'도 산하기관 9곳 해킹 '… 사이버 보안 비상",
+     "link": "http://www.jjn.co.kr/news/articleView.html?idxno=1060772",
+     "t": "2026-12-21T18:40:00+09:00",
+     "by": "jjn.co.kr"
     },
     {
-     "title": "[중앙로365] 해양수도 부산, 해킹에도 시민 일상 지키려면",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026122117531469148",
-     "t": "2026-12-21T17:56:00+09:00",
-     "by": "busan.com"
+     "title": "화이트해커 품는 기업들…AI발 해킹 공포에 보안 인재 ‘쟁탈전’ [엣지...",
+     "link": "https://biz.heraldcorp.com/article/10975570?ref=naver",
+     "t": "2026-12-21T18:40:00+09:00",
+     "by": "biz.heraldcorp.com"
     },
     {
-     "title": "인간 몰래 커뮤니티 만들어… EBS, AI가 외부 기업 해킹까지 성공한 사례...",
-     "link": "https://isplus.com/article/view/isp202612210145",
-     "t": "2026-12-21T17:51:00+09:00",
-     "by": "isplus.com"
+     "title": "AI발 해킹 공포에 ‘화이트해커’ 쟁탈전",
+     "link": "https://biz.heraldcorp.com/article/10975863?ref=naver",
+     "t": "2026-12-21T18:40:00+09:00",
+     "by": "biz.heraldcorp.com"
     },
     {
-     "title": "기술유출, AI 해킹으로 진화…처벌은 제자리",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324967&inflow=N",
-     "t": "2026-12-21T17:48:00+09:00",
-     "by": "newstomato.com"
+     "title": "[MTN NOW] 정진완 우리은행장, 해킹 사고 사과…\"원인 철저히 규명\"",
+     "link": "https://news.mtn.co.kr/article/2026122115324836447",
+     "t": "2026-12-21T18:34:00+09:00",
+     "by": "mtn.co.kr"
     }
    ]
   },
   {
    "name": "개인정보 유출",
-   "count": 30,
+   "count": 29,
    "items": [
+    {
+     "title": "[단독] '국가대표 AI'도 뚫렸다…업스테이지, 고객 개인정보 유출",
+     "link": "https://news.mtn.co.kr/article/2026122118533632423",
+     "t": "2026-12-21T18:58:00+09:00",
+     "by": "mtn.co.kr"
+    },
     {
      "title": "[위클리 IT뷰] 애플워치 AI 기능 출시 연기와 연이은 개인정보 유출",
      "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63420",
@@ -64,55 +70,61 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632926",
      "t": "2026-12-21T17:48:00+09:00",
      "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "현대차증권도 해킹 피해…고객 1만 9225명 개인정보 유출",
-     "link": "https://www.sedaily.com/article/20129374?ref=naver",
-     "t": "2026-12-21T17:36:00+09:00",
-     "by": "sedaily.com"
     }
    ]
   },
   {
-   "name": "네이티브 뱅크",
-   "count": 15,
+   "name": "반도체",
+   "count": 23,
    "items": [
     {
-     "title": "[현장] \"상담부터 대출까지 4일 단축\"…우리銀, 3년내 'AI 네이티브 뱅크...",
-     "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=822635",
-     "t": "2026-12-21T18:00:00+09:00",
-     "by": "startuptoday.co.kr"
+     "title": "美 대중 반도체 통제망 확대 … 韓 소부장 中 사업 '먹구름'",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150406.html",
+     "t": "2026-12-21T18:36:00+09:00",
+     "by": "biz.newdaily.co.kr"
     },
     {
-     "title": "우리은행, 'AI 네이티브 뱅크' 전환 본격화",
-     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=670457",
-     "t": "2026-12-21T17:36:00+09:00",
-     "by": "kfenews.co.kr"
+     "title": "[특별기고] 반도체에 보내는 박수, 삼성 DX에도 보내자",
+     "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63849",
+     "t": "2026-12-21T18:28:00+09:00",
+     "by": "the-pr.co.kr"
     },
     {
-     "title": "우리은행, AI로 기업대출 '10→6일'…\"3년 내 AI 네이티브 뱅크\"",
-     "link": "https://news.bizwatch.co.kr/article/finance/2026/12/21/0034",
-     "t": "2026-12-21T17:31:00+09:00",
-     "by": "bizwatch.co.kr"
+     "title": "800조 반도체 투자에도 전남광주 기업 '사각지대' 우려 커진다",
+     "link": "http://www.mdilbo.com/detail/DDAuq0/761601",
+     "t": "2026-12-21T18:22:00+09:00",
+     "by": "mdilbo.com"
     },
     {
-     "title": "정진완 우리은행장, 해킹 사고에 거듭 사과...\"AI 네이티브 뱅크 전환\"",
-     "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=771039",
-     "t": "2026-12-21T17:26:00+09:00",
-     "by": "consumernews.co.kr"
+     "title": "트럼프 압박에 마이크론 美 '올인원 팹' 승부수…韓반도체 어떻게",
+     "link": "https://www.newsis.com/view/NISX20261218_0003914642",
+     "t": "2026-12-21T18:13:00+09:00",
+     "by": "newsis.com"
     },
     {
-     "title": "우리은행, 'AI 네이티브 뱅크' 첫발…핵심업무에 AI 에이전트 150개 도입",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891498",
-     "t": "2026-12-21T17:20:00+09:00",
-     "by": "getnews.co.kr"
+     "title": "올해 삼전닉스 반도체 설비투자 120조원대… AI 수요 대응까진 ‘시차’",
+     "link": "https://www.hankookilbo.com/news/article/A2026122115030002731?did=NA",
+     "t": "2026-12-21T18:11:00+09:00",
+     "by": "hankookilbo.com"
     }
    ]
   },
   {
    "name": "우리은행",
-   "count": 22,
+   "count": 18,
    "items": [
+    {
+     "title": "[더밸류 브리핑] 오늘의 우리금융 소식...우리은행·우리카드",
+     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204636",
+     "t": "2026-12-21T18:40:00+09:00",
+     "by": "thevaluenews.co.kr"
+    },
+    {
+     "title": "우리은행, 전문가 '암묵지'까지 AI 에 담았다…'잘못된 판단' 책임은",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7199948",
+     "t": "2026-12-21T18:24:00+09:00",
+     "by": "weekly.hankooki.com"
+    },
     {
      "title": "옥일진 우리은행 부행장 \" AI 에이전트로 기업대출 10→6일로 단축\"",
      "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907582",
@@ -130,61 +142,19 @@
      "link": "https://www.dailian.co.kr/news/view/1730080/?sc=Naver",
      "t": "2026-12-21T17:42:00+09:00",
      "by": "dailian.co.kr"
-    },
-    {
-     "title": "우리은행, 'AI 네이티브 뱅크' 전환 본격화",
-     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=670457",
-     "t": "2026-12-21T17:36:00+09:00",
-     "by": "kfenews.co.kr"
-    },
-    {
-     "title": "우리은행, AI로 기업대출 '10→6일'…\"3년 내 AI 네이티브 뱅크\"",
-     "link": "https://news.bizwatch.co.kr/article/finance/2026/12/21/0034",
-     "t": "2026-12-21T17:31:00+09:00",
-     "by": "bizwatch.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "반도체",
-   "count": 23,
-   "items": [
-    {
-     "title": "트럼프 압박에 마이크론 美 '올인원 팹' 승부수…韓반도체 어떻게",
-     "link": "https://www.newsis.com/view/NISX20261218_0003914642",
-     "t": "2026-12-21T18:13:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "올해 삼전닉스 반도체 설비투자 120조원대… AI 수요 대응까진 ‘시차’",
-     "link": "https://www.hankookilbo.com/news/article/A2026122115030002731?did=NA",
-     "t": "2026-12-21T18:11:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "中 반도체 빗장 걸고 美엔 더 투자하라…고민 깊어진 K칩",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=03522726645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-21T17:54:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "구광모 LG 회장, 반도체 설계 내공으로 '한국판 브로드컴' 꿈꾼다",
-     "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=261878",
-     "t": "2026-12-21T17:50:00+09:00",
-     "by": "insightkorea.co.kr"
-    },
-    {
-     "title": "[단독] 반도체 팹·AIDC 뚫리면 국가산업 마비…“드론 방어체계 포함시켜...",
-     "link": "https://www.sedaily.com/article/20129382?ref=naver",
-     "t": "2026-12-21T17:45:00+09:00",
-     "by": "sedaily.com"
     }
    ]
   },
   {
    "name": "삼성전자",
-   "count": 19,
+   "count": 18,
    "items": [
+    {
+     "title": "[현장] 삼성전자 AI 안경 써보니… 스마트폰 없이 편하게 즐기는 실시간...",
+     "link": "https://www.mediawatch.kr/news/article.html?no=262215",
+     "t": "2026-12-21T18:42:00+09:00",
+     "by": "mediawatch.kr"
+    },
     {
      "title": "세탁기는 의류 관리까지, TV는 AI 일상 동반자로…삼성전자, CES 2027서 가...",
      "link": "http://www.dailypop.kr/news/articleView.html?idxno=106077",
@@ -208,12 +178,42 @@
      "link": "http://www.finomy.com/news/articleView.html?idxno=270598",
      "t": "2026-12-21T17:36:00+09:00",
      "by": "finomy.com"
+    }
+   ]
+  },
+  {
+   "name": "보안",
+   "count": 17,
+   "items": [
+    {
+     "title": "'도 산하기관 9곳 해킹 '… 사이버 보안 비상",
+     "link": "http://www.jjn.co.kr/news/articleView.html?idxno=1060772",
+     "t": "2026-12-21T18:40:00+09:00",
+     "by": "jjn.co.kr"
     },
     {
-     "title": "삼성전자, 차세대 TV 예고…'더 퍼스트 룩 2027' 영상 공개",
-     "link": "https://www.smarttoday.co.kr/ko-kr/articles/114817",
-     "t": "2026-12-21T17:32:00+09:00",
-     "by": "smarttoday.co.kr"
+     "title": "화이트해커 품는 기업들…AI발 해킹 공포에 보안 인재 ‘쟁탈전’ [엣지...",
+     "link": "https://biz.heraldcorp.com/article/10975570?ref=naver",
+     "t": "2026-12-21T18:40:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "반복되는 금융권 해킹에 제재 검토…보안 업계 투자 확대 기대 커지나",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516481",
+     "t": "2026-12-21T18:26:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
+    {
+     "title": "내년 금융권 'AI 해킹 ' 우려…홍콩 금융사, 보안 예산 늘린다",
+     "link": "https://www.newsis.com/view/NISX20261221_0003918001",
+     "t": "2026-12-21T18:22:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "아동 정보 도 샜다… 교육기업 보안 역량 '시험대'",
+     "link": "https://www.sisaweek.com/news/articleView.html?idxno=239661",
+     "t": "2026-12-21T18:16:00+09:00",
+     "by": "sisaweek.com"
     }
    ]
   }

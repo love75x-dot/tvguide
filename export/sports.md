@@ -1,9 +1,9 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-22 01:08 (한국 시간)
+갱신: 2026-12-22 02:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 65건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **김민재** (축구, 기사 44건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
-- **이강인** (축구, 기사 44건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
+- **손흥민** (축구, 기사 68건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **김민재** (축구, 기사 45건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
+- **이강인** (축구, 기사 45건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **K리그** (축구, 기사 41건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
 - **KBL** (농구, 기사 19건) · 많이 다룬 방향: 경기 결과
 - **김연경** (배구, 기사 18건) · 많이 다룬 방향: 대표팀, 경기 결과
@@ -11,7 +11,7 @@
 - **축구 대표팀** (축구, 기사 16건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상
 - **안세영** (기타 종목, 기사 15건) · 많이 다룬 방향: 경기 결과
 - **양의지** (야구, 기사 12건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
-- **황희찬** (축구, 기사 11건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **황희찬** (축구, 기사 12건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **KBO** (야구, 기사 9건) · 많이 다룬 방향: 부상, 이적·계약, 대표팀
 - **김하성** (야구, 기사 9건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
 - **김길리** (기타 종목, 기사 8건) · 많이 다룬 방향: 경기 결과
@@ -39,11 +39,19 @@
    - 스플릿 사라지는 K리그 1…강원FC에 어떤 영향 미칠까 https://www.kwnews.co.kr/article/20261221501230
    - 'K리그 챔피언' FC서울, '유스 농사'도 '대박'났다…2009년생 韓 U-17 대표... https://www.sportschosun.com/football/2026-12-21/202612210100121310009251
 6. **우승** (언론사 16곳)
+   - "한국 선수, 너무 아름다워 감동했다" 그랑프리 우승 차지한 '차세대 스... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553803535
    - NHL 충격 비보!…'핀란드 최초 스탠리컵 우승 골리' 니에미, 43세 나이로... https://www.xportsnews.com/article/2230661
    - 'LG 우승 포수' 박동원, 4년 50억 충격 두산행 http://www.hansbiz.co.kr/news/articleView.html?idxno=896925
-   - 홍창기 100억에 KIA 갔는데…'충격' 우승 포수 박동원마저 50억 라이벌팀... https://www.mydaily.co.kr/page/view/2026122110504736888
 
 ## 최근 24시간 스포츠 소식
+- [오피셜] 3151억 쓰고도 10경기 무승→19위 추락하자…‘황희찬 은사’... (goal.com) https://www.goal.com/kr/뉴스/a/blt13ef5b17513e5bed
+- " 이강인 이 공을 받으면 모든 게 지체된다" 드리블 성공률 100% 찍고도 이... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026122
+- '손흥민 옛 동료' 히샬리송, 토트넘 떠나 트라브존스포르행 합의…이적... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854091
+- 출산한 유부녀, 무릎 수술까지 했는데 金메달! 러시아 '쿼드 여신' 정상... (xportsnews.com) https://www.xportsnews.com/article/2230642
+- 손흥민 향한 충격 폭탄 발언! "잃은 건 재앙이다" 토트넘 전담 기자조차... (sportschosun.com) https://www.sportschosun.com/football/2026-12-21/202612220100125340009444
+- "김민재 충격적" 오피셜 폭탄 발언!…"이런 경쟁 필요하다, 긍정의 눈으... (xportsnews.com) https://www.xportsnews.com/article/2230995
+- 손흥민 같은 프리미어 리거 없지만, '웨일스발 엄지성 열풍'&'스코틀랜드... (goal.com) https://www.goal.com/kr/뉴스/a/bltd3aa13c80aa435ff
+- "한국 선수, 너무 아름다워 감동했다" 그랑프리 우승 차지한 '차세대 스... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553803535
 - ' 손흥민 절친' 히샬리송 마침내 떠난다...토트넘 2군행→겨울 튀르키예... (sportschosun.com) https://www.sportschosun.com/football/2026-12-22/202612220100125730009469
 - 'LPGA 진출 앞둔 유현조, 골프 꿈나무에 2000만원 기부…KLPGA 시즌 3승' (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854087
 - 이대호부터 김연경까지…日매체가 꼽은 '열도 사랑 독차지한 韓운동선... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-21/202612220100125250009439
@@ -66,11 +74,3 @@
 - NC 구애 뿌리친 前20승 투수→ 이정후 동료될까?…美SI "SF, 선발 로테이... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-21/202612220100125060009429
 - 폰세, 일본에선 ERA 6.72였는데…한화 안목 대단했다! "반드시 활약할 선... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553803586
 - 68억 폭풍 영입하고, 빅리거 어셈블?…루머는 루머였을 뿐, 키움판 '둠스... (osen.co.kr) http://www.osen.co.kr/article/G1112925911
-- 황희찬·양현준 공격 폭발…행복한 고민 빠진 모레노호 (kado.net) https://www.kado.net/news/articleView.html?idxno=2092987
-- 오렌지군단 새 시즌 담금질, 육성군 훈련 돌입 (kado.net) https://www.kado.net/news/articleView.html?idxno=2092982
-- 강원FC 모재현, K리그 11월 최고의 선수 등극 (kado.net) https://www.kado.net/news/articleView.html?idxno=2092983
-- 춘천소방서 신규임용자 신고식 (kado.net) https://www.kado.net/news/articleView.html?idxno=2092957
-- 굿바이 홍창기 박동원! LG 스스로 '황금세대' 해체 가속페달 밟았다, 내... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026116
-- '토트넘 전격 합의' 초대박! 오현규 '韓 16호 프리미어리거 탄생' 청신호... (sportschosun.com) https://www.sportschosun.com/football/2026-12-21/202612220100125270009440
-- '겨울왕국' 화천의 초대… 즐거움에 상생 가치 더한다 (kado.net) https://www.kado.net/news/articleView.html?idxno=2092923
-- [오피셜] 깜짝 공식발표, 호날두 지휘하고 한국행 관심 가진 명장...전격... (sportschosun.com) https://www.sportschosun.com/football/2026-12-22/202612220100125450009450

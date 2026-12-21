@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-22 01:08 (한국 시간)
+갱신: 2026-12-22 02:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 121건) · 많이 다룬 방향: 추천
 - **전기요금** (생활비·절약, 기사 110건) · 많이 다룬 방향: 절약
@@ -34,6 +34,7 @@
 - 할인행사: 블프(~2027-01-24), 넾다세일, 십일절
 
 ## 최근 리빙 소식
+- 부산 지역 1만 포기 김장 에 전준우·박근서 떴다! 롯데, 청소년 자립에... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/22/2026122201515125236
 - 공익법인 아름다운동행, 중랑구 취약계층 200가구에 난방 키트 전달 (ibulgyo.com) http://www.ibulgyo.com/news/articleView.html?idxno=445361
 - 내년 1분기 전기요금 동결… ‘부채 209조’ 한전 부담 (donga.com) https://www.donga.com/news/Economy/article/all/20261221/135241885/2
 - 한국부동산원 후원으로 대구독립운동가 후손에 김장 나눔 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296280&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
@@ -53,4 +54,3 @@
 - 사람 안 사는 집이 화재· 동파 더 위험…종로 곳곳 살피는 ‘빈집 안전... (khan.co.kr) https://www.khan.co.kr/article/202612212044025
 - 에너지 공기업, 전력망·기술·안전 기반 확충…지역사회 상생도 과제 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7199961
 - 울진군, 벽지 마을 소규모 수도시설 전기 ·통신 요금 지원 (phmbc.co.kr) http://www.phmbc.co.kr/www/news/desk_news?idx=206006&mode=view
-- [위키 꿀팁 ] 세탁기 호스 5년 넘었다면 바꾸세요…한겨울 물난리 막아요 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185155

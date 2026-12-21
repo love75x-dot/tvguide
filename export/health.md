@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-22 01:08 (한국 시간)
+갱신: 2026-12-22 02:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 40건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **독감** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은
@@ -18,6 +18,7 @@
 - **면역력** (질환·증상, 기사 2건) · 많이 다룬 방향: 먹는 법
 
 ## 최근 24시간 건강 소식
+- 동지 팥죽 레시피 만들기, 먹는 시간은 언제? (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184824
 - 동지 팥죽, 혈압 낮추고 부기 쏙 빼주는데…조심해야 하는 사람도 있다... (kormedi.com) https://kormedi.com/?p=2928763
 - 술보다 흔한 간암 원인…'B형간염' 소리 없이 온다 (newsis.com) https://www.newsis.com/view/NISX20261221_0003918070
 - 공익법인 아름다운동행, 중랑구 취약계층 200가구에 난방키트 전달 (ibulgyo.com) http://www.ibulgyo.com/news/articleView.html?idxno=445361
@@ -47,4 +48,3 @@
 - [어린이 건강칼럼] 감기인 줄 알았던 독감 , 아이의 심장·폐까지 위협 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=569046
 - " 독감 사망 대부분 고령층".. 지금이라도 접종하세요! (mbcgn.kr) https://mbcgn.kr/01_new/new01_view.asp?idx=413081
 - 창원한마음병원 심뇌혈관 질환 센터 응급대응·치료·재활 협력 체계 구축 (knnews.co.kr) https://www.knnews.co.kr/news/articleView.php?idxno=1558083
-- [의료칼럼] 척추·관절 건강 을 위한 월동 준비 (knnews.co.kr) https://www.knnews.co.kr/news/articleView.php?idxno=1558082

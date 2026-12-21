@@ -1,15 +1,15 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-21 17:08 (한국 시간)
+갱신: 2026-12-21 18:11 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 39건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
-- **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 에 좋은, 효능
-- **고혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용
-- **독감** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은, 부작용
-- **감기** (질환·증상, 기사 10건)
+- **혈당** (질환·증상, 기사 41건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
+- **혈압** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은, 효능
+- **고혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용
+- **감기** (질환·증상, 기사 11건)
+- **당뇨** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
 - **다이어트** (운동·생활, 기사 9건) · 많이 다룬 방향: 먹는 법, 효능
-- **당뇨** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
+- **독감** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은
 - **걷기** (운동·생활, 기사 7건) · 많이 다룬 방향: 효능
-- **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
+- **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
 - **수면** (운동·생활, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법, 효능
 - **단백질** (영양제, 기사 4건) · 많이 다룬 방향: 에 좋은, 부작용
 - **대장암** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
@@ -18,33 +18,33 @@
 - **커피** (식품·제철, 기사 3건) · 많이 다룬 방향: 먹는 법, 부작용
 
 ## 최근 24시간 건강 소식
-- [ 건강 꿀팁] 겨울철 갈라짐에 피가 반복된다면 '보습제'만 믿지 말고 진... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185128
-- 혈당 스파이크 잡는다고 측정기 샀는데…"제품 정확도 미달" (hankyung.com) https://www.hankyung.com/article/2026122134447
-- 경기도, 한랭질환·빙판길 사고 피해 도민에 기후보험 지원 (idsn.co.kr) https://idsn.co.kr/news/view/1065600286931987
-- 고위험 정신 질환 자 치료 사각지대 해소…지역사회 힘 모은다 (kado.net) https://www.kado.net/news/articleView.html?idxno=2092887
-- 올메디쿠스·에스디바이오센서 등 혈당 측정시스템 정확도 기준 미달로 ... (pointe.co.kr) https://www.pointe.co.kr/news/articleView.html?idxno=89613
-- JW중외제약, '보팡글루타이드' 2형 당뇨병 국내 임상 3상 IND 승인 (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=121846
-- 경기 기후보험, 한랭질환 15만원·빙판길 낙상사고 30만원 지급 (joygm.com) http://www.joygm.com/news/articleView.html?idxno=215699
-- [유통 레이더] 코스맥스·BGF리테일, 성과 공개… 수출탑·자살예방 (thevaluenews.co.kr) http://www.thevaluenews.co.kr/news/view.php?idx=204622
-- 닥터데이알, 오메가3부터 눈·관절 건강 까지 맞춤형 건기식 제안 (theviewers.co.kr) https://theviewers.co.kr/View.aspx?No=4368401
-- 식품의약품안전처, 개인용 혈당 측정기 4종 회수…정확도 기준 충족 미달 (ifm.kr) https://news.ifm.kr/news/articleView.html?idxno=487953
-- 혈당 100번 재면 40번은 오차 범위 밖…식약처, 4개 업체 제품 회수 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000354151?division=NAVER
-- JW중외제약, ‘격주투여 GLP-1’ 당뇨병 3상 "IND 승인" (biospectator.com) https://www.biospectator.com/view/news_view.php?varAtcId=30786
-- 허리둘레만큼 중요하다고?... 목 굵을수록 대사질환 위험 껑충 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71728
-- 춘천경찰, 고위험 정신 질환 자·위기 가정에 300만원 지원 (yna.co.kr) https://www.yna.co.kr/view/AKR20261221142300062?input=1195m
-- 클로드 끊기 운동 까지…앤트로픽 학습 사용 제한에 들끓는 AI 업계 (sedaily.com) https://www.sedaily.com/article/20129350?ref=naver
-- "학교에서 비만 판정받았는데 치료는 누가?"…소아비만 관리 의 빈틈 (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81317
-- 당뇨병 주사 연간 52번에서 26번으로 줄어들까…JW중외제약 신약 임상 3... (kizmom.com) https://www.kizmom.com/news/articleView.html?idxno=114800
-- 당뇨약 2가지 먹어도 혈당 안 잡히면⋯식약처, 2주에 한 번 맞는 주사 임... (kormedi.com) https://kormedi.com/?p=2928771
-- 타임X AI, 혈액 진단에 AI 인프라 접목…'치매 예방 플랫폼' 사업 검토 (hinews.co.kr) https://www.hinews.co.kr/view.php?ud=2026122116561984954860f00ac1_48
-- CAR-T부터 ADC까지…국내 바이오 기업들 혈액암 치료제 경쟁 본격화 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=516421
-- JW중외제약, 보팡글루타이드 당뇨·비만 아우르는 대사질환 신약 개발 ... (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=735190
-- 경산시, AI로 시민 건강 챙긴다..고혈압·당뇨병 관리 확대 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=725441
-- 당화혈색소 괜찮은데 왜 눈 검사를?…시력 멀쩡해도 번지는 당뇨망막병... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632963
-- 2026년 동지는 12월 22일…동지 팥죽을 건강하게 즐기는 방법은 (rapportian.com) https://www.rapportian.com/news/articleView.html?idxno=243929
-- 혈당 측정기 믿고 썼는데…식약처, 에스디바이오센서 등 4개 업체 제품 회... (kizmom.com) https://www.kizmom.com/news/articleView.html?idxno=114799
-- JW중외제약, 2주 1회 투여 GLP-1 신약 국내 3상 돌입…당뇨병 치료 효과... (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=142796
-- "엄마 뱃속에서 겪은 전쟁 공포…17세 혈압에도 영향 미쳤다" (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261221163138
-- 한국식 건강 ·뷰티, 세계 소비자 일상 파고든다 (pressman.kr) https://www.pressman.kr/news/articleView.html?idxno=105073
-- SK바이오사이언스, 영아 감기 ·폐렴 막는 항체약 글로벌 임상 돌입 (economist.co.kr) https://economist.co.kr/article/view/ecn202612210038
-- JW중외제약 2주 1회 투여 GLP-1 후보 '보팡글루타이드', 당뇨병 국내 3상... (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=144973
+- 한미약품, 5800만달러 면역항암제 도입 계약 상대 변경 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124622
+- 전재수 시장, 쪽방촌·전통시장 찾아 겨울철 화재 예방 현장 점검 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3788235
+- 닥스메디, DENTEX 통해 맞춤형 예방 진료 솔루션 제안 (dentalnews.or.kr) https://www.dentalnews.or.kr/news/article.html?no=49026
+- 강원랜드, 영월의료원과 맞손…"임직원 건강복지 증진 앞장" (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761758
+- [이지은 칼럼] 식품안전에는 연말 휴가가 없다 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=327665
+- ‘17kg 감량’ 김민하, 여전한 뼈말라 몸매…유지 비결은 ‘이 운동’? (kormedi.com) https://kormedi.com/?p=2928492
+- [슬미로운 치아백서] 널뛰는 겨울 기온, 감기 시럽과 비타민제로 치아가... (ajunews.com) https://www.ajunews.com/view/20261221175925278
+- 삼성 갤럭시 워치, 수면무호흡 조기 발견 가능성···의료기기 활용은... (polinews.co.kr) https://www.polinews.co.kr/news/articleView.html?idxno=751297
+- 목포시, 해양사고 예방 어업인 안전교육 (jndn.com) http://www.jndn.com/article.php?aid=1797843443445360109
+- 서울대 조경디자인성능연구실·랩디에이치, 미국 LAF 연구팀 선정 (lak.co.kr) http://www.lak.co.kr/news/boardview.php?id=24595
+- 가톨릭대 김혜령 교수, 온라인 게시글 분석해 당뇨병 아동 돌봄 어려움... (kyosu.net) https://www.kyosu.net/news/articleView.html?idxno=214056
+- 순천시 원도심건강생활지원센터 시범운영…내년 1월 4일 정식 개소 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6625150?utm_source=naver&utm_medium=article&utm_campaign=20261221175340
+- 2026 동지 날짜 언제?... 이날 먹으면 복 나간다는 음식 정체 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1200908
+- JW중외제약, '2주 1회' 당뇨 신약 국내 3상 승인…2027년 임상 착수 (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231493
+- 겨울만 되면 무기력하고 단 음식만 당긴다면, 게으름이 아니라 '계절성... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854009
+- “알아서 스스로 보호했다”…‘미세먼지 예보’ 의외의 효과 (nongmin.com) https://www.nongmin.com/article/20261221500345
+- [질병과 건강 이야기] 겨울감기 나을 틈을 줘야 한다 (busan.com) https://www.busan.com/view/busan/view.php?code=2026122117495048047
+- [숏폼] 로킷헬스케어, 4조원 췌장암 예측 AI 모델 시장 공략 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81911
+- KT알파쇼핑, '비에날씬 유산균' 자막 누락...방미심위 권고 (newslock.co.kr) http://www.newslock.co.kr/news/articleView.html?idxno=143099
+- JW중외제약, 2주 1회 투여 당뇨병 신약 보팡글루타이드 국내 3상 승인 (biotimes.co.kr) https://www.biotimes.co.kr/news/articleView.html?idxno=37140
+- ' 건강 산타 릴레이'로 저소득 가정에 건강 식품 지원 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3788882
+- [반려동물 건강 이야기] 계속 몸 긁는 강아지...정확한 원인 감별이 치료... (k-health.com) https://www.k-health.com/news/articleView.html?idxno=102995
+- 아름다운동행, 한파 앞둔 이웃에 따뜻한 겨울 선물 (hyunbulnews.com) https://www.hyunbulnews.com/news/articleView.html?idxno=507039
+- 의료 빅데이터로 치료 효과 어디까지 판단할까…곽상규 교수, 5단계 기준... (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095155
+- '기적의 비만약' 등장에…당뇨 첫 치료제도 바꼈다 (hankyung.com) https://www.hankyung.com/article/2026122136071
+- 남부발전, 안동 저소득 모자가정 80세대 난방·영양 지원 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3459310
+- “100번 재면 40번 틀리기도”… 혈당 측정기 4개사 제품 회수 (joongang.co.kr) https://www.joongang.co.kr/article/25489501
+- JW중외제약, 2주에 한 번 맞는 '당뇨병 신약' 국내 임상 3상 승인 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=454997
+- "러닝머신, 손잡이 꽉 잡지 마라?"... 시니어가 꼭 알아야 할 운동 수칙... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71697
+- 심전도·흉부 X선 검사로 노인 '노쇠' 위험까지 판별한다 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3019441

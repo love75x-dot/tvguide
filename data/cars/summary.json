@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:08:44.875182+09:00",
+ "updated": "2026-12-21T18:11:00.528991+09:00",
  "hot": [
   {
    "name": "사이버트럭",
@@ -14,17 +14,15 @@
   },
   {
    "name": "싼타페",
-   "count": 11,
-   "prev": 37,
+   "count": 9,
+   "prev": 40,
    "rise": 56,
    "moto": false,
-   "why": [
-    "사전계약"
-   ]
+   "why": []
   },
   {
    "name": "GV90",
-   "count": 7,
+   "count": 8,
    "prev": 0,
    "rise": -4,
    "moto": false,
@@ -47,26 +45,16 @@
    "why": []
   },
   {
-   "name": "G80",
-   "count": 2,
-   "prev": 4,
-   "rise": 6,
-   "moto": false,
-   "why": [
-    "출시"
-   ]
-  },
-  {
-   "name": "투싼",
-   "count": 2,
-   "prev": 1,
-   "rise": 0,
+   "name": "셀토스",
+   "count": 3,
+   "prev": 13,
+   "rise": -6,
    "moto": false,
    "why": []
   },
   {
    "name": "G90",
-   "count": 2,
+   "count": 3,
    "prev": 0,
    "rise": -36,
    "moto": false,
@@ -75,20 +63,30 @@
    ]
   },
   {
-   "name": "할리데이비슨",
+   "name": "아반떼",
    "count": 2,
-   "prev": 0,
-   "rise": 0,
-   "moto": true,
+   "prev": 2,
+   "rise": -7,
+   "moto": false,
    "why": []
   },
   {
-   "name": "셀토스",
+   "name": "그랜저",
    "count": 2,
-   "prev": 13,
-   "rise": -6,
+   "prev": 1,
+   "rise": -2,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "G80",
+   "count": 2,
+   "prev": 4,
+   "rise": 6,
+   "moto": false,
+   "why": [
+    "출시"
+   ]
   }
  ],
  "calendar": [
@@ -120,8 +118,8 @@
    "name": "G90",
    "status": "out",
    "date": "2026-12-21",
-   "title": "[단독] 18인치 ‘말리는’ 화면 넣는다…제네시스 더 뉴 G90, 출시 한 달...",
-   "link": "https://www.mk.co.kr/article/12239155",
+   "title": "'더 뉴 G90' 출시 한달 늦춘다",
+   "link": "https://www.mk.co.kr/article/12239531",
    "moto": false
   }
  ]

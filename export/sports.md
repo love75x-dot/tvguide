@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-21 17:08 (한국 시간)
+갱신: 2026-12-21 18:11 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 89건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **K리그** (축구, 기사 72건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **이강인** (축구, 기사 55건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
-- **김민재** (축구, 기사 46건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
-- **이정현** (농구, 기사 23건) · 많이 다룬 방향: 경기 결과, 대표팀
-- **김연경** (배구, 기사 22건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과
-- **축구 대표팀** (축구, 기사 21건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상
-- **V리그** (배구, 기사 20건) · 많이 다룬 방향: 경기 결과, 대표팀
-- **양의지** (야구, 기사 20건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
-- **KBL** (농구, 기사 17건) · 많이 다룬 방향: 경기 결과
+- **손흥민** (축구, 기사 81건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **K리그** (축구, 기사 66건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
+- **이강인** (축구, 기사 52건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
+- **김민재** (축구, 기사 47건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
+- **양의지** (야구, 기사 21건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
+- **김연경** (배구, 기사 20건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과
+- **V리그** (배구, 기사 19건) · 많이 다룬 방향: 경기 결과
+- **이정현** (농구, 기사 19건) · 많이 다룬 방향: 대표팀, 경기 결과
+- **축구 대표팀** (축구, 기사 19건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상
+- **KBL** (농구, 기사 18건) · 많이 다룬 방향: 경기 결과
 - **안세영** (기타 종목, 기사 11건) · 많이 다룬 방향: 경기 결과
 - **KLPGA** (골프, 기사 10건) · 많이 다룬 방향: 경기 결과
-- **KBO** (야구, 기사 9건) · 많이 다룬 방향: 이적·계약, 부상, 대표팀
-- **황희찬** (축구, 기사 9건) · 많이 다룬 방향: 경기 결과, 대표팀
-- **김길리** (기타 종목, 기사 7건) · 많이 다룬 방향: 경기 결과
+- **김길리** (기타 종목, 기사 8건) · 많이 다룬 방향: 경기 결과
+- **KBO** (야구, 기사 7건) · 많이 다룬 방향: 이적·계약, 부상, 대표팀
+- **쇼트트랙** (기타 종목, 기사 7건) · 많이 다룬 방향: 경기 결과
 
 ## 지금 스포츠 이슈
-1. **박동원** (언론사 38곳)
-   - LG 떠난 박동원, ‘잠실 라이벌’ 두산행…4년 최대 50억 https://www.jasm.co.kr/news/view/328829/?sc=Naver
-   - 프로야구 포수 박동원, 두산과 4년 최대 50억원에 계약 https://biz.heraldcorp.com/article/10976343?ref=naver
-   - ‘대어’ 박동원 50억에 두산행… FA 역대 최고 998억! ‘1000억 시대’까... https://www.sportsseoul.com/news/read/1657933?ref=naver
-2. **축구** (언론사 28곳)
-   - 넥슨, 대한 축구 협회 공식 파트너십 계약... "2030년까지 연장" https://game.donga.com/125703/
-   - 넥슨, 대한 축구 협회와 2030년까지 파트너십 연장 http://www.worktoday.co.kr/news/articleView.html?idxno=94219
-   - '英 축구 뒤흔든 손흥민 ' 이제는 김민수, 146억 원 韓 천재에 BBC도 반했... http://www.osen.co.kr/article/G1112925762
+1. **박동원** (언론사 41곳)
+   - '양의지+박동원' 포수왕국 두산... 2027 순위 판도 바꿀까? https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296163&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+   - 두산, LG 출신 FA 포수 박동원과 4년 50억원 계약…배정대도 영입 https://www.joongang.co.kr/article/25489508
+   - FA 박동원, '한 지붕 두 가족' 두산행…4년 최대 50억원 https://www.sidae.com/article/2026122117104385220
+2. **축구** (언론사 32곳)
+   - [오피셜] 韓 축구 '17세 초신성' 초대박 터졌다! K리그 데뷔도 전에 유럽... https://www.spotvnews.co.kr/news/articleView.html?idxno=1026097
+   - '韓 축구 대박 소식 터지나!' 꼴찌 맨유, 김민재 에게 눈 돌렸다…아스널... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102606
+   - 넥슨, 대한 축구 협회와 2030년까지 동행…국가 대표팀 IP 활용 이어간다 https://www.sportschosun.com/entertainment/2026-12-21/202612210100124410009395
 3. **강원 모재현** (언론사 14곳)
    - 강원 모재현, K리그 1 11월 이달의 선수상…생애 첫 수상 영예 https://www.newsis.com/view/NISX20261221_0003917816
    - [공식발표] '3경기 1골 4도움' 강원 모재현, 11월 K리그 이달의 선수상 http://www.footballist.co.kr/news/articleView.html?idxno=218127
    - ‘시즌 1호 도움 해트트릭’ 강원 모재현, 11월 ‘이달의 선수상’ 수상 https://www.etoday.co.kr/news/view/2663575
 4. **K리그** (언론사 24곳)
-   - ‘창단 10주년’ 안산, K리그 현직 최연소 박천광 단장 선임 https://www.etoday.co.kr/news/view/2663604
-   - 충북청주, K리그 최초의 호주 출신 사령탑 선임…호주 A리그 준우승 이... https://sports.donga.com/sports/article/all/20261221/135239717/1
-   - 충북청주, 호주 A리그 준우승 이끈 아서 딜레스 새 사령탑 선임… K리그 ... https://www.mediapen.com/news/view/1146281
-5. **올스타 투표** (언론사 10곳)
-   - 유기상 3년 연속 1위 저지하나, 이정현 데뷔 첫 올스타 팬 투표 1위 보인... https://www.starnewskorea.com/sports/2026/12/21/2026122115461383651
-   - [ 프로농구 ] 소노 이정현, 올스타 팬 투표 중간 집계 1위…유기상은 2위 https://www.newspim.com/news/view/20261221000952
-   - 고양 소노 이정현, 올스타 팬 투표 선두…김도명 심판은 1000경기 금자탑 https://www.segye.com/newsView/20261221511925?OutUrl=naver
-6. **우승** (언론사 18곳)
-   - "부임 첫 해 우승 안했다면…" 리버풀서 경질된 슬롯 감독 의 하소연, 제... https://www.besteleven.com/news/articleView.html?idxno=315081
-   - 만년 약체 한국전력 바꾼 우스만…“우승 서사 만들겠다” https://www.donga.com/news/Sports/article/all/20261221/135238026/1
-   - 홍창기 이어 박동원까지…샐러리캡에 발목 잡힌 LG, 두 번의 우승 주역... http://www.stoo.com/article.php?aid=110464592850
+   - [오피셜] 韓 축구 '17세 초신성' 초대박 터졌다! K리그 데뷔도 전에 유럽... https://www.spotvnews.co.kr/news/articleView.html?idxno=1026097
+   - K리그 1 서울 '수비 유망주' 정하원, 덴마크 미트윌란 이적 합의 https://www.yna.co.kr/view/AKR20261221150500007?input=1195m
+   - [공식발표]인천 서재민, 11월 K리그 '페덱스 이달의 딜리버리' 수상...11... https://www.sportschosun.com/football/2026-12-21/202612210100123650009364
+5. **정하원 덴마크** (언론사 11곳)
+   - FC서울 정하원, 덴마크 미트윌란행‥내년 4월 공식 이적 https://imnews.imbc.com/news/2026/sports/article/10002133_36946.html
+   - 'FC서울 고2 유망주' 정하원, 덴마크 미트윌란 이적 합의…내년 4월 합류 https://www.jemin.com/news/articleView.html?idxno=854010
+   - FC서울 수비 유망주 정하원, 덴마크 미트윌란 이적 합의…만 18세 되는 ... https://www.topstarnews.net/news/articleView.html?idxno=16306127
+6. **SOOP** (언론사 16곳)
+   - SOOP 수퍼스 '흥행'은 잡았다, "이제 경기만 잘 하면 되는데..." https://www.stnsports.co.kr/news/articleView.html?idxno=326863
+   - SOOP과 함께하는 열정, ‘뜨거운 팬심’ 통했다 http://www.kjdaily.com/article.php?aid=1797843895696008007
+   - 여자배구 SOOP 수퍼스, 창단 첫 홈경기 매진 사례 탄생 https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553802718
 
 ## 최근 24시간 스포츠 소식
-- 연말 집콕족 신나겠네... 해리 포터부터 콘서트까지 꽉 채운 쿠팡플레이 (insight.co.kr) https://www.insight.co.kr/news/586974
-- 넥슨, 대한 축구 협회 공식 파트너십 계약... "2030년까지 연장" (game.donga.com) https://game.donga.com/125703/
-- "부임 첫 해 우승 안했다면…" 리버풀서 경질된 슬롯 감독 의 하소연, 제... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315081
-- ‘창단 10주년’ 안산, K리그 현직 최연소 박천광 단장 선임 (etoday.co.kr) https://www.etoday.co.kr/news/view/2663604
-- 최경주의 롱런 비결…"슈페리어와의 30년 인연 덕분이죠" (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122117085033905
-- 넥슨, 대한 축구 협회와 2030년까지 파트너십 연장 (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=94219
-- “박성웅, KT행” 시민구단 울산 웨일즈, 창단 첫 KBO구단 이적 성사 (hani.co.kr) https://www.hani.co.kr/arti/sports/baseball/1292982.html
-- LG 떠난 박동원, ‘잠실 라이벌’ 두산행…4년 최대 50억 (jasm.co.kr) https://www.jasm.co.kr/news/view/328829/?sc=Naver
-- 프로농구 김도명 심판, 역대 2호 1000경기 출장 (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1744418
-- '日 여자배구 기둥'도 막지 못했다! 소속팀 6연승 중단→그래도 자국 매... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026086
-- 프로야구 포수 박동원, 두산과 4년 최대 50억원에 계약 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10976343?ref=naver
-- [오피셜] FC서울 정하원, 덴마크 미트윌란 이적 확정 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612211700003?pt=nv
-- '英 축구 뒤흔든 손흥민 ' 이제는 김민수, 146억 원 韓 천재에 BBC도 반했... (osen.co.kr) http://www.osen.co.kr/article/G1112925762
-- ‘대어’ 박동원 50억에 두산행… FA 역대 최고 998억! ‘1000억 시대’까... (sportsseoul.com) https://www.sportsseoul.com/news/read/1657933?ref=naver
-- “가슴이 뛰었다” 이적 첫날 잠실 찾은 배정대, ‘허슬두’ 약속했다 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261221515026
-- KT, FA 배정대와 3년 14억원 계약 후 두산행…김기연·천현재 영입 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03348886645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 넥슨, 대한 축구 협회와 2030년까지 파트너십 계약 연장 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122116250256774
-- [AI그래픽] KBO FA 체결 현황(21일)…계약 완료 15명(잔류 10, 이적 5) (newspim.com) https://www.newspim.com/news/view/20261221001092
-- 박동원, 두산과 4년 최대 50억원 FA 계약 체결 (mediafine.co.kr) https://www.mediafine.co.kr/news/articleView.html?idxno=97212
-- 전북공공스포츠클럽, 지역 스포츠 활성화 앞장 (jeollailbo.com) http://www.jeollailbo.com/news/articleView.html?idxno=820472
-- 배진남 연합뉴스기자 이길용 기자상·이경재 YTN 기자 올해의 체육기자... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122116440003784?did=NA
-- 잔류냐 도전이냐… 김민재 , 올겨울 몸값 치솟는다 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612211654003?pt=nv
-- KT 위즈, 배정대 두산행·김기연-천현재 영입…좌완 박성웅도 품었다 (kyeonggi.com) https://www.kyeonggi.com/article/20261221580493
-- 넥슨, KFA와 2030년까지 동행…축구게임 경쟁력 강화 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=891487
-- 충북청주, K리그 최초의 호주 출신 사령탑 선임…호주 A리그 준우승 이... (sports.donga.com) https://sports.donga.com/sports/article/all/20261221/135239717/1
-- 태극전사 IP 4년 더... 넥슨, 대한 축구 협회와 파트너십 2030년까지 연장 (insight.co.kr) https://www.insight.co.kr/news/586981
-- 두산, FA 포수 박동원 영입...양의지·박동원 '포수왕국' 구축 (ytn.co.kr) https://www.ytn.co.kr/_ln/0107_202612211651093072
-- 뎀벨레 비켜! 2년 연속 프랑스 득점왕에 도전하는 르폴, '공식전 5 경기 ... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218131
-- 조희대 측 "김상환 소장·오영준 재판관 기피 신청 검토…조만간 결정" (news1.kr) https://www.news1.kr/society/court-prosecution/6394104
-- YTN 이경재 기자, 올해의 체육기자상 수상 (ytn.co.kr) https://www.ytn.co.kr/_ln/0107_202612211649292326
+- SOOP 수퍼스 '흥행'은 잡았다, "이제 경기만 잘 하면 되는데..." (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326863
+- 지지율 20%대 추락에 트럼프발 압박까지…귀국한 이 대통령, 내우외환 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=734847
+- '호령존'은 고척으로, 배정대는 잠실로…중견수 없는 KIA는 박재현 카드... (spochoo.com) http://www.spochoo.com/news/articleView.html?idxno=133179
+- [오피셜] 韓 축구 '17세 초신성' 초대박 터졌다! K리그 데뷔도 전에 유럽... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026097
+- 76년 기다림 끝, 부지 선정 10년 만에 첫 삽…대전 '산내 골령골 평화공... (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296164&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+- '양의지+박동원' 포수왕국 두산... 2027 순위 판도 바꿀까? (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296163&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+- [오피셜] '합리적 가격' 3년 14억 원! FA 중견수 배정대, 사인 앤 트레이... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553802760
+- 이현중 향한 응원은 계속된다…G리그 경기 뒤 팬들 시선, 득점보다 주목... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=638118
+- SOOP과 함께하는 열정, ‘뜨거운 팬심’ 통했다 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797843895696008007
+- [오피셜]초대박 '공식발표'! 대한민국 U-17 대표팀 캡틴 정하원…FC서울... (sportschosun.com) https://www.sportschosun.com/football/2026-12-21/202612210100124430009396
+- "또 논란 될 메시지" 손흥민도 공감했었는데...뮐러, 또 작심 발언! 우승... (osen.co.kr) http://www.osen.co.kr/article/G1112925784
+- '韓 축구 대박 소식 터지나!' 꼴찌 맨유, 김민재 에게 눈 돌렸다…아스널... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102606
+- [오피셜] 초대박! 韓 새로운 유럽파 탄생...187cm 미드필더 정하원, '친한... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553803176
+- 넥슨, 대한 축구 협회와 2030년까지 동행…국가 대표팀 IP 활용 이어간다 (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-21/202612210100124410009395
+- FC서울 정하원, 덴마크 미트윌란행‥내년 4월 공식 이적 (imnews.imbc.com) https://imnews.imbc.com/news/2026/sports/article/10002133_36946.html
+- 넥슨, 축구 국가 대표팀 IP 2030년까지 확보···대한축구협회와 계약 연... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2506881
+- 이강인 혹평만 있었던 게 아니다, 스페인 현지도 인정한 헌신... "홀로 최... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/21/2026122116513799996
+- 이 대통령 귀국 행사 한준호 불참...'여론 부담' 해석도 (ytn.co.kr) https://www.ytn.co.kr/_ln/0101_202612211800481710
+- '밀라노 올림픽 2관왕' 김길리 "차세대 에이스 호칭, 기쁘지만 무게감 ... (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6945644
+- 'FC서울 고2 유망주' 정하원, 덴마크 미트윌란 이적 합의…내년 4월 합류 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854010
+- [오피셜] “시민 모두가 자랑스러워하는 축구단 될 수 있도록”…안산... (goal.com) https://www.goal.com/kr/뉴스/a/bltf02c53c7bea702a5
+- 국내 구단 못 찾고 호주로 떠난 '잠수함' 박종훈, KBO 복귀 쇼케이스 기... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1744540
+- [대통령의 연말] 순방 뒤 마주한 '정치적 난제' (sisaweek.com) https://www.sisaweek.com/news/articleView.html?idxno=239656
+- 정대세♥명서현, 임신 발표 한 달 만에 유산…"나중에 다같이 만나자" ... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1744533
+- 안타까운 비보…"잘 가, 내 아가" 정대세·명서현 부부, 셋째 임신 발표... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553803150
+- 12월 전승 한국가스공사 돌풍, 든든한 골밑에 김민규, 이주영 등 새 동력... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=163105
+- 아버지가 바란 건 월드컵 우승이 아니었다…'축구의 신' 메시의 뭉클한... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026092
+- 두산, LG 출신 FA 포수 박동원과 4년 50억원 계약…배정대도 영입 (joongang.co.kr) https://www.joongang.co.kr/article/25489508
+- 광주정보문화산업진흥원, ‘이 스포츠 드림스쿨 캠프’ 성료 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122117383228999
+- 최가온·나마디 조엘진 나란히 수상…태인, ‘올해의 유망주상’ 신설 ... (isplus.com) https://isplus.com/article/view/isp202612210144

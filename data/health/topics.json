@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-22T02:08:44.288887+09:00",
+ "updated": "2026-12-22T02:52:32.115633+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 40,
+   "count": 41,
    "angles": [
     "먹는 법",
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "크리스마스 케이크, 혈당 부담 줄이려면…먹는 시간·순서·양이 중요?",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217033",
+     "t": "2026-12-22T02:46:00+09:00",
+     "by": "thefirstmedia.net"
+    },
     {
      "title": "식약처, 에스디바이오센서·오상헬스케어 등 개인용 혈당 측정시스템 '정...",
      "link": "http://www.paxetv.com/news/articleView.html?idxno=290006",
@@ -34,23 +40,64 @@
      "link": "https://www.joongang.co.kr/article/25489501",
      "t": "2026-12-21T17:30:00+09:00",
      "by": "joongang.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 15,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "약 먹어도 안 듣는 ‘난치성 고 혈압 ’, 국내 최대 48만명",
+     "link": "https://www.kmib.co.kr/article/20261221502332",
+     "t": "2026-12-22T02:47:00+09:00",
+     "by": "kmib.co.kr"
     },
     {
-     "title": "크리스마스 케이크, 혈당 부담 줄이는 '시간·순서·섭취량'",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424727",
-     "t": "2026-12-21T17:24:00+09:00",
-     "by": "medipana.com"
+     "title": "혈압 수치에 숨겨진 '세 번째 숫자'…심장·뇌 건강 위험 신호일 수도",
+     "link": "https://www.radiokorea.com/news/article.php?uid=513312",
+     "t": "2026-12-22T02:36:00+09:00",
+     "by": "radiokorea.com"
+    },
+    {
+     "title": "동지 팥죽, 혈압 낮추고 부기 쏙 빼주는데…조심해야 하는 사람도 있다...",
+     "link": "https://kormedi.com/?p=2928763",
+     "t": "2026-12-22T01:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "\"엄마 뱃속에서 겪은 전쟁 공포…17세 혈압에도 영향 미쳤다\"",
+     "link": "https://zdnet.co.kr/view/?no=20261221163138",
+     "t": "2026-12-21T16:49:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "\"혈압·콜레스테롤보다 더 무섭잖아\"…노년 건강 좌우하는 뜻밖의 복병",
+     "link": "https://view.asiae.co.kr/article/2026122114185716841",
+     "t": "2026-12-21T14:22:00+09:00",
+     "by": "view.asiae.co.kr"
     }
    ]
   },
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 13,
+   "count": 14,
    "angles": [
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "독감 기승에 겨울철 컨디션 관리 비상··· 건강 한 하루 여는 생활 루틴...",
+     "link": "https://sports.khan.co.kr/article/202612220239003?pt=nv",
+     "t": "2026-12-22T02:40:00+09:00",
+     "by": "sports.khan.co.kr"
+    },
     {
      "title": "[건강꿀팁] 독감 예방접종 후 정상적인 '이상반응' 7가지와 병원 가는 기...",
      "link": "https://www.wikitree.co.kr/articles/1185183",
@@ -74,53 +121,6 @@
      "link": "https://www.nocutnews.co.kr/news/6625221?utm_source=naver&utm_medium=article&utm_campaign=20261221195841",
      "t": "2026-12-21T19:59:00+09:00",
      "by": "nocutnews.co.kr"
-    },
-    {
-     "title": "돈 주고도 못 맞는 독감 백신… 무료접종 14세 확대에 ‘수급난’",
-     "link": "https://www.kyeongin.com/article/1777286",
-     "t": "2026-12-21T19:50:00+09:00",
-     "by": "kyeongin.com"
-    }
-   ]
-  },
-  {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 13,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "동지 팥죽, 혈압 낮추고 부기 쏙 빼주는데…조심해야 하는 사람도 있다...",
-     "link": "https://kormedi.com/?p=2928763",
-     "t": "2026-12-22T01:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "\"엄마 뱃속에서 겪은 전쟁 공포…17세 혈압에도 영향 미쳤다\"",
-     "link": "https://zdnet.co.kr/view/?no=20261221163138",
-     "t": "2026-12-21T16:49:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "\"혈압·콜레스테롤보다 더 무섭잖아\"…노년 건강 좌우하는 뜻밖의 복병",
-     "link": "https://view.asiae.co.kr/article/2026122114185716841",
-     "t": "2026-12-21T14:22:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "“고 혈압 치료약 임의 중단 말고 내과 진단부터 받아야”",
-     "link": "https://sports.khan.co.kr/article/202612211413003?pt=nv",
-     "t": "2026-12-21T14:14:00+09:00",
-     "by": "sports.khan.co.kr"
-    },
-    {
-     "title": "“고 혈압 오래 앓았더니 심장이 커졌다?”…겨울이 더 위험한 ‘고 혈압 ...",
-     "link": "https://kormedi.com/?p=2927893",
-     "t": "2026-12-21T11:01:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },

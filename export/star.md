@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-22 02:08 (한국 시간)
+갱신: 2026-12-22 02:52 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 박유천 맞아? 확 줄어든 머리숱에 '팔 가득 문신'…충격의 일본 근황 (기사 1건) https://news.nate.com/view/20261221n33097
 - 박군♥한영, 2년간 시험관 시술만 20여 차례…결국 중단 "도저히 못... (기사 1건) https://news.nate.com/view/20261221n33510
@@ -23,7 +23,7 @@
 - 박보검마저 '음주운전' 고경표 손절…단체 사진 속 흔적無 (기사 1건) https://news.nate.com/view/20261221n20405
 
 ## 최근 연예 기사
-- 허경환, 결혼·2세 임신 소식 동시 발표 "늦은 만큼 잘 살겠다" (www.frame-less.co.kr) https://news.google.com/rss/articles/CBMibkFVX3lxTE51YS1YZFJZcm1hRkZ6TmJqYl9zYTFmVXBLMy04c0Z3R1VJZFAyN2w5enBrbVZMckFfazVfVV83SEZGSE5RanZ4c3ZRb2ZGcXZkYnVEY2poeXYzMzF5WFo4VnZtQTJZMFM1SGdvenJB?oc=5
+- 허경환, 결혼·2세 임신 소식 동시 발표 "늦은 만큼 잘 살겠다" (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE51YS1YZFJZcm1hRkZ6TmJqYl9zYTFmVXBLMy04c0Z3R1VJZFAyN2w5enBrbVZMckFfazVfVV83SEZGSE5RanZ4c3ZRb2ZGcXZkYnVEY2poeXYzMzF5WFo4VnZtQTJZMFM1SGdvenJB?oc=5
 - [TOP이슈] 이지혜 딸 태리, 특혜 논란에 연예대상 출연 포기 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE9vc2NILWhVR2lzVGRPcTdYdHlUN1NtRS04Z2NHaEJ6SHdsYWx2WFB1a3BEYm9ISUc4eGtneG1kRFU2T0FqdkZVT0lqdnNwVGdTM3VFd3RrejBZWFZuMzBIWXBnaDlBOWFSTXhOQUdsdlBsUQ?oc=5
 - '딸 특혜 논란' 이지혜, 결국 '연예대상' 무대 취소…"마음 무겁다" [전문] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tODVlc2Z1TlpObldCRkE4Nk9UbjlaUERrZEUzVmk4Q2pZcXliWkwzMmdIZkVtWFlmUG4xcHgzMkhxLUNFQWNkMXFwdG9IaERqSnBNbA?oc=5
 - 드라마 '홍루몽'에 출연했던 아름다운 여배우가 58세의 나이로 세상을 떠났다. (Vietnam.vn) https://news.google.com/rss/articles/CBMic0FVX3lxTFBNd09PSDV6dVNDdV9QRVV5eTVlYTVOUG1VT2tDWkRaT1NWN3ZzM1RuNngzVjlZbUxQbE5abnJlc0g5bXRMaF9TMlVHRXlObl9iVTZmOHlFbGhZWVZDN2FNdkRiMm1WclNBdm9EaE5qLU1scEE?oc=5
@@ -35,21 +35,21 @@
 - 전설의 사내 성리·장한별, 탑7 예능 훈련소 예고 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE54SkNnRWpZQTlTMkdsVUk0VHB2NE8wOXlUd05ISEpqeW01ajRKTHBYNUxmSWZlTlFwR0lNdUR3MlRjLUFkUWRPdTRtendaZVAwMXd5dlBibDd6Nlh3cUdZQ0VzVEc?oc=5
 - 유지안, 드라마 '을앗차차' 캐스팅 (아시아뉴스통신) https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SX3JZOVpndGtzQkZwTkp5Mm5xaTlpTXlWaEFDQ3JiZS1WVmowS2RobjRyNTlYSHRSVlpUUWFrN1ZYNnJaY29RLTVLVDM1MFdhOVpSZngyZzktUUE4?oc=5
 - 탄광예능 ‘광속탐험대’ 누적 140만8천뷰⋯2년 연속 흥행 (강원일보) https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wemxhd2V4aVFXU1FINXJyWkVoeUtTMXp6QWx4QjF1SGJZLWk2eGh1OHR4bE56UDFXRjhxQ2F4MGdVX2xGYlFpYzRmNG8tWTBWTWppcTczN21MVkE?oc=5
+- 한영, 시험관 중단…8살 연하 남편 박군 "도저히 못 보겠더라" (뉴시스) https://news.google.com/rss/articles/CBMieEFVX3lxTFBhMXJqNGNxWlZiVERnSk9sLVNrc183OHZJQUlLaWRXRXhjYlRvM2Z4cG5wZ3NDTXJXcHRlRDM1UHJWNkh4aFNsQXA5WkVsZzRuaUVGOVNpODNPVjlGd3NZUVN2aGI4cUFrX3pHaUFWeXlnTlRydW5kUtIBeEFVX3lxTFBhMXJqNGNxWlZiVERnSk9sLVNrc183OHZJQUlLaWRXRXhjYlRvM2Z4cG5wZ3NDTXJXcHRlRDM1UHJWNkh4aFNsQXA5WkVsZzRuaUVGOVNpODNPVjlGd3NZUVN2aGI4cUFrX3pHaUFWeXlnTlRydW5kUg?oc=5
 - 신동엽에 덜미 잡힌 고소현, 깜짝 열애 공개 "응원해줬다" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vbFM1a2xpb1Z1TG5pcThhSmFvQ2FlZGtUVy05aU92YUVpeWZfMUtjSllzTEVtTjBpNTlrcmVrRFcwVGF4YVJfdGdHcGhrRnhJWEtYclRzMlMxNTBoZ1RJQdIBeEFVX3lxTE9JTHpwVDU1bjUzb1o5elFtMWcyY0xVWkFuWkI5VTAwRHY3ZllwTjRxSTVlVXk4cWRtcFZzWWhyNjJvUG1CLUpNLS1WSTJuQndvWTFLZmw3V0dacFlrZTdWaW5ETVVybnVZamQybFRDSmV4dy1rU21EWg?oc=5
-- 이현이, 송해나·백지훈 열애 의심 "둘 다 머리 젖은 채 와" (뉴시스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1PUnpwckh6STZTM0NmdmVPVmF3V1FMTl9UU2ZnaVpReTZWYjhjQXZYejAwTWZ3V2NyREdzdjl0LXpjSGJLbkRMQi1OOGs0RWM0OEt0OEhralRWYUJGaXNnMVJWZTNrZXRDdktSdlN6YUN4bGfSAXhBVV95cUxNeENYQ2I4cUZBNmtvVzd2ZER5T2VrdVgzT29lb3FELVFreHVNc0lLX0QyMzVtMlhXNmZST0RMMlFidnN5Qy01QkRiYTM0NUJJSUZqREhsNlZGeEF1Mm5NS1N0SUw0c3A5QzNRdDQ2V0tKZXRJeC1EZzU?oc=5
+- 이현이, 송해나·백지훈 열애 의심 "둘 다 머리 젖은 채 와" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlc3lTRkNGZ3Z0Y1FCbXUzNXQ5NV9jcV9jLThLWnM4NktLbVcyLWx6WTA2NXdoWWgtcFlWbnRCSXFVNFE3V0ZCOFlkLUpVN0hvUmZDckpRaW5ucVpSRlNxeNIBeEFVX3lxTE14Q1hDYjhxRkE2a29XN3ZkRHlPZWt1WDNPb2VvcUQtUWt4dU1zSUtfRDIzNW0yWFc2ZlJPREwyUWJ2c3lDLTVCRGJhMzQ1QklJRmpESGw2VkZ4QXUybk1LU3RJTDRzcDlDM1F0NDZXS0pldEl4LURnNQ?oc=5
 - 조혜련, 김진경 ‘♥김승규’ 숙소서 자는데도 열애 모르고 “남자 소개해 줄까?” (짠한형) (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE13QlYxcU9XTXl3QTU1WThabTFwUFZvY1JUUWVBMHgwSGpBSmZpVnd3LWJZUU84aXp4WHh0eVRJQk1Qc0NaS3l3OFNqd18weEp0cm5iY0tpSUdveVU?oc=5
 - 배우 김소린, '제14회 한류힙합문화대상' 우수 아티스트상 수상...'한류 주역' 입증 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE4zQXNvTExzSDJJbVREN3h1OHRlOW1FLWE0azNNOG9fUmk0ZGpRQXNpaWRLelI2Y2l1SlNLcURrRlo4R0tYdDQ3Nk9Hd1p1Zk4yMDNTb3Mzd2VaTFJ0ZjhQSnY0c1VaWkdxMHo2Z3J3?oc=5
 - 김혜수&무전기, 바뀐 과거에 사라져...조진웅, 텅 빈 건물서 오열 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxR0xGczhrNzJBMXJrcnRvRTVSa2FlaUZfbGNnR1F6YVE2NGZpQXJHMTdHTWVlR3Z2WndLNW1UQWtXSko3TGpzemVaeDVWLUU1Z2Z1WUh5YlpFWXY4OW1QX2EzOE1kUQ?oc=5
 - 11주 연속 1위 '신인감독 김연경2'부터 고척 매진 '불꽃야구'까지…땀으로 승부하는 예능 3편 [종합] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mN2V2andUTFJaUEdQNEVfajhJTlUzUVFzdTRQUjgyVDN3VXphZERnZEM5UXliV0s5TEpDeV9JN3BabEgxWWJhMDByRG02V2gzalZjVTd0YVR5eDdvcV92TDlhTQ?oc=5
+- '남겨서' 박군, 시험관 시술 포기 "♥한영만 있으면 충분" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aT1V2YV9rbWdOU0ZrOEVLR0ZNU2FSV2VQOVBCWllmMnJqdU5ndGlNeDVWNzlCdndiRllmUjA0MWtZTHF6OHVqanltNnV1TWwyV19wOW5oM2txQ3RPSnJVNQ?oc=5
 - '두번째 시그널' 김혜수, 박성일 찾아가 "내 선에서 덮겠습니다" 제안 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE45YXpnVFQySUxSZHhEdkhHckQ4NEM3U0lxRWVSOVUyNjRoQlQxRGYyYWJTb1M0bWs0NlNoUzYxWXJZOHozY3JRblhlQkphb1lYWlRvZWlNYVZ5NTkxSVNZMHBQWG5ldw?oc=5
 - ‘욕망의 덫’ 82회, 장서희 “설정환 조심하라”…숨 막히는 한집살이 속 경계령 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YQnRsRVB5amdzUjI5WUROSDV2VU93OEhrTTRWT3UxWndkdU4tcmVaWk1sdUhXeUZrU0JBdFdzZTh2Q1ZhS3JBMm04OF8tdFJDUjNBTjNR?oc=5
 - 한 해의 끝, 소리로 물들인다...소리꾼 김준수, 연말 단독 콘서트 '출도'로 관객과 호흡 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE13c3pxRDRoNVlEdHEtNXY3SGhSVHppWWFLU2J4UG0zRGZPX0FkT3g5V2Ewd1duYzlzbDJNcXZtaVpOMjVIVnR4LWxQdzlIQjg0MnRTcGlmaXRJRDR5VmU0T004TUx2dHl3TG5SWU1B?oc=5
 - 이제훈, 건물 안에서 김보라 팔찌 발견해 절망..."이곳을 떠난겁니다" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4RDhCeVNpSzduNTNCT05CRzVwWkszUFpQQ0tfbmNxdmhyNGQ0WmNYUThZQjdCdWN0SVEzSWxPN19MTjRnbm9xM01Nc2NSZFVkWjVEaDhsT0NtbWNQek04Q3RUcHJ0Zw?oc=5
 - 송해나, ‘열애설’ 데프콘 실제 관계는? 드디어 입 열었다 (뉴스와) https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbXdoenI4cnBEVmRVamxqVkRYdElYTi1KOWlnaEZTWGxWckU0QmJFYWgwcUtLb0pMSy1lSmVnZ1dCVC1xdDZ4eGd5SDF2VmhOV0ZjSTRGZ2dDdE9LbnFGLXFUdVl4SVZ3SWh4Yk9pbjN1dk9id0ZrOG5KUmVCU3lUVUFXNWxmbVpE?oc=5
 - 김호영, 드라마 안 나오는 이유 “써주는 사람이 없어서 못해” (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTFA5X1psaWJzc3JmRkxiMzVhemQtR05fZTgwbDAxY015WF82OEtMNGF1WHc5NWFxdkV0TGkxWFB2TmdWMkVQRkI4YzRydWY4QlR3VDR2bDBXV0Flbk5RMU5zNjM1d013NlVWWWc4d2Nn?oc=5
-- 의심 싹 튼 원현주X조우진 사이...안재홍, "목걸이를 확인해보세요" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sMExDZzRYZFVKV2ROZ2l2MnJfeE9uVGhrQld0bE1wMFNvckJXU3NvT25VVjlfS0o0Q1Y5NVZob2dqTnVXdkQ0aWZfcjNTYy1TZDU3QVNSUm14eE15bnFOVXRuMEs3dw?oc=5
 - 조우진, 찾아간 안재홍...무전기 얘기했지만 "너 진짜 삼류구나" 무시 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE91X1hnOGhwQmlfN19rM0NtRGJtVFFONGpFMmFZS3ZNV2JGUFJfLUQzRzZEYlFURjYtOUNRZTNnbFBHaHdGUzBRSFFHaUVKa0VCUGdtWWp4Ul9DV0xlaURBcmxYZVVrUQ?oc=5
 - '예비 아빠' 허경환, 5일 전 발언 다시 보니…"결혼 빨리 해야겠다" [엑's 이슈] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqM09CTUZRSGZZNThQLVN3VGx3em5BUjlpYUZBUXNsMTZXbzJnX2xVcFQ1M2FiVVRpV2o1YV9mbjBMeDVBRXUyTUxxU0EweXRuVHNwWA?oc=5
 - ‘총각은 이자~뿌세요’ 허경환, 아빠 된다…“비연예인과 결혼” (한겨레) https://news.google.com/rss/articles/CBMickFVX3lxTE5xc0RacVAzazhleFdLNW55ZXprbXdPYl9Wd2JROWllaURWN0ZqeURDMmN2RjlzYzF4NDRwb29zWjE3RnJGT201cnhfTW82TnpGZzBMSkp6WG4xazFQVERmeVhwN0VHM3I2a1VQcXV0eEIzdw?oc=5
 - 안재홍, 조우진 막아달라는 조진웅에 "너희들이 했어야지" 울분 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TRUk5c3JrRWs1RXlzbTlWRTFOYjdtajlqN2RvZlJocnBVdDdBUVFNajQ2VlVUaTIzVlA4N2VlR0ZaajhvYU9zZF9MVmhiNVVPUTNXOC1BdnRiRzhsTWdkeVZSOEdTdw?oc=5
-- “새신랑” 무당 말에…’결혼 발표 전’ 허경환, 귀 빨개지며 ‘당황’ [MHN:픽] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VRHBUWk5MQ09GVmVrTEVEd2FORUdrdWRKYlJOVF8zV2NWTFN3akJSYjhzVmFpNndtd1NtanlTRURzVTI4Q3hWZC1wcGt3ZUpBT2dLNkgwZzdpM0dPU3g3R1lYRQ?oc=5

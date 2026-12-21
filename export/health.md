@@ -1,9 +1,9 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-22 02:08 (한국 시간)
+갱신: 2026-12-22 02:52 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 40건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
-- **독감** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은
-- **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은, 부작용
+- **혈당** (질환·증상, 기사 41건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
+- **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 에 좋은
+- **독감** (질환·증상, 기사 14건) · 많이 다룬 방향: 에 좋은
 - **당뇨** (질환·증상, 기사 11건)
 - **다이어트** (운동·생활, 기사 10건) · 많이 다룬 방향: 부작용, 먹는 법, 효능
 - **감기** (질환·증상, 기사 9건)
@@ -18,6 +18,14 @@
 - **면역력** (질환·증상, 기사 2건) · 많이 다룬 방향: 먹는 법
 
 ## 최근 24시간 건강 소식
+- 약 먹어도 안 듣는 ‘난치성 고 혈압 ’, 국내 최대 48만명 (kmib.co.kr) https://www.kmib.co.kr/article/20261221502332
+- 크리스마스 케이크, 혈당 부담 줄이려면…먹는 시간·순서·양이 중요? (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217033
+- 분당서울대병원 연구 팀, 심전도·흉부 X선 AI 분석으로 노쇠 위험 예측... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217055
+- 분당서울대병원 암정보교육센터, 감사음악회 개최…암 경험자와 희망 나... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217039
+- “난소암 4기? 포기 말라… ‘첫 치료’ 제대로 하면 완치도 가능” (kmib.co.kr) https://www.kmib.co.kr/article/20261221502406
+- 독감 기승에 겨울철 컨디션 관리 비상··· 건강 한 하루 여는 생활 루틴... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612220239003?pt=nv
+- 혈압 수치에 숨겨진 '세 번째 숫자'…심장·뇌 건강 위험 신호일 수도 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513312
+- 백지영 “비 오는 날 회 먹으면 안 된다던데”… 미신으로 치부하면 안... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/21/2026122102230.html
 - 동지 팥죽 레시피 만들기, 먹는 시간은 언제? (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184824
 - 동지 팥죽, 혈압 낮추고 부기 쏙 빼주는데…조심해야 하는 사람도 있다... (kormedi.com) https://kormedi.com/?p=2928763
 - 술보다 흔한 간암 원인…'B형간염' 소리 없이 온다 (newsis.com) https://www.newsis.com/view/NISX20261221_0003918070
@@ -40,11 +48,3 @@
 - 영양꾸러미 배달 간 박완수 경남지사 "따뜻하고 행복한 겨울 보내길" (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122122281706632
 - 남자 몸이 진짜 좋은지 알려면, 어깨가 아니라 ‘이 부위’ 보면 된다 (gqkorea.co.kr) https://www.gqkorea.co.kr/2026/12/21/%eb%82%a8%ec%9e%90-%eb%aa%b8%ec%9d%b4-%ec%a7%84%ec%a7%9c-%ec%a2%8b%ec%9d%80%ec%a7%80-%ec%95%8c%eb%a0%a4%eb%a9%b4-%ec%96%b4%ea%b9%a8%ea%b0%80-%ec%95%84%eb%8b%88%eb%9d%bc-%ec%9d%b4-%eb%b6%80%ec%9c%84/?utm_source=naver&utm_medium=partnership
 - 살찌는 것도 암에 걸리는 것도 ‘유전자 빨’?…의학이 밝혀낸 진실은 (weekly.khan.co.kr) https://weekly.khan.co.kr/article/202612212252001
-- [건강칼럼] 열 내리고 콧물 멎었는데, 우리 아이 기침은 왜 안 멈출까 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=634120
-- 근골격계 넘어 재생의학으로…충격파 치료의 확장 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424760
-- “매일 챙겼는데” 영양제 먹고 손발 ‘저릿’⋯비타민 과다 복용 신호... (kormedi.com) https://kormedi.com/?p=2928628
-- 경기도, 겨울철 한랭질환·빙판길 사고 ‘기후보험’ 보장 (globalepic.co.kr) https://www.globalepic.co.kr/view.php?ud=2026122115425032515f69d33b22_29
-- 남부발전, 안동 취약계층에 온열매트·종합 영양제 등 다각적 지원 (e-platform.net) http://www.e-platform.net/news/articleView.html?idxno=108114
-- [어린이 건강칼럼] 감기인 줄 알았던 독감 , 아이의 심장·폐까지 위협 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=569046
-- " 독감 사망 대부분 고령층".. 지금이라도 접종하세요! (mbcgn.kr) https://mbcgn.kr/01_new/new01_view.asp?idx=413081
-- 창원한마음병원 심뇌혈관 질환 센터 응급대응·치료·재활 협력 체계 구축 (knnews.co.kr) https://www.knnews.co.kr/news/articleView.php?idxno=1558083

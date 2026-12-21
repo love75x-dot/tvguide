@@ -1,14 +1,14 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-22 02:08 (한국 시간)
+갱신: 2026-12-22 02:52 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 36곳)
    - 폭 4m 제방 도로 로 우회하던 파주 주민들… 지방도 360호선 단절구간 잇... https://www.thereport.co.kr/news/articleView.html?idxno=94585
    - 국가 철도 공단, 기술·사람 잇는 '상생 철도 ' 구축 박차 http://www.ccnnews.co.kr/news/articleView.html?idxno=419875
    - 장유여객터미널 28일 개장…해운대 1개 노선으로 '시동' http://www.gimhaenews.co.kr/news/articleView.html?idxno=54665
-2. **부동산 호재** (언론사 20곳)
+2. **부동산 호재** (언론사 19곳)
+   - 대우건설, 금정역 역세권1 수주…창사 첫 '도시정비 8조' 퍼즐 맞췄다 https://www.apnews.kr/news/articleView.html?idxno=3054456
    - IPARK현대산업개발, '숙대입구역세권 재개발 5,600억원 수주'…도심 교통... https://www.ppss.kr/news/articleView.html?idxno=327885
    - '용산 디벨로퍼' 존재감…IPARK현산, 5596억 숙대입구역세권도 품었다 https://www.apnews.kr/news/articleView.html?idxno=3054446
-   - 분당보다 일산… 내년 1기 신도시 특별정비구역 물량 4배 늘려 https://www.kmib.co.kr/article/20261221502238
 3. **정책브리핑** (언론사 1곳)
    - 내년 농식품 바우처 지원금 평균 25% 증액…18만 가구 지원 https://www.korea.kr/news/policyNewsView.do?newsId=148978417&call_from=naver_news
 4. **월급·생활 속 경제** (언론사 29곳)
@@ -19,7 +19,7 @@
    - 내년부터 기술집약 부사관 ‘선택적 모병제’ https://www.chosun.com/politics/diplomacy-defense/2026/12/22/PKQM43TINJHG7ML5MI56OHHJ5U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 이 대통령 ‘선택적 모병제’ 언급에…드론·위성 기술부사관 3000명 모... https://www.joongang.co.kr/article/25489604
    - [사설] 선택적 모병제… 전투력 유지 청사진이 먼저다 https://www.segye.com/newsView/20261221514953?OutUrl=naver
-6. **GTX** (언론사 17곳)
+6. **GTX** (언론사 16곳)
    - GTX-A 내년 5~6월에 연결될 듯… 삼성역은 무정차 통과 https://www.chosun.com/national/transport-environment/2026/12/22/MXEJHMFQMBCK3OV6YVMKBQJQJU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - [사설] 설계 시공 감리 모두 부실했던 GTX 삼성역, 나아진 게 없다 https://www.hankookilbo.com/news/article/A2026122112330004462?did=NA
    - '철근 누락' GTX 삼성역 기둥 80개 보강…내년 무정차 통과 추진 https://news.jtbc.co.kr/article/NB12334147?influxDiv=NAVER
@@ -31,10 +31,10 @@
    - 홍원식 전 남양유업 회장 2심 징역 5년…법정구속 https://www.joongang.co.kr/article/25489598
    - ‘횡령·배임’ 홍원식 전 남양유업 회장 2심 징역 5년...법정 구속 https://www.chosun.com/national/court_law/2026/12/21/5MQDOTFKQBAWJJQFKA2ILEA7SA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 홍원식 전 남양유업 회장, 2심서 징역 5년… 법정구속 https://www.newscj.com/news/articleView.html?idxno=3459366
-9. **수주** (언론사 10곳)
+9. **수주** (언론사 11곳)
+   - 대우건설, 금정역 역세권1 수주…창사 첫 '도시정비 8조' 퍼즐 맞췄다 https://www.apnews.kr/news/articleView.html?idxno=3054456
    - IPARK현대산업개발, '숙대입구역세권 재개발 5,600억원 수주'…도심 교통... https://www.ppss.kr/news/articleView.html?idxno=327885
    - IPARK현대산업개발, 숙대입구역세권 재개발 5,596억 원 수주…도시정비... https://www.dailyt.co.kr/article/view/dlt202612210022
-   - GS건설, 올해 정비사업 수주 11조원 돌파…11년만 최대 실적 https://www.lawissue.co.kr/view.php?ud=20261221220512838267191f6c6e_12
 10. **회장 2심서** (언론사 5곳)
    - ‘횡령·배임’ 홍원식 남양 전 회장, 2심서 징역 5년으로 늘어…법정구... https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744536&ref=A
    - 홍원식 전 남양유업 회장, 2심서 징역 5년… 법정구속 https://www.newscj.com/news/articleView.html?idxno=3459366
@@ -51,6 +51,17 @@
 - 티메프 사태의 끝나지 않은 고통…피해업체에 돌아온 상환 청구서 (마감 2027-02-26) https://www.ppss.kr/news/articleView.html?idxno=327659
 
 ## 최근 24시간 소식
+- 약 먹어도 안 듣는 ‘난치성 고혈압’, 국내 최대 48만명 (kmib.co.kr) https://www.kmib.co.kr/article/20261221502332
+- 美 10년물 국채 수익률, 5% 다시 돌파…산타 랠리 4년 연속 불발되나 (fnnews.com) https://www.fnnews.com/news/202612220202355863
+- 대우건설, 금정역 역세권1 수주…창사 첫 '도시정비 8조' 퍼즐 맞췄다 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054456
+- GC메디아이 '의사랑 AI', 출시 3개월여 만에 가입 의료기관 2000곳 돌파 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217046
+- [문지형 칼럼 8.] 미래는 이미 쓰여 있었다… 지구라는 출구 없는 불한... (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=327937
+- 아리바이오, 중국 푸싱제약과 47억달러 글로벌 판권 계약 (tfmedia.co.kr) https://www.tfmedia.co.kr/news/article.html?no=209978
+- 삼성화재, 간·폐·신장질환 담보 배타적사용권 기념 '고객 감사제' 실시 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054454
+- [패트롤] 고양시-구리시-김포시-남양주시-하남시 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261222027296387
+- 폭스바겐 노조, 새해 벽두부터 파업 예고 (yna.co.kr) https://www.yna.co.kr/view/AKR20261222003200082?input=1195m
+- 비트코인(BTC) 목표가 잇단 하향…월가 "최악은 1만 달러" (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854093
+- '남한산성입구역 한신더휴' 특공 7.9대 1 불구 1순위서 84㎡ 미달 불가피 (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=318251
 - 미국 SR3, 새끼 물범에 ‘물고기 학교’ 운영 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=427389
 - 일부 복막암, 종양 감축술+하이펙 효과 인정… 환자 5%만 본인 부담 (kmib.co.kr) https://www.kmib.co.kr/article/20261221502409
 - 그야말로 '충격 통계' 맨체스터 유나이티드 강등 확률 무려 88%...90년 만... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1744691
@@ -70,14 +81,3 @@
 - IPARK현대산업개발, '숙대입구역세권 재개발 5,600억원 수주'…도심 교통... (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=327885
 - [한 컷 만화로 보는 오늘의 띠별 운세] 2026년 12월 22일 화요일 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261222010003227
 - 미주 한인의 날 기념행사, 내년 1월 10·11일 개최 (koreatimes.com) https://www.koreatimes.com/article/11636247?utm_source=naver
-- [뉴욕증시 개장] 한국선 삼성전자 4% 올라 18만5600원…뉴욕선 대중 수출... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=98428
-- 기업 대출 10일에서 6일로...금융권 등장한 'AI 직원' (wowtv.co.kr) https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612210146&t=NNv
-- 현역 대신 '기술 부사관'‥"3년에 1억 저축" (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nw2500/article/10002198_36989.html
-- 백운규 前 산업장관, 한양대 총장 지원 (chosun.com) https://www.chosun.com/national/education/2026/12/22/ZI3R4B4WSFDEFKEAE2MJDV2WSA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- GTX-A 내년 5~6월에 연결될 듯… 삼성역은 무정차 통과 (chosun.com) https://www.chosun.com/national/transport-environment/2026/12/22/MXEJHMFQMBCK3OV6YVMKBQJQJU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 첫 권고안서 ‘공소취소’ 언급한 검찰미래위… “서해 피격, 수사 위법... (chosun.com) https://www.chosun.com/national/court_law/2026/12/22/6CS2HCBAYFHH3J5TUAZTVW6CBI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 내년부터 기술집약 부사관 ‘선택적 모병제’ (chosun.com) https://www.chosun.com/politics/diplomacy-defense/2026/12/22/PKQM43TINJHG7ML5MI56OHHJ5U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 내년 농식품바우처 지원금 월지급액 25% 상향⋯ 품목에 국산 수산물 추... (viva100.com) https://www.viva100.com/article/20261222500004
-- 뉴욕증시, 대형 기술주 강세에 상승…알파벳 4.6%↑·앤트로픽 11%↓ (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103597
-- 누가 챔피언 되나 투자해볼까… NBA ‘선물 상품’ 등장 (chosun.com) https://www.chosun.com/sports/sports_general/2026/12/22/R45EPN3CUNADHHQQXDQF7DCKWA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- '용산 디벨로퍼' 존재감…IPARK현산, 5596억 숙대입구역세권도 품었다 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054446

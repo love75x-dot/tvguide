@@ -1,9 +1,9 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-22 02:08 (한국 시간)
+갱신: 2026-12-22 02:52 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 121건) · 많이 다룬 방향: 추천
 - **전기요금** (생활비·절약, 기사 110건) · 많이 다룬 방향: 절약
-- **난방** (계절 살림, 기사 61건) · 많이 다룬 방향: 절약
+- **난방** (계절 살림, 기사 60건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 10건) · 많이 다룬 방향: 주의
 - **곰팡이** (청소·세탁, 기사 9건) · 많이 다룬 방향: 방법, 주의
 - **트리** (인테리어·가구, 기사 7건)
@@ -34,6 +34,7 @@
 - 할인행사: 블프(~2027-01-24), 넾다세일, 십일절
 
 ## 최근 리빙 소식
+- 독감 기승에 겨울철 컨디션 관리 비상···건강한 하루 여는 생활 루틴... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612220239003?pt=nv
 - 부산 지역 1만 포기 김장 에 전준우·박근서 떴다! 롯데, 청소년 자립에... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/22/2026122201515125236
 - 공익법인 아름다운동행, 중랑구 취약계층 200가구에 난방 키트 전달 (ibulgyo.com) http://www.ibulgyo.com/news/articleView.html?idxno=445361
 - 내년 1분기 전기요금 동결… ‘부채 209조’ 한전 부담 (donga.com) https://www.donga.com/news/Economy/article/all/20261221/135241885/2
@@ -53,4 +54,3 @@
 - 울릉중학생들 김장 체험 교육 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=634047
 - 사람 안 사는 집이 화재· 동파 더 위험…종로 곳곳 살피는 ‘빈집 안전... (khan.co.kr) https://www.khan.co.kr/article/202612212044025
 - 에너지 공기업, 전력망·기술·안전 기반 확충…지역사회 상생도 과제 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7199961
-- 울진군, 벽지 마을 소규모 수도시설 전기 ·통신 요금 지원 (phmbc.co.kr) http://www.phmbc.co.kr/www/news/desk_news?idx=206006&mode=view

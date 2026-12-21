@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-22 02:08 (한국 시간)
+갱신: 2026-12-22 02:52 (한국 시간)
 ## 지금 자동차 이슈
 1. **현대차** (언론사 43곳)
    - 튀르키예, '메이드 인 유럽' 제외 반발…현대차 공장도 영향권 https://www.yna.co.kr/view/AKR20261222002300108?input=1195m
@@ -17,7 +17,7 @@
    - LG CNS, 가트너 '피지컬 AI 서비스' 보고서 등재…국내 기업 유일 https://www.financialpost.co.kr/news/articleView.html?idxno=308000
    - LG CNS, 가트너 피지컬 AI 보고서에 국내 유일 등재…LG전자 '멀티 브이... https://www.sisaon.co.kr/news/articleView.html?idxno=207165
    - LG CNS, 가트너 '피지컬 AI’ 보고서 등재 https://www.mk.co.kr/article/12239530
-5. **전기차** (언론사 23곳)
+5. **전기차** (언론사 22곳)
    - EU·영국, 전기차 관세 부과 2년 추가 연기…中업체와 경쟁 부담 고려 https://www.news1.kr/world/europe/6394423
    - [경기 119] 탱크 제조공장서 화재 …전시된 전기차 에서 불 https://www.obsnews.co.kr/news/articleView.html?idxno=1547906
    - 서울시, 전기차 화재 대응 강화…전용주차구역에 이동식 소화수조 도입... https://www.dailyt.co.kr/article/view/dlt202612210020
@@ -27,7 +27,7 @@
    - CJ제일제당, 스타트업과 푸드테크 혁신 속도…오픈 이노베이션 확대 https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065611712896117
 
 ## 지금 화제인 차
-- **사이버트럭** 기사 18건 · 중고차 시세
+- **사이버트럭** 기사 19건 · 중고차 시세
 - **GV90** 기사 8건
 - **싼타페** 기사 8건 · 판매 1위
 - **스포티지** 기사 8건
@@ -53,11 +53,11 @@
    - 아파트 배달 오토바이 출입 갈등…'로봇도 대안' https://view.asiae.co.kr/article/2026122012025369797
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 61곳)
+1. **해킹** (언론사 60곳)
+   - 유럽 고속철도 유로스타 해킹 …승객 개인정보 ·여행 예약 정보 유출 가능... https://www.dailysecu.com/news/articleView.html?idxno=210412
+   - 메가존 호스팅케이알 해킹 …고객 이름·이메일·도메인 정보 유출 https://www.dailysecu.com/news/articleView.html?idxno=210411
    - 유럽 세무당국·은행 줄줄이 해킹 당해…ECB "현금 챙겨라" https://www.tfmedia.co.kr/news/article.html?no=209975
-   - 이민정책연구원, 더존비즈온 구형 그룹웨어 해킹 으로 정보 유출 가능성... https://www.globale.co.kr/news/articleView.html?idxno=42403
-   - 방패로 만든 AI, 해킹 ‘창’ 됐다… 넉달 새 90배 폭증 https://www.kmib.co.kr/article/20261221502490
-2. **개인정보 유출** (언론사 28곳)
+2. **개인정보 유출** (언론사 26곳)
    - H&M, 외부 반품 업체 해킹 으로 개인정보 유출 ···이름·주소·주문 정보 ... https://www.globale.co.kr/news/articleView.html?idxno=42400
    - 도 9개 산하기관 시스템 해킹 ··· 개인정보 유출 가능성 https://jtv.co.kr/news/article.php?id=72794
    - 커플 앱 '비트윈' 해킹 …이용자 개인정보 유출 https://www.dailysecu.com/news/articleView.html?idxno=210410
@@ -79,6 +79,8 @@
    - 네이버 " AI 에이전트 '버드' 친구 초대하면 최대 2만 포인트 드려요" http://www.breaknews.com/1262446
 
 ## 최근 자동차·오토바이 소식
+- 울산시, 여행업계 손잡고 관광상품 발굴…정원박람회 연계 상품도 겨냥 (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=150947
+- 테슬라 사이버트럭 생산 종료에 차주들은 추모회로 맞서는데, 중고가는... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185188
 - 뉴빌리티, 美 대학 4곳서 로봇 배달 상용화 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612220204003?pt=nv
 - 튀르키예, '메이드 인 유럽' 제외 반발…현대차 공장도 영향권 (yna.co.kr) https://www.yna.co.kr/view/AKR20261222002300108?input=1195m
 - EU·영국, 전기차 관세 부과 2년 추가 연기…中업체와 경쟁 부담 고려 (news1.kr) https://www.news1.kr/world/europe/6394423
@@ -97,10 +99,15 @@
 - "10년 걸릴 줄 알았는데 벌써 왔다"…내년 주식시장 뒤흔들 '피지컬 AI' (newsis.com) https://www.newsis.com/view/NISX20261221_0003916874
 - [직썰 2026 결산] K조선의 질주, K철강의 고전…미국서 찾는 새 성장축 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=157754
 - "섹시 화보가 레이싱 경력 망칠까 두려웠는데"…오히려 대박! 미국 대표... (xportsnews.com) https://www.xportsnews.com/article/2230734
-- 수소 한 번 충전으로 최대 1130km 주행… 현대 차, 국내 최초 수소전기 저... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93343
-- [조홍식의세계속으로] AI 시대 미국 권력의 세 단계 (segye.com) https://www.segye.com/newsView/20261221513554?OutUrl=naver
 
 ## 최근 IT 소식
+- 배스킨라빈스 '그래이맛 어워드' 웹페이지, 웹어워드코리아 최고대상 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217038
+- GC메디아이 '의사랑 AI ', 출시 3개월여 만에 가입 의료기관 2000곳 돌파 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217046
+- 공유기·네트워크 장비 취약점 악용하는 'VShell' 백도어 공격…5개국 기... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210414
+- 유럽 고속철도 유로스타 해킹 …승객 개인정보 ·여행 예약 정보 유출 가능... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210412
+- 메가존 호스팅케이알 해킹 …고객 이름·이메일·도메인 정보 유출 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210411
+- 기업대출 10일→6일…우리銀, AI 에 일 맡기고 직원은 고객에 집중한다 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054453
+- 검증없이 中호객하더니…엔비디아, 고객사에 '중국인 퇴출' 요구 (yna.co.kr) https://www.yna.co.kr/view/AKR20261222001900072?input=1195m
 - “대화하듯 노래 찾고 차트 확인” 플로(FLO), 챗GPT(ChatGPT) 플러그인 ... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612220210003?pt=nv
 - 뉴빌리티, 美 대학 4곳서 로봇 배달 상용화 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612220204003?pt=nv
 - AI 순환금융, 25년 전의 데자뷔[투데이窓/임진] (mt.co.kr) https://www.mt.co.kr/opinion/2026/12/22/2026122110201520016
@@ -114,10 +121,3 @@
 - [GAM] 센티넬원 52주 신고가 ① AI가 연 '사이버 보안 황금기' (newspim.com) https://www.newspim.com/news/view/20261222000016
 - 다시 고개 드는 AI 주 강세론…월가, 일제히 랠리 베팅[박신영의 개장전... (hankyung.com) https://www.hankyung.com/article/202612224026i
 - 점프대도 직접 만들고 오토바이도 직접 탄다! 모바일 인디게임 '8큐브' ... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229398
-- 앤트로픽, 나스닥100 편입 첫날 11% 급락…'클로드 제한' 논란도 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01220166645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- Au10tix 침입은 합법적 인증 링크에서 시작…코인베이스 고객 정보 노출... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185182
-- 中 AI, 美와의 격차 다시 벌어져… 상위 10개 모델 중 중국산 1개뿐 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/22/N54Z4IRTMREX7APCU6B36SLCZE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- "미·중 리스크 최악은 지나… 반도체 소부장·태양광 눈여겨볼 때" (newsis.com) https://www.newsis.com/view/NISX20261221_0003917127
-- “2주면 설치”… 컨테이너형 데이터센터 뜬다 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/22/PXSRBO5375CDNGTPIBQC5VZ7S4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 이민정책연구원, 더존비즈온 구형 그룹웨어 해킹 으로 정보 유출 가능성... (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42403
-- “AI로 대출기간 절반 단축” 금융권도 활용 확대 (donga.com) https://www.donga.com/news/Economy/article/all/20261221/135241892/2

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-22 02:08 (한국 시간)
+갱신: 2026-12-22 02:52 (한국 시간)
 ## 지금 화제인 선수·팀
 - **손흥민** (축구, 기사 68건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **김민재** (축구, 기사 45건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
@@ -27,9 +27,9 @@
    - K리그1 서울 유망주 정하원, 덴마크 미트윌란 이적 합의 https://www.ytn.co.kr/_ln/0107_202612212121377940
    - 서울 MF 정하원, 덴마크 미트윌란 진출…내년 4월 정식 이적 https://www.news1.kr/sports/soccer/6394346
 3. **박동원** (언론사 25곳)
+   - ‘삐뚤빼뚤 자필 편지’ LG팬 향한 박동원의 작별 인사…“2년 뒤 은퇴... http://www.osen.co.kr/article/G1112925952
    - 포수 박동원 두산行 https://www.chosun.com/sports/baseball/2026/12/22/AVMN4UGWDREV5G624SOWLA5BWY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 굿바이 홍창기 박동원! LG 스스로 '황금세대' 해체 가속페달 밟았다, 내... https://www.spotvnews.co.kr/news/articleView.html?idxno=1026116
-   - '쾅!' 50억 초대형 계약서 도장 찍은 박동원, 두산 이적 이유 직접 설명... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553803492
 4. **FC서울** (언론사 18곳)
    - [오피셜] 韓 축구 또 유럽파 배출! '2009년생 미드필더' 정하원, FC서울 ... https://mhnse.com/news/articleView.html?idxno=1744612
    - FC서울이 키운 17세 정하원, 유럽이 찍었다...이한범 이어 덴마크 미트윌... https://www.stnsports.co.kr/news/articleView.html?idxno=326871
@@ -44,6 +44,11 @@
    - 'LG 우승 포수' 박동원, 4년 50억 충격 두산행 http://www.hansbiz.co.kr/news/articleView.html?idxno=896925
 
 ## 최근 24시간 스포츠 소식
+- 268만 표가 뽑은 올해의 다섯 얼굴···‘2026 비스테이지 어워즈’ 대... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612220251003?pt=nv
+- 일산백병원, 프로농구 고양 소노 스카이거너스와 3년 연속 의료지원 협... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217050
+- [오피셜] 호날두 쓰다가 월드컵 탈락하더니 포체티노 후임 됐다...로베르... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701182
+- '더브라위너 나폴리 이탈 공식 확인' PSV 이적 임박…알레그리 감독도 ... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854094
+- ‘삐뚤빼뚤 자필 편지’ LG팬 향한 박동원의 작별 인사…“2년 뒤 은퇴... (osen.co.kr) http://www.osen.co.kr/article/G1112925952
 - [오피셜] 3151억 쓰고도 10경기 무승→19위 추락하자…‘황희찬 은사’... (goal.com) https://www.goal.com/kr/뉴스/a/blt13ef5b17513e5bed
 - " 이강인 이 공을 받으면 모든 게 지체된다" 드리블 성공률 100% 찍고도 이... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026122
 - '손흥민 옛 동료' 히샬리송, 토트넘 떠나 트라브존스포르행 합의…이적... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854091
@@ -69,8 +74,3 @@
 - 김우진이 힘 못쓰면 이우진이 힘 쓴다…‘2년차 신형엔진’ 성능 굿~ (sports.khan.co.kr) https://sports.khan.co.kr/article/202612220035006?pt=nv
 - [신(新)인물탐구(82)] 한진그룹 조원태 회장⑤ 용인술 - 성과로 사람 발... (news2day.co.kr) https://www.news2day.co.kr/article/20261221500169
 - 西 현지의 충격적인 혹평..." 이강인 이 공 잡을 때마다 템포가 느려져, 원... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102619
-- "충격" 韓 축구 초대형 악재! 크게 배신당했다…월드컵 득점했는데 EPL ... (xportsnews.com) https://www.xportsnews.com/article/2230724
-- 日 여자배구 '2001년생 미녀 거포' 드디어 기회 잡았다! 이탈리아 명문... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026119
-- NC 구애 뿌리친 前20승 투수→ 이정후 동료될까?…美SI "SF, 선발 로테이... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-21/202612220100125060009429
-- 폰세, 일본에선 ERA 6.72였는데…한화 안목 대단했다! "반드시 활약할 선... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553803586
-- 68억 폭풍 영입하고, 빅리거 어셈블?…루머는 루머였을 뿐, 키움판 '둠스... (osen.co.kr) http://www.osen.co.kr/article/G1112925911

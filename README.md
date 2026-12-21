@@ -91,6 +91,7 @@ chat id를 먼저 확인하고 GitHub Secret에 등록한 뒤에 4번을 진행�
 ### 키워드 직접 검색 켜기 (Cloudflare Pages 환경 변수)
 키워드 탭 맨 위 **🔍 키워드 직접 검색** 칸은 `functions/api/kw.js`(Cloudflare Pages Function)가 네이버에 대신 물어봐요.
 네이버 키는 화면(index.html)에 넣지 않고 Cloudflare에만 저장합니다.
+조회 결과의 **⛏️ 자동완성 키워드 더 캐기** 버튼은 `functions/api/ac.js?deep=1`(네이버 자동완성 1차·2차·「키워드 ㄱ~ㅎ」 수집, 키 필요 없음)과 `functions/api/vol.js`(모은 키워드의 한 달 검색량, 25개씩)를 써요. 목록은 복사하거나 CSV로 저장할 수 있어요.
 1. Cloudflare 대시보드 → **Workers & Pages** → 이 사이트(Pages 프로젝트) → **Settings(설정) → Variables and Secrets(변수 및 비밀)**
 2. **Production(프로덕션)** 환경에 아래 5개를 **Secret(암호화)** 으로 추가 (GitHub Secrets에 넣은 것과 같은 값)
    - `NAVER_AD_API_KEY` = 검색광고 엑세스라이선스

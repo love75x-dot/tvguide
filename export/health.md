@@ -1,50 +1,50 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-21 08:10 (한국 시간)
+갱신: 2026-12-21 09:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 에 좋은, 먹는 법
-- **수면** (운동·생활, 기사 23건) · 많이 다룬 방향: 효능
-- **혈압** (질환·증상, 기사 18건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **독감** (질환·증상, 기사 17건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **고혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
-- **걷기** (운동·생활, 기사 9건) · 많이 다룬 방향: 효능
+- **독감** (질환·증상, 기사 18건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **수면** (운동·생활, 기사 17건) · 많이 다룬 방향: 효능
+- **혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **고혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용
 - **감기** (질환·증상, 기사 8건)
 - **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능, 에 좋은
 - **우유** (식품·제철, 기사 8건) · 많이 다룬 방향: 먹는 법, 효능
-- **단백질** (영양제, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용, 먹는 법
+- **걷기** (운동·생활, 기사 7건) · 많이 다룬 방향: 효능
+- **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
+- **단백질** (영양제, 기사 5건) · 많이 다룬 방향: 에 좋은, 부작용, 먹는 법
 - **당뇨** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
-- **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 에 좋은
-- **콜레스테롤** (질환·증상, 기사 5건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
 - **우울증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법
 - **코로나** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은
+- **콜레스테롤** (질환·증상, 기사 4건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
-- 간암·만성콩팥병 새로운 치료 가능성 모색…첨단재생의료 임상연구 2건... (ikunkang.com) https://www.ikunkang.com/news/articleView.html?idxno=52032
-- 스마트폰 하루 4시간 이상 사용하면 심한 허리통증 위험 39% 높아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632810
-- “남성 갱년기 놔두면 사회에서도 위축… 자신감 되찾는 치료를” (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802236.html
-- [인물포커스]-조영제 경남항노화연구원 원장 (knn.co.kr) https://news.knn.co.kr/news/article/196050
-- 당뇨발초기 신호, 말초신경장애·말초혈관질환부터 살펴야 (globalepic.co.kr) https://www.globalepic.co.kr/view.php?ud=20261218085517865737600e7ec7_29
-- 로킷헬스케어, 삼성서울병원과 췌장암 예측 AI 개발 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424648
-- 잦은 음주에 달달한 음료…30대 환자 급증한 이 질환 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008901836&plink=ORI&cooper=NAVER
-- 엔비디아, 이스라엘 셰바와 스데롯에 AI 건강연구소…주민 1만명 추적 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853812
-- 미세먼지 예보의 뜻밖의 효과… 취약계층 응급의료 이용 12%↓ (bravo.etoday.co.kr) https://bravo.etoday.co.kr/view/atc_view/20781
-- “영양제 살 돈으로 ‘이것’ 먹어라” 서울대 교수의 경고…과일도 함... (sedaily.com) https://www.sedaily.com/article/20129013?ref=naver
-- 경기도, 한파·폭설 피해도 기후보험 보장…한랭 질환 진단비 15만원·사... (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=448945
-- 겨울 아침 혈압이 더 오르는 이유, 외출 전 '목과 손'부터 감싸세요 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853810
-- “콜레스테롤 높으면 꼭 드세요”…혈관 건강에 좋은 음식 5가지 (kormedi.com) https://kormedi.com/?p=2927639
-- [전국포커스] 스포츠로 지역경제 살리는 영광… 경제 효과 146억원 추산 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3459045
-- 쌀, 탄수화물에 대한 오해 넘어…전 생애주기 '영양의 닻' 역할 재조명 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=334043
-- 인슐린펌프 단 당뇨병 환자 6년 추적…"인슐린 투여 줄고 췌장기능 개선... (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/21/2026122100581988842
-- [기고] 잘 먹는 반려견, 치아와 잇몸은 괜찮을까? (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=334033
-- 으슬으슬 추워지면 혈압도 오른다? 겨울철 혈압 관리법 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612210648244060
-- "임핀지, 제한병기 소세포폐암 치료 패러다임 바꾼 치료 옵션" (kmedinfo.co.kr) http://www.kmedinfo.co.kr/news/articleView.html?idxno=99643
-- 혈액암 치료 새 가능성 여는 K바이오… 美학회서 잇단 성과 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81877
-- 장기지속형 항체부터 모체 백신까지… 다양해진 RSV 예방 옵션 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81874
-- 치매 환자, 암 발생 위험 43%↓···검진 빈도 차이만으론 설명 어려워 (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416478
-- MSD '립펜드라', 스타틴 병용으로 초기 치료 가능성 입증 (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416507
-- 제품 대신 ‘암 예방·연구’ 알렸다…노바티스·애브비, 소비자 반응 긍... (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336860
-- 마시고 털고 짜고… 감기약 ‘제형’ 경쟁 본격화 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801836.html
-- 엘라히어, 난소암 환자에게 나을 수 있다는 희망을 주는 약 (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=260041
-- 랩시도, 더 편하고 보다 효과적인 치료 옵션 (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=260042
-- 당뇨 신약 늘어도 '메트포르민부터' 급여…이대로 괜찮나 (dailypharm.com) https://www.dailypharm.com/user/news/345923?REFERER=NP
-- 서울시민 걷기실천율 10년째 1위… ‘손목닥터9988’ 활성화 효과 톡톡 (segye.com) https://www.segye.com/newsView/20261220509528?OutUrl=naver
-- 건강 관리 넘어 진료까지…의료기기 시장 넘보는 오우라 (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416530
+- 부천시, 내년 고혈압·당뇨병 환자 지원체계 개편 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5097351
+- 겨울철 심해진 배뇨 증상, 전립선비대증과 암 어떻게 구분할까 (jhealthmedia.joins.com) https://jhealthmedia.joins.com/news/articleView.html?idxno=34344
+- 재생의료 기대감 커지자 바이오주 상승… 건강 관리업종 매수 봇물 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=516149
+- “주사 1번에 5달 예방 ”…SK바사, RSV 예방 항체 글로벌 임상 (dailian.co.kr) https://www.dailian.co.kr/news/view/1729653/?sc=Naver
+- 한국인 4명 중 3명, 채소·과일 섭취 부족…‘KCA 주스’ 대안 주목 (whosaeng.com) http://www.whosaeng.com/176357
+- 서울 강서구, 음악줄넘기·인공암벽·아이스스케이트·볼링…겨울방학... (lecturernews.com) https://www.lecturernews.com/news/articleView.html?idxno=215693
+- [바이오스냅] SK바이오사이언스, 남아공서 RSV 예방 항체 임상 (yna.co.kr) https://www.yna.co.kr/view/AKR20261221022200017?input=1195m
+- 충북개발공사, 건설현장 동절기 재해 예방 합동 캠페인 (ccreview.co.kr) https://www.ccreview.co.kr/news/articleView.html?idxno=365641
+- 심전도·흉부 X선으로 노쇠 위험 예측 (medical-tribune.co.kr) http://www.medical-tribune.co.kr/news/articleView.html?idxno=216441
+- ‘키토 식단’이 ‘조현병 치료’에 끼치는 영향… “의외의 결과” (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802011.html
+- 혈관 늙으면 없던 당뇨병도 생긴다… 낫토·고등어 먹고, 운동하세요 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802013.html
+- 독감 치료, 증상 발생 48시간 이내 권장…시간 지나도 진료 필요 (biotimes.co.kr) https://www.biotimes.co.kr/news/articleView.html?idxno=37104
+- 고령층 및 만성질환자 임플란트 전 꼭 짚어봐야 할 체크포인트는? (biotimes.co.kr) https://www.biotimes.co.kr/news/articleView.html?idxno=36913
+- 약으로도 안 잡히는 '난치성 고혈압', 심혈관 사망 위험 더 높다 (jhealthmedia.joins.com) https://jhealthmedia.joins.com/news/articleView.html?idxno=34337
+- SK바이오사이언스, 영아 RSV 예방 항체 후보물질 'RSM01' 임상 1b상 승인 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2033287
+- SK바이오사이언스, 영아 RSV 예방 항체 개발 본격화…남아공서 임상 1b상... (etoday.co.kr) https://www.etoday.co.kr/news/view/2663211
+- 명령형 환청을 동반한 조현병 환자에서 olanzapine의 효과 적인 증상 조절... (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416591
+- 소니메디, 세포 노화 연구 에서 착안한 ‘리터닝 블루미’ 선보여 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=2026121815245269489aeda69934_12
+- SK바이오사이언스, 영아 RSV 예방항체 개발 본격화…글로벌 감염병 예방... (seoul.co.kr) https://www.seoul.co.kr/news/society/health-medical/2026/12/21/20261221500022?wlog_tag3=naver
+- "AI 활용해 췌장암 예측"…로킷헬스케어 공동연구 (newsis.com) https://www.newsis.com/view/NISX20261221_0003916835
+- SK바사 "RSV 예방 항체, 남아공서 1b상 계획 승인" (newsis.com) https://www.newsis.com/view/NISX20261221_0003916850
+- 로킷헬스케어, 4조 췌장암 예측 시장 신속 상용화 나선다…"1년 내 개발... (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=759987
+- 로킷헬스케어, 삼성서울병원과 췌장암 발생·재발 예측 AI 개발 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612210846176996204ead0791_12
+- 본격 한파 앞두고 현장 찾은 삼환기업…한랭 질환 예방 ·안전점검 총력 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=98287
+- 로킷헬스케어, 삼성서울병원과 췌장암 예측 AI 공동연구 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81880
+- SM그룹 삼환기업, 겨울철 한랭 질환 예방 특별점검…전 현장 방한용품 지... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=516136
+- 가톨릭대 김혜령 교수, 데이터 분석으로 1형 당뇨병 아동 돌봄의 어려움... (unn.net) https://news.unn.net/news/articleView.html?idxno=602919
+- SK바이오사이언스, RSV 예방항체 글로벌 임상 1b상 승인…영아 대상 개발... (thetracker.co.kr) https://thetracker.co.kr/View.aspx?No=4367291
+- KT알파 쇼핑, 연말연초 건강 관리 수요 공략…'비에날씬' 특집방송 (news1.kr) https://www.news1.kr/industry/distribution/6393110
+- '난임 탈출' '임신 성공' 내세운 식품 부당광고…식약처, 38개 업소 적발 (ikunkang.com) https://www.ikunkang.com/news/articleView.html?idxno=52033

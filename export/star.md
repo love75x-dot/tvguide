@@ -1,12 +1,12 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-21 08:10 (한국 시간)
+갱신: 2026-12-21 09:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
-- '39세' 스테파니♥'62세' 브래디 앤더슨, 공항서 입맞춤·포옹 '달달' (기사 7건) https://news.nate.com/view/20261220n14524
+- '39세' 스테파니♥'62세' 브래디 앤더슨, 공항서 입맞춤·포옹 '달달' (기사 8건) https://news.nate.com/view/20261220n14524
 - '아가씨' 히데코 아역, 이렇게 컸다고? 중단발·몽환미 장착한 21살 근... (기사 1건) https://news.nate.com/view/20261220n14746
 - 손태영, 딸 리호 얼굴 최초 공개…"머리 기른 권상우인 줄" 붕어빵 ... (기사 6건) https://news.nate.com/view/20261220n13528
 - "전 세계 외모 비하는 처음"…하도권, '재혼황후' 꽃미남 캐릭터 후유... (기사 1건) https://news.nate.com/view/20261220n14816
 - "자꾸 벗는다" 유이, '체지방률 19%' 비키니 몸매 자신감 (기사 1건) https://news.nate.com/view/20261220n12564
-- "루이비통 경호원 5명 붙어"…정영주 '재혼황후' 신민아 왕관 무려 '30억' ... (기사 3건) https://news.nate.com/view/20261220n14436
+- "루이비통 경호원 5명 붙어"…정영주 '재혼황후' 신민아 왕관 무려 '30억' ... (기사 4건) https://news.nate.com/view/20261220n14436
 - 연예인 자녀 벼슬이었네…이지혜 딸, 리센느와 합동무대 '갑론을박'[SC이... (기사 3건) https://news.nate.com/view/20261220n07448
 - 리센느 원이, '안원잘부' 장기 휴방 돌입 "스케줄 多…휴식 필요" 울컥 (기사 5건) https://news.nate.com/view/20261220n13449
 - '보검매직컬2' 박보검, 첫 어린이 펌 시술…"소이증 앓아" 사연에 '뭉클' ... (기사 3건) https://news.nate.com/view/20261220n13789
@@ -15,41 +15,41 @@
 - [단독]유재석도 처음…35년 만에 당일 녹화 취소했던 '틈만나면' 시즌5 종... (기사 1건) https://news.nate.com/view/20261220n12799
 - 전청조와 똑같이 생긴 쌍둥이 동생 전창조 누구?…"사기 수법 중 하나" (기사 2건) https://news.nate.com/view/20261220n07178
 - 공효진, 10세 연하 남편 케빈오 품에 안겨…행복한 신혼 일상 [N샷] (기사 4건) https://news.nate.com/view/20261220n12575
-- 김남길·박보영도 울었다…윤경호, 핑계고 만장일치 대상에 '오열' [종합] (기사 2건) https://news.nate.com/view/20261220n05635
 - 김우빈 감격의 첫 승…양동근, 에이스 父로 등장 '빌런 예고' ('기프트') [... (기사 1건) https://news.nate.com/view/20261220n14636
 - '천천히 강렬하게' 송혜교♥공유, 예상 밖 짙은 베드신…"당황스럽긴 했는... (기사 4건) https://news.nate.com/view/20261220n06965
 - 결국 돈자랑이네 '이상화♥'강남 50배 뛴→7억 포켓몬 카드 공개 "목숨 걸... (기사 3건) https://news.nate.com/view/20261220n08700
 - "곧 결혼 발표한다?" "정유미 내년 43세" 7년째 강타와 연애…두 사람 무슨... (기사 1건) https://news.nate.com/view/20261220n09720
 - 지드래곤 횡설수설했는데 우수상 받았다…수상 소감으로 "거제 야호" (핑계... (기사 1건) https://news.nate.com/view/20261220n04306
+- 배우 김윤식 팬미팅서 난투극 벌어져…객석 '아수라장' (기사 2건) https://news.nate.com/view/20261220n01802
 
 ## 최근 연예 기사
-- 제로베이스원, 내년 1월 18일 완전체 컴백…미니 7집 발매 [공식] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwTVVaSks4SDAwWVQ5T3FkTGhnWmY4MWZTQ3NGWFBPa3p6RU1mY3J5V3NUbk53dmJObVl2LXNlTGRFT2tIa3REeUliWm1TQ05pYmVBQXN2cUlVX2lmc1pMZ3ZWeHVYdw?oc=5
-- 김남길, 신라면세점 모델 발탁…글로벌 고객 접점 확대 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUbzByNTQ4bzRCV2RoUjljQzRucE1mNC1LTEwxZzRPcjAydWFqZGZhbWpSd21kcHNCWGFHdXdaZEpsV195d1lyOXducWwyV3dNbXZiaVV5ZFpQZmlwcUlkSm9zUVE5UQ?oc=5
-- 온 세상을 물들인 리센느, 이유 있는 ‘돌풍’ [2026 올해의 연예 인물] (시사저널) https://news.google.com/rss/articles/CBMib0FVX3lxTE1jOWpxc0JEVVlIQWZZNDFlR2NKRVNhOXBmX3kyZU5GYzlmcUxtbVFuVjU5ZlVKQ0NrOGcxREJ6SVNsQTl5WHhLcVVNSDc0U1Y3YWtUZ21CWWJEM1FRSmtKd2RwZDJueXdKNnoxMy03TdIBc0FVX3lxTE5UMy1WN2ZNVmN5eEhKeXlTX3Y1dHF1S2dGWHBuN2RkbFlZQWRUREdocFIxRDMwS3R3RF9UU29YOWFsTy1UT0c0WG1FclFWMmw0aVFaWDNMOUlmS1lzRnJlZWJwWlB3SWxYRGIta0dRQk9tUXM?oc=5
-- [카드뉴스] 드라마 촬영도 아닌데 “왜 전부 커플이에요?” (아시아투데이) https://news.google.com/rss/articles/CBMibkFVX3lxTE1BTkJyVFpjNldFRXFNS3dkdUFsWGE2YzdYSjdRQjh1d1VJVHJtQ1I3LWZpbl9ONmNpS2NQZ2xuZXRJSlhxYWQxRFZUdFh6WGxPUlJjY19TY21sWUc2TjIwQll1ZHY0bDRSczVOcW9n?oc=5
-- '핑계고'에 2시간 눌러앉았다⋯웹예능의 흥행 비결 [콘텐츠 연말결산] (이투데이) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rR20yQl9ycHpUOERUaGZzMWktVDhvbXRjTFZaZlYzRkhpMnZhX0hZOUJtbjRETmhocXJaYlJFcVNMVktzWXZ5S1FQV0F3cHZCaVl3Rg?oc=5
-- 김연경은 벤치로, 박보검은 미용실로⋯스타들의 예능 취업기 [콘텐츠 연말결산] (이투데이) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKV1BvY0pXektXWGtxeUJaTE1ndmdzekdCeTYzelBiVjhqc21IZldaOHJreDRXWHNZMnR6NUc4eWFtTzFSWXpFaWJIS2gzaG0tNjc2dg?oc=5
-- '신의 구슬' 윤균상 가짜 보주로 권력 장악 노려…시청률 5.6% (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE9MeDl4c2NKY2dkRzRVRVFfM01lV3RpMENRRzYxeTg2dFRoRENIMUhxUGluaWFvakM5Qk1LMXczUnM0U0NjLVgydlZ1a1ZOQ3E1Nm9zTndYUEdtNEFsWHZGLW1HWTV0QUk3Q01lRy1UWEFydw?oc=5
-- '기프트' 김우빈의 꼴찌 야구부 도전…시청률 7.4% 상승 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE1SYzlLMWRLTEtSOUk5bDRVb1JmbGNSVmo2Nl9vVUN1ZU5zcE9iWDRsM1lrTjg2MXRsYkN6TmUycTdLd3JVMDh5TTlYcjhIeGJodWhGbUUwMElOTHFZQW1PMy11Q3hSV0RZOU1HSUlackctdw?oc=5
-- 백지영·정석원, 결혼 서두른 진짜 이유…13년 만에 밝힌 임신·유산 고백 (매일경제) https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nRWxhS1JYUmliV0ZISFhjM0ltaHN3Z1lFQjFWRWRXMXV4T3NHeExIMjJ3aTB4RVN2Y1ozZTlWTFllanBLcVNtanR1emNVS0VYb3l6bzJpa1E?oc=5
-- 미우새, 스테파니♥남친 브래디 앤더슨 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPTGhRbUFZWFNyV3h2Z2duT1BQa0FpSEVBeEJONjRkN3d5aU9iZXlYZEoyZTVLdGF3UFpnNTdEUG1yZ2J2YzVUQ0plTmxkMTV6NjdMRzY0eWFsaVdsYzZ3UjZXRHo?oc=5
-- [공식]'AAA 2관왕' 제베원, 내년 1월 18일 미니 7집 완전체 컴백 (스타뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE9YY1M4YXg3WE8weW1wRGxJejRLTEtoeXN1Rk5keWJRQWhPUWtxbENuLS1rQ0tfWng4Ymh3MXZuUzJ3dHBYcnRwSF9Lb3dzb2pNYTdBLXhTRE1NZmxSNGNiYU5HN3dsTXItS2ZzbU1XWmI2dENQ?oc=5
-- 윤도현, 드라마 '기프트' 여섯 번째 OST 참여 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE9yWWlBXzBrX1V4MnpmZFFRZDlwMjdLYjFIQmMwX0lzS19GUTdfQTVvOWtCMlZJMll2RWFJTFNSSFlpMVBWYWpMZUtCQUdGVTB5SDZ2ZW9qT0FuV2I5WWRvQ1E0RmQ5amdJY19FbFB3UWkxQQ?oc=5
-- 판타지 넘어 휴먼 드라마로…김우빈, '기프트' 6회서 진정성 있는 열연 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE4tRGQ2QnE5WmJQUk1UZUJiY3hsNEtXZHV6SUFPZFlXcUlmMG9YSzk0YnRpZVpZdW1DYUsxR2YtX29BR3NHalk3eUEzNHRQN0JDUVVUdHV1Q2hZcVA3YkhCMXUybWZFb1piRVY2NmFoOTBtY0da?oc=5
-- 핑계고 시상식 918만 뷰 돌파…엄숙함 없이 즐기는 연예인들 모습 (이슈밸리) https://news.google.com/rss/articles/CBMibkFVX3lxTE5iOFhYaHpmdDZobF9jcmVXcVR0SVpXMGFDSFp2MmtQR1EzSDBlNnlfM1FRNGpnRThxbW5IZXF6Vzk5bUpCWmdyc21BOEt0VlJGN2U3NFNubXNGTHpNeUlqZWJLcDB1bkN5THV0VEJn?oc=5
-- 윤도현, 김우빈 주연 ‘기프트’ OST 가창…오늘(21일) ‘HERO’ 발매 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEOXNkTV9seVJISk1MUGstekRjZjJQVVRMV2x4aVc2RkFDam5yd1VyNHFLMThWSkUwcmFoaHdZRm5vYmlIeTlnSW1NaENFd3EtRnZrdWZqYXJjcjhOWi0ySEl1QWZZQQ?oc=5
-- JTBC, 드라마마다 스트리밍 창구 따로 잡는다 (K-EnterTech Hub) https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lNDNWTHJaRmx3R3ZKX2VxbE9aVTQzc09oSERBNzVfcGV4ZGNMLU1QT1FLQXpKWXdzNEc2WmljWGxzeXNrelktWWh5RnhQZWxOaksyVVBQam9MSjBnNXBn?oc=5
-- 39살 스테파니, 62세 전 메이저리거 남친과 공항서 격정적인 키스 `후끈` [미우새] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJbkpWNjM0OEtxN0EwWW5IV1BsX3BUZ1lITnZVN0VZSWs5bTgycFJkdEdQT2xjRTVuclFReTJ1ZlZxdzZHaDEwaUJNeC0zdGVqY1BfNXFlY1FxSjBBM3FPSXVJUFBndw?oc=5
-- 르세라핌, 교세라돔서 월드투어 피날레…24개 도시서 32만 관객 동원 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDU0I0SmQxVWRFenFsNjEtdUdFSFgxQVdQaVNXazRPWEkzaGM3VGhpenhfaUxyNUp0bzFhYXg4WmxXblVJVXRXV21zWF9yT1BMQUl2cmZJVS1OS0ZZdllMZHhUVE9SQQ?oc=5
-- “수위 높다더니, 당황”…청불드라마서 송혜교 ‘파격 베드신’ 화제 (매일경제) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mZjJIOEpRaHA5UGE1cUVfSXkxTmRLUG9jOXJNalVORFRsakhYbHhScnU0Nkp2WTZOVThBdTBSR2hTbVNoUng4YTdkMFp3MGVUdkpFRg?oc=5
-- 병원 홍보영상, 질환 정보와 진료 안내 중심의 드라마 기획 (유스연합) https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFTEZ2clhKY21jUEtYNnltWGhLeThTMVBscVF0VXNVUHdDdTNGRWRNTUNod01GU3FRRWJtdDl4NXhfVW9ySlBacmlVdkQ0MV9pNU5v?oc=5
-- ‘기프트’ 김우빈, 덕천고 첫 승 이끌었다…시청률 7.4% (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wc1owMzhocDcxU3prOERYN3BjQ0JZMktUdTdJZzRhZ3F4VTB1THBIT0haalpPZVZWa090MDZIT2FuakpGMUFTemNvdzFfYTd4VUYzRVFlZ05wVzlZdWttWEtPbWRtUQ?oc=5
-- 안유정, 비현실적 인형 미모…♥유병재 대놓고 `좋아요` (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LcXVMRzhvM21hNTdxLXExNEJDWnJQRXE0WEx0WUpVUWZQTFBsMjdzdDM3RVpXRmRCV3RDWDNYTXlLUlZGZDRiNVFZcF9NTGpjQmFsZktUVmRkTVB1Vk5TSg?oc=5
-- 김우빈 야구 통했다…‘기프트’ 7.4% 자체 최고 시청률 경신 (매일경제) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5saEVxM3pyMVFiNWxMVVBjQlM2V1YxR3VacTNHdms2UjlBM2pkbFIwaVRXMDd5UnE3RjNNSVhnb1BnUTRERUtJLXpWYWRtaHkxejVQcTI1alhpZnNxMzhfUGRmb1FhZw?oc=5
-- 31기 영자, 미스터나 열애 인정 "어쩌다 보니 11살 연상♥"[스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5sLUM1WGtZajdkNXBZWEVOTmtpNlBPclNLVEQ3RDdiWkFpNVN1aENPaFVKNDF5TU9JQ002N2R2ell3U0NLemplTm1telpYcW1MeWxoQ1pJVXRSU1d3ZzVEazVPbXpCeXNORERTdkdTSnRsam8?oc=5
-- 배우 옷 바꾸고 번외편 만들고…드라마와 광고의 흐려지는 경계 [방송 뷰] (데일리안) https://news.google.com/rss/articles/CBMilwJBVV95cUxNSkVVcHUwXzBlTmtwbWhZMV9ydWlNeG4yY3A4ZkdlajYwUTk3Q2M2UVlLc3JDRXpXS0FkM29XZmdZa09LVElNTEpRa0Y2R055LTlwdlJJeTRLMGxTYUdQaW4xRHZ0QXlMa3RwcHNBaUpqaUgzcGE0czlrVXJQd1dxS0MwMVhnbTF0WExVejluODJMYlY5VjFLSzAycVNKQXZmOTZjTFJteTBWVUJfLUg4bmY5N2NvVy00aXFWeDlnemE0N2ZwTGcycHNZRXI1MnQzLWtTLWc0WklFX05Zc3M0bW1yNGtENFhjYm51RVhDRkJ5N3FMazJoc2UybElJc2U3bnRDYkZTUWRzZTE0LTEtS1BNZEZWWDg?oc=5
-- ‘제4회 핑계고 시상식’, 하루 만에 천만뷰…윤경호 대상·지드래곤 최우수상 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xbWc2am5idVFaQzdRcXVpdTVvcUQzV3JNVWZKaVRVNEtQT3FVZE1SejZmZE5ubWZIbzdKVVl4S2pGb2d0WHZ6S0pkX0xSc0pMQk9GaFhEcjY5d0hsWjhEdXVrOGszUQ?oc=5
-- “엄마랑 친구”…스테파니♥ ‘23살 연상’ 브래디 앤더슨과 6년째 장기 열애 공개 (미우새) (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE9paHI4bk9fNXcxeUw1QXBrSUZsYVczWTJ4LXZCTVlEWHo4UEdLVEZUbnh0UVNQdktZNzY1endob3Bka2lwZTRLWTNkRTMyRjJWWXg3bjBtMnNFV2M?oc=5
-- 김호령 55억 계약에 숨은 20억 인센티브, 받을 수 있는 금액일까? "수령할 수 있는 난이도" 선수도 대만족 (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE5GWGpYZHI1N3FJdTdvSXF0dDE4MFROQklRT0tEZUFjdmRwc2M5R21Wd3FJYmE5RFBMX1QxbFNRdUZjNEdvLWc2MC1qVl8ya3BvaHVpSUYxc01wQzNFdHVCMmtBbzdVdzZHZVdETnU2U0U?oc=5
-- 한수아, ‘복면가왕: 황금마스크’ 홍차 공주…2표 차로 탈락 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLYXF0RnB4c0hXOUxUS2U1N3U5bXprMTIyaElfRzBVN2xPLWZvZURPZVVyMGVTZ3FhQVQwYzN0T29GZV9xVG1hM1p5SHVmbUxSSVdqQlhXSFM1eUp0RHFFaDZ2XzFDZw?oc=5
-- 노희경 작가 ‘천천히 강렬하게’, 대만서도 1위…넷플릭스 7개 국가·지역 정상 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wQ3AwQlIyaFRDcFJ1bWRXUGZCZGZsdTE2Q3U0TDRRaXZrZmM5S1JJZ1NDdHBPYk03eUtkQVB1UTZ1czAweWx3X1U4MmtvazJCT0N0c09GVWJSQU9rLTl2UmVtSVRsUQ?oc=5
+- 김우빈 드라마 ‘기프트’ 시청률 1위 기록…자체 최고 시청률 (맥스무비) https://news.google.com/rss/articles/CBMia0FVX3lxTE5nRTJjUncyQjBwa2pVOFNKbUV2Q3dJWjRDRlhBNmJHZEhsZFZXMzBVb2Y3RWZYVHVnal9EYU1ZcHNLaHBocXlfZmFiemRXMnhNaWt5ZEtsWlJCZGpqV2lWRGlEczN4bkZyZS1v?oc=5
+- 임영웅, '더 시즌즈' 촬영 완료...성시경 듀엣으로 새해 첫날 출격 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QVDhPZnBhTE1VNDNwbzc5ckhwZFlBOU9TYk9lRzVfcmpNYUNUNW9oR3laVkVidnNyZFpQV0ZoN2t5ZTlKRGFUSXNxeHdNLV9QLUYyRkNmMXZ2cTQ3MjFkQnJudk5Odw?oc=5
+- 성탄절 야구 로맨스, '너의 그라운드' 티빙 글로벌 브랜드관 독점 공개 (월요신문) https://news.google.com/rss/articles/CBMiakFVX3lxTE5DWnNTNWk5RzZGSzR4TVhLR3EwZDNCSmtjMzFnck5qTUlQcDNqRFFUajJnU1ZSNDFwQU05WGJSZlEwOWJDaDdsc2JQSmxnUTIxWlZ5dkgzR2VWWE1zaVczc3dPQ1JZYl9NZHc?oc=5
+- 결혼정보회사 듀오 “새해 앞두고 인연 찾는 미혼남녀 늘어”...상담 문의도 증가 (livesnews.com) https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nMHBVbTdueGI0T1ZsUlRSejFNV1BwTGtWbndjRDdIZy0wMHpsVU5JUUFtZ1UwemJJY1FqWXJVSTZjeDdHY0hFaVB1Y0xSSTUzR19kaVpRRXhsU2NrU291dUI0Tmk?oc=5
+- 결혼정보회사 듀오 설문, 미혼남녀 36% "새해엔 좋은 인연 만나고 싶다” (하이뉴스) https://news.google.com/rss/articles/CBMid0FVX3lxTE85NWp1Wm1hV0cwUEw1aHdidFlVeU1OWHRRdFFnUm14bmw3blh6WGFETFQtUlM5TzZaVThidjE2V1FLc0Q3YXFtZzkzcmRRYTY4b0Y3RmtYVjYxWVA0NVhISGFJRVpiVWFuZE1NdzJKYWNMWXVMb04w?oc=5
+- 강균성, '14세 연하' ♥유하진과 신혼 근황 공개 "아내와 함께" (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE4xSWd6NWM1VG5NM1dhWnFraFFxUTIyX21QNFZiZC1VblNNQ3BQZ09jV0pPcUFDZklkSzVGOFY4dkVxdUNTbDM0b0llQXZXeTNlR1IwUmJVekRid3ZrQWpLd3FzcUVqZk5RWjR3dVdkR1VZWWs?oc=5
+- 온앤오프, 미니 10집으로 컴백 확정…‘NOCTURNE’ 트레일러 공개 (뉴스파이어) https://news.google.com/rss/articles/CBMib0FVX3lxTE9hazhyUDA1SU9MRWlVSU1jMFh3ZFpxdmVleXlWaE9pVTNWazQ1Y1BlR2FTV19oYXFzZWhDcENZdHQ3Y2tGRHc0Rk5CRFAtNEJXdkZ3MEdCSWNNOEpxMTJpNktQZW15NlY4cmRvcU9iOA?oc=5
+- 석길여랑 너무 다르네‥물오른 차승원 “‘은퇴요원’에선 생활형 히어로” (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTFBuTjBlM2dCak9mcFV1dWN1M1BQMUpPZWM1YkxIbXNRR1BkNUFyRU52ZFN5VnUwZFppQ04yOG52ejBRQThadUtWbTVMR1dEOWhPd0RZQ2NYUy00WVlHU0NkbWhHZDhrUkJSNVJ1WkVNaF9OUVcydy1TX3VqZw?oc=5
+- 포레스텔라, 시즌송으로 음원 차트 정상…연말 콘서트 이어 북미 투어 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zdlkyZTZVcmxtWU1rSXRjdlBvd3RjVWtNalhuNGFGXzRaTHRUSmpVNTI5REpQQXkwbnNFWWZlSURoMlUwS3BTZERZSlZKS1NZOGkxV0VKMndpbDF1TmdVTGl4TDZvZw?oc=5
+- 정유미, 강타와 결혼설 제기 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE9uUXZXQ19XcVo1VDNvOGRHdFlWY184SmNMWk9PUlp2Q0xLS3gwMDNOUURFN0JUTjhmSmRxRGd3WlBpdVVEc05SMjJsdS1IWDFHOEFveW8zNFU3ZkZabU5ZbXN4WDk4RDRrRUFjLUhfTm1KQQ?oc=5
+- 백지영, 9살 연하 정석원과 결혼 서두른 이유 "혼전 임신과 유산 아픔, 3년 뒤 딸 얻어" (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE96R1FkczZWVXM5M2lxak9YT1EyekVkLTZwWTZyUktJbzlKQUJkeW5GV0Utb3hVS0hJMEg3Y3dDRU9QNXcxWWhiSF9kTXhlX0tOR3N1VW55bm1zdWQ1V2FnZUtkbUowcHl0ZzBqYUZEQTFqSXR3?oc=5
+- 김우빈, 덕천고 값진 첫 승 이뤄냈다…‘기프트’ 시청률도 7.6% 최고 경신 [차트IS] (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE00Q3I2REZKR3ZDNGhLWldUYVBLNnNxV2tHVGVCcXIwVk1zNzBuemNjWmVMSDh2SWQ0MWdxR2JoX3QzbFFfcWo2eFJuLVY1dGN6Y3NOYVlLNGdHTzg?oc=5
+- 온앤오프, 미니 10집 'NOCTURNE'으로 컴백 확정…트레일러 영상 공개 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NaFVKQUJXSmRJdklLMVhaZklNS2xoR1k2d2N6WVlOX2FQTUlUQ3pzamJoSFdRUl9ObHZodGZpb1Rjcmc4dlFRSHh6NGJoZUZTSk5ocVI0b0JkQWRLdkRMVQ?oc=5
+- 베스티, 데뷔 13년 만에 첫 1위…역주행 드라마 (맥스무비) https://news.google.com/rss/articles/CBMia0FVX3lxTE1IbTRDSDdGc2R4cHdCNmxJNThzczdWQk1mVU15ak5iWC01bkpsa0dIV09RUERjMV83RU95b0N3bU9FQVlBQklzN1hXOEc1TVFqT1lBeTlLUkdXZU95Nm5jaWlENElWU09RMm40?oc=5
+- "제가 자꾸 벗어요"…체지방률 19% 찍은 유이, 컵라면·닭강정 먹으면서 만든 비키니 몸매 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ISldVZjZVd2U3UW05M2J4cHlwVU1TU2xjaEFKNjVlaVNiYkFvUWswOGE4RVlRS3V3NFVkNTd0dmtrLXFmNHRHNFp5MFY3V2U3c0F6VnUyQlcyTl9aa05OMGEtRFpFZw?oc=5
+- [단독]황영웅 ‘청춘, 상영 중’ 공개 동시 유튜브 하이프 9위→2위 직행 (더퍼블릭) https://news.google.com/rss/articles/CBMia0FVX3lxTFBOVnQ1NTJvT2otb1dWeG5TbHpPejltWFhuVWRhd1BLanRNTTA4YmhMT2d4SExqRThHM2kwdTItb1BzbkhDSV9CckJrYnFleHREWlQ1Y0xma1RMUGJ2aWxQUHVEVXE4ZUlWNmFZ0gFvQVVfeXFMT1p0dU5CLW5JaktnWEZQVVhNTDNLN2JPU2hQQkYtRlF0cEFLZDVBTlB1RTd2TFhYTGU1QTZmdmx5b0V4YnNIc2dZemJSTEZiRW5CYmFxTFFpM1N4dTJwejBIaEEwM3h3d3ZkUnJWS1Y0?oc=5
+- '신의 구슬' 윤균상, 수현 향한 집착 "곁에서 숨만 쉬고 있어"...시청률 5.6% [종합] (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBFdWRnWXFUSlVBSDByTkt6TFkyRnF1ZEVRRW9LWXBMQ2ZNdFozMFBFOFcybDNiWG9LNVdialNOTVFQV3YwQW9iX1hhTGg5VmtuWkxMRmZfSW5OYmNMRVMwSXI4ZG1RaGd2VnVDWUVDUWtqQ0nSAXhBVV95cUxPWllqNng2eDB4cWU4TFpmeThJSE1VT2o4bU9RWjljWGlFWDhMMEdlbFhFN1AtZXJzc2pDbE1jN2FpaWt5SmpoN19jLXhJc0x6YnAzcGsyem82Wm10Z21HSzdsbkVSNVBLMEtrUVBIcWR5enRFS2c5WUU?oc=5
+- 스테파니, 23세 연상 연인과 일상 공개… 장거리 연애 중 (한국일보) https://news.google.com/rss/articles/CBMibkFVX3lxTFBkYzZMbVF2R0ZZRkJ6ZWZxcDMyVTh0WWNPNklMdjI5Y09HM21lLUVXOVUwaTlhRzB6a3FDMG9FSHh1ZmFUU3h3UkZiODBGUWdZT09YLWFSWjNlaHFVWlc4QW5VM0Z3eFZEZVc2TDNR0gFzQVVfeXFMUHB1dkNYZ2RNcUNRRC1mTVVWSGdQVkJZTDViZmw4OXNxT2Ntb2pMRGFaaGY2TGI0NFlSUEdyMFQ5X2xfMnVNck84TklLalBPZGpFMnAtb1VQaHZab0M1T3FFZkFxWVNVQzZxanRVbjNUTDNOSQ?oc=5
+- 홍진영, 자작곡 ‘잘했어요’로 전하는 연말 위로 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoLW1oY0pEVTBSSWxsdUFQdWdMS1pTX3psdzJHR0VVQVcwcEpyRUVSM2lVM0FkTzV6ejB5N0RXc2hxM1ZWX3libGFSTkxZbGRtYWZtSnN4Nl9aQnV3T2Z5UUdMS05GZw?oc=5
+- 스테파니, ‘23살 연상’ ♥브래디 앤더슨과 좋은데..“나이차, 이상하게 노출” 토로 (‘미우새’) (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxQVXcwTklLcUpHNGNDZlJvSUZaYTRJOFROT3pzaS0ya2lTZDVQd1ZGYWd4SUF3QVZOVDhwMTZmeHBHWXd2U3gyRnhqMTRPazZxSWxsS2xvUTNNSEVJbFNySEUtaEFNYWRGZlF3UTh2TnFqUGUwQUVfaFIxTkI0cDJuOWhTYmhSLWpKY2xhOE14TQ?oc=5
+- ‘두번째 시그널’ 김혜수·이제훈, 안재홍 두고 이견…조우진 연결고리는 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uLUZ0d1R0dW02LXdPbkhnOFVLVVZqUXJmWG00WEVyaGZ5MnNFaUhYMGlRY3k3U2FSWnA5V1o5ME55cWc0ZklmN2Y3UUJ3eFJvMC1UQkVjOTFYQndMenFlZVFOSGtLZw?oc=5
+- ‘죽어도 아이돌2’ 이케이터, 첫 무대까지 단 2주…게릴라 버스킹 도전기 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XRkdmOGkyTFVMekYyYkllSVd4RnBtQ2k4SWpVVFhmUmctRzBrWlJRcTI4c1Z0b21uZkRzYzB1Vlo3SnB5NkFwSzFYLXZ6VW93aElCZW5peFFfeU96bDc5cFVubjR4QQ?oc=5
+- 유지안, 새 드라마 '을앗차차' 주연 확정 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFByMTQ0X0YtaUdtS3NnWHBKOF9FaWZlcWJPTU5xVFNhcHJMU2EwN0hVOXJmUGJVYm9JR3hXZWU4T014WkVYZUNpSG9DamFJYk4wRk9Xd1BRN3g3RTVQUjFmaXJzV2hQYWgtU0dkWXZnNGd5UQ?oc=5
+- "30억 짜리 신민아 왕관, 테무서 4500원에 팔더라"…정영주 "내 목걸이는 9000원" [미우새] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LR3VrODl2U3oyY2FqdzBTUXdzY0d5dm00WEVuUVc4RUg2b05HVUNjeV90Q3VQX0p2RmRZMlF1cW5GcWVBdnp3NnRDQUFNT0ZsSmQ4bWxfM0lJYlJTdkxRSmthRWhDQQ?oc=5
+- 박진영, ‘100일의 거짓말’ 종영 후에도 뜨거운 인기…예능·음악·광고계 종횡무진 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE55Tzh0Q09jNlRCTS1LVE9SandhMlZZNTRIbnhfY2kxSk42Skw2Q25ZdlFSeHdkZkVMTDV1VG5WVzc3QnF2d01XUURCeERtTjhYYTEyNjVhMkdHZ1ZjcERUQWVveUwzdw?oc=5
+- 문희준·은지원이 전하는 그 시절…‘팬덤’ 오늘 첫 방송 (지피코리아) https://news.google.com/rss/articles/CBMiakFVX3lxTE5nQzJSSGswZXZzTlA1Q2plcW5VMWt0QTlJSW80UXVOSFdIZU1SMjdmZHJIaHlIVW5JQnpveW43Zm9hZXFGdWlvVlZjSDZIbHVma09DWTdXNXBfQjBBY0tLU0NOY0ZfY0ZjWHfSAW5BVV95cUxQd3Zkd1E3eUtLa2FWdXFVa2pDaHdJalpPb2g3aDkxcWpvVGh6ZGJyeXFmLVBubS1QZnVWcjBmWEE5NW8yQ2EwYndIWTRJWnoxa1QxaGQ4dF9qWXd2TVNFSkR3aG1hc2NyRWdRcGdlZw?oc=5
+- 조현철, SBS 드라마 '악몽' 합류 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE1QMUYyVEF0bnVPZHlYT050bEhpQS02Nlo0VkVJWEIyVS00THhxYUdWN1V0YkhFSFE5SmJ0R1FOYm1OS3NLNU80QXJ0ZEoxbHlTZjFudGlzRzBib3B2NF9OeUVuNWo1ZlVYUEoyWjYzbkwwUQ?oc=5
+- 박진영, 드라마 종영 후 브랜드평판 1위 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE1Xb1NzMUhBWHJWdXM2aXM5T2ZsallpYXBWYjd3dktjQTNwdTh2NHVRMkotR3FoWkx4N0diSFZaaFVtT0ozc1FaZTFBeDhlbWxpeHhUOXMwSVhBUXJQLWhJalFyc1pqMkl4ZDU3NXBNU1BrZw?oc=5
+- 샤이니 태민, 서울 예술관광 홍보대사 위촉…글로벌 관광객 만난다 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yRThmSW9tTUt3bXpRVENnZUROVXAzTV9vMkRxTWtfaG5xU0ZxZzJHWE5xWjFpanh0T3N3M2dPbkpZTElMRUNZVTd2MGdZN2pjeXBwMUdxOWN2b052eXYzcWdmMlVRUQ?oc=5
+- ‘골드디거’ 김희애·노상현, 사랑과 의심 사이…첫 대본 리딩 현장 공개 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZbFVzbExFVms2M0hINnYwYlRpSDc1NHM0LTgtTG1QcmZlT1RLZ19mdzFaNzk2cEFMTVFxaklRVDN4WDhlV3BPTklYRlBGbHlreXlXUk10YVdTME1ISVpBMFZpaWJKdw?oc=5

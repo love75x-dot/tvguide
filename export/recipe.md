@@ -1,15 +1,16 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-21 08:10 (한국 시간)
+갱신: 2026-12-21 09:08 (한국 시간)
 ## 지금 뜨는 요리
 - **대파소고기덮밥** (알토란)
 - **고추장석쇠구이** (알토란)
 - **고추장돼지구이** (알토란)
 
 ## 최근 방송·유튜브 레시피 기사
+- 인스타 싹 비웠던 아이유, '굿 걸 레시피 ' 공개 예고 (tenasia.co.kr) https://www.tenasia.co.kr/article/2026122117524
+- 아이유, 12곡 꽉채운 정규 6집 트랙리스트 공개 …타이틀곡 '굿 걸 레시피 ... (stoo.com) http://www.stoo.com/article.php?aid=110457288060
 - 알토란 성리, 대파소고기덮밥→고추장석쇠구이 맛집 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612200063
 - '알토란' 성리 대파소고기덮밥→상주 고추장석쇠구이 맛집 소개 (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/306945
 - '알토란' 성리 '대파소고기덮밥'부터 '고추장돼지구이' 레시피 까지 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3787622
 - 상상도 못 했다… ‘흑백 요리 사2’ 윤주모, 알고 보니 여배우 ‘이 사람... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184773
 - 하석진, 레시피 묻는 양대혁에 "결이 레스토랑 데리고 와라" (slist.kr) https://www.slist.kr/news/articleView.html?idxno=791069
 - 7년 기다린 보람 있었다… ' 편스토랑 ' 차승원, 집밥 레시피 로 최고 4.2% (newsmap.co.kr) https://www.newsmap.co.kr/news/articleView.html?idxno=7088
-- ' 편스토랑 ' 전인화, 유동근 반찬 투정 3일 파업→'장혁 닮은꼴' 아들 동... (ize.co.kr) https://www.ize.co.kr/news/articleView.html?idxno=83692

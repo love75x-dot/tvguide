@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T08:10:41.510027+09:00",
+ "updated": "2026-12-21T09:08:40.403766+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 144,
+   "count": 141,
    "angles": [
     "추천",
     "주의"
@@ -45,13 +45,25 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 53,
+   "count": 52,
    "angles": [
     "절약",
     "주의",
     "추천"
    ],
    "items": [
+    {
+     "title": "파마리서치, 난방 취약계층에 3000만원 상당 지원",
+     "link": "https://www.dailypharm.com/user/news/345938?REFERER=NP",
+     "t": "2026-12-21T08:58:00+09:00",
+     "by": "dailypharm.com"
+    },
+    {
+     "title": "겨울철 집 안이 답답하다면, 난방 보다 '짧은 환기'가 먼저다",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853825",
+     "t": "2026-12-21T08:32:00+09:00",
+     "by": "jemin.com"
+    },
     {
      "title": "성남시, 노후주택 23세대 '냉· 난방 비 부담' 던다",
      "link": "https://www.bzeronews.com/news/articleView.html?idxno=827003",
@@ -69,58 +81,46 @@
      "link": "https://news.knn.co.kr/news/article/196032",
      "t": "2026-12-20T23:10:00+09:00",
      "by": "knn.co.kr"
-    },
-    {
-     "title": "한국수력원자력, 에너지 취약계층 난방 지원·주거환경 개선 확대",
-     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2420671",
-     "t": "2026-12-20T22:56:00+09:00",
-     "by": "webeconomy.co.kr"
-    },
-    {
-     "title": "아성다이소, 강원 삼척 도계 탄광촌 취약계층·지역아동센터에 난방 연료...",
-     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3173708",
-     "t": "2026-12-20T22:46:00+09:00",
-     "by": "ttlnews.com"
     }
    ]
   },
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 28,
+   "count": 43,
    "angles": [
     "절약"
    ],
    "items": [
     {
-     "title": "[속보]내년 1분기 전기요금 동결…연료비조정단가 kWh당 5원 유지",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01403846645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-21T08:15:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "[속보] 내년 1분기 전기요금 동결…연료비 조정단가 '+5원' 유지",
-     "link": "https://www.hankookilbo.com/news/article/A2026122108120000377?did=NA",
-     "t": "2026-12-21T08:15:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "[속보] 한전, 내년 1분기 전기요금 동결 … 연료비조정단가 19분기째 ㎾...",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150034.html",
-     "t": "2026-12-21T08:14:00+09:00",
+     "title": "물가에 또 막힌 전기요금 … 한전 210조 부채 해법은 안갯속",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150046.html",
+     "t": "2026-12-21T09:04:00+09:00",
      "by": "biz.newdaily.co.kr"
     },
     {
-     "title": "내년에도 전기요금 동결…연료비 조정단가 kWh당 '+5원' 그대로",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450533",
-     "t": "2026-12-21T08:14:00+09:00",
-     "by": "einfomax.co.kr"
+     "title": "내년 1분기 전기요금 동결…4년 반째 연료비 조정단가 유지",
+     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5237429",
+     "t": "2026-12-21T08:58:00+09:00",
+     "by": "mbn.mk.co.kr"
     },
     {
-     "title": "내년 1분기 전기요금 동결…연료비 조정단가 '+5원' 유지",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026122108095384955",
-     "t": "2026-12-21T08:12:00+09:00",
-     "by": "busan.com"
+     "title": "한전, 내년 1분기 전기요금 동결",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095541",
+     "t": "2026-12-21T08:53:00+09:00",
+     "by": "jnilbo.com"
+    },
+    {
+     "title": "내년 1분기 전기요금 동결…연료비 상승에도 kWh당 5원 유지(상보)",
+     "link": "https://view.asiae.co.kr/article/2026122108533437664",
+     "t": "2026-12-21T08:53:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "내년 1분기 전기요금 동결…연료비조정단가 19분기 연속 ‘+5원’",
+     "link": "https://www.dt.co.kr/article/12101590?ref=naver",
+     "t": "2026-12-21T08:53:00+09:00",
+     "by": "dt.co.kr"
     }
    ]
   },
@@ -204,44 +204,6 @@
    ]
   },
   {
-   "name": "인테리어",
-   "kind": "인테리어·가구",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "연말 인테리어 도 합리적으로 ‘작게, 오래’…트리 장식에 지갑 안 연다",
-     "link": "https://www.khan.co.kr/article/202612191000001",
-     "t": "2026-12-19T10:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "KCC글라스가 짚은 인테리어 소비 트렌드 …“부분 시공 수요 4년 새 88% 증...",
-     "link": "https://www.donga.com/news/Economy/article/all/20261218/135224519/1",
-     "t": "2026-12-18T11:06:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "에이스침대 \"럭셔리 가구 '박스터’로 연말 인테리어 를\"",
-     "link": "https://www.hankyung.com/article/202612188327i",
-     "t": "2026-12-18T10:40:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "'구해줘! 홈즈' 낡은 외관 뒤 숨겨진 매력…서울 구축들 반전 인테리어",
-     "link": "http://enews.imbc.com/News/RetrieveNewsInfo/528524",
-     "t": "2026-12-18T09:12:00+09:00",
-     "by": "enews.imbc.com"
-    },
-    {
-     "title": "구해줘! 홈즈, 서울 구옥 반전 인테리어 공개",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303624",
-     "t": "2026-12-18T08:16:00+09:00",
-     "by": "topstarnews.net"
-    }
-   ]
-  },
-  {
    "name": "난방비",
    "kind": "생활비·절약",
    "count": 4,
@@ -309,6 +271,38 @@
    ]
   },
   {
+   "name": "인테리어",
+   "kind": "인테리어·가구",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "연말 인테리어 도 합리적으로 ‘작게, 오래’…트리 장식에 지갑 안 연다",
+     "link": "https://www.khan.co.kr/article/202612191000001",
+     "t": "2026-12-19T10:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "KCC글라스가 짚은 인테리어 소비 트렌드 …“부분 시공 수요 4년 새 88% 증...",
+     "link": "https://www.donga.com/news/Economy/article/all/20261218/135224519/1",
+     "t": "2026-12-18T11:06:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "에이스침대 \"럭셔리 가구 '박스터’로 연말 인테리어 를\"",
+     "link": "https://www.hankyung.com/article/202612188327i",
+     "t": "2026-12-18T10:40:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "'구해줘! 홈즈' 낡은 외관 뒤 숨겨진 매력…서울 구축들 반전 인테리어",
+     "link": "http://enews.imbc.com/News/RetrieveNewsInfo/528524",
+     "t": "2026-12-18T09:12:00+09:00",
+     "by": "enews.imbc.com"
+    }
+   ]
+  },
+  {
    "name": "관리비",
    "kind": "생활비·절약",
    "count": 3,
@@ -364,35 +358,6 @@
    ]
   },
   {
-   "name": "할인",
-   "kind": "생활비·절약",
-   "count": 3,
-   "angles": [
-    "절약",
-    "추천"
-   ],
-   "items": [
-    {
-     "title": "롯데하이마트, 난방 가전 할인 공세…집안 온기 잡는다",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318037",
-     "t": "2026-12-18T11:20:00+09:00",
-     "by": "straightnews.co.kr"
-    },
-    {
-     "title": "롯데하이마트, 겨울철 집 안 온기 지킬 난방 아이템 할인",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=162835",
-     "t": "2026-12-18T09:26:00+09:00",
-     "by": "smartbizn.com"
-    },
-    {
-     "title": "롯데하이마트, 히터부터 중문까지 할인…'겨울 난방 템' 총출동",
-     "link": "https://www.news1.kr/industry/distribution/6391037",
-     "t": "2026-12-18T08:26:00+09:00",
-     "by": "news1.kr"
-    }
-   ]
-  },
-  {
    "name": "가습기",
    "kind": "계절 살림",
    "count": 2,
@@ -409,6 +374,49 @@
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742758&ref=A",
      "t": "2026-12-18T16:59:00+09:00",
      "by": "kbs.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "동파",
+   "kind": "계절 살림",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "[기술브릿지] 지하 주차장 소방 스프링클러 ' 동파 방지밸브' 개발",
+     "link": "https://www.kmecnews.co.kr/news/articleView.html?idxno=53344",
+     "t": "2026-12-21T08:18:00+09:00",
+     "by": "kmecnews.co.kr"
+    },
+    {
+     "title": "서울 수도계량기 동파 예보, 최저기온과 지속기간 반영",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=425327",
+     "t": "2026-12-19T05:50:00+09:00",
+     "by": "vegannews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "할인",
+   "kind": "생활비·절약",
+   "count": 2,
+   "angles": [
+    "절약",
+    "추천"
+   ],
+   "items": [
+    {
+     "title": "롯데하이마트, 난방 가전 할인 공세…집안 온기 잡는다",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318037",
+     "t": "2026-12-18T11:20:00+09:00",
+     "by": "straightnews.co.kr"
+    },
+    {
+     "title": "롯데하이마트, 겨울철 집 안 온기 지킬 난방 아이템 할인",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=162835",
+     "t": "2026-12-18T09:26:00+09:00",
+     "by": "smartbizn.com"
     }
    ]
   },
@@ -484,20 +492,6 @@
      "link": "https://www.sportsseoul.com/news/read/1657577?ref=naver",
      "t": "2026-12-18T20:28:00+09:00",
      "by": "sportsseoul.com"
-    }
-   ]
-  },
-  {
-   "name": "동파",
-   "kind": "계절 살림",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "서울 수도계량기 동파 예보, 최저기온과 지속기간 반영",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=425327",
-     "t": "2026-12-19T05:50:00+09:00",
-     "by": "vegannews.co.kr"
     }
    ]
   },
@@ -652,30 +646,32 @@
    ]
   },
   {
-   "name": "세제",
-   "kind": "청소·세탁",
+   "name": "이사",
+   "kind": "정리·수납",
    "count": 1,
-   "angles": [],
+   "angles": [
+    "추천"
+   ],
    "items": [
     {
-     "title": "“기름 튀었네…” 앞치마 얼룩은 액체 세제로 먼저 손질",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=424647",
-     "t": "2026-12-18T08:24:00+09:00",
-     "by": "vegannews.co.kr"
+     "title": "LG전자 베스트샵, 내년 2월 1일까지 ‘엘라쇼' 실시... 신혼·이사·입주...",
+     "link": "https://www.gosiweek.com/article/1065576045136930",
+     "t": "2026-12-18T10:22:00+09:00",
+     "by": "gosiweek.com"
     }
    ]
   },
   {
-   "name": "얼룩",
-   "kind": "청소·세탁",
+   "name": "정리",
+   "kind": "정리·수납",
    "count": 1,
    "angles": [],
    "items": [
     {
-     "title": "“기름 튀었네…” 앞치마 얼룩은 액체 세제로 먼저 손질",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=424647",
-     "t": "2026-12-18T08:24:00+09:00",
-     "by": "vegannews.co.kr"
+     "title": "우리의 뇌는 정리 를 싫어할까요?",
+     "link": "https://www.abcn.kr/news/articleView.html?idxno=95824",
+     "t": "2026-12-21T06:00:00+09:00",
+     "by": "abcn.kr"
     }
    ]
   }

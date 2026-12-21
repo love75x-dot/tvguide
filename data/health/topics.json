@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:10:41.510027+09:00",
+ "updated": "2026-12-21T09:08:40.403766+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -43,9 +43,51 @@
    ]
   },
   {
+   "name": "독감",
+   "kind": "질환·증상",
+   "count": 18,
+   "angles": [
+    "에 좋은",
+    "부작용",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "독감 치료, 증상 발생 48시간 이내 권장…시간 지나도 진료 필요",
+     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=37104",
+     "t": "2026-12-21T09:00:00+09:00",
+     "by": "biotimes.co.kr"
+    },
+    {
+     "title": "'독감' 유행 장기화에 입원환자 증가… 고위험군 예방 접종 필요",
+     "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94474",
+     "t": "2026-12-21T00:02:00+09:00",
+     "by": "insnews.co.kr"
+    },
+    {
+     "title": "독감 한풀 꺾였지만… ‘취약’ 고령층 방심은 금물",
+     "link": "https://www.segye.com/newsView/20261220507592?OutUrl=naver",
+     "t": "2026-12-20T20:58:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "독감 중환자 치료의 새로운 논쟁…타미플루, 언제 써야 하나",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424614",
+     "t": "2026-12-20T08:36:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "[AI 10년 전 오늘] 초중고 '독감 환자' 역대 최대…조기 방학에 청소년 ...",
+     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251167",
+     "t": "2026-12-20T08:00:00+09:00",
+     "by": "sisunnews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "수면",
    "kind": "운동·생활",
-   "count": 23,
+   "count": 17,
    "angles": [
     "효능"
    ],
@@ -85,7 +127,7 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 18,
+   "count": 17,
    "angles": [
     "에 좋은",
     "부작용",
@@ -125,55 +167,25 @@
    ]
   },
   {
-   "name": "독감",
-   "kind": "질환·증상",
-   "count": 17,
-   "angles": [
-    "에 좋은",
-    "부작용",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "'독감' 유행 장기화에 입원환자 증가… 고위험군 예방 접종 필요",
-     "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94474",
-     "t": "2026-12-21T00:02:00+09:00",
-     "by": "insnews.co.kr"
-    },
-    {
-     "title": "독감 한풀 꺾였지만… ‘취약’ 고령층 방심은 금물",
-     "link": "https://www.segye.com/newsView/20261220507592?OutUrl=naver",
-     "t": "2026-12-20T20:58:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "독감 중환자 치료의 새로운 논쟁…타미플루, 언제 써야 하나",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424614",
-     "t": "2026-12-20T08:36:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "[AI 10년 전 오늘] 초중고 '독감 환자' 역대 최대…조기 방학에 청소년 ...",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251167",
-     "t": "2026-12-20T08:00:00+09:00",
-     "by": "sisunnews.co.kr"
-    },
-    {
-     "title": "독감 인 줄 알았더니 'RSV'…영유아 모세기관지염·고령층 폐렴으로 악화",
-     "link": "https://www.sportschosun.com/life/2026-12-19/202612190100110740008499",
-     "t": "2026-12-19T11:00:00+09:00",
-     "by": "sportschosun.com"
-    }
-   ]
-  },
-  {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 10,
+   "count": 11,
    "angles": [
     "부작용"
    ],
    "items": [
+    {
+     "title": "부천시, 내년 고혈압·당뇨병 환자 지원체계 개편",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097351",
+     "t": "2026-12-21T09:10:00+09:00",
+     "by": "shinailbo.co.kr"
+    },
+    {
+     "title": "약으로도 안 잡히는 '난치성 고혈압', 심혈관 사망 위험 더 높다",
+     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34337",
+     "t": "2026-12-21T09:00:00+09:00",
+     "by": "jhealthmedia.joins.com"
+    },
     {
      "title": "\"침묵의 살인자 고혈압, 방치하면 심뇌혈관질환 위험\"",
      "link": "https://dailymedi.com/news/news_view.php?wr_id=943878",
@@ -191,58 +203,6 @@
      "link": "https://www.kwnews.co.kr/article/20261220501068",
      "t": "2026-12-21T00:19:00+09:00",
      "by": "kwnews.co.kr"
-    },
-    {
-     "title": "겨울철 혈압 변동 주의…고혈압·고령자는 추위에 특히 조심",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01236566645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-20T09:09:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "겨울철 추위에 혈압 오를 수 있어…고혈압 환자 보온·혈압 확인해야",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01859766645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-19T10:20:00+09:00",
-     "by": "edaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 9,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "식후 바로 앉아 있으면 혈당 이 더 오른다, 10분 걷기의 힘",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853749",
-     "t": "2026-12-21T00:34:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "서울시민 걷기·건강생활실천율 10년 연속 1위",
-     "link": "https://www.sedaily.com/article/20128954?ref=naver",
-     "t": "2026-12-20T18:13:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "서울시민 걷기·건강생활실천율 10년 연속 1위...손목닥터 9988 효과",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125935",
-     "t": "2026-12-20T11:16:00+09:00",
-     "by": "bbsi.co.kr"
-    },
-    {
-     "title": "서울시민 건강생활실천율 10년 연속 1위… '금연·절주·걷기' 개선",
-     "link": "https://view.asiae.co.kr/article/2026122010094107525",
-     "t": "2026-12-20T11:15:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "걷기 vs 달리기, 체중 감량에 더 효과 적인 운동은?",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71600",
-     "t": "2026-12-20T11:00:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   },
@@ -294,6 +254,12 @@
    ],
    "items": [
     {
+     "title": "KT알파 쇼핑, '비에날씬 다이어트 유산균' 단독구성 특집방송… 350세트...",
+     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372464",
+     "t": "2026-12-21T08:20:00+09:00",
+     "by": "ftoday.co.kr"
+    },
+    {
      "title": "술 안 팔리는데 돈은 더 벌었네…○○○ 다이어트 때문? [주末머니]",
      "link": "https://view.asiae.co.kr/article/2026121718124099648",
      "t": "2026-12-20T08:37:00+09:00",
@@ -316,12 +282,6 @@
      "link": "https://www.newsis.com/view/NISX20261219_0003916005",
      "t": "2026-12-19T18:49:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "日 기업 ‘회의 다이어트 ’ 결과 놀라워라 [JAPAN NOW]",
-     "link": "https://www.mk.co.kr/article/12232062",
-     "t": "2026-12-18T21:01:00+09:00",
-     "by": "mk.co.kr"
     }
    ]
   },
@@ -367,9 +327,90 @@
    ]
   },
   {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 7,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "식후 바로 앉아 있으면 혈당 이 더 오른다, 10분 걷기의 힘",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853749",
+     "t": "2026-12-21T00:34:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "서울시민 걷기·건강생활실천율 10년 연속 1위",
+     "link": "https://www.sedaily.com/article/20128954?ref=naver",
+     "t": "2026-12-20T18:13:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "서울시민 걷기·건강생활실천율 10년 연속 1위...손목닥터 9988 효과",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125935",
+     "t": "2026-12-20T11:16:00+09:00",
+     "by": "bbsi.co.kr"
+    },
+    {
+     "title": "서울시민 건강생활실천율 10년 연속 1위… '금연·절주·걷기' 개선",
+     "link": "https://view.asiae.co.kr/article/2026122010094107525",
+     "t": "2026-12-20T11:15:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "걷기 vs 달리기, 체중 감량에 더 효과 적인 운동은?",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71600",
+     "t": "2026-12-20T11:00:00+09:00",
+     "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "[치매 명의가 밝히는 치매 예방 프로젝트] 날마다 뇌 훈련법",
+     "link": "https://www.ikunkang.com/news/articleView.html?idxno=51887",
+     "t": "2026-12-21T08:16:00+09:00",
+     "by": "ikunkang.com"
+    },
+    {
+     "title": "치매 환자, 암 발생 위험 43%↓···검진 빈도 차이만으론 설명 어려워",
+     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416478",
+     "t": "2026-12-21T06:06:00+09:00",
+     "by": "monews.co.kr"
+    },
+    {
+     "title": "어르신 치매 예방·관리 나선다…양천구, 맞춤형 인지건강 프로그램 운...",
+     "link": "https://biz.heraldcorp.com/article/10974912?ref=naver",
+     "t": "2026-12-20T08:43:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "인지기능만 챙기다 콩팥 놓친다…치매 환자가 꼭 경계할 급성 질환 [헬...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/17/20261217500292?wlog_tag3=naver",
+     "t": "2026-12-19T21:41:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "“치매 막으려면 뭐부터?”⋯30년 연구한 교수가 꼽은 위험 요인 1순위",
+     "link": "https://kormedi.com/?p=2927687",
+     "t": "2026-12-19T12:02:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "단백질",
    "kind": "영양제",
-   "count": 6,
+   "count": 5,
    "angles": [
     "에 좋은",
     "부작용",
@@ -449,89 +490,6 @@
    ]
   },
   {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "치매 환자, 암 발생 위험 43%↓···검진 빈도 차이만으론 설명 어려워",
-     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416478",
-     "t": "2026-12-21T06:06:00+09:00",
-     "by": "monews.co.kr"
-    },
-    {
-     "title": "어르신 치매 예방·관리 나선다…양천구, 맞춤형 인지건강 프로그램 운...",
-     "link": "https://biz.heraldcorp.com/article/10974912?ref=naver",
-     "t": "2026-12-20T08:43:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "인지기능만 챙기다 콩팥 놓친다…치매 환자가 꼭 경계할 급성 질환 [헬...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/17/20261217500292?wlog_tag3=naver",
-     "t": "2026-12-19T21:41:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "“치매 막으려면 뭐부터?”⋯30년 연구한 교수가 꼽은 위험 요인 1순위",
-     "link": "https://kormedi.com/?p=2927687",
-     "t": "2026-12-19T12:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "체성분 데이터로 치매 선별·부상 예방까지, '인바디라이크' 1기 6개사 ...",
-     "link": "https://platum.kr/archives/301613",
-     "t": "2026-12-18T10:52:00+09:00",
-     "by": "platum.kr"
-    }
-   ]
-  },
-  {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "먹는 법",
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "“콜레스테롤 높으면 꼭 드세요”…혈관 건강에 좋은 음식 5가지",
-     "link": "https://kormedi.com/?p=2927639",
-     "t": "2026-12-21T07:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "[Health&] ‘좋은 콜레스테롤’ HDL 수치 높으면 고혈압 발병 위험 더 낮...",
-     "link": "https://www.joongang.co.kr/article/25489307",
-     "t": "2026-12-21T05:30:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "토론토대 연구 팀 \"일반 우유 매일 섭취 해도 체중·콜레스테롤 유의한 증...",
-     "link": "https://www.hankyung.com/article/202612188405O",
-     "t": "2026-12-18T11:54:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "'우유·유제품 섭취 늘렸더니' 콜레스테롤 유의한 증가 없이 영양 소 섭...",
-     "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32823",
-     "t": "2026-12-18T11:00:00+09:00",
-     "by": "thebilliards.kr"
-    },
-    {
-     "title": "운동 후 15분 사우나, 운동 만 할 때보다 LDL 콜레스테롤 더 낮아져",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632403",
-     "t": "2026-12-18T08:30:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "우울증",
    "kind": "질환·증상",
    "count": 4,
@@ -601,6 +559,42 @@
    ]
   },
   {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "먹는 법",
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "“콜레스테롤 높으면 꼭 드세요”…혈관 건강에 좋은 음식 5가지",
+     "link": "https://kormedi.com/?p=2927639",
+     "t": "2026-12-21T07:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "[Health&] ‘좋은 콜레스테롤’ HDL 수치 높으면 고혈압 발병 위험 더 낮...",
+     "link": "https://www.joongang.co.kr/article/25489307",
+     "t": "2026-12-21T05:30:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "토론토대 연구 팀 \"일반 우유 매일 섭취 해도 체중·콜레스테롤 유의한 증...",
+     "link": "https://www.hankyung.com/article/202612188405O",
+     "t": "2026-12-18T11:54:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "'우유·유제품 섭취 늘렸더니' 콜레스테롤 유의한 증가 없이 영양 소 섭...",
+     "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32823",
+     "t": "2026-12-18T11:00:00+09:00",
+     "by": "thebilliards.kr"
+    }
+   ]
+  },
+  {
    "name": "대장암",
    "kind": "질환·증상",
    "count": 3,
@@ -623,34 +617,6 @@
      "link": "https://weekly.khan.co.kr/article/202612182230011",
      "t": "2026-12-18T22:30:00+09:00",
      "by": "weekly.khan.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "사우나",
-   "kind": "운동·생활",
-   "count": 3,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "“주말인데 목욕탕 가볼까”…‘사우나 30분’의 효과",
-     "link": "https://www.newsis.com/view/NISX20261218_0003915570",
-     "t": "2026-12-20T18:01:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "어제 술 마셨다면 오늘 사우나는 금물…혈압 뚝·심장 부담 [헬스픽]",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/20/20261220500074?wlog_tag3=naver",
-     "t": "2026-12-20T16:26:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "운동 후 15분 사우나, 운동 만 할 때보다 LDL 콜레스테롤 더 낮아져",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632403",
-     "t": "2026-12-18T08:30:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -715,6 +681,28 @@
    ]
   },
   {
+   "name": "사우나",
+   "kind": "운동·생활",
+   "count": 2,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "“주말인데 목욕탕 가볼까”…‘사우나 30분’의 효과",
+     "link": "https://www.newsis.com/view/NISX20261218_0003915570",
+     "t": "2026-12-20T18:01:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "어제 술 마셨다면 오늘 사우나는 금물…혈압 뚝·심장 부담 [헬스픽]",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/20/20261220500074?wlog_tag3=naver",
+     "t": "2026-12-20T16:26:00+09:00",
+     "by": "seoul.co.kr"
+    }
+   ]
+  },
+  {
    "name": "위암",
    "kind": "질환·증상",
    "count": 2,
@@ -754,6 +742,26 @@
      "link": "https://www.khan.co.kr/article/202612190900015",
      "t": "2026-12-19T09:00:00+09:00",
      "by": "khan.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "KT알파 쇼핑, '비에날씬 다이어트 유산균' 단독구성 특집방송… 350세트...",
+     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372464",
+     "t": "2026-12-21T08:20:00+09:00",
+     "by": "ftoday.co.kr"
+    },
+    {
+     "title": "[한스푼 똑똑] hy가 만든 화장품, 유산균 기술은 어떻게 담겼나",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895922",
+     "t": "2026-12-18T11:32:00+09:00",
+     "by": "hansbiz.co.kr"
     }
    ]
   },
@@ -843,6 +851,20 @@
    ]
   },
   {
+   "name": "고등어",
+   "kind": "식품·제철",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "혈관 늙으면 없던 당뇨병도 생긴다… 낫토·고등어 먹고, 운동하세요",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802013.html",
+     "t": "2026-12-21T09:01:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "고지혈증",
    "kind": "질환·증상",
    "count": 1,
@@ -853,34 +875,6 @@
      "link": "http://aftertherain.kr/sub/contents/view.php?seq=98624",
      "t": "2026-12-19T00:00:00+09:00",
      "by": "aftertherain.kr"
-    }
-   ]
-  },
-  {
-   "name": "관절염",
-   "kind": "질환·증상",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "연세사랑병원, 무릎 관절염 치료에 관절 기능 평가 강조",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=270436",
-     "t": "2026-12-18T12:08:00+09:00",
-     "by": "finomy.com"
-    }
-   ]
-  },
-  {
-   "name": "김치",
-   "kind": "식품·제철",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "겉절이 vs 묵은지… 혈당 걱정인 사람이 먹어야 할 김치는",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802212.html",
-     "t": "2026-12-19T11:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   }

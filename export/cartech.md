@@ -1,36 +1,36 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-21 08:10 (한국 시간)
+갱신: 2026-12-21 09:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **LG이노텍** (언론사 44곳)
+1. **LG이노텍** (언론사 40곳)
+   - LG이노텍, 휴머노이드 '눈과 손' 만든다…로봇용 센싱 기술 첫선 https://www.epnc.co.kr/news/articleView.html?idxno=411486
    - LG이노텍, CES서 센서 통합 모듈 첫선…장외 주행 시연 https://www.financialpost.co.kr/news/articleView.html?idxno=307779
    - 피지컬 AI 도전장 내민 LG이노텍… CES에서 로봇 혁신 기술 대거 공개 https://www.segye.com/newsView/20261220508881?OutUrl=naver
-   - LG이노텍, 차량용 카메라 기술 로봇으로 확장… 피지컬 AI 사업 확대 https://www.s-journal.co.kr/news/articleView.html?idxno=46558
 2. **현대차** (언론사 34곳)
-   - [이영기 칼럼] 경첩 하나로 읽는 현대차 의 제조 혁신 http://www.thevaluenews.co.kr/news/view.php?idx=204478
-   - [2027 전망]⑦ 中 공세 맞선 현대차·기아… 신차 ·보조금으로 반격 https://www.ceoscoredaily.com/page/view/2026121615461357021
-   - 중국차, 피지컬AI 패권 도전…표준 100개 추진과 현대차 경쟁 https://www.g-enews.com/view.php?ud=2026122022084547082bd56fbc3c_1
-3. **자율주행** (언론사 28곳)
-   - [핀포인트] [포티투닷] 증자 실탄 받는 박민우, 자율주행 숙제 https://news.dealsitetv.com/articles/179980
-   - [더벨][2027 현대차 프리뷰] 정의선의 '2년 시계' 첫해…자율주행 반격 ... https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612161725063240101059
-   - 테슬라·중국 전기차 74.9% 장악…현대차그룹, LFP·자율주행 투트랙·ER... https://www.financialpost.co.kr/news/articleView.html?idxno=307804
-4. **전기차** (언론사 27곳)
-   - 화웨이·JAC 고급 전기차 '마에스트로 V800' 브레이크 결함…2만5천대 리... https://www.jemin.com/news/articleView.html?idxno=853775
-   - 가로등형 전기차 충전기, 굴착 줄이는 조건 https://www.vegannews.co.kr/news/article.html?no=426799
-   - 브레이크 페달 툭 부러지더니… 中, 고급 전기차 2만5천대 리콜 https://www.kmib.co.kr/article/20261221500039
-5. **사이버트럭** (언론사 16곳)
-   - 테슬라 사이버트럭의 반전…생산 중단 발표 후 중고차 가격 21%↑ https://www.news1.kr/world/usa-canada/6392831
-   - 생산 중단 결정에 귀한 몸 된 테슬라 '사이버트럭' https://biz.sbs.co.kr/article_hub/20000353924?division=NAVER
-   - 테슬라 사이버트럭 단종 계획에 제동 걸리나…머스크, 생산 지속 가능성... https://www.jemin.com/news/articleView.html?idxno=853582
-6. **중기부** (언론사 16곳)
-   - 중기부 직원 AI안경 직접 체험 https://www.naeil.com/news/read/613043?ref=naver
-   - 중기부 AI 안경 체험, 촬영·녹음 금지에 사무실 밖 반출도 불가…내년... https://www.wikitree.co.kr/articles/1184873
-   - 중기부 직원들 스마트안경 직접 착용…“세상 바뀌는 흐름 체험 필요” https://www.busan.com/view/busan/view.php?code=2026122016145152710
+   - 휠체어 타고 광역버스 오른다… 현대차, 1130km 달리는 수소버스 출시 https://www.wikitree.co.kr/articles/1184927
+   - 울산시-현대차, 자율주행 ·피지컬AI 등 4대 미래산업 협력 논의 https://www.news1.kr/local/ulsan/6393209
+   - 한 번 충전에 1130km…현대차, 수소 저상 광역버스 국내 최초 출시 https://www.edaily.co.kr/News/Read?newsId=01580966645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+3. **자율주행** (언론사 24곳)
+   - 울산시-현대차, 자율주행 ·피지컬AI 등 4대 미래산업 협력 논의 https://www.news1.kr/local/ulsan/6393209
+   - 울산시·현대차 뭉친다…' 자율주행 ·AI' 등 4대 분야 논의 https://www.newsis.com/view/NISX20261220_0003916637
+   - 울산시·현대차, 자율주행 ·피지컬 AI 등 4대 분야 협력 논의 https://www.yna.co.kr/view/AKR20261220028300057?input=1195m
+4. **전기차** (언론사 23곳)
+   - “英서 순수 전기차 1만대 판매 돌파”..렉서스, 멀티 패스웨이 전략으... https://www.dailycar.co.kr/content/news.html?type=view&autoId=63511
+   - "2억원짜리 차 맞아?"…中 고급 전기차, '브레이크 결함'에 2만5000대 리... https://view.asiae.co.kr/article/2026122108242822680
+   - 유진투자證 "내년 K배터리, 최고의 투자처…美 전기차 반등에 BESS까지 ... https://www.etoday.co.kr/news/view/2663178
+5. **광역버스** (언론사 17곳)
+   - 휠체어 타고 광역버스 오른다… 현대차, 1130km 달리는 수소버스 출시 https://www.wikitree.co.kr/articles/1184927
+   - 현대 차, 국내 첫 수소전기 저상 광역버스 출시 ...1회 충전 최대 1130km https://www.m-i.kr/news/articleView.html?idxno=2033266
+   - 한 번 충전에 1130km…현대차, 수소 저상 광역버스 국내 최초 출시 https://www.edaily.co.kr/News/Read?newsId=01580966645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+6. **자율차 표준화** (언론사 9곳)
+   - 한미, '커넥티드 자율차 표준화 공동 로드맵' 발간 https://www.todayenergy.kr/news/articleView.html?idxno=307268
+   - 한미 자율차 표준화 협력…5년 로드맵 마련 https://www.busan.com/view/busan/view.php?code=2026122015111845132
+   - 한미, 커넥티드 자율차 표준화 협력…북미 시장 진출 기반 강화 https://www.g-enews.com/view.php?ud=202612201338581070112616b072_1
 
 ## 지금 화제인 차
 - **싼타페** 기사 18건 · 사전계약
 - **사이버트럭** 기사 17건 · 중고차 시세
+- **GV90** 기사 7건 · 중고차 시세
 - **스포티지** 기사 7건
-- **GV90** 기사 5건 · 중고차 시세
 - **팰리세이드** 기사 3건 · 중고차 시세, 가격 인하
 - **셀토스** 기사 3건
 - **쏘렌토** 기사 3건
@@ -48,71 +48,71 @@
    - “배달 OK, 오토바이 NO”… ‘아파트 출입 전쟁’ 묘수 찾기 https://www.seoul.co.kr/news/economy/2026/12/21/20261221032001?wlog_tag3=naver
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 57곳)
-   - 보안 지키려 만든 AI가 해킹 현실로...글로벌 금융권 비상 http://www.joseilbo.com/news/news_read.php?uid=582245&class=18&grp=
-   - 개인정보 유출 신고 3배 넘어… 해킹 처벌 두 배 강화 추진 https://www.dailyt.co.kr/article/view/dlt202612200003
-   - 보안 점검용 中 AI 도구가 해킹 무기로…“60개국 290여 기관 공격” https://www.hankookilbo.com/news/article/A2026122107270004314?did=NA
-2. **개인정보 유출** (언론사 28곳)
-   - 개인정보 유출 신고 3배 넘어… 해킹 처벌 두 배 강화 추진 https://www.dailyt.co.kr/article/view/dlt202612200003
-   - 한수원, 임직원 개인정보 유출...“원전 제어망 피해 없어” https://www.m-economynews.com/news/article.html?no=74635
-   - 한수원 해킹 으로 직원 1만7천명 개인정보 유출 http://www.yonhapnewstv.co.kr/news/MYH20261221053202aWt
-3. **반도체** (언론사 29곳)
-   - 한양대 최창환 교수팀, 반도체 문턱전압 제어 ‘무부피 쌍극자 반전’ ... https://www.kmib.co.kr/article/20261221500101
-   - [김대호 진단] 미국 반도체 수출규제 3법... 삼전닉스 정조준? https://www.g-enews.com/view.php?ud=202612210808468098906806b77b_1
-   - [2026 10대 뉴스] 수출 1조달러 시대···반도체 호황에 가려진 양극화 https://www.seoulfn.com/news/articleView.html?idxno=645986
-4. **보안** (언론사 18곳)
-   - 보안 지키려 만든 AI가 해킹 현실로...글로벌 금융권 비상 http://www.joseilbo.com/news/news_read.php?uid=582245&class=18&grp=
-   - 보안 점검용 中 AI 도구가 해킹 무기로…“60개국 290여 기관 공격” https://www.hankookilbo.com/news/article/A2026122107270004314?did=NA
-   - 보안 점검용이던 AI도구 '아르텍스', 전세계 해킹 주무기로 변신 https://www.tfmedia.co.kr/news/article.html?no=209903
-5. **그램 프로** (언론사 9곳)
-   - 16형 노트북 '1kg의 벽' 깼다…CES서 'LG 그램 프로 AI 2027' 공개 https://www.apnews.kr/news/articleView.html?idxno=3054416
-   - LG전자, 16형 노트북 '1kg 벽' 깼다… 990g 그램 프로 CES서 공개 http://www.biztribune.co.kr/news/articleView.html?idxno=364749
-   - [CES 2027] LG전자, 990g 초경량 16형 대화면 '2027 LG 그램 프로' 공개 http://www.efnews.co.kr/news/articleView.html?idxno=134946
-6. **수출통제** (언론사 13곳)
-   - 美상원,中 첨단 AI칩 접근 저지 위한 수출통제 강화법 통과 https://www.getnews.co.kr/news/articleView.html?idxno=891395
-   - 美 상원, AI 수출통제 '묶음 법안' 통과 http://www.choicenews.co.kr/news/articleView.html?idxno=174186
-   - 美 상원, 대중 AI칩·장비 수출통제 패키지 만장일치 통과…하원 표결로 https://www.jemin.com/news/articleView.html?idxno=853780
+1. **해킹** (언론사 49곳)
+   - [김승주 교수 칼럼] AI 해킹의 시대, 우리 전자정부도 프로그래밍 언어... https://www.dailysecu.com/news/articleView.html?idxno=210386
+   - 프랑스 금융기관 보안 망 뚫려…"해킹 피해액 2억 2000만 유로" https://www.dailian.co.kr/news/view/1729598/?sc=Naver
+   - 소노스테이션 해킹 에 그룹 보안관리 초비상···서준혁 회장 위기 대응... https://www.the-today.com/news/articleView.html?idxno=95486
+2. **한수원** (언론사 32곳)
+   - 한수원도 뚫렸다…국가 핵심시설 사이버보안 비상 http://www.4th.kr/news/articleView.html?idxno=2124547
+   - 한수원 1만7천명·산업인력공단 8만명 개인정보 유출 …공공기관 해킹 잇... https://www.dailysecu.com/news/articleView.html?idxno=210385
+   - 원전 운영 한수원도 뚫렸다…AI 해킹 넉 달 새 91배 https://news.tvchosun.com/site/data/html_dir/2026/12/21/2026122190040.html
+3. **삼성전자** (언론사 22곳)
+   - 삼성전자, 올해 영업익 70% D램서 번다...HBM은 미래 수익성 방어 카드 https://www.joongangenews.com/news/articleView.html?idxno=572430
+   - 삼성전자, 'TV의 다음 시대' 연다…'더 퍼스트 룩 2027' 티저 공개 https://www.ddaily.co.kr/page/view/2026122108311769394
+   - 삼성전자, '더 퍼스트 룩 2027' 앞두고 'TV 혁신' 예고 영상 공개 http://www.whitepaper.co.kr/news/articleView.html?idxno=269898
+4. **반도체** (언론사 26곳)
+   - 중국, 車· 반도체 ·휴머노이드 융합 '가속'...한국 기업들도 대응해야 http://www.choicenews.co.kr/news/articleView.html?idxno=174190
+   - 美 상원, 대중 반도체 규제안 가결⋯삼성·SK도 영향권 http://www.inews24.com/view/9990140
+   - [30대 기업 결산] [삼성] 이재용의 '현장 지도'… 반도체 서 출발해 로봇·... https://www.topdaily.kr/articles/113537
+5. **보안** (언론사 24곳)
+   - 에버스핀, 병원·제약사 웹 보안 무상 PoC 지원 https://www.cstimes.com/news/articleView.html?idxno=732702
+   - 사티아 나델라 MS CEO "AI 발전에 보안 균형 붕괴…방어체계 근본부터 바... https://zdnet.co.kr/view/?no=20261221085323
+   - 에버스핀, 전국 병원·제약사 대상 웹 보안 무상 기술검증 지원 http://www.beyondpost.co.kr/view.php?ud=20261221085952521846a9e4dd7f_30
+6. **시대** (언론사 18곳)
+   - [김승주 교수 칼럼] AI 해킹의 시대, 우리 전자정부도 프로그래밍 언어... https://www.dailysecu.com/news/articleView.html?idxno=210386
+   - 삼성전자, 'TV의 다음 시대' 연다…'더 퍼스트 룩 2027' 티저 공개 https://www.ddaily.co.kr/page/view/2026122108311769394
+   - AI 에이전트가 스스로 찾아와 가입하는 시대… 엑스보스가 연 'B2A2C' http://www.newsroad.co.kr/news/articleView.html?idxno=69918
 
 ## 최근 자동차·오토바이 소식
-- 중고차 시장으로 몰려오는 완성차들… 르노 '리뉴'에 KG '케이카'까지 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=515786
-- 삼성證 "현대모비스, 램프 매각에 주주환원·실적 개선 기대…목표가↑... (newsis.com) https://www.newsis.com/view/NISX20261221_0003916724
-- 중기부 직원 AI안경 직접 체험 (naeil.com) https://www.naeil.com/news/read/613043?ref=naver
-- [현대차그룹 임원 인사] 커진 조급합, 수익성 방어 '역풍'…국내사업본... (dealsite.co.kr) https://dealsite.co.kr/articles/174568
-- UNIST, 전고체전지 저압 충·방전 효율 10배 높였다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01348086645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- [핀포인트] [포티투닷] 증자 실탄 받는 박민우, 자율주행 숙제 (dealsitetv.com) https://news.dealsitetv.com/articles/179980
-- 북미 공급망의 재편은 한국 기업에 기회인가, 위기인가? (taxtimes.co.kr) https://www.taxtimes.co.kr/news/article.html?no=278328
-- 미국 금리 재인상…한국 경제, 반도체 수출·환율이 관건 (dailyt.co.kr) https://www.dailyt.co.kr/article/view/dlt202612200002
-- [2026결산/중후장대] 전쟁에 관세까지…격변의 한 해 보낸 K-산업 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026121400503390369
-- 1935년 영국 들판의 '초록 점' 6G로 부활하다…퀄컴의 제안은? (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761508
-- [전국 주요 신문 사설](21일 조간) (yna.co.kr) https://www.yna.co.kr/view/AKR20261221010300011?input=1195m
-- [TECH한주] AI 단가는 떨어지는데 청구서는 불어난다, '추론 효율'로 판... (epnc.co.kr) https://www.epnc.co.kr/news/articleView.html?idxno=411475
-- [분석] 10개 그룹 임원 인사에 담긴 2027년 경영 전략 (datasom.co.kr) https://www.datasom.co.kr/news/articleView.html?idxno=211375
-- [2026 10대 뉴스] 수출 1조달러 시대···반도체 호황에 가려진 양극화 (seoulfn.com) https://www.seoulfn.com/news/articleView.html?idxno=645986
-- 이 대통령, 5박 9일 순방 마치고 귀국… 통상·방위비 압박과 탄핵 정국... (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=157690
-- 세계 각국서 '철의 장벽'…K철강 '수출·내수·탈탄소' 숙제 (fnnews.com) https://www.fnnews.com/news/202612181610285852
-- ‘반도체·로봇부터 일하는 AI까지’…2027년 주목할 AI 트렌드 5가지 [... (joongang.co.kr) https://www.joongang.co.kr/article/25489325
-- 'G90 시대' 저물고 'GV90' 뜬다…이재용 '1호 계약'으로 본 재계 '회장님... (greened.kr) https://www.greened.kr/news/articleView.html?idxno=358037
-- 좋은사람들, 트위니 투자 안목 빛났다…회생 졸업 후 첫 투자 '순항' (dealsite.co.kr) https://dealsite.co.kr/articles/174891
-- 하나은행- 현대 차-기아-한국무역보험공사, 자동차 산업 해외 동반진출 금... (rcast.co.kr) https://www.rcast.co.kr/news/articleView.html?idxno=32373
+- 휠체어 타고 광역버스 오른다… 현대차, 1130km 달리는 수소버스 출시 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184927
+- 현대 차, 국내 첫 수소전기 저상 광역버스 출시 ...1회 충전 최대 1130km (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2033266
+- 케이엔알시스템, 아마존로보틱스에 로봇용 액추에이터 시험기 8대 공급 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=202612210904147761be44c0aacd_30
+- [속보] 12월 1~20일 수출 789억 달러 ‘역대 최대’…반도체 비중 49.8% (sedaily.com) https://www.sedaily.com/article/20129055?ref=naver
+- 12월 1~20일 수출 83.5% 급증한 789억弗 '역대 최대'…반도체 393억 달러 (ajunews.com) https://www.ajunews.com/view/20261221090454142
+- 울산시-현대차, 자율주행 ·피지컬AI 등 4대 미래산업 협력 논의 (news1.kr) https://www.news1.kr/local/ulsan/6393209
+- "차량 구매부터 금융까지 한 번에"…벤츠, 디지털 판매·금융 통합 가속 (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=603116
+- [시승] 거대한 SUV가 이렇게 부드러울 수 있을까…벤츠 GLS, 플래그십의... (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=603111
+- '놀이전쟁' 한국 첫 우주인 이소연 출격 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612210126
+- 한 번 충전에 1130km…현대차, 수소 저상 광역버스 국내 최초 출시 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01580966645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 울산시·현대차 뭉친다…' 자율주행 ·AI' 등 4대 분야 논의 (newsis.com) https://www.newsis.com/view/NISX20261220_0003916637
+- 현대차, 국내 첫 수소전기 저상 광역버스 출시 …최대 1130㎞ 주행 (news1.kr) https://www.news1.kr/industry/auto-industry/6393191
+- "1회 충전 최대 1130km 주행"... 현대 차, '일렉시티 수소전기 광역버스' 출... (fnnews.com) https://www.fnnews.com/news/202612210851381729
+- '한국형 GPS' 국제표준화 시동…항법 주권에 '고삐' (newstomato.com) http://www.newstomato.com/ReadNews.aspx?no=1324873&inflow=N
+- XYZ로보틱스·LX판토스, 물류센터 마지막 난제 '까대기' 자동화 해법 찾... (klnews.co.kr) https://www.klnews.co.kr/news/articleView.html?idxno=324160
+- “한 번 충전에 최대 1130km”… 현대 차, 국내 첫 수소전기 저상 광역버스... (dailian.co.kr) https://www.dailian.co.kr/news/view/1729641/?sc=Naver
+- 현대 차, 국내 첫 저상 수소 광역버스 선봬…최대 1130㎞ 주행 (ajunews.com) https://www.ajunews.com/view/20261221085759084
+- LG이노텍, 휴머노이드 '눈과 손' 만든다…로봇용 센싱 기술 첫선 (epnc.co.kr) https://www.epnc.co.kr/news/articleView.html?idxno=411486
+- 대구 AX혁신기술개발사업단 초대 단장에 박철순 (sedaily.com) https://www.sedaily.com/article/20129045?ref=naver
+- 140년 역사는 기본 사양, 벤츠 GLB 일렉트릭 [타봤어요] (economist.co.kr) https://economist.co.kr/article/view/ecn202612180033
 
 ## 최근 IT 소식
-- HBM 열풍에도 실적 효자는 범용 D램... 삼성·SK의 다음 승부처는 (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=162978
-- SKT “크리스마스부터 연말까지 에이닷올”…멤버십 혜택 늘렸다 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10975414?ref=naver
-- 대화가 곧 이야기가 된다…보이스루, AI 캐릭터챗 '매들랭' 한국·일본 ... (epnc.co.kr) https://www.epnc.co.kr/news/articleView.html?idxno=411478
-- 제조 AI 플랫폼 앞세운 인터엑스, 코스닥 입성[오늘상장] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01410406645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 파리바게뜨, 크리스마스 케이크 최대 50% 할인 매장 프로모션 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=791252
-- [경제소설] 얭키본드 (monthly.chosun.com) https://monthly.chosun.com/news/articleView.html?idxno=72353
-- 한양대 최창환 교수팀, 반도체 문턱전압 제어 ‘무부피 쌍극자 반전’ ... (kmib.co.kr) https://www.kmib.co.kr/article/20261221500101
-- "함께 키우자"…28년 만에 부활한 '금 모으기 운동'? (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008901842&plink=ORI&cooper=NAVER
-- 국세청 'AI비서 대리전화' 골머리…한 달 새 '395건→1475건' 급증 (sejungilbo.com) https://www.sejungilbo.com/news/articleView.html?idxno=61631
-- 美상원,中 첨단 AI칩 접근 저지 위한 수출통제 강화법 통과 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=891395
-- 스타크에이아이, '스타클래스'로 '모두의 창업' 2라운드 진출 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=896400
-- [미국 특징주] 보잉 777X 데뷔 또 안갯속…고객사 내년 운항 제외 방침 (newspim.com) https://www.newspim.com/news/view/20261221000048
-- 나델라 MS CEO "AI가 사이버 공격 문턱 낮춰…방어 측에 최첨단 AI 먼저 ... (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122108114617356
-- [김대호 진단] 미국 반도체 수출규제 3법... 삼전닉스 정조준? (g-enews.com) https://www.g-enews.com/view.php?ud=202612210808468098906806b77b_1
-- 한국후지필름, 출시 40주년 '퀵스냅' 신제품 2종 출시 (ajunews.com) https://www.ajunews.com/view/20261221080630932
-- 보이스루, 여성향 AI 캐릭터챗 매들랭 한일 동시 출시 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=896397
-- KB증권, '스마트앱어워드 2026' 아이어워즈 특별대상 수상 外 (rcast.co.kr) https://www.rcast.co.kr/news/articleView.html?idxno=32374
-- 준오헤어 홈페이지 고객정보 유출…이름·연락처·주문내역 포함 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5097181
-- 상장 무산된 현대엔지니어링, '현대차 공장·전력' 완수에 생존 달렸다 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=725303
-- 샤오미, 필리핀에 수백 곳 매장 있는데도 첫 직영점 열었다…운영권 직... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184905
+- LG 그램 프로 2027, 16인치 무게 990g (fntimes.com) https://www.fntimes.com/html/view.php?ud=2026122109071933567de3572ddd_18
+- IP 확장한 에피드 게임 즈, 2027년 '트릭컬 파티마' 검증 본격화 (gamevu.co.kr) https://www.gamevu.co.kr/news/articleView.html?idxno=63361
+- 연료비 뛰는데 전기료 동결⋯한전 210조 부채 부담 가중[종합] (etoday.co.kr) https://www.etoday.co.kr/news/view/2663218
+- [2027 사이버대 특집]공학도 출신 아동교육자, 한양사이버대서 답을 찾... (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261216500268
+- 수어 통역 화면만 확대하는 TV, 모델별 지원 확인 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=426865
+- [조간브리핑] AI가 바꿀 2027년, 주목해야 할 5가지 기술 (hellodd.com) http://www.hellodd.com/news/articleView.html?idxno=114311
+- 삼성전자, 올해 영업익 70% D램서 번다...HBM은 미래 수익성 방어 카드 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=572430
+- SKT, 연말 외식·여행·전시 혜택 한자리에 (seoultimes.news) https://www.seoultimes.news/news/article.html?no=2000103779
+- TCL, NXTPAPER 기술 적용한 12.2인치 태블릿 국내 출시 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=20261221090336606146a9e4dd7f_30
+- “지씨지놈, 산전검사 日 진출 기대…美 췌장암 검사도 주목” [Why 바이... (sedaily.com) https://www.sedaily.com/article/20129052?ref=naver
+- 에버스핀, 병원·제약사 웹 보안 무상 PoC 지원 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=732702
+- [김승주 교수 칼럼] AI 해킹의 시대, 우리 전자정부도 프로그래밍 언어... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210386
+- 사티아 나델라 MS CEO "AI 발전에 보안 균형 붕괴…방어체계 근본부터 바... (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261221085323
+- TCL, 12.2인치 태블릿 'TAB A1 Plus NXTPAPER' 국내 출시 (newspim.com) https://www.newspim.com/news/view/20261221000125
+- 삼성전자, 'TV의 다음 시대' 연다…'더 퍼스트 룩 2027' 티저 공개 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122108311769394
+- 40년 된 일회용 필름카메라의 새 쓰임… 한국후지필름, 물속 찍는 '퀵스... (kr.aving.net) https://kr.aving.net/news/articleView.html?idxno=1818389
+- 셀바스헬스케어, 체성분 분석기 신제품 2종 출시 (newspim.com) https://www.newspim.com/news/view/20261221000126
+- 리비안 전기차 R2에 유튜브 들어온다…구글 캐스트는 추후 지원 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=724041
+- [격변 2026] 야구는 티빙, 축구는 쿠팡…공짜로 보던 스포츠는 옛말 (dailian.co.kr) https://www.dailian.co.kr/news/view/1729404/?sc=Naver
+- [서학개미 레이더] 앤트로픽 시총 2조 달러…‘사전학습’ 지원 막는다 (coinreaders.com) http://coinreaders.com/280146

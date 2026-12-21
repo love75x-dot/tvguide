@@ -1,81 +1,82 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-21 08:10 (한국 시간)
+갱신: 2026-12-21 09:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 28곳)
-   - GTX-C 왕십리역 지상 대합실 논란…성동구·주민, 지하화 한목소리 https://www.ppss.kr/news/articleView.html?idxno=327689
-   - 복기왕 의원, 철도 중심 ‘한 시간 생활권’ 지역균형발전 해법 모색 http://www.breaknews.com/1262010
-   - [기획] 고흥군 '인구 10만' 정조준...우주·교통·기본소득 '삼각 엔진' ... https://www.newspim.com/news/view/20261220000192
-2. **부동산 호재** (언론사 7곳)
-   - [절세톡톡] 재개발 지역 상가가 입주권이 되는 경우 https://www.sejungilbo.com/news/articleView.html?idxno=61608
-   - [ 개발 이슈]인천 신포동, 수십 년 침체 깨고 날개 달다… 역세권 활성화... https://biz.heraldcorp.com/article/10975364?ref=naver
-   - 한국자산신탁, 신규 수주 절반 이상 정비사업…광명 재건축 으로 사업축... https://www.socialvalue.kr/news/view/1065596874392387
-3. **정책브리핑** (언론사 7곳)
-   - 중기부 직원들, 자율주행체험(FSD) 이어 AI안경 직접 써 본다 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794618&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=
-   - 버려지는 플라스틱을 고품질 원료로… 순환경제 규제특례 참여기업 모집 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794617&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=
-   - 공간정보산업, 데이터·SW 날개 달고 '내실 성장' https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794616&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 26곳)
-   - 통폐합 협조하면 1인당 무려 480만원…공공기관 직원들에게 특별 수당 준... https://www.wikitree.co.kr/articles/1184904
-   - 정부 "통폐합 공공기관 직원에 2년간 총 480만 원 특별 수당 " https://www.busan.com/view/busan/view.php?code=2026122107354866353
-   - [속보] 정부, 통폐합 공공기관 직원에 특별 수당 480만원 지급 https://www.seoul.co.kr/news/politics/2026/12/21/20261221500012?wlog_tag3=naver
-5. **코스피** (언론사 18곳)
-   - “이달 9조 팔아치운 외국인 돌아올까”… 코스피 산타랠리, 이번주 분수... https://www.mk.co.kr/article/12238888
-   - [오늘의 투자전략] 美 증시보다 덜 오른 코스피⋯“연말 회복세 이어갈... https://www.etoday.co.kr/news/view/2663155
-   - [ 코스피 ·코스닥, 대우건설 SK네트웍스 현대로템 삼성물산 HS화성 현대... https://www.public25.com/news/articleView.html?idxno=60559
-6. **연말** (언론사 18곳)
-   - [오늘의 투자전략] 美 증시보다 덜 오른 코스피⋯“연말 회복세 이어갈... https://www.etoday.co.kr/news/view/2663155
-   - [모닝 리포트] " 코스피 , 연말 관망세 속 회복세 지속" https://www.newspim.com/news/view/20261221000039
-   - 실손보험 8∼9%대 인상 유력···자동차보험, '연말 손해율' 분수령 https://www.smartbizn.com/news/articleView.html?idxno=162974
-7. **반도체** (언론사 16곳)
-   - 미국 금리 재인상…한국 경제, 반도체 수출·환율이 관건 https://www.dailyt.co.kr/article/view/dlt202612200002
-   - [마켓프리뷰] 美, 中 반도체 수출 가능성 확대 시사…"삼전닉스, 연말 랠... https://www.ajunews.com/view/20261221072839876
-   - 한은 “2028년쯤 물가 안정…유가·반도체 가격 변수” https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743736&ref=A
-8. **외국인** (언론사 14곳)
-   - “이달 9조 팔아치운 외국인 돌아올까”… 코스피 산타랠리, 이번주 분수... https://www.mk.co.kr/article/12238888
-   - [AI MY 증시전망] 코스피 , 美 기술주 강세에 반등 전망…외국인 수급 주... https://www.newspim.com/news/view/20261221000029
-   - [주간팩트체크] ‘대학가 시국선언’, ‘외국인 정치활동’, ‘AI 비서’ https://www.newstopkorea.com/ko-kr/articles/49841
-9. **연내 처리** (언론사 7곳)
-   - 美 국방수권법 연내 처리 무산…65년 초당적 관행 깨졌다 https://www.jemin.com/news/articleView.html?idxno=853822
-   - 美 국방수권법, 65년 만에 연내 처리 불발…주한미군 감축 견제도 차질 https://www.newspim.com/news/view/20261221000011
-   - 미 국방수권법, 65년 만에 연내 처리 무산… "트럼프가 직접 퇴짜" https://www.hankookilbo.com/news/article/A2026122106390000285?did=NA
-10. **산타랠리** (언론사 11곳)
-   - “이달 9조 팔아치운 외국인 돌아올까”… 코스피 산타랠리, 이번주 분수... https://www.mk.co.kr/article/12238888
-   - [오늘의 증시]美 증시 강세에 코스피 상승 출발할 듯…산타랠리 기대감... https://www.newsis.com/view/NISX20261221_0003916704
-   - 외인 팔아도 자사주로 버틴 코스피…개미들 기다리는 '산타랠리' 올까? http://www.joseilbo.com/news/news_read.php?uid=582241&class=53&grp=
+1. **도로·교통·철도 호재** (언론사 24곳)
+   - [역사속 오늘리뷰] 12월 21일 경인고속도로 개통, 수출 물류 기반 마련 http://www.financialreview.co.kr/news/articleView.html?idxno=47325
+   - 용인∼광주 고속 화 도로 민자사업 본격화…도민펀드 도입 http://www.issuenbiz.com/news/articleView.html?idxno=82853
+   - 경기도, 파주 지방도 360호선 '월롱-광탄 1구간' 착공 https://www.sidae.com/article/2026122108274978813
+2. **부동산 호재** (언론사 16곳)
+   - LH, 3기 신도시 도시조명 설계기준 마련…야간경관 품질 높인다 https://biz.heraldcorp.com/article/10975484?ref=naver
+   - LH, 3기 신도시 '도시조명계획' 절차 신설…야간경관 기준 정립 http://www.newsdream.kr/news/articleView.html?idxno=124812
+   - LH, 3기 신도시 '도시조명계획' 신설…야간경관 설계기준 마련 https://www.news1.kr/realestate/general/6393213
+3. **정책브리핑** (언론사 13곳)
+   - [정책 바로보기] 테슬라 자율주행 EU 전역 허용…국내는? https://www.korea.kr/news/policyNewsView.do?newsId=148978340
+   - 국방과학연구소가 개발한 '천검', 2026년 국가연구개발 최우수 성과로 선정 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794630&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=
+   - 개인전장가시화체계 양산 본격 착수 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794629&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=
+4. **월급·생활 속 경제** (언론사 28곳)
+   - "교통·돌봄·교육비 부담 줄인다"…수원시, '시민 체감형 생활비' 절감... https://www.joongangenews.com/news/articleView.html?idxno=572429
+   - 정부, 통폐합 공공기관 직원에 1인당 480만원 특별 수당 지급 https://vop.co.kr/A00001698177.html
+   - 서초구, 21일부터 2027년 농식품 바우처 신청…지원금 인상 https://www.gukjenews.com/news/articleView.html?idxno=3787872
+5. **코스피** (언론사 29곳)
+   - [개장시황] 코스피 , 美 증시 강세에 5200선 회복…코스닥 2%대 상승 https://www.viva100.com/article/20261221500159
+   - 코스피 , 개장초 1%대 상승 출발…코스닥 2%대↑ https://www.yna.co.kr/view/AKR20261221028100008?input=1195m
+   - 코스피 , 장초반 0.97% 상승한 5200.58…코스닥 2.38%↑(2보) https://www.news1.kr/finance/market-exr/6393218
+6. **반도체** (언론사 17곳)
+   - 한은 “긴축 이어가면 2028년 물가 안정”…반도체 호황이 변수 https://www.donga.com/news/Economy/article/all/20261221/135232975/1
+   - 대한민국 반도체 기술을 첨단국방으로, 2026 국방반도체 발전포럼 개최 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794620&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=
+   - 美 반도체 수출통제 강화… 코스피 연말 랠리 변수 https://www.kbmaeil.com/article/20261221500042
+7. **연말** (언론사 16곳)
+   - 큐미르, 연말 창업 지원 페스타 31일 종료…가맹 시 최대 200만 원 지원 https://www.job-post.co.kr/news/articleView.html?idxno=246357
+   - 아소비, 연말 창업 지원 페스타 마감 임박…올해 마지막 창업 혜택 https://www.kizmom.com/news/articleView.html?idxno=114736
+   - 美 반도체 수출통제 강화… 코스피 연말 랠리 변수 https://www.kbmaeil.com/article/20261221500042
+8. **산타랠리** (언론사 11곳)
+   - 증시 수급 최대 변수, 외국인...증권가 "강한 산타랠리는 어렵겠지만...... https://www.financialpost.co.kr/news/articleView.html?idxno=307820
+   - 美 증시, 산타랠리 기대 속 물가 주시⋯PCE 발표 촉각 [뉴욕인사이트] https://www.etoday.co.kr/news/view/2663206
+   - [애널픽] 코스닥의 시간 올까...산타랠리 변수는 美 연기금 https://theviewers.co.kr/View.aspx?No=4367288
+9. **외국인** (언론사 12곳)
+   - 증시 수급 최대 변수, 외국인...증권가 "강한 산타랠리는 어렵겠지만...... https://www.financialpost.co.kr/news/articleView.html?idxno=307820
+   - [속보] 코스피 , 1% 상승…외국인 12거래일 만에 '사자' https://www.edaily.co.kr/News/Read?newsId=01564566645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 원·달러 1340원선 등락 예상…외국인 매도세 진정 여부 관건 http://www.joseilbo.com/news/news_read.php?uid=582248&class=18&grp=
+10. **물가** (언론사 12곳)
+   - 한은 “긴축 이어가면 2028년 물가 안정”…반도체 호황이 변수 https://www.donga.com/news/Economy/article/all/20261221/135232975/1
+   - 물가 에 또 막힌 전기요금 … 한전 210조 부채 해법은 안갯속 https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150046.html
+   - 美 증시, 산타랠리 기대 속 물가 주시⋯PCE 발표 촉각 [뉴욕인사이트] https://www.etoday.co.kr/news/view/2663206
 
 ## 신청 마감 임박
+- 설 귀성길도 장애인에겐 장벽…기아 초록여행, 30가정 차량 지원 (마감 2027-01-03) https://www.press9.kr/news/articleView.html?idxno=90572
 - "최대 24만 원 여행 지원금 혜택" 2027년 반값여행 나도 대상일까? (마감 2027-01-03) https://www.gukjenews.com/news/articleView.html?idxno=3787498
 - 진주시 2027년 농업 기술 지원 보조사업 신청 접수 (마감 2027-01-15) http://www.gndomin.com/news/articleView.html?idxno=501884
 - [기자의 눈] 민생 지원금 , 선별 지원에서 보편 지급으로...성주·정읍·장... (마감 2027-02-05) https://www.pressian.com/pages/articles/2026122017483580448?utm_source=naver&utm_medium=search
 - 티메프 사태의 끝나지 않은 고통…피해업체에 돌아온 상환 청구서 (마감 2027-02-26) https://www.ppss.kr/news/articleView.html?idxno=327659
 
 ## 최근 24시간 소식
-- 미세먼지 예보만으로 응급의료 이용 2% 감소…연간 1000억원 절감 (seoul.co.kr) https://www.seoul.co.kr/news/society/health-medical/2026/12/21/20261221500014?wlog_tag3=naver
-- 중기부 직원들, 자율주행체험(FSD) 이어 AI안경 직접 써 본다 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794618&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=
-- [박정식의 국내 주식시황] 바닥권역 등락 속 기관의 강한 매수로 서서히... (newsquest.co.kr) https://www.newsquest.co.kr/news/articleView.html?idxno=307469
-- KB증권, '스마트앱어워드 2026' 아이어워즈 특별대상 수상 外 (rcast.co.kr) https://www.rcast.co.kr/news/articleView.html?idxno=32374
-- 공공 기간제 절반이 60세 이상…자회사 반복 갱신 뚜렷 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=732686
-- 상장 무산된 현대엔지니어링, '현대차 공장·전력' 완수에 생존 달렸다 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=725303
-- “이달 9조 팔아치운 외국인 돌아올까”… 코스피 산타랠리, 이번주 분수... (mk.co.kr) https://www.mk.co.kr/article/12238888
-- [오늘의 투자전략] 美 증시보다 덜 오른 코스피⋯“연말 회복세 이어갈... (etoday.co.kr) https://www.etoday.co.kr/news/view/2663155
-- [전날 애프터마켓] '유증' 아이텍·'회생 불똥' 대동기어 휘청…삼성E&A... (etoday.co.kr) https://www.etoday.co.kr/news/view/2663165
-- [ 코스피 ·코스닥, 대우건설 SK네트웍스 현대로템 삼성물산 HS화성 현대... (public25.com) https://www.public25.com/news/articleView.html?idxno=60559
-- 특수 용지 생산 거점 출근율 '반토막'…“90%로 올리라” 긴급 지시 (dailynk.com) https://www.dailynk.com/20261221-1
-- 다제내성결핵 치료 기간 6~9개월로 단축…치료 중단율 3분의 1로 감소 (ikunkang.com) https://www.ikunkang.com/news/articleView.html?idxno=52031
-- [모닝 리포트] " 코스피 , 연말 관망세 속 회복세 지속" (newspim.com) https://www.newspim.com/news/view/20261221000039
-- GTX-C 왕십리역 지상 대합실 논란…성동구·주민, 지하화 한목소리 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=327689
-- 초·중·고 교육급여 바우처 최대 86만원…서울시교육청, 오늘부터 현장... (gosiweek.com) https://www.gosiweek.com/article/1065569497781014
-- 새해 가계대출 한도 리셋···코픽스 3.74%에 '갈아타기' 고심 (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=162973
-- 美 PCE 앞두고 숨 고른 삼전닉스…반도체주 향방은 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=732595
-- [기획] '주인 없는 KAI', 구주 매각만으론 못 푼다…새 자본·고용 보장... (rightknow.co.kr) http://www.rightknow.co.kr/news/articleView.html?idxno=35604
-- [AI MY 증시전망] 코스피 , 美 기술주 강세에 반등 전망…외국인 수급 주... (newspim.com) https://www.newspim.com/news/view/20261221000029
-- 미래에셋자산운용, 연금 브랜드평판 2026년 12월...1위 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=20261221080305929146a9e4dd7f_30
-- 양천구민이 뽑은 올해 1위 뉴스 ‘서남선·강북횡단선 재추진’…1만 7... (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065567773418143
-- 美 국방수권법 연내 처리 무산…65년 초당적 관행 깨졌다 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853822
-- 실손보험 8∼9%대 인상 유력···자동차보험, '연말 손해율' 분수령 (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=162974
-- 롯데칠성, 12월 음료 상장 기업 브랜드평판 빅데이터 1위...하이트진로·... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612210748207014d0a8833aad_23
-- 미국 금리 재인상…한국 경제, 반도체 수출·환율이 관건 (dailyt.co.kr) https://www.dailyt.co.kr/article/view/dlt202612200002
-- [국제금융 브리핑] 미국 11월 PCE 상승 둔화 전망...연준 2027년 두 차례... (tokenpost.kr) https://www.tokenpost.kr/news/economy/457857
-- [최미수의 금융소비자 인사이트]금융소비자보호 실태평가의 실효성 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026121610050347046
-- 메리츠증권 "조선주 4주 연속 상승…내년 1분기 분수령" (jasm.co.kr) https://www.jasm.co.kr/news/view/328725/?sc=Naver
-- 청년 일자리 28만5000개 감소…AI 노출 높은 업종에 집중 (dailyt.co.kr) https://www.dailyt.co.kr/article/view/dlt202612190005
-- AI 혁명, 유럽 조세 체계 흔든다 (choicenews.co.kr) http://www.choicenews.co.kr/news/articleView.html?idxno=174187
+- "교통·돌봄·교육비 부담 줄인다"…수원시, '시민 체감형 생활비' 절감... (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=572429
+- 한전산업개발 재공영화 8년째 제자리…최대주주 자유총연맹은 매년 수십... (bizhankook.com) https://bizhankook.com/articles/kepco-service-renationalization-delayed.html
+- [개장시황] 코스피 , 美 증시 강세에 5200선 회복…코스닥 2%대 상승 (viva100.com) https://www.viva100.com/article/20261221500159
+- [헬로이슈토크 경남] 김해를 바꾸는 '별난 도전들' (lghellovision.net) http://news.lghellovision.net/news/articleView.html?idxno=566724
+- 갈 곳 잃은 78억 장생포 트램, 울산 1호선서 살린다 (newstomato.com) http://www.newstomato.com/ReadNews.aspx?no=1324726&inflow=N
+- 삼성화재, 간·폐·신장질환 담보 2종 배타적사용권 획득…고객 감사제... (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=144883
+- 삼성화재, 간·폐·신장질환 담보 배타적사용권 획득 기념 이벤트 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=307836
+- 한은 “긴축 이어가면 2028년 물가 안정”…반도체 호황이 변수 (donga.com) https://www.donga.com/news/Economy/article/all/20261221/135232975/1
+- 코스피 , 개장초 1%대 상승 출발…코스닥 2%대↑ (yna.co.kr) https://www.yna.co.kr/view/AKR20261221028100008?input=1195m
+- LH, 3기 신도시 도시조명 설계기준 마련…야간경관 품질 높인다 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10975484?ref=naver
+- 삼성화재, 배타적사용권 획득 기념 '고객 감사제' 실시 (etnews.com) https://www.etnews.com/20261221000021
+- 서초구, 21일부터 2027년 농식품 바우처 신청 … 지원금 인상 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3787872
+- “지씨지놈, 산전검사 日 진출 기대…美 췌장암 검사도 주목” [Why 바이... (sedaily.com) https://www.sedaily.com/article/20129052?ref=naver
+- 코스피 , 장초반 0.97% 상승한 5200.58…코스닥 2.38%↑(2보) (news1.kr) https://www.news1.kr/finance/market-exr/6393218
+- 죠원인터내셔널, 이렘과 사업협력 논의 (newspim.com) https://www.newspim.com/news/view/20261221000131
+- [속보] 코스피 , 62.46포인트 오른 5212.94 출발 (todaykorea.co.kr) https://www.todaykorea.co.kr/news/articleView.html?idxno=410714
+- 코스피 , 62.46P 오른 5212.94 출발(1.21%↑) (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122109062826126
+- 증시 수급 최대 변수, 외국인...증권가 "강한 산타랠리는 어렵겠지만...... (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=307820
+- LH, 3기 신도시 '도시조명계획' 절차 신설…야간경관 기준 정립 (newsdream.kr) http://www.newsdream.kr/news/articleView.html?idxno=124812
+- LH, 3기 신도시 '도시조명계획' 신설…야간경관 설계기준 마련 (news1.kr) https://www.news1.kr/realestate/general/6393213
+- ‘공익제보’란 이름표는 어떻게 37년 경력의 베테랑 간호사 취업길을 ... (h21.hani.co.kr) https://h21.hani.co.kr/arti/society/society_general/60343.html
+- 삼성화재, 건강관리 경험 나누는 '대고객 감사제' 진행 (ftoday.co.kr) http://www.ftoday.co.kr/news/articleView.html?idxno=372486
+- 음료 상장 기업 2026년 12월 브랜드평판...롯데칠성, 하이트진로, 무학 順 (energy-news.co.kr) https://www.energy-news.co.kr/news/articleView.html?idxno=230778
+- 법무법인 태평양, 김성수 신임대표 선출 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10975477?ref=naver
+- “팔아도 남는 게 없다”는 수출 현장…강성호 경기도수출기업협회장의... (kyeonggi.com) https://www.kyeonggi.com/article/20261221580019
+- 똑같이 더운데 월급 은 달랐다…폭염에 연소득 60만원 줄어든 일용직 (nongmin.com) https://www.nongmin.com/article/20261217500407
+- 케이메디허브, 나눔문화 확산 앞장…'지역사회공헌 인정기관' 선정 (etnews.com) https://www.etnews.com/20261221000019
+- 수원시, 생애주기별 생활비 지원…교통비 연 최대 28만원 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3787905
+- 강남구 2027년 본예산 1조 4,935억 원 확정…전년보다 131억 원 늘어 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3787869
+- 현대캐피탈, 12월 캐피탈 평판 170만 점 '1위'…하나캐피탈 27% 급등 '톱... (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=144881

@@ -1,135 +1,63 @@
 {
- "updated": "2026-12-21T08:10:41.510027+09:00",
+ "updated": "2026-12-21T09:08:40.403766+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 57,
+   "count": 49,
    "items": [
     {
-     "title": "보안 지키려 만든 AI가 해킹 현실로...글로벌 금융권 비상",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=582245&class=18&grp=",
-     "t": "2026-12-21T08:02:00+09:00",
-     "by": "joseilbo.com"
+     "title": "[김승주 교수 칼럼] AI 해킹의 시대, 우리 전자정부도 프로그래밍 언어...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210386",
+     "t": "2026-12-21T09:06:00+09:00",
+     "by": "dailysecu.com"
     },
     {
-     "title": "개인정보 유출 신고 3배 넘어… 해킹 처벌 두 배 강화 추진",
-     "link": "https://www.dailyt.co.kr/article/view/dlt202612200003",
-     "t": "2026-12-21T08:02:00+09:00",
-     "by": "dailyt.co.kr"
+     "title": "프랑스 금융기관 보안 망 뚫려…\"해킹 피해액 2억 2000만 유로\"",
+     "link": "https://www.dailian.co.kr/news/view/1729598/?sc=Naver",
+     "t": "2026-12-21T09:02:00+09:00",
+     "by": "dailian.co.kr"
     },
     {
-     "title": "보안 점검용 中 AI 도구가 해킹 무기로…“60개국 290여 기관 공격”",
-     "link": "https://www.hankookilbo.com/news/article/A2026122107270004314?did=NA",
-     "t": "2026-12-21T08:02:00+09:00",
-     "by": "hankookilbo.com"
+     "title": "소노스테이션 해킹 에 그룹 보안관리 초비상···서준혁 회장 위기 대응...",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=95486",
+     "t": "2026-12-21T08:58:00+09:00",
+     "by": "the-today.com"
     },
     {
-     "title": "AI 비서부터 집단 해킹까지…2026년 AI 사건들",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=732589",
-     "t": "2026-12-21T08:00:00+09:00",
-     "by": "cstimes.com"
+     "title": "한수원 1만7천명·산업인력공단 8만명 개인정보 유출 …공공기관 해킹 잇...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210385",
+     "t": "2026-12-21T08:40:00+09:00",
+     "by": "dailysecu.com"
     },
     {
-     "title": "보안 점검용이던 AI도구 '아르텍스', 전세계 해킹 주무기로 변신",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=209903",
-     "t": "2026-12-21T07:56:00+09:00",
-     "by": "tfmedia.co.kr"
+     "title": "원전 운영 한수원도 뚫렸다…AI 해킹 넉 달 새 91배",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/21/2026122190040.html",
+     "t": "2026-12-21T08:17:00+09:00",
+     "by": "tvchosun.com"
     }
    ]
   },
   {
-   "name": "개인정보 유출",
-   "count": 28,
+   "name": "한수원",
+   "count": 32,
    "items": [
     {
-     "title": "개인정보 유출 신고 3배 넘어… 해킹 처벌 두 배 강화 추진",
-     "link": "https://www.dailyt.co.kr/article/view/dlt202612200003",
-     "t": "2026-12-21T08:02:00+09:00",
-     "by": "dailyt.co.kr"
-    },
-    {
-     "title": "한수원, 임직원 개인정보 유출...“원전 제어망 피해 없어”",
-     "link": "https://www.m-economynews.com/news/article.html?no=74635",
-     "t": "2026-12-21T07:08:00+09:00",
-     "by": "m-economynews.com"
-    },
-    {
-     "title": "한수원 해킹 으로 직원 1만7천명 개인정보 유출",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261221053202aWt",
-     "t": "2026-12-21T05:32:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "산업인력공단 8만839명 개인정보 유출 …공공기관 보안 비상",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124544",
-     "t": "2026-12-20T23:22:00+09:00",
+     "title": "한수원도 뚫렸다…국가 핵심시설 사이버보안 비상",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124547",
+     "t": "2026-12-21T08:58:00+09:00",
      "by": "4th.kr"
     },
     {
-     "title": "산업인력공단 \"8만839명 구인·구직자 개인정보 유출 \"…아이디·성명 등...",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207837",
-     "t": "2026-12-20T22:50:00+09:00",
-     "by": "livebiz.today"
-    }
-   ]
-  },
-  {
-   "name": "반도체",
-   "count": 29,
-   "items": [
-    {
-     "title": "한양대 최창환 교수팀, 반도체 문턱전압 제어 ‘무부피 쌍극자 반전’ ...",
-     "link": "https://www.kmib.co.kr/article/20261221500101",
-     "t": "2026-12-21T08:16:00+09:00",
-     "by": "kmib.co.kr"
+     "title": "한수원 1만7천명·산업인력공단 8만명 개인정보 유출 …공공기관 해킹 잇...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210385",
+     "t": "2026-12-21T08:40:00+09:00",
+     "by": "dailysecu.com"
     },
     {
-     "title": "[김대호 진단] 미국 반도체 수출규제 3법... 삼전닉스 정조준?",
-     "link": "https://www.g-enews.com/view.php?ud=202612210808468098906806b77b_1",
-     "t": "2026-12-21T08:12:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "[2026 10대 뉴스] 수출 1조달러 시대···반도체 호황에 가려진 양극화",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645986",
-     "t": "2026-12-21T08:00:00+09:00",
-     "by": "seoulfn.com"
-    },
-    {
-     "title": "반도체 호황에도 닫힌 지갑…10월 소매판매 28개월 만에 최대폭 감소",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=791232",
-     "t": "2026-12-21T07:50:00+09:00",
-     "by": "slist.kr"
-    },
-    {
-     "title": "‘반도체·로봇부터 일하는 AI 까지’…2027년 주목할 AI 트렌드 5가지 [...",
-     "link": "https://www.joongang.co.kr/article/25489325",
-     "t": "2026-12-21T07:49:00+09:00",
-     "by": "joongang.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "보안",
-   "count": 18,
-   "items": [
-    {
-     "title": "보안 지키려 만든 AI가 해킹 현실로...글로벌 금융권 비상",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=582245&class=18&grp=",
-     "t": "2026-12-21T08:02:00+09:00",
-     "by": "joseilbo.com"
-    },
-    {
-     "title": "보안 점검용 中 AI 도구가 해킹 무기로…“60개국 290여 기관 공격”",
-     "link": "https://www.hankookilbo.com/news/article/A2026122107270004314?did=NA",
-     "t": "2026-12-21T08:02:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "보안 점검용이던 AI도구 '아르텍스', 전세계 해킹 주무기로 변신",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=209903",
-     "t": "2026-12-21T07:56:00+09:00",
-     "by": "tfmedia.co.kr"
+     "title": "원전 운영 한수원도 뚫렸다…AI 해킹 넉 달 새 91배",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/21/2026122190040.html",
+     "t": "2026-12-21T08:17:00+09:00",
+     "by": "tvchosun.com"
     },
     {
      "title": "한수원·산업인력공단도 뚫렸다…공공기관 보안 비상",
@@ -138,82 +66,154 @@
      "by": "mbn.co.kr"
     },
     {
-     "title": "AI 보안 도구의 역습…'아텍스' 악용해 60개국 290여 기관 겨냥",
-     "link": "https://news.tf.co.kr/read/economy/2403356.htm",
-     "t": "2026-12-21T07:19:00+09:00",
-     "by": "tf.co.kr"
+     "title": "한수원, 임직원 개인정보 유출...“원전 제어망 피해 없어”",
+     "link": "https://www.m-economynews.com/news/article.html?no=74635",
+     "t": "2026-12-21T07:08:00+09:00",
+     "by": "m-economynews.com"
     }
    ]
   },
   {
-   "name": "그램 프로",
-   "count": 9,
+   "name": "삼성전자",
+   "count": 22,
    "items": [
     {
-     "title": "16형 노트북 '1kg의 벽' 깼다…CES서 'LG 그램 프로 AI 2027' 공개",
-     "link": "https://www.apnews.kr/news/articleView.html?idxno=3054416",
-     "t": "2026-12-21T00:16:00+09:00",
-     "by": "apnews.kr"
+     "title": "삼성전자, 올해 영업익 70% D램서 번다...HBM은 미래 수익성 방어 카드",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572430",
+     "t": "2026-12-21T09:08:00+09:00",
+     "by": "joongangenews.com"
     },
     {
-     "title": "LG전자, 16형 노트북 '1kg 벽' 깼다… 990g 그램 프로 CES서 공개",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364749",
-     "t": "2026-12-20T21:04:00+09:00",
-     "by": "biztribune.co.kr"
+     "title": "삼성전자, 'TV의 다음 시대' 연다…'더 퍼스트 룩 2027' 티저 공개",
+     "link": "https://www.ddaily.co.kr/page/view/2026122108311769394",
+     "t": "2026-12-21T09:05:00+09:00",
+     "by": "ddaily.co.kr"
     },
     {
-     "title": "[CES 2027] LG전자, 990g 초경량 16형 대화면 '2027 LG 그램 프로' 공개",
-     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134946",
-     "t": "2026-12-20T20:46:00+09:00",
-     "by": "efnews.co.kr"
+     "title": "삼성전자, '더 퍼스트 룩 2027' 앞두고 'TV 혁신' 예고 영상 공개",
+     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269898",
+     "t": "2026-12-21T09:02:00+09:00",
+     "by": "whitepaper.co.kr"
     },
     {
-     "title": "류재철의 LG전자, '990g' 16인치 노트북 …'LG 그램 프로' 내달 출시",
-     "link": "http://www.paxetv.com/news/articleView.html?idxno=289879",
-     "t": "2026-12-20T20:36:00+09:00",
-     "by": "paxetv.com"
+     "title": "삼성전자, 'AI TV' 다음 시대 연다…내달 4일 신제품 공개",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307470",
+     "t": "2026-12-21T08:54:00+09:00",
+     "by": "newsquest.co.kr"
     },
     {
-     "title": "LG전자, 990g 초경량 16형 '그램 프로' 공개⋯'대화면 1kg 벽 깼다'",
-     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603149",
-     "t": "2026-12-20T18:12:00+09:00",
-     "by": "autodaily.co.kr"
+     "title": "'CES 2027' 삼성전자, 차세대 TV 예고 영상 공개",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097324",
+     "t": "2026-12-21T08:50:00+09:00",
+     "by": "shinailbo.co.kr"
     }
    ]
   },
   {
-   "name": "수출통제",
-   "count": 13,
+   "name": "반도체",
+   "count": 26,
    "items": [
     {
-     "title": "美상원,中 첨단 AI칩 접근 저지 위한 수출통제 강화법 통과",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891395",
-     "t": "2026-12-21T08:14:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "美 상원, AI 수출통제 '묶음 법안' 통과",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174186",
-     "t": "2026-12-21T07:56:00+09:00",
+     "title": "중국, 車· 반도체 ·휴머노이드 융합 '가속'...한국 기업들도 대응해야",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174190",
+     "t": "2026-12-21T08:50:00+09:00",
      "by": "choicenews.co.kr"
     },
     {
-     "title": "美 상원, 대중 AI칩·장비 수출통제 패키지 만장일치 통과…하원 표결로",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853780",
-     "t": "2026-12-21T07:42:00+09:00",
-     "by": "jemin.com"
+     "title": "美 상원, 대중 반도체 규제안 가결⋯삼성·SK도 영향권",
+     "link": "http://www.inews24.com/view/9990140",
+     "t": "2026-12-21T08:34:00+09:00",
+     "by": "inews24.com"
     },
     {
-     "title": "美, 대중 수출통제 지연…국내 메모리 수요·증설 영향은?",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723798",
-     "t": "2026-12-21T07:30:00+09:00",
-     "by": "digitaltoday.co.kr"
+     "title": "[30대 기업 결산] [삼성] 이재용의 '현장 지도'… 반도체 서 출발해 로봇·...",
+     "link": "https://www.topdaily.kr/articles/113537",
+     "t": "2026-12-21T08:30:00+09:00",
+     "by": "topdaily.kr"
     },
     {
-     "title": "美상원, 中 첨단 AI칩 수출통제 강화… 반도체 추적 의무도 부과",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01246406645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-21T06:33:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "SK하이닉스, 일본 반도체 공장 신설 검토…\"확정된 바 없어\"",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896420",
+     "t": "2026-12-21T08:26:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
+    {
+     "title": "한양대 최창환 교수팀, 반도체 문턱전압 제어 ‘무부피 쌍극자 반전’ ...",
+     "link": "https://www.kmib.co.kr/article/20261221500101",
+     "t": "2026-12-21T08:16:00+09:00",
+     "by": "kmib.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "보안",
+   "count": 24,
+   "items": [
+    {
+     "title": "에버스핀, 병원·제약사 웹 보안 무상 PoC 지원",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=732702",
+     "t": "2026-12-21T09:06:00+09:00",
+     "by": "cstimes.com"
+    },
+    {
+     "title": "사티아 나델라 MS CEO \"AI 발전에 보안 균형 붕괴…방어체계 근본부터 바...",
+     "link": "https://zdnet.co.kr/view/?no=20261221085323",
+     "t": "2026-12-21T09:06:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "에버스핀, 전국 병원·제약사 대상 웹 보안 무상 기술검증 지원",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=20261221085952521846a9e4dd7f_30",
+     "t": "2026-12-21T09:02:00+09:00",
+     "by": "beyondpost.co.kr"
+    },
+    {
+     "title": "프랑스 금융기관 보안 망 뚫려…\"해킹 피해액 2억 2000만 유로\"",
+     "link": "https://www.dailian.co.kr/news/view/1729598/?sc=Naver",
+     "t": "2026-12-21T09:02:00+09:00",
+     "by": "dailian.co.kr"
+    },
+    {
+     "title": "대기업 보안 망 줄줄이 뚫려…황정아, AI 화이트해커법 추진",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787965",
+     "t": "2026-12-21T09:00:00+09:00",
+     "by": "gukjenews.com"
+    }
+   ]
+  },
+  {
+   "name": "시대",
+   "count": 18,
+   "items": [
+    {
+     "title": "[김승주 교수 칼럼] AI 해킹의 시대, 우리 전자정부도 프로그래밍 언어...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210386",
+     "t": "2026-12-21T09:06:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "삼성전자, 'TV의 다음 시대' 연다…'더 퍼스트 룩 2027' 티저 공개",
+     "link": "https://www.ddaily.co.kr/page/view/2026122108311769394",
+     "t": "2026-12-21T09:05:00+09:00",
+     "by": "ddaily.co.kr"
+    },
+    {
+     "title": "AI 에이전트가 스스로 찾아와 가입하는 시대… 엑스보스가 연 'B2A2C'",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69918",
+     "t": "2026-12-21T09:02:00+09:00",
+     "by": "newsroad.co.kr"
+    },
+    {
+     "title": "삼성전자, 'AI TV' 다음 시대 연다…내달 4일 신제품 공개",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307470",
+     "t": "2026-12-21T08:54:00+09:00",
+     "by": "newsquest.co.kr"
+    },
+    {
+     "title": "삼성SDS 새 엔진, AI 보안 …영업이익 1조 시대",
+     "link": "http://www.datanews.co.kr/news/article.html?no=148249",
+     "t": "2026-12-21T08:44:00+09:00",
+     "by": "datanews.co.kr"
     }
    ]
   }

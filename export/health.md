@@ -1,12 +1,12 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-21 21:08 (한국 시간)
+갱신: 2026-12-21 22:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 40건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
+- **독감** (질환·증상, 기사 12건)
 - **혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 에 좋은
-- **감기** (질환·증상, 기사 10건)
 - **고혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
 - **당뇨** (질환·증상, 기사 10건)
-- **독감** (질환·증상, 기사 10건)
+- **감기** (질환·증상, 기사 9건)
 - **다이어트** (운동·생활, 기사 9건) · 많이 다룬 방향: 먹는 법, 효능
 - **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 - **걷기** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
@@ -18,6 +18,14 @@
 - **면역력** (질환·증상, 기사 2건) · 많이 다룬 방향: 먹는 법
 
 ## 최근 24시간 건강 소식
+- “매일 챙겼는데” 영양제 먹고 손발 ‘저릿’⋯비타민 과다 복용 신호... (kormedi.com) https://kormedi.com/?p=2928628
+- 경기도, 겨울철 한랭질환·빙판길 사고 ‘기후보험’ 보장 (globalepic.co.kr) https://www.globalepic.co.kr/view.php?ud=2026122115425032515f69d33b22_29
+- 남부발전, 안동 취약계층에 온열매트·종합 영양제 등 다각적 지원 (e-platform.net) http://www.e-platform.net/news/articleView.html?idxno=108114
+- [어린이 건강칼럼] 감기인 줄 알았던 독감 , 아이의 심장·폐까지 위협 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=569046
+- " 독감 사망 대부분 고령층".. 지금이라도 접종하세요! (mbcgn.kr) https://mbcgn.kr/01_new/new01_view.asp?idx=413081
+- 창원한마음병원 심뇌혈관 질환 센터 응급대응·치료·재활 협력 체계 구축 (knnews.co.kr) https://www.knnews.co.kr/news/articleView.php?idxno=1558083
+- [의료칼럼] 척추·관절 건강 을 위한 월동 준비 (knnews.co.kr) https://www.knnews.co.kr/news/articleView.php?idxno=1558082
+- [방사선 치료의 진화 ‘양성자 치료’] 방사선 癌 방어선 (knnews.co.kr) https://www.knnews.co.kr/news/articleView.php?idxno=1558085
 - “치료부터 일상 회복까지” 춘천경찰, 고위험 정신 질환 자에 300만원 지... (kwnews.co.kr) https://www.kwnews.co.kr/article/20261221501465
 - [뉴공 아카이브]백세위원회: 단순 건망증과 치매 초기 증상 구별법은? ... (ddanzi.com) http://www.ddanzi.com/902196464
 - JW중외제약 보팡글루타이드 국내 2형 당뇨병 임상 3상 승인… 투약 횟수... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3174499
@@ -40,11 +48,3 @@
 - 춘천경찰, 정신 질환 치료·위기가정 지원…첫 대상자 2명 선정 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6625208?utm_source=naver&utm_medium=article&utm_campaign=20261221192441
 - 매일 죽어라 운동했는데 얼굴이 왜 늙지?…근육이 내보낸 '이것' 때문 [... (imaeil.com) https://www.imaeil.com/page/view/2026121812485216575
 - [제9회 대한민국 강소기업 대상] 동은 36년 식품 원료 기술…고객 맞춤 ... (smedaily.co.kr) http://www.smedaily.co.kr/news/articleView.html?idxno=367802
-- [제9회 대한민국 강소기업 대상] 씨에이치 좋은푸드 붕어빵·호떡 등 전... (smedaily.co.kr) http://www.smedaily.co.kr/news/articleView.html?idxno=367799
-- 전남 65세 이상 ‘노쇠’ 위험…“선제적 건강관리 중요” (jndn.com) http://www.jndn.com/article.php?aid=1797848049445393014
-- 경기도, 한랭질환 진단비 15만원 지급… 빙판길 사고도 보상 (safetynews.co.kr) https://www.safetynews.co.kr/news/articleView.html?idxno=252245
-- 건강검진은 증상 없을 때가 적기…연말에 꼭 체크해야 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0700&key=20261222.22014005764
-- 초가공식품이라고 다 해로울까?…"관건은 전체 식단의 질" (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71712
-- 영남대, G-LAMP 선정…5년간 최대 250억원 들여 AI 헬스케어 연구 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03788406645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 같은 병인데 치료비 6배 차이…류마티스 산정특례 손보나 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172652&ref=naverpc
-- 검진으로 찾는 초기 신장암 증가, '신장 기능 보존' 부분절제술 확대 (sportschosun.com) https://www.sportschosun.com/life/2026-12-21/202612210100124550009402

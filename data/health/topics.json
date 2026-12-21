@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:08:47.138922+09:00",
+ "updated": "2026-12-21T22:10:55.922233+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -44,6 +44,44 @@
    ]
   },
   {
+   "name": "독감",
+   "kind": "질환·증상",
+   "count": 12,
+   "angles": [],
+   "items": [
+    {
+     "title": "[어린이 건강칼럼] 감기인 줄 알았던 독감 , 아이의 심장·폐까지 위협",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569046",
+     "t": "2026-12-21T21:24:00+09:00",
+     "by": "idaegu.co.kr"
+    },
+    {
+     "title": "\" 독감 사망 대부분 고령층\".. 지금이라도 접종하세요!",
+     "link": "https://mbcgn.kr/01_new/new01_view.asp?idx=413081",
+     "t": "2026-12-21T21:16:00+09:00",
+     "by": "mbcgn.kr"
+    },
+    {
+     "title": "전남광주 영하권 추위에 독감 환자 ↑",
+     "link": "https://www.nocutnews.co.kr/news/6625221?utm_source=naver&utm_medium=article&utm_campaign=20261221195841",
+     "t": "2026-12-21T19:59:00+09:00",
+     "by": "nocutnews.co.kr"
+    },
+    {
+     "title": "돈 주고도 못 맞는 독감 백신… 무료접종 14세 확대에 ‘수급난’",
+     "link": "https://www.kyeongin.com/article/1777286",
+     "t": "2026-12-21T19:50:00+09:00",
+     "by": "kyeongin.com"
+    },
+    {
+     "title": "한풀 꺾여도 여전히 '극성'…인천 독감 두달 새 3배",
+     "link": "https://news.ifm.kr/news/articleView.html?idxno=487949",
+     "t": "2026-12-21T16:32:00+09:00",
+     "by": "ifm.kr"
+    }
+   ]
+  },
+  {
    "name": "혈압",
    "kind": "질환·증상",
    "count": 12,
@@ -81,44 +119,6 @@
      "link": "https://www.radiokorea.com/news/article.php?uid=513197",
      "t": "2026-12-20T23:56:00+09:00",
      "by": "radiokorea.com"
-    }
-   ]
-  },
-  {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 10,
-   "angles": [],
-   "items": [
-    {
-     "title": "[슬미로운 치아백서] 널뛰는 겨울 기온, 감기 시럽과 비타민제로 치아가...",
-     "link": "https://www.ajunews.com/view/20261221175925278",
-     "t": "2026-12-21T18:04:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "SK바이오사이언스, 영아 감기 ·폐렴 막는 항체약 글로벌 임상 돌입",
-     "link": "https://economist.co.kr/article/view/ecn202612210038",
-     "t": "2026-12-21T16:48:00+09:00",
-     "by": "economist.co.kr"
-    },
-    {
-     "title": "머리 젖은 채 나가면 감기 걸릴까? 바이러스 없으면 '찬바람'만으론 안...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853888",
-     "t": "2026-12-21T11:50:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "겨울철 잦은 감기 와 비염, 아이 호흡기 건강 지키기 위한 면역 관리는?",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145732",
-     "t": "2026-12-21T10:00:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "“감기 독감엔 비타민 C 한 움큼?”⋯고용량 메가도스, 신장엔 ‘독’?",
-     "link": "https://kormedi.com/?p=2927503",
-     "t": "2026-12-20T22:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -201,40 +201,40 @@
    ]
   },
   {
-   "name": "독감",
+   "name": "감기",
    "kind": "질환·증상",
-   "count": 10,
+   "count": 9,
    "angles": [],
    "items": [
     {
-     "title": "전남광주 영하권 추위에 독감 환자 ↑",
-     "link": "https://www.nocutnews.co.kr/news/6625221?utm_source=naver&utm_medium=article&utm_campaign=20261221195841",
-     "t": "2026-12-21T19:59:00+09:00",
-     "by": "nocutnews.co.kr"
+     "title": "[슬미로운 치아백서] 널뛰는 겨울 기온, 감기 시럽과 비타민제로 치아가...",
+     "link": "https://www.ajunews.com/view/20261221175925278",
+     "t": "2026-12-21T18:04:00+09:00",
+     "by": "ajunews.com"
     },
     {
-     "title": "돈 주고도 못 맞는 독감 백신… 무료접종 14세 확대에 ‘수급난’",
-     "link": "https://www.kyeongin.com/article/1777286",
-     "t": "2026-12-21T19:50:00+09:00",
-     "by": "kyeongin.com"
+     "title": "SK바이오사이언스, 영아 감기 ·폐렴 막는 항체약 글로벌 임상 돌입",
+     "link": "https://economist.co.kr/article/view/ecn202612210038",
+     "t": "2026-12-21T16:48:00+09:00",
+     "by": "economist.co.kr"
     },
     {
-     "title": "한풀 꺾여도 여전히 '극성'…인천 독감 두달 새 3배",
-     "link": "https://news.ifm.kr/news/articleView.html?idxno=487949",
-     "t": "2026-12-21T16:32:00+09:00",
-     "by": "ifm.kr"
+     "title": "머리 젖은 채 나가면 감기 걸릴까? 바이러스 없으면 '찬바람'만으론 안...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853888",
+     "t": "2026-12-21T11:50:00+09:00",
+     "by": "jemin.com"
     },
     {
-     "title": "[가전 트렌드] 독감 유행에 겨울철 건강 관리 관심… 건강 한 하루 여는 ...",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=158635",
-     "t": "2026-12-21T14:48:00+09:00",
-     "by": "ibabynews.com"
+     "title": "“감기 독감엔 비타민 C 한 움큼?”⋯고용량 메가도스, 신장엔 ‘독’?",
+     "link": "https://kormedi.com/?p=2927503",
+     "t": "2026-12-20T22:02:00+09:00",
+     "by": "kormedi.com"
     },
     {
-     "title": "독감 유행에 겨울철 건강 관리 관심…생활가전업계 맞춤형 제품 주목",
-     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134387",
-     "t": "2026-12-21T10:56:00+09:00",
-     "by": "dailysmart.co.kr"
+     "title": "감기 는 나았는데 멈추지 않는 아이 기침…4주 넘으면 원인 찾아야",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91860",
+     "t": "2026-12-19T23:32:00+09:00",
+     "by": "industrynews.co.kr"
     }
    ]
   },
@@ -621,26 +621,6 @@
    ]
   },
   {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "KT알파쇼핑, '비에날씬 유산균' 자막 누락...방미심위 권고",
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143099",
-     "t": "2026-12-21T17:44:00+09:00",
-     "by": "newslock.co.kr"
-    },
-    {
-     "title": "대원제약, 관절 건강 까지 유산균 영역 넓힌다…'엑시바이옴' 출범",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632872",
-     "t": "2026-12-21T10:04:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "코로나",
    "kind": "질환·증상",
    "count": 2,
@@ -807,6 +787,20 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632908",
      "t": "2026-12-21T13:02:00+09:00",
      "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "두부",
+   "kind": "식품·제철",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "공복에 순두부, 두부 꾸준히 먹었더니...혈당, 체중에 어떤 변화가?",
+     "link": "https://kormedi.com/?p=2927870",
+     "t": "2026-12-19T19:02:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   }

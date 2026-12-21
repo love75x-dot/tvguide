@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-21 21:08 (한국 시간)
+갱신: 2026-12-21 22:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 122건) · 많이 다룬 방향: 추천
-- **전기요금** (생활비·절약, 기사 106건) · 많이 다룬 방향: 절약
+- **김장** (계절 살림, 기사 123건) · 많이 다룬 방향: 추천
+- **전기요금** (생활비·절약, 기사 107건) · 많이 다룬 방향: 절약
 - **난방** (계절 살림, 기사 60건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 10건) · 많이 다룬 방향: 주의
 - **곰팡이** (청소·세탁, 기사 9건) · 많이 다룬 방향: 방법, 주의
@@ -15,7 +15,7 @@
 - **단열** (계절 살림, 기사 3건) · 많이 다룬 방향: 절약
 - **정리** (정리·수납, 기사 3건)
 - **커튼** (인테리어·가구, 기사 3건) · 많이 다룬 방향: 방법, 주의
-- **벽지** (인테리어·가구, 기사 2건) · 많이 다룬 방향: 절약
+- **건조기** (청소·세탁, 기사 2건) · 많이 다룬 방향: 방법
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **여행상품** (여가·생활편의) 클릭 ▲300% · 블로그 후기 4858507
@@ -34,6 +34,11 @@
 - 할인행사: 블프(~2027-01-24), 넾다세일, 십일절
 
 ## 최근 리빙 소식
+- [위키 꿀팁 ] 건조기에 '드라이어볼' 넣어 보세요…빨아도 베개 솜이 덜 뭉... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185168
+- [동두천 소식] '2026년 동두천시청소년수련관 자치기구 수료식 및 활동... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2506992
+- [르포] 7개월째 불 꺼진 포항 홈플러스… 시외터미널 상권도 초토화 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=734869
+- 평화발레오·대구적십자사, 김장 나눔 봉사활동 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=569099
+- 내년 1분기 전기요금 동결…19분기 연속 연료비 조정단가 '+5원' (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=890038
 - 울릉중학생들 김장 체험 교육 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=634047
 - 사람 안 사는 집이 화재· 동파 더 위험…종로 곳곳 살피는 ‘빈집 안전... (khan.co.kr) https://www.khan.co.kr/article/202612212044025
 - 에너지 공기업, 전력망·기술·안전 기반 확충…지역사회 상생도 과제 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7199961
@@ -49,8 +54,3 @@
 - 세탁비 1만원(양복 한 벌) 시대… 5년 새 60% 올라 (knnews.co.kr) https://www.knnews.co.kr/news/articleView.php?idxno=1558047
 - 전기 료 1억 밀린 홈플러스 영주점…31일부터 단전 (news1.kr) https://www.news1.kr/local/daegu-gyeongbuk/6394336
 - [여기는 포항] 포항 주요 도심에 야간 경관 조명 점등 외 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744418&ref=A
-- 쿠팡 임직원 봉사단, 에너지 취약계층에 따뜻한 겨울 선물 (segyebiz.com) http://www.segyebiz.com/newsView/20261221517191?OutUrl=naver
-- 한전 부채 210조원 육박하는데…내년 1분기 전기요금 또 동결 (seoul.co.kr) https://www.seoul.co.kr/news/society/2026/12/21/20261221500297?wlog_tag3=naver
-- 한파에 멈추는 수돗물 없도록…계룡시, 동파 예방 선제 대응 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2033717
-- [분석②] 테슬라, 에너지 이익이 영업이익 넘었다…로보택시는 웨이모에... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=98422
-- [더밸류 브리핑] 오늘의 키움증권 소식...대학생 앰버서더 모집·자립준... (thevaluenews.co.kr) http://www.thevaluenews.co.kr/news/view.php?idx=204633

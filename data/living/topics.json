@@ -1,14 +1,20 @@
 {
- "updated": "2026-12-21T21:08:47.138922+09:00",
+ "updated": "2026-12-21T22:10:55.922233+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 122,
+   "count": 123,
    "angles": [
     "추천"
    ],
    "items": [
+    {
+     "title": "평화발레오·대구적십자사, 김장 나눔 봉사활동",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569099",
+     "t": "2026-12-21T21:44:00+09:00",
+     "by": "idaegu.co.kr"
+    },
     {
      "title": "울릉중학생들 김장 체험 교육",
      "link": "https://www.ksmnews.co.kr/news/view.php?idx=634047",
@@ -32,23 +38,23 @@
      "link": "https://sjbnews.com/news/news.php?number=896021",
      "t": "2026-12-21T18:27:00+09:00",
      "by": "sjbnews.com"
-    },
-    {
-     "title": "통영교육지원청, 이주배경 학생들과 함께하는 ' 김장 그리고 어울림' 개...",
-     "link": "http://www.gndomin.com/news/articleView.html?idxno=501901",
-     "t": "2026-12-21T18:20:00+09:00",
-     "by": "gndomin.com"
     }
    ]
   },
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 106,
+   "count": 107,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "내년 1분기 전기요금 동결…19분기 연속 연료비 조정단가 '+5원'",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890038",
+     "t": "2026-12-21T21:30:00+09:00",
+     "by": "gokorea.kr"
+    },
     {
      "title": "한전 부채 210조원 육박하는데…내년 1분기 전기요금 또 동결",
      "link": "https://www.seoul.co.kr/news/society/2026/12/21/20261221500297?wlog_tag3=naver",
@@ -72,12 +78,6 @@
      "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131849",
      "t": "2026-12-21T18:20:00+09:00",
      "by": "ntoday.co.kr"
-    },
-    {
-     "title": "겨울철 전기요금 묶였다",
-     "link": "https://www.fnnews.com/news/202612211811147260",
-     "t": "2026-12-21T18:12:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   },
@@ -490,6 +490,28 @@
    ]
   },
   {
+   "name": "건조기",
+   "kind": "청소·세탁",
+   "count": 2,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "[위키 꿀팁 ] 건조기에 '드라이어볼' 넣어 보세요…빨아도 베개 솜이 덜 뭉...",
+     "link": "https://www.wikitree.co.kr/articles/1185168",
+     "t": "2026-12-21T22:10:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "건조기 속 대부분 청소 하지 않는 '이곳'…열어보고 깜짝 놀랐습니다 [위...",
+     "link": "https://www.wikitree.co.kr/articles/1184385",
+     "t": "2026-12-20T09:00:00+09:00",
+     "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
    "name": "벽지",
    "kind": "인테리어·가구",
    "count": 2,
@@ -570,20 +592,6 @@
      "link": "https://www.yna.co.kr/view/AKR20261221017500030?input=1195m",
      "t": "2026-12-21T09:20:00+09:00",
      "by": "yna.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "건조기",
-   "kind": "청소·세탁",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "건조기 속 대부분 청소 하지 않는 '이곳'…열어보고 깜짝 놀랐습니다 [위...",
-     "link": "https://www.wikitree.co.kr/articles/1184385",
-     "t": "2026-12-20T09:00:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },

@@ -1,8 +1,8 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-22 02:52 (한국 시간)
+갱신: 2026-12-22 03:10 (한국 시간)
 ## 지금 화제인 선수·팀
 - **손흥민** (축구, 기사 68건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **김민재** (축구, 기사 45건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
+- **김민재** (축구, 기사 46건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
 - **이강인** (축구, 기사 45건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **K리그** (축구, 기사 41건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
 - **KBL** (농구, 기사 19건) · 많이 다룬 방향: 경기 결과
@@ -44,6 +44,8 @@
    - 'LG 우승 포수' 박동원, 4년 50억 충격 두산행 http://www.hansbiz.co.kr/news/articleView.html?idxno=896925
 
 ## 최근 24시간 스포츠 소식
+- 김민재 (30, 맨체스터 유나이티드), 韓 16호 프리미어리거 탄생으로 강등... (sportschosun.com) https://www.sportschosun.com/football/2026-12-21/202612220100125330009443
+- '2경기 연속 트리플더블 괴력' 아셈 마레이, 창원 LG의 부산 KCC전 90-86 승... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436990
 - 268만 표가 뽑은 올해의 다섯 얼굴···‘2026 비스테이지 어워즈’ 대... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612220251003?pt=nv
 - 일산백병원, 프로농구 고양 소노 스카이거너스와 3년 연속 의료지원 협... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217050
 - [오피셜] 호날두 쓰다가 월드컵 탈락하더니 포체티노 후임 됐다...로베르... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701182
@@ -72,5 +74,3 @@
 - '류현진 前 동료' 마에다, 아직 안 끝났다! 美서 ERA 7.88 찍고 방출→日... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553803595
 - [일사일언] “우리 그냥 자랑하게 해 주세요!” (chosun.com) https://www.chosun.com/culture-life/culture_general/2026/12/22/EY7ENR6J4BCCLKVVCY6ZCKYJCM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 김우진이 힘 못쓰면 이우진이 힘 쓴다…‘2년차 신형엔진’ 성능 굿~ (sports.khan.co.kr) https://sports.khan.co.kr/article/202612220035006?pt=nv
-- [신(新)인물탐구(82)] 한진그룹 조원태 회장⑤ 용인술 - 성과로 사람 발... (news2day.co.kr) https://www.news2day.co.kr/article/20261221500169
-- 西 현지의 충격적인 혹평..." 이강인 이 공 잡을 때마다 템포가 느려져, 원... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102619

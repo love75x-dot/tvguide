@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-22 02:52 (한국 시간)
+갱신: 2026-12-22 03:10 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 36곳)
    - 폭 4m 제방 도로 로 우회하던 파주 주민들… 지방도 360호선 단절구간 잇... https://www.thereport.co.kr/news/articleView.html?idxno=94585
@@ -51,6 +51,9 @@
 - 티메프 사태의 끝나지 않은 고통…피해업체에 돌아온 상환 청구서 (마감 2027-02-26) https://www.ppss.kr/news/articleView.html?idxno=327659
 
 ## 최근 24시간 소식
+- [사설] 검단에서 1조 번 LH와 iH…공공기여는 쥐꼬리 (kyeonggi.com) https://www.kyeonggi.com/article/20261221580613
+- [지지대] 한국은행 이전? 중앙은행 독립성은 어디에 두나 (kyeonggi.com) https://www.kyeonggi.com/article/20261221580356
+- 한은 "내년 美경제, AI 투자로 잠재성장률 웃돌 것…연준 1Q 두차례 인상... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01292326645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 약 먹어도 안 듣는 ‘난치성 고혈압’, 국내 최대 48만명 (kmib.co.kr) https://www.kmib.co.kr/article/20261221502332
 - 美 10년물 국채 수익률, 5% 다시 돌파…산타 랠리 4년 연속 불발되나 (fnnews.com) https://www.fnnews.com/news/202612220202355863
 - 대우건설, 금정역 역세권1 수주…창사 첫 '도시정비 8조' 퍼즐 맞췄다 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054456
@@ -78,15 +81,12 @@
 - 다시 고개 드는 AI주 강세론…월가, 일제히 랠리 베팅[박신영의 개장전... (hankyung.com) https://www.hankyung.com/article/202612224026i
 - 국가 철도 공단, 기술·사람 잇는 '상생 철도 ' 구축 박차 (ccnnews.co.kr) http://www.ccnnews.co.kr/news/articleView.html?idxno=419875
 - JW중외제약, '엠파가드' 출시…당뇨병 '3제 요법' 선택지 넓힌다 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054449
-- IPARK현대산업개발, '숙대입구역세권 재개발 5,600억원 수주'…도심 교통... (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=327885
-- [한 컷 만화로 보는 오늘의 띠별 운세] 2026년 12월 22일 화요일 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261222010003227
-- 미주 한인의 날 기념행사, 내년 1월 10·11일 개최 (koreatimes.com) https://www.koreatimes.com/article/11636247?utm_source=naver
 
 
 ---
 
 # 오늘의 글감 · 카테크
-갱신: 2026-12-22 02:52 (한국 시간)
+갱신: 2026-12-22 03:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **현대차** (언론사 43곳)
    - 튀르키예, '메이드 인 유럽' 제외 반발…현대차 공장도 영향권 https://www.yna.co.kr/view/AKR20261222002300108?input=1195m
@@ -115,7 +115,7 @@
 
 ## 지금 화제인 차
 - **사이버트럭** 기사 19건 · 중고차 시세
-- **GV90** 기사 8건
+- **GV90** 기사 9건
 - **싼타페** 기사 8건 · 판매 1위
 - **스포티지** 기사 8건
 - **모델 Y** 기사 4건 · 판매 1위
@@ -166,6 +166,7 @@
    - 네이버 " AI 에이전트 '버드' 친구 초대하면 최대 2만 포인트 드려요" http://www.breaknews.com/1262446
 
 ## 최근 자동차·오토바이 소식
+- 이재용, 정의선과 '깐부' 맞네…현대 야심작 GV90 계약, 출고 기다린다 (news1.kr) https://www.news1.kr/society/general-society/6393710
 - 울산시, 여행업계 손잡고 관광상품 발굴…정원박람회 연계 상품도 겨냥 (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=150947
 - 테슬라 사이버트럭 생산 종료에 차주들은 추모회로 맞서는데, 중고가는... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185188
 - 뉴빌리티, 美 대학 4곳서 로봇 배달 상용화 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612220204003?pt=nv
@@ -185,9 +186,11 @@
 - 정유업계, 호황 뒤 내년엔 숨 고르기…"정제마진이 실적 방어" (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=38953
 - "10년 걸릴 줄 알았는데 벌써 왔다"…내년 주식시장 뒤흔들 '피지컬 AI' (newsis.com) https://www.newsis.com/view/NISX20261221_0003916874
 - [직썰 2026 결산] K조선의 질주, K철강의 고전…미국서 찾는 새 성장축 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=157754
-- "섹시 화보가 레이싱 경력 망칠까 두려웠는데"…오히려 대박! 미국 대표... (xportsnews.com) https://www.xportsnews.com/article/2230734
 
 ## 최근 IT 소식
+- [美 반도체 공장, 사람이 없다 ①] 삼성·SK하이닉스 美 공장, 돈보다 사... (g-enews.com) https://www.g-enews.com/view.php?ud=202612211728263756fbbec65dfb_1
+- [인터뷰] 송정은 고고골프 대표, 피팅 신뢰를 골프여행으로 잇다 (financialreview.co.kr) http://www.financialreview.co.kr/news/articleView.html?idxno=47370
+- LA 연쇄 주택 침입 절도 비상…한인사회도 방범 강화 필요 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513326
 - 배스킨라빈스 '그래이맛 어워드' 웹페이지, 웹어워드코리아 최고대상 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217038
 - GC메디아이 '의사랑 AI ', 출시 3개월여 만에 가입 의료기관 2000곳 돌파 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217046
 - 공유기·네트워크 장비 취약점 악용하는 'VShell' 백도어 공격…5개국 기... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210414
@@ -205,17 +208,14 @@
 - [데스크 칼럼] 대출절벽 첫줄에 서는 사람들 (hankyung.com) https://www.hankyung.com/article/2026122135441
 - [취재수첩] 팔이 안으로만 굽는 '모두의 AI' (hankyung.com) https://www.hankyung.com/article/2026122135471
 - [GAM] 센티넬원 52주 신고가 ② 흑자 전환과 대기업 공략이 관건 (newspim.com) https://www.newspim.com/news/view/20261222000017
-- [GAM] 센티넬원 52주 신고가 ① AI가 연 '사이버 보안 황금기' (newspim.com) https://www.newspim.com/news/view/20261222000016
-- 다시 고개 드는 AI 주 강세론…월가, 일제히 랠리 베팅[박신영의 개장전... (hankyung.com) https://www.hankyung.com/article/202612224026i
-- 점프대도 직접 만들고 오토바이도 직접 탄다! 모바일 인디게임 '8큐브' ... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229398
 
 
 ---
 
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-22 02:52 (한국 시간)
+갱신: 2026-12-22 03:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 121건) · 많이 다룬 방향: 추천
+- **김장** (계절 살림, 기사 120건) · 많이 다룬 방향: 추천
 - **전기요금** (생활비·절약, 기사 110건) · 많이 다룬 방향: 절약
 - **난방** (계절 살림, 기사 60건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 10건) · 많이 다룬 방향: 주의
@@ -273,7 +273,7 @@
 ---
 
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-22 02:52 (한국 시간)
+갱신: 2026-12-22 03:10 (한국 시간)
 ## 지금 뜨는 요리
 - **대파소고기덮밥** (알토란)
 - **고추장석쇠구이** (알토란)
@@ -296,7 +296,7 @@
 ---
 
 # 오늘의 글감 · 건강
-갱신: 2026-12-22 02:52 (한국 시간)
+갱신: 2026-12-22 03:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 41건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 에 좋은
@@ -350,10 +350,10 @@
 ---
 
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-22 02:52 (한국 시간)
+갱신: 2026-12-22 03:10 (한국 시간)
 ## 지금 화제인 선수·팀
 - **손흥민** (축구, 기사 68건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **김민재** (축구, 기사 45건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
+- **김민재** (축구, 기사 46건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
 - **이강인** (축구, 기사 45건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **K리그** (축구, 기사 41건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
 - **KBL** (농구, 기사 19건) · 많이 다룬 방향: 경기 결과
@@ -395,6 +395,8 @@
    - 'LG 우승 포수' 박동원, 4년 50억 충격 두산행 http://www.hansbiz.co.kr/news/articleView.html?idxno=896925
 
 ## 최근 24시간 스포츠 소식
+- 김민재 (30, 맨체스터 유나이티드), 韓 16호 프리미어리거 탄생으로 강등... (sportschosun.com) https://www.sportschosun.com/football/2026-12-21/202612220100125330009443
+- '2경기 연속 트리플더블 괴력' 아셈 마레이, 창원 LG의 부산 KCC전 90-86 승... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436990
 - 268만 표가 뽑은 올해의 다섯 얼굴···‘2026 비스테이지 어워즈’ 대... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612220251003?pt=nv
 - 일산백병원, 프로농구 고양 소노 스카이거너스와 3년 연속 의료지원 협... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217050
 - [오피셜] 호날두 쓰다가 월드컵 탈락하더니 포체티노 후임 됐다...로베르... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701182
@@ -423,14 +425,12 @@
 - '류현진 前 동료' 마에다, 아직 안 끝났다! 美서 ERA 7.88 찍고 방출→日... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553803595
 - [일사일언] “우리 그냥 자랑하게 해 주세요!” (chosun.com) https://www.chosun.com/culture-life/culture_general/2026/12/22/EY7ENR6J4BCCLKVVCY6ZCKYJCM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 김우진이 힘 못쓰면 이우진이 힘 쓴다…‘2년차 신형엔진’ 성능 굿~ (sports.khan.co.kr) https://sports.khan.co.kr/article/202612220035006?pt=nv
-- [신(新)인물탐구(82)] 한진그룹 조원태 회장⑤ 용인술 - 성과로 사람 발... (news2day.co.kr) https://www.news2day.co.kr/article/20261221500169
-- 西 현지의 충격적인 혹평..." 이강인 이 공 잡을 때마다 템포가 느려져, 원... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102619
 
 
 ---
 
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-22 02:52 (한국 시간)
+갱신: 2026-12-22 03:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 박유천 맞아? 확 줄어든 머리숱에 '팔 가득 문신'…충격의 일본 근황 (기사 1건) https://news.nate.com/view/20261221n33097
 - 박군♥한영, 2년간 시험관 시술만 20여 차례…결국 중단 "도저히 못... (기사 1건) https://news.nate.com/view/20261221n33510
@@ -454,11 +454,13 @@
 - 박보검마저 '음주운전' 고경표 손절…단체 사진 속 흔적無 (기사 1건) https://news.nate.com/view/20261221n20405
 
 ## 최근 연예 기사
+- [연예리포트] 2026 연말 연기대상·연예대상, 올해의 주인공은 누구인가 (강릉뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE92TUsyeXB0VjRZczY3Y1dPaFBTT3FfV2VZb2xjRUxaSUZ6TlFoeFhCblc5ckEwRGxoZjBkSDY4SDR2YW1fWDZGeFJISC1mOFF2OFdjWFAteEhWMHR6T2p2UUtZaGdIdmZTaFdudVdtOA?oc=5
 - 허경환, 결혼·2세 임신 소식 동시 발표 "늦은 만큼 잘 살겠다" (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE51YS1YZFJZcm1hRkZ6TmJqYl9zYTFmVXBLMy04c0Z3R1VJZFAyN2w5enBrbVZMckFfazVfVV83SEZGSE5RanZ4c3ZRb2ZGcXZkYnVEY2poeXYzMzF5WFo4VnZtQTJZMFM1SGdvenJB?oc=5
+- 지창욱·성동일·최수영, 드라마 ‘당신이 소원을 말하면’ 출연 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HS2VrdVpSaC1kenh4OV9kWHJjN19HTHEwVm1DeDJydTA4QndjRXkxUGVsSjIzcjctZml5T3p3eWtoelQyaFdZcFZuYkxMc2hMMGhrUg?oc=5
 - [TOP이슈] 이지혜 딸 태리, 특혜 논란에 연예대상 출연 포기 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE9vc2NILWhVR2lzVGRPcTdYdHlUN1NtRS04Z2NHaEJ6SHdsYWx2WFB1a3BEYm9ISUc4eGtneG1kRFU2T0FqdkZVT0lqdnNwVGdTM3VFd3RrejBZWFZuMzBIWXBnaDlBOWFSTXhOQUdsdlBsUQ?oc=5
 - '딸 특혜 논란' 이지혜, 결국 '연예대상' 무대 취소…"마음 무겁다" [전문] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tODVlc2Z1TlpObldCRkE4Nk9UbjlaUERrZEUzVmk4Q2pZcXliWkwzMmdIZkVtWFlmUG4xcHgzMkhxLUNFQWNkMXFwdG9IaERqSnBNbA?oc=5
 - 드라마 '홍루몽'에 출연했던 아름다운 여배우가 58세의 나이로 세상을 떠났다. (Vietnam.vn) https://news.google.com/rss/articles/CBMic0FVX3lxTFBNd09PSDV6dVNDdV9QRVV5eTVlYTVOUG1VT2tDWkRaT1NWN3ZzM1RuNngzVjlZbUxQbE5abnJlc0g5bXRMaF9TMlVHRXlObl9iVTZmOHlFbGhZWVZDN2FNdkRiMm1WclNBdm9EaE5qLU1scEE?oc=5
-- 이지혜, '연예인 자녀 특혜 논란'에 결국 무대 취소 "아이 이용한 것 같아 마음 무거워"[전문] (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxNeno0cUhyeWV5anFpRkZPZ0tqWkoxT3hPNlZoVnRuX1VEdEpURmZrMEs2VERaS00tWjk0VDVkY1c5cVpLVWh0a2NuUXpoTWN5a0p2dzRFLVI0ZHJJQXNwUlJrRGNQVS1SNi0xbEZJU01wUjBOWURxY29LelpjYXp3R1F3LUtCRHFzMEs0d1FJbw?oc=5
+- 이지혜, '연예인 자녀 특혜 논란'에 결국 무대 취소 “아이 이용한 것 같아 마음 무거워”[전문] (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxPeXRwTFJfd0d2YXgtLWtEY0NFWHppQUdzLW5nRDcwRkJZYmFrcG5lWEdNQjIwVlFPdzJ2RUdKaVA3VVZMcW5aYzBYREpSYnpIMXAtbVF0NlBUandrZUw0TEVpSkNDZ0VIQUUxSzNORjVoV09URENtTC1pZHJLZFE1ZmF6cDlnVjVJUzFMZVFfd2ZRTDTSAacBQVVfeXFMTW43RWxqZXFqNDhORzRISDI3NFJuZVYzT2EwMDBXdFZMNTJtakZTSFI3V1M5TlNocmF1SnlMbzR1dm5MWFpGdGREUFJIZEZtb0sxM2Z2cHdBV3I2YnN3UzZjY2hRa284VHBNbmtQd2tlR3RtVFE4SXd6d3B0dVUzdWpWbTVVMmxtYk94TzdxZVJYWjhLZno5Q1E3aHJHYmVLMi1PSEp1Unc?oc=5
 - 몸값 높은 배우들 틈에서 빛 발하는 ‘신선한 얼굴’ (조선일보) https://news.google.com/rss/articles/CBMijAFBVV95cUxNcmpZdWsxd0lTM25peVBVZmYzd2laUmU3RTBZNnZDMW41UmpLTGdUclVqT1dUWG5Xb0FTWE54X2N6aDYybkJ3ZHFWdVd6aWsyOVBNUmwwSnJoOHBFNC13ZU1rdGx5eVdFdkhBano5Z05wZlZyMC1ZWGxLMFkweGJBMEhIdjd2d2tDN2xNaQ?oc=5
 - 이현이 “둘 다 머리 젖어있었다”…송해나 ‘골때녀’ 감독과 열애 의심 (짠한형) (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoT1M5WkJuYTJjXzkxZlRjS3Z1TnZTM0tEUXJyaFVVUXdwcGxpSHk0NS1leVJaLTRTZW91NTFFZVliOGQ3UzEtakgxaGpYUzZMNTRkN1FQazk0QXc?oc=5
 - 치어리더 강지은·SSG 투수 정동윤, SNS로 열애 공개 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BRDdrNm04SVo5dDZUekQ4X216SGRMVGJuM00zNEh2NFJJSkc3S2hCR2ZXYWRweUNraE5URHVSOFVLNWhuLVY5NHVvcw?oc=5
@@ -468,7 +470,7 @@
 - 탄광예능 ‘광속탐험대’ 누적 140만8천뷰⋯2년 연속 흥행 (강원일보) https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wemxhd2V4aVFXU1FINXJyWkVoeUtTMXp6QWx4QjF1SGJZLWk2eGh1OHR4bE56UDFXRjhxQ2F4MGdVX2xGYlFpYzRmNG8tWTBWTWppcTczN21MVkE?oc=5
 - 한영, 시험관 중단…8살 연하 남편 박군 "도저히 못 보겠더라" (뉴시스) https://news.google.com/rss/articles/CBMieEFVX3lxTFBhMXJqNGNxWlZiVERnSk9sLVNrc183OHZJQUlLaWRXRXhjYlRvM2Z4cG5wZ3NDTXJXcHRlRDM1UHJWNkh4aFNsQXA5WkVsZzRuaUVGOVNpODNPVjlGd3NZUVN2aGI4cUFrX3pHaUFWeXlnTlRydW5kUtIBeEFVX3lxTFBhMXJqNGNxWlZiVERnSk9sLVNrc183OHZJQUlLaWRXRXhjYlRvM2Z4cG5wZ3NDTXJXcHRlRDM1UHJWNkh4aFNsQXA5WkVsZzRuaUVGOVNpODNPVjlGd3NZUVN2aGI4cUFrX3pHaUFWeXlnTlRydW5kUg?oc=5
 - 신동엽에 덜미 잡힌 고소현, 깜짝 열애 공개 "응원해줬다" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vbFM1a2xpb1Z1TG5pcThhSmFvQ2FlZGtUVy05aU92YUVpeWZfMUtjSllzTEVtTjBpNTlrcmVrRFcwVGF4YVJfdGdHcGhrRnhJWEtYclRzMlMxNTBoZ1RJQdIBeEFVX3lxTE9JTHpwVDU1bjUzb1o5elFtMWcyY0xVWkFuWkI5VTAwRHY3ZllwTjRxSTVlVXk4cWRtcFZzWWhyNjJvUG1CLUpNLS1WSTJuQndvWTFLZmw3V0dacFlrZTdWaW5ETVVybnVZamQybFRDSmV4dy1rU21EWg?oc=5
-- 이현이, 송해나·백지훈 열애 의심 "둘 다 머리 젖은 채 와" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlc3lTRkNGZ3Z0Y1FCbXUzNXQ5NV9jcV9jLThLWnM4NktLbVcyLWx6WTA2NXdoWWgtcFlWbnRCSXFVNFE3V0ZCOFlkLUpVN0hvUmZDckpRaW5ucVpSRlNxeNIBeEFVX3lxTE14Q1hDYjhxRkE2a29XN3ZkRHlPZWt1WDNPb2VvcUQtUWt4dU1zSUtfRDIzNW0yWFc2ZlJPREwyUWJ2c3lDLTVCRGJhMzQ1QklJRmpESGw2VkZ4QXUybk1LU3RJTDRzcDlDM1F0NDZXS0pldEl4LURnNQ?oc=5
+- 이현이, 송해나·백지훈 열애 의심 "둘 다 머리 젖은 채 와" (뉴시스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1PUnpwckh6STZTM0NmdmVPVmF3V1FMTl9UU2ZnaVpReTZWYjhjQXZYejAwTWZ3V2NyREdzdjl0LXpjSGJLbkRMQi1OOGs0RWM0OEt0OEhralRWYUJGaXNnMVJWZTNrZXRDdktSdlN6YUN4bGfSAXhBVV95cUxNeENYQ2I4cUZBNmtvVzd2ZER5T2VrdVgzT29lb3FELVFreHVNc0lLX0QyMzVtMlhXNmZST0RMMlFidnN5Qy01QkRiYTM0NUJJSUZqREhsNlZGeEF1Mm5NS1N0SUw0c3A5QzNRdDQ2V0tKZXRJeC1EZzU?oc=5
 - 조혜련, 김진경 ‘♥김승규’ 숙소서 자는데도 열애 모르고 “남자 소개해 줄까?” (짠한형) (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE13QlYxcU9XTXl3QTU1WThabTFwUFZvY1JUUWVBMHgwSGpBSmZpVnd3LWJZUU84aXp4WHh0eVRJQk1Qc0NaS3l3OFNqd18weEp0cm5iY0tpSUdveVU?oc=5
 - 배우 김소린, '제14회 한류힙합문화대상' 우수 아티스트상 수상...'한류 주역' 입증 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE4zQXNvTExzSDJJbVREN3h1OHRlOW1FLWE0azNNOG9fUmk0ZGpRQXNpaWRLelI2Y2l1SlNLcURrRlo4R0tYdDQ3Nk9Hd1p1Zk4yMDNTb3Mzd2VaTFJ0ZjhQSnY0c1VaWkdxMHo2Z3J3?oc=5
 - 김혜수&무전기, 바뀐 과거에 사라져...조진웅, 텅 빈 건물서 오열 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxR0xGczhrNzJBMXJrcnRvRTVSa2FlaUZfbGNnR1F6YVE2NGZpQXJHMTdHTWVlR3Z2WndLNW1UQWtXSko3TGpzemVaeDVWLUU1Z2Z1WUh5YlpFWXY4OW1QX2EzOE1kUQ?oc=5
@@ -478,9 +480,7 @@
 - ‘욕망의 덫’ 82회, 장서희 “설정환 조심하라”…숨 막히는 한집살이 속 경계령 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YQnRsRVB5amdzUjI5WUROSDV2VU93OEhrTTRWT3UxWndkdU4tcmVaWk1sdUhXeUZrU0JBdFdzZTh2Q1ZhS3JBMm04OF8tdFJDUjNBTjNR?oc=5
 - 한 해의 끝, 소리로 물들인다...소리꾼 김준수, 연말 단독 콘서트 '출도'로 관객과 호흡 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE13c3pxRDRoNVlEdHEtNXY3SGhSVHppWWFLU2J4UG0zRGZPX0FkT3g5V2Ewd1duYzlzbDJNcXZtaVpOMjVIVnR4LWxQdzlIQjg0MnRTcGlmaXRJRDR5VmU0T004TUx2dHl3TG5SWU1B?oc=5
 - 이제훈, 건물 안에서 김보라 팔찌 발견해 절망..."이곳을 떠난겁니다" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4RDhCeVNpSzduNTNCT05CRzVwWkszUFpQQ0tfbmNxdmhyNGQ0WmNYUThZQjdCdWN0SVEzSWxPN19MTjRnbm9xM01Nc2NSZFVkWjVEaDhsT0NtbWNQek04Q3RUcHJ0Zw?oc=5
-- 송해나, ‘열애설’ 데프콘 실제 관계는? 드디어 입 열었다 (뉴스와) https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbXdoenI4cnBEVmRVamxqVkRYdElYTi1KOWlnaEZTWGxWckU0QmJFYWgwcUtLb0pMSy1lSmVnZ1dCVC1xdDZ4eGd5SDF2VmhOV0ZjSTRGZ2dDdE9LbnFGLXFUdVl4SVZ3SWh4Yk9pbjN1dk9id0ZrOG5KUmVCU3lUVUFXNWxmbVpE?oc=5
 - 김호영, 드라마 안 나오는 이유 “써주는 사람이 없어서 못해” (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTFA5X1psaWJzc3JmRkxiMzVhemQtR05fZTgwbDAxY015WF82OEtMNGF1WHc5NWFxdkV0TGkxWFB2TmdWMkVQRkI4YzRydWY4QlR3VDR2bDBXV0Flbk5RMU5zNjM1d013NlVWWWc4d2Nn?oc=5
 - 조우진, 찾아간 안재홍...무전기 얘기했지만 "너 진짜 삼류구나" 무시 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE91X1hnOGhwQmlfN19rM0NtRGJtVFFONGpFMmFZS3ZNV2JGUFJfLUQzRzZEYlFURjYtOUNRZTNnbFBHaHdGUzBRSFFHaUVKa0VCUGdtWWp4Ul9DV0xlaURBcmxYZVVrUQ?oc=5
 - '예비 아빠' 허경환, 5일 전 발언 다시 보니…"결혼 빨리 해야겠다" [엑's 이슈] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqM09CTUZRSGZZNThQLVN3VGx3em5BUjlpYUZBUXNsMTZXbzJnX2xVcFQ1M2FiVVRpV2o1YV9mbjBMeDVBRXUyTUxxU0EweXRuVHNwWA?oc=5
 - ‘총각은 이자~뿌세요’ 허경환, 아빠 된다…“비연예인과 결혼” (한겨레) https://news.google.com/rss/articles/CBMickFVX3lxTE5xc0RacVAzazhleFdLNW55ZXprbXdPYl9Wd2JROWllaURWN0ZqeURDMmN2RjlzYzF4NDRwb29zWjE3RnJGT201cnhfTW82TnpGZzBMSkp6WG4xazFQVERmeVhwN0VHM3I2a1VQcXV0eEIzdw?oc=5
-- 안재홍, 조우진 막아달라는 조진웅에 "너희들이 했어야지" 울분 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TRUk5c3JrRWs1RXlzbTlWRTFOYjdtajlqN2RvZlJocnBVdDdBUVFNajQ2VlVUaTIzVlA4N2VlR0ZaajhvYU9zZF9MVmhiNVVPUTNXOC1BdnRiRzhsTWdkeVZSOEdTdw?oc=5

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-22 02:52 (한국 시간)
+갱신: 2026-12-22 03:10 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 36곳)
    - 폭 4m 제방 도로 로 우회하던 파주 주민들… 지방도 360호선 단절구간 잇... https://www.thereport.co.kr/news/articleView.html?idxno=94585
@@ -51,6 +51,9 @@
 - 티메프 사태의 끝나지 않은 고통…피해업체에 돌아온 상환 청구서 (마감 2027-02-26) https://www.ppss.kr/news/articleView.html?idxno=327659
 
 ## 최근 24시간 소식
+- [사설] 검단에서 1조 번 LH와 iH…공공기여는 쥐꼬리 (kyeonggi.com) https://www.kyeonggi.com/article/20261221580613
+- [지지대] 한국은행 이전? 중앙은행 독립성은 어디에 두나 (kyeonggi.com) https://www.kyeonggi.com/article/20261221580356
+- 한은 "내년 美경제, AI 투자로 잠재성장률 웃돌 것…연준 1Q 두차례 인상... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01292326645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 약 먹어도 안 듣는 ‘난치성 고혈압’, 국내 최대 48만명 (kmib.co.kr) https://www.kmib.co.kr/article/20261221502332
 - 美 10년물 국채 수익률, 5% 다시 돌파…산타 랠리 4년 연속 불발되나 (fnnews.com) https://www.fnnews.com/news/202612220202355863
 - 대우건설, 금정역 역세권1 수주…창사 첫 '도시정비 8조' 퍼즐 맞췄다 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054456
@@ -78,6 +81,3 @@
 - 다시 고개 드는 AI주 강세론…월가, 일제히 랠리 베팅[박신영의 개장전... (hankyung.com) https://www.hankyung.com/article/202612224026i
 - 국가 철도 공단, 기술·사람 잇는 '상생 철도 ' 구축 박차 (ccnnews.co.kr) http://www.ccnnews.co.kr/news/articleView.html?idxno=419875
 - JW중외제약, '엠파가드' 출시…당뇨병 '3제 요법' 선택지 넓힌다 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054449
-- IPARK현대산업개발, '숙대입구역세권 재개발 5,600억원 수주'…도심 교통... (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=327885
-- [한 컷 만화로 보는 오늘의 띠별 운세] 2026년 12월 22일 화요일 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261222010003227
-- 미주 한인의 날 기념행사, 내년 1월 10·11일 개최 (koreatimes.com) https://www.koreatimes.com/article/11636247?utm_source=naver

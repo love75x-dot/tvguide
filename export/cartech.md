@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-22 02:52 (한국 시간)
+갱신: 2026-12-22 03:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **현대차** (언론사 43곳)
    - 튀르키예, '메이드 인 유럽' 제외 반발…현대차 공장도 영향권 https://www.yna.co.kr/view/AKR20261222002300108?input=1195m
@@ -28,7 +28,7 @@
 
 ## 지금 화제인 차
 - **사이버트럭** 기사 19건 · 중고차 시세
-- **GV90** 기사 8건
+- **GV90** 기사 9건
 - **싼타페** 기사 8건 · 판매 1위
 - **스포티지** 기사 8건
 - **모델 Y** 기사 4건 · 판매 1위
@@ -79,6 +79,7 @@
    - 네이버 " AI 에이전트 '버드' 친구 초대하면 최대 2만 포인트 드려요" http://www.breaknews.com/1262446
 
 ## 최근 자동차·오토바이 소식
+- 이재용, 정의선과 '깐부' 맞네…현대 야심작 GV90 계약, 출고 기다린다 (news1.kr) https://www.news1.kr/society/general-society/6393710
 - 울산시, 여행업계 손잡고 관광상품 발굴…정원박람회 연계 상품도 겨냥 (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=150947
 - 테슬라 사이버트럭 생산 종료에 차주들은 추모회로 맞서는데, 중고가는... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185188
 - 뉴빌리티, 美 대학 4곳서 로봇 배달 상용화 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612220204003?pt=nv
@@ -98,9 +99,11 @@
 - 정유업계, 호황 뒤 내년엔 숨 고르기…"정제마진이 실적 방어" (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=38953
 - "10년 걸릴 줄 알았는데 벌써 왔다"…내년 주식시장 뒤흔들 '피지컬 AI' (newsis.com) https://www.newsis.com/view/NISX20261221_0003916874
 - [직썰 2026 결산] K조선의 질주, K철강의 고전…미국서 찾는 새 성장축 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=157754
-- "섹시 화보가 레이싱 경력 망칠까 두려웠는데"…오히려 대박! 미국 대표... (xportsnews.com) https://www.xportsnews.com/article/2230734
 
 ## 최근 IT 소식
+- [美 반도체 공장, 사람이 없다 ①] 삼성·SK하이닉스 美 공장, 돈보다 사... (g-enews.com) https://www.g-enews.com/view.php?ud=202612211728263756fbbec65dfb_1
+- [인터뷰] 송정은 고고골프 대표, 피팅 신뢰를 골프여행으로 잇다 (financialreview.co.kr) http://www.financialreview.co.kr/news/articleView.html?idxno=47370
+- LA 연쇄 주택 침입 절도 비상…한인사회도 방범 강화 필요 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513326
 - 배스킨라빈스 '그래이맛 어워드' 웹페이지, 웹어워드코리아 최고대상 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217038
 - GC메디아이 '의사랑 AI ', 출시 3개월여 만에 가입 의료기관 2000곳 돌파 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217046
 - 공유기·네트워크 장비 취약점 악용하는 'VShell' 백도어 공격…5개국 기... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210414
@@ -118,6 +121,3 @@
 - [데스크 칼럼] 대출절벽 첫줄에 서는 사람들 (hankyung.com) https://www.hankyung.com/article/2026122135441
 - [취재수첩] 팔이 안으로만 굽는 '모두의 AI' (hankyung.com) https://www.hankyung.com/article/2026122135471
 - [GAM] 센티넬원 52주 신고가 ② 흑자 전환과 대기업 공략이 관건 (newspim.com) https://www.newspim.com/news/view/20261222000017
-- [GAM] 센티넬원 52주 신고가 ① AI가 연 '사이버 보안 황금기' (newspim.com) https://www.newspim.com/news/view/20261222000016
-- 다시 고개 드는 AI 주 강세론…월가, 일제히 랠리 베팅[박신영의 개장전... (hankyung.com) https://www.hankyung.com/article/202612224026i
-- 점프대도 직접 만들고 오토바이도 직접 탄다! 모바일 인디게임 '8큐브' ... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229398
